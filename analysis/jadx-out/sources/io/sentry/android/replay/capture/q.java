@@ -1,48 +1,48 @@
 package io.sentry.android.replay.capture;
 
-import p357ye.A;
+import Ae.C;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class q extends Oe.l implements Ne.d {
+public final class q extends Qe.l implements Pe.d {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f38498b;
+    public final /* synthetic */ int f38790b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ r f38499c;
+    public final /* synthetic */ r f38791c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ q(r rVar, int i10) {
+    public /* synthetic */ q(r rVar, int i7) {
         super(1);
-        this.f38498b = i10;
-        this.f38499c = rVar;
+        this.f38790b = i7;
+        this.f38791c = rVar;
     }
 
-    @Override // Ne.d
-    public final Object e(Object obj) {
-        switch (this.f38498b) {
+    @Override // Pe.d
+    public final Object f(Object obj) {
+        switch (this.f38790b) {
             case 0:
                 n nVar = (n) obj;
-                Oe.k.e(nVar, "segment");
+                Qe.k.e(nVar, "segment");
                 if (nVar instanceof l) {
                     l lVar = (l) nVar;
-                    r rVar = this.f38499c;
-                    l.a(lVar, rVar.f38501s);
+                    r rVar = this.f38791c;
+                    l.a(lVar, rVar.f38793s);
                     rVar.l(rVar.j() + 1);
-                    rVar.m(lVar.f38491a.f39106u);
+                    rVar.m(lVar.f38783a.f39395u);
                 }
                 break;
             default:
                 n nVar2 = (n) obj;
-                Oe.k.e(nVar2, "segment");
+                Qe.k.e(nVar2, "segment");
                 if (nVar2 instanceof l) {
-                    r rVar2 = this.f38499c;
-                    l.a((l) nVar2, rVar2.f38501s);
+                    r rVar2 = this.f38791c;
+                    l.a((l) nVar2, rVar2.f38793s);
                     rVar2.l(rVar2.j() + 1);
                 }
                 break;
         }
-        return A.f48718a;
+        return C.f1672a;
     }
 }

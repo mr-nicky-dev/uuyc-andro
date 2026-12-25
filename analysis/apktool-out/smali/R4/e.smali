@@ -1,6 +1,6 @@
 .class public final LR4/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/concurrent/ThreadFactory;
@@ -215,7 +215,7 @@
     move-result-object v5
 
     .line 24
-    sget-object v0, LQ4/a;->c:Lio/sentry/hints/i;
+    sget-object v0, LQ4/a;->c:Lh8/h;
 
     .line 25
     .line 26
@@ -258,7 +258,7 @@
 
     .line 46
     .line 47
-    invoke-virtual {v0, v2, v1}, Lio/sentry/hints/i;->info(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v1}, Lh8/h;->info(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 48
     .line 49

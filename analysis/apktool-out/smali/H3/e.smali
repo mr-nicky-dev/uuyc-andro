@@ -1,10 +1,10 @@
 .class public abstract LH3/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method public static a(LF3/l;Landroidx/window/extensions/layout/FoldingFeature;)LF3/c;
+.method public static a(LF3/k;Landroidx/window/extensions/layout/FoldingFeature;)LF3/c;
     .locals 7
 
     .line 1
@@ -92,7 +92,7 @@
 
     .line 36
     .line 37
-    invoke-static {v2, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 38
     .line 39
@@ -121,7 +121,7 @@
 
     .line 51
     .line 52
-    iget-object p0, p0, LF3/l;->a:LE3/b;
+    iget-object p0, p0, LF3/k;->a:LE3/b;
 
     .line 53
     .line 54
@@ -259,7 +259,7 @@
     move-result-object p1
 
     .line 115
-    invoke-static {p1, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 116
     .line 117
@@ -351,7 +351,7 @@
     throw p1
 .end method
 
-.method public static b(LF3/l;Landroidx/window/extensions/layout/WindowLayoutInfo;)LF3/k;
+.method public static b(LF3/k;Landroidx/window/extensions/layout/WindowLayoutInfo;)LF3/j;
     .locals 3
 
     .line 1
@@ -367,7 +367,7 @@
 
     .line 6
     .line 7
-    invoke-static {p1, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 8
     .line 9
@@ -431,7 +431,7 @@
 
     .line 38
     .line 39
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 40
     .line 41
@@ -440,7 +440,7 @@
 
     .line 43
     .line 44
-    invoke-static {p0, v1}, LH3/e;->a(LF3/l;Landroidx/window/extensions/layout/FoldingFeature;)LF3/c;
+    invoke-static {p0, v1}, LH3/e;->a(LF3/k;Landroidx/window/extensions/layout/FoldingFeature;)LF3/c;
 
     .line 45
     .line 46
@@ -469,11 +469,11 @@
 
     .line 56
     :cond_2
-    new-instance p0, LF3/k;
+    new-instance p0, LF3/j;
 
     .line 57
     .line 58
-    invoke-direct {p0, v0}, LF3/k;-><init>(Ljava/util/List;)V
+    invoke-direct {p0, v0}, LF3/j;-><init>(Ljava/util/List;)V
 
     .line 59
     .line 60
@@ -481,7 +481,7 @@
     return-object p0
 .end method
 
-.method public static c(Landroid/content/Context;Landroidx/window/extensions/layout/WindowLayoutInfo;)LF3/k;
+.method public static c(Landroid/content/Context;Landroidx/window/extensions/layout/WindowLayoutInfo;)LF3/j;
     .locals 7
 
     .line 1
@@ -501,7 +501,7 @@
 
     .line 8
     .line 9
-    sget v3, LF3/m;->a:I
+    sget v3, LF3/l;->a:I
 
     .line 10
     .line 11
@@ -544,7 +544,7 @@
     const/4 v1, 0x0
 
     .line 30
-    invoke-static {v1, v0}, Lv2/t0;->g(Landroid/view/View;Landroid/view/WindowInsets;)Lv2/t0;
+    invoke-static {v1, v0}, Lv2/r0;->g(Landroid/view/View;Landroid/view/WindowInsets;)Lv2/r0;
 
     .line 31
     .line 32
@@ -552,7 +552,7 @@
     move-result-object v0
 
     .line 34
-    new-instance v1, LF3/l;
+    new-instance v1, LF3/k;
 
     .line 35
     .line 36
@@ -576,7 +576,7 @@
 
     .line 45
     .line 46
-    invoke-static {p0, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 47
     .line 48
@@ -590,7 +590,7 @@
     .line 52
     .line 53
     .line 54
-    invoke-direct {v1, v2, v0}, LF3/l;-><init>(LE3/b;Lv2/t0;)V
+    invoke-direct {v1, v2, v0}, LF3/k;-><init>(LE3/b;Lv2/r0;)V
 
     .line 55
     .line 56
@@ -668,7 +668,7 @@
 
     .line 88
     .line 89
-    invoke-static {v0}, LF3/m;->a(Landroid/app/Activity;)LF3/l;
+    invoke-static {v0}, LF3/l;->a(Landroid/app/Activity;)LF3/k;
 
     .line 90
     .line 91
@@ -704,7 +704,7 @@
 
     .line 105
     .line 106
-    invoke-static {p0, v0}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 107
     .line 108
@@ -725,7 +725,7 @@
 
     .line 116
     .line 117
-    invoke-static {p0, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 118
     .line 119
@@ -764,7 +764,7 @@
     .line 136
     .line 137
     .line 138
-    new-instance v0, LF3/l;
+    new-instance v0, LF3/k;
 
     .line 139
     .line 140
@@ -780,11 +780,11 @@
 
     .line 145
     .line 146
-    new-instance v1, Lv2/i0;
+    new-instance v1, Lv2/g0;
 
     .line 147
     .line 148
-    invoke-direct {v1}, Lv2/i0;-><init>()V
+    invoke-direct {v1}, Lv2/g0;-><init>()V
 
     .line 149
     .line 150
@@ -797,11 +797,11 @@
 
     .line 153
     .line 154
-    new-instance v1, Lv2/h0;
+    new-instance v1, Lv2/f0;
 
     .line 155
     .line 156
-    invoke-direct {v1}, Lv2/h0;-><init>()V
+    invoke-direct {v1}, Lv2/f0;-><init>()V
 
     .line 157
     .line 158
@@ -814,11 +814,11 @@
 
     .line 161
     .line 162
-    new-instance v1, Lv2/g0;
+    new-instance v1, Lv2/e0;
 
     .line 163
     .line 164
-    invoke-direct {v1}, Lv2/g0;-><init>()V
+    invoke-direct {v1}, Lv2/e0;-><init>()V
 
     .line 165
     .line 166
@@ -827,17 +827,17 @@
 
     .line 168
     :cond_6
-    new-instance v1, Lv2/f0;
+    new-instance v1, Lv2/d0;
 
     .line 169
     .line 170
-    invoke-direct {v1}, Lv2/f0;-><init>()V
+    invoke-direct {v1}, Lv2/d0;-><init>()V
 
     .line 171
     .line 172
     .line 173
     :goto_2
-    invoke-virtual {v1}, Lv2/j0;->b()Lv2/t0;
+    invoke-virtual {v1}, Lv2/h0;->b()Lv2/r0;
 
     .line 174
     .line 175
@@ -849,7 +849,7 @@
 
     .line 178
     .line 179
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 180
     .line 181
@@ -863,7 +863,7 @@
     .line 185
     .line 186
     .line 187
-    invoke-direct {v0, v2, v1}, LF3/l;-><init>(LE3/b;Lv2/t0;)V
+    invoke-direct {v0, v2, v1}, LF3/k;-><init>(LE3/b;Lv2/r0;)V
 
     .line 188
     .line 189
@@ -872,7 +872,7 @@
 
     .line 191
     :goto_3
-    invoke-static {v1, p1}, LH3/e;->b(LF3/l;Landroidx/window/extensions/layout/WindowLayoutInfo;)LF3/k;
+    invoke-static {v1, p1}, LH3/e;->b(LF3/k;Landroidx/window/extensions/layout/WindowLayoutInfo;)LF3/j;
 
     .line 192
     .line 193
@@ -936,7 +936,7 @@
 
     .line 222
     .line 223
-    invoke-static {v0, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 224
     .line 225
@@ -1002,7 +1002,7 @@
 
     .line 256
     .line 257
-    sget v0, LF3/m;->a:I
+    sget v0, LF3/l;->a:I
 
     .line 258
     .line 259
@@ -1010,7 +1010,7 @@
 
     .line 260
     .line 261
-    invoke-static {p0}, LF3/m;->a(Landroid/app/Activity;)LF3/l;
+    invoke-static {p0}, LF3/l;->a(Landroid/app/Activity;)LF3/k;
 
     .line 262
     .line 263
@@ -1018,7 +1018,7 @@
     move-result-object p0
 
     .line 265
-    invoke-static {p0, p1}, LH3/e;->b(LF3/l;Landroidx/window/extensions/layout/WindowLayoutInfo;)LF3/k;
+    invoke-static {p0, p1}, LH3/e;->b(LF3/k;Landroidx/window/extensions/layout/WindowLayoutInfo;)LF3/j;
 
     .line 266
     .line 267

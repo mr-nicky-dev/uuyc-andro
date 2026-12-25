@@ -4,7 +4,7 @@ import android.os.Binder;
 import android.os.IBinder;
 import android.os.IInterface;
 import android.os.Parcel;
-import p102h.a;
+import p105h.a;
 
 /* JADX INFO: loaded from: classes2.dex */
 @a
@@ -18,11 +18,11 @@ public interface IDeviceIdService extends IInterface {
 
             /* JADX INFO: renamed from: a, reason: collision with root package name */
             @a
-            private IBinder f30305a;
+            private IBinder f29523a;
 
             @a
             public Proxy(IBinder iBinder) {
-                this.f30305a = iBinder;
+                this.f29523a = iBinder;
             }
 
             @Override // android.os.IInterface
@@ -56,7 +56,7 @@ public interface IDeviceIdService extends IInterface {
 
         @Override // android.os.Binder
         @a
-        public native boolean onTransact(int i10, Parcel parcel, Parcel parcel2, int i11);
+        public native boolean onTransact(int i7, Parcel parcel, Parcel parcel2, int i10);
     }
 
     @a

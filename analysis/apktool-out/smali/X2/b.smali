@@ -1,6 +1,6 @@
 .class public final LX2/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroidx/lifecycle/a0;
@@ -42,11 +42,11 @@
     .line 4
     .line 5
     .line 6
-    new-instance p1, La3/q;
+    new-instance p1, La3/p;
 
     .line 7
     .line 8
-    invoke-direct {p1}, La3/q;-><init>()V
+    invoke-direct {p1}, La3/p;-><init>()V
 
     .line 9
     .line 10

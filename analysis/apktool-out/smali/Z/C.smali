@@ -1,19 +1,19 @@
 .class public final LZ/C;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements LPe/a;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:La0/i0;
+.field public final synthetic b:La0/h0;
 
 
 # direct methods
-.method public synthetic constructor <init>(La0/i0;I)V
+.method public synthetic constructor <init>(La0/h0;I)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, LZ/C;->b:La0/i0;
+    iput-object p1, p0, LZ/C;->b:La0/h0;
 
     .line 4
     .line 5
@@ -48,11 +48,11 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, LZ/C;->b:La0/i0;
+    iget-object v0, p0, LZ/C;->b:La0/h0;
 
     .line 7
     .line 8
-    invoke-virtual {v0}, La0/i0;->f()La0/e0;
+    invoke-virtual {v0}, La0/h0;->f()La0/d0;
 
     .line 9
     .line 10
@@ -64,11 +64,11 @@
 
     .line 13
     :pswitch_0
-    iget-object v0, p0, LZ/C;->b:La0/i0;
+    iget-object v0, p0, LZ/C;->b:La0/h0;
 
     .line 14
     .line 15
-    iget-object v0, v0, La0/i0;->d:LF0/b0;
+    iget-object v0, v0, La0/h0;->d:LF0/b0;
 
     .line 16
     .line 17

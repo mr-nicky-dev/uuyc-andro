@@ -1,6 +1,6 @@
 .class public final Lp6/c;
-.super LY4/b;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lio/sentry/config/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -32,7 +32,7 @@
 
 
 # virtual methods
-.method public final G(Lcom/google/android/material/floatingactionbutton/FloatingActionButton;)V
+.method public final D(Lcom/google/android/material/floatingactionbutton/FloatingActionButton;)V
     .locals 2
 
     .line 1

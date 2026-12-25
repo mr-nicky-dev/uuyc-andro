@@ -1,6 +1,6 @@
 .class public Landroidx/leanback/app/BrandedSupportFragment;
 .super Landroidx/fragment/app/Fragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -37,7 +37,7 @@
 
 
 # virtual methods
-.method public final h(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)V
+.method public final g(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)V
     .locals 3
 
     .line 1
@@ -133,7 +133,7 @@
     move-result-object p1
 
     .line 47
-    invoke-virtual {p0, p1}, Landroidx/leanback/app/BrandedSupportFragment;->i(Landroid/view/View;)V
+    invoke-virtual {p0, p1}, Landroidx/leanback/app/BrandedSupportFragment;->h(Landroid/view/View;)V
 
     .line 48
     .line 49
@@ -145,7 +145,7 @@
     const/4 p1, 0x0
 
     .line 52
-    invoke-virtual {p0, p1}, Landroidx/leanback/app/BrandedSupportFragment;->i(Landroid/view/View;)V
+    invoke-virtual {p0, p1}, Landroidx/leanback/app/BrandedSupportFragment;->h(Landroid/view/View;)V
 
     .line 53
     .line 54
@@ -153,7 +153,7 @@
     return-void
 .end method
 
-.method public final i(Landroid/view/View;)V
+.method public final h(Landroid/view/View;)V
     .locals 2
 
     .line 1
@@ -279,7 +279,7 @@
     return-void
 .end method
 
-.method public final k(I)V
+.method public final j(I)V
     .locals 2
 
     .line 1
@@ -384,7 +384,7 @@
     const/4 p1, 0x1
 
     .line 48
-    invoke-virtual {p0, p1}, Landroidx/leanback/app/BrandedSupportFragment;->l(Z)V
+    invoke-virtual {p0, p1}, Landroidx/leanback/app/BrandedSupportFragment;->k(Z)V
 
     .line 49
     .line 50
@@ -392,7 +392,7 @@
     return-void
 .end method
 
-.method public final l(Z)V
+.method public final k(Z)V
     .locals 1
 
     .line 1
@@ -606,7 +606,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {p0, v0}, Landroidx/leanback/app/BrandedSupportFragment;->l(Z)V
+    invoke-virtual {p0, v0}, Landroidx/leanback/app/BrandedSupportFragment;->k(Z)V
 
     .line 11
     .line 12

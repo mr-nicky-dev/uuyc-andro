@@ -1,62 +1,42 @@
 package Q1;
 
-import X0.v;
-import android.graphics.Rect;
-import android.view.View;
-import android.view.ViewParent;
-import androidx.compose.ui.viewinterop.ViewFactoryHolder;
-import p236q1.AbstractC2284f;
-import p236q1.C2297t;
-import p236q1.H;
+import Ae.C;
+import F0.C0465b;
+import F0.C0495q;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class j {
+public final class j extends Qe.l implements Pe.f {
 
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final p109h8.h f11529a = new p109h8.h(9);
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final /* synthetic */ Pe.d f11547b;
 
-    public static final boolean a(View view, View view2) {
-        for (ViewParent parent = view2.getParent(); parent != null; parent = parent.getParent()) {
-            if (parent == view.getParent()) {
-                return true;
-            }
-        }
-        return false;
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final /* synthetic */ S0.p f11548c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ Pe.d f11549d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ int f11550e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final /* synthetic */ int f11551f;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public j(Pe.d dVar, S0.p pVar, Pe.d dVar2, int i7, int i10) {
+        super(2);
+        this.f11547b = dVar;
+        this.f11548c = pVar;
+        this.f11549d = dVar2;
+        this.f11550e = i7;
+        this.f11551f = i10;
     }
 
-    public static final Rect b(X0.i iVar, View view, View view2) {
-        int[] iArr = new int[2];
-        view.getLocationOnScreen(iArr);
-        int[] iArr2 = new int[2];
-        view2.getLocationOnScreen(iArr2);
-        v vVarG = X0.f.g(((X0.l) iVar).f15185c);
-        Y0.c cVarJ = vVarG != null ? X0.f.j(vVarG) : null;
-        if (cVarJ == null) {
-            return null;
-        }
-        int i10 = (int) cVarJ.f15893a;
-        int i11 = iArr[0];
-        int i12 = iArr2[0];
-        int i13 = (int) cVarJ.f15894b;
-        int i14 = iArr[1];
-        int i15 = iArr2[1];
-        return new Rect((i10 + i11) - i12, (i13 + i14) - i15, (((int) cVarJ.f15895c) + i11) - i12, (((int) cVarJ.f15896d) + i14) - i15);
-    }
-
-    public static final View c(S0.o oVar) {
-        ViewFactoryHolder viewFactoryHolder = AbstractC2284f.v(oVar.f12600a).f43194n;
-        View interopView = viewFactoryHolder != null ? viewFactoryHolder.getInteropView() : null;
-        if (interopView != null) {
-            return interopView;
-        }
-        throw new IllegalStateException("Could not fetch interop view");
-    }
-
-    public static final void d(ViewFactoryHolder viewFactoryHolder, H h5) {
-        long jQ = ((C2297t) h5.f43173E.f36682d).Q(0L);
-        int iRound = Math.round(Float.intBitsToFloat((int) (jQ >> 32)));
-        int iRound2 = Math.round(Float.intBitsToFloat((int) (jQ & 4294967295L)));
-        viewFactoryHolder.layout(iRound, iRound2, viewFactoryHolder.getMeasuredWidth() + iRound, viewFactoryHolder.getMeasuredHeight() + iRound2);
+    @Override // Pe.f
+    public final Object invoke(Object obj, Object obj2) {
+        ((Number) obj2).intValue();
+        androidx.compose.ui.viewinterop.a.a(this.f11547b, this.f11548c, this.f11549d, (C0495q) obj, C0465b.t(this.f11550e | 1), this.f11551f);
+        return C.f1672a;
     }
 }

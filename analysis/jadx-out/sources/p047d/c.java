@@ -1,29 +1,29 @@
 package p047d;
 
-import Ne.a;
-import Oe.l;
-import p357ye.A;
+import Ae.C;
+import Pe.a;
+import Qe.l;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c extends l implements a {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ e f32347b;
+    public final /* synthetic */ e f31567b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ boolean f32348c;
+    public final /* synthetic */ boolean f31568c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public c(e eVar, boolean z) {
         super(0);
-        this.f32347b = eVar;
-        this.f32348c = z;
+        this.f31567b = eVar;
+        this.f31568c = z;
     }
 
-    @Override // Ne.a
+    @Override // Pe.a
     public final Object invoke() {
-        this.f32347b.e(this.f32348c);
-        return A.f48718a;
+        this.f31567b.e(this.f31568c);
+        return C.f1672a;
     }
 }

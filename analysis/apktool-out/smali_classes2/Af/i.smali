@@ -1,115 +1,152 @@
 .class public final LAf/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lwf/b;
+.implements Ljava/lang/Iterable;
+.implements LRe/a;
 
 
-# static fields
-.field public static final a:LAf/i;
+# instance fields
+.field public final synthetic a:I
 
-.field public static final b:LAf/a0;
+.field public final b:Ljava/lang/Object;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
+    .locals 0
 
     .line 1
-    new-instance v0, LAf/i;
+    iput p1, p0, LAf/i;->a:I
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, LAf/i;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, LAf/i;->a:LAf/i;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    new-instance v0, LAf/a0;
-
-    .line 9
-    .line 10
-    const-string v1, "kotlin.Byte"
-
-    .line 11
-    .line 12
-    sget-object v2, Lyf/e;->c:Lyf/e;
-
-    .line 13
-    .line 14
-    invoke-direct {v0, v1, v2}, LAf/a0;-><init>(Ljava/lang/String;Lyf/f;)V
-
-    .line 15
-    .line 16
-    .line 17
-    sput-object v0, LAf/i;->b:LAf/a0;
-
-    .line 18
-    .line 19
     return-void
 .end method
 
 
 # virtual methods
-.method public final deserialize(Lzf/c;)Ljava/lang/Object;
-    .locals 0
+.method public final iterator()Ljava/util/Iterator;
+    .locals 2
 
     .line 1
-    invoke-interface {p1}, Lzf/c;->z()B
+    iget v0, p0, LAf/i;->a:I
 
     .line 2
     .line 3
-    .line 4
-    move-result p1
-
-    .line 5
-    invoke-static {p1}, Ljava/lang/Byte;->valueOf(B)Ljava/lang/Byte;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p1
-
-    .line 9
-    return-object p1
-.end method
-
-.method public final getDescriptor()Lyf/g;
-    .locals 1
-
-    .line 1
-    sget-object v0, LAf/i;->b:LAf/a0;
-
-    .line 2
-    .line 3
-    return-object v0
-.end method
-
-.method public final serialize(Lzf/d;Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    check-cast p2, Ljava/lang/Number;
-
-    .line 2
-    .line 3
-    invoke-virtual {p2}, Ljava/lang/Number;->byteValue()B
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    move-result p2
+    iget-object v0, p0, LAf/i;->b:Ljava/lang/Object;
 
     .line 7
-    invoke-interface {p1, p2}, Lzf/d;->k(B)V
-
     .line 8
+    check-cast v0, LZe/c;
+
     .line 9
     .line 10
-    return-void
+    new-instance v1, LZe/b;
+
+    .line 11
+    .line 12
+    invoke-direct {v1, v0}, LZe/b;-><init>(LZe/c;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-object v1
+
+    .line 16
+    :pswitch_0
+    new-instance v0, LBe/x;
+
+    .line 17
+    .line 18
+    iget-object v1, p0, LAf/i;->b:Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    check-cast v1, LPe/a;
+
+    .line 21
+    .line 22
+    invoke-interface {v1}, LPe/a;->invoke()Ljava/lang/Object;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v1
+
+    .line 26
+    check-cast v1, Ljava/util/Iterator;
+
+    .line 27
+    .line 28
+    invoke-direct {v0, v1}, LBe/x;-><init>(Ljava/util/Iterator;)V
+
+    .line 29
+    .line 30
+    .line 31
+    return-object v0
+
+    .line 32
+    :pswitch_1
+    iget-object v0, p0, LAf/i;->b:Ljava/lang/Object;
+
+    .line 33
+    .line 34
+    check-cast v0, [Ljava/lang/Object;
+
+    .line 35
+    .line 36
+    invoke-static {v0}, LQe/k;->i([Ljava/lang/Object;)LAe/t;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object v0
+
+    .line 40
+    return-object v0
+
+    .line 41
+    :pswitch_2
+    new-instance v0, LAe/t;
+
+    .line 42
+    .line 43
+    iget-object v1, p0, LAf/i;->b:Ljava/lang/Object;
+
+    .line 44
+    .line 45
+    check-cast v1, LCf/u;
+
+    .line 46
+    .line 47
+    invoke-direct {v0, v1}, LAe/t;-><init>(LCf/u;)V
+
+    .line 48
+    .line 49
+    .line 50
+    return-object v0
+
+    .line 51
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,13 +1,13 @@
 .class public interface abstract Lq1/x;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lq1/l;
 
 
 # virtual methods
-.method public abstract b(Lo1/S;Lo1/O;J)Lo1/Q;
+.method public abstract a(Lo1/S;Lo1/O;J)Lo1/Q;
 .end method
 
 .method public b0(Lq1/P;Lo1/O;I)I
@@ -65,7 +65,7 @@
     .line 24
     .line 25
     .line 26
-    invoke-interface {p0, v1, v0, p2, p3}, Lq1/x;->b(Lo1/S;Lo1/O;J)Lo1/Q;
+    invoke-interface {p0, v1, v0, p2, p3}, Lq1/x;->a(Lo1/S;Lo1/O;J)Lo1/Q;
 
     .line 27
     .line 28
@@ -84,7 +84,7 @@
     return p1
 .end method
 
-.method public g(Lq1/P;Lo1/O;I)I
+.method public h(Lq1/P;Lo1/O;I)I
     .locals 4
 
     .line 1
@@ -140,7 +140,7 @@
     .line 25
     .line 26
     .line 27
-    invoke-interface {p0, v1, v0, p2, p3}, Lq1/x;->b(Lo1/S;Lo1/O;J)Lo1/Q;
+    invoke-interface {p0, v1, v0, p2, p3}, Lq1/x;->a(Lo1/S;Lo1/O;J)Lo1/Q;
 
     .line 28
     .line 29
@@ -214,7 +214,7 @@
     .line 24
     .line 25
     .line 26
-    invoke-interface {p0, v1, v0, p2, p3}, Lq1/x;->b(Lo1/S;Lo1/O;J)Lo1/Q;
+    invoke-interface {p0, v1, v0, p2, p3}, Lq1/x;->a(Lo1/S;Lo1/O;J)Lo1/Q;
 
     .line 27
     .line 28
@@ -233,7 +233,7 @@
     return p1
 .end method
 
-.method public w(Lq1/P;Lo1/O;I)I
+.method public y(Lq1/P;Lo1/O;I)I
     .locals 4
 
     .line 1
@@ -289,7 +289,7 @@
     .line 25
     .line 26
     .line 27
-    invoke-interface {p0, v1, v0, p2, p3}, Lq1/x;->b(Lo1/S;Lo1/O;J)Lo1/Q;
+    invoke-interface {p0, v1, v0, p2, p3}, Lq1/x;->a(Lo1/S;Lo1/O;J)Lo1/Q;
 
     .line 28
     .line 29

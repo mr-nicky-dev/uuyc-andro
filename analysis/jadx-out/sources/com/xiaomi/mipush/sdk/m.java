@@ -5,15 +5,15 @@ import android.content.Context;
 import android.text.TextUtils;
 import com.xiaomi.push.bj;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class m {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static int f30989a = -1;
+    private static int f30206a = -1;
 
     public static ac a(Context context) {
-        if (m241a(context)) {
+        if (m240a(context)) {
             return ac.HUAWEI;
         }
         if (c(context)) {
@@ -27,22 +27,22 @@ public class m {
         Object objA2 = bj.a("com.google.android.gms.common.ConnectionResult", "SUCCESS");
         if (objA2 == null || !(objA2 instanceof Integer)) {
             com.xiaomi.channel.commonutils.logger.b.c("google service is not avaliable");
-            f30989a = 0;
+            f30206a = 0;
             return false;
         }
         int iIntValue = ((Integer) Integer.class.cast(objA2)).intValue();
         if (objA != null) {
             if (objA instanceof Integer) {
-                f30989a = ((Integer) Integer.class.cast(objA)).intValue() == iIntValue ? 1 : 0;
+                f30206a = ((Integer) Integer.class.cast(objA)).intValue() == iIntValue ? 1 : 0;
             } else {
-                f30989a = 0;
+                f30206a = 0;
                 com.xiaomi.channel.commonutils.logger.b.c("google service is not avaliable");
             }
         }
         StringBuilder sb2 = new StringBuilder("is google service can be used");
-        sb2.append(f30989a > 0);
+        sb2.append(f30206a > 0);
         com.xiaomi.channel.commonutils.logger.b.c(sb2.toString());
-        return f30989a > 0;
+        return f30206a > 0;
     }
 
     public static boolean c(Context context) {
@@ -60,7 +60,7 @@ public class m {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m241a(Context context) {
+    public static boolean m240a(Context context) {
         try {
             return context.getPackageManager().getServiceInfo(new ComponentName("com.huawei.hwid", "com.huawei.hms.core.service.HMSCoreService"), 128) != null && a();
         } catch (Throwable unused) {

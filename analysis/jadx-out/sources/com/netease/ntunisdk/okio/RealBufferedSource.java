@@ -8,7 +8,7 @@ import java.nio.ByteBuffer;
 import java.nio.charset.Charset;
 import javax.annotation.Nullable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class RealBufferedSource implements BufferedSource {
     public final Buffer buffer = new Buffer();
@@ -90,15 +90,15 @@ final class RealBufferedSource implements BufferedSource {
             }
 
             @Override // java.io.InputStream
-            public int read(byte[] bArr, int i10, int i11) throws IOException {
+            public int read(byte[] bArr, int i7, int i10) throws IOException {
                 if (!RealBufferedSource.this.closed) {
-                    Util.checkOffsetAndCount(bArr.length, i10, i11);
+                    Util.checkOffsetAndCount(bArr.length, i7, i10);
                     RealBufferedSource realBufferedSource = RealBufferedSource.this;
                     Buffer buffer = realBufferedSource.buffer;
                     if (buffer.size == 0 && realBufferedSource.source.read(buffer, 8192L) == -1) {
                         return -1;
                     }
-                    return RealBufferedSource.this.buffer.read(bArr, i10, i11);
+                    return RealBufferedSource.this.buffer.read(bArr, i7, i10);
                 }
                 throw new IOException("closed");
             }
@@ -176,20 +176,20 @@ final class RealBufferedSource implements BufferedSource {
     @Override // com.netease.ntunisdk.okio.BufferedSource
     public long readDecimalLong() throws IOException {
         require(1L);
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
-            int i11 = i10 + 1;
-            if (!request(i11)) {
+            int i10 = i7 + 1;
+            if (!request(i10)) {
                 break;
             }
-            byte b4 = this.buffer.getByte(i10);
-            if ((b4 < 48 || b4 > 57) && !(i10 == 0 && b4 == 45)) {
-                if (i10 != 0) {
+            byte b4 = this.buffer.getByte(i7);
+            if ((b4 < 48 || b4 > 57) && !(i7 == 0 && b4 == 45)) {
+                if (i7 != 0) {
                     break;
                 }
                 throw new NumberFormatException(String.format("Expected leading [0-9] or '-' character but was %#x", Byte.valueOf(b4)));
             }
-            i10 = i11;
+            i7 = i10;
         }
         return this.buffer.readDecimalLong();
     }
@@ -200,18 +200,18 @@ final class RealBufferedSource implements BufferedSource {
             require(bArr.length);
             this.buffer.readFully(bArr);
         } catch (EOFException e5) {
-            int i10 = 0;
+            int i7 = 0;
             while (true) {
                 Buffer buffer = this.buffer;
                 long j = buffer.size;
                 if (j <= 0) {
                     throw e5;
                 }
-                int i11 = buffer.read(bArr, i10, (int) j);
-                if (i11 == -1) {
+                int i10 = buffer.read(bArr, i7, (int) j);
+                if (i10 == -1) {
                     throw new AssertionError();
                 }
-                i10 += i11;
+                i7 += i10;
             }
         }
     }
@@ -219,20 +219,20 @@ final class RealBufferedSource implements BufferedSource {
     @Override // com.netease.ntunisdk.okio.BufferedSource
     public long readHexadecimalUnsignedLong() throws IOException {
         require(1L);
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
-            int i11 = i10 + 1;
-            if (!request(i11)) {
+            int i10 = i7 + 1;
+            if (!request(i10)) {
                 break;
             }
-            byte b4 = this.buffer.getByte(i10);
+            byte b4 = this.buffer.getByte(i7);
             if ((b4 < 48 || b4 > 57) && ((b4 < 97 || b4 > 102) && (b4 < 65 || b4 > 70))) {
-                if (i10 != 0) {
+                if (i7 != 0) {
                     break;
                 }
                 throw new NumberFormatException(String.format("Expected leading [0-9a-fA-F] character but was %#x", Byte.valueOf(b4)));
             }
-            i10 = i11;
+            i7 = i10;
         }
         return this.buffer.readHexadecimalUnsignedLong();
     }
@@ -414,16 +414,16 @@ final class RealBufferedSource implements BufferedSource {
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSource
-    public boolean rangeEquals(long j, ByteString byteString, int i10, int i11) throws IOException {
+    public boolean rangeEquals(long j, ByteString byteString, int i7, int i10) throws IOException {
         if (this.closed) {
             throw new IllegalStateException("closed");
         }
-        if (j < 0 || i10 < 0 || i11 < 0 || byteString.size() - i10 < i11) {
+        if (j < 0 || i7 < 0 || i10 < 0 || byteString.size() - i7 < i10) {
             return false;
         }
-        for (int i12 = 0; i12 < i11; i12++) {
-            long j10 = ((long) i12) + j;
-            if (!request(1 + j10) || this.buffer.getByte(j10) != byteString.getByte(i10 + i12)) {
+        for (int i11 = 0; i11 < i10; i11++) {
+            long j10 = ((long) i11) + j;
+            if (!request(1 + j10) || this.buffer.getByte(j10) != byteString.getByte(i7 + i11)) {
                 return false;
             }
         }
@@ -523,14 +523,14 @@ final class RealBufferedSource implements BufferedSource {
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSource
-    public int read(byte[] bArr, int i10, int i11) throws IOException {
-        long j = i11;
-        Util.checkOffsetAndCount(bArr.length, i10, j);
+    public int read(byte[] bArr, int i7, int i10) throws IOException {
+        long j = i10;
+        Util.checkOffsetAndCount(bArr.length, i7, j);
         Buffer buffer = this.buffer;
         if (buffer.size == 0 && this.source.read(buffer, 8192L) == -1) {
             return -1;
         }
-        return this.buffer.read(bArr, i10, (int) Math.min(j, this.buffer.size));
+        return this.buffer.read(bArr, i7, (int) Math.min(j, this.buffer.size));
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSource

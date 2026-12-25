@@ -1,8 +1,8 @@
 package p175m0;
 
 import N1.m;
-import Ne.d;
-import X.AbstractC0903m;
+import Pe.d;
+import X.AbstractC0931m;
 import X.y;
 import java.util.List;
 import java.util.Map;
@@ -10,63 +10,63 @@ import p204o1.Q;
 import p204o1.S;
 import p204o1.p0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C implements S {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final C2229y f41360a;
+    public final C2205y f41177a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final p0 f41361b;
+    public final p0 f41178b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final A f41362c;
+    public final A f41179c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final y f41363d;
+    public final y f41180d;
 
-    public C(C2229y c2229y, p0 p0Var) {
-        this.f41360a = c2229y;
-        this.f41361b = p0Var;
-        this.f41362c = (A) c2229y.f41508b.invoke();
-        AbstractC0903m.a();
-        this.f41363d = new y();
+    public C(C2205y c2205y, p0 p0Var) {
+        this.f41177a = c2205y;
+        this.f41178b = p0Var;
+        this.f41179c = (A) c2205y.f41325b.invoke();
+        AbstractC0931m.a();
+        this.f41180d = new y();
+    }
+
+    @Override // p204o1.S
+    public final Q A(int i7, int i10, Map map, d dVar, d dVar2) {
+        return this.f41178b.A(i7, i10, map, dVar, dVar2);
     }
 
     @Override // N1.c
     public final float B0(long j) {
-        return this.f41361b.B0(j);
+        return this.f41178b.B0(j);
     }
 
     @Override // p204o1.S
-    public final Q F(int i10, int i11, Map map, d dVar) {
-        return this.f41361b.F(i10, i11, map, dVar);
+    public final Q I(int i7, int i10, Map map, d dVar) {
+        return this.f41178b.I(i7, i10, map, dVar);
     }
 
     @Override // N1.c
-    public final long L(int i10) {
-        return this.f41361b.L(i10);
+    public final long N(int i7) {
+        return this.f41178b.N(i7);
     }
 
     @Override // N1.c
-    public final long N(float f10) {
-        return this.f41361b.N(f10);
+    public final long P(float f10) {
+        return this.f41178b.P(f10);
     }
 
     @Override // N1.c
-    public final float T(int i10) {
-        return this.f41361b.T(i10);
+    public final float V(int i7) {
+        return this.f41178b.V(i7);
     }
 
     @Override // N1.c
-    public final float W(float f10) {
-        return this.f41361b.W(f10);
-    }
-
-    @Override // p204o1.S
-    public final Q Y(int i10, int i11, Map map, d dVar, d dVar2) {
-        return this.f41361b.Y(i10, i11, map, dVar, dVar2);
+    public final float Y(float f10) {
+        return this.f41178b.Y(f10);
     }
 
     /* JADX WARN: Type inference fix 'apply assigned field type' failed
@@ -79,71 +79,71 @@ public final class C implements S {
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
-    public final List a(int i10) {
-        y yVar = this.f41363d;
-        List list = (List) yVar.b(i10);
+    public final List a(int i7) {
+        y yVar = this.f41180d;
+        List list = (List) yVar.b(i7);
         if (list != null) {
             return list;
         }
-        A a10 = this.f41362c;
-        Object objB = a10.b(i10);
-        List listO = this.f41361b.o(this.f41360a.a(i10, objB, a10.c(i10)), objB);
-        yVar.i(i10, listO);
-        return listO;
+        A a10 = this.f41179c;
+        Object objB = a10.b(i7);
+        List listS = this.f41178b.s(this.f41177a.a(i7, objB, a10.c(i7)), objB);
+        yVar.i(i7, listS);
+        return listS;
     }
 
     @Override // N1.c
     public final float c0() {
-        return this.f41361b.c0();
+        return this.f41178b.c0();
     }
 
-    @Override // p204o1.InterfaceC2253t
+    @Override // p204o1.InterfaceC2279t
     public final boolean f0() {
-        return this.f41361b.f0();
+        return this.f41178b.f0();
     }
 
     @Override // N1.c
     public final float g0(float f10) {
-        return this.f41361b.g0(f10);
+        return this.f41178b.g0(f10);
     }
 
     @Override // N1.c
     public final float getDensity() {
-        return this.f41361b.getDensity();
+        return this.f41178b.getDensity();
     }
 
-    @Override // p204o1.InterfaceC2253t
+    @Override // p204o1.InterfaceC2279t
     public final m getLayoutDirection() {
-        return this.f41361b.getLayoutDirection();
-    }
-
-    @Override // N1.c
-    public final long m(float f10) {
-        return this.f41361b.m(f10);
+        return this.f41178b.getLayoutDirection();
     }
 
     @Override // N1.c
     public final int m0(long j) {
-        return this.f41361b.m0(j);
+        return this.f41178b.m0(j);
     }
 
     @Override // N1.c
-    public final long n(long j) {
-        return this.f41361b.n(j);
+    public final long o(float f10) {
+        return this.f41178b.o(f10);
+    }
+
+    @Override // N1.c
+    public final long p(long j) {
+        return this.f41178b.p(j);
     }
 
     @Override // N1.c
     public final int r0(float f10) {
-        return this.f41361b.r0(f10);
+        return this.f41178b.r0(f10);
     }
 
     @Override // N1.c
     public final long w0(long j) {
-        return this.f41361b.w0(j);
+        return this.f41178b.w0(j);
     }
 
     @Override // N1.c
-    public final float x(long j) {
-        return this.f41361b.x(j);
+    public final float z(long j) {
+        return this.f41178b.z(j);
     }
 }

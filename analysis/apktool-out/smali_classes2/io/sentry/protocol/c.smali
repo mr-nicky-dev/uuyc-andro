@@ -1,6 +1,6 @@
 .class public Lio/sentry/protocol/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/A0;
@@ -155,7 +155,7 @@
     .line 23
     iget-object v2, v1, Lio/sentry/protocol/a;->h:Ljava/util/AbstractMap;
 
-    invoke-static {v2}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v2}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v2
 
@@ -198,7 +198,7 @@
     .line 31
     iget-object v1, v1, Lio/sentry/protocol/a;->n:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v1}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v1}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v1
 
@@ -248,7 +248,7 @@
     .line 38
     iget-object v1, v1, Lio/sentry/protocol/b;->c:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v1}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v1}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v1
 
@@ -485,7 +485,7 @@
     .line 79
     iget-object v1, v1, Lio/sentry/protocol/f;->I:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v1}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v1}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v1
 
@@ -555,7 +555,7 @@
     .line 90
     iget-object v1, v1, Lio/sentry/protocol/m;->g:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v1}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v1}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v1
 
@@ -610,7 +610,7 @@
     .line 98
     iget-object v1, v1, Lio/sentry/protocol/v;->d:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v1}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v1}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v1
 
@@ -680,7 +680,7 @@
     .line 109
     iget-object v1, v1, Lio/sentry/protocol/g;->g:Ljava/util/AbstractMap;
 
-    invoke-static {v1}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v1}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v1
 
@@ -765,7 +765,7 @@
     .line 123
     iget-object v1, v1, Lio/sentry/protocol/i;->j:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v1}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v1}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v1
 
@@ -840,7 +840,7 @@
     iget-object v1, v1, Lio/sentry/e1;->b:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 132
-    invoke-static {v1}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v1}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v1
 
@@ -889,7 +889,7 @@
     .line 139
     iget-object v2, v1, Lio/sentry/protocol/p;->b:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v2}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v2}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v2
 
@@ -898,7 +898,7 @@
     .line 140
     iget-object v2, v1, Lio/sentry/protocol/p;->f:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v2}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v2}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v2
 
@@ -958,7 +958,7 @@
     .line 149
     iget-object v1, v1, Lio/sentry/protocol/B;->b:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v1}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v1}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v1
 
@@ -1539,11 +1539,11 @@
     .locals 3
 
     .line 1
-    check-cast p1, LA0/w;
+    check-cast p1, Lt8/a;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, LA0/w;->b()LA0/w;
+    invoke-virtual {p1}, Lt8/a;->h()Lt8/a;
 
     .line 4
     .line 5
@@ -1615,12 +1615,12 @@
 
     .line 38
     .line 39
-    invoke-virtual {p1, v1}, LA0/w;->f(Ljava/lang/String;)LA0/w;
+    invoke-virtual {p1, v1}, Lt8/a;->q(Ljava/lang/String;)Lt8/a;
 
     .line 40
     .line 41
     .line 42
-    invoke-virtual {p1, p2, v2}, LA0/w;->m(Lio/sentry/S;Ljava/lang/Object;)LA0/w;
+    invoke-virtual {p1, p2, v2}, Lt8/a;->w(Lio/sentry/S;Ljava/lang/Object;)Lt8/a;
 
     .line 43
     .line 44
@@ -1629,7 +1629,7 @@
 
     .line 46
     :cond_1
-    invoke-virtual {p1}, LA0/w;->c()LA0/w;
+    invoke-virtual {p1}, Lt8/a;->k()Lt8/a;
 
     .line 47
     .line 48
@@ -1645,7 +1645,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5

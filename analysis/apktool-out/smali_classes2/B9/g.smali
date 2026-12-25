@@ -1,19 +1,19 @@
-.class public final synthetic LB9/g;
+.class public final LB9/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements LF0/G;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/remote/app/ui/fragment/screen/SKAddFragment;
+.field public final synthetic b:Lbe/a;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/remote/app/ui/fragment/screen/SKAddFragment;I)V
+.method public synthetic constructor <init>(Lbe/a;I)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, LB9/g;->b:Lcom/remote/app/ui/fragment/screen/SKAddFragment;
+    iput-object p1, p0, LB9/g;->b:Lbe/a;
 
     .line 4
     .line 5
@@ -35,227 +35,438 @@
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 4
+.method public final a()V
+    .locals 1
 
     .line 1
     iget v0, p0, LB9/g;->a:I
 
     .line 2
     .line 3
-    sget-object v1, Lye/A;->a:Lye/A;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    iget-object v2, p0, LB9/g;->b:Lcom/remote/app/ui/fragment/screen/SKAddFragment;
-
     .line 6
-    .line 7
-    packed-switch v0, :pswitch_data_0
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
 
+    .line 7
     .line 8
+    invoke-virtual {v0}, Lbe/a;->g()V
+
     .line 9
     .line 10
-    sget-object v0, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->k:Lio/sentry/hints/i;
-
     .line 11
+    return-void
+
     .line 12
-    sget-object v0, Lda/h;->a:LBf/s;
+    :pswitch_0
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
 
     .line 13
     .line 14
-    invoke-virtual {v2}, Landroidx/fragment/app/Fragment;->getArguments()Landroid/os/Bundle;
+    invoke-virtual {v0}, Lbe/a;->g()V
 
     .line 15
     .line 16
     .line 17
-    move-result-object v0
+    return-void
 
     .line 18
-    const/4 v1, 0x0
+    :pswitch_1
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
 
     .line 19
-    if-eqz v0, :cond_0
-
     .line 20
-    .line 21
-    const-string v2, "arg_key_replace"
+    invoke-virtual {v0}, Lbe/a;->g()V
 
+    .line 21
     .line 22
     .line 23
-    invoke-virtual {v0, v2}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
+    return-void
 
     .line 24
+    :pswitch_2
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
     .line 25
     .line 26
-    move-result-object v0
+    invoke-virtual {v0}, Lbe/a;->g()V
 
     .line 27
-    goto :goto_0
-
     .line 28
-    :cond_0
-    move-object v0, v1
-
     .line 29
-    :goto_0
-    if-nez v0, :cond_1
+    return-void
 
     .line 30
+    :pswitch_3
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
     .line 31
-    const-string v0, ""
-
     .line 32
-    .line 33
-    :cond_1
-    :try_start_0
-    invoke-virtual {v0}, Ljava/lang/String;->length()I
+    invoke-virtual {v0}, Lbe/a;->g()V
 
+    .line 33
     .line 34
     .line 35
+    return-void
+
     .line 36
-    move-result v2
+    :pswitch_4
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
 
     .line 37
-    if-nez v2, :cond_2
-
     .line 38
+    invoke-virtual {v0}, Lbe/a;->g()V
+
     .line 39
-    goto :goto_1
-
     .line 40
-    :cond_2
-    sget-object v2, Lda/h;->a:LBf/s;
-
     .line 41
+    return-void
+
     .line 42
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    :pswitch_5
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
 
     .line 43
     .line 44
-    .line 45
-    sget-object v3, LUc/c;->Companion:LUc/b;
+    invoke-virtual {v0}, Lbe/a;->g()V
 
+    .line 45
     .line 46
     .line 47
-    invoke-virtual {v3}, LUc/b;->serializer()Lwf/b;
+    return-void
 
     .line 48
+    :pswitch_6
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
     .line 49
     .line 50
-    move-result-object v3
+    invoke-virtual {v0}, Lbe/a;->g()V
 
     .line 51
-    invoke-static {v3}, LOf/l;->K(Lwf/b;)Lwf/b;
-
     .line 52
     .line 53
+    return-void
+
     .line 54
-    move-result-object v3
+    :pswitch_7
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
 
     .line 55
-    check-cast v3, Lwf/a;
-
     .line 56
-    .line 57
-    invoke-virtual {v2, v3, v0}, LBf/c;->b(Lwf/a;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-virtual {v0}, Lbe/a;->g()V
 
+    .line 57
     .line 58
     .line 59
+    return-void
+
     .line 60
-    move-result-object v1
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    :pswitch_8
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
 
     .line 61
-    goto :goto_1
-
     .line 62
-    :catch_0
-    move-exception v2
+    invoke-virtual {v0}, Lbe/a;->g()V
 
     .line 63
-    const-string v3, "JsonIO"
-
     .line 64
     .line 65
-    invoke-static {v3, v0, v2}, Lrb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    return-void
 
     .line 66
+    :pswitch_9
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
     .line 67
     .line 68
-    :goto_1
-    check-cast v1, LUc/c;
+    invoke-virtual {v0}, Lbe/a;->g()V
 
     .line 69
     .line 70
-    return-object v1
-
     .line 71
-    :pswitch_0
-    sget-object v0, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->k:Lio/sentry/hints/i;
+    return-void
 
     .line 72
-    .line 73
-    invoke-virtual {v2}, Landroidx/fragment/app/Fragment;->requireParentFragment()Landroidx/fragment/app/Fragment;
+    :pswitch_a
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
 
+    .line 73
     .line 74
+    invoke-virtual {v0}, Lbe/a;->g()V
+
     .line 75
     .line 76
-    move-result-object v0
-
     .line 77
-    const-string v1, "requireParentFragment(...)"
+    return-void
 
     .line 78
-    .line 79
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    :pswitch_b
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
 
+    .line 79
     .line 80
+    invoke-virtual {v0}, Lbe/a;->g()V
+
     .line 81
     .line 82
-    return-object v0
-
     .line 83
-    :pswitch_1
-    iget-object v0, v2, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->i:Ljava/util/ArrayList;
+    return-void
 
     .line 84
-    .line 85
-    return-object v0
+    :pswitch_c
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
 
+    .line 85
     .line 86
-    :pswitch_2
-    sget-object v0, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->k:Lio/sentry/hints/i;
+    invoke-virtual {v0}, Lbe/a;->g()V
 
     .line 87
     .line 88
-    invoke-virtual {v2}, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->w()V
-
     .line 89
-    .line 90
-    .line 91
-    return-object v1
+    return-void
 
+    .line 90
+    :pswitch_d
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 91
     .line 92
-    :pswitch_3
-    sget-object v0, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->k:Lio/sentry/hints/i;
+    invoke-virtual {v0}, Lbe/a;->g()V
 
     .line 93
     .line 94
-    invoke-virtual {v2}, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->x()V
-
     .line 95
-    .line 96
-    .line 97
-    return-object v1
+    return-void
 
+    .line 96
+    :pswitch_e
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 97
     .line 98
-    nop
+    invoke-virtual {v0}, Lbe/a;->g()V
 
     .line 99
+    .line 100
+    .line 101
+    return-void
+
+    .line 102
+    :pswitch_f
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 103
+    .line 104
+    invoke-virtual {v0}, Lbe/a;->g()V
+
+    .line 105
+    .line 106
+    .line 107
+    return-void
+
+    .line 108
+    :pswitch_10
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 109
+    .line 110
+    invoke-virtual {v0}, Lbe/a;->g()V
+
+    .line 111
+    .line 112
+    .line 113
+    return-void
+
+    .line 114
+    :pswitch_11
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 115
+    .line 116
+    invoke-virtual {v0}, Lbe/a;->g()V
+
+    .line 117
+    .line 118
+    .line 119
+    return-void
+
+    .line 120
+    :pswitch_12
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 121
+    .line 122
+    invoke-virtual {v0}, Lbe/a;->g()V
+
+    .line 123
+    .line 124
+    .line 125
+    return-void
+
+    .line 126
+    :pswitch_13
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 127
+    .line 128
+    invoke-virtual {v0}, Lbe/a;->g()V
+
+    .line 129
+    .line 130
+    .line 131
+    return-void
+
+    .line 132
+    :pswitch_14
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 133
+    .line 134
+    invoke-virtual {v0}, Lbe/a;->g()V
+
+    .line 135
+    .line 136
+    .line 137
+    return-void
+
+    .line 138
+    :pswitch_15
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 139
+    .line 140
+    invoke-virtual {v0}, Lbe/a;->g()V
+
+    .line 141
+    .line 142
+    .line 143
+    return-void
+
+    .line 144
+    :pswitch_16
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 145
+    .line 146
+    invoke-virtual {v0}, Lbe/a;->g()V
+
+    .line 147
+    .line 148
+    .line 149
+    return-void
+
+    .line 150
+    :pswitch_17
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 151
+    .line 152
+    invoke-virtual {v0}, Lbe/a;->g()V
+
+    .line 153
+    .line 154
+    .line 155
+    return-void
+
+    .line 156
+    :pswitch_18
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 157
+    .line 158
+    invoke-virtual {v0}, Lbe/a;->g()V
+
+    .line 159
+    .line 160
+    .line 161
+    return-void
+
+    .line 162
+    :pswitch_19
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 163
+    .line 164
+    invoke-virtual {v0}, Lbe/a;->g()V
+
+    .line 165
+    .line 166
+    .line 167
+    return-void
+
+    .line 168
+    :pswitch_1a
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 169
+    .line 170
+    invoke-virtual {v0}, Lbe/a;->g()V
+
+    .line 171
+    .line 172
+    .line 173
+    return-void
+
+    .line 174
+    :pswitch_1b
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 175
+    .line 176
+    invoke-virtual {v0}, Lbe/a;->g()V
+
+    .line 177
+    .line 178
+    .line 179
+    return-void
+
+    .line 180
+    :pswitch_1c
+    iget-object v0, p0, LB9/g;->b:Lbe/a;
+
+    .line 181
+    .line 182
+    invoke-virtual {v0}, Lbe/a;->g()V
+
+    .line 183
+    .line 184
+    .line 185
+    return-void
+
+    .line 186
+    nop
+
+    .line 187
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1c
+        :pswitch_1b
+        :pswitch_1a
+        :pswitch_19
+        :pswitch_18
+        :pswitch_17
+        :pswitch_16
+        :pswitch_15
+        :pswitch_14
+        :pswitch_13
+        :pswitch_12
+        :pswitch_11
+        :pswitch_10
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
         :pswitch_3
         :pswitch_2
         :pswitch_1

@@ -1,48 +1,49 @@
 package com.remote.proto;
 
-import Oe.k;
+import Be.n;
+import Be.t;
+import Qe.k;
+import Wf.m;
+import android.support.v4.media.session.f;
 import java.util.ArrayList;
 import java.util.List;
-import p012ac.i;
-import p027bc.C1357o7;
-import p027bc.C1375q7;
-import p027bc.EnumC1348n7;
-import p027bc.I3;
-import p027bc.U3;
-import p277t5.a;
-import p370ze.m;
-import p370ze.s;
+import p044cc.i;
+import p057dc.C1547o7;
+import p057dc.C1565q7;
+import p057dc.EnumC1538n7;
+import p057dc.I3;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class MultiTouchEvent extends a {
+public final class MultiTouchEvent extends f {
 
-    /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final EnumC1348n7 f29645l;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final EnumC1538n7 f28859b;
 
-    /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final List f29646m;
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final List f28860c;
 
-    public MultiTouchEvent(EnumC1348n7 enumC1348n7) {
-        this.f29645l = enumC1348n7;
-        this.f29646m = s.f49141a;
+    public MultiTouchEvent(EnumC1538n7 enumC1538n7) {
+        this.f28859b = enumC1538n7;
+        this.f28860c = t.f2604a;
     }
 
-    @Override // p277t5.a
-    public final U3 q() {
-        U3 u3Q = super.q();
-        List<i> list = this.f29646m;
-        ArrayList arrayList = new ArrayList(m.Y(list, 10));
+    @Override // android.support.v4.media.session.f
+    public final U3 u() {
+        U3 u3U = super.u();
+        List<i> list = this.f28860c;
+        ArrayList arrayList = new ArrayList(n.h0(list, 10));
         for (i iVar : list) {
             k.e(iVar, "<this>");
-            arrayList.add(new C1375q7(iVar.f17371a, iVar.f17372b, iVar.f17373c, 2.0f, 2.0f, 0.0f, 0.0f, Uf.m.f14340d));
+            arrayList.add(new C1565q7(iVar.f21831a, iVar.f21832b, iVar.f21833c, 2.0f, 2.0f, 0.0f, 0.0f, m.f15221d));
         }
-        Uf.m mVar = Uf.m.f14340d;
-        return U3.c(u3Q, null, null, null, null, null, null, null, null, null, new I3(new C1357o7(this.f29645l, arrayList, mVar), mVar), null, null, null, 536346623);
+        m mVar = m.f15221d;
+        return U3.c(u3U, null, null, null, null, null, null, null, null, null, new I3(new C1547o7(this.f28859b, arrayList, mVar), mVar), null, null, null, 536346623);
     }
 
-    public MultiTouchEvent(EnumC1348n7 enumC1348n7, List list) {
-        this.f29645l = enumC1348n7;
-        this.f29646m = list;
+    public MultiTouchEvent(EnumC1538n7 enumC1538n7, List list) {
+        this.f28859b = enumC1538n7;
+        this.f28860c = list;
     }
 }

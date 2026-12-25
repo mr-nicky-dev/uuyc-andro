@@ -1,6 +1,6 @@
 .class public interface abstract Lio/sentry/transport/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/io/Closeable;
@@ -26,5 +26,5 @@
     return v0
 .end method
 
-.method public abstract z(LU3/l;Lio/sentry/G;)V
+.method public abstract v(LU3/e;Lio/sentry/G;)V
 .end method

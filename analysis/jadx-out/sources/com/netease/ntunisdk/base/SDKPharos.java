@@ -7,52 +7,52 @@ import com.netease.push.utils.PushConstantsImpl;
 import java.util.HashMap;
 import org.json.JSONArray;
 import org.json.JSONObject;
-import p109h8.b;
-import p109h8.c;
-import p109h8.f;
-import p109h8.g;
+import p112h8.b;
+import p112h8.c;
+import p112h8.f;
+import p112h8.g;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SDKPharos {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static volatile SDKPharos f27351c;
+    private static volatile SDKPharos f26580c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f27352a = null;
+    private Context f26581a = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private c f27353b = null;
+    private c f26582b = null;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private String f27354d = "false";
+    private String f26583d = "false";
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private boolean f27355e = true;
+    private boolean f26584e = true;
 
     private SDKPharos() {
     }
 
     public static SDKPharos getInstance() {
-        if (f27351c == null) {
+        if (f26580c == null) {
             synchronized (SDKPharos.class) {
                 try {
-                    if (f27351c == null) {
+                    if (f26580c == null) {
                         SDKPharos sDKPharos = new SDKPharos();
-                        f27351c = sDKPharos;
+                        f26580c = sDKPharos;
                         try {
                             g.c();
-                            sDKPharos.f27355e = true;
+                            sDKPharos.f26584e = true;
                         } catch (Throwable unused) {
-                            sDKPharos.f27355e = false;
+                            sDKPharos.f26584e = false;
                         }
-                        if (f27351c.f27355e) {
+                        if (f26580c.f26584e) {
                             boolean z = UniSdkUtils.isDebug;
                             UniSdkUtils.d("SDKPharos", "SDKPharos [getInstance] debugMode=".concat(String.valueOf(z)));
-                            g.c().f36924e = SdkMgr.getInst().hasFeature("EB");
-                            g.c().f36934q = z;
-                            g.c().f36936s = true;
+                            g.c().f37026e = SdkMgr.getInst().hasFeature("EB");
+                            g.c().f37036q = z;
+                            g.c().f37038s = true;
                         } else {
                             UniSdkUtils.d("SDKPharos", "SDKPharos has been removed!");
                         }
@@ -62,7 +62,7 @@ public class SDKPharos {
                 }
             }
         }
-        return f27351c;
+        return f26580c;
     }
 
     /* JADX WARN: Code duplicated, block: B:101:0x020c A[Catch: Exception -> 0x00e9, TryCatch #2 {Exception -> 0x00e9, blocks: (B:38:0x00bc, B:40:0x00c2, B:42:0x00e3, B:46:0x00ec, B:57:0x0134, B:59:0x0149, B:61:0x0151, B:63:0x0157, B:64:0x015b, B:66:0x0163, B:67:0x0167, B:69:0x016f, B:71:0x0175, B:73:0x017b, B:75:0x0181, B:77:0x0187, B:79:0x018d, B:81:0x0193, B:83:0x019d, B:85:0x01a9, B:87:0x01af, B:89:0x01b5, B:91:0x01bb, B:92:0x01be, B:94:0x01c4, B:96:0x01de, B:98:0x01e4, B:99:0x01ea, B:101:0x020c, B:102:0x0216, B:103:0x021a, B:104:0x0220, B:116:0x0275, B:115:0x0260, B:56:0x0125, B:49:0x00fd, B:51:0x010b, B:106:0x0226, B:108:0x0243, B:110:0x0247, B:113:0x024f), top: B:124:0x00bc, inners: #0, #4 }] */
@@ -110,7 +110,7 @@ public class SDKPharos {
         String propStr;
         String str3;
         String sDKVersion;
-        int i10;
+        int i7;
         int iOptInt;
         int iOptInt2;
         String strOptString2;
@@ -120,11 +120,11 @@ public class SDKPharos {
         JSONArray jSONArrayOptJSONArray;
         f fVar;
         UniSdkUtils.i("SDKPharos", "pharosFunc..., param json:".concat(String.valueOf(str)));
-        if (!this.f27355e) {
+        if (!this.f26584e) {
             UniSdkUtils.i("SDKPharos", "SdkPharos has been removed!");
             return;
         }
-        if (this.f27352a == null) {
+        if (this.f26581a == null) {
             UniSdkUtils.i("SDKPharos", "SdkPharos Context is null");
             return;
         }
@@ -136,21 +136,21 @@ public class SDKPharos {
             jSONObject = new JSONObject(str);
             try {
                 if (jSONObject.has("force")) {
-                    this.f27354d = jSONObject.optString("force");
+                    this.f26583d = jSONObject.optString("force");
                 }
             } catch (Exception e5) {
                 e = e5;
                 UniSdkUtils.w("SDKPharos", "SdkPharos extendFunc Exception=".concat(String.valueOf(e)));
-                this.f27354d = "false";
+                this.f26583d = "false";
             }
         } catch (Exception e8) {
             e = e8;
             jSONObject = null;
         }
         HashMap<String, Boolean> sDKSwitcherMap = SDKSwitcher.getInstance().getSDKSwitcherMap();
-        if (!TextUtils.isEmpty(this.f27354d)) {
+        if (!TextUtils.isEmpty(this.f26583d)) {
             str2 = "SdkPharos has been removed!";
-            if ("true".equals(this.f27354d)) {
+            if ("true".equals(this.f26583d)) {
                 UniSdkUtils.i("SDKPharos", "SdkPharos extendFunc force open");
                 zBooleanValue = true;
             }
@@ -168,7 +168,7 @@ public class SDKPharos {
                             propStr = jSONObject.optString("project");
                         }
                         str3 = propStr;
-                        g.c().d(this.f27352a, str3);
+                        g.c().d(this.f26581a, str3);
                         if (TextUtils.isEmpty(strOptString)) {
                         }
                         sDKVersion = "2.8.0";
@@ -181,13 +181,13 @@ public class SDKPharos {
                         if (sDKVersion.startsWith("1.1.")) {
                             if (strOptString.contains("pharos")) {
                                 try {
-                                    i10 = Integer.parseInt(sDKVersion.replace(PushConstantsImpl.KEY_SEPARATOR, ""));
-                                    UniSdkUtils.i("SDKPharos", "SdkPharos current version:".concat(String.valueOf(i10)));
-                                    if (i10 >= 280) {
-                                        if (this.f27355e) {
+                                    i7 = Integer.parseInt(sDKVersion.replace(PushConstantsImpl.KEY_SEPARATOR, ""));
+                                    UniSdkUtils.i("SDKPharos", "SdkPharos current version:".concat(String.valueOf(i7)));
+                                    if (i7 >= 280) {
+                                        if (this.f26584e) {
                                             UniSdkUtils.i("SDKPharos", "SdkPharos setNetLagCallback");
-                                            g.c().f36941x = new b() { // from class: com.netease.ntunisdk.base.SDKPharos.2
-                                                @Override // p109h8.b
+                                            g.c().f37043x = new b() { // from class: com.netease.ntunisdk.base.SDKPharos.2
+                                                @Override // p112h8.b
                                                 public void onCancel(JSONObject jSONObject2) {
                                                     try {
                                                         JSONObject jSONObject3 = new JSONObject();
@@ -199,7 +199,7 @@ public class SDKPharos {
                                                     }
                                                 }
 
-                                                @Override // p109h8.b
+                                                @Override // p112h8.b
                                                 public void onFinish(JSONObject jSONObject2) {
                                                     try {
                                                         JSONObject jSONObject3 = new JSONObject();
@@ -245,7 +245,7 @@ public class SDKPharos {
                             if (jSONObject.has("project")) {
                                 strOptString5 = jSONObject.optString("project");
                                 if (!TextUtils.isEmpty(strOptString5)) {
-                                    g.c().d(this.f27352a, strOptString5);
+                                    g.c().d(this.f26581a, strOptString5);
                                 }
                             } else {
                                 strOptString5 = str3;
@@ -263,11 +263,11 @@ public class SDKPharos {
                                 return;
                             }
                             g.c().k = iOptInt;
-                            g.c().f36929l = iOptInt2;
-                            g.c().f36926g = strOptString2;
-                            g.c().f36927h = strOptString3;
+                            g.c().f37031l = iOptInt2;
+                            g.c().f37028g = strOptString2;
+                            g.c().f37029h = strOptString3;
                             if (jSONArrayOptJSONArray != null && jSONArrayOptJSONArray.length() > 0) {
-                                g.c().f36928i = jSONArrayOptJSONArray;
+                                g.c().f37030i = jSONArrayOptJSONArray;
                             }
                             g.c().j = strOptString4;
                             UniSdkUtils.i("SDKPharos", "SdkPharos old pharosFunc");
@@ -303,7 +303,7 @@ public class SDKPharos {
                     propStr = jSONObject.optString("project");
                 }
                 str3 = propStr;
-                g.c().d(this.f27352a, str3);
+                g.c().d(this.f26581a, str3);
                 if (TextUtils.isEmpty(strOptString)) {
                     sDKVersion = "2.8.0";
                     if (((SdkBase) SdkMgr.getInst()).sdkInstMap.containsKey("pharos")) {
@@ -311,15 +311,15 @@ public class SDKPharos {
                     UniSdkUtils.i("SDKPharos", "Pharos version =".concat(String.valueOf(sDKVersion)));
                     if (sDKVersion.startsWith("1.1.")) {
                         if (strOptString.contains("pharos")) {
-                            i10 = Integer.parseInt(sDKVersion.replace(PushConstantsImpl.KEY_SEPARATOR, ""));
-                            UniSdkUtils.i("SDKPharos", "SdkPharos current version:".concat(String.valueOf(i10)));
-                            if (i10 >= 280) {
-                                if (this.f27355e) {
+                            i7 = Integer.parseInt(sDKVersion.replace(PushConstantsImpl.KEY_SEPARATOR, ""));
+                            UniSdkUtils.i("SDKPharos", "SdkPharos current version:".concat(String.valueOf(i7)));
+                            if (i7 >= 280) {
+                                if (this.f26584e) {
                                     UniSdkUtils.i("SDKPharos", str2);
                                 } else {
                                     UniSdkUtils.i("SDKPharos", "SdkPharos setNetLagCallback");
-                                    g.c().f36941x = new b() { // from class: com.netease.ntunisdk.base.SDKPharos.2
-                                        @Override // p109h8.b
+                                    g.c().f37043x = new b() { // from class: com.netease.ntunisdk.base.SDKPharos.2
+                                        @Override // p112h8.b
                                         public void onCancel(JSONObject jSONObject2) {
                                             try {
                                                 JSONObject jSONObject3 = new JSONObject();
@@ -331,7 +331,7 @@ public class SDKPharos {
                                             }
                                         }
 
-                                        @Override // p109h8.b
+                                        @Override // p112h8.b
                                         public void onFinish(JSONObject jSONObject2) {
                                             try {
                                                 JSONObject jSONObject3 = new JSONObject();
@@ -372,7 +372,7 @@ public class SDKPharos {
                         if (jSONObject.has("project")) {
                             strOptString5 = jSONObject.optString("project");
                             if (!TextUtils.isEmpty(strOptString5)) {
-                                g.c().d(this.f27352a, strOptString5);
+                                g.c().d(this.f26581a, strOptString5);
                             }
                         } else {
                             strOptString5 = str3;
@@ -390,11 +390,11 @@ public class SDKPharos {
                             return;
                         }
                         g.c().k = iOptInt;
-                        g.c().f36929l = iOptInt2;
-                        g.c().f36926g = strOptString2;
-                        g.c().f36927h = strOptString3;
+                        g.c().f37031l = iOptInt2;
+                        g.c().f37028g = strOptString2;
+                        g.c().f37029h = strOptString3;
                         if (jSONArrayOptJSONArray != null) {
-                            g.c().f36928i = jSONArrayOptJSONArray;
+                            g.c().f37030i = jSONArrayOptJSONArray;
                         }
                         g.c().j = strOptString4;
                         UniSdkUtils.i("SDKPharos", "SdkPharos old pharosFunc");
@@ -418,9 +418,9 @@ public class SDKPharos {
 
     public String getPharosid() {
         String strC;
-        if (this.f27355e) {
+        if (this.f26584e) {
             g.c().getClass();
-            strC = p168l8.b.a().c();
+            strC = p167l8.b.a().c();
             if (strC == null) {
                 strC = "";
             }
@@ -431,25 +431,25 @@ public class SDKPharos {
     }
 
     public void setContext(Context context) {
-        this.f27352a = context;
+        this.f26581a = context;
     }
 
     public void setPharosListener(c cVar) {
         UniSdkUtils.d("SDKPharos", "SDKPharos [PharosListener] [setPharosListener] start");
-        if (!this.f27355e) {
+        if (!this.f26584e) {
             UniSdkUtils.d("SDKPharos", "SDKPharos has been removed!");
             return;
         }
         if (cVar != null) {
-            this.f27353b = cVar;
+            this.f26582b = cVar;
         }
-        g.c().f36925f = new c() { // from class: com.netease.ntunisdk.base.SDKPharos.1
-            @Override // p109h8.c
+        g.c().f37027f = new c() { // from class: com.netease.ntunisdk.base.SDKPharos.1
+            @Override // p112h8.c
             public void onPharosPolicy(JSONObject jSONObject) {
                 UniSdkUtils.d("SDKPharos", "SDKPharos [PharosListener] 设备探测、区域决策回调");
                 UniSdkUtils.d("SDKPharos", "SDKPharos [PharosListener] [onPharosPolicy] data = " + jSONObject.toString());
-                if (SDKPharos.this.f27353b != null) {
-                    SDKPharos.this.f27353b.onPharosPolicy(jSONObject);
+                if (SDKPharos.this.f26582b != null) {
+                    SDKPharos.this.f26582b.onPharosPolicy(jSONObject);
                 }
                 try {
                     JSONObject jSONObject2 = new JSONObject();
@@ -461,12 +461,12 @@ public class SDKPharos {
                 }
             }
 
-            @Override // p109h8.c
+            @Override // p112h8.c
             public void onPharosQos(JSONObject jSONObject) {
                 UniSdkUtils.d("SDKPharos", "SDKPharos [PharosListener] Qos模块回调");
                 UniSdkUtils.d("SDKPharos", "SDKPharos [PharosListener] [onPharosQos] data = " + jSONObject.toString());
-                if (SDKPharos.this.f27353b != null) {
-                    SDKPharos.this.f27353b.onPharosQos(jSONObject);
+                if (SDKPharos.this.f26582b != null) {
+                    SDKPharos.this.f26582b.onPharosQos(jSONObject);
                 }
                 try {
                     JSONObject jSONObject2 = new JSONObject();
@@ -478,12 +478,12 @@ public class SDKPharos {
                 }
             }
 
-            @Override // p109h8.c
+            @Override // p112h8.c
             public void onPharosServer(JSONObject jSONObject) {
                 UniSdkUtils.d("SDKPharos", "SDKPharos [PharosListener] 加速列表模块回调");
                 UniSdkUtils.d("SDKPharos", "SDKPharos [PharosListener] [onPharosServer] data = " + jSONObject.toString());
-                if (SDKPharos.this.f27353b != null) {
-                    SDKPharos.this.f27353b.onPharosServer(jSONObject);
+                if (SDKPharos.this.f26582b != null) {
+                    SDKPharos.this.f26582b.onPharosServer(jSONObject);
                 }
                 try {
                     JSONObject jSONObject2 = new JSONObject();
@@ -495,13 +495,13 @@ public class SDKPharos {
                 }
             }
 
-            @Override // p109h8.c
+            @Override // p112h8.c
             public void onResult(JSONObject jSONObject) {
                 UniSdkUtils.d("SDKPharos", "SDKPharos [PharosListener] 全部结果回调");
                 UniSdkUtils.d("SDKPharos", "SDKPharos [PharosListener] [onResult] data = " + jSONObject.toString());
-                if (SDKPharos.this.f27353b != null) {
+                if (SDKPharos.this.f26582b != null) {
                     UniSdkUtils.d("SDKPharos", "SDKPharos [PharosListener] mPharosListener callback");
-                    SDKPharos.this.f27353b.onResult(jSONObject);
+                    SDKPharos.this.f26582b.onResult(jSONObject);
                 } else {
                     UniSdkUtils.d("SDKPharos", "SDKPharos [PharosListener] mPharosListener is null");
                 }

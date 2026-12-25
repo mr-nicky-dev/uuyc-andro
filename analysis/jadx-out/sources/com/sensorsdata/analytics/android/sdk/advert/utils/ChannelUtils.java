@@ -24,9 +24,9 @@ import java.util.Map;
 import java.util.Set;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ChannelUtils {
     private static final String SHARED_PREF_CORRECT_TRACK_INSTALLATION = "sensorsdata.correct.track.installation";
@@ -138,15 +138,15 @@ public class ChannelUtils {
         try {
             ApplicationInfo applicationInfo = context.getApplicationContext().getPackageManager().getApplicationInfo(context.getApplicationContext().getPackageName(), 128);
             String string = applicationInfo.metaData.getString(str);
-            int i10 = string == null ? applicationInfo.metaData.getInt(str, -1) : -1;
-            return i10 != -1 ? String.valueOf(i10) : string;
+            int i7 = string == null ? applicationInfo.metaData.getInt(str, -1) : -1;
+            return i7 != -1 ? String.valueOf(i7) : string;
         } catch (Exception unused) {
             return "";
         }
     }
 
     public static String getDeviceInfo(Context context, String str, String str2, String str3) {
-        StringBuilder sbI = AbstractC2594p.i("android_id=", str, "##imei=##imei_old=##imei_slot1=##imei_slot2=##imei_meid=##mac=##oaid=", str2, "##oaid_reflection=");
+        StringBuilder sbI = AbstractC2552p.i("android_id=", str, "##imei=##imei_old=##imei_slot1=##imei_slot2=##imei_meid=##mac=##oaid=", str2, "##oaid_reflection=");
         sbI.append(str3);
         return sbI.toString();
     }

@@ -1,6 +1,6 @@
 .class public abstract Landroidx/compose/foundation/text/handwriting/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -42,7 +42,7 @@
     return-void
 .end method
 
-.method public static final a(LNe/a;ZZ)LS0/p;
+.method public static final a(LPe/a;ZZ)LS0/p;
     .locals 1
 
     .line 1
@@ -84,7 +84,7 @@
 
     .line 19
     .line 20
-    invoke-direct {p1, p0}, Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;-><init>(LNe/a;)V
+    invoke-direct {p1, p0}, Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;-><init>(LPe/a;)V
 
     .line 21
     .line 22

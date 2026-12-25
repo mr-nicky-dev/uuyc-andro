@@ -7,7 +7,7 @@ import android.database.sqlite.SQLiteOpenHelper;
 import com.sensorsdata.analytics.android.sdk.SALog;
 import com.sensorsdata.analytics.android.sdk.data.adapter.DbParams;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class SensorsDataDBHelper extends SQLiteOpenHelper {
     private static final String CHANNEL_EVENT_PERSISTENT_TABLE = "CREATE TABLE IF NOT EXISTS t_channel (event_name TEXT PRIMARY KEY, result INTEGER)";
@@ -68,9 +68,9 @@ class SensorsDataDBHelper extends SQLiteOpenHelper {
     }
 
     @Override // android.database.sqlite.SQLiteOpenHelper
-    public void onUpgrade(SQLiteDatabase sQLiteDatabase, int i10, int i11) {
-        SALog.i(TAG, "Upgrading app, replacing Sensors Analytics DB, oldVersion:" + i10 + ", newVersion:" + i11);
-        if (i10 < 4) {
+    public void onUpgrade(SQLiteDatabase sQLiteDatabase, int i7, int i10) {
+        SALog.i(TAG, "Upgrading app, replacing Sensors Analytics DB, oldVersion:" + i7 + ", newVersion:" + i10);
+        if (i7 < 4) {
             try {
                 sQLiteDatabase.execSQL("DROP TABLE IF EXISTS events");
             } catch (Exception e5) {
@@ -79,13 +79,13 @@ class SensorsDataDBHelper extends SQLiteOpenHelper {
             }
         }
         createTable(sQLiteDatabase);
-        if (i10 < 4 || i10 > 5 || checkColumnExist(sQLiteDatabase, DbParams.TABLE_EVENTS, DbParams.KEY_IS_INSTANT_EVENT)) {
+        if (i7 < 4 || i7 > 5 || checkColumnExist(sQLiteDatabase, DbParams.TABLE_EVENTS, DbParams.KEY_IS_INSTANT_EVENT)) {
             return;
         }
         sQLiteDatabase.execSQL("ALTER TABLE events ADD COLUMN  is_instant_event INTEGER NOT NULL DEFAULT 0");
     }
 
     @Override // android.database.sqlite.SQLiteOpenHelper
-    public void onDowngrade(SQLiteDatabase sQLiteDatabase, int i10, int i11) {
+    public void onDowngrade(SQLiteDatabase sQLiteDatabase, int i7, int i10) {
     }
 }

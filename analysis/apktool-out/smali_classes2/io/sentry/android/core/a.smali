@@ -1,6 +1,6 @@
 .class public final synthetic Lio/sentry/android/core/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/transport/f;
@@ -27,7 +27,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lr1/m0;)V
+.method public synthetic constructor <init>(Lr1/l0;)V
     .locals 0
 
     .line 2
@@ -86,7 +86,231 @@
     return-void
 .end method
 
-.method public c(LN6/d;)LN6/d;
+.method public c()Ljava/lang/Object;
+    .locals 13
+
+    .line 1
+    iget v0, p0, Lio/sentry/android/core/a;->a:I
+
+    .line 2
+    .line 3
+    sparse-switch v0, :sswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-static {}, LE/e;->w()Ljava/lang/String;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    return-object v0
+
+    .line 11
+    :sswitch_0
+    new-instance v0, Ljava/util/concurrent/ConcurrentHashMap;
+
+    .line 12
+    .line 13
+    invoke-direct {v0}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-static {}, Lio/sentry/clientreport/d;->values()[Lio/sentry/clientreport/d;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
+
+    .line 20
+    array-length v2, v1
+
+    .line 21
+    const/4 v3, 0x0
+
+    .line 22
+    move v4, v3
+
+    .line 23
+    :goto_0
+    if-ge v4, v2, :cond_1
+
+    .line 24
+    .line 25
+    aget-object v5, v1, v4
+
+    .line 26
+    .line 27
+    invoke-static {}, Lio/sentry/m;->values()[Lio/sentry/m;
+
+    .line 28
+    .line 29
+    .line 30
+    move-result-object v6
+
+    .line 31
+    array-length v7, v6
+
+    .line 32
+    move v8, v3
+
+    .line 33
+    :goto_1
+    if-ge v8, v7, :cond_0
+
+    .line 34
+    .line 35
+    aget-object v9, v6, v8
+
+    .line 36
+    .line 37
+    new-instance v10, Lio/sentry/clientreport/c;
+
+    .line 38
+    .line 39
+    invoke-virtual {v5}, Lio/sentry/clientreport/d;->getReason()Ljava/lang/String;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v11
+
+    .line 43
+    invoke-virtual {v9}, Lio/sentry/m;->getCategory()Ljava/lang/String;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v9
+
+    .line 47
+    invoke-direct {v10, v11, v9}, Lio/sentry/clientreport/c;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 48
+    .line 49
+    .line 50
+    new-instance v9, Ljava/util/concurrent/atomic/AtomicLong;
+
+    .line 51
+    .line 52
+    const-wide/16 v11, 0x0
+
+    .line 53
+    .line 54
+    invoke-direct {v9, v11, v12}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
+
+    .line 55
+    .line 56
+    .line 57
+    invoke-virtual {v0, v10, v9}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 58
+    .line 59
+    .line 60
+    add-int/lit8 v8, v8, 0x1
+
+    .line 61
+    .line 62
+    goto :goto_1
+
+    .line 63
+    :cond_0
+    add-int/lit8 v4, v4, 0x1
+
+    .line 64
+    .line 65
+    goto :goto_0
+
+    .line 66
+    :cond_1
+    invoke-static {v0}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
+
+    .line 67
+    .line 68
+    .line 69
+    move-result-object v0
+
+    .line 70
+    return-object v0
+
+    .line 71
+    :sswitch_1
+    :try_start_0
+    new-instance v0, Landroid/app/ActivityManager$RunningAppProcessInfo;
+
+    .line 72
+    .line 73
+    invoke-direct {v0}, Landroid/app/ActivityManager$RunningAppProcessInfo;-><init>()V
+
+    .line 74
+    .line 75
+    .line 76
+    invoke-static {v0}, Landroid/app/ActivityManager;->getMyMemoryState(Landroid/app/ActivityManager$RunningAppProcessInfo;)V
+
+    .line 77
+    .line 78
+    .line 79
+    iget v0, v0, Landroid/app/ActivityManager$RunningAppProcessInfo;->importance:I
+
+    .line 80
+    .line 81
+    const/16 v1, 0x64
+
+    .line 82
+    .line 83
+    if-ne v0, v1, :cond_2
+
+    .line 84
+    .line 85
+    const/4 v0, 0x1
+
+    .line 86
+    goto :goto_2
+
+    .line 87
+    :cond_2
+    const/4 v0, 0x0
+
+    .line 88
+    :goto_2
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 89
+    .line 90
+    .line 91
+    move-result-object v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 92
+    goto :goto_3
+
+    .line 93
+    :catchall_0
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    .line 94
+    .line 95
+    :goto_3
+    return-object v0
+
+    .line 96
+    nop
+
+    .line 97
+    :sswitch_data_0
+    .sparse-switch
+        0x2 -> :sswitch_1
+        0xa -> :sswitch_0
+    .end sparse-switch
+.end method
+
+.method public d(LN6/d;)LN6/d;
     .locals 1
 
     .line 1
@@ -126,7 +350,7 @@
     return-object p1
 .end method
 
-.method public d(Landroid/content/Context;)Ljava/lang/Object;
+.method public e(Landroid/content/Context;)Ljava/lang/Object;
     .locals 2
 
     .line 1
@@ -416,231 +640,7 @@
     .end packed-switch
 .end method
 
-.method public e()Ljava/lang/Object;
-    .locals 13
-
-    .line 1
-    iget v0, p0, Lio/sentry/android/core/a;->a:I
-
-    .line 2
-    .line 3
-    sparse-switch v0, :sswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-static {}, Lp4/g;->t()Ljava/lang/String;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v0
-
-    .line 10
-    return-object v0
-
-    .line 11
-    :sswitch_0
-    new-instance v0, Ljava/util/concurrent/ConcurrentHashMap;
-
-    .line 12
-    .line 13
-    invoke-direct {v0}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
-
-    .line 14
-    .line 15
-    .line 16
-    invoke-static {}, Lio/sentry/clientreport/d;->values()[Lio/sentry/clientreport/d;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v1
-
-    .line 20
-    array-length v2, v1
-
-    .line 21
-    const/4 v3, 0x0
-
-    .line 22
-    move v4, v3
-
-    .line 23
-    :goto_0
-    if-ge v4, v2, :cond_1
-
-    .line 24
-    .line 25
-    aget-object v5, v1, v4
-
-    .line 26
-    .line 27
-    invoke-static {}, Lio/sentry/m;->values()[Lio/sentry/m;
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-object v6
-
-    .line 31
-    array-length v7, v6
-
-    .line 32
-    move v8, v3
-
-    .line 33
-    :goto_1
-    if-ge v8, v7, :cond_0
-
-    .line 34
-    .line 35
-    aget-object v9, v6, v8
-
-    .line 36
-    .line 37
-    new-instance v10, Lio/sentry/clientreport/c;
-
-    .line 38
-    .line 39
-    invoke-virtual {v5}, Lio/sentry/clientreport/d;->getReason()Ljava/lang/String;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object v11
-
-    .line 43
-    invoke-virtual {v9}, Lio/sentry/m;->getCategory()Ljava/lang/String;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object v9
-
-    .line 47
-    invoke-direct {v10, v11, v9}, Lio/sentry/clientreport/c;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 48
-    .line 49
-    .line 50
-    new-instance v9, Ljava/util/concurrent/atomic/AtomicLong;
-
-    .line 51
-    .line 52
-    const-wide/16 v11, 0x0
-
-    .line 53
-    .line 54
-    invoke-direct {v9, v11, v12}, Ljava/util/concurrent/atomic/AtomicLong;-><init>(J)V
-
-    .line 55
-    .line 56
-    .line 57
-    invoke-virtual {v0, v10, v9}, Ljava/util/concurrent/ConcurrentHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 58
-    .line 59
-    .line 60
-    add-int/lit8 v8, v8, 0x1
-
-    .line 61
-    .line 62
-    goto :goto_1
-
-    .line 63
-    :cond_0
-    add-int/lit8 v4, v4, 0x1
-
-    .line 64
-    .line 65
-    goto :goto_0
-
-    .line 66
-    :cond_1
-    invoke-static {v0}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
-
-    .line 67
-    .line 68
-    .line 69
-    move-result-object v0
-
-    .line 70
-    return-object v0
-
-    .line 71
-    :sswitch_1
-    :try_start_0
-    new-instance v0, Landroid/app/ActivityManager$RunningAppProcessInfo;
-
-    .line 72
-    .line 73
-    invoke-direct {v0}, Landroid/app/ActivityManager$RunningAppProcessInfo;-><init>()V
-
-    .line 74
-    .line 75
-    .line 76
-    invoke-static {v0}, Landroid/app/ActivityManager;->getMyMemoryState(Landroid/app/ActivityManager$RunningAppProcessInfo;)V
-
-    .line 77
-    .line 78
-    .line 79
-    iget v0, v0, Landroid/app/ActivityManager$RunningAppProcessInfo;->importance:I
-
-    .line 80
-    .line 81
-    const/16 v1, 0x64
-
-    .line 82
-    .line 83
-    if-ne v0, v1, :cond_2
-
-    .line 84
-    .line 85
-    const/4 v0, 0x1
-
-    .line 86
-    goto :goto_2
-
-    .line 87
-    :cond_2
-    const/4 v0, 0x0
-
-    .line 88
-    :goto_2
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 89
-    .line 90
-    .line 91
-    move-result-object v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 92
-    goto :goto_3
-
-    .line 93
-    :catchall_0
-    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    .line 94
-    .line 95
-    :goto_3
-    return-object v0
-
-    .line 96
-    nop
-
-    .line 97
-    :sswitch_data_0
-    .sparse-switch
-        0x2 -> :sswitch_1
-        0xa -> :sswitch_0
-    .end sparse-switch
-.end method
-
-.method public g(Lio/sentry/X;)V
+.method public f(Lio/sentry/X;)V
     .locals 4
 
     .line 1
@@ -658,12 +658,12 @@
 
     .line 7
     .line 8
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    sget-object v0, Ljg/a;->b:Lu8/a;
+    sget-object v0, Llg/a;->b:Lu8/a;
 
     .line 12
     .line 13
@@ -679,19 +679,19 @@
 
     .line 18
     .line 19
-    check-cast v0, Lsg/a;
+    check-cast v0, Lug/a;
 
     .line 20
     .line 21
-    iget-object v0, v0, Lsg/a;->d:Lug/a;
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
 
     .line 22
     .line 23
-    const-class v2, LK8/d;
+    const-class v2, LK8/c;
 
     .line 24
     .line 25
-    invoke-static {v2}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v2}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 26
     .line 27
@@ -702,7 +702,7 @@
     const/4 v3, 0x0
 
     .line 30
-    invoke-virtual {v0, v2, v3, v3}, Lug/a;->c(LOe/e;Lqg/a;Lrg/a;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v3, v3}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
 
     .line 31
     .line 32
@@ -710,11 +710,11 @@
     move-result-object v0
 
     .line 34
-    check-cast v0, LK8/d;
+    check-cast v0, LK8/c;
 
     .line 35
     .line 36
-    sget-object v2, Ljg/a;->b:Lu8/a;
+    sget-object v2, Llg/a;->b:Lu8/a;
 
     .line 37
     .line 38
@@ -726,11 +726,11 @@
 
     .line 41
     .line 42
-    check-cast v1, Lsg/a;
+    check-cast v1, Lug/a;
 
     .line 43
     .line 44
-    iget-object v1, v1, Lsg/a;->d:Lug/a;
+    iget-object v1, v1, Lug/a;->d:Lwg/a;
 
     .line 45
     .line 46
@@ -738,7 +738,7 @@
 
     .line 47
     .line 48
-    invoke-static {v2}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v2}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 49
     .line 50
@@ -746,7 +746,7 @@
     move-result-object v2
 
     .line 52
-    invoke-virtual {v1, v2, v3, v3}, Lug/a;->c(LOe/e;Lqg/a;Lrg/a;)Ljava/lang/Object;
+    invoke-virtual {v1, v2, v3, v3}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
 
     .line 53
     .line 54
@@ -775,7 +775,7 @@
     .line 65
     .line 66
     .line 67
-    invoke-virtual {v0}, LK8/d;->b()Ljava/lang/String;
+    invoke-virtual {v0}, LK8/c;->b()Ljava/lang/String;
 
     .line 68
     .line 69
@@ -848,16 +848,16 @@
 
     .line 101
     .line 102
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 103
     .line 104
     .line 105
-    sget-object v0, Lha/d;->a:Lye/p;
+    sget-object v0, Lja/d;->a:LAe/q;
 
     .line 106
     .line 107
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 108
     .line 109
@@ -882,7 +882,7 @@
 
     .line 119
     .line 120
-    invoke-static {}, Lha/i;->b()Ljava/lang/String;
+    invoke-static {}, Lja/i;->b()Ljava/lang/String;
 
     .line 121
     .line 122
@@ -899,7 +899,7 @@
 
     .line 128
     .line 129
-    invoke-static {}, Lha/i;->a()Ljava/lang/String;
+    invoke-static {}, Lja/i;->a()Ljava/lang/String;
 
     .line 130
     .line 131
@@ -916,7 +916,7 @@
 
     .line 137
     .line 138
-    invoke-static {}, La/a;->p()Ljava/lang/String;
+    invoke-static {}, Lt5/a;->x()Ljava/lang/String;
 
     .line 139
     .line 140
@@ -933,7 +933,7 @@
 
     .line 146
     .line 147
-    const-string v1, "6b5552c2d"
+    const-string v1, "d6fe81504"
 
     .line 148
     .line 149
@@ -946,7 +946,7 @@
 
     .line 153
     :try_start_0
-    sget-object v1, Ljg/a;->b:Lu8/a;
+    sget-object v1, Llg/a;->b:Lu8/a;
 
     .line 154
     .line 155
@@ -958,19 +958,19 @@
 
     .line 158
     .line 159
-    check-cast v1, Lsg/a;
+    check-cast v1, Lug/a;
 
     .line 160
     .line 161
-    iget-object v1, v1, Lsg/a;->d:Lug/a;
+    iget-object v1, v1, Lug/a;->d:Lwg/a;
 
     .line 162
     .line 163
-    const-class v2, LK8/d;
+    const-class v2, LK8/c;
 
     .line 164
     .line 165
-    invoke-static {v2}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v2}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 166
     .line 167
@@ -978,7 +978,7 @@
     move-result-object v2
 
     .line 169
-    invoke-virtual {v1, v2, v0, v0}, Lug/a;->c(LOe/e;Lqg/a;Lrg/a;)Ljava/lang/Object;
+    invoke-virtual {v1, v2, v0, v0}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
 
     .line 170
     .line 171
@@ -986,7 +986,7 @@
     move-result-object v1
 
     .line 173
-    check-cast v1, LK8/d;
+    check-cast v1, LK8/c;
 
     .line 174
     .line 175
@@ -1020,7 +1020,7 @@
 
     .line 186
     :goto_0
-    invoke-static {v1}, Lm5/b;->p(Ljava/lang/Throwable;)Lye/m;
+    invoke-static {v1}, LY4/b;->s(Ljava/lang/Throwable;)LAe/n;
 
     .line 187
     .line 188
@@ -1029,7 +1029,7 @@
 
     .line 190
     :goto_1
-    instance-of v2, v1, Lye/m;
+    instance-of v2, v1, LAe/n;
 
     .line 191
     .line 192
@@ -1045,7 +1045,7 @@
 
     .line 196
     :goto_2
-    check-cast v0, LK8/d;
+    check-cast v0, LK8/c;
 
     .line 197
     .line 198
@@ -1057,7 +1057,7 @@
 
     .line 201
     :cond_5
-    invoke-virtual {v0}, LK8/d;->b()Ljava/lang/String;
+    invoke-virtual {v0}, LK8/c;->b()Ljava/lang/String;
 
     .line 202
     .line 203
@@ -1105,7 +1105,7 @@
 
     .line 223
     .line 224
-    const/16 v1, 0x18
+    const/16 v1, 0x17
 
     .line 225
     .line 226
@@ -1114,7 +1114,7 @@
     .line 227
     .line 228
     .line 229
-    invoke-interface {p1, v0}, Lio/sentry/X;->D(Lio/sentry/m1;)Lq5/d;
+    invoke-interface {p1, v0}, Lio/sentry/X;->D(Lio/sentry/m1;)LU3/m;
 
     .line 230
     .line 231
@@ -1127,7 +1127,7 @@
 
     .line 234
     .line 235
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 236
     .line 237

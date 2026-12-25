@@ -154,7 +154,7 @@
     .line 1
     const-string v1, "notification_style"
 
-    invoke-static {p0, v0, v1}, Lc0/c0;->t(Lorg/json/JSONException;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, v0, v1}, Lcom/meizu/cloud/pushsdk/handler/e;->v(Lorg/json/JSONException;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     :cond_0
     const/4 v0, 0x0
@@ -275,7 +275,7 @@
     invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 7
-    invoke-static {p0, v0, v6}, Lc0/c0;->t(Lorg/json/JSONException;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, v0, v6}, Lcom/meizu/cloud/pushsdk/handler/e;->v(Lorg/json/JSONException;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     return-object v5
 

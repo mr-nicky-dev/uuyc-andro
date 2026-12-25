@@ -1,0 +1,784 @@
+{
+  "standardParam": {
+    "standardKeyWidth": 30.42,
+    "standardKeyHeight": 25.2,
+    "standardStartMargin": 6.0,
+    "standardTopMargin": 6.0
+  },
+  "keyRowList": [
+    {
+      "topMargin": 0.0,
+      "height": 1.0,
+      "keyItemList": [
+        {
+          "keyCode": 111,
+          "displayName": "Esc",
+          "startMargin": 0.0,
+          "width": 1.0,
+          "style": "functional"
+        },
+        {
+          "keyCode": 131,
+          "displayName": "F1",
+          "startMargin": 5.048,
+          "width": 1.0,
+          "style": "functional"
+        },
+        {
+          "keyCode": 132,
+          "displayName": "F2",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "style": "functional"
+        },
+        {
+          "keyCode": 133,
+          "displayName": "F3",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "style": "functional"
+        },
+        {
+          "keyCode": 134,
+          "displayName": "F4",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "style": "functional"
+        },
+        {
+          "keyCode": 135,
+          "displayName": "F5",
+          "startMargin": 5.048,
+          "width": 1.0,
+          "style": "functional"
+        },
+        {
+          "keyCode": 136,
+          "displayName": "F6",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "style": "functional"
+        },
+        {
+          "keyCode": 137,
+          "displayName": "F7",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "style": "functional"
+        },
+        {
+          "keyCode": 138,
+          "displayName": "F8",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "style": "functional"
+        },
+        {
+          "keyCode": 139,
+          "displayName": "F9",
+          "startMargin": 5.048,
+          "width": 1.0,
+          "style": "functional"
+        },
+        {
+          "keyCode": 140,
+          "displayName": "F10",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "style": "functional"
+        },
+        {
+          "keyCode": 141,
+          "displayName": "F11",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "style": "functional"
+        },
+        {
+          "keyCode": 142,
+          "displayName": "F12",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "style": "functional"
+        }
+      ]
+    },
+    {
+      "topMargin": 2.0,
+      "height": 1.0,
+      "keyItemList": [
+        {
+          "keyCode": 68,
+          "displayName": "`",
+          "startMargin": 0.0,
+          "width": 1.0,
+          "shiftDisplayName": "~"
+        },
+        {
+          "keyCode": 8,
+          "displayName": "1",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "!"
+        },
+        {
+          "keyCode": 9,
+          "displayName": "2",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "@"
+        },
+        {
+          "keyCode": 10,
+          "displayName": "3",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "#"
+        },
+        {
+          "keyCode": 11,
+          "displayName": "4",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "$"
+        },
+        {
+          "keyCode": 12,
+          "displayName": "5",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "%"
+        },
+        {
+          "keyCode": 13,
+          "displayName": "6",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "^"
+        },
+        {
+          "keyCode": 14,
+          "displayName": "7",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "&"
+        },
+        {
+          "keyCode": 15,
+          "displayName": "8",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "*"
+        },
+        {
+          "keyCode": 16,
+          "displayName": "9",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "("
+        },
+        {
+          "keyCode": 7,
+          "displayName": "0",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": ")"
+        },
+        {
+          "keyCode": 69,
+          "displayName": "-",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "_"
+        },
+        {
+          "keyCode": 70,
+          "displayName": "=",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "+"
+        },
+        {
+          "keyCode": 67,
+          "displayName": "⌫",
+          "startMargin": 1.0,
+          "width": 2.197,
+          "style": "functional"
+        }
+      ]
+    },
+    {
+      "topMargin": 1.0,
+      "height": 1.0,
+      "keyItemList": [
+        {
+          "keyCode": 61,
+          "displayName": "Tab",
+          "startMargin": 0.0,
+          "width": 1.5985,
+          "style": "functional"
+        },
+        {
+          "keyCode": 45,
+          "displayName": "q",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "Q"
+        },
+        {
+          "keyCode": 51,
+          "displayName": "w",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "W"
+        },
+        {
+          "keyCode": 33,
+          "displayName": "e",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "E"
+        },
+        {
+          "keyCode": 46,
+          "displayName": "r",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "R"
+        },
+        {
+          "keyCode": 48,
+          "displayName": "t",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "T"
+        },
+        {
+          "keyCode": 53,
+          "displayName": "y",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "Y"
+        },
+        {
+          "keyCode": 49,
+          "displayName": "u",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "U"
+        },
+        {
+          "keyCode": 37,
+          "displayName": "i",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "I"
+        },
+        {
+          "keyCode": 43,
+          "displayName": "o",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "O"
+        },
+        {
+          "keyCode": 44,
+          "displayName": "p",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "P"
+        },
+        {
+          "keyCode": 71,
+          "displayName": "[",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "{"
+        },
+        {
+          "keyCode": 72,
+          "displayName": "]",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "}"
+        },
+        {
+          "keyCode": 73,
+          "displayName": "\\",
+          "startMargin": 1.0,
+          "width": 1.5985,
+          "style": "functional",
+          "shiftDisplayName": "|"
+        }
+      ]
+    },
+    {
+      "topMargin": 1.0,
+      "height": 1.0,
+      "keyItemList": [
+        {
+          "keyCode": 115,
+          "displayName": "Caps",
+          "startMargin": 0.0,
+          "width": 1.8981,
+          "style": "functional"
+        },
+        {
+          "keyCode": 29,
+          "displayName": "a",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "A"
+        },
+        {
+          "keyCode": 47,
+          "displayName": "s",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "S"
+        },
+        {
+          "keyCode": 32,
+          "displayName": "d",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "D"
+        },
+        {
+          "keyCode": 34,
+          "displayName": "f",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "F"
+        },
+        {
+          "keyCode": 35,
+          "displayName": "g",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "G"
+        },
+        {
+          "keyCode": 36,
+          "displayName": "h",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "H"
+        },
+        {
+          "keyCode": 38,
+          "displayName": "j",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "J"
+        },
+        {
+          "keyCode": 39,
+          "displayName": "k",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "K"
+        },
+        {
+          "keyCode": 40,
+          "displayName": "l",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "L"
+        },
+        {
+          "keyCode": 74,
+          "displayName": ";",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": ":"
+        },
+        {
+          "keyCode": 75,
+          "displayName": "'",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "\""
+        },
+        {
+          "keyCode": 66,
+          "displayName": "⏎",
+          "startMargin": 1.0,
+          "width": 2.4967,
+          "style": "functional"
+        }
+      ]
+    },
+    {
+      "topMargin": 1.0,
+      "height": 1.0,
+      "keyItemList": [
+        {
+          "keyCode": 59,
+          "displayName": "Shift",
+          "startMargin": 0.0,
+          "width": 2.4967,
+          "style": "functional"
+        },
+        {
+          "keyCode": 54,
+          "displayName": "z",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "Z"
+        },
+        {
+          "keyCode": 52,
+          "displayName": "x",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "X"
+        },
+        {
+          "keyCode": 31,
+          "displayName": "c",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "C"
+        },
+        {
+          "keyCode": 50,
+          "displayName": "v",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "V"
+        },
+        {
+          "keyCode": 30,
+          "displayName": "b",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "B"
+        },
+        {
+          "keyCode": 42,
+          "displayName": "n",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "N"
+        },
+        {
+          "keyCode": 41,
+          "displayName": "m",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "M"
+        },
+        {
+          "keyCode": 55,
+          "displayName": ",",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "<"
+        },
+        {
+          "keyCode": 56,
+          "displayName": ".",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": ">"
+        },
+        {
+          "keyCode": 76,
+          "displayName": "/",
+          "startMargin": 1.0,
+          "width": 1.0,
+          "shiftDisplayName": "?"
+        },
+        {
+          "keyCode": 60,
+          "displayName": "Shift",
+          "startMargin": 1.0,
+          "width": 3.0953,
+          "style": "functional"
+        }
+      ]
+    },
+    {
+      "topMargin": 1.0,
+      "height": 1.0,
+      "keyItemList": [
+        {
+          "keyCode": 113,
+          "displayName": "Ctrl",
+          "startMargin": 0.0,
+          "width": 1.2995,
+          "style": "functional"
+        },
+        {
+          "keyCode": 117,
+          "displayName": "Win",
+          "startMargin": 1.0,
+          "width": 1.2995,
+          "style": "functional"
+        },
+        {
+          "keyCode": 57,
+          "displayName": "Alt",
+          "startMargin": 1.0,
+          "width": 1.2995,
+          "style": "functional"
+        },
+        {
+          "keyCode": 62,
+          "displayName": "Space",
+          "startMargin": 1.0,
+          "width": 7.2856
+        },
+        {
+          "keyCode": 58,
+          "displayName": "Alt",
+          "startMargin": 1.0,
+          "width": 1.2995,
+          "style": "functional"
+        },
+        {
+          "keyCode": 118,
+          "displayName": "Win",
+          "startMargin": 1.0,
+          "width": 1.2995,
+          "style": "functional"
+        },
+        {
+          "keyCode": 82,
+          "displayName": "Menu",
+          "startMargin": 1.0,
+          "width": 1.2995,
+          "style": "functional"
+        },
+        {
+          "keyCode": 114,
+          "displayName": "Ctrl",
+          "startMargin": 1.0,
+          "width": 1.2995,
+          "style": "functional"
+        }
+      ]
+    }
+  ],
+  "sidebar": {
+    "modelWeight": 540.32,
+    "gapWeight": 12.0,
+    "widthWeight": 139.68,
+    "labels": [
+      "control",
+      "number"
+    ],
+    "defaultIndex": 1,
+    "segments": [
+      {
+        "columns": 3,
+        "items": [
+          {
+            "keyCode": 120,
+            "displayName": "PrtSc",
+            "row": 0,
+            "column": 0
+          },
+          {
+            "keyCode": 116,
+            "displayName": "Scrl",
+            "row": 0,
+            "column": 1
+          },
+          {
+            "keyCode": 121,
+            "displayName": "Pause",
+            "row": 0,
+            "column": 2
+          },
+          {
+            "keyCode": 124,
+            "displayName": "Ins",
+            "row": 1,
+            "column": 0
+          },
+          {
+            "keyCode": 122,
+            "displayName": "Home",
+            "row": 1,
+            "column": 1
+          },
+          {
+            "keyCode": 92,
+            "displayName": "PgUP",
+            "row": 1,
+            "column": 2
+          },
+          {
+            "keyCode": 112,
+            "displayName": "Del",
+            "row": 2,
+            "column": 0
+          },
+          {
+            "keyCode": 123,
+            "displayName": "End",
+            "row": 2,
+            "column": 1
+          },
+          {
+            "keyCode": 93,
+            "displayName": "PgDn",
+            "row": 2,
+            "column": 2
+          },
+          {
+            "keyCode": 0,
+            "displayName": "",
+            "row": 3,
+            "column": 0,
+            "style": "disabled"
+          },
+          {
+            "keyCode": 19,
+            "displayName": "↑",
+            "row": 3,
+            "column": 1
+          },
+          {
+            "keyCode": 0,
+            "displayName": "",
+            "row": 3,
+            "column": 2,
+            "style": "disabled"
+          },
+          {
+            "keyCode": 21,
+            "displayName": "←",
+            "row": 4,
+            "column": 0
+          },
+          {
+            "keyCode": 20,
+            "displayName": "↓",
+            "row": 4,
+            "column": 1
+          },
+          {
+            "keyCode": 22,
+            "displayName": "→",
+            "row": 4,
+            "column": 2
+          }
+        ]
+      },
+      {
+        "columns": 4,
+        "items": [
+          {
+            "keyCode": 143,
+            "displayName": "Num",
+            "row": 0,
+            "column": 0
+          },
+          {
+            "keyCode": 154,
+            "displayName": "/",
+            "row": 0,
+            "column": 1
+          },
+          {
+            "keyCode": 155,
+            "displayName": "*",
+            "row": 0,
+            "column": 2
+          },
+          {
+            "keyCode": 156,
+            "displayName": "-",
+            "row": 0,
+            "column": 3
+          },
+          {
+            "keyCode": 151,
+            "displayName": "7",
+            "row": 1,
+            "column": 0
+          },
+          {
+            "keyCode": 152,
+            "displayName": "8",
+            "row": 1,
+            "column": 1
+          },
+          {
+            "keyCode": 153,
+            "displayName": "9",
+            "row": 1,
+            "column": 2
+          },
+          {
+            "keyCode": 157,
+            "displayName": "+",
+            "row": 1,
+            "column": 3,
+            "rowSpan": 2
+          },
+          {
+            "keyCode": 148,
+            "displayName": "4",
+            "row": 2,
+            "column": 0
+          },
+          {
+            "keyCode": 149,
+            "displayName": "5",
+            "row": 2,
+            "column": 1
+          },
+          {
+            "keyCode": 150,
+            "displayName": "6",
+            "row": 2,
+            "column": 2
+          },
+          {
+            "keyCode": 145,
+            "displayName": "1",
+            "row": 3,
+            "column": 0
+          },
+          {
+            "keyCode": 146,
+            "displayName": "2",
+            "row": 3,
+            "column": 1
+          },
+          {
+            "keyCode": 147,
+            "displayName": "3",
+            "row": 3,
+            "column": 2
+          },
+          {
+            "keyCode": 160,
+            "displayName": "⏎",
+            "row": 3,
+            "column": 3,
+            "rowSpan": 2,
+            "style": "functional"
+          },
+          {
+            "keyCode": 144,
+            "displayName": "0",
+            "row": 4,
+            "column": 0,
+            "columnSpan": 2
+          },
+          {
+            "keyCode": 158,
+            "displayName": ".",
+            "row": 4,
+            "column": 2
+          }
+        ]
+      }
+    ]
+  }
+}

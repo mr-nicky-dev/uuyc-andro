@@ -2,44 +2,44 @@ package A3;
 
 import androidx.viewpager2.widget.ViewPager2;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class i extends l {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f1233a;
+    public final /* synthetic */ int f1232a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ ViewPager2 f1234b;
+    public final /* synthetic */ ViewPager2 f1233b;
 
-    public /* synthetic */ i(ViewPager2 viewPager2, int i10) {
-        this.f1233a = i10;
-        this.f1234b = viewPager2;
+    public /* synthetic */ i(ViewPager2 viewPager2, int i7) {
+        this.f1232a = i7;
+        this.f1233b = viewPager2;
     }
 
     @Override // A3.l
-    public void a(int i10) {
-        switch (this.f1233a) {
+    public void a(int i7) {
+        switch (this.f1232a) {
             case 0:
-                if (i10 == 0) {
-                    this.f1234b.e();
+                if (i7 == 0) {
+                    this.f1233b.e();
                 }
                 break;
         }
     }
 
     @Override // A3.l
-    public final void c(int i10) {
-        switch (this.f1233a) {
+    public final void c(int i7) {
+        switch (this.f1232a) {
             case 0:
-                ViewPager2 viewPager2 = this.f1234b;
-                if (viewPager2.f20221d != i10) {
-                    viewPager2.f20221d = i10;
-                    viewPager2.f20235t.p();
+                ViewPager2 viewPager2 = this.f1233b;
+                if (viewPager2.f20772d != i7) {
+                    viewPager2.f20772d = i7;
+                    viewPager2.f20786t.i();
                 }
                 break;
             default:
-                ViewPager2 viewPager3 = this.f1234b;
+                ViewPager2 viewPager3 = this.f1233b;
                 viewPager3.clearFocus();
                 if (viewPager3.hasFocus()) {
                     viewPager3.j.requestFocus(2);

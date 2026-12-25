@@ -8,161 +8,161 @@ import java.io.IOException;
 import java.util.List;
 import java.util.concurrent.ConcurrentHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class x implements A0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public List f39067a;
+    public List f39356a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public List f39068b;
+    public List f39357b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public String f39069c;
+    public String f39358c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public String f39070d;
+    public String f39359d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public String f39071e;
+    public String f39360e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public Integer f39072f;
+    public Integer f39361f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public Integer f39073g;
+    public Integer f39362g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public String f39074h;
+    public String f39363h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public String f39075i;
+    public String f39364i;
     public Boolean j;
     public String k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public Boolean f39076l;
+    public Boolean f39365l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public String f39077m;
+    public String f39366m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public String f39078n;
+    public String f39367n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public String f39079o;
+    public String f39368o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public String f39080p;
+    public String f39369p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public String f39081q;
+    public String f39370q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public String f39082r;
+    public String f39371r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public ConcurrentHashMap f39083s;
+    public ConcurrentHashMap f39372s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public String f39084t;
+    public String f39373t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public V1 f39085u;
+    public V1 f39374u;
 
     @Override // io.sentry.A0
     public final void serialize(Y0 y6, S s10) throws IOException {
-        A0.w wVar = (A0.w) y6;
-        wVar.b();
-        if (this.f39069c != null) {
-            wVar.f("filename");
-            wVar.q(this.f39069c);
+        p281t8.a aVar = (p281t8.a) y6;
+        aVar.h();
+        if (this.f39358c != null) {
+            aVar.q("filename");
+            aVar.z(this.f39358c);
         }
-        if (this.f39070d != null) {
-            wVar.f("function");
-            wVar.q(this.f39070d);
+        if (this.f39359d != null) {
+            aVar.q("function");
+            aVar.z(this.f39359d);
         }
-        if (this.f39071e != null) {
-            wVar.f("module");
-            wVar.q(this.f39071e);
+        if (this.f39360e != null) {
+            aVar.q("module");
+            aVar.z(this.f39360e);
         }
-        if (this.f39072f != null) {
-            wVar.f("lineno");
-            wVar.p(this.f39072f);
+        if (this.f39361f != null) {
+            aVar.q("lineno");
+            aVar.y(this.f39361f);
         }
-        if (this.f39073g != null) {
-            wVar.f("colno");
-            wVar.p(this.f39073g);
+        if (this.f39362g != null) {
+            aVar.q("colno");
+            aVar.y(this.f39362g);
         }
-        if (this.f39074h != null) {
-            wVar.f("abs_path");
-            wVar.q(this.f39074h);
+        if (this.f39363h != null) {
+            aVar.q("abs_path");
+            aVar.z(this.f39363h);
         }
-        if (this.f39075i != null) {
-            wVar.f("context_line");
-            wVar.q(this.f39075i);
+        if (this.f39364i != null) {
+            aVar.q("context_line");
+            aVar.z(this.f39364i);
         }
         if (this.j != null) {
-            wVar.f("in_app");
-            wVar.o(this.j);
+            aVar.q("in_app");
+            aVar.x(this.j);
         }
         if (this.k != null) {
-            wVar.f("package");
-            wVar.q(this.k);
+            aVar.q("package");
+            aVar.z(this.k);
         }
-        if (this.f39076l != null) {
-            wVar.f("native");
-            wVar.o(this.f39076l);
+        if (this.f39365l != null) {
+            aVar.q("native");
+            aVar.x(this.f39365l);
         }
-        if (this.f39077m != null) {
-            wVar.f("platform");
-            wVar.q(this.f39077m);
+        if (this.f39366m != null) {
+            aVar.q("platform");
+            aVar.z(this.f39366m);
         }
-        if (this.f39078n != null) {
-            wVar.f("image_addr");
-            wVar.q(this.f39078n);
+        if (this.f39367n != null) {
+            aVar.q("image_addr");
+            aVar.z(this.f39367n);
         }
-        if (this.f39079o != null) {
-            wVar.f("symbol_addr");
-            wVar.q(this.f39079o);
+        if (this.f39368o != null) {
+            aVar.q("symbol_addr");
+            aVar.z(this.f39368o);
         }
-        if (this.f39080p != null) {
-            wVar.f("instruction_addr");
-            wVar.q(this.f39080p);
+        if (this.f39369p != null) {
+            aVar.q("instruction_addr");
+            aVar.z(this.f39369p);
         }
-        if (this.f39081q != null) {
-            wVar.f("addr_mode");
-            wVar.q(this.f39081q);
+        if (this.f39370q != null) {
+            aVar.q("addr_mode");
+            aVar.z(this.f39370q);
         }
-        if (this.f39084t != null) {
-            wVar.f("raw_function");
-            wVar.q(this.f39084t);
+        if (this.f39373t != null) {
+            aVar.q("raw_function");
+            aVar.z(this.f39373t);
         }
-        if (this.f39082r != null) {
-            wVar.f("symbol");
-            wVar.q(this.f39082r);
+        if (this.f39371r != null) {
+            aVar.q("symbol");
+            aVar.z(this.f39371r);
         }
-        if (this.f39085u != null) {
-            wVar.f("lock");
-            wVar.m(s10, this.f39085u);
+        if (this.f39374u != null) {
+            aVar.q("lock");
+            aVar.w(s10, this.f39374u);
         }
-        List list = this.f39067a;
+        List list = this.f39356a;
         if (list != null && !list.isEmpty()) {
-            wVar.f("pre_context");
-            wVar.m(s10, this.f39067a);
+            aVar.q("pre_context");
+            aVar.w(s10, this.f39356a);
         }
-        List list2 = this.f39068b;
+        List list2 = this.f39357b;
         if (list2 != null && !list2.isEmpty()) {
-            wVar.f("post_context");
-            wVar.m(s10, this.f39068b);
+            aVar.q("post_context");
+            aVar.w(s10, this.f39357b);
         }
-        ConcurrentHashMap concurrentHashMap = this.f39083s;
+        ConcurrentHashMap concurrentHashMap = this.f39372s;
         if (concurrentHashMap != null) {
             for (String str : concurrentHashMap.keySet()) {
-                p109h8.e.n(this.f39083s, str, wVar, str, s10);
+                p112h8.e.n(this.f39372s, str, aVar, str, s10);
             }
         }
-        wVar.c();
+        aVar.k();
     }
 }

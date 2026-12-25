@@ -5,17 +5,17 @@ import android.os.IBinder;
 import android.os.IInterface;
 import android.os.Parcel;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface IPushCallback extends IInterface {
     void onResult(DataBuffer dataBuffer);
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class Stub extends Binder implements IPushCallback {
         private static final String DESCRIPTOR = "com.hihonor.push.framework.aidl.IPushCallback";
         public static final int TRANSACTION_onResult = 1;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static class Proxy implements IPushCallback {
             public static IPushCallback sDefaultImpl;
             private IBinder mRemote;
@@ -85,10 +85,10 @@ public interface IPushCallback extends IInterface {
         }
 
         @Override // android.os.Binder
-        public boolean onTransact(int i10, Parcel parcel, Parcel parcel2, int i11) {
-            if (i10 != 1) {
-                if (i10 != 1598968902) {
-                    return super.onTransact(i10, parcel, parcel2, i11);
+        public boolean onTransact(int i7, Parcel parcel, Parcel parcel2, int i10) {
+            if (i7 != 1) {
+                if (i7 != 1598968902) {
+                    return super.onTransact(i7, parcel, parcel2, i10);
                 }
                 parcel2.writeString(DESCRIPTOR);
                 return true;
@@ -105,7 +105,7 @@ public interface IPushCallback extends IInterface {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Default implements IPushCallback {
         @Override // android.os.IInterface
         public IBinder asBinder() {

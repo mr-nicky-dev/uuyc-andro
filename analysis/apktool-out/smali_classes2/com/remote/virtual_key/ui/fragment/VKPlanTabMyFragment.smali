@@ -1,18 +1,18 @@
 .class public final Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;
 .super Lcom/remote/provider/BlinkFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final synthetic j:[LVe/e;
+.field public static final synthetic j:[LXe/e;
 
 
 # instance fields
-.field public final g:LI7/g;
+.field public final g:Lio/sentry/internal/debugmeta/c;
 
 .field public final h:Ljava/lang/Object;
 
-.field public final i:Lye/p;
+.field public final i:LAe/q;
 
 
 # direct methods
@@ -20,7 +20,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, LOe/p;
+    new-instance v0, LQe/p;
 
     .line 2
     .line 3
@@ -39,12 +39,12 @@
     const/4 v4, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LOe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2, v3, v4}, LQe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v1, LOe/w;->a:LOe/x;
+    sget-object v1, LQe/w;->a:LQe/x;
 
     .line 14
     .line 15
@@ -56,7 +56,7 @@
     const/4 v1, 0x1
 
     .line 19
-    new-array v1, v1, [LVe/e;
+    new-array v1, v1, [LXe/e;
 
     .line 20
     .line 21
@@ -64,7 +64,7 @@
 
     .line 22
     .line 23
-    sput-object v1, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->j:[LVe/e;
+    sput-object v1, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->j:[LXe/e;
 
     .line 24
     .line 25
@@ -80,11 +80,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lsd/t0;->i:Lsd/t0;
+    sget-object v0, Lud/q0;->i:Lud/q0;
 
     .line 5
     .line 6
-    invoke-static {p0, v0}, Lp4/g;->i(Landroidx/fragment/app/Fragment;LNe/d;)LI7/g;
+    invoke-static {p0, v0}, LE/e;->m(Landroidx/fragment/app/Fragment;LPe/d;)Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
@@ -92,40 +92,40 @@
     move-result-object v0
 
     .line 10
-    iput-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->g:LI7/g;
+    iput-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->g:Lio/sentry/internal/debugmeta/c;
 
     .line 11
     .line 12
-    new-instance v0, Lsd/s0;
+    new-instance v0, Lud/p0;
 
     .line 13
     .line 14
     const/4 v1, 0x0
 
     .line 15
-    invoke-direct {v0, p0, v1}, Lsd/s0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;I)V
+    invoke-direct {v0, p0, v1}, Lud/p0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;I)V
 
     .line 16
     .line 17
     .line 18
-    sget-object v1, Lye/i;->c:Lye/i;
+    sget-object v1, LAe/j;->c:LAe/j;
 
     .line 19
     .line 20
-    new-instance v2, Lsd/k;
+    new-instance v2, Lud/k;
 
     .line 21
     .line 22
-    const/16 v3, 0xc
+    const/16 v3, 0xd
 
     .line 23
     .line 24
-    invoke-direct {v2, p0, v0, v3}, Lsd/k;-><init>(Landroidx/fragment/app/Fragment;LNe/a;I)V
+    invoke-direct {v2, p0, v0, v3}, Lud/k;-><init>(Landroidx/fragment/app/Fragment;LPe/a;I)V
 
     .line 25
     .line 26
     .line 27
-    invoke-static {v1, v2}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v1, v2}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 28
     .line 29
@@ -137,19 +137,19 @@
 
     .line 32
     .line 33
-    new-instance v0, Lsd/s0;
+    new-instance v0, Lud/p0;
 
     .line 34
     .line 35
     const/4 v1, 0x1
 
     .line 36
-    invoke-direct {v0, p0, v1}, Lsd/s0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;I)V
+    invoke-direct {v0, p0, v1}, Lud/p0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;I)V
 
     .line 37
     .line 38
     .line 39
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 40
     .line 41
@@ -157,7 +157,7 @@
     move-result-object v0
 
     .line 43
-    iput-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->i:Lye/p;
+    iput-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->i:LAe/q;
 
     .line 44
     .line 45
@@ -166,16 +166,16 @@
 
 
 # virtual methods
-.method public final l()V
+.method public final k()V
     .locals 10
 
     .line 1
-    invoke-super {p0}, Lcom/remote/provider/BlinkFragment;->l()V
+    invoke-super {p0}, Lcom/remote/provider/BlinkFragment;->k()V
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->m()Lld/m;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->l()Lnd/m;
 
     .line 5
     .line 6
@@ -183,7 +183,7 @@
     move-result-object v0
 
     .line 8
-    iget-object v0, v0, Lld/m;->a:Lcom/remote/widget/view/RefreshLoadLayout;
+    iget-object v0, v0, Lnd/m;->a:Lcom/remote/widget/view/RefreshLoadLayout;
 
     .line 9
     .line 10
@@ -191,16 +191,16 @@
 
     .line 11
     .line 12
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 13
     .line 14
     .line 15
-    sget-object v2, Lha/s;->a:Lye/p;
+    sget-object v2, Lja/q;->a:LAe/q;
 
     .line 16
     .line 17
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->m()Lld/m;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->l()Lnd/m;
 
     .line 18
     .line 19
@@ -208,7 +208,7 @@
     move-result-object v2
 
     .line 21
-    iget-object v2, v2, Lld/m;->a:Lcom/remote/widget/view/RefreshLoadLayout;
+    iget-object v2, v2, Lnd/m;->a:Lcom/remote/widget/view/RefreshLoadLayout;
 
     .line 22
     .line 23
@@ -224,12 +224,12 @@
 
     .line 28
     .line 29
-    invoke-static {v2, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 30
     .line 31
     .line 32
-    invoke-static {v2}, Lha/s;->b(Landroid/content/Context;)Z
+    invoke-static {v2}, Lja/q;->b(Landroid/content/Context;)Z
 
     .line 33
     .line 34
@@ -267,7 +267,7 @@
 
     .line 49
     .line 50
-    invoke-static {v3}, Lm5/e;->E(I)I
+    invoke-static {v3}, LD5/a;->D(I)I
 
     .line 51
     .line 52
@@ -286,7 +286,7 @@
 
     .line 57
     :goto_0
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->m()Lld/m;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->l()Lnd/m;
 
     .line 58
     .line 59
@@ -294,11 +294,11 @@
     move-result-object v3
 
     .line 61
-    iget-object v4, v3, Lld/m;->a:Lcom/remote/widget/view/RefreshLoadLayout;
+    iget-object v4, v3, Lnd/m;->a:Lcom/remote/widget/view/RefreshLoadLayout;
 
     .line 62
     .line 63
-    invoke-static {v4, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 64
     .line 65
@@ -329,12 +329,12 @@
     const/4 v6, 0x0
 
     .line 78
-    invoke-static/range {v4 .. v9}, Lba/n;->G(Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;I)V
+    invoke-static/range {v4 .. v9}, Lda/o;->G(Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;I)V
 
     .line 79
     .line 80
     .line 81
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->m()Lld/m;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->l()Lnd/m;
 
     .line 82
     .line 83
@@ -342,7 +342,7 @@
     move-result-object v0
 
     .line 85
-    iget-object v0, v0, Lld/m;->b:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v0, v0, Lnd/m;->b:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 86
     .line 87
@@ -402,11 +402,11 @@
     return-void
 .end method
 
-.method public final m()Lld/m;
+.method public final l()Lnd/m;
     .locals 2
 
     .line 1
-    sget-object v0, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->j:[LVe/e;
+    sget-object v0, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->j:[LXe/e;
 
     .line 2
     .line 3
@@ -417,11 +417,11 @@
 
     .line 5
     .line 6
-    iget-object v1, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->g:LI7/g;
+    iget-object v1, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->g:Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v1, p0, v0}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
+    invoke-virtual {v1, p0, v0}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
 
     .line 9
     .line 10
@@ -429,10 +429,33 @@
     move-result-object v0
 
     .line 12
-    check-cast v0, Lld/m;
+    check-cast v0, Lnd/m;
 
     .line 13
     .line 14
+    return-object v0
+.end method
+
+.method public final n()Lzd/e;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->h:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, Lzd/e;
+
+    .line 8
+    .line 9
     return-object v0
 .end method
 
@@ -444,12 +467,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->m()Lld/m;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->l()Lnd/m;
 
     .line 7
     .line 8
@@ -457,7 +480,7 @@
     move-result-object p1
 
     .line 10
-    iget-object p1, p1, Lld/m;->a:Lcom/remote/widget/view/RefreshLoadLayout;
+    iget-object p1, p1, Lnd/m;->a:Lcom/remote/widget/view/RefreshLoadLayout;
 
     .line 11
     .line 12
@@ -465,7 +488,7 @@
 
     .line 13
     .line 14
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -481,7 +504,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -491,7 +514,7 @@
     .line 7
     .line 8
     .line 9
-    new-instance p1, Lde/k;
+    new-instance p1, Lfe/k;
 
     .line 10
     .line 11
@@ -499,7 +522,7 @@
 
     .line 12
     .line 13
-    invoke-static {p2}, Lm5/e;->E(I)I
+    invoke-static {p2}, LD5/a;->D(I)I
 
     .line 14
     .line 15
@@ -507,7 +530,7 @@
     move-result v0
 
     .line 17
-    invoke-static {p2}, Lm5/e;->E(I)I
+    invoke-static {p2}, LD5/a;->D(I)I
 
     .line 18
     .line 19
@@ -518,7 +541,7 @@
     const/4 v2, 0x0
 
     .line 22
-    invoke-static {p2}, Lm5/e;->E(I)I
+    invoke-static {p2}, LD5/a;->D(I)I
 
     .line 23
     .line 24
@@ -526,36 +549,36 @@
     move-result p2
 
     .line 26
-    invoke-direct {p1, v0, v1, v2, p2}, Lde/k;-><init>(IIII)V
+    invoke-direct {p1, v0, v1, v2, p2}, Lfe/k;-><init>(IIII)V
 
     .line 27
     .line 28
     .line 29
-    new-instance p2, Lsd/q0;
+    new-instance p2, Lud/n0;
 
     .line 30
     .line 31
     const/4 v0, 0x0
 
     .line 32
-    invoke-direct {p2, p0, v0}, Lsd/q0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;I)V
+    invoke-direct {p2, p0, v0}, Lud/n0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;I)V
 
     .line 33
     .line 34
     .line 35
-    new-instance v0, Lsd/q0;
+    new-instance v0, Lud/n0;
 
     .line 36
     .line 37
     const/4 v1, 0x1
 
     .line 38
-    invoke-direct {v0, p0, v1}, Lsd/q0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;I)V
+    invoke-direct {v0, p0, v1}, Lud/n0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;I)V
 
     .line 39
     .line 40
     .line 41
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->m()Lld/m;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->l()Lnd/m;
 
     .line 42
     .line 43
@@ -563,7 +586,7 @@
     move-result-object v1
 
     .line 45
-    iget-object v3, v1, Lld/m;->a:Lcom/remote/widget/view/RefreshLoadLayout;
+    iget-object v3, v1, Lnd/m;->a:Lcom/remote/widget/view/RefreshLoadLayout;
 
     .line 46
     .line 47
@@ -583,7 +606,7 @@
 
     .line 54
     .line 55
-    invoke-static {v2, v4}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 56
     .line 57
@@ -603,7 +626,7 @@
 
     .line 64
     .line 65
-    invoke-static {v2}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
+    invoke-static {v2}, Lkf/N;->c(Ljava/lang/Object;)Lkf/Z;
 
     .line 66
     .line 67
@@ -611,14 +634,14 @@
     move-result-object v4
 
     .line 69
-    new-instance v2, Lsd/r0;
+    new-instance v2, Lud/o0;
 
     .line 70
     .line 71
     const/4 v5, 0x0
 
     .line 72
-    invoke-direct {v2, v4, v5}, Lsd/r0;-><init>(Lhf/Z;I)V
+    invoke-direct {v2, v4, v5}, Lud/o0;-><init>(Lkf/Z;I)V
 
     .line 73
     .line 74
@@ -640,7 +663,7 @@
     .line 82
     .line 83
     .line 84
-    invoke-virtual {v1, v5}, Landroidx/compose/ui/platform/ComposeView;->setContent(LNe/f;)V
+    invoke-virtual {v1, v5}, Landroidx/compose/ui/platform/ComposeView;->setContent(LPe/f;)V
 
     .line 85
     .line 86
@@ -650,35 +673,35 @@
     .line 88
     .line 89
     .line 90
-    new-instance v1, LU7/e;
+    new-instance v1, Lud/t0;
 
     .line 91
     .line 92
-    invoke-direct {v1, v4}, LU7/e;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v1, v4}, Lud/t0;-><init>(Ljava/lang/Object;)V
 
     .line 93
     .line 94
     .line 95
-    invoke-virtual {v3, v1}, Lcom/remote/widget/view/RefreshLoadLayout;->setRefreshLoadListener(Lde/q;)V
+    invoke-virtual {v3, v1}, Lcom/remote/widget/view/RefreshLoadLayout;->setRefreshLoadListener(Lfe/q;)V
 
     .line 96
     .line 97
     .line 98
-    new-instance v1, Lq5/d;
+    new-instance v1, LU3/m;
 
     .line 99
     .line 100
-    invoke-direct {v1, p0, v4, v3}, Lq5/d;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;Lhf/Z;Lcom/remote/widget/view/RefreshLoadLayout;)V
+    invoke-direct {v1, p0, v4, v3}, LU3/m;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;Lkf/Z;Lcom/remote/widget/view/RefreshLoadLayout;)V
 
     .line 101
     .line 102
     .line 103
-    invoke-virtual {v3, v1}, Lcom/remote/widget/view/RefreshLoadLayout;->setRefreshLoadFullyListener(Lde/p;)V
+    invoke-virtual {v3, v1}, Lcom/remote/widget/view/RefreshLoadLayout;->setRefreshLoadFullyListener(Lfe/p;)V
 
     .line 104
     .line 105
     .line 106
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->q()Lxd/d;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->n()Lzd/e;
 
     .line 107
     .line 108
@@ -686,15 +709,15 @@
     move-result-object v5
 
     .line 110
-    iget-object v1, v5, Lxd/d;->q:Lhf/I;
+    iget-object v1, v5, Lzd/e;->q:Lkf/I;
 
     .line 111
     .line 112
-    iget-object v1, v1, Lhf/I;->a:Lhf/X;
+    iget-object v1, v1, Lkf/I;->a:Lkf/X;
 
     .line 113
     .line 114
-    invoke-interface {v1}, Lhf/X;->getValue()Ljava/lang/Object;
+    invoke-interface {v1}, Lkf/X;->getValue()Ljava/lang/Object;
 
     .line 115
     .line 116
@@ -722,11 +745,11 @@
 
     .line 127
     .line 128
-    iget-object v1, v5, Lxd/d;->g:Lhf/Z;
+    iget-object v1, v5, Lzd/e;->g:Lkf/Z;
 
     .line 129
     .line 130
-    invoke-virtual {v1}, Lhf/Z;->getValue()Ljava/lang/Object;
+    invoke-virtual {v1}, Lkf/Z;->getValue()Ljava/lang/Object;
 
     .line 131
     .line 132
@@ -746,7 +769,7 @@
     move-result-object v1
 
     .line 140
-    invoke-static {v1, v8}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v8}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 141
     .line 142
@@ -759,26 +782,26 @@
     move-result-object v1
 
     .line 147
-    new-instance v2, Lg9/U;
+    new-instance v2, Lg3/b;
 
     .line 148
     .line 149
-    const/16 v7, 0xe
+    const/16 v7, 0xf
 
     .line 150
     .line 151
-    invoke-direct/range {v2 .. v7}, Lg9/U;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;LCe/d;I)V
+    invoke-direct/range {v2 .. v7}, Lg3/b;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;LEe/e;I)V
 
     .line 152
     .line 153
     .line 154
-    invoke-static {v1, v2}, Lhe/c;->I(Lef/B;LNe/f;)Lef/z0;
+    invoke-static {v1, v2}, Lm5/d;->X(Lgf/B;LPe/f;)Lgf/z0;
 
     .line 155
     .line 156
     .line 157
     :cond_0
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->m()Lld/m;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->l()Lnd/m;
 
     .line 158
     .line 159
@@ -786,7 +809,7 @@
     move-result-object v1
 
     .line 161
-    iget-object v1, v1, Lld/m;->b:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v1, v1, Lnd/m;->b:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 162
     .line 163
@@ -809,11 +832,11 @@
     .line 172
     .line 173
     .line 174
-    new-instance v2, Lqd/a;
+    new-instance v2, Lsd/a;
 
     .line 175
     .line 176
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->q()Lxd/d;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->n()Lzd/e;
 
     .line 177
     .line 178
@@ -821,11 +844,11 @@
     move-result-object v3
 
     .line 180
-    iget-object v3, v3, Lxd/d;->b:Lic/f;
+    iget-object v3, v3, Lzd/e;->b:Lkc/f;
 
     .line 181
     .line 182
-    invoke-virtual {v3}, Lic/f;->b()Z
+    invoke-virtual {v3}, Lkc/f;->b()Z
 
     .line 183
     .line 184
@@ -833,7 +856,7 @@
     move-result v3
 
     .line 186
-    invoke-direct {v2, p2, v0, v3}, Lqd/a;-><init>(LNe/d;LNe/d;Z)V
+    invoke-direct {v2, p2, v0, v3}, Lsd/a;-><init>(LPe/d;LPe/d;Z)V
 
     .line 187
     .line 188
@@ -856,7 +879,7 @@
     move-result-object p1
 
     .line 199
-    invoke-static {p1, v8}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v8}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 200
     .line 201
@@ -869,19 +892,19 @@
     move-result-object p1
 
     .line 206
-    new-instance p2, Lsd/v0;
+    new-instance p2, Lud/s0;
 
     .line 207
     .line 208
     const/4 v0, 0x0
 
     .line 209
-    invoke-direct {p2, p0, v6, v0}, Lsd/v0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;LCe/d;I)V
+    invoke-direct {p2, p0, v6, v0}, Lud/s0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;LEe/e;I)V
 
     .line 210
     .line 211
     .line 212
-    invoke-static {p1, p2}, Lhe/c;->I(Lef/B;LNe/f;)Lef/z0;
+    invoke-static {p1, p2}, Lm5/d;->X(Lgf/B;LPe/f;)Lgf/z0;
 
     .line 213
     .line 214
@@ -894,7 +917,7 @@
     move-result-object p1
 
     .line 219
-    invoke-static {p1, v8}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v8}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 220
     .line 221
@@ -907,19 +930,19 @@
     move-result-object p1
 
     .line 226
-    new-instance p2, Lsd/v0;
+    new-instance p2, Lud/s0;
 
     .line 227
     .line 228
     const/4 v0, 0x1
 
     .line 229
-    invoke-direct {p2, p0, v6, v0}, Lsd/v0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;LCe/d;I)V
+    invoke-direct {p2, p0, v6, v0}, Lud/s0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;LEe/e;I)V
 
     .line 230
     .line 231
     .line 232
-    invoke-static {p1, p2}, Lhe/c;->I(Lef/B;LNe/f;)Lef/z0;
+    invoke-static {p1, p2}, Lm5/d;->X(Lgf/B;LPe/f;)Lgf/z0;
 
     .line 233
     .line 234
@@ -927,34 +950,11 @@
     return-void
 .end method
 
-.method public final q()Lxd/d;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->h:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, Lxd/d;
-
-    .line 8
-    .line 9
-    return-object v0
-.end method
-
-.method public final r(Ljava/lang/String;)V
+.method public final p(Ljava/lang/String;)V
     .locals 4
 
     .line 1
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->m()Lld/m;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanTabMyFragment;->l()Lnd/m;
 
     .line 2
     .line 3
@@ -962,7 +962,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, Lld/m;->b:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v0, v0, Lnd/m;->b:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 6
     .line 7
@@ -978,24 +978,24 @@
 
     .line 12
     .line 13
-    invoke-static {v1, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 14
     .line 15
     .line 16
-    check-cast v1, Lqd/a;
+    check-cast v1, Lsd/a;
 
     .line 17
     .line 18
-    new-instance v2, LB9/i0;
+    new-instance v2, LC9/d0;
 
     .line 19
     .line 20
-    const/16 v3, 0x15
+    const/16 v3, 0x16
 
     .line 21
     .line 22
-    invoke-direct {v2, v1, p1, v0, v3}, LB9/i0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v2, v1, p1, v0, v3}, LC9/d0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 23
     .line 24

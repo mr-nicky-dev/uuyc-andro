@@ -1,34 +1,33 @@
 package com.remote.virtual_key.ui.view;
 
-import Oe.k;
-import Qe.b;
+import Qe.k;
+import Se.b;
 import android.content.res.Resources;
 import android.view.ViewGroup;
 import androidx.appcompat.widget.AppCompatImageView;
-import p179m5.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class WheelOutRingView extends AppCompatImageView {
     private final int getWheelPadding() {
         Resources resources = getResources();
         k.d(resources, "getResources(...)");
-        return e.C(resources, 6);
+        return D5.a.B(resources, 6);
     }
 
     private final float getWheelRate() {
         return 1.4f;
     }
 
-    public final void a(float f10, float f11, int i10) {
-        int iY = b.y((i10 - getWheelPadding()) * getWheelRate());
+    public final void a(float f10, float f11, int i7) {
+        int iR = b.r((i7 - getWheelPadding()) * getWheelRate());
         ViewGroup.LayoutParams layoutParams = getLayoutParams();
-        int i11 = iY * 2;
-        layoutParams.width = i11;
-        layoutParams.height = i11;
+        int i10 = iR * 2;
+        layoutParams.width = i10;
+        layoutParams.height = i10;
         setLayoutParams(layoutParams);
-        float f12 = i10;
-        float f13 = iY;
+        float f12 = i7;
+        float f13 = iR;
         setX((f10 + f12) - f13);
         setY((f11 + f12) - f13);
     }

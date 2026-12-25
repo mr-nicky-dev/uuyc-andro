@@ -1,18 +1,18 @@
 .class public interface abstract Lq1/o;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lq1/l;
 
 
 # virtual methods
-.method public P()V
+.method public R()V
     .locals 0
 
     .line 1
     return-void
 .end method
 
-.method public abstract s(Lq1/J;)V
+.method public abstract u(Lq1/J;)V
 .end method

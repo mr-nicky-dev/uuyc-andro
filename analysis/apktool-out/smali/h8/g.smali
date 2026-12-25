@@ -1,6 +1,6 @@
 .class public final Lh8/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -265,7 +265,7 @@
     move-result-object v0
 
     .line 18
-    invoke-static {v0}, Li1/c;->O(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->I(Ljava/lang/String;)V
 
     .line 19
     .line 20
@@ -753,7 +753,7 @@
     move-result-object v8
 
     .line 240
-    invoke-static {v8}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v8}, LF/h;->z(Ljava/lang/String;)V
 
     .line 241
     .line 242
@@ -782,7 +782,7 @@
     move-result v5
 
     .line 255
-    invoke-static {v5}, Li1/c;->K(Z)V
+    invoke-static {v5}, LF/h;->G(Z)V
 
     .line 256
     .line 257
@@ -921,7 +921,7 @@
     move-result-object v8
 
     .line 325
-    invoke-static {v8}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v8}, LF/h;->z(Ljava/lang/String;)V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
 
@@ -1087,7 +1087,7 @@
     move-result-object v1
 
     .line 413
-    invoke-static {v1}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v1}, LF/h;->z(Ljava/lang/String;)V
 
     .line 414
     .line 415
@@ -1596,7 +1596,7 @@
 
     .line 7
     .line 8
-    invoke-static {v1}, Li1/c;->L(Ljava/lang/String;)V
+    invoke-static {v1}, LF/h;->H(Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -1605,7 +1605,7 @@
 
     .line 12
     .line 13
-    check-cast v1, Lr8/a;
+    check-cast v1, LU3/i;
 
     .line 14
     .line 15
@@ -1626,12 +1626,12 @@
 
     .line 20
     .line 21
-    invoke-static {v3}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v3}, LF/h;->z(Ljava/lang/String;)V
 
     .line 22
     .line 23
     .line 24
-    iget-object v3, v1, Lr8/a;->e:Ljava/lang/Object;
+    iget-object v3, v1, LU3/i;->e:Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -1647,7 +1647,7 @@
     .line 30
     .line 31
     .line 32
-    iget-object v3, v1, Lr8/a;->d:Ljava/lang/Object;
+    iget-object v3, v1, LU3/i;->d:Ljava/lang/Object;
 
     .line 33
     .line 34
@@ -1663,11 +1663,11 @@
     .line 38
     .line 39
     .line 40
-    iput-object v2, v1, Lr8/a;->b:Ljava/lang/Object;
+    iput-object v2, v1, LU3/i;->b:Ljava/lang/Object;
 
     .line 41
     .line 42
-    iput-object v2, v1, Lr8/a;->c:Ljava/lang/Object;
+    iput-object v2, v1, LU3/i;->c:Ljava/lang/Object;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -1735,7 +1735,7 @@
 
     .line 64
     .line 65
-    invoke-static {}, Lt8/a;->q()Lt8/a;
+    invoke-static {}, Lt8/a;->i()Lt8/a;
 
     .line 66
     .line 67
@@ -1795,7 +1795,7 @@
 
 # virtual methods
 .method public final declared-synchronized b()V
-    .locals 4
+    .locals 3
 
     .line 1
     monitor-enter p0
@@ -1850,7 +1850,7 @@
     monitor-exit v0
 
     .line 22
-    invoke-static {}, Lr8/c;->d()Lr8/c;
+    invoke-static {}, Lr8/b;->d()Lr8/b;
 
     .line 23
     .line 24
@@ -1858,12 +1858,12 @@
     move-result-object v0
 
     .line 26
-    invoke-virtual {v0}, Lr8/c;->a()V
+    invoke-virtual {v0}, Lr8/b;->b()V
 
     .line 27
     .line 28
     .line 29
-    invoke-static {}, Lm8/a;->c()Lm8/a;
+    invoke-static {}, Lm8/a;->d()Lm8/a;
 
     .line 30
     .line 31
@@ -1908,7 +1908,7 @@
     monitor-exit v0
 
     .line 48
-    invoke-static {}, Lp8/d;->l()Lp8/d;
+    invoke-static {}, Lp8/d;->u()Lp8/d;
 
     .line 49
     .line 50
@@ -1926,115 +1926,112 @@
 
     .line 54
     .line 55
-    const/4 v3, 0x0
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
     .line 56
-    invoke-direct {v2, v3}, Lp8/d;-><init>(I)V
-
     .line 57
     .line 58
-    .line 59
-    sput-object v2, Lp8/d;->b:Lp8/d;
+    sput-object v2, Lp8/d;->a:Lp8/d;
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
+    .line 59
     .line 60
-    .line 61
     :try_start_6
     monitor-exit v0
 
-    .line 62
+    .line 61
     invoke-static {}, Ll8/a;->c()Ll8/a;
 
+    .line 62
     .line 63
     .line 64
-    .line 65
     move-result-object v0
 
-    .line 66
+    .line 65
     iput-boolean v1, v0, Ll8/a;->b:Z
 
+    .line 66
     .line 67
-    .line 68
     iput-boolean v1, v0, Ll8/a;->a:Z
 
+    .line 68
     .line 69
-    .line 70
     const-wide/16 v0, 0x0
 
+    .line 70
     .line 71
-    .line 72
     iput-wide v0, p0, Lh8/g;->A:J
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_0
 
+    .line 72
     .line 73
-    .line 74
     monitor-exit p0
 
-    .line 75
+    .line 74
     return-void
 
-    .line 76
+    .line 75
     :catchall_0
     move-exception v0
 
-    .line 77
+    .line 76
     goto :goto_0
 
-    .line 78
+    .line 77
     :catchall_1
     move-exception v1
 
-    .line 79
+    .line 78
     :try_start_7
     monitor-exit v0
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_1
 
-    .line 80
+    .line 79
     :try_start_8
     throw v1
     :try_end_8
     .catchall {:try_start_8 .. :try_end_8} :catchall_0
 
-    .line 81
+    .line 80
     :catchall_2
     move-exception v1
 
-    .line 82
+    .line 81
     :try_start_9
     monitor-exit v0
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_2
 
-    .line 83
+    .line 82
     :try_start_a
     throw v1
     :try_end_a
     .catchall {:try_start_a .. :try_end_a} :catchall_0
 
-    .line 84
+    .line 83
     :catchall_3
     move-exception v1
 
-    .line 85
+    .line 84
     :try_start_b
     monitor-exit v0
     :try_end_b
     .catchall {:try_start_b .. :try_end_b} :catchall_3
 
-    .line 86
+    .line 85
     :try_start_c
     throw v1
 
-    .line 87
+    .line 86
     :goto_0
     monitor-exit p0
     :try_end_c
     .catchall {:try_start_c .. :try_end_c} :catchall_0
 
-    .line 88
+    .line 87
     throw v0
 .end method
 
@@ -2360,7 +2357,7 @@
     move-result-object v3
 
     .line 166
-    invoke-static {v3}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v3}, LF/h;->z(Ljava/lang/String;)V
 
     .line 167
     .line 168
@@ -2661,7 +2658,7 @@
     move-result-object v0
 
     .line 323
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 324
     .line 325
@@ -2723,7 +2720,7 @@
     move-result-object v0
 
     .line 352
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 353
     .line 354
@@ -2751,7 +2748,7 @@
     .line 363
     .line 364
     .line 365
-    invoke-static {}, Lh8/h;->o()Lh8/h;
+    invoke-static {}, Lh8/h;->h()Lh8/h;
 
     .line 366
     .line 367
@@ -2807,7 +2804,7 @@
 
     .line 394
     .line 395
-    invoke-static {v0}, Li1/c;->K(Z)V
+    invoke-static {v0}, LF/h;->G(Z)V
 
     .line 396
     .line 397
@@ -3345,7 +3342,7 @@
 
     .line 649
     .line 650
-    invoke-static {v0, p2, v1}, Lc0/c0;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, p2, v1}, Lcom/meizu/cloud/pushsdk/handler/e;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 651
     .line 652
@@ -3485,7 +3482,7 @@
     move-result-object v0
 
     .line 16
-    invoke-static {v0}, Li1/c;->O(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->I(Ljava/lang/String;)V
 
     .line 17
     .line 18

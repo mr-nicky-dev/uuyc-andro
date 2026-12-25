@@ -1,17 +1,17 @@
 package androidx.compose.ui.input.rotary;
 
 import S0.o;
-import p236q1.AbstractC2278a0;
-import p250r1.C2395n;
+import p234q1.AbstractC2287a0;
+import p249r1.C2372n;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class RotaryInputElement extends AbstractC2278a0 {
-    @Override // p236q1.AbstractC2278a0
+final class RotaryInputElement extends AbstractC2287a0 {
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        C2395n c2395n = C2395n.f44457e;
+        C2372n c2372n = C2372n.f44711e;
         p176m1.a aVar = new p176m1.a();
-        aVar.f41513o = c2395n;
+        aVar.f41330o = c2372n;
         return aVar;
     }
 
@@ -20,11 +20,11 @@ final class RotaryInputElement extends AbstractC2278a0 {
     }
 
     public final int hashCode() {
-        return C2395n.f44457e.hashCode() * 31;
+        return C2372n.f44711e.hashCode() * 31;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        ((p176m1.a) oVar).f41513o = C2395n.f44457e;
+        ((p176m1.a) oVar).f41330o = C2372n.f44711e;
     }
 }

@@ -1,6 +1,6 @@
 .class public final Landroidx/lifecycle/ProcessLifecycleOwner;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroidx/lifecycle/v;
@@ -23,9 +23,9 @@
 
 .field public final f:Landroidx/lifecycle/x;
 
-.field public final g:LVb/b;
+.field public final g:LXb/b;
 
-.field public final h:LA0/C;
+.field public final h:Lm8/b;
 
 
 # direct methods
@@ -82,36 +82,36 @@
 
     .line 15
     .line 16
-    new-instance v0, LVb/b;
+    new-instance v0, LXb/b;
 
     .line 17
     .line 18
     const/4 v1, 0x4
 
     .line 19
-    invoke-direct {v0, v1, p0}, LVb/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LXb/b;-><init>(ILjava/lang/Object;)V
 
     .line 20
     .line 21
     .line 22
-    iput-object v0, p0, Landroidx/lifecycle/ProcessLifecycleOwner;->g:LVb/b;
+    iput-object v0, p0, Landroidx/lifecycle/ProcessLifecycleOwner;->g:LXb/b;
 
     .line 23
     .line 24
-    new-instance v0, LA0/C;
+    new-instance v0, Lm8/b;
 
     .line 25
     .line 26
-    const/16 v1, 0x8
+    const/16 v1, 0x10
 
     .line 27
     .line 28
-    invoke-direct {v0, v1, p0}, LA0/C;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lm8/b;-><init>(ILjava/lang/Object;)V
 
     .line 29
     .line 30
     .line 31
-    iput-object v0, p0, Landroidx/lifecycle/ProcessLifecycleOwner;->h:LA0/C;
+    iput-object v0, p0, Landroidx/lifecycle/ProcessLifecycleOwner;->h:Lm8/b;
 
     .line 32
     .line 33
@@ -178,12 +178,12 @@
 
     .line 25
     .line 26
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 27
     .line 28
     .line 29
-    iget-object v1, p0, Landroidx/lifecycle/ProcessLifecycleOwner;->g:LVb/b;
+    iget-object v1, p0, Landroidx/lifecycle/ProcessLifecycleOwner;->g:LXb/b;
 
     .line 30
     .line 31

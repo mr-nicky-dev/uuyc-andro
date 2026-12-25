@@ -1,21 +1,21 @@
 package N2;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.view.animation.Interpolator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class b implements Interpolator {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final float[] f9474a;
+    public final float[] f9974a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final float f9475b;
+    public final float f9975b;
 
     public b(float[] fArr) {
-        this.f9474a = fArr;
-        this.f9475b = 1.0f / (fArr.length - 1);
+        this.f9974a = fArr;
+        this.f9975b = 1.0f / (fArr.length - 1);
     }
 
     @Override // android.animation.TimeInterpolator
@@ -26,11 +26,11 @@ public abstract class b implements Interpolator {
         if (f10 <= 0.0f) {
             return 0.0f;
         }
-        float[] fArr = this.f9474a;
+        float[] fArr = this.f9974a;
         int iMin = Math.min((int) ((fArr.length - 1) * f10), fArr.length - 2);
-        float f11 = this.f9475b;
+        float f11 = this.f9975b;
         float f12 = (f10 - (iMin * f11)) / f11;
         float f13 = fArr[iMin];
-        return AbstractC0978a.b(fArr[iMin + 1], f13, f12, f13);
+        return AbstractC0945a.c(fArr[iMin + 1], f13, f12, f13);
     }
 }

@@ -1,6 +1,6 @@
 .class public final LS1/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -43,7 +43,7 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, LS1/h;->f:LD5/h;
+    sget-object v0, LS1/h;->f:La/a;
 
     .line 5
     .line 6
@@ -55,7 +55,7 @@
     move-result-object v1
 
     .line 10
-    invoke-virtual {v0, p0, v1}, LD5/h;->G(LS1/g;Ljava/lang/Thread;)V
+    invoke-virtual {v0, p0, v1}, La/a;->L(LS1/g;Ljava/lang/Thread;)V
 
     .line 11
     .line 12

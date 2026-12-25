@@ -1,6 +1,6 @@
 .class public final LX9/i;
-.super LX9/m;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LX9/j;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -67,7 +67,7 @@
     .locals 1
 
     .line 1
-    const v0, -0x59b5b72
+    const v0, 0x5df82ead
 
     .line 2
     .line 3
@@ -79,7 +79,7 @@
     .locals 1
 
     .line 1
-    const-string v0, "ImageInvalid"
+    const-string v0, "Stopping"
 
     .line 2
     .line 3

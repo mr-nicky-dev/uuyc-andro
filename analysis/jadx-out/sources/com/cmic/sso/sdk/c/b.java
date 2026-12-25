@@ -7,21 +7,21 @@ import com.meizu.cloud.pushsdk.constants.PushConstants;
 import java.util.List;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f23284a;
+    private String f22514a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f23285b;
+    private String f22515b;
 
     public com.cmic.sso.sdk.c.c.c a(com.cmic.sso.sdk.c.c.c cVar, com.cmic.sso.sdk.c.d.b bVar, com.cmic.sso.sdk.a aVar) {
         List<String> list;
         Map<String, List<String>> mapB = bVar.b();
-        if (TextUtils.isEmpty(this.f23284a) && (list = mapB.get("pplocation")) != null && list.size() > 0) {
-            this.f23284a = list.get(0);
+        if (TextUtils.isEmpty(this.f22514a) && (list = mapB.get("pplocation")) != null && list.size() > 0) {
+            this.f22514a = list.get(0);
         }
         q.b(aVar, String.valueOf(bVar.a()));
         List<String> list2 = mapB.get("Location");
@@ -30,7 +30,7 @@ public class b {
         }
         if (list2 != null && list2.size() > 0) {
             String str = list2.get(0);
-            this.f23285b = str;
+            this.f22515b = str;
             if (!TextUtils.isEmpty(str)) {
                 String strB = aVar.b("operatortype", "0");
                 if ("2".equals(strB)) {
@@ -42,8 +42,8 @@ public class b {
                 }
             }
         }
-        com.cmic.sso.sdk.e.c.b("Location", this.f23285b);
-        com.cmic.sso.sdk.c.c.c cVarA = a(this.f23285b, cVar.f(), "GET", new com.cmic.sso.sdk.c.b.c(cVar.j().a()));
+        com.cmic.sso.sdk.e.c.b("Location", this.f22515b);
+        com.cmic.sso.sdk.c.c.c cVarA = a(this.f22515b, cVar.f(), "GET", new com.cmic.sso.sdk.c.b.c(cVar.j().a()));
         cVarA.a(cVar.g());
         return cVarA;
     }
@@ -65,9 +65,9 @@ public class b {
         } else {
             dVar.b("authz");
         }
-        com.cmic.sso.sdk.c.c.c cVarA = a(this.f23284a, cVar.f(), "POST", dVar);
+        com.cmic.sso.sdk.c.c.c cVarA = a(this.f22514a, cVar.f(), "POST", dVar);
         cVarA.a(cVar.g());
-        this.f23284a = null;
+        this.f22514a = null;
         return cVarA;
     }
 
@@ -80,6 +80,6 @@ public class b {
     }
 
     public String a() {
-        return this.f23284a;
+        return this.f22514a;
     }
 }

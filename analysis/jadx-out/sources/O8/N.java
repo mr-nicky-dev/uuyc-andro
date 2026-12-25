@@ -6,40 +6,40 @@ import android.widget.TextView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import com.netease.uuremote.R;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class N implements p320w3.a {
+public final class N implements p319w3.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final ConstraintLayout f10331a;
+    public final ConstraintLayout f10409a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final ImageView f10332b;
+    public final ImageView f10410b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final TextView f10333c;
+    public final TextView f10411c;
 
     public N(ImageView imageView, TextView textView, ConstraintLayout constraintLayout) {
-        this.f10331a = constraintLayout;
-        this.f10332b = imageView;
-        this.f10333c = textView;
+        this.f10409a = constraintLayout;
+        this.f10410b = imageView;
+        this.f10411c = textView;
     }
 
     public static N a(View view) {
-        int i10 = R.id.icon;
-        ImageView imageView = (ImageView) p179m5.a.u(view, R.id.icon);
+        int i7 = R.id.icon;
+        ImageView imageView = (ImageView) p179m5.c.t(view, R.id.icon);
         if (imageView != null) {
-            i10 = R.id.title;
-            TextView textView = (TextView) p179m5.a.u(view, R.id.title);
+            i7 = R.id.title;
+            TextView textView = (TextView) p179m5.c.t(view, R.id.title);
             if (textView != null) {
                 return new N(imageView, textView, (ConstraintLayout) view);
             }
         }
-        throw new NullPointerException("Missing required view with ID: ".concat(view.getResources().getResourceName(i10)));
+        throw new NullPointerException("Missing required view with ID: ".concat(view.getResources().getResourceName(i7)));
     }
 
-    @Override // p320w3.a
+    @Override // p319w3.a
     public final View getRoot() {
-        return this.f10331a;
+        return this.f10409a;
     }
 }

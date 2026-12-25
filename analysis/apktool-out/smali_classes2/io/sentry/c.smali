@@ -1,6 +1,6 @@
 .class public final Lio/sentry/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -551,7 +551,7 @@
     const/4 v10, 0x0
 
     .line 58
-    invoke-static {v0, v10}, Landroid/support/v4/media/session/f;->D(Ljava/lang/Double;Z)Z
+    invoke-static {v0, v10}, Lio/sentry/config/a;->w(Ljava/lang/Double;Z)Z
 
     .line 59
     .line 60
@@ -632,7 +632,7 @@
 
     .line 94
     .line 95
-    invoke-static {v1, v10}, Landroid/support/v4/media/session/f;->D(Ljava/lang/Double;Z)Z
+    invoke-static {v1, v10}, Lio/sentry/config/a;->w(Ljava/lang/Double;Z)Z
 
     .line 96
     .line 97

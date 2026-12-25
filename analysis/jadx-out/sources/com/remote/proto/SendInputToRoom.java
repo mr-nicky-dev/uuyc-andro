@@ -1,30 +1,30 @@
 package com.remote.proto;
 
-import Oe.k;
-import p027bc.D6;
-import p027bc.E6;
-import p027bc.U3;
+import Qe.k;
+import p057dc.D6;
+import p057dc.E6;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class SendInputToRoom extends SendToRom {
 
-    /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final int f29692l;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final int f28906b;
 
-    /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final String f29693m;
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final String f28907c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public SendInputToRoom(int i10, String str) {
+    public SendInputToRoom(int i7, String str) {
         super(0);
         k.e(str, "msg");
-        this.f29692l = i10;
-        this.f29693m = str;
+        this.f28906b = i7;
+        this.f28907c = str;
     }
 
-    @Override // p277t5.a
-    public final U3 q() {
-        return U3.c(super.q(), null, null, null, null, null, new E6(D6.RomMsg_VINPUT, this.f29693m, this.f29692l), null, null, null, null, null, null, null, 536869887);
+    @Override // android.support.v4.media.session.f
+    public final U3 u() {
+        return U3.c(super.u(), null, null, null, null, null, new E6(D6.RomMsg_VINPUT, this.f28907c, this.f28906b), null, null, null, null, null, null, null, 536869887);
     }
 }

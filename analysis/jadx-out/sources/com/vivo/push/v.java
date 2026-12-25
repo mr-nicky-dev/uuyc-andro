@@ -4,36 +4,36 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.text.TextUtils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class v {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f30895a;
+    private int f30112a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f30896b;
+    private String f30113b;
 
-    public v(int i10) {
-        this.f30895a = -1;
-        if (i10 < 0) {
+    public v(int i7) {
+        this.f30112a = -1;
+        if (i7 < 0) {
             throw new IllegalArgumentException("PushCommand: the value of command must > 0.");
         }
-        this.f30895a = i10;
+        this.f30112a = i7;
     }
 
     private void e(d dVar) {
-        dVar.a(com.heytap.mcssdk.constant.b.f25295y, this.f30895a);
-        dVar.a("client_pkgname", this.f30896b);
+        dVar.a(com.heytap.mcssdk.constant.b.f24528y, this.f30112a);
+        dVar.a("client_pkgname", this.f30113b);
         c(dVar);
     }
 
     public final String a() {
-        return this.f30896b;
+        return this.f30113b;
     }
 
     public final int b() {
-        return this.f30895a;
+        return this.f30112a;
     }
 
     public abstract void c(d dVar);
@@ -49,7 +49,7 @@ public abstract class v {
     }
 
     public final void a(String str) {
-        this.f30896b = str;
+        this.f30113b = str;
     }
 
     public final void b(Intent intent) {
@@ -58,7 +58,7 @@ public abstract class v {
             com.vivo.push.util.t.b("PushCommand", "bundleWapper is null");
             return;
         }
-        dVarA.a("method", this.f30895a);
+        dVarA.a("method", this.f30112a);
         e(dVarA);
         Bundle bundleB = dVarA.b();
         if (bundleB != null) {
@@ -80,7 +80,7 @@ public abstract class v {
     }
 
     public final void a(d dVar) {
-        String strA = x.a(this.f30895a);
+        String strA = x.a(this.f30112a);
         if (strA == null) {
             strA = "";
         }
@@ -91,9 +91,9 @@ public abstract class v {
     public final void b(d dVar) {
         String strA = dVar.a();
         if (!TextUtils.isEmpty(strA)) {
-            this.f30896b = strA;
+            this.f30113b = strA;
         } else {
-            this.f30896b = dVar.a("client_pkgname");
+            this.f30113b = dVar.a("client_pkgname");
         }
         d(dVar);
     }

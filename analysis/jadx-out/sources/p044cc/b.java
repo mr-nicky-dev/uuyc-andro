@@ -1,40 +1,30 @@
 package p044cc;
 
-import android.view.View;
-import com.remote.provider.BlinkFragment;
+import F.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class b implements View.OnLayoutChangeListener {
+public final class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f22515a;
+    public static final /* synthetic */ b[] f21820a;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ BlinkFragment f22516b;
+    /* JADX INFO: Fake field, exist only in values array */
+    b EF5;
 
-    public /* synthetic */ b(BlinkFragment blinkFragment, int i10) {
-        this.f22515a = i10;
-        this.f22516b = blinkFragment;
+    static {
+        b[] bVarArr = {new b("INVALID_CONFIG", 0), new b("CONFIG_CHANGE_FAILED", 1), new b("INVALID_FPS_CONFIG", 2), new b("INVALID_FRAME_QUALITY_CONFIG", 3), new b("CREATE_VIRTUAL_DISPLAY", 4)};
+        f21820a = bVarArr;
+        h.t(bVarArr);
     }
 
-    @Override // android.view.View.OnLayoutChangeListener
-    public final void onLayoutChange(View view, int i10, int i11, int i12, int i13, int i14, int i15, int i16, int i17) {
-        switch (this.f22515a) {
-            case 0:
-                view.removeOnLayoutChangeListener(this);
-                BlinkFragment blinkFragment = this.f22516b;
-                if (blinkFragment.k()) {
-                    blinkFragment.l();
-                }
-                break;
-            default:
-                view.removeOnLayoutChangeListener(this);
-                BlinkFragment blinkFragment2 = this.f22516b;
-                if (blinkFragment2.k()) {
-                    blinkFragment2.l();
-                }
-                break;
-        }
+    public static b valueOf(String str) {
+        return (b) Enum.valueOf(b.class, str);
+    }
+
+    public static b[] values() {
+        return (b[]) f21820a.clone();
     }
 }

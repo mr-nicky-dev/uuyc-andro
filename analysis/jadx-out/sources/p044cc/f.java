@@ -1,72 +1,85 @@
 package p044cc;
 
-import A0.AbstractC0055b;
-import Oe.k;
-import java.util.List;
-import p010aa.i;
-import p032c0.c0;
-import p286u.AbstractC2594p;
-import p370ze.l;
+import Af.g;
+import Bf.a;
+import Bf.c;
+import Bf.d;
+import Cf.C0263f;
+import Cf.InterfaceC0282z;
+import Cf.V;
+import Ef.q;
+import Qe.k;
+import p361yf.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class f {
+public final /* synthetic */ class f implements InterfaceC0282z {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f22528a;
+    public static final f f21828a;
+    private static final g descriptor;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final String f22529b;
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final List f22530c;
-
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final i f22531d;
-
-    /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final String f22532e;
-
-    /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final i f22533f;
-
-    public f(String str, String str2, List list, i iVar, String str3) {
-        k.e(iVar, "report");
-        this.f22528a = str;
-        this.f22529b = str2;
-        this.f22530c = list;
-        this.f22531d = iVar;
-        this.f22532e = str3;
-        this.f22533f = (i) l.o0(list);
+    static {
+        f fVar = new f();
+        f21828a = fVar;
+        V v5 = new V("com.remote.proto.MuMuMetrics", fVar, 2);
+        v5.l("installed", true);
+        v5.l("support_control", true);
+        descriptor = v5;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // Cf.InterfaceC0282z
+    public final b[] childSerializers() {
+        C0263f c0263f = C0263f.f3903a;
+        return new b[]{c0263f, c0263f};
+    }
+
+    @Override // p361yf.a
+    public final Object deserialize(c cVar) {
+        g gVar = descriptor;
+        a aVarB = cVar.b(gVar);
+        boolean z = true;
+        int i7 = 0;
+        boolean zQ = false;
+        boolean zQ2 = false;
+        while (z) {
+            int iU = aVarB.u(gVar);
+            if (iU == -1) {
+                z = false;
+            } else if (iU == 0) {
+                zQ = aVarB.q(gVar, 0);
+                i7 |= 1;
+            } else {
+                if (iU != 1) {
+                    throw new q(iU);
+                }
+                zQ2 = aVarB.q(gVar, 1);
+                i7 |= 2;
+            }
         }
-        if (!(obj instanceof f)) {
-            return false;
+        aVarB.c(gVar);
+        return new h(i7, zQ, zQ2);
+    }
+
+    @Override // p361yf.a
+    public final g getDescriptor() {
+        return descriptor;
+    }
+
+    @Override // p361yf.b
+    public final void serialize(d dVar, Object obj) {
+        h hVar = (h) obj;
+        k.e(hVar, "value");
+        boolean z = hVar.f21830b;
+        boolean z2 = hVar.f21829a;
+        g gVar = descriptor;
+        Bf.b bVarB = dVar.b(gVar);
+        if (bVarB.p(gVar) || z2) {
+            bVarB.w(gVar, 0, z2);
         }
-        f fVar = (f) obj;
-        return k.a(this.f22528a, fVar.f22528a) && k.a(this.f22529b, fVar.f22529b) && k.a(this.f22530c, fVar.f22530c) && k.a(this.f22531d, fVar.f22531d) && k.a(this.f22532e, fVar.f22532e);
-    }
-
-    public final int hashCode() {
-        int iHashCode = (this.f22531d.hashCode() + c0.b(AbstractC0055b.d(this.f22528a.hashCode() * 31, 31, this.f22529b), 31, this.f22530c)) * 31;
-        String str = this.f22532e;
-        return iHashCode + (str == null ? 0 : str.hashCode());
-    }
-
-    public final String toString() {
-        StringBuilder sbI = AbstractC2594p.i("Server(key=", this.f22528a, ", name=", this.f22529b, ", api=");
-        sbI.append(this.f22530c);
-        sbI.append(", report=");
-        sbI.append(this.f22531d);
-        sbI.append(", dnsFallbackIp=");
-        return AbstractC0055b.o(sbI, this.f22532e, ")");
-    }
-
-    public /* synthetic */ f(List list, String str, String str2) {
-        this(str, str2, list, (i) l.o0(list), null);
+        if (bVarB.p(gVar) || z) {
+            bVarB.w(gVar, 1, z);
+        }
+        bVarB.c(gVar);
     }
 }

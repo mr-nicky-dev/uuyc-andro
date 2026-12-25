@@ -1,17 +1,236 @@
-.class public interface abstract LCf/l;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final LCf/l;
+.super LCf/Z;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+
+# static fields
+.field public static final d:LCf/l;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    new-instance v0, LCf/l;
+
+    .line 2
+    .line 3
+    sget-object v1, LCf/m;->a:LCf/m;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, LCf/Z;-><init>(Lyf/b;)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, LCf/l;->d:LCf/l;
+
+    .line 9
+    .line 10
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract b(C)V
+.method public final d(Ljava/lang/Object;)I
+    .locals 1
+
+    .line 1
+    check-cast p1, [C
+
+    .line 2
+    .line 3
+    const-string v0, "<this>"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    array-length p1, p1
+
+    .line 9
+    return p1
 .end method
 
-.method public abstract d(Ljava/lang/String;)V
+.method public final g(LBf/a;ILjava/lang/Object;)V
+    .locals 2
+
+    .line 1
+    check-cast p3, LCf/k;
+
+    .line 2
+    .line 3
+    const-string v0, "builder"
+
+    .line 4
+    .line 5
+    invoke-static {p3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v0, p0, LCf/Z;->c:LCf/Y;
+
+    .line 9
+    .line 10
+    invoke-interface {p1, v0, p2}, LBf/a;->i(LCf/Y;I)C
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    invoke-static {p3}, LCf/X;->c(LCf/X;)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object p2, p3, LCf/k;->a:[C
+
+    .line 18
+    .line 19
+    iget v0, p3, LCf/k;->b:I
+
+    .line 20
+    .line 21
+    add-int/lit8 v1, v0, 0x1
+
+    .line 22
+    .line 23
+    iput v1, p3, LCf/k;->b:I
+
+    .line 24
+    .line 25
+    aput-char p1, p2, v0
+
+    .line 26
+    .line 27
+    return-void
 .end method
 
-.method public abstract h(Ljava/lang/String;)V
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    check-cast p1, [C
+
+    .line 2
+    .line 3
+    const-string v0, "<this>"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    new-instance v0, LCf/k;
+
+    .line 9
+    .line 10
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    iput-object p1, v0, LCf/k;->a:[C
+
+    .line 14
+    .line 15
+    array-length p1, p1
+
+    .line 16
+    iput p1, v0, LCf/k;->b:I
+
+    .line 17
+    .line 18
+    const/16 p1, 0xa
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, p1}, LCf/k;->b(I)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-object v0
 .end method
 
-.method public abstract writeLong(J)V
+.method public final j()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    new-array v0, v0, [C
+
+    .line 3
+    .line 4
+    return-object v0
+.end method
+
+.method public final k(LBf/b;Ljava/lang/Object;I)V
+    .locals 3
+
+    .line 1
+    check-cast p2, [C
+
+    .line 2
+    .line 3
+    const-string v0, "encoder"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    const-string v0, "content"
+
+    .line 9
+    .line 10
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    const/4 v0, 0x0
+
+    .line 14
+    :goto_0
+    if-ge v0, p3, :cond_0
+
+    .line 15
+    .line 16
+    iget-object v1, p0, LCf/Z;->c:LCf/Y;
+
+    .line 17
+    .line 18
+    aget-char v2, p2, v0
+
+    .line 19
+    .line 20
+    invoke-interface {p1, v1, v0, v2}, LBf/b;->n(LCf/Y;IC)V
+
+    .line 21
+    .line 22
+    .line 23
+    add-int/lit8 v0, v0, 0x1
+
+    .line 24
+    .line 25
+    goto :goto_0
+
+    .line 26
+    :cond_0
+    return-void
 .end method

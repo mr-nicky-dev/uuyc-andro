@@ -1,6 +1,6 @@
 .class public final Lio/sentry/I1;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/A0;
@@ -49,11 +49,11 @@
     .locals 3
 
     .line 1
-    check-cast p1, LA0/w;
+    check-cast p1, Lt8/a;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, LA0/w;->b()LA0/w;
+    invoke-virtual {p1}, Lt8/a;->h()Lt8/a;
 
     .line 4
     .line 5
@@ -70,12 +70,12 @@
 
     .line 11
     .line 12
-    invoke-virtual {p1, v1}, LA0/w;->f(Ljava/lang/String;)LA0/w;
+    invoke-virtual {p1, v1}, Lt8/a;->q(Ljava/lang/String;)Lt8/a;
 
     .line 13
     .line 14
     .line 15
-    invoke-virtual {p1, p2, v0}, LA0/w;->m(Lio/sentry/S;Ljava/lang/Object;)LA0/w;
+    invoke-virtual {p1, p2, v0}, Lt8/a;->w(Lio/sentry/S;Ljava/lang/Object;)Lt8/a;
 
     .line 16
     .line 17
@@ -93,12 +93,12 @@
 
     .line 23
     .line 24
-    invoke-virtual {p1, v1}, LA0/w;->f(Ljava/lang/String;)LA0/w;
+    invoke-virtual {p1, v1}, Lt8/a;->q(Ljava/lang/String;)Lt8/a;
 
     .line 25
     .line 26
     .line 27
-    invoke-virtual {p1, p2, v0}, LA0/w;->m(Lio/sentry/S;Ljava/lang/Object;)LA0/w;
+    invoke-virtual {p1, p2, v0}, Lt8/a;->w(Lio/sentry/S;Ljava/lang/Object;)Lt8/a;
 
     .line 28
     .line 29
@@ -116,12 +116,12 @@
 
     .line 35
     .line 36
-    invoke-virtual {p1, v1}, LA0/w;->f(Ljava/lang/String;)LA0/w;
+    invoke-virtual {p1, v1}, Lt8/a;->q(Ljava/lang/String;)Lt8/a;
 
     .line 37
     .line 38
     .line 39
-    invoke-virtual {p1, p2, v0}, LA0/w;->m(Lio/sentry/S;Ljava/lang/Object;)LA0/w;
+    invoke-virtual {p1, p2, v0}, Lt8/a;->w(Lio/sentry/S;Ljava/lang/Object;)Lt8/a;
 
     .line 40
     .line 41
@@ -139,7 +139,7 @@
 
     .line 47
     .line 48
-    invoke-virtual {p1, v0}, LA0/w;->f(Ljava/lang/String;)LA0/w;
+    invoke-virtual {p1, v0}, Lt8/a;->q(Ljava/lang/String;)Lt8/a;
 
     .line 49
     .line 50
@@ -148,7 +148,7 @@
 
     .line 52
     .line 53
-    invoke-static {v0}, Lm5/d;->v(Ljava/util/Date;)Ljava/lang/String;
+    invoke-static {v0}, LB/e;->O(Ljava/util/Date;)Ljava/lang/String;
 
     .line 54
     .line 55
@@ -156,7 +156,7 @@
     move-result-object v0
 
     .line 57
-    invoke-virtual {p1, p2, v0}, LA0/w;->m(Lio/sentry/S;Ljava/lang/Object;)LA0/w;
+    invoke-virtual {p1, p2, v0}, Lt8/a;->w(Lio/sentry/S;Ljava/lang/Object;)Lt8/a;
 
     .line 58
     .line 59
@@ -215,7 +215,7 @@
 
     .line 85
     .line 86
-    invoke-static {v2, v1, p1, v1, p2}, Lh8/e;->m(Ljava/util/HashMap;Ljava/lang/String;LA0/w;Ljava/lang/String;Lio/sentry/S;)V
+    invoke-static {v2, v1, p1, v1, p2}, Lh8/e;->m(Ljava/util/HashMap;Ljava/lang/String;Lt8/a;Ljava/lang/String;Lio/sentry/S;)V
 
     .line 87
     .line 88
@@ -224,7 +224,7 @@
 
     .line 90
     :cond_4
-    invoke-virtual {p1}, LA0/w;->c()LA0/w;
+    invoke-virtual {p1}, Lt8/a;->k()Lt8/a;
 
     .line 91
     .line 92

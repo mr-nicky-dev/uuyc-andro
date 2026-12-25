@@ -1,6 +1,6 @@
 .class public final synthetic Lio/sentry/android/core/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -72,7 +72,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v2, v0, v1}, Lio/sentry/android/core/ActivityLifecycleIntegration;->i(Lio/sentry/g0;Lio/sentry/g0;)V
+    invoke-virtual {v2, v0, v1}, Lio/sentry/android/core/ActivityLifecycleIntegration;->h(Lio/sentry/g0;Lio/sentry/g0;)V
 
     .line 13
     .line 14
@@ -93,7 +93,7 @@
 
     .line 21
     .line 22
-    invoke-virtual {v2, v0, v1}, Lio/sentry/android/core/ActivityLifecycleIntegration;->i(Lio/sentry/g0;Lio/sentry/g0;)V
+    invoke-virtual {v2, v0, v1}, Lio/sentry/android/core/ActivityLifecycleIntegration;->h(Lio/sentry/g0;Lio/sentry/g0;)V
 
     .line 23
     .line 24
@@ -103,6 +103,7 @@
     .line 26
     nop
 
+    .line 27
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

@@ -1,6 +1,6 @@
 .class public abstract Ly0/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -14,15 +14,15 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lvf/i;
+    new-instance v0, Lwa/z;
 
     .line 2
     .line 3
-    const/16 v1, 0xd
+    const/16 v1, 0x15
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lvf/i;-><init>(I)V
+    invoke-direct {v0, v1}, Lwa/z;-><init>(I)V
 
     .line 6
     .line 7
@@ -31,7 +31,7 @@
 
     .line 9
     .line 10
-    invoke-direct {v1, v0}, LF0/A;-><init>(LNe/a;)V
+    invoke-direct {v1, v0}, LF0/A;-><init>(LPe/a;)V
 
     .line 11
     .line 12
@@ -40,15 +40,15 @@
 
     .line 14
     .line 15
-    new-instance v0, Lvf/i;
+    new-instance v0, Lwa/z;
 
     .line 16
     .line 17
-    const/16 v1, 0xd
+    const/16 v1, 0x15
 
     .line 18
     .line 19
-    invoke-direct {v0, v1}, Lvf/i;-><init>(I)V
+    invoke-direct {v0, v1}, Lwa/z;-><init>(I)V
 
     .line 20
     .line 21
@@ -57,7 +57,7 @@
 
     .line 23
     .line 24
-    invoke-direct {v1, v0}, LF0/A;-><init>(LNe/a;)V
+    invoke-direct {v1, v0}, LF0/A;-><init>(LPe/a;)V
 
     .line 25
     .line 26

@@ -1,35 +1,35 @@
 package androidx.compose.foundation;
 
 import N1.f;
-import Oe.k;
+import Qe.k;
 import S0.o;
-import Z0.AbstractC1016n;
+import Z0.AbstractC0983n;
 import Z0.M;
-import p032c0.C1471p;
-import p236q1.AbstractC2278a0;
+import p032c0.C1271p;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class BorderModifierNodeElement extends AbstractC2278a0 {
+public final class BorderModifierNodeElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final float f18237b;
+    public final float f18776b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final AbstractC1016n f18238c;
+    public final AbstractC0983n f18777c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final M f18239d;
+    public final M f18778d;
 
-    public BorderModifierNodeElement(float f10, AbstractC1016n abstractC1016n, M m4) {
-        this.f18237b = f10;
-        this.f18238c = abstractC1016n;
-        this.f18239d = m4;
+    public BorderModifierNodeElement(float f10, AbstractC0983n abstractC0983n, M m4) {
+        this.f18776b = f10;
+        this.f18777c = abstractC0983n;
+        this.f18778d = m4;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        return new C1471p(this.f18237b, this.f18238c, this.f18239d);
+        return new C1271p(this.f18776b, this.f18777c, this.f18778d);
     }
 
     public final boolean equals(Object obj) {
@@ -40,39 +40,39 @@ public final class BorderModifierNodeElement extends AbstractC2278a0 {
             return false;
         }
         BorderModifierNodeElement borderModifierNodeElement = (BorderModifierNodeElement) obj;
-        return f.a(this.f18237b, borderModifierNodeElement.f18237b) && this.f18238c.equals(borderModifierNodeElement.f18238c) && k.a(this.f18239d, borderModifierNodeElement.f18239d);
+        return f.a(this.f18776b, borderModifierNodeElement.f18776b) && this.f18777c.equals(borderModifierNodeElement.f18777c) && k.a(this.f18778d, borderModifierNodeElement.f18778d);
     }
 
     public final int hashCode() {
-        return this.f18239d.hashCode() + ((this.f18238c.hashCode() + (Float.hashCode(this.f18237b) * 31)) * 31);
+        return this.f18778d.hashCode() + ((this.f18777c.hashCode() + (Float.hashCode(this.f18776b) * 31)) * 31);
     }
 
     public final String toString() {
-        return "BorderModifierNodeElement(width=" + ((Object) f.b(this.f18237b)) + ", brush=" + this.f18238c + ", shape=" + this.f18239d + ')';
+        return "BorderModifierNodeElement(width=" + ((Object) f.b(this.f18776b)) + ", brush=" + this.f18777c + ", shape=" + this.f18778d + ')';
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        C1471p c1471p = (C1471p) oVar;
-        float f10 = c1471p.f22149r;
-        W0.b bVar = c1471p.f22152u;
-        float f11 = this.f18237b;
+        C1271p c1271p = (C1271p) oVar;
+        float f10 = c1271p.f21453r;
+        W0.b bVar = c1271p.f21456u;
+        float f11 = this.f18776b;
         if (!f.a(f10, f11)) {
-            c1471p.f22149r = f11;
+            c1271p.f21453r = f11;
             bVar.S0();
         }
-        AbstractC1016n abstractC1016n = c1471p.f22150s;
-        AbstractC1016n abstractC1016n2 = this.f18238c;
-        if (!k.a(abstractC1016n, abstractC1016n2)) {
-            c1471p.f22150s = abstractC1016n2;
+        AbstractC0983n abstractC0983n = c1271p.f21454s;
+        AbstractC0983n abstractC0983n2 = this.f18777c;
+        if (!k.a(abstractC0983n, abstractC0983n2)) {
+            c1271p.f21454s = abstractC0983n2;
             bVar.S0();
         }
-        M m4 = c1471p.f22151t;
-        M m10 = this.f18239d;
+        M m4 = c1271p.f21455t;
+        M m10 = this.f18778d;
         if (k.a(m4, m10)) {
             return;
         }
-        c1471p.f22151t = m10;
+        c1271p.f21455t = m10;
         bVar.S0();
     }
 }

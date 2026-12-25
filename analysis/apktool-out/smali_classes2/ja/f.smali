@@ -1,272 +1,420 @@
-.class public final synthetic Lja/f;
+.class public final Lja/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements LAf/z;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final a:Lja/f;
+.field public static a:Lcom/remote/app/BlinkApplication;
 
-.field private static final descriptor:Lyf/g;
+.field public static final b:Lkf/Z;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 4
+    .locals 1
 
     .line 1
-    new-instance v0, Lja/f;
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-static {v0}, Lkf/N;->c(Ljava/lang/Object;)Lkf/Z;
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lja/f;->a:Lja/f;
+    move-result-object v0
 
     .line 7
+    sput-object v0, Lja/f;->b:Lkf/Z;
+
     .line 8
-    new-instance v1, LAf/V;
-
     .line 9
-    .line 10
-    const-string v2, "com.remote.cloud.api.GamePcSpecsResData"
-
-    .line 11
-    .line 12
-    const/4 v3, 0x1
-
-    .line 13
-    invoke-direct {v1, v2, v0, v3}, LAf/V;-><init>(Ljava/lang/String;LAf/z;I)V
-
-    .line 14
-    .line 15
-    .line 16
-    const-string v0, "game"
-
-    .line 17
-    .line 18
-    const/4 v2, 0x0
-
-    .line 19
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
-
-    .line 20
-    .line 21
-    .line 22
-    sput-object v1, Lja/f;->descriptor:Lyf/g;
-
-    .line 23
-    .line 24
     return-void
 .end method
 
-
-# virtual methods
-.method public final childSerializers()[Lwf/b;
-    .locals 3
+.method public static a()Landroid/app/Application;
+    .locals 1
 
     .line 1
-    const/4 v0, 0x1
+    sget-object v0, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 2
-    new-array v0, v0, [Lwf/b;
-
     .line 3
-    .line 4
-    sget-object v1, Lja/h;->a:Lja/h;
+    if-eqz v0, :cond_0
 
+    .line 4
     .line 5
+    return-object v0
+
     .line 6
-    const/4 v2, 0x0
+    :cond_0
+    const-string v0, "appInstance"
 
     .line 7
-    aput-object v1, v0, v2
-
     .line 8
+    invoke-static {v0}, LQe/k;->k(Ljava/lang/String;)V
+
     .line 9
+    .line 10
+    .line 11
+    const/4 v0, 0x0
+
+    .line 12
+    throw v0
+.end method
+
+.method public static b()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0}, Landroid/content/Context;->getCacheDir()Ljava/io/File;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-virtual {v0}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    const-string v1, "getAbsolutePath(...)"
+
+    .line 14
+    .line 15
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 16
+    .line 17
+    .line 18
     return-object v0
 .end method
 
-.method public final deserialize(Lzf/c;)Ljava/lang/Object;
-    .locals 8
+.method public static c()Ljava/lang/String;
+    .locals 2
 
     .line 1
-    sget-object v0, Lja/f;->descriptor:Lyf/g;
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
 
     .line 2
     .line 3
-    invoke-interface {p1, v0}, Lzf/c;->b(Lyf/g;)Lzf/a;
-
     .line 4
+    move-result-object v0
+
     .line 5
+    invoke-virtual {v0}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
+
     .line 6
-    move-result-object p1
-
     .line 7
-    const/4 v1, 0x1
-
     .line 8
-    const/4 v2, 0x0
+    move-result-object v0
 
     .line 9
-    const/4 v3, 0x0
+    invoke-virtual {v0}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
 
     .line 10
-    move v4, v1
-
     .line 11
-    move v5, v2
+    .line 12
+    move-result-object v0
+
+    .line 13
+    const-string v1, "getAbsolutePath(...)"
+
+    .line 14
+    .line 15
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-object v0
+.end method
+
+.method public static d(Landroid/content/Intent;Landroid/content/Context;)Z
+    .locals 3
+
+    .line 1
+    :try_start_0
+    invoke-virtual {p1, p0}, Landroid/content/Context;->startActivity(Landroid/content/Intent;)V
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object p1, LAe/C;->a:LAe/C;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 5
+    .line 6
+    goto :goto_0
+
+    .line 7
+    :catchall_0
+    move-exception p1
+
+    .line 8
+    invoke-static {p1}, LY4/b;->s(Ljava/lang/Throwable;)LAe/n;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
 
     .line 12
     :goto_0
-    if-eqz v4, :cond_2
+    invoke-static {p1}, LAe/o;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
 
     .line 13
     .line 14
-    invoke-interface {p1, v0}, Lzf/a;->k(Lyf/g;)I
-
     .line 15
-    .line 16
-    .line 17
-    move-result v6
+    move-result-object v0
 
+    .line 16
+    if-eqz v0, :cond_0
+
+    .line 17
     .line 18
-    const/4 v7, -0x1
+    new-instance v1, Ljava/lang/StringBuilder;
 
     .line 19
-    if-eq v6, v7, :cond_1
-
     .line 20
+    const-string v2, "jumpActivitySafely failed:"
+
     .line 21
-    if-nez v6, :cond_0
-
     .line 22
-    .line 23
-    sget-object v5, Lja/h;->a:Lja/h;
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 23
     .line 24
     .line 25
-    invoke-interface {p1, v0, v2, v5, v3}, Lzf/a;->i(Lyf/g;ILwf/a;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 26
     .line 27
     .line 28
-    move-result-object v3
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 29
-    check-cast v3, Lja/p;
-
     .line 30
     .line 31
-    move v5, v1
+    move-result-object p0
 
     .line 32
-    goto :goto_0
+    const-string v1, "ContextUtil"
 
     .line 33
-    :cond_0
-    new-instance p1, LCf/q;
-
     .line 34
-    .line 35
-    invoke-direct {p1, v6}, LCf/q;-><init>(I)V
+    invoke-static {v1, p0, v0}, Ltb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
+    .line 35
     .line 36
     .line 37
-    .line 38
-    throw p1
+    :cond_0
+    instance-of p0, p1, LAe/n;
 
+    .line 38
     .line 39
-    :cond_1
-    move v4, v2
+    xor-int/lit8 p0, p0, 0x1
 
     .line 40
-    goto :goto_0
-
     .line 41
-    :cond_2
-    invoke-interface {p1, v0}, Lzf/a;->c(Lyf/g;)V
-
-    .line 42
-    .line 43
-    .line 44
-    new-instance p1, Lja/q;
-
-    .line 45
-    .line 46
-    invoke-direct {p1, v5, v3}, Lja/q;-><init>(ILja/p;)V
-
-    .line 47
-    .line 48
-    .line 49
-    return-object p1
+    return p0
 .end method
 
-.method public final getDescriptor()Lyf/g;
+.method public static e(Ljava/lang/String;)LWf/B;
     .locals 1
 
     .line 1
-    sget-object v0, Lja/f;->descriptor:Lyf/g;
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
 
     .line 2
     .line 3
-    return-object v0
-.end method
-
-.method public final serialize(Lzf/d;Ljava/lang/Object;)V
-    .locals 3
-
-    .line 1
-    check-cast p2, Lja/q;
-
-    .line 2
-    .line 3
-    const-string v0, "value"
-
     .line 4
+    move-result-object v0
+
     .line 5
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     .line 6
     .line 7
     .line 8
-    sget-object v0, Lja/f;->descriptor:Lyf/g;
+    move-result-object v0
 
     .line 9
-    .line 10
-    invoke-interface {p1, v0}, Lzf/d;->b(Lyf/g;)Lzf/b;
+    invoke-virtual {v0}, Landroid/content/res/Resources;->getAssets()Landroid/content/res/AssetManager;
 
+    .line 10
     .line 11
     .line 12
+    move-result-object v0
+
     .line 13
-    move-result-object p1
+    invoke-virtual {v0, p0}, Landroid/content/res/AssetManager;->open(Ljava/lang/String;)Ljava/io/InputStream;
 
     .line 14
-    sget-object v1, Lja/h;->a:Lja/h;
-
     .line 15
     .line 16
-    iget-object p2, p2, Lja/q;->a:Lja/p;
+    move-result-object p0
 
     .line 17
-    .line 18
-    const/4 v2, 0x0
+    const-string v0, "open(...)"
 
+    .line 18
     .line 19
-    invoke-interface {p1, v0, v2, v1, p2}, Lzf/b;->D(Lyf/g;ILwf/b;Ljava/lang/Object;)V
+    invoke-static {p0, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 20
     .line 21
     .line 22
-    invoke-interface {p1, v0}, Lzf/b;->c(Lyf/g;)V
+    invoke-static {p0}, LWf/b;->m(Ljava/io/InputStream;)LWf/e;
 
     .line 23
     .line 24
     .line 25
+    move-result-object p0
+
+    .line 26
+    invoke-static {p0}, LWf/b;->c(LWf/G;)LWf/B;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p0
+
+    .line 30
+    return-object p0
+.end method
+
+.method public static f(IJ)V
+    .locals 2
+
+    .line 1
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 2
+    .line 3
+    const/16 v1, 0x1f
+
+    .line 4
+    .line 5
+    if-lt v0, v1, :cond_0
+
+    .line 6
+    .line 7
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v0
+
+    .line 11
+    const-string v1, "vibrator_manager"
+
+    .line 12
+    .line 13
+    invoke-virtual {v0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    const-string v1, "null cannot be cast to non-null type android.os.VibratorManager"
+
+    .line 18
+    .line 19
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-static {v0}, LC0/s;->g(Ljava/lang/Object;)Landroid/os/VibratorManager;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v0
+
+    .line 26
+    invoke-static {v0}, LC0/s;->d(Landroid/os/VibratorManager;)Landroid/os/Vibrator;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v0
+
+    .line 30
+    goto :goto_0
+
+    .line 31
+    :cond_0
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v0
+
+    .line 35
+    const-string v1, "vibrator"
+
+    .line 36
+    .line 37
+    invoke-virtual {v0, v1}, Landroid/content/Context;->getSystemService(Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v0
+
+    .line 41
+    const-string v1, "null cannot be cast to non-null type android.os.Vibrator"
+
+    .line 42
+    .line 43
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 44
+    .line 45
+    .line 46
+    check-cast v0, Landroid/os/Vibrator;
+
+    .line 47
+    .line 48
+    :goto_0
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-static {p1, p2, p0}, Landroid/os/VibrationEffect;->createOneShot(JI)Landroid/os/VibrationEffect;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p0
+
+    .line 55
+    invoke-virtual {v0, p0}, Landroid/os/Vibrator;->vibrate(Landroid/os/VibrationEffect;)V
+
+    .line 56
+    .line 57
+    .line 58
     return-void
 .end method

@@ -3,11 +3,11 @@ package com.huawei.hms.support.api.client;
 import com.huawei.hms.common.api.OptionalPendingResult;
 import com.huawei.hms.common.api.internal.OptionalPendingResultImpl;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class PendingResultsCreator {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class DiscardedPendingResult<R extends Result> extends EmptyPendingResult {
         public DiscardedPendingResult() {
         }
@@ -22,7 +22,7 @@ public final class PendingResultsCreator {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class InstantPendingResult<R extends Result> extends EmptyPendingResult {
         public InstantPendingResult(R r4) {
             setResult(r4);

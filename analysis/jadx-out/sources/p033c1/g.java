@@ -1,13 +1,13 @@
 package p033c1;
 
+import Bg.D;
 import N1.c;
 import N1.m;
-import Q.d;
-import Z0.AbstractC1005c;
-import Z0.C1004b;
-import Z0.C1014l;
+import Z0.AbstractC0972c;
+import Z0.C0971b;
+import Z0.C0981l;
 import Z0.I;
-import Z0.InterfaceC1018p;
+import Z0.InterfaceC0985p;
 import Z0.q;
 import Z0.r;
 import android.graphics.Canvas;
@@ -16,172 +16,190 @@ import android.graphics.Outline;
 import android.graphics.Paint;
 import android.graphics.RecordingCanvas;
 import android.graphics.RenderNode;
-import p017b1.b;
-import p277t5.a;
+import p018b1.b;
+import p032c0.o0;
+import p237q5.d;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class g implements d {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final q f22244b;
+    public final q f21527b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final b f22245c;
+    public final b f21528c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final RenderNode f22246d;
+    public final RenderNode f21529d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public long f22247e;
+    public long f21530e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public Paint f22248f;
+    public Paint f21531f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public Matrix f22249g;
+    public Matrix f21532g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public boolean f22250h;
+    public boolean f21533h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public float f22251i;
+    public float f21534i;
     public int j;
     public float k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public float f22252l;
+    public float f21535l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public float f22253m;
+    public float f21536m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public float f22254n;
+    public float f21537n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public float f22255o;
+    public float f21538o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public long f22256p;
+    public long f21539p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public long f22257q;
+    public long f21540q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public float f22258r;
+    public float f21541r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public float f22259s;
+    public float f21542s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public float f22260t;
+    public float f21543t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public float f22261u;
+    public float f21544u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public boolean f22262v;
+    public boolean f21545v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public boolean f22263w;
+    public boolean f21546w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public boolean f22264x;
+    public boolean f21547x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public int f22265y;
+    public int f21548y;
 
     public g() {
         q qVar = new q();
         b bVar = new b();
-        this.f22244b = qVar;
-        this.f22245c = bVar;
-        RenderNode renderNodeF = f.f();
-        this.f22246d = renderNodeF;
-        this.f22247e = 0L;
-        renderNodeF.setClipToBounds(false);
-        O(renderNodeF, 0);
-        this.f22251i = 1.0f;
+        this.f21527b = qVar;
+        this.f21528c = bVar;
+        RenderNode renderNodeB = o0.b();
+        this.f21529d = renderNodeB;
+        this.f21530e = 0L;
+        renderNodeB.setClipToBounds(false);
+        O(renderNodeB, 0);
+        this.f21534i = 1.0f;
         this.j = 3;
         this.k = 1.0f;
-        this.f22252l = 1.0f;
-        long j = r.f16500b;
-        this.f22256p = j;
-        this.f22257q = j;
-        this.f22261u = 8.0f;
-        this.f22265y = 0;
+        this.f21535l = 1.0f;
+        long j = r.f16509b;
+        this.f21539p = j;
+        this.f21540q = j;
+        this.f21544u = 8.0f;
+        this.f21548y = 0;
     }
 
     @Override // p033c1.d
-    public final float A() {
-        return this.f22253m;
-    }
-
-    @Override // p033c1.d
-    public final void B(boolean z) {
-        this.f22262v = z;
+    public final void A(boolean z) {
+        this.f21545v = z;
         N();
     }
 
     @Override // p033c1.d
-    public final float C() {
-        return this.f22258r;
+    public final float B() {
+        return this.f21541r;
     }
 
     @Override // p033c1.d
-    public final void D(int i10) {
-        this.f22265y = i10;
+    public final void C(int i7) {
+        this.f21548y = i7;
         P();
     }
 
     @Override // p033c1.d
-    public final void E(float f10) {
-        this.f22253m = f10;
-        this.f22246d.setTranslationX(f10);
+    public final void D(float f10) {
+        this.f21536m = f10;
+        this.f21529d.setTranslationX(f10);
     }
 
     @Override // p033c1.d
-    public final void F(long j) {
-        this.f22257q = j;
-        this.f22246d.setSpotShadowColor(I.t(j));
+    public final void E(long j) {
+        this.f21540q = j;
+        this.f21529d.setSpotShadowColor(I.t(j));
+    }
+
+    @Override // p033c1.d
+    public final void F(c cVar, m mVar, b bVar, D d9) {
+        b bVar2 = this.f21528c;
+        RecordingCanvas recordingCanvasBeginRecording = this.f21529d.beginRecording();
+        try {
+            q qVar = this.f21527b;
+            C0971b c0971b = qVar.f16508a;
+            Canvas canvas = c0971b.f16482a;
+            c0971b.f16482a = recordingCanvasBeginRecording;
+            d dVar = bVar2.f20858b;
+            dVar.v(cVar);
+            dVar.w(mVar);
+            dVar.f43969b = bVar;
+            dVar.x(this.f21530e);
+            dVar.u(c0971b);
+            d9.f(bVar2);
+            qVar.f16508a.f16482a = canvas;
+        } finally {
+            this.f21529d.endRecording();
+        }
     }
 
     @Override // p033c1.d
     public final Matrix G() {
-        Matrix matrix = this.f22249g;
+        Matrix matrix = this.f21532g;
         if (matrix == null) {
             matrix = new Matrix();
-            this.f22249g = matrix;
+            this.f21532g = matrix;
         }
-        this.f22246d.getMatrix(matrix);
+        this.f21529d.getMatrix(matrix);
         return matrix;
     }
 
     @Override // p033c1.d
-    public final void H(InterfaceC1018p interfaceC1018p) {
-        AbstractC1005c.a(interfaceC1018p).drawRenderNode(this.f22246d);
+    public final void H(InterfaceC0985p interfaceC0985p) {
+        AbstractC0972c.a(interfaceC0985p).drawRenderNode(this.f21529d);
     }
 
     @Override // p033c1.d
     public final void I(float f10) {
-        this.f22261u = f10;
-        this.f22246d.setCameraDistance(f10);
+        this.f21544u = f10;
+        this.f21529d.setCameraDistance(f10);
     }
 
     @Override // p033c1.d
     public final float J() {
-        return this.f22255o;
+        return this.f21538o;
     }
 
     @Override // p033c1.d
     public final float K() {
-        return this.f22252l;
+        return this.f21535l;
     }
 
     @Override // p033c1.d
     public final void L(float f10) {
-        this.f22258r = f10;
-        this.f22246d.setRotationX(f10);
+        this.f21541r = f10;
+        this.f21529d.setRotationX(f10);
     }
 
     @Override // p033c1.d
@@ -190,53 +208,53 @@ public final class g implements d {
     }
 
     public final void N() {
-        boolean z = this.f22262v;
+        boolean z = this.f21545v;
         boolean z2 = false;
-        boolean z10 = z && !this.f22250h;
-        if (z && this.f22250h) {
+        boolean z10 = z && !this.f21533h;
+        if (z && this.f21533h) {
             z2 = true;
         }
-        if (z10 != this.f22263w) {
-            this.f22263w = z10;
-            this.f22246d.setClipToBounds(z10);
+        if (z10 != this.f21546w) {
+            this.f21546w = z10;
+            this.f21529d.setClipToBounds(z10);
         }
-        if (z2 != this.f22264x) {
-            this.f22264x = z2;
-            this.f22246d.setClipToOutline(z2);
+        if (z2 != this.f21547x) {
+            this.f21547x = z2;
+            this.f21529d.setClipToOutline(z2);
         }
     }
 
-    public final void O(RenderNode renderNode, int i10) {
-        if (i10 == 1) {
-            renderNode.setUseCompositingLayer(true, this.f22248f);
+    public final void O(RenderNode renderNode, int i7) {
+        if (i7 == 1) {
+            renderNode.setUseCompositingLayer(true, this.f21531f);
             renderNode.setHasOverlappingRendering(true);
-        } else if (i10 == 2) {
-            renderNode.setUseCompositingLayer(false, this.f22248f);
+        } else if (i7 == 2) {
+            renderNode.setUseCompositingLayer(false, this.f21531f);
             renderNode.setHasOverlappingRendering(false);
         } else {
-            renderNode.setUseCompositingLayer(false, this.f22248f);
+            renderNode.setUseCompositingLayer(false, this.f21531f);
             renderNode.setHasOverlappingRendering(true);
         }
     }
 
     public final void P() {
-        int i10 = this.f22265y;
-        if (i10 != 1 && this.j == 3) {
-            O(this.f22246d, i10);
+        int i7 = this.f21548y;
+        if (i7 != 1 && this.j == 3) {
+            O(this.f21529d, i7);
         } else {
-            O(this.f22246d, 1);
+            O(this.f21529d, 1);
         }
     }
 
     @Override // p033c1.d
     public final float a() {
-        return this.f22251i;
+        return this.f21534i;
     }
 
     @Override // p033c1.d
     public final void b(float f10) {
-        this.f22259s = f10;
-        this.f22246d.setRotationY(f10);
+        this.f21542s = f10;
+        this.f21529d.setRotationY(f10);
     }
 
     @Override // p033c1.d
@@ -246,161 +264,144 @@ public final class g implements d {
 
     @Override // p033c1.d
     public final void d(float f10) {
-        this.f22255o = f10;
-        this.f22246d.setElevation(f10);
+        this.f21538o = f10;
+        this.f21529d.setElevation(f10);
     }
 
     @Override // p033c1.d
     public final void e(float f10) {
-        this.f22260t = f10;
-        this.f22246d.setRotationZ(f10);
+        this.f21543t = f10;
+        this.f21529d.setRotationZ(f10);
     }
 
     @Override // p033c1.d
     public final void f(float f10) {
-        this.f22254n = f10;
-        this.f22246d.setTranslationY(f10);
+        this.f21537n = f10;
+        this.f21529d.setTranslationY(f10);
     }
 
     @Override // p033c1.d
     public final void g(Outline outline, long j) {
-        this.f22246d.setOutline(outline);
-        this.f22250h = outline != null;
+        this.f21529d.setOutline(outline);
+        this.f21533h = outline != null;
         N();
     }
 
     @Override // p033c1.d
-    public final void h(int i10) {
-        this.j = i10;
-        Paint paint = this.f22248f;
+    public final void h(int i7) {
+        this.j = i7;
+        Paint paint = this.f21531f;
         if (paint == null) {
             paint = new Paint();
-            this.f22248f = paint;
+            this.f21531f = paint;
         }
-        paint.setBlendMode(I.p(i10));
+        paint.setBlendMode(I.p(i7));
         P();
     }
 
     @Override // p033c1.d
-    public final void i(c cVar, m mVar, b bVar, d dVar) {
-        b bVar2 = this.f22245c;
-        RecordingCanvas recordingCanvasBeginRecording = this.f22246d.beginRecording();
-        try {
-            q qVar = this.f22244b;
-            C1004b c1004b = qVar.f16499a;
-            Canvas canvas = c1004b.f16473a;
-            c1004b.f16473a = recordingCanvasBeginRecording;
-            p239q5.d dVar2 = bVar2.f20307b;
-            dVar2.w(cVar);
-            dVar2.x(mVar);
-            dVar2.f43497c = bVar;
-            dVar2.y(this.f22247e);
-            dVar2.v(c1004b);
-            dVar.e(bVar2);
-            qVar.f16499a.f16473a = canvas;
-        } finally {
-            this.f22246d.endRecording();
-        }
+    public final void i() {
+        this.f21529d.discardDisplayList();
     }
 
     @Override // p033c1.d
-    public final void j() {
-        this.f22246d.discardDisplayList();
+    public final int j() {
+        return this.f21548y;
     }
 
     @Override // p033c1.d
-    public final int k() {
-        return this.f22265y;
-    }
-
-    @Override // p033c1.d
-    public final C1014l l() {
+    public final C0981l k() {
         return null;
     }
 
     @Override // p033c1.d
-    public final void m(float f10) {
-        this.f22252l = f10;
-        this.f22246d.setScaleY(f10);
+    public final void l(float f10) {
+        this.f21535l = f10;
+        this.f21529d.setScaleY(f10);
     }
 
     @Override // p033c1.d
-    public final void n(int i10, int i11, long j) {
-        this.f22246d.setPosition(i10, i11, ((int) (j >> 32)) + i10, ((int) (4294967295L & j)) + i11);
-        this.f22247e = a.N(j);
+    public final void m(int i7, int i10, long j) {
+        this.f21529d.setPosition(i7, i10, ((int) (j >> 32)) + i7, ((int) (4294967295L & j)) + i10);
+        this.f21530e = Se.b.v(j);
     }
 
     @Override // p033c1.d
-    public final float o() {
-        return this.f22259s;
+    public final float n() {
+        return this.f21542s;
     }
 
     @Override // p033c1.d
-    public final boolean p() {
-        return this.f22246d.hasDisplayList();
+    public final boolean o() {
+        return this.f21529d.hasDisplayList();
     }
 
     @Override // p033c1.d
-    public final float q() {
-        return this.f22260t;
+    public final float p() {
+        return this.f21543t;
     }
 
     @Override // p033c1.d
-    public final void r(long j) {
+    public final void q(long j) {
         if ((9223372034707292159L & j) == 9205357640488583168L) {
-            this.f22246d.resetPivot();
+            this.f21529d.resetPivot();
         } else {
-            this.f22246d.setPivotX(Float.intBitsToFloat((int) (j >> 32)));
-            this.f22246d.setPivotY(Float.intBitsToFloat((int) (j & 4294967295L)));
+            this.f21529d.setPivotX(Float.intBitsToFloat((int) (j >> 32)));
+            this.f21529d.setPivotY(Float.intBitsToFloat((int) (j & 4294967295L)));
         }
     }
 
     @Override // p033c1.d
-    public final long s() {
-        return this.f22256p;
+    public final long r() {
+        return this.f21539p;
     }
 
     @Override // p033c1.d
-    public final void t(float f10) {
-        this.f22251i = f10;
-        this.f22246d.setAlpha(f10);
+    public final void s(float f10) {
+        this.f21534i = f10;
+        this.f21529d.setAlpha(f10);
     }
 
     @Override // p033c1.d
-    public final float u() {
-        return this.f22254n;
+    public final float t() {
+        return this.f21537n;
     }
 
     @Override // p033c1.d
-    public final long v() {
-        return this.f22257q;
+    public final long u() {
+        return this.f21540q;
     }
 
     @Override // p033c1.d
-    public final void w(long j) {
-        this.f22256p = j;
-        this.f22246d.setAmbientShadowColor(I.t(j));
+    public final void v(long j) {
+        this.f21539p = j;
+        this.f21529d.setAmbientShadowColor(I.t(j));
     }
 
     @Override // p033c1.d
-    public final void x() {
-        Paint paint = this.f22248f;
+    public final void w() {
+        Paint paint = this.f21531f;
         if (paint == null) {
             paint = new Paint();
-            this.f22248f = paint;
+            this.f21531f = paint;
         }
         paint.setColorFilter(null);
         P();
     }
 
     @Override // p033c1.d
-    public final void y(float f10) {
+    public final void x(float f10) {
         this.k = f10;
-        this.f22246d.setScaleX(f10);
+        this.f21529d.setScaleX(f10);
+    }
+
+    @Override // p033c1.d
+    public final float y() {
+        return this.f21544u;
     }
 
     @Override // p033c1.d
     public final float z() {
-        return this.f22261u;
+        return this.f21536m;
     }
 }

@@ -1,6 +1,6 @@
 .class public interface abstract LN1/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
@@ -45,7 +45,7 @@
     .line 20
     .line 21
     :cond_0
-    invoke-interface {p0, p1, p2}, LN1/c;->x(J)F
+    invoke-interface {p0, p1, p2}, LN1/c;->z(J)F
 
     .line 22
     .line 23
@@ -64,11 +64,11 @@
     return p1
 .end method
 
-.method public L(I)J
+.method public N(I)J
     .locals 2
 
     .line 1
-    invoke-interface {p0, p1}, LN1/c;->T(I)F
+    invoke-interface {p0, p1}, LN1/c;->V(I)F
 
     .line 2
     .line 3
@@ -76,7 +76,7 @@
     move-result p1
 
     .line 5
-    invoke-interface {p0, p1}, LN1/c;->m(F)J
+    invoke-interface {p0, p1}, LN1/c;->o(F)J
 
     .line 6
     .line 7
@@ -87,11 +87,11 @@
     return-wide v0
 .end method
 
-.method public N(F)J
+.method public P(F)J
     .locals 2
 
     .line 1
-    invoke-interface {p0, p1}, LN1/c;->W(F)F
+    invoke-interface {p0, p1}, LN1/c;->Y(F)F
 
     .line 2
     .line 3
@@ -99,7 +99,7 @@
     move-result p1
 
     .line 5
-    invoke-interface {p0, p1}, LN1/c;->m(F)J
+    invoke-interface {p0, p1}, LN1/c;->o(F)J
 
     .line 6
     .line 7
@@ -110,7 +110,7 @@
     return-wide v0
 .end method
 
-.method public T(I)F
+.method public V(I)F
     .locals 1
 
     .line 1
@@ -131,7 +131,7 @@
     return p1
 .end method
 
-.method public W(F)F
+.method public Y(F)F
     .locals 1
 
     .line 1
@@ -173,7 +173,30 @@
 .method public abstract getDensity()F
 .end method
 
-.method public m(F)J
+.method public m0(J)I
+    .locals 0
+
+    .line 1
+    invoke-interface {p0, p1, p2}, LN1/c;->B0(J)F
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p1
+
+    .line 5
+    invoke-static {p1}, Ljava/lang/Math;->round(F)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p1
+
+    .line 9
+    return p1
+.end method
+
+.method public o(F)J
     .locals 3
 
     .line 1
@@ -253,7 +276,7 @@
 
     .line 39
     :goto_0
-    invoke-static {p1, v1, v2}, Lw7/c;->H(FJ)J
+    invoke-static {p1, v1, v2}, LU3/f;->N(FJ)J
 
     .line 40
     .line 41
@@ -276,7 +299,7 @@
     div-float/2addr p1, v0
 
     .line 49
-    invoke-static {p1, v1, v2}, Lw7/c;->H(FJ)J
+    invoke-static {p1, v1, v2}, LU3/f;->N(FJ)J
 
     .line 50
     .line 51
@@ -287,30 +310,7 @@
     return-wide v0
 .end method
 
-.method public m0(J)I
-    .locals 0
-
-    .line 1
-    invoke-interface {p0, p1, p2}, LN1/c;->B0(J)F
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p1
-
-    .line 5
-    invoke-static {p1}, Ljava/lang/Math;->round(F)I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p1
-
-    .line 9
-    return p1
-.end method
-
-.method public n(J)J
+.method public p(J)J
     .locals 3
 
     .line 1
@@ -348,7 +348,7 @@
     move-result v0
 
     .line 19
-    invoke-interface {p0, v0}, LN1/c;->W(F)F
+    invoke-interface {p0, v0}, LN1/c;->Y(F)F
 
     .line 20
     .line 21
@@ -377,7 +377,7 @@
     move-result p1
 
     .line 34
-    invoke-interface {p0, p1}, LN1/c;->W(F)F
+    invoke-interface {p0, p1}, LN1/c;->Y(F)F
 
     .line 35
     .line 36
@@ -385,7 +385,7 @@
     move-result p1
 
     .line 38
-    invoke-static {v0, p1}, Lm5/e;->g(FF)J
+    invoke-static {v0, p1}, LO4/c;->b(FF)J
 
     .line 39
     .line 40
@@ -544,7 +544,7 @@
     return-wide v0
 .end method
 
-.method public x(J)F
+.method public z(J)F
     .locals 4
 
     .line 1

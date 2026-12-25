@@ -13,8 +13,8 @@ public enum g {
 
     private int code;
 
-    g(int i10) {
-        this.code = i10;
+    g(int i7) {
+        this.code = i7;
     }
 
     public final int getCode() {

@@ -2,12 +2,12 @@ package com.xiaomi.push;
 
 import com.xiaomi.push.service.XMPushService;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class fv implements com.xiaomi.push.service.bg.b.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f31394a;
+    private int f30612a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private gp f375a;
@@ -36,50 +36,50 @@ class fv implements com.xiaomi.push.service.bg.b.a {
     /* JADX INFO: Access modifiers changed from: private */
     public void c() {
         b();
-        if (this.f379a && this.f31394a != 11) {
-            ft ftVarM508a = ga.m506a().m508a();
-            int i10 = fx.f31396a[this.f378a.ordinal()];
-            if (i10 == 1) {
-                int i11 = this.f31394a;
-                if (i11 == 17) {
-                    ftVarM508a.f361a = fs.BIND_TCP_READ_TIMEOUT.a();
-                } else if (i11 == 21) {
-                    ftVarM508a.f361a = fs.BIND_TIMEOUT.a();
+        if (this.f379a && this.f30612a != 11) {
+            ft ftVarM507a = ga.m505a().m507a();
+            int i7 = fx.f30614a[this.f378a.ordinal()];
+            if (i7 == 1) {
+                int i10 = this.f30612a;
+                if (i10 == 17) {
+                    ftVarM507a.f361a = fs.BIND_TCP_READ_TIMEOUT.a();
+                } else if (i10 == 21) {
+                    ftVarM507a.f361a = fs.BIND_TIMEOUT.a();
                 } else {
                     try {
                         fy.a aVarC = fy.c(ga.a().a());
-                        ftVarM508a.f361a = aVarC.f31397a.a();
-                        ftVarM508a.c(aVarC.f380a);
+                        ftVarM507a.f361a = aVarC.f30615a.a();
+                        ftVarM507a.c(aVarC.f380a);
                     } catch (NullPointerException unused) {
-                        ftVarM508a = null;
+                        ftVarM507a = null;
                     }
                 }
-            } else if (i10 == 3) {
-                ftVarM508a.f361a = fs.BIND_SUCCESS.a();
+            } else if (i7 == 3) {
+                ftVarM507a.f361a = fs.BIND_SUCCESS.a();
             }
-            if (ftVarM508a != null) {
-                ftVarM508a.b(this.f375a.mo538a());
-                ftVarM508a.d(this.f377a.f949b);
-                ftVarM508a.f364b = 1;
+            if (ftVarM507a != null) {
+                ftVarM507a.b(this.f375a.mo537a());
+                ftVarM507a.d(this.f377a.f949b);
+                ftVarM507a.f364b = 1;
                 try {
-                    ftVarM508a.a((byte) Integer.parseInt(this.f377a.f32108g));
+                    ftVarM507a.a((byte) Integer.parseInt(this.f377a.f31328g));
                 } catch (NumberFormatException unused2) {
                 }
-                ga.m506a().a(ftVarM508a);
+                ga.m505a().a(ftVarM507a);
             }
         }
     }
 
     public void a() {
         this.f377a.a(this);
-        this.f375a = this.f376a.m776a();
+        this.f375a = this.f376a.m775a();
     }
 
     @Override // com.xiaomi.push.service.bg.b.a
-    public void a(com.xiaomi.push.service.bg.c cVar, com.xiaomi.push.service.bg.c cVar2, int i10) {
+    public void a(com.xiaomi.push.service.bg.c cVar, com.xiaomi.push.service.bg.c cVar2, int i7) {
         if (!this.f379a && cVar == com.xiaomi.push.service.bg.c.binding) {
             this.f378a = cVar2;
-            this.f31394a = i10;
+            this.f30612a = i7;
             this.f379a = true;
         }
         this.f376a.a(new fw(this, 4));

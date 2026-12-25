@@ -1,32 +1,59 @@
-.class public abstract Lnd/a;
+.class public final Lnd/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements Lw3/a;
 
 
-# static fields
-.field public static final a:Lie/a;
+# instance fields
+.field public final a:Landroidx/constraintlayout/widget/ConstraintLayout;
+
+.field public final b:Landroid/widget/TextView;
+
+.field public final c:Landroid/widget/EditText;
+
+.field public final d:Landroid/widget/TextView;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Landroidx/constraintlayout/widget/ConstraintLayout;Landroid/widget/TextView;Landroid/widget/EditText;Landroid/widget/TextView;)V
+    .locals 0
 
     .line 1
-    const-string v0, "VirtualKeyMMKV"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-static {v0}, Lie/b;->a(Ljava/lang/String;)Lie/a;
-
     .line 4
+    iput-object p1, p0, Lnd/a;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
+
     .line 5
     .line 6
-    move-result-object v0
+    iput-object p2, p0, Lnd/a;->b:Landroid/widget/TextView;
 
     .line 7
-    sput-object v0, Lnd/a;->a:Lie/a;
-
     .line 8
+    iput-object p3, p0, Lnd/a;->c:Landroid/widget/EditText;
+
     .line 9
+    .line 10
+    iput-object p4, p0, Lnd/a;->d:Landroid/widget/TextView;
+
+    .line 11
+    .line 12
     return-void
+.end method
+
+
+# virtual methods
+.method public final getRoot()Landroid/view/View;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lnd/a;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
+
+    .line 2
+    .line 3
+    return-object v0
 .end method

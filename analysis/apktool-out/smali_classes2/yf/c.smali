@@ -1,48 +1,57 @@
 .class public final Lyf/c;
-.super Lyf/d;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lyf/i;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# static fields
-.field public static final b:Lyf/c;
-
-.field public static final c:Lyf/c;
+# instance fields
+.field public final a:Ljava/util/List;
 
 
 # direct methods
-.method static synthetic constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 4
 
-    .line 1
-    new-instance v0, Lyf/c;
+    const-string v0, "serialName"
 
-    .line 2
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 3
-    const/16 v1, 0x13
+    invoke-static {p1}, Lje/c;->M(Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v0
 
     .line 4
+    const-string v1, "\' is required for type with serial name \'"
+
+    const-string v2, "\', but it was missing"
+
     .line 5
-    invoke-direct {v0, v1}, Lm5/e;-><init>(I)V
+    const-string v3, "Field \'"
+
+    invoke-static {v3, p1, v1, p2, v2}, Lu/p;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object p1
+
+    const/4 p2, 0x0
 
     .line 6
-    .line 7
-    .line 8
-    sput-object v0, Lyf/c;->b:Lyf/c;
+    invoke-direct {p0, v0, p1, p2}, Lyf/c;-><init>(Ljava/util/List;Ljava/lang/String;Lyf/c;)V
 
-    .line 9
-    .line 10
-    new-instance v0, Lyf/c;
+    return-void
+.end method
 
-    .line 11
-    .line 12
-    invoke-direct {v0, v1}, Lm5/e;-><init>(I)V
+.method public constructor <init>(Ljava/util/List;Ljava/lang/String;Lyf/c;)V
+    .locals 1
 
-    .line 13
-    .line 14
-    .line 15
-    sput-object v0, Lyf/c;->c:Lyf/c;
+    const-string v0, "missingFields"
 
-    .line 16
-    .line 17
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 1
+    invoke-direct {p0, p2, p3}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 2
+    iput-object p1, p0, Lyf/c;->a:Ljava/util/List;
+
     return-void
 .end method

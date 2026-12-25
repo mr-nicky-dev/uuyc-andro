@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/controller/StreamerControllerCallback$DefaultImpls;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -39,7 +39,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -48,7 +48,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -83,7 +83,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -106,7 +106,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -115,7 +115,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -138,7 +138,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -161,7 +161,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -184,7 +184,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -207,7 +207,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -220,17 +220,17 @@
     return-void
 .end method
 
-.method public static onReceiveBinaryData(Lcom/remote/streamer/controller/StreamerControllerCallback;Lac/k;)V
+.method public static onReceiveBinaryData(Lcom/remote/streamer/controller/StreamerControllerCallback;Lcc/k;)V
     .locals 1
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
     const-string v0, "data"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
-    invoke-static {p0, p1}, Lcom/remote/streamer/controller/StreamerControllerCallback;->access$onReceiveBinaryData$jd(Lcom/remote/streamer/controller/StreamerControllerCallback;Lac/k;)V
+    invoke-static {p0, p1}, Lcom/remote/streamer/controller/StreamerControllerCallback;->access$onReceiveBinaryData$jd(Lcom/remote/streamer/controller/StreamerControllerCallback;Lcc/k;)V
 
     return-void
 .end method
@@ -242,7 +242,7 @@
 
     const-string v0, "data"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
     invoke-static {p0, p1}, Lcom/remote/streamer/controller/StreamerControllerCallback;->access$onReceiveBinaryData$jd(Lcom/remote/streamer/controller/StreamerControllerCallback;[B)V
@@ -250,17 +250,17 @@
     return-void
 .end method
 
-.method public static onReceiveControlData(Lcom/remote/streamer/controller/StreamerControllerCallback;Lac/k;)V
+.method public static onReceiveControlData(Lcom/remote/streamer/controller/StreamerControllerCallback;Lcc/k;)V
     .locals 1
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
     const-string v0, "data"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
-    invoke-static {p0, p1}, Lcom/remote/streamer/controller/StreamerControllerCallback;->access$onReceiveControlData$jd(Lcom/remote/streamer/controller/StreamerControllerCallback;Lac/k;)V
+    invoke-static {p0, p1}, Lcom/remote/streamer/controller/StreamerControllerCallback;->access$onReceiveControlData$jd(Lcom/remote/streamer/controller/StreamerControllerCallback;Lcc/k;)V
 
     return-void
 .end method
@@ -272,7 +272,7 @@
 
     const-string v0, "data"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
     invoke-static {p0, p1}, Lcom/remote/streamer/controller/StreamerControllerCallback;->access$onReceiveControlData$jd(Lcom/remote/streamer/controller/StreamerControllerCallback;Ljava/lang/String;)V
@@ -290,7 +290,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -303,7 +303,7 @@
     return-void
 .end method
 
-.method public static onReceiveFileData(Lcom/remote/streamer/controller/StreamerControllerCallback;Lac/k;)V
+.method public static onReceiveFileData(Lcom/remote/streamer/controller/StreamerControllerCallback;Lcc/k;)V
     .locals 1
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
@@ -313,12 +313,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-static {p0, p1}, Lcom/remote/streamer/controller/StreamerControllerCallback;->access$onReceiveFileData$jd(Lcom/remote/streamer/controller/StreamerControllerCallback;Lac/k;)V
+    invoke-static {p0, p1}, Lcom/remote/streamer/controller/StreamerControllerCallback;->access$onReceiveFileData$jd(Lcom/remote/streamer/controller/StreamerControllerCallback;Lcc/k;)V
 
     .line 7
     .line 8
@@ -336,7 +336,7 @@
 
     .line 2
     .line 3
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -359,7 +359,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -382,7 +382,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -395,7 +395,7 @@
     return-void
 .end method
 
-.method public static onReceiveTextData(Lcom/remote/streamer/controller/StreamerControllerCallback;Lac/k;)V
+.method public static onReceiveTextData(Lcom/remote/streamer/controller/StreamerControllerCallback;Lcc/k;)V
     .locals 1
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
@@ -405,12 +405,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-static {p0, p1}, Lcom/remote/streamer/controller/StreamerControllerCallback;->access$onReceiveTextData$jd(Lcom/remote/streamer/controller/StreamerControllerCallback;Lac/k;)V
+    invoke-static {p0, p1}, Lcom/remote/streamer/controller/StreamerControllerCallback;->access$onReceiveTextData$jd(Lcom/remote/streamer/controller/StreamerControllerCallback;Lcc/k;)V
 
     .line 7
     .line 8
@@ -428,7 +428,7 @@
 
     .line 2
     .line 3
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -451,7 +451,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -464,17 +464,17 @@
     return-void
 .end method
 
-.method public static onSignalData(Lcom/remote/streamer/controller/StreamerControllerCallback;Lac/k;)V
+.method public static onSignalData(Lcom/remote/streamer/controller/StreamerControllerCallback;Lcc/k;)V
     .locals 1
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 
     const-string v0, "data"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    invoke-static {p0, p1}, Lcom/remote/streamer/controller/StreamerControllerCallback;->access$onSignalData$jd(Lcom/remote/streamer/controller/StreamerControllerCallback;Lac/k;)V
+    invoke-static {p0, p1}, Lcom/remote/streamer/controller/StreamerControllerCallback;->access$onSignalData$jd(Lcom/remote/streamer/controller/StreamerControllerCallback;Lcc/k;)V
 
     return-void
 .end method
@@ -486,7 +486,7 @@
 
     const-string v0, "data"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
     invoke-static {p0, p1}, Lcom/remote/streamer/controller/StreamerControllerCallback;->access$onSignalData$jd(Lcom/remote/streamer/controller/StreamerControllerCallback;[B)V

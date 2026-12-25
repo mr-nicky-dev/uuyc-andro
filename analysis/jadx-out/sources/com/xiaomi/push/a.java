@@ -1,11 +1,11 @@
 package com.xiaomi.push;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final a f31002a = new a(new byte[0]);
+    public static final a f30219a = new a(new byte[0]);
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private volatile int f82a = 0;
@@ -34,8 +34,8 @@ public final class a {
         if (length != bArr2.length) {
             return false;
         }
-        for (int i10 = 0; i10 < length; i10++) {
-            if (bArr[i10] != bArr2[i10]) {
+        for (int i7 = 0; i7 < length; i7++) {
+            if (bArr[i7] != bArr2[i7]) {
                 return false;
             }
         }
@@ -43,9 +43,9 @@ public final class a {
     }
 
     public int hashCode() {
-        int i10 = this.f82a;
-        if (i10 != 0) {
-            return i10;
+        int i7 = this.f82a;
+        if (i7 != 0) {
+            return i7;
         }
         byte[] bArr = this.f83a;
         int length = bArr.length;
@@ -59,9 +59,9 @@ public final class a {
         return length;
     }
 
-    public static a a(byte[] bArr, int i10, int i11) {
-        byte[] bArr2 = new byte[i11];
-        System.arraycopy(bArr, i10, bArr2, 0, i11);
+    public static a a(byte[] bArr, int i7, int i10) {
+        byte[] bArr2 = new byte[i10];
+        System.arraycopy(bArr, i7, bArr2, 0, i10);
         return new a(bArr2);
     }
 
@@ -70,7 +70,7 @@ public final class a {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public byte[] m242a() {
+    public byte[] m241a() {
         byte[] bArr = this.f83a;
         int length = bArr.length;
         byte[] bArr2 = new byte[length];

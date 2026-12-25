@@ -1,6 +1,6 @@
 .class public abstract Lcom/google/protobuf/r3;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -1716,7 +1716,7 @@
     .line 487
     .line 488
     .line 489
-    invoke-virtual {p0, v6, v12}, Lcom/google/protobuf/n;->p(II)Lcom/google/protobuf/o;
+    invoke-virtual {p0, v6, v12}, Lcom/google/protobuf/n;->o(II)Lcom/google/protobuf/o;
 
     .line 490
     .line 491
@@ -1724,7 +1724,7 @@
     move-result-object p0
 
     .line 493
-    invoke-virtual {p0}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 494
     .line 495
@@ -1822,7 +1822,7 @@
     .line 540
     .line 541
     .line 542
-    invoke-virtual {p0, v6, v12}, Lcom/google/protobuf/n;->p(II)Lcom/google/protobuf/o;
+    invoke-virtual {p0, v6, v12}, Lcom/google/protobuf/n;->o(II)Lcom/google/protobuf/o;
 
     .line 543
     .line 544
@@ -1830,7 +1830,7 @@
     move-result-object p0
 
     .line 546
-    invoke-virtual {p0}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 547
     .line 548

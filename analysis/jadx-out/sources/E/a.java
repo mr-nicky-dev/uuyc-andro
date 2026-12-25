@@ -4,19 +4,19 @@ import android.graphics.RectF;
 import android.util.Rational;
 import java.util.Comparator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a implements Comparator {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final RectF f4919a;
+    public final RectF f4862a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Rational f4920b;
+    public final Rational f4863b;
 
     public a(Rational rational, Rational rational2) {
-        this.f4920b = rational2 == null ? new Rational(4, 3) : rational2;
-        this.f4919a = b(rational);
+        this.f4863b = rational2 == null ? new Rational(4, 3) : rational2;
+        this.f4862a = b(rational);
     }
 
     public static float a(RectF rectF, RectF rectF2) {
@@ -25,7 +25,7 @@ public final class a implements Comparator {
 
     public final RectF b(Rational rational) {
         float fFloatValue = rational.floatValue();
-        Rational rational2 = this.f4920b;
+        Rational rational2 = this.f4863b;
         if (fFloatValue == rational2.floatValue()) {
             return new RectF(0.0f, 0.0f, rational2.getNumerator(), rational2.getDenominator());
         }
@@ -43,7 +43,7 @@ public final class a implements Comparator {
         RectF rectFB = b(rational);
         RectF rectFB2 = b(rational2);
         float fWidth = rectFB.width();
-        RectF rectF = this.f4919a;
+        RectF rectF = this.f4862a;
         boolean z2 = fWidth >= rectF.width() && rectFB.height() >= rectF.height();
         if (rectFB2.width() >= rectF.width() && rectFB2.height() >= rectF.height()) {
             z = true;

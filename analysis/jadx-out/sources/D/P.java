@@ -3,64 +3,64 @@ package D;
 import java.util.List;
 import java.util.concurrent.Executor;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class P implements InterfaceC0314w {
+public abstract class P implements InterfaceC0311w {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final InterfaceC0314w f3693a;
+    public final InterfaceC0311w f4056a;
 
-    public P(InterfaceC0314w interfaceC0314w) {
-        this.f3693a = interfaceC0314w;
+    public P(InterfaceC0311w interfaceC0311w) {
+        this.f4056a = interfaceC0311w;
     }
 
-    @Override // D.InterfaceC0314w
-    public InterfaceC0314w a() {
-        return this.f3693a.a();
+    @Override // D.InterfaceC0311w
+    public InterfaceC0311w a() {
+        return this.f4056a.a();
     }
 
-    @Override // D.InterfaceC0314w
+    @Override // D.InterfaceC0311w
     public int b() {
-        return this.f3693a.b();
+        return this.f4056a.b();
     }
 
-    @Override // D.InterfaceC0314w
+    @Override // D.InterfaceC0311w
     public final void c(Executor executor, R.c cVar) {
-        this.f3693a.c(executor, cVar);
+        this.f4056a.c(executor, cVar);
     }
 
-    @Override // D.InterfaceC0314w
+    @Override // D.InterfaceC0311w
     public String d() {
-        return this.f3693a.d();
+        return this.f4056a.d();
     }
 
-    @Override // D.InterfaceC0314w
-    public final void e(AbstractC0302j abstractC0302j) {
-        this.f3693a.e(abstractC0302j);
+    @Override // D.InterfaceC0311w
+    public final void e(AbstractC0299j abstractC0299j) {
+        this.f4056a.e(abstractC0299j);
     }
 
-    @Override // D.InterfaceC0314w
+    @Override // D.InterfaceC0311w
     public final int f() {
-        return this.f3693a.f();
+        return this.f4056a.f();
     }
 
-    @Override // D.InterfaceC0314w
+    @Override // D.InterfaceC0311w
     public final String g() {
-        return this.f3693a.g();
+        return this.f4056a.g();
     }
 
-    @Override // D.InterfaceC0314w
-    public int h(int i10) {
-        return this.f3693a.h(i10);
+    @Override // D.InterfaceC0311w
+    public int h(int i7) {
+        return this.f4056a.h(i7);
     }
 
-    @Override // D.InterfaceC0314w
+    @Override // D.InterfaceC0311w
     public final l0 i() {
-        return this.f3693a.i();
+        return this.f4056a.i();
     }
 
-    @Override // D.InterfaceC0314w
-    public final List j(int i10) {
-        return this.f3693a.j(i10);
+    @Override // D.InterfaceC0311w
+    public final List j(int i7) {
+        return this.f4056a.j(i7);
     }
 }

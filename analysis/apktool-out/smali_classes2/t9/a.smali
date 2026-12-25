@@ -1,19 +1,19 @@
 .class public final synthetic Lt9/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/a;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/remote/app/ui/activity/AiChatActivity;
+.field public final synthetic b:Lf9/b;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/remote/app/ui/activity/AiChatActivity;I)V
+.method public synthetic constructor <init>(Lf9/b;I)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lt9/a;->b:Lcom/remote/app/ui/activity/AiChatActivity;
+    iput-object p1, p0, Lt9/a;->b:Lf9/b;
 
     .line 4
     .line 5
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final invoke()Ljava/lang/Object;
     .locals 7
 
     .line 1
@@ -43,304 +43,311 @@
 
     .line 2
     .line 3
-    const v1, 0x7f140791
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    const-string v2, "$this$show"
+    new-instance v0, LQc/b;
 
     .line 7
     .line 8
-    sget-object v3, Lye/A;->a:Lye/A;
+    sget-object v1, LQc/i;->W0:LQc/i;
 
     .line 9
     .line 10
-    const/4 v4, 0x1
+    invoke-direct {v0, v1}, LQc/m;-><init>(LQc/i;)V
 
     .line 11
-    iget-object v5, p0, Lt9/a;->b:Lcom/remote/app/ui/activity/AiChatActivity;
-
     .line 12
     .line 13
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {v0}, LQc/m;->a()V
 
     .line 14
     .line 15
     .line 16
-    check-cast p1, Lcom/remote/widget/dialog/MessageDialog;
+    iget-object v0, p0, Lt9/a;->b:Lf9/b;
 
     .line 17
     .line 18
-    sget v0, Lcom/remote/app/ui/activity/AiChatActivity;->M:I
+    iget-object v0, v0, Lf9/b;->e:Ljava/lang/Object;
 
     .line 19
     .line 20
-    invoke-static {p1, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 21
     .line 22
     .line 23
-    const v0, 0x7f140186
+    move-result-object v0
 
     .line 24
+    check-cast v0, LHd/a;
+
     .line 25
     .line 26
-    invoke-virtual {p1, v0}, Lcom/remote/widget/dialog/MessageDialog;->F(I)V
+    new-instance v1, LG7/e;
 
     .line 27
     .line 28
+    const/4 v2, 0x0
+
     .line 29
-    const v0, 0x7f140182
+    const/16 v3, 0x1e
 
     .line 30
     .line 31
-    .line 32
-    invoke-virtual {p1, v0}, Lcom/remote/widget/dialog/MessageDialog;->E(I)V
+    const-string v4, "https://adl.netease.com/d/g/uuremote/c/3rdshare?type=android&direct=1"
 
+    .line 32
     .line 33
+    invoke-direct {v1, v4, v2, v2, v3}, LG7/e;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+
     .line 34
     .line 35
-    const v0, 0x7f140181
-
     .line 36
+    invoke-virtual {v0, v1}, LHd/a;->i(LG7/e;)Z
+
     .line 37
     .line 38
-    invoke-static {v0}, Lm5/e;->R(I)Ljava/lang/String;
-
     .line 39
+    :goto_0
+    sget-object v0, LAe/C;->a:LAe/C;
+
     .line 40
     .line 41
-    move-result-object v0
+    return-object v0
 
     .line 42
-    new-instance v2, Lt9/b;
+    :pswitch_0
+    new-instance v0, LQc/b;
 
     .line 43
     .line 44
-    invoke-direct {v2, v5, p1, v4}, Lt9/b;-><init>(Lcom/remote/app/ui/activity/AiChatActivity;Lcom/remote/widget/dialog/MessageDialog;I)V
+    sget-object v1, LQc/i;->V0:LQc/i;
 
     .line 45
     .line 46
-    .line 47
-    iput-object v0, p1, Lcom/remote/widget/dialog/MessageDialog;->y:Ljava/lang/String;
+    invoke-direct {v0, v1}, LQc/m;-><init>(LQc/i;)V
 
+    .line 47
     .line 48
     .line 49
-    iput-object v2, p1, Lcom/remote/widget/dialog/MessageDialog;->D:LNe/a;
+    invoke-virtual {v0}, LQc/m;->a()V
 
     .line 50
     .line 51
-    const v0, 0x7f140183
-
     .line 52
+    iget-object v0, p0, Lt9/a;->b:Lf9/b;
+
     .line 53
     .line 54
-    invoke-static {v0}, Lm5/e;->R(I)Ljava/lang/String;
+    iget-object v0, v0, Lf9/b;->e:Ljava/lang/Object;
 
     .line 55
     .line 56
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
+
     .line 57
+    .line 58
+    .line 59
     move-result-object v0
 
-    .line 58
-    new-instance v2, Lt9/b;
-
-    .line 59
     .line 60
-    const/4 v4, 0x2
+    check-cast v0, LHd/a;
 
     .line 61
-    invoke-direct {v2, p1, v5, v4}, Lt9/b;-><init>(Lcom/remote/widget/dialog/MessageDialog;Lcom/remote/app/ui/activity/AiChatActivity;I)V
-
     .line 62
+    new-instance v1, LG7/e;
+
     .line 63
     .line 64
-    iput-object v0, p1, Lcom/remote/widget/dialog/MessageDialog;->z:Ljava/lang/String;
+    const/4 v2, 0x0
 
     .line 65
+    const/16 v3, 0x1e
+
     .line 66
-    iput-object v2, p1, Lcom/remote/widget/dialog/MessageDialog;->E:LNe/a;
-
     .line 67
-    .line 68
-    invoke-static {v1}, Lm5/e;->R(I)Ljava/lang/String;
+    const-string v4, "https://adl.netease.com/d/g/uuremote/c/kidprotect?type=android&direct=1"
 
+    .line 68
     .line 69
+    invoke-direct {v1, v4, v2, v2, v3}, LG7/e;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
+
     .line 70
     .line 71
-    move-result-object v0
-
     .line 72
-    new-instance v1, LB9/H0;
+    invoke-virtual {v0, v1}, LHd/a;->i(LG7/e;)Z
 
     .line 73
     .line 74
-    const/16 v2, 0x16
-
     .line 75
+    goto :goto_0
+
     .line 76
-    invoke-direct {v1, p1, v2}, LB9/H0;-><init>(Lcom/remote/widget/dialog/MessageDialog;I)V
+    :pswitch_1
+    new-instance v0, LQc/b;
 
     .line 77
     .line 78
+    sget-object v1, LQc/i;->T0:LQc/i;
+
     .line 79
-    iput-object v0, p1, Lcom/remote/widget/dialog/MessageDialog;->A:Ljava/lang/String;
-
     .line 80
-    .line 81
-    iput-object v1, p1, Lcom/remote/widget/dialog/MessageDialog;->F:LNe/a;
+    invoke-direct {v0, v1}, LQc/m;-><init>(LQc/i;)V
 
+    .line 81
     .line 82
     .line 83
-    return-object v3
+    invoke-virtual {v0}, LQc/m;->a()V
 
     .line 84
-    :pswitch_0
-    check-cast p1, Ljava/lang/Boolean;
-
     .line 85
     .line 86
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+    iget-object v0, p0, Lt9/a;->b:Lf9/b;
 
     .line 87
     .line 88
-    .line 89
-    move-result p1
+    iget-object v0, v0, Lf9/b;->e:Ljava/lang/Object;
 
+    .line 89
     .line 90
-    sget v0, Lcom/remote/app/ui/activity/AiChatActivity;->M:I
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 91
     .line 92
-    iget-object v0, v5, Lcom/remote/app/ui/activity/AiChatActivity;->K:Lye/p;
-
     .line 93
+    move-result-object v0
+
     .line 94
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    check-cast v0, LHd/a;
 
     .line 95
     .line 96
-    .line 97
-    move-result-object v0
+    new-instance v1, LG7/e;
 
+    .line 97
     .line 98
-    check-cast v0, Lz8/a;
+    const/4 v2, 0x0
 
     .line 99
-    .line 100
-    xor-int/2addr p1, v4
+    const/16 v3, 0x1e
 
+    .line 100
     .line 101
-    check-cast v0, LF8/q;
+    const-string v4, "https://adl.netease.com/d/g/uuremote/c/privacy?type=android&direct=1"
 
     .line 102
     .line 103
-    iget-object v1, v0, LF8/q;->W:LA8/b;
+    invoke-direct {v1, v4, v2, v2, v3}, LG7/e;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 104
     .line 105
-    sget-object v2, LF8/q;->P0:[LVe/e;
-
     .line 106
-    .line 107
-    const/16 v4, 0x33
+    invoke-virtual {v0, v1}, LHd/a;->i(LG7/e;)Z
 
+    .line 107
     .line 108
     .line 109
-    aget-object v2, v2, v4
+    goto :goto_0
 
     .line 110
-    .line 111
-    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    :pswitch_2
+    new-instance v0, LQc/b;
 
+    .line 111
     .line 112
+    sget-object v1, LQc/i;->U0:LQc/i;
+
     .line 113
     .line 114
-    move-result-object p1
+    invoke-direct {v0, v1}, LQc/m;-><init>(LQc/i;)V
 
     .line 115
-    invoke-virtual {v1, v0, v2, p1}, LA8/c;->e(LF8/q;LVe/e;Ljava/lang/Object;)V
-
     .line 116
     .line 117
+    invoke-virtual {v0}, LQc/m;->a()V
+
     .line 118
-    return-object v3
-
     .line 119
-    :pswitch_1
-    check-cast p1, Lcom/remote/widget/dialog/MessageDialog;
-
     .line 120
+    iget-object v0, p0, Lt9/a;->b:Lf9/b;
+
     .line 121
-    sget v0, Lcom/remote/app/ui/activity/AiChatActivity;->M:I
-
     .line 122
-    .line 123
-    invoke-static {p1, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object v0, v0, Lf9/b;->e:Ljava/lang/Object;
 
+    .line 123
     .line 124
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
+
     .line 125
     .line 126
-    const v0, 0x7f140188
-
     .line 127
-    .line 128
-    .line 129
-    invoke-virtual {p1, v0}, Lcom/remote/widget/dialog/MessageDialog;->F(I)V
+    move-result-object v0
 
+    .line 128
+    check-cast v0, LHd/a;
+
+    .line 129
     .line 130
+    new-instance v1, LG7/e;
+
     .line 131
     .line 132
-    const v0, 0x7f140187
+    const/4 v2, 0x0
 
     .line 133
+    const/16 v3, 0x1e
+
     .line 134
     .line 135
-    invoke-virtual {p1, v0}, Lcom/remote/widget/dialog/MessageDialog;->E(I)V
+    const-string v4, "https://adl.netease.com/d/g/uuremote/c/licenseandservice?type=android&direct=1"
 
     .line 136
     .line 137
-    .line 138
-    const v0, 0x7f140534
+    invoke-direct {v1, v4, v2, v2, v3}, LG7/e;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
+    .line 138
     .line 139
     .line 140
-    .line 141
-    invoke-static {v0}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-virtual {v0, v1}, LHd/a;->i(LG7/e;)Z
 
+    .line 141
     .line 142
     .line 143
+    goto :goto_0
+
     .line 144
-    move-result-object v0
+    :pswitch_3
+    new-instance v0, LQc/b;
 
     .line 145
-    new-instance v2, Lt9/b;
-
     .line 146
-    .line 147
-    const/4 v6, 0x3
+    sget-object v1, LQc/i;->S0:LQc/i;
 
+    .line 147
     .line 148
-    invoke-direct {v2, p1, v5, v6}, Lt9/b;-><init>(Lcom/remote/widget/dialog/MessageDialog;Lcom/remote/app/ui/activity/AiChatActivity;I)V
+    invoke-direct {v0, v1}, LQc/m;-><init>(LQc/i;)V
 
     .line 149
     .line 150
     .line 151
-    iput-object v0, p1, Lcom/remote/widget/dialog/MessageDialog;->y:Ljava/lang/String;
+    invoke-virtual {v0}, LQc/m;->a()V
 
     .line 152
     .line 153
-    iput-object v2, p1, Lcom/remote/widget/dialog/MessageDialog;->D:LNe/a;
-
     .line 154
-    .line 155
-    const v0, 0x7f14017f
+    iget-object v0, p0, Lt9/a;->b:Lf9/b;
 
+    .line 155
     .line 156
+    iget-object v0, v0, Lf9/b;->e:Ljava/lang/Object;
+
     .line 157
     .line 158
-    invoke-static {v0}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 159
     .line 160
@@ -348,101 +355,161 @@
     move-result-object v0
 
     .line 162
-    new-instance v2, Lt9/b;
+    check-cast v0, LHd/a;
 
     .line 163
     .line 164
-    const/4 v6, 0x0
+    new-instance v1, LG7/e;
 
     .line 165
-    invoke-direct {v2, v5, p1, v6}, Lt9/b;-><init>(Lcom/remote/app/ui/activity/AiChatActivity;Lcom/remote/widget/dialog/MessageDialog;I)V
-
     .line 166
+    const/4 v2, 0x0
+
     .line 167
+    const/16 v3, 0x1e
+
     .line 168
-    iput-object v0, p1, Lcom/remote/widget/dialog/MessageDialog;->z:Ljava/lang/String;
-
     .line 169
+    const-string v4, "https://uuyc.163.com"
+
     .line 170
-    iput-object v2, p1, Lcom/remote/widget/dialog/MessageDialog;->E:LNe/a;
-
     .line 171
-    .line 172
-    invoke-static {v1}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-direct {v1, v4, v2, v2, v3}, LG7/e;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;I)V
 
+    .line 172
     .line 173
     .line 174
+    invoke-virtual {v0, v1}, LHd/a;->i(LG7/e;)Z
+
     .line 175
-    move-result-object v0
-
     .line 176
-    new-instance v1, LB9/H0;
-
     .line 177
+    goto/16 :goto_0
+
     .line 178
-    const/16 v2, 0x15
-
     .line 179
-    .line 180
-    invoke-direct {v1, p1, v2}, LB9/H0;-><init>(Lcom/remote/widget/dialog/MessageDialog;I)V
+    :pswitch_4
+    iget-object v0, p0, Lt9/a;->b:Lf9/b;
 
+    .line 180
     .line 181
+    iget-object v0, v0, Lf9/b;->d:LAe/q;
+
     .line 182
     .line 183
-    iput-object v0, p1, Lcom/remote/widget/dialog/MessageDialog;->A:Ljava/lang/String;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 184
     .line 185
-    iput-object v1, p1, Lcom/remote/widget/dialog/MessageDialog;->F:LNe/a;
-
     .line 186
+    move-result-object v0
+
     .line 187
-    const v0, 0x7f1403c5
+    check-cast v0, LK8/a;
 
     .line 188
     .line 189
-    .line 190
-    invoke-static {v0}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {v0}, LK8/a;->h(LK8/a;)V
 
+    .line 190
     .line 191
     .line 192
-    .line 193
-    move-result-object v0
+    goto/16 :goto_0
 
+    .line 193
     .line 194
-    new-instance v1, Lt9/a;
+    :pswitch_5
+    iget-object v0, p0, Lt9/a;->b:Lf9/b;
 
     .line 195
     .line 196
-    invoke-direct {v1, v5, v4}, Lt9/a;-><init>(Lcom/remote/app/ui/activity/AiChatActivity;I)V
+    iget-object v0, v0, Lf9/b;->d:LAe/q;
 
     .line 197
     .line 198
-    .line 199
-    sget-object v2, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
+    .line 199
     .line 200
     .line 201
-    iput-object v2, p1, Lcom/remote/widget/dialog/MessageDialog;->B:Ljava/lang/Boolean;
+    move-result-object v0
 
     .line 202
+    move-object v1, v0
+
     .line 203
-    iput-object v0, p1, Lcom/remote/widget/dialog/MessageDialog;->C:Ljava/lang/String;
+    check-cast v1, LK8/a;
 
     .line 204
     .line 205
-    iput-object v1, p1, Lcom/remote/widget/dialog/MessageDialog;->G:LNe/d;
+    sget-object v2, LZb/b0;->A:LZb/b0;
 
     .line 206
     .line 207
-    return-object v3
+    sget-object v4, LZb/c0;->a:LZb/c0;
 
     .line 208
+    .line 209
+    sget-object v5, LZb/c0;->c:LZb/c0;
+
+    .line 210
+    .line 211
+    const/16 v6, 0x12
+
+    .line 212
+    .line 213
+    const/4 v3, 0x0
+
+    .line 214
+    invoke-static/range {v1 .. v6}, LK8/a;->j(LK8/a;LZb/b0;Ljava/lang/String;LZb/c0;LZb/c0;I)V
+
+    .line 215
+    .line 216
+    .line 217
+    goto/16 :goto_0
+
+    .line 218
+    .line 219
+    :pswitch_6
+    iget-object v0, p0, Lt9/a;->b:Lf9/b;
+
+    .line 220
+    .line 221
+    iget-object v0, v0, Lf9/b;->d:LAe/q;
+
+    .line 222
+    .line 223
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
+
+    .line 224
+    .line 225
+    .line 226
+    move-result-object v0
+
+    .line 227
+    check-cast v0, LK8/a;
+
+    .line 228
+    .line 229
+    invoke-static {v0}, LK8/a;->h(LK8/a;)V
+
+    .line 230
+    .line 231
+    .line 232
+    goto/16 :goto_0
+
+    .line 233
+    .line 234
     nop
 
-    .line 209
+    .line 235
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
         :pswitch_1
         :pswitch_0
     .end packed-switch

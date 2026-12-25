@@ -1,328 +1,416 @@
-.class public final Lj4/a;
+.class public abstract synthetic Lj4/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Lg4/j;
-
-
-# instance fields
-.field public final a:Z
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 2
+.method public static bridge synthetic A(Ljava/lang/Object;)Z
+    .locals 0
 
     .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    instance-of p0, p0, Landroid/graphics/drawable/AnimatedImageDrawable;
 
     .line 2
     .line 3
-    const/16 v1, 0x22
+    return p0
+.end method
 
+.method public static bridge synthetic B(Landroid/text/PrecomputedText$Params;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/text/PrecomputedText$Params;->getHyphenationFrequency()I
+
+    .line 2
+    .line 3
     .line 4
+    move-result p0
+
     .line 5
-    if-ge v0, v1, :cond_0
+    return p0
+.end method
 
-    .line 6
-    .line 7
-    const/4 v0, 0x1
+.method public static bridge synthetic C(Landroid/text/PrecomputedText$Params$Builder;I)Landroid/text/PrecomputedText$Params$Builder;
+    .locals 0
 
-    .line 8
-    goto :goto_0
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/text/PrecomputedText$Params$Builder;->setHyphenationFrequency(I)Landroid/text/PrecomputedText$Params$Builder;
 
-    .line 9
-    :cond_0
-    const/4 v0, 0x0
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
 
-    .line 10
-    :goto_0
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 5
+    return-object p0
+.end method
 
-    .line 11
-    .line 12
-    .line 13
-    iput-boolean v0, p0, Lj4/a;->a:Z
+.method public static bridge synthetic D(Landroid/view/accessibility/AccessibilityNodeInfo;Z)V
+    .locals 0
 
-    .line 14
-    .line 15
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setHeading(Z)V
+
+    .line 2
+    .line 3
+    .line 4
     return-void
 .end method
 
-
-# virtual methods
-.method public final a(Li4/f;Lt4/p;)Lg4/k;
-    .locals 6
+.method public static bridge synthetic a(Landroid/text/PrecomputedText$Params;)I
+    .locals 0
 
     .line 1
-    iget-object v0, p1, Li4/f;->a:Lg4/q;
+    invoke-virtual {p0}, Landroid/text/PrecomputedText$Params;->getBreakStrategy()I
 
     .line 2
     .line 3
-    invoke-interface {v0}, Lg4/q;->g0()LUf/l;
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic b(Landroid/view/DisplayCutout;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/DisplayCutout;->hashCode()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static synthetic c(JLjava/lang/String;)Landroid/database/CursorWindow;
+    .locals 1
+
+    .line 1
+    new-instance v0, Landroid/database/CursorWindow;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p2, p0, p1}, Landroid/database/CursorWindow;-><init>(Ljava/lang/String;J)V
 
     .line 4
     .line 5
     .line 6
+    return-object v0
+.end method
+
+.method public static bridge synthetic d(Landroid/graphics/Picture;)Landroid/graphics/Bitmap;
+    .locals 0
+
+    .line 1
+    invoke-static {p0}, Landroid/graphics/Bitmap;->createBitmap(Landroid/graphics/Picture;)Landroid/graphics/Bitmap;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic e(Landroid/graphics/drawable/Drawable;)Landroid/graphics/drawable/AnimatedImageDrawable;
+    .locals 0
+
+    .line 1
+    check-cast p0, Landroid/graphics/drawable/AnimatedImageDrawable;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static bridge synthetic f(Ljava/lang/Object;)Landroid/graphics/drawable/AnimatedImageDrawable;
+    .locals 0
+
+    .line 1
+    check-cast p0, Landroid/graphics/drawable/AnimatedImageDrawable;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method
+
+.method public static bridge synthetic g(Landroid/text/PrecomputedText$Params$Builder;I)Landroid/text/PrecomputedText$Params$Builder;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/text/PrecomputedText$Params$Builder;->setBreakStrategy(I)Landroid/text/PrecomputedText$Params$Builder;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic h(Landroid/text/PrecomputedText$Params$Builder;Landroid/text/TextDirectionHeuristic;)Landroid/text/PrecomputedText$Params$Builder;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/text/PrecomputedText$Params$Builder;->setTextDirection(Landroid/text/TextDirectionHeuristic;)Landroid/text/PrecomputedText$Params$Builder;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static synthetic i(Landroid/text/TextPaint;)Landroid/text/PrecomputedText$Params$Builder;
+    .locals 1
+
+    .line 1
+    new-instance v0, Landroid/text/PrecomputedText$Params$Builder;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p0}, Landroid/text/PrecomputedText$Params$Builder;-><init>(Landroid/text/TextPaint;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-object v0
+.end method
+
+.method public static bridge synthetic j(Landroid/text/PrecomputedText$Params;)Landroid/text/TextDirectionHeuristic;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/text/PrecomputedText$Params;->getTextDirection()Landroid/text/TextDirectionHeuristic;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic k(Landroid/text/PrecomputedText$Params;)Landroid/text/TextPaint;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/text/PrecomputedText$Params;->getTextPaint()Landroid/text/TextPaint;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic l(Landroid/view/WindowInsets;)Landroid/view/DisplayCutout;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/WindowInsets;->getDisplayCutout()Landroid/view/DisplayCutout;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic m(Landroid/view/WindowInsets;)Landroid/view/WindowInsets;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/WindowInsets;->consumeDisplayCutout()Landroid/view/WindowInsets;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic n(Landroid/view/accessibility/AccessibilityNodeInfo;)Ljava/lang/CharSequence;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getTooltipText()Ljava/lang/CharSequence;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic o()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    invoke-static {}, Landroid/app/Application;->getProcessName()Ljava/lang/String;
+
+    .line 2
+    .line 3
+    .line 4
     move-result-object v0
 
-    .line 7
-    sget-object v1, Lj4/e;->b:LUf/m;
-
-    .line 8
-    .line 9
-    const-wide/16 v2, 0x0
-
-    .line 10
-    .line 11
-    invoke-interface {v0, v2, v3, v1}, LUf/l;->K(JLUf/m;)Z
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v1
-
-    .line 15
-    if-nez v1, :cond_3
-
-    .line 16
-    .line 17
-    sget-object v1, Lj4/e;->a:LUf/m;
-
-    .line 18
-    .line 19
-    invoke-interface {v0, v2, v3, v1}, LUf/l;->K(JLUf/m;)Z
-
-    .line 20
-    .line 21
-    .line 22
-    move-result v1
-
-    .line 23
-    if-eqz v1, :cond_0
-
-    .line 24
-    .line 25
-    goto :goto_0
-
-    .line 26
-    :cond_0
-    sget-object v1, Lj4/e;->c:LUf/m;
-
-    .line 27
-    .line 28
-    invoke-interface {v0, v2, v3, v1}, LUf/l;->K(JLUf/m;)Z
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v1
-
-    .line 32
-    const-wide/16 v2, 0x8
-
-    .line 33
-    .line 34
-    if-eqz v1, :cond_1
-
-    .line 35
-    .line 36
-    sget-object v1, Lj4/e;->d:LUf/m;
-
-    .line 37
-    .line 38
-    invoke-interface {v0, v2, v3, v1}, LUf/l;->K(JLUf/m;)Z
-
-    .line 39
-    .line 40
-    .line 41
-    move-result v1
-
-    .line 42
-    if-eqz v1, :cond_1
-
-    .line 43
-    .line 44
-    const-wide/16 v4, 0xc
-
-    .line 45
-    .line 46
-    sget-object v1, Lj4/e;->e:LUf/m;
-
-    .line 47
-    .line 48
-    invoke-interface {v0, v4, v5, v1}, LUf/l;->K(JLUf/m;)Z
-
-    .line 49
-    .line 50
-    .line 51
-    move-result v1
-
-    .line 52
-    if-eqz v1, :cond_1
-
-    .line 53
-    .line 54
-    const-wide/16 v4, 0x15
-
-    .line 55
-    .line 56
-    invoke-interface {v0, v4, v5}, LUf/l;->request(J)Z
-
-    .line 57
-    .line 58
-    .line 59
-    move-result v1
-
-    .line 60
-    if-eqz v1, :cond_1
-
-    .line 61
-    .line 62
-    invoke-interface {v0}, LUf/l;->A()LUf/j;
-
-    .line 63
-    .line 64
-    .line 65
-    move-result-object v1
-
-    .line 66
-    const-wide/16 v4, 0x14
-
-    .line 67
-    .line 68
-    invoke-virtual {v1, v4, v5}, LUf/j;->j(J)B
-
-    .line 69
-    .line 70
-    .line 71
-    move-result v1
-
-    .line 72
-    and-int/lit8 v1, v1, 0x2
-
-    .line 73
-    .line 74
-    int-to-byte v1, v1
-
-    .line 75
-    if-lez v1, :cond_1
-
-    .line 76
-    .line 77
-    goto :goto_0
-
-    .line 78
-    :cond_1
-    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 79
-    .line 80
-    const/16 v4, 0x1e
-
-    .line 81
-    .line 82
-    if-lt v1, v4, :cond_2
-
-    .line 83
-    .line 84
-    const-wide/16 v4, 0x4
-
-    .line 85
-    .line 86
-    sget-object v1, Lj4/e;->f:LUf/m;
-
-    .line 87
-    .line 88
-    invoke-interface {v0, v4, v5, v1}, LUf/l;->K(JLUf/m;)Z
-
-    .line 89
-    .line 90
-    .line 91
-    move-result v1
-
-    .line 92
-    if-eqz v1, :cond_2
-
-    .line 93
-    .line 94
-    sget-object v1, Lj4/e;->g:LUf/m;
-
-    .line 95
-    .line 96
-    invoke-interface {v0, v2, v3, v1}, LUf/l;->K(JLUf/m;)Z
-
-    .line 97
-    .line 98
-    .line 99
-    move-result v1
-
-    .line 100
-    if-nez v1, :cond_3
-
-    .line 101
-    .line 102
-    sget-object v1, Lj4/e;->h:LUf/m;
-
-    .line 103
-    .line 104
-    invoke-interface {v0, v2, v3, v1}, LUf/l;->K(JLUf/m;)Z
-
-    .line 105
-    .line 106
-    .line 107
-    move-result v1
-
-    .line 108
-    if-nez v1, :cond_3
-
-    .line 109
-    .line 110
-    sget-object v1, Lj4/e;->i:LUf/m;
-
-    .line 111
-    .line 112
-    invoke-interface {v0, v2, v3, v1}, LUf/l;->K(JLUf/m;)Z
-
-    .line 113
-    .line 114
-    .line 115
-    move-result v0
-
-    .line 116
-    if-eqz v0, :cond_2
-
-    .line 117
-    .line 118
-    goto :goto_0
-
-    .line 119
-    :cond_2
-    const/4 p1, 0x0
-
-    .line 120
-    return-object p1
-
-    .line 121
-    :cond_3
-    :goto_0
-    new-instance v0, Lj4/d;
-
-    .line 122
-    .line 123
-    iget-object p1, p1, Li4/f;->a:Lg4/q;
-
-    .line 124
-    .line 125
-    iget-boolean v1, p0, Lj4/a;->a:Z
-
-    .line 126
-    .line 127
-    invoke-direct {v0, p1, p2, v1}, Lj4/d;-><init>(Lg4/q;Lt4/p;Z)V
-
-    .line 128
-    .line 129
-    .line 130
+    .line 5
     return-object v0
+.end method
+
+.method public static bridge synthetic p(Landroid/view/textclassifier/TextClassification;)Ljava/util/List;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/view/textclassifier/TextClassification;->getActions()Ljava/util/List;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic q(Landroid/content/ClipboardManager;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/content/ClipboardManager;->clearPrimaryClip()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic r(Landroid/graphics/ImageDecoder;)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-virtual {p0, v0}, Landroid/graphics/ImageDecoder;->setPostProcessor(Landroid/graphics/PostProcessor;)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public static bridge synthetic s(Landroid/graphics/drawable/AnimatedImageDrawable;I)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/graphics/drawable/AnimatedImageDrawable;->setRepeatCount(I)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic t(Landroid/graphics/drawable/AnimatedImageDrawable;Lk4/c;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/graphics/drawable/AnimatedImageDrawable;->registerAnimationCallback(Landroid/graphics/drawable/Animatable2$AnimationCallback;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic u(Landroid/text/PrecomputedText$Params$Builder;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/text/PrecomputedText$Params$Builder;->build()Landroid/text/PrecomputedText$Params;
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic v(Landroid/view/WindowManager$LayoutParams;I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Landroid/view/WindowManager$LayoutParams;->layoutInDisplayCutoutMode:I
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public static bridge synthetic w(Landroid/view/accessibility/AccessibilityNodeInfo;Ljava/lang/CharSequence;)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setPaneTitle(Ljava/lang/CharSequence;)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic x(Landroid/view/accessibility/AccessibilityNodeInfo;Z)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/view/accessibility/AccessibilityNodeInfo;->setScreenReaderFocusable(Z)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+.method public static bridge synthetic y(Landroid/app/RemoteAction;)Z
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/app/RemoteAction;->shouldShowIcon()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result p0
+
+    .line 5
+    return p0
+.end method
+
+.method public static bridge synthetic z(Landroid/graphics/drawable/Drawable;)Z
+    .locals 0
+
+    .line 1
+    instance-of p0, p0, Landroid/graphics/drawable/AnimatedImageDrawable;
+
+    .line 2
+    .line 3
+    return p0
 .end method

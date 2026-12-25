@@ -15,17 +15,17 @@ import java.nio.ByteOrder;
 import java.nio.channels.FileChannel;
 import java.util.Arrays;
 import java.util.LinkedHashMap;
-import p109h8.e;
-import p286u.AbstractC2594p;
+import p112h8.e;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes.dex */
 public abstract class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static String[] f7444a = new String[3];
+    public static String[] f7677a = new String[3];
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static volatile boolean f7445b = false;
+    public static volatile boolean f7678b = false;
 
     public static LinkedHashMap a(ByteBuffer byteBuffer) throws c {
         if (byteBuffer.order() != ByteOrder.LITTLE_ENDIAN) {
@@ -33,7 +33,7 @@ public abstract class a {
         }
         int iCapacity = byteBuffer.capacity() - 24;
         if (iCapacity < 8) {
-            throw new IllegalArgumentException(AbstractC2594p.c(iCapacity, "end < start: ", " < 8"));
+            throw new IllegalArgumentException(AbstractC2552p.c(iCapacity, "end < start: ", " < 8"));
         }
         int iCapacity2 = byteBuffer.capacity();
         if (iCapacity > byteBuffer.capacity()) {
@@ -41,7 +41,7 @@ public abstract class a {
         }
         int iLimit = byteBuffer.limit();
         int iPosition = byteBuffer.position();
-        int i10 = 0;
+        int i7 = 0;
         try {
             byteBuffer.position(0);
             byteBuffer.limit(iCapacity);
@@ -53,37 +53,37 @@ public abstract class a {
             byteBuffer.position(iPosition);
             LinkedHashMap linkedHashMap = new LinkedHashMap();
             while (byteBufferSlice.hasRemaining()) {
-                i10++;
+                i7++;
                 if (byteBufferSlice.remaining() < 8) {
-                    throw new c(e.i(i10, "Insufficient data to read size of APK Signing Block entry #"));
+                    throw new c(e.i(i7, "Insufficient data to read size of APK Signing Block entry #"));
                 }
                 long j = byteBufferSlice.getLong();
                 if (j < 4 || j > 2147483647L) {
-                    throw new c("APK Signing Block entry #" + i10 + " size out of range: " + j);
+                    throw new c("APK Signing Block entry #" + i7 + " size out of range: " + j);
                 }
-                int i11 = (int) j;
-                int iPosition2 = byteBufferSlice.position() + i11;
-                if (i11 > byteBufferSlice.remaining()) {
-                    StringBuilder sbH = AbstractC2594p.h(i10, i11, "APK Signing Block entry #", " size out of range: ", ", available: ");
+                int i10 = (int) j;
+                int iPosition2 = byteBufferSlice.position() + i10;
+                if (i10 > byteBufferSlice.remaining()) {
+                    StringBuilder sbH = AbstractC2552p.h(i7, i10, "APK Signing Block entry #", " size out of range: ", ", available: ");
                     sbH.append(byteBufferSlice.remaining());
                     throw new c(sbH.toString());
                 }
                 Integer numValueOf = Integer.valueOf(byteBufferSlice.getInt());
-                int i12 = i11 - 4;
-                if (i12 < 0) {
-                    throw new IllegalArgumentException(e.i(i12, "size: "));
+                int i11 = i10 - 4;
+                if (i11 < 0) {
+                    throw new IllegalArgumentException(e.i(i11, "size: "));
                 }
                 int iLimit2 = byteBufferSlice.limit();
                 int iPosition3 = byteBufferSlice.position();
-                int i13 = i12 + iPosition3;
-                if (i13 < iPosition3 || i13 > iLimit2) {
+                int i12 = i11 + iPosition3;
+                if (i12 < iPosition3 || i12 > iLimit2) {
                     throw new BufferUnderflowException();
                 }
-                byteBufferSlice.limit(i13);
+                byteBufferSlice.limit(i12);
                 try {
                     ByteBuffer byteBufferSlice2 = byteBufferSlice.slice();
                     byteBufferSlice2.order(byteBufferSlice.order());
-                    byteBufferSlice.position(i13);
+                    byteBufferSlice.position(i12);
                     byteBufferSlice.limit(iLimit2);
                     linkedHashMap.put(numValueOf, byteBufferSlice2);
                     byteBufferSlice.position(iPosition2);
@@ -146,7 +146,7 @@ public abstract class a {
         } catch (Throwable unused) {
         }
         if (TextUtils.isEmpty(str)) {
-            f7444a = new String[]{"", "", ""};
+            f7677a = new String[]{"", "", ""};
         }
         File file = new File(str);
         try {
@@ -155,7 +155,7 @@ public abstract class a {
                 try {
                     channel = randomAccessFile.getChannel();
                     try {
-                        linkedHashMapA = a(c(channel).f7446a);
+                        linkedHashMapA = a(c(channel).f7679a);
                         try {
                             try {
                                 channel.close();
@@ -212,12 +212,12 @@ public abstract class a {
         }
         if (linkedHashMapA != null) {
             bArr = new byte[3][];
-            for (int i10 = 0; i10 < 3; i10++) {
-                ByteBuffer byteBuffer = (ByteBuffer) linkedHashMapA.get(Integer.valueOf(iArr[i10]));
+            for (int i7 = 0; i7 < 3; i7++) {
+                ByteBuffer byteBuffer = (ByteBuffer) linkedHashMapA.get(Integer.valueOf(iArr[i7]));
                 if (byteBuffer != null) {
                     byte[] bArrArray = byteBuffer.array();
                     int iArrayOffset = byteBuffer.arrayOffset();
-                    bArr[i10] = Arrays.copyOfRange(bArrArray, byteBuffer.position() + iArrayOffset, byteBuffer.limit() + iArrayOffset);
+                    bArr[i7] = Arrays.copyOfRange(bArrArray, byteBuffer.position() + iArrayOffset, byteBuffer.limit() + iArrayOffset);
                 }
             }
         } else {
@@ -227,13 +227,13 @@ public abstract class a {
             strArr = null;
         } else {
             strArr = new String[3];
-            for (int i11 = 0; i11 < 3; i11++) {
+            for (int i10 = 0; i10 < 3; i10++) {
                 try {
-                    byte[] bArr2 = bArr[i11];
+                    byte[] bArr2 = bArr[i10];
                     if (bArr2 != null) {
-                        strArr[i11] = new String(bArr2, Base64Coder.CHARSET_UTF8);
+                        strArr[i10] = new String(bArr2, Base64Coder.CHARSET_UTF8);
                     } else {
-                        strArr[i11] = "";
+                        strArr[i10] = "";
                     }
                 } catch (UnsupportedEncodingException e5) {
                     e5.printStackTrace();
@@ -241,11 +241,11 @@ public abstract class a {
             }
         }
         if (strArr == null) {
-            strArr = f7444a;
+            strArr = f7677a;
         }
-        f7444a = strArr;
+        f7677a = strArr;
         if (strArr.length >= 2 && TextUtils.isEmpty(strArr[0])) {
-            ?? IsEmpty = TextUtils.isEmpty(f7444a[1]);
+            ?? IsEmpty = TextUtils.isEmpty(f7677a[1]);
             try {
                 if (IsEmpty != 0) {
                     try {
@@ -350,7 +350,7 @@ public abstract class a {
                         }
                         throw th;
                     }
-                    String[] strArr2 = f7444a;
+                    String[] strArr2 = f7677a;
                     if (str2 == null) {
                         str2 = "";
                     }
@@ -361,15 +361,15 @@ public abstract class a {
                 r4 = IsEmpty;
             }
         }
-        String[] strArr3 = f7444a;
+        String[] strArr3 = f7677a;
         if (strArr3.length < 3 || TextUtils.isEmpty(strArr3[2])) {
             return;
         }
-        int length2 = f7444a[2].length();
+        int length2 = f7677a[2].length();
         if (length2 <= 4) {
-            f7444a[2] = "";
+            f7677a[2] = "";
         } else {
-            String[] strArr4 = f7444a;
+            String[] strArr4 = f7677a;
             strArr4[2] = strArr4[2].substring(2, length2 - 2);
         }
     }
@@ -381,9 +381,9 @@ public abstract class a {
         }
         long j = size - 22;
         long jMin = Math.min(j, 65535L);
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
-            long j10 = i10;
+            long j10 = i7;
             if (j10 > jMin) {
                 throw new IOException("ZIP End of Central Directory (EOCD) record not found");
             }
@@ -399,7 +399,7 @@ public abstract class a {
                 fileChannel.read(byteBufferAllocate2);
                 byteBufferAllocate2.order(byteOrder);
                 short s10 = byteBufferAllocate2.getShort(0);
-                if (s10 == i10) {
+                if (s10 == i7) {
                     ByteBuffer byteBufferAllocate3 = ByteBuffer.allocate(4);
                     byteBufferAllocate3.order(byteOrder);
                     fileChannel.position((fileChannel.size() - ((long) s10)) - 6);
@@ -408,8 +408,8 @@ public abstract class a {
                     if (j12 < 0) {
                         fileChannel.read(byteBufferAllocate3);
                         byte[] bArr = new byte[8];
-                        for (int i11 = 4; i11 < 8; i11++) {
-                            bArr[i11] = byteBufferAllocate3.get(7 - i11);
+                        for (int i10 = 4; i10 < 8; i10++) {
+                            bArr[i10] = byteBufferAllocate3.get(7 - i10);
                         }
                         j12 = ByteBuffer.wrap(bArr).getLong();
                     }
@@ -428,13 +428,13 @@ public abstract class a {
                     if (j13 < byteBufferAllocate4.capacity() || j13 > 2147483639) {
                         throw new c(H.b.f(j13, "APK Signing Block size out of range: "));
                     }
-                    int i12 = (int) (8 + j13);
-                    long j14 = j12 - ((long) i12);
+                    int i11 = (int) (8 + j13);
+                    long j14 = j12 - ((long) i11);
                     if (j14 < 0) {
                         throw new c(H.b.f(j14, "APK Signing Block offset out of range: "));
                     }
                     fileChannel.position(j14);
-                    ByteBuffer byteBufferAllocate5 = ByteBuffer.allocate(i12);
+                    ByteBuffer byteBufferAllocate5 = ByteBuffer.allocate(i11);
                     fileChannel.read(byteBufferAllocate5);
                     byteBufferAllocate5.order(byteOrder2);
                     long j15 = byteBufferAllocate5.getLong(0);
@@ -446,7 +446,7 @@ public abstract class a {
                     throw new c(sbN.toString());
                 }
             }
-            i10++;
+            i7++;
         }
     }
 }

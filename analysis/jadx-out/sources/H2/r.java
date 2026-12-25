@@ -1,35 +1,47 @@
 package H2;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+import android.text.TextUtils;
+import com.huawei.hms.actions.SearchIntents;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class r implements q {
+public final class r implements p, p194n3.f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f6944a;
+    public final String f7415a;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f6945b = -1;
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f6946c = -1;
-
-    public r(int i10) {
-        this.f6944a = i10;
+    public r(String str, int i7) {
+        switch (i7) {
+            case 1:
+                Qe.k.e(str, SearchIntents.EXTRA_QUERY);
+                this.f7415a = str;
+                break;
+            default:
+                this.f7415a = str;
+                break;
+        }
     }
 
-    @Override // H2.q
-    public final boolean h(CharSequence charSequence, int i10, int i11, z zVar) {
-        int i12 = this.f6944a;
-        if (i10 > i12 || i12 >= i11) {
-            return i11 <= i12;
+    @Override // H2.p
+    public boolean c(CharSequence charSequence, int i7, int i10, y yVar) {
+        if (!TextUtils.equals(charSequence.subSequence(i7, i10), this.f7415a)) {
+            return true;
         }
-        this.f6945b = i10;
-        this.f6946c = i11;
+        yVar.f7440c = (yVar.f7440c & 3) | 4;
         return false;
     }
 
-    @Override // H2.q
-    public final Object c() {
+    @Override // p194n3.f
+    public String e() {
+        return this.f7415a;
+    }
+
+    @Override // H2.p
+    public Object a() {
         return this;
+    }
+
+    @Override // p194n3.f
+    public void g(p194n3.e eVar) {
     }
 }

@@ -1,35 +1,23 @@
 package La;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+import Ae.q;
+import J9.C0573m;
+import U3.f;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class a {
+public final class a extends Yb.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final a f8902a;
+    public final q f9223a = f.J(new C0573m(10));
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final a f8903b;
+    public final q f9224b = f.J(new C0573m(11));
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final /* synthetic */ a[] f8904c;
+    public final q f9225c = f.J(new C0573m(12));
 
-    static {
-        a aVar = new a("RENAME", 0);
-        f8902a = aVar;
-        a aVar2 = new a("SKIP", 1);
-        f8903b = aVar2;
-        a[] aVarArr = {aVar, aVar2, new a("OVERRIDE", 2)};
-        f8904c = aVarArr;
-        D5.a.A(aVarArr);
-    }
-
-    public static a valueOf(String str) {
-        return (a) Enum.valueOf(a.class, str);
-    }
-
-    public static a[] values() {
-        return (a[]) f8904c.clone();
+    public final Ra.q f() {
+        return (Ra.q) this.f9224b.getValue();
     }
 }

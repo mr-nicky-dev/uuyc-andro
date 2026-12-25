@@ -1,6 +1,6 @@
 .class public final La3/H;
-.super La3/O;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super La3/N;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -16,7 +16,7 @@
 
     .line 2
     .line 3
-    invoke-direct {p0, p1}, La3/O;-><init>(Z)V
+    invoke-direct {p0, p1}, La3/N;-><init>(Z)V
 
     .line 4
     .line 5
@@ -24,220 +24,10 @@
     return-void
 .end method
 
-.method public static f(Ljava/lang/String;)[F
-    .locals 2
-
-    .line 1
-    const-string v0, "value"
-
-    .line 2
-    .line 3
-    invoke-static {p0, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    sget-object v0, La3/O;->i:La3/I;
-
-    .line 7
-    .line 8
-    invoke-virtual {v0, p0}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p0
-
-    .line 12
-    check-cast p0, Ljava/lang/Number;
-
-    .line 13
-    .line 14
-    invoke-virtual {p0}, Ljava/lang/Number;->floatValue()F
-
-    .line 15
-    .line 16
-    .line 17
-    move-result p0
-
-    .line 18
-    const/4 v0, 0x1
-
-    .line 19
-    new-array v0, v0, [F
-
-    .line 20
-    .line 21
-    const/4 v1, 0x0
-
-    .line 22
-    aput p0, v0, v1
-
-    .line 23
-    .line 24
-    return-object v0
-.end method
-
-.method public static g(Ljava/lang/String;)[I
-    .locals 1
-
-    .line 1
-    const-string v0, "value"
-
-    .line 2
-    .line 3
-    invoke-static {p0, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    sget-object v0, La3/O;->b:La3/I;
-
-    .line 7
-    .line 8
-    invoke-virtual {v0, p0}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p0
-
-    .line 12
-    check-cast p0, Ljava/lang/Number;
-
-    .line 13
-    .line 14
-    invoke-virtual {p0}, Ljava/lang/Number;->intValue()I
-
-    .line 15
-    .line 16
-    .line 17
-    move-result p0
-
-    .line 18
-    filled-new-array {p0}, [I
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p0
-
-    .line 22
-    return-object p0
-.end method
-
-.method public static h(Ljava/lang/String;)[J
-    .locals 3
-
-    .line 1
-    const-string v0, "value"
-
-    .line 2
-    .line 3
-    invoke-static {p0, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    sget-object v0, La3/O;->f:La3/I;
-
-    .line 7
-    .line 8
-    invoke-virtual {v0, p0}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p0
-
-    .line 12
-    check-cast p0, Ljava/lang/Number;
-
-    .line 13
-    .line 14
-    invoke-virtual {p0}, Ljava/lang/Number;->longValue()J
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-wide v0
-
-    .line 18
-    const/4 p0, 0x1
-
-    .line 19
-    new-array p0, p0, [J
-
-    .line 20
-    .line 21
-    const/4 v2, 0x0
-
-    .line 22
-    aput-wide v0, p0, v2
-
-    .line 23
-    .line 24
-    return-object p0
-.end method
-
-.method public static i(Ljava/lang/String;)[Z
-    .locals 2
-
-    .line 1
-    const-string v0, "value"
-
-    .line 2
-    .line 3
-    invoke-static {p0, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    sget-object v0, La3/O;->l:La3/I;
-
-    .line 7
-    .line 8
-    invoke-virtual {v0, p0}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p0
-
-    .line 12
-    check-cast p0, Ljava/lang/Boolean;
-
-    .line 13
-    .line 14
-    invoke-virtual {p0}, Ljava/lang/Boolean;->booleanValue()Z
-
-    .line 15
-    .line 16
-    .line 17
-    move-result p0
-
-    .line 18
-    const/4 v0, 0x1
-
-    .line 19
-    new-array v0, v0, [Z
-
-    .line 20
-    .line 21
-    const/4 v1, 0x0
-
-    .line 22
-    aput-boolean p0, v0, v1
-
-    .line 23
-    .line 24
-    return-object v0
-.end method
-
 
 # virtual methods
 .method public final a(Landroid/os/Bundle;Ljava/lang/String;)Ljava/lang/Object;
-    .locals 4
+    .locals 2
 
     .line 1
     iget v0, p0, La3/H;->r:I
@@ -257,7 +47,7 @@
 
     .line 9
     .line 10
-    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->j(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->i(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 11
     .line 12
@@ -265,614 +55,174 @@
     move-result-object p1
 
     .line 14
-    check-cast p1, [Ljava/lang/String;
+    check-cast p1, Ljava/lang/String;
 
     .line 15
     .line 16
-    if-eqz p1, :cond_0
-
-    .line 17
-    .line 18
-    invoke-static {p1}, Lze/k;->k0([Ljava/lang/Object;)Ljava/util/List;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p1
-
-    .line 22
-    goto :goto_0
-
-    .line 23
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 24
-    :goto_0
     return-object p1
 
-    .line 25
+    .line 17
     :pswitch_0
     const-string v0, "bundle"
 
+    .line 18
+    .line 19
+    const-string v1, "key"
+
+    .line 20
+    .line 21
+    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->i(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object p1
+
+    .line 25
+    const-string p2, "null cannot be cast to non-null type kotlin.Int"
+
     .line 26
     .line 27
-    const-string v1, "key"
+    invoke-static {p1, p2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 28
     .line 29
-    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->j(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
-
     .line 30
+    check-cast p1, Ljava/lang/Integer;
+
     .line 31
     .line 32
-    move-result-object p1
-
-    .line 33
-    check-cast p1, [Ljava/lang/String;
-
-    .line 34
-    .line 35
     return-object p1
 
-    .line 36
+    .line 33
     :pswitch_1
     const-string v0, "bundle"
 
-    .line 37
-    .line 38
+    .line 34
+    .line 35
     const-string v1, "key"
 
+    .line 36
+    .line 37
+    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->i(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+
+    .line 38
     .line 39
     .line 40
-    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->j(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 41
-    .line 42
-    .line 43
     move-result-object p1
 
-    .line 44
-    check-cast p1, [J
+    .line 41
+    const-string p2, "null cannot be cast to non-null type kotlin.Long"
 
+    .line 42
+    .line 43
+    invoke-static {p1, p2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 44
     .line 45
     .line 46
-    if-eqz p1, :cond_3
+    check-cast p1, Ljava/lang/Long;
 
     .line 47
     .line 48
-    const-string p2, "<this>"
+    return-object p1
 
     .line 49
-    .line 50
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    :pswitch_2
+    const-string v0, "bundle"
 
+    .line 50
     .line 51
+    const-string v1, "key"
+
     .line 52
     .line 53
-    array-length p2, p1
+    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->i(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 54
-    if-eqz p2, :cond_2
-
     .line 55
     .line 56
-    const/4 v0, 0x0
+    move-result-object p1
 
     .line 57
-    const/4 v1, 0x1
+    const-string p2, "null cannot be cast to non-null type kotlin.Int"
 
     .line 58
-    if-eq p2, v1, :cond_1
-
     .line 59
-    .line 60
-    new-instance p2, Ljava/util/ArrayList;
+    invoke-static {p1, p2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 60
     .line 61
     .line 62
-    array-length v1, p1
+    check-cast p1, Ljava/lang/Integer;
 
     .line 63
-    invoke-direct {p2, v1}, Ljava/util/ArrayList;-><init>(I)V
-
     .line 64
-    .line 65
-    .line 66
-    array-length v1, p1
+    return-object p1
 
+    .line 65
+    :pswitch_3
+    const-string v0, "bundle"
+
+    .line 66
     .line 67
-    :goto_1
-    if-ge v0, v1, :cond_4
+    const-string v1, "key"
 
     .line 68
     .line 69
-    aget-wide v2, p1, v0
+    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->i(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 70
     .line 71
-    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
     .line 72
-    .line 73
-    .line 74
-    move-result-object v2
+    move-result-object p1
 
+    .line 73
+    const-string p2, "null cannot be cast to non-null type kotlin.Float"
+
+    .line 74
     .line 75
-    invoke-virtual {p2, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-static {p1, p2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 76
     .line 77
     .line 78
-    add-int/lit8 v0, v0, 0x1
+    check-cast p1, Ljava/lang/Float;
 
     .line 79
     .line 80
-    goto :goto_1
+    return-object p1
 
     .line 81
-    :cond_1
-    aget-wide v0, p1, v0
-
-    .line 82
-    .line 83
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 84
-    .line 85
-    .line 86
-    move-result-object p1
-
-    .line 87
-    invoke-static {p1}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 88
-    .line 89
-    .line 90
-    move-result-object p2
-
-    .line 91
-    goto :goto_2
-
-    .line 92
-    :cond_2
-    sget-object p2, Lze/s;->a:Lze/s;
-
-    .line 93
-    .line 94
-    goto :goto_2
-
-    .line 95
-    :cond_3
-    const/4 p2, 0x0
-
-    .line 96
-    :cond_4
-    :goto_2
-    return-object p2
-
-    .line 97
-    :pswitch_2
-    const-string v0, "bundle"
-
-    .line 98
-    .line 99
-    const-string v1, "key"
-
-    .line 100
-    .line 101
-    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->j(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 102
-    .line 103
-    .line 104
-    move-result-object p1
-
-    .line 105
-    check-cast p1, [J
-
-    .line 106
-    .line 107
-    return-object p1
-
-    .line 108
-    :pswitch_3
-    const-string v0, "bundle"
-
-    .line 109
-    .line 110
-    const-string v1, "key"
-
-    .line 111
-    .line 112
-    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->j(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 113
-    .line 114
-    .line 115
-    move-result-object p1
-
-    .line 116
-    check-cast p1, [I
-
-    .line 117
-    .line 118
-    if-eqz p1, :cond_5
-
-    .line 119
-    .line 120
-    invoke-static {p1}, Lze/k;->j0([I)Ljava/util/List;
-
-    .line 121
-    .line 122
-    .line 123
-    move-result-object p1
-
-    .line 124
-    goto :goto_3
-
-    .line 125
-    :cond_5
-    const/4 p1, 0x0
-
-    .line 126
-    :goto_3
-    return-object p1
-
-    .line 127
     :pswitch_4
     const-string v0, "bundle"
 
-    .line 128
-    .line 129
+    .line 82
+    .line 83
     const-string v1, "key"
 
-    .line 130
-    .line 131
-    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->j(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+    .line 84
+    .line 85
+    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->i(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
 
-    .line 132
-    .line 133
-    .line 134
+    .line 86
+    .line 87
+    .line 88
     move-result-object p1
 
-    .line 135
-    check-cast p1, [I
+    .line 89
+    check-cast p1, Ljava/lang/Boolean;
 
-    .line 136
-    .line 137
+    .line 90
+    .line 91
     return-object p1
 
-    .line 138
-    :pswitch_5
-    const-string v0, "bundle"
-
-    .line 139
-    .line 140
-    const-string v1, "key"
-
-    .line 141
-    .line 142
-    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->j(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 143
-    .line 144
-    .line 145
-    move-result-object p1
-
-    .line 146
-    check-cast p1, [F
-
-    .line 147
-    .line 148
-    if-eqz p1, :cond_8
-
-    .line 149
-    .line 150
-    const-string p2, "<this>"
-
-    .line 151
-    .line 152
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 153
-    .line 154
-    .line 155
-    array-length p2, p1
-
-    .line 156
-    if-eqz p2, :cond_7
-
-    .line 157
-    .line 158
-    const/4 v0, 0x0
-
-    .line 159
-    const/4 v1, 0x1
-
-    .line 160
-    if-eq p2, v1, :cond_6
-
-    .line 161
-    .line 162
-    new-instance p2, Ljava/util/ArrayList;
-
-    .line 163
-    .line 164
-    array-length v1, p1
-
-    .line 165
-    invoke-direct {p2, v1}, Ljava/util/ArrayList;-><init>(I)V
-
-    .line 166
-    .line 167
-    .line 168
-    array-length v1, p1
-
-    .line 169
-    :goto_4
-    if-ge v0, v1, :cond_9
-
-    .line 170
-    .line 171
-    aget v2, p1, v0
-
-    .line 172
-    .line 173
-    invoke-static {v2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    .line 174
-    .line 175
-    .line 176
-    move-result-object v2
-
-    .line 177
-    invoke-virtual {p2, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 178
-    .line 179
-    .line 180
-    add-int/lit8 v0, v0, 0x1
-
-    .line 181
-    .line 182
-    goto :goto_4
-
-    .line 183
-    :cond_6
-    aget p1, p1, v0
-
-    .line 184
-    .line 185
-    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    .line 186
-    .line 187
-    .line 188
-    move-result-object p1
-
-    .line 189
-    invoke-static {p1}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 190
-    .line 191
-    .line 192
-    move-result-object p2
-
-    .line 193
-    goto :goto_5
-
-    .line 194
-    :cond_7
-    sget-object p2, Lze/s;->a:Lze/s;
-
-    .line 195
-    .line 196
-    goto :goto_5
-
-    .line 197
-    :cond_8
-    const/4 p2, 0x0
-
-    .line 198
-    :cond_9
-    :goto_5
-    return-object p2
-
-    .line 199
-    :pswitch_6
-    const-string v0, "bundle"
-
-    .line 200
-    .line 201
-    const-string v1, "key"
-
-    .line 202
-    .line 203
-    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->j(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 204
-    .line 205
-    .line 206
-    move-result-object p1
-
-    .line 207
-    check-cast p1, [F
-
-    .line 208
-    .line 209
-    return-object p1
-
-    .line 210
-    :pswitch_7
-    const-string v0, "bundle"
-
-    .line 211
-    .line 212
-    const-string v1, "key"
-
-    .line 213
-    .line 214
-    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->j(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 215
-    .line 216
-    .line 217
-    move-result-object p1
-
-    .line 218
-    check-cast p1, [Z
-
-    .line 219
-    .line 220
-    if-eqz p1, :cond_c
-
-    .line 221
-    .line 222
-    const-string p2, "<this>"
-
-    .line 223
-    .line 224
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 225
-    .line 226
-    .line 227
-    array-length p2, p1
-
-    .line 228
-    if-eqz p2, :cond_b
-
-    .line 229
-    .line 230
-    const/4 v0, 0x0
-
-    .line 231
-    const/4 v1, 0x1
-
-    .line 232
-    if-eq p2, v1, :cond_a
-
-    .line 233
-    .line 234
-    new-instance p2, Ljava/util/ArrayList;
-
-    .line 235
-    .line 236
-    array-length v1, p1
-
-    .line 237
-    invoke-direct {p2, v1}, Ljava/util/ArrayList;-><init>(I)V
-
-    .line 238
-    .line 239
-    .line 240
-    array-length v1, p1
-
-    .line 241
-    :goto_6
-    if-ge v0, v1, :cond_d
-
-    .line 242
-    .line 243
-    aget-boolean v2, p1, v0
-
-    .line 244
-    .line 245
-    invoke-static {v2}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 246
-    .line 247
-    .line 248
-    move-result-object v2
-
-    .line 249
-    invoke-virtual {p2, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 250
-    .line 251
-    .line 252
-    add-int/lit8 v0, v0, 0x1
-
-    .line 253
-    .line 254
-    goto :goto_6
-
-    .line 255
-    :cond_a
-    aget-boolean p1, p1, v0
-
-    .line 256
-    .line 257
-    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 258
-    .line 259
-    .line 260
-    move-result-object p1
-
-    .line 261
-    invoke-static {p1}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 262
-    .line 263
-    .line 264
-    move-result-object p2
-
-    .line 265
-    goto :goto_7
-
-    .line 266
-    :cond_b
-    sget-object p2, Lze/s;->a:Lze/s;
-
-    .line 267
-    .line 268
-    goto :goto_7
-
-    .line 269
-    :cond_c
-    const/4 p2, 0x0
-
-    .line 270
-    :cond_d
-    :goto_7
-    return-object p2
-
-    .line 271
-    :pswitch_8
-    const-string v0, "bundle"
-
-    .line 272
-    .line 273
-    const-string v1, "key"
-
-    .line 274
-    .line 275
-    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->j(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 276
-    .line 277
-    .line 278
-    move-result-object p1
-
-    .line 279
-    check-cast p1, [Z
-
-    .line 280
-    .line 281
-    return-object p1
-
-    .line 282
+    .line 92
     nop
 
-    .line 283
+    .line 93
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
         :pswitch_4
         :pswitch_3
         :pswitch_2
@@ -894,7 +244,7 @@
     .line 4
     .line 5
     .line 6
-    const-string v0, "List<String>"
+    const-string v0, "string"
 
     .line 7
     .line 8
@@ -902,7 +252,7 @@
 
     .line 9
     :pswitch_0
-    const-string v0, "string[]"
+    const-string v0, "reference"
 
     .line 10
     .line 11
@@ -910,7 +260,7 @@
 
     .line 12
     :pswitch_1
-    const-string v0, "List<Long>"
+    const-string v0, "long"
 
     .line 13
     .line 14
@@ -918,7 +268,7 @@
 
     .line 15
     :pswitch_2
-    const-string v0, "long[]"
+    const-string v0, "integer"
 
     .line 16
     .line 17
@@ -926,7 +276,7 @@
 
     .line 18
     :pswitch_3
-    const-string v0, "List<Int>"
+    const-string v0, "float"
 
     .line 19
     .line 20
@@ -934,729 +284,18 @@
 
     .line 21
     :pswitch_4
-    const-string v0, "integer[]"
+    const-string v0, "boolean"
 
     .line 22
     .line 23
     return-object v0
 
     .line 24
-    :pswitch_5
-    const-string v0, "List<Float>"
-
-    .line 25
-    .line 26
-    return-object v0
-
-    .line 27
-    :pswitch_6
-    const-string v0, "float[]"
-
-    .line 28
-    .line 29
-    return-object v0
-
-    .line 30
-    :pswitch_7
-    const-string v0, "List<Boolean>"
-
-    .line 31
-    .line 32
-    return-object v0
-
-    .line 33
-    :pswitch_8
-    const-string v0, "boolean[]"
-
-    .line 34
-    .line 35
-    return-object v0
-
-    .line 36
     nop
 
-    .line 37
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final c(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
-    .locals 3
-
-    .line 1
-    iget v0, p0, La3/H;->r:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    check-cast p1, Ljava/util/List;
-
-    .line 7
-    .line 8
-    if-eqz p1, :cond_0
-
-    .line 9
-    .line 10
-    check-cast p1, Ljava/util/Collection;
-
-    .line 11
-    .line 12
-    invoke-static {p2}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p2
-
-    .line 16
-    check-cast p2, Ljava/lang/Iterable;
-
-    .line 17
-    .line 18
-    invoke-static {p2, p1}, Lze/l;->C0(Ljava/lang/Iterable;Ljava/util/Collection;)Ljava/util/ArrayList;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p1
-
-    .line 22
-    goto :goto_0
-
-    .line 23
-    :cond_0
-    invoke-static {p2}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 24
     .line 25
-    .line 26
-    move-result-object p1
-
-    .line 27
-    :goto_0
-    return-object p1
-
-    .line 28
-    :pswitch_0
-    check-cast p1, [Ljava/lang/String;
-
-    .line 29
-    .line 30
-    if-eqz p1, :cond_1
-
-    .line 31
-    .line 32
-    filled-new-array {p2}, [Ljava/lang/String;
-
-    .line 33
-    .line 34
-    .line 35
-    move-result-object p2
-
-    .line 36
-    array-length v0, p1
-
-    .line 37
-    add-int/lit8 v1, v0, 0x1
-
-    .line 38
-    .line 39
-    invoke-static {p1, v1}, Ljava/util/Arrays;->copyOf([Ljava/lang/Object;I)[Ljava/lang/Object;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object p1
-
-    .line 43
-    const/4 v1, 0x0
-
-    .line 44
-    const/4 v2, 0x1
-
-    .line 45
-    invoke-static {p2, v1, p1, v0, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    .line 46
-    .line 47
-    .line 48
-    invoke-static {p1}, LOe/k;->b(Ljava/lang/Object;)V
-
-    .line 49
-    .line 50
-    .line 51
-    check-cast p1, [Ljava/lang/String;
-
-    .line 52
-    .line 53
-    goto :goto_1
-
-    .line 54
-    :cond_1
-    filled-new-array {p2}, [Ljava/lang/String;
-
-    .line 55
-    .line 56
-    .line 57
-    move-result-object p1
-
-    .line 58
-    :goto_1
-    return-object p1
-
-    .line 59
-    :pswitch_1
-    check-cast p1, Ljava/util/List;
-
-    .line 60
-    .line 61
-    sget-object v0, La3/O;->f:La3/I;
-
-    .line 62
-    .line 63
-    if-eqz p1, :cond_2
-
-    .line 64
-    .line 65
-    check-cast p1, Ljava/util/Collection;
-
-    .line 66
-    .line 67
-    invoke-virtual {v0, p2}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 68
-    .line 69
-    .line 70
-    move-result-object p2
-
-    .line 71
-    invoke-static {p2}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 72
-    .line 73
-    .line 74
-    move-result-object p2
-
-    .line 75
-    check-cast p2, Ljava/lang/Iterable;
-
-    .line 76
-    .line 77
-    invoke-static {p2, p1}, Lze/l;->C0(Ljava/lang/Iterable;Ljava/util/Collection;)Ljava/util/ArrayList;
-
-    .line 78
-    .line 79
-    .line 80
-    move-result-object p1
-
-    .line 81
-    goto :goto_2
-
-    .line 82
-    :cond_2
-    invoke-virtual {v0, p2}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 83
-    .line 84
-    .line 85
-    move-result-object p1
-
-    .line 86
-    invoke-static {p1}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 87
-    .line 88
-    .line 89
-    move-result-object p1
-
-    .line 90
-    :goto_2
-    return-object p1
-
-    .line 91
-    :pswitch_2
-    check-cast p1, [J
-
-    .line 92
-    .line 93
-    if-eqz p1, :cond_3
-
-    .line 94
-    .line 95
-    invoke-static {p2}, La3/H;->h(Ljava/lang/String;)[J
-
-    .line 96
-    .line 97
-    .line 98
-    move-result-object p2
-
-    .line 99
-    array-length v0, p1
-
-    .line 100
-    add-int/lit8 v1, v0, 0x1
-
-    .line 101
-    .line 102
-    invoke-static {p1, v1}, Ljava/util/Arrays;->copyOf([JI)[J
-
-    .line 103
-    .line 104
-    .line 105
-    move-result-object p1
-
-    .line 106
-    const/4 v1, 0x0
-
-    .line 107
-    const/4 v2, 0x1
-
-    .line 108
-    invoke-static {p2, v1, p1, v0, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    .line 109
-    .line 110
-    .line 111
-    invoke-static {p1}, LOe/k;->b(Ljava/lang/Object;)V
-
-    .line 112
-    .line 113
-    .line 114
-    goto :goto_3
-
-    .line 115
-    :cond_3
-    invoke-static {p2}, La3/H;->h(Ljava/lang/String;)[J
-
-    .line 116
-    .line 117
-    .line 118
-    move-result-object p1
-
-    .line 119
-    :goto_3
-    return-object p1
-
-    .line 120
-    :pswitch_3
-    check-cast p1, Ljava/util/List;
-
-    .line 121
-    .line 122
-    sget-object v0, La3/O;->b:La3/I;
-
-    .line 123
-    .line 124
-    if-eqz p1, :cond_4
-
-    .line 125
-    .line 126
-    check-cast p1, Ljava/util/Collection;
-
-    .line 127
-    .line 128
-    invoke-virtual {v0, p2}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 129
-    .line 130
-    .line 131
-    move-result-object p2
-
-    .line 132
-    invoke-static {p2}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 133
-    .line 134
-    .line 135
-    move-result-object p2
-
-    .line 136
-    check-cast p2, Ljava/lang/Iterable;
-
-    .line 137
-    .line 138
-    invoke-static {p2, p1}, Lze/l;->C0(Ljava/lang/Iterable;Ljava/util/Collection;)Ljava/util/ArrayList;
-
-    .line 139
-    .line 140
-    .line 141
-    move-result-object p1
-
-    .line 142
-    goto :goto_4
-
-    .line 143
-    :cond_4
-    invoke-virtual {v0, p2}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 144
-    .line 145
-    .line 146
-    move-result-object p1
-
-    .line 147
-    invoke-static {p1}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 148
-    .line 149
-    .line 150
-    move-result-object p1
-
-    .line 151
-    :goto_4
-    return-object p1
-
-    .line 152
-    :pswitch_4
-    check-cast p1, [I
-
-    .line 153
-    .line 154
-    if-eqz p1, :cond_5
-
-    .line 155
-    .line 156
-    invoke-static {p2}, La3/H;->g(Ljava/lang/String;)[I
-
-    .line 157
-    .line 158
-    .line 159
-    move-result-object p2
-
-    .line 160
-    array-length v0, p1
-
-    .line 161
-    add-int/lit8 v1, v0, 0x1
-
-    .line 162
-    .line 163
-    invoke-static {p1, v1}, Ljava/util/Arrays;->copyOf([II)[I
-
-    .line 164
-    .line 165
-    .line 166
-    move-result-object p1
-
-    .line 167
-    const/4 v1, 0x0
-
-    .line 168
-    const/4 v2, 0x1
-
-    .line 169
-    invoke-static {p2, v1, p1, v0, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    .line 170
-    .line 171
-    .line 172
-    invoke-static {p1}, LOe/k;->b(Ljava/lang/Object;)V
-
-    .line 173
-    .line 174
-    .line 175
-    goto :goto_5
-
-    .line 176
-    :cond_5
-    invoke-static {p2}, La3/H;->g(Ljava/lang/String;)[I
-
-    .line 177
-    .line 178
-    .line 179
-    move-result-object p1
-
-    .line 180
-    :goto_5
-    return-object p1
-
-    .line 181
-    :pswitch_5
-    check-cast p1, Ljava/util/List;
-
-    .line 182
-    .line 183
-    sget-object v0, La3/O;->i:La3/I;
-
-    .line 184
-    .line 185
-    if-eqz p1, :cond_6
-
-    .line 186
-    .line 187
-    check-cast p1, Ljava/util/Collection;
-
-    .line 188
-    .line 189
-    invoke-virtual {v0, p2}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 190
-    .line 191
-    .line 192
-    move-result-object p2
-
-    .line 193
-    invoke-static {p2}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 194
-    .line 195
-    .line 196
-    move-result-object p2
-
-    .line 197
-    check-cast p2, Ljava/lang/Iterable;
-
-    .line 198
-    .line 199
-    invoke-static {p2, p1}, Lze/l;->C0(Ljava/lang/Iterable;Ljava/util/Collection;)Ljava/util/ArrayList;
-
-    .line 200
-    .line 201
-    .line 202
-    move-result-object p1
-
-    .line 203
-    goto :goto_6
-
-    .line 204
-    :cond_6
-    invoke-virtual {v0, p2}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 205
-    .line 206
-    .line 207
-    move-result-object p1
-
-    .line 208
-    invoke-static {p1}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 209
-    .line 210
-    .line 211
-    move-result-object p1
-
-    .line 212
-    :goto_6
-    return-object p1
-
-    .line 213
-    :pswitch_6
-    check-cast p1, [F
-
-    .line 214
-    .line 215
-    if-eqz p1, :cond_7
-
-    .line 216
-    .line 217
-    invoke-static {p2}, La3/H;->f(Ljava/lang/String;)[F
-
-    .line 218
-    .line 219
-    .line 220
-    move-result-object p2
-
-    .line 221
-    array-length v0, p1
-
-    .line 222
-    add-int/lit8 v1, v0, 0x1
-
-    .line 223
-    .line 224
-    invoke-static {p1, v1}, Ljava/util/Arrays;->copyOf([FI)[F
-
-    .line 225
-    .line 226
-    .line 227
-    move-result-object p1
-
-    .line 228
-    const/4 v1, 0x0
-
-    .line 229
-    const/4 v2, 0x1
-
-    .line 230
-    invoke-static {p2, v1, p1, v0, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    .line 231
-    .line 232
-    .line 233
-    invoke-static {p1}, LOe/k;->b(Ljava/lang/Object;)V
-
-    .line 234
-    .line 235
-    .line 236
-    goto :goto_7
-
-    .line 237
-    :cond_7
-    invoke-static {p2}, La3/H;->f(Ljava/lang/String;)[F
-
-    .line 238
-    .line 239
-    .line 240
-    move-result-object p1
-
-    .line 241
-    :goto_7
-    return-object p1
-
-    .line 242
-    :pswitch_7
-    check-cast p1, Ljava/util/List;
-
-    .line 243
-    .line 244
-    sget-object v0, La3/O;->l:La3/I;
-
-    .line 245
-    .line 246
-    if-eqz p1, :cond_8
-
-    .line 247
-    .line 248
-    check-cast p1, Ljava/util/Collection;
-
-    .line 249
-    .line 250
-    invoke-virtual {v0, p2}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 251
-    .line 252
-    .line 253
-    move-result-object p2
-
-    .line 254
-    invoke-static {p2}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 255
-    .line 256
-    .line 257
-    move-result-object p2
-
-    .line 258
-    check-cast p2, Ljava/lang/Iterable;
-
-    .line 259
-    .line 260
-    invoke-static {p2, p1}, Lze/l;->C0(Ljava/lang/Iterable;Ljava/util/Collection;)Ljava/util/ArrayList;
-
-    .line 261
-    .line 262
-    .line 263
-    move-result-object p1
-
-    .line 264
-    goto :goto_8
-
-    .line 265
-    :cond_8
-    invoke-virtual {v0, p2}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 266
-    .line 267
-    .line 268
-    move-result-object p1
-
-    .line 269
-    invoke-static {p1}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 270
-    .line 271
-    .line 272
-    move-result-object p1
-
-    .line 273
-    :goto_8
-    return-object p1
-
-    .line 274
-    :pswitch_8
-    check-cast p1, [Z
-
-    .line 275
-    .line 276
-    if-eqz p1, :cond_9
-
-    .line 277
-    .line 278
-    invoke-static {p2}, La3/H;->i(Ljava/lang/String;)[Z
-
-    .line 279
-    .line 280
-    .line 281
-    move-result-object p2
-
-    .line 282
-    array-length v0, p1
-
-    .line 283
-    add-int/lit8 v1, v0, 0x1
-
-    .line 284
-    .line 285
-    invoke-static {p1, v1}, Ljava/util/Arrays;->copyOf([ZI)[Z
-
-    .line 286
-    .line 287
-    .line 288
-    move-result-object p1
-
-    .line 289
-    const/4 v1, 0x0
-
-    .line 290
-    const/4 v2, 0x1
-
-    .line 291
-    invoke-static {p2, v1, p1, v0, v2}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    .line 292
-    .line 293
-    .line 294
-    invoke-static {p1}, LOe/k;->b(Ljava/lang/Object;)V
-
-    .line 295
-    .line 296
-    .line 297
-    goto :goto_9
-
-    .line 298
-    :cond_9
-    invoke-static {p2}, La3/H;->i(Ljava/lang/String;)[Z
-
-    .line 299
-    .line 300
-    .line 301
-    move-result-object p1
-
-    .line 302
-    :goto_9
-    return-object p1
-
-    .line 303
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
         :pswitch_4
         :pswitch_3
         :pswitch_2
@@ -1666,7 +305,7 @@
 .end method
 
 .method public final d(Ljava/lang/String;)Ljava/lang/Object;
-    .locals 1
+    .locals 4
 
     .line 1
     iget v0, p0, La3/H;->r:I
@@ -1682,232 +321,468 @@
 
     .line 7
     .line 8
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    invoke-static {p1}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
+    const-string v0, "null"
 
     .line 12
     .line 13
-    .line 14
-    move-result-object p1
+    invoke-virtual {p1, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
+    .line 14
     .line 15
+    .line 16
+    move-result v0
+
+    .line 17
+    if-eqz v0, :cond_0
+
+    .line 18
+    .line 19
+    const/4 p1, 0x0
+
+    .line 20
+    :cond_0
     return-object p1
 
-    .line 16
+    .line 21
     :pswitch_0
     const-string v0, "value"
 
-    .line 17
-    .line 18
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 19
-    .line 20
-    .line 21
-    filled-new-array {p1}, [Ljava/lang/String;
-
     .line 22
     .line 23
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 24
-    move-result-object p1
-
     .line 25
-    return-object p1
-
     .line 26
-    :pswitch_1
-    const-string v0, "value"
+    const/4 v0, 0x0
 
     .line 27
-    .line 28
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v1, "0x"
 
+    .line 28
     .line 29
+    invoke-static {p1, v1, v0}, LZe/u;->x0(Ljava/lang/String;Ljava/lang/String;Z)Z
+
     .line 30
     .line 31
-    sget-object v0, La3/O;->f:La3/I;
-
     .line 32
+    move-result v0
+
     .line 33
-    invoke-virtual {v0, p1}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
+    if-eqz v0, :cond_1
 
     .line 34
     .line 35
+    const/4 v0, 0x2
+
     .line 36
-    move-result-object p1
+    invoke-virtual {p1, v0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     .line 37
-    invoke-static {p1}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
     .line 38
     .line 39
-    .line 40
     move-result-object p1
 
-    .line 41
-    return-object p1
+    .line 40
+    const-string v0, "substring(...)"
 
+    .line 41
     .line 42
-    :pswitch_2
-    invoke-static {p1}, La3/H;->h(Ljava/lang/String;)[J
+    invoke-static {p1, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 43
     .line 44
     .line 45
-    move-result-object p1
+    const/16 v0, 0x10
 
     .line 46
-    return-object p1
-
     .line 47
-    :pswitch_3
-    const-string v0, "value"
+    invoke-static {v0}, Lm5/c;->n(I)V
 
     .line 48
     .line 49
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 50
+    invoke-static {p1, v0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;I)I
+
     .line 51
     .line 52
-    sget-object v0, La3/O;->b:La3/I;
-
     .line 53
+    move-result p1
+
     .line 54
-    invoke-virtual {v0, p1}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
+    goto :goto_0
 
     .line 55
+    :cond_1
+    invoke-static {p1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
     .line 56
     .line 57
-    move-result-object p1
-
     .line 58
-    invoke-static {p1}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
+    move-result p1
 
     .line 59
+    :goto_0
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
     .line 60
     .line 61
-    move-result-object p1
-
     .line 62
-    return-object p1
+    move-result-object p1
 
     .line 63
-    :pswitch_4
-    invoke-static {p1}, La3/H;->g(Ljava/lang/String;)[I
+    return-object p1
 
     .line 64
-    .line 65
-    .line 66
-    move-result-object p1
-
-    .line 67
-    return-object p1
-
-    .line 68
-    :pswitch_5
+    :pswitch_1
     const-string v0, "value"
 
+    .line 65
+    .line 66
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 67
+    .line 68
     .line 69
+    const-string v0, "L"
+
     .line 70
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 71
-    .line 72
-    .line 73
-    sget-object v0, La3/O;->i:La3/I;
+    const/4 v1, 0x0
 
+    .line 72
+    invoke-static {p1, v0, v1}, LZe/u;->p0(Ljava/lang/String;Ljava/lang/String;Z)Z
+
+    .line 73
     .line 74
     .line 75
-    invoke-virtual {v0, p1}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
+    move-result v0
 
     .line 76
+    const-string v2, "substring(...)"
+
     .line 77
     .line 78
-    move-result-object p1
+    if-eqz v0, :cond_2
 
     .line 79
-    invoke-static {p1}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
     .line 80
+    invoke-virtual {p1}, Ljava/lang/String;->length()I
+
     .line 81
     .line 82
-    move-result-object p1
-
     .line 83
-    return-object p1
+    move-result v0
 
     .line 84
-    :pswitch_6
-    invoke-static {p1}, La3/H;->f(Ljava/lang/String;)[F
+    add-int/lit8 v0, v0, -0x1
 
     .line 85
     .line 86
+    invoke-virtual {p1, v1, v0}, Ljava/lang/String;->substring(II)Ljava/lang/String;
+
     .line 87
-    move-result-object p1
-
     .line 88
-    return-object p1
-
     .line 89
-    :pswitch_7
-    const-string v0, "value"
+    move-result-object v0
 
     .line 90
-    .line 91
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 91
     .line 92
     .line 93
+    goto :goto_1
+
     .line 94
-    sget-object v0, La3/O;->l:La3/I;
+    :cond_2
+    move-object v0, p1
 
     .line 95
-    .line 96
-    invoke-virtual {v0, p1}, La3/I;->d(Ljava/lang/String;)Ljava/lang/Object;
+    :goto_1
+    const-string v3, "0x"
 
+    .line 96
     .line 97
+    invoke-static {p1, v3, v1}, LZe/u;->x0(Ljava/lang/String;Ljava/lang/String;Z)Z
+
     .line 98
     .line 99
-    move-result-object p1
-
     .line 100
-    invoke-static {p1}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
+    move-result p1
 
     .line 101
+    if-eqz p1, :cond_3
+
     .line 102
     .line 103
-    move-result-object p1
+    const/4 p1, 0x2
 
     .line 104
-    return-object p1
+    invoke-virtual {v0, p1}, Ljava/lang/String;->substring(I)Ljava/lang/String;
 
     .line 105
-    :pswitch_8
-    invoke-static {p1}, La3/H;->i(Ljava/lang/String;)[Z
-
     .line 106
     .line 107
-    .line 108
     move-result-object p1
 
+    .line 108
+    invoke-static {p1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 109
+    .line 110
+    .line 111
+    const/16 v0, 0x10
+
+    .line 112
+    .line 113
+    invoke-static {v0}, Lm5/c;->n(I)V
+
+    .line 114
+    .line 115
+    .line 116
+    invoke-static {p1, v0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;I)J
+
+    .line 117
+    .line 118
+    .line 119
+    move-result-wide v0
+
+    .line 120
+    goto :goto_2
+
+    .line 121
+    :cond_3
+    invoke-static {v0}, Ljava/lang/Long;->parseLong(Ljava/lang/String;)J
+
+    .line 122
+    .line 123
+    .line 124
+    move-result-wide v0
+
+    .line 125
+    :goto_2
+    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 126
+    .line 127
+    .line 128
+    move-result-object p1
+
+    .line 129
     return-object p1
 
-    .line 110
+    .line 130
+    :pswitch_2
+    const-string v0, "value"
+
+    .line 131
+    .line 132
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 133
+    .line 134
+    .line 135
+    const/4 v0, 0x0
+
+    .line 136
+    const-string v1, "0x"
+
+    .line 137
+    .line 138
+    invoke-static {p1, v1, v0}, LZe/u;->x0(Ljava/lang/String;Ljava/lang/String;Z)Z
+
+    .line 139
+    .line 140
+    .line 141
+    move-result v0
+
+    .line 142
+    if-eqz v0, :cond_4
+
+    .line 143
+    .line 144
+    const/4 v0, 0x2
+
+    .line 145
+    invoke-virtual {p1, v0}, Ljava/lang/String;->substring(I)Ljava/lang/String;
+
+    .line 146
+    .line 147
+    .line 148
+    move-result-object p1
+
+    .line 149
+    const-string v0, "substring(...)"
+
+    .line 150
+    .line 151
+    invoke-static {p1, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 152
+    .line 153
+    .line 154
+    const/16 v0, 0x10
+
+    .line 155
+    .line 156
+    invoke-static {v0}, Lm5/c;->n(I)V
+
+    .line 157
+    .line 158
+    .line 159
+    invoke-static {p1, v0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;I)I
+
+    .line 160
+    .line 161
+    .line 162
+    move-result p1
+
+    .line 163
+    goto :goto_3
+
+    .line 164
+    :cond_4
+    invoke-static {p1}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
+
+    .line 165
+    .line 166
+    .line 167
+    move-result p1
+
+    .line 168
+    :goto_3
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 169
+    .line 170
+    .line 171
+    move-result-object p1
+
+    .line 172
+    return-object p1
+
+    .line 173
+    :pswitch_3
+    const-string v0, "value"
+
+    .line 174
+    .line 175
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 176
+    .line 177
+    .line 178
+    invoke-static {p1}, Ljava/lang/Float;->parseFloat(Ljava/lang/String;)F
+
+    .line 179
+    .line 180
+    .line 181
+    move-result p1
+
+    .line 182
+    invoke-static {p1}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 183
+    .line 184
+    .line 185
+    move-result-object p1
+
+    .line 186
+    return-object p1
+
+    .line 187
+    :pswitch_4
+    const-string v0, "value"
+
+    .line 188
+    .line 189
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 190
+    .line 191
+    .line 192
+    const-string v0, "true"
+
+    .line 193
+    .line 194
+    invoke-virtual {p1, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 195
+    .line 196
+    .line 197
+    move-result v0
+
+    .line 198
+    if-eqz v0, :cond_5
+
+    .line 199
+    .line 200
+    const/4 p1, 0x1
+
+    .line 201
+    goto :goto_4
+
+    .line 202
+    :cond_5
+    const-string v0, "false"
+
+    .line 203
+    .line 204
+    invoke-virtual {p1, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 205
+    .line 206
+    .line 207
+    move-result p1
+
+    .line 208
+    if-eqz p1, :cond_6
+
+    .line 209
+    .line 210
+    const/4 p1, 0x0
+
+    .line 211
+    :goto_4
+    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 212
+    .line 213
+    .line 214
+    move-result-object p1
+
+    .line 215
+    return-object p1
+
+    .line 216
+    :cond_6
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    .line 217
+    .line 218
+    const-string v0, "A boolean NavType only accepts \"true\" or \"false\" values."
+
+    .line 219
+    .line 220
+    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 221
+    .line 222
+    .line 223
+    throw p1
+
+    .line 224
     nop
 
-    .line 111
+    .line 225
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
         :pswitch_4
         :pswitch_3
         :pswitch_2
@@ -1917,7 +792,7 @@
 .end method
 
 .method public final e(Ljava/lang/String;Landroid/os/Bundle;Ljava/lang/Object;)V
-    .locals 5
+    .locals 2
 
     .line 1
     iget v0, p0, La3/H;->r:I
@@ -1929,7 +804,7 @@
     .line 4
     .line 5
     .line 6
-    check-cast p3, Ljava/util/List;
+    check-cast p3, Ljava/lang/String;
 
     .line 7
     .line 8
@@ -1937,47 +812,42 @@
 
     .line 9
     .line 10
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 11
     .line 12
     .line 13
-    if-eqz p3, :cond_0
+    invoke-virtual {p2, p1, p3}, Landroid/os/BaseBundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 14
     .line 15
-    check-cast p3, Ljava/util/Collection;
-
     .line 16
+    return-void
+
     .line 17
-    const/4 v0, 0x0
+    :pswitch_0
+    check-cast p3, Ljava/lang/Number;
 
     .line 18
-    new-array v0, v0, [Ljava/lang/String;
-
     .line 19
-    .line 20
-    invoke-interface {p3, v0}, Ljava/util/Collection;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-virtual {p3}, Ljava/lang/Number;->intValue()I
 
+    .line 20
     .line 21
     .line 22
+    move-result p3
+
     .line 23
-    move-result-object p3
+    const-string v0, "key"
 
     .line 24
-    check-cast p3, [Ljava/lang/String;
-
     .line 25
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 26
-    goto :goto_0
-
     .line 27
-    :cond_0
-    const/4 p3, 0x0
-
     .line 28
-    :goto_0
-    invoke-virtual {p2, p1, p3}, Landroid/os/BaseBundle;->putStringArray(Ljava/lang/String;[Ljava/lang/String;)V
+    invoke-virtual {p2, p1, p3}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
 
     .line 29
     .line 30
@@ -1985,126 +855,119 @@
     return-void
 
     .line 32
-    :pswitch_0
-    check-cast p3, [Ljava/lang/String;
+    :pswitch_1
+    check-cast p3, Ljava/lang/Number;
 
     .line 33
     .line 34
-    const-string v0, "key"
+    invoke-virtual {p3}, Ljava/lang/Number;->longValue()J
 
     .line 35
     .line 36
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 37
-    .line 38
-    .line 39
-    invoke-virtual {p2, p1, p3}, Landroid/os/BaseBundle;->putStringArray(Ljava/lang/String;[Ljava/lang/String;)V
+    move-result-wide v0
 
+    .line 38
+    const-string p3, "key"
+
+    .line 39
     .line 40
+    invoke-static {p1, p3}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 41
     .line 42
-    return-void
-
     .line 43
-    :pswitch_1
-    check-cast p3, Ljava/util/List;
+    invoke-virtual {p2, p1, v0, v1}, Landroid/os/BaseBundle;->putLong(Ljava/lang/String;J)V
 
     .line 44
     .line 45
-    const-string v0, "key"
-
     .line 46
+    return-void
+
     .line 47
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    :pswitch_2
+    check-cast p3, Ljava/lang/Number;
 
     .line 48
     .line 49
-    .line 50
-    if-eqz p3, :cond_1
+    invoke-virtual {p3}, Ljava/lang/Number;->intValue()I
 
+    .line 50
     .line 51
     .line 52
-    check-cast p3, Ljava/util/Collection;
+    move-result p3
 
     .line 53
-    .line 54
-    invoke-interface {p3}, Ljava/util/Collection;->size()I
+    const-string v0, "key"
 
+    .line 54
     .line 55
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 56
     .line 57
-    move-result v0
-
     .line 58
-    new-array v0, v0, [J
+    invoke-virtual {p2, p1, p3}, Landroid/os/BaseBundle;->putInt(Ljava/lang/String;I)V
 
     .line 59
     .line 60
-    invoke-interface {p3}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
-
     .line 61
-    .line 62
-    .line 63
-    move-result-object p3
+    return-void
 
+    .line 62
+    :pswitch_3
+    check-cast p3, Ljava/lang/Number;
+
+    .line 63
     .line 64
-    const/4 v1, 0x0
+    invoke-virtual {p3}, Ljava/lang/Number;->floatValue()F
 
     .line 65
-    :goto_1
-    invoke-interface {p3}, Ljava/util/Iterator;->hasNext()Z
-
     .line 66
     .line 67
+    move-result p3
+
     .line 68
-    move-result v2
+    const-string v0, "key"
 
     .line 69
-    if-eqz v2, :cond_2
-
     .line 70
-    .line 71
-    invoke-interface {p3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 71
     .line 72
     .line 73
+    invoke-virtual {p2, p1, p3}, Landroid/os/Bundle;->putFloat(Ljava/lang/String;F)V
+
     .line 74
-    move-result-object v2
-
     .line 75
-    check-cast v2, Ljava/lang/Number;
-
     .line 76
+    return-void
+
     .line 77
-    invoke-virtual {v2}, Ljava/lang/Number;->longValue()J
+    :pswitch_4
+    check-cast p3, Ljava/lang/Boolean;
 
     .line 78
     .line 79
+    invoke-virtual {p3}, Ljava/lang/Boolean;->booleanValue()Z
+
     .line 80
-    move-result-wide v2
-
     .line 81
-    add-int/lit8 v4, v1, 0x1
-
     .line 82
+    move-result p3
+
     .line 83
-    aput-wide v2, v0, v1
+    const-string v0, "key"
 
     .line 84
     .line 85
-    move v1, v4
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 86
-    goto :goto_1
-
     .line 87
-    :cond_1
-    const/4 v0, 0x0
-
     .line 88
-    :cond_2
-    invoke-virtual {p2, p1, v0}, Landroid/os/BaseBundle;->putLongArray(Ljava/lang/String;[J)V
+    invoke-virtual {p2, p1, p3}, Landroid/os/BaseBundle;->putBoolean(Ljava/lang/String;Z)V
 
     .line 89
     .line 90
@@ -2112,238 +975,11 @@
     return-void
 
     .line 92
-    :pswitch_2
-    check-cast p3, [J
+    nop
 
     .line 93
-    .line 94
-    const-string v0, "key"
-
-    .line 95
-    .line 96
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 97
-    .line 98
-    .line 99
-    invoke-virtual {p2, p1, p3}, Landroid/os/BaseBundle;->putLongArray(Ljava/lang/String;[J)V
-
-    .line 100
-    .line 101
-    .line 102
-    return-void
-
-    .line 103
-    :pswitch_3
-    check-cast p3, Ljava/util/List;
-
-    .line 104
-    .line 105
-    const-string v0, "key"
-
-    .line 106
-    .line 107
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 108
-    .line 109
-    .line 110
-    if-eqz p3, :cond_3
-
-    .line 111
-    .line 112
-    check-cast p3, Ljava/util/Collection;
-
-    .line 113
-    .line 114
-    invoke-static {p3}, Lze/l;->N0(Ljava/util/Collection;)[I
-
-    .line 115
-    .line 116
-    .line 117
-    move-result-object p3
-
-    .line 118
-    goto :goto_2
-
-    .line 119
-    :cond_3
-    const/4 p3, 0x0
-
-    .line 120
-    :goto_2
-    invoke-virtual {p2, p1, p3}, Landroid/os/BaseBundle;->putIntArray(Ljava/lang/String;[I)V
-
-    .line 121
-    .line 122
-    .line 123
-    return-void
-
-    .line 124
-    :pswitch_4
-    check-cast p3, [I
-
-    .line 125
-    .line 126
-    const-string v0, "key"
-
-    .line 127
-    .line 128
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 129
-    .line 130
-    .line 131
-    invoke-virtual {p2, p1, p3}, Landroid/os/BaseBundle;->putIntArray(Ljava/lang/String;[I)V
-
-    .line 132
-    .line 133
-    .line 134
-    return-void
-
-    .line 135
-    :pswitch_5
-    check-cast p3, Ljava/util/List;
-
-    .line 136
-    .line 137
-    const-string v0, "key"
-
-    .line 138
-    .line 139
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 140
-    .line 141
-    .line 142
-    if-eqz p3, :cond_4
-
-    .line 143
-    .line 144
-    check-cast p3, Ljava/util/Collection;
-
-    .line 145
-    .line 146
-    invoke-static {p3}, Lze/l;->M0(Ljava/util/Collection;)[F
-
-    .line 147
-    .line 148
-    .line 149
-    move-result-object p3
-
-    .line 150
-    goto :goto_3
-
-    .line 151
-    :cond_4
-    const/4 p3, 0x0
-
-    .line 152
-    :goto_3
-    invoke-virtual {p2, p1, p3}, Landroid/os/Bundle;->putFloatArray(Ljava/lang/String;[F)V
-
-    .line 153
-    .line 154
-    .line 155
-    return-void
-
-    .line 156
-    :pswitch_6
-    check-cast p3, [F
-
-    .line 157
-    .line 158
-    const-string v0, "key"
-
-    .line 159
-    .line 160
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 161
-    .line 162
-    .line 163
-    invoke-virtual {p2, p1, p3}, Landroid/os/Bundle;->putFloatArray(Ljava/lang/String;[F)V
-
-    .line 164
-    .line 165
-    .line 166
-    return-void
-
-    .line 167
-    :pswitch_7
-    check-cast p3, Ljava/util/List;
-
-    .line 168
-    .line 169
-    const-string v0, "key"
-
-    .line 170
-    .line 171
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 172
-    .line 173
-    .line 174
-    if-eqz p3, :cond_5
-
-    .line 175
-    .line 176
-    check-cast p3, Ljava/util/Collection;
-
-    .line 177
-    .line 178
-    invoke-static {p3}, Lze/l;->J0(Ljava/util/Collection;)[Z
-
-    .line 179
-    .line 180
-    .line 181
-    move-result-object p3
-
-    .line 182
-    goto :goto_4
-
-    .line 183
-    :cond_5
-    const/4 p3, 0x0
-
-    .line 184
-    :goto_4
-    invoke-virtual {p2, p1, p3}, Landroid/os/BaseBundle;->putBooleanArray(Ljava/lang/String;[Z)V
-
-    .line 185
-    .line 186
-    .line 187
-    return-void
-
-    .line 188
-    :pswitch_8
-    check-cast p3, [Z
-
-    .line 189
-    .line 190
-    const-string v0, "key"
-
-    .line 191
-    .line 192
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 193
-    .line 194
-    .line 195
-    invoke-virtual {p2, p1, p3}, Landroid/os/BaseBundle;->putBooleanArray(Ljava/lang/String;[Z)V
-
-    .line 196
-    .line 197
-    .line 198
-    return-void
-
-    .line 199
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
         :pswitch_4
         :pswitch_3
         :pswitch_2

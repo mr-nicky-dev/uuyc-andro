@@ -17,70 +17,70 @@ import androidx.appcompat.widget.AppCompatTextView;
 import com.google.android.material.internal.CheckableImageButton;
 import com.netease.uuremote.R;
 import java.util.WeakHashMap;
-import p306v2.Q;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @SuppressLint({"ViewConstructor"})
 class StartCompoundLayout extends LinearLayout {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final TextInputLayout f24079a;
+    public final TextInputLayout f23310a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final AppCompatTextView f24080b;
+    public final AppCompatTextView f23311b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public CharSequence f24081c;
+    public CharSequence f23312c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final CheckableImageButton f24082d;
+    public final CheckableImageButton f23313d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public ColorStateList f24083e;
+    public ColorStateList f23314e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public PorterDuff.Mode f24084f;
+    public PorterDuff.Mode f23315f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public int f24085g;
+    public int f23316g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public ImageView.ScaleType f24086h;
+    public ImageView.ScaleType f23317h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public View.OnLongClickListener f24087i;
+    public View.OnLongClickListener f23318i;
     public boolean j;
 
-    public StartCompoundLayout(TextInputLayout textInputLayout, p239q5.d dVar) {
+    public StartCompoundLayout(TextInputLayout textInputLayout, p237q5.d dVar) {
         CharSequence text;
         super(textInputLayout.getContext());
-        this.f24079a = textInputLayout;
+        this.f23310a = textInputLayout;
         setVisibility(8);
         setOrientation(0);
         setLayoutParams(new FrameLayout.LayoutParams(-2, -1, 8388611));
         CheckableImageButton checkableImageButton = (CheckableImageButton) LayoutInflater.from(getContext()).inflate(R.layout.ap, (ViewGroup) this, false);
-        this.f24082d = checkableImageButton;
+        this.f23313d = checkableImageButton;
         AppCompatTextView appCompatTextView = new AppCompatTextView(getContext(), null);
-        this.f24080b = appCompatTextView;
-        if (p020b5.b.D(getContext())) {
+        this.f23311b = appCompatTextView;
+        if (p086fb.b.K(getContext())) {
             ((ViewGroup.MarginLayoutParams) checkableImageButton.getLayoutParams()).setMarginEnd(0);
         }
-        View.OnLongClickListener onLongClickListener = this.f24087i;
+        View.OnLongClickListener onLongClickListener = this.f23318i;
         checkableImageButton.setOnClickListener(null);
-        p020b5.b.J(checkableImageButton, onLongClickListener);
-        this.f24087i = null;
+        og.c.R(checkableImageButton, onLongClickListener);
+        this.f23318i = null;
         checkableImageButton.setOnLongClickListener(null);
-        p020b5.b.J(checkableImageButton, null);
-        TypedArray typedArray = (TypedArray) dVar.f43497c;
+        og.c.R(checkableImageButton, null);
+        TypedArray typedArray = (TypedArray) dVar.f43969b;
         if (typedArray.hasValue(69)) {
-            this.f24083e = p020b5.b.v(getContext(), dVar, 69);
+            this.f23314e = p086fb.b.x(getContext(), dVar, 69);
         }
         if (typedArray.hasValue(70)) {
-            this.f24084f = F6.k.h(typedArray.getInt(70, -1), null);
+            this.f23315f = F6.k.h(typedArray.getInt(70, -1), null);
         }
         if (typedArray.hasValue(66)) {
-            b(dVar.m(66));
+            b(dVar.l(66));
             if (typedArray.hasValue(65) && checkableImageButton.getContentDescription() != (text = typedArray.getText(65))) {
                 checkableImageButton.setContentDescription(text);
             }
@@ -90,27 +90,27 @@ class StartCompoundLayout extends LinearLayout {
         if (dimensionPixelSize < 0) {
             throw new IllegalArgumentException("startIconSize cannot be less than 0");
         }
-        if (dimensionPixelSize != this.f24085g) {
-            this.f24085g = dimensionPixelSize;
+        if (dimensionPixelSize != this.f23316g) {
+            this.f23316g = dimensionPixelSize;
             checkableImageButton.setMinimumWidth(dimensionPixelSize);
             checkableImageButton.setMinimumHeight(dimensionPixelSize);
         }
         if (typedArray.hasValue(68)) {
-            ImageView.ScaleType scaleTypeL = p020b5.b.l(typedArray.getInt(68, -1));
-            this.f24086h = scaleTypeL;
-            checkableImageButton.setScaleType(scaleTypeL);
+            ImageView.ScaleType scaleTypeX = og.c.x(typedArray.getInt(68, -1));
+            this.f23317h = scaleTypeX;
+            checkableImageButton.setScaleType(scaleTypeX);
         }
         appCompatTextView.setVisibility(8);
         appCompatTextView.setId(R.id.textinput_prefix_text);
         appCompatTextView.setLayoutParams(new LinearLayout.LayoutParams(-2, -2));
-        WeakHashMap weakHashMap = Q.f47586a;
+        WeakHashMap weakHashMap = O.f47660a;
         appCompatTextView.setAccessibilityLiveRegion(1);
         appCompatTextView.setTextAppearance(typedArray.getResourceId(60, 0));
         if (typedArray.hasValue(61)) {
-            appCompatTextView.setTextColor(dVar.l(61));
+            appCompatTextView.setTextColor(dVar.k(61));
         }
         CharSequence text2 = typedArray.getText(59);
-        this.f24081c = TextUtils.isEmpty(text2) ? null : text2;
+        this.f23312c = TextUtils.isEmpty(text2) ? null : text2;
         appCompatTextView.setText(text2);
         e();
         addView(checkableImageButton);
@@ -119,42 +119,42 @@ class StartCompoundLayout extends LinearLayout {
 
     public final int a() {
         int marginEnd;
-        CheckableImageButton checkableImageButton = this.f24082d;
+        CheckableImageButton checkableImageButton = this.f23313d;
         if (checkableImageButton.getVisibility() == 0) {
             marginEnd = ((ViewGroup.MarginLayoutParams) checkableImageButton.getLayoutParams()).getMarginEnd() + checkableImageButton.getMeasuredWidth();
         } else {
             marginEnd = 0;
         }
-        WeakHashMap weakHashMap = Q.f47586a;
-        return this.f24080b.getPaddingStart() + getPaddingStart() + marginEnd;
+        WeakHashMap weakHashMap = O.f47660a;
+        return this.f23311b.getPaddingStart() + getPaddingStart() + marginEnd;
     }
 
     public final void b(Drawable drawable) {
-        CheckableImageButton checkableImageButton = this.f24082d;
+        CheckableImageButton checkableImageButton = this.f23313d;
         checkableImageButton.setImageDrawable(drawable);
         if (drawable != null) {
-            ColorStateList colorStateList = this.f24083e;
-            PorterDuff.Mode mode = this.f24084f;
-            TextInputLayout textInputLayout = this.f24079a;
-            p020b5.b.i(textInputLayout, checkableImageButton, colorStateList, mode);
+            ColorStateList colorStateList = this.f23314e;
+            PorterDuff.Mode mode = this.f23315f;
+            TextInputLayout textInputLayout = this.f23310a;
+            og.c.l(textInputLayout, checkableImageButton, colorStateList, mode);
             c(true);
-            p020b5.b.I(textInputLayout, checkableImageButton, this.f24083e);
+            og.c.N(textInputLayout, checkableImageButton, this.f23314e);
             return;
         }
         c(false);
-        View.OnLongClickListener onLongClickListener = this.f24087i;
+        View.OnLongClickListener onLongClickListener = this.f23318i;
         checkableImageButton.setOnClickListener(null);
-        p020b5.b.J(checkableImageButton, onLongClickListener);
-        this.f24087i = null;
+        og.c.R(checkableImageButton, onLongClickListener);
+        this.f23318i = null;
         checkableImageButton.setOnLongClickListener(null);
-        p020b5.b.J(checkableImageButton, null);
+        og.c.R(checkableImageButton, null);
         if (checkableImageButton.getContentDescription() != null) {
             checkableImageButton.setContentDescription(null);
         }
     }
 
     public final void c(boolean z) {
-        CheckableImageButton checkableImageButton = this.f24082d;
+        CheckableImageButton checkableImageButton = this.f23313d;
         if ((checkableImageButton.getVisibility() == 0) != z) {
             checkableImageButton.setVisibility(z ? 0 : 8);
             d();
@@ -164,33 +164,33 @@ class StartCompoundLayout extends LinearLayout {
 
     public final void d() {
         int paddingStart;
-        EditText editText = this.f24079a.f24132d;
+        EditText editText = this.f23310a.f23364d;
         if (editText == null) {
             return;
         }
-        if (this.f24082d.getVisibility() == 0) {
+        if (this.f23313d.getVisibility() == 0) {
             paddingStart = 0;
         } else {
-            WeakHashMap weakHashMap = Q.f47586a;
+            WeakHashMap weakHashMap = O.f47660a;
             paddingStart = editText.getPaddingStart();
         }
         int compoundPaddingTop = editText.getCompoundPaddingTop();
-        int dimensionPixelSize = getContext().getResources().getDimensionPixelSize(R.dimen.f28363pe);
+        int dimensionPixelSize = getContext().getResources().getDimensionPixelSize(R.dimen.pe);
         int compoundPaddingBottom = editText.getCompoundPaddingBottom();
-        WeakHashMap weakHashMap2 = Q.f47586a;
-        this.f24080b.setPaddingRelative(paddingStart, compoundPaddingTop, dimensionPixelSize, compoundPaddingBottom);
+        WeakHashMap weakHashMap2 = O.f47660a;
+        this.f23311b.setPaddingRelative(paddingStart, compoundPaddingTop, dimensionPixelSize, compoundPaddingBottom);
     }
 
     public final void e() {
-        int i10 = (this.f24081c == null || this.j) ? 8 : 0;
-        setVisibility((this.f24082d.getVisibility() == 0 || i10 == 0) ? 0 : 8);
-        this.f24080b.setVisibility(i10);
-        this.f24079a.q();
+        int i7 = (this.f23312c == null || this.j) ? 8 : 0;
+        setVisibility((this.f23313d.getVisibility() == 0 || i7 == 0) ? 0 : 8);
+        this.f23311b.setVisibility(i7);
+        this.f23310a.q();
     }
 
     @Override // android.widget.LinearLayout, android.view.View
-    public final void onMeasure(int i10, int i11) {
-        super.onMeasure(i10, i11);
+    public final void onMeasure(int i7, int i10) {
+        super.onMeasure(i7, i10);
         d();
     }
 }

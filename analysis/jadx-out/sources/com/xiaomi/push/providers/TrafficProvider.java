@@ -9,12 +9,12 @@ import android.net.Uri;
 import com.xiaomi.push.hu;
 import io.sentry.android.core.performance.f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class TrafficProvider extends ContentProvider {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final UriMatcher f32019a;
+    private static final UriMatcher f31239a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     public static final Uri f846a = Uri.parse("content://com.xiaomi.push.providers.TrafficProvider/traffic");
@@ -24,7 +24,7 @@ public class TrafficProvider extends ContentProvider {
 
     static {
         UriMatcher uriMatcher = new UriMatcher(-1);
-        f32019a = uriMatcher;
+        f31239a = uriMatcher;
         uriMatcher.addURI("com.xiaomi.push.providers.TrafficProvider", "traffic", 1);
         uriMatcher.addURI("com.xiaomi.push.providers.TrafficProvider", "update_imsi", 2);
     }
@@ -41,7 +41,7 @@ public class TrafficProvider extends ContentProvider {
 
     @Override // android.content.ContentProvider
     public String getType(Uri uri) {
-        if (f32019a.match(uri) == 1) {
+        if (f31239a.match(uri) == 1) {
             return "vnd.android.cursor.dir/vnd.xiaomi.push.traffic";
         }
         throw new IllegalArgumentException("Unknown URI " + uri);
@@ -65,7 +65,7 @@ public class TrafficProvider extends ContentProvider {
         Cursor cursorQuery;
         synchronized (a.f848a) {
             try {
-                if (f32019a.match(uri) != 1) {
+                if (f31239a.match(uri) != 1) {
                     throw new IllegalArgumentException("Unknown URI " + uri);
                 }
                 cursorQuery = this.f847a.getReadableDatabase().query("traffic", strArr, str, strArr2, null, null, str2);
@@ -78,10 +78,10 @@ public class TrafficProvider extends ContentProvider {
 
     @Override // android.content.ContentProvider
     public int update(Uri uri, ContentValues contentValues, String str, String[] strArr) {
-        if (f32019a.match(uri) != 2 || contentValues == null || !contentValues.containsKey("imsi")) {
+        if (f31239a.match(uri) != 2 || contentValues == null || !contentValues.containsKey("imsi")) {
             return 0;
         }
-        hu.m572a(contentValues.getAsString("imsi"));
+        hu.m571a(contentValues.getAsString("imsi"));
         return 0;
     }
 }

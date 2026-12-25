@@ -7,18 +7,18 @@ import android.os.IInterface;
 import android.os.Parcel;
 import android.os.RemoteException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface IPCCallback extends IInterface {
     public static final String DESCRIPTOR = "com.vivo.vms.IPCCallback";
 
     void call(Bundle bundle) throws RemoteException;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class Stub extends Binder implements IPCCallback {
         static final int TRANSACTION_call = 1;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static class Proxy implements IPCCallback {
             public static IPCCallback sDefaultImpl;
             private IBinder mRemote;
@@ -85,13 +85,13 @@ public interface IPCCallback extends IInterface {
         }
 
         @Override // android.os.Binder
-        public boolean onTransact(int i10, Parcel parcel, Parcel parcel2, int i11) throws RemoteException {
-            if (i10 == 1598968902) {
+        public boolean onTransact(int i7, Parcel parcel, Parcel parcel2, int i10) throws RemoteException {
+            if (i7 == 1598968902) {
                 parcel2.writeString(IPCCallback.DESCRIPTOR);
                 return true;
             }
-            if (i10 != 1) {
-                return super.onTransact(i10, parcel, parcel2, i11);
+            if (i7 != 1) {
+                return super.onTransact(i7, parcel, parcel2, i10);
             }
             parcel.enforceInterface(IPCCallback.DESCRIPTOR);
             Bundle bundle = new Bundle();
@@ -108,7 +108,7 @@ public interface IPCCallback extends IInterface {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Default implements IPCCallback {
         @Override // android.os.IInterface
         public IBinder asBinder() {

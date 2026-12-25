@@ -13,41 +13,41 @@ import java.util.List;
 public class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final List<com.meizu.cloud.pushsdk.d.a.b> f26898a;
+    private final List<com.meizu.cloud.pushsdk.d.a.b> f26127a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final long f26899b;
+    private final long f26128b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final String f26900c;
+    private final String f26129c;
 
     /* JADX INFO: renamed from: com.meizu.cloud.pushsdk.d.c.a$a, reason: collision with other inner class name */
     public static abstract class AbstractC0022a<T extends AbstractC0022a<T>> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private List<com.meizu.cloud.pushsdk.d.a.b> f26901a = new LinkedList();
+        private List<com.meizu.cloud.pushsdk.d.a.b> f26130a = new LinkedList();
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private long f26902b = System.currentTimeMillis();
+        private long f26131b = System.currentTimeMillis();
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private String f26903c = e.b();
+        private String f26132c = e.b();
 
         public abstract T a();
 
         public T a(long j) {
-            this.f26902b = j;
+            this.f26131b = j;
             return (T) a();
         }
     }
 
     public a(AbstractC0022a<?> abstractC0022a) {
-        d.a(((AbstractC0022a) abstractC0022a).f26901a);
-        d.a(((AbstractC0022a) abstractC0022a).f26903c);
-        d.a(!((AbstractC0022a) abstractC0022a).f26903c.isEmpty(), "eventId cannot be empty");
-        this.f26898a = ((AbstractC0022a) abstractC0022a).f26901a;
-        this.f26899b = ((AbstractC0022a) abstractC0022a).f26902b;
-        this.f26900c = ((AbstractC0022a) abstractC0022a).f26903c;
+        d.a(((AbstractC0022a) abstractC0022a).f26130a);
+        d.a(((AbstractC0022a) abstractC0022a).f26132c);
+        d.a(!((AbstractC0022a) abstractC0022a).f26132c.isEmpty(), "eventId cannot be empty");
+        this.f26127a = ((AbstractC0022a) abstractC0022a).f26130a;
+        this.f26128b = ((AbstractC0022a) abstractC0022a).f26131b;
+        this.f26129c = ((AbstractC0022a) abstractC0022a).f26132c;
     }
 
     public c a(c cVar) {
@@ -57,14 +57,14 @@ public class a {
     }
 
     public long b() {
-        return this.f26899b;
+        return this.f26128b;
     }
 
     public String c() {
-        return this.f26900c;
+        return this.f26129c;
     }
 
     public List<com.meizu.cloud.pushsdk.d.a.b> a() {
-        return new ArrayList(this.f26898a);
+        return new ArrayList(this.f26127a);
     }
 }

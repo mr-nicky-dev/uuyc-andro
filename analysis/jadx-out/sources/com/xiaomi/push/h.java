@@ -9,12 +9,12 @@ import javax.crypto.NoSuchPaddingException;
 import javax.crypto.spec.IvParameterSpec;
 import javax.crypto.spec.SecretKeySpec;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class h {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final byte[] f31458a = {100, 23, 84, 114, 72, 0, 4, 97, 73, 97, 2, ProtoClientWrapper.NEW_ID_TYPE, 84, 102, 18, 32};
+    private static final byte[] f30676a = {100, 23, 84, 114, 72, 0, 4, 97, 73, 97, 2, ProtoClientWrapper.NEW_ID_TYPE, 84, 102, 18, 32};
 
     public static byte[] a(byte[] bArr, byte[] bArr2) {
         return a(bArr, 2).doFinal(bArr2);
@@ -24,11 +24,11 @@ public class h {
         return a(bArr, 1).doFinal(bArr2);
     }
 
-    private static Cipher a(byte[] bArr, int i10) throws NoSuchPaddingException, NoSuchAlgorithmException, InvalidKeyException, InvalidAlgorithmParameterException {
+    private static Cipher a(byte[] bArr, int i7) throws NoSuchPaddingException, NoSuchAlgorithmException, InvalidKeyException, InvalidAlgorithmParameterException {
         SecretKeySpec secretKeySpec = new SecretKeySpec(bArr, "AES");
-        IvParameterSpec ivParameterSpec = new IvParameterSpec(f31458a);
+        IvParameterSpec ivParameterSpec = new IvParameterSpec(f30676a);
         Cipher cipher = Cipher.getInstance("AES/CBC/PKCS5Padding");
-        cipher.init(i10, secretKeySpec, ivParameterSpec);
+        cipher.init(i7, secretKeySpec, ivParameterSpec);
         return cipher;
     }
 }

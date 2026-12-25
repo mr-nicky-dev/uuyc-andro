@@ -1,6 +1,6 @@
 .class public final synthetic Lio/sentry/android/core/A;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -36,7 +36,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lio/sentry/android/replay/capture/i;LO9/s;J)V
+.method public synthetic constructor <init>(Lio/sentry/android/replay/capture/i;LQ9/s;J)V
     .locals 1
 
     .line 2
@@ -85,7 +85,7 @@
 
     .line 12
     .line 13
-    check-cast v0, LO9/s;
+    check-cast v0, LQ9/s;
 
     .line 14
     .line 15
@@ -109,7 +109,7 @@
     move-result-object v2
 
     .line 25
-    invoke-virtual {v0, v1, v2}, LO9/s;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v1, v2}, LQ9/s;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 26
     .line 27
@@ -158,7 +158,7 @@
 
     .line 48
     .line 49
-    new-instance v9, LOe/v;
+    new-instance v9, LQe/v;
 
     .line 50
     .line 51
@@ -186,12 +186,12 @@
     .line 61
     .line 62
     .line 63
-    invoke-static {v0, v5}, Lze/q;->d0(Ljava/util/List;LNe/d;)V
+    invoke-static {v0, v5}, LBe/r;->m0(Ljava/util/List;LPe/d;)V
 
     .line 64
     .line 65
     .line 66
-    iget-object v0, v9, LOe/v;->a:Ljava/lang/Object;
+    iget-object v0, v9, LQe/v;->a:Ljava/lang/Object;
 
     .line 67
     .line 68
@@ -211,7 +211,7 @@
 
     .line 73
     .line 74
-    sget-object v5, Lio/sentry/android/replay/capture/f;->q:[LVe/e;
+    sget-object v5, Lio/sentry/android/replay/capture/f;->q:[LXe/e;
 
     .line 75
     .line 76
@@ -231,7 +231,7 @@
 
     .line 83
     .line 84
-    invoke-static {v5, v6}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v6}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 85
     .line 86
@@ -248,7 +248,7 @@
     move-result-object v5
 
     .line 93
-    invoke-static {v5, v0}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v5, v0}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 94
     .line 95
@@ -328,7 +328,7 @@
 
     .line 132
     .line 133
-    invoke-static {v0, v1, v6, v5}, LD5/a;->U(Ljava/util/concurrent/ExecutorService;Lio/sentry/o2;Ljava/lang/String;Ljava/lang/Runnable;)V
+    invoke-static {v0, v1, v6, v5}, LQf/d;->C(Ljava/util/concurrent/ExecutorService;Lio/sentry/o2;Ljava/lang/String;Ljava/lang/Runnable;)V
 
     .line 134
     .line 135
@@ -368,7 +368,7 @@
 
     .line 149
     .line 150
-    invoke-interface {v1, v5, v6, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v1, v5, v6, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 151
     .line 152
@@ -379,7 +379,7 @@
 
     .line 154
     .line 155
-    new-instance v5, LOe/r;
+    new-instance v5, LQe/r;
 
     .line 156
     .line 157
@@ -400,12 +400,12 @@
     .line 164
     .line 165
     .line 166
-    invoke-static {v0, v1}, Lze/q;->d0(Ljava/util/List;LNe/d;)V
+    invoke-static {v0, v1}, LBe/r;->m0(Ljava/util/List;LPe/d;)V
 
     .line 167
     .line 168
     .line 169
-    iget-boolean v1, v5, LOe/r;->a:Z
+    iget-boolean v1, v5, LQe/r;->a:Z
 
     .line 170
     .line 171
@@ -542,7 +542,7 @@
 
     .line 233
     :cond_6
-    invoke-static {}, LD5/a;->X()V
+    invoke-static {}, Lje/c;->Z()V
 
     .line 234
     .line 235

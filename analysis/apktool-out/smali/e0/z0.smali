@@ -1,18 +1,14 @@
 .class public final Le0/z0;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public a:Lk1/F;
 
-.field public b:Lk1/l;
+.field public synthetic b:Ljava/lang/Object;
 
-.field public c:Z
-
-.field public synthetic d:Ljava/lang/Object;
-
-.field public e:I
+.field public c:I
 
 
 # virtual methods
@@ -20,11 +16,11 @@
     .locals 1
 
     .line 1
-    iput-object p1, p0, Le0/z0;->d:Ljava/lang/Object;
+    iput-object p1, p0, Le0/z0;->b:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget p1, p0, Le0/z0;->e:I
+    iget p1, p0, Le0/z0;->c:I
 
     .line 4
     .line 5
@@ -35,23 +31,20 @@
     or-int/2addr p1, v0
 
     .line 8
-    iput p1, p0, Le0/z0;->e:I
+    iput p1, p0, Le0/z0;->c:I
 
     .line 9
     .line 10
     const/4 p1, 0x0
 
     .line 11
-    const/4 v0, 0x0
+    invoke-static {p1, p0}, Le0/G0;->a(Lk1/F;LGe/a;)Ljava/lang/Object;
 
     .line 12
-    invoke-static {p1, v0, p1, p0}, Le0/H0;->b(Lk1/F;ZLk1/l;LCe/d;)Ljava/lang/Object;
-
     .line 13
     .line 14
-    .line 15
     move-result-object p1
 
-    .line 16
+    .line 15
     return-object p1
 .end method

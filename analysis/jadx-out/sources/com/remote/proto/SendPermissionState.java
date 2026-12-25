@@ -1,38 +1,38 @@
 package com.remote.proto;
 
-import Uf.m;
-import p027bc.A4;
-import p027bc.C1285g7;
-import p027bc.U3;
-import p277t5.a;
+import Wf.m;
+import android.support.v4.media.session.f;
+import p057dc.A4;
+import p057dc.C1475g7;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class SendPermissionState extends a {
+public final class SendPermissionState extends f {
 
-    /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final boolean f29694l;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final boolean f28908b;
 
-    /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final boolean f29695m;
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final boolean f28909c;
 
-    /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final boolean f29696n;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final boolean f28910d;
 
-    /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final boolean f29697o;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final boolean f28911e;
 
     public SendPermissionState(boolean z, boolean z2, boolean z10, boolean z11) {
-        this.f29694l = z;
-        this.f29695m = z2;
-        this.f29696n = z10;
-        this.f29697o = z11;
+        this.f28908b = z;
+        this.f28909c = z2;
+        this.f28910d = z10;
+        this.f28911e = z11;
     }
 
-    @Override // p277t5.a
-    public final U3 q() {
-        U3 u3Q = super.q();
-        m mVar = m.f14340d;
-        return U3.c(u3Q, null, null, null, null, null, null, null, new C1285g7(null, null, new A4(false, this.f29694l, this.f29695m, this.f29696n, this.f29697o, mVar), null, null, null, mVar), null, null, null, null, null, 536854527);
+    @Override // android.support.v4.media.session.f
+    public final U3 u() {
+        U3 u3U = super.u();
+        m mVar = m.f15221d;
+        return U3.c(u3U, null, null, null, null, null, null, null, new C1475g7(null, null, new A4(false, this.f28908b, this.f28909c, this.f28910d, this.f28911e, mVar), null, null, null, mVar), null, null, null, null, null, 536854527);
     }
 }

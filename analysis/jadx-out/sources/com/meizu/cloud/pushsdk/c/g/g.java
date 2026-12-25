@@ -12,7 +12,7 @@ import java.util.logging.Logger;
 public final class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final Logger f26809a = Logger.getLogger(g.class.getName());
+    private static final Logger f26038a = Logger.getLogger(g.class.getName());
 
     private g() {
     }
@@ -43,19 +43,19 @@ public final class g {
             return new l() { // from class: com.meizu.cloud.pushsdk.c.g.g.1
                 @Override // com.meizu.cloud.pushsdk.c.g.l
                 public void a(b bVar, long j) throws IOException {
-                    o.a(bVar.f26801b, 0L, j);
+                    o.a(bVar.f26030b, 0L, j);
                     while (j > 0) {
                         nVar.a();
-                        j jVar = bVar.f26800a;
-                        int iMin = (int) Math.min(j, jVar.f26823c - jVar.f26822b);
-                        outputStream.write(jVar.f26821a, jVar.f26822b, iMin);
-                        int i10 = jVar.f26822b + iMin;
-                        jVar.f26822b = i10;
+                        j jVar = bVar.f26029a;
+                        int iMin = (int) Math.min(j, jVar.f26052c - jVar.f26051b);
+                        outputStream.write(jVar.f26050a, jVar.f26051b, iMin);
+                        int i7 = jVar.f26051b + iMin;
+                        jVar.f26051b = i7;
                         long j10 = iMin;
                         j -= j10;
-                        bVar.f26801b -= j10;
-                        if (i10 == jVar.f26823c) {
-                            bVar.f26800a = jVar.a();
+                        bVar.f26030b -= j10;
+                        if (i7 == jVar.f26052c) {
+                            bVar.f26029a = jVar.a();
                             k.a(jVar);
                         }
                     }
@@ -106,13 +106,13 @@ public final class g {
                     }
                     nVar.a();
                     j jVarC = bVar.c(1);
-                    int i10 = inputStream.read(jVarC.f26821a, jVarC.f26823c, (int) Math.min(j, 2048 - jVarC.f26823c));
-                    if (i10 == -1) {
+                    int i7 = inputStream.read(jVarC.f26050a, jVarC.f26052c, (int) Math.min(j, 2048 - jVarC.f26052c));
+                    if (i7 == -1) {
                         return -1L;
                     }
-                    jVarC.f26823c += i10;
-                    long j10 = i10;
-                    bVar.f26801b += j10;
+                    jVarC.f26052c += i7;
+                    long j10 = i7;
+                    bVar.f26030b += j10;
                     return j10;
                 }
 

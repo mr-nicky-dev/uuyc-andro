@@ -4,111 +4,111 @@ package com.meizu.cloud.pushsdk.c.c;
 public class k {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final i f26766a;
+    private final i f25995a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final int f26767b;
+    private final int f25996b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final String f26768c;
+    private final String f25997c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final c f26769d;
+    private final c f25998d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private final l f26770e;
+    private final l f25999e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private final k f26771f;
+    private final k f26000f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private final k f26772g;
+    private final k f26001g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private final k f26773h;
+    private final k f26002h;
 
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private i f26774a;
+        private i f26003a;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private String f26776c;
+        private String f26005c;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private l f26778e;
+        private l f26007e;
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private k f26779f;
+        private k f26008f;
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        private k f26780g;
+        private k f26009g;
 
         /* JADX INFO: renamed from: h, reason: collision with root package name */
-        private k f26781h;
+        private k f26010h;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private int f26775b = -1;
+        private int f26004b = -1;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private c.a f26777d = new c.a();
+        private c.a f26006d = new c.a();
 
-        public a a(int i10) {
-            this.f26775b = i10;
+        public a a(int i7) {
+            this.f26004b = i7;
             return this;
         }
 
         public a a(c cVar) {
-            this.f26777d = cVar.c();
+            this.f26006d = cVar.c();
             return this;
         }
 
         public a a(i iVar) {
-            this.f26774a = iVar;
+            this.f26003a = iVar;
             return this;
         }
 
         public a a(l lVar) {
-            this.f26778e = lVar;
+            this.f26007e = lVar;
             return this;
         }
 
         public a a(String str) {
-            this.f26776c = str;
+            this.f26005c = str;
             return this;
         }
 
         public k a() {
-            if (this.f26774a == null) {
+            if (this.f26003a == null) {
                 throw new IllegalStateException("request == null");
             }
-            if (this.f26775b >= 0) {
+            if (this.f26004b >= 0) {
                 return new k(this);
             }
-            throw new IllegalStateException("code < 0: " + this.f26775b);
+            throw new IllegalStateException("code < 0: " + this.f26004b);
         }
     }
 
     private k(a aVar) {
-        this.f26766a = aVar.f26774a;
-        this.f26767b = aVar.f26775b;
-        this.f26768c = aVar.f26776c;
-        this.f26769d = aVar.f26777d.a();
-        this.f26770e = aVar.f26778e;
-        this.f26771f = aVar.f26779f;
-        this.f26772g = aVar.f26780g;
-        this.f26773h = aVar.f26781h;
+        this.f25995a = aVar.f26003a;
+        this.f25996b = aVar.f26004b;
+        this.f25997c = aVar.f26005c;
+        this.f25998d = aVar.f26006d.a();
+        this.f25999e = aVar.f26007e;
+        this.f26000f = aVar.f26008f;
+        this.f26001g = aVar.f26009g;
+        this.f26002h = aVar.f26010h;
     }
 
     public int a() {
-        return this.f26767b;
+        return this.f25996b;
     }
 
     public l b() {
-        return this.f26770e;
+        return this.f25999e;
     }
 
     public String toString() {
-        return "Response{protocol=, code=" + this.f26767b + ", message=" + this.f26768c + ", url=" + this.f26766a.a() + '}';
+        return "Response{protocol=, code=" + this.f25996b + ", message=" + this.f25997c + ", url=" + this.f25995a.a() + '}';
     }
 }

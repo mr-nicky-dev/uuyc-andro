@@ -1,86 +1,95 @@
-.class public Lw/e;
+.class public final Lw/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements Lw/b;
 
 
-# instance fields
-.field public final a:Landroid/hardware/camera2/params/InputConfiguration;
+# static fields
+.field public static final a:Lw/c;
+
+.field public static final b:Ljava/util/Set;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lw/c;
 
     .line 2
     .line 3
+    new-instance v1, Lw/e;
+
     .line 4
-    check-cast p1, Landroid/hardware/camera2/params/InputConfiguration;
-
     .line 5
-    .line 6
-    iput-object p1, p0, Lw/e;->a:Landroid/hardware/camera2/params/InputConfiguration;
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
+    invoke-direct {v0, v1}, Lw/c;-><init>(Lw/b;)V
+
+    .line 9
+    .line 10
+    .line 11
+    sput-object v0, Lw/e;->a:Lw/c;
+
+    .line 12
+    .line 13
+    sget-object v0, LB/x;->d:LB/x;
+
+    .line 14
+    .line 15
+    invoke-static {v0}, Ljava/util/Collections;->singleton(Ljava/lang/Object;)Ljava/util/Set;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    sput-object v0, Lw/e;->b:Ljava/util/Set;
+
+    .line 20
+    .line 21
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method public final a()Landroid/hardware/camera2/params/DynamicRangeProfiles;
     .locals 1
 
     .line 1
-    instance-of v0, p1, Lw/e;
+    const/4 v0, 0x0
 
     .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p1, 0x0
-
-    .line 6
-    return p1
-
-    .line 7
-    :cond_0
-    check-cast p1, Lw/e;
-
-    .line 8
-    .line 9
-    iget-object p1, p1, Lw/e;->a:Landroid/hardware/camera2/params/InputConfiguration;
-
-    .line 10
-    .line 11
-    iget-object v0, p0, Lw/e;->a:Landroid/hardware/camera2/params/InputConfiguration;
-
-    .line 12
-    .line 13
-    invoke-static {v0, p1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 14
-    .line 15
-    .line 16
-    move-result p1
-
-    .line 17
-    return p1
+    return-object v0
 .end method
 
-.method public final hashCode()I
+.method public final b()Ljava/util/Set;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lw/e;->a:Landroid/hardware/camera2/params/InputConfiguration;
+    sget-object v0, Lw/e;->b:Ljava/util/Set;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/hardware/camera2/params/InputConfiguration;->hashCode()I
+    return-object v0
+.end method
+
+.method public final c(LB/x;)Ljava/util/Set;
+    .locals 3
+
+    .line 1
+    sget-object v0, LB/x;->d:LB/x;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, LB/x;->equals(Ljava/lang/Object;)Z
 
     .line 4
     .line 5
@@ -88,24 +97,40 @@
     move-result v0
 
     .line 7
-    return v0
-.end method
+    new-instance v1, Ljava/lang/StringBuilder;
 
-.method public final toString()Ljava/lang/String;
-    .locals 1
+    .line 8
+    .line 9
+    const-string v2, "DynamicRange is not supported: "
 
-    .line 1
-    iget-object v0, p0, Lw/e;->a:Landroid/hardware/camera2/params/InputConfiguration;
+    .line 10
+    .line 11
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroid/hardware/camera2/params/InputConfiguration;->toString()Ljava/lang/String;
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    .line 15
+    .line 16
+    .line 17
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    .line 7
-    return-object v0
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
+    invoke-static {p1, v0}, LD5/h;->o(Ljava/lang/String;Z)V
+
+    .line 22
+    .line 23
+    .line 24
+    sget-object p1, Lw/e;->b:Ljava/util/Set;
+
+    .line 25
+    .line 26
+    return-object p1
 .end method

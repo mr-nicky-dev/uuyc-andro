@@ -11,56 +11,56 @@ import android.os.Messenger;
 import android.os.RemoteException;
 import com.huawei.hms.support.log.HMSLog;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class k {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private ServiceConnection f26158a;
+    private ServiceConnection f25390a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Messenger f26159b = null;
+    private Messenger f25391b = null;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements ServiceConnection {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ Bundle f26160a;
+        final /* synthetic */ Bundle f25392a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final /* synthetic */ Context f26161b;
+        final /* synthetic */ Context f25393b;
 
         public a(Bundle bundle, Context context) {
-            this.f26160a = bundle;
-            this.f26161b = context;
+            this.f25392a = bundle;
+            this.f25393b = context;
         }
 
         @Override // android.content.ServiceConnection
         public void onServiceConnected(ComponentName componentName, IBinder iBinder) {
             HMSLog.i("RemoteService", "remote service onConnected");
-            k.this.f26159b = new Messenger(iBinder);
+            k.this.f25391b = new Messenger(iBinder);
             Message messageObtain = Message.obtain();
-            messageObtain.setData(this.f26160a);
+            messageObtain.setData(this.f25392a);
             try {
-                k.this.f26159b.send(messageObtain);
+                k.this.f25391b.send(messageObtain);
             } catch (RemoteException unused) {
                 HMSLog.i("RemoteService", "remote service message send failed");
             }
             HMSLog.i("RemoteService", "remote service unbindservice");
-            this.f26161b.unbindService(k.this.f26158a);
+            this.f25393b.unbindService(k.this.f25390a);
         }
 
         @Override // android.content.ServiceConnection
         public void onServiceDisconnected(ComponentName componentName) {
             HMSLog.i("RemoteService", "remote service onDisconnected");
-            k.this.f26159b = null;
+            k.this.f25391b = null;
         }
     }
 
     public boolean a(Context context, Bundle bundle, Intent intent) {
         Context applicationContext = context.getApplicationContext();
-        this.f26158a = new a(bundle, applicationContext);
+        this.f25390a = new a(bundle, applicationContext);
         HMSLog.i("RemoteService", "remote service bind service start");
-        return applicationContext.bindService(intent, this.f26158a, 1);
+        return applicationContext.bindService(intent, this.f25390a, 1);
     }
 }

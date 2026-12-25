@@ -5,7 +5,6 @@ import android.os.Parcelable;
 import android.text.TextUtils;
 import com.meizu.cloud.pushinternal.DebugLogger;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
-import com.meizu.cloud.pushsdk.d.f.e;
 import com.meizu.cloud.pushsdk.notification.MPushMessage;
 import com.meizu.cloud.pushsdk.notification.model.AdvanceSetting;
 import com.meizu.cloud.pushsdk.notification.model.AdvanceSettingEx;
@@ -19,7 +18,6 @@ import java.util.Iterator;
 import java.util.Map;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class MessageV3 implements Parcelable {
@@ -32,8 +30,8 @@ public class MessageV3 implements Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public MessageV3[] newArray(int i10) {
-            return new MessageV3[i10];
+        public MessageV3[] newArray(int i7) {
+            return new MessageV3[i7];
         }
     };
     private static final String TAG = "Message_V3";
@@ -110,7 +108,7 @@ public class MessageV3 implements Parcelable {
             }
         }
         messageV3.setParamsMap(mPushMessage.getParams());
-        String string = e.a((Map) mPushMessage.getExtra()).toString();
+        String string = com.meizu.cloud.pushsdk.d.f.e.a((Map) mPushMessage.getExtra()).toString();
         DebugLogger.e(TAG, "MessageV2 extra json is " + string);
         if (!TextUtils.isEmpty(string)) {
             messageV3.setNotificationMessage(string);
@@ -236,8 +234,8 @@ public class MessageV3 implements Parcelable {
         this.mAppIconSetting = appIconSetting;
     }
 
-    public void setClickType(int i10) {
-        this.clickType = i10;
+    public void setClickType(int i7) {
+        this.clickType = i7;
     }
 
     public void setContent(String str) {
@@ -309,7 +307,7 @@ public class MessageV3 implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         parcel.writeString(this.taskId);
         parcel.writeString(this.seqId);
         parcel.writeString(this.deviceId);
@@ -326,10 +324,10 @@ public class MessageV3 implements Parcelable {
         parcel.writeMap(this.paramsMap);
         parcel.writeString(this.throughMessage);
         parcel.writeString(this.notificationMessage);
-        parcel.writeParcelable(this.mAdvanceSetting, i10);
-        parcel.writeParcelable(this.mAppIconSetting, i10);
-        parcel.writeParcelable(this.mNotificationStyle, i10);
-        parcel.writeParcelable(this.mTimeDisplaySetting, i10);
+        parcel.writeParcelable(this.mAdvanceSetting, i7);
+        parcel.writeParcelable(this.mAppIconSetting, i7);
+        parcel.writeParcelable(this.mNotificationStyle, i7);
+        parcel.writeParcelable(this.mTimeDisplaySetting, i7);
     }
 
     public MessageV3(Parcel parcel) {
@@ -452,7 +450,7 @@ public class MessageV3 implements Parcelable {
                         messageV3.setTaskId(jSONObject2.getString(PushConstants.TASK_ID));
                     } catch (JSONException e5) {
                         e = e5;
-                        c0.t(e, new StringBuilder("parse message error "), str8);
+                        e.v(e, new StringBuilder("parse message error "), str8);
                         return messageV3;
                     }
                 }

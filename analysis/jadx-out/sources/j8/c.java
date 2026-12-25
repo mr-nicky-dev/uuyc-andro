@@ -1,452 +1,917 @@
 package j8;
 
-import A0.C0059f;
-import B.AbstractC0111e;
-import B.X;
-import Cf.InterfaceC0284l;
-import Cf.K;
-import Gf.A;
-import Gf.e;
-import Oc.k;
-import Ra.h;
-import Ra.i;
-import Ua.AbstractC0814o;
-import Ua.C0800a;
-import Ua.C0823y;
-import Ua.M;
-import Ua.S;
-import android.graphics.Typeface;
-import android.os.Build;
+import A0.AbstractC0055b;
+import Ae.q;
+import B.N;
+import Be.m;
+import Be.r;
+import Be.t;
+import Ef.s;
+import F0.L0;
+import If.A;
+import If.e;
+import J9.I;
+import N6.f;
+import Q0.g;
+import Qe.k;
+import S9.B;
+import Wd.AbstractC0907z;
+import android.os.Looper;
+import android.os.Message;
+import android.text.Layout;
+import android.text.Spanned;
+import android.text.TextUtils;
+import android.text.style.ForegroundColorSpan;
+import android.util.Log;
 import android.view.View;
-import android.view.autofill.AutofillManager;
-import android.webkit.WebSettings;
-import android.webkit.WebView;
+import android.widget.EditText;
 import androidx.core.widget.NestedScrollView;
+import androidx.lifecycle.S;
+import androidx.profileinstaller.ProfileInstallReceiver;
 import androidx.recyclerview.widget.RecyclerView;
-import androidx.work.impl.WorkDatabase;
 import com.huawei.hms.push.constant.RemoteMessageConst;
-import com.netease.ntunisdk.okhttp3.Call;
-import com.netease.ntunisdk.okhttp3.Callback;
-import com.tencent.mars.xlog.Log;
-import com.xiaomi.mipush.sdk.Constants;
-import ef.C1872m;
-import ef.D;
-import ef.O;
-import io.sentry.C2128w1;
-import io.sentry.InterfaceC2131x1;
-import io.sentry.U1;
-import io.sentry.Z;
-import io.sentry.Z0;
-import io.sentry.android.core.C2032m;
+import com.remote.app.BlinkApplication;
+import com.remote.proto.CaptureChangeNotify;
+import com.remote.provider.BlinkActivity;
+import com.remote.streamer.controller.ControllerRoomState;
+import com.remote.streamer.controller.PeerConnectionState;
+import io.sentry.C2112q;
+import io.sentry.InterfaceC2089l0;
+import io.sentry.S1;
 import io.sentry.o2;
-import java.io.File;
 import java.io.IOException;
+import java.io.RandomAccessFile;
+import java.net.URL;
 import java.util.ArrayList;
 import java.util.Collections;
-import java.util.HashMap;
+import java.util.Enumeration;
 import java.util.Iterator;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Timer;
 import java.util.concurrent.ConcurrentHashMap;
-import java.util.concurrent.CopyOnWriteArrayList;
+import java.util.concurrent.TimeoutException;
+import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicInteger;
+import java.util.concurrent.atomic.AtomicReference;
+import java.util.jar.Attributes;
+import java.util.jar.Manifest;
+import org.json.JSONException;
 import org.json.JSONObject;
-import p001a0.InterfaceC1034p;
-import p001a0.InterfaceC1042y;
-import p067e7.d;
-import p067e7.m;
-import p067e7.z;
-import p077f3.T;
-import p098g9.J;
-import p109h8.g;
-import p159kf.n;
-import p183m9.j;
-import p183m9.y;
-import p254r8.f;
-import p286u.AbstractC2594p;
-import p306v2.InterfaceC2662i;
-import p306v2.r;
-import p306v2.t0;
+import p001a0.InterfaceC1051p;
+import p001a0.InterfaceC1059y;
+import p030bg.i;
+import p055da.h;
+import p057dc.C1564q6;
+import p057dc.E7;
+import p057dc.EnumC1521m;
+import p057dc.EnumC1546o6;
+import p057dc.EnumC1631y2;
+import p057dc.O7;
+import p057dc.V0;
+import p057dc.W0;
+import p057dc.Y0;
+import p085f9.InterfaceC1766g1;
+import p089fe.j;
+import p104gf.C1955m;
+import p113h9.EnumC1970b;
+import p113h9.M;
+import p113h9.Y;
+import p145k0.o;
+import p145k0.u;
+import p158kf.Z;
+import p160l0.v;
+import p175m0.J;
+import p287u.AbstractC2552p;
+import p305v2.InterfaceC2643q;
+import p305v2.r0;
+import p324wa.C2657f;
+import p326wc.n;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class c implements InterfaceC2662i, G.c, r, InterfaceC0284l, Callback, e, InterfaceC1034p, InterfaceC2131x1, Ra.c, p226p8.c {
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static c f39507b;
+public final class c implements G.c, B, e, InterfaceC1051p, d3.d, InterfaceC2643q, j, InterfaceC1766g1, InterfaceC2089l0, io.sentry.android.replay.util.e {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static c f39508c;
+    public static c f39798c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public static c f39799d;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public Object f39509a;
+    public final /* synthetic */ int f39800a;
 
-    public /* synthetic */ c(Object obj) {
-        this.f39509a = obj;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public Object f39801b;
+
+    public /* synthetic */ c(int i7, Object obj) {
+        this.f39800a = i7;
+        this.f39801b = obj;
     }
 
-    public static c q() {
-        if (f39508c == null) {
-            c cVar = new c();
-            cVar.f39509a = new HashMap();
-            f39508c = cVar;
+    public static c B() {
+        if (f39799d == null) {
+            c cVar = new c(27, false);
+            cVar.f39801b = new JSONObject();
+            f39799d = cVar;
         }
-        return f39508c;
+        return f39799d;
     }
 
-    @Override // G.c
-    public void J(Throwable th) throws Exception {
-        ((X) this.f39509a).close();
-    }
-
-    @Override // Ra.c
-    public void a(AbstractC0814o abstractC0814o) {
-        y yVar = (y) this.f39509a;
-        k kVar = yVar.f41726g;
-        J j = yVar.f41723d;
-        AbstractC0111e abstractC0111eA = yVar.f41734q.a(abstractC0814o);
-        if (abstractC0111eA instanceof h) {
-            String str = yVar.f41724e;
-            String str2 = "touchpad gesture rejected: " + abstractC0814o + ", why: " + ((h) abstractC0111eA).f12541a;
-            Oe.k.e(str, RemoteMessageConst.Notification.TAG);
-            Oe.k.e(str2, "message");
-            return;
-        }
-        if (abstractC0814o instanceof C0823y) {
-            C0823y c0823y = (C0823y) abstractC0814o;
-            float f10 = c0823y.f13588g;
-            float f11 = c0823y.f13587f;
-            if (f11 == 0.0f && f10 == 0.0f) {
-                return;
-            }
-            kVar.c();
-            j.q().r(f11, f10);
-            return;
-        }
-        if (!(abstractC0814o instanceof M)) {
-            if ((abstractC0814o instanceof S) || !(abstractC0814o instanceof C0800a)) {
-                return;
-            }
-            kVar.c();
-            i iVar = (i) j.q().m().f41686c.f37071a.getValue();
-            j jVarQ = j.q();
-            float f12 = iVar.f12542a;
-            float f13 = iVar.f12543b;
-            jVarQ.getClass();
-            jVarQ.o(new C0800a(f12, f13, 0L));
-            return;
-        }
-        M m4 = (M) abstractC0814o;
-        float f14 = m4.f13515a;
-        float f15 = m4.f13516b;
-        boolean zBooleanValue = ((Boolean) yVar.f41725f.f36392A1.f37071a.getValue()).booleanValue();
-        if (!zBooleanValue) {
-            f14 = -f14;
-        }
-        int iC0 = p059de.e.c0(f14);
-        if (!zBooleanValue) {
-            f15 = -f15;
-        }
-        j.q().B(iC0, p059de.e.c0(f15));
-    }
-
-    @Override // Cf.InterfaceC0284l
-    public void b(char c10) {
-        ((Uf.k) this.f39509a).writeUtf8CodePoint(c10);
-    }
-
-    @Override // Gf.e
-    public void c(Kf.i iVar, IOException iOException) {
-        ((C1872m) this.f39509a).resumeWith(p179m5.b.p(iOException));
-    }
-
-    @Override // Cf.InterfaceC0284l
-    public void d(String str) {
-        Oe.k.e(str, "text");
-        Uf.k kVar = (Uf.k) this.f39509a;
-        kVar.writeUtf8CodePoint(34);
-        int length = str.length();
-        int i10 = 0;
-        for (int i11 = 0; i11 < length; i11++) {
-            char cCharAt = str.charAt(i11);
-            String[] strArr = K.f3553a;
-            if (cCharAt < strArr.length && strArr[cCharAt] != null) {
-                kVar.U(i10, i11, str);
-                String str2 = strArr[cCharAt];
-                Oe.k.b(str2);
-                kVar.U(0, str2.length(), str2);
-                i10 = i11 + 1;
-            }
-        }
-        kVar.U(i10, str.length(), str);
-        kVar.writeUtf8CodePoint(34);
-    }
-
-    @Override // io.sentry.InterfaceC2131x1
-    public C2128w1 e(Z z, o2 o2Var) {
-        p000a.a.y(z, "Scopes are required");
-        p000a.a.y(o2Var, "SentryOptions is required");
-        String outboxPath = ((C2032m) this.f39509a).f38324a.getOutboxPath();
-        if (outboxPath == null || !InterfaceC2131x1.o(o2Var.getLogger(), outboxPath)) {
-            o2Var.getLogger().l(U1.ERROR, "No outbox dir path is defined in options.", new Object[0]);
-            return null;
-        }
-        return new C2128w1(o2Var.getLogger(), outboxPath, new Z0(z, o2Var.getEnvelopeReader(), o2Var.getSerializer(), o2Var.getLogger(), o2Var.getFlushTimeoutMillis(), o2Var.getMaxQueueSize()), new File(outboxPath));
-    }
-
-    @Override // Ra.c
-    public Ra.a f() {
-        Ra.b bVar = ((y) this.f39509a).f41734q;
-        return new Ra.a(bVar.f12520a, bVar.f12521b, bVar.f12523d || bVar.f12522c);
-    }
-
-    @Override // Gf.e
-    public void g(Kf.i iVar, A a10) {
-        ((C1872m) this.f39509a).resumeWith(a10);
-    }
-
-    @Override // p001a0.InterfaceC1034p
-    public InterfaceC1042y get(int i10) {
-        return (p001a0.A) this.f39509a;
-    }
-
-    @Override // Cf.InterfaceC0284l
-    public void h(String str) {
-        Oe.k.e(str, "text");
-        ((Uf.k) this.f39509a).writeUtf8(str);
-    }
-
-    @Override // p226p8.c
-    public void i(p125i8.a aVar) {
-        int i10;
-        T t10 = (T) this.f39509a;
-        ArrayList arrayList = t10.f35272c;
-        p118i1.c.B("CheckHighSpeedList 加速列表UDP 回调结果=" + aVar.toString());
-        if (aVar.c() < 1.0d && aVar.c() >= 0.0d && aVar.b() < 800 && aVar.b() > 0) {
-            arrayList.add(aVar);
-        }
-        t10.f35271b++;
-        p118i1.c.B("CheckHighSpeedList UDP mHighSpeedIpCount=" + t10.f35270a + ", mIndex=" + t10.f35271b);
-        if (t10.f35270a == t10.f35271b) {
-            if (arrayList == null || arrayList.size() <= 0) {
-                p118i1.c.B("CheckHighSpeedList [chooseBest] 参数错误1");
-                i10 = 14;
-            } else {
-                try {
-                    Collections.sort(arrayList, new A3.a(13));
-                    Collections.sort(arrayList, new A3.a(14));
-                    i10 = 0;
-                } catch (Exception e5) {
-                    p109h8.e.l("CheckHighSpeedList [chooseBest] Exception=", e5);
-                    i10 = 11;
-                }
-            }
-            p254r8.a.e().f44604e = arrayList;
-            JSONObject jSONObjectF = p254r8.a.e().f(i10);
-            p118i1.c.B("查询高速列表 最终结果=" + jSONObjectF.toString());
-            p109h8.c cVar = g.c().f36925f;
-            if (cVar != null) {
-                cVar.onResult(jSONObjectF);
-                cVar.onPharosServer(jSONObjectF);
-            }
+    public static J H(c cVar, int i7) {
+        u uVar = (u) cVar.f39801b;
+        g gVarC = f.c();
+        Pe.d dVarE = gVarC != null ? gVarC.e() : null;
+        g gVarD = f.d(gVarC);
+        try {
+            o oVar = (o) ((L0) uVar.f40041f).getValue();
+            return uVar.f40049p.a(i7, oVar.j, uVar.f40039d, new h(i7, oVar));
+        } finally {
+            f.f(gVarC, gVarD, dVarE);
         }
     }
 
-    public void j(Typeface typeface) {
-        F6.b bVar = (F6.b) this.f39509a;
-        if (bVar.j(typeface)) {
-            bVar.h(false);
-        }
+    public long A() {
+        return ((RandomAccessFile) ((U7.e) this.f39801b).f13835a).getFilePointer();
     }
 
-    public void k(WebView webView, p295u8.a aVar) {
-        d dVar = (d) this.f39509a;
-        webView.setWebChromeClient(new p067e7.y(new p295u8.a(webView, dVar, aVar)));
-        webView.setWebViewClient(new z(dVar, aVar));
-        WebSettings settings = webView.getSettings();
-        settings.setJavaScriptEnabled(true);
-        settings.setDomStorageEnabled(true);
-        settings.setDatabaseEnabled(true);
-        webView.getSettings().setUserAgentString(webView.getSettings().getUserAgentString() + " FeedbackAndroidSDK/2.10.16");
-        p067e7.r rVar = (p067e7.r) aVar.f46997c;
-        rVar.f33318h.add(new m(this));
-        p159kf.d dVar2 = rVar.f33315e;
-        p187mf.e eVar = O.f34832a;
-        D.F(dVar2, n.f40813a, null, new C0059f(aVar, this, webView, (Ce.d) null, 15), 2);
+    public i C() {
+        return new i(3, ((v) this.f39801b).g());
     }
 
-    @Override // p306v2.InterfaceC2662i
-    public boolean l(float f10) {
+    public void D(float f10) {
+        I i7 = (I) this.f39801b;
+        int i10 = i7.f8337o;
+        F5.b bVar = i7.f8342t;
+        k.e(i7.f8331g, RemoteMessageConst.Notification.TAG);
+        k.e("scroll horizontal, value: " + f10, "message");
         if (f10 == 0.0f) {
-            return false;
+            bVar.removeMessages(i10);
+            i7.j = 0.0f;
+        } else {
+            if (f10 == i7.j) {
+                return;
+            }
+            bVar.removeMessages(i10);
+            bVar.sendMessage(Message.obtain(bVar, i10));
+            i7.j = f10;
         }
-        s();
-        ((NestedScrollView) this.f39509a).j((int) f10);
-        return true;
     }
 
-    public void m(String str) {
-        if (!((io.sentry.android.core.internal.util.a) this.f39509a).f38277a.contains(str)) {
-            ((io.sentry.android.core.internal.util.a) this.f39509a).f38277a.add(str);
+    public void E(float f10) {
+        I i7 = (I) this.f39801b;
+        int i10 = i7.f8338p;
+        F5.b bVar = i7.f8342t;
+        k.e(i7.f8331g, RemoteMessageConst.Notification.TAG);
+        k.e("scroll vertical, value: " + f10, "message");
+        if (f10 == 0.0f) {
+            bVar.removeMessages(i10);
+            i7.k = 0.0f;
+        } else {
+            if (f10 == i7.k) {
+                return;
+            }
+            bVar.removeMessages(i10);
+            bVar.sendMessage(Message.obtain(bVar, i10));
+            i7.k = f10;
         }
-        CopyOnWriteArrayList copyOnWriteArrayList = p168l8.a.c().f41089c;
-        ArrayList arrayList = new ArrayList();
-        Iterator it = copyOnWriteArrayList.iterator();
-        while (it.hasNext()) {
-            arrayList.add(it.next());
+    }
+
+    public byte F() throws IOException {
+        byte[] bArr = new byte[1];
+        U7.e eVar = (U7.e) this.f39801b;
+        eVar.getClass();
+        ((RandomAccessFile) eVar.f13835a).read(bArr);
+        return bArr[0];
+    }
+
+    public int G() throws IOException {
+        byte[] bArr = new byte[4];
+        U7.e eVar = (U7.e) this.f39801b;
+        eVar.getClass();
+        ((RandomAccessFile) eVar.f13835a).read(bArr);
+        return (bArr[0] & 255) | ((bArr[3] & 255) << 24) | ((bArr[2] & 255) << 16) | ((bArr[1] & 255) << 8);
+    }
+
+    public void I(String str, String str2) {
+        JSONObject jSONObject = (JSONObject) this.f39801b;
+        if (TextUtils.isEmpty(str)) {
+            F.h.I("QosStatus [setExpire] param error");
+            return;
+        }
+        if (!jSONObject.has(str)) {
+            F.h.I("QosStatus [setExpire] mResult 不包含 " + str);
+            return;
         }
         try {
-            p118i1.c.B("mCheckCycleTypeList循环 debug=" + g.c().f36934q);
-            if (g.c().f36934q) {
-                p118i1.c.B("mCheckCycleTypeList循环=" + ((io.sentry.android.core.internal.util.a) this.f39509a).f38277a.toString() + ", pList=" + arrayList);
+            JSONObject jSONObject2 = jSONObject.getJSONObject(str);
+            if (jSONObject2 != null) {
+                jSONObject2.put("expire", str2);
             }
-        } catch (Exception e5) {
-            p109h8.e.l("mCheckCycleTypeList循环 Exception=", e5);
+        } catch (JSONException e5) {
+            F.h.I("QosStatus [setExpire] JSONException=" + e5);
         }
-        if (copyOnWriteArrayList.size() <= 0 || !((io.sentry.android.core.internal.util.a) this.f39509a).f38277a.containsAll(copyOnWriteArrayList)) {
-            return;
-        }
-        ((io.sentry.android.core.internal.util.a) this.f39509a).f38277a.clear();
-        f.b().a();
-        f.b().e();
-        p168l8.a.c().getClass();
-        p168l8.a.c().f41092f = p168l8.a.d();
-    }
-
-    @Override // p306v2.r
-    public t0 n(View view, t0 t0Var) {
-        Oe.k.e(view, "view");
-        p191n2.b bVarG = t0Var.f47671a.g(128);
-        Oe.k.d(bVarG, "getInsets(...)");
-        p025ba.n.x((View) this.f39509a, Integer.valueOf(bVarG.f42208a), Integer.valueOf(bVarG.f42210c), null, 10);
-        return t0Var;
-    }
-
-    @Override // com.netease.ntunisdk.okhttp3.Callback
-    public void onFailure(Call call, IOException iOException) {
-        StringBuilder sb2 = new StringBuilder("DownloadPartCore [okhttpCallback] [onFailure] 分片=");
-        J7.c cVar = (J7.c) this.f39509a;
-        sb2.append(cVar.f7976a.f7472l);
-        sb2.append(", start");
-        U7.b.s(sb2.toString());
-        if (call == null) {
-            return;
-        }
-        U7.b.l("DownloadPartCore [okhttpCallback] [onFailure] 分片=" + cVar.f7976a.f7472l + ", Call Header=" + call.request().headers().toMultimap().toString() + ", request = " + call.request().toString());
-        Object objTag = call.request().tag();
-        int iIntValue = objTag != null ? ((Integer) objTag).intValue() : 1;
-        String string = call.request().url().toString();
-        StringBuilder sb3 = new StringBuilder("DownloadPartCore [okhttpCallback] [onFailure] 分片=");
-        H.b.w(sb3, cVar.f7976a.f7472l, ", Code=", iIntValue, ", resUrl=");
-        sb3.append(string);
-        U7.b.l(sb3.toString());
-        U7.b.h(string);
-        HashMap map = K7.b.f8228b;
-        if (map.get(cVar.f7976a.f7479s) != null) {
-            I7.h hVar = (I7.h) map.get(cVar.f7976a.f7479s);
-            if (hVar.f7510d == null) {
-                hVar.f7510d = new ConcurrentHashMap();
-            }
-            hVar.f7510d.put(U7.b.f(cVar.f7976a.d()) + "retcode", Integer.valueOf(iIntValue));
-        }
-        U7.b.l("[ORBIT] (" + Thread.currentThread().getId() + ") Download Params=\"" + cVar.f7976a.f7468f + "\" Filepath=\"" + cVar.f7976a.f7470h + "\" Segment=" + cVar.f7976a.f7472l + " Host=\"" + cVar.f7980e + "\" IP=" + cVar.f7979d + " Range=[" + cVar.f7976a.f7474n + Constants.ACCEPT_TIME_SEPARATOR_SERVER + cVar.f7976a.f7475o + "] Status=" + iIntValue);
-    }
-
-    /*  JADX ERROR: JadxRuntimeException in pass: RegionMakerVisitor
-        jadx.core.utils.exceptions.JadxRuntimeException: Not found exit edge by exit block: B:29:0x024d
-        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.checkLoopExits(LoopRegionMaker.java:272)
-        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.makeLoopRegion(LoopRegionMaker.java:237)
-        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.process(LoopRegionMaker.java:80)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:92)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.makeEndlessLoop(LoopRegionMaker.java:590)
-        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.process(LoopRegionMaker.java:82)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:92)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:111)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:117)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
-        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeMthRegion(RegionMaker.java:49)
-        	at jadx.core.dex.visitors.regions.RegionMakerVisitor.visit(RegionMakerVisitor.java:25)
-        */
-    @Override // com.netease.ntunisdk.okhttp3.Callback
-    public void onResponse(com.netease.ntunisdk.okhttp3.Call r34, com.netease.ntunisdk.okhttp3.Response r35) {
-        /*
-            Method dump skipped, instruction units count: 1528
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: j8.c.onResponse(com.netease.ntunisdk.okhttp3.Call, com.netease.ntunisdk.okhttp3.Response):void");
     }
 
     @Override // G.c
-    public /* bridge */ /* synthetic */ void onSuccess(Object obj) {
-    }
-
-    @Override // p306v2.InterfaceC2662i
-    public float p() {
-        return -((NestedScrollView) this.f39509a).getVerticalScrollFactorCompat();
-    }
-
-    public void r(int i10) {
-        ((O4.c) this.f39509a).h0(i10);
-    }
-
-    @Override // p306v2.InterfaceC2662i
-    public void s() {
-        ((NestedScrollView) this.f39509a).f18835d.abortAnimation();
-    }
-
-    public void t(String str, String str2) {
-        Oe.k.e(str, RemoteMessageConst.Notification.TAG);
-        Oe.k.e(str2, "message");
-        if (((AtomicInteger) this.f39509a).getAndIncrement() < 300) {
-            Log.i(AbstractC2594p.f("[", p257rb.a.f44651b, "][", str, "]"), str2);
-        }
-    }
-
-    public void u(View view, int i10, boolean z) {
-        if (Build.VERSION.SDK_INT >= 27) {
-            ((AutofillManager) this.f39509a).notifyViewVisibilityChanged(view, i10, z);
-        }
-    }
-
-    public void v(int i10) {
-        RecyclerView recyclerView = (RecyclerView) this.f39509a;
-        View childAt = recyclerView.getChildAt(i10);
-        if (childAt != null) {
-            recyclerView.r(childAt);
-            childAt.clearAnimation();
-        }
-        recyclerView.removeViewAt(i10);
-    }
-
-    public void w(boolean z) {
-        ((O4.c) this.f39509a).z0(z);
-    }
-
-    @Override // Cf.InterfaceC0284l
-    public void writeLong(long j) {
-        h(String.valueOf(j));
-    }
-
-    public c(WorkDatabase workDatabase) {
-        Oe.k.e(workDatabase, "workDatabase");
-        this.f39509a = workDatabase;
-    }
-
-    public c(int i10) {
-        switch (i10) {
-            case 23:
-                this.f39509a = null;
+    public void J(Throwable th) {
+        switch (this.f39800a) {
+            case 2:
+                ((N) this.f39801b).close();
                 break;
-            case 24:
             default:
-                this.f39509a = new w5.a();
-                break;
-            case 25:
-                this.f39509a = new AtomicInteger(0);
+                S1.i iVar = (S1.i) this.f39801b;
+                if (!(th instanceof TimeoutException)) {
+                    iVar.b(Collections.EMPTY_LIST);
+                } else {
+                    iVar.c(th);
+                }
                 break;
         }
+    }
+
+    public void K(String str, String str2) {
+        JSONObject jSONObject = (JSONObject) this.f39801b;
+        if (TextUtils.isEmpty(str)) {
+            F.h.I("QosStatus [setId] param error");
+            return;
+        }
+        if (!jSONObject.has(str)) {
+            F.h.I("QosStatus [setId] mResult 不包含 " + str);
+            return;
+        }
+        try {
+            JSONObject jSONObject2 = jSONObject.getJSONObject(str);
+            if (jSONObject2 != null) {
+                jSONObject2.put("id", str2);
+            }
+        } catch (JSONException e5) {
+            F.h.I("QosStatus [setId] JSONException=" + e5);
+        }
+    }
+
+    public void L(int i7, String str) {
+        JSONObject jSONObject = (JSONObject) this.f39801b;
+        if (TextUtils.isEmpty(str)) {
+            F.h.I("QosStatus [setStatus] param error");
+            return;
+        }
+        if (!jSONObject.has(str)) {
+            F.h.I("QosStatus [setStatus] mResult 不包含 " + str);
+            return;
+        }
+        try {
+            JSONObject jSONObject2 = jSONObject.getJSONObject(str);
+            if (jSONObject2 != null) {
+                jSONObject2.put("status", i7);
+            }
+        } catch (JSONException e5) {
+            F.h.I("QosStatus [setStatus] JSONException=" + e5);
+        }
+    }
+
+    public void M(long j, String str) {
+        JSONObject jSONObject = (JSONObject) this.f39801b;
+        if (TextUtils.isEmpty(str)) {
+            F.h.I("QosStatus [setValidity] param error");
+            return;
+        }
+        if (!jSONObject.has(str)) {
+            F.h.I("QosStatus [setValidity] mResult 不包含 " + str);
+            return;
+        }
+        try {
+            JSONObject jSONObject2 = jSONObject.getJSONObject(str);
+            if (jSONObject2 != null) {
+                jSONObject2.put("validity", j);
+            }
+        } catch (JSONException e5) {
+            F.h.I("QosStatus [setValidity] JSONException=" + e5);
+        }
+    }
+
+    public void N() {
+        switch (this.f39800a) {
+            case 1:
+                ((NestedScrollView) this.f39801b).f19375d.abortAnimation();
+                break;
+            default:
+                ((RecyclerView) this.f39801b).v0();
+                break;
+        }
+    }
+
+    @Override // p085f9.InterfaceC1766g1
+    public void a() {
+        Y y6 = (Y) this.f39801b;
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][SessionPresenter]", "room kick out");
+        Z z = y6.f37140B;
+        Boolean bool = Boolean.FALSE;
+        z.getClass();
+        z.m(null, bool);
+        Zd.h.j("远程控制已断开", Zd.f.f17127d, 26);
+        p179m5.d.X(S.i(y6.f21129c), new M(y6, null, 0));
+    }
+
+    @Override // io.sentry.InterfaceC2089l0
+    public boolean b() {
+        if (io.sentry.internal.a.f39090c == null) {
+            C2112q c2112qA = io.sentry.internal.a.f39091d.a();
+            try {
+                if (io.sentry.internal.a.f39090c == null) {
+                    io.sentry.internal.a aVar = new io.sentry.internal.a();
+                    aVar.f39092a = false;
+                    aVar.f39093b = new io.sentry.util.a();
+                    io.sentry.internal.a.f39090c = aVar;
+                }
+                c2112qA.close();
+            } catch (Throwable th) {
+                try {
+                    c2112qA.close();
+                } catch (Throwable th2) {
+                    th.addSuppressed(th2);
+                }
+                throw th;
+            }
+        }
+        io.sentry.internal.a aVar2 = io.sentry.internal.a.f39090c;
+        if (!aVar2.f39092a) {
+            try {
+                C2112q c2112qA2 = aVar2.f39093b.a();
+                try {
+                    if (!aVar2.f39092a) {
+                        Enumeration<URL> resources = ClassLoader.getSystemClassLoader().getResources("META-INF/MANIFEST.MF");
+                        while (resources.hasMoreElements()) {
+                            try {
+                                Attributes mainAttributes = new Manifest(resources.nextElement().openStream()).getMainAttributes();
+                                if (mainAttributes != null) {
+                                    String value = mainAttributes.getValue("Sentry-Opentelemetry-SDK-Name");
+                                    String value2 = mainAttributes.getValue("Implementation-Version");
+                                    String value3 = mainAttributes.getValue("Sentry-SDK-Name");
+                                    String value4 = mainAttributes.getValue("Sentry-SDK-Package-Name");
+                                    if (value != null && value2 != null) {
+                                        ArrayList arrayList = new ArrayList();
+                                        ArrayList arrayList2 = new ArrayList();
+                                        arrayList.add(new io.sentry.protocol.u("maven:io.sentry:sentry-opentelemetry-agent", value2));
+                                        String value5 = mainAttributes.getValue("Sentry-Opentelemetry-Version-Name");
+                                        if (value5 != null) {
+                                            arrayList.add(new io.sentry.protocol.u("maven:io.opentelemetry:opentelemetry-sdk", value5));
+                                            arrayList2.add("OpenTelemetry");
+                                        }
+                                        String value6 = mainAttributes.getValue("Sentry-Opentelemetry-Javaagent-Version-Name");
+                                        if (value6 == null) {
+                                            break;
+                                        }
+                                        arrayList.add(new io.sentry.protocol.u("maven:io.opentelemetry.javaagent:opentelemetry-javaagent", value6));
+                                        arrayList2.add("OpenTelemetry-Agent");
+                                        break;
+                                    }
+                                    if (value3 != null && value2 != null && value4 != null && value3.startsWith("sentry.java")) {
+                                        S1.d().b(value4, value2);
+                                    }
+                                } else {
+                                    continue;
+                                }
+                            } catch (Exception unused) {
+                            }
+                        }
+                    }
+                    c2112qA2.close();
+                } catch (Throwable th3) {
+                    try {
+                        c2112qA2.close();
+                    } catch (Throwable th4) {
+                        th3.addSuppressed(th4);
+                    }
+                    throw th3;
+                }
+            } catch (IOException unused2) {
+            } catch (Throwable th5) {
+                aVar2.f39092a = true;
+                throw th5;
+            }
+            aVar2.f39092a = true;
+        }
+        return S1.d().c(((o2) this.f39801b).getFatalLogger());
+    }
+
+    @Override // p085f9.InterfaceC1766g1
+    public void c(PeerConnectionState peerConnectionState) {
+        EnumC1970b enumC1970b;
+        p155kc.f fVarD;
+        Y y6 = (Y) this.f39801b;
+        String str = "peer state " + peerConnectionState;
+        k.e(str, "message");
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][SessionPresenter]", str);
+        Z z = y6.f37140B;
+        PeerConnectionState peerConnectionState2 = PeerConnectionState.kPeerConnected;
+        AbstractC0055b.v(peerConnectionState == peerConnectionState2, z, null);
+        if (peerConnectionState == peerConnectionState2) {
+            if (y6.f37142C && ((fVarD = y6.D()) == null || !fVarD.a())) {
+                q qVar = p140ja.q.f39844a;
+                BlinkApplication blinkApplication = p140ja.f.f39818a;
+                if (!p140ja.q.c(p140ja.f.a())) {
+                    AbstractC0907z.T(true);
+                }
+            }
+            y6.f37142C = false;
+            Qc.k kVar = y6.f37238n2;
+            if (kVar != null) {
+                kVar.c();
+            }
+            Z z2 = y6.f37161M;
+            if (y6.f37259x) {
+                enumC1970b = EnumC1970b.MODE_CASTING;
+            } else {
+                p155kc.f fVarD2 = y6.D();
+                enumC1970b = (fVarD2 == null || !fVarD2.a()) ? EnumC1970b.MODE_INIT : EnumC1970b.MODE_ADR;
+            }
+            z2.getClass();
+            z2.m(null, enumC1970b);
+            if (((Boolean) y6.f37141B1.getValue()).booleanValue()) {
+                y6.W(true);
+            }
+        }
+    }
+
+    @Override // io.sentry.android.replay.util.e
+    public int d(int i7) {
+        return ((Layout) this.f39801b).getLineTop(i7);
+    }
+
+    @Override // If.e
+    public void e(Mf.i iVar, A a10) {
+        C1955m c1955m = (C1955m) this.f39801b;
+        try {
+            try {
+                If.B b4 = a10.f7892g;
+                c1955m.resumeWith(new p008a8.b(a10.f7889d, a10.f7888c, b4 != null ? b4.c() : new byte[0]));
+                a10.close();
+            } catch (Throwable th) {
+                try {
+                    throw th;
+                } catch (Throwable th2) {
+                    io.sentry.config.a.d(a10, th);
+                    throw th2;
+                }
+            }
+        } catch (IOException e5) {
+            c1955m.resumeWith(Y4.b.s(new p008a8.a(AbstractC2552p.d("read body failed: ", e5.getMessage()), e5)));
+        }
+    }
+
+    @Override // p085f9.InterfaceC1766g1
+    public void f(String str) {
+        Y y6 = (Y) this.f39801b;
+        String strConcat = "room quit, errorMsg: ".concat(str);
+        k.e(strConcat, "message");
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][SessionPresenter]", strConcat);
+        Z z = y6.f37140B;
+        Boolean bool = Boolean.FALSE;
+        z.getClass();
+        z.m(null, bool);
+        Zd.h.j(str, Zd.f.f17127d, 26);
+        p179m5.d.X(S.i(y6.f21129c), new M(y6, null, 0));
+    }
+
+    @Override // p085f9.InterfaceC1766g1
+    public C2657f g() {
+        return new C2657f(((Y) this.f39801b).f37259x ? "second_screen" : null);
+    }
+
+    @Override // p001a0.InterfaceC1051p
+    public InterfaceC1059y get(int i7) {
+        return (InterfaceC1059y) this.f39801b;
+    }
+
+    @Override // io.sentry.android.replay.util.e
+    public float h(int i7, int i10) {
+        return ((Layout) this.f39801b).getPrimaryHorizontal(i10);
+    }
+
+    @Override // d3.d
+    public void i() {
+        Log.d("ProfileInstaller", "DIAGNOSTIC_PROFILE_IS_COMPRESSED");
+    }
+
+    @Override // d3.d
+    public void j(int i7, Object obj) {
+        String str;
+        switch (i7) {
+            case 1:
+                str = "RESULT_INSTALL_SUCCESS";
+                break;
+            case 2:
+                str = "RESULT_ALREADY_INSTALLED";
+                break;
+            case 3:
+                str = "RESULT_UNSUPPORTED_ART_VERSION";
+                break;
+            case 4:
+                str = "RESULT_NOT_WRITABLE";
+                break;
+            case 5:
+                str = "RESULT_DESIRED_FORMAT_UNSUPPORTED";
+                break;
+            case 6:
+                str = "RESULT_BASELINE_PROFILE_NOT_FOUND";
+                break;
+            case 7:
+                str = "RESULT_IO_EXCEPTION";
+                break;
+            case 8:
+                str = "RESULT_PARSE_EXCEPTION";
+                break;
+            case 9:
+            default:
+                str = "";
+                break;
+            case 10:
+                str = "RESULT_INSTALL_SKIP_FILE_SUCCESS";
+                break;
+            case 11:
+                str = "RESULT_DELETE_SKIP_FILE_SUCCESS";
+                break;
+        }
+        if (i7 == 6 || i7 == 7 || i7 == 8) {
+            Log.e("ProfileInstaller", str, (Throwable) obj);
+        } else {
+            Log.d("ProfileInstaller", str);
+        }
+        ((ProfileInstallReceiver) this.f39801b).setResultCode(i7);
+    }
+
+    @Override // io.sentry.android.replay.util.e
+    public int k(int i7) {
+        return ((Layout) this.f39801b).getLineBottom(i7);
+    }
+
+    @Override // io.sentry.android.replay.util.e
+    public int l(int i7) {
+        return ((Layout) this.f39801b).getLineStart(i7);
+    }
+
+    @Override // io.sentry.android.replay.util.e
+    public int m() {
+        return ((Layout) this.f39801b).getLineCount();
+    }
+
+    @Override // io.sentry.android.replay.util.e
+    public Integer n() {
+        int i7;
+        Layout layout = (Layout) this.f39801b;
+        if (!(layout.getText() instanceof Spanned)) {
+            return null;
+        }
+        CharSequence text = layout.getText();
+        k.c(text, "null cannot be cast to non-null type android.text.Spanned");
+        ForegroundColorSpan[] foregroundColorSpanArr = (ForegroundColorSpan[]) ((Spanned) text).getSpans(0, layout.getText().length(), ForegroundColorSpan.class);
+        k.d(foregroundColorSpanArr, "spans");
+        int i10 = Integer.MIN_VALUE;
+        Integer numValueOf = null;
+        for (ForegroundColorSpan foregroundColorSpan : foregroundColorSpanArr) {
+            CharSequence text2 = layout.getText();
+            k.c(text2, "null cannot be cast to non-null type android.text.Spanned");
+            int spanStart = ((Spanned) text2).getSpanStart(foregroundColorSpan);
+            CharSequence text3 = layout.getText();
+            k.c(text3, "null cannot be cast to non-null type android.text.Spanned");
+            int spanEnd = ((Spanned) text3).getSpanEnd(foregroundColorSpan);
+            if (spanStart != -1 && spanEnd != -1 && (i7 = spanEnd - spanStart) > i10) {
+                numValueOf = Integer.valueOf(foregroundColorSpan.getForegroundColor());
+                i10 = i7;
+            }
+        }
+        if (numValueOf != null) {
+            return Integer.valueOf(numValueOf.intValue() | (-16777216));
+        }
+        return null;
+    }
+
+    @Override // io.sentry.android.replay.util.e
+    public int o(int i7) {
+        return ((Layout) this.f39801b).getLineVisibleEnd(i7);
+    }
+
+    @Override // G.c
+    public void onSuccess(Object obj) {
+        switch (this.f39800a) {
+            case 2:
+                break;
+            default:
+                List list = (List) obj;
+                list.getClass();
+                ((S1.i) this.f39801b).b(new ArrayList(list));
+                break;
+        }
+    }
+
+    @Override // p085f9.InterfaceC1766g1
+    public void p(ControllerRoomState controllerRoomState) {
+        String str = "room state " + controllerRoomState;
+        k.e(str, "message");
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][SessionPresenter]", str);
+    }
+
+    @Override // If.e
+    public void q(Mf.i iVar, IOException iOException) {
+        ((C1955m) this.f39801b).resumeWith(Y4.b.s(new p008a8.a(AbstractC2552p.d("request failed: ", iOException.getMessage()), iOException)));
+    }
+
+    @Override // io.sentry.android.replay.util.e
+    public int r(int i7) {
+        return ((Layout) this.f39801b).getEllipsisCount(i7);
+    }
+
+    public void s(String str, boolean z) {
+        F.h.z("LinkCheckProxy [mConfigInfoListener][callBack]  mOnceList=" + ((p167l8.a) this.f39801b).f40817d.toString());
+        if (!((p167l8.a) this.f39801b).f40817d.contains(str)) {
+            ((p167l8.a) this.f39801b).f40817d.add(str);
+        }
+        if (z) {
+            F.h.z("LinkCheckProxy [mConfigInfoListener][callBack]  cycle=" + z + ", extra=" + str);
+            p167l8.a aVar = (p167l8.a) this.f39801b;
+            aVar.f40814a = z;
+            if (aVar.f40816c.contains(str)) {
+                return;
+            }
+            ((p167l8.a) this.f39801b).f40816c.add(str);
+        }
+    }
+
+    public void t(p281t8.a aVar) {
+        F.h.H("NetLag onFinish");
+        p197n8.f fVar = (p197n8.f) this.f39801b;
+        ((p197n8.d) fVar.f42508f).onFinish((JSONObject) aVar.f45643c);
+        StringBuilder sb2 = new StringBuilder("NetLag left:");
+        AtomicInteger atomicInteger = (AtomicInteger) fVar.f42506d;
+        sb2.append(atomicInteger.get());
+        F.h.H(sb2.toString());
+        if (atomicInteger.get() == 0) {
+            F.h.H("NetLag stop network check");
+            Timer timer = (Timer) fVar.f42507e;
+            if (timer != null) {
+                timer.cancel();
+                fVar.f42507e = null;
+            }
+            ((AtomicBoolean) fVar.f42504b).set(false);
+            fVar.b();
+        }
+        fVar.c(aVar);
+    }
+
+    @Override // p305v2.InterfaceC2643q
+    public r0 u(View view, r0 r0Var) {
+        k.e(view, "view");
+        BlinkActivity blinkActivity = (BlinkActivity) this.f39801b;
+        if (blinkActivity.K()) {
+            p055da.o.b(view, r0Var);
+        }
+        if (blinkActivity.J()) {
+            p055da.o.a(view, r0Var);
+        }
+        return r0Var;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:83:0x0149  */
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r30v0, types: [java.util.List] */
+    /* JADX WARN: Type inference failed for: r3v5, types: [Be.t] */
+    /* JADX WARN: Type inference failed for: r3v6 */
+    /* JADX WARN: Type inference failed for: r3v7, types: [java.util.List] */
+    /* JADX WARN: Type inference failed for: r3v9, types: [java.util.ArrayList] */
+    @Override // p085f9.InterfaceC1766g1
+    public W0 v(W0 w4) {
+        Object next;
+        EnumC1631y2 enumC1631y2;
+        E7 e8;
+        C1564q6 c1564q6;
+        ?? M10;
+        Y y6 = (Y) this.f39801b;
+        boolean z = y6.f37217g;
+        String str = y6.f37211e;
+        boolean z2 = y6.f37259x;
+        p042ca.h hVarF = (p042ca.h) y6.f37219g2.f40419a.getValue();
+        if (hVarF == null) {
+            hVarF = p140ja.q.f(false);
+        }
+        int i7 = hVarF.f21805b;
+        int i10 = hVarF.f21804a;
+        Wc.j jVar = y6.f37177R1;
+        if (jVar == null) {
+            if (!z2) {
+                q qVar = p140ja.i.f39822a;
+            }
+            jVar = null;
+        }
+        int i11 = (k.a(str, "cast_screen") || k.a(str, "android") || z) ? 60 : 30;
+        q qVar2 = p140ja.q.f39844a;
+        int iMin = Math.min(i11, p140ja.q.d());
+        n nVarB = y6.B();
+        Y0 y10 = (nVarB == null || (nVarB.f48427a instanceof p243qc.f)) ? Y0.ControlConnectType_Normal : Y0.ControlConnectType_Assistance;
+        Iterator it = p143je.c.N(30, 60, 90, 144).iterator();
+        if (it.hasNext()) {
+            next = it.next();
+            if (it.hasNext()) {
+                int iAbs = Math.abs(((Number) next).intValue() - iMin);
+                do {
+                    Object next2 = it.next();
+                    int iAbs2 = Math.abs(((Number) next2).intValue() - iMin);
+                    if (iAbs > iAbs2) {
+                        iAbs = iAbs2;
+                        next = next2;
+                    }
+                } while (it.hasNext());
+            }
+        } else {
+            next = null;
+        }
+        Integer num = (Integer) next;
+        if (num != null && num.intValue() == 30) {
+            enumC1631y2 = EnumC1631y2.FPS_30;
+        } else if (num != null && num.intValue() == 60) {
+            enumC1631y2 = EnumC1631y2.FPS_60;
+        } else if (num != null && num.intValue() == 90) {
+            enumC1631y2 = EnumC1631y2.FPS_90;
+        } else {
+            enumC1631y2 = (num != null && num.intValue() == 144) ? EnumC1631y2.FPS_144 : EnumC1631y2.FPS_60;
+        }
+        EnumC1631y2 enumC1631y3 = enumC1631y2;
+        if (k.a(str, "cast_screen")) {
+            e8 = E7.VideoQuality_Auto;
+        } else if (k.a(str, "android")) {
+            e8 = E7.VideoQuality_HD;
+        } else {
+            e8 = z ? E7.VideoQuality_Auto : E7.VideoQuality_General;
+        }
+        E7 e10 = e8;
+        boolean zX = y6.X();
+        C1564q6 c1564q7 = new C1564q6(i10, i7);
+        p057dc.N nW = jVar != null ? p279t5.a.w(jVar) : p057dc.N.ChooseType_DEFAULT;
+        if (jVar != null) {
+            int i12 = jVar.f14512a;
+            Wc.k kVar = Wc.k.f14517a;
+            if (i12 != 1) {
+                jVar = null;
+            }
+            if (jVar != null) {
+                c1564q6 = new C1564q6(jVar.f14513b, jVar.f14514c);
+            } else {
+                c1564q6 = null;
+            }
+        } else {
+            c1564q6 = null;
+        }
+        p057dc.B b4 = new p057dc.B(enumC1631y3, e10, zX, nW, c1564q7, c1564q6, iMin, 3008);
+        V0 v5 = z2 ? V0.CT_SECOND_SCREEN : V0.CT_DESKTOP;
+        int i13 = z2 ? 0 : -1;
+        EnumC1546o6 enumC1546o6 = U3.f.G(y6.D(), p155kc.a.f40344S) ? ((Boolean) y6.k.f37085n.f40419a.getValue()).booleanValue() ? EnumC1546o6.SO_LANDSCAPE : EnumC1546o6.SO_PORTRAIT : EnumC1546o6.SO_UNSPECIFIED;
+        CaptureChangeNotify captureChangeNotify = (CaptureChangeNotify) y6.f37212e1.f40419a.getValue();
+        if ((captureChangeNotify != null ? captureChangeNotify.f28724c : null) != EnumC1521m.CT_WINDOW) {
+            p155kc.f fVarD = y6.D();
+            if ((fVarD == null || !fVarD.b()) && !z2) {
+                M10 = p143je.c.M(new O7(i10, i7));
+            } else {
+                q qVar3 = p140ja.q.f39844a;
+                ArrayList<p042ca.h> arrayListY0 = m.Y0(p140ja.q.a());
+                r.m0(arrayListY0, new p113h9.I(hVarF, 0));
+                arrayListY0.add(0, hVarF);
+                M10 = new ArrayList(Be.n.h0(arrayListY0, 10));
+                for (p042ca.h hVar : arrayListY0) {
+                    M10.add(new O7(hVar.f21804a, hVar.f21805b));
+                }
+            }
+        } else {
+            M10 = t.f2604a;
+        }
+        return W0.c(w4, v5, i13, b4, null, M10, y10, null, 0L, enumC1546o6, 48600);
+    }
+
+    public void w() {
+        ArrayList<String> arrayListY = y();
+        StringBuilder sb2 = new StringBuilder("QosStatus [cleanTimeOutIps] 排查过期ip前，结果 ");
+        JSONObject jSONObject = (JSONObject) this.f39801b;
+        sb2.append(jSONObject.toString());
+        F.h.z(sb2.toString());
+        for (String str : arrayListY) {
+            long j = -1;
+            if (TextUtils.isEmpty(str)) {
+                F.h.I("QosStatus [getValidity] param error");
+            } else if (jSONObject.has(str)) {
+                try {
+                    JSONObject jSONObject2 = jSONObject.getJSONObject(str);
+                    if (jSONObject2 != null && jSONObject2.has("validity")) {
+                        j = jSONObject2.getLong("validity");
+                    }
+                } catch (JSONException e5) {
+                    F.h.I("QosStatus [getValidity] JSONException=" + e5);
+                }
+            } else {
+                F.h.I("QosStatus [getValidity] mResult 不包含 " + str);
+            }
+            long jCurrentTimeMillis = System.currentTimeMillis();
+            StringBuilder sbN = H.b.n(j, "QosStatus [cleanTimeOutIps] validity=", ", currentTimeMillis=");
+            sbN.append(jCurrentTimeMillis);
+            F.h.z(sbN.toString());
+            if (j < jCurrentTimeMillis) {
+                F.h.z("QosStatus [cleanTimeOutIps] 移除过期ip =  " + str);
+                jSONObject.remove(str);
+            }
+        }
+        F.h.z("QosStatus [cleanTimeOutIps] 排查过期ip后，结果 " + jSONObject.toString());
+    }
+
+    public Object x(Af.g gVar, s sVar) {
+        k.e(gVar, "descriptor");
+        Map map = (Map) ((ConcurrentHashMap) this.f39801b).get(gVar);
+        Object obj = map != null ? map.get(sVar) : null;
+        if (obj == null) {
+            return null;
+        }
+        return obj;
+    }
+
+    public ArrayList y() {
+        ArrayList arrayList = new ArrayList();
+        StringBuilder sb2 = new StringBuilder("QosStatus [getAllIp] mResult ");
+        JSONObject jSONObject = (JSONObject) this.f39801b;
+        sb2.append(jSONObject.toString());
+        F.h.z(sb2.toString());
+        Iterator<String> itKeys = jSONObject.keys();
+        while (itKeys.hasNext()) {
+            arrayList.add(itKeys.next());
+        }
+        F.h.z("QosStatus [getAllIp] result " + arrayList);
+        return arrayList;
+    }
+
+    public long z() {
+        return ((RandomAccessFile) ((U7.e) this.f39801b).f13835a).length();
+    }
+
+    public /* synthetic */ c(int i7, boolean z) {
+        this.f39800a = i7;
+    }
+
+    public c(String str) {
+        this.f39800a = 28;
+        k.e(str, "filePath");
+        k.e(str, "filePath");
+        U7.e eVar = new U7.e();
+        eVar.f13835a = new RandomAccessFile(str, "r");
+        this.f39801b = eVar;
+    }
+
+    public c(F.i iVar) {
+        this.f39800a = 29;
+        this.f39801b = new AtomicInteger(0);
+    }
+
+    public c(int i7) {
+        this.f39800a = i7;
+        switch (i7) {
+            case 5:
+                this.f39801b = new ConcurrentHashMap(16);
+                break;
+            case 10:
+                this.f39801b = F.h.p(Looper.getMainLooper());
+                break;
+            case 13:
+                this.f39801b = new LinkedHashMap(0, 0.75f, true);
+                break;
+            case 15:
+                this.f39801b = new AtomicReference(null);
+                break;
+            default:
+                this.f39801b = new w5.a(this);
+                break;
+        }
+    }
+
+    public c(EditText editText) {
+        this.f39800a = 8;
+        p037c5.a aVar = new p037c5.a();
+        aVar.f21647a = editText;
+        J2.i iVar = new J2.i(editText);
+        aVar.f21648b = iVar;
+        editText.addTextChangedListener(iVar);
+        if (J2.a.f8153b == null) {
+            synchronized (J2.a.f8152a) {
+                try {
+                    if (J2.a.f8153b == null) {
+                        J2.a aVar2 = new J2.a();
+                        try {
+                            J2.a.f8154c = Class.forName("android.text.DynamicLayout$ChangeWatcher", false, J2.a.class.getClassLoader());
+                        } catch (Throwable unused) {
+                        }
+                        J2.a.f8153b = aVar2;
+                    }
+                } catch (Throwable th) {
+                    throw th;
+                }
+            }
+        }
+        editText.setEditableFactory(J2.a.f8153b);
+        this.f39801b = aVar;
     }
 }

@@ -1,410 +1,360 @@
 package U3;
 
-import B.C0110d;
-import H2.w;
-import H2.z;
-import M3.J;
-import N9.C0645v;
+import A0.AbstractC0055b;
+import B.C;
 import android.R;
-import android.app.usage.UsageStatsManager;
-import android.content.Context;
-import android.content.SharedPreferences;
 import android.database.Cursor;
-import android.graphics.Typeface;
-import android.os.Build;
+import android.text.TextUtils;
+import android.view.View;
+import androidx.leanback.widget.F0;
+import androidx.lifecycle.S;
+import androidx.lifecycle.Y;
+import androidx.lifecycle.a0;
+import androidx.lifecycle.c0;
+import androidx.lifecycle.d0;
 import androidx.viewpager2.widget.ViewPager2;
 import androidx.work.impl.WorkDatabase_Impl;
-import com.remote.device.service.wol.WolForegroundService;
-import com.tencent.mars.xlog.Log;
 import io.sentry.A1;
 import io.sentry.E2;
-import io.sentry.InterfaceC2066g0;
-import io.sentry.android.core.EnumC2044z;
-import java.io.File;
-import java.nio.ByteBuffer;
-import java.util.Collection;
-import k1.t;
-import k1.x;
-import k1.y;
-import p001a0.AbstractC1033o;
-import p001a0.InterfaceC1034p;
-import p001a0.InterfaceC1042y;
-import p001a0.r0;
-import p204o1.InterfaceC2258y;
-import p306v2.Q;
+import io.sentry.InterfaceC2069g0;
+import io.sentry.android.core.EnumC2047z;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.WeakHashMap;
+import java.util.concurrent.atomic.AtomicBoolean;
+import org.json.JSONArray;
+import org.json.JSONException;
+import org.json.JSONObject;
+import p158kf.I;
+import p158kf.N;
+import p158kf.Z;
+import p305v2.F;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class i implements r0, p301ue.d {
+public final class i implements p140ja.l {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public Object f13259a;
+    public final /* synthetic */ int f13747a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Object f13260b;
+    public Object f13748b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Object f13261c;
+    public Object f13749c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public Object f13262d;
+    public Object f13750d;
 
-    public i(Context context, String str) {
-        this.f13260b = null;
-        this.f13261c = null;
-        this.f13259a = str;
-        this.f13262d = context;
-        if (context != null) {
-            this.f13260b = context.getSharedPreferences(str, 0);
-        }
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public Object f13751e;
+
+    public /* synthetic */ i(Object obj, Object obj2, Object obj3, Object obj4, int i7) {
+        this.f13747a = i7;
+        this.f13748b = obj;
+        this.f13749c = obj2;
+        this.f13750d = obj3;
+        this.f13751e = obj4;
     }
 
-    @Override // p001a0.o0
-    public long a(AbstractC1033o abstractC1033o, AbstractC1033o abstractC1033o2, AbstractC1033o abstractC1033o3) {
-        int iB = abstractC1033o.b();
-        long jMax = 0;
-        for (int i10 = 0; i10 < iB; i10++) {
-            jMax = Math.max(jMax, ((InterfaceC1034p) this.f13259a).get(i10).b(abstractC1033o.a(i10), abstractC1033o2.a(i10), abstractC1033o3.a(i10)));
-        }
-        return jMax;
+    @Override // p140ja.l
+    public void a(View view, Pe.d dVar) {
+        Qe.k.e(view, "view");
+        C c10 = new C(24, new Qd.a(8, this, dVar));
+        WeakHashMap weakHashMap = O.f47660a;
+        F.m(view, c10);
     }
 
-    @Override // p301ue.d
-    public void c(float f10, long j) {
-        this.f13259a = Long.valueOf(j);
-        ((C0645v) this.f13260b).invoke(Float.valueOf(f10), Long.valueOf(j));
+    @Override // p140ja.l
+    public I b() {
+        return (I) this.f13749c;
     }
 
-    @Override // p301ue.d
-    public boolean d(File file) {
-        ((C0645v) this.f13260b).invoke(Float.valueOf(1.0f), (Long) this.f13259a);
-        ((gg.d) this.f13261c).invoke();
-        return true;
+    @Override // p140ja.l
+    public I c() {
+        return (I) this.f13751e;
     }
 
-    @Override // p001a0.o0
-    public AbstractC1033o e(long j, AbstractC1033o abstractC1033o, AbstractC1033o abstractC1033o2, AbstractC1033o abstractC1033o3) {
-        if (((AbstractC1033o) this.f13261c) == null) {
-            this.f13261c = abstractC1033o3.c();
-        }
-        AbstractC1033o abstractC1033o4 = (AbstractC1033o) this.f13261c;
-        if (abstractC1033o4 == null) {
-            Oe.k.k("velocityVector");
-            throw null;
-        }
-        int iB = abstractC1033o4.b();
-        for (int i10 = 0; i10 < iB; i10++) {
-            AbstractC1033o abstractC1033o5 = (AbstractC1033o) this.f13261c;
-            if (abstractC1033o5 == null) {
-                Oe.k.k("velocityVector");
-                throw null;
-            }
-            abstractC1033o5.e(i10, ((InterfaceC1034p) this.f13259a).get(i10).c(abstractC1033o.a(i10), abstractC1033o2.a(i10), abstractC1033o3.a(i10), j));
-        }
-        AbstractC1033o abstractC1033o6 = (AbstractC1033o) this.f13261c;
-        if (abstractC1033o6 != null) {
-            return abstractC1033o6;
-        }
-        Oe.k.k("velocityVector");
-        throw null;
+    @Override // p140ja.l
+    public void d(View view) {
+        Qe.k.e(view, "view");
+        WeakHashMap weakHashMap = O.f47660a;
+        F.m(view, null);
     }
 
-    public String f(String str) {
-        SharedPreferences sharedPreferences = (SharedPreferences) this.f13260b;
-        if (sharedPreferences != null) {
-            String string = sharedPreferences.getString(str, "");
-            if (!p5.b.b(string)) {
-                return string;
-            }
-        }
-        return "";
-    }
-
-    public void g() {
-        Context context;
-        System.currentTimeMillis();
-        SharedPreferences.Editor editor = (SharedPreferences.Editor) this.f13261c;
-        if (editor != null) {
-            editor.commit();
-        }
-        if (((SharedPreferences) this.f13260b) == null || (context = (Context) this.f13262d) == null) {
-            return;
-        }
-        this.f13260b = context.getSharedPreferences((String) this.f13259a, 0);
-    }
-
-    public void h(String str) {
-        SharedPreferences sharedPreferences;
-        if (p5.b.b(str) || str.equals("t")) {
-            return;
-        }
-        if (((SharedPreferences.Editor) this.f13261c) == null && (sharedPreferences = (SharedPreferences) this.f13260b) != null) {
-            this.f13261c = sharedPreferences.edit();
-        }
-        SharedPreferences.Editor editor = (SharedPreferences.Editor) this.f13261c;
-        if (editor != null) {
-            editor.remove(str);
-        }
-    }
-
-    /* JADX WARN: Type inference failed for: r1v0, types: [java.lang.Object, java.util.List] */
-    public void i(k1.k kVar, boolean z) {
-        y yVar = (y) this.f13262d;
-        ?? r4 = kVar.f40000a;
-        Collection collection = (Collection) r4;
-        int size = collection.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            if (((t) r4.get(i10)).b()) {
-                o(kVar);
-                return;
-            }
-        }
-        InterfaceC2258y interfaceC2258y = (InterfaceC2258y) this.f13259a;
-        if (interfaceC2258y == null) {
-            throw new IllegalStateException("layoutCoordinates not set");
-        }
-        k1.r.g(kVar, interfaceC2258y.Q(0L), new J(13, this, yVar), false);
-        if (((x) this.f13260b) == x.f40042b) {
-            if (z) {
-                int size2 = collection.size();
-                for (int i11 = 0; i11 < size2; i11++) {
-                    ((t) r4.get(i11)).a();
-                }
-            }
-            C0110d c0110d = kVar.f40001b;
-            if (c0110d != null) {
-                c0110d.f1794b = !yVar.f40047d;
-            }
-        }
-    }
-
-    public int j() {
-        if (Build.VERSION.SDK_INT < 28) {
-            return 10;
-        }
-        Object systemService = ((WolForegroundService) this.f13259a).getSystemService("usagestats");
-        Oe.k.c(systemService, "null cannot be cast to non-null type android.app.usage.UsageStatsManager");
-        return ((UsageStatsManager) systemService).getAppStandbyBucket();
-    }
-
-    public g k(j jVar) {
-        Oe.k.e(jVar, "id");
-        String str = jVar.f13263a;
-        int i10 = jVar.f13264b;
-        WorkDatabase_Impl workDatabase_Impl = (WorkDatabase_Impl) this.f13259a;
-        InterfaceC2066g0 interfaceC2066g0F = A1.f();
-        InterfaceC2066g0 interfaceC2066g0W = interfaceC2066g0F != null ? interfaceC2066g0F.w("db.sql.room", "androidx.work.impl.model.SystemIdInfoDao") : null;
-        p093g3.m mVarC = p093g3.m.c(2, "SELECT * FROM SystemIdInfo WHERE work_spec_id=? AND generation=?");
-        mVarC.b(1, str);
-        mVarC.E(2, i10);
+    public g e(j jVar) {
+        Qe.k.e(jVar, "id");
+        String str = jVar.f13752a;
+        int i7 = jVar.f13753b;
+        WorkDatabase_Impl workDatabase_Impl = (WorkDatabase_Impl) this.f13748b;
+        InterfaceC2069g0 interfaceC2069g0F = A1.f();
+        InterfaceC2069g0 interfaceC2069g0W = interfaceC2069g0F != null ? interfaceC2069g0F.w("db.sql.room", "androidx.work.impl.model.SystemIdInfoDao") : null;
+        p094g3.n nVarC = p094g3.n.c(2, "SELECT * FROM SystemIdInfo WHERE work_spec_id=? AND generation=?");
+        nVarC.b(1, str);
+        nVarC.z(2, i7);
         workDatabase_Impl.b();
-        Cursor cursorM = workDatabase_Impl.m(mVarC);
+        Cursor cursorM = workDatabase_Impl.m(nVarC);
         try {
-            return cursorM.moveToFirst() ? new g(cursorM.getString(p056db.a.r(cursorM, "work_spec_id")), cursorM.getInt(p056db.a.r(cursorM, "generation")), cursorM.getInt(p056db.a.r(cursorM, "system_id"))) : null;
+            return cursorM.moveToFirst() ? new g(cursorM.getString(p179m5.d.R(cursorM, "work_spec_id")), cursorM.getInt(p179m5.d.R(cursorM, "generation")), cursorM.getInt(p179m5.d.R(cursorM, "system_id"))) : null;
         } finally {
             cursorM.close();
-            if (interfaceC2066g0W != null) {
-                interfaceC2066g0W.g();
+            if (interfaceC2069g0W != null) {
+                interfaceC2069g0W.g();
             }
-            mVarC.e();
+            nVarC.j();
         }
     }
 
-    @Override // p001a0.o0
-    public AbstractC1033o l(AbstractC1033o abstractC1033o, AbstractC1033o abstractC1033o2, AbstractC1033o abstractC1033o3) {
-        if (((AbstractC1033o) this.f13262d) == null) {
-            this.f13262d = abstractC1033o3.c();
-        }
-        AbstractC1033o abstractC1033o4 = (AbstractC1033o) this.f13262d;
-        if (abstractC1033o4 == null) {
-            Oe.k.k("endVelocityVector");
-            throw null;
-        }
-        int iB = abstractC1033o4.b();
-        for (int i10 = 0; i10 < iB; i10++) {
-            AbstractC1033o abstractC1033o5 = (AbstractC1033o) this.f13262d;
-            if (abstractC1033o5 == null) {
-                Oe.k.k("endVelocityVector");
-                throw null;
+    public Y f(Qe.e eVar, String str) {
+        Y y6;
+        Y yA;
+        Qe.k.e(str, "key");
+        synchronized (((N6.f) this.f13751e)) {
+            try {
+                d0 d0Var = (d0) this.f13748b;
+                d0Var.getClass();
+                y6 = (Y) d0Var.f20468a.get(str);
+                if (eVar.d(y6)) {
+                    Object obj = (a0) this.f13749c;
+                    if (obj instanceof c0) {
+                        Qe.k.b(y6);
+                        ((c0) obj).d(y6);
+                    }
+                    Qe.k.c(y6, "null cannot be cast to non-null type T of androidx.lifecycle.viewmodel.ViewModelProviderImpl.getViewModel");
+                } else {
+                    V2.d dVar = new V2.d((V2.b) this.f13750d);
+                    dVar.f14023a.put(S.f20439e, str);
+                    a0 a0Var = (a0) this.f13749c;
+                    Qe.k.e(a0Var, "factory");
+                    try {
+                        try {
+                            yA = a0Var.c(eVar, dVar);
+                        } catch (AbstractMethodError unused) {
+                            yA = a0Var.b(p179m5.d.S(eVar), dVar);
+                        }
+                    } catch (AbstractMethodError unused2) {
+                        yA = a0Var.a(p179m5.d.S(eVar));
+                    }
+                    y6 = yA;
+                    d0 d0Var2 = (d0) this.f13748b;
+                    d0Var2.getClass();
+                    Qe.k.e(y6, "viewModel");
+                    Y y10 = (Y) d0Var2.f20468a.put(str, y6);
+                    if (y10 != null) {
+                        y10.v();
+                    }
+                }
+            } catch (Throwable th) {
+                throw th;
             }
-            abstractC1033o5.e(i10, ((InterfaceC1034p) this.f13259a).get(i10).d(abstractC1033o.a(i10), abstractC1033o2.a(i10), abstractC1033o3.a(i10)));
         }
-        AbstractC1033o abstractC1033o6 = (AbstractC1033o) this.f13262d;
-        if (abstractC1033o6 != null) {
-            return abstractC1033o6;
-        }
-        Oe.k.k("endVelocityVector");
-        throw null;
+        return y6;
     }
 
-    @Override // p001a0.o0
-    public AbstractC1033o m(long j, AbstractC1033o abstractC1033o, AbstractC1033o abstractC1033o2, AbstractC1033o abstractC1033o3) {
-        if (((AbstractC1033o) this.f13260b) == null) {
-            this.f13260b = abstractC1033o.c();
-        }
-        AbstractC1033o abstractC1033o4 = (AbstractC1033o) this.f13260b;
-        if (abstractC1033o4 == null) {
-            Oe.k.k("valueVector");
-            throw null;
-        }
-        int iB = abstractC1033o4.b();
-        for (int i10 = 0; i10 < iB; i10++) {
-            AbstractC1033o abstractC1033o5 = (AbstractC1033o) this.f13260b;
-            if (abstractC1033o5 == null) {
-                Oe.k.k("valueVector");
-                throw null;
+    public void g(JSONObject jSONObject, j8.c cVar) throws Exception {
+        p197n8.b bVar;
+        this.f13748b = cVar;
+        p197n8.c cVar2 = new p197n8.c();
+        cVar2.f42492c = "";
+        cVar2.f42493d = 10;
+        cVar2.f42494e = 1000;
+        cVar2.f42495f = "#PHAROS#";
+        cVar2.f42496g = 1;
+        cVar2.f42497h = 30;
+        cVar2.f42498i = "0";
+        cVar2.j = "0";
+        cVar2.k = "";
+        this.f13749c = cVar2;
+        cVar2.f42491b = jSONObject.optString("project", "");
+        cVar2.k = jSONObject.optString("methodId", "");
+        cVar2.f42492c = jSONObject.optString("lag_id", "");
+        cVar2.f42493d = jSONObject.optInt("lag_pks", 10);
+        cVar2.f42495f = jSONObject.optString("lag_string");
+        jSONObject.optString("protocol", "udp");
+        cVar2.f42496g = jSONObject.optInt("counter", 1);
+        cVar2.f42497h = jSONObject.optInt("interval", 30);
+        cVar2.f42494e = jSONObject.optInt("lag_timeout", 1) * 1000;
+        F.h.G(jSONObject.optBoolean("logopen", p112h8.g.c().f37036q));
+        cVar2.f42498i = jSONObject.optString("area", "0");
+        cVar2.j = jSONObject.optString("testlog", "0");
+        cVar2.f42490a = new ArrayList();
+        JSONObject jSONObject2 = jSONObject.getJSONObject("server");
+        Iterator<String> itKeys = jSONObject2.keys();
+        while (itKeys.hasNext()) {
+            try {
+                String next = itKeys.next();
+                JSONArray jSONArray = jSONObject2.getJSONArray(next);
+                if (jSONArray != null) {
+                    bVar = new p197n8.b();
+                    if (jSONArray.length() < 2) {
+                        throw new JSONException("ip is illegal");
+                    }
+                    bVar.f42487a = next;
+                    bVar.f42488b = jSONArray.getString(0);
+                    bVar.f42489c = jSONArray.getString(1);
+                } else {
+                    bVar = null;
+                }
+                cVar2.f42490a.add(bVar);
+            } catch (Exception unused) {
             }
-            abstractC1033o5.e(i10, ((InterfaceC1034p) this.f13259a).get(i10).e(abstractC1033o.a(i10), abstractC1033o2.a(i10), abstractC1033o3.a(i10), j));
         }
-        AbstractC1033o abstractC1033o6 = (AbstractC1033o) this.f13260b;
-        if (abstractC1033o6 != null) {
-            return abstractC1033o6;
+        if (TextUtils.isEmpty(cVar2.k) || !"pharosnetlag".equalsIgnoreCase(cVar2.k)) {
+            throw new Exception("Error Parameters: methodId is not equal pharosnetlag. current methodId is :" + cVar2.k);
         }
-        Oe.k.k("valueVector");
-        throw null;
+        if (TextUtils.isEmpty(cVar2.f42491b)) {
+            throw new Exception("Error Parameters: project is null!!!");
+        }
+        if (cVar2.f42490a.isEmpty()) {
+            throw new Exception("Error Parameters: ip is empty!!!");
+        }
+        ((p197n8.c) this.f13749c).f42490a.size();
     }
 
-    public void n(g gVar) {
-        WorkDatabase_Impl workDatabase_Impl = (WorkDatabase_Impl) this.f13259a;
-        InterfaceC2066g0 interfaceC2066g0F = A1.f();
-        InterfaceC2066g0 interfaceC2066g0W = interfaceC2066g0F != null ? interfaceC2066g0F.w("db.sql.room", "androidx.work.impl.model.SystemIdInfoDao") : null;
+    public void h(g gVar) {
+        WorkDatabase_Impl workDatabase_Impl = (WorkDatabase_Impl) this.f13748b;
+        InterfaceC2069g0 interfaceC2069g0F = A1.f();
+        InterfaceC2069g0 interfaceC2069g0W = interfaceC2069g0F != null ? interfaceC2069g0F.w("db.sql.room", "androidx.work.impl.model.SystemIdInfoDao") : null;
         workDatabase_Impl.b();
         workDatabase_Impl.c();
         try {
-            ((b) this.f13260b).x(gVar);
+            ((b) this.f13749c).x(gVar);
             workDatabase_Impl.p();
-            if (interfaceC2066g0W != null) {
-                interfaceC2066g0W.a(E2.OK);
+            if (interfaceC2069g0W != null) {
+                interfaceC2069g0W.a(E2.OK);
             }
         } finally {
             workDatabase_Impl.k();
-            if (interfaceC2066g0W != null) {
-                interfaceC2066g0W.g();
+            if (interfaceC2069g0W != null) {
+                interfaceC2069g0W.g();
             }
         }
     }
 
-    public void o(k1.k kVar) {
-        if (((x) this.f13260b) == x.f40042b) {
-            InterfaceC2258y interfaceC2258y = (InterfaceC2258y) this.f13259a;
-            if (interfaceC2258y == null) {
-                throw new IllegalStateException("layoutCoordinates not set");
-            }
-            k1.r.g(kVar, interfaceC2258y.Q(0L), new Q.d(20, (y) this.f13262d), true);
-        }
-        this.f13260b = x.f40043c;
-    }
-
-    @Override // p301ue.d
-    public void onError(Throwable th) {
-        if (th != null) {
-            Log.e(H.b.h("[", p257rb.a.f44651b, "]"), io.sentry.config.a.s(th));
-        }
-        ((p111ha.r) this.f13262d).e(th);
-    }
-
-    public void p() {
-        int iC;
-        p279t8.b bVar = (p279t8.b) this.f13260b;
-        p182m8.b bVar2 = (p182m8.b) this.f13259a;
-        ViewPager2 viewPager2 = (ViewPager2) this.f13262d;
-        int i10 = R.id.accessibilityActionPageLeft;
-        Q.k(viewPager2, R.id.accessibilityActionPageLeft);
-        Q.h(viewPager2, 0);
-        Q.k(viewPager2, R.id.accessibilityActionPageRight);
-        Q.h(viewPager2, 0);
-        Q.k(viewPager2, R.id.accessibilityActionPageUp);
-        Q.h(viewPager2, 0);
-        Q.k(viewPager2, R.id.accessibilityActionPageDown);
-        Q.h(viewPager2, 0);
-        if (viewPager2.getAdapter() == null || (iC = viewPager2.getAdapter().c()) == 0 || !viewPager2.f20233r) {
+    public void i() {
+        int iA;
+        p281t8.b bVar = (p281t8.b) this.f13749c;
+        p182m8.b bVar2 = (p182m8.b) this.f13748b;
+        ViewPager2 viewPager2 = (ViewPager2) this.f13751e;
+        int i7 = R.id.accessibilityActionPageLeft;
+        O.k(viewPager2, R.id.accessibilityActionPageLeft);
+        O.h(viewPager2, 0);
+        O.k(viewPager2, R.id.accessibilityActionPageRight);
+        O.h(viewPager2, 0);
+        O.k(viewPager2, R.id.accessibilityActionPageUp);
+        O.h(viewPager2, 0);
+        O.k(viewPager2, R.id.accessibilityActionPageDown);
+        O.h(viewPager2, 0);
+        if (viewPager2.getAdapter() == null || (iA = viewPager2.getAdapter().a()) == 0 || !viewPager2.f20784r) {
             return;
         }
         if (viewPager2.getOrientation() != 0) {
-            if (viewPager2.f20221d < iC - 1) {
-                Q.l(viewPager2, new p319w2.e(R.id.accessibilityActionPageDown, (String) null), bVar2);
+            if (viewPager2.f20772d < iA - 1) {
+                O.l(viewPager2, new p318w2.e(R.id.accessibilityActionPageDown, (String) null), bVar2);
             }
-            if (viewPager2.f20221d > 0) {
-                Q.l(viewPager2, new p319w2.e(R.id.accessibilityActionPageUp, (String) null), bVar);
+            if (viewPager2.f20772d > 0) {
+                O.l(viewPager2, new p318w2.e(R.id.accessibilityActionPageUp, (String) null), bVar);
                 return;
             }
             return;
         }
-        boolean z = viewPager2.f20224g.f35247b.getLayoutDirection() == 1;
-        int i11 = z ? 16908360 : 16908361;
+        boolean z = viewPager2.f20775g.f34303b.getLayoutDirection() == 1;
+        int i10 = z ? 16908360 : 16908361;
         if (z) {
-            i10 = 16908361;
+            i7 = 16908361;
         }
-        if (viewPager2.f20221d < iC - 1) {
-            Q.l(viewPager2, new p319w2.e(i11, (String) null), bVar2);
+        if (viewPager2.f20772d < iA - 1) {
+            O.l(viewPager2, new p318w2.e(i10, (String) null), bVar2);
         }
-        if (viewPager2.f20221d > 0) {
-            Q.l(viewPager2, new p319w2.e(i10, (String) null), bVar);
-        }
-    }
-
-    public i(Typeface typeface, I2.b bVar) {
-        int i10;
-        int i11;
-        int i12;
-        int i13;
-        this.f13262d = typeface;
-        this.f13259a = bVar;
-        this.f13261c = new w(1024);
-        int iA = bVar.a(6);
-        if (iA != 0) {
-            int i14 = iA + bVar.f1536a;
-            i10 = ((ByteBuffer) bVar.f1539d).getInt(((ByteBuffer) bVar.f1539d).getInt(i14) + i14);
-        } else {
-            i10 = 0;
-        }
-        this.f13260b = new char[i10 * 2];
-        int iA2 = bVar.a(6);
-        if (iA2 != 0) {
-            int i15 = iA2 + bVar.f1536a;
-            i11 = ((ByteBuffer) bVar.f1539d).getInt(((ByteBuffer) bVar.f1539d).getInt(i15) + i15);
-        } else {
-            i11 = 0;
-        }
-        for (int i16 = 0; i16 < i11; i16++) {
-            z zVar = new z(this, i16);
-            I2.a aVarB = zVar.b();
-            int iA3 = aVarB.a(4);
-            Character.toChars(iA3 != 0 ? ((ByteBuffer) aVarB.f1539d).getInt(iA3 + aVarB.f1536a) : 0, (char[]) this.f13260b, i16 * 2);
-            I2.a aVarB2 = zVar.b();
-            int iA4 = aVarB2.a(16);
-            if (iA4 != 0) {
-                int i17 = iA4 + aVarB2.f1536a;
-                i12 = ((ByteBuffer) aVarB2.f1539d).getInt(((ByteBuffer) aVarB2.f1539d).getInt(i17) + i17);
-            } else {
-                i12 = 0;
-            }
-            p059de.e.f("invalid metadata codepoint length", i12 > 0);
-            w wVar = (w) this.f13261c;
-            I2.a aVarB3 = zVar.b();
-            int iA5 = aVarB3.a(16);
-            if (iA5 != 0) {
-                int i18 = iA5 + aVarB3.f1536a;
-                i13 = ((ByteBuffer) aVarB3.f1539d).getInt(((ByteBuffer) aVarB3.f1539d).getInt(i18) + i18);
-            } else {
-                i13 = 0;
-            }
-            wVar.a(zVar, 0, i13 - 1);
+        if (viewPager2.f20772d > 0) {
+            O.l(viewPager2, new p318w2.e(i7, (String) null), bVar);
         }
     }
 
-    public i(EnumC2044z enumC2044z) {
-        this.f13259a = enumC2044z;
-        this.f13260b = null;
-        this.f13261c = null;
-        this.f13262d = null;
+    @Override // p140ja.l
+    public void reset() {
+        AbstractC0055b.r(0, (Z) this.f13748b, null);
+        Z z = (Z) this.f13750d;
+        Boolean bool = Boolean.FALSE;
+        z.getClass();
+        z.m(null, bool);
     }
 
-    public i(InterfaceC1034p interfaceC1034p) {
-        this.f13259a = interfaceC1034p;
+    public String toString() {
+        switch (this.f13747a) {
+            case 5:
+                return "horizontal=" + ((F0) this.f13749c) + "; vertical=" + ((F0) this.f13748b);
+            default:
+                return super.toString();
+        }
     }
 
-    public i(InterfaceC1042y interfaceC1042y) {
-        this(new p182m8.b(17, interfaceC1042y));
+    public i(int i7) {
+        this.f13747a = i7;
+        switch (i7) {
+            case 5:
+                F0 f10 = new F0();
+                this.f13748b = f10;
+                F0 f11 = new F0();
+                this.f13749c = f11;
+                this.f13750d = f11;
+                this.f13751e = f10;
+                break;
+            case 7:
+                Z zC = N.c(0);
+                this.f13748b = zC;
+                this.f13749c = new I(zC);
+                Z zC2 = N.c(Boolean.FALSE);
+                this.f13750d = zC2;
+                this.f13751e = new I(zC2);
+                break;
+            case 8:
+                this.f13751e = new AtomicBoolean(false);
+                break;
+        }
+    }
+
+    public i(WorkDatabase_Impl workDatabase_Impl) {
+        this.f13747a = 0;
+        this.f13748b = workDatabase_Impl;
+        this.f13749c = new b(workDatabase_Impl, 2);
+        this.f13750d = new h(workDatabase_Impl, 0);
+        this.f13751e = new h(workDatabase_Impl, 1);
+    }
+
+    public i(d0 d0Var, a0 a0Var, V2.b bVar) {
+        this.f13747a = 4;
+        Qe.k.e(d0Var, "store");
+        Qe.k.e(a0Var, "factory");
+        Qe.k.e(bVar, "defaultExtras");
+        this.f13748b = d0Var;
+        this.f13749c = a0Var;
+        this.f13750d = bVar;
+        this.f13751e = new N6.f(11);
+    }
+
+    public i(EnumC2047z enumC2047z) {
+        this.f13747a = 6;
+        this.f13748b = enumC2047z;
+        this.f13749c = null;
+        this.f13750d = null;
+        this.f13751e = null;
+    }
+
+    public i(EnumC2047z enumC2047z, byte[] bArr) {
+        this.f13747a = 6;
+        this.f13748b = enumC2047z;
+        this.f13749c = bArr;
+        this.f13750d = null;
+        this.f13751e = null;
+    }
+
+    public i(ViewPager2 viewPager2) {
+        int i7 = 1;
+        this.f13747a = 1;
+        this.f13751e = viewPager2;
+        this.f13748b = new p182m8.b(i7, this);
+        this.f13749c = new p281t8.b(i7, this);
     }
 }

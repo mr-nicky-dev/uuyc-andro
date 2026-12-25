@@ -1,33 +1,28 @@
 package p009a9;
 
-import A0.AbstractC0055b;
-import H.b;
+import Qe.k;
+import Qf.l;
+import p325wb.EnumC2694s;
+import p325wb.F;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class x {
-
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final boolean f17315a;
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final boolean f17316b;
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final boolean f17317c;
+public final class x extends l {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final boolean f17318d;
+    public final F f17807d;
 
-    public x(boolean z, int i10) {
-        z = (i10 & 1) != 0 ? false : z;
-        boolean z2 = (i10 & 2) != 0;
-        boolean z10 = (i10 & 4) == 0;
-        boolean z11 = (i10 & 8) != 0;
-        this.f17315a = z;
-        this.f17316b = z2;
-        this.f17317c = z10;
-        this.f17318d = z11;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final Object f17808e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final EnumC2694s f17809f;
+
+    public x(F f10, Object obj, EnumC2694s enumC2694s) {
+        k.e(enumC2694s, "grant");
+        this.f17807d = f10;
+        this.f17808e = obj;
+        this.f17809f = enumC2694s;
     }
 
     public final boolean equals(Object obj) {
@@ -38,19 +33,26 @@ public final class x {
             return false;
         }
         x xVar = (x) obj;
-        return this.f17315a == xVar.f17315a && this.f17316b == xVar.f17316b && this.f17317c == xVar.f17317c && this.f17318d == xVar.f17318d;
+        return this.f17807d == xVar.f17807d && k.a(this.f17808e, xVar.f17808e) && this.f17809f == xVar.f17809f;
     }
 
     public final int hashCode() {
-        return Boolean.hashCode(this.f17318d) + AbstractC0055b.e(AbstractC0055b.e(Boolean.hashCode(this.f17315a) * 31, 31, this.f17316b), 31, this.f17317c);
+        int iHashCode = this.f17807d.hashCode() * 31;
+        Object obj = this.f17808e;
+        return this.f17809f.hashCode() + ((iHashCode + (obj == null ? 0 : obj.hashCode())) * 31);
+    }
+
+    @Override // Qf.l
+    public final F l() {
+        return this.f17807d;
+    }
+
+    @Override // Qf.l
+    public final Object m() {
+        return this.f17808e;
     }
 
     public final String toString() {
-        StringBuilder sbQ = b.q("PrivilegeStatusRequest(isCloudPc=", ", allowTrial=", ", fastPurchase=", this.f17315a, this.f17316b);
-        sbQ.append(this.f17317c);
-        sbQ.append(", showTrialSuccess=");
-        sbQ.append(this.f17318d);
-        sbQ.append(")");
-        return sbQ.toString();
+        return "Passed(key=" + this.f17807d + ", level=" + this.f17808e + ", grant=" + this.f17809f + ")";
     }
 }

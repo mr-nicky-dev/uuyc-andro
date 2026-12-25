@@ -1,6 +1,6 @@
 .class public Landroidx/recyclerview/widget/LinearLayoutManager;
 .super Lf3/L;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lf3/W;
@@ -613,7 +613,7 @@
     return-void
 .end method
 
-.method public U0(Lf3/X;Lf3/x;LC0/v;)V
+.method public U0(Lf3/X;Lf3/x;LC0/x;)V
     .locals 1
 
     .line 1
@@ -652,7 +652,7 @@
     move-result p1
 
     .line 18
-    invoke-virtual {p3, v0, p1}, LC0/v;->a(II)V
+    invoke-virtual {p3, v0, p1}, LC0/x;->a(II)V
 
     .line 19
     .line 20
@@ -727,7 +727,7 @@
     move-object v0, p1
 
     .line 30
-    invoke-static/range {v0 .. v5}, Lf3/o;->i(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;Z)I
+    invoke-static/range {v0 .. v5}, Lf3/o;->j(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;Z)I
 
     .line 31
     .line 32
@@ -808,7 +808,7 @@
     move-object v0, p1
 
     .line 32
-    invoke-static/range {v0 .. v6}, Lf3/o;->j(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;ZZ)I
+    invoke-static/range {v0 .. v6}, Lf3/o;->k(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;ZZ)I
 
     .line 33
     .line 34
@@ -885,7 +885,7 @@
     move-object v0, p1
 
     .line 30
-    invoke-static/range {v0 .. v5}, Lf3/o;->k(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;Z)I
+    invoke-static/range {v0 .. v5}, Lf3/o;->l(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;Z)I
 
     .line 31
     .line 32
@@ -1980,7 +1980,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {p1}, Lf3/D;->c()I
+    invoke-virtual {p1}, Lf3/D;->a()I
 
     .line 11
     .line 12
@@ -2241,11 +2241,11 @@
 
     .line 39
     .line 40
-    iget-object v2, p0, Lf3/L;->c:LU3/e;
+    iget-object v2, p0, Lf3/L;->c:LU3/c;
 
     .line 41
     .line 42
-    invoke-virtual {v2, p1, p2, v0, v1}, LU3/e;->l(IIII)Landroid/view/View;
+    invoke-virtual {v2, p1, p2, v0, v1}, LU3/c;->s(IIII)Landroid/view/View;
 
     .line 43
     .line 44
@@ -2257,11 +2257,11 @@
 
     .line 47
     :cond_2
-    iget-object v2, p0, Lf3/L;->d:LU3/e;
+    iget-object v2, p0, Lf3/L;->d:LU3/c;
 
     .line 48
     .line 49
-    invoke-virtual {v2, p1, p2, v0, v1}, LU3/e;->l(IIII)Landroid/view/View;
+    invoke-virtual {v2, p1, p2, v0, v1}, LU3/c;->s(IIII)Landroid/view/View;
 
     .line 50
     .line 51
@@ -2333,11 +2333,11 @@
 
     .line 19
     .line 20
-    iget-object p4, p0, Lf3/L;->c:LU3/e;
+    iget-object p4, p0, Lf3/L;->c:LU3/c;
 
     .line 21
     .line 22
-    invoke-virtual {p4, p1, p2, p3, v0}, LU3/e;->l(IIII)Landroid/view/View;
+    invoke-virtual {p4, p1, p2, p3, v0}, LU3/c;->s(IIII)Landroid/view/View;
 
     .line 23
     .line 24
@@ -2349,11 +2349,11 @@
 
     .line 27
     :cond_2
-    iget-object p4, p0, Lf3/L;->d:LU3/e;
+    iget-object p4, p0, Lf3/L;->d:LU3/c;
 
     .line 28
     .line 29
-    invoke-virtual {p4, p1, p2, p3, v0}, LU3/e;->l(IIII)Landroid/view/View;
+    invoke-virtual {p4, p1, p2, p3, v0}, LU3/c;->s(IIII)Landroid/view/View;
 
     .line 30
     .line 31
@@ -2682,7 +2682,7 @@
     return-object v11
 .end method
 
-.method public final i(IILf3/X;LC0/v;)V
+.method public final i(IILf3/X;LC0/x;)V
     .locals 1
 
     .line 1
@@ -2762,7 +2762,7 @@
 
     .line 33
     .line 34
-    invoke-virtual {p0, p3, p1, p4}, Landroidx/recyclerview/widget/LinearLayoutManager;->U0(Lf3/X;Lf3/x;LC0/v;)V
+    invoke-virtual {p0, p3, p1, p4}, Landroidx/recyclerview/widget/LinearLayoutManager;->U0(Lf3/X;Lf3/x;LC0/x;)V
 
     .line 35
     .line 36
@@ -2861,7 +2861,7 @@
     return p1
 .end method
 
-.method public final j(ILC0/v;)V
+.method public final j(ILC0/x;)V
     .locals 5
 
     .line 1
@@ -2961,7 +2961,7 @@
 
     .line 41
     .line 42
-    invoke-virtual {p2, v3, v2}, LC0/v;->a(II)V
+    invoke-virtual {p2, v3, v2}, LC0/x;->a(II)V
 
     .line 43
     .line 44
@@ -3369,11 +3369,11 @@
 
     .line 57
     .line 58
-    iget-object v7, v0, Lf3/L;->a:LGf/l;
+    iget-object v7, v0, Lf3/L;->a:LIf/l;
 
     .line 59
     .line 60
-    iget-object v7, v7, LGf/l;->e:Ljava/lang/Object;
+    iget-object v7, v7, LIf/l;->e:Ljava/lang/Object;
 
     .line 61
     .line 62
@@ -4135,11 +4135,11 @@
 
     .line 415
     .line 416
-    iget-object v8, v0, Lf3/L;->a:LGf/l;
+    iget-object v8, v0, Lf3/L;->a:LIf/l;
 
     .line 417
     .line 418
-    iget-object v8, v8, LGf/l;->e:Ljava/lang/Object;
+    iget-object v8, v8, LIf/l;->e:Ljava/lang/Object;
 
     .line 419
     .line 420

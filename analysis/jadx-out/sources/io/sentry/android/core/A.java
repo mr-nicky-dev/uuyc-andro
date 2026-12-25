@@ -1,118 +1,118 @@
 package io.sentry.android.core;
 
-import Z.C0992o;
+import Z.C0959o;
 import android.content.res.Configuration;
-import io.sentry.C2057e;
+import io.sentry.C2060e;
 import io.sentry.U1;
 import io.sentry.o2;
-import io.sentry.protocol.EnumC2106e;
+import io.sentry.protocol.EnumC2109e;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final /* synthetic */ class A implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f37985a = 0;
+    public final /* synthetic */ int f38277a = 0;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ long f37986b;
+    public final /* synthetic */ long f38278b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ Object f37987c;
+    public final /* synthetic */ Object f38279c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ Object f37988d;
+    public final /* synthetic */ Object f38280d;
 
     public /* synthetic */ A(AppComponentsBreadcrumbsIntegration appComponentsBreadcrumbsIntegration, long j, Configuration configuration) {
-        this.f37987c = appComponentsBreadcrumbsIntegration;
-        this.f37986b = j;
-        this.f37988d = configuration;
+        this.f38279c = appComponentsBreadcrumbsIntegration;
+        this.f38278b = j;
+        this.f38280d = configuration;
     }
 
     @Override // java.lang.Runnable
     public final void run() throws IOException {
         String str;
-        switch (this.f37985a) {
+        switch (this.f38277a) {
             case 0:
-                AppComponentsBreadcrumbsIntegration appComponentsBreadcrumbsIntegration = (AppComponentsBreadcrumbsIntegration) this.f37987c;
-                Configuration configuration = (Configuration) this.f37988d;
-                if (appComponentsBreadcrumbsIntegration.f38022b != null) {
-                    int i10 = appComponentsBreadcrumbsIntegration.f38021a.getResources().getConfiguration().orientation;
-                    EnumC2106e enumC2106e = i10 != 1 ? i10 != 2 ? null : EnumC2106e.LANDSCAPE : EnumC2106e.PORTRAIT;
-                    String lowerCase = enumC2106e != null ? enumC2106e.name().toLowerCase(Locale.ROOT) : "undefined";
-                    C2057e c2057e = new C2057e(this.f37986b);
-                    c2057e.f38714e = "navigation";
-                    c2057e.f38716g = "device.orientation";
-                    c2057e.b(lowerCase, "position");
-                    c2057e.f38718i = U1.INFO;
+                AppComponentsBreadcrumbsIntegration appComponentsBreadcrumbsIntegration = (AppComponentsBreadcrumbsIntegration) this.f38279c;
+                Configuration configuration = (Configuration) this.f38280d;
+                if (appComponentsBreadcrumbsIntegration.f38314b != null) {
+                    int i7 = appComponentsBreadcrumbsIntegration.f38313a.getResources().getConfiguration().orientation;
+                    EnumC2109e enumC2109e = i7 != 1 ? i7 != 2 ? null : EnumC2109e.LANDSCAPE : EnumC2109e.PORTRAIT;
+                    String lowerCase = enumC2109e != null ? enumC2109e.name().toLowerCase(Locale.ROOT) : "undefined";
+                    C2060e c2060e = new C2060e(this.f38278b);
+                    c2060e.f39005e = "navigation";
+                    c2060e.f39007g = "device.orientation";
+                    c2060e.b(lowerCase, "position");
+                    c2060e.f39009i = U1.INFO;
                     io.sentry.G g10 = new io.sentry.G();
                     g10.c(configuration, "android:configuration");
-                    appComponentsBreadcrumbsIntegration.f38022b.d(c2057e, g10);
+                    appComponentsBreadcrumbsIntegration.f38314b.d(c2060e, g10);
                     return;
                 }
                 return;
             default:
-                io.sentry.android.replay.capture.i iVar = (io.sentry.android.replay.capture.i) this.f37987c;
-                O9.s sVar = (O9.s) this.f37988d;
-                io.sentry.android.replay.h hVar = iVar.f38470h;
+                io.sentry.android.replay.capture.i iVar = (io.sentry.android.replay.capture.i) this.f38279c;
+                Q9.s sVar = (Q9.s) this.f38280d;
+                io.sentry.android.replay.h hVar = iVar.f38762h;
                 if (hVar != null) {
-                    sVar.invoke(hVar, Long.valueOf(this.f37986b));
+                    sVar.invoke(hVar, Long.valueOf(this.f38278b));
                 }
-                long jA = iVar.f38488t.a() - iVar.f38486r.getSessionReplay().f39175g;
-                io.sentry.android.replay.h hVar2 = iVar.f38470h;
+                long jA = iVar.f38780t.a() - iVar.f38778r.getSessionReplay().f39464g;
+                io.sentry.android.replay.h hVar2 = iVar.f38762h;
                 if (hVar2 != null) {
-                    Oe.v vVar = new Oe.v();
-                    p370ze.q.d0(hVar2.f38530h, new C0992o(jA, hVar2, vVar, 1));
-                    str = (String) vVar.f11156a;
+                    Qe.v vVar = new Qe.v();
+                    Be.r.m0(hVar2.f38822h, new C0959o(jA, hVar2, vVar, 1));
+                    str = (String) vVar.f12326a;
                 } else {
                     str = null;
                 }
-                io.sentry.android.replay.capture.e eVar = iVar.f38472l;
-                Ve.e eVar2 = io.sentry.android.replay.capture.f.f38462q[2];
+                io.sentry.android.replay.capture.e eVar = iVar.f38764l;
+                Xe.e eVar2 = io.sentry.android.replay.capture.f.f38754q[2];
                 eVar.getClass();
-                Oe.k.e(eVar2, "property");
-                Object andSet = eVar.f38459a.getAndSet(str);
-                if (!Oe.k.a(andSet, str)) {
-                    io.sentry.android.replay.capture.b bVar = new io.sentry.android.replay.capture.b(andSet, str, eVar.f38461c, 2);
-                    io.sentry.android.replay.capture.f fVar = eVar.f38460b;
-                    o2 o2Var = fVar.f38463a;
+                Qe.k.e(eVar2, "property");
+                Object andSet = eVar.f38751a.getAndSet(str);
+                if (!Qe.k.a(andSet, str)) {
+                    io.sentry.android.replay.capture.b bVar = new io.sentry.android.replay.capture.b(andSet, str, eVar.f38753c, 2);
+                    io.sentry.android.replay.capture.f fVar = eVar.f38752b;
+                    o2 o2Var = fVar.f38755a;
                     if (o2Var.getThreadChecker().c()) {
-                        D5.a.U(io.sentry.android.replay.capture.f.g(fVar), o2Var, "CaptureStrategy.runInBackground", new io.sentry.android.replay.capture.d(4, bVar));
+                        Qf.d.C(io.sentry.android.replay.capture.f.g(fVar), o2Var, "CaptureStrategy.runInBackground", new io.sentry.android.replay.capture.d(4, bVar));
                     } else {
                         try {
                             bVar.invoke();
                         } catch (Throwable th) {
-                            o2Var.getLogger().h(U1.ERROR, "Failed to execute task CaptureStrategy.runInBackground", th);
+                            o2Var.getLogger().f(U1.ERROR, "Failed to execute task CaptureStrategy.runInBackground", th);
                         }
                     }
                     break;
                 }
-                ArrayList arrayList = iVar.f38490v;
-                Oe.r rVar = new Oe.r();
-                p370ze.q.d0(arrayList, new C0992o(jA, iVar, rVar, 2));
-                if (rVar.f11152a) {
-                    int i11 = 0;
+                ArrayList arrayList = iVar.f38782v;
+                Qe.r rVar = new Qe.r();
+                Be.r.m0(arrayList, new C0959o(jA, iVar, rVar, 2));
+                if (rVar.f12322a) {
+                    int i10 = 0;
                     for (Object obj : arrayList) {
-                        int i12 = i11 + 1;
-                        if (i11 < 0) {
-                            D5.a.X();
+                        int i11 = i10 + 1;
+                        if (i10 < 0) {
+                            p143je.c.Z();
                             throw null;
                         }
                         io.sentry.android.replay.capture.l lVar = (io.sentry.android.replay.capture.l) obj;
-                        lVar.f38491a.f39105t = i11;
-                        List<io.sentry.rrweb.b> list = lVar.f38492b.f38833b;
+                        lVar.f38783a.f39394t = i10;
+                        List<io.sentry.rrweb.b> list = lVar.f38784b.f39122b;
                         if (list != null) {
                             for (io.sentry.rrweb.b bVar2 : list) {
                                 if (bVar2 instanceof io.sentry.rrweb.m) {
-                                    ((io.sentry.rrweb.m) bVar2).f39154d = i11;
+                                    ((io.sentry.rrweb.m) bVar2).f39443d = i10;
                                 }
                             }
                         }
-                        i11 = i12;
+                        i10 = i11;
                     }
                     return;
                 }
@@ -120,9 +120,9 @@ public final /* synthetic */ class A implements Runnable {
         }
     }
 
-    public /* synthetic */ A(io.sentry.android.replay.capture.i iVar, O9.s sVar, long j) {
-        this.f37987c = iVar;
-        this.f37988d = sVar;
-        this.f37986b = j;
+    public /* synthetic */ A(io.sentry.android.replay.capture.i iVar, Q9.s sVar, long j) {
+        this.f38279c = iVar;
+        this.f38280d = sVar;
+        this.f38278b = j;
     }
 }

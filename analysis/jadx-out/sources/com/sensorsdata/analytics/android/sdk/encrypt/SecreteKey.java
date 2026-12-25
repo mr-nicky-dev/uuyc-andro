@@ -2,7 +2,7 @@ package com.sensorsdata.analytics.android.sdk.encrypt;
 
 import A0.AbstractC0055b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SecreteKey {
     public String asymmetricEncryptType;
@@ -10,9 +10,9 @@ public class SecreteKey {
     public String symmetricEncryptType;
     public int version;
 
-    public SecreteKey(String str, int i10, String str2, String str3) {
+    public SecreteKey(String str, int i7, String str2, String str3) {
         this.key = str;
-        this.version = i10;
+        this.version = i7;
         this.symmetricEncryptType = str2;
         this.asymmetricEncryptType = str3;
     }

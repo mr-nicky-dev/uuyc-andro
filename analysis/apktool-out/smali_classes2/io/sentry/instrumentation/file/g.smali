@@ -1,6 +1,6 @@
 .class public final Lio/sentry/instrumentation/file/g;
 .super Ljava/io/InputStreamReader;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -24,7 +24,7 @@
     const/4 p1, 0x0
 
     .line 9
-    invoke-static {v1, p1}, Lio/sentry/instrumentation/file/e;->c(Ljava/io/File;Ljava/io/FileInputStream;)Ljd/d;
+    invoke-static {v1, p1}, Lio/sentry/instrumentation/file/e;->c(Ljava/io/File;Ljava/io/FileInputStream;)Lld/d;
 
     .line 10
     .line 11
@@ -32,7 +32,7 @@
     move-result-object p1
 
     .line 13
-    invoke-direct {v0, p1}, Lio/sentry/instrumentation/file/e;-><init>(Ljd/d;)V
+    invoke-direct {v0, p1}, Lio/sentry/instrumentation/file/e;-><init>(Lld/d;)V
 
     .line 14
     .line 15

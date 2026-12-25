@@ -1,27 +1,27 @@
 package androidx.compose.foundation.layout;
 
 import S0.o;
-import p117i0.J;
-import p236q1.AbstractC2278a0;
-import p236q1.AbstractC2284f;
+import p120i0.K;
+import p234q1.AbstractC2287a0;
+import p234q1.AbstractC2293f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class OffsetPxElement extends AbstractC2278a0 {
+final class OffsetPxElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Ne.d f18287b;
+    public final Pe.d f18826b;
 
-    public OffsetPxElement(Ne.d dVar) {
-        this.f18287b = dVar;
+    public OffsetPxElement(Pe.d dVar) {
+        this.f18826b = dVar;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        J j = new J();
-        j.f37262o = this.f18287b;
-        j.f37263p = true;
-        return j;
+        K k = new K();
+        k.f37546o = this.f18826b;
+        k.f37547p = true;
+        return k;
     }
 
     public final boolean equals(Object obj) {
@@ -29,26 +29,26 @@ final class OffsetPxElement extends AbstractC2278a0 {
             return true;
         }
         OffsetPxElement offsetPxElement = obj instanceof OffsetPxElement ? (OffsetPxElement) obj : null;
-        return offsetPxElement != null && this.f18287b == offsetPxElement.f18287b;
+        return offsetPxElement != null && this.f18826b == offsetPxElement.f18826b;
     }
 
     public final int hashCode() {
-        return Boolean.hashCode(true) + (this.f18287b.hashCode() * 31);
+        return Boolean.hashCode(true) + (this.f18826b.hashCode() * 31);
     }
 
     public final String toString() {
-        return "OffsetPxModifier(offset=" + this.f18287b + ", rtlAware=true)";
+        return "OffsetPxModifier(offset=" + this.f18826b + ", rtlAware=true)";
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        J j = (J) oVar;
-        Ne.d dVar = j.f37262o;
-        Ne.d dVar2 = this.f18287b;
-        if (dVar != dVar2 || !j.f37263p) {
-            AbstractC2284f.v(j).s0(false);
+        K k = (K) oVar;
+        Pe.d dVar = k.f37546o;
+        Pe.d dVar2 = this.f18826b;
+        if (dVar != dVar2 || !k.f37547p) {
+            AbstractC2293f.v(k).s0(false);
         }
-        j.f37262o = dVar2;
-        j.f37263p = true;
+        k.f37546o = dVar2;
+        k.f37547p = true;
     }
 }

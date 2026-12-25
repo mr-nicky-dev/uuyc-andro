@@ -12,7 +12,7 @@ public interface WebSocket {
 
     void cancel();
 
-    boolean close(int i10, @Nullable String str);
+    boolean close(int i7, @Nullable String str);
 
     long queueSize();
 

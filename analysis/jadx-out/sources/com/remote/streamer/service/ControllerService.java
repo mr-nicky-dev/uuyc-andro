@@ -1,10 +1,13 @@
 package com.remote.streamer.service;
 
 import A0.AbstractC0055b;
-import Af.i0;
-import Bf.s;
-import Oe.w;
-import Xe.v;
+import Ae.C;
+import Ae.l;
+import Ae.q;
+import Be.z;
+import Cf.i0;
+import Qe.w;
+import Ze.u;
 import com.remote.app.BlinkApplication;
 import com.remote.streamer.Streamer;
 import com.remote.streamer.api.IPluginStreamer;
@@ -15,227 +18,223 @@ import com.remote.streamer.model.AudioRendererConfig;
 import com.remote.streamer.model.IceNetworkConfig;
 import com.remote.streamer.model.StreamerRoomConfig;
 import com.tencent.mars.xlog.Log;
-import ef.AbstractC1849a0;
-import ef.B;
-import ef.C1853c0;
-import ef.D;
 import java.io.File;
 import java.util.LinkedHashMap;
 import java.util.Map;
-import p012ac.n;
-import p027bc.U3;
-import p027bc.W0;
-import p032c0.c0;
-import p111ha.u;
-import p357ye.A;
-import p357ye.p;
-import p370ze.x;
+import p044cc.n;
+import p057dc.U3;
+import p057dc.W0;
+import p104gf.AbstractC1932a0;
+import p104gf.B;
+import p104gf.C1936c0;
+import p104gf.D;
+import p140ja.s;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ControllerService implements IControllerService {
     public static final int $stable = 8;
     private final ControllerService$delegateImpl$1 delegateImpl;
-    private final p357ye.h pluginStreamer$delegate;
-    private final p357ye.h streamerController$delegate;
+    private final Ae.i pluginStreamer$delegate;
+    private final Ae.i streamerController$delegate;
     private final Map<Long, StreamerControllerCallback> roomCallback = new LinkedHashMap();
     private final Object syncObject = new Object();
-    private final AbstractC1849a0 streamerCallbackContext = D.H("StreamerControllerCallback");
-    private final AbstractC1849a0 streamerAsyncContext = D.H("StreamerControllerAsync");
+    private final AbstractC1932a0 streamerCallbackContext = D.H("StreamerControllerCallback");
+    private final AbstractC1932a0 streamerAsyncContext = D.H("StreamerControllerAsync");
 
     /* JADX INFO: renamed from: com.remote.streamer.service.ControllerService$dispatchCallback$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    @Ee.e(c = "com.remote.streamer.service.ControllerService$dispatchCallback$1", f = "ControllerService.kt", l = {}, m = "invokeSuspend", v = 1)
-    public static final class AnonymousClass1 extends Ee.i implements Ne.f {
-        final /* synthetic */ Ne.a $block;
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    @Ge.e(c = "com.remote.streamer.service.ControllerService$dispatchCallback$1", f = "ControllerService.kt", l = {}, m = "invokeSuspend", v = 1)
+    public static final class AnonymousClass1 extends Ge.j implements Pe.f {
+        final /* synthetic */ Pe.a $block;
         int label;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        public AnonymousClass1(Ne.a aVar, Ce.d dVar) {
-            super(2, dVar);
+        public AnonymousClass1(Pe.a aVar, Ee.e eVar) {
+            super(2, eVar);
             this.$block = aVar;
         }
 
-        @Override // Ee.a
-        public final Ce.d create(Object obj, Ce.d dVar) {
-            return new AnonymousClass1(this.$block, dVar);
+        @Override // Ge.a
+        public final Ee.e create(Object obj, Ee.e eVar) {
+            return new AnonymousClass1(this.$block, eVar);
         }
 
-        @Override // Ne.f
-        public final Object invoke(B b4, Ce.d dVar) {
-            return ((AnonymousClass1) create(b4, dVar)).invokeSuspend(A.f48718a);
+        @Override // Pe.f
+        public final Object invoke(B b4, Ee.e eVar) {
+            return ((AnonymousClass1) create(b4, eVar)).invokeSuspend(C.f1672a);
         }
 
-        @Override // Ee.a
+        @Override // Ge.a
         public final Object invokeSuspend(Object obj) {
-            De.a aVar = De.a.f4909a;
+            Fe.a aVar = Fe.a.f6699a;
             if (this.label != 0) {
                 throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
             }
-            p179m5.b.R(obj);
+            Y4.b.P(obj);
             this.$block.invoke();
-            return A.f48718a;
+            return C.f1672a;
         }
     }
 
     /* JADX INFO: renamed from: com.remote.streamer.service.ControllerService$sendTextData$1, reason: invalid class name and case insensitive filesystem */
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    @Ee.e(c = "com.remote.streamer.service.ControllerService$sendTextData$1", f = "ControllerService.kt", l = {}, m = "invokeSuspend", v = 1)
-    public static final class C16161 extends Ee.i implements Ne.f {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    @Ge.e(c = "com.remote.streamer.service.ControllerService$sendTextData$1", f = "ControllerService.kt", l = {}, m = "invokeSuspend", v = 1)
+    public static final class C14081 extends Ge.j implements Pe.f {
         final /* synthetic */ long $handle;
         final /* synthetic */ U3 $msg;
         int label;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        public C16161(long j, U3 u10, Ce.d dVar) {
-            super(2, dVar);
+        public C14081(long j, U3 u10, Ee.e eVar) {
+            super(2, eVar);
             this.$handle = j;
             this.$msg = u10;
         }
 
-        @Override // Ee.a
-        public final Ce.d create(Object obj, Ce.d dVar) {
-            return ControllerService.this.new C16161(this.$handle, this.$msg, dVar);
+        @Override // Ge.a
+        public final Ee.e create(Object obj, Ee.e eVar) {
+            return ControllerService.this.new C14081(this.$handle, this.$msg, eVar);
         }
 
-        @Override // Ne.f
-        public final Object invoke(B b4, Ce.d dVar) {
-            return ((C16161) create(b4, dVar)).invokeSuspend(A.f48718a);
+        @Override // Pe.f
+        public final Object invoke(B b4, Ee.e eVar) {
+            return ((C14081) create(b4, eVar)).invokeSuspend(C.f1672a);
         }
 
-        @Override // Ee.a
+        @Override // Ge.a
         public final Object invokeSuspend(Object obj) {
-            De.a aVar = De.a.f4909a;
+            Fe.a aVar = Fe.a.f6699a;
             if (this.label != 0) {
                 throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
             }
-            p179m5.b.R(obj);
+            Y4.b.P(obj);
             boolean zHasRoomHandle = ControllerService.this.hasRoomHandle(this.$handle);
-            A a10 = A.f48718a;
+            C c10 = C.f1672a;
             if (zHasRoomHandle) {
                 String str = "sendTextData " + n.a(this.$msg);
-                Oe.k.e(str, "message");
-                AbstractC0055b.u("[", p257rb.a.f44651b, "][ControllerService]", str);
-                p pVar = p010aa.b.f17322a;
+                Qe.k.e(str, "message");
+                AbstractC0055b.u("[", p284tb.a.f46656b, "][ControllerService]", str);
+                q qVar = p042ca.c.f21783a;
                 byte[] bArrA = this.$msg.a();
                 if (bArrA.length != 0) {
                     ControllerService.this.getStreamerController$plugin_streamer_phoneProductionRelease().sendTextData(this.$handle, bArrA);
-                    return a10;
+                    return c10;
                 }
             }
-            return a10;
+            return c10;
         }
     }
 
     /* JADX INFO: renamed from: com.remote.streamer.service.ControllerService$startAudioRender$1, reason: invalid class name and case insensitive filesystem */
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    @Ee.e(c = "com.remote.streamer.service.ControllerService$startAudioRender$1", f = "ControllerService.kt", l = {}, m = "invokeSuspend", v = 1)
-    public static final class C16171 extends Ee.i implements Ne.f {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    @Ge.e(c = "com.remote.streamer.service.ControllerService$startAudioRender$1", f = "ControllerService.kt", l = {}, m = "invokeSuspend", v = 1)
+    public static final class C14091 extends Ge.j implements Pe.f {
         final /* synthetic */ int $audioTrackIndex;
         final /* synthetic */ long $handle;
         int label;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        public C16171(long j, int i10, Ce.d dVar) {
-            super(2, dVar);
+        public C14091(long j, int i7, Ee.e eVar) {
+            super(2, eVar);
             this.$handle = j;
-            this.$audioTrackIndex = i10;
+            this.$audioTrackIndex = i7;
         }
 
-        @Override // Ee.a
-        public final Ce.d create(Object obj, Ce.d dVar) {
-            return ControllerService.this.new C16171(this.$handle, this.$audioTrackIndex, dVar);
+        @Override // Ge.a
+        public final Ee.e create(Object obj, Ee.e eVar) {
+            return ControllerService.this.new C14091(this.$handle, this.$audioTrackIndex, eVar);
         }
 
-        @Override // Ne.f
-        public final Object invoke(B b4, Ce.d dVar) {
-            return ((C16171) create(b4, dVar)).invokeSuspend(A.f48718a);
+        @Override // Pe.f
+        public final Object invoke(B b4, Ee.e eVar) {
+            return ((C14091) create(b4, eVar)).invokeSuspend(C.f1672a);
         }
 
-        @Override // Ee.a
+        @Override // Ge.a
         public final Object invokeSuspend(Object obj) {
-            De.a aVar = De.a.f4909a;
+            Fe.a aVar = Fe.a.f6699a;
             if (this.label != 0) {
                 throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
             }
-            p179m5.b.R(obj);
+            Y4.b.P(obj);
             int iStartAudioRender = ControllerService.this.getStreamerController$plugin_streamer_phoneProductionRelease().startAudioRender(this.$handle, new AudioRendererConfig(this.$audioTrackIndex));
             if (iStartAudioRender != 0) {
-                p257rb.a.c("ControllerService", "startAudioRender failed, handle " + this.$handle + ", result " + iStartAudioRender, null);
+                p284tb.a.c("ControllerService", "startAudioRender failed, handle " + this.$handle + ", result " + iStartAudioRender, null);
             }
-            return A.f48718a;
+            return C.f1672a;
         }
     }
 
     /* JADX INFO: renamed from: com.remote.streamer.service.ControllerService$stopAudioRender$1, reason: invalid class name and case insensitive filesystem */
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    @Ee.e(c = "com.remote.streamer.service.ControllerService$stopAudioRender$1", f = "ControllerService.kt", l = {}, m = "invokeSuspend", v = 1)
-    public static final class C16181 extends Ee.i implements Ne.f {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    @Ge.e(c = "com.remote.streamer.service.ControllerService$stopAudioRender$1", f = "ControllerService.kt", l = {}, m = "invokeSuspend", v = 1)
+    public static final class C14101 extends Ge.j implements Pe.f {
         final /* synthetic */ int $audioTrackIndex;
         final /* synthetic */ long $handle;
         int label;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        public C16181(long j, int i10, Ce.d dVar) {
-            super(2, dVar);
+        public C14101(long j, int i7, Ee.e eVar) {
+            super(2, eVar);
             this.$handle = j;
-            this.$audioTrackIndex = i10;
+            this.$audioTrackIndex = i7;
         }
 
-        @Override // Ee.a
-        public final Ce.d create(Object obj, Ce.d dVar) {
-            return ControllerService.this.new C16181(this.$handle, this.$audioTrackIndex, dVar);
+        @Override // Ge.a
+        public final Ee.e create(Object obj, Ee.e eVar) {
+            return ControllerService.this.new C14101(this.$handle, this.$audioTrackIndex, eVar);
         }
 
-        @Override // Ne.f
-        public final Object invoke(B b4, Ce.d dVar) {
-            return ((C16181) create(b4, dVar)).invokeSuspend(A.f48718a);
+        @Override // Pe.f
+        public final Object invoke(B b4, Ee.e eVar) {
+            return ((C14101) create(b4, eVar)).invokeSuspend(C.f1672a);
         }
 
-        @Override // Ee.a
+        @Override // Ge.a
         public final Object invokeSuspend(Object obj) {
-            De.a aVar = De.a.f4909a;
+            Fe.a aVar = Fe.a.f6699a;
             if (this.label != 0) {
                 throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
             }
-            p179m5.b.R(obj);
+            Y4.b.P(obj);
             int iStopAudioRender = ControllerService.this.getStreamerController$plugin_streamer_phoneProductionRelease().stopAudioRender(this.$handle, this.$audioTrackIndex);
             if (iStopAudioRender != 0) {
-                p257rb.a.c("ControllerService", "stopAudioRender failed, handle " + this.$handle + ", result " + iStopAudioRender, null);
+                p284tb.a.c("ControllerService", "stopAudioRender failed, handle " + this.$handle + ", result " + iStopAudioRender, null);
             }
-            return A.f48718a;
+            return C.f1672a;
         }
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     public ControllerService() {
-        p357ye.i iVar = p357ye.i.f48728a;
-        final rg.a aVar = null;
+        Ae.j jVar = Ae.j.f1682a;
+        final tg.a aVar = null;
         final Object[] objArr = 0 == true ? 1 : 0;
-        this.pluginStreamer$delegate = p179m5.a.J(iVar, new Ne.a() { // from class: com.remote.streamer.service.ControllerService$special$$inlined$kInject$default$1
+        this.pluginStreamer$delegate = U3.f.I(jVar, new Pe.a() { // from class: com.remote.streamer.service.ControllerService$special$$inlined$kInject$default$1
             /* JADX WARN: Type inference failed for: r0v2, types: [com.remote.streamer.api.IPluginStreamer, java.lang.Object] */
-            @Override // Ne.a
+            @Override // Pe.a
             public final IPluginStreamer invoke() {
-                rg.a aVar2 = aVar;
-                Ne.a aVar3 = objArr;
-                p295u8.a aVar4 = jg.a.f39813b;
+                tg.a aVar2 = aVar;
+                Pe.a aVar3 = objArr;
+                p296u8.a aVar4 = lg.a.f41117b;
                 if (aVar4 != null) {
-                    return ((sg.a) aVar4.f46998d).f46145d.a(w.a(IPluginStreamer.class), aVar2, aVar3);
+                    return ((ug.a) aVar4.f47156d).f47605d.a(w.a(IPluginStreamer.class), aVar2, aVar3);
                 }
                 throw new IllegalStateException("KoinApplication has not been started");
             }
         });
         final Object[] objArr2 = 0 == true ? 1 : 0;
         final Object[] objArr3 = 0 == true ? 1 : 0;
-        this.streamerController$delegate = p179m5.a.J(iVar, new Ne.a() { // from class: com.remote.streamer.service.ControllerService$special$$inlined$kInject$default$2
+        this.streamerController$delegate = U3.f.I(jVar, new Pe.a() { // from class: com.remote.streamer.service.ControllerService$special$$inlined$kInject$default$2
             /* JADX WARN: Type inference failed for: r0v2, types: [com.remote.streamer.controller.StreamerController, java.lang.Object] */
-            @Override // Ne.a
+            @Override // Pe.a
             public final StreamerController invoke() {
-                rg.a aVar2 = objArr2;
-                Ne.a aVar3 = objArr3;
-                p295u8.a aVar4 = jg.a.f39813b;
+                tg.a aVar2 = objArr2;
+                Pe.a aVar3 = objArr3;
+                p296u8.a aVar4 = lg.a.f41117b;
                 if (aVar4 != null) {
-                    return ((sg.a) aVar4.f46998d).f46145d.a(w.a(StreamerController.class), aVar2, aVar3);
+                    return ((ug.a) aVar4.f47156d).f47605d.a(w.a(StreamerController.class), aVar2, aVar3);
                 }
                 throw new IllegalStateException("KoinApplication has not been started");
             }
@@ -243,18 +242,18 @@ public class ControllerService implements IControllerService {
         ControllerService$delegateImpl$1 controllerService$delegateImpl$1 = new ControllerService$delegateImpl$1(this);
         this.delegateImpl = controllerService$delegateImpl$1;
         try {
-            p257rb.a.b("ControllerService", "init controller");
+            p284tb.a.b("ControllerService", "init controller");
             String configFile = Streamer.INSTANCE.getConfigFile();
-            Oe.k.e(configFile, "path");
+            Qe.k.e(configFile, "path");
             if (new File(configFile).exists()) {
-                p257rb.a.b("ControllerService", "config file " + configFile + " exists");
+                p284tb.a.b("ControllerService", "config file " + configFile + " exists");
                 StreamerController streamerController$plugin_streamer_phoneProductionRelease = getStreamerController$plugin_streamer_phoneProductionRelease();
-                BlinkApplication blinkApplication = p111ha.f.f36994a;
-                streamerController$plugin_streamer_phoneProductionRelease.initialize(p111ha.f.c().concat("/controller_log/"), configFile);
+                BlinkApplication blinkApplication = p140ja.f.f39818a;
+                streamerController$plugin_streamer_phoneProductionRelease.initialize(p140ja.f.c().concat("/controller_log/"), configFile);
             } else {
                 StreamerController streamerController$plugin_streamer_phoneProductionRelease2 = getStreamerController$plugin_streamer_phoneProductionRelease();
-                BlinkApplication blinkApplication2 = p111ha.f.f36994a;
-                streamerController$plugin_streamer_phoneProductionRelease2.initialize(p111ha.f.c().concat("/controller_log/"), "");
+                BlinkApplication blinkApplication2 = p140ja.f.f39818a;
+                streamerController$plugin_streamer_phoneProductionRelease2.initialize(p140ja.f.c().concat("/controller_log/"), "");
             }
             getStreamerController$plugin_streamer_phoneProductionRelease().setDelegate(controllerService$delegateImpl$1);
         } catch (Exception e5) {
@@ -263,9 +262,9 @@ public class ControllerService implements IControllerService {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public final void dispatchCallback(Ne.a aVar) {
-        BlinkApplication blinkApplication = p111ha.f.f36994a;
-        D.F(C1853c0.f34858a, this.streamerCallbackContext, null, new AnonymousClass1(aVar, null), 2);
+    public final void dispatchCallback(Pe.a aVar) {
+        BlinkApplication blinkApplication = p140ja.f.f39818a;
+        D.F(C1936c0.f36839a, this.streamerCallbackContext, null, new AnonymousClass1(aVar, null), 2);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -282,32 +281,32 @@ public class ControllerService implements IControllerService {
         return (IPluginStreamer) this.pluginStreamer$delegate.getValue();
     }
 
-    public static Object sendFileData$suspendImpl(ControllerService controllerService, long j, U3 u10, Ce.d dVar) {
+    public static Object sendFileData$suspendImpl(ControllerService controllerService, long j, U3 u10, Ee.e eVar) {
         if (!controllerService.hasRoomHandle(j)) {
             return new Integer(-1);
         }
         String str = "sendFileData " + n.a(u10);
-        Oe.k.e(str, "message");
-        AbstractC0055b.u("[", p257rb.a.f44651b, "][ControllerService]", str);
-        p pVar = p010aa.b.f17322a;
+        Qe.k.e(str, "message");
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][ControllerService]", str);
+        q qVar = p042ca.c.f21783a;
         byte[] bArrA = u10.a();
         return bArrA.length == 0 ? new Integer(-1) : new Integer(controllerService.getStreamerController$plugin_streamer_phoneProductionRelease().sendFileData(j, bArrA));
     }
 
     @Override // com.remote.streamer.api.service.IControllerService
     public void createConnection(long j, W0 w4, String str) {
-        Oe.k.e(w4, "connectOptions");
-        Oe.k.e(str, "appControlId");
+        Qe.k.e(w4, "connectOptions");
+        Qe.k.e(str, "appControlId");
         if (hasRoomHandle(j)) {
             String str2 = "createConnection(" + j + ", " + w4 + ", " + str + ")";
-            Oe.k.e(str2, "message");
-            AbstractC0055b.u("[", p257rb.a.f44651b, "][ControllerService]", str2);
+            Qe.k.e(str2, "message");
+            AbstractC0055b.u("[", p284tb.a.f46656b, "][ControllerService]", str2);
             try {
                 byte[] bArrA = w4.a();
                 StreamerController streamerController$plugin_streamer_phoneProductionRelease = getStreamerController$plugin_streamer_phoneProductionRelease();
-                String id2 = ((p233pf.B) u.f37028a.getValue()).f43110a.getId();
-                Oe.k.d(id2, "getId(...)");
-                streamerController$plugin_streamer_phoneProductionRelease.connect(j, bArrA, str, id2);
+                String id = ((p260rf.B) s.f39847a.getValue()).f45021a.getId();
+                Qe.k.d(id, "getId(...)");
+                streamerController$plugin_streamer_phoneProductionRelease.connect(j, bArrA, str, id);
             } catch (Exception e5) {
                 e5.printStackTrace();
             }
@@ -317,7 +316,7 @@ public class ControllerService implements IControllerService {
     @Override // com.remote.streamer.api.service.IControllerService
     public void destroyConnection(long j) {
         if (hasRoomHandle(j)) {
-            Log.i("[" + p257rb.a.f44651b + "][ControllerService]", c0.g(j, "disconnect, ", "message"));
+            Log.i("[" + p284tb.a.f46656b + "][ControllerService]", com.meizu.cloud.pushsdk.handler.e.g(j, "disconnect, ", "message"));
             getStreamerController$plugin_streamer_phoneProductionRelease().disconnect(j);
         }
     }
@@ -332,7 +331,7 @@ public class ControllerService implements IControllerService {
             }
         }
         if (zContainsKey) {
-            Log.i("[" + p257rb.a.f44651b + "][ControllerService]", c0.g(j, "exitRoom, handle ", "message"));
+            Log.i("[" + p284tb.a.f46656b + "][ControllerService]", com.meizu.cloud.pushsdk.handler.e.g(j, "exitRoom, handle ", "message"));
             getStreamerController$plugin_streamer_phoneProductionRelease().exitRoom(j);
         }
     }
@@ -342,7 +341,7 @@ public class ControllerService implements IControllerService {
         return getStreamerController$plugin_streamer_phoneProductionRelease().getDecodeCapability();
     }
 
-    public final AbstractC1849a0 getStreamerAsyncContext$plugin_streamer_phoneProductionRelease() {
+    public final AbstractC1932a0 getStreamerAsyncContext$plugin_streamer_phoneProductionRelease() {
         return this.streamerAsyncContext;
     }
 
@@ -361,10 +360,10 @@ public class ControllerService implements IControllerService {
     @Override // com.remote.streamer.api.service.IControllerService
     public long loginRoom(StreamerRoomConfig streamerRoomConfig) {
         long jLoginRoom;
-        Oe.k.e(streamerRoomConfig, "config");
+        Qe.k.e(streamerRoomConfig, "config");
         String str = "login room( " + streamerRoomConfig + " )";
-        Oe.k.e(str, "message");
-        AbstractC0055b.u("[", p257rb.a.f44651b, "][ControllerService]", str);
+        Qe.k.e(str, "message");
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][ControllerService]", str);
         try {
             jLoginRoom = getStreamerController$plugin_streamer_phoneProductionRelease().loginRoom(streamerRoomConfig);
         } catch (Exception e5) {
@@ -397,12 +396,12 @@ public class ControllerService implements IControllerService {
 
     @Override // com.remote.streamer.api.service.IControllerService
     public void sendBinaryData(long j, U3 u10) {
-        Oe.k.e(u10, "msg");
+        Qe.k.e(u10, "msg");
         if (hasRoomHandle(j)) {
             String str = "sendBinaryData " + n.a(u10);
-            Oe.k.e(str, "message");
-            AbstractC0055b.u("[", p257rb.a.f44651b, "][ControllerService]", str);
-            p pVar = p010aa.b.f17322a;
+            Qe.k.e(str, "message");
+            AbstractC0055b.u("[", p284tb.a.f46656b, "][ControllerService]", str);
+            q qVar = p042ca.c.f21783a;
             byte[] bArrA = u10.a();
             if (bArrA.length == 0) {
                 return;
@@ -413,70 +412,70 @@ public class ControllerService implements IControllerService {
 
     @Override // com.remote.streamer.api.service.IControllerService
     public void sendControlData(long j, U3 u10) {
-        Oe.k.e(u10, "msg");
+        Qe.k.e(u10, "msg");
         if (hasRoomHandle(j)) {
             String str = "sendControlData " + n.a(u10);
-            Oe.k.e(str, "message");
-            AbstractC0055b.u("[", p257rb.a.f44651b, "][ControllerService]", str);
-            p pVar = p010aa.b.f17322a;
+            Qe.k.e(str, "message");
+            AbstractC0055b.u("[", p284tb.a.f46656b, "][ControllerService]", str);
+            q qVar = p042ca.c.f21783a;
             getStreamerController$plugin_streamer_phoneProductionRelease().sendControlData(j, u10.a());
         }
     }
 
     @Override // com.remote.streamer.api.service.IControllerService
     public void sendControlEvent(long j, String str) {
-        Oe.k.e(str, "action");
+        Qe.k.e(str, "action");
         if (str.length() != 0 && hasRoomHandle(j)) {
-            Oe.k.e("sendControlEvent: ".concat(str), "message");
-            getStreamerController$plugin_streamer_phoneProductionRelease().sendControlData(j, v.X(str));
+            Qe.k.e("sendControlEvent: ".concat(str), "message");
+            getStreamerController$plugin_streamer_phoneProductionRelease().sendControlData(j, u.o0(str));
         }
     }
 
     @Override // com.remote.streamer.api.service.IControllerService
-    public Object sendFileData(long j, U3 u10, Ce.d dVar) {
-        return sendFileData$suspendImpl(this, j, u10, dVar);
+    public Object sendFileData(long j, U3 u10, Ee.e eVar) {
+        return sendFileData$suspendImpl(this, j, u10, eVar);
     }
 
     @Override // com.remote.streamer.api.service.IControllerService
     public void sendText(long j, String str) {
         String string;
-        Oe.k.e(str, "text");
+        Qe.k.e(str, "text");
         if (hasRoomHandle(j)) {
-            Oe.k.e("sendText: (" + str + ")", "message");
+            Qe.k.e("sendText: (" + str + ")", "message");
             if (str.length() == 0) {
                 return;
             }
-            s sVar = da.h.f32575a;
-            Map mapT = x.T(new p357ye.k("action", "text_input"), new p357ye.k("content", str));
+            Df.s sVar = fa.h.f36221a;
+            Map mapF = z.F(new l("action", "text_input"), new l("content", str));
             try {
-                s sVar2 = da.h.f32575a;
+                Df.s sVar2 = fa.h.f36221a;
                 sVar2.getClass();
-                string = sVar2.d(new Af.B(i0.f1636a, 1), mapT);
+                string = sVar2.d(new Cf.B(i0.f3915a, 1), mapF);
             } catch (IllegalArgumentException unused) {
-                string = p179m5.a.d0(mapT).toString();
+                string = og.c.T(mapF).toString();
             } catch (Exception e5) {
-                String strQ = AbstractC0055b.q(mapT);
+                String strQ = AbstractC0055b.q(mapF);
                 if (strQ == null) {
                     strQ = "";
                 }
-                p257rb.a.c("JsonIO", strQ, e5);
-                p pVar = p010aa.b.f17322a;
+                p284tb.a.c("JsonIO", strQ, e5);
+                q qVar = p042ca.c.f21783a;
                 string = "";
             }
-            getStreamerController$plugin_streamer_phoneProductionRelease().sendControlData(j, v.X(string));
+            getStreamerController$plugin_streamer_phoneProductionRelease().sendControlData(j, u.o0(string));
         }
     }
 
     @Override // com.remote.streamer.api.service.IControllerService
     public void sendTextData(long j, U3 u10) {
-        Oe.k.e(u10, "msg");
-        BlinkApplication blinkApplication = p111ha.f.f36994a;
-        D.F(C1853c0.f34858a, this.streamerAsyncContext, null, new C16161(j, u10, null), 2);
+        Qe.k.e(u10, "msg");
+        BlinkApplication blinkApplication = p140ja.f.f39818a;
+        D.F(C1936c0.f36839a, this.streamerAsyncContext, null, new C14081(j, u10, null), 2);
     }
 
     @Override // com.remote.streamer.api.service.IControllerService
     public void setRoomCallback(long j, StreamerControllerCallback streamerControllerCallback) {
-        Oe.k.e(streamerControllerCallback, "callback");
+        Qe.k.e(streamerControllerCallback, "callback");
         if (hasRoomHandle(j)) {
             synchronized (this.syncObject) {
                 this.roomCallback.put(Long.valueOf(j), streamerControllerCallback);
@@ -484,45 +483,45 @@ public class ControllerService implements IControllerService {
         }
     }
 
-    public void startAudioRender(long j, int i10) {
+    public void startAudioRender(long j, int i7) {
         if (hasRoomHandle(j)) {
             StringBuilder sb2 = new StringBuilder("startAudioRender( ");
             sb2.append(j);
             sb2.append(", ");
-            sb2.append(i10);
-            AbstractC0055b.u("[", p257rb.a.f44651b, "][ControllerService]", H.b.j(sb2, " )", "message"));
-            BlinkApplication blinkApplication = p111ha.f.f36994a;
-            D.F(C1853c0.f34858a, this.streamerAsyncContext, null, new C16171(j, i10, null), 2);
+            sb2.append(i7);
+            AbstractC0055b.u("[", p284tb.a.f46656b, "][ControllerService]", H.b.j(sb2, " )", "message"));
+            BlinkApplication blinkApplication = p140ja.f.f39818a;
+            D.F(C1936c0.f36839a, this.streamerAsyncContext, null, new C14091(j, i7, null), 2);
         }
     }
 
-    public void stopAudioRender(long j, int i10) {
+    public void stopAudioRender(long j, int i7) {
         if (hasRoomHandle(j)) {
             StringBuilder sb2 = new StringBuilder("stopAudioRender( ");
             sb2.append(j);
             sb2.append(", ");
-            sb2.append(i10);
-            AbstractC0055b.u("[", p257rb.a.f44651b, "][ControllerService]", H.b.j(sb2, " )", "message"));
-            BlinkApplication blinkApplication = p111ha.f.f36994a;
-            D.F(C1853c0.f34858a, this.streamerAsyncContext, null, new C16181(j, i10, null), 2);
+            sb2.append(i7);
+            AbstractC0055b.u("[", p284tb.a.f46656b, "][ControllerService]", H.b.j(sb2, " )", "message"));
+            BlinkApplication blinkApplication = p140ja.f.f39818a;
+            D.F(C1936c0.f36839a, this.streamerAsyncContext, null, new C14101(j, i7, null), 2);
         }
     }
 
     @Override // com.remote.streamer.api.service.IControllerService
     public int switchIceNetwork(long j, IceNetworkConfig iceNetworkConfig) {
-        Oe.k.e(iceNetworkConfig, "config");
+        Qe.k.e(iceNetworkConfig, "config");
         if (!hasRoomHandle(j)) {
             return -1;
         }
-        Log.i("[" + p257rb.a.f44651b + "][ControllerService]", c0.g(j, "switchIceNetwork, handle ", "message"));
+        Log.i("[" + p284tb.a.f46656b + "][ControllerService]", com.meizu.cloud.pushsdk.handler.e.g(j, "switchIceNetwork, handle ", "message"));
         return getStreamerController$plugin_streamer_phoneProductionRelease().switchIceNetwork(j, iceNetworkConfig);
     }
 
     @Override // com.remote.streamer.api.service.IControllerService
     public void sendBinaryData(long j, byte[] bArr) {
-        Oe.k.e(bArr, "data");
+        Qe.k.e(bArr, "data");
         if (hasRoomHandle(j)) {
-            AbstractC0055b.u("[", p257rb.a.f44651b, "][ControllerService]", c0.d(bArr.length, "sendBinaryData ", "message"));
+            AbstractC0055b.u("[", p284tb.a.f46656b, "][ControllerService]", com.meizu.cloud.pushsdk.handler.e.e(bArr.length, "sendBinaryData ", "message"));
             if (bArr.length == 0) {
                 return;
             }

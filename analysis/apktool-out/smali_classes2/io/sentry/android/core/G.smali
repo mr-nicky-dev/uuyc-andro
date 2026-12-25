@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/G;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/B;
@@ -67,7 +67,7 @@
 
     .line 23
     .line 24
-    invoke-static {p3, p1}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, p1}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 25
     .line 26
@@ -84,14 +84,14 @@
     move-result-object p1
 
     .line 33
-    new-instance p2, LM3/E;
+    new-instance p2, LM3/D;
 
     .line 34
     .line 35
     const/4 v0, 0x5
 
     .line 36
-    invoke-direct {p2, v0, p0, p3}, LM3/E;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p2, v0, p0, p3}, LM3/D;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 37
     .line 38
@@ -292,7 +292,7 @@
     move-result-wide v7
 
     .line 83
-    invoke-static {v7, v8}, Lm5/d;->o(J)Ljava/util/Date;
+    invoke-static {v7, v8}, LB/e;->K(J)Ljava/util/Date;
 
     .line 84
     .line 85
@@ -306,7 +306,7 @@
     .line 88
     .line 89
     :cond_3
-    invoke-static {p2}, LY4/b;->x(Lio/sentry/G;)Z
+    invoke-static {p2}, Landroidx/leanback/widget/f0;->K(Lio/sentry/G;)Z
 
     .line 90
     .line 91
@@ -481,7 +481,7 @@
 
     .line 170
     .line 171
-    invoke-interface {p2, v5, v7, v3}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {p2, v5, v7, v3}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 172
     .line 173
@@ -560,7 +560,7 @@
 
     .line 205
     .line 206
-    invoke-interface {v3, v4, v5, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v3, v4, v5, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 207
     .line 208
@@ -721,7 +721,7 @@
     .line 280
     .line 281
     :try_start_2
-    iget-object p1, v6, Lio/sentry/android/core/I;->f:Lr8/c;
+    iget-object p1, v6, Lio/sentry/android/core/I;->f:Lr8/b;
 
     .line 282
     .line 283
@@ -729,7 +729,7 @@
 
     .line 284
     .line 285
-    iget-boolean p2, p1, Lr8/c;->a:Z
+    iget-boolean p2, p1, Lr8/b;->a:Z
 
     .line 286
     .line 287
@@ -745,7 +745,7 @@
 
     .line 292
     .line 293
-    iget-object p1, p1, Lr8/c;->b:Ljava/lang/Object;
+    iget-object p1, p1, Lr8/b;->b:Ljava/lang/Object;
 
     .line 294
     .line 295
@@ -936,7 +936,7 @@
 
     .line 72
     .line 73
-    invoke-interface {p3, v1, v4, p2}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {p3, v1, v4, p2}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 74
     .line 75
@@ -997,7 +997,7 @@
 
     .line 100
     .line 101
-    invoke-interface {v1, v4, v5, p3}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v1, v4, v5, p3}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 102
     .line 103
@@ -1256,7 +1256,7 @@
 
     .line 227
     .line 228
-    invoke-interface {p2, p3, v0, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {p2, p3, v0, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 229
     .line 230
@@ -1325,7 +1325,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object v3, p1, Lio/sentry/O1;->s:LD/l0;
+    iget-object v3, p1, Lio/sentry/O1;->s:LL7/f;
 
     .line 13
     .line 14
@@ -1333,7 +1333,7 @@
 
     .line 15
     .line 16
-    iget-object v3, v3, LD/l0;->a:Ljava/util/ArrayList;
+    iget-object v3, v3, LL7/f;->a:Ljava/util/ArrayList;
 
     .line 17
     .line 18
@@ -1349,7 +1349,7 @@
 
     .line 21
     .line 22
-    invoke-static {p2}, LY4/b;->x(Lio/sentry/G;)Z
+    invoke-static {p2}, Landroidx/leanback/widget/f0;->K(Lio/sentry/G;)Z
 
     .line 23
     .line 24
@@ -1357,7 +1357,7 @@
     move-result p2
 
     .line 26
-    iget-object v3, p1, Lio/sentry/O1;->s:LD/l0;
+    iget-object v3, p1, Lio/sentry/O1;->s:LL7/f;
 
     .line 27
     .line 28
@@ -1365,7 +1365,7 @@
 
     .line 29
     .line 30
-    iget-object v3, v3, LD/l0;->a:Ljava/util/ArrayList;
+    iget-object v3, v3, LL7/f;->a:Ljava/util/ArrayList;
 
     .line 31
     .line 32
@@ -1533,7 +1533,7 @@
     .line 106
     .line 107
     .line 108
-    iget-object p2, p1, Lio/sentry/O1;->t:LD/l0;
+    iget-object p2, p1, Lio/sentry/O1;->t:LL7/f;
 
     .line 109
     .line 110
@@ -1545,7 +1545,7 @@
 
     .line 113
     :cond_6
-    iget-object v1, p2, LD/l0;->a:Ljava/util/ArrayList;
+    iget-object v1, p2, LL7/f;->a:Ljava/util/ArrayList;
 
     .line 114
     .line 115
@@ -1713,7 +1713,7 @@
     .locals 2
 
     .line 1
-    invoke-static {p2}, LY4/b;->K(Lio/sentry/G;)Z
+    invoke-static {p2}, Landroidx/leanback/widget/f0;->R(Lio/sentry/G;)Z
 
     .line 2
     .line 3
@@ -1764,7 +1764,7 @@
 
     .line 24
     .line 25
-    invoke-interface {p2, v0, v1, p1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p2, v0, v1, p1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 26
     .line 27

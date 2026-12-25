@@ -1,14 +1,15 @@
 package com.remote.virtual_key.ui.fragment;
 
-import B9.S0;
-import D9.C0371j0;
-import I7.g;
-import O4.c;
-import Oe.k;
-import Oe.p;
-import Oe.w;
-import Ve.e;
-import Xe.o;
+import Ae.j;
+import Be.m;
+import C9.K0;
+import D5.a;
+import E9.C0398i0;
+import Qe.k;
+import Qe.p;
+import Qe.w;
+import U3.f;
+import Xe.e;
 import android.os.Bundle;
 import android.transition.ChangeBounds;
 import android.transition.TransitionManager;
@@ -22,145 +23,82 @@ import android.widget.TextView;
 import androidx.compose.ui.platform.ComposeView;
 import androidx.lifecycle.F;
 import com.remote.provider.BlinkFragment;
+import io.sentry.internal.debugmeta.c;
 import java.util.ArrayList;
-import p173ld.n;
-import p179m5.a;
-import p215od.H;
-import p267s9.B1;
-import p269sd.C2528k;
-import p269sd.D;
-import p269sd.O0;
-import p269sd.P0;
-import p269sd.Q0;
-import p343xd.b;
-import p343xd.d;
-import p357ye.i;
-import p370ze.l;
+import p055da.o;
+import p202nd.n;
+import p244qd.H;
+import p282t9.C2536z1;
+import p299ud.C2607k;
+import p299ud.C2613n;
+import p299ud.M0;
+import p299ud.N0;
+import p299ud.O0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class VKWheelEditFragment extends BlinkFragment {
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public static final /* synthetic */ e[] f29915n;
+    public static final /* synthetic */ e[] f29129n;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public String f29916g;
+    public String f29130g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final g f29917h = p223p4.g.i(this, Q0.f45964i);
+    public final c f29131h = E.e.m(this, O0.f47423i);
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final Object f29918i;
+    public final Object f29132i;
     public final Object j;
     public final ArrayList k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final F f29919l;
+    public final F f29133l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public boolean f29920m;
+    public boolean f29134m;
 
     static {
         p pVar = new p(VKWheelEditFragment.class, "binding", "getBinding()Lcom/remote/virtual_key/databinding/FragmentVkWheelEditBinding;", 0);
-        w.f11157a.getClass();
-        f29915n = new e[]{pVar};
+        w.f12327a.getClass();
+        f29129n = new e[]{pVar};
     }
 
     public VKWheelEditFragment() {
-        P0 p10 = new P0(this, 0);
-        i iVar = i.f48730c;
-        this.f29918i = a.J(iVar, new C2528k(this, p10, 15));
-        this.j = a.J(iVar, new C2528k(this, new P0(this, 1), 16));
+        N0 n4 = new N0(this, 0);
+        j jVar = j.f1684c;
+        this.f29132i = f.I(jVar, new C2607k(this, n4, 16));
+        this.j = f.I(jVar, new C2607k(this, new N0(this, 1), 17));
         this.k = new ArrayList();
-        this.f29919l = new F(-1);
+        this.f29133l = new F(-1);
     }
 
     @Override // com.remote.provider.BlinkFragment
-    public final void l() {
-        super.l();
-        ComposeView composeView = m().f41247d;
+    public final void k() {
+        super.k();
+        ComposeView composeView = l().f42743d;
         ViewGroup.LayoutParams layoutParams = composeView.getLayoutParams();
         if (layoutParams == null) {
             throw new NullPointerException("null cannot be cast to non-null type android.view.ViewGroup.LayoutParams");
         }
-        layoutParams.height = p179m5.e.E(48) + ((int) (m().f41244a.getHeight() * 0.4f));
+        layoutParams.height = a.D(48) + ((int) (l().f42740a.getHeight() * 0.4f));
         composeView.setLayoutParams(layoutParams);
     }
 
-    public final n m() {
-        return (n) this.f29917h.z(this, f29915n[0]);
+    public final n l() {
+        return (n) this.f29131h.v(this, f29129n[0]);
     }
 
-    @Override // androidx.fragment.app.Fragment
-    public final View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        k.e(layoutInflater, "inflater");
-        LinearLayout linearLayout = m().f41244a;
-        k.d(linearLayout, "getRoot(...)");
-        return linearLayout;
-    }
-
-    /* JADX WARN: Type inference failed for: r4v20, types: [java.lang.Object, ye.h] */
-    @Override // com.remote.provider.BlinkFragment, com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
-    public void onViewCreated(View view, Bundle bundle) {
-        k.e(view, "view");
-        super.onViewCreated(view, bundle);
-        Bundle arguments = getArguments();
-        ArrayList arrayList = this.k;
-        if (arguments != null) {
-            String string = arguments.getString("update_id");
-            if (string != null) {
-                this.f29916g = string;
-            }
-            if (this.f29916g != null) {
-                arrayList.clear();
-                H hZ = ((b) this.j.getValue()).z(this.f29916g);
-                if (hZ != null) {
-                    arrayList.addAll(o.G0(hZ.f42835c, new String[]{"+"}, 6));
-                }
-            }
-            setArguments(null);
-        }
-        if (arrayList.isEmpty() || arrayList.size() != 4) {
-            arrayList.addAll(o.G0("W+A+S+D", new String[]{"+"}, 6));
-        }
-        c.R(requireActivity().getOnBackPressedDispatcher(), this, new O0(this, 0));
-        n nVarM = m();
-        p025ba.n.r(nVarM.f41245b, new O0(this, 8));
-        p025ba.n.r(nVarM.f41252i, new O0(this, 1));
-        this.f29919l.e(getViewLifecycleOwner(), new C0371j0(13, new D(5, nVarM, this)));
-        p025ba.n.s(nVarM.f41248e, new O0(this, 7));
-        r();
-        p025ba.n.s(nVarM.k, new O0(this, 3));
-        p025ba.n.s(nVarM.f41249f, new O0(this, 4));
-        p025ba.n.s(nVarM.f41246c, new O0(this, 5));
-        p025ba.n.s(nVarM.f41251h, new O0(this, 6));
-        LinearLayout linearLayout = nVarM.f41244a;
-        ComposeView composeView = nVarM.f41247d;
-        k.d(linearLayout, "getRoot(...)");
-        if (!linearLayout.isLaidOut() || linearLayout.isLayoutRequested()) {
-            linearLayout.addOnLayoutChangeListener(new S0(11, nVarM));
-        } else {
-            int iMin = Math.min(p179m5.e.E(278), (linearLayout.getHeight() - nVarM.j.getHeight()) - p179m5.e.E(67));
-            ViewGroup.LayoutParams layoutParams = composeView.getLayoutParams();
-            if (layoutParams == null) {
-                throw new NullPointerException("null cannot be cast to non-null type android.view.ViewGroup.LayoutParams");
-            }
-            layoutParams.height = iMin;
-            composeView.setLayoutParams(layoutParams);
-        }
-        composeView.setContent(new N0.e(-624643311, new B1(12, this), true));
-    }
-
-    public final void q() {
-        if (this.f29920m) {
-            this.f29920m = false;
-            ViewGroup viewGroupM = p025ba.n.m(m().f41250g);
+    public final void n() {
+        if (this.f29134m) {
+            this.f29134m = false;
+            ViewGroup viewGroupM = o.m(l().f42746g);
             ChangeBounds changeBounds = new ChangeBounds();
             changeBounds.setDuration(100L);
             changeBounds.setInterpolator(new LinearInterpolator());
             TransitionManager.beginDelayedTransition(viewGroupM, changeBounds);
-            FrameLayout frameLayout = m().f41250g;
+            FrameLayout frameLayout = l().f42746g;
             ViewGroup.LayoutParams layoutParams = frameLayout.getLayoutParams();
             if (layoutParams == null) {
                 throw new NullPointerException("null cannot be cast to non-null type android.widget.LinearLayout.LayoutParams");
@@ -175,34 +113,94 @@ public final class VKWheelEditFragment extends BlinkFragment {
         }
     }
 
-    /* JADX WARN: Type inference failed for: r3v0, types: [java.lang.Object, ye.h] */
-    public final void r() {
+    @Override // androidx.fragment.app.Fragment
+    public final View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
+        k.e(layoutInflater, "inflater");
+        LinearLayout linearLayout = l().f42740a;
+        k.d(linearLayout, "getRoot(...)");
+        return linearLayout;
+    }
+
+    /* JADX WARN: Type inference failed for: r4v20, types: [Ae.i, java.lang.Object] */
+    @Override // com.remote.provider.BlinkFragment, com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
+    public void onViewCreated(View view, Bundle bundle) {
+        k.e(view, "view");
+        super.onViewCreated(view, bundle);
+        Bundle arguments = getArguments();
         ArrayList arrayList = this.k;
-        CharSequence charSequence = (CharSequence) l.r0(0, arrayList);
-        ?? r4 = this.f29918i;
+        if (arguments != null) {
+            String string = arguments.getString("update_id");
+            if (string != null) {
+                this.f29130g = string;
+            }
+            if (this.f29130g != null) {
+                arrayList.clear();
+                H hZ = ((p372zd.c) this.j.getValue()).z(this.f29130g);
+                if (hZ != null) {
+                    arrayList.addAll(Ze.n.X0(hZ.f44057c, new String[]{"+"}, 6));
+                }
+            }
+            setArguments(null);
+        }
+        if (arrayList.isEmpty() || arrayList.size() != 4) {
+            arrayList.addAll(Ze.n.X0("W+A+S+D", new String[]{"+"}, 6));
+        }
+        p321w7.c.f(requireActivity().getOnBackPressedDispatcher(), this, new M0(this, 0));
+        n nVarL = l();
+        o.r(nVarL.f42741b, new M0(this, 8));
+        o.r(nVarL.f42748i, new M0(this, 1));
+        this.f29133l.e(getViewLifecycleOwner(), new C0398i0(13, new C2613n(6, nVarL, this)));
+        o.s(nVarL.f42744e, new M0(this, 7));
+        p();
+        o.s(nVarL.k, new M0(this, 3));
+        o.s(nVarL.f42745f, new M0(this, 4));
+        o.s(nVarL.f42742c, new M0(this, 5));
+        o.s(nVarL.f42747h, new M0(this, 6));
+        LinearLayout linearLayout = nVarL.f42740a;
+        ComposeView composeView = nVarL.f42743d;
+        k.d(linearLayout, "getRoot(...)");
+        if (!linearLayout.isLaidOut() || linearLayout.isLayoutRequested()) {
+            linearLayout.addOnLayoutChangeListener(new K0(11, nVarL));
+        } else {
+            int iMin = Math.min(a.D(278), (linearLayout.getHeight() - nVarL.j.getHeight()) - a.D(67));
+            ViewGroup.LayoutParams layoutParams = composeView.getLayoutParams();
+            if (layoutParams == null) {
+                throw new NullPointerException("null cannot be cast to non-null type android.view.ViewGroup.LayoutParams");
+            }
+            layoutParams.height = iMin;
+            composeView.setLayoutParams(layoutParams);
+        }
+        composeView.setContent(new N0.e(-624643311, new C2536z1(14, this), true));
+    }
+
+    /* JADX WARN: Type inference failed for: r3v0, types: [Ae.i, java.lang.Object] */
+    public final void p() {
+        ArrayList arrayList = this.k;
+        CharSequence charSequence = (CharSequence) m.A0(0, arrayList);
+        ?? r4 = this.f29132i;
         if (charSequence != null && charSequence.length() != 0) {
-            TextView textView = m().k;
-            Object obj = p328wd.b.f48076a;
-            textView.setText(p328wd.b.b(((d) r4.getValue()).f48206b, p328wd.b.i(p328wd.b.e((String) arrayList.get(0)), getResources())));
+            TextView textView = l().k;
+            Object obj = p359yd.c.f49027a;
+            textView.setText(p359yd.c.b(((p372zd.e) r4.getValue()).f49307b, p359yd.c.i(p359yd.c.e((String) arrayList.get(0)), getResources())));
         }
-        CharSequence charSequence2 = (CharSequence) l.r0(1, arrayList);
+        CharSequence charSequence2 = (CharSequence) m.A0(1, arrayList);
         if (charSequence2 != null && charSequence2.length() != 0) {
-            TextView textView2 = m().f41249f;
-            Object obj2 = p328wd.b.f48076a;
-            textView2.setText(p328wd.b.b(((d) r4.getValue()).f48206b, p328wd.b.i(p328wd.b.e((String) arrayList.get(1)), getResources())));
+            TextView textView2 = l().f42745f;
+            Object obj2 = p359yd.c.f49027a;
+            textView2.setText(p359yd.c.b(((p372zd.e) r4.getValue()).f49307b, p359yd.c.i(p359yd.c.e((String) arrayList.get(1)), getResources())));
         }
-        CharSequence charSequence3 = (CharSequence) l.r0(2, arrayList);
+        CharSequence charSequence3 = (CharSequence) m.A0(2, arrayList);
         if (charSequence3 != null && charSequence3.length() != 0) {
-            TextView textView3 = m().f41246c;
-            Object obj3 = p328wd.b.f48076a;
-            textView3.setText(p328wd.b.b(((d) r4.getValue()).f48206b, p328wd.b.i(p328wd.b.e((String) arrayList.get(2)), getResources())));
+            TextView textView3 = l().f42742c;
+            Object obj3 = p359yd.c.f49027a;
+            textView3.setText(p359yd.c.b(((p372zd.e) r4.getValue()).f49307b, p359yd.c.i(p359yd.c.e((String) arrayList.get(2)), getResources())));
         }
-        CharSequence charSequence4 = (CharSequence) l.r0(3, arrayList);
+        CharSequence charSequence4 = (CharSequence) m.A0(3, arrayList);
         if (charSequence4 == null || charSequence4.length() == 0) {
             return;
         }
-        TextView textView4 = m().f41251h;
-        Object obj4 = p328wd.b.f48076a;
-        textView4.setText(p328wd.b.b(((d) r4.getValue()).f48206b, p328wd.b.i(p328wd.b.e((String) arrayList.get(3)), getResources())));
+        TextView textView4 = l().f42747h;
+        Object obj4 = p359yd.c.f49027a;
+        textView4.setText(p359yd.c.b(((p372zd.e) r4.getValue()).f49307b, p359yd.c.i(p359yd.c.e((String) arrayList.get(3)), getResources())));
     }
 }

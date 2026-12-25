@@ -1,6 +1,6 @@
 .class public final Lcom/google/protobuf/F3;
 .super Ljava/util/AbstractList;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/google/protobuf/s2;
@@ -146,7 +146,7 @@
     return-object v0
 .end method
 
-.method public final k()Lcom/google/protobuf/s2;
+.method public final j()Lcom/google/protobuf/s2;
     .locals 0
 
     .line 1
@@ -204,7 +204,7 @@
     return v0
 .end method
 
-.method public final v(I)Ljava/lang/Object;
+.method public final y(I)Ljava/lang/Object;
     .locals 1
 
     .line 1

@@ -11,7 +11,7 @@ import android.text.TextUtils;
 import com.huawei.hms.push.constant.RemoteMessageConst;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 import com.xiaomi.push.BuildConfig;
-import com.xiaomi.push.C1620r;
+import com.xiaomi.push.C1412r;
 import com.xiaomi.push.bf;
 import com.xiaomi.push.bj;
 import com.xiaomi.push.bn;
@@ -22,20 +22,20 @@ import java.util.Iterator;
 import java.util.List;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class h {
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static void m235a(Context context, d dVar, String str) {
+    public static void m234a(Context context, d dVar, String str) {
         if (TextUtils.isEmpty(str)) {
             return;
         }
         int iA = a(context, dVar, str);
         if (iA == 0) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("ASSEMBLE_PUSH : do not need to send token");
+            com.xiaomi.channel.commonutils.logger.b.m164a("ASSEMBLE_PUSH : do not need to send token");
             return;
         }
-        com.xiaomi.channel.commonutils.logger.b.m165a("ASSEMBLE_PUSH : send token upload, check:" + iA);
+        com.xiaomi.channel.commonutils.logger.b.m164a("ASSEMBLE_PUSH : send token upload, check:" + iA);
         a(context, str);
         aq aqVarA = k.a(dVar);
         if (aqVarA == null) {
@@ -52,17 +52,17 @@ public class h {
     public static synchronized void d(Context context, d dVar, String str) {
         String strA = a(dVar);
         if (TextUtils.isEmpty(strA)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("ASSEMBLE_PUSH : can not find the key of token used in sp file");
+            com.xiaomi.channel.commonutils.logger.b.m164a("ASSEMBLE_PUSH : can not find the key of token used in sp file");
             return;
         }
         SharedPreferences.Editor editorEdit = context.getSharedPreferences("mipush_extra", 0).edit();
-        editorEdit.putString(strA, str).putString("last_check_token", b.m213a(context).m221c());
-        if (m238a(dVar)) {
+        editorEdit.putString(strA, str).putString("last_check_token", b.m212a(context).m220c());
+        if (m237a(dVar)) {
             editorEdit.putInt(b(dVar), a());
         }
         editorEdit.putString("syncingToken", "");
         com.xiaomi.push.p.a(editorEdit);
-        com.xiaomi.channel.commonutils.logger.b.m165a("ASSEMBLE_PUSH : update sp file success!  " + str);
+        com.xiaomi.channel.commonutils.logger.b.m164a("ASSEMBLE_PUSH : update sp file success!  " + str);
     }
 
     public static void b(Context context) {
@@ -78,17 +78,17 @@ public class h {
     }
 
     public static String c(d dVar) {
-        int i10 = j.f30984a[dVar.ordinal()];
-        if (i10 == 1) {
+        int i7 = j.f30201a[dVar.ordinal()];
+        if (i7 == 1) {
             return "hms_push_error";
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             return "fcm_push_error";
         }
-        if (i10 == 3) {
+        if (i7 == 3) {
             return "cos_push_error";
         }
-        if (i10 != 4) {
+        if (i7 != 4) {
             return null;
         }
         return "ftos_push_error";
@@ -98,10 +98,10 @@ public class h {
         SharedPreferences sharedPreferences = context.getSharedPreferences("mipush_extra", 0);
         String strA = a(dVar);
         String string = sharedPreferences.getString(strA, "");
-        String strM221c = b.m213a(context).m221c();
+        String strM220c = b.m212a(context).m220c();
         String string2 = sharedPreferences.getString("last_check_token", "");
         if (TextUtils.isEmpty(strA)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("ASSEMBLE_PUSH : can not find the key of token used in sp file");
+            com.xiaomi.channel.commonutils.logger.b.m164a("ASSEMBLE_PUSH : can not find the key of token used in sp file");
             return 0;
         }
         if (TextUtils.isEmpty(string)) {
@@ -110,10 +110,10 @@ public class h {
         if (!string.equals(str)) {
             return 2;
         }
-        if (!TextUtils.equals(strM221c, string2)) {
+        if (!TextUtils.equals(strM220c, string2)) {
             return 3;
         }
-        if (m238a(dVar)) {
+        if (m237a(dVar)) {
             if (a() != sharedPreferences.getInt(b(dVar), 0)) {
                 return 4;
             }
@@ -127,7 +127,7 @@ public class h {
 
     public static boolean a(ix ixVar, d dVar) {
         String str;
-        if (ixVar == null || ixVar.m652a() == null || ixVar.m652a().m619a() == null) {
+        if (ixVar == null || ixVar.m651a() == null || ixVar.m651a().m618a() == null) {
             return false;
         }
         if (dVar == d.ASSEMBLE_PUSH_FCM) {
@@ -135,18 +135,18 @@ public class h {
         } else {
             str = "";
         }
-        return str.equalsIgnoreCase(ixVar.m652a().m619a().get("assemble_push_type"));
+        return str.equalsIgnoreCase(ixVar.m651a().m618a().get("assemble_push_type"));
     }
 
     public static byte[] a(Context context, ix ixVar, d dVar) {
         if (a(ixVar, dVar)) {
-            return bn.m291a(a(context, dVar));
+            return bn.m290a(a(context, dVar));
         }
         return null;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static void m233a(Context context) {
+    public static void m232a(Context context) {
         SharedPreferences sharedPreferences = context.getSharedPreferences("mipush_extra", 0);
         String strA = a(d.ASSEMBLE_PUSH_HUAWEI);
         String strA2 = a(d.ASSEMBLE_PUSH_FCM);
@@ -157,7 +157,7 @@ public class h {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static void m234a(Context context, d dVar) {
+    public static void m233a(Context context, d dVar) {
         String strA = a(dVar);
         if (TextUtils.isEmpty(strA)) {
             return;
@@ -166,23 +166,23 @@ public class h {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m237a(Context context, d dVar) {
-        if (k.m240a(dVar) != null) {
-            return ba.a(context).a(k.m240a(dVar).a(), true);
+    public static boolean m236a(Context context, d dVar) {
+        if (k.m239a(dVar) != null) {
+            return ba.a(context).a(k.m239a(dVar).a(), true);
         }
         return false;
     }
 
-    public static void a(String str, int i10) {
-        MiTinyDataClient.upload("hms_push_error", str, 1L, p109h8.e.i(i10, "error code = "));
+    public static void a(String str, int i7) {
+        MiTinyDataClient.upload("hms_push_error", str, 1L, p112h8.e.i(i7, "error code = "));
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m236a(Context context) {
+    public static boolean m235a(Context context) {
         if (context == null) {
             return false;
         }
-        return bf.m280a(context);
+        return bf.m279a(context);
     }
 
     private static synchronized void a(Context context, String str) {
@@ -225,7 +225,7 @@ public class h {
                 next = null;
             }
             if (next != null) {
-                return (PushMessageReceiver) C1620r.a(context, next.activityInfo.name).newInstance();
+                return (PushMessageReceiver) C1412r.a(context, next.activityInfo.name).newInstance();
             }
             return null;
         } catch (Exception e5) {
@@ -250,8 +250,8 @@ public class h {
                 if (jSONObject.has("messageId")) {
                     miPushMessage.setMessageId(jSONObject.getString("messageId"));
                 }
-                if (jSONObject.has(com.heytap.mcssdk.constant.b.f25281i)) {
-                    miPushMessage.setDescription(jSONObject.getString(com.heytap.mcssdk.constant.b.f25281i));
+                if (jSONObject.has(com.heytap.mcssdk.constant.b.f24514i)) {
+                    miPushMessage.setDescription(jSONObject.getString(com.heytap.mcssdk.constant.b.f24514i));
                 }
                 if (jSONObject.has("title")) {
                     miPushMessage.setTitle(jSONObject.getString("title"));
@@ -307,19 +307,19 @@ public class h {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static HashMap<String, String> m232a(Context context, d dVar) {
+    public static HashMap<String, String> m231a(Context context, d dVar) {
         HashMap<String, String> map = new HashMap<>();
-        int i10 = j.f30984a[dVar.ordinal()];
+        int i7 = j.f30201a[dVar.ordinal()];
         String string = null;
         ApplicationInfo applicationInfo = null;
-        if (i10 == 1) {
+        if (i7 == 1) {
             try {
                 applicationInfo = context.getPackageManager().getApplicationInfo(context.getPackageName(), 128);
             } catch (Exception e5) {
                 com.xiaomi.channel.commonutils.logger.b.d(e5.toString());
             }
             string = new com.xiaomi.push.s.a(Constants.COLON_SEPARATOR, Constants.WAVE_SEPARATOR).a(Constants.PHONE_BRAND, ac.HUAWEI.name()).a("token", a(context, dVar, true)).a("package_name", context.getPackageName()).a("app_id", Integer.valueOf(applicationInfo != null ? applicationInfo.metaData.getInt(Constants.HUAWEI_HMS_CLIENT_APPID) : -1)).toString();
-        } else if (i10 == 2) {
+        } else if (i7 == 2) {
             com.xiaomi.push.s.a aVarA = new com.xiaomi.push.s.a(Constants.COLON_SEPARATOR, Constants.WAVE_SEPARATOR).a(Constants.PHONE_BRAND, ac.FCM.name()).a("token", a(context, dVar, false)).a("package_name", context.getPackageName());
             int iA = a();
             if (iA != 0) {
@@ -328,9 +328,9 @@ public class h {
                 aVarA.a("version", Integer.valueOf(BuildConfig.VERSION_CODE));
             }
             string = aVarA.toString();
-        } else if (i10 == 3) {
+        } else if (i7 == 3) {
             string = new com.xiaomi.push.s.a(Constants.COLON_SEPARATOR, Constants.WAVE_SEPARATOR).a(Constants.PHONE_BRAND, ac.OPPO.name()).a("token", a(context, dVar, true)).a("package_name", context.getPackageName()).toString();
-        } else if (i10 == 4) {
+        } else if (i7 == 4) {
             com.xiaomi.push.s.a aVarA2 = new com.xiaomi.push.s.a(Constants.COLON_SEPARATOR, Constants.WAVE_SEPARATOR).a(Constants.PHONE_BRAND, ac.VIVO.name()).a("token", a(context, dVar, true)).a("package_name", context.getPackageName());
             int iA2 = a();
             if (iA2 != 0) {
@@ -351,22 +351,22 @@ public class h {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m238a(d dVar) {
+    public static boolean m237a(d dVar) {
         return dVar == d.ASSEMBLE_PUSH_FTOS || dVar == d.ASSEMBLE_PUSH_FCM;
     }
 
     public static String a(d dVar) {
-        int i10 = j.f30984a[dVar.ordinal()];
-        if (i10 == 1) {
+        int i7 = j.f30201a[dVar.ordinal()];
+        if (i7 == 1) {
             return "hms_push_token";
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             return "fcm_push_token_v2";
         }
-        if (i10 == 3) {
+        if (i7 == 3) {
             return "cos_push_token";
         }
-        if (i10 != 4) {
+        if (i7 != 4) {
             return null;
         }
         return "ftos_push_token";

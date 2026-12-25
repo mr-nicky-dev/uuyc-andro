@@ -51,7 +51,7 @@ public final class CertificatePinner {
 
         public Pin(String str, String str2) {
             String strConcat;
-            int i10;
+            int i7;
             this.pattern = str;
             if (str.startsWith(WILDCARD)) {
                 strConcat = "http://" + str.substring(2);
@@ -61,15 +61,15 @@ public final class CertificatePinner {
             this.canonicalHostname = HttpUrl.get(strConcat).host();
             if (str2.startsWith("sha1/")) {
                 this.hashAlgorithm = "sha1/";
-                i10 = 5;
+                i7 = 5;
             } else {
                 if (!str2.startsWith("sha256/")) {
                     throw new IllegalArgumentException("pins must start with 'sha256/' or 'sha1/': ".concat(str2));
                 }
                 this.hashAlgorithm = "sha256/";
-                i10 = 7;
+                i7 = 7;
             }
-            this.hash = ByteString.decodeBase64(str2.substring(i10));
+            this.hash = ByteString.decodeBase64(str2.substring(i7));
             if (this.hash == null) {
                 throw new IllegalArgumentException("pins must be base64: ".concat(str2));
             }
@@ -134,13 +134,13 @@ public final class CertificatePinner {
             list = certificateChainCleaner.clean(list, str);
         }
         int size = list.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            X509Certificate x509Certificate = (X509Certificate) list.get(i10);
+        for (int i7 = 0; i7 < size; i7++) {
+            X509Certificate x509Certificate = (X509Certificate) list.get(i7);
             int size2 = listFindMatchingPins.size();
             ByteString byteStringSha256 = null;
             ByteString byteStringSha1 = null;
-            for (int i11 = 0; i11 < size2; i11++) {
-                Pin pin = listFindMatchingPins.get(i11);
+            for (int i10 = 0; i10 < size2; i10++) {
+                Pin pin = listFindMatchingPins.get(i10);
                 if (pin.hashAlgorithm.equals("sha256/")) {
                     if (byteStringSha256 == null) {
                         byteStringSha256 = sha256(x509Certificate);
@@ -163,8 +163,8 @@ public final class CertificatePinner {
         }
         StringBuilder sb2 = new StringBuilder("Certificate pinning failure!\n  Peer certificate chain:");
         int size3 = list.size();
-        for (int i12 = 0; i12 < size3; i12++) {
-            X509Certificate x509Certificate2 = (X509Certificate) list.get(i12);
+        for (int i11 = 0; i11 < size3; i11++) {
+            X509Certificate x509Certificate2 = (X509Certificate) list.get(i11);
             sb2.append("\n    ");
             sb2.append(pin(x509Certificate2));
             sb2.append(": ");
@@ -174,8 +174,8 @@ public final class CertificatePinner {
         sb2.append(str);
         sb2.append(Constants.COLON_SEPARATOR);
         int size4 = listFindMatchingPins.size();
-        for (int i13 = 0; i13 < size4; i13++) {
-            Pin pin2 = listFindMatchingPins.get(i13);
+        for (int i12 = 0; i12 < size4; i12++) {
+            Pin pin2 = listFindMatchingPins.get(i12);
             sb2.append("\n    ");
             sb2.append(pin2);
         }

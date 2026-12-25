@@ -1,141 +1,169 @@
 .class public final LH2/s;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements LH2/q;
-.implements Luf/g;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public a:I
+
+.field public final b:LH2/v;
+
+.field public c:LH2/v;
+
+.field public d:LH2/v;
+
+.field public e:I
+
+.field public f:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;)V
+.method public constructor <init>(LH2/v;)V
     .locals 1
 
-    const-string v0, "expected"
-
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 3
+    .line 4
+    const/4 v0, 0x1
 
-    iput-object p1, p0, LH2/s;->a:Ljava/lang/String;
+    .line 5
+    iput v0, p0, LH2/s;->a:I
 
-    return-void
-.end method
+    .line 6
+    .line 7
+    iput-object p1, p0, LH2/s;->b:LH2/v;
 
-.method public synthetic constructor <init>(Ljava/lang/String;Z)V
-    .locals 0
+    .line 8
+    .line 9
+    iput-object p1, p0, LH2/s;->c:LH2/v;
 
-    .line 1
-    iput-object p1, p0, LH2/s;->a:Ljava/lang/String;
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public a()Ljava/lang/String;
-    .locals 3
+.method public final a()V
+    .locals 1
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    const/4 v0, 0x1
+
+    .line 2
+    iput v0, p0, LH2/s;->a:I
+
+    .line 3
+    .line 4
+    iget-object v0, p0, LH2/s;->b:LH2/v;
+
+    .line 5
+    .line 6
+    iput-object v0, p0, LH2/s;->c:LH2/v;
+
+    .line 7
+    .line 8
+    const/4 v0, 0x0
+
+    .line 9
+    iput v0, p0, LH2/s;->f:I
+
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public final b()Z
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, LH2/s;->c:LH2/v;
 
     .line 2
     .line 3
-    const-string v1, "expected \'"
+    iget-object v0, v0, LH2/v;->b:LH2/y;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v0}, LH2/y;->b()LI2/a;
 
     .line 6
     .line 7
     .line 8
-    iget-object v1, p0, LH2/s;->a:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    const/16 v2, 0x27
-
-    .line 11
-    .line 12
-    invoke-static {v0, v1, v2}, LA0/b;->m(Ljava/lang/StringBuilder;Ljava/lang/String;C)Ljava/lang/String;
-
-    .line 13
-    .line 14
-    .line 15
     move-result-object v0
 
-    .line 16
-    return-object v0
-.end method
-
-.method public c()Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    return-object p0
-.end method
-
-.method public h(Ljava/lang/CharSequence;IILH2/z;)Z
-    .locals 0
-
-    .line 1
-    invoke-interface {p1, p2, p3}, Ljava/lang/CharSequence;->subSequence(II)Ljava/lang/CharSequence;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p1
-
-    .line 5
-    iget-object p2, p0, LH2/s;->a:Ljava/lang/String;
-
-    .line 6
-    .line 7
-    invoke-static {p1, p2}, Landroid/text/TextUtils;->equals(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Z
-
-    .line 8
     .line 9
+    const/4 v1, 0x6
+
     .line 10
-    move-result p1
+    invoke-virtual {v0, v1}, LCe/f;->a(I)I
 
     .line 11
-    if-eqz p1, :cond_0
-
     .line 12
     .line 13
-    iget p1, p4, LH2/z;->c:I
+    move-result v1
 
     .line 14
+    const/4 v2, 0x1
+
     .line 15
-    and-int/lit8 p1, p1, 0x3
+    if-eqz v1, :cond_0
 
     .line 16
     .line 17
-    or-int/lit8 p1, p1, 0x4
+    iget-object v3, v0, LCe/f;->d:Ljava/lang/Object;
 
     .line 18
     .line 19
-    iput p1, p4, LH2/z;->c:I
+    check-cast v3, Ljava/nio/ByteBuffer;
 
     .line 20
     .line 21
-    const/4 p1, 0x0
+    iget v0, v0, LCe/f;->a:I
 
     .line 22
-    return p1
-
     .line 23
-    :cond_0
-    const/4 p1, 0x1
+    add-int/2addr v1, v0
 
     .line 24
-    return p1
+    invoke-virtual {v3, v1}, Ljava/nio/ByteBuffer;->get(I)B
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v0
+
+    .line 28
+    if-eqz v0, :cond_0
+
+    .line 29
+    .line 30
+    return v2
+
+    .line 31
+    :cond_0
+    iget v0, p0, LH2/s;->e:I
+
+    .line 32
+    .line 33
+    const v1, 0xfe0f
+
+    .line 34
+    .line 35
+    .line 36
+    if-ne v0, v1, :cond_1
+
+    .line 37
+    .line 38
+    return v2
+
+    .line 39
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 40
+    return v0
 .end method

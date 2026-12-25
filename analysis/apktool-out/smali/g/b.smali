@@ -1,6 +1,6 @@
 .class public final Lg/b;
 .super Lg/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -62,12 +62,12 @@
 
     .line 4
     .line 5
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
     .line 8
-    invoke-static {}, Lb5/b;->E()Z
+    invoke-static {}, LE/e;->G()Z
 
     .line 9
     .line 10
@@ -106,7 +106,7 @@
 
     .line 26
     .line 27
-    invoke-static {v0}, Lb5/b;->B(Lg/f;)Ljava/lang/String;
+    invoke-static {v0}, LE/e;->B(Lg/f;)Ljava/lang/String;
 
     .line 28
     .line 29
@@ -204,7 +204,7 @@
 
     .line 77
     :cond_1
-    invoke-static {p1}, Lb5/b;->A(Landroidx/fragment/app/G;)Landroid/content/pm/ResolveInfo;
+    invoke-static {p1}, LE/e;->y(Landroidx/fragment/app/G;)Landroid/content/pm/ResolveInfo;
 
     .line 78
     .line 79
@@ -216,7 +216,7 @@
 
     .line 82
     .line 83
-    invoke-static {p1}, Lb5/b;->A(Landroidx/fragment/app/G;)Landroid/content/pm/ResolveInfo;
+    invoke-static {p1}, LE/e;->y(Landroidx/fragment/app/G;)Landroid/content/pm/ResolveInfo;
 
     .line 84
     .line 85
@@ -266,7 +266,7 @@
 
     .line 108
     .line 109
-    invoke-static {p1}, Lb5/b;->B(Lg/f;)Ljava/lang/String;
+    invoke-static {p1}, LE/e;->B(Lg/f;)Ljava/lang/String;
 
     .line 110
     .line 111
@@ -386,7 +386,7 @@
 
     .line 169
     .line 170
-    invoke-static {p2}, Lb5/b;->B(Lg/f;)Ljava/lang/String;
+    invoke-static {p2}, LE/e;->B(Lg/f;)Ljava/lang/String;
 
     .line 171
     .line 172
@@ -458,7 +458,7 @@
     return-object p1
 .end method
 
-.method public final b(Landroidx/fragment/app/G;Ljava/lang/Object;)LZf/i;
+.method public final b(Landroidx/fragment/app/G;Ljava/lang/Object;)Ld4/i;
     .locals 0
 
     .line 1
@@ -470,7 +470,7 @@
 
     .line 4
     .line 5
-    invoke-static {p2, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -627,7 +627,7 @@
     .line 66
     :cond_5
     :goto_2
-    sget-object p1, Lze/s;->a:Lze/s;
+    sget-object p1, LBe/t;->a:LBe/t;
 
     .line 67
     .line 68

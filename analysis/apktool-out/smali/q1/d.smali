@@ -1,6 +1,6 @@
 .class public final Lq1/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lp1/e;
@@ -168,11 +168,11 @@
     .locals 0
 
     .line 1
-    iget-object p1, p1, Lp1/f;->a:LNe/a;
+    iget-object p1, p1, Lp1/f;->a:LPe/a;
 
     .line 2
     .line 3
-    invoke-interface {p1}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 4
     .line 5

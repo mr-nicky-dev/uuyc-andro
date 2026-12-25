@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/replay/gestures/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/view/Window$Callback;
@@ -211,7 +211,7 @@
 
     .line 8
     .line 9
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -324,7 +324,7 @@
 
     .line 61
     .line 62
-    invoke-interface {v2, v3, v4, v1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v2, v3, v4, v1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 

@@ -1,6 +1,6 @@
 .class public final Lc0/B;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -156,7 +156,7 @@
 
 
 # virtual methods
-.method public final a(Le0/b0;)Landroid/widget/EdgeEffect;
+.method public final a(Le0/a0;)Landroid/widget/EdgeEffect;
     .locals 9
 
     .line 1
@@ -227,7 +227,7 @@
 
     .line 33
     .line 34
-    sget-object v1, Le0/b0;->a:Le0/b0;
+    sget-object v1, Le0/a0;->a:Le0/a0;
 
     .line 35
     .line 36
@@ -312,11 +312,11 @@
 
     .line 4
     .line 5
-    sget-object v0, Le0/b0;->a:Le0/b0;
+    sget-object v0, Le0/a0;->a:Le0/a0;
 
     .line 6
     .line 7
-    invoke-virtual {p0, v0}, Lc0/B;->a(Le0/b0;)Landroid/widget/EdgeEffect;
+    invoke-virtual {p0, v0}, Lc0/B;->a(Le0/a0;)Landroid/widget/EdgeEffect;
 
     .line 8
     .line 9
@@ -344,11 +344,11 @@
 
     .line 4
     .line 5
-    sget-object v0, Le0/b0;->b:Le0/b0;
+    sget-object v0, Le0/a0;->b:Le0/a0;
 
     .line 6
     .line 7
-    invoke-virtual {p0, v0}, Lc0/B;->a(Le0/b0;)Landroid/widget/EdgeEffect;
+    invoke-virtual {p0, v0}, Lc0/B;->a(Le0/a0;)Landroid/widget/EdgeEffect;
 
     .line 8
     .line 9
@@ -376,11 +376,11 @@
 
     .line 4
     .line 5
-    sget-object v0, Le0/b0;->b:Le0/b0;
+    sget-object v0, Le0/a0;->b:Le0/a0;
 
     .line 6
     .line 7
-    invoke-virtual {p0, v0}, Lc0/B;->a(Le0/b0;)Landroid/widget/EdgeEffect;
+    invoke-virtual {p0, v0}, Lc0/B;->a(Le0/a0;)Landroid/widget/EdgeEffect;
 
     .line 8
     .line 9
@@ -408,11 +408,11 @@
 
     .line 4
     .line 5
-    sget-object v0, Le0/b0;->a:Le0/b0;
+    sget-object v0, Le0/a0;->a:Le0/a0;
 
     .line 6
     .line 7
-    invoke-virtual {p0, v0}, Lc0/B;->a(Le0/b0;)Landroid/widget/EdgeEffect;
+    invoke-virtual {p0, v0}, Lc0/B;->a(Le0/a0;)Landroid/widget/EdgeEffect;
 
     .line 8
     .line 9

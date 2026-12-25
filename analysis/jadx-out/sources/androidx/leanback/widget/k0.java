@@ -6,46 +6,46 @@ import android.text.TextWatcher;
 import android.widget.TextView;
 import androidx.appcompat.widget.AppCompatEditText;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class k0 implements TextWatcher {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f19713a = 0;
+    public final /* synthetic */ int f20262a = 0;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Object f19714b;
+    public final /* synthetic */ Object f20263b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ Object f19715c;
+    public final /* synthetic */ Object f20264c;
 
     public k0(SearchBar searchBar, j0 j0Var) {
-        this.f19715c = searchBar;
-        this.f19714b = j0Var;
+        this.f20264c = searchBar;
+        this.f20263b = j0Var;
     }
 
     @Override // android.text.TextWatcher
     public final void afterTextChanged(Editable editable) {
-        switch (this.f19713a) {
+        switch (this.f20262a) {
             case 0:
                 break;
             default:
-                p269sd.X x10 = (p269sd.X) this.f19714b;
-                p269sd.S s10 = (p269sd.S) this.f19715c;
+                p299ud.W w4 = (p299ud.W) this.f20263b;
+                p299ud.Q q2 = (p299ud.Q) this.f20264c;
                 if (editable != null && editable.length() != 0) {
-                    Integer numI0 = Xe.v.i0(editable.toString());
-                    if (numI0 != null && numI0.intValue() <= 99999) {
-                        x10.f45981b = numI0;
-                        ((TextView) s10.f45965u.f3505b).setText(String.valueOf(numI0.intValue()));
+                    Integer numZ0 = Ze.u.z0(editable.toString());
+                    if (numZ0 != null && numZ0.intValue() <= 99999) {
+                        w4.f47442b = numZ0;
+                        ((TextView) q2.f47426u.f5862b).setText(String.valueOf(numZ0.intValue()));
                     } else {
-                        ((AppCompatEditText) s10.f45965u.f3507d).removeTextChangedListener(this);
-                        ((AppCompatEditText) s10.f45965u.f3507d).setText(mg.c.E(String.valueOf(x10.f45981b)));
-                        AppCompatEditText appCompatEditText = (AppCompatEditText) s10.f45965u.f3507d;
-                        Oe.k.d(appCompatEditText, "delayEt");
-                        int i10 = p025ba.n.f20592a;
+                        ((AppCompatEditText) q2.f47426u.f5864d).removeTextChangedListener(this);
+                        ((AppCompatEditText) q2.f47426u.f5864d).setText(D5.h.V(String.valueOf(w4.f47442b)));
+                        AppCompatEditText appCompatEditText = (AppCompatEditText) q2.f47426u.f5864d;
+                        Qe.k.d(appCompatEditText, "delayEt");
+                        int i7 = p055da.o.f31816a;
                         appCompatEditText.setSelection(appCompatEditText.length());
-                        ((TextView) s10.f45965u.f3505b).setText(String.valueOf(x10.f45981b));
-                        ((AppCompatEditText) s10.f45965u.f3507d).addTextChangedListener(this);
+                        ((TextView) q2.f47426u.f5862b).setText(String.valueOf(w4.f47442b));
+                        ((AppCompatEditText) q2.f47426u.f5864d).addTextChangedListener(this);
                     }
                     break;
                 }
@@ -54,18 +54,18 @@ public final class k0 implements TextWatcher {
     }
 
     @Override // android.text.TextWatcher
-    public final void beforeTextChanged(CharSequence charSequence, int i10, int i11, int i12) {
-        int i13 = this.f19713a;
+    public final void beforeTextChanged(CharSequence charSequence, int i7, int i10, int i11) {
+        int i12 = this.f20262a;
     }
 
     @Override // android.text.TextWatcher
-    public final void onTextChanged(CharSequence charSequence, int i10, int i11, int i12) {
-        switch (this.f19713a) {
+    public final void onTextChanged(CharSequence charSequence, int i7, int i10, int i11) {
+        switch (this.f20262a) {
             case 0:
-                j0 j0Var = (j0) this.f19714b;
-                SearchBar searchBar = (SearchBar) this.f19715c;
-                Handler handler = searchBar.f19605i;
-                if (!searchBar.f19617w) {
+                j0 j0Var = (j0) this.f20263b;
+                SearchBar searchBar = (SearchBar) this.f20264c;
+                Handler handler = searchBar.f20153i;
+                if (!searchBar.f20165w) {
                     handler.removeCallbacks(j0Var);
                     handler.post(j0Var);
                     break;
@@ -74,20 +74,20 @@ public final class k0 implements TextWatcher {
         }
     }
 
-    public k0(p269sd.X x10, p269sd.S s10) {
-        this.f19714b = x10;
-        this.f19715c = s10;
+    public k0(p299ud.W w4, p299ud.Q q2) {
+        this.f20263b = w4;
+        this.f20264c = q2;
     }
 
     private final void a(Editable editable) {
     }
 
-    private final void b(int i10, int i11, int i12, CharSequence charSequence) {
+    private final void b(int i7, int i10, int i11, CharSequence charSequence) {
     }
 
-    private final void c(int i10, int i11, int i12, CharSequence charSequence) {
+    private final void c(int i7, int i10, int i11, CharSequence charSequence) {
     }
 
-    private final void d(int i10, int i11, int i12, CharSequence charSequence) {
+    private final void d(int i7, int i10, int i11, CharSequence charSequence) {
     }
 }

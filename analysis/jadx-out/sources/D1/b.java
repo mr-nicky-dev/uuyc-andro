@@ -2,30 +2,30 @@ package D1;
 
 import android.text.TextPaint;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class b extends E.e {
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final CharSequence f4123b;
+public final class b extends p000a.a {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final TextPaint f4124c;
+    public final CharSequence f4486c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final TextPaint f4487d;
 
     public b(CharSequence charSequence, TextPaint textPaint) {
-        this.f4123b = charSequence;
-        this.f4124c = textPaint;
+        this.f4486c = charSequence;
+        this.f4487d = textPaint;
     }
 
-    @Override // E.e
-    public final int H(int i10) {
-        CharSequence charSequence = this.f4123b;
-        return this.f4124c.getTextRunCursor(charSequence, 0, charSequence.length(), false, i10, 0);
+    @Override // p000a.a
+    public final int H(int i7) {
+        CharSequence charSequence = this.f4486c;
+        return this.f4487d.getTextRunCursor(charSequence, 0, charSequence.length(), false, i7, 0);
     }
 
-    @Override // E.e
-    public final int I(int i10) {
-        CharSequence charSequence = this.f4123b;
-        return this.f4124c.getTextRunCursor(charSequence, 0, charSequence.length(), false, i10, 2);
+    @Override // p000a.a
+    public final int J(int i7) {
+        CharSequence charSequence = this.f4486c;
+        return this.f4487d.getTextRunCursor(charSequence, 0, charSequence.length(), false, i7, 2);
     }
 }

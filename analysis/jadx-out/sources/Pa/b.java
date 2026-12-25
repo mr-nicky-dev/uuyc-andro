@@ -1,119 +1,158 @@
 package Pa;
 
-import Ka.r;
-import com.remote.proto.FileTransferFtpRecvResp;
-import com.remote.proto.ReadDirReq;
-import com.remote.proto.ReadDirResp;
-import java.io.Serializable;
-import java.util.ArrayList;
-import java.util.List;
-import p027bc.EnumC1335m3;
-import p027bc.G2;
-import p258rc.t;
-import p258rc.u;
-import p258rc.v;
-import p258rc.w;
+import A0.AbstractC0055b;
+import Ae.C;
+import Ae.n;
+import Ae.o;
+import Be.k;
+import android.content.Context;
+import android.content.Intent;
+import android.net.Uri;
+import android.os.Build;
+import android.os.Environment;
+import android.provider.DocumentsContract;
+import android.webkit.MimeTypeMap;
+import java.io.File;
+import java.util.Locale;
+import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class b {
+public abstract class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final p357ye.p f11282a = p179m5.a.K(new La.e(22));
+    public static final String[] f11236a = {"_display_name", "_size", "mime_type"};
 
-    /* JADX WARN: Code duplicated, block: B:7:0x0015  */
-    public final Serializable a(String str, String str2, Ee.c cVar) {
-        a aVar;
-        Object uVar;
-        int i10;
-        La.g gVar;
-        int i11;
-        if (cVar instanceof a) {
-            aVar = (a) cVar;
-            int i12 = aVar.f11281c;
-            if ((i12 & Integer.MIN_VALUE) != 0) {
-                aVar.f11281c = i12 - Integer.MIN_VALUE;
-            } else {
-                aVar = new a(this, cVar);
-            }
-        } else {
-            aVar = new a(this, cVar);
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public static final Set f11237b = k.y0(new Character[]{'\\', '/', ':', '*', '?', '\"', '<', '>', '|', ' ', '\n', '\t', '\r'});
+
+    public static boolean a(Uri uri) {
+        Qe.k.e(uri, "uri");
+        return "file".equalsIgnoreCase(uri.getScheme());
+    }
+
+    public static String b(Context context, Uri uri) {
+        Object objS;
+        try {
+            objS = context.getContentResolver().getType(uri);
+        } catch (Throwable th) {
+            objS = Y4.b.s(th);
         }
-        Object objA = aVar.f11279a;
-        De.a aVar2 = De.a.f4909a;
-        int i13 = aVar.f11281c;
-        if (i13 == 0) {
-            p179m5.b.R(objA);
-            p299uc.p pVarA = ((yc.m) this.f11282a.getValue()).a(str);
-            if (pVarA == null) {
-                return p179m5.b.p(new r());
-            }
-            ReadDirReq readDirReq = new ReadDirReq(str2);
-            aVar.f11281c = 1;
-            objA = pVarA.A(readDirReq, aVar);
-            if (objA == aVar2) {
-                return aVar2;
-            }
-        } else {
-            if (i13 != 1) {
-                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
-            }
-            p179m5.b.R(objA);
+        String mimeTypeFromExtension = null;
+        if (objS instanceof n) {
+            objS = null;
         }
-        v vVar = (v) objA;
-        if (vVar instanceof w) {
-            Object obj = ((w) vVar).f44718a;
-            uVar = obj instanceof ReadDirResp ? new w(obj) : new u(t.PARSED_ERROR);
-        } else {
-            if (!(vVar instanceof u)) {
-                throw new K4.a();
-            }
-            uVar = new u(((u) vVar).f44717a);
+        String str = (String) objS;
+        if (str != null) {
+            return str;
         }
-        boolean z = uVar instanceof u;
-        if (z) {
-            i10 = ((u) uVar).f44717a.f44716a;
-        } else {
-            if (!(uVar instanceof w)) {
-                throw new K4.a();
-            }
-            i10 = ((FileTransferFtpRecvResp) ((w) uVar).f44718a).f29605d.f21554a;
+        String path = uri.getPath();
+        if (path != null) {
+            MimeTypeMap singleton = MimeTypeMap.getSingleton();
+            String name = new File(path).getName();
+            Qe.k.d(name, "getName(...)");
+            String lowerCase = Ze.n.c1('.', name, "").toLowerCase(Locale.ROOT);
+            Qe.k.d(lowerCase, "toLowerCase(...)");
+            mimeTypeFromExtension = singleton.getMimeTypeFromExtension(lowerCase);
         }
-        io.sentry.hints.i iVar = EnumC1335m3.f21540b;
-        if (i10 != 1) {
-            if (z) {
-                i11 = ((u) uVar).f44717a.f44716a;
-            } else {
-                if (!(uVar instanceof w)) {
-                    throw new K4.a();
+        return mimeTypeFromExtension == null ? "*/*" : mimeTypeFromExtension;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:36:0x0062  */
+    public static String c(Uri uri) {
+        Object objS;
+        Object objS2;
+        Object objS3;
+        String strA1;
+        try {
+            objS = Environment.getExternalStorageDirectory().getPath();
+        } catch (Throwable th) {
+            objS = Y4.b.s(th);
+        }
+        if (objS instanceof n) {
+            objS = null;
+        }
+        String str = (String) objS;
+        if (str != null && uri != null) {
+            if (a(uri)) {
+                strA1 = uri.getPath();
+            } else if (Qe.k.a(uri.getAuthority(), "com.android.externalstorage.documents")) {
+                try {
+                    objS2 = DocumentsContract.getDocumentId(uri);
+                } catch (Throwable th2) {
+                    objS2 = Y4.b.s(th2);
                 }
-                i11 = ((FileTransferFtpRecvResp) ((w) uVar).f44718a).f29605d.f21554a;
-            }
-            return p179m5.b.p(new Ka.w(i11, null, 6));
-        }
-        List<G2> list = ((ReadDirResp) ((w) uVar).f44718a).f29672e;
-        ArrayList arrayList = new ArrayList(p370ze.m.Y(list, 10));
-        for (G2 g10 : list) {
-            Oe.k.e(g10, "<this>");
-            String str3 = g10.f20780e;
-            long j = g10.f20781f;
-            int iOrdinal = g10.f20779d.ordinal();
-            if (iOrdinal == 0) {
-                gVar = La.g.DIR;
-            } else if (iOrdinal == 1) {
-                gVar = La.g.DIR_LINK;
-            } else if (iOrdinal == 2) {
-                gVar = La.g.DIR_DRIVER;
-            } else if (iOrdinal == 3) {
-                gVar = La.g.FILE;
-            } else {
-                if (iOrdinal != 4) {
-                    throw new K4.a();
+                if (o.a(objS2) != null) {
+                    try {
+                        objS3 = DocumentsContract.getTreeDocumentId(uri);
+                    } catch (Throwable th3) {
+                        objS3 = Y4.b.s(th3);
+                    }
+                    objS2 = objS3;
                 }
-                gVar = La.g.FILE_LINK;
+                if (objS2 instanceof n) {
+                    objS2 = null;
+                }
+                String str2 = (String) objS2;
+                if (str2 != null) {
+                    strA1 = Ze.n.a1(':', str2, str2);
+                } else {
+                    strA1 = null;
+                }
+            } else {
+                strA1 = null;
             }
-            arrayList.add(new La.d(str3, Xe.v.d0(g10.f20783h, '\\', '/'), gVar, g10.f20782g, j, g10.f20784i));
+            if (strA1 != null) {
+                String strN1 = Ze.n.n1(Ze.n.S0(Ze.n.m1(strA1).toString(), str), '/');
+                if (strN1.length() <= 0) {
+                    strN1 = null;
+                }
+                if (strN1 != null) {
+                    return "/".concat(strN1);
+                }
+            }
         }
-        return arrayList;
+        return null;
+    }
+
+    public static Object d(Context context, Uri uri) {
+        Object objS;
+        Object objS2 = C.f1672a;
+        Qe.k.e(context, "context");
+        Qe.k.e(uri, "uri");
+        String str = "viewFold: " + uri;
+        Qe.k.e(str, "message");
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][MediaStoreHelper]", str);
+        try {
+            Intent intent = new Intent("android.intent.action.VIEW");
+            if (a(uri) || Build.VERSION.SDK_INT < 29) {
+                throw new IllegalArgumentException("cannot handle uri: " + uri);
+            }
+            intent.setDataAndType(uri, "vnd.android.document/directory");
+            context.startActivity(intent);
+            objS = objS2;
+            Throwable thA = o.a(objS);
+            if (thA != null) {
+                try {
+                    p284tb.a.c("MediaStoreHelper", "open fold by fold view error: " + thA, null);
+                    Intent intent2 = new Intent("android.intent.action.VIEW");
+                    if (!a(uri)) {
+                        throw thA;
+                    }
+                    intent2.setDataAndType(uri, "vnd.android.document/root");
+                    context.startActivity(intent2);
+                    objS = objS2;
+                } catch (Throwable th) {
+                    objS2 = Y4.b.s(th);
+                }
+            }
+            Throwable thA2 = o.a(objS);
+            if (thA2 != null) {
+                p284tb.a.c("MediaStoreHelper", "open fold by root view error: " + thA2, null);
+            }
+            return objS;
+        } catch (Throwable th2) {
+            objS = Y4.b.s(th2);
+        }
     }
 }

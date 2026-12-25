@@ -1,14 +1,16 @@
 package com.remote.widget.floatwindow;
 
-import B9.C0186j1;
-import B9.S0;
+import Ae.l;
+import Ae.q;
+import C9.C0201d1;
+import C9.K0;
 import G2.h;
-import Oe.t;
+import Qe.k;
+import Qe.t;
 import U3.c;
-import Yd.d;
-import Yd.e;
-import Yd.f;
-import Yd.i;
+import U3.f;
+import U7.e;
+import Xc.o;
 import android.app.Application;
 import android.content.res.Configuration;
 import android.graphics.Insets;
@@ -21,250 +23,249 @@ import android.view.WindowMetrics;
 import com.remote.app.ui.floatwindow.ScreenSurfaceFloatView;
 import java.util.ArrayList;
 import java.util.Iterator;
-import p179m5.a;
-import p279t8.b;
-import p354y9.m;
-import p357ye.k;
-import p357ye.p;
+import p013ae.b;
+import p013ae.d;
+import p013ae.g;
+import p287u.G;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FloatingEdgeView extends FloatingGestureView {
 
     /* JADX INFO: renamed from: F, reason: collision with root package name */
-    public static final /* synthetic */ int f30130F = 0;
+    public static final /* synthetic */ int f29348F = 0;
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    public final c f30131A;
+    public final c f29349A;
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    public final p f30132B;
+    public final q f29350B;
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    public final p f30133C;
+    public final q f29351C;
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    public final p f30134D;
+    public final q f29352D;
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    public final p f30135E;
+    public final q f29353E;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public boolean f30136o;
+    public boolean f29354o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public boolean f30137p;
+    public boolean f29355p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public int f30138q;
+    public int f29356q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public float f30139r;
+    public float f29357r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public float f30140s;
+    public float f29358s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public float f30141t;
+    public float f29359t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public e f30142u;
+    public d f29360u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public WindowManager.LayoutParams f30143v;
+    public WindowManager.LayoutParams f29361v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public int f30144w;
+    public int f29362w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public int f30145x;
+    public int f29363x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public float f30146y;
+    public float f29364y;
     public float z;
 
     public FloatingEdgeView(Application application) {
         super(application);
-        this.f30136o = true;
-        this.f30137p = true;
-        this.f30138q = 20;
-        this.f30139r = 0.5f;
-        this.f30140s = 0.1f;
-        this.f30141t = 0.3f;
-        setGestureListener(new b(this));
+        this.f29354o = true;
+        this.f29355p = true;
+        this.f29356q = 20;
+        this.f29357r = 0.5f;
+        this.f29358s = 0.1f;
+        this.f29359t = 0.3f;
+        setGestureListener(new e(this));
         m();
-        this.f30131A = new c(this);
-        this.f30132B = a.K(new d(this, 1));
-        this.f30133C = a.K(new d(this, 2));
-        this.f30134D = a.K(new d(this, 3));
-        this.f30135E = a.K(new d(this, 4));
+        this.f29349A = new c(this);
+        this.f29350B = f.J(new p013ae.c(this, 1));
+        this.f29351C = f.J(new p013ae.c(this, 2));
+        this.f29352D = f.J(new p013ae.c(this, 3));
+        this.f29353E = f.J(new p013ae.c(this, 4));
     }
 
     public static final void e(FloatingEdgeView floatingEdgeView, float f10, float f11) {
-        k kVar;
-        if (floatingEdgeView.f30144w <= 0 || floatingEdgeView.f30145x <= 0) {
+        l lVar;
+        if (floatingEdgeView.f29362w <= 0 || floatingEdgeView.f29363x <= 0) {
             return;
         }
         float currentScale = floatingEdgeView.getCurrentScale();
-        float f12 = floatingEdgeView.f30141t;
+        float f12 = floatingEdgeView.f29359t;
         if (currentScale < (f12 + 1.0f) / 2.0f) {
             f12 = 1.0f;
         }
-        f fVarH = floatingEdgeView.h(f12, f10, f11);
-        if (fVarH == null) {
+        p013ae.e eVarH = floatingEdgeView.h(f12, f10, f11);
+        if (eVarH == null) {
             return;
         }
-        int i10 = fVarH.f16192b;
-        int i11 = fVarH.f16191a;
-        int i12 = fVarH.f16194d;
-        int i13 = fVarH.f16193c;
-        if (floatingEdgeView.f30136o) {
+        int i7 = eVarH.f17905b;
+        int i10 = eVarH.f17904a;
+        int i11 = eVarH.f17907d;
+        int i12 = eVarH.f17906c;
+        if (floatingEdgeView.f29354o) {
             Rect safeBounds = floatingEdgeView.getSafeBounds();
-            kVar = new k(Integer.valueOf((i11 / 2) + i13 < safeBounds.centerX() ? safeBounds.left : safeBounds.right - i11), Integer.valueOf(p277t5.a.v(i12, safeBounds.top, safeBounds.bottom - i10)));
+            lVar = new l(Integer.valueOf((i10 / 2) + i12 < safeBounds.centerX() ? safeBounds.left : safeBounds.right - i10), Integer.valueOf(p321w7.c.n(i11, safeBounds.top, safeBounds.bottom - i7)));
         } else {
-            kVar = new k(Integer.valueOf(i13), Integer.valueOf(i12));
+            lVar = new l(Integer.valueOf(i12), Integer.valueOf(i11));
         }
-        int iIntValue = ((Number) kVar.f48732a).intValue();
-        int iIntValue2 = ((Number) kVar.f48733b).intValue();
-        c cVar = floatingEdgeView.f30131A;
-        X7.a aVar = new X7.a(9, floatingEdgeView);
-        ArrayList arrayList = (ArrayList) cVar.f13243b;
-        FloatingEdgeView floatingEdgeView2 = (FloatingEdgeView) cVar.f13244c;
-        WindowManager.LayoutParams layoutParams = floatingEdgeView2.f30143v;
+        int iIntValue = ((Number) lVar.f1686a).intValue();
+        int iIntValue2 = ((Number) lVar.f1687b).intValue();
+        c cVar = floatingEdgeView.f29349A;
+        o oVar = new o(14, floatingEdgeView);
+        ArrayList arrayList = (ArrayList) cVar.f13737b;
+        FloatingEdgeView floatingEdgeView2 = (FloatingEdgeView) cVar.f13738c;
+        WindowManager.LayoutParams layoutParams = floatingEdgeView2.f29361v;
         if (layoutParams == null) {
             return;
         }
-        cVar.f();
-        h hVarE = c.e(layoutParams, floatingEdgeView2.getWidthProp(), i11);
-        Yd.h hVar = new Yd.h(aVar, floatingEdgeView2);
-        ArrayList arrayList2 = hVarE.k;
-        if (hVarE.f6309e) {
+        cVar.l();
+        h hVarK = c.k(layoutParams, floatingEdgeView2.getWidthProp(), i10);
+        g gVar = new g(oVar, floatingEdgeView2);
+        ArrayList arrayList2 = hVarK.k;
+        if (hVarK.f6908e) {
             throw new UnsupportedOperationException("Error: Update listeners must be added beforethe animation.");
         }
-        if (!arrayList2.contains(hVar)) {
-            arrayList2.add(hVar);
+        if (!arrayList2.contains(gVar)) {
+            arrayList2.add(gVar);
         }
-        arrayList.add(hVarE);
-        arrayList.add(c.e(layoutParams, floatingEdgeView2.getHeightProp(), i10));
-        arrayList.add(c.e(layoutParams, floatingEdgeView2.getXProp(), iIntValue));
-        arrayList.add(c.e(layoutParams, floatingEdgeView2.getYProp(), iIntValue2));
+        arrayList.add(hVarK);
+        arrayList.add(c.k(layoutParams, floatingEdgeView2.getHeightProp(), i7));
+        arrayList.add(c.k(layoutParams, floatingEdgeView2.getXProp(), iIntValue));
+        arrayList.add(c.k(layoutParams, floatingEdgeView2.getYProp(), iIntValue2));
         Iterator it = arrayList.iterator();
         while (it.hasNext()) {
             ((h) it.next()).c();
         }
     }
 
-    private final i getHeightProp() {
-        return (i) this.f30135E.getValue();
+    private final p013ae.h getHeightProp() {
+        return (p013ae.h) this.f29353E.getValue();
     }
 
     private final Rect getSafeBounds() {
         if (Build.VERSION.SDK_INT < 30) {
             Point point = new Point();
-            ((WindowManager) Yd.c.f16186a.getValue()).getDefaultDisplay().getSize(point);
-            int i10 = this.f30138q;
-            return new Rect(i10, i10, point.x - i10, point.y - i10);
+            ((WindowManager) b.f17899a.getValue()).getDefaultDisplay().getSize(point);
+            int i7 = this.f29356q;
+            return new Rect(i7, i7, point.x - i7, point.y - i7);
         }
-        WindowMetrics currentWindowMetrics = ((WindowManager) Yd.c.f16186a.getValue()).getCurrentWindowMetrics();
-        Oe.k.d(currentWindowMetrics, "getCurrentWindowMetrics(...)");
+        WindowMetrics currentWindowMetrics = ((WindowManager) b.f17899a.getValue()).getCurrentWindowMetrics();
+        k.d(currentWindowMetrics, "getCurrentWindowMetrics(...)");
         WindowInsets windowInsets = currentWindowMetrics.getWindowInsets();
-        Oe.k.d(windowInsets, "getWindowInsets(...)");
+        k.d(windowInsets, "getWindowInsets(...)");
         Insets insetsIgnoringVisibility = windowInsets.getInsetsIgnoringVisibility(WindowInsets.Type.systemBars());
-        Oe.k.d(insetsIgnoringVisibility, "getInsetsIgnoringVisibility(...)");
+        k.d(insetsIgnoringVisibility, "getInsetsIgnoringVisibility(...)");
         Insets insetsIgnoringVisibility2 = windowInsets.getInsetsIgnoringVisibility(WindowInsets.Type.displayCutout());
-        Oe.k.d(insetsIgnoringVisibility2, "getInsetsIgnoringVisibility(...)");
-        return new Rect(Math.max(Math.max(insetsIgnoringVisibility.left, insetsIgnoringVisibility2.left), this.f30138q) + currentWindowMetrics.getBounds().left, Math.max(Math.max(insetsIgnoringVisibility.top, insetsIgnoringVisibility2.top), this.f30138q) + currentWindowMetrics.getBounds().top, currentWindowMetrics.getBounds().right - Math.max(Math.max(insetsIgnoringVisibility.right, insetsIgnoringVisibility2.right), this.f30138q), currentWindowMetrics.getBounds().bottom - Math.max(Math.max(insetsIgnoringVisibility.bottom, insetsIgnoringVisibility2.bottom), this.f30138q));
+        k.d(insetsIgnoringVisibility2, "getInsetsIgnoringVisibility(...)");
+        return new Rect(Math.max(Math.max(insetsIgnoringVisibility.left, insetsIgnoringVisibility2.left), this.f29356q) + currentWindowMetrics.getBounds().left, Math.max(Math.max(insetsIgnoringVisibility.top, insetsIgnoringVisibility2.top), this.f29356q) + currentWindowMetrics.getBounds().top, currentWindowMetrics.getBounds().right - Math.max(Math.max(insetsIgnoringVisibility.right, insetsIgnoringVisibility2.right), this.f29356q), currentWindowMetrics.getBounds().bottom - Math.max(Math.max(insetsIgnoringVisibility.bottom, insetsIgnoringVisibility2.bottom), this.f29356q));
     }
 
-    private final i getWidthProp() {
-        return (i) this.f30134D.getValue();
+    private final p013ae.h getWidthProp() {
+        return (p013ae.h) this.f29352D.getValue();
     }
 
-    private final i getXProp() {
-        return (i) this.f30132B.getValue();
+    private final p013ae.h getXProp() {
+        return (p013ae.h) this.f29350B.getValue();
     }
 
-    private final i getYProp() {
-        return (i) this.f30133C.getValue();
+    private final p013ae.h getYProp() {
+        return (p013ae.h) this.f29351C.getValue();
     }
 
-    public static void l(FloatingEdgeView floatingEdgeView, boolean z, d dVar, int i10) {
+    public static void l(FloatingEdgeView floatingEdgeView, boolean z, p013ae.c cVar, int i7) {
         int width;
-        boolean z2 = (i10 & 2) != 0;
-        if ((i10 & 4) != 0) {
-            dVar = null;
+        boolean z2 = (i7 & 2) != 0;
+        if ((i7 & 4) != 0) {
+            cVar = null;
         }
-        c cVar = floatingEdgeView.f30131A;
-        WindowManager.LayoutParams layoutParams = floatingEdgeView.f30143v;
+        c cVar2 = floatingEdgeView.f29349A;
+        WindowManager.LayoutParams layoutParams = floatingEdgeView.f29361v;
         if (layoutParams == null) {
             return;
         }
         Rect safeBounds = floatingEdgeView.getSafeBounds();
         boolean z10 = (floatingEdgeView.getWidth() / 2) + layoutParams.x < safeBounds.centerX();
-        if (z && floatingEdgeView.f30137p) {
-            int width2 = (int) (floatingEdgeView.getWidth() * floatingEdgeView.f30140s);
+        if (z && floatingEdgeView.f29355p) {
+            int width2 = (int) (floatingEdgeView.getWidth() * floatingEdgeView.f29358s);
             width = z10 ? safeBounds.left - (floatingEdgeView.getWidth() - width2) : safeBounds.right - width2;
         } else {
             width = z10 ? safeBounds.left : safeBounds.right - floatingEdgeView.getWidth();
         }
-        int iV = p277t5.a.v(layoutParams.y, safeBounds.top, safeBounds.bottom - floatingEdgeView.getHeight());
+        int iN = p321w7.c.n(layoutParams.y, safeBounds.top, safeBounds.bottom - floatingEdgeView.getHeight());
         if (!z2) {
-            cVar.f();
+            cVar2.l();
             layoutParams.x = width;
-            layoutParams.y = iV;
-            Yd.c.e(floatingEdgeView, layoutParams);
-            if (dVar != null) {
-                dVar.invoke();
+            layoutParams.y = iN;
+            b.e(floatingEdgeView, layoutParams);
+            if (cVar != null) {
+                cVar.invoke();
                 return;
             }
             return;
         }
-        ArrayList arrayList = (ArrayList) cVar.f13243b;
-        cVar.f();
-        FloatingEdgeView floatingEdgeView2 = (FloatingEdgeView) cVar.f13244c;
-        h hVarE = c.e(layoutParams, floatingEdgeView2.getXProp(), width);
-        h hVarE2 = c.e(layoutParams, floatingEdgeView2.getYProp(), iV);
-        if (dVar != null) {
-            final C0186j1 c0186j1 = new C0186j1(new t(), dVar);
-            final int i11 = 0;
-            G2.e eVar = new G2.e() { // from class: Yd.g
+        ArrayList arrayList = (ArrayList) cVar2.f13737b;
+        cVar2.l();
+        FloatingEdgeView floatingEdgeView2 = (FloatingEdgeView) cVar2.f13738c;
+        h hVarK = c.k(layoutParams, floatingEdgeView2.getXProp(), width);
+        h hVarK2 = c.k(layoutParams, floatingEdgeView2.getYProp(), iN);
+        if (cVar != null) {
+            final C0201d1 c0201d1 = new C0201d1(new t(), cVar);
+            final int i10 = 0;
+            G2.e eVar = new G2.e() { // from class: ae.f
+                @Override // G2.e
+                public final void a(G2.f fVar, boolean z11, float f10, float f11) {
+                    switch (i10) {
+                        case 0:
+                            c0201d1.h(fVar, Boolean.valueOf(z11), Float.valueOf(f10), Float.valueOf(f11));
+                            break;
+                        default:
+                            c0201d1.h(fVar, Boolean.valueOf(z11), Float.valueOf(f10), Float.valueOf(f11));
+                            break;
+                    }
+                }
+            };
+            ArrayList arrayList2 = hVarK.j;
+            if (!arrayList2.contains(eVar)) {
+                arrayList2.add(eVar);
+            }
+            final int i11 = 1;
+            G2.e eVar2 = new G2.e() { // from class: ae.f
                 @Override // G2.e
                 public final void a(G2.f fVar, boolean z11, float f10, float f11) {
                     switch (i11) {
                         case 0:
-                            c0186j1.h(fVar, Boolean.valueOf(z11), Float.valueOf(f10), Float.valueOf(f11));
+                            c0201d1.h(fVar, Boolean.valueOf(z11), Float.valueOf(f10), Float.valueOf(f11));
                             break;
                         default:
-                            c0186j1.h(fVar, Boolean.valueOf(z11), Float.valueOf(f10), Float.valueOf(f11));
+                            c0201d1.h(fVar, Boolean.valueOf(z11), Float.valueOf(f10), Float.valueOf(f11));
                             break;
                     }
                 }
             };
-            ArrayList arrayList2 = hVarE.j;
-            if (!arrayList2.contains(eVar)) {
-                arrayList2.add(eVar);
-            }
-            final int i12 = 1;
-            G2.e eVar2 = new G2.e() { // from class: Yd.g
-                @Override // G2.e
-                public final void a(G2.f fVar, boolean z11, float f10, float f11) {
-                    switch (i12) {
-                        case 0:
-                            c0186j1.h(fVar, Boolean.valueOf(z11), Float.valueOf(f10), Float.valueOf(f11));
-                            break;
-                        default:
-                            c0186j1.h(fVar, Boolean.valueOf(z11), Float.valueOf(f10), Float.valueOf(f11));
-                            break;
-                    }
-                }
-            };
-            ArrayList arrayList3 = hVarE2.j;
+            ArrayList arrayList3 = hVarK2.j;
             if (!arrayList3.contains(eVar2)) {
                 arrayList3.add(eVar2);
             }
         }
-        arrayList.add(hVarE);
-        arrayList.add(hVarE2);
+        arrayList.add(hVarK);
+        arrayList.add(hVarK2);
         Iterator it = arrayList.iterator();
         while (it.hasNext()) {
             ((h) it.next()).c();
@@ -273,66 +274,66 @@ public class FloatingEdgeView extends FloatingGestureView {
 
     @Override // com.remote.widget.floatwindow.FloatingGestureView
     public final void b(float f10, float f11) {
-        WindowManager.LayoutParams layoutParams = this.f30143v;
+        WindowManager.LayoutParams layoutParams = this.f29361v;
         if (layoutParams == null) {
             return;
         }
-        float f12 = this.f30146y + f10;
-        this.f30146y = f12;
+        float f12 = this.f29364y + f10;
+        this.f29364y = f12;
         float f13 = this.z + f11;
         this.z = f13;
-        int i10 = (int) f12;
-        int i11 = (int) f13;
-        if (i10 == 0 && i11 == 0) {
+        int i7 = (int) f12;
+        int i10 = (int) f13;
+        if (i7 == 0 && i10 == 0) {
             return;
         }
-        layoutParams.x += i10;
-        layoutParams.y += i11;
-        this.f30146y = f12 - i10;
-        this.z = f13 - i11;
-        Yd.c.e(this, layoutParams);
+        layoutParams.x += i7;
+        layoutParams.y += i10;
+        this.f29364y = f12 - i7;
+        this.z = f13 - i10;
+        b.e(this, layoutParams);
     }
 
     @Override // com.remote.widget.floatwindow.FloatingGestureView
     public final void c(boolean z) {
         if (z) {
-            this.f30146y = 0.0f;
+            this.f29364y = 0.0f;
             this.z = 0.0f;
         }
-        if (z || !this.f30136o) {
+        if (z || !this.f29354o) {
             return;
         }
         l(this, i(), null, 6);
     }
 
-    public final void f(WindowManager.LayoutParams layoutParams, float f10, int i10, int i11) {
-        this.f30144w = layoutParams.width;
-        this.f30145x = layoutParams.height;
-        float fU = p277t5.a.u(f10, this.f30141t, 1.0f);
-        layoutParams.width = (int) (this.f30144w * fU);
-        layoutParams.height = (int) (this.f30145x * fU);
-        layoutParams.x = i10;
-        layoutParams.y = i11;
+    public final void f(WindowManager.LayoutParams layoutParams, float f10, int i7, int i10) {
+        this.f29362w = layoutParams.width;
+        this.f29363x = layoutParams.height;
+        float fM = p321w7.c.m(f10, this.f29359t, 1.0f);
+        layoutParams.width = (int) (this.f29362w * fM);
+        layoutParams.height = (int) (this.f29363x * fM);
+        layoutParams.x = i7;
+        layoutParams.y = i10;
         layoutParams.flags |= 256;
-        this.f30143v = layoutParams;
-        Yd.c.a(this, layoutParams);
+        this.f29361v = layoutParams;
+        b.a(this, layoutParams);
     }
 
-    public final e getCallback() {
-        return this.f30142u;
+    public final d getCallback() {
+        return this.f29360u;
     }
 
     public final float getCurrentScale() {
         WindowManager.LayoutParams layoutParams;
-        int i10 = this.f30144w;
-        if (i10 > 0 && (layoutParams = this.f30143v) != null) {
-            return layoutParams.width / i10;
+        int i7 = this.f29362w;
+        if (i7 > 0 && (layoutParams = this.f29361v) != null) {
+            return layoutParams.width / i7;
         }
         return 1.0f;
     }
 
     public final int getCurrentX() {
-        WindowManager.LayoutParams layoutParams = this.f30143v;
+        WindowManager.LayoutParams layoutParams = this.f29361v;
         if (layoutParams != null) {
             return layoutParams.x;
         }
@@ -340,7 +341,7 @@ public class FloatingEdgeView extends FloatingGestureView {
     }
 
     public final int getCurrentY() {
-        WindowManager.LayoutParams layoutParams = this.f30143v;
+        WindowManager.LayoutParams layoutParams = this.f29361v;
         if (layoutParams != null) {
             return layoutParams.y;
         }
@@ -348,67 +349,67 @@ public class FloatingEdgeView extends FloatingGestureView {
     }
 
     public final boolean getEdgeEnabled() {
-        return this.f30136o;
+        return this.f29354o;
     }
 
     public final int getEdgeMarginPx() {
-        return this.f30138q;
+        return this.f29356q;
     }
 
     public final float getMinScale() {
-        return this.f30141t;
+        return this.f29359t;
     }
 
     public final boolean getStashEnabled() {
-        return this.f30137p;
+        return this.f29355p;
     }
 
     public final float getStashThreshold() {
-        return this.f30139r;
+        return this.f29357r;
     }
 
     public final float getStashVisibleRatio() {
-        return this.f30140s;
+        return this.f29358s;
     }
 
-    public final f h(float f10, float f11, float f12) {
+    public final p013ae.e h(float f10, float f11, float f12) {
+        int i7;
         int i10;
-        int i11;
-        WindowManager.LayoutParams layoutParams = this.f30143v;
-        if (layoutParams == null || (i10 = layoutParams.width) == 0 || (i11 = layoutParams.height) == 0) {
+        WindowManager.LayoutParams layoutParams = this.f29361v;
+        if (layoutParams == null || (i7 = layoutParams.width) == 0 || (i10 = layoutParams.height) == 0) {
             return null;
         }
-        int i12 = (int) (this.f30144w * f10);
-        int i13 = (int) (this.f30145x * f10);
+        int i11 = (int) (this.f29362w * f10);
+        int i12 = (int) (this.f29363x * f10);
         float f13 = 1;
-        return new f(i12, i13, layoutParams.x + ((int) ((f13 - (i12 / i10)) * f11)), layoutParams.y + ((int) ((f13 - (i13 / i11)) * f12)));
+        return new p013ae.e(i11, i12, layoutParams.x + ((int) ((f13 - (i11 / i7)) * f11)), layoutParams.y + ((int) ((f13 - (i12 / i10)) * f12)));
     }
 
     public final boolean i() {
         WindowManager.LayoutParams layoutParams;
-        if (!this.f30136o || !this.f30137p || (layoutParams = this.f30143v) == null || getWidth() == 0) {
+        if (!this.f29354o || !this.f29355p || (layoutParams = this.f29361v) == null || getWidth() == 0) {
             return false;
         }
         Rect safeBounds = getSafeBounds();
-        int i10 = layoutParams.x;
-        int i11 = safeBounds.left;
-        return ((float) ((i10 < i11 ? i11 - i10 : 0) + (getWidth() + i10 > safeBounds.right ? (getWidth() + layoutParams.x) - safeBounds.right : 0))) / ((float) getWidth()) > this.f30139r;
+        int i7 = layoutParams.x;
+        int i10 = safeBounds.left;
+        return ((float) ((i7 < i10 ? i10 - i7 : 0) + (getWidth() + i7 > safeBounds.right ? (getWidth() + layoutParams.x) - safeBounds.right : 0))) / ((float) getWidth()) > this.f29357r;
     }
 
-    public final k j() {
-        WindowManager.LayoutParams layoutParams = this.f30143v;
+    public final l j() {
+        WindowManager.LayoutParams layoutParams = this.f29361v;
         if (layoutParams == null) {
-            return new k(0, 0);
+            return new l(0, 0);
         }
         Rect safeBounds = getSafeBounds();
-        return new k(Integer.valueOf((getWidth() / 2) + layoutParams.x < safeBounds.centerX() ? safeBounds.left : safeBounds.right - getWidth()), Integer.valueOf(p277t5.a.v(layoutParams.y, safeBounds.top, safeBounds.bottom - getHeight())));
+        return new l(Integer.valueOf((getWidth() / 2) + layoutParams.x < safeBounds.centerX() ? safeBounds.left : safeBounds.right - getWidth()), Integer.valueOf(p321w7.c.n(layoutParams.y, safeBounds.top, safeBounds.bottom - getHeight())));
     }
 
     public final void k(float f10) {
-        e eVar = this.f30142u;
-        if (eVar != null) {
-            ScreenSurfaceFloatView screenSurfaceFloatView = (ScreenSurfaceFloatView) ((m) eVar).f48469a;
-            if (screenSurfaceFloatView.getLayer().f10342g.getVisibility() == 0) {
+        d dVar = this.f29360u;
+        if (dVar != null) {
+            ScreenSurfaceFloatView screenSurfaceFloatView = (ScreenSurfaceFloatView) ((G) dVar).f46770b;
+            if (screenSurfaceFloatView.getLayer().f10420g.getVisibility() == 0) {
                 screenSurfaceFloatView.z();
             }
             ScreenSurfaceFloatView.w(screenSurfaceFloatView, f10);
@@ -417,67 +418,67 @@ public class FloatingEdgeView extends FloatingGestureView {
 
     public final void m() {
         if (Build.VERSION.SDK_INT >= 29) {
-            setSystemGestureExclusionRects(D5.a.M(new Rect(0, 0, getWidth(), getHeight())));
+            setSystemGestureExclusionRects(p143je.c.M(new Rect(0, 0, getWidth(), getHeight())));
         }
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public void onAttachedToWindow() {
         super.onAttachedToWindow();
-        if (this.f30136o) {
-            addOnLayoutChangeListener(new S0(6, this));
+        if (this.f29354o) {
+            addOnLayoutChangeListener(new K0(6, this));
         }
     }
 
     @Override // android.view.View
     public final void onConfigurationChanged(Configuration configuration) {
-        Oe.k.e(configuration, "newConfig");
+        k.e(configuration, "newConfig");
         super.onConfigurationChanged(configuration);
-        if (this.f30136o) {
-            addOnLayoutChangeListener(new S0(6, this));
+        if (this.f29354o) {
+            addOnLayoutChangeListener(new K0(6, this));
         }
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        this.f30131A.f();
-        this.f30143v = null;
+        this.f29349A.l();
+        this.f29361v = null;
     }
 
     @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
-        super.onLayout(z, i10, i11, i12, i13);
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
+        super.onLayout(z, i7, i10, i11, i12);
         if (z) {
             m();
         }
     }
 
-    public final void setCallback(e eVar) {
-        this.f30142u = eVar;
+    public final void setCallback(d dVar) {
+        this.f29360u = dVar;
     }
 
     public final void setEdgeEnabled(boolean z) {
-        this.f30136o = z;
+        this.f29354o = z;
     }
 
-    public final void setEdgeMarginPx(int i10) {
-        this.f30138q = i10;
+    public final void setEdgeMarginPx(int i7) {
+        this.f29356q = i7;
     }
 
     public final void setMinScale(float f10) {
-        this.f30141t = p277t5.a.u(f10, 0.1f, 1.0f);
+        this.f29359t = p321w7.c.m(f10, 0.1f, 1.0f);
     }
 
     public final void setStashEnabled(boolean z) {
-        this.f30137p = z;
+        this.f29355p = z;
     }
 
     public final void setStashThreshold(float f10) {
-        this.f30139r = p277t5.a.u(f10, 0.0f, 1.0f);
+        this.f29357r = p321w7.c.m(f10, 0.0f, 1.0f);
     }
 
     public final void setStashVisibleRatio(float f10) {
-        this.f30140s = p277t5.a.u(f10, 0.0f, 1.0f);
+        this.f29358s = p321w7.c.m(f10, 0.0f, 1.0f);
     }
 }

@@ -5,7 +5,7 @@ import java.util.BitSet;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class io implements jm<io, Object>, Serializable, Cloneable {
 
@@ -55,39 +55,39 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
     private static final kc f561a = new kc("PushMetaInfo");
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final ju f31769a = new ju("", (byte) 11, 1);
+    private static final ju f30989a = new ju("", (byte) 11, 1);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final ju f31770b = new ju("", (byte) 10, 2);
+    private static final ju f30990b = new ju("", (byte) 10, 2);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final ju f31771c = new ju("", (byte) 11, 3);
+    private static final ju f30991c = new ju("", (byte) 11, 3);
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static final ju f31772d = new ju("", (byte) 11, 4);
+    private static final ju f30992d = new ju("", (byte) 11, 4);
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static final ju f31773e = new ju("", (byte) 11, 5);
+    private static final ju f30993e = new ju("", (byte) 11, 5);
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static final ju f31774f = new ju("", (byte) 8, 6);
+    private static final ju f30994f = new ju("", (byte) 8, 6);
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private static final ju f31775g = new ju("", (byte) 11, 7);
+    private static final ju f30995g = new ju("", (byte) 11, 7);
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private static final ju f31776h = new ju("", (byte) 8, 8);
+    private static final ju f30996h = new ju("", (byte) 8, 8);
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private static final ju f31777i = new ju("", (byte) 8, 9);
+    private static final ju f30997i = new ju("", (byte) 8, 9);
     private static final ju j = new ju("", (byte) 13, 10);
     private static final ju k = new ju("", (byte) 13, 11);
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private static final ju f31778l = new ju("", (byte) 2, 12);
+    private static final ju f30998l = new ju("", (byte) 2, 12);
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private static final ju f31779m = new ju("", (byte) 13, 13);
+    private static final ju f30999m = new ju("", (byte) 13, 13);
 
     public io() {
         this.f565a = new BitSet(5);
@@ -95,22 +95,22 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public io m617a() {
+    public io m616a() {
         return new io(this);
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public boolean m625b() {
+    public boolean m624b() {
         return this.f565a.get(0);
     }
 
     /* JADX INFO: renamed from: c, reason: collision with other method in class */
-    public boolean m627c() {
+    public boolean m626c() {
         return this.f569b != null;
     }
 
     /* JADX INFO: renamed from: d, reason: collision with other method in class */
-    public boolean m628d() {
+    public boolean m627d() {
         return this.f572c != null;
     }
 
@@ -120,7 +120,7 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
 
     public boolean equals(Object obj) {
         if (obj != null && (obj instanceof io)) {
-            return m622a((io) obj);
+            return m621a((io) obj);
         }
         return false;
     }
@@ -176,7 +176,7 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
         sb2.append(", ");
         sb2.append("messageTs:");
         sb2.append(this.f563a);
-        if (m627c()) {
+        if (m626c()) {
             sb2.append(", ");
             sb2.append("topic:");
             String str2 = this.f569b;
@@ -186,7 +186,7 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
                 sb2.append(str2);
             }
         }
-        if (m628d()) {
+        if (m627d()) {
             sb2.append(", ");
             sb2.append("title:");
             String str3 = this.f572c;
@@ -271,17 +271,17 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public String m618a() {
+    public String m617a() {
         return this.f564a;
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public String m623b() {
+    public String m622b() {
         return this.f569b;
     }
 
     /* JADX INFO: renamed from: c, reason: collision with other method in class */
-    public String m626c() {
+    public String m625c() {
         return this.f572c;
     }
 
@@ -318,14 +318,14 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
         this.f565a = bitSet;
         bitSet.clear();
         this.f565a.or(ioVar.f565a);
-        if (ioVar.m621a()) {
+        if (ioVar.m620a()) {
             this.f564a = ioVar.f564a;
         }
         this.f563a = ioVar.f563a;
-        if (ioVar.m627c()) {
+        if (ioVar.m626c()) {
             this.f569b = ioVar.f569b;
         }
-        if (ioVar.m628d()) {
+        if (ioVar.m627d()) {
             this.f572c = ioVar.f572c;
         }
         if (ioVar.e()) {
@@ -362,7 +362,7 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m621a() {
+    public boolean m620a() {
         return this.f564a != null;
     }
 
@@ -379,7 +379,7 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public long m616a() {
+    public long m615a() {
         return this.f563a;
     }
 
@@ -395,14 +395,14 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
         this.f565a.set(0, z);
     }
 
-    public io b(int i10) {
-        this.f568b = i10;
+    public io b(int i7) {
+        this.f568b = i7;
         c(true);
         return this;
     }
 
-    public io c(int i10) {
-        this.f571c = i10;
+    public io c(int i7) {
+        this.f571c = i7;
         d(true);
         return this;
     }
@@ -411,8 +411,8 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
         return this.f562a;
     }
 
-    public io a(int i10) {
-        this.f562a = i10;
+    public io a(int i7) {
+        this.f562a = i7;
         b(true);
         return this;
     }
@@ -432,55 +432,55 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public Map<String, String> m624b() {
+    public Map<String, String> m623b() {
         return this.f570b;
     }
 
     @Override // com.xiaomi.push.jm
     public void b(jx jxVar) throws jy {
-        m620a();
+        m619a();
         jxVar.a(f561a);
         if (this.f564a != null) {
-            jxVar.a(f31769a);
+            jxVar.a(f30989a);
             jxVar.a(this.f564a);
             jxVar.b();
         }
-        jxVar.a(f31770b);
+        jxVar.a(f30990b);
         jxVar.a(this.f563a);
         jxVar.b();
-        if (this.f569b != null && m627c()) {
-            jxVar.a(f31771c);
+        if (this.f569b != null && m626c()) {
+            jxVar.a(f30991c);
             jxVar.a(this.f569b);
             jxVar.b();
         }
-        if (this.f572c != null && m628d()) {
-            jxVar.a(f31772d);
+        if (this.f572c != null && m627d()) {
+            jxVar.a(f30992d);
             jxVar.a(this.f572c);
             jxVar.b();
         }
         if (this.f574d != null && e()) {
-            jxVar.a(f31773e);
+            jxVar.a(f30993e);
             jxVar.a(this.f574d);
             jxVar.b();
         }
         if (f()) {
-            jxVar.a(f31774f);
-            jxVar.mo746a(this.f562a);
+            jxVar.a(f30994f);
+            jxVar.mo745a(this.f562a);
             jxVar.b();
         }
         if (this.f575e != null && g()) {
-            jxVar.a(f31775g);
+            jxVar.a(f30995g);
             jxVar.a(this.f575e);
             jxVar.b();
         }
         if (h()) {
-            jxVar.a(f31776h);
-            jxVar.mo746a(this.f568b);
+            jxVar.a(f30996h);
+            jxVar.mo745a(this.f568b);
             jxVar.b();
         }
         if (i()) {
-            jxVar.a(f31777i);
-            jxVar.mo746a(this.f571c);
+            jxVar.a(f30997i);
+            jxVar.mo745a(this.f571c);
             jxVar.b();
         }
         if (this.f566a != null && j()) {
@@ -504,12 +504,12 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
             jxVar.b();
         }
         if (m()) {
-            jxVar.a(f31778l);
+            jxVar.a(f30998l);
             jxVar.a(this.f567a);
             jxVar.b();
         }
         if (this.f573c != null && n()) {
-            jxVar.a(f31779m);
+            jxVar.a(f30999m);
             jxVar.a(new jw((byte) 11, (byte) 11, this.f573c.size()));
             for (Map.Entry<String, String> entry3 : this.f573c.entrySet()) {
                 jxVar.a(entry3.getKey());
@@ -519,11 +519,11 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
             jxVar.b();
         }
         jxVar.c();
-        jxVar.mo745a();
+        jxVar.mo744a();
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public Map<String, String> m619a() {
+    public Map<String, String> m618a() {
         return this.f566a;
     }
 
@@ -533,23 +533,23 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m622a(io ioVar) {
+    public boolean m621a(io ioVar) {
         if (ioVar == null) {
             return false;
         }
-        boolean zM621a = m621a();
-        boolean zM621a2 = ioVar.m621a();
-        if (((zM621a || zM621a2) && !(zM621a && zM621a2 && this.f564a.equals(ioVar.f564a))) || this.f563a != ioVar.f563a) {
+        boolean zM620a = m620a();
+        boolean zM620a2 = ioVar.m620a();
+        if (((zM620a || zM620a2) && !(zM620a && zM620a2 && this.f564a.equals(ioVar.f564a))) || this.f563a != ioVar.f563a) {
             return false;
         }
-        boolean zM627c = m627c();
-        boolean zM627c2 = ioVar.m627c();
-        if ((zM627c || zM627c2) && !(zM627c && zM627c2 && this.f569b.equals(ioVar.f569b))) {
+        boolean zM626c = m626c();
+        boolean zM626c2 = ioVar.m626c();
+        if ((zM626c || zM626c2) && !(zM626c && zM626c2 && this.f569b.equals(ioVar.f569b))) {
             return false;
         }
-        boolean zM628d = m628d();
-        boolean zM628d2 = ioVar.m628d();
-        if ((zM628d || zM628d2) && !(zM628d && zM628d2 && this.f572c.equals(ioVar.f572c))) {
+        boolean zM627d = m627d();
+        boolean zM627d2 = ioVar.m627d();
+        if ((zM627d || zM627d2) && !(zM627d && zM627d2 && this.f572c.equals(ioVar.f572c))) {
             return false;
         }
         boolean zE = e();
@@ -619,32 +619,32 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
         if (!getClass().equals(ioVar.getClass())) {
             return getClass().getName().compareTo(ioVar.getClass().getName());
         }
-        int iCompareTo = Boolean.valueOf(m621a()).compareTo(Boolean.valueOf(ioVar.m621a()));
+        int iCompareTo = Boolean.valueOf(m620a()).compareTo(Boolean.valueOf(ioVar.m620a()));
         if (iCompareTo != 0) {
             return iCompareTo;
         }
-        if (m621a() && (iA13 = jn.a(this.f564a, ioVar.f564a)) != 0) {
+        if (m620a() && (iA13 = jn.a(this.f564a, ioVar.f564a)) != 0) {
             return iA13;
         }
-        int iCompareTo2 = Boolean.valueOf(m625b()).compareTo(Boolean.valueOf(ioVar.m625b()));
+        int iCompareTo2 = Boolean.valueOf(m624b()).compareTo(Boolean.valueOf(ioVar.m624b()));
         if (iCompareTo2 != 0) {
             return iCompareTo2;
         }
-        if (m625b() && (iA12 = jn.a(this.f563a, ioVar.f563a)) != 0) {
+        if (m624b() && (iA12 = jn.a(this.f563a, ioVar.f563a)) != 0) {
             return iA12;
         }
-        int iCompareTo3 = Boolean.valueOf(m627c()).compareTo(Boolean.valueOf(ioVar.m627c()));
+        int iCompareTo3 = Boolean.valueOf(m626c()).compareTo(Boolean.valueOf(ioVar.m626c()));
         if (iCompareTo3 != 0) {
             return iCompareTo3;
         }
-        if (m627c() && (iA11 = jn.a(this.f569b, ioVar.f569b)) != 0) {
+        if (m626c() && (iA11 = jn.a(this.f569b, ioVar.f569b)) != 0) {
             return iA11;
         }
-        int iCompareTo4 = Boolean.valueOf(m628d()).compareTo(Boolean.valueOf(ioVar.m628d()));
+        int iCompareTo4 = Boolean.valueOf(m627d()).compareTo(Boolean.valueOf(ioVar.m627d()));
         if (iCompareTo4 != 0) {
             return iCompareTo4;
         }
-        if (m628d() && (iA10 = jn.a(this.f572c, ioVar.f572c)) != 0) {
+        if (m627d() && (iA10 = jn.a(this.f572c, ioVar.f572c)) != 0) {
             return iA10;
         }
         int iCompareTo5 = Boolean.valueOf(e()).compareTo(Boolean.valueOf(ioVar.e()));
@@ -715,30 +715,30 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
 
     @Override // com.xiaomi.push.jm
     public void a(jx jxVar) throws jy {
-        jxVar.mo741a();
+        jxVar.mo740a();
         while (true) {
-            ju juVarMo737a = jxVar.mo737a();
-            byte b4 = juVarMo737a.f31989a;
+            ju juVarMo736a = jxVar.mo736a();
+            byte b4 = juVarMo736a.f31209a;
             if (b4 == 0) {
                 jxVar.f();
-                if (m625b()) {
-                    m620a();
+                if (m624b()) {
+                    m619a();
                     return;
                 }
                 throw new jy("Required field 'messageTs' was not found in serialized data! Struct: " + toString());
             }
-            int i10 = 0;
-            switch (juVarMo737a.f833a) {
+            int i7 = 0;
+            switch (juVarMo736a.f833a) {
                 case 1:
                     if (b4 == 11) {
-                        this.f564a = jxVar.mo742a();
+                        this.f564a = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 2:
                     if (b4 == 10) {
-                        this.f563a = jxVar.mo736a();
+                        this.f563a = jxVar.mo735a();
                         a(true);
                     } else {
                         ka.a(jxVar, b4);
@@ -746,28 +746,28 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
                     break;
                 case 3:
                     if (b4 == 11) {
-                        this.f569b = jxVar.mo742a();
+                        this.f569b = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 4:
                     if (b4 == 11) {
-                        this.f572c = jxVar.mo742a();
+                        this.f572c = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 5:
                     if (b4 == 11) {
-                        this.f574d = jxVar.mo742a();
+                        this.f574d = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 6:
                     if (b4 == 8) {
-                        this.f562a = jxVar.mo735a();
+                        this.f562a = jxVar.mo734a();
                         b(true);
                     } else {
                         ka.a(jxVar, b4);
@@ -775,14 +775,14 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
                     break;
                 case 7:
                     if (b4 == 11) {
-                        this.f575e = jxVar.mo742a();
+                        this.f575e = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 8:
                     if (b4 == 8) {
-                        this.f568b = jxVar.mo735a();
+                        this.f568b = jxVar.mo734a();
                         c(true);
                     } else {
                         ka.a(jxVar, b4);
@@ -790,7 +790,7 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
                     break;
                 case 9:
                     if (b4 == 8) {
-                        this.f571c = jxVar.mo735a();
+                        this.f571c = jxVar.mo734a();
                         d(true);
                     } else {
                         ka.a(jxVar, b4);
@@ -798,11 +798,11 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
                     break;
                 case 10:
                     if (b4 == 13) {
-                        jw jwVarMo739a = jxVar.mo739a();
-                        this.f566a = new HashMap(jwVarMo739a.f835a * 2);
-                        while (i10 < jwVarMo739a.f835a) {
-                            this.f566a.put(jxVar.mo742a(), jxVar.mo742a());
-                            i10++;
+                        jw jwVarMo738a = jxVar.mo738a();
+                        this.f566a = new HashMap(jwVarMo738a.f835a * 2);
+                        while (i7 < jwVarMo738a.f835a) {
+                            this.f566a.put(jxVar.mo741a(), jxVar.mo741a());
+                            i7++;
                         }
                         jxVar.h();
                     } else {
@@ -811,11 +811,11 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
                     break;
                 case 11:
                     if (b4 == 13) {
-                        jw jwVarMo739a2 = jxVar.mo739a();
-                        this.f570b = new HashMap(jwVarMo739a2.f835a * 2);
-                        while (i10 < jwVarMo739a2.f835a) {
-                            this.f570b.put(jxVar.mo742a(), jxVar.mo742a());
-                            i10++;
+                        jw jwVarMo738a2 = jxVar.mo738a();
+                        this.f570b = new HashMap(jwVarMo738a2.f835a * 2);
+                        while (i7 < jwVarMo738a2.f835a) {
+                            this.f570b.put(jxVar.mo741a(), jxVar.mo741a());
+                            i7++;
                         }
                         jxVar.h();
                     } else {
@@ -824,7 +824,7 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
                     break;
                 case 12:
                     if (b4 == 2) {
-                        this.f567a = jxVar.mo747a();
+                        this.f567a = jxVar.mo746a();
                         e(true);
                     } else {
                         ka.a(jxVar, b4);
@@ -832,11 +832,11 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
                     break;
                 case 13:
                     if (b4 == 13) {
-                        jw jwVarMo739a3 = jxVar.mo739a();
-                        this.f573c = new HashMap(jwVarMo739a3.f835a * 2);
-                        while (i10 < jwVarMo739a3.f835a) {
-                            this.f573c.put(jxVar.mo742a(), jxVar.mo742a());
-                            i10++;
+                        jw jwVarMo738a3 = jxVar.mo738a();
+                        this.f573c = new HashMap(jwVarMo738a3.f835a * 2);
+                        while (i7 < jwVarMo738a3.f835a) {
+                            this.f573c.put(jxVar.mo741a(), jxVar.mo741a());
+                            i7++;
                         }
                         jxVar.h();
                     } else {
@@ -852,7 +852,7 @@ public class io implements jm<io, Object>, Serializable, Cloneable {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m620a() throws jy {
+    public void m619a() throws jy {
         if (this.f564a != null) {
             return;
         }

@@ -1,47 +1,89 @@
 package Pf;
 
-import android.net.http.X509TrustManagerExtensions;
-import java.security.cert.CertificateException;
-import java.security.cert.X509Certificate;
-import java.util.List;
-import javax.net.ssl.SSLPeerUnverifiedException;
-import javax.net.ssl.X509TrustManager;
+import com.netease.ntunisdk.okhttp3.internal.http2.Header;
+import com.xiaomi.mipush.sdk.Constants;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class b extends Yf.a {
+public final class b {
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public static final Wf.m f11279d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public static final Wf.m f11280e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public static final Wf.m f11281f;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public static final Wf.m f11282g;
+
+    /* JADX INFO: renamed from: h, reason: collision with root package name */
+    public static final Wf.m f11283h;
+
+    /* JADX INFO: renamed from: i, reason: collision with root package name */
+    public static final Wf.m f11284i;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final X509TrustManager f11363a;
+    public final Wf.m f11285a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final X509TrustManagerExtensions f11364b;
+    public final Wf.m f11286b;
 
-    public b(X509TrustManager x509TrustManager, X509TrustManagerExtensions x509TrustManagerExtensions) {
-        this.f11363a = x509TrustManager;
-        this.f11364b = x509TrustManagerExtensions;
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final int f11287c;
+
+    static {
+        Wf.m mVar = Wf.m.f15221d;
+        f11279d = p151k8.c.f(Constants.COLON_SEPARATOR);
+        f11280e = p151k8.c.f(Header.RESPONSE_STATUS_UTF8);
+        f11281f = p151k8.c.f(Header.TARGET_METHOD_UTF8);
+        f11282g = p151k8.c.f(Header.TARGET_PATH_UTF8);
+        f11283h = p151k8.c.f(Header.TARGET_SCHEME_UTF8);
+        f11284i = p151k8.c.f(Header.TARGET_AUTHORITY_UTF8);
+    }
+
+    public b(Wf.m mVar, Wf.m mVar2) {
+        Qe.k.e(mVar, "name");
+        Qe.k.e(mVar2, "value");
+        this.f11285a = mVar;
+        this.f11286b = mVar2;
+        this.f11287c = mVar2.d() + mVar.d() + 32;
     }
 
     public final boolean equals(Object obj) {
-        return (obj instanceof b) && ((b) obj).f11363a == this.f11363a;
-    }
-
-    @Override // Yf.a
-    public final List g(List list, String str) throws SSLPeerUnverifiedException {
-        Oe.k.e(list, "chain");
-        Oe.k.e(str, "hostname");
-        try {
-            List<X509Certificate> listCheckServerTrusted = this.f11364b.checkServerTrusted((X509Certificate[]) list.toArray(new X509Certificate[0]), "RSA", str);
-            Oe.k.d(listCheckServerTrusted, "x509TrustManagerExtensio…ficates, \"RSA\", hostname)");
-            return listCheckServerTrusted;
-        } catch (CertificateException e5) {
-            SSLPeerUnverifiedException sSLPeerUnverifiedException = new SSLPeerUnverifiedException(e5.getMessage());
-            sSLPeerUnverifiedException.initCause(e5);
-            throw sSLPeerUnverifiedException;
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof b)) {
+            return false;
+        }
+        b bVar = (b) obj;
+        return Qe.k.a(this.f11285a, bVar.f11285a) && Qe.k.a(this.f11286b, bVar.f11286b);
     }
 
     public final int hashCode() {
-        return System.identityHashCode(this.f11363a);
+        return this.f11286b.hashCode() + (this.f11285a.hashCode() * 31);
+    }
+
+    public final String toString() {
+        return this.f11285a.s() + ": " + this.f11286b.s();
+    }
+
+    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
+    public b(String str, String str2) {
+        this(p151k8.c.f(str), p151k8.c.f(str2));
+        Qe.k.e(str, "name");
+        Qe.k.e(str2, "value");
+        Wf.m mVar = Wf.m.f15221d;
+    }
+
+    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
+    public b(Wf.m mVar, String str) {
+        this(mVar, p151k8.c.f(str));
+        Qe.k.e(mVar, "name");
+        Qe.k.e(str, "value");
+        Wf.m mVar2 = Wf.m.f15221d;
     }
 }

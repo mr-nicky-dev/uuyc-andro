@@ -1,6 +1,6 @@
 .class public final synthetic Lio/sentry/android/core/f0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -450,7 +450,7 @@
     move-result-object v8
 
     .line 187
-    invoke-interface {v10, v11, v9, v12, v8}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v10, v11, v9, v12, v8}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 188
     .line 189

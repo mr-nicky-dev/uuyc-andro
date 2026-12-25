@@ -3,28 +3,28 @@ package F6;
 import android.graphics.Typeface;
 import com.google.android.material.chip.Chip;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class g extends p056db.a {
+public final class g extends p121i1.c {
 
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f5864a;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ int f6546d;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Object f5865b;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ Object f6547e;
 
-    public /* synthetic */ g(int i10, Object obj) {
-        this.f5864a = i10;
-        this.f5865b = obj;
+    public /* synthetic */ g(int i7, Object obj) {
+        this.f6546d = i7;
+        this.f6547e = obj;
     }
 
-    @Override // p056db.a
-    public final void G(int i10) {
-        switch (this.f5864a) {
+    @Override // p121i1.c
+    public final void N(int i7) {
+        switch (this.f6546d) {
             case 0:
-                i iVar = (i) this.f5865b;
-                iVar.f5870e = true;
-                h hVar = (h) iVar.f5871f.get();
+                i iVar = (i) this.f6547e;
+                iVar.f6552e = true;
+                h hVar = (h) iVar.f6553f.get();
                 if (hVar != null) {
                     hVar.a();
                 }
@@ -32,14 +32,14 @@ public final class g extends p056db.a {
         }
     }
 
-    @Override // p056db.a
-    public final void H(Typeface typeface, boolean z) {
-        switch (this.f5864a) {
+    @Override // p121i1.c
+    public final void O(Typeface typeface, boolean z) {
+        switch (this.f6546d) {
             case 0:
                 if (!z) {
-                    i iVar = (i) this.f5865b;
-                    iVar.f5870e = true;
-                    h hVar = (h) iVar.f5871f.get();
+                    i iVar = (i) this.f6547e;
+                    iVar.f6552e = true;
+                    h hVar = (h) iVar.f6553f.get();
                     if (hVar != null) {
                         hVar.a();
                     }
@@ -47,15 +47,15 @@ public final class g extends p056db.a {
                 }
                 break;
             default:
-                Chip chip = (Chip) this.f5865b;
-                p321w6.c cVar = chip.f23691e;
-                chip.setText(cVar.f47951n1 ? cVar.f47904E : chip.getText());
+                Chip chip = (Chip) this.f6547e;
+                p320w6.c cVar = chip.f22922e;
+                chip.setText(cVar.f48066n1 ? cVar.f48018E : chip.getText());
                 chip.requestLayout();
                 chip.invalidate();
                 break;
         }
     }
 
-    private final void P(int i10) {
+    private final void U(int i7) {
     }
 }

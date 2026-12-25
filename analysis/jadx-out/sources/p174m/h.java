@@ -9,110 +9,110 @@ import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
 import androidx.appcompat.view.menu.a;
+import com.meizu.cloud.pushsdk.handler.e;
 import java.lang.reflect.Constructor;
-import p032c0.c0;
-import p188n.n;
-import p306v2.AbstractC2656c;
+import p190n.n;
+import p305v2.AbstractC2629c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class h {
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    public CharSequence f41320A;
+    public CharSequence f41137A;
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    public CharSequence f41321B;
+    public CharSequence f41138B;
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    public final /* synthetic */ i f41324E;
+    public final /* synthetic */ i f41141E;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Menu f41325a;
+    public final Menu f41142a;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public boolean f41332h;
+    public boolean f41149h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public int f41333i;
+    public int f41150i;
     public int j;
     public CharSequence k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public CharSequence f41334l;
+    public CharSequence f41151l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public int f41335m;
+    public int f41152m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public char f41336n;
+    public char f41153n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public int f41337o;
+    public int f41154o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public char f41338p;
+    public char f41155p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public int f41339q;
+    public int f41156q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public int f41340r;
+    public int f41157r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public boolean f41341s;
+    public boolean f41158s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public boolean f41342t;
+    public boolean f41159t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public boolean f41343u;
+    public boolean f41160u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public int f41344v;
+    public int f41161v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public int f41345w;
+    public int f41162w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public String f41346x;
+    public String f41163x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public String f41347y;
-    public AbstractC2656c z;
+    public String f41164y;
+    public AbstractC2629c z;
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    public ColorStateList f41322C = null;
+    public ColorStateList f41139C = null;
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    public PorterDuff.Mode f41323D = null;
+    public PorterDuff.Mode f41140D = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f41326b = 0;
+    public int f41143b = 0;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f41327c = 0;
+    public int f41144c = 0;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f41328d = 0;
+    public int f41145d = 0;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f41329e = 0;
+    public int f41146e = 0;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f41330f = true;
+    public boolean f41147f = true;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public boolean f41331g = true;
+    public boolean f41148g = true;
 
     public h(i iVar, Menu menu) {
-        this.f41324E = iVar;
-        this.f41325a = menu;
+        this.f41141E = iVar;
+        this.f41142a = menu;
     }
 
     public final Object a(String str, Class[] clsArr, Object[] objArr) {
         try {
-            Constructor<?> constructor = Class.forName(str, false, this.f41324E.f41352c.getClassLoader()).getConstructor(clsArr);
+            Constructor<?> constructor = Class.forName(str, false, this.f41141E.f41169c.getClassLoader()).getConstructor(clsArr);
             constructor.setAccessible(true);
             return constructor.newInstance(objArr);
         } catch (Exception e5) {
@@ -122,114 +122,114 @@ public final class h {
     }
 
     public final void b(MenuItem menuItem) {
-        i iVar = this.f41324E;
-        Context context = iVar.f41352c;
+        i iVar = this.f41141E;
+        Context context = iVar.f41169c;
         boolean z = false;
-        menuItem.setChecked(this.f41341s).setVisible(this.f41342t).setEnabled(this.f41343u).setCheckable(this.f41340r >= 1).setTitleCondensed(this.f41334l).setIcon(this.f41335m);
-        int i10 = this.f41344v;
-        if (i10 >= 0) {
-            menuItem.setShowAsAction(i10);
+        menuItem.setChecked(this.f41158s).setVisible(this.f41159t).setEnabled(this.f41160u).setCheckable(this.f41157r >= 1).setTitleCondensed(this.f41151l).setIcon(this.f41152m);
+        int i7 = this.f41161v;
+        if (i7 >= 0) {
+            menuItem.setShowAsAction(i7);
         }
-        if (this.f41347y != null) {
+        if (this.f41164y != null) {
             if (context.isRestricted()) {
                 throw new IllegalStateException("The android:onClick attribute cannot be used within a restricted context");
             }
-            if (iVar.f41353d == null) {
-                iVar.f41353d = i.a(context);
+            if (iVar.f41170d == null) {
+                iVar.f41170d = i.a(context);
             }
-            Object obj = iVar.f41353d;
-            String str = this.f41347y;
+            Object obj = iVar.f41170d;
+            String str = this.f41164y;
             g gVar = new g();
-            gVar.f41318a = obj;
+            gVar.f41135a = obj;
             Class<?> cls = obj.getClass();
             try {
-                gVar.f41319b = cls.getMethod(str, g.f41317c);
+                gVar.f41136b = cls.getMethod(str, g.f41134c);
                 menuItem.setOnMenuItemClickListener(gVar);
             } catch (Exception e5) {
-                StringBuilder sbK = c0.k("Couldn't resolve menu item onClick handler ", str, " in class ");
-                sbK.append(cls.getName());
-                InflateException inflateException = new InflateException(sbK.toString());
+                StringBuilder sbJ = e.j("Couldn't resolve menu item onClick handler ", str, " in class ");
+                sbJ.append(cls.getName());
+                InflateException inflateException = new InflateException(sbJ.toString());
                 inflateException.initCause(e5);
                 throw inflateException;
             }
         }
-        if (this.f41340r >= 2) {
+        if (this.f41157r >= 2) {
             if (menuItem instanceof n) {
                 n nVar = (n) menuItem;
-                nVar.f42041x = (nVar.f42041x & (-5)) | 4;
+                nVar.f42263x = (nVar.f42263x & (-5)) | 4;
             } else if (menuItem instanceof a) {
                 a aVar = (a) menuItem;
-                p221p2.a aVar2 = aVar.f17699c;
+                p219p2.a aVar2 = aVar.f18239c;
                 try {
-                    if (aVar.f17700d == null) {
-                        aVar.f17700d = aVar2.getClass().getDeclaredMethod("setExclusiveCheckable", Boolean.TYPE);
+                    if (aVar.f18240d == null) {
+                        aVar.f18240d = aVar2.getClass().getDeclaredMethod("setExclusiveCheckable", Boolean.TYPE);
                     }
-                    aVar.f17700d.invoke(aVar2, Boolean.TRUE);
+                    aVar.f18240d.invoke(aVar2, Boolean.TRUE);
                 } catch (Exception e8) {
                     Log.w("MenuItemWrapper", "Error while calling setExclusiveCheckable", e8);
                 }
             }
         }
-        String str2 = this.f41346x;
+        String str2 = this.f41163x;
         if (str2 != null) {
-            menuItem.setActionView((View) a(str2, i.f41348e, iVar.f41350a));
+            menuItem.setActionView((View) a(str2, i.f41165e, iVar.f41167a));
             z = true;
         }
-        int i11 = this.f41345w;
-        if (i11 > 0) {
+        int i10 = this.f41162w;
+        if (i10 > 0) {
             if (z) {
                 Log.w("SupportMenuInflater", "Ignoring attribute 'itemActionViewLayout'. Action view already specified.");
             } else {
-                menuItem.setActionView(i11);
+                menuItem.setActionView(i10);
             }
         }
-        AbstractC2656c abstractC2656c = this.z;
-        if (abstractC2656c != null) {
-            if (menuItem instanceof p221p2.a) {
-                ((p221p2.a) menuItem).a(abstractC2656c);
+        AbstractC2629c abstractC2629c = this.z;
+        if (abstractC2629c != null) {
+            if (menuItem instanceof p219p2.a) {
+                ((p219p2.a) menuItem).a(abstractC2629c);
             } else {
                 Log.w("MenuItemCompat", "setActionProvider: item does not implement SupportMenuItem; ignoring");
             }
         }
-        CharSequence charSequence = this.f41320A;
-        boolean z2 = menuItem instanceof p221p2.a;
+        CharSequence charSequence = this.f41137A;
+        boolean z2 = menuItem instanceof p219p2.a;
         if (z2) {
-            ((p221p2.a) menuItem).setContentDescription(charSequence);
+            ((p219p2.a) menuItem).setContentDescription(charSequence);
         } else {
             menuItem.setContentDescription(charSequence);
         }
-        CharSequence charSequence2 = this.f41321B;
+        CharSequence charSequence2 = this.f41138B;
         if (z2) {
-            ((p221p2.a) menuItem).setTooltipText(charSequence2);
+            ((p219p2.a) menuItem).setTooltipText(charSequence2);
         } else {
             menuItem.setTooltipText(charSequence2);
         }
-        char c10 = this.f41336n;
-        int i12 = this.f41337o;
+        char c10 = this.f41153n;
+        int i11 = this.f41154o;
         if (z2) {
-            ((p221p2.a) menuItem).setAlphabeticShortcut(c10, i12);
+            ((p219p2.a) menuItem).setAlphabeticShortcut(c10, i11);
         } else {
-            menuItem.setAlphabeticShortcut(c10, i12);
+            menuItem.setAlphabeticShortcut(c10, i11);
         }
-        char c11 = this.f41338p;
-        int i13 = this.f41339q;
+        char c11 = this.f41155p;
+        int i12 = this.f41156q;
         if (z2) {
-            ((p221p2.a) menuItem).setNumericShortcut(c11, i13);
+            ((p219p2.a) menuItem).setNumericShortcut(c11, i12);
         } else {
-            menuItem.setNumericShortcut(c11, i13);
+            menuItem.setNumericShortcut(c11, i12);
         }
-        PorterDuff.Mode mode = this.f41323D;
+        PorterDuff.Mode mode = this.f41140D;
         if (mode != null) {
             if (z2) {
-                ((p221p2.a) menuItem).setIconTintMode(mode);
+                ((p219p2.a) menuItem).setIconTintMode(mode);
             } else {
                 menuItem.setIconTintMode(mode);
             }
         }
-        ColorStateList colorStateList = this.f41322C;
+        ColorStateList colorStateList = this.f41139C;
         if (colorStateList != null) {
             if (z2) {
-                ((p221p2.a) menuItem).setIconTintList(colorStateList);
+                ((p219p2.a) menuItem).setIconTintList(colorStateList);
             } else {
                 menuItem.setIconTintList(colorStateList);
             }

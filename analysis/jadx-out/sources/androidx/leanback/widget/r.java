@@ -1,110 +1,110 @@
 package androidx.leanback.widget;
 
-import C0.C0268v;
-import X.C0898h;
+import C0.C0187x;
+import X.C0926h;
 import com.huawei.hms.framework.common.NetworkUtil;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class r {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public C1191t f19767b;
+    public C1223t f20316b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f19768c;
+    public boolean f20317c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f19769d;
+    public int f20318d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f19770e;
+    public int f20319e;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public C0898h[] f19773h;
+    public C0926h[] f20322h;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Object[] f19766a = new Object[1];
+    public final Object[] f20315a = new Object[1];
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public int f19771f = -1;
+    public int f20320f = -1;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public int f19772g = -1;
+    public int f20321g = -1;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public int f19774i = -1;
+    public int f20323i = -1;
 
     public final boolean a() {
-        return b(this.f19768c ? NetworkUtil.UNAVAILABLE : Integer.MIN_VALUE, true);
+        return b(this.f20317c ? NetworkUtil.UNAVAILABLE : Integer.MIN_VALUE, true);
     }
 
-    public abstract boolean b(int i10, boolean z);
+    public abstract boolean b(int i7, boolean z);
 
-    public final boolean c(int i10) {
-        return this.f19772g >= 0 && (!this.f19768c ? g(false, null) < i10 - this.f19769d : i(true, null) > i10 + this.f19769d);
+    public final boolean c(int i7) {
+        return this.f20321g >= 0 && (!this.f20317c ? g(false, null) < i7 - this.f20318d : i(true, null) > i7 + this.f20318d);
     }
 
-    public final boolean d(int i10) {
-        return this.f19772g >= 0 && (!this.f19768c ? i(true, null) > i10 + this.f19769d : g(false, null) < i10 - this.f19769d);
+    public final boolean d(int i7) {
+        return this.f20321g >= 0 && (!this.f20317c ? i(true, null) > i7 + this.f20318d : g(false, null) < i7 - this.f20318d);
     }
 
-    public abstract int f(boolean z, int i10, int[] iArr);
+    public abstract int f(boolean z, int i7, int[] iArr);
 
     public final int g(boolean z, int[] iArr) {
-        return f(z, this.f19768c ? this.f19771f : this.f19772g, iArr);
+        return f(z, this.f20317c ? this.f20320f : this.f20321g, iArr);
     }
 
-    public abstract int h(boolean z, int i10, int[] iArr);
+    public abstract int h(boolean z, int i7, int[] iArr);
 
     public final int i(boolean z, int[] iArr) {
-        return h(z, this.f19768c ? this.f19772g : this.f19771f, iArr);
+        return h(z, this.f20317c ? this.f20321g : this.f20320f, iArr);
     }
 
-    public abstract C0898h[] j(int i10, int i11);
+    public abstract C0926h[] j(int i7, int i10);
 
-    public abstract J4.l k(int i10);
+    public abstract J4.l k(int i7);
 
-    public void l(int i10) {
-        int i11;
-        if (i10 >= 0 && (i11 = this.f19772g) >= 0) {
-            if (i11 >= i10) {
-                this.f19772g = i10 - 1;
+    public void l(int i7) {
+        int i10;
+        if (i7 >= 0 && (i10 = this.f20321g) >= 0) {
+            if (i10 >= i7) {
+                this.f20321g = i7 - 1;
             }
-            if (this.f19772g < this.f19771f) {
-                this.f19772g = -1;
-                this.f19771f = -1;
+            if (this.f20321g < this.f20320f) {
+                this.f20321g = -1;
+                this.f20320f = -1;
             }
-            if (this.f19771f < 0) {
-                this.f19774i = i10;
+            if (this.f20320f < 0) {
+                this.f20323i = i7;
             }
         }
     }
 
-    public abstract boolean m(int i10, boolean z);
+    public abstract boolean m(int i7, boolean z);
 
-    public final void n(int i10) {
-        if (i10 <= 0) {
+    public final void n(int i7) {
+        if (i7 <= 0) {
             throw new IllegalArgumentException();
         }
-        if (this.f19770e == i10) {
+        if (this.f20319e == i7) {
             return;
         }
-        this.f19770e = i10;
-        this.f19773h = new C0898h[i10];
-        for (int i11 = 0; i11 < this.f19770e; i11++) {
-            C0898h[] c0898hArr = this.f19773h;
-            C0898h c0898h = new C0898h();
+        this.f20319e = i7;
+        this.f20322h = new C0926h[i7];
+        for (int i10 = 0; i10 < this.f20319e; i10++) {
+            C0926h[] c0926hArr = this.f20322h;
+            C0926h c0926h = new C0926h();
             int iHighestOneBit = 8;
             if (Integer.bitCount(8) != 1) {
                 iHighestOneBit = Integer.highestOneBit(7) << 1;
             }
-            c0898h.f15105c = iHighestOneBit - 1;
-            c0898h.f15103a = new int[iHighestOneBit];
-            c0898hArr[i11] = c0898h;
+            c0926h.f15364c = iHighestOneBit - 1;
+            c0926h.f15362a = new int[iHighestOneBit];
+            c0926hArr[i10] = c0926h;
         }
     }
 
-    public void e(int i10, int i11, C0268v c0268v) {
+    public void e(int i7, int i10, C0187x c0187x) {
     }
 }

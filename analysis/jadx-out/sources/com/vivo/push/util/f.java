@@ -3,7 +3,7 @@ package com.vivo.push.util;
 import android.text.TextUtils;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class f {
     public static boolean a(long j, long j10) {
@@ -12,7 +12,7 @@ public final class f {
         t.d("ClientReportUtil", sbN.toString());
         com.vivo.push.b.x xVar = new com.vivo.push.b.x(j10);
         HashMap<String, String> map = new HashMap<>();
-        map.put(com.heytap.mcssdk.constant.b.f25275c, String.valueOf(j));
+        map.put(com.heytap.mcssdk.constant.b.f24508c, String.valueOf(j));
         String strA = com.vivo.push.restructure.a.a().e().a();
         if (!TextUtils.isEmpty(strA)) {
             map.put("remoteAppId", strA);

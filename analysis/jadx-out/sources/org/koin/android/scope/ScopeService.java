@@ -1,21 +1,22 @@
 package org.koin.android.scope;
 
-import Vf.f;
+import Ae.q;
+import U3.f;
 import android.app.Service;
-import fg.a;
-import p296u9.m;
-import p357ye.p;
+import hg.a;
+import p099g9.J;
+import p297u9.C2573l;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class ScopeService extends Service implements a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final p f42958a = p179m5.a.K(new f(27, this));
+    public final q f43385a = f.J(new J(3, this));
 
-    @Override // fg.a
-    public final ug.a e() {
-        return (ug.a) this.f42958a.getValue();
+    @Override // hg.a
+    public final wg.a e() {
+        return (wg.a) this.f43385a.getValue();
     }
 
     @Override // android.app.Service
@@ -29,11 +30,11 @@ public abstract class ScopeService extends Service implements a {
     @Override // android.app.Service
     public final void onDestroy() {
         super.onDestroy();
-        ug.a aVarE = e();
+        wg.a aVarE = e();
         aVarE.getClass();
-        m mVar = new m(3, aVarE);
+        C2573l c2573l = new C2573l(12, aVarE);
         synchronized (aVarE) {
-            mVar.invoke();
+            c2573l.invoke();
         }
     }
 }

@@ -1,101 +1,101 @@
 package androidx.leanback.widget.picker;
 
 import A2.b;
-import M3.w;
+import I7.g;
 import O2.a;
 import S2.d;
-import U3.c;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.text.TextUtils;
 import android.text.format.DateFormat;
 import android.util.AttributeSet;
 import android.util.Log;
+import androidx.leanback.widget.AbstractC1210f0;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Calendar;
 import java.util.Locale;
-import p306v2.Q;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class DatePicker extends Picker {
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    public static final int[] f19730C = {5, 2, 1};
+    public static final int[] f20279C = {5, 2, 1};
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    public final Calendar f19731A;
+    public final Calendar f20280A;
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    public final Calendar f19732B;
+    public final Calendar f20281B;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public String f19733p;
+    public String f20282p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public d f19734q;
+    public d f20283q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public d f19735r;
+    public d f20284r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public d f19736s;
+    public d f20285s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public int f19737t;
+    public int f20286t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public int f19738u;
+    public int f20287u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public int f19739v;
+    public int f20288v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public final SimpleDateFormat f19740w;
+    public final SimpleDateFormat f20289w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public final c f19741x;
+    public final g f20290x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public final Calendar f19742y;
+    public final Calendar f20291y;
     public final Calendar z;
 
     public DatePicker(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        this.f19740w = new SimpleDateFormat("MM/dd/yyyy", Locale.getDefault());
+        this.f20289w = new SimpleDateFormat("MM/dd/yyyy", Locale.getDefault());
         Locale locale = Locale.getDefault();
         getContext().getResources();
-        this.f19741x = new c(locale);
-        this.f19732B = w.a0(this.f19732B, locale);
-        this.f19742y = w.a0(this.f19742y, (Locale) this.f19741x.f13243b);
-        this.z = w.a0(this.z, (Locale) this.f19741x.f13243b);
-        this.f19731A = w.a0(this.f19731A, (Locale) this.f19741x.f13243b);
-        d dVar = this.f19734q;
+        this.f20290x = new g(locale);
+        this.f20281B = AbstractC1210f0.r(this.f20281B, locale);
+        this.f20291y = AbstractC1210f0.r(this.f20291y, (Locale) this.f20290x.f7737b);
+        this.z = AbstractC1210f0.r(this.z, (Locale) this.f20290x.f7737b);
+        this.f20280A = AbstractC1210f0.r(this.f20280A, (Locale) this.f20290x.f7737b);
+        d dVar = this.f20283q;
         if (dVar != null) {
-            dVar.f12658d = (String[]) this.f19741x.f13244c;
-            b(this.f19737t, dVar);
+            dVar.f12705d = (String[]) this.f20290x.f7738c;
+            b(this.f20286t, dVar);
         }
-        int[] iArr = a.f10174f;
+        int[] iArr = a.f10256f;
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr);
-        Q.m(this, context, iArr, attributeSet, typedArrayObtainStyledAttributes, 0);
+        O.m(this, context, iArr, attributeSet, typedArrayObtainStyledAttributes, 0);
         try {
             String string = typedArrayObtainStyledAttributes.getString(0);
             String string2 = typedArrayObtainStyledAttributes.getString(1);
             String string3 = typedArrayObtainStyledAttributes.getString(2);
             typedArrayObtainStyledAttributes.recycle();
-            this.f19732B.clear();
-            if (TextUtils.isEmpty(string) || !i(string, this.f19732B)) {
-                this.f19732B.set(1900, 0, 1);
+            this.f20281B.clear();
+            if (TextUtils.isEmpty(string) || !i(string, this.f20281B)) {
+                this.f20281B.set(1900, 0, 1);
             }
-            this.f19742y.setTimeInMillis(this.f19732B.getTimeInMillis());
-            this.f19732B.clear();
-            if (TextUtils.isEmpty(string2) || !i(string2, this.f19732B)) {
-                this.f19732B.set(PushConstants.BROADCAST_MESSAGE_ARRIVE, 0, 1);
+            this.f20291y.setTimeInMillis(this.f20281B.getTimeInMillis());
+            this.f20281B.clear();
+            if (TextUtils.isEmpty(string2) || !i(string2, this.f20281B)) {
+                this.f20281B.set(PushConstants.BROADCAST_MESSAGE_ARRIVE, 0, 1);
             }
-            this.z.setTimeInMillis(this.f19732B.getTimeInMillis());
+            this.z.setTimeInMillis(this.f20281B.getTimeInMillis());
             setDatePickerFormat(TextUtils.isEmpty(string3) ? new String(DateFormat.getDateFormatOrder(context)) : string3);
         } catch (Throwable th) {
             typedArrayObtainStyledAttributes.recycle();
@@ -104,29 +104,29 @@ public class DatePicker extends Picker {
     }
 
     @Override // androidx.leanback.widget.picker.Picker
-    public final void a(int i10, int i11) {
-        this.f19732B.setTimeInMillis(this.f19731A.getTimeInMillis());
-        ArrayList arrayList = this.f19745c;
-        int i12 = (arrayList == null ? null : (d) arrayList.get(i10)).f12655a;
-        if (i10 == this.f19738u) {
-            this.f19732B.add(5, i11 - i12);
-        } else if (i10 == this.f19737t) {
-            this.f19732B.add(2, i11 - i12);
+    public final void a(int i7, int i10) {
+        this.f20281B.setTimeInMillis(this.f20280A.getTimeInMillis());
+        ArrayList arrayList = this.f20294c;
+        int i11 = (arrayList == null ? null : (d) arrayList.get(i7)).f12702a;
+        if (i7 == this.f20287u) {
+            this.f20281B.add(5, i10 - i11);
+        } else if (i7 == this.f20286t) {
+            this.f20281B.add(2, i10 - i11);
         } else {
-            if (i10 != this.f19739v) {
+            if (i7 != this.f20288v) {
                 throw new IllegalArgumentException();
             }
-            this.f19732B.add(1, i11 - i12);
+            this.f20281B.add(1, i10 - i11);
         }
-        j(this.f19732B.get(1), this.f19732B.get(2), this.f19732B.get(5));
+        j(this.f20281B.get(1), this.f20281B.get(2), this.f20281B.get(5));
     }
 
     public long getDate() {
-        return this.f19731A.getTimeInMillis();
+        return this.f20280A.getTimeInMillis();
     }
 
     public String getDatePickerFormat() {
-        return this.f19733p;
+        return this.f20282p;
     }
 
     public long getMaxDate() {
@@ -134,12 +134,12 @@ public class DatePicker extends Picker {
     }
 
     public long getMinDate() {
-        return this.f19742y.getTimeInMillis();
+        return this.f20291y.getTimeInMillis();
     }
 
     public final boolean i(String str, Calendar calendar) {
         try {
-            calendar.setTime(this.f19740w.parse(str));
+            calendar.setTime(this.f20289w.parse(str));
             return true;
         } catch (ParseException unused) {
             Log.w("DatePicker", "Date: " + str + " not in format: MM/dd/yyyy");
@@ -147,34 +147,34 @@ public class DatePicker extends Picker {
         }
     }
 
-    public final void j(int i10, int i11, int i12) {
-        if (this.f19731A.get(1) == i10 && this.f19731A.get(2) == i12 && this.f19731A.get(5) == i11) {
+    public final void j(int i7, int i10, int i11) {
+        if (this.f20280A.get(1) == i7 && this.f20280A.get(2) == i11 && this.f20280A.get(5) == i10) {
             return;
         }
-        this.f19731A.set(i10, i11, i12);
-        if (this.f19731A.before(this.f19742y)) {
-            this.f19731A.setTimeInMillis(this.f19742y.getTimeInMillis());
-        } else if (this.f19731A.after(this.z)) {
-            this.f19731A.setTimeInMillis(this.z.getTimeInMillis());
+        this.f20280A.set(i7, i10, i11);
+        if (this.f20280A.before(this.f20291y)) {
+            this.f20280A.setTimeInMillis(this.f20291y.getTimeInMillis());
+        } else if (this.f20280A.after(this.z)) {
+            this.f20280A.setTimeInMillis(this.z.getTimeInMillis());
         }
-        post(new b(16, this));
+        post(new b(15, this));
     }
 
     public void setDate(long j) {
-        this.f19732B.setTimeInMillis(j);
-        j(this.f19732B.get(1), this.f19732B.get(2), this.f19732B.get(5));
+        this.f20281B.setTimeInMillis(j);
+        j(this.f20281B.get(1), this.f20281B.get(2), this.f20281B.get(5));
     }
 
     public void setDatePickerFormat(String str) {
         if (TextUtils.isEmpty(str)) {
             str = new String(DateFormat.getDateFormatOrder(getContext()));
         }
-        if (TextUtils.equals(this.f19733p, str)) {
+        if (TextUtils.equals(this.f20282p, str)) {
             return;
         }
-        this.f19733p = str;
-        c cVar = this.f19741x;
-        String bestDateTimePattern = DateFormat.getBestDateTimePattern((Locale) cVar.f13243b, str);
+        this.f20282p = str;
+        g gVar = this.f20290x;
+        String bestDateTimePattern = DateFormat.getBestDateTimePattern((Locale) gVar.f7737b, str);
         if (TextUtils.isEmpty(bestDateTimePattern)) {
             bestDateTimePattern = "MM/dd/yyyy";
         }
@@ -183,18 +183,18 @@ public class DatePicker extends Picker {
         char[] cArr = {'Y', 'y', 'M', 'm', 'D', 'd'};
         boolean z = false;
         char c10 = 0;
-        for (int i10 = 0; i10 < bestDateTimePattern.length(); i10++) {
-            char cCharAt = bestDateTimePattern.charAt(i10);
+        for (int i7 = 0; i7 < bestDateTimePattern.length(); i7++) {
+            char cCharAt = bestDateTimePattern.charAt(i7);
             if (cCharAt != ' ') {
                 if (cCharAt != '\'') {
                     if (!z) {
-                        int i11 = 0;
+                        int i10 = 0;
                         while (true) {
-                            if (i11 >= 6) {
+                            if (i10 >= 6) {
                                 sb2.append(cCharAt);
                                 break;
                             } else {
-                                if (cCharAt == cArr[i11]) {
+                                if (cCharAt == cArr[i10]) {
                                     if (cCharAt == c10) {
                                         break;
                                     }
@@ -202,7 +202,7 @@ public class DatePicker extends Picker {
                                     sb2.setLength(0);
                                     break;
                                 }
-                                i11++;
+                                i10++;
                             }
                         }
                     } else {
@@ -222,71 +222,71 @@ public class DatePicker extends Picker {
             throw new IllegalStateException("Separators size: " + arrayList.size() + " must equal the size of datePickerFormat: " + str.length() + " + 1");
         }
         setSeparators(arrayList);
-        this.f19735r = null;
-        this.f19734q = null;
-        this.f19736s = null;
-        this.f19737t = -1;
-        this.f19738u = -1;
-        this.f19739v = -1;
-        String upperCase = str.toUpperCase((Locale) cVar.f13243b);
+        this.f20284r = null;
+        this.f20283q = null;
+        this.f20285s = null;
+        this.f20286t = -1;
+        this.f20287u = -1;
+        this.f20288v = -1;
+        String upperCase = str.toUpperCase((Locale) gVar.f7737b);
         ArrayList arrayList2 = new ArrayList(3);
-        for (int i12 = 0; i12 < upperCase.length(); i12++) {
-            char cCharAt2 = upperCase.charAt(i12);
+        for (int i11 = 0; i11 < upperCase.length(); i11++) {
+            char cCharAt2 = upperCase.charAt(i11);
             if (cCharAt2 == 'D') {
-                if (this.f19735r != null) {
+                if (this.f20284r != null) {
                     throw new IllegalArgumentException("datePicker format error");
                 }
                 d dVar = new d();
-                this.f19735r = dVar;
+                this.f20284r = dVar;
                 arrayList2.add(dVar);
-                this.f19735r.f12659e = "%02d";
-                this.f19738u = i12;
+                this.f20284r.f12706e = "%02d";
+                this.f20287u = i11;
             } else if (cCharAt2 != 'M') {
                 if (cCharAt2 != 'Y') {
                     throw new IllegalArgumentException("datePicker format error");
                 }
-                if (this.f19736s != null) {
+                if (this.f20285s != null) {
                     throw new IllegalArgumentException("datePicker format error");
                 }
                 d dVar2 = new d();
-                this.f19736s = dVar2;
+                this.f20285s = dVar2;
                 arrayList2.add(dVar2);
-                this.f19739v = i12;
-                this.f19736s.f12659e = "%d";
+                this.f20288v = i11;
+                this.f20285s.f12706e = "%d";
             } else {
-                if (this.f19734q != null) {
+                if (this.f20283q != null) {
                     throw new IllegalArgumentException("datePicker format error");
                 }
                 d dVar3 = new d();
-                this.f19734q = dVar3;
+                this.f20283q = dVar3;
                 arrayList2.add(dVar3);
-                this.f19734q.f12658d = (String[]) cVar.f13244c;
-                this.f19737t = i12;
+                this.f20283q.f12705d = (String[]) gVar.f7738c;
+                this.f20286t = i11;
             }
         }
         setColumns(arrayList2);
-        post(new b(16, this));
+        post(new b(15, this));
     }
 
     public void setMaxDate(long j) {
-        this.f19732B.setTimeInMillis(j);
-        if (this.f19732B.get(1) != this.z.get(1) || this.f19732B.get(6) == this.z.get(6)) {
+        this.f20281B.setTimeInMillis(j);
+        if (this.f20281B.get(1) != this.z.get(1) || this.f20281B.get(6) == this.z.get(6)) {
             this.z.setTimeInMillis(j);
-            if (this.f19731A.after(this.z)) {
-                this.f19731A.setTimeInMillis(this.z.getTimeInMillis());
+            if (this.f20280A.after(this.z)) {
+                this.f20280A.setTimeInMillis(this.z.getTimeInMillis());
             }
-            post(new b(16, this));
+            post(new b(15, this));
         }
     }
 
     public void setMinDate(long j) {
-        this.f19732B.setTimeInMillis(j);
-        if (this.f19732B.get(1) != this.f19742y.get(1) || this.f19732B.get(6) == this.f19742y.get(6)) {
-            this.f19742y.setTimeInMillis(j);
-            if (this.f19731A.before(this.f19742y)) {
-                this.f19731A.setTimeInMillis(this.f19742y.getTimeInMillis());
+        this.f20281B.setTimeInMillis(j);
+        if (this.f20281B.get(1) != this.f20291y.get(1) || this.f20281B.get(6) == this.f20291y.get(6)) {
+            this.f20291y.setTimeInMillis(j);
+            if (this.f20280A.before(this.f20291y)) {
+                this.f20280A.setTimeInMillis(this.f20291y.getTimeInMillis());
             }
-            post(new b(16, this));
+            post(new b(15, this));
         }
     }
 }

@@ -9,12 +9,12 @@ import java.security.Signature;
 import java.security.spec.InvalidKeySpecException;
 import java.security.spec.X509EncodedKeySpec;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class aa {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static String f30817a = "RSA";
+    private static String f30034a = "RSA";
 
     public static String a(Key key) {
         return Base64.encodeToString(key.getEncoded(), 2);
@@ -22,7 +22,7 @@ public final class aa {
 
     public static PublicKey a(String str) throws Exception {
         try {
-            return KeyFactory.getInstance(f30817a).generatePublic(new X509EncodedKeySpec(Base64.decode(str, 2)));
+            return KeyFactory.getInstance(f30034a).generatePublic(new X509EncodedKeySpec(Base64.decode(str, 2)));
         } catch (NullPointerException unused) {
             throw new Exception("公钥数据为空");
         } catch (NoSuchAlgorithmException unused2) {

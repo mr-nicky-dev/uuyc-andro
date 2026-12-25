@@ -14,13 +14,13 @@ import com.huawei.hms.push.constant.RemoteMessageConst;
 public class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final String f25216a = "Heytap PUSH";
+    public static final String f24449a = "Heytap PUSH";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final String f25217b = "System Default Channel";
+    private static final String f24450b = "System Default Channel";
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final int f25218c = 3;
+    private static final int f24451c = 3;
 
     public void a(final Context context) {
         f.a(new Runnable() { // from class: com.heytap.mcssdk.b.a.1
@@ -31,21 +31,21 @@ public class a {
                 }
                 String string = context.getString(R.string.system_default_channel);
                 if (TextUtils.isEmpty(string)) {
-                    string = a.f25217b;
+                    string = a.f24450b;
                 }
-                e.c().a(a.this.a(context, a.f25216a, string, 3));
+                e.c().a(a.this.a(context, a.f24449a, string, 3));
             }
         });
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     @TargetApi(26)
-    public boolean a(Context context, String str, String str2, int i10) {
+    public boolean a(Context context, String str, String str2, int i7) {
         NotificationManager notificationManager;
         if (context == null || (notificationManager = (NotificationManager) context.getSystemService(RemoteMessageConst.NOTIFICATION)) == null) {
             return false;
         }
-        notificationManager.createNotificationChannel(new NotificationChannel(str, str2, i10));
+        notificationManager.createNotificationChannel(new NotificationChannel(str, str2, i7));
         return true;
     }
 }

@@ -1,6 +1,6 @@
 .class public final LN6/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LN6/m;
@@ -484,39 +484,7 @@
     .end packed-switch
 .end method
 
-.method public c(LN6/d;)LN6/d;
-    .locals 2
-
-    .line 1
-    instance-of v0, p1, LN6/k;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    return-object p1
-
-    .line 6
-    :cond_0
-    new-instance v0, LN6/b;
-
-    .line 7
-    .line 8
-    iget v1, p0, LN6/h;->b:F
-
-    .line 9
-    .line 10
-    invoke-direct {v0, v1, p1}, LN6/b;-><init>(FLN6/d;)V
-
-    .line 11
-    .line 12
-    .line 13
-    return-object v0
-.end method
-
-.method public d(ILo1/S;[I[I)V
+.method public c(ILo1/S;[I[I)V
     .locals 0
 
     .line 1
@@ -585,6 +553,38 @@
         :pswitch_1
         :pswitch_0
     .end packed-switch
+.end method
+
+.method public d(LN6/d;)LN6/d;
+    .locals 2
+
+    .line 1
+    instance-of v0, p1, LN6/k;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    return-object p1
+
+    .line 6
+    :cond_0
+    new-instance v0, LN6/b;
+
+    .line 7
+    .line 8
+    iget v1, p0, LN6/h;->b:F
+
+    .line 9
+    .line 10
+    invoke-direct {v0, v1, p1}, LN6/b;-><init>(FLN6/d;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-object v0
 .end method
 
 .method public f(Lk1/k;)V

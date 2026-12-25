@@ -1,45 +1,45 @@
 package D6;
 
-import Oe.k;
+import Qe.k;
 import android.graphics.PointF;
 import android.graphics.Rect;
 import android.util.Property;
 import android.view.View;
 import com.remote.widget.view.GVSwitch;
 import java.util.WeakHashMap;
-import p275t3.w;
-import p306v2.Q;
+import p277t3.w;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a extends Property {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f4158a;
+    public final /* synthetic */ int f4515a;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ a(Class cls, String str, int i10) {
+    public /* synthetic */ a(Class cls, String str, int i7) {
         super(cls, str);
-        this.f4158a = i10;
+        this.f4515a = i7;
     }
 
     @Override // android.util.Property
     public final Object get(Object obj) {
-        switch (this.f4158a) {
+        switch (this.f4515a) {
             case 0:
                 return Float.valueOf(((View) obj).getLayoutParams().width);
             case 1:
                 return Float.valueOf(((View) obj).getLayoutParams().height);
             case 2:
-                WeakHashMap weakHashMap = Q.f47586a;
+                WeakHashMap weakHashMap = O.f47660a;
                 return Float.valueOf(((View) obj).getPaddingStart());
             case 3:
-                WeakHashMap weakHashMap2 = Q.f47586a;
+                WeakHashMap weakHashMap2 = O.f47660a;
                 return Float.valueOf(((View) obj).getPaddingEnd());
             case 4:
                 GVSwitch gVSwitch = (GVSwitch) obj;
                 k.e(gVSwitch, "object");
-                return Float.valueOf(gVSwitch.f30216n);
+                return Float.valueOf(gVSwitch.f29434n);
             case 5:
                 return null;
             case 6:
@@ -51,16 +51,16 @@ public final class a extends Property {
             case 9:
                 return null;
             case 10:
-                return Float.valueOf(w.f46253a.g0((View) obj));
+                return Float.valueOf(w.f45488a.q((View) obj));
             default:
-                WeakHashMap weakHashMap3 = Q.f47586a;
+                WeakHashMap weakHashMap3 = O.f47660a;
                 return ((View) obj).getClipBounds();
         }
     }
 
     @Override // android.util.Property
     public final void set(Object obj, Object obj2) {
-        switch (this.f4158a) {
+        switch (this.f4515a) {
             case 0:
                 View view = (View) obj;
                 view.getLayoutParams().width = ((Float) obj2).intValue();
@@ -75,12 +75,12 @@ public final class a extends Property {
                 View view3 = (View) obj;
                 int iIntValue = ((Float) obj2).intValue();
                 int paddingTop = view3.getPaddingTop();
-                WeakHashMap weakHashMap = Q.f47586a;
+                WeakHashMap weakHashMap = O.f47660a;
                 view3.setPaddingRelative(iIntValue, paddingTop, view3.getPaddingEnd(), view3.getPaddingBottom());
                 break;
             case 3:
                 View view4 = (View) obj;
-                WeakHashMap weakHashMap2 = Q.f47586a;
+                WeakHashMap weakHashMap2 = O.f47660a;
                 view4.setPaddingRelative(view4.getPaddingStart(), view4.getPaddingTop(), ((Float) obj2).intValue(), view4.getPaddingBottom());
                 break;
             case 4:
@@ -90,33 +90,33 @@ public final class a extends Property {
                 gVSwitch.setThumbPosition(fFloatValue);
                 break;
             case 5:
-                p275t3.e eVar = (p275t3.e) obj;
+                p277t3.e eVar = (p277t3.e) obj;
                 PointF pointF = (PointF) obj2;
                 eVar.getClass();
-                eVar.f46190a = Math.round(pointF.x);
+                eVar.f45425a = Math.round(pointF.x);
                 int iRound = Math.round(pointF.y);
-                eVar.f46191b = iRound;
-                int i10 = eVar.f46195f + 1;
-                eVar.f46195f = i10;
-                if (i10 == eVar.f46196g) {
-                    w.a(eVar.f46194e, eVar.f46190a, iRound, eVar.f46192c, eVar.f46193d);
-                    eVar.f46195f = 0;
-                    eVar.f46196g = 0;
+                eVar.f45426b = iRound;
+                int i7 = eVar.f45430f + 1;
+                eVar.f45430f = i7;
+                if (i7 == eVar.f45431g) {
+                    w.a(eVar.f45429e, eVar.f45425a, iRound, eVar.f45427c, eVar.f45428d);
+                    eVar.f45430f = 0;
+                    eVar.f45431g = 0;
                 }
                 break;
             case 6:
-                p275t3.e eVar2 = (p275t3.e) obj;
+                p277t3.e eVar2 = (p277t3.e) obj;
                 PointF pointF2 = (PointF) obj2;
                 eVar2.getClass();
-                eVar2.f46192c = Math.round(pointF2.x);
+                eVar2.f45427c = Math.round(pointF2.x);
                 int iRound2 = Math.round(pointF2.y);
-                eVar2.f46193d = iRound2;
-                int i11 = eVar2.f46196g + 1;
-                eVar2.f46196g = i11;
-                if (eVar2.f46195f == i11) {
-                    w.a(eVar2.f46194e, eVar2.f46190a, eVar2.f46191b, eVar2.f46192c, iRound2);
-                    eVar2.f46195f = 0;
-                    eVar2.f46196g = 0;
+                eVar2.f45428d = iRound2;
+                int i10 = eVar2.f45431g + 1;
+                eVar2.f45431g = i10;
+                if (eVar2.f45430f == i10) {
+                    w.a(eVar2.f45429e, eVar2.f45425a, eVar2.f45426b, eVar2.f45427c, iRound2);
+                    eVar2.f45430f = 0;
+                    eVar2.f45431g = 0;
                 }
                 break;
             case 7:
@@ -138,10 +138,10 @@ public final class a extends Property {
                 break;
             case 10:
                 float fFloatValue2 = ((Float) obj2).floatValue();
-                w.f46253a.B0((View) obj, fFloatValue2);
+                w.f45488a.J((View) obj, fFloatValue2);
                 break;
             default:
-                WeakHashMap weakHashMap3 = Q.f47586a;
+                WeakHashMap weakHashMap3 = O.f47660a;
                 ((View) obj).setClipBounds((Rect) obj2);
                 break;
         }

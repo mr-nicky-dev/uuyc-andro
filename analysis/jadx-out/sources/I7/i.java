@@ -3,266 +3,268 @@ package I7;
 import com.netease.ntunisdk.base.utils.HashUtil;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class i {
 
     /* JADX INFO: renamed from: t0, reason: collision with root package name */
-    public static boolean f7511t0 = false;
+    public static boolean f7743t0 = false;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f7536a = 0;
+    public int f7769a = 0;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f7538b = 0;
+    public int f7771b = 0;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f7540c = 0;
+    public int f7773c = 0;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f7542d = 0;
+    public int f7775d = 0;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f7544e = 0;
+    public int f7777e = 0;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public int f7546f = 0;
+    public int f7779f = 0;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public int f7548g = 0;
+    public int f7781g = 0;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public long f7550h = 0;
+    public long f7783h = 0;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public volatile int f7552i = 0;
+    public volatile int f7785i = 0;
     public volatile int j = 0;
     public volatile int k = 0;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final HashMap f7556l = new HashMap();
+    public final HashMap f7789l = new HashMap();
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final HashMap f7558m = new HashMap();
+    public final HashMap f7791m = new HashMap();
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public volatile int f7560n = 0;
+    public volatile int f7793n = 0;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public long f7562o = 0;
+    public long f7795o = 0;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public final HashMap f7564p = new HashMap();
+    public final HashMap f7797p = new HashMap();
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public final HashMap f7566q = new HashMap();
+    public final HashMap f7799q = new HashMap();
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public final HashMap f7568r = new HashMap();
+    public final HashMap f7801r = new HashMap();
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public long f7570s = 0;
+    public long f7803s = 0;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public long f7572t = 0;
+    public long f7805t = 0;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public long f7573u = 0;
+    public long f7806u = 0;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public long f7574v = 0;
+    public long f7807v = 0;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public long f7575w = 0;
+    public long f7808w = 0;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public String f7576x = null;
+    public String f7809x = null;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public String f7577y = null;
+    public String f7810y = null;
     public String z = "";
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    public boolean f7512A = false;
+    public boolean f7744A = false;
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    public final boolean f7513B = true;
+    public final boolean f7745B = true;
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    public int f7514C = 3;
+    public int f7746C = 3;
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    public long f7515D = 0;
+    public long f7747D = 0;
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    public String f7516E = "-1";
+    public String f7748E = "-1";
 
     /* JADX INFO: renamed from: F, reason: collision with root package name */
-    public boolean f7517F = false;
+    public boolean f7749F = false;
 
     /* JADX INFO: renamed from: G, reason: collision with root package name */
-    public String f7518G = null;
+    public String f7750G = null;
 
     /* JADX INFO: renamed from: H, reason: collision with root package name */
-    public String f7519H = "false";
+    public String f7751H = "false";
 
     /* JADX INFO: renamed from: I, reason: collision with root package name */
-    public boolean f7520I = true;
+    public boolean f7752I = true;
     public boolean J = false;
 
     /* JADX INFO: renamed from: K, reason: collision with root package name */
-    public long f7521K = 524288;
+    public long f7753K = 524288;
 
     /* JADX INFO: renamed from: L, reason: collision with root package name */
-    public long f7522L = 0;
+    public long f7754L = 0;
 
     /* JADX INFO: renamed from: M, reason: collision with root package name */
-    public String f7523M = null;
+    public String f7755M = null;
 
     /* JADX INFO: renamed from: N, reason: collision with root package name */
-    public boolean f7524N = true;
+    public boolean f7756N = true;
 
     /* JADX INFO: renamed from: O, reason: collision with root package name */
-    public int f7525O = 3;
+    public int f7757O = 3;
 
     /* JADX INFO: renamed from: P, reason: collision with root package name */
-    public int f7526P = 0;
+    public int f7758P = 0;
 
     /* JADX INFO: renamed from: Q, reason: collision with root package name */
-    public String f7527Q = null;
+    public String f7759Q = null;
 
     /* JADX INFO: renamed from: R, reason: collision with root package name */
-    public float f7528R = 0.0f;
-    public float S = 0.0f;
+    public float f7760R = 0.0f;
+
+    /* JADX INFO: renamed from: S, reason: collision with root package name */
+    public float f7761S = 0.0f;
 
     /* JADX INFO: renamed from: T, reason: collision with root package name */
-    public int f7529T = -1;
+    public int f7762T = -1;
 
     /* JADX INFO: renamed from: U, reason: collision with root package name */
-    public boolean f7530U = false;
+    public boolean f7763U = false;
 
     /* JADX INFO: renamed from: V, reason: collision with root package name */
-    public String f7531V = HashUtil.Algorithm.MD5;
+    public String f7764V = HashUtil.Algorithm.MD5;
 
     /* JADX INFO: renamed from: W, reason: collision with root package name */
-    public boolean f7532W = true;
+    public boolean f7765W = true;
 
     /* JADX INFO: renamed from: X, reason: collision with root package name */
-    public long f7533X = -1;
+    public long f7766X = -1;
 
     /* JADX INFO: renamed from: Y, reason: collision with root package name */
-    public int f7534Y = 0;
+    public int f7767Y = 0;
 
     /* JADX INFO: renamed from: Z, reason: collision with root package name */
-    public int f7535Z = 0;
+    public int f7768Z = 0;
 
     /* JADX INFO: renamed from: a0, reason: collision with root package name */
-    public long f7537a0 = -1;
+    public long f7770a0 = -1;
 
     /* JADX INFO: renamed from: b0, reason: collision with root package name */
-    public long f7539b0 = -1;
+    public long f7772b0 = -1;
 
     /* JADX INFO: renamed from: c0, reason: collision with root package name */
-    public long f7541c0 = -1;
+    public long f7774c0 = -1;
 
     /* JADX INFO: renamed from: d0, reason: collision with root package name */
-    public long f7543d0 = -1;
+    public long f7776d0 = -1;
 
     /* JADX INFO: renamed from: e0, reason: collision with root package name */
-    public long f7545e0 = -1;
+    public long f7778e0 = -1;
 
     /* JADX INFO: renamed from: f0, reason: collision with root package name */
-    public long f7547f0 = -1;
+    public long f7780f0 = -1;
 
     /* JADX INFO: renamed from: g0, reason: collision with root package name */
-    public long f7549g0 = -1;
+    public long f7782g0 = -1;
 
     /* JADX INFO: renamed from: h0, reason: collision with root package name */
-    public long f7551h0 = -1;
+    public long f7784h0 = -1;
 
     /* JADX INFO: renamed from: i0, reason: collision with root package name */
-    public long f7553i0 = -1;
+    public long f7786i0 = -1;
 
     /* JADX INFO: renamed from: j0, reason: collision with root package name */
-    public long f7554j0 = -1;
+    public long f7787j0 = -1;
 
     /* JADX INFO: renamed from: k0, reason: collision with root package name */
-    public final HashMap f7555k0 = new HashMap();
+    public final HashMap f7788k0 = new HashMap();
 
     /* JADX INFO: renamed from: l0, reason: collision with root package name */
-    public int f7557l0 = -100;
+    public int f7790l0 = -100;
 
     /* JADX INFO: renamed from: m0, reason: collision with root package name */
-    public final HashMap f7559m0 = new HashMap();
+    public final HashMap f7792m0 = new HashMap();
 
     /* JADX INFO: renamed from: n0, reason: collision with root package name */
-    public final HashMap f7561n0 = new HashMap();
+    public final HashMap f7794n0 = new HashMap();
 
     /* JADX INFO: renamed from: o0, reason: collision with root package name */
-    public boolean f7563o0 = false;
+    public boolean f7796o0 = false;
 
     /* JADX INFO: renamed from: p0, reason: collision with root package name */
-    public final HashMap f7565p0 = new HashMap();
+    public final HashMap f7798p0 = new HashMap();
 
     /* JADX INFO: renamed from: q0, reason: collision with root package name */
-    public boolean f7567q0 = false;
+    public boolean f7800q0 = false;
 
     /* JADX INFO: renamed from: r0, reason: collision with root package name */
-    public final HashMap f7569r0 = new HashMap();
+    public final HashMap f7802r0 = new HashMap();
 
     /* JADX INFO: renamed from: s0, reason: collision with root package name */
-    public boolean f7571s0 = false;
+    public boolean f7804s0 = false;
 
     public final int A() {
         return this.j;
     }
 
     public final int B() {
-        return this.f7542d;
+        return this.f7775d;
     }
 
     public final int C() {
-        return this.f7548g;
+        return this.f7781g;
     }
 
     public final int D() {
-        return this.f7546f;
+        return this.f7779f;
     }
 
     public final long E() {
-        return this.f7550h;
+        return this.f7783h;
     }
 
     public final long F() {
-        return this.f7572t;
+        return this.f7805t;
     }
 
     public final int G() {
-        return this.f7525O;
+        return this.f7757O;
     }
 
     public final long H() {
-        return this.f7545e0;
+        return this.f7778e0;
     }
 
     public final long I() {
-        return this.f7541c0;
+        return this.f7774c0;
     }
 
     public final long J() {
-        return this.f7543d0;
+        return this.f7776d0;
     }
 
     public final long K() {
-        return this.f7539b0;
+        return this.f7772b0;
     }
 
     public final long L() {
-        return this.f7537a0;
+        return this.f7770a0;
     }
 
     public final boolean M() {
-        return this.f7563o0;
+        return this.f7796o0;
     }
 
     public final boolean N() {
@@ -270,140 +272,140 @@ public final class i {
     }
 
     public final boolean O() {
-        return this.f7567q0;
+        return this.f7800q0;
     }
 
     public final boolean P() {
-        return this.f7512A;
+        return this.f7744A;
     }
 
     public final boolean Q() {
-        return this.f7524N;
+        return this.f7756N;
     }
 
-    public final void R(int i10) {
-        int i11 = this.f7557l0;
-        if (2 == i11 || 14 == i11) {
+    public final void R(int i7) {
+        int i10 = this.f7790l0;
+        if (2 == i10 || 14 == i10) {
             return;
         }
-        this.f7557l0 = i10;
+        this.f7790l0 = i7;
     }
 
     public final void S() {
-        U7.b.l("任务开始时间=" + this.f7537a0);
-        U7.b.l("解析参数开始时间=" + this.f7539b0 + ", 目前已花费时间=" + (this.f7539b0 - this.f7537a0));
-        U7.b.l("解析参数结束时间=" + this.f7541c0 + ", 目前已花费时间=" + (this.f7541c0 - this.f7537a0));
-        U7.b.l("HTTPDNS开始时间=" + this.f7543d0 + ", 目前已花费时间=" + (this.f7543d0 - this.f7537a0));
-        U7.b.l("HTTPDNS结束时间=" + this.f7545e0 + ", 目前已花费时间=" + (this.f7545e0 - this.f7537a0));
-        U7.b.l("下载配置文件开始时间=" + this.f7547f0 + ", 目前已花费时间=" + (this.f7547f0 - this.f7537a0));
-        U7.b.l("下载配置文件结束时间=" + this.f7549g0 + ", 目前已花费时间=" + (this.f7549g0 - this.f7537a0));
-        U7.b.l("下载文件开始文件=" + this.f7551h0 + ", 目前已花费时间=" + (this.f7551h0 - this.f7537a0));
-        U7.b.l("下载文件结束时间=" + this.f7553i0 + ", 目前已花费时间=" + (this.f7553i0 - this.f7537a0) + ", 纯网络花费时间=" + (this.f7553i0 - this.f7551h0));
+        U7.b.l("任务开始时间=" + this.f7770a0);
+        U7.b.l("解析参数开始时间=" + this.f7772b0 + ", 目前已花费时间=" + (this.f7772b0 - this.f7770a0));
+        U7.b.l("解析参数结束时间=" + this.f7774c0 + ", 目前已花费时间=" + (this.f7774c0 - this.f7770a0));
+        U7.b.l("HTTPDNS开始时间=" + this.f7776d0 + ", 目前已花费时间=" + (this.f7776d0 - this.f7770a0));
+        U7.b.l("HTTPDNS结束时间=" + this.f7778e0 + ", 目前已花费时间=" + (this.f7778e0 - this.f7770a0));
+        U7.b.l("下载配置文件开始时间=" + this.f7780f0 + ", 目前已花费时间=" + (this.f7780f0 - this.f7770a0));
+        U7.b.l("下载配置文件结束时间=" + this.f7782g0 + ", 目前已花费时间=" + (this.f7782g0 - this.f7770a0));
+        U7.b.l("下载文件开始文件=" + this.f7784h0 + ", 目前已花费时间=" + (this.f7784h0 - this.f7770a0));
+        U7.b.l("下载文件结束时间=" + this.f7786i0 + ", 目前已花费时间=" + (this.f7786i0 - this.f7770a0) + ", 纯网络花费时间=" + (this.f7786i0 - this.f7784h0));
         StringBuilder sb2 = new StringBuilder("任务结束时间=");
-        sb2.append(this.f7554j0);
+        sb2.append(this.f7787j0);
         sb2.append(", 目前已花费时间=");
-        sb2.append(this.f7554j0 - this.f7537a0);
+        sb2.append(this.f7787j0 - this.f7770a0);
         U7.b.l(sb2.toString());
     }
 
     public final String a() {
-        return this.f7527Q;
+        return this.f7759Q;
     }
 
     public final HashMap b() {
-        return this.f7559m0;
+        return this.f7792m0;
     }
 
     public final HashMap c() {
-        return this.f7561n0;
+        return this.f7794n0;
     }
 
     public final HashMap d() {
-        return this.f7555k0;
+        return this.f7788k0;
     }
 
     public final HashMap e() {
-        return this.f7565p0;
+        return this.f7798p0;
     }
 
     public final HashMap f() {
-        return this.f7568r;
+        return this.f7801r;
     }
 
     public final String g() {
-        return this.f7531V;
+        return this.f7764V;
     }
 
     public final long h() {
-        return this.f7562o;
+        return this.f7795o;
     }
 
     public final HashMap i() {
-        return this.f7566q;
+        return this.f7799q;
     }
 
     public final HashMap j() {
-        return this.f7564p;
+        return this.f7797p;
     }
 
     public final int k() {
-        return this.f7526P;
+        return this.f7758P;
     }
 
     public final long l() {
-        return this.f7521K;
+        return this.f7753K;
     }
 
     public final float m() {
-        return this.f7528R;
+        return this.f7760R;
     }
 
     public final long n() {
-        return this.f7522L;
+        return this.f7754L;
     }
 
     public final int o() {
-        return this.f7534Y;
+        return this.f7767Y;
     }
 
     public final int p() {
-        return this.f7535Z;
+        return this.f7768Z;
     }
 
     public final HashMap q() {
-        return this.f7569r0;
+        return this.f7802r0;
     }
 
     public final String r() {
-        return this.f7577y;
+        return this.f7810y;
     }
 
     public final int s() {
-        return this.f7557l0;
+        return this.f7790l0;
     }
 
     public final long t() {
-        return this.f7575w;
+        return this.f7808w;
     }
 
     public final long u() {
-        return this.f7573u;
+        return this.f7806u;
     }
 
     public final long v() {
-        return this.f7574v;
+        return this.f7807v;
     }
 
     public final HashMap w() {
-        return this.f7556l;
+        return this.f7789l;
     }
 
     public final HashMap x() {
-        return this.f7558m;
+        return this.f7791m;
     }
 
     public final int y() {
-        return this.f7552i;
+        return this.f7785i;
     }
 
     public final int z() {

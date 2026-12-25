@@ -3,12 +3,12 @@ package com.hihonor.push.sdk;
 import android.content.Context;
 import android.content.SharedPreferences;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class h1 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final SharedPreferences f25444a;
+    public final SharedPreferences f24677a;
 
     public h1(Context context, String str) {
         if (context == null) {
@@ -21,12 +21,12 @@ public class h1 {
             editorEdit.putBoolean(str, true);
             editorEdit.apply();
         }
-        this.f25444a = contextCreateDeviceProtectedStorageContext.getSharedPreferences(str, 0);
+        this.f24677a = contextCreateDeviceProtectedStorageContext.getSharedPreferences(str, 0);
     }
 
     public boolean a(String str, String str2) {
         SharedPreferences.Editor editorEdit;
-        SharedPreferences sharedPreferences = this.f25444a;
+        SharedPreferences sharedPreferences = this.f24677a;
         if (sharedPreferences == null || (editorEdit = sharedPreferences.edit()) == null) {
             return false;
         }
@@ -35,7 +35,7 @@ public class h1 {
 
     public boolean a(String str) {
         SharedPreferences.Editor editorEdit;
-        SharedPreferences sharedPreferences = this.f25444a;
+        SharedPreferences sharedPreferences = this.f24677a;
         if (sharedPreferences == null || (editorEdit = sharedPreferences.edit()) == null) {
             return false;
         }

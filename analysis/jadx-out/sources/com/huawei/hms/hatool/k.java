@@ -4,29 +4,29 @@ import android.util.Pair;
 import java.util.List;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class k extends u0 {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static /* synthetic */ class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        static final /* synthetic */ int[] f26045a;
+        static final /* synthetic */ int[] f25277a;
 
         static {
             int[] iArr = new int[d0.values().length];
-            f26045a = iArr;
+            f25277a = iArr;
             try {
                 iArr[d0.SN.ordinal()] = 1;
             } catch (NoSuchFieldError unused) {
             }
             try {
-                f26045a[d0.IMEI.ordinal()] = 2;
+                f25277a[d0.IMEI.ordinal()] = 2;
             } catch (NoSuchFieldError unused2) {
             }
             try {
-                f26045a[d0.UDID.ordinal()] = 3;
+                f25277a[d0.UDID.ordinal()] = 3;
             } catch (NoSuchFieldError unused3) {
             }
         }
@@ -36,7 +36,7 @@ public class k extends u0 {
         f0 f0VarA = u0.a(str, str2, str3, str4);
         String strA = j.a().a(a1.c(str2, str3));
         long jCurrentTimeMillis = System.currentTimeMillis();
-        String strB = p253r7.a.b(q0.f() + strA + jCurrentTimeMillis);
+        String strB = p252r7.a.b(q0.f() + strA + jCurrentTimeMillis);
         f0VarA.f(String.valueOf(jCurrentTimeMillis));
         f0VarA.g(strB);
         return f0VarA;
@@ -72,16 +72,16 @@ public class k extends u0 {
         lVarA.g(j.a().a(a1.c(str, str2)));
         lVarA.f(a1.o(str, str2));
         lVarA.c(j.a().f(str, str2));
-        int i10 = a.f26045a[iVarC.a().ordinal()];
-        if (i10 == 1) {
+        int i7 = a.f25277a[iVarC.a().ordinal()];
+        if (i7 == 1) {
             lVarA.d(iVarC.b());
             return lVarA;
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             lVarA.b(iVarC.b());
             return lVarA;
         }
-        if (i10 != 3) {
+        if (i7 != 3) {
             return lVarA;
         }
         lVarA.e(iVarC.b());

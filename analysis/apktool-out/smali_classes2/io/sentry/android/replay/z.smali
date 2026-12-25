@@ -1,6 +1,6 @@
 .class public abstract Lio/sentry/android/replay/z;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -14,7 +14,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lye/i;->c:Lye/i;
+    sget-object v0, LAe/j;->c:LAe/j;
 
     .line 2
     .line 3
@@ -22,7 +22,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v0, v1}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 6
     .line 7
@@ -38,7 +38,7 @@
 
     .line 12
     .line 13
-    invoke-static {v0, v1}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v0, v1}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 14
     .line 15

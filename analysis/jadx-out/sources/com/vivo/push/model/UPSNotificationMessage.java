@@ -1,11 +1,11 @@
 package com.vivo.push.model;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.text.TextUtils;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class UPSNotificationMessage {
     public static final int CUSTOM = 3;
@@ -33,7 +33,7 @@ public class UPSNotificationMessage {
     private String mTitle;
     private String mTragetContent;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface ExtentStatusFlag {
         public static final int APP_INSTALL_SHOW_NOTIFICATION = 1;
     }
@@ -137,8 +137,8 @@ public class UPSNotificationMessage {
         this.mAdClickCheckUrl = str;
     }
 
-    public void setCompatibleType(int i10) {
-        this.mCompatibleType = i10;
+    public void setCompatibleType(int i7) {
+        this.mCompatibleType = i7;
     }
 
     public void setContent(String str) {
@@ -153,24 +153,24 @@ public class UPSNotificationMessage {
         this.mCustomValue = str;
     }
 
-    public void setExtentStatus(int i10) {
-        this.mExtentStatus = i10;
+    public void setExtentStatus(int i7) {
+        this.mExtentStatus = i7;
     }
 
     public void setIconUrl(String str) {
         this.mIconUrl = str;
     }
 
-    public void setIsMacroReplace(int i10) {
-        this.mIsMacroReplace = i10;
+    public void setIsMacroReplace(int i7) {
+        this.mIsMacroReplace = i7;
     }
 
     public void setMsgId(long j) {
         this.mMsgId = j;
     }
 
-    public void setNotifyType(int i10) {
-        this.mNotifyType = i10;
+    public void setNotifyType(int i7) {
+        this.mNotifyType = i7;
     }
 
     public void setParams(Map<String, String> map) {
@@ -189,12 +189,12 @@ public class UPSNotificationMessage {
         this.mSkipContent = str;
     }
 
-    public void setSkipType(int i10) {
-        this.mSkipType = i10;
+    public void setSkipType(int i7) {
+        this.mSkipType = i7;
     }
 
-    public void setTargetType(int i10) {
-        this.mTargetType = i10;
+    public void setTargetType(int i7) {
+        this.mTargetType = i7;
     }
 
     public void setTitle(String str) {
@@ -235,6 +235,6 @@ public class UPSNotificationMessage {
         sb2.append(", mCustomValue= ");
         sb2.append(this.mCustomValue);
         sb2.append(", mExtentStatus= ");
-        return AbstractC0978a.n(sb2, this.mExtentStatus, '}');
+        return AbstractC0945a.n(sb2, this.mExtentStatus, '}');
     }
 }

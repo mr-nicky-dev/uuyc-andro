@@ -1,39 +1,39 @@
 package Q0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public k f11430a;
+    public k f11451a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public long f11431b;
+    public long f11452b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f11432c;
+    public boolean f11453c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f11433d;
+    public int f11454d;
 
     public g(long j, k kVar) {
         int iA;
         int iNumberOfTrailingZeros;
-        this.f11430a = kVar;
-        this.f11431b = j;
-        P0.k kVar2 = m.f11450a;
+        this.f11451a = kVar;
+        this.f11452b = j;
+        l lVar = n.f11472a;
         if (j != 0) {
             k kVarD = d();
-            long j10 = kVarD.f11445c;
-            long[] jArr = kVarD.f11446d;
+            long j10 = kVarD.f11466c;
+            long[] jArr = kVarD.f11467d;
             if (jArr != null) {
                 j = jArr[0];
             } else {
-                long j11 = kVarD.f11444b;
+                long j11 = kVarD.f11465b;
                 if (j11 != 0) {
                     iNumberOfTrailingZeros = Long.numberOfTrailingZeros(j11);
                 } else {
-                    long j12 = kVarD.f11443a;
+                    long j12 = kVarD.f11464a;
                     if (j12 != 0) {
                         j10 += (long) 64;
                         iNumberOfTrailingZeros = Long.numberOfTrailingZeros(j12);
@@ -41,54 +41,54 @@ public abstract class g {
                 }
                 j = ((long) iNumberOfTrailingZeros) + j10;
             }
-            synchronized (m.f11452c) {
-                iA = m.f11455f.a(j);
+            synchronized (n.f11474c) {
+                iA = n.f11477f.a(j);
             }
         } else {
             iA = -1;
         }
-        this.f11433d = iA;
+        this.f11454d = iA;
     }
 
     public static void q(g gVar) {
-        m.f11451b.a0(gVar);
+        n.f11473b.k(gVar);
     }
 
     public final void a() {
-        synchronized (m.f11452c) {
+        synchronized (n.f11474c) {
             b();
             p();
         }
     }
 
     public void b() {
-        m.f11453d = m.f11453d.b(g());
+        n.f11475d = n.f11475d.b(g());
     }
 
     public abstract void c();
 
     public k d() {
-        return this.f11430a;
+        return this.f11451a;
     }
 
-    public abstract Ne.d e();
+    public abstract Pe.d e();
 
     public abstract boolean f();
 
     public long g() {
-        return this.f11431b;
+        return this.f11452b;
     }
 
     public int h() {
         return 0;
     }
 
-    public abstract Ne.d i();
+    public abstract Pe.d i();
 
     public final g j() {
-        U3.r rVar = m.f11451b;
-        g gVar = (g) rVar.R();
-        rVar.a0(this);
+        U3.r rVar = n.f11473b;
+        g gVar = (g) rVar.b();
+        rVar.k(this);
         return gVar;
     }
 
@@ -98,13 +98,13 @@ public abstract class g {
 
     public abstract void m();
 
-    public abstract void n(y yVar);
+    public abstract void n(z zVar);
 
     public final void o() {
-        int i10 = this.f11433d;
-        if (i10 >= 0) {
-            m.u(i10);
-            this.f11433d = -1;
+        int i7 = this.f11454d;
+        if (i7 >= 0) {
+            n.u(i7);
+            this.f11454d = -1;
         }
     }
 
@@ -113,16 +113,16 @@ public abstract class g {
     }
 
     public void r(k kVar) {
-        this.f11430a = kVar;
+        this.f11451a = kVar;
     }
 
     public void s(long j) {
-        this.f11431b = j;
+        this.f11452b = j;
     }
 
-    public void t(int i10) {
+    public void t(int i7) {
         throw new IllegalStateException("Updating write count is not supported for this snapshot");
     }
 
-    public abstract g u(Ne.d dVar);
+    public abstract g u(Pe.d dVar);
 }

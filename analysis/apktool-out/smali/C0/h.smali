@@ -1,21 +1,21 @@
 .class public final synthetic LC0/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # instance fields
 .field public final synthetic a:J
 
-.field public final synthetic b:LNe/a;
+.field public final synthetic b:LPe/a;
 
 .field public final synthetic c:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(JLNe/a;Z)V
+.method public synthetic constructor <init>(JLPe/a;Z)V
     .locals 0
 
     .line 1
@@ -28,7 +28,7 @@
 
     .line 5
     .line 6
-    iput-object p3, p0, LC0/h;->b:LNe/a;
+    iput-object p3, p0, LC0/h;->b:LPe/a;
 
     .line 7
     .line 8
@@ -41,7 +41,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 7
 
     .line 1
@@ -86,7 +86,7 @@
     div-float/2addr v0, v1
 
     .line 20
-    invoke-static {p1, v0}, Li1/c;->q(LW0/c;F)LZ0/f;
+    invoke-static {p1, v0}, Lt5/a;->q(LW0/c;F)LZ0/f;
 
     .line 21
     .line 22
@@ -117,7 +117,7 @@
     const/4 v2, 0x0
 
     .line 35
-    iget-object v3, p0, LC0/h;->b:LNe/a;
+    iget-object v3, p0, LC0/h;->b:LPe/a;
 
     .line 36
     .line 37
@@ -130,7 +130,7 @@
     .line 40
     .line 41
     .line 42
-    invoke-virtual {p1, v1}, LW0/c;->a(LNe/d;)Lt8/b;
+    invoke-virtual {p1, v1}, LW0/c;->a(LPe/d;)LI4/c;
 
     .line 43
     .line 44

@@ -2,69 +2,69 @@ package com.remote.web.api;
 
 import A0.AbstractC0055b;
 import G7.e;
-import Gd.a;
 import H.b;
-import Oe.k;
-import Z.AbstractC0978a;
+import Id.a;
+import Qe.k;
+import Z.AbstractC0945a;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.netease.uuremote.R;
 import com.tencent.mm.opensdk.modelmsg.WXMediaMessage;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class AndroidWebParams extends e implements Parcelable {
     public static final Parcelable.Creator<AndroidWebParams> CREATOR = new a(0);
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final String f30073g;
+    public final String f29290g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final String f30074h;
+    public final String f29291h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final int f30075i;
+    public final int f29292i;
     public final int j;
     public final int k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final int f30076l;
+    public final int f29293l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final boolean f30077m;
+    public final boolean f29294m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final boolean f30078n;
+    public final boolean f29295n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final String f30079o;
+    public final String f29296o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public final String f30080p;
+    public final String f29297p;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public AndroidWebParams(String str, String str2, int i10, int i11, int i12, int i13, boolean z, boolean z2, String str3, String str4) {
+    public AndroidWebParams(String str, String str2, int i7, int i10, int i11, int i12, boolean z, boolean z2, String str3, String str4) {
         super(str, str2, str3, z, z2);
         k.e(str, "initUrl");
         k.e(str2, "initTitle");
         k.e(str3, "cover");
         k.e(str4, "source");
-        this.f30073g = str;
-        this.f30074h = str2;
-        this.f30075i = i10;
-        this.j = i11;
-        this.k = i12;
-        this.f30076l = i13;
-        this.f30077m = z;
-        this.f30078n = z2;
-        this.f30079o = str3;
-        this.f30080p = str4;
+        this.f29290g = str;
+        this.f29291h = str2;
+        this.f29292i = i7;
+        this.j = i10;
+        this.k = i11;
+        this.f29293l = i12;
+        this.f29294m = z;
+        this.f29295n = z2;
+        this.f29296o = str3;
+        this.f29297p = str4;
     }
 
     @Override // G7.e
-    public final String c() {
-        return this.f30079o;
+    public final String b() {
+        return this.f29296o;
     }
 
     @Override // android.os.Parcelable
@@ -80,57 +80,57 @@ public final class AndroidWebParams extends e implements Parcelable {
             return false;
         }
         AndroidWebParams androidWebParams = (AndroidWebParams) obj;
-        return k.a(this.f30073g, androidWebParams.f30073g) && k.a(this.f30074h, androidWebParams.f30074h) && this.f30075i == androidWebParams.f30075i && this.j == androidWebParams.j && this.k == androidWebParams.k && this.f30076l == androidWebParams.f30076l && this.f30077m == androidWebParams.f30077m && this.f30078n == androidWebParams.f30078n && k.a(this.f30079o, androidWebParams.f30079o) && k.a(this.f30080p, androidWebParams.f30080p);
+        return k.a(this.f29290g, androidWebParams.f29290g) && k.a(this.f29291h, androidWebParams.f29291h) && this.f29292i == androidWebParams.f29292i && this.j == androidWebParams.j && this.k == androidWebParams.k && this.f29293l == androidWebParams.f29293l && this.f29294m == androidWebParams.f29294m && this.f29295n == androidWebParams.f29295n && k.a(this.f29296o, androidWebParams.f29296o) && k.a(this.f29297p, androidWebParams.f29297p);
     }
 
     @Override // G7.e
-    public final boolean h() {
-        return this.f30078n;
+    public final boolean g() {
+        return this.f29295n;
     }
 
     public final int hashCode() {
-        return this.f30080p.hashCode() + AbstractC0055b.d(AbstractC0055b.e(AbstractC0055b.e(AbstractC0055b.b(this.f30076l, AbstractC0055b.b(this.k, AbstractC0055b.b(this.j, AbstractC0055b.b(this.f30075i, AbstractC0055b.d(this.f30073g.hashCode() * 31, 31, this.f30074h), 31), 31), 31), 31), 31, this.f30077m), 31, this.f30078n), 31, this.f30079o);
+        return this.f29297p.hashCode() + AbstractC0055b.d(AbstractC0055b.e(AbstractC0055b.e(AbstractC0055b.b(this.f29293l, AbstractC0055b.b(this.k, AbstractC0055b.b(this.j, AbstractC0055b.b(this.f29292i, AbstractC0055b.d(this.f29290g.hashCode() * 31, 31, this.f29291h), 31), 31), 31), 31), 31, this.f29294m), 31, this.f29295n), 31, this.f29296o);
     }
 
     @Override // G7.e
     public final String k() {
-        return this.f30074h;
+        return this.f29291h;
     }
 
     @Override // G7.e
     public final String l() {
-        return this.f30073g;
+        return this.f29290g;
     }
 
     @Override // G7.e
     public final boolean s() {
-        return this.f30077m;
+        return this.f29294m;
     }
 
     public final String toString() {
-        StringBuilder sbI = AbstractC2594p.i("AndroidWebParams(initUrl=", this.f30073g, ", initTitle=", this.f30074h, ", openEnterAnimation=");
-        b.w(sbI, this.f30075i, ", openExitAnimation=", this.j, ", closeEnterAnimation=");
-        b.w(sbI, this.k, ", closeExitAnimation=", this.f30076l, ", showTopBar=");
-        b.y(sbI, this.f30077m, ", immersive=", this.f30078n, ", cover=");
-        return AbstractC0978a.o(sbI, this.f30079o, ", source=", this.f30080p, ")");
+        StringBuilder sbI = AbstractC2552p.i("AndroidWebParams(initUrl=", this.f29290g, ", initTitle=", this.f29291h, ", openEnterAnimation=");
+        b.w(sbI, this.f29292i, ", openExitAnimation=", this.j, ", closeEnterAnimation=");
+        b.w(sbI, this.k, ", closeExitAnimation=", this.f29293l, ", showTopBar=");
+        b.y(sbI, this.f29294m, ", immersive=", this.f29295n, ", cover=");
+        return AbstractC0945a.o(sbI, this.f29296o, ", source=", this.f29297p, ")");
     }
 
     @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i10) {
+    public final void writeToParcel(Parcel parcel, int i7) {
         k.e(parcel, "dest");
-        parcel.writeString(this.f30073g);
-        parcel.writeString(this.f30074h);
-        parcel.writeInt(this.f30075i);
+        parcel.writeString(this.f29290g);
+        parcel.writeString(this.f29291h);
+        parcel.writeInt(this.f29292i);
         parcel.writeInt(this.j);
         parcel.writeInt(this.k);
-        parcel.writeInt(this.f30076l);
-        parcel.writeInt(this.f30077m ? 1 : 0);
-        parcel.writeInt(this.f30078n ? 1 : 0);
-        parcel.writeString(this.f30079o);
-        parcel.writeString(this.f30080p);
+        parcel.writeInt(this.f29293l);
+        parcel.writeInt(this.f29294m ? 1 : 0);
+        parcel.writeInt(this.f29295n ? 1 : 0);
+        parcel.writeString(this.f29296o);
+        parcel.writeString(this.f29297p);
     }
 
-    public /* synthetic */ AndroidWebParams(int i10, String str, String str2, String str3, String str4, boolean z, boolean z2) {
-        this(str, (i10 & 2) != 0 ? "" : str2, (i10 & 4) != 0 ? R.anim.av : R.anim.f28040h, (i10 & 8) != 0 ? R.anim.f28050aa : R.anim.f28045p, (i10 & 16) != 0 ? R.anim.au : R.anim.f28042ac, (i10 & 32) != 0 ? R.anim.at : R.anim.aq, (i10 & 64) != 0 ? true : z, (i10 & 128) != 0 ? false : z2, (i10 & 256) != 0 ? "" : str3, (i10 & WXMediaMessage.TITLE_LENGTH_LIMIT) != 0 ? "" : str4);
+    public /* synthetic */ AndroidWebParams(int i7, String str, String str2, String str3, String str4, boolean z, boolean z2) {
+        this(str, (i7 & 2) != 0 ? "" : str2, (i7 & 4) != 0 ? R.anim.av : R.anim.h, (i7 & 8) != 0 ? R.anim.aa : R.anim.p, (i7 & 16) != 0 ? R.anim.au : R.anim.ac, (i7 & 32) != 0 ? R.anim.at : R.anim.aq, (i7 & 64) != 0 ? true : z, (i7 & 128) != 0 ? false : z2, (i7 & 256) != 0 ? "" : str3, (i7 & WXMediaMessage.TITLE_LENGTH_LIMIT) != 0 ? "" : str4);
     }
 }

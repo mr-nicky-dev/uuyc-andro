@@ -1,26 +1,26 @@
 package L7;
 
-import B.C0110d;
+import B.C0079d;
 import com.netease.ntunisdk.okhttp3.Request;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.concurrent.Callable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a implements Callable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public String f8820a;
+    public String f9092a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public ArrayList f8821b;
+    public ArrayList f9093b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f8822c;
+    public int f9094c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public Q4.a f8823d;
+    public N6.f f9095d;
 
     /* JADX WARN: Code duplicated, block: B:13:0x002e  */
     public final int a() {
@@ -28,24 +28,24 @@ public final class a implements Callable {
         int iA;
         ArrayList arrayList;
         U7.b.s("Httpdns环节--通过httpdns服务器解析域名，开始");
-        ArrayList arrayList2 = this.f8821b;
-        if (arrayList2 == null || arrayList2.size() <= 0 || this.f8822c >= this.f8821b.size()) {
+        ArrayList arrayList2 = this.f9093b;
+        if (arrayList2 == null || arrayList2.size() <= 0 || this.f9094c >= this.f9093b.size()) {
             return 11;
         }
-        ArrayList arrayList3 = this.f8821b;
+        ArrayList arrayList3 = this.f9093b;
         if (arrayList3 != null) {
             int size = arrayList3.size();
-            int i10 = this.f8822c;
-            if (size > i10) {
-                str = (String) this.f8821b.get(i10);
+            int i7 = this.f9094c;
+            if (size > i7) {
+                str = (String) this.f9093b.get(i7);
             } else {
                 str = null;
             }
         } else {
             str = null;
         }
-        this.f8822c++;
-        String str2 = this.f8820a;
+        this.f9094c++;
+        String str2 = this.f9092a;
         StringBuffer stringBuffer = new StringBuffer("https://");
         stringBuffer.append(str);
         stringBuffer.append("/v1/?domain=");
@@ -58,7 +58,7 @@ public final class a implements Callable {
                 U7.b.l("Httpdns环节--通过httpdns服务器解析域名，url=" + string);
                 System.currentTimeMillis();
                 Request.Builder builderUrl = new Request.Builder().url(string);
-                String str3 = C0110d.L().M().f7516E;
+                String str3 = C0079d.L().M().f7748E;
                 if ("1".equals(str3) || "2".equals(str3)) {
                     U7.b.l("Httpdns环节--海外");
                     builderUrl.addHeader("Host", "httpdns.nie.easebar.com");
@@ -66,9 +66,9 @@ public final class a implements Callable {
                     U7.b.l("Httpdns环节--大陆");
                     builderUrl.addHeader("Host", "httpdns.nie.netease.com");
                 }
-                iA = P7.a.b().a(builderUrl, this.f8823d);
+                iA = P7.a.b().a(builderUrl, this.f9095d);
                 U7.b.l("Httpdns环节--通过httpdns服务器解析域名,请求结果=" + iA);
-                if (iA != 0 && (arrayList = this.f8821b) != null && arrayList.size() > 0 && this.f8822c < this.f8821b.size()) {
+                if (iA != 0 && (arrayList = this.f9093b) != null && arrayList.size() > 0 && this.f9094c < this.f9093b.size()) {
                     iA = a();
                 }
             } catch (Throwable th) {

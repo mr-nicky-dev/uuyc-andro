@@ -1,6 +1,6 @@
 .class public final Lio/sentry/p1;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/X;
@@ -41,7 +41,7 @@
 
 .field public final q:Ljava/util/concurrent/CopyOnWriteArrayList;
 
-.field public r:Lq5/d;
+.field public r:LU3/m;
 
 .field public s:Lio/sentry/protocol/t;
 
@@ -160,7 +160,7 @@
     .line 22
     const-string v0, "SentryOptions is required."
 
-    invoke-static {p1, v0}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     iput-object p1, p0, Lio/sentry/p1;->k:Lio/sentry/o2;
 
@@ -178,13 +178,13 @@
     iput-object p1, p0, Lio/sentry/p1;->g:Lio/sentry/G2;
 
     .line 24
-    new-instance p1, Lq5/d;
+    new-instance p1, LU3/m;
 
     const/16 v0, 0xb
 
-    invoke-direct {p1, v0}, Lq5/d;-><init>(I)V
+    invoke-direct {p1, v0}, LU3/m;-><init>(I)V
 
-    iput-object p1, p0, Lio/sentry/p1;->r:Lq5/d;
+    iput-object p1, p0, Lio/sentry/p1;->r:LU3/m;
 
     return-void
 .end method
@@ -359,7 +359,7 @@
     .line 59
     iget-object v3, v0, Lio/sentry/protocol/E;->g:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v3}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v3}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v3
 
@@ -368,7 +368,7 @@
     .line 60
     iget-object v0, v0, Lio/sentry/protocol/E;->h:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v0}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v0}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v0
 
@@ -427,7 +427,7 @@
     .line 71
     iget-object v2, v0, Lio/sentry/protocol/n;->f:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v2}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v2}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v2
 
@@ -436,7 +436,7 @@
     .line 72
     iget-object v2, v0, Lio/sentry/protocol/n;->g:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v2}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v2}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v2
 
@@ -445,7 +445,7 @@
     .line 73
     iget-object v2, v0, Lio/sentry/protocol/n;->i:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v2}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v2}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v2
 
@@ -454,7 +454,7 @@
     .line 74
     iget-object v2, v0, Lio/sentry/protocol/n;->l:Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-static {v2}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v2}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v2
 
@@ -675,13 +675,13 @@
     iput-object v0, p0, Lio/sentry/p1;->q:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     .line 100
-    new-instance v0, Lq5/d;
+    new-instance v0, LU3/m;
 
-    iget-object p1, p1, Lio/sentry/p1;->r:Lq5/d;
+    iget-object p1, p1, Lio/sentry/p1;->r:LU3/m;
 
-    invoke-direct {v0, p1}, Lq5/d;-><init>(Lq5/d;)V
+    invoke-direct {v0, p1}, LU3/m;-><init>(LU3/m;)V
 
-    iput-object v0, p0, Lio/sentry/p1;->r:Lq5/d;
+    iput-object v0, p0, Lio/sentry/p1;->r:LU3/m;
 
     return-void
 .end method
@@ -739,111 +739,6 @@
 
 
 # virtual methods
-.method public final A(Lq5/d;)V
-    .locals 4
-
-    .line 1
-    iput-object p1, p0, Lio/sentry/p1;->r:Lq5/d;
-
-    .line 2
-    .line 3
-    new-instance v0, Lio/sentry/A2;
-
-    .line 4
-    .line 5
-    iget-object v1, p1, Lq5/d;->b:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    check-cast v1, Lio/sentry/protocol/t;
-
-    .line 8
-    .line 9
-    iget-object p1, p1, Lq5/d;->c:Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    check-cast p1, Lio/sentry/D2;
-
-    .line 12
-    .line 13
-    const-string v2, "default"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x0
-
-    .line 16
-    invoke-direct {v0, v1, p1, v2, v3}, Lio/sentry/A2;-><init>(Lio/sentry/protocol/t;Lio/sentry/D2;Ljava/lang/String;Lio/sentry/D2;)V
-
-    .line 17
-    .line 18
-    .line 19
-    const-string p1, "auto"
-
-    .line 20
-    .line 21
-    iput-object p1, v0, Lio/sentry/A2;->i:Ljava/lang/String;
-
-    .line 22
-    .line 23
-    iget-object p1, p0, Lio/sentry/p1;->k:Lio/sentry/o2;
-
-    .line 24
-    .line 25
-    invoke-virtual {p1}, Lio/sentry/o2;->getScopeObservers()Ljava/util/List;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object p1
-
-    .line 29
-    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object p1
-
-    .line 33
-    :goto_0
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v1
-
-    .line 37
-    if-eqz v1, :cond_0
-
-    .line 38
-    .line 39
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object v1
-
-    .line 43
-    check-cast v1, Lio/sentry/Y;
-
-    .line 44
-    .line 45
-    invoke-interface {v1, v0, p0}, Lio/sentry/Y;->c(Lio/sentry/A2;Lio/sentry/p1;)V
-
-    .line 46
-    .line 47
-    .line 48
-    goto :goto_0
-
-    .line 49
-    :cond_0
-    return-void
-.end method
-
 .method public final B(Lio/sentry/O1;)V
     .locals 3
 
@@ -892,7 +787,7 @@
 
     .line 22
     .line 23
-    invoke-static {v1, v2}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 24
     .line 25
@@ -1043,7 +938,7 @@
     return-object v0
 .end method
 
-.method public final D(Lio/sentry/m1;)Lq5/d;
+.method public final D(Lio/sentry/m1;)LU3/m;
     .locals 2
 
     .line 1
@@ -1060,24 +955,24 @@
 
     .line 7
     :try_start_0
-    iget-object v1, p0, Lio/sentry/p1;->r:Lq5/d;
+    iget-object v1, p0, Lio/sentry/p1;->r:LU3/m;
 
     .line 8
     .line 9
-    invoke-interface {p1, v1}, Lio/sentry/m1;->f(Lq5/d;)V
+    invoke-interface {p1, v1}, Lio/sentry/m1;->g(LU3/m;)V
 
     .line 10
     .line 11
     .line 12
-    new-instance p1, Lq5/d;
+    new-instance p1, LU3/m;
 
     .line 13
     .line 14
-    iget-object v1, p0, Lio/sentry/p1;->r:Lq5/d;
+    iget-object v1, p0, Lio/sentry/p1;->r:LU3/m;
 
     .line 15
     .line 16
-    invoke-direct {p1, v1}, Lq5/d;-><init>(Lq5/d;)V
+    invoke-direct {p1, v1}, LU3/m;-><init>(LU3/m;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1152,7 +1047,7 @@
 
     .line 8
     .line 9
-    invoke-interface {p1, v1}, Lio/sentry/o1;->c(Lio/sentry/i0;)V
+    invoke-interface {p1, v1}, Lio/sentry/o1;->d(Lio/sentry/i0;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1391,7 +1286,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, LQe/b;->B(Ljava/util/concurrent/CopyOnWriteArrayList;)Ljava/util/concurrent/CopyOnWriteArrayList;
+    invoke-static {v0}, Lag/a;->F(Ljava/util/concurrent/CopyOnWriteArrayList;)Ljava/util/concurrent/CopyOnWriteArrayList;
 
     .line 4
     .line 5
@@ -1495,7 +1390,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1504,7 +1399,7 @@
 
     .line 7
     .line 8
-    invoke-static {p3, v0}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -2391,7 +2286,7 @@
     .line 15
     .line 16
     .line 17
-    invoke-static {}, Lm5/d;->n()Ljava/util/Date;
+    invoke-static {}, LB/e;->J()Ljava/util/Date;
 
     .line 18
     .line 19
@@ -2487,7 +2382,7 @@
     throw v1
 .end method
 
-.method public final m()LU3/e;
+.method public final m()LU3/c;
     .locals 20
 
     .line 1
@@ -2525,7 +2420,7 @@
     .line 16
     .line 17
     .line 18
-    invoke-static {}, Lm5/d;->n()Ljava/util/Date;
+    invoke-static {}, LB/e;->J()Ljava/util/Date;
 
     .line 19
     .line 20
@@ -2641,7 +2536,7 @@
 
     .line 72
     .line 73
-    invoke-static {}, Lm5/d;->n()Ljava/util/Date;
+    invoke-static {}, LB/e;->J()Ljava/util/Date;
 
     .line 74
     .line 75
@@ -2649,7 +2544,7 @@
     move-result-object v7
 
     .line 77
-    invoke-static {}, Lm5/d;->n()Ljava/util/Date;
+    invoke-static {}, LB/e;->J()Ljava/util/Date;
 
     .line 78
     .line 79
@@ -2657,7 +2552,7 @@
     move-result-object v8
 
     .line 81
-    invoke-static {}, Lp4/g;->t()Ljava/lang/String;
+    invoke-static {}, LE/e;->w()Ljava/lang/String;
 
     .line 82
     .line 83
@@ -2727,7 +2622,7 @@
 
     .line 112
     :cond_2
-    new-instance v0, LU3/e;
+    new-instance v0, LU3/c;
 
     .line 113
     .line 114
@@ -2743,88 +2638,89 @@
     move-result-object v3
 
     .line 120
-    const/4 v5, 0x7
+    const/16 v5, 0x9
 
     .line 121
+    .line 122
     const/4 v6, 0x0
 
-    .line 122
-    invoke-direct {v0, v3, v4, v6, v5}, LU3/e;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZI)V
-
     .line 123
+    invoke-direct {v0, v3, v4, v6, v5}, LU3/c;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZI)V
+
     .line 124
     .line 125
+    .line 126
     move-object v4, v0
 
-    .line 126
+    .line 127
     goto :goto_2
 
-    .line 127
+    .line 128
     :cond_3
     iget-object v0, v1, Lio/sentry/p1;->k:Lio/sentry/o2;
 
-    .line 128
     .line 129
+    .line 130
     invoke-virtual {v0}, Lio/sentry/o2;->getLogger()Lio/sentry/S;
 
-    .line 130
     .line 131
     .line 132
+    .line 133
     move-result-object v0
 
-    .line 133
+    .line 134
     sget-object v3, Lio/sentry/U1;->WARNING:Lio/sentry/U1;
 
-    .line 134
     .line 135
+    .line 136
     const-string v5, "Release is not set on SentryOptions. Session could not be started"
 
-    .line 136
     .line 137
+    .line 138
     const/4 v6, 0x0
 
-    .line 138
+    .line 139
     new-array v6, v6, [Ljava/lang/Object;
 
-    .line 139
     .line 140
-    invoke-interface {v0, v3, v5, v6}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    .line 141
+    invoke-interface {v0, v3, v5, v6}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 141
     .line 142
     .line 143
+    .line 144
     :goto_2
     invoke-virtual {v2}, Lio/sentry/q;->close()V
 
-    .line 144
     .line 145
     .line 146
+    .line 147
     return-object v4
 
-    .line 147
+    .line 148
     :goto_3
     :try_start_1
     invoke-virtual {v2}, Lio/sentry/q;->close()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
-    .line 148
     .line 149
     .line 150
+    .line 151
     goto :goto_4
 
-    .line 151
+    .line 152
     :catchall_1
     move-exception v0
 
-    .line 152
+    .line 153
     invoke-virtual {v3, v0}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
-    .line 153
     .line 154
     .line 155
+    .line 156
     :goto_4
     throw v3
 .end method
@@ -2838,6 +2734,111 @@
     .line 2
     .line 3
     return-object v0
+.end method
+
+.method public final o(LU3/m;)V
+    .locals 4
+
+    .line 1
+    iput-object p1, p0, Lio/sentry/p1;->r:LU3/m;
+
+    .line 2
+    .line 3
+    new-instance v0, Lio/sentry/A2;
+
+    .line 4
+    .line 5
+    iget-object v1, p1, LU3/m;->b:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    check-cast v1, Lio/sentry/protocol/t;
+
+    .line 8
+    .line 9
+    iget-object p1, p1, LU3/m;->c:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    check-cast p1, Lio/sentry/D2;
+
+    .line 12
+    .line 13
+    const-string v2, "default"
+
+    .line 14
+    .line 15
+    const/4 v3, 0x0
+
+    .line 16
+    invoke-direct {v0, v1, p1, v2, v3}, Lio/sentry/A2;-><init>(Lio/sentry/protocol/t;Lio/sentry/D2;Ljava/lang/String;Lio/sentry/D2;)V
+
+    .line 17
+    .line 18
+    .line 19
+    const-string p1, "auto"
+
+    .line 20
+    .line 21
+    iput-object p1, v0, Lio/sentry/A2;->i:Ljava/lang/String;
+
+    .line 22
+    .line 23
+    iget-object p1, p0, Lio/sentry/p1;->k:Lio/sentry/o2;
+
+    .line 24
+    .line 25
+    invoke-virtual {p1}, Lio/sentry/o2;->getScopeObservers()Ljava/util/List;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p1
+
+    .line 29
+    invoke-interface {p1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object p1
+
+    .line 33
+    :goto_0
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v1
+
+    .line 37
+    if-eqz v1, :cond_0
+
+    .line 38
+    .line 39
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v1
+
+    .line 43
+    check-cast v1, Lio/sentry/Y;
+
+    .line 44
+    .line 45
+    invoke-interface {v1, v0, p0}, Lio/sentry/Y;->c(Lio/sentry/A2;Lio/sentry/p1;)V
+
+    .line 46
+    .line 47
+    .line 48
+    goto :goto_0
+
+    .line 49
+    :cond_0
+    return-void
 .end method
 
 .method public final p()V
@@ -2993,11 +2994,11 @@
     return-object v0
 .end method
 
-.method public final t()Lq5/d;
+.method public final t()LU3/m;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lio/sentry/p1;->r:Lq5/d;
+    iget-object v0, p0, Lio/sentry/p1;->r:LU3/m;
 
     .line 2
     .line 3
@@ -3025,7 +3026,7 @@
 
     .line 8
     .line 9
-    invoke-interface {p1, v1}, Lio/sentry/n1;->a(Lio/sentry/y2;)V
+    invoke-interface {p1, v1}, Lio/sentry/n1;->b(Lio/sentry/y2;)V
 
     .line 10
     .line 11
@@ -3252,7 +3253,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v0}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 4
     .line 5

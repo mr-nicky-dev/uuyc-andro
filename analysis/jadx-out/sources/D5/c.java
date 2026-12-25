@@ -35,24 +35,24 @@ import java.util.Enumeration;
 import java.util.HashSet;
 import java.util.concurrent.CountDownLatch;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f4144a;
+    public final /* synthetic */ int f4501a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Object f4145b;
+    public Object f4502b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Object f4146c;
+    public Object f4503c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public Object f4147d;
+    public Object f4504d;
 
     public /* synthetic */ c() {
-        this.f4144a = 8;
+        this.f4501a = 8;
     }
 
     @Override // java.lang.Runnable
@@ -60,38 +60,38 @@ public final class c implements Runnable {
         Object objCall;
         String upperCase;
         OverScroller overScroller;
-        switch (this.f4144a) {
+        switch (this.f4501a) {
             case 0:
                 try {
-                    g gVar = (g) this.f4147d;
-                    Activity activity = gVar.f4150a;
+                    g gVar = (g) this.f4504d;
+                    Activity activity = gVar.f4507a;
                     if (activity != null) {
-                        activity.startActivity((Intent) this.f4145b);
+                        activity.startActivity((Intent) this.f4502b);
                     } else {
-                        p179m5.e.w(gVar.f4154e, "biz", "ErrActNull2", "");
-                        Context context = ((g) this.f4147d).f4154e.f2338c;
+                        p179m5.f.q(gVar.f4511e, "biz", "ErrActNull2", "");
+                        Context context = ((g) this.f4504d).f4511e.f2381c;
                         if (context != null) {
-                            context.startActivity((Intent) this.f4145b);
+                            context.startActivity((Intent) this.f4502b);
                         }
                     }
                     return;
                 } catch (Throwable th) {
-                    p179m5.e.t(((g) this.f4147d).f4154e, "biz", "ErrActEx2", th);
-                    g gVar2 = (g) this.f4147d;
-                    U3.f.m(gVar2.f4154e, gVar2.f4150a, "startActivityEx");
-                    synchronized (this.f4146c) {
+                    p179m5.f.l(((g) this.f4504d).f4511e, "biz", "ErrActEx2", th);
+                    g gVar2 = (g) this.f4504d;
+                    p121i1.c.i(gVar2.f4511e, gVar2.f4507a, "startActivityEx");
+                    synchronized (this.f4503c) {
                         try {
-                            ((g) this.f4147d).f4156g = "scheme_failed";
-                            this.f4146c.notify();
+                            ((g) this.f4504d).f4513g = "scheme_failed";
+                            this.f4503c.notify();
                             break;
                         } catch (Throwable th2) {
-                            p179m5.e.t(((g) this.f4147d).f4154e, "biz", "BSAResultEx", th2);
+                            p179m5.f.l(((g) this.f4504d).f4511e, "biz", "BSAResultEx", th2);
                         }
                         return;
                     }
                 }
             case 1:
-                Activity activity2 = (Activity) this.f4145b;
+                Activity activity2 = (Activity) this.f4502b;
                 F5.g gVar3 = new F5.g(0, this);
                 AlertDialog.Builder builder = new AlertDialog.Builder(activity2);
                 TextUtils.isEmpty(null);
@@ -113,15 +113,15 @@ public final class c implements Runnable {
                     return;
                 }
             case 2:
-                BroadcastReceiver.PendingResult pendingResult = (BroadcastReceiver.PendingResult) this.f4147d;
-                Context context2 = (Context) this.f4146c;
-                Intent intent = (Intent) this.f4145b;
+                BroadcastReceiver.PendingResult pendingResult = (BroadcastReceiver.PendingResult) this.f4504d;
+                Context context2 = (Context) this.f4503c;
+                Intent intent = (Intent) this.f4502b;
                 try {
                     boolean booleanExtra = intent.getBooleanExtra("KEY_BATTERY_NOT_LOW_PROXY_ENABLED", false);
                     boolean booleanExtra2 = intent.getBooleanExtra("KEY_BATTERY_CHARGING_PROXY_ENABLED", false);
                     boolean booleanExtra3 = intent.getBooleanExtra("KEY_STORAGE_NOT_LOW_PROXY_ENABLED", false);
                     boolean booleanExtra4 = intent.getBooleanExtra("KEY_NETWORK_STATE_PROXY_ENABLED", false);
-                    q.d().a(ConstraintProxyUpdateReceiver.f20274a, "Updating proxies: (BatteryNotLowProxy (" + booleanExtra + "), BatteryChargingProxy (" + booleanExtra2 + "), StorageNotLowProxy (" + booleanExtra3 + "), NetworkStateProxy (" + booleanExtra4 + "), ");
+                    q.d().a(ConstraintProxyUpdateReceiver.f20825a, "Updating proxies: (BatteryNotLowProxy (" + booleanExtra + "), BatteryChargingProxy (" + booleanExtra2 + "), StorageNotLowProxy (" + booleanExtra3 + "), NetworkStateProxy (" + booleanExtra4 + "), ");
                     V3.f.a(context2, ConstraintProxy$BatteryNotLowProxy.class, booleanExtra);
                     V3.f.a(context2, ConstraintProxy$BatteryChargingProxy.class, booleanExtra2);
                     V3.f.a(context2, ConstraintProxy$StorageNotLowProxy.class, booleanExtra3);
@@ -131,8 +131,8 @@ public final class c implements Runnable {
                     pendingResult.finish();
                 }
             case 3:
-                CountDownLatch countDownLatch = (CountDownLatch) this.f4147d;
-                String str = (String) this.f4145b;
+                CountDownLatch countDownLatch = (CountDownLatch) this.f4504d;
+                String str = (String) this.f4502b;
                 DexFile dexFileLoadDex = null;
                 try {
                     dexFileLoadDex = str.endsWith(".zip") ? DexFile.loadDex(str, str.concat(".tmp"), 0) : new DexFile(str);
@@ -140,7 +140,7 @@ public final class c implements Runnable {
                     while (enumerationEntries.hasMoreElements()) {
                         String strNextElement = enumerationEntries.nextElement();
                         if (strNextElement.startsWith("com.alibaba.android.arouter.routes")) {
-                            ((HashSet) this.f4146c).add(strNextElement);
+                            ((HashSet) this.f4503c).add(strNextElement);
                         }
                         break;
                     }
@@ -165,24 +165,24 @@ public final class c implements Runnable {
                 }
                 return;
             case 4:
-                r rVar = (r) this.f4147d;
-                p082f8.g gVar4 = (p082f8.g) rVar.f13319d;
-                QuickLoginPreMobileListener quickLoginPreMobileListener = (QuickLoginPreMobileListener) rVar.f13317b;
+                r rVar = (r) this.f4504d;
+                p084f8.g gVar4 = (p084f8.g) rVar.f13806c;
+                QuickLoginPreMobileListener quickLoginPreMobileListener = (QuickLoginPreMobileListener) rVar.f13804a;
                 if (quickLoginPreMobileListener != null) {
                     try {
-                        quickLoginPreMobileListener.onGetMobileNumberError((String) rVar.f13318c, "联通 prefetchMobileNumber [error]" + gVar4.f35720b);
+                        quickLoginPreMobileListener.onGetMobileNumberError((String) rVar.f13805b, "联通 prefetchMobileNumber [error]" + gVar4.f34776b);
                     } catch (Exception e5) {
                         Logger.e(e5.getMessage());
                     }
                     break;
                 }
-                int i10 = Integer.parseInt((String) this.f4145b);
+                int i7 = Integer.parseInt((String) this.f4502b);
                 StringBuilder sb2 = new StringBuilder("联通 prefetchMobileNumber [error]");
-                sb2.append(gVar4.f35720b);
+                sb2.append(gVar4.f34776b);
                 sb2.append(" package:");
-                sb2.append(gVar4.f35719a.getPackageName());
+                sb2.append(gVar4.f34775a.getPackageName());
                 sb2.append(" signMd5:");
-                Context context3 = gVar4.f35719a;
+                Context context3 = gVar4.f34775a;
                 try {
                     PackageManager packageManager = context3.getPackageManager();
                     String packageName = context3.getPackageName();
@@ -210,46 +210,46 @@ public final class c implements Runnable {
                     e8.printStackTrace();
                 }
                 sb2.append(upperCase);
-                p097g8.e.c().b("apiErr", "RETURN_DATA_ERROR", "cuPrefetchMobileNumber", i10, sb2.toString(), gVar4.f35722d, (String) this.f4146c);
-                p097g8.e.c().d();
+                p098g8.e.c().b("apiErr", "RETURN_DATA_ERROR", "cuPrefetchMobileNumber", i7, sb2.toString(), gVar4.f34778d, (String) this.f4503c);
+                p098g8.e.c().d();
                 return;
             case 5:
-                Exception exc = (Exception) this.f4145b;
-                r rVar2 = (r) this.f4147d;
-                QuickLoginPreMobileListener quickLoginPreMobileListener2 = (QuickLoginPreMobileListener) rVar2.f13317b;
+                Exception exc = (Exception) this.f4502b;
+                r rVar2 = (r) this.f4504d;
+                QuickLoginPreMobileListener quickLoginPreMobileListener2 = (QuickLoginPreMobileListener) rVar2.f13804a;
                 if (quickLoginPreMobileListener2 != null) {
-                    quickLoginPreMobileListener2.onGetMobileNumberError((String) rVar2.f13318c, "联通 prefetchMobileNumber [error]" + exc.getMessage());
+                    quickLoginPreMobileListener2.onGetMobileNumberError((String) rVar2.f13805b, "联通 prefetchMobileNumber [error]" + exc.getMessage());
                 }
-                p082f8.g gVar5 = (p082f8.g) rVar2.f13319d;
+                p084f8.g gVar5 = (p084f8.g) rVar2.f13806c;
                 String str2 = "联通 prefetchMobileNumber [error]" + exc.getMessage();
-                String str3 = (String) this.f4146c;
+                String str3 = (String) this.f4503c;
                 gVar5.getClass();
-                p097g8.e.c().b("parseErr", "JSON_ENCRYPT_ERROR", "cuPrefetchMobileNumber", -2, str2, str3, "");
-                p097g8.e.c().d();
+                p098g8.e.c().b("parseErr", "JSON_ENCRYPT_ERROR", "cuPrefetchMobileNumber", -2, str2, str3, "");
+                p098g8.e.c().d();
                 return;
             case 6:
-                Exception exc2 = (Exception) this.f4145b;
-                p239q5.d dVar = (p239q5.d) this.f4147d;
-                QuickLoginTokenListener quickLoginTokenListener = (QuickLoginTokenListener) dVar.f43497c;
+                Exception exc2 = (Exception) this.f4502b;
+                p237q5.d dVar = (p237q5.d) this.f4504d;
+                QuickLoginTokenListener quickLoginTokenListener = (QuickLoginTokenListener) dVar.f43969b;
                 if (quickLoginTokenListener != null) {
-                    quickLoginTokenListener.onGetTokenError((String) dVar.f43496b, "联通 getToken [error]" + exc2.getMessage());
+                    quickLoginTokenListener.onGetTokenError((String) dVar.f43968a, "联通 getToken [error]" + exc2.getMessage());
                 }
-                p082f8.g gVar6 = (p082f8.g) dVar.f43498d;
+                p084f8.g gVar6 = (p084f8.g) dVar.f43970c;
                 String message = exc2.getMessage();
-                String str4 = (String) this.f4146c;
+                String str4 = (String) this.f4503c;
                 gVar6.getClass();
-                p097g8.e.c().b("parseErr", "JSON_ENCRYPT_ERROR", "cuGetToken", -2, message, str4, "");
-                p097g8.e.c().d();
+                p098g8.e.c().b("parseErr", "JSON_ENCRYPT_ERROR", "cuGetToken", -2, message, str4, "");
+                p098g8.e.c().d();
                 return;
             case 7:
-                CoordinatorLayout coordinatorLayout = (CoordinatorLayout) this.f4145b;
-                p180m6.f fVar = (p180m6.f) this.f4147d;
-                View view = (View) this.f4146c;
-                if (view == null || (overScroller = fVar.f41580d) == null) {
+                CoordinatorLayout coordinatorLayout = (CoordinatorLayout) this.f4502b;
+                p180m6.f fVar = (p180m6.f) this.f4504d;
+                View view = (View) this.f4503c;
+                if (view == null || (overScroller = fVar.f41397d) == null) {
                     return;
                 }
                 if (overScroller.computeScrollOffset()) {
-                    fVar.A(coordinatorLayout, view, fVar.f41580d.getCurrY());
+                    fVar.A(coordinatorLayout, view, fVar.f41397d.getCurrY());
                     view.postOnAnimation(this);
                     return;
                 }
@@ -262,27 +262,27 @@ public final class c implements Runnable {
                 return;
             default:
                 try {
-                    objCall = ((p261s2.d) this.f4145b).call();
+                    objCall = ((p263s2.d) this.f4502b).call();
                     break;
                 } catch (Exception unused3) {
                     objCall = null;
                 }
-                ((Handler) this.f4147d).post(new G.h(27, (L.d) this.f4146c, objCall));
+                ((Handler) this.f4504d).post(new G.h(27, (L.d) this.f4503c, objCall));
                 return;
         }
     }
 
-    public /* synthetic */ c(int i10, Object obj, Object obj2, Object obj3, boolean z) {
-        this.f4144a = i10;
-        this.f4145b = obj;
-        this.f4146c = obj2;
-        this.f4147d = obj3;
+    public /* synthetic */ c(int i7, Object obj, Object obj2, Object obj3, boolean z) {
+        this.f4501a = i7;
+        this.f4502b = obj;
+        this.f4503c = obj2;
+        this.f4504d = obj3;
     }
 
-    public /* synthetic */ c(Object obj, Object obj2, Object obj3, int i10) {
-        this.f4144a = i10;
-        this.f4147d = obj;
-        this.f4145b = obj2;
-        this.f4146c = obj3;
+    public /* synthetic */ c(Object obj, Object obj2, Object obj3, int i7) {
+        this.f4501a = i7;
+        this.f4504d = obj;
+        this.f4502b = obj2;
+        this.f4503c = obj3;
     }
 }

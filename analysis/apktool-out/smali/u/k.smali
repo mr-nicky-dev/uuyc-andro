@@ -1,6 +1,6 @@
 .class public final synthetic Lu/k;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -149,7 +149,7 @@
 
     .line 42
     .line 43
-    iget-object v1, v1, Lio/sentry/internal/debugmeta/c;->b:Ljava/lang/Object;
+    iget-object v1, v1, Lio/sentry/internal/debugmeta/c;->c:Ljava/lang/Object;
 
     .line 44
     .line 45
@@ -199,7 +199,7 @@
 
     .line 67
     .line 68
-    invoke-virtual/range {v1 .. v6}, Lio/sentry/internal/debugmeta/c;->s(Ljava/lang/String;LD/u0;LD/D0;LD/g;Ljava/util/List;)V
+    invoke-virtual/range {v1 .. v6}, Lio/sentry/internal/debugmeta/c;->y(Ljava/lang/String;LD/u0;LD/D0;LD/g;Ljava/util/List;)V
 
     .line 69
     .line 70
@@ -289,7 +289,7 @@
 
     .line 114
     .line 115
-    invoke-virtual/range {v1 .. v6}, Lio/sentry/internal/debugmeta/c;->s(Ljava/lang/String;LD/u0;LD/D0;LD/g;Ljava/util/List;)V
+    invoke-virtual/range {v1 .. v6}, Lio/sentry/internal/debugmeta/c;->y(Ljava/lang/String;LD/u0;LD/D0;LD/g;Ljava/util/List;)V
 
     .line 116
     .line 117
@@ -374,7 +374,7 @@
 
     .line 158
     .line 159
-    invoke-virtual/range {v1 .. v6}, Lio/sentry/internal/debugmeta/c;->s(Ljava/lang/String;LD/u0;LD/D0;LD/g;Ljava/util/List;)V
+    invoke-virtual/range {v1 .. v6}, Lio/sentry/internal/debugmeta/c;->y(Ljava/lang/String;LD/u0;LD/D0;LD/g;Ljava/util/List;)V
 
     .line 160
     .line 161

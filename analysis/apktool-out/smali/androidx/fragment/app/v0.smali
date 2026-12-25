@@ -1,6 +1,6 @@
 .class public final Landroidx/fragment/app/v0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroidx/lifecycle/j;
@@ -13,7 +13,7 @@
 
 .field public final b:Landroidx/lifecycle/d0;
 
-.field public final c:LVb/b;
+.field public final c:LXb/b;
 
 .field public d:Landroidx/lifecycle/x;
 
@@ -21,7 +21,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/fragment/app/Fragment;Landroidx/lifecycle/d0;LVb/b;)V
+.method public constructor <init>(Landroidx/fragment/app/Fragment;Landroidx/lifecycle/d0;LXb/b;)V
     .locals 1
 
     .line 1
@@ -49,7 +49,7 @@
 
     .line 12
     .line 13
-    iput-object p3, p0, Landroidx/fragment/app/v0;->c:LVb/b;
+    iput-object p3, p0, Landroidx/fragment/app/v0;->c:LXb/b;
 
     .line 14
     .line 15
@@ -103,19 +103,19 @@
 
     .line 13
     .line 14
-    new-instance v1, Lgg/d;
+    new-instance v1, Lg9/J;
 
     .line 15
     .line 16
-    const/4 v2, 0x3
+    const/4 v2, 0x7
 
     .line 17
-    invoke-direct {v1, v2, p0}, Lgg/d;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p0}, Lg9/J;-><init>(ILjava/lang/Object;)V
 
     .line 18
     .line 19
     .line 20
-    invoke-direct {v0, p0, v1}, Ll3/a;-><init>(Lj3/g;Lgg/d;)V
+    invoke-direct {v0, p0, v1}, Ll3/a;-><init>(Lj3/g;Lg9/J;)V
 
     .line 21
     .line 22
@@ -138,11 +138,11 @@
     .line 31
     .line 32
     .line 33
-    iget-object v0, p0, Landroidx/fragment/app/v0;->c:LVb/b;
+    iget-object v0, p0, Landroidx/fragment/app/v0;->c:LXb/b;
 
     .line 34
     .line 35
-    invoke-virtual {v0}, LVb/b;->run()V
+    invoke-virtual {v0}, LXb/b;->run()V
 
     .line 36
     .line 37
@@ -240,7 +240,7 @@
 
     .line 39
     .line 40
-    sget-object v4, Landroidx/lifecycle/Z;->d:LN6/f;
+    sget-object v4, Landroidx/lifecycle/Z;->d:Lh8/h;
 
     .line 41
     .line 42
@@ -250,7 +250,7 @@
     .line 44
     .line 45
     :cond_2
-    sget-object v1, Landroidx/lifecycle/S;->a:Lk8/c;
+    sget-object v1, Landroidx/lifecycle/S;->a:Lw5/a;
 
     .line 46
     .line 47
@@ -259,7 +259,7 @@
     .line 48
     .line 49
     .line 50
-    sget-object v1, Landroidx/lifecycle/S;->b:Lp8/d;
+    sget-object v1, Landroidx/lifecycle/S;->b:LN6/f;
 
     .line 51
     .line 52
@@ -280,7 +280,7 @@
 
     .line 60
     .line 61
-    sget-object v1, Landroidx/lifecycle/S;->c:Lw5/a;
+    sget-object v1, Landroidx/lifecycle/S;->c:LQ4/a;
 
     .line 62
     .line 63

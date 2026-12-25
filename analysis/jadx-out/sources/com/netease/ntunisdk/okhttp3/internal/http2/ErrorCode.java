@@ -16,13 +16,13 @@ public enum ErrorCode {
 
     public final int httpCode;
 
-    ErrorCode(int i10) {
-        this.httpCode = i10;
+    ErrorCode(int i7) {
+        this.httpCode = i7;
     }
 
-    public static ErrorCode fromHttp2(int i10) {
+    public static ErrorCode fromHttp2(int i7) {
         for (ErrorCode errorCode : values()) {
-            if (errorCode.httpCode == i10) {
+            if (errorCode.httpCode == i7) {
                 return errorCode;
             }
         }

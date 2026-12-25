@@ -82,18 +82,18 @@ public final class CacheInterceptor implements Interceptor {
     private static Headers combine(Headers headers, Headers headers2) {
         Headers.Builder builder = new Headers.Builder();
         int size = headers.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            String strName = headers.name(i10);
-            String strValue = headers.value(i10);
+        for (int i7 = 0; i7 < size; i7++) {
+            String strName = headers.name(i7);
+            String strValue = headers.value(i7);
             if ((!"Warning".equalsIgnoreCase(strName) || !strValue.startsWith("1")) && (isContentSpecificHeader(strName) || !isEndToEnd(strName) || headers2.get(strName) == null)) {
                 Internal.instance.addLenient(builder, strName, strValue);
             }
         }
         int size2 = headers2.size();
-        for (int i11 = 0; i11 < size2; i11++) {
-            String strName2 = headers2.name(i11);
+        for (int i10 = 0; i10 < size2; i10++) {
+            String strName2 = headers2.name(i10);
             if (!isContentSpecificHeader(strName2) && isEndToEnd(strName2)) {
-                Internal.instance.addLenient(builder, strName2, headers2.value(i11));
+                Internal.instance.addLenient(builder, strName2, headers2.value(i10));
             }
         }
         return builder.build();

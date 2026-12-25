@@ -3,28 +3,28 @@ package com.cmic.sso.sdk.e;
 import android.content.Context;
 import android.text.TextUtils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class h {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static String f23396a = null;
+    private static String f22626a = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static String f23397b = null;
+    private static String f22627b = null;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static long f23398c = 0;
+    private static long f22628c = 0;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static int f23399d = -1;
+    private static int f22629d = -1;
 
     private static boolean c() {
-        if (TextUtils.isEmpty(f23396a)) {
+        if (TextUtils.isEmpty(f22626a)) {
             return !TextUtils.isEmpty(k.b("phonescripcache", "")) && a(k.a("phonescripstarttime", 0L));
         }
-        c.b("PhoneScripUtils", f23397b + " " + f23398c);
-        return a(f23398c);
+        c.b("PhoneScripUtils", f22627b + " " + f22628c);
+        return a(f22628c);
     }
 
     public static void a(boolean z, boolean z2) {
@@ -39,10 +39,10 @@ public class h {
             aVarA.b();
         }
         if (z) {
-            f23396a = null;
-            f23397b = null;
-            f23398c = 0L;
-            f23399d = -1;
+            f22626a = null;
+            f22627b = null;
+            f22628c = 0L;
+            f22629d = -1;
         }
     }
 
@@ -65,58 +65,58 @@ public class h {
             return;
         }
         c.b("PhoneScripUtils", "save phone scrip simKey = " + str2);
-        f23396a = str;
+        f22626a = str;
         long j10 = j * 1000;
-        f23398c = System.currentTimeMillis() + j10;
-        c.b("sLifeTime", f23398c + "");
-        f23397b = str2;
-        f23399d = 2;
+        f22628c = System.currentTimeMillis() + j10;
+        c.b("sLifeTime", f22628c + "");
+        f22627b = str2;
+        f22629d = 2;
         if (!"operator".equals(str3)) {
             n.a(new n.a() { // from class: com.cmic.sso.sdk.e.h.1
                 @Override // com.cmic.sso.sdk.e.n.a
                 public void a() {
                     c.b("PhoneScripUtils", "start save scrip to sp in sub thread");
-                    h.b(context, str, h.f23398c, str2);
+                    h.b(context, str, h.f22628c, str2);
                 }
             });
-        } else if (j10 > com.heytap.mcssdk.constant.a.f25239e) {
-            f23398c = System.currentTimeMillis() + com.heytap.mcssdk.constant.a.f25239e;
+        } else if (j10 > com.heytap.mcssdk.constant.a.f24472e) {
+            f22628c = System.currentTimeMillis() + com.heytap.mcssdk.constant.a.f24472e;
         } else {
-            f23398c = System.currentTimeMillis() + j10;
+            f22628c = System.currentTimeMillis() + j10;
         }
     }
 
     public static String a(Context context) {
-        if (TextUtils.isEmpty(f23396a)) {
+        if (TextUtils.isEmpty(f22626a)) {
             String strB = k.b("phonescripcache", "");
             if (TextUtils.isEmpty(strB)) {
                 c.a("PhoneScripUtils", "null");
                 return null;
             }
-            f23398c = k.a("phonescripstarttime", 0L);
-            f23397b = k.b("pre_sim_key", "");
-            f23399d = k.a("phonescripversion", -1);
+            f22628c = k.a("phonescripstarttime", 0L);
+            f22627b = k.b("pre_sim_key", "");
+            f22629d = k.a("phonescripversion", -1);
             String strB2 = b.b(context, strB);
-            f23396a = strB2;
+            f22626a = strB2;
             return strB2;
         }
-        return f23396a;
+        return f22626a;
     }
 
     private static boolean a(long j) {
         long jCurrentTimeMillis = System.currentTimeMillis();
         c.b("PhoneScripUtils", j + "");
         c.b("PhoneScripUtils", jCurrentTimeMillis + "");
-        return j - jCurrentTimeMillis > com.heytap.mcssdk.constant.a.f25249q;
+        return j - jCurrentTimeMillis > com.heytap.mcssdk.constant.a.f24482q;
     }
 
     public static long a() {
         long jA;
         long j;
         long jCurrentTimeMillis = System.currentTimeMillis();
-        if (!TextUtils.isEmpty(f23396a)) {
-            c.b("PhoneScripUtils", f23397b + " " + f23398c);
-            jA = f23398c;
+        if (!TextUtils.isEmpty(f22626a)) {
+            c.b("PhoneScripUtils", f22627b + " " + f22628c);
+            jA = f22628c;
         } else {
             String strB = k.b("phonescripcache", "");
             jA = k.a("phonescripstarttime", 0L);
@@ -125,17 +125,17 @@ public class h {
             }
             return Math.max(j / 1000, 0L);
         }
-        j = (jA - jCurrentTimeMillis) - com.heytap.mcssdk.constant.a.f25249q;
+        j = (jA - jCurrentTimeMillis) - com.heytap.mcssdk.constant.a.f24482q;
         return Math.max(j / 1000, 0L);
     }
 
     private static int a(String str) {
         String strB;
-        if (!TextUtils.isEmpty(f23397b)) {
-            strB = f23397b;
+        if (!TextUtils.isEmpty(f22627b)) {
+            strB = f22627b;
         } else {
             strB = k.b("pre_sim_key", "");
-            f23397b = strB;
+            f22627b = strB;
         }
         if (TextUtils.isEmpty(strB)) {
             return 0;
@@ -152,10 +152,10 @@ public class h {
         if (iA == 0) {
             return false;
         }
-        if (f23399d == -1) {
-            f23399d = k.a("phonescripversion", -1);
+        if (f22629d == -1) {
+            f22629d = k.a("phonescripversion", -1);
         }
-        if (f23399d != 2) {
+        if (f22629d != 2) {
             a(true, false);
             b.a();
             c.b("PhoneScripUtils", "phoneScriptVersion change");

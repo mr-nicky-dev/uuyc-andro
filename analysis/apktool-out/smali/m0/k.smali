@@ -1,6 +1,6 @@
 .class public final Lm0/k;
 .super LS0/o;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lp1/d;
@@ -14,9 +14,9 @@
 # instance fields
 .field public o:Lm0/l;
 
-.field public p:LI4/c;
+.field public p:LI4/d;
 
-.field public q:Le0/b0;
+.field public q:Le0/a0;
 
 
 # direct methods
@@ -68,11 +68,11 @@
     .line 8
     .line 9
     :goto_0
-    iget-object v0, p0, Lm0/k;->q:Le0/b0;
+    iget-object v0, p0, Lm0/k;->q:Le0/a0;
 
     .line 10
     .line 11
-    sget-object v2, Le0/b0;->b:Le0/b0;
+    sget-object v2, Le0/a0;->b:Le0/a0;
 
     .line 12
     .line 13
@@ -103,11 +103,11 @@
     .line 22
     .line 23
     :goto_1
-    iget-object v0, p0, Lm0/k;->q:Le0/b0;
+    iget-object v0, p0, Lm0/k;->q:Le0/a0;
 
     .line 24
     .line 25
-    sget-object v2, Le0/b0;->a:Le0/b0;
+    sget-object v2, Le0/a0;->a:Le0/a0;
 
     .line 26
     .line 27
@@ -302,7 +302,7 @@
 
     .line 36
     :cond_4
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 37
     .line 38
@@ -358,7 +358,7 @@
 
     .line 61
     :cond_7
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 62
     .line 63
@@ -391,44 +391,11 @@
     throw p1
 .end method
 
-.method public final a0()LE/e;
+.method public final a(Lo1/S;Lo1/O;J)Lo1/Q;
     .locals 2
 
     .line 1
-    sget-object v0, Lo1/f;->a:Lp1/f;
-
-    .line 2
-    .line 3
-    new-instance v1, Lp1/g;
-
-    .line 4
-    .line 5
-    invoke-direct {v1, v0}, Lp1/g;-><init>(Lp1/f;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v0, v1, Lp1/g;->c:LF0/b0;
-
-    .line 9
-    .line 10
-    check-cast v0, LF0/L0;
-
-    .line 11
-    .line 12
-    invoke-virtual {v0, p0}, LF0/L0;->setValue(Ljava/lang/Object;)V
-
-    .line 13
-    .line 14
-    .line 15
-    return-object v1
-.end method
-
-.method public final b(Lo1/S;Lo1/O;J)Lo1/Q;
-    .locals 2
-
-    .line 1
-    invoke-interface {p2, p3, p4}, Lo1/O;->B(J)Lo1/c0;
+    invoke-interface {p2, p3, p4}, Lo1/O;->w(J)Lo1/c0;
 
     .line 2
     .line 3
@@ -457,11 +424,11 @@
     .line 14
     .line 15
     .line 16
-    sget-object p2, Lze/t;->a:Lze/t;
+    sget-object p2, LBe/u;->a:LBe/u;
 
     .line 17
     .line 18
-    invoke-interface {p1, p3, p4, p2, v0}, Lo1/S;->F(IILjava/util/Map;LNe/d;)Lo1/Q;
+    invoke-interface {p1, p3, p4, p2, v0}, Lo1/S;->I(IILjava/util/Map;LPe/d;)Lo1/Q;
 
     .line 19
     .line 20
@@ -470,4 +437,37 @@
 
     .line 22
     return-object p1
+.end method
+
+.method public final a0()Li1/c;
+    .locals 2
+
+    .line 1
+    sget-object v0, Lo1/f;->a:Lp1/f;
+
+    .line 2
+    .line 3
+    new-instance v1, Lp1/g;
+
+    .line 4
+    .line 5
+    invoke-direct {v1, v0}, Lp1/g;-><init>(Lp1/f;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v0, v1, Lp1/g;->e:LF0/b0;
+
+    .line 9
+    .line 10
+    check-cast v0, LF0/L0;
+
+    .line 11
+    .line 12
+    invoke-virtual {v0, p0}, LF0/L0;->setValue(Ljava/lang/Object;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-object v1
 .end method

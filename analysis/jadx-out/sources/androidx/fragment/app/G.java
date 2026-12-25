@@ -8,59 +8,59 @@ import android.util.AttributeSet;
 import android.view.MenuItem;
 import android.view.View;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.lifecycle.C1220x;
-import androidx.lifecycle.EnumC1211n;
-import androidx.lifecycle.EnumC1212o;
+import androidx.lifecycle.C1252x;
+import androidx.lifecycle.EnumC1243n;
+import androidx.lifecycle.EnumC1244o;
 import java.io.FileDescriptor;
 import java.io.PrintWriter;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class G extends p031c.k implements p134j2.e {
+public abstract class G extends p031c.k implements p133j2.e {
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public final C1156y f18966t;
+    public final C1188y f19506t;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public boolean f18968v;
+    public boolean f19508v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public boolean f18969w;
+    public boolean f19509w;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public final C1220x f18967u = new C1220x(this);
+    public final C1252x f19507u = new C1252x(this);
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public boolean f18970x = true;
+    public boolean f19510x = true;
 
     public G() {
         final AppCompatActivity appCompatActivity = (AppCompatActivity) this;
-        this.f18966t = new C1156y(2, new F(appCompatActivity));
-        this.f21922d.f39414b.c("android:support:lifecycle", new U2.a(1, appCompatActivity));
-        final int i10 = 0;
-        n(new p289u2.a() { // from class: androidx.fragment.app.D
-            @Override // p289u2.a
+        this.f19506t = new C1188y(2, new F(appCompatActivity));
+        this.f21215d.f39705b.c("android:support:lifecycle", new U2.a(1, appCompatActivity));
+        final int i7 = 0;
+        n(new p290u2.a() { // from class: androidx.fragment.app.D
+            @Override // p290u2.a
             public final void accept(Object obj) {
-                switch (i10) {
+                switch (i7) {
                     case 0:
-                        appCompatActivity.f18966t.a();
+                        appCompatActivity.f19506t.a();
                         break;
                     default:
-                        appCompatActivity.f18966t.a();
+                        appCompatActivity.f19506t.a();
                         break;
                 }
             }
         });
-        final int i11 = 1;
-        this.k.add(new p289u2.a() { // from class: androidx.fragment.app.D
-            @Override // p289u2.a
+        final int i10 = 1;
+        this.k.add(new p290u2.a() { // from class: androidx.fragment.app.D
+            @Override // p290u2.a
             public final void accept(Object obj) {
-                switch (i11) {
+                switch (i10) {
                     case 0:
-                        appCompatActivity.f18966t.a();
+                        appCompatActivity.f19506t.a();
                         break;
                     default:
-                        appCompatActivity.f18966t.a();
+                        appCompatActivity.f19506t.a();
                         break;
                 }
             }
@@ -69,9 +69,9 @@ public abstract class G extends p031c.k implements p134j2.e {
     }
 
     public static boolean G(e0 e0Var) {
-        EnumC1212o enumC1212o = EnumC1212o.f19935c;
+        EnumC1244o enumC1244o = EnumC1244o.f20485c;
         boolean zG = false;
-        for (Fragment fragment : e0Var.f19066c.f()) {
+        for (Fragment fragment : e0Var.f19606c.f()) {
             if (fragment != null) {
                 if (fragment.getHost() != null) {
                     zG |= G(fragment.getChildFragmentManager());
@@ -79,13 +79,13 @@ public abstract class G extends p031c.k implements p134j2.e {
                 v0 v0Var = fragment.mViewLifecycleOwner;
                 if (v0Var != null) {
                     v0Var.b();
-                    if (v0Var.f19174d.f19947d.compareTo(EnumC1212o.f19936d) >= 0) {
-                        fragment.mViewLifecycleOwner.f19174d.g(enumC1212o);
+                    if (v0Var.f19714d.f20497d.compareTo(EnumC1244o.f20486d) >= 0) {
+                        fragment.mViewLifecycleOwner.f19714d.g(enumC1244o);
                         zG = true;
                     }
                 }
-                if (fragment.mLifecycleRegistry.f19947d.compareTo(EnumC1212o.f19936d) >= 0) {
-                    fragment.mLifecycleRegistry.g(enumC1212o);
+                if (fragment.mLifecycleRegistry.f20497d.compareTo(EnumC1244o.f20486d) >= 0) {
+                    fragment.mLifecycleRegistry.g(enumC1244o);
                     zG = true;
                 }
             }
@@ -94,7 +94,7 @@ public abstract class G extends p031c.k implements p134j2.e {
     }
 
     public final f0 F() {
-        return ((F) this.f18966t.f19182b).f18981d;
+        return ((F) this.f19506t.f19722b).f19521d;
     }
 
     /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
@@ -145,23 +145,23 @@ public abstract class G extends p031c.k implements p134j2.e {
         String str3 = str + "  ";
         printWriter.print(str3);
         printWriter.print("mCreated=");
-        printWriter.print(this.f18968v);
+        printWriter.print(this.f19508v);
         printWriter.print(" mResumed=");
-        printWriter.print(this.f18969w);
+        printWriter.print(this.f19509w);
         printWriter.print(" mStopped=");
-        printWriter.print(this.f18970x);
+        printWriter.print(this.f19510x);
         if (getApplication() != null) {
             androidx.lifecycle.d0 viewModelStore = getViewModelStore();
-            Oe.k.e(viewModelStore, "store");
-            V2.a aVar = V2.a.f14398b;
-            Oe.k.e(aVar, "defaultCreationExtras");
-            p254r8.a aVar2 = new p254r8.a(viewModelStore, X2.c.f15236c, aVar);
-            Oe.e eVarA = Oe.w.a(X2.c.class);
+            Qe.k.e(viewModelStore, "store");
+            V2.a aVar = V2.a.f14022b;
+            Qe.k.e(aVar, "defaultCreationExtras");
+            U3.i iVar = new U3.i(viewModelStore, X2.c.f15495c, aVar);
+            Qe.e eVarA = Qe.w.a(X2.c.class);
             String strB = eVarA.b();
             if (strB == null) {
                 throw new IllegalArgumentException("Local and anonymous classes can not be ViewModels");
             }
-            X.V v5 = ((X2.c) aVar2.g(eVarA, "androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strB))).f15237b;
+            X.V v5 = ((X2.c) iVar.f(eVarA, "androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strB))).f15496b;
             if (v5.g() > 0) {
                 printWriter.print(str3);
                 printWriter.println("Loaders:");
@@ -177,46 +177,46 @@ public abstract class G extends p031c.k implements p134j2.e {
                 }
             }
         }
-        ((F) this.f18966t.f19182b).f18981d.v(str, fileDescriptor, printWriter, strArr);
+        ((F) this.f19506t.f19722b).f19521d.v(str, fileDescriptor, printWriter, strArr);
     }
 
     @Override // p031c.k, android.app.Activity
-    public void onActivityResult(int i10, int i11, Intent intent) {
-        this.f18966t.a();
-        super.onActivityResult(i10, i11, intent);
+    public void onActivityResult(int i7, int i10, Intent intent) {
+        this.f19506t.a();
+        super.onActivityResult(i7, i10, intent);
     }
 
     @Override // p031c.k, android.app.Activity
     public void onCreate(Bundle bundle) {
         super.onCreate(bundle);
-        this.f18967u.e(EnumC1211n.ON_CREATE);
-        f0 f0Var = ((F) this.f18966t.f19182b).f18981d;
-        f0Var.f19056I = false;
+        this.f19507u.e(EnumC1243n.ON_CREATE);
+        f0 f0Var = ((F) this.f19506t.f19722b).f19521d;
+        f0Var.f19596I = false;
         f0Var.J = false;
-        f0Var.f19062P.f19101g = false;
+        f0Var.f19602P.f19641g = false;
         f0Var.u(1);
     }
 
     @Override // android.app.Activity, android.view.LayoutInflater.Factory2
     public final View onCreateView(View view, String str, Context context, AttributeSet attributeSet) {
-        View viewOnCreateView = ((F) this.f18966t.f19182b).f18981d.f19069f.onCreateView(view, str, context, attributeSet);
+        View viewOnCreateView = ((F) this.f19506t.f19722b).f19521d.f19609f.onCreateView(view, str, context, attributeSet);
         return viewOnCreateView == null ? super.onCreateView(view, str, context, attributeSet) : viewOnCreateView;
     }
 
     @Override // android.app.Activity
     public void onDestroy() {
         super.onDestroy();
-        ((F) this.f18966t.f19182b).f18981d.l();
-        this.f18967u.e(EnumC1211n.ON_DESTROY);
+        ((F) this.f19506t.f19722b).f19521d.l();
+        this.f19507u.e(EnumC1243n.ON_DESTROY);
     }
 
     @Override // p031c.k, android.app.Activity, android.view.Window.Callback
-    public boolean onMenuItemSelected(int i10, MenuItem menuItem) {
-        if (super.onMenuItemSelected(i10, menuItem)) {
+    public boolean onMenuItemSelected(int i7, MenuItem menuItem) {
+        if (super.onMenuItemSelected(i7, menuItem)) {
             return true;
         }
-        if (i10 == 6) {
-            return ((F) this.f18966t.f19182b).f18981d.j(menuItem);
+        if (i7 == 6) {
+            return ((F) this.f19506t.f19722b).f19521d.j(menuItem);
         }
         return false;
     }
@@ -224,85 +224,85 @@ public abstract class G extends p031c.k implements p134j2.e {
     @Override // android.app.Activity
     public void onPause() {
         super.onPause();
-        this.f18969w = false;
-        ((F) this.f18966t.f19182b).f18981d.u(5);
-        this.f18967u.e(EnumC1211n.ON_PAUSE);
+        this.f19509w = false;
+        ((F) this.f19506t.f19722b).f19521d.u(5);
+        this.f19507u.e(EnumC1243n.ON_PAUSE);
     }
 
     @Override // android.app.Activity
     public void onPostResume() {
         super.onPostResume();
-        this.f18967u.e(EnumC1211n.ON_RESUME);
-        f0 f0Var = ((F) this.f18966t.f19182b).f18981d;
-        f0Var.f19056I = false;
+        this.f19507u.e(EnumC1243n.ON_RESUME);
+        f0 f0Var = ((F) this.f19506t.f19722b).f19521d;
+        f0Var.f19596I = false;
         f0Var.J = false;
-        f0Var.f19062P.f19101g = false;
+        f0Var.f19602P.f19641g = false;
         f0Var.u(7);
     }
 
     @Override // p031c.k, android.app.Activity
-    public void onRequestPermissionsResult(int i10, String[] strArr, int[] iArr) {
-        this.f18966t.a();
-        super.onRequestPermissionsResult(i10, strArr, iArr);
+    public void onRequestPermissionsResult(int i7, String[] strArr, int[] iArr) {
+        this.f19506t.a();
+        super.onRequestPermissionsResult(i7, strArr, iArr);
     }
 
     @Override // android.app.Activity
     public void onResume() {
-        C1156y c1156y = this.f18966t;
-        c1156y.a();
+        C1188y c1188y = this.f19506t;
+        c1188y.a();
         super.onResume();
-        this.f18969w = true;
-        ((F) c1156y.f19182b).f18981d.z(true);
+        this.f19509w = true;
+        ((F) c1188y.f19722b).f19521d.z(true);
     }
 
     @Override // android.app.Activity
     public void onStart() {
-        C1156y c1156y = this.f18966t;
-        c1156y.a();
-        F f10 = (F) c1156y.f19182b;
+        C1188y c1188y = this.f19506t;
+        c1188y.a();
+        F f10 = (F) c1188y.f19722b;
         super.onStart();
-        this.f18970x = false;
-        if (!this.f18968v) {
-            this.f18968v = true;
-            f0 f0Var = f10.f18981d;
-            f0Var.f19056I = false;
+        this.f19510x = false;
+        if (!this.f19508v) {
+            this.f19508v = true;
+            f0 f0Var = f10.f19521d;
+            f0Var.f19596I = false;
             f0Var.J = false;
-            f0Var.f19062P.f19101g = false;
+            f0Var.f19602P.f19641g = false;
             f0Var.u(4);
         }
-        f10.f18981d.z(true);
-        this.f18967u.e(EnumC1211n.ON_START);
-        f0 f0Var2 = f10.f18981d;
-        f0Var2.f19056I = false;
+        f10.f19521d.z(true);
+        this.f19507u.e(EnumC1243n.ON_START);
+        f0 f0Var2 = f10.f19521d;
+        f0Var2.f19596I = false;
         f0Var2.J = false;
-        f0Var2.f19062P.f19101g = false;
+        f0Var2.f19602P.f19641g = false;
         f0Var2.u(5);
     }
 
     @Override // android.app.Activity
     public final void onStateNotSaved() {
-        this.f18966t.a();
+        this.f19506t.a();
     }
 
     @Override // android.app.Activity
     public void onStop() {
         f0 f0VarF;
         super.onStop();
-        this.f18970x = true;
+        this.f19510x = true;
         do {
             f0VarF = F();
-            EnumC1212o enumC1212o = EnumC1212o.f19933a;
+            EnumC1244o enumC1244o = EnumC1244o.f20483a;
         } while (G(f0VarF));
-        f0 f0Var = ((F) this.f18966t.f19182b).f18981d;
+        f0 f0Var = ((F) this.f19506t.f19722b).f19521d;
         f0Var.J = true;
-        f0Var.f19062P.f19101g = true;
+        f0Var.f19602P.f19641g = true;
         f0Var.u(4);
-        this.f18967u.e(EnumC1211n.ON_STOP);
+        this.f19507u.e(EnumC1243n.ON_STOP);
     }
 
     @Override // android.app.Activity, android.view.LayoutInflater.Factory
     public final View onCreateView(String str, Context context, AttributeSet attributeSet) {
-        View viewOnCreateView = ((F) this.f18966t.f19182b).f18981d.f19069f.onCreateView(null, str, context, attributeSet);
+        View viewOnCreateView = ((F) this.f19506t.f19722b).f19521d.f19609f.onCreateView(null, str, context, attributeSet);
         return viewOnCreateView == null ? super.onCreateView(str, context, attributeSet) : viewOnCreateView;
     }
 }

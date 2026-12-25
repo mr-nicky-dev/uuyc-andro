@@ -1,17 +1,22 @@
-.class public final LWe/a;
+.class public abstract LWe/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LWe/i;
+.implements Ljava/lang/Iterable;
+.implements LRe/a;
 
 
 # instance fields
-.field public final a:Ljava/util/concurrent/atomic/AtomicReference;
+.field public final a:C
+
+.field public final b:C
+
+.field public final c:I
 
 
 # direct methods
-.method public constructor <init>(LWe/i;)V
+.method public constructor <init>(CC)V
     .locals 1
 
     .line 1
@@ -20,75 +25,61 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Ljava/util/concurrent/atomic/AtomicReference;
+    iput-char p1, p0, LWe/a;->a:C
 
     .line 5
     .line 6
-    invoke-direct {v0, p1}, Ljava/util/concurrent/atomic/AtomicReference;-><init>(Ljava/lang/Object;)V
+    const/4 v0, 0x1
 
     .line 7
+    invoke-static {p1, p2, v0}, LQf/d;->t(III)I
+
     .line 8
     .line 9
-    iput-object v0, p0, LWe/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
-
     .line 10
+    move-result p1
+
     .line 11
+    int-to-char p1, p1
+
+    .line 12
+    iput-char p1, p0, LWe/a;->b:C
+
+    .line 13
+    .line 14
+    iput v0, p0, LWe/a;->c:I
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
 .method public final iterator()Ljava/util/Iterator;
-    .locals 2
+    .locals 4
 
     .line 1
-    iget-object v0, p0, LWe/a;->a:Ljava/util/concurrent/atomic/AtomicReference;
+    new-instance v0, LWe/b;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    iget-char v1, p0, LWe/a;->b:C
 
     .line 4
-    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicReference;->getAndSet(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 5
+    iget v2, p0, LWe/a;->c:I
+
     .line 6
     .line 7
-    move-result-object v0
+    iget-char v3, p0, LWe/a;->a:C
 
     .line 8
-    check-cast v0, LWe/i;
-
     .line 9
-    .line 10
-    if-eqz v0, :cond_0
+    invoke-direct {v0, v3, v1, v2}, LWe/b;-><init>(CCI)V
 
+    .line 10
     .line 11
     .line 12
-    invoke-interface {v0}, LWe/i;->iterator()Ljava/util/Iterator;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v0
-
-    .line 16
     return-object v0
-
-    .line 17
-    :cond_0
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    .line 18
-    .line 19
-    const-string v1, "This sequence can be consumed only once."
-
-    .line 20
-    .line 21
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 22
-    .line 23
-    .line 24
-    throw v0
 .end method

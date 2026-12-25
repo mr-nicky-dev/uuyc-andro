@@ -8,12 +8,12 @@ import com.xiaomi.push.ih;
 import java.util.HashSet;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ba {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile ba f32094a;
+    private static volatile ba f31314a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     protected SharedPreferences f933a;
@@ -22,15 +22,15 @@ public class ba {
     private HashSet<a> f934a = new HashSet<>();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    protected SharedPreferences f32095b;
+    protected SharedPreferences f31315b;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class a implements Runnable {
         private String mDescription;
         private int mId;
 
-        public a(int i10, String str) {
-            this.mId = i10;
+        public a(int i7, String str) {
+            this.mId = i7;
             this.mDescription = str;
         }
 
@@ -52,7 +52,7 @@ public class ba {
 
     private ba(Context context) {
         this.f933a = context.getSharedPreferences("mipush_oc_normal", 0);
-        this.f32095b = context.getSharedPreferences("mipush_oc_custom", 0);
+        this.f31315b = context.getSharedPreferences("mipush_oc_custom", 0);
     }
 
     public synchronized void a(a aVar) {
@@ -80,18 +80,18 @@ public class ba {
     }
 
     public static ba a(Context context) {
-        if (f32094a == null) {
+        if (f31314a == null) {
             synchronized (ba.class) {
                 try {
-                    if (f32094a == null) {
-                        f32094a = new ba(context);
+                    if (f31314a == null) {
+                        f31314a = new ba(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f32094a;
+        return f31314a;
     }
 
     public void a(List<Pair<ih, Integer>> list, List<Pair<Integer, Object>> list2) {
@@ -113,14 +113,14 @@ public class ba {
             editorEdit.apply();
             return;
         }
-        com.xiaomi.channel.commonutils.logger.b.m165a("not update oc, because versions or configs are empty");
+        com.xiaomi.channel.commonutils.logger.b.m164a("not update oc, because versions or configs are empty");
     }
 
     public void a(List<Pair<Integer, Object>> list) {
         if (com.xiaomi.push.ab.a(list)) {
             return;
         }
-        SharedPreferences.Editor editorEdit = this.f32095b.edit();
+        SharedPreferences.Editor editorEdit = this.f31315b.edit();
         for (Pair<Integer, Object> pair : list) {
             Object obj = pair.first;
             if (obj != null) {
@@ -160,69 +160,69 @@ public class ba {
         }
     }
 
-    public int a(int i10, int i11) {
+    public int a(int i7, int i10) {
         try {
-            String strA = a(i10);
-            if (this.f32095b.contains(strA)) {
-                return this.f32095b.getInt(strA, 0);
+            String strA = a(i7);
+            if (this.f31315b.contains(strA)) {
+                return this.f31315b.getInt(strA, 0);
             }
-            return this.f933a.contains(strA) ? this.f933a.getInt(strA, 0) : i11;
+            return this.f933a.contains(strA) ? this.f933a.getInt(strA, 0) : i10;
         } catch (Exception e5) {
-            com.xiaomi.channel.commonutils.logger.b.m165a(i10 + " oc int error " + e5);
-            return i11;
-        }
-    }
-
-    public long a(int i10, long j) {
-        try {
-            String strA = a(i10);
-            if (this.f32095b.contains(strA)) {
-                return this.f32095b.getLong(strA, 0L);
-            }
-            return this.f933a.contains(strA) ? this.f933a.getLong(strA, 0L) : j;
-        } catch (Exception e5) {
-            com.xiaomi.channel.commonutils.logger.b.m165a(i10 + " oc long error " + e5);
-            return j;
-        }
-    }
-
-    public String a(int i10, String str) {
-        try {
-            String strA = a(i10);
-            if (this.f32095b.contains(strA)) {
-                return this.f32095b.getString(strA, null);
-            }
-            return this.f933a.contains(strA) ? this.f933a.getString(strA, null) : str;
-        } catch (Exception e5) {
-            com.xiaomi.channel.commonutils.logger.b.m165a(i10 + " oc string error " + e5);
-            return str;
-        }
-    }
-
-    public boolean a(int i10, boolean z) {
-        try {
-            String strA = a(i10);
-            if (this.f32095b.contains(strA)) {
-                return this.f32095b.getBoolean(strA, false);
-            }
-            return this.f933a.contains(strA) ? this.f933a.getBoolean(strA, false) : z;
-        } catch (Exception e5) {
-            com.xiaomi.channel.commonutils.logger.b.m165a(i10 + " oc boolean error " + e5);
-            return z;
-        }
-    }
-
-    public int a(ih ihVar, int i10) {
-        try {
-            return this.f933a.getInt(a(ihVar), i10);
-        } catch (Exception e5) {
-            com.xiaomi.channel.commonutils.logger.b.m165a(ihVar + " version error " + e5);
+            com.xiaomi.channel.commonutils.logger.b.m164a(i7 + " oc int error " + e5);
             return i10;
         }
     }
 
-    private String a(int i10) {
-        return p109h8.e.i(i10, "oc_");
+    public long a(int i7, long j) {
+        try {
+            String strA = a(i7);
+            if (this.f31315b.contains(strA)) {
+                return this.f31315b.getLong(strA, 0L);
+            }
+            return this.f933a.contains(strA) ? this.f933a.getLong(strA, 0L) : j;
+        } catch (Exception e5) {
+            com.xiaomi.channel.commonutils.logger.b.m164a(i7 + " oc long error " + e5);
+            return j;
+        }
+    }
+
+    public String a(int i7, String str) {
+        try {
+            String strA = a(i7);
+            if (this.f31315b.contains(strA)) {
+                return this.f31315b.getString(strA, null);
+            }
+            return this.f933a.contains(strA) ? this.f933a.getString(strA, null) : str;
+        } catch (Exception e5) {
+            com.xiaomi.channel.commonutils.logger.b.m164a(i7 + " oc string error " + e5);
+            return str;
+        }
+    }
+
+    public boolean a(int i7, boolean z) {
+        try {
+            String strA = a(i7);
+            if (this.f31315b.contains(strA)) {
+                return this.f31315b.getBoolean(strA, false);
+            }
+            return this.f933a.contains(strA) ? this.f933a.getBoolean(strA, false) : z;
+        } catch (Exception e5) {
+            com.xiaomi.channel.commonutils.logger.b.m164a(i7 + " oc boolean error " + e5);
+            return z;
+        }
+    }
+
+    public int a(ih ihVar, int i7) {
+        try {
+            return this.f933a.getInt(a(ihVar), i7);
+        } catch (Exception e5) {
+            com.xiaomi.channel.commonutils.logger.b.m164a(ihVar + " version error " + e5);
+            return i7;
+        }
+    }
+
+    private String a(int i7) {
+        return p112h8.e.i(i7, "oc_");
     }
 
     private String a(ih ihVar) {

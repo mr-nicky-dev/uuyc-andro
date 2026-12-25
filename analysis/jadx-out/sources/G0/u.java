@@ -1,25 +1,25 @@
 package G0;
 
-import C0.C0268v;
+import C0.C0187x;
 import F0.C0;
-import F0.C0425a;
+import F0.C0463a;
 import F0.D0;
-import F0.InterfaceC0429c;
+import F0.InterfaceC0467c;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class u extends J {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final u f6192c = new u(1, 0, 2);
+    public static final u f6791c = new u(1, 0, 2);
 
     @Override // G0.J
-    public final void a(C0268v c0268v, InterfaceC0429c interfaceC0429c, D0 d9, N0.l lVar, K k) {
-        C0425a c0425a;
+    public final void a(C0187x c0187x, InterfaceC0467c interfaceC0467c, D0 d9, N0.l lVar, K k) {
+        C0463a c0463a;
         int iC;
-        int iG = c0268v.g(0);
-        if (d9.f5344n != 0) {
+        int iG = c0187x.g(0);
+        if (d9.f6035n != 0) {
             F0.r.c("Cannot move a group while inserting");
         }
         if (iG < 0) {
@@ -28,78 +28,78 @@ public final class u extends J {
         if (iG == 0) {
             return;
         }
-        int i10 = d9.f5350t;
-        int i11 = d9.f5352v;
-        int i12 = d9.f5351u;
-        int i13 = i10;
+        int i7 = d9.f6041t;
+        int i10 = d9.f6043v;
+        int i11 = d9.f6042u;
+        int i12 = i7;
         while (iG > 0) {
-            i13 += d9.f5334b[(d9.r(i13) * 5) + 3];
-            if (i13 > i12) {
+            i12 += d9.f6025b[(d9.r(i12) * 5) + 3];
+            if (i12 > i11) {
                 F0.r.c("Parameter offset is out of bounds");
             }
             iG--;
         }
-        int i14 = d9.f5334b[(d9.r(i13) * 5) + 3];
-        int iG2 = d9.g(d9.f5334b, d9.r(d9.f5350t));
-        int iG3 = d9.g(d9.f5334b, d9.r(i13));
-        int i15 = i13 + i14;
-        int iG4 = d9.g(d9.f5334b, d9.r(i15));
-        int i16 = iG4 - iG3;
-        d9.w(i16, Math.max(d9.f5350t - 1, 0));
-        d9.v(i14);
-        int[] iArr = d9.f5334b;
-        int iR = d9.r(i15) * 5;
-        p370ze.k.N(iArr, d9.r(i10) * 5, iR, iArr, (i14 * 5) + iR);
-        if (i16 > 0) {
-            Object[] objArr = d9.f5335c;
-            int iH = d9.h(iG3 + i16);
-            System.arraycopy(objArr, iH, objArr, iG2, d9.h(iG4 + i16) - iH);
+        int i13 = d9.f6025b[(d9.r(i12) * 5) + 3];
+        int iG2 = d9.g(d9.f6025b, d9.r(d9.f6041t));
+        int iG3 = d9.g(d9.f6025b, d9.r(i12));
+        int i14 = i12 + i13;
+        int iG4 = d9.g(d9.f6025b, d9.r(i14));
+        int i15 = iG4 - iG3;
+        d9.w(i15, Math.max(d9.f6041t - 1, 0));
+        d9.v(i13);
+        int[] iArr = d9.f6025b;
+        int iR = d9.r(i14) * 5;
+        Be.k.Y(iArr, d9.r(i7) * 5, iR, iArr, (i13 * 5) + iR);
+        if (i15 > 0) {
+            Object[] objArr = d9.f6026c;
+            int iH = d9.h(iG3 + i15);
+            System.arraycopy(objArr, iH, objArr, iG2, d9.h(iG4 + i15) - iH);
         }
-        int i17 = iG3 + i16;
-        int i18 = i17 - iG2;
-        int i19 = d9.k;
-        int i20 = d9.f5342l;
-        int length = d9.f5335c.length;
-        int i21 = d9.f5343m;
-        int i22 = i10 + i14;
-        int i23 = i10;
-        while (i23 < i22) {
-            int iR2 = d9.r(i23);
-            int i24 = i18;
+        int i16 = iG3 + i15;
+        int i17 = i16 - iG2;
+        int i18 = d9.k;
+        int i19 = d9.f6033l;
+        int length = d9.f6026c.length;
+        int i20 = d9.f6034m;
+        int i21 = i7 + i13;
+        int i22 = i7;
+        while (i22 < i21) {
+            int iR2 = d9.r(i22);
+            int i23 = i17;
             int[] iArr2 = iArr;
-            iArr2[(iR2 * 5) + 4] = D0.i(D0.i(d9.g(iArr, iR2) - i24, i21 < iR2 ? 0 : i19, i20, length), d9.k, d9.f5342l, d9.f5335c.length);
-            i23++;
-            i18 = i24;
+            iArr2[(iR2 * 5) + 4] = D0.i(D0.i(d9.g(iArr, iR2) - i23, i20 < iR2 ? 0 : i18, i19, length), d9.k, d9.f6033l, d9.f6026c.length);
+            i22++;
+            i17 = i23;
             iArr = iArr2;
-            i19 = i19;
+            i18 = i18;
         }
-        int i25 = i15 + i14;
+        int i24 = i14 + i13;
         int iP = d9.p();
-        int iB = C0.b(d9.f5336d, i15, iP);
+        int iB = C0.b(d9.f6027d, i14, iP);
         ArrayList arrayList = new ArrayList();
         if (iB >= 0) {
-            while (iB < d9.f5336d.size() && (iC = d9.c((c0425a = (C0425a) d9.f5336d.get(iB)))) >= i15 && iC < i25) {
-                arrayList.add(c0425a);
+            while (iB < d9.f6027d.size() && (iC = d9.c((c0463a = (C0463a) d9.f6027d.get(iB)))) >= i14 && iC < i24) {
+                arrayList.add(c0463a);
             }
         }
-        int i26 = i10 - i15;
+        int i25 = i7 - i14;
         int size = arrayList.size();
-        for (int i27 = 0; i27 < size; i27++) {
-            C0425a c0425a2 = (C0425a) arrayList.get(i27);
-            int iC2 = d9.c(c0425a2) + i26;
-            if (iC2 >= d9.f5339g) {
-                c0425a2.f5434a = -(iP - iC2);
+        for (int i26 = 0; i26 < size; i26++) {
+            C0463a c0463a2 = (C0463a) arrayList.get(i26);
+            int iC2 = d9.c(c0463a2) + i25;
+            if (iC2 >= d9.f6030g) {
+                c0463a2.f6116a = -(iP - iC2);
             } else {
-                c0425a2.f5434a = iC2;
+                c0463a2.f6116a = iC2;
             }
-            d9.f5336d.add(C0.b(d9.f5336d, iC2, iP), c0425a2);
+            d9.f6027d.add(C0.b(d9.f6027d, iC2, iP), c0463a2);
         }
-        if (d9.H(i15, i14)) {
+        if (d9.H(i14, i13)) {
             F0.r.c("Unexpectedly removed anchors");
         }
-        d9.m(i11, d9.f5351u, i10);
-        if (i16 > 0) {
-            d9.I(i17, i16, i15 - 1);
+        d9.m(i10, d9.f6042u, i7);
+        if (i15 > 0) {
+            d9.I(i16, i15, i14 - 1);
         }
     }
 }

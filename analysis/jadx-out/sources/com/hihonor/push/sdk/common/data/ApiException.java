@@ -3,7 +3,7 @@ package com.hihonor.push.sdk.common.data;
 import android.os.Parcel;
 import android.os.Parcelable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ApiException extends Exception implements Parcelable {
     public static final Parcelable.Creator<ApiException> CREATOR = new Parcelable.Creator<ApiException>() { // from class: com.hihonor.push.sdk.common.data.ApiException.1
@@ -15,19 +15,19 @@ public class ApiException extends Exception implements Parcelable {
 
         /* JADX WARN: Can't rename method to resolve collision */
         @Override // android.os.Parcelable.Creator
-        public ApiException[] newArray(int i10) {
-            return new ApiException[i10];
+        public ApiException[] newArray(int i7) {
+            return new ApiException[i7];
         }
     };
     public int errorCode;
     public String message;
 
-    public ApiException(int i10) {
-        initData(i10, null);
+    public ApiException(int i7) {
+        initData(i7, null);
     }
 
-    private void initData(int i10, String str) {
-        this.errorCode = i10;
+    private void initData(int i7, String str) {
+        this.errorCode = i7;
         this.message = str;
     }
 
@@ -46,13 +46,13 @@ public class ApiException extends Exception implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         parcel.writeInt(this.errorCode);
         parcel.writeString(this.message);
     }
 
-    public ApiException(int i10, String str) {
-        initData(i10, str);
+    public ApiException(int i7, String str) {
+        initData(i7, str);
     }
 
     public ApiException(Parcel parcel) {

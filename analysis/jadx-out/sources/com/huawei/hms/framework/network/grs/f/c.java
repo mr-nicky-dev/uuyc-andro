@@ -13,13 +13,13 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class c extends a {
     public c(Context context, boolean z) {
-        this.f25864d = z;
+        this.f25096d = z;
         if (a("grs_sdk_global_route_config.json", context) == 0) {
-            this.f25863c = true;
+            this.f25095c = true;
         }
     }
 
@@ -29,14 +29,14 @@ public class c extends a {
 
     @Override // com.huawei.hms.framework.network.grs.f.a
     public int b(String str) {
-        this.f25861a = new com.huawei.hms.framework.network.grs.local.model.a();
+        this.f25093a = new com.huawei.hms.framework.network.grs.local.model.a();
         try {
             JSONObject jSONObject = new JSONObject(str).getJSONObject("application");
             String string = jSONObject.getString("name");
             long j = jSONObject.getLong("cacheControl");
             JSONArray jSONArray = jSONObject.getJSONArray("services");
-            this.f25861a.b(string);
-            this.f25861a.a(j);
+            this.f25093a.b(string);
+            this.f25093a.a(j);
             return (jSONArray == null || jSONArray.length() == 0) ? -1 : 0;
         } catch (JSONException e5) {
             Logger.w("LocalManagerV1", "parse appbean failed maybe json style is wrong. %s", StringUtils.anonymizeMessage(e5.getMessage()));
@@ -47,7 +47,7 @@ public class c extends a {
     @Override // com.huawei.hms.framework.network.grs.f.a
     public int c(String str) {
         JSONObject jSONObject;
-        this.f25862b = new ArrayList(16);
+        this.f25094b = new ArrayList(16);
         try {
             JSONObject jSONObject2 = new JSONObject(str);
             if (jSONObject2.has("countryOrAreaGroups")) {
@@ -64,7 +64,7 @@ public class c extends a {
             if (jSONObject.length() == 0) {
                 return 0;
             }
-            this.f25862b.addAll(a(jSONObject));
+            this.f25094b.addAll(a(jSONObject));
             return 0;
         } catch (JSONException e5) {
             Logger.w("LocalManagerV1", "parse countrygroup failed maybe json style is wrong. %s", StringUtils.anonymizeMessage(e5.getMessage()));
@@ -93,21 +93,21 @@ public class c extends a {
             JSONObject jSONObject2 = new JSONObject(str).getJSONObject("services");
             Iterator<String> itKeys = jSONObject2.keys();
             while (true) {
-                int i10 = 0;
+                int i7 = 0;
                 if (!itKeys.hasNext()) {
                     return 0;
                 }
                 String next = itKeys.next();
                 com.huawei.hms.framework.network.grs.local.model.c cVar = new com.huawei.hms.framework.network.grs.local.model.c();
                 cVar.b(next);
-                if (!this.f25865e.contains(next)) {
-                    this.f25865e.add(next);
-                    if (this.f25864d) {
+                if (!this.f25097e.contains(next)) {
+                    this.f25097e.add(next);
+                    if (this.f25096d) {
                         JSONObject jSONObject3 = jSONObject2.getJSONObject(next);
                         cVar.c(jSONObject3.getString("routeBy"));
                         JSONArray jSONArray = jSONObject3.getJSONArray("servings");
-                        while (i10 < jSONArray.length()) {
-                            JSONObject jSONObject4 = (JSONObject) jSONArray.get(i10);
+                        while (i7 < jSONArray.length()) {
+                            JSONObject jSONObject4 = (JSONObject) jSONArray.get(i7);
                             com.huawei.hms.framework.network.grs.local.model.d dVar = new com.huawei.hms.framework.network.grs.local.model.d();
                             if (jSONObject4.has(str3)) {
                                 string = jSONObject4.getString(str3);
@@ -133,7 +133,7 @@ public class c extends a {
                             }
                             dVar.a(concurrentHashMap);
                             cVar.a(dVar.b(), dVar);
-                            i10++;
+                            i7++;
                             str2 = str4;
                             str3 = str3;
                         }
@@ -149,19 +149,19 @@ public class c extends a {
                                 Logger.v("LocalManagerV1", "service use default countryOrAreaGroup");
                             }
                             cVar.a(listA);
-                            if (this.f25861a == null) {
-                                this.f25861a = new com.huawei.hms.framework.network.grs.local.model.a();
+                            if (this.f25093a == null) {
+                                this.f25093a = new com.huawei.hms.framework.network.grs.local.model.a();
                             }
-                            this.f25861a.a(next, cVar);
+                            this.f25093a.a(next, cVar);
                             str2 = str5;
                             str3 = str6;
                         }
                         listA = a((JSONArray) null, jSONObject);
                         cVar.a(listA);
-                        if (this.f25861a == null) {
-                            this.f25861a = new com.huawei.hms.framework.network.grs.local.model.a();
+                        if (this.f25093a == null) {
+                            this.f25093a = new com.huawei.hms.framework.network.grs.local.model.a();
                         }
-                        this.f25861a.a(next, cVar);
+                        this.f25093a.a(next, cVar);
                         str2 = str5;
                         str3 = str6;
                     }
@@ -184,7 +184,7 @@ public class c extends a {
                 bVar.b(next);
                 JSONObject jSONObject2 = jSONObject.getJSONObject(next);
                 bVar.c(jSONObject2.getString("name"));
-                bVar.a(jSONObject2.getString(com.heytap.mcssdk.constant.b.f25281i));
+                bVar.a(jSONObject2.getString(com.heytap.mcssdk.constant.b.f24514i));
                 if (jSONObject2.has("countriesOrAreas")) {
                     jSONArray = jSONObject2.getJSONArray("countriesOrAreas");
                 } else if (jSONObject2.has("countries")) {
@@ -195,8 +195,8 @@ public class c extends a {
                 }
                 HashSet hashSet = new HashSet(16);
                 if (jSONArray != null && jSONArray.length() != 0) {
-                    for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                        hashSet.add((String) jSONArray.get(i10));
+                    for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                        hashSet.add((String) jSONArray.get(i7));
                     }
                     bVar.a(hashSet);
                     arrayList.add(bVar);

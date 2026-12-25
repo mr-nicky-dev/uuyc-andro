@@ -1,18 +1,18 @@
 package io.sentry.android.replay;
 
-import ef.G;
-import ef.H;
+import p104gf.G;
+import p104gf.H;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class m implements p276t4.c {
+public final class m implements p278t4.c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public volatile Object f38538a;
+    public volatile Object f38830a;
 
     public boolean a(n nVar) {
-        Oe.k.e(nVar, "newState");
-        switch (l.f38537a[((n) this.f38538a).ordinal()]) {
+        Qe.k.e(nVar, "newState");
+        switch (l.f38829a[((n) this.f38830a).ordinal()]) {
             case 1:
                 return nVar == n.STARTED || nVar == n.CLOSED;
             case 2:
@@ -26,12 +26,12 @@ public final class m implements p276t4.c {
             case 6:
                 return false;
             default:
-                throw new K4.a();
+                throw new Ae.g();
         }
     }
 
-    @Override // p276t4.c
-    public G u() {
-        return (H) this.f38538a;
+    @Override // p278t4.c
+    public G g() {
+        return (H) this.f38830a;
     }
 }

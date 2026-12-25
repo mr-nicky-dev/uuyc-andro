@@ -6,10 +6,10 @@ import android.content.Context;
 public final class j {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static boolean f30453a = false;
+    private static boolean f29670a = false;
 
     public static boolean a(Context context) {
-        if (f30453a) {
+        if (f29670a) {
             return true;
         }
         Long lB = k.b(context, "success_limit_time");
@@ -37,7 +37,7 @@ public final class j {
     }
 
     public static boolean c(Context context) {
-        if (f30453a) {
+        if (f29670a) {
             return true;
         }
         Long lB = k.b(context, "failed_limit_time");

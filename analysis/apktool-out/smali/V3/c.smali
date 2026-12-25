@@ -1,6 +1,6 @@
 .class public final synthetic LV3/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/concurrent/Callable;
@@ -181,11 +181,11 @@
 
     .line 65
     .line 66
-    check-cast v0, Lj8/c;
+    check-cast v0, Lm8/b;
 
     .line 67
     .line 68
-    iget-object v0, v0, Lj8/c;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lm8/b;->b:Ljava/lang/Object;
 
     .line 69
     .line 70
@@ -205,7 +205,7 @@
 
     .line 77
     .line 78
-    invoke-virtual {v1, v2}, LU3/e;->q(Ljava/lang/String;)Ljava/lang/Long;
+    invoke-virtual {v1, v2}, LU3/e;->g(Ljava/lang/String;)Ljava/lang/Long;
 
     .line 79
     .line 80
@@ -285,7 +285,7 @@
     .line 112
     .line 113
     .line 114
-    invoke-virtual {v0, v4}, LU3/e;->s(LU3/d;)V
+    invoke-virtual {v0, v4}, LU3/e;->i(LU3/d;)V
 
     .line 115
     .line 116

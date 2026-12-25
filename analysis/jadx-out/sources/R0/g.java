@@ -1,20 +1,20 @@
 package R0;
 
-import Oe.k;
+import Qe.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f12397a;
+    public final int f12424a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Integer f12398b;
+    public final Integer f12425b;
 
-    public g(int i10, Integer num) {
-        this.f12397a = i10;
-        this.f12398b = num;
+    public g(int i7, Integer num) {
+        this.f12424a = i7;
+        this.f12425b = num;
     }
 
     public final boolean equals(Object obj) {
@@ -25,16 +25,16 @@ public final class g {
             return false;
         }
         g gVar = (g) obj;
-        return this.f12397a == gVar.f12397a && k.a(this.f12398b, gVar.f12398b);
+        return this.f12424a == gVar.f12424a && k.a(this.f12425b, gVar.f12425b);
     }
 
     public final int hashCode() {
-        int iHashCode = Integer.hashCode(this.f12397a) * 31;
-        Integer num = this.f12398b;
+        int iHashCode = Integer.hashCode(this.f12424a) * 31;
+        Integer num = this.f12425b;
         return iHashCode + (num == null ? 0 : num.hashCode());
     }
 
     public final String toString() {
-        return "ObjectLocation(group=" + this.f12397a + ", dataOffset=" + this.f12398b + ')';
+        return "ObjectLocation(group=" + this.f12424a + ", dataOffset=" + this.f12425b + ')';
     }
 }

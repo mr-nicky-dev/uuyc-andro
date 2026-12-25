@@ -51,7 +51,7 @@ import java.util.HashMap;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class AppClickTrackImpl {
     private static final String TAG = "AppClickTrackImpl";
@@ -73,14 +73,14 @@ public class AppClickTrackImpl {
         return getAppClickViewContext(null, view, cls);
     }
 
-    private static JSONObject getExpandListViewExtendProperty(ExpandableListView expandableListView, int i10, int i11) {
+    private static JSONObject getExpandListViewExtendProperty(ExpandableListView expandableListView, int i7, int i10) {
         try {
             ExpandableListAdapter expandableListAdapter = expandableListView.getExpandableListAdapter();
             if (!(expandableListAdapter instanceof SensorsExpandableListViewItemTrackProperties)) {
                 return null;
             }
             SensorsExpandableListViewItemTrackProperties sensorsExpandableListViewItemTrackProperties = (SensorsExpandableListViewItemTrackProperties) expandableListAdapter;
-            return i11 == -1 ? sensorsExpandableListViewItemTrackProperties.getSensorsGroupItemTrackProperties(i10) : sensorsExpandableListViewItemTrackProperties.getSensorsChildItemTrackProperties(i10, i11);
+            return i10 == -1 ? sensorsExpandableListViewItemTrackProperties.getSensorsGroupItemTrackProperties(i7) : sensorsExpandableListViewItemTrackProperties.getSensorsChildItemTrackProperties(i7, i10);
         } catch (Exception e5) {
             SALog.printStackTrace(e5);
             return null;
@@ -141,7 +141,7 @@ public class AppClickTrackImpl {
         });
     }
 
-    public static void trackDialog(SensorsDataAPI sensorsDataAPI, DialogInterface dialogInterface, int i10) {
+    public static void trackDialog(SensorsDataAPI sensorsDataAPI, DialogInterface dialogInterface, int i7) {
         Button button;
         Class<AlertDialog> cls = AlertDialog.class;
         try {
@@ -171,19 +171,19 @@ public class AppClickTrackImpl {
                         jSONObject.put(AutoTrackConstants.ELEMENT_TYPE, "Dialog");
                         try {
                             try {
-                                int i11 = AlertDialog.f17487a;
+                                int i10 = AlertDialog.f18026a;
                             } catch (Exception unused) {
                                 cls = null;
                             }
                         } catch (Exception unused2) {
-                            int i12 = AlertDialog.f17487a;
+                            int i11 = AlertDialog.f18026a;
                         }
                         if (cls == null) {
                             return;
                         }
                         if (dialog instanceof android.app.AlertDialog) {
                             android.app.AlertDialog alertDialog = (android.app.AlertDialog) dialog;
-                            button = alertDialog.getButton(i10);
+                            button = alertDialog.getButton(i7);
                             if (button != null) {
                                 if (!TextUtils.isEmpty(button.getText())) {
                                     jSONObject.put(AutoTrackConstants.ELEMENT_CONTENT, button.getText());
@@ -192,16 +192,16 @@ public class AppClickTrackImpl {
                             } else {
                                 ListView listView = alertDialog.getListView();
                                 if (listView != null) {
-                                    Object item = listView.getAdapter().getItem(i10);
+                                    Object item = listView.getAdapter().getItem(i7);
                                     if (item != null && (item instanceof String)) {
                                         jSONObject.put(AutoTrackConstants.ELEMENT_CONTENT, item);
                                     }
-                                    childAt = listView.getChildAt(i10);
+                                    childAt = listView.getChildAt(i7);
                                 }
                             }
                         } else if (cls.isInstance(dialog)) {
                             try {
-                                button = (Button) dialog.getClass().getMethod("getButton", Integer.TYPE).invoke(dialog, Integer.valueOf(i10));
+                                button = (Button) dialog.getClass().getMethod("getButton", Integer.TYPE).invoke(dialog, Integer.valueOf(i7));
                             } catch (Exception unused3) {
                                 button = null;
                             }
@@ -214,11 +214,11 @@ public class AppClickTrackImpl {
                                 try {
                                     ListView listView2 = (ListView) dialog.getClass().getMethod("getListView", null).invoke(dialog, null);
                                     if (listView2 != null) {
-                                        Object item2 = listView2.getAdapter().getItem(i10);
+                                        Object item2 = listView2.getAdapter().getItem(i7);
                                         if (item2 != null && (item2 instanceof String)) {
                                             jSONObject.put(AutoTrackConstants.ELEMENT_CONTENT, item2);
                                         }
-                                        childAt = listView2.getChildAt(i10);
+                                        childAt = listView2.getChildAt(i7);
                                     }
                                 } catch (Exception unused4) {
                                 }
@@ -261,7 +261,7 @@ public class AppClickTrackImpl {
         }
     }
 
-    public static void trackExpandableListViewOnChildClick(SensorsDataAPI sensorsDataAPI, ExpandableListView expandableListView, View view, int i10, int i11) {
+    public static void trackExpandableListViewOnChildClick(SensorsDataAPI sensorsDataAPI, ExpandableListView expandableListView, View view, int i7, int i10) {
         ViewContext appClickViewContext;
         String viewContent;
         if (expandableListView == null || view == null) {
@@ -291,7 +291,7 @@ public class AppClickTrackImpl {
                 if (!TextUtils.isEmpty(viewContent)) {
                     jSONObjectBuildPageProperty.put(AutoTrackConstants.ELEMENT_CONTENT, viewContent);
                 }
-                JSONUtils.mergeJSONObject(getExpandListViewExtendProperty(expandableListView, i10, i11), jSONObjectBuildPageProperty);
+                JSONUtils.mergeJSONObject(getExpandListViewExtendProperty(expandableListView, i7, i10), jSONObjectBuildPageProperty);
                 JSONUtils.mergeJSONObject((JSONObject) view.getTag(com.sensorsdata.analytics.android.autotrack.R.id.sensors_analytics_tag_view_properties), jSONObjectBuildPageProperty);
                 trackAutoEvent(sensorsDataAPI, jSONObjectBuildPageProperty, view);
             }
@@ -300,7 +300,7 @@ public class AppClickTrackImpl {
         }
     }
 
-    public static void trackExpandableListViewOnGroupClick(SensorsDataAPI sensorsDataAPI, ExpandableListView expandableListView, View view, int i10) {
+    public static void trackExpandableListViewOnGroupClick(SensorsDataAPI sensorsDataAPI, ExpandableListView expandableListView, View view, int i7) {
         ViewContext appClickViewContext;
         String viewContent;
         if (expandableListView == null || view == null) {
@@ -330,7 +330,7 @@ public class AppClickTrackImpl {
                 if (!TextUtils.isEmpty(viewContent)) {
                     jSONObjectBuildPageProperty.put(AutoTrackConstants.ELEMENT_CONTENT, viewContent);
                 }
-                JSONUtils.mergeJSONObject(getExpandListViewExtendProperty(expandableListView, i10, -1), jSONObjectBuildPageProperty);
+                JSONUtils.mergeJSONObject(getExpandListViewExtendProperty(expandableListView, i7, -1), jSONObjectBuildPageProperty);
                 JSONUtils.mergeJSONObject((JSONObject) view.getTag(com.sensorsdata.analytics.android.autotrack.R.id.sensors_analytics_tag_view_properties), jSONObjectBuildPageProperty);
                 trackAutoEvent(sensorsDataAPI, jSONObjectBuildPageProperty, view);
             }
@@ -339,7 +339,7 @@ public class AppClickTrackImpl {
         }
     }
 
-    public static void trackListView(SensorsDataAPI sensorsDataAPI, AdapterView<?> adapterView, View view, int i10) {
+    public static void trackListView(SensorsDataAPI sensorsDataAPI, AdapterView<?> adapterView, View view, int i7) {
         String str;
         Class cls;
         if (view != null) {
@@ -376,7 +376,7 @@ public class AppClickTrackImpl {
                     }
                     if (adapter instanceof SensorsAdapterViewItemTrackProperties) {
                         try {
-                            JSONUtils.mergeJSONObject(((SensorsAdapterViewItemTrackProperties) adapter).getSensorsItemTrackProperties(i10), jSONObjectBuildPageProperty);
+                            JSONUtils.mergeJSONObject(((SensorsAdapterViewItemTrackProperties) adapter).getSensorsItemTrackProperties(i7), jSONObjectBuildPageProperty);
                         } catch (JSONException e5) {
                             SALog.printStackTrace(e5);
                         }
@@ -427,14 +427,14 @@ public class AppClickTrackImpl {
         }
     }
 
-    public static void trackRadioGroup(SensorsDataAPI sensorsDataAPI, RadioGroup radioGroup, int i10) {
+    public static void trackRadioGroup(SensorsDataAPI sensorsDataAPI, RadioGroup radioGroup, int i7) {
         View viewFindViewById;
         ViewContext appClickViewContext;
         RadioButton radioButton;
         Exception e5;
         if (radioGroup != null) {
             try {
-                if (!isAppClickIgnore(sensorsDataAPI) && (viewFindViewById = radioGroup.findViewById(i10)) != null && viewFindViewById.isPressed() && (appClickViewContext = getAppClickViewContext(radioGroup, RadioGroup.class)) != null) {
+                if (!isAppClickIgnore(sensorsDataAPI) && (viewFindViewById = radioGroup.findViewById(i7)) != null && viewFindViewById.isPressed() && (appClickViewContext = getAppClickViewContext(radioGroup, RadioGroup.class)) != null) {
                     JSONObject jSONObjectBuildPageProperty = buildPageProperty(appClickViewContext.activity, appClickViewContext.fragment);
                     String viewId = SAViewUtils.getViewId(radioGroup);
                     if (!TextUtils.isEmpty(viewId)) {

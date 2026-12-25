@@ -1,30 +1,56 @@
 .class public final Le0/m0;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
-# interfaces
-.implements LN1/c;
+
+# instance fields
+.field public a:Le0/x0;
+
+.field public b:LQe/s;
+
+.field public synthetic c:Ljava/lang/Object;
+
+.field public d:I
 
 
 # virtual methods
-.method public final c0()F
-    .locals 1
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    const/high16 v0, 0x3f800000    # 1.0f
+    iput-object p1, p0, Le0/m0;->c:Ljava/lang/Object;
 
     .line 2
     .line 3
-    return v0
-.end method
+    iget p1, p0, Le0/m0;->d:I
 
-.method public final getDensity()F
-    .locals 1
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
 
-    .line 1
-    const/high16 v0, 0x3f800000    # 1.0f
+    .line 6
+    .line 7
+    or-int/2addr p1, v0
 
-    .line 2
-    .line 3
-    return v0
+    .line 8
+    iput p1, p0, Le0/m0;->d:I
+
+    .line 9
+    .line 10
+    const/4 p1, 0x0
+
+    .line 11
+    const-wide/16 v0, 0x0
+
+    .line 12
+    .line 13
+    invoke-static {p1, v0, v1, p0}, Landroidx/compose/foundation/gestures/a;->a(Le0/x0;JLGe/c;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    return-object p1
 .end method

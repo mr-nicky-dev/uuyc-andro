@@ -1,9 +1,9 @@
 package io.sentry;
 
-import io.sentry.protocol.C2108g;
+import io.sentry.protocol.C2111g;
 import java.io.IOException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum T1 implements A0 {
     Session("session"),
@@ -30,7 +30,7 @@ public enum T1 implements A0 {
 
     public static T1 resolve(Object obj) {
         if (obj instanceof O1) {
-            return ((C2108g) ((O1) obj).f37790b.u("feedback", C2108g.class)) == null ? Event : Feedback;
+            return ((C2111g) ((O1) obj).f38082b.u("feedback", C2111g.class)) == null ? Event : Feedback;
         }
         if (obj instanceof io.sentry.protocol.A) {
             return Transaction;
@@ -56,6 +56,6 @@ public enum T1 implements A0 {
 
     @Override // io.sentry.A0
     public void serialize(Y0 y6, S s10) throws IOException {
-        ((A0.w) y6).q(this.itemType);
+        ((p281t8.a) y6).z(this.itemType);
     }
 }

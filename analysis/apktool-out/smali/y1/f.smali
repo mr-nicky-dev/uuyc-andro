@@ -1,6 +1,6 @@
 .class public final Ly1/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -10,7 +10,7 @@
 # instance fields
 .field public final a:F
 
-.field public final b:LUe/d;
+.field public final b:LWe/d;
 
 
 # direct methods
@@ -22,19 +22,19 @@
 
     .line 2
     .line 3
-    new-instance v1, LUe/d;
+    new-instance v1, LWe/d;
 
     .line 4
     .line 5
     const/4 v2, 0x0
 
     .line 6
-    invoke-direct {v1, v2, v2}, LUe/d;-><init>(FF)V
+    invoke-direct {v1, v2, v2}, LWe/d;-><init>(FF)V
 
     .line 7
     .line 8
     .line 9
-    invoke-direct {v0, v2, v1}, Ly1/f;-><init>(FLUe/d;)V
+    invoke-direct {v0, v2, v1}, Ly1/f;-><init>(FLWe/d;)V
 
     .line 10
     .line 11
@@ -46,7 +46,7 @@
     return-void
 .end method
 
-.method public constructor <init>(FLUe/d;)V
+.method public constructor <init>(FLWe/d;)V
     .locals 0
 
     .line 1
@@ -59,7 +59,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Ly1/f;->b:LUe/d;
+    iput-object p2, p0, Ly1/f;->b:LWe/d;
 
     .line 7
     .line 8
@@ -97,11 +97,11 @@
 
 
 # virtual methods
-.method public final a()LUe/d;
+.method public final a()LWe/d;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Ly1/f;->b:LUe/d;
+    iget-object v0, p0, Ly1/f;->b:LWe/d;
 
     .line 2
     .line 3
@@ -155,15 +155,15 @@
 
     .line 19
     .line 20
-    iget-object v1, p0, Ly1/f;->b:LUe/d;
+    iget-object v1, p0, Ly1/f;->b:LWe/d;
 
     .line 21
     .line 22
-    iget-object p1, p1, Ly1/f;->b:LUe/d;
+    iget-object p1, p1, Ly1/f;->b:LWe/d;
 
     .line 23
     .line 24
-    invoke-virtual {v1, p1}, LUe/d;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v1, p1}, LWe/d;->equals(Ljava/lang/Object;)Z
 
     .line 25
     .line 26
@@ -210,11 +210,11 @@
 
     .line 8
     .line 9
-    iget-object v1, p0, Ly1/f;->b:LUe/d;
+    iget-object v1, p0, Ly1/f;->b:LWe/d;
 
     .line 10
     .line 11
-    invoke-virtual {v1}, LUe/d;->hashCode()I
+    invoke-virtual {v1}, LWe/d;->hashCode()I
 
     .line 12
     .line 13
@@ -267,7 +267,7 @@
     .line 16
     .line 17
     .line 18
-    iget-object v1, p0, Ly1/f;->b:LUe/d;
+    iget-object v1, p0, Ly1/f;->b:LWe/d;
 
     .line 19
     .line 20

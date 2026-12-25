@@ -3,7 +3,7 @@ package com.netease.ntunisdk.base;
 import android.text.TextUtils;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class QueryRankInfo {
     public static final String QUERY_RANK_SCOPE_ALL = "QUERY_RANK_SCOPE_ALL";
@@ -12,13 +12,13 @@ public class QueryRankInfo {
     public static final String QUERY_RANK_TYPE_SCORE = "QUERY_RANK_TYPE_SCORE";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f27310a;
+    private String f26539a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f27311b;
+    private String f26540b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private int f27312c = 10;
+    private int f26541c = 10;
 
     public static QueryRankInfo jsonStr2Obj(String str) {
         QueryRankInfo queryRankInfo = new QueryRankInfo();
@@ -42,26 +42,26 @@ public class QueryRankInfo {
     }
 
     public int getQueryRankCount() {
-        return this.f27312c;
+        return this.f26541c;
     }
 
     public String getQueryRankScope() {
-        return this.f27311b;
+        return this.f26540b;
     }
 
     public String getQueryRankType() {
-        return this.f27310a;
+        return this.f26539a;
     }
 
-    public void setQueryRankCount(int i10) {
-        this.f27312c = i10;
+    public void setQueryRankCount(int i7) {
+        this.f26541c = i7;
     }
 
     public void setQueryRankScope(String str) {
-        this.f27311b = str;
+        this.f26540b = str;
     }
 
     public void setQueryRankType(String str) {
-        this.f27310a = str;
+        this.f26539a = str;
     }
 }

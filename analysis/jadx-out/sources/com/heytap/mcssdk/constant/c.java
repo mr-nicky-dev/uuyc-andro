@@ -10,15 +10,15 @@ public class c {
     public @interface a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final String f25296a = "push_register";
+        public static final String f24529a = "push_register";
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final String f25297b = "push_transmit";
+        public static final String f24530b = "push_transmit";
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public static final String f25298c = "push_no_show_by_fold";
+        public static final String f24531c = "push_no_show_by_fold";
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public static final String f25299d = "push_delete_by_fold";
+        public static final String f24532d = "push_delete_by_fold";
     }
 }

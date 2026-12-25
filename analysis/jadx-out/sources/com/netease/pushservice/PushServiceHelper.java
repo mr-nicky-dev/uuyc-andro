@@ -18,6 +18,7 @@ import android.view.Display;
 import android.view.WindowManager;
 import com.heytap.mcssdk.constant.b;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.inner.pushclient.NativePushData;
 import com.netease.inner.pushclient.PushClientReceiver;
 import com.netease.ntunisdk.modules.api.ModulesManager;
@@ -40,9 +41,8 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.Future;
 import org.json.JSONObject;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PushServiceHelper {
     private static final String TAG = "NGPush_PushServiceHelper";
@@ -56,7 +56,7 @@ public class PushServiceHelper {
     private boolean stopSend2gameIdFlag = false;
     public boolean mIsSupportedBade = true;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class TaskSubmitter {
         final ExecutorService m_executorService = Executors.newCachedThreadPool();
 
@@ -89,7 +89,7 @@ public class PushServiceHelper {
         intent.addFlags(32);
         intent.putExtra("token", str2);
         intent.putExtra("access_key", str3);
-        intent.putExtra(b.f25274b, str4);
+        intent.putExtra(b.f24507b, str4);
         intent.setPackage(str);
         context.sendBroadcast(intent, str + ".permission.ngpush");
     }
@@ -98,9 +98,9 @@ public class PushServiceHelper {
         String str = TAG;
         PushLog.d(str, "checkFirstStart");
         PushLog.d(str, "appInfo.mbFirstStart:" + appInfo.mbFirstStart);
-        StringBuilder sbL = c0.l(new StringBuilder("appInfo.mPackageName:"), appInfo.mPackageName, str, "appInfo.mLastReceiveTime:");
-        sbL.append(appInfo.mLastReceiveTime);
-        PushLog.d(str, sbL.toString());
+        StringBuilder sbK = e.k(new StringBuilder("appInfo.mPackageName:"), appInfo.mPackageName, str, "appInfo.mLastReceiveTime:");
+        sbK.append(appInfo.mLastReceiveTime);
+        PushLog.d(str, sbK.toString());
         if (TextUtils.isEmpty(this.m_serviceInfo.mDevId)) {
             return;
         }
@@ -229,7 +229,7 @@ public class PushServiceHelper {
             return;
         }
         ProtoClientWrapper.DevServiceInfo devServiceInfo = new ProtoClientWrapper.DevServiceInfo();
-        devServiceInfo.f28011id = this.m_serviceInfo.mDevId;
+        devServiceInfo.id = this.m_serviceInfo.mDevId;
         devServiceInfo.service = str;
         devServiceInfo.time = 0L;
         PushLog.e(TAG, "sendData, REGISTER_TYPE");
@@ -251,23 +251,23 @@ public class PushServiceHelper {
         devInfo.os = "android";
         devInfo.osver = str3;
         devInfo.mac = macAddress;
-        devInfo.f28010id = this.m_serviceInfo.createUUID(this.m_pushService);
+        devInfo.id = this.m_serviceInfo.createUUID(this.m_pushService);
         PushLog.e(str, "sendData, SET_NEW_ID_TYPE");
-        StringBuilder sbL = c0.l(c0.l(c0.l(c0.l(c0.l(new StringBuilder("model:"), devInfo.model, str, "screen"), devInfo.screen, str, "os:"), devInfo.os, str, "osver:"), devInfo.osver, str, "mac:"), devInfo.mac, str, "id:");
-        sbL.append(devInfo.f28010id);
-        PushLog.d(str, sbL.toString());
+        StringBuilder sbK = e.k(e.k(e.k(e.k(e.k(new StringBuilder("model:"), devInfo.model, str, "screen"), devInfo.screen, str, "os:"), devInfo.os, str, "osver:"), devInfo.osver, str, "mac:"), devInfo.mac, str, "id:");
+        sbK.append(devInfo.id);
+        PushLog.d(str, sbK.toString());
         getNetwork().sendData((byte) 2, devInfo);
     }
 
-    private void setRepeatProtectInterval(String str, int i10) {
+    private void setRepeatProtectInterval(String str, int i7) {
         String str2 = TAG;
         PushLog.d(str2, "setRepeatProtectInterval");
         PushLog.d(str2, "packageName:" + str);
-        PushLog.d(str2, "interval:" + i10);
+        PushLog.d(str2, "interval:" + i7);
         PushLog.d(str2, "pid:" + Process.myPid());
         AppInfo appInfo = PushSetting.getAppInfo(this.m_pushService, str);
         if (appInfo != null) {
-            appInfo.setRepeatProtectInterval(i10);
+            appInfo.setRepeatProtectInterval(i7);
         }
     }
 
@@ -284,7 +284,7 @@ public class PushServiceHelper {
             try {
                 intent.setClass(context, PushService.class);
                 try {
-                    int i10 = context.getPackageManager().getPackageInfo(context.getPackageName(), 0).applicationInfo.targetSdkVersion;
+                    int i7 = context.getPackageManager().getPackageInfo(context.getPackageName(), 0).applicationInfo.targetSdkVersion;
                 } catch (PackageManager.NameNotFoundException e5) {
                     PushLog.e(TAG, "PackageManager.NameNotFoundException:" + e5.toString());
                 }
@@ -307,7 +307,7 @@ public class PushServiceHelper {
         try {
             intent.setClass(context, PushService.class);
             try {
-                int i10 = context.getPackageManager().getPackageInfo(context.getPackageName(), 0).applicationInfo.targetSdkVersion;
+                int i7 = context.getPackageManager().getPackageInfo(context.getPackageName(), 0).applicationInfo.targetSdkVersion;
             } catch (PackageManager.NameNotFoundException e5) {
                 PushLog.e(TAG, "PackageManager.NameNotFoundException:" + e5.toString());
             }
@@ -383,7 +383,7 @@ public class PushServiceHelper {
     }
 
     public void handlePush(ProtoClientWrapper.Packet packet) {
-        int i10;
+        int i7;
         String str;
         String str2;
         String strK;
@@ -395,18 +395,18 @@ public class PushServiceHelper {
         HashMap map = new HashMap();
         try {
             ProtoClientWrapper.MessageInfo messageInfoUnmarshalMessageInfo = ProtoClientWrapper.MessageInfo.unmarshalMessageInfo(packet.data);
-            if (!this.m_serviceInfo.mDevId.equals(messageInfoUnmarshalMessageInfo.f28013id)) {
+            if (!this.m_serviceInfo.mDevId.equals(messageInfoUnmarshalMessageInfo.id)) {
                 PushLog.d(str5, "deviceID mismatch:");
-                StringBuilder sbL = c0.l(new StringBuilder("got deviceID:"), messageInfoUnmarshalMessageInfo.f28013id, str5, " my deviceID:");
-                sbL.append(this.m_serviceInfo.mDevId);
-                PushLog.d(str5, sbL.toString());
+                StringBuilder sbK = e.k(new StringBuilder("got deviceID:"), messageInfoUnmarshalMessageInfo.id, str5, " my deviceID:");
+                sbK.append(this.m_serviceInfo.mDevId);
+                PushLog.d(str5, sbK.toString());
                 return;
             }
             ProtoClientWrapper.Message[] messageArr = messageInfoUnmarshalMessageInfo.messages;
             int length = messageArr.length;
-            int i11 = 0;
-            while (i11 < length) {
-                ProtoClientWrapper.Message message = messageArr[i11];
+            int i10 = 0;
+            while (i10 < length) {
+                ProtoClientWrapper.Message message = messageArr[i10];
                 JSONObject jSONObject = new JSONObject();
                 try {
                     ApplicationInfo applicationInfo = this.m_pushService.getPackageManager().getApplicationInfo(this.m_pushService.getPackageName(), 128);
@@ -432,9 +432,9 @@ public class PushServiceHelper {
                 UploadUtil.SendRequest(jSONObject, this.m_pushService);
                 String str6 = TAG;
                 PushLog.i(str6, "got a message");
-                StringBuilder sbL2 = c0.l(c0.l(c0.l(c0.l(c0.l(c0.l(c0.l(c0.l(c0.l(new StringBuilder("packagename:"), message.service, str6, "title:"), message.title, str6, "content:"), message.content, str6, "ext:"), message.ext, str6, "ext2:"), message.ext2, str6, "channelId:"), message.channelId, str6, "channelName:"), message.channelName, str6, "groupId:"), message.groupId, str6, "groupName:"), message.groupName, str6, "time:");
-                sbL2.append(message.time);
-                PushLog.d(str6, sbL2.toString());
+                StringBuilder sbK2 = e.k(e.k(e.k(e.k(e.k(e.k(e.k(e.k(e.k(new StringBuilder("packagename:"), message.service, str6, "title:"), message.title, str6, "content:"), message.content, str6, "ext:"), message.ext, str6, "ext2:"), message.ext2, str6, "channelId:"), message.channelId, str6, "channelName:"), message.channelName, str6, "groupId:"), message.groupId, str6, "groupName:"), message.groupName, str6, "time:");
+                sbK2.append(message.time);
+                PushLog.d(str6, sbK2.toString());
                 PushLog.d(str6, "notifyid:" + message.notifyid);
                 PushLog.d(str6, "message.packagename:" + message.packagename);
                 String str7 = message.service;
@@ -445,7 +445,7 @@ public class PushServiceHelper {
                     if (appInfo == null) {
                         PushLog.e(str6, "not registered packagename:" + str7);
                     } else {
-                        i10 = i11;
+                        i7 = i10;
                         str = str3;
                         str2 = str4;
                         if (message.time <= appInfo.mLastReceiveTime - this.m_recvTimeError) {
@@ -502,26 +502,26 @@ public class PushServiceHelper {
                                 PushLog.d(TAG, "handlePush, sendBroadcast");
                                 this.m_pushService.sendBroadcast(intentCreateMessageIntent, this.m_pushService.getPackageName() + ".permission.ngpush");
                             } catch (Exception e8) {
-                                c0.z(e8, new StringBuilder("writeToJsonString exception:"), TAG);
+                                e.A(e8, new StringBuilder("writeToJsonString exception:"), TAG);
                                 return;
                             }
                         }
                     }
-                    i11 = i10 + 1;
+                    i10 = i7 + 1;
                     str3 = str;
                     str4 = str2;
                 }
                 str = str3;
                 str2 = str4;
-                i10 = i11;
-                i11 = i10 + 1;
+                i7 = i10;
+                i10 = i7 + 1;
                 str3 = str;
                 str4 = str2;
             }
-            int i12 = 0;
+            int i11 = 0;
             if (map.size() > 0) {
                 ProtoClientWrapper.DevServiceInfos devServiceInfos = new ProtoClientWrapper.DevServiceInfos();
-                devServiceInfos.f28012id = this.m_serviceInfo.mDevId;
+                devServiceInfos.id = this.m_serviceInfo.mDevId;
                 devServiceInfos.ver = "340";
                 devServiceInfos.serviceInfos = new ProtoClientWrapper.ServiceInfo[map.size()];
                 for (Map.Entry entry : map.entrySet()) {
@@ -529,11 +529,11 @@ public class PushServiceHelper {
                     serviceInfo.service = (String) entry.getKey();
                     serviceInfo.time = ((Long) entry.getValue()).longValue();
                     String str9 = TAG;
-                    StringBuilder sbL3 = c0.l(new StringBuilder("service:"), serviceInfo.service, str9, "latest push time:");
-                    sbL3.append(serviceInfo.time);
-                    PushLog.d(str9, sbL3.toString());
-                    devServiceInfos.serviceInfos[i12] = serviceInfo;
-                    i12++;
+                    StringBuilder sbK3 = e.k(new StringBuilder("service:"), serviceInfo.service, str9, "latest push time:");
+                    sbK3.append(serviceInfo.time);
+                    PushLog.d(str9, sbK3.toString());
+                    devServiceInfos.serviceInfos[i11] = serviceInfo;
+                    i11++;
                     AppInfo appInfo2 = PushSetting.getAppInfo(this.m_pushService, serviceInfo.service);
                     if (appInfo2 != null) {
                         appInfo2.mLastReceiveTime = serviceInfo.time;
@@ -543,7 +543,7 @@ public class PushServiceHelper {
                 getNetwork().sendData((byte) 5, devServiceInfos);
             }
         } catch (Exception e10) {
-            c0.z(e10, new StringBuilder("unmarshalMessageInfo exception:"), TAG);
+            e.A(e10, new StringBuilder("unmarshalMessageInfo exception:"), TAG);
         }
     }
 
@@ -598,7 +598,7 @@ public class PushServiceHelper {
         String str = TAG;
         PushLog.i(str, "login");
         ProtoClientWrapper.DevServiceInfos devServiceInfos = new ProtoClientWrapper.DevServiceInfos();
-        devServiceInfos.f28012id = this.m_serviceInfo.mDevId;
+        devServiceInfos.id = this.m_serviceInfo.mDevId;
         devServiceInfos.ver = "340";
         devServiceInfos.key = "";
         AppInfo appInfo = PushSetting.getAppInfo(this.m_pushService);
@@ -647,7 +647,7 @@ public class PushServiceHelper {
         PushLog.d(str2, "client_key:");
         PushLog.d(str2, "product_id:");
         PushLog.d(str2, "token:" + PushSetting.getVaule(this.m_pushService, "token"));
-        PushLog.d(str2, "type:" + PushSetting.getVaule(this.m_pushService, b.f25274b));
+        PushLog.d(str2, "type:" + PushSetting.getVaule(this.m_pushService, b.f24507b));
         PushLog.d(str2, "hasSetProductId:" + PushSetting.getVaule(this.m_pushService, "hasSetProductId"));
         if ("true".equals(PushSetting.getVaule(this.m_pushService, "hasSetProductId"))) {
             vaule = PushSetting.getVaule(this.m_pushService, "product_id");
@@ -778,16 +778,16 @@ public class PushServiceHelper {
         }
     }
 
-    public void setBadgeNum(Context context, int i10) {
+    public void setBadgeNum(Context context, int i7) {
         String str = TAG;
-        PushLog.i(str, "hms setBadgeNum:" + i10);
+        PushLog.i(str, "hms setBadgeNum:" + i7);
         try {
             ActivityInfo[] activityInfoArr = context.getPackageManager().getPackageInfo(context.getPackageName(), 1).activities;
             PushLog.i(str, "Mainclass:" + activityInfoArr[0].name);
             Bundle bundle = new Bundle();
             bundle.putString("package", context.getPackageName());
             bundle.putString("class", activityInfoArr[0].name);
-            bundle.putInt("badgenumber", i10);
+            bundle.putInt("badgenumber", i7);
             context.getContentResolver().call(Uri.parse("content://com.huawei.android.launcher.settings/badge/"), "change_badge", (String) null, bundle);
         } catch (Exception unused) {
             this.mIsSupportedBade = false;
@@ -819,7 +819,7 @@ public class PushServiceHelper {
             return;
         }
         ProtoClientWrapper.DevServiceInfo devServiceInfo = new ProtoClientWrapper.DevServiceInfo();
-        devServiceInfo.f28011id = this.m_serviceInfo.mDevId;
+        devServiceInfo.id = this.m_serviceInfo.mDevId;
         devServiceInfo.service = appInfo.mPackageName;
         devServiceInfo.time = appInfo.mLastReceiveTime;
         PushLog.e(str2, "sendData, UNREGISTER_TYPE");
@@ -937,7 +937,7 @@ public class PushServiceHelper {
             setBadgeNum(this.m_pushService, badge);
             return;
         } catch (Exception e8) {
-            c0.z(e8, new StringBuilder("writeToJsonString exception:"), TAG);
+            e.A(e8, new StringBuilder("writeToJsonString exception:"), TAG);
             return;
         }
         notifyMessageImpl.fromMpay = notification.getSystemContent().getFromMpay();
@@ -978,7 +978,7 @@ public class PushServiceHelper {
         }
         PushLog.e(str, "NEW_ID_TYPE from server");
         try {
-            onGetNewID(ProtoClientWrapper.NewIdInfo.UnmarshalNewIdInfo(packet.data).f28014id);
+            onGetNewID(ProtoClientWrapper.NewIdInfo.UnmarshalNewIdInfo(packet.data).id);
         } catch (Exception e8) {
             PushLog.d(TAG, "onGetNewID exception:" + e8.getMessage());
         }

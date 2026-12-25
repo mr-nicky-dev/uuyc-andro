@@ -1,6 +1,6 @@
 .class public final LG6/g;
 .super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -23,7 +23,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lv2/V;Landroid/view/View;)V
+.method public constructor <init>(Lv2/T;Landroid/view/View;)V
     .locals 0
 
     const/16 p2, 0x9
@@ -66,11 +66,11 @@
 
     .line 11
     .line 12
-    check-cast p1, Lv2/V;
+    check-cast p1, Lv2/T;
 
     .line 13
     .line 14
-    invoke-interface {p1}, Lv2/V;->a()V
+    invoke-interface {p1}, Lv2/T;->a()V
 
     .line 15
     .line 16
@@ -128,11 +128,11 @@
 
     .line 7
     .line 8
-    check-cast p1, Lv2/V;
+    check-cast p1, Lv2/T;
 
     .line 9
     .line 10
-    invoke-interface {p1}, Lv2/V;->d()V
+    invoke-interface {p1}, Lv2/T;->c()V
 
     .line 11
     .line 12
@@ -514,11 +514,11 @@
 
     .line 11
     .line 12
-    check-cast p1, Lv2/V;
+    check-cast p1, Lv2/T;
 
     .line 13
     .line 14
-    invoke-interface {p1}, Lv2/V;->c()V
+    invoke-interface {p1}, Lv2/T;->b()V
 
     .line 15
     .line 16

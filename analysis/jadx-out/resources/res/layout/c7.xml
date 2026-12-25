@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:scrollbars="none"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <com.remote.app.ui.view.ScreenSettingContainer
+        android:id="@+id/screenSettingContainer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingHorizontal="16dp">
+        <include
+            android:id="@+id/exitLayout"
+            layout="@layout/d1"/>
+        <include
+            android:id="@+id/rotationLayout"
+            layout="@layout/d1"/>
+        <include
+            android:id="@+id/audioLayout"
+            layout="@layout/d1"/>
+        <include
+            android:id="@+id/microphoneLayout"
+            layout="@layout/d1"/>
+        <include
+            android:id="@+id/viewOnlyLayout"
+            layout="@layout/d1"/>
+        <include
+            android:id="@+id/floatWindowLayout"
+            layout="@layout/d1"/>
+        <include
+            android:id="@+id/fullscreenLayout"
+            layout="@layout/d1"/>
+    </com.remote.app.ui.view.ScreenSettingContainer>
+</HorizontalScrollView>

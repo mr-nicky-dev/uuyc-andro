@@ -1,10 +1,10 @@
 .class public final LG2/c;
-.super LQe/b;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lio/sentry/config/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic d:I
 
 
 # direct methods
@@ -12,7 +12,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, LG2/c;->a:I
+    iput p1, p0, LG2/c;->d:I
 
     .line 2
     .line 3
@@ -26,11 +26,11 @@
 
 
 # virtual methods
-.method public final A(Ljava/lang/Object;F)V
+.method public final L(Ljava/lang/Object;F)V
     .locals 1
 
     .line 1
-    iget v0, p0, LG2/c;->a:I
+    iget v0, p0, LG2/c;->d:I
 
     .line 2
     .line 3
@@ -147,7 +147,7 @@
     .locals 1
 
     .line 1
-    iget v0, p0, LG2/c;->a:I
+    iget v0, p0, LG2/c;->d:I
 
     .line 2
     .line 3

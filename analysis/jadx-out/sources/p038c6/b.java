@@ -1,36 +1,36 @@
 package p038c6;
 
-import Ce.d;
-import De.a;
+import Ae.C;
+import Ee.e;
+import Fe.a;
 import androidx.compose.ui.input.pointer.PointerInputEventHandler;
 import k1.G;
 import k1.w;
-import p357ye.A;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b implements PointerInputEventHandler {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f22367a;
+    public final /* synthetic */ int f21653a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ d f22368b;
+    public final /* synthetic */ d f21654b;
 
-    public /* synthetic */ b(d dVar, int i10) {
-        this.f22367a = i10;
-        this.f22368b = dVar;
+    public /* synthetic */ b(d dVar, int i7) {
+        this.f21653a = i7;
+        this.f21654b = dVar;
     }
 
     @Override // androidx.compose.ui.input.pointer.PointerInputEventHandler
-    public final Object invoke(w wVar, d dVar) {
-        switch (this.f22367a) {
+    public final Object invoke(w wVar, e eVar) {
+        switch (this.f21653a) {
             case 0:
-                Object objS0 = ((G) wVar).S0(new a(this.f22368b, null, 0), dVar);
-                return objS0 == a.f4909a ? objS0 : A.f48718a;
+                Object objS0 = ((G) wVar).S0(new a(this.f21654b, null, 0), eVar);
+                return objS0 == a.f6699a ? objS0 : C.f1672a;
             default:
-                Object objS1 = ((G) wVar).S0(new a(this.f22368b, null, 1), dVar);
-                return objS1 == a.f4909a ? objS1 : A.f48718a;
+                Object objS1 = ((G) wVar).S0(new a(this.f21654b, null, 1), eVar);
+                return objS1 == a.f6699a ? objS1 : C.f1672a;
         }
     }
 }

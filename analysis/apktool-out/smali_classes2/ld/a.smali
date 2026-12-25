@@ -1,59 +1,69 @@
 .class public final Lld/a;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Lw3/a;
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:Landroidx/constraintlayout/widget/ConstraintLayout;
+.field public synthetic a:Ljava/lang/Object;
 
-.field public final b:Landroid/widget/TextView;
+.field public final synthetic b:Lld/b;
 
-.field public final c:Landroid/widget/EditText;
-
-.field public final d:Landroid/widget/TextView;
+.field public c:I
 
 
 # direct methods
-.method public constructor <init>(Landroidx/constraintlayout/widget/ConstraintLayout;Landroid/widget/TextView;Landroid/widget/EditText;Landroid/widget/TextView;)V
+.method public constructor <init>(Lld/b;LGe/c;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lld/a;->b:Lld/b;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lld/a;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, Lld/a;->b:Landroid/widget/TextView;
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Lld/a;->c:Landroid/widget/EditText;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, Lld/a;->d:Landroid/widget/TextView;
-
-    .line 11
-    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final getRoot()Landroid/view/View;
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lld/a;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
+    iput-object p1, p0, Lld/a;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
-    return-object v0
+    iget p1, p0, Lld/a;->c:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
+
+    .line 6
+    .line 7
+    or-int/2addr p1, v0
+
+    .line 8
+    iput p1, p0, Lld/a;->c:I
+
+    .line 9
+    .line 10
+    iget-object p1, p0, Lld/a;->b:Lld/b;
+
+    .line 11
+    .line 12
+    invoke-virtual {p1, p0}, Lld/b;->a(LGe/c;)Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    return-object p1
 .end method

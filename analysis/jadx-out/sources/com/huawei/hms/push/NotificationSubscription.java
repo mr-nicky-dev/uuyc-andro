@@ -26,40 +26,40 @@ import java.util.Iterator;
 import java.util.List;
 import org.json.JSONArray;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NotificationSubscription {
     public static final int NOTIFICATION_SUBSCRIBE_REQUEST_CODE = 1001;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static final String f26186d = "NotificationSubscription";
+    private static final String f25418d = "NotificationSubscription";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Activity f26187a;
+    private Activity f25419a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Context f26188b;
+    private Context f25420b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private HuaweiApi<Api.ApiOptions.NoOptions> f26189c;
+    private HuaweiApi<Api.ApiOptions.NoOptions> f25421c;
 
     private NotificationSubscription(Activity activity) {
         Preconditions.checkNotNull(activity);
-        this.f26188b = activity.getApplicationContext();
-        this.f26187a = activity;
+        this.f25420b = activity.getApplicationContext();
+        this.f25419a = activity;
         HuaweiApi<Api.ApiOptions.NoOptions> huaweiApi = new HuaweiApi<>(activity, (Api<Api.ApiOptions>) new Api(HuaweiApiAvailability.HMS_API_NAME_PUSH), (Api.ApiOptions) null, (AbstractClientBuilder) new PushClientBuilder());
-        this.f26189c = huaweiApi;
+        this.f25421c = huaweiApi;
         huaweiApi.setKitSdkVersion(61200300);
     }
 
     private p209o7.e a(Exception exc) {
-        p225p7.c cVar = new p225p7.c();
-        synchronized (cVar.f43059a) {
+        p223p7.c cVar = new p223p7.c();
+        synchronized (cVar.f43488a) {
             try {
-                if (!cVar.f43060b) {
-                    cVar.f43060b = true;
-                    cVar.f43062d = exc;
-                    cVar.f43059a.notifyAll();
+                if (!cVar.f43489b) {
+                    cVar.f43489b = true;
+                    cVar.f43491d = exc;
+                    cVar.f43488a.notifyAll();
                     cVar.e();
                 }
             } catch (Throwable th) {
@@ -77,7 +77,7 @@ public class NotificationSubscription {
         }
         SubscribeNotificationReq subscribeNotificationReq = new SubscribeNotificationReq();
         subscribeNotificationReq.setEntityIds(jSONArray.toString());
-        subscribeNotificationReq.setToken(BaseUtils.getLocalToken(this.f26188b, null));
+        subscribeNotificationReq.setToken(BaseUtils.getLocalToken(this.f25420b, null));
         return subscribeNotificationReq;
     }
 
@@ -103,61 +103,61 @@ public class NotificationSubscription {
             }
             SubscribeResult subscribeResult2 = new SubscribeResult();
             subscribeResult2.setErrorMsg(stringExtra);
-            HMSLog.e(f26186d, "get subscribe error msg:" + stringExtra);
+            HMSLog.e(f25418d, "get subscribe error msg:" + stringExtra);
             return subscribeResult2;
         } catch (Throwable unused) {
-            HMSLog.e(f26186d, "get subscribe result occurs exception");
+            HMSLog.e(f25418d, "get subscribe result occurs exception");
         }
     }
 
     public p209o7.e requestSubscribeNotification(List<String> list) {
-        HMSLog.i(f26186d, "invoke request subscribe notification");
+        HMSLog.i(f25418d, "invoke request subscribe notification");
         return a(list);
     }
 
     private p209o7.e a(List<String> list) {
-        String strReportEntry = PushBiUtil.reportEntry(this.f26188b, PushNaming.SUBSCRIBE_NOTIFICATION);
+        String strReportEntry = PushBiUtil.reportEntry(this.f25420b, PushNaming.SUBSCRIBE_NOTIFICATION);
         if (list != null && !list.isEmpty() && list.size() <= 3) {
             if (Looper.getMainLooper() == Looper.myLooper()) {
-                Context context = this.f26188b;
+                Context context = this.f25420b;
                 ErrorEnum errorEnum = ErrorEnum.ERROR_MAIN_THREAD;
                 PushBiUtil.reportExit(context, PushNaming.SUBSCRIBE_NOTIFICATION, strReportEntry, errorEnum);
                 return a(errorEnum.toApiException());
             }
-            if (!((NotificationManager) this.f26188b.getSystemService(RemoteMessageConst.NOTIFICATION)).areNotificationsEnabled()) {
-                HMSLog.i(f26186d, "App disabled notification");
-                Context context2 = this.f26188b;
+            if (!((NotificationManager) this.f25420b.getSystemService(RemoteMessageConst.NOTIFICATION)).areNotificationsEnabled()) {
+                HMSLog.i(f25418d, "App disabled notification");
+                Context context2 = this.f25420b;
                 ErrorEnum errorEnum2 = ErrorEnum.ERROR_NOTIFICATION_DISABLED;
                 PushBiUtil.reportExit(context2, PushNaming.SUBSCRIBE_NOTIFICATION, strReportEntry, errorEnum2);
                 return a(errorEnum2.toApiException());
             }
             try {
-                if (v.a(this.f26188b) != ErrorEnum.SUCCESS) {
+                if (v.a(this.f25420b) != ErrorEnum.SUCCESS) {
                     return a(ErrorEnum.ERROR_NO_TOKEN.toApiException());
                 }
-                if (-1 != this.f26188b.getPackageManager().checkPermission("android.permission.ACCESS_NETWORK_STATE", this.f26188b.getPackageName()) && g.a(this.f26188b) == -1) {
-                    HMSLog.e(f26186d, "no network");
+                if (-1 != this.f25420b.getPackageManager().checkPermission("android.permission.ACCESS_NETWORK_STATE", this.f25420b.getPackageName()) && g.a(this.f25420b) == -1) {
+                    HMSLog.e(f25418d, "no network");
                     return a(ErrorEnum.ERROR_NO_NETWORK.toApiException());
                 }
-                p209o7.e eVarDoWrite = this.f26189c.doWrite(new SubscribeNotificationTask(this.f26187a, PushNaming.SUBSCRIBE_NOTIFICATION, b(list), strReportEntry));
+                p209o7.e eVarDoWrite = this.f25421c.doWrite(new SubscribeNotificationTask(this.f25419a, PushNaming.SUBSCRIBE_NOTIFICATION, b(list), strReportEntry));
                 p209o7.h.a(eVarDoWrite);
                 return eVarDoWrite;
             } catch (Exception e5) {
                 if (e5.getCause() instanceof ApiException) {
                     ApiException apiException = (ApiException) e5.getCause();
-                    PushBiUtil.reportExit(this.f26188b, PushNaming.SUBSCRIBE_NOTIFICATION, strReportEntry, apiException.getStatusCode());
+                    PushBiUtil.reportExit(this.f25420b, PushNaming.SUBSCRIBE_NOTIFICATION, strReportEntry, apiException.getStatusCode());
                     return a(apiException);
                 }
-                Context context3 = this.f26188b;
+                Context context3 = this.f25420b;
                 ErrorEnum errorEnum3 = ErrorEnum.ERROR_INTERNAL_ERROR;
                 PushBiUtil.reportExit(context3, PushNaming.SUBSCRIBE_NOTIFICATION, strReportEntry, errorEnum3);
                 return a(errorEnum3.toApiException());
             }
         }
-        Context context4 = this.f26188b;
+        Context context4 = this.f25420b;
         ErrorEnum errorEnum4 = ErrorEnum.ERROR_ARGUMENTS_INVALID;
         PushBiUtil.reportExit(context4, PushNaming.SUBSCRIBE_NOTIFICATION, strReportEntry, errorEnum4);
-        HMSLog.e(f26186d, "Invalid entityIds: entityId list should not be empty or more than max size");
+        HMSLog.e(f25418d, "Invalid entityIds: entityId list should not be empty or more than max size");
         return a(errorEnum4.toApiException());
     }
 }

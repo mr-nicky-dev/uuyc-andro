@@ -1,6 +1,6 @@
 package io.sentry.ndk;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class NdkOptions {
     private final String dist;
@@ -14,14 +14,14 @@ public final class NdkOptions {
     private a ndkHandlerStrategy = a.SENTRY_HANDLER_STRATEGY_DEFAULT;
     private float tracesSampleRate = 0.0f;
 
-    public NdkOptions(String str, boolean z, String str2, String str3, String str4, String str5, int i10, String str6) {
+    public NdkOptions(String str, boolean z, String str2, String str3, String str4, String str5, int i7, String str6) {
         this.dsn = str;
         this.isDebug = z;
         this.outboxPath = str2;
         this.release = str3;
         this.environment = str4;
         this.dist = str5;
-        this.maxBreadcrumbs = i10;
+        this.maxBreadcrumbs = i7;
         this.sdkName = str6;
     }
 

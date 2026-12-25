@@ -7,27 +7,27 @@ import android.util.AttributeSet;
 import android.widget.SeekBar;
 import com.netease.uuremote.R;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AppCompatSeekBar extends SeekBar {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final C1122w f17809a;
+    public final C1154w f18349a;
 
     public AppCompatSeekBar(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, R.attr.seekBarStyle);
         M0.a(getContext(), this);
-        C1122w c1122w = new C1122w(this);
-        this.f17809a = c1122w;
-        c1122w.b(attributeSet, R.attr.seekBarStyle);
+        C1154w c1154w = new C1154w(this);
+        this.f18349a = c1154w;
+        c1154w.b(attributeSet, R.attr.seekBarStyle);
     }
 
     @Override // android.widget.AbsSeekBar, android.widget.ProgressBar, android.view.View
     public final void drawableStateChanged() {
         super.drawableStateChanged();
-        C1122w c1122w = this.f17809a;
-        AppCompatSeekBar appCompatSeekBar = c1122w.f18140e;
-        Drawable drawable = c1122w.f18141f;
+        C1154w c1154w = this.f18349a;
+        AppCompatSeekBar appCompatSeekBar = c1154w.f18679e;
+        Drawable drawable = c1154w.f18680f;
         if (drawable != null && drawable.isStateful() && drawable.setState(appCompatSeekBar.getDrawableState())) {
             appCompatSeekBar.invalidateDrawable(drawable);
         }
@@ -36,7 +36,7 @@ public class AppCompatSeekBar extends SeekBar {
     @Override // android.widget.AbsSeekBar, android.widget.ProgressBar, android.view.View
     public final void jumpDrawablesToCurrentState() {
         super.jumpDrawablesToCurrentState();
-        Drawable drawable = this.f17809a.f18141f;
+        Drawable drawable = this.f18349a.f18680f;
         if (drawable != null) {
             drawable.jumpToCurrentState();
         }
@@ -45,6 +45,6 @@ public class AppCompatSeekBar extends SeekBar {
     @Override // android.widget.AbsSeekBar, android.widget.ProgressBar, android.view.View
     public synchronized void onDraw(Canvas canvas) {
         super.onDraw(canvas);
-        this.f17809a.g(canvas);
+        this.f18349a.g(canvas);
     }
 }

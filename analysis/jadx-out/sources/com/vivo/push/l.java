@@ -3,12 +3,12 @@ package com.vivo.push;
 import android.content.Intent;
 import com.vivo.push.g.ah;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class l implements IPushClientFactory {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private ah f30680a = new ah();
+    private ah f29897a = new ah();
 
     @Override // com.vivo.push.IPushClientFactory
     public final com.vivo.push.g.aa createReceiveTask(v vVar) {
@@ -19,7 +19,7 @@ public final class l implements IPushClientFactory {
     public final v createReceiverCommand(Intent intent) {
         v uVar;
         v tVar;
-        int intExtra = intent.getIntExtra(com.heytap.mcssdk.constant.b.f25295y, -1);
+        int intExtra = intent.getIntExtra(com.heytap.mcssdk.constant.b.f24528y, -1);
         if (intExtra < 0) {
             intExtra = intent.getIntExtra("method", -1);
         }

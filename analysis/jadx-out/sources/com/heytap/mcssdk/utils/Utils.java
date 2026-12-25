@@ -10,8 +10,8 @@ import com.heytap.mcssdk.PushService;
 public class Utils {
     public static String getString(int[] iArr) {
         StringBuilder sb2 = new StringBuilder();
-        for (int i10 : iArr) {
-            sb2.append((char) i10);
+        for (int i7 : iArr) {
+            sb2.append((char) i7);
         }
         return sb2.toString();
     }

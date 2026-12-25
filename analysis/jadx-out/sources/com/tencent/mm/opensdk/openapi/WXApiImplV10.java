@@ -4,7 +4,7 @@ import android.content.Context;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class WXApiImplV10 extends BaseWXApiImplV10 {
-    public WXApiImplV10(Context context, String str, boolean z, int i10) {
-        super(context, str, z, i10);
+    public WXApiImplV10(Context context, String str, boolean z, int i7) {
+        super(context, str, z, i7);
     }
 }

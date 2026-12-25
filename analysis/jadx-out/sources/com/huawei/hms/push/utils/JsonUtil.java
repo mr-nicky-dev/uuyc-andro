@@ -9,7 +9,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class JsonUtil {
     private JsonUtil() {
@@ -43,7 +43,7 @@ public class JsonUtil {
         }
     }
 
-    public static int getInt(JSONObject jSONObject, String str, int i10) {
+    public static int getInt(JSONObject jSONObject, String str, int i7) {
         if (jSONObject != null) {
             try {
                 if (jSONObject.has(str)) {
@@ -53,7 +53,7 @@ public class JsonUtil {
                 HMSLog.w("JsonUtil", "JSONException: get " + str + " error.");
             }
         }
-        return i10;
+        return i7;
     }
 
     public static int[] getIntArray(JSONObject jSONObject, String str, int[] iArr) {
@@ -63,8 +63,8 @@ public class JsonUtil {
                 if (jSONObject.has(str)) {
                     JSONArray jSONArray = jSONObject.getJSONArray(str);
                     iArr2 = new int[jSONArray.length()];
-                    for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                        iArr2[i10] = ((Integer) jSONArray.get(i10)).intValue();
+                    for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                        iArr2[i7] = ((Integer) jSONArray.get(i7)).intValue();
                     }
                 }
             } catch (JSONException unused) {
@@ -77,8 +77,8 @@ public class JsonUtil {
     public static JSONArray getIntJsonArray(int[] iArr) {
         JSONArray jSONArray = new JSONArray();
         if (iArr != null && iArr.length != 0) {
-            for (int i10 : iArr) {
-                jSONArray.put(i10);
+            for (int i7 : iArr) {
+                jSONArray.put(i7);
             }
         }
         return jSONArray;
@@ -91,8 +91,8 @@ public class JsonUtil {
                 if (jSONObject.has(str)) {
                     JSONArray jSONArray = jSONObject.getJSONArray(str);
                     jArr2 = new long[jSONArray.length()];
-                    for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                        jArr2[i10] = jSONArray.getLong(i10);
+                    for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                        jArr2[i7] = jSONArray.getLong(i7);
                     }
                 }
             } catch (JSONException unused) {
@@ -132,8 +132,8 @@ public class JsonUtil {
                 if (jSONObject.has(str)) {
                     JSONArray jSONArray = jSONObject.getJSONArray(str);
                     strArr2 = new String[jSONArray.length()];
-                    for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                        strArr2[i10] = (String) jSONArray.get(i10);
+                    for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                        strArr2[i7] = (String) jSONArray.get(i7);
                     }
                     return strArr2;
                 }

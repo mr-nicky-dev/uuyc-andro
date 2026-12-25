@@ -1,6 +1,6 @@
 .class public final Landroidx/window/layout/adapter/sidecar/SidecarCompat$TranslatingCallback;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroidx/window/sidecar/SidecarInterface$SidecarCallback;
@@ -37,7 +37,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -164,7 +164,7 @@
 
     .line 63
     :cond_2
-    iget-object v4, v1, LI3/j;->e:Lq5/d;
+    iget-object v4, v1, LI3/j;->e:LU3/m;
 
     .line 64
     .line 65
@@ -176,7 +176,7 @@
 
     .line 68
     .line 69
-    invoke-virtual {v5, v3, p1}, LI3/g;->c(Landroidx/window/sidecar/SidecarWindowLayoutInfo;Landroidx/window/sidecar/SidecarDeviceState;)LF3/k;
+    invoke-virtual {v5, v3, p1}, LI3/g;->c(Landroidx/window/sidecar/SidecarWindowLayoutInfo;Landroidx/window/sidecar/SidecarDeviceState;)LF3/j;
 
     .line 70
     .line 71
@@ -184,7 +184,7 @@
     move-result-object v3
 
     .line 73
-    invoke-virtual {v4, v2, v3}, Lq5/d;->s(Landroid/app/Activity;LF3/k;)V
+    invoke-virtual {v4, v2, v3}, LU3/m;->n(Landroid/app/Activity;LF3/j;)V
 
     .line 74
     .line 75
@@ -204,7 +204,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -213,7 +213,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -298,7 +298,7 @@
     .line 49
     .line 50
     :cond_2
-    invoke-virtual {v1, p2, v0}, LI3/g;->c(Landroidx/window/sidecar/SidecarWindowLayoutInfo;Landroidx/window/sidecar/SidecarDeviceState;)LF3/k;
+    invoke-virtual {v1, p2, v0}, LI3/g;->c(Landroidx/window/sidecar/SidecarWindowLayoutInfo;Landroidx/window/sidecar/SidecarDeviceState;)LF3/j;
 
     .line 51
     .line 52
@@ -310,7 +310,7 @@
 
     .line 55
     .line 56
-    iget-object v0, v0, LI3/j;->e:Lq5/d;
+    iget-object v0, v0, LI3/j;->e:LU3/m;
 
     .line 57
     .line 58
@@ -318,7 +318,7 @@
 
     .line 59
     .line 60
-    invoke-virtual {v0, p1, p2}, Lq5/d;->s(Landroid/app/Activity;LF3/k;)V
+    invoke-virtual {v0, p1, p2}, LU3/m;->n(Landroid/app/Activity;LF3/j;)V
 
     .line 61
     .line 62

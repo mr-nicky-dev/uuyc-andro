@@ -1,9 +1,9 @@
 .class public final synthetic LD0/A;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # instance fields
@@ -47,7 +47,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 21
 
     .line 1
@@ -59,618 +59,616 @@
 
     .line 4
     .line 5
-    const-string v4, "it"
+    const/4 v4, 0x0
 
     .line 6
+    const-string v5, "it"
+
     .line 7
-    sget-object v7, Lye/A;->a:Lye/A;
-
     .line 8
+    sget-object v8, LAe/C;->a:LAe/C;
+
     .line 9
-    iget v8, v0, LD0/A;->b:I
-
     .line 10
-    .line 11
-    iget-object v9, v0, LD0/A;->c:Ljava/lang/Object;
+    iget v9, v0, LD0/A;->b:I
 
+    .line 11
     .line 12
+    iget-object v10, v0, LD0/A;->c:Ljava/lang/Object;
+
     .line 13
+    .line 14
     packed-switch v1, :pswitch_data_0
 
-    .line 14
     .line 15
     .line 16
-    move-object v12, v9
-
     .line 17
-    check-cast v12, Lq9/m;
+    check-cast v10, Lr9/m;
 
     .line 18
     .line 19
-    move-object/from16 v11, p1
+    move-object/from16 v1, p1
 
     .line 20
     .line 21
-    check-cast v11, Lcom/remote/proto/EnterSuperScreenResp;
+    check-cast v1, Lcom/remote/proto/EnterSuperScreenResp;
 
     .line 22
     .line 23
-    const-string v1, "resp"
+    const-string v2, "resp"
 
     .line 24
     .line 25
-    invoke-static {v11, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 26
     .line 27
     .line 28
-    iget-object v1, v12, LZd/a;->c:Landroidx/lifecycle/x;
+    iget-object v2, v10, Lbe/a;->c:Landroidx/lifecycle/x;
 
     .line 29
     .line 30
-    invoke-static {v1}, Landroidx/lifecycle/S;->i(Landroidx/lifecycle/p;)Landroidx/lifecycle/q;
+    invoke-static {v2}, Landroidx/lifecycle/S;->i(Landroidx/lifecycle/p;)Landroidx/lifecycle/q;
 
     .line 31
     .line 32
     .line 33
-    move-result-object v1
+    move-result-object v2
 
     .line 34
-    new-instance v10, Lna/e;
+    new-instance v3, Lr9/k;
 
     .line 35
     .line 36
-    const/4 v15, 0x4
+    invoke-direct {v3, v1, v10, v9, v4}, Lr9/k;-><init>(Lcom/remote/proto/EnterSuperScreenResp;Lr9/m;ILEe/e;)V
 
     .line 37
-    iget v13, v0, LD0/A;->b:I
-
     .line 38
     .line 39
-    const/4 v14, 0x0
+    const/4 v1, 0x3
 
     .line 40
-    invoke-direct/range {v10 .. v15}, Lna/e;-><init>(Ljava/lang/Object;Ljava/lang/Object;ILCe/d;I)V
+    invoke-static {v2, v4, v4, v3, v1}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 41
     .line 42
     .line 43
-    const/4 v2, 0x3
+    return-object v8
 
     .line 44
-    invoke-static {v1, v14, v14, v10, v2}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    :pswitch_0
+    check-cast v10, Ll0/v;
 
     .line 45
     .line 46
-    .line 47
-    return-object v7
+    move-object/from16 v1, p1
 
+    .line 47
     .line 48
-    :pswitch_0
-    check-cast v9, Ll0/v;
+    check-cast v1, Lm0/I;
 
     .line 49
     .line 50
-    move-object/from16 v1, p1
+    iget-object v2, v10, Ll0/v;->a:Lk0/a;
 
     .line 51
     .line 52
-    check-cast v1, Lm0/I;
+    invoke-static {}, LN6/f;->c()LQ0/g;
 
     .line 53
     .line 54
-    iget-object v2, v9, Ll0/v;->a:Lk0/a;
-
     .line 55
+    move-result-object v3
+
     .line 56
-    invoke-static {}, LQ4/a;->t()LQ0/g;
+    if-eqz v3, :cond_0
 
     .line 57
     .line 58
+    invoke-virtual {v3}, LQ0/g;->e()LPe/d;
+
     .line 59
-    move-result-object v3
-
     .line 60
-    if-eqz v3, :cond_0
-
     .line 61
+    move-result-object v4
+
     .line 62
-    invoke-virtual {v3}, LQ0/g;->e()LNe/d;
+    :cond_0
+    invoke-static {v3}, LN6/f;->d(LQ0/g;)LQ0/g;
 
     .line 63
     .line 64
     .line 65
-    move-result-object v4
+    move-result-object v5
 
     .line 66
-    goto :goto_0
+    invoke-static {v3, v5, v4}, LN6/f;->f(LQ0/g;LQ0/g;LPe/d;)V
 
     .line 67
-    :cond_0
-    const/4 v4, 0x0
-
     .line 68
-    :goto_0
-    invoke-static {v3}, LQ4/a;->v(LQ0/g;)LQ0/g;
-
     .line 69
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 70
     .line 71
-    move-result-object v6
-
     .line 72
-    invoke-static {v3, v6, v4}, LQ4/a;->D(LQ0/g;LQ0/g;LNe/d;)V
+    iget v2, v1, Lm0/I;->a:I
 
     .line 73
     .line 74
+    const/4 v3, -0x1
+
     .line 75
-    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    if-ne v2, v3, :cond_1
 
     .line 76
     .line 77
+    const/4 v2, 0x2
+
     .line 78
-    iget v2, v1, Lm0/I;->a:I
+    :cond_1
+    const/4 v6, 0x0
 
     .line 79
-    .line 80
-    const/4 v3, -0x1
+    :goto_0
+    if-ge v6, v2, :cond_2
 
+    .line 80
     .line 81
-    if-ne v2, v3, :cond_1
+    add-int v3, v9, v6
 
     .line 82
     .line 83
-    const/4 v2, 0x2
-
-    .line 84
-    :cond_1
-    const/4 v5, 0x0
-
-    .line 85
-    :goto_1
-    if-ge v5, v2, :cond_2
-
-    .line 86
-    .line 87
-    add-int v3, v8, v5
-
-    .line 88
-    .line 89
     invoke-virtual {v1, v3}, Lm0/I;->a(I)V
 
+    .line 84
+    .line 85
+    .line 86
+    add-int/lit8 v6, v6, 0x1
+
+    .line 87
+    .line 88
+    goto :goto_0
+
+    .line 89
+    :cond_2
+    return-object v8
+
     .line 90
+    :pswitch_1
+    check-cast v10, Lh9/b0;
+
     .line 91
     .line 92
-    add-int/lit8 v5, v5, 0x1
+    move-object/from16 v1, p1
 
     .line 93
     .line 94
-    goto :goto_1
+    check-cast v1, Lcom/remote/proto/CaptureSettingResp;
 
     .line 95
-    :cond_2
-    return-object v7
-
     .line 96
-    :pswitch_1
-    check-cast v9, Lg9/e0;
+    invoke-static {v1, v5}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 97
     .line 98
-    move-object/from16 v1, p1
-
     .line 99
+    iget-object v1, v10, Lh9/b0;->k:Lkf/Z;
+
     .line 100
-    check-cast v1, Lcom/remote/proto/CaptureSettingResp;
-
     .line 101
-    .line 102
-    invoke-static {v1, v4}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v1}, Lkf/Z;->getValue()Ljava/lang/Object;
 
+    .line 102
     .line 103
     .line 104
+    move-result-object v1
+
     .line 105
-    iget-object v1, v9, Lg9/e0;->k:Lhf/Z;
+    check-cast v1, Ljava/lang/Number;
 
     .line 106
     .line 107
-    invoke-virtual {v1}, Lhf/Z;->getValue()Ljava/lang/Object;
+    invoke-virtual {v1}, Ljava/lang/Number;->intValue()I
 
     .line 108
     .line 109
     .line 110
-    move-result-object v1
+    move-result v1
 
     .line 111
-    check-cast v1, Ljava/lang/Number;
+    if-ne v1, v9, :cond_3
 
     .line 112
     .line 113
-    invoke-virtual {v1}, Ljava/lang/Number;->intValue()I
+    iget-object v1, v10, Lh9/b0;->e:Lh9/Y;
 
     .line 114
     .line 115
-    .line 116
-    move-result v1
+    iget-object v2, v1, Lh9/Y;->k:Lh9/H;
 
+    .line 116
     .line 117
-    if-ne v1, v8, :cond_3
+    iget-object v2, v2, Lh9/H;->n:Lkf/I;
 
     .line 118
     .line 119
-    iget-object v1, v9, Lg9/e0;->e:Lg9/b0;
+    iget-object v2, v2, Lkf/I;->a:Lkf/X;
 
     .line 120
     .line 121
-    iget-object v2, v1, Lg9/b0;->k:Lg9/J;
+    invoke-interface {v2}, Lkf/X;->getValue()Ljava/lang/Object;
 
     .line 122
     .line 123
-    iget-object v2, v2, Lg9/J;->n:Lhf/I;
-
     .line 124
+    move-result-object v2
+
     .line 125
-    iget-object v2, v2, Lhf/I;->a:Lhf/X;
+    check-cast v2, Ljava/lang/Boolean;
 
     .line 126
     .line 127
-    invoke-interface {v2}, Lhf/X;->getValue()Ljava/lang/Object;
+    invoke-virtual {v2}, Ljava/lang/Boolean;->booleanValue()Z
 
     .line 128
     .line 129
     .line 130
-    move-result-object v2
+    move-result v2
 
     .line 131
-    check-cast v2, Ljava/lang/Boolean;
+    invoke-virtual {v1, v2}, Lh9/Y;->Z(Z)V
 
     .line 132
     .line 133
-    invoke-virtual {v2}, Ljava/lang/Boolean;->booleanValue()Z
-
     .line 134
-    .line 135
-    .line 136
-    move-result v2
+    :cond_3
+    return-object v8
 
+    .line 135
+    :pswitch_2
+    check-cast v10, Lg6/c;
+
+    .line 136
     .line 137
-    invoke-virtual {v1, v2}, Lg9/b0;->Z(Z)V
+    move-object/from16 v1, p1
 
     .line 138
     .line 139
-    .line 140
-    :cond_3
-    return-object v7
+    check-cast v1, Lf6/b;
 
+    .line 140
     .line 141
-    :pswitch_2
-    check-cast v9, Lg6/c;
+    const-string v4, "decoder"
 
     .line 142
     .line 143
-    move-object/from16 v1, p1
+    invoke-static {v1, v4}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 144
     .line 145
-    check-cast v1, Lf6/b;
-
     .line 146
-    .line 147
-    const-string v4, "decoder"
+    invoke-virtual {v1}, Lf6/b;->c()V
 
+    .line 147
     .line 148
     .line 149
-    invoke-static {v1, v4}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    new-instance v4, Landroid/graphics/BitmapFactory$Options;
 
     .line 150
     .line 151
-    .line 152
-    invoke-virtual {v1}, Lf6/b;->c()V
-
-    .line 153
-    .line 154
-    .line 155
-    new-instance v4, Landroid/graphics/BitmapFactory$Options;
-
-    .line 156
-    .line 157
     invoke-direct {v4}, Landroid/graphics/BitmapFactory$Options;-><init>()V
 
+    .line 152
+    .line 153
+    .line 154
+    iput v9, v4, Landroid/graphics/BitmapFactory$Options;->inSampleSize:I
+
+    .line 155
+    .line 156
+    iget-object v5, v1, Lf6/b;->c:LAe/q;
+
+    .line 157
     .line 158
+    invoke-virtual {v5}, LAe/q;->getValue()Ljava/lang/Object;
+
     .line 159
     .line 160
-    iput v8, v4, Landroid/graphics/BitmapFactory$Options;->inSampleSize:I
-
     .line 161
+    move-result-object v8
+
     .line 162
-    iget-object v7, v1, Lf6/b;->c:Lye/p;
+    check-cast v8, Lf6/c;
 
     .line 163
     .line 164
-    invoke-virtual {v7}, Lye/p;->getValue()Ljava/lang/Object;
+    iget-object v9, v1, Lf6/b;->f:LAe/q;
 
     .line 165
     .line 166
+    invoke-virtual {v9}, LAe/q;->getValue()Ljava/lang/Object;
+
     .line 167
-    move-result-object v8
-
     .line 168
-    check-cast v8, Lf6/c;
-
     .line 169
+    move-result-object v9
+
     .line 170
-    iget-object v10, v1, Lf6/b;->f:Lye/p;
+    check-cast v9, Le6/f;
 
     .line 171
     .line 172
-    invoke-virtual {v10}, Lye/p;->getValue()Ljava/lang/Object;
+    iget-wide v11, v9, Le6/f;->a:J
 
     .line 173
     .line 174
-    .line 175
-    move-result-object v10
+    iget-boolean v9, v8, Lf6/c;->b:Z
 
+    .line 175
     .line 176
-    check-cast v10, Le6/f;
+    iget v8, v8, Lf6/c;->c:I
 
     .line 177
     .line 178
-    iget-wide v10, v10, Le6/f;->a:J
+    rem-int/lit16 v13, v8, 0x168
 
     .line 179
     .line 180
-    iget-boolean v12, v8, Lf6/c;->b:Z
+    invoke-static {v13}, Ljava/lang/Math;->abs(I)I
 
     .line 181
     .line 182
-    iget v8, v8, Lf6/c;->c:I
-
     .line 183
+    move-result v13
+
     .line 184
-    rem-int/lit16 v13, v8, 0x168
+    if-eqz v13, :cond_4
 
     .line 185
     .line 186
-    invoke-static {v13}, Ljava/lang/Math;->abs(I)I
-
-    .line 187
-    .line 188
-    .line 189
-    move-result v13
-
-    .line 190
-    if-eqz v13, :cond_4
-
-    .line 191
-    .line 192
     const/4 v13, 0x1
 
-    .line 193
-    goto :goto_2
+    .line 187
+    goto :goto_1
 
-    .line 194
+    .line 188
     :cond_4
     const/4 v13, 0x0
 
-    .line 195
-    :goto_2
+    .line 189
+    :goto_1
     neg-int v8, v8
 
+    .line 190
+    invoke-static {v8, v11, v12}, LYe/k;->A(IJ)J
+
+    .line 191
+    .line 192
+    .line 193
+    move-result-wide v14
+
+    .line 194
+    const/16 v16, 0x20
+
+    .line 195
     .line 196
-    invoke-static {v8, v10, v11}, Lm5/d;->H(IJ)J
+    if-eqz v13, :cond_a
 
     .line 197
     .line 198
-    .line 199
-    move-result-wide v14
+    iget v13, v10, Lg6/c;->a:I
 
+    .line 199
     .line 200
-    const/16 v16, 0x20
+    const-wide v17, 0xffffffffL
 
     .line 201
     .line 202
-    if-eqz v13, :cond_a
-
     .line 203
     .line 204
-    iget v13, v9, Lg6/c;->a:I
-
     .line 205
-    .line 206
-    const-wide v17, 0xffffffffL
+    iget v2, v10, Lg6/c;->d:I
 
+    .line 206
     .line 207
+    iget v3, v10, Lg6/c;->c:I
+
     .line 208
     .line 209
+    const/16 v19, 0x1
+
     .line 210
     .line 211
-    iget v2, v9, Lg6/c;->d:I
+    iget v7, v10, Lg6/c;->b:I
 
     .line 212
     .line 213
-    iget v3, v9, Lg6/c;->c:I
+    rem-int/lit8 v20, v8, 0x5a
 
     .line 214
     .line 215
-    const/16 v19, 0x1
+    if-nez v20, :cond_9
 
     .line 216
     .line 217
-    iget v6, v9, Lg6/c;->b:I
+    rem-int/lit16 v8, v8, 0x168
 
     .line 218
     .line 219
-    rem-int/lit8 v20, v8, 0x5a
+    if-gez v8, :cond_5
 
     .line 220
     .line 221
-    if-nez v20, :cond_9
+    add-int/lit16 v8, v8, 0x168
 
     .line 222
     .line 223
-    rem-int/lit16 v8, v8, 0x168
+    :cond_5
+    const/16 v6, 0x5a
 
     .line 224
     .line 225
-    if-gez v8, :cond_5
+    if-eq v8, v6, :cond_8
 
     .line 226
     .line 227
-    add-int/lit16 v8, v8, 0x168
+    const/16 v6, 0xb4
 
     .line 228
     .line 229
-    :cond_5
-    const/16 v5, 0x5a
+    if-eq v8, v6, :cond_7
 
     .line 230
     .line 231
-    if-eq v8, v5, :cond_8
+    const/16 v6, 0x10e
 
     .line 232
     .line 233
-    const/16 v5, 0xb4
+    if-eq v8, v6, :cond_6
 
     .line 234
     .line 235
-    if-eq v8, v5, :cond_7
+    :goto_2
+    move-object/from16 p1, v5
 
     .line 236
     .line 237
-    const/16 v5, 0x10e
-
-    .line 238
-    .line 239
-    if-eq v8, v5, :cond_6
-
-    .line 240
-    .line 241
     goto :goto_3
 
-    .line 242
+    .line 238
     :cond_6
-    new-instance v9, Lg6/c;
+    new-instance v10, Lg6/c;
+
+    .line 239
+    .line 240
+    sget v6, Lg6/d;->c:I
+
+    .line 241
+    .line 242
+    shr-long v11, v11, v16
 
     .line 243
     .line 244
-    sget v5, Lg6/d;->c:I
+    long-to-int v6, v11
 
     .line 245
-    .line 246
-    shr-long v10, v10, v16
+    sub-int v3, v6, v3
 
+    .line 246
     .line 247
+    sub-int/2addr v6, v13
+
     .line 248
-    long-to-int v5, v10
+    invoke-direct {v10, v7, v3, v2, v6}, Lg6/c;-><init>(IIII)V
 
     .line 249
-    sub-int v3, v5, v3
-
     .line 250
     .line 251
-    sub-int/2addr v5, v13
+    goto :goto_2
 
     .line 252
-    invoke-direct {v9, v6, v3, v2, v5}, Lg6/c;-><init>(IIII)V
+    :cond_7
+    new-instance v10, Lg6/c;
 
     .line 253
     .line 254
-    .line 255
-    goto :goto_3
+    sget v6, Lg6/d;->c:I
 
+    .line 255
     .line 256
-    :cond_7
-    new-instance v9, Lg6/c;
+    move-object/from16 p1, v5
 
     .line 257
     .line 258
-    sget v5, Lg6/d;->c:I
+    shr-long v5, v11, v16
 
     .line 259
     .line 260
-    move/from16 p1, v6
-
-    .line 261
-    .line 262
-    shr-long v5, v10, v16
-
-    .line 263
-    .line 264
     long-to-int v5, v5
 
-    .line 265
+    .line 261
     sub-int v3, v5, v3
 
-    .line 266
-    .line 267
-    and-long v10, v10, v17
+    .line 262
+    .line 263
+    and-long v11, v11, v17
 
+    .line 264
+    .line 265
+    long-to-int v6, v11
+
+    .line 266
+    sub-int v2, v6, v2
+
+    .line 267
     .line 268
+    sub-int/2addr v5, v13
+
     .line 269
-    long-to-int v6, v10
+    sub-int/2addr v6, v7
 
     .line 270
-    sub-int v2, v6, v2
+    invoke-direct {v10, v3, v2, v5, v6}, Lg6/c;-><init>(IIII)V
 
     .line 271
     .line 272
-    sub-int/2addr v5, v13
-
     .line 273
-    sub-int v6, v6, p1
-
-    .line 274
-    .line 275
-    invoke-direct {v9, v3, v2, v5, v6}, Lg6/c;-><init>(IIII)V
-
-    .line 276
-    .line 277
-    .line 278
     goto :goto_3
 
-    .line 279
+    .line 274
     :cond_8
-    move/from16 p1, v6
+    move-object/from16 p1, v5
 
-    .line 280
-    .line 281
-    new-instance v9, Lg6/c;
+    .line 275
+    .line 276
+    new-instance v10, Lg6/c;
 
-    .line 282
-    .line 283
+    .line 277
+    .line 278
     sget v5, Lg6/d;->c:I
+
+    .line 279
+    .line 280
+    and-long v5, v11, v17
+
+    .line 281
+    .line 282
+    long-to-int v5, v5
+
+    .line 283
+    sub-int v2, v5, v2
 
     .line 284
     .line 285
-    and-long v5, v10, v17
+    sub-int/2addr v5, v7
 
     .line 286
+    invoke-direct {v10, v2, v13, v5, v3}, Lg6/c;-><init>(IIII)V
+
     .line 287
-    long-to-int v5, v5
-
     .line 288
-    sub-int v2, v5, v2
-
     .line 289
+    goto :goto_3
+
     .line 290
-    sub-int v5, v5, p1
+    :cond_9
+    const-string v1, "rotation must be a multiple of 90, rotation: "
 
     .line 291
     .line 292
-    invoke-direct {v9, v2, v13, v5, v3}, Lg6/c;-><init>(IIII)V
+    invoke-static {v8, v1}, Lh8/e;->i(ILjava/lang/String;)Ljava/lang/String;
 
     .line 293
     .line 294
     .line 295
-    goto :goto_3
+    move-result-object v1
 
     .line 296
-    :cond_9
-    const-string v1, "rotation must be a multiple of 90, rotation: "
+    new-instance v2, Ljava/lang/IllegalArgumentException;
 
     .line 297
     .line 298
-    invoke-static {v8, v1}, Lh8/e;->i(ILjava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 299
     .line 300
@@ -678,721 +676,713 @@
     move-result-object v1
 
     .line 302
-    new-instance v2, Ljava/lang/IllegalArgumentException;
+    invoke-direct {v2, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
     .line 303
     .line 304
-    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
     .line 305
-    .line 306
-    .line 307
-    move-result-object v1
+    throw v2
 
+    .line 306
+    :cond_a
+    move-object/from16 p1, v5
+
+    .line 307
     .line 308
-    invoke-direct {v2, v1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    const/16 v19, 0x1
 
     .line 309
     .line 310
-    .line 311
-    throw v2
+    :goto_3
+    if-eqz v9, :cond_b
 
+    .line 311
     .line 312
-    :cond_a
-    const/16 v19, 0x1
+    iget v2, v10, Lg6/c;->d:I
 
     .line 313
     .line 314
-    :goto_3
-    if-eqz v12, :cond_b
+    iget v3, v10, Lg6/c;->a:I
 
     .line 315
     .line 316
-    iget v2, v9, Lg6/c;->d:I
+    iget v5, v10, Lg6/c;->b:I
 
     .line 317
     .line 318
-    iget v3, v9, Lg6/c;->a:I
+    iget v6, v10, Lg6/c;->c:I
 
     .line 319
     .line 320
-    iget v5, v9, Lg6/c;->b:I
+    new-instance v10, Lg6/c;
 
     .line 321
     .line 322
-    iget v6, v9, Lg6/c;->c:I
+    sget v7, Lg6/d;->c:I
 
     .line 323
     .line 324
-    new-instance v9, Lg6/c;
+    shr-long v7, v14, v16
 
     .line 325
     .line 326
-    sget v8, Lg6/d;->c:I
+    long-to-int v7, v7
 
     .line 327
-    .line 328
-    shr-long v10, v14, v16
+    sub-int v6, v7, v6
 
+    .line 328
     .line 329
+    sub-int/2addr v7, v3
+
     .line 330
-    long-to-int v8, v10
+    invoke-direct {v10, v6, v5, v7, v2}, Lg6/c;-><init>(IIII)V
 
     .line 331
-    sub-int v6, v8, v6
-
     .line 332
     .line 333
-    sub-int/2addr v8, v3
-
-    .line 334
-    invoke-direct {v9, v6, v5, v8, v2}, Lg6/c;-><init>(IIII)V
-
-    .line 335
-    .line 336
-    .line 337
     :cond_b
     iget-object v1, v1, Lf6/b;->e:Landroid/graphics/BitmapRegionDecoder;
 
-    .line 338
-    .line 339
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    .line 334
+    .line 335
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
 
+    .line 336
+    .line 337
+    .line 338
+    new-instance v2, Landroid/graphics/Rect;
+
+    .line 339
     .line 340
+    iget v3, v10, Lg6/c;->a:I
+
     .line 341
     .line 342
-    new-instance v2, Landroid/graphics/Rect;
+    iget v5, v10, Lg6/c;->b:I
 
     .line 343
     .line 344
-    iget v3, v9, Lg6/c;->a:I
+    iget v6, v10, Lg6/c;->c:I
 
     .line 345
     .line 346
-    iget v5, v9, Lg6/c;->b:I
+    iget v7, v10, Lg6/c;->d:I
 
     .line 347
     .line 348
-    iget v6, v9, Lg6/c;->c:I
+    invoke-direct {v2, v3, v5, v6, v7}, Landroid/graphics/Rect;-><init>(IIII)V
 
     .line 349
     .line 350
-    iget v8, v9, Lg6/c;->d:I
-
     .line 351
-    .line 352
-    invoke-direct {v2, v3, v5, v6, v8}, Landroid/graphics/Rect;-><init>(IIII)V
+    invoke-virtual {v1, v2, v4}, Landroid/graphics/BitmapRegionDecoder;->decodeRegion(Landroid/graphics/Rect;Landroid/graphics/BitmapFactory$Options;)Landroid/graphics/Bitmap;
 
+    .line 352
     .line 353
     .line 354
+    move-result-object v1
+
     .line 355
-    invoke-virtual {v1, v2, v4}, Landroid/graphics/BitmapRegionDecoder;->decodeRegion(Landroid/graphics/Rect;Landroid/graphics/BitmapFactory$Options;)Landroid/graphics/Bitmap;
+    if-eqz v1, :cond_11
 
     .line 356
     .line 357
+    invoke-virtual/range {p1 .. p1}, LAe/q;->getValue()Ljava/lang/Object;
+
     .line 358
-    move-result-object v1
-
     .line 359
-    if-eqz v1, :cond_11
-
     .line 360
+    move-result-object v2
+
     .line 361
-    invoke-virtual {v7}, Lye/p;->getValue()Ljava/lang/Object;
+    check-cast v2, Lf6/c;
 
     .line 362
     .line 363
-    .line 364
-    move-result-object v2
+    iget-boolean v3, v2, Lf6/c;->b:Z
 
+    .line 364
     .line 365
-    check-cast v2, Lf6/c;
+    iget v2, v2, Lf6/c;->c:I
 
     .line 366
     .line 367
-    iget-boolean v3, v2, Lf6/c;->b:Z
+    rem-int/lit16 v4, v2, 0x168
 
     .line 368
     .line 369
-    iget v2, v2, Lf6/c;->c:I
+    invoke-static {v4}, Ljava/lang/Math;->abs(I)I
 
     .line 370
     .line 371
-    rem-int/lit16 v4, v2, 0x168
-
     .line 372
+    move-result v4
+
     .line 373
-    invoke-static {v4}, Ljava/lang/Math;->abs(I)I
+    if-eqz v4, :cond_c
 
     .line 374
     .line 375
+    move/from16 v6, v19
+
     .line 376
-    move-result v4
-
     .line 377
-    if-eqz v4, :cond_c
-
-    .line 378
-    .line 379
-    move/from16 v5, v19
-
-    .line 380
-    .line 381
     goto :goto_4
 
-    .line 382
+    .line 378
     :cond_c
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
-    .line 383
+    .line 379
     :goto_4
     if-nez v3, :cond_d
 
-    .line 384
-    .line 385
-    if-nez v5, :cond_d
+    .line 380
+    .line 381
+    if-nez v6, :cond_d
 
-    .line 386
-    .line 387
+    .line 382
+    .line 383
     goto :goto_5
 
-    .line 388
+    .line 384
     :cond_d
     new-instance v4, Landroid/graphics/Matrix;
 
-    .line 389
-    .line 390
+    .line 385
+    .line 386
     invoke-direct {v4}, Landroid/graphics/Matrix;-><init>()V
 
+    .line 387
+    .line 388
+    .line 389
+    if-eqz v3, :cond_e
+
+    .line 390
     .line 391
+    const/high16 v3, -0x40800000    # -1.0f
+
     .line 392
     .line 393
-    if-eqz v3, :cond_e
+    const/high16 v5, 0x3f800000    # 1.0f
 
     .line 394
     .line 395
-    const/high16 v3, -0x40800000    # -1.0f
+    invoke-virtual {v4, v3, v5}, Landroid/graphics/Matrix;->postScale(FF)Z
 
     .line 396
     .line 397
-    const/high16 v6, 0x3f800000    # 1.0f
-
     .line 398
-    .line 399
-    invoke-virtual {v4, v3, v6}, Landroid/graphics/Matrix;->postScale(FF)Z
-
-    .line 400
-    .line 401
-    .line 402
     :cond_e
-    if-eqz v5, :cond_f
+    if-eqz v6, :cond_f
 
-    .line 403
-    .line 404
+    .line 399
+    .line 400
     int-to-float v2, v2
 
-    .line 405
+    .line 401
     invoke-virtual {v4, v2}, Landroid/graphics/Matrix;->postRotate(F)Z
 
-    .line 406
-    .line 407
-    .line 408
+    .line 402
+    .line 403
+    .line 404
     :cond_f
     new-instance v2, Landroid/graphics/RectF;
 
-    .line 409
-    .line 410
+    .line 405
+    .line 406
     invoke-virtual {v1}, Landroid/graphics/Bitmap;->getWidth()I
 
-    .line 411
-    .line 412
-    .line 413
+    .line 407
+    .line 408
+    .line 409
     move-result v3
 
-    .line 414
+    .line 410
     int-to-float v3, v3
 
-    .line 415
+    .line 411
     invoke-virtual {v1}, Landroid/graphics/Bitmap;->getHeight()I
 
-    .line 416
-    .line 417
-    .line 418
+    .line 412
+    .line 413
+    .line 414
     move-result v5
 
-    .line 419
+    .line 415
     int-to-float v5, v5
 
-    .line 420
+    .line 416
     const/4 v6, 0x0
 
-    .line 421
+    .line 417
     invoke-direct {v2, v6, v6, v3, v5}, Landroid/graphics/RectF;-><init>(FFFF)V
 
-    .line 422
-    .line 423
-    .line 424
+    .line 418
+    .line 419
+    .line 420
     invoke-virtual {v4, v2}, Landroid/graphics/Matrix;->mapRect(Landroid/graphics/RectF;)Z
 
-    .line 425
-    .line 426
-    .line 427
+    .line 421
+    .line 422
+    .line 423
     iget v3, v2, Landroid/graphics/RectF;->left:F
 
-    .line 428
-    .line 429
+    .line 424
+    .line 425
     neg-float v3, v3
 
-    .line 430
+    .line 426
     iget v5, v2, Landroid/graphics/RectF;->top:F
 
-    .line 431
-    .line 432
+    .line 427
+    .line 428
     neg-float v5, v5
 
-    .line 433
+    .line 429
     invoke-virtual {v4, v3, v5}, Landroid/graphics/Matrix;->postTranslate(FF)Z
 
+    .line 430
+    .line 431
+    .line 432
+    invoke-virtual {v1}, Landroid/graphics/Bitmap;->getConfig()Landroid/graphics/Bitmap$Config;
+
+    .line 433
     .line 434
     .line 435
+    move-result-object v3
+
     .line 436
-    invoke-virtual {v1}, Landroid/graphics/Bitmap;->getConfig()Landroid/graphics/Bitmap$Config;
+    if-nez v3, :cond_10
 
     .line 437
     .line 438
-    .line 439
-    move-result-object v3
-
-    .line 440
-    if-nez v3, :cond_10
-
-    .line 441
-    .line 442
     sget-object v3, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
 
-    .line 443
-    .line 444
+    .line 439
+    .line 440
     :cond_10
     invoke-virtual {v2}, Landroid/graphics/RectF;->width()F
 
-    .line 445
-    .line 446
-    .line 447
+    .line 441
+    .line 442
+    .line 443
     move-result v5
 
-    .line 448
+    .line 444
     float-to-int v5, v5
 
-    .line 449
+    .line 445
     invoke-virtual {v2}, Landroid/graphics/RectF;->height()F
 
-    .line 450
-    .line 451
-    .line 452
+    .line 446
+    .line 447
+    .line 448
     move-result v2
 
-    .line 453
+    .line 449
     float-to-int v2, v2
 
-    .line 454
+    .line 450
     invoke-static {v5, v2, v3}, Landroid/graphics/Bitmap;->createBitmap(IILandroid/graphics/Bitmap$Config;)Landroid/graphics/Bitmap;
+
+    .line 451
+    .line 452
+    .line 453
+    move-result-object v2
+
+    .line 454
+    const-string v3, "createBitmap(...)"
 
     .line 455
     .line 456
+    invoke-static {v2, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 457
-    move-result-object v2
-
     .line 458
-    const-string v3, "createBitmap(...)"
-
     .line 459
-    .line 460
-    invoke-static {v2, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 461
-    .line 462
-    .line 463
     new-instance v3, Landroid/graphics/Canvas;
 
-    .line 464
-    .line 465
+    .line 460
+    .line 461
     invoke-direct {v3, v2}, Landroid/graphics/Canvas;-><init>(Landroid/graphics/Bitmap;)V
 
-    .line 466
-    .line 467
-    .line 468
+    .line 462
+    .line 463
+    .line 464
     new-instance v5, Landroid/graphics/Paint;
 
-    .line 469
-    .line 470
+    .line 465
+    .line 466
     const/4 v6, 0x6
 
-    .line 471
+    .line 467
     invoke-direct {v5, v6}, Landroid/graphics/Paint;-><init>(I)V
 
-    .line 472
-    .line 473
-    .line 474
+    .line 468
+    .line 469
+    .line 470
     invoke-virtual {v3, v1, v4, v5}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;Landroid/graphics/Matrix;Landroid/graphics/Paint;)V
 
-    .line 475
-    .line 476
-    .line 477
+    .line 471
+    .line 472
+    .line 473
     move-object v1, v2
 
-    .line 478
+    .line 474
     :goto_5
     return-object v1
 
-    .line 479
+    .line 475
     :cond_11
     new-instance v1, Ljava/lang/Exception;
 
-    .line 480
-    .line 481
+    .line 476
+    .line 477
     const-string v2, "Invalid image. region decode return null"
 
-    .line 482
-    .line 483
+    .line 478
+    .line 479
     invoke-direct {v1, v2}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
 
-    .line 484
-    .line 485
-    .line 486
+    .line 480
+    .line 481
+    .line 482
     throw v1
 
-    .line 487
+    .line 483
     :pswitch_3
     const/16 v19, 0x1
 
+    .line 484
+    .line 485
+    check-cast v10, Ljava/lang/Long;
+
+    .line 486
+    .line 487
+    move-object/from16 v1, p1
+
     .line 488
     .line 489
-    check-cast v9, Ljava/lang/Long;
+    check-cast v1, Ln3/e;
 
     .line 490
     .line 491
-    move-object/from16 v1, p1
+    invoke-static {v1, v5}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 492
     .line 493
-    check-cast v1, Ln3/e;
-
     .line 494
-    .line 495
-    invoke-static {v1, v4}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    add-int/lit8 v9, v9, 0x1
 
+    .line 495
     .line 496
+    invoke-virtual {v10}, Ljava/lang/Long;->longValue()J
+
     .line 497
     .line 498
-    add-int/lit8 v8, v8, 0x1
-
     .line 499
+    move-result-wide v2
+
     .line 500
-    invoke-virtual {v9}, Ljava/lang/Long;->longValue()J
+    invoke-interface {v1, v9, v2, v3}, Ln3/e;->z(IJ)V
 
     .line 501
     .line 502
     .line 503
-    move-result-wide v2
+    return-object v8
 
     .line 504
-    invoke-interface {v1, v8, v2, v3}, Ln3/e;->E(IJ)V
-
-    .line 505
-    .line 506
-    .line 507
-    return-object v7
-
-    .line 508
     :pswitch_4
     const/16 v19, 0x1
 
+    .line 505
+    .line 506
+    check-cast v10, Ljava/lang/String;
+
+    .line 507
+    .line 508
+    move-object/from16 v1, p1
+
     .line 509
     .line 510
-    check-cast v9, Ljava/lang/String;
+    check-cast v1, Ln3/e;
 
     .line 511
     .line 512
-    move-object/from16 v1, p1
+    invoke-static {v1, v5}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 513
     .line 514
-    check-cast v1, Ln3/e;
-
     .line 515
-    .line 516
-    invoke-static {v1, v4}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    add-int/lit8 v9, v9, 0x1
 
+    .line 516
     .line 517
+    if-nez v10, :cond_12
+
     .line 518
     .line 519
-    add-int/lit8 v8, v8, 0x1
+    invoke-interface {v1, v9}, Ln3/e;->R(I)V
 
     .line 520
     .line 521
-    if-nez v9, :cond_12
-
     .line 522
+    goto :goto_6
+
     .line 523
-    invoke-interface {v1, v8}, Ln3/e;->W(I)V
+    :cond_12
+    invoke-interface {v1, v9, v10}, Ln3/e;->b(ILjava/lang/String;)V
 
     .line 524
     .line 525
     .line 526
-    goto :goto_6
+    :goto_6
+    return-object v8
 
     .line 527
-    :cond_12
-    invoke-interface {v1, v8, v9}, Ln3/e;->b(ILjava/lang/String;)V
+    :pswitch_5
+    check-cast v10, LZ9/Z;
 
     .line 528
     .line 529
-    .line 530
-    :goto_6
-    return-object v7
+    move-object/from16 v1, p1
 
+    .line 530
     .line 531
-    :pswitch_5
-    check-cast v9, LX9/Z;
+    check-cast v1, Lcom/remote/proto/CaptureSettingResp;
 
     .line 532
     .line 533
-    move-object/from16 v1, p1
+    invoke-static {v1, v5}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 534
     .line 535
-    check-cast v1, Lcom/remote/proto/CaptureSettingResp;
-
     .line 536
-    .line 537
-    invoke-static {v1, v4}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object v1, v10, LZ9/Z;->g1:Landroidx/lifecycle/F;
 
+    .line 537
     .line 538
+    invoke-virtual {v1}, Landroidx/lifecycle/C;->d()Ljava/lang/Object;
+
     .line 539
     .line 540
-    iget-object v1, v9, LX9/Z;->g1:Landroidx/lifecycle/F;
-
     .line 541
+    move-result-object v1
+
     .line 542
-    invoke-virtual {v1}, Landroidx/lifecycle/C;->d()Ljava/lang/Object;
+    check-cast v1, Ljava/lang/Integer;
 
     .line 543
     .line 544
-    .line 545
-    move-result-object v1
-
-    .line 546
-    check-cast v1, Ljava/lang/Integer;
-
-    .line 547
-    .line 548
     if-nez v1, :cond_13
 
-    .line 549
-    .line 550
+    .line 545
+    .line 546
     goto :goto_7
 
-    .line 551
+    .line 547
     :cond_13
     invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
 
-    .line 552
-    .line 553
-    .line 554
+    .line 548
+    .line 549
+    .line 550
     move-result v1
 
+    .line 551
+    if-ne v1, v9, :cond_14
+
+    .line 552
+    .line 553
+    iget-object v1, v10, LZ9/Z;->y2:Lkf/Z;
+
+    .line 554
     .line 555
-    if-ne v1, v8, :cond_14
+    invoke-virtual {v1}, Lkf/Z;->getValue()Ljava/lang/Object;
 
     .line 556
     .line 557
-    iget-object v1, v9, LX9/Z;->y2:Lhf/Z;
-
     .line 558
+    move-result-object v1
+
     .line 559
-    invoke-virtual {v1}, Lhf/Z;->getValue()Ljava/lang/Object;
+    check-cast v1, Ljava/lang/Boolean;
 
     .line 560
     .line 561
-    .line 562
-    move-result-object v1
-
-    .line 563
-    check-cast v1, Ljava/lang/Boolean;
-
-    .line 564
-    .line 565
     invoke-virtual {v1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 562
+    .line 563
+    .line 564
+    move-result v1
+
+    .line 565
+    invoke-virtual {v10, v1}, LZ9/Z;->N0(Z)V
 
     .line 566
     .line 567
     .line 568
-    move-result v1
+    :cond_14
+    :goto_7
+    return-object v8
 
     .line 569
-    invoke-virtual {v9, v1}, LX9/Z;->N0(Z)V
+    :pswitch_6
+    check-cast v10, Ljava/util/Collection;
 
     .line 570
     .line 571
-    .line 572
-    :cond_14
-    :goto_7
-    return-object v7
+    move-object/from16 v1, p1
 
+    .line 572
     .line 573
-    :pswitch_6
-    check-cast v9, Ljava/util/Collection;
+    check-cast v1, Ljava/util/List;
 
     .line 574
     .line 575
-    move-object/from16 v1, p1
+    invoke-interface {v1, v9, v10}, Ljava/util/List;->addAll(ILjava/util/Collection;)Z
 
     .line 576
     .line 577
-    check-cast v1, Ljava/util/List;
-
     .line 578
+    move-result v1
+
     .line 579
-    invoke-interface {v1, v8, v9}, Ljava/util/List;->addAll(ILjava/util/Collection;)Z
+    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     .line 580
     .line 581
     .line 582
-    move-result v1
-
-    .line 583
-    invoke-static {v1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 584
-    .line 585
-    .line 586
     move-result-object v1
 
-    .line 587
+    .line 583
     return-object v1
 
-    .line 588
+    .line 584
     :pswitch_7
     const-wide v17, 0xffffffffL
 
+    .line 585
+    .line 586
+    .line 587
+    .line 588
     .line 589
+    const/16 v19, 0x1
+
     .line 590
     .line 591
+    check-cast v10, LF0/b0;
+
     .line 592
     .line 593
-    const/16 v19, 0x1
+    move-object/from16 v1, p1
 
     .line 594
     .line 595
-    check-cast v9, LF0/b0;
+    check-cast v1, LN1/l;
 
     .line 596
     .line 597
-    move-object/from16 v1, p1
+    invoke-interface {v10}, LF0/R0;->getValue()Ljava/lang/Object;
 
     .line 598
     .line 599
-    check-cast v1, LN1/l;
-
     .line 600
+    move-result-object v2
+
     .line 601
-    invoke-interface {v9}, LF0/S0;->getValue()Ljava/lang/Object;
+    check-cast v2, Ljava/lang/Boolean;
 
     .line 602
     .line 603
-    .line 604
-    move-result-object v2
-
-    .line 605
-    check-cast v2, Ljava/lang/Boolean;
-
-    .line 606
-    .line 607
     invoke-virtual {v2}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 604
+    .line 605
+    .line 606
+    move-result v2
+
+    .line 607
+    if-eqz v2, :cond_15
 
     .line 608
     .line 609
-    .line 610
-    move-result v2
+    iget-wide v1, v1, LN1/l;->a:J
 
+    .line 610
     .line 611
-    if-eqz v2, :cond_15
+    and-long v1, v1, v17
 
     .line 612
     .line 613
-    iget-wide v1, v1, LN1/l;->a:J
-
-    .line 614
-    .line 615
-    and-long v1, v1, v17
-
-    .line 616
-    .line 617
     long-to-int v1, v1
 
+    .line 614
+    if-le v1, v9, :cond_15
+
+    .line 615
+    .line 616
+    move/from16 v6, v19
+
+    .line 617
     .line 618
-    if-le v1, v8, :cond_15
+    goto :goto_8
 
     .line 619
+    :cond_15
+    const/4 v6, 0x0
+
     .line 620
-    move/from16 v5, v19
+    :goto_8
+    invoke-static {v6}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
 
     .line 621
     .line 622
-    goto :goto_8
-
     .line 623
-    :cond_15
-    const/4 v5, 0x0
+    move-result-object v1
 
     .line 624
-    :goto_8
-    invoke-static {v5}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-interface {v10, v1}, LF0/b0;->setValue(Ljava/lang/Object;)V
 
     .line 625
     .line 626
     .line 627
-    move-result-object v1
+    return-object v8
 
     .line 628
-    invoke-interface {v9, v1}, LF0/b0;->setValue(Ljava/lang/Object;)V
+    :pswitch_8
+    check-cast v10, Lo1/c0;
 
     .line 629
     .line 630
-    .line 631
-    return-object v7
+    move-object/from16 v1, p1
 
+    .line 631
     .line 632
-    :pswitch_8
-    check-cast v9, Lo1/c0;
+    check-cast v1, Lo1/b0;
 
     .line 633
     .line 634
-    move-object/from16 v1, p1
+    neg-int v2, v9
 
     .line 635
+    const/4 v3, 0x0
+
     .line 636
-    check-cast v1, Lo1/b0;
+    invoke-static {v1, v10, v3, v2}, Lo1/b0;->g(Lo1/b0;Lo1/c0;II)V
 
     .line 637
     .line 638
-    neg-int v2, v8
-
     .line 639
-    const/4 v3, 0x0
+    return-object v8
 
     .line 640
-    invoke-static {v1, v9, v3, v2}, Lo1/b0;->g(Lo1/b0;Lo1/c0;II)V
-
-    .line 641
-    .line 642
-    .line 643
-    return-object v7
-
-    .line 644
     nop
 
-    .line 645
+    .line 641
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_8

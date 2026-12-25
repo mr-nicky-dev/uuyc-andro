@@ -1,12 +1,13 @@
 package io.sentry.compose.gestures;
 
-import Oe.k;
+import F.h;
+import Qe.k;
 import S0.p;
 import android.view.View;
 import androidx.compose.ui.node.Owner;
 import androidx.compose.ui.semantics.AppendedSemanticsElement;
 import androidx.compose.ui.semantics.SemanticsConfiguration;
-import io.sentry.C2109q;
+import io.sentry.C2112q;
 import io.sentry.S;
 import io.sentry.S1;
 import io.sentry.internal.gestures.a;
@@ -16,30 +17,30 @@ import java.util.Iterator;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Map;
-import p204o1.InterfaceC2258y;
+import p204o1.InterfaceC2284y;
 import p204o1.V;
 import p204o1.k0;
-import p236q1.C2297t;
-import p236q1.H;
-import p347y1.t;
+import p234q1.C2306t;
+import p234q1.H;
+import p348y1.t;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ComposeGestureTargetLocator implements a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final S f38685a;
+    public final S f38977a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public volatile io.sentry.compose.a f38686b;
+    public volatile io.sentry.compose.a f38978b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final io.sentry.util.a f38687c;
+    public final io.sentry.util.a f38979c;
 
     public ComposeGestureTargetLocator(S s10) {
         k.e(s10, "logger");
-        this.f38685a = s10;
-        this.f38687c = new io.sentry.util.a();
+        this.f38977a = s10;
+        this.f38979c = new io.sentry.util.a();
         S1.d().b("maven:io.sentry:sentry-compose", "8.16.0");
     }
 
@@ -56,18 +57,18 @@ public final class ComposeGestureTargetLocator implements a {
         if (!(view instanceof Owner)) {
             return null;
         }
-        if (this.f38686b == null) {
-            C2109q c2109qA = this.f38687c.a();
+        if (this.f38978b == null) {
+            C2112q c2112qA = this.f38979c.a();
             try {
-                if (this.f38686b == null) {
-                    this.f38686b = new io.sentry.compose.a(this.f38685a);
+                if (this.f38978b == null) {
+                    this.f38978b = new io.sentry.compose.a(this.f38977a);
                 }
-                p020b5.b.j(c2109qA, null);
+                p121i1.c.r(c2112qA, null);
             } catch (Throwable th) {
                 try {
                     throw th;
                 } catch (Throwable th2) {
-                    p020b5.b.j(c2109qA, th);
+                    p121i1.c.r(c2112qA, th);
                     throw th2;
                 }
             }
@@ -81,49 +82,49 @@ public final class ComposeGestureTargetLocator implements a {
             H h5 = (H) linkedList.poll();
             if (h5 != null) {
                 if (h5.W()) {
-                    C2297t c2297t = (C2297t) h5.f43173E.f36682d;
-                    InterfaceC2258y interfaceC2258yI = (C2297t) root.f43173E.f36682d;
-                    k.e(c2297t, "<this>");
-                    if (interfaceC2258yI == null) {
-                        interfaceC2258yI = k0.i(c2297t);
+                    C2306t c2306t = (C2306t) h5.f43646E.f37932d;
+                    InterfaceC2284y interfaceC2284yI = (C2306t) root.f43646E.f37932d;
+                    k.e(c2306t, "<this>");
+                    if (interfaceC2284yI == null) {
+                        interfaceC2284yI = k0.i(c2306t);
                     }
-                    float fL = (int) (interfaceC2258yI.l() >> 32);
-                    float fL2 = (int) (interfaceC2258yI.l() & 4294967295L);
-                    Y0.c cVarE = interfaceC2258yI.e(c2297t, true);
-                    float f12 = cVarE.f15893a;
+                    float fK = (int) (interfaceC2284yI.k() >> 32);
+                    float fK2 = (int) (interfaceC2284yI.k() & 4294967295L);
+                    Y0.c cVarE = interfaceC2284yI.e(c2306t, true);
+                    float f12 = cVarE.f15887a;
                     if (f12 < 0.0f) {
                         f12 = 0.0f;
                     }
-                    if (f12 > fL) {
-                        f12 = fL;
+                    if (f12 > fK) {
+                        f12 = fK;
                     }
-                    float f13 = cVarE.f15894b;
+                    float f13 = cVarE.f15888b;
                     if (f13 < 0.0f) {
                         f13 = 0.0f;
                     }
-                    if (f13 > fL2) {
-                        f13 = fL2;
+                    if (f13 > fK2) {
+                        f13 = fK2;
                     }
                     cVar = cVar3;
-                    float f14 = cVarE.f15895c;
+                    float f14 = cVarE.f15889c;
                     if (f14 < 0.0f) {
                         f14 = 0.0f;
                     }
-                    if (f14 <= fL) {
-                        fL = f14;
+                    if (f14 <= fK) {
+                        fK = f14;
                     }
-                    float f15 = cVarE.f15896d;
+                    float f15 = cVarE.f15890d;
                     float f16 = f15 >= 0.0f ? f15 : 0.0f;
-                    if (f16 <= fL2) {
-                        fL2 = f16;
+                    if (f16 <= fK2) {
+                        fK2 = f16;
                     }
-                    if (f12 == fL || f13 == fL2) {
-                        cVar2 = Y0.c.f15892e;
+                    if (f12 == fK || f13 == fK2) {
+                        cVar2 = Y0.c.f15886e;
                     } else {
-                        long jC = interfaceC2258yI.c(p277t5.a.h(f12, f13));
-                        long jC2 = interfaceC2258yI.c(p277t5.a.h(fL, f13));
-                        long jC3 = interfaceC2258yI.c(p277t5.a.h(fL, fL2));
-                        long jC4 = interfaceC2258yI.c(p277t5.a.h(f12, fL2));
+                        long jC = interfaceC2284yI.c(h.h(f12, f13));
+                        long jC2 = interfaceC2284yI.c(h.h(fK, f13));
+                        long jC3 = interfaceC2284yI.c(h.h(fK, fK2));
+                        long jC4 = interfaceC2284yI.c(h.h(f12, fK2));
                         float fE = Y0.b.e(jC);
                         float fE2 = Y0.b.e(jC2);
                         float fE3 = Y0.b.e(jC4);
@@ -136,29 +137,29 @@ public final class ComposeGestureTargetLocator implements a {
                         float f20 = Y0.b.f(jC3);
                         cVar2 = new Y0.c(fMin, Math.min(f17, Math.min(f18, Math.min(f19, f20))), fMax, Math.max(f17, Math.max(f18, Math.max(f19, f20))));
                     }
-                    if (cVar2.a(p277t5.a.h(f10, f11))) {
+                    if (cVar2.a(h.h(f10, f11))) {
                         List listD = h5.D();
                         int size = listD.size();
                         boolean z = false;
                         String str4 = str3;
                         boolean z2 = false;
-                        for (int i10 = 0; i10 < size; i10++) {
-                            V v5 = (V) listD.get(i10);
-                            io.sentry.compose.a aVar = this.f38686b;
+                        for (int i7 = 0; i7 < size; i7++) {
+                            V v5 = (V) listD.get(i7);
+                            io.sentry.compose.a aVar = this.f38978b;
                             k.b(aVar);
-                            String strA = aVar.a(v5.f42604a);
+                            String strA = aVar.a(v5.f43002a);
                             if (strA != null) {
                                 str4 = strA;
                             }
-                            p pVar = v5.f42604a;
+                            p pVar = v5.f43002a;
                             if (pVar instanceof AppendedSemanticsElement) {
                                 AppendedSemanticsElement appendedSemanticsElement = (AppendedSemanticsElement) pVar;
                                 SemanticsConfiguration semanticsConfiguration = new SemanticsConfiguration();
-                                semanticsConfiguration.f18616c = appendedSemanticsElement.f18611b;
-                                appendedSemanticsElement.f18612c.e(semanticsConfiguration);
+                                semanticsConfiguration.f19156c = appendedSemanticsElement.f19151b;
+                                appendedSemanticsElement.f19152c.f(semanticsConfiguration);
                                 Iterator it = semanticsConfiguration.iterator();
                                 while (it.hasNext()) {
-                                    String str5 = ((t) ((Map.Entry) it.next()).getKey()).f48369a;
+                                    String str5 = ((t) ((Map.Entry) it.next()).getKey()).f48889a;
                                     if ("ScrollBy".equals(str5)) {
                                         z = true;
                                     } else if ("OnClick".equals(str5)) {

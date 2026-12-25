@@ -1,6 +1,6 @@
 package com.remote.virtual_key.ui.view;
 
-import Xe.o;
+import Ze.n;
 import android.content.Context;
 import android.graphics.drawable.Drawable;
 import android.text.TextUtils;
@@ -11,29 +11,28 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import com.netease.uuremote.R;
 import p177m2.k;
-import p179m5.e;
-import p328wd.b;
+import p359yd.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class SingleVKView extends VKWidget {
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    public TextView f30028E;
+    public TextView f29245E;
 
     /* JADX INFO: renamed from: F, reason: collision with root package name */
-    public TextView f30029F;
+    public TextView f29246F;
 
     /* JADX INFO: renamed from: G, reason: collision with root package name */
-    public ImageView f30030G;
+    public ImageView f29247G;
 
     /* JADX INFO: renamed from: H, reason: collision with root package name */
-    public LinearLayout f30031H;
+    public LinearLayout f29248H;
 
     public SingleVKView(Context context) {
         super(context, null, 0);
         setLayoutParams(new ViewGroup.LayoutParams(getCurrentSize(), getCurrentSize()));
-        setBackgroundResource(R.drawable.f28517qb);
+        setBackgroundResource(R.drawable.qb);
     }
 
     private final int getCurrentIconSize() {
@@ -42,54 +41,54 @@ public final class SingleVKView extends VKWidget {
 
     private final void setKeyName(String str) {
         w();
-        if (this.f30029F == null) {
+        if (this.f29246F == null) {
             TextView textView = new TextView(getContext());
             textView.setLayoutParams(new LinearLayout.LayoutParams(-2, -2));
             textView.setMaxLines(1);
             textView.setEllipsize(TextUtils.TruncateAt.END);
             textView.setTextColor(k.a(textView.getResources(), R.color.text_vk_desc, null));
             textView.setTextSize(getCurrentNameTextSize());
-            this.f30029F = textView;
-            LinearLayout linearLayout = this.f30031H;
-            Oe.k.b(linearLayout);
-            linearLayout.addView(this.f30029F);
+            this.f29246F = textView;
+            LinearLayout linearLayout = this.f29248H;
+            Qe.k.b(linearLayout);
+            linearLayout.addView(this.f29246F);
         }
-        TextView textView2 = this.f30029F;
+        TextView textView2 = this.f29246F;
         if (textView2 != null) {
             textView2.setSelected(isSelected());
         }
-        TextView textView3 = this.f30029F;
+        TextView textView3 = this.f29246F;
         if (textView3 != null) {
-            Object obj = b.f48076a;
-            textView3.setText(b.i(str, getResources()));
+            Object obj = c.f49027a;
+            textView3.setText(c.i(str, getResources()));
         }
     }
 
     private final void setKeyTitle(String str) {
         w();
-        if (this.f30028E == null) {
+        if (this.f29245E == null) {
             TextView textView = new TextView(getContext());
             textView.setLayoutParams(new LinearLayout.LayoutParams(-2, -2));
             textView.setMaxLines(1);
             textView.setEllipsize(TextUtils.TruncateAt.END);
             textView.setTextColor(k.a(textView.getResources(), R.color.text_vk, null));
             textView.setTextSize(getCurrentTitleTextSize());
-            this.f30028E = textView;
-            LinearLayout linearLayout = this.f30031H;
-            Oe.k.b(linearLayout);
-            linearLayout.addView(this.f30028E, 0);
+            this.f29245E = textView;
+            LinearLayout linearLayout = this.f29248H;
+            Qe.k.b(linearLayout);
+            linearLayout.addView(this.f29245E, 0);
         }
-        TextView textView2 = this.f30028E;
+        TextView textView2 = this.f29245E;
         if (textView2 != null) {
             textView2.setText(str);
         }
-        TextView textView3 = this.f30028E;
+        TextView textView3 = this.f29245E;
         if (textView3 != null) {
             textView3.setSelected(isSelected());
         }
-        TextView textView4 = this.f30028E;
+        TextView textView4 = this.f29245E;
         if (textView4 != null) {
-            textView4.setVisibility(o.v0(str) ? 8 : 0);
+            textView4.setVisibility(n.M0(str) ? 8 : 0);
         }
     }
 
@@ -97,14 +96,14 @@ public final class SingleVKView extends VKWidget {
     public final void dispatchSetSelected(boolean z) {
         super.dispatchSetSelected(z);
         if (isSelected()) {
-            ImageView imageView = this.f30030G;
+            ImageView imageView = this.f29247G;
             if (imageView != null) {
-                imageView.setColorFilter(e.O(R.color.brand5));
+                imageView.setColorFilter(D5.a.V(R.color.brand5));
                 return;
             }
             return;
         }
-        ImageView imageView2 = this.f30030G;
+        ImageView imageView2 = this.f29247G;
         if (imageView2 != null) {
             imageView2.clearColorFilter();
         }
@@ -126,17 +125,17 @@ public final class SingleVKView extends VKWidget {
     }
 
     public final void setIconDrawable(Drawable drawable) {
-        Oe.k.e(drawable, "icon");
-        if (this.f30030G == null) {
+        Qe.k.e(drawable, "icon");
+        if (this.f29247G == null) {
             ImageView imageView = new ImageView(getContext());
             imageView.setScaleType(ImageView.ScaleType.FIT_XY);
             FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(getCurrentIconSize(), getCurrentIconSize());
             layoutParams.gravity = 17;
             imageView.setLayoutParams(layoutParams);
-            this.f30030G = imageView;
+            this.f29247G = imageView;
             addView(imageView);
         }
-        ImageView imageView2 = this.f30030G;
+        ImageView imageView2 = this.f29247G;
         if (imageView2 != null) {
             imageView2.setImageDrawable(drawable);
         }
@@ -144,15 +143,15 @@ public final class SingleVKView extends VKWidget {
 
     @Override // com.remote.virtual_key.ui.view.VKWidget
     public final void u() {
-        TextView textView = this.f30029F;
+        TextView textView = this.f29246F;
         if (textView != null) {
             textView.setTextSize(getCurrentNameTextSize());
         }
-        TextView textView2 = this.f30028E;
+        TextView textView2 = this.f29245E;
         if (textView2 != null) {
             textView2.setTextSize(getCurrentTitleTextSize());
         }
-        ImageView imageView = this.f30030G;
+        ImageView imageView = this.f29247G;
         if (imageView != null) {
             ViewGroup.LayoutParams layoutParams = imageView.getLayoutParams();
             if (layoutParams == null) {
@@ -170,11 +169,11 @@ public final class SingleVKView extends VKWidget {
     }
 
     public final void w() {
-        if (this.f30031H == null) {
+        if (this.f29248H == null) {
             LinearLayout linearLayout = new LinearLayout(getContext());
             linearLayout.setOrientation(1);
             linearLayout.setGravity(17);
-            this.f30031H = linearLayout;
+            this.f29248H = linearLayout;
             addView(linearLayout, new FrameLayout.LayoutParams(-1, -1));
         }
     }
@@ -182,31 +181,31 @@ public final class SingleVKView extends VKWidget {
     /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
     /* JADX WARN: Code duplicated, block: B:19:0x0058  */
     public final void x(String str, String str2) {
-        Drawable drawableP;
-        Oe.k.e(str, "keyName");
-        Oe.k.e(str2, "title");
-        Object obj = b.f48076a;
-        Oe.k.d(getContext(), "getContext(...)");
+        Drawable drawableW;
+        Qe.k.e(str, "keyName");
+        Qe.k.e(str2, "title");
+        Object obj = c.f49027a;
+        Qe.k.d(getContext(), "getContext(...)");
         switch (str) {
             case "gamepad_back":
-                drawableP = e.P(R.drawable.f28591j3);
+                drawableW = D5.a.W(R.drawable.j3);
                 break;
             case "gamepad_xbox":
-                drawableP = e.P(R.drawable.f28592ef);
+                drawableW = D5.a.W(R.drawable.ef);
                 break;
             case "gamepad_start":
-                drawableP = e.P(R.drawable.iq);
+                drawableW = D5.a.W(R.drawable.iq);
                 break;
             case "gamepad_ps":
-                drawableP = e.P(R.drawable.f28590v);
+                drawableW = D5.a.W(R.drawable.v);
                 break;
             default:
-                drawableP = null;
+                drawableW = null;
                 break;
         }
-        if (drawableP != null) {
-            setIconDrawable(drawableP);
-        } else if (o.v0(str2)) {
+        if (drawableW != null) {
+            setIconDrawable(drawableW);
+        } else if (n.M0(str2)) {
             setKeyTitle(str);
         } else {
             setKeyTitle(str2);

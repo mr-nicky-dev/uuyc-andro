@@ -1,84 +1,49 @@
 package p206o3;
 
-import android.database.sqlite.SQLiteStatement;
-import io.sentry.A1;
-import io.sentry.E2;
-import io.sentry.InterfaceC2066g0;
-import p192n3.g;
+import Qe.k;
+import android.database.sqlite.SQLiteProgram;
+import p194n3.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class j extends i implements g {
+public class j implements e {
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final SQLiteStatement f42755b;
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final SQLiteProgram f43153a;
 
-    public j(SQLiteStatement sQLiteStatement) {
-        super(sQLiteStatement);
-        this.f42755b = sQLiteStatement;
+    public j(SQLiteProgram sQLiteProgram) {
+        k.e(sQLiteProgram, "delegate");
+        this.f43153a = sQLiteProgram;
     }
 
-    @Override // p192n3.g
-    public final long i0() {
-        SQLiteStatement sQLiteStatement = this.f42755b;
-        String string = sQLiteStatement.toString();
-        String strSubstring = string.substring(string.indexOf(58) + 2);
-        InterfaceC2066g0 interfaceC2066g0F = A1.f();
-        InterfaceC2066g0 interfaceC2066g0W = interfaceC2066g0F != null ? interfaceC2066g0F.w("db.sql.query", strSubstring) : null;
-        try {
-            try {
-                long jExecuteInsert = sQLiteStatement.executeInsert();
-                if (interfaceC2066g0W != null) {
-                    interfaceC2066g0W.a(E2.OK);
-                }
-                if (interfaceC2066g0W != null) {
-                    interfaceC2066g0W.g();
-                }
-                return jExecuteInsert;
-            } catch (Exception e5) {
-                if (interfaceC2066g0W != null) {
-                    interfaceC2066g0W.a(E2.INTERNAL_ERROR);
-                    interfaceC2066g0W.n(e5);
-                }
-                throw e5;
-            }
-        } catch (Throwable th) {
-            if (interfaceC2066g0W != null) {
-                interfaceC2066g0W.g();
-            }
-            throw th;
-        }
+    @Override // p194n3.e
+    public final void E(int i7, byte[] bArr) {
+        this.f43153a.bindBlob(i7, bArr);
     }
 
-    @Override // p192n3.g
-    public final int t() {
-        SQLiteStatement sQLiteStatement = this.f42755b;
-        String string = sQLiteStatement.toString();
-        String strSubstring = string.substring(string.indexOf(58) + 2);
-        InterfaceC2066g0 interfaceC2066g0F = A1.f();
-        InterfaceC2066g0 interfaceC2066g0W = interfaceC2066g0F != null ? interfaceC2066g0F.w("db.sql.query", strSubstring) : null;
-        try {
-            try {
-                int iExecuteUpdateDelete = sQLiteStatement.executeUpdateDelete();
-                if (interfaceC2066g0W != null) {
-                    interfaceC2066g0W.a(E2.OK);
-                }
-                if (interfaceC2066g0W != null) {
-                    interfaceC2066g0W.g();
-                }
-                return iExecuteUpdateDelete;
-            } catch (Exception e5) {
-                if (interfaceC2066g0W != null) {
-                    interfaceC2066g0W.a(E2.INTERNAL_ERROR);
-                    interfaceC2066g0W.n(e5);
-                }
-                throw e5;
-            }
-        } catch (Throwable th) {
-            if (interfaceC2066g0W != null) {
-                interfaceC2066g0W.g();
-            }
-            throw th;
-        }
+    @Override // p194n3.e
+    public final void Q(double d9, int i7) {
+        this.f43153a.bindDouble(i7, d9);
+    }
+
+    @Override // p194n3.e
+    public final void R(int i7) {
+        this.f43153a.bindNull(i7);
+    }
+
+    @Override // p194n3.e
+    public final void b(int i7, String str) {
+        k.e(str, "value");
+        this.f43153a.bindString(i7, str);
+    }
+
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+        this.f43153a.close();
+    }
+
+    @Override // p194n3.e
+    public final void z(int i7, long j) {
+        this.f43153a.bindLong(i7, j);
     }
 }

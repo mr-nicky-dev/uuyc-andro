@@ -1,10 +1,10 @@
 .class public abstract Lcom/remote/widget/dialog/AnimationDialog;
 .super Lcom/remote/widget/dialog/BaseDialog;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final u:Z
+.field public final v:Z
 
 
 # direct methods
@@ -20,7 +20,7 @@
     const/4 v0, 0x1
 
     .line 5
-    iput-boolean v0, p0, Lcom/remote/widget/dialog/AnimationDialog;->u:Z
+    iput-boolean v0, p0, Lcom/remote/widget/dialog/AnimationDialog;->v:Z
 
     .line 6
     .line 7
@@ -31,7 +31,7 @@
     .locals 0
 
     .line 1
-    invoke-super {p0}, Lcom/remote/widget/dialog/BaseDialog;->i()V
+    invoke-super {p0}, Lcom/remote/widget/dialog/BaseDialog;->h()V
 
     .line 2
     .line 3
@@ -80,11 +80,11 @@
     return-void
 .end method
 
-.method public C(Landroid/view/View;LVf/f;)V
+.method public C(Landroid/view/View;LW9/r;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p2}, LVf/f;->invoke()Ljava/lang/Object;
+    invoke-virtual {p2}, LW9/r;->invoke()Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -92,7 +92,7 @@
     return-void
 .end method
 
-.method public final i()V
+.method public final h()V
     .locals 3
 
     .line 1
@@ -136,7 +136,7 @@
 
     .line 18
     .line 19
-    invoke-super {p0}, Lcom/remote/widget/dialog/BaseDialog;->i()V
+    invoke-super {p0}, Lcom/remote/widget/dialog/BaseDialog;->h()V
 
     .line 20
     .line 21
@@ -145,19 +145,19 @@
 
     .line 23
     :cond_1
-    new-instance v1, LVf/f;
+    new-instance v1, LW9/r;
 
     .line 24
     .line 25
-    const/4 v2, 0x1
+    const/4 v2, 0x6
 
     .line 26
-    invoke-direct {v1, v2, p0}, LVf/f;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p0}, LW9/r;-><init>(ILjava/lang/Object;)V
 
     .line 27
     .line 28
     .line 29
-    invoke-virtual {p0, v0, v1}, Lcom/remote/widget/dialog/AnimationDialog;->C(Landroid/view/View;LVf/f;)V
+    invoke-virtual {p0, v0, v1}, Lcom/remote/widget/dialog/AnimationDialog;->C(Landroid/view/View;LW9/r;)V
 
     .line 30
     .line 31
@@ -173,7 +173,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -183,7 +183,7 @@
     .line 7
     .line 8
     .line 9
-    iget-boolean p1, p0, Lcom/remote/widget/dialog/AnimationDialog;->u:Z
+    iget-boolean p1, p0, Lcom/remote/widget/dialog/AnimationDialog;->v:Z
 
     .line 10
     .line 11

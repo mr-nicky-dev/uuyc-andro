@@ -1,6 +1,6 @@
 .class public final LE0/b;
 .super Landroidx/compose/material/ripple/RippleNode;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LE0/g;
@@ -25,16 +25,16 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0}, LE0/b;->M()V
+    invoke-virtual {p0}, LE0/b;->O()V
 
     .line 6
     .line 7
     .line 8
-    iget-object v1, v0, Landroidx/compose/material/ripple/RippleContainer;->d:LU3/c;
+    iget-object v1, v0, Landroidx/compose/material/ripple/RippleContainer;->d:LI7/g;
 
     .line 9
     .line 10
-    iget-object v2, v1, LU3/c;->b:Ljava/lang/Object;
+    iget-object v2, v1, LI7/g;->b:Ljava/lang/Object;
 
     .line 11
     .line 12
@@ -63,7 +63,7 @@
     .line 23
     .line 24
     .line 25
-    iget-object v3, v1, LU3/c;->b:Ljava/lang/Object;
+    iget-object v3, v1, LI7/g;->b:Ljava/lang/Object;
 
     .line 26
     .line 27
@@ -87,7 +87,7 @@
 
     .line 36
     .line 37
-    iget-object v1, v1, LU3/c;->c:Ljava/lang/Object;
+    iget-object v1, v1, LI7/g;->c:Ljava/lang/Object;
 
     .line 38
     .line 39
@@ -126,7 +126,7 @@
     return-void
 .end method
 
-.method public final M()V
+.method public final O()V
     .locals 1
 
     .line 1

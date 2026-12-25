@@ -6,39 +6,39 @@ import android.graphics.Rect;
 import android.graphics.drawable.ColorDrawable;
 import android.graphics.drawable.RippleDrawable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class l extends RippleDrawable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final boolean f4962a;
+    public final boolean f4905a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public r f4963b;
+    public r f4906b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Integer f4964c;
+    public Integer f4907c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public boolean f4965d;
+    public boolean f4908d;
 
     public l(boolean z) {
         super(ColorStateList.valueOf(-16777216), null, z ? new ColorDrawable(-1) : null);
-        this.f4962a = z;
+        this.f4905a = z;
     }
 
     @Override // android.graphics.drawable.RippleDrawable, android.graphics.drawable.Drawable
     public final Rect getDirtyBounds() {
-        if (!this.f4962a) {
-            this.f4965d = true;
+        if (!this.f4905a) {
+            this.f4908d = true;
         }
         Rect dirtyBounds = super.getDirtyBounds();
-        this.f4965d = false;
+        this.f4908d = false;
         return dirtyBounds;
     }
 
     @Override // android.graphics.drawable.RippleDrawable, android.graphics.drawable.LayerDrawable, android.graphics.drawable.Drawable
     public final boolean isProjected() {
-        return this.f4965d;
+        return this.f4908d;
     }
 }

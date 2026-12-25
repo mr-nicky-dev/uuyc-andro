@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;
 .super Lcom/remote/widget/floatwindow/FullScreenFloatingView;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,11 +8,11 @@
 
 
 # instance fields
-.field public a:LNe/a;
+.field public a:LPe/a;
 
-.field public b:LNe/a;
+.field public b:LPe/a;
 
-.field public c:LNe/a;
+.field public c:LPe/a;
 
 .field public final d:LO8/M;
 
@@ -63,7 +63,7 @@
     .line 20
     .line 21
     .line 22
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 23
     .line 24
@@ -88,7 +88,7 @@
     .line 33
     .line 34
     .line 35
-    invoke-static {p1, v2}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v2}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 36
     .line 37
@@ -113,7 +113,7 @@
     .line 46
     .line 47
     .line 48
-    invoke-static {p1, v3}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v3}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 49
     .line 50
@@ -134,7 +134,7 @@
     .line 57
     .line 58
     .line 59
-    invoke-static {p1, v3}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v3}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 60
     .line 61
@@ -155,7 +155,7 @@
     .line 68
     .line 69
     .line 70
-    invoke-static {p1, v3}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v3}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 71
     .line 72
@@ -220,14 +220,14 @@
 
     .line 104
     .line 105
-    new-instance v2, Ly9/b;
+    new-instance v2, Lz9/b;
 
     .line 106
     .line 107
     const/4 v3, 0x0
 
     .line 108
-    invoke-direct {v2, p0, v3}, Ly9/b;-><init>(Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;I)V
+    invoke-direct {v2, p0, v3}, Lz9/b;-><init>(Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;I)V
 
     .line 109
     .line 110
@@ -269,14 +269,14 @@
 
     .line 131
     .line 132
-    new-instance v0, Ly9/b;
+    new-instance v0, Lz9/b;
 
     .line 133
     .line 134
     const/4 v2, 0x1
 
     .line 135
-    invoke-direct {v0, p0, v2}, Ly9/b;-><init>(Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;I)V
+    invoke-direct {v0, p0, v2}, Lz9/b;-><init>(Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;I)V
 
     .line 136
     .line 137
@@ -306,7 +306,7 @@
 
     .line 150
     .line 151
-    invoke-static {p1, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 152
     .line 153
@@ -331,14 +331,14 @@
     .line 161
     .line 162
     .line 163
-    new-instance p1, Ly9/b;
+    new-instance p1, Lz9/b;
 
     .line 164
     .line 165
     const/4 v0, 0x2
 
     .line 166
-    invoke-direct {p1, p0, v0}, Ly9/b;-><init>(Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;I)V
+    invoke-direct {p1, p0, v0}, Lz9/b;-><init>(Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;I)V
 
     .line 167
     .line 168
@@ -446,7 +446,7 @@
 
     .line 13
     .line 14
-    invoke-static {v0, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -470,7 +470,7 @@
 
     .line 25
     .line 26
-    invoke-static {p1}, Lm5/e;->E(I)I
+    invoke-static {p1}, LD5/a;->D(I)I
 
     .line 27
     .line 28
@@ -495,7 +495,7 @@
 
     .line 38
     .line 39
-    invoke-static {v2}, Lm5/e;->E(I)I
+    invoke-static {v2}, LD5/a;->D(I)I
 
     .line 40
     .line 41
@@ -523,7 +523,7 @@
     const/4 v4, 0x0
 
     .line 51
-    invoke-static/range {v1 .. v6}, Lba/n;->G(Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;I)V
+    invoke-static/range {v1 .. v6}, Lda/o;->G(Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;I)V
 
     .line 52
     .line 53
@@ -532,7 +532,7 @@
 
     .line 55
     :cond_0
-    sget-object p1, Lha/s;->a:Lye/p;
+    sget-object p1, Lja/q;->a:LAe/q;
 
     .line 56
     .line 57
@@ -548,7 +548,7 @@
 
     .line 62
     .line 63
-    invoke-static {p1, v4}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 64
     .line 65
@@ -628,7 +628,7 @@
 
     .line 100
     .line 101
-    invoke-static {v2}, Lm5/e;->E(I)I
+    invoke-static {v2}, LD5/a;->D(I)I
 
     .line 102
     .line 103
@@ -659,7 +659,7 @@
     const/4 v4, 0x0
 
     .line 114
-    invoke-static/range {v1 .. v6}, Lba/n;->G(Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;I)V
+    invoke-static/range {v1 .. v6}, Lda/o;->G(Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;I)V
 
     .line 115
     .line 116
@@ -681,7 +681,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -716,7 +716,7 @@
 
     .line 19
     .line 20
-    iget-object p1, p0, Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;->a:LNe/a;
+    iget-object p1, p0, Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;->a:LPe/a;
 
     .line 21
     .line 22
@@ -724,7 +724,7 @@
 
     .line 23
     .line 24
-    invoke-interface {p1}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -756,51 +756,51 @@
     return v0
 .end method
 
-.method public final getOnDismissRequest()LNe/a;
+.method public final getOnDismissRequest()LPe/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/a;"
+            "LPe/a;"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;->a:LNe/a;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;->a:LPe/a;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final getOnExitClick()LNe/a;
+.method public final getOnExitClick()LPe/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/a;"
+            "LPe/a;"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;->b:LNe/a;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;->b:LPe/a;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final getOnOpenAppClick()LNe/a;
+.method public final getOnOpenAppClick()LPe/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/a;"
+            "LPe/a;"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;->c:LNe/a;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;->c:LPe/a;
 
     .line 2
     .line 3
@@ -815,7 +815,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -855,54 +855,54 @@
     return-void
 .end method
 
-.method public final setOnDismissRequest(LNe/a;)V
+.method public final setOnDismissRequest(LPe/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/a;",
+            "LPe/a;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;->a:LNe/a;
+    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;->a:LPe/a;
 
     .line 2
     .line 3
     return-void
 .end method
 
-.method public final setOnExitClick(LNe/a;)V
+.method public final setOnExitClick(LPe/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/a;",
+            "LPe/a;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;->b:LNe/a;
+    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;->b:LPe/a;
 
     .line 2
     .line 3
     return-void
 .end method
 
-.method public final setOnOpenAppClick(LNe/a;)V
+.method public final setOnOpenAppClick(LPe/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/a;",
+            "LPe/a;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;->c:LNe/a;
+    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ControlledFloatingOptionView;->c:LPe/a;
 
     .line 2
     .line 3

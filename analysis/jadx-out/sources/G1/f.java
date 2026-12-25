@@ -1,53 +1,53 @@
 package G1;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class f implements g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f6230a;
+    public final int f6829a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f6231b;
+    public final int f6830b;
 
-    public f(int i10, int i11) {
-        this.f6230a = i10;
-        this.f6231b = i11;
-        if (i10 >= 0 && i11 >= 0) {
+    public f(int i7, int i10) {
+        this.f6829a = i7;
+        this.f6830b = i10;
+        if (i7 >= 0 && i10 >= 0) {
             return;
         }
-        H1.a.a("Expected lengthBeforeCursor and lengthAfterCursor to be non-negative, were " + i10 + " and " + i11 + " respectively.");
+        H1.a.a("Expected lengthBeforeCursor and lengthAfterCursor to be non-negative, were " + i7 + " and " + i10 + " respectively.");
     }
 
     @Override // G1.g
     public final void a(h hVar) {
-        int i10 = 0;
-        for (int i11 = 0; i11 < this.f6230a; i11++) {
-            int i12 = i10 + 1;
-            int i13 = hVar.f6233b;
-            if (i13 <= i12) {
-                i10 = i13;
+        int i7 = 0;
+        for (int i10 = 0; i10 < this.f6829a; i10++) {
+            int i11 = i7 + 1;
+            int i12 = hVar.f6832b;
+            if (i12 <= i11) {
+                i7 = i12;
                 break;
             }
-            i10 = (Character.isHighSurrogate(hVar.b((i13 - i12) + (-1))) && Character.isLowSurrogate(hVar.b(hVar.f6233b - i12))) ? i10 + 2 : i12;
+            i7 = (Character.isHighSurrogate(hVar.b((i12 - i11) + (-1))) && Character.isLowSurrogate(hVar.b(hVar.f6832b - i11))) ? i7 + 2 : i11;
         }
         int iB = 0;
-        for (int i14 = 0; i14 < this.f6231b; i14++) {
-            int i15 = iB + 1;
-            int i16 = hVar.f6234c;
-            D1.e eVar = hVar.f6232a;
-            if (i16 + i15 >= eVar.b()) {
-                iB = eVar.b() - hVar.f6234c;
+        for (int i13 = 0; i13 < this.f6830b; i13++) {
+            int i14 = iB + 1;
+            int i15 = hVar.f6833c;
+            D1.e eVar = hVar.f6831a;
+            if (i15 + i14 >= eVar.b()) {
+                iB = eVar.b() - hVar.f6833c;
                 break;
             }
-            iB = (Character.isHighSurrogate(hVar.b((hVar.f6234c + i15) + (-1))) && Character.isLowSurrogate(hVar.b(hVar.f6234c + i15))) ? iB + 2 : i15;
+            iB = (Character.isHighSurrogate(hVar.b((hVar.f6833c + i14) + (-1))) && Character.isLowSurrogate(hVar.b(hVar.f6833c + i14))) ? iB + 2 : i14;
         }
-        int i17 = hVar.f6234c;
-        hVar.a(i17, iB + i17);
-        int i18 = hVar.f6233b;
-        hVar.a(i18 - i10, i18);
+        int i16 = hVar.f6833c;
+        hVar.a(i16, iB + i16);
+        int i17 = hVar.f6832b;
+        hVar.a(i17 - i7, i17);
     }
 
     public final boolean equals(Object obj) {
@@ -58,17 +58,17 @@ public final class f implements g {
             return false;
         }
         f fVar = (f) obj;
-        return this.f6230a == fVar.f6230a && this.f6231b == fVar.f6231b;
+        return this.f6829a == fVar.f6829a && this.f6830b == fVar.f6830b;
     }
 
     public final int hashCode() {
-        return (this.f6230a * 31) + this.f6231b;
+        return (this.f6829a * 31) + this.f6830b;
     }
 
     public final String toString() {
         StringBuilder sb2 = new StringBuilder("DeleteSurroundingTextInCodePointsCommand(lengthBeforeCursor=");
-        sb2.append(this.f6230a);
+        sb2.append(this.f6829a);
         sb2.append(", lengthAfterCursor=");
-        return AbstractC0978a.n(sb2, this.f6231b, ')');
+        return AbstractC0945a.n(sb2, this.f6830b, ')');
     }
 }

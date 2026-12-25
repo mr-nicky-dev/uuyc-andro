@@ -1,6 +1,6 @@
 .class public Lcom/netease/ntunisdk/base/SdkDownload;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -816,7 +816,7 @@
     .line 268
     .line 269
     .line 270
-    invoke-static {}, LI7/g;->v()LI7/g;
+    invoke-static {}, LI7/g;->o()LI7/g;
 
     .line 271
     .line 272
@@ -832,7 +832,7 @@
 
     .line 277
     .line 278
-    invoke-virtual {p1, v0, v4, v1}, LI7/g;->m(Landroid/content/Context;Lorg/json/JSONObject;LN7/a;)V
+    invoke-virtual {p1, v0, v4, v1}, LI7/g;->h(Landroid/content/Context;Lorg/json/JSONObject;LN7/a;)V
 
     .line 279
     .line 280
@@ -857,7 +857,7 @@
 
     .line 289
     .line 290
-    invoke-static {}, LI7/g;->H()V
+    invoke-static {}, LI7/g;->x()V
 
     .line 291
     .line 292
@@ -983,7 +983,7 @@
 
     .line 351
     .line 352
-    invoke-static {v2, v1}, LI7/g;->p(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-static {v2, v1}, LI7/g;->i(Landroid/content/Context;Ljava/lang/String;)V
 
     .line 353
     .line 354
@@ -1006,7 +1006,7 @@
     .line 361
     .line 362
     .line 363
-    invoke-static {}, LI7/g;->v()LI7/g;
+    invoke-static {}, LI7/g;->o()LI7/g;
 
     .line 364
     .line 365
@@ -1022,7 +1022,7 @@
 
     .line 370
     .line 371
-    invoke-virtual {p1, v0, v4, v1}, LI7/g;->s(Landroid/content/Context;Lorg/json/JSONObject;LN7/a;)V
+    invoke-virtual {p1, v0, v4, v1}, LI7/g;->k(Landroid/content/Context;Lorg/json/JSONObject;LN7/a;)V
 
     .line 372
     .line 373

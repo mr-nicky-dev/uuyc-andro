@@ -7,14 +7,14 @@ import java.util.Map;
 import java.util.concurrent.ScheduledFuture;
 import java.util.concurrent.ScheduledThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ag {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile ag f31005a;
+    private static volatile ag f30222a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private SharedPreferences f84a;
@@ -28,67 +28,67 @@ public class ag {
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Object f85a = new Object();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class a implements Runnable {
         /* JADX INFO: renamed from: a */
-        public abstract String mo298a();
+        public abstract String mo297a();
     }
 
     private ag(Context context) {
         this.f84a = context.getSharedPreferences("mipush_extra", 0);
     }
 
-    public boolean b(a aVar, int i10) {
+    public boolean b(a aVar, int i7) {
         if (aVar == null || a(aVar) != null) {
             return false;
         }
-        ScheduledFuture<?> scheduledFutureSchedule = this.f87a.schedule(new ai(this, aVar), i10, TimeUnit.SECONDS);
+        ScheduledFuture<?> scheduledFutureSchedule = this.f87a.schedule(new ai(this, aVar), i7, TimeUnit.SECONDS);
         synchronized (this.f85a) {
-            this.f86a.put(aVar.mo298a(), scheduledFutureSchedule);
+            this.f86a.put(aVar.mo297a(), scheduledFutureSchedule);
         }
         return true;
     }
 
     public static ag a(Context context) {
-        if (f31005a == null) {
+        if (f30222a == null) {
             synchronized (ag.class) {
                 try {
-                    if (f31005a == null) {
-                        f31005a = new ag(context);
+                    if (f30222a == null) {
+                        f30222a = new ag(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f31005a;
+        return f30222a;
     }
 
-    public boolean a(a aVar, int i10) {
-        return a(aVar, i10, 0);
+    public boolean a(a aVar, int i7) {
+        return a(aVar, i7, 0);
     }
 
-    public boolean a(a aVar, int i10, int i11) {
-        return a(aVar, i10, i11, false);
+    public boolean a(a aVar, int i7, int i10) {
+        return a(aVar, i7, i10, false);
     }
 
-    public boolean a(a aVar, int i10, int i11, boolean z) {
+    public boolean a(a aVar, int i7, int i10, boolean z) {
         if (aVar == null || a(aVar) != null) {
             return false;
         }
-        String strA = a(aVar.mo298a());
+        String strA = a(aVar.mo297a());
         ah ahVar = new ah(this, aVar, z, strA);
         if (!z) {
             long jAbs = Math.abs(System.currentTimeMillis() - this.f84a.getLong(strA, 0L)) / 1000;
-            if (jAbs < i10 - i11) {
-                i11 = (int) (((long) i10) - jAbs);
+            if (jAbs < i7 - i10) {
+                i10 = (int) (((long) i7) - jAbs);
             }
         }
         try {
-            ScheduledFuture<?> scheduledFutureScheduleAtFixedRate = this.f87a.scheduleAtFixedRate(ahVar, i11, i10, TimeUnit.SECONDS);
+            ScheduledFuture<?> scheduledFutureScheduleAtFixedRate = this.f87a.scheduleAtFixedRate(ahVar, i10, i7, TimeUnit.SECONDS);
             synchronized (this.f85a) {
                 try {
-                    this.f86a.put(aVar.mo298a(), scheduledFutureScheduleAtFixedRate);
+                    this.f86a.put(aVar.mo297a(), scheduledFutureScheduleAtFixedRate);
                 } catch (Throwable th) {
                     throw th;
                 }
@@ -104,24 +104,20 @@ public class ag {
         a(runnable, 0);
     }
 
-    public void a(Runnable runnable, int i10) {
-        this.f87a.schedule(runnable, i10, TimeUnit.SECONDS);
-    }
-
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class b implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        a f31006a;
+        a f30223a;
 
         public b(a aVar) {
-            this.f31006a = aVar;
+            this.f30223a = aVar;
         }
 
         @Override // java.lang.Runnable
         public void run() {
             a();
-            this.f31006a.run();
+            this.f30223a.run();
             b();
         }
 
@@ -132,21 +128,25 @@ public class ag {
         }
     }
 
+    public void a(Runnable runnable, int i7) {
+        this.f87a.schedule(runnable, i7, TimeUnit.SECONDS);
+    }
+
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m245a(a aVar) {
+    public boolean m244a(a aVar) {
         return b(aVar, 0);
     }
 
     private ScheduledFuture a(a aVar) {
         ScheduledFuture scheduledFuture;
         synchronized (this.f85a) {
-            scheduledFuture = this.f86a.get(aVar.mo298a());
+            scheduledFuture = this.f86a.get(aVar.mo297a());
         }
         return scheduledFuture;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m246a(String str) {
+    public boolean m245a(String str) {
         synchronized (this.f85a) {
             try {
                 ScheduledFuture scheduledFuture = this.f86a.get(str);
@@ -162,6 +162,6 @@ public class ag {
     }
 
     private static String a(String str) {
-        return AbstractC2594p.d("last_job_time", str);
+        return AbstractC2552p.d("last_job_time", str);
     }
 }

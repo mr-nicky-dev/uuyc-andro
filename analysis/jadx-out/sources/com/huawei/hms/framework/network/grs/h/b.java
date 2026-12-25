@@ -8,15 +8,15 @@ import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f25934a = "b";
+    private static final String f25166a = "b";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final Pattern f25935b = Pattern.compile("[0-9]*[a-z|A-Z]*[一-龥]*");
+    private static final Pattern f25167b = Pattern.compile("[0-9]*[a-z|A-Z]*[一-龥]*");
 
     public static String a(String str) {
         return a(str, "SHA-256");
@@ -26,18 +26,18 @@ public class b {
         if (TextUtils.isEmpty(str)) {
             return str;
         }
-        int i10 = 1;
+        int i7 = 1;
         if (str.length() == 1) {
             return "*";
         }
         StringBuffer stringBuffer = new StringBuffer();
-        for (int i11 = 0; i11 < str.length(); i11++) {
-            String str2 = str.charAt(i11) + "";
-            if (f25935b.matcher(str2).matches()) {
-                if (i10 % 2 == 0) {
+        for (int i10 = 0; i10 < str.length(); i10++) {
+            String str2 = str.charAt(i10) + "";
+            if (f25167b.matcher(str2).matches()) {
+                if (i7 % 2 == 0) {
                     str2 = "*";
                 }
-                i10++;
+                i7++;
             }
             stringBuffer.append(str2);
         }
@@ -51,13 +51,13 @@ public class b {
             try {
                 return a(MessageDigest.getInstance(str2).digest(str.getBytes(Base64Coder.CHARSET_UTF8)));
             } catch (NoSuchAlgorithmException unused) {
-                str3 = f25934a;
+                str3 = f25166a;
                 str4 = "encrypt NoSuchAlgorithmException";
                 Logger.w(str3, str4);
                 return null;
             }
         } catch (UnsupportedEncodingException unused2) {
-            str3 = f25934a;
+            str3 = f25166a;
             str4 = "encrypt UnsupportedEncodingException";
         }
     }

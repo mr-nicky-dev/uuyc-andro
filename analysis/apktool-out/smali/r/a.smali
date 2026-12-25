@@ -1,6 +1,6 @@
 .class public final Lr/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroidx/lifecycle/G;
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final d(Ljava/lang/Object;)V
+.method public final f(Ljava/lang/Object;)V
     .locals 3
 
     .line 1
@@ -71,12 +71,12 @@
 
     .line 16
     .line 17
-    invoke-virtual {v0, p1}, Landroidx/biometric/BiometricFragment;->h(I)V
+    invoke-virtual {v0, p1}, Landroidx/biometric/BiometricFragment;->g(I)V
 
     .line 18
     .line 19
     .line 20
-    invoke-virtual {v0}, Landroidx/biometric/BiometricFragment;->i()V
+    invoke-virtual {v0}, Landroidx/biometric/BiometricFragment;->h()V
 
     .line 21
     .line 22
@@ -193,12 +193,12 @@
 
     .line 78
     .line 79
-    invoke-virtual {v1, v0, p1}, Landroidx/biometric/BiometricFragment;->l(ILjava/lang/CharSequence;)V
+    invoke-virtual {v1, v0, p1}, Landroidx/biometric/BiometricFragment;->k(ILjava/lang/CharSequence;)V
 
     .line 80
     .line 81
     .line 82
-    invoke-virtual {v1}, Landroidx/biometric/BiometricFragment;->i()V
+    invoke-virtual {v1}, Landroidx/biometric/BiometricFragment;->h()V
 
     .line 83
     .line 84
@@ -206,7 +206,7 @@
     const/4 p1, 0x2
 
     .line 86
-    invoke-virtual {v1, p1}, Landroidx/biometric/BiometricFragment;->h(I)V
+    invoke-virtual {v1, p1}, Landroidx/biometric/BiometricFragment;->g(I)V
 
     .line 87
     .line 88
@@ -275,7 +275,7 @@
 
     .line 119
     .line 120
-    invoke-virtual {p1}, Landroidx/biometric/BiometricFragment;->k()Z
+    invoke-virtual {p1}, Landroidx/biometric/BiometricFragment;->j()Z
 
     .line 121
     .line 122
@@ -422,7 +422,7 @@
 
     .line 192
     .line 193
-    invoke-virtual {v0}, Landroidx/biometric/BiometricFragment;->k()Z
+    invoke-virtual {v0}, Landroidx/biometric/BiometricFragment;->j()Z
 
     .line 194
     .line 195

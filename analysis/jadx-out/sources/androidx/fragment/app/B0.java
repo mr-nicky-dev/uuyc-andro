@@ -1,20 +1,20 @@
 package androidx.fragment.app;
 
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract /* synthetic */ class B0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final /* synthetic */ int[] f18901a;
+    public static final /* synthetic */ int[] f19441a;
 
     static {
-        int[] iArr = new int[AbstractC2594p.o(3).length];
+        int[] iArr = new int[AbstractC2552p.o(3).length];
         try {
             iArr[0] = 1;
         } catch (NoSuchFieldError unused) {
         }
-        f18901a = iArr;
+        f19441a = iArr;
     }
 }

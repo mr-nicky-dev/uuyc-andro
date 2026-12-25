@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Blink" parent="@style/Theme.Basic">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:useLocalePreferredLineHeightForMinimum">false</item>
+        <item name="selectableItemBackground">@drawable/b3</item>
+    </style>
+</resources>

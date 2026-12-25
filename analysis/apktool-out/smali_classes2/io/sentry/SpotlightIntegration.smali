@@ -1,6 +1,6 @@
 .class public final Lio/sentry/SpotlightIntegration;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/o0;
@@ -273,7 +273,7 @@
     return-void
 .end method
 
-.method public final j(Lio/sentry/o2;)V
+.method public final i(Lio/sentry/o2;)V
     .locals 3
 
     .line 1
@@ -320,7 +320,7 @@
 
     .line 21
     .line 22
-    new-instance v0, Lio/sentry/internal/debugmeta/c;
+    new-instance v0, Lc5/a;
 
     .line 23
     .line 24
@@ -328,7 +328,7 @@
 
     .line 25
     .line 26
-    invoke-direct {v0, v2}, Lio/sentry/internal/debugmeta/c;-><init>(I)V
+    invoke-direct {v0, v2}, Lc5/a;-><init>(I)V
 
     .line 27
     .line 28
@@ -358,7 +358,7 @@
 
     .line 41
     .line 42
-    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 43
     .line 44
@@ -367,7 +367,7 @@
 
     .line 46
     .line 47
-    invoke-static {p1}, LZ4/a;->p(Ljava/lang/String;)V
+    invoke-static {p1}, Lfb/a;->e(Ljava/lang/String;)V
 
     .line 48
     .line 49
@@ -392,7 +392,7 @@
 
     .line 58
     .line 59
-    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 60
     .line 61

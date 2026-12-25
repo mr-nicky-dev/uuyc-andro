@@ -1,6 +1,6 @@
 .class public final LF4/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LF4/e;
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final a()LC4/e;
+.method public final b()LC4/e;
     .locals 3
 
     .line 1
@@ -47,7 +47,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v1}, LF4/b;->a()LC4/e;
+    invoke-virtual {v1}, LF4/b;->b()LC4/e;
 
     .line 6
     .line 7
@@ -59,7 +59,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {v2}, LF4/b;->a()LC4/e;
+    invoke-virtual {v2}, LF4/b;->b()LC4/e;
 
     .line 12
     .line 13
@@ -83,7 +83,7 @@
     return-object v0
 .end method
 
-.method public final b()Ljava/util/List;
+.method public final c()Ljava/util/List;
     .locals 2
 
     .line 1
@@ -103,7 +103,7 @@
     throw v0
 .end method
 
-.method public final c()Z
+.method public final d()Z
     .locals 1
 
     .line 1
@@ -111,7 +111,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {v0}, LF4/f;->c()Z
+    invoke-virtual {v0}, LF4/f;->d()Z
 
     .line 4
     .line 5
@@ -127,7 +127,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {v0}, LF4/f;->c()Z
+    invoke-virtual {v0}, LF4/f;->d()Z
 
     .line 12
     .line 13

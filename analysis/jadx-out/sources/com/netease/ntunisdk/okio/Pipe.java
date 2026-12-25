@@ -3,7 +3,7 @@ package com.netease.ntunisdk.okio;
 import H.b;
 import java.io.IOException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Pipe {
     final long maxBufferSize;
@@ -13,7 +13,7 @@ public final class Pipe {
     private final Sink sink = new PipeSink();
     private final Source source = new PipeSource();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public final class PipeSink implements Sink {
         final Timeout timeout = new Timeout();
 
@@ -91,7 +91,7 @@ public final class Pipe {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public final class PipeSource implements Source {
         final Timeout timeout = new Timeout();
 

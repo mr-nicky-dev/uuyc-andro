@@ -9,32 +9,32 @@ import java.util.regex.Pattern;
 public class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final Pattern f26728a = Pattern.compile("([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)/([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)");
+    private static final Pattern f25957a = Pattern.compile("([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)/([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)");
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final Pattern f26729b = Pattern.compile(";\\s*(?:([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)=(?:([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)|\"([^\"]*)\"))?");
+    private static final Pattern f25958b = Pattern.compile(";\\s*(?:([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)=(?:([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)|\"([^\"]*)\"))?");
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final String f26730c;
+    private final String f25959c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final String f26731d;
+    private final String f25960d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private final String f26732e;
+    private final String f25961e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private final String f26733f;
+    private final String f25962f;
 
     private g(String str, String str2, String str3, String str4) {
-        this.f26730c = str;
-        this.f26731d = str2;
-        this.f26732e = str3;
-        this.f26733f = str4;
+        this.f25959c = str;
+        this.f25960d = str2;
+        this.f25961e = str3;
+        this.f25962f = str4;
     }
 
     public static g a(String str) {
-        Matcher matcher = f26728a.matcher(str);
+        Matcher matcher = f25957a.matcher(str);
         if (!matcher.lookingAt()) {
             return null;
         }
@@ -42,7 +42,7 @@ public class g {
         Locale locale = Locale.US;
         String lowerCase = strGroup.toLowerCase(locale);
         String lowerCase2 = matcher.group(2).toLowerCase(locale);
-        Matcher matcher2 = f26729b.matcher(str);
+        Matcher matcher2 = f25958b.matcher(str);
         String str2 = null;
         for (int iEnd = matcher.end(); iEnd < str.length(); iEnd = matcher2.end()) {
             matcher2.region(iEnd, str.length());
@@ -61,7 +61,7 @@ public class g {
     }
 
     public Charset b() {
-        String str = this.f26733f;
+        String str = this.f25962f;
         if (str != null) {
             return Charset.forName(str);
         }
@@ -69,18 +69,18 @@ public class g {
     }
 
     public boolean equals(Object obj) {
-        return (obj instanceof g) && ((g) obj).f26730c.equals(this.f26730c);
+        return (obj instanceof g) && ((g) obj).f25959c.equals(this.f25959c);
     }
 
     public int hashCode() {
-        return this.f26730c.hashCode();
+        return this.f25959c.hashCode();
     }
 
     public String toString() {
-        return this.f26730c;
+        return this.f25959c;
     }
 
     public String a() {
-        return this.f26731d;
+        return this.f25960d;
     }
 }

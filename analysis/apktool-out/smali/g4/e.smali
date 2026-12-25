@@ -1,6 +1,6 @@
 .class public final Lg4/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lg4/k;
@@ -9,9 +9,9 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final b:Lt4/p;
+.field public final b:Lt4/o;
 
-.field public final c:Lof/i;
+.field public final c:Lqf/i;
 
 .field public final d:Ljava/lang/Object;
 
@@ -19,7 +19,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroid/graphics/ImageDecoder$Source;Ljava/lang/AutoCloseable;Lt4/p;Lof/i;)V
+.method public constructor <init>(Landroid/graphics/ImageDecoder$Source;Ljava/lang/AutoCloseable;Lt4/o;Lqf/i;)V
     .locals 1
 
     const/4 v0, 0x1
@@ -36,15 +36,15 @@
     iput-object p2, p0, Lg4/e;->e:Ljava/lang/Object;
 
     .line 9
-    iput-object p3, p0, Lg4/e;->b:Lt4/p;
+    iput-object p3, p0, Lg4/e;->b:Lt4/o;
 
     .line 10
-    iput-object p4, p0, Lg4/e;->c:Lof/i;
+    iput-object p4, p0, Lg4/e;->c:Lqf/i;
 
     return-void
 .end method
 
-.method public constructor <init>(Lg4/q;Lt4/p;Lof/i;Lg4/n;)V
+.method public constructor <init>(Lg4/q;Lt4/o;Lqf/i;Lg4/n;)V
     .locals 1
 
     const/4 v0, 0x0
@@ -58,10 +58,10 @@
     iput-object p1, p0, Lg4/e;->d:Ljava/lang/Object;
 
     .line 3
-    iput-object p2, p0, Lg4/e;->b:Lt4/p;
+    iput-object p2, p0, Lg4/e;->b:Lt4/o;
 
     .line 4
-    iput-object p3, p0, Lg4/e;->c:Lof/i;
+    iput-object p3, p0, Lg4/e;->c:Lqf/i;
 
     .line 5
     iput-object p4, p0, Lg4/e;->e:Ljava/lang/Object;
@@ -71,7 +71,7 @@
 
 
 # virtual methods
-.method public final a(LCe/d;)Ljava/lang/Object;
+.method public final a(LEe/e;)Ljava/lang/Object;
     .locals 7
 
     .line 1
@@ -130,11 +130,11 @@
 
     .line 26
     .line 27
-    check-cast p1, LEe/c;
+    check-cast p1, LGe/c;
 
     .line 28
     .line 29
-    invoke-direct {v0, p0, p1}, Lg4/v;-><init>(Lg4/e;LEe/c;)V
+    invoke-direct {v0, p0, p1}, Lg4/v;-><init>(Lg4/e;LGe/c;)V
 
     .line 30
     .line 31
@@ -144,7 +144,7 @@
 
     .line 33
     .line 34
-    sget-object v1, LDe/a;->a:LDe/a;
+    sget-object v1, LFe/a;->a:LFe/a;
 
     .line 35
     .line 36
@@ -163,11 +163,11 @@
 
     .line 42
     .line 43
-    iget-object v0, v0, Lg4/v;->a:Lof/i;
+    iget-object v0, v0, Lg4/v;->a:Lqf/i;
 
     .line 44
     .line 45
-    invoke-static {p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 46
     .line 47
@@ -193,16 +193,16 @@
 
     .line 57
     :cond_2
-    invoke-static {p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 58
     .line 59
     .line 60
-    iget-object p1, p0, Lg4/e;->c:Lof/i;
+    iget-object p1, p0, Lg4/e;->c:Lqf/i;
 
     .line 61
     .line 62
-    iput-object p1, v0, Lg4/v;->a:Lof/i;
+    iput-object p1, v0, Lg4/v;->a:Lqf/i;
 
     .line 63
     .line 64
@@ -210,7 +210,7 @@
 
     .line 65
     .line 66
-    invoke-virtual {p1, v0}, Lof/h;->a(LEe/c;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Lqf/h;->a(LGe/c;)Ljava/lang/Object;
 
     .line 67
     .line 68
@@ -242,7 +242,7 @@
     .line 77
     .line 78
     :try_start_1
-    new-instance v1, LOe/r;
+    new-instance v1, LQe/r;
 
     .line 79
     .line 80
@@ -266,7 +266,7 @@
     const/4 v4, 0x0
 
     .line 90
-    invoke-direct {v3, p0, v1, v4}, Lg4/w;-><init>(Lg4/k;LOe/r;I)V
+    invoke-direct {v3, p0, v1, v4}, Lg4/w;-><init>(Lg4/k;LQe/r;I)V
 
     .line 91
     .line 92
@@ -292,7 +292,7 @@
     .line 102
     .line 103
     .line 104
-    iget-boolean v1, v1, LOe/r;->a:Z
+    iget-boolean v1, v1, LQe/r;->a:Z
 
     .line 105
     .line 106
@@ -307,14 +307,14 @@
 
     .line 110
     :try_start_2
-    invoke-static {p1, v1}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {p1, v1}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     .line 111
     .line 112
     .line 113
-    invoke-virtual {v0}, Lof/h;->c()V
+    invoke-virtual {v0}, Lqf/h;->c()V
 
     .line 114
     .line 115
@@ -348,7 +348,7 @@
 
     .line 123
     :try_start_4
-    invoke-static {p1, v1}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {p1, v1}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 124
     .line 125
@@ -359,7 +359,7 @@
 
     .line 127
     :goto_3
-    invoke-virtual {v0}, Lof/h;->c()V
+    invoke-virtual {v0}, Lqf/h;->c()V
 
     .line 128
     .line 129
@@ -414,11 +414,11 @@
 
     .line 151
     .line 152
-    check-cast p1, LEe/c;
+    check-cast p1, LGe/c;
 
     .line 153
     .line 154
-    invoke-direct {v0, p0, p1}, Lg4/d;-><init>(Lg4/e;LEe/c;)V
+    invoke-direct {v0, p0, p1}, Lg4/d;-><init>(Lg4/e;LGe/c;)V
 
     .line 155
     .line 156
@@ -428,7 +428,7 @@
 
     .line 158
     .line 159
-    sget-object v1, LDe/a;->a:LDe/a;
+    sget-object v1, LFe/a;->a:LFe/a;
 
     .line 160
     .line 161
@@ -454,12 +454,12 @@
 
     .line 170
     .line 171
-    iget-object v0, v0, Lg4/d;->a:Lof/e;
+    iget-object v0, v0, Lg4/d;->a:Lqf/e;
 
     .line 172
     .line 173
     :try_start_5
-    invoke-static {p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_3
 
@@ -498,11 +498,11 @@
 
     .line 188
     .line 189
-    iget-object v4, v0, Lg4/d;->a:Lof/e;
+    iget-object v4, v0, Lg4/d;->a:Lqf/e;
 
     .line 190
     .line 191
-    invoke-static {p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 192
     .line 193
@@ -514,16 +514,16 @@
 
     .line 196
     :cond_7
-    invoke-static {p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 197
     .line 198
     .line 199
-    iget-object p1, p0, Lg4/e;->c:Lof/i;
+    iget-object p1, p0, Lg4/e;->c:Lqf/i;
 
     .line 200
     .line 201
-    iput-object p1, v0, Lg4/d;->a:Lof/e;
+    iput-object p1, v0, Lg4/d;->a:Lqf/e;
 
     .line 202
     .line 203
@@ -538,7 +538,7 @@
 
     .line 207
     .line 208
-    invoke-virtual {p1, v0}, Lof/h;->a(LEe/c;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Lqf/h;->a(LGe/c;)Ljava/lang/Object;
 
     .line 209
     .line 210
@@ -556,20 +556,20 @@
     :cond_8
     :goto_5
     :try_start_6
-    new-instance v4, LVf/f;
+    new-instance v4, LW9/r;
 
     .line 216
     .line 217
-    const/16 v5, 0x1c
+    const/16 v5, 0x1b
 
     .line 218
     .line 219
-    invoke-direct {v4, v5, p0}, LVf/f;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v4, v5, p0}, LW9/r;-><init>(ILjava/lang/Object;)V
 
     .line 220
     .line 221
     .line 222
-    iput-object p1, v0, Lg4/d;->a:Lof/e;
+    iput-object p1, v0, Lg4/d;->a:Lqf/e;
 
     .line 223
     .line 224
@@ -581,7 +581,7 @@
 
     .line 227
     .line 228
-    invoke-static {v4, v0}, Lef/D;->L(LNe/a;LEe/c;)Ljava/lang/Object;
+    invoke-static {v4, v0}, Lgf/D;->L(LPe/a;LGe/c;)Ljava/lang/Object;
 
     .line 229
     .line 230
@@ -619,11 +619,11 @@
 
     .line 240
     .line 241
-    check-cast v0, Lof/h;
+    check-cast v0, Lqf/h;
 
     .line 242
     .line 243
-    invoke-virtual {v0}, Lof/h;->c()V
+    invoke-virtual {v0}, Lqf/h;->c()V
 
     .line 244
     .line 245
@@ -646,11 +646,11 @@
 
     .line 251
     :goto_8
-    check-cast v0, Lof/h;
+    check-cast v0, Lqf/h;
 
     .line 252
     .line 253
-    invoke-virtual {v0}, Lof/h;->c()V
+    invoke-virtual {v0}, Lqf/h;->c()V
 
     .line 254
     .line 255

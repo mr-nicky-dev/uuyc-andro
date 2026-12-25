@@ -33,8 +33,8 @@ public final class Headers {
 
         public Builder addAll(Headers headers) {
             int size = headers.size();
-            for (int i10 = 0; i10 < size; i10++) {
-                addLenient(headers.name(i10), headers.value(i10));
+            for (int i7 = 0; i7 < size; i7++) {
+                addLenient(headers.name(i7), headers.value(i7));
             }
             return this;
         }
@@ -66,14 +66,14 @@ public final class Headers {
         }
 
         public Builder removeAll(String str) {
-            int i10 = 0;
-            while (i10 < this.namesAndValues.size()) {
-                if (str.equalsIgnoreCase(this.namesAndValues.get(i10))) {
-                    this.namesAndValues.remove(i10);
-                    this.namesAndValues.remove(i10);
-                    i10 -= 2;
+            int i7 = 0;
+            while (i7 < this.namesAndValues.size()) {
+                if (str.equalsIgnoreCase(this.namesAndValues.get(i7))) {
+                    this.namesAndValues.remove(i7);
+                    this.namesAndValues.remove(i7);
+                    i7 -= 2;
                 }
-                i10 += 2;
+                i7 += 2;
             }
             return this;
         }
@@ -128,10 +128,10 @@ public final class Headers {
             throw new IllegalArgumentException("name is empty");
         }
         int length = str.length();
-        for (int i10 = 0; i10 < length; i10++) {
-            char cCharAt = str.charAt(i10);
+        for (int i7 = 0; i7 < length; i7++) {
+            char cCharAt = str.charAt(i7);
             if (cCharAt <= ' ' || cCharAt >= 127) {
-                throw new IllegalArgumentException(Util.format("Unexpected char %#04x at %d in header name: %s", Integer.valueOf(cCharAt), Integer.valueOf(i10), str));
+                throw new IllegalArgumentException(Util.format("Unexpected char %#04x at %d in header name: %s", Integer.valueOf(cCharAt), Integer.valueOf(i7), str));
             }
         }
     }
@@ -141,10 +141,10 @@ public final class Headers {
             throw new NullPointerException(b.h("value for name ", str2, " == null"));
         }
         int length = str.length();
-        for (int i10 = 0; i10 < length; i10++) {
-            char cCharAt = str.charAt(i10);
+        for (int i7 = 0; i7 < length; i7++) {
+            char cCharAt = str.charAt(i7);
             if ((cCharAt <= 31 && cCharAt != '\t') || cCharAt >= 127) {
-                throw new IllegalArgumentException(Util.format("Unexpected char %#04x at %d in %s value: %s", Integer.valueOf(cCharAt), Integer.valueOf(i10), str2, str));
+                throw new IllegalArgumentException(Util.format("Unexpected char %#04x at %d in %s value: %s", Integer.valueOf(cCharAt), Integer.valueOf(i7), str2, str));
             }
         }
     }
@@ -154,7 +154,7 @@ public final class Headers {
             throw new NullPointerException("headers == null");
         }
         String[] strArr = new String[map.size() * 2];
-        int i10 = 0;
+        int i7 = 0;
         for (Map.Entry<String, String> entry : map.entrySet()) {
             if (entry.getKey() == null || entry.getValue() == null) {
                 throw new IllegalArgumentException("Headers cannot be null");
@@ -163,9 +163,9 @@ public final class Headers {
             String strTrim2 = entry.getValue().trim();
             checkName(strTrim);
             checkValue(strTrim2, strTrim);
-            strArr[i10] = strTrim;
-            strArr[i10 + 1] = strTrim2;
-            i10 += 2;
+            strArr[i7] = strTrim;
+            strArr[i7 + 1] = strTrim2;
+            i7 += 2;
         }
         return new Headers(strArr);
     }
@@ -174,8 +174,8 @@ public final class Headers {
         String[] strArr = this.namesAndValues;
         long length = strArr.length * 2;
         int length2 = strArr.length;
-        for (int i10 = 0; i10 < length2; i10++) {
-            length += (long) this.namesAndValues[i10].length();
+        for (int i7 = 0; i7 < length2; i7++) {
+            length += (long) this.namesAndValues[i7].length();
         }
         return length;
     }
@@ -202,15 +202,15 @@ public final class Headers {
         return Arrays.hashCode(this.namesAndValues);
     }
 
-    public String name(int i10) {
-        return this.namesAndValues[i10 * 2];
+    public String name(int i7) {
+        return this.namesAndValues[i7 * 2];
     }
 
     public Set<String> names() {
         TreeSet treeSet = new TreeSet(String.CASE_INSENSITIVE_ORDER);
         int size = size();
-        for (int i10 = 0; i10 < size; i10++) {
-            treeSet.add(name(i10));
+        for (int i7 = 0; i7 < size; i7++) {
+            treeSet.add(name(i7));
         }
         return Collections.unmodifiableSet(treeSet);
     }
@@ -228,14 +228,14 @@ public final class Headers {
     public Map<String, List<String>> toMultimap() {
         TreeMap treeMap = new TreeMap(String.CASE_INSENSITIVE_ORDER);
         int size = size();
-        for (int i10 = 0; i10 < size; i10++) {
-            String lowerCase = name(i10).toLowerCase(Locale.US);
+        for (int i7 = 0; i7 < size; i7++) {
+            String lowerCase = name(i7).toLowerCase(Locale.US);
             List arrayList = (List) treeMap.get(lowerCase);
             if (arrayList == null) {
                 arrayList = new ArrayList(2);
                 treeMap.put(lowerCase, arrayList);
             }
-            arrayList.add(value(i10));
+            arrayList.add(value(i7));
         }
         return treeMap;
     }
@@ -243,28 +243,28 @@ public final class Headers {
     public String toString() {
         StringBuilder sb2 = new StringBuilder();
         int size = size();
-        for (int i10 = 0; i10 < size; i10++) {
-            sb2.append(name(i10));
+        for (int i7 = 0; i7 < size; i7++) {
+            sb2.append(name(i7));
             sb2.append(": ");
-            sb2.append(value(i10));
+            sb2.append(value(i7));
             sb2.append("\n");
         }
         return sb2.toString();
     }
 
-    public String value(int i10) {
-        return this.namesAndValues[(i10 * 2) + 1];
+    public String value(int i7) {
+        return this.namesAndValues[(i7 * 2) + 1];
     }
 
     public List<String> values(String str) {
         int size = size();
         ArrayList arrayList = null;
-        for (int i10 = 0; i10 < size; i10++) {
-            if (str.equalsIgnoreCase(name(i10))) {
+        for (int i7 = 0; i7 < size; i7++) {
+            if (str.equalsIgnoreCase(name(i7))) {
                 if (arrayList == null) {
                     arrayList = new ArrayList(2);
                 }
-                arrayList.add(value(i10));
+                arrayList.add(value(i7));
             }
         }
         return arrayList != null ? Collections.unmodifiableList(arrayList) : Collections.EMPTY_LIST;
@@ -291,16 +291,16 @@ public final class Headers {
             throw new IllegalArgumentException("Expected alternating header names and values");
         }
         String[] strArr2 = (String[]) strArr.clone();
-        for (int i10 = 0; i10 < strArr2.length; i10++) {
-            String str = strArr2[i10];
+        for (int i7 = 0; i7 < strArr2.length; i7++) {
+            String str = strArr2[i7];
             if (str == null) {
                 throw new IllegalArgumentException("Headers cannot be null");
             }
-            strArr2[i10] = str.trim();
+            strArr2[i7] = str.trim();
         }
-        for (int i11 = 0; i11 < strArr2.length; i11 += 2) {
-            String str2 = strArr2[i11];
-            String str3 = strArr2[i11 + 1];
+        for (int i10 = 0; i10 < strArr2.length; i10 += 2) {
+            String str2 = strArr2[i10];
+            String str3 = strArr2[i10 + 1];
             checkName(str2);
             checkValue(str3, str2);
         }

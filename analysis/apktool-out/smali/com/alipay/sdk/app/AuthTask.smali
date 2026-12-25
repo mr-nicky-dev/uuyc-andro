@@ -1,6 +1,6 @@
 .class public Lcom/alipay/sdk/app/AuthTask;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -42,7 +42,7 @@
 
     .line 5
     .line 6
-    invoke-static {}, LB5/c;->a()LB5/c;
+    invoke-static {}, LU7/e;->E()LU7/e;
 
     .line 7
     .line 8
@@ -59,7 +59,7 @@
     .line 13
     .line 14
     .line 15
-    invoke-static {}, Lq5/d;->d()Lq5/d;
+    invoke-static {}, Lq5/d;->c()Lq5/d;
 
     .line 16
     .line 17
@@ -72,7 +72,7 @@
     move-result-object v1
 
     .line 22
-    iput-object v1, v0, LB5/c;->a:Landroid/content/Context;
+    iput-object v1, v0, LU7/e;->a:Ljava/lang/Object;
 
     .line 23
     .line 24
@@ -180,7 +180,7 @@
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 12
-    sget-object p1, Lm5/b;->b:Ljava/lang/String;
+    sget-object p1, LQf/d;->b:Ljava/lang/String;
 
     .line 13
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
@@ -190,7 +190,7 @@
     if-eqz p2, :cond_0
 
     .line 14
-    invoke-static {}, Lm5/b;->c()Ljava/lang/String;
+    invoke-static {}, LQf/d;->e()Ljava/lang/String;
 
     move-result-object p1
 
@@ -205,7 +205,7 @@
     .line 15
     :catch_0
     :try_start_2
-    invoke-static {}, Lm5/b;->c()Ljava/lang/String;
+    invoke-static {}, LQf/d;->e()Ljava/lang/String;
 
     move-result-object p2
 
@@ -253,7 +253,7 @@
 
     const/4 v2, 0x1
 
-    invoke-static {p3, v1, v0, v2}, LU3/f;->o(LB5/b;Landroid/content/Context;Ljava/util/List;Z)Z
+    invoke-static {p3, v1, v0, v2}, Li1/c;->j(LB5/b;Landroid/content/Context;Ljava/util/List;Z)Z
 
     move-result v0
 
@@ -311,7 +311,7 @@
     if-eqz p1, :cond_1
 
     .line 33
-    invoke-static {}, Lm5/b;->c()Ljava/lang/String;
+    invoke-static {}, LQf/d;->e()Ljava/lang/String;
 
     move-result-object p1
 
@@ -325,7 +325,7 @@
     :goto_0
     const-string v0, "LogBindCalledH5"
 
-    invoke-static {p3, v0}, Lm5/e;->r(LB5/b;Ljava/lang/String;)V
+    invoke-static {p3, v0}, Lm5/f;->j(LB5/b;Ljava/lang/String;)V
 
     .line 35
     invoke-virtual {p0, p1, p2, p3}, Lcom/alipay/sdk/app/AuthTask;->b(Landroid/app/Activity;Ljava/lang/String;LB5/b;)Ljava/lang/String;
@@ -338,7 +338,7 @@
     :cond_3
     const-string v0, "LogCalledH5"
 
-    invoke-static {p3, v0}, Lm5/e;->r(LB5/b;Ljava/lang/String;)V
+    invoke-static {p3, v0}, Lm5/f;->j(LB5/b;Ljava/lang/String;)V
 
     .line 37
     invoke-virtual {p0, p1, p2, p3}, Lcom/alipay/sdk/app/AuthTask;->b(Landroid/app/Activity;Ljava/lang/String;LB5/b;)Ljava/lang/String;
@@ -472,7 +472,7 @@
     move-result-object p1
 
     .line 15
-    invoke-static {v0, p1}, LQe/b;->f(LB5/b;Ljava/lang/String;)Ljava/util/HashMap;
+    invoke-static {v0, p1}, Lfb/b;->h(LB5/b;Ljava/lang/String;)Ljava/util/HashMap;
 
     .line 16
     .line 17
@@ -502,12 +502,14 @@
 .end method
 
 .method public final b()LD5/f;
-    .locals 1
+    .locals 2
 
     .line 1
-    new-instance v0, Lt8/b;
+    new-instance v0, LI4/d;
 
-    invoke-direct {v0, p0}, Lt8/b;-><init>(Ljava/lang/Object;)V
+    const/4 v1, 0x6
+
+    invoke-direct {v0, v1, p0}, LI4/d;-><init>(ILjava/lang/Object;)V
 
     return-object v0
 .end method
@@ -530,14 +532,12 @@
     invoke-direct {v1, v2}, Lx5/a;-><init>(I)V
 
     .line 5
-    invoke-virtual {v1, p3, p1, p2}, LOf/l;->k(LB5/b;Landroid/content/Context;Ljava/lang/String;)LU3/l;
+    invoke-virtual {v1, p3, p1, p2}, Landroid/support/v4/media/session/f;->b(LB5/b;Landroid/content/Context;Ljava/lang/String;)Laf/h;
 
     move-result-object p1
 
     .line 6
-    iget-object p1, p1, LU3/l;->c:Ljava/lang/Object;
-
-    check-cast p1, Ljava/lang/String;
+    iget-object p1, p1, Laf/h;->c:Ljava/lang/String;
 
     .line 7
     invoke-static {p1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
@@ -572,7 +572,7 @@
 
     .line 9
     :try_start_2
-    invoke-static {p1}, LO4/c;->P(Ljava/lang/Throwable;)V
+    invoke-static {p1}, Landroidx/leanback/widget/f0;->h(Ljava/lang/Throwable;)V
 
     .line 10
     :goto_0
@@ -667,7 +667,7 @@
 
     const-string v1, "H5AuthDataAnalysisError"
 
-    invoke-static {p3, p2, v1, p1}, Lm5/e;->t(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {p3, p2, v1, p1}, Lm5/f;->l(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     goto :goto_4
 
@@ -741,7 +741,7 @@
     .line 29
     const-string p3, ""
 
-    invoke-static {p1, p2, p3}, Lm5/b;->d(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p2, p3}, LQf/d;->f(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -838,7 +838,7 @@
     .line 17
     :cond_0
     :goto_0
-    invoke-static {}, LB5/c;->a()LB5/c;
+    invoke-static {}, LU7/e;->E()LU7/e;
 
     .line 18
     .line 19
@@ -855,7 +855,7 @@
     .line 24
     .line 25
     .line 26
-    invoke-static {}, Lq5/d;->d()Lq5/d;
+    invoke-static {}, Lq5/d;->c()Lq5/d;
 
     .line 27
     .line 28
@@ -868,11 +868,11 @@
     move-result-object v3
 
     .line 33
-    iput-object v3, p3, LB5/c;->a:Landroid/content/Context;
+    iput-object v3, p3, LU7/e;->a:Ljava/lang/Object;
 
     .line 34
     .line 35
-    invoke-static {}, Lm5/b;->c()Ljava/lang/String;
+    invoke-static {}, LQf/d;->e()Ljava/lang/String;
 
     .line 36
     .line 37
@@ -952,7 +952,7 @@
 
     .line 71
     .line 72
-    invoke-static {p1, v1, v2, v0}, Lm5/e;->s(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v1, v2, v0}, Lm5/f;->k(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 73
     .line 74
@@ -970,7 +970,7 @@
 
     .line 81
     .line 82
-    invoke-static {p3, v1}, LQe/b;->e(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, v1}, Lfb/b;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 83
     .line 84
@@ -996,7 +996,7 @@
 
     .line 95
     .line 96
-    invoke-static {p3, v1}, LQe/b;->e(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, v1}, Lfb/b;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 97
     .line 98
@@ -1025,7 +1025,7 @@
 
     .line 110
     .line 111
-    invoke-static {p1, v1, v2, v0}, Lm5/e;->s(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v1, v2, v0}, Lm5/f;->k(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 112
     .line 113
@@ -1063,7 +1063,7 @@
 
     .line 126
     :try_start_3
-    invoke-static {v2}, LO4/c;->P(Ljava/lang/Throwable;)V
+    invoke-static {v2}, Landroidx/leanback/widget/f0;->h(Ljava/lang/Throwable;)V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
@@ -1109,7 +1109,7 @@
 
     .line 148
     .line 149
-    invoke-static {p1, v1, v2, v0}, Lm5/e;->s(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v1, v2, v0}, Lm5/f;->k(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 150
     .line 151
@@ -1127,7 +1127,7 @@
 
     .line 158
     .line 159
-    invoke-static {p3, v1}, LQe/b;->e(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, v1}, Lfb/b;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 160
     .line 161
@@ -1153,7 +1153,7 @@
 
     .line 172
     .line 173
-    invoke-static {p3, v1}, LQe/b;->e(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, v1}, Lfb/b;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 174
     .line 175
@@ -1182,7 +1182,7 @@
 
     .line 187
     .line 188
-    invoke-static {p1, v1, v2, v0}, Lm5/e;->s(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v1, v2, v0}, Lm5/f;->k(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 189
     .line 190
@@ -1235,7 +1235,7 @@
 
     .line 214
     .line 215
-    invoke-static {p1, v0, p2, v1}, Lm5/e;->v(LB5/b;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0, p2, v1}, Lm5/f;->p(LB5/b;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 
@@ -1288,7 +1288,7 @@
 
     .line 239
     .line 240
-    invoke-static {p1, v2, v5, v0}, Lm5/e;->s(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v2, v5, v0}, Lm5/f;->k(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 241
     .line 242
@@ -1306,7 +1306,7 @@
 
     .line 249
     .line 250
-    invoke-static {p3, v2}, LQe/b;->e(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, v2}, Lfb/b;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 251
     .line 252
@@ -1332,7 +1332,7 @@
 
     .line 263
     .line 264
-    invoke-static {p3, v2}, LQe/b;->e(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p3, v2}, Lfb/b;->g(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 265
     .line 266
@@ -1361,7 +1361,7 @@
 
     .line 278
     .line 279
-    invoke-static {p1, v0, v2, p3}, Lm5/e;->s(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0, v2, p3}, Lm5/f;->k(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 280
     .line 281
@@ -1413,7 +1413,7 @@
 
     .line 305
     .line 306
-    invoke-static {p1, p3, p2, v0}, Lm5/e;->v(LB5/b;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p3, p2, v0}, Lm5/f;->p(LB5/b;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 307
     .line 308

@@ -10,41 +10,41 @@ import com.netease.push.utils.PushConstantsImpl;
 import com.netease.push.utils.PushLog;
 import com.xiaomi.mipush.sdk.Constants;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PushClient {
     private static final String TAG = "NGPush_OPPOPushClient";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final /* synthetic */ int f27140a = 0;
+    public static final /* synthetic */ int f26369a = 0;
     private static ICallBackResultService mPushCallback = new ICallBackResultService() { // from class: com.netease.inner.pushclient.oppo.PushClient.1
         @Override // com.heytap.msp.push.callback.ICallBackResultService
-        public void onError(int i10, String str, String str2, String str3) {
-            PushClient.showResult("Push 错误", "code=" + i10 + ",status=" + str);
+        public void onError(int i7, String str, String str2, String str3) {
+            PushClient.showResult("Push 错误", "code=" + i7 + ",status=" + str);
         }
 
         @Override // com.heytap.msp.push.callback.ICallBackResultService
-        public void onGetNotificationStatus(int i10, int i11) {
-            if (i10 == 0 && i11 == 0) {
-                PushClient.showResult("通知状态正常", "code=" + i10 + ",status=" + i11);
+        public void onGetNotificationStatus(int i7, int i10) {
+            if (i7 == 0 && i10 == 0) {
+                PushClient.showResult("通知状态正常", "code=" + i7 + ",status=" + i10);
                 return;
             }
-            PushClient.showResult("通知状态错误", "code=" + i10 + ",status=" + i11);
+            PushClient.showResult("通知状态错误", "code=" + i7 + ",status=" + i10);
         }
 
         @Override // com.heytap.msp.push.callback.ICallBackResultService
-        public void onGetPushStatus(int i10, int i11) {
-            if (i10 == 0 && i11 == 0) {
-                PushClient.showResult("Push状态正常", "code=" + i10 + ",status=" + i11);
+        public void onGetPushStatus(int i7, int i10) {
+            if (i7 == 0 && i10 == 0) {
+                PushClient.showResult("Push状态正常", "code=" + i7 + ",status=" + i10);
                 return;
             }
-            PushClient.showResult("Push状态错误", "code=" + i10 + ",status=" + i11);
+            PushClient.showResult("Push状态错误", "code=" + i7 + ",status=" + i10);
         }
 
         @Override // com.heytap.msp.push.callback.ICallBackResultService
-        public void onRegister(int i10, String str, String str2, String str3) {
-            if (i10 != 0) {
-                PushClient.showResult("注册失败", "code=" + i10 + ",msg=" + str);
+        public void onRegister(int i7, String str, String str2, String str3) {
+            if (i7 != 0) {
+                PushClient.showResult("注册失败", "code=" + i7 + ",msg=" + str);
                 return;
             }
             PushClient.showResult("注册成功", "registerId:" + str);
@@ -54,16 +54,16 @@ public class PushClient {
         }
 
         @Override // com.heytap.msp.push.callback.ICallBackResultService
-        public void onSetPushTime(int i10, String str) {
-            PushClient.showResult("SetPushTime", "code=" + i10 + ",result:" + str);
+        public void onSetPushTime(int i7, String str) {
+            PushClient.showResult("SetPushTime", "code=" + i7 + ",result:" + str);
         }
 
         @Override // com.heytap.msp.push.callback.ICallBackResultService
-        public void onUnRegister(int i10, String str, String str2) {
-            if (i10 == 0) {
-                PushClient.showResult("注销成功", "code=" + i10);
+        public void onUnRegister(int i7, String str, String str2) {
+            if (i7 == 0) {
+                PushClient.showResult("注销成功", "code=" + i7);
             } else {
-                PushClient.showResult("注销失败", "code=" + i10);
+                PushClient.showResult("注销失败", "code=" + i7);
             }
         }
     };
@@ -127,30 +127,30 @@ public class PushClient {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class SimpleICallBackResultService implements ICallBackResultService {
         @Override // com.heytap.msp.push.callback.ICallBackResultService
-        public void onGetNotificationStatus(int i10, int i11) {
+        public void onGetNotificationStatus(int i7, int i10) {
         }
 
         @Override // com.heytap.msp.push.callback.ICallBackResultService
-        public void onGetPushStatus(int i10, int i11) {
+        public void onGetPushStatus(int i7, int i10) {
         }
 
         @Override // com.heytap.msp.push.callback.ICallBackResultService
-        public void onSetPushTime(int i10, String str) {
+        public void onSetPushTime(int i7, String str) {
         }
 
         @Override // com.heytap.msp.push.callback.ICallBackResultService
-        public void onUnRegister(int i10, String str, String str2) {
+        public void onUnRegister(int i7, String str, String str2) {
         }
 
         @Override // com.heytap.msp.push.callback.ICallBackResultService
-        public void onError(int i10, String str, String str2, String str3) {
+        public void onError(int i7, String str, String str2, String str3) {
         }
 
         @Override // com.heytap.msp.push.callback.ICallBackResultService
-        public void onRegister(int i10, String str, String str2, String str3) {
+        public void onRegister(int i7, String str, String str2, String str3) {
         }
     }
 }

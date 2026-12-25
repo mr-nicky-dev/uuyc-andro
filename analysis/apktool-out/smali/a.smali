@@ -1,10 +1,10 @@
 .class public final La;
 .super Lcom/remote/streamer/CommonPluginStreamer;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:Lye/p;
+.field public final a:LAe/q;
 
 
 # direct methods
@@ -22,7 +22,7 @@
 
     .line 5
     .line 6
-    invoke-static {v0}, LQc/a;->a(Ljava/lang/String;)V
+    invoke-static {v0}, LSc/a;->a(Ljava/lang/String;)V
 
     .line 7
     .line 8
@@ -31,7 +31,7 @@
 
     .line 10
     .line 11
-    invoke-static {v0}, LQc/a;->a(Ljava/lang/String;)V
+    invoke-static {v0}, LSc/a;->a(Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/UnsatisfiedLinkError; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -51,11 +51,11 @@
     .line 18
     .line 19
     :goto_0
-    sget-object v0, Lha/f;->a:Lcom/remote/app/BlinkApplication;
+    sget-object v0, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 20
     .line 21
-    invoke-static {}, Lha/f;->a()Landroid/app/Application;
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
 
     .line 22
     .line 23
@@ -84,7 +84,7 @@
 
     .line 35
     .line 36
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 37
     .line 38
@@ -110,38 +110,38 @@
 
     .line 49
     .line 50
-    sget-object v0, Lef/O;->a:Lmf/e;
+    sget-object v0, Lgf/O;->a:Lof/e;
 
     .line 51
     .line 52
-    sget-object v0, Lmf/d;->c:Lmf/d;
+    sget-object v0, Lof/d;->c:Lof/d;
 
     .line 53
     .line 54
-    new-instance v1, LAa/e;
+    new-instance v1, LAc/o;
 
     .line 55
     .line 56
     const/4 v2, 0x0
 
     .line 57
-    const/16 v3, 0xe
+    const/16 v3, 0xd
 
     .line 58
     .line 59
     const/4 v4, 0x2
 
     .line 60
-    invoke-direct {v1, v4, v2, v3}, LAa/e;-><init>(ILCe/d;I)V
+    invoke-direct {v1, v4, v2, v3}, LAc/o;-><init>(ILEe/e;I)V
 
     .line 61
     .line 62
     .line 63
-    sget-object v2, Lef/c0;->a:Lef/c0;
+    sget-object v2, Lgf/c0;->a:Lgf/c0;
 
     .line 64
     .line 65
-    invoke-static {v2, v0, v1}, Lhe/c;->H(Lef/B;LCe/i;LNe/f;)Lef/z0;
+    invoke-static {v2, v0, v1}, Lm5/d;->W(Lgf/B;LEe/j;LPe/f;)Lgf/z0;
 
     .line 66
     .line 67
@@ -171,7 +171,7 @@
     move-result-object v0
 
     .line 80
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 81
     .line 82
@@ -215,19 +215,19 @@
     .line 102
     .line 103
     .line 104
-    new-instance v0, LAa/i;
+    new-instance v0, LAb/a;
 
     .line 105
     .line 106
-    const/4 v1, 0x5
+    const/4 v1, 0x3
 
     .line 107
-    invoke-direct {v0, v1}, LAa/i;-><init>(I)V
+    invoke-direct {v0, v1}, LAb/a;-><init>(I)V
 
     .line 108
     .line 109
     .line 110
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 111
     .line 112
@@ -235,7 +235,7 @@
     move-result-object v0
 
     .line 114
-    iput-object v0, p0, La;->a:Lye/p;
+    iput-object v0, p0, La;->a:LAe/q;
 
     .line 115
     .line 116
@@ -248,11 +248,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, La;->a:Lye/p;
+    iget-object v0, p0, La;->a:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5

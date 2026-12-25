@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/push/CloudPcDeviceShutDown$ShutDownTips;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -20,7 +20,7 @@
     }
 .end annotation
 
-.annotation runtime Lwf/h;
+.annotation runtime Lyf/h;
 .end annotation
 
 
@@ -52,7 +52,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/remote/streamer/push/CloudPcDeviceShutDown$ShutDownTips$Companion;-><init>(LOe/f;)V
+    invoke-direct {v0, v1}, Lcom/remote/streamer/push/CloudPcDeviceShutDown$ShutDownTips$Companion;-><init>(LQe/f;)V
 
     .line 5
     .line 6
@@ -64,7 +64,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LAf/e0;)V
+.method public synthetic constructor <init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LCf/e0;)V
     .locals 1
 
     and-int/lit8 p6, p1, 0x1
@@ -120,11 +120,11 @@
     :cond_3
     sget-object p2, Lcom/remote/streamer/push/CloudPcDeviceShutDown$ShutDownTips$$serializer;->INSTANCE:Lcom/remote/streamer/push/CloudPcDeviceShutDown$ShutDownTips$$serializer;
 
-    invoke-virtual {p2}, Lcom/remote/streamer/push/CloudPcDeviceShutDown$ShutDownTips$$serializer;->getDescriptor()Lyf/g;
+    invoke-virtual {p2}, Lcom/remote/streamer/push/CloudPcDeviceShutDown$ShutDownTips$$serializer;->getDescriptor()LAf/g;
 
     move-result-object p2
 
-    invoke-static {p1, v0, p2}, LAf/T;->g(IILyf/g;)V
+    invoke-static {p1, v0, p2}, LCf/T;->g(IILAf/g;)V
 
     const/4 p1, 0x0
 
@@ -136,11 +136,11 @@
 
     const-string v0, "deviceId"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "deviceName"
 
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -160,7 +160,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILOe/f;)V
+.method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILQe/f;)V
     .locals 1
 
     and-int/lit8 p6, p5, 0x2
@@ -287,7 +287,7 @@
     return-void
 .end method
 
-.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/CloudPcDeviceShutDown$ShutDownTips;Lzf/b;Lyf/g;)V
+.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/CloudPcDeviceShutDown$ShutDownTips;LBf/b;LAf/g;)V
     .locals 4
 
     .line 1
@@ -298,12 +298,12 @@
 
     .line 3
     .line 4
-    invoke-interface {p1, p2, v0, v1}, Lzf/b;->m(Lyf/g;ILjava/lang/String;)V
+    invoke-interface {p1, p2, v0, v1}, LBf/b;->k(LAf/g;ILjava/lang/String;)V
 
     .line 5
     .line 6
     .line 7
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 8
     .line 9
@@ -327,7 +327,7 @@
 
     .line 17
     .line 18
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 19
     .line 20
@@ -347,13 +347,13 @@
     const/4 v2, 0x1
 
     .line 27
-    invoke-interface {p1, p2, v2, v0}, Lzf/b;->m(Lyf/g;ILjava/lang/String;)V
+    invoke-interface {p1, p2, v2, v0}, LBf/b;->k(LAf/g;ILjava/lang/String;)V
 
     .line 28
     .line 29
     .line 30
     :cond_1
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 31
     .line 32
@@ -373,7 +373,7 @@
 
     .line 38
     .line 39
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 40
     .line 41
@@ -386,7 +386,7 @@
     .line 44
     .line 45
     :goto_1
-    sget-object v0, LAf/i0;->a:LAf/i0;
+    sget-object v0, LCf/i0;->a:LCf/i0;
 
     .line 46
     .line 47
@@ -397,13 +397,13 @@
     const/4 v3, 0x2
 
     .line 50
-    invoke-interface {p1, p2, v3, v0, v2}, Lzf/b;->p(Lyf/g;ILwf/b;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, v3, v0, v2}, LBf/b;->A(LAf/g;ILyf/b;Ljava/lang/Object;)V
 
     .line 51
     .line 52
     .line 53
     :cond_3
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 54
     .line 55
@@ -423,7 +423,7 @@
 
     .line 61
     .line 62
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 63
     .line 64
@@ -436,7 +436,7 @@
     .line 67
     .line 68
     :goto_2
-    sget-object v0, LAf/i0;->a:LAf/i0;
+    sget-object v0, LCf/i0;->a:LCf/i0;
 
     .line 69
     .line 70
@@ -447,7 +447,7 @@
     const/4 v1, 0x3
 
     .line 73
-    invoke-interface {p1, p2, v1, v0, p0}, Lzf/b;->p(Lyf/g;ILwf/b;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, v1, v0, p0}, LBf/b;->A(LAf/g;ILyf/b;Ljava/lang/Object;)V
 
     .line 74
     .line 75
@@ -510,7 +510,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -519,7 +519,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -578,7 +578,7 @@
 
     .line 16
     .line 17
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
@@ -602,7 +602,7 @@
 
     .line 27
     .line 28
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 29
     .line 30
@@ -626,7 +626,7 @@
 
     .line 38
     .line 39
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 40
     .line 41
@@ -650,7 +650,7 @@
 
     .line 49
     .line 50
-    invoke-static {v1, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 51
     .line 52

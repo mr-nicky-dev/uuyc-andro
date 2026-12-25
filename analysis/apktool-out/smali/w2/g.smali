@@ -1,14 +1,14 @@
 .class public final Lw2/g;
 .super Landroid/view/accessibility/AccessibilityNodeProvider;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:Lv2/x;
+.field public final a:Lv/g;
 
 
 # direct methods
-.method public constructor <init>(Lv2/x;)V
+.method public constructor <init>(Lv/g;)V
     .locals 0
 
     .line 1
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lw2/g;->a:Lv2/x;
+    iput-object p1, p0, Lw2/g;->a:Lv/g;
 
     .line 5
     .line 6
@@ -39,11 +39,11 @@
     .line 4
     .line 5
     .line 6
-    iget-object p2, p0, Lw2/g;->a:Lv2/x;
+    iget-object p2, p0, Lw2/g;->a:Lv/g;
 
     .line 7
     .line 8
-    invoke-virtual {p2, p1, v0, p3, p4}, Lv2/x;->a(ILw2/f;Ljava/lang/String;Landroid/os/Bundle;)V
+    invoke-virtual {p2, p1, v0, p3, p4}, Lv/g;->a(ILw2/f;Ljava/lang/String;Landroid/os/Bundle;)V
 
     .line 9
     .line 10
@@ -55,11 +55,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lw2/g;->a:Lv2/x;
+    iget-object v0, p0, Lw2/g;->a:Lv/g;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Lv2/x;->b(I)Lw2/f;
+    invoke-virtual {v0, p1}, Lv/g;->b(I)Lw2/f;
 
     .line 4
     .line 5
@@ -89,7 +89,7 @@
     .locals 0
 
     .line 1
-    iget-object p1, p0, Lw2/g;->a:Lv2/x;
+    iget-object p1, p0, Lw2/g;->a:Lv/g;
 
     .line 2
     .line 3
@@ -108,11 +108,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lw2/g;->a:Lv2/x;
+    iget-object v0, p0, Lw2/g;->a:Lv/g;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Lv2/x;->c(I)Lw2/f;
+    invoke-virtual {v0, p1}, Lv/g;->c(I)Lw2/f;
 
     .line 4
     .line 5
@@ -142,11 +142,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lw2/g;->a:Lv2/x;
+    iget-object v0, p0, Lw2/g;->a:Lv/g;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1, p2, p3}, Lv2/x;->e(IILandroid/os/Bundle;)Z
+    invoke-virtual {v0, p1, p2, p3}, Lv/g;->d(IILandroid/os/Bundle;)Z
 
     .line 4
     .line 5

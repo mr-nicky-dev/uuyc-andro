@@ -28,7 +28,7 @@ import com.sensorsdata.analytics.android.sdk.util.SensorsDataUtils;
 import java.util.Date;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ChannelDebugScanHelper implements IAdvertScanListener {
     /* JADX INFO: Access modifiers changed from: private */
@@ -50,13 +50,13 @@ public class ChannelDebugScanHelper implements IAdvertScanListener {
     public static void showChannelDebugActiveDialog(final Activity activity) {
         SensorsDataDialogUtils.showDialog(activity, SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_ad_dialog_title), SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_ad_dialog_content), SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_ad_dialog_activate), new DialogInterface.OnClickListener() { // from class: com.sensorsdata.analytics.android.sdk.advert.scan.ChannelDebugScanHelper.1
             @Override // android.content.DialogInterface.OnClickListener
-            public void onClick(DialogInterface dialogInterface, int i10) {
+            public void onClick(DialogInterface dialogInterface, int i7) {
                 ChannelDebugScanHelper.trackChannelDebugInstallation(activity);
                 ChannelDebugScanHelper.showChannelDebugActiveDialog(activity);
             }
         }, SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_ad_dialog_cancel), new DialogInterface.OnClickListener() { // from class: com.sensorsdata.analytics.android.sdk.advert.scan.ChannelDebugScanHelper.2
             @Override // android.content.DialogInterface.OnClickListener
-            public void onClick(DialogInterface dialogInterface, int i10) {
+            public void onClick(DialogInterface dialogInterface, int i7) {
                 SensorsDataDialogUtils.startLaunchActivity(activity);
             }
         });
@@ -65,7 +65,7 @@ public class ChannelDebugScanHelper implements IAdvertScanListener {
     public static void showChannelDebugDialog(final Activity activity, final String str, final String str2, final String str3, final String str4) {
         SensorsDataDialogUtils.showDialog(activity, SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_ad_dialog_starting), "", SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_ad_dialog_ok), new DialogInterface.OnClickListener() { // from class: com.sensorsdata.analytics.android.sdk.advert.scan.ChannelDebugScanHelper.4
             @Override // android.content.DialogInterface.OnClickListener
-            public void onClick(DialogInterface dialogInterface, int i10) {
+            public void onClick(DialogInterface dialogInterface, int i7) {
                 if (dialogInterface != null) {
                     dialogInterface.dismiss();
                 }
@@ -92,7 +92,7 @@ public class ChannelDebugScanHelper implements IAdvertScanListener {
                 SensorsDataDialogUtils.dialogShowDismissOld(sensorsDataLoadingDialog);
                 ChannelDebugScanHelper.requestActiveChannel(str, str2, str3, str4, deviceInfo, zIsTrackInstallation, new HttpCallback.JsonCallback() { // from class: com.sensorsdata.analytics.android.sdk.advert.scan.ChannelDebugScanHelper.4.1
                     @Override // com.sensorsdata.analytics.android.sdk.network.HttpCallback
-                    public void onFailure(int i11, String str5) {
+                    public void onFailure(int i10, String str5) {
                         sensorsDataLoadingDialog.dismiss();
                         SALog.i(SAAdvertConstants.TAG, "ChannelDebug request error:" + str5);
                         Activity activity4 = activity;
@@ -120,7 +120,7 @@ public class ChannelDebugScanHelper implements IAdvertScanListener {
             }
         }, SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_ad_dialog_cancel), new DialogInterface.OnClickListener() { // from class: com.sensorsdata.analytics.android.sdk.advert.scan.ChannelDebugScanHelper.5
             @Override // android.content.DialogInterface.OnClickListener
-            public void onClick(DialogInterface dialogInterface, int i10) {
+            public void onClick(DialogInterface dialogInterface, int i7) {
                 SensorsDataDialogUtils.startLaunchActivity(activity);
             }
         });
@@ -130,7 +130,7 @@ public class ChannelDebugScanHelper implements IAdvertScanListener {
     public static void showChannelDebugErrorDialog(final Activity activity) {
         SensorsDataDialogUtils.showDialog(activity, SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_ad_error_debug_fail_title), SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_ad_error_debug_fail_content), SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_ad_dialog_ok), new DialogInterface.OnClickListener() { // from class: com.sensorsdata.analytics.android.sdk.advert.scan.ChannelDebugScanHelper.6
             @Override // android.content.DialogInterface.OnClickListener
-            public void onClick(DialogInterface dialogInterface, int i10) {
+            public void onClick(DialogInterface dialogInterface, int i7) {
                 SensorsDataDialogUtils.startLaunchActivity(activity);
             }
         }, null, null);

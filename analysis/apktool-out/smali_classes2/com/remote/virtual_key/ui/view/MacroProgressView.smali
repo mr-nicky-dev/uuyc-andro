@@ -1,6 +1,6 @@
 .class public final Lcom/remote/virtual_key/ui/view/MacroProgressView;
 .super Landroid/view/View;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -12,7 +12,7 @@
 
 .field public b:I
 
-.field public final c:Lye/p;
+.field public final c:LAe/q;
 
 
 # direct methods
@@ -39,20 +39,20 @@
 
     .line 9
     .line 10
-    new-instance p1, Lsd/e0;
+    new-instance p1, Lwa/z;
 
     .line 11
     .line 12
-    const/16 v0, 0x1a
+    const/16 v0, 0xf
 
     .line 13
     .line 14
-    invoke-direct {p1, v0}, Lsd/e0;-><init>(I)V
+    invoke-direct {p1, v0}, Lwa/z;-><init>(I)V
 
     .line 15
     .line 16
     .line 17
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 18
     .line 19
@@ -60,7 +60,7 @@
     move-result-object p1
 
     .line 21
-    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/MacroProgressView;->c:Lye/p;
+    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/MacroProgressView;->c:LAe/q;
 
     .line 22
     .line 23
@@ -73,11 +73,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/MacroProgressView;->c:Lye/p;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/MacroProgressView;->c:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -111,7 +111,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5

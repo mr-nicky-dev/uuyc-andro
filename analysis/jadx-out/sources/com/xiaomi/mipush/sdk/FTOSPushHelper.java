@@ -5,12 +5,12 @@ import android.os.SystemClock;
 import android.text.TextUtils;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FTOSPushHelper {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static long f30929a = 0;
+    private static long f30146a = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static volatile boolean f23a = false;
@@ -18,7 +18,7 @@ public class FTOSPushHelper {
     private static void a(Context context) {
         AbstractPushManager abstractPushManagerA = e.a(context).a(d.ASSEMBLE_PUSH_FTOS);
         if (abstractPushManagerA != null) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("ASSEMBLE_PUSH :  register fun touch os when network change!");
+            com.xiaomi.channel.commonutils.logger.b.m164a("ASSEMBLE_PUSH :  register fun touch os when network change!");
             abstractPushManagerA.register();
         }
     }
@@ -26,9 +26,9 @@ public class FTOSPushHelper {
     public static void doInNetworkChange(Context context) {
         long jElapsedRealtime = SystemClock.elapsedRealtime();
         if (getNeedRegister()) {
-            long j = f30929a;
+            long j = f30146a;
             if (j <= 0 || j + 300000 <= jElapsedRealtime) {
-                f30929a = jElapsedRealtime;
+                f30146a = jElapsedRealtime;
                 a(context);
             }
         }
@@ -39,7 +39,7 @@ public class FTOSPushHelper {
     }
 
     public static boolean hasNetwork(Context context) {
-        return h.m236a(context);
+        return h.m235a(context);
     }
 
     public static void notifyFTOSNotificationClicked(Context context, Map<String, String> map) {
@@ -63,6 +63,6 @@ public class FTOSPushHelper {
     }
 
     public static void uploadToken(Context context, String str) {
-        h.m235a(context, d.ASSEMBLE_PUSH_FTOS, str);
+        h.m234a(context, d.ASSEMBLE_PUSH_FTOS, str);
     }
 }

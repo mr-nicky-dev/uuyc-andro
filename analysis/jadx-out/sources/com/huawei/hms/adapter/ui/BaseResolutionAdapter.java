@@ -1,5 +1,6 @@
 package com.huawei.hms.adapter.ui;
 
+import Z.AbstractC0945a;
 import android.app.Activity;
 import android.app.PendingIntent;
 import android.content.Intent;
@@ -22,20 +23,19 @@ import com.huawei.hms.utils.ResolutionFlagUtil;
 import com.xiaomi.mipush.sdk.Constants;
 import java.lang.ref.WeakReference;
 import java.util.HashMap;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BaseResolutionAdapter implements IBridgeActivityDelegate {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private WeakReference<Activity> f25607a;
+    private WeakReference<Activity> f24839a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f25608b = "";
+    private String f24840b = "";
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private long f25609c = 0;
+    private long f24841c = 0;
 
     private void a(long j) {
         if (!RegionUtils.isChinaROM(c())) {
@@ -48,9 +48,9 @@ public class BaseResolutionAdapter implements IBridgeActivityDelegate {
         }
         HashMap map = new HashMap();
         map.put("package", activityC.getPackageName());
-        map.put(CommonCode.MapKey.RESOLUTION_FLAG, this.f25609c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + j);
+        map.put(CommonCode.MapKey.RESOLUTION_FLAG, this.f24841c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + j);
         HiAnalyticsUtils.getInstance().onEvent(activityC, HiAnalyticsConstant.HMS_SDK_BASE_START_RESOLUTION, map);
-        HMSLog.e("BaseResolutionAdapter", "check resolution flag failed, transactionId: " + this.f25608b + ", carriedTimeStamp: " + this.f25609c + ", savedTimeStamp: " + j);
+        HMSLog.e("BaseResolutionAdapter", "check resolution flag failed, transactionId: " + this.f24840b + ", carriedTimeStamp: " + this.f24841c + ", savedTimeStamp: " + j);
     }
 
     private void b() {
@@ -62,7 +62,7 @@ public class BaseResolutionAdapter implements IBridgeActivityDelegate {
     }
 
     private Activity c() {
-        WeakReference<Activity> weakReference = this.f25607a;
+        WeakReference<Activity> weakReference = this.f24839a;
         if (weakReference == null) {
             return null;
         }
@@ -70,7 +70,7 @@ public class BaseResolutionAdapter implements IBridgeActivityDelegate {
     }
 
     private void d() {
-        SystemManager.getInstance().notifyResolutionResult(null, this.f25608b);
+        SystemManager.getInstance().notifyResolutionResult(null, this.f24840b);
         b();
     }
 
@@ -91,7 +91,7 @@ public class BaseResolutionAdapter implements IBridgeActivityDelegate {
             HMSLog.e("BaseResolutionAdapter", "activity is finishing");
             return;
         }
-        this.f25607a = new WeakReference<>(activity);
+        this.f24839a = new WeakReference<>(activity);
         Intent intent = activity.getIntent();
         if (intent == null) {
             d();
@@ -100,8 +100,8 @@ public class BaseResolutionAdapter implements IBridgeActivityDelegate {
         try {
             extras = intent.getExtras();
             try {
-                this.f25608b = intent.getStringExtra(CommonCode.MapKey.TRANSACTION_ID);
-                this.f25609c = intent.getLongExtra(CommonCode.MapKey.RESOLUTION_FLAG, 0L);
+                this.f24840b = intent.getStringExtra(CommonCode.MapKey.TRANSACTION_ID);
+                this.f24841c = intent.getLongExtra(CommonCode.MapKey.RESOLUTION_FLAG, 0L);
             } catch (Throwable th) {
                 th = th;
                 HMSLog.e("BaseResolutionAdapter", "get transaction_id or resolution_flag exception:".concat(th.getClass().getSimpleName()));
@@ -114,9 +114,9 @@ public class BaseResolutionAdapter implements IBridgeActivityDelegate {
             d();
             return;
         }
-        if (this.f25608b != null && Build.VERSION.SDK_INT >= 29) {
+        if (this.f24840b != null && Build.VERSION.SDK_INT >= 29) {
             HMSLog.i("BaseResolutionAdapter", "remove apk resolution failed task.");
-            ApkResolutionFailedManager.getInstance().removeTask(this.f25608b);
+            ApkResolutionFailedManager.getInstance().removeTask(this.f24840b);
         }
         if (extras == null) {
             d();
@@ -150,25 +150,25 @@ public class BaseResolutionAdapter implements IBridgeActivityDelegate {
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
     public void onBridgeActivityDestroy() {
         HMSLog.i("BaseResolutionAdapter", "onBridgeActivityDestroy");
-        this.f25607a = null;
+        this.f24839a = null;
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public boolean onBridgeActivityResult(int i10, int i11, Intent intent) {
-        if (i10 != getRequestCode()) {
+    public boolean onBridgeActivityResult(int i7, int i10, Intent intent) {
+        if (i7 != getRequestCode()) {
             return false;
         }
-        c0.n(i11, "onBridgeActivityResult, resultCode: ", "BaseResolutionAdapter");
-        if (i11 == 1001 || i11 == 1002) {
+        AbstractC0945a.s(i10, "onBridgeActivityResult, resultCode: ", "BaseResolutionAdapter");
+        if (i10 == 1001 || i10 == 1002) {
             if (intent == null) {
                 intent = new Intent();
             }
-            intent.putExtra(CommonCode.MapKey.PRIVACY_STATEMENT_CONFIRM_RESULT, i11);
+            intent.putExtra(CommonCode.MapKey.PRIVACY_STATEMENT_CONFIRM_RESULT, i10);
         }
-        if (i11 == -1 || intent.hasExtra(KpmsConstant.KIT_UPDATE_RESULT) || intent.hasExtra(CommonCode.MapKey.PRIVACY_STATEMENT_CONFIRM_RESULT)) {
-            SystemManager.getInstance().notifyResolutionResult(intent, this.f25608b);
+        if (i10 == -1 || intent.hasExtra(KpmsConstant.KIT_UPDATE_RESULT) || intent.hasExtra(CommonCode.MapKey.PRIVACY_STATEMENT_CONFIRM_RESULT)) {
+            SystemManager.getInstance().notifyResolutionResult(intent, this.f24840b);
         } else {
-            SystemManager.getInstance().notifyResolutionResult(null, this.f25608b);
+            SystemManager.getInstance().notifyResolutionResult(null, this.f24840b);
         }
         b();
         return true;
@@ -180,14 +180,14 @@ public class BaseResolutionAdapter implements IBridgeActivityDelegate {
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public void onKeyUp(int i10, KeyEvent keyEvent) {
+    public void onKeyUp(int i7, KeyEvent keyEvent) {
         HMSLog.i("BaseResolutionAdapter", "On key up when resolve conn error");
     }
 
     private boolean a() {
-        long resolutionFlag = ResolutionFlagUtil.getInstance().getResolutionFlag(this.f25608b);
-        ResolutionFlagUtil.getInstance().removeResolutionFlag(this.f25608b);
-        if (resolutionFlag != 0 && resolutionFlag == this.f25609c) {
+        long resolutionFlag = ResolutionFlagUtil.getInstance().getResolutionFlag(this.f24840b);
+        ResolutionFlagUtil.getInstance().removeResolutionFlag(this.f24840b);
+        if (resolutionFlag != 0 && resolutionFlag == this.f24841c) {
             return true;
         }
         a(resolutionFlag);

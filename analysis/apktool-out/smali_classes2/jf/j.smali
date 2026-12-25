@@ -1,107 +1,431 @@
-.class public final Ljf/j;
-.super Ljf/f;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public abstract Ljf/j;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final e:LEe/i;
+# static fields
+.field public static final a:Ljf/p;
+
+.field public static final b:I
+
+.field public static final c:I
+
+.field public static final d:LEf/F;
+
+.field public static final e:LEf/F;
+
+.field public static final f:LEf/F;
+
+.field public static final g:LEf/F;
+
+.field public static final h:LEf/F;
+
+.field public static final i:LEf/F;
+
+.field public static final j:LEf/F;
+
+.field public static final k:LEf/F;
+
+.field public static final l:LEf/F;
+
+.field public static final m:LEf/F;
+
+.field public static final n:LEf/F;
+
+.field public static final o:LEf/F;
+
+.field public static final p:LEf/F;
+
+.field public static final q:LEf/F;
+
+.field public static final r:LEf/F;
+
+.field public static final s:LEf/F;
 
 
 # direct methods
-.method public constructor <init>(LNe/g;Lhf/g;LCe/i;ILgf/a;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p4, p3, p5, p2}, Ljf/f;-><init>(ILCe/i;Lgf/a;Lhf/g;)V
-
-    .line 2
-    .line 3
-    .line 4
-    check-cast p1, LEe/i;
-
-    .line 5
-    .line 6
-    iput-object p1, p0, Ljf/j;->e:LEe/i;
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final g(LCe/i;ILgf/a;)Ljf/e;
+.method static constructor <clinit>()V
     .locals 6
 
     .line 1
-    new-instance v0, Ljf/j;
+    new-instance v0, Ljf/p;
 
     .line 2
     .line 3
-    iget-object v1, p0, Ljf/j;->e:LEe/i;
+    const/4 v4, 0x0
 
     .line 4
+    const/4 v5, 0x0
+
     .line 5
-    iget-object v2, p0, Ljf/f;->d:Lhf/g;
+    const-wide/16 v1, -0x1
 
     .line 6
     .line 7
-    move-object v3, p1
+    const/4 v3, 0x0
 
     .line 8
-    move v4, p2
+    invoke-direct/range {v0 .. v5}, Ljf/p;-><init>(JLjf/p;Ljf/h;I)V
 
     .line 9
-    move-object v5, p3
-
     .line 10
-    invoke-direct/range {v0 .. v5}, Ljf/j;-><init>(LNe/g;Lhf/g;LCe/i;ILgf/a;)V
-
     .line 11
-    .line 12
-    .line 13
-    return-object v0
-.end method
-
-.method public final j(Lhf/h;LCe/d;)Ljava/lang/Object;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljf/h;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    invoke-direct {v0, p0, p1, v1}, Ljf/h;-><init>(Ljf/j;Lhf/h;LCe/d;)V
-
-    .line 5
-    .line 6
-    .line 7
-    invoke-static {v0, p2}, Lef/D;->o(LNe/f;LCe/d;)Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p1
-
-    .line 11
-    sget-object p2, LDe/a;->a:LDe/a;
+    sput-object v0, Ljf/j;->a:Ljf/p;
 
     .line 12
     .line 13
-    if-ne p1, p2, :cond_0
+    const/16 v0, 0x20
 
     .line 14
     .line 15
-    return-object p1
+    const/16 v1, 0xc
 
     .line 16
-    :cond_0
-    sget-object p1, Lye/A;->a:Lye/A;
-
     .line 17
+    const-string v2, "kotlinx.coroutines.bufferedChannel.segmentSize"
+
     .line 18
-    return-object p1
+    .line 19
+    invoke-static {v0, v1, v2}, Lmf/b;->l(IILjava/lang/String;)I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v0
+
+    .line 23
+    sput v0, Ljf/j;->b:I
+
+    .line 24
+    .line 25
+    const-string v0, "kotlinx.coroutines.bufferedChannel.expandBufferCompletionWaitIterations"
+
+    .line 26
+    .line 27
+    const/16 v2, 0x2710
+
+    .line 28
+    .line 29
+    invoke-static {v2, v1, v0}, Lmf/b;->l(IILjava/lang/String;)I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v0
+
+    .line 33
+    sput v0, Ljf/j;->c:I
+
+    .line 34
+    .line 35
+    new-instance v0, LEf/F;
+
+    .line 36
+    .line 37
+    const-string v1, "BUFFERED"
+
+    .line 38
+    .line 39
+    const/4 v2, 0x2
+
+    .line 40
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 41
+    .line 42
+    .line 43
+    sput-object v0, Ljf/j;->d:LEf/F;
+
+    .line 44
+    .line 45
+    new-instance v0, LEf/F;
+
+    .line 46
+    .line 47
+    const-string v1, "SHOULD_BUFFER"
+
+    .line 48
+    .line 49
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 50
+    .line 51
+    .line 52
+    sput-object v0, Ljf/j;->e:LEf/F;
+
+    .line 53
+    .line 54
+    new-instance v0, LEf/F;
+
+    .line 55
+    .line 56
+    const-string v1, "S_RESUMING_BY_RCV"
+
+    .line 57
+    .line 58
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 59
+    .line 60
+    .line 61
+    sput-object v0, Ljf/j;->f:LEf/F;
+
+    .line 62
+    .line 63
+    new-instance v0, LEf/F;
+
+    .line 64
+    .line 65
+    const-string v1, "RESUMING_BY_EB"
+
+    .line 66
+    .line 67
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 68
+    .line 69
+    .line 70
+    sput-object v0, Ljf/j;->g:LEf/F;
+
+    .line 71
+    .line 72
+    new-instance v0, LEf/F;
+
+    .line 73
+    .line 74
+    const-string v1, "POISONED"
+
+    .line 75
+    .line 76
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 77
+    .line 78
+    .line 79
+    sput-object v0, Ljf/j;->h:LEf/F;
+
+    .line 80
+    .line 81
+    new-instance v0, LEf/F;
+
+    .line 82
+    .line 83
+    const-string v1, "DONE_RCV"
+
+    .line 84
+    .line 85
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 86
+    .line 87
+    .line 88
+    sput-object v0, Ljf/j;->i:LEf/F;
+
+    .line 89
+    .line 90
+    new-instance v0, LEf/F;
+
+    .line 91
+    .line 92
+    const-string v1, "INTERRUPTED_SEND"
+
+    .line 93
+    .line 94
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 95
+    .line 96
+    .line 97
+    sput-object v0, Ljf/j;->j:LEf/F;
+
+    .line 98
+    .line 99
+    new-instance v0, LEf/F;
+
+    .line 100
+    .line 101
+    const-string v1, "INTERRUPTED_RCV"
+
+    .line 102
+    .line 103
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 104
+    .line 105
+    .line 106
+    sput-object v0, Ljf/j;->k:LEf/F;
+
+    .line 107
+    .line 108
+    new-instance v0, LEf/F;
+
+    .line 109
+    .line 110
+    const-string v1, "CHANNEL_CLOSED"
+
+    .line 111
+    .line 112
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 113
+    .line 114
+    .line 115
+    sput-object v0, Ljf/j;->l:LEf/F;
+
+    .line 116
+    .line 117
+    new-instance v0, LEf/F;
+
+    .line 118
+    .line 119
+    const-string v1, "SUSPEND"
+
+    .line 120
+    .line 121
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 122
+    .line 123
+    .line 124
+    sput-object v0, Ljf/j;->m:LEf/F;
+
+    .line 125
+    .line 126
+    new-instance v0, LEf/F;
+
+    .line 127
+    .line 128
+    const-string v1, "SUSPEND_NO_WAITER"
+
+    .line 129
+    .line 130
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 131
+    .line 132
+    .line 133
+    sput-object v0, Ljf/j;->n:LEf/F;
+
+    .line 134
+    .line 135
+    new-instance v0, LEf/F;
+
+    .line 136
+    .line 137
+    const-string v1, "FAILED"
+
+    .line 138
+    .line 139
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 140
+    .line 141
+    .line 142
+    sput-object v0, Ljf/j;->o:LEf/F;
+
+    .line 143
+    .line 144
+    new-instance v0, LEf/F;
+
+    .line 145
+    .line 146
+    const-string v1, "NO_RECEIVE_RESULT"
+
+    .line 147
+    .line 148
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 149
+    .line 150
+    .line 151
+    sput-object v0, Ljf/j;->p:LEf/F;
+
+    .line 152
+    .line 153
+    new-instance v0, LEf/F;
+
+    .line 154
+    .line 155
+    const-string v1, "CLOSE_HANDLER_CLOSED"
+
+    .line 156
+    .line 157
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 158
+    .line 159
+    .line 160
+    sput-object v0, Ljf/j;->q:LEf/F;
+
+    .line 161
+    .line 162
+    new-instance v0, LEf/F;
+
+    .line 163
+    .line 164
+    const-string v1, "CLOSE_HANDLER_INVOKED"
+
+    .line 165
+    .line 166
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 167
+    .line 168
+    .line 169
+    sput-object v0, Ljf/j;->r:LEf/F;
+
+    .line 170
+    .line 171
+    new-instance v0, LEf/F;
+
+    .line 172
+    .line 173
+    const-string v1, "NO_CLOSE_CAUSE"
+
+    .line 174
+    .line 175
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 176
+    .line 177
+    .line 178
+    sput-object v0, Ljf/j;->s:LEf/F;
+
+    .line 179
+    .line 180
+    return-void
+.end method
+
+.method public static final a(Lgf/l;Ljava/lang/Object;LPe/g;)Z
+    .locals 0
+
+    .line 1
+    invoke-interface {p0, p1, p2}, Lgf/l;->k(Ljava/lang/Object;LPe/g;)LEf/F;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    if-eqz p1, :cond_0
+
+    .line 6
+    .line 7
+    invoke-interface {p0, p1}, Lgf/l;->r(Ljava/lang/Object;)V
+
+    .line 8
+    .line 9
+    .line 10
+    const/4 p0, 0x1
+
+    .line 11
+    return p0
+
+    .line 12
+    :cond_0
+    const/4 p0, 0x0
+
+    .line 13
+    return p0
 .end method

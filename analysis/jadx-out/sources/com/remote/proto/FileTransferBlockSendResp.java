@@ -1,41 +1,41 @@
 package com.remote.proto;
 
-import Oe.k;
-import Uf.m;
-import p027bc.C1281g3;
-import p027bc.C1303i7;
-import p027bc.C1320k6;
-import p027bc.C1371q3;
-import p027bc.EnumC1335m3;
+import Qe.k;
+import Wf.m;
+import p057dc.C1471g3;
+import p057dc.C1493i7;
+import p057dc.C1510k6;
+import p057dc.C1561q3;
+import p057dc.EnumC1525m3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class FileTransferBlockSendResp extends FileTransferFtpSendResp {
 
-    /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final int f29593m;
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final int f28808c;
 
-    /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final int f29594n;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final int f28809d;
 
-    /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final int f29595o;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final int f28810e;
 
-    /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public final EnumC1335m3 f29596p;
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final EnumC1525m3 f28811f;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public FileTransferBlockSendResp(long j, int i10, int i11, int i12, EnumC1335m3 enumC1335m3) {
+    public FileTransferBlockSendResp(long j, int i7, int i10, int i11, EnumC1525m3 enumC1525m3) {
         super(j);
-        k.e(enumC1335m3, "error");
-        this.f29593m = i10;
-        this.f29594n = i11;
-        this.f29595o = i12;
-        this.f29596p = enumC1335m3;
+        k.e(enumC1525m3, "error");
+        this.f28808c = i7;
+        this.f28809d = i10;
+        this.f28810e = i11;
+        this.f28811f = enumC1525m3;
     }
 
     @Override // com.remote.proto.SendRpcResponse
-    public final C1320k6 Q() {
-        return new C1320k6(new C1371q3(null, new C1281g3(new C1303i7(this.f29593m, 0, 6), this.f29594n, this.f29596p, this.f29595o, m.f14340d), null, 503), null, null, null, 1073741815);
+    public final C1510k6 K0() {
+        return new C1510k6(new C1561q3(null, new C1471g3(new C1493i7(this.f28808c, 0, 6), this.f28809d, this.f28811f, this.f28810e, m.f15221d), null, 503), null, null, null, 1073741815);
     }
 }

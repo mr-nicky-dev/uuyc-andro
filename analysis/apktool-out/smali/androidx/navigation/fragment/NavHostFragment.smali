@@ -1,10 +1,10 @@
 .class public Landroidx/navigation/fragment/NavHostFragment;
 .super Landroidx/fragment/app/Fragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final b:Lye/p;
+.field public final b:LAe/q;
 
 .field public c:Landroid/view/View;
 
@@ -23,20 +23,20 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, LD3/a;
+    new-instance v0, LBg/t;
 
     .line 5
     .line 6
-    const/16 v1, 0xc
+    const/16 v1, 0xe
 
     .line 7
     .line 8
-    invoke-direct {v0, v1, p0}, LD3/a;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LBg/t;-><init>(ILjava/lang/Object;)V
 
     .line 9
     .line 10
     .line 11
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 12
     .line 13
@@ -44,7 +44,7 @@
     move-result-object v0
 
     .line 15
-    iput-object v0, p0, Landroidx/navigation/fragment/NavHostFragment;->b:Lye/p;
+    iput-object v0, p0, Landroidx/navigation/fragment/NavHostFragment;->b:LAe/q;
 
     .line 16
     .line 17
@@ -53,15 +53,15 @@
 
 
 # virtual methods
-.method public final h()La3/C;
+.method public final g()La3/B;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/navigation/fragment/NavHostFragment;->b:Lye/p;
+    iget-object v0, p0, Landroidx/navigation/fragment/NavHostFragment;->b:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -69,7 +69,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, La3/C;
+    check-cast v0, La3/B;
 
     .line 8
     .line 9
@@ -84,7 +84,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -142,7 +142,7 @@
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Landroidx/navigation/fragment/NavHostFragment;->h()La3/C;
+    invoke-virtual {p0}, Landroidx/navigation/fragment/NavHostFragment;->g()La3/B;
 
     .line 2
     .line 3
@@ -226,7 +226,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -247,7 +247,7 @@
 
     .line 13
     .line 14
-    invoke-static {p1, p3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -314,7 +314,7 @@
 
     .line 8
     .line 9
-    invoke-static {v0}, Lio/sentry/config/a;->f(Landroid/view/View;)La3/C;
+    invoke-static {v0}, LE/e;->s(Landroid/view/View;)La3/B;
 
     .line 10
     .line 11
@@ -322,7 +322,7 @@
     move-result-object v2
 
     .line 13
-    invoke-virtual {p0}, Landroidx/navigation/fragment/NavHostFragment;->h()La3/C;
+    invoke-virtual {p0}, Landroidx/navigation/fragment/NavHostFragment;->g()La3/B;
 
     .line 14
     .line 15
@@ -360,7 +360,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -369,7 +369,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -379,7 +379,7 @@
     .line 12
     .line 13
     .line 14
-    sget-object p3, La3/T;->b:[I
+    sget-object p3, La3/S;->b:[I
 
     .line 15
     .line 16
@@ -395,7 +395,7 @@
 
     .line 21
     .line 22
-    invoke-static {p3, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 23
     .line 24
@@ -425,7 +425,7 @@
     .line 35
     .line 36
     .line 37
-    sget-object p3, Lc3/k;->c:[I
+    sget-object p3, Lc3/l;->c:[I
 
     .line 38
     .line 39
@@ -441,7 +441,7 @@
 
     .line 44
     .line 45
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 46
     .line 47
@@ -482,7 +482,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -524,7 +524,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -542,7 +542,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Landroidx/navigation/fragment/NavHostFragment;->h()La3/C;
+    invoke-virtual {p0}, Landroidx/navigation/fragment/NavHostFragment;->g()La3/B;
 
     .line 14
     .line 15
@@ -584,7 +584,7 @@
 
     .line 34
     .line 35
-    invoke-static {p1, p2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 36
     .line 37
@@ -621,12 +621,12 @@
 
     .line 53
     .line 54
-    invoke-static {p1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 55
     .line 56
     .line 57
-    invoke-virtual {p0}, Landroidx/navigation/fragment/NavHostFragment;->h()La3/C;
+    invoke-virtual {p0}, Landroidx/navigation/fragment/NavHostFragment;->g()La3/B;
 
     .line 58
     .line 59

@@ -1,6 +1,6 @@
 .class public final Landroidx/camera/view/ScreenFlashView;
 .super Landroid/view/View;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -42,7 +42,7 @@
 
     .line 8
     .line 9
-    invoke-static {v0, v1}, LY4/b;->p(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Landroidx/leanback/widget/f0;->p(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -90,7 +90,7 @@
 
     .line 8
     .line 9
-    invoke-static {v1, p1}, LY4/b;->p(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p1}, Landroidx/leanback/widget/f0;->p(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -115,7 +115,7 @@
 
     .line 20
     .line 21
-    invoke-static {v1, p1}, LY4/b;->p(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p1}, Landroidx/leanback/widget/f0;->p(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 22
     .line 23
@@ -179,7 +179,7 @@
     move-result-object p1
 
     .line 54
-    invoke-static {v1, p1}, LY4/b;->n(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v1, p1}, Landroidx/leanback/widget/f0;->n(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 55
     .line 56
@@ -187,7 +187,7 @@
     return-void
 .end method
 
-.method private setScreenFlashUiInfo(LB/S;)V
+.method private setScreenFlashUiInfo(LB/Q;)V
     .locals 1
 
     .line 1
@@ -199,7 +199,7 @@
 
     .line 4
     .line 5
-    invoke-static {p1, v0}, LY4/b;->n(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Landroidx/leanback/widget/f0;->n(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -209,7 +209,7 @@
 
 
 # virtual methods
-.method public getScreenFlash()LB/S;
+.method public getScreenFlash()LB/Q;
     .locals 1
 
     .line 1
@@ -235,7 +235,7 @@
     .locals 0
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
@@ -247,7 +247,7 @@
     .locals 1
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
@@ -290,7 +290,7 @@
 
     .line 20
     .line 21
-    invoke-virtual {p0}, Landroidx/camera/view/ScreenFlashView;->getScreenFlash()LB/S;
+    invoke-virtual {p0}, Landroidx/camera/view/ScreenFlashView;->getScreenFlash()LB/Q;
 
     .line 22
     .line 23
@@ -298,7 +298,7 @@
     move-result-object p1
 
     .line 25
-    invoke-direct {p0, p1}, Landroidx/camera/view/ScreenFlashView;->setScreenFlashUiInfo(LB/S;)V
+    invoke-direct {p0, p1}, Landroidx/camera/view/ScreenFlashView;->setScreenFlashUiInfo(LB/Q;)V
 
     .line 26
     .line 27

@@ -1,38 +1,38 @@
 .class public final Lcom/remote/widget/dialog/MessageDialog;
 .super Lcom/remote/widget/dialog/AnimationDialog;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final I:LQ4/a;
+.field public static final J:Lp8/d;
 
-.field public static final synthetic J:[LVe/e;
+.field public static final synthetic K:[LXe/e;
 
 
 # instance fields
 .field public A:Ljava/lang/String;
 
-.field public B:Ljava/lang/Boolean;
+.field public B:Ljava/lang/String;
 
-.field public C:Ljava/lang/String;
+.field public C:Ljava/lang/Boolean;
 
-.field public D:LNe/a;
+.field public D:Ljava/lang/String;
 
-.field public E:LNe/a;
+.field public E:LPe/a;
 
-.field public F:LNe/a;
+.field public F:LPe/a;
 
-.field public G:LNe/d;
+.field public G:LPe/a;
 
-.field public H:Z
+.field public H:LPe/d;
 
-.field public final v:LI7/g;
+.field public I:Z
 
-.field public w:Ljava/lang/CharSequence;
+.field public final w:Lio/sentry/internal/debugmeta/c;
 
 .field public x:Ljava/lang/CharSequence;
 
-.field public y:Ljava/lang/String;
+.field public y:Ljava/lang/CharSequence;
 
 .field public z:Ljava/lang/String;
 
@@ -42,7 +42,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, LOe/p;
+    new-instance v0, LQe/p;
 
     .line 2
     .line 3
@@ -61,12 +61,12 @@
     const/4 v4, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LOe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2, v3, v4}, LQe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v1, LOe/w;->a:LOe/x;
+    sget-object v1, LQe/w;->a:LQe/x;
 
     .line 14
     .line 15
@@ -78,7 +78,7 @@
     const/4 v1, 0x1
 
     .line 19
-    new-array v1, v1, [LVe/e;
+    new-array v1, v1, [LXe/e;
 
     .line 20
     .line 21
@@ -86,11 +86,11 @@
 
     .line 22
     .line 23
-    sput-object v1, Lcom/remote/widget/dialog/MessageDialog;->J:[LVe/e;
+    sput-object v1, Lcom/remote/widget/dialog/MessageDialog;->K:[LXe/e;
 
     .line 24
     .line 25
-    new-instance v0, LQ4/a;
+    new-instance v0, Lp8/d;
 
     .line 26
     .line 27
@@ -99,7 +99,7 @@
     .line 28
     .line 29
     .line 30
-    sput-object v0, Lcom/remote/widget/dialog/MessageDialog;->I:LQ4/a;
+    sput-object v0, Lcom/remote/widget/dialog/MessageDialog;->J:Lp8/d;
 
     .line 31
     .line 32
@@ -115,11 +115,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, LWd/p;->i:LWd/p;
+    sget-object v0, LYd/p;->i:LYd/p;
 
     .line 5
     .line 6
-    invoke-static {p0, v0}, Lp4/g;->i(Landroidx/fragment/app/Fragment;LNe/d;)LI7/g;
+    invoke-static {p0, v0}, LE/e;->m(Landroidx/fragment/app/Fragment;LPe/d;)Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
@@ -127,7 +127,7 @@
     move-result-object v0
 
     .line 10
-    iput-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->v:LI7/g;
+    iput-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->w:Lio/sentry/internal/debugmeta/c;
 
     .line 11
     .line 12
@@ -135,27 +135,27 @@
 
     .line 13
     .line 14
-    iput-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->w:Ljava/lang/CharSequence;
+    iput-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->x:Ljava/lang/CharSequence;
 
     .line 15
     .line 16
-    iput-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->x:Ljava/lang/CharSequence;
+    iput-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->y:Ljava/lang/CharSequence;
 
     .line 17
     .line 18
-    iput-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->y:Ljava/lang/String;
+    iput-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->z:Ljava/lang/String;
 
     .line 19
     .line 20
-    iput-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->z:Ljava/lang/String;
+    iput-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->A:Ljava/lang/String;
 
     .line 21
     .line 22
-    iput-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->A:Ljava/lang/String;
+    iput-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->B:Ljava/lang/String;
 
     .line 23
     .line 24
-    iput-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->C:Ljava/lang/String;
+    iput-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->D:Ljava/lang/String;
 
     .line 25
     .line 26
@@ -164,11 +164,11 @@
 
 
 # virtual methods
-.method public final D()LVd/b;
+.method public final D()LXd/b;
     .locals 2
 
     .line 1
-    sget-object v0, Lcom/remote/widget/dialog/MessageDialog;->J:[LVe/e;
+    sget-object v0, Lcom/remote/widget/dialog/MessageDialog;->K:[LXe/e;
 
     .line 2
     .line 3
@@ -179,11 +179,11 @@
 
     .line 5
     .line 6
-    iget-object v1, p0, Lcom/remote/widget/dialog/MessageDialog;->v:LI7/g;
+    iget-object v1, p0, Lcom/remote/widget/dialog/MessageDialog;->w:Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v1, p0, v0}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
+    invoke-virtual {v1, p0, v0}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
 
     .line 9
     .line 10
@@ -191,7 +191,7 @@
     move-result-object v0
 
     .line 12
-    check-cast v0, LVd/b;
+    check-cast v0, LXd/b;
 
     .line 13
     .line 14
@@ -202,7 +202,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p1}, Lm5/e;->N(I)Ljava/lang/CharSequence;
+    invoke-static {p1}, LD5/a;->U(I)Ljava/lang/CharSequence;
 
     .line 2
     .line 3
@@ -210,7 +210,7 @@
     move-result-object p1
 
     .line 5
-    iput-object p1, p0, Lcom/remote/widget/dialog/MessageDialog;->x:Ljava/lang/CharSequence;
+    iput-object p1, p0, Lcom/remote/widget/dialog/MessageDialog;->y:Ljava/lang/CharSequence;
 
     .line 6
     .line 7
@@ -221,7 +221,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p1}, Lm5/e;->N(I)Ljava/lang/CharSequence;
+    invoke-static {p1}, LD5/a;->U(I)Ljava/lang/CharSequence;
 
     .line 2
     .line 3
@@ -229,7 +229,7 @@
     move-result-object p1
 
     .line 5
-    iput-object p1, p0, Lcom/remote/widget/dialog/MessageDialog;->w:Ljava/lang/CharSequence;
+    iput-object p1, p0, Lcom/remote/widget/dialog/MessageDialog;->x:Ljava/lang/CharSequence;
 
     .line 6
     .line 7
@@ -253,7 +253,7 @@
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p0, p1, v0}, Landroidx/fragment/app/DialogFragment;->t(II)V
+    invoke-virtual {p0, p1, v0}, Landroidx/fragment/app/DialogFragment;->q(II)V
 
     .line 9
     .line 10
@@ -269,12 +269,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 7
     .line 8
@@ -282,7 +282,7 @@
     move-result-object p1
 
     .line 10
-    iget-object p1, p1, LVd/b;->a:Lcom/remote/widget/view/RoundCornerConstraintLayout;
+    iget-object p1, p1, LXd/b;->a:Lcom/remote/widget/view/RoundCornerConstraintLayout;
 
     .line 11
     .line 12
@@ -290,7 +290,7 @@
 
     .line 13
     .line 14
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -306,7 +306,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -316,7 +316,7 @@
     .line 7
     .line 8
     .line 9
-    iget-object p1, p0, Lcom/remote/widget/dialog/MessageDialog;->B:Ljava/lang/Boolean;
+    iget-object p1, p0, Lcom/remote/widget/dialog/MessageDialog;->C:Ljava/lang/Boolean;
 
     .line 10
     .line 11
@@ -324,7 +324,7 @@
 
     .line 12
     .line 13
-    iget-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->G:LNe/d;
+    iget-object v0, p0, Lcom/remote/widget/dialog/MessageDialog;->H:LPe/d;
 
     .line 14
     .line 15
@@ -332,7 +332,7 @@
 
     .line 16
     .line 17
-    invoke-interface {v0, p1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -349,7 +349,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -359,7 +359,7 @@
     .line 7
     .line 8
     .line 9
-    sget-object p1, Lha/s;->a:Lye/p;
+    sget-object p1, Lja/q;->a:LAe/q;
 
     .line 10
     .line 11
@@ -375,12 +375,12 @@
 
     .line 16
     .line 17
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
     .line 19
     .line 20
-    invoke-static {p1}, Lha/s;->h(Landroid/content/Context;)I
+    invoke-static {p1}, Lja/q;->h(Landroid/content/Context;)I
 
     .line 21
     .line 22
@@ -396,7 +396,7 @@
     move-result-object v0
 
     .line 28
-    invoke-static {v0, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 29
     .line 30
@@ -441,7 +441,7 @@
 
     .line 50
     .line 51
-    invoke-static {p2, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 52
     .line 53
@@ -450,7 +450,7 @@
 
     .line 55
     .line 56
-    invoke-static {p2, v0}, Lm5/e;->C(Landroid/content/res/Resources;I)I
+    invoke-static {p2, v0}, LD5/a;->B(Landroid/content/res/Resources;I)I
 
     .line 57
     .line 58
@@ -487,7 +487,7 @@
 
     .line 72
     .line 73
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->w()Z
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->v()Z
 
     .line 74
     .line 75
@@ -503,7 +503,7 @@
 
     .line 80
     .line 81
-    invoke-static {p1}, Lm5/e;->E(I)I
+    invoke-static {p1}, LD5/a;->D(I)I
 
     .line 82
     .line 83
@@ -521,7 +521,7 @@
     .line 88
     .line 89
     :cond_1
-    iget-object p1, p0, Lcom/remote/widget/dialog/MessageDialog;->y:Ljava/lang/String;
+    iget-object p1, p0, Lcom/remote/widget/dialog/MessageDialog;->z:Ljava/lang/String;
 
     .line 90
     .line 91
@@ -557,7 +557,7 @@
     .line 103
     .line 104
     .line 105
-    invoke-static {p1}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {p1}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 106
     .line 107
@@ -566,11 +566,11 @@
 
     .line 109
     :cond_3
-    iput-object p1, p0, Lcom/remote/widget/dialog/MessageDialog;->y:Ljava/lang/String;
+    iput-object p1, p0, Lcom/remote/widget/dialog/MessageDialog;->z:Ljava/lang/String;
 
     .line 110
     .line 111
-    iget-object p1, p0, Lcom/remote/widget/dialog/MessageDialog;->z:Ljava/lang/String;
+    iget-object p1, p0, Lcom/remote/widget/dialog/MessageDialog;->A:Ljava/lang/String;
 
     .line 112
     .line 113
@@ -599,7 +599,7 @@
     .line 123
     .line 124
     .line 125
-    invoke-static {p1}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {p1}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 126
     .line 127
@@ -608,11 +608,11 @@
 
     .line 129
     :cond_5
-    iput-object v1, p0, Lcom/remote/widget/dialog/MessageDialog;->z:Ljava/lang/String;
+    iput-object v1, p0, Lcom/remote/widget/dialog/MessageDialog;->A:Ljava/lang/String;
 
     .line 130
     .line 131
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 132
     .line 133
@@ -620,11 +620,11 @@
     move-result-object p1
 
     .line 135
-    iget-object p1, p1, LVd/b;->i:Lcom/remote/widget/view/MediumBoldTextView;
+    iget-object p1, p1, LXd/b;->i:Lcom/remote/widget/view/MediumBoldTextView;
 
     .line 136
     .line 137
-    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->w:Ljava/lang/CharSequence;
+    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->x:Ljava/lang/CharSequence;
 
     .line 138
     .line 139
@@ -633,7 +633,7 @@
     .line 140
     .line 141
     .line 142
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 143
     .line 144
@@ -641,11 +641,11 @@
     move-result-object p1
 
     .line 146
-    iget-object p1, p1, LVd/b;->i:Lcom/remote/widget/view/MediumBoldTextView;
+    iget-object p1, p1, LXd/b;->i:Lcom/remote/widget/view/MediumBoldTextView;
 
     .line 147
     .line 148
-    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->w:Ljava/lang/CharSequence;
+    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->x:Ljava/lang/CharSequence;
 
     .line 149
     .line 150
@@ -684,7 +684,7 @@
     .line 163
     .line 164
     .line 165
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 166
     .line 167
@@ -692,11 +692,11 @@
     move-result-object p1
 
     .line 169
-    iget-object p1, p1, LVd/b;->e:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/b;->e:Landroid/widget/TextView;
 
     .line 170
     .line 171
-    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->x:Ljava/lang/CharSequence;
+    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->y:Ljava/lang/CharSequence;
 
     .line 172
     .line 173
@@ -705,7 +705,7 @@
     .line 174
     .line 175
     .line 176
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 177
     .line 178
@@ -713,11 +713,11 @@
     move-result-object p1
 
     .line 180
-    iget-object p1, p1, LVd/b;->e:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/b;->e:Landroid/widget/TextView;
 
     .line 181
     .line 182
-    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->x:Ljava/lang/CharSequence;
+    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->y:Ljava/lang/CharSequence;
 
     .line 183
     .line 184
@@ -749,7 +749,7 @@
     .line 194
     .line 195
     .line 196
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 197
     .line 198
@@ -757,25 +757,25 @@
     move-result-object p1
 
     .line 200
-    iget-object p1, p1, LVd/b;->b:Landroid/widget/ImageView;
+    iget-object p1, p1, LXd/b;->b:Landroid/widget/ImageView;
 
     .line 201
     .line 202
-    new-instance p2, LWd/o;
+    new-instance p2, LYd/o;
 
     .line 203
     .line 204
-    invoke-direct {p2, p0, v2}, LWd/o;-><init>(Lcom/remote/widget/dialog/MessageDialog;I)V
+    invoke-direct {p2, p0, v2}, LYd/o;-><init>(Lcom/remote/widget/dialog/MessageDialog;I)V
 
     .line 205
     .line 206
     .line 207
-    invoke-static {p1, p2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p1, p2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 208
     .line 209
     .line 210
-    iget-object p1, p0, Lcom/remote/widget/dialog/MessageDialog;->B:Ljava/lang/Boolean;
+    iget-object p1, p0, Lcom/remote/widget/dialog/MessageDialog;->C:Ljava/lang/Boolean;
 
     .line 211
     .line 212
@@ -791,7 +791,7 @@
     move-result p1
 
     .line 218
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 219
     .line 220
@@ -799,7 +799,7 @@
     move-result-object p2
 
     .line 222
-    iget-object p2, p2, LVd/b;->c:Landroidx/constraintlayout/widget/Group;
+    iget-object p2, p2, LXd/b;->c:Landroidx/constraintlayout/widget/Group;
 
     .line 223
     .line 224
@@ -808,7 +808,7 @@
     .line 225
     .line 226
     .line 227
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 228
     .line 229
@@ -816,7 +816,7 @@
     move-result-object p2
 
     .line 231
-    iget-object p2, p2, LVd/b;->b:Landroid/widget/ImageView;
+    iget-object p2, p2, LXd/b;->b:Landroid/widget/ImageView;
 
     .line 232
     .line 233
@@ -825,7 +825,7 @@
     .line 234
     .line 235
     .line 236
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 237
     .line 238
@@ -833,11 +833,11 @@
     move-result-object p1
 
     .line 240
-    iget-object p1, p1, LVd/b;->d:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/b;->d:Landroid/widget/TextView;
 
     .line 241
     .line 242
-    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->C:Ljava/lang/String;
+    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->D:Ljava/lang/String;
 
     .line 243
     .line 244
@@ -847,7 +847,7 @@
     .line 246
     .line 247
     :cond_8
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 248
     .line 249
@@ -855,7 +855,7 @@
     move-result-object p1
 
     .line 251
-    iget-object p1, p1, LVd/b;->h:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/b;->h:Landroid/widget/TextView;
 
     .line 252
     .line 253
@@ -864,7 +864,7 @@
     .line 254
     .line 255
     .line 256
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 257
     .line 258
@@ -872,11 +872,11 @@
     move-result-object p1
 
     .line 260
-    iget-object p1, p1, LVd/b;->h:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/b;->h:Landroid/widget/TextView;
 
     .line 261
     .line 262
-    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->y:Ljava/lang/String;
+    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->z:Ljava/lang/String;
 
     .line 263
     .line 264
@@ -885,7 +885,7 @@
     .line 265
     .line 266
     .line 267
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 268
     .line 269
@@ -893,11 +893,11 @@
     move-result-object p1
 
     .line 271
-    iget-object p1, p1, LVd/b;->g:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/b;->g:Landroid/widget/TextView;
 
     .line 272
     .line 273
-    iget-boolean p2, p0, Lcom/remote/widget/dialog/MessageDialog;->H:Z
+    iget-boolean p2, p0, Lcom/remote/widget/dialog/MessageDialog;->I:Z
 
     .line 274
     .line 275
@@ -914,7 +914,7 @@
     .line 279
     .line 280
     .line 281
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 282
     .line 283
@@ -922,11 +922,11 @@
     move-result-object p1
 
     .line 285
-    iget-object p1, p1, LVd/b;->g:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/b;->g:Landroid/widget/TextView;
 
     .line 286
     .line 287
-    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->z:Ljava/lang/String;
+    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->A:Ljava/lang/String;
 
     .line 288
     .line 289
@@ -935,7 +935,7 @@
     .line 290
     .line 291
     .line 292
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 293
     .line 294
@@ -943,20 +943,20 @@
     move-result-object p1
 
     .line 296
-    iget-object p1, p1, LVd/b;->f:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/b;->f:Landroid/widget/TextView;
 
     .line 297
     .line 298
-    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->A:Ljava/lang/String;
+    iget-object p2, p0, Lcom/remote/widget/dialog/MessageDialog;->B:Ljava/lang/String;
 
     .line 299
     .line 300
-    invoke-static {p1, p2}, Lba/n;->y(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
+    invoke-static {p1, p2}, Lda/o;->y(Landroid/widget/TextView;Ljava/lang/CharSequence;)V
 
     .line 301
     .line 302
     .line 303
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 304
     .line 305
@@ -964,28 +964,28 @@
     move-result-object p1
 
     .line 307
-    iget-object p1, p1, LVd/b;->h:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/b;->h:Landroid/widget/TextView;
 
     .line 308
     .line 309
-    new-instance p2, LWd/o;
+    new-instance p2, LYd/o;
 
     .line 310
     .line 311
     const/4 v1, 0x1
 
     .line 312
-    invoke-direct {p2, p0, v1}, LWd/o;-><init>(Lcom/remote/widget/dialog/MessageDialog;I)V
+    invoke-direct {p2, p0, v1}, LYd/o;-><init>(Lcom/remote/widget/dialog/MessageDialog;I)V
 
     .line 313
     .line 314
     .line 315
-    invoke-static {p1, p2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p1, p2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 316
     .line 317
     .line 318
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 319
     .line 320
@@ -993,25 +993,25 @@
     move-result-object p1
 
     .line 322
-    iget-object p1, p1, LVd/b;->g:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/b;->g:Landroid/widget/TextView;
 
     .line 323
     .line 324
-    new-instance p2, LWd/o;
+    new-instance p2, LYd/o;
 
     .line 325
     .line 326
-    invoke-direct {p2, p0, v0}, LWd/o;-><init>(Lcom/remote/widget/dialog/MessageDialog;I)V
+    invoke-direct {p2, p0, v0}, LYd/o;-><init>(Lcom/remote/widget/dialog/MessageDialog;I)V
 
     .line 327
     .line 328
     .line 329
-    invoke-static {p1, p2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p1, p2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 330
     .line 331
     .line 332
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LVd/b;
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/MessageDialog;->D()LXd/b;
 
     .line 333
     .line 334
@@ -1019,23 +1019,23 @@
     move-result-object p1
 
     .line 336
-    iget-object p1, p1, LVd/b;->f:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/b;->f:Landroid/widget/TextView;
 
     .line 337
     .line 338
-    new-instance p2, LWd/o;
+    new-instance p2, LYd/o;
 
     .line 339
     .line 340
     const/4 v0, 0x3
 
     .line 341
-    invoke-direct {p2, p0, v0}, LWd/o;-><init>(Lcom/remote/widget/dialog/MessageDialog;I)V
+    invoke-direct {p2, p0, v0}, LYd/o;-><init>(Lcom/remote/widget/dialog/MessageDialog;I)V
 
     .line 342
     .line 343
     .line 344
-    invoke-static {p1, p2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p1, p2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 345
     .line 346

@@ -3,12 +3,12 @@ package com.xiaomi.push;
 import android.content.Context;
 import java.util.concurrent.Callable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class bv implements Callable<String> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ Context f31091a;
+    final /* synthetic */ Context f30308a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     final /* synthetic */ bu f141a;
@@ -18,13 +18,13 @@ class bv implements Callable<String> {
 
     public bv(bu buVar, Context context, String str) {
         this.f141a = buVar;
-        this.f31091a = context;
+        this.f30308a = context;
         this.f142a = str;
     }
 
     @Override // java.util.concurrent.Callable
     /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
     public String call() {
-        return String.valueOf(com.xiaomi.push.service.a.a(this.f31091a, this.f142a));
+        return String.valueOf(com.xiaomi.push.service.a.a(this.f30308a, this.f142a));
     }
 }

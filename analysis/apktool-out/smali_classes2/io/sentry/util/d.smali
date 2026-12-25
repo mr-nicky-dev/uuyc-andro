@@ -1,6 +1,6 @@
 .class public final Lio/sentry/util/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -87,7 +87,7 @@
 
     .line 16
     .line 17
-    invoke-interface {v1}, Lio/sentry/util/c;->e()Ljava/lang/Object;
+    invoke-interface {v1}, Lio/sentry/util/c;->c()Ljava/lang/Object;
 
     .line 18
     .line 19

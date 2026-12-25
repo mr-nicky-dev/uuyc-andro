@@ -1,66 +1,66 @@
 package com.remote.proto;
 
-import Bf.s;
-import Bf.z;
-import Oe.k;
-import Of.l;
-import com.heytap.mcssdk.constant.b;
-import da.h;
-import p027bc.C1284g6;
-import p027bc.U3;
-import p257rb.a;
+import Df.s;
+import Df.z;
+import Qe.k;
+import Y4.b;
+import fa.h;
+import og.c;
+import p057dc.C1474g6;
+import p057dc.U3;
+import p284tb.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class Ime extends RomMessage {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public String f29621d;
+    public String f28835d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f29622e;
+    public int f28836e;
 
     public Ime() {
         super(0);
-        this.f29621d = "";
+        this.f28835d = "";
     }
 
-    @Override // com.remote.proto.RomMessage, p012ac.k
+    @Override // com.remote.proto.RomMessage, p044cc.k
     public final void a(U3 u10) {
         super.a(u10);
-        C1284g6 c1284g6 = u10.f21091m;
-        if (c1284g6 != null) {
-            s sVar = h.f32575a;
-            String str = c1284g6.f21380e;
+        C1474g6 c1474g6 = u10.f32315m;
+        if (c1474g6 != null) {
+            s sVar = h.f36221a;
+            String str = c1474g6.f32604e;
             Object objB = null;
             try {
                 if (str.length() != 0) {
-                    s sVar2 = h.f32575a;
+                    s sVar2 = h.f36221a;
                     sVar2.getClass();
-                    objB = sVar2.b(l.K(z.Companion.serializer()), str);
+                    objB = sVar2.b(b.A(z.Companion.serializer()), str);
                 }
             } catch (Exception e5) {
                 a.c("JsonIO", str, e5);
             }
             z zVar = (z) objB;
             if (zVar != null) {
-                String strS = p179m5.a.S(zVar, "action", "");
-                if (strS == null) {
-                    strS = "";
+                String strK = c.K(zVar, "action", "");
+                if (strK == null) {
+                    strK = "";
                 }
-                this.f29621d = strS;
-                z zVarQ = p179m5.a.Q(zVar, "position");
-                if (zVarQ != null) {
-                    String strS2 = p179m5.a.S(zVarQ, b.f25274b, "");
-                    int i10 = 0;
-                    int iO = p179m5.a.O(0, zVarQ, "onscreen_y");
-                    int iO2 = p179m5.a.O(0, zVarQ, "height");
-                    if (!k.a(strS2, "webview")) {
-                        i10 = iO + iO2;
-                    } else if (iO > 0) {
-                        i10 = iO;
+                this.f28835d = strK;
+                z zVarI = c.I(zVar, "position");
+                if (zVarI != null) {
+                    String strK2 = c.K(zVarI, com.heytap.mcssdk.constant.b.f24507b, "");
+                    int i7 = 0;
+                    int iG = c.G(0, zVarI, "onscreen_y");
+                    int iG2 = c.G(0, zVarI, "height");
+                    if (!k.a(strK2, "webview")) {
+                        i7 = iG + iG2;
+                    } else if (iG > 0) {
+                        i7 = iG;
                     }
-                    this.f29622e = i10;
+                    this.f28836e = i7;
                 }
             }
         }

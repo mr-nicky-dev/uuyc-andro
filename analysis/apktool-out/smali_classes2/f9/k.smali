@@ -1,342 +1,1201 @@
 .class public final Lf9/k;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/j;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lhf/h;
+.implements LPe/f;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lf9/m;
+.field public b:I
+
+.field public final synthetic c:LW9/w;
+
+.field public final synthetic d:Lwa/c0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lf9/m;I)V
+.method public synthetic constructor <init>(LW9/w;Lwa/c0;LEe/e;I)V
     .locals 0
 
     .line 1
-    iput p2, p0, Lf9/k;->a:I
+    iput p4, p0, Lf9/k;->a:I
 
     .line 2
     .line 3
-    iput-object p1, p0, Lf9/k;->b:Lf9/m;
+    iput-object p1, p0, Lf9/k;->c:LW9/w;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, Lf9/k;->d:Lwa/c0;
 
     .line 6
     .line 7
+    const/4 p1, 0x2
+
     .line 8
+    invoke-direct {p0, p1, p3}, LGe/j;-><init>(ILEe/e;)V
+
+    .line 9
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Ljava/lang/Object;LCe/d;)Ljava/lang/Object;
-    .locals 8
+.method public final create(Ljava/lang/Object;LEe/e;)LEe/e;
+    .locals 3
 
     .line 1
-    iget p2, p0, Lf9/k;->a:I
+    iget p1, p0, Lf9/k;->a:I
 
     .line 2
     .line 3
-    packed-switch p2, :pswitch_data_0
+    packed-switch p1, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    check-cast p1, Ljava/lang/Number;
+    new-instance p1, Lf9/k;
 
     .line 7
     .line 8
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+    iget-object v0, p0, Lf9/k;->d:Lwa/c0;
 
     .line 9
     .line 10
+    const/4 v1, 0x6
+
     .line 11
-    move-result p1
+    iget-object v2, p0, Lf9/k;->c:LW9/w;
 
     .line 12
-    iget-object p2, p0, Lf9/k;->b:Lf9/m;
-
     .line 13
-    .line 14
-    iget-object v0, p2, Lf9/m;->d:Lf9/b;
+    invoke-direct {p1, v2, v0, p2, v1}, Lf9/k;-><init>(LW9/w;Lwa/c0;LEe/e;I)V
 
+    .line 14
     .line 15
     .line 16
-    const/4 p2, 0x2
+    return-object p1
 
     .line 17
-    if-eq p1, p2, :cond_0
+    :pswitch_0
+    new-instance p1, Lf9/k;
 
     .line 18
     .line 19
-    const/4 p2, 0x3
+    iget-object v0, p0, Lf9/k;->d:Lwa/c0;
 
     .line 20
-    if-eq p1, p2, :cond_0
-
     .line 21
+    const/4 v1, 0x5
+
     .line 22
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    iget-object v2, p0, Lf9/k;->c:LW9/w;
 
     .line 23
     .line 24
+    invoke-direct {p1, v2, v0, p2, v1}, Lf9/k;-><init>(LW9/w;Lwa/c0;LEe/e;I)V
+
     .line 25
-    move-result-object p1
-
     .line 26
-    filled-new-array {p1}, [Ljava/lang/Object;
-
     .line 27
-    .line 28
-    .line 29
-    move-result-object p1
+    return-object p1
 
+    .line 28
+    :pswitch_1
+    new-instance p1, Lf9/k;
+
+    .line 29
     .line 30
-    const-string p2, "\u6279\u6ce8\u5931\u8d25\uff0c\u9519\u8bef\u7801 %1$d"
+    iget-object v0, p0, Lf9/k;->d:Lwa/c0;
 
     .line 31
     .line 32
-    invoke-static {p2, p1}, Lba/g;->d(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    const/4 v1, 0x4
 
     .line 33
+    iget-object v2, p0, Lf9/k;->c:LW9/w;
+
     .line 34
     .line 35
-    move-result-object p1
+    invoke-direct {p1, v2, v0, p2, v1}, Lf9/k;-><init>(LW9/w;Lwa/c0;LEe/e;I)V
 
     .line 36
-    :goto_0
-    move-object v1, p1
-
     .line 37
-    goto :goto_1
-
     .line 38
-    :cond_0
-    const-string p1, "\u8bf7\u5148\u89e3\u9501\u88ab\u63a7\u7aef"
+    return-object p1
 
     .line 39
-    .line 40
-    goto :goto_0
+    :pswitch_2
+    new-instance p1, Lf9/k;
 
+    .line 40
     .line 41
-    :goto_1
-    new-instance v4, Ljava/lang/Long;
+    iget-object v0, p0, Lf9/k;->d:Lwa/c0;
 
     .line 42
     .line 43
-    const-wide/16 p1, 0x7d0
+    const/4 v1, 0x3
 
     .line 44
-    .line 45
-    invoke-direct {v4, p1, p2}, Ljava/lang/Long;-><init>(J)V
+    iget-object v2, p0, Lf9/k;->c:LW9/w;
 
+    .line 45
     .line 46
+    invoke-direct {p1, v2, v0, p2, v1}, Lf9/k;-><init>(LW9/w;Lwa/c0;LEe/e;I)V
+
     .line 47
     .line 48
-    const/4 v6, 0x0
-
     .line 49
-    const/16 v7, 0x76
+    return-object p1
 
     .line 50
-    .line 51
-    const/4 v2, 0x0
+    :pswitch_3
+    new-instance p1, Lf9/k;
 
+    .line 51
     .line 52
-    const/4 v3, 0x0
+    iget-object v0, p0, Lf9/k;->d:Lwa/c0;
 
     .line 53
-    const/4 v5, 0x0
-
     .line 54
-    invoke-static/range {v0 .. v7}, Lf9/b;->b(Lf9/b;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Long;LNe/a;LNe/a;I)J
+    const/4 v1, 0x2
 
     .line 55
+    iget-object v2, p0, Lf9/k;->c:LW9/w;
+
     .line 56
     .line 57
-    sget-object p1, Lye/A;->a:Lye/A;
+    invoke-direct {p1, v2, v0, p2, v1}, Lf9/k;-><init>(LW9/w;Lwa/c0;LEe/e;I)V
 
     .line 58
     .line 59
+    .line 60
     return-object p1
 
-    .line 60
+    .line 61
+    :pswitch_4
+    new-instance p1, Lf9/k;
+
+    .line 62
+    .line 63
+    iget-object v0, p0, Lf9/k;->d:Lwa/c0;
+
+    .line 64
+    .line 65
+    const/4 v1, 0x1
+
+    .line 66
+    iget-object v2, p0, Lf9/k;->c:LW9/w;
+
+    .line 67
+    .line 68
+    invoke-direct {p1, v2, v0, p2, v1}, Lf9/k;-><init>(LW9/w;Lwa/c0;LEe/e;I)V
+
+    .line 69
+    .line 70
+    .line 71
+    return-object p1
+
+    .line 72
+    :pswitch_5
+    new-instance p1, Lf9/k;
+
+    .line 73
+    .line 74
+    iget-object v0, p0, Lf9/k;->d:Lwa/c0;
+
+    .line 75
+    .line 76
+    const/4 v1, 0x0
+
+    .line 77
+    iget-object v2, p0, Lf9/k;->c:LW9/w;
+
+    .line 78
+    .line 79
+    invoke-direct {p1, v2, v0, p2, v1}, Lf9/k;-><init>(LW9/w;Lwa/c0;LEe/e;I)V
+
+    .line 80
+    .line 81
+    .line 82
+    return-object p1
+
+    .line 83
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lf9/k;->a:I
+
+    .line 2
+    .line 3
+    check-cast p1, Lgf/B;
+
+    .line 4
+    .line 5
+    check-cast p2, LEe/e;
+
+    .line 6
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {p0, p1, p2}, Lf9/k;->create(Ljava/lang/Object;LEe/e;)LEe/e;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    check-cast p1, Lf9/k;
+
+    .line 15
+    .line 16
+    sget-object p2, LAe/C;->a:LAe/C;
+
+    .line 17
+    .line 18
+    invoke-virtual {p1, p2}, Lf9/k;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p1
+
+    .line 22
+    return-object p1
+
+    .line 23
     :pswitch_0
-    check-cast p1, Ljava/lang/Number;
+    invoke-virtual {p0, p1, p2}, Lf9/k;->create(Ljava/lang/Object;LEe/e;)LEe/e;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object p1
+
+    .line 27
+    check-cast p1, Lf9/k;
+
+    .line 28
+    .line 29
+    sget-object p2, LAe/C;->a:LAe/C;
+
+    .line 30
+    .line 31
+    invoke-virtual {p1, p2}, Lf9/k;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object p1
+
+    .line 35
+    return-object p1
+
+    .line 36
+    :pswitch_1
+    invoke-virtual {p0, p1, p2}, Lf9/k;->create(Ljava/lang/Object;LEe/e;)LEe/e;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object p1
+
+    .line 40
+    check-cast p1, Lf9/k;
+
+    .line 41
+    .line 42
+    sget-object p2, LAe/C;->a:LAe/C;
+
+    .line 43
+    .line 44
+    invoke-virtual {p1, p2}, Lf9/k;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-object p1
+
+    .line 48
+    return-object p1
+
+    .line 49
+    :pswitch_2
+    invoke-virtual {p0, p1, p2}, Lf9/k;->create(Ljava/lang/Object;LEe/e;)LEe/e;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object p1
+
+    .line 53
+    check-cast p1, Lf9/k;
+
+    .line 54
+    .line 55
+    sget-object p2, LAe/C;->a:LAe/C;
+
+    .line 56
+    .line 57
+    invoke-virtual {p1, p2}, Lf9/k;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object p1
 
     .line 61
+    return-object p1
+
     .line 62
-    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+    :pswitch_3
+    invoke-virtual {p0, p1, p2}, Lf9/k;->create(Ljava/lang/Object;LEe/e;)LEe/e;
 
     .line 63
     .line 64
     .line 65
-    move-result p1
+    move-result-object p1
 
     .line 66
-    iget-object p2, p0, Lf9/k;->b:Lf9/m;
+    check-cast p1, Lf9/k;
 
     .line 67
     .line 68
-    iget-object v0, p2, Lf9/m;->d:Lf9/b;
+    sget-object p2, LAe/C;->a:LAe/C;
 
     .line 69
     .line 70
-    iget-object p2, p2, Lf9/m;->f:Lg9/b0;
+    invoke-virtual {p1, p2}, Lf9/k;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 71
     .line 72
-    invoke-virtual {p2}, Lg9/b0;->D()Lic/f;
-
     .line 73
+    move-result-object p1
+
     .line 74
+    return-object p1
+
     .line 75
-    move-result-object p2
+    :pswitch_4
+    invoke-virtual {p0, p1, p2}, Lf9/k;->create(Ljava/lang/Object;LEe/e;)LEe/e;
 
     .line 76
-    if-eqz p2, :cond_1
-
     .line 77
     .line 78
-    invoke-virtual {p2}, Lic/f;->a()Z
+    move-result-object p1
 
     .line 79
+    check-cast p1, Lf9/k;
+
     .line 80
     .line 81
-    move-result p2
+    sget-object p2, LAe/C;->a:LAe/C;
 
     .line 82
-    const/4 v1, 0x1
-
     .line 83
-    if-ne p2, v1, :cond_1
+    invoke-virtual {p1, p2}, Lf9/k;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 84
     .line 85
-    if-ne p1, v1, :cond_1
-
     .line 86
+    move-result-object p1
+
     .line 87
-    const-string p1, "\u88ab\u63a7\u7aef\u672a\u5f00\u542f\u60ac\u6d6e\u7a97\u6743\u9650\u3002"
+    return-object p1
 
     .line 88
+    :pswitch_5
+    invoke-virtual {p0, p1, p2}, Lf9/k;->create(Ljava/lang/Object;LEe/e;)LEe/e;
+
     .line 89
-    :goto_2
-    move-object v1, p1
-
     .line 90
-    goto :goto_4
-
     .line 91
-    :cond_1
-    const/4 p2, 0x2
+    move-result-object p1
 
     .line 92
-    if-eq p1, p2, :cond_3
+    check-cast p1, Lf9/k;
 
     .line 93
     .line 94
-    const/4 p2, 0x3
+    sget-object p2, LAe/C;->a:LAe/C;
 
     .line 95
-    if-ne p1, p2, :cond_2
-
     .line 96
+    invoke-virtual {p1, p2}, Lf9/k;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 97
+    .line 98
+    .line 99
+    move-result-object p1
+
+    .line 100
+    return-object p1
+
+    .line 101
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 7
+
+    .line 1
+    iget v0, p0, Lf9/k;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object v0, LFe/a;->a:LFe/a;
+
+    .line 7
+    .line 8
+    iget v1, p0, Lf9/k;->b:I
+
+    .line 9
+    .line 10
+    const/4 v2, 0x1
+
+    .line 11
+    if-eqz v1, :cond_1
+
+    .line 12
+    .line 13
+    if-ne v1, v2, :cond_0
+
+    .line 14
+    .line 15
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 16
+    .line 17
+    .line 18
+    move-object v5, p0
+
+    .line 19
+    goto :goto_0
+
+    .line 20
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 21
+    .line 22
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 23
+    .line 24
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 25
+    .line 26
+    .line 27
+    throw p1
+
+    .line 28
+    :cond_1
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 29
+    .line 30
+    .line 31
+    iput v2, p0, Lf9/k;->b:I
+
+    .line 32
+    .line 33
+    iget-object v1, p0, Lf9/k;->c:LW9/w;
+
+    .line 34
+    .line 35
+    iget-object v2, p0, Lf9/k;->d:Lwa/c0;
+
+    .line 36
+    .line 37
+    const/4 v3, 0x0
+
+    .line 38
+    const/4 v4, 0x0
+
+    .line 39
+    const/16 v6, 0x1c
+
+    .line 40
+    .line 41
+    move-object v5, p0
+
+    .line 42
+    invoke-static/range {v1 .. v6}, LW9/w;->x(LW9/w;Lwa/c0;Lwa/y;ZLEe/e;I)Ljava/lang/Object;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object p1
+
+    .line 46
+    if-ne p1, v0, :cond_2
+
+    .line 47
+    .line 48
+    goto :goto_1
+
+    .line 49
+    :cond_2
+    :goto_0
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 50
+    .line 51
+    :goto_1
+    return-object v0
+
+    .line 52
+    :pswitch_0
+    move-object v5, p0
+
+    .line 53
+    sget-object v0, LFe/a;->a:LFe/a;
+
+    .line 54
+    .line 55
+    iget v1, v5, Lf9/k;->b:I
+
+    .line 56
+    .line 57
+    const/4 v2, 0x1
+
+    .line 58
+    if-eqz v1, :cond_4
+
+    .line 59
+    .line 60
+    if-ne v1, v2, :cond_3
+
+    .line 61
+    .line 62
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 63
+    .line 64
+    .line 65
+    goto :goto_2
+
+    .line 66
+    :cond_3
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 67
+    .line 68
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 69
+    .line 70
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 71
+    .line 72
+    .line 73
+    throw p1
+
+    .line 74
+    :cond_4
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 75
+    .line 76
+    .line 77
+    iput v2, v5, Lf9/k;->b:I
+
+    .line 78
+    .line 79
+    iget-object v1, v5, Lf9/k;->c:LW9/w;
+
+    .line 80
+    .line 81
+    iget-object v2, v5, Lf9/k;->d:Lwa/c0;
+
+    .line 82
+    .line 83
+    const/4 v3, 0x0
+
+    .line 84
+    const/4 v4, 0x0
+
+    .line 85
+    const/16 v6, 0x1e
+
+    .line 86
+    .line 87
+    invoke-static/range {v1 .. v6}, LW9/w;->x(LW9/w;Lwa/c0;Lwa/y;ZLEe/e;I)Ljava/lang/Object;
+
+    .line 88
+    .line 89
+    .line 90
+    move-result-object p1
+
+    .line 91
+    if-ne p1, v0, :cond_5
+
+    .line 92
+    .line 93
     goto :goto_3
 
+    .line 94
+    :cond_5
+    :goto_2
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 95
+    .line 96
+    :goto_3
+    return-object v0
+
+    .line 97
+    :pswitch_1
+    move-object v5, p0
+
     .line 98
-    :cond_2
-    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    sget-object v0, LFe/a;->a:LFe/a;
 
     .line 99
     .line 100
-    .line 101
-    move-result-object p1
+    iget v1, v5, Lf9/k;->b:I
 
+    .line 101
     .line 102
-    filled-new-array {p1}, [Ljava/lang/Object;
+    const/4 v2, 0x1
 
     .line 103
+    if-eqz v1, :cond_7
+
     .line 104
     .line 105
-    move-result-object p1
+    if-ne v1, v2, :cond_6
 
     .line 106
-    const-string p2, "\u6279\u6ce8\u5f00\u542f\u5931\u8d25\uff0c\u9519\u8bef\u7801 %1$d"
-
     .line 107
-    .line 108
-    invoke-static {p2, p1}, Lba/g;->d(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
 
+    .line 108
     .line 109
     .line 110
+    goto :goto_4
+
     .line 111
-    move-result-object p1
+    :cond_6
+    new-instance p1, Ljava/lang/IllegalStateException;
 
     .line 112
-    goto :goto_2
-
     .line 113
-    :cond_3
-    :goto_3
-    const-string p1, "\u6279\u6ce8\u5f00\u542f\u5931\u8d25\uff0c\u8bf7\u5148\u89e3\u9501\u88ab\u63a7\u7aef"
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
 
     .line 114
     .line 115
-    goto :goto_2
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
     .line 116
-    :goto_4
-    new-instance v4, Ljava/lang/Long;
-
     .line 117
     .line 118
-    const-wide/16 p1, 0x7d0
+    throw p1
 
     .line 119
-    .line 120
-    invoke-direct {v4, p1, p2}, Ljava/lang/Long;-><init>(J)V
+    :cond_7
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
 
+    .line 120
     .line 121
     .line 122
-    .line 123
-    const/4 v6, 0x0
+    iput v2, v5, Lf9/k;->b:I
 
+    .line 123
     .line 124
-    const/16 v7, 0x76
+    iget-object v1, v5, Lf9/k;->c:LW9/w;
 
     .line 125
     .line 126
-    const/4 v2, 0x0
+    iget-object v2, v5, Lf9/k;->d:Lwa/c0;
 
     .line 127
+    .line 128
     const/4 v3, 0x0
 
-    .line 128
-    const/4 v5, 0x0
-
     .line 129
-    invoke-static/range {v0 .. v7}, Lf9/b;->b(Lf9/b;Ljava/lang/String;Ljava/lang/String;ZLjava/lang/Long;LNe/a;LNe/a;I)J
+    const/4 v4, 0x0
 
     .line 130
+    const/16 v6, 0x1e
+
     .line 131
     .line 132
-    sget-object p1, Lye/A;->a:Lye/A;
+    invoke-static/range {v1 .. v6}, LW9/w;->x(LW9/w;Lwa/c0;Lwa/y;ZLEe/e;I)Ljava/lang/Object;
 
     .line 133
     .line 134
-    return-object p1
-
     .line 135
+    move-result-object p1
+
+    .line 136
+    if-ne p1, v0, :cond_8
+
+    .line 137
+    .line 138
+    goto :goto_5
+
+    .line 139
+    :cond_8
+    :goto_4
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 140
+    .line 141
+    :goto_5
+    return-object v0
+
+    .line 142
+    :pswitch_2
+    move-object v5, p0
+
+    .line 143
+    sget-object v0, LFe/a;->a:LFe/a;
+
+    .line 144
+    .line 145
+    iget v1, v5, Lf9/k;->b:I
+
+    .line 146
+    .line 147
+    const/4 v2, 0x1
+
+    .line 148
+    if-eqz v1, :cond_a
+
+    .line 149
+    .line 150
+    if-ne v1, v2, :cond_9
+
+    .line 151
+    .line 152
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 153
+    .line 154
+    .line 155
+    goto :goto_6
+
+    .line 156
+    :cond_9
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 157
+    .line 158
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 159
+    .line 160
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 161
+    .line 162
+    .line 163
+    throw p1
+
+    .line 164
+    :cond_a
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 165
+    .line 166
+    .line 167
+    iput v2, v5, Lf9/k;->b:I
+
+    .line 168
+    .line 169
+    iget-object v1, v5, Lf9/k;->c:LW9/w;
+
+    .line 170
+    .line 171
+    iget-object v2, v5, Lf9/k;->d:Lwa/c0;
+
+    .line 172
+    .line 173
+    const/4 v3, 0x0
+
+    .line 174
+    const/4 v4, 0x0
+
+    .line 175
+    const/16 v6, 0x1e
+
+    .line 176
+    .line 177
+    invoke-static/range {v1 .. v6}, LW9/w;->x(LW9/w;Lwa/c0;Lwa/y;ZLEe/e;I)Ljava/lang/Object;
+
+    .line 178
+    .line 179
+    .line 180
+    move-result-object p1
+
+    .line 181
+    if-ne p1, v0, :cond_b
+
+    .line 182
+    .line 183
+    goto :goto_7
+
+    .line 184
+    :cond_b
+    :goto_6
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 185
+    .line 186
+    :goto_7
+    return-object v0
+
+    .line 187
+    :pswitch_3
+    move-object v5, p0
+
+    .line 188
+    sget-object v0, LFe/a;->a:LFe/a;
+
+    .line 189
+    .line 190
+    iget v1, v5, Lf9/k;->b:I
+
+    .line 191
+    .line 192
+    const/4 v2, 0x1
+
+    .line 193
+    if-eqz v1, :cond_d
+
+    .line 194
+    .line 195
+    if-ne v1, v2, :cond_c
+
+    .line 196
+    .line 197
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 198
+    .line 199
+    .line 200
+    goto :goto_8
+
+    .line 201
+    :cond_c
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 202
+    .line 203
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 204
+    .line 205
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 206
+    .line 207
+    .line 208
+    throw p1
+
+    .line 209
+    :cond_d
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 210
+    .line 211
+    .line 212
+    iput v2, v5, Lf9/k;->b:I
+
+    .line 213
+    .line 214
+    iget-object v1, v5, Lf9/k;->c:LW9/w;
+
+    .line 215
+    .line 216
+    iget-object v2, v5, Lf9/k;->d:Lwa/c0;
+
+    .line 217
+    .line 218
+    const/4 v3, 0x0
+
+    .line 219
+    const/4 v4, 0x0
+
+    .line 220
+    const/16 v6, 0x1c
+
+    .line 221
+    .line 222
+    invoke-static/range {v1 .. v6}, LW9/w;->x(LW9/w;Lwa/c0;Lwa/y;ZLEe/e;I)Ljava/lang/Object;
+
+    .line 223
+    .line 224
+    .line 225
+    move-result-object p1
+
+    .line 226
+    if-ne p1, v0, :cond_e
+
+    .line 227
+    .line 228
+    goto :goto_9
+
+    .line 229
+    :cond_e
+    :goto_8
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 230
+    .line 231
+    :goto_9
+    return-object v0
+
+    .line 232
+    :pswitch_4
+    move-object v5, p0
+
+    .line 233
+    sget-object v0, LFe/a;->a:LFe/a;
+
+    .line 234
+    .line 235
+    iget v1, v5, Lf9/k;->b:I
+
+    .line 236
+    .line 237
+    const/4 v2, 0x1
+
+    .line 238
+    if-eqz v1, :cond_10
+
+    .line 239
+    .line 240
+    if-ne v1, v2, :cond_f
+
+    .line 241
+    .line 242
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 243
+    .line 244
+    .line 245
+    goto :goto_a
+
+    .line 246
+    :cond_f
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 247
+    .line 248
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 249
+    .line 250
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 251
+    .line 252
+    .line 253
+    throw p1
+
+    .line 254
+    :cond_10
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 255
+    .line 256
+    .line 257
+    iput v2, v5, Lf9/k;->b:I
+
+    .line 258
+    .line 259
+    iget-object v1, v5, Lf9/k;->c:LW9/w;
+
+    .line 260
+    .line 261
+    iget-object v2, v5, Lf9/k;->d:Lwa/c0;
+
+    .line 262
+    .line 263
+    const/4 v3, 0x0
+
+    .line 264
+    const/4 v4, 0x0
+
+    .line 265
+    const/16 v6, 0x1e
+
+    .line 266
+    .line 267
+    invoke-static/range {v1 .. v6}, LW9/w;->x(LW9/w;Lwa/c0;Lwa/y;ZLEe/e;I)Ljava/lang/Object;
+
+    .line 268
+    .line 269
+    .line 270
+    move-result-object p1
+
+    .line 271
+    if-ne p1, v0, :cond_11
+
+    .line 272
+    .line 273
+    goto :goto_b
+
+    .line 274
+    :cond_11
+    :goto_a
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 275
+    .line 276
+    :goto_b
+    return-object v0
+
+    .line 277
+    :pswitch_5
+    move-object v5, p0
+
+    .line 278
+    sget-object v0, LFe/a;->a:LFe/a;
+
+    .line 279
+    .line 280
+    iget v1, v5, Lf9/k;->b:I
+
+    .line 281
+    .line 282
+    const/4 v2, 0x1
+
+    .line 283
+    if-eqz v1, :cond_13
+
+    .line 284
+    .line 285
+    if-ne v1, v2, :cond_12
+
+    .line 286
+    .line 287
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 288
+    .line 289
+    .line 290
+    goto :goto_c
+
+    .line 291
+    :cond_12
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 292
+    .line 293
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 294
+    .line 295
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 296
+    .line 297
+    .line 298
+    throw p1
+
+    .line 299
+    :cond_13
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 300
+    .line 301
+    .line 302
+    iput v2, v5, Lf9/k;->b:I
+
+    .line 303
+    .line 304
+    iget-object v1, v5, Lf9/k;->c:LW9/w;
+
+    .line 305
+    .line 306
+    iget-object v2, v5, Lf9/k;->d:Lwa/c0;
+
+    .line 307
+    .line 308
+    const/4 v3, 0x0
+
+    .line 309
+    const/4 v4, 0x0
+
+    .line 310
+    const/16 v6, 0x1e
+
+    .line 311
+    .line 312
+    invoke-static/range {v1 .. v6}, LW9/w;->x(LW9/w;Lwa/c0;Lwa/y;ZLEe/e;I)Ljava/lang/Object;
+
+    .line 313
+    .line 314
+    .line 315
+    move-result-object p1
+
+    .line 316
+    if-ne p1, v0, :cond_14
+
+    .line 317
+    .line 318
+    goto :goto_d
+
+    .line 319
+    :cond_14
+    :goto_c
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 320
+    .line 321
+    :goto_d
+    return-object v0
+
+    .line 322
+    nop
+
+    .line 323
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

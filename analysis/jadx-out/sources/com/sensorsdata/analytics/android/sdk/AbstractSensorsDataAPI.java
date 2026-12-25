@@ -35,7 +35,7 @@ import java.util.concurrent.ConcurrentHashMap;
 import org.json.JSONObject;
 
 /* JADX INFO: Access modifiers changed from: package-private */
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractSensorsDataAPI implements ISensorsDataAPI {
     protected static final String TAG = "SA.SensorsDataAPI";
@@ -62,7 +62,7 @@ public abstract class AbstractSensorsDataAPI implements ISensorsDataAPI {
         this.mHeatMapActivities = new ArrayList();
         this.mVisualizedAutoTrackActivities = new ArrayList();
         try {
-            mSAConfigOptions = sAConfigOptions.m161clone();
+            mSAConfigOptions = sAConfigOptions.m160clone();
             PersistentLoader.preInit(context);
             this.mTrackTaskManager = TrackTaskManager.getInstance();
             this.mTrackTaskManagerThread = new TrackTaskManagerThread();

@@ -16,14 +16,14 @@ import org.json.JSONObject;
 public class e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f26986a = "e";
+    private static final String f26215a = "e";
 
     public static long a(String str) {
         long j;
         long j10 = 0;
-        int i10 = 0;
-        while (i10 < str.length()) {
-            char cCharAt = str.charAt(i10);
+        int i7 = 0;
+        while (i7 < str.length()) {
+            char cCharAt = str.charAt(i7);
             if (cCharAt <= 127) {
                 j = 1;
             } else if (cCharAt <= 2047) {
@@ -31,16 +31,16 @@ public class e {
             } else {
                 if (cCharAt >= 55296 && cCharAt <= 57343) {
                     j10 += 4;
-                    i10++;
+                    i7++;
                 } else if (cCharAt < 65535) {
                     j = 3;
                 } else {
                     j10 += 4;
                 }
-                i10++;
+                i7++;
             }
             j10 += j;
-            i10++;
+            i7++;
         }
         return j10;
     }
@@ -57,7 +57,7 @@ public class e {
             }
             return null;
         } catch (Exception e5) {
-            c.a(f26986a, "getOperator error " + e5.getMessage(), new Object[0]);
+            c.a(f26215a, "getOperator error " + e5.getMessage(), new Object[0]);
             return null;
         }
     }
@@ -76,7 +76,7 @@ public class e {
             defaultDisplay.getSize(point);
             return point;
         } catch (Exception unused) {
-            String str = f26986a;
+            String str = f26215a;
             c.a(str, "Display.getSize isn't available on older devices.", new Object[0]);
             if (defaultDisplay != null) {
                 point.x = defaultDisplay.getWidth();
@@ -100,7 +100,7 @@ public class e {
             }
             return null;
         } catch (Exception e5) {
-            c.a(f26986a, "getCarrier: %s", e5.toString());
+            c.a(f26215a, "getCarrier: %s", e5.toString());
             return null;
         }
     }
@@ -119,7 +119,7 @@ public class e {
 
     public static boolean a(Context context) {
         try {
-            String str = f26986a;
+            String str = f26215a;
             boolean z = false;
             c.c(str, "Checking tracker internet connectivity.", new Object[0]);
             ConnectivityManager connectivityManager = (ConnectivityManager) context.getSystemService("connectivity");
@@ -133,7 +133,7 @@ public class e {
             c.b(str, "Tracker connection online: %s", Boolean.valueOf(z));
             return z;
         } catch (Exception e5) {
-            c.a(f26986a, "Security exception checking connection: %s", e5.toString());
+            c.a(f26215a, "Security exception checking connection: %s", e5.toString());
             return true;
         }
     }

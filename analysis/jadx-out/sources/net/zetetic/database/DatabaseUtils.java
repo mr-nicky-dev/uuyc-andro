@@ -4,19 +4,19 @@ import com.netease.ntunisdk.base.utils.NetUtil;
 import java.util.Locale;
 import net.zetetic.database.sqlcipher.SQLiteDatabase;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DatabaseUtils {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @Deprecated
     public static class InsertHelper {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public final SQLiteDatabase f42362a;
+        public final SQLiteDatabase f42797a;
 
         public InsertHelper(SQLiteDatabase sQLiteDatabase, String str) {
-            this.f42362a = sQLiteDatabase;
+            this.f42797a = sQLiteDatabase;
         }
     }
 

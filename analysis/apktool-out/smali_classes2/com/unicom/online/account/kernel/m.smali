@@ -125,7 +125,6 @@
     .line 23
     .line 24
     .line 25
-    .line 26
     :array_1
     .array-data 1
         -0x1t

@@ -1,6 +1,6 @@
 .class public Lcom/xuexiang/xupdate/service/DownloadService;
 .super Landroid/app/Service;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -30,7 +30,7 @@
     .locals 3
 
     .line 1
-    invoke-static {p1}, LU3/f;->Q(Ljava/io/File;)Landroid/content/Intent;
+    invoke-static {p1}, Landroid/support/v4/media/session/f;->C(Ljava/io/File;)Landroid/content/Intent;
 
     .line 2
     .line 3
@@ -92,7 +92,7 @@
 
     .line 31
     .line 32
-    invoke-static {p0}, Landroid/support/v4/media/session/f;->w(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lio/sentry/config/a;->m(Landroid/content/Context;)Ljava/lang/String;
 
     .line 33
     .line 34
@@ -890,7 +890,7 @@
 
     .line 4
     .line 5
-    invoke-static {p0}, Landroid/support/v4/media/session/f;->w(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lio/sentry/config/a;->m(Landroid/content/Context;)Ljava/lang/String;
 
     .line 6
     .line 7
@@ -987,11 +987,11 @@
 
     .line 3
     .line 4
-    new-instance p1, Lue/a;
+    new-instance p1, Lwe/a;
 
     .line 5
     .line 6
-    invoke-direct {p1, p0}, Lue/a;-><init>(Lcom/xuexiang/xupdate/service/DownloadService;)V
+    invoke-direct {p1, p0}, Lwe/a;-><init>(Lcom/xuexiang/xupdate/service/DownloadService;)V
 
     .line 7
     .line 8

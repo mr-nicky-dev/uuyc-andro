@@ -1,6 +1,6 @@
 .class public final LG1/r;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LG1/g;
@@ -93,7 +93,7 @@
     move-result v2
 
     .line 24
-    invoke-static {v0, v1, v2}, Lt5/a;->v(III)I
+    invoke-static {v0, v1, v2}, Lw7/c;->n(III)I
 
     .line 25
     .line 26
@@ -113,7 +113,7 @@
     move-result v3
 
     .line 34
-    invoke-static {v2, v1, v3}, Lt5/a;->v(III)I
+    invoke-static {v2, v1, v3}, Lw7/c;->n(III)I
 
     .line 35
     .line 36

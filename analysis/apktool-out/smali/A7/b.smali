@@ -1,6 +1,6 @@
 .class public final LA7/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -73,7 +73,7 @@
 
     .line 6
     .line 7
-    new-instance v2, LUe/h;
+    new-instance v2, LWe/h;
 
     .line 8
     .line 9
@@ -88,7 +88,7 @@
 
     .line 13
     .line 14
-    invoke-direct {v2, v5, v3, v4}, LUe/f;-><init>(III)V
+    invoke-direct {v2, v5, v3, v4}, LWe/f;-><init>(III)V
 
     .line 15
     .line 16
@@ -147,11 +147,11 @@
     move-object v10, v2
 
     .line 40
-    check-cast v10, Lze/w;
+    check-cast v10, LBe/y;
 
     .line 41
     .line 42
-    invoke-virtual {v10}, Lze/w;->nextInt()I
+    invoke-virtual {v10}, LBe/y;->nextInt()I
 
     .line 43
     .line 44

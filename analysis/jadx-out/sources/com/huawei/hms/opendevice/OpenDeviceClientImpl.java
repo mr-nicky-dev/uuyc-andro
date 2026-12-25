@@ -8,21 +8,21 @@ import com.huawei.hms.support.api.entity.opendevice.HuaweiOpendeviceNaming;
 import com.huawei.hms.support.hianalytics.HiAnalyticsClient;
 import com.huawei.hms.utils.JsonUtil;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class OpenDeviceClientImpl extends HuaweiApi<OpenDeviceOptions> implements OpenDeviceClient {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final OpenDeviceHmsClientBuilder f26142a = new OpenDeviceHmsClientBuilder();
+    private static final OpenDeviceHmsClientBuilder f25374a = new OpenDeviceHmsClientBuilder();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final Api<OpenDeviceOptions> f26143b = new Api<>(HuaweiApiAvailability.HMS_API_NAME_OD);
+    private static final Api<OpenDeviceOptions> f25375b = new Api<>(HuaweiApiAvailability.HMS_API_NAME_OD);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static OpenDeviceOptions f26144c = new OpenDeviceOptions();
+    private static OpenDeviceOptions f25376c = new OpenDeviceOptions();
 
     public OpenDeviceClientImpl(Context context) {
-        super(context, f26143b, f26144c, f26142a);
+        super(context, f25375b, f25376c, f25374a);
         super.setKitSdkVersion(61200300);
     }
 

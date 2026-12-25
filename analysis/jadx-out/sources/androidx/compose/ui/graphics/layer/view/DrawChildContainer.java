@@ -1,8 +1,8 @@
 package androidx.compose.ui.graphics.layer.view;
 
-import Oe.k;
-import Z0.AbstractC1005c;
-import Z0.InterfaceC1018p;
+import Qe.k;
+import Z0.AbstractC0972c;
+import Z0.InterfaceC0985p;
 import android.graphics.Canvas;
 import android.graphics.Rect;
 import android.view.View;
@@ -10,30 +10,30 @@ import android.view.ViewGroup;
 import android.view.ViewParent;
 import androidx.compose.ui.graphics.layer.ViewLayer;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class DrawChildContainer extends ViewGroup {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public boolean f18470a;
+    public boolean f19009a;
 
-    public final void a(InterfaceC1018p interfaceC1018p, View view, long j) {
-        super.drawChild(AbstractC1005c.a(interfaceC1018p), view, j);
+    public final void a(InterfaceC0985p interfaceC0985p, View view, long j) {
+        super.drawChild(AbstractC0972c.a(interfaceC0985p), view, j);
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public void dispatchDraw(Canvas canvas) {
         int childCount = super.getChildCount();
-        for (int i10 = 0; i10 < childCount; i10++) {
-            View childAt = getChildAt(i10);
+        for (int i7 = 0; i7 < childCount; i7++) {
+            View childAt = getChildAt(i7);
             k.c(childAt, "null cannot be cast to non-null type androidx.compose.ui.graphics.layer.ViewLayer");
-            if (((ViewLayer) childAt).f18464d) {
-                this.f18470a = true;
+            if (((ViewLayer) childAt).f19003d) {
+                this.f19009a = true;
                 try {
                     super.dispatchDraw(canvas);
                     return;
                 } finally {
-                    this.f18470a = false;
+                    this.f19009a = false;
                 }
             }
         }
@@ -41,7 +41,7 @@ public class DrawChildContainer extends ViewGroup {
 
     @Override // android.view.ViewGroup
     public int getChildCount() {
-        if (this.f18470a) {
+        if (this.f19009a) {
             return super.getChildCount();
         }
         return 0;
@@ -53,7 +53,7 @@ public class DrawChildContainer extends ViewGroup {
     }
 
     @Override // android.view.View
-    public final void onMeasure(int i10, int i11) {
+    public final void onMeasure(int i7, int i10) {
         setMeasuredDimension(0, 0);
     }
 
@@ -66,6 +66,6 @@ public class DrawChildContainer extends ViewGroup {
     }
 
     @Override // android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
     }
 }

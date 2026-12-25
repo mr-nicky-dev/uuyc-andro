@@ -11,54 +11,54 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class h1 implements o1 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private List<b1> f26018a;
+    private List<b1> f25250a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private k0 f26019b;
+    private k0 f25251b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private t0 f26020c;
+    private t0 f25252c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private o1 f26021d;
+    private o1 f25253d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private String f26022e = "";
+    private String f25254e = "";
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private String f26023f;
+    private String f25255f;
 
     public h1(String str) {
-        this.f26023f = str;
+        this.f25255f = str;
     }
 
     @Override // com.huawei.hms.hatool.o1
     public JSONObject a() throws JSONException {
         String str;
-        List<b1> list = this.f26018a;
+        List<b1> list = this.f25250a;
         if (list == null || list.size() == 0) {
             str = "Not have actionEvent to send";
-        } else if (this.f26019b == null || this.f26020c == null || this.f26021d == null) {
+        } else if (this.f25251b == null || this.f25252c == null || this.f25253d == null) {
             str = "model in wrong format";
         } else {
             JSONObject jSONObject = new JSONObject();
-            jSONObject.put("header", this.f26019b.a());
+            jSONObject.put("header", this.f25251b.a());
             JSONObject jSONObject2 = new JSONObject();
-            JSONObject jSONObjectA = this.f26021d.a();
-            jSONObjectA.put(SAPropertyFilter.PROPERTIES, this.f26020c.a());
+            JSONObject jSONObjectA = this.f25253d.a();
+            jSONObjectA.put(SAPropertyFilter.PROPERTIES, this.f25252c.a());
             try {
-                jSONObjectA.put("events_global_properties", new JSONObject(this.f26022e));
+                jSONObjectA.put("events_global_properties", new JSONObject(this.f25254e));
             } catch (JSONException unused) {
-                jSONObjectA.put("events_global_properties", this.f26022e);
+                jSONObjectA.put("events_global_properties", this.f25254e);
             }
             jSONObject2.put("events_common", jSONObjectA);
             JSONArray jSONArray = new JSONArray();
-            Iterator<b1> it = this.f26018a.iterator();
+            Iterator<b1> it = this.f25250a.iterator();
             while (it.hasNext()) {
                 JSONObject jSONObjectA2 = it.next().a();
                 if (jSONObjectA2 != null) {
@@ -69,7 +69,7 @@ public class h1 implements o1 {
             }
             jSONObject2.put(DbParams.TABLE_EVENTS, jSONArray);
             try {
-                String strA = n.a(k1.a(jSONObject2.toString().getBytes(Base64Coder.CHARSET_UTF8)), this.f26023f);
+                String strA = n.a(k1.a(jSONObject2.toString().getBytes(Base64Coder.CHARSET_UTF8)), this.f25255f);
                 if (TextUtils.isEmpty(strA)) {
                     v.e("hmsSdk", "eventInfo encrypt failed,report over!");
                     return null;
@@ -85,24 +85,24 @@ public class h1 implements o1 {
     }
 
     public void a(k0 k0Var) {
-        this.f26019b = k0Var;
+        this.f25251b = k0Var;
     }
 
     public void a(l lVar) {
-        this.f26021d = lVar;
+        this.f25253d = lVar;
     }
 
     public void a(t0 t0Var) {
-        this.f26020c = t0Var;
+        this.f25252c = t0Var;
     }
 
     public void a(String str) {
         if (str != null) {
-            this.f26022e = str;
+            this.f25254e = str;
         }
     }
 
     public void a(List<b1> list) {
-        this.f26018a = list;
+        this.f25250a = list;
     }
 }

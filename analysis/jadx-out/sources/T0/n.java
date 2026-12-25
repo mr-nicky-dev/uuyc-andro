@@ -1,28 +1,28 @@
 package T0;
 
+import Ae.C;
 import android.view.ViewStructure;
-import p357ye.A;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class n extends Oe.l implements Ne.h {
+public final class n extends Qe.l implements Pe.h {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ ViewStructure f12917b;
+    public final /* synthetic */ ViewStructure f13417b;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public n(ViewStructure viewStructure) {
         super(4);
-        this.f12917b = viewStructure;
+        this.f13417b = viewStructure;
     }
 
-    @Override // Ne.h
+    @Override // Pe.h
     public final Object h(Object obj, Object obj2, Object obj3, Object obj4) {
         int iIntValue = ((Number) obj).intValue();
         int iIntValue2 = ((Number) obj2).intValue();
         int iIntValue3 = ((Number) obj3).intValue();
         int iIntValue4 = ((Number) obj4).intValue() - iIntValue2;
-        this.f12917b.setDimens(iIntValue, iIntValue2, 0, 0, iIntValue3 - iIntValue, iIntValue4);
-        return A.f48718a;
+        this.f13417b.setDimens(iIntValue, iIntValue2, 0, 0, iIntValue3 - iIntValue, iIntValue4);
+        return C.f1672a;
     }
 }

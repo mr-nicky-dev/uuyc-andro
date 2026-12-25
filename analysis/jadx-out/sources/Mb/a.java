@@ -1,79 +1,74 @@
 package Mb;
 
-import H9.o0;
-import I9.C0544g;
-import N0.e;
-import Oe.k;
-import android.app.Activity;
-import android.view.View;
-import android.view.Window;
-import android.widget.FrameLayout;
-import androidx.compose.ui.platform.ComposeView;
-import com.huawei.hms.push.constant.RemoteMessageConst;
-import com.remote.widget.view.GestureFrameLayout;
-import p059de.g;
-import p250r1.W;
+import Ae.C;
+import F0.C0465b;
+import F0.C0495q;
+import P9.F;
+import Pe.f;
+import S0.p;
+import p282t9.AbstractC2502o2;
+import p282t9.B0;
+import p324wa.i0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class a extends g {
+public final /* synthetic */ class a implements f {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final /* synthetic */ int f9782a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final /* synthetic */ boolean f9783b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final /* synthetic */ boolean f9784c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ Pe.a f9785d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final Activity f9308e;
+    public final /* synthetic */ Object f9786e;
 
-    /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final Ib.a f9309f;
-
-    /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public long f9310g;
-
-    /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final C0544g f9311h;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public a(Activity activity, Ib.a aVar) {
-        super(activity);
-        k.e(aVar, RemoteMessageConst.MessageBody.PARAM);
-        this.f9308e = activity;
-        this.f9309f = aVar;
-        this.f9310g = -1L;
-        this.f9311h = new C0544g(7, this);
-        ComposeView composeView = new ComposeView(activity, null, 6);
-        composeView.setViewCompositionStrategy(W.f44381e);
-        composeView.setContent(new e(-2032907420, new A9.a(27, this), true));
-        GestureFrameLayout gestureFrameLayout = this.f32593b;
-        gestureFrameLayout.removeAllViews();
-        gestureFrameLayout.addView(composeView, new FrameLayout.LayoutParams(-1, -2));
-        composeView.setClickable(true);
+    public /* synthetic */ a(Kb.a aVar, Pe.a aVar2, boolean z, boolean z2, int i7) {
+        this.f9782a = 0;
+        this.f9786e = aVar;
+        this.f9785d = aVar2;
+        this.f9783b = z;
+        this.f9784c = z2;
     }
 
-    @Override // p059de.g
-    public final void a() {
-        View decorView;
-        Window window = this.f9308e.getWindow();
-        if (window != null && (decorView = window.getDecorView()) != null) {
-            decorView.removeCallbacks(new o0(3, this.f9311h));
+    @Override // Pe.f
+    public final Object invoke(Object obj, Object obj2) {
+        switch (this.f9782a) {
+            case 0:
+                ((Integer) obj2).getClass();
+                int iT = C0465b.t(3457);
+                D5.a.a((Kb.a) this.f9786e, this.f9785d, this.f9783b, this.f9784c, (C0495q) obj, iT);
+                break;
+            case 1:
+                ((Integer) obj2).getClass();
+                int iT2 = C0465b.t(1);
+                F.f((String) this.f9786e, this.f9783b, this.f9784c, this.f9785d, (C0495q) obj, iT2);
+                break;
+            case 2:
+                ((Integer) obj2).getClass();
+                int iT3 = C0465b.t(1);
+                B0.x((i0) this.f9786e, this.f9783b, this.f9784c, this.f9785d, (C0495q) obj, iT3);
+                break;
+            default:
+                ((Integer) obj2).getClass();
+                int iT4 = C0465b.t(7);
+                AbstractC2502o2.d((p) this.f9786e, this.f9783b, this.f9784c, this.f9785d, (C0495q) obj, iT4);
+                break;
         }
-        super.a();
-        this.f9310g = -1L;
+        return C.f1672a;
     }
 
-    @Override // p059de.g
-    public final void b() {
-        if (this.f9310g <= 0 || System.currentTimeMillis() - this.f9310g >= this.f9309f.f7753c) {
-            a();
-        }
-    }
-
-    @Override // p059de.g
-    public final void c() {
-        View decorView;
-        super.c();
-        this.f9310g = System.currentTimeMillis();
-        Window window = this.f9308e.getWindow();
-        if (window == null || (decorView = window.getDecorView()) == null) {
-            return;
-        }
-        decorView.postDelayed(new o0(4, this.f9311h), this.f9309f.f7753c);
+    public /* synthetic */ a(Object obj, boolean z, boolean z2, Pe.a aVar, int i7, int i10) {
+        this.f9782a = i10;
+        this.f9786e = obj;
+        this.f9783b = z;
+        this.f9784c = z2;
+        this.f9785d = aVar;
     }
 }

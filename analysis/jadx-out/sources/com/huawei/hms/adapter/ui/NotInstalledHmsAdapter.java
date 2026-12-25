@@ -10,75 +10,75 @@ import com.huawei.hms.adapter.sysobs.SystemManager;
 import com.huawei.hms.support.log.HMSLog;
 import com.huawei.hms.update.ui.NotInstalledHmsDialogHelper;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NotInstalledHmsAdapter implements IBridgeActivityDelegate {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final Object f25610c = new Object();
+    private static final Object f24842c = new Object();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static boolean f25611d;
+    private static boolean f24843d;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Activity f25612a;
+    private Activity f24844a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Dialog f25613b;
+    private Dialog f24845b;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a implements DialogInterface.OnCancelListener {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private final Activity f25614a;
+        private final Activity f24846a;
 
         public a(Activity activity) {
-            this.f25614a = activity;
+            this.f24846a = activity;
         }
 
         @Override // android.content.DialogInterface.OnCancelListener
         public void onCancel(DialogInterface dialogInterface) {
             HMSLog.i("NotInstalledHmsAdapter", "<Dialog onCancel>");
             SystemManager.getInstance().notifyUpdateResult(13);
-            this.f25614a.finish();
+            this.f24846a.finish();
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class b implements DialogInterface.OnClickListener {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private final Activity f25615a;
+        private final Activity f24847a;
 
         public b(Activity activity) {
-            this.f25615a = activity;
+            this.f24847a = activity;
         }
 
         @Override // android.content.DialogInterface.OnClickListener
-        public void onClick(DialogInterface dialogInterface, int i10) {
+        public void onClick(DialogInterface dialogInterface, int i7) {
             HMSLog.i("NotInstalledHmsAdapter", "<Dialog onClick>");
             SystemManager.getInstance().notifyUpdateResult(30);
-            this.f25615a.finish();
+            this.f24847a.finish();
         }
     }
 
     private void a(Activity activity) {
-        Dialog dialog = this.f25613b;
+        Dialog dialog = this.f24845b;
         if (dialog != null && dialog.isShowing()) {
-            this.f25613b.setOnCancelListener(null);
-            this.f25613b.cancel();
+            this.f24845b.setOnCancelListener(null);
+            this.f24845b.cancel();
         }
-        this.f25613b = NotInstalledHmsDialogHelper.getDialogBuilder(activity).setPositiveButton(NotInstalledHmsDialogHelper.getConfirmResId(activity), new b(activity)).setOnCancelListener(new a(activity)).show();
+        this.f24845b = NotInstalledHmsDialogHelper.getDialogBuilder(activity).setPositiveButton(NotInstalledHmsDialogHelper.getConfirmResId(activity), new b(activity)).setOnCancelListener(new a(activity)).show();
     }
 
     public static boolean getShowLock() {
-        synchronized (f25610c) {
+        synchronized (f24842c) {
             try {
-                HMSLog.i("NotInstalledHmsAdapter", "<canShowDialog> sIsShowingDialog: " + f25611d);
-                if (f25611d) {
+                HMSLog.i("NotInstalledHmsAdapter", "<canShowDialog> sIsShowingDialog: " + f24843d);
+                if (f24843d) {
                     return false;
                 }
-                f25611d = true;
+                f24843d = true;
                 return true;
             } catch (Throwable th) {
                 throw th;
@@ -98,7 +98,7 @@ public class NotInstalledHmsAdapter implements IBridgeActivityDelegate {
         if (activity == null || activity.isFinishing()) {
             HMSLog.e("NotInstalledHmsAdapter", "<onBridgeActivityCreate> activity is null or finishing");
         } else {
-            this.f25612a = activity;
+            this.f24844a = activity;
             a(activity);
         }
     }
@@ -106,13 +106,13 @@ public class NotInstalledHmsAdapter implements IBridgeActivityDelegate {
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
     public void onBridgeActivityDestroy() {
         HMSLog.i("NotInstalledHmsAdapter", "<onBridgeActivityDestroy>");
-        synchronized (f25610c) {
-            f25611d = false;
+        synchronized (f24842c) {
+            f24843d = false;
         }
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public boolean onBridgeActivityResult(int i10, int i11, Intent intent) {
+    public boolean onBridgeActivityResult(int i7, int i10, Intent intent) {
         HMSLog.i("NotInstalledHmsAdapter", "<onBridgeActivityResult>");
         return false;
     }
@@ -120,16 +120,16 @@ public class NotInstalledHmsAdapter implements IBridgeActivityDelegate {
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
     public void onBridgeConfigurationChanged() {
         HMSLog.i("NotInstalledHmsAdapter", "<onBridgeConfigurationChanged>");
-        Activity activity = this.f25612a;
+        Activity activity = this.f24844a;
         if (activity == null || activity.isFinishing()) {
             HMSLog.e("NotInstalledHmsAdapter", "<onBridgeConfigurationChanged> mActivity is null or finishing");
         } else {
-            a(this.f25612a);
+            a(this.f24844a);
         }
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public void onKeyUp(int i10, KeyEvent keyEvent) {
+    public void onKeyUp(int i7, KeyEvent keyEvent) {
         HMSLog.i("NotInstalledHmsAdapter", "<onKeyUp>");
     }
 }

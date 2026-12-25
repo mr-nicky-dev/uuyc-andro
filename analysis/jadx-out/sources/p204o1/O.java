@@ -1,17 +1,17 @@
 package p204o1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface O {
-    c0 B(long j);
+    Object D();
 
-    Object H();
+    int U(int i7);
 
-    int U(int i10);
+    int b(int i7);
 
-    int b(int i10);
+    int n(int i7);
 
-    int s(int i10);
+    int q(int i7);
 
-    int u(int i10);
+    c0 w(long j);
 }

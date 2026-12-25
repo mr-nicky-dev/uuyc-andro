@@ -5,7 +5,7 @@ import android.content.Intent;
 import com.huawei.hms.push.utils.PluginUtil;
 import com.huawei.hms.support.log.HMSLog;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class t {
     public static void a(Context context, Intent intent) {
@@ -56,7 +56,7 @@ public class t {
         }
     }
 
-    private static void a(Context context, Intent intent, String str, o oVar, int i10) {
+    private static void a(Context context, Intent intent, String str, o oVar, int i7) {
         HMSLog.d("PushSelfShowLog", "receive a selfshow user handle message eventId = " + str);
         if ("1".equals(str)) {
             new u(context, oVar).c();

@@ -4,37 +4,37 @@ import java.io.ObjectStreamException;
 import java.io.Serializable;
 import java.lang.reflect.Field;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class L1 implements Serializable {
     private static final long serialVersionUID = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Class f24489a;
+    public final Class f23721a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final String f24490b;
+    public final String f23722b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final byte[] f24491c;
+    public final byte[] f23723c;
 
-    public L1(AbstractC1492a2 abstractC1492a2) {
-        Class<?> cls = abstractC1492a2.getClass();
-        this.f24489a = cls;
-        this.f24490b = cls.getName();
-        this.f24491c = abstractC1492a2.toByteArray();
+    public L1(AbstractC1284a2 abstractC1284a2) {
+        Class<?> cls = abstractC1284a2.getClass();
+        this.f23721a = cls;
+        this.f23722b = cls.getName();
+        this.f23723c = abstractC1284a2.toByteArray();
     }
 
     public Object readResolve() throws ObjectStreamException {
-        Class cls = this.f24489a;
-        byte[] bArr = this.f24491c;
-        String str = this.f24490b;
+        Class cls = this.f23721a;
+        byte[] bArr = this.f23723c;
+        String str = this.f23722b;
         try {
             try {
                 Field declaredField = cls.getDeclaredField("DEFAULT_INSTANCE");
                 declaredField.setAccessible(true);
                 return ((O2) declaredField.get(null)).newBuilderForType().mergeFrom(bArr).buildPartial();
-            } catch (C1552m2 e5) {
+            } catch (C1344m2 e5) {
                 throw new RuntimeException("Unable to understand proto buffer", e5);
             } catch (ClassNotFoundException e8) {
                 throw new RuntimeException("Unable to find proto buffer class: ".concat(str), e8);
@@ -45,7 +45,7 @@ public final class L1 implements Serializable {
             } catch (SecurityException e12) {
                 throw new RuntimeException("Unable to call defaultInstance in ".concat(str), e12);
             }
-        } catch (C1552m2 e13) {
+        } catch (C1344m2 e13) {
             throw new RuntimeException("Unable to understand proto buffer", e13);
         } catch (ClassNotFoundException e14) {
             throw new RuntimeException("Unable to find proto buffer class: ".concat(str), e14);

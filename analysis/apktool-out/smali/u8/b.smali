@@ -1,6 +1,6 @@
 .class public final Lu8/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/google/protobuf/R2;
@@ -60,7 +60,7 @@
     return-void
 .end method
 
-.method public static g()Lu8/b;
+.method public static h()Lu8/b;
     .locals 3
 
     .line 1
@@ -379,176 +379,7 @@
     return-object p0
 .end method
 
-.method public b(Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;)Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;
-    .locals 4
-
-    .line 1
-    iget-boolean v0, p0, Lu8/b;->a:Z
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    new-instance v0, Lu/f;
-
-    .line 6
-    .line 7
-    const/4 v1, 0x3
-
-    .line 8
-    invoke-direct {v0, v1}, Lu/f;-><init>(I)V
-
-    .line 9
-    .line 10
-    .line 11
-    iget-object v1, v0, Lu/f;->b:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    check-cast v1, LS1/l;
-
-    .line 14
-    .line 15
-    iget-object v2, p0, Lu8/b;->b:Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    check-cast v2, Ljava/util/List;
-
-    .line 18
-    .line 19
-    invoke-interface {v2, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
-
-    .line 20
-    .line 21
-    .line 22
-    new-instance v2, Ljava/lang/StringBuilder;
-
-    .line 23
-    .line 24
-    const-string v3, "RequestListener "
-
-    .line 25
-    .line 26
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 27
-    .line 28
-    .line 29
-    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 30
-    .line 31
-    .line 32
-    const-string v3, " monitoring "
-
-    .line 33
-    .line 34
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 35
-    .line 36
-    .line 37
-    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 38
-    .line 39
-    .line 40
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object v2
-
-    .line 44
-    const-string v3, "RequestMonitor"
-
-    .line 45
-    .line 46
-    invoke-static {v3, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 47
-    .line 48
-    .line 49
-    new-instance v2, LB9/i0;
-
-    .line 50
-    .line 51
-    const/16 v3, 0x19
-
-    .line 52
-    .line 53
-    invoke-direct {v2, p0, v0, v1, v3}, LB9/i0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
-
-    .line 54
-    .line 55
-    .line 56
-    invoke-static {}, Lm5/b;->u()LF/a;
-
-    .line 57
-    .line 58
-    .line 59
-    move-result-object v3
-
-    .line 60
-    iget-object v1, v1, LS1/l;->b:LS1/k;
-
-    .line 61
-    .line 62
-    invoke-virtual {v1, v2, v3}, LS1/h;->a(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
-
-    .line 63
-    .line 64
-    .line 65
-    const/4 v1, 0x2
-
-    .line 66
-    new-array v1, v1, [Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;
-
-    .line 67
-    .line 68
-    const/4 v2, 0x0
-
-    .line 69
-    aput-object v0, v1, v2
-
-    .line 70
-    .line 71
-    const/4 v0, 0x1
-
-    .line 72
-    aput-object p1, v1, v0
-
-    .line 73
-    .line 74
-    invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
-
-    .line 75
-    .line 76
-    .line 77
-    move-result-object p1
-
-    .line 78
-    new-instance v0, Lu/u;
-
-    .line 79
-    .line 80
-    invoke-direct {v0, p1}, Lu/u;-><init>(Ljava/util/List;)V
-
-    .line 81
-    .line 82
-    .line 83
-    return-object v0
-
-    .line 84
-    :cond_0
-    return-object p1
-.end method
-
-.method public c(Lcom/google/protobuf/s;Lcom/google/protobuf/z1;Lcom/google/protobuf/j1;)V
+.method public b(Lcom/google/protobuf/s;Lcom/google/protobuf/z1;Lcom/google/protobuf/j1;)V
     .locals 2
 
     .line 1
@@ -692,6 +523,175 @@
     .line 69
     .line 70
     return-void
+.end method
+
+.method public c(Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;)Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;
+    .locals 4
+
+    .line 1
+    iget-boolean v0, p0, Lu8/b;->a:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    new-instance v0, Lu/f;
+
+    .line 6
+    .line 7
+    const/4 v1, 0x3
+
+    .line 8
+    invoke-direct {v0, v1}, Lu/f;-><init>(I)V
+
+    .line 9
+    .line 10
+    .line 11
+    iget-object v1, v0, Lu/f;->b:Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    check-cast v1, LS1/l;
+
+    .line 14
+    .line 15
+    iget-object v2, p0, Lu8/b;->b:Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    check-cast v2, Ljava/util/List;
+
+    .line 18
+    .line 19
+    invoke-interface {v2, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    .line 20
+    .line 21
+    .line 22
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 23
+    .line 24
+    const-string v3, "RequestListener "
+
+    .line 25
+    .line 26
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 30
+    .line 31
+    .line 32
+    const-string v3, " monitoring "
+
+    .line 33
+    .line 34
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 35
+    .line 36
+    .line 37
+    invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v2
+
+    .line 44
+    const-string v3, "RequestMonitor"
+
+    .line 45
+    .line 46
+    invoke-static {v3, v2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 47
+    .line 48
+    .line 49
+    new-instance v2, LC9/d0;
+
+    .line 50
+    .line 51
+    const/16 v3, 0x19
+
+    .line 52
+    .line 53
+    invoke-direct {v2, p0, v0, v1, v3}, LC9/d0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    .line 54
+    .line 55
+    .line 56
+    invoke-static {}, LQf/l;->j()LF/a;
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-object v3
+
+    .line 60
+    iget-object v1, v1, LS1/l;->b:LS1/k;
+
+    .line 61
+    .line 62
+    invoke-virtual {v1, v2, v3}, LS1/h;->a(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
+
+    .line 63
+    .line 64
+    .line 65
+    const/4 v1, 0x2
+
+    .line 66
+    new-array v1, v1, [Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;
+
+    .line 67
+    .line 68
+    const/4 v2, 0x0
+
+    .line 69
+    aput-object v0, v1, v2
+
+    .line 70
+    .line 71
+    const/4 v0, 0x1
+
+    .line 72
+    aput-object p1, v1, v0
+
+    .line 73
+    .line 74
+    invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-object p1
+
+    .line 78
+    new-instance v0, Lu/u;
+
+    .line 79
+    .line 80
+    invoke-direct {v0, p1}, Lu/u;-><init>(Ljava/util/List;)V
+
+    .line 81
+    .line 82
+    .line 83
+    return-object v0
+
+    .line 84
+    :cond_0
+    return-object p1
 .end method
 
 .method public d()Z
@@ -844,7 +844,7 @@
     return-object p1
 .end method
 
-.method public h(Lcom/google/protobuf/w1;Lcom/google/protobuf/a1;I)V
+.method public g(Lcom/google/protobuf/w1;Lcom/google/protobuf/a1;I)V
     .locals 0
 
     .line 1
@@ -867,7 +867,7 @@
 .end method
 
 .method public l()LV6/a;
-    .locals 4
+    .locals 5
 
     .line 1
     iget-object v0, p0, Lu8/b;->b:Ljava/lang/Object;
@@ -923,7 +923,7 @@
     const/4 v1, 0x0
 
     .line 27
-    invoke-static {}, Lm5/b;->u()LF/a;
+    invoke-static {}, LQf/l;->j()LF/a;
 
     .line 28
     .line 29
@@ -949,7 +949,7 @@
     .line 39
     .line 40
     .line 41
-    invoke-static {}, Lm5/b;->u()LF/a;
+    invoke-static {}, LQf/l;->j()LF/a;
 
     .line 42
     .line 43
@@ -957,31 +957,34 @@
     move-result-object v2
 
     .line 45
-    new-instance v3, Lt8/b;
+    new-instance v3, LI4/c;
 
     .line 46
     .line 47
-    invoke-direct {v3, v1}, Lt8/b;-><init>(Ljava/lang/Object;)V
+    const/4 v4, 0x7
 
     .line 48
+    invoke-direct {v3, v4, v1}, LI4/c;-><init>(ILjava/lang/Object;)V
+
     .line 49
     .line 50
+    .line 51
     invoke-static {v0, v3, v2}, LG/i;->f(LV6/a;LG/a;Ljava/util/concurrent/Executor;)LG/b;
 
-    .line 51
     .line 52
     .line 53
-    move-result-object v0
-
     .line 54
-    invoke-static {v0}, LG/i;->d(LV6/a;)LV6/a;
+    move-result-object v0
 
     .line 55
+    invoke-static {v0}, LG/i;->d(LV6/a;)LV6/a;
+
     .line 56
     .line 57
+    .line 58
     move-result-object v0
 
-    .line 58
+    .line 59
     return-object v0
 .end method
 
@@ -1459,7 +1462,7 @@
     move-result-object v0
 
     .line 40
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 41
     .line 42

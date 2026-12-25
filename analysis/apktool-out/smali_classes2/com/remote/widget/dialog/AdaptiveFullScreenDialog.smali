@@ -1,6 +1,6 @@
 .class public abstract Lcom/remote/widget/dialog/AdaptiveFullScreenDialog;
 .super Lcom/remote/widget/dialog/FullScreenDialog;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -38,7 +38,7 @@
 
     .line 8
     .line 9
-    invoke-static {p1, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -54,15 +54,15 @@
     .line 15
     .line 16
     .line 17
-    new-instance p1, LN9/v;
+    new-instance p1, LP9/q;
 
     .line 18
     .line 19
-    const/16 v1, 0xc
+    const/16 v1, 0xd
 
     .line 20
     .line 21
-    invoke-direct {p1, v1, p0}, LN9/v;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v1, p0}, LP9/q;-><init>(ILjava/lang/Object;)V
 
     .line 22
     .line 23
@@ -84,7 +84,7 @@
     .line 31
     .line 32
     .line 33
-    invoke-virtual {v0, v1}, Landroidx/compose/ui/platform/ComposeView;->setContent(LNe/f;)V
+    invoke-virtual {v0, v1}, Landroidx/compose/ui/platform/ComposeView;->setContent(LPe/f;)V
 
     .line 34
     .line 35
@@ -107,7 +107,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->w()Z
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->v()Z
 
     .line 5
     .line 6

@@ -1,10 +1,10 @@
 .class public abstract Lf3/I;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public a:Lt8/b;
+.field public a:LI4/c;
 
 .field public b:Ljava/util/ArrayList;
 
@@ -62,14 +62,14 @@
 
 
 # virtual methods
-.method public abstract a(Lf3/b0;Lf3/b0;La3/E;La3/E;)Z
+.method public abstract a(Lf3/b0;Lf3/b0;La3/D;La3/D;)Z
 .end method
 
 .method public final c(Lf3/b0;)V
     .locals 10
 
     .line 1
-    iget-object v0, p0, Lf3/I;->a:Lt8/b;
+    iget-object v0, p0, Lf3/I;->a:LI4/c;
 
     .line 2
     .line 3
@@ -77,7 +77,7 @@
 
     .line 4
     .line 5
-    iget-object v0, v0, Lt8/b;->a:Ljava/lang/Object;
+    iget-object v0, v0, LI4/c;->b:Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -151,27 +151,27 @@
     .line 39
     .line 40
     .line 41
-    iget-object v4, v0, Landroidx/recyclerview/widget/RecyclerView;->f:LGf/l;
+    iget-object v4, v0, Landroidx/recyclerview/widget/RecyclerView;->f:LIf/l;
 
     .line 42
     .line 43
-    iget-object v5, v4, LGf/l;->d:Ljava/lang/Object;
+    iget-object v5, v4, LIf/l;->d:Ljava/lang/Object;
 
     .line 44
     .line 45
-    check-cast v5, LMf/a;
+    check-cast v5, LOf/a;
 
     .line 46
     .line 47
-    iget-object v6, v4, LGf/l;->c:Ljava/lang/Object;
+    iget-object v6, v4, LIf/l;->c:Ljava/lang/Object;
 
     .line 48
     .line 49
-    check-cast v6, Lj8/c;
+    check-cast v6, Lm8/b;
 
     .line 50
     .line 51
-    iget v7, v4, LGf/l;->b:I
+    iget v7, v4, LIf/l;->b:I
 
     .line 52
     .line 53
@@ -182,7 +182,7 @@
 
     .line 55
     .line 56
-    iget-object v1, v4, LGf/l;->f:Ljava/lang/Object;
+    iget-object v1, v4, LIf/l;->f:Ljava/lang/Object;
 
     .line 57
     .line 58
@@ -227,11 +227,11 @@
     .line 74
     .line 75
     :try_start_0
-    iput v9, v4, LGf/l;->b:I
+    iput v9, v4, LIf/l;->b:I
 
     .line 76
     .line 77
-    iget-object v7, v6, Lj8/c;->a:Ljava/lang/Object;
+    iget-object v7, v6, Lm8/b;->b:Ljava/lang/Object;
 
     .line 78
     .line 79
@@ -254,7 +254,7 @@
 
     .line 87
     .line 88
-    invoke-virtual {v4, v2}, LGf/l;->B(Landroid/view/View;)V
+    invoke-virtual {v4, v2}, LIf/l;->B(Landroid/view/View;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -262,7 +262,7 @@
     .line 90
     .line 91
     :goto_1
-    iput v8, v4, LGf/l;->b:I
+    iput v8, v4, LIf/l;->b:I
 
     .line 92
     .line 93
@@ -278,7 +278,7 @@
     .line 96
     :cond_4
     :try_start_1
-    invoke-virtual {v5, v7}, LMf/a;->h(I)Z
+    invoke-virtual {v5, v7}, LOf/a;->h(I)Z
 
     .line 97
     .line 98
@@ -290,17 +290,17 @@
 
     .line 101
     .line 102
-    invoke-virtual {v5, v7}, LMf/a;->l(I)Z
+    invoke-virtual {v5, v7}, LOf/a;->l(I)Z
 
     .line 103
     .line 104
     .line 105
-    invoke-virtual {v4, v2}, LGf/l;->B(Landroid/view/View;)V
+    invoke-virtual {v4, v2}, LIf/l;->B(Landroid/view/View;)V
 
     .line 106
     .line 107
     .line 108
-    invoke-virtual {v6, v7}, Lj8/c;->v(I)V
+    invoke-virtual {v6, v7}, Lm8/b;->M(I)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -311,7 +311,7 @@
 
     .line 112
     :cond_5
-    iput v8, v4, LGf/l;->b:I
+    iput v8, v4, LIf/l;->b:I
 
     .line 113
     .line 114
@@ -433,7 +433,7 @@
 
     .line 175
     :goto_3
-    iput v8, v4, LGf/l;->b:I
+    iput v8, v4, LIf/l;->b:I
 
     .line 176
     .line 177

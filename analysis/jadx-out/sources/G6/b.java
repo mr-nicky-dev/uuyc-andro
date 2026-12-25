@@ -1,15 +1,15 @@
 package G6;
 
-import p031c.C1455a;
+import p031c.C1255a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface b {
-    void a(C1455a c1455a);
+    void a(C1255a c1255a);
 
     void b();
 
-    void c(C1455a c1455a);
+    void c(C1255a c1255a);
 
     void d();
 }

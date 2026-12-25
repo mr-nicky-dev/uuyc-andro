@@ -1,6 +1,6 @@
 .class public abstract Landroidx/compose/ui/layout/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -8,7 +8,7 @@
     .locals 2
 
     .line 1
-    invoke-interface {p0}, Lo1/O;->H()Ljava/lang/Object;
+    invoke-interface {p0}, Lo1/O;->D()Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -43,7 +43,7 @@
 
     .line 15
     .line 16
-    invoke-interface {p0}, Lo1/A;->p()Ljava/lang/Object;
+    invoke-interface {p0}, Lo1/A;->q()Ljava/lang/Object;
 
     .line 17
     .line 18
@@ -58,7 +58,7 @@
     return-object v1
 .end method
 
-.method public static final b(LS0/p;LNe/g;)LS0/p;
+.method public static final b(LS0/p;LPe/g;)LS0/p;
     .locals 1
 
     .line 1
@@ -66,7 +66,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p1}, Landroidx/compose/ui/layout/LayoutElement;-><init>(LNe/g;)V
+    invoke-direct {v0, p1}, Landroidx/compose/ui/layout/LayoutElement;-><init>(LPe/g;)V
 
     .line 4
     .line 5
@@ -98,7 +98,7 @@
     return-object v0
 .end method
 
-.method public static final d(LS0/p;LNe/d;)LS0/p;
+.method public static final d(LS0/p;LPe/d;)LS0/p;
     .locals 1
 
     .line 1
@@ -106,7 +106,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p1}, Landroidx/compose/ui/layout/OnGloballyPositionedElement;-><init>(LNe/d;)V
+    invoke-direct {v0, p1}, Landroidx/compose/ui/layout/OnGloballyPositionedElement;-><init>(LPe/d;)V
 
     .line 4
     .line 5
@@ -122,7 +122,7 @@
     return-object p0
 .end method
 
-.method public static final e(LNe/d;)LS0/p;
+.method public static final e(LPe/d;)LS0/p;
     .locals 1
 
     .line 1
@@ -130,7 +130,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p0}, Landroidx/compose/ui/layout/OnPlacedElement;-><init>(LNe/d;)V
+    invoke-direct {v0, p0}, Landroidx/compose/ui/layout/OnPlacedElement;-><init>(LPe/d;)V
 
     .line 4
     .line 5
@@ -138,7 +138,7 @@
     return-object v0
 .end method
 
-.method public static final f(LS0/p;LNe/d;)LS0/p;
+.method public static final f(LS0/p;LPe/d;)LS0/p;
     .locals 1
 
     .line 1
@@ -146,7 +146,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p1}, Landroidx/compose/ui/layout/OnSizeChangedModifier;-><init>(LNe/d;)V
+    invoke-direct {v0, p1}, Landroidx/compose/ui/layout/OnSizeChangedModifier;-><init>(LPe/d;)V
 
     .line 4
     .line 5

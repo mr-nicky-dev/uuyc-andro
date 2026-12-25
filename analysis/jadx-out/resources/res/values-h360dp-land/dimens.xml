@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="aa">4dp</dimen>
+    <dimen name="gr">18dp</dimen>
+    <dimen name="a6">40dp</dimen>
+    <dimen name="nl">2dp</dimen>
+    <dimen name="se">2dp</dimen>
+    <dimen name="az">40dp</dimen>
+    <dimen name="sd">20dp</dimen>
+    <dimen name="vz">128dp</dimen>
+    <dimen name="ce">4dp</dimen>
+</resources>

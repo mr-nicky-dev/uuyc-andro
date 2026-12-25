@@ -1,68 +1,32 @@
-.class public abstract synthetic Lpd/a;
+.class public abstract Lpd/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final synthetic a:[I
+.field public static final a:Lke/a;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 1
 
     .line 1
-    invoke-static {}, Lub/B;->values()[Lub/B;
+    const-string v0, "VirtualKeyMMKV"
 
     .line 2
     .line 3
+    invoke-static {v0}, Lke/b;->a(Ljava/lang/String;)Lke/a;
+
     .line 4
+    .line 5
+    .line 6
     move-result-object v0
 
-    .line 5
-    array-length v0, v0
-
-    .line 6
-    new-array v0, v0, [I
-
     .line 7
+    sput-object v0, Lpd/a;->a:Lke/a;
+
     .line 8
-    const/4 v1, 0x1
-
     .line 9
-    :try_start_0
-    sget-object v2, Lub/B;->a:Lub/B;
-
-    .line 10
-    .line 11
-    const/4 v2, 0x0
-
-    .line 12
-    aput v1, v0, v2
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 13
-    .line 14
-    :catch_0
-    :try_start_1
-    sget-object v2, Lub/B;->a:Lub/B;
-
-    .line 15
-    .line 16
-    const/4 v2, 0x2
-
-    .line 17
-    aput v2, v0, v1
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
-
-    .line 18
-    .line 19
-    :catch_1
-    sput-object v0, Lpd/a;->a:[I
-
-    .line 20
-    .line 21
     return-void
 .end method

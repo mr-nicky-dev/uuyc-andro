@@ -3,7 +3,6 @@ package androidx.core.content;
 import E.d;
 import F.g;
 import H.b;
-import Yf.a;
 import android.annotation.SuppressLint;
 import android.content.BroadcastReceiver;
 import android.content.Context;
@@ -22,13 +21,14 @@ import android.view.Display;
 import android.view.WindowManager;
 import java.io.File;
 import java.util.concurrent.Executor;
-import p134j2.i;
-import p134j2.n;
-import p134j2.q;
+import p086fb.a;
+import p133j2.i;
+import p133j2.n;
+import p133j2.q;
 import p177m2.k;
-import p251r2.c;
+import p250r2.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @SuppressLint({"PrivateConstructorForUtilityClass"})
 public class ContextCompat {
@@ -46,7 +46,7 @@ public class ContextCompat {
         if (Build.VERSION.SDK_INT >= 33 || !TextUtils.equals("android.permission.POST_NOTIFICATIONS", str)) {
             return context.checkPermission(str, Process.myPid(), Process.myUid());
         }
-        return new q(context).f39404a.areNotificationsEnabled() ? 0 : -1;
+        return new q(context).f39695a.areNotificationsEnabled() ? 0 : -1;
     }
 
     public static Context createAttributionContext(Context context, String str) {
@@ -84,28 +84,28 @@ public class ContextCompat {
         return context.getCodeCacheDir();
     }
 
-    public static int getColor(Context context, int i10) {
-        return context.getColor(i10);
+    public static int getColor(Context context, int i7) {
+        return context.getColor(i7);
     }
 
-    public static ColorStateList getColorStateList(Context context, int i10) {
-        return k.a(context.getResources(), i10, context.getTheme());
+    public static ColorStateList getColorStateList(Context context, int i7) {
+        return k.a(context.getResources(), i7, context.getTheme());
     }
 
     public static Context getContextForLanguage(Context context) {
         c cVarA;
-        int i10 = Build.VERSION.SDK_INT;
-        if (i10 >= 33) {
+        int i7 = Build.VERSION.SDK_INT;
+        if (i7 >= 33) {
             Object systemService = context.getSystemService("locale");
-            cVarA = systemService != null ? new c(new p251r2.d(n.a(systemService))) : c.f44575b;
+            cVarA = systemService != null ? new c(new p250r2.d(n.a(systemService))) : c.f44829b;
         } else {
             cVarA = c.a(i.e(context));
         }
-        if (i10 > 32 || cVarA.f44576a.f44577a.isEmpty()) {
+        if (i7 > 32 || cVarA.f44830a.f44831a.isEmpty()) {
             return context;
         }
         Configuration configuration = new Configuration(context.getResources().getConfiguration());
-        configuration.setLocales(cVarA.f44576a.f44577a);
+        configuration.setLocales(cVarA.f44830a.f44831a);
         return context.createConfigurationContext(configuration);
     }
 
@@ -117,8 +117,8 @@ public class ContextCompat {
         return Build.VERSION.SDK_INT >= 30 ? d.f(context) : ((WindowManager) context.getSystemService("window")).getDefaultDisplay();
     }
 
-    public static Drawable getDrawable(Context context, int i10) {
-        return context.getDrawable(i10);
+    public static Drawable getDrawable(Context context, int i7) {
+        return context.getDrawable(i7);
     }
 
     @Deprecated
@@ -144,8 +144,8 @@ public class ContextCompat {
         return context.getObbDirs();
     }
 
-    public static String getString(Context context, int i10) {
-        return getContextForLanguage(context).getString(i10);
+    public static String getString(Context context, int i7) {
+        return getContextForLanguage(context).getString(i7);
     }
 
     public static <T> T getSystemService(Context context, Class<T> cls) {
@@ -162,20 +162,20 @@ public class ContextCompat {
 
     public static String obtainAndCheckReceiverPermission(Context context) {
         String str = context.getApplicationContext().getPackageName() + DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION_SUFFIX;
-        if (a.f(context, str) == 0) {
+        if (a.h(context, str) == 0) {
             return str;
         }
         if (Build.VERSION.SDK_INT >= 29) {
             str = context.getOpPackageName() + DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION_SUFFIX;
-            if (a.f(context, str) == 0) {
+            if (a.h(context, str) == 0) {
                 return str;
             }
         }
         throw new RuntimeException(b.h("Permission ", str, " is required by your application to receive broadcasts, please add it to your manifest"));
     }
 
-    public static Intent registerReceiver(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter, int i10) {
-        return registerReceiver(context, broadcastReceiver, intentFilter, null, null, i10);
+    public static Intent registerReceiver(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter, int i7) {
+        return registerReceiver(context, broadcastReceiver, intentFilter, null, null, i7);
     }
 
     public static boolean startActivities(Context context, Intent[] intentArr) {
@@ -191,26 +191,26 @@ public class ContextCompat {
         context.startForegroundService(intent);
     }
 
-    public static Intent registerReceiver(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter, String str, Handler handler, int i10) {
-        int i11 = i10 & 1;
-        if (i11 != 0 && (i10 & 4) != 0) {
+    public static Intent registerReceiver(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter, String str, Handler handler, int i7) {
+        int i10 = i7 & 1;
+        if (i10 != 0 && (i7 & 4) != 0) {
             throw new IllegalArgumentException("Cannot specify both RECEIVER_VISIBLE_TO_INSTANT_APPS and RECEIVER_NOT_EXPORTED");
         }
-        if (i11 != 0) {
-            i10 |= 2;
+        if (i10 != 0) {
+            i7 |= 2;
         }
-        int i12 = i10;
-        int i13 = i12 & 2;
-        if (i13 == 0 && (i12 & 4) == 0) {
+        int i11 = i7;
+        int i12 = i11 & 2;
+        if (i12 == 0 && (i11 & 4) == 0) {
             throw new IllegalArgumentException("One of either RECEIVER_EXPORTED or RECEIVER_NOT_EXPORTED is required");
         }
-        if (i13 != 0 && (i12 & 4) != 0) {
+        if (i12 != 0 && (i11 & 4) != 0) {
             throw new IllegalArgumentException("Cannot specify both RECEIVER_EXPORTED and RECEIVER_NOT_EXPORTED");
         }
         if (Build.VERSION.SDK_INT >= 33) {
-            return context.registerReceiver(broadcastReceiver, intentFilter, str, handler, i12);
+            return context.registerReceiver(broadcastReceiver, intentFilter, str, handler, i11);
         }
-        return ((i12 & 4) == 0 || str != null) ? context.registerReceiver(broadcastReceiver, intentFilter, str, handler, i12 & 1) : context.registerReceiver(broadcastReceiver, intentFilter, obtainAndCheckReceiverPermission(context), handler);
+        return ((i11 & 4) == 0 || str != null) ? context.registerReceiver(broadcastReceiver, intentFilter, str, handler, i11 & 1) : context.registerReceiver(broadcastReceiver, intentFilter, obtainAndCheckReceiverPermission(context), handler);
     }
 
     public static boolean startActivities(Context context, Intent[] intentArr, Bundle bundle) {

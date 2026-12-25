@@ -1,7 +1,7 @@
 Manifest-Version: 1.0
 
 Name: AndroidManifest.xml
-SHA-256-Digest: AsW/l7IY/IZ7TkN8H6piyXWFkQ+HmMLQcPptDedL8PA=
+SHA-256-Digest: q0TwQH/24vR3QC/PtRzJ14nbmTlB+qF+0cOu5LhxHLM=
 
 Name: DebugProbesKt.bin
 SHA-256-Digest: zT2jYSJBP4S+SEx3zeSndyn56PgaKFQI0HMwDIOFyjo=
@@ -383,11 +383,11 @@ SHA-256-Digest: zdmfPoPthEi40e9ccEVYKlT6kfrHn6qgYEBxziaAqx4=
 Name: META-INF/native-image/io.sentry/sentry/native-image.properties
 SHA-256-Digest: Gmb9I8GBq1vYU1xW2NurX4EJr9HDA6Oj+IDt7/t0OsQ=
 
-Name: META-INF/services/ef.z
-SHA-256-Digest: Wv/k5zV+qTSBHs4saCFVUA22yCrNCyUkrXAmOnu4cbw=
+Name: META-INF/services/gf.z
+SHA-256-Digest: oKe1Nh/V/VmwaZU+TXfMV3TIiywadqznA32PkvaWmv4=
 
-Name: META-INF/services/ff.a
-SHA-256-Digest: JzwetI7paedkByTONC6BNa8OCs1l0OPOIw9VX87L5qM=
+Name: META-INF/services/hf.a
+SHA-256-Digest: v/iQIaOUrVwv7qnwSXriqOYQ4POn9xl94ZEvWGoiWlQ=
 
 Name: META-INF/services/k4.b
 SHA-256-Digest: TutcS7l9KQuDsjwJF81YBdauzwdqklQE878u9QE9GEw=
@@ -1363,6 +1363,9 @@ Name: assets/composeRes/app/drawable/img_member_upgrade_sweep_light.we
  bp
 SHA-256-Digest: qLfpnkVZvysydG9wKE75zGnQvTThv+XHjZOgg1Ssujg=
 
+Name: assets/composeRes/app/drawable/img_pocket_mumu_guide_header.webp
+SHA-256-Digest: 1YevDgdwYsMfx8zyN6p96El3XPn1r1q9r/qXOsykSFk=
+
 Name: assets/composeRes/app/drawable/img_privilege_guide_header_purcha
  se.webp
 SHA-256-Digest: Hrpo8MJJIayfQs6ZpETBhtdaAk1vHdOic9PLISVDru8=
@@ -1609,10 +1612,10 @@ Name: assets/device/default_controlled_ability_map.json
 SHA-256-Digest: 3LJtqa2d+d/9hn/Z+9AVW0P1qSCEhd2Q6xFQUfzSHLM=
 
 Name: assets/dexopt/baseline.prof
-SHA-256-Digest: FIxP/4I+X61NFhEk4Caqtc7VUID2IBRCj2V1kpH0/O4=
+SHA-256-Digest: IAm9CsqUn0ics+8w1EmRVITMuoLoNjbkCtYGI803KqE=
 
 Name: assets/dexopt/baseline.profm
-SHA-256-Digest: KNntdUTFdVgSzGFYAapr7FcPAGqdXg4pl6B2UlQnwVc=
+SHA-256-Digest: uFBlXxhqJ5mMlWHfJckOaVMt+jNlFRJ/USERqM9cfxQ=
 
 Name: assets/fullkeyboard/full_keyboard_func.json
 SHA-256-Digest: jSNLQCv2ymrgzaPBSFjf71/kleXUwxlbwGnrKYwo++M=
@@ -1708,10 +1711,10 @@ Name: assets/region_codes.json
 SHA-256-Digest: SgU6jpCs/ix4l7hTxfy3LCHY761//bdAWwkZKy8N6c8=
 
 Name: assets/sentry-debug-meta.properties
-SHA-256-Digest: xBmM9XM7FL80t/NQHxXJZYd3H85VrP/Cp7PSHeKiXAM=
+SHA-256-Digest: qd9ex4afLAmqroVhtMKF4jrupunVhL2dCOuByc2/ynU=
 
 Name: assets/sentry-external-modules.txt
-SHA-256-Digest: DCWZKyoBaL9wu6TDy1MfbEEjV/xGPhsngn3YVxEBZYM=
+SHA-256-Digest: 2Q4xWFbbrmbc6162SiMrl6opDstJij0+wgosFdxXJ1I=
 
 Name: assets/streamer/streamer-config.json
 SHA-256-Digest: v8fx5odC0+klEBgpD3Za2IwywTQxWVUs9jBrAbBRFvA=
@@ -1723,10 +1726,10 @@ Name: assets/vkplan/default_vk_plan.json
 SHA-256-Digest: 6ZZymkNxjZBXceGE3YevTu1LTERT9cm8S7k+uZUDEqA=
 
 Name: classes.dex
-SHA-256-Digest: oasawdy6VHER6KOA94+IoSb4f/hJpn1G2MKfiU+4qNI=
+SHA-256-Digest: tB/bXp2loiGNGyKn+yvEcHFN7brdydHV8qhhQn/4UqI=
 
 Name: classes2.dex
-SHA-256-Digest: mlux7KtVDaz2sRSpt/+tFmWzsONzxFqBUDHqNmbGsPU=
+SHA-256-Digest: AYnAH5O0xL2AH9GLcrYwIPKgWlEyHjF0Sp91FJe0jTE=
 
 Name: kotlin-tooling-metadata.json
 SHA-256-Digest: 3Yv+/8ze+lg/FqSJysPhKPjjXUUxHso6IXMoORdoNiM=
@@ -1810,10 +1813,10 @@ Name: lib/arm64-v8a/libsqlcipher.so
 SHA-256-Digest: 1jqNa8C7G7FXXiAfXE1rvNp7lGS7MJ+y+I2qbh7kpXs=
 
 Name: lib/arm64-v8a/libstreamer-jni.so
-SHA-256-Digest: WSh/uw3elyAbYxRS4Buvarr0ezzeYDPj481ieZGz4TM=
+SHA-256-Digest: Ht9xwudGrMnp58UKgQV8CSaj9JbTKbfiMa7s5eE38b4=
 
 Name: lib/arm64-v8a/libstreamer.so
-SHA-256-Digest: L8FwzZKmtAKCuQ4qxssZYWgJVS77r2doYbYuC9gnvik=
+SHA-256-Digest: j1Zd7bDMI//2++iwYM48YlK2swrpSOZNz2C9LIll02w=
 
 Name: network-common.properties
 SHA-256-Digest: G78oz7GYgTjFI5QTok6vbXF3byqqijiRmWTEh+ZVrcQ=
@@ -6984,5 +6987,5 @@ Name: res/z/l.xml
 SHA-256-Digest: ebRKLsu94brJR+vGkk8s50mo+13YsicW46VsKlMJrDw=
 
 Name: resources.arsc
-SHA-256-Digest: 3WKyZVgQnCWtZ63nZ6X0l8a5h4bQyRWJBV9/Vq2zSD4=
+SHA-256-Digest: ZuAM/M2JJjmcjWHCj/tduBxfhyo5XJK/tXKBkf31uu0=
 

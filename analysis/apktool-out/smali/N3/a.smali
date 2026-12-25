@@ -1,6 +1,6 @@
 .class public final LN3/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -10,7 +10,7 @@
 # instance fields
 .field public final a:LN3/c;
 
-.field public final b:LM3/b;
+.field public final b:Lj8/c;
 
 .field public final c:LL3/h;
 
@@ -41,7 +41,7 @@
     return-void
 .end method
 
-.method public constructor <init>(LN3/c;LM3/b;LL3/h;)V
+.method public constructor <init>(LN3/c;Lj8/c;LL3/h;)V
     .locals 0
 
     .line 1
@@ -54,7 +54,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, LN3/a;->b:LM3/b;
+    iput-object p2, p0, LN3/a;->b:Lj8/c;
 
     .line 7
     .line 8

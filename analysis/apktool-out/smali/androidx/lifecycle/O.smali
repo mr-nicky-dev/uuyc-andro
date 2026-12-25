@@ -1,6 +1,6 @@
 .class public final Landroidx/lifecycle/O;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -27,7 +27,7 @@
     new-instance v0, Lu8/a;
 
     .line 7
-    sget-object v1, Lze/t;->a:Lze/t;
+    sget-object v1, LBe/u;->a:LBe/u;
 
     invoke-direct {v0, v1}, Lu8/a;-><init>(Ljava/util/Map;)V
 
@@ -37,7 +37,7 @@
     return-void
 .end method
 
-.method public constructor <init>(LAe/g;)V
+.method public constructor <init>(LCe/g;)V
     .locals 1
 
     .line 1
@@ -100,7 +100,7 @@
     move-result-object v3
 
     .line 18
-    check-cast v3, Lhf/G;
+    check-cast v3, Lkf/G;
 
     .line 19
     .line 20
@@ -108,11 +108,11 @@
 
     .line 21
     .line 22
-    check-cast v3, Lhf/Z;
+    check-cast v3, Lkf/Z;
 
     .line 23
     .line 24
-    invoke-virtual {v3}, Lhf/Z;->getValue()Ljava/lang/Object;
+    invoke-virtual {v3}, Lkf/Z;->getValue()Ljava/lang/Object;
 
     .line 25
     .line 26

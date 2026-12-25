@@ -1,25 +1,25 @@
 .class public final Lg4/s;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lg4/q;
 
 
 # instance fields
-.field public final a:LUf/p;
+.field public final a:LWf/p;
 
-.field public final b:Lhe/c;
+.field public final b:LO4/c;
 
 .field public final c:Ljava/lang/Object;
 
 .field public d:Z
 
-.field public final e:LUf/l;
+.field public final e:LWf/l;
 
 
 # direct methods
-.method public constructor <init>(LUf/l;LUf/p;Lhe/c;)V
+.method public constructor <init>(LWf/l;LWf/p;LO4/c;)V
     .locals 0
 
     .line 1
@@ -28,11 +28,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p2, p0, Lg4/s;->a:LUf/p;
+    iput-object p2, p0, Lg4/s;->a:LWf/p;
 
     .line 5
     .line 6
-    iput-object p3, p0, Lg4/s;->b:Lhe/c;
+    iput-object p3, p0, Lg4/s;->b:LO4/c;
 
     .line 7
     .line 8
@@ -49,7 +49,7 @@
 
     .line 14
     .line 15
-    iput-object p1, p0, Lg4/s;->e:LUf/l;
+    iput-object p1, p0, Lg4/s;->e:LWf/l;
 
     .line 16
     .line 17
@@ -58,7 +58,7 @@
 
 
 # virtual methods
-.method public final Y()LUf/y;
+.method public final U()LWf/y;
     .locals 3
 
     .line 1
@@ -138,7 +138,7 @@
 
     .line 6
     .line 7
-    iget-object v1, p0, Lg4/s;->e:LUf/l;
+    iget-object v1, p0, Lg4/s;->e:LWf/l;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -190,7 +190,7 @@
     throw v1
 .end method
 
-.method public final g0()LUf/l;
+.method public final d0()LWf/l;
     .locals 3
 
     .line 1
@@ -210,7 +210,7 @@
 
     .line 7
     .line 8
-    iget-object v1, p0, Lg4/s;->e:LUf/l;
+    iget-object v1, p0, Lg4/s;->e:LWf/l;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -228,19 +228,19 @@
     .line 14
     :cond_0
     :try_start_1
-    iget-object v1, p0, Lg4/s;->a:LUf/p;
+    iget-object v1, p0, Lg4/s;->a:LWf/p;
 
     .line 15
     .line 16
     const/4 v2, 0x0
 
     .line 17
-    invoke-static {v2}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v2}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 18
     .line 19
     .line 20
-    invoke-virtual {v1, v2}, LUf/p;->D(LUf/y;)LUf/G;
+    invoke-virtual {v1, v2}, LWf/p;->L(LWf/y;)LWf/G;
 
     .line 21
     .line 22
@@ -281,22 +281,22 @@
     throw v1
 .end method
 
-.method public final getFileSystem()LUf/p;
+.method public final getFileSystem()LWf/p;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lg4/s;->a:LUf/p;
+    iget-object v0, p0, Lg4/s;->a:LWf/p;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final getMetadata()Lhe/c;
+.method public final getMetadata()LO4/c;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lg4/s;->b:Lhe/c;
+    iget-object v0, p0, Lg4/s;->b:LO4/c;
 
     .line 2
     .line 3

@@ -21,71 +21,71 @@ import java.util.TimerTask;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class HttpUtil {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final Handler f27142a = new Handler(Looper.getMainLooper());
+    public static final Handler f26371a = new Handler(Looper.getMainLooper());
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final ExecutorService f27143b = Executors.newSingleThreadExecutor();
+    public static final ExecutorService f26372b = Executors.newSingleThreadExecutor();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface ResponseCallBack {
-        void onError(int i10, String str);
+        void onError(int i7, String str);
 
         void onSuccess(String str);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public final /* synthetic */ String f27144a;
+        public final /* synthetic */ String f26373a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public final /* synthetic */ ResponseCallBack f27145b;
+        public final /* synthetic */ ResponseCallBack f26374b;
 
         /* JADX INFO: renamed from: com.netease.nis.basesdk.HttpUtil$a$a, reason: collision with other inner class name */
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public class C0027a implements ResponseCallBack {
 
             /* JADX INFO: renamed from: com.netease.nis.basesdk.HttpUtil$a$a$a, reason: collision with other inner class name */
-            /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+            /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
             public class RunnableC0028a implements Runnable {
 
                 /* JADX INFO: renamed from: a, reason: collision with root package name */
-                public final /* synthetic */ String f27147a;
+                public final /* synthetic */ String f26376a;
 
                 public RunnableC0028a(String str) {
-                    this.f27147a = str;
+                    this.f26376a = str;
                 }
 
                 @Override // java.lang.Runnable
                 public void run() {
-                    a.this.f27145b.onSuccess(this.f27147a);
+                    a.this.f26374b.onSuccess(this.f26376a);
                 }
             }
 
             /* JADX INFO: renamed from: com.netease.nis.basesdk.HttpUtil$a$a$b */
-            /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+            /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
             public class b implements Runnable {
 
                 /* JADX INFO: renamed from: a, reason: collision with root package name */
-                public final /* synthetic */ int f27149a;
+                public final /* synthetic */ int f26378a;
 
                 /* JADX INFO: renamed from: b, reason: collision with root package name */
-                public final /* synthetic */ String f27150b;
+                public final /* synthetic */ String f26379b;
 
-                public b(int i10, String str) {
-                    this.f27149a = i10;
-                    this.f27150b = str;
+                public b(int i7, String str) {
+                    this.f26378a = i7;
+                    this.f26379b = str;
                 }
 
                 @Override // java.lang.Runnable
                 public void run() {
-                    a.this.f27145b.onError(this.f27149a, this.f27150b);
+                    a.this.f26374b.onError(this.f26378a, this.f26379b);
                 }
             }
 
@@ -93,74 +93,74 @@ public class HttpUtil {
             }
 
             @Override // com.netease.nis.basesdk.HttpUtil.ResponseCallBack
-            public void onError(int i10, String str) {
-                HttpUtil.f27142a.post(new b(i10, str));
+            public void onError(int i7, String str) {
+                HttpUtil.f26371a.post(new b(i7, str));
             }
 
             @Override // com.netease.nis.basesdk.HttpUtil.ResponseCallBack
             public void onSuccess(String str) {
-                HttpUtil.f27142a.post(new RunnableC0028a(str));
+                HttpUtil.f26371a.post(new RunnableC0028a(str));
             }
         }
 
         public a(String str, ResponseCallBack responseCallBack) {
-            this.f27144a = str;
-            this.f27145b = responseCallBack;
+            this.f26373a = str;
+            this.f26374b = responseCallBack;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            HttpUtil.doHttpRequest(this.f27144a, false, false, null, null, null, new C0027a());
+            HttpUtil.doHttpRequest(this.f26373a, false, false, null, null, null, new C0027a());
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class b implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public final /* synthetic */ String f27152a;
+        public final /* synthetic */ String f26381a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public final /* synthetic */ ResponseCallBack f27153b;
+        public final /* synthetic */ ResponseCallBack f26382b;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public class a implements ResponseCallBack {
 
             /* JADX INFO: renamed from: com.netease.nis.basesdk.HttpUtil$b$a$a, reason: collision with other inner class name */
-            /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+            /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
             public class RunnableC0029a implements Runnable {
 
                 /* JADX INFO: renamed from: a, reason: collision with root package name */
-                public final /* synthetic */ String f27155a;
+                public final /* synthetic */ String f26384a;
 
                 public RunnableC0029a(String str) {
-                    this.f27155a = str;
+                    this.f26384a = str;
                 }
 
                 @Override // java.lang.Runnable
                 public void run() {
-                    b.this.f27153b.onSuccess(this.f27155a);
+                    b.this.f26382b.onSuccess(this.f26384a);
                 }
             }
 
             /* JADX INFO: renamed from: com.netease.nis.basesdk.HttpUtil$b$a$b, reason: collision with other inner class name */
-            /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+            /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
             public class RunnableC0030b implements Runnable {
 
                 /* JADX INFO: renamed from: a, reason: collision with root package name */
-                public final /* synthetic */ int f27157a;
+                public final /* synthetic */ int f26386a;
 
                 /* JADX INFO: renamed from: b, reason: collision with root package name */
-                public final /* synthetic */ String f27158b;
+                public final /* synthetic */ String f26387b;
 
-                public RunnableC0030b(int i10, String str) {
-                    this.f27157a = i10;
-                    this.f27158b = str;
+                public RunnableC0030b(int i7, String str) {
+                    this.f26386a = i7;
+                    this.f26387b = str;
                 }
 
                 @Override // java.lang.Runnable
                 public void run() {
-                    b.this.f27153b.onError(this.f27157a, this.f27158b);
+                    b.this.f26382b.onError(this.f26386a, this.f26387b);
                 }
             }
 
@@ -168,51 +168,51 @@ public class HttpUtil {
             }
 
             @Override // com.netease.nis.basesdk.HttpUtil.ResponseCallBack
-            public void onError(int i10, String str) {
-                HttpUtil.f27142a.post(new RunnableC0030b(i10, str));
+            public void onError(int i7, String str) {
+                HttpUtil.f26371a.post(new RunnableC0030b(i7, str));
             }
 
             @Override // com.netease.nis.basesdk.HttpUtil.ResponseCallBack
             public void onSuccess(String str) {
-                HttpUtil.f27142a.post(new RunnableC0029a(str));
+                HttpUtil.f26371a.post(new RunnableC0029a(str));
             }
         }
 
         public b(String str, ResponseCallBack responseCallBack) {
-            this.f27152a = str;
-            this.f27153b = responseCallBack;
+            this.f26381a = str;
+            this.f26382b = responseCallBack;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            HttpUtil.doHttpRequest(this.f27152a, false, true, null, null, null, new a());
+            HttpUtil.doHttpRequest(this.f26381a, false, true, null, null, null, new a());
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class c extends ConnectivityManager.NetworkCallback {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public final /* synthetic */ Timer f27160a;
+        public final /* synthetic */ Timer f26389a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public final /* synthetic */ boolean[] f27161b;
+        public final /* synthetic */ boolean[] f26390b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public final /* synthetic */ String f27162c;
+        public final /* synthetic */ String f26391c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public final /* synthetic */ ResponseCallBack f27163d;
+        public final /* synthetic */ ResponseCallBack f26392d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public final /* synthetic */ ConnectivityManager f27164e;
+        public final /* synthetic */ ConnectivityManager f26393e;
 
         public c(Timer timer, boolean[] zArr, String str, ResponseCallBack responseCallBack, ConnectivityManager connectivityManager) {
-            this.f27160a = timer;
-            this.f27161b = zArr;
-            this.f27162c = str;
-            this.f27163d = responseCallBack;
-            this.f27164e = connectivityManager;
+            this.f26389a = timer;
+            this.f26390b = zArr;
+            this.f26391c = str;
+            this.f26392d = responseCallBack;
+            this.f26393e = connectivityManager;
         }
 
         @Override // android.net.ConnectivityManager.NetworkCallback
@@ -220,92 +220,92 @@ public class HttpUtil {
         public void onAvailable(Network network) {
             super.onAvailable(network);
             Logger.d("切换网络成功");
-            Timer timer = this.f27160a;
+            Timer timer = this.f26389a;
             timer.cancel();
             timer.purge();
-            boolean[] zArr = this.f27161b;
+            boolean[] zArr = this.f26390b;
             if (!zArr[0]) {
-                HttpUtil.doHttpRequest(this.f27162c, false, false, null, null, network, this.f27163d);
+                HttpUtil.doHttpRequest(this.f26391c, false, false, null, null, network, this.f26392d);
                 zArr[0] = true;
             }
-            this.f27164e.unregisterNetworkCallback(this);
+            this.f26393e.unregisterNetworkCallback(this);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class d extends TimerTask {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public final /* synthetic */ ConnectivityManager f27165a;
+        public final /* synthetic */ ConnectivityManager f26394a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public final /* synthetic */ ConnectivityManager.NetworkCallback f27166b;
+        public final /* synthetic */ ConnectivityManager.NetworkCallback f26395b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public final /* synthetic */ ResponseCallBack f27167c;
+        public final /* synthetic */ ResponseCallBack f26396c;
 
         public d(ConnectivityManager connectivityManager, ConnectivityManager.NetworkCallback networkCallback, ResponseCallBack responseCallBack) {
-            this.f27165a = connectivityManager;
-            this.f27166b = networkCallback;
-            this.f27167c = responseCallBack;
+            this.f26394a = connectivityManager;
+            this.f26395b = networkCallback;
+            this.f26396c = responseCallBack;
         }
 
         @Override // java.util.TimerTask, java.lang.Runnable
         public void run() {
-            this.f27165a.unregisterNetworkCallback(this.f27166b);
-            this.f27167c.onError(10002, "当前状态为wifi和数据流量同时开启，切换到数据流量超时，请重试");
+            this.f26394a.unregisterNetworkCallback(this.f26395b);
+            this.f26396c.onError(10002, "当前状态为wifi和数据流量同时开启，切换到数据流量超时，请重试");
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class e implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public final /* synthetic */ String f27168a;
+        public final /* synthetic */ String f26397a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public final /* synthetic */ String f27169b;
+        public final /* synthetic */ String f26398b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public final /* synthetic */ ResponseCallBack f27170c;
+        public final /* synthetic */ ResponseCallBack f26399c;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public class a implements ResponseCallBack {
 
             /* JADX INFO: renamed from: com.netease.nis.basesdk.HttpUtil$e$a$a, reason: collision with other inner class name */
-            /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+            /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
             public class RunnableC0031a implements Runnable {
 
                 /* JADX INFO: renamed from: a, reason: collision with root package name */
-                public final /* synthetic */ String f27172a;
+                public final /* synthetic */ String f26401a;
 
                 public RunnableC0031a(String str) {
-                    this.f27172a = str;
+                    this.f26401a = str;
                 }
 
                 @Override // java.lang.Runnable
                 public void run() {
-                    e.this.f27170c.onSuccess(this.f27172a);
+                    e.this.f26399c.onSuccess(this.f26401a);
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+            /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
             public class b implements Runnable {
 
                 /* JADX INFO: renamed from: a, reason: collision with root package name */
-                public final /* synthetic */ int f27174a;
+                public final /* synthetic */ int f26403a;
 
                 /* JADX INFO: renamed from: b, reason: collision with root package name */
-                public final /* synthetic */ String f27175b;
+                public final /* synthetic */ String f26404b;
 
-                public b(int i10, String str) {
-                    this.f27174a = i10;
-                    this.f27175b = str;
+                public b(int i7, String str) {
+                    this.f26403a = i7;
+                    this.f26404b = str;
                 }
 
                 @Override // java.lang.Runnable
                 public void run() {
-                    e.this.f27170c.onError(this.f27174a, this.f27175b);
+                    e.this.f26399c.onError(this.f26403a, this.f26404b);
                 }
             }
 
@@ -313,80 +313,80 @@ public class HttpUtil {
             }
 
             @Override // com.netease.nis.basesdk.HttpUtil.ResponseCallBack
-            public void onError(int i10, String str) {
-                HttpUtil.f27142a.post(new b(i10, str));
+            public void onError(int i7, String str) {
+                HttpUtil.f26371a.post(new b(i7, str));
             }
 
             @Override // com.netease.nis.basesdk.HttpUtil.ResponseCallBack
             public void onSuccess(String str) {
-                HttpUtil.f27142a.post(new RunnableC0031a(str));
+                HttpUtil.f26371a.post(new RunnableC0031a(str));
             }
         }
 
         public e(String str, String str2, ResponseCallBack responseCallBack) {
-            this.f27168a = str;
-            this.f27169b = str2;
-            this.f27170c = responseCallBack;
+            this.f26397a = str;
+            this.f26398b = str2;
+            this.f26399c = responseCallBack;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            HttpUtil.doHttpRequest(this.f27168a, true, true, this.f27169b, null, null, new a());
+            HttpUtil.doHttpRequest(this.f26397a, true, true, this.f26398b, null, null, new a());
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class f implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public final /* synthetic */ String f27177a;
+        public final /* synthetic */ String f26406a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public final /* synthetic */ Map f27178b;
+        public final /* synthetic */ Map f26407b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public final /* synthetic */ Map f27179c;
+        public final /* synthetic */ Map f26408c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public final /* synthetic */ ResponseCallBack f27180d;
+        public final /* synthetic */ ResponseCallBack f26409d;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public class a implements ResponseCallBack {
 
             /* JADX INFO: renamed from: com.netease.nis.basesdk.HttpUtil$f$a$a, reason: collision with other inner class name */
-            /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+            /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
             public class RunnableC0032a implements Runnable {
 
                 /* JADX INFO: renamed from: a, reason: collision with root package name */
-                public final /* synthetic */ String f27182a;
+                public final /* synthetic */ String f26411a;
 
                 public RunnableC0032a(String str) {
-                    this.f27182a = str;
+                    this.f26411a = str;
                 }
 
                 @Override // java.lang.Runnable
                 public void run() {
-                    f.this.f27180d.onSuccess(this.f27182a);
+                    f.this.f26409d.onSuccess(this.f26411a);
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+            /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
             public class b implements Runnable {
 
                 /* JADX INFO: renamed from: a, reason: collision with root package name */
-                public final /* synthetic */ int f27184a;
+                public final /* synthetic */ int f26413a;
 
                 /* JADX INFO: renamed from: b, reason: collision with root package name */
-                public final /* synthetic */ String f27185b;
+                public final /* synthetic */ String f26414b;
 
-                public b(int i10, String str) {
-                    this.f27184a = i10;
-                    this.f27185b = str;
+                public b(int i7, String str) {
+                    this.f26413a = i7;
+                    this.f26414b = str;
                 }
 
                 @Override // java.lang.Runnable
                 public void run() {
-                    f.this.f27180d.onError(this.f27184a, this.f27185b);
+                    f.this.f26409d.onError(this.f26413a, this.f26414b);
                 }
             }
 
@@ -394,44 +394,44 @@ public class HttpUtil {
             }
 
             @Override // com.netease.nis.basesdk.HttpUtil.ResponseCallBack
-            public void onError(int i10, String str) {
-                HttpUtil.f27142a.post(new b(i10, str));
+            public void onError(int i7, String str) {
+                HttpUtil.f26371a.post(new b(i7, str));
             }
 
             @Override // com.netease.nis.basesdk.HttpUtil.ResponseCallBack
             public void onSuccess(String str) {
-                HttpUtil.f27142a.post(new RunnableC0032a(str));
+                HttpUtil.f26371a.post(new RunnableC0032a(str));
             }
         }
 
         public f(String str, Map map, Map map2, ResponseCallBack responseCallBack) {
-            this.f27177a = str;
-            this.f27178b = map;
-            this.f27179c = map2;
-            this.f27180d = responseCallBack;
+            this.f26406a = str;
+            this.f26407b = map;
+            this.f26408c = map2;
+            this.f26409d = responseCallBack;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            Map map = this.f27178b;
+            Map map = this.f26407b;
             try {
-                Logger.i("post request url:" + this.f27177a + " args:" + HttpUtil.map2Form(map, "utf-8"));
-                HttpUtil.doHttpRequest(this.f27177a, true, false, HttpUtil.map2Form(map, "utf-8"), this.f27179c, null, new a());
+                Logger.i("post request url:" + this.f26406a + " args:" + HttpUtil.map2Form(map, "utf-8"));
+                HttpUtil.doHttpRequest(this.f26406a, true, false, HttpUtil.map2Form(map, "utf-8"), this.f26408c, null, new a());
             } catch (Exception e5) {
                 Logger.e(e5.getMessage());
-                this.f27180d.onError(10001, "网络请求出现异常:" + e5.toString());
+                this.f26409d.onError(10001, "网络请求出现异常:" + e5.toString());
             }
         }
     }
 
     public static void doGetRequestByForm(String str, ResponseCallBack responseCallBack) {
         Logger.i("get request url:" + str);
-        f27143b.execute(new a(str, responseCallBack));
+        f26372b.execute(new a(str, responseCallBack));
     }
 
     public static void doGetRequestByJson(String str, ResponseCallBack responseCallBack) {
         Logger.i("get request url:" + str);
-        f27143b.execute(new b(str, responseCallBack));
+        f26372b.execute(new b(str, responseCallBack));
     }
 
     public static void doGetRequestByMobileNet(Context context, String str, ResponseCallBack responseCallBack) {
@@ -558,12 +558,12 @@ public class HttpUtil {
     }
 
     public static void doPostRequestByForm(String str, Map<String, String> map, Map<String, String> map2, ResponseCallBack responseCallBack) {
-        f27143b.execute(new f(str, map, map2, responseCallBack));
+        f26372b.execute(new f(str, map, map2, responseCallBack));
     }
 
     public static void doPostRequestByJson(String str, String str2, ResponseCallBack responseCallBack) {
         Logger.i("post request url:" + str + " args:" + str2);
-        f27143b.execute(new e(str, str2, responseCallBack));
+        f26372b.execute(new e(str, str2, responseCallBack));
     }
 
     public static String map2Form(Map<String, String> map, String str) {

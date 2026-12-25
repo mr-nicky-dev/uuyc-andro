@@ -1,249 +1,285 @@
-.class public final synthetic LJ9/h;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final LJ9/h;
+.super Lbe/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/f;
+.implements Lpc/c;
 
 
 # instance fields
-.field public final synthetic a:Lj9/a;
-
-.field public final synthetic b:Ljava/util/List;
-
-.field public final synthetic c:Lj9/k;
-
-.field public final synthetic d:Lj9/k;
-
-.field public final synthetic e:Lj9/k;
-
-.field public final synthetic f:Lj9/b;
-
-.field public final synthetic g:LL8/n;
-
-.field public final synthetic h:Z
-
-.field public final synthetic i:LNe/a;
-
-.field public final synthetic j:LNe/a;
-
-.field public final synthetic k:LNe/d;
-
-.field public final synthetic l:LNe/a;
-
-.field public final synthetic m:LNe/a;
-
-.field public final synthetic n:LNe/a;
-
-.field public final synthetic o:I
-
-.field public final synthetic p:I
+.field public final d:Landroid/view/View;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lj9/a;Ljava/util/List;Lj9/k;Lj9/k;Lj9/k;Lj9/b;LL8/n;ZLNe/a;LNe/a;LNe/d;LNe/a;LNe/a;LNe/a;II)V
+.method public constructor <init>(Landroid/view/View;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, Lbe/a;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LJ9/h;->a:Lj9/a;
+    iput-object p1, p0, LJ9/h;->d:Landroid/view/View;
 
     .line 5
     .line 6
-    iput-object p2, p0, LJ9/h;->b:Ljava/util/List;
-
-    .line 7
-    .line 8
-    iput-object p3, p0, LJ9/h;->c:Lj9/k;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, LJ9/h;->d:Lj9/k;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, LJ9/h;->e:Lj9/k;
-
-    .line 13
-    .line 14
-    iput-object p6, p0, LJ9/h;->f:Lj9/b;
-
-    .line 15
-    .line 16
-    iput-object p7, p0, LJ9/h;->g:LL8/n;
-
-    .line 17
-    .line 18
-    iput-boolean p8, p0, LJ9/h;->h:Z
-
-    .line 19
-    .line 20
-    iput-object p9, p0, LJ9/h;->i:LNe/a;
-
-    .line 21
-    .line 22
-    iput-object p10, p0, LJ9/h;->j:LNe/a;
-
-    .line 23
-    .line 24
-    iput-object p11, p0, LJ9/h;->k:LNe/d;
-
-    .line 25
-    .line 26
-    iput-object p12, p0, LJ9/h;->l:LNe/a;
-
-    .line 27
-    .line 28
-    iput-object p13, p0, LJ9/h;->m:LNe/a;
-
-    .line 29
-    .line 30
-    iput-object p14, p0, LJ9/h;->n:LNe/a;
-
-    .line 31
-    .line 32
-    iput p15, p0, LJ9/h;->o:I
-
-    .line 33
-    .line 34
-    move/from16 p1, p16
-
-    .line 35
-    .line 36
-    iput p1, p0, LJ9/h;->p:I
-
-    .line 37
-    .line 38
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 18
+.method public final d(Lcom/remote/streamer/push/PushMsg;)V
+    .locals 3
 
     .line 1
-    move-object/from16 v0, p0
+    const-string v0, "pushMsg"
 
     .line 2
     .line 3
-    move-object/from16 v15, p1
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
-    check-cast v15, LF0/q;
-
     .line 6
+    instance-of v0, p1, Lcom/remote/streamer/push/CoinBalanceAlert;
+
     .line 7
-    move-object/from16 v1, p2
-
     .line 8
-    .line 9
-    check-cast v1, Ljava/lang/Integer;
+    if-nez v0, :cond_0
 
+    .line 9
     .line 10
+    return-void
+
     .line 11
-    invoke-virtual {v1}, Ljava/lang/Integer;->intValue()I
+    :cond_0
+    new-instance v0, LA0/p;
 
     .line 12
     .line 13
+    const/4 v1, 0x0
+
     .line 14
-    iget v1, v0, LJ9/h;->o:I
+    const/16 v2, 0x1b
 
     .line 15
     .line 16
-    or-int/lit8 v1, v1, 0x1
+    invoke-direct {v0, p0, p1, v1, v2}, LA0/p;-><init>(Ljava/lang/Object;Ljava/lang/Object;LEe/e;I)V
 
     .line 17
     .line 18
-    invoke-static {v1}, LF0/b;->t(I)I
-
     .line 19
+    iget-object p1, p0, Lbe/a;->c:Landroidx/lifecycle/x;
+
     .line 20
     .line 21
-    move-result v16
+    invoke-static {p1, v0}, Lp4/g;->y(Landroidx/lifecycle/p;LPe/f;)Lgf/z0;
 
     .line 22
-    iget v1, v0, LJ9/h;->p:I
-
     .line 23
     .line 24
-    invoke-static {v1}, LF0/b;->t(I)I
+    return-void
+.end method
+
+.method public final e()V
+    .locals 3
+
+    .line 1
+    invoke-super {p0}, Lbe/a;->e()V
+
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_0
+
+    .line 7
+    .line 8
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    check-cast v0, Lug/a;
+
+    .line 11
+    .line 12
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 13
+    .line 14
+    const-class v1, Lnc/a;
+
+    .line 15
+    .line 16
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
+
+    .line 20
+    const/4 v2, 0x0
+
+    .line 21
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
 
     .line 25
+    check-cast v0, Lnc/a;
+
     .line 26
     .line 27
-    move-result v17
+    iget-object v0, v0, Lnc/a;->a:LAc/u;
 
     .line 28
-    iget-object v1, v0, LJ9/h;->a:Lj9/a;
-
     .line 29
+    iget-object v0, v0, LAc/u;->b:LAc/x;
+
     .line 30
-    iget-object v2, v0, LJ9/h;->b:Ljava/util/List;
-
     .line 31
-    .line 32
-    iget-object v3, v0, LJ9/h;->c:Lj9/k;
+    invoke-virtual {v0}, LAc/x;->k()Lpc/b;
 
+    .line 32
     .line 33
     .line 34
-    iget-object v4, v0, LJ9/h;->d:Lj9/k;
+    move-result-object v0
 
     .line 35
+    check-cast v0, Lvc/g;
+
     .line 36
-    iget-object v5, v0, LJ9/h;->e:Lj9/k;
-
     .line 37
-    .line 38
-    iget-object v6, v0, LJ9/h;->f:Lj9/b;
+    invoke-virtual {v0, p0}, Lvc/g;->d(Lpc/c;)V
 
+    .line 38
     .line 39
     .line 40
-    iget-object v7, v0, LJ9/h;->g:LL8/n;
+    return-void
 
     .line 41
+    :cond_0
+    new-instance v0, Ljava/lang/IllegalStateException;
+
     .line 42
-    iget-boolean v8, v0, LJ9/h;->h:Z
-
     .line 43
+    const-string v1, "KoinApplication has not been started"
+
     .line 44
-    iget-object v9, v0, LJ9/h;->i:LNe/a;
-
     .line 45
-    .line 46
-    iget-object v10, v0, LJ9/h;->j:LNe/a;
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
+    .line 46
     .line 47
     .line 48
-    iget-object v11, v0, LJ9/h;->k:LNe/d;
+    throw v0
+.end method
 
-    .line 49
-    .line 50
-    iget-object v12, v0, LJ9/h;->l:LNe/a;
+.method public final g()V
+    .locals 3
 
-    .line 51
-    .line 52
-    iget-object v13, v0, LJ9/h;->m:LNe/a;
+    .line 1
+    invoke-super {p0}, Lbe/a;->g()V
 
-    .line 53
-    .line 54
-    iget-object v14, v0, LJ9/h;->n:LNe/a;
+    .line 2
+    .line 3
+    .line 4
+    sget-object v0, Llg/a;->b:Lu8/a;
 
-    .line 55
-    .line 56
-    invoke-static/range {v1 .. v17}, LJ9/a;->g(Lj9/a;Ljava/util/List;Lj9/k;Lj9/k;Lj9/k;Lj9/b;LL8/n;ZLNe/a;LNe/a;LNe/d;LNe/a;LNe/a;LNe/a;LF0/q;II)V
+    .line 5
+    .line 6
+    if-eqz v0, :cond_0
 
-    .line 57
-    .line 58
-    .line 59
-    sget-object v1, Lye/A;->a:Lye/A;
+    .line 7
+    .line 8
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
 
-    .line 60
-    .line 61
-    return-object v1
+    .line 9
+    .line 10
+    check-cast v0, Lug/a;
+
+    .line 11
+    .line 12
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 13
+    .line 14
+    const-class v1, Lnc/a;
+
+    .line 15
+    .line 16
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
+
+    .line 20
+    const/4 v2, 0x0
+
+    .line 21
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
+
+    .line 25
+    check-cast v0, Lnc/a;
+
+    .line 26
+    .line 27
+    iget-object v0, v0, Lnc/a;->a:LAc/u;
+
+    .line 28
+    .line 29
+    iget-object v0, v0, LAc/u;->b:LAc/x;
+
+    .line 30
+    .line 31
+    invoke-virtual {v0}, LAc/x;->k()Lpc/b;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v0
+
+    .line 35
+    check-cast v0, Lvc/g;
+
+    .line 36
+    .line 37
+    invoke-virtual {v0, p0}, Lvc/g;->j(Lpc/c;)V
+
+    .line 38
+    .line 39
+    .line 40
+    return-void
+
+    .line 41
+    :cond_0
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 42
+    .line 43
+    const-string v1, "KoinApplication has not been started"
+
+    .line 44
+    .line 45
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 46
+    .line 47
+    .line 48
+    throw v0
 .end method

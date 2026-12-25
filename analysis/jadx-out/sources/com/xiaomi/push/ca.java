@@ -14,7 +14,7 @@ import java.nio.channels.FileLock;
 import java.util.Arrays;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ca {
     public static String a() {
@@ -23,7 +23,7 @@ public class ca {
 
     @TargetApi(9)
     public static byte[] a(String str) {
-        byte[] bArrCopyOf = Arrays.copyOf(bl.m290a(str), 16);
+        byte[] bArrCopyOf = Arrays.copyOf(bl.m289a(str), 16);
         bArrCopyOf[0] = 68;
         bArrCopyOf[15] = 84;
         return bArrCopyOf;
@@ -35,12 +35,12 @@ public class ca {
             return strA;
         }
         String strA2 = bo.a(20);
-        cd.a(context).m324a("sp_client_report_status", "sp_client_report_key", strA2);
+        cd.a(context).m323a("sp_client_report_status", "sp_client_report_key", strA2);
         return strA2;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m320a(Context context) {
+    public static boolean m319a(Context context) {
         try {
             return context.getApplicationContext().getPackageManager().getPackageInfo("com.xiaomi.xmsf", 0).versionCode >= 108;
         } catch (PackageManager.NameNotFoundException unused) {
@@ -57,7 +57,7 @@ public class ca {
     }
 
     public static void a(Context context, List<String> list) {
-        if (list == null || list.size() <= 0 || !m320a(context)) {
+        if (list == null || list.size() <= 0 || !m319a(context)) {
             return;
         }
         for (String str : list) {
@@ -99,7 +99,7 @@ public class ca {
                     if (!TextUtils.isEmpty(file5.getAbsolutePath())) {
                         file = new File(file5.getAbsolutePath() + ".lock");
                         try {
-                            x.m879a(file);
+                            x.m878a(file);
                             randomAccessFile = new RandomAccessFile(file, "rw");
                             try {
                                 try {
@@ -207,9 +207,9 @@ public class ca {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m321a(Context context, String str) {
+    public static boolean m320a(Context context, String str) {
         File file = new File(str);
-        long maxFileLength = com.xiaomi.clientreport.manager.a.a(context).m174a().getMaxFileLength();
+        long maxFileLength = com.xiaomi.clientreport.manager.a.a(context).m173a().getMaxFileLength();
         if (file.exists()) {
             try {
                 return file.length() <= maxFileLength;
@@ -218,12 +218,12 @@ public class ca {
                 return false;
             }
         }
-        x.m879a(file);
+        x.m878a(file);
         return true;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static File[] m322a(Context context, String str) {
+    public static File[] m321a(Context context, String str) {
         return new File(context.getFilesDir(), str).listFiles(new cc());
     }
 }

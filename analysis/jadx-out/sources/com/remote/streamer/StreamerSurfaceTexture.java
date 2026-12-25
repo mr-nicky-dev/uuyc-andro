@@ -1,18 +1,18 @@
 package com.remote.streamer;
 
-import Oe.k;
+import Qe.k;
 import android.graphics.SurfaceTexture;
 import android.os.Handler;
 import android.util.Log;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class StreamerSurfaceTexture extends SurfaceTexture implements SurfaceTexture.OnFrameAvailableListener {
     private long nativeGLesRenderer;
 
-    public StreamerSurfaceTexture(int i10) {
-        super(i10);
+    public StreamerSurfaceTexture(int i7) {
+        super(i7);
     }
 
     private final native void nativeOnFrameAvailable(long j, SurfaceTexture surfaceTexture);
@@ -51,8 +51,8 @@ public final class StreamerSurfaceTexture extends SurfaceTexture implements Surf
         }
     }
 
-    public StreamerSurfaceTexture(int i10, boolean z) {
-        super(i10, z);
+    public StreamerSurfaceTexture(int i7, boolean z) {
+        super(i7, z);
     }
 
     public StreamerSurfaceTexture(boolean z) {

@@ -21,7 +21,7 @@ import android.util.Log;
 import android.view.MotionEvent;
 import android.view.View;
 import android.view.ViewGroup;
-import androidx.appcompat.widget.C1111q;
+import androidx.appcompat.widget.C1143q;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.google.android.material.appbar.AppBarLayout;
 import com.google.android.material.bottomsheet.BottomSheetBehavior;
@@ -30,38 +30,38 @@ import com.google.android.material.stateful.ExtendableSavedState;
 import com.netease.uuremote.R;
 import java.util.ArrayList;
 import java.util.Iterator;
-import p105h2.e;
-import p224p6.c;
+import p108h2.e;
+import p222p6.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class FloatingActionButton extends VisibilityAwareImageButton implements a, y, p105h2.a {
+public class FloatingActionButton extends VisibilityAwareImageButton implements a, y, p108h2.a {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public ColorStateList f23794b;
+    public ColorStateList f23025b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public PorterDuff.Mode f23795c;
+    public PorterDuff.Mode f23026c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public ColorStateList f23796d;
+    public ColorStateList f23027d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public PorterDuff.Mode f23797e;
+    public PorterDuff.Mode f23028e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public ColorStateList f23798f;
+    public ColorStateList f23029f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public int f23799g;
+    public int f23030g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public int f23800h;
+    public int f23031h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public boolean f23801i;
+    public boolean f23032i;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Behavior extends BaseBehavior<FloatingActionButton> {
         public Behavior() {
         }
@@ -77,37 +77,37 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
 
     public final void a() {
         f impl = getImpl();
-        if (impl.f4180n == null) {
-            impl.f4180n = new ArrayList();
+        if (impl.f4537n == null) {
+            impl.f4537n = new ArrayList();
         }
-        impl.f4180n.add(null);
+        impl.f4537n.add(null);
     }
 
-    public final void b(p224p6.a aVar) {
+    public final void b(p222p6.a aVar) {
         f impl = getImpl();
-        if (impl.f4179m == null) {
-            impl.f4179m = new ArrayList();
+        if (impl.f4536m == null) {
+            impl.f4536m = new ArrayList();
         }
-        impl.f4179m.add(aVar);
+        impl.f4536m.add(aVar);
     }
 
     public final void c() {
         f impl = getImpl();
         b bVar = new b();
-        if (impl.f4181o == null) {
-            impl.f4181o = new ArrayList();
+        if (impl.f4538o == null) {
+            impl.f4538o = new ArrayList();
         }
-        impl.f4181o.add(bVar);
+        impl.f4538o.add(bVar);
     }
 
-    public final int d(int i10) {
-        int i11 = this.f23800h;
-        if (i11 != 0) {
-            return i11;
+    public final int d(int i7) {
+        int i10 = this.f23031h;
+        if (i10 != 0) {
+            return i10;
         }
         Resources resources = getResources();
-        if (i10 != -1) {
-            return i10 != 1 ? resources.getDimensionPixelSize(R.dimen.f28125m3) : resources.getDimensionPixelSize(R.dimen.f28124u4);
+        if (i7 != -1) {
+            return i7 != 1 ? resources.getDimensionPixelSize(R.dimen.m3) : resources.getDimensionPixelSize(R.dimen.u4);
         }
         return Math.max(resources.getConfiguration().screenWidthDp, resources.getConfiguration().screenHeightDp) < 470 ? d(1) : d(0);
     }
@@ -139,16 +139,16 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
 
     @Override // android.view.View
     public ColorStateList getBackgroundTintList() {
-        return this.f23794b;
+        return this.f23025b;
     }
 
     @Override // android.view.View
     public PorterDuff.Mode getBackgroundTintMode() {
-        return this.f23795c;
+        return this.f23026c;
     }
 
-    @Override // p105h2.a
-    public p105h2.b getBehavior() {
+    @Override // p108h2.a
+    public p108h2.b getBehavior() {
         return new Behavior();
     }
 
@@ -157,11 +157,11 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
     }
 
     public float getCompatHoveredFocusedTranslationZ() {
-        return getImpl().f4172d;
+        return getImpl().f4529d;
     }
 
     public float getCompatPressedTranslationZ() {
-        return getImpl().f4173e;
+        return getImpl().f4530e;
     }
 
     public Drawable getContentBackground() {
@@ -170,20 +170,20 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
     }
 
     public int getCustomSize() {
-        return this.f23800h;
+        return this.f23031h;
     }
 
     public int getExpandedComponentIdHint() {
         throw null;
     }
 
-    public p166l6.b getHideMotionSpec() {
-        return getImpl().f4176h;
+    public p165l6.b getHideMotionSpec() {
+        return getImpl().f4533h;
     }
 
     @Deprecated
     public int getRippleColor() {
-        ColorStateList colorStateList = this.f23798f;
+        ColorStateList colorStateList = this.f23029f;
         if (colorStateList != null) {
             return colorStateList.getDefaultColor();
         }
@@ -191,25 +191,25 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
     }
 
     public ColorStateList getRippleColorStateList() {
-        return this.f23798f;
+        return this.f23029f;
     }
 
     public n getShapeAppearanceModel() {
-        n nVar = getImpl().f4169a;
+        n nVar = getImpl().f4526a;
         nVar.getClass();
         return nVar;
     }
 
-    public p166l6.b getShowMotionSpec() {
-        return getImpl().f4175g;
+    public p165l6.b getShowMotionSpec() {
+        return getImpl().f4532g;
     }
 
     public int getSize() {
-        return this.f23799g;
+        return this.f23030g;
     }
 
     public int getSizeDimension() {
-        return d(this.f23799g);
+        return d(this.f23030g);
     }
 
     public ColorStateList getSupportBackgroundTintList() {
@@ -221,15 +221,15 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
     }
 
     public ColorStateList getSupportImageTintList() {
-        return this.f23796d;
+        return this.f23027d;
     }
 
     public PorterDuff.Mode getSupportImageTintMode() {
-        return this.f23797e;
+        return this.f23028e;
     }
 
     public boolean getUseCompatPadding() {
-        return this.f23801i;
+        return this.f23032i;
     }
 
     public final void h() {
@@ -237,20 +237,20 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
         if (drawable == null) {
             return;
         }
-        ColorStateList colorStateList = this.f23796d;
+        ColorStateList colorStateList = this.f23027d;
         if (colorStateList == null) {
             drawable.clearColorFilter();
             return;
         }
         int colorForState = colorStateList.getColorForState(getDrawableState(), 0);
-        PorterDuff.Mode mode = this.f23797e;
+        PorterDuff.Mode mode = this.f23028e;
         if (mode == null) {
             mode = PorterDuff.Mode.SRC_IN;
         }
-        drawable.mutate().setColorFilter(C1111q.c(colorForState, mode));
+        drawable.mutate().setColorFilter(C1143q.c(colorForState, mode));
     }
 
-    public final void i(p224p6.b bVar, boolean z) {
+    public final void i(p222p6.b bVar, boolean z) {
         f impl = getImpl();
         if (bVar != null) {
             new w(this, bVar, false, 2);
@@ -284,7 +284,7 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
     }
 
     @Override // android.widget.ImageView, android.view.View
-    public final void onMeasure(int i10, int i11) {
+    public final void onMeasure(int i7, int i10) {
         getSizeDimension();
         getImpl().j();
         throw null;
@@ -297,8 +297,8 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
             return;
         }
         ExtendableSavedState extendableSavedState = (ExtendableSavedState) parcelable;
-        super.onRestoreInstanceState(extendableSavedState.f18857a);
-        ((Bundle) extendableSavedState.f23976c.get("expandableWidgetHelper")).getClass();
+        super.onRestoreInstanceState(extendableSavedState.f19397a);
+        ((Bundle) extendableSavedState.f23207c.get("expandableWidgetHelper")).getClass();
         throw null;
     }
 
@@ -323,7 +323,7 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
     }
 
     @Override // android.view.View
-    public void setBackgroundColor(int i10) {
+    public void setBackgroundColor(int i7) {
         Log.i("FloatingActionButton", "Setting a custom background is not supported.");
     }
 
@@ -333,68 +333,68 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
     }
 
     @Override // android.view.View
-    public void setBackgroundResource(int i10) {
+    public void setBackgroundResource(int i7) {
         Log.i("FloatingActionButton", "Setting a custom background is not supported.");
     }
 
     @Override // android.view.View
     public void setBackgroundTintList(ColorStateList colorStateList) {
-        if (this.f23794b != colorStateList) {
-            this.f23794b = colorStateList;
+        if (this.f23025b != colorStateList) {
+            this.f23025b = colorStateList;
             getImpl().getClass();
         }
     }
 
     @Override // android.view.View
     public void setBackgroundTintMode(PorterDuff.Mode mode) {
-        if (this.f23795c != mode) {
-            this.f23795c = mode;
+        if (this.f23026c != mode) {
+            this.f23026c = mode;
             getImpl().getClass();
         }
     }
 
     public void setCompatElevation(float f10) {
         f impl = getImpl();
-        if (impl.f4171c != f10) {
-            impl.f4171c = f10;
-            impl.h(f10, impl.f4172d, impl.f4173e);
+        if (impl.f4528c != f10) {
+            impl.f4528c = f10;
+            impl.h(f10, impl.f4529d, impl.f4530e);
         }
     }
 
-    public void setCompatElevationResource(int i10) {
-        setCompatElevation(getResources().getDimension(i10));
+    public void setCompatElevationResource(int i7) {
+        setCompatElevation(getResources().getDimension(i7));
     }
 
     public void setCompatHoveredFocusedTranslationZ(float f10) {
         f impl = getImpl();
-        if (impl.f4172d != f10) {
-            impl.f4172d = f10;
-            impl.h(impl.f4171c, f10, impl.f4173e);
+        if (impl.f4529d != f10) {
+            impl.f4529d = f10;
+            impl.h(impl.f4528c, f10, impl.f4530e);
         }
     }
 
-    public void setCompatHoveredFocusedTranslationZResource(int i10) {
-        setCompatHoveredFocusedTranslationZ(getResources().getDimension(i10));
+    public void setCompatHoveredFocusedTranslationZResource(int i7) {
+        setCompatHoveredFocusedTranslationZ(getResources().getDimension(i7));
     }
 
     public void setCompatPressedTranslationZ(float f10) {
         f impl = getImpl();
-        if (impl.f4173e != f10) {
-            impl.f4173e = f10;
-            impl.h(impl.f4171c, impl.f4172d, f10);
+        if (impl.f4530e != f10) {
+            impl.f4530e = f10;
+            impl.h(impl.f4528c, impl.f4529d, f10);
         }
     }
 
-    public void setCompatPressedTranslationZResource(int i10) {
-        setCompatPressedTranslationZ(getResources().getDimension(i10));
+    public void setCompatPressedTranslationZResource(int i7) {
+        setCompatPressedTranslationZ(getResources().getDimension(i7));
     }
 
-    public void setCustomSize(int i10) {
-        if (i10 < 0) {
+    public void setCustomSize(int i7) {
+        if (i7 < 0) {
             throw new IllegalArgumentException("Custom size must be non-negative");
         }
-        if (i10 != this.f23800h) {
-            this.f23800h = i10;
+        if (i7 != this.f23031h) {
+            this.f23031h = i7;
             requestLayout();
         }
     }
@@ -406,22 +406,22 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
     }
 
     public void setEnsureMinTouchTargetSize(boolean z) {
-        if (z != getImpl().f4170b) {
-            getImpl().f4170b = z;
+        if (z != getImpl().f4527b) {
+            getImpl().f4527b = z;
             requestLayout();
         }
     }
 
-    public void setExpandedComponentIdHint(int i10) {
+    public void setExpandedComponentIdHint(int i7) {
         throw null;
     }
 
-    public void setHideMotionSpec(p166l6.b bVar) {
-        getImpl().f4176h = bVar;
+    public void setHideMotionSpec(p165l6.b bVar) {
+        getImpl().f4533h = bVar;
     }
 
-    public void setHideMotionSpecResource(int i10) {
-        setHideMotionSpec(p166l6.b.a(getContext(), i10));
+    public void setHideMotionSpecResource(int i7) {
+        setHideMotionSpec(p165l6.b.a(getContext(), i7));
     }
 
     @Override // android.widget.ImageView
@@ -438,30 +438,30 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
     }
 
     @Override // android.widget.ImageView
-    public void setImageResource(int i10) {
+    public void setImageResource(int i7) {
         throw null;
     }
 
-    public void setMaxImageSize(int i10) {
+    public void setMaxImageSize(int i7) {
         f impl = getImpl();
-        if (impl.k == i10) {
+        if (impl.k == i7) {
             return;
         }
-        impl.k = i10;
+        impl.k = i7;
         float f10 = impl.j;
         impl.j = f10;
         impl.a(f10, null);
         throw null;
     }
 
-    public void setRippleColor(int i10) {
-        setRippleColor(ColorStateList.valueOf(i10));
+    public void setRippleColor(int i7) {
+        setRippleColor(ColorStateList.valueOf(i7));
     }
 
     @Override // android.view.View
     public void setScaleX(float f10) {
         super.setScaleX(f10);
-        ArrayList arrayList = getImpl().f4181o;
+        ArrayList arrayList = getImpl().f4538o;
         if (arrayList != null) {
             Iterator it = arrayList.iterator();
             if (it.hasNext()) {
@@ -474,7 +474,7 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
     @Override // android.view.View
     public void setScaleY(float f10) {
         super.setScaleY(f10);
-        ArrayList arrayList = getImpl().f4181o;
+        ArrayList arrayList = getImpl().f4538o;
         if (arrayList != null) {
             Iterator it = arrayList.iterator();
             if (it.hasNext()) {
@@ -493,21 +493,21 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
 
     @Override // N6.y
     public void setShapeAppearanceModel(n nVar) {
-        getImpl().f4169a = nVar;
+        getImpl().f4526a = nVar;
     }
 
-    public void setShowMotionSpec(p166l6.b bVar) {
-        getImpl().f4175g = bVar;
+    public void setShowMotionSpec(p165l6.b bVar) {
+        getImpl().f4532g = bVar;
     }
 
-    public void setShowMotionSpecResource(int i10) {
-        setShowMotionSpec(p166l6.b.a(getContext(), i10));
+    public void setShowMotionSpecResource(int i7) {
+        setShowMotionSpec(p165l6.b.a(getContext(), i7));
     }
 
-    public void setSize(int i10) {
-        this.f23800h = 0;
-        if (i10 != this.f23799g) {
-            this.f23799g = i10;
+    public void setSize(int i7) {
+        this.f23031h = 0;
+        if (i7 != this.f23030g) {
+            this.f23030g = i7;
             requestLayout();
         }
     }
@@ -521,15 +521,15 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
     }
 
     public void setSupportImageTintList(ColorStateList colorStateList) {
-        if (this.f23796d != colorStateList) {
-            this.f23796d = colorStateList;
+        if (this.f23027d != colorStateList) {
+            this.f23027d = colorStateList;
             h();
         }
     }
 
     public void setSupportImageTintMode(PorterDuff.Mode mode) {
-        if (this.f23797e != mode) {
-            this.f23797e = mode;
+        if (this.f23028e != mode) {
+            this.f23028e = mode;
             h();
         }
     }
@@ -553,67 +553,67 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
     }
 
     public void setUseCompatPadding(boolean z) {
-        if (this.f23801i != z) {
-            this.f23801i = z;
+        if (this.f23032i != z) {
+            this.f23032i = z;
             getImpl().f();
         }
     }
 
     @Override // com.google.android.material.internal.VisibilityAwareImageButton, android.widget.ImageView, android.view.View
-    public void setVisibility(int i10) {
-        super.setVisibility(i10);
+    public void setVisibility(int i7) {
+        super.setVisibility(i7);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static class BaseBehavior<T extends FloatingActionButton> extends p105h2.b {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static class BaseBehavior<T extends FloatingActionButton> extends p108h2.b {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public Rect f23802a;
+        public Rect f23033a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public final boolean f23803b;
+        public final boolean f23034b;
 
         public BaseBehavior() {
-            this.f23803b = true;
+            this.f23034b = true;
         }
 
-        @Override // p105h2.b
+        @Override // p108h2.b
         public final boolean e(View view) {
             ((FloatingActionButton) view).getLeft();
             throw null;
         }
 
-        @Override // p105h2.b
+        @Override // p108h2.b
         public final void g(e eVar) {
-            if (eVar.f36824h == 0) {
-                eVar.f36824h = 80;
+            if (eVar.f36922h == 0) {
+                eVar.f36922h = 80;
             }
         }
 
-        @Override // p105h2.b
+        @Override // p108h2.b
         public final boolean h(CoordinatorLayout coordinatorLayout, View view, View view2) {
             FloatingActionButton floatingActionButton = (FloatingActionButton) view;
             if (view2 instanceof AppBarLayout) {
                 w(coordinatorLayout, (AppBarLayout) view2, floatingActionButton);
             } else {
                 ViewGroup.LayoutParams layoutParams = view2.getLayoutParams();
-                if (layoutParams instanceof e ? ((e) layoutParams).f36817a instanceof BottomSheetBehavior : false) {
+                if (layoutParams instanceof e ? ((e) layoutParams).f36915a instanceof BottomSheetBehavior : false) {
                     x(view2, floatingActionButton);
                 }
             }
             return false;
         }
 
-        @Override // p105h2.b
-        public final boolean l(CoordinatorLayout coordinatorLayout, View view, int i10) {
+        @Override // p108h2.b
+        public final boolean l(CoordinatorLayout coordinatorLayout, View view, int i7) {
             FloatingActionButton floatingActionButton = (FloatingActionButton) view;
             ArrayList arrayListJ = coordinatorLayout.j(floatingActionButton);
             int size = arrayListJ.size();
-            for (int i11 = 0; i11 < size; i11++) {
-                View view2 = (View) arrayListJ.get(i11);
+            for (int i10 = 0; i10 < size; i10++) {
+                View view2 = (View) arrayListJ.get(i10);
                 if (!(view2 instanceof AppBarLayout)) {
                     ViewGroup.LayoutParams layoutParams = view2.getLayoutParams();
-                    if ((layoutParams instanceof e ? ((e) layoutParams).f36817a instanceof BottomSheetBehavior : false) && x(view2, floatingActionButton)) {
+                    if ((layoutParams instanceof e ? ((e) layoutParams).f36915a instanceof BottomSheetBehavior : false) && x(view2, floatingActionButton)) {
                         break;
                     }
                 } else {
@@ -622,19 +622,19 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
                     }
                 }
             }
-            coordinatorLayout.q(floatingActionButton, i10);
+            coordinatorLayout.q(floatingActionButton, i7);
             return true;
         }
 
         public final boolean w(CoordinatorLayout coordinatorLayout, AppBarLayout appBarLayout, FloatingActionButton floatingActionButton) {
             e eVar = (e) floatingActionButton.getLayoutParams();
-            if (!this.f23803b || eVar.f36822f != appBarLayout.getId() || floatingActionButton.getUserSetVisibility() != 0) {
+            if (!this.f23034b || eVar.f36920f != appBarLayout.getId() || floatingActionButton.getUserSetVisibility() != 0) {
                 return false;
             }
-            if (this.f23802a == null) {
-                this.f23802a = new Rect();
+            if (this.f23033a == null) {
+                this.f23033a = new Rect();
             }
-            Rect rect = this.f23802a;
+            Rect rect = this.f23033a;
             F6.c.a(coordinatorLayout, appBarLayout, rect);
             if (rect.bottom <= appBarLayout.getMinimumHeightForVisibleOverlappingContent()) {
                 floatingActionButton.e(null, false);
@@ -646,7 +646,7 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
 
         public final boolean x(View view, FloatingActionButton floatingActionButton) {
             e eVar = (e) floatingActionButton.getLayoutParams();
-            if (!this.f23803b || eVar.f36822f != view.getId() || floatingActionButton.getUserSetVisibility() != 0) {
+            if (!this.f23034b || eVar.f36920f != view.getId() || floatingActionButton.getUserSetVisibility() != 0) {
                 return false;
             }
             if (view.getTop() < (floatingActionButton.getHeight() / 2) + ((ViewGroup.MarginLayoutParams) ((e) floatingActionButton.getLayoutParams())).topMargin) {
@@ -658,15 +658,15 @@ public class FloatingActionButton extends VisibilityAwareImageButton implements 
         }
 
         public BaseBehavior(Context context, AttributeSet attributeSet) {
-            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p150k6.a.j);
-            this.f23803b = typedArrayObtainStyledAttributes.getBoolean(0, true);
+            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p149k6.a.j);
+            this.f23034b = typedArrayObtainStyledAttributes.getBoolean(0, true);
             typedArrayObtainStyledAttributes.recycle();
         }
     }
 
     public void setRippleColor(ColorStateList colorStateList) {
-        if (this.f23798f != colorStateList) {
-            this.f23798f = colorStateList;
+        if (this.f23029f != colorStateList) {
+            this.f23029f = colorStateList;
             getImpl().getClass();
         }
     }

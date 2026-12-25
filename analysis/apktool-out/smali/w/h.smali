@@ -1,99 +1,97 @@
 .class public final Lw/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:Lw/j;
+.field public final a:Lw/f;
 
 
 # direct methods
-.method public constructor <init>(ILandroid/view/Surface;)V
-    .locals 3
+.method public constructor <init>(Lw/f;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    const/16 v1, 0x21
-
-    if-lt v0, v1, :cond_0
-
     .line 3
-    new-instance v0, Lw/m;
-
     .line 4
-    new-instance v1, Landroid/hardware/camera2/params/OutputConfiguration;
-
-    invoke-direct {v1, p1, p2}, Landroid/hardware/camera2/params/OutputConfiguration;-><init>(ILandroid/view/Surface;)V
+    iput-object p1, p0, Lw/h;->a:Lw/f;
 
     .line 5
-    invoke-direct {v0, v1}, Lw/j;-><init>(Ljava/lang/Object;)V
-
     .line 6
-    iput-object v0, p0, Lw/h;->a:Lw/j;
-
-    return-void
-
-    :cond_0
-    const/16 v1, 0x1c
-
-    if-lt v0, v1, :cond_1
-
-    .line 7
-    new-instance v0, Lw/l;
-
-    .line 8
-    new-instance v1, Lw/k;
-
-    new-instance v2, Landroid/hardware/camera2/params/OutputConfiguration;
-
-    invoke-direct {v2, p1, p2}, Landroid/hardware/camera2/params/OutputConfiguration;-><init>(ILandroid/view/Surface;)V
-
-    invoke-direct {v1, v2}, Lw/k;-><init>(Landroid/hardware/camera2/params/OutputConfiguration;)V
-
-    .line 9
-    invoke-direct {v0, v1}, Lw/j;-><init>(Ljava/lang/Object;)V
-
-    .line 10
-    iput-object v0, p0, Lw/h;->a:Lw/j;
-
-    return-void
-
-    .line 11
-    :cond_1
-    new-instance v0, Lw/j;
-
-    .line 12
-    new-instance v1, Lw/i;
-
-    new-instance v2, Landroid/hardware/camera2/params/OutputConfiguration;
-
-    invoke-direct {v2, p1, p2}, Landroid/hardware/camera2/params/OutputConfiguration;-><init>(ILandroid/view/Surface;)V
-
-    invoke-direct {v1, v2}, Lw/i;-><init>(Landroid/hardware/camera2/params/OutputConfiguration;)V
-
-    .line 13
-    invoke-direct {v0, v1}, Lw/j;-><init>(Ljava/lang/Object;)V
-
-    .line 14
-    iput-object v0, p0, Lw/h;->a:Lw/j;
-
     return-void
 .end method
 
-.method public constructor <init>(Lw/j;)V
-    .locals 0
+.method public static a(Ljava/lang/Object;)Lw/h;
+    .locals 2
 
+    .line 1
+    if-nez p0, :cond_0
+
+    .line 2
+    .line 3
+    const/4 p0, 0x0
+
+    .line 4
+    return-object p0
+
+    .line 5
+    :cond_0
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 6
+    .line 7
+    const/16 v1, 0x1f
+
+    .line 8
+    .line 9
+    if-lt v0, v1, :cond_1
+
+    .line 10
+    .line 11
+    new-instance v0, Lw/h;
+
+    .line 12
+    .line 13
+    new-instance v1, Lw/g;
+
+    .line 14
     .line 15
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v1, p0}, Lw/f;-><init>(Ljava/lang/Object;)V
 
     .line 16
-    iput-object p1, p0, Lw/h;->a:Lw/j;
+    .line 17
+    .line 18
+    invoke-direct {v0, v1}, Lw/h;-><init>(Lw/f;)V
 
-    return-void
+    .line 19
+    .line 20
+    .line 21
+    return-object v0
+
+    .line 22
+    :cond_1
+    new-instance v0, Lw/h;
+
+    .line 23
+    .line 24
+    new-instance v1, Lw/f;
+
+    .line 25
+    .line 26
+    invoke-direct {v1, p0}, Lw/f;-><init>(Ljava/lang/Object;)V
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-direct {v0, v1}, Lw/h;-><init>(Lw/f;)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-object v0
 .end method
 
 
@@ -121,15 +119,15 @@
 
     .line 8
     .line 9
-    iget-object p1, p1, Lw/h;->a:Lw/j;
+    iget-object p1, p1, Lw/h;->a:Lw/f;
 
     .line 10
     .line 11
-    iget-object v0, p0, Lw/h;->a:Lw/j;
+    iget-object v0, p0, Lw/h;->a:Lw/f;
 
     .line 12
     .line 13
-    invoke-virtual {v0, p1}, Lw/j;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v0, p1}, Lw/f;->equals(Ljava/lang/Object;)Z
 
     .line 14
     .line 15
@@ -144,21 +142,36 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lw/h;->a:Lw/j;
+    iget-object v0, p0, Lw/h;->a:Lw/f;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lw/j;->a:Ljava/lang/Object;
+    invoke-virtual {v0}, Lw/f;->hashCode()I
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
-
     .line 6
-    .line 7
-    .line 8
     move-result v0
 
-    .line 9
+    .line 7
     return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lw/h;->a:Lw/f;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lw/f;->toString()Ljava/lang/String;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
 .end method

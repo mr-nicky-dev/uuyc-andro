@@ -161,7 +161,7 @@
     .line 2
     const-string v2, "AlarmUtils"
 
-    invoke-static {v0, v1, v2}, Lc0/c0;->u(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {v0, v1, v2}, LZ/a;->y(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     return-void
 .end method

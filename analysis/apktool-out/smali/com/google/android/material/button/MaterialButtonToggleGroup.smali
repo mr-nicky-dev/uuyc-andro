@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/button/MaterialButtonToggleGroup;
 .super Landroid/widget/LinearLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -10,11 +10,11 @@
 # instance fields
 .field public final a:Ljava/util/ArrayList;
 
-.field public final b:Lt8/b;
+.field public final b:Lm8/b;
 
 .field public final c:Ljava/util/LinkedHashSet;
 
-.field public final d:LP/a;
+.field public final d:LAd/j;
 
 .field public e:[Ljava/lang/Integer;
 
@@ -70,181 +70,185 @@
 
     .line 20
     .line 21
-    new-instance p1, Lt8/b;
+    new-instance p1, Lm8/b;
 
     .line 22
     .line 23
-    invoke-direct {p1, p0}, Lt8/b;-><init>(Ljava/lang/Object;)V
+    const/16 v0, 0x19
 
     .line 24
     .line 25
-    .line 26
-    iput-object p1, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->b:Lt8/b;
+    invoke-direct {p1, v0, p0}, Lm8/b;-><init>(ILjava/lang/Object;)V
 
+    .line 26
     .line 27
     .line 28
-    new-instance p1, Ljava/util/LinkedHashSet;
+    iput-object p1, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->b:Lm8/b;
 
     .line 29
     .line 30
-    invoke-direct {p1}, Ljava/util/LinkedHashSet;-><init>()V
+    new-instance p1, Ljava/util/LinkedHashSet;
 
     .line 31
     .line 32
-    .line 33
-    iput-object p1, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->c:Ljava/util/LinkedHashSet;
+    invoke-direct {p1}, Ljava/util/LinkedHashSet;-><init>()V
 
+    .line 33
     .line 34
     .line 35
-    new-instance p1, LP/a;
+    iput-object p1, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->c:Ljava/util/LinkedHashSet;
 
     .line 36
     .line 37
-    const/4 v0, 0x4
+    new-instance p1, LAd/j;
 
     .line 38
-    invoke-direct {p1, v0, p0}, LP/a;-><init>(ILjava/lang/Object;)V
-
     .line 39
-    .line 40
-    .line 41
-    iput-object p1, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->d:LP/a;
+    const/4 v0, 0x5
 
+    .line 40
+    invoke-direct {p1, v0, p0}, LAd/j;-><init>(ILjava/lang/Object;)V
+
+    .line 41
     .line 42
     .line 43
-    const/4 p1, 0x0
+    iput-object p1, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->d:LAd/j;
 
     .line 44
-    iput-boolean p1, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->f:Z
-
     .line 45
+    const/4 p1, 0x0
+
     .line 46
-    new-instance v0, Ljava/util/HashSet;
+    iput-boolean p1, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->f:Z
 
     .line 47
     .line 48
-    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
+    new-instance v0, Ljava/util/HashSet;
 
     .line 49
     .line 50
-    .line 51
-    iput-object v0, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->j:Ljava/util/HashSet;
+    invoke-direct {v0}, Ljava/util/HashSet;-><init>()V
 
+    .line 51
     .line 52
     .line 53
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    iput-object v0, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->j:Ljava/util/HashSet;
 
     .line 54
     .line 55
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
     .line 56
+    .line 57
+    .line 58
     move-result-object v1
 
-    .line 57
+    .line 59
     const v5, 0x7f1504e6
 
-    .line 58
-    .line 59
     .line 60
-    new-array v6, p1, [I
-
     .line 61
     .line 62
-    sget-object v3, Lk6/a;->o:[I
+    new-array v6, p1, [I
 
     .line 63
     .line 64
-    move-object v2, p2
+    sget-object v3, Lk6/a;->o:[I
 
     .line 65
+    .line 66
+    move-object v2, p2
+
+    .line 67
     invoke-static/range {v1 .. v6}, LF6/k;->g(Landroid/content/Context;Landroid/util/AttributeSet;[III[I)Landroid/content/res/TypedArray;
 
-    .line 66
-    .line 67
     .line 68
+    .line 69
+    .line 70
     move-result-object p2
 
-    .line 69
+    .line 71
     const/4 v0, 0x3
 
-    .line 70
+    .line 72
     invoke-virtual {p2, v0, p1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    .line 71
-    .line 72
     .line 73
+    .line 74
+    .line 75
     move-result v0
 
-    .line 74
+    .line 76
     invoke-virtual {p0, v0}, Lcom/google/android/material/button/MaterialButtonToggleGroup;->setSingleSelection(Z)V
 
-    .line 75
-    .line 76
     .line 77
+    .line 78
+    .line 79
     const/4 v0, -0x1
 
-    .line 78
+    .line 80
     const/4 v1, 0x1
 
-    .line 79
+    .line 81
     invoke-virtual {p2, v1, v0}, Landroid/content/res/TypedArray;->getResourceId(II)I
 
-    .line 80
-    .line 81
     .line 82
+    .line 83
+    .line 84
     move-result v0
 
-    .line 83
+    .line 85
     iput v0, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->i:I
 
-    .line 84
-    .line 85
+    .line 86
+    .line 87
     const/4 v0, 0x2
 
-    .line 86
+    .line 88
     invoke-virtual {p2, v0, p1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
-    .line 87
-    .line 88
     .line 89
+    .line 90
+    .line 91
     move-result v0
 
-    .line 90
-    iput-boolean v0, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->h:Z
-
-    .line 91
     .line 92
-    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->setChildrenDrawingOrderEnabled(Z)V
+    iput-boolean v0, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->h:Z
 
     .line 93
     .line 94
-    .line 95
-    invoke-virtual {p2, p1, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+    invoke-virtual {p0, v1}, Landroid/view/ViewGroup;->setChildrenDrawingOrderEnabled(Z)V
 
+    .line 95
     .line 96
     .line 97
+    invoke-virtual {p2, p1, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
+
     .line 98
+    .line 99
+    .line 100
     move-result p1
 
-    .line 99
+    .line 101
     invoke-virtual {p0, p1}, Lcom/google/android/material/button/MaterialButtonToggleGroup;->setEnabled(Z)V
 
-    .line 100
-    .line 101
     .line 102
-    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
-
     .line 103
     .line 104
-    .line 105
-    sget-object p1, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
 
+    .line 105
     .line 106
     .line 107
-    invoke-virtual {p0, v1}, Landroid/view/View;->setImportantForAccessibility(I)V
+    sget-object p1, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 108
     .line 109
+    invoke-virtual {p0, v1}, Landroid/view/View;->setImportantForAccessibility(I)V
+
     .line 110
+    .line 111
+    .line 112
     return-void
 .end method
 
@@ -435,7 +439,7 @@
 
     .line 7
     .line 8
-    sget-object v0, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 9
     .line 10
@@ -482,7 +486,7 @@
     .line 11
     .line 12
     .line 13
-    iget-object v1, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->b:Lt8/b;
+    iget-object v1, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->b:Lm8/b;
 
     .line 14
     .line 15
@@ -931,7 +935,7 @@
     .line 66
     .line 67
     .line 68
-    invoke-static {p1, p2}, Lv2/Q;->n(Landroid/view/View;Lv2/b;)V
+    invoke-static {p1, p2}, Lv2/O;->n(Landroid/view/View;Lv2/b;)V
 
     .line 69
     .line 70
@@ -1417,7 +1421,7 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->d:LP/a;
+    iget-object v1, p0, Lcom/google/android/material/button/MaterialButtonToggleGroup;->d:LAd/j;
 
     .line 4
     .line 5
@@ -2218,7 +2222,7 @@
 
     .line 16
     :goto_0
-    invoke-static {v2, v0, v1}, LQ6/e;->a(III)LQ6/e;
+    invoke-static {v2, v0, v1}, Lt8/b;->H(III)Lt8/b;
 
     .line 17
     .line 18
@@ -2226,7 +2230,7 @@
     move-result-object v0
 
     .line 20
-    iget-object v0, v0, LQ6/e;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lt8/b;->b:Ljava/lang/Object;
 
     .line 21
     .line 22

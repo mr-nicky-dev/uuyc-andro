@@ -1,10 +1,10 @@
-.class public final LV9/f;
-.super LV9/j;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public abstract LV9/f;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final a:LV9/f;
+.field public static final a:Ljava/util/LinkedHashSet;
 
 
 # direct methods
@@ -12,76 +12,18 @@
     .locals 1
 
     .line 1
-    new-instance v0, LV9/f;
+    new-instance v0, Ljava/util/LinkedHashSet;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0}, Ljava/util/LinkedHashSet;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, LV9/f;->a:LV9/f;
+    sput-object v0, LV9/f;->a:Ljava/util/LinkedHashSet;
 
     .line 7
     .line 8
     return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of p1, p1, LV9/f;
-
-    .line 6
-    .line 7
-    if-nez p1, :cond_1
-
-    .line 8
-    .line 9
-    const/4 p1, 0x0
-
-    .line 10
-    return p1
-
-    .line 11
-    :cond_1
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    const v0, 0x6ef57e57
-
-    .line 2
-    .line 3
-    .line 4
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    const-string v0, "Booting"
-
-    .line 2
-    .line 3
-    return-object v0
 .end method

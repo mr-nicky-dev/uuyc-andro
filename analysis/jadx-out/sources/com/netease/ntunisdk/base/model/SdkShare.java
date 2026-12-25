@@ -13,7 +13,7 @@ import java.io.File;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SdkShare extends SdkState {
     private static final String TAG = "SdkShare";
@@ -55,12 +55,12 @@ public class SdkShare extends SdkState {
             if (!file.exists() || 0 >= file.length()) {
                 return;
             }
-            int i10 = 1;
-            while (i10 * i10 < file.length() / 32768.0d) {
-                i10 *= 2;
+            int i7 = 1;
+            while (i7 * i7 < file.length() / 32768.0d) {
+                i7 *= 2;
             }
             BitmapFactory.Options options2 = options;
-            options2.inSampleSize = i10;
+            options2.inSampleSize = i7;
             shareInfo.setShareThumb(BitmapFactory.decodeFile(str, options2));
         } catch (Throwable th) {
             th.printStackTrace();
@@ -70,7 +70,7 @@ public class SdkShare extends SdkState {
     @Override // com.netease.ntunisdk.base.model.SdkState, com.netease.ntunisdk.base.model.SdkModel
     public void fromJson(JSONObject jSONObject) {
         super.fromJson(jSONObject);
-        this.type = jSONObject.optString(b.f25274b);
+        this.type = jSONObject.optString(b.f24507b);
         this.text = jSONObject.optString("text");
         this.sharechannel = jSONObject.optInt("sharechannel");
         this.image = jSONObject.optString("image");
@@ -90,11 +90,11 @@ public class SdkShare extends SdkState {
     public JSONObject toJson() {
         JSONObject json = super.toJson();
         try {
-            json.putOpt(b.f25274b, this.type);
+            json.putOpt(b.f24507b, this.type);
             json.putOpt("text", this.text);
-            int i10 = this.sharechannel;
-            if (i10 > 0) {
-                json.putOpt("sharechannel", Integer.valueOf(i10));
+            int i7 = this.sharechannel;
+            if (i7 > 0) {
+                json.putOpt("sharechannel", Integer.valueOf(i7));
             }
             json.putOpt("image", this.image);
             json.putOpt(Streamer.MEDIA_TYPE_VIDEO, this.video);
@@ -120,7 +120,7 @@ public class SdkShare extends SdkState {
         if (obj instanceof Boolean) {
             Boolean bool = (Boolean) obj;
             this.code = (bool.booleanValue() ? a.Suc : a.Fail).ordinal();
-            this.message = (bool.booleanValue() ? a.Suc : a.Fail).f27916d;
+            this.message = (bool.booleanValue() ? a.Suc : a.Fail).f27145d;
         }
     }
 
@@ -138,8 +138,8 @@ public class SdkShare extends SdkState {
             setShareThumb(shareInfo);
         } else if (ShareInfo.TYPE_LINK.equals(this.type)) {
             shareInfo.setLink(this.link);
-            int i10 = this.sharechannel;
-            if (105 != i10 && 106 != i10) {
+            int i7 = this.sharechannel;
+            if (105 != i7 && 106 != i7) {
                 setShareThumb(shareInfo);
             } else if (!TextUtils.isEmpty(this.image)) {
                 shareInfo.setImage(this.image);
@@ -150,21 +150,21 @@ public class SdkShare extends SdkState {
             shareInfo.setVideoUrl(this.video);
             setShareThumb(shareInfo);
         }
-        int i11 = this.sharechannel;
-        if (i11 != 101) {
-            if (i11 == 301) {
+        int i10 = this.sharechannel;
+        if (i10 != 101) {
+            if (i10 == 301) {
                 if (ShareInfo.TYPE_SUBSCRIBE.equals(this.type)) {
                     shareInfo.setMiniProgramID(this.miniprogramid);
                     return shareInfo;
                 }
                 shareInfo.setUserName(this.username);
                 shareInfo.setPath(this.path);
-                int i12 = this.miniprogramtype;
-                if (i12 < 0 || i12 > 2) {
+                int i11 = this.miniprogramtype;
+                if (i11 < 0 || i11 > 2) {
                     UniSdkUtils.i(TAG, "miniprogramtype error, sdk will use 0 (for release) instead");
-                    i12 = 0;
+                    i11 = 0;
                 }
-                shareInfo.setMiniProgramType(String.valueOf(i12));
+                shareInfo.setMiniProgramType(String.valueOf(i11));
                 return shareInfo;
             }
         } else if (ShareInfo.TYPE_MINI_PROGRAM.equals(this.type)) {

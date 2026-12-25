@@ -1,41 +1,42 @@
 package F3;
 
+import Bg.t;
 import android.app.Activity;
 import android.content.Context;
 import androidx.window.extensions.WindowExtensionsProvider;
 import androidx.window.extensions.layout.WindowLayoutComponent;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final ClassLoader f5744a;
+    public final ClassLoader f6428a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final U7.e f5745b;
+    public final U7.e f6429b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final I4.d f5746c;
+    public final I4.c f6430c;
 
     public e(ClassLoader classLoader, U7.e eVar) {
-        this.f5744a = classLoader;
-        this.f5745b = eVar;
-        this.f5746c = new I4.d(5, classLoader);
+        this.f6428a = classLoader;
+        this.f6429b = eVar;
+        this.f6430c = new I4.c(5, classLoader);
     }
 
     public final WindowLayoutComponent a() {
-        I4.d dVar = this.f5746c;
-        dVar.getClass();
+        I4.c cVar = this.f6430c;
+        cVar.getClass();
         boolean zB = false;
         try {
-            Oe.k.d(((ClassLoader) dVar.f7443b).loadClass("androidx.window.extensions.WindowExtensionsProvider"), "loader.loadClass(WindowE…XTENSIONS_PROVIDER_CLASS)");
-            if (mg.c.H("WindowExtensionsProvider#getWindowExtensions is not valid", new D3.a(0, dVar)) && mg.c.H("WindowExtensions#getWindowLayoutComponent is not valid", new d(this, 3)) && mg.c.H("FoldingFeature class is not valid", new d(this, 0))) {
+            Qe.k.d(((ClassLoader) cVar.f7674b).loadClass("androidx.window.extensions.WindowExtensionsProvider"), "loader.loadClass(WindowE…XTENSIONS_PROVIDER_CLASS)");
+            if (p179m5.f.J("WindowExtensionsProvider#getWindowExtensions is not valid", new t(2, cVar)) && p179m5.f.J("WindowExtensions#getWindowLayoutComponent is not valid", new d(this, 3)) && p179m5.f.J("FoldingFeature class is not valid", new d(this, 0))) {
                 int iA = E3.e.a();
                 if (iA == 1) {
                     zB = b();
                 } else if (2 <= iA && iA <= Integer.MAX_VALUE && b()) {
-                    if (mg.c.H("WindowLayoutComponent#addWindowLayoutInfoListener(" + Context.class.getName() + ", androidx.window.extensions.core.util.function.Consumer) is not valid", new d(this, 2))) {
+                    if (p179m5.f.J("WindowLayoutComponent#addWindowLayoutInfoListener(" + Context.class.getName() + ", androidx.window.extensions.core.util.function.Consumer) is not valid", new d(this, 2))) {
                         zB = true;
                     }
                 }
@@ -53,6 +54,6 @@ public final class e {
     }
 
     public final boolean b() {
-        return mg.c.H("WindowLayoutComponent#addWindowLayoutInfoListener(" + Activity.class.getName() + ", java.util.function.Consumer) is not valid", new d(this, 1));
+        return p179m5.f.J("WindowLayoutComponent#addWindowLayoutInfoListener(" + Activity.class.getName() + ", java.util.function.Consumer) is not valid", new d(this, 1));
     }
 }

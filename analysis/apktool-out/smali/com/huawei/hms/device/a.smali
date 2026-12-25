@@ -1,6 +1,6 @@
 .class public Lcom/huawei/hms/device/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -539,7 +539,7 @@
     const-string p2, "X509CertUtil"
 
     .line 31
-    invoke-static {p0, p1, p2}, Lc0/c0;->q(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2}, LZ/a;->u(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     const/4 p0, 0x0
 

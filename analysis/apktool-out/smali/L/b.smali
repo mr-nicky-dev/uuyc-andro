@@ -1,6 +1,6 @@
 .class public final synthetic LL/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lu2/a;
@@ -9,7 +9,7 @@
 # instance fields
 .field public final synthetic a:LL/c;
 
-.field public final synthetic b:LB/t0;
+.field public final synthetic b:LB/s0;
 
 .field public final synthetic c:Landroid/graphics/SurfaceTexture;
 
@@ -17,7 +17,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(LL/c;LB/t0;Landroid/graphics/SurfaceTexture;Landroid/view/Surface;)V
+.method public synthetic constructor <init>(LL/c;LB/s0;Landroid/graphics/SurfaceTexture;Landroid/view/Surface;)V
     .locals 0
 
     .line 1
@@ -30,7 +30,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, LL/b;->b:LB/t0;
+    iput-object p2, p0, LL/b;->b:LB/s0;
 
     .line 7
     .line 8
@@ -55,7 +55,7 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, LL/b;->b:LB/t0;
+    iget-object v1, p0, LL/b;->b:LB/s0;
 
     .line 4
     .line 5
@@ -76,7 +76,7 @@
     .line 12
     .line 13
     .line 14
-    iget-object p1, v1, LB/t0;->a:Ljava/lang/Object;
+    iget-object p1, v1, LB/s0;->a:Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -87,11 +87,11 @@
 
     .line 18
     :try_start_0
-    iput-object v4, v1, LB/t0;->m:LB/s0;
+    iput-object v4, v1, LB/s0;->m:LB/r0;
 
     .line 19
     .line 20
-    iput-object v4, v1, LB/t0;->n:Ljava/util/concurrent/Executor;
+    iput-object v4, v1, LB/s0;->n:Ljava/util/concurrent/Executor;
 
     .line 21
     .line 22

@@ -1,6 +1,6 @@
 package V3;
 
-import L3.C0582a;
+import L3.C0595a;
 import L3.y;
 import android.app.ActivityManager;
 import android.content.Context;
@@ -12,24 +12,24 @@ import java.lang.reflect.Method;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final String f14417a;
+    public static final String f14041a;
 
     static {
         String strF = L3.q.f("ProcessUtils");
-        Oe.k.d(strF, "tagWithPrefix(\"ProcessUtils\")");
-        f14417a = strF;
+        Qe.k.d(strF, "tagWithPrefix(\"ProcessUtils\")");
+        f14041a = strF;
     }
 
-    public static final boolean a(Context context, C0582a c0582a) {
+    public static final boolean a(Context context, C0595a c0595a) {
         String strG;
         Object next;
-        Oe.k.e(context, "context");
-        Oe.k.e(c0582a, "configuration");
+        Qe.k.e(context, "context");
+        Qe.k.e(c0595a, "configuration");
         if (Build.VERSION.SDK_INT >= 28) {
             strG = A2.i.g();
         } else {
@@ -38,13 +38,13 @@ public abstract class g {
                 Method declaredMethod = Class.forName("android.app.ActivityThread", false, y.class.getClassLoader()).getDeclaredMethod("currentProcessName", null);
                 declaredMethod.setAccessible(true);
                 Object objInvoke = declaredMethod.invoke(null, null);
-                Oe.k.b(objInvoke);
+                Qe.k.b(objInvoke);
                 if (objInvoke instanceof String) {
                     strG = (String) objInvoke;
                 } else {
                     int iMyPid = Process.myPid();
                     Object systemService = context.getSystemService(PushConstants.INTENT_ACTIVITY_NAME);
-                    Oe.k.c(systemService, "null cannot be cast to non-null type android.app.ActivityManager");
+                    Qe.k.c(systemService, "null cannot be cast to non-null type android.app.ActivityManager");
                     List<ActivityManager.RunningAppProcessInfo> runningAppProcesses = ((ActivityManager) systemService).getRunningAppProcesses();
                     if (runningAppProcesses != null) {
                         Iterator<T> it = runningAppProcesses.iterator();
@@ -62,11 +62,11 @@ public abstract class g {
                     }
                 }
             } catch (Throwable th) {
-                if (L3.q.d().f8773a <= 3) {
-                    Log.d(f14417a, "Unable to check ActivityThread for processName", th);
+                if (L3.q.d().f9045a <= 3) {
+                    Log.d(f14041a, "Unable to check ActivityThread for processName", th);
                 }
             }
         }
-        return Oe.k.a(strG, context.getApplicationInfo().processName);
+        return Qe.k.a(strG, context.getApplicationInfo().processName);
     }
 }

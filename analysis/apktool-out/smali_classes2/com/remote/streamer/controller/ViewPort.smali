@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/controller/ViewPort;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -11,7 +11,7 @@
     }
 .end annotation
 
-.annotation runtime Lwf/h;
+.annotation runtime Lyf/h;
 .end annotation
 
 
@@ -47,7 +47,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/remote/streamer/controller/ViewPort$Companion;-><init>(LOe/f;)V
+    invoke-direct {v0, v1}, Lcom/remote/streamer/controller/ViewPort$Companion;-><init>(LQe/f;)V
 
     .line 5
     .line 6
@@ -86,7 +86,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(IIIIIIILAf/e0;)V
+.method public synthetic constructor <init>(IIIIIIILCf/e0;)V
     .locals 1
 
     and-int/lit8 p8, p1, 0x3f
@@ -115,11 +115,11 @@
     :cond_0
     sget-object p2, Lcom/remote/streamer/controller/ViewPort$$serializer;->INSTANCE:Lcom/remote/streamer/controller/ViewPort$$serializer;
 
-    invoke-virtual {p2}, Lcom/remote/streamer/controller/ViewPort$$serializer;->getDescriptor()Lyf/g;
+    invoke-virtual {p2}, Lcom/remote/streamer/controller/ViewPort$$serializer;->getDescriptor()LAf/g;
 
     move-result-object p2
 
-    invoke-static {p1, v0, p2}, LAf/T;->g(IILyf/g;)V
+    invoke-static {p1, v0, p2}, LCf/T;->g(IILAf/g;)V
 
     const/4 p1, 0x0
 
@@ -282,7 +282,7 @@
     return-void
 .end method
 
-.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/controller/ViewPort;Lzf/b;Lyf/g;)V
+.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/controller/ViewPort;LBf/b;LAf/g;)V
     .locals 2
 
     .line 1
@@ -293,7 +293,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p1, v0, v1, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v0, v1, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 5
     .line 6
@@ -305,7 +305,7 @@
 
     .line 9
     .line 10
-    invoke-interface {p1, v0, v1, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v0, v1, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 11
     .line 12
@@ -317,7 +317,7 @@
 
     .line 15
     .line 16
-    invoke-interface {p1, v0, v1, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v0, v1, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 17
     .line 18
@@ -329,7 +329,7 @@
 
     .line 21
     .line 22
-    invoke-interface {p1, v0, v1, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v0, v1, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 23
     .line 24
@@ -341,7 +341,7 @@
 
     .line 27
     .line 28
-    invoke-interface {p1, v0, v1, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v0, v1, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 29
     .line 30
@@ -353,7 +353,7 @@
 
     .line 33
     .line 34
-    invoke-interface {p1, v0, p0, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v0, p0, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 35
     .line 36

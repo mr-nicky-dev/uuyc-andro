@@ -1,19 +1,48 @@
 package C0;
 
-import Aa.C0068i;
+import Wd.C0905y;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class s0 {
+public final /* synthetic */ class s0 implements Pe.d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final F0.A f3320a = new F0.A(new C0068i(28));
+    public final /* synthetic */ int f3044a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final r0 f3321b;
+    public final /* synthetic */ Pe.a f3045b;
 
-    static {
-        long jD = Z0.I.d(4282550004L);
-        f3321b = new r0(jD, Z0.r.b(0.4f, jD));
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final /* synthetic */ Pe.a f3046c;
+
+    public /* synthetic */ s0(Pe.a aVar, Pe.a aVar2, int i7) {
+        this.f3044a = i7;
+        this.f3045b = aVar;
+        this.f3046c = aVar2;
+    }
+
+    @Override // Pe.d
+    public final Object f(Object obj) {
+        switch (this.f3044a) {
+            case 0:
+                p288u0.g gVar = (p288u0.g) obj;
+                this.f3045b.invoke();
+                Pe.a aVar = this.f3046c;
+                if (aVar != null ? ((Boolean) aVar.invoke()).booleanValue() : true) {
+                    gVar.close();
+                }
+                break;
+            default:
+                C0905y c0905y = (C0905y) obj;
+                Qe.k.e(c0905y, "span");
+                String str = c0905y.f15129a;
+                if (Qe.k.a(str, "查看教程")) {
+                    this.f3045b.invoke();
+                } else if (Qe.k.a(str, "在线客服")) {
+                    this.f3046c.invoke();
+                }
+                break;
+        }
+        return Ae.C.f1672a;
     }
 }

@@ -6,17 +6,17 @@ import com.meizu.cloud.pushsdk.c.c.k;
 public class c<T> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final T f26675a;
+    private final T f25904a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final com.meizu.cloud.pushsdk.c.b.a f26676b;
+    private final com.meizu.cloud.pushsdk.c.b.a f25905b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private k f26677c;
+    private k f25906c;
 
     public c(com.meizu.cloud.pushsdk.c.b.a aVar) {
-        this.f26675a = null;
-        this.f26676b = aVar;
+        this.f25904a = null;
+        this.f25905b = aVar;
     }
 
     public static <T> c<T> a(com.meizu.cloud.pushsdk.c.b.a aVar) {
@@ -24,16 +24,16 @@ public class c<T> {
     }
 
     public boolean b() {
-        return this.f26676b == null;
+        return this.f25905b == null;
     }
 
     public com.meizu.cloud.pushsdk.c.b.a c() {
-        return this.f26676b;
+        return this.f25905b;
     }
 
     public c(T t10) {
-        this.f26675a = t10;
-        this.f26676b = null;
+        this.f25904a = t10;
+        this.f25905b = null;
     }
 
     public static <T> c<T> a(T t10) {
@@ -41,10 +41,10 @@ public class c<T> {
     }
 
     public T a() {
-        return this.f26675a;
+        return this.f25904a;
     }
 
     public void a(k kVar) {
-        this.f26677c = kVar;
+        this.f25906c = kVar;
     }
 }

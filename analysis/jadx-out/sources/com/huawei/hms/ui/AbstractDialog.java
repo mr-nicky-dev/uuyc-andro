@@ -8,49 +8,49 @@ import android.view.KeyEvent;
 import com.huawei.hms.support.log.HMSLog;
 import com.huawei.hms.utils.UIUtil;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractDialog {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Activity f26377a;
+    private Activity f25606a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private AlertDialog f26378b;
+    private AlertDialog f25607b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private Callback f26379c;
+    private Callback f25608c;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface Callback {
         void onCancel(AbstractDialog abstractDialog);
 
         void onDoWork(AbstractDialog abstractDialog);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements DialogInterface.OnClickListener {
         public a() {
         }
 
         @Override // android.content.DialogInterface.OnClickListener
-        public void onClick(DialogInterface dialogInterface, int i10) {
+        public void onClick(DialogInterface dialogInterface, int i7) {
             AbstractDialog.this.fireDoWork();
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class b implements DialogInterface.OnClickListener {
         public b() {
         }
 
         @Override // android.content.DialogInterface.OnClickListener
-        public void onClick(DialogInterface dialogInterface, int i10) {
+        public void onClick(DialogInterface dialogInterface, int i7) {
             AbstractDialog.this.cancel();
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class c implements DialogInterface.OnCancelListener {
         public c() {
         }
@@ -61,14 +61,14 @@ public abstract class AbstractDialog {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class d implements DialogInterface.OnKeyListener {
         public d() {
         }
 
         @Override // android.content.DialogInterface.OnKeyListener
-        public boolean onKey(DialogInterface dialogInterface, int i10, KeyEvent keyEvent) {
-            if (4 != i10 || keyEvent.getAction() != 1) {
+        public boolean onKey(DialogInterface dialogInterface, int i7, KeyEvent keyEvent) {
+            if (4 != i7 || keyEvent.getAction() != 1) {
                 return false;
             }
             AbstractDialog.this.cancel();
@@ -77,35 +77,35 @@ public abstract class AbstractDialog {
     }
 
     public void cancel() {
-        AlertDialog alertDialog = this.f26378b;
+        AlertDialog alertDialog = this.f25607b;
         if (alertDialog != null) {
             alertDialog.cancel();
         }
     }
 
     public void dismiss() {
-        AlertDialog alertDialog = this.f26378b;
+        AlertDialog alertDialog = this.f25607b;
         if (alertDialog != null) {
             alertDialog.dismiss();
         }
     }
 
     public void fireCancel() {
-        Callback callback = this.f26379c;
+        Callback callback = this.f25608c;
         if (callback != null) {
             callback.onCancel(this);
         }
     }
 
     public void fireDoWork() {
-        Callback callback = this.f26379c;
+        Callback callback = this.f25608c;
         if (callback != null) {
             callback.onDoWork(this);
         }
     }
 
     public Activity getActivity() {
-        return this.f26377a;
+        return this.f25606a;
     }
 
     public int getDialogThemeId() {
@@ -142,31 +142,31 @@ public abstract class AbstractDialog {
     public abstract String onGetTitleString(Context context);
 
     public void setMessage(CharSequence charSequence) {
-        AlertDialog alertDialog = this.f26378b;
+        AlertDialog alertDialog = this.f25607b;
         if (alertDialog != null) {
             alertDialog.setMessage(charSequence);
         }
     }
 
     public void setTitle(CharSequence charSequence) {
-        AlertDialog alertDialog = this.f26378b;
+        AlertDialog alertDialog = this.f25607b;
         if (alertDialog != null) {
             alertDialog.setTitle(charSequence);
         }
     }
 
     public void show(Activity activity, Callback callback) {
-        this.f26377a = activity;
-        this.f26379c = callback;
+        this.f25606a = activity;
+        this.f25608c = callback;
         if (activity == null || activity.isFinishing()) {
             HMSLog.e("AbstractDialog", "In show, The activity is null or finishing.");
             return;
         }
-        AlertDialog alertDialogOnCreateDialog = onCreateDialog(this.f26377a);
-        this.f26378b = alertDialogOnCreateDialog;
+        AlertDialog alertDialogOnCreateDialog = onCreateDialog(this.f25606a);
+        this.f25607b = alertDialogOnCreateDialog;
         alertDialogOnCreateDialog.setCanceledOnTouchOutside(false);
-        this.f26378b.setOnCancelListener(new c());
-        this.f26378b.setOnKeyListener(new d());
-        this.f26378b.show();
+        this.f25607b.setOnCancelListener(new c());
+        this.f25607b.setOnKeyListener(new d());
+        this.f25607b.show();
     }
 }

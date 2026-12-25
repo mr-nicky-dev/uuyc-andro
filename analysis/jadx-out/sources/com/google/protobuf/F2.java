@@ -7,20 +7,20 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class F2 extends LinkedHashMap {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final F2 f24407b;
+    public static final F2 f23639b;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public boolean f24408a = true;
+    public boolean f23640a = true;
 
     static {
         F2 f10 = new F2();
-        f24407b = f10;
-        f10.f24408a = false;
+        f23639b = f10;
+        f10.f23640a = false;
     }
 
     public static int a(Map map) {
@@ -33,22 +33,22 @@ public final class F2 extends LinkedHashMap {
 
     public static int b(Object obj) {
         if (!(obj instanceof byte[])) {
-            if (obj instanceof InterfaceC1512e2) {
+            if (obj instanceof InterfaceC1304e2) {
                 throw new UnsupportedOperationException();
             }
             return obj.hashCode();
         }
         byte[] bArr = (byte[]) obj;
         int length = bArr.length;
-        Charset charset = AbstractC1542k2.f24888a;
-        int i10 = length;
+        Charset charset = AbstractC1334k2.f24121a;
+        int i7 = length;
         for (byte b4 : bArr) {
-            i10 = (i10 * 31) + b4;
+            i7 = (i7 * 31) + b4;
         }
-        if (i10 == 0) {
+        if (i7 == 0) {
             return 1;
         }
-        return i10;
+        return i7;
     }
 
     public static LinkedHashMap c(Map map) {
@@ -92,7 +92,7 @@ public final class F2 extends LinkedHashMap {
     }
 
     public final void d() {
-        if (!this.f24408a) {
+        if (!this.f23640a) {
             throw new UnsupportedOperationException();
         }
     }
@@ -115,7 +115,7 @@ public final class F2 extends LinkedHashMap {
     @Override // java.util.HashMap, java.util.AbstractMap, java.util.Map
     public final Object put(Object obj, Object obj2) {
         d();
-        Charset charset = AbstractC1542k2.f24888a;
+        Charset charset = AbstractC1334k2.f24121a;
         obj.getClass();
         obj2.getClass();
         return super.put(obj, obj2);
@@ -125,7 +125,7 @@ public final class F2 extends LinkedHashMap {
     public final void putAll(Map map) {
         d();
         for (Object obj : map.keySet()) {
-            Charset charset = AbstractC1542k2.f24888a;
+            Charset charset = AbstractC1334k2.f24121a;
             obj.getClass();
             map.get(obj).getClass();
         }

@@ -1,6 +1,6 @@
 .class public final LC4/n;
 .super LC4/e;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -750,7 +750,7 @@
     move-result-object v8
 
     .line 338
-    check-cast v8, LB4/r;
+    check-cast v8, LB4/q;
 
     .line 339
     .line 340
@@ -778,7 +778,7 @@
 
     .line 351
     :cond_8
-    iget-object v9, v8, LB4/r;->b:LC4/e;
+    iget-object v9, v8, LB4/q;->b:LC4/e;
 
     .line 352
     .line 353
@@ -879,7 +879,7 @@
     move-result v10
 
     .line 398
-    invoke-static {v15, v10}, LB4/r;->d(II)I
+    invoke-static {v15, v10}, LB4/q;->d(II)I
 
     .line 399
     .line 400
@@ -1049,7 +1049,7 @@
 
     .line 473
     .line 474
-    iget-object v4, v8, LB4/r;->c:LG4/k;
+    iget-object v4, v8, LB4/q;->c:LG4/k;
 
     .line 475
     .line 476
@@ -1148,12 +1148,12 @@
     .line 518
     .line 519
     .line 520
-    iput-object v10, v8, LB4/r;->c:LG4/k;
+    iput-object v10, v8, LB4/q;->c:LG4/k;
 
     .line 521
     .line 522
     :goto_10
-    iget-object v4, v8, LB4/r;->c:LG4/k;
+    iget-object v4, v8, LB4/q;->c:LG4/k;
 
     .line 523
     .line 524
@@ -1229,7 +1229,7 @@
     move-result v13
 
     .line 559
-    invoke-static {v15, v13}, LB4/r;->d(II)I
+    invoke-static {v15, v13}, LB4/q;->d(II)I
 
     .line 560
     .line 561
@@ -1261,7 +1261,7 @@
     move-result v6
 
     .line 575
-    invoke-static {v15, v6}, LB4/r;->d(II)I
+    invoke-static {v15, v6}, LB4/q;->d(II)I
 
     .line 576
     .line 577
@@ -1545,7 +1545,7 @@
 
     .line 704
     .line 705
-    invoke-static {v4, v3, v2, v3}, LZ/a;->b(FFFF)F
+    invoke-static {v4, v3, v2, v3}, LZ/a;->c(FFFF)F
 
     .line 706
     .line 707
@@ -1561,7 +1561,7 @@
 
     .line 712
     .line 713
-    invoke-static {v6, v5, v2, v5}, LZ/a;->b(FFFF)F
+    invoke-static {v6, v5, v2, v5}, LZ/a;->c(FFFF)F
 
     .line 714
     .line 715
@@ -1573,7 +1573,7 @@
 
     .line 718
     .line 719
-    invoke-static {v6, v3, v1, v3}, LZ/a;->b(FFFF)F
+    invoke-static {v6, v3, v1, v3}, LZ/a;->c(FFFF)F
 
     .line 720
     .line 721
@@ -1585,7 +1585,7 @@
 
     .line 724
     .line 725
-    invoke-static {v10, v5, v1, v5}, LZ/a;->b(FFFF)F
+    invoke-static {v10, v5, v1, v5}, LZ/a;->c(FFFF)F
 
     .line 726
     .line 727
@@ -1654,7 +1654,7 @@
     move-result v15
 
     .line 758
-    invoke-static {v13, v15}, LB4/r;->d(II)I
+    invoke-static {v13, v15}, LB4/q;->d(II)I
 
     .line 759
     .line 760
@@ -1808,7 +1808,7 @@
     move-result v2
 
     .line 836
-    invoke-static {v1, v2}, LB4/r;->d(II)I
+    invoke-static {v1, v2}, LB4/q;->d(II)I
 
     .line 837
     .line 838
@@ -2170,7 +2170,7 @@
 
     .line 1007
     .line 1008
-    invoke-virtual/range {v1 .. v8}, LU3/l;->q(FFLjava/lang/Object;Ljava/lang/Object;FFF)Ljava/lang/Object;
+    invoke-virtual/range {v1 .. v8}, LU3/l;->o(FFLjava/lang/Object;Ljava/lang/Object;FFF)Ljava/lang/Object;
 
     .line 1009
     .line 1010

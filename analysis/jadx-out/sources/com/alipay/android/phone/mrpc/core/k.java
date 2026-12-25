@@ -4,32 +4,32 @@ import android.text.format.Time;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class k {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final Pattern f22916a = Pattern.compile("([0-9]{1,2})[- ]([A-Za-z]{3,9})[- ]([0-9]{2,4})[ ]([0-9]{1,2}:[0-9][0-9]:[0-9][0-9])");
+    private static final Pattern f22146a = Pattern.compile("([0-9]{1,2})[- ]([A-Za-z]{3,9})[- ]([0-9]{2,4})[ ]([0-9]{1,2}:[0-9][0-9]:[0-9][0-9])");
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final Pattern f22917b = Pattern.compile("[ ]([A-Za-z]{3,9})[ ]+([0-9]{1,2})[ ]([0-9]{1,2}:[0-9][0-9]:[0-9][0-9])[ ]([0-9]{2,4})");
+    private static final Pattern f22147b = Pattern.compile("[ ]([A-Za-z]{3,9})[ ]+([0-9]{1,2})[ ]([0-9]{1,2}:[0-9][0-9]:[0-9][0-9])[ ]([0-9]{2,4})");
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public int f22918a;
+        public int f22148a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public int f22919b;
+        public int f22149b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public int f22920c;
+        public int f22150c;
 
-        public a(int i10, int i11, int i12) {
-            this.f22918a = i10;
-            this.f22919b = i11;
-            this.f22920c = i12;
+        public a(int i7, int i10, int i11) {
+            this.f22148a = i7;
+            this.f22149b = i10;
+            this.f22150c = i11;
         }
     }
 
@@ -38,17 +38,17 @@ public final class k {
         int iD;
         int iB;
         a aVarE;
+        int i7;
         int i10;
         int i11;
-        int i12;
-        Matcher matcher = f22916a.matcher(str);
+        Matcher matcher = f22146a.matcher(str);
         if (matcher.find()) {
             iB = b(matcher.group(1));
             iC = c(matcher.group(2));
             iD = d(matcher.group(3));
             aVarE = e(matcher.group(4));
         } else {
-            Matcher matcher2 = f22917b.matcher(str);
+            Matcher matcher2 = f22147b.matcher(str);
             if (!matcher2.find()) {
                 throw new IllegalArgumentException();
             }
@@ -60,16 +60,16 @@ public final class k {
             aVarE = aVarE2;
         }
         if (iD >= 2038) {
-            i11 = 0;
-            i12 = 2038;
-            i10 = 1;
+            i10 = 0;
+            i11 = 2038;
+            i7 = 1;
         } else {
-            i10 = iB;
-            i11 = iC;
-            i12 = iD;
+            i7 = iB;
+            i10 = iC;
+            i11 = iD;
         }
         Time time = new Time("UTC");
-        time.set(aVarE.f22920c, aVarE.f22919b, aVarE.f22918a, i10, i11, i12);
+        time.set(aVarE.f22150c, aVarE.f22149b, aVarE.f22148a, i7, i10, i11);
         return time.toMillis(false);
     }
 
@@ -137,11 +137,11 @@ public final class k {
 
     private static a e(String str) {
         int iCharAt = str.charAt(0) - '0';
-        int i10 = 1;
+        int i7 = 1;
         if (str.charAt(1) != ':') {
             iCharAt = (iCharAt * 10) + (str.charAt(1) - '0');
-            i10 = 2;
+            i7 = 2;
         }
-        return new a(iCharAt, (str.charAt(i10 + 2) - '0') + ((str.charAt(i10 + 1) - '0') * 10), (str.charAt(i10 + 5) - '0') + ((str.charAt(i10 + 4) - '0') * 10));
+        return new a(iCharAt, (str.charAt(i7 + 2) - '0') + ((str.charAt(i7 + 1) - '0') * 10), (str.charAt(i7 + 5) - '0') + ((str.charAt(i7 + 4) - '0') * 10));
     }
 }

@@ -1,165 +1,365 @@
-.class public abstract synthetic Ltc/a;
+.class public final synthetic Ltc/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LCf/z;
 
 
 # static fields
-.field public static final synthetic a:[I
+.field public static final a:Ltc/a;
 
-.field public static final synthetic b:[I
+.field private static final descriptor:LAf/g;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 5
+    .locals 4
 
     .line 1
-    invoke-static {}, Lcom/remote/streamer/controller/ControlledRoomState;->values()[Lcom/remote/streamer/controller/ControlledRoomState;
+    new-instance v0, Ltc/a;
 
     .line 2
     .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
     .line 4
-    move-result-object v0
-
     .line 5
-    array-length v0, v0
-
     .line 6
-    new-array v0, v0, [I
+    sput-object v0, Ltc/a;->a:Ltc/a;
 
     .line 7
     .line 8
-    const/4 v1, 0x1
+    new-instance v1, LCf/V;
 
     .line 9
-    :try_start_0
-    sget-object v2, Lcom/remote/streamer/controller/ControlledRoomState;->kControlledRoomLost:Lcom/remote/streamer/controller/ControlledRoomState;
+    .line 10
+    const-string v2, "com.remote.room.api.model.AndroidControlInfo"
+
+    .line 11
+    .line 12
+    const/4 v3, 0x2
+
+    .line 13
+    invoke-direct {v1, v2, v0, v3}, LCf/V;-><init>(Ljava/lang/String;LCf/z;I)V
+
+    .line 14
+    .line 15
+    .line 16
+    const-string v0, "action"
+
+    .line 17
+    .line 18
+    const/4 v2, 0x1
+
+    .line 19
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
+
+    .line 20
+    .line 21
+    .line 22
+    const-string v0, "device_info"
+
+    .line 23
+    .line 24
+    const/4 v2, 0x0
+
+    .line 25
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
+
+    .line 26
+    .line 27
+    .line 28
+    sput-object v1, Ltc/a;->descriptor:LAf/g;
+
+    .line 29
+    .line 30
+    return-void
+.end method
+
+
+# virtual methods
+.method public final childSerializers()[Lyf/b;
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x2
+
+    .line 2
+    new-array v0, v0, [Lyf/b;
+
+    .line 3
+    .line 4
+    sget-object v1, LCf/i0;->a:LCf/i0;
+
+    .line 5
+    .line 6
+    const/4 v2, 0x0
+
+    .line 7
+    aput-object v1, v0, v2
+
+    .line 8
+    .line 9
+    sget-object v1, Ltc/g;->a:Ltc/g;
 
     .line 10
     .line 11
-    invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
+    const/4 v2, 0x1
 
     .line 12
+    aput-object v1, v0, v2
+
     .line 13
     .line 14
-    move-result v2
+    return-object v0
+.end method
 
+.method public final deserialize(LBf/c;)Ljava/lang/Object;
+    .locals 9
+
+    .line 1
+    sget-object v0, Ltc/a;->descriptor:LAf/g;
+
+    .line 2
+    .line 3
+    invoke-interface {p1, v0}, LBf/c;->b(LAf/g;)LBf/a;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    const/4 v1, 0x1
+
+    .line 8
+    const/4 v2, 0x0
+
+    .line 9
+    const/4 v3, 0x0
+
+    .line 10
+    move v5, v1
+
+    .line 11
+    move v6, v2
+
+    .line 12
+    move-object v4, v3
+
+    .line 13
+    :goto_0
+    if-eqz v5, :cond_3
+
+    .line 14
     .line 15
-    aput v1, v0, v2
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+    invoke-interface {p1, v0}, LBf/a;->u(LAf/g;)I
 
     .line 16
     .line 17
-    :catch_0
-    const/4 v2, 0x2
-
     .line 18
-    :try_start_1
-    sget-object v3, Lcom/remote/streamer/controller/ControlledRoomState;->kControlledRoomKickOut:Lcom/remote/streamer/controller/ControlledRoomState;
+    move-result v7
 
     .line 19
+    const/4 v8, -0x1
+
     .line 20
-    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+    if-eq v7, v8, :cond_2
 
     .line 21
     .line 22
-    .line 23
-    move-result v3
+    if-eqz v7, :cond_1
 
+    .line 23
     .line 24
-    aput v2, v0, v3
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+    if-ne v7, v1, :cond_0
 
     .line 25
     .line 26
-    :catch_1
-    :try_start_2
-    sget-object v3, Lcom/remote/streamer/controller/ControlledRoomState;->kControlledRoomCreated:Lcom/remote/streamer/controller/ControlledRoomState;
+    sget-object v7, Ltc/g;->a:Ltc/g;
 
     .line 27
     .line 28
-    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+    invoke-interface {p1, v0, v1, v7, v4}, LBf/a;->A(LAf/g;ILyf/a;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 29
     .line 30
     .line 31
-    move-result v3
+    move-result-object v4
 
     .line 32
-    const/4 v4, 0x3
+    check-cast v4, Ltc/i;
 
     .line 33
-    aput v4, v0, v3
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
-
     .line 34
-    .line 35
-    :catch_2
-    sput-object v0, Ltc/a;->a:[I
+    or-int/lit8 v6, v6, 0x2
 
+    .line 35
     .line 36
+    goto :goto_0
+
     .line 37
-    invoke-static {}, Lcom/remote/streamer/controller/PeerConnectionState;->values()[Lcom/remote/streamer/controller/PeerConnectionState;
+    :cond_0
+    new-instance p1, LEf/q;
 
     .line 38
     .line 39
+    invoke-direct {p1, v7}, LEf/q;-><init>(I)V
+
     .line 40
-    move-result-object v0
-
     .line 41
-    array-length v0, v0
-
     .line 42
-    new-array v0, v0, [I
+    throw p1
 
     .line 43
-    .line 44
-    :try_start_3
-    sget-object v3, Lcom/remote/streamer/controller/PeerConnectionState;->kPeerConnected:Lcom/remote/streamer/controller/PeerConnectionState;
+    :cond_1
+    invoke-interface {p1, v0, v2}, LBf/a;->k(LAf/g;I)Ljava/lang/String;
 
+    .line 44
     .line 45
     .line 46
-    invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
+    move-result-object v3
 
     .line 47
+    or-int/lit8 v6, v6, 0x1
+
     .line 48
     .line 49
-    move-result v3
+    goto :goto_0
 
     .line 50
-    aput v1, v0, v3
-    :try_end_3
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+    :cond_2
+    move v5, v2
 
     .line 51
+    goto :goto_0
+
     .line 52
-    :catch_3
-    :try_start_4
-    sget-object v1, Lcom/remote/streamer/controller/PeerConnectionState;->kPeerDisconnected:Lcom/remote/streamer/controller/PeerConnectionState;
+    :cond_3
+    invoke-interface {p1, v0}, LBf/a;->c(LAf/g;)V
 
     .line 53
     .line 54
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
     .line 55
+    new-instance p1, Ltc/c;
+
     .line 56
     .line 57
-    move-result v1
+    invoke-direct {p1, v6, v3, v4}, Ltc/c;-><init>(ILjava/lang/String;Ltc/i;)V
 
     .line 58
-    aput v2, v0, v1
-    :try_end_4
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
-
     .line 59
     .line 60
-    :catch_4
-    sput-object v0, Ltc/a;->b:[I
+    return-object p1
+.end method
 
-    .line 61
-    .line 62
+.method public final getDescriptor()LAf/g;
+    .locals 1
+
+    .line 1
+    sget-object v0, Ltc/a;->descriptor:LAf/g;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final serialize(LBf/d;Ljava/lang/Object;)V
+    .locals 3
+
+    .line 1
+    check-cast p2, Ltc/c;
+
+    .line 2
+    .line 3
+    const-string v0, "value"
+
+    .line 4
+    .line 5
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v0, p2, Ltc/c;->a:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    sget-object v1, Ltc/a;->descriptor:LAf/g;
+
+    .line 11
+    .line 12
+    invoke-interface {p1, v1}, LBf/d;->b(LAf/g;)LBf/b;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
+
+    .line 16
+    invoke-interface {p1, v1}, LBf/b;->p(LAf/g;)Z
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v2
+
+    .line 20
+    if-eqz v2, :cond_0
+
+    .line 21
+    .line 22
+    goto :goto_0
+
+    .line 23
+    :cond_0
+    const-string v2, "request_control"
+
+    .line 24
+    .line 25
+    invoke-static {v0, v2}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v2
+
+    .line 29
+    if-nez v2, :cond_1
+
+    .line 30
+    .line 31
+    :goto_0
+    const/4 v2, 0x0
+
+    .line 32
+    invoke-interface {p1, v1, v2, v0}, LBf/b;->k(LAf/g;ILjava/lang/String;)V
+
+    .line 33
+    .line 34
+    .line 35
+    :cond_1
+    sget-object v0, Ltc/g;->a:Ltc/g;
+
+    .line 36
+    .line 37
+    iget-object p2, p2, Ltc/c;->b:Ltc/i;
+
+    .line 38
+    .line 39
+    const/4 v2, 0x1
+
+    .line 40
+    invoke-interface {p1, v1, v2, v0, p2}, LBf/b;->r(LAf/g;ILyf/b;Ljava/lang/Object;)V
+
+    .line 41
+    .line 42
+    .line 43
+    invoke-interface {p1, v1}, LBf/b;->c(LAf/g;)V
+
+    .line 44
+    .line 45
+    .line 46
     return-void
 .end method

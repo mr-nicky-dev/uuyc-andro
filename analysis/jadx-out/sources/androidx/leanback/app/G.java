@@ -1,51 +1,51 @@
 package androidx.leanback.app;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class G implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f19285a;
+    public final /* synthetic */ int f19826a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ SearchSupportFragment f19286b;
+    public final /* synthetic */ SearchSupportFragment f19827b;
 
-    public /* synthetic */ G(SearchSupportFragment searchSupportFragment, int i10) {
-        this.f19285a = i10;
-        this.f19286b = searchSupportFragment;
+    public /* synthetic */ G(SearchSupportFragment searchSupportFragment, int i7) {
+        this.f19826a = i7;
+        this.f19827b = searchSupportFragment;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        p254r8.d dVar;
-        switch (this.f19285a) {
+        p253r8.c cVar;
+        switch (this.f19826a) {
             case 0:
-                SearchSupportFragment searchSupportFragment = this.f19286b;
-                RowsSupportFragment rowsSupportFragment = searchSupportFragment.f19357d;
-                if (rowsSupportFragment != null && (dVar = rowsSupportFragment.f19202b) != null) {
-                    dVar.getClass();
-                    searchSupportFragment.f19357d.q(null);
-                    searchSupportFragment.f19357d.y(0, true);
+                SearchSupportFragment searchSupportFragment = this.f19827b;
+                RowsSupportFragment rowsSupportFragment = searchSupportFragment.f19898d;
+                if (rowsSupportFragment != null && (cVar = rowsSupportFragment.f19742b) != null) {
+                    cVar.getClass();
+                    searchSupportFragment.f19898d.n(null);
+                    searchSupportFragment.f19898d.y(0, true);
                 }
-                searchSupportFragment.f19358e.setVisibility(0);
-                int i10 = searchSupportFragment.f19361h | 1;
-                searchSupportFragment.f19361h = i10;
-                if ((i10 & 2) != 0) {
-                    searchSupportFragment.f19358e.requestFocus();
+                searchSupportFragment.f19899e.setVisibility(0);
+                int i7 = searchSupportFragment.f19902h | 1;
+                searchSupportFragment.f19902h = i7;
+                if ((i7 & 2) != 0) {
+                    searchSupportFragment.f19899e.requestFocus();
                     return;
                 }
                 return;
             case 1:
-                SearchSupportFragment searchSupportFragment2 = this.f19286b;
-                if (searchSupportFragment2.f19357d == null) {
+                SearchSupportFragment searchSupportFragment2 = this.f19827b;
+                if (searchSupportFragment2.f19898d == null) {
                     return;
                 }
                 searchSupportFragment2.getClass();
                 throw null;
             default:
-                SearchSupportFragment searchSupportFragment3 = this.f19286b;
-                searchSupportFragment3.f19362i = false;
-                searchSupportFragment3.f19358e.b();
+                SearchSupportFragment searchSupportFragment3 = this.f19827b;
+                searchSupportFragment3.f19903i = false;
+                searchSupportFragment3.f19899e.b();
                 return;
         }
     }

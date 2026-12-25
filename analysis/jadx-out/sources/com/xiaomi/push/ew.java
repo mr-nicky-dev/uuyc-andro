@@ -13,12 +13,12 @@ import java.nio.channels.FileLock;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ew extends ag.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f31236a;
+    private Context f30453a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private SharedPreferences f262a;
@@ -27,7 +27,7 @@ public class ew extends ag.a {
     private com.xiaomi.push.service.ba f263a;
 
     public ew(Context context) {
-        this.f31236a = context;
+        this.f30453a = context;
         this.f262a = context.getSharedPreferences("mipush_extra", 0);
         this.f263a = com.xiaomi.push.service.ba.a(context);
     }
@@ -48,21 +48,21 @@ public class ew extends ag.a {
 
     @Override // com.xiaomi.push.ag.a
     /* JADX INFO: renamed from: a */
-    public String mo298a() {
+    public String mo297a() {
         return "1";
     }
 
     @Override // java.lang.Runnable
     public void run() {
-        File file = new File(this.f31236a.getFilesDir(), "push_cdata.data");
-        if (!bf.c(this.f31236a)) {
+        File file = new File(this.f30453a.getFilesDir(), "push_cdata.data");
+        if (!bf.c(this.f30453a)) {
             if (file.length() > 1863680) {
                 file.delete();
                 return;
             }
             return;
         }
-        if (!m391a() && file.exists()) {
+        if (!m390a() && file.exists()) {
             List<ij> listA = a(file);
             if (!ab.a(listA)) {
                 int size = listA.size();
@@ -75,9 +75,9 @@ public class ew extends ag.a {
                 ja jaVar = new ja("-1", false);
                 jaVar.c(il.DataCollection.f531a);
                 jaVar.a(bArrA);
-                en enVarM386a = eo.a().m386a();
-                if (enVarM386a != null) {
-                    enVarM386a.a(jaVar, ib.Notification, null);
+                en enVarM385a = eo.a().m385a();
+                if (enVarM385a != null) {
+                    enVarM385a.a(jaVar, ib.Notification, null);
                 }
                 a();
             }
@@ -86,14 +86,14 @@ public class ew extends ag.a {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private boolean m391a() {
-        if (bf.d(this.f31236a)) {
+    private boolean m390a() {
+        if (bf.d(this.f30453a)) {
             return false;
         }
-        if ((bf.f(this.f31236a) || bf.e(this.f31236a)) && !c()) {
+        if ((bf.f(this.f30453a) || bf.e(this.f30453a)) && !c()) {
             return true;
         }
-        return (bf.g(this.f31236a) && !b()) || bf.h(this.f31236a);
+        return (bf.g(this.f30453a) && !b()) || bf.h(this.f30453a);
     }
 
     private void a() {
@@ -105,20 +105,20 @@ public class ew extends ag.a {
     private List<ij> a(File file) {
         RandomAccessFile randomAccessFile;
         FileInputStream fileInputStream;
-        en enVarM386a = eo.a().m386a();
-        String strA = enVarM386a == null ? "" : enVarM386a.a();
+        en enVarM385a = eo.a().m385a();
+        String strA = enVarM385a == null ? "" : enVarM385a.a();
         FileLock fileLock = null;
         if (TextUtils.isEmpty(strA)) {
             return null;
         }
         ArrayList arrayList = new ArrayList();
         byte[] bArr = new byte[4];
-        synchronized (er.f31231a) {
+        synchronized (er.f30448a) {
             try {
                 try {
                     try {
-                        File file2 = new File(this.f31236a.getFilesDir(), "push_cdata.lock");
-                        x.m879a(file2);
+                        File file2 = new File(this.f30453a.getFilesDir(), "push_cdata.lock");
+                        x.m878a(file2);
                         randomAccessFile = new RandomAccessFile(file2, "rw");
                         try {
                             FileLock fileLockLock = randomAccessFile.getChannel().lock();

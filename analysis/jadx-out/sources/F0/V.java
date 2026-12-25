@@ -1,18 +1,18 @@
 package F0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class V implements V0 {
+public final class V implements U0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final p357ye.p f5425a;
+    public final Ae.q f6107a;
 
-    public V(Ne.a aVar) {
-        this.f5425a = p179m5.a.K(aVar);
+    public V(Pe.a aVar) {
+        this.f6107a = U3.f.J(aVar);
     }
 
-    @Override // F0.V0
-    public final Object a(InterfaceC0446k0 interfaceC0446k0) {
-        return this.f5425a.getValue();
+    @Override // F0.U0
+    public final Object a(InterfaceC0484k0 interfaceC0484k0) {
+        return this.f6107a.getValue();
     }
 }

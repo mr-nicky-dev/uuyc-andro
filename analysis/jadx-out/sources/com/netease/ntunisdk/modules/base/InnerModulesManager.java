@@ -16,9 +16,9 @@ import java.util.Iterator;
 import java.util.Locale;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class InnerModulesManager extends InnerLifecycleManager {
     private static InnerModulesManager ModulesManagerInst = new InnerModulesManager();
@@ -96,7 +96,7 @@ public class InnerModulesManager extends InnerLifecycleManager {
 
     public String extendFuncAll(String str, String str2, String str3, String str4, Object... objArr) {
         BaseModules baseModulesGenModuleObj;
-        StringBuilder sbI = AbstractC2594p.i("extendFuncAll callType:", str, ", source:", str2, ", moudule:");
+        StringBuilder sbI = AbstractC2552p.i("extendFuncAll callType:", str, ", source:", str2, ", moudule:");
         sbI.append(str3);
         sbI.append(", data:");
         sbI.append(str4);
@@ -155,7 +155,7 @@ public class InnerModulesManager extends InnerLifecycleManager {
 
     public <T> T extendFuncGen(String str, String str2, String str3, Object... objArr) {
         BaseModules baseModulesGenModuleObj;
-        StringBuilder sbI = AbstractC2594p.i("extendFuncGen source:", str, ", moudule:", str2, ", data:");
+        StringBuilder sbI = AbstractC2552p.i("extendFuncGen source:", str, ", moudule:", str2, ", data:");
         sbI.append(str3);
         LogModule.d(TAG, sbI.toString());
         synchronized (this) {

@@ -1,11 +1,13 @@
 package com.remote.virtual_key.ui.view;
 
 import A0.AbstractC0055b;
-import Ad.b;
-import Ne.f;
-import Oe.k;
-import Oe.w;
-import Z.AbstractC0978a;
+import Ae.l;
+import Ae.q;
+import Cd.b;
+import Pe.f;
+import Qe.k;
+import Qe.w;
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.content.res.Resources;
 import android.graphics.PointF;
@@ -17,99 +19,97 @@ import android.view.ViewParent;
 import android.view.ViewTreeObserver;
 import com.remote.widget.view.DragLayout;
 import java.lang.ref.WeakReference;
-import p179m5.e;
-import p250r1.ViewTreeObserverOnGlobalLayoutListenerC2385i;
-import p269sd.C2532m;
-import p296u9.m;
-import p313vd.n;
-import p357ye.p;
+import p249r1.ViewTreeObserverOnGlobalLayoutListenerC2362i;
+import p297u9.C2573l;
+import p299ud.C2611m;
+import p343xd.o;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class VKWidget extends DragLayout {
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    public static final /* synthetic */ int f30044D = 0;
+    public static final /* synthetic */ int f29261D = 0;
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    public int f30045A;
+    public int f29262A;
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    public WeakReference f30046B;
+    public WeakReference f29263B;
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    public final ViewTreeObserverOnGlobalLayoutListenerC2385i f30047C;
+    public final ViewTreeObserverOnGlobalLayoutListenerC2362i f29264C;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final int f30048i;
+    public final int f29265i;
     public final int j;
     public int k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public String f30049l;
+    public String f29266l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public f f30050m;
+    public f f29267m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public C2532m f30051n;
+    public C2611m f29268n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public float f30052o;
+    public float f29269o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public float f30053p;
+    public float f29270p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public int f30054q;
+    public int f29271q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public float f30055r;
+    public float f29272r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public float f30056s;
+    public float f29273s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public float f30057t;
+    public float f29274t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public float f30058u;
+    public float f29275u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public boolean f30059v;
+    public boolean f29276v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public boolean f30060w;
+    public boolean f29277w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public b f30061x;
+    public b f29278x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public final p f30062y;
+    public final q f29279y;
     public int z;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public VKWidget(Context context, AttributeSet attributeSet, int i10) {
-        super(context, attributeSet, i10);
+    public VKWidget(Context context, AttributeSet attributeSet, int i7) {
+        super(context, attributeSet, i7);
         k.e(context, "context");
-        this.f30175a = true;
-        this.f30180f = -1L;
-        this.f30176b = ViewConfiguration.get(context).getScaledTouchSlop();
-        this.f30048i = 28;
+        this.f29393a = true;
+        this.f29398f = -1L;
+        this.f29394b = ViewConfiguration.get(context).getScaledTouchSlop();
+        this.f29265i = 28;
         this.j = 104;
         this.k = -1;
-        this.f30049l = "";
-        this.f30052o = -1.0f;
-        this.f30053p = -1.0f;
-        this.f30054q = 5;
-        this.f30055r = 0.5f;
-        this.f30056s = 0.5f;
-        this.f30057t = 1.0f;
-        this.f30058u = 1.0f;
-        this.f30059v = true;
-        this.f30061x = b.f1512a;
-        this.f30062y = p179m5.a.K(new m(6, this));
-        this.f30047C = new ViewTreeObserverOnGlobalLayoutListenerC2385i(this, 1);
+        this.f29266l = "";
+        this.f29269o = -1.0f;
+        this.f29270p = -1.0f;
+        this.f29271q = 5;
+        this.f29272r = 0.5f;
+        this.f29273s = 0.5f;
+        this.f29274t = 1.0f;
+        this.f29275u = 1.0f;
+        this.f29276v = true;
+        this.f29278x = b.f3791a;
+        this.f29279y = U3.f.J(new C2573l(17, this));
+        this.f29264C = new ViewTreeObserverOnGlobalLayoutListenerC2362i(this, 1);
     }
 
     private final float getMaxNameTextSize() {
@@ -168,7 +168,7 @@ public abstract class VKWidget extends DragLayout {
     public void dispatchSetSelected(boolean z) {
         super.dispatchSetSelected(z);
         getOpacityAdapter().a();
-        f fVar = this.f30050m;
+        f fVar = this.f29267m;
         if (fVar != null) {
             fVar.invoke(getTag(), Boolean.valueOf(z));
         }
@@ -186,11 +186,11 @@ public abstract class VKWidget extends DragLayout {
             return false;
         }
         if (motionEvent.getActionMasked() == 0) {
-            this.f30059v = false;
+            this.f29276v = false;
             getOpacityAdapter().a();
         }
         if (motionEvent.getActionMasked() == 1 || motionEvent.getActionMasked() == 3) {
-            this.f30059v = true;
+            this.f29276v = true;
             getOpacityAdapter().a();
         }
         return super.dispatchTouchEvent(motionEvent);
@@ -201,8 +201,8 @@ public abstract class VKWidget extends DragLayout {
         while (o(maxRate, getMinSize(), getMaxSize()) > f10 && maxRate >= getMinRate()) {
             maxRate--;
         }
-        if (maxRate != this.f30054q) {
-            this.f30054q = maxRate;
+        if (maxRate != this.f29271q) {
+            this.f29271q = maxRate;
             t();
             u();
             invalidate();
@@ -210,17 +210,17 @@ public abstract class VKWidget extends DragLayout {
     }
 
     public final int g(float f10) {
-        int iY = Qe.b.y(((f10 * 2) - getMinVKSize()) / ((getMaxVKSize() - getMinVKSize()) / (getMaxRate() - getMinRate()))) + getMinRate();
+        int iR = Se.b.r(((f10 * 2) - getMinVKSize()) / ((getMaxVKSize() - getMinVKSize()) / (getMaxRate() - getMinRate()))) + getMinRate();
         int minRate = getMinRate();
-        if (iY < minRate) {
-            iY = minRate;
+        if (iR < minRate) {
+            iR = minRate;
         }
         int maxRate = getMaxRate();
-        return iY > maxRate ? maxRate : iY;
+        return iR > maxRate ? maxRate : iR;
     }
 
     public final float getCappedViewScale() {
-        float f10 = this.f30057t;
+        float f10 = this.f29274t;
         if (f10 > 1.0f) {
             return 1.0f;
         }
@@ -232,24 +232,24 @@ public abstract class VKWidget extends DragLayout {
     }
 
     public final float getCurrentNameTextSize() {
-        return p(getMinNameTextSize(), getMaxNameTextSize(), this.f30054q);
+        return p(getMinNameTextSize(), getMaxNameTextSize(), this.f29271q);
     }
 
     public final int getCurrentRate() {
-        return this.f30054q;
+        return this.f29271q;
     }
 
     public final int getCurrentSize() {
-        int iO = o(this.f30054q, getMinSize(), getMaxSize());
+        int iO = o(this.f29271q, getMinSize(), getMaxSize());
         return iO % 2 == 0 ? iO : iO + 1;
     }
 
     public final float getCurrentTitleTextSize() {
-        return p(getMinTitleTextSize(), getMaxTitleTextSize(), this.f30054q);
+        return p(getMinTitleTextSize(), getMaxTitleTextSize(), this.f29271q);
     }
 
-    public final p357ye.k getInitRateXY() {
-        return new p357ye.k(Float.valueOf(this.f30055r), Float.valueOf(this.f30056s));
+    public final l getInitRateXY() {
+        return new l(Float.valueOf(this.f29272r), Float.valueOf(this.f29273s));
     }
 
     public final int getMaxSize() {
@@ -257,7 +257,7 @@ public abstract class VKWidget extends DragLayout {
         if (resources == null) {
             return 0;
         }
-        return e.C(resources, getVkPadding() + getMaxVKSize());
+        return D5.a.B(resources, getVkPadding() + getMaxVKSize());
     }
 
     public int getMaxVKSize() {
@@ -269,15 +269,15 @@ public abstract class VKWidget extends DragLayout {
         if (resources == null) {
             return 0;
         }
-        return e.C(resources, getVkPadding() + getMinVKSize());
+        return D5.a.B(resources, getVkPadding() + getMinVKSize());
     }
 
     public int getMinVKSize() {
-        return this.f30048i;
+        return this.f29265i;
     }
 
-    public n getOpacityAdapter() {
-        return (n) this.f30062y.getValue();
+    public o getOpacityAdapter() {
+        return (o) this.f29279y.getValue();
     }
 
     public final int getParentBottom() {
@@ -316,8 +316,8 @@ public abstract class VKWidget extends DragLayout {
         return 0;
     }
 
-    public final p357ye.k getRealRateXY() {
-        return new p357ye.k(Float.valueOf(getParentWidth() == 0 ? 0.0f : (getX() + getViewRadius()) / getParentWidth()), Float.valueOf(getParentHeight() != 0 ? (getY() + getViewRadius()) / getParentHeight() : 0.0f));
+    public final l getRealRateXY() {
+        return new l(Float.valueOf(getParentWidth() == 0 ? 0.0f : (getX() + getViewRadius()) / getParentWidth()), Float.valueOf(getParentHeight() != 0 ? (getY() + getViewRadius()) / getParentHeight() : 0.0f));
     }
 
     public final int getViewRadius() {
@@ -329,28 +329,28 @@ public abstract class VKWidget extends DragLayout {
     }
 
     public final float getVkRadius() {
-        return i(this.f30054q);
+        return i(this.f29271q);
     }
 
     public final String getWidgetMode() {
-        return this.f30049l;
+        return this.f29266l;
     }
 
-    public final float h(int i10, float f10) {
+    public final float h(int i7, float f10) {
         if (f10 == 1.0f) {
-            return i10 * 1.0f;
+            return i7 * 1.0f;
         }
-        float fI = ((((i(i10) * f10) * 2) - getMinVKSize()) / ((getMaxVKSize() - getMinVKSize()) / (getMaxRate() - getMinRate()))) + getMinRate();
-        int i11 = 1;
-        for (int i12 = 0; i12 < 3; i12++) {
-            i11 *= 10;
+        float fI = ((((i(i7) * f10) * 2) - getMinVKSize()) / ((getMaxVKSize() - getMinVKSize()) / (getMaxRate() - getMinRate()))) + getMinRate();
+        int i10 = 1;
+        for (int i11 = 0; i11 < 3; i11++) {
+            i10 *= 10;
         }
-        float f11 = i11;
+        float f11 = i10;
         return ((float) Math.rint(fI * f11)) / f11;
     }
 
-    public final float i(int i10) {
-        return ((((getMaxVKSize() - getMinVKSize()) / (getMaxRate() - getMinRate())) * (i10 - getMinRate())) + getMinVKSize()) / 2;
+    public final float i(int i7) {
+        return ((((getMaxVKSize() - getMinVKSize()) / (getMaxRate() - getMinRate())) * (i7 - getMinRate())) + getMinVKSize()) / 2;
     }
 
     public final float j(float f10) {
@@ -386,46 +386,46 @@ public abstract class VKWidget extends DragLayout {
     }
 
     public final void l(float f10, float f11, float f12) {
-        this.f30055r = f10;
-        this.f30056s = f11;
+        this.f29272r = f10;
+        this.f29273s = f11;
         int iG = g(f12);
-        if (iG == this.f30054q) {
+        if (iG == this.f29271q) {
             t();
             return;
         }
-        this.f30054q = iG;
+        this.f29271q = iG;
         t();
         u();
         invalidate();
     }
 
     public final void m(float f10, float f11, float f12, float f13) {
-        this.f30055r = f10;
-        this.f30056s = f11;
+        this.f29272r = f10;
+        this.f29273s = f11;
         int iG = g(f12);
-        if (iG == this.f30054q && f13 == this.f30057t) {
+        if (iG == this.f29271q && f13 == this.f29274t) {
             t();
             return;
         }
-        this.f30054q = iG;
-        this.f30057t = f13;
+        this.f29271q = iG;
+        this.f29274t = f13;
         t();
         u();
         invalidate();
     }
 
-    public final int n(int i10, int i11, int i12) {
+    public final int n(int i7, int i10, int i11) {
         if (getMaxRate() == getMinRate()) {
-            return i12;
+            return i11;
         }
-        return (int) AbstractC0978a.b(h(i10, getCappedViewScale()), getMinRate(), (i12 - i11) / (getMaxRate() - getMinRate()), i11);
+        return (int) AbstractC0945a.c(h(i7, getCappedViewScale()), getMinRate(), (i11 - i10) / (getMaxRate() - getMinRate()), i10);
     }
 
-    public final int o(int i10, int i11, int i12) {
+    public final int o(int i7, int i10, int i11) {
         if (getMaxRate() == getMinRate()) {
-            return i12;
+            return i11;
         }
-        return (int) AbstractC0978a.b(h(i10, this.f30057t), getMinRate(), (i12 - i11) / (getMaxRate() - getMinRate()), i11);
+        return (int) AbstractC0945a.c(h(i7, this.f29274t), getMinRate(), (i11 - i10) / (getMaxRate() - getMinRate()), i10);
     }
 
     @Override // android.view.ViewGroup, android.view.View
@@ -436,17 +436,17 @@ public abstract class VKWidget extends DragLayout {
         if (viewGroup == null) {
             return;
         }
-        this.f30046B = new WeakReference(viewGroup);
-        viewGroup.getViewTreeObserver().addOnGlobalLayoutListener(this.f30047C);
+        this.f29263B = new WeakReference(viewGroup);
+        viewGroup.getViewTreeObserver().addOnGlobalLayoutListener(this.f29264C);
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public void onDetachedFromWindow() {
         ViewGroup viewGroup;
         ViewTreeObserver viewTreeObserver;
-        WeakReference weakReference = this.f30046B;
+        WeakReference weakReference = this.f29263B;
         if (weakReference != null && (viewGroup = (ViewGroup) weakReference.get()) != null && (viewTreeObserver = viewGroup.getViewTreeObserver()) != null) {
-            viewTreeObserver.removeOnGlobalLayoutListener(this.f30047C);
+            viewTreeObserver.removeOnGlobalLayoutListener(this.f29264C);
         }
         super.onDetachedFromWindow();
     }
@@ -462,12 +462,12 @@ public abstract class VKWidget extends DragLayout {
     public boolean onTouchEvent(MotionEvent motionEvent) {
         int iOrdinal;
         int iFindPointerIndex;
-        C2532m c2532m;
-        int i10;
+        C2611m c2611m;
+        int i7;
         if (motionEvent == null) {
             return super.onTouchEvent(motionEvent);
         }
-        int iOrdinal2 = this.f30061x.ordinal();
+        int iOrdinal2 = this.f29278x.ordinal();
         if (iOrdinal2 != 1 && iOrdinal2 != 2 && iOrdinal2 != 3 && iOrdinal2 != 4) {
             return super.onTouchEvent(motionEvent);
         }
@@ -477,100 +477,100 @@ public abstract class VKWidget extends DragLayout {
                 this.k = motionEvent.getPointerId(motionEvent.getActionIndex());
                 if (!isSelected()) {
                     setSelected(true);
-                    this.f30060w = true;
+                    this.f29277w = true;
                 }
-                if (this.f30061x == b.f1514c) {
-                    this.f30052o = motionEvent.getX(motionEvent.getActionIndex());
-                    this.f30053p = motionEvent.getY(motionEvent.getActionIndex());
+                if (this.f29278x == b.f3793c) {
+                    this.f29269o = motionEvent.getX(motionEvent.getActionIndex());
+                    this.f29270p = motionEvent.getY(motionEvent.getActionIndex());
                 }
-                if (!this.f30175a) {
+                if (!this.f29393a) {
                     return true;
                 }
             }
         } else if (actionMasked == 1) {
             if (this.k >= 0) {
                 this.k = -1;
-                iOrdinal = this.f30061x.ordinal();
+                iOrdinal = this.f29278x.ordinal();
                 if (iOrdinal != 1 || iOrdinal == 2) {
                     setSelected(false);
-                    this.f30060w = false;
+                    this.f29277w = false;
                 } else if (iOrdinal == 3) {
-                    if (!this.f30060w && isSelected()) {
+                    if (!this.f29277w && isSelected()) {
                         setSelected(false);
                     }
-                    this.f30060w = false;
+                    this.f29277w = false;
                 } else if (iOrdinal == 4) {
-                    this.f30060w = false;
+                    this.f29277w = false;
                 }
             }
         } else if (actionMasked != 2) {
             if (actionMasked != 3) {
                 if (actionMasked != 5) {
-                    if (actionMasked == 6 && (i10 = this.k) >= 0 && i10 == motionEvent.getPointerId(motionEvent.getActionIndex())) {
+                    if (actionMasked == 6 && (i7 = this.k) >= 0 && i7 == motionEvent.getPointerId(motionEvent.getActionIndex())) {
                         this.k = -1;
-                        int iOrdinal3 = this.f30061x.ordinal();
+                        int iOrdinal3 = this.f29278x.ordinal();
                         if (iOrdinal3 == 1 || iOrdinal3 == 2) {
                             setSelected(false);
-                            this.f30060w = false;
+                            this.f29277w = false;
                         } else if (iOrdinal3 == 3) {
-                            if (!this.f30060w && isSelected()) {
+                            if (!this.f29277w && isSelected()) {
                                 setSelected(false);
                             }
-                            this.f30060w = false;
+                            this.f29277w = false;
                         } else if (iOrdinal3 == 4) {
-                            this.f30060w = false;
+                            this.f29277w = false;
                         }
                     }
                 } else if (this.k == -1) {
                     this.k = motionEvent.getPointerId(motionEvent.getActionIndex());
                     if (!isSelected()) {
                         setSelected(true);
-                        this.f30060w = true;
+                        this.f29277w = true;
                     }
-                    if (this.f30061x == b.f1514c) {
-                        this.f30052o = motionEvent.getX(motionEvent.getActionIndex());
-                        this.f30053p = motionEvent.getY(motionEvent.getActionIndex());
+                    if (this.f29278x == b.f3793c) {
+                        this.f29269o = motionEvent.getX(motionEvent.getActionIndex());
+                        this.f29270p = motionEvent.getY(motionEvent.getActionIndex());
                     }
-                    if (!this.f30175a) {
+                    if (!this.f29393a) {
                         return true;
                     }
                 }
             } else if (this.k >= 0) {
                 this.k = -1;
-                iOrdinal = this.f30061x.ordinal();
+                iOrdinal = this.f29278x.ordinal();
                 if (iOrdinal != 1) {
                     setSelected(false);
-                    this.f30060w = false;
+                    this.f29277w = false;
                 } else {
                     setSelected(false);
-                    this.f30060w = false;
+                    this.f29277w = false;
                 }
             }
-        } else if (this.f30061x == b.f1514c && (iFindPointerIndex = motionEvent.findPointerIndex(this.k)) >= 0) {
+        } else if (this.f29278x == b.f3793c && (iFindPointerIndex = motionEvent.findPointerIndex(this.k)) >= 0) {
             float x10 = motionEvent.getX(iFindPointerIndex);
             float y6 = motionEvent.getY(iFindPointerIndex);
-            float f10 = this.f30052o;
+            float f10 = this.f29269o;
             if (f10 != -1.0f) {
-                float f11 = this.f30053p;
+                float f11 = this.f29270p;
                 if (f11 != -1.0f) {
                     float f12 = x10 - f10;
                     float f13 = y6 - f11;
-                    if ((f12 != 0.0f || f13 != 0.0f) && (c2532m = this.f30051n) != null) {
-                        c2532m.invoke(Float.valueOf(f12), Float.valueOf(f13));
+                    if ((f12 != 0.0f || f13 != 0.0f) && (c2611m = this.f29268n) != null) {
+                        c2611m.invoke(Float.valueOf(f12), Float.valueOf(f13));
                     }
                 }
             }
-            this.f30052o = x10;
-            this.f30053p = y6;
+            this.f29269o = x10;
+            this.f29270p = y6;
         }
         return super.onTouchEvent(motionEvent);
     }
 
-    public final float p(float f10, float f11, int i10) {
+    public final float p(float f10, float f11, int i7) {
         if (getMaxRate() == getMinRate()) {
             return f11;
         }
-        return AbstractC0978a.b(h(i10, getCappedViewScale()), getMinRate(), (f11 - f10) / (getMaxRate() - getMinRate()), f10);
+        return AbstractC0945a.c(h(i7, getCappedViewScale()), getMinRate(), (f11 - f10) / (getMaxRate() - getMinRate()), f10);
     }
 
     public final PointF q(float f10, float f11) {
@@ -586,26 +586,26 @@ public abstract class VKWidget extends DragLayout {
 
     public b s(String str) {
         if (str.equals("click")) {
-            return b.f1513b;
+            return b.f3792b;
         }
         if (str.equals("movable")) {
-            return b.f1514c;
+            return b.f3793c;
         }
-        return str.equals("lock") ? b.f1515d : b.f1512a;
+        return str.equals("lock") ? b.f3794d : b.f3791a;
     }
 
-    public final void setCurrentRate(int i10) {
-        this.f30054q = i10;
+    public final void setCurrentRate(int i7) {
+        this.f29271q = i7;
     }
 
     public final void setIdleAlpha(float f10) {
-        this.f30058u = f10;
+        this.f29275u = f10;
         getOpacityAdapter().a();
     }
 
     public void t() {
-        float parentWidth = (getParentWidth() * this.f30055r) - getViewRadius();
-        float parentHeight = (getParentHeight() * this.f30056s) - getViewRadius();
+        float parentWidth = (getParentWidth() * this.f29272r) - getViewRadius();
+        float parentHeight = (getParentHeight() * this.f29273s) - getViewRadius();
         Float fValueOf = Float.valueOf(j(parentWidth));
         Float fValueOf2 = Float.valueOf(k(parentHeight));
         setX(fValueOf.floatValue());
@@ -616,10 +616,10 @@ public abstract class VKWidget extends DragLayout {
 
     public void v(String str, b bVar) {
         k.e(bVar, "select");
-        this.f30049l = str;
+        this.f29266l = str;
         String str2 = "change widget " + w.a(getClass()).c() + " to " + str;
         k.e(str2, "message");
-        AbstractC0055b.u("[", p257rb.a.f44651b, "][VKWidget]", str2);
-        this.f30061x = bVar;
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][VKWidget]", str2);
+        this.f29278x = bVar;
     }
 }

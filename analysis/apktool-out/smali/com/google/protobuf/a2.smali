@@ -1,6 +1,6 @@
 .class public abstract Lcom/google/protobuf/a2;
 .super Lcom/google/protobuf/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/io/Serializable;
@@ -2240,7 +2240,7 @@
 
     .line 14
     :try_start_0
-    iget-object v1, p1, Lcom/google/protobuf/s;->b:LC0/v;
+    iget-object v1, p1, Lcom/google/protobuf/s;->b:LC0/x;
 
     .line 15
     .line 16
@@ -2252,17 +2252,17 @@
 
     .line 19
     :cond_0
-    new-instance v1, LC0/v;
+    new-instance v1, LC0/x;
 
     .line 20
     .line 21
-    invoke-direct {v1, p1}, LC0/v;-><init>(Lcom/google/protobuf/s;)V
+    invoke-direct {v1, p1}, LC0/x;-><init>(Lcom/google/protobuf/s;)V
 
     .line 22
     .line 23
     .line 24
     :goto_0
-    invoke-interface {v0, p0, v1, p2}, Lcom/google/protobuf/e3;->c(Ljava/lang/Object;LC0/v;Lcom/google/protobuf/z1;)V
+    invoke-interface {v0, p0, v1, p2}, Lcom/google/protobuf/e3;->c(Ljava/lang/Object;LC0/x;Lcom/google/protobuf/z1;)V
     :try_end_0
     .catch Lcom/google/protobuf/m2; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0

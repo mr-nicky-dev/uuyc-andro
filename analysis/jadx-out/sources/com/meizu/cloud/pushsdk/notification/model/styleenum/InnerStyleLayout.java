@@ -9,8 +9,8 @@ public enum InnerStyleLayout {
 
     private final int code;
 
-    InnerStyleLayout(int i10) {
-        this.code = i10;
+    InnerStyleLayout(int i7) {
+        this.code = i7;
     }
 
     public int getCode() {

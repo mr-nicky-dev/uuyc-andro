@@ -1,9 +1,9 @@
 .class public final synthetic Lo1/a;
-.super LOe/i;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/i;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/f;
+.implements LPe/f;
 
 
 # static fields
@@ -29,7 +29,7 @@
     const/4 v1, 0x2
 
     .line 7
-    const-class v2, LQe/b;
+    const-class v2, LSe/b;
 
     .line 8
     .line 9
@@ -37,7 +37,7 @@
 
     .line 10
     .line 11
-    invoke-direct/range {v0 .. v5}, LOe/i;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct/range {v0 .. v5}, LQe/i;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 12
     .line 13

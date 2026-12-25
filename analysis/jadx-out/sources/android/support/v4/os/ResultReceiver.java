@@ -1,28 +1,28 @@
 package android.support.v4.os;
 
-import Gd.a;
+import Id.a;
 import android.annotation.SuppressLint;
 import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
 import android.os.RemoteException;
-import p015b.b;
-import p015b.c;
+import p016b.b;
+import p016b.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @SuppressLint({"BanParcelableUsage"})
 public class ResultReceiver implements Parcelable {
     public static final Parcelable.Creator<ResultReceiver> CREATOR = new a(11);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public b f17477a;
+    public b f18016a;
 
-    public final void b(int i10, Bundle bundle) {
-        b bVar = this.f17477a;
+    public final void b(int i7, Bundle bundle) {
+        b bVar = this.f18016a;
         if (bVar != null) {
             try {
-                bVar.b(i10, bundle);
+                bVar.b(i7, bundle);
             } catch (RemoteException unused) {
             }
         }
@@ -34,19 +34,19 @@ public class ResultReceiver implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i10) {
+    public final void writeToParcel(Parcel parcel, int i7) {
         synchronized (this) {
             try {
-                if (this.f17477a == null) {
-                    this.f17477a = new c(this);
+                if (this.f18016a == null) {
+                    this.f18016a = new c(this);
                 }
-                parcel.writeStrongBinder(this.f17477a.asBinder());
+                parcel.writeStrongBinder(this.f18016a.asBinder());
             } catch (Throwable th) {
                 throw th;
             }
         }
     }
 
-    public void a(int i10, Bundle bundle) {
+    public void a(int i7, Bundle bundle) {
     }
 }

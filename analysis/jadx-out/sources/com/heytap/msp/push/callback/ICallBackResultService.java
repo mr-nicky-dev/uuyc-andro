@@ -2,15 +2,15 @@ package com.heytap.msp.push.callback;
 
 /* JADX INFO: loaded from: classes.dex */
 public interface ICallBackResultService {
-    void onError(int i10, String str, String str2, String str3);
+    void onError(int i7, String str, String str2, String str3);
 
-    void onGetNotificationStatus(int i10, int i11);
+    void onGetNotificationStatus(int i7, int i10);
 
-    void onGetPushStatus(int i10, int i11);
+    void onGetPushStatus(int i7, int i10);
 
-    void onRegister(int i10, String str, String str2, String str3);
+    void onRegister(int i7, String str, String str2, String str3);
 
-    void onSetPushTime(int i10, String str);
+    void onSetPushTime(int i7, String str);
 
-    void onUnRegister(int i10, String str, String str2);
+    void onUnRegister(int i7, String str, String str2);
 }

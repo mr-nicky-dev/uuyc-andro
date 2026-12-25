@@ -1,15 +1,18 @@
 package io.sentry.android.replay.capture;
 
+import B.AbstractC0080e;
 import B.C;
-import M3.J;
-import O9.s;
+import Bg.C0158l;
+import Bg.D;
+import M3.x;
+import Q9.s;
 import android.view.MotionEvent;
 import com.sensorsdata.analytics.android.sdk.data.adapter.DbParams;
-import io.sentry.C2125v1;
+import io.sentry.C2128v1;
 import io.sentry.U1;
 import io.sentry.Z;
 import io.sentry.android.core.A;
-import io.sentry.android.core.RunnableC2039u;
+import io.sentry.android.core.RunnableC2042u;
 import io.sentry.android.replay.t;
 import io.sentry.o2;
 import io.sentry.p2;
@@ -20,140 +23,140 @@ import java.util.concurrent.ConcurrentLinkedDeque;
 import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.atomic.AtomicReference;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class i extends f {
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public final o2 f38486r;
+    public final o2 f38778r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public final Z f38487s;
+    public final Z f38779s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public final io.sentry.transport.f f38488t;
+    public final io.sentry.transport.f f38780t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public final io.sentry.util.g f38489u;
+    public final io.sentry.util.g f38781u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public final ArrayList f38490v;
+    public final ArrayList f38782v;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public i(o2 o2Var, C2125v1 c2125v1, io.sentry.transport.d dVar, io.sentry.util.g gVar, ScheduledExecutorService scheduledExecutorService) {
-        super(o2Var, c2125v1, dVar, scheduledExecutorService);
-        Oe.k.e(o2Var, "options");
-        Oe.k.e(dVar, "dateProvider");
-        Oe.k.e(gVar, "random");
-        this.f38486r = o2Var;
-        this.f38487s = c2125v1;
-        this.f38488t = dVar;
-        this.f38489u = gVar;
-        this.f38490v = new ArrayList();
+    public i(o2 o2Var, C2128v1 c2128v1, io.sentry.transport.d dVar, io.sentry.util.g gVar, ScheduledExecutorService scheduledExecutorService) {
+        super(o2Var, c2128v1, dVar, scheduledExecutorService);
+        Qe.k.e(o2Var, "options");
+        Qe.k.e(dVar, "dateProvider");
+        Qe.k.e(gVar, "random");
+        this.f38778r = o2Var;
+        this.f38779s = c2128v1;
+        this.f38780t = dVar;
+        this.f38781u = gVar;
+        this.f38782v = new ArrayList();
     }
 
     @Override // io.sentry.android.replay.capture.f, io.sentry.android.replay.capture.o
     public final void a(MotionEvent motionEvent) {
         super.a(motionEvent);
-        long jA = this.f38488t.a() - this.f38486r.getSessionReplay().f39175g;
-        ConcurrentLinkedDeque concurrentLinkedDeque = this.f38476p;
-        Oe.k.e(concurrentLinkedDeque, DbParams.TABLE_EVENTS);
+        long jA = this.f38780t.a() - this.f38778r.getSessionReplay().f39464g;
+        ConcurrentLinkedDeque concurrentLinkedDeque = this.f38768p;
+        Qe.k.e(concurrentLinkedDeque, DbParams.TABLE_EVENTS);
         Iterator it = concurrentLinkedDeque.iterator();
-        Oe.k.d(it, "events.iterator()");
+        Qe.k.d(it, "events.iterator()");
         while (it.hasNext()) {
-            if (((io.sentry.rrweb.b) it.next()).f39123b < jA) {
+            if (((io.sentry.rrweb.b) it.next()).f39412b < jA) {
                 it.remove();
             }
         }
     }
 
     @Override // io.sentry.android.replay.capture.o
-    public final void b(boolean z, Q.d dVar) {
-        o2 o2Var = this.f38486r;
-        Double d9 = o2Var.getSessionReplay().f39170b;
-        io.sentry.util.g gVar = this.f38489u;
-        Oe.k.e(gVar, "<this>");
-        if (d9 == null || d9.doubleValue() < gVar.c()) {
-            o2Var.getLogger().l(U1.INFO, "Replay wasn't sampled by onErrorSampleRate, not capturing for event", new Object[0]);
-            return;
-        }
-        Z z2 = this.f38487s;
-        if (z2 != null) {
-            z2.u(new C(20, this));
-        }
-        if (!z) {
-            n("capture_replay", new J(11, this, dVar));
-        } else {
-            this.f38469g.set(true);
-            o2Var.getLogger().l(U1.DEBUG, "Not capturing replay for crashed event, will be captured on next launch", new Object[0]);
-        }
-    }
-
-    @Override // io.sentry.android.replay.capture.o
-    public final void c(t tVar) {
+    public final void b(t tVar) {
         n("configuration_changed", new h(this, 0));
-        Ve.e eVar = f.f38462q[0];
-        p239q5.d dVar = this.f38471i;
-        dVar.getClass();
-        Oe.k.e(eVar, "property");
-        Object andSet = ((AtomicReference) dVar.f43496b).getAndSet(tVar);
-        if (Oe.k.a(andSet, tVar)) {
+        Xe.e eVar = f.f38754q[0];
+        U3.m mVar = this.f38763i;
+        mVar.getClass();
+        Qe.k.e(eVar, "property");
+        Object andSet = ((AtomicReference) mVar.f13760b).getAndSet(tVar);
+        if (Qe.k.a(andSet, tVar)) {
             return;
         }
-        Kf.k kVar = new Kf.k(andSet, tVar, (f) dVar.f43498d, 6);
-        f fVar = (f) dVar.f43497c;
-        o2 o2Var = fVar.f38463a;
+        x xVar = new x(andSet, tVar, (f) mVar.f13762d, 6);
+        f fVar = (f) mVar.f13761c;
+        o2 o2Var = fVar.f38755a;
         if (o2Var.getThreadChecker().c()) {
-            D5.a.U(f.g(fVar), o2Var, "CaptureStrategy.runInBackground", new d(2, kVar));
+            Qf.d.C(f.g(fVar), o2Var, "CaptureStrategy.runInBackground", new d(2, xVar));
             return;
         }
         try {
-            kVar.invoke();
+            xVar.invoke();
         } catch (Throwable th) {
-            o2Var.getLogger().h(U1.ERROR, "Failed to execute task CaptureStrategy.runInBackground", th);
+            o2Var.getLogger().f(U1.ERROR, "Failed to execute task CaptureStrategy.runInBackground", th);
         }
     }
 
     @Override // io.sentry.android.replay.capture.o
-    public final void d(s sVar) {
-        D5.a.U(this.f38466d, this.f38486r, "BufferCaptureStrategy.add_frame", new A(this, sVar, this.f38488t.a()));
-    }
-
-    @Override // io.sentry.android.replay.capture.o
-    public final o e() {
-        boolean z = this.f38469g.get();
-        o2 o2Var = this.f38486r;
+    public final o c() {
+        boolean z = this.f38761g.get();
+        o2 o2Var = this.f38778r;
         if (z) {
-            o2Var.getLogger().l(U1.DEBUG, "Not converting to session mode, because the process is about to terminate", new Object[0]);
+            o2Var.getLogger().k(U1.DEBUG, "Not converting to session mode, because the process is about to terminate", new Object[0]);
             return this;
         }
-        r rVar = new r(o2Var, this.f38487s, this.f38488t, this.f38466d);
-        rVar.f(j(), i(), p2.BUFFER);
+        r rVar = new r(o2Var, this.f38779s, this.f38780t, this.f38758d);
+        rVar.d(j(), i(), p2.BUFFER);
         return rVar;
     }
 
-    public final void n(String str, Ne.d dVar) {
-        Date dateO;
-        ArrayList arrayList;
-        t tVarK = k();
-        o2 o2Var = this.f38486r;
-        if (tVarK == null) {
-            o2Var.getLogger().l(U1.DEBUG, "Recorder config is not set, not creating segment for task: ".concat(str), new Object[0]);
+    @Override // io.sentry.android.replay.capture.o
+    public final void e(boolean z, D d9) {
+        o2 o2Var = this.f38778r;
+        Double d10 = o2Var.getSessionReplay().f39459b;
+        io.sentry.util.g gVar = this.f38781u;
+        Qe.k.e(gVar, "<this>");
+        if (d10 == null || d10.doubleValue() < gVar.c()) {
+            o2Var.getLogger().k(U1.INFO, "Replay wasn't sampled by onErrorSampleRate, not capturing for event", new Object[0]);
             return;
         }
-        long j = o2Var.getSessionReplay().f39175g;
-        long jA = this.f38488t.a();
-        io.sentry.android.replay.h hVar = this.f38470h;
-        if (hVar == null || (arrayList = hVar.f38530h) == null || !(!arrayList.isEmpty())) {
-            dateO = p179m5.d.o(jA - j);
-        } else {
-            io.sentry.android.replay.h hVar2 = this.f38470h;
-            Oe.k.b(hVar2);
-            dateO = p179m5.d.o(((io.sentry.android.replay.i) p370ze.l.o0(hVar2.f38530h)).f38533b);
+        Z z2 = this.f38779s;
+        if (z2 != null) {
+            z2.u(new C(19, this));
         }
-        Date date = dateO;
-        Oe.k.d(date, "if (cache?.frames?.isNot…orReplayDuration)\n      }");
-        D5.a.U(this.f38466d, o2Var, "BufferCaptureStrategy.".concat(str), new g(this, jA - date.getTime(), date, i(), tVarK, dVar));
+        if (!z) {
+            n("capture_replay", new C0158l(13, this, d9));
+        } else {
+            this.f38761g.set(true);
+            o2Var.getLogger().k(U1.DEBUG, "Not capturing replay for crashed event, will be captured on next launch", new Object[0]);
+        }
+    }
+
+    @Override // io.sentry.android.replay.capture.o
+    public final void f(s sVar) {
+        Qf.d.C(this.f38758d, this.f38778r, "BufferCaptureStrategy.add_frame", new A(this, sVar, this.f38780t.a()));
+    }
+
+    public final void n(String str, Pe.d dVar) {
+        Date dateK;
+        ArrayList arrayList;
+        t tVarK = k();
+        o2 o2Var = this.f38778r;
+        if (tVarK == null) {
+            o2Var.getLogger().k(U1.DEBUG, "Recorder config is not set, not creating segment for task: ".concat(str), new Object[0]);
+            return;
+        }
+        long j = o2Var.getSessionReplay().f39464g;
+        long jA = this.f38780t.a();
+        io.sentry.android.replay.h hVar = this.f38762h;
+        if (hVar == null || (arrayList = hVar.f38822h) == null || !(!arrayList.isEmpty())) {
+            dateK = AbstractC0080e.K(jA - j);
+        } else {
+            io.sentry.android.replay.h hVar2 = this.f38762h;
+            Qe.k.b(hVar2);
+            dateK = AbstractC0080e.K(((io.sentry.android.replay.i) Be.m.x0(hVar2.f38822h)).f38825b);
+        }
+        Date date = dateK;
+        Qe.k.d(date, "if (cache?.frames?.isNot…orReplayDuration)\n      }");
+        Qf.d.C(this.f38758d, o2Var, "BufferCaptureStrategy.".concat(str), new g(this, jA - date.getTime(), date, i(), tVarK, dVar));
     }
 
     @Override // io.sentry.android.replay.capture.o
@@ -163,8 +166,8 @@ public final class i extends f {
 
     @Override // io.sentry.android.replay.capture.f, io.sentry.android.replay.capture.o
     public final void stop() {
-        io.sentry.android.replay.h hVar = this.f38470h;
-        D5.a.U(this.f38466d, this.f38486r, "BufferCaptureStrategy.stop", new RunnableC2039u(7, hVar != null ? hVar.e() : null, this));
+        io.sentry.android.replay.h hVar = this.f38762h;
+        Qf.d.C(this.f38758d, this.f38778r, "BufferCaptureStrategy.stop", new RunnableC2042u(7, hVar != null ? hVar.e() : null, this));
         super.stop();
     }
 }

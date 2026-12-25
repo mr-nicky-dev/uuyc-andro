@@ -3,45 +3,45 @@ package com.huawei.hms.hatool;
 import A0.AbstractC0055b;
 import android.util.Log;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class m0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private boolean f26070a = false;
+    private boolean f25302a = false;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private int f26071b = 4;
+    private int f25303b = 4;
 
     private static String a() {
         return "FormalHASDK_2.2.0.314" + p.a();
     }
 
-    public void b(int i10, String str, String str2) {
-        a(i10, "FormalHASDK", AbstractC0055b.w(str, "=> ", str2));
+    public void b(int i7, String str, String str2) {
+        a(i7, "FormalHASDK", AbstractC0055b.w(str, "=> ", str2));
     }
 
-    public void a(int i10) {
+    public void a(int i7) {
         Log.i("FormalHASDK", System.lineSeparator() + "======================================= " + System.lineSeparator() + a() + "" + System.lineSeparator() + "=======================================");
-        this.f26071b = i10;
-        this.f26070a = true;
+        this.f25303b = i7;
+        this.f25302a = true;
     }
 
-    public void a(int i10, String str, String str2) {
-        if (i10 == 3) {
+    public void a(int i7, String str, String str2) {
+        if (i7 == 3) {
             Log.d(str, str2);
             return;
         }
-        if (i10 == 5) {
+        if (i7 == 5) {
             Log.w(str, str2);
-        } else if (i10 != 6) {
+        } else if (i7 != 6) {
             Log.i(str, str2);
         } else {
             Log.e(str, str2);
         }
     }
 
-    public boolean b(int i10) {
-        return this.f26070a && i10 >= this.f26071b;
+    public boolean b(int i7) {
+        return this.f25302a && i7 >= this.f25303b;
     }
 }

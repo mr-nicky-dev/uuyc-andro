@@ -1,234 +1,180 @@
 package B1;
 
-import Aa.C0068i;
-import B9.J1;
-import H9.C0;
-import H9.C0510b;
-import H9.C0519g;
-import H9.C0520h;
-import H9.C0531t;
-import H9.E0;
-import H9.j0;
-import H9.n0;
-import H9.q0;
-import S8.C0766g;
-import android.view.MotionEvent;
-import androidx.camera.view.PreviewView;
-import com.meizu.cloud.pushsdk.notification.model.AdvanceSetting;
-import com.remote.app.ui.fragment.screen.ScreenDrawFragment;
-import com.remote.app.ui.fragment.screen.ScreenGestureFragment;
-import com.remote.app.ui.fragment.screen.ScreenHintFragment;
-import com.remote.scan.ui.ScanCodeActivity;
-import java.util.Iterator;
-import java.util.List;
-import java.util.Locale;
-import java.util.Map;
-import p001a0.C1030l;
+import A0.AbstractC0055b;
+import Z.AbstractC0945a;
+import Z0.AbstractC0983n;
+import com.tencent.mm.opensdk.modelmsg.WXMediaMessage;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class O implements Ne.d {
+public final class O implements InterfaceC0102b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f2067a;
+    public final M1.o f2113a;
 
-    public /* synthetic */ O(int i10) {
-        this.f2067a = i10;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final long f2114b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final F1.t f2115c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final F1.p f2116d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final F1.q f2117e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final F1.j f2118f;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public final String f2119g;
+
+    /* JADX INFO: renamed from: h, reason: collision with root package name */
+    public final long f2120h;
+
+    /* JADX INFO: renamed from: i, reason: collision with root package name */
+    public final M1.a f2121i;
+    public final M1.p j;
+    public final I1.b k;
+
+    /* JADX INFO: renamed from: l, reason: collision with root package name */
+    public final long f2122l;
+
+    /* JADX INFO: renamed from: m, reason: collision with root package name */
+    public final M1.l f2123m;
+
+    /* JADX INFO: renamed from: n, reason: collision with root package name */
+    public final Z0.L f2124n;
+
+    /* JADX INFO: renamed from: o, reason: collision with root package name */
+    public final p018b1.c f2125o;
+
+    public O(long j, long j10, F1.t tVar, F1.p pVar, F1.q qVar, F1.j jVar, String str, long j11, M1.a aVar, M1.p pVar2, I1.b bVar, long j12, M1.l lVar, Z0.L l10) {
+        this(j != 16 ? new M1.c(j) : M1.n.f9312a, j10, tVar, pVar, qVar, jVar, str, j11, aVar, pVar2, bVar, j12, lVar, l10, (p018b1.c) null);
     }
 
-    @Override // Ne.d
-    public final Object e(Object obj) {
-        int i10 = this.f2067a;
-        p046cf.h hVar = p046cf.h.f22640b;
-        p357ye.A a10 = p357ye.A.f48718a;
-        switch (i10) {
-            case 0:
-                Oe.k.c(obj, "null cannot be cast to non-null type kotlin.Int");
-                return new M1.e(((Integer) obj).intValue());
-            case 1:
-                Oe.k.c(obj, "null cannot be cast to non-null type kotlin.collections.List<kotlin.Any>");
-                List list = (List) obj;
-                Object obj2 = list.get(0);
-                M1.r rVar = obj2 != null ? (M1.r) obj2 : null;
-                Oe.k.b(rVar);
-                int i11 = rVar.f9062a;
-                Object obj3 = list.get(1);
-                Boolean bool = obj3 != null ? (Boolean) obj3 : null;
-                Oe.k.b(bool);
-                return new M1.s(i11, bool.booleanValue());
-            case 2:
-                List list2 = (List) obj;
-                Oe.k.e(list2, AdvanceSetting.NETWORK_TYPE);
-                Je.b<p198nb.d> bVarI0 = p370ze.l.i0(list2);
-                Oe.k.e(hVar, "<this>");
-                p046cf.e eVarF = hVar.f();
-                for (p198nb.d dVar : bVarI0) {
-                    Oe.k.e(dVar, "key");
-                    String str = dVar.f42326b;
-                    eVarF.add(new J1(dVar, (Oe.k.a(str, "Space") || Oe.k.a(str, "Enter")) ? 1.5639516f : 1.0f));
-                }
-                return eVarF.f();
-            case 3:
-                List list3 = (List) obj;
-                Oe.k.e(list3, AdvanceSetting.NETWORK_TYPE);
-                Je.b bVarI1 = p370ze.l.i0(list3);
-                Oe.k.e(hVar, "<this>");
-                p046cf.e eVarF2 = hVar.f();
-                Iterator it = bVarI1.iterator();
-                while (it.hasNext()) {
-                    eVarF2.add(new J1((p198nb.d) it.next(), 1.0f));
-                }
-                return eVarF2.f();
-            case 4:
-                p198nb.d dVar2 = (p198nb.d) obj;
-                Oe.k.e(dVar2, AdvanceSetting.NETWORK_TYPE);
-                return dVar2.f42328d;
-            case 5:
-                MotionEvent motionEvent = (MotionEvent) obj;
-                Ve.e[] eVarArr = ScreenDrawFragment.f29224n;
-                Oe.k.e(motionEvent, "event");
-                p099gc.a.f36689a.d(new C0766g(motionEvent));
-                return a10;
-            case 6:
-                Tc.b bVar = (Tc.b) obj;
-                Ve.e[] eVarArr2 = ScreenGestureFragment.f29230u;
-                if (bVar != null) {
-                    p099gc.a.f36689a.d(bVar);
-                }
-                return a10;
-            case 7:
-                H9.Q q2 = (H9.Q) obj;
-                Ve.e[] eVarArr3 = ScreenHintFragment.f29246x;
-                Oe.k.e(q2, AdvanceSetting.NETWORK_TYPE);
-                q2.h();
-                return a10;
-            case 8:
-                j0 j0Var = (j0) obj;
-                Ve.e[] eVarArr4 = ScreenHintFragment.f29246x;
-                Oe.k.e(j0Var, AdvanceSetting.NETWORK_TYPE);
-                j0Var.h();
-                return a10;
-            case 9:
-                H9.U u10 = (H9.U) obj;
-                Ve.e[] eVarArr5 = ScreenHintFragment.f29246x;
-                Oe.k.e(u10, AdvanceSetting.NETWORK_TYPE);
-                u10.h();
-                return a10;
-            case 10:
-                C0520h c0520h = (C0520h) obj;
-                Ve.e[] eVarArr6 = ScreenHintFragment.f29246x;
-                Oe.k.e(c0520h, AdvanceSetting.NETWORK_TYPE);
-                c0520h.h();
-                return a10;
-            case 11:
-                H9.T t10 = (H9.T) obj;
-                Ve.e[] eVarArr7 = ScreenHintFragment.f29246x;
-                Oe.k.e(t10, AdvanceSetting.NETWORK_TYPE);
-                t10.h();
-                return a10;
-            case 12:
-                n0 n0Var = (n0) obj;
-                Ve.e[] eVarArr8 = ScreenHintFragment.f29246x;
-                Oe.k.e(n0Var, AdvanceSetting.NETWORK_TYPE);
-                n0Var.h();
-                return a10;
-            case 13:
-                E0 e5 = (E0) obj;
-                Ve.e[] eVarArr9 = ScreenHintFragment.f29246x;
-                Oe.k.e(e5, AdvanceSetting.NETWORK_TYPE);
-                e5.h();
-                return a10;
-            case 14:
-                C0519g c0519g = (C0519g) obj;
-                Ve.e[] eVarArr10 = ScreenHintFragment.f29246x;
-                Oe.k.e(c0519g, AdvanceSetting.NETWORK_TYPE);
-                c0519g.h();
-                return a10;
-            case 15:
-                B9.I i12 = (B9.I) obj;
-                Ve.e[] eVarArr11 = ScreenHintFragment.f29246x;
-                Oe.k.e(i12, AdvanceSetting.NETWORK_TYPE);
-                i12.h();
-                return a10;
-            case 16:
-                H9.J j = (H9.J) obj;
-                Ve.e[] eVarArr12 = ScreenHintFragment.f29246x;
-                Oe.k.e(j, AdvanceSetting.NETWORK_TYPE);
-                j.h();
-                return a10;
-            case 17:
-                C0510b c0510b = (C0510b) obj;
-                Ve.e[] eVarArr13 = ScreenHintFragment.f29246x;
-                Oe.k.e(c0510b, AdvanceSetting.NETWORK_TYPE);
-                c0510b.h();
-                return a10;
-            case 18:
-                C0531t c0531t = (C0531t) obj;
-                Ve.e[] eVarArr14 = ScreenHintFragment.f29246x;
-                Oe.k.e(c0531t, AdvanceSetting.NETWORK_TYPE);
-                c0531t.h();
-                return a10;
-            case 19:
-                q0 q0Var = (q0) obj;
-                Ve.e[] eVarArr15 = ScreenHintFragment.f29246x;
-                Oe.k.e(q0Var, AdvanceSetting.NETWORK_TYPE);
-                q0Var.h();
-                return a10;
-            case 20:
-                C0 c10 = (C0) obj;
-                Ve.e[] eVarArr16 = ScreenHintFragment.f29246x;
-                Oe.k.e(c10, AdvanceSetting.NETWORK_TYPE);
-                c10.h();
-                return a10;
-            case 21:
-                Uc.c cVar = (Uc.c) obj;
-                Oe.k.e(cVar, AdvanceSetting.NETWORK_TYPE);
-                return cVar.f13599a;
-            case 22:
-                Oe.k.e((Uc.c) obj, AdvanceSetting.NETWORK_TYPE);
-                return 1;
-            case 23:
-                int iByteValue = ((Byte) obj).byteValue() & 255;
-                p179m5.b.m(16);
-                String string = Integer.toString(iByteValue, 16);
-                Oe.k.d(string, "toString(...)");
-                String upperCase = Xe.o.z0(string, 2, '0').toUpperCase(Locale.ROOT);
-                Oe.k.d(upperCase, "toUpperCase(...)");
-                return upperCase;
-            case 24:
-                return String.valueOf(((Byte) obj).byteValue() & 255);
-            case 25:
-                Oe.k.e((PreviewView) obj, AdvanceSetting.NETWORK_TYPE);
-                return a10;
-            case 26:
-                PreviewView previewView = (PreviewView) obj;
-                int i13 = ScanCodeActivity.f29758T;
-                Oe.k.e(previewView, "$this$CameraPreviewState");
-                previewView.setScaleType(R.h.FILL_CENTER);
-                return a10;
-            case 27:
-                p358yf.a aVar = (p358yf.a) obj;
-                Oe.k.e(aVar, "$this$buildSerialDescriptor");
-                aVar.a("JsonPrimitive", new Bf.p(new C0068i(21)));
-                aVar.a("JsonNull", new Bf.p(new C0068i(22)));
-                aVar.a("JsonLiteral", new Bf.p(new C0068i(23)));
-                aVar.a("JsonObject", new Bf.p(new C0068i(24)));
-                aVar.a("JsonArray", new Bf.p(new C0068i(25)));
-                return a10;
-            case 28:
-                Map.Entry entry = (Map.Entry) obj;
-                Oe.k.e(entry, "<destruct>");
-                String str2 = (String) entry.getKey();
-                Bf.m mVar = (Bf.m) entry.getValue();
-                StringBuilder sb2 = new StringBuilder();
-                Cf.K.a(sb2, str2);
-                sb2.append(':');
-                sb2.append(mVar);
-                return sb2.toString();
-            default:
-                Y0.b bVar2 = (Y0.b) obj;
-                long j10 = bVar2.f15891a;
-                return (9223372034707292159L & j10) != 9205357640488583168L ? new C1030l(Float.intBitsToFloat((int) (j10 >> 32)), Float.intBitsToFloat((int) (bVar2.f15891a & 4294967295L))) : C0.Q.f3150a;
+    public final boolean a(O o5) {
+        if (this == o5) {
+            return true;
         }
+        return N1.o.a(this.f2114b, o5.f2114b) && Qe.k.a(this.f2115c, o5.f2115c) && Qe.k.a(this.f2116d, o5.f2116d) && Qe.k.a(this.f2117e, o5.f2117e) && Qe.k.a(this.f2118f, o5.f2118f) && Qe.k.a(this.f2119g, o5.f2119g) && N1.o.a(this.f2120h, o5.f2120h) && Qe.k.a(this.f2121i, o5.f2121i) && Qe.k.a(this.j, o5.j) && Qe.k.a(this.k, o5.k) && Z0.r.c(this.f2122l, o5.f2122l);
+    }
+
+    public final boolean b(O o5) {
+        return Qe.k.a(this.f2113a, o5.f2113a) && Qe.k.a(this.f2123m, o5.f2123m) && Qe.k.a(this.f2124n, o5.f2124n) && Qe.k.a(this.f2125o, o5.f2125o);
+    }
+
+    public final O c(O o5) {
+        if (o5 == null) {
+            return this;
+        }
+        M1.o oVar = o5.f2113a;
+        return P.a(this, oVar.b(), oVar.c(), oVar.a(), o5.f2114b, o5.f2115c, o5.f2116d, o5.f2117e, o5.f2118f, o5.f2119g, o5.f2120h, o5.f2121i, o5.j, o5.k, o5.f2122l, o5.f2123m, o5.f2124n, o5.f2125o);
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof O)) {
+            return false;
+        }
+        O o5 = (O) obj;
+        return a(o5) && b(o5);
+    }
+
+    public final int hashCode() {
+        M1.o oVar = this.f2113a;
+        long jB = oVar.b();
+        int i7 = Z0.r.f16515h;
+        int iHashCode = Long.hashCode(jB) * 31;
+        AbstractC0983n abstractC0983nC = oVar.c();
+        int iHashCode2 = (Float.hashCode(oVar.a()) + ((iHashCode + (abstractC0983nC != null ? abstractC0983nC.hashCode() : 0)) * 31)) * 31;
+        N1.p[] pVarArr = N1.o.f9966b;
+        int iC = AbstractC0055b.c(iHashCode2, 31, this.f2114b);
+        F1.t tVar = this.f2115c;
+        int i10 = (iC + (tVar != null ? tVar.f6405a : 0)) * 31;
+        F1.p pVar = this.f2116d;
+        int iHashCode3 = (i10 + (pVar != null ? Integer.hashCode(pVar.f6394a) : 0)) * 31;
+        F1.q qVar = this.f2117e;
+        int iHashCode4 = (iHashCode3 + (qVar != null ? Integer.hashCode(qVar.f6395a) : 0)) * 31;
+        F1.j jVar = this.f2118f;
+        int iHashCode5 = (iHashCode4 + (jVar != null ? jVar.hashCode() : 0)) * 31;
+        String str = this.f2119g;
+        int iC2 = AbstractC0055b.c((iHashCode5 + (str != null ? str.hashCode() : 0)) * 31, 31, this.f2120h);
+        M1.a aVar = this.f2121i;
+        int iHashCode6 = (iC2 + (aVar != null ? Float.hashCode(aVar.f9288a) : 0)) * 31;
+        M1.p pVar2 = this.j;
+        int iHashCode7 = (iHashCode6 + (pVar2 != null ? pVar2.hashCode() : 0)) * 31;
+        I1.b bVar = this.k;
+        int iC3 = AbstractC0055b.c((iHashCode7 + (bVar != null ? bVar.f7643a.hashCode() : 0)) * 31, 31, this.f2122l);
+        M1.l lVar = this.f2123m;
+        int i11 = (iC3 + (lVar != null ? lVar.f9310a : 0)) * 31;
+        Z0.L l10 = this.f2124n;
+        int iHashCode8 = (i11 + (l10 != null ? l10.hashCode() : 0)) * 961;
+        p018b1.c cVar = this.f2125o;
+        return iHashCode8 + (cVar != null ? cVar.hashCode() : 0);
+    }
+
+    public final String toString() {
+        StringBuilder sb2 = new StringBuilder("SpanStyle(color=");
+        M1.o oVar = this.f2113a;
+        sb2.append((Object) Z0.r.i(oVar.b()));
+        sb2.append(", brush=");
+        sb2.append(oVar.c());
+        sb2.append(", alpha=");
+        sb2.append(oVar.a());
+        sb2.append(", fontSize=");
+        sb2.append((Object) N1.o.e(this.f2114b));
+        sb2.append(", fontWeight=");
+        sb2.append(this.f2115c);
+        sb2.append(", fontStyle=");
+        sb2.append(this.f2116d);
+        sb2.append(", fontSynthesis=");
+        sb2.append(this.f2117e);
+        sb2.append(", fontFamily=");
+        sb2.append(this.f2118f);
+        sb2.append(", fontFeatureSettings=");
+        sb2.append(this.f2119g);
+        sb2.append(", letterSpacing=");
+        sb2.append((Object) N1.o.e(this.f2120h));
+        sb2.append(", baselineShift=");
+        sb2.append(this.f2121i);
+        sb2.append(", textGeometricTransform=");
+        sb2.append(this.j);
+        sb2.append(", localeList=");
+        sb2.append(this.k);
+        sb2.append(", background=");
+        AbstractC0945a.t(this.f2122l, ", textDecoration=", sb2);
+        sb2.append(this.f2123m);
+        sb2.append(", shadow=");
+        sb2.append(this.f2124n);
+        sb2.append(", platformStyle=null, drawStyle=");
+        sb2.append(this.f2125o);
+        sb2.append(')');
+        return sb2.toString();
+    }
+
+    public O(M1.o oVar, long j, F1.t tVar, F1.p pVar, F1.q qVar, F1.j jVar, String str, long j10, M1.a aVar, M1.p pVar2, I1.b bVar, long j11, M1.l lVar, Z0.L l10, p018b1.c cVar) {
+        this.f2113a = oVar;
+        this.f2114b = j;
+        this.f2115c = tVar;
+        this.f2116d = pVar;
+        this.f2117e = qVar;
+        this.f2118f = jVar;
+        this.f2119g = str;
+        this.f2120h = j10;
+        this.f2121i = aVar;
+        this.j = pVar2;
+        this.k = bVar;
+        this.f2122l = j11;
+        this.f2123m = lVar;
+        this.f2124n = l10;
+        this.f2125o = cVar;
+    }
+
+    public O(long j, long j10, F1.t tVar, F1.p pVar, F1.q qVar, F1.j jVar, String str, long j11, M1.a aVar, M1.p pVar2, I1.b bVar, long j12, M1.l lVar, Z0.L l10, int i7) {
+        this((i7 & 1) != 0 ? Z0.r.f16514g : j, (i7 & 2) != 0 ? N1.o.f9967c : j10, (i7 & 4) != 0 ? null : tVar, (i7 & 8) != 0 ? null : pVar, (i7 & 16) != 0 ? null : qVar, (i7 & 32) != 0 ? null : jVar, (i7 & 64) != 0 ? null : str, (i7 & 128) != 0 ? N1.o.f9967c : j11, (i7 & 256) != 0 ? null : aVar, (i7 & WXMediaMessage.TITLE_LENGTH_LIMIT) != 0 ? null : pVar2, (i7 & 1024) != 0 ? null : bVar, (i7 & 2048) != 0 ? Z0.r.f16514g : j12, (i7 & 4096) != 0 ? null : lVar, (i7 & 8192) != 0 ? null : l10);
     }
 }

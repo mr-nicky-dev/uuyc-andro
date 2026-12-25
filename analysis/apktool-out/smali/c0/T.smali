@@ -1,9 +1,9 @@
 .class public final synthetic Lc0/T;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements LPe/a;
 
 
 # instance fields
@@ -80,7 +80,7 @@
 
     .line 21
     .line 22
-    invoke-interface {v0, v1, v2}, Lo1/y;->Q(J)J
+    invoke-interface {v0, v1, v2}, Lo1/y;->R(J)J
 
     .line 23
     .line 24
@@ -143,7 +143,7 @@
     .line 51
     .line 52
     .line 53
-    sget-object v0, Lye/A;->a:Lye/A;
+    sget-object v0, LAe/C;->a:LAe/C;
 
     .line 54
     .line 55

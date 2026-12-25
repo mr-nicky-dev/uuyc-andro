@@ -1,21 +1,19 @@
 package G2;
 
-import A0.C;
-import U3.m;
 import X.U;
 import android.os.SystemClock;
 import android.view.Choreographer;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a implements Choreographer.FrameCallback {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ m f6288a;
+    public final /* synthetic */ p253r8.c f6887a;
 
-    public a(m mVar) {
-        this.f6288a = mVar;
+    public a(p253r8.c cVar) {
+        this.f6887a = cVar;
     }
 
     /* JADX WARN: Code duplicated, block: B:16:0x0043  */
@@ -26,27 +24,27 @@ public final class a implements Choreographer.FrameCallback {
     public final void doFrame(long j) {
         long j10;
         boolean zD;
-        b bVar = (b) ((C) this.f6288a.f13272b).f1061b;
+        b bVar = (b) ((j8.c) this.f6887a.f44865b).f39801b;
         long jUptimeMillis = SystemClock.uptimeMillis();
-        ArrayList arrayList = bVar.f6291b;
+        ArrayList arrayList = bVar.f6890b;
         long jUptimeMillis2 = SystemClock.uptimeMillis();
-        for (int i10 = 0; i10 < arrayList.size(); i10++) {
-            f fVar = (f) arrayList.get(i10);
+        for (int i7 = 0; i7 < arrayList.size(); i7++) {
+            f fVar = (f) arrayList.get(i7);
             if (fVar != null) {
-                U u10 = bVar.f6290a;
+                U u10 = bVar.f6889a;
                 Long l10 = (Long) u10.get(fVar);
                 if (l10 == null) {
-                    j10 = fVar.f6312h;
+                    j10 = fVar.f6911h;
                     if (j10 == 0) {
-                        fVar.f6312h = jUptimeMillis;
-                        fVar.b(fVar.f6306b);
+                        fVar.f6911h = jUptimeMillis;
+                        fVar.b(fVar.f6905b);
                     } else {
-                        fVar.f6312h = jUptimeMillis;
+                        fVar.f6911h = jUptimeMillis;
                         zD = fVar.d(jUptimeMillis - j10);
-                        float fMin = Math.min(fVar.f6306b, fVar.f6310f);
-                        fVar.f6306b = fMin;
-                        float fMax = Math.max(fMin, fVar.f6311g);
-                        fVar.f6306b = fMax;
+                        float fMin = Math.min(fVar.f6905b, fVar.f6909f);
+                        fVar.f6905b = fMin;
+                        float fMax = Math.max(fMin, fVar.f6910g);
+                        fVar.f6905b = fMax;
                         fVar.b(fMax);
                         if (zD) {
                             fVar.a(false);
@@ -54,17 +52,17 @@ public final class a implements Choreographer.FrameCallback {
                     }
                 } else if (l10.longValue() < jUptimeMillis2) {
                     u10.remove(fVar);
-                    j10 = fVar.f6312h;
+                    j10 = fVar.f6911h;
                     if (j10 == 0) {
-                        fVar.f6312h = jUptimeMillis;
-                        fVar.b(fVar.f6306b);
+                        fVar.f6911h = jUptimeMillis;
+                        fVar.b(fVar.f6905b);
                     } else {
-                        fVar.f6312h = jUptimeMillis;
+                        fVar.f6911h = jUptimeMillis;
                         zD = fVar.d(jUptimeMillis - j10);
-                        float fMin2 = Math.min(fVar.f6306b, fVar.f6310f);
-                        fVar.f6306b = fMin2;
-                        float fMax2 = Math.max(fMin2, fVar.f6311g);
-                        fVar.f6306b = fMax2;
+                        float fMin2 = Math.min(fVar.f6905b, fVar.f6909f);
+                        fVar.f6905b = fMin2;
+                        float fMax2 = Math.max(fMin2, fVar.f6910g);
+                        fVar.f6905b = fMax2;
                         fVar.b(fMax2);
                         if (zD) {
                             fVar.a(false);
@@ -73,20 +71,20 @@ public final class a implements Choreographer.FrameCallback {
                 }
             }
         }
-        if (bVar.f6294e) {
+        if (bVar.f6893e) {
             for (int size = arrayList.size() - 1; size >= 0; size--) {
                 if (arrayList.get(size) == null) {
                     arrayList.remove(size);
                 }
             }
-            bVar.f6294e = false;
+            bVar.f6893e = false;
         }
         if (arrayList.size() > 0) {
-            if (bVar.f6293d == null) {
-                bVar.f6293d = new m(bVar.f6292c);
+            if (bVar.f6892d == null) {
+                bVar.f6892d = new p253r8.c(bVar.f6891c);
             }
-            m mVar = bVar.f6293d;
-            ((Choreographer) mVar.f13273c).postFrameCallback((a) mVar.f13274d);
+            p253r8.c cVar = bVar.f6892d;
+            ((Choreographer) cVar.f44866c).postFrameCallback((a) cVar.f44867d);
         }
     }
 }

@@ -1,15 +1,15 @@
 package com.remote.streamer;
 
 import A0.AbstractC0055b;
-import Af.T;
-import Af.e0;
-import Oe.f;
-import p286u.AbstractC2594p;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.T;
+import Cf.e0;
+import Qe.f;
+import p287u.AbstractC2552p;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class ScreenResolution {
@@ -20,7 +20,7 @@ public final class ScreenResolution {
     private final int top;
     private final int width;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -34,34 +34,34 @@ public final class ScreenResolution {
         }
     }
 
-    public ScreenResolution(int i10, int i11, int i12, int i13) {
-        this.left = i10;
-        this.top = i11;
-        this.width = i12;
-        this.height = i13;
+    public ScreenResolution(int i7, int i10, int i11, int i12) {
+        this.left = i7;
+        this.top = i10;
+        this.width = i11;
+        this.height = i12;
     }
 
-    public static /* synthetic */ ScreenResolution copy$default(ScreenResolution screenResolution, int i10, int i11, int i12, int i13, int i14, Object obj) {
-        if ((i14 & 1) != 0) {
-            i10 = screenResolution.left;
+    public static /* synthetic */ ScreenResolution copy$default(ScreenResolution screenResolution, int i7, int i10, int i11, int i12, int i13, Object obj) {
+        if ((i13 & 1) != 0) {
+            i7 = screenResolution.left;
         }
-        if ((i14 & 2) != 0) {
-            i11 = screenResolution.top;
+        if ((i13 & 2) != 0) {
+            i10 = screenResolution.top;
         }
-        if ((i14 & 4) != 0) {
-            i12 = screenResolution.width;
+        if ((i13 & 4) != 0) {
+            i11 = screenResolution.width;
         }
-        if ((i14 & 8) != 0) {
-            i13 = screenResolution.height;
+        if ((i13 & 8) != 0) {
+            i12 = screenResolution.height;
         }
-        return screenResolution.copy(i10, i11, i12, i13);
+        return screenResolution.copy(i7, i10, i11, i12);
     }
 
-    public static final /* synthetic */ void write$Self$plugin_streamer_phoneProductionRelease(ScreenResolution screenResolution, p371zf.b bVar, g gVar) {
-        bVar.w(0, screenResolution.left, gVar);
-        bVar.w(1, screenResolution.top, gVar);
-        bVar.w(2, screenResolution.width, gVar);
-        bVar.w(3, screenResolution.height, gVar);
+    public static final /* synthetic */ void write$Self$plugin_streamer_phoneProductionRelease(ScreenResolution screenResolution, Bf.b bVar, g gVar) {
+        bVar.C(0, screenResolution.left, gVar);
+        bVar.C(1, screenResolution.top, gVar);
+        bVar.C(2, screenResolution.width, gVar);
+        bVar.C(3, screenResolution.height, gVar);
     }
 
     public final int component1() {
@@ -80,8 +80,8 @@ public final class ScreenResolution {
         return this.height;
     }
 
-    public final ScreenResolution copy(int i10, int i11, int i12, int i13) {
-        return new ScreenResolution(i10, i11, i12, i13);
+    public final ScreenResolution copy(int i7, int i10, int i11, int i12) {
+        return new ScreenResolution(i7, i10, i11, i12);
     }
 
     public boolean equals(Object obj) {
@@ -116,27 +116,27 @@ public final class ScreenResolution {
     }
 
     public String toString() {
-        int i10 = this.left;
-        int i11 = this.top;
-        int i12 = this.width;
-        int i13 = this.height;
-        StringBuilder sbH = AbstractC2594p.h(i10, i11, "ScreenResolution(left=", ", top=", ", width=");
-        sbH.append(i12);
+        int i7 = this.left;
+        int i10 = this.top;
+        int i11 = this.width;
+        int i12 = this.height;
+        StringBuilder sbH = AbstractC2552p.h(i7, i10, "ScreenResolution(left=", ", top=", ", width=");
+        sbH.append(i11);
         sbH.append(", height=");
-        sbH.append(i13);
+        sbH.append(i12);
         sbH.append(")");
         return sbH.toString();
     }
 
-    public /* synthetic */ ScreenResolution(int i10, int i11, int i12, int i13, int i14, e0 e0Var) {
-        if (15 != (i10 & 15)) {
-            T.g(i10, 15, ScreenResolution$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ ScreenResolution(int i7, int i10, int i11, int i12, int i13, e0 e0Var) {
+        if (15 != (i7 & 15)) {
+            T.g(i7, 15, ScreenResolution$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
-        this.left = i11;
-        this.top = i12;
-        this.width = i13;
-        this.height = i14;
+        this.left = i10;
+        this.top = i11;
+        this.width = i12;
+        this.height = i13;
     }
 
     public static /* synthetic */ void getHeight$annotations() {

@@ -1,15 +1,15 @@
 package com.remote.streamer.push;
 
-import Af.T;
-import Af.e0;
-import Oe.f;
-import Oe.k;
-import p286u.AbstractC2594p;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.T;
+import Cf.e0;
+import Qe.f;
+import Qe.k;
+import p287u.AbstractC2552p;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class CloudPcHangUpInfoChanged extends PushMsg {
@@ -17,7 +17,7 @@ public final class CloudPcHangUpInfoChanged extends PushMsg {
     public static final Companion Companion = new Companion(null);
     private final Data data;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -31,7 +31,7 @@ public final class CloudPcHangUpInfoChanged extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class Data {
         public static final int $stable = 0;
@@ -39,7 +39,7 @@ public final class CloudPcHangUpInfoChanged extends PushMsg {
         private final String deviceId;
         private final String mode;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -53,28 +53,28 @@ public final class CloudPcHangUpInfoChanged extends PushMsg {
             }
         }
 
-        public /* synthetic */ Data(int i10, String str, String str2, e0 e0Var) {
-            if (3 != (i10 & 3)) {
-                T.g(i10, 3, CloudPcHangUpInfoChanged$Data$$serializer.INSTANCE.getDescriptor());
+        public /* synthetic */ Data(int i7, String str, String str2, e0 e0Var) {
+            if (3 != (i7 & 3)) {
+                T.g(i7, 3, CloudPcHangUpInfoChanged$Data$$serializer.INSTANCE.getDescriptor());
                 throw null;
             }
             this.deviceId = str;
             this.mode = str2;
         }
 
-        public static /* synthetic */ Data copy$default(Data data, String str, String str2, int i10, Object obj) {
-            if ((i10 & 1) != 0) {
+        public static /* synthetic */ Data copy$default(Data data, String str, String str2, int i7, Object obj) {
+            if ((i7 & 1) != 0) {
                 str = data.deviceId;
             }
-            if ((i10 & 2) != 0) {
+            if ((i7 & 2) != 0) {
                 str2 = data.mode;
             }
             return data.copy(str, str2);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, p371zf.b bVar, g gVar) {
-            bVar.m(gVar, 0, data.deviceId);
-            bVar.m(gVar, 1, data.mode);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, Bf.b bVar, g gVar) {
+            bVar.k(gVar, 0, data.deviceId);
+            bVar.k(gVar, 1, data.mode);
         }
 
         public final String component1() {
@@ -115,7 +115,7 @@ public final class CloudPcHangUpInfoChanged extends PushMsg {
         }
 
         public String toString() {
-            return AbstractC2594p.f("Data(deviceId=", this.deviceId, ", mode=", this.mode, ")");
+            return AbstractC2552p.f("Data(deviceId=", this.deviceId, ", mode=", this.mode, ")");
         }
 
         public Data(String str, String str2) {
@@ -133,25 +133,25 @@ public final class CloudPcHangUpInfoChanged extends PushMsg {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ CloudPcHangUpInfoChanged(int i10, Data data, e0 e0Var) {
-        super(i10, e0Var);
-        if (1 != (i10 & 1)) {
-            T.g(i10, 1, CloudPcHangUpInfoChanged$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ CloudPcHangUpInfoChanged(int i7, Data data, e0 e0Var) {
+        super(i7, e0Var);
+        if (1 != (i7 & 1)) {
+            T.g(i7, 1, CloudPcHangUpInfoChanged$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
         this.data = data;
     }
 
-    public static /* synthetic */ CloudPcHangUpInfoChanged copy$default(CloudPcHangUpInfoChanged cloudPcHangUpInfoChanged, Data data, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ CloudPcHangUpInfoChanged copy$default(CloudPcHangUpInfoChanged cloudPcHangUpInfoChanged, Data data, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             data = cloudPcHangUpInfoChanged.data;
         }
         return cloudPcHangUpInfoChanged.copy(data);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(CloudPcHangUpInfoChanged cloudPcHangUpInfoChanged, p371zf.b bVar, g gVar) {
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(CloudPcHangUpInfoChanged cloudPcHangUpInfoChanged, Bf.b bVar, g gVar) {
         PushMsg.write$Self(cloudPcHangUpInfoChanged, bVar, gVar);
-        bVar.D(gVar, 0, CloudPcHangUpInfoChanged$Data$$serializer.INSTANCE, cloudPcHangUpInfoChanged.data);
+        bVar.r(gVar, 0, CloudPcHangUpInfoChanged$Data$$serializer.INSTANCE, cloudPcHangUpInfoChanged.data);
     }
 
     public final Data component1() {

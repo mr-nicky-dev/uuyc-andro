@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/internal/threaddump/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -419,7 +419,7 @@
 
     .line 57
     .line 58
-    invoke-static {p1}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {p1}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 59
     .line 60
@@ -578,7 +578,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {v1}, LF0/d0;->t()Lio/sentry/android/core/internal/threaddump/a;
+    invoke-virtual {v1}, LF0/d0;->q()Lio/sentry/android/core/internal/threaddump/a;
 
     .line 26
     .line 27
@@ -617,7 +617,7 @@
 
     .line 43
     .line 44
-    invoke-interface {v1, v2, v10, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v2, v10, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 45
     .line 46
@@ -739,7 +739,7 @@
 
     .line 101
     .line 102
-    invoke-virtual {v1}, LF0/d0;->t()Lio/sentry/android/core/internal/threaddump/a;
+    invoke-virtual {v1}, LF0/d0;->q()Lio/sentry/android/core/internal/threaddump/a;
 
     .line 103
     .line 104
@@ -767,7 +767,7 @@
 
     .line 115
     .line 116
-    invoke-interface {v8, v11, v10, v9}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v8, v11, v10, v9}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 117
     .line 118
@@ -861,7 +861,7 @@
 
     .line 160
     .line 161
-    invoke-interface {v8, v9, v12, v10}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v8, v9, v12, v10}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 162
     .line 163
@@ -1005,7 +1005,7 @@
 
     .line 227
     .line 228
-    invoke-interface {v8, v9, v12, v10}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v8, v9, v12, v10}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 229
     .line 230
@@ -1289,7 +1289,7 @@
 
     .line 364
     .line 365
-    invoke-virtual {v1}, LF0/d0;->t()Lio/sentry/android/core/internal/threaddump/a;
+    invoke-virtual {v1}, LF0/d0;->q()Lio/sentry/android/core/internal/threaddump/a;
 
     .line 366
     .line 367
@@ -1320,7 +1320,7 @@
 
     .line 379
     .line 380
-    invoke-interface {v3, v4, v10, v5}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v3, v4, v10, v5}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 381
     .line 382
@@ -1513,7 +1513,7 @@
 
     .line 470
     .line 471
-    invoke-virtual {v1, v2}, Lio/sentry/s;->b(Ljava/lang/String;)Ljava/lang/Boolean;
+    invoke-virtual {v1, v2}, Lio/sentry/s;->c(Ljava/lang/String;)Ljava/lang/Boolean;
 
     .line 472
     .line 473
@@ -2146,7 +2146,7 @@
 
     .line 778
     .line 779
-    invoke-virtual {v1, v2}, Lio/sentry/s;->b(Ljava/lang/String;)Ljava/lang/Boolean;
+    invoke-virtual {v1, v2}, Lio/sentry/s;->c(Ljava/lang/String;)Ljava/lang/Boolean;
 
     .line 780
     .line 781

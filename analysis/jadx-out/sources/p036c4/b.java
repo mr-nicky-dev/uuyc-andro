@@ -1,35 +1,35 @@
 package p036c4;
 
-import Oe.k;
-import Pe.e;
+import Qe.k;
+import Re.e;
 import com.huawei.hms.push.constant.RemoteMessageConst;
 import java.util.Collection;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b implements Map, e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final LinkedHashMap f22357a = new LinkedHashMap();
+    public final LinkedHashMap f21643a = new LinkedHashMap();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final b f22358b = this;
+    public final b f21644b = this;
 
     @Override // java.util.Map
     public final void clear() {
-        synchronized (this.f22358b) {
-            this.f22357a.clear();
+        synchronized (this.f21644b) {
+            this.f21643a.clear();
         }
     }
 
     @Override // java.util.Map
     public final boolean containsKey(Object obj) {
         boolean zContainsKey;
-        synchronized (this.f22358b) {
-            zContainsKey = this.f22357a.containsKey(obj);
+        synchronized (this.f21644b) {
+            zContainsKey = this.f21643a.containsKey(obj);
         }
         return zContainsKey;
     }
@@ -37,8 +37,8 @@ public final class b implements Map, e {
     @Override // java.util.Map
     public final boolean containsValue(Object obj) {
         boolean zContainsValue;
-        synchronized (this.f22358b) {
-            zContainsValue = this.f22357a.containsValue(obj);
+        synchronized (this.f21644b) {
+            zContainsValue = this.f21643a.containsValue(obj);
         }
         return zContainsValue;
     }
@@ -46,8 +46,8 @@ public final class b implements Map, e {
     @Override // java.util.Map
     public final Set entrySet() {
         c cVar;
-        synchronized (this.f22358b) {
-            cVar = new c(this, this.f22357a.entrySet());
+        synchronized (this.f21644b) {
+            cVar = new c(this, this.f21643a.entrySet());
         }
         return cVar;
     }
@@ -55,8 +55,8 @@ public final class b implements Map, e {
     @Override // java.util.Map
     public final Object get(Object obj) {
         Object obj2;
-        synchronized (this.f22358b) {
-            obj2 = this.f22357a.get(obj);
+        synchronized (this.f21644b) {
+            obj2 = this.f21643a.get(obj);
         }
         return obj2;
     }
@@ -64,8 +64,8 @@ public final class b implements Map, e {
     @Override // java.util.Map
     public final boolean isEmpty() {
         boolean zIsEmpty;
-        synchronized (this.f22358b) {
-            zIsEmpty = this.f22357a.isEmpty();
+        synchronized (this.f21644b) {
+            zIsEmpty = this.f21643a.isEmpty();
         }
         return zIsEmpty;
     }
@@ -73,8 +73,8 @@ public final class b implements Map, e {
     @Override // java.util.Map
     public final Set keySet() {
         c cVar;
-        synchronized (this.f22358b) {
-            cVar = new c(this, this.f22357a.keySet());
+        synchronized (this.f21644b) {
+            cVar = new c(this, this.f21643a.keySet());
         }
         return cVar;
     }
@@ -82,8 +82,8 @@ public final class b implements Map, e {
     @Override // java.util.Map
     public final Object put(Object obj, Object obj2) {
         Object objPut;
-        synchronized (this.f22358b) {
-            objPut = this.f22357a.put(obj, obj2);
+        synchronized (this.f21644b) {
+            objPut = this.f21643a.put(obj, obj2);
         }
         return objPut;
     }
@@ -91,16 +91,16 @@ public final class b implements Map, e {
     @Override // java.util.Map
     public final void putAll(Map map) {
         k.e(map, RemoteMessageConst.FROM);
-        synchronized (this.f22358b) {
-            this.f22357a.putAll(map);
+        synchronized (this.f21644b) {
+            this.f21643a.putAll(map);
         }
     }
 
     @Override // java.util.Map
     public final Object remove(Object obj) {
         Object objRemove;
-        synchronized (this.f22358b) {
-            objRemove = this.f22357a.remove(obj);
+        synchronized (this.f21644b) {
+            objRemove = this.f21643a.remove(obj);
         }
         return objRemove;
     }
@@ -108,8 +108,8 @@ public final class b implements Map, e {
     @Override // java.util.Map
     public final int size() {
         int size;
-        synchronized (this.f22358b) {
-            size = this.f22357a.size();
+        synchronized (this.f21644b) {
+            size = this.f21643a.size();
         }
         return size;
     }
@@ -117,8 +117,8 @@ public final class b implements Map, e {
     @Override // java.util.Map
     public final Collection values() {
         a aVar;
-        synchronized (this.f22358b) {
-            aVar = new a(this, this.f22357a.values());
+        synchronized (this.f21644b) {
+            aVar = new a(this, this.f21643a.values());
         }
         return aVar;
     }

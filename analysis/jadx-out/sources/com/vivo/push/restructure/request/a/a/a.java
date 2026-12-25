@@ -5,108 +5,108 @@ import java.util.List;
 import org.json.JSONArray;
 import org.json.JSONException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f30775a;
+    private int f29992a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private int f30776b;
+    private int f29993b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private JSONArray f30777c;
+    private JSONArray f29994c;
 
     public a() {
-        this.f30775a = 0;
-        this.f30777c = new JSONArray();
+        this.f29992a = 0;
+        this.f29994c = new JSONArray();
     }
 
-    public final void a(int i10) {
-        this.f30777c.put(i10);
+    public final void a(int i7) {
+        this.f29994c.put(i7);
     }
 
     public final long b() throws JSONException {
-        int i10 = this.f30775a;
-        if (i10 >= this.f30776b) {
+        int i7 = this.f29992a;
+        if (i7 >= this.f29993b) {
             return 0L;
         }
-        JSONArray jSONArray = this.f30777c;
-        this.f30775a = i10 + 1;
-        return jSONArray.getLong(i10);
+        JSONArray jSONArray = this.f29994c;
+        this.f29992a = i7 + 1;
+        return jSONArray.getLong(i7);
     }
 
     public final String c() throws JSONException {
-        int i10 = this.f30775a;
-        if (i10 >= this.f30776b) {
+        int i7 = this.f29992a;
+        if (i7 >= this.f29993b) {
             return null;
         }
-        JSONArray jSONArray = this.f30777c;
-        this.f30775a = i10 + 1;
-        return jSONArray.getString(i10);
+        JSONArray jSONArray = this.f29994c;
+        this.f29992a = i7 + 1;
+        return jSONArray.getString(i7);
     }
 
     public final String d() {
-        JSONArray jSONArray = this.f30777c;
+        JSONArray jSONArray = this.f29994c;
         return jSONArray != null ? jSONArray.toString() : "";
     }
 
     public final void a(long j) {
-        this.f30777c.put(j);
+        this.f29994c.put(j);
     }
 
     public final void a(String str) {
-        this.f30777c.put(str);
+        this.f29994c.put(str);
     }
 
     public a(String str) throws JSONException {
-        this.f30775a = 0;
+        this.f29992a = 0;
         JSONArray jSONArray = new JSONArray(str);
-        this.f30777c = jSONArray;
-        this.f30775a = 0;
-        this.f30776b = jSONArray.length();
+        this.f29994c = jSONArray;
+        this.f29992a = 0;
+        this.f29993b = jSONArray.length();
     }
 
     public final <T extends c> void a(List<T> list) {
         if (list != null) {
-            this.f30777c.put(list.size());
+            this.f29994c.put(list.size());
             Iterator<T> it = list.iterator();
             while (it.hasNext()) {
-                this.f30777c.put(it.next().a());
+                this.f29994c.put(it.next().a());
             }
             return;
         }
-        this.f30777c.put((Object) null);
+        this.f29994c.put((Object) null);
     }
 
     public final int a() throws JSONException {
-        int i10 = this.f30775a;
-        if (i10 >= this.f30776b) {
+        int i7 = this.f29992a;
+        if (i7 >= this.f29993b) {
             return 0;
         }
-        JSONArray jSONArray = this.f30777c;
-        this.f30775a = i10 + 1;
-        return jSONArray.getInt(i10);
+        JSONArray jSONArray = this.f29994c;
+        this.f29992a = i7 + 1;
+        return jSONArray.getInt(i7);
     }
 
     public final <T extends c> void a(c.a<T> aVar, List<T> list) throws JSONException {
         T tA;
-        int i10 = this.f30775a;
-        if (i10 < this.f30776b ? this.f30777c.isNull(i10) : true) {
-            this.f30775a++;
+        int i7 = this.f29992a;
+        if (i7 < this.f29993b ? this.f29994c.isNull(i7) : true) {
+            this.f29992a++;
             return;
         }
-        JSONArray jSONArray = this.f30777c;
-        int i11 = this.f30775a;
-        this.f30775a = i11 + 1;
-        int i12 = jSONArray.getInt(i11);
-        for (int i13 = 0; i13 < i12; i13++) {
-            int i14 = this.f30775a;
-            if (i14 < this.f30776b) {
-                JSONArray jSONArray2 = this.f30777c;
-                this.f30775a = i14 + 1;
-                tA = aVar.a(jSONArray2.getString(i14));
+        JSONArray jSONArray = this.f29994c;
+        int i10 = this.f29992a;
+        this.f29992a = i10 + 1;
+        int i11 = jSONArray.getInt(i10);
+        for (int i12 = 0; i12 < i11; i12++) {
+            int i13 = this.f29992a;
+            if (i13 < this.f29993b) {
+                JSONArray jSONArray2 = this.f29994c;
+                this.f29992a = i13 + 1;
+                tA = aVar.a(jSONArray2.getString(i13));
             } else {
                 tA = null;
             }

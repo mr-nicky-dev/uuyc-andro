@@ -17,7 +17,7 @@ import org.json.JSONObject;
 public class c extends cn.com.chinatelecom.account.api.c.a {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final String f22646b = "c";
+    private static final String f21877b = "c";
 
     private static int b(Context context) {
         try {
@@ -29,7 +29,7 @@ public class c extends cn.com.chinatelecom.account.api.c.a {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static synchronized Queue<String> c(Context context, List<String> list, int i10) {
+    public static synchronized Queue<String> c(Context context, List<String> list, int i7) {
         ConcurrentLinkedQueue concurrentLinkedQueue;
         try {
             concurrentLinkedQueue = new ConcurrentLinkedQueue();
@@ -38,8 +38,8 @@ public class c extends cn.com.chinatelecom.account.api.c.a {
                 try {
                     JSONArray jSONArray = new JSONArray(new String(Helper.dneulret(cn.com.chinatelecom.account.api.a.c.a(strA))));
                     int length = jSONArray.length();
-                    for (int i11 = 0; i11 < length && i11 <= 10; i11++) {
-                        JSONObject jSONObject = jSONArray.getJSONObject(i11);
+                    for (int i10 = 0; i10 < length && i10 <= 10; i10++) {
+                        JSONObject jSONObject = jSONArray.getJSONObject(i10);
                         if (jSONObject != null) {
                             concurrentLinkedQueue.add(jSONObject.toString());
                         }
@@ -49,7 +49,7 @@ public class c extends cn.com.chinatelecom.account.api.c.a {
                     e5.printStackTrace();
                 }
             }
-            if (i10 == -1) {
+            if (i7 == -1) {
                 for (String str : list) {
                     try {
                         if (new JSONObject(str).getInt("rt") != 0) {
@@ -59,7 +59,7 @@ public class c extends cn.com.chinatelecom.account.api.c.a {
                         e8.printStackTrace();
                     }
                 }
-            } else if (i10 == 0) {
+            } else if (i7 == 0) {
                 concurrentLinkedQueue.addAll(list);
             }
             while (concurrentLinkedQueue.size() > 10) {
@@ -108,31 +108,31 @@ public class c extends cn.com.chinatelecom.account.api.c.a {
         return b(context, string);
     }
 
-    private static void a(Context context, int i10) {
+    private static void a(Context context, int i7) {
         try {
-            cn.com.chinatelecom.account.api.d.c.a(context, "key_c_l_l_v", i10);
+            cn.com.chinatelecom.account.api.d.c.a(context, "key_c_l_l_v", i7);
         } catch (Exception e5) {
             e5.printStackTrace();
         }
     }
 
-    private static void b(final Context context, final List<String> list, final int i10) {
+    private static void b(final Context context, final List<String> list, final int i7) {
         cn.com.chinatelecom.account.api.c.a.a(new Runnable() { // from class: cn.com.chinatelecom.account.a.c.1
             @Override // java.lang.Runnable
             public void run() {
                 try {
-                    Queue queueC = c.c(context, list, i10);
+                    Queue queueC = c.c(context, list, i7);
                     if (queueC.isEmpty()) {
                         return;
                     }
                     String strB = c.b(context, (Queue<String>) queueC);
                     JSONObject jSONObject = null;
-                    int i11 = -1;
+                    int i10 = -1;
                     try {
                         if (!TextUtils.isEmpty(strB)) {
                             JSONObject jSONObject2 = new JSONObject(strB);
                             try {
-                                i11 = jSONObject2.getInt("code");
+                                i10 = jSONObject2.getInt("code");
                                 jSONObject = jSONObject2;
                             } catch (Exception e5) {
                                 e = e5;
@@ -143,8 +143,8 @@ public class c extends cn.com.chinatelecom.account.api.c.a {
                     } catch (Exception e8) {
                         e = e8;
                     }
-                    if (jSONObject == null || i11 != 0) {
-                        c.b(context, (Queue<String>) queueC, i10);
+                    if (jSONObject == null || i10 != 0) {
+                        c.b(context, (Queue<String>) queueC, i7);
                     } else {
                         c.c(context);
                         queueC.clear();
@@ -157,30 +157,30 @@ public class c extends cn.com.chinatelecom.account.api.c.a {
     }
 
     public static void a(Context context, String str) {
-        int i10;
+        int i7;
         str.getClass();
         if (str.equals("OFF")) {
-            i10 = -2;
+            i7 = -2;
         } else {
-            i10 = !str.equals("ERROR") ? 0 : -1;
+            i7 = !str.equals("ERROR") ? 0 : -1;
         }
-        a(context, i10);
+        a(context, i7);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static void b(Context context, Queue<String> queue, int i10) throws Throwable {
+    public static void b(Context context, Queue<String> queue, int i7) throws Throwable {
         String strEneulret;
         JSONArray jSONArray = new JSONArray();
         if (queue != null && !queue.isEmpty()) {
             Iterator<String> it = queue.iterator();
-            int i11 = 0;
+            int i10 = 0;
             while (it.hasNext()) {
                 try {
                     JSONObject jSONObject = new JSONObject(it.next());
-                    if (i10 != -1 || jSONObject.getInt("rt") != 0) {
+                    if (i7 != -1 || jSONObject.getInt("rt") != 0) {
                         jSONArray.put(jSONObject);
-                        i11++;
-                        if (i11 > 10) {
+                        i10++;
+                        if (i10 > 10) {
                             break;
                         }
                     }

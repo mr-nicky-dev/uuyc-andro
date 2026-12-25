@@ -14,29 +14,29 @@ import com.huawei.hms.support.hianalytics.HiAnalyticsConstant;
 import com.meizu.cloud.pushsdk.platform.message.BasicPushStatus;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static a f23338a;
+    private static a f22568a;
 
     private a() {
     }
 
     public static a a() {
-        if (f23338a == null) {
+        if (f22568a == null) {
             synchronized (a.class) {
                 try {
-                    if (f23338a == null) {
-                        f23338a = new a();
+                    if (f22568a == null) {
+                        f22568a = new a();
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f23338a;
+        return f22568a;
     }
 
     public void a(boolean z, com.cmic.sso.sdk.a aVar, d dVar) {
@@ -86,8 +86,8 @@ public class a {
         com.cmic.sso.sdk.a.a aVarB = aVar.b();
         if (!aVar.b("isCacheScrip", false) && !aVar.b("isGotScrip", false)) {
             e eVar = new e();
-            eVar.a(aVar.a(com.cmic.sso.sdk.b.a.f23254a));
-            eVar.b(aVar.a(com.cmic.sso.sdk.b.a.f23255b));
+            eVar.a(aVar.a(com.cmic.sso.sdk.b.a.f22484a));
+            eVar.b(aVar.a(com.cmic.sso.sdk.b.a.f22485b));
             eVar.a(hVar);
             eVar.a(false);
             aVar.a("isCloseIpv4", aVarB.h());
@@ -96,9 +96,9 @@ public class a {
             if (aVar.b("use2048PublicKey", false)) {
                 com.cmic.sso.sdk.e.c.a("BaseRequest", "使用2对应的编码");
                 eVar.b("2");
-                strA = i.a().b(aVar.a(com.cmic.sso.sdk.b.a.f23254a));
+                strA = i.a().b(aVar.a(com.cmic.sso.sdk.b.a.f22484a));
             } else {
-                strA = i.a().a(aVar.a(com.cmic.sso.sdk.b.a.f23254a));
+                strA = i.a().a(aVar.a(com.cmic.sso.sdk.b.a.f22484a));
             }
             eVar.c(strA);
             cVar = new b(str, eVar, "POST", aVar.b("traceId"));

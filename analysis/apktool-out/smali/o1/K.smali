@@ -1,6 +1,6 @@
 .class public final Lo1/K;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lo1/m0;
@@ -117,7 +117,7 @@
     .line 29
     .line 30
     :goto_0
-    invoke-virtual {v1}, Lq1/H;->r()Ljava/util/List;
+    invoke-virtual {v1}, Lq1/H;->q()Ljava/util/List;
 
     .line 31
     .line 32
@@ -145,7 +145,7 @@
     move-result v3
 
     .line 44
-    invoke-virtual {v1}, Lq1/H;->r()Ljava/util/List;
+    invoke-virtual {v1}, Lq1/H;->q()Ljava/util/List;
 
     .line 45
     .line 46
@@ -246,7 +246,7 @@
     .line 91
     .line 92
     :cond_2
-    invoke-virtual {v1}, Lq1/H;->r()Ljava/util/List;
+    invoke-virtual {v1}, Lq1/H;->q()Ljava/util/List;
 
     .line 93
     .line 94
@@ -624,7 +624,7 @@
     return v0
 .end method
 
-.method public final d(LCf/L;)V
+.method public final d(LEf/L;)V
     .locals 12
 
     .line 1
@@ -656,7 +656,7 @@
 
     .line 14
     .line 15
-    iget-object v0, v0, Lq1/H;->E:Lga/f;
+    iget-object v0, v0, Lq1/H;->E:Lia/f;
 
     .line 16
     .line 17
@@ -664,7 +664,7 @@
 
     .line 18
     .line 19
-    iget-object v0, v0, Lga/f;->g:Ljava/lang/Object;
+    iget-object v0, v0, Lia/f;->g:Ljava/lang/Object;
 
     .line 20
     .line 21
@@ -827,7 +827,7 @@
 
     .line 95
     .line 96
-    invoke-interface {v6}, Lq1/z0;->h()Ljava/lang/Object;
+    invoke-interface {v6}, Lq1/z0;->j()Ljava/lang/Object;
 
     .line 97
     .line 98
@@ -851,7 +851,7 @@
 
     .line 107
     .line 108
-    invoke-virtual {p1, v6}, LCf/L;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, v6}, LEf/L;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 109
     .line 110

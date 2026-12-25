@@ -102,8 +102,8 @@ public class a {
             if (!jSONObject.isNull(PushConstants.SUB_TAGS_STATUS_LIST)) {
                 JSONArray jSONArray = jSONObject.getJSONArray(PushConstants.SUB_TAGS_STATUS_LIST);
                 ArrayList arrayList = new ArrayList();
-                for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                    JSONObject jSONObject2 = jSONArray.getJSONObject(i10);
+                for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                    JSONObject jSONObject2 = jSONArray.getJSONObject(i7);
                     subTagsStatus2.getClass();
                     SubTagsStatus.Tag tag = subTagsStatus2.new Tag();
                     if (!jSONObject2.isNull(PushConstants.SUB_TAGS_STATUS_ID)) {
@@ -209,10 +209,10 @@ public class a {
             }
             if (subTagsStatus.getTagList() != null) {
                 JSONArray jSONArray = new JSONArray();
-                for (int i10 = 0; i10 < subTagsStatus.getTagList().size(); i10++) {
+                for (int i7 = 0; i7 < subTagsStatus.getTagList().size(); i7++) {
                     JSONObject jSONObject = new JSONObject();
-                    jSONObject.put(PushConstants.SUB_TAGS_STATUS_ID, subTagsStatus.getTagList().get(i10).getTagId());
-                    jSONObject.put(PushConstants.SUB_TAGS_STATUS_NAME, subTagsStatus.getTagList().get(i10).getTagName());
+                    jSONObject.put(PushConstants.SUB_TAGS_STATUS_ID, subTagsStatus.getTagList().get(i7).getTagId());
+                    jSONObject.put(PushConstants.SUB_TAGS_STATUS_NAME, subTagsStatus.getTagList().get(i7).getTagName());
                     jSONArray.put(jSONObject);
                 }
                 jSONObjectA.put(PushConstants.SUB_TAGS_STATUS_LIST, jSONArray);

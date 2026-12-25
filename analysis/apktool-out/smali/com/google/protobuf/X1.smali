@@ -1,6 +1,6 @@
 .class public final Lcom/google/protobuf/X1;
 .super LG7/e;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -207,7 +207,7 @@
 
 
 # virtual methods
-.method public b()Lcom/google/protobuf/K2;
+.method public c()Lcom/google/protobuf/K2;
     .locals 3
 
     .line 1
@@ -220,7 +220,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-super {p0}, LG7/e;->b()Lcom/google/protobuf/K2;
+    invoke-super {p0}, LG7/e;->c()Lcom/google/protobuf/K2;
 
     .line 7
     .line 8

@@ -1,18 +1,18 @@
 .class public final synthetic Lk1/B;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroidx/compose/ui/input/pointer/PointerInputEventHandler;
-.implements LOe/g;
+.implements LQe/g;
 
 
 # instance fields
-.field public final synthetic a:LNe/f;
+.field public final synthetic a:LPe/f;
 
 
 # direct methods
-.method public constructor <init>(LNe/f;)V
+.method public constructor <init>(LPe/f;)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lk1/B;->a:LNe/f;
+    iput-object p1, p0, Lk1/B;->a:LPe/f;
 
     .line 5
     .line 6
@@ -30,11 +30,11 @@
 
 
 # virtual methods
-.method public final a()Lye/e;
+.method public final a()LAe/e;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lk1/B;->a:LNe/f;
+    iget-object v0, p0, Lk1/B;->a:LPe/f;
 
     .line 2
     .line 3
@@ -53,7 +53,7 @@
 
     .line 4
     .line 5
-    instance-of v0, p1, LOe/g;
+    instance-of v0, p1, LQe/g;
 
     .line 6
     .line 7
@@ -61,11 +61,11 @@
 
     .line 8
     .line 9
-    check-cast p1, LOe/g;
+    check-cast p1, LQe/g;
 
     .line 10
     .line 11
-    invoke-interface {p1}, LOe/g;->a()Lye/e;
+    invoke-interface {p1}, LQe/g;->a()LAe/e;
 
     .line 12
     .line 13
@@ -73,11 +73,11 @@
     move-result-object p1
 
     .line 15
-    iget-object v0, p0, Lk1/B;->a:LNe/f;
+    iget-object v0, p0, Lk1/B;->a:LPe/f;
 
     .line 16
     .line 17
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
@@ -99,7 +99,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lk1/B;->a:LNe/f;
+    iget-object v0, p0, Lk1/B;->a:LPe/f;
 
     .line 2
     .line 3
@@ -114,15 +114,15 @@
     return v0
 .end method
 
-.method public final synthetic invoke(Lk1/w;LCe/d;)Ljava/lang/Object;
+.method public final synthetic invoke(Lk1/w;LEe/e;)Ljava/lang/Object;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lk1/B;->a:LNe/f;
+    iget-object v0, p0, Lk1/B;->a:LPe/f;
 
     .line 2
     .line 3
-    invoke-interface {v0, p1, p2}, LNe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1, p2}, LPe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 4
     .line 5

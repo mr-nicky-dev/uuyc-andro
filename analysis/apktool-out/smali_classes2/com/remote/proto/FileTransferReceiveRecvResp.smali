@@ -1,6 +1,6 @@
 .class public final Lcom/remote/proto/FileTransferReceiveRecvResp;
 .super Lcom/remote/proto/FileTransferFtpRecvResp;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -21,7 +21,7 @@
 
 
 # virtual methods
-.method public final c(Lbc/q3;)V
+.method public final c(Ldc/q3;)V
     .locals 1
 
     .line 1
@@ -29,12 +29,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object p1, p1, Lbc/q3;->d:Lbc/u3;
+    iget-object p1, p1, Ldc/q3;->d:Ldc/u3;
 
     .line 7
     .line 8
@@ -42,11 +42,11 @@
 
     .line 9
     .line 10
-    iget-object p1, p1, Lbc/u3;->e:Lbc/m3;
+    iget-object p1, p1, Ldc/u3;->e:Ldc/m3;
 
     .line 11
     .line 12
-    invoke-virtual {p0, p1}, Lcom/remote/proto/FileTransferFtpRecvResp;->d(Lbc/m3;)V
+    invoke-virtual {p0, p1}, Lcom/remote/proto/FileTransferFtpRecvResp;->d(Ldc/m3;)V
 
     .line 13
     .line 14

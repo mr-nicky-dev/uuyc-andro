@@ -5,19 +5,19 @@ import android.content.Context;
 import android.content.Intent;
 import com.huawei.hms.support.log.HMSLog;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class p extends Thread {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f26271a;
+    private Context f25503a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private o f26272b;
+    private o f25504b;
 
     public p(Context context, o oVar) {
-        this.f26271a = context;
-        this.f26272b = oVar;
+        this.f25503a = context;
+        this.f25504b = oVar;
     }
 
     private static Intent a(Context context, o oVar) {
@@ -49,7 +49,7 @@ public class p extends Thread {
     }
 
     private boolean b(Context context) {
-        if ("cosa".equals(this.f26272b.h())) {
+        if ("cosa".equals(this.f25504b.h())) {
             return a(context);
         }
         return true;
@@ -59,8 +59,8 @@ public class p extends Thread {
     public void run() {
         HMSLog.i("PushSelfShowLog", "enter run()");
         try {
-            if (b(this.f26271a) && !b(this.f26271a, this.f26272b)) {
-                n.a(this.f26271a, this.f26272b);
+            if (b(this.f25503a) && !b(this.f25503a, this.f25504b)) {
+                n.a(this.f25503a, this.f25504b);
             }
         } catch (Exception e5) {
             HMSLog.e("PushSelfShowLog", e5.toString());
@@ -76,6 +76,6 @@ public class p extends Thread {
     }
 
     private boolean a(Context context) {
-        return e.c(context, this.f26272b.c());
+        return e.c(context, this.f25504b.c());
     }
 }

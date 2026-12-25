@@ -1,6 +1,6 @@
 .class public final Lio/sentry/z2;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/g0;
@@ -120,7 +120,7 @@
 
     move-result-object p1
 
-    invoke-interface {p1}, Lio/sentry/H1;->c()Lio/sentry/G1;
+    invoke-interface {p1}, Lio/sentry/H1;->b()Lio/sentry/G1;
 
     move-result-object p1
 
@@ -193,7 +193,7 @@
     .line 13
     const-string p1, "Scopes are required"
 
-    invoke-static {p2, p1}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, p1}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     iput-object p2, p0, Lio/sentry/z2;->f:Lio/sentry/Z;
 
@@ -225,7 +225,7 @@
 
     move-result-object p1
 
-    invoke-interface {p1}, Lio/sentry/H1;->c()Lio/sentry/G1;
+    invoke-interface {p1}, Lio/sentry/H1;->b()Lio/sentry/G1;
 
     move-result-object p1
 
@@ -332,7 +332,7 @@
     move-result-object v0
 
     .line 11
-    invoke-interface {v0}, Lio/sentry/H1;->c()Lio/sentry/G1;
+    invoke-interface {v0}, Lio/sentry/H1;->b()Lio/sentry/G1;
 
     .line 12
     .line 13
@@ -615,7 +615,7 @@
     move-result-object p1
 
     .line 23
-    invoke-interface {p2, p3, v0, p1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p2, p3, v0, p1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 24
     .line 25
@@ -772,7 +772,7 @@
     move-result-object p1
 
     .line 23
-    invoke-interface {p2, v0, v1, p1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p2, v0, v1, p1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 24
     .line 25
@@ -914,7 +914,7 @@
     move-result-object p2
 
     .line 35
-    invoke-interface {p2}, Lio/sentry/H1;->c()Lio/sentry/G1;
+    invoke-interface {p2}, Lio/sentry/H1;->b()Lio/sentry/G1;
 
     .line 36
     .line 37
@@ -1247,7 +1247,7 @@
 
     .line 192
     .line 193
-    invoke-interface {p1, p0}, Lio/sentry/B2;->d(Lio/sentry/z2;)V
+    invoke-interface {p1, p0}, Lio/sentry/B2;->e(Lio/sentry/z2;)V
 
     .line 194
     .line 195

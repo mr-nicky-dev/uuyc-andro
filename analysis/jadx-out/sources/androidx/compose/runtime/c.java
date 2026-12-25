@@ -3,9 +3,9 @@ package androidx.compose.runtime;
 import F0.W;
 import android.os.Parcel;
 import android.os.Parcelable;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c implements Parcelable.ClassLoaderCreator {
     public static ParcelableSnapshotMutableState a(Parcel parcel, ClassLoader classLoader) {
@@ -14,16 +14,16 @@ public final class c implements Parcelable.ClassLoaderCreator {
             classLoader = c.class.getClassLoader();
         }
         Object value = parcel.readValue(classLoader);
-        int i10 = parcel.readInt();
-        if (i10 == 0) {
-            w4 = W.f5427c;
-        } else if (i10 == 1) {
-            w4 = W.f5430f;
+        int i7 = parcel.readInt();
+        if (i7 == 0) {
+            w4 = W.f6109c;
+        } else if (i7 == 1) {
+            w4 = W.f6112f;
         } else {
-            if (i10 != 2) {
-                throw new IllegalStateException(AbstractC2594p.c(i10, "Unsupported MutableState policy ", " was restored"));
+            if (i7 != 2) {
+                throw new IllegalStateException(AbstractC2552p.c(i7, "Unsupported MutableState policy ", " was restored"));
             }
-            w4 = W.f5428d;
+            w4 = W.f6110d;
         }
         return new ParcelableSnapshotMutableState(value, w4);
     }
@@ -34,8 +34,8 @@ public final class c implements Parcelable.ClassLoaderCreator {
     }
 
     @Override // android.os.Parcelable.Creator
-    public final Object[] newArray(int i10) {
-        return new ParcelableSnapshotMutableState[i10];
+    public final Object[] newArray(int i7) {
+        return new ParcelableSnapshotMutableState[i7];
     }
 
     @Override // android.os.Parcelable.Creator

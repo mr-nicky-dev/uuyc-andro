@@ -14,14 +14,14 @@ import android.widget.TextView;
 import com.sensorsdata.analytics.android.sdk.SensorsDataAPI;
 import com.sensorsdata.analytics.android.sdk.util.SADisplayUtil;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class DebugModeSelectDialog extends Dialog implements View.OnClickListener {
     private SensorsDataAPI.DebugMode currentDebugMode;
     private Context mContext;
     private OnDebugModeViewClickListener onDebugModeDialogClickListener;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface OnDebugModeViewClickListener {
         void onCancel(Dialog dialog);
 
@@ -80,12 +80,12 @@ class DebugModeSelectDialog extends Dialog implements View.OnClickListener {
         if (this.onDebugModeDialogClickListener == null) {
             return;
         }
-        int id2 = view.getId();
-        if (id2 == com.sensorsdata.analytics.android.sdk.R.id.sensors_analytics_debug_mode_track) {
+        int id = view.getId();
+        if (id == com.sensorsdata.analytics.android.sdk.R.id.sensors_analytics_debug_mode_track) {
             this.onDebugModeDialogClickListener.setDebugMode(this, SensorsDataAPI.DebugMode.DEBUG_AND_TRACK);
-        } else if (id2 == com.sensorsdata.analytics.android.sdk.R.id.sensors_analytics_debug_mode_only) {
+        } else if (id == com.sensorsdata.analytics.android.sdk.R.id.sensors_analytics_debug_mode_only) {
             this.onDebugModeDialogClickListener.setDebugMode(this, SensorsDataAPI.DebugMode.DEBUG_ONLY);
-        } else if (id2 == com.sensorsdata.analytics.android.sdk.R.id.sensors_analytics_debug_mode_cancel) {
+        } else if (id == com.sensorsdata.analytics.android.sdk.R.id.sensors_analytics_debug_mode_cancel) {
             this.onDebugModeDialogClickListener.onCancel(this);
         }
     }

@@ -22,7 +22,7 @@ import java.util.List;
 import java.util.Map;
 import org.apache.http.NameValuePair;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ServiceClient {
 
@@ -42,10 +42,10 @@ public class ServiceClient {
     private Messenger f858b;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static String f32025b = hr.a(5) + Constants.ACCEPT_TIME_SEPARATOR_SERVER;
+    private static String f31245b = hr.a(5) + Constants.ACCEPT_TIME_SEPARATOR_SERVER;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static long f32024a = 0;
+    private static long f31244a = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Messenger f855a = null;
@@ -59,7 +59,7 @@ public class ServiceClient {
     private ServiceClient(Context context) {
         this.f857a = false;
         this.f854a = context.getApplicationContext();
-        if (m761a()) {
+        if (m760a()) {
             com.xiaomi.channel.commonutils.logger.b.c("use miui push service");
             this.f857a = true;
         }
@@ -85,28 +85,28 @@ public class ServiceClient {
     }
 
     public boolean batchSendMessage(hf[] hfVarArr, boolean z) {
-        if (!com.xiaomi.push.bf.m280a(this.f854a)) {
+        if (!com.xiaomi.push.bf.m279a(this.f854a)) {
             return false;
         }
         Intent intentA = a();
         int length = hfVarArr.length;
         Bundle[] bundleArr = new Bundle[length];
-        for (int i10 = 0; i10 < hfVarArr.length; i10++) {
+        for (int i7 = 0; i7 < hfVarArr.length; i7++) {
             String strA = fh.a();
             if (!TextUtils.isEmpty(strA)) {
                 hd hdVar = new hd("pf", null, null, null);
                 hd hdVar2 = new hd("sent", null, null, null);
-                hdVar2.m553a(strA);
+                hdVar2.m552a(strA);
                 hdVar.a(hdVar2);
-                hfVarArr[i10].a(hdVar);
+                hfVarArr[i7].a(hdVar);
             }
-            com.xiaomi.channel.commonutils.logger.b.c("SEND:" + hfVarArr[i10].mo555a());
-            bundleArr[i10] = hfVarArr[i10].a();
+            com.xiaomi.channel.commonutils.logger.b.c("SEND:" + hfVarArr[i7].mo554a());
+            bundleArr[i7] = hfVarArr[i7].a();
         }
         if (length <= 0) {
             return false;
         }
-        intentA.setAction(bk.f32145g);
+        intentA.setAction(bk.f31365g);
         intentA.putExtra(bk.J, f853a);
         intentA.putExtra("ext_packets", bundleArr);
         intentA.putExtra("ext_encrypt", z);
@@ -121,7 +121,7 @@ public class ServiceClient {
 
     public boolean closeChannel() {
         Intent intentA = a();
-        intentA.setAction(bk.f32147i);
+        intentA.setAction(bk.f31367i);
         return startServiceSafely(intentA);
     }
 
@@ -136,11 +136,11 @@ public class ServiceClient {
 
     public boolean notifyMessage(Bundle bundle, String str, String str2) {
         if (bundle == null || TextUtils.isEmpty(str) || TextUtils.isEmpty(str2)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("Failed to notify message: bundle|userId|chid may be empty");
+            com.xiaomi.channel.commonutils.logger.b.m164a("Failed to notify message: bundle|userId|chid may be empty");
             return false;
         }
         Intent intentA = a();
-        intentA.setAction(bk.f32151o);
+        intentA.setAction(bk.f31371o);
         intentA.putExtras(bundle);
         com.xiaomi.channel.commonutils.logger.b.e("notify: chid=" + str2 + " bundle:" + bundle);
         return startServiceSafely(intentA);
@@ -157,7 +157,7 @@ public class ServiceClient {
     }
 
     public boolean sendIQ(he heVar) {
-        if (!com.xiaomi.push.bf.m280a(this.f854a)) {
+        if (!com.xiaomi.push.bf.m279a(this.f854a)) {
             return false;
         }
         Intent intentA = a();
@@ -165,15 +165,15 @@ public class ServiceClient {
         if (bundleA == null) {
             return false;
         }
-        com.xiaomi.channel.commonutils.logger.b.c("SEND:" + heVar.mo555a());
-        intentA.setAction(bk.f32144f);
+        com.xiaomi.channel.commonutils.logger.b.c("SEND:" + heVar.mo554a());
+        intentA.setAction(bk.f31364f);
         intentA.putExtra(bk.J, f853a);
         intentA.putExtra("ext_packet", bundleA);
         return startServiceSafely(intentA);
     }
 
     public boolean sendMessage(hf hfVar, boolean z) {
-        if (!com.xiaomi.push.bf.m280a(this.f854a)) {
+        if (!com.xiaomi.push.bf.m279a(this.f854a)) {
             return false;
         }
         Intent intentA = a();
@@ -181,7 +181,7 @@ public class ServiceClient {
         if (!TextUtils.isEmpty(strA)) {
             hd hdVar = new hd("pf", null, null, null);
             hd hdVar2 = new hd("sent", null, null, null);
-            hdVar2.m553a(strA);
+            hdVar2.m552a(strA);
             hdVar.a(hdVar2);
             hfVar.a(hdVar);
         }
@@ -189,8 +189,8 @@ public class ServiceClient {
         if (bundleA == null) {
             return false;
         }
-        com.xiaomi.channel.commonutils.logger.b.c("SEND:" + hfVar.mo555a());
-        intentA.setAction(bk.f32143e);
+        com.xiaomi.channel.commonutils.logger.b.c("SEND:" + hfVar.mo554a());
+        intentA.setAction(bk.f31363e);
         intentA.putExtra(bk.J, f853a);
         intentA.putExtra("ext_packet", bundleA);
         intentA.putExtra("ext_encrypt", z);
@@ -198,7 +198,7 @@ public class ServiceClient {
     }
 
     public boolean sendPresence(hi hiVar) {
-        if (!com.xiaomi.push.bf.m280a(this.f854a)) {
+        if (!com.xiaomi.push.bf.m279a(this.f854a)) {
             return false;
         }
         Intent intentA = a();
@@ -206,8 +206,8 @@ public class ServiceClient {
         if (bundleA == null) {
             return false;
         }
-        com.xiaomi.channel.commonutils.logger.b.c("SEND:" + hiVar.mo555a());
-        intentA.setAction(bk.f32146h);
+        com.xiaomi.channel.commonutils.logger.b.c("SEND:" + hiVar.mo554a());
+        intentA.setAction(bk.f31366h);
         intentA.putExtra(bk.J, f853a);
         intentA.putExtra("ext_packet", bundleA);
         return startServiceSafely(intentA);
@@ -219,11 +219,11 @@ public class ServiceClient {
 
     public boolean startServiceSafely(Intent intent) {
         try {
-            if (com.xiaomi.push.j.m670a()) {
+            if (com.xiaomi.push.j.m669a()) {
                 this.f854a.startService(intent);
                 return true;
             }
-            m760a(intent);
+            m759a(intent);
             return true;
         } catch (Exception e5) {
             com.xiaomi.channel.commonutils.logger.b.a(e5);
@@ -245,7 +245,7 @@ public class ServiceClient {
 
     public int openChannel(String str, String str2, String str3, String str4, String str5, Map<String, String> map, Map<String, String> map2, boolean z) {
         Intent intentA = a();
-        intentA.setAction(bk.f32142d);
+        intentA.setAction(bk.f31362d);
         a(intentA, str, str2, str3, str4, str5, z, map, map2);
         startServiceSafely(intentA);
         return 0;
@@ -260,27 +260,27 @@ public class ServiceClient {
 
     public void updateChannelInfo(String str, Map<String, String> map, Map<String, String> map2) {
         Intent intentA = a();
-        intentA.setAction(bk.f32148l);
+        intentA.setAction(bk.f31368l);
         if (map != null) {
             String strA = a(map);
             if (!TextUtils.isEmpty(strA)) {
-                intentA.putExtra(bk.f32125D, strA);
+                intentA.putExtra(bk.f31345D, strA);
             }
         }
         if (map2 != null) {
             String strA2 = a(map2);
             if (!TextUtils.isEmpty(strA2)) {
-                intentA.putExtra(bk.f32126E, strA2);
+                intentA.putExtra(bk.f31346E, strA2);
             }
         }
-        intentA.putExtra(bk.f32158v, str);
+        intentA.putExtra(bk.f31378v, str);
         startServiceSafely(intentA);
     }
 
     public boolean closeChannel(String str) {
         Intent intentA = a();
-        intentA.setAction(bk.f32147i);
-        intentA.putExtra(bk.f32158v, str);
+        intentA.setAction(bk.f31367i);
+        intentA.putExtra(bk.f31378v, str);
         return startServiceSafely(intentA);
     }
 
@@ -298,25 +298,25 @@ public class ServiceClient {
 
     public boolean closeChannel(String str, String str2) {
         Intent intentA = a();
-        intentA.setAction(bk.f32147i);
-        intentA.putExtra(bk.f32158v, str);
-        intentA.putExtra(bk.f32155s, str2);
+        intentA.setAction(bk.f31367i);
+        intentA.putExtra(bk.f31378v, str);
+        intentA.putExtra(bk.f31375s, str2);
         return startServiceSafely(intentA);
     }
 
     private void a(Intent intent, String str, String str2, String str3, String str4, String str5, boolean z, Map<String, String> map, Map<String, String> map2) {
-        intent.putExtra(bk.f32155s, str);
-        intent.putExtra(bk.f32158v, str2);
+        intent.putExtra(bk.f31375s, str);
+        intent.putExtra(bk.f31378v, str2);
         intent.putExtra(bk.z, str3);
-        intent.putExtra(bk.f32123B, str5);
-        intent.putExtra(bk.f32122A, str4);
-        intent.putExtra(bk.f32124C, z);
+        intent.putExtra(bk.f31343B, str5);
+        intent.putExtra(bk.f31342A, str4);
+        intent.putExtra(bk.f31344C, z);
         intent.putExtra(bk.J, f853a);
-        intent.putExtra(bk.f32134N, this.f855a);
+        intent.putExtra(bk.f31354N, this.f855a);
         if (map != null && map.size() > 0) {
             String strA = a(map);
             if (!TextUtils.isEmpty(strA)) {
-                intent.putExtra(bk.f32125D, strA);
+                intent.putExtra(bk.f31345D, strA);
             }
         }
         if (map2 == null || map2.size() <= 0) {
@@ -326,14 +326,14 @@ public class ServiceClient {
         if (TextUtils.isEmpty(strA2)) {
             return;
         }
-        intent.putExtra(bk.f32126E, strA2);
+        intent.putExtra(bk.f31346E, strA2);
     }
 
     public boolean sendMessage(byte[] bArr, String str, String str2) {
         String strSubstring;
-        if (com.xiaomi.push.bf.m280a(this.f854a) && bArr != null && !TextUtils.isEmpty(str) && !TextUtils.isEmpty(str2)) {
+        if (com.xiaomi.push.bf.m279a(this.f854a) && bArr != null && !TextUtils.isEmpty(str) && !TextUtils.isEmpty(str2)) {
             Intent intentA = a();
-            intentA.setAction(bk.f32143e);
+            intentA.setAction(bk.f31363e);
             intentA.putExtra(bk.J, f853a);
             intentA.putExtra("ext_raw_packet", bArr);
             int iIndexOf = str.indexOf("@");
@@ -346,13 +346,13 @@ public class ServiceClient {
             } else {
                 strSubstring = null;
             }
-            intentA.putExtra(bk.f32155s, strSubstring3);
-            intentA.putExtra(bk.f32156t, strSubstring2);
-            intentA.putExtra(bk.f32157u, strSubstring);
+            intentA.putExtra(bk.f31375s, strSubstring3);
+            intentA.putExtra(bk.f31376t, strSubstring2);
+            intentA.putExtra(bk.f31377u, strSubstring);
             StringBuilder sb2 = new StringBuilder();
-            sb2.append(f32025b);
-            long j = f32024a;
-            f32024a = 1 + j;
+            sb2.append(f31245b);
+            long j = f31244a;
+            f31244a = 1 + j;
             sb2.append(j);
             String string = sb2.toString();
             intentA.putExtra("ext_pkt_id", string);
@@ -360,27 +360,27 @@ public class ServiceClient {
             com.xiaomi.channel.commonutils.logger.b.e("SEND: chid=" + str2 + ", packetId=" + string);
             return startServiceSafely(intentA);
         }
-        com.xiaomi.channel.commonutils.logger.b.m165a("Failed to send message: message|userId|chid may be empty, or the network is unavailable.");
+        com.xiaomi.channel.commonutils.logger.b.m164a("Failed to send message: message|userId|chid may be empty, or the network is unavailable.");
         return false;
     }
 
     private String a(Map<String, String> map) {
         StringBuilder sb2 = new StringBuilder();
-        int i10 = 1;
+        int i7 = 1;
         for (Map.Entry<String, String> entry : map.entrySet()) {
             sb2.append(entry.getKey());
             sb2.append(Constants.COLON_SEPARATOR);
             sb2.append(entry.getValue());
-            if (i10 < map.size()) {
+            if (i7 < map.size()) {
                 sb2.append(",");
             }
-            i10++;
+            i7++;
         }
         return sb2.toString();
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private boolean m761a() {
+    private boolean m760a() {
         if (com.xiaomi.push.z.f1035a) {
             return false;
         }
@@ -393,7 +393,7 @@ public class ServiceClient {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private String m757a() {
+    private String m756a() {
         try {
             if (this.f854a.getPackageManager().getPackageInfo("com.xiaomi.xmsf", 4).versionCode >= 106) {
                 return "com.xiaomi.push.service.XMPushService";
@@ -408,24 +408,24 @@ public class ServiceClient {
         if (isMiuiPushServiceEnabled()) {
             Intent intent = new Intent();
             intent.setPackage("com.xiaomi.xmsf");
-            intent.setClassName("com.xiaomi.xmsf", m757a());
-            intent.putExtra(bk.f32127F, this.f854a.getPackageName());
-            m759a();
+            intent.setClassName("com.xiaomi.xmsf", m756a());
+            intent.putExtra(bk.f31347F, this.f854a.getPackageName());
+            m758a();
             return intent;
         }
         Intent intent2 = new Intent(this.f854a, (Class<?>) XMPushService.class);
-        intent2.putExtra(bk.f32127F, this.f854a.getPackageName());
+        intent2.putExtra(bk.f31347F, this.f854a.getPackageName());
         b();
         return intent2;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private void m759a() {
+    private void m758a() {
         this.f854a.getPackageManager().setComponentEnabledSetting(new ComponentName(this.f854a, (Class<?>) XMPushService.class), 2, 1);
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private synchronized void m760a(Intent intent) {
+    private synchronized void m759a(Intent intent) {
         try {
             if (this.f859b) {
                 Message messageA = a(intent);

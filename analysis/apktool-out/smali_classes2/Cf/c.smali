@@ -1,73 +1,95 @@
 .class public final LCf/c;
-.super LO4/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LCf/n;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic j:I
+.field public final synthetic c:I
 
-.field public final synthetic k:LCf/u;
-
-.field public final synthetic l:Ljava/lang/String;
-
-.field public final m:Ljava/lang/Object;
+.field public final d:LCf/I;
 
 
 # direct methods
-.method public constructor <init>(LCf/u;Ljava/lang/String;)V
-    .locals 1
+.method public constructor <init>(Lfa/b;)V
+    .locals 2
 
     const/4 v0, 0x1
 
-    iput v0, p0, LCf/c;->j:I
+    iput v0, p0, LCf/c;->c:I
+
+    const/4 v0, 0x0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p1, v0}, LCf/n;-><init>(Lyf/b;I)V
 
     .line 2
-    iput-object p1, p0, LCf/c;->k:LCf/u;
-
-    iput-object p2, p0, LCf/c;->l:Ljava/lang/String;
+    new-instance p1, LCf/b;
 
     .line 3
-    iget-object p1, p1, LCf/u;->b:LBf/c;
+    sget-object v0, Lfa/b;->b:LAf/h;
 
     .line 4
-    iget-object p1, p1, LBf/c;->b:Lu8/a;
+    const-string v1, "elementDesc"
+
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v1, 0x2
 
     .line 5
-    iput-object p1, p0, LCf/c;->m:Ljava/lang/Object;
+    invoke-direct {p1, v0, v1}, LCf/b;-><init>(LAf/g;I)V
+
+    .line 6
+    iput-object p1, p0, LCf/c;->d:LCf/I;
 
     return-void
 .end method
 
-.method public constructor <init>(LCf/u;Ljava/lang/String;Lyf/g;)V
-    .locals 1
+.method public constructor <init>(Lyf/b;)V
+    .locals 2
 
     const/4 v0, 0x0
 
-    iput v0, p0, LCf/c;->j:I
+    iput v0, p0, LCf/c;->c:I
 
-    .line 6
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "element"
+
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v0, 0x0
 
     .line 7
-    iput-object p1, p0, LCf/c;->k:LCf/u;
+    invoke-direct {p0, p1, v0}, LCf/n;-><init>(Lyf/b;I)V
 
-    iput-object p2, p0, LCf/c;->l:Ljava/lang/String;
+    .line 8
+    new-instance v0, LCf/b;
 
-    iput-object p3, p0, LCf/c;->m:Ljava/lang/Object;
+    invoke-interface {p1}, Lyf/a;->getDescriptor()LAf/g;
+
+    move-result-object p1
+
+    .line 9
+    const-string v1, "elementDesc"
+
+    invoke-static {p1, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const/4 v1, 0x1
+
+    .line 10
+    invoke-direct {v0, p1, v1}, LCf/b;-><init>(LAf/g;I)V
+
+    .line 11
+    iput-object v0, p0, LCf/c;->d:LCf/I;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public C(Ljava/lang/String;)V
-    .locals 3
+.method public final a()Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    iget v0, p0, LCf/c;->j:I
+    iget v0, p0, LCf/c;->c:I
 
     .line 2
     .line 3
@@ -76,164 +98,172 @@
     .line 4
     .line 5
     .line 6
-    invoke-super {p0, p1}, LO4/c;->C(Ljava/lang/String;)V
+    new-instance v0, Ljava/util/LinkedHashSet;
 
     .line 7
     .line 8
+    invoke-direct {v0}, Ljava/util/LinkedHashSet;-><init>()V
+
     .line 9
-    return-void
-
     .line 10
-    :pswitch_0
-    const-string v0, "value"
-
     .line 11
+    return-object v0
+
     .line 12
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    :pswitch_0
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 13
     .line 14
-    .line 15
-    new-instance v0, LBf/t;
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
+    .line 15
     .line 16
     .line 17
-    iget-object v1, p0, LCf/c;->m:Ljava/lang/Object;
+    return-object v0
 
     .line 18
+    nop
+
     .line 19
-    check-cast v1, Lyf/g;
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
 
+.method public final b(Ljava/lang/Object;)I
+    .locals 1
+
+    .line 1
+    iget v0, p0, LCf/c;->c:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    check-cast p1, Ljava/util/LinkedHashSet;
+
+    .line 7
+    .line 8
+    const-string v0, "<this>"
+
+    .line 9
+    .line 10
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {p1}, Ljava/util/AbstractCollection;->size()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    return p1
+
+    .line 18
+    :pswitch_0
+    check-cast p1, Ljava/util/ArrayList;
+
+    .line 19
     .line 20
-    .line 21
-    const/4 v2, 0x0
+    const-string v0, "<this>"
 
+    .line 21
     .line 22
-    invoke-direct {v0, p1, v2, v1}, LBf/t;-><init>(Ljava/lang/Object;ZLyf/g;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 23
     .line 24
     .line 25
-    iget-object p1, p0, LCf/c;->k:LCf/u;
+    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
 
     .line 26
     .line 27
-    iget-object v1, p0, LCf/c;->l:Ljava/lang/String;
-
     .line 28
+    move-result p1
+
     .line 29
-    invoke-virtual {p1, v0, v1}, LCf/u;->L(LBf/m;Ljava/lang/String;)V
+    return p1
 
     .line 30
-    .line 31
-    .line 32
-    return-void
-
-    .line 33
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public I0(Ljava/lang/String;)V
-    .locals 3
-
-    .line 1
-    const-string v0, "s"
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance v0, LBf/t;
-
-    .line 7
-    .line 8
-    const/4 v1, 0x0
-
-    .line 9
-    const/4 v2, 0x0
-
-    .line 10
-    invoke-direct {v0, p1, v1, v2}, LBf/t;-><init>(Ljava/lang/Object;ZLyf/g;)V
-
-    .line 11
-    .line 12
-    .line 13
-    iget-object p1, p0, LCf/c;->k:LCf/u;
-
-    .line 14
-    .line 15
-    iget-object v1, p0, LCf/c;->l:Ljava/lang/String;
-
-    .line 16
-    .line 17
-    invoke-virtual {p1, v0, v1}, LCf/u;->L(LBf/m;Ljava/lang/String;)V
-
-    .line 18
-    .line 19
-    .line 20
-    return-void
-.end method
-
-.method public final a()Lu8/a;
-    .locals 1
-
-    .line 1
-    iget v0, p0, LCf/c;->j:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, LCf/c;->m:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    check-cast v0, Lu8/a;
-
-    .line 9
-    .line 10
-    return-object v0
-
-    .line 11
-    :pswitch_0
-    iget-object v0, p0, LCf/c;->k:LCf/u;
-
-    .line 12
-    .line 13
-    iget-object v0, v0, LCf/u;->b:LBf/c;
-
-    .line 14
-    .line 15
-    iget-object v0, v0, LBf/c;->b:Lu8/a;
-
-    .line 16
-    .line 17
-    return-object v0
-
-    .line 18
     nop
 
-    .line 19
+    .line 31
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0
     .end packed-switch
 .end method
 
-.method public j(S)V
+.method public final c(Ljava/lang/Object;)Ljava/util/Iterator;
     .locals 1
 
     .line 1
-    iget v0, p0, LCf/c;->j:I
+    check-cast p1, Ljava/util/Collection;
+
+    .line 2
+    .line 3
+    const-string v0, "<this>"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-interface {p1}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
+
+    .line 12
+    return-object p1
+.end method
+
+.method public final d(Ljava/lang/Object;)I
+    .locals 1
+
+    .line 1
+    check-cast p1, Ljava/util/Collection;
+
+    .line 2
+    .line 3
+    const-string v0, "<this>"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-interface {p1}, Ljava/util/Collection;->size()I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p1
+
+    .line 12
+    return p1
+.end method
+
+.method public final e(ILjava/lang/Object;Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1
+    iget v0, p0, LCf/c;->c:I
 
     .line 2
     .line 3
@@ -242,189 +272,225 @@
     .line 4
     .line 5
     .line 6
-    invoke-super {p0, p1}, LO4/c;->j(S)V
+    check-cast p2, Ljava/util/LinkedHashSet;
 
     .line 7
     .line 8
-    .line 9
-    return-void
+    const-string p1, "<this>"
 
+    .line 9
     .line 10
-    :pswitch_0
-    const v0, 0xffff
+    invoke-static {p2, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 11
     .line 12
     .line 13
-    and-int/2addr p1, v0
+    invoke-virtual {p2, p3}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
 
     .line 14
-    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    .line 15
+    .line 16
+    return-void
+
+    .line 17
+    :pswitch_0
+    check-cast p2, Ljava/util/ArrayList;
+
+    .line 18
+    .line 19
+    const-string v0, "<this>"
+
+    .line 20
+    .line 21
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-virtual {p2, p1, p3}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
+
+    .line 28
+    nop
+
+    .line 29
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final getDescriptor()LAf/g;
+    .locals 1
+
+    .line 1
+    iget v0, p0, LCf/c;->c:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, LCf/c;->d:LCf/I;
+
+    .line 7
+    .line 8
+    check-cast v0, LCf/b;
+
+    .line 9
+    .line 10
+    return-object v0
+
+    .line 11
+    :pswitch_0
+    iget-object v0, p0, LCf/c;->d:LCf/I;
+
+    .line 12
+    .line 13
+    check-cast v0, LCf/b;
+
+    .line 14
+    .line 15
+    return-object v0
+
+    .line 16
+    nop
+
+    .line 17
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget p1, p0, LCf/c;->c:I
+
+    .line 2
+    .line 3
+    packed-switch p1, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    const-string p1, "<this>"
+
+    .line 7
+    .line 8
+    const/4 v0, 0x0
+
+    .line 9
+    invoke-static {v0, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 10
+    .line 11
+    .line 12
+    new-instance p1, Ljava/util/LinkedHashSet;
+
+    .line 13
+    .line 14
+    invoke-direct {p1, v0}, Ljava/util/LinkedHashSet;-><init>(Ljava/util/Collection;)V
 
     .line 15
     .line 16
     .line 17
-    move-result-object p1
+    return-object p1
 
     .line 18
-    invoke-virtual {p0, p1}, LCf/c;->I0(Ljava/lang/String;)V
+    :pswitch_0
+    const-string p1, "<this>"
+
+    .line 19
+    .line 20
+    const/4 v0, 0x0
+
+    .line 21
+    invoke-static {v0, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 22
+    .line 23
+    .line 24
+    new-instance p1, Ljava/util/ArrayList;
+
+    .line 25
+    .line 26
+    invoke-direct {p1, v0}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+
+    .line 27
+    .line 28
+    .line 29
+    return-object p1
+
+    .line 30
+    nop
+
+    .line 31
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final i(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, LCf/c;->c:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    check-cast p1, Ljava/util/LinkedHashSet;
+
+    .line 7
+    .line 8
+    const-string v0, "<this>"
+
+    .line 9
+    .line 10
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-object p1
+
+    .line 14
+    :pswitch_0
+    check-cast p1, Ljava/util/ArrayList;
+
+    .line 15
+    .line 16
+    const-string v0, "<this>"
+
+    .line 17
+    .line 18
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 19
     .line 20
     .line 21
-    return-void
+    return-object p1
 
     .line 22
     nop
 
     .line 23
     :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public k(B)V
-    .locals 1
-
-    .line 1
-    iget v0, p0, LCf/c;->j:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, LO4/c;->k(B)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    and-int/lit16 p1, p1, 0xff
-
-    .line 11
-    .line 12
-    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p1
-
-    .line 16
-    invoke-virtual {p0, p1}, LCf/c;->I0(Ljava/lang/String;)V
-
-    .line 17
-    .line 18
-    .line 19
-    return-void
-
-    .line 20
-    nop
-
-    .line 21
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public x(I)V
-    .locals 1
-
-    .line 1
-    iget v0, p0, LCf/c;->j:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1}, LO4/c;->x(I)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    invoke-static {p1}, Ljava/lang/Integer;->toUnsignedString(I)Ljava/lang/String;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p1
-
-    .line 14
-    invoke-virtual {p0, p1}, LCf/c;->I0(Ljava/lang/String;)V
-
-    .line 15
-    .line 16
-    .line 17
-    return-void
-
-    .line 18
-    nop
-
-    .line 19
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public z(J)V
-    .locals 1
-
-    .line 1
-    iget v0, p0, LCf/c;->j:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0, p1, p2}, LO4/c;->z(J)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    invoke-static {p1, p2}, Ljava/lang/Long;->toUnsignedString(J)Ljava/lang/String;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p1
-
-    .line 14
-    invoke-virtual {p0, p1}, LCf/c;->I0(Ljava/lang/String;)V
-
-    .line 15
-    .line 16
-    .line 17
-    return-void
-
-    .line 18
-    nop
-
-    .line 19
-    :pswitch_data_0
-    .packed-switch 0x1
+    .packed-switch 0x0
         :pswitch_0
     .end packed-switch
 .end method

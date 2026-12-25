@@ -1,8 +1,8 @@
 package com.huawei.hms.common.api;
 
-import p109h8.e;
+import p112h8.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class CommonStatusCodes {
     public static final int API_NOT_CONNECTED = 17;
@@ -25,20 +25,20 @@ public class CommonStatusCodes {
     public static final int SUCCESS_CACHE = -1;
     public static final int TIMEOUT = 15;
 
-    public static String getStatusCodeString(int i10) {
-        if (i10 == -1) {
+    public static String getStatusCodeString(int i7) {
+        if (i7 == -1) {
             return "SUCCESS_CACHE";
         }
-        if (i10 == 0) {
+        if (i7 == 0) {
             return "SUCCESS";
         }
-        if (i10 == 10) {
+        if (i7 == 10) {
             return "DEVELOPER_ERROR";
         }
-        if (i10 == 9004) {
+        if (i7 == 9004) {
             return "DEAD_CLIENT";
         }
-        switch (i10) {
+        switch (i7) {
             case 2:
                 return "SERVICE_VERSION_UPDATE_REQUIRED";
             case 3:
@@ -54,7 +54,7 @@ public class CommonStatusCodes {
             case 8:
                 return "INTERNAL_ERROR";
             default:
-                switch (i10) {
+                switch (i7) {
                     case 13:
                         return "ERROR";
                     case 14:
@@ -66,7 +66,7 @@ public class CommonStatusCodes {
                     case 17:
                         return "API_NOT_CONNECTED";
                     default:
-                        return e.i(i10, "unknown status code: ");
+                        return e.i(i7, "unknown status code: ");
                 }
         }
     }

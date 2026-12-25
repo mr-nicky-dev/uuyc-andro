@@ -1,30 +1,29 @@
 package C3;
 
-import N6.f;
-import U7.e;
+import Qf.d;
 import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Proxy;
 import org.chromium.support_lib_boundary.WebViewProviderFactoryBoundaryInterface;
-import p223p4.g;
+import p151k8.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final b f3392a;
+    public static final b f3129a;
 
     static {
-        b fVar;
+        b cVar;
         try {
-            InvocationHandler invocationHandlerS = g.s();
-            fVar = new e((WebViewProviderFactoryBoundaryInterface) (invocationHandlerS == null ? null : WebViewProviderFactoryBoundaryInterface.class.cast(Proxy.newProxyInstance(Yf.a.class.getClassLoader(), new Class[]{WebViewProviderFactoryBoundaryInterface.class}, invocationHandlerS))));
+            InvocationHandler invocationHandlerL = d.l();
+            cVar = new p281t8.b(2, (WebViewProviderFactoryBoundaryInterface) (invocationHandlerL == null ? null : WebViewProviderFactoryBoundaryInterface.class.cast(Proxy.newProxyInstance(p015ag.a.class.getClassLoader(), new Class[]{WebViewProviderFactoryBoundaryInterface.class}, invocationHandlerL))));
         } catch (ClassNotFoundException unused) {
-            fVar = new f();
+            cVar = new c(2);
         } catch (IllegalAccessException | NoSuchMethodException | InvocationTargetException e5) {
             throw new RuntimeException(e5);
         }
-        f3392a = fVar;
+        f3129a = cVar;
     }
 }

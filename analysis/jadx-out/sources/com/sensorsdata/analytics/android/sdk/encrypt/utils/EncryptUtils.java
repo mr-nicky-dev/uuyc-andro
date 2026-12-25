@@ -17,7 +17,7 @@ import javax.crypto.KeyGenerator;
 import javax.crypto.spec.IvParameterSpec;
 import javax.crypto.spec.SecretKeySpec;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class EncryptUtils {
     private static final String TAG = "SensorsDataEncrypt";
@@ -61,17 +61,17 @@ public class EncryptUtils {
             }
             int length = bArr.length;
             ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-            int i10 = 0;
+            int i7 = 0;
             while (true) {
-                int i11 = length - i10;
-                if (i11 <= 0) {
+                int i10 = length - i7;
+                if (i10 <= 0) {
                     byte[] byteArray = byteArrayOutputStream.toByteArray();
                     byteArrayOutputStream.close();
                     return new String(Base64Coder.encode(byteArray));
                 }
-                byte[] bArrDoFinal = i11 > 245 ? cipher.doFinal(bArr, i10, 245) : cipher.doFinal(bArr, i10, i11);
+                byte[] bArrDoFinal = i10 > 245 ? cipher.doFinal(bArr, i7, 245) : cipher.doFinal(bArr, i7, i10);
                 byteArrayOutputStream.write(bArrDoFinal, 0, bArrDoFinal.length);
-                i10 += 245;
+                i7 += 245;
             }
         } catch (Exception e5) {
             SALog.printStackTrace(e5);

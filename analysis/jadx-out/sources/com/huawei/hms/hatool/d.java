@@ -5,9 +5,9 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.text.TextUtils;
 import java.util.Map;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @SuppressLint({"ApplySharedPref"})
 public class d {
@@ -28,9 +28,9 @@ public class d {
         String packageName = context.getPackageName();
         String strN = a1.n("_hms_config_tag", "oper");
         if (TextUtils.isEmpty(strN)) {
-            return AbstractC2594p.e("hms_", str, "_", packageName);
+            return AbstractC2552p.e("hms_", str, "_", packageName);
         }
-        StringBuilder sbI = AbstractC2594p.i("hms_", str, "_", packageName, "_");
+        StringBuilder sbI = AbstractC2552p.i("hms_", str, "_", packageName, "_");
         sbI.append(strN);
         return sbI.toString();
     }

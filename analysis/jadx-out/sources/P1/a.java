@@ -1,33 +1,33 @@
 package P1;
 
-import Ne.d;
+import Pe.d;
 import java.util.List;
 import java.util.NoSuchElementException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class a {
-    public static String a(List list, String str, d dVar, int i10) {
-        if ((i10 & 1) != 0) {
+    public static String a(List list, String str, d dVar, int i7) {
+        if ((i7 & 1) != 0) {
             str = ", ";
         }
-        String str2 = (i10 & 2) != 0 ? "" : "[\n\t";
-        String str3 = (i10 & 4) == 0 ? "\n]" : "";
-        if ((i10 & 32) != 0) {
+        String str2 = (i7 & 2) != 0 ? "" : "[\n\t";
+        String str3 = (i7 & 4) == 0 ? "\n]" : "";
+        if ((i7 & 32) != 0) {
             dVar = null;
         }
         StringBuilder sb2 = new StringBuilder();
         sb2.append((CharSequence) str2);
         int size = list.size();
-        int i11 = 0;
-        for (int i12 = 0; i12 < size; i12++) {
-            Object obj = list.get(i12);
-            i11++;
-            if (i11 > 1) {
+        int i10 = 0;
+        for (int i11 = 0; i11 < size; i11++) {
+            Object obj = list.get(i11);
+            i10++;
+            if (i10 > 1) {
                 sb2.append((CharSequence) str);
             }
             if (dVar != null) {
-                sb2.append((CharSequence) dVar.e(obj));
+                sb2.append((CharSequence) dVar.f(obj));
             } else if (obj != null ? obj instanceof CharSequence : true) {
                 sb2.append((CharSequence) obj);
             } else if (obj instanceof Character) {

@@ -1,28 +1,24 @@
 .class public final LPb/d;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LPb/e;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public synthetic a:Ljava/lang/Object;
-
-.field public final synthetic b:LPb/f;
-
-.field public c:I
+.field public final a:Landroid/os/Bundle;
 
 
 # direct methods
-.method public constructor <init>(LPb/f;LEe/c;)V
+.method public constructor <init>(Landroid/os/Bundle;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, LPb/d;->b:LPb/f;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
-
     .line 4
+    iput-object p1, p0, LPb/d;->a:Landroid/os/Bundle;
+
     .line 5
     .line 6
     return-void
@@ -30,64 +26,128 @@
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 9
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    iput-object p1, p0, LPb/d;->a:Ljava/lang/Object;
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    iget p1, p0, LPb/d;->c:I
+    if-ne p0, p1, :cond_0
 
+    .line 3
     .line 4
+    return v0
+
     .line 5
-    const/high16 v0, -0x80000000
+    :cond_0
+    instance-of v1, p1, LPb/d;
 
     .line 6
     .line 7
-    or-int/2addr p1, v0
+    const/4 v2, 0x0
 
     .line 8
-    iput p1, p0, LPb/d;->c:I
+    if-nez v1, :cond_1
 
     .line 9
     .line 10
-    const/4 v6, 0x0
+    return v2
 
     .line 11
-    const/4 v7, 0x0
+    :cond_1
+    check-cast p1, LPb/d;
 
     .line 12
-    iget-object v0, p0, LPb/d;->b:LPb/f;
-
     .line 13
-    .line 14
-    const/4 v1, 0x0
+    iget-object v1, p0, LPb/d;->a:Landroid/os/Bundle;
 
+    .line 14
     .line 15
-    const/4 v2, 0x0
+    iget-object p1, p1, LPb/d;->a:Landroid/os/Bundle;
 
     .line 16
-    const/4 v3, 0x0
-
     .line 17
-    const/4 v4, 0x0
+    invoke-static {v1, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
-    const/4 v5, 0x0
-
     .line 19
-    move-object v8, p0
-
     .line 20
-    invoke-virtual/range {v0 .. v8}, LPb/f;->a(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LEe/c;)Ljava/lang/Object;
+    move-result p1
 
     .line 21
+    if-nez p1, :cond_2
+
     .line 22
     .line 23
-    move-result-object p1
+    return v2
 
     .line 24
-    return-object p1
+    :cond_2
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, LPb/d;->a:Landroid/os/Bundle;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "Success(srcData="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, LPb/d;->a:Landroid/os/Bundle;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const/16 v1, 0x29
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    return-object v0
 .end method

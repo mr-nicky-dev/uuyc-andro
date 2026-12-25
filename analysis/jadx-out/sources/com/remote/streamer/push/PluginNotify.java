@@ -1,17 +1,17 @@
 package com.remote.streamer.push;
 
 import A0.AbstractC0055b;
-import Af.T;
-import Af.e0;
-import Oe.f;
-import Oe.k;
-import Z.AbstractC0978a;
-import p286u.AbstractC2594p;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.T;
+import Cf.e0;
+import Qe.f;
+import Qe.k;
+import Z.AbstractC0945a;
+import p287u.AbstractC2552p;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class PluginNotify extends PushMsg {
@@ -19,7 +19,7 @@ public final class PluginNotify extends PushMsg {
     public static final Companion Companion = new Companion(null);
     private final Data data;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -33,7 +33,7 @@ public final class PluginNotify extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class Data {
         public static final int $stable = 0;
@@ -45,7 +45,7 @@ public final class PluginNotify extends PushMsg {
         private final String pluginId;
         private final String title;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -59,56 +59,56 @@ public final class PluginNotify extends PushMsg {
             }
         }
 
-        public /* synthetic */ Data(int i10, String str, String str2, String str3, String str4, String str5, String str6, e0 e0Var) {
-            if (8 != (i10 & 8)) {
-                T.g(i10, 8, PluginNotify$Data$$serializer.INSTANCE.getDescriptor());
+        public /* synthetic */ Data(int i7, String str, String str2, String str3, String str4, String str5, String str6, e0 e0Var) {
+            if (8 != (i7 & 8)) {
+                T.g(i7, 8, PluginNotify$Data$$serializer.INSTANCE.getDescriptor());
                 throw null;
             }
-            if ((i10 & 1) == 0) {
+            if ((i7 & 1) == 0) {
                 this.notifyEvent = "";
             } else {
                 this.notifyEvent = str;
             }
-            if ((i10 & 2) == 0) {
+            if ((i7 & 2) == 0) {
                 this.title = "";
             } else {
                 this.title = str2;
             }
-            if ((i10 & 4) == 0) {
+            if ((i7 & 4) == 0) {
                 this.content = "";
             } else {
                 this.content = str3;
             }
             this.deviceId = str4;
-            if ((i10 & 16) == 0) {
+            if ((i7 & 16) == 0) {
                 this.pluginId = "";
             } else {
                 this.pluginId = str5;
             }
-            if ((i10 & 32) == 0) {
+            if ((i7 & 32) == 0) {
                 this.platform = "";
             } else {
                 this.platform = str6;
             }
         }
 
-        public static /* synthetic */ Data copy$default(Data data, String str, String str2, String str3, String str4, String str5, String str6, int i10, Object obj) {
-            if ((i10 & 1) != 0) {
+        public static /* synthetic */ Data copy$default(Data data, String str, String str2, String str3, String str4, String str5, String str6, int i7, Object obj) {
+            if ((i7 & 1) != 0) {
                 str = data.notifyEvent;
             }
-            if ((i10 & 2) != 0) {
+            if ((i7 & 2) != 0) {
                 str2 = data.title;
             }
-            if ((i10 & 4) != 0) {
+            if ((i7 & 4) != 0) {
                 str3 = data.content;
             }
-            if ((i10 & 8) != 0) {
+            if ((i7 & 8) != 0) {
                 str4 = data.deviceId;
             }
-            if ((i10 & 16) != 0) {
+            if ((i7 & 16) != 0) {
                 str5 = data.pluginId;
             }
-            if ((i10 & 32) != 0) {
+            if ((i7 & 32) != 0) {
                 str6 = data.platform;
             }
             String str7 = str5;
@@ -116,24 +116,24 @@ public final class PluginNotify extends PushMsg {
             return data.copy(str, str2, str3, str4, str7, str8);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, p371zf.b bVar, g gVar) {
-            if (bVar.g(gVar) || !k.a(data.notifyEvent, "")) {
-                bVar.m(gVar, 0, data.notifyEvent);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, Bf.b bVar, g gVar) {
+            if (bVar.p(gVar) || !k.a(data.notifyEvent, "")) {
+                bVar.k(gVar, 0, data.notifyEvent);
             }
-            if (bVar.g(gVar) || !k.a(data.title, "")) {
-                bVar.m(gVar, 1, data.title);
+            if (bVar.p(gVar) || !k.a(data.title, "")) {
+                bVar.k(gVar, 1, data.title);
             }
-            if (bVar.g(gVar) || !k.a(data.content, "")) {
-                bVar.m(gVar, 2, data.content);
+            if (bVar.p(gVar) || !k.a(data.content, "")) {
+                bVar.k(gVar, 2, data.content);
             }
-            bVar.m(gVar, 3, data.deviceId);
-            if (bVar.g(gVar) || !k.a(data.pluginId, "")) {
-                bVar.m(gVar, 4, data.pluginId);
+            bVar.k(gVar, 3, data.deviceId);
+            if (bVar.p(gVar) || !k.a(data.pluginId, "")) {
+                bVar.k(gVar, 4, data.pluginId);
             }
-            if (!bVar.g(gVar) && k.a(data.platform, "")) {
+            if (!bVar.p(gVar) && k.a(data.platform, "")) {
                 return;
             }
-            bVar.m(gVar, 5, data.platform);
+            bVar.k(gVar, 5, data.platform);
         }
 
         public final String component1() {
@@ -216,9 +216,9 @@ public final class PluginNotify extends PushMsg {
             String str4 = this.deviceId;
             String str5 = this.pluginId;
             String str6 = this.platform;
-            StringBuilder sbI = AbstractC2594p.i("Data(notifyEvent=", str, ", title=", str2, ", content=");
-            AbstractC0978a.w(sbI, str3, ", deviceId=", str4, ", pluginId=");
-            return AbstractC0978a.o(sbI, str5, ", platform=", str6, ")");
+            StringBuilder sbI = AbstractC2552p.i("Data(notifyEvent=", str, ", title=", str2, ", content=");
+            AbstractC0945a.v(sbI, str3, ", deviceId=", str4, ", pluginId=");
+            return AbstractC0945a.o(sbI, str5, ", platform=", str6, ")");
         }
 
         public Data(String str, String str2, String str3, String str4, String str5, String str6) {
@@ -236,8 +236,8 @@ public final class PluginNotify extends PushMsg {
             this.platform = str6;
         }
 
-        public /* synthetic */ Data(String str, String str2, String str3, String str4, String str5, String str6, int i10, f fVar) {
-            this((i10 & 1) != 0 ? "" : str, (i10 & 2) != 0 ? "" : str2, (i10 & 4) != 0 ? "" : str3, str4, (i10 & 16) != 0 ? "" : str5, (i10 & 32) != 0 ? "" : str6);
+        public /* synthetic */ Data(String str, String str2, String str3, String str4, String str5, String str6, int i7, f fVar) {
+            this((i7 & 1) != 0 ? "" : str, (i7 & 2) != 0 ? "" : str2, (i7 & 4) != 0 ? "" : str3, str4, (i7 & 16) != 0 ? "" : str5, (i7 & 32) != 0 ? "" : str6);
         }
 
         public static /* synthetic */ void getContent$annotations() {
@@ -260,25 +260,25 @@ public final class PluginNotify extends PushMsg {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ PluginNotify(int i10, Data data, e0 e0Var) {
-        super(i10, e0Var);
-        if (1 != (i10 & 1)) {
-            T.g(i10, 1, PluginNotify$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ PluginNotify(int i7, Data data, e0 e0Var) {
+        super(i7, e0Var);
+        if (1 != (i7 & 1)) {
+            T.g(i7, 1, PluginNotify$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
         this.data = data;
     }
 
-    public static /* synthetic */ PluginNotify copy$default(PluginNotify pluginNotify, Data data, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ PluginNotify copy$default(PluginNotify pluginNotify, Data data, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             data = pluginNotify.data;
         }
         return pluginNotify.copy(data);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(PluginNotify pluginNotify, p371zf.b bVar, g gVar) {
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(PluginNotify pluginNotify, Bf.b bVar, g gVar) {
         PushMsg.write$Self(pluginNotify, bVar, gVar);
-        bVar.D(gVar, 0, PluginNotify$Data$$serializer.INSTANCE, pluginNotify.data);
+        bVar.r(gVar, 0, PluginNotify$Data$$serializer.INSTANCE, pluginNotify.data);
     }
 
     public final Data component1() {

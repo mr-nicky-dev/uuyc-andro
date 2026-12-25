@@ -1,6 +1,6 @@
 .class public final Ly0/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lu0/g;
@@ -9,7 +9,7 @@
 # instance fields
 .field public final a:Ly0/e;
 
-.field public final b:Lgf/h;
+.field public final b:Ljf/h;
 
 
 # direct methods
@@ -35,7 +35,7 @@
     const/4 v1, 0x0
 
     .line 9
-    invoke-static {v1, v0, p1}, LE/e;->f(IILgf/a;)Lgf/h;
+    invoke-static {v1, v0, p1}, LD5/a;->d(IILjf/a;)Ljf/h;
 
     .line 10
     .line 11
@@ -43,7 +43,7 @@
     move-result-object p1
 
     .line 13
-    iput-object p1, p0, Ly0/b;->b:Lgf/h;
+    iput-object p1, p0, Ly0/b;->b:Ljf/h;
 
     .line 14
     .line 15
@@ -56,15 +56,15 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Ly0/b;->b:Lgf/h;
+    iget-object v0, p0, Ly0/b;->b:Ljf/h;
 
     .line 2
     .line 3
-    sget-object v1, Lye/A;->a:Lye/A;
+    sget-object v1, LAe/C;->a:LAe/C;
 
     .line 4
     .line 5
-    invoke-interface {v0, v1}, Lgf/y;->m(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v1}, Ljf/y;->o(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 6
     .line 7

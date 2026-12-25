@@ -13,7 +13,7 @@ import java.util.HashMap;
 import java.util.Map;
 import p209o7.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class HuaweiApiAvailability {
     public static final String ACTIVITY_NAME = "com.huawei.hms.core.activity.JumpActivity";
@@ -87,51 +87,51 @@ public abstract class HuaweiApiAvailability {
         return servicesVersionCode;
     }
 
-    public static void setServicesVersionCode(int i10) {
-        servicesVersionCode = i10;
+    public static void setServicesVersionCode(int i7) {
+        servicesVersionCode = i7;
     }
 
     public abstract e checkApiAccessible(HuaweiApi<?> huaweiApi, HuaweiApi<?>... huaweiApiArr);
 
     public abstract e checkApiAccessible(HuaweiApiCallable huaweiApiCallable, HuaweiApiCallable... huaweiApiCallableArr);
 
-    public abstract PendingIntent getErrPendingIntent(Context context, int i10, int i11);
+    public abstract PendingIntent getErrPendingIntent(Context context, int i7, int i10);
 
     public abstract PendingIntent getErrPendingIntent(Context context, ConnectionResult connectionResult);
 
-    public abstract Dialog getErrorDialog(Activity activity, int i10, int i11);
+    public abstract Dialog getErrorDialog(Activity activity, int i7, int i10);
 
-    public abstract Dialog getErrorDialog(Activity activity, int i10, int i11, DialogInterface.OnCancelListener onCancelListener);
+    public abstract Dialog getErrorDialog(Activity activity, int i7, int i10, DialogInterface.OnCancelListener onCancelListener);
 
-    public abstract String getErrorString(int i10);
+    public abstract String getErrorString(int i7);
 
     public abstract e getHuaweiServicesReady(Activity activity);
 
-    public abstract Intent getResolveErrorIntent(Activity activity, int i10);
+    public abstract Intent getResolveErrorIntent(Activity activity, int i7);
 
-    public abstract PendingIntent getResolveErrorPendingIntent(Activity activity, int i10);
+    public abstract PendingIntent getResolveErrorPendingIntent(Activity activity, int i7);
 
     public abstract int isHuaweiMobileNoticeAvailable(Context context);
 
     public abstract int isHuaweiMobileServicesAvailable(Context context);
 
-    public abstract int isHuaweiMobileServicesAvailable(Context context, int i10);
+    public abstract int isHuaweiMobileServicesAvailable(Context context, int i7);
 
-    public abstract boolean isUserResolvableError(int i10);
+    public abstract boolean isUserResolvableError(int i7);
 
-    public abstract boolean isUserResolvableError(int i10, PendingIntent pendingIntent);
+    public abstract boolean isUserResolvableError(int i7, PendingIntent pendingIntent);
 
     public abstract void popupErrNotification(Context context, ConnectionResult connectionResult);
 
-    public abstract void resolveError(Activity activity, int i10, int i11);
+    public abstract void resolveError(Activity activity, int i7, int i10);
 
-    public abstract void resolveError(Activity activity, int i10, int i11, PendingIntent pendingIntent);
+    public abstract void resolveError(Activity activity, int i7, int i10, PendingIntent pendingIntent);
 
-    public abstract boolean showErrorDialogFragment(Activity activity, int i10, int i11);
+    public abstract boolean showErrorDialogFragment(Activity activity, int i7, int i10);
 
-    public abstract boolean showErrorDialogFragment(Activity activity, int i10, int i11, DialogInterface.OnCancelListener onCancelListener);
+    public abstract boolean showErrorDialogFragment(Activity activity, int i7, int i10, DialogInterface.OnCancelListener onCancelListener);
 
-    public abstract boolean showErrorDialogFragment(Activity activity, int i10, Fragment fragment, int i11, DialogInterface.OnCancelListener onCancelListener);
+    public abstract boolean showErrorDialogFragment(Activity activity, int i7, Fragment fragment, int i10, DialogInterface.OnCancelListener onCancelListener);
 
-    public abstract void showErrorNotification(Context context, int i10);
+    public abstract void showErrorNotification(Context context, int i7);
 }

@@ -1,97 +1,97 @@
 package Q3;
 
-import Bc.n;
-import ef.A0;
-import p068e9.B0;
-import p068e9.L4;
-import p098g9.Y;
-import p115hf.C1966a;
-import p115hf.C1976k;
-import p115hf.InterfaceC1972g;
-import p115hf.InterfaceC1973h;
-import p145jf.k;
-import p145jf.s;
-import p357ye.A;
+import Ae.C;
+import Bg.t;
+import p085f9.B0;
+import p085f9.Y1;
+import p104gf.A0;
+import p113h9.U;
+import p158kf.C2148a;
+import p158kf.C2158k;
+import p158kf.InterfaceC2154g;
+import p158kf.InterfaceC2155h;
+import p173lf.k;
+import p173lf.s;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class i implements InterfaceC1972g {
+public final class i implements InterfaceC2154g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f11579a;
+    public final /* synthetic */ int f11596a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Object f11580b;
+    public final Object f11597b;
 
-    public /* synthetic */ i(int i10, Object obj) {
-        this.f11579a = i10;
-        this.f11580b = obj;
+    public /* synthetic */ i(int i7, Object obj) {
+        this.f11596a = i7;
+        this.f11597b = obj;
     }
 
     /* JADX WARN: Code duplicated, block: B:19:0x0052  */
-    /* JADX WARN: Type inference failed for: r7v10, types: [Ee.i, Ne.f] */
-    @Override // p115hf.InterfaceC1972g
-    public final Object d(InterfaceC1973h interfaceC1973h, Ce.d dVar) throws Throwable {
-        C1966a c1966a;
+    /* JADX WARN: Type inference failed for: r7v10, types: [Ge.j, Pe.f] */
+    @Override // p158kf.InterfaceC2154g
+    public final Object a(InterfaceC2155h interfaceC2155h, Ee.e eVar) throws Throwable {
+        C2148a c2148a;
         Throwable th;
         s sVar;
-        switch (this.f11579a) {
+        switch (this.f11596a) {
             case 0:
-                InterfaceC1972g[] interfaceC1972gArr = (InterfaceC1972g[]) this.f11580b;
-                Object objA = p145jf.c.a(dVar, new D3.a(6, interfaceC1972gArr), new h(3, (Ce.d) null), interfaceC1973h, interfaceC1972gArr);
-                return objA == De.a.f4909a ? objA : A.f48718a;
+                InterfaceC2154g[] interfaceC2154gArr = (InterfaceC2154g[]) this.f11597b;
+                Object objA = p173lf.c.a(eVar, new t(8, interfaceC2154gArr), new h(3, (Ee.e) null), interfaceC2155h, interfaceC2154gArr);
+                return objA == Fe.a.f6699a ? objA : C.f1672a;
             case 1:
-                Object objD = ((n) this.f11580b).d(new B0(interfaceC1973h, 15), dVar);
-                return objD == De.a.f4909a ? objD : A.f48718a;
+                Object objA2 = ((Ad.g) this.f11597b).a(new B0(interfaceC2155h, 16), eVar);
+                return objA2 == Fe.a.f6699a ? objA2 : C.f1672a;
             case 2:
-                Object objB = interfaceC1973h.b(this.f11580b, dVar);
-                return objB == De.a.f4909a ? objB : A.f48718a;
+                Object objB = interfaceC2155h.b(this.f11597b, eVar);
+                return objB == Fe.a.f6699a ? objB : C.f1672a;
             case 3:
-                if (dVar instanceof C1966a) {
-                    c1966a = (C1966a) dVar;
-                    int i10 = c1966a.f37123d;
-                    if ((i10 & Integer.MIN_VALUE) != 0) {
-                        c1966a.f37123d = i10 - Integer.MIN_VALUE;
+                if (eVar instanceof C2148a) {
+                    c2148a = (C2148a) eVar;
+                    int i7 = c2148a.f40471d;
+                    if ((i7 & Integer.MIN_VALUE) != 0) {
+                        c2148a.f40471d = i7 - Integer.MIN_VALUE;
                     } else {
-                        c1966a = new C1966a(this, dVar);
+                        c2148a = new C2148a(this, eVar);
                     }
                 } else {
-                    c1966a = new C1966a(this, dVar);
+                    c2148a = new C2148a(this, eVar);
                 }
-                Object obj = c1966a.f37121b;
-                De.a aVar = De.a.f4909a;
-                int i11 = c1966a.f37123d;
-                A a10 = A.f48718a;
-                if (i11 != 0) {
-                    if (i11 != 1) {
+                Object obj = c2148a.f40469b;
+                Fe.a aVar = Fe.a.f6699a;
+                int i10 = c2148a.f40471d;
+                C c10 = C.f1672a;
+                if (i10 != 0) {
+                    if (i10 != 1) {
                         throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
                     }
-                    sVar = c1966a.f37120a;
+                    sVar = c2148a.f40468a;
                     try {
-                        p179m5.b.R(obj);
+                        Y4.b.P(obj);
                         sVar.releaseIntercepted();
-                        return a10;
+                        return c10;
                     } catch (Throwable th2) {
                         th = th2;
                         sVar.releaseIntercepted();
                         throw th;
                     }
                 }
-                p179m5.b.R(obj);
-                s sVar2 = new s(interfaceC1973h, c1966a.getContext());
+                Y4.b.P(obj);
+                s sVar2 = new s(interfaceC2155h, c2148a.getContext());
                 try {
-                    c1966a.f37120a = sVar2;
-                    c1966a.f37123d = 1;
-                    Object objInvoke = ((Ee.i) this.f11580b).invoke(sVar2, c1966a);
+                    c2148a.f40468a = sVar2;
+                    c2148a.f40471d = 1;
+                    Object objInvoke = ((Ge.j) this.f11597b).invoke(sVar2, c2148a);
                     if (objInvoke != aVar) {
-                        objInvoke = a10;
+                        objInvoke = c10;
                     }
                     if (objInvoke == aVar) {
                         return aVar;
                     }
                     sVar = sVar2;
                     sVar.releaseIntercepted();
-                    return a10;
+                    return c10;
                 } catch (Throwable th3) {
                     th = th3;
                     sVar = sVar2;
@@ -99,19 +99,19 @@ public final class i implements InterfaceC1972g {
                     throw th;
                 }
             case 4:
-                L4 l10 = new L4((C1976k) this.f11580b, interfaceC1973h, null, 8);
-                A0 a11 = new A0(dVar.getContext(), dVar, 1);
-                Object objK = p020b5.b.K(a11, true, a11, l10);
-                return objK == De.a.f4909a ? objK : A.f48718a;
+                Y1 y6 = new Y1((C2158k) this.f11597b, interfaceC2155h, (Ee.e) null, 12);
+                A0 a10 = new A0(eVar.getContext(), eVar, 1);
+                Object objX = p015ag.a.x(a10, true, a10, y6);
+                return objX == Fe.a.f6699a ? objX : C.f1672a;
             default:
-                Object objD2 = ((k) this.f11580b).d(new Y(interfaceC1973h, 16), dVar);
-                return objD2 == De.a.f4909a ? objD2 : A.f48718a;
+                Object objA3 = ((k) this.f11597b).a(new U(interfaceC2155h, 21), eVar);
+                return objA3 == Fe.a.f6699a ? objA3 : C.f1672a;
         }
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public i(Ne.f fVar) {
-        this.f11579a = 3;
-        this.f11580b = (Ee.i) fVar;
+    public i(Pe.f fVar) {
+        this.f11596a = 3;
+        this.f11597b = (Ge.j) fVar;
     }
 }

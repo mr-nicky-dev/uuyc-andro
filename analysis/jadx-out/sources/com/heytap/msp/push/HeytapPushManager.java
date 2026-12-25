@@ -113,8 +113,8 @@ public class HeytapPushManager {
         register(context, str, str2, null, iCallBackResultService);
     }
 
-    public static void requestNotificationAdvance(Activity activity, INotificationPermissionCallback iNotificationPermissionCallback, int i10) {
-        PushService.getInstance().requestNotificationAdvance(activity, iNotificationPermissionCallback, i10);
+    public static void requestNotificationAdvance(Activity activity, INotificationPermissionCallback iNotificationPermissionCallback, int i7) {
+        PushService.getInstance().requestNotificationAdvance(activity, iNotificationPermissionCallback, i7);
     }
 
     @Deprecated
@@ -130,16 +130,16 @@ public class HeytapPushManager {
         PushService.getInstance().setAppKeySecret(str, str2);
     }
 
-    public static void setNotificationType(int i10) {
-        setNotificationType(i10, null);
+    public static void setNotificationType(int i7) {
+        setNotificationType(i7, null);
     }
 
     public static void setPushCallback(ICallBackResultService iCallBackResultService) {
         PushService.getInstance().setPushCallback(iCallBackResultService);
     }
 
-    public static void setPushTime(List<Integer> list, int i10, int i11, int i12, int i13) {
-        setPushTime(list, i10, i11, i12, i13, null);
+    public static void setPushTime(List<Integer> list, int i7, int i10, int i11, int i12) {
+        setPushTime(list, i7, i10, i11, i12, null);
     }
 
     public static void setRegisterID(String str) {
@@ -191,12 +191,12 @@ public class HeytapPushManager {
         PushService.getInstance().resumePush(jSONObject);
     }
 
-    public static void setNotificationType(int i10, JSONObject jSONObject) {
-        PushService.getInstance().setNotificationType(i10, jSONObject);
+    public static void setNotificationType(int i7, JSONObject jSONObject) {
+        PushService.getInstance().setNotificationType(i7, jSONObject);
     }
 
-    public static void setPushTime(List<Integer> list, int i10, int i11, int i12, int i13, JSONObject jSONObject) {
-        PushService.getInstance().setPushTime(list, i10, i11, i12, i13, jSONObject);
+    public static void setPushTime(List<Integer> list, int i7, int i10, int i11, int i12, JSONObject jSONObject) {
+        PushService.getInstance().setPushTime(list, i7, i10, i11, i12, jSONObject);
     }
 
     @Deprecated

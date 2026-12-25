@@ -1,5 +1,6 @@
 package com.meizu.cloud.pushsdk.notification;
 
+import Z.AbstractC0945a;
 import android.annotation.SuppressLint;
 import android.annotation.TargetApi;
 import android.app.Notification;
@@ -24,39 +25,39 @@ import com.huawei.hms.push.constant.RemoteMessageConst;
 import com.meizu.cloud.pushinternal.DebugLogger;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 import com.meizu.cloud.pushsdk.handler.MessageV3;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.meizu.cloud.pushsdk.notification.model.AdvanceSetting;
 import com.meizu.cloud.pushsdk.notification.model.AdvanceSettingEx;
 import com.meizu.cloud.pushsdk.util.MinSdkChecker;
 import com.meizu.cloud.pushsdk.util.MzSystemUtils;
 import com.tencent.mm.opensdk.modelmsg.WXVideoFileObject;
 import org.json.JSONObject;
-import p032c0.c0;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes.dex */
 public abstract class a implements c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    protected final Context f27046a;
+    protected final Context f26275a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    protected final PushNotificationBuilder f27047b;
+    protected final PushNotificationBuilder f26276b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final NotificationManager f27048c;
+    private final NotificationManager f26277c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final Handler f27049d;
+    private final Handler f26278d;
 
     public a(Context context, PushNotificationBuilder pushNotificationBuilder) {
-        this.f27047b = pushNotificationBuilder;
-        this.f27046a = context;
-        this.f27049d = new Handler(context.getMainLooper());
-        this.f27048c = (NotificationManager) context.getSystemService(RemoteMessageConst.NOTIFICATION);
+        this.f26276b = pushNotificationBuilder;
+        this.f26275a = context;
+        this.f26278d = new Handler(context.getMainLooper());
+        this.f26277c = (NotificationManager) context.getSystemService(RemoteMessageConst.NOTIFICATION);
     }
 
     private Notification a(MessageV3 messageV3, PendingIntent pendingIntent, PendingIntent pendingIntent2, PendingIntent pendingIntent3) {
-        Notification.Builder builder = new Notification.Builder(this.f27046a);
+        Notification.Builder builder = new Notification.Builder(this.f26275a);
         a(builder, messageV3, pendingIntent, pendingIntent2);
         c(builder, messageV3);
         b(builder, messageV3);
@@ -72,14 +73,14 @@ public abstract class a implements c {
     @TargetApi(23)
     private Icon b(String str) {
         try {
-            int identifier = this.f27046a.getPackageManager().getResourcesForApplication(str).getIdentifier(PushConstants.MZ_PUSH_NOTIFICATION_SMALL_ICON, "drawable", str);
+            int identifier = this.f26275a.getPackageManager().getResourcesForApplication(str).getIdentifier(PushConstants.MZ_PUSH_NOTIFICATION_SMALL_ICON, "drawable", str);
             if (identifier == 0) {
                 return null;
             }
             DebugLogger.i("AbstractPushNotification", "get " + str + " smallIcon success resId " + identifier);
             return Icon.createWithResource(str, identifier);
         } catch (Exception e5) {
-            c0.u(e5, c0.k("cannot load smallIcon form package ", str, " Error message "), "AbstractPushNotification");
+            AbstractC0945a.y(e5, e.j("cannot load smallIcon form package ", str, " Error message "), "AbstractPushNotification");
             return null;
         }
     }
@@ -100,7 +101,7 @@ public abstract class a implements c {
     private void d(Notification.Builder builder, MessageV3 messageV3) {
         String string;
         String string2;
-        int i10;
+        int i7;
         if (MinSdkChecker.isSupportNotificationChannel()) {
             AdvanceSetting advanceSetting = messageV3.getAdvanceSetting();
             AdvanceSettingEx advanceSettingEx = messageV3.getAdvanceSettingEx();
@@ -109,29 +110,29 @@ public abstract class a implements c {
                 priorityDisplay = 1;
             }
             if (priorityDisplay != -2) {
-                i10 = 2;
+                i7 = 2;
                 if (priorityDisplay == -1) {
                     string = "mz_push_notification_channel_low";
                     string2 = "MEIZUPUSHLOW";
                 } else if (priorityDisplay == 1) {
                     string = "mz_push_notification_channel_high";
                     string2 = "MEIZUPUSHHIGH";
-                    i10 = 4;
+                    i7 = 4;
                 } else if (priorityDisplay != 2) {
                     string = "mz_push_notification_channel";
                     string2 = "MEIZUPUSH";
-                    i10 = 3;
+                    i7 = 3;
                 } else {
                     string = "mz_push_notification_channel_max";
                     string2 = "MEIZUPUSHMAX";
-                    i10 = 5;
+                    i7 = 5;
                 }
             } else {
                 string = "mz_push_notification_channel_min";
                 string2 = "MEIZUPUSHMIN";
-                i10 = 1;
+                i7 = 1;
             }
-            Uri uriB = advanceSettingEx.getSoundTitle() != null ? com.meizu.cloud.pushsdk.notification.c.b.b(this.f27046a, advanceSettingEx.getSoundTitle()) : null;
+            Uri uriB = advanceSettingEx.getSoundTitle() != null ? com.meizu.cloud.pushsdk.notification.c.b.b(this.f26275a, advanceSettingEx.getSoundTitle()) : null;
             if (!advanceSetting.getNotifyType().isSound() && advanceSettingEx.getSoundTitle() == null) {
                 string = string.concat("_mute");
                 string2 = string2.concat("_MUTE");
@@ -143,12 +144,12 @@ public abstract class a implements c {
                 sbP2.append(advanceSettingEx.getSoundTitle().toUpperCase());
                 string2 = sbP2.toString();
             }
-            StringBuilder sbI = AbstractC2594p.i("notification channel builder, channelId: ", string, ", channelName: ", string2, ", importance:");
-            sbI.append(i10);
+            StringBuilder sbI = AbstractC2552p.i("notification channel builder, channelId: ", string, ", channelName: ", string2, ", importance:");
+            sbI.append(i7);
             sbI.append(", sound: ");
             sbI.append(uriB);
             DebugLogger.e("AbstractPushNotification", sbI.toString());
-            NotificationChannel notificationChannel = new NotificationChannel(string, string2, i10);
+            NotificationChannel notificationChannel = new NotificationChannel(string, string2, i7);
             notificationChannel.enableLights(true);
             notificationChannel.setLightColor(-16711936);
             notificationChannel.setShowBadge(true);
@@ -158,7 +159,7 @@ public abstract class a implements c {
             } else if (uriB != null) {
                 notificationChannel.setSound(uriB, Notification.AUDIO_ATTRIBUTES_DEFAULT);
             }
-            this.f27048c.createNotificationChannel(notificationChannel);
+            this.f26277c.createNotificationChannel(notificationChannel);
             builder.setChannelId(string);
         }
     }
@@ -168,9 +169,9 @@ public abstract class a implements c {
         intent.setData(Uri.parse("custom://" + System.currentTimeMillis()));
         intent.putExtra(PushConstants.MZ_PUSH_PRIVATE_MESSAGE, messageV3);
         intent.putExtra("method", PushConstants.MZ_PUSH_MESSAGE_METHOD_ACTION_NOTIFICATION_DELETE);
-        intent.setClassName(messageV3.getPackageName(), MzSystemUtils.findReceiver(this.f27046a, PushConstants.MZ_PUSH_ON_MESSAGE_ACTION, messageV3.getPackageName()));
+        intent.setClassName(messageV3.getPackageName(), MzSystemUtils.findReceiver(this.f26275a, PushConstants.MZ_PUSH_ON_MESSAGE_ACTION, messageV3.getPackageName()));
         intent.setAction(PushConstants.MZ_PUSH_ON_MESSAGE_ACTION);
-        return PendingIntent.getBroadcast(this.f27046a, 0, intent, WXVideoFileObject.FILE_SIZE_LIMIT);
+        return PendingIntent.getBroadcast(this.f26275a, 0, intent, WXVideoFileObject.FILE_SIZE_LIMIT);
     }
 
     private PendingIntent f(MessageV3 messageV3) {
@@ -178,9 +179,9 @@ public abstract class a implements c {
         intent.setData(Uri.parse("custom://" + System.currentTimeMillis()));
         intent.putExtra(PushConstants.MZ_PUSH_PRIVATE_MESSAGE, messageV3);
         intent.putExtra("method", PushConstants.MZ_PUSH_MESSAGE_METHOD_ACTION_NOTIFICATION_CLOSE);
-        intent.setClassName(messageV3.getPackageName(), MzSystemUtils.findReceiver(this.f27046a, PushConstants.MZ_PUSH_ON_MESSAGE_ACTION, messageV3.getPackageName()));
+        intent.setClassName(messageV3.getPackageName(), MzSystemUtils.findReceiver(this.f26275a, PushConstants.MZ_PUSH_ON_MESSAGE_ACTION, messageV3.getPackageName()));
         intent.setAction(PushConstants.MZ_PUSH_ON_MESSAGE_ACTION);
-        return PendingIntent.getBroadcast(this.f27046a, 0, intent, WXVideoFileObject.FILE_SIZE_LIMIT);
+        return PendingIntent.getBroadcast(this.f26275a, 0, intent, WXVideoFileObject.FILE_SIZE_LIMIT);
     }
 
     private PendingIntent g(MessageV3 messageV3) {
@@ -195,9 +196,9 @@ public abstract class a implements c {
         intent.putExtra(PushConstants.MZ_PUSH_WHITE_LIST, messageV3.getWhiteList());
         intent.putExtra(PushConstants.MZ_PUSH_DELAYED_REPORT_MILLIS, messageV3.getDelayedReportMillis());
         intent.putExtra("method", PushConstants.MZ_PUSH_MESSAGE_METHOD_ACTION_NOTIFICATION_STATE);
-        intent.setClassName(messageV3.getPackageName(), MzSystemUtils.findReceiver(this.f27046a, PushConstants.MZ_PUSH_ON_MESSAGE_ACTION, messageV3.getPackageName()));
+        intent.setClassName(messageV3.getPackageName(), MzSystemUtils.findReceiver(this.f26275a, PushConstants.MZ_PUSH_ON_MESSAGE_ACTION, messageV3.getPackageName()));
         intent.setAction(PushConstants.MZ_PUSH_ON_MESSAGE_ACTION);
-        return PendingIntent.getBroadcast(this.f27046a, 0, intent, WXVideoFileObject.FILE_SIZE_LIMIT);
+        return PendingIntent.getBroadcast(this.f26275a, 0, intent, WXVideoFileObject.FILE_SIZE_LIMIT);
     }
 
     private String h(MessageV3 messageV3) {
@@ -207,7 +208,7 @@ public abstract class a implements c {
         String uploadDataPackageName = messageV3.getUploadDataPackageName();
         String adPackage = messageV3.getAdvertisementOption().getAdPackage();
         DebugLogger.e("AbstractPushNotification", "again show old ad and replace package, uploadDataPackageName:" + uploadDataPackageName + ", adPackageName:" + adPackage);
-        com.meizu.cloud.pushsdk.handler.a.a.a aVarB = com.meizu.cloud.pushsdk.b.a(this.f27046a).b();
+        com.meizu.cloud.pushsdk.handler.a.a.a aVarB = com.meizu.cloud.pushsdk.b.a(this.f26275a).b();
         if (aVarB != null) {
             aVarB.a();
         }
@@ -218,16 +219,16 @@ public abstract class a implements c {
     private PendingIntent a(MessageV3 messageV3, String str, boolean z) {
         Intent intent = new Intent();
         intent.setData(Uri.parse("custom://" + System.currentTimeMillis()));
-        if (z && MinSdkChecker.isSupportTransmitMessageValue(this.f27046a, str)) {
+        if (z && MinSdkChecker.isSupportTransmitMessageValue(this.f26275a, str)) {
             intent.putExtra(PushConstants.MZ_MESSAGE_VALUE, com.meizu.cloud.pushsdk.handler.d.a(messageV3));
         } else {
             intent.putExtra(PushConstants.MZ_PUSH_PRIVATE_MESSAGE, messageV3);
         }
         intent.putExtra("method", PushConstants.MZ_PUSH_MESSAGE_METHOD_ACTION_PRIVATE);
-        intent.setClassName(str, MzSystemUtils.findReceiver(this.f27046a, PushConstants.MZ_PUSH_ON_MESSAGE_ACTION, str));
+        intent.setClassName(str, MzSystemUtils.findReceiver(this.f26275a, PushConstants.MZ_PUSH_ON_MESSAGE_ACTION, str));
         intent.setAction(PushConstants.MZ_PUSH_ON_MESSAGE_ACTION);
         intent.setFlags(32);
-        return PendingIntent.getBroadcast(this.f27046a, 0, intent, WXVideoFileObject.FILE_SIZE_LIMIT);
+        return PendingIntent.getBroadcast(this.f26275a, 0, intent, WXVideoFileObject.FILE_SIZE_LIMIT);
     }
 
     private void c(Notification.Builder builder, MessageV3 messageV3) {
@@ -240,7 +241,7 @@ public abstract class a implements c {
         if (advanceSettingEx == null || TextUtils.isEmpty(advanceSettingEx.getSoundTitle())) {
             zIsSound = advanceSetting.getNotifyType().isSound();
         } else {
-            Uri uriB = com.meizu.cloud.pushsdk.notification.c.b.b(this.f27046a, advanceSettingEx.getSoundTitle());
+            Uri uriB = com.meizu.cloud.pushsdk.notification.c.b.b(this.f26275a, advanceSettingEx.getSoundTitle());
             if (uriB != null) {
                 DebugLogger.e("AbstractPushNotification", "advance setting builder, sound:" + uriB);
                 builder.setSound(uriB);
@@ -253,15 +254,15 @@ public abstract class a implements c {
             boolean zIsVibrate = advanceSetting.getNotifyType().isVibrate();
             boolean zIsLights = advanceSetting.getNotifyType().isLights();
             if (zIsVibrate || zIsLights || zIsSound) {
-                int i10 = zIsVibrate ? 2 : 0;
+                int i7 = zIsVibrate ? 2 : 0;
                 if (zIsLights) {
-                    i10 |= 4;
+                    i7 |= 4;
                 }
                 if (zIsSound) {
-                    i10 |= 1;
+                    i7 |= 1;
                 }
-                DebugLogger.e("AbstractPushNotification", "advance setting builder, defaults:" + i10);
-                builder.setDefaults(i10);
+                DebugLogger.e("AbstractPushNotification", "advance setting builder, defaults:" + i7);
+                builder.setDefaults(i7);
             }
         }
         StringBuilder sb2 = new StringBuilder("advance setting builder, ongoing:");
@@ -302,9 +303,9 @@ public abstract class a implements c {
     public Bitmap a(String str) {
         com.meizu.cloud.pushsdk.c.a.c cVarB = com.meizu.cloud.pushsdk.c.a.a(str).a().b();
         if (cVarB.b() && cVarB.a() != null) {
-            StringBuilder sbK = c0.k("ANRequest On other Thread down load largeIcon ", str, "image ");
-            sbK.append(cVarB.a() != null ? "success" : "fail");
-            DebugLogger.i("AbstractPushNotification", sbK.toString());
+            StringBuilder sbJ = e.j("ANRequest On other Thread down load largeIcon ", str, "image ");
+            sbJ.append(cVarB.a() != null ? "success" : "fail");
+            DebugLogger.i("AbstractPushNotification", sbJ.toString());
             return (Bitmap) cVarB.a();
         }
         DebugLogger.i("AbstractPushNotification", "ANRequest On other Thread down load largeIcon " + str + "image fail");
@@ -318,7 +319,7 @@ public abstract class a implements c {
                 string = new JSONObject(messageV3.getNotificationMessage()).getJSONObject("data").getJSONObject(PushConstants.EXTRA).getString("fns");
             }
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("parse flyme notification setting error "), "AbstractPushNotification");
+            AbstractC0945a.y(e5, new StringBuilder("parse flyme notification setting error "), "AbstractPushNotification");
         }
         DebugLogger.i("AbstractPushNotification", "current FlymeGreen notification setting is " + string);
         return string;
@@ -352,12 +353,12 @@ public abstract class a implements c {
         notification.extras.putString(PushConstants.NOTIFICATION_EXTRA_SEQ_ID, messageV3.getSeqId());
         notification.extras.putString(PushConstants.NOTIFICATION_EXTRA_DEVICE_ID, messageV3.getDeviceId());
         notification.extras.putString(PushConstants.NOTIFICATION_EXTRA_PUSH_TIMESTAMP, messageV3.getPushTimestamp());
-        if (!TextUtils.isEmpty(this.f27047b.getAppLabel())) {
-            DebugLogger.e("AbstractPushNotification", "set app label " + this.f27047b.getAppLabel());
-            notification.extras.putString(PushConstants.EXTRA_SUBSTITUTE_APP_NAME, this.f27047b.getAppLabel());
+        if (!TextUtils.isEmpty(this.f26276b.getAppLabel())) {
+            DebugLogger.e("AbstractPushNotification", "set app label " + this.f26276b.getAppLabel());
+            notification.extras.putString(PushConstants.EXTRA_SUBSTITUTE_APP_NAME, this.f26276b.getAppLabel());
             return;
         }
-        String strB = b(this.f27046a, messageV3.getUploadDataPackageName());
+        String strB = b(this.f26275a, messageV3.getUploadDataPackageName());
         DebugLogger.e("AbstractPushNotification", "current package " + messageV3.getUploadDataPackageName() + " label is " + strB);
         if (TextUtils.isEmpty(strB)) {
             return;
@@ -376,34 +377,34 @@ public abstract class a implements c {
             iAbs = aVarA.a();
             DebugLogger.e("AbstractPushNotification", "server notify id " + iAbs);
             if (!TextUtils.isEmpty(aVarA.b())) {
-                int i10 = com.meizu.cloud.pushsdk.util.b.i(this.f27046a, messageV3.getUploadDataPackageName(), aVarA.b());
-                DebugLogger.e("AbstractPushNotification", "notifyKey " + aVarA.b() + " preference notifyId is " + i10);
-                if (i10 != 0) {
-                    DebugLogger.e("AbstractPushNotification", "use preference notifyId " + i10 + " and cancel it");
-                    this.f27048c.cancel(i10);
+                int i7 = com.meizu.cloud.pushsdk.util.b.i(this.f26275a, messageV3.getUploadDataPackageName(), aVarA.b());
+                DebugLogger.e("AbstractPushNotification", "notifyKey " + aVarA.b() + " preference notifyId is " + i7);
+                if (i7 != 0) {
+                    DebugLogger.e("AbstractPushNotification", "use preference notifyId " + i7 + " and cancel it");
+                    this.f26277c.cancel(i7);
                 }
                 StringBuilder sbL = H.b.l(iAbs, "store new notifyId ", " by notifyKey ");
                 sbL.append(aVarA.b());
                 DebugLogger.e("AbstractPushNotification", sbL.toString());
-                com.meizu.cloud.pushsdk.util.b.b(this.f27046a, messageV3.getUploadDataPackageName(), aVarA.b(), iAbs);
+                com.meizu.cloud.pushsdk.util.b.b(this.f26275a, messageV3.getUploadDataPackageName(), aVarA.b(), iAbs);
             }
         }
         DebugLogger.e("AbstractPushNotification", "current notify id " + iAbs);
         if (messageV3.isDiscard()) {
-            if (com.meizu.cloud.pushsdk.util.b.c(this.f27046a, messageV3.getPackageName()) == 0) {
-                com.meizu.cloud.pushsdk.util.b.a(this.f27046a, messageV3.getPackageName(), iAbs);
+            if (com.meizu.cloud.pushsdk.util.b.c(this.f26275a, messageV3.getPackageName()) == 0) {
+                com.meizu.cloud.pushsdk.util.b.a(this.f26275a, messageV3.getPackageName(), iAbs);
                 DebugLogger.i("AbstractPushNotification", "no notification show so put notification id " + iAbs);
             }
             if (!TextUtils.isEmpty(messageV3.getTaskId())) {
-                if (com.meizu.cloud.pushsdk.util.b.d(this.f27046a, messageV3.getPackageName()) == 0) {
-                    com.meizu.cloud.pushsdk.util.b.b(this.f27046a, messageV3.getPackageName(), Integer.valueOf(messageV3.getTaskId()).intValue());
+                if (com.meizu.cloud.pushsdk.util.b.d(this.f26275a, messageV3.getPackageName()) == 0) {
+                    com.meizu.cloud.pushsdk.util.b.b(this.f26275a, messageV3.getPackageName(), Integer.valueOf(messageV3.getTaskId()).intValue());
                 } else {
-                    if (Integer.valueOf(messageV3.getTaskId()).intValue() < com.meizu.cloud.pushsdk.util.b.d(this.f27046a, messageV3.getPackageName())) {
+                    if (Integer.valueOf(messageV3.getTaskId()).intValue() < com.meizu.cloud.pushsdk.util.b.d(this.f26275a, messageV3.getPackageName())) {
                         DebugLogger.i("AbstractPushNotification", "current package " + messageV3.getPackageName() + " task id " + messageV3.getTaskId() + " don't show notification");
                         return;
                     }
-                    com.meizu.cloud.pushsdk.util.b.b(this.f27046a, messageV3.getPackageName(), Integer.valueOf(messageV3.getTaskId()).intValue());
-                    iAbs = com.meizu.cloud.pushsdk.util.b.c(this.f27046a, messageV3.getPackageName());
+                    com.meizu.cloud.pushsdk.util.b.b(this.f26275a, messageV3.getPackageName(), Integer.valueOf(messageV3.getTaskId()).intValue());
+                    iAbs = com.meizu.cloud.pushsdk.util.b.c(this.f26275a, messageV3.getPackageName());
                 }
             }
             DebugLogger.i("AbstractPushNotification", "current package " + messageV3.getPackageName() + " notificationId=" + iAbs + " taskId=" + messageV3.getTaskId());
@@ -411,26 +412,26 @@ public abstract class a implements c {
         if (messageV3.getAdvertisementOption() != null && !TextUtils.isEmpty(messageV3.getAdvertisementOption().getAdPackage())) {
             a(iAbs, strH, messageV3);
         }
-        this.f27048c.notify(iAbs, notificationA);
+        this.f26277c.notify(iAbs, notificationA);
     }
 
-    private void a(int i10, String str, MessageV3 messageV3) {
+    private void a(int i7, String str, MessageV3 messageV3) {
         if (messageV3 == null || messageV3.getAdvertisementOption() == null || TextUtils.isEmpty(messageV3.getAdvertisementOption().getAdPackage())) {
             return;
         }
         DebugLogger.e("AbstractPushNotification", "save ad and recovery package, uploadDataPackageName:" + str);
-        com.meizu.cloud.pushsdk.handler.a.a.a aVarB = com.meizu.cloud.pushsdk.b.a(this.f27046a).b();
+        com.meizu.cloud.pushsdk.handler.a.a.a aVarB = com.meizu.cloud.pushsdk.b.a(this.f26275a).b();
         if (aVarB != null) {
             int priorityValidTime = messageV3.getAdvertisementOption().getPriorityValidTime();
             aVarB.a(messageV3);
-            aVarB.a(i10, a(messageV3, c(messageV3), e(messageV3), f(messageV3)), priorityValidTime);
+            aVarB.a(i7, a(messageV3, c(messageV3), e(messageV3), f(messageV3)), priorityValidTime);
         }
         messageV3.setUploadDataPackageName(str);
     }
 
     private boolean d(MessageV3 messageV3) {
         if (messageV3.getAdvertisementOption() == null || TextUtils.isEmpty(messageV3.getAdvertisementOption().getAdPackage())) {
-            return messageV3.getWhiteList() && !MzSystemUtils.isExistReceiver(this.f27046a, messageV3.getUploadDataPackageName(), PushConstants.MZ_PUSH_ON_MESSAGE_ACTION);
+            return messageV3.getWhiteList() && !MzSystemUtils.isExistReceiver(this.f26275a, messageV3.getUploadDataPackageName(), PushConstants.MZ_PUSH_ON_MESSAGE_ACTION);
         }
         return true;
     }
@@ -448,9 +449,9 @@ public abstract class a implements c {
             builder.setVisibility(1);
         }
         if (!MinSdkChecker.isSupportSetDrawableSmallIcon()) {
-            PushNotificationBuilder pushNotificationBuilder = this.f27047b;
+            PushNotificationBuilder pushNotificationBuilder = this.f26276b;
             if (pushNotificationBuilder != null && pushNotificationBuilder.getStatusBarIcon() != 0) {
-                statusBarIcon = this.f27047b.getStatusBarIcon();
+                statusBarIcon = this.f26276b.getStatusBarIcon();
             }
             builder.setSmallIcon(statusBarIcon);
             builder.setContentIntent(pendingIntent);
@@ -464,7 +465,7 @@ public abstract class a implements c {
         }
         builder.setContentIntent(pendingIntent);
         builder.setDeleteIntent(pendingIntent2);
-        statusBarIcon = com.meizu.cloud.pushsdk.notification.c.c.l(this.f27046a);
+        statusBarIcon = com.meizu.cloud.pushsdk.notification.c.c.l(this.f26275a);
         builder.setSmallIcon(statusBarIcon);
         builder.setContentIntent(pendingIntent);
         builder.setDeleteIntent(pendingIntent2);
@@ -477,6 +478,6 @@ public abstract class a implements c {
     }
 
     public boolean a() {
-        return Thread.currentThread() == this.f27046a.getMainLooper().getThread();
+        return Thread.currentThread() == this.f26275a.getMainLooper().getThread();
     }
 }

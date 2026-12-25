@@ -1,83 +1,19 @@
 .class public final LQ1/h;
-.super LOe/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
-
-
-# static fields
-.field public static final c:LQ1/h;
-
-.field public static final d:LQ1/h;
-
-.field public static final e:LQ1/h;
+.implements LPe/a;
 
 
 # instance fields
 .field public final synthetic b:I
 
+.field public final synthetic c:Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
+
 
 # direct methods
-.method static synthetic constructor <clinit>()V
-    .locals 3
-
-    .line 1
-    new-instance v0, LQ1/h;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    const/4 v2, 0x0
-
-    .line 5
-    invoke-direct {v0, v1, v2}, LQ1/h;-><init>(II)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, LQ1/h;->c:LQ1/h;
-
-    .line 9
-    .line 10
-    new-instance v0, LQ1/h;
-
-    .line 11
-    .line 12
-    const/4 v2, 0x1
-
-    .line 13
-    invoke-direct {v0, v1, v2}, LQ1/h;-><init>(II)V
-
-    .line 14
-    .line 15
-    .line 16
-    sput-object v0, LQ1/h;->d:LQ1/h;
-
-    .line 17
-    .line 18
-    new-instance v0, LQ1/h;
-
-    .line 19
-    .line 20
-    const/4 v2, 0x2
-
-    .line 21
-    invoke-direct {v0, v1, v2}, LQ1/h;-><init>(II)V
-
-    .line 22
-    .line 23
-    .line 24
-    sput-object v0, LQ1/h;->e:LQ1/h;
-
-    .line 25
-    .line 26
-    return-void
-.end method
-
-.method public synthetic constructor <init>(II)V
+.method public synthetic constructor <init>(Landroidx/compose/ui/viewinterop/ViewFactoryHolder;I)V
     .locals 0
 
     .line 1
@@ -85,18 +21,25 @@
 
     .line 2
     .line 3
-    invoke-direct {p0, p1}, LOe/l;-><init>(I)V
+    iput-object p1, p0, LQ1/h;->c:Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
 
     .line 4
     .line 5
+    const/4 p1, 0x0
+
     .line 6
+    invoke-direct {p0, p1}, LQe/l;-><init>(I)V
+
+    .line 7
+    .line 8
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final bridge synthetic invoke()Ljava/lang/Object;
-    .locals 1
+.method public final invoke()Ljava/lang/Object;
+    .locals 4
 
     .line 1
     iget v0, p0, LQ1/h;->b:I
@@ -108,31 +51,234 @@
     .line 4
     .line 5
     .line 6
-    sget-object v0, Lye/A;->a:Lye/A;
+    iget-object v0, p0, LQ1/h;->c:Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
 
     .line 7
     .line 8
-    return-object v0
+    iget-object v1, v0, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;->A:Landroid/view/View;
 
     .line 9
-    :pswitch_0
-    sget-object v0, Lye/A;->a:Lye/A;
-
     .line 10
+    invoke-virtual {v0}, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;->getUpdateBlock()LPe/d;
+
     .line 11
-    return-object v0
-
     .line 12
-    :pswitch_1
-    sget-object v0, Lye/A;->a:Lye/A;
-
     .line 13
+    move-result-object v0
+
     .line 14
-    return-object v0
+    invoke-interface {v0, v1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 15
+    .line 16
+    .line 17
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 18
+    .line 19
+    return-object v0
+
+    .line 20
+    :pswitch_0
+    iget-object v0, p0, LQ1/h;->c:Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
+
+    .line 21
+    .line 22
+    iget-object v1, v0, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;->A:Landroid/view/View;
+
+    .line 23
+    .line 24
+    invoke-virtual {v0}, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;->getResetBlock()LPe/d;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v0
+
+    .line 28
+    invoke-interface {v0, v1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 29
+    .line 30
+    .line 31
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 32
+    .line 33
+    return-object v0
+
+    .line 34
+    :pswitch_1
+    iget-object v0, p0, LQ1/h;->c:Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
+
+    .line 35
+    .line 36
+    iget-object v1, v0, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;->A:Landroid/view/View;
+
+    .line 37
+    .line 38
+    invoke-virtual {v0}, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;->getReleaseBlock()LPe/d;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object v2
+
+    .line 42
+    invoke-interface {v2, v1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-static {v0}, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;->m(Landroidx/compose/ui/viewinterop/ViewFactoryHolder;)V
+
+    .line 46
+    .line 47
+    .line 48
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 49
+    .line 50
+    return-object v0
+
+    .line 51
+    :pswitch_2
+    new-instance v0, Landroid/util/SparseArray;
+
+    .line 52
+    .line 53
+    invoke-direct {v0}, Landroid/util/SparseArray;-><init>()V
+
+    .line 54
+    .line 55
+    .line 56
+    iget-object v1, p0, LQ1/h;->c:Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
+
+    .line 57
+    .line 58
+    iget-object v1, v1, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;->A:Landroid/view/View;
+
+    .line 59
+    .line 60
+    invoke-virtual {v1, v0}, Landroid/view/View;->saveHierarchyState(Landroid/util/SparseArray;)V
+
+    .line 61
+    .line 62
+    .line 63
+    return-object v0
+
+    .line 64
+    :pswitch_3
+    iget-object v0, p0, LQ1/h;->c:Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
+
+    .line 65
+    .line 66
+    iget-boolean v1, v0, Landroidx/compose/ui/viewinterop/AndroidViewHolder;->e:Z
+
+    .line 67
+    .line 68
+    if-eqz v1, :cond_0
+
+    .line 69
+    .line 70
+    invoke-virtual {v0}, Landroid/view/View;->isAttachedToWindow()Z
+
+    .line 71
+    .line 72
+    .line 73
+    move-result v1
+
+    .line 74
+    if-eqz v1, :cond_0
+
+    .line 75
+    .line 76
+    invoke-virtual {v0}, Landroidx/compose/ui/viewinterop/AndroidViewHolder;->getView()Landroid/view/View;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object v1
+
+    .line 80
+    invoke-virtual {v1}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    .line 81
+    .line 82
+    .line 83
+    move-result-object v1
+
+    .line 84
+    if-ne v1, v0, :cond_0
+
+    .line 85
+    .line 86
+    invoke-static {v0}, Landroidx/compose/ui/viewinterop/AndroidViewHolder;->i(Landroidx/compose/ui/viewinterop/ViewFactoryHolder;)Lq1/o0;
+
+    .line 87
+    .line 88
+    .line 89
+    move-result-object v1
+
+    .line 90
+    sget-object v2, LQ1/b;->c:LQ1/b;
+
+    .line 91
+    .line 92
+    invoke-virtual {v0}, Landroidx/compose/ui/viewinterop/AndroidViewHolder;->getUpdate()LPe/a;
+
+    .line 93
+    .line 94
+    .line 95
+    move-result-object v3
+
+    .line 96
+    invoke-virtual {v1, v0, v2, v3}, Lq1/o0;->a(Lq1/n0;LPe/d;LPe/a;)V
+
+    .line 97
+    .line 98
+    .line 99
+    :cond_0
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 100
+    .line 101
+    return-object v0
+
+    .line 102
+    :pswitch_4
+    iget-object v0, p0, LQ1/h;->c:Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
+
+    .line 103
+    .line 104
+    invoke-virtual {v0}, Landroidx/compose/ui/viewinterop/AndroidViewHolder;->getLayoutNode()Lq1/H;
+
+    .line 105
+    .line 106
+    .line 107
+    move-result-object v0
+
+    .line 108
+    invoke-virtual {v0}, Lq1/H;->O()V
+
+    .line 109
+    .line 110
+    .line 111
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 112
+    .line 113
+    return-object v0
+
+    .line 114
+    nop
+
+    .line 115
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
         :pswitch_1
         :pswitch_0
     .end packed-switch

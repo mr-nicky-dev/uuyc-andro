@@ -17,22 +17,22 @@ import com.sensorsdata.analytics.android.sdk.util.WindowHelper;
 import java.lang.ref.WeakReference;
 import java.lang.reflect.Field;
 import java.util.List;
-import p289u2.c;
+import p290u2.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class AutoTrackViewUtils {
     /* JADX WARN: Multi-variable type inference failed */
     private static View findTabLayout(View view) {
         ViewParent parent = view.getParent();
         if (parent instanceof ViewGroup) {
-            int i10 = 0;
+            int i7 = 0;
             while (true) {
                 ViewGroup viewGroup = (ViewGroup) parent;
-                if (i10 >= viewGroup.getChildCount()) {
+                if (i7 >= viewGroup.getChildCount()) {
                     break;
                 }
-                View childAt = viewGroup.getChildAt(i10);
+                View childAt = viewGroup.getChildAt(i7);
                 if ("ViewPager".equals(childAt.getClass().getSimpleName())) {
                     View viewFindTabLayoutView = findTabLayoutView(childAt);
                     if (viewFindTabLayoutView == null) {
@@ -40,7 +40,7 @@ public class AutoTrackViewUtils {
                     }
                     return viewFindTabLayoutView;
                 }
-                i10++;
+                i7++;
             }
         }
         if (parent.getParent() == null) {
@@ -65,7 +65,7 @@ public class AutoTrackViewUtils {
 
     private static View getAndroidXTabLayout(Object obj) {
         try {
-            c cVar = TabLayout.f23977U;
+            c cVar = TabLayout.f23208U;
             if (SAViewUtils.isViewIgnored((Class<?>) TabLayout.class) || !ReflectUtil.isInstance(obj, "com.google.android.material.tabs.TabLayout$Tab")) {
                 return null;
             }
@@ -87,7 +87,7 @@ public class AutoTrackViewUtils {
 
     private static View getSupportTabLayout(Object obj) {
         try {
-            c cVar = TabLayout.f23977U;
+            c cVar = TabLayout.f23208U;
             if (SAViewUtils.isViewIgnored((Class<?>) TabLayout.class) || !ReflectUtil.isInstance(obj, "com.google.android.material.tabs.TabLayout$Tab")) {
                 return null;
             }
@@ -122,14 +122,14 @@ public class AutoTrackViewUtils {
             if (!(obj instanceof Context)) {
                 Field[] declaredFields = obj.getClass().getDeclaredFields();
                 int length = declaredFields.length;
-                int i10 = 0;
+                int i7 = 0;
                 while (true) {
-                    if (i10 >= length) {
+                    if (i7 >= length) {
                         activityOfView = null;
                         fragmentFromView = null;
                         break;
                     }
-                    Field field = declaredFields[i10];
+                    Field field = declaredFields[i7];
                     field.setAccessible(true);
                     fragmentFromView = field.get(obj);
                     if (fragmentFromView instanceof Activity) {
@@ -142,7 +142,7 @@ public class AutoTrackViewUtils {
                         if (fragmentFromView instanceof View) {
                             activityOfView = SAViewUtils.getActivityOfView(((View) fragmentFromView).getContext(), null);
                         } else {
-                            i10++;
+                            i7++;
                         }
                     }
                 }

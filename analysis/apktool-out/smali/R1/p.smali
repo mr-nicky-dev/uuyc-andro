@@ -1,266 +1,114 @@
-.class public abstract LR1/p;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final LR1/p;
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/f;
+
+
+# static fields
+.field public static final b:LR1/p;
 
 
 # direct methods
-.method public static a(Landroidx/fragment/app/G;)Landroid/window/OnBackInvokedDispatcher;
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Landroid/app/Activity;->getOnBackInvokedDispatcher()Landroid/window/OnBackInvokedDispatcher;
+    new-instance v0, LR1/p;
 
     .line 2
     .line 3
+    const/4 v1, 0x2
+
     .line 4
-    move-result-object p0
+    invoke-direct {v0, v1}, LQe/l;-><init>(I)V
 
     .line 5
-    const-string v0, "activity.getOnBackInvokedDispatcher()"
-
     .line 6
     .line 7
-    invoke-static {p0, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    sput-object v0, LR1/p;->b:LR1/p;
 
     .line 8
     .line 9
-    .line 10
-    return-object p0
+    return-void
 .end method
 
-.method public static b(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
-    .locals 0
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/os/Bundle;->getParcelable(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
+    check-cast p1, LF0/q;
 
     .line 2
     .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static c(Lv/j;)LB/x;
-    .locals 1
-
-    .line 1
-    sget-object v0, Landroid/hardware/camera2/CameraCharacteristics;->REQUEST_RECOMMENDED_TEN_BIT_DYNAMIC_RANGE_PROFILE:Landroid/hardware/camera2/CameraCharacteristics$Key;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0, v0}, Lv/j;->a(Landroid/hardware/camera2/CameraCharacteristics$Key;)Ljava/lang/Object;
+    check-cast p2, Ljava/lang/Number;
 
     .line 4
     .line 5
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+
     .line 6
-    move-result-object p0
-
     .line 7
-    check-cast p0, Ljava/lang/Long;
-
     .line 8
+    move-result p2
+
     .line 9
-    if-eqz p0, :cond_0
+    and-int/lit8 v0, p2, 0x3
 
     .line 10
     .line 11
-    sget-object v0, Lw/a;->a:Ljava/util/HashMap;
+    const/4 v1, 0x2
 
     .line 12
+    const/4 v2, 0x1
+
     .line 13
-    invoke-virtual {v0, p0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    if-eq v0, v1, :cond_0
 
     .line 14
     .line 15
+    move v0, v2
+
     .line 16
-    move-result-object p0
+    goto :goto_0
 
     .line 17
-    check-cast p0, LB/x;
-
-    .line 18
-    .line 19
-    return-object p0
-
-    .line 20
     :cond_0
-    const/4 p0, 0x0
-
-    .line 21
-    return-object p0
-.end method
-
-.method public static d(Landroid/view/accessibility/AccessibilityNodeInfo;)Ljava/lang/String;
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->getUniqueId()Ljava/lang/String;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p0
-
-    .line 5
-    return-object p0
-.end method
-
-.method public static e(Landroid/view/accessibility/AccessibilityNodeInfo;)Z
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0}, Landroid/view/accessibility/AccessibilityNodeInfo;->isTextSelectable()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result p0
-
-    .line 5
-    return p0
-.end method
-
-.method public static final f(Landroidx/compose/ui/window/PopupLayout;LG6/c;)V
-    .locals 1
-
-    .line 1
-    if-eqz p1, :cond_0
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/view/View;->findOnBackInvokedDispatcher()Landroid/window/OnBackInvokedDispatcher;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    if-eqz p0, :cond_0
-
-    .line 8
-    .line 9
-    const v0, 0xf4240
-
-    .line 10
-    .line 11
-    .line 12
-    invoke-interface {p0, v0, p1}, Landroid/window/OnBackInvokedDispatcher;->registerOnBackInvokedCallback(ILandroid/window/OnBackInvokedCallback;)V
-
-    .line 13
-    .line 14
-    .line 15
-    :cond_0
-    return-void
-.end method
-
-.method public static final g(Landroidx/compose/ui/window/PopupLayout;LG6/c;)V
-    .locals 0
-
-    .line 1
-    if-eqz p1, :cond_0
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroid/view/View;->findOnBackInvokedDispatcher()Landroid/window/OnBackInvokedDispatcher;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    if-eqz p0, :cond_0
-
-    .line 8
-    .line 9
-    invoke-interface {p0, p1}, Landroid/window/OnBackInvokedDispatcher;->unregisterOnBackInvokedCallback(Landroid/window/OnBackInvokedCallback;)V
-
-    .line 10
-    .line 11
-    .line 12
-    :cond_0
-    return-void
-.end method
-
-.method public static h(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 1
-
-    .line 1
-    const-string v0, "dispatcher"
-
-    .line 2
-    .line 3
-    invoke-static {p0, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    const-string v0, "callback"
-
-    .line 7
-    .line 8
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 9
-    .line 10
-    .line 11
-    check-cast p0, Landroid/window/OnBackInvokedDispatcher;
-
-    .line 12
-    .line 13
-    check-cast p1, Landroid/window/OnBackInvokedCallback;
-
-    .line 14
-    .line 15
     const/4 v0, 0x0
 
-    .line 16
-    invoke-interface {p0, v0, p1}, Landroid/window/OnBackInvokedDispatcher;->registerOnBackInvokedCallback(ILandroid/window/OnBackInvokedCallback;)V
-
-    .line 17
     .line 18
+    :goto_0
+    and-int/2addr p2, v2
+
     .line 19
-    return-void
-.end method
+    invoke-virtual {p1, p2, v0}, LF0/q;->P(IZ)Z
 
-.method public static i(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 1
+    .line 20
+    .line 21
+    .line 22
+    move-result p2
 
-    .line 1
-    const-string v0, "dispatcher"
+    .line 23
+    if-eqz p2, :cond_1
 
-    .line 2
-    .line 3
-    invoke-static {p0, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 24
+    .line 25
+    goto :goto_1
 
-    .line 4
-    .line 5
-    .line 6
-    const-string v0, "callback"
+    .line 26
+    :cond_1
+    invoke-virtual {p1}, LF0/q;->S()V
 
-    .line 7
-    .line 8
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 27
+    .line 28
+    .line 29
+    :goto_1
+    sget-object p1, LAe/C;->a:LAe/C;
 
-    .line 9
-    .line 10
-    .line 11
-    check-cast p0, Landroid/window/OnBackInvokedDispatcher;
-
-    .line 12
-    .line 13
-    check-cast p1, Landroid/window/OnBackInvokedCallback;
-
-    .line 14
-    .line 15
-    invoke-interface {p0, p1}, Landroid/window/OnBackInvokedDispatcher;->unregisterOnBackInvokedCallback(Landroid/window/OnBackInvokedCallback;)V
-
-    .line 16
-    .line 17
-    .line 18
-    return-void
+    .line 30
+    .line 31
+    return-object p1
 .end method

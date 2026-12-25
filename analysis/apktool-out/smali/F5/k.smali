@@ -1,6 +1,6 @@
 .class public final LF5/k;
 .super Landroid/webkit/WebChromeClient;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -58,11 +58,11 @@
 
     .line 11
     .line 12
-    check-cast p1, LLd/c;
+    check-cast p1, LNd/c;
 
     .line 13
     .line 14
-    iget-object p1, p1, LLd/c;->f:LOe/i;
+    iget-object p1, p1, LNd/c;->f:LQe/i;
 
     .line 15
     .line 16
@@ -70,7 +70,7 @@
 
     .line 17
     .line 18
-    invoke-interface {p1}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -244,12 +244,12 @@
 
     .line 78
     .line 79
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 80
     .line 81
     .line 82
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 83
     .line 84
@@ -461,7 +461,7 @@
 
     .line 13
     .line 14
-    check-cast v0, LLd/c;
+    check-cast v0, LNd/c;
 
     .line 15
     .line 16
@@ -507,7 +507,7 @@
 
     .line 34
     .line 35
-    sget-object v8, LLd/d;->a:Ljava/util/Map;
+    sget-object v8, LNd/d;->a:Ljava/util/Map;
 
     .line 36
     .line 37
@@ -545,12 +545,12 @@
 
     .line 51
     .line 52
-    sget-object v4, Lze/s;->a:Lze/s;
+    sget-object v4, LBe/t;->a:LBe/t;
 
     .line 53
     .line 54
     :cond_3
-    iget-object v1, v0, LLd/c;->h:Landroid/webkit/WebView;
+    iget-object v1, v0, LNd/c;->h:Landroid/webkit/WebView;
 
     .line 55
     .line 56
@@ -586,11 +586,11 @@
 
     .line 69
     .line 70
-    sget-object v1, Laa/a;->a:Laa/a;
+    sget-object v1, Lca/a;->a:Lca/a;
 
     .line 71
     .line 72
-    invoke-static {}, Laa/a;->b()Landroid/app/Activity;
+    invoke-static {}, Lca/a;->b()Landroid/app/Activity;
 
     .line 73
     .line 74
@@ -714,7 +714,7 @@
 
     .line 129
     .line 130
-    sget-object v8, LLd/d;->a:Ljava/util/Map;
+    sget-object v8, LNd/d;->a:Ljava/util/Map;
 
     .line 131
     .line 132
@@ -743,7 +743,7 @@
 
     .line 144
     :cond_9
-    invoke-static {v6}, Lze/l;->S0(Ljava/lang/Iterable;)Ljava/util/Set;
+    invoke-static {v6}, LBe/m;->b1(Ljava/lang/Iterable;)Ljava/util/Set;
 
     .line 145
     .line 146
@@ -872,7 +872,7 @@
 
     .line 205
     .line 206
-    new-instance v3, Lde/o;
+    new-instance v3, Lfe/o;
 
     .line 207
     .line 208
@@ -891,27 +891,27 @@
     .line 215
     .line 216
     .line 217
-    invoke-direct {v3, v1, v8, v2, v7}, Lde/o;-><init>(Landroid/app/Activity;III)V
+    invoke-direct {v3, v1, v8, v2, v7}, Lfe/o;-><init>(Landroid/app/Activity;III)V
 
     .line 218
     .line 219
     .line 220
-    invoke-virtual {v3}, Lde/g;->c()V
+    invoke-virtual {v3}, Lfe/g;->c()V
 
     .line 221
     .line 222
     .line 223
     :cond_c
-    new-instance v1, LC0/D;
+    new-instance v1, LC0/F;
 
     .line 224
     .line 225
-    invoke-direct {v1, v3, v4, v0, p1}, LC0/D;-><init>(Lde/o;Ljava/util/List;LLd/c;Landroid/webkit/PermissionRequest;)V
+    invoke-direct {v1, v3, v4, v0, p1}, LC0/F;-><init>(Lfe/o;Ljava/util/List;LNd/c;Landroid/webkit/PermissionRequest;)V
 
     .line 226
     .line 227
     .line 228
-    invoke-virtual {v6, v5, v1}, Lv8/b;->b(Ljava/util/Set;LNe/d;)V
+    invoke-virtual {v6, v5, v1}, Lv8/b;->b(Ljava/util/Set;LPe/d;)V
 
     .line 229
     .line 230
@@ -956,7 +956,7 @@
     move-exception p1
 
     .line 247
-    invoke-static {p1}, Lm5/b;->p(Ljava/lang/Throwable;)Lye/m;
+    invoke-static {p1}, LY4/b;->s(Ljava/lang/Throwable;)LAe/n;
 
     .line 248
     .line 249
@@ -981,7 +981,7 @@
     move-exception p1
 
     .line 256
-    invoke-static {p1}, Lm5/b;->p(Ljava/lang/Throwable;)Lye/m;
+    invoke-static {p1}, LY4/b;->s(Ljava/lang/Throwable;)LAe/n;
 
     .line 257
     .line 258
@@ -1022,18 +1022,18 @@
 
     .line 10
     .line 11
-    check-cast p1, LLd/c;
+    check-cast p1, LNd/c;
 
     .line 12
     .line 13
-    iget-object v0, p1, LLd/c;->i:Lhf/Z;
+    iget-object v0, p1, LNd/c;->i:Lkf/Z;
 
     .line 14
     .line 15
     const/4 v1, 0x0
 
     .line 16
-    invoke-static {p2, v0, v1}, LA0/b;->r(ILhf/Z;Ljava/lang/Object;)V
+    invoke-static {p2, v0, v1}, LA0/b;->r(ILkf/Z;Ljava/lang/Object;)V
 
     .line 17
     .line 18
@@ -1046,15 +1046,15 @@
 
     .line 22
     .line 23
-    iget-object p2, p1, LLd/c;->p:Lhf/Z;
+    iget-object p2, p1, LNd/c;->p:Lkf/Z;
 
     .line 24
     .line 25
-    iget-boolean p1, p1, LLd/c;->t:Z
+    iget-boolean p1, p1, LNd/c;->t:Z
 
     .line 26
     .line 27
-    invoke-static {p1, p2, v1}, LA0/b;->v(ZLhf/Z;Ljava/lang/Object;)V
+    invoke-static {p1, p2, v1}, LA0/b;->v(ZLkf/Z;Ljava/lang/Object;)V
 
     .line 28
     .line 29
@@ -1198,15 +1198,15 @@
 
     .line 10
     .line 11
-    check-cast p1, LLd/c;
+    check-cast p1, LNd/c;
 
     .line 12
     .line 13
-    iget-object v0, p1, LLd/c;->r:Lhf/Z;
+    iget-object v0, p1, LNd/c;->r:Lkf/Z;
 
     .line 14
     .line 15
-    invoke-virtual {v0}, Lhf/Z;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, Lkf/Z;->getValue()Ljava/lang/Object;
 
     .line 16
     .line 17
@@ -1230,7 +1230,7 @@
 
     .line 26
     .line 27
-    iget-object p1, p1, LLd/c;->k:Lhf/Z;
+    iget-object p1, p1, LNd/c;->k:Lkf/Z;
 
     .line 28
     .line 29
@@ -1251,7 +1251,7 @@
     const/4 v0, 0x0
 
     .line 37
-    invoke-virtual {p1, v0, p2}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {p1, v0, p2}, Lkf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 38
     .line 39
@@ -1418,11 +1418,11 @@
 
     .line 19
     .line 20
-    check-cast p1, LLd/c;
+    check-cast p1, LNd/c;
 
     .line 21
     .line 22
-    iget-object p1, p1, LLd/c;->e:LC0/k0;
+    iget-object p1, p1, LNd/c;->e:LC0/q0;
 
     .line 23
     .line 24
@@ -1442,62 +1442,66 @@
 
     .line 31
     .line 32
-    invoke-static {p3, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 33
     .line 34
     .line 35
-    new-instance v0, LI9/D;
+    new-instance v0, LJ9/M;
 
     .line 36
     .line 37
-    const/4 v1, 0x4
+    const/16 v1, 0x9
 
     .line 38
-    invoke-direct {v0, v1, p2}, LI9/D;-><init>(ILjava/lang/Object;)V
-
     .line 39
+    invoke-direct {v0, v1, p2}, LJ9/M;-><init>(ILjava/lang/Object;)V
+
     .line 40
     .line 41
-    invoke-virtual {p1, p3, v0}, LC0/k0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 42
+    invoke-virtual {p1, p3, v0}, LC0/q0;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 43
     .line 44
+    .line 45
     move-result-object p1
 
-    .line 45
+    .line 46
     check-cast p1, Ljava/lang/Boolean;
 
-    .line 46
     .line 47
+    .line 48
     invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
 
-    .line 48
     .line 49
     .line 50
+    .line 51
     move-result p1
 
-    .line 51
+    .line 52
     const/4 p2, 0x1
 
-    .line 52
+    .line 53
     if-ne p1, p2, :cond_1
 
-    .line 53
     .line 54
+    .line 55
     goto :goto_1
 
-    .line 55
+    .line 56
     :cond_1
     :goto_0
     const/4 p2, 0x0
 
-    .line 56
+    .line 57
     :goto_1
     return p2
 
-    .line 57
+    .line 58
+    nop
+
+    .line 59
     :pswitch_data_0
     .packed-switch 0x1
         :pswitch_0

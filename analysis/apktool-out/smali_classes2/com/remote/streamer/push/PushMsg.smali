@@ -1,6 +1,6 @@
 .class public abstract Lcom/remote/streamer/push/PushMsg;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -10,15 +10,15 @@
     }
 .end annotation
 
-.annotation runtime Lwf/h;
+.annotation runtime Lyf/h;
 .end annotation
 
 
 # static fields
-.field private static final $cachedSerializer$delegate:Lye/h;
+.field private static final $cachedSerializer$delegate:LAe/i;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lye/h;"
+            "LAe/i;"
         }
     .end annotation
 .end field
@@ -40,7 +40,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/remote/streamer/push/PushMsg$Companion;-><init>(LOe/f;)V
+    invoke-direct {v0, v1}, Lcom/remote/streamer/push/PushMsg$Companion;-><init>(LQe/f;)V
 
     .line 5
     .line 6
@@ -49,34 +49,35 @@
 
     .line 8
     .line 9
-    sget-object v0, Lye/i;->b:Lye/i;
+    sget-object v0, LAe/j;->b:LAe/j;
 
     .line 10
     .line 11
-    new-instance v1, Laa/f;
+    new-instance v1, Lca/b;
 
     .line 12
     .line 13
-    const/4 v2, 0x5
+    const/16 v2, 0x8
 
     .line 14
-    invoke-direct {v1, v2}, Laa/f;-><init>(I)V
-
     .line 15
+    invoke-direct {v1, v2}, Lca/b;-><init>(I)V
+
     .line 16
     .line 17
-    invoke-static {v0, v1}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
-
     .line 18
+    invoke-static {v0, v1}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
+
     .line 19
     .line 20
+    .line 21
     move-result-object v0
 
-    .line 21
-    sput-object v0, Lcom/remote/streamer/push/PushMsg;->$cachedSerializer$delegate:Lye/h;
-
     .line 22
+    sput-object v0, Lcom/remote/streamer/push/PushMsg;->$cachedSerializer$delegate:LAe/i;
+
     .line 23
+    .line 24
     return-void
 .end method
 
@@ -89,7 +90,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(ILAf/e0;)V
+.method public synthetic constructor <init>(ILCf/e0;)V
     .locals 0
 
     .line 3
@@ -98,7 +99,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(LOe/f;)V
+.method public synthetic constructor <init>(LQe/f;)V
     .locals 0
 
     .line 1
@@ -107,11 +108,11 @@
     return-void
 .end method
 
-.method private static final _init_$_anonymous_()Lwf/b;
+.method private static final _init_$_anonymous_()Lyf/b;
     .locals 40
 
     .line 1
-    new-instance v0, Lwf/g;
+    new-instance v0, Lyf/g;
 
     .line 2
     .line 3
@@ -119,7 +120,7 @@
 
     .line 4
     .line 5
-    invoke-static {v1}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 6
     .line 7
@@ -131,7 +132,7 @@
 
     .line 10
     .line 11
-    invoke-static {v2}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v2}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 12
     .line 13
@@ -143,7 +144,7 @@
 
     .line 16
     .line 17
-    invoke-static {v3}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v3}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 18
     .line 19
@@ -155,7 +156,7 @@
 
     .line 22
     .line 23
-    invoke-static {v4}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v4}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 24
     .line 25
@@ -167,7 +168,7 @@
 
     .line 28
     .line 29
-    invoke-static {v5}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v5}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 30
     .line 31
@@ -179,7 +180,7 @@
 
     .line 34
     .line 35
-    invoke-static {v6}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v6}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 36
     .line 37
@@ -191,7 +192,7 @@
 
     .line 40
     .line 41
-    invoke-static {v7}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v7}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 42
     .line 43
@@ -203,7 +204,7 @@
 
     .line 46
     .line 47
-    invoke-static {v8}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v8}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 48
     .line 49
@@ -215,7 +216,7 @@
 
     .line 52
     .line 53
-    invoke-static {v9}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v9}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 54
     .line 55
@@ -227,7 +228,7 @@
 
     .line 58
     .line 59
-    invoke-static {v10}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v10}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 60
     .line 61
@@ -239,7 +240,7 @@
 
     .line 64
     .line 65
-    invoke-static {v11}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v11}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 66
     .line 67
@@ -251,7 +252,7 @@
 
     .line 70
     .line 71
-    invoke-static {v12}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v12}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 72
     .line 73
@@ -263,7 +264,7 @@
 
     .line 76
     .line 77
-    invoke-static {v13}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v13}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 78
     .line 79
@@ -275,7 +276,7 @@
 
     .line 82
     .line 83
-    invoke-static {v14}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v14}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 84
     .line 85
@@ -287,7 +288,7 @@
 
     .line 88
     .line 89
-    invoke-static {v15}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v15}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 90
     .line 91
@@ -299,7 +300,7 @@
 
     .line 94
     .line 95
-    invoke-static/range {v16 .. v16}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v16 .. v16}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 96
     .line 97
@@ -311,7 +312,7 @@
 
     .line 100
     .line 101
-    invoke-static/range {v17 .. v17}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v17 .. v17}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 102
     .line 103
@@ -323,7 +324,7 @@
 
     .line 106
     .line 107
-    invoke-static/range {v18 .. v18}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v18 .. v18}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 108
     .line 109
@@ -335,7 +336,7 @@
 
     .line 112
     .line 113
-    invoke-static/range {v19 .. v19}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v19 .. v19}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 114
     .line 115
@@ -347,7 +348,7 @@
 
     .line 118
     .line 119
-    invoke-static/range {v20 .. v20}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v20 .. v20}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 120
     .line 121
@@ -359,7 +360,7 @@
 
     .line 124
     .line 125
-    invoke-static/range {v21 .. v21}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v21 .. v21}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 126
     .line 127
@@ -371,7 +372,7 @@
 
     .line 130
     .line 131
-    invoke-static/range {v22 .. v22}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v22 .. v22}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 132
     .line 133
@@ -383,7 +384,7 @@
 
     .line 136
     .line 137
-    invoke-static/range {v23 .. v23}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v23 .. v23}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 138
     .line 139
@@ -395,7 +396,7 @@
 
     .line 142
     .line 143
-    invoke-static/range {v24 .. v24}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v24 .. v24}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 144
     .line 145
@@ -407,7 +408,7 @@
 
     .line 148
     .line 149
-    invoke-static/range {v25 .. v25}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v25 .. v25}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 150
     .line 151
@@ -419,7 +420,7 @@
 
     .line 154
     .line 155
-    invoke-static/range {v26 .. v26}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v26 .. v26}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 156
     .line 157
@@ -431,7 +432,7 @@
 
     .line 160
     .line 161
-    invoke-static/range {v27 .. v27}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v27 .. v27}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 162
     .line 163
@@ -443,7 +444,7 @@
 
     .line 166
     .line 167
-    invoke-static/range {v28 .. v28}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v28 .. v28}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 168
     .line 169
@@ -455,7 +456,7 @@
 
     .line 172
     .line 173
-    invoke-static/range {v29 .. v29}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v29 .. v29}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 174
     .line 175
@@ -467,7 +468,7 @@
 
     .line 178
     .line 179
-    invoke-static/range {v30 .. v30}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v30 .. v30}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 180
     .line 181
@@ -479,7 +480,7 @@
 
     .line 184
     .line 185
-    invoke-static/range {v31 .. v31}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v31 .. v31}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 186
     .line 187
@@ -491,7 +492,7 @@
 
     .line 190
     .line 191
-    invoke-static/range {v32 .. v32}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v32 .. v32}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 192
     .line 193
@@ -503,7 +504,7 @@
 
     .line 196
     .line 197
-    invoke-static/range {v33 .. v33}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v33 .. v33}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 198
     .line 199
@@ -515,7 +516,7 @@
 
     .line 202
     .line 203
-    invoke-static/range {v34 .. v34}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v34 .. v34}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 204
     .line 205
@@ -527,7 +528,7 @@
 
     .line 208
     .line 209
-    invoke-static/range {v35 .. v35}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v35 .. v35}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 210
     .line 211
@@ -539,7 +540,7 @@
 
     .line 214
     .line 215
-    invoke-static/range {v36 .. v36}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v36 .. v36}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 216
     .line 217
@@ -551,7 +552,7 @@
 
     .line 220
     .line 221
-    invoke-static/range {v37 .. v37}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static/range {v37 .. v37}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 222
     .line 223
@@ -571,7 +572,7 @@
 
     .line 230
     .line 231
-    new-array v3, v2, [LVe/b;
+    new-array v3, v2, [LXe/b;
 
     .line 232
     .line 233
@@ -861,7 +862,7 @@
 
     .line 372
     .line 373
-    new-instance v4, LAf/v;
+    new-instance v4, LCf/v;
 
     .line 374
     .line 375
@@ -881,7 +882,7 @@
 
     .line 382
     .line 383
-    invoke-direct {v4, v5, v6}, LAf/v;-><init>(Lcom/remote/streamer/push/UnknownPushMsg;[Ljava/lang/annotation/Annotation;)V
+    invoke-direct {v4, v5, v6}, LCf/v;-><init>(Lcom/remote/streamer/push/UnknownPushMsg;[Ljava/lang/annotation/Annotation;)V
 
     .line 384
     .line 385
@@ -890,7 +891,7 @@
 
     .line 387
     .line 388
-    new-array v5, v5, [Lwf/b;
+    new-array v5, v5, [Lyf/b;
 
     .line 389
     .line 390
@@ -1246,12 +1247,12 @@
 
     .line 565
     .line 566
-    invoke-direct {v0, v4, v1, v3, v5}, Lwf/g;-><init>(Ljava/lang/String;LOe/e;[LVe/b;[Lwf/b;)V
+    invoke-direct {v0, v4, v1, v3, v5}, Lyf/g;-><init>(Ljava/lang/String;LQe/e;[LXe/b;[Lyf/b;)V
 
     .line 567
     .line 568
     .line 569
-    invoke-static {v2}, Lze/k;->G([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v2}, LBe/k;->R([Ljava/lang/Object;)Ljava/util/List;
 
     .line 570
     .line 571
@@ -1259,11 +1260,11 @@
     return-object v0
 .end method
 
-.method public static synthetic a()Lwf/b;
+.method public static synthetic a()Lyf/b;
     .locals 1
 
     .line 1
-    invoke-static {}, Lcom/remote/streamer/push/PushMsg;->_init_$_anonymous_()Lwf/b;
+    invoke-static {}, Lcom/remote/streamer/push/PushMsg;->_init_$_anonymous_()Lyf/b;
 
     .line 2
     .line 3
@@ -1274,18 +1275,18 @@
     return-object v0
 .end method
 
-.method public static final synthetic access$get$cachedSerializer$delegate$cp()Lye/h;
+.method public static final synthetic access$get$cachedSerializer$delegate$cp()LAe/i;
     .locals 1
 
     .line 1
-    sget-object v0, Lcom/remote/streamer/push/PushMsg;->$cachedSerializer$delegate:Lye/h;
+    sget-object v0, Lcom/remote/streamer/push/PushMsg;->$cachedSerializer$delegate:LAe/i;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public static final synthetic write$Self(Lcom/remote/streamer/push/PushMsg;Lzf/b;Lyf/g;)V
+.method public static final synthetic write$Self(Lcom/remote/streamer/push/PushMsg;LBf/b;LAf/g;)V
     .locals 0
 
     .line 1

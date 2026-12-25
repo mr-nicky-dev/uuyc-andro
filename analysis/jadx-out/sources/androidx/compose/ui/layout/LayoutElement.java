@@ -1,25 +1,25 @@
 package androidx.compose.ui.layout;
 
-import Ne.g;
+import Pe.g;
 import S0.o;
 import p204o1.C;
-import p236q1.AbstractC2278a0;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class LayoutElement extends AbstractC2278a0 {
+final class LayoutElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final g f18494b;
+    public final g f19033b;
 
     public LayoutElement(g gVar) {
-        this.f18494b = gVar;
+        this.f19033b = gVar;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
         C c10 = new C();
-        c10.f42549o = this.f18494b;
+        c10.f42947o = this.f19033b;
         return c10;
     }
 
@@ -28,17 +28,17 @@ final class LayoutElement extends AbstractC2278a0 {
             return true;
         }
         if (obj instanceof LayoutElement) {
-            return this.f18494b == ((LayoutElement) obj).f18494b;
+            return this.f19033b == ((LayoutElement) obj).f19033b;
         }
         return false;
     }
 
     public final int hashCode() {
-        return this.f18494b.hashCode();
+        return this.f19033b.hashCode();
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        ((C) oVar).f42549o = this.f18494b;
+        ((C) oVar).f42947o = this.f19033b;
     }
 }

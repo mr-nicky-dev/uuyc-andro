@@ -4,6 +4,7 @@
     <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
     <queries>
+        <package android:name="com.mumu.remote"/>
         <package android:name="com.huawei.appmarket"/>
         <package android:name="com.hihonor.appmarket"/>
         <package android:name="com.xiaomi.market"/>

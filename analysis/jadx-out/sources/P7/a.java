@@ -1,6 +1,6 @@
 package P7;
 
-import B.C0110d;
+import B.C0079d;
 import I7.j;
 import U7.b;
 import android.text.TextUtils;
@@ -17,24 +17,24 @@ import com.xiaomi.mipush.sdk.Constants;
 import java.util.concurrent.ArrayBlockingQueue;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static a f11275b;
+    public static a f10883b;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public OkHttpClient f11276a;
+    public OkHttpClient f10884a;
 
     public static a b() {
-        if (f11275b == null) {
+        if (f10883b == null) {
             b.l("OkHttpProxy [getInstance] sOkHttpProxy create");
             a aVar = new a();
-            aVar.f11276a = null;
-            f11275b = aVar;
+            aVar.f10884a = null;
+            f10883b = aVar;
         }
-        return f11275b;
+        return f10883b;
     }
 
     /* JADX WARN: Code duplicated, block: B:28:0x0118  */
@@ -53,22 +53,22 @@ public final class a {
     public final int a(Request.Builder builder, Callback callback) {
         long j;
         ?? r12;
-        int i10;
+        int i7;
         Response responseExecute;
         ?? r13;
         b.l("OkHttpProxy [execute_syn] start");
         long jCurrentTimeMillis = System.currentTimeMillis();
-        C0110d c0110dL = C0110d.L();
-        c0110dL.getClass();
+        C0079d c0079dL = C0079d.L();
+        c0079dL.getClass();
         b.l("TaskHandleOp [addHttpCount] start");
-        if (((ArrayBlockingQueue) c0110dL.f1796d) != null) {
+        if (((ArrayBlockingQueue) c0079dL.f1842d) != null) {
             j jVar = new j();
             r13 = "HttpCount";
-            jVar.f7578a = "HttpCount";
-            c0110dL.d(jVar);
+            jVar.f7811a = "HttpCount";
+            c0079dL.c(jVar);
         }
         Headers headers = builder.build().headers();
-        if (this.f11276a == null) {
+        if (this.f10884a == null) {
             b.l("OkHttpProxy [execute_syn] sOkHttpClient create");
             try {
                 OkHttpClient.Builder builder2 = new OkHttpClient.Builder();
@@ -93,7 +93,7 @@ public final class a {
                     builder3.noStore();
                     builder.cacheControl(builder3.build());
                     OkHttpClient okHttpClientBuild = builder2.build();
-                    this.f11276a = okHttpClientBuild;
+                    this.f10884a = okHttpClientBuild;
                     okHttpClientBuild.dispatcher().setMaxRequestsPerHost(30);
                 } catch (Exception e5) {
                     e = e5;
@@ -110,16 +110,16 @@ public final class a {
             r12 = "HttpCount";
         }
         if (headers == null || headers.size() <= 0) {
-            i10 = 0;
+            i7 = 0;
         } else {
             String str = headers.get(NetUtil.HEADER_RANGE_END);
             if (TextUtils.isEmpty(str)) {
-                i10 = 0;
+                i7 = 0;
             } else {
                 String str2 = headers.get(NetUtil.HEADER_RANGE_START);
                 StringBuilder sb2 = new StringBuilder("bytes=");
                 boolean zIsEmpty = TextUtils.isEmpty(str2);
-                i10 = 0;
+                i7 = 0;
                 Object obj = str2;
                 if (zIsEmpty) {
                     obj = 0;
@@ -131,9 +131,9 @@ public final class a {
             }
         }
         builder.addHeader("X-Ntes-Orbit-Ver", "2.8.2");
-        builder.addHeader("X-Ntes-Orbit-ID", C0110d.L().M().z);
-        Call callNewCall = this.f11276a.newCall(builder.build());
-        int i11 = 1;
+        builder.addHeader("X-Ntes-Orbit-ID", C0079d.L().M().z);
+        Call callNewCall = this.f10884a.newCall(builder.build());
+        int i10 = 1;
         ?? r10 = 0;
         int iCode = 11;
         try {
@@ -157,7 +157,7 @@ public final class a {
                                 if (responseExecute != null) {
                                     responseExecute.close();
                                 }
-                                i10 = 11;
+                                i7 = 11;
                             }
                         }
                     } catch (Exception e12) {
@@ -166,14 +166,14 @@ public final class a {
                     }
                     b.l("OkHttpProxy [execute_syn] headers = " + callNewCall.request().headers().toMultimap().toString() + ", url=" + callNewCall.request().url() + ", code=" + iCode);
                     if (200 == iCode || 206 == iCode) {
-                        C0110d.L().p();
+                        C0079d.L().o();
                         callback.onResponse(callNewCall, responseExecute);
                     } else {
-                        C0110d.L().j();
-                        C0110d.L().k(iCode);
-                        C0110d.L().o(iCode, callNewCall.request().headers(), callNewCall.request().url().toString());
+                        C0079d.L().j();
+                        C0079d.L().k(iCode);
+                        C0079d.L().n(iCode, callNewCall.request().headers(), callNewCall.request().url().toString());
                         callback.onFailure(callNewCall, null);
-                        i10 = 1;
+                        i7 = 1;
                     }
                     if (responseExecute != null) {
                         responseExecute.close();
@@ -190,28 +190,28 @@ public final class a {
                 e = e13;
                 responseExecute = null;
             }
-            if (i10 != 0) {
+            if (i7 != 0) {
                 callNewCall.request().newBuilder().tag(1);
                 callback.onFailure(callNewCall, null);
             } else {
-                i11 = i10;
+                i10 = i7;
             }
-            StringBuilder sbL = H.b.l(i11, "OkHttpProxy [execute_syn] code= ", ", ");
+            StringBuilder sbL = H.b.l(i10, "OkHttpProxy [execute_syn] code= ", ", ");
             sbL.append(callNewCall.request().url());
             b.l(sbL.toString());
-            C0110d c0110dL2 = C0110d.L();
+            C0079d c0079dL2 = C0079d.L();
             Headers headers2 = callNewCall.request().headers();
             long jCurrentTimeMillis2 = System.currentTimeMillis() - j;
-            c0110dL2.getClass();
+            c0079dL2.getClass();
             b.l("TaskHandleOp [addChannelDownloadCostTimeMap] start");
-            if (((ArrayBlockingQueue) c0110dL2.f1796d) != null) {
+            if (((ArrayBlockingQueue) c0079dL2.f1842d) != null) {
                 j jVar2 = new j();
-                jVar2.f7578a = "ChannelDownloadCostTimeMap";
-                jVar2.f7580c = headers2;
-                jVar2.f7582e = jCurrentTimeMillis2;
-                c0110dL2.d(jVar2);
+                jVar2.f7811a = "ChannelDownloadCostTimeMap";
+                jVar2.f7813c = headers2;
+                jVar2.f7815e = jCurrentTimeMillis2;
+                c0079dL2.c(jVar2);
             }
-            return i11;
+            return i10;
         } catch (Throwable th2) {
             th = th2;
             if (r10 != 0) {

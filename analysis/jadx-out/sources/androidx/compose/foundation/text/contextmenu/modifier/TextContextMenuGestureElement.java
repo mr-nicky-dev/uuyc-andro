@@ -1,24 +1,24 @@
 package androidx.compose.foundation.text.contextmenu.modifier;
 
-import C0.Y;
+import C0.d0;
 import S0.o;
-import p236q1.AbstractC2278a0;
-import p332x0.e;
+import p234q1.AbstractC2287a0;
+import p331x0.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class TextContextMenuGestureElement extends AbstractC2278a0 {
+final class TextContextMenuGestureElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Y f18357b;
+    public final d0 f18896b;
 
-    public TextContextMenuGestureElement(Y y6) {
-        this.f18357b = y6;
+    public TextContextMenuGestureElement(d0 d0Var) {
+        this.f18896b = d0Var;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        return new e(this.f18357b);
+        return new e(this.f18896b);
     }
 
     public final boolean equals(Object obj) {
@@ -26,17 +26,17 @@ final class TextContextMenuGestureElement extends AbstractC2278a0 {
             return true;
         }
         if (obj instanceof TextContextMenuGestureElement) {
-            return this.f18357b == ((TextContextMenuGestureElement) obj).f18357b;
+            return this.f18896b == ((TextContextMenuGestureElement) obj).f18896b;
         }
         return false;
     }
 
     public final int hashCode() {
-        return this.f18357b.hashCode();
+        return this.f18896b.hashCode();
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        ((e) oVar).f48114q = this.f18357b;
+        ((e) oVar).f48564q = this.f18896b;
     }
 }

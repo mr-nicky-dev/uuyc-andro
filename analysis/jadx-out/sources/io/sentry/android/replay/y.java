@@ -1,11 +1,10 @@
 package io.sentry.android.replay;
 
-import M3.C0594b;
 import android.graphics.Bitmap;
 import android.graphics.Point;
 import android.view.View;
-import androidx.leanback.app.ViewTreeObserverOnPreDrawListenerC1162e;
-import io.sentry.C2109q;
+import androidx.leanback.app.ViewTreeObserverOnPreDrawListenerC1194e;
+import io.sentry.C2112q;
 import io.sentry.o2;
 import java.io.Closeable;
 import java.lang.ref.WeakReference;
@@ -14,61 +13,61 @@ import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.ScheduledFuture;
 import java.util.concurrent.atomic.AtomicBoolean;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class y implements f, Closeable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final o2 f38604a;
+    public final o2 f38896a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final ReplayIntegration f38605b;
+    public final ReplayIntegration f38897b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final ReplayIntegration f38606c;
+    public final ReplayIntegration f38898c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final C0594b f38607d;
+    public final p182m8.b f38899d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final ScheduledExecutorService f38608e;
+    public final ScheduledExecutorService f38900e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final AtomicBoolean f38609f;
+    public final AtomicBoolean f38901f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final ArrayList f38610g;
+    public final ArrayList f38902g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final Point f38611h;
+    public final Point f38903h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final io.sentry.util.a f38612i;
+    public final io.sentry.util.a f38904i;
     public s j;
     public ScheduledFuture k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final p357ye.p f38613l;
+    public final Ae.q f38905l;
 
-    public y(o2 o2Var, ReplayIntegration replayIntegration, ReplayIntegration replayIntegration2, C0594b c0594b, ScheduledExecutorService scheduledExecutorService) {
-        Oe.k.e(c0594b, "mainLooperHandler");
-        this.f38604a = o2Var;
-        this.f38605b = replayIntegration;
-        this.f38606c = replayIntegration2;
-        this.f38607d = c0594b;
-        this.f38608e = scheduledExecutorService;
-        this.f38609f = new AtomicBoolean(false);
-        this.f38610g = new ArrayList();
-        this.f38611h = new Point();
-        this.f38612i = new io.sentry.util.a();
-        this.f38613l = p179m5.a.K(a.f38439l);
+    public y(o2 o2Var, ReplayIntegration replayIntegration, ReplayIntegration replayIntegration2, p182m8.b bVar, ScheduledExecutorService scheduledExecutorService) {
+        Qe.k.e(bVar, "mainLooperHandler");
+        this.f38896a = o2Var;
+        this.f38897b = replayIntegration;
+        this.f38898c = replayIntegration2;
+        this.f38899d = bVar;
+        this.f38900e = scheduledExecutorService;
+        this.f38901f = new AtomicBoolean(false);
+        this.f38902g = new ArrayList();
+        this.f38903h = new Point();
+        this.f38904i = new io.sentry.util.a();
+        this.f38905l = U3.f.J(a.f38731l);
     }
 
     @Override // io.sentry.android.replay.f
     public final void c(View view, boolean z) throws Exception {
-        Oe.k.e(view, "root");
-        C2109q c2109qA = this.f38612i.a();
-        ArrayList arrayList = this.f38610g;
+        Qe.k.e(view, "root");
+        C2112q c2112qA = this.f38904i.a();
+        ArrayList arrayList = this.f38902g;
         try {
             if (z) {
                 arrayList.add(new WeakReference(view));
@@ -82,8 +81,8 @@ public final class y implements f, Closeable {
                 if (sVar2 != null) {
                     sVar2.b(view);
                 }
-                p370ze.q.d0(arrayList, new x(view, 0));
-                WeakReference weakReference = (WeakReference) p370ze.l.x0(arrayList);
+                Be.r.m0(arrayList, new x(view, 0));
+                WeakReference weakReference = (WeakReference) Be.m.G0(arrayList);
                 View view2 = weakReference != null ? (View) weakReference.get() : null;
                 if (view2 != null && !view.equals(view2)) {
                     s sVar3 = this.j;
@@ -93,12 +92,12 @@ public final class y implements f, Closeable {
                     d(view2);
                 }
             }
-            p020b5.b.j(c2109qA, null);
+            p121i1.c.r(c2112qA, null);
         } catch (Throwable th) {
             try {
                 throw th;
             } catch (Throwable th2) {
-                p020b5.b.j(c2109qA, th);
+                p121i1.c.r(c2112qA, th);
                 throw th2;
             }
         }
@@ -108,38 +107,38 @@ public final class y implements f, Closeable {
     public final void close() throws Exception {
         e();
         g();
-        ScheduledExecutorService scheduledExecutorService = (ScheduledExecutorService) this.f38613l.getValue();
-        Oe.k.d(scheduledExecutorService, "capturer");
-        D5.a.I(scheduledExecutorService, this.f38604a);
+        ScheduledExecutorService scheduledExecutorService = (ScheduledExecutorService) this.f38905l.getValue();
+        Qe.k.d(scheduledExecutorService, "capturer");
+        Qf.d.u(scheduledExecutorService, this.f38896a);
     }
 
     public final void d(View view) {
-        Oe.k.e(view, "root");
+        Qe.k.e(view, "root");
         if (view.getWidth() == 0 || view.getHeight() == 0) {
-            ViewTreeObserverOnPreDrawListenerC1162e viewTreeObserverOnPreDrawListenerC1162e = new ViewTreeObserverOnPreDrawListenerC1162e(1, view, this);
+            ViewTreeObserverOnPreDrawListenerC1194e viewTreeObserverOnPreDrawListenerC1194e = new ViewTreeObserverOnPreDrawListenerC1194e(1, view, this);
             if (view.getViewTreeObserver() == null || !view.getViewTreeObserver().isAlive()) {
                 return;
             }
             try {
-                view.getViewTreeObserver().addOnPreDrawListener(viewTreeObserverOnPreDrawListenerC1162e);
+                view.getViewTreeObserver().addOnPreDrawListener(viewTreeObserverOnPreDrawListenerC1194e);
                 return;
             } catch (IllegalStateException unused) {
                 return;
             }
         }
         int width = view.getWidth();
-        Point point = this.f38611h;
+        Point point = this.f38903h;
         if (width == point.x || view.getHeight() == point.y) {
             return;
         }
         point.set(view.getWidth(), view.getHeight());
-        this.f38606c.C(view.getWidth(), view.getHeight());
+        this.f38898c.K(view.getWidth(), view.getHeight());
     }
 
     public final void e() throws Exception {
-        ArrayList<WeakReference> arrayList = this.f38610g;
-        this.f38611h.set(0, 0);
-        C2109q c2109qA = this.f38612i.a();
+        ArrayList<WeakReference> arrayList = this.f38902g;
+        this.f38903h.set(0, 0);
+        C2112q c2112qA = this.f38904i.a();
         try {
             for (WeakReference weakReference : arrayList) {
                 s sVar = this.j;
@@ -148,12 +147,12 @@ public final class y implements f, Closeable {
                 }
             }
             arrayList.clear();
-            p020b5.b.j(c2109qA, null);
+            p121i1.c.r(c2112qA, null);
         } catch (Throwable th) {
             try {
                 throw th;
             } catch (Throwable th2) {
-                p020b5.b.j(c2109qA, th);
+                p121i1.c.r(c2112qA, th);
                 throw th2;
             }
         }
@@ -162,17 +161,17 @@ public final class y implements f, Closeable {
     public final void g() {
         s sVar = this.j;
         if (sVar != null) {
-            Bitmap bitmap = sVar.f38555i;
-            WeakReference weakReference = sVar.f38552f;
+            Bitmap bitmap = sVar.f38847i;
+            WeakReference weakReference = sVar.f38844f;
             sVar.b(weakReference != null ? (View) weakReference.get() : null);
-            WeakReference weakReference2 = sVar.f38552f;
+            WeakReference weakReference2 = sVar.f38844f;
             if (weakReference2 != null) {
                 weakReference2.clear();
             }
             if (!bitmap.isRecycled()) {
                 bitmap.recycle();
             }
-            sVar.f38557m.set(false);
+            sVar.f38849m.set(false);
         }
         this.j = null;
         ScheduledFuture scheduledFuture = this.k;
@@ -180,6 +179,6 @@ public final class y implements f, Closeable {
             scheduledFuture.cancel(false);
         }
         this.k = null;
-        this.f38609f.set(false);
+        this.f38901f.set(false);
     }
 }

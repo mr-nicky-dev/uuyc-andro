@@ -4,29 +4,29 @@ import android.content.Context;
 import com.xiaomi.push.ha;
 import com.xiaomi.push.ix;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class ad extends XMPushService.j {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ ix f32056a;
+    final /* synthetic */ ix f31276a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     final /* synthetic */ XMPushService f897a;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ad(int i10, XMPushService xMPushService, ix ixVar) {
-        super(i10);
+    public ad(int i7, XMPushService xMPushService, ix ixVar) {
+        super(i7);
         this.f897a = xMPushService;
-        this.f32056a = ixVar;
+        this.f31276a = ixVar;
     }
 
     @Override // com.xiaomi.push.service.XMPushService.j
     /* JADX INFO: renamed from: a */
-    public void mo494a() {
+    public void mo493a() {
         try {
-            ix ixVarA = aa.a((Context) this.f897a, this.f32056a);
-            ixVarA.m652a().a("message_obsleted", "1");
+            ix ixVarA = aa.a((Context) this.f897a, this.f31276a);
+            ixVarA.m651a().a("message_obsleted", "1");
             aj.a(this.f897a, ixVarA);
         } catch (ha e5) {
             com.xiaomi.channel.commonutils.logger.b.a(e5);

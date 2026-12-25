@@ -18,13 +18,13 @@ import javax.net.ssl.HttpsURLConnection;
 public abstract class f implements e {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final String f22728b = "f";
+    private static final String f21959b = "f";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public Context f22729a;
+    public Context f21960a;
 
     public f(Context context) {
-        this.f22729a = context;
+        this.f21960a = context;
     }
 
     public static void a(Context context, String str) {
@@ -40,15 +40,15 @@ public abstract class f implements e {
                 ((Boolean) cls.getMethod("requestRouteToHost", cls2, cls2).invoke(connectivityManager, 5, Integer.valueOf(iA))).getClass();
             }
         } catch (Throwable th) {
-            CtAuth.warn(f22728b, "http doPost > requestUrlToRoute error", th);
+            CtAuth.warn(f21959b, "http doPost > requestUrlToRoute error", th);
         }
     }
 
-    public HttpURLConnection b(String str, String str2, int i10, g gVar) throws IOException {
+    public HttpURLConnection b(String str, String str2, int i7, g gVar) throws IOException {
         URL url = new URL(str);
-        HttpURLConnection httpURLConnection = (HttpURLConnection) ((gVar.f22730a == null || !a()) ? url.openConnection() : gVar.f22730a.openConnection(url));
+        HttpURLConnection httpURLConnection = (HttpURLConnection) ((gVar.f21961a == null || !a()) ? url.openConnection() : gVar.f21961a.openConnection(url));
         httpURLConnection.setRequestProperty("accept", "*/*");
-        if (i10 == 0) {
+        if (i7 == 0) {
             httpURLConnection.setRequestMethod("GET");
         } else {
             httpURLConnection.setRequestMethod("POST");
@@ -62,8 +62,8 @@ public abstract class f implements e {
             httpURLConnection.setInstanceFollowRedirects(false);
         }
         httpURLConnection.addRequestProperty("Accept-Charset", Base64Coder.CHARSET_UTF8);
-        httpURLConnection.addRequestProperty("reqId", gVar.f22733d);
-        httpURLConnection.addRequestProperty("deviceId", cn.com.chinatelecom.account.api.d.d.a(this.f22729a));
+        httpURLConnection.addRequestProperty("reqId", gVar.f21964d);
+        httpURLConnection.addRequestProperty("deviceId", cn.com.chinatelecom.account.api.d.d.a(this.f21960a));
         if (TextUtils.isEmpty(str2)) {
             httpURLConnection.connect();
             return httpURLConnection;
@@ -75,11 +75,11 @@ public abstract class f implements e {
         return httpURLConnection;
     }
 
-    public HttpsURLConnection c(String str, String str2, int i10, g gVar) throws IOException {
+    public HttpsURLConnection c(String str, String str2, int i7, g gVar) throws IOException {
         URL url = new URL(str);
-        HttpsURLConnection httpsURLConnection = (HttpsURLConnection) ((gVar.f22730a == null || !a()) ? url.openConnection() : gVar.f22730a.openConnection(url));
+        HttpsURLConnection httpsURLConnection = (HttpsURLConnection) ((gVar.f21961a == null || !a()) ? url.openConnection() : gVar.f21961a.openConnection(url));
         httpsURLConnection.setRequestProperty("accept", "*/*");
-        if (i10 == 0) {
+        if (i7 == 0) {
             httpsURLConnection.setRequestMethod("GET");
         } else {
             httpsURLConnection.setRequestMethod("POST");
@@ -93,11 +93,11 @@ public abstract class f implements e {
             httpsURLConnection.setInstanceFollowRedirects(false);
         }
         httpsURLConnection.addRequestProperty("Accept-Charset", Base64Coder.CHARSET_UTF8);
-        httpsURLConnection.addRequestProperty("reqId", gVar.f22733d);
-        httpsURLConnection.addRequestProperty("deviceId", cn.com.chinatelecom.account.api.d.d.a(this.f22729a));
-        Map<String, String> map = gVar.f22738i;
+        httpsURLConnection.addRequestProperty("reqId", gVar.f21964d);
+        httpsURLConnection.addRequestProperty("deviceId", cn.com.chinatelecom.account.api.d.d.a(this.f21960a));
+        Map<String, String> map = gVar.f21969i;
         if (map != null && !map.isEmpty()) {
-            for (Map.Entry<String, String> entry : gVar.f22738i.entrySet()) {
+            for (Map.Entry<String, String> entry : gVar.f21969i.entrySet()) {
                 httpsURLConnection.addRequestProperty(entry.getKey(), entry.getValue());
             }
         }
@@ -113,7 +113,7 @@ public abstract class f implements e {
     }
 
     private boolean b() {
-        return cn.com.chinatelecom.account.api.d.g.c(this.f22729a);
+        return cn.com.chinatelecom.account.api.d.g.c(this.f21960a);
     }
 
     public boolean a() {

@@ -28,7 +28,7 @@ import javax.net.ssl.HostnameVerifier;
 import javax.net.ssl.SSLHandshakeException;
 import javax.net.ssl.SSLPeerUnverifiedException;
 import javax.net.ssl.SSLSocketFactory;
-import p109h8.e;
+import p112h8.e;
 
 /* JADX INFO: loaded from: classes.dex */
 public final class RetryAndFollowUpInterceptor implements Interceptor {
@@ -155,10 +155,10 @@ public final class RetryAndFollowUpInterceptor implements Interceptor {
         return (request.body() instanceof UnrepeatableRequestBody) || (iOException instanceof FileNotFoundException);
     }
 
-    private int retryAfter(Response response, int i10) {
+    private int retryAfter(Response response, int i7) {
         String strHeader = response.header("Retry-After");
         if (strHeader == null) {
-            return i10;
+            return i7;
         }
         return strHeader.matches("\\d+") ? Integer.valueOf(strHeader).intValue() : NetworkUtil.UNAVAILABLE;
     }
@@ -187,7 +187,7 @@ public final class RetryAndFollowUpInterceptor implements Interceptor {
         StreamAllocation streamAllocation = new StreamAllocation(this.client.connectionPool(), createAddress(request2.url(), request2), call, eventListener, this.callStackTrace);
         this.streamAllocation = streamAllocation;
         StreamAllocation streamAllocation2 = streamAllocation;
-        int i10 = 0;
+        int i7 = 0;
         Response response = null;
         Request request3 = request2;
         while (!this.canceled) {
@@ -204,10 +204,10 @@ public final class RetryAndFollowUpInterceptor implements Interceptor {
                             return responseProceed;
                         }
                         Util.closeQuietly(responseProceed.body());
-                        int i11 = i10 + 1;
-                        if (i11 > 20) {
+                        int i10 = i7 + 1;
+                        if (i10 > 20) {
                             streamAllocation2.release();
-                            throw new ProtocolException(e.i(i11, "Too many follow-up requests: "));
+                            throw new ProtocolException(e.i(i10, "Too many follow-up requests: "));
                         }
                         if (requestFollowUpRequest.body() instanceof UnrepeatableRequestBody) {
                             streamAllocation2.release();
@@ -223,7 +223,7 @@ public final class RetryAndFollowUpInterceptor implements Interceptor {
                         }
                         response = responseProceed;
                         request3 = requestFollowUpRequest;
-                        i10 = i11;
+                        i7 = i10;
                     } catch (IOException e5) {
                         streamAllocation2.release();
                         throw e5;

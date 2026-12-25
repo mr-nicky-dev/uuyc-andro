@@ -1,6 +1,6 @@
 .class public final Lf6/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/AutoCloseable;
@@ -11,13 +11,13 @@
 
 .field public final b:Le6/i;
 
-.field public final c:Lye/p;
+.field public final c:LAe/q;
 
 .field public d:Ljava/io/BufferedInputStream;
 
 .field public e:Landroid/graphics/BitmapRegionDecoder;
 
-.field public final f:Lye/p;
+.field public final f:LAe/q;
 
 
 # direct methods
@@ -38,20 +38,20 @@
 
     .line 7
     .line 8
-    new-instance p1, LVf/f;
+    new-instance p1, LW9/r;
 
     .line 9
     .line 10
-    const/16 p2, 0x14
+    const/16 p2, 0x13
 
     .line 11
     .line 12
-    invoke-direct {p1, p2, p0}, LVf/f;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, p2, p0}, LW9/r;-><init>(ILjava/lang/Object;)V
 
     .line 13
     .line 14
     .line 15
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 16
     .line 17
@@ -59,24 +59,24 @@
     move-result-object p1
 
     .line 19
-    iput-object p1, p0, Lf6/b;->c:Lye/p;
+    iput-object p1, p0, Lf6/b;->c:LAe/q;
 
     .line 20
     .line 21
-    new-instance p1, LJ9/e;
+    new-instance p1, LL9/e;
 
     .line 22
     .line 23
-    const/16 p2, 0x1b
+    const/16 p2, 0x18
 
     .line 24
     .line 25
-    invoke-direct {p1, p2, p3, p0}, LJ9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p1, p2, p3, p0}, LL9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 26
     .line 27
     .line 28
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 29
     .line 30
@@ -84,7 +84,7 @@
     move-result-object p1
 
     .line 32
-    iput-object p1, p0, Lf6/b;->f:Lye/p;
+    iput-object p1, p0, Lf6/b;->f:LAe/q;
 
     .line 33
     .line 34
@@ -121,7 +121,7 @@
 
     .line 11
     .line 12
-    invoke-interface {v0}, Le6/i;->a()LUf/G;
+    invoke-interface {v0}, Le6/i;->a()LWf/G;
 
     .line 13
     .line 14
@@ -129,7 +129,7 @@
     move-result-object v0
 
     .line 16
-    invoke-static {v0}, LUf/b;->c(LUf/G;)LUf/B;
+    invoke-static {v0}, LWf/b;->c(LWf/G;)LWf/B;
 
     .line 17
     .line 18
@@ -137,14 +137,14 @@
     move-result-object v0
 
     .line 20
-    new-instance v1, LUf/i;
+    new-instance v1, LWf/i;
 
     .line 21
     .line 22
     const/4 v2, 0x1
 
     .line 23
-    invoke-direct {v1, v0, v2}, LUf/i;-><init>(LUf/l;I)V
+    invoke-direct {v1, v0, v2}, LWf/i;-><init>(LWf/l;I)V
 
     .line 24
     .line 25
@@ -179,7 +179,7 @@
 
     .line 40
     .line 41
-    invoke-static {v0}, LC0/r;->b(Ljava/io/BufferedInputStream;)Landroid/graphics/BitmapRegionDecoder;
+    invoke-static {v0}, LC0/s;->b(Ljava/io/BufferedInputStream;)Landroid/graphics/BitmapRegionDecoder;
 
     .line 42
     .line 43
@@ -187,7 +187,7 @@
     move-result-object v1
 
     .line 45
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 46
     .line 47
@@ -214,7 +214,7 @@
     move-result-object v1
 
     .line 56
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -225,7 +225,7 @@
 
     .line 60
     :goto_0
-    invoke-static {v1}, Lm5/b;->p(Ljava/lang/Throwable;)Lye/m;
+    invoke-static {v1}, LY4/b;->s(Ljava/lang/Throwable;)LAe/n;
 
     .line 61
     .line 62
@@ -234,7 +234,7 @@
 
     .line 64
     :goto_1
-    instance-of v2, v1, Lye/m;
+    instance-of v2, v1, LAe/n;
 
     .line 65
     .line 66
@@ -242,7 +242,7 @@
 
     .line 67
     .line 68
-    invoke-static {v1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {v1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 69
     .line 70
@@ -269,7 +269,7 @@
     .line 78
     .line 79
     :catch_0
-    invoke-static {v1}, Lye/n;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
+    invoke-static {v1}, LAe/o;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
 
     .line 80
     .line 81
@@ -277,7 +277,7 @@
     move-result-object v0
 
     .line 83
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 84
     .line 85
@@ -396,7 +396,7 @@
 
     .line 22
     .line 23
-    invoke-static {v2, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v2, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 24
     .line 25
@@ -420,7 +420,7 @@
 
     .line 33
     .line 34
-    invoke-static {v2, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v2, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 35
     .line 36

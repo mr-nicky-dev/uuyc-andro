@@ -2,8 +2,8 @@ package com.netease.ntunisdk.okhttp3.internal.ws;
 
 import com.netease.ntunisdk.okio.Buffer;
 import com.netease.ntunisdk.okio.ByteString;
-import p109h8.e;
-import p286u.AbstractC2594p;
+import p112h8.e;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes.dex */
 public final class WebSocketProtocol {
@@ -38,34 +38,34 @@ public final class WebSocketProtocol {
         return ByteString.encodeUtf8(str + ACCEPT_MAGIC).sha1().base64();
     }
 
-    public static String closeCodeExceptionMessage(int i10) {
-        if (i10 < 1000 || i10 >= 5000) {
-            return e.i(i10, "Code must be in range [1000,5000): ");
+    public static String closeCodeExceptionMessage(int i7) {
+        if (i7 < 1000 || i7 >= 5000) {
+            return e.i(i7, "Code must be in range [1000,5000): ");
         }
-        if ((i10 < 1004 || i10 > 1006) && (i10 < 1012 || i10 > 2999)) {
+        if ((i7 < 1004 || i7 > 1006) && (i7 < 1012 || i7 > 2999)) {
             return null;
         }
-        return AbstractC2594p.c(i10, "Code ", " is reserved and may not be used.");
+        return AbstractC2552p.c(i7, "Code ", " is reserved and may not be used.");
     }
 
     public static void toggleMask(Buffer.UnsafeCursor unsafeCursor, byte[] bArr) {
         int length = bArr.length;
-        int i10 = 0;
+        int i7 = 0;
         do {
             byte[] bArr2 = unsafeCursor.data;
-            int i11 = unsafeCursor.start;
-            int i12 = unsafeCursor.end;
-            while (i11 < i12) {
-                int i13 = i10 % length;
-                bArr2[i11] = (byte) (bArr2[i11] ^ bArr[i13]);
-                i11++;
-                i10 = i13 + 1;
+            int i10 = unsafeCursor.start;
+            int i11 = unsafeCursor.end;
+            while (i10 < i11) {
+                int i12 = i7 % length;
+                bArr2[i10] = (byte) (bArr2[i10] ^ bArr[i12]);
+                i10++;
+                i7 = i12 + 1;
             }
         } while (unsafeCursor.next() != -1);
     }
 
-    public static void validateCloseCode(int i10) {
-        String strCloseCodeExceptionMessage = closeCodeExceptionMessage(i10);
+    public static void validateCloseCode(int i7) {
+        String strCloseCodeExceptionMessage = closeCodeExceptionMessage(i7);
         if (strCloseCodeExceptionMessage != null) {
             throw new IllegalArgumentException(strCloseCodeExceptionMessage);
         }

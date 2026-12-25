@@ -1,30 +1,38 @@
 package p009a9;
 
-import p286u.AbstractC2594p;
+import Qe.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class r implements s {
+public final class r implements u {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f17300a;
+    public final w f17796a;
 
-    public r(int i10) {
-        this.f17300a = i10;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final i f17797b;
+
+    public r(w wVar, i iVar) {
+        this.f17796a = wVar;
+        this.f17797b = iVar;
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof r) && this.f17300a == ((r) obj).f17300a;
+        if (!(obj instanceof r)) {
+            return false;
+        }
+        r rVar = (r) obj;
+        return k.a(this.f17796a, rVar.f17796a) && k.a(this.f17797b, rVar.f17797b);
     }
 
     public final int hashCode() {
-        return Integer.hashCode(this.f17300a);
+        return this.f17797b.hashCode() + (this.f17796a.hashCode() * 31);
     }
 
     public final String toString() {
-        return AbstractC2594p.c(this.f17300a, "TrialSuccess(trialDays=", ")");
+        return "Purchase(status=" + this.f17796a + ", popupConfig=" + this.f17797b + ")";
     }
 }

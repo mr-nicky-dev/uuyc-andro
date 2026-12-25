@@ -1,8 +1,8 @@
 .class public interface abstract Lv2/r;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public abstract n(Landroid/view/View;Lv2/t0;)Lv2/t0;
+.method public abstract a(Lv2/g;)Lv2/g;
 .end method

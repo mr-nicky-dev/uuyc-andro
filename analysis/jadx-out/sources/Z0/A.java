@@ -3,12 +3,12 @@ package Z0;
 import com.huawei.hms.framework.common.NetworkUtil;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class A {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final float[] f16420a;
+    public final float[] f16429a;
 
     public static float[] a() {
         return new float[]{1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f, 0.0f, 0.0f, 0.0f, 0.0f, 1.0f};
@@ -49,10 +49,10 @@ public final class A {
         float f16 = fArr[12];
         float f17 = fArr[13];
         float f18 = fArr[15];
-        float f19 = aVar.f15887b;
-        float f20 = aVar.f15888c;
-        float f21 = aVar.f15889d;
-        float f22 = aVar.f15890e;
+        float f19 = aVar.f15881b;
+        float f20 = aVar.f15882c;
+        float f21 = aVar.f15883d;
+        float f22 = aVar.f15884e;
         float f23 = f12 * f19;
         float f24 = f15 * f20;
         float f25 = 1.0f / ((f23 + f24) + f18);
@@ -87,10 +87,10 @@ public final class A {
         float f45 = (Float.floatToRawIntBits(f44) & NetworkUtil.UNAVAILABLE) < 2139095040 ? f44 : 0.0f;
         float f46 = (f40 + f34 + f16) * f45;
         float f47 = (f42 + f36 + f17) * f45;
-        aVar.f15887b = Math.min(f28, Math.min(f35, Math.min(f41, f46)));
-        aVar.f15888c = Math.min(f31, Math.min(f37, Math.min(f43, f47)));
-        aVar.f15889d = Math.max(f28, Math.max(f35, Math.max(f41, f46)));
-        aVar.f15890e = Math.max(f31, Math.max(f37, Math.max(f43, f47)));
+        aVar.f15881b = Math.min(f28, Math.min(f35, Math.min(f41, f46)));
+        aVar.f15882c = Math.min(f31, Math.min(f37, Math.min(f43, f47)));
+        aVar.f15883d = Math.max(f28, Math.max(f35, Math.max(f41, f46)));
+        aVar.f15884e = Math.max(f31, Math.max(f37, Math.max(f43, f47)));
     }
 
     public static final void d(float[] fArr) {
@@ -221,18 +221,18 @@ public final class A {
 
     public final boolean equals(Object obj) {
         if (obj instanceof A) {
-            return Oe.k.a(this.f16420a, ((A) obj).f16420a);
+            return Qe.k.a(this.f16429a, ((A) obj).f16429a);
         }
         return false;
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(this.f16420a);
+        return Arrays.hashCode(this.f16429a);
     }
 
     public final String toString() {
         StringBuilder sb2 = new StringBuilder("\n            |");
-        float[] fArr = this.f16420a;
+        float[] fArr = this.f16429a;
         sb2.append(fArr[0]);
         sb2.append(' ');
         sb2.append(fArr[1]);
@@ -265,6 +265,6 @@ public final class A {
         sb2.append(' ');
         sb2.append(fArr[15]);
         sb2.append("|\n        ");
-        return Xe.p.O(sb2.toString());
+        return Ze.o.g0(sb2.toString());
     }
 }

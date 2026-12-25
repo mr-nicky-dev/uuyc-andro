@@ -1,6 +1,6 @@
 .class public Landroidx/leanback/app/PlaybackSupportFragment;
 .super Landroidx/fragment/app/Fragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -26,7 +26,7 @@
 
 .field public c:Landroidx/leanback/app/RowsSupportFragment;
 
-.field public d:Lr8/d;
+.field public d:Lr8/c;
 
 .field public final e:Landroidx/leanback/app/d;
 
@@ -243,7 +243,7 @@
     return-void
 .end method
 
-.method public static h(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;)V
+.method public static g(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;)V
     .locals 1
 
     .line 1
@@ -289,7 +289,7 @@
     return-void
 .end method
 
-.method public static k(Landroid/content/Context;I)Landroid/animation/ValueAnimator;
+.method public static j(Landroid/content/Context;I)Landroid/animation/ValueAnimator;
     .locals 2
 
     .line 1
@@ -321,7 +321,7 @@
     return-object p0
 .end method
 
-.method public static m(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;Z)V
+.method public static l(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;Z)V
     .locals 1
 
     .line 1
@@ -375,7 +375,7 @@
 
 
 # virtual methods
-.method public final i()Landroidx/leanback/widget/VerticalGridView;
+.method public final h()Landroidx/leanback/widget/VerticalGridView;
     .locals 1
 
     .line 1
@@ -401,7 +401,7 @@
     return-object v0
 .end method
 
-.method public final l(Landroid/view/InputEvent;)Z
+.method public final k(Landroid/view/InputEvent;)Z
     .locals 8
 
     .line 1
@@ -511,7 +511,7 @@
     .line 48
     .line 49
     :cond_1
-    invoke-virtual {p0, v7, v7}, Landroidx/leanback/app/PlaybackSupportFragment;->q(ZZ)V
+    invoke-virtual {p0, v7, v7}, Landroidx/leanback/app/PlaybackSupportFragment;->n(ZZ)V
 
     .line 50
     .line 51
@@ -578,7 +578,7 @@
 
     .line 81
     .line 82
-    invoke-virtual {p0, v3, v7}, Landroidx/leanback/app/PlaybackSupportFragment;->q(ZZ)V
+    invoke-virtual {p0, v3, v7}, Landroidx/leanback/app/PlaybackSupportFragment;->n(ZZ)V
 
     .line 83
     .line 84
@@ -600,6 +600,315 @@
         :pswitch_0
         :pswitch_0
     .end packed-switch
+.end method
+
+.method public final n(ZZ)V
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    iput-boolean p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->s:Z
+
+    .line 8
+    .line 9
+    return-void
+
+    .line 10
+    :cond_0
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isResumed()Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    if-nez v0, :cond_1
+
+    .line 15
+    .line 16
+    const/4 p2, 0x0
+
+    .line 17
+    :cond_1
+    iget-boolean v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->t:Z
+
+    .line 18
+    .line 19
+    if-ne p1, v0, :cond_2
+
+    .line 20
+    .line 21
+    if-nez p2, :cond_8
+
+    .line 22
+    .line 23
+    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->w:Landroid/animation/ValueAnimator;
+
+    .line 24
+    .line 25
+    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->x:Landroid/animation/ValueAnimator;
+
+    .line 26
+    .line 27
+    invoke-static {p1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->g(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;)V
+
+    .line 28
+    .line 29
+    .line 30
+    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->y:Landroid/animation/ValueAnimator;
+
+    .line 31
+    .line 32
+    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->z:Landroid/animation/ValueAnimator;
+
+    .line 33
+    .line 34
+    invoke-static {p1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->g(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;)V
+
+    .line 35
+    .line 36
+    .line 37
+    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->A:Landroid/animation/ValueAnimator;
+
+    .line 38
+    .line 39
+    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->B:Landroid/animation/ValueAnimator;
+
+    .line 40
+    .line 41
+    invoke-static {p1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->g(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;)V
+
+    .line 42
+    .line 43
+    .line 44
+    return-void
+
+    .line 45
+    :cond_2
+    iput-boolean p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->t:Z
+
+    .line 46
+    .line 47
+    if-nez p1, :cond_3
+
+    .line 48
+    .line 49
+    iget-object v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->D:LF5/b;
+
+    .line 50
+    .line 51
+    if-eqz v0, :cond_3
+
+    .line 52
+    .line 53
+    const/4 v1, 0x1
+
+    .line 54
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeMessages(I)V
+
+    .line 55
+    .line 56
+    .line 57
+    :cond_3
+    invoke-virtual {p0}, Landroidx/leanback/app/PlaybackSupportFragment;->h()Landroidx/leanback/widget/VerticalGridView;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object v0
+
+    .line 61
+    if-eqz v0, :cond_5
+
+    .line 62
+    .line 63
+    invoke-virtual {p0}, Landroidx/leanback/app/PlaybackSupportFragment;->h()Landroidx/leanback/widget/VerticalGridView;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object v0
+
+    .line 67
+    invoke-virtual {v0}, Landroidx/leanback/widget/BaseGridView;->getSelectedPosition()I
+
+    .line 68
+    .line 69
+    .line 70
+    move-result v0
+
+    .line 71
+    if-nez v0, :cond_4
+
+    .line 72
+    .line 73
+    goto :goto_0
+
+    .line 74
+    :cond_4
+    iget v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->p:I
+
+    .line 75
+    .line 76
+    goto :goto_1
+
+    .line 77
+    :cond_5
+    :goto_0
+    iget v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->o:I
+
+    .line 78
+    .line 79
+    :goto_1
+    iput v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->q:I
+
+    .line 80
+    .line 81
+    if-eqz p1, :cond_6
+
+    .line 82
+    .line 83
+    iget-object v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->x:Landroid/animation/ValueAnimator;
+
+    .line 84
+    .line 85
+    iget-object v1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->w:Landroid/animation/ValueAnimator;
+
+    .line 86
+    .line 87
+    invoke-static {v0, v1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->l(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;Z)V
+
+    .line 88
+    .line 89
+    .line 90
+    iget-object v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->z:Landroid/animation/ValueAnimator;
+
+    .line 91
+    .line 92
+    iget-object v1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->y:Landroid/animation/ValueAnimator;
+
+    .line 93
+    .line 94
+    invoke-static {v0, v1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->l(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;Z)V
+
+    .line 95
+    .line 96
+    .line 97
+    iget-object v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->B:Landroid/animation/ValueAnimator;
+
+    .line 98
+    .line 99
+    iget-object v1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->A:Landroid/animation/ValueAnimator;
+
+    .line 100
+    .line 101
+    invoke-static {v0, v1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->l(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;Z)V
+
+    .line 102
+    .line 103
+    .line 104
+    goto :goto_2
+
+    .line 105
+    :cond_6
+    iget-object v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->w:Landroid/animation/ValueAnimator;
+
+    .line 106
+    .line 107
+    iget-object v1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->x:Landroid/animation/ValueAnimator;
+
+    .line 108
+    .line 109
+    invoke-static {v0, v1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->l(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;Z)V
+
+    .line 110
+    .line 111
+    .line 112
+    iget-object v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->y:Landroid/animation/ValueAnimator;
+
+    .line 113
+    .line 114
+    iget-object v1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->z:Landroid/animation/ValueAnimator;
+
+    .line 115
+    .line 116
+    invoke-static {v0, v1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->l(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;Z)V
+
+    .line 117
+    .line 118
+    .line 119
+    iget-object v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->A:Landroid/animation/ValueAnimator;
+
+    .line 120
+    .line 121
+    iget-object v1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->B:Landroid/animation/ValueAnimator;
+
+    .line 122
+    .line 123
+    invoke-static {v0, v1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->l(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;Z)V
+
+    .line 124
+    .line 125
+    .line 126
+    :goto_2
+    if-eqz p2, :cond_8
+
+    .line 127
+    .line 128
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
+
+    .line 129
+    .line 130
+    .line 131
+    move-result-object p2
+
+    .line 132
+    if-eqz p1, :cond_7
+
+    .line 133
+    .line 134
+    const p1, 0x7f140400
+
+    .line 135
+    .line 136
+    .line 137
+    goto :goto_3
+
+    .line 138
+    :cond_7
+    const p1, 0x7f1403f4
+
+    .line 139
+    .line 140
+    .line 141
+    :goto_3
+    invoke-virtual {p0, p1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
+
+    .line 142
+    .line 143
+    .line 144
+    move-result-object p1
+
+    .line 145
+    invoke-virtual {p2, p1}, Landroid/view/View;->announceForAccessibility(Ljava/lang/CharSequence;)V
+
+    .line 146
+    .line 147
+    .line 148
+    :cond_8
+    return-void
 .end method
 
 .method public final onCreate(Landroid/os/Bundle;)V
@@ -866,7 +1175,7 @@
     .line 135
     .line 136
     .line 137
-    invoke-static {v0, v1}, Landroidx/leanback/app/PlaybackSupportFragment;->k(Landroid/content/Context;I)Landroid/animation/ValueAnimator;
+    invoke-static {v0, v1}, Landroidx/leanback/app/PlaybackSupportFragment;->j(Landroid/content/Context;I)Landroid/animation/ValueAnimator;
 
     .line 138
     .line 139
@@ -901,7 +1210,7 @@
     .line 154
     .line 155
     .line 156
-    invoke-static {v0, v1}, Landroidx/leanback/app/PlaybackSupportFragment;->k(Landroid/content/Context;I)Landroid/animation/ValueAnimator;
+    invoke-static {v0, v1}, Landroidx/leanback/app/PlaybackSupportFragment;->j(Landroid/content/Context;I)Landroid/animation/ValueAnimator;
 
     .line 157
     .line 158
@@ -952,7 +1261,7 @@
     .line 181
     .line 182
     .line 183
-    invoke-static {v0, v1}, Landroidx/leanback/app/PlaybackSupportFragment;->k(Landroid/content/Context;I)Landroid/animation/ValueAnimator;
+    invoke-static {v0, v1}, Landroidx/leanback/app/PlaybackSupportFragment;->j(Landroid/content/Context;I)Landroid/animation/ValueAnimator;
 
     .line 184
     .line 185
@@ -987,7 +1296,7 @@
     .line 200
     .line 201
     .line 202
-    invoke-static {v0, v2}, Landroidx/leanback/app/PlaybackSupportFragment;->k(Landroid/content/Context;I)Landroid/animation/ValueAnimator;
+    invoke-static {v0, v2}, Landroidx/leanback/app/PlaybackSupportFragment;->j(Landroid/content/Context;I)Landroid/animation/ValueAnimator;
 
     .line 203
     .line 204
@@ -1037,7 +1346,7 @@
     move-result-object v0
 
     .line 228
-    invoke-static {v0, v1}, Landroidx/leanback/app/PlaybackSupportFragment;->k(Landroid/content/Context;I)Landroid/animation/ValueAnimator;
+    invoke-static {v0, v1}, Landroidx/leanback/app/PlaybackSupportFragment;->j(Landroid/content/Context;I)Landroid/animation/ValueAnimator;
 
     .line 229
     .line 230
@@ -1063,7 +1372,7 @@
     .line 240
     .line 241
     .line 242
-    invoke-static {v0, v2}, Landroidx/leanback/app/PlaybackSupportFragment;->k(Landroid/content/Context;I)Landroid/animation/ValueAnimator;
+    invoke-static {v0, v2}, Landroidx/leanback/app/PlaybackSupportFragment;->j(Landroid/content/Context;I)Landroid/animation/ValueAnimator;
 
     .line 243
     .line 244
@@ -1102,7 +1411,7 @@
 .end method
 
 .method public onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
-    .locals 3
+    .locals 2
 
     .line 1
     const p3, 0x7f0e00c8
@@ -1228,15 +1537,15 @@
     .line 64
     .line 65
     :cond_0
-    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->d:Lr8/d;
+    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->d:Lr8/c;
 
     .line 66
     .line 67
-    if-nez p1, :cond_4
+    if-nez p1, :cond_2
 
     .line 68
     .line 69
-    new-instance p1, Lr8/d;
+    new-instance p1, Lr8/c;
 
     .line 70
     .line 71
@@ -1249,254 +1558,179 @@
     .line 74
     .line 75
     .line 76
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p1, p2}, Lr8/c;-><init>(Landroidx/leanback/widget/l;)V
 
     .line 77
     .line 78
     .line 79
-    new-instance p3, Landroidx/leanback/widget/X;
+    iput-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->d:Lr8/c;
 
     .line 80
     .line 81
-    const/4 v1, 0x0
+    iget-object p2, p1, Lr8/c;->c:Ljava/lang/Object;
 
     .line 82
-    invoke-direct {p3, v1}, Landroidx/leanback/widget/X;-><init>(I)V
-
     .line 83
+    check-cast p2, Landroidx/leanback/widget/l;
+
     .line 84
     .line 85
-    iput-object p3, p1, Lr8/d;->a:Ljava/lang/Object;
+    if-eqz p2, :cond_1
 
     .line 86
     .line 87
-    iget-object v1, p1, Lr8/d;->b:Ljava/lang/Object;
+    iget-object p2, p2, Landroidx/leanback/widget/l;->a:Ljava/util/ArrayList;
 
     .line 88
     .line 89
-    check-cast v1, Landroidx/leanback/widget/l;
+    invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
 
     .line 90
     .line 91
-    if-eqz v1, :cond_1
-
     .line 92
+    move-result p3
+
     .line 93
-    const/4 v2, 0x1
+    new-array p3, p3, [Landroidx/leanback/widget/e0;
 
     .line 94
-    goto :goto_0
-
     .line 95
-    :cond_1
-    const/4 v2, 0x0
+    invoke-virtual {p2, p3}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
 
     .line 96
-    :goto_0
-    iput-object p2, p1, Lr8/d;->b:Ljava/lang/Object;
-
     .line 97
     .line 98
-    if-eqz v2, :cond_2
+    move-result-object p2
 
     .line 99
-    .line 100
-    invoke-virtual {p3}, Landroidx/leanback/widget/X;->b()V
+    check-cast p2, [Landroidx/leanback/widget/e0;
 
+    .line 100
     .line 101
+    if-eqz p2, :cond_1
+
     .line 102
     .line 103
-    :cond_2
-    new-instance p2, Ljava/util/ArrayList;
+    :goto_0
+    array-length p3, p2
 
     .line 104
-    .line 105
-    invoke-direct {p2}, Ljava/util/ArrayList;-><init>()V
+    if-ge v0, p3, :cond_1
 
+    .line 105
     .line 106
+    aget-object p3, p2, v0
+
     .line 107
     .line 108
-    iput-object p2, p1, Lr8/d;->c:Ljava/lang/Object;
+    add-int/lit8 v0, v0, 0x1
 
     .line 109
     .line 110
-    new-instance p2, Ljava/util/ArrayList;
+    goto :goto_0
 
     .line 111
-    .line 112
-    invoke-direct {p2}, Ljava/util/ArrayList;-><init>()V
+    :cond_1
+    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->c:Landroidx/leanback/app/RowsSupportFragment;
 
+    .line 112
     .line 113
+    if-eqz p2, :cond_3
+
     .line 114
     .line 115
-    iput-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->d:Lr8/d;
+    invoke-virtual {p2, p1}, Landroidx/leanback/app/BaseRowSupportFragment;->n(Lr8/c;)V
 
     .line 116
     .line 117
-    iget-object p2, p1, Lr8/d;->b:Ljava/lang/Object;
-
     .line 118
+    goto :goto_1
+
     .line 119
-    check-cast p2, Landroidx/leanback/widget/l;
+    :cond_2
+    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->c:Landroidx/leanback/app/RowsSupportFragment;
 
     .line 120
     .line 121
-    if-eqz p2, :cond_3
+    invoke-virtual {p2, p1}, Landroidx/leanback/app/BaseRowSupportFragment;->n(Lr8/c;)V
 
     .line 122
     .line 123
-    iget-object p2, p2, Landroidx/leanback/widget/l;->a:Ljava/util/ArrayList;
-
     .line 124
-    .line 125
-    invoke-virtual {p2}, Ljava/util/ArrayList;->size()I
+    :cond_3
+    :goto_1
+    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->c:Landroidx/leanback/app/RowsSupportFragment;
 
+    .line 125
     .line 126
+    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->e:Landroidx/leanback/app/d;
+
     .line 127
     .line 128
-    move-result p3
+    invoke-virtual {p1, p2}, Landroidx/leanback/app/RowsSupportFragment;->x(Landroidx/leanback/app/d;)V
 
     .line 129
-    new-array p3, p3, [Landroidx/leanback/widget/e0;
-
     .line 130
     .line 131
-    invoke-virtual {p2, p3}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->c:Landroidx/leanback/app/RowsSupportFragment;
 
     .line 132
     .line 133
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 134
-    move-result-object p2
-
     .line 135
-    check-cast p2, [Landroidx/leanback/widget/e0;
-
     .line 136
+    const/16 p1, 0xff
+
     .line 137
-    if-eqz p2, :cond_3
-
     .line 138
-    .line 139
-    :goto_1
-    array-length p3, p2
+    iput p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->v:I
 
+    .line 139
     .line 140
-    if-ge v0, p3, :cond_3
+    invoke-virtual {p0}, Landroidx/leanback/app/PlaybackSupportFragment;->p()V
 
     .line 141
     .line 142
-    aget-object p3, p2, v0
-
     .line 143
+    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->c:Landroidx/leanback/app/RowsSupportFragment;
+
     .line 144
-    add-int/lit8 v0, v0, 0x1
-
     .line 145
-    .line 146
-    goto :goto_1
+    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->I:Landroidx/leanback/app/C;
 
+    .line 146
     .line 147
-    :cond_3
-    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->c:Landroidx/leanback/app/RowsSupportFragment;
+    iput-object p2, p1, Landroidx/leanback/app/RowsSupportFragment;->o:Lio/sentry/config/a;
 
     .line 148
     .line 149
-    if-eqz p2, :cond_5
+    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->b:Landroidx/leanback/app/B;
 
     .line 150
     .line 151
-    invoke-virtual {p2, p1}, Landroidx/leanback/app/BaseRowSupportFragment;->q(Lr8/d;)V
+    if-eqz p1, :cond_4
 
     .line 152
     .line 153
-    .line 154
-    goto :goto_2
+    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->h:Landroid/view/View;
 
+    .line 154
     .line 155
-    :cond_4
-    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->c:Landroidx/leanback/app/RowsSupportFragment;
+    check-cast p2, Landroid/view/ViewGroup;
 
     .line 156
     .line 157
-    invoke-virtual {p2, p1}, Landroidx/leanback/app/BaseRowSupportFragment;->q(Lr8/d;)V
+    iput-object p2, p1, Landroidx/leanback/app/B;->b:Landroid/view/ViewGroup;
 
     .line 158
     .line 159
-    .line 160
-    :cond_5
-    :goto_2
-    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->c:Landroidx/leanback/app/RowsSupportFragment;
-
-    .line 161
-    .line 162
-    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->e:Landroidx/leanback/app/d;
-
-    .line 163
-    .line 164
-    invoke-virtual {p1, p2}, Landroidx/leanback/app/RowsSupportFragment;->x(Landroidx/leanback/app/d;)V
-
-    .line 165
-    .line 166
-    .line 167
-    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->c:Landroidx/leanback/app/RowsSupportFragment;
-
-    .line 168
-    .line 169
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 170
-    .line 171
-    .line 172
-    const/16 p1, 0xff
-
-    .line 173
-    .line 174
-    iput p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->v:I
-
-    .line 175
-    .line 176
-    invoke-virtual {p0}, Landroidx/leanback/app/PlaybackSupportFragment;->r()V
-
-    .line 177
-    .line 178
-    .line 179
-    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->c:Landroidx/leanback/app/RowsSupportFragment;
-
-    .line 180
-    .line 181
-    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->I:Landroidx/leanback/app/C;
-
-    .line 182
-    .line 183
-    iput-object p2, p1, Landroidx/leanback/app/RowsSupportFragment;->o:LYf/a;
-
-    .line 184
-    .line 185
-    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->b:Landroidx/leanback/app/B;
-
-    .line 186
-    .line 187
-    if-eqz p1, :cond_6
-
-    .line 188
-    .line 189
-    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->h:Landroid/view/View;
-
-    .line 190
-    .line 191
-    check-cast p2, Landroid/view/ViewGroup;
-
-    .line 192
-    .line 193
-    iput-object p2, p1, Landroidx/leanback/app/B;->b:Landroid/view/ViewGroup;
-
-    .line 194
-    .line 195
-    :cond_6
+    :cond_4
     iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->h:Landroid/view/View;
 
-    .line 196
-    .line 197
+    .line 160
+    .line 161
     return-object p1
 .end method
 
@@ -1614,7 +1848,7 @@
     .line 25
     .line 26
     :cond_0
-    invoke-virtual {p0}, Landroidx/leanback/app/PlaybackSupportFragment;->i()Landroidx/leanback/widget/VerticalGridView;
+    invoke-virtual {p0}, Landroidx/leanback/app/PlaybackSupportFragment;->h()Landroidx/leanback/widget/VerticalGridView;
 
     .line 27
     .line 28
@@ -1631,7 +1865,7 @@
     .line 33
     .line 34
     .line 35
-    invoke-virtual {p0}, Landroidx/leanback/app/PlaybackSupportFragment;->i()Landroidx/leanback/widget/VerticalGridView;
+    invoke-virtual {p0}, Landroidx/leanback/app/PlaybackSupportFragment;->h()Landroidx/leanback/widget/VerticalGridView;
 
     .line 36
     .line 37
@@ -1768,11 +2002,11 @@
 
     .line 57
     .line 58
-    iget-object v1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->d:Lr8/d;
+    iget-object v1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->d:Lr8/c;
 
     .line 59
     .line 60
-    invoke-virtual {v0, v1}, Landroidx/leanback/app/BaseRowSupportFragment;->q(Lr8/d;)V
+    invoke-virtual {v0, v1}, Landroidx/leanback/app/BaseRowSupportFragment;->n(Lr8/c;)V
 
     .line 61
     .line 62
@@ -1807,7 +2041,7 @@
     const/4 p2, 0x0
 
     .line 12
-    invoke-virtual {p0, p2, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->q(ZZ)V
+    invoke-virtual {p0, p2, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->n(ZZ)V
 
     .line 13
     .line 14
@@ -1820,316 +2054,7 @@
     return-void
 .end method
 
-.method public final q(ZZ)V
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    if-nez v0, :cond_0
-
-    .line 6
-    .line 7
-    iput-boolean p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->s:Z
-
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isResumed()Z
-
-    .line 11
-    .line 12
-    .line 13
-    move-result v0
-
-    .line 14
-    if-nez v0, :cond_1
-
-    .line 15
-    .line 16
-    const/4 p2, 0x0
-
-    .line 17
-    :cond_1
-    iget-boolean v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->t:Z
-
-    .line 18
-    .line 19
-    if-ne p1, v0, :cond_2
-
-    .line 20
-    .line 21
-    if-nez p2, :cond_8
-
-    .line 22
-    .line 23
-    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->w:Landroid/animation/ValueAnimator;
-
-    .line 24
-    .line 25
-    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->x:Landroid/animation/ValueAnimator;
-
-    .line 26
-    .line 27
-    invoke-static {p1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->h(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;)V
-
-    .line 28
-    .line 29
-    .line 30
-    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->y:Landroid/animation/ValueAnimator;
-
-    .line 31
-    .line 32
-    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->z:Landroid/animation/ValueAnimator;
-
-    .line 33
-    .line 34
-    invoke-static {p1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->h(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;)V
-
-    .line 35
-    .line 36
-    .line 37
-    iget-object p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->A:Landroid/animation/ValueAnimator;
-
-    .line 38
-    .line 39
-    iget-object p2, p0, Landroidx/leanback/app/PlaybackSupportFragment;->B:Landroid/animation/ValueAnimator;
-
-    .line 40
-    .line 41
-    invoke-static {p1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->h(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;)V
-
-    .line 42
-    .line 43
-    .line 44
-    return-void
-
-    .line 45
-    :cond_2
-    iput-boolean p1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->t:Z
-
-    .line 46
-    .line 47
-    if-nez p1, :cond_3
-
-    .line 48
-    .line 49
-    iget-object v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->D:LF5/b;
-
-    .line 50
-    .line 51
-    if-eqz v0, :cond_3
-
-    .line 52
-    .line 53
-    const/4 v1, 0x1
-
-    .line 54
-    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeMessages(I)V
-
-    .line 55
-    .line 56
-    .line 57
-    :cond_3
-    invoke-virtual {p0}, Landroidx/leanback/app/PlaybackSupportFragment;->i()Landroidx/leanback/widget/VerticalGridView;
-
-    .line 58
-    .line 59
-    .line 60
-    move-result-object v0
-
-    .line 61
-    if-eqz v0, :cond_5
-
-    .line 62
-    .line 63
-    invoke-virtual {p0}, Landroidx/leanback/app/PlaybackSupportFragment;->i()Landroidx/leanback/widget/VerticalGridView;
-
-    .line 64
-    .line 65
-    .line 66
-    move-result-object v0
-
-    .line 67
-    invoke-virtual {v0}, Landroidx/leanback/widget/BaseGridView;->getSelectedPosition()I
-
-    .line 68
-    .line 69
-    .line 70
-    move-result v0
-
-    .line 71
-    if-nez v0, :cond_4
-
-    .line 72
-    .line 73
-    goto :goto_0
-
-    .line 74
-    :cond_4
-    iget v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->p:I
-
-    .line 75
-    .line 76
-    goto :goto_1
-
-    .line 77
-    :cond_5
-    :goto_0
-    iget v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->o:I
-
-    .line 78
-    .line 79
-    :goto_1
-    iput v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->q:I
-
-    .line 80
-    .line 81
-    if-eqz p1, :cond_6
-
-    .line 82
-    .line 83
-    iget-object v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->x:Landroid/animation/ValueAnimator;
-
-    .line 84
-    .line 85
-    iget-object v1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->w:Landroid/animation/ValueAnimator;
-
-    .line 86
-    .line 87
-    invoke-static {v0, v1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->m(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;Z)V
-
-    .line 88
-    .line 89
-    .line 90
-    iget-object v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->z:Landroid/animation/ValueAnimator;
-
-    .line 91
-    .line 92
-    iget-object v1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->y:Landroid/animation/ValueAnimator;
-
-    .line 93
-    .line 94
-    invoke-static {v0, v1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->m(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;Z)V
-
-    .line 95
-    .line 96
-    .line 97
-    iget-object v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->B:Landroid/animation/ValueAnimator;
-
-    .line 98
-    .line 99
-    iget-object v1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->A:Landroid/animation/ValueAnimator;
-
-    .line 100
-    .line 101
-    invoke-static {v0, v1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->m(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;Z)V
-
-    .line 102
-    .line 103
-    .line 104
-    goto :goto_2
-
-    .line 105
-    :cond_6
-    iget-object v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->w:Landroid/animation/ValueAnimator;
-
-    .line 106
-    .line 107
-    iget-object v1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->x:Landroid/animation/ValueAnimator;
-
-    .line 108
-    .line 109
-    invoke-static {v0, v1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->m(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;Z)V
-
-    .line 110
-    .line 111
-    .line 112
-    iget-object v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->y:Landroid/animation/ValueAnimator;
-
-    .line 113
-    .line 114
-    iget-object v1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->z:Landroid/animation/ValueAnimator;
-
-    .line 115
-    .line 116
-    invoke-static {v0, v1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->m(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;Z)V
-
-    .line 117
-    .line 118
-    .line 119
-    iget-object v0, p0, Landroidx/leanback/app/PlaybackSupportFragment;->A:Landroid/animation/ValueAnimator;
-
-    .line 120
-    .line 121
-    iget-object v1, p0, Landroidx/leanback/app/PlaybackSupportFragment;->B:Landroid/animation/ValueAnimator;
-
-    .line 122
-    .line 123
-    invoke-static {v0, v1, p2}, Landroidx/leanback/app/PlaybackSupportFragment;->m(Landroid/animation/ValueAnimator;Landroid/animation/ValueAnimator;Z)V
-
-    .line 124
-    .line 125
-    .line 126
-    :goto_2
-    if-eqz p2, :cond_8
-
-    .line 127
-    .line 128
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getView()Landroid/view/View;
-
-    .line 129
-    .line 130
-    .line 131
-    move-result-object p2
-
-    .line 132
-    if-eqz p1, :cond_7
-
-    .line 133
-    .line 134
-    const p1, 0x7f140400
-
-    .line 135
-    .line 136
-    .line 137
-    goto :goto_3
-
-    .line 138
-    :cond_7
-    const p1, 0x7f1403f4
-
-    .line 139
-    .line 140
-    .line 141
-    :goto_3
-    invoke-virtual {p0, p1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    .line 142
-    .line 143
-    .line 144
-    move-result-object p1
-
-    .line 145
-    invoke-virtual {p2, p1}, Landroid/view/View;->announceForAccessibility(Ljava/lang/CharSequence;)V
-
-    .line 146
-    .line 147
-    .line 148
-    :cond_8
-    return-void
-.end method
-
-.method public final r()V
+.method public final p()V
     .locals 4
 
     .line 1

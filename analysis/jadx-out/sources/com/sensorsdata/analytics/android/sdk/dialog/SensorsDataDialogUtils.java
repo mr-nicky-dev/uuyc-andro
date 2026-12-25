@@ -30,14 +30,14 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 import javax.net.ssl.HttpsURLConnection;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SensorsDataDialogUtils {
     private static final String TAG = "SA.SensorsDataDialogUtils";
     private static boolean isShowHttpErrorDialog = true;
     private static Dialog sDialog;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class SendDebugIdThread extends Thread {
         private String distinctId;
         private String infoId;
@@ -327,12 +327,12 @@ public class SensorsDataDialogUtils {
                 builder.setCancelable(false);
                 builder.setNegativeButton(SADisplayUtil.getStringResource(activity, com.sensorsdata.analytics.android.sdk.R.string.sensors_analytics_common_ok), new DialogInterface.OnClickListener() { // from class: com.sensorsdata.analytics.android.sdk.dialog.SensorsDataDialogUtils.4
                     @Override // android.content.DialogInterface.OnClickListener
-                    public void onClick(DialogInterface dialogInterface, int i10) {
+                    public void onClick(DialogInterface dialogInterface, int i7) {
                     }
                 });
                 builder.setPositiveButton(SADisplayUtil.getStringResource(activity, com.sensorsdata.analytics.android.sdk.R.string.sensors_analytics_common_no), new DialogInterface.OnClickListener() { // from class: com.sensorsdata.analytics.android.sdk.dialog.SensorsDataDialogUtils.5
                     @Override // android.content.DialogInterface.OnClickListener
-                    public void onClick(DialogInterface dialogInterface, int i10) {
+                    public void onClick(DialogInterface dialogInterface, int i7) {
                         boolean unused = SensorsDataDialogUtils.isShowHttpErrorDialog = false;
                     }
                 });
@@ -362,17 +362,17 @@ public class SensorsDataDialogUtils {
             Class<?> cls = Class.forName("com.sensorsdata.sf.ui.utils.PreviewUtil");
             String queryParameter = uri.getQueryParameter("sf_popup_test");
             String queryParameter2 = uri.getQueryParameter("popup_window_id");
-            int i10 = 0;
+            int i7 = 0;
             boolean z = !TextUtils.isEmpty(queryParameter) ? Boolean.parseBoolean(queryParameter) : false;
             Method[] declaredMethods = cls.getDeclaredMethods();
             int length = declaredMethods.length;
             Method method = null;
             while (true) {
-                if (i10 >= length) {
+                if (i7 >= length) {
                     runnable = null;
                     break;
                 }
-                Method method2 = declaredMethods[i10];
+                Method method2 = declaredMethods[i7];
                 if (method2.getName().equals("showPreview")) {
                     if (method2.getParameterTypes().length == 4) {
                         runnable = new Runnable() { // from class: com.sensorsdata.analytics.android.sdk.dialog.SensorsDataDialogUtils.1
@@ -396,7 +396,7 @@ public class SensorsDataDialogUtils {
                     }
                     method = method2;
                 }
-                i10++;
+                i7++;
             }
             if (method == null) {
                 startLaunchActivity(activity);
@@ -430,7 +430,7 @@ public class SensorsDataDialogUtils {
         AlertDialog.Builder builder = new AlertDialog.Builder(context);
         builder.setTitle(SADisplayUtil.getStringResource(context, com.sensorsdata.analytics.android.sdk.R.string.sensors_analytics_common_title)).setMessage(str).setCancelable(false).setPositiveButton(SADisplayUtil.getStringResource(context, com.sensorsdata.analytics.android.sdk.R.string.sensors_analytics_common_ok), new DialogInterface.OnClickListener() { // from class: com.sensorsdata.analytics.android.sdk.dialog.SensorsDataDialogUtils.6
             @Override // android.content.DialogInterface.OnClickListener
-            public void onClick(DialogInterface dialogInterface, int i10) {
+            public void onClick(DialogInterface dialogInterface, int i7) {
                 SensorsDataDialogUtils.startLaunchActivity(context);
             }
         });

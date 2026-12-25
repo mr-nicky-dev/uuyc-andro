@@ -8,7 +8,6 @@ import com.meizu.cloud.pushsdk.constants.PushConstants;
 import com.meizu.cloud.pushsdk.notification.model.ActVideoSetting;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class MessageV4 extends MessageV3 {
@@ -21,8 +20,8 @@ public class MessageV4 extends MessageV3 {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public MessageV4[] newArray(int i10) {
-            return new MessageV4[i10];
+        public MessageV4[] newArray(int i7) {
+            return new MessageV4[i7];
         }
     };
     private static final String TAG = "MessageV4";
@@ -43,7 +42,7 @@ public class MessageV4 extends MessageV3 {
                     }
                 }
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse messageV4 error "), TAG);
+                e.v(e5, new StringBuilder("parse messageV4 error "), TAG);
             }
         }
         DebugLogger.i(TAG, "MessageV4 " + messageV4);
@@ -64,9 +63,9 @@ public class MessageV4 extends MessageV3 {
     }
 
     @Override // com.meizu.cloud.pushsdk.handler.MessageV3, android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
-        super.writeToParcel(parcel, i10);
-        parcel.writeParcelable(this.actVideoSetting, i10);
+    public void writeToParcel(Parcel parcel, int i7) {
+        super.writeToParcel(parcel, i7);
+        parcel.writeParcelable(this.actVideoSetting, i7);
     }
 
     public MessageV4(Parcel parcel) {

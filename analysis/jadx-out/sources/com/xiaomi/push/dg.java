@@ -12,11 +12,11 @@ import java.net.URL;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class dg {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a extends df {
         public a() {
             super(1);
@@ -42,22 +42,22 @@ public abstract class dg {
     /* JADX WARN: Code duplicated, block: B:74:0x00b1 A[EXC_TOP_SPLITTER, SYNTHETIC] */
     public static String a(Context context, String str, List<be> list, df dfVar, boolean z) {
         String str2;
-        cy cyVarM344a;
+        cy cyVarM343a;
         IOException iOException;
         String str3;
         String str4;
-        if (!bf.m280a(context)) {
+        if (!bf.m279a(context)) {
             return null;
         }
         try {
             ArrayList<String> arrayList = new ArrayList<>();
             if (z) {
-                cyVarM344a = dc.a().m344a(str);
-                if (cyVarM344a != null) {
-                    arrayList = cyVarM344a.a(str);
+                cyVarM343a = dc.a().m343a(str);
+                if (cyVarM343a != null) {
+                    arrayList = cyVarM343a.a(str);
                 }
             } else {
-                cyVarM344a = null;
+                cyVarM343a = null;
             }
             if (!arrayList.contains(str)) {
                 arrayList.add(str);
@@ -67,18 +67,18 @@ public abstract class dg {
                 ArrayList arrayList2 = list != null ? new ArrayList(list) : null;
                 long jCurrentTimeMillis = System.currentTimeMillis();
                 try {
-                    if (!dfVar.m354a(context, str6, (List<be>) arrayList2)) {
+                    if (!dfVar.m353a(context, str6, (List<be>) arrayList2)) {
                         return str5;
                     }
                     String strA = dfVar.a(context, str6, (List<be>) arrayList2);
                     try {
                         if (!TextUtils.isEmpty(strA)) {
-                            if (cyVarM344a != null) {
+                            if (cyVarM343a != null) {
                                 try {
                                     str2 = null;
                                     str4 = str6;
-                                    cyVarM344a = cyVarM344a;
-                                    cyVarM344a.a(str4, System.currentTimeMillis() - jCurrentTimeMillis, a(dfVar, str6, arrayList2, strA));
+                                    cyVarM343a = cyVarM343a;
+                                    cyVarM343a.a(str4, System.currentTimeMillis() - jCurrentTimeMillis, a(dfVar, str6, arrayList2, strA));
                                 } catch (IOException e5) {
                                     e = e5;
                                     str2 = null;
@@ -88,18 +88,18 @@ public abstract class dg {
                         }
                         str4 = str6;
                         str2 = null;
-                        if (cyVarM344a != null) {
+                        if (cyVarM343a != null) {
                             try {
                                 str3 = strA;
                                 try {
-                                    cyVarM344a.a(str4, System.currentTimeMillis() - jCurrentTimeMillis, a(dfVar, str4, arrayList2, strA), null);
+                                    cyVarM343a.a(str4, System.currentTimeMillis() - jCurrentTimeMillis, a(dfVar, str4, arrayList2, strA), null);
                                 } catch (IOException e8) {
                                     e = e8;
                                     str6 = str4;
                                     iOException = e;
-                                    if (cyVarM344a != null) {
+                                    if (cyVarM343a != null) {
                                         try {
-                                            cyVarM344a.a(str6, System.currentTimeMillis() - jCurrentTimeMillis, a(dfVar, str6, arrayList2, str3), iOException);
+                                            cyVarM343a.a(str6, System.currentTimeMillis() - jCurrentTimeMillis, a(dfVar, str6, arrayList2, str3), iOException);
                                         } catch (MalformedURLException e10) {
                                             e = e10;
                                             e.printStackTrace();
@@ -131,8 +131,8 @@ public abstract class dg {
                     iOException = e13;
                     str3 = str5;
                 }
-                if (cyVarM344a != null) {
-                    cyVarM344a.a(str6, System.currentTimeMillis() - jCurrentTimeMillis, a(dfVar, str6, arrayList2, str3), iOException);
+                if (cyVarM343a != null) {
+                    cyVarM343a.a(str6, System.currentTimeMillis() - jCurrentTimeMillis, a(dfVar, str6, arrayList2, str3), iOException);
                 }
                 iOException.printStackTrace();
                 str5 = str3;
@@ -178,11 +178,11 @@ public abstract class dg {
         }
     }
 
-    public static int a(int i10, int i11) {
-        return (((i11 + 243) / 1448) * 132) + 1080 + i10 + i11;
+    public static int a(int i7, int i10) {
+        return (((i10 + 243) / 1448) * 132) + 1080 + i7 + i10;
     }
 
-    public static int a(int i10, int i11, int i12) {
-        return (((i11 + PadEvent.KEYCODE_LEFT_STICK) / 1448) * 132) + 1011 + i11 + i10 + i12;
+    public static int a(int i7, int i10, int i11) {
+        return (((i10 + PadEvent.KEYCODE_LEFT_STICK) / 1448) * 132) + 1011 + i10 + i7 + i11;
     }
 }

@@ -1,39 +1,40 @@
 package A0;
 
-import B1.W;
-import B1.Z;
+import B1.V;
+import B1.Y;
 import android.graphics.Rect;
 import android.view.View;
-import ef.z0;
 import java.lang.ref.WeakReference;
-import p115hf.M;
-import p115hf.N;
-import p236q1.AbstractC2284f;
-import p249r0.C2351h;
-import p249r0.C2362t;
-import p250r1.AbstractC2384h0;
-import p250r1.B0;
-import p250r1.C2386i0;
+import p104gf.z0;
+import p158kf.F;
+import p158kf.M;
+import p158kf.N;
+import p234q1.AbstractC2293f;
+import p248r0.C2328h;
+import p248r0.C2339t;
+import p249r1.AbstractC2359g0;
+import p249r1.B0;
+import p249r1.C2361h0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class h implements G1.p {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public x f1110a;
+    public x f1108a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public z0 f1111b;
+    public z0 f1109b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public D f1112c;
+    public C f1110c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public M f1113d;
+    public M f1111d;
 
     @Override // G1.p
-    public final void a(G1.u uVar, G1.k kVar, C2351h c2351h, C2362t c2362t) {
-        j(new C0054a(uVar, this, kVar, c2351h, c2362t, 0));
+    public final void a(G1.u uVar, G1.k kVar, C2328h c2328h, C2339t c2339t) {
+        j(new C0054a(uVar, this, kVar, c2328h, c2339t, 0));
     }
 
     @Override // G1.p
@@ -44,39 +45,26 @@ public final class h implements G1.p {
     @Override // G1.p
     public final void c() {
         B0 b4;
-        x xVar = this.f1110a;
-        if (xVar == null || (b4 = (B0) AbstractC2284f.i(xVar, AbstractC2384h0.f44422p)) == null) {
+        x xVar = this.f1108a;
+        if (xVar == null || (b4 = (B0) AbstractC2293f.i(xVar, AbstractC2359g0.f44673p)) == null) {
             return;
         }
-        ((C2386i0) b4).b();
+        ((C2361h0) b4).b();
     }
 
     @Override // G1.p
-    public final void d() throws Throwable {
-        z0 z0Var = this.f1111b;
-        if (z0Var != null) {
-            z0Var.d(null);
-        }
-        this.f1111b = null;
-        p115hf.F fI = i();
-        if (fI != null) {
-            ((M) fI).c();
-        }
-    }
-
-    @Override // G1.p
-    public final void e(G1.u uVar, p004a3.E e5, W w4, Bc.h hVar, Y0.c cVar, Y0.c cVar2) {
-        D d9 = this.f1112c;
-        if (d9 != null) {
-            y yVar = d9.f1072m;
-            synchronized (yVar.f1154c) {
+    public final void d(G1.u uVar, p004a3.D d9, V v5, Dc.h hVar, Y0.c cVar, Y0.c cVar2) {
+        C c10 = this.f1110c;
+        if (c10 != null) {
+            y yVar = c10.f1070m;
+            synchronized (yVar.f1153c) {
                 try {
                     yVar.j = uVar;
-                    yVar.f1161l = e5;
-                    yVar.k = w4;
-                    yVar.f1162m = cVar;
-                    yVar.f1163n = cVar2;
-                    if (yVar.f1156e || yVar.f1155d) {
+                    yVar.f1160l = d9;
+                    yVar.k = v5;
+                    yVar.f1161m = cVar;
+                    yVar.f1162n = cVar2;
+                    if (yVar.f1155e || yVar.f1154d) {
                         yVar.a();
                     }
                 } catch (Throwable th) {
@@ -87,73 +75,86 @@ public final class h implements G1.p {
     }
 
     @Override // G1.p
+    public final void e() throws Throwable {
+        z0 z0Var = this.f1109b;
+        if (z0Var != null) {
+            z0Var.d(null);
+        }
+        this.f1109b = null;
+        F fI = i();
+        if (fI != null) {
+            ((M) fI).e();
+        }
+    }
+
+    @Override // G1.p
     public final void f(Y0.c cVar) {
         Rect rect;
-        D d9 = this.f1112c;
-        if (d9 != null) {
-            d9.f1071l = new Rect(Qe.b.y(cVar.f15893a), Qe.b.y(cVar.f15894b), Qe.b.y(cVar.f15895c), Qe.b.y(cVar.f15896d));
-            if (!d9.j.isEmpty() || (rect = d9.f1071l) == null) {
+        C c10 = this.f1110c;
+        if (c10 != null) {
+            c10.f1069l = new Rect(Se.b.r(cVar.f15887a), Se.b.r(cVar.f15888b), Se.b.r(cVar.f15889c), Se.b.r(cVar.f15890d));
+            if (!c10.j.isEmpty() || (rect = c10.f1069l) == null) {
                 return;
             }
-            d9.f1062a.requestRectangleOnScreen(new Rect(rect));
+            c10.f1060a.requestRectangleOnScreen(new Rect(rect));
         }
     }
 
     @Override // G1.p
     public final void g(G1.u uVar, G1.u uVar2) {
-        D d9 = this.f1112c;
-        if (d9 != null) {
-            boolean z = (Z.b(d9.f1069h.f6264b, uVar2.f6264b) && Oe.k.a(d9.f1069h.f6265c, uVar2.f6265c)) ? false : true;
-            d9.f1069h = uVar2;
-            int size = d9.j.size();
-            for (int i10 = 0; i10 < size; i10++) {
-                F f10 = (F) ((WeakReference) d9.j.get(i10)).get();
-                if (f10 != null) {
-                    f10.f1081g = uVar2;
+        C c10 = this.f1110c;
+        if (c10 != null) {
+            boolean z = (Y.b(c10.f1067h.f6863b, uVar2.f6863b) && Qe.k.a(c10.f1067h.f6864c, uVar2.f6864c)) ? false : true;
+            c10.f1067h = uVar2;
+            int size = c10.j.size();
+            for (int i7 = 0; i7 < size; i7++) {
+                E e5 = (E) ((WeakReference) c10.j.get(i7)).get();
+                if (e5 != null) {
+                    e5.f1079g = uVar2;
                 }
             }
-            y yVar = d9.f1072m;
-            synchronized (yVar.f1154c) {
+            y yVar = c10.f1070m;
+            synchronized (yVar.f1153c) {
                 yVar.j = null;
-                yVar.f1161l = null;
+                yVar.f1160l = null;
                 yVar.k = null;
-                yVar.f1162m = null;
-                yVar.f1163n = null;
+                yVar.f1161m = null;
+                yVar.f1162n = null;
             }
-            if (Oe.k.a(uVar, uVar2)) {
+            if (Qe.k.a(uVar, uVar2)) {
                 if (z) {
-                    w wVar = d9.f1063b;
-                    int iF = Z.f(uVar2.f6264b);
-                    int iE = Z.e(uVar2.f6264b);
-                    Z z2 = d9.f1069h.f6265c;
-                    int iF2 = z2 != null ? Z.f(z2.f2114a) : -1;
-                    Z z10 = d9.f1069h.f6265c;
-                    wVar.d().updateSelection((View) wVar.f1146b, iF, iE, iF2, z10 != null ? Z.e(z10.f2114a) : -1);
+                    w wVar = c10.f1061b;
+                    int iF = Y.f(uVar2.f6863b);
+                    int iE = Y.e(uVar2.f6863b);
+                    Y y6 = c10.f1067h.f6864c;
+                    int iF2 = y6 != null ? Y.f(y6.f2159a) : -1;
+                    Y y10 = c10.f1067h.f6864c;
+                    wVar.l().updateSelection((View) wVar.f1145b, iF, iE, iF2, y10 != null ? Y.e(y10.f2159a) : -1);
                     return;
                 }
                 return;
             }
-            if (uVar != null && (!Oe.k.a(uVar.f6263a.f2141b, uVar2.f6263a.f2141b) || (Z.b(uVar.f6264b, uVar2.f6264b) && !Oe.k.a(uVar.f6265c, uVar2.f6265c)))) {
-                w wVar2 = d9.f1063b;
-                wVar2.d().restartInput((View) wVar2.f1146b);
+            if (uVar != null && (!Qe.k.a(uVar.f6862a.f2186b, uVar2.f6862a.f2186b) || (Y.b(uVar.f6863b, uVar2.f6863b) && !Qe.k.a(uVar.f6864c, uVar2.f6864c)))) {
+                w wVar2 = c10.f1061b;
+                wVar2.l().restartInput((View) wVar2.f1145b);
                 return;
             }
-            int size2 = d9.j.size();
-            for (int i11 = 0; i11 < size2; i11++) {
-                F f11 = (F) ((WeakReference) d9.j.get(i11)).get();
-                if (f11 != null) {
-                    G1.u uVar3 = d9.f1069h;
-                    w wVar3 = d9.f1063b;
-                    if (f11.k) {
-                        f11.f1081g = uVar3;
-                        if (f11.f1083i) {
-                            wVar3.d().updateExtractedText((View) wVar3.f1146b, f11.f1082h, E.e.w(uVar3));
+            int size2 = c10.j.size();
+            for (int i10 = 0; i10 < size2; i10++) {
+                E e8 = (E) ((WeakReference) c10.j.get(i10)).get();
+                if (e8 != null) {
+                    G1.u uVar3 = c10.f1067h;
+                    w wVar3 = c10.f1061b;
+                    if (e8.k) {
+                        e8.f1079g = uVar3;
+                        if (e8.f1081i) {
+                            wVar3.l().updateExtractedText((View) wVar3.f1145b, e8.f1080h, E.e.j(uVar3));
                         }
-                        Z z11 = uVar3.f6265c;
-                        long j = uVar3.f6264b;
-                        int iF3 = z11 != null ? Z.f(z11.f2114a) : -1;
-                        Z z12 = uVar3.f6265c;
-                        wVar3.d().updateSelection((View) wVar3.f1146b, Z.f(j), Z.e(j), iF3, z12 != null ? Z.e(z12.f2114a) : -1);
+                        Y y11 = uVar3.f6864c;
+                        long j = uVar3.f6863b;
+                        int iF3 = y11 != null ? Y.f(y11.f2159a) : -1;
+                        Y y12 = uVar3.f6864c;
+                        wVar3.l().updateSelection((View) wVar3.f1145b, Y.f(j), Y.e(j), iF3, y12 != null ? Y.e(y12.f2159a) : -1);
                     }
                 }
             }
@@ -163,39 +164,39 @@ public final class h implements G1.p {
     @Override // G1.p
     public final void h() {
         B0 b4;
-        x xVar = this.f1110a;
-        if (xVar == null || (b4 = (B0) AbstractC2284f.i(xVar, AbstractC2384h0.f44422p)) == null) {
+        x xVar = this.f1108a;
+        if (xVar == null || (b4 = (B0) AbstractC2293f.i(xVar, AbstractC2359g0.f44673p)) == null) {
             return;
         }
-        ((C2386i0) b4).a();
+        ((C2361h0) b4).a();
     }
 
-    public final p115hf.F i() {
-        M m4 = this.f1113d;
+    public final F i() {
+        M m4 = this.f1111d;
         if (m4 != null) {
             return m4;
         }
-        if (!p359z0.b.f48794a) {
+        if (!p362z0.b.f49062a) {
             return null;
         }
-        M mB = N.b(1, 0, p101gf.a.f36754c, 2);
-        this.f1113d = mB;
+        M mB = N.b(1, 0, p144jf.a.f39875c, 2);
+        this.f1111d = mB;
         return mB;
     }
 
     public final void j(C0054a c0054a) {
-        x xVar = this.f1110a;
+        x xVar = this.f1108a;
         if (xVar == null) {
             return;
         }
         z0 z0Var = null;
-        this.f1111b = xVar.f12611n ? ef.D.F(xVar.G0(), null, ef.C.f34801d, new C0057d(xVar, new g(c0054a, this, xVar, z0Var, 0), z0Var, 2), 1) : null;
+        this.f1109b = xVar.f12658n ? p104gf.D.F(xVar.G0(), null, p104gf.C.f36782d, new C0057d(xVar, new g(c0054a, this, xVar, z0Var, 0), z0Var, 2), 1) : null;
     }
 
     public final void k(x xVar) {
-        if (this.f1110a != xVar) {
-            p103h0.a.c("Expected textInputModifierNode to be " + xVar + " but was " + this.f1110a);
+        if (this.f1108a != xVar) {
+            p106h0.a.c("Expected textInputModifierNode to be " + xVar + " but was " + this.f1108a);
         }
-        this.f1110a = null;
+        this.f1108a = null;
     }
 }

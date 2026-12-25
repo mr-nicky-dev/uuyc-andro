@@ -1,7 +1,7 @@
 package D5;
 
 import A0.AbstractC0055b;
-import C0.C0259l;
+import C0.C0176l;
 import android.app.Activity;
 import android.content.ComponentName;
 import android.content.Context;
@@ -13,6 +13,7 @@ import android.os.Looper;
 import android.os.SystemClock;
 import android.text.TextUtils;
 import android.util.Pair;
+import androidx.leanback.widget.AbstractC1210f0;
 import com.alipay.android.app.IAlixPay;
 import com.alipay.android.app.IRemoteServiceCallback;
 import com.alipay.sdk.app.APayEntranceActivity;
@@ -21,35 +22,35 @@ import com.tencent.mm.opensdk.modelmsg.WXMediaMessage;
 import java.util.HashMap;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public Activity f4150a;
+    public Activity f4507a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public volatile IAlixPay f4151b;
+    public volatile IAlixPay f4508b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f4152c;
+    public boolean f4509c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public f f4153d;
+    public f f4510d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final B5.b f4154e;
+    public final B5.b f4511e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f4155f = false;
+    public boolean f4512f = false;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public String f4156g = null;
+    public String f4513g = null;
 
     public g(Activity activity, B5.b bVar, f fVar) {
-        this.f4150a = activity;
-        this.f4154e = bVar;
-        this.f4153d = fVar;
+        this.f4507a = activity;
+        this.f4511e = bVar;
+        this.f4510d = fVar;
     }
 
     public static boolean e(B5.b bVar, Context context, String str) {
@@ -59,21 +60,21 @@ public final class g {
             if (intent.resolveActivityInfo(context.getPackageManager(), 0) != null) {
                 return true;
             }
-            p179m5.e.r(bVar, "BSADetectFail");
+            p179m5.f.j(bVar, "BSADetectFail");
             return false;
         } catch (Throwable th) {
-            p179m5.e.t(bVar, "biz", "BSADetectFail", th);
+            p179m5.f.l(bVar, "biz", "BSADetectFail", th);
             return false;
         }
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     public final Pair a(B5.b bVar, String str, String str2) {
-        int i10;
+        int i7;
         IRemoteServiceCallback dVar;
         Activity activity;
         int version;
-        String strC;
+        String strE;
         Activity activity2;
         Activity activity3;
         Activity activity4;
@@ -83,73 +84,73 @@ public final class g {
         long jElapsedRealtime = SystemClock.elapsedRealtime();
         StringBuilder sbN = H.b.n(jElapsedRealtime, "", "|");
         sbN.append(str != null ? str.length() : 0);
-        p179m5.e.s(bVar, "biz", "PgBindStarting", sbN.toString());
-        p179m5.e.q(bVar, this.f4150a, str, bVar.f2339d);
+        p179m5.f.k(bVar, "biz", "PgBindStarting", sbN.toString());
+        p179m5.f.i(bVar, this.f4507a, str, bVar.f2382d);
         try {
             try {
-                if (p239q5.c.g().f43478h) {
-                    p179m5.e.s(bVar, "biz", "stSrv", "skipped");
+                if (p237q5.c.g().f43951h) {
+                    p179m5.f.k(bVar, "biz", "stSrv", "skipped");
                 } else {
-                    ComponentName componentNameStartService = this.f4150a.getApplication().startService(intent);
-                    p179m5.e.s(bVar, "biz", "stSrv", componentNameStartService != null ? componentNameStartService.getPackageName() : "null");
+                    ComponentName componentNameStartService = this.f4507a.getApplication().startService(intent);
+                    p179m5.f.k(bVar, "biz", "stSrv", componentNameStartService != null ? componentNameStartService.getPackageName() : "null");
                 }
             } catch (Throwable th) {
-                p179m5.e.t(bVar, "biz", "TryStartServiceEx", th);
+                p179m5.f.l(bVar, "biz", "TryStartServiceEx", th);
             }
-            if (p239q5.c.g().j) {
-                p179m5.e.s(bVar, "biz", "bindFlg", "imp");
-                i10 = 65;
+            if (p237q5.c.g().j) {
+                p179m5.f.k(bVar, "biz", "bindFlg", "imp");
+                i7 = 65;
             } else {
-                i10 = 1;
+                i7 = 1;
             }
-            boolean z = p239q5.c.g().k;
+            boolean z = p237q5.c.g().k;
             if (Build.VERSION.SDK_INT >= 34 && z) {
-                i10 |= WXMediaMessage.TITLE_LENGTH_LIMIT;
-                p179m5.e.s(bVar, "biz", "bindFlg", "allow");
+                i7 |= WXMediaMessage.TITLE_LENGTH_LIMIT;
+                p179m5.f.k(bVar, "biz", "bindFlg", "allow");
             }
             e eVar = new e(this);
-            if (!this.f4150a.getApplicationContext().bindService(intent, eVar, i10)) {
+            if (!this.f4507a.getApplicationContext().bindService(intent, eVar, i7)) {
                 throw new Throwable("bindService fail");
             }
             synchronized (IAlixPay.class) {
-                if (this.f4151b == null) {
+                if (this.f4508b == null) {
                     try {
-                        IAlixPay.class.wait(p239q5.c.g().h());
+                        IAlixPay.class.wait(p237q5.c.g().h());
                     } catch (InterruptedException e5) {
-                        p179m5.e.t(bVar, "biz", "BindWaitTimeoutEx", e5);
+                        p179m5.f.l(bVar, "biz", "BindWaitTimeoutEx", e5);
                     }
                 }
             }
-            IAlixPay iAlixPay = this.f4151b;
+            IAlixPay iAlixPay = this.f4508b;
             try {
                 if (iAlixPay == null) {
-                    p179m5.e.w(bVar, "biz", "ClientBindFailed", "");
-                    U3.f.m(this.f4154e, this.f4150a, "bindServiceTimeout");
+                    p179m5.f.q(bVar, "biz", "ClientBindFailed", "");
+                    p121i1.c.i(this.f4511e, this.f4507a, "bindServiceTimeout");
                     Pair pair = new Pair("failed", Boolean.TRUE);
                     try {
-                        this.f4150a.getApplicationContext().unbindService(eVar);
+                        this.f4507a.getApplicationContext().unbindService(eVar);
                     } catch (Throwable th2) {
-                        O4.c.P(th2);
+                        AbstractC1210f0.h(th2);
                     }
-                    p179m5.e.s(bVar, "biz", "PgBindEnd", "" + SystemClock.elapsedRealtime());
-                    p179m5.e.q(bVar, this.f4150a, str, bVar.f2339d);
-                    this.f4151b = null;
-                    if (this.f4152c && (activity4 = this.f4150a) != null) {
+                    p179m5.f.k(bVar, "biz", "PgBindEnd", "" + SystemClock.elapsedRealtime());
+                    p179m5.f.i(bVar, this.f4507a, str, bVar.f2382d);
+                    this.f4508b = null;
+                    if (this.f4509c && (activity4 = this.f4507a) != null) {
                         activity4.setRequestedOrientation(0);
-                        this.f4152c = false;
+                        this.f4509c = false;
                     }
                     return pair;
                 }
                 long jElapsedRealtime2 = SystemClock.elapsedRealtime();
-                p179m5.e.s(bVar, "biz", "PgBinded", "" + jElapsedRealtime2);
-                if (this.f4150a.getRequestedOrientation() == 0) {
-                    this.f4150a.setRequestedOrientation(1);
-                    this.f4152c = true;
+                p179m5.f.k(bVar, "biz", "PgBinded", "" + jElapsedRealtime2);
+                if (this.f4507a.getRequestedOrientation() == 0) {
+                    this.f4507a.setRequestedOrientation(1);
+                    this.f4509c = true;
                 }
                 try {
                     version = iAlixPay.getVersion();
                 } catch (Throwable th3) {
-                    O4.c.P(th3);
+                    AbstractC1210f0.h(th3);
                     version = 0;
                 }
                 dVar = new d(this);
@@ -160,7 +161,7 @@ public final class g {
                         iAlixPay.registerCallback(dVar);
                     }
                     long jElapsedRealtime3 = SystemClock.elapsedRealtime();
-                    p179m5.e.s(bVar, "biz", "PgBindPay", "" + jElapsedRealtime3);
+                    p179m5.f.k(bVar, "biz", "PgBindPay", "" + jElapsedRealtime3);
                     if (version >= 3) {
                         iAlixPay.r03("biz", "bind_pay", null);
                     }
@@ -170,55 +171,55 @@ public final class g {
                             mapD.put("ts_bind", String.valueOf(jElapsedRealtime));
                             mapD.put("ts_bend", String.valueOf(jElapsedRealtime2));
                             mapD.put("ts_pay", String.valueOf(jElapsedRealtime3));
-                            strC = iAlixPay.pay02(str, mapD);
+                            strE = iAlixPay.pay02(str, mapD);
                         } else {
-                            strC = iAlixPay.Pay(str);
+                            strE = iAlixPay.Pay(str);
                         }
                     } catch (Throwable th4) {
-                        if (!this.f4154e.f2344i) {
-                            p179m5.e.t(bVar, "biz", "ClientBindException", th4);
-                            U3.f.m(this.f4154e, this.f4150a, "bindServiceEx");
-                            if (p239q5.c.g().f43487s) {
+                        if (!this.f4511e.f2387i) {
+                            p179m5.f.l(bVar, "biz", "ClientBindException", th4);
+                            p121i1.c.i(this.f4511e, this.f4507a, "bindServiceEx");
+                            if (p237q5.c.g().f43960s) {
                                 Pair pair2 = new Pair("failed", Boolean.FALSE);
                                 try {
                                     iAlixPay.unregisterCallback(dVar);
                                 } catch (Throwable th5) {
-                                    O4.c.P(th5);
+                                    AbstractC1210f0.h(th5);
                                 }
                                 try {
-                                    this.f4150a.getApplicationContext().unbindService(eVar);
+                                    this.f4507a.getApplicationContext().unbindService(eVar);
                                 } catch (Throwable th6) {
-                                    O4.c.P(th6);
+                                    AbstractC1210f0.h(th6);
                                 }
-                                p179m5.e.s(bVar, "biz", "PgBindEnd", "" + SystemClock.elapsedRealtime());
-                                p179m5.e.q(bVar, this.f4150a, str, bVar.f2339d);
-                                this.f4151b = null;
-                                if (this.f4152c && (activity2 = this.f4150a) != null) {
+                                p179m5.f.k(bVar, "biz", "PgBindEnd", "" + SystemClock.elapsedRealtime());
+                                p179m5.f.i(bVar, this.f4507a, str, bVar.f2382d);
+                                this.f4508b = null;
+                                if (this.f4509c && (activity2 = this.f4507a) != null) {
                                     activity2.setRequestedOrientation(0);
-                                    this.f4152c = false;
+                                    this.f4509c = false;
                                 }
                                 return pair2;
                             }
                         }
-                        strC = p179m5.b.c();
+                        strE = Qf.d.e();
                     }
-                    String str3 = strC;
+                    String str3 = strE;
                     try {
                         iAlixPay.unregisterCallback(dVar);
                     } catch (Throwable th7) {
-                        O4.c.P(th7);
+                        AbstractC1210f0.h(th7);
                     }
                     try {
-                        this.f4150a.getApplicationContext().unbindService(eVar);
+                        this.f4507a.getApplicationContext().unbindService(eVar);
                     } catch (Throwable th8) {
-                        O4.c.P(th8);
+                        AbstractC1210f0.h(th8);
                     }
-                    p179m5.e.s(bVar, "biz", "PgBindEnd", "" + SystemClock.elapsedRealtime());
-                    p179m5.e.q(bVar, this.f4150a, str, bVar.f2339d);
-                    this.f4151b = null;
-                    if (this.f4152c && (activity3 = this.f4150a) != null) {
+                    p179m5.f.k(bVar, "biz", "PgBindEnd", "" + SystemClock.elapsedRealtime());
+                    p179m5.f.i(bVar, this.f4507a, str, bVar.f2382d);
+                    this.f4508b = null;
+                    if (this.f4509c && (activity3 = this.f4507a) != null) {
                         activity3.setRequestedOrientation(0);
-                        this.f4152c = false;
+                        this.f4509c = false;
                     }
                     return new Pair(str3, Boolean.FALSE);
                 } catch (Throwable th9) {
@@ -229,32 +230,32 @@ public final class g {
                 dVar = null;
             }
             try {
-                p179m5.e.u(bVar, "ClientBindFailed", th, "in_bind");
+                p179m5.f.m(bVar, "ClientBindFailed", th, "in_bind");
                 return new Pair("failed", Boolean.TRUE);
             } finally {
                 if (dVar != null) {
                     try {
                         iAlixPay.unregisterCallback(dVar);
                     } catch (Throwable th11) {
-                        O4.c.P(th11);
+                        AbstractC1210f0.h(th11);
                     }
                 }
                 try {
-                    this.f4150a.getApplicationContext().unbindService(eVar);
+                    this.f4507a.getApplicationContext().unbindService(eVar);
                 } catch (Throwable th12) {
-                    O4.c.P(th12);
+                    AbstractC1210f0.h(th12);
                 }
-                p179m5.e.s(bVar, "biz", "PgBindEnd", "" + SystemClock.elapsedRealtime());
-                p179m5.e.q(bVar, this.f4150a, str, bVar.f2339d);
-                this.f4151b = null;
-                if (this.f4152c && (activity = this.f4150a) != null) {
+                p179m5.f.k(bVar, "biz", "PgBindEnd", "" + SystemClock.elapsedRealtime());
+                p179m5.f.i(bVar, this.f4507a, str, bVar.f2382d);
+                this.f4508b = null;
+                if (this.f4509c && (activity = this.f4507a) != null) {
                     activity.setRequestedOrientation(0);
-                    this.f4152c = 0 == true ? 1 : 0;
+                    this.f4509c = 0 == true ? 1 : 0;
                 }
             }
         } catch (Throwable th13) {
-            p179m5.e.t(bVar, "biz", "ClientBindServiceFailed", th13);
-            U3.f.m(this.f4154e, this.f4150a, "bindServiceFail");
+            p179m5.f.l(bVar, "biz", "ClientBindServiceFailed", th13);
+            p121i1.c.i(this.f4511e, this.f4507a, "bindServiceFail");
             return new Pair("failed", Boolean.TRUE);
         }
     }
@@ -264,87 +265,87 @@ public final class g {
     public final String b(String str, String str2, PackageInfo packageInfo) {
         JSONObject jSONObject;
         String str3;
-        p179m5.e.s(this.f4154e, "biz", "PgWltVer", AbstractC0055b.w(str2, "|", packageInfo != null ? packageInfo.versionName : ""));
-        Activity activity = this.f4150a;
-        B5.b bVar = this.f4154e;
-        p179m5.e.q(bVar, activity, str, bVar.f2339d);
+        p179m5.f.k(this.f4511e, "biz", "PgWltVer", AbstractC0055b.w(str2, "|", packageInfo != null ? packageInfo.versionName : ""));
+        Activity activity = this.f4507a;
+        B5.b bVar = this.f4511e;
+        p179m5.f.i(bVar, activity, str, bVar.f2382d);
         Object obj = new Object();
-        String strG = U3.f.g(32);
+        String strD = p121i1.c.d(32);
         long jElapsedRealtime = SystemClock.elapsedRealtime();
-        p179m5.e.s(this.f4154e, "biz", "BSAStart", strG + "|" + jElapsedRealtime);
-        B5.b bVar2 = this.f4154e;
-        HashMap map = B5.a.f2334a;
-        if (!TextUtils.isEmpty(strG)) {
-            B5.a.f2335b.put(strG, bVar2);
+        p179m5.f.k(this.f4511e, "biz", "BSAStart", strD + "|" + jElapsedRealtime);
+        B5.b bVar2 = this.f4511e;
+        HashMap map = B5.a.f2377a;
+        if (!TextUtils.isEmpty(strD)) {
+            B5.a.f2378b.put(strD, bVar2);
         }
         b bVar3 = new b(this, obj);
-        APayEntranceActivity.f23020d.put(strG, bVar3);
+        APayEntranceActivity.f22250d.put(strD, bVar3);
         try {
-            HashMap mapD = B5.b.d(this.f4154e);
+            HashMap mapD = B5.b.d(this.f4511e);
             mapD.put("ts_intent", String.valueOf(jElapsedRealtime));
             jSONObject = new JSONObject(mapD);
         } catch (Throwable th) {
             try {
-                p179m5.e.t(this.f4154e, "biz", "BSALocEx", th);
+                p179m5.f.l(this.f4511e, "biz", "BSALocEx", th);
                 jSONObject = null;
             } catch (InterruptedException e5) {
-                p179m5.e.t(this.f4154e, "biz", "BSAWaiting", e5);
-                return p179m5.b.d(JosStatusCodes.RTN_CODE_COMMON_ERROR, "支付结果确认中", "");
+                p179m5.f.l(this.f4511e, "biz", "BSAWaiting", e5);
+                return Qf.d.f(JosStatusCodes.RTN_CODE_COMMON_ERROR, "支付结果确认中", "");
             } catch (Throwable th2) {
-                p179m5.e.t(this.f4154e, "biz", "BSAEx", th2);
-                U3.f.m(this.f4154e, this.f4150a, "startActivityEx");
+                p179m5.f.l(this.f4511e, "biz", "BSAEx", th2);
+                p121i1.c.i(this.f4511e, this.f4507a, "startActivityEx");
                 return "scheme_failed";
             }
         }
-        Intent intent = new Intent(this.f4150a, (Class<?>) APayEntranceActivity.class);
+        Intent intent = new Intent(this.f4507a, (Class<?>) APayEntranceActivity.class);
         intent.putExtra("ap_order_info", str);
         intent.putExtra("ap_target_packagename", str2);
-        intent.putExtra("ap_session", strG);
+        intent.putExtra("ap_session", strD);
         if (jSONObject != null) {
             intent.putExtra("ap_local_info", jSONObject.toString());
         }
         Object[] objArr = 0;
-        new Handler(Looper.getMainLooper()).postDelayed(new G.h(this, bVar3, false, 1), p239q5.c.g().h());
-        Activity activity2 = this.f4150a;
-        B5.b bVar4 = this.f4154e;
-        p179m5.e.q(bVar4, activity2, str, bVar4.f2339d);
-        if (p239q5.c.g().f43476f) {
+        new Handler(Looper.getMainLooper()).postDelayed(new G.h(this, bVar3, false, 1), p237q5.c.g().h());
+        Activity activity2 = this.f4507a;
+        B5.b bVar4 = this.f4511e;
+        p179m5.f.i(bVar4, activity2, str, bVar4.f2382d);
+        if (p237q5.c.g().f43949f) {
             new Handler(Looper.getMainLooper()).post(new c(this, intent, obj, objArr == true ? 1 : 0));
         } else {
             try {
-                Activity activity3 = this.f4150a;
+                Activity activity3 = this.f4507a;
                 if (activity3 != null) {
                     activity3.startActivity(intent);
                 } else {
-                    p179m5.e.w(this.f4154e, "biz", "ErrActNull", "");
-                    Context context = this.f4154e.f2338c;
+                    p179m5.f.q(this.f4511e, "biz", "ErrActNull", "");
+                    Context context = this.f4511e.f2381c;
                     if (context != null) {
                         context.startActivity(intent);
                     }
                 }
             } catch (Throwable th3) {
-                p179m5.e.t(this.f4154e, "biz", "ErrActEx", th3);
+                p179m5.f.l(this.f4511e, "biz", "ErrActEx", th3);
                 throw th3;
             }
         }
         synchronized (obj) {
             obj.wait();
         }
-        String str4 = this.f4156g;
+        String str4 = this.f4513g;
         try {
-            str3 = (String) Qe.b.f(this.f4154e, str4).get("resultStatus");
+            str3 = (String) p086fb.b.h(this.f4511e, str4).get("resultStatus");
             if (str3 == null) {
                 str3 = "null";
             }
         } catch (Throwable th4) {
             str3 = "unknown";
-            p179m5.e.t(this.f4154e, "biz", "BSAStatEx", th4);
+            p179m5.f.l(this.f4511e, "biz", "BSAStatEx", th4);
         }
-        p179m5.e.r(this.f4154e, "BSADone-" + str3);
+        p179m5.f.j(this.f4511e, "BSADone-" + str3);
         if (!TextUtils.isEmpty(str4)) {
             return str4;
         }
-        p179m5.e.r(this.f4154e, "BSAEmpty");
+        p179m5.f.j(this.f4511e, "BSAEmpty");
         return "scheme_failed";
     }
 
@@ -392,16 +393,16 @@ public final class g {
         throw new UnsupportedOperationException("Method not decompiled: D5.g.c(java.lang.String, boolean):java.lang.String");
     }
 
-    public final void d(C0259l c0259l) throws InterruptedException {
-        PackageInfo packageInfo = (PackageInfo) c0259l.f3280c;
-        p239q5.c cVarG = p239q5.c.g();
-        String strValueOf = String.valueOf(cVarG.f43491w);
-        B5.b bVar = this.f4154e;
-        p239q5.c.c(bVar, "optimize_trans_activity_degrade", strValueOf);
-        Boolean bool = cVarG.f43491w;
+    public final void d(C0176l c0176l) throws InterruptedException {
+        PackageInfo packageInfo = (PackageInfo) c0176l.f2981c;
+        p237q5.c cVarG = p237q5.c.g();
+        String strValueOf = String.valueOf(cVarG.f43964w);
+        B5.b bVar = this.f4511e;
+        p237q5.c.c(bVar, "optimize_trans_activity_degrade", strValueOf);
+        Boolean bool = cVarG.f43964w;
         if (bool == null || !bool.booleanValue()) {
-            String strE = h.e(bVar, bVar.f2338c, "sp_bind_failed", "false");
-            if (TextUtils.isEmpty(strE) || TextUtils.equals(strE, "false")) {
+            String strG = h.g(bVar, bVar.f2381c, "sp_bind_failed", "false");
+            if (TextUtils.isEmpty(strG) || TextUtils.equals(strG, "false")) {
                 return;
             }
         }
@@ -409,9 +410,9 @@ public final class g {
         Intent intent = new Intent();
         intent.setClassName(str, "com.alipay.android.app.TransProcessPayActivity");
         try {
-            this.f4150a.startActivity(intent);
+            this.f4507a.startActivity(intent);
         } catch (Throwable th) {
-            p179m5.e.t(bVar, "biz", "StartLaunchAppTransEx", th);
+            p179m5.f.l(bVar, "biz", "StartLaunchAppTransEx", th);
         }
         Thread.sleep(200L);
     }

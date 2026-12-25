@@ -10,7 +10,7 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class Log {
     public static final int LEVEL_DEBUG = 1;
@@ -27,35 +27,35 @@ public class Log {
     private static Map<String, LogInstance> sLogInstanceMap;
     public static Context toastSupportContext;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface LogImp {
         void appenderClose();
 
         void appenderFlush(long j, boolean z);
 
-        void appenderOpen(int i10, int i11, String str, String str2, String str3, int i12);
+        void appenderOpen(int i7, int i10, String str, String str2, String str3, int i11);
 
         int getLogLevel(long j);
 
         long getXlogInstance(String str);
 
-        void logD(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4);
+        void logD(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4);
 
-        void logE(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4);
+        void logE(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4);
 
-        void logF(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4);
+        void logF(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4);
 
-        void logI(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4);
+        void logI(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4);
 
-        void logV(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4);
+        void logV(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4);
 
-        void logW(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4);
+        void logW(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4);
 
-        long openLogInstance(int i10, int i11, String str, String str2, String str3, int i12);
+        long openLogInstance(int i7, int i10, String str, String str2, String str3, int i11);
 
         void releaseXlogInstance(String str);
 
-        void setAppenderMode(long j, int i10);
+        void setAppenderMode(long j, int i7);
 
         void setConsoleLogOpen(long j, boolean z);
 
@@ -64,13 +64,13 @@ public class Log {
         void setMaxFileSize(long j, long j10);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class LogInstance {
         private long mLogInstancePtr;
         private String mPrefix;
 
-        public /* synthetic */ LogInstance(int i10, int i11, String str, String str2, String str3, int i12, int i13) {
-            this(i10, i11, str, str2, str3, i12);
+        public /* synthetic */ LogInstance(int i7, int i10, String str, String str2, String str3, int i11, int i12) {
+            this(i7, i10, str, str2, str3, i11);
         }
 
         public void appenderFlush() {
@@ -176,11 +176,11 @@ public class Log {
             Log.logImp.logW(this.mLogInstancePtr, str, "", "", Process.myTid(), Process.myPid(), Thread.currentThread().getId(), Looper.getMainLooper().getThread().getId(), str3);
         }
 
-        private LogInstance(int i10, int i11, String str, String str2, String str3, int i12) {
+        private LogInstance(int i7, int i10, String str, String str2, String str3, int i11) {
             this.mLogInstancePtr = 0L;
             this.mPrefix = null;
             if (Log.logImp != null) {
-                this.mLogInstancePtr = Log.logImp.openLogInstance(i10, i11, str, str2, str3, i12);
+                this.mLogInstancePtr = Log.logImp.openLogInstance(i7, i10, str, str2, str3, i11);
                 this.mPrefix = str3;
             }
         }
@@ -201,21 +201,21 @@ public class Log {
             }
 
             @Override // com.tencent.mars.xlog.Log.LogImp
-            public void logD(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4) {
+            public void logD(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4) {
                 if (Log.level <= 1) {
                     android.util.Log.d(str, str4);
                 }
             }
 
             @Override // com.tencent.mars.xlog.Log.LogImp
-            public void logE(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4) {
+            public void logE(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4) {
                 if (Log.level <= 4) {
                     android.util.Log.e(str, str4);
                 }
             }
 
             @Override // com.tencent.mars.xlog.Log.LogImp
-            public void logF(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, final String str4) {
+            public void logF(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, final String str4) {
                 if (Log.level > 5) {
                     return;
                 }
@@ -231,28 +231,28 @@ public class Log {
             }
 
             @Override // com.tencent.mars.xlog.Log.LogImp
-            public void logI(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4) {
+            public void logI(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4) {
                 if (Log.level <= 2) {
                     android.util.Log.i(str, str4);
                 }
             }
 
             @Override // com.tencent.mars.xlog.Log.LogImp
-            public void logV(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4) {
+            public void logV(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4) {
                 if (Log.level <= 0) {
                     android.util.Log.v(str, str4);
                 }
             }
 
             @Override // com.tencent.mars.xlog.Log.LogImp
-            public void logW(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4) {
+            public void logW(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4) {
                 if (Log.level <= 3) {
                     android.util.Log.w(str, str4);
                 }
             }
 
             @Override // com.tencent.mars.xlog.Log.LogImp
-            public long openLogInstance(int i10, int i11, String str, String str2, String str3, int i12) {
+            public long openLogInstance(int i7, int i10, String str, String str2, String str3, int i11) {
                 return 0L;
             }
 
@@ -269,7 +269,7 @@ public class Log {
             }
 
             @Override // com.tencent.mars.xlog.Log.LogImp
-            public void setAppenderMode(long j, int i10) {
+            public void setAppenderMode(long j, int i7) {
             }
 
             @Override // com.tencent.mars.xlog.Log.LogImp
@@ -285,7 +285,7 @@ public class Log {
             }
 
             @Override // com.tencent.mars.xlog.Log.LogImp
-            public void appenderOpen(int i10, int i11, String str, String str2, String str3, int i12) {
+            public void appenderOpen(int i7, int i10, String str, String str2, String str3, int i11) {
             }
         };
         debugLog = logImp2;
@@ -322,10 +322,10 @@ public class Log {
         }
     }
 
-    public static void appenderOpen(int i10, int i11, String str, String str2, String str3, int i12) {
+    public static void appenderOpen(int i7, int i10, String str, String str2, String str3, int i11) {
         LogImp logImp2 = logImp;
         if (logImp2 != null) {
-            logImp2.appenderOpen(i10, i11, str, str2, str3, i12);
+            logImp2.appenderOpen(i7, i10, str, str2, str3, i11);
         }
     }
 
@@ -384,13 +384,13 @@ public class Log {
         i(str, str2, null);
     }
 
-    public static LogInstance openLogInstance(int i10, int i11, String str, String str2, String str3, int i12) {
+    public static LogInstance openLogInstance(int i7, int i10, String str, String str2, String str3, int i11) {
         synchronized (sLogInstanceMap) {
             try {
                 if (sLogInstanceMap.containsKey(str3)) {
                     return sLogInstanceMap.get(str3);
                 }
-                LogInstance logInstance = new LogInstance(i10, i11, str, str2, str3, i12, 0);
+                LogInstance logInstance = new LogInstance(i7, i10, str, str2, str3, i11, 0);
                 sLogInstanceMap.put(str3, logInstance);
                 return logInstance;
             } catch (Throwable th) {
@@ -420,9 +420,9 @@ public class Log {
         }
     }
 
-    public static void setLevel(int i10, boolean z) {
-        level = i10;
-        android.util.Log.w(TAG, "new log level: " + i10);
+    public static void setLevel(int i7, boolean z) {
+        level = i7;
+        android.util.Log.w(TAG, "new log level: " + i7);
         if (z) {
             android.util.Log.e(TAG, "no jni log level support");
         }

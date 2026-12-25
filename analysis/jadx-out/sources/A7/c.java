@@ -1,217 +1,217 @@
 package A7;
 
-import Oe.k;
+import Qe.k;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.NoSuchElementException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final p365z7.a[] f1252a;
+    public final p368z7.a[] f1251a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int[] f1253b;
+    public final int[] f1252b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final int[] f1254c;
+    public final int[] f1253c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final float[] f1255d = new float[3];
+    public final float[] f1254d = new float[3];
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final ArrayList f1256e;
+    public final ArrayList f1255e;
 
-    public c(int[] iArr, p365z7.a[] aVarArr) {
-        int i10;
+    public c(int[] iArr, p368z7.a[] aVarArr) {
+        int i7;
         char c10;
         ArrayList arrayList;
+        int i10;
         int i11;
         int i12;
         int i13;
-        int i14;
         Object obj;
-        this.f1252a = aVarArr;
+        this.f1251a = aVarArr;
         int[] iArr2 = new int[32768];
-        this.f1254c = iArr2;
+        this.f1253c = iArr2;
         int length = iArr.length;
+        int i14 = 0;
         int i15 = 0;
         int i16 = 0;
-        int i17 = 0;
-        while (i16 < length) {
-            int i18 = iArr[i16];
-            int iX = Q4.a.x(i18 & 255, 8, 5) | (Q4.a.x((i18 >> 8) & 255, 8, 5) << 5) | (Q4.a.x((i18 >> 16) & 255, 8, 5) << 10);
-            iArr[i17] = iX;
-            iArr2[iX] = iArr2[iX] + 1;
+        while (i15 < length) {
+            int i17 = iArr[i15];
+            int iE = Q4.a.E(i17 & 255, 8, 5) | (Q4.a.E((i17 >> 8) & 255, 8, 5) << 5) | (Q4.a.E((i17 >> 16) & 255, 8, 5) << 10);
+            iArr[i16] = iE;
+            iArr2[iE] = iArr2[iE] + 1;
+            i15++;
             i16++;
-            i17++;
         }
+        int i18 = 0;
         int i19 = 0;
-        int i20 = 0;
         while (true) {
-            i10 = -16777216;
+            i7 = -16777216;
             c10 = 16;
-            if (i19 >= 32768) {
+            if (i18 >= 32768) {
                 break;
             }
-            if (iArr2[i19] > 0) {
-                int iX2 = (-16777216) | (Q4.a.x((i19 >> 10) & 31, 5, 8) << 16) | (Q4.a.x((i19 >> 5) & 31, 5, 8) << 8) | Q4.a.x(i19 & 31, 5, 8);
-                float[] fArr = this.f1255d;
-                B7.a.e((iX2 >> 16) & 255, (iX2 >> 8) & 255, iX2 & 255, fArr);
+            if (iArr2[i18] > 0) {
+                int iE2 = (-16777216) | (Q4.a.E((i18 >> 10) & 31, 5, 8) << 16) | (Q4.a.E((i18 >> 5) & 31, 5, 8) << 8) | Q4.a.E(i18 & 31, 5, 8);
+                float[] fArr = this.f1254d;
+                B7.a.e((iE2 >> 16) & 255, (iE2 >> 8) & 255, iE2 & 255, fArr);
                 if (a(fArr)) {
-                    iArr2[i19] = 0;
+                    iArr2[i18] = 0;
                 } else {
-                    i20++;
+                    i19++;
                 }
             }
-            i19++;
+            i18++;
         }
-        int[] iArr3 = new int[i20];
-        this.f1253b = iArr3;
-        int i21 = 0;
-        for (int i22 = 0; i22 < 32768; i22++) {
-            if (iArr2[i22] > 0) {
-                iArr3[i21] = i22;
-                i21++;
+        int[] iArr3 = new int[i19];
+        this.f1252b = iArr3;
+        int i20 = 0;
+        for (int i21 = 0; i21 < 32768; i21++) {
+            if (iArr2[i21] > 0) {
+                iArr3[i20] = i21;
+                i20++;
             }
         }
-        if (i20 > 16) {
-            B7.c cVar = new B7.c();
-            cVar.a(new b(this, 0, this.f1253b.length - 1));
-            while (cVar.f2359b < 16) {
-                Object[] objArr = cVar.f2358a;
-                if (objArr == null || cVar.isEmpty()) {
+        if (i19 > 16) {
+            B7.b bVar = new B7.b();
+            bVar.a(new b(this, 0, this.f1252b.length - 1));
+            while (bVar.f2396b < 16) {
+                Object[] objArr = bVar.f2395a;
+                if (objArr == null || bVar.isEmpty()) {
                     obj = null;
                 } else {
-                    int i23 = cVar.f2359b - 1;
-                    cVar.f2359b = i23;
-                    obj = objArr[i15];
-                    objArr[i15] = objArr[i23];
-                    objArr[i23] = null;
-                    B7.a.f(i15, i23, objArr);
+                    int i22 = bVar.f2396b - 1;
+                    bVar.f2396b = i22;
+                    obj = objArr[i14];
+                    objArr[i14] = objArr[i22];
+                    objArr[i22] = null;
+                    B7.a.f(i14, i22, objArr);
                 }
-                b bVar = (b) obj;
-                if (bVar == null) {
+                b bVar2 = (b) obj;
+                if (bVar2 == null) {
                     break;
                 }
-                int i24 = bVar.f1244b;
-                int iMin = bVar.f1243a;
-                if ((i24 + 1) - iMin <= 1) {
+                int i23 = bVar2.f1243b;
+                int iMin = bVar2.f1242a;
+                if ((i23 + 1) - iMin <= 1) {
                     break;
                 }
-                c cVar2 = bVar.j;
-                if ((i24 + 1) - iMin <= 1) {
+                c cVar = bVar2.j;
+                if ((i23 + 1) - iMin <= 1) {
                     throw new IllegalStateException("Can not split a box with only 1 color");
                 }
-                int i25 = bVar.f1247e - bVar.f1246d;
-                int i26 = bVar.f1249g - bVar.f1248f;
-                int i27 = bVar.f1251i - bVar.f1250h;
-                int i28 = (i25 < i26 || i25 < i27) ? (i26 < i25 || i26 < i27) ? -1 : -2 : -3;
-                int[] iArr4 = cVar2.f1253b;
-                int[] iArr5 = cVar2.f1254c;
-                Q4.a.w(iArr4, i28, iMin, i24);
-                Arrays.sort(iArr4, iMin, bVar.f1244b + 1);
-                Q4.a.w(iArr4, i28, iMin, bVar.f1244b);
-                int i29 = bVar.f1245c / 2;
-                int i30 = bVar.f1244b;
-                if (iMin <= i30) {
-                    int i31 = i15;
-                    int i32 = iMin;
+                int i24 = bVar2.f1246e - bVar2.f1245d;
+                int i25 = bVar2.f1248g - bVar2.f1247f;
+                int i26 = bVar2.f1250i - bVar2.f1249h;
+                int i27 = (i24 < i25 || i24 < i26) ? (i25 < i24 || i25 < i26) ? -1 : -2 : -3;
+                int[] iArr4 = cVar.f1252b;
+                int[] iArr5 = cVar.f1253c;
+                Q4.a.D(iArr4, i27, iMin, i23);
+                Arrays.sort(iArr4, iMin, bVar2.f1243b + 1);
+                Q4.a.D(iArr4, i27, iMin, bVar2.f1243b);
+                int i28 = bVar2.f1244c / 2;
+                int i29 = bVar2.f1243b;
+                if (iMin <= i29) {
+                    int i30 = i14;
+                    int i31 = iMin;
                     while (true) {
-                        i31 += iArr5[iArr4[i32]];
-                        if (i31 >= i29) {
-                            iMin = Math.min(bVar.f1244b - 1, i32);
+                        i30 += iArr5[iArr4[i31]];
+                        if (i30 >= i28) {
+                            iMin = Math.min(bVar2.f1243b - 1, i31);
                             break;
-                        } else if (i32 == i30) {
+                        } else if (i31 == i29) {
                             break;
                         } else {
-                            i32++;
+                            i31++;
                         }
                     }
                 }
-                b bVar2 = new b(cVar2, iMin + 1, bVar.f1244b);
-                bVar.f1244b = iMin;
-                bVar.a();
-                cVar.a(bVar2);
-                cVar.a(bVar);
-                i15 = 0;
+                b bVar3 = new b(cVar, iMin + 1, bVar2.f1243b);
+                bVar2.f1243b = iMin;
+                bVar2.a();
+                bVar.a(bVar3);
+                bVar.a(bVar2);
+                i14 = 0;
             }
             arrayList = new ArrayList();
-            int i33 = 0;
+            int i32 = 0;
             while (true) {
-                if (!(i33 < cVar.f2359b)) {
+                if (!(i32 < bVar.f2396b)) {
                     break;
                 }
-                if (i33 >= cVar.f2359b) {
+                if (i32 >= bVar.f2396b) {
                     throw new NoSuchElementException();
                 }
-                Object[] objArr2 = cVar.f2358a;
+                Object[] objArr2 = bVar.f2395a;
                 if (objArr2 == null) {
                     throw new NoSuchElementException();
                 }
-                int i34 = i33 + 1;
-                b bVar3 = (b) objArr2[i33];
-                c cVar3 = bVar3.j;
-                int[] iArr6 = cVar3.f1253b;
-                int[] iArr7 = cVar3.f1254c;
-                int i35 = bVar3.f1243a;
-                int i36 = bVar3.f1244b;
-                if (i35 <= i36) {
+                int i33 = i32 + 1;
+                b bVar4 = (b) objArr2[i32];
+                c cVar2 = bVar4.j;
+                int[] iArr6 = cVar2.f1252b;
+                int[] iArr7 = cVar2.f1253c;
+                int i34 = bVar4.f1242a;
+                int i35 = bVar4.f1243b;
+                if (i34 <= i35) {
+                    i12 = 0;
                     i13 = 0;
-                    i14 = 0;
+                    int i36 = 0;
                     int i37 = 0;
-                    int i38 = 0;
                     while (true) {
-                        int i39 = iArr6[i35];
-                        int i40 = iArr7[i39];
-                        i13 += i40;
-                        i14 = (((i39 >> 10) & 31) * i40) + i14;
-                        i37 = (((i39 >> 5) & 31) * i40) + i37;
-                        i38 = (i40 * (i39 & 31)) + i38;
-                        if (i35 == i36) {
+                        int i38 = iArr6[i34];
+                        int i39 = iArr7[i38];
+                        i12 += i39;
+                        i13 = (((i38 >> 10) & 31) * i39) + i13;
+                        i36 = (((i38 >> 5) & 31) * i39) + i36;
+                        i37 = (i39 * (i38 & 31)) + i37;
+                        if (i34 == i35) {
                             break;
                         } else {
-                            i35++;
+                            i34++;
                         }
                     }
+                    i10 = i36;
                     i11 = i37;
-                    i12 = i38;
                 } else {
+                    i10 = 0;
                     i11 = 0;
                     i12 = 0;
                     i13 = 0;
-                    i14 = 0;
                 }
-                float f10 = i13;
-                float f11 = i14 / f10;
-                int i41 = i10;
+                float f10 = i12;
+                float f11 = i13 / f10;
+                int i40 = i7;
                 char c11 = c10;
-                p365z7.b bVar4 = new p365z7.b((Q4.a.x((int) Math.rint(i11 / f10), 5, 8) << 8) | (Q4.a.x((int) Math.rint(f11), 5, 8) << 16) | i41 | Q4.a.x((int) Math.rint(i12 / f10), 5, 8), i13);
-                bVar4 = a(bVar4.f48979c) ? null : bVar4;
-                if (bVar4 != null) {
-                    arrayList.add(bVar4);
+                p368z7.b bVar5 = new p368z7.b((Q4.a.E((int) Math.rint(i10 / f10), 5, 8) << 8) | (Q4.a.E((int) Math.rint(f11), 5, 8) << 16) | i40 | Q4.a.E((int) Math.rint(i11 / f10), 5, 8), i12);
+                bVar5 = a(bVar5.f49247c) ? null : bVar5;
+                if (bVar5 != null) {
+                    arrayList.add(bVar5);
                 }
                 c10 = c11;
-                i33 = i34;
-                i10 = i41;
+                i32 = i33;
+                i7 = i40;
             }
         } else {
-            arrayList = new ArrayList(i20);
-            while (i15 < i20) {
-                int i42 = iArr3[i15];
-                arrayList.add(new p365z7.b((Q4.a.x((i42 >> 10) & 31, 5, 8) << 16) | (-16777216) | (Q4.a.x((i42 >> 5) & 31, 5, 8) << 8) | Q4.a.x(i42 & 31, 5, 8), iArr2[i42]));
-                i15++;
+            arrayList = new ArrayList(i19);
+            while (i14 < i19) {
+                int i41 = iArr3[i14];
+                arrayList.add(new p368z7.b((Q4.a.E((i41 >> 10) & 31, 5, 8) << 16) | (-16777216) | (Q4.a.E((i41 >> 5) & 31, 5, 8) << 8) | Q4.a.E(i41 & 31, 5, 8), iArr2[i41]));
+                i14++;
             }
         }
-        this.f1256e = arrayList;
+        this.f1255e = arrayList;
     }
 
     public final boolean a(float[] fArr) {
-        p365z7.a[] aVarArr = this.f1252a;
+        p368z7.a[] aVarArr = this.f1251a;
         if (aVarArr != null) {
-            for (p365z7.a aVar : aVarArr) {
+            for (p368z7.a aVar : aVarArr) {
                 aVar.getClass();
                 k.e(fArr, "hsl");
                 float f10 = fArr[2];

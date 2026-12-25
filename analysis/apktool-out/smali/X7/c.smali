@@ -1,164 +1,301 @@
-.class public abstract LX7/c;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final LX7/c;
+.super LY3/b;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# static fields
-.field public static final a:Lye/p;
+# instance fields
+.field public final synthetic c:I
+
+.field public final d:J
+
+.field public final synthetic e:LF4/f;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public synthetic constructor <init>(LF4/f;JLPe/d;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, LQ8/w;
+    iput p5, p0, LX7/c;->c:I
 
     .line 2
     .line 3
-    const/16 v1, 0x1d
+    iput-object p1, p0, LX7/c;->e:LF4/f;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, LQ8/w;-><init>(I)V
+    invoke-direct {p0, p4}, LF4/f;-><init>(LPe/d;)V
 
     .line 6
     .line 7
     .line 8
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    iput-wide p2, p0, LX7/c;->d:J
 
     .line 9
     .line 10
-    .line 11
-    move-result-object v0
-
-    .line 12
-    sput-object v0, LX7/c;->a:Lye/p;
-
-    .line 13
-    .line 14
     return-void
 .end method
 
-.method public static a()Ljava/lang/String;
-    .locals 4
+
+# virtual methods
+.method public final i(LPe/d;)LZ3/c;
+    .locals 7
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget v0, p0, LX7/c;->c:I
 
     .line 2
     .line 3
-    const-string v1, "com.netease.gpdd.fcount"
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
     .line 6
+    iget-object v0, p0, LX7/c;->e:LF4/f;
+
     .line 7
     .line 8
-    sget-object v1, Lb8/h;->c:Ljava/lang/String;
+    check-cast v0, LX7/b;
 
     .line 9
     .line 10
-    if-eqz v1, :cond_0
+    iget-object v0, v0, LF4/f;->b:Ljava/lang/Object;
 
     .line 11
     .line 12
-    sget-object v2, LUf/m;->d:LUf/m;
+    move-object v1, v0
 
     .line 13
-    .line 14
-    invoke-static {v1}, LQ4/a;->r(Ljava/lang/String;)LUf/m;
+    check-cast v1, La4/g;
 
+    .line 14
     .line 15
+    const v0, 0x557338d
+
     .line 16
     .line 17
-    move-result-object v1
-
     .line 18
-    const-string v2, "MD5"
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 19
     .line 20
-    invoke-virtual {v1, v2}, LUf/m;->c(Ljava/lang/String;)LUf/m;
-
     .line 21
-    .line 22
-    .line 23
-    move-result-object v1
+    move-result-object v2
 
+    .line 22
+    new-instance v6, LXc/o;
+
+    .line 23
     .line 24
-    invoke-virtual {v1}, LUf/m;->e()Ljava/lang/String;
+    const/4 v0, 0x2
 
     .line 25
+    invoke-direct {v6, v0, p0}, LXc/o;-><init>(ILjava/lang/Object;)V
+
     .line 26
     .line 27
-    move-result-object v1
-
     .line 28
-    new-instance v2, Ljava/lang/StringBuilder;
+    const-string v3, "SELECT `transfer_task`.`task_id`, `transfer_task`.`task_uuid`, `transfer_task`.`device_id`, `transfer_task`.`task_name`, `transfer_task`.`version`, `transfer_task`.`task_state`, `transfer_task`.`cause_error_state`, `transfer_task`.`error_code`, `transfer_task`.`error_msg`, `transfer_task`.`create_timestamp`, `transfer_task`.`finish_timestamp`, `transfer_task`.`state_ext_obj`, `transfer_task`.`task_type`, `transfer_task`.`task_type_obj`, `transfer_task`.`task_ext` FROM `transfer_task` WHERE task_id = ?"
 
     .line 29
     .line 30
-    const-string v3, "_"
+    const/4 v5, 0x1
 
     .line 31
+    move-object v4, p1
+
     .line 32
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual/range {v1 .. v6}, La4/g;->e(Ljava/lang/Integer;Ljava/lang/String;LPe/d;ILPe/d;)LZ3/c;
 
     .line 33
     .line 34
     .line 35
-    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result-object p1
 
     .line 36
+    return-object p1
+
     .line 37
+    :pswitch_0
+    move-object v3, p1
+
     .line 38
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iget-object p1, p0, LX7/c;->e:LF4/f;
 
     .line 39
     .line 40
-    .line 41
-    move-result-object v1
+    check-cast p1, LX7/b;
 
+    .line 41
     .line 42
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iget-object p1, p1, LF4/f;->b:Ljava/lang/Object;
 
     .line 43
     .line 44
+    move-object v0, p1
+
     .line 45
-    :cond_0
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    check-cast v0, La4/g;
 
     .line 46
     .line 47
-    .line 48
-    move-result-object v0
+    const p1, -0x6ca52b2a
 
+    .line 48
     .line 49
-    return-object v0
+    .line 50
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object v1
+
+    .line 54
+    new-instance v5, LJ9/M;
+
+    .line 55
+    .line 56
+    const/16 p1, 0x1b
+
+    .line 57
+    .line 58
+    invoke-direct {v5, p1, p0}, LJ9/M;-><init>(ILjava/lang/Object;)V
+
+    .line 59
+    .line 60
+    .line 61
+    const-string v2, "SELECT `custom_shortcut_key`.`platform`, `custom_shortcut_key`.`keyName`, `custom_shortcut_key`.`keyAlias`, `custom_shortcut_key`.`level`, `custom_shortcut_key`.`extraJson` FROM `custom_shortcut_key` WHERE `platform` = ? ORDER BY `level` DESC"
+
+    .line 62
+    .line 63
+    const/4 v4, 0x1
+
+    .line 64
+    invoke-virtual/range {v0 .. v5}, La4/g;->e(Ljava/lang/Integer;Ljava/lang/String;LPe/d;ILPe/d;)LZ3/c;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object p1
+
+    .line 68
+    return-object p1
+
+    .line 69
+    :pswitch_1
+    move-object v3, p1
+
+    .line 70
+    iget-object p1, p0, LX7/c;->e:LF4/f;
+
+    .line 71
+    .line 72
+    check-cast p1, LX7/b;
+
+    .line 73
+    .line 74
+    iget-object p1, p1, LF4/f;->b:Ljava/lang/Object;
+
+    .line 75
+    .line 76
+    move-object v0, p1
+
+    .line 77
+    check-cast v0, La4/g;
+
+    .line 78
+    .line 79
+    const p1, -0x47c52c3e
+
+    .line 80
+    .line 81
+    .line 82
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 83
+    .line 84
+    .line 85
+    move-result-object v1
+
+    .line 86
+    new-instance v5, LJ9/M;
+
+    .line 87
+    .line 88
+    const/16 p1, 0x19
+
+    .line 89
+    .line 90
+    invoke-direct {v5, p1, p0}, LJ9/M;-><init>(ILjava/lang/Object;)V
+
+    .line 91
+    .line 92
+    .line 93
+    const-string v2, "SELECT `uuid`, `app_key`, `name`, `params` FROM events ORDER BY `id` ASC LIMIT ?"
+
+    .line 94
+    .line 95
+    const/4 v4, 0x1
+
+    .line 96
+    invoke-virtual/range {v0 .. v5}, La4/g;->e(Ljava/lang/Integer;Ljava/lang/String;LPe/d;ILPe/d;)LZ3/c;
+
+    .line 97
+    .line 98
+    .line 99
+    move-result-object p1
+
+    .line 100
+    return-object p1
+
+    .line 101
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method
 
-.method public static b()LY7/b;
+.method public final toString()Ljava/lang/String;
     .locals 1
 
     .line 1
-    sget-object v0, LX7/c;->a:Lye/p;
+    iget v0, p0, LX7/c;->c:I
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    move-result-object v0
+    const-string v0, "FileTransfer.sq:queryTask"
 
     .line 7
-    check-cast v0, LY7/b;
-
     .line 8
-    .line 9
     return-object v0
+
+    .line 9
+    :pswitch_0
+    const-string v0, "CustomShortcutKey.sq:getCustomShortcutKeys"
+
+    .line 10
+    .line 11
+    return-object v0
+
+    .line 12
+    :pswitch_1
+    const-string v0, "FCountEventTable.sq:selectPage"
+
+    .line 13
+    .line 14
+    return-object v0
+
+    .line 15
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

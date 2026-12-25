@@ -6,7 +6,7 @@ import com.sensorsdata.analytics.android.sdk.SALog;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class Caller {
     private static final String TAG = "SA.Caller";
@@ -57,22 +57,22 @@ public class Caller {
 
     private Method pickMethod(Class<?> cls) {
         Class[] clsArr = new Class[this.mMethodArgs.length];
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
             Object[] objArr = this.mMethodArgs;
-            if (i10 >= objArr.length) {
+            if (i7 >= objArr.length) {
                 break;
             }
-            clsArr[i10] = objArr[i10].getClass();
-            i10++;
+            clsArr[i7] = objArr[i7].getClass();
+            i7++;
         }
         for (Method method : cls.getMethods()) {
             String name = method.getName();
             Class<?>[] parameterTypes = method.getParameterTypes();
             if (name.equals(this.mMethodName) && parameterTypes.length == this.mMethodArgs.length && assignableArgType(this.mMethodResultType).isAssignableFrom(assignableArgType(method.getReturnType()))) {
                 boolean zIsAssignableFrom = true;
-                for (int i11 = 0; i11 < parameterTypes.length && zIsAssignableFrom; i11++) {
-                    zIsAssignableFrom = assignableArgType(parameterTypes[i11]).isAssignableFrom(assignableArgType(clsArr[i11]));
+                for (int i10 = 0; i10 < parameterTypes.length && zIsAssignableFrom; i10++) {
+                    zIsAssignableFrom = assignableArgType(parameterTypes[i10]).isAssignableFrom(assignableArgType(clsArr[i10]));
                 }
                 if (zIsAssignableFrom) {
                     return method;
@@ -109,9 +109,9 @@ public class Caller {
         if (objArr.length != parameterTypes.length) {
             return false;
         }
-        for (int i10 = 0; i10 < objArr.length; i10++) {
-            Class<?> clsAssignableArgType = assignableArgType(parameterTypes[i10]);
-            Object obj = objArr[i10];
+        for (int i7 = 0; i7 < objArr.length; i7++) {
+            Class<?> clsAssignableArgType = assignableArgType(parameterTypes[i7]);
+            Object obj = objArr[i7];
             if (obj == null) {
                 if (clsAssignableArgType == Byte.TYPE || clsAssignableArgType == Short.TYPE || clsAssignableArgType == Integer.TYPE || clsAssignableArgType == Long.TYPE || clsAssignableArgType == Float.TYPE || clsAssignableArgType == Double.TYPE || clsAssignableArgType == Boolean.TYPE || clsAssignableArgType == Character.TYPE) {
                     return false;

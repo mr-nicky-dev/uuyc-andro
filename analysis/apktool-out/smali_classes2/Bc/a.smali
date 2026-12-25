@@ -1,42 +1,34 @@
 .class public final LBc/a;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LYb/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:LB1/O;
-
-.field public final b:Lhf/Z;
+.field public final a:LBc/b;
 
 
 # direct methods
-.method public constructor <init>(LB1/O;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0}, LYb/a;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LBc/a;->a:LB1/O;
+    new-instance v0, LBc/b;
 
     .line 5
     .line 6
-    const/4 p1, 0x0
+    invoke-direct {v0}, LBc/b;-><init>()V
 
     .line 7
-    invoke-static {p1}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
-
     .line 8
     .line 9
+    iput-object v0, p0, LBc/a;->a:LBc/b;
+
     .line 10
-    move-result-object p1
-
     .line 11
-    iput-object p1, p0, LBc/a;->b:Lhf/Z;
-
-    .line 12
-    .line 13
     return-void
 .end method

@@ -8,7 +8,7 @@ import com.xiaomi.push.io;
 import com.xiaomi.push.je;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PushMessageHelper {
     public static final String ERROR_MESSAGE = "error_message";
@@ -39,7 +39,7 @@ public class PushMessageHelper {
 
     public static MiPushMessage generateMessage(je jeVar, io ioVar, boolean z) {
         MiPushMessage miPushMessage = new MiPushMessage();
-        miPushMessage.setMessageId(jeVar.m702a());
+        miPushMessage.setMessageId(jeVar.m701a());
         if (!TextUtils.isEmpty(jeVar.d())) {
             miPushMessage.setMessageType(1);
             miPushMessage.setAlias(jeVar.d());
@@ -58,17 +58,17 @@ public class PushMessageHelper {
         }
         if (ioVar != null) {
             if (TextUtils.isEmpty(miPushMessage.getMessageId())) {
-                miPushMessage.setMessageId(ioVar.m618a());
+                miPushMessage.setMessageId(ioVar.m617a());
             }
             if (TextUtils.isEmpty(miPushMessage.getTopic())) {
-                miPushMessage.setTopic(ioVar.m623b());
+                miPushMessage.setTopic(ioVar.m622b());
             }
             miPushMessage.setDescription(ioVar.d());
-            miPushMessage.setTitle(ioVar.m626c());
+            miPushMessage.setTitle(ioVar.m625c());
             miPushMessage.setNotifyType(ioVar.a());
             miPushMessage.setNotifyId(ioVar.c());
             miPushMessage.setPassThrough(ioVar.b());
-            miPushMessage.setExtra(ioVar.m619a());
+            miPushMessage.setExtra(ioVar.m618a());
         }
         miPushMessage.setNotified(z);
         return miPushMessage;
@@ -115,8 +115,8 @@ public class PushMessageHelper {
         new PushServiceReceiver().onReceive(context, intent);
     }
 
-    private static void setPushMode(int i10) {
-        pushMode = i10;
+    private static void setPushMode(int i7) {
+        pushMode = i7;
     }
 
     public static io generateMessage(MiPushMessage miPushMessage) {

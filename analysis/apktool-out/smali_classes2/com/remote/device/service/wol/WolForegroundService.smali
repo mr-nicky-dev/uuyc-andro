@@ -1,6 +1,6 @@
 .class public final Lcom/remote/device/service/wol/WolForegroundService;
 .super Landroid/app/Service;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,11 +8,11 @@
 
 
 # instance fields
-.field public final a:Lye/p;
+.field public final a:LAe/q;
 
 .field public b:Landroid/os/PowerManager$WakeLock;
 
-.field public c:Lef/z0;
+.field public c:Lgf/z0;
 
 .field public final d:Ljava/util/concurrent/atomic/AtomicLong;
 
@@ -31,7 +31,7 @@
 
     .line 5
     .line 6
-    const/16 v1, 0xb
+    const/16 v1, 0x10
 
     .line 7
     .line 8
@@ -40,7 +40,7 @@
     .line 9
     .line 10
     .line 11
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 12
     .line 13
@@ -48,7 +48,7 @@
     move-result-object v0
 
     .line 15
-    iput-object v0, p0, Lcom/remote/device/service/wol/WolForegroundService;->a:Lye/p;
+    iput-object v0, p0, Lcom/remote/device/service/wol/WolForegroundService;->a:LAe/q;
 
     .line 16
     .line 17
@@ -216,7 +216,7 @@
 
     .line 70
     .line 71
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 72
     .line 73
@@ -243,7 +243,7 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 5
     .line 6
@@ -281,7 +281,7 @@
 
     .line 23
     .line 24
-    invoke-static {v0, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 25
     .line 26
@@ -299,7 +299,7 @@
     move-result-object v4
 
     .line 34
-    invoke-static {v4, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 35
     .line 36
@@ -325,11 +325,11 @@
     .line 46
     .line 47
     .line 48
-    iget-object v0, p0, Lcom/remote/device/service/wol/WolForegroundService;->a:Lye/p;
+    iget-object v0, p0, Lcom/remote/device/service/wol/WolForegroundService;->a:LAe/q;
 
     .line 49
     .line 50
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 51
     .line 52
@@ -362,7 +362,7 @@
 
     .line 66
     .line 67
-    invoke-static {v3, v4}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v4}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 68
     .line 69
@@ -371,11 +371,11 @@
 
     .line 71
     .line 72
-    sget-object v5, Lha/f;->a:Lcom/remote/app/BlinkApplication;
+    sget-object v5, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 73
     .line 74
-    invoke-static {}, Lha/f;->a()Landroid/app/Application;
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
 
     .line 75
     .line 76
@@ -517,12 +517,12 @@
 
     .line 144
     .line 145
-    invoke-static {v3, v8}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v8}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 146
     .line 147
     .line 148
-    sget-object v8, Lrb/a;->b:Ljava/lang/String;
+    sget-object v8, Ltb/a;->b:Ljava/lang/String;
 
     .line 149
     .line 150
@@ -558,7 +558,7 @@
     .line 166
     .line 167
     .line 168
-    new-instance v1, LU3/i;
+    new-instance v1, Lld/d;
 
     .line 169
     .line 170
@@ -567,7 +567,7 @@
     .line 171
     .line 172
     .line 173
-    iput-object p0, v1, LU3/i;->a:Ljava/lang/Object;
+    iput-object p0, v1, Lld/d;->a:Ljava/lang/Object;
 
     .line 174
     .line 175
@@ -579,7 +579,7 @@
     move-result-object v0
 
     .line 179
-    invoke-static {v0, v4}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v4}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 180
     .line 181
@@ -588,7 +588,7 @@
 
     .line 183
     .line 184
-    iput-object v0, v1, LU3/i;->b:Ljava/lang/Object;
+    iput-object v0, v1, Lld/d;->b:Ljava/lang/Object;
 
     .line 185
     .line 186
@@ -608,7 +608,7 @@
 
     .line 193
     .line 194
-    invoke-static {v0, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 195
     .line 196
@@ -617,7 +617,7 @@
 
     .line 198
     .line 199
-    iput-object v0, v1, LU3/i;->c:Ljava/lang/Object;
+    iput-object v0, v1, Lld/d;->c:Ljava/lang/Object;
 
     .line 200
     .line 201
@@ -625,7 +625,7 @@
 
     .line 202
     .line 203
-    invoke-static {v0}, Lie/b;->a(Ljava/lang/String;)Lie/a;
+    invoke-static {v0}, Lke/b;->a(Ljava/lang/String;)Lke/a;
 
     .line 204
     .line 205
@@ -633,11 +633,11 @@
     move-result-object v0
 
     .line 207
-    iput-object v0, v1, LU3/i;->d:Ljava/lang/Object;
+    iput-object v0, v1, Lld/d;->d:Ljava/lang/Object;
 
     .line 208
     .line 209
-    sget-object v0, Ljg/a;->b:Lu8/a;
+    sget-object v0, Llg/a;->b:Lu8/a;
 
     .line 210
     .line 211
@@ -649,19 +649,19 @@
 
     .line 214
     .line 215
-    check-cast v0, Lsg/a;
+    check-cast v0, Lug/a;
 
     .line 216
     .line 217
-    iget-object v0, v0, Lsg/a;->d:Lug/a;
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
 
     .line 218
     .line 219
-    const-class v2, LK8/d;
+    const-class v2, LK8/c;
 
     .line 220
     .line 221
-    invoke-static {v2}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v2}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 222
     .line 223
@@ -669,7 +669,7 @@
     move-result-object v2
 
     .line 225
-    invoke-virtual {v0, v2, v5, v5}, Lug/a;->c(LOe/e;Lqg/a;Lrg/a;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v5, v5}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
 
     .line 226
     .line 227
@@ -677,11 +677,11 @@
     move-result-object v0
 
     .line 229
-    check-cast v0, LK8/d;
+    check-cast v0, LK8/c;
 
     .line 230
     .line 231
-    invoke-virtual {v0}, LK8/d;->c()Lef/B;
+    invoke-virtual {v0}, LK8/c;->c()Lgf/B;
 
     .line 232
     .line 233
@@ -693,20 +693,20 @@
 
     .line 236
     .line 237
-    new-instance v2, LAa/k;
+    new-instance v2, LC0/r;
 
     .line 238
     .line 239
-    invoke-direct {v2, p0, v1, v5}, LAa/k;-><init>(Lcom/remote/device/service/wol/WolForegroundService;LU3/i;LCe/d;)V
+    invoke-direct {v2, p0, v1, v5}, LC0/r;-><init>(Lcom/remote/device/service/wol/WolForegroundService;Lld/d;LEe/e;)V
 
     .line 240
     .line 241
     .line 242
-    sget-object v1, Lef/O;->a:Lmf/e;
+    sget-object v1, Lgf/O;->a:Lof/e;
 
     .line 243
     .line 244
-    invoke-static {v0, v1, v5, v2, v6}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {v0, v1, v5, v2, v6}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 245
     .line 246
@@ -715,7 +715,7 @@
 
     .line 248
     :cond_2
-    iput-object v5, p0, Lcom/remote/device/service/wol/WolForegroundService;->c:Lef/z0;
+    iput-object v5, p0, Lcom/remote/device/service/wol/WolForegroundService;->c:Lgf/z0;
 
     .line 249
     .line 250
@@ -752,11 +752,11 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lcom/remote/device/service/wol/WolForegroundService;->a:Lye/p;
+    iget-object v0, p0, Lcom/remote/device/service/wol/WolForegroundService;->a:LAe/q;
 
     .line 5
     .line 6
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -808,7 +808,7 @@
     .line 31
     .line 32
     :cond_1
-    iget-object v0, p0, Lcom/remote/device/service/wol/WolForegroundService;->c:Lef/z0;
+    iget-object v0, p0, Lcom/remote/device/service/wol/WolForegroundService;->c:Lgf/z0;
 
     .line 33
     .line 34
@@ -819,7 +819,7 @@
     const/4 v2, 0x0
 
     .line 37
-    invoke-virtual {v0, v2}, Lef/r0;->d(Ljava/util/concurrent/CancellationException;)V
+    invoke-virtual {v0, v2}, Lgf/r0;->d(Ljava/util/concurrent/CancellationException;)V
 
     .line 38
     .line 39
@@ -900,17 +900,17 @@
 
     .line 28
     .line 29
-    invoke-static {p2, p3, p1}, Lrb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {p2, p3, p1}, Ltb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 30
     .line 31
     .line 32
     :goto_1
-    sget-boolean p1, LBa/i;->a:Z
+    sget-boolean p1, LDa/i;->a:Z
 
     .line 33
     .line 34
-    invoke-static {}, LBa/i;->b()V
+    invoke-static {}, LDa/i;->b()V
 
     .line 35
     .line 36

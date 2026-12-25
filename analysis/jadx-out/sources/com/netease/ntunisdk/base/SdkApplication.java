@@ -6,6 +6,7 @@ import android.content.res.AssetManager;
 import android.content.res.Configuration;
 import android.text.TextUtils;
 import android.util.Base64;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.ntunisdk.base.utils.StrUtil;
 import com.netease.ntunisdk.base.utils.a;
 import com.sensorsdata.analytics.android.sdk.util.Base64Coder;
@@ -15,14 +16,13 @@ import java.util.Hashtable;
 import org.json.JSONException;
 import org.json.JSONObject;
 import org.json.JSONTokener;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class SdkApplication {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final Hashtable<String, String> f27366a = new Hashtable<>();
+    private final Hashtable<String, String> f26595a = new Hashtable<>();
     protected Context myCtx;
 
     /* JADX WARN: Code duplicated, block: B:12:0x003d A[Catch: all -> 0x0038, IOException -> 0x005d, TRY_LEAVE, TryCatch #9 {IOException -> 0x005d, blocks: (B:8:0x0031, B:12:0x003d, B:16:0x0048, B:19:0x004f), top: B:94:0x0031, outer: #6 }] */
@@ -150,7 +150,7 @@ public abstract class SdkApplication {
                                     if (TextUtils.isEmpty(strA)) {
                                         a(jSONObject3, ConstProp.APP_CHANNEL, false);
                                     } else {
-                                        this.f27366a.put(ConstProp.APP_CHANNEL, strA);
+                                        this.f26595a.put(ConstProp.APP_CHANNEL, strA);
                                     }
                                 }
                                 doConfigVal(jSONObject3, ConstProp.JF_GAMEID);
@@ -181,7 +181,7 @@ public abstract class SdkApplication {
             try {
                 strValidate = jSONObject.getString(str);
             } catch (JSONException unused) {
-                c0.r(str, "no tag:", "UniSDK SdkApplication");
+                e.r(str, "no tag:", "UniSDK SdkApplication");
                 strValidate = null;
             }
             if (strValidate == null || getPropStr(str) != null) {
@@ -206,21 +206,21 @@ public abstract class SdkApplication {
 
     public abstract String getChannel();
 
-    public int getPropInt(String str, int i10) {
+    public int getPropInt(String str, int i7) {
         String propStr = getPropStr(str);
         if (propStr == null) {
-            return i10;
+            return i7;
         }
         try {
             return Integer.parseInt(propStr);
         } catch (Exception unused) {
-            return i10;
+            return i7;
         }
     }
 
     public String getPropStr(String str) {
-        if (this.f27366a.containsKey(str)) {
-            return this.f27366a.get(str);
+        if (this.f26595a.containsKey(str)) {
+            return this.f26595a.get(str);
         }
         return null;
     }
@@ -297,7 +297,7 @@ public abstract class SdkApplication {
                     if (TextUtils.isEmpty(strA)) {
                         a(jSONObject, ConstProp.APP_CHANNEL, false);
                     } else {
-                        this.f27366a.put(ConstProp.APP_CHANNEL, strA);
+                        this.f26595a.put(ConstProp.APP_CHANNEL, strA);
                     }
                 }
                 doConfigVal(jSONObject, ConstProp.LAUNCHER_NAME);
@@ -390,7 +390,7 @@ public abstract class SdkApplication {
 
     public void setPropStr(String str, String str2) {
         UniSdkUtils.d("UniSDK SdkApplication", "key:" + str + "val:" + str2);
-        this.f27366a.put(str, str2);
+        this.f26595a.put(str, str2);
     }
 
     public void handleOnApplicationAttachBaseContext(Context context, Application application) {
@@ -411,6 +411,6 @@ public abstract class SdkApplication {
     public void handleOnApplicationConfigurationChanged(Context context, Application application, Configuration configuration) {
     }
 
-    public void handleOnApplicationTrimMemory(Context context, Application application, int i10) {
+    public void handleOnApplicationTrimMemory(Context context, Application application, int i7) {
     }
 }

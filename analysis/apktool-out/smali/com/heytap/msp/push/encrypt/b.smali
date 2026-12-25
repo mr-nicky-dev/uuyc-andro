@@ -392,7 +392,7 @@
     .locals 0
 
     .line 4
-    invoke-static {p1}, Lm5/e;->H(Ljava/lang/String;)[B
+    invoke-static {p1}, Log/c;->A(Ljava/lang/String;)[B
 
     move-result-object p1
 
@@ -416,7 +416,7 @@
     .locals 1
 
     .line 2
-    invoke-static {p1}, Lm5/e;->H(Ljava/lang/String;)[B
+    invoke-static {p1}, Log/c;->A(Ljava/lang/String;)[B
 
     move-result-object p1
 
@@ -458,7 +458,7 @@
     return-object p1
 
     :cond_1
-    new-instance p1, LWf/a;
+    new-instance p1, LYf/a;
 
     const-string v0, "Parameter supplied to Base-N decode is not a byte[] or a String"
 
@@ -523,7 +523,7 @@
     return-object p1
 
     :cond_0
-    new-instance p1, LWf/b;
+    new-instance p1, LYf/b;
 
     const-string v0, "Parameter supplied to Base-N encode is not a byte[]"
 
@@ -588,7 +588,7 @@
     move-result-object p1
 
     .line 5
-    invoke-static {p1}, Lm5/e;->L([B)Ljava/lang/String;
+    invoke-static {p1}, Log/c;->E([B)Ljava/lang/String;
 
     .line 6
     .line 7
@@ -611,7 +611,7 @@
     move-result-object p1
 
     .line 5
-    invoke-static {p1}, Lm5/e;->L([B)Ljava/lang/String;
+    invoke-static {p1}, Log/c;->E([B)Ljava/lang/String;
 
     .line 6
     .line 7

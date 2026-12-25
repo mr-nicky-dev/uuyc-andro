@@ -1,6 +1,6 @@
 .class public abstract Lcom/huawei/hms/opendevice/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -8,7 +8,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p0}, LQe/b;->k([B)Ljava/lang/String;
+    invoke-static {p0}, Lm5/b;->o([B)Ljava/lang/String;
 
     move-result-object p0
 
@@ -19,7 +19,7 @@
     .locals 0
 
     .line 2
-    invoke-static {p0}, LQe/b;->s(Ljava/lang/String;)[B
+    invoke-static {p0}, Lm5/b;->H(Ljava/lang/String;)[B
 
     move-result-object p0
 

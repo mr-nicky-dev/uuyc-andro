@@ -2,12 +2,12 @@ package com.google.protobuf;
 
 import java.util.ListIterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class E3 implements ListIterator {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public ListIterator f24397a;
+    public ListIterator f23629a;
 
     @Override // java.util.ListIterator
     public final void add(Object obj) {
@@ -16,32 +16,32 @@ public final class E3 implements ListIterator {
 
     @Override // java.util.ListIterator, java.util.Iterator
     public final boolean hasNext() {
-        return this.f24397a.hasNext();
+        return this.f23629a.hasNext();
     }
 
     @Override // java.util.ListIterator
     public final boolean hasPrevious() {
-        return this.f24397a.hasPrevious();
+        return this.f23629a.hasPrevious();
     }
 
     @Override // java.util.ListIterator, java.util.Iterator
     public final Object next() {
-        return (String) this.f24397a.next();
+        return (String) this.f23629a.next();
     }
 
     @Override // java.util.ListIterator
     public final int nextIndex() {
-        return this.f24397a.nextIndex();
+        return this.f23629a.nextIndex();
     }
 
     @Override // java.util.ListIterator
     public final Object previous() {
-        return (String) this.f24397a.previous();
+        return (String) this.f23629a.previous();
     }
 
     @Override // java.util.ListIterator
     public final int previousIndex() {
-        return this.f24397a.previousIndex();
+        return this.f23629a.previousIndex();
     }
 
     @Override // java.util.ListIterator, java.util.Iterator

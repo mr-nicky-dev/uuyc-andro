@@ -11,12 +11,12 @@ import com.vivo.push.model.InsideNotificationItem;
 import com.vivo.push.model.NotifyArriveCallbackByUser;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class i extends b {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private int f30861e = 0;
+    private int f30078e = 0;
 
     private Intent b(Context context, InsideNotificationItem insideNotificationItem, NotifyArriveCallbackByUser notifyArriveCallbackByUser) {
         Intent intentA;
@@ -41,7 +41,7 @@ public final class i extends b {
                     }
                     t.c(context, " 跳转参数不合法，打开网页地址不符合要求 通知未展示 2157");
                     t.a("AndroidTwelveNotifyClickIntentParam", "sendFakeNoticeToClient url not legal");
-                    this.f30861e = 2157;
+                    this.f30078e = 2157;
                     intentA = null;
                 } else if (skipType == 3) {
                     String skipContent2 = insideNotificationItem.getSkipContent();
@@ -55,12 +55,12 @@ public final class i extends b {
                             b(intentA, insideNotificationItem.getParams());
                             int iA = a(intentA, packageName);
                             if (iA > 0) {
-                                this.f30861e = iA;
+                                this.f30078e = iA;
                                 intentA = null;
                             }
                         } catch (Exception e5) {
                             t.a("AndroidTwelveNotifyClickIntentParam", "sendFakeNoticeToClient open activity error : ".concat(String.valueOf(skipContent2)), e5);
-                            this.f30861e = 2158;
+                            this.f30078e = 2158;
                         }
                     } else {
                         t.d("AndroidTwelveNotifyClickIntentParam", "notifyArriveCallbackByUser.getIntent()   is null 根据skipcontent生成跳转参数 ");
@@ -68,7 +68,7 @@ public final class i extends b {
                     }
                 } else if (skipType != 4) {
                     t.a("AndroidTwelveNotifyClickIntentParam", "sendFakeNoticeToClient skip type error : intent null");
-                    this.f30861e = 2159;
+                    this.f30078e = 2159;
                     intentA = null;
                 } else {
                     String skipContent3 = insideNotificationItem.getSkipContent();
@@ -82,21 +82,21 @@ public final class i extends b {
                 intentA.putExtra("vivo_push_messageId", b());
                 intentA.putExtra("command_type", "reflect_receiver");
                 b.a(intentA, context);
-                this.f30861e = 0;
+                this.f30078e = 0;
                 return intentA;
             }
             t.a("AndroidTwelveNotifyClickIntentParam", "sendFakeNoticeToClient notify == null");
-            this.f30861e = 2159;
+            this.f30078e = 2159;
             return null;
         } catch (Exception e8) {
-            p109h8.e.o(e8, new StringBuilder("sendFakeNoticeToClient parsing error : "), "AndroidTwelveNotifyClickIntentParam");
-            this.f30861e = 2159;
+            p112h8.e.o(e8, new StringBuilder("sendFakeNoticeToClient parsing error : "), "AndroidTwelveNotifyClickIntentParam");
+            this.f30078e = 2159;
         }
     }
 
     @Override // com.vivo.push.util.b
     public final int a() {
-        return this.f30861e;
+        return this.f30078e;
     }
 
     @Override // com.vivo.push.util.b
@@ -120,12 +120,12 @@ public final class i extends b {
             if (iA <= 0) {
                 return uri;
             }
-            this.f30861e = iA;
-            t.c(context, " 落地页未找到，通知不展示：  " + this.f30861e);
+            this.f30078e = iA;
+            t.c(context, " 落地页未找到，通知不展示：  " + this.f30078e);
             return null;
         } catch (Exception e5) {
             t.a("AndroidTwelveNotifyClickIntentParam", "sendFakeNoticeToClient open activity error : ".concat(String.valueOf(str)), e5);
-            this.f30861e = 2158;
+            this.f30078e = 2158;
             return null;
         }
     }
@@ -140,11 +140,11 @@ public final class i extends b {
                 a(launchIntentForPackage, map);
                 return launchIntentForPackage;
             }
-            this.f30861e = 2162;
+            this.f30078e = 2162;
             t.a("AndroidTwelveNotifyClickIntentParam", "sendFakeNoticeToClient LaunchIntent is null");
             return launchIntentForPackage;
         } catch (Exception e5) {
-            p109h8.e.o(e5, new StringBuilder("sendFakeNoticeToClient LaunchIntent Exception"), "AndroidTwelveNotifyClickIntentParam");
+            p112h8.e.o(e5, new StringBuilder("sendFakeNoticeToClient LaunchIntent Exception"), "AndroidTwelveNotifyClickIntentParam");
             return intent;
         }
     }
@@ -175,11 +175,11 @@ public final class i extends b {
     }
 
     private int a(Intent intent) {
-        if (intent.resolveActivityInfo(this.f30847c.getPackageManager(), WXMediaMessage.THUMB_LENGTH_LIMIT) != null) {
+        if (intent.resolveActivityInfo(this.f30064c.getPackageManager(), WXMediaMessage.THUMB_LENGTH_LIMIT) != null) {
             return 0;
         }
         t.a("AndroidTwelveNotifyClickIntentParam", "activity is null  ");
-        t.c(this.f30847c, " 跳转参数对应的Activity找不到 通知不展示   2162");
+        t.c(this.f30064c, " 跳转参数对应的Activity找不到 通知不展示   2162");
         return 2162;
     }
 
@@ -202,10 +202,10 @@ public final class i extends b {
                     return 0;
                 }
                 t.d("AndroidTwelveNotifyClickIntentParam", "activity component error : local pkgName is " + str + "; but remote pkgName is " + packageName);
-                t.a(this.f30847c, " 跳转参数对应的包名不是当前应用包名    local pkgName is " + str + "; but remote pkgName is " + packageName + " code =2813");
+                t.a(this.f30064c, " 跳转参数对应的包名不是当前应用包名    local pkgName is " + str + "; but remote pkgName is " + packageName + " code =2813");
                 return 2813;
             } catch (Exception e5) {
-                p109h8.e.o(e5, new StringBuilder("checkSkipContentPackage open activity error :  error "), "AndroidTwelveNotifyClickIntentParam");
+                p112h8.e.o(e5, new StringBuilder("checkSkipContentPackage open activity error :  error "), "AndroidTwelveNotifyClickIntentParam");
                 return 2158;
             }
         }

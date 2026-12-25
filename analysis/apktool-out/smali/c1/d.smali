@@ -1,6 +1,6 @@
 .class public interface abstract Lc1/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -25,22 +25,22 @@
 
 
 # virtual methods
-.method public abstract A()F
+.method public abstract A(Z)V
 .end method
 
-.method public abstract B(Z)V
+.method public abstract B()F
 .end method
 
-.method public abstract C()F
+.method public abstract C(I)V
 .end method
 
-.method public abstract D(I)V
+.method public abstract D(F)V
 .end method
 
-.method public abstract E(F)V
+.method public abstract E(J)V
 .end method
 
-.method public abstract F(J)V
+.method public abstract F(LN1/c;LN1/m;Lc1/b;LBg/D;)V
 .end method
 
 .method public abstract G()Landroid/graphics/Matrix;
@@ -88,28 +88,25 @@
 .method public abstract h(I)V
 .end method
 
-.method public abstract i(LN1/c;LN1/m;Lc1/b;LQ/d;)V
+.method public abstract i()V
 .end method
 
-.method public abstract j()V
+.method public abstract j()I
 .end method
 
-.method public abstract k()I
+.method public abstract k()LZ0/l;
 .end method
 
-.method public abstract l()LZ0/l;
+.method public abstract l(F)V
 .end method
 
-.method public abstract m(F)V
+.method public abstract m(IIJ)V
 .end method
 
-.method public abstract n(IIJ)V
+.method public abstract n()F
 .end method
 
-.method public abstract o()F
-.end method
-
-.method public p()Z
+.method public o()Z
     .locals 1
 
     .line 1
@@ -119,31 +116,34 @@
     return v0
 .end method
 
-.method public abstract q()F
+.method public abstract p()F
 .end method
 
-.method public abstract r(J)V
+.method public abstract q(J)V
 .end method
 
-.method public abstract s()J
+.method public abstract r()J
 .end method
 
-.method public abstract t(F)V
+.method public abstract s(F)V
 .end method
 
-.method public abstract u()F
+.method public abstract t()F
 .end method
 
-.method public abstract v()J
+.method public abstract u()J
 .end method
 
-.method public abstract w(J)V
+.method public abstract v(J)V
 .end method
 
-.method public abstract x()V
+.method public abstract w()V
 .end method
 
-.method public abstract y(F)V
+.method public abstract x(F)V
+.end method
+
+.method public abstract y()F
 .end method
 
 .method public abstract z()F

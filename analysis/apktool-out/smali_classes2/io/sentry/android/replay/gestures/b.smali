@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/replay/gestures/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/android/replay/f;
@@ -162,7 +162,7 @@
     const/4 v0, 0x0
 
     .line 43
-    invoke-static {v1, v0}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v0}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 44
     .line 45
@@ -181,7 +181,7 @@
     move-exception v2
 
     .line 49
-    invoke-static {v1, v0}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v0}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 50
     .line 51
@@ -193,7 +193,7 @@
     .locals 3
 
     .line 1
-    invoke-static {p1}, LB/e;->r(Landroid/view/View;)Landroid/view/Window;
+    invoke-static {p1}, LO4/c;->A(Landroid/view/View;)Landroid/view/Window;
 
     .line 2
     .line 3
@@ -232,7 +232,7 @@
 
     .line 19
     .line 20
-    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 21
     .line 22
@@ -282,7 +282,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -326,7 +326,7 @@
 
     .line 25
     .line 26
-    invoke-static {p1}, LB/e;->r(Landroid/view/View;)Landroid/view/Window;
+    invoke-static {p1}, LO4/c;->A(Landroid/view/View;)Landroid/view/Window;
 
     .line 27
     .line 28
@@ -361,7 +361,7 @@
 
     .line 42
     .line 43
-    invoke-interface {p1, p2, v1, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, p2, v1, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 44
     .line 45
@@ -432,7 +432,7 @@
     .line 75
     .line 76
     .line 77
-    invoke-static {v1, p2}, Lze/q;->d0(Ljava/util/List;LNe/d;)V
+    invoke-static {v1, p2}, LBe/r;->m0(Ljava/util/List;LPe/d;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -444,7 +444,7 @@
     const/4 p1, 0x0
 
     .line 81
-    invoke-static {v0, p1}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v0, p1}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 82
     .line 83
@@ -463,7 +463,7 @@
     move-exception p2
 
     .line 87
-    invoke-static {v0, p1}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v0, p1}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 88
     .line 89

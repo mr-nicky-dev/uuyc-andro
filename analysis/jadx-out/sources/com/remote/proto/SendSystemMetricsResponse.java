@@ -1,59 +1,61 @@
 package com.remote.proto;
 
-import Bf.s;
-import Oe.w;
-import Uf.m;
-import p010aa.b;
-import p012ac.h;
-import p027bc.C1249c7;
-import p027bc.EnumC1267e7;
-import p027bc.EnumC1443y4;
-import p027bc.G3;
-import p027bc.K6;
-import p027bc.U3;
-import p027bc.U4;
-import p277t5.a;
-import p357ye.p;
+import Ae.q;
+import Be.t;
+import Df.s;
+import Qe.w;
+import Wf.m;
+import android.support.v4.media.session.f;
+import og.c;
+import p044cc.h;
+import p057dc.C1439c7;
+import p057dc.EnumC1457e7;
+import p057dc.EnumC1633y4;
+import p057dc.G3;
+import p057dc.K6;
+import p057dc.U3;
+import p057dc.U4;
+import p284tb.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class SendSystemMetricsResponse extends a {
+public final class SendSystemMetricsResponse extends f {
 
-    /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final boolean f29705l;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final boolean f28919b;
 
     public SendSystemMetricsResponse(boolean z) {
-        this.f29705l = z;
+        this.f28919b = z;
     }
 
-    @Override // p277t5.a
-    public final U3 q() {
+    @Override // android.support.v4.media.session.f
+    public final U3 u() {
         String str;
         String string;
-        U3 u3Q = super.q();
+        U3 u3U = super.u();
         h hVar = new h();
         try {
-            s sVar = da.h.f32575a;
+            s sVar = fa.h.f36221a;
             sVar.getClass();
             string = sVar.d(h.Companion.serializer(), hVar);
         } catch (IllegalArgumentException unused) {
-            string = p179m5.a.d0(hVar).toString();
+            string = c.T(hVar).toString();
         } catch (Exception e5) {
             String strB = w.a(h.class).b();
             if (strB == null) {
                 strB = "";
             }
-            p257rb.a.c("JsonIO", strB, e5);
-            p pVar = b.f17322a;
+            a.c("JsonIO", strB, e5);
+            q qVar = p042ca.c.f21783a;
             str = "";
         }
         str = string;
-        EnumC1267e7 enumC1267e7 = EnumC1267e7.SS_SUPPORT;
-        m mVar = m.f14340d;
-        G3 g10 = new G3(false, enumC1267e7, 0, mVar);
-        EnumC1443y4 enumC1443y4 = this.f29705l ? EnumC1443y4.PERMISSION_STATE_ALLOW : EnumC1443y4.PERMISSION_STATE_REJECT;
+        EnumC1457e7 enumC1457e7 = EnumC1457e7.SS_SUPPORT;
+        m mVar = m.f15221d;
+        G3 g10 = new G3(false, enumC1457e7, 0, mVar);
+        EnumC1633y4 enumC1633y4 = this.f28919b ? EnumC1633y4.PERMISSION_STATE_ALLOW : EnumC1633y4.PERMISSION_STATE_REJECT;
         U4 u10 = U4.PS_UNSPECIFIED;
-        EnumC1443y4 enumC1443y5 = EnumC1443y4.PERMISSION_STATE_UNKOWN;
-        return U3.c(u3Q, null, null, null, null, null, null, new C1249c7(p370ze.s.f49141a, str, g10, new K6(false, false, false, false, "", false, u10, enumC1443y5, enumC1443y5, enumC1443y4, mVar), 16), null, null, null, null, null, null, 536866815);
+        EnumC1633y4 enumC1633y5 = EnumC1633y4.PERMISSION_STATE_UNKOWN;
+        return U3.c(u3U, null, null, null, null, null, null, new C1439c7(t.f2604a, str, g10, new K6(false, false, false, false, "", false, u10, enumC1633y5, enumC1633y5, enumC1633y4, mVar), 16), null, null, null, null, null, null, 536866815);
     }
 }

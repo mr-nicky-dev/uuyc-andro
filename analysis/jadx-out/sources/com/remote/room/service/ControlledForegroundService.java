@@ -1,10 +1,18 @@
 package com.remote.room.service;
 
 import A0.AbstractC0055b;
+import A0.v;
+import Ab.a;
+import Ac.G;
+import Ac.u;
+import Ac.y;
+import Ae.q;
 import H.b;
 import O4.c;
-import Oe.k;
-import U3.l;
+import Qe.k;
+import Qf.l;
+import U3.e;
+import U3.f;
 import android.app.Notification;
 import android.app.NotificationChannel;
 import android.app.NotificationManager;
@@ -21,88 +29,83 @@ import com.netease.uuremote.R;
 import com.remote.app.BlinkApplication;
 import com.sensorsdata.analytics.android.sdk.aop.push.PushAutoTrackHelper;
 import com.tencent.mars.xlog.Log;
-import p111ha.f;
-import p115hf.Z;
-import p179m5.a;
-import p268sc.r;
-import p296u9.m;
-import p297ua.h0;
-import p315vf.i;
-import p357ye.p;
-import yc.o;
-import yc.t;
+import p133j2.i;
+import p133j2.p;
+import p158kf.Z;
+import p298uc.r;
+import p324wa.i0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ControlledForegroundService extends Service {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static volatile MediaProjection f29754c;
+    public static volatile MediaProjection f28968c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static volatile o f29755d;
+    public static volatile y f28969d;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final p f29756a = a.K(new m(16, this));
+    public final q f28970a = f.J(new v(3, this));
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final p f29757b = a.K(new i(21));
+    public final q f28971b = f.J(new a(2));
 
     public final Notification a() {
         String str;
-        h0 h0Var;
-        r rVar = (r) ((yc.m) this.f29757b.getValue()).f48534b.n().getValue();
-        if (rVar == null || (h0Var = rVar.f45840a) == null || (str = h0Var.f47117c) == null) {
+        i0 i0Var;
+        r rVar = (r) ((u) this.f28971b.getValue()).f1438b.m().getValue();
+        if (rVar == null || (i0Var = rVar.f47308a) == null || (str = i0Var.f48160c) == null) {
             str = "";
         }
         String string = getString(R.string.room_controlled_notification_text, str);
         k.d(string, "getString(...)");
-        p134j2.p pVar = new p134j2.p(this, "controlled_service_channel");
-        pVar.f39390e = p134j2.p.b(getString(R.string.room_controlled_notification_title));
-        pVar.f39391f = p134j2.p.b(string);
-        l lVar = new l(10, false);
-        lVar.f13270c = p134j2.p.b(string);
-        pVar.d(lVar);
-        pVar.f39401r.icon = R.mipmap.f28963a;
-        Q4.a.u().getClass();
-        Postcard postcardN = Q4.a.n("/app/ControlledStatusActivity");
-        c.V(postcardN);
-        Intent intent = new Intent(this, postcardN.getDestination());
+        p pVar = new p(this, "controlled_service_channel");
+        pVar.f39681e = p.b(getString(R.string.room_controlled_notification_title));
+        pVar.f39682f = p.b(string);
+        e eVar = new e();
+        eVar.f13742b = p.b(string);
+        pVar.d(eVar);
+        pVar.f39692r.icon = R.mipmap.a;
+        Q4.a.x().getClass();
+        Postcard postcardK = Q4.a.k("/app/ControlledStatusActivity");
+        c.t(postcardK);
+        Intent intent = new Intent(this, postcardK.getDestination());
         intent.setFlags(335544320);
         PushAutoTrackHelper.hookIntentGetActivity(this, 0, intent, 201326592);
         PendingIntent activity = PendingIntent.getActivity(this, 0, intent, 201326592);
         PushAutoTrackHelper.hookPendingIntentGetActivity(activity, this, 0, intent, 201326592);
         k.d(activity, "getActivity(...)");
-        pVar.f39392g = activity;
-        pVar.f39394i = -1;
-        pVar.f39397n = "service";
+        pVar.f39683g = activity;
+        pVar.f39685i = -1;
+        pVar.f39688n = "service";
         pVar.c(2, true);
         pVar.c(16, false);
         pVar.c(8, true);
-        pVar.f39402s = true;
+        pVar.f39693s = true;
         Notification notificationA = pVar.a();
         k.d(notificationA, "build(...)");
         return notificationA;
     }
 
-    public final boolean b(int i10, Intent intent) {
-        p118i1.c.I(false);
-        BlinkApplication blinkApplication = f.f36994a;
-        MediaProjection mediaProjection = ((MediaProjectionManager) f.a().getSystemService(MediaProjectionManager.class)).getMediaProjection(i10, intent);
+    public final boolean b(int i7, Intent intent) {
+        l.x(false);
+        BlinkApplication blinkApplication = p140ja.f.f39818a;
+        MediaProjection mediaProjection = ((MediaProjectionManager) p140ja.f.a().getSystemService(MediaProjectionManager.class)).getMediaProjection(i7, intent);
         if (mediaProjection == null) {
-            b.v("[", p257rb.a.f44651b, "][ControlledForegroundService]", "getMediaProjection returned null");
+            b.v("[", p284tb.a.f46656b, "][ControlledForegroundService]", "getMediaProjection returned null");
             return false;
         }
-        o oVar = new o(this, mediaProjection);
-        f29755d = oVar;
-        f29754c = mediaProjection;
-        p pVar = p111ha.c.f36988a;
-        mediaProjection.registerCallback(oVar, p111ha.c.a());
-        AbstractC0055b.u("[", p257rb.a.f44651b, "][ControlledForegroundService]", "MediaProjection ready");
-        Z z = ((yc.m) this.f29757b.getValue()).f48535c.f48529l;
-        t tVar = new t(true, true);
+        y yVar = new y(this, mediaProjection);
+        f28969d = yVar;
+        f28968c = mediaProjection;
+        q qVar = p140ja.c.f39812a;
+        mediaProjection.registerCallback(yVar, p140ja.c.a());
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][ControlledForegroundService]", "MediaProjection ready");
+        Z z = ((u) this.f28971b.getValue()).f1439c.f1432l;
+        G g10 = new G(true, true);
         z.getClass();
-        z.m(null, tVar);
+        z.m(null, g10);
         return true;
     }
 
@@ -114,23 +117,23 @@ public final class ControlledForegroundService extends Service {
     @Override // android.app.Service
     public final void onCreate() {
         super.onCreate();
-        Log.i("[" + p257rb.a.f44651b + "][ControlledForegroundService]", "controlled foreground service created");
-        ((NotificationManager) this.f29756a.getValue()).createNotificationChannel(new NotificationChannel("controlled_service_channel", getString(R.string.room_controlled_channel_name), 2));
+        Log.i("[" + p284tb.a.f46656b + "][ControlledForegroundService]", "controlled foreground service created");
+        ((NotificationManager) this.f28970a.getValue()).createNotificationChannel(new NotificationChannel("controlled_service_channel", getString(R.string.room_controlled_channel_name), 2));
     }
 
     @Override // android.app.Service
     public final void onDestroy() {
-        Log.i("[" + p257rb.a.f44651b + "][ControlledForegroundService]", "controlled foreground service destroyed");
-        p118i1.c.I(false);
-        ((NotificationManager) this.f29756a.getValue()).cancel(INotificationPermissionCallback.CODE_NOT_TOP);
+        Log.i("[" + p284tb.a.f46656b + "][ControlledForegroundService]", "controlled foreground service destroyed");
+        l.x(false);
+        ((NotificationManager) this.f28970a.getValue()).cancel(INotificationPermissionCallback.CODE_NOT_TOP);
         super.onDestroy();
     }
 
     @Override // android.app.Service
-    public final int onStartCommand(Intent intent, int i10, int i11) {
-        PushAutoTrackHelper.onServiceStartCommand(this, intent, i10, i11);
+    public final int onStartCommand(Intent intent, int i7, int i10) {
+        PushAutoTrackHelper.onServiceStartCommand(this, intent, i7, i10);
         if (!k.a(intent != null ? intent.getAction() : null, "action_start_projection")) {
-            NotificationManager notificationManager = (NotificationManager) this.f29756a.getValue();
+            NotificationManager notificationManager = (NotificationManager) this.f28970a.getValue();
             Notification notificationA = a();
             notificationManager.notify(INotificationPermissionCallback.CODE_NOT_TOP, notificationA);
             PushAutoTrackHelper.onNotify(notificationManager, INotificationPermissionCallback.CODE_NOT_TOP, notificationA);
@@ -139,22 +142,22 @@ public final class ControlledForegroundService extends Service {
         int intExtra = intent.getIntExtra("extra_result_code", -1);
         Intent intent2 = (Intent) intent.getParcelableExtra("extra_result_data");
         if (intent2 == null) {
-            Log.w("[" + p257rb.a.f44651b + "][ControlledForegroundService]", "startProjection called with null data");
+            Log.w("[" + p284tb.a.f46656b + "][ControlledForegroundService]", "startProjection called with null data");
             stopSelf();
             return 2;
         }
         try {
-            p134j2.i.f(this, INotificationPermissionCallback.CODE_NOT_TOP, a(), Build.VERSION.SDK_INT >= 29 ? 32 : 0);
+            i.f(this, INotificationPermissionCallback.CODE_NOT_TOP, a(), Build.VERSION.SDK_INT >= 29 ? 32 : 0);
             if (b(intExtra, intent2)) {
                 return 2;
             }
             stopSelf();
             return 2;
         } catch (Exception e5) {
-            p118i1.c.I(false);
+            l.x(false);
             stopSelf();
-            p pVar = p010aa.b.f17322a;
-            p257rb.a.c("ControlledForegroundService", "start projection failed", e5);
+            q qVar = p042ca.c.f21783a;
+            p284tb.a.c("ControlledForegroundService", "start projection failed", e5);
             return 2;
         }
     }

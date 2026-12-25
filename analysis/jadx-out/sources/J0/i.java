@@ -1,161 +1,165 @@
 package J0;
 
-import java.util.Arrays;
-import java.util.Collection;
-import java.util.Iterator;
-import java.util.ListIterator;
-import p370ze.k;
+import java.util.ConcurrentModificationException;
+import java.util.NoSuchElementException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class i extends c {
+public final class i extends a {
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final i f7820b = new i(new Object[0]);
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final g f8112d;
 
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Object[] f7821a;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public int f8113e;
 
-    public i(Object[] objArr) {
-        this.f7821a = objArr;
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public k f8114f;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public int f8115g;
+
+    public i(g gVar, int i7) {
+        super(i7, gVar.f8109h, 0);
+        this.f8112d = gVar;
+        this.f8113e = gVar.k();
+        this.f8115g = -1;
+        b();
     }
 
-    @Override // p370ze.AbstractC2702a
-    public final int a() {
-        return this.f7821a.length;
-    }
-
-    @Override // J0.c
-    public final c b(int i10, Object obj) {
-        Object[] objArr = this.f7821a;
-        p114he.c.l(i10, objArr.length);
-        if (i10 == objArr.length) {
-            return f(obj);
+    public final void a() {
+        if (this.f8113e != this.f8112d.k()) {
+            throw new ConcurrentModificationException();
         }
-        if (objArr.length < 32) {
-            Object[] objArr2 = new Object[objArr.length + 1];
-            k.S(objArr, objArr2, 0, i10, 6);
-            k.P(objArr, objArr2, i10 + 1, i10, objArr.length);
-            objArr2[i10] = obj;
-            return new i(objArr2);
+    }
+
+    @Override // J0.a, java.util.ListIterator
+    public final void add(Object obj) {
+        a();
+        int i7 = this.f8091b;
+        g gVar = this.f8112d;
+        gVar.add(i7, obj);
+        this.f8091b++;
+        this.f8092c = gVar.a();
+        this.f8113e = gVar.k();
+        this.f8115g = -1;
+        b();
+    }
+
+    /* JADX WARN: Type inference failed for: r6v2 */
+    /* JADX WARN: Type inference failed for: r6v3, types: [boolean, int] */
+    /* JADX WARN: Type inference failed for: r6v4 */
+    public final void b() {
+        g gVar = this.f8112d;
+        Object[] objArr = gVar.f8107f;
+        if (objArr == null) {
+            this.f8114f = null;
+            return;
         }
-        Object[] objArrCopyOf = Arrays.copyOf(objArr, objArr.length);
-        Oe.k.d(objArrCopyOf, "copyOf(...)");
-        k.P(objArr, objArrCopyOf, i10 + 1, i10, objArr.length - 1);
-        objArrCopyOf[i10] = obj;
-        Object[] objArr3 = new Object[32];
-        objArr3[0] = objArr[31];
-        return new e(objArrCopyOf, objArr3, objArr.length + 1, 0);
-    }
-
-    @Override // J0.c
-    public final c f(Object obj) {
-        Object[] objArr = this.f7821a;
-        if (objArr.length >= 32) {
-            Object[] objArr2 = new Object[32];
-            objArr2[0] = obj;
-            return new e(objArr, objArr2, objArr.length + 1, 0);
+        int i7 = (gVar.f8109h - 1) & (-32);
+        int i10 = this.f8091b;
+        if (i10 > i7) {
+            i10 = i7;
         }
-        Object[] objArrCopyOf = Arrays.copyOf(objArr, objArr.length + 1);
-        Oe.k.d(objArrCopyOf, "copyOf(...)");
-        objArrCopyOf[objArr.length] = obj;
-        return new i(objArrCopyOf);
-    }
-
-    @Override // java.util.List
-    public final Object get(int i10) {
-        p114he.c.j(i10, a());
-        return this.f7821a[i10];
-    }
-
-    @Override // J0.c
-    public final c h(Collection collection) {
-        Object[] objArr = this.f7821a;
-        if (collection.size() + objArr.length > 32) {
-            f fVarL = l();
-            fVarL.addAll(collection);
-            return fVarL.f();
+        int i11 = (gVar.f8105d / 5) + 1;
+        k kVar = this.f8114f;
+        if (kVar == null) {
+            this.f8114f = new k(objArr, i10, i7, i11);
+            return;
         }
-        Object[] objArrCopyOf = Arrays.copyOf(objArr, collection.size() + objArr.length);
-        Oe.k.d(objArrCopyOf, "copyOf(...)");
-        int length = objArr.length;
-        Iterator it = collection.iterator();
-        while (it.hasNext()) {
-            objArrCopyOf[length] = it.next();
-            length++;
+        kVar.f8091b = i10;
+        kVar.f8092c = i7;
+        kVar.f8118d = i11;
+        if (kVar.f8119e.length < i11) {
+            kVar.f8119e = new Object[i11];
         }
-        return new i(objArrCopyOf);
+        kVar.f8119e[0] = objArr;
+        ?? r10 = i10 == i7 ? 1 : 0;
+        kVar.f8120f = r10;
+        kVar.b(i10 - r10, 1);
     }
 
-    @Override // p370ze.d, java.util.List
-    public final int indexOf(Object obj) {
-        return k.c0(obj, this.f7821a);
-    }
-
-    @Override // J0.c
-    public final f l() {
-        return new f(this, null, this.f7821a, 0);
-    }
-
-    @Override // p370ze.d, java.util.List
-    public final int lastIndexOf(Object obj) {
-        return k.g0(obj, this.f7821a);
-    }
-
-    @Override // p370ze.d, java.util.List
-    public final ListIterator listIterator(int i10) {
-        Object[] objArr = this.f7821a;
-        p114he.c.l(i10, objArr.length);
-        return new d(i10, objArr.length, objArr);
-    }
-
-    @Override // J0.c
-    public final c m(b bVar) {
-        Object[] objArr = this.f7821a;
-        int length = objArr.length;
-        int length2 = objArr.length;
-        Object[] objArrCopyOf = objArr;
-        boolean z = false;
-        for (int i10 = 0; i10 < length2; i10++) {
-            Object obj = objArr[i10];
-            if (((Boolean) bVar.e(obj)).booleanValue()) {
-                if (!z) {
-                    objArrCopyOf = Arrays.copyOf(objArr, objArr.length);
-                    Oe.k.d(objArrCopyOf, "copyOf(...)");
-                    z = true;
-                    length = i10;
-                }
-            } else if (z) {
-                objArrCopyOf[length] = obj;
-                length++;
-            }
+    @Override // java.util.ListIterator, java.util.Iterator
+    public final Object next() {
+        a();
+        if (!hasNext()) {
+            throw new NoSuchElementException();
         }
-        if (length == objArr.length) {
-            return this;
+        int i7 = this.f8091b;
+        this.f8115g = i7;
+        k kVar = this.f8114f;
+        g gVar = this.f8112d;
+        if (kVar == null) {
+            Object[] objArr = gVar.f8108g;
+            this.f8091b = i7 + 1;
+            return objArr[i7];
         }
-        return length == 0 ? f7820b : new i(k.U(0, length, objArrCopyOf));
+        if (kVar.hasNext()) {
+            this.f8091b++;
+            return kVar.next();
+        }
+        Object[] objArr2 = gVar.f8108g;
+        int i10 = this.f8091b;
+        this.f8091b = i10 + 1;
+        return objArr2[i10 - kVar.f8092c];
     }
 
-    @Override // J0.c
-    public final c n(int i10) {
-        Object[] objArr = this.f7821a;
-        p114he.c.j(i10, objArr.length);
-        if (objArr.length == 1) {
-            return f7820b;
+    @Override // java.util.ListIterator
+    public final Object previous() {
+        a();
+        if (!hasPrevious()) {
+            throw new NoSuchElementException();
         }
-        Object[] objArrCopyOf = Arrays.copyOf(objArr, objArr.length - 1);
-        Oe.k.d(objArrCopyOf, "copyOf(...)");
-        k.P(objArr, objArrCopyOf, i10, i10 + 1, objArr.length);
-        return new i(objArrCopyOf);
+        int i7 = this.f8091b;
+        this.f8115g = i7 - 1;
+        k kVar = this.f8114f;
+        g gVar = this.f8112d;
+        if (kVar == null) {
+            Object[] objArr = gVar.f8108g;
+            int i10 = i7 - 1;
+            this.f8091b = i10;
+            return objArr[i10];
+        }
+        int i11 = kVar.f8092c;
+        if (i7 <= i11) {
+            this.f8091b = i7 - 1;
+            return kVar.previous();
+        }
+        Object[] objArr2 = gVar.f8108g;
+        int i12 = i7 - 1;
+        this.f8091b = i12;
+        return objArr2[i12 - i11];
     }
 
-    @Override // J0.c
-    public final c o(int i10, Object obj) {
-        Object[] objArr = this.f7821a;
-        p114he.c.j(i10, objArr.length);
-        Object[] objArrCopyOf = Arrays.copyOf(objArr, objArr.length);
-        Oe.k.d(objArrCopyOf, "copyOf(...)");
-        objArrCopyOf[i10] = obj;
-        return new i(objArrCopyOf);
+    @Override // J0.a, java.util.ListIterator, java.util.Iterator
+    public final void remove() {
+        a();
+        int i7 = this.f8115g;
+        if (i7 == -1) {
+            throw new IllegalStateException();
+        }
+        g gVar = this.f8112d;
+        gVar.b(i7);
+        int i10 = this.f8115g;
+        if (i10 < this.f8091b) {
+            this.f8091b = i10;
+        }
+        this.f8092c = gVar.a();
+        this.f8113e = gVar.k();
+        this.f8115g = -1;
+        b();
+    }
+
+    @Override // J0.a, java.util.ListIterator
+    public final void set(Object obj) {
+        a();
+        int i7 = this.f8115g;
+        if (i7 == -1) {
+            throw new IllegalStateException();
+        }
+        g gVar = this.f8112d;
+        gVar.set(i7, obj);
+        this.f8113e = gVar.k();
+        b();
     }
 }

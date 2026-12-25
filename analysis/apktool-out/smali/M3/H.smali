@@ -1,296 +1,2375 @@
 .class public final LM3/H;
-.super LOe/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements LNe/d;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic b:Landroidx/work/Worker;
+.field public final a:LU3/o;
 
-.field public final synthetic c:Z
+.field public final b:Landroid/content/Context;
 
-.field public final synthetic d:Ljava/lang/String;
+.field public final c:Ljava/lang/String;
 
-.field public final synthetic e:LM3/I;
+.field public final d:LW3/a;
+
+.field public final e:LL3/a;
+
+.field public final f:LL3/h;
+
+.field public final g:LM3/e;
+
+.field public final h:Landroidx/work/impl/WorkDatabase;
+
+.field public final i:LU3/p;
+
+.field public final j:LU3/c;
+
+.field public final k:Ljava/util/ArrayList;
+
+.field public final l:Ljava/lang/String;
+
+.field public final m:Lgf/j0;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/work/Worker;ZLjava/lang/String;LM3/I;)V
-    .locals 0
+.method public constructor <init>(Ln8/f;)V
+    .locals 7
 
     .line 1
-    iput-object p1, p0, LM3/H;->b:Landroidx/work/Worker;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-boolean p2, p0, LM3/H;->c:Z
-
     .line 4
+    iget-object v0, p1, Ln8/f;->e:Ljava/lang/Object;
+
     .line 5
-    iput-object p3, p0, LM3/H;->d:Ljava/lang/String;
-
     .line 6
+    check-cast v0, LU3/o;
+
     .line 7
-    iput-object p4, p0, LM3/H;->e:LM3/I;
-
     .line 8
-    .line 9
-    const/4 p1, 0x1
+    iput-object v0, p0, LM3/H;->a:LU3/o;
 
+    .line 9
     .line 10
-    invoke-direct {p0, p1}, LOe/l;-><init>(I)V
+    iget-object v1, p1, Ln8/f;->g:Ljava/lang/Object;
 
     .line 11
     .line 12
+    check-cast v1, Landroid/content/Context;
+
     .line 13
-    return-void
-.end method
-
-
-# virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
-
-    .line 1
-    check-cast p1, Ljava/lang/Throwable;
-
-    .line 2
-    .line 3
-    instance-of v0, p1, LM3/x;
-
-    .line 4
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    check-cast p1, LM3/x;
-
-    .line 8
-    .line 9
-    iget p1, p1, LM3/x;->a:I
-
-    .line 10
-    .line 11
-    iget-object v0, p0, LM3/H;->b:Landroidx/work/Worker;
-
-    .line 12
-    .line 13
-    iget-object v0, v0, Landroidx/work/Worker;->c:Ljava/util/concurrent/atomic/AtomicInteger;
-
     .line 14
+    iput-object v1, p0, LM3/H;->b:Landroid/content/Context;
+
     .line 15
-    const/16 v1, -0x100
-
     .line 16
-    .line 17
-    invoke-virtual {v0, v1, p1}, Ljava/util/concurrent/atomic/AtomicInteger;->compareAndSet(II)Z
+    iget-object v0, v0, LU3/o;->a:Ljava/lang/String;
 
+    .line 17
     .line 18
+    iput-object v0, p0, LM3/H;->c:Ljava/lang/String;
+
     .line 19
     .line 20
-    :cond_0
-    iget-boolean p1, p0, LM3/H;->c:Z
+    iget-object v1, p1, Ln8/f;->b:Ljava/lang/Object;
 
     .line 21
     .line 22
-    if-eqz p1, :cond_3
+    check-cast v1, LW3/a;
 
     .line 23
     .line 24
-    iget-object p1, p0, LM3/H;->d:Ljava/lang/String;
+    iput-object v1, p0, LM3/H;->d:LW3/a;
 
     .line 25
     .line 26
-    if-eqz p1, :cond_3
+    iget-object v1, p1, Ln8/f;->a:Ljava/lang/Object;
 
     .line 27
     .line 28
-    iget-object v0, p0, LM3/H;->e:LM3/I;
+    check-cast v1, LL3/a;
 
     .line 29
     .line 30
-    iget-object v1, v0, LM3/I;->e:LL3/a;
+    iput-object v1, p0, LM3/H;->e:LL3/a;
 
     .line 31
     .line 32
-    iget-object v1, v1, LL3/a;->m:LL3/h;
+    iget-object v1, v1, LL3/a;->d:LL3/h;
 
     .line 33
     .line 34
-    iget-object v0, v0, LM3/I;->a:LU3/o;
+    iput-object v1, p0, LM3/H;->f:LL3/h;
 
     .line 35
     .line 36
-    invoke-virtual {v0}, LU3/o;->hashCode()I
+    iget-object v1, p1, Ln8/f;->c:Ljava/lang/Object;
 
     .line 37
     .line 38
-    .line 39
-    move-result v0
+    check-cast v1, LM3/e;
 
+    .line 39
     .line 40
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-object v1, p0, LM3/H;->g:LM3/e;
 
     .line 41
     .line 42
+    iget-object v1, p1, Ln8/f;->d:Ljava/lang/Object;
+
     .line 43
-    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
-
     .line 44
+    check-cast v1, Landroidx/work/impl/WorkDatabase;
+
     .line 45
-    const/16 v2, 0x1d
-
     .line 46
+    iput-object v1, p0, LM3/H;->h:Landroidx/work/impl/WorkDatabase;
+
     .line 47
-    if-lt v1, v2, :cond_1
-
     .line 48
-    .line 49
-    invoke-static {p1}, Lt5/a;->O(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1}, Landroidx/work/impl/WorkDatabase;->u()LU3/p;
 
+    .line 49
     .line 50
     .line 51
+    move-result-object v2
+
     .line 52
-    move-result-object p1
+    iput-object v2, p0, LM3/H;->i:LU3/p;
 
     .line 53
-    invoke-static {v0, p1}, Ls3/a;->b(ILjava/lang/String;)V
-
     .line 54
+    invoke-virtual {v1}, Landroidx/work/impl/WorkDatabase;->f()LU3/c;
+
     .line 55
     .line 56
-    goto :goto_2
-
     .line 57
-    :cond_1
-    invoke-static {p1}, Lt5/a;->O(Ljava/lang/String;)Ljava/lang/String;
+    move-result-object v1
 
     .line 58
+    iput-object v1, p0, LM3/H;->j:LU3/c;
+
     .line 59
     .line 60
-    move-result-object p1
+    iget-object p1, p1, Ln8/f;->f:Ljava/lang/Object;
 
     .line 61
-    const-string v1, "asyncTraceEnd"
-
     .line 62
+    move-object v1, p1
+
     .line 63
-    :try_start_0
-    sget-object v2, Lt5/a;->h:Ljava/lang/reflect/Method;
+    check-cast v1, Ljava/util/ArrayList;
 
     .line 64
     .line 65
-    if-nez v2, :cond_2
+    iput-object v1, p0, LM3/H;->k:Ljava/util/ArrayList;
 
     .line 66
     .line 67
-    const-class v2, Landroid/os/Trace;
+    const-string p1, "Work [ id="
 
     .line 68
     .line 69
-    sget-object v3, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
+    const-string v2, ", tags={ "
 
     .line 70
     .line 71
-    const-class v4, Ljava/lang/String;
+    invoke-static {p1, v0, v2}, Lcom/meizu/cloud/pushsdk/handler/e;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 72
     .line 73
-    sget-object v5, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
-
     .line 74
+    move-result-object p1
+
     .line 75
-    filled-new-array {v3, v4, v5}, [Ljava/lang/Class;
+    const/4 v5, 0x0
 
     .line 76
+    const/16 v6, 0x3e
+
     .line 77
     .line 78
-    move-result-object v3
+    const-string v2, ","
 
     .line 79
-    invoke-virtual {v2, v1, v3}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
     .line 80
+    const/4 v3, 0x0
+
     .line 81
+    const/4 v4, 0x0
+
     .line 82
-    move-result-object v2
+    invoke-static/range {v1 .. v6}, LBe/m;->D0(Ljava/lang/Iterable;Ljava/lang/CharSequence;Ljava/lang/String;Ljava/lang/String;LPe/d;I)Ljava/lang/String;
 
     .line 83
-    sput-object v2, Lt5/a;->h:Ljava/lang/reflect/Method;
-
     .line 84
     .line 85
-    goto :goto_0
+    move-result-object v0
 
     .line 86
-    :catch_0
-    move-exception p1
+    const-string v1, " } ]"
 
     .line 87
-    goto :goto_1
-
     .line 88
-    :cond_2
-    :goto_0
-    sget-object v2, Lt5/a;->h:Ljava/lang/reflect/Method;
+    invoke-static {p1, v0, v1}, LA0/b;->o(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 89
     .line 90
-    sget-wide v3, Lt5/a;->e:J
-
     .line 91
+    move-result-object p1
+
     .line 92
-    invoke-static {v3, v4}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    iput-object p1, p0, LM3/H;->l:Ljava/lang/String;
 
     .line 93
     .line 94
+    invoke-static {}, Lgf/D;->d()Lgf/j0;
+
     .line 95
-    move-result-object v3
-
     .line 96
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 97
-    .line 98
-    .line 99
-    move-result-object v0
-
-    .line 100
-    filled-new-array {v3, p1, v0}, [Ljava/lang/Object;
-
-    .line 101
-    .line 102
-    .line 103
     move-result-object p1
 
-    .line 104
-    const/4 v0, 0x0
+    .line 98
+    iput-object p1, p0, LM3/H;->m:Lgf/j0;
 
-    .line 105
-    invoke-virtual {v2, v0, p1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    .line 99
+    .line 100
+    return-void
+.end method
+
+.method public static final a(LM3/H;LGe/c;)Ljava/lang/Object;
+    .locals 21
+
+    .line 1
+    move-object/from16 v1, p0
+
+    .line 2
+    .line 3
+    move-object/from16 v0, p1
+
+    .line 4
+    .line 5
+    iget-object v2, v1, LM3/H;->c:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    iget-object v3, v1, LM3/H;->d:LW3/a;
+
+    .line 8
+    .line 9
+    iget-object v4, v1, LM3/H;->h:Landroidx/work/impl/WorkDatabase;
+
+    .line 10
+    .line 11
+    iget-object v5, v1, LM3/H;->e:LL3/a;
+
+    .line 12
+    .line 13
+    iget-object v6, v5, LL3/a;->m:LL3/h;
+
+    .line 14
+    .line 15
+    iget-object v7, v1, LM3/H;->a:LU3/o;
+
+    .line 16
+    .line 17
+    instance-of v8, v0, LM3/F;
+
+    .line 18
+    .line 19
+    if-eqz v8, :cond_0
+
+    .line 20
+    .line 21
+    move-object v8, v0
+
+    .line 22
+    check-cast v8, LM3/F;
+
+    .line 23
+    .line 24
+    iget v9, v8, LM3/F;->d:I
+
+    .line 25
+    .line 26
+    const/high16 v10, -0x80000000
+
+    .line 27
+    .line 28
+    and-int v11, v9, v10
+
+    .line 29
+    .line 30
+    if-eqz v11, :cond_0
+
+    .line 31
+    .line 32
+    sub-int/2addr v9, v10
+
+    .line 33
+    iput v9, v8, LM3/F;->d:I
+
+    .line 34
+    .line 35
+    goto :goto_0
+
+    .line 36
+    :cond_0
+    new-instance v8, LM3/F;
+
+    .line 37
+    .line 38
+    invoke-direct {v8, v1, v0}, LM3/F;-><init>(LM3/H;LGe/c;)V
+
+    .line 39
+    .line 40
+    .line 41
+    :goto_0
+    iget-object v0, v8, LM3/F;->b:Ljava/lang/Object;
+
+    .line 42
+    .line 43
+    sget-object v9, LFe/a;->a:LFe/a;
+
+    .line 44
+    .line 45
+    iget v10, v8, LM3/F;->d:I
+
+    .line 46
+    .line 47
+    const/4 v11, 0x1
+
+    .line 48
+    if-eqz v10, :cond_2
+
+    .line 49
+    .line 50
+    if-ne v10, v11, :cond_1
+
+    .line 51
+    .line 52
+    iget-object v1, v8, LM3/F;->a:LM3/H;
+
+    .line 53
+    .line 54
+    :try_start_0
+    invoke-static {v0}, LY4/b;->P(Ljava/lang/Object;)V
     :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 55
+    .line 56
+    .line 57
+    goto/16 :goto_b
+
+    .line 58
+    .line 59
+    :catchall_0
+    move-exception v0
+
+    .line 60
+    goto/16 :goto_c
+
+    .line 61
+    .line 62
+    :catch_0
+    move-exception v0
+
+    .line 63
+    goto/16 :goto_d
+
+    .line 64
+    .line 65
+    :cond_1
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 66
+    .line 67
+    const-string v1, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 68
+    .line 69
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 70
+    .line 71
+    .line 72
+    throw v0
+
+    .line 73
+    :cond_2
+    invoke-static {v0}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 74
+    .line 75
+    .line 76
+    iget-object v10, v5, LL3/a;->e:LL3/h;
+
+    .line 77
+    .line 78
+    invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 79
+    .line 80
+    .line 81
+    invoke-static {}, LY4/b;->D()Z
+
+    .line 82
+    .line 83
+    .line 84
+    move-result v6
+
+    .line 85
+    iget-object v12, v7, LU3/o;->x:Ljava/lang/String;
+
+    .line 86
+    .line 87
+    iget-object v13, v7, LU3/o;->c:Ljava/lang/String;
+
+    .line 88
+    .line 89
+    iget-object v14, v7, LU3/o;->d:Ljava/lang/String;
+
+    .line 90
+    .line 91
+    iget-object v15, v7, LU3/o;->e:LL3/f;
+
+    .line 92
+    .line 93
+    if-eqz v6, :cond_5
+
+    .line 94
+    .line 95
+    if-eqz v12, :cond_5
+
+    .line 96
+    .line 97
+    invoke-virtual {v7}, LU3/o;->hashCode()I
+
+    .line 98
+    .line 99
+    .line 100
+    move-result v0
+
+    .line 101
+    sget v11, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 102
+    .line 103
+    move-object/from16 v16, v7
+
+    .line 104
+    .line 105
+    const/16 v7, 0x1d
 
     .line 106
     .line 107
-    .line 108
-    goto :goto_2
+    if-lt v11, v7, :cond_3
 
+    .line 108
     .line 109
-    :goto_1
-    invoke-static {v1, p1}, Lt5/a;->B(Ljava/lang/String;Ljava/lang/Exception;)V
+    invoke-static {v12}, LY4/b;->S(Ljava/lang/String;)Ljava/lang/String;
 
     .line 110
     .line 111
     .line 112
-    :cond_3
-    :goto_2
-    sget-object p1, Lye/A;->a:Lye/A;
+    move-result-object v7
 
     .line 113
+    invoke-static {v0, v7}, Ls3/a;->a(ILjava/lang/String;)V
+
     .line 114
-    return-object p1
+    .line 115
+    .line 116
+    goto :goto_3
+
+    .line 117
+    :cond_3
+    invoke-static {v12}, LY4/b;->S(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 118
+    .line 119
+    .line 120
+    move-result-object v7
+
+    .line 121
+    const-string v11, "asyncTraceBegin"
+
+    .line 122
+    .line 123
+    :try_start_1
+    sget-object v17, LY4/b;->e:Ljava/lang/reflect/Method;
+
+    .line 124
+    .line 125
+    if-nez v17, :cond_4
+
+    .line 126
+    .line 127
+    move/from16 v17, v0
+
+    .line 128
+    .line 129
+    const-class v0, Landroid/os/Trace;
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_4
+
+    .line 130
+    .line 131
+    move-object/from16 v18, v15
+
+    .line 132
+    .line 133
+    :try_start_2
+    sget-object v15, Ljava/lang/Long;->TYPE:Ljava/lang/Class;
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_3
+
+    .line 134
+    .line 135
+    move-object/from16 v19, v9
+
+    .line 136
+    .line 137
+    :try_start_3
+    const-class v9, Ljava/lang/String;
+    :try_end_3
+    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_2
+
+    .line 138
+    .line 139
+    move-object/from16 v20, v8
+
+    .line 140
+    .line 141
+    :try_start_4
+    sget-object v8, Ljava/lang/Integer;->TYPE:Ljava/lang/Class;
+
+    .line 142
+    .line 143
+    filled-new-array {v15, v9, v8}, [Ljava/lang/Class;
+
+    .line 144
+    .line 145
+    .line 146
+    move-result-object v8
+
+    .line 147
+    invoke-virtual {v0, v11, v8}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 148
+    .line 149
+    .line 150
+    move-result-object v0
+
+    .line 151
+    sput-object v0, LY4/b;->e:Ljava/lang/reflect/Method;
+
+    .line 152
+    .line 153
+    goto :goto_1
+
+    .line 154
+    :catch_1
+    move-exception v0
+
+    .line 155
+    goto :goto_2
+
+    .line 156
+    :catch_2
+    move-exception v0
+
+    .line 157
+    move-object/from16 v20, v8
+
+    .line 158
+    .line 159
+    goto :goto_2
+
+    .line 160
+    :catch_3
+    move-exception v0
+
+    .line 161
+    move-object/from16 v20, v8
+
+    .line 162
+    .line 163
+    move-object/from16 v19, v9
+
+    .line 164
+    .line 165
+    goto :goto_2
+
+    .line 166
+    :catch_4
+    move-exception v0
+
+    .line 167
+    move-object/from16 v20, v8
+
+    .line 168
+    .line 169
+    move-object/from16 v19, v9
+
+    .line 170
+    .line 171
+    move-object/from16 v18, v15
+
+    .line 172
+    .line 173
+    goto :goto_2
+
+    .line 174
+    :cond_4
+    move/from16 v17, v0
+
+    .line 175
+    .line 176
+    move-object/from16 v20, v8
+
+    .line 177
+    .line 178
+    move-object/from16 v19, v9
+
+    .line 179
+    .line 180
+    move-object/from16 v18, v15
+
+    .line 181
+    .line 182
+    :goto_1
+    sget-object v0, LY4/b;->e:Ljava/lang/reflect/Method;
+
+    .line 183
+    .line 184
+    sget-wide v8, LY4/b;->c:J
+
+    .line 185
+    .line 186
+    invoke-static {v8, v9}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 187
+    .line 188
+    .line 189
+    move-result-object v8
+
+    .line 190
+    invoke-static/range {v17 .. v17}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 191
+    .line 192
+    .line 193
+    move-result-object v9
+
+    .line 194
+    filled-new-array {v8, v7, v9}, [Ljava/lang/Object;
+
+    .line 195
+    .line 196
+    .line 197
+    move-result-object v7
+
+    .line 198
+    const/4 v8, 0x0
+
+    .line 199
+    invoke-virtual {v0, v8, v7}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_4
+    .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_1
+
+    .line 200
+    .line 201
+    .line 202
+    goto :goto_4
+
+    .line 203
+    :goto_2
+    invoke-static {v11, v0}, LY4/b;->B(Ljava/lang/String;Ljava/lang/Exception;)V
+
+    .line 204
+    .line 205
+    .line 206
+    goto :goto_4
+
+    .line 207
+    :cond_5
+    move-object/from16 v16, v7
+
+    .line 208
+    .line 209
+    :goto_3
+    move-object/from16 v20, v8
+
+    .line 210
+    .line 211
+    move-object/from16 v19, v9
+
+    .line 212
+    .line 213
+    move-object/from16 v18, v15
+
+    .line 214
+    .line 215
+    :goto_4
+    new-instance v0, LM3/y;
+
+    .line 216
+    .line 217
+    const/4 v7, 0x0
+
+    .line 218
+    invoke-direct {v0, v1, v7}, LM3/y;-><init>(LM3/H;I)V
+
+    .line 219
+    .line 220
+    .line 221
+    invoke-virtual {v4, v0}, Landroidx/work/impl/WorkDatabase;->n(Ljava/util/concurrent/Callable;)Ljava/lang/Object;
+
+    .line 222
+    .line 223
+    .line 224
+    move-result-object v0
+
+    .line 225
+    check-cast v0, Ljava/lang/Boolean;
+
+    .line 226
+    .line 227
+    const-string v8, "shouldExit"
+
+    .line 228
+    .line 229
+    invoke-static {v0, v8}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 230
+    .line 231
+    .line 232
+    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 233
+    .line 234
+    .line 235
+    move-result v0
+
+    .line 236
+    if-eqz v0, :cond_6
+
+    .line 237
+    .line 238
+    new-instance v9, LM3/B;
+
+    .line 239
+    .line 240
+    invoke-direct {v9}, LM3/B;-><init>()V
+
+    .line 241
+    .line 242
+    .line 243
+    goto/16 :goto_e
+
+    .line 244
+    .line 245
+    :cond_6
+    invoke-virtual/range {v16 .. v16}, LU3/o;->d()Z
+
+    .line 246
+    .line 247
+    .line 248
+    move-result v0
+
+    .line 249
+    if-eqz v0, :cond_7
+
+    .line 250
+    .line 251
+    goto/16 :goto_a
+
+    .line 252
+    .line 253
+    :cond_7
+    iget-object v0, v5, LL3/a;->f:LL3/h;
+
+    .line 254
+    .line 255
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 256
+    .line 257
+    .line 258
+    const-string v0, "className"
+
+    .line 259
+    .line 260
+    invoke-static {v14, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 261
+    .line 262
+    .line 263
+    sget-object v0, LL3/k;->a:Ljava/lang/String;
+
+    .line 264
+    .line 265
+    :try_start_5
+    invoke-static {v14}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+
+    .line 266
+    .line 267
+    .line 268
+    move-result-object v0
+    :try_end_5
+    .catch Ljava/lang/Exception; {:try_start_5 .. :try_end_5} :catch_6
+
+    .line 269
+    const/4 v8, 0x0
+
+    .line 270
+    :try_start_6
+    invoke-virtual {v0, v8}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+
+    .line 271
+    .line 272
+    .line 273
+    move-result-object v0
+
+    .line 274
+    invoke-virtual {v0, v8}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 275
+    .line 276
+    .line 277
+    move-result-object v0
+
+    .line 278
+    const-string v9, "null cannot be cast to non-null type androidx.work.InputMerger"
+
+    .line 279
+    .line 280
+    invoke-static {v0, v9}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 281
+    .line 282
+    .line 283
+    check-cast v0, Landroidx/work/OverwritingInputMerger;
+    :try_end_6
+    .catch Ljava/lang/Exception; {:try_start_6 .. :try_end_6} :catch_5
+
+    .line 284
+    .line 285
+    goto :goto_6
+
+    .line 286
+    :catch_5
+    move-exception v0
+
+    .line 287
+    goto :goto_5
+
+    .line 288
+    :catch_6
+    move-exception v0
+
+    .line 289
+    const/4 v8, 0x0
+
+    .line 290
+    :goto_5
+    invoke-static {}, LL3/q;->d()LL3/q;
+
+    .line 291
+    .line 292
+    .line 293
+    move-result-object v9
+
+    .line 294
+    sget-object v11, LL3/k;->a:Ljava/lang/String;
+
+    .line 295
+    .line 296
+    const-string v15, "Trouble instantiating "
+
+    .line 297
+    .line 298
+    invoke-virtual {v15, v14}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 299
+    .line 300
+    .line 301
+    move-result-object v15
+
+    .line 302
+    invoke-virtual {v9, v11, v15, v0}, LL3/q;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 303
+    .line 304
+    .line 305
+    move-object v0, v8
+
+    .line 306
+    :goto_6
+    if-nez v0, :cond_8
+
+    .line 307
+    .line 308
+    sget-object v0, LM3/I;->a:Ljava/lang/String;
+
+    .line 309
+    .line 310
+    invoke-static {}, LL3/q;->d()LL3/q;
+
+    .line 311
+    .line 312
+    .line 313
+    move-result-object v1
+
+    .line 314
+    const-string v2, "Could not create Input Merger "
+
+    .line 315
+    .line 316
+    invoke-virtual {v2, v14}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 317
+    .line 318
+    .line 319
+    move-result-object v2
+
+    .line 320
+    invoke-virtual {v1, v0, v2}, LL3/q;->b(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 321
+    .line 322
+    .line 323
+    new-instance v9, LM3/z;
+
+    .line 324
+    .line 325
+    invoke-direct {v9}, LM3/z;-><init>()V
+
+    .line 326
+    .line 327
+    .line 328
+    goto/16 :goto_e
+
+    .line 329
+    .line 330
+    :cond_8
+    invoke-static/range {v18 .. v18}, Lje/c;->M(Ljava/lang/Object;)Ljava/util/List;
+
+    .line 331
+    .line 332
+    .line 333
+    move-result-object v0
+
+    .line 334
+    check-cast v0, Ljava/util/Collection;
+
+    .line 335
+    .line 336
+    iget-object v9, v1, LM3/H;->i:LU3/p;
+
+    .line 337
+    .line 338
+    iget-object v9, v9, LU3/p;->a:Landroidx/work/impl/WorkDatabase_Impl;
+
+    .line 339
+    .line 340
+    invoke-static {}, Lio/sentry/A1;->f()Lio/sentry/g0;
+
+    .line 341
+    .line 342
+    .line 343
+    move-result-object v11
+
+    .line 344
+    if-eqz v11, :cond_9
+
+    .line 345
+    .line 346
+    const-string v14, "db.sql.room"
+
+    .line 347
+    .line 348
+    const-string v15, "androidx.work.impl.model.WorkSpecDao"
+
+    .line 349
+    .line 350
+    invoke-interface {v11, v14, v15}, Lio/sentry/g0;->w(Ljava/lang/String;Ljava/lang/String;)Lio/sentry/g0;
+
+    .line 351
+    .line 352
+    .line 353
+    move-result-object v11
+
+    .line 354
+    goto :goto_7
+
+    .line 355
+    :cond_9
+    move-object v11, v8
+
+    .line 356
+    :goto_7
+    const-string v14, "SELECT output FROM workspec WHERE id IN\n             (SELECT prerequisite_id FROM dependency WHERE work_spec_id=?)"
+
+    .line 357
+    .line 358
+    const/4 v15, 0x1
+
+    .line 359
+    invoke-static {v15, v14}, Lg3/n;->c(ILjava/lang/String;)Lg3/n;
+
+    .line 360
+    .line 361
+    .line 362
+    move-result-object v14
+
+    .line 363
+    invoke-virtual {v14, v15, v2}, Lg3/n;->b(ILjava/lang/String;)V
+
+    .line 364
+    .line 365
+    .line 366
+    invoke-virtual {v9}, Landroidx/work/impl/WorkDatabase;->b()V
+
+    .line 367
+    .line 368
+    .line 369
+    invoke-virtual {v9, v14}, Landroidx/work/impl/WorkDatabase;->m(Ln3/f;)Landroid/database/Cursor;
+
+    .line 370
+    .line 371
+    .line 372
+    move-result-object v9
+
+    .line 373
+    :try_start_7
+    new-instance v15, Ljava/util/ArrayList;
+
+    .line 374
+    .line 375
+    invoke-interface {v9}, Landroid/database/Cursor;->getCount()I
+
+    .line 376
+    .line 377
+    .line 378
+    move-result v8
+
+    .line 379
+    invoke-direct {v15, v8}, Ljava/util/ArrayList;-><init>(I)V
+
+    .line 380
+    .line 381
+    .line 382
+    :goto_8
+    invoke-interface {v9}, Landroid/database/Cursor;->moveToNext()Z
+
+    .line 383
+    .line 384
+    .line 385
+    move-result v8
+
+    .line 386
+    if-eqz v8, :cond_a
+
+    .line 387
+    .line 388
+    invoke-interface {v9, v7}, Landroid/database/Cursor;->getBlob(I)[B
+
+    .line 389
+    .line 390
+    .line 391
+    move-result-object v8
+
+    .line 392
+    invoke-static {v8}, LL3/f;->a([B)LL3/f;
+
+    .line 393
+    .line 394
+    .line 395
+    move-result-object v8
+
+    .line 396
+    invoke-virtual {v15, v8}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_1
+
+    .line 397
+    .line 398
+    .line 399
+    goto :goto_8
+
+    .line 400
+    :catchall_1
+    move-exception v0
+
+    .line 401
+    goto/16 :goto_f
+
+    .line 402
+    .line 403
+    :cond_a
+    invoke-interface {v9}, Landroid/database/Cursor;->close()V
+
+    .line 404
+    .line 405
+    .line 406
+    if-eqz v11, :cond_b
+
+    .line 407
+    .line 408
+    invoke-interface {v11}, Lio/sentry/g0;->g()V
+
+    .line 409
+    .line 410
+    .line 411
+    :cond_b
+    invoke-virtual {v14}, Lg3/n;->j()V
+
+    .line 412
+    .line 413
+    .line 414
+    invoke-static {v15, v0}, LBe/m;->L0(Ljava/lang/Iterable;Ljava/util/Collection;)Ljava/util/ArrayList;
+
+    .line 415
+    .line 416
+    .line 417
+    move-result-object v0
+
+    .line 418
+    new-instance v7, LDf/A;
+
+    .line 419
+    .line 420
+    const/4 v15, 0x1
+
+    .line 421
+    invoke-direct {v7, v15}, LDf/A;-><init>(I)V
+
+    .line 422
+    .line 423
+    .line 424
+    new-instance v8, Ljava/util/LinkedHashMap;
+
+    .line 425
+    .line 426
+    invoke-direct {v8}, Ljava/util/LinkedHashMap;-><init>()V
+
+    .line 427
+    .line 428
+    .line 429
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    .line 430
+    .line 431
+    .line 432
+    move-result-object v0
+
+    .line 433
+    :goto_9
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 434
+    .line 435
+    .line 436
+    move-result v9
+
+    .line 437
+    if-eqz v9, :cond_c
+
+    .line 438
+    .line 439
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 440
+    .line 441
+    .line 442
+    move-result-object v9
+
+    .line 443
+    check-cast v9, LL3/f;
+
+    .line 444
+    .line 445
+    iget-object v9, v9, LL3/f;->a:Ljava/util/HashMap;
+
+    .line 446
+    .line 447
+    invoke-static {v9}, Ljava/util/Collections;->unmodifiableMap(Ljava/util/Map;)Ljava/util/Map;
+
+    .line 448
+    .line 449
+    .line 450
+    move-result-object v9
+
+    .line 451
+    const-string v11, "unmodifiableMap(values)"
+
+    .line 452
+    .line 453
+    invoke-static {v9, v11}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 454
+    .line 455
+    .line 456
+    invoke-interface {v8, v9}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
+
+    .line 457
+    .line 458
+    .line 459
+    goto :goto_9
+
+    .line 460
+    :cond_c
+    invoke-virtual {v7, v8}, LDf/A;->c(Ljava/util/HashMap;)V
+
+    .line 461
+    .line 462
+    .line 463
+    new-instance v0, LL3/f;
+
+    .line 464
+    .line 465
+    iget-object v7, v7, LDf/A;->a:Ljava/util/LinkedHashMap;
+
+    .line 466
+    .line 467
+    invoke-direct {v0, v7}, LL3/f;-><init>(Ljava/util/LinkedHashMap;)V
+
+    .line 468
+    .line 469
+    .line 470
+    invoke-static {v0}, Lag/a;->y(LL3/f;)[B
+
+    .line 471
+    .line 472
+    .line 473
+    :goto_a
+    new-instance v0, Landroidx/work/WorkerParameters;
+
+    .line 474
+    .line 475
+    invoke-static {v2}, Ljava/util/UUID;->fromString(Ljava/lang/String;)Ljava/util/UUID;
+
+    .line 476
+    .line 477
+    .line 478
+    move-result-object v2
+
+    .line 479
+    iget-object v7, v1, LM3/H;->k:Ljava/util/ArrayList;
+
+    .line 480
+    .line 481
+    iget-object v5, v5, LL3/a;->a:Ljava/util/concurrent/ExecutorService;
+
+    .line 482
+    .line 483
+    new-instance v8, LV3/n;
+
+    .line 484
+    .line 485
+    new-instance v8, LV3/m;
+
+    .line 486
+    .line 487
+    iget-object v9, v1, LM3/H;->g:LM3/e;
+
+    .line 488
+    .line 489
+    invoke-direct {v8, v4, v9, v3}, LV3/m;-><init>(Landroidx/work/impl/WorkDatabase;LM3/e;LW3/a;)V
+
+    .line 490
+    .line 491
+    .line 492
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 493
+    .line 494
+    .line 495
+    iput-object v2, v0, Landroidx/work/WorkerParameters;->a:Ljava/util/UUID;
+
+    .line 496
+    .line 497
+    new-instance v2, Ljava/util/HashSet;
+
+    .line 498
+    .line 499
+    invoke-direct {v2, v7}, Ljava/util/HashSet;-><init>(Ljava/util/Collection;)V
+
+    .line 500
+    .line 501
+    .line 502
+    iput-object v5, v0, Landroidx/work/WorkerParameters;->b:Ljava/util/concurrent/ExecutorService;
+
+    .line 503
+    .line 504
+    :try_start_8
+    iget-object v2, v1, LM3/H;->b:Landroid/content/Context;
+
+    .line 505
+    .line 506
+    invoke-virtual {v10, v2, v13, v0}, LL3/h;->a(Landroid/content/Context;Ljava/lang/String;Landroidx/work/WorkerParameters;)Landroidx/work/Worker;
+
+    .line 507
+    .line 508
+    .line 509
+    move-result-object v2
+    :try_end_8
+    .catchall {:try_start_8 .. :try_end_8} :catchall_2
+
+    .line 510
+    const/4 v15, 0x1
+
+    .line 511
+    iput-boolean v15, v2, Landroidx/work/Worker;->d:Z
+
+    .line 512
+    .line 513
+    invoke-interface/range {v20 .. v20}, LEe/e;->getContext()LEe/j;
+
+    .line 514
+    .line 515
+    .line 516
+    move-result-object v0
+
+    .line 517
+    sget-object v5, Lgf/y;->b:Lgf/y;
+
+    .line 518
+    .line 519
+    invoke-interface {v0, v5}, LEe/j;->i0(LEe/i;)LEe/h;
+
+    .line 520
+    .line 521
+    .line 522
+    move-result-object v0
+
+    .line 523
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 524
+    .line 525
+    .line 526
+    check-cast v0, Lgf/h0;
+
+    .line 527
+    .line 528
+    new-instance v5, LM3/G;
+
+    .line 529
+    .line 530
+    invoke-direct {v5, v2, v6, v12, v1}, LM3/G;-><init>(Landroidx/work/Worker;ZLjava/lang/String;LM3/H;)V
+
+    .line 531
+    .line 532
+    .line 533
+    invoke-interface {v0, v5}, Lgf/h0;->e0(LPe/d;)Lgf/Q;
+
+    .line 534
+    .line 535
+    .line 536
+    new-instance v5, LM3/y;
+
+    .line 537
+    .line 538
+    invoke-direct {v5, v1, v15}, LM3/y;-><init>(LM3/H;I)V
+
+    .line 539
+    .line 540
+    .line 541
+    invoke-virtual {v4, v5}, Landroidx/work/impl/WorkDatabase;->n(Ljava/util/concurrent/Callable;)Ljava/lang/Object;
+
+    .line 542
+    .line 543
+    .line 544
+    move-result-object v4
+
+    .line 545
+    const-string v5, "workDatabase.runInTransa\u2026e\n            }\n        )"
+
+    .line 546
+    .line 547
+    invoke-static {v4, v5}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 548
+    .line 549
+    .line 550
+    check-cast v4, Ljava/lang/Boolean;
+
+    .line 551
+    .line 552
+    invoke-virtual {v4}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 553
+    .line 554
+    .line 555
+    move-result v4
+
+    .line 556
+    if-nez v4, :cond_d
+
+    .line 557
+    .line 558
+    new-instance v9, LM3/B;
+
+    .line 559
+    .line 560
+    invoke-direct {v9}, LM3/B;-><init>()V
+
+    .line 561
+    .line 562
+    .line 563
+    goto/16 :goto_e
+
+    .line 564
+    .line 565
+    :cond_d
+    invoke-interface {v0}, Lgf/h0;->a0()Z
+
+    .line 566
+    .line 567
+    .line 568
+    move-result v0
+
+    .line 569
+    if-eqz v0, :cond_e
+
+    .line 570
+    .line 571
+    new-instance v9, LM3/B;
+
+    .line 572
+    .line 573
+    invoke-direct {v9}, LM3/B;-><init>()V
+
+    .line 574
+    .line 575
+    .line 576
+    goto/16 :goto_e
+
+    .line 577
+    .line 578
+    :cond_e
+    iget-object v0, v3, LW3/a;->d:LF/f;
+
+    .line 579
+    .line 580
+    const-string v3, "workTaskExecutor.getMainThreadExecutor()"
+
+    .line 581
+    .line 582
+    invoke-static {v0, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 583
+    .line 584
+    .line 585
+    invoke-static {v0}, Lgf/D;->t(Ljava/util/concurrent/Executor;)Lgf/x;
+
+    .line 586
+    .line 587
+    .line 588
+    move-result-object v6
+
+    .line 589
+    :try_start_9
+    new-instance v0, LAc/c;
+
+    .line 590
+    .line 591
+    const/16 v5, 0x17
+
+    .line 592
+    .line 593
+    move-object v3, v8
+
+    .line 594
+    const/4 v4, 0x0
+
+    .line 595
+    invoke-direct/range {v0 .. v5}, LAc/c;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;LEe/e;I)V
+
+    .line 596
+    .line 597
+    .line 598
+    move-object/from16 v8, v20
+
+    .line 599
+    .line 600
+    iput-object v1, v8, LM3/F;->a:LM3/H;
+
+    .line 601
+    .line 602
+    const/4 v15, 0x1
+
+    .line 603
+    iput v15, v8, LM3/F;->d:I
+
+    .line 604
+    .line 605
+    invoke-static {v6, v0, v8}, Lgf/D;->R(LEe/j;LPe/f;LEe/e;)Ljava/lang/Object;
+
+    .line 606
+    .line 607
+    .line 608
+    move-result-object v0
+
+    .line 609
+    move-object/from16 v2, v19
+
+    .line 610
+    .line 611
+    if-ne v0, v2, :cond_f
+
+    .line 612
+    .line 613
+    move-object v9, v2
+
+    .line 614
+    goto :goto_e
+
+    .line 615
+    :cond_f
+    :goto_b
+    check-cast v0, LL3/p;
+
+    .line 616
+    .line 617
+    new-instance v9, LM3/A;
+
+    .line 618
+    .line 619
+    const-string v2, "result"
+
+    .line 620
+    .line 621
+    invoke-static {v0, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 622
+    .line 623
+    .line 624
+    invoke-direct {v9, v0}, LM3/A;-><init>(LL3/p;)V
+    :try_end_9
+    .catch Ljava/util/concurrent/CancellationException; {:try_start_9 .. :try_end_9} :catch_0
+    .catchall {:try_start_9 .. :try_end_9} :catchall_0
+
+    .line 625
+    .line 626
+    .line 627
+    goto :goto_e
+
+    .line 628
+    :goto_c
+    sget-object v2, LM3/I;->a:Ljava/lang/String;
+
+    .line 629
+    .line 630
+    invoke-static {}, LL3/q;->d()LL3/q;
+
+    .line 631
+    .line 632
+    .line 633
+    move-result-object v3
+
+    .line 634
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 635
+    .line 636
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 637
+    .line 638
+    .line 639
+    iget-object v1, v1, LM3/H;->l:Ljava/lang/String;
+
+    .line 640
+    .line 641
+    const-string v5, " failed because it threw an exception/error"
+
+    .line 642
+    .line 643
+    invoke-static {v4, v1, v5}, LA0/b;->o(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 644
+    .line 645
+    .line 646
+    move-result-object v1
+
+    .line 647
+    invoke-virtual {v3, v2, v1, v0}, LL3/q;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 648
+    .line 649
+    .line 650
+    new-instance v9, LM3/z;
+
+    .line 651
+    .line 652
+    invoke-direct {v9}, LM3/z;-><init>()V
+
+    .line 653
+    .line 654
+    .line 655
+    goto :goto_e
+
+    .line 656
+    :goto_d
+    sget-object v2, LM3/I;->a:Ljava/lang/String;
+
+    .line 657
+    .line 658
+    invoke-static {}, LL3/q;->d()LL3/q;
+
+    .line 659
+    .line 660
+    .line 661
+    move-result-object v3
+
+    .line 662
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 663
+    .line 664
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 665
+    .line 666
+    .line 667
+    iget-object v1, v1, LM3/H;->l:Ljava/lang/String;
+
+    .line 668
+    .line 669
+    const-string v5, " was cancelled"
+
+    .line 670
+    .line 671
+    invoke-static {v4, v1, v5}, LA0/b;->o(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 672
+    .line 673
+    .line 674
+    move-result-object v1
+
+    .line 675
+    iget v3, v3, LL3/q;->a:I
+
+    .line 676
+    .line 677
+    const/4 v4, 0x4
+
+    .line 678
+    if-gt v3, v4, :cond_10
+
+    .line 679
+    .line 680
+    invoke-static {v2, v1, v0}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 681
+    .line 682
+    .line 683
+    :cond_10
+    throw v0
+
+    .line 684
+    :catchall_2
+    sget-object v0, LM3/I;->a:Ljava/lang/String;
+
+    .line 685
+    .line 686
+    invoke-static {}, LL3/q;->d()LL3/q;
+
+    .line 687
+    .line 688
+    .line 689
+    move-result-object v1
+
+    .line 690
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 691
+    .line 692
+    const-string v3, "Could not create Worker "
+
+    .line 693
+    .line 694
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 695
+    .line 696
+    .line 697
+    invoke-virtual {v2, v13}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 698
+    .line 699
+    .line 700
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 701
+    .line 702
+    .line 703
+    move-result-object v2
+
+    .line 704
+    invoke-virtual {v1, v0, v2}, LL3/q;->b(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 705
+    .line 706
+    .line 707
+    new-instance v9, LM3/z;
+
+    .line 708
+    .line 709
+    invoke-direct {v9}, LM3/z;-><init>()V
+
+    .line 710
+    .line 711
+    .line 712
+    :goto_e
+    return-object v9
+
+    .line 713
+    :goto_f
+    invoke-interface {v9}, Landroid/database/Cursor;->close()V
+
+    .line 714
+    .line 715
+    .line 716
+    if-eqz v11, :cond_11
+
+    .line 717
+    .line 718
+    invoke-interface {v11}, Lio/sentry/g0;->g()V
+
+    .line 719
+    .line 720
+    .line 721
+    :cond_11
+    invoke-virtual {v14}, Lg3/n;->j()V
+
+    .line 722
+    .line 723
+    .line 724
+    throw v0
+.end method
+
+
+# virtual methods
+.method public final b(I)V
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, LM3/H;->i:LU3/p;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    iget-object v2, p0, LM3/H;->c:Ljava/lang/String;
+
+    .line 5
+    .line 6
+    invoke-virtual {v0, v1, v2}, LU3/p;->n(ILjava/lang/String;)V
+
+    .line 7
+    .line 8
+    .line 9
+    iget-object v1, p0, LM3/H;->f:LL3/h;
+
+    .line 10
+    .line 11
+    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-wide v3
+
+    .line 18
+    invoke-virtual {v0, v3, v4, v2}, LU3/p;->l(JLjava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object v1, p0, LM3/H;->a:LU3/o;
+
+    .line 22
+    .line 23
+    iget v1, v1, LU3/o;->v:I
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1, v2}, LU3/p;->k(ILjava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    const-wide/16 v3, -0x1
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, v3, v4, v2}, LU3/p;->j(JLjava/lang/String;)V
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {v0, p1, v2}, LU3/p;->o(ILjava/lang/String;)V
+
+    .line 34
+    .line 35
+    .line 36
+    return-void
+.end method
+
+.method public final c()V
+    .locals 11
+
+    .line 1
+    iget-object v0, p0, LM3/H;->f:LL3/h;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-wide v0
+
+    .line 10
+    iget-object v2, p0, LM3/H;->i:LU3/p;
+
+    .line 11
+    .line 12
+    iget-object v3, p0, LM3/H;->c:Ljava/lang/String;
+
+    .line 13
+    .line 14
+    invoke-virtual {v2, v0, v1, v3}, LU3/p;->l(JLjava/lang/String;)V
+
+    .line 15
+    .line 16
+    .line 17
+    const/4 v0, 0x1
+
+    .line 18
+    invoke-virtual {v2, v0, v3}, LU3/p;->n(ILjava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object v1, v2, LU3/p;->k:LU3/h;
+
+    .line 22
+    .line 23
+    iget-object v4, v2, LU3/p;->a:Landroidx/work/impl/WorkDatabase_Impl;
+
+    .line 24
+    .line 25
+    invoke-static {}, Lio/sentry/A1;->f()Lio/sentry/g0;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v5
+
+    .line 29
+    const-string v6, "androidx.work.impl.model.WorkSpecDao"
+
+    .line 30
+    .line 31
+    const-string v7, "db.sql.room"
+
+    .line 32
+    .line 33
+    const/4 v8, 0x0
+
+    .line 34
+    if-eqz v5, :cond_0
+
+    .line 35
+    .line 36
+    invoke-interface {v5, v7, v6}, Lio/sentry/g0;->w(Ljava/lang/String;Ljava/lang/String;)Lio/sentry/g0;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object v5
+
+    .line 40
+    goto :goto_0
+
+    .line 41
+    :cond_0
+    move-object v5, v8
+
+    .line 42
+    :goto_0
+    invoke-virtual {v4}, Landroidx/work/impl/WorkDatabase;->b()V
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-virtual {v1}, LL3/z;->a()Ln3/g;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object v9
+
+    .line 49
+    invoke-interface {v9, v0, v3}, Ln3/e;->b(ILjava/lang/String;)V
+
+    .line 50
+    .line 51
+    .line 52
+    :try_start_0
+    invoke-virtual {v4}, Landroidx/work/impl/WorkDatabase;->c()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+
+    .line 53
+    .line 54
+    .line 55
+    :try_start_1
+    invoke-interface {v9}, Ln3/g;->t()I
+
+    .line 56
+    .line 57
+    .line 58
+    invoke-virtual {v4}, Landroidx/work/impl/WorkDatabase;->p()V
+
+    .line 59
+    .line 60
+    .line 61
+    if-eqz v5, :cond_1
+
+    .line 62
+    .line 63
+    sget-object v10, Lio/sentry/E2;->OK:Lio/sentry/E2;
+
+    .line 64
+    .line 65
+    invoke-interface {v5, v10}, Lio/sentry/g0;->a(Lio/sentry/E2;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 66
+    .line 67
+    .line 68
+    goto :goto_1
+
+    .line 69
+    :catchall_0
+    move-exception v0
+
+    .line 70
+    goto :goto_7
+
+    .line 71
+    :cond_1
+    :goto_1
+    :try_start_2
+    invoke-virtual {v4}, Landroidx/work/impl/WorkDatabase;->k()V
+
+    .line 72
+    .line 73
+    .line 74
+    if-eqz v5, :cond_2
+
+    .line 75
+    .line 76
+    invoke-interface {v5}, Lio/sentry/g0;->g()V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
+
+    .line 77
+    .line 78
+    .line 79
+    goto :goto_2
+
+    .line 80
+    :catchall_1
+    move-exception v0
+
+    .line 81
+    goto :goto_8
+
+    .line 82
+    :cond_2
+    :goto_2
+    invoke-virtual {v1, v9}, LL3/z;->n(Ln3/g;)V
+
+    .line 83
+    .line 84
+    .line 85
+    iget-object v1, p0, LM3/H;->a:LU3/o;
+
+    .line 86
+    .line 87
+    iget v1, v1, LU3/o;->v:I
+
+    .line 88
+    .line 89
+    invoke-virtual {v2, v1, v3}, LU3/p;->k(ILjava/lang/String;)V
+
+    .line 90
+    .line 91
+    .line 92
+    iget-object v1, v2, LU3/p;->g:LU3/h;
+
+    .line 93
+    .line 94
+    invoke-static {}, Lio/sentry/A1;->f()Lio/sentry/g0;
+
+    .line 95
+    .line 96
+    .line 97
+    move-result-object v5
+
+    .line 98
+    if-eqz v5, :cond_3
+
+    .line 99
+    .line 100
+    invoke-interface {v5, v7, v6}, Lio/sentry/g0;->w(Ljava/lang/String;Ljava/lang/String;)Lio/sentry/g0;
+
+    .line 101
+    .line 102
+    .line 103
+    move-result-object v8
+
+    .line 104
+    :cond_3
+    invoke-virtual {v4}, Landroidx/work/impl/WorkDatabase;->b()V
+
+    .line 105
+    .line 106
+    .line 107
+    invoke-virtual {v1}, LL3/z;->a()Ln3/g;
+
+    .line 108
+    .line 109
+    .line 110
+    move-result-object v5
+
+    .line 111
+    invoke-interface {v5, v0, v3}, Ln3/e;->b(ILjava/lang/String;)V
+
+    .line 112
+    .line 113
+    .line 114
+    :try_start_3
+    invoke-virtual {v4}, Landroidx/work/impl/WorkDatabase;->c()V
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_3
+
+    .line 115
+    .line 116
+    .line 117
+    :try_start_4
+    invoke-interface {v5}, Ln3/g;->t()I
+
+    .line 118
+    .line 119
+    .line 120
+    invoke-virtual {v4}, Landroidx/work/impl/WorkDatabase;->p()V
+
+    .line 121
+    .line 122
+    .line 123
+    if-eqz v8, :cond_4
+
+    .line 124
+    .line 125
+    sget-object v0, Lio/sentry/E2;->OK:Lio/sentry/E2;
+
+    .line 126
+    .line 127
+    invoke-interface {v8, v0}, Lio/sentry/g0;->a(Lio/sentry/E2;)V
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_2
+
+    .line 128
+    .line 129
+    .line 130
+    goto :goto_3
+
+    .line 131
+    :catchall_2
+    move-exception v0
+
+    .line 132
+    goto :goto_5
+
+    .line 133
+    :cond_4
+    :goto_3
+    :try_start_5
+    invoke-virtual {v4}, Landroidx/work/impl/WorkDatabase;->k()V
+
+    .line 134
+    .line 135
+    .line 136
+    if-eqz v8, :cond_5
+
+    .line 137
+    .line 138
+    invoke-interface {v8}, Lio/sentry/g0;->g()V
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_3
+
+    .line 139
+    .line 140
+    .line 141
+    goto :goto_4
+
+    .line 142
+    :catchall_3
+    move-exception v0
+
+    .line 143
+    goto :goto_6
+
+    .line 144
+    :cond_5
+    :goto_4
+    invoke-virtual {v1, v5}, LL3/z;->n(Ln3/g;)V
+
+    .line 145
+    .line 146
+    .line 147
+    const-wide/16 v0, -0x1
+
+    .line 148
+    .line 149
+    invoke-virtual {v2, v0, v1, v3}, LU3/p;->j(JLjava/lang/String;)V
+
+    .line 150
+    .line 151
+    .line 152
+    return-void
+
+    .line 153
+    :goto_5
+    :try_start_6
+    invoke-virtual {v4}, Landroidx/work/impl/WorkDatabase;->k()V
+
+    .line 154
+    .line 155
+    .line 156
+    if-eqz v8, :cond_6
+
+    .line 157
+    .line 158
+    invoke-interface {v8}, Lio/sentry/g0;->g()V
+
+    .line 159
+    .line 160
+    .line 161
+    :cond_6
+    throw v0
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_3
+
+    .line 162
+    :goto_6
+    invoke-virtual {v1, v5}, LL3/z;->n(Ln3/g;)V
+
+    .line 163
+    .line 164
+    .line 165
+    throw v0
+
+    .line 166
+    :goto_7
+    :try_start_7
+    invoke-virtual {v4}, Landroidx/work/impl/WorkDatabase;->k()V
+
+    .line 167
+    .line 168
+    .line 169
+    if-eqz v5, :cond_7
+
+    .line 170
+    .line 171
+    invoke-interface {v5}, Lio/sentry/g0;->g()V
+
+    .line 172
+    .line 173
+    .line 174
+    :cond_7
+    throw v0
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_1
+
+    .line 175
+    :goto_8
+    invoke-virtual {v1, v9}, LL3/z;->n(Ln3/g;)V
+
+    .line 176
+    .line 177
+    .line 178
+    throw v0
+.end method
+
+.method public final d(LL3/p;)V
+    .locals 6
+
+    .line 1
+    const-string v0, "result"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, LM3/H;->c:Ljava/lang/String;
+
+    .line 7
+    .line 8
+    filled-new-array {v0}, [Ljava/lang/String;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
+
+    .line 12
+    invoke-static {v1}, Lje/c;->P([Ljava/lang/Object;)Ljava/util/ArrayList;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v1
+
+    .line 16
+    :goto_0
+    invoke-virtual {v1}, Ljava/util/ArrayList;->isEmpty()Z
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v2
+
+    .line 20
+    iget-object v3, p0, LM3/H;->i:LU3/p;
+
+    .line 21
+    .line 22
+    if-nez v2, :cond_1
+
+    .line 23
+    .line 24
+    invoke-static {v1}, LBe/r;->o0(Ljava/util/List;)Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v2
+
+    .line 28
+    check-cast v2, Ljava/lang/String;
+
+    .line 29
+    .line 30
+    invoke-virtual {v3, v2}, LU3/p;->g(Ljava/lang/String;)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v4
+
+    .line 34
+    const/4 v5, 0x6
+
+    .line 35
+    if-eq v4, v5, :cond_0
+
+    .line 36
+    .line 37
+    const/4 v4, 0x4
+
+    .line 38
+    invoke-virtual {v3, v4, v2}, LU3/p;->n(ILjava/lang/String;)V
+
+    .line 39
+    .line 40
+    .line 41
+    :cond_0
+    iget-object v3, p0, LM3/H;->j:LU3/c;
+
+    .line 42
+    .line 43
+    invoke-virtual {v3, v2}, LU3/c;->w(Ljava/lang/String;)Ljava/util/ArrayList;
+
+    .line 44
+    .line 45
+    .line 46
+    move-result-object v2
+
+    .line 47
+    invoke-virtual {v1, v2}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    .line 48
+    .line 49
+    .line 50
+    goto :goto_0
+
+    .line 51
+    :cond_1
+    check-cast p1, LL3/m;
+
+    .line 52
+    .line 53
+    iget-object p1, p1, LL3/m;->a:LL3/f;
+
+    .line 54
+    .line 55
+    const-string v1, "failure.outputData"
+
+    .line 56
+    .line 57
+    invoke-static {p1, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 58
+    .line 59
+    .line 60
+    iget-object v1, p0, LM3/H;->a:LU3/o;
+
+    .line 61
+    .line 62
+    iget v1, v1, LU3/o;->v:I
+
+    .line 63
+    .line 64
+    invoke-virtual {v3, v1, v0}, LU3/p;->k(ILjava/lang/String;)V
+
+    .line 65
+    .line 66
+    .line 67
+    invoke-virtual {v3, v0, p1}, LU3/p;->m(Ljava/lang/String;LL3/f;)V
+
+    .line 68
+    .line 69
+    .line 70
+    return-void
 .end method

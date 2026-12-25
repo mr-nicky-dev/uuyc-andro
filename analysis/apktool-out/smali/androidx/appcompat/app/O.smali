@@ -1,6 +1,6 @@
 .class public final Landroidx/appcompat/app/O;
 .super Lm/b;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ln/j;
@@ -200,7 +200,7 @@
 
     .line 4
     .line 5
-    invoke-interface {p1, p0, p2}, Lm/a;->f(Lm/b;Landroid/view/MenuItem;)Z
+    invoke-interface {p1, p0, p2}, Lm/a;->i(Lm/b;Landroid/view/MenuItem;)Z
 
     .line 6
     .line 7
@@ -252,7 +252,18 @@
     return-object v0
 .end method
 
-.method public final d(Ln/l;)V
+.method public final d()Ln/l;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroidx/appcompat/app/O;->d:Ln/l;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final e(Ln/l;)V
     .locals 0
 
     .line 1
@@ -287,17 +298,6 @@
     .line 15
     .line 16
     return-void
-.end method
-
-.method public final e()Ln/l;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Landroidx/appcompat/app/O;->d:Ln/l;
-
-    .line 2
-    .line 3
-    return-object v0
 .end method
 
 .method public final f()Landroid/view/MenuInflater;
@@ -400,7 +400,7 @@
 
     .line 14
     .line 15
-    invoke-interface {v1, p0, v0}, Lm/a;->c(Lm/b;Landroid/view/Menu;)Z
+    invoke-interface {v1, p0, v0}, Lm/a;->d(Lm/b;Landroid/view/Menu;)Z
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

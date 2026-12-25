@@ -1,6 +1,6 @@
 .class public final synthetic LG/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LS1/j;
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final o(LS1/i;)Ljava/lang/Object;
+.method public final j(LS1/i;)Ljava/lang/Object;
     .locals 3
 
     .line 1
@@ -51,7 +51,7 @@
     const/4 v0, 0x0
 
     .line 7
-    invoke-static {}, Lm5/b;->u()LF/a;
+    invoke-static {}, LQf/l;->j()LF/a;
 
     .line 8
     .line 9
@@ -120,7 +120,7 @@
     .line 41
     .line 42
     .line 43
-    invoke-static {}, Lm5/b;->u()LF/a;
+    invoke-static {}, LQf/l;->j()LF/a;
 
     .line 44
     .line 45

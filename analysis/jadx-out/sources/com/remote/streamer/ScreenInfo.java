@@ -1,18 +1,19 @@
 package com.remote.streamer;
 
-import Af.C0084c;
-import Af.T;
-import Af.e0;
-import Oe.f;
-import Oe.k;
+import Ae.i;
+import Ae.j;
+import Af.g;
+import Cf.C0260c;
+import Cf.T;
+import Cf.e0;
+import Qe.k;
+import U3.f;
+import Wc.d;
 import java.util.List;
-import p179m5.a;
-import p330wf.b;
-import p330wf.h;
-import p357ye.i;
-import p358yf.g;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class ScreenInfo {
@@ -20,11 +21,11 @@ public final class ScreenInfo {
     private final List<Screen> screens;
     public static final Companion Companion = new Companion(null);
     public static final int $stable = 8;
-    private static final p357ye.h[] $childSerializers = {null, a.J(i.f48729b, new X8.a(9))};
+    private static final i[] $childSerializers = {null, f.I(j.f1683b, new d(25))};
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
-        public /* synthetic */ Companion(f fVar) {
+        public /* synthetic */ Companion(Qe.f fVar) {
             this();
         }
 
@@ -36,41 +37,41 @@ public final class ScreenInfo {
         }
     }
 
-    public /* synthetic */ ScreenInfo(int i10, int i11, List list, e0 e0Var) {
-        if (2 != (i10 & 2)) {
-            T.g(i10, 2, ScreenInfo$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ ScreenInfo(int i7, int i10, List list, e0 e0Var) {
+        if (2 != (i7 & 2)) {
+            T.g(i7, 2, ScreenInfo$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
-        if ((i10 & 1) == 0) {
+        if ((i7 & 1) == 0) {
             this.currentScreenId = 0;
         } else {
-            this.currentScreenId = i11;
+            this.currentScreenId = i10;
         }
         this.screens = list;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final /* synthetic */ b _childSerializers$_anonymous_() {
-        return new C0084c(Screen$$serializer.INSTANCE);
+        return new C0260c(Screen$$serializer.INSTANCE);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public static /* synthetic */ ScreenInfo copy$default(ScreenInfo screenInfo, int i10, List list, int i11, Object obj) {
-        if ((i11 & 1) != 0) {
-            i10 = screenInfo.currentScreenId;
+    public static /* synthetic */ ScreenInfo copy$default(ScreenInfo screenInfo, int i7, List list, int i10, Object obj) {
+        if ((i10 & 1) != 0) {
+            i7 = screenInfo.currentScreenId;
         }
-        if ((i11 & 2) != 0) {
+        if ((i10 & 2) != 0) {
             list = screenInfo.screens;
         }
-        return screenInfo.copy(i10, list);
+        return screenInfo.copy(i7, list);
     }
 
-    public static final /* synthetic */ void write$Self$plugin_streamer_phoneProductionRelease(ScreenInfo screenInfo, p371zf.b bVar, g gVar) {
-        p357ye.h[] hVarArr = $childSerializers;
-        if (bVar.g(gVar) || screenInfo.currentScreenId != 0) {
-            bVar.w(0, screenInfo.currentScreenId, gVar);
+    public static final /* synthetic */ void write$Self$plugin_streamer_phoneProductionRelease(ScreenInfo screenInfo, Bf.b bVar, g gVar) {
+        i[] iVarArr = $childSerializers;
+        if (bVar.p(gVar) || screenInfo.currentScreenId != 0) {
+            bVar.C(0, screenInfo.currentScreenId, gVar);
         }
-        bVar.D(gVar, 1, (b) hVarArr[1].getValue(), screenInfo.screens);
+        bVar.r(gVar, 1, (b) iVarArr[1].getValue(), screenInfo.screens);
     }
 
     public final int component1() {
@@ -81,9 +82,9 @@ public final class ScreenInfo {
         return this.screens;
     }
 
-    public final ScreenInfo copy(int i10, List<Screen> list) {
+    public final ScreenInfo copy(int i7, List<Screen> list) {
         k.e(list, "screens");
-        return new ScreenInfo(i10, list);
+        return new ScreenInfo(i7, list);
     }
 
     public boolean equals(Object obj) {
@@ -113,14 +114,14 @@ public final class ScreenInfo {
         return "ScreenInfo(currentScreenId=" + this.currentScreenId + ", screens=" + this.screens + ")";
     }
 
-    public ScreenInfo(int i10, List<Screen> list) {
+    public ScreenInfo(int i7, List<Screen> list) {
         k.e(list, "screens");
-        this.currentScreenId = i10;
+        this.currentScreenId = i7;
         this.screens = list;
     }
 
-    public /* synthetic */ ScreenInfo(int i10, List list, int i11, f fVar) {
-        this((i11 & 1) != 0 ? 0 : i10, list);
+    public /* synthetic */ ScreenInfo(int i7, List list, int i10, Qe.f fVar) {
+        this((i10 & 1) != 0 ? 0 : i7, list);
     }
 
     public static /* synthetic */ void getCurrentScreenId$annotations() {

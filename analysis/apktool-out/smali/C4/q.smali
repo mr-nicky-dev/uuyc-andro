@@ -1,6 +1,6 @@
 .class public final LC4/q;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -58,7 +58,7 @@
 
     .line 10
     .line 11
-    iget-object v0, p1, LF4/d;->a:LB4/c;
+    iget-object v0, p1, LF4/d;->a:Lbg/i;
 
     .line 12
     .line 13
@@ -76,7 +76,7 @@
 
     .line 18
     :cond_0
-    invoke-virtual {v0}, LB4/c;->a()LC4/e;
+    invoke-virtual {v0}, Lbg/i;->b()LC4/e;
 
     .line 19
     .line 20
@@ -104,7 +104,7 @@
 
     .line 30
     :cond_1
-    invoke-interface {v0}, LF4/e;->a()LC4/e;
+    invoke-interface {v0}, LF4/e;->b()LC4/e;
 
     .line 31
     .line 32
@@ -132,7 +132,7 @@
 
     .line 42
     :cond_2
-    invoke-virtual {v0}, LF4/a;->a()LC4/e;
+    invoke-virtual {v0}, LF4/a;->b()LC4/e;
 
     .line 43
     .line 44
@@ -160,7 +160,7 @@
 
     .line 54
     :cond_3
-    invoke-virtual {v0}, LF4/b;->a()LC4/e;
+    invoke-virtual {v0}, LF4/b;->b()LC4/e;
 
     .line 55
     .line 56
@@ -188,7 +188,7 @@
 
     .line 66
     :cond_4
-    invoke-virtual {v0}, LF4/b;->a()LC4/e;
+    invoke-virtual {v0}, LF4/b;->b()LC4/e;
 
     .line 67
     .line 68
@@ -304,7 +304,7 @@
 
     .line 122
     :cond_6
-    invoke-virtual {v0}, LF4/b;->a()LC4/e;
+    invoke-virtual {v0}, LF4/b;->b()LC4/e;
 
     .line 123
     .line 124
@@ -329,7 +329,7 @@
 
     .line 133
     .line 134
-    invoke-virtual {v0}, LF4/a;->a()LC4/e;
+    invoke-virtual {v0}, LF4/a;->b()LC4/e;
 
     .line 135
     .line 136
@@ -350,7 +350,7 @@
 
     .line 143
     .line 144
-    invoke-virtual {v0}, LF4/b;->a()LC4/e;
+    invoke-virtual {v0}, LF4/b;->b()LC4/e;
 
     .line 145
     .line 146
@@ -379,7 +379,7 @@
 
     .line 156
     .line 157
-    invoke-virtual {p1}, LF4/b;->a()LC4/e;
+    invoke-virtual {p1}, LF4/b;->b()LC4/e;
 
     .line 158
     .line 159

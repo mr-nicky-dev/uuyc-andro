@@ -1,118 +1,196 @@
-.class public final synthetic LK9/q;
+.class public final LK9/q;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/f;
+.implements Landroidx/compose/ui/input/pointer/PointerInputEventHandler;
+
+
+# static fields
+.field public static final b:LK9/q;
+
+.field public static final c:LK9/q;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lm9/y;
-
 
 # direct methods
-.method public synthetic constructor <init>(Lm9/y;II)V
-    .locals 0
+.method static synthetic constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput p3, p0, LK9/q;->a:I
+    new-instance v0, LK9/q;
 
     .line 2
     .line 3
-    iput-object p1, p0, LK9/q;->b:Lm9/y;
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-direct {v0, v1}, LK9/q;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, LK9/q;->b:LK9/q;
+
+    .line 8
+    .line 9
+    new-instance v0, LK9/q;
+
+    .line 10
+    .line 11
+    const/4 v1, 0x1
+
+    .line 12
+    invoke-direct {v0, v1}, LK9/q;-><init>(I)V
+
+    .line 13
+    .line 14
+    .line 15
+    sput-object v0, LK9/q;->c:LK9/q;
+
+    .line 16
+    .line 17
+    return-void
+.end method
+
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, LK9/q;->a:I
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final invoke(Lk1/w;LEe/e;)Ljava/lang/Object;
+    .locals 4
 
     .line 1
     iget v0, p0, LK9/q;->a:I
 
     .line 2
     .line 3
-    check-cast p1, LF0/q;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    check-cast p2, Ljava/lang/Integer;
-
     .line 6
-    .line 7
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    new-instance v0, LD9/c;
 
+    .line 7
     .line 8
+    const/4 v1, 0x2
+
     .line 9
+    const/4 v2, 0x4
+
     .line 10
-    packed-switch v0, :pswitch_data_0
+    const/4 v3, 0x0
 
     .line 11
+    invoke-direct {v0, v1, v3, v2}, LD9/c;-><init>(ILEe/e;I)V
+
     .line 12
     .line 13
-    const/4 p2, 0x1
-
     .line 14
-    invoke-static {p2}, LF0/b;->t(I)I
+    check-cast p1, Lk1/G;
 
     .line 15
     .line 16
+    invoke-virtual {p1, v0, p2}, Lk1/G;->S0(LPe/f;LEe/e;)Ljava/lang/Object;
+
     .line 17
-    move-result p2
-
     .line 18
-    iget-object v0, p0, LK9/q;->b:Lm9/y;
-
     .line 19
+    move-result-object p1
+
     .line 20
-    invoke-static {v0, p1, p2}, LE/e;->u(Lm9/y;LF0/q;I)V
+    sget-object p2, LFe/a;->a:LFe/a;
 
     .line 21
     .line 22
-    .line 23
-    :goto_0
-    sget-object p1, Lye/A;->a:Lye/A;
+    if-ne p1, p2, :cond_0
 
+    .line 23
     .line 24
+    goto :goto_0
+
     .line 25
-    return-object p1
+    :cond_0
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 26
-    :pswitch_0
-    const/4 p2, 0x1
-
     .line 27
-    invoke-static {p2}, LF0/b;->t(I)I
+    :goto_0
+    return-object p1
 
     .line 28
+    :pswitch_0
+    new-instance v0, LD9/c;
+
     .line 29
     .line 30
-    move-result p2
+    const/4 v1, 0x2
 
     .line 31
-    iget-object v0, p0, LK9/q;->b:Lm9/y;
+    const/4 v2, 0x3
 
     .line 32
+    const/4 v3, 0x0
+
     .line 33
-    invoke-static {v0, p1, p2}, LE/e;->u(Lm9/y;LF0/q;I)V
+    invoke-direct {v0, v1, v3, v2}, LD9/c;-><init>(ILEe/e;I)V
 
     .line 34
     .line 35
     .line 36
-    goto :goto_0
+    check-cast p1, Lk1/G;
 
     .line 37
+    .line 38
+    invoke-virtual {p1, v0, p2}, Lk1/G;->S0(LPe/f;LEe/e;)Ljava/lang/Object;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
+
+    .line 42
+    sget-object p2, LFe/a;->a:LFe/a;
+
+    .line 43
+    .line 44
+    if-ne p1, p2, :cond_1
+
+    .line 45
+    .line 46
+    goto :goto_1
+
+    .line 47
+    :cond_1
+    sget-object p1, LAe/C;->a:LAe/C;
+
+    .line 48
+    .line 49
+    :goto_1
+    return-object p1
+
+    .line 50
+    nop
+
+    .line 51
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

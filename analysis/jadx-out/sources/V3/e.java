@@ -2,35 +2,35 @@ package V3;
 
 import android.net.NetworkRequest;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final String f14414b;
+    public static final String f14038b;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Object f14415a;
+    public final Object f14039a;
 
     static {
         String strF = L3.q.f("NetworkRequestCompat");
-        Oe.k.d(strF, "tagWithPrefix(\"NetworkRequestCompat\")");
-        f14414b = strF;
+        Qe.k.d(strF, "tagWithPrefix(\"NetworkRequestCompat\")");
+        f14038b = strF;
     }
 
     public e(NetworkRequest networkRequest) {
-        this.f14415a = networkRequest;
+        this.f14039a = networkRequest;
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof e) && Oe.k.a(this.f14415a, ((e) obj).f14415a);
+        return (obj instanceof e) && Qe.k.a(this.f14039a, ((e) obj).f14039a);
     }
 
     public final int hashCode() {
-        Object obj = this.f14415a;
+        Object obj = this.f14039a;
         if (obj == null) {
             return 0;
         }
@@ -38,6 +38,6 @@ public final class e {
     }
 
     public final String toString() {
-        return "NetworkRequestCompat(wrapped=" + this.f14415a + ')';
+        return "NetworkRequestCompat(wrapped=" + this.f14039a + ')';
     }
 }

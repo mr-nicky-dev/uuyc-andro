@@ -1,11 +1,17 @@
 package com.remote.virtual_key.ui.fragment;
 
-import B9.S0;
-import D9.C0374k0;
-import I7.g;
-import Oe.k;
-import Oe.w;
-import Ve.e;
+import Ae.C;
+import Ae.j;
+import Ae.q;
+import C9.K0;
+import D5.a;
+import D5.h;
+import E9.C0380c0;
+import Qe.k;
+import Qe.p;
+import Qe.w;
+import U3.f;
+import Xe.e;
 import android.content.res.Resources;
 import android.os.Bundle;
 import android.text.SpannableStringBuilder;
@@ -21,57 +27,53 @@ import com.netease.uuremote.R;
 import com.remote.provider.BlinkFragment;
 import com.remote.virtual_key.ui.fragment.VKAddFragment;
 import com.remote.virtual_key.ui.view.CombinedVKPreLayout;
-import mg.c;
-import p025ba.n;
-import p111ha.o;
-import p173ld.d;
-import p179m5.a;
-import p267s9.L;
-import p269sd.C2512c;
-import p269sd.C2514d;
-import p269sd.C2518f;
-import p357ye.A;
-import p357ye.i;
-import p357ye.p;
+import io.sentry.internal.debugmeta.c;
+import p055da.o;
+import p120i0.J;
+import p202nd.d;
+import p282t9.K;
+import p299ud.C2591c;
+import p299ud.C2593d;
+import p299ud.C2597f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class VKAddFragment extends BlinkFragment {
     public static final /* synthetic */ e[] k;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final g f29847g = p223p4.g.i(this, C2518f.f46001i);
+    public final c f29061g = E.e.m(this, C2597f.f47465i);
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final Object f29848h;
+    public final Object f29062h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final Object f29849i;
-    public final p j;
+    public final Object f29063i;
+    public final q j;
 
     static {
-        Oe.p pVar = new Oe.p(VKAddFragment.class, "binding", "getBinding()Lcom/remote/virtual_key/databinding/FragmentVkAddBinding;", 0);
-        w.f11157a.getClass();
+        p pVar = new p(VKAddFragment.class, "binding", "getBinding()Lcom/remote/virtual_key/databinding/FragmentVkAddBinding;", 0);
+        w.f12327a.getClass();
         k = new e[]{pVar};
     }
 
     public VKAddFragment() {
-        C2512c c2512c = new C2512c(0, this);
-        i iVar = i.f48730c;
-        this.f29848h = a.J(iVar, new C0374k0(27, this, c2512c));
-        this.f29849i = a.J(iVar, new C0374k0(28, this, new C2512c(1, this)));
-        this.j = a.K(new C2512c(2, this));
+        C2591c c2591c = new C2591c(0, this);
+        j jVar = j.f1684c;
+        this.f29062h = f.I(jVar, new C0380c0(28, this, c2591c));
+        this.f29063i = f.I(jVar, new C0380c0(29, this, new C2591c(1, this)));
+        this.j = f.J(new C2591c(2, this));
     }
 
     @Override // com.remote.provider.BlinkFragment
-    public final void l() {
-        super.l();
-        ComposeView composeView = q().f41191e;
+    public final void k() {
+        super.k();
+        ComposeView composeView = n().f42687e;
         ViewGroup.LayoutParams layoutParams = composeView.getLayoutParams();
         if (layoutParams == null) {
             throw new NullPointerException("null cannot be cast to non-null type android.view.ViewGroup.LayoutParams");
         }
-        layoutParams.height = p179m5.e.E(48) + ((int) (q().f41187a.getHeight() * 0.4f));
+        layoutParams.height = a.D(48) + ((int) (n().f42683a.getHeight() * 0.4f));
         composeView.setLayoutParams(layoutParams);
     }
 
@@ -82,10 +84,10 @@ public final class VKAddFragment extends BlinkFragment {
      */
     /* JADX WARN: Code restructure failed: missing block: B:24:0x006d, code lost:
     
-        r0 = Z4.b.j(r10);
+        r0 = Qf.d.m(r10);
         r2 = new android.os.Bundle();
         r2.putString("pick_mode", "type_select");
-        r1 = ((p343xd.b) r1.getValue()).f48194c;
+        r1 = ((p372zd.c) r1.getValue()).f49295c;
         r6 = new java.util.ArrayList();
         r1 = r1.iterator();
      */
@@ -96,12 +98,12 @@ public final class VKAddFragment extends BlinkFragment {
     /* JADX WARN: Code restructure failed: missing block: B:27:0x0094, code lost:
     
         r7 = r1.next();
-        r8 = (p215od.H) r7;
-        r9 = p328wd.b.f48076a;
+        r8 = (p244qd.H) r7;
+        r9 = p359yd.c.f49027a;
      */
     /* JADX WARN: Code restructure failed: missing block: B:28:0x00a1, code lost:
     
-        if (p328wd.b.p(r8) == false) goto L84;
+        if (p359yd.c.p(r8) == false) goto L84;
      */
     /* JADX WARN: Code restructure failed: missing block: B:29:0x00a3, code lost:
     
@@ -121,7 +123,7 @@ public final class VKAddFragment extends BlinkFragment {
      */
     /* JADX WARN: Code restructure failed: missing block: B:34:0x00b1, code lost:
     
-        r1 = new java.util.ArrayList(p370ze.m.Y(r6, 10));
+        r1 = new java.util.ArrayList(Be.n.h0(r6, 10));
         r6 = r6.iterator();
      */
     /* JADX WARN: Code restructure failed: missing block: B:36:0x00c4, code lost:
@@ -130,12 +132,12 @@ public final class VKAddFragment extends BlinkFragment {
      */
     /* JADX WARN: Code restructure failed: missing block: B:37:0x00c6, code lost:
     
-        r1.add(((p215od.H) r6.next()).f42833a);
+        r1.add(((p244qd.H) r6.next()).f44055a);
      */
     /* JADX WARN: Code restructure failed: missing block: B:38:0x00d2, code lost:
     
         r1 = (java.lang.String[]) r1.toArray(new java.lang.String[0]);
-        r2.putStringArrayList("list_ids", D5.a.p(java.util.Arrays.copyOf(r1, r1.length)));
+        r2.putStringArrayList("list_ids", p143je.c.k(java.util.Arrays.copyOf(r1, r1.length)));
      */
     /* JADX WARN: Code restructure failed: missing block: B:39:0x00ee, code lost:
     
@@ -143,7 +145,7 @@ public final class VKAddFragment extends BlinkFragment {
      */
     /* JADX WARN: Code restructure failed: missing block: B:40:0x00f0, code lost:
     
-        r1 = new p357ye.k("collection_round", new int[]{2, 6});
+        r1 = new Ae.l("collection_round", new int[]{2, 6});
      */
     /* JADX WARN: Code restructure failed: missing block: B:42:0x0101, code lost:
     
@@ -151,7 +153,7 @@ public final class VKAddFragment extends BlinkFragment {
      */
     /* JADX WARN: Code restructure failed: missing block: B:43:0x0103, code lost:
     
-        r1 = new p357ye.k("collection_table", new int[]{2, 10});
+        r1 = new Ae.l("collection_table", new int[]{2, 10});
      */
     /* JADX WARN: Code restructure failed: missing block: B:44:0x010f, code lost:
     
@@ -163,12 +165,12 @@ public final class VKAddFragment extends BlinkFragment {
      */
     /* JADX WARN: Code restructure failed: missing block: B:46:0x0112, code lost:
     
-        r2.putString("vk_type", (java.lang.String) r1.f48732a);
-        r2.putIntArray("pick_range", (int[]) r1.f48733b);
+        r2.putString("vk_type", (java.lang.String) r1.f1686a);
+        r2.putIntArray("pick_range", (int[]) r1.f1687b);
      */
     /* JADX WARN: Code restructure failed: missing block: B:47:0x0124, code lost:
     
-        io.sentry.config.a.q(r0, com.netease.uuremote.R.id.action_vk_add_to_pick, r2, null, 12);
+        p179m5.a.t(r0, com.netease.uuremote.R.id.action_vk_add_to_pick, r2, null, 12);
      */
     /* JADX WARN: Code restructure failed: missing block: B:48:0x012c, code lost:
     
@@ -208,7 +210,7 @@ public final class VKAddFragment extends BlinkFragment {
      */
     /* JADX WARN: Code restructure failed: missing block: B:75:0x0189, code lost:
     
-        r0.b(new p215od.C2262c(p328wd.b.h(r11), r11));
+        r0.b(new p244qd.C2315c(p359yd.c.h(r11), r11));
      */
     /* JADX WARN: Code restructure failed: missing block: B:76:0x0195, code lost:
     
@@ -219,42 +221,46 @@ public final class VKAddFragment extends BlinkFragment {
         if (r11.equals("轮盘功能夹") == false) goto L22;
      */
     /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
-    /* JADX WARN: Type inference failed for: r1v21, types: [java.lang.Object, ye.h] */
+    /* JADX WARN: Type inference failed for: r1v21, types: [Ae.i, java.lang.Object] */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m(java.lang.String r11) {
+    public final void l(java.lang.String r11) {
         /*
             Method dump skipped, instruction units count: 470
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.remote.virtual_key.ui.fragment.VKAddFragment.m(java.lang.String):void");
+        throw new UnsupportedOperationException("Method not decompiled: com.remote.virtual_key.ui.fragment.VKAddFragment.l(java.lang.String):void");
+    }
+
+    public final d n() {
+        return (d) this.f29061g.v(this, k[0]);
     }
 
     @Override // androidx.fragment.app.Fragment
     public final View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
         k.e(layoutInflater, "inflater");
-        LinearLayout linearLayout = q().f41187a;
+        LinearLayout linearLayout = n().f42683a;
         k.d(linearLayout, "getRoot(...)");
         return linearLayout;
     }
 
-    /* JADX WARN: Type inference failed for: r4v1, types: [java.lang.Object, ye.h] */
+    /* JADX WARN: Type inference failed for: r4v1, types: [Ae.i, java.lang.Object] */
     @Override // com.remote.provider.BlinkFragment, com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public void onViewCreated(View view, Bundle bundle) {
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        final d dVarQ = q();
-        TextView textView = dVarQ.f41189c;
-        LinearLayout linearLayout = dVarQ.f41187a;
-        TextView textView2 = dVarQ.f41192f;
-        final int i10 = 0;
-        textView.setVisibility(!r() ? 0 : 8);
-        textView2.setVisibility(!r() ? 0 : 8);
-        n.e(textView2);
+        final d dVarN = n();
+        TextView textView = dVarN.f42685c;
+        LinearLayout linearLayout = dVarN.f42683a;
+        TextView textView2 = dVarN.f42688f;
+        final int i7 = 0;
+        textView.setVisibility(!p() ? 0 : 8);
+        textView2.setVisibility(!p() ? 0 : 8);
+        o.e(textView2);
         Resources resources = getResources();
-        ThreadLocal threadLocal = p177m2.k.f41545a;
+        ThreadLocal threadLocal = p177m2.k.f41362a;
         int color = resources.getColor(R.color.n200, null);
         int color2 = getResources().getColor(R.color.text_link, null);
         SpannableStringBuilder spannableStringBuilder = new SpannableStringBuilder();
@@ -262,77 +268,77 @@ public final class VKAddFragment extends BlinkFragment {
         int length = spannableStringBuilder.length();
         String string = getResources().getString(R.string.add_vk_title_pre);
         k.d(string, "getString(...)");
-        c.n(spannableStringBuilder, string, null, 6);
+        h.i(spannableStringBuilder, string, null, 6);
         spannableStringBuilder.setSpan(foregroundColorSpan, length, spannableStringBuilder.length(), 17);
-        c.n(spannableStringBuilder, " ", null, 6);
+        h.i(spannableStringBuilder, " ", null, 6);
         ForegroundColorSpan foregroundColorSpan2 = new ForegroundColorSpan(color2);
         int length2 = spannableStringBuilder.length();
-        String string2 = getResources().getString(r() ? R.string.add_vk_single_title_spec : R.string.add_vk_combined_title_spec);
+        String string2 = getResources().getString(p() ? R.string.add_vk_single_title_spec : R.string.add_vk_combined_title_spec);
         k.d(string2, "getString(...)");
-        c.n(spannableStringBuilder, string2, null, 6);
+        h.i(spannableStringBuilder, string2, null, 6);
         spannableStringBuilder.setSpan(foregroundColorSpan2, length2, spannableStringBuilder.length(), 17);
-        c.n(spannableStringBuilder, " ", null, 6);
+        h.i(spannableStringBuilder, " ", null, 6);
         ForegroundColorSpan foregroundColorSpan3 = new ForegroundColorSpan(color);
         int length3 = spannableStringBuilder.length();
-        String string3 = getResources().getString(r() ? R.string.add_vk_single_title_suf : R.string.add_vk_combined_title_suf);
+        String string3 = getResources().getString(p() ? R.string.add_vk_single_title_suf : R.string.add_vk_combined_title_suf);
         k.d(string3, "getString(...)");
-        c.n(spannableStringBuilder, string3, null, 6);
+        h.i(spannableStringBuilder, string3, null, 6);
         spannableStringBuilder.setSpan(foregroundColorSpan3, length3, spannableStringBuilder.length(), 17);
-        dVarQ.f41194h.setText(spannableStringBuilder);
-        n.r(dVarQ.f41188b, new C2514d(4, this));
-        n.r(dVarQ.f41189c, new Ne.d() { // from class: sd.e
-            @Override // Ne.d
-            public final Object e(Object obj) {
+        dVarN.f42690h.setText(spannableStringBuilder);
+        o.r(dVarN.f42684b, new C2593d(4, this));
+        o.r(dVarN.f42685c, new Pe.d() { // from class: ud.e
+            @Override // Pe.d
+            public final Object f(Object obj) {
+                int i10 = i7;
+                C c10 = C.f1672a;
+                d dVar = dVarN;
+                switch (i10) {
+                    case 0:
+                        e[] eVarArr = VKAddFragment.k;
+                        k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        dVar.f42686d.e(true);
+                        break;
+                    default:
+                        int iIntValue = ((Integer) obj).intValue();
+                        e[] eVarArr2 = VKAddFragment.k;
+                        dVar.f42688f.setEnabled(iIntValue >= 2);
+                        break;
+                }
+                return c10;
+            }
+        });
+        o.r(textView2, new J(29, this, dVarN));
+        CombinedVKPreLayout combinedVKPreLayout = dVarN.f42686d;
+        combinedVKPreLayout.setDeviceAttr(((p372zd.e) this.f29062h.getValue()).f49307b);
+        final int i10 = 1;
+        combinedVKPreLayout.e(!p());
+        combinedVKPreLayout.setKeySizeCallback(new Pe.d() { // from class: ud.e
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i11 = i10;
-                A a10 = A.f48718a;
-                d dVar = dVarQ;
+                C c10 = C.f1672a;
+                d dVar = dVarN;
                 switch (i11) {
                     case 0:
                         e[] eVarArr = VKAddFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        dVar.f41190d.e(true);
+                        dVar.f42686d.e(true);
                         break;
                     default:
                         int iIntValue = ((Integer) obj).intValue();
                         e[] eVarArr2 = VKAddFragment.k;
-                        dVar.f41192f.setEnabled(iIntValue >= 2);
+                        dVar.f42688f.setEnabled(iIntValue >= 2);
                         break;
                 }
-                return a10;
+                return c10;
             }
         });
-        n.r(textView2, new o(28, this, dVarQ));
-        CombinedVKPreLayout combinedVKPreLayout = dVarQ.f41190d;
-        combinedVKPreLayout.setDeviceAttr(((p343xd.d) this.f29848h.getValue()).f48206b);
-        final int i11 = 1;
-        combinedVKPreLayout.e(!r());
-        combinedVKPreLayout.setKeySizeCallback(new Ne.d() { // from class: sd.e
-            @Override // Ne.d
-            public final Object e(Object obj) {
-                int i12 = i11;
-                A a10 = A.f48718a;
-                d dVar = dVarQ;
-                switch (i12) {
-                    case 0:
-                        e[] eVarArr = VKAddFragment.k;
-                        k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        dVar.f41190d.e(true);
-                        break;
-                    default:
-                        int iIntValue = ((Integer) obj).intValue();
-                        e[] eVarArr2 = VKAddFragment.k;
-                        dVar.f41192f.setEnabled(iIntValue >= 2);
-                        break;
-                }
-                return a10;
-            }
-        });
-        ComposeView composeView = dVarQ.f41191e;
+        ComposeView composeView = dVarN.f42687e;
         k.d(linearLayout, "getRoot(...)");
         if (!linearLayout.isLaidOut() || linearLayout.isLayoutRequested()) {
-            linearLayout.addOnLayoutChangeListener(new S0(8, dVarQ));
+            linearLayout.addOnLayoutChangeListener(new K0(8, dVarN));
         } else {
-            int iMin = Math.min(p179m5.e.E(278), (linearLayout.getHeight() - dVarQ.f41193g.getHeight()) - p179m5.e.E(67));
+            int iMin = Math.min(a.D(278), (linearLayout.getHeight() - dVarN.f42689g.getHeight()) - a.D(67));
             ViewGroup.LayoutParams layoutParams = composeView.getLayoutParams();
             if (layoutParams == null) {
                 throw new NullPointerException("null cannot be cast to non-null type android.view.ViewGroup.LayoutParams");
@@ -340,16 +346,12 @@ public final class VKAddFragment extends BlinkFragment {
             layoutParams.height = iMin;
             composeView.setLayoutParams(layoutParams);
         }
-        int i12 = 3;
-        composeView.setContent(new N0.e(1128756733, new L(r() ? 3 : 2, this), true));
-        O4.c.R(requireActivity().getOnBackPressedDispatcher(), this, new C2514d(i12, this));
+        int i11 = 3;
+        composeView.setContent(new N0.e(1128756733, new K(p() ? 3 : 2, this), true));
+        p321w7.c.f(requireActivity().getOnBackPressedDispatcher(), this, new C2593d(i11, this));
     }
 
-    public final d q() {
-        return (d) this.f29847g.z(this, k[0]);
-    }
-
-    public final boolean r() {
+    public final boolean p() {
         return ((Boolean) this.j.getValue()).booleanValue();
     }
 }

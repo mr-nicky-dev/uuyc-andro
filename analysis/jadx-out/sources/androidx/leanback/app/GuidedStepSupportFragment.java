@@ -24,37 +24,37 @@ import androidx.leanback.widget.VerticalGridView;
 import com.netease.uuremote.R;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class GuidedStepSupportFragment extends Fragment {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public ContextThemeWrapper f19287b;
+    public ContextThemeWrapper f19828b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public p295u8.a f19288c;
+    public p296u8.a f19829c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public L f19289d;
+    public L f19830d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public L f19290e;
+    public L f19831e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public androidx.leanback.widget.F f19291f;
+    public androidx.leanback.widget.F f19832f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public androidx.leanback.widget.F f19292g;
+    public androidx.leanback.widget.F f19833g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public androidx.leanback.widget.F f19293h;
+    public androidx.leanback.widget.F f19834h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public p279t8.a f19294i;
+    public io.sentry.internal.debugmeta.c f19835i;
     public ArrayList j = new ArrayList();
     public ArrayList k = new ArrayList();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class DummyFragment extends Fragment {
         @Override // androidx.fragment.app.Fragment
         public final View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
@@ -65,18 +65,18 @@ public class GuidedStepSupportFragment extends Fragment {
     }
 
     public GuidedStepSupportFragment() {
-        i();
+        h();
     }
 
-    public static boolean h(Context context) {
+    public static boolean g(Context context) {
         TypedValue typedValue = new TypedValue();
         return context.getTheme().resolveAttribute(R.attr.guidedStepThemeFlag, typedValue, true) && typedValue.type == 18 && typedValue.data != 0;
     }
 
-    public final void i() {
+    public final void h() {
         Bundle arguments = getArguments();
-        int i10 = arguments == null ? 1 : arguments.getInt("uiStyle", 1);
-        if (i10 == 0) {
+        int i7 = arguments == null ? 1 : arguments.getInt("uiStyle", 1);
+        if (i7 == 0) {
             FadeAndShortSlide fadeAndShortSlide = new FadeAndShortSlide(8388613);
             fadeAndShortSlide.excludeTarget(R.id.guidedstep_background, true);
             fadeAndShortSlide.excludeTarget(R.id.guidedactions_sub_list_background, true);
@@ -90,7 +90,7 @@ public class GuidedStepSupportFragment extends Fragment {
             transitionSet.addTransition(fade);
             transitionSet.addTransition(aVar);
             setSharedElementEnterTransition(transitionSet);
-        } else if (i10 == 1) {
+        } else if (i7 == 1) {
             Fade fade2 = new Fade(3);
             fade2.addTarget(R.id.guidedstep_background);
             FadeAndShortSlide fadeAndShortSlide2 = new FadeAndShortSlide(8388615);
@@ -102,7 +102,7 @@ public class GuidedStepSupportFragment extends Fragment {
             transitionSet2.addTransition(fadeAndShortSlide2);
             setEnterTransition(transitionSet2);
             setSharedElementEnterTransition(null);
-        } else if (i10 == 2) {
+        } else if (i7 == 2) {
             setEnterTransition(null);
             setSharedElementEnterTransition(null);
         }
@@ -115,22 +115,22 @@ public class GuidedStepSupportFragment extends Fragment {
     @Override // androidx.fragment.app.Fragment
     public final void onCreate(Bundle bundle) {
         super.onCreate(bundle);
-        this.f19288c = new p295u8.a(14, false);
-        this.f19289d = new L();
+        this.f19829c = new p296u8.a(14, false);
+        this.f19830d = new L();
         L l10 = new L();
-        if (l10.f19533a != null) {
+        if (l10.f20081a != null) {
             throw new IllegalStateException("setAsButtonActions() must be called before creating views");
         }
-        l10.f19537e = true;
-        this.f19290e = l10;
-        i();
+        l10.f20085e = true;
+        this.f19831e = l10;
+        h();
         ArrayList arrayList = new ArrayList();
         if (bundle != null && arrayList.size() > 0) {
             arrayList.get(0).getClass();
             throw new ClassCastException();
         }
         this.j = arrayList;
-        androidx.leanback.widget.F f10 = this.f19291f;
+        androidx.leanback.widget.F f10 = this.f19832f;
         if (f10 != null) {
             f10.w(arrayList);
         }
@@ -140,7 +140,7 @@ public class GuidedStepSupportFragment extends Fragment {
             throw new ClassCastException();
         }
         this.k = arrayList2;
-        androidx.leanback.widget.F f11 = this.f19293h;
+        androidx.leanback.widget.F f11 = this.f19834h;
         if (f11 != null) {
             f11.w(arrayList2);
         }
@@ -159,15 +159,15 @@ public class GuidedStepSupportFragment extends Fragment {
     @Override // androidx.fragment.app.Fragment
     public final View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
         Context context = getContext();
-        if (!h(context)) {
+        if (!g(context)) {
             TypedValue typedValue = new TypedValue();
             boolean zResolveAttribute = context.getTheme().resolveAttribute(R.attr.guidedStepTheme, typedValue, true);
             if (zResolveAttribute) {
                 ContextThemeWrapper contextThemeWrapper = new ContextThemeWrapper(context, typedValue.resourceId);
-                if (h(contextThemeWrapper)) {
-                    this.f19287b = contextThemeWrapper;
+                if (g(contextThemeWrapper)) {
+                    this.f19828b = contextThemeWrapper;
                 } else {
-                    this.f19287b = null;
+                    this.f19828b = null;
                     zResolveAttribute = false;
                 }
             }
@@ -175,38 +175,38 @@ public class GuidedStepSupportFragment extends Fragment {
                 Log.e("GuidedStepF", "GuidedStepSupportFragment does not have an appropriate theme set.");
             }
         }
-        ContextThemeWrapper contextThemeWrapper2 = this.f19287b;
+        ContextThemeWrapper contextThemeWrapper2 = this.f19828b;
         LayoutInflater layoutInflaterCloneInContext = contextThemeWrapper2 == null ? layoutInflater : layoutInflater.cloneInContext(contextThemeWrapper2);
         GuidedStepRootLayout guidedStepRootLayout = (GuidedStepRootLayout) layoutInflaterCloneInContext.inflate(R.layout.ai, viewGroup, false);
         guidedStepRootLayout.getClass();
         ViewGroup viewGroup2 = (ViewGroup) guidedStepRootLayout.findViewById(R.id.content_fragment);
         ViewGroup viewGroup3 = (ViewGroup) guidedStepRootLayout.findViewById(R.id.action_fragment);
         ((NonOverlappingLinearLayout) viewGroup3).setFocusableViewAvailableFixEnabled(true);
-        p295u8.a aVar = this.f19288c;
+        p296u8.a aVar = this.f19829c;
         aVar.getClass();
         View viewInflate = layoutInflaterCloneInContext.inflate(R.layout.fb, viewGroup2, false);
-        aVar.f46996b = (TextView) viewInflate.findViewById(R.id.guidance_title);
-        aVar.f46998d = (TextView) viewInflate.findViewById(R.id.guidance_breadcrumb);
-        aVar.f46997c = (TextView) viewInflate.findViewById(R.id.guidance_description);
-        aVar.f46999e = (ImageView) viewInflate.findViewById(R.id.guidance_icon);
-        aVar.f47000f = viewInflate.findViewById(R.id.guidance_container);
-        TextView textView = (TextView) aVar.f46996b;
+        aVar.f47154b = (TextView) viewInflate.findViewById(R.id.guidance_title);
+        aVar.f47156d = (TextView) viewInflate.findViewById(R.id.guidance_breadcrumb);
+        aVar.f47155c = (TextView) viewInflate.findViewById(R.id.guidance_description);
+        aVar.f47157e = (ImageView) viewInflate.findViewById(R.id.guidance_icon);
+        aVar.f47158f = viewInflate.findViewById(R.id.guidance_container);
+        TextView textView = (TextView) aVar.f47154b;
         if (textView != null) {
             textView.setText("");
         }
-        TextView textView2 = (TextView) aVar.f46998d;
+        TextView textView2 = (TextView) aVar.f47156d;
         if (textView2 != null) {
             textView2.setText("");
         }
-        TextView textView3 = (TextView) aVar.f46997c;
+        TextView textView3 = (TextView) aVar.f47155c;
         if (textView3 != null) {
             textView3.setText("");
         }
-        ImageView imageView = (ImageView) aVar.f46999e;
+        ImageView imageView = (ImageView) aVar.f47157e;
         if (imageView != null) {
             imageView.setVisibility(8);
         }
-        View view = (View) aVar.f47000f;
+        View view = (View) aVar.f47158f;
         if (view != null && TextUtils.isEmpty(view.getContentDescription())) {
             StringBuilder sb2 = new StringBuilder();
             if (!TextUtils.isEmpty("")) {
@@ -218,50 +218,50 @@ public class GuidedStepSupportFragment extends Fragment {
             if (!TextUtils.isEmpty("")) {
                 sb2.append("\n");
             }
-            ((View) aVar.f47000f).setContentDescription(sb2);
+            ((View) aVar.f47158f).setContentDescription(sb2);
         }
         viewGroup2.addView(viewInflate);
-        viewGroup3.addView(this.f19289d.a(layoutInflaterCloneInContext, viewGroup3));
-        ViewGroup viewGroupA = this.f19290e.a(layoutInflaterCloneInContext, viewGroup3);
+        viewGroup3.addView(this.f19830d.a(layoutInflaterCloneInContext, viewGroup3));
+        ViewGroup viewGroupA = this.f19831e.a(layoutInflaterCloneInContext, viewGroup3);
         viewGroup3.addView(viewGroupA);
         q qVar = new q(this, 0);
-        this.f19291f = new androidx.leanback.widget.F(this.j, new q(this, 1), this, this.f19289d, false);
-        this.f19293h = new androidx.leanback.widget.F(this.k, new C1161d(), this, this.f19290e, false);
-        this.f19292g = new androidx.leanback.widget.F(null, new q(this, 2), this, this.f19289d, true);
-        p279t8.a aVar2 = new p279t8.a((byte) 0, 6);
+        this.f19832f = new androidx.leanback.widget.F(this.j, new q(this, 1), this, this.f19830d, false);
+        this.f19834h = new androidx.leanback.widget.F(this.k, new C1193d(), this, this.f19831e, false);
+        this.f19833g = new androidx.leanback.widget.F(null, new q(this, 2), this, this.f19830d, true);
+        io.sentry.internal.debugmeta.c cVar = new io.sentry.internal.debugmeta.c(6);
         ArrayList arrayList = new ArrayList();
-        aVar2.f46413b = arrayList;
-        this.f19294i = aVar2;
-        androidx.leanback.widget.F f10 = this.f19291f;
-        androidx.leanback.widget.F f11 = this.f19293h;
+        cVar.f39096b = arrayList;
+        this.f19835i = cVar;
+        androidx.leanback.widget.F f10 = this.f19832f;
+        androidx.leanback.widget.F f11 = this.f19834h;
         arrayList.add(new Pair(f10, f11));
         if (f10 != null) {
-            f10.f19491m = aVar2;
+            f10.f20039m = cVar;
         }
         if (f11 != null) {
-            f11.f19491m = aVar2;
+            f11.f20039m = cVar;
         }
-        p279t8.a aVar3 = this.f19294i;
-        androidx.leanback.widget.F f12 = this.f19292g;
-        ((ArrayList) aVar3.f46413b).add(new Pair(f12, null));
+        io.sentry.internal.debugmeta.c cVar2 = this.f19835i;
+        androidx.leanback.widget.F f12 = this.f19833g;
+        ((ArrayList) cVar2.f39096b).add(new Pair(f12, null));
         if (f12 != null) {
-            f12.f19491m = aVar3;
+            f12.f20039m = cVar2;
         }
-        this.f19294i.f46414c = qVar;
-        L l10 = this.f19289d;
+        this.f19835i.f39097c = qVar;
+        L l10 = this.f19830d;
         l10.getClass();
-        l10.f19534b.setAdapter(this.f19291f);
-        VerticalGridView verticalGridView = this.f19289d.f19535c;
+        l10.f20082b.setAdapter(this.f19832f);
+        VerticalGridView verticalGridView = this.f19830d.f20083c;
         if (verticalGridView != null) {
-            verticalGridView.setAdapter(this.f19292g);
+            verticalGridView.setAdapter(this.f19833g);
         }
-        this.f19290e.f19534b.setAdapter(this.f19293h);
+        this.f19831e.f20082b.setAdapter(this.f19834h);
         if (this.k.size() == 0) {
             LinearLayout.LayoutParams layoutParams = (LinearLayout.LayoutParams) viewGroupA.getLayoutParams();
             layoutParams.weight = 0.0f;
             viewGroupA.setLayoutParams(layoutParams);
         } else {
-            Context context2 = this.f19287b;
+            Context context2 = this.f19828b;
             if (context2 == null) {
                 context2 = getContext();
             }
@@ -283,26 +283,26 @@ public class GuidedStepSupportFragment extends Fragment {
 
     @Override // androidx.fragment.app.Fragment
     public final void onDestroyView() {
-        p295u8.a aVar = this.f19288c;
-        aVar.f46998d = null;
-        aVar.f46997c = null;
-        aVar.f46999e = null;
-        aVar.f46996b = null;
-        aVar.f47000f = null;
-        L l10 = this.f19289d;
-        l10.f19534b = null;
-        l10.f19535c = null;
-        l10.f19536d = null;
-        l10.f19533a = null;
-        L l11 = this.f19290e;
-        l11.f19534b = null;
-        l11.f19535c = null;
-        l11.f19536d = null;
-        l11.f19533a = null;
-        this.f19291f = null;
-        this.f19292g = null;
-        this.f19293h = null;
-        this.f19294i = null;
+        p296u8.a aVar = this.f19829c;
+        aVar.f47156d = null;
+        aVar.f47155c = null;
+        aVar.f47157e = null;
+        aVar.f47154b = null;
+        aVar.f47158f = null;
+        L l10 = this.f19830d;
+        l10.f20082b = null;
+        l10.f20083c = null;
+        l10.f20084d = null;
+        l10.f20081a = null;
+        L l11 = this.f19831e;
+        l11.f20082b = null;
+        l11.f20083c = null;
+        l11.f20084d = null;
+        l11.f20081a = null;
+        this.f19832f = null;
+        this.f19833g = null;
+        this.f19834h = null;
+        this.f19835i = null;
         super.onDestroyView();
     }
 

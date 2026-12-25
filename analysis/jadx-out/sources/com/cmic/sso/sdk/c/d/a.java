@@ -1,30 +1,30 @@
 package com.cmic.sso.sdk.c.d;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f23360a;
+    private int f22590a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f23361b;
+    private String f22591b;
 
-    private a(int i10, String str) {
-        this.f23360a = i10;
-        this.f23361b = str;
+    private a(int i7, String str) {
+        this.f22590a = i7;
+        this.f22591b = str;
     }
 
     public int a() {
-        return this.f23360a;
+        return this.f22590a;
     }
 
     public String b() {
-        return this.f23361b;
+        return this.f22591b;
     }
 
-    public static a a(int i10) {
-        switch (i10) {
+    public static a a(int i7) {
+        switch (i7) {
             case 102102:
                 return new a(102102, "网络异常");
             case 102223:
@@ -38,7 +38,7 @@ public class a {
             case 200050:
                 return new a(200050, "EOF异常");
             default:
-                return new a(i10, "网络异常");
+                return new a(i7, "网络异常");
         }
     }
 }

@@ -5,33 +5,33 @@ import android.text.TextUtils;
 import com.google.android.material.chip.Chip;
 import com.netease.ntunisdk.base.ConstProp;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class p extends F6.j {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f24300a;
+    public final /* synthetic */ int f23532a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Object f24301b;
+    public final /* synthetic */ Object f23533b;
 
-    public /* synthetic */ p(int i10, Object obj) {
-        this.f24300a = i10;
-        this.f24301b = obj;
+    public /* synthetic */ p(int i7, Object obj) {
+        this.f23532a = i7;
+        this.f23533b = obj;
     }
 
     @Override // android.text.TextWatcher
     public final void afterTextChanged(Editable editable) {
-        int i10 = this.f24300a;
-        Object obj = this.f24301b;
-        switch (i10) {
+        int i7 = this.f23532a;
+        Object obj = this.f23533b;
+        switch (i7) {
             case 0:
-                TimeModel timeModel = ((r) obj).f24305b;
+                TimeModel timeModel = ((r) obj).f23537b;
                 try {
                     if (TextUtils.isEmpty(editable)) {
-                        timeModel.f24264e = 0;
+                        timeModel.f23496e = 0;
                     } else {
-                        timeModel.f24264e = Integer.parseInt(editable.toString()) % 60;
+                        timeModel.f23496e = Integer.parseInt(editable.toString()) % 60;
                     }
                 } catch (NumberFormatException unused) {
                     return;
@@ -41,9 +41,9 @@ public final class p extends F6.j {
                 r rVar = (r) obj;
                 try {
                     if (TextUtils.isEmpty(editable)) {
-                        rVar.f24305b.c(0);
+                        rVar.f23537b.c(0);
                     } else {
-                        rVar.f24305b.c(Integer.parseInt(editable.toString()));
+                        rVar.f23537b.c(Integer.parseInt(editable.toString()));
                     }
                 } catch (NumberFormatException unused2) {
                     return;
@@ -51,9 +51,9 @@ public final class p extends F6.j {
                 break;
             default:
                 ChipTextInputComboView chipTextInputComboView = (ChipTextInputComboView) obj;
-                Chip chip = chipTextInputComboView.f24200a;
+                Chip chip = chipTextInputComboView.f23432a;
                 if (!TextUtils.isEmpty(editable)) {
-                    int i11 = ChipTextInputComboView.f24199e;
+                    int i10 = ChipTextInputComboView.f23431e;
                     String strA = TimeModel.a(chipTextInputComboView.getResources(), editable, "%02d");
                     if (TextUtils.isEmpty(strA)) {
                         strA = TimeModel.a(chipTextInputComboView.getResources(), ConstProp.ITEM_TYPE_CONSUMABLE, "%02d");

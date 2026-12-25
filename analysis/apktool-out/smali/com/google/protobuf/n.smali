@@ -1,6 +1,6 @@
 .class public Lcom/google/protobuf/n;
 .super Lcom/google/protobuf/o;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -200,7 +200,7 @@
 
     .line 64
     .line 65
-    invoke-virtual {p0}, Lcom/google/protobuf/n;->t()I
+    invoke-virtual {p0}, Lcom/google/protobuf/n;->s()I
 
     .line 66
     .line 67
@@ -211,7 +211,7 @@
     add-int/2addr v2, v0
 
     .line 70
-    invoke-virtual {p0}, Lcom/google/protobuf/n;->t()I
+    invoke-virtual {p0}, Lcom/google/protobuf/n;->s()I
 
     .line 71
     .line 72
@@ -219,7 +219,7 @@
     move-result v0
 
     .line 74
-    invoke-virtual {p1}, Lcom/google/protobuf/n;->t()I
+    invoke-virtual {p1}, Lcom/google/protobuf/n;->s()I
 
     .line 75
     .line 76
@@ -405,7 +405,7 @@
     return-object v0
 .end method
 
-.method public l(I)B
+.method public k(I)B
     .locals 1
 
     .line 1
@@ -420,11 +420,11 @@
     return p1
 .end method
 
-.method public final m()Z
+.method public final l()Z
     .locals 4
 
     .line 1
-    invoke-virtual {p0}, Lcom/google/protobuf/n;->t()I
+    invoke-virtual {p0}, Lcom/google/protobuf/n;->s()I
 
     .line 2
     .line 3
@@ -476,11 +476,11 @@
     return v0
 .end method
 
-.method public final n()Lcom/google/protobuf/s;
+.method public final m()Lcom/google/protobuf/s;
     .locals 4
 
     .line 1
-    invoke-virtual {p0}, Lcom/google/protobuf/n;->t()I
+    invoke-virtual {p0}, Lcom/google/protobuf/n;->s()I
 
     .line 2
     .line 3
@@ -514,11 +514,11 @@
     return-object v0
 .end method
 
-.method public final o(II)I
+.method public final n(II)I
     .locals 3
 
     .line 1
-    invoke-virtual {p0}, Lcom/google/protobuf/n;->t()I
+    invoke-virtual {p0}, Lcom/google/protobuf/n;->s()I
 
     .line 2
     .line 3
@@ -568,7 +568,7 @@
     return p1
 .end method
 
-.method public final p(II)Lcom/google/protobuf/o;
+.method public final o(II)Lcom/google/protobuf/o;
     .locals 2
 
     .line 1
@@ -604,7 +604,7 @@
 
     .line 15
     .line 16
-    invoke-virtual {p0}, Lcom/google/protobuf/n;->t()I
+    invoke-virtual {p0}, Lcom/google/protobuf/n;->s()I
 
     .line 17
     .line 18
@@ -627,7 +627,7 @@
     return-object v0
 .end method
 
-.method public final q(Ljava/nio/charset/Charset;)Ljava/lang/String;
+.method public final p(Ljava/nio/charset/Charset;)Ljava/lang/String;
     .locals 4
 
     .line 1
@@ -635,7 +635,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lcom/google/protobuf/n;->t()I
+    invoke-virtual {p0}, Lcom/google/protobuf/n;->s()I
 
     .line 4
     .line 5
@@ -663,11 +663,11 @@
     return-object v0
 .end method
 
-.method public final s(Lcom/google/protobuf/w;)V
+.method public final r(Lcom/google/protobuf/w;)V
     .locals 3
 
     .line 1
-    invoke-virtual {p0}, Lcom/google/protobuf/n;->t()I
+    invoke-virtual {p0}, Lcom/google/protobuf/n;->s()I
 
     .line 2
     .line 3
@@ -695,6 +695,16 @@
     return-void
 .end method
 
+.method public s()I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return v0
+.end method
+
 .method public size()I
     .locals 1
 
@@ -706,15 +716,5 @@
     array-length v0, v0
 
     .line 4
-    return v0
-.end method
-
-.method public t()I
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
     return v0
 .end method

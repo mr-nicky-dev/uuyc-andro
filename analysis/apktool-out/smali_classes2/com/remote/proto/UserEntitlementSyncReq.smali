@@ -1,12 +1,12 @@
 .class public final Lcom/remote/proto/UserEntitlementSyncReq;
 .super Lcom/remote/proto/SendRpcRequest;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final n:Ljava/lang/String;
+.field public final d:Ljava/lang/String;
 
-.field public final o:J
+.field public final e:J
 
 
 # direct methods
@@ -18,7 +18,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -31,11 +31,11 @@
     .line 8
     .line 9
     .line 10
-    iput-object p1, p0, Lcom/remote/proto/UserEntitlementSyncReq;->n:Ljava/lang/String;
+    iput-object p1, p0, Lcom/remote/proto/UserEntitlementSyncReq;->d:Ljava/lang/String;
 
     .line 11
     .line 12
-    iput-wide p2, p0, Lcom/remote/proto/UserEntitlementSyncReq;->o:J
+    iput-wide p2, p0, Lcom/remote/proto/UserEntitlementSyncReq;->e:J
 
     .line 13
     .line 14
@@ -44,7 +44,7 @@
 
 
 # virtual methods
-.method public final Q()Lbc/i6;
+.method public final K0()Ldc/i6;
     .locals 26
 
     .line 1
@@ -52,27 +52,27 @@
 
     .line 2
     .line 3
-    new-instance v1, Lbc/i6;
+    new-instance v1, Ldc/i6;
 
     .line 4
     .line 5
-    new-instance v2, Lbc/A7;
+    new-instance v2, Ldc/A7;
 
     .line 6
     .line 7
-    iget-wide v3, v0, Lcom/remote/proto/UserEntitlementSyncReq;->o:J
+    iget-wide v3, v0, Lcom/remote/proto/UserEntitlementSyncReq;->e:J
 
     .line 8
     .line 9
-    sget-object v5, LUf/m;->d:LUf/m;
+    sget-object v5, LWf/m;->d:LWf/m;
 
     .line 10
     .line 11
-    iget-object v6, v0, Lcom/remote/proto/UserEntitlementSyncReq;->n:Ljava/lang/String;
+    iget-object v6, v0, Lcom/remote/proto/UserEntitlementSyncReq;->d:Ljava/lang/String;
 
     .line 12
     .line 13
-    invoke-direct {v2, v6, v3, v4, v5}, Lbc/A7;-><init>(Ljava/lang/String;JLUf/m;)V
+    invoke-direct {v2, v6, v3, v4, v5}, Ldc/A7;-><init>(Ljava/lang/String;JLWf/m;)V
 
     .line 14
     .line 15
@@ -160,7 +160,7 @@
 
     .line 50
     .line 51
-    invoke-direct/range {v1 .. v25}, Lbc/i6;-><init>(Lbc/D;Lbc/O4;Lbc/o3;Lbc/M0;Lbc/Q7;Lbc/y5;Lbc/W4;Lbc/s7;Lbc/W6;Lbc/I7;Lbc/y6;Lbc/s5;Lbc/e5;Lbc/w7;Lbc/e2;Lbc/M1;Lbc/J;Lbc/M5;Lbc/A7;Lbc/o5;Lbc/q1;Lbc/Q3;II)V
+    invoke-direct/range {v1 .. v25}, Ldc/i6;-><init>(Ldc/D;Ldc/O4;Ldc/o3;Ldc/M0;Ldc/Q7;Ldc/y5;Ldc/W4;Ldc/s7;Ldc/W6;Ldc/I7;Ldc/y6;Ldc/s5;Ldc/e5;Ldc/w7;Ldc/e2;Ldc/M1;Ldc/J;Ldc/M5;Ldc/A7;Ldc/o5;Ldc/q1;Ldc/Q3;II)V
 
     .line 52
     .line 53
@@ -168,7 +168,7 @@
     return-object v1
 .end method
 
-.method public final S(Lic/f;)Z
+.method public final M0(Lkc/f;)Z
     .locals 1
 
     .line 1
@@ -176,16 +176,16 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    sget-object v0, Lic/a;->L0:Lic/a;
+    sget-object v0, Lkc/a;->L0:Lkc/a;
 
     .line 7
     .line 8
-    invoke-static {p1, v0}, Lm5/a;->H(Lic/f;Lic/a;)Z
+    invoke-static {p1, v0}, LU3/f;->G(Lkc/f;Lkc/a;)Z
 
     .line 9
     .line 10

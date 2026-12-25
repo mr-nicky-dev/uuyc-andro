@@ -1,7 +1,7 @@
 package com.remote.app.ui.view;
 
-import Ne.j;
-import Oe.k;
+import Pe.j;
+import Qe.k;
 import android.content.Context;
 import android.graphics.Insets;
 import android.graphics.Rect;
@@ -15,33 +15,33 @@ import android.view.WindowManager;
 import android.view.WindowMetrics;
 import android.widget.FrameLayout;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ScreenSafeAreaView extends FrameLayout implements ViewTreeObserver.OnPreDrawListener {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public j f29422a;
+    public j f28638a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f29423b;
+    public int f28639b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f29424c;
+    public int f28640c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f29425d;
+    public int f28641d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f29426e;
+    public int f28642e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public int f29427f;
+    public int f28643f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public int f29428g;
+    public int f28644g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public boolean f29429h;
+    public boolean f28645h;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public ScreenSafeAreaView(Context context, AttributeSet attributeSet) {
@@ -56,14 +56,14 @@ public final class ScreenSafeAreaView extends FrameLayout implements ViewTreeObs
         WindowInsets windowInsets;
         View rootView = getRootView();
         k.d(rootView, "getRootView(...)");
-        int i10 = Build.VERSION.SDK_INT;
+        int i7 = Build.VERSION.SDK_INT;
         Rect rect = null;
         insets = null;
         insets = null;
         Insets insets2 = null;
         rect = null;
         rect = null;
-        if (i10 >= 30) {
+        if (i7 >= 30) {
             WindowInsets rootWindowInsets = rootView.getRootWindowInsets();
             if (rootWindowInsets != null && (insets = rootWindowInsets.getInsets(WindowInsets.Type.displayCutout())) != null) {
                 if (insets.left == 0 && insets.top == 0 && insets.right == 0 && insets.bottom == 0) {
@@ -83,7 +83,7 @@ public final class ScreenSafeAreaView extends FrameLayout implements ViewTreeObs
         } else {
             WindowInsets rootWindowInsets2 = rootView.getRootWindowInsets();
             if (rootWindowInsets2 != null) {
-                if (i10 >= 28) {
+                if (i7 >= 28) {
                     DisplayCutout displayCutout = rootWindowInsets2.getDisplayCutout();
                     rect = new Rect(displayCutout != null ? displayCutout.getSafeInsetLeft() : 0, displayCutout != null ? displayCutout.getSafeInsetTop() : 0, displayCutout != null ? displayCutout.getSafeInsetRight() : 0, displayCutout != null ? displayCutout.getSafeInsetBottom() : 0);
                 } else {
@@ -105,19 +105,19 @@ public final class ScreenSafeAreaView extends FrameLayout implements ViewTreeObs
         if ((width - paddingLeft) - paddingRight <= 0 || (height - paddingTop) - paddingBottom <= 0) {
             return;
         }
-        if (this.f29423b == width && this.f29424c == height && this.f29425d == paddingLeft && this.f29426e == paddingTop && this.f29427f == paddingRight && this.f29428g == paddingBottom) {
+        if (this.f28639b == width && this.f28640c == height && this.f28641d == paddingLeft && this.f28642e == paddingTop && this.f28643f == paddingRight && this.f28644g == paddingBottom) {
             return;
         }
-        this.f29423b = width;
-        this.f29424c = height;
-        this.f29425d = paddingLeft;
-        this.f29426e = paddingTop;
-        this.f29427f = paddingRight;
-        this.f29428g = paddingBottom;
-        this.f29429h = true;
-        j jVar = this.f29422a;
+        this.f28639b = width;
+        this.f28640c = height;
+        this.f28641d = paddingLeft;
+        this.f28642e = paddingTop;
+        this.f28643f = paddingRight;
+        this.f28644g = paddingBottom;
+        this.f28645h = true;
+        j jVar = this.f28638a;
         if (jVar != null) {
-            jVar.j(Integer.valueOf(width), Integer.valueOf(height), Integer.valueOf(paddingLeft), Integer.valueOf(paddingTop), Integer.valueOf(paddingRight), Integer.valueOf(paddingBottom));
+            jVar.i(Integer.valueOf(width), Integer.valueOf(height), Integer.valueOf(paddingLeft), Integer.valueOf(paddingTop), Integer.valueOf(paddingRight), Integer.valueOf(paddingBottom));
         }
     }
 
@@ -141,10 +141,10 @@ public final class ScreenSafeAreaView extends FrameLayout implements ViewTreeObs
     }
 
     public final void setOnSafeAreaChangedListener(j jVar) {
-        this.f29422a = jVar;
-        if (!this.f29429h || jVar == null) {
+        this.f28638a = jVar;
+        if (!this.f28645h || jVar == null) {
             return;
         }
-        jVar.j(Integer.valueOf(this.f29423b), Integer.valueOf(this.f29424c), Integer.valueOf(this.f29425d), Integer.valueOf(this.f29426e), Integer.valueOf(this.f29427f), Integer.valueOf(this.f29428g));
+        jVar.i(Integer.valueOf(this.f28639b), Integer.valueOf(this.f28640c), Integer.valueOf(this.f28641d), Integer.valueOf(this.f28642e), Integer.valueOf(this.f28643f), Integer.valueOf(this.f28644g));
     }
 }

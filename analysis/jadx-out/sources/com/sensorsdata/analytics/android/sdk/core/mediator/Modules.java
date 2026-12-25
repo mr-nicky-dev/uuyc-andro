@@ -1,10 +1,10 @@
 package com.sensorsdata.analytics.android.sdk.core.mediator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface Modules {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface Advert {
         public static final String METHOD_COMMIT_REQUEST_DEFERRED_DEEPLINK = "commitRequestDeferredDeeplink";
         public static final String METHOD_ENABLE_DEEPLINK_INSTALL_SOURCE = "enableDeepLinkInstallSource";
@@ -22,7 +22,7 @@ public interface Modules {
         public static final String MODULE_NAME = "sensors_analytics_module_advertisement";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface AutoTrack {
         public static final String METHOD_CLEAR_LAST_SCREENURL = "clearLastScreenUrl";
         public static final String METHOD_CLEAR_REFERRER_WHEN_APPEND = "clearReferrerWhenAppEnd";
@@ -60,7 +60,7 @@ public interface Modules {
         public static final String MODULE_NAME = "sensors_analytics_module_autotrack";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface Encrypt {
         public static final String METHOD_DECRYPT_AES = "decryptAES";
         public static final String METHOD_ENCRYPT_AES = "encryptAES";
@@ -75,7 +75,7 @@ public interface Modules {
         public static final String MODULE_NAME = "sensors_analytics_module_encrypt";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface Exposure {
         public static final String METHOD_ADD_EXPOSURE_VIEW = "addExposureView";
         public static final String METHOD_REMOVE_EXPOSURE_VIEW = "removeExposureView";
@@ -84,12 +84,12 @@ public interface Modules {
         public static final String MODULE_NAME = "sensors_analytics_module_exposure";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface Push {
         public static final String MODULE_NAME = "sensors_analytics_module_push";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface Visual {
         public static final String METHOD_ADD_VISUAL_JAVASCRIPTINTERFACE = "addVisualJavascriptInterface";
         public static final String METHOD_FLUTTER_GET_APPVISUAL_CONFIG = "flutterGetAppVisualConfig";
@@ -108,7 +108,7 @@ public interface Modules {
         public static final String MODULE_NAME = "sensors_analytics_module_visual";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface WebView {
         public static final String METHOD_SHOWUP_WEBVIEW = "showUpWebView";
         public static final String METHOD_SHOWUP_X5WEBVIEW = "showUpX5WebView";

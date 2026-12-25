@@ -1,89 +1,143 @@
 package Nf;
 
-import com.netease.ntunisdk.okhttp3.internal.http2.Header;
-import com.xiaomi.mipush.sdk.Constants;
+import E0.k;
+import If.A;
+import If.B;
+import If.r;
+import If.w;
+import If.z;
+import Mf.i;
+import Pf.C0709a;
+import Wf.AbstractC0910b;
+import java.io.IOException;
+import java.net.ProtocolException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class b {
-
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final Uf.m f10033d;
-
-    /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final Uf.m f10034e;
-
-    /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static final Uf.m f10035f;
-
-    /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public static final Uf.m f10036g;
-
-    /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public static final Uf.m f10037h;
-
-    /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public static final Uf.m f10038i;
-
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Uf.m f10039a;
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Uf.m f10040b;
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final int f10041c;
-
-    static {
-        Uf.m mVar = Uf.m.f14340d;
-        f10033d = Q4.a.r(Constants.COLON_SEPARATOR);
-        f10034e = Q4.a.r(Header.RESPONSE_STATUS_UTF8);
-        f10035f = Q4.a.r(Header.TARGET_METHOD_UTF8);
-        f10036g = Q4.a.r(Header.TARGET_PATH_UTF8);
-        f10037h = Q4.a.r(Header.TARGET_SCHEME_UTF8);
-        f10038i = Q4.a.r(Header.TARGET_AUTHORITY_UTF8);
-    }
-
-    public b(Uf.m mVar, Uf.m mVar2) {
-        Oe.k.e(mVar, "name");
-        Oe.k.e(mVar2, "value");
-        this.f10039a = mVar;
-        this.f10040b = mVar2;
-        this.f10041c = mVar2.d() + mVar.d() + 32;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+public final class b implements r {
+    @Override // If.r
+    public final A a(f fVar) throws IOException {
+        z zVarB;
+        IOException iOException;
+        k kVar = (k) fVar.f10237h;
+        Qe.k.b(kVar);
+        i iVar = (i) kVar.f4901b;
+        d dVar = (d) kVar.f4903d;
+        Mf.k kVar2 = (Mf.k) kVar.f4904e;
+        w wVar = (w) fVar.f10238i;
+        p000a.a aVar = wVar.f8071d;
+        long jCurrentTimeMillis = System.currentTimeMillis();
+        try {
+            try {
+                dVar.c(wVar);
+                boolean z = true;
+                try {
+                    if (!io.sentry.config.a.G(wVar.f8069b) || aVar == null) {
+                        iVar.h(kVar, true, false, null);
+                        zVarB = null;
+                    } else {
+                        if ("100-continue".equalsIgnoreCase(wVar.f8070c.a("Expect"))) {
+                            try {
+                                dVar.flushRequest();
+                                zVarB = kVar.B(true);
+                            } catch (IOException e5) {
+                                kVar.F(e5);
+                                throw e5;
+                            }
+                        } else {
+                            zVarB = null;
+                        }
+                        if (zVarB == null) {
+                            p000a.a aVar2 = wVar.f8071d;
+                            Qe.k.b(aVar2);
+                            long jY = aVar2.y();
+                            Wf.A aB = AbstractC0910b.b(new Mf.c(kVar, dVar.e(wVar, jY), jY));
+                            aVar.W(aB);
+                            aB.close();
+                        } else {
+                            iVar.h(kVar, true, false, null);
+                            if (kVar2.f9855g == null) {
+                                z = false;
+                            }
+                            if (!z) {
+                                dVar.a().k();
+                            }
+                        }
+                    }
+                    try {
+                        dVar.finishRequest();
+                        iOException = null;
+                    } catch (IOException e8) {
+                        kVar.F(e8);
+                        throw e8;
+                    }
+                } catch (IOException e10) {
+                    e = e10;
+                    if ((e instanceof C0709a) || !kVar.f4900a) {
+                        throw e;
+                    }
+                    iOException = e;
+                }
+            } catch (IOException e11) {
+                kVar.F(e11);
+                throw e11;
+            }
+        } catch (IOException e12) {
+            e = e12;
+            zVarB = null;
         }
-        if (!(obj instanceof b)) {
-            return false;
+        if (zVarB == null) {
+            try {
+                zVarB = kVar.B(false);
+                Qe.k.b(zVarB);
+            } catch (IOException e13) {
+                if (iOException == null) {
+                    throw e13;
+                }
+                Se.b.c(iOException, e13);
+                throw iOException;
+            }
         }
-        b bVar = (b) obj;
-        return Oe.k.a(this.f10039a, bVar.f10039a) && Oe.k.a(this.f10040b, bVar.f10040b);
-    }
-
-    public final int hashCode() {
-        return this.f10040b.hashCode() + (this.f10039a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return this.f10039a.s() + ": " + this.f10040b.s();
-    }
-
-    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
-    public b(String str, String str2) {
-        this(Q4.a.r(str), Q4.a.r(str2));
-        Oe.k.e(str, "name");
-        Oe.k.e(str2, "value");
-        Uf.m mVar = Uf.m.f14340d;
-    }
-
-    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
-    public b(Uf.m mVar, String str) {
-        this(mVar, Q4.a.r(str));
-        Oe.k.e(mVar, "name");
-        Oe.k.e(str, "value");
-        Uf.m mVar2 = Uf.m.f14340d;
+        zVarB.f8079a = wVar;
+        zVarB.f8083e = kVar2.f9853e;
+        zVarB.k = jCurrentTimeMillis;
+        zVarB.f8088l = System.currentTimeMillis();
+        A a10 = zVarB.a();
+        int i7 = a10.f7889d;
+        if (i7 == 100 || (102 <= i7 && i7 < 200)) {
+            z zVarB2 = kVar.B(false);
+            Qe.k.b(zVarB2);
+            zVarB2.f8079a = wVar;
+            zVarB2.f8083e = kVar2.f9853e;
+            zVarB2.k = jCurrentTimeMillis;
+            zVarB2.f8088l = System.currentTimeMillis();
+            a10 = zVarB2.a();
+            i7 = a10.f7889d;
+        }
+        z zVarE = a10.e();
+        try {
+            String strC = A.c(a10, "Content-Type");
+            long jB = dVar.b(a10);
+            zVarE.f8085g = new B(strC, jB, AbstractC0910b.c(new Mf.d(kVar, dVar.d(a10), jB)), 1);
+            A a11 = zVarE.a();
+            if ("close".equalsIgnoreCase(a11.f7886a.f8070c.a("Connection")) || "close".equalsIgnoreCase(A.c(a11, "Connection"))) {
+                dVar.a().k();
+            }
+            if (i7 == 204 || i7 == 205) {
+                B b4 = a11.f7892g;
+                if ((b4 != null ? b4.e() : -1L) > 0) {
+                    StringBuilder sb2 = new StringBuilder("HTTP ");
+                    sb2.append(i7);
+                    sb2.append(" had non-zero Content-Length: ");
+                    B b10 = a11.f7892g;
+                    sb2.append(b10 != null ? Long.valueOf(b10.e()) : null);
+                    throw new ProtocolException(sb2.toString());
+                }
+            }
+            return a11;
+        } catch (IOException e14) {
+            kVar.F(e14);
+            throw e14;
+        }
     }
 }

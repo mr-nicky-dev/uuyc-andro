@@ -37,14 +37,14 @@ public final class ConnectionPool {
 
     private int pruneAndGetAllocationCount(RealConnection realConnection, long j) {
         List<Reference<StreamAllocation>> list = realConnection.allocations;
-        int i10 = 0;
-        while (i10 < list.size()) {
-            Reference<StreamAllocation> reference = list.get(i10);
+        int i7 = 0;
+        while (i7 < list.size()) {
+            Reference<StreamAllocation> reference = list.get(i7);
             if (reference.get() != null) {
-                i10++;
+                i7++;
             } else {
                 Platform.get().logCloseableLeak("A connection to " + realConnection.route().address().url() + " was leaked. Did you forget to close a response body?", ((StreamAllocation.StreamAllocationReference) reference).callStackTrace);
-                list.remove(i10);
+                list.remove(i7);
                 realConnection.noNewStreams = true;
                 if (list.isEmpty()) {
                     realConnection.idleAtNanos = j - this.keepAliveDurationNs;
@@ -60,13 +60,13 @@ public final class ConnectionPool {
             try {
                 RealConnection realConnection = null;
                 long j10 = Long.MIN_VALUE;
+                int i7 = 0;
                 int i10 = 0;
-                int i11 = 0;
                 for (RealConnection realConnection2 : this.connections) {
                     if (pruneAndGetAllocationCount(realConnection2, j) > 0) {
-                        i11++;
-                    } else {
                         i10++;
+                    } else {
+                        i7++;
                         long j11 = j - realConnection2.idleAtNanos;
                         if (j11 > j10) {
                             realConnection = realConnection2;
@@ -75,11 +75,11 @@ public final class ConnectionPool {
                     }
                 }
                 long j12 = this.keepAliveDurationNs;
-                if (j10 < j12 && i10 <= this.maxIdleConnections) {
-                    if (i10 > 0) {
+                if (j10 < j12 && i7 <= this.maxIdleConnections) {
+                    if (i7 > 0) {
                         return j12 - j10;
                     }
-                    if (i11 > 0) {
+                    if (i10 > 0) {
                         return j12;
                     }
                     this.cleanupRunning = false;
@@ -152,15 +152,15 @@ public final class ConnectionPool {
     }
 
     public synchronized int idleConnectionCount() {
-        int i10;
+        int i7;
         Iterator<RealConnection> it = this.connections.iterator();
-        i10 = 0;
+        i7 = 0;
         while (it.hasNext()) {
             if (it.next().allocations.isEmpty()) {
-                i10++;
+                i7++;
             }
         }
-        return i10;
+        return i7;
     }
 
     public void put(RealConnection realConnection) {
@@ -171,7 +171,7 @@ public final class ConnectionPool {
         this.connections.add(realConnection);
     }
 
-    public ConnectionPool(int i10, long j, TimeUnit timeUnit) {
+    public ConnectionPool(int i7, long j, TimeUnit timeUnit) {
         this.cleanupRunnable = new Runnable() { // from class: com.netease.ntunisdk.okhttp3.ConnectionPool.1
             @Override // java.lang.Runnable
             public void run() {
@@ -195,7 +195,7 @@ public final class ConnectionPool {
         };
         this.connections = new ArrayDeque();
         this.routeDatabase = new RouteDatabase();
-        this.maxIdleConnections = i10;
+        this.maxIdleConnections = i7;
         this.keepAliveDurationNs = timeUnit.toNanos(j);
         if (j <= 0) {
             throw new IllegalArgumentException(b.f(j, "keepAliveDuration <= 0: "));

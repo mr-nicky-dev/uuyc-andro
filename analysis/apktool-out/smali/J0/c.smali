@@ -1,11 +1,11 @@
 .class public abstract LJ0/c;
-.super Lze/d;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LBe/d;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/List;
 .implements Ljava/util/Collection;
-.implements LPe/a;
+.implements LRe/a;
 
 
 # virtual methods
@@ -16,7 +16,7 @@
     .locals 1
 
     .line 1
-    invoke-virtual {p0, p1}, Lze/d;->indexOf(Ljava/lang/Object;)I
+    invoke-virtual {p0, p1}, LBe/d;->indexOf(Ljava/lang/Object;)I
 
     .line 2
     .line 3
@@ -144,7 +144,7 @@
     .locals 1
 
     .line 1
-    invoke-virtual {p0}, LJ0/c;->l()LJ0/f;
+    invoke-virtual {p0}, LJ0/c;->k()LJ0/g;
 
     .line 2
     .line 3
@@ -152,12 +152,12 @@
     move-result-object v0
 
     .line 5
-    invoke-virtual {v0, p1}, LJ0/f;->addAll(Ljava/util/Collection;)Z
+    invoke-virtual {v0, p1}, LJ0/g;->addAll(Ljava/util/Collection;)Z
 
     .line 6
     .line 7
     .line 8
-    invoke-virtual {v0}, LJ0/f;->f()LJ0/c;
+    invoke-virtual {v0}, LJ0/g;->f()LJ0/c;
 
     .line 9
     .line 10
@@ -175,7 +175,7 @@
     const/4 v0, 0x0
 
     .line 2
-    invoke-virtual {p0, v0}, Lze/d;->listIterator(I)Ljava/util/ListIterator;
+    invoke-virtual {p0, v0}, LBe/d;->listIterator(I)Ljava/util/ListIterator;
 
     .line 3
     .line 4
@@ -186,7 +186,10 @@
     return-object v0
 .end method
 
-.method public abstract l()LJ0/f;
+.method public abstract k()LJ0/g;
+.end method
+
+.method public abstract l(LJ0/b;)LJ0/c;
 .end method
 
 .method public final listIterator()Ljava/util/ListIterator;
@@ -196,7 +199,7 @@
     const/4 v0, 0x0
 
     .line 2
-    invoke-virtual {p0, v0}, Lze/d;->listIterator(I)Ljava/util/ListIterator;
+    invoke-virtual {p0, v0}, LBe/d;->listIterator(I)Ljava/util/ListIterator;
 
     .line 3
     .line 4
@@ -207,13 +210,10 @@
     return-object v0
 .end method
 
-.method public abstract m(LJ0/b;)LJ0/c;
+.method public abstract m(I)LJ0/c;
 .end method
 
-.method public abstract n(I)LJ0/c;
-.end method
-
-.method public abstract o(ILjava/lang/Object;)LJ0/c;
+.method public abstract n(ILjava/lang/Object;)LJ0/c;
 .end method
 
 .method public final subList(II)Ljava/util/List;

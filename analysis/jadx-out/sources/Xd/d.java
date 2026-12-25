@@ -1,35 +1,34 @@
 package Xd;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+import android.view.View;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class d {
+public final class d implements p319w3.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final d f15831a;
+    public final LinearLayout f15819a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final d f15832b;
+    public final TextView f15820b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final /* synthetic */ d[] f15833c;
+    public final TextView f15821c;
 
-    static {
-        d dVar = new d("CENTER", 0);
-        f15831a = dVar;
-        d dVar2 = new d("TOP", 1);
-        f15832b = dVar2;
-        d[] dVarArr = {dVar, dVar2};
-        f15833c = dVarArr;
-        D5.a.A(dVarArr);
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final TextView f15822d;
+
+    public d(LinearLayout linearLayout, TextView textView, TextView textView2, TextView textView3) {
+        this.f15819a = linearLayout;
+        this.f15820b = textView;
+        this.f15821c = textView2;
+        this.f15822d = textView3;
     }
 
-    public static d valueOf(String str) {
-        return (d) Enum.valueOf(d.class, str);
-    }
-
-    public static d[] values() {
-        return (d[]) f15833c.clone();
+    @Override // p319w3.a
+    public final View getRoot() {
+        return this.f15819a;
     }
 }

@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/replay/m;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lt4/c;
@@ -19,7 +19,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -59,7 +59,7 @@
     .line 21
     .line 22
     .line 23
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 24
     .line 25
@@ -255,7 +255,7 @@
     .end packed-switch
 .end method
 
-.method public u()Lef/G;
+.method public g()Lgf/G;
     .locals 1
 
     .line 1
@@ -263,7 +263,7 @@
 
     .line 2
     .line 3
-    check-cast v0, Lef/H;
+    check-cast v0, Lgf/H;
 
     .line 4
     .line 5

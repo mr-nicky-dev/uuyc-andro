@@ -8,31 +8,31 @@ import java.util.List;
 public interface PushObserver {
     public static final PushObserver CANCEL = new PushObserver() { // from class: com.netease.ntunisdk.okhttp3.internal.http2.PushObserver.1
         @Override // com.netease.ntunisdk.okhttp3.internal.http2.PushObserver
-        public boolean onData(int i10, BufferedSource bufferedSource, int i11, boolean z) throws IOException {
-            bufferedSource.skip(i11);
+        public boolean onData(int i7, BufferedSource bufferedSource, int i10, boolean z) throws IOException {
+            bufferedSource.skip(i10);
             return true;
         }
 
         @Override // com.netease.ntunisdk.okhttp3.internal.http2.PushObserver
-        public boolean onHeaders(int i10, List<Header> list, boolean z) {
+        public boolean onHeaders(int i7, List<Header> list, boolean z) {
             return true;
         }
 
         @Override // com.netease.ntunisdk.okhttp3.internal.http2.PushObserver
-        public boolean onRequest(int i10, List<Header> list) {
+        public boolean onRequest(int i7, List<Header> list) {
             return true;
         }
 
         @Override // com.netease.ntunisdk.okhttp3.internal.http2.PushObserver
-        public void onReset(int i10, ErrorCode errorCode) {
+        public void onReset(int i7, ErrorCode errorCode) {
         }
     };
 
-    boolean onData(int i10, BufferedSource bufferedSource, int i11, boolean z) throws IOException;
+    boolean onData(int i7, BufferedSource bufferedSource, int i10, boolean z) throws IOException;
 
-    boolean onHeaders(int i10, List<Header> list, boolean z);
+    boolean onHeaders(int i7, List<Header> list, boolean z);
 
-    boolean onRequest(int i10, List<Header> list);
+    boolean onRequest(int i7, List<Header> list);
 
-    void onReset(int i10, ErrorCode errorCode);
+    void onReset(int i7, ErrorCode errorCode);
 }

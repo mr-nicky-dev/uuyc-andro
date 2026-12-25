@@ -4,7 +4,7 @@ import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class DataBuffer implements Parcelable {
     public static final Parcelable.Creator<DataBuffer> CREATOR = new Parcelable.Creator<DataBuffer>() { // from class: com.hihonor.push.framework.aidl.DataBuffer.1
@@ -16,8 +16,8 @@ public class DataBuffer implements Parcelable {
 
         /* JADX WARN: Can't rename method to resolve collision */
         @Override // android.os.Parcelable.Creator
-        public DataBuffer[] newArray(int i10) {
-            return new DataBuffer[i10];
+        public DataBuffer[] newArray(int i7) {
+            return new DataBuffer[i7];
         }
     };
     public Bundle body;
@@ -60,7 +60,7 @@ public class DataBuffer implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         parcel.writeString(this.eventType);
         parcel.writeBundle(this.header);
         parcel.writeBundle(this.body);

@@ -1,6 +1,6 @@
 .class public final Lt3/g;
 .super Lt3/C;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -199,7 +199,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {v0, p1, p2}, LO4/c;->B0(Landroid/view/View;F)V
+    invoke-virtual {v0, p1, p2}, Lio/sentry/config/a;->J(Landroid/view/View;F)V
 
     .line 10
     .line 11
@@ -244,11 +244,11 @@
     .line 30
     .line 31
     .line 32
-    new-instance p3, LD9/K0;
+    new-instance p3, LE9/I0;
 
     .line 33
     .line 34
-    invoke-direct {p3, v0, p1}, LD9/K0;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p3, v0, p1}, LE9/I0;-><init>(ILjava/lang/Object;)V
 
     .line 35
     .line 36
@@ -282,7 +282,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {v1, p1}, LO4/c;->g0(Landroid/view/View;)F
+    invoke-virtual {v1, p1}, Lio/sentry/config/a;->q(Landroid/view/View;)F
 
     .line 11
     .line 12

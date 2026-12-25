@@ -1,6 +1,6 @@
 .class public final Lio/sentry/transport/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/cache/d;
@@ -33,7 +33,7 @@
 
 
 # virtual methods
-.method public final e(LU3/l;)V
+.method public final e(LU3/e;Lio/sentry/G;)V
     .locals 0
 
     .line 1
@@ -55,7 +55,7 @@
     return-object v0
 .end method
 
-.method public final j(LU3/l;Lio/sentry/G;)V
+.method public final x(LU3/e;)V
     .locals 0
 
     .line 1

@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/O;
 .super Ljava/util/TimerTask;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -1673,7 +1673,7 @@
 
     .line 753
     .line 754
-    invoke-interface {v3, v1}, Lio/sentry/transport/o;->i(Lio/sentry/transport/p;)V
+    invoke-interface {v3, v1}, Lio/sentry/transport/o;->h(Lio/sentry/transport/p;)V
 
     .line 755
     .line 756

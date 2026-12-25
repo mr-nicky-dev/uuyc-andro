@@ -1,5 +1,6 @@
 package p210o8;
 
+import F.h;
 import android.net.SSLCertificateSocketFactory;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 import java.io.IOException;
@@ -10,18 +11,17 @@ import javax.net.ssl.SSLPeerUnverifiedException;
 import javax.net.ssl.SSLSession;
 import javax.net.ssl.SSLSocket;
 import javax.net.ssl.SSLSocketFactory;
-import p118i1.c;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d extends SSLSocketFactory {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final HttpsURLConnection f42783a;
+    public final HttpsURLConnection f43182a;
 
     public d(HttpsURLConnection httpsURLConnection) {
-        this.f42783a = httpsURLConnection;
+        this.f43182a = httpsURLConnection;
     }
 
     @Override // javax.net.SocketFactory
@@ -40,28 +40,28 @@ public final class d extends SSLSocketFactory {
     }
 
     @Override // javax.net.SocketFactory
-    public final Socket createSocket(String str, int i10) {
+    public final Socket createSocket(String str, int i7) {
         return null;
     }
 
     @Override // javax.net.SocketFactory
-    public final Socket createSocket(String str, int i10, InetAddress inetAddress, int i11) {
+    public final Socket createSocket(String str, int i7, InetAddress inetAddress, int i10) {
         return null;
     }
 
     @Override // javax.net.SocketFactory
-    public final Socket createSocket(InetAddress inetAddress, int i10) {
+    public final Socket createSocket(InetAddress inetAddress, int i7) {
         return null;
     }
 
     @Override // javax.net.SocketFactory
-    public final Socket createSocket(InetAddress inetAddress, int i10, InetAddress inetAddress2, int i11) {
+    public final Socket createSocket(InetAddress inetAddress, int i7, InetAddress inetAddress2, int i10) {
         return null;
     }
 
     @Override // javax.net.ssl.SSLSocketFactory
-    public final Socket createSocket(Socket socket, String str, int i10, boolean z) throws IOException {
-        HttpsURLConnection httpsURLConnection = this.f42783a;
+    public final Socket createSocket(Socket socket, String str, int i7, boolean z) throws IOException {
+        HttpsURLConnection httpsURLConnection = this.f43182a;
         String requestProperty = httpsURLConnection.getRequestProperty("Host");
         if (requestProperty != null) {
             str = requestProperty;
@@ -70,16 +70,16 @@ public final class d extends SSLSocketFactory {
             socket.close();
         }
         SSLCertificateSocketFactory sSLCertificateSocketFactory = (SSLCertificateSocketFactory) SSLCertificateSocketFactory.getDefault(PushConstants.WORK_RECEIVER_EVENT_CORE_ERROR);
-        c.B("TlsSniSocketFactory [createSocket] host = " + str + ", port = " + i10);
-        SSLSocket sSLSocket = (SSLSocket) sSLCertificateSocketFactory.createSocket(str, i10);
+        h.z("TlsSniSocketFactory [createSocket] host = " + str + ", port = " + i7);
+        SSLSocket sSLSocket = (SSLSocket) sSLCertificateSocketFactory.createSocket(str, i7);
         sSLSocket.setEnabledProtocols(sSLSocket.getSupportedProtocols());
-        c.B("TlsSniSocketFactory [createSocket] Setting SNI hostname");
+        h.z("TlsSniSocketFactory [createSocket] Setting SNI hostname");
         sSLCertificateSocketFactory.setHostname(sSLSocket, str);
         SSLSession session = sSLSocket.getSession();
         if (httpsURLConnection.getHostnameVerifier().verify(str, session)) {
-            c.B("TlsSniSocketFactory [createSocket] Established " + session.getProtocol() + " connection with " + session.getPeerHost() + " using " + session.getCipherSuite());
+            h.z("TlsSniSocketFactory [createSocket] Established " + session.getProtocol() + " connection with " + session.getPeerHost() + " using " + session.getCipherSuite());
             return sSLSocket;
         }
-        throw new SSLPeerUnverifiedException(AbstractC2594p.d("Cannot verify hostname: ", str));
+        throw new SSLPeerUnverifiedException(AbstractC2552p.d("Cannot verify hostname: ", str));
     }
 }

@@ -1,6 +1,6 @@
 .class public final LH2/l;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroidx/lifecycle/DefaultLifecycleObserver;
@@ -83,14 +83,14 @@
     .line 24
     .line 25
     :goto_0
-    new-instance v0, LH2/o;
+    new-instance v0, LH2/n;
 
     .line 26
     .line 27
     const/4 v1, 0x0
 
     .line 28
-    invoke-direct {v0, v1}, LH2/o;-><init>(I)V
+    invoke-direct {v0, v1}, LH2/n;-><init>(I)V
 
     .line 29
     .line 30

@@ -8,25 +8,25 @@ import android.text.Spannable;
 import android.widget.TextView;
 import java.lang.ref.WeakReference;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c extends H2.i implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final WeakReference f7859a;
+    public final WeakReference f8157a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final WeakReference f7860b;
+    public final WeakReference f8158b;
 
     public c(TextView textView, d dVar) {
-        this.f7859a = new WeakReference(textView);
-        this.f7860b = new WeakReference(dVar);
+        this.f8157a = new WeakReference(textView);
+        this.f8158b = new WeakReference(dVar);
     }
 
     @Override // H2.i
     public final void b() {
         Handler handler;
-        TextView textView = (TextView) this.f7859a.get();
+        TextView textView = (TextView) this.f8157a.get();
         if (textView == null || (handler = textView.getHandler()) == null) {
             return;
         }
@@ -37,8 +37,8 @@ public final class c extends H2.i implements Runnable {
     public final void run() {
         InputFilter[] filters;
         int length;
-        TextView textView = (TextView) this.f7859a.get();
-        InputFilter inputFilter = (InputFilter) this.f7860b.get();
+        TextView textView = (TextView) this.f8157a.get();
+        InputFilter inputFilter = (InputFilter) this.f8158b.get();
         if (inputFilter == null || textView == null || (filters = textView.getFilters()) == null) {
             return;
         }

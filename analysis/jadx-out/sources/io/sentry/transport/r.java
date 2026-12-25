@@ -1,21 +1,23 @@
 package io.sentry.transport;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class r extends O4.c {
-    public final int j;
+public final class r extends Z4.a {
 
-    public r(int i10) {
-        this.j = i10;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final int f39509b;
+
+    public r(int i7) {
+        this.f39509b = i7;
     }
 
-    @Override // O4.c
-    public final int f0() {
-        return this.j;
+    @Override // Z4.a
+    public final int r() {
+        return this.f39509b;
     }
 
-    @Override // O4.c
-    public final boolean o0() {
+    @Override // Z4.a
+    public final boolean t() {
         return false;
     }
 }

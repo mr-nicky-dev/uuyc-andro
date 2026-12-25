@@ -10,7 +10,7 @@ import java.io.IOException;
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static String f26787a;
+    private static String f26016a;
 
     public static k a(com.meizu.cloud.pushsdk.c.a.b bVar) throws com.meizu.cloud.pushsdk.c.b.a {
         try {
@@ -78,10 +78,10 @@ public final class a {
         String strH;
         com.meizu.cloud.pushsdk.c.c.c cVarO;
         if (bVar.h() == null) {
-            String str = f26787a;
+            String str = f26016a;
             if (str != null) {
                 bVar.a(str);
-                strH = f26787a;
+                strH = f26016a;
             }
             cVarO = bVar.o();
             if (cVarO != null) {

@@ -1,9 +1,10 @@
 package com.sensorsdata.analytics.android.sdk.encrypt.biz;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.text.TextUtils;
 import com.heytap.mcssdk.constant.b;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.sensorsdata.analytics.android.sdk.SAConfigOptions;
 import com.sensorsdata.analytics.android.sdk.SALog;
 import com.sensorsdata.analytics.android.sdk.core.SAContextManager;
@@ -20,9 +21,8 @@ import com.xiaomi.mipush.sdk.Constants;
 import java.util.List;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SecretKeyManager {
     private static SecretKeyManager INSTANCE = null;
@@ -75,8 +75,8 @@ public class SecretKeyManager {
                 }
                 secreteKey.key = jSONObject.optString("public_key");
                 secreteKey.symmetricEncryptType = "AES";
-                if (jSONObject.has(b.f25274b)) {
-                    String strOptString2 = jSONObject.optString(b.f25274b);
+                if (jSONObject.has(b.f24507b)) {
+                    String strOptString2 = jSONObject.optString(b.f24507b);
                     secreteKey.key = strOptString2 + Constants.COLON_SEPARATOR + secreteKey.key;
                     secreteKey.asymmetricEncryptType = strOptString2;
                 } else {
@@ -91,23 +91,23 @@ public class SecretKeyManager {
 
     private SecreteKey readAppKey() {
         String str;
-        int i10;
+        int i7;
         String str2;
         String str3;
         SecreteKey secreteKeyLoadSecretKey = this.mPersistentSecretKey.loadSecretKey();
         if (secreteKeyLoadSecretKey != null) {
             str = secreteKeyLoadSecretKey.key;
-            i10 = secreteKeyLoadSecretKey.version;
+            i7 = secreteKeyLoadSecretKey.version;
             str3 = secreteKeyLoadSecretKey.symmetricEncryptType;
             str2 = secreteKeyLoadSecretKey.asymmetricEncryptType;
         } else {
             str = "";
-            i10 = 0;
+            i7 = 0;
             str2 = "";
             str3 = str2;
         }
-        SALog.i(TAG, AbstractC0978a.o(c0.i(i10, "readAppKey [key = ", str, " ,v = ", " ,symmetricEncryptType = "), str3, " ,asymmetricEncryptType = ", str2, "]"));
-        return new SecreteKey(str, i10, str3, str2);
+        SALog.i(TAG, AbstractC0945a.o(e.i(i7, "readAppKey [key = ", str, " ,v = ", " ,symmetricEncryptType = "), str3, " ,asymmetricEncryptType = ", str2, "]"));
+        return new SecreteKey(str, i7, str3, str2);
     }
 
     private SecreteKey readLocalKey() throws JSONException {
@@ -127,7 +127,7 @@ public class SecretKeyManager {
             str = strOptString3;
             strOptString = jSONObject.optString("asymmetricEncryptType", "");
         }
-        SALog.i(TAG, AbstractC0978a.o(c0.i(iOptInt, "readLocalKey [key = ", str, " ,v = ", " ,symmetricEncryptType = "), strOptString2, " ,asymmetricEncryptType = ", strOptString, "]"));
+        SALog.i(TAG, AbstractC0945a.o(e.i(iOptInt, "readLocalKey [key = ", str, " ,v = ", " ,symmetricEncryptType = "), strOptString2, " ,asymmetricEncryptType = ", strOptString, "]"));
         return new SecreteKey(str, iOptInt, strOptString2, strOptString);
     }
 
@@ -187,7 +187,7 @@ public class SecretKeyManager {
                 if (encryptors != null && !encryptors.isEmpty()) {
                     JSONObject jSONObjectOptJSONObject = jSONObject.optJSONObject("key_v2");
                     if (jSONObjectOptJSONObject != null) {
-                        String[] strArrSplit = jSONObjectOptJSONObject.optString(b.f25274b).split("\\+");
+                        String[] strArrSplit = jSONObjectOptJSONObject.optString(b.f24507b).split("\\+");
                         if (strArrSplit.length == 2) {
                             String str2 = strArrSplit[0];
                             String str3 = strArrSplit[1];

@@ -8,12 +8,12 @@ import com.xiaomi.push.ix;
 import com.xiaomi.push.ja;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class o {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile o f30991a;
+    private static volatile o f30208a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final Context f76a;
@@ -23,18 +23,18 @@ public class o {
     }
 
     private static o a(Context context) {
-        if (f30991a == null) {
+        if (f30208a == null) {
             synchronized (o.class) {
                 try {
-                    if (f30991a == null) {
-                        f30991a = new o(context);
+                    if (f30208a == null) {
+                        f30208a = new o(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f30991a;
+        return f30208a;
     }
 
     public static void b(Context context, ix ixVar, boolean z) {
@@ -50,10 +50,10 @@ public class o {
     }
 
     public static void e(Context context, ix ixVar, boolean z) {
-        b bVarM213a = b.m213a(context);
-        if (TextUtils.isEmpty(bVarM213a.m221c()) || TextUtils.isEmpty(bVarM213a.d())) {
+        b bVarM212a = b.m212a(context);
+        if (TextUtils.isEmpty(bVarM212a.m220c()) || TextUtils.isEmpty(bVarM212a.d())) {
             a(context).a(ixVar, 6, z);
-        } else if (bVarM213a.m225f()) {
+        } else if (bVarM212a.m224f()) {
             a(context).a(ixVar, 7, z);
         } else {
             a(context).a(ixVar, 5, z);
@@ -68,18 +68,18 @@ public class o {
         a(context).a(ixVar, 0, true);
     }
 
-    private void a(ix ixVar, int i10, boolean z) {
-        if (com.xiaomi.push.j.m671a(this.f76a) || !com.xiaomi.push.j.m670a() || ixVar == null || ixVar.f651a != ib.SendMessage || ixVar.m652a() == null || !z) {
+    private void a(ix ixVar, int i7, boolean z) {
+        if (com.xiaomi.push.j.m670a(this.f76a) || !com.xiaomi.push.j.m669a() || ixVar == null || ixVar.f651a != ib.SendMessage || ixVar.m651a() == null || !z) {
             return;
         }
-        com.xiaomi.channel.commonutils.logger.b.m165a("click to start activity result:" + String.valueOf(i10));
-        ja jaVar = new ja(ixVar.m652a().m618a(), false);
+        com.xiaomi.channel.commonutils.logger.b.m164a("click to start activity result:" + String.valueOf(i7));
+        ja jaVar = new ja(ixVar.m651a().m617a(), false);
         jaVar.c(il.SDK_START_ACTIVITY.f531a);
-        jaVar.b(ixVar.m653a());
+        jaVar.b(ixVar.m652a());
         jaVar.d(ixVar.f658b);
         HashMap map = new HashMap();
         jaVar.f671a = map;
-        map.put("result", String.valueOf(i10));
+        map.put("result", String.valueOf(i7));
         ak.a(this.f76a).a(jaVar, ib.Notification, false, false, null, true, ixVar.f658b, ixVar.f654a, true, false);
     }
 }

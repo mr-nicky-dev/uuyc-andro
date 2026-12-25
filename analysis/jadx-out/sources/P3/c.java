@@ -1,16 +1,17 @@
 package P3;
 
-import L3.C0582a;
-import L3.C0584c;
+import Be.m;
+import L3.C0595a;
+import L3.C0597c;
 import L3.q;
-import M3.InterfaceC0600h;
-import Oe.k;
+import M3.InterfaceC0612g;
+import Qe.k;
 import U3.h;
 import U3.i;
 import U3.j;
 import U3.o;
 import U3.p;
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.app.job.JobInfo;
 import android.app.job.JobScheduler;
 import android.content.ComponentName;
@@ -23,52 +24,51 @@ import androidx.work.impl.WorkDatabase_Impl;
 import androidx.work.impl.background.systemjob.SystemJobService;
 import io.sentry.A1;
 import io.sentry.E2;
-import io.sentry.InterfaceC2066g0;
+import io.sentry.InterfaceC2069g0;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Locale;
-import p192n3.g;
-import p286u.AbstractC2594p;
-import p370ze.l;
+import p194n3.g;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class c implements InterfaceC0600h {
+public final class c implements InterfaceC0612g {
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static final String f11269f = q.f("SystemJobScheduler");
+    public static final String f10877f = q.f("SystemJobScheduler");
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Context f11270a;
+    public final Context f10878a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final JobScheduler f11271b;
+    public final JobScheduler f10879b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final b f11272c;
+    public final b f10880c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final WorkDatabase f11273d;
+    public final WorkDatabase f10881d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final C0582a f11274e;
+    public final C0595a f10882e;
 
-    public c(Context context, WorkDatabase workDatabase, C0582a c0582a) {
+    public c(Context context, WorkDatabase workDatabase, C0595a c0595a) {
         JobScheduler jobSchedulerB = a.b(context);
-        b bVar = new b(context, c0582a.f8732d, c0582a.f8738l);
-        this.f11270a = context;
-        this.f11271b = jobSchedulerB;
-        this.f11272c = bVar;
-        this.f11273d = workDatabase;
-        this.f11274e = c0582a;
+        b bVar = new b(context, c0595a.f9004d, c0595a.f9010l);
+        this.f10878a = context;
+        this.f10879b = jobSchedulerB;
+        this.f10880c = bVar;
+        this.f10881d = workDatabase;
+        this.f10882e = c0595a;
     }
 
-    public static void a(JobScheduler jobScheduler, int i10) {
+    public static void a(JobScheduler jobScheduler, int i7) {
         try {
-            jobScheduler.cancel(i10);
+            jobScheduler.cancel(i7);
         } catch (Throwable th) {
-            q.d().c(f11269f, String.format(Locale.getDefault(), "Exception while trying to cancel job (%d)", Integer.valueOf(i10)), th);
+            q.d().c(f10877f, String.format(Locale.getDefault(), "Exception while trying to cancel job (%d)", Integer.valueOf(i7)), th);
         }
     }
 
@@ -102,16 +102,16 @@ public final class c implements InterfaceC0600h {
         }
     }
 
-    @Override // M3.InterfaceC0600h
+    @Override // M3.InterfaceC0612g
     public final boolean b() {
         return true;
     }
 
-    @Override // M3.InterfaceC0600h
+    @Override // M3.InterfaceC0612g
     public final void c(String str) {
         ArrayList arrayList;
-        Context context = this.f11270a;
-        JobScheduler jobScheduler = this.f11271b;
+        Context context = this.f10878a;
+        JobScheduler jobScheduler = this.f10879b;
         ArrayList<JobInfo> arrayListE = e(context, jobScheduler);
         if (arrayListE == null) {
             arrayList = null;
@@ -119,7 +119,7 @@ public final class c implements InterfaceC0600h {
             arrayList = new ArrayList(2);
             for (JobInfo jobInfo : arrayListE) {
                 j jVarF = f(jobInfo);
-                if (jVarF != null && str.equals(jVarF.f13263a)) {
+                if (jVarF != null && str.equals(jVarF.f13752a)) {
                     arrayList.add(Integer.valueOf(jobInfo.getId()));
                 }
             }
@@ -131,11 +131,11 @@ public final class c implements InterfaceC0600h {
         while (it.hasNext()) {
             a(jobScheduler, ((Integer) it.next()).intValue());
         }
-        i iVarQ = this.f11273d.q();
-        h hVar = (h) iVarQ.f13262d;
-        WorkDatabase_Impl workDatabase_Impl = (WorkDatabase_Impl) iVarQ.f13259a;
-        InterfaceC2066g0 interfaceC2066g0F = A1.f();
-        InterfaceC2066g0 interfaceC2066g0W = interfaceC2066g0F != null ? interfaceC2066g0F.w("db.sql.room", "androidx.work.impl.model.SystemIdInfoDao") : null;
+        i iVarQ = this.f10881d.q();
+        h hVar = (h) iVarQ.f13751e;
+        WorkDatabase_Impl workDatabase_Impl = (WorkDatabase_Impl) iVarQ.f13748b;
+        InterfaceC2069g0 interfaceC2069g0F = A1.f();
+        InterfaceC2069g0 interfaceC2069g0W = interfaceC2069g0F != null ? interfaceC2069g0F.w("db.sql.room", "androidx.work.impl.model.SystemIdInfoDao") : null;
         workDatabase_Impl.b();
         g gVarA = hVar.a();
         gVarA.b(1, str);
@@ -144,18 +144,18 @@ public final class c implements InterfaceC0600h {
             try {
                 gVarA.t();
                 workDatabase_Impl.p();
-                if (interfaceC2066g0W != null) {
-                    interfaceC2066g0W.a(E2.OK);
+                if (interfaceC2069g0W != null) {
+                    interfaceC2069g0W.a(E2.OK);
                 }
                 workDatabase_Impl.k();
-                if (interfaceC2066g0W != null) {
-                    interfaceC2066g0W.g();
+                if (interfaceC2069g0W != null) {
+                    interfaceC2069g0W.g();
                 }
                 hVar.n(gVarA);
             } catch (Throwable th) {
                 workDatabase_Impl.k();
-                if (interfaceC2066g0W != null) {
-                    interfaceC2066g0W.g();
+                if (interfaceC2069g0W != null) {
+                    interfaceC2069g0W.g();
                 }
                 throw th;
             }
@@ -165,38 +165,38 @@ public final class c implements InterfaceC0600h {
         }
     }
 
-    @Override // M3.InterfaceC0600h
+    @Override // M3.InterfaceC0612g
     public final void d(o... oVarArr) {
         int iIntValue;
-        C0582a c0582a = this.f11274e;
-        WorkDatabase workDatabase = this.f11273d;
-        j8.c cVar = new j8.c(workDatabase);
+        C0595a c0595a = this.f10882e;
+        WorkDatabase workDatabase = this.f10881d;
+        p182m8.b bVar = new p182m8.b(workDatabase);
         for (o oVar : oVarArr) {
             workDatabase.c();
             try {
                 p pVarU = workDatabase.u();
-                String str = oVar.f13278a;
+                String str = oVar.f13766a;
                 o oVarH = pVarU.h(str);
-                String str2 = f11269f;
+                String str2 = f10877f;
                 if (oVarH == null) {
                     q.d().g(str2, "Skipping scheduling " + str + " because it's no longer in the DB");
                     workDatabase.p();
-                } else if (oVarH.f13279b != 1) {
+                } else if (oVarH.f13767b != 1) {
                     q.d().g(str2, "Skipping scheduling " + str + " because it is no longer enqueued");
                     workDatabase.p();
                 } else {
-                    j jVarM = p179m5.c.m(oVar);
-                    U3.g gVarK = workDatabase.q().k(jVarM);
-                    if (gVarK != null) {
-                        iIntValue = gVarK.f13257c;
+                    j jVarC = D5.h.C(oVar);
+                    U3.g gVarE = workDatabase.q().e(jVarC);
+                    if (gVarE != null) {
+                        iIntValue = gVarE.f13745c;
                     } else {
-                        c0582a.getClass();
-                        Object objN = ((WorkDatabase) cVar.f39509a).n(new V3.d(cVar, c0582a.f8737i, 0));
+                        c0595a.getClass();
+                        Object objN = ((WorkDatabase) bVar.f41418b).n(new V3.d(bVar, c0595a.f9009i, 0));
                         k.d(objN, "workDatabase.runInTransa…d\n            }\n        )");
                         iIntValue = ((Number) objN).intValue();
                     }
-                    if (gVarK == null) {
-                        workDatabase.q().n(new U3.g(jVarM.f13263a, jVarM.f13264b, iIntValue));
+                    if (gVarE == null) {
+                        workDatabase.q().h(new U3.g(jVarC.f13752a, jVarC.f13753b, iIntValue));
                     }
                     g(oVar, iIntValue);
                     workDatabase.p();
@@ -209,43 +209,43 @@ public final class c implements InterfaceC0600h {
         }
     }
 
-    public final void g(o oVar, int i10) {
-        int i11;
+    public final void g(o oVar, int i7) {
+        int i10;
         String str;
-        b bVar = this.f11272c;
+        b bVar = this.f10880c;
         bVar.getClass();
         L3.d dVar = oVar.j;
         PersistableBundle persistableBundle = new PersistableBundle();
-        String str2 = oVar.f13278a;
+        String str2 = oVar.f13766a;
         persistableBundle.putString("EXTRA_WORK_SPEC_ID", str2);
-        persistableBundle.putInt("EXTRA_WORK_SPEC_GENERATION", oVar.f13295t);
+        persistableBundle.putInt("EXTRA_WORK_SPEC_GENERATION", oVar.f13783t);
         persistableBundle.putBoolean("EXTRA_IS_PERIODIC", oVar.d());
-        JobInfo.Builder requiresCharging = new JobInfo.Builder(i10, bVar.f11266a).setRequiresCharging(dVar.f8746c);
-        boolean z = dVar.f8747d;
+        JobInfo.Builder requiresCharging = new JobInfo.Builder(i7, bVar.f10874a).setRequiresCharging(dVar.f9018c);
+        boolean z = dVar.f9019d;
         JobInfo.Builder extras = requiresCharging.setRequiresDeviceIdle(z).setExtras(persistableBundle);
         NetworkRequest networkRequestA = dVar.a();
-        int i12 = Build.VERSION.SDK_INT;
-        if (i12 < 28 || networkRequestA == null) {
-            int i13 = dVar.f8744a;
-            if (i12 < 30 || i13 != 6) {
-                int iL = AbstractC2594p.l(i13);
+        int i11 = Build.VERSION.SDK_INT;
+        if (i11 < 28 || networkRequestA == null) {
+            int i12 = dVar.f9016a;
+            if (i11 < 30 || i12 != 6) {
+                int iL = AbstractC2552p.l(i12);
                 if (iL == 0) {
-                    i11 = 0;
+                    i10 = 0;
                 } else if (iL == 1) {
-                    i11 = 1;
+                    i10 = 1;
                 } else if (iL != 2) {
-                    i11 = 3;
+                    i10 = 3;
                     if (iL != 3) {
-                        i11 = 4;
+                        i10 = 4;
                         if (iL != 4) {
-                            q.d().a(b.f11265d, "API version too low. Cannot convert network type value ".concat(H.b.A(i13)));
-                            i11 = 1;
+                            q.d().a(b.f10873d, "API version too low. Cannot convert network type value ".concat(H.b.A(i12)));
+                            i10 = 1;
                         }
                     }
                 } else {
-                    i11 = 2;
+                    i10 = 2;
                 }
-                extras.setRequiredNetworkType(i11);
+                extras.setRequiredNetworkType(i10);
             } else {
                 extras.setRequiredNetwork(new NetworkRequest.Builder().addCapability(25).build());
             }
@@ -254,60 +254,60 @@ public final class c implements InterfaceC0600h {
             extras.setRequiredNetwork(networkRequestA);
         }
         if (!z) {
-            extras.setBackoffCriteria(oVar.f13288m, oVar.f13287l == 2 ? 0 : 1);
+            extras.setBackoffCriteria(oVar.f13776m, oVar.f13775l == 2 ? 0 : 1);
         }
         long jA = oVar.a();
-        bVar.f11267b.getClass();
+        bVar.f10875b.getClass();
         long jMax = Math.max(jA - System.currentTimeMillis(), 0L);
-        if (i12 <= 28 || jMax > 0) {
+        if (i11 <= 28 || jMax > 0) {
             extras.setMinimumLatency(jMax);
-        } else if (!oVar.f13292q && bVar.f11268c) {
+        } else if (!oVar.f13780q && bVar.f10876c) {
             extras.setImportantWhileForeground(true);
         }
         if (dVar.b()) {
-            for (C0584c c0584c : dVar.f8752i) {
-                extras.addTriggerContentUri(new JobInfo.TriggerContentUri(c0584c.f8742a, c0584c.f8743b ? 1 : 0));
+            for (C0597c c0597c : dVar.f9024i) {
+                extras.addTriggerContentUri(new JobInfo.TriggerContentUri(c0597c.f9014a, c0597c.f9015b ? 1 : 0));
             }
-            extras.setTriggerContentUpdateDelay(dVar.f8750g);
-            extras.setTriggerContentMaxDelay(dVar.f8751h);
+            extras.setTriggerContentUpdateDelay(dVar.f9022g);
+            extras.setTriggerContentMaxDelay(dVar.f9023h);
         }
         extras.setPersisted(false);
-        int i14 = Build.VERSION.SDK_INT;
-        extras.setRequiresBatteryNotLow(dVar.f8748e);
-        extras.setRequiresStorageNotLow(dVar.f8749f);
+        int i13 = Build.VERSION.SDK_INT;
+        extras.setRequiresBatteryNotLow(dVar.f9020e);
+        extras.setRequiresStorageNotLow(dVar.f9021f);
         boolean z2 = oVar.k > 0;
         boolean z10 = jMax > 0;
-        if (i14 >= 31 && oVar.f13292q && !z2 && !z10) {
+        if (i13 >= 31 && oVar.f13780q && !z2 && !z10) {
             extras.setExpedited(true);
         }
-        if (i14 >= 35 && (str = oVar.f13299x) != null) {
+        if (i13 >= 35 && (str = oVar.f13787x) != null) {
             extras.setTraceTag(str);
         }
         JobInfo jobInfoBuild = extras.build();
-        String str3 = f11269f;
-        q.d().a(str3, "Scheduling work ID " + str2 + "Job ID " + i10);
+        String str3 = f10877f;
+        q.d().a(str3, "Scheduling work ID " + str2 + "Job ID " + i7);
         try {
-            if (this.f11271b.schedule(jobInfoBuild) == 0) {
+            if (this.f10879b.schedule(jobInfoBuild) == 0) {
                 q.d().g(str3, "Unable to schedule work ID " + str2);
-                if (oVar.f13292q && oVar.f13293r == 1) {
-                    oVar.f13292q = false;
+                if (oVar.f13780q && oVar.f13781r == 1) {
+                    oVar.f13780q = false;
                     q.d().a(str3, "Scheduling a non-expedited job (work ID " + str2 + ")");
-                    g(oVar, i10);
+                    g(oVar, i7);
                 }
             }
         } catch (IllegalStateException e5) {
-            String str4 = a.f11264a;
-            Context context = this.f11270a;
+            String str4 = a.f10872a;
+            Context context = this.f10878a;
             k.e(context, "context");
-            WorkDatabase workDatabase = this.f11273d;
+            WorkDatabase workDatabase = this.f10881d;
             k.e(workDatabase, "workDatabase");
-            C0582a c0582a = this.f11274e;
-            k.e(c0582a, "configuration");
-            int i15 = Build.VERSION.SDK_INT;
-            int i16 = i15 >= 31 ? 150 : 100;
+            C0595a c0595a = this.f10882e;
+            k.e(c0595a, "configuration");
+            int i14 = Build.VERSION.SDK_INT;
+            int i15 = i14 >= 31 ? 150 : 100;
             int size = workDatabase.u().f().size();
-            String strU0 = "<faulty JobScheduler failed to getPendingJobs>";
-            if (i15 >= 34) {
+            String strD0 = "<faulty JobScheduler failed to getPendingJobs>";
+            if (i14 >= 34) {
                 JobScheduler jobSchedulerB = a.b(context);
                 List listA = a.a(jobSchedulerB);
                 if (listA != null) {
@@ -318,18 +318,18 @@ public final class c implements InterfaceC0600h {
                     k.c(systemService, "null cannot be cast to non-null type android.app.job.JobScheduler");
                     ArrayList arrayListE2 = e(context, (JobScheduler) systemService);
                     int size3 = arrayListE2 != null ? arrayListE2.size() : 0;
-                    strU0 = l.u0(p370ze.k.Y(new String[]{listA.size() + " jobs in \"androidx.work.systemjobscheduler\" namespace", strE, size3 != 0 ? H.b.e(size3, " from WorkManager in the default namespace") : null}), ",\n", null, null, null, 62);
+                    strD0 = m.D0(Be.k.j0(new String[]{listA.size() + " jobs in \"androidx.work.systemjobscheduler\" namespace", strE, size3 != 0 ? H.b.e(size3, " from WorkManager in the default namespace") : null}), ",\n", null, null, null, 62);
                 }
             } else {
                 ArrayList arrayListE3 = e(context, a.b(context));
                 if (arrayListE3 != null) {
-                    strU0 = arrayListE3.size() + " jobs from WorkManager";
+                    strD0 = arrayListE3.size() + " jobs from WorkManager";
                 }
             }
-            StringBuilder sbM = H.b.m(i16, "JobScheduler ", " job limit exceeded.\nIn JobScheduler there are ", strU0, ".\nThere are ");
+            StringBuilder sbM = H.b.m(i15, "JobScheduler ", " job limit exceeded.\nIn JobScheduler there are ", strD0, ".\nThere are ");
             sbM.append(size);
             sbM.append(" jobs tracked by WorkManager's database;\nthe Configuration limit is ");
-            String strN = AbstractC0978a.n(sbM, c0582a.k, '.');
+            String strN = AbstractC0945a.n(sbM, c0595a.k, '.');
             q.d().b(str3, strN);
             throw new IllegalStateException(strN, e5);
         } catch (Throwable th) {

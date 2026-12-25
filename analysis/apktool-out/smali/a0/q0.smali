@@ -1,17 +1,17 @@
 .class public interface abstract La0/q0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements La0/r0;
 
 
 # virtual methods
-.method public a(La0/o;La0/o;La0/o;)J
+.method public b(La0/o;La0/o;La0/o;)J
     .locals 2
 
     .line 1
-    invoke-interface {p0}, La0/q0;->q()I
+    invoke-interface {p0}, La0/q0;->r()I
 
     .line 2
     .line 3
@@ -19,7 +19,7 @@
     move-result p1
 
     .line 5
-    invoke-interface {p0}, La0/q0;->r()I
+    invoke-interface {p0}, La0/q0;->s()I
 
     .line 6
     .line 7
@@ -44,8 +44,8 @@
     return-wide p1
 .end method
 
-.method public abstract q()I
+.method public abstract r()I
 .end method
 
-.method public abstract r()I
+.method public abstract s()I
 .end method

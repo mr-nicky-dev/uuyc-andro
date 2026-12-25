@@ -33,7 +33,7 @@ import javax.net.ssl.HttpsURLConnection;
 import javax.net.ssl.SSLSocketFactory;
 import org.json.JSONArray;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class AnalyticsMessages {
     private static final int DELETE_ALL = 4;
@@ -48,12 +48,12 @@ public class AnalyticsMessages {
     private final DbAdapter mDbAdapter = DbAdapter.getInstance();
     private final Worker mWorker = new Worker();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class Worker {
         private final Handler mHandler;
         private final Object mHandlerLock = new Object();
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public class AnalyticsMessageHandler extends Handler {
             public AnalyticsMessageHandler(Looper looper) {
                 super(looper);
@@ -62,20 +62,20 @@ public class AnalyticsMessages {
             @Override // android.os.Handler
             public void handleMessage(Message message) throws Throwable {
                 try {
-                    int i10 = message.what;
-                    if (i10 == 3) {
+                    int i7 = message.what;
+                    if (i7 == 3) {
                         AnalyticsMessages.this.sendData(true);
                         AnalyticsMessages.this.sendData(false);
-                    } else if (i10 == 4) {
+                    } else if (i7 == 4) {
                         try {
                             AnalyticsMessages.this.mDbAdapter.deleteAllEvents();
                         } catch (Exception e5) {
                             SALog.printStackTrace(e5);
                         }
-                    } else if (i10 == 5) {
+                    } else if (i7 == 5) {
                         AnalyticsMessages.this.flushScheduled();
                         AnalyticsMessages.this.sendData(false);
-                    } else if (i10 == 7) {
+                    } else if (i7 == 7) {
                         AnalyticsMessages.this.sendData(true);
                     } else {
                         SALog.i(AnalyticsMessages.TAG, "Unexpected message received by SensorsData worker: " + message);
@@ -148,11 +148,11 @@ public class AnalyticsMessages {
         return analyticsMessages;
     }
 
-    private boolean isDeleteEventsByCode(int i10) {
-        if (i10 == 404 || i10 == 403) {
+    private boolean isDeleteEventsByCode(int i7) {
+        if (i7 == 404 || i7 == 403) {
             return false;
         }
-        return i10 < 500 || i10 >= 600;
+        return i7 < 500 || i7 >= 600;
     }
 
     private boolean sendCheck() {
@@ -211,7 +211,7 @@ public class AnalyticsMessages {
             boolean z10 = false;
             i = 0;
             i = 0;
-            int i10 = 0;
+            int i7 = 0;
             if (iCleanupEvents <= 0) {
                 if (this.mInternalConfigs.saConfigOptions.isMultiProcessFlush()) {
                     DbAdapter.getInstance().commitSubProcessFlushState(false);
@@ -297,9 +297,9 @@ public class AnalyticsMessages {
                                     str = TAG;
                                     str2 = String.format(TimeUtils.SDK_LOCALE, "Events flushed. [left = %d]", Integer.valueOf(iCleanupEvents));
                                     SALog.i(str, str2);
-                                    i10 = iCleanupEvents;
+                                    i7 = iCleanupEvents;
                                 }
-                                iCleanupEvents = i10;
+                                iCleanupEvents = i7;
                                 z = z2;
                             } catch (InvalidDataException e11) {
                                 e = e11;
@@ -339,9 +339,9 @@ public class AnalyticsMessages {
                                         str = TAG;
                                         str2 = String.format(TimeUtils.SDK_LOCALE, "Events flushed. [left = %d]", Integer.valueOf(iCleanupEvents));
                                         SALog.i(str, str2);
-                                        i10 = iCleanupEvents;
+                                        i7 = iCleanupEvents;
                                     }
-                                    iCleanupEvents = i10;
+                                    iCleanupEvents = i7;
                                     z = z2;
                                 } catch (Throwable th6) {
                                     th = th6;
@@ -380,9 +380,9 @@ public class AnalyticsMessages {
                                         str = TAG;
                                         str2 = String.format(TimeUtils.SDK_LOCALE, "Events flushed. [left = %d]", Integer.valueOf(iCleanupEvents));
                                         SALog.i(str, str2);
-                                        i10 = iCleanupEvents;
+                                        i7 = iCleanupEvents;
                                     }
-                                    iCleanupEvents = i10;
+                                    iCleanupEvents = i7;
                                     z = z2;
                                 } catch (Throwable th7) {
                                     th = th7;
@@ -466,7 +466,7 @@ public class AnalyticsMessages {
                     SADataHelper.closeStream(null, null, null, httpURLConnection);
                     return;
                 }
-                int i10 = SensorsDataAPI.VTRACK_SUPPORTED_MIN_API;
+                int i7 = SensorsDataAPI.VTRACK_SUPPORTED_MIN_API;
                 SAConfigOptions configOptions = AbstractSensorsDataAPI.getConfigOptions();
                 if (configOptions != null && (sSLSocketFactory = configOptions.mSSLSocketFactory) != null && (httpURLConnection instanceof HttpsURLConnection)) {
                     ((HttpsURLConnection) httpURLConnection).setSSLSocketFactory(sSLSocketFactory);

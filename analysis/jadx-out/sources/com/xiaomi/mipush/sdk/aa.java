@@ -11,29 +11,29 @@ import com.xiaomi.push.jl;
 import com.xiaomi.push.service.ba;
 import com.xiaomi.push.service.bb;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class aa extends com.xiaomi.push.ag.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f30939a;
+    private Context f30156a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private boolean f37a = false;
 
     public aa(Context context) {
-        this.f30939a = context;
+        this.f30156a = context;
     }
 
     @Override // com.xiaomi.push.ag.a
     /* JADX INFO: renamed from: a */
-    public String mo298a() {
+    public String mo297a() {
         return "2";
     }
 
     @Override // java.lang.Runnable
     public void run() {
-        ba baVarA = ba.a(this.f30939a);
+        ba baVarA = ba.a(this.f30156a);
         it itVar = new it();
         if (this.f37a) {
             itVar.a(0);
@@ -46,6 +46,6 @@ public class aa extends com.xiaomi.push.ag.a {
         jaVar.c(il.DailyCheckClientConfig.f531a);
         jaVar.a(jl.a(itVar));
         com.xiaomi.channel.commonutils.logger.b.b("OcVersionCheckJob", "-->check version: checkMessage=", itVar);
-        ak.a(this.f30939a).a(jaVar, ib.Notification, (io) null);
+        ak.a(this.f30156a).a(jaVar, ib.Notification, (io) null);
     }
 }

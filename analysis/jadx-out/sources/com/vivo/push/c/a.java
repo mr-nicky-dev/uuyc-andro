@@ -11,18 +11,18 @@ import com.vivo.push.util.t;
 import com.vivo.push.x;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f30580a;
+    private Context f29797a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private HashMap<String, String> f30581b = new HashMap<>();
+    private HashMap<String, String> f29798b = new HashMap<>();
 
     public a(Context context) {
-        this.f30580a = context;
+        this.f29797a = context;
     }
 
     /* JADX WARN: Code duplicated, block: B:62:0x00b2 A[Catch: Exception -> 0x00ae, TRY_LEAVE, TryCatch #0 {Exception -> 0x00ae, blocks: (B:58:0x00aa, B:62:0x00b2), top: B:76:0x00aa }] */
@@ -35,17 +35,17 @@ public final class a {
         Throwable th;
         ContentProviderClient contentProviderClient;
         ContentProviderClient contentProviderClientAcquireUnstableContentProviderClient;
-        if (this.f30580a == null) {
+        if (this.f29797a == null) {
             return JosStatusCodes.RNT_CODE_NO_JOS_INFO;
         }
-        if (this.f30581b.size() > 0) {
+        if (this.f29798b.size() > 0) {
             return 0;
         }
         Cursor cursorQuery = null;
         try {
             try {
-                ContentResolver contentResolver = this.f30580a.getContentResolver();
-                Uri uri = x.f30897a;
+                ContentResolver contentResolver = this.f29797a.getContentResolver();
+                Uri uri = x.f30114a;
                 contentProviderClientAcquireUnstableContentProviderClient = contentResolver.acquireUnstableContentProviderClient(uri);
                 if (contentProviderClientAcquireUnstableContentProviderClient != null) {
                     try {
@@ -88,7 +88,7 @@ public final class a {
                 }
                 if (cursorQuery == null) {
                     try {
-                        cursorQuery = this.f30580a.getContentResolver().query(uri, null, null, null, null);
+                        cursorQuery = this.f29797a.getContentResolver().query(uri, null, null, null, null);
                     } catch (Exception e11) {
                         e = e11;
                         t.a("CoreConfigManager", "provider exception", e);
@@ -122,7 +122,7 @@ public final class a {
                     String string = cursorQuery.getString(cursorQuery.getColumnIndex("name"));
                     String string2 = cursorQuery.getString(cursorQuery.getColumnIndex("value"));
                     if (!TextUtils.isEmpty(string)) {
-                        this.f30581b.put(string, string2);
+                        this.f29798b.put(string, string2);
                     }
                 }
                 try {
@@ -190,21 +190,21 @@ public final class a {
         return iB == 0;
     }
 
-    private int b(int i10) throws Throwable {
+    private int b(int i7) throws Throwable {
         int iG = g();
         if (iG != 0) {
             return iG;
         }
-        HashMap<String, String> map = this.f30581b;
+        HashMap<String, String> map = this.f29798b;
         if (map == null || map.size() == 0) {
             return 8006;
         }
-        String str = this.f30581b.get("pushSupport");
+        String str = this.f29798b.get("pushSupport");
         if (TextUtils.isEmpty(str)) {
             return 2;
         }
         try {
-            return (i10 & Integer.parseInt(str)) > 0 ? 0 : 1;
+            return (i7 & Integer.parseInt(str)) > 0 ? 0 : 1;
         } catch (Exception unused) {
             return 8007;
         }
@@ -238,12 +238,12 @@ public final class a {
             if (r10 == r2) goto L1d
             if (r10 != r0) goto L5b
         L1d:
-            android.content.Context r7 = r9.f30580a
+            android.content.Context r7 = r9.f29797a
             java.lang.String r7 = com.vivo.push.util.z.a(r7)
             java.lang.String r8 = "com.vivo.pushservice"
             boolean r7 = r8.equals(r7)
             if (r7 == 0) goto L5b
-            android.content.Context r7 = r9.f30580a
+            android.content.Context r7 = r9.f29797a
             long r7 = com.vivo.push.util.ag.a(r7)
             if (r10 == r5) goto L54
             if (r10 == r4) goto L4c
@@ -306,7 +306,7 @@ public final class a {
                     return null;
                 }
                 ContentResolver contentResolver = context.getContentResolver();
-                Uri uri = x.f30902f;
+                Uri uri = x.f30119f;
                 contentProviderClientAcquireUnstableContentProviderClient = contentResolver.acquireUnstableContentProviderClient(uri);
                 if (contentProviderClientAcquireUnstableContentProviderClient != null) {
                     try {

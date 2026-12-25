@@ -25,7 +25,7 @@ import com.netease.pushclient.UploadUtil;
 import com.sensorsdata.analytics.android.sdk.aop.push.PushAutoTrackHelper;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MessageReceiver extends MzPushMessageReceiver {
     private static final String TAG = "NGPush_Flyme_MessageReceiver";
@@ -46,7 +46,7 @@ public class MessageReceiver extends MzPushMessageReceiver {
         String stringExtra4;
         String stringExtra5;
         int uniqueInteger;
-        int i10;
+        int i7;
         String str2;
         String str3;
         NotifyMessageImpl notifyMessageImpl;
@@ -80,7 +80,7 @@ public class MessageReceiver extends MzPushMessageReceiver {
             String str7 = stringExtra;
             String str8 = stringExtra5;
             if (TextUtils.isEmpty(stringExtra4)) {
-                i10 = 0;
+                i7 = 0;
             } else {
                 try {
                     uniqueInteger = Integer.parseInt(stringExtra4);
@@ -88,13 +88,13 @@ public class MessageReceiver extends MzPushMessageReceiver {
                     PushLog.e(TAG, "parseInt exception:" + e5.toString());
                     uniqueInteger = Crypto.getUniqueInteger(stringExtra4);
                 }
-                i10 = uniqueInteger;
+                i7 = uniqueInteger;
             }
             String str9 = TAG;
             PushLog.d(str9, "title=" + str7);
             PushLog.d(str9, "msg=" + str6);
             PushLog.d(str9, "ext=" + stringExtra3);
-            PushLog.d(str9, "notifyid=" + i10);
+            PushLog.d(str9, "notifyid=" + i7);
             PushLog.d(str9, "reqid=" + str8);
             if (PushSetting.getVerCode(context, context.getPackageName()) >= 300) {
                 JSONObject jSONObject2 = new JSONObject();
@@ -157,10 +157,10 @@ public class MessageReceiver extends MzPushMessageReceiver {
                 return;
             }
             if (PushSetting.getVerCode(context, context.getPackageName()) >= 300) {
-                notifyMessageImpl = new NotifyMessageImpl(str7, str6, stringExtra3, i10, str8, "", "flyme", "", false, str2, str3);
+                notifyMessageImpl = new NotifyMessageImpl(str7, str6, stringExtra3, i7, str8, "", "flyme", "", false, str2, str3);
             } else {
                 String str11 = stringExtra3;
-                notifyMessageImpl = new NotifyMessageImpl(str7, str6, str11, i10, str8, "", "flyme", str11);
+                notifyMessageImpl = new NotifyMessageImpl(str7, str6, str11, i7, str8, "", "flyme", str11);
             }
             try {
                 String strWriteToJsonString = notifyMessageImpl.writeToJsonString();
@@ -256,7 +256,7 @@ public class MessageReceiver extends MzPushMessageReceiver {
     public void onNotificationClicked(Context context, MzPushMessage mzPushMessage) {
         JSONObject jSONObject;
         String strOptString;
-        int i10;
+        int i7;
         String str;
         String str2;
         NotifyMessageImpl notifyMessageImpl;
@@ -286,17 +286,17 @@ public class MessageReceiver extends MzPushMessageReceiver {
                                 uniqueInteger = Crypto.getUniqueInteger(strOptString4);
                             }
                         }
-                        i10 = uniqueInteger;
+                        i7 = uniqueInteger;
                     } catch (Exception e8) {
                         e = e8;
                         e.printStackTrace();
-                        i10 = 0;
+                        i7 = 0;
                     }
                 } catch (Exception e10) {
                     e = e10;
                     strOptString = "";
                     e.printStackTrace();
-                    i10 = 0;
+                    i7 = 0;
                     if (PushSetting.getVerCode(context, context.getPackageName()) >= 300) {
                         JSONObject jSONObject3 = new JSONObject();
                         try {
@@ -355,9 +355,9 @@ public class MessageReceiver extends MzPushMessageReceiver {
                         str2 = str;
                     }
                     if (PushSetting.getVerCode(context, context.getPackageName()) >= 300) {
-                        notifyMessageImpl = new NotifyMessageImpl(mzPushMessage.getTitle(), mzPushMessage.getContent(), mzPushMessage.getSelfDefineContentString(), i10, strOptString, "", "flyme", mzPushMessage.getSelfDefineContentString(), false, str, str2);
+                        notifyMessageImpl = new NotifyMessageImpl(mzPushMessage.getTitle(), mzPushMessage.getContent(), mzPushMessage.getSelfDefineContentString(), i7, strOptString, "", "flyme", mzPushMessage.getSelfDefineContentString(), false, str, str2);
                     } else {
-                        notifyMessageImpl = new NotifyMessageImpl(mzPushMessage.getTitle(), mzPushMessage.getContent(), mzPushMessage.getSelfDefineContentString(), i10, strOptString, "", "flyme", mzPushMessage.getSelfDefineContentString());
+                        notifyMessageImpl = new NotifyMessageImpl(mzPushMessage.getTitle(), mzPushMessage.getContent(), mzPushMessage.getSelfDefineContentString(), i7, strOptString, "", "flyme", mzPushMessage.getSelfDefineContentString());
                     }
                     String strWriteToJsonString = notifyMessageImpl.writeToJsonString();
                     Intent intentCreateChannelNotiClick = PushClientReceiver.createChannelNotiClick();
@@ -425,9 +425,9 @@ public class MessageReceiver extends MzPushMessageReceiver {
             str2 = str;
         }
         if (PushSetting.getVerCode(context, context.getPackageName()) >= 300) {
-            notifyMessageImpl = new NotifyMessageImpl(mzPushMessage.getTitle(), mzPushMessage.getContent(), mzPushMessage.getSelfDefineContentString(), i10, strOptString, "", "flyme", mzPushMessage.getSelfDefineContentString(), false, str, str2);
+            notifyMessageImpl = new NotifyMessageImpl(mzPushMessage.getTitle(), mzPushMessage.getContent(), mzPushMessage.getSelfDefineContentString(), i7, strOptString, "", "flyme", mzPushMessage.getSelfDefineContentString(), false, str, str2);
         } else {
-            notifyMessageImpl = new NotifyMessageImpl(mzPushMessage.getTitle(), mzPushMessage.getContent(), mzPushMessage.getSelfDefineContentString(), i10, strOptString, "", "flyme", mzPushMessage.getSelfDefineContentString());
+            notifyMessageImpl = new NotifyMessageImpl(mzPushMessage.getTitle(), mzPushMessage.getContent(), mzPushMessage.getSelfDefineContentString(), i7, strOptString, "", "flyme", mzPushMessage.getSelfDefineContentString());
         }
     }
 

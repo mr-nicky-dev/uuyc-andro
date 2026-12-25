@@ -1,6 +1,6 @@
 .class public final Lo1/x;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lo1/S;
@@ -36,102 +36,7 @@
 
 
 # virtual methods
-.method public final B0(J)F
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lo1/x;->a:Lo1/t;
-
-    .line 2
-    .line 3
-    invoke-interface {v0, p1, p2}, LN1/c;->B0(J)F
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p1
-
-    .line 7
-    return p1
-.end method
-
-.method public final L(I)J
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lo1/x;->a:Lo1/t;
-
-    .line 2
-    .line 3
-    invoke-interface {v0, p1}, LN1/c;->L(I)J
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-wide v0
-
-    .line 7
-    return-wide v0
-.end method
-
-.method public final N(F)J
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lo1/x;->a:Lo1/t;
-
-    .line 2
-    .line 3
-    invoke-interface {v0, p1}, LN1/c;->N(F)J
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-wide v0
-
-    .line 7
-    return-wide v0
-.end method
-
-.method public final T(I)F
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lo1/x;->a:Lo1/t;
-
-    .line 2
-    .line 3
-    invoke-interface {v0, p1}, LN1/c;->T(I)F
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p1
-
-    .line 7
-    return p1
-.end method
-
-.method public final W(F)F
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lo1/x;->a:Lo1/t;
-
-    .line 2
-    .line 3
-    invoke-interface {v0, p1}, LN1/c;->W(F)F
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p1
-
-    .line 7
-    return p1
-.end method
-
-.method public final Y(IILjava/util/Map;LNe/d;LNe/d;)Lo1/Q;
+.method public final A(IILjava/util/Map;LPe/d;LPe/d;)Lo1/Q;
     .locals 1
 
     .line 1
@@ -236,12 +141,107 @@
 
     .line 49
     .line 50
-    invoke-direct {p5, p1, p2, p3, p4}, Lo1/w;-><init>(IILjava/util/Map;LNe/d;)V
+    invoke-direct {p5, p1, p2, p3, p4}, Lo1/w;-><init>(IILjava/util/Map;LPe/d;)V
 
     .line 51
     .line 52
     .line 53
     return-object p5
+.end method
+
+.method public final B0(J)F
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lo1/x;->a:Lo1/t;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1, p2}, LN1/c;->B0(J)F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    return p1
+.end method
+
+.method public final N(I)J
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lo1/x;->a:Lo1/t;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, LN1/c;->N(I)J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide v0
+
+    .line 7
+    return-wide v0
+.end method
+
+.method public final P(F)J
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lo1/x;->a:Lo1/t;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, LN1/c;->P(F)J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide v0
+
+    .line 7
+    return-wide v0
+.end method
+
+.method public final V(I)F
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lo1/x;->a:Lo1/t;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, LN1/c;->V(I)F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    return p1
+.end method
+
+.method public final Y(F)F
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lo1/x;->a:Lo1/t;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, LN1/c;->Y(F)F
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    return p1
 .end method
 
 .method public final c0()F
@@ -331,25 +331,6 @@
     return-object v0
 .end method
 
-.method public final m(F)J
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lo1/x;->a:Lo1/t;
-
-    .line 2
-    .line 3
-    invoke-interface {v0, p1}, LN1/c;->m(F)J
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-wide v0
-
-    .line 7
-    return-wide v0
-.end method
-
 .method public final m0(J)I
     .locals 1
 
@@ -369,7 +350,26 @@
     return p1
 .end method
 
-.method public final n(J)J
+.method public final o(F)J
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lo1/x;->a:Lo1/t;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, LN1/c;->o(F)J
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-wide v0
+
+    .line 7
+    return-wide v0
+.end method
+
+.method public final p(J)J
     .locals 1
 
     .line 1
@@ -377,7 +377,7 @@
 
     .line 2
     .line 3
-    invoke-interface {v0, p1, p2}, LN1/c;->n(J)J
+    invoke-interface {v0, p1, p2}, LN1/c;->p(J)J
 
     .line 4
     .line 5
@@ -426,7 +426,7 @@
     return-wide p1
 .end method
 
-.method public final x(J)F
+.method public final z(J)F
     .locals 1
 
     .line 1
@@ -434,7 +434,7 @@
 
     .line 2
     .line 3
-    invoke-interface {v0, p1, p2}, LN1/c;->x(J)F
+    invoke-interface {v0, p1, p2}, LN1/c;->z(J)F
 
     .line 4
     .line 5

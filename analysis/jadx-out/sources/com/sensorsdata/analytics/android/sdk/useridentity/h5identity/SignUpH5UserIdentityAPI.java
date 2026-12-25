@@ -7,7 +7,7 @@ import com.sensorsdata.analytics.android.sdk.useridentity.LoginIDAndKey;
 import com.sensorsdata.analytics.android.sdk.useridentity.UserIdentityAPI;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SignUpH5UserIdentityAPI extends H5UserIdentityAPI {
     private final EventType eventType;
@@ -21,18 +21,18 @@ public class SignUpH5UserIdentityAPI extends H5UserIdentityAPI {
     private boolean traversalSearch(String str) {
         Iterator<String> itKeys = this.mIdentityJson.keys();
         String str2 = "";
-        int i10 = 0;
+        int i7 = 0;
         while (itKeys.hasNext()) {
             String next = itKeys.next();
             if (!TextUtils.isEmpty(next)) {
                 String strOptString = this.mIdentityJson.optString(next);
                 if (!TextUtils.isEmpty(strOptString) && strOptString.equals(str)) {
-                    i10++;
+                    i7++;
                     str2 = next;
                 }
             }
         }
-        if (i10 == 1) {
+        if (i7 == 1) {
             return this.mUserIdentityApi.loginWithKeyBack(str2, str);
         }
         return false;

@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/bottomsheet/BottomSheetDialogFragment;
 .super Landroidx/appcompat/app/AppCompatDialogFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -18,7 +18,7 @@
 
 
 # virtual methods
-.method public final i()V
+.method public final h()V
     .locals 2
 
     .line 1
@@ -54,7 +54,7 @@
     const/4 v0, 0x0
 
     .line 16
-    invoke-virtual {p0, v0, v0, v0}, Landroidx/fragment/app/DialogFragment;->l(ZZZ)V
+    invoke-virtual {p0, v0, v0, v0}, Landroidx/fragment/app/DialogFragment;->k(ZZZ)V
 
     .line 17
     .line 18
@@ -62,7 +62,7 @@
     return-void
 .end method
 
-.method public final k()V
+.method public final j()V
     .locals 2
 
     .line 1
@@ -95,7 +95,7 @@
     .line 14
     .line 15
     :cond_0
-    invoke-super {p0}, Landroidx/fragment/app/DialogFragment;->k()V
+    invoke-super {p0}, Landroidx/fragment/app/DialogFragment;->j()V
 
     .line 16
     .line 17
@@ -103,7 +103,7 @@
     return-void
 .end method
 
-.method public q(Landroid/os/Bundle;)Landroid/app/Dialog;
+.method public n(Landroid/os/Bundle;)Landroid/app/Dialog;
     .locals 5
 
     .line 1
@@ -192,16 +192,16 @@
 
     .line 42
     .line 43
-    new-instance v0, LWd/f;
+    new-instance v0, LYd/g;
 
     .line 44
     .line 45
-    invoke-direct {v0, p1}, LWd/f;-><init>(Lr6/d;)V
+    invoke-direct {v0, p1}, LYd/g;-><init>(Lr6/d;)V
 
     .line 46
     .line 47
     .line 48
-    iput-object v0, p1, Lr6/d;->k:LWd/f;
+    iput-object v0, p1, Lr6/d;->k:LYd/g;
 
     .line 49
     .line 50

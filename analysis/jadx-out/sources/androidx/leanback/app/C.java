@@ -2,88 +2,59 @@ package androidx.leanback.app;
 
 import android.view.View;
 import androidx.fragment.app.Fragment;
-import androidx.leanback.widget.AbstractC1176e0;
-import androidx.leanback.widget.C1174d0;
+import androidx.leanback.widget.AbstractC1208e0;
+import androidx.leanback.widget.C1206d0;
 import androidx.leanback.widget.U;
 import androidx.leanback.widget.VerticalGridView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C extends Yf.a {
+public final class C extends io.sentry.config.a {
 
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f19259a;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ int f19800d;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Fragment f19260b;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ Fragment f19801e;
 
-    public /* synthetic */ C(Fragment fragment, int i10) {
-        this.f19259a = i10;
-        this.f19260b = fragment;
+    public /* synthetic */ C(Fragment fragment, int i7) {
+        this.f19800d = i7;
+        this.f19801e = fragment;
     }
 
-    @Override // Yf.a
-    public void t(AbstractC1176e0 abstractC1176e0, int i10) {
-        switch (this.f19259a) {
+    @Override // io.sentry.config.a
+    public void A(U u10) {
+        switch (this.f19800d) {
             case 0:
-                Yf.a aVar = ((RowsSupportFragment) this.f19260b).f19351o;
+                io.sentry.config.a aVar = ((RowsSupportFragment) this.f19801e).f19892o;
                 if (aVar != null) {
-                    aVar.t(abstractC1176e0, i10);
+                    aVar.A(u10);
                 }
                 break;
         }
     }
 
-    @Override // Yf.a
-    public void u(U u10) {
-        switch (this.f19259a) {
+    @Override // io.sentry.config.a
+    public final void B(U u10) {
+        switch (this.f19800d) {
             case 0:
-                u10.f19677u.getClass();
-                throw new ClassCastException();
-            case 3:
-                if (((PlaybackSupportFragment) this.f19260b).f19342t) {
-                    return;
-                }
-                u10.f19678v.f19703a.setAlpha(0.0f);
-                return;
-            default:
-                return;
-        }
-    }
-
-    @Override // Yf.a
-    public void v(U u10) {
-        switch (this.f19259a) {
-            case 0:
-                Yf.a aVar = ((RowsSupportFragment) this.f19260b).f19351o;
-                if (aVar != null) {
-                    aVar.v(u10);
-                }
-                break;
-        }
-    }
-
-    @Override // Yf.a
-    public final void w(U u10) {
-        switch (this.f19259a) {
-            case 0:
-                VerticalGridView verticalGridView = ((RowsSupportFragment) this.f19260b).f19203c;
+                VerticalGridView verticalGridView = ((RowsSupportFragment) this.f19801e).f19743c;
                 if (verticalGridView != null) {
                     verticalGridView.setClipChildren(false);
                 }
-                u10.f19677u.getClass();
+                u10.f20225u.getClass();
                 throw new ClassCastException();
             case 1:
-                ((DetailsSupportFragment) this.f19260b).getClass();
+                ((DetailsSupportFragment) this.f19801e).getClass();
                 return;
             case 2:
-                View view = u10.f19678v.f19703a;
+                View view = u10.f20226v.f20251a;
                 view.setOnClickListener(new r(this, u10));
-                if (((HeadersSupportFragment) this.f19260b).f19301o != null) {
-                    u10.f35316a.addOnLayoutChangeListener(HeadersSupportFragment.f19297q);
+                if (((HeadersSupportFragment) this.f19801e).f19842o != null) {
+                    u10.f34372a.addOnLayoutChangeListener(HeadersSupportFragment.f19838q);
                     return;
                 } else {
-                    view.addOnLayoutChangeListener(HeadersSupportFragment.f19297q);
+                    view.addOnLayoutChangeListener(HeadersSupportFragment.f19838q);
                     return;
                 }
             default:
@@ -91,31 +62,31 @@ public final class C extends Yf.a {
         }
     }
 
-    @Override // Yf.a
-    public void x(U u10) {
-        switch (this.f19259a) {
+    @Override // io.sentry.config.a
+    public void C(U u10) {
+        switch (this.f19800d) {
             case 0:
-                U u11 = ((RowsSupportFragment) this.f19260b).f19348l;
+                U u11 = ((RowsSupportFragment) this.f19801e).f19889l;
                 if (u11 == u10) {
                     u11.getClass();
                     throw null;
                 }
-                u10.f19677u.getClass();
+                u10.f20225u.getClass();
                 throw new ClassCastException();
             case 3:
-                C1174d0 c1174d0 = u10.f19678v;
-                c1174d0.f19703a.setAlpha(1.0f);
-                c1174d0.f19703a.setTranslationY(0.0f);
-                c1174d0.f19703a.setAlpha(1.0f);
+                C1206d0 c1206d0 = u10.f20226v;
+                c1206d0.f20251a.setAlpha(1.0f);
+                c1206d0.f20251a.setTranslationY(0.0f);
+                c1206d0.f20251a.setAlpha(1.0f);
                 return;
             default:
                 return;
         }
     }
 
-    @Override // Yf.a
-    public void y(U u10) {
-        switch (this.f19259a) {
+    @Override // io.sentry.config.a
+    public void F(U u10) {
+        switch (this.f19800d) {
             case 0:
                 u10.getClass();
                 throw null;
@@ -124,9 +95,38 @@ public final class C extends Yf.a {
         }
     }
 
-    private final void H(U u10) {
+    @Override // io.sentry.config.a
+    public void y(AbstractC1208e0 abstractC1208e0, int i7) {
+        switch (this.f19800d) {
+            case 0:
+                io.sentry.config.a aVar = ((RowsSupportFragment) this.f19801e).f19892o;
+                if (aVar != null) {
+                    aVar.y(abstractC1208e0, i7);
+                }
+                break;
+        }
     }
 
-    private final void I(U u10) {
+    @Override // io.sentry.config.a
+    public void z(U u10) {
+        switch (this.f19800d) {
+            case 0:
+                u10.f20225u.getClass();
+                throw new ClassCastException();
+            case 3:
+                if (((PlaybackSupportFragment) this.f19801e).f19883t) {
+                    return;
+                }
+                u10.f20226v.f20251a.setAlpha(0.0f);
+                return;
+            default:
+                return;
+        }
+    }
+
+    private final void R(U u10) {
+    }
+
+    private final void S(U u10) {
     }
 }

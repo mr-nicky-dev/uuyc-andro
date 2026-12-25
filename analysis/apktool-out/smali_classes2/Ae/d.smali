@@ -1,294 +1,133 @@
-.class public final LAe/d;
-.super LAe/f;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Ljava/util/Iterator;
-.implements LPe/a;
+.class public final enum LAe/d;
+.super Ljava/lang/Enum;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final synthetic e:I
+# static fields
+.field public static final enum a:LAe/d;
+
+.field public static final synthetic b:[LAe/d;
 
 
 # direct methods
-.method public constructor <init>(LAe/g;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    iput p2, p0, LAe/d;->e:I
+    new-instance v0, LAe/d;
 
     .line 2
     .line 3
-    const-string p2, "map"
+    const-string v1, "WARNING"
 
     .line 4
     .line 5
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    .line 8
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 9
-    .line 10
-    .line 11
-    iput-object p1, p0, LAe/f;->d:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    const/4 p2, -0x1
-
-    .line 14
-    iput p2, p0, LAe/f;->b:I
-
-    .line 15
-    .line 16
-    iget p1, p1, LAe/g;->h:I
-
-    .line 17
-    .line 18
-    iput p1, p0, LAe/f;->c:I
-
-    .line 19
-    .line 20
-    invoke-virtual {p0}, LAe/f;->e()V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-.end method
-
-
-# virtual methods
-.method public final next()Ljava/lang/Object;
-    .locals 3
-
-    .line 1
-    iget v0, p0, LAe/d;->e:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0}, LAe/f;->b()V
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
     .line 9
-    iget v0, p0, LAe/f;->a:I
+    sput-object v0, LAe/d;->a:LAe/d;
 
     .line 10
     .line 11
-    iget-object v1, p0, LAe/f;->d:Ljava/lang/Object;
+    new-instance v1, LAe/d;
 
     .line 12
     .line 13
-    check-cast v1, LAe/g;
+    const-string v2, "ERROR"
 
     .line 14
     .line 15
-    iget v2, v1, LAe/g;->f:I
+    const/4 v3, 0x1
 
     .line 16
-    .line 17
-    if-ge v0, v2, :cond_0
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 17
     .line 18
     .line 19
-    add-int/lit8 v2, v0, 0x1
+    new-instance v2, LAe/d;
 
     .line 20
     .line 21
-    iput v2, p0, LAe/f;->a:I
+    const-string v3, "HIDDEN"
 
     .line 22
     .line 23
-    iput v0, p0, LAe/f;->b:I
+    const/4 v4, 0x2
 
     .line 24
-    .line 25
-    iget-object v0, v1, LAe/g;->b:[Ljava/lang/Object;
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 25
     .line 26
     .line 27
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    filled-new-array {v0, v1, v2}, [LAe/d;
 
     .line 28
     .line 29
     .line 30
-    iget v1, p0, LAe/f;->b:I
+    move-result-object v0
 
     .line 31
+    sput-object v0, LAe/d;->b:[LAe/d;
+
     .line 32
-    aget-object v0, v0, v1
-
     .line 33
-    .line 34
-    invoke-virtual {p0}, LAe/f;->e()V
+    invoke-static {v0}, LF/h;->t([Ljava/lang/Enum;)LHe/b;
 
+    .line 34
     .line 35
     .line 36
-    .line 37
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)LAe/d;
+    .locals 1
+
+    .line 1
+    const-class v0, LAe/d;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, LAe/d;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[LAe/d;
+    .locals 1
+
+    .line 1
+    sget-object v0, LAe/d;->b:[LAe/d;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [LAe/d;
+
+    .line 8
+    .line 9
     return-object v0
-
-    .line 38
-    :cond_0
-    new-instance v0, Ljava/util/NoSuchElementException;
-
-    .line 39
-    .line 40
-    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
-
-    .line 41
-    .line 42
-    .line 43
-    throw v0
-
-    .line 44
-    :pswitch_0
-    invoke-virtual {p0}, LAe/f;->b()V
-
-    .line 45
-    .line 46
-    .line 47
-    iget v0, p0, LAe/f;->a:I
-
-    .line 48
-    .line 49
-    iget-object v1, p0, LAe/f;->d:Ljava/lang/Object;
-
-    .line 50
-    .line 51
-    check-cast v1, LAe/g;
-
-    .line 52
-    .line 53
-    iget v2, v1, LAe/g;->f:I
-
-    .line 54
-    .line 55
-    if-ge v0, v2, :cond_1
-
-    .line 56
-    .line 57
-    add-int/lit8 v2, v0, 0x1
-
-    .line 58
-    .line 59
-    iput v2, p0, LAe/f;->a:I
-
-    .line 60
-    .line 61
-    iput v0, p0, LAe/f;->b:I
-
-    .line 62
-    .line 63
-    iget-object v1, v1, LAe/g;->a:[Ljava/lang/Object;
-
-    .line 64
-    .line 65
-    aget-object v0, v1, v0
-
-    .line 66
-    .line 67
-    invoke-virtual {p0}, LAe/f;->e()V
-
-    .line 68
-    .line 69
-    .line 70
-    return-object v0
-
-    .line 71
-    :cond_1
-    new-instance v0, Ljava/util/NoSuchElementException;
-
-    .line 72
-    .line 73
-    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
-
-    .line 74
-    .line 75
-    .line 76
-    throw v0
-
-    .line 77
-    :pswitch_1
-    invoke-virtual {p0}, LAe/f;->b()V
-
-    .line 78
-    .line 79
-    .line 80
-    iget v0, p0, LAe/f;->a:I
-
-    .line 81
-    .line 82
-    iget-object v1, p0, LAe/f;->d:Ljava/lang/Object;
-
-    .line 83
-    .line 84
-    check-cast v1, LAe/g;
-
-    .line 85
-    .line 86
-    iget v2, v1, LAe/g;->f:I
-
-    .line 87
-    .line 88
-    if-ge v0, v2, :cond_2
-
-    .line 89
-    .line 90
-    add-int/lit8 v2, v0, 0x1
-
-    .line 91
-    .line 92
-    iput v2, p0, LAe/f;->a:I
-
-    .line 93
-    .line 94
-    iput v0, p0, LAe/f;->b:I
-
-    .line 95
-    .line 96
-    new-instance v2, LAe/e;
-
-    .line 97
-    .line 98
-    invoke-direct {v2, v1, v0}, LAe/e;-><init>(LAe/g;I)V
-
-    .line 99
-    .line 100
-    .line 101
-    invoke-virtual {p0}, LAe/f;->e()V
-
-    .line 102
-    .line 103
-    .line 104
-    return-object v2
-
-    .line 105
-    :cond_2
-    new-instance v0, Ljava/util/NoSuchElementException;
-
-    .line 106
-    .line 107
-    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
-
-    .line 108
-    .line 109
-    .line 110
-    throw v0
-
-    .line 111
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

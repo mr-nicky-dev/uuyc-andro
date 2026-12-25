@@ -8,23 +8,23 @@ import java.util.concurrent.LinkedBlockingQueue;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b1 {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final b1 f25408d = new b1();
+    public static final b1 f24641d = new b1();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public volatile Executor f25409a;
+    public volatile Executor f24642a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public volatile ExecutorService f25410b;
+    public volatile ExecutorService f24643b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Object f25411c = new Object();
+    public final Object f24644c = new Object();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a implements Executor {
         @Override // java.util.concurrent.Executor
         public final void execute(Runnable runnable) {
@@ -33,23 +33,23 @@ public final class b1 {
     }
 
     public static Executor a() {
-        b1 b1Var = f25408d;
-        if (b1Var.f25409a == null) {
-            synchronized (b1Var.f25411c) {
+        b1 b1Var = f24641d;
+        if (b1Var.f24642a == null) {
+            synchronized (b1Var.f24644c) {
                 try {
-                    if (b1Var.f25409a == null) {
-                        b1Var.f25409a = new a();
+                    if (b1Var.f24642a == null) {
+                        b1Var.f24642a = new a();
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return b1Var.f25409a;
+        return b1Var.f24642a;
     }
 
     public static ExecutorService c() {
-        return f25408d.b();
+        return f24641d.b();
     }
 
     public final ExecutorService b() {

@@ -1,6 +1,6 @@
 .class public abstract Lio/sentry/android/replay/viewhierarchy/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -52,11 +52,11 @@
 
 
 # virtual methods
-.method public final a(LM3/J;)V
+.method public final a(LBg/l;)V
     .locals 2
 
     .line 1
-    invoke-virtual {p1, p0}, LM3/J;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, p0}, LBg/l;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -121,7 +121,7 @@
 
     .line 32
     .line 33
-    invoke-virtual {v1, p1}, Lio/sentry/android/replay/viewhierarchy/f;->a(LM3/J;)V
+    invoke-virtual {v1, p1}, Lio/sentry/android/replay/viewhierarchy/f;->a(LBg/l;)V
 
     .line 34
     .line 35

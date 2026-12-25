@@ -1,6 +1,6 @@
 .class public final LF/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/concurrent/RunnableScheduledFuture;
@@ -18,7 +18,7 @@
 
 # direct methods
 .method public constructor <init>(Landroid/os/Handler;JLjava/util/concurrent/Callable;)V
-    .locals 8
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -50,42 +50,30 @@
 
     .line 15
     .line 16
-    new-instance v2, LU3/r;
+    new-instance p2, LU3/m;
 
     .line 17
     .line 18
-    const/4 v3, 0x2
+    const/4 p3, 0x2
 
     .line 19
-    const/4 v7, 0x0
+    invoke-direct {p2, p0, p1, p4, p3}, LU3/m;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 20
-    move-object v4, p0
-
     .line 21
-    move-object v5, p1
-
     .line 22
-    move-object v6, p4
+    invoke-static {p2}, Lag/a;->k(LS1/j;)LS1/l;
 
     .line 23
-    invoke-direct/range {v2 .. v7}, LU3/r;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Z)V
-
     .line 24
     .line 25
+    move-result-object p1
+
     .line 26
-    invoke-static {v2}, LE/e;->F(LS1/j;)LS1/l;
+    iput-object p1, p0, LF/c;->d:LS1/l;
 
     .line 27
     .line 28
-    .line 29
-    move-result-object p1
-
-    .line 30
-    iput-object p1, v4, LF/c;->d:LS1/l;
-
-    .line 31
-    .line 32
     return-void
 .end method
 

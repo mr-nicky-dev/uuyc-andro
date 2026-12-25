@@ -17,29 +17,29 @@ import java.security.Signature;
 import java.security.UnrecoverableEntryException;
 import java.util.Calendar;
 import javax.security.auth.x500.X500Principal;
-import p109h8.e;
+import p112h8.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class c implements a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private PrivateKey f30616a = null;
+    private PrivateKey f29833a = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private PublicKey f30617b = null;
+    private PublicKey f29834b = null;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private KeyStore f30618c;
+    private KeyStore f29835c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private X500Principal f30619d;
+    private X500Principal f29836d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private Context f30620e;
+    private Context f29837e;
 
     public c(Context context) {
-        this.f30620e = context;
+        this.f29837e = context;
         a(context);
     }
 
@@ -64,7 +64,7 @@ public final class c implements a {
             Calendar calendar = Calendar.getInstance();
             Calendar calendar2 = Calendar.getInstance();
             calendar2.add(1, 999);
-            KeyPairGeneratorSpec keyPairGeneratorSpecBuild = new KeyPairGeneratorSpec.Builder(context.getApplicationContext()).setAlias("PushRsaKeyAlias").setSubject(this.f30619d).setSerialNumber(BigInteger.valueOf(1337L)).setStartDate(calendar.getTime()).setEndDate(calendar2.getTime()).build();
+            KeyPairGeneratorSpec keyPairGeneratorSpecBuild = new KeyPairGeneratorSpec.Builder(context.getApplicationContext()).setAlias("PushRsaKeyAlias").setSubject(this.f29836d).setSerialNumber(BigInteger.valueOf(1337L)).setStartDate(calendar.getTime()).setEndDate(calendar2.getTime()).build();
             KeyPairGenerator keyPairGenerator = KeyPairGenerator.getInstance("RSA", "AndroidKeyStore");
             keyPairGenerator.initialize(keyPairGeneratorSpecBuild);
             keyPairGenerator.generateKeyPair();
@@ -76,7 +76,7 @@ public final class c implements a {
 
     private PrivateKey c(Context context) {
         try {
-            PrivateKey privateKey = this.f30616a;
+            PrivateKey privateKey = this.f29833a;
             if (privateKey != null) {
                 return privateKey;
             }
@@ -87,7 +87,7 @@ public final class c implements a {
             KeyStore.Entry entryD = d(context);
             if (entryD instanceof KeyStore.PrivateKeyEntry) {
                 PrivateKey privateKey2 = ((KeyStore.PrivateKeyEntry) entryD).getPrivateKey();
-                this.f30616a = privateKey2;
+                this.f29833a = privateKey2;
                 return privateKey2;
             }
             return null;
@@ -106,10 +106,10 @@ public final class c implements a {
             if (!b("PushRsaKeyAlias")) {
                 b(context);
             }
-            return this.f30618c.getEntry("PushRsaKeyAlias", null);
+            return this.f29835c.getEntry("PushRsaKeyAlias", null);
         } catch (Exception e5) {
             b(context);
-            KeyStore.Entry entry = this.f30618c.getEntry("PushRsaKeyAlias", null);
+            KeyStore.Entry entry = this.f29835c.getEntry("PushRsaKeyAlias", null);
             e5.printStackTrace();
             e.o(e5, new StringBuilder("getPrivateKeySigin error"), "RsaSecurity");
             return entry;
@@ -119,11 +119,11 @@ public final class c implements a {
     @Override // com.vivo.push.f.a
     public final String a(String str) {
         try {
-            if (TextUtils.isEmpty(str) || c(this.f30620e) == null) {
+            if (TextUtils.isEmpty(str) || c(this.f29837e) == null) {
                 return null;
             }
             byte[] bytes = str.getBytes(Base64Coder.CHARSET_UTF8);
-            PrivateKey privateKeyC = c(this.f30620e);
+            PrivateKey privateKeyC = c(this.f29837e);
             Signature signature = Signature.getInstance("SHA256withRSA");
             signature.initSign(privateKeyC);
             signature.update(bytes);
@@ -142,10 +142,10 @@ public final class c implements a {
             return false;
         }
         try {
-            if (this.f30618c == null) {
+            if (this.f29835c == null) {
                 b();
             }
-            return this.f30618c.containsAlias(str);
+            return this.f29835c.containsAlias(str);
         } catch (Exception e5) {
             e5.printStackTrace();
             e.o(e5, new StringBuilder("getPrivateKeySigin error"), "RsaSecurity");
@@ -170,9 +170,9 @@ public final class c implements a {
     private void b() {
         try {
             KeyStore keyStore = KeyStore.getInstance("AndroidKeyStore");
-            this.f30618c = keyStore;
+            this.f29835c = keyStore;
             keyStore.load(null);
-            this.f30619d = new X500Principal("CN=Push SDK, OU=VIVO, O=VIVO PUSH, C=CN");
+            this.f29836d = new X500Principal("CN=Push SDK, OU=VIVO, O=VIVO PUSH, C=CN");
         } catch (Exception e5) {
             e5.printStackTrace();
             e.o(e5, new StringBuilder("initKeyStore error"), "RsaSecurity");
@@ -182,16 +182,16 @@ public final class c implements a {
     @Override // com.vivo.push.f.a
     public final PublicKey a() {
         try {
-            PublicKey publicKey = this.f30617b;
+            PublicKey publicKey = this.f29834b;
             if (publicKey != null) {
                 return publicKey;
             }
-            KeyStore.Entry entryD = d(this.f30620e);
+            KeyStore.Entry entryD = d(this.f29837e);
             if (!(entryD instanceof KeyStore.PrivateKeyEntry)) {
                 return null;
             }
             PublicKey publicKey2 = ((KeyStore.PrivateKeyEntry) entryD).getCertificate().getPublicKey();
-            this.f30617b = publicKey2;
+            this.f29834b = publicKey2;
             return publicKey2;
         } catch (Exception e5) {
             e5.printStackTrace();

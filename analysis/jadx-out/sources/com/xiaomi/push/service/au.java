@@ -14,45 +14,45 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @TargetApi(24)
 class au {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static au f32074a = new au();
+    private static au f31294a = new au();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a {
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         List<b> f921a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        List<b> f32076b;
+        List<b> f31296b;
 
         private a() {
             this.f921a = new ArrayList();
-            this.f32076b = new ArrayList();
+            this.f31296b = new ArrayList();
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class b {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        int f32077a;
+        int f31297a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         Notification f922a;
 
-        public b(int i10, Notification notification) {
-            this.f32077a = i10;
+        public b(int i7, Notification notification) {
+            this.f31297a = i7;
             this.f922a = notification;
         }
 
         public String toString() {
-            return "id:" + this.f32077a;
+            return "id:" + this.f31297a;
         }
     }
 
@@ -60,7 +60,7 @@ class au {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private boolean m804a() {
+    private boolean m803a() {
         return true;
     }
 
@@ -69,11 +69,11 @@ class au {
     }
 
     public static au a() {
-        return f32074a;
+        return f31294a;
     }
 
     private boolean a(Context context) {
-        if (b(context) && ax.m809a(context)) {
+        if (b(context) && ax.m808a(context)) {
             return ba.a(context).a(ig.LatestNotificationNotIntoGroupSwitch.a(), false);
         }
         return false;
@@ -83,11 +83,11 @@ class au {
         if (notification == null) {
             return null;
         }
-        return m806b(notification) ? a(notification) : notification.getGroup();
+        return m805b(notification) ? a(notification) : notification.getGroup();
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    private boolean m806b(Notification notification) {
+    private boolean m805b(Notification notification) {
         Bundle bundle;
         if (notification == null || notification.getGroup() == null || (bundle = notification.extras) == null) {
             return false;
@@ -106,7 +106,7 @@ class au {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private boolean m805a(Notification notification) {
+    private boolean m804a(Notification notification) {
         if (notification == null) {
             return false;
         }
@@ -117,24 +117,24 @@ class au {
         return false;
     }
 
-    private void b(Context context, int i10, Notification notification) {
+    private void b(Context context, int i7, Notification notification) {
         String strC = ay.c(notification);
         if (TextUtils.isEmpty(strC)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("group restore not extract pkg from notification:" + i10);
+            com.xiaomi.channel.commonutils.logger.b.m164a("group restore not extract pkg from notification:" + i7);
             return;
         }
         ax axVarA = ax.a(context, strC);
         List<StatusBarNotification> listA = a(axVarA);
         if (listA == null) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("group restore not get notifications");
+            com.xiaomi.channel.commonutils.logger.b.m164a("group restore not get notifications");
             return;
         }
         for (StatusBarNotification statusBarNotification : listA) {
             Notification notification2 = statusBarNotification.getNotification();
-            if (notification2 != null && m806b(notification2) && statusBarNotification.getId() != i10) {
+            if (notification2 != null && m805b(notification2) && statusBarNotification.getId() != i7) {
                 Notification.Builder builderRecoverBuilder = Notification.Builder.recoverBuilder(context, statusBarNotification.getNotification());
                 builderRecoverBuilder.setGroup(a(notification2));
-                ay.a(builderRecoverBuilder, m805a(notification2));
+                ay.a(builderRecoverBuilder, m804a(notification2));
                 axVarA.a(statusBarNotification.getId(), builderRecoverBuilder.build());
                 com.xiaomi.channel.commonutils.logger.b.b("group restore notification:" + statusBarNotification.getId());
             }
@@ -142,7 +142,7 @@ class au {
     }
 
     public String a(Context context, Notification.Builder builder, String str) {
-        if (!m804a() || !a(context)) {
+        if (!m803a() || !a(context)) {
             return str;
         }
         long jCurrentTimeMillis = System.currentTimeMillis();
@@ -152,41 +152,41 @@ class au {
         return "pushmask_" + jCurrentTimeMillis + "_" + str;
     }
 
-    public void a(Context context, int i10, Notification notification) {
-        if (m804a()) {
+    public void a(Context context, int i7, Notification notification) {
+        if (m803a()) {
             if (a(context)) {
                 try {
-                    b(context, i10, notification);
+                    b(context, i7, notification);
                 } catch (Exception e5) {
-                    com.xiaomi.channel.commonutils.logger.b.m165a("group notify handle restore error " + e5);
+                    com.xiaomi.channel.commonutils.logger.b.m164a("group notify handle restore error " + e5);
                 }
             }
             if (b(context)) {
                 try {
-                    a(context, i10, notification, true);
+                    a(context, i7, notification, true);
                 } catch (Exception e8) {
-                    com.xiaomi.channel.commonutils.logger.b.m165a("group notify handle auto error " + e8);
+                    com.xiaomi.channel.commonutils.logger.b.m164a("group notify handle auto error " + e8);
                 }
             }
         }
     }
 
-    private void a(Context context, int i10, Notification notification, boolean z) {
+    private void a(Context context, int i7, Notification notification, boolean z) {
         Notification notification2;
         String strC = ay.c(notification);
         if (TextUtils.isEmpty(strC)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("group auto not extract pkg from notification:" + i10);
+            com.xiaomi.channel.commonutils.logger.b.m164a("group auto not extract pkg from notification:" + i7);
             return;
         }
         List<StatusBarNotification> listA = a(ax.a(context, strC));
         if (listA == null) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("group auto not get notifications");
+            com.xiaomi.channel.commonutils.logger.b.m164a("group auto not get notifications");
             return;
         }
         String strB = b(notification);
         HashMap map = new HashMap();
         for (StatusBarNotification statusBarNotification : listA) {
-            if (statusBarNotification.getNotification() != null && statusBarNotification.getId() != i10) {
+            if (statusBarNotification.getNotification() != null && statusBarNotification.getId() != i7) {
                 a(map, statusBarNotification);
             }
         }
@@ -194,22 +194,22 @@ class au {
             String str = (String) entry.getKey();
             if (!TextUtils.isEmpty(str)) {
                 a aVar = (a) entry.getValue();
-                if (z && str.equals(strB) && !m806b(notification)) {
-                    b bVar = new b(i10, notification);
-                    if (m805a(notification)) {
-                        aVar.f32076b.add(bVar);
+                if (z && str.equals(strB) && !m805b(notification)) {
+                    b bVar = new b(i7, notification);
+                    if (m804a(notification)) {
+                        aVar.f31296b.add(bVar);
                     } else {
                         aVar.f921a.add(bVar);
                     }
                 }
                 int size = aVar.f921a.size();
-                if (aVar.f32076b.size() <= 0) {
+                if (aVar.f31296b.size() <= 0) {
                     if (z && size >= 2) {
                         a(context, strC, str, aVar.f921a.get(0).f922a);
                     }
                 } else if (size <= 0) {
                     a(context, strC, str);
-                } else if (ba.a(context).a(ig.NotificationGroupUpdateTimeSwitch.a(), false) && (notification2 = aVar.f32076b.get(0).f922a) != null) {
+                } else if (ba.a(context).a(ig.NotificationGroupUpdateTimeSwitch.a(), false) && (notification2 = aVar.f31296b.get(0).f922a) != null) {
                     notification2.when = System.currentTimeMillis();
                     a(context, strC, str, notification2);
                 }
@@ -225,8 +225,8 @@ class au {
             map.put(strB, aVar);
         }
         b bVar = new b(statusBarNotification.getId(), statusBarNotification.getNotification());
-        if (m805a(statusBarNotification.getNotification())) {
-            aVar.f32076b.add(bVar);
+        if (m804a(statusBarNotification.getNotification())) {
+            aVar.f31296b.add(bVar);
         } else {
             aVar.f921a.add(bVar);
         }
@@ -235,31 +235,31 @@ class au {
     private void a(Context context, String str, String str2, Notification notification) {
         try {
             if (TextUtils.isEmpty(str2)) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("group show summary group is null");
+                com.xiaomi.channel.commonutils.logger.b.m164a("group show summary group is null");
                 return;
             }
             int iA = ay.a(context, str);
             if (iA == 0) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("group show summary not get icon from " + str);
+                com.xiaomi.channel.commonutils.logger.b.m164a("group show summary not get icon from " + str);
                 return;
             }
             ax axVarA = ax.a(context, str);
             String strC = axVarA.c(notification.getChannelId(), "groupSummary");
-            NotificationChannel notificationChannelM811a = axVarA.m811a(strC);
-            if ("groupSummary".equals(strC) && notificationChannelM811a == null) {
+            NotificationChannel notificationChannelM810a = axVarA.m810a(strC);
+            if ("groupSummary".equals(strC) && notificationChannelM810a == null) {
                 axVarA.a(new NotificationChannel(strC, "group_summary", 3));
             }
             Notification.Builder builder = new Notification.Builder(context, strC);
             ay.a(builder, true);
             Notification notificationBuild = builder.setContentTitle("GroupSummary").setContentText("GroupSummary").setSmallIcon(Icon.createWithResource(str, iA)).setAutoCancel(true).setGroup(str2).setGroupSummary(true).build();
-            if (!com.xiaomi.push.j.m675c() && "com.xiaomi.xmsf".equals(context.getPackageName())) {
-                ay.m818a(notificationBuild, str);
+            if (!com.xiaomi.push.j.m674c() && "com.xiaomi.xmsf".equals(context.getPackageName())) {
+                ay.m817a(notificationBuild, str);
             }
             int iA2 = a(str, str2);
             axVarA.a(iA2, notificationBuild);
             com.xiaomi.channel.commonutils.logger.b.b("group show summary notify:" + iA2);
         } catch (Exception e5) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("group show summary error " + e5);
+            com.xiaomi.channel.commonutils.logger.b.m164a("group show summary error " + e5);
         }
     }
 
@@ -273,10 +273,10 @@ class au {
     }
 
     private List<StatusBarNotification> a(ax axVar) {
-        List<StatusBarNotification> listM817b = axVar != null ? axVar.m817b() : null;
-        if (listM817b == null || listM817b.size() == 0) {
+        List<StatusBarNotification> listM816b = axVar != null ? axVar.m816b() : null;
+        if (listM816b == null || listM816b.size() == 0) {
             return null;
         }
-        return listM817b;
+        return listM816b;
     }
 }

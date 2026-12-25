@@ -1,22 +1,32 @@
 package C0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class E extends Ee.c {
+public final /* synthetic */ class E implements Pe.d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public k1.F f3107a;
+    public final /* synthetic */ int f2830a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public /* synthetic */ Object f3108b;
+    public final /* synthetic */ p248r0.X f2831b;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f3109c;
+    public /* synthetic */ E(p248r0.X x10, int i7) {
+        this.f2830a = i7;
+        this.f2831b = x10;
+    }
 
-    @Override // Ee.a
-    public final Object invokeSuspend(Object obj) {
-        this.f3108b = obj;
-        this.f3109c |= Integer.MIN_VALUE;
-        return p179m5.b.i(null, this);
+    @Override // Pe.d
+    public final Object f(Object obj) {
+        switch (this.f2830a) {
+            case 0:
+                k1.t tVar = (k1.t) obj;
+                this.f2831b.e(k1.r.f(tVar, false));
+                tVar.a();
+                break;
+            default:
+                this.f2831b.a(((Y0.b) obj).f15885a);
+                break;
+        }
+        return Ae.C.f1672a;
     }
 }

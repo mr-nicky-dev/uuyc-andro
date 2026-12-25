@@ -20,31 +20,31 @@ public abstract class e extends Binder implements f {
             return (f) iInterfaceQueryLocalInterface;
         }
         d dVar = new d();
-        dVar.f26478a = iBinder;
+        dVar.f25707a = iBinder;
         return dVar;
     }
 
     public static f getDefaultImpl() {
-        return d.f26477b;
+        return d.f25706b;
     }
 
     public static boolean setDefaultImpl(f fVar) {
-        if (d.f26477b != null || fVar == null) {
+        if (d.f25706b != null || fVar == null) {
             return false;
         }
-        d.f26477b = fVar;
+        d.f25706b = fVar;
         return true;
     }
 
     @Override // android.os.Binder
-    public boolean onTransact(int i10, Parcel parcel, Parcel parcel2, int i11) {
-        if (i10 == 1) {
+    public boolean onTransact(int i7, Parcel parcel, Parcel parcel2, int i10) {
+        if (i7 == 1) {
             parcel.enforceInterface(DESCRIPTOR);
             onSuccess();
         } else {
-            if (i10 != 2) {
-                if (i10 != 1598968902) {
-                    return super.onTransact(i10, parcel, parcel2, i11);
+            if (i7 != 2) {
+                if (i7 != 1598968902) {
+                    return super.onTransact(i7, parcel, parcel2, i10);
                 }
                 parcel2.writeString(DESCRIPTOR);
                 return true;

@@ -1,42 +1,42 @@
 .class public final Lcom/remote/proto/CaptureSetting;
 .super Lcom/remote/proto/SendRpcRequest;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final A:Z
+.field public final d:Ldc/y2;
 
-.field public final B:Z
+.field public final e:I
 
-.field public final n:Lbc/y2;
+.field public final f:Ldc/E7;
+
+.field public final g:Z
+
+.field public final h:I
+
+.field public final i:Ldc/N;
+
+.field public final j:Lca/h;
+
+.field public final k:Lca/h;
+
+.field public final l:I
+
+.field public final m:I
+
+.field public final n:Ldc/S0;
 
 .field public final o:I
 
-.field public final p:Lbc/E7;
+.field public final p:I
 
 .field public final q:Z
 
-.field public final r:I
-
-.field public final s:Lbc/N;
-
-.field public final t:Laa/h;
-
-.field public final u:Laa/h;
-
-.field public final v:I
-
-.field public final w:I
-
-.field public final x:Lbc/S0;
-
-.field public final y:I
-
-.field public final z:I
+.field public final r:Z
 
 
 # direct methods
-.method public constructor <init>(Lbc/y2;ILbc/E7;ZILbc/N;Laa/h;Laa/h;IILbc/S0;IIZ)V
+.method public constructor <init>(Ldc/y2;ILdc/E7;ZILdc/N;Lca/h;Lca/h;IILdc/S0;IIZ)V
     .locals 1
 
     .line 1
@@ -44,7 +44,7 @@
 
     .line 2
     .line 3
-    invoke-static {p6, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p6, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -57,66 +57,66 @@
     .line 8
     .line 9
     .line 10
-    iput-object p1, p0, Lcom/remote/proto/CaptureSetting;->n:Lbc/y2;
+    iput-object p1, p0, Lcom/remote/proto/CaptureSetting;->d:Ldc/y2;
 
     .line 11
     .line 12
-    iput p2, p0, Lcom/remote/proto/CaptureSetting;->o:I
+    iput p2, p0, Lcom/remote/proto/CaptureSetting;->e:I
 
     .line 13
     .line 14
-    iput-object p3, p0, Lcom/remote/proto/CaptureSetting;->p:Lbc/E7;
+    iput-object p3, p0, Lcom/remote/proto/CaptureSetting;->f:Ldc/E7;
 
     .line 15
     .line 16
-    iput-boolean p4, p0, Lcom/remote/proto/CaptureSetting;->q:Z
+    iput-boolean p4, p0, Lcom/remote/proto/CaptureSetting;->g:Z
 
     .line 17
     .line 18
-    iput p5, p0, Lcom/remote/proto/CaptureSetting;->r:I
+    iput p5, p0, Lcom/remote/proto/CaptureSetting;->h:I
 
     .line 19
     .line 20
-    iput-object p6, p0, Lcom/remote/proto/CaptureSetting;->s:Lbc/N;
+    iput-object p6, p0, Lcom/remote/proto/CaptureSetting;->i:Ldc/N;
 
     .line 21
     .line 22
-    iput-object p7, p0, Lcom/remote/proto/CaptureSetting;->t:Laa/h;
+    iput-object p7, p0, Lcom/remote/proto/CaptureSetting;->j:Lca/h;
 
     .line 23
     .line 24
-    iput-object p8, p0, Lcom/remote/proto/CaptureSetting;->u:Laa/h;
+    iput-object p8, p0, Lcom/remote/proto/CaptureSetting;->k:Lca/h;
 
     .line 25
     .line 26
-    iput p9, p0, Lcom/remote/proto/CaptureSetting;->v:I
+    iput p9, p0, Lcom/remote/proto/CaptureSetting;->l:I
 
     .line 27
     .line 28
-    iput p10, p0, Lcom/remote/proto/CaptureSetting;->w:I
+    iput p10, p0, Lcom/remote/proto/CaptureSetting;->m:I
 
     .line 29
     .line 30
-    iput-object p11, p0, Lcom/remote/proto/CaptureSetting;->x:Lbc/S0;
+    iput-object p11, p0, Lcom/remote/proto/CaptureSetting;->n:Ldc/S0;
 
     .line 31
     .line 32
-    iput p12, p0, Lcom/remote/proto/CaptureSetting;->y:I
+    iput p12, p0, Lcom/remote/proto/CaptureSetting;->o:I
 
     .line 33
     .line 34
-    iput p13, p0, Lcom/remote/proto/CaptureSetting;->z:I
+    iput p13, p0, Lcom/remote/proto/CaptureSetting;->p:I
 
     .line 35
     .line 36
-    iput-boolean p14, p0, Lcom/remote/proto/CaptureSetting;->A:Z
+    iput-boolean p14, p0, Lcom/remote/proto/CaptureSetting;->q:Z
 
     .line 37
     .line 38
     const/4 p1, 0x1
 
     .line 39
-    iput-boolean p1, p0, Lcom/remote/proto/CaptureSetting;->B:Z
+    iput-boolean p1, p0, Lcom/remote/proto/CaptureSetting;->r:Z
 
     .line 40
     .line 41
@@ -125,7 +125,7 @@
 
 
 # virtual methods
-.method public final Q()Lbc/i6;
+.method public final K0()Ldc/i6;
     .locals 26
 
     .line 1
@@ -133,35 +133,35 @@
 
     .line 2
     .line 3
-    new-instance v1, Lbc/i6;
+    new-instance v1, Ldc/i6;
 
     .line 4
     .line 5
-    iget-object v2, v0, Lcom/remote/proto/CaptureSetting;->t:Laa/h;
+    iget-object v2, v0, Lcom/remote/proto/CaptureSetting;->j:Lca/h;
 
     .line 6
     .line 7
-    iget v8, v2, Laa/h;->a:I
+    iget v8, v2, Lca/h;->a:I
 
     .line 8
     .line 9
-    iget v9, v2, Laa/h;->b:I
+    iget v9, v2, Lca/h;->b:I
 
     .line 10
     .line 11
-    iget-object v2, v0, Lcom/remote/proto/CaptureSetting;->u:Laa/h;
+    iget-object v2, v0, Lcom/remote/proto/CaptureSetting;->k:Lca/h;
 
     .line 12
     .line 13
-    iget v3, v2, Laa/h;->a:I
+    iget v3, v2, Lca/h;->a:I
 
     .line 14
     .line 15
-    iget v2, v2, Laa/h;->b:I
+    iget v2, v2, Lca/h;->b:I
 
     .line 16
     .line 17
-    iget-boolean v4, v0, Lcom/remote/proto/CaptureSetting;->A:Z
+    iget-boolean v4, v0, Lcom/remote/proto/CaptureSetting;->q:Z
 
     .line 18
     .line 19
@@ -169,7 +169,7 @@
 
     .line 20
     .line 21
-    sget-object v4, Lbc/a6;->e:Lbc/a6;
+    sget-object v4, Ldc/a6;->e:Ldc/a6;
 
     .line 22
     .line 23
@@ -186,7 +186,7 @@
 
     .line 28
     :cond_0
-    sget-object v4, Lbc/a6;->f:Lbc/a6;
+    sget-object v4, Ldc/a6;->f:Ldc/a6;
 
     .line 29
     .line 30
@@ -194,51 +194,51 @@
 
     .line 31
     :goto_1
-    new-instance v3, Lbc/D;
+    new-instance v3, Ldc/D;
 
     .line 32
     .line 33
-    sget-object v10, Lbc/P;->d:Lbc/P;
+    sget-object v10, Ldc/P;->d:Ldc/P;
 
     .line 34
     .line 35
-    sget-object v15, Lbc/E7;->d:Lbc/E7;
+    sget-object v15, Ldc/E7;->d:Ldc/E7;
 
     .line 36
     .line 37
-    sget-object v23, LUf/m;->d:LUf/m;
+    sget-object v23, LWf/m;->d:LWf/m;
 
     .line 38
     .line 39
-    iget-object v4, v0, Lcom/remote/proto/CaptureSetting;->n:Lbc/y2;
+    iget-object v4, v0, Lcom/remote/proto/CaptureSetting;->d:Ldc/y2;
 
     .line 40
     .line 41
-    iget-object v5, v0, Lcom/remote/proto/CaptureSetting;->p:Lbc/E7;
+    iget-object v5, v0, Lcom/remote/proto/CaptureSetting;->f:Ldc/E7;
 
     .line 42
     .line 43
-    iget-boolean v6, v0, Lcom/remote/proto/CaptureSetting;->q:Z
+    iget-boolean v6, v0, Lcom/remote/proto/CaptureSetting;->g:Z
 
     .line 44
     .line 45
-    iget v7, v0, Lcom/remote/proto/CaptureSetting;->r:I
+    iget v7, v0, Lcom/remote/proto/CaptureSetting;->h:I
 
     .line 46
     .line 47
-    iget v11, v0, Lcom/remote/proto/CaptureSetting;->w:I
+    iget v11, v0, Lcom/remote/proto/CaptureSetting;->m:I
 
     .line 48
     .line 49
-    iget v12, v0, Lcom/remote/proto/CaptureSetting;->v:I
+    iget v12, v0, Lcom/remote/proto/CaptureSetting;->l:I
 
     .line 50
     .line 51
-    iget-object v13, v0, Lcom/remote/proto/CaptureSetting;->s:Lbc/N;
+    iget-object v13, v0, Lcom/remote/proto/CaptureSetting;->i:Ldc/N;
 
     .line 52
     .line 53
-    iget-object v14, v0, Lcom/remote/proto/CaptureSetting;->x:Lbc/S0;
+    iget-object v14, v0, Lcom/remote/proto/CaptureSetting;->n:Ldc/S0;
 
     .line 54
     .line 55
@@ -246,7 +246,7 @@
 
     .line 56
     .line 57
-    iget v1, v0, Lcom/remote/proto/CaptureSetting;->y:I
+    iget v1, v0, Lcom/remote/proto/CaptureSetting;->o:I
 
     .line 58
     .line 59
@@ -254,7 +254,7 @@
 
     .line 60
     .line 61
-    iget v1, v0, Lcom/remote/proto/CaptureSetting;->z:I
+    iget v1, v0, Lcom/remote/proto/CaptureSetting;->p:I
 
     .line 62
     .line 63
@@ -262,7 +262,7 @@
 
     .line 64
     .line 65
-    iget v1, v0, Lcom/remote/proto/CaptureSetting;->o:I
+    iget v1, v0, Lcom/remote/proto/CaptureSetting;->e:I
 
     .line 66
     .line 67
@@ -281,7 +281,7 @@
     const/4 v14, 0x0
 
     .line 74
-    invoke-direct/range {v3 .. v23}, Lbc/D;-><init>(Lbc/y2;Lbc/E7;ZIIILbc/P;IILbc/N;ZLbc/E7;Lbc/S0;IIIIILbc/a6;LUf/m;)V
+    invoke-direct/range {v3 .. v23}, Ldc/D;-><init>(Ldc/y2;Ldc/E7;ZIIILdc/P;IILdc/N;ZLdc/E7;Ldc/S0;IIIIILdc/a6;LWf/m;)V
 
     .line 75
     .line 76
@@ -372,7 +372,7 @@
 
     .line 112
     .line 113
-    invoke-direct/range {v1 .. v25}, Lbc/i6;-><init>(Lbc/D;Lbc/O4;Lbc/o3;Lbc/M0;Lbc/Q7;Lbc/y5;Lbc/W4;Lbc/s7;Lbc/W6;Lbc/I7;Lbc/y6;Lbc/s5;Lbc/e5;Lbc/w7;Lbc/e2;Lbc/M1;Lbc/J;Lbc/M5;Lbc/A7;Lbc/o5;Lbc/q1;Lbc/Q3;II)V
+    invoke-direct/range {v1 .. v25}, Ldc/i6;-><init>(Ldc/D;Ldc/O4;Ldc/o3;Ldc/M0;Ldc/Q7;Ldc/y5;Ldc/W4;Ldc/s7;Ldc/W6;Ldc/I7;Ldc/y6;Ldc/s5;Ldc/e5;Ldc/w7;Ldc/e2;Ldc/M1;Ldc/J;Ldc/M5;Ldc/A7;Ldc/o5;Ldc/q1;Ldc/Q3;II)V
 
     .line 114
     .line 115
@@ -380,7 +380,7 @@
     return-object v1
 .end method
 
-.method public final S(Lic/f;)Z
+.method public final M0(Lkc/f;)Z
     .locals 1
 
     .line 1
@@ -388,12 +388,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p1}, Lic/f;->b()Z
+    invoke-virtual {p1}, Lkc/f;->b()Z
 
     .line 7
     .line 8
@@ -405,7 +405,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {p1}, Lic/f;->e()Z
+    invoke-virtual {p1}, Lkc/f;->e()Z
 
     .line 13
     .line 14
@@ -417,7 +417,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {p1}, Lic/f;->d()Z
+    invoke-virtual {p1}, Lkc/f;->d()Z
 
     .line 19
     .line 20
@@ -429,7 +429,7 @@
 
     .line 23
     .line 24
-    invoke-virtual {p1}, Lic/f;->c()Z
+    invoke-virtual {p1}, Lkc/f;->c()Z
 
     .line 25
     .line 26
@@ -459,11 +459,11 @@
     return p1
 .end method
 
-.method public final T()Z
+.method public final N0()Z
     .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lcom/remote/proto/CaptureSetting;->B:Z
+    iget-boolean v0, p0, Lcom/remote/proto/CaptureSetting;->r:Z
 
     .line 2
     .line 3
@@ -487,7 +487,7 @@
     .line 6
     .line 7
     .line 8
-    iget-object v1, p0, Lcom/remote/proto/CaptureSetting;->n:Lbc/y2;
+    iget-object v1, p0, Lcom/remote/proto/CaptureSetting;->d:Ldc/y2;
 
     .line 9
     .line 10
@@ -505,7 +505,7 @@
     .line 16
     .line 17
     .line 18
-    iget-object v1, p0, Lcom/remote/proto/CaptureSetting;->p:Lbc/E7;
+    iget-object v1, p0, Lcom/remote/proto/CaptureSetting;->f:Ldc/E7;
 
     .line 19
     .line 20
@@ -523,7 +523,7 @@
     .line 26
     .line 27
     .line 28
-    iget-boolean v1, p0, Lcom/remote/proto/CaptureSetting;->q:Z
+    iget-boolean v1, p0, Lcom/remote/proto/CaptureSetting;->g:Z
 
     .line 29
     .line 30
@@ -541,7 +541,7 @@
     .line 36
     .line 37
     .line 38
-    iget v1, p0, Lcom/remote/proto/CaptureSetting;->r:I
+    iget v1, p0, Lcom/remote/proto/CaptureSetting;->h:I
 
     .line 39
     .line 40
@@ -559,7 +559,7 @@
     .line 46
     .line 47
     .line 48
-    iget-object v1, p0, Lcom/remote/proto/CaptureSetting;->s:Lbc/N;
+    iget-object v1, p0, Lcom/remote/proto/CaptureSetting;->i:Ldc/N;
 
     .line 49
     .line 50
@@ -577,7 +577,7 @@
     .line 56
     .line 57
     .line 58
-    iget-object v1, p0, Lcom/remote/proto/CaptureSetting;->t:Laa/h;
+    iget-object v1, p0, Lcom/remote/proto/CaptureSetting;->j:Lca/h;
 
     .line 59
     .line 60
@@ -603,11 +603,11 @@
 
     .line 71
     .line 72
-    iget v3, p0, Lcom/remote/proto/CaptureSetting;->v:I
+    iget v3, p0, Lcom/remote/proto/CaptureSetting;->l:I
 
     .line 73
     .line 74
-    iget v4, p0, Lcom/remote/proto/CaptureSetting;->w:I
+    iget v4, p0, Lcom/remote/proto/CaptureSetting;->m:I
 
     .line 75
     .line 76
@@ -616,7 +616,7 @@
     .line 77
     .line 78
     .line 79
-    iget-object v1, p0, Lcom/remote/proto/CaptureSetting;->x:Lbc/S0;
+    iget-object v1, p0, Lcom/remote/proto/CaptureSetting;->n:Ldc/S0;
 
     .line 80
     .line 81
@@ -634,7 +634,7 @@
     .line 87
     .line 88
     .line 89
-    iget v1, p0, Lcom/remote/proto/CaptureSetting;->y:I
+    iget v1, p0, Lcom/remote/proto/CaptureSetting;->o:I
 
     .line 90
     .line 91
@@ -652,7 +652,7 @@
     .line 97
     .line 98
     .line 99
-    iget v1, p0, Lcom/remote/proto/CaptureSetting;->z:I
+    iget v1, p0, Lcom/remote/proto/CaptureSetting;->p:I
 
     .line 100
     .line 101
@@ -670,7 +670,7 @@
     .line 107
     .line 108
     .line 109
-    iget-boolean v1, p0, Lcom/remote/proto/CaptureSetting;->A:Z
+    iget-boolean v1, p0, Lcom/remote/proto/CaptureSetting;->q:Z
 
     .line 110
     .line 111

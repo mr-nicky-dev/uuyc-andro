@@ -14,7 +14,7 @@ import android.widget.Toast;
 import com.sensorsdata.analytics.android.sdk.SALog;
 import com.sensorsdata.analytics.android.sdk.visual.R;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PairingCodeEditDialog extends Dialog {
     private static final String TAG = "SA.PairingCodeEditDialog";
@@ -97,7 +97,7 @@ public class PairingCodeEditDialog extends Dialog {
     }
 
     /* JADX INFO: renamed from: com.sensorsdata.analytics.android.sdk.visual.view.PairingCodeEditDialog$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class AnonymousClass1 implements IPairingCodeInterface.OnPairingCodeChangedListener {
         final /* synthetic */ PairingCodeEditText val$pairingCodeEditText;
 
@@ -135,7 +135,7 @@ public class PairingCodeEditDialog extends Dialog {
         }
 
         @Override // com.sensorsdata.analytics.android.sdk.visual.view.IPairingCodeInterface.OnPairingCodeChangedListener
-        public void onPairingCodeChanged(CharSequence charSequence, int i10, int i11, int i12) {
+        public void onPairingCodeChanged(CharSequence charSequence, int i7, int i10, int i11) {
         }
     }
 }

@@ -1,38 +1,38 @@
 package com.remote.proto;
 
-import Uf.m;
-import p027bc.C1303i7;
-import p027bc.C1317k3;
-import p027bc.C1320k6;
-import p027bc.C1371q3;
-import p027bc.EnumC1335m3;
+import Wf.m;
+import p057dc.C1493i7;
+import p057dc.C1507k3;
+import p057dc.C1510k6;
+import p057dc.C1561q3;
+import p057dc.EnumC1525m3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class FileTransferAskSendResp extends FileTransferFtpSendResp {
 
-    /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final int f29582m;
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final int f28797c;
 
-    /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final EnumC1335m3 f29583n;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final EnumC1525m3 f28798d;
 
-    /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final long f29584o;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final long f28799e;
 
-    public FileTransferAskSendResp(long j, int i10, EnumC1335m3 enumC1335m3, long j10) {
+    public FileTransferAskSendResp(long j, int i7, EnumC1525m3 enumC1525m3, long j10) {
         super(j);
-        this.f29582m = i10;
-        this.f29583n = enumC1335m3;
-        this.f29584o = j10;
+        this.f28797c = i7;
+        this.f28798d = enumC1525m3;
+        this.f28799e = j10;
     }
 
     @Override // com.remote.proto.SendRpcResponse
-    public final C1320k6 Q() {
-        return new C1320k6(new C1371q3(new C1317k3(new C1303i7(this.f29582m, 0, 6), false, this.f29583n, this.f29584o, m.f14340d), null, null, 507), null, null, null, 1073741815);
+    public final C1510k6 K0() {
+        return new C1510k6(new C1561q3(new C1507k3(new C1493i7(this.f28797c, 0, 6), false, this.f28798d, this.f28799e, m.f15221d), null, null, 507), null, null, null, 1073741815);
     }
 
-    public /* synthetic */ FileTransferAskSendResp(long j, int i10, EnumC1335m3 enumC1335m3) {
-        this(j, i10, enumC1335m3, 0L);
+    public /* synthetic */ FileTransferAskSendResp(long j, int i7, EnumC1525m3 enumC1525m3) {
+        this(j, i7, enumC1525m3, 0L);
     }
 }

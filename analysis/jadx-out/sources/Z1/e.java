@@ -3,212 +3,212 @@ package Z1;
 import T1.m;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e extends Y1.g {
 
     /* JADX INFO: renamed from: A0, reason: collision with root package name */
-    public int f16529A0;
+    public int f16538A0;
 
     /* JADX INFO: renamed from: B0, reason: collision with root package name */
-    public int f16530B0;
+    public int f16539B0;
 
     /* JADX INFO: renamed from: C0, reason: collision with root package name */
-    public int f16531C0;
+    public int f16540C0;
 
     /* JADX INFO: renamed from: D0, reason: collision with root package name */
-    public int f16532D0;
+    public int f16541D0;
 
     /* JADX INFO: renamed from: E0, reason: collision with root package name */
-    public int f16533E0;
+    public int f16542E0;
 
     /* JADX INFO: renamed from: F0, reason: collision with root package name */
-    public int f16534F0;
+    public int f16543F0;
 
     /* JADX INFO: renamed from: G0, reason: collision with root package name */
-    public int f16535G0;
+    public int f16544G0;
 
     /* JADX INFO: renamed from: H0, reason: collision with root package name */
-    public int f16536H0;
+    public int f16545H0;
 
     /* JADX INFO: renamed from: I0, reason: collision with root package name */
-    public float f16537I0;
+    public float f16546I0;
 
     /* JADX INFO: renamed from: J0, reason: collision with root package name */
-    public float f16538J0;
+    public float f16547J0;
 
     /* JADX INFO: renamed from: K0, reason: collision with root package name */
-    public float f16539K0;
+    public float f16548K0;
 
     /* JADX INFO: renamed from: L0, reason: collision with root package name */
-    public float f16540L0;
+    public float f16549L0;
 
     /* JADX INFO: renamed from: n0, reason: collision with root package name */
-    public p018b2.g f16541n0;
+    public p019b2.g f16550n0;
 
     /* JADX INFO: renamed from: o0, reason: collision with root package name */
-    public HashMap f16542o0;
+    public HashMap f16551o0;
 
     /* JADX INFO: renamed from: p0, reason: collision with root package name */
-    public HashMap f16543p0;
+    public HashMap f16552p0;
 
     /* JADX INFO: renamed from: q0, reason: collision with root package name */
-    public HashMap f16544q0;
+    public HashMap f16553q0;
 
     /* JADX INFO: renamed from: r0, reason: collision with root package name */
-    public int f16545r0;
+    public int f16554r0;
 
     /* JADX INFO: renamed from: s0, reason: collision with root package name */
-    public int f16546s0;
+    public int f16555s0;
 
     /* JADX INFO: renamed from: t0, reason: collision with root package name */
-    public int f16547t0;
+    public int f16556t0;
 
     /* JADX INFO: renamed from: u0, reason: collision with root package name */
-    public int f16548u0;
+    public int f16557u0;
 
     /* JADX INFO: renamed from: v0, reason: collision with root package name */
-    public int f16549v0;
+    public int f16558v0;
 
     /* JADX INFO: renamed from: w0, reason: collision with root package name */
-    public int f16550w0;
+    public int f16559w0;
 
     /* JADX INFO: renamed from: x0, reason: collision with root package name */
-    public int f16551x0;
+    public int f16560x0;
 
     /* JADX INFO: renamed from: y0, reason: collision with root package name */
-    public int f16552y0;
+    public int f16561y0;
 
     /* JADX INFO: renamed from: z0, reason: collision with root package name */
-    public int f16553z0;
+    public int f16562z0;
 
-    public e(m mVar, int i10) {
-        super(mVar, i10);
-        this.f16545r0 = 0;
-        this.f16546s0 = -1;
-        this.f16547t0 = -1;
-        this.f16548u0 = -1;
-        this.f16549v0 = -1;
-        this.f16550w0 = -1;
-        this.f16551x0 = -1;
-        this.f16552y0 = 2;
-        this.f16553z0 = 2;
-        this.f16529A0 = 0;
-        this.f16530B0 = 0;
-        this.f16531C0 = 0;
-        this.f16532D0 = 0;
-        this.f16533E0 = 0;
-        this.f16534F0 = 0;
-        this.f16535G0 = -1;
-        this.f16536H0 = 0;
-        this.f16537I0 = 0.5f;
-        this.f16538J0 = 0.5f;
-        this.f16539K0 = 0.5f;
-        this.f16540L0 = 0.5f;
-        if (i10 == 8) {
-            this.f16536H0 = 1;
+    public e(m mVar, int i7) {
+        super(mVar, i7);
+        this.f16554r0 = 0;
+        this.f16555s0 = -1;
+        this.f16556t0 = -1;
+        this.f16557u0 = -1;
+        this.f16558v0 = -1;
+        this.f16559w0 = -1;
+        this.f16560x0 = -1;
+        this.f16561y0 = 2;
+        this.f16562z0 = 2;
+        this.f16538A0 = 0;
+        this.f16539B0 = 0;
+        this.f16540C0 = 0;
+        this.f16541D0 = 0;
+        this.f16542E0 = 0;
+        this.f16543F0 = 0;
+        this.f16544G0 = -1;
+        this.f16545H0 = 0;
+        this.f16546I0 = 0.5f;
+        this.f16547J0 = 0.5f;
+        this.f16548K0 = 0.5f;
+        this.f16549L0 = 0.5f;
+        if (i7 == 8) {
+            this.f16545H0 = 1;
         }
     }
 
     @Override // Y1.g, Y1.b, Y1.h
     public final void apply() {
         s();
-        a(this.f16541n0);
-        p018b2.g gVar = this.f16541n0;
-        gVar.f20466X0 = this.f16536H0;
-        gVar.f20464V0 = this.f16545r0;
-        int i10 = this.f16535G0;
-        if (i10 != -1) {
-            gVar.f20465W0 = i10;
+        a(this.f16550n0);
+        p019b2.g gVar = this.f16550n0;
+        gVar.f21018X0 = this.f16545H0;
+        gVar.f21016V0 = this.f16554r0;
+        int i7 = this.f16544G0;
+        if (i7 != -1) {
+            gVar.f21017W0 = i7;
         }
-        int i11 = this.f16531C0;
+        int i10 = this.f16540C0;
+        if (i10 != 0) {
+            gVar.f21043y0 = i10;
+        }
+        int i11 = this.f16542E0;
         if (i11 != 0) {
-            gVar.f20491y0 = i11;
+            gVar.f21039u0 = i11;
         }
-        int i12 = this.f16533E0;
+        int i12 = this.f16541D0;
         if (i12 != 0) {
-            gVar.f20487u0 = i12;
+            gVar.f21044z0 = i12;
         }
-        int i13 = this.f16532D0;
+        int i13 = this.f16543F0;
         if (i13 != 0) {
-            gVar.f20492z0 = i13;
+            gVar.f21040v0 = i13;
         }
-        int i14 = this.f16534F0;
+        int i14 = this.f16539B0;
         if (i14 != 0) {
-            gVar.f20488v0 = i14;
+            gVar.f21012R0 = i14;
         }
-        int i15 = this.f16530B0;
+        int i15 = this.f16538A0;
         if (i15 != 0) {
-            gVar.f20460R0 = i15;
+            gVar.f21013S0 = i15;
         }
-        int i16 = this.f16529A0;
-        if (i16 != 0) {
-            gVar.f20461S0 = i16;
-        }
-        float f10 = this.f15945h;
+        float f10 = this.f15940h;
         if (f10 != 0.5f) {
-            gVar.f20455L0 = f10;
+            gVar.f21007L0 = f10;
         }
-        float f11 = this.f16539K0;
+        float f11 = this.f16548K0;
         if (f11 != 0.5f) {
-            gVar.f20457N0 = f11;
+            gVar.f21009N0 = f11;
         }
-        float f12 = this.f16540L0;
+        float f12 = this.f16549L0;
         if (f12 != 0.5f) {
-            gVar.f20458P0 = f12;
+            gVar.f21010P0 = f12;
         }
-        float f13 = this.f15947i;
+        float f13 = this.f15942i;
         if (f13 != 0.5f) {
-            gVar.f20456M0 = f13;
+            gVar.f21008M0 = f13;
         }
-        float f14 = this.f16537I0;
+        float f14 = this.f16546I0;
         if (f14 != 0.5f) {
             gVar.O0 = f14;
         }
-        float f15 = this.f16538J0;
+        float f15 = this.f16547J0;
         if (f15 != 0.5f) {
-            gVar.f20459Q0 = f15;
+            gVar.f21011Q0 = f15;
         }
-        int i17 = this.f16553z0;
+        int i16 = this.f16562z0;
+        if (i16 != 2) {
+            gVar.f21014T0 = i16;
+        }
+        int i17 = this.f16561y0;
         if (i17 != 2) {
-            gVar.f20462T0 = i17;
+            gVar.f21015U0 = i17;
         }
-        int i18 = this.f16552y0;
-        if (i18 != 2) {
-            gVar.f20463U0 = i18;
+        int i18 = this.f16555s0;
+        if (i18 != -1) {
+            gVar.f21002G0 = i18;
         }
-        int i19 = this.f16546s0;
+        int i19 = this.f16556t0;
         if (i19 != -1) {
-            gVar.f20450G0 = i19;
+            gVar.f21004I0 = i19;
         }
-        int i20 = this.f16547t0;
+        int i20 = this.f16557u0;
         if (i20 != -1) {
-            gVar.f20452I0 = i20;
+            gVar.f21006K0 = i20;
         }
-        int i21 = this.f16548u0;
+        int i21 = this.f16558v0;
         if (i21 != -1) {
-            gVar.f20454K0 = i21;
+            gVar.f21001F0 = i21;
         }
-        int i22 = this.f16549v0;
+        int i22 = this.f16559w0;
         if (i22 != -1) {
-            gVar.f20449F0 = i22;
+            gVar.f21003H0 = i22;
         }
-        int i23 = this.f16550w0;
+        int i23 = this.f16560x0;
         if (i23 != -1) {
-            gVar.f20451H0 = i23;
-        }
-        int i24 = this.f16551x0;
-        if (i24 != -1) {
-            gVar.f20453J0 = i24;
+            gVar.f21005J0 = i23;
         }
         r();
     }
 
     @Override // Y1.g
-    public final p018b2.i s() {
-        if (this.f16541n0 == null) {
-            this.f16541n0 = new p018b2.g();
+    public final p019b2.i s() {
+        if (this.f16550n0 == null) {
+            this.f16550n0 = new p019b2.g();
         }
-        return this.f16541n0;
+        return this.f16550n0;
     }
 }

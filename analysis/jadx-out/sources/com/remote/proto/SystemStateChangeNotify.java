@@ -1,26 +1,26 @@
 package com.remote.proto;
 
-import p012ac.k;
-import p027bc.C1285g7;
-import p027bc.U3;
+import p044cc.k;
+import p057dc.C1475g7;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class SystemStateChangeNotify extends k {
-    public /* synthetic */ SystemStateChangeNotify(int i10) {
+    public /* synthetic */ SystemStateChangeNotify(int i7) {
         this();
     }
 
-    @Override // p012ac.k
+    @Override // p044cc.k
     public final void a(U3 u10) {
         super.a(u10);
-        C1285g7 c1285g7 = u10.f21096r;
-        if (c1285g7 != null) {
-            b(c1285g7);
+        C1475g7 c1475g7 = u10.f32320r;
+        if (c1475g7 != null) {
+            b(c1475g7);
         }
     }
 
-    public abstract void b(C1285g7 c1285g7);
+    public abstract void b(C1475g7 c1475g7);
 
     private SystemStateChangeNotify() {
     }

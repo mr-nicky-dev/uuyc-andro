@@ -1,10 +1,10 @@
 .class public abstract Landroidx/compose/foundation/lazy/layout/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method public static final d(Lm0/l;LI4/c;Le0/b0;)LS0/p;
+.method public static final d(Lm0/l;LI4/d;Le0/a0;)LS0/p;
     .locals 1
 
     .line 1
@@ -12,7 +12,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p0, p1, p2}, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;-><init>(Lm0/l;LI4/c;Le0/b0;)V
+    invoke-direct {v0, p0, p1, p2}, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;-><init>(Lm0/l;LI4/d;Le0/a0;)V
 
     .line 4
     .line 5
@@ -20,7 +20,7 @@
     return-object v0
 .end method
 
-.method public static final e(LS0/p;LVe/c;Lm0/N;Le0/b0;Z)LS0/p;
+.method public static final e(LS0/p;LXe/c;Lm0/N;Le0/a0;Z)LS0/p;
     .locals 1
 
     .line 1
@@ -28,7 +28,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p1, p2, p3, p4}, Landroidx/compose/foundation/lazy/layout/LazyLayoutSemanticsModifier;-><init>(LNe/a;Lm0/N;Le0/b0;Z)V
+    invoke-direct {v0, p1, p2, p3, p4}, Landroidx/compose/foundation/lazy/layout/LazyLayoutSemanticsModifier;-><init>(LPe/a;Lm0/N;Le0/a0;Z)V
 
     .line 4
     .line 5
@@ -77,7 +77,7 @@
 
     .line 13
     .line 14
-    invoke-interface {v0}, Lm0/n;->getType()LNe/d;
+    invoke-interface {v0}, Lm0/n;->getType()LPe/d;
 
     .line 15
     .line 16
@@ -93,7 +93,7 @@
     move-result-object p1
 
     .line 22
-    invoke-interface {v0, p1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 23
     .line 24
@@ -139,7 +139,7 @@
 
     .line 14
     .line 15
-    invoke-interface {v0}, Lm0/n;->getKey()LNe/d;
+    invoke-interface {v0}, Lm0/n;->getKey()LPe/d;
 
     .line 16
     .line 17
@@ -159,7 +159,7 @@
     move-result-object v1
 
     .line 25
-    invoke-interface {v0, v1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 26
     .line 27

@@ -1,6 +1,6 @@
 .class public final synthetic Lu/j;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -163,7 +163,7 @@
 
     .line 55
     .line 56
-    invoke-virtual {v7, v8}, Lio/sentry/internal/debugmeta/c;->l(Ljava/lang/String;)Z
+    invoke-virtual {v7, v8}, Lio/sentry/internal/debugmeta/c;->w(Ljava/lang/String;)Z
 
     .line 57
     .line 58
@@ -183,7 +183,7 @@
 
     .line 65
     .line 66
-    iget-object v7, v7, Lio/sentry/internal/debugmeta/c;->b:Ljava/lang/Object;
+    iget-object v7, v7, Lio/sentry/internal/debugmeta/c;->c:Ljava/lang/Object;
 
     .line 67
     .line 68
@@ -209,7 +209,7 @@
 
     .line 79
     .line 80
-    const-class v7, LB/h0;
+    const-class v7, LB/g0;
 
     .line 81
     .line 82
@@ -304,7 +304,7 @@
 
     .line 126
     .line 127
-    iget-object v1, v1, Lu/h;->h:Lu/J;
+    iget-object v1, v1, Lu/h;->h:Lu/K;
 
     .line 128
     .line 129
@@ -323,7 +323,7 @@
 
     .line 136
     .line 137
-    invoke-virtual {v1}, Lio/sentry/internal/debugmeta/c;->j()Ljava/util/Collection;
+    invoke-virtual {v1}, Lio/sentry/internal/debugmeta/c;->i()Ljava/util/Collection;
 
     .line 138
     .line 139
@@ -347,11 +347,11 @@
 
     .line 148
     .line 149
-    iget-object v1, v1, Lu/h;->l:Lu/Z;
+    iget-object v1, v1, Lu/h;->l:Lu/b0;
 
     .line 150
     .line 151
-    iput-boolean v3, v1, Lu/Z;->c:Z
+    iput-boolean v3, v1, Lu/b0;->c:Z
 
     .line 152
     .line 153
@@ -369,7 +369,7 @@
 
     .line 158
     .line 159
-    invoke-virtual {v1}, Lio/sentry/internal/debugmeta/c;->i()Ljava/util/Collection;
+    invoke-virtual {v1}, Lio/sentry/internal/debugmeta/c;->h()Ljava/util/Collection;
 
     .line 160
     .line 161
@@ -412,7 +412,7 @@
     .line 180
     .line 181
     .line 182
-    invoke-virtual {v0}, Lu/r;->A()Lu/H;
+    invoke-virtual {v0}, Lu/r;->A()Lu/I;
 
     .line 183
     .line 184
@@ -420,7 +420,7 @@
     move-result-object v1
 
     .line 186
-    iput-object v1, v0, Lu/r;->l:Lu/H;
+    iput-object v1, v0, Lu/r;->l:Lu/I;
 
     .line 187
     .line 188
@@ -517,15 +517,15 @@
 
     .line 233
     .line 234
-    iget-object v1, v0, Lu/r;->G:LU3/c;
+    iget-object v1, v0, Lu/r;->G:Lt8/a;
 
     .line 235
     .line 236
-    iget-object v1, v1, LU3/c;->b:Ljava/lang/Object;
+    iget-object v1, v1, Lt8/a;->b:Ljava/lang/Object;
 
     .line 237
     .line 238
-    check-cast v1, LU3/r;
+    check-cast v1, Lq5/d;
 
     .line 239
     .line 240
@@ -533,7 +533,7 @@
 
     .line 241
     .line 242
-    iget-object v1, v1, LU3/r;->c:Ljava/lang/Object;
+    iget-object v1, v1, Lq5/d;->b:Ljava/lang/Object;
 
     .line 243
     .line 244
@@ -558,11 +558,11 @@
 
     .line 253
     :cond_6
-    iget-object v1, v0, Lu/r;->G:LU3/c;
+    iget-object v1, v0, Lu/r;->G:Lt8/a;
 
     .line 254
     .line 255
-    invoke-virtual {v1}, LU3/c;->f()V
+    invoke-virtual {v1}, Lt8/a;->j()V
 
     .line 256
     .line 257
@@ -588,7 +588,7 @@
     move-result v1
 
     .line 269
-    invoke-static {v2, v1}, Lde/e;->k(Ljava/lang/String;Z)V
+    invoke-static {v2, v1}, LD5/h;->x(Ljava/lang/String;Z)V
 
     .line 270
     .line 271
@@ -614,7 +614,7 @@
 
     .line 281
     :cond_7
-    invoke-static {v2, v3}, Lde/e;->k(Ljava/lang/String;Z)V
+    invoke-static {v2, v3}, LD5/h;->x(Ljava/lang/String;Z)V
 
     .line 282
     .line 283

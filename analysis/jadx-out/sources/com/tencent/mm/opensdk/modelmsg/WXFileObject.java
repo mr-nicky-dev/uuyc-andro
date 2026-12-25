@@ -51,8 +51,8 @@ public class WXFileObject implements WXMediaMessage.IMediaObject {
         bundle.putString("_wxfileobject_filePath", this.filePath);
     }
 
-    public void setContentLengthLimit(int i10) {
-        this.contentLengthLimit = i10;
+    public void setContentLengthLimit(int i7) {
+        this.contentLengthLimit = i7;
     }
 
     public void setFileData(byte[] bArr) {

@@ -4,7 +4,7 @@ import android.text.TextUtils;
 import java.util.Map;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class e1 {
     public static String a(String str, String str2, String str3, String str4) {
@@ -19,12 +19,12 @@ public class e1 {
         return !a(com.heytap.mcssdk.constant.b.k, str, 256);
     }
 
-    public static boolean a(String str, String str2, int i10) {
+    public static boolean a(String str, String str2, int i7) {
         StringBuilder sb2;
         if (TextUtils.isEmpty(str2)) {
             sb2 = new StringBuilder("checkString() Parameter is empty : ");
         } else {
-            if (str2.length() <= i10) {
+            if (str2.length() <= i7) {
                 return true;
             }
             sb2 = new StringBuilder("checkString() Failure of parameter length check! Parameter:");

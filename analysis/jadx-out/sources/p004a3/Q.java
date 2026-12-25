@@ -1,96 +1,48 @@
 package p004a3;
 
-import M3.J;
-import We.f;
-import We.h;
-import We.k;
-import android.os.Bundle;
-import java.util.List;
-import java.util.ListIterator;
-import p370ze.l;
+import F.h;
+import H.b;
+import Qe.k;
+import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class Q {
-
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public C1055l f17074a;
+public final class Q {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f17075b;
+    public static final LinkedHashMap f17573b = new LinkedHashMap();
 
-    public abstract y a();
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final LinkedHashMap f17574a = new LinkedHashMap();
 
-    public final C1055l b() {
-        C1055l c1055l = this.f17074a;
-        if (c1055l != null) {
-            return c1055l;
+    public final void a(P p10) {
+        String strY = h.y(p10.getClass());
+        if (strY.length() <= 0) {
+            throw new IllegalArgumentException("navigator name cannot be an empty string");
         }
-        throw new IllegalStateException("You cannot access the Navigator's state until the Navigator is attached");
-    }
-
-    public void d(List list, F f10) {
-        f fVar = new f(k.G(new h(3, l.i0(list), new J(8, this, f10))));
-        while (fVar.hasNext()) {
-            b().g((C1053j) fVar.next());
-        }
-    }
-
-    public void e(C1055l c1055l) {
-        this.f17074a = c1055l;
-        this.f17075b = true;
-    }
-
-    public void f(C1053j c1053j) {
-        y yVar = c1053j.f17107b;
-        if (yVar == null) {
-            yVar = null;
-        }
-        if (yVar == null) {
+        LinkedHashMap linkedHashMap = this.f17574a;
+        P p11 = (P) linkedHashMap.get(strY);
+        if (k.a(p11, p10)) {
             return;
         }
-        G g10 = new G();
-        g10.f17048b = true;
-        boolean z = g10.f17048b;
-        boolean z2 = g10.f17049c;
-        int i10 = g10.f17050d;
-        boolean z10 = g10.f17051e;
-        E e5 = g10.f17047a;
-        c(yVar, null, new F(z, z2, i10, false, z10, e5.f17036a, e5.f17037b, -1, -1));
-        b().c(c1053j);
-    }
-
-    public Bundle h() {
-        return null;
-    }
-
-    public void i(C1053j c1053j, boolean z) {
-        Oe.k.e(c1053j, "popUpTo");
-        List list = (List) b().f17122e.f37071a.getValue();
-        if (!list.contains(c1053j)) {
-            throw new IllegalStateException(("popBackStack was called with " + c1053j + " which does not exist in back stack " + list).toString());
+        if (p11 != null && p11.f17572b) {
+            throw new IllegalStateException(("Navigator " + p10 + " is replacing an already attached " + p11).toString());
         }
-        ListIterator listIterator = list.listIterator(list.size());
-        C1053j c1053j2 = null;
-        while (j()) {
-            c1053j2 = (C1053j) listIterator.previous();
-            if (Oe.k.a(c1053j2, c1053j)) {
-                break;
-            }
+        if (!p10.f17572b) {
+            return;
         }
-        if (c1053j2 != null) {
-            b().d(c1053j2, z);
+        throw new IllegalStateException(("Navigator " + p10 + " is already attached to another NavController").toString());
+    }
+
+    public final P b(String str) {
+        k.e(str, "name");
+        if (str.length() <= 0) {
+            throw new IllegalArgumentException("navigator name cannot be an empty string");
         }
-    }
-
-    public boolean j() {
-        return true;
-    }
-
-    public void g(Bundle bundle) {
-    }
-
-    public y c(y yVar, Bundle bundle, F f10) {
-        return yVar;
+        P p10 = (P) this.f17574a.get(str);
+        if (p10 != null) {
+            return p10;
+        }
+        throw new IllegalStateException(b.h("Could not find Navigator with name \"", str, "\". You must call NavController.addNavigator() for each navigation type."));
     }
 }

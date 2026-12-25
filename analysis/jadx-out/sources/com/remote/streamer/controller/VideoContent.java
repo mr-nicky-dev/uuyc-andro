@@ -1,10 +1,10 @@
 package com.remote.streamer.controller;
 
 import A0.AbstractC0055b;
-import Oe.k;
+import Qe.k;
 import com.heytap.mcssdk.constant.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class VideoContent {
     public static final int $stable = 0;
@@ -13,29 +13,29 @@ public final class VideoContent {
     private final VideoFrameType type;
     private final ViewPort viewPort;
 
-    public VideoContent(int i10, VideoFrameType videoFrameType, int i11, ViewPort viewPort) {
-        k.e(videoFrameType, b.f25274b);
+    public VideoContent(int i7, VideoFrameType videoFrameType, int i10, ViewPort viewPort) {
+        k.e(videoFrameType, b.f24507b);
         k.e(viewPort, "viewPort");
-        this.rotation = i10;
+        this.rotation = i7;
         this.type = videoFrameType;
-        this.sourceId = i11;
+        this.sourceId = i10;
         this.viewPort = viewPort;
     }
 
-    public static /* synthetic */ VideoContent copy$default(VideoContent videoContent, int i10, VideoFrameType videoFrameType, int i11, ViewPort viewPort, int i12, Object obj) {
-        if ((i12 & 1) != 0) {
-            i10 = videoContent.rotation;
+    public static /* synthetic */ VideoContent copy$default(VideoContent videoContent, int i7, VideoFrameType videoFrameType, int i10, ViewPort viewPort, int i11, Object obj) {
+        if ((i11 & 1) != 0) {
+            i7 = videoContent.rotation;
         }
-        if ((i12 & 2) != 0) {
+        if ((i11 & 2) != 0) {
             videoFrameType = videoContent.type;
         }
-        if ((i12 & 4) != 0) {
-            i11 = videoContent.sourceId;
+        if ((i11 & 4) != 0) {
+            i10 = videoContent.sourceId;
         }
-        if ((i12 & 8) != 0) {
+        if ((i11 & 8) != 0) {
             viewPort = videoContent.viewPort;
         }
-        return videoContent.copy(i10, videoFrameType, i11, viewPort);
+        return videoContent.copy(i7, videoFrameType, i10, viewPort);
     }
 
     public final int component1() {
@@ -54,10 +54,10 @@ public final class VideoContent {
         return this.viewPort;
     }
 
-    public final VideoContent copy(int i10, VideoFrameType videoFrameType, int i11, ViewPort viewPort) {
-        k.e(videoFrameType, b.f25274b);
+    public final VideoContent copy(int i7, VideoFrameType videoFrameType, int i10, ViewPort viewPort) {
+        k.e(videoFrameType, b.f24507b);
         k.e(viewPort, "viewPort");
-        return new VideoContent(i10, videoFrameType, i11, viewPort);
+        return new VideoContent(i7, videoFrameType, i10, viewPort);
     }
 
     public boolean equals(Object obj) {

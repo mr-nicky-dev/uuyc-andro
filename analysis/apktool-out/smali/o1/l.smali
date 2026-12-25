@@ -1,6 +1,6 @@
 .class public final Lo1/l;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lo1/O;
@@ -47,7 +47,342 @@
 
 
 # virtual methods
-.method public final B(J)Lo1/c0;
+.method public final D()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lo1/l;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 7
+    .line 8
+    invoke-interface {v0}, Lo1/O;->D()Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    return-object v0
+
+    .line 13
+    :pswitch_0
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 14
+    .line 15
+    invoke-interface {v0}, Lo1/O;->D()Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v0
+
+    .line 19
+    return-object v0
+
+    .line 20
+    :pswitch_1
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 21
+    .line 22
+    invoke-interface {v0}, Lo1/O;->D()Ljava/lang/Object;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v0
+
+    .line 26
+    return-object v0
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final U(I)I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lo1/l;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 7
+    .line 8
+    invoke-interface {v0, p1}, Lo1/O;->U(I)I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p1
+
+    .line 12
+    return p1
+
+    .line 13
+    :pswitch_0
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 14
+    .line 15
+    invoke-interface {v0, p1}, Lo1/O;->U(I)I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p1
+
+    .line 19
+    return p1
+
+    .line 20
+    :pswitch_1
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 21
+    .line 22
+    invoke-interface {v0, p1}, Lo1/O;->U(I)I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p1
+
+    .line 26
+    return p1
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final b(I)I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lo1/l;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 7
+    .line 8
+    invoke-interface {v0, p1}, Lo1/O;->b(I)I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p1
+
+    .line 12
+    return p1
+
+    .line 13
+    :pswitch_0
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 14
+    .line 15
+    invoke-interface {v0, p1}, Lo1/O;->b(I)I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p1
+
+    .line 19
+    return p1
+
+    .line 20
+    :pswitch_1
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 21
+    .line 22
+    invoke-interface {v0, p1}, Lo1/O;->b(I)I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p1
+
+    .line 26
+    return p1
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final n(I)I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lo1/l;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 7
+    .line 8
+    invoke-interface {v0, p1}, Lo1/O;->n(I)I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p1
+
+    .line 12
+    return p1
+
+    .line 13
+    :pswitch_0
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 14
+    .line 15
+    invoke-interface {v0, p1}, Lo1/O;->n(I)I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p1
+
+    .line 19
+    return p1
+
+    .line 20
+    :pswitch_1
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 21
+    .line 22
+    invoke-interface {v0, p1}, Lo1/O;->n(I)I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p1
+
+    .line 26
+    return p1
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final q(I)I
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lo1/l;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 7
+    .line 8
+    invoke-interface {v0, p1}, Lo1/O;->q(I)I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p1
+
+    .line 12
+    return p1
+
+    .line 13
+    :pswitch_0
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 14
+    .line 15
+    invoke-interface {v0, p1}, Lo1/O;->q(I)I
+
+    .line 16
+    .line 17
+    .line 18
+    move-result p1
+
+    .line 19
+    return p1
+
+    .line 20
+    :pswitch_1
+    iget-object v0, p0, Lo1/l;->b:Lo1/O;
+
+    .line 21
+    .line 22
+    invoke-interface {v0, p1}, Lo1/O;->q(I)I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p1
+
+    .line 26
+    return p1
+
+    .line 27
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final w(J)Lo1/c0;
     .locals 5
 
     .line 1
@@ -108,7 +443,7 @@
     move-result v0
 
     .line 30
-    invoke-interface {v4, v0}, Lo1/O;->u(I)I
+    invoke-interface {v4, v0}, Lo1/O;->q(I)I
 
     .line 31
     .line 32
@@ -128,7 +463,7 @@
     move-result v0
 
     .line 39
-    invoke-interface {v4, v0}, Lo1/O;->s(I)I
+    invoke-interface {v4, v0}, Lo1/O;->n(I)I
 
     .line 40
     .line 41
@@ -305,7 +640,7 @@
     move-result v0
 
     .line 122
-    invoke-interface {v4, v0}, Lo1/O;->u(I)I
+    invoke-interface {v4, v0}, Lo1/O;->q(I)I
 
     .line 123
     .line 124
@@ -325,7 +660,7 @@
     move-result v0
 
     .line 131
-    invoke-interface {v4, v0}, Lo1/O;->s(I)I
+    invoke-interface {v4, v0}, Lo1/O;->n(I)I
 
     .line 132
     .line 133
@@ -502,7 +837,7 @@
     move-result v0
 
     .line 214
-    invoke-interface {v4, v0}, Lo1/O;->u(I)I
+    invoke-interface {v4, v0}, Lo1/O;->q(I)I
 
     .line 215
     .line 216
@@ -522,7 +857,7 @@
     move-result v0
 
     .line 223
-    invoke-interface {v4, v0}, Lo1/O;->s(I)I
+    invoke-interface {v4, v0}, Lo1/O;->n(I)I
 
     .line 224
     .line 225
@@ -653,341 +988,6 @@
     nop
 
     .line 283
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final H()Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lo1/l;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 7
-    .line 8
-    invoke-interface {v0}, Lo1/O;->H()Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v0
-
-    .line 12
-    return-object v0
-
-    .line 13
-    :pswitch_0
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 14
-    .line 15
-    invoke-interface {v0}, Lo1/O;->H()Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v0
-
-    .line 19
-    return-object v0
-
-    .line 20
-    :pswitch_1
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 21
-    .line 22
-    invoke-interface {v0}, Lo1/O;->H()Ljava/lang/Object;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v0
-
-    .line 26
-    return-object v0
-
-    .line 27
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final U(I)I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lo1/l;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 7
-    .line 8
-    invoke-interface {v0, p1}, Lo1/O;->U(I)I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p1
-
-    .line 12
-    return p1
-
-    .line 13
-    :pswitch_0
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 14
-    .line 15
-    invoke-interface {v0, p1}, Lo1/O;->U(I)I
-
-    .line 16
-    .line 17
-    .line 18
-    move-result p1
-
-    .line 19
-    return p1
-
-    .line 20
-    :pswitch_1
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 21
-    .line 22
-    invoke-interface {v0, p1}, Lo1/O;->U(I)I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result p1
-
-    .line 26
-    return p1
-
-    .line 27
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final b(I)I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lo1/l;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 7
-    .line 8
-    invoke-interface {v0, p1}, Lo1/O;->b(I)I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p1
-
-    .line 12
-    return p1
-
-    .line 13
-    :pswitch_0
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 14
-    .line 15
-    invoke-interface {v0, p1}, Lo1/O;->b(I)I
-
-    .line 16
-    .line 17
-    .line 18
-    move-result p1
-
-    .line 19
-    return p1
-
-    .line 20
-    :pswitch_1
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 21
-    .line 22
-    invoke-interface {v0, p1}, Lo1/O;->b(I)I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result p1
-
-    .line 26
-    return p1
-
-    .line 27
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final s(I)I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lo1/l;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 7
-    .line 8
-    invoke-interface {v0, p1}, Lo1/O;->s(I)I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p1
-
-    .line 12
-    return p1
-
-    .line 13
-    :pswitch_0
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 14
-    .line 15
-    invoke-interface {v0, p1}, Lo1/O;->s(I)I
-
-    .line 16
-    .line 17
-    .line 18
-    move-result p1
-
-    .line 19
-    return p1
-
-    .line 20
-    :pswitch_1
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 21
-    .line 22
-    invoke-interface {v0, p1}, Lo1/O;->s(I)I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result p1
-
-    .line 26
-    return p1
-
-    .line 27
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final u(I)I
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lo1/l;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 7
-    .line 8
-    invoke-interface {v0, p1}, Lo1/O;->u(I)I
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p1
-
-    .line 12
-    return p1
-
-    .line 13
-    :pswitch_0
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 14
-    .line 15
-    invoke-interface {v0, p1}, Lo1/O;->u(I)I
-
-    .line 16
-    .line 17
-    .line 18
-    move-result p1
-
-    .line 19
-    return p1
-
-    .line 20
-    :pswitch_1
-    iget-object v0, p0, Lo1/l;->b:Lo1/O;
-
-    .line 21
-    .line 22
-    invoke-interface {v0, p1}, Lo1/O;->u(I)I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result p1
-
-    .line 26
-    return p1
-
-    .line 27
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_1

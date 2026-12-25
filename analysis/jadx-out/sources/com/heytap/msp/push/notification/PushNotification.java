@@ -30,13 +30,13 @@ public class PushNotification {
             this.verifyNotifyId = -1;
         }
 
-        public Builder addExtraAutoDelete(int i10) {
-            this.autoDelete = i10;
+        public Builder addExtraAutoDelete(int i7) {
+            this.autoDelete = i7;
             return this;
         }
 
-        public Builder addExtraImportanceLevel(int i10) {
-            this.importantLevel = i10;
+        public Builder addExtraImportanceLevel(int i7) {
+            this.importantLevel = i7;
             return this;
         }
 
@@ -87,8 +87,8 @@ public class PushNotification {
             return this.verifyNotifyId;
         }
 
-        public Builder openNotifyIdVerify(int i10) {
-            this.verifyNotifyId = i10;
+        public Builder openNotifyIdVerify(int i7) {
+            this.verifyNotifyId = i7;
             return this;
         }
 
@@ -128,8 +128,8 @@ public class PushNotification {
         }
 
         @Override // android.app.Notification.Builder
-        public Builder setBadgeIconType(int i10) {
-            super.setBadgeIconType(i10);
+        public Builder setBadgeIconType(int i7) {
+            super.setBadgeIconType(i7);
             return this;
         }
 
@@ -158,8 +158,8 @@ public class PushNotification {
         }
 
         @Override // android.app.Notification.Builder
-        public Builder setColor(int i10) {
-            super.setColor(i10);
+        public Builder setColor(int i7) {
+            super.setColor(i7);
             return this;
         }
 
@@ -221,8 +221,8 @@ public class PushNotification {
 
         @Override // android.app.Notification.Builder
         @Deprecated
-        public Builder setDefaults(int i10) {
-            super.setDefaults(i10);
+        public Builder setDefaults(int i7) {
+            super.setDefaults(i7);
             return this;
         }
 
@@ -251,8 +251,8 @@ public class PushNotification {
         }
 
         @Override // android.app.Notification.Builder
-        public Builder setGroupAlertBehavior(int i10) {
-            super.setGroupAlertBehavior(i10);
+        public Builder setGroupAlertBehavior(int i7) {
+            super.setGroupAlertBehavior(i7);
             return this;
         }
 
@@ -264,8 +264,8 @@ public class PushNotification {
 
         @Override // android.app.Notification.Builder
         @Deprecated
-        public Builder setLights(int i10, int i11, int i12) {
-            super.setLights(i10, i11, i12);
+        public Builder setLights(int i7, int i10, int i11) {
+            super.setLights(i7, i10, i11);
             return this;
         }
 
@@ -282,8 +282,8 @@ public class PushNotification {
         }
 
         @Override // android.app.Notification.Builder
-        public Builder setNumber(int i10) {
-            super.setNumber(i10);
+        public Builder setNumber(int i7) {
+            super.setNumber(i7);
             return this;
         }
 
@@ -301,14 +301,14 @@ public class PushNotification {
 
         @Override // android.app.Notification.Builder
         @Deprecated
-        public Builder setPriority(int i10) {
-            super.setPriority(i10);
+        public Builder setPriority(int i7) {
+            super.setPriority(i7);
             return this;
         }
 
         @Override // android.app.Notification.Builder
-        public Builder setProgress(int i10, int i11, boolean z) {
-            super.setProgress(i10, i11, z);
+        public Builder setProgress(int i7, int i10, boolean z) {
+            super.setProgress(i7, i10, z);
             return this;
         }
 
@@ -380,8 +380,8 @@ public class PushNotification {
         }
 
         @Override // android.app.Notification.Builder
-        public Builder setVisibility(int i10) {
-            super.setVisibility(i10);
+        public Builder setVisibility(int i7) {
+            super.setVisibility(i7);
             return this;
         }
 
@@ -393,8 +393,8 @@ public class PushNotification {
 
         @Override // android.app.Notification.Builder
         @Deprecated
-        public Builder addAction(int i10, CharSequence charSequence, PendingIntent pendingIntent) {
-            super.addAction(i10, charSequence, pendingIntent);
+        public Builder addAction(int i7, CharSequence charSequence, PendingIntent pendingIntent) {
+            super.addAction(i7, charSequence, pendingIntent);
             return this;
         }
 
@@ -435,9 +435,9 @@ public class PushNotification {
         }
 
         @Override // android.app.Notification.Builder
-        public Builder setSmallIcon(int i10) {
-            super.setSmallIcon(i10);
-            this.iconRes = i10;
+        public Builder setSmallIcon(int i7) {
+            super.setSmallIcon(i7);
+            this.iconRes = i7;
             return this;
         }
 
@@ -456,17 +456,17 @@ public class PushNotification {
         }
 
         @Override // android.app.Notification.Builder
-        public Builder setSmallIcon(int i10, int i11) {
-            super.setSmallIcon(i10, i11);
-            this.iconRes = i10;
-            this.iconLevel = i11;
+        public Builder setSmallIcon(int i7, int i10) {
+            super.setSmallIcon(i7, i10);
+            this.iconRes = i7;
+            this.iconLevel = i10;
             return this;
         }
 
         @Override // android.app.Notification.Builder
         @Deprecated
-        public Builder setSound(Uri uri, int i10) {
-            super.setSound(uri, i10);
+        public Builder setSound(Uri uri, int i7) {
+            super.setSound(uri, i7);
             return this;
         }
 

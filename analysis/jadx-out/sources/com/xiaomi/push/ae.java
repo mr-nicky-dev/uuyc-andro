@@ -15,7 +15,7 @@ import java.nio.channels.FileLock;
 import java.util.ArrayList;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ae {
     public static boolean a(Context context, String str, long j) throws Throwable {
@@ -24,12 +24,12 @@ public class ae {
         try {
             try {
                 File file = new File(context.getFilesDir(), "/.vdevdir/");
-                if (!w.m878a(file)) {
+                if (!w.m877a(file)) {
                     x.a((Closeable) null);
                     return true;
                 }
                 File file2 = new File(file, "lcfp.lock");
-                x.m879a(file2);
+                x.m878a(file2);
                 randomAccessFile = new RandomAccessFile(file2, "rw");
                 try {
                     fileLockLock = randomAccessFile.getChannel().lock();
@@ -95,7 +95,7 @@ public class ae {
         BufferedReader bufferedReader;
         File file = new File(context.getFilesDir(), "/.vdevdir/");
         ?? r4 = 1;
-        if (!w.m878a(file)) {
+        if (!w.m877a(file)) {
             return true;
         }
         File file2 = new File(file, "lcfp");
@@ -159,7 +159,7 @@ public class ae {
                 x.a(bufferedReader);
             } else {
                 z = true;
-                if (!x.m879a(file2)) {
+                if (!x.m878a(file2)) {
                     return true;
                 }
             }

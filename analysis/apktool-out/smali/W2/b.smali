@@ -1,10 +1,10 @@
 .class public final LW2/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:Lw5/a;
+.field public final a:LN6/f;
 
 .field public final b:Ljava/util/LinkedHashMap;
 
@@ -15,7 +15,7 @@
 
 # direct methods
 .method public constructor <init>()V
-    .locals 1
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -23,45 +23,49 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lw5/a;
+    new-instance v0, LN6/f;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/16 v1, 0xb
 
     .line 7
     .line 8
-    .line 9
-    iput-object v0, p0, LW2/b;->a:Lw5/a;
+    invoke-direct {v0, v1}, LN6/f;-><init>(I)V
 
+    .line 9
     .line 10
     .line 11
-    new-instance v0, Ljava/util/LinkedHashMap;
+    iput-object v0, p0, LW2/b;->a:LN6/f;
 
     .line 12
     .line 13
-    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
+    new-instance v0, Ljava/util/LinkedHashMap;
 
     .line 14
     .line 15
-    .line 16
-    iput-object v0, p0, LW2/b;->b:Ljava/util/LinkedHashMap;
+    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
 
+    .line 16
     .line 17
     .line 18
-    new-instance v0, Ljava/util/LinkedHashSet;
+    iput-object v0, p0, LW2/b;->b:Ljava/util/LinkedHashMap;
 
     .line 19
     .line 20
-    invoke-direct {v0}, Ljava/util/LinkedHashSet;-><init>()V
+    new-instance v0, Ljava/util/LinkedHashSet;
 
     .line 21
     .line 22
-    .line 23
-    iput-object v0, p0, LW2/b;->c:Ljava/util/LinkedHashSet;
+    invoke-direct {v0}, Ljava/util/LinkedHashSet;-><init>()V
 
+    .line 23
     .line 24
     .line 25
+    iput-object v0, p0, LW2/b;->c:Ljava/util/LinkedHashSet;
+
+    .line 26
+    .line 27
     return-void
 .end method
 

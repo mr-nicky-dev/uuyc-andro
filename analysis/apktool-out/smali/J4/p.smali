@@ -1,14 +1,14 @@
 .class public abstract LJ4/p;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
 .field public static final a:Landroid/view/animation/LinearInterpolator;
 
-.field public static final b:Lt8/a;
+.field public static final b:Lio/sentry/internal/debugmeta/c;
 
-.field public static final c:Lt8/a;
+.field public static final c:Lio/sentry/internal/debugmeta/c;
 
 
 # direct methods
@@ -69,7 +69,7 @@
     move-result-object v0
 
     .line 28
-    invoke-static {v0}, Lt8/a;->A([Ljava/lang/String;)Lt8/a;
+    invoke-static {v0}, Lio/sentry/internal/debugmeta/c;->x([Ljava/lang/String;)Lio/sentry/internal/debugmeta/c;
 
     .line 29
     .line 30
@@ -77,7 +77,7 @@
     move-result-object v0
 
     .line 32
-    sput-object v0, LJ4/p;->b:Lt8/a;
+    sput-object v0, LJ4/p;->b:Lio/sentry/internal/debugmeta/c;
 
     .line 33
     .line 34
@@ -97,7 +97,7 @@
     move-result-object v0
 
     .line 42
-    invoke-static {v0}, Lt8/a;->A([Ljava/lang/String;)Lt8/a;
+    invoke-static {v0}, Lio/sentry/internal/debugmeta/c;->x([Ljava/lang/String;)Lio/sentry/internal/debugmeta/c;
 
     .line 43
     .line 44
@@ -105,7 +105,7 @@
     move-result-object v0
 
     .line 46
-    sput-object v0, LJ4/p;->c:Lt8/a;
+    sput-object v0, LJ4/p;->c:Lio/sentry/internal/debugmeta/c;
 
     .line 47
     .line 48
@@ -316,7 +316,7 @@
     return-object v2
 .end method
 
-.method public static b(LK4/c;Lz4/g;FLJ4/E;ZZ)LM4/a;
+.method public static b(LK4/b;Lz4/g;FLJ4/E;ZZ)LM4/a;
     .locals 25
 
     .line 1
@@ -332,7 +332,7 @@
 
     .line 6
     .line 7
-    sget-object v3, LJ4/p;->b:Lt8/a;
+    sget-object v3, LJ4/p;->b:Lio/sentry/internal/debugmeta/c;
 
     .line 8
     .line 9
@@ -348,7 +348,7 @@
 
     .line 14
     .line 15
-    invoke-virtual {v0}, LK4/c;->e()V
+    invoke-virtual {v0}, LK4/b;->e()V
 
     .line 16
     .line 17
@@ -392,7 +392,7 @@
     .line 31
     .line 32
     :goto_0
-    invoke-virtual {v0}, LK4/c;->k()Z
+    invoke-virtual {v0}, LK4/b;->x()Z
 
     .line 33
     .line 34
@@ -404,7 +404,7 @@
 
     .line 37
     .line 38
-    invoke-virtual {v0, v3}, LK4/c;->H(Lt8/a;)I
+    invoke-virtual {v0, v3}, LK4/b;->Y(Lio/sentry/internal/debugmeta/c;)I
 
     .line 39
     .line 40
@@ -412,7 +412,7 @@
     move-result v21
 
     .line 42
-    sget-object v7, LJ4/p;->c:Lt8/a;
+    sget-object v7, LJ4/p;->c:Lio/sentry/internal/debugmeta/c;
 
     .line 43
     .line 44
@@ -425,7 +425,7 @@
     .line 47
     .line 48
     .line 49
-    invoke-virtual {v0}, LK4/c;->O()V
+    invoke-virtual {v0}, LK4/b;->a0()V
 
     .line 50
     .line 51
@@ -439,7 +439,7 @@
 
     .line 55
     :pswitch_0
-    invoke-static {v0, v1}, LJ4/o;->b(LK4/c;F)Landroid/graphics/PointF;
+    invoke-static {v0, v1}, LJ4/o;->b(LK4/b;F)Landroid/graphics/PointF;
 
     .line 56
     .line 57
@@ -451,7 +451,7 @@
 
     .line 60
     :pswitch_1
-    invoke-static {v0, v1}, LJ4/o;->b(LK4/c;F)Landroid/graphics/PointF;
+    invoke-static {v0, v1}, LJ4/o;->b(LK4/b;F)Landroid/graphics/PointF;
 
     .line 61
     .line 62
@@ -463,7 +463,7 @@
 
     .line 65
     :pswitch_2
-    invoke-virtual {v0}, LK4/c;->x()I
+    invoke-virtual {v0}, LK4/b;->J()I
 
     .line 66
     .line 67
@@ -492,7 +492,7 @@
 
     .line 76
     :pswitch_3
-    invoke-virtual {v0}, LK4/c;->C()I
+    invoke-virtual {v0}, LK4/b;->L()I
 
     .line 77
     .line 78
@@ -511,7 +511,7 @@
 
     .line 84
     .line 85
-    invoke-virtual {v0}, LK4/c;->e()V
+    invoke-virtual {v0}, LK4/b;->e()V
 
     .line 86
     .line 87
@@ -529,7 +529,7 @@
 
     .line 92
     :goto_2
-    invoke-virtual {v0}, LK4/c;->k()Z
+    invoke-virtual {v0}, LK4/b;->x()Z
 
     .line 93
     .line 94
@@ -545,7 +545,7 @@
 
     .line 99
     .line 100
-    invoke-virtual {v0, v7}, LK4/c;->H(Lt8/a;)I
+    invoke-virtual {v0, v7}, LK4/b;->Y(Lio/sentry/internal/debugmeta/c;)I
 
     .line 101
     .line 102
@@ -568,7 +568,7 @@
 
     .line 110
     .line 111
-    invoke-virtual {v0}, LK4/c;->O()V
+    invoke-virtual {v0}, LK4/b;->a0()V
 
     .line 112
     .line 113
@@ -586,7 +586,7 @@
 
     .line 119
     :cond_1
-    invoke-virtual {v0}, LK4/c;->C()I
+    invoke-virtual {v0}, LK4/b;->L()I
 
     .line 120
     .line 121
@@ -604,7 +604,7 @@
     move-object v3, v14
 
     .line 127
-    invoke-virtual {v0}, LK4/c;->w()D
+    invoke-virtual {v0}, LK4/b;->D()D
 
     .line 128
     .line 129
@@ -628,12 +628,12 @@
     move-object v3, v14
 
     .line 136
-    invoke-virtual {v0}, LK4/c;->c()V
+    invoke-virtual {v0}, LK4/b;->c()V
 
     .line 137
     .line 138
     .line 139
-    invoke-virtual {v0}, LK4/c;->w()D
+    invoke-virtual {v0}, LK4/b;->D()D
 
     .line 140
     .line 141
@@ -644,7 +644,7 @@
     double-to-float v8, v13
 
     .line 144
-    invoke-virtual {v0}, LK4/c;->C()I
+    invoke-virtual {v0}, LK4/b;->L()I
 
     .line 145
     .line 146
@@ -659,7 +659,7 @@
 
     .line 150
     .line 151
-    invoke-virtual {v0}, LK4/c;->w()D
+    invoke-virtual {v0}, LK4/b;->D()D
 
     .line 152
     .line 153
@@ -681,7 +681,7 @@
 
     .line 159
     :goto_4
-    invoke-virtual {v0}, LK4/c;->g()V
+    invoke-virtual {v0}, LK4/b;->g()V
 
     .line 160
     .line 161
@@ -701,7 +701,7 @@
     move-object v3, v14
 
     .line 167
-    invoke-virtual {v0}, LK4/c;->C()I
+    invoke-virtual {v0}, LK4/b;->L()I
 
     .line 168
     .line 169
@@ -716,7 +716,7 @@
 
     .line 173
     .line 174
-    invoke-virtual {v0}, LK4/c;->w()D
+    invoke-virtual {v0}, LK4/b;->D()D
 
     .line 175
     .line 176
@@ -737,12 +737,12 @@
 
     .line 182
     :cond_5
-    invoke-virtual {v0}, LK4/c;->c()V
+    invoke-virtual {v0}, LK4/b;->c()V
 
     .line 183
     .line 184
     .line 185
-    invoke-virtual {v0}, LK4/c;->w()D
+    invoke-virtual {v0}, LK4/b;->D()D
 
     .line 186
     .line 187
@@ -753,7 +753,7 @@
     double-to-float v4, v13
 
     .line 190
-    invoke-virtual {v0}, LK4/c;->C()I
+    invoke-virtual {v0}, LK4/b;->L()I
 
     .line 191
     .line 192
@@ -768,7 +768,7 @@
 
     .line 196
     .line 197
-    invoke-virtual {v0}, LK4/c;->w()D
+    invoke-virtual {v0}, LK4/b;->D()D
 
     .line 198
     .line 199
@@ -787,7 +787,7 @@
 
     .line 204
     :goto_6
-    invoke-virtual {v0}, LK4/c;->g()V
+    invoke-virtual {v0}, LK4/b;->g()V
 
     .line 205
     .line 206
@@ -825,7 +825,7 @@
     .line 221
     .line 222
     .line 223
-    invoke-virtual {v0}, LK4/c;->j()V
+    invoke-virtual {v0}, LK4/b;->j()V
 
     .line 224
     .line 225
@@ -864,7 +864,7 @@
     move-object v3, v14
 
     .line 240
-    invoke-static {v0, v1}, LJ4/o;->b(LK4/c;F)Landroid/graphics/PointF;
+    invoke-static {v0, v1}, LJ4/o;->b(LK4/b;F)Landroid/graphics/PointF;
 
     .line 241
     .line 242
@@ -891,7 +891,7 @@
     move-object v3, v14
 
     .line 252
-    invoke-virtual {v0}, LK4/c;->C()I
+    invoke-virtual {v0}, LK4/b;->L()I
 
     .line 253
     .line 254
@@ -906,7 +906,7 @@
 
     .line 258
     .line 259
-    invoke-virtual {v0}, LK4/c;->e()V
+    invoke-virtual {v0}, LK4/b;->e()V
 
     .line 260
     .line 261
@@ -924,7 +924,7 @@
 
     .line 266
     :goto_a
-    invoke-virtual {v0}, LK4/c;->k()Z
+    invoke-virtual {v0}, LK4/b;->x()Z
 
     .line 267
     .line 268
@@ -936,7 +936,7 @@
 
     .line 271
     .line 272
-    invoke-virtual {v0, v7}, LK4/c;->H(Lt8/a;)I
+    invoke-virtual {v0, v7}, LK4/b;->Y(Lio/sentry/internal/debugmeta/c;)I
 
     .line 273
     .line 274
@@ -955,7 +955,7 @@
 
     .line 280
     .line 281
-    invoke-virtual {v0}, LK4/c;->O()V
+    invoke-virtual {v0}, LK4/b;->a0()V
 
     .line 282
     .line 283
@@ -964,7 +964,7 @@
 
     .line 285
     :cond_9
-    invoke-virtual {v0}, LK4/c;->C()I
+    invoke-virtual {v0}, LK4/b;->L()I
 
     .line 286
     .line 287
@@ -979,7 +979,7 @@
 
     .line 291
     .line 292
-    invoke-virtual {v0}, LK4/c;->w()D
+    invoke-virtual {v0}, LK4/b;->D()D
 
     .line 293
     .line 294
@@ -997,12 +997,12 @@
 
     .line 299
     :cond_a
-    invoke-virtual {v0}, LK4/c;->c()V
+    invoke-virtual {v0}, LK4/b;->c()V
 
     .line 300
     .line 301
     .line 302
-    invoke-virtual {v0}, LK4/c;->w()D
+    invoke-virtual {v0}, LK4/b;->D()D
 
     .line 303
     .line 304
@@ -1013,7 +1013,7 @@
     double-to-float v8, v12
 
     .line 307
-    invoke-virtual {v0}, LK4/c;->C()I
+    invoke-virtual {v0}, LK4/b;->L()I
 
     .line 308
     .line 309
@@ -1028,7 +1028,7 @@
 
     .line 313
     .line 314
-    invoke-virtual {v0}, LK4/c;->w()D
+    invoke-virtual {v0}, LK4/b;->D()D
 
     .line 315
     .line 316
@@ -1047,7 +1047,7 @@
 
     .line 321
     :goto_b
-    invoke-virtual {v0}, LK4/c;->g()V
+    invoke-virtual {v0}, LK4/b;->g()V
 
     .line 322
     .line 323
@@ -1056,7 +1056,7 @@
 
     .line 325
     :cond_c
-    invoke-virtual {v0}, LK4/c;->C()I
+    invoke-virtual {v0}, LK4/b;->L()I
 
     .line 326
     .line 327
@@ -1071,7 +1071,7 @@
 
     .line 331
     .line 332
-    invoke-virtual {v0}, LK4/c;->w()D
+    invoke-virtual {v0}, LK4/b;->D()D
 
     .line 333
     .line 334
@@ -1089,12 +1089,12 @@
 
     .line 339
     :cond_d
-    invoke-virtual {v0}, LK4/c;->c()V
+    invoke-virtual {v0}, LK4/b;->c()V
 
     .line 340
     .line 341
     .line 342
-    invoke-virtual {v0}, LK4/c;->w()D
+    invoke-virtual {v0}, LK4/b;->D()D
 
     .line 343
     .line 344
@@ -1105,7 +1105,7 @@
     double-to-float v3, v13
 
     .line 347
-    invoke-virtual {v0}, LK4/c;->C()I
+    invoke-virtual {v0}, LK4/b;->L()I
 
     .line 348
     .line 349
@@ -1120,7 +1120,7 @@
 
     .line 353
     .line 354
-    invoke-virtual {v0}, LK4/c;->w()D
+    invoke-virtual {v0}, LK4/b;->D()D
 
     .line 355
     .line 356
@@ -1139,7 +1139,7 @@
 
     .line 361
     :goto_c
-    invoke-virtual {v0}, LK4/c;->g()V
+    invoke-virtual {v0}, LK4/b;->g()V
 
     .line 362
     .line 363
@@ -1166,7 +1166,7 @@
     .line 373
     .line 374
     .line 375
-    invoke-virtual {v0}, LK4/c;->j()V
+    invoke-virtual {v0}, LK4/b;->j()V
 
     .line 376
     .line 377
@@ -1192,7 +1192,7 @@
     .line 386
     .line 387
     :cond_10
-    invoke-static {v0, v1}, LJ4/o;->b(LK4/c;F)Landroid/graphics/PointF;
+    invoke-static {v0, v1}, LJ4/o;->b(LK4/b;F)Landroid/graphics/PointF;
 
     .line 388
     .line 389
@@ -1222,7 +1222,7 @@
     move-object v3, v14
 
     .line 400
-    invoke-interface {v2, v0, v1}, LJ4/E;->b(LK4/c;F)Ljava/lang/Object;
+    invoke-interface {v2, v0, v1}, LJ4/E;->a(LK4/b;F)Ljava/lang/Object;
 
     .line 401
     .line 402
@@ -1246,7 +1246,7 @@
     move-object v3, v14
 
     .line 411
-    invoke-interface {v2, v0, v1}, LJ4/E;->b(LK4/c;F)Ljava/lang/Object;
+    invoke-interface {v2, v0, v1}, LJ4/E;->a(LK4/b;F)Ljava/lang/Object;
 
     .line 412
     .line 413
@@ -1274,7 +1274,7 @@
     move-object v3, v14
 
     .line 424
-    invoke-virtual {v0}, LK4/c;->w()D
+    invoke-virtual {v0}, LK4/b;->D()D
 
     .line 425
     .line 426
@@ -1309,7 +1309,7 @@
     move-object v3, v14
 
     .line 440
-    invoke-virtual {v0}, LK4/c;->j()V
+    invoke-virtual {v0}, LK4/b;->j()V
 
     .line 441
     .line 442
@@ -1498,7 +1498,7 @@
 
     .line 528
     .line 529
-    invoke-virtual {v0}, LK4/c;->e()V
+    invoke-virtual {v0}, LK4/b;->e()V
 
     .line 530
     .line 531
@@ -1530,7 +1530,7 @@
     .line 541
     .line 542
     :goto_11
-    invoke-virtual {v0}, LK4/c;->k()Z
+    invoke-virtual {v0}, LK4/b;->x()Z
 
     .line 543
     .line 544
@@ -1546,7 +1546,7 @@
 
     .line 549
     .line 550
-    invoke-virtual {v0, v8}, LK4/c;->H(Lt8/a;)I
+    invoke-virtual {v0, v8}, LK4/b;->Y(Lio/sentry/internal/debugmeta/c;)I
 
     .line 551
     .line 552
@@ -1563,7 +1563,7 @@
     .line 557
     .line 558
     .line 559
-    invoke-virtual {v0}, LK4/c;->O()V
+    invoke-virtual {v0}, LK4/b;->a0()V
 
     .line 560
     .line 561
@@ -1577,7 +1577,7 @@
 
     .line 565
     :pswitch_8
-    invoke-static {v0, v1}, LJ4/o;->b(LK4/c;F)Landroid/graphics/PointF;
+    invoke-static {v0, v1}, LJ4/o;->b(LK4/b;F)Landroid/graphics/PointF;
 
     .line 566
     .line 567
@@ -1589,7 +1589,7 @@
 
     .line 570
     :pswitch_9
-    invoke-static {v0, v1}, LJ4/o;->b(LK4/c;F)Landroid/graphics/PointF;
+    invoke-static {v0, v1}, LJ4/o;->b(LK4/b;F)Landroid/graphics/PointF;
 
     .line 571
     .line 572
@@ -1601,7 +1601,7 @@
 
     .line 575
     :pswitch_a
-    invoke-virtual {v0}, LK4/c;->x()I
+    invoke-virtual {v0}, LK4/b;->J()I
 
     .line 576
     .line 577
@@ -1633,7 +1633,7 @@
     const/4 v9, 0x1
 
     .line 587
-    invoke-static {v0, v10}, LJ4/o;->b(LK4/c;F)Landroid/graphics/PointF;
+    invoke-static {v0, v10}, LJ4/o;->b(LK4/b;F)Landroid/graphics/PointF;
 
     .line 588
     .line 589
@@ -1648,7 +1648,7 @@
     const/4 v9, 0x1
 
     .line 593
-    invoke-static {v0, v10}, LJ4/o;->b(LK4/c;F)Landroid/graphics/PointF;
+    invoke-static {v0, v10}, LJ4/o;->b(LK4/b;F)Landroid/graphics/PointF;
 
     .line 594
     .line 595
@@ -1663,7 +1663,7 @@
     const/4 v9, 0x1
 
     .line 599
-    invoke-interface {v2, v0, v1}, LJ4/E;->b(LK4/c;F)Ljava/lang/Object;
+    invoke-interface {v2, v0, v1}, LJ4/E;->a(LK4/b;F)Ljava/lang/Object;
 
     .line 600
     .line 601
@@ -1678,7 +1678,7 @@
     const/4 v9, 0x1
 
     .line 605
-    invoke-interface {v2, v0, v1}, LJ4/E;->b(LK4/c;F)Ljava/lang/Object;
+    invoke-interface {v2, v0, v1}, LJ4/E;->a(LK4/b;F)Ljava/lang/Object;
 
     .line 606
     .line 607
@@ -1693,7 +1693,7 @@
     const/4 v9, 0x1
 
     .line 611
-    invoke-virtual {v0}, LK4/c;->w()D
+    invoke-virtual {v0}, LK4/b;->D()D
 
     .line 612
     .line 613
@@ -1716,7 +1716,7 @@
 
     .line 621
     :cond_18
-    invoke-virtual {v0}, LK4/c;->j()V
+    invoke-virtual {v0}, LK4/b;->j()V
 
     .line 622
     .line 623
@@ -1802,7 +1802,7 @@
 
     .line 660
     :cond_1b
-    invoke-interface {v2, v0, v1}, LJ4/E;->b(LK4/c;F)Ljava/lang/Object;
+    invoke-interface {v2, v0, v1}, LJ4/E;->a(LK4/b;F)Ljava/lang/Object;
 
     .line 661
     .line 662
@@ -1849,6 +1849,14 @@
     .line 681
     .line 682
     .line 683
+    .line 684
+    .line 685
+    .line 686
+    .line 687
+    .line 688
+    .line 689
+    .line 690
+    .line 691
     :pswitch_data_1
     .packed-switch 0x0
         :pswitch_f

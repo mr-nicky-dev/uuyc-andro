@@ -10,7 +10,7 @@ import com.sensorsdata.analytics.android.sdk.internal.beans.EventType;
 import java.util.List;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class InstantEventUtils {
     private static boolean instanceEventType(String str) {
@@ -35,7 +35,7 @@ public class InstantEventUtils {
                 }
             } else {
                 JSONObject jSONObject = new JSONObject(inputData.getExtras());
-                String strOptString = jSONObject.optString(b.f25274b, "");
+                String strOptString = jSONObject.optString(b.f24507b, "");
                 boolean zOptBoolean = jSONObject.optBoolean(DbParams.KEY_IS_INSTANT_EVENT, false);
                 if (instanceEventType(strOptString) && zOptBoolean) {
                     return true;
@@ -51,13 +51,13 @@ public class InstantEventUtils {
         try {
             if (jSONObject.optBoolean("_hybrid_h5", false)) {
                 boolean zOptBoolean = jSONObject.optBoolean(DbParams.KEY_IS_INSTANT_EVENT, false);
-                String strOptString = jSONObject.optString(b.f25274b, "");
+                String strOptString = jSONObject.optString(b.f24507b, "");
                 jSONObject.remove(DbParams.KEY_IS_INSTANT_EVENT);
                 if (instanceEventType(strOptString) && zOptBoolean) {
                     return 1;
                 }
             } else {
-                String strOptString2 = jSONObject.optString(b.f25274b, "");
+                String strOptString2 = jSONObject.optString(b.f24507b, "");
                 String strOptString3 = jSONObject.optString("event", "");
                 List instantEvents = SensorsDataAPI.getConfigOptions().getInstantEvents();
                 if (instanceEventType(strOptString2) && !TextUtils.isEmpty(strOptString3) && instantEvents != null && instantEvents.contains(strOptString3)) {

@@ -1,29 +1,30 @@
 package androidx.compose.ui.input.nestedscroll;
 
-import Oe.k;
+import Bg.t;
+import Qe.k;
 import S0.o;
-import p133j1.d;
-import p133j1.g;
-import p236q1.AbstractC2278a0;
+import p132j1.d;
+import p132j1.g;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class NestedScrollElement extends AbstractC2278a0 {
+final class NestedScrollElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final p133j1.a f18486b;
+    public final p132j1.a f19025b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final d f18487c;
+    public final d f19026c;
 
-    public NestedScrollElement(p133j1.a aVar, d dVar) {
-        this.f18486b = aVar;
-        this.f18487c = dVar;
+    public NestedScrollElement(p132j1.a aVar, d dVar) {
+        this.f19025b = aVar;
+        this.f19026c = dVar;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        return new g(this.f18486b, this.f18487c);
+        return new g(this.f19025b, this.f19026c);
     }
 
     public final boolean equals(Object obj) {
@@ -31,36 +32,36 @@ final class NestedScrollElement extends AbstractC2278a0 {
             return false;
         }
         NestedScrollElement nestedScrollElement = (NestedScrollElement) obj;
-        return k.a(nestedScrollElement.f18486b, this.f18486b) && k.a(nestedScrollElement.f18487c, this.f18487c);
+        return k.a(nestedScrollElement.f19025b, this.f19025b) && k.a(nestedScrollElement.f19026c, this.f19026c);
     }
 
     public final int hashCode() {
-        int iHashCode = this.f18486b.hashCode() * 31;
-        d dVar = this.f18487c;
+        int iHashCode = this.f19025b.hashCode() * 31;
+        d dVar = this.f19026c;
         return iHashCode + (dVar != null ? dVar.hashCode() : 0);
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
         g gVar = (g) oVar;
-        gVar.f39360o = this.f18486b;
-        d dVar = gVar.f39361p;
-        if (dVar.f39347a == gVar) {
-            dVar.f39347a = null;
+        gVar.f39651o = this.f19025b;
+        d dVar = gVar.f39652p;
+        if (dVar.f39638a == gVar) {
+            dVar.f39638a = null;
         }
-        d dVar2 = this.f18487c;
+        d dVar2 = this.f19026c;
         if (dVar2 == null) {
-            gVar.f39361p = new d();
+            gVar.f39652p = new d();
         } else if (!dVar2.equals(dVar)) {
-            gVar.f39361p = dVar2;
+            gVar.f39652p = dVar2;
         }
-        if (gVar.f12611n) {
-            d dVar3 = gVar.f39361p;
-            dVar3.f39347a = gVar;
-            dVar3.f39348b = null;
-            gVar.f39362q = null;
-            dVar3.f39349c = new D3.a(17, gVar);
-            dVar3.f39350d = gVar.G0();
+        if (gVar.f12658n) {
+            d dVar3 = gVar.f39652p;
+            dVar3.f39638a = gVar;
+            dVar3.f39639b = null;
+            gVar.f39653q = null;
+            dVar3.f39640c = new t(19, gVar);
+            dVar3.f39641d = gVar.G0();
         }
     }
 }

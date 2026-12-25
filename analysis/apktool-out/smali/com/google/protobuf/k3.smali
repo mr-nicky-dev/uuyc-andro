@@ -1,6 +1,6 @@
 .class public abstract Lcom/google/protobuf/k3;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -1727,7 +1727,7 @@
 
     .line 41
     .line 42
-    invoke-interface {p4, v0, p3, p5}, Lcom/google/protobuf/R2;->h(Lcom/google/protobuf/w1;Lcom/google/protobuf/a1;I)V
+    invoke-interface {p4, v0, p3, p5}, Lcom/google/protobuf/R2;->g(Lcom/google/protobuf/w1;Lcom/google/protobuf/a1;I)V
 
     .line 43
     .line 44
@@ -1894,7 +1894,7 @@
 
     .line 120
     .line 121
-    invoke-interface {p4, v5, p3, v4}, Lcom/google/protobuf/R2;->h(Lcom/google/protobuf/w1;Lcom/google/protobuf/a1;I)V
+    invoke-interface {p4, v5, p3, v4}, Lcom/google/protobuf/R2;->g(Lcom/google/protobuf/w1;Lcom/google/protobuf/a1;I)V
 
     .line 122
     .line 123
@@ -2398,7 +2398,7 @@
 
     .line 355
     :cond_19
-    invoke-interface {p4, p0, p2, v3}, Lcom/google/protobuf/R2;->c(Lcom/google/protobuf/s;Lcom/google/protobuf/z1;Lcom/google/protobuf/j1;)V
+    invoke-interface {p4, p0, p2, v3}, Lcom/google/protobuf/R2;->b(Lcom/google/protobuf/s;Lcom/google/protobuf/z1;Lcom/google/protobuf/j1;)V
 
     .line 356
     .line 357

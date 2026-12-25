@@ -1,28 +1,28 @@
 package com.hihonor.push.sdk;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class w0 implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ a1 f25502a;
+    public final /* synthetic */ a1 f24735a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ x0 f25503b;
+    public final /* synthetic */ x0 f24736b;
 
     public w0(x0 x0Var, a1 a1Var) {
-        this.f25503b = x0Var;
-        this.f25502a = a1Var;
+        this.f24736b = x0Var;
+        this.f24735a = a1Var;
     }
 
     @Override // java.lang.Runnable
     public void run() {
-        synchronized (this.f25503b.f25507c) {
+        synchronized (this.f24736b.f24740c) {
             try {
-                Object obj = this.f25503b.f25506b;
+                Object obj = this.f24736b.f24739b;
                 if (obj != null) {
-                    this.f25502a.c();
-                    ((y0) obj).f25510a.countDown();
+                    this.f24735a.c();
+                    ((y0) obj).f24743a.countDown();
                 }
             } catch (Throwable th) {
                 throw th;

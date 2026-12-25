@@ -1,16 +1,16 @@
 .class public final Lcom/remote/proto/FileTransferSendSendReq;
 .super Lcom/remote/proto/FileTransferFtpSendReq;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final o:I
+.field public final e:I
 
-.field public final p:Ljava/lang/String;
+.field public final f:Ljava/lang/String;
 
-.field public final q:Z
+.field public final g:Z
 
-.field public final r:Ljava/lang/Object;
+.field public final h:Ljava/lang/Object;
 
 
 # direct methods
@@ -26,19 +26,19 @@
     .line 3
     .line 4
     .line 5
-    iput p1, p0, Lcom/remote/proto/FileTransferSendSendReq;->o:I
+    iput p1, p0, Lcom/remote/proto/FileTransferSendSendReq;->e:I
 
     .line 6
     .line 7
-    iput-object p2, p0, Lcom/remote/proto/FileTransferSendSendReq;->p:Ljava/lang/String;
+    iput-object p2, p0, Lcom/remote/proto/FileTransferSendSendReq;->f:Ljava/lang/String;
 
     .line 8
     .line 9
-    iput-boolean p4, p0, Lcom/remote/proto/FileTransferSendSendReq;->q:Z
+    iput-boolean p4, p0, Lcom/remote/proto/FileTransferSendSendReq;->g:Z
 
     .line 10
     .line 11
-    iput-object p3, p0, Lcom/remote/proto/FileTransferSendSendReq;->r:Ljava/lang/Object;
+    iput-object p3, p0, Lcom/remote/proto/FileTransferSendSendReq;->h:Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -47,7 +47,7 @@
 
 
 # virtual methods
-.method public final Q()Lbc/i6;
+.method public final K0()Ldc/i6;
     .locals 32
 
     .line 1
@@ -55,7 +55,7 @@
 
     .line 2
     .line 3
-    new-instance v1, Lbc/i7;
+    new-instance v1, Ldc/i7;
 
     .line 4
     .line 5
@@ -65,16 +65,16 @@
     const/4 v3, 0x4
 
     .line 7
-    iget v4, v0, Lcom/remote/proto/FileTransferSendSendReq;->o:I
+    iget v4, v0, Lcom/remote/proto/FileTransferSendSendReq;->e:I
 
     .line 8
     .line 9
-    invoke-direct {v1, v4, v2, v3}, Lbc/i7;-><init>(III)V
+    invoke-direct {v1, v4, v2, v3}, Ldc/i7;-><init>(III)V
 
     .line 10
     .line 11
     .line 12
-    iget-object v2, v0, Lcom/remote/proto/FileTransferSendSendReq;->p:Ljava/lang/String;
+    iget-object v2, v0, Lcom/remote/proto/FileTransferSendSendReq;->f:Ljava/lang/String;
 
     .line 13
     .line 14
@@ -87,7 +87,7 @@
     .line 17
     .line 18
     :cond_0
-    iget-object v3, v0, Lcom/remote/proto/FileTransferSendSendReq;->r:Ljava/lang/Object;
+    iget-object v3, v0, Lcom/remote/proto/FileTransferSendSendReq;->h:Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -95,16 +95,16 @@
 
     .line 21
     .line 22
-    new-instance v4, Lbc/Q2;
+    new-instance v4, Ldc/Q2;
 
     .line 23
     .line 24
-    invoke-direct {v4, v3}, Lbc/Q2;-><init>(Ljava/util/List;)V
+    invoke-direct {v4, v3}, Ldc/Q2;-><init>(Ljava/util/List;)V
 
     .line 25
     .line 26
     .line 27
-    new-instance v3, LUf/j;
+    new-instance v3, LWf/j;
 
     .line 28
     .line 29
@@ -113,7 +113,7 @@
     .line 30
     .line 31
     .line 32
-    iget-object v5, v4, Lge/j;->a:Lge/n;
+    iget-object v5, v4, Lie/j;->a:Lie/n;
 
     .line 33
     .line 34
@@ -122,39 +122,39 @@
     .line 35
     .line 36
     .line 37
-    new-instance v6, Lge/p;
+    new-instance v6, Lie/p;
 
     .line 38
     .line 39
-    invoke-direct {v6}, Lge/p;-><init>()V
+    invoke-direct {v6}, Lie/p;-><init>()V
 
     .line 40
     .line 41
     .line 42
-    invoke-virtual {v5, v6, v4}, Lge/n;->g(Lge/p;Ljava/lang/Object;)V
+    invoke-virtual {v5, v6, v4}, Lie/n;->g(Lie/p;Ljava/lang/Object;)V
 
     .line 43
     .line 44
     .line 45
-    invoke-virtual {v6}, Lge/p;->a()V
+    invoke-virtual {v6}, Lie/p;->a()V
 
     .line 46
     .line 47
     .line 48
-    iget-object v4, v6, Lge/p;->a:LUf/j;
+    iget-object v4, v6, Lie/p;->a:LWf/j;
 
     .line 49
     .line 50
-    invoke-virtual {v3, v4}, LUf/j;->S(LUf/G;)J
+    invoke-virtual {v3, v4}, LWf/j;->c0(LWf/G;)J
 
     .line 51
     .line 52
     .line 53
-    iget-wide v4, v3, LUf/j;->b:J
+    iget-wide v4, v3, LWf/j;->b:J
 
     .line 54
     .line 55
-    invoke-virtual {v3, v4, v5}, LUf/j;->readByteString(J)LUf/m;
+    invoke-virtual {v3, v4, v5}, LWf/j;->readByteString(J)LWf/m;
 
     .line 56
     .line 57
@@ -162,7 +162,7 @@
     move-result-object v3
 
     .line 59
-    iget-boolean v4, v0, Lcom/remote/proto/FileTransferSendSendReq;->q:Z
+    iget-boolean v4, v0, Lcom/remote/proto/FileTransferSendSendReq;->g:Z
 
     .line 60
     .line 61
@@ -170,7 +170,7 @@
 
     .line 62
     .line 63
-    invoke-static {v3}, Lb5/b;->L(LUf/m;)LUf/m;
+    invoke-static {v3}, Lm5/a;->B(LWf/m;)LWf/m;
 
     .line 64
     .line 65
@@ -184,25 +184,25 @@
     .line 68
     .line 69
     :cond_2
-    sget-object v3, LUf/m;->d:LUf/m;
+    sget-object v3, LWf/m;->d:LWf/m;
 
     .line 70
     .line 71
     :cond_3
-    new-instance v6, Lbc/y3;
+    new-instance v6, Ldc/y3;
 
     .line 72
     .line 73
-    sget-object v4, LUf/m;->d:LUf/m;
+    sget-object v4, LWf/m;->d:LWf/m;
 
     .line 74
     .line 75
-    invoke-direct {v6, v1, v2, v3, v4}, Lbc/y3;-><init>(Lbc/i7;Ljava/lang/String;LUf/m;LUf/m;)V
+    invoke-direct {v6, v1, v2, v3, v4}, Ldc/y3;-><init>(Ldc/i7;Ljava/lang/String;LWf/m;LWf/m;)V
 
     .line 76
     .line 77
     .line 78
-    new-instance v4, Lbc/o3;
+    new-instance v4, Ldc/o3;
 
     .line 79
     .line 80
@@ -231,12 +231,12 @@
 
     .line 88
     .line 89
-    invoke-direct/range {v4 .. v13}, Lbc/o3;-><init>(Lbc/s3;Lbc/y3;Lbc/c3;Lbc/e3;Lbc/i3;Lbc/C5;Lbc/I2;Lbc/S;I)V
+    invoke-direct/range {v4 .. v13}, Ldc/o3;-><init>(Ldc/s3;Ldc/y3;Ldc/c3;Ldc/e3;Ldc/i3;Ldc/C5;Ldc/I2;Ldc/S;I)V
 
     .line 90
     .line 91
     .line 92
-    new-instance v7, Lbc/i6;
+    new-instance v7, Ldc/i6;
 
     .line 93
     .line 94
@@ -316,7 +316,7 @@
     move-object v10, v4
 
     .line 130
-    invoke-direct/range {v7 .. v31}, Lbc/i6;-><init>(Lbc/D;Lbc/O4;Lbc/o3;Lbc/M0;Lbc/Q7;Lbc/y5;Lbc/W4;Lbc/s7;Lbc/W6;Lbc/I7;Lbc/y6;Lbc/s5;Lbc/e5;Lbc/w7;Lbc/e2;Lbc/M1;Lbc/J;Lbc/M5;Lbc/A7;Lbc/o5;Lbc/q1;Lbc/Q3;II)V
+    invoke-direct/range {v7 .. v31}, Ldc/i6;-><init>(Ldc/D;Ldc/O4;Ldc/o3;Ldc/M0;Ldc/Q7;Ldc/y5;Ldc/W4;Ldc/s7;Ldc/W6;Ldc/I7;Ldc/y6;Ldc/s5;Ldc/e5;Ldc/w7;Ldc/e2;Ldc/M1;Ldc/J;Ldc/M5;Ldc/A7;Ldc/o5;Ldc/q1;Ldc/Q3;II)V
 
     .line 131
     .line 132

@@ -27,8 +27,8 @@ public final class ConnectionSpecSelector {
     }
 
     private boolean isFallbackPossible(SSLSocket sSLSocket) {
-        for (int i10 = this.nextModeIndex; i10 < this.connectionSpecs.size(); i10++) {
-            if (this.connectionSpecs.get(i10).isCompatible(sSLSocket)) {
+        for (int i7 = this.nextModeIndex; i7 < this.connectionSpecs.size(); i7++) {
+            if (this.connectionSpecs.get(i7).isCompatible(sSLSocket)) {
                 return true;
             }
         }
@@ -37,17 +37,17 @@ public final class ConnectionSpecSelector {
 
     public ConnectionSpec configureSecureSocket(SSLSocket sSLSocket) throws IOException {
         ConnectionSpec connectionSpec;
-        int i10 = this.nextModeIndex;
+        int i7 = this.nextModeIndex;
         int size = this.connectionSpecs.size();
         while (true) {
-            if (i10 >= size) {
+            if (i7 >= size) {
                 connectionSpec = null;
                 break;
             }
-            connectionSpec = this.connectionSpecs.get(i10);
-            i10++;
+            connectionSpec = this.connectionSpecs.get(i7);
+            i7++;
             if (connectionSpec.isCompatible(sSLSocket)) {
-                this.nextModeIndex = i10;
+                this.nextModeIndex = i7;
                 break;
             }
         }

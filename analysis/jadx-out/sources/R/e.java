@@ -4,42 +4,43 @@ import android.graphics.Matrix;
 import android.graphics.Rect;
 import android.graphics.RectF;
 import android.util.Size;
+import androidx.leanback.widget.AbstractC1210f0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public Size f12342a;
+    public Size f12369a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Rect f12343b;
+    public Rect f12370b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f12344c;
+    public int f12371c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public Matrix f12345d;
+    public Matrix f12372d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f12346e;
+    public int f12373e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f12347f;
+    public boolean f12374f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public boolean f12348g;
+    public boolean f12375g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public h f12349h;
+    public h f12376h;
 
-    public final void a(Size size, int i10, Rect rect) {
+    public final void a(Size size, int i7, Rect rect) {
         Matrix matrix;
         if (f()) {
             Matrix matrix2 = new Matrix();
             if (f()) {
-                Matrix matrix3 = new Matrix(this.f12345d);
-                matrix3.postConcat(c(size, i10));
+                Matrix matrix3 = new Matrix(this.f12372d);
+                matrix3.postConcat(c(size, i7));
                 matrix = matrix3;
             } else {
                 matrix = null;
@@ -52,16 +53,16 @@ public final class e {
     }
 
     public final Size b() {
-        return E.f.b(this.f12344c) ? new Size(this.f12343b.height(), this.f12343b.width()) : new Size(this.f12343b.width(), this.f12343b.height());
+        return E.f.b(this.f12371c) ? new Size(this.f12370b.height(), this.f12370b.width()) : new Size(this.f12370b.width(), this.f12370b.height());
     }
 
     /* JADX WARN: Code duplicated, block: B:17:0x0078  */
     /* JADX WARN: Code duplicated, block: B:18:0x007b  */
     /* JADX WARN: Code duplicated, block: B:19:0x007e  */
-    public final Matrix c(Size size, int i10) {
+    public final Matrix c(Size size, int i7) {
         Matrix.ScaleToFit scaleToFit;
         RectF rectF;
-        p059de.e.k(null, f());
+        D5.h.x(null, f());
         if (E.f.c(size, true, b())) {
             rectF = new RectF(0.0f, 0.0f, size.getWidth(), size.getHeight());
         } else {
@@ -69,7 +70,7 @@ public final class e {
             Size sizeB = b();
             RectF rectF3 = new RectF(0.0f, 0.0f, sizeB.getWidth(), sizeB.getHeight());
             Matrix matrix = new Matrix();
-            h hVar = this.f12349h;
+            h hVar = this.f12376h;
             int iOrdinal = hVar.ordinal();
             if (iOrdinal == 0) {
                 scaleToFit = Matrix.ScaleToFit.START;
@@ -82,7 +83,7 @@ public final class e {
             } else if (iOrdinal == 4) {
                 scaleToFit = Matrix.ScaleToFit.CENTER;
             } else if (iOrdinal != 5) {
-                Y4.b.p("PreviewTransform", "Unexpected crop rect: " + hVar);
+                AbstractC1210f0.p("PreviewTransform", "Unexpected crop rect: " + hVar);
                 scaleToFit = Matrix.ScaleToFit.FILL;
             } else {
                 scaleToFit = Matrix.ScaleToFit.END;
@@ -94,7 +95,7 @@ public final class e {
                 matrix.invert(matrix);
             }
             matrix.mapRect(rectF3);
-            if (i10 == 1) {
+            if (i7 == 1) {
                 float width = size.getWidth() / 2.0f;
                 float f10 = width + width;
                 rectF = new RectF(f10 - rectF3.right, rectF3.top, f10 - rectF3.left, rectF3.bottom);
@@ -102,32 +103,32 @@ public final class e {
                 rectF = rectF3;
             }
         }
-        Matrix matrixA = E.f.a(new RectF(this.f12343b), rectF, this.f12344c, false);
-        if (this.f12347f && this.f12348g) {
-            if (E.f.b(this.f12344c)) {
-                matrixA.preScale(1.0f, -1.0f, this.f12343b.centerX(), this.f12343b.centerY());
+        Matrix matrixA = E.f.a(new RectF(this.f12370b), rectF, this.f12371c, false);
+        if (this.f12374f && this.f12375g) {
+            if (E.f.b(this.f12371c)) {
+                matrixA.preScale(1.0f, -1.0f, this.f12370b.centerX(), this.f12370b.centerY());
                 return matrixA;
             }
-            matrixA.preScale(-1.0f, 1.0f, this.f12343b.centerX(), this.f12343b.centerY());
+            matrixA.preScale(-1.0f, 1.0f, this.f12370b.centerX(), this.f12370b.centerY());
         }
         return matrixA;
     }
 
     public final Matrix d() {
-        p059de.e.k(null, f());
-        RectF rectF = new RectF(0.0f, 0.0f, this.f12342a.getWidth(), this.f12342a.getHeight());
-        return E.f.a(rectF, rectF, !this.f12348g ? this.f12344c : -Z4.b.x(this.f12346e), false);
+        D5.h.x(null, f());
+        RectF rectF = new RectF(0.0f, 0.0f, this.f12369a.getWidth(), this.f12369a.getHeight());
+        return E.f.a(rectF, rectF, !this.f12375g ? this.f12371c : -og.c.S(this.f12373e), false);
     }
 
-    public final RectF e(Size size, int i10) {
-        p059de.e.k(null, f());
-        Matrix matrixC = c(size, i10);
-        RectF rectF = new RectF(0.0f, 0.0f, this.f12342a.getWidth(), this.f12342a.getHeight());
+    public final RectF e(Size size, int i7) {
+        D5.h.x(null, f());
+        Matrix matrixC = c(size, i7);
+        RectF rectF = new RectF(0.0f, 0.0f, this.f12369a.getWidth(), this.f12369a.getHeight());
         matrixC.mapRect(rectF);
         return rectF;
     }
 
     public final boolean f() {
-        return (this.f12343b == null || this.f12342a == null || !(!this.f12348g || this.f12346e != -1)) ? false : true;
+        return (this.f12370b == null || this.f12369a == null || !(!this.f12375g || this.f12373e != -1)) ? false : true;
     }
 }

@@ -1,66 +1,64 @@
 package Qd;
 
-import C0.o0;
-import F0.C0427b;
-import F0.C0449m;
-import F0.C0457q;
-import Ne.f;
-import Ud.AbstractC0874z;
-import p357ye.A;
+import Ae.C;
+import F0.C0465b;
+import F0.C0495q;
+import Pe.f;
+import S0.p;
+import p282t9.B0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final /* synthetic */ class d implements f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f12325a = 1;
+    public final /* synthetic */ int f12294a = 1;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ boolean f12326b;
+    public final /* synthetic */ int f12295b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ Ne.a f12327c;
+    public final /* synthetic */ Pe.a f12296c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ boolean f12328d;
+    public final /* synthetic */ p f12297d;
 
-    public /* synthetic */ d(Ne.a aVar, boolean z, boolean z2) {
-        this.f12326b = z;
-        this.f12327c = aVar;
-        this.f12328d = z2;
+    public /* synthetic */ d(int i7, Pe.a aVar, p pVar, int i10) {
+        this.f12295b = i7;
+        this.f12296c = aVar;
+        this.f12297d = pVar;
     }
 
-    @Override // Ne.f
+    @Override // Pe.f
     public final Object invoke(Object obj, Object obj2) {
-        switch (this.f12325a) {
+        C0495q c0495q = (C0495q) obj;
+        Integer num = (Integer) obj2;
+        switch (this.f12294a) {
             case 0:
-                ((Integer) obj2).getClass();
-                a.a(this.f12326b, this.f12328d, this.f12327c, (C0457q) obj, C0427b.t(1));
+                num.getClass();
+                O4.c.e(this.f12295b, C0465b.t(49), c0495q, this.f12296c, this.f12297d);
+                break;
+            case 1:
+                num.getClass();
+                B0.z0(this.f12295b, C0465b.t(385), c0495q, this.f12296c, this.f12297d);
                 break;
             default:
-                C0457q c0457q = (C0457q) obj;
-                int iIntValue = ((Integer) obj2).intValue();
-                if (c0457q.P(iIntValue & 1, (iIntValue & 3) != 2)) {
-                    float f10 = 16;
-                    Ne.a aVar = this.f12327c;
-                    boolean zF = c0457q.f(aVar);
-                    Object objM = c0457q.M();
-                    if (zF || objM == C0449m.f5495a) {
-                        objM = new o0(9, aVar);
-                        c0457q.i0(objM);
-                    }
-                    AbstractC0874z.k(this.f12326b, (Ne.d) objM, null, f10, this.f12328d, c0457q, 3072, 4);
-                } else {
-                    c0457q.S();
-                }
+                num.intValue();
+                B0.k(C0465b.t(this.f12295b | 1), c0495q, this.f12296c, this.f12297d);
                 break;
         }
-        return A.f48718a;
+        return C.f1672a;
     }
 
-    public /* synthetic */ d(boolean z, boolean z2, Ne.a aVar, int i10) {
-        this.f12326b = z;
-        this.f12328d = z2;
-        this.f12327c = aVar;
+    public /* synthetic */ d(int i7, p pVar, Pe.a aVar, int i10) {
+        this.f12295b = i7;
+        this.f12297d = pVar;
+        this.f12296c = aVar;
+    }
+
+    public /* synthetic */ d(p pVar, Pe.a aVar, int i7) {
+        this.f12297d = pVar;
+        this.f12296c = aVar;
+        this.f12295b = i7;
     }
 }

@@ -22,12 +22,12 @@ import java.util.Locale;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class ef {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static String f31211a = "/MiPushLog";
+    private static String f30428a = "/MiPushLog";
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private int f230a;
@@ -39,14 +39,14 @@ class ef {
     private String f234b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f31213c;
+    private String f30430c;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     @SuppressLint({"SimpleDateFormat"})
     private final SimpleDateFormat f231a = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss");
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private int f31212b = 2097152;
+    private int f30429b = 2097152;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private ArrayList<File> f232a = new ArrayList<>();
@@ -54,22 +54,22 @@ class ef {
     public ef a(Date date, Date date2) {
         if (date.after(date2)) {
             this.f234b = this.f231a.format(date2);
-            this.f31213c = this.f231a.format(date);
+            this.f30430c = this.f231a.format(date);
             return this;
         }
         this.f234b = this.f231a.format(date);
-        this.f31213c = this.f231a.format(date2);
+        this.f30430c = this.f231a.format(date2);
         return this;
     }
 
-    public void a(int i10) {
-        if (i10 != 0) {
-            this.f31212b = i10;
+    public void a(int i7) {
+        if (i7 != 0) {
+            this.f30429b = i7;
         }
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public ef m378a(File file) {
+    public ef m377a(File file) {
         if (file.exists()) {
             this.f232a.add(file);
         }
@@ -78,43 +78,43 @@ class ef {
 
     private void a(BufferedReader bufferedReader, BufferedWriter bufferedWriter, Pattern pattern) throws IOException {
         char[] cArr = new char[4096];
-        int i10 = bufferedReader.read(cArr);
+        int i7 = bufferedReader.read(cArr);
         boolean z = false;
-        while (i10 != -1 && !z) {
-            String str = new String(cArr, 0, i10);
+        while (i7 != -1 && !z) {
+            String str = new String(cArr, 0, i7);
             Matcher matcher = pattern.matcher(str);
             int length = 0;
-            int i11 = 0;
-            while (length < i10 && matcher.find(length)) {
+            int i10 = 0;
+            while (length < i7 && matcher.find(length)) {
                 int iStart = matcher.start();
                 String strSubstring = str.substring(iStart, this.f234b.length() + iStart);
                 if (!this.f233a) {
                     if (strSubstring.compareTo(this.f234b) >= 0) {
                         this.f233a = true;
-                        i11 = iStart;
+                        i10 = iStart;
                     }
-                } else if (strSubstring.compareTo(this.f31213c) > 0) {
+                } else if (strSubstring.compareTo(this.f30430c) > 0) {
                     z = true;
-                    i10 = iStart;
+                    i7 = iStart;
                     break;
                 }
                 int iIndexOf = str.indexOf(10, iStart);
                 length = iIndexOf != -1 ? iStart + iIndexOf : this.f234b.length() + iStart;
             }
             if (this.f233a) {
-                int i12 = i10 - i11;
-                this.f230a += i12;
+                int i11 = i7 - i10;
+                this.f230a += i11;
                 if (z) {
-                    bufferedWriter.write(cArr, i11, i12);
+                    bufferedWriter.write(cArr, i10, i11);
                     return;
                 } else {
-                    bufferedWriter.write(cArr, i11, i12);
-                    if (this.f230a > this.f31212b) {
+                    bufferedWriter.write(cArr, i10, i11);
+                    if (this.f230a > this.f30429b) {
                         return;
                     }
                 }
             }
-            i10 = bufferedReader.read(cArr);
+            i7 = bufferedReader.read(cArr);
         }
     }
 
@@ -166,7 +166,7 @@ class ef {
             try {
                 BufferedWriter bufferedWriter2 = new BufferedWriter(new OutputStreamWriter(new FileOutputStream(file)));
                 try {
-                    bufferedWriter2.write("model :" + Build.MODEL + "; os :" + Build.VERSION.INCREMENTAL + "; uid :" + com.xiaomi.push.service.bw.m835a() + "; lng :" + Locale.getDefault().toString() + "; sdk :48; andver :" + Build.VERSION.SDK_INT + "\n");
+                    bufferedWriter2.write("model :" + Build.MODEL + "; os :" + Build.VERSION.INCREMENTAL + "; uid :" + com.xiaomi.push.service.bw.m834a() + "; lng :" + Locale.getDefault().toString() + "; sdk :48; andver :" + Build.VERSION.SDK_INT + "\n");
                     this.f230a = 0;
                     Iterator<File> it = this.f232a.iterator();
                     while (it.hasNext()) {
@@ -236,15 +236,15 @@ class ef {
             if (fileA == null) {
                 return null;
             }
-            m378a(new File(fileA, "xmsf.log.1"));
-            m378a(new File(fileA, "xmsf.log"));
+            m377a(new File(fileA, "xmsf.log.1"));
+            m377a(new File(fileA, "xmsf.log"));
         } else {
-            File file2 = new File(context.getFilesDir() + f31211a);
-            if (!w.m878a(file2)) {
+            File file2 = new File(context.getFilesDir() + f30428a);
+            if (!w.m877a(file2)) {
                 return null;
             }
-            m378a(new File(file2, "log0.txt"));
-            m378a(new File(file2, "log1.txt"));
+            m377a(new File(file2, "log0.txt"));
+            m377a(new File(file2, "log1.txt"));
             fileA = file2;
         }
         if (!fileA.isDirectory()) {

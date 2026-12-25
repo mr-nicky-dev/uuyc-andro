@@ -8,8 +8,8 @@ public enum BaseStyleModel {
 
     private final int code;
 
-    BaseStyleModel(int i10) {
-        this.code = i10;
+    BaseStyleModel(int i7) {
+        this.code = i7;
     }
 
     public int getCode() {

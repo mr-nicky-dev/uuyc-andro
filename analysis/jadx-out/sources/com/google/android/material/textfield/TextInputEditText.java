@@ -15,21 +15,21 @@ import androidx.appcompat.widget.AppCompatEditText;
 import com.netease.uuremote.R;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class TextInputEditText extends AppCompatEditText {
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final Rect f24088g;
+    public final Rect f23319g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public boolean f24089h;
+    public boolean f23320h;
 
     public TextInputEditText(Context context, AttributeSet attributeSet) {
         super(U6.a.a(context, attributeSet, R.attr.editTextStyle, 0), attributeSet, R.attr.editTextStyle);
-        this.f24088g = new Rect();
+        this.f23319g = new Rect();
         F6.k.a(context, attributeSet, R.attr.editTextStyle, R.style.Widget_Design_TextInputEditText);
-        int[] iArr = p150k6.a.J;
+        int[] iArr = p149k6.a.J;
         F6.k.b(context, attributeSet, iArr, R.attr.editTextStyle, R.style.Widget_Design_TextInputEditText, new int[0]);
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr, R.attr.editTextStyle, R.style.Widget_Design_TextInputEditText);
         setTextInputLayoutFocusedRectEnabled(typedArrayObtainStyledAttributes.getBoolean(0, false));
@@ -57,10 +57,10 @@ public class TextInputEditText extends AppCompatEditText {
     public final void getFocusedRect(Rect rect) {
         super.getFocusedRect(rect);
         TextInputLayout textInputLayout = getTextInputLayout();
-        if (textInputLayout == null || !this.f24089h || rect == null) {
+        if (textInputLayout == null || !this.f23320h || rect == null) {
             return;
         }
-        Rect rect2 = this.f24088g;
+        Rect rect2 = this.f23319g;
         textInputLayout.getFocusedRect(rect2);
         rect.bottom = rect2.bottom;
     }
@@ -68,7 +68,7 @@ public class TextInputEditText extends AppCompatEditText {
     @Override // android.view.View
     public final boolean getGlobalVisibleRect(Rect rect, Point point) {
         TextInputLayout textInputLayout = getTextInputLayout();
-        if (textInputLayout == null || !this.f24089h) {
+        if (textInputLayout == null || !this.f23320h) {
             return super.getGlobalVisibleRect(rect, point);
         }
         boolean globalVisibleRect = textInputLayout.getGlobalVisibleRect(rect, point);
@@ -81,14 +81,14 @@ public class TextInputEditText extends AppCompatEditText {
     @Override // android.widget.TextView
     public CharSequence getHint() {
         TextInputLayout textInputLayout = getTextInputLayout();
-        return (textInputLayout == null || !textInputLayout.f24095E) ? super.getHint() : textInputLayout.getHint();
+        return (textInputLayout == null || !textInputLayout.f23326E) ? super.getHint() : textInputLayout.getHint();
     }
 
     @Override // android.widget.TextView, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
         TextInputLayout textInputLayout = getTextInputLayout();
-        if (textInputLayout != null && textInputLayout.f24095E && super.getHint() == null) {
+        if (textInputLayout != null && textInputLayout.f23326E && super.getHint() == null) {
             String str = Build.MANUFACTURER;
             if ((str != null ? str.toLowerCase(Locale.ENGLISH) : "").equals("meizu")) {
                 setHint("");
@@ -114,20 +114,20 @@ public class TextInputEditText extends AppCompatEditText {
     @Override // android.view.View
     public final boolean requestRectangleOnScreen(Rect rect) {
         TextInputLayout textInputLayout = getTextInputLayout();
-        if (textInputLayout == null || !this.f24089h || rect == null) {
+        if (textInputLayout == null || !this.f23320h || rect == null) {
             return super.requestRectangleOnScreen(rect);
         }
         int height = textInputLayout.getHeight() - getHeight();
-        int i10 = rect.left;
-        int i11 = rect.top;
-        int i12 = rect.right;
-        int i13 = rect.bottom + height;
-        Rect rect2 = this.f24088g;
-        rect2.set(i10, i11, i12, i13);
+        int i7 = rect.left;
+        int i10 = rect.top;
+        int i11 = rect.right;
+        int i12 = rect.bottom + height;
+        Rect rect2 = this.f23319g;
+        rect2.set(i7, i10, i11, i12);
         return super.requestRectangleOnScreen(rect2);
     }
 
     public void setTextInputLayoutFocusedRectEnabled(boolean z) {
-        this.f24089h = z;
+        this.f23320h = z;
     }
 }

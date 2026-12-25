@@ -23,7 +23,7 @@ final class WebSocketReader {
     private final Buffer messageFrameBuffer = new Buffer();
 
     public interface FrameCallback {
-        void onReadClose(int i10, String str);
+        void onReadClose(int i7, String str);
 
         void onReadMessage(ByteString byteString) throws IOException;
 
@@ -167,12 +167,12 @@ final class WebSocketReader {
     }
 
     private void readMessageFrame() throws IOException {
-        int i10 = this.opcode;
-        if (i10 != 1 && i10 != 2) {
-            throw new ProtocolException("Unknown opcode: " + Integer.toHexString(i10));
+        int i7 = this.opcode;
+        if (i7 != 1 && i7 != 2) {
+            throw new ProtocolException("Unknown opcode: " + Integer.toHexString(i7));
         }
         readMessage();
-        if (i10 == 1) {
+        if (i7 == 1) {
             this.frameCallback.onReadMessage(this.messageFrameBuffer.readUtf8());
         } else {
             this.frameCallback.onReadMessage(this.messageFrameBuffer.readByteString());

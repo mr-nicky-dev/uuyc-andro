@@ -8,9 +8,9 @@ import java.io.IOException;
 import java.util.Arrays;
 import java.util.IllegalFormatException;
 import org.json.JSONException;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Logger {
     private static final boolean DEBUG = false;
@@ -23,7 +23,7 @@ public class Logger {
     private static ExtLogger extLogger = null;
     private static boolean kitPrint = true;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class ThrowableWrapper extends Throwable {
         private static final long serialVersionUID = 7129050843360571879L;
         private String message;
@@ -76,9 +76,9 @@ public class Logger {
         private ThrowableWrapper(Throwable th) {
             this.ownerThrowable = th;
             StackTraceElement[] stackTrace = th.getStackTrace();
-            int i10 = ((th instanceof IOException) || (th instanceof JSONException)) ? 8 : 20;
-            if (stackTrace.length > i10) {
-                setStackTrace((StackTraceElement[]) Arrays.copyOf(stackTrace, i10));
+            int i7 = ((th instanceof IOException) || (th instanceof JSONException)) ? 8 : 20;
+            if (stackTrace.length > i7) {
+                setStackTrace((StackTraceElement[]) Arrays.copyOf(stackTrace, i7));
             } else {
                 setStackTrace(stackTrace);
             }
@@ -87,15 +87,15 @@ public class Logger {
     }
 
     private static String complexAppTag(String str) {
-        return AbstractC2594p.d(TAG_NETWORK_SDK_PRE, str);
+        return AbstractC2552p.d(TAG_NETWORK_SDK_PRE, str);
     }
 
-    private static String complexMsg(String str, int i10) {
-        return !TextUtils.isEmpty(str) ? AbstractC2594p.g(new StringBuilder(), getCallMethodInfo(i10), "|", str) : getCallMethodInfo(i10);
+    private static String complexMsg(String str, int i7) {
+        return !TextUtils.isEmpty(str) ? AbstractC2552p.g(new StringBuilder(), getCallMethodInfo(i7), "|", str) : getCallMethodInfo(i7);
     }
 
     private static String complexTag(String str) {
-        return AbstractC2594p.d(TAG_NETWORKKIT_PRE, str);
+        return AbstractC2552p.d(TAG_NETWORKKIT_PRE, str);
     }
 
     @SuppressLint({"LogTagMismatch"})
@@ -107,33 +107,33 @@ public class Logger {
         println(6, str, obj);
     }
 
-    private static void extLogPrintln(int i10, String str, String str2) {
-        if (i10 == 2) {
+    private static void extLogPrintln(int i7, String str, String str2) {
+        if (i7 == 2) {
             extLogger.v(str, str2);
             return;
         }
-        if (i10 == 3) {
+        if (i7 == 3) {
             extLogger.d(str, str2);
             return;
         }
-        if (i10 == 4) {
+        if (i7 == 4) {
             extLogger.i(str, str2);
-        } else if (i10 == 5) {
+        } else if (i7 == 5) {
             extLogger.w(str, str2);
         } else {
-            if (i10 != 6) {
+            if (i7 != 6) {
                 return;
             }
             extLogger.e(str, str2);
         }
     }
 
-    private static String getCallMethodInfo(int i10) {
+    private static String getCallMethodInfo(int i7) {
         StackTraceElement[] stackTrace = Thread.currentThread().getStackTrace();
-        if (stackTrace.length <= i10) {
+        if (stackTrace.length <= i7) {
             return "";
         }
-        StackTraceElement stackTraceElement = stackTrace[i10];
+        StackTraceElement stackTraceElement = stackTrace[i7];
         return Thread.currentThread().getName() + "|" + stackTraceElement.getFileName() + "|" + stackTraceElement.getClassName() + "|" + stackTraceElement.getMethodName() + "|" + stackTraceElement.getLineNumber();
     }
 
@@ -161,33 +161,33 @@ public class Logger {
         println(4, str, obj);
     }
 
-    private static boolean isAPPLoggable(int i10) {
-        return extLogger != null && i10 >= 3;
+    private static boolean isAPPLoggable(int i7) {
+        return extLogger != null && i7 >= 3;
     }
 
-    private static boolean isKitLoggable(int i10) {
-        return kitPrint && isLoggable(i10);
+    private static boolean isKitLoggable(int i7) {
+        return kitPrint && isLoggable(i7);
     }
 
-    public static boolean isLoggable(int i10) {
-        return Log.isLoggable(TAG_NETWORKKIT_PRE, i10);
+    public static boolean isLoggable(int i7) {
+        return Log.isLoggable(TAG_NETWORKKIT_PRE, i7);
     }
 
-    private static int logPrintln(int i10, String str, String str2) {
-        if (isAPPLoggable(i10)) {
-            extLogPrintln(i10, complexAppTag(str), complexMsg(str2, 7));
+    private static int logPrintln(int i7, String str, String str2) {
+        if (isAPPLoggable(i7)) {
+            extLogPrintln(i7, complexAppTag(str), complexMsg(str2, 7));
         }
-        if (isKitLoggable(i10)) {
-            return Log.println(i10, complexTag(str), complexMsg(str2, 7));
+        if (isKitLoggable(i7)) {
+            return Log.println(i7, complexTag(str), complexMsg(str2, 7));
         }
         return 1;
     }
 
-    public static void println(int i10, String str, Object obj) {
-        if (i10 < 3) {
+    public static void println(int i7, String str, Object obj) {
+        if (i7 < 3) {
             return;
         }
-        logPrintln(i10, str, obj == null ? "null" : obj.toString());
+        logPrintln(i7, str, obj == null ? "null" : obj.toString());
     }
 
     public static void setExtLogger(ExtLogger extLogger2, boolean z) {
@@ -218,8 +218,8 @@ public class Logger {
         println(4, str, str2, objArr);
     }
 
-    public static void println(int i10, String str, String str2, Object... objArr) {
-        if (i10 < 3) {
+    public static void println(int i7, String str, String str2, Object... objArr) {
+        if (i7 < 3) {
             return;
         }
         if (str2 == null) {
@@ -227,7 +227,7 @@ public class Logger {
             return;
         }
         try {
-            logPrintln(i10, str, StringUtils.format(str2, objArr));
+            logPrintln(i7, str, StringUtils.format(str2, objArr));
         } catch (IllegalFormatException e5) {
             w(TAG, "log format error".concat(str2), e5);
         }

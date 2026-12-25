@@ -13,7 +13,7 @@ import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SoftWareCanvas extends Canvas {
     private static final String TAG = "SA.SoftWareCanvas";
@@ -91,15 +91,15 @@ public class SoftWareCanvas extends Canvas {
             super.drawBitmap(bitmapDrawOnSFCanvas, f10, f11, replaceBitmapShader(paint));
             return;
         }
-        int i10 = (int) f10;
-        int i11 = (int) f11;
-        Rect rect = new Rect(i10, i11, bitmapDrawOnSFCanvas.getWidth() + i10, bitmapDrawOnSFCanvas.getHeight() + i11);
+        int i7 = (int) f10;
+        int i10 = (int) f11;
+        Rect rect = new Rect(i7, i10, bitmapDrawOnSFCanvas.getWidth() + i7, bitmapDrawOnSFCanvas.getHeight() + i10);
         super.drawBitmap(bitmapDrawOnSFCanvas, rect, rect, replaceBitmapShader(paint));
     }
 
     @Override // android.graphics.Canvas
-    public void drawBitmapMesh(Bitmap bitmap, int i10, int i11, float[] fArr, int i12, int[] iArr, int i13, Paint paint) {
-        super.drawBitmapMesh(drawOnSFCanvas(bitmap), i10, i11, fArr, i12, iArr, i13, replaceBitmapShader(paint));
+    public void drawBitmapMesh(Bitmap bitmap, int i7, int i10, float[] fArr, int i11, int[] iArr, int i12, Paint paint) {
+        super.drawBitmapMesh(drawOnSFCanvas(bitmap), i7, i10, fArr, i11, iArr, i12, replaceBitmapShader(paint));
     }
 
     @Override // android.graphics.Canvas
@@ -119,9 +119,9 @@ public class SoftWareCanvas extends Canvas {
     }
 
     @Override // android.graphics.Canvas
-    public void drawLines(float[] fArr, int i10, int i11, Paint paint) {
+    public void drawLines(float[] fArr, int i7, int i10, Paint paint) {
         try {
-            super.drawLines(fArr, i10, i11, replaceBitmapShader(paint));
+            super.drawLines(fArr, i7, i10, replaceBitmapShader(paint));
         } catch (Exception unused) {
         }
     }
@@ -159,17 +159,17 @@ public class SoftWareCanvas extends Canvas {
     }
 
     @Override // android.graphics.Canvas
-    public void drawPoints(float[] fArr, int i10, int i11, Paint paint) {
+    public void drawPoints(float[] fArr, int i7, int i10, Paint paint) {
         try {
-            super.drawPoints(fArr, i10, i11, replaceBitmapShader(paint));
+            super.drawPoints(fArr, i7, i10, replaceBitmapShader(paint));
         } catch (Exception unused) {
         }
     }
 
     @Override // android.graphics.Canvas
-    public void drawPosText(char[] cArr, int i10, int i11, float[] fArr, Paint paint) {
+    public void drawPosText(char[] cArr, int i7, int i10, float[] fArr, Paint paint) {
         try {
-            super.drawPosText(cArr, i10, i11, fArr, replaceBitmapShader(paint));
+            super.drawPosText(cArr, i7, i10, fArr, replaceBitmapShader(paint));
         } catch (Exception unused) {
         }
     }
@@ -191,24 +191,24 @@ public class SoftWareCanvas extends Canvas {
     }
 
     @Override // android.graphics.Canvas
-    public void drawText(char[] cArr, int i10, int i11, float f10, float f11, Paint paint) {
+    public void drawText(char[] cArr, int i7, int i10, float f10, float f11, Paint paint) {
         try {
-            super.drawText(cArr, i10, i11, f10, f11, replaceBitmapShader(paint));
+            super.drawText(cArr, i7, i10, f10, f11, replaceBitmapShader(paint));
         } catch (Exception unused) {
         }
     }
 
     @Override // android.graphics.Canvas
-    public void drawTextOnPath(char[] cArr, int i10, int i11, Path path, float f10, float f11, Paint paint) {
+    public void drawTextOnPath(char[] cArr, int i7, int i10, Path path, float f10, float f11, Paint paint) {
         try {
-            super.drawTextOnPath(cArr, i10, i11, path, f10, f11, replaceBitmapShader(paint));
+            super.drawTextOnPath(cArr, i7, i10, path, f10, f11, replaceBitmapShader(paint));
         } catch (Exception unused) {
         }
     }
 
     @Override // android.graphics.Canvas
-    public int saveLayer(RectF rectF, Paint paint, int i10) {
-        return super.saveLayer(rectF, replaceBitmapShader(paint), i10);
+    public int saveLayer(RectF rectF, Paint paint, int i7) {
+        return super.saveLayer(rectF, replaceBitmapShader(paint), i7);
     }
 
     @Override // android.graphics.Canvas
@@ -294,22 +294,22 @@ public class SoftWareCanvas extends Canvas {
     }
 
     @Override // android.graphics.Canvas
-    public void drawText(String str, int i10, int i11, float f10, float f11, Paint paint) {
+    public void drawText(String str, int i7, int i10, float f10, float f11, Paint paint) {
         try {
-            super.drawText(str, i10, i11, f10, f11, replaceBitmapShader(paint));
+            super.drawText(str, i7, i10, f10, f11, replaceBitmapShader(paint));
         } catch (Exception unused) {
         }
     }
 
     @Override // android.graphics.Canvas
-    public int saveLayer(float f10, float f11, float f12, float f13, Paint paint, int i10) {
-        return super.saveLayer(f10, f11, f12, f13, replaceBitmapShader(paint), i10);
+    public int saveLayer(float f10, float f11, float f12, float f13, Paint paint, int i7) {
+        return super.saveLayer(f10, f11, f12, f13, replaceBitmapShader(paint), i7);
     }
 
     @Override // android.graphics.Canvas
-    public void drawText(CharSequence charSequence, int i10, int i11, float f10, float f11, Paint paint) {
+    public void drawText(CharSequence charSequence, int i7, int i10, float f10, float f11, Paint paint) {
         try {
-            super.drawText(charSequence, i10, i11, f10, f11, replaceBitmapShader(paint));
+            super.drawText(charSequence, i7, i10, f10, f11, replaceBitmapShader(paint));
         } catch (Exception unused) {
         }
     }
@@ -330,17 +330,17 @@ public class SoftWareCanvas extends Canvas {
     }
 
     @Override // android.graphics.Canvas
-    public void drawBitmap(int[] iArr, int i10, int i11, float f10, float f11, int i12, int i13, boolean z, Paint paint) {
+    public void drawBitmap(int[] iArr, int i7, int i10, float f10, float f11, int i11, int i12, boolean z, Paint paint) {
         try {
-            super.drawBitmap(iArr, i10, i11, f10, f11, i12, i13, z, replaceBitmapShader(paint));
+            super.drawBitmap(iArr, i7, i10, f10, f11, i11, i12, z, replaceBitmapShader(paint));
         } catch (Exception unused) {
         }
     }
 
     @Override // android.graphics.Canvas
-    public void drawBitmap(int[] iArr, int i10, int i11, int i12, int i13, int i14, int i15, boolean z, Paint paint) {
+    public void drawBitmap(int[] iArr, int i7, int i10, int i11, int i12, int i13, int i14, boolean z, Paint paint) {
         try {
-            super.drawBitmap(iArr, i10, i11, i12, i13, i14, i15, z, replaceBitmapShader(paint));
+            super.drawBitmap(iArr, i7, i10, i11, i12, i13, i14, z, replaceBitmapShader(paint));
         } catch (Exception unused) {
         }
     }

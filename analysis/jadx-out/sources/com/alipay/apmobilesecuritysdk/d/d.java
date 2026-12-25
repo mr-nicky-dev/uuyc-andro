@@ -1,13 +1,13 @@
 package com.alipay.apmobilesecuritysdk.d;
 
+import B.AbstractC0080e;
 import android.content.Context;
 import android.os.Build;
-import android.support.v4.media.session.f;
 import com.alipay.apmobilesecuritysdk.face.APSecuritySdk;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d {
     public static synchronized Map<String, String> a() {
@@ -25,11 +25,11 @@ public final class d {
         HashMap map;
         String str;
         try {
-            I4.d.f7441d.f7443b = APSecuritySdk.getInstance(context);
+            U7.e.f13833e.f13835a = APSecuritySdk.getInstance(context);
             map = new HashMap();
             map.put("AE1", "android");
             StringBuilder sb2 = new StringBuilder();
-            sb2.append(f.j() ? "1" : "0");
+            sb2.append(AbstractC0080e.y() ? "1" : "0");
             map.put("AE2", sb2.toString());
             StringBuilder sb3 = new StringBuilder();
             try {
@@ -55,7 +55,7 @@ public final class d {
             } catch (Exception unused2) {
             }
             map.put("AE15", str2);
-            map.put("AE21", I4.d.G());
+            map.put("AE21", U7.e.I());
         } catch (Throwable th) {
             throw th;
         }

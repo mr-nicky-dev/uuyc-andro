@@ -1,23 +1,23 @@
 package E3;
 
-import Oe.k;
+import Ae.C;
+import Qe.k;
 import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.Method;
-import p357ye.A;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c implements InvocationHandler {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Oe.e f5044a;
+    public final Qe.e f4987a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final H3.b f5045b;
+    public final H3.b f4988b;
 
-    public c(Oe.e eVar, H3.b bVar) {
-        this.f5044a = eVar;
-        this.f5045b = bVar;
+    public c(Qe.e eVar, H3.b bVar) {
+        this.f4987a = eVar;
+        this.f4988b = bVar;
     }
 
     @Override // java.lang.reflect.InvocationHandler
@@ -25,14 +25,14 @@ public final class c implements InvocationHandler {
         k.e(obj, "obj");
         k.e(method, "method");
         boolean zA = k.a(method.getName(), "accept");
-        H3.b bVar = this.f5045b;
+        H3.b bVar = this.f4988b;
         if (zA && objArr != null && objArr.length == 1) {
             Object obj2 = objArr[0];
-            Oe.e eVar = this.f5044a;
+            Qe.e eVar = this.f4987a;
             if (eVar.d(obj2)) {
                 k.c(obj2, "null cannot be cast to non-null type T of kotlin.reflect.KClasses.cast");
-                bVar.e(obj2);
-                return A.f48718a;
+                bVar.f(obj2);
+                return C.f1672a;
             }
             throw new ClassCastException("Value cannot be cast to " + eVar.b());
         }

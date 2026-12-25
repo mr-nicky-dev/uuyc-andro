@@ -1,6 +1,6 @@
 .class public final Lcoil3/compose/ImagePainter;
 .super Ld1/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -242,7 +242,7 @@
 
     .line 53
     .line 54
-    invoke-virtual {v1}, Lq5/d;->p()J
+    invoke-virtual {v1}, Lq5/d;->o()J
 
     .line 55
     .line 56
@@ -250,7 +250,7 @@
     move-result-wide v4
 
     .line 58
-    invoke-virtual {v1}, Lq5/d;->k()LZ0/p;
+    invoke-virtual {v1}, Lq5/d;->j()LZ0/p;
 
     .line 59
     .line 60
@@ -258,17 +258,17 @@
     move-result-object v6
 
     .line 62
-    invoke-interface {v6}, LZ0/p;->d()V
+    invoke-interface {v6}, LZ0/p;->b()V
 
     .line 63
     .line 64
     .line 65
     :try_start_0
-    iget-object v6, v1, Lq5/d;->b:Ljava/lang/Object;
+    iget-object v6, v1, Lq5/d;->a:Ljava/lang/Object;
 
     .line 66
     .line 67
-    check-cast v6, LI4/c;
+    check-cast v6, LU7/e;
 
     .line 68
     .line 69
@@ -276,7 +276,7 @@
 
     .line 70
     .line 71
-    invoke-virtual {v6, v3, v2, v7, v8}, LI4/c;->E(FFJ)V
+    invoke-virtual {v6, v3, v2, v7, v8}, LU7/e;->R(FFJ)V
 
     .line 72
     .line 73
@@ -285,7 +285,7 @@
 
     .line 75
     .line 76
-    invoke-virtual {p1}, Lq5/d;->k()LZ0/p;
+    invoke-virtual {p1}, Lq5/d;->j()LZ0/p;
 
     .line 77
     .line 78
@@ -308,7 +308,7 @@
     .line 85
     .line 86
     .line 87
-    invoke-static {v1, v4, v5}, LZ/a;->x(Lq5/d;J)V
+    invoke-static {v1, v4, v5}, LZ/a;->w(Lq5/d;J)V
 
     .line 88
     .line 89
@@ -320,7 +320,7 @@
     move-exception p1
 
     .line 92
-    invoke-static {v1, v4, v5}, LZ/a;->x(Lq5/d;J)V
+    invoke-static {v1, v4, v5}, LZ/a;->w(Lq5/d;J)V
 
     .line 93
     .line 94

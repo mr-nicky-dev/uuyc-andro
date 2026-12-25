@@ -58,11 +58,11 @@ public final class Http1Codec implements HttpCodec {
 
         public final void endOfInput(boolean z, IOException iOException) throws IOException {
             Http1Codec http1Codec = Http1Codec.this;
-            int i10 = http1Codec.state;
-            if (i10 == 6) {
+            int i7 = http1Codec.state;
+            if (i7 == 6) {
                 return;
             }
-            if (i10 != 5) {
+            if (i7 != 5) {
                 throw new IllegalStateException("state: " + Http1Codec.this.state);
             }
             http1Codec.detachTimeout(this.timeout);
@@ -480,8 +480,8 @@ public final class Http1Codec implements HttpCodec {
 
     @Override // com.netease.ntunisdk.okhttp3.internal.http.HttpCodec
     public Response.Builder readResponseHeaders(boolean z) throws IOException {
-        int i10 = this.state;
-        if (i10 != 1 && i10 != 3) {
+        int i7 = this.state;
+        if (i7 != 1 && i7 != 3) {
             throw new IllegalStateException("state: " + this.state);
         }
         try {
@@ -509,8 +509,8 @@ public final class Http1Codec implements HttpCodec {
         }
         this.sink.writeUtf8(str).writeUtf8("\r\n");
         int size = headers.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            this.sink.writeUtf8(headers.name(i10)).writeUtf8(": ").writeUtf8(headers.value(i10)).writeUtf8("\r\n");
+        for (int i7 = 0; i7 < size; i7++) {
+            this.sink.writeUtf8(headers.name(i7)).writeUtf8(": ").writeUtf8(headers.value(i7)).writeUtf8("\r\n");
         }
         this.sink.writeUtf8("\r\n");
         this.state = 1;

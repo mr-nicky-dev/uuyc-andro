@@ -11,7 +11,7 @@ import com.sensorsdata.analytics.android.sdk.SALog;
 import com.sensorsdata.analytics.android.sdk.SensorsDataAPI;
 import com.sensorsdata.analytics.android.sdk.util.ThreadUtils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SensorsDataAutoTrackHelper {
     private static final String TAG = "SA.SensorsDataAutoTrackHelper";
@@ -20,8 +20,8 @@ public class SensorsDataAutoTrackHelper {
         AppClickTrackImpl.track(SensorsDataAPI.sharedInstance(), str, str2);
     }
 
-    public static void trackDialog(DialogInterface dialogInterface, int i10) {
-        AppClickTrackImpl.trackDialog(SensorsDataAPI.sharedInstance(), dialogInterface, i10);
+    public static void trackDialog(DialogInterface dialogInterface, int i7) {
+        AppClickTrackImpl.trackDialog(SensorsDataAPI.sharedInstance(), dialogInterface, i7);
     }
 
     public static void trackDrawerClosed(View view) {
@@ -32,24 +32,24 @@ public class SensorsDataAutoTrackHelper {
         AppClickTrackImpl.trackDrawerOpened(SensorsDataAPI.sharedInstance(), view);
     }
 
-    public static void trackExpandableListViewOnChildClick(ExpandableListView expandableListView, View view, int i10, int i11) {
-        AppClickTrackImpl.trackExpandableListViewOnChildClick(SensorsDataAPI.sharedInstance(), expandableListView, view, i10, i11);
+    public static void trackExpandableListViewOnChildClick(ExpandableListView expandableListView, View view, int i7, int i10) {
+        AppClickTrackImpl.trackExpandableListViewOnChildClick(SensorsDataAPI.sharedInstance(), expandableListView, view, i7, i10);
     }
 
-    public static void trackExpandableListViewOnGroupClick(ExpandableListView expandableListView, View view, int i10) {
-        AppClickTrackImpl.trackExpandableListViewOnGroupClick(SensorsDataAPI.sharedInstance(), expandableListView, view, i10);
+    public static void trackExpandableListViewOnGroupClick(ExpandableListView expandableListView, View view, int i7) {
+        AppClickTrackImpl.trackExpandableListViewOnGroupClick(SensorsDataAPI.sharedInstance(), expandableListView, view, i7);
     }
 
-    public static void trackListView(AdapterView<?> adapterView, View view, int i10) {
-        AppClickTrackImpl.trackListView(SensorsDataAPI.sharedInstance(), adapterView, view, i10);
+    public static void trackListView(AdapterView<?> adapterView, View view, int i7) {
+        AppClickTrackImpl.trackListView(SensorsDataAPI.sharedInstance(), adapterView, view, i7);
     }
 
     public static void trackMenuItem(MenuItem menuItem) {
         trackMenuItem(null, menuItem);
     }
 
-    public static void trackRadioGroup(RadioGroup radioGroup, int i10) {
-        AppClickTrackImpl.trackRadioGroup(SensorsDataAPI.sharedInstance(), radioGroup, i10);
+    public static void trackRadioGroup(RadioGroup radioGroup, int i7) {
+        AppClickTrackImpl.trackRadioGroup(SensorsDataAPI.sharedInstance(), radioGroup, i7);
     }
 
     public static void trackTabHost(final String str) {
@@ -93,6 +93,6 @@ public class SensorsDataAutoTrackHelper {
         AppClickTrackImpl.trackViewOnClick(SensorsDataAPI.sharedInstance(), view, z);
     }
 
-    public static void trackRN(Object obj, int i10, int i11, boolean z) {
+    public static void trackRN(Object obj, int i7, int i10, boolean z) {
     }
 }

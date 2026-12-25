@@ -1,16 +1,16 @@
 .class public final LR3/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public final synthetic a:LR3/b;
 
-.field public final synthetic b:Lgf/v;
+.field public final synthetic b:Ljf/v;
 
 
 # direct methods
-.method public constructor <init>(LR3/b;Lgf/v;)V
+.method public constructor <init>(LR3/b;Ljf/v;)V
     .locals 0
 
     .line 1
@@ -23,7 +23,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, LR3/a;->b:Lgf/v;
+    iput-object p2, p0, LR3/a;->b:Ljf/v;
 
     .line 7
     .line 8
@@ -78,11 +78,11 @@
     .line 20
     .line 21
     :goto_0
-    iget-object v0, p0, LR3/a;->b:Lgf/v;
+    iget-object v0, p0, LR3/a;->b:Ljf/v;
 
     .line 22
     .line 23
-    check-cast v0, Lgf/u;
+    check-cast v0, Ljf/u;
 
     .line 24
     .line 25
@@ -91,7 +91,7 @@
     .line 26
     .line 27
     .line 28
-    invoke-virtual {v0, p1}, Lgf/u;->m(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Ljf/u;->o(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 29
     .line 30

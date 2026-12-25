@@ -1,16 +1,16 @@
 .class public final LZ/Z;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public final a:Z
 
-.field public final b:LNe/f;
+.field public final b:LPe/f;
 
 
 # direct methods
-.method public constructor <init>(ZLNe/f;)V
+.method public constructor <init>(ZLPe/f;)V
     .locals 0
 
     .line 1
@@ -23,7 +23,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, LZ/Z;->b:LNe/f;
+    iput-object p2, p0, LZ/Z;->b:LPe/f;
 
     .line 7
     .line 8

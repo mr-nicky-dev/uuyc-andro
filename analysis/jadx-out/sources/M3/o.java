@@ -1,47 +1,83 @@
 package M3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+import J9.K;
+import android.text.TextUtils;
+import java.util.ArrayList;
+import java.util.HashSet;
+import java.util.List;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class o extends Ee.i implements Ne.h {
-
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f9144a;
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public /* synthetic */ Throwable f9145b;
+public final class o extends p086fb.a {
+    public static final String k = L3.q.f("WorkContinuationImpl");
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public /* synthetic */ long f9146c;
+    public final s f9400c;
 
-    @Override // Ne.h
-    public final Object h(Object obj, Object obj2, Object obj3, Object obj4) {
-        long jLongValue = ((Number) obj3).longValue();
-        o oVar = new o(4, (Ce.d) obj4);
-        oVar.f9145b = (Throwable) obj2;
-        oVar.f9146c = jLongValue;
-        return oVar.invokeSuspend(p357ye.A.f48718a);
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final String f9401d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final int f9402e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final List f9403f;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public final ArrayList f9404g;
+
+    /* JADX INFO: renamed from: h, reason: collision with root package name */
+    public final ArrayList f9405h = new ArrayList();
+
+    /* JADX INFO: renamed from: i, reason: collision with root package name */
+    public boolean f9406i;
+    public L3.h j;
+
+    public o(s sVar, String str, int i7, List list, int i10) {
+        this.f9400c = sVar;
+        this.f9401d = str;
+        this.f9402e = i7;
+        this.f9403f = list;
+        this.f9404g = new ArrayList(list.size());
+        for (int i11 = 0; i11 < list.size(); i11++) {
+            if (i7 == 1 && ((L3.A) list.get(i11)).f8996b.f13784u != Long.MAX_VALUE) {
+                throw new IllegalArgumentException("Next Schedule Time Override must be used with ExistingPeriodicWorkPolicyUPDATE (preferably) or KEEP");
+            }
+            String string = ((L3.A) list.get(i11)).f8995a.toString();
+            Qe.k.d(string, "id.toString()");
+            this.f9404g.add(string);
+            this.f9405h.add(string);
+        }
     }
 
-    @Override // Ee.a
-    public final Object invokeSuspend(Object obj) {
-        De.a aVar = De.a.f4909a;
-        int i10 = this.f9144a;
-        if (i10 == 0) {
-            p179m5.b.R(obj);
-            Throwable th = this.f9145b;
-            long j = this.f9146c;
-            L3.q.d().c(p.f9147a, "Cannot check for unfinished work", th);
-            long jMin = Math.min(j * ((long) 30000), p.f9148b);
-            this.f9144a = 1;
-            if (ef.D.p(jMin, this) == aVar) {
-                return aVar;
-            }
+    public static HashSet E(o oVar) {
+        HashSet hashSet = new HashSet();
+        oVar.getClass();
+        return hashSet;
+    }
+
+    public final L3.h D() {
+        String str;
+        if (this.f9406i) {
+            L3.q.d().g(k, "Already enqueued work ids (" + TextUtils.join(", ", this.f9404g) + ")");
         } else {
-            if (i10 != 1) {
-                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            s sVar = this.f9400c;
+            L3.h hVar = sVar.f9414b.f9011m;
+            int i7 = this.f9402e;
+            if (i7 == 1) {
+                str = "REPLACE";
+            } else if (i7 == 2) {
+                str = "KEEP";
+            } else if (i7 == 3) {
+                str = "APPEND";
+            } else {
+                if (i7 != 4) {
+                    throw null;
+                }
+                str = "APPEND_OR_REPLACE";
             }
-            p179m5.b.R(obj);
+            this.j = androidx.leanback.transition.e.B(hVar, "EnqueueRunnable_".concat(str), sVar.f9416d.f14222a, new K(9, this));
         }
-        return Boolean.TRUE;
+        return this.j;
     }
 }

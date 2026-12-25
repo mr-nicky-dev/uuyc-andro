@@ -12,27 +12,27 @@ import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import org.json.JSONException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Map<Integer, b> f30786a;
+    private Map<Integer, b> f30003a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Integer f30787b;
+    private Integer f30004b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private HandlerThread f30788c;
+    private HandlerThread f30005c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private Handler f30789d;
+    private Handler f30006d;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        static d f30790a = new d(0);
+        static d f30007a = new d(0);
     }
 
     public /* synthetic */ d(byte b4) {
@@ -42,14 +42,14 @@ public final class d {
     private synchronized Integer b() {
         int iIntValue;
         try {
-            if (this.f30787b == null) {
-                this.f30787b = 0;
+            if (this.f30004b == null) {
+                this.f30004b = 0;
             }
-            if (this.f30787b.intValue() < 0 || this.f30787b.intValue() >= Integer.MAX_VALUE) {
-                this.f30787b = 0;
+            if (this.f30004b.intValue() < 0 || this.f30004b.intValue() >= Integer.MAX_VALUE) {
+                this.f30004b = 0;
             }
-            iIntValue = this.f30787b.intValue() + 1;
-            this.f30787b = Integer.valueOf(iIntValue);
+            iIntValue = this.f30004b.intValue() + 1;
+            this.f30004b = Integer.valueOf(iIntValue);
         } catch (Throwable th) {
             throw th;
         }
@@ -57,16 +57,16 @@ public final class d {
     }
 
     private d() {
-        this.f30786a = new ConcurrentHashMap();
-        this.f30787b = null;
+        this.f30003a = new ConcurrentHashMap();
+        this.f30004b = null;
         HandlerThread handlerThread = new HandlerThread("request_timer_task——thread");
-        this.f30788c = handlerThread;
+        this.f30005c = handlerThread;
         handlerThread.start();
-        this.f30789d = new e(this, this.f30788c.getLooper());
+        this.f30006d = new e(this, this.f30005c.getLooper());
     }
 
     public static d a() {
-        return a.f30790a;
+        return a.f30007a;
     }
 
     public final void a(b bVar) {
@@ -80,8 +80,8 @@ public final class d {
             if (bVar.c() <= 0 || bVar.b() == null) {
                 return;
             }
-            this.f30786a.put(numB, bVar);
-            this.f30789d.sendEmptyMessageDelayed(numB.intValue(), bVar.c());
+            this.f30003a.put(numB, bVar);
+            this.f30006d.sendEmptyMessageDelayed(numB.intValue(), bVar.c());
         }
     }
 
@@ -92,8 +92,8 @@ public final class d {
         if (aVar == null || !aVar.g() || (iB = (aVarH = aVar.h()).b()) <= 0) {
             return;
         }
-        this.f30789d.removeMessages(iB);
-        b bVarRemove = this.f30786a.remove(Integer.valueOf(iB));
+        this.f30006d.removeMessages(iB);
+        b bVarRemove = this.f30003a.remove(Integer.valueOf(iB));
         if (bVarRemove == null || bVarRemove.b() == null || bVarRemove.a() == null) {
             return;
         }

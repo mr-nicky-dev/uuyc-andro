@@ -1,102 +1,69 @@
-.class public abstract LKa/a;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final LKa/a;
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# static fields
-.field public static final a:Ljava/io/File;
+# instance fields
+.field public synthetic a:Ljava/lang/Object;
 
-.field public static final b:Landroid/net/Uri;
+.field public final synthetic b:LKa/b;
 
-.field public static final c:Ljava/io/File;
+.field public c:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public constructor <init>(LKa/b;LGe/c;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ljava/io/File;
+    iput-object p1, p0, LKa/a;->b:LKa/b;
 
     .line 2
     .line 3
-    sget-object v1, Landroid/os/Environment;->DIRECTORY_DOWNLOADS:Ljava/lang/String;
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
     .line 4
     .line 5
-    invoke-static {v1}, Landroid/os/Environment;->getExternalStoragePublicDirectory(Ljava/lang/String;)Ljava/io/File;
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, LKa/a;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    iget p1, p0, LKa/a;->c:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
 
     .line 6
     .line 7
+    or-int/2addr p1, v0
+
     .line 8
-    move-result-object v1
+    iput p1, p0, LKa/a;->c:I
 
     .line 9
-    const-string v2, "UURemote"
-
     .line 10
-    .line 11
-    invoke-direct {v0, v1, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    iget-object p1, p0, LKa/a;->b:LKa/b;
 
+    .line 11
     .line 12
+    invoke-virtual {p1, p0}, LKa/b;->y(LGe/c;)Ljava/lang/Object;
+
     .line 13
     .line 14
-    sput-object v0, LKa/a;->a:Ljava/io/File;
-
     .line 15
+    move-result-object p1
+
     .line 16
-    const-string v0, "content://com.android.externalstorage.documents/document/primary%3ADownload%2FUURemote"
-
-    .line 17
-    .line 18
-    invoke-static {v0}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v0
-
-    .line 22
-    sput-object v0, LKa/a;->b:Landroid/net/Uri;
-
-    .line 23
-    .line 24
-    new-instance v0, Ljava/io/File;
-
-    .line 25
-    .line 26
-    sget-object v1, Lha/f;->a:Lcom/remote/app/BlinkApplication;
-
-    .line 27
-    .line 28
-    invoke-static {}, Lha/f;->a()Landroid/app/Application;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object v1
-
-    .line 32
-    invoke-virtual {v1}, Landroid/content/Context;->getFilesDir()Ljava/io/File;
-
-    .line 33
-    .line 34
-    .line 35
-    move-result-object v1
-
-    .line 36
-    const-string v2, "transfer-checkpoint"
-
-    .line 37
-    .line 38
-    invoke-direct {v0, v1, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
-
-    .line 39
-    .line 40
-    .line 41
-    sput-object v0, LKa/a;->c:Ljava/io/File;
-
-    .line 42
-    .line 43
-    return-void
+    return-object p1
 .end method

@@ -223,7 +223,7 @@
     .line 71
     .line 72
     .line 73
-    invoke-static {p0, v0, v4}, Lc0/c0;->t(Lorg/json/JSONException;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, v0, v4}, Lcom/meizu/cloud/pushsdk/handler/e;->v(Lorg/json/JSONException;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     .line 74
     .line 75

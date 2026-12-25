@@ -460,140 +460,144 @@
 
     .line 48
     .line 49
-    new-instance v1, LU7/e;
+    new-instance v1, Lj8/d;
 
     .line 50
     .line 51
-    invoke-direct {v1, p0}, LU7/e;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     .line 52
     .line 53
     .line 54
-    invoke-virtual {v1}, LU7/e;->E()Ljava/util/ArrayList;
+    iput-object p0, v1, Lj8/d;->a:Landroid/content/Context;
 
     .line 55
     .line 56
+    invoke-virtual {v1}, Lj8/d;->a()Ljava/util/ArrayList;
+
     .line 57
+    .line 58
+    .line 59
     move-result-object p0
 
-    .line 58
+    .line 60
     sput-object p0, Ln7/c;->b:Ljava/util/ArrayList;
 
-    .line 59
-    .line 60
+    .line 61
+    .line 62
     :cond_1
     const/4 p0, 0x1
 
-    .line 61
+    .line 63
     invoke-static {p1, p0}, Ln7/c;->a(Lj7/d;Z)Lj7/c;
 
-    .line 62
-    .line 63
     .line 64
-    const-string p0, "DEFAULT_INSTANCE"
-
     .line 65
     .line 66
-    sput-object p0, Ln7/c;->d:Ljava/lang/String;
+    const-string p0, "DEFAULT_INSTANCE"
 
     .line 67
     .line 68
-    const-string p0, "AGC_Instance"
+    sput-object p0, Ln7/c;->d:Ljava/lang/String;
 
     .line 69
     .line 70
-    const-string p1, "initFinish callback start"
+    const-string p0, "AGC_Instance"
 
     .line 71
     .line 72
-    invoke-static {p0, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
+    const-string p1, "initFinish callback start"
 
     .line 73
     .line 74
-    .line 75
-    sget-object p0, Ln7/a;->a:Ljava/util/concurrent/CopyOnWriteArrayList;
+    invoke-static {p0, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
 
+    .line 75
     .line 76
     .line 77
-    invoke-virtual {p0}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
+    sget-object p0, Ln7/a;->a:Ljava/util/concurrent/CopyOnWriteArrayList;
 
     .line 78
     .line 79
+    invoke-virtual {p0}, Ljava/util/concurrent/CopyOnWriteArrayList;->iterator()Ljava/util/Iterator;
+
     .line 80
+    .line 81
+    .line 82
     move-result-object p0
 
-    .line 81
+    .line 83
     invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
 
-    .line 82
-    .line 83
     .line 84
+    .line 85
+    .line 86
     move-result p1
 
-    .line 85
-    if-nez p1, :cond_2
-
-    .line 86
     .line 87
-    const-string p0, "AGC_Instance"
+    if-nez p1, :cond_2
 
     .line 88
     .line 89
-    const-string p1, "AGC SDK initialize end"
+    const-string p0, "AGC_Instance"
 
     .line 90
     .line 91
+    const-string p1, "AGC SDK initialize end"
+
+    .line 92
+    .line 93
     invoke-static {p0, p1}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 92
-    .line 93
     .line 94
+    .line 95
+    .line 96
     monitor-exit v0
 
-    .line 95
+    .line 97
     return-void
 
-    .line 96
+    .line 98
     :cond_2
     :try_start_1
     invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    .line 97
-    .line 98
     .line 99
+    .line 100
+    .line 101
     move-result-object p0
 
-    .line 100
+    .line 102
     if-nez p0, :cond_3
 
-    .line 101
-    .line 102
+    .line 103
+    .line 104
     const/4 p0, 0x0
 
-    .line 103
+    .line 105
     throw p0
 
-    .line 104
+    .line 106
     :cond_3
     new-instance p0, Ljava/lang/ClassCastException;
 
-    .line 105
-    .line 106
-    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
-
     .line 107
     .line 108
+    invoke-direct {p0}, Ljava/lang/ClassCastException;-><init>()V
+
     .line 109
+    .line 110
+    .line 111
     throw p0
 
-    .line 110
+    .line 112
     :goto_1
     monitor-exit v0
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 111
+    .line 113
     throw p0
 .end method

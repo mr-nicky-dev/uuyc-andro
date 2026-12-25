@@ -1,6 +1,6 @@
 .class public Landroidx/fragment/app/Fragment;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/content/ComponentCallbacks;
@@ -315,6 +315,18 @@
     return-void
 .end method
 
+.method public static synthetic d(Landroidx/fragment/app/Fragment;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Landroidx/fragment/app/Fragment;->lambda$performCreateView$0()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
 .method private ensureAnimationInfo()Landroidx/fragment/app/A;
     .locals 3
 
@@ -389,18 +401,6 @@
     .line 34
     .line 35
     return-object v0
-.end method
-
-.method public static synthetic f(Landroidx/fragment/app/Fragment;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Landroidx/fragment/app/Fragment;->lambda$performCreateView$0()V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
 .end method
 
 .method private getMinimumMaxLifecycleState()I
@@ -568,19 +568,19 @@
 
     .line 9
     .line 10
-    new-instance v1, Lgg/d;
+    new-instance v1, Lg9/J;
 
     .line 11
     .line 12
-    const/4 v2, 0x3
+    const/4 v2, 0x7
 
     .line 13
-    invoke-direct {v1, v2, p0}, Lgg/d;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p0}, Lg9/J;-><init>(ILjava/lang/Object;)V
 
     .line 14
     .line 15
     .line 16
-    invoke-direct {v0, p0, v1}, Ll3/a;-><init>(Lj3/g;Lgg/d;)V
+    invoke-direct {v0, p0, v1}, Ll3/a;-><init>(Lj3/g;Lg9/J;)V
 
     .line 17
     .line 18
@@ -735,7 +735,7 @@
 
     .line 8
     :goto_0
-    new-instance p2, LK4/a;
+    new-instance p2, LAe/g;
 
     const-string v0, ": calling Fragment constructor caused an exception"
 
@@ -752,7 +752,7 @@
 
     .line 12
     :goto_1
-    new-instance p2, LK4/a;
+    new-instance p2, LAe/g;
 
     const-string v0, ": could not find Fragment constructor"
 
@@ -769,7 +769,7 @@
 
     .line 16
     :goto_2
-    new-instance p2, LK4/a;
+    new-instance p2, LAe/g;
 
     .line 17
     invoke-static {v1, p1, v0}, LH/b;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
@@ -784,7 +784,7 @@
 
     .line 20
     :goto_3
-    new-instance p2, LK4/a;
+    new-instance p2, LAe/g;
 
     .line 21
     invoke-static {v1, p1, v0}, LH/b;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
@@ -2102,7 +2102,7 @@
 
     .line 496
     .line 497
-    invoke-static {v1, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 498
     .line 499
@@ -2115,12 +2115,12 @@
 
     .line 503
     .line 504
-    invoke-static {v2, v3}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 505
     .line 506
     .line 507
-    new-instance v3, Lr8/a;
+    new-instance v3, LU3/i;
 
     .line 508
     .line 509
@@ -2128,7 +2128,7 @@
 
     .line 510
     .line 511
-    invoke-direct {v3, v1, v4, v2}, Lr8/a;-><init>(Landroidx/lifecycle/d0;Landroidx/lifecycle/a0;LV2/b;)V
+    invoke-direct {v3, v1, v4, v2}, LU3/i;-><init>(Landroidx/lifecycle/d0;Landroidx/lifecycle/a0;LV2/b;)V
 
     .line 512
     .line 513
@@ -2137,7 +2137,7 @@
 
     .line 515
     .line 516
-    invoke-static {v1}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 517
     .line 518
@@ -2145,7 +2145,7 @@
     move-result-object v1
 
     .line 520
-    invoke-virtual {v1}, LOe/e;->b()Ljava/lang/String;
+    invoke-virtual {v1}, LQe/e;->b()Ljava/lang/String;
 
     .line 521
     .line 522
@@ -2169,7 +2169,7 @@
     move-result-object v2
 
     .line 532
-    invoke-virtual {v3, v1, v2}, Lr8/a;->g(LOe/e;Ljava/lang/String;)Landroidx/lifecycle/Y;
+    invoke-virtual {v3, v1, v2}, LU3/i;->f(LQe/e;Ljava/lang/String;)Landroidx/lifecycle/Y;
 
     .line 533
     .line 534
@@ -2896,7 +2896,7 @@
 
     .line 78
     .line 79
-    sget-object v3, Landroidx/lifecycle/Z;->d:LN6/f;
+    sget-object v3, Landroidx/lifecycle/Z;->d:Lh8/h;
 
     .line 80
     .line 81
@@ -2906,7 +2906,7 @@
     .line 83
     .line 84
     :cond_3
-    sget-object v0, Landroidx/lifecycle/S;->a:Lk8/c;
+    sget-object v0, Landroidx/lifecycle/S;->a:Lw5/a;
 
     .line 85
     .line 86
@@ -2915,7 +2915,7 @@
     .line 87
     .line 88
     .line 89
-    sget-object v0, Landroidx/lifecycle/S;->b:Lp8/d;
+    sget-object v0, Landroidx/lifecycle/S;->b:LN6/f;
 
     .line 90
     .line 91
@@ -2936,7 +2936,7 @@
 
     .line 99
     .line 100
-    sget-object v0, Landroidx/lifecycle/S;->c:Lw5/a;
+    sget-object v0, Landroidx/lifecycle/S;->c:LQ4/a;
 
     .line 101
     .line 102
@@ -6159,19 +6159,19 @@
     move-result-object v1
 
     .line 15
-    new-instance v2, LVb/b;
+    new-instance v2, LXb/b;
 
     .line 16
     .line 17
     const/4 v3, 0x2
 
     .line 18
-    invoke-direct {v2, v3, p0}, LVb/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v3, p0}, LXb/b;-><init>(ILjava/lang/Object;)V
 
     .line 19
     .line 20
     .line 21
-    invoke-direct {v0, p0, v1, v2}, Landroidx/fragment/app/v0;-><init>(Landroidx/fragment/app/Fragment;Landroidx/lifecycle/d0;LVb/b;)V
+    invoke-direct {v0, p0, v1, v2}, Landroidx/fragment/app/v0;-><init>(Landroidx/fragment/app/Fragment;Landroidx/lifecycle/d0;LXb/b;)V
 
     .line 22
     .line 23
@@ -6308,7 +6308,7 @@
 
     .line 92
     .line 93
-    invoke-static {p1, p2}, Lde/e;->a0(Landroid/view/View;Lj3/g;)V
+    invoke-static {p1, p2}, Lm5/c;->D(Landroid/view/View;Lj3/g;)V
 
     .line 94
     .line 95
@@ -6562,7 +6562,7 @@
 
     .line 52
     .line 53
-    invoke-static {v1, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 54
     .line 55
@@ -6575,12 +6575,12 @@
 
     .line 59
     .line 60
-    invoke-static {v2, v3}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 61
     .line 62
     .line 63
-    new-instance v3, Lr8/a;
+    new-instance v3, LU3/i;
 
     .line 64
     .line 65
@@ -6588,7 +6588,7 @@
 
     .line 66
     .line 67
-    invoke-direct {v3, v1, v4, v2}, Lr8/a;-><init>(Landroidx/lifecycle/d0;Landroidx/lifecycle/a0;LV2/b;)V
+    invoke-direct {v3, v1, v4, v2}, LU3/i;-><init>(Landroidx/lifecycle/d0;Landroidx/lifecycle/a0;LV2/b;)V
 
     .line 68
     .line 69
@@ -6597,7 +6597,7 @@
 
     .line 71
     .line 72
-    invoke-static {v1}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 73
     .line 74
@@ -6605,7 +6605,7 @@
     move-result-object v1
 
     .line 76
-    invoke-virtual {v1}, LOe/e;->b()Ljava/lang/String;
+    invoke-virtual {v1}, LQe/e;->b()Ljava/lang/String;
 
     .line 77
     .line 78
@@ -6629,7 +6629,7 @@
     move-result-object v2
 
     .line 88
-    invoke-virtual {v3, v1, v2}, Lr8/a;->g(LOe/e;Ljava/lang/String;)Landroidx/lifecycle/Y;
+    invoke-virtual {v3, v1, v2}, LU3/i;->f(LQe/e;Ljava/lang/String;)Landroidx/lifecycle/Y;
 
     .line 89
     .line 90
@@ -7985,7 +7985,7 @@
 
     .line 37
     .line 38
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 39
     .line 40
@@ -9941,7 +9941,7 @@
     .line 3
     const-string v1, "intent"
 
-    invoke-static {p1, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     iget-object v0, v0, Landroidx/fragment/app/K;->b:Landroidx/appcompat/app/AppCompatActivity;
@@ -10039,7 +10039,7 @@
     .line 11
     const-string v1, "intent"
 
-    invoke-static {p1, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v1, -0x1
 
@@ -10344,7 +10344,7 @@
 
     .line 133
     .line 134
-    invoke-static {p1, v4}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v4}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 135
     .line 136
@@ -10455,7 +10455,7 @@
 
     .line 192
     .line 193
-    invoke-static {p1, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 194
     .line 195

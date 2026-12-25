@@ -1,19 +1,19 @@
 .class public final LF0/Y;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:LNe/d;
+.field public final synthetic b:LPe/d;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILNe/d;)V
+.method public synthetic constructor <init>(ILPe/d;)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p2, p0, LF0/Y;->b:LNe/d;
+    iput-object p2, p0, LF0/Y;->b:LPe/d;
 
     .line 4
     .line 5
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 5
 
     .line 1
@@ -52,7 +52,7 @@
 
     .line 7
     .line 8
-    sget-object v0, LQ0/m;->c:Ljava/lang/Object;
+    sget-object v0, LQ0/n;->c:Ljava/lang/Object;
 
     .line 9
     .line 10
@@ -60,7 +60,7 @@
 
     .line 11
     :try_start_0
-    sget-wide v1, LQ0/m;->e:J
+    sget-wide v1, LQ0/n;->e:J
 
     .line 12
     .line 13
@@ -73,7 +73,7 @@
     add-long/2addr v3, v1
 
     .line 16
-    sput-wide v3, LQ0/m;->e:J
+    sput-wide v3, LQ0/n;->e:J
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -82,7 +82,7 @@
     monitor-exit v0
 
     .line 19
-    iget-object v0, p0, LF0/Y;->b:LNe/d;
+    iget-object v0, p0, LF0/Y;->b:LPe/d;
 
     .line 20
     .line 21
@@ -90,7 +90,7 @@
 
     .line 22
     .line 23
-    invoke-direct {v3, v1, v2, p1, v0}, LQ0/e;-><init>(JLQ0/k;LNe/d;)V
+    invoke-direct {v3, v1, v2, p1, v0}, LQ0/e;-><init>(JLQ0/k;LPe/d;)V
 
     .line 24
     .line 25
@@ -121,7 +121,7 @@
     move-result-wide v0
 
     .line 36
-    iget-object p1, p0, LF0/Y;->b:LNe/d;
+    iget-object p1, p0, LF0/Y;->b:LPe/d;
 
     .line 37
     .line 38
@@ -141,7 +141,7 @@
     move-result-object v0
 
     .line 46
-    invoke-interface {p1, v0}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 47
     .line 48

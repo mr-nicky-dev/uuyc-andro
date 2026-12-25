@@ -1,6 +1,6 @@
 .class public final LN0/l;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -100,7 +100,7 @@
 
     .line 36
     .line 37
-    new-array v1, v1, [LNe/a;
+    new-array v1, v1, [LPe/a;
 
     .line 38
     .line 39
@@ -600,200 +600,198 @@
 
     .line 83
     .line 84
-    new-instance v2, LJ9/e;
+    new-instance v2, LL9/e;
 
     .line 85
     .line 86
-    const/16 v3, 0x8
+    const/4 v3, 0x7
 
     .line 87
-    .line 88
-    invoke-direct {v2, v3, v1, v4}, LJ9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, v1, v4}, LL9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
+    .line 88
     .line 89
     .line 90
-    .line 91
-    invoke-static {v0, v2}, Lm5/d;->U(Ljava/lang/Throwable;LNe/a;)Z
+    invoke-static {v0, v2}, LQf/l;->D(Ljava/lang/Throwable;LPe/a;)Z
 
+    .line 91
     .line 92
     .line 93
-    .line 94
     :cond_4
     throw v0
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
-    .line 95
+    .line 94
     :catchall_1
     move-exception v0
 
-    .line 96
+    .line 95
     goto :goto_4
 
-    .line 97
+    .line 96
     :cond_5
     invoke-static {}, Landroid/os/Trace;->endSection()V
 
+    .line 97
     .line 98
     .line 99
-    .line 100
     goto :goto_5
 
-    .line 101
+    .line 100
     :goto_4
     invoke-static {}, Landroid/os/Trace;->endSection()V
 
+    .line 101
     .line 102
     .line 103
-    .line 104
     throw v0
 
-    .line 105
+    .line 104
     :cond_6
     :goto_5
     iget-object v0, p0, LN0/l;->c:LH0/e;
 
+    .line 105
     .line 106
-    .line 107
     iget v1, v0, LH0/e;->c:I
 
+    .line 107
     .line 108
-    .line 109
     if-eqz v1, :cond_a
 
+    .line 109
     .line 110
-    .line 111
     const-string v1, "Compose:onRemembered"
 
+    .line 111
     .line 112
-    .line 113
     invoke-static {v1}, Landroid/os/Trace;->beginSection(Ljava/lang/String;)V
 
+    .line 113
     .line 114
     .line 115
-    .line 116
     :try_start_3
     iget-object v1, p0, LN0/l;->a:Ljava/util/Set;
 
+    .line 116
     .line 117
-    .line 118
     if-nez v1, :cond_7
 
+    .line 118
     .line 119
-    .line 120
     goto :goto_7
 
-    .line 121
+    .line 120
     :cond_7
     iget-object v2, v0, LH0/e;->a:[Ljava/lang/Object;
 
+    .line 121
     .line 122
-    .line 123
     iget v0, v0, LH0/e;->c:I
 
+    .line 123
     .line 124
-    .line 125
     const/4 v3, 0x0
 
-    .line 126
+    .line 125
     :goto_6
     if-ge v3, v0, :cond_9
 
+    .line 126
     .line 127
-    .line 128
     aget-object v4, v2, v3
 
+    .line 128
     .line 129
-    .line 130
     check-cast v4, LF0/w0;
 
+    .line 130
     .line 131
-    .line 132
     iget-object v5, v4, LF0/w0;->a:LF0/v0;
 
+    .line 132
     .line 133
-    .line 134
     invoke-interface {v1, v5}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_3
 
+    .line 134
     .line 135
     .line 136
-    .line 137
     :try_start_4
     invoke-interface {v5}, LF0/v0;->f()V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_2
 
+    .line 137
     .line 138
     .line 139
-    .line 140
     add-int/lit8 v3, v3, 0x1
 
+    .line 140
     .line 141
-    .line 142
     goto :goto_6
 
-    .line 143
+    .line 142
     :catchall_2
     move-exception v0
 
-    .line 144
+    .line 143
     :try_start_5
     iget-object v1, p0, LN0/l;->b:LR0/b;
 
+    .line 144
     .line 145
-    .line 146
     if-eqz v1, :cond_8
 
+    .line 146
     .line 147
-    .line 148
-    new-instance v2, LJ9/e;
+    new-instance v2, LL9/e;
 
+    .line 148
     .line 149
+    const/4 v3, 0x7
+
     .line 150
-    const/16 v3, 0x8
+    invoke-direct {v2, v3, v1, v4}, LL9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 151
     .line 152
-    invoke-direct {v2, v3, v1, v4}, LJ9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
     .line 153
+    invoke-static {v0, v2}, LQf/l;->D(Ljava/lang/Throwable;LPe/a;)Z
+
     .line 154
     .line 155
-    invoke-static {v0, v2}, Lm5/d;->U(Ljava/lang/Throwable;LNe/a;)Z
-
     .line 156
-    .line 157
-    .line 158
     :cond_8
     throw v0
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_3
 
-    .line 159
+    .line 157
     :cond_9
     :goto_7
     invoke-static {}, Landroid/os/Trace;->endSection()V
 
+    .line 158
+    .line 159
     .line 160
-    .line 161
-    .line 162
     return-void
 
-    .line 163
+    .line 161
     :catchall_3
     move-exception v0
 
-    .line 164
+    .line 162
     invoke-static {}, Landroid/os/Trace;->endSection()V
 
+    .line 163
+    .line 164
     .line 165
-    .line 166
-    .line 167
     throw v0
 
-    .line 168
+    .line 166
     :cond_a
     :goto_8
     return-void
@@ -845,11 +843,11 @@
 
     .line 20
     .line 21
-    check-cast v4, LNe/a;
+    check-cast v4, LPe/a;
 
     .line 22
     .line 23
-    invoke-interface {v4}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v4}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 24
     .line 25

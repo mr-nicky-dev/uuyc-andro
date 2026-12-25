@@ -1,14 +1,14 @@
 .class public final Landroid/support/v4/media/d;
 .super Landroid/media/browse/MediaBrowser$ConnectionCallback;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:LI4/d;
+.field public final a:Lbg/i;
 
 
 # direct methods
-.method public constructor <init>(LI4/d;)V
+.method public constructor <init>(Lbg/i;)V
     .locals 0
 
     .line 1
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroid/support/v4/media/d;->a:LI4/d;
+    iput-object p1, p0, Landroid/support/v4/media/d;->a:Lbg/i;
 
     .line 5
     .line 6
@@ -30,11 +30,11 @@
     .locals 10
 
     .line 1
-    iget-object v0, p0, Landroid/support/v4/media/d;->a:LI4/d;
+    iget-object v0, p0, Landroid/support/v4/media/d;->a:Lbg/i;
 
     .line 2
     .line 3
-    iget-object v0, v0, LI4/d;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lbg/i;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -110,7 +110,7 @@
 
     .line 39
     .line 40
-    new-instance v7, Lc5/a;
+    new-instance v7, LU3/l;
 
     .line 41
     .line 42
@@ -132,15 +132,15 @@
     .line 50
     .line 51
     .line 52
-    iput-object v9, v7, Lc5/a;->a:Ljava/lang/Object;
+    iput-object v9, v7, LU3/l;->a:Ljava/lang/Object;
 
     .line 53
     .line 54
-    iput-object v8, v7, Lc5/a;->b:Ljava/lang/Object;
+    iput-object v8, v7, LU3/l;->b:Ljava/lang/Object;
 
     .line 55
     .line 56
-    iput-object v7, v1, Landroid/support/v4/media/b;->f:Lc5/a;
+    iput-object v7, v1, Landroid/support/v4/media/b;->f:LU3/l;
 
     .line 57
     .line 58
@@ -176,7 +176,7 @@
     .line 74
     .line 75
     :try_start_0
-    iget-object v3, v1, Landroid/support/v4/media/b;->f:Lc5/a;
+    iget-object v3, v1, Landroid/support/v4/media/b;->f:LU3/l;
 
     .line 76
     .line 77
@@ -223,7 +223,7 @@
 
     .line 99
     .line 100
-    iget-object v9, v3, Lc5/a;->b:Ljava/lang/Object;
+    iget-object v9, v3, LU3/l;->b:Ljava/lang/Object;
 
     .line 101
     .line 102
@@ -239,7 +239,7 @@
     const/4 v6, 0x6
 
     .line 108
-    invoke-virtual {v3, v6, v8, v7}, Lc5/a;->i(ILandroid/os/Bundle;Landroid/os/Messenger;)V
+    invoke-virtual {v3, v6, v8, v7}, LU3/l;->y(ILandroid/os/Bundle;Landroid/os/Messenger;)V
     :try_end_0
     .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -576,11 +576,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroid/support/v4/media/d;->a:LI4/d;
+    iget-object v0, p0, Landroid/support/v4/media/d;->a:Lbg/i;
 
     .line 2
     .line 3
-    iget-object v0, v0, LI4/d;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lbg/i;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -604,11 +604,11 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Landroid/support/v4/media/d;->a:LI4/d;
+    iget-object v0, p0, Landroid/support/v4/media/d;->a:Lbg/i;
 
     .line 2
     .line 3
-    iget-object v0, v0, LI4/d;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lbg/i;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -631,7 +631,7 @@
     const/4 v2, 0x0
 
     .line 14
-    iput-object v2, v1, Landroid/support/v4/media/b;->f:Lc5/a;
+    iput-object v2, v1, Landroid/support/v4/media/b;->f:LU3/l;
 
     .line 15
     .line 16

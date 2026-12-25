@@ -1,19 +1,19 @@
-.class public final synthetic LB9/f;
+.class public final LB9/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements LPe/a;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/remote/app/ui/fragment/screen/SKAddFragment;
+.field public final synthetic b:Lcom/remote/app/ui/fragment/file/FileTransferComposeFragment;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/remote/app/ui/fragment/screen/SKAddFragment;I)V
+.method public synthetic constructor <init>(Lcom/remote/app/ui/fragment/file/FileTransferComposeFragment;I)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, LB9/f;->b:Lcom/remote/app/ui/fragment/screen/SKAddFragment;
+    iput-object p1, p0, LB9/f;->b:Lcom/remote/app/ui/fragment/file/FileTransferComposeFragment;
 
     .line 4
     .line 5
@@ -35,143 +35,135 @@
 
 
 # virtual methods
-.method public final run()V
-    .locals 4
+.method public final invoke()Ljava/lang/Object;
+    .locals 5
 
     .line 1
     iget v0, p0, LB9/f;->a:I
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    iget-object v2, p0, LB9/f;->b:Lcom/remote/app/ui/fragment/screen/SKAddFragment;
-
     .line 5
     .line 6
-    packed-switch v0, :pswitch_data_0
+    iget-object v0, p0, LB9/f;->b:Lcom/remote/app/ui/fragment/file/FileTransferComposeFragment;
 
     .line 7
     .line 8
-    .line 9
-    sget-object v0, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->k:Lio/sentry/hints/i;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/G;
 
+    .line 9
     .line 10
     .line 11
-    invoke-virtual {v2}, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->r()Landroid/widget/EditText;
-
-    .line 12
-    .line 13
-    .line 14
     move-result-object v0
 
+    .line 12
+    return-object v0
+
+    .line 13
+    :pswitch_0
+    iget-object v0, p0, LB9/f;->b:Lcom/remote/app/ui/fragment/file/FileTransferComposeFragment;
+
+    .line 14
     .line 15
-    invoke-virtual {v2}, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->l()LUc/c;
+    invoke-static {v0}, LQf/d;->m(Landroidx/fragment/app/Fragment;)La3/B;
 
     .line 16
     .line 17
     .line 18
-    move-result-object v3
+    move-result-object v0
 
     .line 19
-    if-eqz v3, :cond_0
+    const/4 v1, 0x0
 
     .line 20
+    const/16 v2, 0xe
+
     .line 21
-    iget-object v3, v3, LUc/c;->a:Ljava/lang/String;
-
     .line 22
-    .line 23
-    if-eqz v3, :cond_0
+    const v3, 0x7f0b004f
 
+    .line 23
     .line 24
     .line 25
-    sget-object v1, Lob/a;->a:Ljava/lang/Object;
+    invoke-static {v0, v3, v1, v1, v2}, Lm5/a;->t(La3/B;ILandroid/os/Bundle;La3/E;I)V
 
     .line 26
     .line 27
-    iget-object v1, v2, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->f:Ljava/lang/Object;
-
     .line 28
+    sget-object v0, LAe/C;->a:LAe/C;
+
     .line 29
-    invoke-interface {v1}, Lye/h;->getValue()Ljava/lang/Object;
-
     .line 30
-    .line 31
-    .line 32
-    move-result-object v1
+    return-object v0
 
+    .line 31
+    :pswitch_1
+    iget-object v0, p0, LB9/f;->b:Lcom/remote/app/ui/fragment/file/FileTransferComposeFragment;
+
+    .line 32
     .line 33
-    check-cast v1, LX9/D;
+    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getViewLifecycleOwner()Landroidx/lifecycle/v;
 
     .line 34
     .line 35
-    iget-object v1, v1, LX9/D;->b:Lic/f;
-
     .line 36
+    move-result-object v1
+
     .line 37
-    iget v1, v1, Lic/f;->a:I
+    const-string v2, "getViewLifecycleOwner(...)"
 
     .line 38
     .line 39
-    invoke-static {v1, v3}, Lob/a;->c(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 40
     .line 41
     .line 42
-    move-result-object v1
+    invoke-static {v1}, Landroidx/lifecycle/S;->j(Landroidx/lifecycle/v;)Landroidx/lifecycle/q;
 
     .line 43
-    :cond_0
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
     .line 44
     .line 45
+    move-result-object v1
+
     .line 46
-    return-void
+    new-instance v2, LAc/q;
 
     .line 47
-    :pswitch_0
-    sget-object v0, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->k:Lio/sentry/hints/i;
-
     .line 48
+    const/16 v3, 0xd
+
     .line 49
-    invoke-virtual {v2}, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->q()Landroid/widget/EditText;
-
     .line 50
+    const/4 v4, 0x0
+
     .line 51
+    invoke-direct {v2, v0, v4, v3}, LAc/q;-><init>(Ljava/lang/Object;LEe/e;I)V
+
     .line 52
-    move-result-object v0
-
     .line 53
-    invoke-virtual {v2}, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->l()LUc/c;
-
     .line 54
+    const/4 v0, 0x3
+
     .line 55
+    invoke-static {v1, v4, v4, v2, v0}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
+
     .line 56
-    move-result-object v2
-
     .line 57
-    if-eqz v2, :cond_1
-
     .line 58
+    sget-object v0, LAe/C;->a:LAe/C;
+
     .line 59
-    iget-object v1, v2, LUc/c;->b:Ljava/lang/String;
-
     .line 60
+    return-object v0
+
     .line 61
-    :cond_1
-    invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
-
-    .line 62
-    .line 63
-    .line 64
-    return-void
-
-    .line 65
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

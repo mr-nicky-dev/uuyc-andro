@@ -1,521 +1,781 @@
-.class public LPf/f;
+.class public abstract LPf/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements LPf/m;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final f:LPf/e;
+.field public static final a:LWf/m;
 
+.field public static final b:[Ljava/lang/String;
 
-# instance fields
-.field public final a:Ljava/lang/Class;
+.field public static final c:[Ljava/lang/String;
 
-.field public final b:Ljava/lang/reflect/Method;
-
-.field public final c:Ljava/lang/reflect/Method;
-
-.field public final d:Ljava/lang/reflect/Method;
-
-.field public final e:Ljava/lang/reflect/Method;
+.field public static final d:[Ljava/lang/String;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 13
 
     .line 1
-    new-instance v0, LPf/e;
+    sget-object v0, LWf/m;->d:LWf/m;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "PRI * HTTP/2.0\r\n\r\nSM\r\n\r\n"
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, LPf/f;->f:LPf/e;
+    invoke-static {v0}, Lk8/c;->f(Ljava/lang/String;)LWf/m;
 
+    .line 6
     .line 7
     .line 8
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/Class;)V
-    .locals 2
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, LPf/f;->a:Ljava/lang/Class;
-
-    .line 5
-    .line 6
-    sget-object v0, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
-
-    .line 7
-    .line 8
-    filled-new-array {v0}, [Ljava/lang/Class;
+    move-result-object v0
 
     .line 9
+    sput-object v0, LPf/f;->a:LWf/m;
+
     .line 10
     .line 11
-    move-result-object v0
+    const-string v9, "WINDOW_UPDATE"
 
     .line 12
-    const-string v1, "setUseSessionTickets"
-
     .line 13
-    .line 14
-    invoke-virtual {p1, v1, v0}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+    const-string v10, "CONTINUATION"
 
+    .line 14
     .line 15
+    const-string v1, "DATA"
+
     .line 16
     .line 17
-    move-result-object v0
+    const-string v2, "HEADERS"
 
     .line 18
-    const-string v1, "sslSocketClass.getDeclar\u2026:class.javaPrimitiveType)"
-
     .line 19
-    .line 20
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v3, "PRIORITY"
 
+    .line 20
     .line 21
+    const-string v4, "RST_STREAM"
+
     .line 22
     .line 23
-    iput-object v0, p0, LPf/f;->b:Ljava/lang/reflect/Method;
+    const-string v5, "SETTINGS"
 
     .line 24
     .line 25
-    const-class v0, Ljava/lang/String;
+    const-string v6, "PUSH_PROMISE"
 
     .line 26
     .line 27
-    filled-new-array {v0}, [Ljava/lang/Class;
+    const-string v7, "PING"
 
     .line 28
     .line 29
-    .line 30
-    move-result-object v0
+    const-string v8, "GOAWAY"
 
+    .line 30
     .line 31
-    const-string v1, "setHostname"
+    filled-new-array/range {v1 .. v10}, [Ljava/lang/String;
 
     .line 32
     .line 33
-    invoke-virtual {p1, v1, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
     .line 34
-    .line 35
-    .line 36
     move-result-object v0
 
+    .line 35
+    sput-object v0, LPf/f;->b:[Ljava/lang/String;
+
+    .line 36
     .line 37
-    iput-object v0, p0, LPf/f;->c:Ljava/lang/reflect/Method;
+    const/16 v0, 0x40
 
     .line 38
     .line 39
-    const-string v0, "getAlpnSelectedProtocol"
+    new-array v0, v0, [Ljava/lang/String;
 
     .line 40
     .line 41
-    const/4 v1, 0x0
+    sput-object v0, LPf/f;->c:[Ljava/lang/String;
 
     .line 42
-    invoke-virtual {p1, v0, v1}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
     .line 43
+    const/16 v0, 0x100
+
     .line 44
     .line 45
-    move-result-object v0
+    new-array v1, v0, [Ljava/lang/String;
 
     .line 46
-    iput-object v0, p0, LPf/f;->d:Ljava/lang/reflect/Method;
-
     .line 47
+    const/4 v2, 0x0
+
     .line 48
-    const-class v0, [B
+    move v3, v2
 
     .line 49
-    .line 50
-    filled-new-array {v0}, [Ljava/lang/Class;
-
-    .line 51
-    .line 52
-    .line 53
-    move-result-object v0
-
-    .line 54
-    const-string v1, "setAlpnProtocols"
-
-    .line 55
-    .line 56
-    invoke-virtual {p1, v1, v0}, Ljava/lang/Class;->getMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
-
-    .line 57
-    .line 58
-    .line 59
-    move-result-object p1
-
-    .line 60
-    iput-object p1, p0, LPf/f;->e:Ljava/lang/reflect/Method;
-
-    .line 61
-    .line 62
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Ljavax/net/ssl/SSLSocket;)Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, LPf/f;->a:Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p1
-
-    .line 7
-    return p1
-.end method
-
-.method public final b(Ljavax/net/ssl/SSLSocket;)Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, LPf/f;->a:Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    const/4 v1, 0x0
-
-    .line 8
-    if-nez v0, :cond_0
-
-    .line 9
-    .line 10
-    goto :goto_1
-
-    .line 11
-    :cond_0
-    :try_start_0
-    iget-object v0, p0, LPf/f;->d:Ljava/lang/reflect/Method;
-
-    .line 12
-    .line 13
-    invoke-virtual {v0, p1, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p1
-
-    .line 17
-    check-cast p1, [B
-
-    .line 18
-    .line 19
-    if-eqz p1, :cond_1
-
-    .line 20
-    .line 21
-    new-instance v0, Ljava/lang/String;
-
-    .line 22
-    .line 23
-    sget-object v2, LXe/a;->a:Ljava/nio/charset/Charset;
-
-    .line 24
-    .line 25
-    invoke-direct {v0, p1, v2}, Ljava/lang/String;-><init>([BLjava/nio/charset/Charset;)V
-    :try_end_0
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 26
-    .line 27
-    .line 28
-    return-object v0
-
-    .line 29
-    :catch_0
-    move-exception p1
-
-    .line 30
-    goto :goto_0
-
-    .line 31
-    :catch_1
-    move-exception p1
-
-    .line 32
-    goto :goto_2
-
-    .line 33
     :goto_0
-    invoke-virtual {p1}, Ljava/lang/reflect/InvocationTargetException;->getCause()Ljava/lang/Throwable;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object v0
-
-    .line 37
-    instance-of v2, v0, Ljava/lang/NullPointerException;
-
-    .line 38
-    .line 39
-    if-eqz v2, :cond_2
-
-    .line 40
-    .line 41
-    check-cast v0, Ljava/lang/NullPointerException;
-
-    .line 42
-    .line 43
-    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object v0
-
-    .line 47
-    const-string v2, "ssl == null"
-
-    .line 48
-    .line 49
-    invoke-static {v0, v2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    const/16 v4, 0x20
 
     .line 50
     .line 51
-    .line 52
-    move-result v0
+    if-ge v3, v0, :cond_0
 
+    .line 52
     .line 53
-    if-eqz v0, :cond_2
+    invoke-static {v3}, Ljava/lang/Integer;->toBinaryString(I)Ljava/lang/String;
 
     .line 54
     .line 55
-    :cond_1
-    :goto_1
-    return-object v1
-
     .line 56
-    :cond_2
-    new-instance v0, Ljava/lang/AssertionError;
+    move-result-object v5
 
     .line 57
-    .line 58
-    invoke-direct {v0, p1}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
+    const-string v6, "toBinaryString(it)"
 
+    .line 58
     .line 59
+    invoke-static {v5, v6}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 60
     .line 61
-    throw v0
-
     .line 62
-    :goto_2
-    new-instance v0, Ljava/lang/AssertionError;
+    filled-new-array {v5}, [Ljava/lang/Object;
 
     .line 63
     .line 64
-    invoke-direct {v0, p1}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
-
     .line 65
-    .line 66
-    .line 67
-    throw v0
-.end method
-
-.method public final c(Ljavax/net/ssl/SSLSocket;Ljava/lang/String;Ljava/util/List;)V
-    .locals 2
-
-    .line 1
-    const-string v0, "protocols"
-
-    .line 2
-    .line 3
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, LPf/f;->a:Ljava/lang/Class;
-
-    .line 7
-    .line 8
-    invoke-virtual {v0, p1}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
-
-    .line 9
-    .line 10
-    .line 11
-    move-result v0
-
-    .line 12
-    if-eqz v0, :cond_1
-
-    .line 13
-    .line 14
-    :try_start_0
-    iget-object v0, p0, LPf/f;->b:Ljava/lang/reflect/Method;
-
-    .line 15
-    .line 16
-    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
-    .line 17
-    .line 18
-    filled-new-array {v1}, [Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v1
-
-    .line 22
-    invoke-virtual {v0, p1, v1}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 23
-    .line 24
-    .line 25
-    if-eqz p2, :cond_0
-
-    .line 26
-    .line 27
-    iget-object v0, p0, LPf/f;->c:Ljava/lang/reflect/Method;
-
-    .line 28
-    .line 29
-    filled-new-array {p2}, [Ljava/lang/Object;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object p2
-
-    .line 33
-    invoke-virtual {v0, p1, p2}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 34
-    .line 35
-    .line 36
-    goto :goto_0
-
-    .line 37
-    :catch_0
-    move-exception p1
-
-    .line 38
-    goto :goto_1
-
-    .line 39
-    :catch_1
-    move-exception p1
-
-    .line 40
-    goto :goto_2
-
-    .line 41
-    :cond_0
-    :goto_0
-    iget-object p2, p0, LPf/f;->e:Ljava/lang/reflect/Method;
-
-    .line 42
-    .line 43
-    sget-object v0, LOf/n;->a:LOf/n;
-
-    .line 44
-    .line 45
-    invoke-static {p3}, Lw5/a;->j(Ljava/util/List;)[B
-
-    .line 46
-    .line 47
-    .line 48
-    move-result-object p3
-
-    .line 49
-    filled-new-array {p3}, [Ljava/lang/Object;
-
-    .line 50
-    .line 51
-    .line 52
-    move-result-object p3
-
-    .line 53
-    invoke-virtual {p2, p1, p3}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
-    :try_end_0
-    .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/reflect/InvocationTargetException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 54
-    .line 55
-    .line 56
-    return-void
-
-    .line 57
-    :goto_1
-    new-instance p2, Ljava/lang/AssertionError;
-
-    .line 58
-    .line 59
-    invoke-direct {p2, p1}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
-
-    .line 60
-    .line 61
-    .line 62
-    throw p2
-
-    .line 63
-    :goto_2
-    new-instance p2, Ljava/lang/AssertionError;
-
-    .line 64
-    .line 65
-    invoke-direct {p2, p1}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
+    move-result-object v5
 
     .line 66
+    const-string v6, "%8s"
+
     .line 67
     .line 68
-    throw p2
+    invoke-static {v6, v5}, LJf/b;->h(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 69
+    .line 70
+    .line 71
+    move-result-object v5
+
+    .line 72
+    const/16 v6, 0x30
+
+    .line 73
+    .line 74
+    invoke-static {v5, v4, v6}, LZe/u;->u0(Ljava/lang/String;CC)Ljava/lang/String;
+
+    .line 75
+    .line 76
+    .line 77
+    move-result-object v4
+
+    .line 78
+    aput-object v4, v1, v3
+
+    .line 79
+    .line 80
+    add-int/lit8 v3, v3, 0x1
+
+    .line 81
+    .line 82
+    goto :goto_0
+
+    .line 83
+    :cond_0
+    sput-object v1, LPf/f;->d:[Ljava/lang/String;
+
+    .line 84
+    .line 85
+    sget-object v0, LPf/f;->c:[Ljava/lang/String;
+
+    .line 86
+    .line 87
+    const-string v1, ""
+
+    .line 88
+    .line 89
+    aput-object v1, v0, v2
+
+    .line 90
+    .line 91
+    const-string v1, "END_STREAM"
+
+    .line 92
+    .line 93
+    const/4 v3, 0x1
+
+    .line 94
+    aput-object v1, v0, v3
+
+    .line 95
+    .line 96
+    filled-new-array {v3}, [I
+
+    .line 97
+    .line 98
+    .line 99
+    move-result-object v1
+
+    .line 100
+    const-string v3, "PADDED"
+
+    .line 101
+    .line 102
+    const/16 v5, 0x8
+
+    .line 103
+    .line 104
+    aput-object v3, v0, v5
+
+    .line 105
+    .line 106
+    aget v3, v1, v2
+
+    .line 107
+    .line 108
+    or-int/lit8 v6, v3, 0x8
+
+    .line 109
+    .line 110
+    new-instance v7, Ljava/lang/StringBuilder;
+
+    .line 111
+    .line 112
+    invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 113
+    .line 114
+    .line 115
+    aget-object v3, v0, v3
+
+    .line 116
+    .line 117
+    const-string v8, "|PADDED"
+
+    .line 118
+    .line 119
+    invoke-static {v7, v3, v8}, LA0/b;->o(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 120
+    .line 121
+    .line 122
+    move-result-object v3
+
+    .line 123
+    aput-object v3, v0, v6
+
+    .line 124
+    .line 125
+    const-string v3, "END_HEADERS"
+
+    .line 126
+    .line 127
+    const/4 v6, 0x4
+
+    .line 128
+    aput-object v3, v0, v6
+
+    .line 129
+    .line 130
+    const-string v3, "PRIORITY"
+
+    .line 131
+    .line 132
+    aput-object v3, v0, v4
+
+    .line 133
+    .line 134
+    const-string v3, "END_HEADERS|PRIORITY"
+
+    .line 135
+    .line 136
+    const/16 v7, 0x24
+
+    .line 137
+    .line 138
+    aput-object v3, v0, v7
+
+    .line 139
+    .line 140
+    filled-new-array {v6, v4, v7}, [I
+
+    .line 141
+    .line 142
+    .line 143
+    move-result-object v0
+
+    .line 144
+    move v3, v2
+
+    .line 145
+    :goto_1
+    const/4 v4, 0x3
+
+    .line 146
+    if-ge v3, v4, :cond_1
+
+    .line 147
+    .line 148
+    aget v4, v0, v3
+
+    .line 149
+    .line 150
+    aget v6, v1, v2
+
+    .line 151
+    .line 152
+    sget-object v7, LPf/f;->c:[Ljava/lang/String;
+
+    .line 153
+    .line 154
+    or-int v9, v6, v4
+
+    .line 155
+    .line 156
+    new-instance v10, Ljava/lang/StringBuilder;
+
+    .line 157
+    .line 158
+    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 159
+    .line 160
+    .line 161
+    aget-object v11, v7, v6
+
+    .line 162
+    .line 163
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 164
+    .line 165
+    .line 166
+    const/16 v11, 0x7c
+
+    .line 167
+    .line 168
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 169
+    .line 170
+    .line 171
+    aget-object v12, v7, v4
+
+    .line 172
+    .line 173
+    invoke-virtual {v10, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 174
+    .line 175
+    .line 176
+    invoke-virtual {v10}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 177
+    .line 178
+    .line 179
+    move-result-object v10
+
+    .line 180
+    aput-object v10, v7, v9
+
+    .line 181
+    .line 182
+    or-int/2addr v9, v5
+
+    .line 183
+    new-instance v10, Ljava/lang/StringBuilder;
+
+    .line 184
+    .line 185
+    invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 186
+    .line 187
+    .line 188
+    aget-object v6, v7, v6
+
+    .line 189
+    .line 190
+    invoke-virtual {v10, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 191
+    .line 192
+    .line 193
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 194
+    .line 195
+    .line 196
+    aget-object v4, v7, v4
+
+    .line 197
+    .line 198
+    invoke-static {v10, v4, v8}, LA0/b;->o(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 199
+    .line 200
+    .line 201
+    move-result-object v4
+
+    .line 202
+    aput-object v4, v7, v9
+
+    .line 203
+    .line 204
+    add-int/lit8 v3, v3, 0x1
+
+    .line 205
+    .line 206
+    goto :goto_1
+
+    .line 207
     :cond_1
+    sget-object v0, LPf/f;->c:[Ljava/lang/String;
+
+    .line 208
+    .line 209
+    array-length v0, v0
+
+    .line 210
+    :goto_2
+    if-ge v2, v0, :cond_3
+
+    .line 211
+    .line 212
+    sget-object v1, LPf/f;->c:[Ljava/lang/String;
+
+    .line 213
+    .line 214
+    aget-object v3, v1, v2
+
+    .line 215
+    .line 216
+    if-nez v3, :cond_2
+
+    .line 217
+    .line 218
+    sget-object v3, LPf/f;->d:[Ljava/lang/String;
+
+    .line 219
+    .line 220
+    aget-object v3, v3, v2
+
+    .line 221
+    .line 222
+    aput-object v3, v1, v2
+
+    .line 223
+    .line 224
+    :cond_2
+    add-int/lit8 v2, v2, 0x1
+
+    .line 225
+    .line 226
+    goto :goto_2
+
+    .line 227
+    :cond_3
     return-void
 .end method
 
-.method public final isSupported()Z
-    .locals 1
+.method public static a(IIIIZ)Ljava/lang/String;
+    .locals 4
 
     .line 1
-    sget-boolean v0, LOf/c;->e:Z
+    sget-object v0, LPf/f;->b:[Ljava/lang/String;
 
     .line 2
     .line 3
-    sget-boolean v0, LOf/c;->e:Z
+    array-length v1, v0
 
     .line 4
+    if-ge p2, v1, :cond_0
+
     .line 5
-    return v0
+    .line 6
+    aget-object v0, v0, p2
+
+    .line 7
+    .line 8
+    goto :goto_0
+
+    .line 9
+    :cond_0
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    filled-new-array {v0}, [Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    const-string v1, "0x%02x"
+
+    .line 18
+    .line 19
+    invoke-static {v1, v0}, LJf/b;->h(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    :goto_0
+    if-nez p3, :cond_1
+
+    .line 24
+    .line 25
+    const-string p2, ""
+
+    .line 26
+    .line 27
+    goto :goto_2
+
+    .line 28
+    :cond_1
+    const/4 v1, 0x2
+
+    .line 29
+    sget-object v2, LPf/f;->d:[Ljava/lang/String;
+
+    .line 30
+    .line 31
+    if-eq p2, v1, :cond_7
+
+    .line 32
+    .line 33
+    const/4 v1, 0x3
+
+    .line 34
+    if-eq p2, v1, :cond_7
+
+    .line 35
+    .line 36
+    const/4 v1, 0x4
+
+    .line 37
+    if-eq p2, v1, :cond_5
+
+    .line 38
+    .line 39
+    const/4 v1, 0x6
+
+    .line 40
+    if-eq p2, v1, :cond_5
+
+    .line 41
+    .line 42
+    const/4 v1, 0x7
+
+    .line 43
+    if-eq p2, v1, :cond_7
+
+    .line 44
+    .line 45
+    const/16 v1, 0x8
+
+    .line 46
+    .line 47
+    if-eq p2, v1, :cond_7
+
+    .line 48
+    .line 49
+    sget-object v1, LPf/f;->c:[Ljava/lang/String;
+
+    .line 50
+    .line 51
+    array-length v3, v1
+
+    .line 52
+    if-ge p3, v3, :cond_2
+
+    .line 53
+    .line 54
+    aget-object v1, v1, p3
+
+    .line 55
+    .line 56
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 57
+    .line 58
+    .line 59
+    goto :goto_1
+
+    .line 60
+    :cond_2
+    aget-object v1, v2, p3
+
+    .line 61
+    .line 62
+    :goto_1
+    const/4 v2, 0x5
+
+    .line 63
+    if-ne p2, v2, :cond_3
+
+    .line 64
+    .line 65
+    and-int/lit8 v2, p3, 0x4
+
+    .line 66
+    .line 67
+    if-eqz v2, :cond_3
+
+    .line 68
+    .line 69
+    const-string p2, "HEADERS"
+
+    .line 70
+    .line 71
+    const-string p3, "PUSH_PROMISE"
+
+    .line 72
+    .line 73
+    invoke-static {v1, p2, p3}, LZe/u;->v0(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object p2
+
+    .line 77
+    goto :goto_2
+
+    .line 78
+    :cond_3
+    if-nez p2, :cond_4
+
+    .line 79
+    .line 80
+    and-int/lit8 p2, p3, 0x20
+
+    .line 81
+    .line 82
+    if-eqz p2, :cond_4
+
+    .line 83
+    .line 84
+    const-string p2, "PRIORITY"
+
+    .line 85
+    .line 86
+    const-string p3, "COMPRESSED"
+
+    .line 87
+    .line 88
+    invoke-static {v1, p2, p3}, LZe/u;->v0(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 89
+    .line 90
+    .line 91
+    move-result-object p2
+
+    .line 92
+    goto :goto_2
+
+    .line 93
+    :cond_4
+    move-object p2, v1
+
+    .line 94
+    goto :goto_2
+
+    .line 95
+    :cond_5
+    const/4 p2, 0x1
+
+    .line 96
+    if-ne p3, p2, :cond_6
+
+    .line 97
+    .line 98
+    const-string p2, "ACK"
+
+    .line 99
+    .line 100
+    goto :goto_2
+
+    .line 101
+    :cond_6
+    aget-object p2, v2, p3
+
+    .line 102
+    .line 103
+    goto :goto_2
+
+    .line 104
+    :cond_7
+    aget-object p2, v2, p3
+
+    .line 105
+    .line 106
+    :goto_2
+    if-eqz p4, :cond_8
+
+    .line 107
+    .line 108
+    const-string p3, "<<"
+
+    .line 109
+    .line 110
+    goto :goto_3
+
+    .line 111
+    :cond_8
+    const-string p3, ">>"
+
+    .line 112
+    .line 113
+    :goto_3
+    invoke-static {p0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 114
+    .line 115
+    .line 116
+    move-result-object p0
+
+    .line 117
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 118
+    .line 119
+    .line 120
+    move-result-object p1
+
+    .line 121
+    filled-new-array {p3, p0, p1, v0, p2}, [Ljava/lang/Object;
+
+    .line 122
+    .line 123
+    .line 124
+    move-result-object p0
+
+    .line 125
+    const-string p1, "%s 0x%08x %5d %-13s %s"
+
+    .line 126
+    .line 127
+    invoke-static {p1, p0}, LJf/b;->h(Ljava/lang/String;[Ljava/lang/Object;)Ljava/lang/String;
+
+    .line 128
+    .line 129
+    .line 130
+    move-result-object p0
+
+    .line 131
+    return-object p0
 .end method

@@ -3,23 +3,23 @@ package com.google.protobuf;
 import java.lang.reflect.Field;
 import sun.misc.Unsafe;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class J3 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Unsafe f24466a;
+    public final Unsafe f23698a;
 
     public J3(Unsafe unsafe) {
-        this.f24466a = unsafe;
+        this.f23698a = unsafe;
     }
 
     public final int a(Class cls) {
-        return this.f24466a.arrayBaseOffset(cls);
+        return this.f23698a.arrayBaseOffset(cls);
     }
 
     public final int b(Class cls) {
-        return this.f24466a.arrayIndexScale(cls);
+        return this.f23698a.arrayIndexScale(cls);
     }
 
     public abstract void c(long j, byte[] bArr, long j10);
@@ -35,19 +35,19 @@ public abstract class J3 {
     public abstract float h(long j, Object obj);
 
     public final int i(long j, Object obj) {
-        return this.f24466a.getInt(obj, j);
+        return this.f23698a.getInt(obj, j);
     }
 
     public final long j(long j, Object obj) {
-        return this.f24466a.getLong(obj, j);
+        return this.f23698a.getLong(obj, j);
     }
 
     public final Object k(long j, Object obj) {
-        return this.f24466a.getObject(obj, j);
+        return this.f23698a.getObject(obj, j);
     }
 
     public final long l(Field field) {
-        return this.f24466a.objectFieldOffset(field);
+        return this.f23698a.objectFieldOffset(field);
     }
 
     public abstract void m(Object obj, long j, boolean z);
@@ -58,20 +58,20 @@ public abstract class J3 {
 
     public abstract void p(Object obj, long j, float f10);
 
-    public final void q(Object obj, long j, int i10) {
-        this.f24466a.putInt(obj, j, i10);
+    public final void q(Object obj, long j, int i7) {
+        this.f23698a.putInt(obj, j, i7);
     }
 
     public final void r(Object obj, long j, long j10) {
-        this.f24466a.putLong(obj, j, j10);
+        this.f23698a.putLong(obj, j, j10);
     }
 
     public final void s(long j, Object obj, Object obj2) {
-        this.f24466a.putObject(obj, j, obj2);
+        this.f23698a.putObject(obj, j, obj2);
     }
 
     public boolean t() {
-        Unsafe unsafe = this.f24466a;
+        Unsafe unsafe = this.f23698a;
         if (unsafe == null) {
             return false;
         }

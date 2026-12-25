@@ -1,9 +1,11 @@
 package T3;
 
+import D.l0;
+import D5.h;
 import L3.q;
-import M3.InterfaceC0595c;
-import M3.l;
-import M3.u;
+import M3.InterfaceC0607b;
+import M3.k;
+import M3.s;
 import Q3.c;
 import Q3.f;
 import U3.j;
@@ -14,84 +16,84 @@ import android.content.Context;
 import android.content.Intent;
 import android.os.Build;
 import androidx.work.impl.foreground.SystemForegroundService;
-import ef.InterfaceC1863h0;
 import java.util.HashMap;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.Map;
+import p104gf.InterfaceC1946h0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class a implements f, InterfaceC0595c {
+public final class a implements f, InterfaceC0607b {
     public static final String j = q.f("SystemFgDispatcher");
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final u f12984a;
+    public final s f13484a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final W3.a f12985b;
+    public final W3.a f13485b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Object f12986c = new Object();
+    public final Object f13486c = new Object();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public j f12987d;
+    public j f13487d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final LinkedHashMap f12988e;
+    public final LinkedHashMap f13488e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final HashMap f12989f;
+    public final HashMap f13489f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final HashMap f12990g;
+    public final HashMap f13490g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final p182m8.b f12991h;
+    public final l0 f13491h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public SystemForegroundService f12992i;
+    public SystemForegroundService f13492i;
 
     public a(Context context) {
-        u uVarB = u.b(context);
-        this.f12984a = uVarB;
-        this.f12985b = uVarB.f9167d;
-        this.f12987d = null;
-        this.f12988e = new LinkedHashMap();
-        this.f12990g = new HashMap();
-        this.f12989f = new HashMap();
-        this.f12991h = new p182m8.b(uVarB.j);
-        uVarB.f9169f.a(this);
+        s sVarB = s.b(context);
+        this.f13484a = sVarB;
+        this.f13485b = sVarB.f9416d;
+        this.f13487d = null;
+        this.f13488e = new LinkedHashMap();
+        this.f13490g = new HashMap();
+        this.f13489f = new HashMap();
+        this.f13491h = new l0(sVarB.j);
+        sVarB.f9418f.a(this);
     }
 
     public static Intent b(Context context, j jVar, L3.j jVar2) {
         Intent intent = new Intent(context, (Class<?>) SystemForegroundService.class);
         intent.setAction("ACTION_START_FOREGROUND");
-        intent.putExtra("KEY_WORKSPEC_ID", jVar.f13263a);
-        intent.putExtra("KEY_GENERATION", jVar.f13264b);
-        intent.putExtra("KEY_NOTIFICATION_ID", jVar2.f8763a);
-        intent.putExtra("KEY_FOREGROUND_SERVICE_TYPE", jVar2.f8764b);
-        intent.putExtra("KEY_NOTIFICATION", jVar2.f8765c);
+        intent.putExtra("KEY_WORKSPEC_ID", jVar.f13752a);
+        intent.putExtra("KEY_GENERATION", jVar.f13753b);
+        intent.putExtra("KEY_NOTIFICATION_ID", jVar2.f9035a);
+        intent.putExtra("KEY_FOREGROUND_SERVICE_TYPE", jVar2.f9036b);
+        intent.putExtra("KEY_NOTIFICATION", jVar2.f9037c);
         return intent;
     }
 
-    @Override // M3.InterfaceC0595c
+    @Override // M3.InterfaceC0607b
     public final void a(j jVar, boolean z) {
         Map.Entry entry;
-        synchronized (this.f12986c) {
+        synchronized (this.f13486c) {
             try {
-                InterfaceC1863h0 interfaceC1863h0 = ((o) this.f12989f.remove(jVar)) != null ? (InterfaceC1863h0) this.f12990g.remove(jVar) : null;
-                if (interfaceC1863h0 != null) {
-                    interfaceC1863h0.d(null);
+                InterfaceC1946h0 interfaceC1946h0 = ((o) this.f13489f.remove(jVar)) != null ? (InterfaceC1946h0) this.f13490g.remove(jVar) : null;
+                if (interfaceC1946h0 != null) {
+                    interfaceC1946h0.d(null);
                 }
             } catch (Throwable th) {
                 throw th;
             }
         }
-        L3.j jVar2 = (L3.j) this.f12988e.remove(jVar);
-        if (jVar.equals(this.f12987d)) {
-            if (this.f12988e.size() > 0) {
-                Iterator it = this.f12988e.entrySet().iterator();
+        L3.j jVar2 = (L3.j) this.f13488e.remove(jVar);
+        if (jVar.equals(this.f13487d)) {
+            if (this.f13488e.size() > 0) {
+                Iterator it = this.f13488e.entrySet().iterator();
                 Object next = it.next();
                 while (true) {
                     entry = (Map.Entry) next;
@@ -101,41 +103,41 @@ public final class a implements f, InterfaceC0595c {
                         next = it.next();
                     }
                 }
-                this.f12987d = (j) entry.getKey();
-                if (this.f12992i != null) {
+                this.f13487d = (j) entry.getKey();
+                if (this.f13492i != null) {
                     L3.j jVar3 = (L3.j) entry.getValue();
-                    SystemForegroundService systemForegroundService = this.f12992i;
-                    int i10 = jVar3.f8763a;
-                    int i11 = jVar3.f8764b;
-                    Notification notification = jVar3.f8765c;
+                    SystemForegroundService systemForegroundService = this.f13492i;
+                    int i7 = jVar3.f9035a;
+                    int i10 = jVar3.f9036b;
+                    Notification notification = jVar3.f9037c;
                     systemForegroundService.getClass();
-                    int i12 = Build.VERSION.SDK_INT;
-                    if (i12 >= 31) {
-                        b.m(systemForegroundService, i10, notification, i11);
-                    } else if (i12 >= 29) {
-                        b.l(systemForegroundService, i10, notification, i11);
+                    int i11 = Build.VERSION.SDK_INT;
+                    if (i11 >= 31) {
+                        b.m(systemForegroundService, i7, notification, i10);
+                    } else if (i11 >= 29) {
+                        b.l(systemForegroundService, i7, notification, i10);
                     } else {
-                        systemForegroundService.startForeground(i10, notification);
+                        systemForegroundService.startForeground(i7, notification);
                     }
-                    this.f12992i.f20289d.cancel(jVar3.f8763a);
+                    this.f13492i.f20840d.cancel(jVar3.f9035a);
                 }
             } else {
-                this.f12987d = null;
+                this.f13487d = null;
             }
         }
-        SystemForegroundService systemForegroundService2 = this.f12992i;
+        SystemForegroundService systemForegroundService2 = this.f13492i;
         if (jVar2 == null || systemForegroundService2 == null) {
             return;
         }
-        q.d().a(j, "Removing Notification (id: " + jVar2.f8763a + ", workSpecId: " + jVar + ", notificationType: " + jVar2.f8764b);
-        systemForegroundService2.f20289d.cancel(jVar2.f8763a);
+        q.d().a(j, "Removing Notification (id: " + jVar2.f9035a + ", workSpecId: " + jVar + ", notificationType: " + jVar2.f9036b);
+        systemForegroundService2.f20840d.cancel(jVar2.f9035a);
     }
 
     public final void c(Intent intent) {
-        if (this.f12992i == null) {
+        if (this.f13492i == null) {
             throw new IllegalStateException("handleNotify was called on the destroyed dispatcher");
         }
-        int i10 = 0;
+        int i7 = 0;
         int intExtra = intent.getIntExtra("KEY_NOTIFICATION_ID", 0);
         int intExtra2 = intent.getIntExtra("KEY_FOREGROUND_SERVICE_TYPE", 0);
         String stringExtra = intent.getStringExtra("KEY_WORKSPEC_ID");
@@ -150,78 +152,78 @@ public final class a implements f, InterfaceC0595c {
             throw new IllegalArgumentException("Notification passed in the intent was null.");
         }
         L3.j jVar2 = new L3.j(intExtra, notification, intExtra2);
-        LinkedHashMap linkedHashMap = this.f12988e;
+        LinkedHashMap linkedHashMap = this.f13488e;
         linkedHashMap.put(jVar, jVar2);
-        L3.j jVar3 = (L3.j) linkedHashMap.get(this.f12987d);
+        L3.j jVar3 = (L3.j) linkedHashMap.get(this.f13487d);
         if (jVar3 == null) {
-            this.f12987d = jVar;
+            this.f13487d = jVar;
         } else {
-            this.f12992i.f20289d.notify(intExtra, notification);
+            this.f13492i.f20840d.notify(intExtra, notification);
             if (Build.VERSION.SDK_INT >= 29) {
                 Iterator it = linkedHashMap.entrySet().iterator();
                 while (it.hasNext()) {
-                    i10 |= ((L3.j) ((Map.Entry) it.next()).getValue()).f8764b;
+                    i7 |= ((L3.j) ((Map.Entry) it.next()).getValue()).f9036b;
                 }
-                jVar2 = new L3.j(jVar3.f8763a, jVar3.f8765c, i10);
+                jVar2 = new L3.j(jVar3.f9035a, jVar3.f9037c, i7);
             } else {
                 jVar2 = jVar3;
             }
         }
-        SystemForegroundService systemForegroundService = this.f12992i;
-        int i11 = jVar2.f8763a;
-        int i12 = jVar2.f8764b;
-        Notification notification2 = jVar2.f8765c;
+        SystemForegroundService systemForegroundService = this.f13492i;
+        int i10 = jVar2.f9035a;
+        int i11 = jVar2.f9036b;
+        Notification notification2 = jVar2.f9037c;
         systemForegroundService.getClass();
-        int i13 = Build.VERSION.SDK_INT;
-        if (i13 >= 31) {
-            b.m(systemForegroundService, i11, notification2, i12);
-        } else if (i13 >= 29) {
-            b.l(systemForegroundService, i11, notification2, i12);
+        int i12 = Build.VERSION.SDK_INT;
+        if (i12 >= 31) {
+            b.m(systemForegroundService, i10, notification2, i11);
+        } else if (i12 >= 29) {
+            b.l(systemForegroundService, i10, notification2, i11);
         } else {
-            systemForegroundService.startForeground(i11, notification2);
+            systemForegroundService.startForeground(i10, notification2);
         }
     }
 
     public final void d() {
-        this.f12992i = null;
-        synchronized (this.f12986c) {
+        this.f13492i = null;
+        synchronized (this.f13486c) {
             try {
-                Iterator it = this.f12990g.values().iterator();
+                Iterator it = this.f13490g.values().iterator();
                 while (it.hasNext()) {
-                    ((InterfaceC1863h0) it.next()).d(null);
+                    ((InterfaceC1946h0) it.next()).d(null);
                 }
             } catch (Throwable th) {
                 throw th;
             }
         }
-        this.f12984a.f9169f.f(this);
+        this.f13484a.f9418f.f(this);
     }
 
     @Override // Q3.f
     public final void e(o oVar, c cVar) {
         if (cVar instanceof Q3.b) {
-            String str = oVar.f13278a;
+            String str = oVar.f13766a;
             q.d().a(j, "Constraints unmet for WorkSpec " + str);
-            j jVarM = p179m5.c.m(oVar);
-            int i10 = ((Q3.b) cVar).f11567a;
-            u uVar = this.f12984a;
-            uVar.f9167d.a(new i(uVar.f9169f, new l(jVarM), true, i10));
+            j jVarC = h.C(oVar);
+            int i7 = ((Q3.b) cVar).f11584a;
+            s sVar = this.f13484a;
+            sVar.f9416d.a(new i(sVar.f9418f, new k(jVarC), true, i7));
         }
     }
 
-    public final void f(int i10) {
-        q.d().e(j, "Foreground service timed out, FGS type: " + i10);
-        for (Map.Entry entry : this.f12988e.entrySet()) {
-            if (((L3.j) entry.getValue()).f8764b == i10) {
+    public final void f(int i7) {
+        q.d().e(j, "Foreground service timed out, FGS type: " + i7);
+        for (Map.Entry entry : this.f13488e.entrySet()) {
+            if (((L3.j) entry.getValue()).f9036b == i7) {
                 j jVar = (j) entry.getKey();
-                u uVar = this.f12984a;
-                uVar.f9167d.a(new i(uVar.f9169f, new l(jVar), true, -128));
+                s sVar = this.f13484a;
+                sVar.f9416d.a(new i(sVar.f9418f, new k(jVar), true, -128));
             }
         }
-        SystemForegroundService systemForegroundService = this.f12992i;
+        SystemForegroundService systemForegroundService = this.f13492i;
         if (systemForegroundService != null) {
-            systemForegroundService.f20287b = true;
-            q.d().a(SystemForegroundService.f20286e, "Shutting down.");
+            systemForegroundService.f20838b = true;
+            q.d().a(SystemForegroundService.f20837e, "Shutting down.");
             systemForegroundService.stopForeground(true);
             systemForegroundService.stopSelf();
         }

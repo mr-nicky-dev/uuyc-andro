@@ -583,7 +583,7 @@
     .line 2
     const-string v1, "SecurityMessage"
 
-    invoke-static {p0, v0, v1}, Lc0/c0;->u(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p0, v0, v1}, LZ/a;->y(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     return-object v6
 .end method

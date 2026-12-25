@@ -1,32 +1,32 @@
 package X1;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import com.xiaomi.mipush.sdk.Constants;
 import java.util.Arrays;
 import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class c implements Cloneable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final char[] f15226a;
+    public final char[] f15485a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public long f15227b = -1;
+    public long f15486b = -1;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public long f15228c = Long.MAX_VALUE;
+    public long f15487c = Long.MAX_VALUE;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public b f15229d;
+    public b f15488d;
 
     public c(char[] cArr) {
-        this.f15226a = cArr;
+        this.f15485a = cArr;
     }
 
     @Override // 
-    /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
+    /* JADX INFO: renamed from: a */
     public c clone() {
         try {
             return (c) super.clone();
@@ -36,18 +36,18 @@ public abstract class c implements Cloneable {
     }
 
     public final String b() {
-        String str = new String(this.f15226a);
+        String str = new String(this.f15485a);
         if (str.length() < 1) {
             return "";
         }
-        long j = this.f15228c;
+        long j = this.f15487c;
         if (j != Long.MAX_VALUE) {
-            long j10 = this.f15227b;
+            long j10 = this.f15486b;
             if (j >= j10) {
                 return str.substring((int) j10, ((int) j) + 1);
             }
         }
-        long j11 = this.f15227b;
+        long j11 = this.f15486b;
         return str.substring((int) j11, ((int) j11) + 1);
     }
 
@@ -59,8 +59,8 @@ public abstract class c implements Cloneable {
             return false;
         }
         c cVar = (c) obj;
-        if (this.f15227b == cVar.f15227b && this.f15228c == cVar.f15228c && Arrays.equals(this.f15226a, cVar.f15226a)) {
-            return Objects.equals(this.f15229d, cVar.f15229d);
+        if (this.f15486b == cVar.f15486b && this.f15487c == cVar.f15487c && Arrays.equals(this.f15485a, cVar.f15485a)) {
+            return Objects.equals(this.f15488d, cVar.f15488d);
         }
         return false;
     }
@@ -80,42 +80,42 @@ public abstract class c implements Cloneable {
     }
 
     public int hashCode() {
-        int iHashCode = Arrays.hashCode(this.f15226a) * 31;
-        long j = this.f15227b;
-        int i10 = (iHashCode + ((int) (j ^ (j >>> 32)))) * 31;
-        long j10 = this.f15228c;
-        int i11 = (i10 + ((int) (j10 ^ (j10 >>> 32)))) * 31;
-        b bVar = this.f15229d;
-        return (i11 + (bVar != null ? bVar.hashCode() : 0)) * 31;
+        int iHashCode = Arrays.hashCode(this.f15485a) * 31;
+        long j = this.f15486b;
+        int i7 = (iHashCode + ((int) (j ^ (j >>> 32)))) * 31;
+        long j10 = this.f15487c;
+        int i10 = (i7 + ((int) (j10 ^ (j10 >>> 32)))) * 31;
+        b bVar = this.f15488d;
+        return (i10 + (bVar != null ? bVar.hashCode() : 0)) * 31;
     }
 
-    public final String l() {
+    public final String k() {
         String string = getClass().toString();
         return string.substring(string.lastIndexOf(46) + 1);
     }
 
-    public final void m(long j) {
-        if (this.f15228c != Long.MAX_VALUE) {
+    public final void l(long j) {
+        if (this.f15487c != Long.MAX_VALUE) {
             return;
         }
-        this.f15228c = j;
-        b bVar = this.f15229d;
+        this.f15487c = j;
+        b bVar = this.f15488d;
         if (bVar != null) {
-            bVar.n(this);
+            bVar.m(this);
         }
     }
 
     public String toString() {
-        long j = this.f15227b;
-        long j10 = this.f15228c;
+        long j = this.f15486b;
+        long j10 = this.f15487c;
         if (j > j10 || j10 == Long.MAX_VALUE) {
             StringBuilder sb2 = new StringBuilder();
             sb2.append(getClass());
             sb2.append(" (INVALID, ");
-            sb2.append(this.f15227b);
+            sb2.append(this.f15486b);
             sb2.append(Constants.ACCEPT_TIME_SEPARATOR_SERVER);
-            return AbstractC0978a.k(this.f15228c, ")", sb2);
+            return AbstractC0945a.k(this.f15487c, ")", sb2);
         }
-        return l() + " (" + this.f15227b + " : " + this.f15228c + ") <<" + new String(this.f15226a).substring((int) this.f15227b, ((int) this.f15228c) + 1) + ">>";
+        return k() + " (" + this.f15486b + " : " + this.f15487c + ") <<" + new String(this.f15485a).substring((int) this.f15486b, ((int) this.f15487c) + 1) + ">>";
     }
 }

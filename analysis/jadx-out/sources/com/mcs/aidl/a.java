@@ -8,11 +8,11 @@ import android.os.Parcel;
 public final class a implements c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public IBinder f26475a;
+    public IBinder f25704a;
 
     @Override // android.os.IInterface
     public final IBinder asBinder() {
-        return this.f26475a;
+        return this.f25704a;
     }
 
     public final void c(Bundle bundle) {
@@ -22,8 +22,8 @@ public final class a implements c {
             parcelObtain.writeInterfaceToken("com.mcs.aidl.IMcsSdkService");
             parcelObtain.writeInt(1);
             bundle.writeToParcel(parcelObtain, 0);
-            if (!this.f26475a.transact(1, parcelObtain, parcelObtain2, 0)) {
-                int i10 = b.f26476a;
+            if (!this.f25704a.transact(1, parcelObtain, parcelObtain2, 0)) {
+                int i7 = b.f25705a;
             }
             parcelObtain2.readException();
         } finally {

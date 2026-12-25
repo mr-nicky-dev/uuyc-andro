@@ -1,22 +1,22 @@
 package L8;
 
-import Af.C0087f;
-import Af.InterfaceC0106z;
-import Af.L;
-import Af.V;
-import Af.i0;
+import Cf.C0263f;
+import Cf.InterfaceC0282z;
+import Cf.L;
+import Cf.V;
+import Cf.i0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class E implements InterfaceC0106z {
+public final /* synthetic */ class E implements InterfaceC0282z {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final E f8843a;
-    private static final p358yf.g descriptor;
+    public static final E f9117a;
+    private static final Af.g descriptor;
 
     static {
         E e5 = new E();
-        f8843a = e5;
+        f9117a = e5;
         V v5 = new V("com.remote.app.api.ShouldPopReviewReportDialog.Resp", e5, 3);
         v5.l("next_query_time", false);
         v5.l("should_pop_windows", false);
@@ -24,59 +24,59 @@ public final /* synthetic */ class E implements InterfaceC0106z {
         descriptor = v5;
     }
 
-    @Override // Af.InterfaceC0106z
-    public final p330wf.b[] childSerializers() {
-        return new p330wf.b[]{L.f1579a, C0087f.f1624a, i0.f1636a};
+    @Override // Cf.InterfaceC0282z
+    public final p361yf.b[] childSerializers() {
+        return new p361yf.b[]{L.f3858a, C0263f.f3903a, i0.f3915a};
     }
 
-    @Override // p330wf.a
-    public final Object deserialize(p371zf.c cVar) {
-        p358yf.g gVar = descriptor;
-        p371zf.a aVarB = cVar.b(gVar);
+    @Override // p361yf.a
+    public final Object deserialize(Bf.c cVar) {
+        Af.g gVar = descriptor;
+        Bf.a aVarB = cVar.b(gVar);
         boolean zQ = false;
-        int i10 = 0;
-        long jL = 0;
-        String strU = null;
+        int i7 = 0;
+        long jT = 0;
+        String strK = null;
         boolean z = true;
         while (z) {
-            int iK = aVarB.k(gVar);
-            if (iK == -1) {
+            int iU = aVarB.u(gVar);
+            if (iU == -1) {
                 z = false;
-            } else if (iK == 0) {
-                jL = aVarB.l(gVar, 0);
-                i10 |= 1;
-            } else if (iK == 1) {
+            } else if (iU == 0) {
+                jT = aVarB.t(gVar, 0);
+                i7 |= 1;
+            } else if (iU == 1) {
                 zQ = aVarB.q(gVar, 1);
-                i10 |= 2;
+                i7 |= 2;
             } else {
-                if (iK != 2) {
-                    throw new Cf.q(iK);
+                if (iU != 2) {
+                    throw new Ef.q(iU);
                 }
-                strU = aVarB.u(gVar, 2);
-                i10 |= 4;
+                strK = aVarB.k(gVar, 2);
+                i7 |= 4;
             }
         }
         aVarB.c(gVar);
-        return new G(jL, strU, zQ, i10);
+        return new G(jT, strK, zQ, i7);
     }
 
-    @Override // p330wf.a
-    public final p358yf.g getDescriptor() {
+    @Override // p361yf.a
+    public final Af.g getDescriptor() {
         return descriptor;
     }
 
-    @Override // p330wf.b
-    public final void serialize(p371zf.d dVar, Object obj) {
+    @Override // p361yf.b
+    public final void serialize(Bf.d dVar, Object obj) {
         G g10 = (G) obj;
-        Oe.k.e(g10, "value");
-        p358yf.g gVar = descriptor;
-        p371zf.b bVarB = dVar.b(gVar);
-        long j = g10.f8844a;
-        String str = g10.f8846c;
-        bVarB.f(gVar, 0, j);
-        bVarB.q(gVar, 1, g10.f8845b);
-        if (bVarB.g(gVar) || !Oe.k.a(str, "")) {
-            bVarB.m(gVar, 2, str);
+        Qe.k.e(g10, "value");
+        Af.g gVar = descriptor;
+        Bf.b bVarB = dVar.b(gVar);
+        long j = g10.f9118a;
+        String str = g10.f9120c;
+        bVarB.s(gVar, 0, j);
+        bVarB.w(gVar, 1, g10.f9119b);
+        if (bVarB.p(gVar) || !Qe.k.a(str, "")) {
+            bVarB.k(gVar, 2, str);
         }
         bVarB.c(gVar);
     }

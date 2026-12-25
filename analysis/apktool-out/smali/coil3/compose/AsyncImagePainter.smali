@@ -1,13 +1,13 @@
 .class public final Lcoil3/compose/AsyncImagePainter;
 .super Ld1/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LF0/v0;
 
 
 # static fields
-.field public static final v:Lc0/f0;
+.field public static final v:Lda/h;
 
 
 # instance fields
@@ -19,15 +19,15 @@
 
 .field public i:Z
 
-.field public j:Lef/h0;
+.field public j:Lgf/h0;
 
 .field public k:J
 
-.field public l:Lef/B;
+.field public l:Lgf/B;
 
-.field public m:LNe/d;
+.field public m:LPe/d;
 
-.field public n:LNe/d;
+.field public n:LPe/d;
 
 .field public o:Lo1/k;
 
@@ -37,11 +37,11 @@
 
 .field public r:Le4/b;
 
-.field public final s:Lhf/Z;
+.field public final s:Lkf/Z;
 
-.field public final t:Lhf/Z;
+.field public final t:Lkf/Z;
 
-.field public final u:Lhf/I;
+.field public final u:Lkf/I;
 
 
 # direct methods
@@ -49,19 +49,19 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lc0/f0;
+    new-instance v0, Lda/h;
 
     .line 2
     .line 3
     const/4 v1, 0x7
 
     .line 4
-    invoke-direct {v0, v1}, Lc0/f0;-><init>(I)V
+    invoke-direct {v0, v1}, Lda/h;-><init>(I)V
 
     .line 5
     .line 6
     .line 7
-    sput-object v0, Lcoil3/compose/AsyncImagePainter;->v:Lc0/f0;
+    sput-object v0, Lcoil3/compose/AsyncImagePainter;->v:Lda/h;
 
     .line 8
     .line 9
@@ -111,11 +111,11 @@
 
     .line 21
     .line 22
-    sget-object v0, Lcoil3/compose/AsyncImagePainter;->v:Lc0/f0;
+    sget-object v0, Lcoil3/compose/AsyncImagePainter;->v:Lda/h;
 
     .line 23
     .line 24
-    iput-object v0, p0, Lcoil3/compose/AsyncImagePainter;->m:LNe/d;
+    iput-object v0, p0, Lcoil3/compose/AsyncImagePainter;->m:LPe/d;
 
     .line 25
     .line 26
@@ -138,7 +138,7 @@
 
     .line 34
     .line 35
-    invoke-static {p1}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
+    invoke-static {p1}, Lkf/N;->c(Ljava/lang/Object;)Lkf/Z;
 
     .line 36
     .line 37
@@ -146,7 +146,7 @@
     move-result-object p1
 
     .line 39
-    iput-object p1, p0, Lcoil3/compose/AsyncImagePainter;->s:Lhf/Z;
+    iput-object p1, p0, Lcoil3/compose/AsyncImagePainter;->s:Lkf/Z;
 
     .line 40
     .line 41
@@ -154,7 +154,7 @@
 
     .line 42
     .line 43
-    invoke-static {p1}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
+    invoke-static {p1}, Lkf/N;->c(Ljava/lang/Object;)Lkf/Z;
 
     .line 44
     .line 45
@@ -162,20 +162,20 @@
     move-result-object p1
 
     .line 47
-    iput-object p1, p0, Lcoil3/compose/AsyncImagePainter;->t:Lhf/Z;
+    iput-object p1, p0, Lcoil3/compose/AsyncImagePainter;->t:Lkf/Z;
 
     .line 48
     .line 49
-    new-instance v0, Lhf/I;
+    new-instance v0, Lkf/I;
 
     .line 50
     .line 51
-    invoke-direct {v0, p1}, Lhf/I;-><init>(Lhf/G;)V
+    invoke-direct {v0, p1}, Lkf/I;-><init>(Lkf/G;)V
 
     .line 52
     .line 53
     .line 54
-    iput-object v0, p0, Lcoil3/compose/AsyncImagePainter;->u:Lhf/I;
+    iput-object v0, p0, Lcoil3/compose/AsyncImagePainter;->u:Lkf/I;
 
     .line 55
     .line 56
@@ -252,7 +252,7 @@
 
     .line 33
     .line 34
-    invoke-static {p0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 35
     .line 36
@@ -268,7 +268,7 @@
 
     .line 41
     .line 42
-    invoke-static {p0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 43
     .line 44
@@ -324,19 +324,19 @@
 
     .line 65
     .line 66
-    sget-object p0, LCe/j;->a:LCe/j;
+    sget-object p0, LEe/k;->a:LEe/k;
 
     .line 67
     .line 68
-    iput-object p0, v0, Lt4/e;->h:LCe/i;
+    iput-object p0, v0, Lt4/e;->h:LEe/j;
 
     .line 69
     .line 70
-    iput-object p0, v0, Lt4/e;->i:LCe/i;
+    iput-object p0, v0, Lt4/e;->i:LEe/j;
 
     .line 71
     .line 72
-    iput-object p0, v0, Lt4/e;->j:LCe/i;
+    iput-object p0, v0, Lt4/e;->j:LEe/j;
 
     .line 73
     .line 74
@@ -356,11 +356,11 @@
     .locals 10
 
     .line 1
-    iget-object v0, p0, Lcoil3/compose/AsyncImagePainter;->t:Lhf/Z;
+    iget-object v0, p0, Lcoil3/compose/AsyncImagePainter;->t:Lkf/Z;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lhf/Z;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, Lkf/Z;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -372,11 +372,11 @@
 
     .line 8
     .line 9
-    iget-object v2, p0, Lcoil3/compose/AsyncImagePainter;->m:LNe/d;
+    iget-object v2, p0, Lcoil3/compose/AsyncImagePainter;->m:LPe/d;
 
     .line 10
     .line 11
-    invoke-interface {v2, p1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v2, p1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -388,7 +388,7 @@
 
     .line 16
     .line 17
-    invoke-virtual {v0, p1}, Lhf/Z;->l(Ljava/lang/Object;)V
+    invoke-virtual {v0, p1}, Lkf/Z;->l(Ljava/lang/Object;)V
 
     .line 18
     .line 19
@@ -415,7 +415,7 @@
 
     .line 29
     .line 30
-    iget-object v0, v0, Lcoil3/compose/AsyncImagePainter$State$Success;->a:Lt4/r;
+    iget-object v0, v0, Lcoil3/compose/AsyncImagePainter$State$Success;->a:Lt4/q;
 
     .line 31
     .line 32
@@ -443,7 +443,7 @@
     .line 41
     .line 42
     :goto_0
-    invoke-interface {v0}, Lt4/l;->n()Lt4/h;
+    invoke-interface {v0}, Lt4/k;->n()Lt4/h;
 
     .line 43
     .line 44
@@ -451,7 +451,7 @@
     move-result-object v2
 
     .line 46
-    sget-object v3, Lt4/k;->a:Ld4/i;
+    sget-object v3, Lt4/j;->a:Ld4/i;
 
     .line 47
     .line 48
@@ -471,7 +471,7 @@
 
     .line 55
     .line 56
-    invoke-interface {v2, v3, v0}, Lx4/f;->a(Lx4/h;Lt4/l;)Lx4/g;
+    invoke-interface {v2, v3, v0}, Lx4/f;->a(Lx4/h;Lt4/k;)Lx4/g;
 
     .line 57
     .line 58
@@ -519,7 +519,7 @@
     move-result-object v4
 
     .line 78
-    sget v6, LYe/b;->d:I
+    sget v6, Laf/b;->d:I
 
     .line 79
     .line 80
@@ -531,11 +531,11 @@
 
     .line 83
     .line 84
-    sget-object v6, LYe/d;->d:LYe/d;
+    sget-object v6, Laf/d;->d:Laf/d;
 
     .line 85
     .line 86
-    invoke-static {v2, v6}, LYe/g;->p(ILYe/d;)J
+    invoke-static {v2, v6}, Laf/g;->p(ILaf/d;)J
 
     .line 87
     .line 88
@@ -543,7 +543,7 @@
     move-result-wide v6
 
     .line 90
-    instance-of v2, v0, Lt4/r;
+    instance-of v2, v0, Lt4/q;
 
     .line 91
     .line 92
@@ -551,11 +551,11 @@
 
     .line 93
     .line 94
-    check-cast v0, Lt4/r;
+    check-cast v0, Lt4/q;
 
     .line 95
     .line 96
-    iget-boolean v0, v0, Lt4/r;->g:Z
+    iget-boolean v0, v0, Lt4/q;->g:Z
 
     .line 97
     .line 98
@@ -725,7 +725,7 @@
     .line 169
     .line 170
     :cond_9
-    iget-object p0, p0, Lcoil3/compose/AsyncImagePainter;->n:LNe/d;
+    iget-object p0, p0, Lcoil3/compose/AsyncImagePainter;->n:LPe/d;
 
     .line 171
     .line 172
@@ -733,7 +733,7 @@
 
     .line 173
     .line 174
-    invoke-interface {p0, p1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p0, p1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 175
     .line 176
@@ -748,7 +748,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcoil3/compose/AsyncImagePainter;->j:Lef/h0;
+    iget-object v0, p0, Lcoil3/compose/AsyncImagePainter;->j:Lgf/h0;
 
     .line 2
     .line 3
@@ -759,13 +759,13 @@
 
     .line 5
     .line 6
-    invoke-interface {v0, v1}, Lef/h0;->d(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {v0, v1}, Lgf/h0;->d(Ljava/util/concurrent/CancellationException;)V
 
     .line 7
     .line 8
     .line 9
     :cond_0
-    iput-object v1, p0, Lcoil3/compose/AsyncImagePainter;->j:Lef/h0;
+    iput-object v1, p0, Lcoil3/compose/AsyncImagePainter;->j:Lgf/h0;
 
     .line 10
     .line 11
@@ -829,7 +829,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcoil3/compose/AsyncImagePainter;->j:Lef/h0;
+    iget-object v0, p0, Lcoil3/compose/AsyncImagePainter;->j:Lgf/h0;
 
     .line 2
     .line 3
@@ -840,13 +840,13 @@
 
     .line 5
     .line 6
-    invoke-interface {v0, v1}, Lef/h0;->d(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {v0, v1}, Lgf/h0;->d(Ljava/util/concurrent/CancellationException;)V
 
     .line 7
     .line 8
     .line 9
     :cond_0
-    iput-object v1, p0, Lcoil3/compose/AsyncImagePainter;->j:Lef/h0;
+    iput-object v1, p0, Lcoil3/compose/AsyncImagePainter;->j:Lgf/h0;
 
     .line 10
     .line 11
@@ -1194,7 +1194,7 @@
 
     .line 6
     :cond_0
-    iget-object v1, p0, Lcoil3/compose/AsyncImagePainter;->l:Lef/B;
+    iget-object v1, p0, Lcoil3/compose/AsyncImagePainter;->l:Lgf/B;
 
     .line 7
     .line 8
@@ -1205,20 +1205,20 @@
 
     .line 10
     .line 11
-    new-instance v3, LQa/D0;
+    new-instance v3, LQb/b;
 
     .line 12
     .line 13
-    const/16 v4, 0x13
+    const/16 v4, 0x17
 
     .line 14
     .line 15
-    invoke-direct {v3, p0, v0, v2, v4}, LQa/D0;-><init>(Ljava/lang/Object;Ljava/lang/Object;LCe/d;I)V
+    invoke-direct {v3, p0, v0, v2, v4}, LQb/b;-><init>(Ljava/lang/Object;Ljava/lang/Object;LEe/e;I)V
 
     .line 16
     .line 17
     .line 18
-    invoke-interface {v1}, Lef/B;->getCoroutineContext()LCe/i;
+    invoke-interface {v1}, Lgf/B;->getCoroutineContext()LEe/j;
 
     .line 19
     .line 20
@@ -1230,11 +1230,11 @@
 
     .line 23
     .line 24
-    sget-object v4, Lef/x;->b:Lef/w;
+    sget-object v4, Lgf/x;->b:Lgf/w;
 
     .line 25
     .line 26
-    invoke-interface {v0, v4}, LCe/i;->e0(LCe/h;)LCe/g;
+    invoke-interface {v0, v4}, LEe/j;->i0(LEe/i;)LEe/h;
 
     .line 27
     .line 28
@@ -1242,7 +1242,7 @@
     move-result-object v0
 
     .line 30
-    check-cast v0, Lef/x;
+    check-cast v0, Lgf/x;
 
     .line 31
     .line 32
@@ -1250,7 +1250,7 @@
 
     .line 33
     .line 34
-    sget-object v4, Lef/O;->b:Lef/I0;
+    sget-object v4, Lgf/O;->b:Lgf/I0;
 
     .line 35
     .line 36
@@ -1274,7 +1274,7 @@
 
     .line 44
     .line 45
-    invoke-interface {v1}, Lef/B;->getCoroutineContext()LCe/i;
+    invoke-interface {v1}, Lgf/B;->getCoroutineContext()LEe/j;
 
     .line 46
     .line 47
@@ -1282,12 +1282,12 @@
     move-result-object v1
 
     .line 49
-    invoke-direct {v4, v1}, Lf4/d;-><init>(LCe/i;)V
+    invoke-direct {v4, v1}, Lf4/d;-><init>(LEe/j;)V
 
     .line 50
     .line 51
     .line 52
-    invoke-static {v4}, Lef/D;->c(LCe/i;)Lkf/d;
+    invoke-static {v4}, Lgf/D;->c(LEe/j;)Lmf/d;
 
     .line 53
     .line 54
@@ -1299,16 +1299,16 @@
 
     .line 57
     .line 58
-    invoke-direct {v4, v0}, Lf4/e;-><init>(Lef/x;)V
+    invoke-direct {v4, v0}, Lf4/e;-><init>(Lgf/x;)V
 
     .line 59
     .line 60
     .line 61
-    sget-object v0, Lef/C;->d:Lef/C;
+    sget-object v0, Lgf/C;->d:Lgf/C;
 
     .line 62
     .line 63
-    invoke-static {v1, v4, v0, v3}, Lef/D;->E(Lef/B;LCe/i;Lef/C;LNe/f;)Lef/z0;
+    invoke-static {v1, v4, v0, v3}, Lgf/D;->E(Lgf/B;LEe/j;Lgf/C;LPe/f;)Lgf/z0;
 
     .line 64
     .line 65
@@ -1321,15 +1321,15 @@
     .line 68
     :cond_2
     :goto_0
-    sget-object v0, Lef/O;->b:Lef/I0;
+    sget-object v0, Lgf/O;->b:Lgf/I0;
 
     .line 69
     .line 70
-    sget-object v4, Lef/C;->d:Lef/C;
+    sget-object v4, Lgf/C;->d:Lgf/C;
 
     .line 71
     .line 72
-    invoke-static {v1, v0, v4, v3}, Lef/D;->E(Lef/B;LCe/i;Lef/C;LNe/f;)Lef/z0;
+    invoke-static {v1, v0, v4, v3}, Lgf/D;->E(Lgf/B;LEe/j;Lgf/C;LPe/f;)Lgf/z0;
 
     .line 73
     .line 74
@@ -1338,7 +1338,7 @@
 
     .line 76
     :goto_1
-    iget-object v1, p0, Lcoil3/compose/AsyncImagePainter;->j:Lef/h0;
+    iget-object v1, p0, Lcoil3/compose/AsyncImagePainter;->j:Lgf/h0;
 
     .line 77
     .line 78
@@ -1346,13 +1346,13 @@
 
     .line 79
     .line 80
-    invoke-interface {v1, v2}, Lef/h0;->d(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {v1, v2}, Lgf/h0;->d(Ljava/util/concurrent/CancellationException;)V
 
     .line 81
     .line 82
     .line 83
     :cond_3
-    iput-object v0, p0, Lcoil3/compose/AsyncImagePainter;->j:Lef/h0;
+    iput-object v0, p0, Lcoil3/compose/AsyncImagePainter;->j:Lgf/h0;
 
     .line 84
     .line 85
@@ -1364,7 +1364,7 @@
 
     .line 87
     .line 88
-    invoke-static {v0}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v0}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 89
     .line 90
@@ -1380,7 +1380,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 4
     .line 5
@@ -1403,7 +1403,7 @@
 
     .line 13
     .line 14
-    iget-object v1, p0, Lcoil3/compose/AsyncImagePainter;->j:Lef/h0;
+    iget-object v1, p0, Lcoil3/compose/AsyncImagePainter;->j:Lgf/h0;
 
     .line 15
     .line 16
@@ -1411,13 +1411,13 @@
 
     .line 17
     .line 18
-    invoke-interface {v1, v0}, Lef/h0;->d(Ljava/util/concurrent/CancellationException;)V
+    invoke-interface {v1, v0}, Lgf/h0;->d(Ljava/util/concurrent/CancellationException;)V
 
     .line 19
     .line 20
     .line 21
     :cond_0
-    iput-object v0, p0, Lcoil3/compose/AsyncImagePainter;->j:Lef/h0;
+    iput-object v0, p0, Lcoil3/compose/AsyncImagePainter;->j:Lgf/h0;
 
     .line 22
     .line 23
@@ -1444,7 +1444,7 @@
 
     .line 32
     .line 33
-    iget-object v1, p0, Lcoil3/compose/AsyncImagePainter;->s:Lhf/Z;
+    iget-object v1, p0, Lcoil3/compose/AsyncImagePainter;->s:Lkf/Z;
 
     .line 34
     .line 35
@@ -1453,7 +1453,7 @@
     .line 36
     .line 37
     .line 38
-    invoke-virtual {v1, v0, p1}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {v1, v0, p1}, Lkf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 39
     .line 40

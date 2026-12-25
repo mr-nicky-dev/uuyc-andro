@@ -1,9 +1,9 @@
 .class public final LD/A;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LB/j0;
+.implements LB/i0;
 
 
 # instance fields
@@ -40,7 +40,7 @@
     return-wide v0
 .end method
 
-.method public final b(LD/z;)LB/i0;
+.method public final b(LD/z;)LB/h0;
     .locals 1
 
     .line 1
@@ -55,7 +55,7 @@
 
     .line 5
     .line 6
-    sget-object p1, LB/i0;->d:LB/i0;
+    sget-object p1, LB/h0;->d:LB/h0;
 
     .line 7
     .line 8
@@ -63,7 +63,7 @@
 
     .line 9
     :cond_0
-    sget-object p1, LB/i0;->e:LB/i0;
+    sget-object p1, LB/h0;->e:LB/h0;
 
     .line 10
     .line 11

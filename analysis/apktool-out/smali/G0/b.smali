@@ -1,6 +1,6 @@
 .class public final LG0/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -180,7 +180,7 @@
 
     .line 7
     .line 8
-    iget-object v2, v2, LG0/a;->c:LG0/L;
+    iget-object v2, v2, LG0/a;->b:LG0/L;
 
     .line 9
     .line 10
@@ -188,24 +188,24 @@
 
     .line 11
     .line 12
-    invoke-virtual {v2, v3}, LG0/L;->B(LG0/J;)V
+    invoke-virtual {v2, v3}, LG0/L;->a0(LG0/J;)V
 
     .line 13
     .line 14
     .line 15
-    iget-object v3, v2, LG0/L;->e:[I
+    iget-object v3, v2, LG0/L;->d:[I
 
     .line 16
     .line 17
-    iget v4, v2, LG0/L;->f:I
+    iget v4, v2, LG0/L;->e:I
 
     .line 18
     .line 19
-    iget-object v5, v2, LG0/L;->c:[LG0/J;
+    iget-object v5, v2, LG0/L;->b:[LG0/J;
 
     .line 20
     .line 21
-    iget v2, v2, LG0/L;->d:I
+    iget v2, v2, LG0/L;->c:I
 
     .line 22
     .line 23
@@ -306,7 +306,7 @@
 
     .line 68
     :cond_2
-    iget-object v2, v2, LG0/a;->c:LG0/L;
+    iget-object v2, v2, LG0/a;->b:LG0/L;
 
     .line 69
     .line 70
@@ -314,12 +314,12 @@
 
     .line 71
     .line 72
-    invoke-virtual {v2, v3}, LG0/L;->B(LG0/J;)V
+    invoke-virtual {v2, v3}, LG0/L;->a0(LG0/J;)V
 
     .line 73
     .line 74
     .line 75
-    invoke-static {v2, v1, v4}, LE/e;->J(LG0/L;ILjava/lang/Object;)V
+    invoke-static {v2, v1, v4}, Landroid/support/v4/media/session/f;->A0(LG0/L;ILjava/lang/Object;)V
 
     .line 76
     .line 77
@@ -366,7 +366,7 @@
 
     .line 14
     .line 15
-    iget-object v3, v3, LG0/a;->c:LG0/L;
+    iget-object v3, v3, LG0/a;->b:LG0/L;
 
     .line 16
     .line 17
@@ -374,20 +374,20 @@
 
     .line 18
     .line 19
-    invoke-virtual {v3, v4}, LG0/L;->B(LG0/J;)V
+    invoke-virtual {v3, v4}, LG0/L;->a0(LG0/J;)V
 
     .line 20
     .line 21
     .line 22
-    iget v4, v3, LG0/L;->f:I
+    iget v4, v3, LG0/L;->e:I
 
     .line 23
     .line 24
-    iget-object v5, v3, LG0/L;->c:[LG0/J;
+    iget-object v5, v3, LG0/L;->b:[LG0/J;
 
     .line 25
     .line 26
-    iget v6, v3, LG0/L;->d:I
+    iget v6, v3, LG0/L;->c:I
 
     .line 27
     .line 28
@@ -406,7 +406,7 @@
     sub-int/2addr v4, v5
 
     .line 35
-    iget-object v3, v3, LG0/L;->e:[I
+    iget-object v3, v3, LG0/L;->d:[I
 
     .line 36
     .line 37
@@ -447,7 +447,7 @@
 
     .line 54
     .line 55
-    iget-object v4, v4, LG0/a;->c:LG0/L;
+    iget-object v4, v4, LG0/a;->b:LG0/L;
 
     .line 56
     .line 57
@@ -455,20 +455,20 @@
 
     .line 58
     .line 59
-    invoke-virtual {v4, v5}, LG0/L;->B(LG0/J;)V
+    invoke-virtual {v4, v5}, LG0/L;->a0(LG0/J;)V
 
     .line 60
     .line 61
     .line 62
-    iget v5, v4, LG0/L;->f:I
+    iget v5, v4, LG0/L;->e:I
 
     .line 63
     .line 64
-    iget-object v6, v4, LG0/L;->c:[LG0/J;
+    iget-object v6, v4, LG0/L;->b:[LG0/J;
 
     .line 65
     .line 66
-    iget v7, v4, LG0/L;->d:I
+    iget v7, v4, LG0/L;->c:I
 
     .line 67
     .line 68
@@ -487,7 +487,7 @@
     sub-int/2addr v5, v6
 
     .line 75
-    iget-object v4, v4, LG0/L;->e:[I
+    iget-object v4, v4, LG0/L;->d:[I
 
     .line 76
     .line 77
@@ -598,7 +598,7 @@
 
     .line 29
     .line 30
-    iget-object v1, v1, LG0/a;->c:LG0/L;
+    iget-object v1, v1, LG0/a;->b:LG0/L;
 
     .line 31
     .line 32
@@ -606,24 +606,24 @@
 
     .line 33
     .line 34
-    invoke-virtual {v1, v2}, LG0/L;->B(LG0/J;)V
+    invoke-virtual {v1, v2}, LG0/L;->a0(LG0/J;)V
 
     .line 35
     .line 36
     .line 37
-    iget-object v2, v1, LG0/L;->e:[I
+    iget-object v2, v1, LG0/L;->d:[I
 
     .line 38
     .line 39
-    iget v3, v1, LG0/L;->f:I
+    iget v3, v1, LG0/L;->e:I
 
     .line 40
     .line 41
-    iget-object v4, v1, LG0/L;->c:[LG0/J;
+    iget-object v4, v1, LG0/L;->b:[LG0/J;
 
     .line 42
     .line 43
-    iget v1, v1, LG0/L;->d:I
+    iget v1, v1, LG0/L;->c:I
 
     .line 44
     .line 45

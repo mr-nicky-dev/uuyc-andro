@@ -1,20 +1,20 @@
 .class public final LJ6/c;
-.super Ldb/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Li1/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic a:Landroid/content/Context;
+.field public final synthetic d:Landroid/content/Context;
 
-.field public final synthetic b:Landroid/text/TextPaint;
+.field public final synthetic e:Landroid/text/TextPaint;
 
-.field public final synthetic c:Ldb/a;
+.field public final synthetic f:Li1/c;
 
-.field public final synthetic d:LJ6/d;
+.field public final synthetic g:LJ6/d;
 
 
 # direct methods
-.method public constructor <init>(LJ6/d;Landroid/content/Context;Landroid/text/TextPaint;Ldb/a;)V
+.method public constructor <init>(LJ6/d;Landroid/content/Context;Landroid/text/TextPaint;Li1/c;)V
     .locals 0
 
     .line 1
@@ -23,19 +23,19 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LJ6/c;->d:LJ6/d;
+    iput-object p1, p0, LJ6/c;->g:LJ6/d;
 
     .line 5
     .line 6
-    iput-object p2, p0, LJ6/c;->a:Landroid/content/Context;
+    iput-object p2, p0, LJ6/c;->d:Landroid/content/Context;
 
     .line 7
     .line 8
-    iput-object p3, p0, LJ6/c;->b:Landroid/text/TextPaint;
+    iput-object p3, p0, LJ6/c;->e:Landroid/text/TextPaint;
 
     .line 9
     .line 10
-    iput-object p4, p0, LJ6/c;->c:Ldb/a;
+    iput-object p4, p0, LJ6/c;->f:Li1/c;
 
     .line 11
     .line 12
@@ -44,15 +44,15 @@
 
 
 # virtual methods
-.method public final G(I)V
+.method public final N(I)V
     .locals 1
 
     .line 1
-    iget-object v0, p0, LJ6/c;->c:Ldb/a;
+    iget-object v0, p0, LJ6/c;->f:Li1/c;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Ldb/a;->G(I)V
+    invoke-virtual {v0, p1}, Li1/c;->N(I)V
 
     .line 4
     .line 5
@@ -60,19 +60,19 @@
     return-void
 .end method
 
-.method public final H(Landroid/graphics/Typeface;Z)V
+.method public final O(Landroid/graphics/Typeface;Z)V
     .locals 3
 
     .line 1
-    iget-object v0, p0, LJ6/c;->a:Landroid/content/Context;
+    iget-object v0, p0, LJ6/c;->d:Landroid/content/Context;
 
     .line 2
     .line 3
-    iget-object v1, p0, LJ6/c;->b:Landroid/text/TextPaint;
+    iget-object v1, p0, LJ6/c;->e:Landroid/text/TextPaint;
 
     .line 4
     .line 5
-    iget-object v2, p0, LJ6/c;->d:LJ6/d;
+    iget-object v2, p0, LJ6/c;->g:LJ6/d;
 
     .line 6
     .line 7
@@ -81,11 +81,11 @@
     .line 8
     .line 9
     .line 10
-    iget-object v0, p0, LJ6/c;->c:Ldb/a;
+    iget-object v0, p0, LJ6/c;->f:Li1/c;
 
     .line 11
     .line 12
-    invoke-virtual {v0, p1, p2}, Ldb/a;->H(Landroid/graphics/Typeface;Z)V
+    invoke-virtual {v0, p1, p2}, Li1/c;->O(Landroid/graphics/Typeface;Z)V
 
     .line 13
     .line 14

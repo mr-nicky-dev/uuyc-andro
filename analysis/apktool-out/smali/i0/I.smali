@@ -1,6 +1,6 @@
 .class public final Li0/I;
 .super LS0/o;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lq1/x;
@@ -25,11 +25,11 @@
     return v0
 .end method
 
-.method public final b(Lo1/S;Lo1/O;J)Lo1/Q;
+.method public final a(Lo1/S;Lo1/O;J)Lo1/Q;
     .locals 2
 
     .line 1
-    invoke-interface {p2, p3, p4}, Lo1/O;->B(J)Lo1/c0;
+    invoke-interface {p2, p3, p4}, Lo1/O;->w(J)Lo1/c0;
 
     .line 2
     .line 3
@@ -45,29 +45,30 @@
 
     .line 8
     .line 9
-    new-instance v0, Lha/o;
+    new-instance v0, LK9/h;
 
     .line 10
     .line 11
-    const/4 v1, 0x1
+    const/16 v1, 0x1d
 
     .line 12
-    invoke-direct {v0, v1, p0, p2}, Lha/o;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
     .line 13
+    invoke-direct {v0, v1, p0, p2}, LK9/h;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
     .line 14
     .line 15
-    sget-object p2, Lze/t;->a:Lze/t;
-
     .line 16
-    .line 17
-    invoke-interface {p1, p3, p4, p2, v0}, Lo1/S;->F(IILjava/util/Map;LNe/d;)Lo1/Q;
+    sget-object p2, LBe/u;->a:LBe/u;
 
+    .line 17
     .line 18
+    invoke-interface {p1, p3, p4, p2, v0}, Lo1/S;->I(IILjava/util/Map;LPe/d;)Lo1/Q;
+
     .line 19
     .line 20
+    .line 21
     move-result-object p1
 
-    .line 21
+    .line 22
     return-object p1
 .end method

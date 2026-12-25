@@ -1,6 +1,6 @@
 package I4;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public enum b {
     JSON(".json"),
@@ -9,14 +9,14 @@ public enum b {
 
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f7436a;
+    public final String f7672a;
 
     b(String str) {
-        this.f7436a = str;
+        this.f7672a = str;
     }
 
     @Override // java.lang.Enum
     public final String toString() {
-        return this.f7436a;
+        return this.f7672a;
     }
 }

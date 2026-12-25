@@ -1,74 +1,103 @@
-.class public final Ljf/i;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final synthetic Ljf/i;
+.super LQe/i;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/f;
 
 
-# instance fields
-.field public a:Ljava/lang/Object;
-
-.field public synthetic b:Ljava/lang/Object;
-
-.field public final synthetic c:LO9/o;
-
-.field public d:I
+# static fields
+.field public static final i:Ljf/i;
 
 
 # direct methods
-.method public constructor <init>(LO9/o;LCe/d;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    iput-object p1, p0, Ljf/i;->c:LO9/o;
+    new-instance v0, Ljf/i;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
+    const-string v4, "createSegment(JLkotlinx/coroutines/channels/ChannelSegment;)Lkotlinx/coroutines/channels/ChannelSegment;"
 
     .line 4
     .line 5
+    const/4 v5, 0x1
+
     .line 6
+    const/4 v1, 0x2
+
+    .line 7
+    const-class v2, Ljf/j;
+
+    .line 8
+    .line 9
+    const-string v3, "createSegment"
+
+    .line 10
+    .line 11
+    invoke-direct/range {v0 .. v5}, LQe/i;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 12
+    .line 13
+    .line 14
+    sput-object v0, Ljf/i;->i:Ljf/i;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
 
     .line 1
-    iput-object p1, p0, Ljf/i;->b:Ljava/lang/Object;
+    check-cast p1, Ljava/lang/Number;
 
     .line 2
     .line 3
-    iget p1, p0, Ljf/i;->d:I
+    invoke-virtual {p1}, Ljava/lang/Number;->longValue()J
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
-
     .line 6
+    move-result-wide v1
+
     .line 7
-    or-int/2addr p1, v0
+    move-object v3, p2
 
     .line 8
-    iput p1, p0, Ljf/i;->d:I
+    check-cast v3, Ljf/p;
 
     .line 9
     .line 10
-    iget-object p1, p0, Ljf/i;->c:LO9/o;
+    sget-object p1, Ljf/j;->a:Ljf/p;
 
     .line 11
     .line 12
-    const/4 v0, 0x0
+    new-instance v0, Ljf/p;
 
     .line 13
-    invoke-virtual {p1, v0, p0}, LO9/o;->b(Ljava/lang/Object;LCe/d;)Ljava/lang/Object;
-
     .line 14
+    iget-object v4, v3, Ljf/p;->e:Ljf/h;
+
     .line 15
     .line 16
-    move-result-object p1
+    invoke-static {v4}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 17
-    return-object p1
+    .line 18
+    .line 19
+    const/4 v5, 0x0
+
+    .line 20
+    invoke-direct/range {v0 .. v5}, Ljf/p;-><init>(JLjf/p;Ljf/h;I)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-object v0
 .end method

@@ -1,6 +1,6 @@
 .class public final Landroidx/leanback/app/x;
 .super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -103,7 +103,7 @@
 
     .line 29
     .line 30
-    invoke-virtual {p1}, Landroidx/leanback/app/OnboardingSupportFragment;->l()Ljava/lang/CharSequence;
+    invoke-virtual {p1}, Landroidx/leanback/app/OnboardingSupportFragment;->k()Ljava/lang/CharSequence;
 
     .line 31
     .line 32
@@ -120,7 +120,7 @@
 
     .line 38
     .line 39
-    invoke-virtual {p1}, Landroidx/leanback/app/OnboardingSupportFragment;->k()Ljava/lang/CharSequence;
+    invoke-virtual {p1}, Landroidx/leanback/app/OnboardingSupportFragment;->j()Ljava/lang/CharSequence;
 
     .line 40
     .line 41

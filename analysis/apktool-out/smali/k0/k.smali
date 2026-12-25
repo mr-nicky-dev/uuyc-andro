@@ -1,9 +1,9 @@
 .class public final synthetic Lk0/k;
-.super LOe/q;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/q;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LVe/c;
+.implements LXe/c;
 
 
 # instance fields
@@ -34,7 +34,7 @@
     move-object p1, p0
 
     .line 8
-    invoke-direct/range {p1 .. p6}, LOe/q;-><init>(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct/range {p1 .. p6}, LQe/q;-><init>(Ljava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 9
     .line 10
@@ -44,11 +44,11 @@
 
 
 # virtual methods
-.method public final b()LVe/a;
+.method public final a()LXe/a;
     .locals 1
 
     .line 1
-    sget-object v0, LOe/w;->a:LOe/x;
+    sget-object v0, LQe/w;->a:LQe/x;
 
     .line 2
     .line 3
@@ -73,15 +73,15 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, LOe/c;->b:Ljava/lang/Object;
+    iget-object v0, p0, LQe/c;->b:Ljava/lang/Object;
 
     .line 7
     .line 8
-    check-cast v0, LF0/S0;
+    check-cast v0, LF0/R0;
 
     .line 9
     .line 10
-    invoke-interface {v0}, LF0/S0;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LF0/R0;->getValue()Ljava/lang/Object;
 
     .line 11
     .line 12
@@ -93,39 +93,39 @@
 
     .line 15
     :pswitch_0
-    iget-object v0, p0, LOe/c;->b:Ljava/lang/Object;
+    iget-object v0, p0, LQe/c;->b:Ljava/lang/Object;
 
     .line 16
     .line 17
-    check-cast v0, LF0/S0;
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 18
     .line 19
-    invoke-interface {v0}, LF0/S0;->getValue()Ljava/lang/Object;
-
     .line 20
-    .line 21
-    .line 22
     move-result-object v0
 
-    .line 23
-    return-object v0
+    .line 21
+    invoke-virtual {v0}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
 
+    .line 22
+    .line 23
     .line 24
-    :pswitch_1
-    iget-object v0, p0, LOe/c;->b:Ljava/lang/Object;
+    move-result-object v0
 
     .line 25
+    return-object v0
+
     .line 26
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    :pswitch_1
+    iget-object v0, p0, LQe/c;->b:Ljava/lang/Object;
 
     .line 27
     .line 28
-    .line 29
-    move-result-object v0
+    check-cast v0, LF0/R0;
 
+    .line 29
     .line 30
-    invoke-virtual {v0}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+    invoke-interface {v0}, LF0/R0;->getValue()Ljava/lang/Object;
 
     .line 31
     .line 32
@@ -137,15 +137,15 @@
 
     .line 35
     :pswitch_2
-    iget-object v0, p0, LOe/c;->b:Ljava/lang/Object;
+    iget-object v0, p0, LQe/c;->b:Ljava/lang/Object;
 
     .line 36
     .line 37
-    check-cast v0, LF0/S0;
+    check-cast v0, LF0/R0;
 
     .line 38
     .line 39
-    invoke-interface {v0}, LF0/S0;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LF0/R0;->getValue()Ljava/lang/Object;
 
     .line 40
     .line 41
@@ -171,7 +171,7 @@
     .locals 1
 
     .line 1
-    invoke-interface {p0}, LVe/c;->get()Ljava/lang/Object;
+    invoke-interface {p0}, LXe/c;->get()Ljava/lang/Object;
 
     .line 2
     .line 3

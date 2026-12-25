@@ -13,7 +13,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class TransportEncryption extends EncryptDataOperation {
     private Object mSupportTransport;
@@ -63,14 +63,14 @@ public class TransportEncryption extends EncryptDataOperation {
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.data.adapter.EncryptDataOperation, com.sensorsdata.analytics.android.sdk.data.adapter.DataOperation
-    public String[] queryData(Uri uri, int i10) {
-        return queryData(uri, false, i10);
+    public String[] queryData(Uri uri, int i7) {
+        return queryData(uri, false, i7);
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.data.adapter.EncryptDataOperation, com.sensorsdata.analytics.android.sdk.data.adapter.DataOperation
-    public String[] queryData(Uri uri, boolean z, int i10) throws Throwable {
+    public String[] queryData(Uri uri, boolean z, int i7) throws Throwable {
         try {
-            String[] strArrQueryData = super.queryData(uri, z, i10);
+            String[] strArrQueryData = super.queryData(uri, z, i7);
             if (strArrQueryData != null && strArrQueryData.length >= 3 && "1".equals(strArrQueryData[2]) && isSupportTransport()) {
                 String str = strArrQueryData[0];
                 String str2 = (String) SAModuleManager.getInstance().invokeModuleFunction(Modules.Encrypt.MODULE_NAME, Modules.Encrypt.METHOD_ENCRYPT_EVENT_DATA, strArrQueryData[1]);

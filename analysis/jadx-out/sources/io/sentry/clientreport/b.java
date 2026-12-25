@@ -1,6 +1,6 @@
 package io.sentry.clientreport;
 
-import A0.w;
+import B.AbstractC0080e;
 import io.sentry.A0;
 import io.sentry.S;
 import io.sentry.Y0;
@@ -9,38 +9,38 @@ import java.util.ArrayList;
 import java.util.Date;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class b implements A0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Date f38674a;
+    public final Date f38966a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final ArrayList f38675b;
+    public final ArrayList f38967b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public HashMap f38676c;
+    public HashMap f38968c;
 
     public b(Date date, ArrayList arrayList) {
-        this.f38674a = date;
-        this.f38675b = arrayList;
+        this.f38966a = date;
+        this.f38967b = arrayList;
     }
 
     @Override // io.sentry.A0
     public final void serialize(Y0 y6, S s10) throws IOException {
-        w wVar = (w) y6;
-        wVar.b();
-        wVar.f("timestamp");
-        wVar.q(p179m5.d.v(this.f38674a));
-        wVar.f("discarded_events");
-        wVar.m(s10, this.f38675b);
-        HashMap map = this.f38676c;
+        p281t8.a aVar = (p281t8.a) y6;
+        aVar.h();
+        aVar.q("timestamp");
+        aVar.z(AbstractC0080e.O(this.f38966a));
+        aVar.q("discarded_events");
+        aVar.w(s10, this.f38967b);
+        HashMap map = this.f38968c;
         if (map != null) {
             for (String str : map.keySet()) {
-                p109h8.e.m(this.f38676c, str, wVar, str, s10);
+                p112h8.e.m(this.f38968c, str, aVar, str, s10);
             }
         }
-        wVar.c();
+        aVar.k();
     }
 }

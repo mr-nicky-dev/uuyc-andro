@@ -1,6 +1,6 @@
 .class public final Lnet/zetetic/database/sqlcipher/SQLiteQuery;
 .super Lnet/zetetic/database/sqlcipher/SQLiteProgram;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -29,7 +29,7 @@
 
 
 # virtual methods
-.method public final j(Landroid/database/CursorWindow;IIZ)I
+.method public final i(Landroid/database/CursorWindow;IIZ)I
     .locals 11
 
     .line 1
@@ -55,7 +55,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->C()Lnet/zetetic/database/sqlcipher/SQLiteSession;
+    invoke-virtual {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->K()Lnet/zetetic/database/sqlcipher/SQLiteSession;
 
     .line 12
     .line 13
@@ -84,7 +84,7 @@
     .line 24
     .line 25
     .line 26
-    invoke-static {v5}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->y(Z)I
+    invoke-static {v5}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->J(Z)I
 
     .line 27
     .line 28

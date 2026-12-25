@@ -87,8 +87,8 @@ public final class Http2Connection implements Closeable {
             return this;
         }
 
-        public Builder pingIntervalMillis(int i10) {
-            this.pingIntervalMillis = i10;
+        public Builder pingIntervalMillis(int i7) {
+            this.pingIntervalMillis = i7;
             return this;
         }
 
@@ -140,11 +140,11 @@ public final class Http2Connection implements Closeable {
         final int payload2;
         final boolean reply;
 
-        public PingRunnable(boolean z, int i10, int i11) {
-            super("OkHttp %s ping %08x%08x", Http2Connection.this.hostname, Integer.valueOf(i10), Integer.valueOf(i11));
+        public PingRunnable(boolean z, int i7, int i10) {
+            super("OkHttp %s ping %08x%08x", Http2Connection.this.hostname, Integer.valueOf(i7), Integer.valueOf(i10));
             this.reply = z;
-            this.payload1 = i10;
-            this.payload2 = i11;
+            this.payload1 = i7;
+            this.payload2 = i10;
         }
 
         @Override // com.netease.ntunisdk.okhttp3.internal.NamedRunnable
@@ -161,10 +161,10 @@ public final class Http2Connection implements Closeable {
         boolean z = builder.client;
         this.client = z;
         this.listener = builder.listener;
-        int i10 = z ? 1 : 2;
-        this.nextStreamId = i10;
+        int i7 = z ? 1 : 2;
+        this.nextStreamId = i7;
         if (z) {
-            this.nextStreamId = i10 + 2;
+            this.nextStreamId = i7 + 2;
         }
         if (z) {
             this.okHttpSettings.set(7, OKHTTP_CLIENT_WINDOW_SIZE);
@@ -175,8 +175,8 @@ public final class Http2Connection implements Closeable {
         this.writerExecutor = scheduledThreadPoolExecutor;
         if (builder.pingIntervalMillis != 0) {
             IntervalPingRunnable intervalPingRunnable = new IntervalPingRunnable();
-            int i11 = builder.pingIntervalMillis;
-            scheduledThreadPoolExecutor.scheduleAtFixedRate(intervalPingRunnable, i11, i11, TimeUnit.MILLISECONDS);
+            int i10 = builder.pingIntervalMillis;
+            scheduledThreadPoolExecutor.scheduleAtFixedRate(intervalPingRunnable, i10, i10, TimeUnit.MILLISECONDS);
         }
         this.pushExecutor = new ThreadPoolExecutor(0, 1, 60L, TimeUnit.SECONDS, new LinkedBlockingQueue(), Util.threadFactory(Util.format("OkHttp %s Push Observer", str), true));
         settings.set(7, 65535);
@@ -220,7 +220,7 @@ public final class Http2Connection implements Closeable {
         }
     }
 
-    private Http2Stream newStream(int i10, List<Header> list, boolean z) throws Throwable {
+    private Http2Stream newStream(int i7, List<Header> list, boolean z) throws Throwable {
         Throwable th;
         boolean z2 = !z;
         synchronized (this.writer) {
@@ -239,20 +239,20 @@ public final class Http2Connection implements Closeable {
                                 if (this.shutdown) {
                                     throw new ConnectionShutdownException();
                                 }
-                                int i11 = this.nextStreamId;
-                                this.nextStreamId = i11 + 2;
-                                Http2Stream http2Stream = new Http2Stream(i11, this, z2, false, null);
+                                int i10 = this.nextStreamId;
+                                this.nextStreamId = i10 + 2;
+                                Http2Stream http2Stream = new Http2Stream(i10, this, z2, false, null);
                                 boolean z10 = !z || this.bytesLeftInWriteWindow == 0 || http2Stream.bytesLeftInWriteWindow == 0;
                                 if (http2Stream.isOpen()) {
-                                    this.streams.put(Integer.valueOf(i11), http2Stream);
+                                    this.streams.put(Integer.valueOf(i10), http2Stream);
                                 }
-                                if (i10 == 0) {
-                                    this.writer.synStream(z2, i11, i10, list);
+                                if (i7 == 0) {
+                                    this.writer.synStream(z2, i10, i7, list);
                                 } else {
                                     if (this.client) {
                                         throw new IllegalArgumentException("client streams shouldn't have associated stream IDs");
                                     }
-                                    this.writer.pushPromise(i10, i11, list);
+                                    this.writer.pushPromise(i7, i10, list);
                                 }
                                 if (z10) {
                                     this.writer.flush();
@@ -302,8 +302,8 @@ public final class Http2Connection implements Closeable {
         return Protocol.HTTP_2;
     }
 
-    public synchronized Http2Stream getStream(int i10) {
-        return this.streams.get(Integer.valueOf(i10));
+    public synchronized Http2Stream getStream(int i7) {
+        return this.streams.get(Integer.valueOf(i7));
     }
 
     public synchronized boolean isHealthy(long j) {
@@ -321,23 +321,23 @@ public final class Http2Connection implements Closeable {
         return this.streams.size();
     }
 
-    public void pushDataLater(final int i10, BufferedSource bufferedSource, final int i11, final boolean z) throws IOException {
+    public void pushDataLater(final int i7, BufferedSource bufferedSource, final int i10, final boolean z) throws IOException {
         final Buffer buffer = new Buffer();
-        long j = i11;
+        long j = i10;
         bufferedSource.require(j);
         bufferedSource.read(buffer, j);
         if (buffer.size() == j) {
-            pushExecutorExecute(new NamedRunnable("OkHttp %s Push Data[%s]", new Object[]{this.hostname, Integer.valueOf(i10)}) { // from class: com.netease.ntunisdk.okhttp3.internal.http2.Http2Connection.6
+            pushExecutorExecute(new NamedRunnable("OkHttp %s Push Data[%s]", new Object[]{this.hostname, Integer.valueOf(i7)}) { // from class: com.netease.ntunisdk.okhttp3.internal.http2.Http2Connection.6
                 @Override // com.netease.ntunisdk.okhttp3.internal.NamedRunnable
                 public void execute() {
                     try {
-                        boolean zOnData = Http2Connection.this.pushObserver.onData(i10, buffer, i11, z);
+                        boolean zOnData = Http2Connection.this.pushObserver.onData(i7, buffer, i10, z);
                         if (zOnData) {
-                            Http2Connection.this.writer.rstStream(i10, ErrorCode.CANCEL);
+                            Http2Connection.this.writer.rstStream(i7, ErrorCode.CANCEL);
                         }
                         if (zOnData || z) {
                             synchronized (Http2Connection.this) {
-                                Http2Connection.this.currentPushRequests.remove(Integer.valueOf(i10));
+                                Http2Connection.this.currentPushRequests.remove(Integer.valueOf(i7));
                             }
                         }
                     } catch (IOException unused) {
@@ -345,20 +345,20 @@ public final class Http2Connection implements Closeable {
                 }
             });
         } else {
-            throw new IOException(buffer.size() + " != " + i11);
+            throw new IOException(buffer.size() + " != " + i10);
         }
     }
 
-    public void pushHeadersLater(final int i10, final List<Header> list, final boolean z) {
+    public void pushHeadersLater(final int i7, final List<Header> list, final boolean z) {
         try {
             try {
-                pushExecutorExecute(new NamedRunnable("OkHttp %s Push Headers[%s]", new Object[]{this.hostname, Integer.valueOf(i10)}) { // from class: com.netease.ntunisdk.okhttp3.internal.http2.Http2Connection.5
+                pushExecutorExecute(new NamedRunnable("OkHttp %s Push Headers[%s]", new Object[]{this.hostname, Integer.valueOf(i7)}) { // from class: com.netease.ntunisdk.okhttp3.internal.http2.Http2Connection.5
                     @Override // com.netease.ntunisdk.okhttp3.internal.NamedRunnable
                     public void execute() {
-                        boolean zOnHeaders = Http2Connection.this.pushObserver.onHeaders(i10, list, z);
+                        boolean zOnHeaders = Http2Connection.this.pushObserver.onHeaders(i7, list, z);
                         if (zOnHeaders) {
                             try {
-                                Http2Connection.this.writer.rstStream(i10, ErrorCode.CANCEL);
+                                Http2Connection.this.writer.rstStream(i7, ErrorCode.CANCEL);
                             } catch (IOException unused) {
                                 return;
                             }
@@ -366,7 +366,7 @@ public final class Http2Connection implements Closeable {
                         if (zOnHeaders || z) {
                             synchronized (Http2Connection.this) {
                                 try {
-                                    Http2Connection.this.currentPushRequests.remove(Integer.valueOf(i10));
+                                    Http2Connection.this.currentPushRequests.remove(Integer.valueOf(i7));
                                 } catch (Throwable th) {
                                     throw th;
                                 }
@@ -439,32 +439,32 @@ public final class Http2Connection implements Closeable {
         throw new UnsupportedOperationException("Method not decompiled: com.netease.ntunisdk.okhttp3.internal.http2.Http2Connection.pushRequestLater(int, java.util.List):void");
     }
 
-    public void pushResetLater(final int i10, final ErrorCode errorCode) {
-        pushExecutorExecute(new NamedRunnable("OkHttp %s Push Reset[%s]", new Object[]{this.hostname, Integer.valueOf(i10)}) { // from class: com.netease.ntunisdk.okhttp3.internal.http2.Http2Connection.7
+    public void pushResetLater(final int i7, final ErrorCode errorCode) {
+        pushExecutorExecute(new NamedRunnable("OkHttp %s Push Reset[%s]", new Object[]{this.hostname, Integer.valueOf(i7)}) { // from class: com.netease.ntunisdk.okhttp3.internal.http2.Http2Connection.7
             @Override // com.netease.ntunisdk.okhttp3.internal.NamedRunnable
             public void execute() {
-                Http2Connection.this.pushObserver.onReset(i10, errorCode);
+                Http2Connection.this.pushObserver.onReset(i7, errorCode);
                 synchronized (Http2Connection.this) {
-                    Http2Connection.this.currentPushRequests.remove(Integer.valueOf(i10));
+                    Http2Connection.this.currentPushRequests.remove(Integer.valueOf(i7));
                 }
             }
         });
     }
 
-    public Http2Stream pushStream(int i10, List<Header> list, boolean z) throws IOException {
+    public Http2Stream pushStream(int i7, List<Header> list, boolean z) throws IOException {
         if (this.client) {
             throw new IllegalStateException("Client cannot push requests.");
         }
-        return newStream(i10, list, z);
+        return newStream(i7, list, z);
     }
 
-    public boolean pushedStream(int i10) {
-        return i10 != 0 && (i10 & 1) == 0;
+    public boolean pushedStream(int i7) {
+        return i7 != 0 && (i7 & 1) == 0;
     }
 
-    public synchronized Http2Stream removeStream(int i10) {
+    public synchronized Http2Stream removeStream(int i7) {
         Http2Stream http2StreamRemove;
-        http2StreamRemove = this.streams.remove(Integer.valueOf(i10));
+        http2StreamRemove = this.streams.remove(Integer.valueOf(i7));
         notifyAll();
         return http2StreamRemove;
     }
@@ -530,12 +530,12 @@ public final class Http2Connection implements Closeable {
         }
     }
 
-    public void writeData(int i10, boolean z, Buffer buffer, long j) throws IOException {
+    public void writeData(int i7, boolean z, Buffer buffer, long j) throws IOException {
         long j10;
         int iMin;
         long j11;
         if (j == 0) {
-            this.writer.data(z, i10, buffer, 0);
+            this.writer.data(z, i7, buffer, 0);
             return;
         }
         while (j > 0) {
@@ -545,7 +545,7 @@ public final class Http2Connection implements Closeable {
                         try {
                             j10 = this.bytesLeftInWriteWindow;
                             if (j10 <= 0) {
-                                if (!this.streams.containsKey(Integer.valueOf(i10))) {
+                                if (!this.streams.containsKey(Integer.valueOf(i7))) {
                                     throw new IOException("stream closed");
                                 }
                                 wait();
@@ -563,7 +563,7 @@ public final class Http2Connection implements Closeable {
                 this.bytesLeftInWriteWindow -= j11;
             }
             j -= j11;
-            this.writer.data(z && j == 0, i10, buffer, iMin);
+            this.writer.data(z && j == 0, i7, buffer, iMin);
         }
     }
 
@@ -579,21 +579,21 @@ public final class Http2Connection implements Closeable {
         awaitPong();
     }
 
-    public void writeSynReply(int i10, boolean z, List<Header> list) throws IOException {
-        this.writer.synReply(z, i10, list);
+    public void writeSynReply(int i7, boolean z, List<Header> list) throws IOException {
+        this.writer.synReply(z, i7, list);
     }
 
-    public void writeSynReset(int i10, ErrorCode errorCode) throws IOException {
-        this.writer.rstStream(i10, errorCode);
+    public void writeSynReset(int i7, ErrorCode errorCode) throws IOException {
+        this.writer.rstStream(i7, errorCode);
     }
 
-    public void writeSynResetLater(final int i10, final ErrorCode errorCode) {
+    public void writeSynResetLater(final int i7, final ErrorCode errorCode) {
         try {
-            this.writerExecutor.execute(new NamedRunnable("OkHttp %s stream %d", new Object[]{this.hostname, Integer.valueOf(i10)}) { // from class: com.netease.ntunisdk.okhttp3.internal.http2.Http2Connection.1
+            this.writerExecutor.execute(new NamedRunnable("OkHttp %s stream %d", new Object[]{this.hostname, Integer.valueOf(i7)}) { // from class: com.netease.ntunisdk.okhttp3.internal.http2.Http2Connection.1
                 @Override // com.netease.ntunisdk.okhttp3.internal.NamedRunnable
                 public void execute() {
                     try {
-                        Http2Connection.this.writeSynReset(i10, errorCode);
+                        Http2Connection.this.writeSynReset(i7, errorCode);
                     } catch (IOException unused) {
                         Http2Connection.this.failConnection();
                     }
@@ -603,13 +603,13 @@ public final class Http2Connection implements Closeable {
         }
     }
 
-    public void writeWindowUpdateLater(final int i10, final long j) {
+    public void writeWindowUpdateLater(final int i7, final long j) {
         try {
-            this.writerExecutor.execute(new NamedRunnable("OkHttp Window Update %s stream %d", new Object[]{this.hostname, Integer.valueOf(i10)}) { // from class: com.netease.ntunisdk.okhttp3.internal.http2.Http2Connection.2
+            this.writerExecutor.execute(new NamedRunnable("OkHttp Window Update %s stream %d", new Object[]{this.hostname, Integer.valueOf(i7)}) { // from class: com.netease.ntunisdk.okhttp3.internal.http2.Http2Connection.2
                 @Override // com.netease.ntunisdk.okhttp3.internal.NamedRunnable
                 public void execute() {
                     try {
-                        Http2Connection.this.writer.windowUpdate(i10, j);
+                        Http2Connection.this.writer.windowUpdate(i7, j);
                     } catch (IOException unused) {
                         Http2Connection.this.failConnection();
                     }
@@ -683,9 +683,9 @@ public final class Http2Connection implements Closeable {
         new Thread(this.readerRunnable).start();
     }
 
-    public void writePing(boolean z, int i10, int i11) {
+    public void writePing(boolean z, int i7, int i10) {
         try {
-            this.writer.ping(z, i10, i11);
+            this.writer.ping(z, i7, i10);
         } catch (IOException unused) {
             failConnection();
         }
@@ -748,20 +748,20 @@ public final class Http2Connection implements Closeable {
         }
 
         @Override // com.netease.ntunisdk.okhttp3.internal.http2.Http2Reader.Handler
-        public void data(boolean z, int i10, BufferedSource bufferedSource, int i11) throws IOException {
-            if (Http2Connection.this.pushedStream(i10)) {
-                Http2Connection.this.pushDataLater(i10, bufferedSource, i11, z);
+        public void data(boolean z, int i7, BufferedSource bufferedSource, int i10) throws IOException {
+            if (Http2Connection.this.pushedStream(i7)) {
+                Http2Connection.this.pushDataLater(i7, bufferedSource, i10, z);
                 return;
             }
-            Http2Stream stream = Http2Connection.this.getStream(i10);
+            Http2Stream stream = Http2Connection.this.getStream(i7);
             if (stream == null) {
-                Http2Connection.this.writeSynResetLater(i10, ErrorCode.PROTOCOL_ERROR);
-                long j = i11;
+                Http2Connection.this.writeSynResetLater(i7, ErrorCode.PROTOCOL_ERROR);
+                long j = i10;
                 Http2Connection.this.updateConnectionFlowControl(j);
                 bufferedSource.skip(j);
                 return;
             }
-            stream.receiveData(bufferedSource, i11);
+            stream.receiveData(bufferedSource, i10);
             if (z) {
                 stream.receiveFin();
             }
@@ -822,7 +822,7 @@ public final class Http2Connection implements Closeable {
         }
 
         @Override // com.netease.ntunisdk.okhttp3.internal.http2.Http2Reader.Handler
-        public void goAway(int i10, ErrorCode errorCode, ByteString byteString) {
+        public void goAway(int i7, ErrorCode errorCode, ByteString byteString) {
             Http2Stream[] http2StreamArr;
             byteString.size();
             synchronized (Http2Connection.this) {
@@ -830,7 +830,7 @@ public final class Http2Connection implements Closeable {
                 Http2Connection.this.shutdown = true;
             }
             for (Http2Stream http2Stream : http2StreamArr) {
-                if (http2Stream.getId() > i10 && http2Stream.isLocallyInitiated()) {
+                if (http2Stream.getId() > i7 && http2Stream.isLocallyInitiated()) {
                     http2Stream.receiveRstStream(ErrorCode.REFUSED_STREAM);
                     Http2Connection.this.removeStream(http2Stream.getId());
                 }
@@ -838,14 +838,14 @@ public final class Http2Connection implements Closeable {
         }
 
         @Override // com.netease.ntunisdk.okhttp3.internal.http2.Http2Reader.Handler
-        public void headers(boolean z, int i10, int i11, List<Header> list) {
-            if (Http2Connection.this.pushedStream(i10)) {
-                Http2Connection.this.pushHeadersLater(i10, list, z);
+        public void headers(boolean z, int i7, int i10, List<Header> list) {
+            if (Http2Connection.this.pushedStream(i7)) {
+                Http2Connection.this.pushHeadersLater(i7, list, z);
                 return;
             }
             synchronized (Http2Connection.this) {
                 try {
-                    Http2Stream stream = Http2Connection.this.getStream(i10);
+                    Http2Stream stream = Http2Connection.this.getStream(i7);
                     if (stream != null) {
                         stream.receiveHeaders(list);
                         if (z) {
@@ -856,12 +856,12 @@ public final class Http2Connection implements Closeable {
                     }
                     if (!Http2Connection.this.shutdown) {
                         Http2Connection http2Connection = Http2Connection.this;
-                        if (i10 > http2Connection.lastGoodStreamId && i10 % 2 != http2Connection.nextStreamId % 2) {
-                            final Http2Stream http2Stream = new Http2Stream(i10, Http2Connection.this, false, z, Util.toHeaders(list));
+                        if (i7 > http2Connection.lastGoodStreamId && i7 % 2 != http2Connection.nextStreamId % 2) {
+                            final Http2Stream http2Stream = new Http2Stream(i7, Http2Connection.this, false, z, Util.toHeaders(list));
                             Http2Connection http2Connection2 = Http2Connection.this;
-                            http2Connection2.lastGoodStreamId = i10;
-                            http2Connection2.streams.put(Integer.valueOf(i10), http2Stream);
-                            Http2Connection.listenerExecutor.execute(new NamedRunnable("OkHttp %s stream %d", new Object[]{Http2Connection.this.hostname, Integer.valueOf(i10)}) { // from class: com.netease.ntunisdk.okhttp3.internal.http2.Http2Connection.ReaderRunnable.1
+                            http2Connection2.lastGoodStreamId = i7;
+                            http2Connection2.streams.put(Integer.valueOf(i7), http2Stream);
+                            Http2Connection.listenerExecutor.execute(new NamedRunnable("OkHttp %s stream %d", new Object[]{Http2Connection.this.hostname, Integer.valueOf(i7)}) { // from class: com.netease.ntunisdk.okhttp3.internal.http2.Http2Connection.ReaderRunnable.1
                                 @Override // com.netease.ntunisdk.okhttp3.internal.NamedRunnable
                                 public void execute() {
                                     try {
@@ -884,10 +884,10 @@ public final class Http2Connection implements Closeable {
         }
 
         @Override // com.netease.ntunisdk.okhttp3.internal.http2.Http2Reader.Handler
-        public void ping(boolean z, int i10, int i11) {
+        public void ping(boolean z, int i7, int i10) {
             if (!z) {
                 try {
-                    Http2Connection.this.writerExecutor.execute(Http2Connection.this.new PingRunnable(true, i10, i11));
+                    Http2Connection.this.writerExecutor.execute(Http2Connection.this.new PingRunnable(true, i7, i10));
                     return;
                 } catch (RejectedExecutionException unused) {
                     return;
@@ -895,11 +895,11 @@ public final class Http2Connection implements Closeable {
             }
             synchronized (Http2Connection.this) {
                 try {
-                    if (i10 == 1) {
+                    if (i7 == 1) {
                         Http2Connection.access$108(Http2Connection.this);
-                    } else if (i10 == 2) {
+                    } else if (i7 == 2) {
                         Http2Connection.access$608(Http2Connection.this);
-                    } else if (i10 == 3) {
+                    } else if (i7 == 3) {
                         Http2Connection.access$708(Http2Connection.this);
                         Http2Connection.this.notifyAll();
                     }
@@ -910,17 +910,17 @@ public final class Http2Connection implements Closeable {
         }
 
         @Override // com.netease.ntunisdk.okhttp3.internal.http2.Http2Reader.Handler
-        public void pushPromise(int i10, int i11, List<Header> list) throws Throwable {
-            Http2Connection.this.pushRequestLater(i11, list);
+        public void pushPromise(int i7, int i10, List<Header> list) throws Throwable {
+            Http2Connection.this.pushRequestLater(i10, list);
         }
 
         @Override // com.netease.ntunisdk.okhttp3.internal.http2.Http2Reader.Handler
-        public void rstStream(int i10, ErrorCode errorCode) {
-            if (Http2Connection.this.pushedStream(i10)) {
-                Http2Connection.this.pushResetLater(i10, errorCode);
+        public void rstStream(int i7, ErrorCode errorCode) {
+            if (Http2Connection.this.pushedStream(i7)) {
+                Http2Connection.this.pushResetLater(i7, errorCode);
                 return;
             }
-            Http2Stream http2StreamRemoveStream = Http2Connection.this.removeStream(i10);
+            Http2Stream http2StreamRemoveStream = Http2Connection.this.removeStream(i7);
             if (http2StreamRemoveStream != null) {
                 http2StreamRemoveStream.receiveRstStream(errorCode);
             }
@@ -940,9 +940,9 @@ public final class Http2Connection implements Closeable {
         }
 
         @Override // com.netease.ntunisdk.okhttp3.internal.http2.Http2Reader.Handler
-        public void windowUpdate(int i10, long j) {
+        public void windowUpdate(int i7, long j) {
             Http2Connection http2Connection = Http2Connection.this;
-            if (i10 == 0) {
+            if (i7 == 0) {
                 synchronized (http2Connection) {
                     Http2Connection http2Connection2 = Http2Connection.this;
                     http2Connection2.bytesLeftInWriteWindow += j;
@@ -950,7 +950,7 @@ public final class Http2Connection implements Closeable {
                 }
                 return;
             }
-            Http2Stream stream = http2Connection.getStream(i10);
+            Http2Stream stream = http2Connection.getStream(i7);
             if (stream != null) {
                 synchronized (stream) {
                     stream.addBytesToWriteWindow(j);
@@ -963,11 +963,11 @@ public final class Http2Connection implements Closeable {
         }
 
         @Override // com.netease.ntunisdk.okhttp3.internal.http2.Http2Reader.Handler
-        public void priority(int i10, int i11, int i12, boolean z) {
+        public void priority(int i7, int i10, int i11, boolean z) {
         }
 
         @Override // com.netease.ntunisdk.okhttp3.internal.http2.Http2Reader.Handler
-        public void alternateService(int i10, String str, ByteString byteString, String str2, int i11, long j) {
+        public void alternateService(int i7, String str, ByteString byteString, String str2, int i10, long j) {
         }
     }
 

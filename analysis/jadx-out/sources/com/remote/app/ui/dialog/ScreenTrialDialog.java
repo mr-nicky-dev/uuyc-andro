@@ -1,8 +1,8 @@
 package com.remote.app.ui.dialog;
 
-import H9.C0511b0;
+import J9.C0561e0;
 import N0.e;
-import Oe.k;
+import Qe.k;
 import android.app.Dialog;
 import android.content.Context;
 import android.content.DialogInterface;
@@ -12,26 +12,25 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.Window;
 import androidx.compose.ui.platform.ComposeView;
-import androidx.lifecycle.InterfaceC1218v;
+import androidx.lifecycle.InterfaceC1250v;
 import androidx.lifecycle.S;
 import com.netease.uuremote.R;
 import com.remote.widget.dialog.BaseDialog;
-import ef.D;
-import p115hf.Z;
-import p267s9.B1;
-import p299uc.n;
+import p104gf.D;
+import p158kf.Z;
+import p282t9.C2536z1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ScreenTrialDialog extends BaseDialog {
 
-    /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public C0511b0 f29184u;
+    /* JADX INFO: renamed from: v, reason: collision with root package name */
+    public C0561e0 f28399v;
 
     @Override // com.remote.widget.dialog.BaseDialog, androidx.fragment.app.DialogFragment, androidx.fragment.app.Fragment
     public final void onCreate(Bundle bundle) {
         super.onCreate(bundle);
-        t(0, R.style.Base_Dialog);
+        q(0, R.style.Base_Dialog);
     }
 
     @Override // com.remote.widget.dialog.BaseDialog, androidx.fragment.app.Fragment
@@ -47,9 +46,9 @@ public final class ScreenTrialDialog extends BaseDialog {
     public final void onDismiss(DialogInterface dialogInterface) {
         k.e(dialogInterface, "dialog");
         super.onDismiss(dialogInterface);
-        C0511b0 c0511b0 = this.f29184u;
-        if (c0511b0 != null) {
-            Z z = c0511b0.f7232e;
+        C0561e0 c0561e0 = this.f28399v;
+        if (c0561e0 != null) {
+            Z z = c0561e0.f8433e;
             Boolean bool = Boolean.FALSE;
             z.getClass();
             z.m(null, bool);
@@ -60,7 +59,7 @@ public final class ScreenTrialDialog extends BaseDialog {
     public final void onStart() {
         Window window;
         super.onStart();
-        Dialog dialog = this.f18927m;
+        Dialog dialog = this.f19467m;
         if (dialog == null || (window = dialog.getWindow()) == null) {
             return;
         }
@@ -71,14 +70,14 @@ public final class ScreenTrialDialog extends BaseDialog {
     public void onViewCreated(View view, Bundle bundle) {
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        C0511b0 c0511b0 = this.f29184u;
-        if (c0511b0 == null || !((Boolean) c0511b0.f7233f.f37071a.getValue()).booleanValue()) {
-            i();
+        C0561e0 c0561e0 = this.f28399v;
+        if (c0561e0 == null || !((Boolean) c0561e0.f8434f.f40419a.getValue()).booleanValue()) {
+            h();
             return;
         }
-        ((ComposeView) view).setContent(new e(-74787247, new B1(17, c0511b0), true));
-        InterfaceC1218v viewLifecycleOwner = getViewLifecycleOwner();
+        ((ComposeView) view).setContent(new e(-74787247, new C2536z1(19, c0561e0), true));
+        InterfaceC1250v viewLifecycleOwner = getViewLifecycleOwner();
         k.d(viewLifecycleOwner, "getViewLifecycleOwner(...)");
-        D.F(S.j(viewLifecycleOwner), null, null, new n(c0511b0, this, null, 7), 3);
+        D.F(S.j(viewLifecycleOwner), null, null, new p254r9.k(c0561e0, this, (Ee.e) null, 29), 3);
     }
 }

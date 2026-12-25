@@ -2,18 +2,18 @@ package com.huawei.hms.hatool;
 
 import android.text.TextUtils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class o0 {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static o0 f26081c;
+    private static o0 f25313c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f26082a;
+    private String f25314a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f26083b;
+    private String f25315b;
 
     private String b(String str) {
         return f() ? s7.a.d("analytics_keystore", str) : n.b(str, e());
@@ -30,17 +30,17 @@ public class o0 {
     }
 
     public static o0 d() {
-        if (f26081c == null) {
+        if (f25313c == null) {
             g();
         }
-        return f26081c;
+        return f25313c;
     }
 
     private String e() {
-        if (TextUtils.isEmpty(this.f26083b)) {
-            this.f26083b = new x().a();
+        if (TextUtils.isEmpty(this.f25315b)) {
+            this.f25315b = new x().a();
         }
-        return this.f26083b;
+        return this.f25315b;
     }
 
     private boolean f() {
@@ -48,16 +48,16 @@ public class o0 {
     }
 
     private static synchronized void g() {
-        if (f26081c == null) {
-            f26081c = new o0();
+        if (f25313c == null) {
+            f25313c = new o0();
         }
     }
 
     public String a() {
-        if (TextUtils.isEmpty(this.f26082a)) {
-            this.f26082a = c();
+        if (TextUtils.isEmpty(this.f25314a)) {
+            this.f25314a = c();
         }
-        return this.f26082a;
+        return this.f25314a;
     }
 
     private String a(String str) {
@@ -96,7 +96,7 @@ public class o0 {
     public void b() {
         String strC = t7.a.c(16);
         if (c(b(strC))) {
-            this.f26082a = strC;
+            this.f25314a = strC;
         }
     }
 }

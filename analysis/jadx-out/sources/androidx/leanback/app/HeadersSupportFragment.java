@@ -6,11 +6,11 @@ import android.graphics.drawable.GradientDrawable;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.FrameLayout;
-import androidx.leanback.widget.AbstractC1178f0;
-import androidx.leanback.widget.AbstractC1186n;
-import androidx.leanback.widget.C1184l;
-import androidx.leanback.widget.C1185m;
-import androidx.leanback.widget.C1189q;
+import androidx.leanback.widget.AbstractC1210f0;
+import androidx.leanback.widget.AbstractC1218n;
+import androidx.leanback.widget.C1216l;
+import androidx.leanback.widget.C1217m;
+import androidx.leanback.widget.C1221q;
 import androidx.leanback.widget.U;
 import androidx.leanback.widget.V;
 import androidx.leanback.widget.VerticalGridView;
@@ -18,33 +18,33 @@ import androidx.leanback.widget.h0;
 import androidx.leanback.widget.s0;
 import com.netease.uuremote.R;
 import com.tencent.mm.opensdk.modelmsg.WXMediaMessage;
-import p077f3.b0;
+import p079f3.b0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class HeadersSupportFragment extends BaseRowSupportFragment {
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public static final C1184l f19296p;
+    public static final C1216l f19837p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public static final s f19297q;
-    public C1163f j;
-    public C1163f k;
+    public static final s f19838q;
+    public C1195f j;
+    public C1195f k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public boolean f19298l = true;
+    public boolean f19839l = true;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public boolean f19299m = false;
+    public boolean f19840m = false;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final C f19300n = new C(this, 2);
+    public final C f19841n = new C(this, 2);
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final t f19301o = new t();
+    public final t f19842o = new t();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class NoOverlappingFrameLayout extends FrameLayout {
         @Override // android.view.View
         public final boolean hasOverlappingRendering() {
@@ -53,66 +53,66 @@ public class HeadersSupportFragment extends BaseRowSupportFragment {
     }
 
     static {
-        C1184l c1184l = new C1184l();
-        c1184l.a(AbstractC1186n.class, new C1185m());
-        c1184l.a(s0.class, new h0(R.layout.f28899c2, false));
-        c1184l.a(AbstractC1178f0.class, new h0(R.layout.ex, true));
-        f19296p = c1184l;
-        f19297q = new s();
+        C1216l c1216l = new C1216l();
+        c1216l.a(AbstractC1218n.class, new C1217m());
+        c1216l.a(s0.class, new h0(R.layout.c2, false));
+        c1216l.a(AbstractC1210f0.class, new h0(R.layout.ex, true));
+        f19837p = c1216l;
+        f19838q = new s();
     }
 
     public HeadersSupportFragment() {
-        C1184l c1184l = this.f19204d;
-        C1184l c1184l2 = f19296p;
-        if (c1184l != c1184l2) {
-            this.f19204d = c1184l2;
-            t();
+        C1216l c1216l = this.f19744d;
+        C1216l c1216l2 = f19837p;
+        if (c1216l != c1216l2) {
+            this.f19744d = c1216l2;
+            q();
         }
-        this.f19205e.f19683g = new C1189q();
+        this.f19745e.f20231g = new C1221q();
     }
 
     @Override // androidx.leanback.app.BaseRowSupportFragment
-    public final VerticalGridView h(View view) {
+    public final VerticalGridView g(View view) {
         return (VerticalGridView) view.findViewById(R.id.browse_headers);
     }
 
     @Override // androidx.leanback.app.BaseRowSupportFragment
-    public final int i() {
+    public final int h() {
         return R.layout.ch;
     }
 
     @Override // androidx.leanback.app.BaseRowSupportFragment
-    public final void k(b0 b0Var, int i10, int i11) {
-        C1163f c1163f = this.j;
-        if (c1163f != null) {
-            if (b0Var == null || i10 < 0) {
-                c1163f.d();
+    public final void j(b0 b0Var, int i7, int i10) {
+        C1195f c1195f = this.j;
+        if (c1195f != null) {
+            if (b0Var == null || i7 < 0) {
+                c1195f.d();
                 return;
             }
             U u10 = (U) b0Var;
-            if (u10.f19679w != null) {
+            if (u10.f20227w != null) {
                 throw new ClassCastException();
             }
-            c1163f.d();
+            c1195f.d();
         }
     }
 
     @Override // androidx.leanback.app.BaseRowSupportFragment
-    public final void l() {
+    public final void k() {
         VerticalGridView verticalGridView;
-        if (this.f19298l && (verticalGridView = this.f19203c) != null) {
+        if (this.f19839l && (verticalGridView = this.f19743c) != null) {
             verticalGridView.setDescendantFocusability(WXMediaMessage.NATIVE_GAME__THUMB_LIMIT);
             if (verticalGridView.hasFocus()) {
                 verticalGridView.requestFocus();
             }
         }
-        super.l();
+        super.k();
     }
 
     @Override // androidx.leanback.app.BaseRowSupportFragment, androidx.fragment.app.Fragment
     public void onViewCreated(View view, Bundle bundle) {
         super.onViewCreated(view, bundle);
-        VerticalGridView verticalGridView = this.f19203c;
+        VerticalGridView verticalGridView = this.f19743c;
         if (verticalGridView == null) {
             return;
         }
@@ -125,26 +125,26 @@ public class HeadersSupportFragment extends BaseRowSupportFragment {
                 ((GradientDrawable) background2).setColors(new int[]{0, color});
             }
         }
-        u();
+        s();
     }
 
     @Override // androidx.leanback.app.BaseRowSupportFragment
-    public final void t() {
-        super.t();
-        C c10 = this.f19300n;
-        V v5 = this.f19205e;
-        v5.f19684h = c10;
-        v5.f19681e = this.f19301o;
+    public final void q() {
+        super.q();
+        C c10 = this.f19841n;
+        V v5 = this.f19745e;
+        v5.f20232h = c10;
+        v5.f20229e = this.f19842o;
     }
 
-    public final void u() {
-        VerticalGridView verticalGridView = this.f19203c;
+    public final void s() {
+        VerticalGridView verticalGridView = this.f19743c;
         if (verticalGridView != null) {
-            getView().setVisibility(this.f19299m ? 8 : 0);
-            if (this.f19299m) {
+            getView().setVisibility(this.f19840m ? 8 : 0);
+            if (this.f19840m) {
                 return;
             }
-            if (this.f19298l) {
+            if (this.f19839l) {
                 verticalGridView.setChildrenVisibility(0);
             } else {
                 verticalGridView.setChildrenVisibility(4);

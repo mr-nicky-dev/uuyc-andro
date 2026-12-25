@@ -1,17 +1,17 @@
 package com.remote.streamer.push;
 
 import A0.AbstractC0055b;
-import Af.T;
-import Af.e0;
-import Af.i0;
-import Oe.f;
-import Oe.k;
-import p286u.AbstractC2594p;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.T;
+import Cf.e0;
+import Cf.i0;
+import Qe.f;
+import Qe.k;
+import p287u.AbstractC2552p;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class StreamerProfilerEnd extends PushMsg {
@@ -19,7 +19,7 @@ public final class StreamerProfilerEnd extends PushMsg {
     public static final Companion Companion = new Companion(null);
     private final StreamerProfilerData data;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -33,7 +33,7 @@ public final class StreamerProfilerEnd extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class StreamerProfilerData {
         public static final int $stable = 0;
@@ -42,7 +42,7 @@ public final class StreamerProfilerEnd extends PushMsg {
         private final String deviceId;
         private final String userDeviceId;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -60,30 +60,30 @@ public final class StreamerProfilerEnd extends PushMsg {
             this((String) null, (String) null, (String) null, 7, (f) null);
         }
 
-        public static /* synthetic */ StreamerProfilerData copy$default(StreamerProfilerData streamerProfilerData, String str, String str2, String str3, int i10, Object obj) {
-            if ((i10 & 1) != 0) {
+        public static /* synthetic */ StreamerProfilerData copy$default(StreamerProfilerData streamerProfilerData, String str, String str2, String str3, int i7, Object obj) {
+            if ((i7 & 1) != 0) {
                 str = streamerProfilerData.collectId;
             }
-            if ((i10 & 2) != 0) {
+            if ((i7 & 2) != 0) {
                 str2 = streamerProfilerData.userDeviceId;
             }
-            if ((i10 & 4) != 0) {
+            if ((i7 & 4) != 0) {
                 str3 = streamerProfilerData.deviceId;
             }
             return streamerProfilerData.copy(str, str2, str3);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(StreamerProfilerData streamerProfilerData, p371zf.b bVar, g gVar) {
-            if (bVar.g(gVar) || streamerProfilerData.collectId != null) {
-                bVar.p(gVar, 0, i0.f1636a, streamerProfilerData.collectId);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(StreamerProfilerData streamerProfilerData, Bf.b bVar, g gVar) {
+            if (bVar.p(gVar) || streamerProfilerData.collectId != null) {
+                bVar.A(gVar, 0, i0.f3915a, streamerProfilerData.collectId);
             }
-            if (bVar.g(gVar) || streamerProfilerData.userDeviceId != null) {
-                bVar.p(gVar, 1, i0.f1636a, streamerProfilerData.userDeviceId);
+            if (bVar.p(gVar) || streamerProfilerData.userDeviceId != null) {
+                bVar.A(gVar, 1, i0.f3915a, streamerProfilerData.userDeviceId);
             }
-            if (!bVar.g(gVar) && streamerProfilerData.deviceId == null) {
+            if (!bVar.p(gVar) && streamerProfilerData.deviceId == null) {
                 return;
             }
-            bVar.p(gVar, 2, i0.f1636a, streamerProfilerData.deviceId);
+            bVar.A(gVar, 2, i0.f3915a, streamerProfilerData.deviceId);
         }
 
         public final String component1() {
@@ -137,21 +137,21 @@ public final class StreamerProfilerEnd extends PushMsg {
         public String toString() {
             String str = this.collectId;
             String str2 = this.userDeviceId;
-            return AbstractC0055b.o(AbstractC2594p.i("StreamerProfilerData(collectId=", str, ", userDeviceId=", str2, ", deviceId="), this.deviceId, ")");
+            return AbstractC0055b.o(AbstractC2552p.i("StreamerProfilerData(collectId=", str, ", userDeviceId=", str2, ", deviceId="), this.deviceId, ")");
         }
 
-        public /* synthetic */ StreamerProfilerData(int i10, String str, String str2, String str3, e0 e0Var) {
-            if ((i10 & 1) == 0) {
+        public /* synthetic */ StreamerProfilerData(int i7, String str, String str2, String str3, e0 e0Var) {
+            if ((i7 & 1) == 0) {
                 this.collectId = null;
             } else {
                 this.collectId = str;
             }
-            if ((i10 & 2) == 0) {
+            if ((i7 & 2) == 0) {
                 this.userDeviceId = null;
             } else {
                 this.userDeviceId = str2;
             }
-            if ((i10 & 4) == 0) {
+            if ((i7 & 4) == 0) {
                 this.deviceId = null;
             } else {
                 this.deviceId = str3;
@@ -164,8 +164,8 @@ public final class StreamerProfilerEnd extends PushMsg {
             this.deviceId = str3;
         }
 
-        public /* synthetic */ StreamerProfilerData(String str, String str2, String str3, int i10, f fVar) {
-            this((i10 & 1) != 0 ? null : str, (i10 & 2) != 0 ? null : str2, (i10 & 4) != 0 ? null : str3);
+        public /* synthetic */ StreamerProfilerData(String str, String str2, String str3, int i7, f fVar) {
+            this((i7 & 1) != 0 ? null : str, (i7 & 2) != 0 ? null : str2, (i7 & 4) != 0 ? null : str3);
         }
 
         public static /* synthetic */ void getCollectId$annotations() {
@@ -179,25 +179,25 @@ public final class StreamerProfilerEnd extends PushMsg {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ StreamerProfilerEnd(int i10, StreamerProfilerData streamerProfilerData, e0 e0Var) {
-        super(i10, e0Var);
-        if (1 != (i10 & 1)) {
-            T.g(i10, 1, StreamerProfilerEnd$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ StreamerProfilerEnd(int i7, StreamerProfilerData streamerProfilerData, e0 e0Var) {
+        super(i7, e0Var);
+        if (1 != (i7 & 1)) {
+            T.g(i7, 1, StreamerProfilerEnd$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
         this.data = streamerProfilerData;
     }
 
-    public static /* synthetic */ StreamerProfilerEnd copy$default(StreamerProfilerEnd streamerProfilerEnd, StreamerProfilerData streamerProfilerData, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ StreamerProfilerEnd copy$default(StreamerProfilerEnd streamerProfilerEnd, StreamerProfilerData streamerProfilerData, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             streamerProfilerData = streamerProfilerEnd.data;
         }
         return streamerProfilerEnd.copy(streamerProfilerData);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(StreamerProfilerEnd streamerProfilerEnd, p371zf.b bVar, g gVar) {
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(StreamerProfilerEnd streamerProfilerEnd, Bf.b bVar, g gVar) {
         PushMsg.write$Self(streamerProfilerEnd, bVar, gVar);
-        bVar.D(gVar, 0, StreamerProfilerEnd$StreamerProfilerData$$serializer.INSTANCE, streamerProfilerEnd.data);
+        bVar.r(gVar, 0, StreamerProfilerEnd$StreamerProfilerData$$serializer.INSTANCE, streamerProfilerEnd.data);
     }
 
     public final StreamerProfilerData component1() {

@@ -1,6 +1,7 @@
 package com.tencent.mmkv;
 
 import H.b;
+import Z4.a;
 import android.app.ActivityManager;
 import android.app.Application;
 import android.content.ComponentName;
@@ -25,53 +26,53 @@ import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import p131ie.c;
-import p131ie.d;
+import p157ke.c;
+import p157ke.d;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class MMKV implements SharedPreferences, SharedPreferences.Editor {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final EnumMap f30338a;
+    public static final EnumMap f29555a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final EnumMap f30339b;
+    public static final EnumMap f29556b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final c[] f30340c;
+    public static final c[] f29557c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final HashSet f30341d;
+    public static final HashSet f29558d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static String f30342e;
+    public static String f29559e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static boolean f30343f;
+    public static boolean f29560f;
     private final long nativeHandle;
 
     static {
         EnumMap enumMap = new EnumMap(d.class);
-        f30338a = enumMap;
-        enumMap.put(d.f37710a, 0);
-        enumMap.put(d.f37711b, 1);
+        f29555a = enumMap;
+        enumMap.put(d.f40396a, 0);
+        enumMap.put(d.f40397b, 1);
         EnumMap enumMap2 = new EnumMap(c.class);
-        f30339b = enumMap2;
-        c cVar = c.f37704a;
+        f29556b = enumMap2;
+        c cVar = c.f40390a;
         enumMap2.put(cVar, 0);
-        c cVar2 = c.f37705b;
+        c cVar2 = c.f40391b;
         enumMap2.put(cVar2, 1);
-        c cVar3 = c.f37706c;
+        c cVar3 = c.f40392c;
         enumMap2.put(cVar3, 2);
-        c cVar4 = c.f37707d;
+        c cVar4 = c.f40393d;
         enumMap2.put(cVar4, 3);
-        c cVar5 = c.f37708e;
+        c cVar5 = c.f40394e;
         enumMap2.put(cVar5, 4);
-        f30340c = new c[]{cVar, cVar2, cVar3, cVar4, cVar5};
-        f30341d = new HashSet();
-        f30342e = null;
-        f30343f = true;
+        f29557c = new c[]{cVar, cVar2, cVar3, cVar4, cVar5};
+        f29558d = new HashSet();
+        f29559e = null;
+        f29560f = true;
         new HashMap();
     }
 
@@ -80,15 +81,15 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
     }
 
     public static void a(Context context, String str, c cVar) {
-        int i10 = 2;
+        int i7 = 2;
         if ((context.getApplicationInfo().flags & 2) == 0) {
-            synchronized (f30341d) {
-                f30343f = false;
+            synchronized (f29558d) {
+                f29560f = false;
             }
             Log.i("MMKV", "Disable checkProcessMode()");
         } else {
-            synchronized (f30341d) {
-                f30343f = true;
+            synchronized (f29558d) {
+                f29560f = true;
             }
             Log.i("MMKV", "Enable checkProcessMode()");
         }
@@ -96,18 +97,18 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
         System.loadLibrary("mmkv");
         int iOrdinal = cVar.ordinal();
         if (iOrdinal == 0) {
-            i10 = 0;
+            i7 = 0;
         } else if (iOrdinal != 2) {
-            i10 = 3;
+            i7 = 3;
             if (iOrdinal != 3) {
-                i10 = 4;
+                i7 = 4;
                 if (iOrdinal != 4) {
-                    i10 = 1;
+                    i7 = 1;
                 }
             }
         }
-        jniInitialize(str, absolutePath, i10, false);
-        f30342e = str;
+        jniInitialize(str, absolutePath, i7, false);
+        f29559e = str;
     }
 
     private native long actualSize(long j);
@@ -115,17 +116,17 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
     private native String[] allKeys(long j, boolean z);
 
     /* JADX WARN: Code duplicated, block: B:56:0x00d2  */
-    public static MMKV b(Context context, String str, String str2, int i10, int i11) {
-        int i12;
+    public static MMKV b(Context context, String str, String str2, int i7, int i10) {
+        int i11;
         String str3;
         ProviderInfo providerInfo;
         String str4;
         List<ActivityManager.RunningAppProcessInfo> runningAppProcesses;
-        if (f30342e == null) {
+        if (f29559e == null) {
             throw new IllegalStateException("You should Call MMKV.initialize() first.");
         }
         int iMyPid = Process.myPid();
-        Uri uri = MMKVContentProvider.f30344a;
+        Uri uri = MMKVContentProvider.f29561a;
         MMKV mmkv = null;
         String str5 = "";
         if (iMyPid != Process.myPid()) {
@@ -138,9 +139,9 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
                     }
                 }
             }
-        } else if (TextUtils.isEmpty(p179m5.c.f41571a)) {
+        } else if (TextUtils.isEmpty(a.f16588a)) {
             String processName = Build.VERSION.SDK_INT >= 28 ? Application.getProcessName() : "";
-            p179m5.c.f41571a = processName;
+            a.f16588a = processName;
             if (TextUtils.isEmpty(processName)) {
                 try {
                     Method declaredMethod = Class.forName("android.app.ActivityThread").getDeclaredMethod("currentProcessName", null);
@@ -150,7 +151,7 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
                 } catch (Throwable th) {
                     th.printStackTrace();
                 }
-                p179m5.c.f41571a = str4;
+                a.f16588a = str4;
                 if (TextUtils.isEmpty(str4)) {
                     int iMyPid2 = Process.myPid();
                     ActivityManager activityManager2 = (ActivityManager) context.getSystemService(PushConstants.INTENT_ACTIVITY_NAME);
@@ -162,25 +163,25 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
                             }
                         }
                     }
-                    p179m5.c.f41571a = str5;
+                    a.f16588a = str5;
                 } else {
-                    str5 = p179m5.c.f41571a;
+                    str5 = a.f16588a;
                 }
             } else {
-                str5 = p179m5.c.f41571a;
+                str5 = a.f16588a;
             }
         } else {
-            str5 = p179m5.c.f41571a;
+            str5 = a.f16588a;
         }
-        c cVar = c.f37707d;
+        c cVar = c.f40393d;
         if (str5 == null || str5.length() == 0) {
             e(cVar, "process name detect fail, try again later");
             throw new IllegalStateException("process name detect fail, try again later");
         }
         boolean zContains = str5.contains(Constants.COLON_SEPARATOR);
-        c cVar2 = c.f37705b;
+        c cVar2 = c.f40391b;
         if (zContains) {
-            Uri uri2 = MMKVContentProvider.f30344a;
+            Uri uri2 = MMKVContentProvider.f29561a;
             if (uri2 == null) {
                 if (context == null) {
                     uri2 = null;
@@ -196,7 +197,7 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
                         uri2 = null;
                     } else {
                         uri2 = Uri.parse("content://".concat(str3));
-                        MMKVContentProvider.f30344a = uri2;
+                        MMKVContentProvider.f29561a = uri2;
                     }
                 }
             }
@@ -206,8 +207,8 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
             }
             e(cVar2, "getting parcelable mmkv in process, Uri = " + uri2);
             Bundle bundle = new Bundle();
-            bundle.putInt("KEY_SIZE", i10);
-            bundle.putInt("KEY_MODE", i11);
+            bundle.putInt("KEY_SIZE", i7);
+            bundle.putInt("KEY_MODE", i10);
             if (str2 != null) {
                 bundle.putString("KEY_CRYPT", str2);
             }
@@ -216,10 +217,10 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
                 bundleCall.setClassLoader(ParcelableMMKV.class.getClassLoader());
                 ParcelableMMKV parcelableMMKV = (ParcelableMMKV) bundleCall.getParcelable("KEY");
                 if (parcelableMMKV != null) {
-                    int i13 = parcelableMMKV.f30346b;
-                    if (i13 >= 0 && (i12 = parcelableMMKV.f30347c) >= 0) {
-                        String str6 = parcelableMMKV.f30345a;
-                        long mMKVWithAshmemFD = getMMKVWithAshmemFD(str6, i13, i12, parcelableMMKV.f30348d);
+                    int i12 = parcelableMMKV.f29563b;
+                    if (i12 >= 0 && (i11 = parcelableMMKV.f29564c) >= 0) {
+                        String str6 = parcelableMMKV.f29562a;
+                        long mMKVWithAshmemFD = getMMKVWithAshmemFD(str6, i12, i11, parcelableMMKV.f29565d);
                         if (mMKVWithAshmemFD == 0) {
                             throw new RuntimeException(b.h("Fail to create an ashmem MMKV instance [", str6, "] in JNI"));
                         }
@@ -233,7 +234,7 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
             }
         }
         e(cVar2, "getting mmkv in main process");
-        long mMKVWithIDAndSize = getMMKVWithIDAndSize(str, i10, i11 | 8, str2);
+        long mMKVWithIDAndSize = getMMKVWithIDAndSize(str, i7, i10 | 8, str2);
         if (mMKVWithIDAndSize != 0) {
             return new MMKV(mMKVWithIDAndSize);
         }
@@ -244,24 +245,24 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
 
     public static native boolean backupOneToDirectory(String str, String str2, String str3);
 
-    public static MMKV c(int i10, String str) {
+    public static MMKV c(int i7, String str) {
         String str2;
-        if (f30342e == null) {
+        if (f29559e == null) {
             throw new IllegalStateException("You should Call MMKV.initialize() first.");
         }
-        long mMKVWithID = getMMKVWithID(str, i10, null, null, 0L);
+        long mMKVWithID = getMMKVWithID(str, i7, null, null, 0L);
         if (mMKVWithID == 0) {
             throw new RuntimeException(b.h("Fail to create an MMKV instance [", str, "] in JNI"));
         }
-        if (!f30343f) {
+        if (!f29560f) {
             return new MMKV(mMKVWithID);
         }
-        HashSet hashSet = f30341d;
+        HashSet hashSet = f29558d;
         synchronized (hashSet) {
             try {
                 if (!hashSet.contains(Long.valueOf(mMKVWithID))) {
                     if (!checkProcessMode(mMKVWithID)) {
-                        if (i10 == 1) {
+                        if (i7 == 1) {
                             str2 = "Opening a multi-process MMKV instance [" + str + "] with SINGLE_PROCESS_MODE!";
                         } else {
                             str2 = ("Opening an MMKV instance [" + str + "] with MULTI_PROCESS_MODE, ") + "while it's already been opened with SINGLE_PROCESS_MODE by someone somewhere else!";
@@ -283,7 +284,7 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
 
     private native long count(long j, boolean z);
 
-    private static native long createNB(int i10);
+    private static native long createNB(int i7);
 
     private native boolean decodeBool(long j, String str, boolean z);
 
@@ -293,7 +294,7 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
 
     private native float decodeFloat(long j, String str, float f10);
 
-    private native int decodeInt(long j, String str, int i10);
+    private native int decodeInt(long j, String str, int i7);
 
     private native long decodeLong(long j, String str, long j10);
 
@@ -301,54 +302,54 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
 
     private native String[] decodeStringSet(long j, String str);
 
-    private static native void destroyNB(long j, int i10);
+    private static native void destroyNB(long j, int i7);
 
     public static void e(c cVar, String str) {
         StackTraceElement[] stackTrace = Thread.currentThread().getStackTrace();
         StackTraceElement stackTraceElement = stackTrace[stackTrace.length - 1];
-        Integer num = (Integer) f30339b.get(cVar);
+        Integer num = (Integer) f29556b.get(cVar);
         mmkvLogImp(num == null ? 0 : num.intValue(), stackTraceElement.getFileName(), stackTraceElement.getLineNumber(), stackTraceElement.getMethodName(), str);
     }
 
     private native boolean encodeBool(long j, String str, boolean z);
 
-    private native boolean encodeBool_2(long j, String str, boolean z, int i10);
+    private native boolean encodeBool_2(long j, String str, boolean z, int i7);
 
     private native boolean encodeBytes(long j, String str, byte[] bArr);
 
-    private native boolean encodeBytes_2(long j, String str, byte[] bArr, int i10);
+    private native boolean encodeBytes_2(long j, String str, byte[] bArr, int i7);
 
     private native boolean encodeDouble(long j, String str, double d9);
 
-    private native boolean encodeDouble_2(long j, String str, double d9, int i10);
+    private native boolean encodeDouble_2(long j, String str, double d9, int i7);
 
     private native boolean encodeFloat(long j, String str, float f10);
 
-    private native boolean encodeFloat_2(long j, String str, float f10, int i10);
+    private native boolean encodeFloat_2(long j, String str, float f10, int i7);
 
-    private native boolean encodeInt(long j, String str, int i10);
+    private native boolean encodeInt(long j, String str, int i7);
 
-    private native boolean encodeInt_2(long j, String str, int i10, int i11);
+    private native boolean encodeInt_2(long j, String str, int i7, int i10);
 
     private native boolean encodeLong(long j, String str, long j10);
 
-    private native boolean encodeLong_2(long j, String str, long j10, int i10);
+    private native boolean encodeLong_2(long j, String str, long j10, int i7);
 
     private native boolean encodeSet(long j, String str, String[] strArr);
 
-    private native boolean encodeSet_2(long j, String str, String[] strArr, int i10);
+    private native boolean encodeSet_2(long j, String str, String[] strArr, int i7);
 
     private native boolean encodeString(long j, String str, String str2);
 
-    private native boolean encodeString_2(long j, String str, String str2, int i10);
+    private native boolean encodeString_2(long j, String str, String str2, int i7);
 
-    private static native long getDefaultMMKV(int i10, String str);
+    private static native long getDefaultMMKV(int i7, String str);
 
-    private static native long getMMKVWithAshmemFD(String str, int i10, int i11, String str2);
+    private static native long getMMKVWithAshmemFD(String str, int i7, int i10, String str2);
 
-    private static native long getMMKVWithID(String str, int i10, String str2, String str3, long j);
+    private static native long getMMKVWithID(String str, int i7, String str2, String str3, long j);
 
-    private static native long getMMKVWithIDAndSize(String str, int i10, int i11, String str2);
+    private static native long getMMKVWithIDAndSize(String str, int i7, int i10, String str2);
 
     private native boolean isCompareBeforeSetEnabled();
 
@@ -360,10 +361,10 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
 
     public static native boolean isFileValid(String str, String str2);
 
-    private static native void jniInitialize(String str, String str2, int i10, boolean z);
+    private static native void jniInitialize(String str, String str2, int i7, boolean z);
 
-    private static void mmkvLogImp(int i10, String str, int i11, String str2, String str3) {
-        int iOrdinal = f30340c[i10].ordinal();
+    private static void mmkvLogImp(int i7, String str, int i10, String str2, String str3) {
+        int iOrdinal = f29557c[i7].ordinal();
         if (iOrdinal == 0) {
             Log.d("MMKV", str3);
             return;
@@ -389,10 +390,10 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
         StringBuilder sb2 = new StringBuilder("Recover strategic for ");
         sb2.append(str);
         sb2.append(" is ");
-        d dVar = d.f37710a;
+        d dVar = d.f40396a;
         sb2.append(dVar);
-        e(c.f37705b, sb2.toString());
-        Integer num = (Integer) f30338a.get(dVar);
+        e(c.f40391b, sb2.toString());
+        Integer num = (Integer) f29555a.get(dVar);
         if (num == null) {
             return 0;
         }
@@ -403,10 +404,10 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
         StringBuilder sb2 = new StringBuilder("Recover strategic for ");
         sb2.append(str);
         sb2.append(" is ");
-        d dVar = d.f37710a;
+        d dVar = d.f40396a;
         sb2.append(dVar);
-        e(c.f37705b, sb2.toString());
-        Integer num = (Integer) f30338a.get(dVar);
+        e(c.f40391b, sb2.toString());
+        Integer num = (Integer) f29555a.get(dVar);
         if (num == null) {
             return 0;
         }
@@ -425,7 +426,7 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
 
     private static native void setCallbackHandler(boolean z, boolean z2);
 
-    private static native void setLogLevel(int i10);
+    private static native void setLogLevel(int i7);
 
     private static native void setWantsContentChangeNotify(boolean z);
 
@@ -437,7 +438,7 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
 
     public static native String version();
 
-    private native int writeValueToNB(long j, String str, long j10, int i10);
+    private native int writeValueToNB(long j, String str, long j10, int i7);
 
     @Override // android.content.SharedPreferences.Editor
     public final void apply() {
@@ -487,7 +488,7 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
 
     public native void disableCompareBeforeSet();
 
-    public native boolean enableAutoKeyExpire(int i10);
+    public native boolean enableAutoKeyExpire(int i7);
 
     @Override // android.content.SharedPreferences
     public final Map getAll() {
@@ -505,8 +506,8 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
     }
 
     @Override // android.content.SharedPreferences
-    public final int getInt(String str, int i10) {
-        return decodeInt(this.nativeHandle, str, i10);
+    public final int getInt(String str, int i7) {
+        return decodeInt(this.nativeHandle, str, i7);
     }
 
     @Override // android.content.SharedPreferences
@@ -550,8 +551,8 @@ public class MMKV implements SharedPreferences, SharedPreferences.Editor {
     }
 
     @Override // android.content.SharedPreferences.Editor
-    public final SharedPreferences.Editor putInt(String str, int i10) {
-        encodeInt(this.nativeHandle, str, i10);
+    public final SharedPreferences.Editor putInt(String str, int i7) {
+        encodeInt(this.nativeHandle, str, i7);
         return this;
     }
 

@@ -1,13 +1,13 @@
 .class public interface abstract Lg3/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/os/IInterface;
 
 
 # static fields
-.field public static final k:Ljava/lang/String;
+.field public static final j:Ljava/lang/String;
 
 
 # direct methods
@@ -23,7 +23,7 @@
 
     .line 4
     .line 5
-    const-string v2, "androidx$room$IMultiInstanceInvalidationService"
+    const-string v2, "androidx$room$IMultiInstanceInvalidationCallback"
 
     .line 6
     .line 7
@@ -35,9 +35,14 @@
     move-result-object v0
 
     .line 11
-    sput-object v0, Lg3/f;->k:Ljava/lang/String;
+    sput-object v0, Lg3/f;->j:Ljava/lang/String;
 
     .line 12
     .line 13
     return-void
+.end method
+
+
+# virtual methods
+.method public abstract a([Ljava/lang/String;)V
 .end method

@@ -1,10 +1,10 @@
 .class public final Ls4/a;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public a:LNe/f;
+.field public a:LPe/f;
 
 .field public b:Ljava/lang/Object;
 
@@ -40,7 +40,7 @@
     const/4 p1, 0x0
 
     .line 11
-    invoke-static {p1, p1, p1, p0}, Ls4/b;->a(LGf/u;Lp4/p;Lna/e;LEe/c;)Ljava/lang/Object;
+    invoke-static {p1, p1, p1, p0}, Ls4/b;->a(LIf/u;Lp4/p;Lna/g;LGe/c;)Ljava/lang/Object;
 
     .line 12
     .line 13

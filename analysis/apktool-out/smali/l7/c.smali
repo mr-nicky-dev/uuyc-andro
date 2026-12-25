@@ -219,7 +219,7 @@
     move-result-object v1
 
     .line 28
-    new-instance v3, LI4/c;
+    new-instance v3, LI4/d;
 
     .line 29
     .line 30
@@ -227,7 +227,7 @@
 
     .line 31
     .line 32
-    invoke-direct {v3, v1, v4}, LI4/c;-><init>(Ljava/io/InputStream;Ljava/lang/String;)V
+    invoke-direct {v3, v1, v4}, LI4/d;-><init>(Ljava/io/InputStream;Ljava/lang/String;)V
 
     .line 33
     .line 34
@@ -352,7 +352,7 @@
     move-result-object v2
 
     .line 93
-    invoke-static {v1, v2}, La/a;->s(Ljava/lang/String;Ljava/lang/String;)Lj7/b;
+    invoke-static {v1, v2}, Lio/sentry/config/a;->p(Ljava/lang/String;Ljava/lang/String;)Lj7/b;
 
     .line 94
     .line 95

@@ -1,32 +1,34 @@
 .class public final Le7/t;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public a:Le7/v;
+.field public a:Le7/u;
 
 .field public b:Le7/d;
 
 .field public c:Ljava/lang/String;
 
-.field public synthetic d:Ljava/lang/Object;
+.field public d:Ljava/io/ByteArrayInputStream;
 
-.field public final synthetic e:Le7/v;
+.field public synthetic e:Ljava/lang/Object;
 
-.field public f:I
+.field public final synthetic f:Le7/u;
+
+.field public g:I
 
 
 # direct methods
-.method public constructor <init>(Le7/v;LEe/c;)V
+.method public constructor <init>(Le7/u;LGe/c;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Le7/t;->e:Le7/v;
+    iput-object p1, p0, Le7/t;->f:Le7/u;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
     .line 4
     .line 5
@@ -40,11 +42,11 @@
     .locals 1
 
     .line 1
-    iput-object p1, p0, Le7/t;->d:Ljava/lang/Object;
+    iput-object p1, p0, Le7/t;->e:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget p1, p0, Le7/t;->f:I
+    iget p1, p0, Le7/t;->g:I
 
     .line 4
     .line 5
@@ -55,18 +57,18 @@
     or-int/2addr p1, v0
 
     .line 8
-    iput p1, p0, Le7/t;->f:I
+    iput p1, p0, Le7/t;->g:I
 
     .line 9
     .line 10
-    iget-object p1, p0, Le7/t;->e:Le7/v;
+    iget-object p1, p0, Le7/t;->f:Le7/u;
 
     .line 11
     .line 12
     const/4 v0, 0x0
 
     .line 13
-    invoke-virtual {p1, v0, v0, p0}, Le7/v;->a(Le7/d;Ljava/lang/String;LEe/c;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, v0, v0, p0}, Le7/u;->c(Le7/d;Ljava/lang/String;Ljava/io/ByteArrayInputStream;LGe/c;)Ljava/lang/Object;
 
     .line 14
     .line 15

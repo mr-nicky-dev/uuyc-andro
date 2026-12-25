@@ -1,9 +1,9 @@
 .class public abstract LH4/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LB4/f;
+.implements LB4/e;
 .implements LC4/a;
 .implements LE4/f;
 
@@ -45,7 +45,7 @@
 
 .field public final p:LH4/e;
 
-.field public final q:Lr8/d;
+.field public final q:Lr8/c;
 
 .field public final r:LC4/i;
 
@@ -400,7 +400,7 @@
     .line 172
     .line 173
     .line 174
-    if-eqz p1, :cond_3
+    if-eqz p1, :cond_2
 
     .line 175
     .line 176
@@ -412,441 +412,288 @@
     move-result p2
 
     .line 180
-    if-nez p2, :cond_3
+    if-nez p2, :cond_2
 
     .line 181
     .line 182
-    new-instance p2, Lr8/d;
+    new-instance p2, Lr8/c;
 
     .line 183
     .line 184
-    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p2, p1}, Lr8/c;-><init>(Ljava/util/List;)V
 
     .line 185
     .line 186
     .line 187
-    iput-object p1, p2, Lr8/d;->c:Ljava/lang/Object;
+    iput-object p2, p0, LH4/b;->q:Lr8/c;
 
     .line 188
     .line 189
-    new-instance v0, Ljava/util/ArrayList;
+    iget-object p1, p2, Lr8/c;->b:Ljava/lang/Object;
 
     .line 190
     .line 191
-    invoke-interface {p1}, Ljava/util/List;->size()I
+    check-cast p1, Ljava/util/ArrayList;
 
     .line 192
     .line 193
+    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
     .line 194
-    move-result v1
-
     .line 195
-    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
-
     .line 196
-    .line 197
-    .line 198
-    iput-object v0, p2, Lr8/d;->a:Ljava/lang/Object;
+    move-result-object p1
 
+    .line 197
+    :goto_1
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 198
     .line 199
     .line 200
-    new-instance v0, Ljava/util/ArrayList;
+    move-result p2
 
     .line 201
-    .line 202
-    invoke-interface {p1}, Ljava/util/List;->size()I
+    if-eqz p2, :cond_1
 
+    .line 202
     .line 203
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
     .line 204
     .line 205
-    move-result v1
-
     .line 206
-    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
+    move-result-object p2
 
     .line 207
+    check-cast p2, LC4/e;
+
     .line 208
     .line 209
-    iput-object v0, p2, Lr8/d;->b:Ljava/lang/Object;
+    invoke-virtual {p2, p0}, LC4/e;->a(LC4/a;)V
 
     .line 210
     .line 211
-    const/4 v0, 0x0
-
     .line 212
-    :goto_1
-    invoke-interface {p1}, Ljava/util/List;->size()I
-
-    .line 213
-    .line 214
-    .line 215
-    move-result v1
-
-    .line 216
-    if-ge v0, v1, :cond_1
-
-    .line 217
-    .line 218
-    iget-object v1, p2, Lr8/d;->a:Ljava/lang/Object;
-
-    .line 219
-    .line 220
-    check-cast v1, Ljava/util/ArrayList;
-
-    .line 221
-    .line 222
-    invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 223
-    .line 224
-    .line 225
-    move-result-object v3
-
-    .line 226
-    check-cast v3, LG4/f;
-
-    .line 227
-    .line 228
-    iget-object v3, v3, LG4/f;->b:LF4/a;
-
-    .line 229
-    .line 230
-    new-instance v4, LC4/n;
-
-    .line 231
-    .line 232
-    iget-object v3, v3, LF4/f;->b:Ljava/lang/Object;
-
-    .line 233
-    .line 234
-    check-cast v3, Ljava/util/List;
-
-    .line 235
-    .line 236
-    invoke-direct {v4, v3}, LC4/n;-><init>(Ljava/util/List;)V
-
-    .line 237
-    .line 238
-    .line 239
-    invoke-virtual {v1, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 240
-    .line 241
-    .line 242
-    invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 243
-    .line 244
-    .line 245
-    move-result-object v1
-
-    .line 246
-    check-cast v1, LG4/f;
-
-    .line 247
-    .line 248
-    iget-object v1, v1, LG4/f;->c:LF4/a;
-
-    .line 249
-    .line 250
-    iget-object v3, p2, Lr8/d;->b:Ljava/lang/Object;
-
-    .line 251
-    .line 252
-    check-cast v3, Ljava/util/ArrayList;
-
-    .line 253
-    .line 254
-    invoke-virtual {v1}, LF4/a;->a()LC4/e;
-
-    .line 255
-    .line 256
-    .line 257
-    move-result-object v1
-
-    .line 258
-    invoke-virtual {v3, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 259
-    .line 260
-    .line 261
-    add-int/lit8 v0, v0, 0x1
-
-    .line 262
-    .line 263
     goto :goto_1
 
-    .line 264
+    .line 213
     :cond_1
-    iput-object p2, p0, LH4/b;->q:Lr8/d;
+    iget-object p1, p0, LH4/b;->q:Lr8/c;
 
-    .line 265
-    .line 266
-    iget-object p1, p2, Lr8/d;->a:Ljava/lang/Object;
+    .line 214
+    .line 215
+    iget-object p1, p1, Lr8/c;->c:Ljava/lang/Object;
 
-    .line 267
-    .line 268
+    .line 216
+    .line 217
     check-cast p1, Ljava/util/ArrayList;
 
-    .line 269
-    .line 270
+    .line 218
+    .line 219
     invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
-    .line 271
-    .line 272
-    .line 273
+    .line 220
+    .line 221
+    .line 222
     move-result-object p1
 
-    .line 274
+    .line 223
     :goto_2
     invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
-    .line 275
-    .line 276
-    .line 277
+    .line 224
+    .line 225
+    .line 226
     move-result p2
 
-    .line 278
+    .line 227
     if-eqz p2, :cond_2
 
-    .line 279
-    .line 280
+    .line 228
+    .line 229
     invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    .line 281
-    .line 282
-    .line 283
+    .line 230
+    .line 231
+    .line 232
     move-result-object p2
 
-    .line 284
+    .line 233
     check-cast p2, LC4/e;
 
-    .line 285
-    .line 286
+    .line 234
+    .line 235
+    invoke-virtual {p0, p2}, LH4/b;->d(LC4/e;)V
+
+    .line 236
+    .line 237
+    .line 238
     invoke-virtual {p2, p0}, LC4/e;->a(LC4/a;)V
 
-    .line 287
-    .line 288
-    .line 289
+    .line 239
+    .line 240
+    .line 241
     goto :goto_2
 
-    .line 290
+    .line 242
     :cond_2
-    iget-object p1, p0, LH4/b;->q:Lr8/d;
+    iget-object p1, p0, LH4/b;->p:LH4/e;
 
-    .line 291
-    .line 292
-    iget-object p1, p1, Lr8/d;->b:Ljava/lang/Object;
+    .line 243
+    .line 244
+    iget-object p2, p1, LH4/e;->t:Ljava/util/List;
 
-    .line 293
-    .line 294
-    check-cast p1, Ljava/util/ArrayList;
+    .line 245
+    .line 246
+    invoke-interface {p2}, Ljava/util/List;->isEmpty()Z
 
-    .line 295
-    .line 296
-    invoke-virtual {p1}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    .line 297
-    .line 298
-    .line 299
-    move-result-object p1
-
-    .line 300
-    :goto_3
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 301
-    .line 302
-    .line 303
+    .line 247
+    .line 248
+    .line 249
     move-result p2
 
+    .line 250
+    if-nez p2, :cond_5
+
+    .line 251
+    .line 252
+    new-instance p2, LC4/i;
+
+    .line 253
+    .line 254
+    iget-object p1, p1, LH4/e;->t:Ljava/util/List;
+
+    .line 255
+    .line 256
+    invoke-direct {p2, p1}, LC4/e;-><init>(Ljava/util/List;)V
+
+    .line 257
+    .line 258
+    .line 259
+    iput-object p2, p0, LH4/b;->r:LC4/i;
+
+    .line 260
+    .line 261
+    iput-boolean v2, p2, LC4/e;->b:Z
+
+    .line 262
+    .line 263
+    new-instance p1, LH4/a;
+
+    .line 264
+    .line 265
+    invoke-direct {p1, p0}, LH4/a;-><init>(LH4/b;)V
+
+    .line 266
+    .line 267
+    .line 268
+    invoke-virtual {p2, p1}, LC4/e;->a(LC4/a;)V
+
+    .line 269
+    .line 270
+    .line 271
+    iget-object p1, p0, LH4/b;->r:LC4/i;
+
+    .line 272
+    .line 273
+    invoke-virtual {p1}, LC4/e;->e()Ljava/lang/Object;
+
+    .line 274
+    .line 275
+    .line 276
+    move-result-object p1
+
+    .line 277
+    check-cast p1, Ljava/lang/Float;
+
+    .line 278
+    .line 279
+    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+
+    .line 280
+    .line 281
+    .line 282
+    move-result p1
+
+    .line 283
+    const/high16 p2, 0x3f800000    # 1.0f
+
+    .line 284
+    .line 285
+    cmpl-float p1, p1, p2
+
+    .line 286
+    .line 287
+    if-nez p1, :cond_3
+
+    .line 288
+    .line 289
+    goto :goto_3
+
+    .line 290
+    :cond_3
+    const/4 v2, 0x0
+
+    .line 291
+    :goto_3
+    iget-boolean p1, p0, LH4/b;->x:Z
+
+    .line 292
+    .line 293
+    if-eq v2, p1, :cond_4
+
+    .line 294
+    .line 295
+    iput-boolean v2, p0, LH4/b;->x:Z
+
+    .line 296
+    .line 297
+    iget-object p1, p0, LH4/b;->o:Lz4/s;
+
+    .line 298
+    .line 299
+    invoke-virtual {p1}, Lz4/s;->invalidateSelf()V
+
+    .line 300
+    .line 301
+    .line 302
+    :cond_4
+    iget-object p1, p0, LH4/b;->r:LC4/i;
+
+    .line 303
     .line 304
-    if-eqz p2, :cond_3
+    invoke-virtual {p0, p1}, LH4/b;->d(LC4/e;)V
 
     .line 305
     .line 306
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
     .line 307
-    .line 308
-    .line 309
-    move-result-object p2
+    return-void
 
+    .line 308
+    :cond_5
+    iget-boolean p1, p0, LH4/b;->x:Z
+
+    .line 309
     .line 310
-    check-cast p2, LC4/e;
+    if-eq v2, p1, :cond_6
 
     .line 311
     .line 312
-    invoke-virtual {p0, p2}, LH4/b;->d(LC4/e;)V
+    iput-boolean v2, p0, LH4/b;->x:Z
 
     .line 313
     .line 314
-    .line 315
-    invoke-virtual {p2, p0}, LC4/e;->a(LC4/a;)V
+    iget-object p1, p0, LH4/b;->o:Lz4/s;
 
+    .line 315
     .line 316
+    invoke-virtual {p1}, Lz4/s;->invalidateSelf()V
+
     .line 317
     .line 318
-    goto :goto_3
-
     .line 319
-    :cond_3
-    iget-object p1, p0, LH4/b;->p:LH4/e;
-
-    .line 320
-    .line 321
-    iget-object p2, p1, LH4/e;->t:Ljava/util/List;
-
-    .line 322
-    .line 323
-    invoke-interface {p2}, Ljava/util/List;->isEmpty()Z
-
-    .line 324
-    .line 325
-    .line 326
-    move-result p2
-
-    .line 327
-    if-nez p2, :cond_6
-
-    .line 328
-    .line 329
-    new-instance p2, LC4/i;
-
-    .line 330
-    .line 331
-    iget-object p1, p1, LH4/e;->t:Ljava/util/List;
-
-    .line 332
-    .line 333
-    invoke-direct {p2, p1}, LC4/e;-><init>(Ljava/util/List;)V
-
-    .line 334
-    .line 335
-    .line 336
-    iput-object p2, p0, LH4/b;->r:LC4/i;
-
-    .line 337
-    .line 338
-    iput-boolean v2, p2, LC4/e;->b:Z
-
-    .line 339
-    .line 340
-    new-instance p1, LH4/a;
-
-    .line 341
-    .line 342
-    invoke-direct {p1, p0}, LH4/a;-><init>(LH4/b;)V
-
-    .line 343
-    .line 344
-    .line 345
-    invoke-virtual {p2, p1}, LC4/e;->a(LC4/a;)V
-
-    .line 346
-    .line 347
-    .line 348
-    iget-object p1, p0, LH4/b;->r:LC4/i;
-
-    .line 349
-    .line 350
-    invoke-virtual {p1}, LC4/e;->e()Ljava/lang/Object;
-
-    .line 351
-    .line 352
-    .line 353
-    move-result-object p1
-
-    .line 354
-    check-cast p1, Ljava/lang/Float;
-
-    .line 355
-    .line 356
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
-
-    .line 357
-    .line 358
-    .line 359
-    move-result p1
-
-    .line 360
-    const/high16 p2, 0x3f800000    # 1.0f
-
-    .line 361
-    .line 362
-    cmpl-float p1, p1, p2
-
-    .line 363
-    .line 364
-    if-nez p1, :cond_4
-
-    .line 365
-    .line 366
-    goto :goto_4
-
-    .line 367
-    :cond_4
-    const/4 v2, 0x0
-
-    .line 368
-    :goto_4
-    iget-boolean p1, p0, LH4/b;->x:Z
-
-    .line 369
-    .line 370
-    if-eq v2, p1, :cond_5
-
-    .line 371
-    .line 372
-    iput-boolean v2, p0, LH4/b;->x:Z
-
-    .line 373
-    .line 374
-    iget-object p1, p0, LH4/b;->o:Lz4/s;
-
-    .line 375
-    .line 376
-    invoke-virtual {p1}, Lz4/s;->invalidateSelf()V
-
-    .line 377
-    .line 378
-    .line 379
-    :cond_5
-    iget-object p1, p0, LH4/b;->r:LC4/i;
-
-    .line 380
-    .line 381
-    invoke-virtual {p0, p1}, LH4/b;->d(LC4/e;)V
-
-    .line 382
-    .line 383
-    .line 384
-    return-void
-
-    .line 385
     :cond_6
-    iget-boolean p1, p0, LH4/b;->x:Z
-
-    .line 386
-    .line 387
-    if-eq v2, p1, :cond_7
-
-    .line 388
-    .line 389
-    iput-boolean v2, p0, LH4/b;->x:Z
-
-    .line 390
-    .line 391
-    iget-object p1, p0, LH4/b;->o:Lz4/s;
-
-    .line 392
-    .line 393
-    invoke-virtual {p1}, Lz4/s;->invalidateSelf()V
-
-    .line 394
-    .line 395
-    .line 396
-    :cond_7
     return-void
 .end method
 
@@ -1411,7 +1258,7 @@
     const/4 v10, 0x2
 
     .line 173
-    iget-object v13, v0, LH4/b;->q:Lr8/d;
+    iget-object v13, v0, LH4/b;->q:Lr8/c;
 
     .line 174
     .line 175
@@ -1431,7 +1278,7 @@
     .line 181
     .line 182
     :cond_7
-    iget-object v5, v13, Lr8/d;->c:Ljava/lang/Object;
+    iget-object v5, v13, Lr8/c;->d:Ljava/lang/Object;
 
     .line 183
     .line 184
@@ -1455,7 +1302,7 @@
 
     .line 192
     .line 193
-    iget-object v12, v13, Lr8/d;->c:Ljava/lang/Object;
+    iget-object v12, v13, Lr8/c;->d:Ljava/lang/Object;
 
     .line 194
     .line 195
@@ -1475,7 +1322,7 @@
 
     .line 202
     .line 203
-    iget-object v9, v13, Lr8/d;->a:Ljava/lang/Object;
+    iget-object v9, v13, Lr8/c;->b:Ljava/lang/Object;
 
     .line 204
     .line 205
@@ -1909,7 +1756,7 @@
 
     .line 413
     :goto_a
-    iget-object v10, v13, Lr8/d;->c:Ljava/lang/Object;
+    iget-object v10, v13, Lr8/c;->d:Ljava/lang/Object;
 
     .line 414
     .line 415
@@ -1917,7 +1764,7 @@
 
     .line 416
     .line 417
-    iget-object v11, v13, Lr8/d;->a:Ljava/lang/Object;
+    iget-object v11, v13, Lr8/c;->b:Ljava/lang/Object;
 
     .line 418
     .line 419
@@ -1961,7 +1808,7 @@
 
     .line 438
     .line 439
-    iget-object v5, v13, Lr8/d;->b:Ljava/lang/Object;
+    iget-object v5, v13, Lr8/c;->c:Ljava/lang/Object;
 
     .line 440
     .line 441
@@ -3217,7 +3064,7 @@
 .method public abstract j(Landroid/graphics/Canvas;Landroid/graphics/Matrix;I)V
 .end method
 
-.method public k()Lj8/c;
+.method public k()Lm8/b;
     .locals 1
 
     .line 1
@@ -3225,7 +3072,7 @@
 
     .line 2
     .line 3
-    iget-object v0, v0, LH4/e;->w:Lj8/c;
+    iget-object v0, v0, LH4/e;->w:Lm8/b;
 
     .line 4
     .line 5
@@ -3251,7 +3098,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, LH4/b;->q:Lr8/d;
+    iget-object v0, p0, LH4/b;->q:Lr8/c;
 
     .line 2
     .line 3
@@ -3259,7 +3106,7 @@
 
     .line 4
     .line 5
-    iget-object v0, v0, Lr8/d;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lr8/c;->b:Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -3670,7 +3517,7 @@
     const/4 v0, 0x0
 
     .line 67
-    iget-object v1, p0, LH4/b;->q:Lr8/d;
+    iget-object v1, p0, LH4/b;->q:Lr8/c;
 
     .line 68
     .line 69
@@ -3678,7 +3525,7 @@
 
     .line 70
     .line 71
-    iget-object v1, v1, Lr8/d;->a:Ljava/lang/Object;
+    iget-object v1, v1, Lr8/c;->b:Ljava/lang/Object;
 
     .line 72
     .line 73

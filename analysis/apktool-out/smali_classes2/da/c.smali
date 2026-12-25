@@ -1,179 +1,153 @@
-.class public final synthetic Lda/c;
+.class public final Lda/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LAf/z;
+.implements Landroidx/lifecycle/t;
 
 
-# static fields
-.field public static final a:Lda/c;
+# instance fields
+.field public a:Z
 
-.field private static final descriptor:Lyf/g;
+.field public final synthetic b:Landroidx/lifecycle/p;
+
+.field public final synthetic c:LPe/a;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Landroidx/lifecycle/p;LPe/a;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lda/c;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lda/c;->b:Landroidx/lifecycle/p;
+
     .line 5
     .line 6
-    sput-object v0, Lda/c;->a:Lda/c;
+    iput-object p2, p0, Lda/c;->c:LPe/a;
 
     .line 7
     .line 8
-    new-instance v1, LAf/V;
+    check-cast p1, Landroidx/lifecycle/x;
 
     .line 9
     .line 10
-    const-string v2, "com.remote.basic.json.EmptyData"
+    iget-object p1, p1, Landroidx/lifecycle/x;->d:Landroidx/lifecycle/o;
 
     .line 11
     .line 12
-    const/4 v3, 0x0
+    sget-object p2, Landroidx/lifecycle/o;->e:Landroidx/lifecycle/o;
 
     .line 13
-    invoke-direct {v1, v2, v0, v3}, LAf/V;-><init>(Ljava/lang/String;LAf/z;I)V
-
     .line 14
+    if-eq p1, p2, :cond_0
+
     .line 15
     .line 16
-    sput-object v1, Lda/c;->descriptor:Lyf/g;
+    const/4 p1, 0x1
 
     .line 17
+    goto :goto_0
+
     .line 18
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 19
+    :goto_0
+    iput-boolean p1, p0, Lda/c;->a:Z
+
+    .line 20
+    .line 21
     return-void
 .end method
 
 
 # virtual methods
-.method public final childSerializers()[Lwf/b;
+.method public final c(Landroidx/lifecycle/v;Landroidx/lifecycle/n;)V
     .locals 1
 
     .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    new-array v0, v0, [Lwf/b;
-
-    .line 3
-    .line 4
-    return-object v0
-.end method
-
-.method public final deserialize(Lzf/c;)Ljava/lang/Object;
-    .locals 3
-
-    .line 1
-    sget-object v0, Lda/c;->descriptor:Lyf/g;
+    sget-object p1, Lda/b;->a:[I
 
     .line 2
     .line 3
-    invoke-interface {p1, v0}, Lzf/c;->b(Lyf/g;)Lzf/a;
+    invoke-virtual {p2}, Ljava/lang/Enum;->ordinal()I
 
     .line 4
     .line 5
     .line 6
-    move-result-object p1
+    move-result p2
 
     .line 7
-    invoke-interface {p1, v0}, Lzf/a;->k(Lyf/g;)I
+    aget p1, p1, p2
 
     .line 8
     .line 9
+    const/4 p2, 0x1
+
     .line 10
-    move-result v1
+    if-eq p1, p2, :cond_2
 
     .line 11
-    const/4 v2, -0x1
-
     .line 12
-    if-ne v1, v2, :cond_0
+    const/4 v0, 0x2
 
     .line 13
+    if-eq p1, v0, :cond_2
+
     .line 14
-    invoke-interface {p1, v0}, Lzf/a;->c(Lyf/g;)V
-
     .line 15
-    .line 16
-    .line 17
-    new-instance p1, Lda/e;
+    const/4 p2, 0x3
 
+    .line 16
+    if-eq p1, p2, :cond_0
+
+    .line 17
     .line 18
+    goto :goto_0
+
     .line 19
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+    :cond_0
+    iget-boolean p1, p0, Lda/c;->a:Z
 
     .line 20
     .line 21
-    .line 22
-    return-object p1
+    if-eqz p1, :cond_1
 
+    .line 22
     .line 23
-    :cond_0
-    new-instance p1, LCf/q;
+    iget-object p1, p0, Lda/c;->c:LPe/a;
 
     .line 24
     .line 25
-    invoke-direct {p1, v1}, LCf/q;-><init>(I)V
+    invoke-interface {p1}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 26
     .line 27
     .line 28
-    throw p1
-.end method
+    iget-object p1, p0, Lda/c;->b:Landroidx/lifecycle/p;
 
-.method public final getDescriptor()Lyf/g;
-    .locals 1
+    .line 29
+    .line 30
+    invoke-virtual {p1, p0}, Landroidx/lifecycle/p;->b(Landroidx/lifecycle/u;)V
 
-    .line 1
-    sget-object v0, Lda/c;->descriptor:Lyf/g;
+    .line 31
+    .line 32
+    .line 33
+    :cond_1
+    :goto_0
+    return-void
 
-    .line 2
-    .line 3
-    return-object v0
-.end method
+    .line 34
+    :cond_2
+    iput-boolean p2, p0, Lda/c;->a:Z
 
-.method public final serialize(Lzf/d;Ljava/lang/Object;)V
-    .locals 1
-
-    .line 1
-    check-cast p2, Lda/e;
-
-    .line 2
-    .line 3
-    const-string v0, "value"
-
-    .line 4
-    .line 5
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    sget-object p2, Lda/c;->descriptor:Lyf/g;
-
-    .line 9
-    .line 10
-    invoke-interface {p1, p2}, Lzf/d;->b(Lyf/g;)Lzf/b;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p1
-
-    .line 14
-    invoke-interface {p1, p2}, Lzf/b;->c(Lyf/g;)V
-
-    .line 15
-    .line 16
-    .line 17
+    .line 35
+    .line 36
     return-void
 .end method

@@ -1,124 +1,124 @@
 package com.netease.ntunisdk.base;
 
+import F.h;
 import H.b;
 import android.text.TextUtils;
 import com.huawei.hms.framework.common.ContainerUtils;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.ntunisdk.base.utils.NetUtil;
 import com.netease.ntunisdk.base.utils.WgetDoneCallback;
 import com.xiaomi.mipush.sdk.Constants;
 import java.util.TimeZone;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
-import p118i1.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SDKEchoes {
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    private static SDKEchoes f27321x;
+    private static SDKEchoes f26550x;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f27322a = null;
+    private String f26551a = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f27323b = null;
+    private String f26552b = null;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f27324c = null;
+    private String f26553c = null;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private String f27325d = null;
+    private String f26554d = null;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private String f27326e = null;
+    private String f26555e = null;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private String f27327f = null;
+    private String f26556f = null;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private String f27328g = null;
+    private String f26557g = null;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private String f27329h = null;
+    private String f26558h = null;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private String f27330i = null;
+    private String f26559i = null;
     private String j = null;
     private String k = null;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private String f27331l = null;
+    private String f26560l = null;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private String f27332m = null;
+    private String f26561m = null;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private String f27333n = null;
+    private String f26562n = null;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    private int f27334o = 0;
+    private int f26563o = 0;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private String f27335p = null;
+    private String f26564p = null;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    private String f27336q = null;
+    private String f26565q = null;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    private String f27337r = null;
+    private String f26566r = null;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    private String f27338s = null;
+    private String f26567s = null;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    private String f27339t = null;
+    private String f26568t = null;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    private String f27340u = null;
+    private String f26569u = null;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    private String f27341v = null;
+    private String f26570v = null;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    private int f27342w = 0;
+    private int f26571w = 0;
 
     private SDKEchoes() {
     }
 
     public static SDKEchoes getInstance() {
-        if (f27321x == null) {
-            f27321x = new SDKEchoes();
+        if (f26550x == null) {
+            f26550x = new SDKEchoes();
         }
-        return f27321x;
+        return f26550x;
     }
 
     public JSONObject createEhco2SAParams() {
         JSONObject jSONObject;
         JSONObject jSONObject2 = new JSONObject();
         try {
-            jSONObject2.put("catagory", this.f27322a);
-            jSONObject2.put("channel", this.f27323b);
-            jSONObject2.put("os", this.f27324c);
-            jSONObject2.put("os_ver", this.f27325d);
-            jSONObject2.put("app_ver", this.f27326e);
-            jSONObject2.put("mobile_type", this.f27328g);
-            jSONObject2.put("server_list", this.f27329h);
-            jSONObject2.put("time_zone", this.f27330i);
+            jSONObject2.put("catagory", this.f26551a);
+            jSONObject2.put("channel", this.f26552b);
+            jSONObject2.put("os", this.f26553c);
+            jSONObject2.put("os_ver", this.f26554d);
+            jSONObject2.put("app_ver", this.f26555e);
+            jSONObject2.put("mobile_type", this.f26557g);
+            jSONObject2.put("server_list", this.f26558h);
+            jSONObject2.put("time_zone", this.f26559i);
             jSONObject2.put("area_zone", this.j);
             jSONObject2.put("udid", this.k);
-            jSONObject2.put("usr_id", this.f27331l);
-            jSONObject2.put("usr_nickname", this.f27332m);
-            jSONObject2.put("usr_server", this.f27333n);
-            jSONObject2.put("usr_status", this.f27334o);
-            jSONObject2.put("feedback_msg", this.f27335p);
-            jSONObject2.put("pharos_id", this.f27336q);
-            jSONObject2.put("orbit_sessionid", this.f27337r);
+            jSONObject2.put("usr_id", this.f26560l);
+            jSONObject2.put("usr_nickname", this.f26561m);
+            jSONObject2.put("usr_server", this.f26562n);
+            jSONObject2.put("usr_status", this.f26563o);
+            jSONObject2.put("feedback_msg", this.f26564p);
+            jSONObject2.put("pharos_id", this.f26565q);
+            jSONObject2.put("orbit_sessionid", this.f26566r);
             jSONObject2.put("dumpid", getDumpId());
-            jSONObject2.put("project", this.f27327f);
+            jSONObject2.put("project", this.f26556f);
             try {
-                jSONObject = new JSONObject(this.f27338s);
+                jSONObject = new JSONObject(this.f26567s);
             } catch (Exception unused) {
                 jSONObject = new JSONObject();
             }
@@ -146,38 +146,38 @@ public class SDKEchoes {
         NetUtil.wpost_http_https(propStr, createEhco2SAParams().toString(), new WgetDoneCallback() { // from class: com.netease.ntunisdk.base.SDKEchoes.1
             @Override // com.netease.ntunisdk.base.utils.WgetDoneCallback
             public void ProcessResult(String str) {
-                StringBuilder sbK = c0.k("echo2Flatform [ProcessResult]=", str, ", mDumpid=");
-                sbK.append(SDKEchoes.this.f27339t);
-                UniSdkUtils.i("SDKEchoes", sbK.toString());
+                StringBuilder sbJ = e.j("echo2Flatform [ProcessResult]=", str, ", mDumpid=");
+                sbJ.append(SDKEchoes.this.f26568t);
+                UniSdkUtils.i("SDKEchoes", sbJ.toString());
             }
         });
     }
 
     public String getAreaZone() {
-        String id2 = TimeZone.getDefault().getID();
-        c.B("日志上传模块---地区=".concat(String.valueOf(id2)));
-        return id2;
+        String id = TimeZone.getDefault().getID();
+        h.z("日志上传模块---地区=".concat(String.valueOf(id)));
+        return id;
     }
 
     public String getDumpId() {
-        this.f27342w++;
+        this.f26571w++;
         String transid = UniSdkUtils.getTransid(((SdkBase) SdkMgr.getInst()).myCtx);
         UniSdkUtils.i("SDKEchoes", "echo2Flatform [ProcessResult] transid=".concat(String.valueOf(transid)));
         if (!TextUtils.isEmpty(transid)) {
             StringBuilder sbP = b.p(transid, "_");
-            sbP.append(this.f27342w);
-            this.f27339t = sbP.toString();
-            UniSdkUtils.i("SDKEchoes", "echo2Flatform [ProcessResult] mDumpid=" + this.f27339t);
-            SdkMgr.getInst().setPropStr(ConstProp.ECHOES_DUMPID, this.f27339t);
+            sbP.append(this.f26571w);
+            this.f26568t = sbP.toString();
+            UniSdkUtils.i("SDKEchoes", "echo2Flatform [ProcessResult] mDumpid=" + this.f26568t);
+            SdkMgr.getInst().setPropStr(ConstProp.ECHOES_DUMPID, this.f26568t);
         }
-        return this.f27339t;
+        return this.f26568t;
     }
 
     public String getTimeZone() {
         String[] strArrSplit;
         int iIntValue;
         String displayName = TimeZone.getDefault().getDisplayName(false, 0);
-        c.B("网络监控模块---时差=".concat(String.valueOf(displayName)));
+        h.z("网络监控模块---时差=".concat(String.valueOf(displayName)));
         if (displayName == null || !displayName.contains("+") || !displayName.contains(Constants.COLON_SEPARATOR) || (strArrSplit = displayName.split("\\+|\\:")) == null || strArrSplit.length <= 2) {
             return displayName;
         }
@@ -190,30 +190,30 @@ public class SDKEchoes {
     }
 
     public String getmFeedbackMsg() {
-        return this.f27335p;
+        return this.f26564p;
     }
 
     public void init() {
-        this.f27340u = SdkMgr.getInst().getPropStr(ConstProp.ECHOES_TID, "");
-        this.f27341v = SdkMgr.getInst().getPropStr(ConstProp.ECHOES_USR_AVATARID, "");
-        this.f27322a = "";
-        this.f27323b = SdkMgr.getInst().getChannel();
-        this.f27324c = "ad";
-        this.f27325d = SdkMgr.getInst().getPropStr(ConstProp.SDC_LOG_OS_VER, "");
-        this.f27326e = SdkMgr.getInst().getPropStr(ConstProp.SDC_LOG_APP_VER, "");
-        this.f27328g = UniSdkUtils.getMobileModel();
-        this.f27329h = SdkMgr.getInst().getPropStr(ConstProp.ECHOES_SERVERLIST, "");
-        this.f27330i = getTimeZone();
+        this.f26569u = SdkMgr.getInst().getPropStr(ConstProp.ECHOES_TID, "");
+        this.f26570v = SdkMgr.getInst().getPropStr(ConstProp.ECHOES_USR_AVATARID, "");
+        this.f26551a = "";
+        this.f26552b = SdkMgr.getInst().getChannel();
+        this.f26553c = "ad";
+        this.f26554d = SdkMgr.getInst().getPropStr(ConstProp.SDC_LOG_OS_VER, "");
+        this.f26555e = SdkMgr.getInst().getPropStr(ConstProp.SDC_LOG_APP_VER, "");
+        this.f26557g = UniSdkUtils.getMobileModel();
+        this.f26558h = SdkMgr.getInst().getPropStr(ConstProp.ECHOES_SERVERLIST, "");
+        this.f26559i = getTimeZone();
         this.j = getAreaZone();
         this.k = SdkMgr.getInst().getPropStr(ConstProp.UDID, "");
-        this.f27331l = SdkMgr.getInst().getPropStr(ConstProp.USERINFO_UID, "");
-        this.f27332m = SdkMgr.getInst().getPropStr(ConstProp.USERINFO_NAME, "");
-        this.f27333n = SdkMgr.getInst().getPropStr(ConstProp.USERINFO_HOSTNAME, "");
-        this.f27334o = SdkMgr.getInst().getPropInt(ConstProp.ECHOES_USR_STATUS, -1);
-        this.f27336q = SDKPharos.getInstance().getPharosid();
-        this.f27337r = SdkMgr.getDLInst().getOrbitSessionId();
-        this.f27338s = SdkMgr.getInst().getPropStr(ConstProp.ECHOES_CUSTOM_LOG, "");
-        this.f27327f = SdkMgr.getInst().getPropStr(ConstProp.JF_GAMEID, "");
+        this.f26560l = SdkMgr.getInst().getPropStr(ConstProp.USERINFO_UID, "");
+        this.f26561m = SdkMgr.getInst().getPropStr(ConstProp.USERINFO_NAME, "");
+        this.f26562n = SdkMgr.getInst().getPropStr(ConstProp.USERINFO_HOSTNAME, "");
+        this.f26563o = SdkMgr.getInst().getPropInt(ConstProp.ECHOES_USR_STATUS, -1);
+        this.f26565q = SDKPharos.getInstance().getPharosid();
+        this.f26566r = SdkMgr.getDLInst().getOrbitSessionId();
+        this.f26567s = SdkMgr.getInst().getPropStr(ConstProp.ECHOES_CUSTOM_LOG, "");
+        this.f26556f = SdkMgr.getInst().getPropStr(ConstProp.JF_GAMEID, "");
     }
 
     public void ntOpenEchoes() {
@@ -225,15 +225,15 @@ public class SDKEchoes {
             return;
         }
         StringBuffer stringBuffer = new StringBuffer("tid=");
-        stringBuffer.append(this.f27340u);
+        stringBuffer.append(this.f26569u);
         stringBuffer.append("&usr_nickname=");
-        stringBuffer.append(this.f27332m);
+        stringBuffer.append(this.f26561m);
         stringBuffer.append("&usr_id=");
-        stringBuffer.append(this.f27331l);
+        stringBuffer.append(this.f26560l);
         stringBuffer.append("&usr_server=");
-        stringBuffer.append(this.f27333n);
+        stringBuffer.append(this.f26562n);
         stringBuffer.append("&usr_avatarid=");
-        stringBuffer.append(this.f27341v);
+        stringBuffer.append(this.f26570v);
         if (propStr.endsWith("?")) {
             StringBuilder sbO = b.o(propStr);
             sbO.append(stringBuffer.toString());
@@ -253,6 +253,6 @@ public class SDKEchoes {
     }
 
     public void setmFeedbackMsg(String str) {
-        this.f27335p = str;
+        this.f26564p = str;
     }
 }

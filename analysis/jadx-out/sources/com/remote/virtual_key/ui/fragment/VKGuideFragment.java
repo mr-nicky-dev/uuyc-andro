@@ -1,47 +1,48 @@
 package com.remote.virtual_key.ui.fragment;
 
-import I7.g;
-import Oe.k;
-import Oe.p;
-import Oe.w;
-import Ve.e;
+import Ae.j;
+import Qe.k;
+import Qe.p;
+import Qe.w;
+import U3.f;
+import Xe.e;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.LinearLayout;
 import com.remote.provider.BaseFragment;
-import gg.d;
-import p025ba.n;
-import p111ha.r;
-import p179m5.a;
-import p269sd.C2528k;
-import p269sd.I;
-import p357ye.i;
+import io.sentry.internal.debugmeta.c;
+import p055da.o;
+import p202nd.g;
+import p282t9.C2458d2;
+import p297u9.C2573l;
+import p299ud.C2607k;
+import p299ud.H;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class VKGuideFragment extends BaseFragment {
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static final /* synthetic */ e[] f29872f;
+    public static final /* synthetic */ e[] f29086f;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final g f29873d = p223p4.g.i(this, I.f45886i);
+    public final c f29087d = E.e.m(this, H.f47360i);
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final Object f29874e = a.J(i.f48730c, new C2528k(this, new d(26, this), 5));
+    public final Object f29088e = f.I(j.f1684c, new C2607k(this, new C2573l(3, this), 6));
 
     static {
         p pVar = new p(VKGuideFragment.class, "binding", "getBinding()Lcom/remote/virtual_key/databinding/FragmentVkGuideBinding;", 0);
-        w.f11157a.getClass();
-        f29872f = new e[]{pVar};
+        w.f12327a.getClass();
+        f29086f = new e[]{pVar};
     }
 
     @Override // androidx.fragment.app.Fragment
     public final View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
         k.e(layoutInflater, "inflater");
-        LinearLayout linearLayout = ((p173ld.g) this.f29873d.z(this, f29872f[0])).f41207a;
+        LinearLayout linearLayout = ((g) this.f29087d.v(this, f29086f[0])).f42703a;
         k.d(linearLayout, "getRoot(...)");
         return linearLayout;
     }
@@ -50,6 +51,6 @@ public final class VKGuideFragment extends BaseFragment {
     public void onViewCreated(View view, Bundle bundle) {
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        n.r(((p173ld.g) this.f29873d.z(this, f29872f[0])).f41208b, new r(27, this));
+        o.r(((g) this.f29087d.v(this, f29086f[0])).f42704b, new C2458d2(4, this));
     }
 }

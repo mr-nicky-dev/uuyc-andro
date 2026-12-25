@@ -1,6 +1,6 @@
 .class public final synthetic LB/C;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LB/D;
@@ -9,11 +9,11 @@
 .implements LS1/j;
 .implements LG/a;
 .implements Lq/a;
-.implements Lv2/r;
 .implements Lio/sentry/B2;
 .implements Lio/sentry/r1;
 .implements Lio/sentry/util/c;
 .implements Lio/sentry/m1;
+.implements Lv2/q;
 .implements Lio/sentry/z1;
 .implements Lw2/o;
 
@@ -42,7 +42,7 @@
     .locals 0
 
     .line 2
-    const/16 p1, 0x10
+    const/16 p1, 0xf
 
     iput p1, p0, LB/C;->a:I
 
@@ -72,7 +72,7 @@
 
     .line 7
     .line 8
-    check-cast v0, LU3/e;
+    check-cast v0, LU3/c;
 
     .line 9
     .line 10
@@ -82,7 +82,7 @@
     .line 12
     .line 13
     :try_start_0
-    invoke-interface {p1}, LD/W;->b()LB/X;
+    invoke-interface {p1}, LD/W;->f()LB/W;
 
     .line 14
     .line 15
@@ -94,7 +94,7 @@
 
     .line 18
     .line 19
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 20
     .line 21
@@ -129,7 +129,7 @@
     move-result-object v1
 
     .line 38
-    invoke-static {v0, v1}, LY4/b;->L(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Landroidx/leanback/widget/f0;->T(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 39
     .line 40
@@ -151,11 +151,11 @@
 
     .line 46
     .line 47
-    check-cast v0, LB/c0;
+    check-cast v0, LB/b0;
 
     .line 48
     .line 49
-    iget-object v1, v0, LB/c0;->a:Ljava/lang/Object;
+    iget-object v1, v0, LB/b0;->a:Ljava/lang/Object;
 
     .line 50
     .line 51
@@ -163,7 +163,7 @@
 
     .line 52
     :try_start_1
-    iget v2, v0, LB/c0;->c:I
+    iget v2, v0, LB/b0;->c:I
 
     .line 53
     .line 54
@@ -171,7 +171,7 @@
 
     .line 55
     .line 56
-    iput v2, v0, LB/c0;->c:I
+    iput v2, v0, LB/b0;->c:I
 
     .line 57
     .line 58
@@ -180,7 +180,7 @@
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 59
-    invoke-virtual {v0, p1}, LB/c0;->f(LD/W;)V
+    invoke-virtual {v0, p1}, LB/b0;->d(LD/W;)V
 
     .line 60
     .line 61
@@ -215,10 +215,10 @@
 
     iget-object v0, p0, LB/C;->b:Ljava/lang/Object;
 
-    check-cast v0, LQ/d;
+    check-cast v0, LBg/D;
 
     .line 1
-    invoke-virtual {v0, p1}, LQ/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, LBg/D;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -232,14 +232,14 @@
 
     iget-object v0, p0, LB/C;->b:Ljava/lang/Object;
 
-    check-cast v0, LQ/d;
+    check-cast v0, LBg/D;
 
     .line 2
-    invoke-virtual {v0, p1}, LQ/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, LBg/D;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, LQ/e;
+    check-cast p1, LQ/d;
 
     return-object p1
 .end method
@@ -264,7 +264,7 @@
 
     .line 8
     .line 9
-    invoke-static {p1, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -306,7 +306,7 @@
     .line 31
     .line 32
     .line 33
-    invoke-static {}, La/a;->u()Z
+    invoke-static {}, Lt5/a;->A()Z
 
     .line 34
     .line 35
@@ -319,7 +319,7 @@
     .line 38
     .line 39
     .line 40
-    invoke-static {}, La/a;->u()Z
+    invoke-static {}, Lt5/a;->A()Z
 
     .line 41
     .line 42
@@ -332,7 +332,7 @@
     .line 45
     .line 46
     .line 47
-    invoke-static {}, La/a;->u()Z
+    invoke-static {}, Lt5/a;->A()Z
 
     .line 48
     .line 49
@@ -345,7 +345,7 @@
     .line 52
     .line 53
     .line 54
-    invoke-static {}, La/a;->u()Z
+    invoke-static {}, Lt5/a;->A()Z
 
     .line 55
     .line 56
@@ -371,11 +371,11 @@
     .line 66
     .line 67
     .line 68
-    sget-object v1, Lha/f;->a:Lcom/remote/app/BlinkApplication;
+    sget-object v1, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 69
     .line 70
-    invoke-static {}, Lha/f;->a()Landroid/app/Application;
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
 
     .line 71
     .line 72
@@ -447,11 +447,11 @@
     .line 104
     .line 105
     .line 106
-    new-instance v1, Lkc/p;
+    new-instance v1, Lmc/p;
 
     .line 107
     .line 108
-    invoke-direct {v1, v0}, Lkc/p;-><init>(Landroid/app/Application;)V
+    invoke-direct {v1, v0}, Lmc/p;-><init>(Landroid/app/Application;)V
 
     .line 109
     .line 110
@@ -464,7 +464,297 @@
     return-void
 .end method
 
-.method public c(Landroid/view/View;)Z
+.method public c()Ljava/lang/Object;
+    .locals 6
+
+    .line 1
+    iget v0, p0, LB/C;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, LB/C;->b:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    check-cast v0, Lio/sentry/cache/g;
+
+    .line 9
+    .line 10
+    iget-object v1, v0, Lio/sentry/cache/g;->a:Lio/sentry/o2;
+
+    .line 11
+    .line 12
+    const-string v2, ".scope-cache"
+
+    .line 13
+    .line 14
+    invoke-static {v1, v2}, Lio/sentry/cache/a;->b(Lio/sentry/o2;Ljava/lang/String;)Ljava/io/File;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v2
+
+    .line 18
+    if-nez v2, :cond_0
+
+    .line 19
+    .line 20
+    invoke-virtual {v1}, Lio/sentry/o2;->getLogger()Lio/sentry/S;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v0
+
+    .line 24
+    sget-object v1, Lio/sentry/U1;->INFO:Lio/sentry/U1;
+
+    .line 25
+    .line 26
+    const/4 v2, 0x0
+
+    .line 27
+    new-array v2, v2, [Ljava/lang/Object;
+
+    .line 28
+    .line 29
+    const-string v3, "Cache dir is not set, cannot store in scope cache"
+
+    .line 30
+    .line 31
+    invoke-interface {v0, v1, v3, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+
+    .line 32
+    .line 33
+    .line 34
+    new-instance v0, Lio/sentry/cache/tape/b;
+
+    .line 35
+    .line 36
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 37
+    .line 38
+    .line 39
+    goto :goto_1
+
+    .line 40
+    :cond_0
+    new-instance v3, Ljava/io/File;
+
+    .line 41
+    .line 42
+    const-string v4, "breadcrumbs.json"
+
+    .line 43
+    .line 44
+    invoke-direct {v3, v2, v4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    .line 45
+    .line 46
+    .line 47
+    :try_start_0
+    invoke-virtual {v1}, Lio/sentry/o2;->getMaxBreadcrumbs()I
+
+    .line 48
+    .line 49
+    .line 50
+    move-result v2
+
+    .line 51
+    invoke-static {v3}, Lio/sentry/cache/tape/h;->h(Ljava/io/File;)Ljava/io/RandomAccessFile;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v4
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 55
+    :try_start_1
+    new-instance v5, Lio/sentry/cache/tape/h;
+
+    .line 56
+    .line 57
+    invoke-direct {v5, v3, v4, v2}, Lio/sentry/cache/tape/h;-><init>(Ljava/io/File;Ljava/io/RandomAccessFile;I)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 58
+    .line 59
+    .line 60
+    goto :goto_0
+
+    .line 61
+    :catchall_0
+    move-exception v2
+
+    .line 62
+    :try_start_2
+    invoke-virtual {v4}, Ljava/io/RandomAccessFile;->close()V
+
+    .line 63
+    .line 64
+    .line 65
+    throw v2
+    :try_end_2
+    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
+
+    .line 66
+    :catch_0
+    :try_start_3
+    invoke-virtual {v3}, Ljava/io/File;->delete()Z
+
+    .line 67
+    .line 68
+    .line 69
+    invoke-virtual {v1}, Lio/sentry/o2;->getMaxBreadcrumbs()I
+
+    .line 70
+    .line 71
+    .line 72
+    move-result v2
+
+    .line 73
+    invoke-static {v3}, Lio/sentry/cache/tape/h;->h(Ljava/io/File;)Ljava/io/RandomAccessFile;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object v4
+    :try_end_3
+    .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_1
+
+    .line 77
+    :try_start_4
+    new-instance v5, Lio/sentry/cache/tape/h;
+
+    .line 78
+    .line 79
+    invoke-direct {v5, v3, v4, v2}, Lio/sentry/cache/tape/h;-><init>(Ljava/io/File;Ljava/io/RandomAccessFile;I)V
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    .line 80
+    .line 81
+    .line 82
+    :goto_0
+    new-instance v1, Lt8/b;
+
+    .line 83
+    .line 84
+    const/16 v2, 0x14
+
+    .line 85
+    .line 86
+    invoke-direct {v1, v2, v0}, Lt8/b;-><init>(ILjava/lang/Object;)V
+
+    .line 87
+    .line 88
+    .line 89
+    new-instance v0, Lio/sentry/cache/tape/d;
+
+    .line 90
+    .line 91
+    invoke-direct {v0, v5, v1}, Lio/sentry/cache/tape/d;-><init>(Lio/sentry/cache/tape/h;Lt8/b;)V
+
+    .line 92
+    .line 93
+    .line 94
+    goto :goto_1
+
+    .line 95
+    :catchall_1
+    move-exception v0
+
+    .line 96
+    :try_start_5
+    invoke-virtual {v4}, Ljava/io/RandomAccessFile;->close()V
+
+    .line 97
+    .line 98
+    .line 99
+    throw v0
+    :try_end_5
+    .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_1
+
+    .line 100
+    :catch_1
+    move-exception v0
+
+    .line 101
+    invoke-virtual {v1}, Lio/sentry/o2;->getLogger()Lio/sentry/S;
+
+    .line 102
+    .line 103
+    .line 104
+    move-result-object v1
+
+    .line 105
+    sget-object v2, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
+
+    .line 106
+    .line 107
+    const-string v3, "Failed to create breadcrumbs queue"
+
+    .line 108
+    .line 109
+    invoke-interface {v1, v2, v3, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 110
+    .line 111
+    .line 112
+    new-instance v0, Lio/sentry/cache/tape/b;
+
+    .line 113
+    .line 114
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 115
+    .line 116
+    .line 117
+    :goto_1
+    return-object v0
+
+    .line 118
+    :pswitch_0
+    iget-object v0, p0, LB/C;->b:Ljava/lang/Object;
+
+    .line 119
+    .line 120
+    check-cast v0, Lio/sentry/cache/c;
+
+    .line 121
+    .line 122
+    iget-object v0, v0, Lio/sentry/cache/c;->a:Lio/sentry/o2;
+
+    .line 123
+    .line 124
+    invoke-virtual {v0}, Lio/sentry/o2;->getSerializer()Lio/sentry/e0;
+
+    .line 125
+    .line 126
+    .line 127
+    move-result-object v0
+
+    .line 128
+    return-object v0
+
+    .line 129
+    :pswitch_data_0
+    .packed-switch 0x15
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public d(Landroid/view/View;)Z
     .locals 6
 
     .line 1
@@ -575,7 +865,7 @@
     return p1
 .end method
 
-.method public d(Lio/sentry/z2;)V
+.method public e(Lio/sentry/z2;)V
     .locals 3
 
     .line 1
@@ -715,326 +1005,7 @@
     return-void
 .end method
 
-.method public e()Ljava/lang/Object;
-    .locals 6
-
-    .line 1
-    iget v0, p0, LB/C;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, LB/C;->b:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    check-cast v0, Lio/sentry/cache/g;
-
-    .line 9
-    .line 10
-    iget-object v1, v0, Lio/sentry/cache/g;->a:Lio/sentry/o2;
-
-    .line 11
-    .line 12
-    const-string v2, ".scope-cache"
-
-    .line 13
-    .line 14
-    invoke-static {v1, v2}, Lio/sentry/cache/a;->b(Lio/sentry/o2;Ljava/lang/String;)Ljava/io/File;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object v2
-
-    .line 18
-    if-nez v2, :cond_0
-
-    .line 19
-    .line 20
-    invoke-virtual {v1}, Lio/sentry/o2;->getLogger()Lio/sentry/S;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v0
-
-    .line 24
-    sget-object v1, Lio/sentry/U1;->INFO:Lio/sentry/U1;
-
-    .line 25
-    .line 26
-    const/4 v2, 0x0
-
-    .line 27
-    new-array v2, v2, [Ljava/lang/Object;
-
-    .line 28
-    .line 29
-    const-string v3, "Cache dir is not set, cannot store in scope cache"
-
-    .line 30
-    .line 31
-    invoke-interface {v0, v1, v3, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 32
-    .line 33
-    .line 34
-    new-instance v0, Lio/sentry/cache/tape/b;
-
-    .line 35
-    .line 36
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 37
-    .line 38
-    .line 39
-    goto :goto_1
-
-    .line 40
-    :cond_0
-    new-instance v3, Ljava/io/File;
-
-    .line 41
-    .line 42
-    const-string v4, "breadcrumbs.json"
-
-    .line 43
-    .line 44
-    invoke-direct {v3, v2, v4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
-
-    .line 45
-    .line 46
-    .line 47
-    :try_start_0
-    invoke-virtual {v1}, Lio/sentry/o2;->getMaxBreadcrumbs()I
-
-    .line 48
-    .line 49
-    .line 50
-    move-result v2
-
-    .line 51
-    invoke-static {v3}, Lio/sentry/cache/tape/h;->w(Ljava/io/File;)Ljava/io/RandomAccessFile;
-
-    .line 52
-    .line 53
-    .line 54
-    move-result-object v4
-    :try_end_0
-    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 55
-    :try_start_1
-    new-instance v5, Lio/sentry/cache/tape/h;
-
-    .line 56
-    .line 57
-    invoke-direct {v5, v3, v4, v2}, Lio/sentry/cache/tape/h;-><init>(Ljava/io/File;Ljava/io/RandomAccessFile;I)V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
-
-    .line 58
-    .line 59
-    .line 60
-    goto :goto_0
-
-    .line 61
-    :catchall_0
-    move-exception v2
-
-    .line 62
-    :try_start_2
-    invoke-virtual {v4}, Ljava/io/RandomAccessFile;->close()V
-
-    .line 63
-    .line 64
-    .line 65
-    throw v2
-    :try_end_2
-    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_0
-
-    .line 66
-    :catch_0
-    :try_start_3
-    invoke-virtual {v3}, Ljava/io/File;->delete()Z
-
-    .line 67
-    .line 68
-    .line 69
-    invoke-virtual {v1}, Lio/sentry/o2;->getMaxBreadcrumbs()I
-
-    .line 70
-    .line 71
-    .line 72
-    move-result v2
-
-    .line 73
-    invoke-static {v3}, Lio/sentry/cache/tape/h;->w(Ljava/io/File;)Ljava/io/RandomAccessFile;
-
-    .line 74
-    .line 75
-    .line 76
-    move-result-object v4
-    :try_end_3
-    .catch Ljava/io/IOException; {:try_start_3 .. :try_end_3} :catch_1
-
-    .line 77
-    :try_start_4
-    new-instance v5, Lio/sentry/cache/tape/h;
-
-    .line 78
-    .line 79
-    invoke-direct {v5, v3, v4, v2}, Lio/sentry/cache/tape/h;-><init>(Ljava/io/File;Ljava/io/RandomAccessFile;I)V
-    :try_end_4
-    .catchall {:try_start_4 .. :try_end_4} :catchall_1
-
-    .line 80
-    .line 81
-    .line 82
-    :goto_0
-    new-instance v1, Lj8/c;
-
-    .line 83
-    .line 84
-    invoke-direct {v1, v0}, Lj8/c;-><init>(Ljava/lang/Object;)V
-
-    .line 85
-    .line 86
-    .line 87
-    new-instance v0, Lio/sentry/cache/tape/d;
-
-    .line 88
-    .line 89
-    invoke-direct {v0, v5, v1}, Lio/sentry/cache/tape/d;-><init>(Lio/sentry/cache/tape/h;Lj8/c;)V
-
-    .line 90
-    .line 91
-    .line 92
-    goto :goto_1
-
-    .line 93
-    :catchall_1
-    move-exception v0
-
-    .line 94
-    :try_start_5
-    invoke-virtual {v4}, Ljava/io/RandomAccessFile;->close()V
-
-    .line 95
-    .line 96
-    .line 97
-    throw v0
-    :try_end_5
-    .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_1
-
-    .line 98
-    :catch_1
-    move-exception v0
-
-    .line 99
-    invoke-virtual {v1}, Lio/sentry/o2;->getLogger()Lio/sentry/S;
-
-    .line 100
-    .line 101
-    .line 102
-    move-result-object v1
-
-    .line 103
-    sget-object v2, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
-
-    .line 104
-    .line 105
-    const-string v3, "Failed to create breadcrumbs queue"
-
-    .line 106
-    .line 107
-    invoke-interface {v1, v2, v3, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 108
-    .line 109
-    .line 110
-    new-instance v0, Lio/sentry/cache/tape/b;
-
-    .line 111
-    .line 112
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 113
-    .line 114
-    .line 115
-    :goto_1
-    return-object v0
-
-    .line 116
-    :pswitch_0
-    iget-object v0, p0, LB/C;->b:Ljava/lang/Object;
-
-    .line 117
-    .line 118
-    check-cast v0, Lio/sentry/cache/c;
-
-    .line 119
-    .line 120
-    iget-object v0, v0, Lio/sentry/cache/c;->a:Lio/sentry/o2;
-
-    .line 121
-    .line 122
-    invoke-virtual {v0}, Lio/sentry/o2;->getSerializer()Lio/sentry/e0;
-
-    .line 123
-    .line 124
-    .line 125
-    move-result-object v0
-
-    .line 126
-    return-object v0
-
-    .line 127
-    :pswitch_data_0
-    .packed-switch 0x16
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public f(Lq5/d;)V
-    .locals 2
-
-    .line 1
-    iget-object p1, p0, LB/C;->b:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast p1, Lio/sentry/X;
-
-    .line 4
-    .line 5
-    new-instance v0, Lq5/d;
-
-    .line 6
-    .line 7
-    const/16 v1, 0xb
-
-    .line 8
-    .line 9
-    invoke-direct {v0, v1}, Lq5/d;-><init>(I)V
-
-    .line 10
-    .line 11
-    .line 12
-    invoke-interface {p1, v0}, Lio/sentry/X;->A(Lq5/d;)V
-
-    .line 13
-    .line 14
-    .line 15
-    return-void
-.end method
-
-.method public g(Lio/sentry/X;)V
+.method public f(Lio/sentry/X;)V
     .locals 5
 
     .line 1
@@ -1051,7 +1022,7 @@
 
     .line 7
     .line 8
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -1154,7 +1125,7 @@
 
     .line 57
     .line 58
-    invoke-static {p1, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 59
     .line 60
@@ -1188,7 +1159,7 @@
 
     .line 75
     .line 76
-    invoke-static {v1, p1, p1}, LXe/o;->L0(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p1, p1}, LZe/n;->c1(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 77
     .line 78
@@ -1208,7 +1179,7 @@
 
     .line 83
     .line 84
-    sget-object v1, Lio/sentry/android/replay/capture/f;->q:[LVe/e;
+    sget-object v1, Lio/sentry/android/replay/capture/f;->q:[LXe/e;
 
     .line 85
     .line 86
@@ -1228,7 +1199,7 @@
 
     .line 93
     .line 94
-    invoke-static {v1, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 95
     .line 96
@@ -1245,7 +1216,7 @@
     move-result-object v1
 
     .line 103
-    invoke-static {v1, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 104
     .line 105
@@ -1325,7 +1296,7 @@
 
     .line 142
     .line 143
-    invoke-static {p1, v0, v2, v1}, LD5/a;->U(Ljava/util/concurrent/ExecutorService;Lio/sentry/o2;Ljava/lang/String;Ljava/lang/Runnable;)V
+    invoke-static {p1, v0, v2, v1}, LQf/d;->C(Ljava/util/concurrent/ExecutorService;Lio/sentry/o2;Ljava/lang/String;Ljava/lang/Runnable;)V
 
     .line 144
     .line 145
@@ -1365,7 +1336,7 @@
 
     .line 159
     .line 160
-    invoke-interface {v0, v1, v2, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v0, v1, v2, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 161
     .line 162
@@ -1388,7 +1359,7 @@
 
     .line 169
     .line 170
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 171
     .line 172
@@ -1397,7 +1368,7 @@
 
     .line 174
     .line 175
-    invoke-static {p1, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 176
     .line 177
@@ -1668,7 +1639,7 @@
 
     .line 301
     :pswitch_data_0
-    .packed-switch 0x10
+    .packed-switch 0xf
         :pswitch_5
         :pswitch_4
         :pswitch_3
@@ -1678,395 +1649,151 @@
     .end packed-switch
 .end method
 
-.method public h(Lcom/google/android/material/tabs/TabLayout$Tab;I)V
-    .locals 6
+.method public g(LU3/m;)V
+    .locals 2
 
     .line 1
-    iget v0, p0, LB/C;->a:I
+    iget-object p1, p0, LB/C;->b:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget-object v1, p0, LB/C;->b:Ljava/lang/Object;
+    check-cast p1, Lio/sentry/X;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    new-instance v0, LU3/m;
 
     .line 6
     .line 7
+    const/16 v1, 0xb
+
     .line 8
-    check-cast v1, Lcom/remote/virtual_key/ui/fragment/VKPlanFragment;
-
     .line 9
-    .line 10
-    sget-object v0, Lcom/remote/virtual_key/ui/fragment/VKPlanFragment;->k:[LVe/e;
+    invoke-direct {v0, v1}, LU3/m;-><init>(I)V
 
+    .line 10
     .line 11
     .line 12
-    new-instance v0, Landroid/widget/TextView;
+    invoke-interface {p1, v0}, Lio/sentry/X;->o(LU3/m;)V
 
     .line 13
     .line 14
-    invoke-virtual {v1}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
-
     .line 15
+    return-void
+.end method
+
+.method public h(Lcom/google/android/material/tabs/TabLayout$Tab;I)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, LB/C;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;
+
+    .line 4
+    .line 5
+    sget-object v1, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->s:[LXe/e;
+
+    .line 6
+    .line 7
+    iget-object v1, v0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->k:LAe/q;
+
+    .line 8
+    .line 9
+    invoke-virtual {v1}, LAe/q;->getValue()Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
+
+    .line 13
+    check-cast v1, Ljava/util/List;
+
+    .line 14
+    .line 15
+    invoke-interface {v1, p2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
     .line 16
     .line 17
-    move-result-object v2
-
     .line 18
-    invoke-direct {v0, v2}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
+    move-result-object p2
 
     .line 19
+    check-cast p2, LC9/Z;
+
     .line 20
     .line 21
-    iget-object v2, v1, Lcom/remote/virtual_key/ui/fragment/VKPlanFragment;->j:Ljava/util/List;
+    iget v1, p2, LC9/Z;->b:I
 
     .line 22
     .line 23
-    invoke-interface {v2, p2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+    invoke-virtual {v0, v1}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
 
     .line 24
     .line 25
     .line 26
-    move-result-object v3
+    move-result-object v1
 
     .line 27
-    check-cast v3, Lsd/f0;
+    invoke-virtual {p1, v1}, Lcom/google/android/material/tabs/TabLayout$Tab;->setText(Ljava/lang/CharSequence;)Lcom/google/android/material/tabs/TabLayout$Tab;
 
     .line 28
     .line 29
-    iget v3, v3, Lsd/f0;->a:I
-
     .line 30
-    .line 31
-    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    iget-object p2, p2, LC9/Z;->a:Lnb/e;
 
+    .line 31
     .line 32
+    invoke-virtual {p1, p2}, Lcom/google/android/material/tabs/TabLayout$Tab;->setTag(Ljava/lang/Object;)Lcom/google/android/material/tabs/TabLayout$Tab;
+
     .line 33
     .line 34
-    move-result-object v4
-
     .line 35
-    invoke-virtual {v4, v3}, Landroid/content/res/Resources;->getString(I)Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->p()LZ9/Z;
 
     .line 36
     .line 37
     .line 38
-    move-result-object v3
+    move-result-object v0
 
     .line 39
-    invoke-virtual {v0, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    iget-object v0, v0, LZ9/Z;->J:Lkf/Z;
 
     .line 40
     .line 41
-    .line 42
-    const/high16 v3, 0x41800000    # 16.0f
+    invoke-virtual {v0}, Lkf/Z;->getValue()Ljava/lang/Object;
 
+    .line 42
     .line 43
     .line 44
-    invoke-virtual {v0, v3}, Landroid/widget/TextView;->setTextSize(F)V
+    move-result-object v0
 
     .line 45
+    invoke-virtual {p2, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
     .line 46
     .line 47
-    invoke-virtual {v0}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
     .line 48
-    .line 49
-    .line 50
-    move-result-object v3
+    move-result p2
 
+    .line 49
+    if-eqz p2, :cond_0
+
+    .line 50
     .line 51
-    sget-object v4, Lm2/k;->a:Ljava/lang/ThreadLocal;
+    invoke-virtual {p1}, Lcom/google/android/material/tabs/TabLayout$Tab;->select()V
 
     .line 52
     .line 53
-    const v4, 0x7f0600e4
-
     .line 54
-    .line 55
-    .line 56
-    const/4 v5, 0x0
-
-    .line 57
-    invoke-virtual {v3, v4, v5}, Landroid/content/res/Resources;->getColor(ILandroid/content/res/Resources$Theme;)I
-
-    .line 58
-    .line 59
-    .line 60
-    move-result v3
-
-    .line 61
-    invoke-virtual {v0, v3}, Landroid/widget/TextView;->setTextColor(I)V
-
-    .line 62
-    .line 63
-    .line 64
-    invoke-static {v0}, Lba/n;->d(Landroid/widget/TextView;)V
-
-    .line 65
-    .line 66
-    .line 67
-    invoke-interface {v2, p2}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 68
-    .line 69
-    .line 70
-    move-result-object p2
-
-    .line 71
-    check-cast p2, Lsd/f0;
-
-    .line 72
-    .line 73
-    iget-object p2, p2, Lsd/f0;->b:LUc/m;
-
-    .line 74
-    .line 75
-    sget-object v2, LUc/m;->b:LUc/m;
-
-    .line 76
-    .line 77
-    if-ne p2, v2, :cond_0
-
-    .line 78
-    .line 79
-    new-instance p2, Landroid/widget/LinearLayout;
-
-    .line 80
-    .line 81
-    invoke-virtual {v1}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
-
-    .line 82
-    .line 83
-    .line 84
-    move-result-object v2
-
-    .line 85
-    invoke-direct {p2, v2}, Landroid/widget/LinearLayout;-><init>(Landroid/content/Context;)V
-
-    .line 86
-    .line 87
-    .line 88
-    const/16 v2, 0x10
-
-    .line 89
-    .line 90
-    invoke-virtual {p2, v2}, Landroid/widget/LinearLayout;->setGravity(I)V
-
-    .line 91
-    .line 92
-    .line 93
-    invoke-virtual {p2, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
-
-    .line 94
-    .line 95
-    .line 96
-    new-instance v0, Landroid/widget/ImageView;
-
-    .line 97
-    .line 98
-    invoke-virtual {v1}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
-
-    .line 99
-    .line 100
-    .line 101
-    move-result-object v2
-
-    .line 102
-    invoke-direct {v0, v2}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
-
-    .line 103
-    .line 104
-    .line 105
-    invoke-virtual {v1}, Lcom/remote/virtual_key/ui/fragment/VKPlanFragment;->t()Lxd/d;
-
-    .line 106
-    .line 107
-    .line 108
-    move-result-object v1
-
-    .line 109
-    iget-object v1, v1, Lxd/d;->b:Lic/f;
-
-    .line 110
-    .line 111
-    invoke-virtual {v1}, Lic/f;->b()Z
-
-    .line 112
-    .line 113
-    .line 114
-    move-result v1
-
-    .line 115
-    invoke-static {v0, v1}, LZ4/a;->q(Landroid/widget/ImageView;Z)V
-
-    .line 116
-    .line 117
-    .line 118
-    new-instance v1, Landroid/widget/LinearLayout$LayoutParams;
-
-    .line 119
-    .line 120
-    const/4 v2, -0x2
-
-    .line 121
-    invoke-direct {v1, v2, v2}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
-
-    .line 122
-    .line 123
-    .line 124
-    const/4 v2, 0x2
-
-    .line 125
-    invoke-static {v2}, Lm5/e;->E(I)I
-
-    .line 126
-    .line 127
-    .line 128
-    move-result v2
-
-    .line 129
-    invoke-virtual {v1, v2}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
-
-    .line 130
-    .line 131
-    .line 132
-    invoke-virtual {p2, v0, v1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 133
-    .line 134
-    .line 135
-    invoke-virtual {p1, p2}, Lcom/google/android/material/tabs/TabLayout$Tab;->setCustomView(Landroid/view/View;)Lcom/google/android/material/tabs/TabLayout$Tab;
-
-    .line 136
-    .line 137
-    .line 138
-    goto :goto_0
-
-    .line 139
     :cond_0
-    invoke-virtual {p1, v0}, Lcom/google/android/material/tabs/TabLayout$Tab;->setCustomView(Landroid/view/View;)Lcom/google/android/material/tabs/TabLayout$Tab;
-
-    .line 140
-    .line 141
-    .line 142
-    :goto_0
     return-void
-
-    .line 143
-    :pswitch_0
-    check-cast v1, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;
-
-    .line 144
-    .line 145
-    sget-object v0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->s:[LVe/e;
-
-    .line 146
-    .line 147
-    iget-object v0, v1, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->k:Lye/p;
-
-    .line 148
-    .line 149
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
-
-    .line 150
-    .line 151
-    .line 152
-    move-result-object v0
-
-    .line 153
-    check-cast v0, Ljava/util/List;
-
-    .line 154
-    .line 155
-    invoke-interface {v0, p2}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    .line 156
-    .line 157
-    .line 158
-    move-result-object p2
-
-    .line 159
-    check-cast p2, LB9/e0;
-
-    .line 160
-    .line 161
-    iget v0, p2, LB9/e0;->b:I
-
-    .line 162
-    .line 163
-    invoke-virtual {v1, v0}, Landroidx/fragment/app/Fragment;->getString(I)Ljava/lang/String;
-
-    .line 164
-    .line 165
-    .line 166
-    move-result-object v0
-
-    .line 167
-    invoke-virtual {p1, v0}, Lcom/google/android/material/tabs/TabLayout$Tab;->setText(Ljava/lang/CharSequence;)Lcom/google/android/material/tabs/TabLayout$Tab;
-
-    .line 168
-    .line 169
-    .line 170
-    iget-object p2, p2, LB9/e0;->a:Llb/e;
-
-    .line 171
-    .line 172
-    invoke-virtual {p1, p2}, Lcom/google/android/material/tabs/TabLayout$Tab;->setTag(Ljava/lang/Object;)Lcom/google/android/material/tabs/TabLayout$Tab;
-
-    .line 173
-    .line 174
-    .line 175
-    invoke-virtual {v1}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->r()LX9/Z;
-
-    .line 176
-    .line 177
-    .line 178
-    move-result-object v0
-
-    .line 179
-    iget-object v0, v0, LX9/Z;->J:Lhf/Z;
-
-    .line 180
-    .line 181
-    invoke-virtual {v0}, Lhf/Z;->getValue()Ljava/lang/Object;
-
-    .line 182
-    .line 183
-    .line 184
-    move-result-object v0
-
-    .line 185
-    invoke-virtual {p2, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 186
-    .line 187
-    .line 188
-    move-result p2
-
-    .line 189
-    if-eqz p2, :cond_1
-
-    .line 190
-    .line 191
-    invoke-virtual {p1}, Lcom/google/android/material/tabs/TabLayout$Tab;->select()V
-
-    .line 192
-    .line 193
-    .line 194
-    :cond_1
-    return-void
-
-    .line 195
-    :pswitch_data_0
-    .packed-switch 0x2
-        :pswitch_0
-    .end packed-switch
 .end method
 
-.method public i(LB/l0;)V
+.method public i(LB/k0;)V
     .locals 1
 
     .line 1
@@ -2078,7 +1805,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1}, LD/M;->i(LB/l0;)V
+    invoke-virtual {v0, p1}, LD/M;->i(LB/k0;)V
 
     .line 6
     .line 7
@@ -2086,135 +1813,7 @@
     return-void
 .end method
 
-.method public j()V
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, LB/C;->b:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, LK8/k;
-
-    .line 4
-    .line 5
-    iget-object v1, v0, LK8/k;->f:Lef/z0;
-
-    .line 6
-    .line 7
-    if-eqz v1, :cond_0
-
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :cond_0
-    sget-object v1, Lha/f;->a:Lcom/remote/app/BlinkApplication;
-
-    .line 11
-    .line 12
-    new-instance v1, LK8/g;
-
-    .line 13
-    .line 14
-    const/4 v2, 0x0
-
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v0, v2, v3}, LK8/g;-><init>(LK8/k;LCe/d;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sget-object v2, Lef/c0;->a:Lef/c0;
-
-    .line 20
-    .line 21
-    invoke-static {v2, v1}, Lhe/c;->I(Lef/B;LNe/f;)Lef/z0;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v1
-
-    .line 25
-    iput-object v1, v0, LK8/k;->f:Lef/z0;
-
-    .line 26
-    .line 27
-    return-void
-.end method
-
-.method public k(F)F
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, LB/C;->b:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, LT1/m;
-
-    .line 4
-    .line 5
-    iget-object v0, v0, LT1/m;->k:LN1/c;
-
-    .line 6
-    .line 7
-    invoke-interface {v0}, LN1/c;->getDensity()F
-
-    .line 8
-    .line 9
-    .line 10
-    move-result v0
-
-    .line 11
-    mul-float/2addr v0, p1
-
-    .line 12
-    return v0
-.end method
-
-.method public n(Landroid/view/View;Lv2/t0;)Lv2/t0;
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, LB/C;->b:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, LOd/a;
-
-    .line 4
-    .line 5
-    const-string v1, "p0"
-
-    .line 6
-    .line 7
-    invoke-static {p1, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 8
-    .line 9
-    .line 10
-    invoke-virtual {v0, p1, p2}, LOd/a;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p1
-
-    .line 14
-    check-cast p1, Lv2/t0;
-
-    .line 15
-    .line 16
-    return-object p1
-.end method
-
-.method public o(LS1/i;)Ljava/lang/Object;
+.method public j(LS1/i;)Ljava/lang/Object;
     .locals 4
 
     .line 1
@@ -2244,7 +1843,7 @@
 
     .line 13
     .line 14
-    const/16 v3, 0x14
+    const/16 v3, 0x13
 
     .line 15
     .line 16
@@ -2368,4 +1967,132 @@
         :pswitch_0
         :pswitch_1
     .end packed-switch
+.end method
+
+.method public k()V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, LB/C;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, LK8/j;
+
+    .line 4
+    .line 5
+    iget-object v1, v0, LK8/j;->g:Lgf/z0;
+
+    .line 6
+    .line 7
+    if-eqz v1, :cond_0
+
+    .line 8
+    .line 9
+    return-void
+
+    .line 10
+    :cond_0
+    sget-object v1, Lja/f;->a:Lcom/remote/app/BlinkApplication;
+
+    .line 11
+    .line 12
+    new-instance v1, LK8/f;
+
+    .line 13
+    .line 14
+    const/4 v2, 0x0
+
+    .line 15
+    const/4 v3, 0x1
+
+    .line 16
+    invoke-direct {v1, v0, v2, v3}, LK8/f;-><init>(LK8/j;LEe/e;I)V
+
+    .line 17
+    .line 18
+    .line 19
+    sget-object v2, Lgf/c0;->a:Lgf/c0;
+
+    .line 20
+    .line 21
+    invoke-static {v2, v1}, Lm5/d;->X(Lgf/B;LPe/f;)Lgf/z0;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v1
+
+    .line 25
+    iput-object v1, v0, LK8/j;->g:Lgf/z0;
+
+    .line 26
+    .line 27
+    return-void
+.end method
+
+.method public l(F)F
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, LB/C;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, LT1/m;
+
+    .line 4
+    .line 5
+    iget-object v0, v0, LT1/m;->k:LN1/c;
+
+    .line 6
+    .line 7
+    invoke-interface {v0}, LN1/c;->getDensity()F
+
+    .line 8
+    .line 9
+    .line 10
+    move-result v0
+
+    .line 11
+    mul-float/2addr v0, p1
+
+    .line 12
+    return v0
+.end method
+
+.method public u(Landroid/view/View;Lv2/r0;)Lv2/r0;
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, LB/C;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, LQd/a;
+
+    .line 4
+    .line 5
+    const-string v1, "p0"
+
+    .line 6
+    .line 7
+    invoke-static {p1, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 8
+    .line 9
+    .line 10
+    invoke-virtual {v0, p1, p2}, LQd/a;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    check-cast p1, Lv2/r0;
+
+    .line 15
+    .line 16
+    return-object p1
 .end method

@@ -1,86 +1,57 @@
 package Xd;
 
-import F0.InterfaceC0428b0;
-import K9.Y;
-import Oe.s;
-import androidx.compose.ui.input.pointer.PointerInputEventHandler;
-import k1.w;
-import p061e0.E;
-import p061e0.I0;
-import p155kb.T;
-import p357ye.A;
+import android.view.View;
+import android.widget.ImageView;
+import android.widget.TextView;
+import androidx.constraintlayout.widget.Group;
+import com.remote.widget.view.MediumBoldTextView;
+import com.remote.widget.view.RoundCornerConstraintLayout;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class b implements PointerInputEventHandler {
+public final class b implements p319w3.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f15822a = 0;
+    public final RoundCornerConstraintLayout f15804a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ float f15823b;
+    public final ImageView f15805b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ Object f15824c;
+    public final Group f15806c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ Object f15825d;
+    public final TextView f15807d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ Object f15826e;
+    public final TextView f15808e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final /* synthetic */ Object f15827f;
+    public final TextView f15809f;
 
-    public b(s sVar, float f10, Ne.d dVar, Ne.a aVar, Ne.d dVar2) {
-        this.f15824c = sVar;
-        this.f15823b = f10;
-        this.f15825d = dVar;
-        this.f15827f = aVar;
-        this.f15826e = dVar2;
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public final TextView f15810g;
+
+    /* JADX INFO: renamed from: h, reason: collision with root package name */
+    public final TextView f15811h;
+
+    /* JADX INFO: renamed from: i, reason: collision with root package name */
+    public final MediumBoldTextView f15812i;
+
+    public b(RoundCornerConstraintLayout roundCornerConstraintLayout, ImageView imageView, Group group, TextView textView, TextView textView2, TextView textView3, TextView textView4, TextView textView5, MediumBoldTextView mediumBoldTextView) {
+        this.f15804a = roundCornerConstraintLayout;
+        this.f15805b = imageView;
+        this.f15806c = group;
+        this.f15807d = textView;
+        this.f15808e = textView2;
+        this.f15809f = textView3;
+        this.f15810g = textView4;
+        this.f15811h = textView5;
+        this.f15812i = mediumBoldTextView;
     }
 
-    @Override // androidx.compose.ui.input.pointer.PointerInputEventHandler
-    public final Object invoke(w wVar, Ce.d dVar) {
-        int i10 = this.f15822a;
-        A a10 = A.f48718a;
-        Object obj = this.f15827f;
-        Object obj2 = this.f15826e;
-        Object obj3 = this.f15825d;
-        Object obj4 = this.f15824c;
-        switch (i10) {
-            case 0:
-                final s sVar = (s) obj4;
-                X7.a aVar = new X7.a(4, sVar);
-                final Ne.d dVar2 = (Ne.d) obj3;
-                final float f10 = this.f15823b;
-                Ne.a aVar2 = new Ne.a() { // from class: Xd.a
-                    @Override // Ne.a
-                    public final Object invoke() {
-                        dVar2.e(Boolean.valueOf(sVar.f11153a > f10));
-                        return A.f48718a;
-                    }
-                };
-                Y y6 = new Y(13, (Ne.a) obj);
-                Od.a aVar3 = new Od.a(3, sVar, (Ne.d) obj2);
-                float f11 = E.f32666a;
-                Object objD = I0.d(wVar, new p061e0.A(aVar, aVar3, aVar2, y6, null, 1), dVar);
-                De.a aVar4 = De.a.f4909a;
-                if (objD != aVar4) {
-                    objD = a10;
-                }
-                return objD == aVar4 ? objD : a10;
-            default:
-                Object objD2 = I0.d(wVar, new T((p091g1.a) obj4, this.f15823b, (InterfaceC0428b0) obj3, (InterfaceC0428b0) obj2, (InterfaceC0428b0) obj, null), dVar);
-                return objD2 == De.a.f4909a ? objD2 : a10;
-        }
-    }
-
-    public b(p091g1.a aVar, float f10, InterfaceC0428b0 interfaceC0428b0, InterfaceC0428b0 interfaceC0428b1, InterfaceC0428b0 interfaceC0428b2) {
-        this.f15824c = aVar;
-        this.f15823b = f10;
-        this.f15825d = interfaceC0428b0;
-        this.f15826e = interfaceC0428b1;
-        this.f15827f = interfaceC0428b2;
+    @Override // p319w3.a
+    public final View getRoot() {
+        return this.f15804a;
     }
 }

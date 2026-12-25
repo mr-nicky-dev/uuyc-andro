@@ -1,6 +1,6 @@
 .class public abstract Lz4/k;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -104,7 +104,7 @@
     .end array-data
 .end method
 
-.method public static a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lt9/u;)Lz4/y;
+.method public static a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lu/F;)Lz4/y;
     .locals 3
 
     .line 1
@@ -190,7 +190,7 @@
 
     .line 38
     .line 39
-    invoke-virtual {p2}, Lt9/u;->run()V
+    invoke-virtual {p2}, Lu/F;->run()V
 
     .line 40
     .line 41
@@ -362,7 +362,7 @@
     move-result-object p1
 
     .line 27
-    invoke-static {p1}, LUf/b;->m(Ljava/io/InputStream;)LUf/e;
+    invoke-static {p1}, LWf/b;->m(Ljava/io/InputStream;)LWf/e;
 
     .line 28
     .line 29
@@ -370,7 +370,7 @@
     move-result-object p1
 
     .line 31
-    invoke-static {p1}, LUf/b;->c(LUf/G;)LUf/B;
+    invoke-static {p1}, LWf/b;->c(LWf/G;)LWf/B;
 
     .line 32
     .line 33
@@ -382,7 +382,7 @@
 
     .line 36
     .line 37
-    invoke-static {p1, v0}, Lz4/k;->h(LUf/B;[B)Ljava/lang/Boolean;
+    invoke-static {p1, v0}, Lz4/k;->h(LWf/B;[B)Ljava/lang/Boolean;
 
     .line 38
     .line 39
@@ -406,14 +406,14 @@
 
     .line 48
     .line 49
-    new-instance v1, LUf/i;
+    new-instance v1, LWf/i;
 
     .line 50
     .line 51
     const/4 v2, 0x1
 
     .line 52
-    invoke-direct {v1, p1, v2}, LUf/i;-><init>(LUf/l;I)V
+    invoke-direct {v1, p1, v2}, LWf/i;-><init>(LWf/l;I)V
 
     .line 53
     .line 54
@@ -439,7 +439,7 @@
 
     .line 64
     .line 65
-    invoke-static {p1, p0}, Lz4/k;->h(LUf/B;[B)Ljava/lang/Boolean;
+    invoke-static {p1, p0}, Lz4/k;->h(LWf/B;[B)Ljava/lang/Boolean;
 
     .line 66
     .line 67
@@ -463,14 +463,14 @@
 
     .line 76
     .line 77
-    new-instance v0, LUf/i;
+    new-instance v0, LWf/i;
 
     .line 78
     .line 79
     const/4 v1, 0x1
 
     .line 80
-    invoke-direct {v0, p1, v1}, LUf/i;-><init>(LUf/l;I)V
+    invoke-direct {v0, p1, v1}, LWf/i;-><init>(LWf/l;I)V
 
     .line 81
     .line 82
@@ -492,14 +492,14 @@
 
     .line 91
     :cond_3
-    new-instance p0, LUf/i;
+    new-instance p0, LWf/i;
 
     .line 92
     .line 93
     const/4 v0, 0x1
 
     .line 94
-    invoke-direct {p0, p1, v0}, LUf/i;-><init>(LUf/l;I)V
+    invoke-direct {p0, p1, v0}, LWf/i;-><init>(LWf/l;I)V
 
     .line 95
     .line 96
@@ -537,7 +537,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p0}, LUf/b;->m(Ljava/io/InputStream;)LUf/e;
+    invoke-static {p0}, LWf/b;->m(Ljava/io/InputStream;)LWf/e;
 
     .line 2
     .line 3
@@ -545,7 +545,7 @@
     move-result-object p0
 
     .line 5
-    invoke-static {p0}, LUf/b;->c(LUf/G;)LUf/B;
+    invoke-static {p0}, LWf/b;->c(LWf/G;)LWf/B;
 
     .line 6
     .line 7
@@ -553,15 +553,15 @@
     move-result-object p0
 
     .line 9
-    sget-object v0, LK4/c;->e:[Ljava/lang/String;
+    sget-object v0, LK4/b;->e:[Ljava/lang/String;
 
     .line 10
     .line 11
-    new-instance v0, LK4/d;
+    new-instance v0, LK4/c;
 
     .line 12
     .line 13
-    invoke-direct {v0, p0}, LK4/d;-><init>(LUf/B;)V
+    invoke-direct {v0, p0}, LK4/c;-><init>(LWf/B;)V
 
     .line 14
     .line 15
@@ -569,7 +569,7 @@
     const/4 p0, 0x1
 
     .line 17
-    invoke-static {v0, p1, p0}, Lz4/k;->d(LK4/d;Ljava/lang/String;Z)Lz4/w;
+    invoke-static {v0, p1, p0}, Lz4/k;->d(LK4/c;Ljava/lang/String;Z)Lz4/w;
 
     .line 18
     .line 19
@@ -580,7 +580,7 @@
     return-object p0
 .end method
 
-.method public static d(LK4/d;Ljava/lang/String;Z)Lz4/w;
+.method public static d(LK4/c;Ljava/lang/String;Z)Lz4/w;
     .locals 2
 
     .line 1
@@ -654,7 +654,7 @@
     .line 28
     :cond_2
     :try_start_1
-    invoke-static {p0}, LJ4/s;->a(LK4/d;)Lz4/g;
+    invoke-static {p0}, LJ4/s;->a(LK4/c;)Lz4/g;
 
     .line 29
     .line 30
@@ -807,7 +807,7 @@
     move-result-object p0
 
     .line 27
-    invoke-static {p0}, LUf/b;->m(Ljava/io/InputStream;)LUf/e;
+    invoke-static {p0}, LWf/b;->m(Ljava/io/InputStream;)LWf/e;
 
     .line 28
     .line 29
@@ -815,7 +815,7 @@
     move-result-object p0
 
     .line 31
-    invoke-static {p0}, LUf/b;->c(LUf/G;)LUf/B;
+    invoke-static {p0}, LWf/b;->c(LWf/G;)LWf/B;
 
     .line 32
     .line 33
@@ -827,7 +827,7 @@
 
     .line 36
     .line 37
-    invoke-static {p0, v0}, Lz4/k;->h(LUf/B;[B)Ljava/lang/Boolean;
+    invoke-static {p0, v0}, Lz4/k;->h(LWf/B;[B)Ljava/lang/Boolean;
 
     .line 38
     .line 39
@@ -851,14 +851,14 @@
 
     .line 48
     .line 49
-    new-instance v1, LUf/i;
+    new-instance v1, LWf/i;
 
     .line 50
     .line 51
     const/4 v2, 0x1
 
     .line 52
-    invoke-direct {v1, p0, v2}, LUf/i;-><init>(LUf/l;I)V
+    invoke-direct {v1, p0, v2}, LWf/i;-><init>(LWf/l;I)V
 
     .line 53
     .line 54
@@ -884,7 +884,7 @@
 
     .line 64
     .line 65
-    invoke-static {p0, p2}, Lz4/k;->h(LUf/B;[B)Ljava/lang/Boolean;
+    invoke-static {p0, p2}, Lz4/k;->h(LWf/B;[B)Ljava/lang/Boolean;
 
     .line 66
     .line 67
@@ -911,14 +911,14 @@
 
     .line 76
     .line 77
-    new-instance v0, LUf/i;
+    new-instance v0, LWf/i;
 
     .line 78
     .line 79
     const/4 v1, 0x1
 
     .line 80
-    invoke-direct {v0, p0, v1}, LUf/i;-><init>(LUf/l;I)V
+    invoke-direct {v0, p0, v1}, LWf/i;-><init>(LWf/l;I)V
 
     .line 81
     .line 82
@@ -960,14 +960,14 @@
 
     .line 98
     :cond_3
-    new-instance p2, LUf/i;
+    new-instance p2, LWf/i;
 
     .line 99
     .line 100
     const/4 v0, 0x1
 
     .line 101
-    invoke-direct {p2, p0, v0}, LUf/i;-><init>(LUf/l;I)V
+    invoke-direct {p2, p0, v0}, LWf/i;-><init>(LWf/l;I)V
 
     .line 102
     .line 103
@@ -1217,7 +1217,7 @@
 
     .line 84
     .line 85
-    invoke-static {p1}, LUf/b;->m(Ljava/io/InputStream;)LUf/e;
+    invoke-static {p1}, LWf/b;->m(Ljava/io/InputStream;)LWf/e;
 
     .line 86
     .line 87
@@ -1225,7 +1225,7 @@
     move-result-object v3
 
     .line 89
-    invoke-static {v3}, LUf/b;->c(LUf/G;)LUf/B;
+    invoke-static {v3}, LWf/b;->c(LWf/G;)LWf/B;
 
     .line 90
     .line 91
@@ -1233,20 +1233,20 @@
     move-result-object v3
 
     .line 93
-    sget-object v4, LK4/c;->e:[Ljava/lang/String;
+    sget-object v4, LK4/b;->e:[Ljava/lang/String;
 
     .line 94
     .line 95
-    new-instance v4, LK4/d;
+    new-instance v4, LK4/c;
 
     .line 96
     .line 97
-    invoke-direct {v4, v3}, LK4/d;-><init>(LUf/B;)V
+    invoke-direct {v4, v3}, LK4/c;-><init>(LWf/B;)V
 
     .line 98
     .line 99
     .line 100
-    invoke-static {v4, v2, v6}, Lz4/k;->d(LK4/d;Ljava/lang/String;Z)Lz4/w;
+    invoke-static {v4, v2, v6}, Lz4/k;->d(LK4/c;Ljava/lang/String;Z)Lz4/w;
 
     .line 101
     .line 102
@@ -1446,7 +1446,7 @@
     .line 194
     .line 195
     .line 196
-    invoke-static {v8, v7}, LM3/w;->V(Ljava/io/FileOutputStream;Ljava/io/File;)Ljava/io/FileOutputStream;
+    invoke-static {v8, v7}, LY4/b;->q(Ljava/io/FileOutputStream;Ljava/io/File;)Ljava/io/FileOutputStream;
     :try_end_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -1463,7 +1463,7 @@
     .line 202
     .line 203
     .line 204
-    invoke-static {v8, v7}, LM3/w;->V(Ljava/io/FileOutputStream;Ljava/io/File;)Ljava/io/FileOutputStream;
+    invoke-static {v8, v7}, LY4/b;->q(Ljava/io/FileOutputStream;Ljava/io/File;)Ljava/io/FileOutputStream;
 
     .line 205
     .line 206
@@ -2454,12 +2454,12 @@
     return-object p1
 .end method
 
-.method public static h(LUf/B;[B)Ljava/lang/Boolean;
+.method public static h(LWf/B;[B)Ljava/lang/Boolean;
     .locals 4
 
     .line 1
     :try_start_0
-    invoke-virtual {p0}, LUf/B;->peek()LUf/B;
+    invoke-virtual {p0}, LWf/B;->peek()LWf/B;
 
     .line 2
     .line 3
@@ -2482,7 +2482,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {p0}, LUf/B;->readByte()B
+    invoke-virtual {p0}, LWf/B;->readByte()B
 
     .line 12
     .line 13
@@ -2510,7 +2510,7 @@
 
     .line 23
     :cond_1
-    invoke-virtual {p0}, LUf/B;->close()V
+    invoke-virtual {p0}, LWf/B;->close()V
 
     .line 24
     .line 25

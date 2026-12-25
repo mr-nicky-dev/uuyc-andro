@@ -15,32 +15,32 @@ import java.lang.reflect.Method;
 public class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static String f22794a = null;
+    public static String f22025a = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static String f22795b = null;
+    public static String f22026b = null;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static String f22796c = null;
+    public static String f22027c = null;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static String f22797d = "0";
+    public static String f22028d = "0";
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static final String[] f22798e = {"46000", "46002", "46004", "46007", "46008"};
+    private static final String[] f22029e = {"46000", "46002", "46004", "46007", "46008"};
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static final String[] f22799f = {"46003", "46005", "46011"};
+    private static final String[] f22030f = {"46003", "46005", "46011"};
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private static final String[] f22800g = {"46001", "46006", "46009"};
+    private static final String[] f22031g = {"46001", "46006", "46009"};
 
-    private static int a(int i10) {
-        int i11 = -101;
-        if (i10 != -101) {
-            i11 = -1;
-            if (i10 != -1) {
-                switch (i10) {
+    private static int a(int i7) {
+        int i10 = -101;
+        if (i7 != -101) {
+            i10 = -1;
+            if (i7 != -1) {
+                switch (i7) {
                     case 1:
                     case 2:
                     case 4:
@@ -66,19 +66,19 @@ public class g {
                     case 20:
                         return 4;
                     default:
-                        return i10;
+                        return i7;
                 }
             }
         }
-        return i11;
+        return i10;
     }
 
     public static String b() {
-        return f22795b != null ? "https://open.e.189.cn/openapi/special/getTimeStamp.do".replace(cn.com.chinatelecom.account.api.a.d.a(b.f22762h), f22795b) : "https://open.e.189.cn/openapi/special/getTimeStamp.do";
+        return f22026b != null ? "https://open.e.189.cn/openapi/special/getTimeStamp.do".replace(cn.com.chinatelecom.account.api.a.d.a(b.f21993h), f22026b) : "https://open.e.189.cn/openapi/special/getTimeStamp.do";
     }
 
     public static String c() {
-        String str = f22796c;
+        String str = f22027c;
         return str != null ? "https://api-e189.21cn.com/gw/client/accountMsg.do".replace("e189.21cn.com", str) : "https://api-e189.21cn.com/gw/client/accountMsg.do";
     }
 
@@ -186,7 +186,7 @@ public class g {
 
     public static String l(Context context) {
         String strJ = j(context);
-        return (TextUtils.isEmpty(strJ) || strJ.equals("1") || !strJ.equals("2")) ? h.a() : h.a().replace(cn.com.chinatelecom.account.api.a.d.a(b.f22760f), cn.com.chinatelecom.account.api.a.d.a(b.f22761g));
+        return (TextUtils.isEmpty(strJ) || strJ.equals("1") || !strJ.equals("2")) ? h.a() : h.a().replace(cn.com.chinatelecom.account.api.a.d.a(b.f21991f), cn.com.chinatelecom.account.api.a.d.a(b.f21992g));
     }
 
     private static int m(Context context) {
@@ -234,23 +234,23 @@ public class g {
     }
 
     public static String a() {
-        return f22794a;
+        return f22025a;
     }
 
     public static String a(Context context, boolean z) {
         String strH = h(context);
         if (strH != null) {
-            for (String str : f22799f) {
+            for (String str : f22030f) {
                 if (strH.equals(str)) {
                     return z ? "1" : "CT";
                 }
             }
-            for (String str2 : f22798e) {
+            for (String str2 : f22029e) {
                 if (strH.equals(str2)) {
                     return z ? "2" : "CM";
                 }
             }
-            for (String str3 : f22800g) {
+            for (String str3 : f22031g) {
                 if (strH.equals(str3)) {
                     return z ? PushConstants.PUSH_FLYME_3_CHANGE_VERSION_START : "CU";
                 }

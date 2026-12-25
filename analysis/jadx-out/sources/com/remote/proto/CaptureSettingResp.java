@@ -1,62 +1,62 @@
 package com.remote.proto;
 
-import Oe.k;
-import Oe.y;
-import Pe.a;
-import Pe.c;
+import Be.n;
+import Qe.k;
+import Qe.y;
+import Re.a;
+import Re.c;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
-import p012ac.b;
-import p027bc.C1298i2;
-import p027bc.C1320k6;
-import p027bc.F;
-import p370ze.m;
+import p044cc.b;
+import p057dc.C1488i2;
+import p057dc.C1510k6;
+import p057dc.F;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class CaptureSettingResp extends RecvRpcResponse {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final ArrayList f29526d;
+    public final ArrayList f28741d;
 
     public CaptureSettingResp() {
         super(0);
-        this.f29526d = new ArrayList();
+        this.f28741d = new ArrayList();
     }
 
     @Override // com.remote.proto.RecvRpcResponse
-    public final void b(C1320k6 c1320k6) {
-        k.e(c1320k6, "response");
-        F f10 = c1320k6.f21495e;
+    public final void b(C1510k6 c1510k6) {
+        k.e(c1510k6, "response");
+        F f10 = c1510k6.f32719e;
         if (f10 != null) {
-            ArrayList arrayList = this.f29526d;
+            ArrayList arrayList = this.f28741d;
             k.c(arrayList, "null cannot be cast to non-null type kotlin.collections.MutableList<com.remote.proto.CaptureSettingResp.Error>");
             if ((arrayList instanceof a) && !(arrayList instanceof c)) {
                 y.h(arrayList, "kotlin.collections.MutableList");
                 throw null;
             }
-            List<C1298i2> list = f10.f20773d;
-            ArrayList arrayList2 = new ArrayList(m.Y(list, 10));
-            for (C1298i2 c1298i2 : list) {
-                arrayList2.add(new p012ac.c(c1298i2.f21401d, c1298i2.f21402e, c1298i2.f21403f));
+            List<C1488i2> list = f10.f31997d;
+            ArrayList arrayList2 = new ArrayList(n.h0(list, 10));
+            for (C1488i2 c1488i2 : list) {
+                arrayList2.add(new p044cc.c(c1488i2.f32625d, c1488i2.f32626e, c1488i2.f32627f));
             }
             arrayList.addAll(arrayList2);
         }
     }
 
-    public final p012ac.c c() {
+    public final p044cc.c c() {
         Object next;
-        Iterator it = this.f29526d.iterator();
+        Iterator it = this.f28741d.iterator();
         while (it.hasNext()) {
             next = it.next();
-            int i10 = ((p012ac.c) next).f17361a;
-            b[] bVarArr = b.f17360a;
-            if (i10 == -5) {
-                return (p012ac.c) next;
+            int i7 = ((p044cc.c) next).f21821a;
+            b[] bVarArr = b.f21820a;
+            if (i7 == -5) {
+                return (p044cc.c) next;
             }
         }
         next = null;
-        return (p012ac.c) next;
+        return (p044cc.c) next;
     }
 }

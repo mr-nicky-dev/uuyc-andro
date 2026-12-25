@@ -6,11 +6,11 @@ import android.os.Bundle;
 import android.os.PersistableBundle;
 import com.netease.ntunisdk.modules.base.InnerModulesManager;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class LifecycleManager {
-    public void onActivityResult(int i10, int i11, Intent intent) {
-        InnerModulesManager.getInst().onActivityResult(i10, i11, intent);
+    public void onActivityResult(int i7, int i10, Intent intent) {
+        InnerModulesManager.getInst().onActivityResult(i7, i10, intent);
     }
 
     public void onBackPressed() {
@@ -41,8 +41,8 @@ public class LifecycleManager {
         InnerModulesManager.getInst().onPause();
     }
 
-    public void onRequestPermissionsResult(int i10, String[] strArr, int[] iArr) {
-        InnerModulesManager.getInst().onRequestPermissionsResult(i10, strArr, iArr);
+    public void onRequestPermissionsResult(int i7, String[] strArr, int[] iArr) {
+        InnerModulesManager.getInst().onRequestPermissionsResult(i7, strArr, iArr);
     }
 
     public void onRestart() {

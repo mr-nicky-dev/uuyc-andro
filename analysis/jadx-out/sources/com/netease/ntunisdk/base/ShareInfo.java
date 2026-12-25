@@ -15,7 +15,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ShareInfo {
     public static final String SCOPE_CIRCLE = "SCOPE_CIRCLE";
@@ -41,104 +41,104 @@ public class ShareInfo {
     public static final String TYPE_VIDEO = "TYPE_VIDEO";
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    private int f27794A;
+    private int f27023A;
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    private String f27795B;
+    private String f27024B;
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    private String f27796C;
+    private String f27025C;
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    private String f27797D;
+    private String f27026D;
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    private String f27798E;
+    private String f27027E;
 
     /* JADX INFO: renamed from: F, reason: collision with root package name */
-    private String f27799F;
+    private String f27028F;
 
     /* JADX INFO: renamed from: G, reason: collision with root package name */
-    private String f27800G;
+    private String f27029G;
 
     /* JADX INFO: renamed from: H, reason: collision with root package name */
-    private String f27801H;
+    private String f27030H;
     private String J;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f27803a;
+    private String f27032a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f27804b;
+    private String f27033b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f27805c;
+    private String f27034c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private String f27806d;
+    private String f27035d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private String f27807e;
+    private String f27036e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private String f27808f;
+    private String f27037f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private String f27809g;
+    private String f27038g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private String f27810h;
+    private String f27039h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private String f27811i;
+    private String f27040i;
     private String j;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    private String f27818r;
+    private String f27047r;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    private String f27821u;
+    private String f27050u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    private Bitmap f27822v;
+    private Bitmap f27051v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    private String f27823w;
+    private String f27052w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    private Bitmap f27824x;
+    private Bitmap f27053x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    private String f27825y;
+    private String f27054y;
     private String z;
     private Map<String, String> k = new HashMap();
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private Map<String, String> f27812l = new HashMap();
+    private Map<String, String> f27041l = new HashMap();
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private Map<String, String> f27813m = new HashMap();
+    private Map<String, String> f27042m = new HashMap();
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private Map<String, String> f27814n = new HashMap();
+    private Map<String, String> f27043n = new HashMap();
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    private Map<String, String> f27815o = new HashMap();
+    private Map<String, String> f27044o = new HashMap();
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private Map<String, String> f27816p = new HashMap();
+    private Map<String, String> f27045p = new HashMap();
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    private Map<String, String> f27817q = new HashMap();
+    private Map<String, String> f27046q = new HashMap();
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    private List<String> f27819s = new ArrayList();
+    private List<String> f27048s = new ArrayList();
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    private boolean f27820t = false;
+    private boolean f27049t = false;
 
     /* JADX INFO: renamed from: I, reason: collision with root package name */
-    private String f27802I = null;
+    private String f27031I = null;
 
     public static ShareInfo jsonStr2Obj(String str) {
         ShareInfo shareInfo = new ShareInfo();
@@ -146,7 +146,7 @@ public class ShareInfo {
             try {
                 JSONObject jSONObject = new JSONObject(str);
                 shareInfo.setScope(jSONObject.optString("scope"));
-                shareInfo.setType(jSONObject.optString(b.f25274b));
+                shareInfo.setType(jSONObject.optString(b.f24507b));
                 shareInfo.setToUser(jSONObject.optString("toUser"));
                 shareInfo.setTitle(jSONObject.optString("title"));
                 shareInfo.setDesc(jSONObject.optString("desc"));
@@ -159,8 +159,8 @@ public class ShareInfo {
                 ArrayList arrayList = new ArrayList();
                 JSONArray jSONArrayOptJSONArray = jSONObject.optJSONArray("toUserList");
                 if (jSONArrayOptJSONArray != null && jSONArrayOptJSONArray.length() > 0) {
-                    for (int i10 = 0; i10 < jSONArrayOptJSONArray.length(); i10++) {
-                        arrayList.add(jSONArrayOptJSONArray.optString(i10));
+                    for (int i7 = 0; i7 < jSONArrayOptJSONArray.length(); i7++) {
+                        arrayList.add(jSONArrayOptJSONArray.optString(i7));
                     }
                 }
                 shareInfo.setToUserList(arrayList);
@@ -216,7 +216,7 @@ public class ShareInfo {
         if (shareInfo != null) {
             try {
                 jSONObject.put("scope", shareInfo.getScope());
-                jSONObject.put(b.f25274b, shareInfo.getType());
+                jSONObject.put(b.f24507b, shareInfo.getType());
                 jSONObject.put("toUser", shareInfo.getToUser());
                 jSONObject.put("title", shareInfo.getTitle());
                 jSONObject.put("desc", shareInfo.getDesc());
@@ -239,10 +239,10 @@ public class ShareInfo {
                 jSONObject.putOpt("aLinkParams", StrUtil.mapStrToJson(shareInfo.getALinkParams()));
                 jSONObject.putOpt("iLinkParams", StrUtil.mapStrToJson(shareInfo.getILinkParams()));
                 jSONObject.putOpt("linkParams", StrUtil.mapStrToJson(shareInfo.getLinkParams()));
-                List<String> list = shareInfo.f27819s;
+                List<String> list = shareInfo.f27048s;
                 if (list != null && !list.isEmpty()) {
                     JSONArray jSONArray = new JSONArray();
-                    Iterator<String> it = shareInfo.f27819s.iterator();
+                    Iterator<String> it = shareInfo.f27048s.iterator();
                     while (it.hasNext()) {
                         jSONArray.put(it.next());
                     }
@@ -261,51 +261,51 @@ public class ShareInfo {
     }
 
     public Map<String, String> getALinkParams() {
-        return this.f27815o;
+        return this.f27044o;
     }
 
     public Map<String, String> getAltTextMsg() {
-        return this.f27813m;
+        return this.f27042m;
     }
 
     public String getDesc() {
-        return this.f27807e;
+        return this.f27036e;
     }
 
     public String getExtJson() {
-        return this.f27797D;
+        return this.f27026D;
     }
 
     public String getFailMsg() {
-        return this.f27802I;
+        return this.f27031I;
     }
 
     public Map<String, String> getILinkParams() {
-        return this.f27816p;
+        return this.f27045p;
     }
 
     public String getImage() {
-        return this.f27808f;
+        return this.f27037f;
     }
 
     public String getLink() {
-        return this.f27810h;
+        return this.f27039h;
     }
 
     public Map<String, String> getLinkParams() {
-        return this.f27817q;
+        return this.f27046q;
     }
 
     public Map<String, String> getLinkTextMsg() {
-        return this.f27814n;
+        return this.f27043n;
     }
 
     public String getMiniProgramID() {
-        return this.f27801H;
+        return this.f27030H;
     }
 
     public String getMiniProgramType() {
-        return this.f27800G;
+        return this.f27029G;
     }
 
     public String getMusicUrl() {
@@ -313,39 +313,39 @@ public class ShareInfo {
     }
 
     public String getObjectValue() {
-        return this.f27818r;
+        return this.f27047r;
     }
 
     public String getPath() {
-        return this.f27799F;
+        return this.f27028F;
     }
 
     public String getRoomId() {
-        return this.f27795B;
+        return this.f27024B;
     }
 
     public String getRoomToken() {
-        return this.f27796C;
+        return this.f27025C;
     }
 
     public String getScope() {
-        return this.f27803a;
+        return this.f27032a;
     }
 
     public Bitmap getShareBitmap() {
-        return this.f27824x;
+        return this.f27053x;
     }
 
     public int getShareChannel() {
-        return this.f27794A;
+        return this.f27023A;
     }
 
     public Bitmap getShareThumb() {
-        return this.f27822v;
+        return this.f27051v;
     }
 
     public Map<String, String> getSubTextMsg() {
-        return this.f27812l;
+        return this.f27041l;
     }
 
     public String getTag() {
@@ -357,7 +357,7 @@ public class ShareInfo {
     }
 
     public String getText() {
-        return this.f27809g;
+        return this.f27038g;
     }
 
     public Map<String, String> getTextMsg() {
@@ -365,91 +365,91 @@ public class ShareInfo {
     }
 
     public String getTimelineType() {
-        return this.f27811i;
+        return this.f27040i;
     }
 
     public String getTitle() {
-        return this.f27806d;
+        return this.f27035d;
     }
 
     public String getToUser() {
-        return this.f27805c;
+        return this.f27034c;
     }
 
     public List<String> getToUserList() {
-        return this.f27819s;
+        return this.f27048s;
     }
 
     public String getType() {
-        return this.f27804b;
+        return this.f27033b;
     }
 
     public String getU3dShareBitmap() {
-        return this.f27823w;
+        return this.f27052w;
     }
 
     public String getU3dshareThumb() {
-        return this.f27821u;
+        return this.f27050u;
     }
 
     public String getUserName() {
-        return this.f27798E;
+        return this.f27027E;
     }
 
     public String getVideoUrl() {
-        return this.f27825y;
+        return this.f27054y;
     }
 
     public boolean isShowShareDialog() {
-        return this.f27820t;
+        return this.f27049t;
     }
 
     public void setALinkParams(Map<String, String> map) {
-        this.f27815o = map;
+        this.f27044o = map;
     }
 
     public void setAltTextMsg(Map<String, String> map) {
-        this.f27813m = map;
+        this.f27042m = map;
     }
 
     public void setDesc(String str) {
-        this.f27807e = str;
+        this.f27036e = str;
     }
 
     public void setExtJson(String str) {
-        this.f27797D = str;
+        this.f27026D = str;
     }
 
     public void setFailMsg(String str) {
-        this.f27802I = str;
+        this.f27031I = str;
     }
 
     public void setILinkParams(Map<String, String> map) {
-        this.f27816p = map;
+        this.f27045p = map;
     }
 
     public void setImage(String str) {
-        this.f27808f = str;
+        this.f27037f = str;
     }
 
     public void setLink(String str) {
-        this.f27810h = str;
+        this.f27039h = str;
     }
 
     public void setLinkParams(Map<String, String> map) {
-        this.f27817q = map;
+        this.f27046q = map;
     }
 
     public void setLinkTextMsg(Map<String, String> map) {
-        this.f27814n = map;
+        this.f27043n = map;
     }
 
     public void setMiniProgramID(String str) {
-        this.f27801H = str;
+        this.f27030H = str;
     }
 
     public void setMiniProgramType(String str) {
-        this.f27800G = str;
+        this.f27029G = str;
     }
 
     public void setMusicUrl(String str) {
@@ -457,43 +457,43 @@ public class ShareInfo {
     }
 
     public void setObjectValue(String str) {
-        this.f27818r = str;
+        this.f27047r = str;
     }
 
     public void setPath(String str) {
-        this.f27799F = str;
+        this.f27028F = str;
     }
 
     public void setRoomId(String str) {
-        this.f27795B = str;
+        this.f27024B = str;
     }
 
     public void setRoomToken(String str) {
-        this.f27796C = str;
+        this.f27025C = str;
     }
 
     public void setScope(String str) {
-        this.f27803a = str;
+        this.f27032a = str;
     }
 
     public void setShareBitmap(Bitmap bitmap) {
-        this.f27824x = bitmap;
+        this.f27053x = bitmap;
     }
 
-    public void setShareChannel(int i10) {
-        this.f27794A = i10;
+    public void setShareChannel(int i7) {
+        this.f27023A = i7;
     }
 
     public void setShareThumb(Bitmap bitmap) {
-        this.f27822v = bitmap;
+        this.f27051v = bitmap;
     }
 
     public void setShowShareDialog(boolean z) {
-        this.f27820t = z;
+        this.f27049t = z;
     }
 
     public void setSubTextMsg(Map<String, String> map) {
-        this.f27812l = map;
+        this.f27041l = map;
     }
 
     public void setTag(String str) {
@@ -505,7 +505,7 @@ public class ShareInfo {
     }
 
     public void setText(String str) {
-        this.f27809g = str;
+        this.f27038g = str;
     }
 
     public void setTextMsg(Map<String, String> map) {
@@ -513,39 +513,39 @@ public class ShareInfo {
     }
 
     public void setTimelineType(String str) {
-        this.f27811i = str;
+        this.f27040i = str;
     }
 
     public void setTitle(String str) {
-        this.f27806d = str;
+        this.f27035d = str;
     }
 
     public void setToUser(String str) {
-        this.f27805c = str;
+        this.f27034c = str;
     }
 
     public void setToUserList(List<String> list) {
-        this.f27819s = list;
+        this.f27048s = list;
     }
 
     public void setType(String str) {
-        this.f27804b = str;
+        this.f27033b = str;
     }
 
     public void setU3dShareBitmap(String str) {
-        this.f27823w = str;
+        this.f27052w = str;
     }
 
     public void setU3dshareThumb(String str) {
-        this.f27821u = str;
+        this.f27050u = str;
     }
 
     public void setUserName(String str) {
-        this.f27798E = str;
+        this.f27027E = str;
     }
 
     public void setVideoUrl(String str) {
-        this.f27825y = str;
+        this.f27054y = str;
     }
 
     public String toString() {

@@ -1,25 +1,25 @@
 package p001a0;
 
-import Oe.k;
+import Qe.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class T implements InterfaceC1027i {
+public final class T implements InterfaceC1044i {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final InterfaceC1027i f16714a;
+    public final InterfaceC1044i f17214a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final long f16715b;
+    public final long f17215b;
 
-    public T(InterfaceC1041x interfaceC1041x, long j) {
-        this.f16714a = interfaceC1041x;
-        this.f16715b = j;
+    public T(InterfaceC1058x interfaceC1058x, long j) {
+        this.f17214a = interfaceC1058x;
+        this.f17215b = j;
     }
 
-    @Override // p001a0.InterfaceC1027i
-    public final o0 a(n0 n0Var) {
-        return new U(this.f16714a.a(n0Var), this.f16715b);
+    @Override // p001a0.InterfaceC1044i
+    public final o0 a(m0 m0Var) {
+        return new U(this.f17214a.a(m0Var), this.f17215b);
     }
 
     public final boolean equals(Object obj) {
@@ -27,10 +27,10 @@ public final class T implements InterfaceC1027i {
             return false;
         }
         T t10 = (T) obj;
-        return t10.f16715b == this.f16715b && k.a(t10.f16714a, this.f16714a);
+        return t10.f17215b == this.f17215b && k.a(t10.f17214a, this.f17214a);
     }
 
     public final int hashCode() {
-        return Long.hashCode(this.f16715b) + (this.f16714a.hashCode() * 31);
+        return Long.hashCode(this.f17215b) + (this.f17214a.hashCode() * 31);
     }
 }

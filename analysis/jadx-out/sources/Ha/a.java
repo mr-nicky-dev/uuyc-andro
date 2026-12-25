@@ -1,48 +1,41 @@
 package Ha;
 
-import Ne.d;
-import Oe.i;
-import Oe.k;
-import android.view.LayoutInflater;
 import android.view.View;
-import android.view.ViewGroup;
 import android.webkit.WebView;
 import android.widget.ProgressBar;
 import androidx.compose.ui.platform.ComposeView;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import com.netease.uuremote.R;
 import com.remote.widget.view.ToolbarView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class a extends i implements d {
+public final class a implements p319w3.a {
 
-    /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public static final a f7374i = new a(1, Fa.a.class, "inflate", "inflate(Landroid/view/LayoutInflater;)Lcom/remote/feedback/databinding/ActivityFeedbackBinding;", 0);
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final ConstraintLayout f7583a;
 
-    @Override // Ne.d
-    public final Object e(Object obj) {
-        LayoutInflater layoutInflater = (LayoutInflater) obj;
-        k.e(layoutInflater, "p0");
-        View viewInflate = layoutInflater.inflate(R.layout.au, (ViewGroup) null, false);
-        ConstraintLayout constraintLayout = (ConstraintLayout) viewInflate;
-        int i10 = R.id.progressBar;
-        ProgressBar progressBar = (ProgressBar) p179m5.a.u(viewInflate, R.id.progressBar);
-        if (progressBar != null) {
-            i10 = R.id.reloadView;
-            ComposeView composeView = (ComposeView) p179m5.a.u(viewInflate, R.id.reloadView);
-            if (composeView != null) {
-                i10 = R.id.toolbar;
-                ToolbarView toolbarView = (ToolbarView) p179m5.a.u(viewInflate, R.id.toolbar);
-                if (toolbarView != null) {
-                    i10 = R.id.webView;
-                    WebView webView = (WebView) p179m5.a.u(viewInflate, R.id.webView);
-                    if (webView != null) {
-                        return new Fa.a(constraintLayout, progressBar, composeView, toolbarView, webView);
-                    }
-                }
-            }
-        }
-        throw new NullPointerException("Missing required view with ID: ".concat(viewInflate.getResources().getResourceName(i10)));
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final ProgressBar f7584b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final ComposeView f7585c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final ToolbarView f7586d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final WebView f7587e;
+
+    public a(ConstraintLayout constraintLayout, ProgressBar progressBar, ComposeView composeView, ToolbarView toolbarView, WebView webView) {
+        this.f7583a = constraintLayout;
+        this.f7584b = progressBar;
+        this.f7585c = composeView;
+        this.f7586d = toolbarView;
+        this.f7587e = webView;
+    }
+
+    @Override // p319w3.a
+    public final View getRoot() {
+        return this.f7583a;
     }
 }

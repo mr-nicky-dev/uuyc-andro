@@ -1,6 +1,6 @@
 .class public final LD/o0;
 .super LD/P;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -27,7 +27,7 @@
 
     .line 7
     .line 8
-    invoke-interface {p2}, LD/q;->s()V
+    invoke-interface {p2}, LD/q;->t()V
 
     .line 9
     .line 10

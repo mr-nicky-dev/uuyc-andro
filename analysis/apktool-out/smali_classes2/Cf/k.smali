@@ -1,210 +1,109 @@
 .class public final LCf/k;
-.super Lr8/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LCf/X;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final e:Z
+.field public a:[C
 
-
-# direct methods
-.method public constructor <init>(LCf/l;Z)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1}, Lr8/c;-><init>(LCf/l;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-boolean p2, p0, LCf/k;->e:Z
-
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public b:I
 
 
 # virtual methods
-.method public final i(B)V
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, LCf/k;->e:Z
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    and-int/lit16 p1, p1, 0xff
-
-    .line 6
-    .line 7
-    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p1
-
-    .line 11
-    invoke-virtual {p0, p1}, Lr8/c;->p(Ljava/lang/String;)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-void
-
-    .line 15
-    :cond_0
-    and-int/lit16 p1, p1, 0xff
-
-    .line 16
-    .line 17
-    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object p1
-
-    .line 21
-    invoke-virtual {p0, p1}, Lr8/c;->n(Ljava/lang/String;)V
-
-    .line 22
-    .line 23
-    .line 24
-    return-void
-.end method
-
-.method public final l(I)V
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, LCf/k;->e:Z
-
-    .line 2
-    .line 3
-    invoke-static {p1}, Ljava/lang/Integer;->toUnsignedString(I)Ljava/lang/String;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    if-eqz v0, :cond_0
-
-    .line 8
-    .line 9
-    invoke-virtual {p0, p1}, Lr8/c;->p(Ljava/lang/String;)V
-
-    .line 10
-    .line 11
-    .line 12
-    return-void
-
-    .line 13
-    :cond_0
-    invoke-virtual {p0, p1}, Lr8/c;->n(Ljava/lang/String;)V
-
-    .line 14
-    .line 15
-    .line 16
-    return-void
-.end method
-
-.method public final m(J)V
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, LCf/k;->e:Z
-
-    .line 2
-    .line 3
-    invoke-static {p1, p2}, Ljava/lang/Long;->toUnsignedString(J)Ljava/lang/String;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    if-eqz v0, :cond_0
-
-    .line 8
-    .line 9
-    invoke-virtual {p0, p1}, Lr8/c;->p(Ljava/lang/String;)V
-
-    .line 10
-    .line 11
-    .line 12
-    return-void
-
-    .line 13
-    :cond_0
-    invoke-virtual {p0, p1}, Lr8/c;->n(Ljava/lang/String;)V
-
-    .line 14
-    .line 15
-    .line 16
-    return-void
-.end method
-
-.method public final o(S)V
+.method public final a()Ljava/lang/Object;
     .locals 2
 
     .line 1
-    iget-boolean v0, p0, LCf/k;->e:Z
+    iget-object v0, p0, LCf/k;->a:[C
 
     .line 2
     .line 3
-    const v1, 0xffff
+    iget v1, p0, LCf/k;->b:I
 
     .line 4
     .line 5
-    .line 6
-    if-eqz v0, :cond_0
+    invoke-static {v0, v1}, Ljava/util/Arrays;->copyOf([CI)[C
 
+    .line 6
     .line 7
     .line 8
-    and-int/2addr p1, v1
+    move-result-object v0
 
     .line 9
-    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    const-string v1, "copyOf(...)"
 
     .line 10
     .line 11
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 12
-    move-result-object p1
+    .line 13
+    .line 14
+    return-object v0
+.end method
+
+.method public final b(I)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, LCf/k;->a:[C
+
+    .line 2
+    .line 3
+    array-length v1, v0
+
+    .line 4
+    if-ge v1, p1, :cond_1
+
+    .line 5
+    .line 6
+    array-length v1, v0
+
+    .line 7
+    mul-int/lit8 v1, v1, 0x2
+
+    .line 8
+    .line 9
+    if-ge p1, v1, :cond_0
+
+    .line 10
+    .line 11
+    move p1, v1
+
+    .line 12
+    :cond_0
+    invoke-static {v0, p1}, Ljava/util/Arrays;->copyOf([CI)[C
 
     .line 13
-    invoke-virtual {p0, p1}, Lr8/c;->p(Ljava/lang/String;)V
-
     .line 14
     .line 15
+    move-result-object p1
+
     .line 16
-    return-void
+    const-string v0, "copyOf(...)"
 
     .line 17
-    :cond_0
-    and-int/2addr p1, v1
-
     .line 18
-    invoke-static {p1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
+    invoke-static {p1, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 19
     .line 20
     .line 21
-    move-result-object p1
+    iput-object p1, p0, LCf/k;->a:[C
 
     .line 22
-    invoke-virtual {p0, p1}, Lr8/c;->n(Ljava/lang/String;)V
-
     .line 23
-    .line 24
-    .line 25
+    :cond_1
     return-void
+.end method
+
+.method public final d()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, LCf/k;->b:I
+
+    .line 2
+    .line 3
+    return v0
 .end method

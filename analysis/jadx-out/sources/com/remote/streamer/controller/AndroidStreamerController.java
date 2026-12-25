@@ -1,6 +1,6 @@
 package com.remote.streamer.controller;
 
-import Oe.k;
+import Qe.k;
 import com.remote.streamer.model.AndroidVideoRenderConfig;
 import com.remote.streamer.model.AudioCaptureConfig;
 import com.remote.streamer.model.AudioRendererConfig;
@@ -8,7 +8,7 @@ import com.remote.streamer.model.IceNetworkConfig;
 import com.remote.streamer.model.StreamerRoomConfig;
 import java.nio.ByteBuffer;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class AndroidStreamerController extends StreamerController {
     private final native int Connect(long j, ByteBuffer byteBuffer, String str, String str2);
@@ -43,11 +43,11 @@ public final class AndroidStreamerController extends StreamerController {
 
     private final native int StartVideoRender(long j, AndroidVideoRenderConfig androidVideoRenderConfig);
 
-    private final native int StopAudioCapture(long j, int i10);
+    private final native int StopAudioCapture(long j, int i7);
 
-    private final native int StopAudioRender(long j, int i10);
+    private final native int StopAudioRender(long j, int i7);
 
-    private final native int StopVideoRender(long j, int i10);
+    private final native int StopVideoRender(long j, int i7);
 
     private final native int SwitchIceNetwork(long j, IceNetworkConfig iceNetworkConfig);
 
@@ -159,18 +159,18 @@ public final class AndroidStreamerController extends StreamerController {
     }
 
     @Override // com.remote.streamer.controller.StreamerController
-    public int stopAudioCapture(long j, int i10) {
-        return StopAudioCapture(j, i10);
+    public int stopAudioCapture(long j, int i7) {
+        return StopAudioCapture(j, i7);
     }
 
     @Override // com.remote.streamer.controller.StreamerController
-    public int stopAudioRender(long j, int i10) {
-        return StopAudioRender(j, i10);
+    public int stopAudioRender(long j, int i7) {
+        return StopAudioRender(j, i7);
     }
 
     @Override // com.remote.streamer.controller.StreamerController
-    public int stopVideoRender(long j, int i10) {
-        return StopVideoRender(j, i10);
+    public int stopVideoRender(long j, int i7) {
+        return StopVideoRender(j, i7);
     }
 
     @Override // com.remote.streamer.controller.StreamerController

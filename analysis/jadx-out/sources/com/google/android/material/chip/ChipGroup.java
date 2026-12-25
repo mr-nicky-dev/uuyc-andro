@@ -6,34 +6,33 @@ import android.view.ViewGroup;
 import android.view.accessibility.AccessibilityNodeInfo;
 import com.google.android.material.internal.FlowLayout;
 import java.util.List;
-import p247qf.C2332n;
-import p321w6.d;
-import p321w6.e;
-import p321w6.f;
+import p320w6.d;
+import p320w6.e;
+import p320w6.f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ChipGroup extends FlowLayout {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f23707e;
+    public int f22938e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public int f23708f;
+    public int f22939f;
 
     private int getVisibleChipCount() {
-        int i10 = 0;
-        for (int i11 = 0; i11 < getChildCount(); i11++) {
-            if ((getChildAt(i11) instanceof Chip) && getChildAt(i11).getVisibility() == 0) {
-                i10++;
+        int i7 = 0;
+        for (int i10 = 0; i10 < getChildCount(); i10++) {
+            if ((getChildAt(i10) instanceof Chip) && getChildAt(i10).getVisibility() == 0) {
+                i7++;
             }
         }
-        return i10;
+        return i7;
     }
 
     @Override // com.google.android.material.internal.FlowLayout
     public final boolean a() {
-        return this.f23828c;
+        return this.f23059c;
     }
 
     @Override // android.view.ViewGroup
@@ -60,11 +59,11 @@ public class ChipGroup extends FlowLayout {
     }
 
     public int getChipSpacingHorizontal() {
-        return this.f23707e;
+        return this.f22938e;
     }
 
     public int getChipSpacingVertical() {
-        return this.f23708f;
+        return this.f22939f;
     }
 
     @Override // android.view.View
@@ -76,44 +75,44 @@ public class ChipGroup extends FlowLayout {
     @Override // android.view.View
     public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
         super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        if (this.f23828c) {
+        if (this.f23059c) {
             getVisibleChipCount();
         }
         getRowCount();
         throw null;
     }
 
-    public void setChipSpacing(int i10) {
-        setChipSpacingHorizontal(i10);
-        setChipSpacingVertical(i10);
+    public void setChipSpacing(int i7) {
+        setChipSpacingHorizontal(i7);
+        setChipSpacingVertical(i7);
     }
 
-    public void setChipSpacingHorizontal(int i10) {
-        if (this.f23707e != i10) {
-            this.f23707e = i10;
-            setItemSpacing(i10);
+    public void setChipSpacingHorizontal(int i7) {
+        if (this.f22938e != i7) {
+            this.f22938e = i7;
+            setItemSpacing(i7);
             requestLayout();
         }
     }
 
-    public void setChipSpacingHorizontalResource(int i10) {
-        setChipSpacingHorizontal(getResources().getDimensionPixelOffset(i10));
+    public void setChipSpacingHorizontalResource(int i7) {
+        setChipSpacingHorizontal(getResources().getDimensionPixelOffset(i7));
     }
 
-    public void setChipSpacingResource(int i10) {
-        setChipSpacing(getResources().getDimensionPixelOffset(i10));
+    public void setChipSpacingResource(int i7) {
+        setChipSpacing(getResources().getDimensionPixelOffset(i7));
     }
 
-    public void setChipSpacingVertical(int i10) {
-        if (this.f23708f != i10) {
-            this.f23708f = i10;
-            setLineSpacing(i10);
+    public void setChipSpacingVertical(int i7) {
+        if (this.f22939f != i7) {
+            this.f22939f = i7;
+            setLineSpacing(i7);
             requestLayout();
         }
     }
 
-    public void setChipSpacingVerticalResource(int i10) {
-        setChipSpacingVertical(getResources().getDimensionPixelOffset(i10));
+    public void setChipSpacingVerticalResource(int i7) {
+        setChipSpacingVertical(getResources().getDimensionPixelOffset(i7));
     }
 
     @Deprecated
@@ -127,7 +126,7 @@ public class ChipGroup extends FlowLayout {
     }
 
     @Deprecated
-    public void setFlexWrap(int i10) {
+    public void setFlexWrap(int i7) {
         throw new UnsupportedOperationException("Changing flex wrap not allowed. ChipGroup exposes a singleLine attribute instead.");
     }
 
@@ -136,7 +135,7 @@ public class ChipGroup extends FlowLayout {
         if (eVar == null) {
             setOnCheckedStateChangeListener(null);
         } else {
-            setOnCheckedStateChangeListener(new C2332n());
+            setOnCheckedStateChangeListener(new p253r8.e());
         }
     }
 
@@ -150,12 +149,12 @@ public class ChipGroup extends FlowLayout {
     }
 
     @Deprecated
-    public void setShowDividerHorizontal(int i10) {
+    public void setShowDividerHorizontal(int i7) {
         throw new UnsupportedOperationException("Changing divider modes has no effect. ChipGroup do not use divider drawables as spacing.");
     }
 
     @Deprecated
-    public void setShowDividerVertical(int i10) {
+    public void setShowDividerVertical(int i7) {
         throw new UnsupportedOperationException("Changing divider modes has no effect. ChipGroup do not use divider drawables as spacing.");
     }
 
@@ -168,12 +167,12 @@ public class ChipGroup extends FlowLayout {
         throw null;
     }
 
-    public void setSingleLine(int i10) {
-        setSingleLine(getResources().getBoolean(i10));
+    public void setSingleLine(int i7) {
+        setSingleLine(getResources().getBoolean(i7));
     }
 
-    public void setSingleSelection(int i10) {
-        setSingleSelection(getResources().getBoolean(i10));
+    public void setSingleSelection(int i7) {
+        setSingleSelection(getResources().getBoolean(i7));
     }
 
     @Override // android.view.ViewGroup

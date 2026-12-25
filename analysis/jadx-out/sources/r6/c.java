@@ -1,6 +1,5 @@
 package r6;
 
-import A0.C;
 import N6.j;
 import android.content.res.ColorStateList;
 import android.graphics.drawable.ColorDrawable;
@@ -9,45 +8,46 @@ import android.view.View;
 import android.view.Window;
 import com.google.android.material.bottomsheet.BottomSheetBehavior;
 import java.util.WeakHashMap;
-import p306v2.H;
-import p306v2.Q;
-import p306v2.t0;
-import p306v2.u0;
-import p306v2.w0;
-import p306v2.x0;
+import p302v.g;
+import p305v2.F;
+import p305v2.O;
+import p305v2.r0;
+import p305v2.s0;
+import p305v2.u0;
+import p305v2.v0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c extends b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Boolean f44581a;
+    public final Boolean f44835a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final t0 f44582b;
+    public final r0 f44836b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Window f44583c;
+    public Window f44837c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public boolean f44584d;
+    public boolean f44838d;
 
-    public c(View view, t0 t0Var) {
+    public c(View view, r0 r0Var) {
         ColorStateList colorStateListC;
-        this.f44582b = t0Var;
-        j jVar = BottomSheetBehavior.D(view).f23600i;
+        this.f44836b = r0Var;
+        j jVar = BottomSheetBehavior.D(view).f22831i;
         if (jVar != null) {
-            colorStateListC = jVar.f9524a.f9511c;
+            colorStateListC = jVar.f10026a.f10013c;
         } else {
-            WeakHashMap weakHashMap = Q.f47586a;
-            colorStateListC = H.c(view);
+            WeakHashMap weakHashMap = O.f47660a;
+            colorStateListC = F.c(view);
         }
         if (colorStateListC != null) {
-            this.f44581a = Boolean.valueOf(p020b5.b.C(colorStateListC.getDefaultColor()));
+            this.f44835a = Boolean.valueOf(p321w7.c.C(colorStateListC.getDefaultColor()));
         } else if (view.getBackground() instanceof ColorDrawable) {
-            this.f44581a = Boolean.valueOf(p020b5.b.C(((ColorDrawable) view.getBackground()).getColor()));
+            this.f44835a = Boolean.valueOf(p321w7.c.C(((ColorDrawable) view.getBackground()).getColor()));
         } else {
-            this.f44581a = null;
+            this.f44835a = null;
         }
     }
 
@@ -62,64 +62,64 @@ public final class c extends b {
     }
 
     @Override // r6.b
-    public final void c(View view, int i10) {
+    public final void c(View view, int i7) {
         d(view);
     }
 
     public final void d(View view) {
-        O4.c w0Var;
-        O4.c w0Var2;
+        p000a.a u0Var;
+        p000a.a u0Var2;
         int top = view.getTop();
-        t0 t0Var = this.f44582b;
-        if (top < t0Var.d()) {
-            Window window = this.f44583c;
+        r0 r0Var = this.f44836b;
+        if (top < r0Var.d()) {
+            Window window = this.f44837c;
             if (window != null) {
-                Boolean bool = this.f44581a;
-                boolean zBooleanValue = bool == null ? this.f44584d : bool.booleanValue();
-                C c10 = new C(window.getDecorView());
-                int i10 = Build.VERSION.SDK_INT;
-                if (i10 >= 35) {
-                    w0Var2 = new x0(window, c10);
+                Boolean bool = this.f44835a;
+                boolean zBooleanValue = bool == null ? this.f44838d : bool.booleanValue();
+                g gVar = new g(window.getDecorView());
+                int i7 = Build.VERSION.SDK_INT;
+                if (i7 >= 35) {
+                    u0Var2 = new v0(window, gVar);
                 } else {
-                    w0Var2 = i10 >= 30 ? new w0(window, c10) : new u0(window, c10);
+                    u0Var2 = i7 >= 30 ? new u0(window, gVar) : new s0(window, gVar);
                 }
-                w0Var2.z0(zBooleanValue);
+                u0Var2.O(zBooleanValue);
             }
-            view.setPadding(view.getPaddingLeft(), t0Var.d() - view.getTop(), view.getPaddingRight(), view.getPaddingBottom());
+            view.setPadding(view.getPaddingLeft(), r0Var.d() - view.getTop(), view.getPaddingRight(), view.getPaddingBottom());
             return;
         }
         if (view.getTop() != 0) {
-            Window window2 = this.f44583c;
+            Window window2 = this.f44837c;
             if (window2 != null) {
-                boolean z = this.f44584d;
-                C c11 = new C(window2.getDecorView());
-                int i11 = Build.VERSION.SDK_INT;
-                if (i11 >= 35) {
-                    w0Var = new x0(window2, c11);
+                boolean z = this.f44838d;
+                g gVar2 = new g(window2.getDecorView());
+                int i10 = Build.VERSION.SDK_INT;
+                if (i10 >= 35) {
+                    u0Var = new v0(window2, gVar2);
                 } else {
-                    w0Var = i11 >= 30 ? new w0(window2, c11) : new u0(window2, c11);
+                    u0Var = i10 >= 30 ? new u0(window2, gVar2) : new s0(window2, gVar2);
                 }
-                w0Var.z0(z);
+                u0Var.O(z);
             }
             view.setPadding(view.getPaddingLeft(), 0, view.getPaddingRight(), view.getPaddingBottom());
         }
     }
 
     public final void e(Window window) {
-        O4.c w0Var;
-        if (this.f44583c == window) {
+        p000a.a u0Var;
+        if (this.f44837c == window) {
             return;
         }
-        this.f44583c = window;
+        this.f44837c = window;
         if (window != null) {
-            C c10 = new C(window.getDecorView());
-            int i10 = Build.VERSION.SDK_INT;
-            if (i10 >= 35) {
-                w0Var = new x0(window, c10);
+            g gVar = new g(window.getDecorView());
+            int i7 = Build.VERSION.SDK_INT;
+            if (i7 >= 35) {
+                u0Var = new v0(window, gVar);
             } else {
-                w0Var = i10 >= 30 ? new w0(window, c10) : new u0(window, c10);
+                u0Var = i7 >= 30 ? new u0(window, gVar) : new s0(window, gVar);
             }
-            this.f44584d = w0Var.j0();
+            this.f44838d = u0Var.E();
         }
     }
 }

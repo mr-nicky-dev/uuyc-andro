@@ -1,6 +1,6 @@
 .class public final Lio/sentry/I0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/O;
@@ -127,25 +127,7 @@
     return-void
 .end method
 
-.method public d(Lio/sentry/i0;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public e()Lio/sentry/protocol/t;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lio/sentry/protocol/t;->b:Lio/sentry/protocol/t;
-
-    .line 2
-    .line 3
-    return-object v0
-.end method
-
-.method public varargs f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+.method public varargs d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
     .locals 3
 
     .line 1
@@ -272,14 +254,18 @@
     return-void
 .end method
 
-.method public g()V
-    .locals 0
+.method public e()Lio/sentry/protocol/t;
+    .locals 1
 
     .line 1
-    return-void
+    sget-object v0, Lio/sentry/protocol/t;->b:Lio/sentry/protocol/t;
+
+    .line 2
+    .line 3
+    return-object v0
 .end method
 
-.method public h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+.method public f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
     .locals 3
 
     .line 1
@@ -294,7 +280,7 @@
 
     .line 5
     .line 6
-    invoke-virtual {p0, p1, p2, p3}, Lio/sentry/I0;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {p0, p1, p2, p3}, Lio/sentry/I0;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 7
     .line 8
@@ -420,6 +406,20 @@
     return-void
 .end method
 
+.method public g()V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public h(Lio/sentry/i0;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
 .method public i(Lio/sentry/w2;Ljava/util/List;Lio/sentry/o2;)Lio/sentry/g1;
     .locals 0
 
@@ -457,14 +457,7 @@
     return-void
 .end method
 
-.method public k(Lio/sentry/f1;Lio/sentry/I2;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public varargs l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+.method public varargs k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
     .locals 1
 
     .line 1
@@ -524,27 +517,14 @@
     return-void
 .end method
 
-.method public m(Lio/sentry/U1;)Z
+.method public l(Lio/sentry/f1;Lio/sentry/I2;)V
     .locals 0
 
     .line 1
-    const/4 p1, 0x1
-
-    .line 2
-    return p1
+    return-void
 .end method
 
-.method public n(Lio/sentry/e;)Lio/sentry/rrweb/b;
-    .locals 0
-
-    .line 1
-    const/4 p1, 0x0
-
-    .line 2
-    return-object p1
-.end method
-
-.method public o(Lio/sentry/o2;LI7/g;)Lio/sentry/transport/g;
+.method public m(Lio/sentry/o2;LA0/w;)Lio/sentry/transport/g;
     .locals 3
 
     .line 1
@@ -569,12 +549,32 @@
     move-result-object v2
 
     .line 12
-    invoke-direct {v0, p1, v1, v2, p2}, Lio/sentry/transport/c;-><init>(Lio/sentry/o2;Lio/sentry/transport/p;Lio/sentry/transport/h;LI7/g;)V
+    invoke-direct {v0, p1, v1, v2, p2}, Lio/sentry/transport/c;-><init>(Lio/sentry/o2;Lio/sentry/transport/p;Lio/sentry/transport/h;LA0/w;)V
 
     .line 13
     .line 14
     .line 15
     return-object v0
+.end method
+
+.method public n(Lio/sentry/U1;)Z
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x1
+
+    .line 2
+    return p1
+.end method
+
+.method public o(Lio/sentry/e;)Lio/sentry/rrweb/b;
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    return-object p1
 .end method
 
 .method public p()V
@@ -672,14 +672,14 @@
     return-object p1
 .end method
 
-.method public v()V
+.method public x()V
     .locals 0
 
     .line 1
     return-void
 .end method
 
-.method public w()Lio/sentry/i1;
+.method public y()Lio/sentry/i1;
     .locals 1
 
     .line 1

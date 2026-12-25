@@ -1,126 +1,166 @@
-.class public final Lbg/b;
+.class public abstract synthetic Lbg/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final a:Ljava/lang/String;
-
-.field public final b:Ljava/util/Set;
+# static fields
+.field public static final synthetic a:[I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/util/Set;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {}, Lorg/greenrobot/eventbus/ThreadMode;->values()[Lorg/greenrobot/eventbus/ThreadMode;
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lbg/b;->a:Ljava/lang/String;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lbg/b;->b:Ljava/util/Set;
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 2
-
-    .line 1
-    if-ne p0, p1, :cond_0
-
-    .line 2
-    .line 3
-    const/4 p1, 0x1
-
-    .line 4
-    return p1
-
-    .line 5
-    :cond_0
-    if-eqz p1, :cond_2
-
-    .line 6
-    .line 7
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 8
-    .line 9
-    .line 10
     move-result-object v0
 
-    .line 11
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v1
-
-    .line 15
-    if-eq v0, v1, :cond_1
-
-    .line 16
-    .line 17
-    goto :goto_0
-
-    .line 18
-    :cond_1
-    check-cast p1, Lbg/b;
-
-    .line 19
-    .line 20
-    iget-object v0, p0, Lbg/b;->a:Ljava/lang/String;
-
-    .line 21
-    .line 22
-    iget-object p1, p1, Lbg/b;->a:Ljava/lang/String;
-
-    .line 23
-    .line 24
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 25
-    .line 26
-    .line 27
-    move-result p1
-
-    .line 28
-    return p1
-
-    .line 29
-    :cond_2
-    :goto_0
-    const/4 p1, 0x0
-
-    .line 30
-    return p1
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lbg/b;->a:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
-
-    .line 4
     .line 5
+    array-length v0, v0
+
     .line 6
-    move-result v0
+    new-array v0, v0, [I
 
     .line 7
-    return v0
+    .line 8
+    sput-object v0, Lbg/b;->a:[I
+
+    .line 9
+    .line 10
+    :try_start_0
+    sget-object v1, Lorg/greenrobot/eventbus/ThreadMode;->POSTING:Lorg/greenrobot/eventbus/ThreadMode;
+
+    .line 11
+    .line 12
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v1
+
+    .line 16
+    const/4 v2, 0x1
+
+    .line 17
+    aput v2, v0, v1
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 18
+    .line 19
+    :catch_0
+    :try_start_1
+    sget-object v0, Lbg/b;->a:[I
+
+    .line 20
+    .line 21
+    sget-object v1, Lorg/greenrobot/eventbus/ThreadMode;->MAIN:Lorg/greenrobot/eventbus/ThreadMode;
+
+    .line 22
+    .line 23
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v1
+
+    .line 27
+    const/4 v2, 0x2
+
+    .line 28
+    aput v2, v0, v1
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 29
+    .line 30
+    :catch_1
+    :try_start_2
+    sget-object v0, Lbg/b;->a:[I
+
+    .line 31
+    .line 32
+    sget-object v1, Lorg/greenrobot/eventbus/ThreadMode;->MAIN_ORDERED:Lorg/greenrobot/eventbus/ThreadMode;
+
+    .line 33
+    .line 34
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v1
+
+    .line 38
+    const/4 v2, 0x3
+
+    .line 39
+    aput v2, v0, v1
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 40
+    .line 41
+    :catch_2
+    :try_start_3
+    sget-object v0, Lbg/b;->a:[I
+
+    .line 42
+    .line 43
+    sget-object v1, Lorg/greenrobot/eventbus/ThreadMode;->BACKGROUND:Lorg/greenrobot/eventbus/ThreadMode;
+
+    .line 44
+    .line 45
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 46
+    .line 47
+    .line 48
+    move-result v1
+
+    .line 49
+    const/4 v2, 0x4
+
+    .line 50
+    aput v2, v0, v1
+    :try_end_3
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
+
+    .line 51
+    .line 52
+    :catch_3
+    :try_start_4
+    sget-object v0, Lbg/b;->a:[I
+
+    .line 53
+    .line 54
+    sget-object v1, Lorg/greenrobot/eventbus/ThreadMode;->ASYNC:Lorg/greenrobot/eventbus/ThreadMode;
+
+    .line 55
+    .line 56
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
+
+    .line 57
+    .line 58
+    .line 59
+    move-result v1
+
+    .line 60
+    const/4 v2, 0x5
+
+    .line 61
+    aput v2, v0, v1
+    :try_end_4
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+
+    .line 62
+    .line 63
+    :catch_4
+    return-void
 .end method

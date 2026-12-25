@@ -1,23 +1,27 @@
 package com.remote.app.ui.view;
 
-import I9.J;
-import Ne.d;
+import Ae.g;
+import Ae.j;
+import Be.m;
+import Ee.e;
+import K9.C0593h;
 import O8.N;
-import Oe.k;
-import Q9.A;
-import Q9.C0705g;
-import Q9.o;
-import Q9.p;
-import Q9.q;
-import Q9.r;
-import Q9.s;
-import Q9.t;
-import Q9.u;
-import Q9.v;
-import Q9.w;
-import Q9.x;
-import Q9.y;
-import X9.Z;
+import Pe.d;
+import Qe.k;
+import S9.A;
+import S9.C0754g;
+import S9.p;
+import S9.q;
+import S9.r;
+import S9.s;
+import S9.t;
+import S9.u;
+import S9.v;
+import S9.w;
+import S9.x;
+import S9.y;
+import U3.f;
+import Z9.Z;
 import android.annotation.SuppressLint;
 import android.app.Activity;
 import android.content.Context;
@@ -31,144 +35,141 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.appcompat.widget.LinearLayoutCompat;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import androidx.lifecycle.C1214q;
-import androidx.lifecycle.InterfaceC1218v;
+import androidx.lifecycle.C1246q;
+import androidx.lifecycle.InterfaceC1250v;
 import androidx.lifecycle.S;
 import com.netease.ntunisdk.base.ConstProp;
 import com.netease.uuremote.R;
-import ef.D;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.Map;
-import p001a0.Y;
-import p025ba.n;
-import p179m5.e;
-import p357ye.i;
-import p370ze.l;
+import p055da.h;
+import p055da.o;
+import p104gf.D;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @SuppressLint({"ClickableViewAccessibility"})
 public final class ScreenMenuToolbar extends LinearLayoutCompat {
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public static final /* synthetic */ int f29416u = 0;
+    public static final /* synthetic */ int f28632u = 0;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public final LinkedHashMap f29417p;
+    public final LinkedHashMap f28633p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public final LinkedHashMap f29418q;
+    public final LinkedHashMap f28634q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public int f29419r;
+    public int f28635r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public final Object f29420s;
+    public final Object f28636s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public d f29421t;
+    public d f28637t;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public ScreenMenuToolbar(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
         k.e(context, "context");
         LayoutInflater.from(context).inflate(R.layout.az, this);
-        int i10 = R.id.item1;
-        View viewU = p179m5.a.u(this, R.id.item1);
-        if (viewU != null) {
-            N nA = N.a(viewU);
-            View viewU2 = p179m5.a.u(this, R.id.item2);
-            if (viewU2 != null) {
-                N nA2 = N.a(viewU2);
-                View viewU3 = p179m5.a.u(this, R.id.item3);
-                if (viewU3 != null) {
-                    N nA3 = N.a(viewU3);
-                    View viewU4 = p179m5.a.u(this, R.id.item4);
-                    if (viewU4 != null) {
-                        N nA4 = N.a(viewU4);
-                        this.f29417p = new LinkedHashMap();
+        int i7 = R.id.item1;
+        View viewT = p179m5.c.t(this, R.id.item1);
+        if (viewT != null) {
+            N nA = N.a(viewT);
+            View viewT2 = p179m5.c.t(this, R.id.item2);
+            if (viewT2 != null) {
+                N nA2 = N.a(viewT2);
+                View viewT3 = p179m5.c.t(this, R.id.item3);
+                if (viewT3 != null) {
+                    N nA3 = N.a(viewT3);
+                    View viewT4 = p179m5.c.t(this, R.id.item4);
+                    if (viewT4 != null) {
+                        N nA4 = N.a(viewT4);
+                        this.f28633p = new LinkedHashMap();
                         LinkedHashMap linkedHashMap = new LinkedHashMap();
                         linkedHashMap.put(0, nA);
                         linkedHashMap.put(1, nA2);
                         linkedHashMap.put(2, nA3);
                         linkedHashMap.put(3, nA4);
-                        this.f29418q = linkedHashMap;
-                        this.f29419r = -1;
-                        Activity activityJ = n.j(this);
+                        this.f28634q = linkedHashMap;
+                        this.f28635r = -1;
+                        Activity activityJ = o.j(this);
                         k.c(activityJ, "null cannot be cast to non-null type androidx.activity.ComponentActivity");
-                        this.f29420s = p179m5.a.J(i.f48730c, new C0705g((p031c.k) activityJ, 1));
-                        setMode(y.f11799a);
+                        this.f28636s = f.I(j.f1684c, new C0754g((p031c.k) activityJ, 1));
+                        setMode(y.f12872a);
                         return;
                     }
-                    i10 = R.id.item4;
+                    i7 = R.id.item4;
                 } else {
-                    i10 = R.id.item3;
+                    i7 = R.id.item3;
                 }
             } else {
-                i10 = R.id.item2;
+                i7 = R.id.item2;
             }
         }
-        throw new NullPointerException("Missing required view with ID: ".concat(getResources().getResourceName(i10)));
+        throw new NullPointerException("Missing required view with ID: ".concat(getResources().getResourceName(i7)));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    /* JADX WARN: Type inference failed for: r0v0, types: [java.lang.Object, ye.h] */
+    /* JADX WARN: Type inference failed for: r0v0, types: [Ae.i, java.lang.Object] */
     public final Z getActivityViewModel() {
-        return (Z) this.f29420s.getValue();
+        return (Z) this.f28636s.getValue();
     }
 
     public final int[] getFirstItemLocation() {
         int[] iArr = new int[2];
-        Object obj = this.f29418q.get(0);
+        Object obj = this.f28634q.get(0);
         k.b(obj);
-        ((N) obj).f10332b.getLocationInWindow(iArr);
+        ((N) obj).f10410b.getLocationInWindow(iArr);
         k.e("first item loc " + iArr[0] + "," + iArr[1], "message");
         return iArr;
     }
 
     public final d getOnItemClick() {
-        return this.f29421t;
+        return this.f28637t;
     }
 
     public final void k() {
-        LinkedHashMap linkedHashMap = this.f29417p;
+        LinkedHashMap linkedHashMap = this.f28633p;
         linkedHashMap.clear();
         linkedHashMap.put(0, new p());
         linkedHashMap.put(1, new u(R.string.view_gesture_mumu_back, R.drawable.sw, ConstProp.NT_SHARE_TYPE_GODLIKE_TIMELINE, null));
-        linkedHashMap.put(2, new v(R.string.view_gesture_mumu_home, R.drawable.f28699p, ConstProp.NT_SHARE_TYPE_GODLIKE_TIMELINE, null));
+        linkedHashMap.put(2, new v(R.string.view_gesture_mumu_home, R.drawable.p, ConstProp.NT_SHARE_TYPE_GODLIKE_TIMELINE, null));
         linkedHashMap.put(3, new w(R.string.view_gesture_mumu_process, R.drawable.cr, ConstProp.NT_SHARE_TYPE_GODLIKE_TIMELINE, null));
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        InterfaceC1218v interfaceC1218vG = S.g(this);
-        if (interfaceC1218vG != null) {
-            C1214q c1214qJ = S.j(interfaceC1218vG);
-            Ce.d dVar = null;
-            D.F(c1214qJ, null, null, new A(this, dVar, 0), 3);
-            D.F(c1214qJ, null, null, new A(this, dVar, 1), 3);
-            D.F(c1214qJ, null, null, new A(this, dVar, 2), 3);
+        InterfaceC1250v interfaceC1250vG = S.g(this);
+        if (interfaceC1250vG != null) {
+            C1246q c1246qJ = S.j(interfaceC1250vG);
+            e eVar = null;
+            D.F(c1246qJ, null, null, new A(this, eVar, 0), 3);
+            D.F(c1246qJ, null, null, new A(this, eVar, 1), 3);
+            D.F(c1246qJ, null, null, new A(this, eVar, 2), 3);
         }
     }
 
     public final void setAnnotationSelected(boolean z) {
         N n4;
-        for (Map.Entry entry : this.f29417p.entrySet()) {
+        for (Map.Entry entry : this.f28633p.entrySet()) {
             int iIntValue = ((Number) entry.getKey()).intValue();
-            if ((((x) entry.getValue()) instanceof r) && (n4 = (N) this.f29418q.get(Integer.valueOf(iIntValue))) != null) {
-                n4.f10331a.setSelected(z);
-                n4.f10333c.setSelected(z);
+            if ((((x) entry.getValue()) instanceof r) && (n4 = (N) this.f28634q.get(Integer.valueOf(iIntValue))) != null) {
+                n4.f10409a.setSelected(z);
+                n4.f10411c.setSelected(z);
             }
         }
     }
 
-    public final void setMenuCutout(int i10) {
-        for (Map.Entry entry : this.f29418q.entrySet()) {
+    public final void setMenuCutout(int i7) {
+        for (Map.Entry entry : this.f28634q.entrySet()) {
             ((Number) entry.getKey()).intValue();
-            n.G(((N) entry.getValue()).f10331a, null, null, Integer.valueOf(i10), null, 11);
+            o.G(((N) entry.getValue()).f10409a, null, null, Integer.valueOf(i7), null, 11);
         }
     }
 
@@ -177,21 +178,21 @@ public final class ScreenMenuToolbar extends LinearLayoutCompat {
         Drawable drawableNewDrawable;
         Drawable drawableMutate2;
         Drawable drawableNewDrawable2;
-        int i10 = 2;
+        int i7 = 2;
         k.e(yVar, "mode");
-        if (yVar.ordinal() == this.f29419r) {
+        if (yVar.ordinal() == this.f28635r) {
             return;
         }
         int iOrdinal = yVar.ordinal();
-        LinkedHashMap linkedHashMap = this.f29417p;
+        LinkedHashMap linkedHashMap = this.f28633p;
         if (iOrdinal == 0) {
             linkedHashMap.clear();
             linkedHashMap.put(0, new p());
             linkedHashMap.put(1, new t());
-            if (p179m5.a.H(getActivityViewModel().Y(), p129ic.a.f37669d)) {
+            if (f.G(getActivityViewModel().Y(), p155kc.a.f40355d)) {
                 linkedHashMap.put(2, new q());
             }
-            if (p179m5.a.H(getActivityViewModel().Y(), p129ic.a.f37670e)) {
+            if (f.G(getActivityViewModel().Y(), p155kc.a.f40356e)) {
                 linkedHashMap.put(3, new s());
             }
         } else if (iOrdinal == 1) {
@@ -207,94 +208,94 @@ public final class ScreenMenuToolbar extends LinearLayoutCompat {
             Iterator it = linkedHashMap.entrySet().iterator();
             while (it.hasNext()) {
                 x xVar = (x) ((Map.Entry) it.next()).getValue();
-                xVar.f11795c = xVar instanceof p;
+                xVar.f12868c = xVar instanceof p;
             }
         } else if (iOrdinal == 4) {
             linkedHashMap.clear();
             linkedHashMap.put(0, new p());
-            if (getActivityViewModel().f15528o2) {
-                linkedHashMap.put(1, new o(R.string.fragment_remote_general_audio, R.drawable.bz, 88, null));
+            if (getActivityViewModel().f16823o2) {
+                linkedHashMap.put(1, new S9.o(R.string.fragment_remote_general_audio, R.drawable.bz, 88, null));
             } else {
-                i10 = 1;
+                i7 = 1;
             }
-            linkedHashMap.put(Integer.valueOf(i10), new r());
+            linkedHashMap.put(Integer.valueOf(i7), new r());
         } else {
             if (iOrdinal != 5) {
-                throw new K4.a();
+                throw new g();
             }
             linkedHashMap.clear();
             linkedHashMap.put(0, new p());
             linkedHashMap.put(1, new r());
         }
-        this.f29419r = yVar.ordinal();
-        LinkedHashMap linkedHashMap2 = this.f29418q;
+        this.f28635r = yVar.ordinal();
+        LinkedHashMap linkedHashMap2 = this.f28634q;
         Iterator it2 = linkedHashMap2.entrySet().iterator();
         while (it2.hasNext()) {
-            n.n(((N) ((Map.Entry) it2.next()).getValue()).f10331a);
+            o.n(((N) ((Map.Entry) it2.next()).getValue()).f10409a);
         }
         for (Map.Entry entry : linkedHashMap.entrySet()) {
             int iIntValue = ((Number) entry.getKey()).intValue();
             x xVar2 = (x) entry.getValue();
             N n4 = (N) linkedHashMap2.get(Integer.valueOf(iIntValue));
             if (n4 != null) {
-                TextView textView = n4.f10333c;
-                ConstraintLayout constraintLayout = n4.f10331a;
-                n.A(constraintLayout);
-                int i11 = xVar2.f11793a;
-                int i12 = xVar2.f11797e;
-                Integer num = xVar2.f11798f;
-                String string = getResources().getString(i11);
+                TextView textView = n4.f10411c;
+                ConstraintLayout constraintLayout = n4.f10409a;
+                o.A(constraintLayout);
+                int i10 = xVar2.f12866a;
+                int i11 = xVar2.f12870e;
+                Integer num = xVar2.f12871f;
+                String string = getResources().getString(i10);
                 k.d(string, "getString(...)");
                 textView.setText(string);
-                int i13 = xVar2.f11796d;
+                int i12 = xVar2.f12869d;
                 ArrayList arrayList = new ArrayList();
                 ArrayList arrayList2 = new ArrayList();
                 arrayList.add(new int[]{-16842910});
-                arrayList2.add(Integer.valueOf(i12));
+                arrayList2.add(Integer.valueOf(i11));
                 if (num != null) {
                     int iIntValue2 = num.intValue();
                     arrayList.add(new int[]{android.R.attr.state_selected});
                     arrayList2.add(Integer.valueOf(iIntValue2));
                 }
                 arrayList.add(new int[0]);
-                arrayList2.add(Integer.valueOf(i13));
-                textView.setTextColor(new ColorStateList((int[][]) arrayList.toArray(new int[0][]), l.N0(arrayList2)));
-                ImageView imageView = n4.f10332b;
-                Drawable drawableP = e.P(xVar2.f11794b);
-                k.d(drawableP, "resDrawable$default(...)");
+                arrayList2.add(Integer.valueOf(i12));
+                textView.setTextColor(new ColorStateList((int[][]) arrayList.toArray(new int[0][]), m.W0(arrayList2)));
+                ImageView imageView = n4.f10410b;
+                Drawable drawableW = D5.a.W(xVar2.f12867b);
+                k.d(drawableW, "resDrawable$default(...)");
                 StateListDrawable stateListDrawable = new StateListDrawable();
                 if (num != null) {
                     int iIntValue3 = num.intValue();
                     int[] iArr = {android.R.attr.state_selected};
-                    Drawable.ConstantState constantState = drawableP.getConstantState();
+                    Drawable.ConstantState constantState = drawableW.getConstantState();
                     if (constantState == null || (drawableNewDrawable2 = constantState.newDrawable()) == null || (drawableMutate2 = drawableNewDrawable2.mutate()) == null) {
-                        drawableMutate2 = drawableP.mutate();
+                        drawableMutate2 = drawableW.mutate();
                         k.d(drawableMutate2, "mutate(...)");
                     }
                     drawableMutate2.setTint(iIntValue3);
                     stateListDrawable.addState(iArr, drawableMutate2);
                 }
                 int[] iArr2 = {-16842910};
-                Drawable.ConstantState constantState2 = drawableP.getConstantState();
+                Drawable.ConstantState constantState2 = drawableW.getConstantState();
                 if (constantState2 == null || (drawableNewDrawable = constantState2.newDrawable()) == null || (drawableMutate = drawableNewDrawable.mutate()) == null) {
-                    drawableMutate = drawableP.mutate();
+                    drawableMutate = drawableW.mutate();
                     k.d(drawableMutate, "mutate(...)");
                 }
-                drawableMutate.setTint(i12);
+                drawableMutate.setTint(i11);
                 stateListDrawable.addState(iArr2, drawableMutate);
-                stateListDrawable.addState(new int[0], drawableP);
+                stateListDrawable.addState(new int[0], drawableW);
                 imageView.setImageDrawable(stateListDrawable);
-                if (xVar2.f11795c) {
-                    n.c(constraintLayout, new Y(24));
+                if (xVar2.f12868c) {
+                    o.c(constraintLayout, new h(0));
                 } else {
-                    n.f(constraintLayout);
+                    o.f(constraintLayout);
                 }
-                n.s(constraintLayout, new J(9, this, xVar2));
+                o.s(constraintLayout, new C0593h(9, this, xVar2));
             }
         }
     }
 
     public final void setOnItemClick(d dVar) {
-        this.f29421t = dVar;
+        this.f28637t = dVar;
     }
 }

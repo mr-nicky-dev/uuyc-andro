@@ -1,18 +1,18 @@
 .class public final Lcom/remote/proto/LaunchCloudPcApp;
-.super Lt5/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Landroid/support/v4/media/session/f;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final l:Ljava/lang/String;
+.field public final b:Ljava/lang/String;
 
-.field public final m:Ljava/lang/String;
+.field public final c:Ljava/lang/String;
 
-.field public n:Ljava/lang/String;
+.field public d:Ljava/lang/String;
 
-.field public o:Ljava/lang/String;
+.field public e:Ljava/lang/String;
 
-.field public p:Ljava/lang/String;
+.field public f:Ljava/lang/String;
 
 
 # direct methods
@@ -25,11 +25,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/remote/proto/LaunchCloudPcApp;->l:Ljava/lang/String;
+    iput-object p1, p0, Lcom/remote/proto/LaunchCloudPcApp;->b:Ljava/lang/String;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lcom/remote/proto/LaunchCloudPcApp;->m:Ljava/lang/String;
+    iput-object p2, p0, Lcom/remote/proto/LaunchCloudPcApp;->c:Ljava/lang/String;
 
     .line 7
     .line 8
@@ -38,11 +38,11 @@
 
 
 # virtual methods
-.method public final q()Lbc/U3;
+.method public final u()Ldc/U3;
     .locals 15
 
     .line 1
-    invoke-super {p0}, Lt5/a;->q()Lbc/U3;
+    invoke-super {p0}, Landroid/support/v4/media/session/f;->u()Ldc/U3;
 
     .line 2
     .line 3
@@ -50,11 +50,11 @@
     move-result-object v0
 
     .line 5
-    new-instance v1, Lbc/O3;
+    new-instance v1, Ldc/O3;
 
     .line 6
     .line 7
-    iget-object v2, p0, Lcom/remote/proto/LaunchCloudPcApp;->n:Ljava/lang/String;
+    iget-object v2, p0, Lcom/remote/proto/LaunchCloudPcApp;->d:Ljava/lang/String;
 
     .line 8
     .line 9
@@ -77,7 +77,7 @@
 
     .line 16
     :goto_0
-    iget-object v2, p0, Lcom/remote/proto/LaunchCloudPcApp;->o:Ljava/lang/String;
+    iget-object v2, p0, Lcom/remote/proto/LaunchCloudPcApp;->e:Ljava/lang/String;
 
     .line 17
     .line 18
@@ -96,7 +96,7 @@
 
     .line 23
     :goto_1
-    iget-object v2, p0, Lcom/remote/proto/LaunchCloudPcApp;->p:Ljava/lang/String;
+    iget-object v2, p0, Lcom/remote/proto/LaunchCloudPcApp;->f:Ljava/lang/String;
 
     .line 24
     .line 25
@@ -115,19 +115,19 @@
 
     .line 30
     :goto_2
-    sget-object v7, LUf/m;->d:LUf/m;
+    sget-object v7, LWf/m;->d:LWf/m;
 
     .line 31
     .line 32
-    iget-object v2, p0, Lcom/remote/proto/LaunchCloudPcApp;->l:Ljava/lang/String;
+    iget-object v2, p0, Lcom/remote/proto/LaunchCloudPcApp;->b:Ljava/lang/String;
 
     .line 33
     .line 34
-    iget-object v3, p0, Lcom/remote/proto/LaunchCloudPcApp;->m:Ljava/lang/String;
+    iget-object v3, p0, Lcom/remote/proto/LaunchCloudPcApp;->c:Ljava/lang/String;
 
     .line 35
     .line 36
-    invoke-direct/range {v1 .. v7}, Lbc/O3;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LUf/m;)V
+    invoke-direct/range {v1 .. v7}, Ldc/O3;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LWf/m;)V
 
     .line 37
     .line 38
@@ -176,7 +176,7 @@
     const/4 v12, 0x0
 
     .line 55
-    invoke-static/range {v0 .. v14}, Lbc/U3;->c(Lbc/U3;Lbc/U6;Lbc/M3;Lbc/k4;Lbc/s6;Lbc/g6;Lbc/E6;Lbc/c7;Lbc/g7;Lbc/c5;Lbc/I3;Lbc/i6;Lbc/k6;Lbc/O3;I)Lbc/U3;
+    invoke-static/range {v0 .. v14}, Ldc/U3;->c(Ldc/U3;Ldc/U6;Ldc/M3;Ldc/k4;Ldc/s6;Ldc/g6;Ldc/E6;Ldc/c7;Ldc/g7;Ldc/c5;Ldc/I3;Ldc/i6;Ldc/k6;Ldc/O3;I)Ldc/U3;
 
     .line 56
     .line 57

@@ -9,7 +9,7 @@ import com.vivo.push.util.VivoPushException;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PushClient extends a implements com.vivo.push.d.a {
     public static final String DEFAULT_REQUEST_ID = "1";
@@ -221,9 +221,9 @@ public class PushClient extends a implements com.vivo.push.d.a {
         initialize();
     }
 
-    public boolean isPushSupport(int i10) {
+    public boolean isPushSupport(int i7) {
         if (checkAgreePrivacyStatementAndInitSdk() && isSdkInited()) {
-            return com.vivo.push.restructure.a.a().g().a(i10);
+            return com.vivo.push.restructure.a.a().g().a(i7);
         }
         return false;
     }

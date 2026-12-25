@@ -1,18 +1,18 @@
 package com.xiaomi.clientreport.manager;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class e implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ d f30919a;
+    final /* synthetic */ d f30136a;
 
     public e(d dVar) {
-        this.f30919a = dVar;
+        this.f30136a = dVar;
     }
 
     @Override // java.lang.Runnable
     public void run() {
-        this.f30919a.f30918a.d();
+        this.f30136a.f30135a.d();
     }
 }

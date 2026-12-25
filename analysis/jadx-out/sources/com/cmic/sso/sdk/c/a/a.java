@@ -20,12 +20,12 @@ import javax.net.ssl.HttpsURLConnection;
 import javax.net.ssl.SSLSession;
 import javax.net.ssl.SSLSocketFactory;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class a implements b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static com.cmic.sso.sdk.c.c f23264a;
+    private static com.cmic.sso.sdk.c.c f22494a;
 
     /* JADX WARN: Code duplicated, block: B:112:0x0259  */
     /* JADX WARN: Code duplicated, block: B:114:0x025e  */
@@ -47,7 +47,7 @@ public class a implements b {
         InputStream inputStream;
         int responseCode;
         String string;
-        int i10;
+        int i7;
         String string2;
         boolean z;
         HttpURLConnection httpURLConnection2;
@@ -94,13 +94,13 @@ public class a implements b {
                         try {
                             e.printStackTrace();
                             com.cmic.sso.sdk.e.c.a("ConnectionInterceptor", "请求失败: " + cVar.a());
-                            aVar.a().f23367a.add(e);
+                            aVar.a().f22597a.add(e);
                             if (e instanceof EOFException) {
-                                i10 = 200050;
+                                i7 = 200050;
                             } else {
-                                i10 = 102102;
+                                i7 = 102102;
                             }
-                            responseCode = i10;
+                            responseCode = i7;
                             if (e instanceof UnknownHostException) {
                                 aVar.a("remote_ip", a());
                             }
@@ -210,13 +210,13 @@ public class a implements b {
                         responseCode = -1;
                         e.printStackTrace();
                         com.cmic.sso.sdk.e.c.a("ConnectionInterceptor", "请求失败: " + cVar.a());
-                        aVar.a().f23367a.add(e);
+                        aVar.a().f22597a.add(e);
                         if (e instanceof EOFException) {
-                            i10 = 200050;
+                            i7 = 200050;
                         } else {
-                            i10 = 102102;
+                            i7 = 102102;
                         }
-                        responseCode = i10;
+                        responseCode = i7;
                         if ((e instanceof UnknownHostException) && ((cVar.j() instanceof h) || (cVar.j() instanceof e))) {
                             aVar.a("remote_ip", a());
                         }
@@ -271,15 +271,15 @@ public class a implements b {
                         try {
                             byte[] bArr = new byte[2048];
                             while (true) {
-                                int i11 = inputStream.read(bArr);
-                                if (i11 <= 0) {
+                                int i10 = inputStream.read(bArr);
+                                if (i10 <= 0) {
                                     break;
                                 }
                                 str = str;
                                 try {
                                     httpURLConnection2 = httpURLConnection;
                                     try {
-                                        sb2.append(new String(bArr, 0, i11, "utf-8"));
+                                        sb2.append(new String(bArr, 0, i10, "utf-8"));
                                         str = str;
                                         httpURLConnection = httpURLConnection2;
                                     } catch (Exception e10) {
@@ -287,13 +287,13 @@ public class a implements b {
                                         httpURLConnection = httpURLConnection2;
                                         e.printStackTrace();
                                         com.cmic.sso.sdk.e.c.a("ConnectionInterceptor", "请求失败: " + cVar.a());
-                                        aVar.a().f23367a.add(e);
+                                        aVar.a().f22597a.add(e);
                                         if (e instanceof EOFException) {
-                                            i10 = 200050;
+                                            i7 = 200050;
                                         } else {
-                                            i10 = 102102;
+                                            i7 = 102102;
                                         }
-                                        responseCode = i10;
+                                        responseCode = i7;
                                         if (e instanceof UnknownHostException) {
                                             aVar.a("remote_ip", a());
                                         }
@@ -340,13 +340,13 @@ public class a implements b {
                                     e = e11;
                                     e.printStackTrace();
                                     com.cmic.sso.sdk.e.c.a("ConnectionInterceptor", "请求失败: " + cVar.a());
-                                    aVar.a().f23367a.add(e);
+                                    aVar.a().f22597a.add(e);
                                     if (e instanceof EOFException) {
-                                        i10 = 200050;
+                                        i7 = 200050;
                                     } else {
-                                        i10 = 102102;
+                                        i7 = 102102;
                                     }
-                                    responseCode = i10;
+                                    responseCode = i7;
                                     if (e instanceof UnknownHostException) {
                                         aVar.a("remote_ip", a());
                                     }
@@ -426,13 +426,13 @@ public class a implements b {
                     responseCode = -1;
                     e.printStackTrace();
                     com.cmic.sso.sdk.e.c.a("ConnectionInterceptor", "请求失败: " + cVar.a());
-                    aVar.a().f23367a.add(e);
+                    aVar.a().f22597a.add(e);
                     if (e instanceof EOFException) {
-                        i10 = 200050;
+                        i7 = 200050;
                     } else {
-                        i10 = 102102;
+                        i7 = 102102;
                     }
-                    responseCode = i10;
+                    responseCode = i7;
                     if (e instanceof UnknownHostException) {
                         aVar.a("remote_ip", a());
                     }
@@ -503,20 +503,20 @@ public class a implements b {
     }
 
     private String a() {
-        return com.cmic.sso.sdk.b.f23253a[0] + PushConstantsImpl.KEY_SEPARATOR + com.cmic.sso.sdk.b.f23253a[2] + PushConstantsImpl.KEY_SEPARATOR + com.cmic.sso.sdk.b.f23253a[4] + PushConstantsImpl.KEY_SEPARATOR + com.cmic.sso.sdk.b.f23253a[6];
+        return com.cmic.sso.sdk.b.f22483a[0] + PushConstantsImpl.KEY_SEPARATOR + com.cmic.sso.sdk.b.f22483a[2] + PushConstantsImpl.KEY_SEPARATOR + com.cmic.sso.sdk.b.f22483a[4] + PushConstantsImpl.KEY_SEPARATOR + com.cmic.sso.sdk.b.f22483a[6];
     }
 
     public synchronized SSLSocketFactory a(g gVar, com.cmic.sso.sdk.a aVar) {
         if (gVar instanceof e) {
             com.cmic.sso.sdk.c.c cVar = new com.cmic.sso.sdk.c.c(HttpsURLConnection.getDefaultSSLSocketFactory(), aVar);
-            if (f23264a == null) {
-                f23264a = cVar;
+            if (f22494a == null) {
+                f22494a = cVar;
             }
             return cVar;
         }
-        if (f23264a == null) {
-            f23264a = new com.cmic.sso.sdk.c.c(HttpsURLConnection.getDefaultSSLSocketFactory(), aVar);
+        if (f22494a == null) {
+            f22494a = new com.cmic.sso.sdk.c.c(HttpsURLConnection.getDefaultSSLSocketFactory(), aVar);
         }
-        return f23264a;
+        return f22494a;
     }
 }

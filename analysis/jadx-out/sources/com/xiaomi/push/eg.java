@@ -11,12 +11,12 @@ import java.util.concurrent.ConcurrentLinkedQueue;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class eg {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile eg f31214a;
+    private static volatile eg f30431a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Context f235a;
@@ -24,7 +24,7 @@ public class eg {
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final ConcurrentLinkedQueue<b> f236a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a extends b {
         public a() {
             super();
@@ -36,11 +36,11 @@ public class eg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class b extends aj.b {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        long f31216a = System.currentTimeMillis();
+        long f30433a = System.currentTimeMillis();
 
         public b() {
         }
@@ -54,8 +54,8 @@ public class eg {
         }
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public final boolean m381b() {
-            return System.currentTimeMillis() - this.f31216a > 172800000;
+        public final boolean m380b() {
+            return System.currentTimeMillis() - this.f30433a > 172800000;
         }
     }
 
@@ -84,7 +84,7 @@ public class eg {
         while (!this.f236a.isEmpty()) {
             b bVarPeek = this.f236a.peek();
             if (bVarPeek != null) {
-                if (!bVarPeek.m381b() && this.f236a.size() <= 6) {
+                if (!bVarPeek.m380b() && this.f236a.size() <= 6) {
                     return;
                 }
                 com.xiaomi.channel.commonutils.logger.b.c("remove Expired task");
@@ -94,19 +94,19 @@ public class eg {
     }
 
     public static eg a(Context context) {
-        if (f31214a == null) {
+        if (f30431a == null) {
             synchronized (eg.class) {
                 try {
-                    if (f31214a == null) {
-                        f31214a = new eg(context);
+                    if (f30431a == null) {
+                        f30431a = new eg(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        f31214a.f235a = context;
-        return f31214a;
+        f30431a.f235a = context;
+        return f30431a;
     }
 
     private void b(long j) {
@@ -116,11 +116,11 @@ public class eg {
         hs.a(new ei(this), j);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class c extends b {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        int f31218a;
+        int f30435a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         File f238a;
@@ -132,7 +132,7 @@ public class eg {
         boolean f240a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        String f31219b;
+        String f30436b;
 
         /* JADX INFO: renamed from: b, reason: collision with other field name */
         boolean f241b;
@@ -140,36 +140,36 @@ public class eg {
         public c(String str, String str2, File file, boolean z) {
             super();
             this.f239a = str;
-            this.f31219b = str2;
+            this.f30436b = str2;
             this.f238a = file;
             this.f241b = z;
         }
 
         private boolean c() {
-            int i10;
-            int i11 = 0;
+            int i7;
+            int i10 = 0;
             SharedPreferences sharedPreferences = eg.this.f235a.getSharedPreferences("log.timestamp", 0);
             String string = sharedPreferences.getString("log.requst", "");
             long jCurrentTimeMillis = System.currentTimeMillis();
             try {
                 JSONObject jSONObject = new JSONObject(string);
                 jCurrentTimeMillis = jSONObject.getLong(CrashHianalyticsData.TIME);
-                i10 = jSONObject.getInt("times");
+                i7 = jSONObject.getInt("times");
             } catch (JSONException unused) {
-                i10 = 0;
+                i7 = 0;
             }
-            if (System.currentTimeMillis() - jCurrentTimeMillis >= com.heytap.mcssdk.constant.a.f25240f) {
+            if (System.currentTimeMillis() - jCurrentTimeMillis >= com.heytap.mcssdk.constant.a.f24473f) {
                 jCurrentTimeMillis = System.currentTimeMillis();
             } else {
-                if (i10 > 10) {
+                if (i7 > 10) {
                     return false;
                 }
-                i11 = i10;
+                i10 = i7;
             }
             JSONObject jSONObject2 = new JSONObject();
             try {
                 jSONObject2.put(CrashHianalyticsData.TIME, jCurrentTimeMillis);
-                jSONObject2.put("times", i11 + 1);
+                jSONObject2.put("times", i10 + 1);
                 sharedPreferences.edit().putString("log.requst", jSONObject2.toString()).commit();
             } catch (JSONException e5) {
                 com.xiaomi.channel.commonutils.logger.b.c("JSONException on put " + e5.getMessage());
@@ -182,7 +182,7 @@ public class eg {
             if (bf.d(eg.this.f235a)) {
                 return true;
             }
-            return this.f241b && bf.m280a(eg.this.f235a);
+            return this.f241b && bf.m279a(eg.this.f235a);
         }
 
         @Override // com.xiaomi.push.eg.b, com.xiaomi.push.aj.b
@@ -190,9 +190,9 @@ public class eg {
             try {
                 if (c()) {
                     HashMap map = new HashMap();
-                    map.put("uid", com.xiaomi.push.service.bw.m835a());
-                    map.put("token", this.f31219b);
-                    map.put("net", bf.m276a(eg.this.f235a));
+                    map.put("uid", com.xiaomi.push.service.bw.m834a());
+                    map.put("token", this.f30436b);
+                    map.put("net", bf.m275a(eg.this.f235a));
                     bf.a(this.f239a, map, this.f238a, "file");
                 }
                 this.f240a = true;
@@ -202,23 +202,23 @@ public class eg {
 
         @Override // com.xiaomi.push.aj.b
         /* JADX INFO: renamed from: c, reason: collision with other method in class */
-        public void mo382c() {
+        public void mo381c() {
             if (!this.f240a) {
-                int i10 = this.f31218a + 1;
-                this.f31218a = i10;
-                if (i10 < 3) {
+                int i7 = this.f30435a + 1;
+                this.f30435a = i7;
+                if (i7 < 3) {
                     eg.this.f236a.add(this);
                 }
             }
-            if (this.f240a || this.f31218a >= 3) {
+            if (this.f240a || this.f30435a >= 3) {
                 this.f238a.delete();
             }
-            eg.this.a((1 << this.f31218a) * 1000);
+            eg.this.a((1 << this.f30435a) * 1000);
         }
     }
 
-    public void a(String str, String str2, Date date, Date date2, int i10, boolean z) {
-        this.f236a.add(new eh(this, i10, date, date2, str, str2, z));
+    public void a(String str, String str2, Date date, Date date2, int i7, boolean z) {
+        this.f236a.add(new eh(this, i7, date, date2, str, str2, z));
         b(0L);
     }
 

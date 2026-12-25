@@ -23,7 +23,7 @@ import java.net.URI;
 import java.net.URISyntaxException;
 import java.net.URL;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class NetworkUtils {
     private static final int HTTP_307 = 307;
@@ -32,7 +32,7 @@ public class NetworkUtils {
     private static SANetworkCallbackImpl networkCallback;
     private static String networkType;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class SABroadcastReceiver extends BroadcastReceiver {
         private SABroadcastReceiver() {
         }
@@ -47,7 +47,7 @@ public class NetworkUtils {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @TargetApi(21)
     public static class SANetworkCallbackImpl extends ConnectivityManager.NetworkCallback {
         private SANetworkCallbackImpl() {
@@ -149,8 +149,8 @@ public class NetworkUtils {
         return false;
     }
 
-    public static boolean isShouldFlush(String str, int i10) {
-        return (toNetworkType(str) & i10) != 0;
+    public static boolean isShouldFlush(String str, int i7) {
+        return (toNetworkType(str) & i7) != 0;
     }
 
     private static boolean isWiFiNetwork(ConnectivityManager connectivityManager) {
@@ -214,8 +214,8 @@ public class NetworkUtils {
         }
     }
 
-    public static boolean needRedirects(int i10) {
-        return i10 == 301 || i10 == 302 || i10 == 307;
+    public static boolean needRedirects(int i7) {
+        return i7 == 301 || i7 == 302 || i7 == 307;
     }
 
     public static String networkType(Context context) {

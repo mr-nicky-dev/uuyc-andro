@@ -1,37 +1,37 @@
 .class public interface abstract Ln3/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/io/Closeable;
 
 
 # virtual methods
-.method public abstract F([Ljava/lang/Object;)V
+.method public abstract A([Ljava/lang/Object;)V
 .end method
 
-.method public abstract G()V
+.method public abstract B()V
 .end method
 
-.method public abstract J()V
+.method public abstract C()V
 .end method
 
-.method public abstract Q(Ljava/lang/String;)Landroid/database/Cursor;
+.method public abstract I(Ljava/lang/String;)Landroid/database/Cursor;
 .end method
 
-.method public abstract R()V
+.method public abstract M()V
 .end method
 
-.method public abstract X()Z
+.method public abstract T()Z
 .end method
 
-.method public abstract b0()Z
+.method public abstract W()Z
+.end method
+
+.method public abstract g0(Landroid/content/ContentValues;[Ljava/lang/Object;)I
 .end method
 
 .method public abstract getPath()Ljava/lang/String;
-.end method
-
-.method public abstract h0(Landroid/content/ContentValues;[Ljava/lang/Object;)I
 .end method
 
 .method public abstract isOpen()Z

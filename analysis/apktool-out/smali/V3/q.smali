@@ -1,6 +1,6 @@
 .class public final LV3/q;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field public final a:LM3/b;
+.field public final a:Lj8/c;
 
 .field public final b:Ljava/util/HashMap;
 
@@ -41,7 +41,7 @@
     return-void
 .end method
 
-.method public constructor <init>(LM3/b;)V
+.method public constructor <init>(Lj8/c;)V
     .locals 1
 
     .line 1
@@ -89,7 +89,7 @@
 
     .line 24
     .line 25
-    iput-object p1, p0, LV3/q;->a:LM3/b;
+    iput-object p1, p0, LV3/q;->a:Lj8/c;
 
     .line 26
     .line 27

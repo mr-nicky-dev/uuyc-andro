@@ -1,6 +1,6 @@
 .class public Landroidx/leanback/app/ErrorSupportFragment;
 .super Landroidx/leanback/app/BrandedSupportFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -131,7 +131,7 @@
 
     .line 45
     .line 46
-    invoke-virtual {p0, p1, v2, p3}, Landroidx/leanback/app/BrandedSupportFragment;->h(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)V
+    invoke-virtual {p0, p1, v2, p3}, Landroidx/leanback/app/BrandedSupportFragment;->g(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)V
 
     .line 47
     .line 48

@@ -1,6 +1,6 @@
 .class public final Landroidx/lifecycle/x;
 .super Landroidx/lifecycle/p;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -20,7 +20,7 @@
 
 .field public final i:Ljava/util/ArrayList;
 
-.field public final j:Lhf/Z;
+.field public final j:Lkf/Z;
 
 
 # direct methods
@@ -29,7 +29,7 @@
 
     const-string v0, "provider"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v0, 0x1
 
@@ -46,13 +46,13 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    new-instance v0, LU7/e;
+    new-instance v0, Lj8/c;
 
-    const/16 v1, 0xd
+    const/16 v1, 0xf
 
-    invoke-direct {v0, v1}, LU7/e;-><init>(I)V
+    invoke-direct {v0, v1}, Lj8/c;-><init>(I)V
 
-    iput-object v0, p0, Landroidx/lifecycle/p;->a:LU7/e;
+    iput-object v0, p0, Landroidx/lifecycle/p;->a:Lj8/c;
 
     .line 3
     iput-boolean p2, p0, Landroidx/lifecycle/x;->b:Z
@@ -84,11 +84,11 @@
     iput-object v0, p0, Landroidx/lifecycle/x;->e:Ljava/lang/ref/WeakReference;
 
     .line 8
-    invoke-static {p2}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
+    invoke-static {p2}, Lkf/N;->c(Ljava/lang/Object;)Lkf/Z;
 
     move-result-object p1
 
-    iput-object p1, p0, Landroidx/lifecycle/x;->j:Lhf/Z;
+    iput-object p1, p0, Landroidx/lifecycle/x;->j:Lkf/Z;
 
     return-void
 .end method
@@ -103,7 +103,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -280,7 +280,7 @@
     move-result-object v2
 
     .line 85
-    invoke-static {v2}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v2}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 86
     .line 87
@@ -624,7 +624,7 @@
 
     .line 248
     .line 249
-    invoke-static {v9, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v9, v2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 250
     .line 251
@@ -790,7 +790,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -934,7 +934,7 @@
 
     .line 51
     .line 52
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 53
     .line 54
@@ -998,7 +998,7 @@
 
     .line 4
     .line 5
-    invoke-static {}, Lo/a;->X()Lo/a;
+    invoke-static {}, Lo/a;->K0()Lo/a;
 
     .line 6
     .line 7
@@ -1095,7 +1095,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1166,7 +1166,7 @@
 
     .line 18
     .line 19
-    invoke-static {v1, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 20
     .line 21
@@ -1175,7 +1175,7 @@
 
     .line 23
     .line 24
-    invoke-static {p1, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 25
     .line 26
@@ -1458,7 +1458,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1528,7 +1528,7 @@
 
     .line 20
     .line 21
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 22
     .line 23
@@ -1553,7 +1553,7 @@
 
     .line 33
     .line 34
-    invoke-static {v2}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v2}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 35
     .line 36
@@ -1587,7 +1587,7 @@
 
     .line 50
     .line 51
-    iget-object v0, p0, Landroidx/lifecycle/x;->j:Lhf/Z;
+    iget-object v0, p0, Landroidx/lifecycle/x;->j:Lkf/Z;
 
     .line 52
     .line 53
@@ -1595,7 +1595,7 @@
 
     .line 54
     .line 55
-    invoke-virtual {v0, v1}, Lhf/Z;->l(Ljava/lang/Object;)V
+    invoke-virtual {v0, v1}, Lkf/Z;->l(Ljava/lang/Object;)V
 
     .line 56
     .line 57
@@ -1620,7 +1620,7 @@
 
     .line 66
     .line 67
-    invoke-static {v2}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v2}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 68
     .line 69
@@ -1739,7 +1739,7 @@
 
     .line 124
     .line 125
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 126
     .line 127
@@ -1830,7 +1830,7 @@
     .line 169
     .line 170
     .line 171
-    invoke-static {v11, v5}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v11, v5}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 172
     .line 173
@@ -2178,7 +2178,7 @@
     .line 341
     .line 342
     .line 343
-    invoke-static {v11, v5}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v11, v5}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 344
     .line 345

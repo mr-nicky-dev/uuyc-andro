@@ -24,7 +24,7 @@ import com.huawei.hms.utils.Util;
 import java.lang.ref.WeakReference;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ForegroundBusDelegate implements IBridgeActivityDelegate {
     public static final String HMS_FOREGROUND_REQ_BODY = "HMS_FOREGROUND_REQ_BODY";
@@ -34,31 +34,31 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
     public static final String INNER_PKG_NAME = "INNER_PACKAGE_NAME";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private RequestHeader f25541a;
+    private RequestHeader f24773a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f25542b;
+    private String f24774b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private ForegroundInnerHeader f25543c = new ForegroundInnerHeader();
+    private ForegroundInnerHeader f24775c = new ForegroundInnerHeader();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private ResponseHeader f25544d;
+    private ResponseHeader f24776d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private WeakReference<Activity> f25545e;
+    private WeakReference<Activity> f24777e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private boolean f25546f;
+    private boolean f24778f;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class b implements AvailableAdapter.AvailableCallBack {
         private b() {
         }
 
         @Override // com.huawei.hms.adapter.AvailableAdapter.AvailableCallBack
-        public void onComplete(int i10) {
-            if (i10 == 0) {
+        public void onComplete(int i7) {
+            if (i7 == 0) {
                 ForegroundBusDelegate.this.h();
             } else {
                 HMSLog.i("ForegroundBusDelegate", "version check failed");
@@ -72,7 +72,7 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
     }
 
     private void c() {
-        if (this.f25541a != null) {
+        if (this.f24773a != null) {
             a(HiAnalyticsConstant.HMS_SDK_BASE_ACTIVITY_STARTED);
         }
     }
@@ -87,12 +87,12 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
             a(0, "checkMinVersion failed, activity must not be null.");
             return;
         }
-        if (this.f25546f) {
+        if (this.f24778f) {
             h();
             return;
         }
         if (!Util.isAvailableLibExist(g().getApplicationContext())) {
-            if (HuaweiApiAvailability.getInstance().isHuaweiMobileServicesAvailable(g().getApplicationContext(), this.f25543c.getApkVersion()) == 0) {
+            if (HuaweiApiAvailability.getInstance().isHuaweiMobileServicesAvailable(g().getApplicationContext(), this.f24775c.getApkVersion()) == 0) {
                 h();
                 return;
             } else {
@@ -102,7 +102,7 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
             }
         }
         b bVar = new b();
-        AvailableAdapter availableAdapter = new AvailableAdapter(this.f25543c.getApkVersion());
+        AvailableAdapter availableAdapter = new AvailableAdapter(this.f24775c.getApkVersion());
         int iIsHuaweiMobileServicesAvailable = availableAdapter.isHuaweiMobileServicesAvailable(g());
         if (iIsHuaweiMobileServicesAvailable == 0) {
             bVar.onComplete(iIsHuaweiMobileServicesAvailable);
@@ -122,7 +122,7 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
     }
 
     private Activity g() {
-        WeakReference<Activity> weakReference = this.f25545e;
+        WeakReference<Activity> weakReference = this.f24777e;
         if (weakReference == null) {
             return null;
         }
@@ -137,14 +137,14 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
             HMSLog.e("ForegroundBusDelegate", "startApkHubActivity but activity is null");
             return;
         }
-        String packageName = this.f25546f ? activityG.getPackageName() : HMSPackageManager.getInstance(activityG.getApplicationContext()).getHMSPackageNameForMultiService();
+        String packageName = this.f24778f ? activityG.getPackageName() : HMSPackageManager.getInstance(activityG.getApplicationContext()).getHMSPackageNameForMultiService();
         if (TextUtils.isEmpty(packageName)) {
             HMSLog.e("ForegroundBusDelegate", "hmsPackageName is null, Service is invalid.");
             a(0, "hmsPackageName is null, Service is invalid.");
             return;
         }
-        Intent intent = new Intent(this.f25543c.getAction());
-        intent.putExtra(HMS_FOREGROUND_REQ_BODY, this.f25542b);
+        Intent intent = new Intent(this.f24775c.getAction());
+        intent.putExtra(HMS_FOREGROUND_REQ_BODY, this.f24774b);
         try {
             intent.setPackage(packageName);
         } catch (IllegalArgumentException unused) {
@@ -152,7 +152,7 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
         }
         intent.putExtra(BridgeActivity.EXTRA_IS_FULLSCREEN, UIUtil.isActivityFullscreen(activityG));
         intent.setClassName(packageName, "com.huawei.hms.core.activity.UiJumpActivity");
-        intent.putExtra(HMS_FOREGROUND_REQ_HEADER, this.f25541a.toJson());
+        intent.putExtra(HMS_FOREGROUND_REQ_HEADER, this.f24773a.toJson());
         intent.putExtra("intent.extra.hms.core.DELEGATE_NAME", "com.huawei.hms.core.activity.ForegroundBus");
         try {
             b();
@@ -180,7 +180,7 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
             a(0, "activity is finishing");
             return;
         }
-        this.f25545e = new WeakReference<>(activity);
+        this.f24777e = new WeakReference<>(activity);
         try {
             Intent intent = activity.getIntent();
             if (intent == null) {
@@ -189,26 +189,26 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
             }
             String stringExtra = intent.getStringExtra(HMS_FOREGROUND_REQ_HEADER);
             RequestHeader requestHeader = new RequestHeader();
-            this.f25541a = requestHeader;
+            this.f24773a = requestHeader;
             if (!requestHeader.fromJson(stringExtra)) {
                 a(0, "header is invalid");
                 return;
             }
-            this.f25542b = intent.getStringExtra(HMS_FOREGROUND_REQ_BODY);
-            ForegroundInnerHeader foregroundInnerHeader = this.f25543c;
+            this.f24774b = intent.getStringExtra(HMS_FOREGROUND_REQ_BODY);
+            ForegroundInnerHeader foregroundInnerHeader = this.f24775c;
             if (foregroundInnerHeader == null) {
                 a(0, "inner header is invalid");
                 return;
             }
             foregroundInnerHeader.fromJson(intent.getStringExtra(HMS_FOREGROUND_REQ_INNER));
-            if (TextUtils.isEmpty(this.f25541a.getApiName())) {
+            if (TextUtils.isEmpty(this.f24773a.getApiName())) {
                 a(0, "action is invalid");
                 return;
             }
             a();
             if (!TextUtils.isEmpty(intent.getStringExtra(INNER_PKG_NAME))) {
                 HMSLog.i("ForegroundBusDelegate", "isUseInnerHms: true");
-                this.f25546f = true;
+                this.f24778f = true;
             }
             e();
         } catch (Throwable th) {
@@ -220,13 +220,13 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
     public void onBridgeActivityDestroy() {
         c();
-        this.f25545e = null;
+        this.f24777e = null;
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public boolean onBridgeActivityResult(int i10, int i11, Intent intent) {
+    public boolean onBridgeActivityResult(int i7, int i10, Intent intent) {
         String stringExtra;
-        if (i10 != 431057) {
+        if (i7 != 431057) {
             return false;
         }
         if (intent != null && intent.hasExtra(HMS_FOREGROUND_RESP_HEADER)) {
@@ -237,18 +237,18 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
                 stringExtra = "";
             }
             ResponseHeader responseHeader = new ResponseHeader();
-            this.f25544d = responseHeader;
+            this.f24776d = responseHeader;
             JsonUtil.jsonToEntity(stringExtra, responseHeader);
         }
         d();
-        BusResponseCallback busResponseCallbackB = b(this.f25543c.getResponseCallbackKey());
+        BusResponseCallback busResponseCallbackB = b(this.f24775c.getResponseCallbackKey());
         if (busResponseCallbackB == null) {
-            a(i11, intent);
+            a(i10, intent);
             return true;
         }
-        BusResponseResult busResponseResultSucceedReturn = busResponseCallbackB.succeedReturn(this.f25545e.get(), i11, intent);
+        BusResponseResult busResponseResultSucceedReturn = busResponseCallbackB.succeedReturn(this.f24777e.get(), i10, intent);
         if (busResponseResultSucceedReturn == null) {
-            a(i11, intent);
+            a(i10, intent);
             return true;
         }
         a(busResponseResultSucceedReturn.getCode(), busResponseResultSucceedReturn.getIntent());
@@ -256,34 +256,34 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
     }
 
     private void b() {
-        Map<String, String> mapFromForegroundRequestHeader = HiAnalyticsUtil.getInstance().getMapFromForegroundRequestHeader(this.f25541a);
+        Map<String, String> mapFromForegroundRequestHeader = HiAnalyticsUtil.getInstance().getMapFromForegroundRequestHeader(this.f24773a);
         mapFromForegroundRequestHeader.put(HiAnalyticsConstant.HaKey.BI_KEY_DIRECTION, HiAnalyticsConstant.Direction.REQUEST);
-        mapFromForegroundRequestHeader.put("version", HiAnalyticsUtil.versionCodeToName(String.valueOf(this.f25541a.getKitSdkVersion())));
+        mapFromForegroundRequestHeader.put("version", HiAnalyticsUtil.versionCodeToName(String.valueOf(this.f24773a.getKitSdkVersion())));
         if (g() != null) {
             HiAnalyticsUtil.getInstance().onNewEvent(g().getApplicationContext(), HiAnalyticsConstant.HMS_SDK_BASE_START_CORE_ACTIVITY, mapFromForegroundRequestHeader);
         }
     }
 
-    private void a(int i10, Intent intent) {
+    private void a(int i7, Intent intent) {
         HMSLog.i("ForegroundBusDelegate", "succeedReturn");
         Activity activityG = g();
         if (activityG == null) {
             return;
         }
-        activityG.setResult(i10, IntentUtil.modifyIntentBehaviorsSafe(intent));
+        activityG.setResult(i7, IntentUtil.modifyIntentBehaviorsSafe(intent));
         f();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void a(int i10, String str) {
+    public void a(int i7, String str) {
         BusResponseResult busResponseResultInnerError;
         HMSLog.e("ForegroundBusDelegate", str);
         Activity activityG = g();
         if (activityG == null) {
             return;
         }
-        BusResponseCallback busResponseCallbackB = b(this.f25543c.getResponseCallbackKey());
-        if (busResponseCallbackB == null || (busResponseResultInnerError = busResponseCallbackB.innerError(this.f25545e.get(), i10, str)) == null) {
+        BusResponseCallback busResponseCallbackB = b(this.f24775c.getResponseCallbackKey());
+        if (busResponseCallbackB == null || (busResponseResultInnerError = busResponseCallbackB.innerError(this.f24777e.get(), i7, str)) == null) {
             activityG.setResult(0);
         } else {
             activityG.setResult(busResponseResultInnerError.getCode(), IntentUtil.modifyIntentBehaviorsSafe(busResponseResultInnerError.getIntent()));
@@ -299,9 +299,9 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
     }
 
     private void a() {
-        Map<String, String> mapFromForegroundRequestHeader = HiAnalyticsUtil.getInstance().getMapFromForegroundRequestHeader(this.f25541a);
+        Map<String, String> mapFromForegroundRequestHeader = HiAnalyticsUtil.getInstance().getMapFromForegroundRequestHeader(this.f24773a);
         mapFromForegroundRequestHeader.put(HiAnalyticsConstant.HaKey.BI_KEY_DIRECTION, HiAnalyticsConstant.Direction.REQUEST);
-        mapFromForegroundRequestHeader.put("version", HiAnalyticsUtil.versionCodeToName(String.valueOf(this.f25541a.getKitSdkVersion())));
+        mapFromForegroundRequestHeader.put("version", HiAnalyticsUtil.versionCodeToName(String.valueOf(this.f24773a.getKitSdkVersion())));
         if (g() != null) {
             HiAnalyticsUtil.getInstance().onNewEvent(g().getApplicationContext(), HiAnalyticsConstant.HMS_SDK_BASE_ACTIVITY_STARTED, mapFromForegroundRequestHeader);
         }
@@ -312,13 +312,13 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
     }
 
     private void a(String str) {
-        Map<String, String> mapFromForegroundRequestHeader = HiAnalyticsUtil.getInstance().getMapFromForegroundRequestHeader(this.f25541a);
+        Map<String, String> mapFromForegroundRequestHeader = HiAnalyticsUtil.getInstance().getMapFromForegroundRequestHeader(this.f24773a);
         mapFromForegroundRequestHeader.put(HiAnalyticsConstant.HaKey.BI_KEY_DIRECTION, HiAnalyticsConstant.Direction.RESPONSE);
-        mapFromForegroundRequestHeader.put("version", HiAnalyticsUtil.versionCodeToName(String.valueOf(this.f25541a.getKitSdkVersion())));
-        ResponseHeader responseHeader = this.f25544d;
+        mapFromForegroundRequestHeader.put("version", HiAnalyticsUtil.versionCodeToName(String.valueOf(this.f24773a.getKitSdkVersion())));
+        ResponseHeader responseHeader = this.f24776d;
         if (responseHeader != null) {
             mapFromForegroundRequestHeader.put(HiAnalyticsConstant.HaKey.BI_KEY_RESULT, String.valueOf(responseHeader.getStatusCode()));
-            mapFromForegroundRequestHeader.put("result", String.valueOf(this.f25544d.getErrorCode()));
+            mapFromForegroundRequestHeader.put("result", String.valueOf(this.f24776d.getErrorCode()));
         }
         if (g() != null) {
             HiAnalyticsUtil.getInstance().onNewEvent(g().getApplicationContext(), str, mapFromForegroundRequestHeader);
@@ -326,6 +326,6 @@ public class ForegroundBusDelegate implements IBridgeActivityDelegate {
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public void onKeyUp(int i10, KeyEvent keyEvent) {
+    public void onKeyUp(int i7, KeyEvent keyEvent) {
     }
 }

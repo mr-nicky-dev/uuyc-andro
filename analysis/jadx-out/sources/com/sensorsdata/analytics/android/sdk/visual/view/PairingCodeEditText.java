@@ -18,7 +18,7 @@ import android.widget.EditText;
 import java.util.Timer;
 import java.util.TimerTask;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PairingCodeEditText extends EditText implements IPairingCodeInterface, TextWatcher {
     private static final int DEFAULT_CURSOR_DURATION = 400;
@@ -47,12 +47,12 @@ public class PairingCodeEditText extends EditText implements IPairingCodeInterfa
         this(context, null);
     }
 
-    private int dp2px(int i10) {
-        return (int) TypedValue.applyDimension(1, i10, getResources().getDisplayMetrics());
+    private int dp2px(int i7) {
+        return (int) TypedValue.applyDimension(1, i7, getResources().getDisplayMetrics());
     }
 
-    private int getColor(int i10) {
-        return getContext().getResources().getColor(i10);
+    private int getColor(int i7) {
+        return getContext().getResources().getColor(i7);
     }
 
     public static int getScreenWidth(Context context) {
@@ -127,7 +127,7 @@ public class PairingCodeEditText extends EditText implements IPairingCodeInterfa
     }
 
     @Override // android.text.TextWatcher
-    public void beforeTextChanged(CharSequence charSequence, int i10, int i11, int i12) {
+    public void beforeTextChanged(CharSequence charSequence, int i7, int i10, int i11) {
         this.mCurrentPosition = getText().length();
         postInvalidate();
     }
@@ -160,39 +160,39 @@ public class PairingCodeEditText extends EditText implements IPairingCodeInterfa
         this.mCurrentPosition = getText().length();
         int paddingLeft = (this.mEachRectLength - getPaddingLeft()) - getPaddingRight();
         int measuredHeight = (getMeasuredHeight() - getPaddingTop()) - getPaddingBottom();
-        for (int i10 = 0; i10 < this.mFigures; i10++) {
+        for (int i7 = 0; i7 < this.mFigures; i7++) {
             canvas.save();
-            int i11 = (this.mPairingCodeMargin * i10) + (paddingLeft * i10);
-            int i12 = paddingLeft + i11;
-            if (i10 == this.mCurrentPosition) {
-                canvas.drawRect(i11, 0.0f, i12, measuredHeight, this.mSelectedBackgroundPaint);
+            int i10 = (this.mPairingCodeMargin * i7) + (paddingLeft * i7);
+            int i11 = paddingLeft + i10;
+            if (i7 == this.mCurrentPosition) {
+                canvas.drawRect(i10, 0.0f, i11, measuredHeight, this.mSelectedBackgroundPaint);
             } else {
-                canvas.drawRect(i11, 0.0f, i12, measuredHeight, this.mNormalBackgroundPaint);
+                canvas.drawRect(i10, 0.0f, i11, measuredHeight, this.mNormalBackgroundPaint);
             }
             canvas.restore();
         }
         String string = getText().toString();
-        for (int i13 = 0; i13 < string.length(); i13++) {
+        for (int i12 = 0; i12 < string.length(); i12++) {
             canvas.save();
-            float f10 = (paddingLeft / 2) + (this.mPairingCodeMargin * i13) + (paddingLeft * i13);
+            float f10 = (paddingLeft / 2) + (this.mPairingCodeMargin * i12) + (paddingLeft * i12);
             TextPaint paint = getPaint();
             paint.setTextAlign(Paint.Align.CENTER);
             paint.setColor(getCurrentTextColor());
             Paint.FontMetrics fontMetrics = paint.getFontMetrics();
             float f11 = measuredHeight - fontMetrics.bottom;
             float f12 = fontMetrics.top;
-            canvas.drawText(String.valueOf(string.charAt(i13)), f10, ((f11 + f12) / 2.0f) - f12, paint);
+            canvas.drawText(String.valueOf(string.charAt(i12)), f10, ((f11 + f12) / 2.0f) - f12, paint);
             canvas.restore();
         }
-        for (int i14 = 0; i14 < this.mFigures; i14++) {
+        for (int i13 = 0; i13 < this.mFigures; i13++) {
             canvas.save();
             float f13 = measuredHeight - (this.mBottomLineHeight / 2.0f);
-            int i15 = (this.mPairingCodeMargin * i14) + (paddingLeft * i14);
-            int i16 = paddingLeft + i15;
-            if (i14 < this.mCurrentPosition) {
-                canvas.drawLine(i15, f13, i16, f13, this.mBottomSelectedPaint);
+            int i14 = (this.mPairingCodeMargin * i13) + (paddingLeft * i13);
+            int i15 = paddingLeft + i14;
+            if (i13 < this.mCurrentPosition) {
+                canvas.drawLine(i14, f13, i15, f13, this.mBottomSelectedPaint);
             } else {
-                canvas.drawLine(i15, f13, i16, f13, this.mBottomNormalPaint);
+                canvas.drawLine(i14, f13, i15, f13, this.mBottomNormalPaint);
             }
             canvas.restore();
         }
@@ -201,24 +201,24 @@ public class PairingCodeEditText extends EditText implements IPairingCodeInterfa
             return;
         }
         canvas.save();
-        int i17 = measuredHeight / 4;
+        int i16 = measuredHeight / 4;
         float f14 = (paddingLeft / 2) + ((this.mPairingCodeMargin + paddingLeft) * this.mCurrentPosition);
-        canvas.drawLine(f14, i17, f14, measuredHeight - i17, this.mCursorPaint);
+        canvas.drawLine(f14, i16, f14, measuredHeight - i16, this.mCursorPaint);
         canvas.restore();
     }
 
     @Override // android.widget.TextView, android.view.View
-    public void onMeasure(int i10, int i11) {
-        int mode = View.MeasureSpec.getMode(i10);
-        int size = View.MeasureSpec.getSize(i10);
+    public void onMeasure(int i7, int i10) {
+        int mode = View.MeasureSpec.getMode(i7);
+        int size = View.MeasureSpec.getSize(i7);
         if (mode != 1073741824) {
             size = getScreenWidth(getContext());
         }
-        int i12 = this.mPairingCodeMargin;
-        int i13 = this.mFigures;
-        this.mEachRectLength = (size - ((i13 - 1) * i12)) / i13;
-        int mode2 = View.MeasureSpec.getMode(i11);
-        int size2 = View.MeasureSpec.getSize(i11);
+        int i11 = this.mPairingCodeMargin;
+        int i12 = this.mFigures;
+        this.mEachRectLength = (size - ((i12 - 1) * i11)) / i12;
+        int mode2 = View.MeasureSpec.getMode(i10);
+        int size2 = View.MeasureSpec.getSize(i10);
         if (mode2 != 1073741824) {
             size2 = this.mEachRectLength;
         }
@@ -226,30 +226,30 @@ public class PairingCodeEditText extends EditText implements IPairingCodeInterfa
     }
 
     @Override // android.widget.TextView, android.text.TextWatcher
-    public void onTextChanged(CharSequence charSequence, int i10, int i11, int i12) {
+    public void onTextChanged(CharSequence charSequence, int i7, int i10, int i11) {
         this.mCurrentPosition = getText().length();
         postInvalidate();
         IPairingCodeInterface.OnPairingCodeChangedListener onPairingCodeChangedListener = this.onCodeChangedListener;
         if (onPairingCodeChangedListener != null) {
-            onPairingCodeChangedListener.onPairingCodeChanged(getText(), i10, i11, i12);
+            onPairingCodeChangedListener.onPairingCodeChanged(getText(), i7, i10, i11);
         }
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.visual.view.IPairingCodeInterface
-    public void setBottomLineHeight(int i10) {
-        this.mBottomLineHeight = i10;
+    public void setBottomLineHeight(int i7) {
+        this.mBottomLineHeight = i7;
         postInvalidate();
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.visual.view.IPairingCodeInterface
-    public void setBottomNormalColor(int i10) {
-        this.mBottomSelectedColor = getColor(i10);
+    public void setBottomNormalColor(int i7) {
+        this.mBottomSelectedColor = getColor(i7);
         postInvalidate();
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.visual.view.IPairingCodeInterface
-    public void setBottomSelectedColor(int i10) {
-        this.mBottomSelectedColor = getColor(i10);
+    public void setBottomSelectedColor(int i7) {
+        this.mBottomSelectedColor = getColor(i7);
         postInvalidate();
     }
 
@@ -259,8 +259,8 @@ public class PairingCodeEditText extends EditText implements IPairingCodeInterfa
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.visual.view.IPairingCodeInterface
-    public void setFigures(int i10) {
-        this.mFigures = i10;
+    public void setFigures(int i7) {
+        this.mFigures = i7;
         postInvalidate();
     }
 
@@ -270,14 +270,14 @@ public class PairingCodeEditText extends EditText implements IPairingCodeInterfa
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.visual.view.IPairingCodeInterface
-    public void setPairingCodeMargin(int i10) {
-        this.mPairingCodeMargin = i10;
+    public void setPairingCodeMargin(int i7) {
+        this.mPairingCodeMargin = i7;
         postInvalidate();
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.visual.view.IPairingCodeInterface
-    public void setSelectedBackgroundColor(int i10) {
-        this.mSelectedBackgroundColor = getColor(i10);
+    public void setSelectedBackgroundColor(int i7) {
+        this.mSelectedBackgroundColor = getColor(i7);
         postInvalidate();
     }
 
@@ -292,8 +292,8 @@ public class PairingCodeEditText extends EditText implements IPairingCodeInterfa
         this(context, attributeSet, 0);
     }
 
-    public PairingCodeEditText(Context context, AttributeSet attributeSet, int i10) {
-        super(context, attributeSet, i10);
+    public PairingCodeEditText(Context context, AttributeSet attributeSet, int i7) {
+        super(context, attributeSet, i7);
         this.mCurrentPosition = 0;
         this.mEachRectLength = 0;
         initAttrs();

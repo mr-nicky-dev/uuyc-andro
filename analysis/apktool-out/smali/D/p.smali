@@ -1,6 +1,6 @@
 .class public interface abstract LD/p;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
@@ -13,10 +13,10 @@
 .method public abstract d()LD/o;
 .end method
 
-.method public abstract i()LD/m;
+.method public abstract f()LD/m;
 .end method
 
-.method public n()Landroid/hardware/camera2/CaptureResult;
+.method public h()Landroid/hardware/camera2/CaptureResult;
     .locals 1
 
     .line 1
@@ -26,5 +26,5 @@
     return-object v0
 .end method
 
-.method public abstract o()LD/n;
+.method public abstract i()LD/n;
 .end method

@@ -7,7 +7,7 @@ import android.util.Log;
 import java.lang.reflect.InvocationTargetException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PushU3d {
     public static final String CALLBACKTYPE_onInitFailed = "onNgPushInitFailed";
@@ -20,11 +20,11 @@ public class PushU3d {
         PushManager.bindAccount(str, Boolean.valueOf(z), Boolean.valueOf(z2));
     }
 
-    public static void callback(String str, int i10, Object obj) {
+    public static void callback(String str, int i7, Object obj) {
         try {
             JSONObject jSONObject = new JSONObject();
             jSONObject.put("callbackType", str);
-            jSONObject.put("code", i10);
+            jSONObject.put("code", i7);
             jSONObject.put("data", obj);
             unity3dSendMessage(jSONObject.toString());
         } catch (Throwable th) {
@@ -125,8 +125,8 @@ public class PushU3d {
         PushManager.setOnFront(z);
     }
 
-    public static void setPermissionPromptTimes(Context context, int i10) {
-        PushManager.setPermissionPromptTimes(context, i10);
+    public static void setPermissionPromptTimes(Context context, int i7) {
+        PushManager.setPermissionPromptTimes(context, i7);
     }
 
     public static void setPushAddr(String str) {

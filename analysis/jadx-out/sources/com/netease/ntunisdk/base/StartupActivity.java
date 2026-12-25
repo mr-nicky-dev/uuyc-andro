@@ -12,15 +12,15 @@ import android.widget.ImageView;
 import android.widget.RelativeLayout;
 import android.widget.VideoView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Deprecated
 public class StartupActivity extends Activity {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static StartupFinishListener f27833a;
+    public static StartupFinishListener f27062a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface StartupFinishListener {
         void finishListener();
     }
@@ -70,8 +70,8 @@ public class StartupActivity extends Activity {
             relativeLayout.addView(videoView, layoutParams2);
             videoView.setOnErrorListener(new MediaPlayer.OnErrorListener() { // from class: com.netease.ntunisdk.base.StartupActivity.3
                 @Override // android.media.MediaPlayer.OnErrorListener
-                public final boolean onError(MediaPlayer mediaPlayer, int i10, int i11) {
-                    UniSdkUtils.i("UniSDK Base", "MediaPlayer error what : " + i10 + " extra : " + i11);
+                public final boolean onError(MediaPlayer mediaPlayer, int i7, int i10) {
+                    UniSdkUtils.i("UniSDK Base", "MediaPlayer error what : " + i7 + " extra : " + i10);
                     return true;
                 }
             });
@@ -116,13 +116,13 @@ public class StartupActivity extends Activity {
     @Override // android.app.Activity
     public void onDestroy() {
         super.onDestroy();
-        StartupFinishListener startupFinishListener = f27833a;
+        StartupFinishListener startupFinishListener = f27062a;
         if (startupFinishListener != null) {
             startupFinishListener.finishListener();
         }
     }
 
-    public static void popStartup(Context context, final StartupFinishListener startupFinishListener, int i10) {
+    public static void popStartup(Context context, final StartupFinishListener startupFinishListener, int i7) {
         StartupDialog.popStartup(context, new StartupDialog.StartupFinishListener() { // from class: com.netease.ntunisdk.base.StartupActivity.2
             @Override // com.netease.ntunisdk.base.StartupDialog.StartupFinishListener
             public final void finishListener() {
@@ -131,6 +131,6 @@ public class StartupActivity extends Activity {
                     startupFinishListener2.finishListener();
                 }
             }
-        }, i10);
+        }, i7);
     }
 }

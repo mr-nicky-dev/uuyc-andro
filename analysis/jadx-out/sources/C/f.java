@@ -2,53 +2,54 @@ package C;
 
 import A0.AbstractC0055b;
 import B.A;
-import B.C0120n;
-import B.InterfaceC0131z;
-import B.a0;
-import B.k0;
+import B.C0089n;
+import B.InterfaceC0100z;
+import B.Z;
+import B.j0;
 import D.W;
+import D5.h;
+import Qf.l;
 import android.util.Log;
-import androidx.leanback.widget.AbstractC1178f0;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class f implements InterfaceC0131z {
+public final class f implements InterfaceC0100z {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public p143jd.d f3090b;
+    public p253r8.a f2809b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final ArrayList f3091c;
+    public final ArrayList f2810c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final ArrayDeque f3089a = new ArrayDeque();
+    public final ArrayDeque f2808a = new ArrayDeque();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public boolean f3092d = false;
+    public boolean f2811d = false;
 
-    public f(a0 a0Var) {
-        AbstractC1178f0.f();
-        this.f3091c = new ArrayList();
+    public f(Z z) {
+        p321w7.c.i();
+        this.f2810c = new ArrayList();
     }
 
-    @Override // B.InterfaceC0131z
+    @Override // B.InterfaceC0100z
     public final void a(A a10) {
-        p179m5.b.N().execute(new A.d(5, this));
+        l.p().execute(new A.d(4, this));
     }
 
     public final void b() {
-        AbstractC1178f0.f();
-        new C0120n("Camera is closed.", (Throwable) null);
-        ArrayDeque arrayDeque = this.f3089a;
+        p321w7.c.i();
+        new C0089n("Camera is closed.", (Throwable) null);
+        ArrayDeque arrayDeque = this.f2808a;
         Iterator it = arrayDeque.iterator();
         if (it.hasNext()) {
             throw AbstractC0055b.h(it);
         }
         arrayDeque.clear();
-        Iterator it2 = new ArrayList(this.f3091c).iterator();
+        Iterator it2 = new ArrayList(this.f2810c).iterator();
         if (it2.hasNext()) {
             AbstractC0055b.t(it2.next());
             throw null;
@@ -56,28 +57,28 @@ public final class f implements InterfaceC0131z {
     }
 
     public final void c() {
-        int iN;
-        AbstractC1178f0.f();
+        int iV;
+        p321w7.c.i();
         Log.d("TakePictureManager", "Issue the next TakePictureRequest.");
-        if (this.f3092d) {
+        if (this.f2811d) {
             Log.d("TakePictureManager", "The class is paused.");
             return;
         }
-        p143jd.d dVar = this.f3090b;
-        dVar.getClass();
-        AbstractC1178f0.f();
-        U3.e eVar = (U3.e) dVar.f39680b;
-        eVar.getClass();
-        AbstractC1178f0.f();
-        p059de.e.k("The ImageReader is not initialized.", ((k0) eVar.f13248b) != null);
-        k0 k0Var = (k0) eVar.f13248b;
-        synchronized (k0Var.f1834c) {
-            iN = ((W) k0Var.f1835d).n() - k0Var.f1832a;
+        p253r8.a aVar = this.f2809b;
+        aVar.getClass();
+        p321w7.c.i();
+        U3.c cVar = (U3.c) aVar.f44856b;
+        cVar.getClass();
+        p321w7.c.i();
+        h.x("The ImageReader is not initialized.", ((j0) cVar.f13737b) != null);
+        j0 j0Var = (j0) cVar.f13737b;
+        synchronized (j0Var.f1878c) {
+            iV = ((W) j0Var.f1879d).v() - j0Var.f1876a;
         }
-        if (iN == 0) {
+        if (iV == 0) {
             Log.d("TakePictureManager", "Too many acquire images. Close image to be able to process next.");
         } else {
-            if (this.f3089a.poll() != null) {
+            if (this.f2808a.poll() != null) {
                 throw new ClassCastException();
             }
             Log.d("TakePictureManager", "No new request.");

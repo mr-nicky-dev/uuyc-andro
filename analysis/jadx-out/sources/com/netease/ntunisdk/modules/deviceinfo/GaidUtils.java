@@ -23,7 +23,7 @@ import java.util.Random;
 import java.util.UUID;
 import java.util.concurrent.LinkedBlockingQueue;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class GaidUtils implements Runnable {
     private static final String KEY_GAID_CACHED = "gaid_cached";
@@ -38,7 +38,7 @@ public class GaidUtils implements Runnable {
     private static boolean sHasCheckedAmazonAd = false;
     private static boolean sHasInstalledAmazonAd = false;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class AdvertisingInterface implements IInterface {
         private IBinder binder;
 
@@ -87,7 +87,7 @@ public class GaidUtils implements Runnable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface Callback {
         void done(String str);
     }
@@ -221,7 +221,7 @@ public class GaidUtils implements Runnable {
             try {
                 Random random = new Random();
                 StringBuilder sb2 = new StringBuilder();
-                for (int i10 = 0; i10 < 16; i10++) {
+                for (int i7 = 0; i7 < 16; i7++) {
                     int iNextInt = random.nextInt(2);
                     if (iNextInt == 0) {
                         sb2.append((char) Math.round((Math.random() * 25.0d) + 97.0d));
@@ -309,7 +309,7 @@ public class GaidUtils implements Runnable {
         return getCachedFakeGaid(context);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class AdvertisingConnection implements ServiceConnection {
         private final LinkedBlockingQueue<IBinder> queue;
         boolean retrieved;

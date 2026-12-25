@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/push/TransportRPC$Data;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -20,7 +20,7 @@
     }
 .end annotation
 
-.annotation runtime Lwf/h;
+.annotation runtime Lyf/h;
 .end annotation
 
 
@@ -33,7 +33,7 @@
 # instance fields
 .field private final callId:Ljava/lang/String;
 
-.field private final data:LBf/z;
+.field private final data:LDf/z;
 
 .field private final needResponse:Z
 
@@ -52,7 +52,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/remote/streamer/push/TransportRPC$Data$Companion;-><init>(LOe/f;)V
+    invoke-direct {v0, v1}, Lcom/remote/streamer/push/TransportRPC$Data$Companion;-><init>(LQe/f;)V
 
     .line 5
     .line 6
@@ -72,7 +72,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(ILjava/lang/String;Ljava/lang/String;ZLBf/z;LAf/e0;)V
+.method public synthetic constructor <init>(ILjava/lang/String;Ljava/lang/String;ZLDf/z;LCf/e0;)V
     .locals 2
 
     and-int/lit8 p6, p1, 0x7
@@ -96,37 +96,37 @@
 
     if-nez p1, :cond_0
 
-    iput-object v0, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LBf/z;
+    iput-object v0, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LDf/z;
 
     return-void
 
     :cond_0
-    iput-object p5, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LBf/z;
+    iput-object p5, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LDf/z;
 
     return-void
 
     :cond_1
     sget-object p2, Lcom/remote/streamer/push/TransportRPC$Data$$serializer;->INSTANCE:Lcom/remote/streamer/push/TransportRPC$Data$$serializer;
 
-    invoke-virtual {p2}, Lcom/remote/streamer/push/TransportRPC$Data$$serializer;->getDescriptor()Lyf/g;
+    invoke-virtual {p2}, Lcom/remote/streamer/push/TransportRPC$Data$$serializer;->getDescriptor()LAf/g;
 
     move-result-object p2
 
-    invoke-static {p1, v1, p2}, LAf/T;->g(IILyf/g;)V
+    invoke-static {p1, v1, p2}, LCf/T;->g(IILAf/g;)V
 
     throw v0
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;ZLBf/z;)V
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;ZLDf/z;)V
     .locals 1
 
     const-string v0, "p"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "callId"
 
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -141,12 +141,12 @@
     iput-boolean p3, p0, Lcom/remote/streamer/push/TransportRPC$Data;->needResponse:Z
 
     .line 6
-    iput-object p4, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LBf/z;
+    iput-object p4, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LDf/z;
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/String;ZLBf/z;ILOe/f;)V
+.method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/String;ZLDf/z;ILQe/f;)V
     .locals 0
 
     and-int/lit8 p5, p5, 0x8
@@ -157,12 +157,12 @@
 
     .line 7
     :cond_0
-    invoke-direct {p0, p1, p2, p3, p4}, Lcom/remote/streamer/push/TransportRPC$Data;-><init>(Ljava/lang/String;Ljava/lang/String;ZLBf/z;)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/remote/streamer/push/TransportRPC$Data;-><init>(Ljava/lang/String;Ljava/lang/String;ZLDf/z;)V
 
     return-void
 .end method
 
-.method public static synthetic copy$default(Lcom/remote/streamer/push/TransportRPC$Data;Ljava/lang/String;Ljava/lang/String;ZLBf/z;ILjava/lang/Object;)Lcom/remote/streamer/push/TransportRPC$Data;
+.method public static synthetic copy$default(Lcom/remote/streamer/push/TransportRPC$Data;Ljava/lang/String;Ljava/lang/String;ZLDf/z;ILjava/lang/Object;)Lcom/remote/streamer/push/TransportRPC$Data;
     .locals 0
 
     .line 1
@@ -213,12 +213,12 @@
 
     .line 22
     .line 23
-    iget-object p4, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LBf/z;
+    iget-object p4, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LDf/z;
 
     .line 24
     .line 25
     :cond_3
-    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/remote/streamer/push/TransportRPC$Data;->copy(Ljava/lang/String;Ljava/lang/String;ZLBf/z;)Lcom/remote/streamer/push/TransportRPC$Data;
+    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/remote/streamer/push/TransportRPC$Data;->copy(Ljava/lang/String;Ljava/lang/String;ZLDf/z;)Lcom/remote/streamer/push/TransportRPC$Data;
 
     .line 26
     .line 27
@@ -257,7 +257,7 @@
     return-void
 .end method
 
-.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/TransportRPC$Data;Lzf/b;Lyf/g;)V
+.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/TransportRPC$Data;LBf/b;LAf/g;)V
     .locals 2
 
     .line 1
@@ -268,7 +268,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p1, p2, v0, v1}, Lzf/b;->m(Lyf/g;ILjava/lang/String;)V
+    invoke-interface {p1, p2, v0, v1}, LBf/b;->k(LAf/g;ILjava/lang/String;)V
 
     .line 5
     .line 6
@@ -280,7 +280,7 @@
 
     .line 9
     .line 10
-    invoke-interface {p1, p2, v0, v1}, Lzf/b;->m(Lyf/g;ILjava/lang/String;)V
+    invoke-interface {p1, p2, v0, v1}, LBf/b;->k(LAf/g;ILjava/lang/String;)V
 
     .line 11
     .line 12
@@ -292,12 +292,12 @@
 
     .line 15
     .line 16
-    invoke-interface {p1, p2, v0, v1}, Lzf/b;->q(Lyf/g;IZ)V
+    invoke-interface {p1, p2, v0, v1}, LBf/b;->w(LAf/g;IZ)V
 
     .line 17
     .line 18
     .line 19
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 20
     .line 21
@@ -313,7 +313,7 @@
 
     .line 26
     :cond_0
-    iget-object v0, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LBf/z;
+    iget-object v0, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LDf/z;
 
     .line 27
     .line 28
@@ -322,18 +322,18 @@
     .line 29
     .line 30
     :goto_0
-    sget-object v0, LBf/B;->a:LBf/B;
+    sget-object v0, LDf/C;->a:LDf/C;
 
     .line 31
     .line 32
-    iget-object p0, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LBf/z;
+    iget-object p0, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LDf/z;
 
     .line 33
     .line 34
     const/4 v1, 0x3
 
     .line 35
-    invoke-interface {p1, p2, v1, v0, p0}, Lzf/b;->p(Lyf/g;ILwf/b;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, v1, v0, p0}, LBf/b;->A(LAf/g;ILyf/b;Ljava/lang/Object;)V
 
     .line 36
     .line 37
@@ -377,18 +377,18 @@
     return v0
 .end method
 
-.method public final component4()LBf/z;
+.method public final component4()LDf/z;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LBf/z;
+    iget-object v0, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LDf/z;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final copy(Ljava/lang/String;Ljava/lang/String;ZLBf/z;)Lcom/remote/streamer/push/TransportRPC$Data;
+.method public final copy(Ljava/lang/String;Ljava/lang/String;ZLDf/z;)Lcom/remote/streamer/push/TransportRPC$Data;
     .locals 1
 
     .line 1
@@ -396,7 +396,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -405,7 +405,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -414,7 +414,7 @@
 
     .line 12
     .line 13
-    invoke-direct {v0, p1, p2, p3, p4}, Lcom/remote/streamer/push/TransportRPC$Data;-><init>(Ljava/lang/String;Ljava/lang/String;ZLBf/z;)V
+    invoke-direct {v0, p1, p2, p3, p4}, Lcom/remote/streamer/push/TransportRPC$Data;-><init>(Ljava/lang/String;Ljava/lang/String;ZLDf/z;)V
 
     .line 14
     .line 15
@@ -464,7 +464,7 @@
 
     .line 16
     .line 17
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
@@ -488,7 +488,7 @@
 
     .line 27
     .line 28
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 29
     .line 30
@@ -520,15 +520,15 @@
 
     .line 42
     :cond_4
-    iget-object v1, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LBf/z;
+    iget-object v1, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LDf/z;
 
     .line 43
     .line 44
-    iget-object p1, p1, Lcom/remote/streamer/push/TransportRPC$Data;->data:LBf/z;
+    iget-object p1, p1, Lcom/remote/streamer/push/TransportRPC$Data;->data:LDf/z;
 
     .line 45
     .line 46
-    invoke-static {v1, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 47
     .line 48
@@ -558,11 +558,11 @@
     return-object v0
 .end method
 
-.method public final getData()LBf/z;
+.method public final getData()LDf/z;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LBf/z;
+    iget-object v0, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LDf/z;
 
     .line 2
     .line 3
@@ -638,7 +638,7 @@
     move-result v0
 
     .line 22
-    iget-object v1, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LBf/z;
+    iget-object v1, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LDf/z;
 
     .line 23
     .line 24
@@ -653,7 +653,7 @@
 
     .line 28
     :cond_0
-    iget-object v1, v1, LBf/z;->a:Ljava/util/Map;
+    iget-object v1, v1, LDf/z;->a:Ljava/util/Map;
 
     .line 29
     .line 30
@@ -688,7 +688,7 @@
 
     .line 6
     .line 7
-    iget-object v3, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LBf/z;
+    iget-object v3, p0, Lcom/remote/streamer/push/TransportRPC$Data;->data:LDf/z;
 
     .line 8
     .line 9

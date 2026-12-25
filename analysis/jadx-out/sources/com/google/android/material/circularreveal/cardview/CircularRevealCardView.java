@@ -2,9 +2,9 @@ package com.google.android.material.circularreveal.cardview;
 
 import android.graphics.drawable.Drawable;
 import com.google.android.material.card.MaterialCardView;
-import p338x6.a;
+import p337x6.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class CircularRevealCardView extends MaterialCardView {
     public Drawable getCircularRevealOverlayDrawable() {
@@ -23,7 +23,7 @@ public class CircularRevealCardView extends MaterialCardView {
         throw null;
     }
 
-    public void setCircularRevealScrimColor(int i10) {
+    public void setCircularRevealScrimColor(int i7) {
         throw null;
     }
 

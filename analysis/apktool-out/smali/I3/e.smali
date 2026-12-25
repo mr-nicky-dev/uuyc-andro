@@ -1,9 +1,9 @@
 .class public final LI3/e;
-.super LOe/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # static fields
@@ -22,7 +22,7 @@
     const/4 v1, 0x1
 
     .line 4
-    invoke-direct {v0, v1}, LOe/l;-><init>(I)V
+    invoke-direct {v0, v1}, LQe/l;-><init>(I)V
 
     .line 5
     .line 6
@@ -36,7 +36,7 @@
 
 
 # virtual methods
-.method public final b(Landroidx/window/sidecar/SidecarDisplayFeature;)Ljava/lang/Boolean;
+.method public final a(Landroidx/window/sidecar/SidecarDisplayFeature;)Ljava/lang/Boolean;
     .locals 2
 
     .line 1
@@ -44,7 +44,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -124,7 +124,7 @@
     return-object p1
 .end method
 
-.method public final bridge synthetic e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final bridge synthetic f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
     .line 1
@@ -132,7 +132,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1}, LI3/e;->b(Landroidx/window/sidecar/SidecarDisplayFeature;)Ljava/lang/Boolean;
+    invoke-virtual {p0, p1}, LI3/e;->a(Landroidx/window/sidecar/SidecarDisplayFeature;)Ljava/lang/Boolean;
 
     .line 4
     .line 5

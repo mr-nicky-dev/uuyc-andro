@@ -8,12 +8,11 @@ import android.os.Build;
 import android.os.Bundle;
 import android.os.Process;
 import android.util.Log;
+import d3.c;
+import d3.e;
 import java.io.File;
-import p050d3.c;
-import p050d3.e;
-import p279t8.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ProfileInstallReceiver extends BroadcastReceiver {
     @Override // android.content.BroadcastReceiver
@@ -24,7 +23,7 @@ public class ProfileInstallReceiver extends BroadcastReceiver {
         }
         String action = intent.getAction();
         if ("androidx.profileinstaller.action.INSTALL_PROFILE".equals(action)) {
-            e.t(context, new c(0), new b(this), true);
+            e.t(context, new c(0), new j8.c(16, this), true);
             return;
         }
         if ("androidx.profileinstaller.action.SKIP_FILE".equals(action)) {
@@ -40,13 +39,13 @@ public class ProfileInstallReceiver extends BroadcastReceiver {
                     }
                     return;
                 }
-                b bVar = new b(this);
+                j8.c cVar = new j8.c(16, this);
                 try {
                     e.e(context.getPackageManager().getPackageInfo(context.getApplicationContext().getPackageName(), 0), context.getFilesDir());
-                    bVar.g(10, null);
+                    cVar.j(10, null);
                     return;
                 } catch (PackageManager.NameNotFoundException e5) {
-                    bVar.g(7, e5);
+                    cVar.j(7, e5);
                     return;
                 }
             }
@@ -62,21 +61,21 @@ public class ProfileInstallReceiver extends BroadcastReceiver {
             return;
         }
         String string2 = extras.getString("EXTRA_BENCHMARK_OPERATION");
-        b bVar2 = new b(this);
+        j8.c cVar2 = new j8.c(16, this);
         if ("DROP_SHADER_CACHE".equals(string2)) {
             if (e.c(Build.VERSION.SDK_INT >= 34 ? context.createDeviceProtectedStorageContext().getCacheDir() : context.createDeviceProtectedStorageContext().getCodeCacheDir())) {
-                bVar2.g(14, null);
+                cVar2.j(14, null);
                 return;
             } else {
-                bVar2.g(15, null);
+                cVar2.j(15, null);
                 return;
             }
         }
         if (!"SAVE_PROFILE".equals(string2)) {
-            bVar2.g(16, null);
+            cVar2.j(16, null);
         } else {
             Process.sendSignal(extras.getInt("EXTRA_PID", Process.myPid()), 10);
-            bVar2.g(12, null);
+            cVar2.j(12, null);
         }
     }
 }

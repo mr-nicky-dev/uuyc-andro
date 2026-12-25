@@ -1,6 +1,6 @@
 package com.google.android.material.textfield;
 
-import B9.ViewOnFocusChangeListenerC0178h;
+import C9.ViewOnFocusChangeListenerC0206g;
 import android.animation.AnimatorSet;
 import android.animation.TimeInterpolator;
 import android.animation.ValueAnimator;
@@ -9,46 +9,46 @@ import android.widget.EditText;
 import com.google.android.material.internal.CheckableImageButton;
 import com.netease.uuremote.R;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b extends i {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final int f24164e;
+    public final int f23396e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final int f24165f;
+    public final int f23397f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final TimeInterpolator f24166g;
+    public final TimeInterpolator f23398g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final TimeInterpolator f24167h;
+    public final TimeInterpolator f23399h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public EditText f24168i;
+    public EditText f23400i;
     public final T6.a j;
-    public final ViewOnFocusChangeListenerC0178h k;
+    public final ViewOnFocusChangeListenerC0206g k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public AnimatorSet f24169l;
+    public AnimatorSet f23401l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public ValueAnimator f24170m;
+    public ValueAnimator f23402m;
 
     public b(EndCompoundLayout endCompoundLayout) {
         super(endCompoundLayout);
         this.j = new T6.a(0, this);
-        this.k = new ViewOnFocusChangeListenerC0178h(1, this);
-        this.f24164e = Yf.a.A(endCompoundLayout.getContext(), R.attr.motionDurationShort3, 100);
-        this.f24165f = Yf.a.A(endCompoundLayout.getContext(), R.attr.motionDurationShort3, 150);
-        this.f24166g = Yf.a.B(endCompoundLayout.getContext(), R.attr.motionEasingLinearInterpolator, p166l6.a.f41050a);
-        this.f24167h = Yf.a.B(endCompoundLayout.getContext(), R.attr.motionEasingEmphasizedInterpolator, p166l6.a.f41053d);
+        this.k = new ViewOnFocusChangeListenerC0206g(1, this);
+        this.f23396e = p179m5.b.O(endCompoundLayout.getContext(), R.attr.motionDurationShort3, 100);
+        this.f23397f = p179m5.b.O(endCompoundLayout.getContext(), R.attr.motionDurationShort3, 150);
+        this.f23398g = p179m5.b.P(endCompoundLayout.getContext(), R.attr.motionEasingLinearInterpolator, p165l6.a.f40777a);
+        this.f23399h = p179m5.b.P(endCompoundLayout.getContext(), R.attr.motionEasingEmphasizedInterpolator, p165l6.a.f40780d);
     }
 
     @Override // com.google.android.material.textfield.i
     public final void a() {
-        if (this.f24191b.f24066p != null) {
+        if (this.f23423b.f23297p != null) {
             return;
         }
         s(t());
@@ -81,13 +81,13 @@ public final class b extends i {
 
     @Override // com.google.android.material.textfield.i
     public final void l(EditText editText) {
-        this.f24168i = editText;
-        this.f24190a.setEndIconVisible(t());
+        this.f23400i = editText;
+        this.f23422a.setEndIconVisible(t());
     }
 
     @Override // com.google.android.material.textfield.i
     public final void o(boolean z) {
-        if (this.f24191b.f24066p == null) {
+        if (this.f23423b.f23297p == null) {
             return;
         }
         s(z);
@@ -96,31 +96,31 @@ public final class b extends i {
     @Override // com.google.android.material.textfield.i
     public final void q() {
         ValueAnimator valueAnimatorOfFloat = ValueAnimator.ofFloat(0.8f, 1.0f);
-        valueAnimatorOfFloat.setInterpolator(this.f24167h);
-        valueAnimatorOfFloat.setDuration(this.f24165f);
-        final int i10 = 1;
+        valueAnimatorOfFloat.setInterpolator(this.f23399h);
+        valueAnimatorOfFloat.setDuration(this.f23397f);
+        final int i7 = 1;
         valueAnimatorOfFloat.addUpdateListener(new ValueAnimator.AnimatorUpdateListener(this) { // from class: T6.b
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ com.google.android.material.textfield.b f13034b;
+            public final /* synthetic */ com.google.android.material.textfield.b f13534b;
 
             {
-                this.f13034b = this;
+                this.f13534b = this;
             }
 
             @Override // android.animation.ValueAnimator.AnimatorUpdateListener
             public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-                switch (i10) {
+                switch (i7) {
                     case 0:
-                        com.google.android.material.textfield.b bVar = this.f13034b;
+                        com.google.android.material.textfield.b bVar = this.f13534b;
                         bVar.getClass();
-                        bVar.f24193d.setAlpha(((Float) valueAnimator.getAnimatedValue()).floatValue());
+                        bVar.f23425d.setAlpha(((Float) valueAnimator.getAnimatedValue()).floatValue());
                         break;
                     default:
-                        com.google.android.material.textfield.b bVar2 = this.f13034b;
+                        com.google.android.material.textfield.b bVar2 = this.f13534b;
                         bVar2.getClass();
                         float fFloatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                        CheckableImageButton checkableImageButton = bVar2.f24193d;
+                        CheckableImageButton checkableImageButton = bVar2.f23425d;
                         checkableImageButton.setScaleX(fFloatValue);
                         checkableImageButton.setScaleY(fFloatValue);
                         break;
@@ -128,33 +128,33 @@ public final class b extends i {
             }
         });
         ValueAnimator valueAnimatorOfFloat2 = ValueAnimator.ofFloat(0.0f, 1.0f);
-        TimeInterpolator timeInterpolator = this.f24166g;
+        TimeInterpolator timeInterpolator = this.f23398g;
         valueAnimatorOfFloat2.setInterpolator(timeInterpolator);
-        int i11 = this.f24164e;
-        valueAnimatorOfFloat2.setDuration(i11);
-        final int i12 = 0;
+        int i10 = this.f23396e;
+        valueAnimatorOfFloat2.setDuration(i10);
+        final int i11 = 0;
         valueAnimatorOfFloat2.addUpdateListener(new ValueAnimator.AnimatorUpdateListener(this) { // from class: T6.b
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ com.google.android.material.textfield.b f13034b;
+            public final /* synthetic */ com.google.android.material.textfield.b f13534b;
 
             {
-                this.f13034b = this;
+                this.f13534b = this;
             }
 
             @Override // android.animation.ValueAnimator.AnimatorUpdateListener
             public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-                switch (i12) {
+                switch (i11) {
                     case 0:
-                        com.google.android.material.textfield.b bVar = this.f13034b;
+                        com.google.android.material.textfield.b bVar = this.f13534b;
                         bVar.getClass();
-                        bVar.f24193d.setAlpha(((Float) valueAnimator.getAnimatedValue()).floatValue());
+                        bVar.f23425d.setAlpha(((Float) valueAnimator.getAnimatedValue()).floatValue());
                         break;
                     default:
-                        com.google.android.material.textfield.b bVar2 = this.f13034b;
+                        com.google.android.material.textfield.b bVar2 = this.f13534b;
                         bVar2.getClass();
                         float fFloatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                        CheckableImageButton checkableImageButton = bVar2.f24193d;
+                        CheckableImageButton checkableImageButton = bVar2.f23425d;
                         checkableImageButton.setScaleX(fFloatValue);
                         checkableImageButton.setScaleY(fFloatValue);
                         break;
@@ -162,59 +162,59 @@ public final class b extends i {
             }
         });
         AnimatorSet animatorSet = new AnimatorSet();
-        this.f24169l = animatorSet;
+        this.f23401l = animatorSet;
         animatorSet.playTogether(valueAnimatorOfFloat, valueAnimatorOfFloat2);
-        this.f24169l.addListener(new a(this, i12));
+        this.f23401l.addListener(new a(this, i11));
         ValueAnimator valueAnimatorOfFloat3 = ValueAnimator.ofFloat(1.0f, 0.0f);
         valueAnimatorOfFloat3.setInterpolator(timeInterpolator);
-        valueAnimatorOfFloat3.setDuration(i11);
+        valueAnimatorOfFloat3.setDuration(i10);
         valueAnimatorOfFloat3.addUpdateListener(new ValueAnimator.AnimatorUpdateListener(this) { // from class: T6.b
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ com.google.android.material.textfield.b f13034b;
+            public final /* synthetic */ com.google.android.material.textfield.b f13534b;
 
             {
-                this.f13034b = this;
+                this.f13534b = this;
             }
 
             @Override // android.animation.ValueAnimator.AnimatorUpdateListener
             public final void onAnimationUpdate(ValueAnimator valueAnimator) {
-                switch (i12) {
+                switch (i11) {
                     case 0:
-                        com.google.android.material.textfield.b bVar = this.f13034b;
+                        com.google.android.material.textfield.b bVar = this.f13534b;
                         bVar.getClass();
-                        bVar.f24193d.setAlpha(((Float) valueAnimator.getAnimatedValue()).floatValue());
+                        bVar.f23425d.setAlpha(((Float) valueAnimator.getAnimatedValue()).floatValue());
                         break;
                     default:
-                        com.google.android.material.textfield.b bVar2 = this.f13034b;
+                        com.google.android.material.textfield.b bVar2 = this.f13534b;
                         bVar2.getClass();
                         float fFloatValue = ((Float) valueAnimator.getAnimatedValue()).floatValue();
-                        CheckableImageButton checkableImageButton = bVar2.f24193d;
+                        CheckableImageButton checkableImageButton = bVar2.f23425d;
                         checkableImageButton.setScaleX(fFloatValue);
                         checkableImageButton.setScaleY(fFloatValue);
                         break;
                 }
             }
         });
-        this.f24170m = valueAnimatorOfFloat3;
-        valueAnimatorOfFloat3.addListener(new a(this, i10));
+        this.f23402m = valueAnimatorOfFloat3;
+        valueAnimatorOfFloat3.addListener(new a(this, i7));
     }
 
     @Override // com.google.android.material.textfield.i
     public final void r() {
-        EditText editText = this.f24168i;
+        EditText editText = this.f23400i;
         if (editText != null) {
             editText.post(new A.d(26, this));
         }
     }
 
     public final void s(boolean z) {
-        boolean z2 = this.f24191b.d() == z;
-        if (z && !this.f24169l.isRunning()) {
-            this.f24170m.cancel();
-            this.f24169l.start();
+        boolean z2 = this.f23423b.d() == z;
+        if (z && !this.f23401l.isRunning()) {
+            this.f23402m.cancel();
+            this.f23401l.start();
             if (z2) {
-                this.f24169l.end();
+                this.f23401l.end();
                 return;
             }
             return;
@@ -222,17 +222,17 @@ public final class b extends i {
         if (z) {
             return;
         }
-        this.f24169l.cancel();
-        this.f24170m.start();
+        this.f23401l.cancel();
+        this.f23402m.start();
         if (z2) {
-            this.f24170m.end();
+            this.f23402m.end();
         }
     }
 
     public final boolean t() {
-        EditText editText = this.f24168i;
+        EditText editText = this.f23400i;
         if (editText != null) {
-            return (editText.hasFocus() || this.f24193d.hasFocus()) && this.f24168i.getText().length() > 0;
+            return (editText.hasFocus() || this.f23425d.hasFocus()) && this.f23400i.getText().length() > 0;
         }
         return false;
     }

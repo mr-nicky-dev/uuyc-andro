@@ -1,6 +1,6 @@
 .class Landroid/support/v4/media/MediaBrowserCompat$SearchResultReceiver;
 .super Landroid/support/v4/os/ResultReceiver;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
@@ -8,7 +8,7 @@
     .locals 4
 
     .line 1
-    invoke-static {p2}, Landroid/support/v4/media/session/f;->s(Landroid/os/Bundle;)V
+    invoke-static {p2}, Landroid/support/v4/media/session/f;->y(Landroid/os/Bundle;)V
 
     .line 2
     .line 3

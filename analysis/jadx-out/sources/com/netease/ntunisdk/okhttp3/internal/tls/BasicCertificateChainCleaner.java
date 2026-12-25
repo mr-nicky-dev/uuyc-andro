@@ -8,7 +8,7 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 import javax.net.ssl.SSLPeerUnverifiedException;
-import p109h8.e;
+import p112h8.e;
 
 /* JADX INFO: loaded from: classes.dex */
 public final class BasicCertificateChainCleaner extends CertificateChainCleaner {
@@ -38,7 +38,7 @@ public final class BasicCertificateChainCleaner extends CertificateChainCleaner 
         ArrayList arrayList = new ArrayList();
         arrayList.add(arrayDeque.removeFirst());
         boolean z = false;
-        for (int i10 = 0; i10 < 9; i10++) {
+        for (int i7 = 0; i7 < 9; i7++) {
             X509Certificate x509Certificate2 = (X509Certificate) e.g(1, arrayList);
             X509Certificate x509CertificateFindByIssuerAndSignature = this.trustRootIndex.findByIssuerAndSignature(x509Certificate2);
             if (x509CertificateFindByIssuerAndSignature != null) {

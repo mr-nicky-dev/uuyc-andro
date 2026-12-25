@@ -14,40 +14,40 @@ import android.view.autofill.AutofillValue;
 import android.widget.EditText;
 import android.widget.TextView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @SuppressLint({"AppCompatCustomView"})
 public class GuidedActionEditText extends EditText implements N, H {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public M f19507a;
+    public M f20055a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public G f19508b;
+    public G f20056b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Drawable f19509c;
+    public final Drawable f20057c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final J f19510d;
+    public final J f20058d;
 
     public GuidedActionEditText(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, R.attr.editTextStyle);
-        this.f19509c = getBackground();
+        this.f20057c = getBackground();
         J j = new J();
-        this.f19510d = j;
+        this.f20058d = j;
         setBackground(j);
     }
 
     @Override // android.widget.TextView, android.view.View
     public final void autofill(AutofillValue autofillValue) {
         super.autofill(autofillValue);
-        G g10 = this.f19508b;
+        G g10 = this.f20056b;
         if (g10 == null) {
             return;
         }
-        F f10 = (F) ((C1191t) g10).f19780a;
-        f10.f19491m.s(f10, this);
+        F f10 = (F) ((C1223t) g10).f20329a;
+        f10.f20039m.b(f10, this);
         throw null;
     }
 
@@ -57,12 +57,12 @@ public class GuidedActionEditText extends EditText implements N, H {
     }
 
     @Override // android.widget.TextView, android.view.View
-    public final void onFocusChanged(boolean z, int i10, Rect rect) {
-        super.onFocusChanged(z, i10, rect);
+    public final void onFocusChanged(boolean z, int i7, Rect rect) {
+        super.onFocusChanged(z, i7, rect);
         if (z) {
-            setBackground(this.f19509c);
+            setBackground(this.f20057c);
         } else {
-            setBackground(this.f19510d);
+            setBackground(this.f20058d);
         }
         if (z) {
             return;
@@ -77,20 +77,20 @@ public class GuidedActionEditText extends EditText implements N, H {
     }
 
     @Override // android.widget.TextView, android.view.View
-    public final boolean onKeyPreIme(int i10, KeyEvent keyEvent) {
-        M m4 = this.f19507a;
+    public final boolean onKeyPreIme(int i7, KeyEvent keyEvent) {
+        M m4 = this.f20055a;
         boolean z = false;
         if (m4 != null) {
-            F f10 = (F) ((C) m4).f19477b;
-            if (i10 == 4 && keyEvent.getAction() == 1) {
-                f10.f19491m.t(f10, this);
+            F f10 = (F) ((C) m4).f20025b;
+            if (i7 == 4 && keyEvent.getAction() == 1) {
+                f10.f20039m.c(f10, this);
                 z = true;
-            } else if (i10 == 66 && keyEvent.getAction() == 1) {
-                f10.f19491m.s(f10, this);
+            } else if (i7 == 66 && keyEvent.getAction() == 1) {
+                f10.f20039m.b(f10, this);
                 throw null;
             }
         }
-        return !z ? super.onKeyPreIme(i10, keyEvent) : z;
+        return !z ? super.onKeyPreIme(i7, keyEvent) : z;
     }
 
     @Override // android.widget.TextView, android.view.View
@@ -103,16 +103,16 @@ public class GuidedActionEditText extends EditText implements N, H {
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(M3.w.B0(callback, this));
+        super.setCustomSelectionActionModeCallback(M3.u.N(callback, this));
     }
 
     @Override // androidx.leanback.widget.N
     public void setImeKeyListener(M m4) {
-        this.f19507a = m4;
+        this.f20055a = m4;
     }
 
     @Override // androidx.leanback.widget.H
     public void setOnAutofillListener(G g10) {
-        this.f19508b = g10;
+        this.f20056b = g10;
     }
 }

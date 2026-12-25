@@ -1,9 +1,9 @@
 .class public final synthetic Lr0/m;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/f;
+.implements LPe/f;
 
 
 # instance fields
@@ -11,9 +11,9 @@
 
 .field public final synthetic b:LS0/p;
 
-.field public final synthetic c:LB1/a0;
+.field public final synthetic c:LB1/Z;
 
-.field public final synthetic d:LNe/d;
+.field public final synthetic d:LPe/d;
 
 .field public final synthetic e:I
 
@@ -31,7 +31,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(LB1/g;LS0/p;LB1/a0;LNe/d;IZIILjava/util/Map;LZ0/s;I)V
+.method public synthetic constructor <init>(LB1/g;LS0/p;LB1/Z;LPe/d;IZIILjava/util/Map;LZ0/s;I)V
     .locals 0
 
     .line 1
@@ -48,11 +48,11 @@
 
     .line 7
     .line 8
-    iput-object p3, p0, Lr0/m;->c:LB1/a0;
+    iput-object p3, p0, Lr0/m;->c:LB1/Z;
 
     .line 9
     .line 10
-    iput-object p4, p0, Lr0/m;->d:LNe/d;
+    iput-object p4, p0, Lr0/m;->d:LPe/d;
 
     .line 11
     .line 12
@@ -133,11 +133,11 @@
 
     .line 20
     .line 21
-    iget-object v2, p0, Lr0/m;->c:LB1/a0;
+    iget-object v2, p0, Lr0/m;->c:LB1/Z;
 
     .line 22
     .line 23
-    iget-object v3, p0, Lr0/m;->d:LNe/d;
+    iget-object v3, p0, Lr0/m;->d:LPe/d;
 
     .line 24
     .line 25
@@ -165,12 +165,12 @@
 
     .line 36
     .line 37
-    invoke-static/range {v0 .. v11}, Lr0/M;->a(LB1/g;LS0/p;LB1/a0;LNe/d;IZIILjava/util/Map;LZ0/s;LF0/q;I)V
+    invoke-static/range {v0 .. v11}, Lr0/M;->a(LB1/g;LS0/p;LB1/Z;LPe/d;IZIILjava/util/Map;LZ0/s;LF0/q;I)V
 
     .line 38
     .line 39
     .line 40
-    sget-object p1, Lye/A;->a:Lye/A;
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 41
     .line 42

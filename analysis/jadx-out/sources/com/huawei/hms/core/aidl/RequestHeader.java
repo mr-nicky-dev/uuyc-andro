@@ -3,7 +3,7 @@ package com.huawei.hms.core.aidl;
 import com.huawei.hms.core.aidl.annotation.Packed;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class RequestHeader implements IMessageEntity {
 
@@ -48,8 +48,8 @@ public class RequestHeader implements IMessageEntity {
         return this.sessionId;
     }
 
-    public void setApiLevel(int i10) {
-        this.apiLevel = i10;
+    public void setApiLevel(int i7) {
+        this.apiLevel = i7;
     }
 
     public void setApiNameList(List<String> list) {
@@ -64,18 +64,18 @@ public class RequestHeader implements IMessageEntity {
         this.packageName = str;
     }
 
-    public void setSdkVersion(int i10) {
-        this.sdkVersion = i10;
+    public void setSdkVersion(int i7) {
+        this.sdkVersion = i7;
     }
 
     public void setSessionId(String str) {
         this.sessionId = str;
     }
 
-    public RequestHeader(String str, String str2, int i10, String str3) {
+    public RequestHeader(String str, String str2, int i7, String str3) {
         this.appId = str;
         this.packageName = str2;
-        this.sdkVersion = i10;
+        this.sdkVersion = i7;
         this.sessionId = str3;
     }
 }

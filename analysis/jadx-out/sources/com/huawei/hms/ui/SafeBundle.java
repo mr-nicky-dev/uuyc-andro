@@ -3,12 +3,12 @@ package com.huawei.hms.ui;
 import android.os.Bundle;
 import com.huawei.hms.base.ui.LogUtil;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SafeBundle {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final Bundle f26384a;
+    private final Bundle f25613a;
 
     public SafeBundle() {
         this(new Bundle());
@@ -16,7 +16,7 @@ public class SafeBundle {
 
     public boolean containsKey(String str) {
         try {
-            return this.f26384a.containsKey(str);
+            return this.f25613a.containsKey(str);
         } catch (Throwable unused) {
             LogUtil.e("SafeBundle", "containsKey exception. key:");
             return false;
@@ -25,7 +25,7 @@ public class SafeBundle {
 
     public Object get(String str) {
         try {
-            return this.f26384a.get(str);
+            return this.f25613a.get(str);
         } catch (Exception e5) {
             LogUtil.e("SafeBundle", "get exception: " + e5.getMessage(), true);
             return null;
@@ -33,7 +33,7 @@ public class SafeBundle {
     }
 
     public Bundle getBundle() {
-        return this.f26384a;
+        return this.f25613a;
     }
 
     public int getInt(String str) {
@@ -42,7 +42,7 @@ public class SafeBundle {
 
     public String getString(String str) {
         try {
-            return this.f26384a.getString(str);
+            return this.f25613a.getString(str);
         } catch (Throwable th) {
             LogUtil.e("SafeBundle", "getString exception: " + th.getMessage(), true);
             return "";
@@ -51,7 +51,7 @@ public class SafeBundle {
 
     public boolean isEmpty() {
         try {
-            return this.f26384a.isEmpty();
+            return this.f25613a.isEmpty();
         } catch (Exception unused) {
             LogUtil.e("SafeBundle", "isEmpty exception");
             return true;
@@ -60,7 +60,7 @@ public class SafeBundle {
 
     public int size() {
         try {
-            return this.f26384a.size();
+            return this.f25613a.size();
         } catch (Exception unused) {
             LogUtil.e("SafeBundle", "size exception");
             return 0;
@@ -68,25 +68,25 @@ public class SafeBundle {
     }
 
     public String toString() {
-        return this.f26384a.toString();
+        return this.f25613a.toString();
     }
 
     public SafeBundle(Bundle bundle) {
-        this.f26384a = bundle == null ? new Bundle() : bundle;
+        this.f25613a = bundle == null ? new Bundle() : bundle;
     }
 
-    public int getInt(String str, int i10) {
+    public int getInt(String str, int i7) {
         try {
-            return this.f26384a.getInt(str, i10);
+            return this.f25613a.getInt(str, i7);
         } catch (Throwable th) {
             LogUtil.e("SafeBundle", "getInt exception: " + th.getMessage(), true);
-            return i10;
+            return i7;
         }
     }
 
     public String getString(String str, String str2) {
         try {
-            return this.f26384a.getString(str, str2);
+            return this.f25613a.getString(str, str2);
         } catch (Exception e5) {
             LogUtil.e("SafeBundle", "getString exception: " + e5.getMessage(), true);
             return str2;

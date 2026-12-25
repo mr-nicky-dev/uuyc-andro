@@ -1,17 +1,19 @@
 package Y0;
 
-import p223p4.g;
-
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final long f15891a;
+    public final long f15885a;
 
-    public static long a(float f10, int i10, long j) {
-        float fIntBitsToFloat = (i10 & 1) != 0 ? Float.intBitsToFloat((int) (j >> 32)) : 0.0f;
-        if ((i10 & 2) != 0) {
+    public /* synthetic */ b(long j) {
+        this.f15885a = j;
+    }
+
+    public static long a(float f10, int i7, long j) {
+        float fIntBitsToFloat = (i7 & 1) != 0 ? Float.intBitsToFloat((int) (j >> 32)) : 0.0f;
+        if ((i7 & 2) != 0) {
             f10 = Float.intBitsToFloat((int) (j & 4294967295L));
         }
         return (((long) Float.floatToRawIntBits(fIntBitsToFloat)) << 32) | (((long) Float.floatToRawIntBits(f10)) & 4294967295L);
@@ -60,21 +62,21 @@ public final class b {
         if ((9223372034707292159L & j) == 9205357640488583168L) {
             return "Offset.Unspecified";
         }
-        return "Offset(" + g.N(Float.intBitsToFloat((int) (j >> 32))) + ", " + g.N(Float.intBitsToFloat((int) (j & 4294967295L))) + ')';
+        return "Offset(" + E.e.U(Float.intBitsToFloat((int) (j >> 32))) + ", " + E.e.U(Float.intBitsToFloat((int) (j & 4294967295L))) + ')';
     }
 
     public final boolean equals(Object obj) {
         if (obj instanceof b) {
-            return this.f15891a == ((b) obj).f15891a;
+            return this.f15885a == ((b) obj).f15885a;
         }
         return false;
     }
 
     public final int hashCode() {
-        return Long.hashCode(this.f15891a);
+        return Long.hashCode(this.f15885a);
     }
 
     public final String toString() {
-        return j(this.f15891a);
+        return j(this.f15885a);
     }
 }

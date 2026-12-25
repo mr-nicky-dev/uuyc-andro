@@ -1,6 +1,6 @@
 .class final Landroidx/compose/animation/AnimatedContentTransitionScopeImpl$SizeModifierElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field public final b:La0/d0;
+.field public final b:La0/c0;
 
 .field public final c:LF0/b0;
 
@@ -23,7 +23,7 @@
 
 
 # direct methods
-.method public constructor <init>(La0/d0;LF0/b0;LZ/r;)V
+.method public constructor <init>(La0/c0;LF0/b0;LZ/r;)V
     .locals 0
 
     .line 1
@@ -32,7 +32,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/compose/animation/AnimatedContentTransitionScopeImpl$SizeModifierElement;->b:La0/d0;
+    iput-object p1, p0, Landroidx/compose/animation/AnimatedContentTransitionScopeImpl$SizeModifierElement;->b:La0/c0;
 
     .line 5
     .line 6
@@ -65,11 +65,11 @@
     .line 5
     .line 6
     .line 7
-    iget-object v1, p0, Landroidx/compose/animation/AnimatedContentTransitionScopeImpl$SizeModifierElement;->b:La0/d0;
+    iget-object v1, p0, Landroidx/compose/animation/AnimatedContentTransitionScopeImpl$SizeModifierElement;->b:La0/c0;
 
     .line 8
     .line 9
-    iput-object v1, v0, LZ/q;->p:La0/d0;
+    iput-object v1, v0, LZ/q;->p:La0/c0;
 
     .line 10
     .line 11
@@ -116,15 +116,15 @@
 
     .line 6
     .line 7
-    iget-object v0, p1, Landroidx/compose/animation/AnimatedContentTransitionScopeImpl$SizeModifierElement;->b:La0/d0;
+    iget-object v0, p1, Landroidx/compose/animation/AnimatedContentTransitionScopeImpl$SizeModifierElement;->b:La0/c0;
 
     .line 8
     .line 9
-    iget-object v1, p0, Landroidx/compose/animation/AnimatedContentTransitionScopeImpl$SizeModifierElement;->b:La0/d0;
+    iget-object v1, p0, Landroidx/compose/animation/AnimatedContentTransitionScopeImpl$SizeModifierElement;->b:La0/c0;
 
     .line 10
     .line 11
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 12
     .line 13
@@ -189,7 +189,7 @@
 
     .line 8
     .line 9
-    iget-object v1, p0, Landroidx/compose/animation/AnimatedContentTransitionScopeImpl$SizeModifierElement;->b:La0/d0;
+    iget-object v1, p0, Landroidx/compose/animation/AnimatedContentTransitionScopeImpl$SizeModifierElement;->b:La0/c0;
 
     .line 10
     .line 11
@@ -246,11 +246,11 @@
 
     .line 2
     .line 3
-    iget-object v0, p0, Landroidx/compose/animation/AnimatedContentTransitionScopeImpl$SizeModifierElement;->b:La0/d0;
+    iget-object v0, p0, Landroidx/compose/animation/AnimatedContentTransitionScopeImpl$SizeModifierElement;->b:La0/c0;
 
     .line 4
     .line 5
-    iput-object v0, p1, LZ/q;->p:La0/d0;
+    iput-object v0, p1, LZ/q;->p:La0/c0;
 
     .line 6
     .line 7

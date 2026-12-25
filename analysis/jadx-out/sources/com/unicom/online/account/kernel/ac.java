@@ -36,7 +36,7 @@ public final class ac {
                 af.b("Wrong host address transformation, result was -1");
                 return false;
             }
-            for (int i10 = 0; i10 < 5; i10++) {
+            for (int i7 = 0; i7 < 5; i7++) {
                 try {
                     if (connectivityManager.getNetworkInfo(5).getState().compareTo(NetworkInfo.State.CONNECTED) == 0) {
                         break;

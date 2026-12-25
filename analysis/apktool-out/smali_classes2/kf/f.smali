@@ -1,23 +1,26 @@
 .class public final Lkf/f;
-.super Ljava/lang/RuntimeException;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements Lkf/g;
 
 
 # instance fields
-.field public final transient a:LCe/i;
+.field public final a:Lkf/g;
 
 
 # direct methods
-.method public constructor <init>(LCe/i;)V
+.method public constructor <init>(Lkf/g;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/RuntimeException;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lkf/f;->a:LCe/i;
+    iput-object p1, p0, Lkf/f;->a:Lkf/g;
 
     .line 5
     .line 6
@@ -26,40 +29,63 @@
 
 
 # virtual methods
-.method public final fillInStackTrace()Ljava/lang/Throwable;
-    .locals 1
+.method public final a(Lkf/h;LEe/e;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    new-array v0, v0, [Ljava/lang/StackTraceElement;
-
-    .line 3
-    .line 4
-    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
-
-    .line 5
-    .line 6
-    .line 7
-    return-object p0
-.end method
-
-.method public final getLocalizedMessage()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lkf/f;->a:LCe/i;
+    new-instance v0, LQe/v;
 
     .line 2
     .line 3
-    invoke-static {v0}, Ljava/lang/String;->valueOf(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    move-result-object v0
+    sget-object v1, Llf/c;->b:LEf/F;
 
     .line 7
-    return-object v0
+    .line 8
+    iput-object v1, v0, LQe/v;->a:Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    new-instance v1, LQ9/i;
+
+    .line 11
+    .line 12
+    invoke-direct {v1, p0, v0, p1}, LQ9/i;-><init>(Lkf/f;LQe/v;Lkf/h;)V
+
+    .line 13
+    .line 14
+    .line 15
+    iget-object p1, p0, Lkf/f;->a:Lkf/g;
+
+    .line 16
+    .line 17
+    invoke-interface {p1, v1, p2}, Lkf/g;->a(Lkf/h;LEe/e;)Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
+    sget-object p2, LFe/a;->a:LFe/a;
+
+    .line 22
+    .line 23
+    if-ne p1, p2, :cond_0
+
+    .line 24
+    .line 25
+    return-object p1
+
+    .line 26
+    :cond_0
+    sget-object p1, LAe/C;->a:LAe/C;
+
+    .line 27
+    .line 28
+    return-object p1
 .end method

@@ -1,91 +1,55 @@
 package Gd;
 
-import Af.InterfaceC0106z;
-import Af.L;
-import Af.V;
-import Af.i0;
-import Cf.q;
-import Oe.k;
-import p358yf.g;
+import Cf.T;
+import E8.q;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class c implements InterfaceC0106z {
+@p361yf.h
+public final class c {
+    public static final b Companion = new b();
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public static final Ae.i[] f7283c = {null, U3.f.I(Ae.j.f1683b, new q(23))};
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final c f6632a;
-    private static final g descriptor;
+    public final String f7284a;
 
-    static {
-        c cVar = new c();
-        f6632a = cVar;
-        V v5 = new V("com.remote.web.api.WxmpTicketResp", cVar, 3);
-        v5.l("ticket", true);
-        v5.l("expire_at", true);
-        v5.l("entry_url", true);
-        descriptor = v5;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final List f7285b;
+
+    public /* synthetic */ c(String str, List list, int i7) {
+        if (1 != (i7 & 1)) {
+            T.g(i7, 1, a.f7282a.getDescriptor());
+            throw null;
+        }
+        this.f7284a = str;
+        if ((i7 & 2) == 0) {
+            this.f7285b = null;
+        } else {
+            this.f7285b = list;
+        }
     }
 
-    @Override // Af.InterfaceC0106z
-    public final p330wf.b[] childSerializers() {
-        i0 i0Var = i0.f1636a;
-        return new p330wf.b[]{i0Var, L.f1579a, i0Var};
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof c)) {
+            return false;
+        }
+        c cVar = (c) obj;
+        return Qe.k.a(this.f7284a, cVar.f7284a) && Qe.k.a(this.f7285b, cVar.f7285b);
     }
 
-    @Override // p330wf.a
-    public final Object deserialize(p371zf.c cVar) {
-        g gVar = descriptor;
-        p371zf.a aVarB = cVar.b(gVar);
-        int i10 = 0;
-        String strU = null;
-        String strU2 = null;
-        long jL = 0;
-        boolean z = true;
-        while (z) {
-            int iK = aVarB.k(gVar);
-            if (iK == -1) {
-                z = false;
-            } else if (iK == 0) {
-                strU = aVarB.u(gVar, 0);
-                i10 |= 1;
-            } else if (iK == 1) {
-                jL = aVarB.l(gVar, 1);
-                i10 |= 2;
-            } else {
-                if (iK != 2) {
-                    throw new q(iK);
-                }
-                strU2 = aVarB.u(gVar, 2);
-                i10 |= 4;
-            }
-        }
-        aVarB.c(gVar);
-        return new e(jL, strU, strU2, i10);
+    public final int hashCode() {
+        int iHashCode = this.f7284a.hashCode() * 31;
+        List list = this.f7285b;
+        return iHashCode + (list == null ? 0 : list.hashCode());
     }
 
-    @Override // p330wf.a
-    public final g getDescriptor() {
-        return descriptor;
-    }
-
-    @Override // p330wf.b
-    public final void serialize(p371zf.d dVar, Object obj) {
-        e eVar = (e) obj;
-        k.e(eVar, "value");
-        String str = eVar.f6635c;
-        long j = eVar.f6634b;
-        String str2 = eVar.f6633a;
-        g gVar = descriptor;
-        p371zf.b bVarB = dVar.b(gVar);
-        if (bVarB.g(gVar) || !k.a(str2, "")) {
-            bVarB.m(gVar, 0, str2);
-        }
-        if (bVarB.g(gVar) || j != 0) {
-            bVarB.f(gVar, 1, j);
-        }
-        if (bVarB.g(gVar) || !k.a(str, "")) {
-            bVarB.m(gVar, 2, str);
-        }
-        bVarB.c(gVar);
+    public final String toString() {
+        return "GetVKOfficialPlansResp(version=" + this.f7284a + ", plans=" + this.f7285b + ")";
     }
 }

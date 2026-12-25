@@ -3,70 +3,70 @@ package com.xiaomi.push;
 import android.os.Bundle;
 import android.text.TextUtils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class hf extends hg {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private boolean f31469a;
+    private boolean f30687a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f31470b;
+    private String f30688b;
 
     /* JADX INFO: renamed from: b, reason: collision with other field name */
     private boolean f459b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f31471c;
+    private String f30689c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private String f31472d;
+    private String f30690d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private String f31473e;
+    private String f30691e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private String f31474f;
+    private String f30692f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private String f31475g;
+    private String f30693g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private String f31476h;
+    private String f30694h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private String f31477i;
+    private String f30695i;
     private String j;
     private String k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private String f31478l;
+    private String f30696l;
 
     public hf() {
-        this.f31470b = null;
-        this.f31471c = null;
-        this.f31469a = false;
-        this.f31477i = "";
+        this.f30688b = null;
+        this.f30689c = null;
+        this.f30687a = false;
+        this.f30695i = "";
         this.j = "";
         this.k = "";
-        this.f31478l = "";
+        this.f30696l = "";
         this.f459b = false;
     }
 
     public void a(boolean z) {
-        this.f31469a = z;
+        this.f30687a = z;
     }
 
     public String b() {
-        return this.f31470b;
+        return this.f30688b;
     }
 
     public String c() {
-        return this.f31476h;
+        return this.f30694h;
     }
 
     public String d() {
-        return this.f31477i;
+        return this.f30695i;
     }
 
     public String e() {
@@ -83,23 +83,23 @@ public class hf extends hg {
             if (!super.equals(hfVar)) {
                 return false;
             }
-            String str = this.f31474f;
-            if (str == null ? hfVar.f31474f != null : !str.equals(hfVar.f31474f)) {
+            String str = this.f30692f;
+            if (str == null ? hfVar.f30692f != null : !str.equals(hfVar.f30692f)) {
                 return false;
             }
-            String str2 = this.f31472d;
-            if (str2 == null ? hfVar.f31472d != null : !str2.equals(hfVar.f31472d)) {
+            String str2 = this.f30690d;
+            if (str2 == null ? hfVar.f30690d != null : !str2.equals(hfVar.f30690d)) {
                 return false;
             }
-            String str3 = this.f31473e;
-            if (str3 == null ? hfVar.f31473e != null : !str3.equals(hfVar.f31473e)) {
+            String str3 = this.f30691e;
+            if (str3 == null ? hfVar.f30691e != null : !str3.equals(hfVar.f30691e)) {
                 return false;
             }
-            String str4 = this.f31471c;
-            if (str4 == null ? hfVar.f31471c != null : !str4.equals(hfVar.f31471c)) {
+            String str4 = this.f30689c;
+            if (str4 == null ? hfVar.f30689c != null : !str4.equals(hfVar.f30689c)) {
                 return false;
             }
-            if (this.f31470b == hfVar.f31470b) {
+            if (this.f30688b == hfVar.f30688b) {
                 return true;
             }
         }
@@ -111,41 +111,41 @@ public class hf extends hg {
     }
 
     public String g() {
-        return this.f31478l;
+        return this.f30696l;
     }
 
     public void h(String str) {
-        this.f31474f = str;
+        this.f30692f = str;
     }
 
     @Override // com.xiaomi.push.hg
     public int hashCode() {
-        String str = this.f31470b;
+        String str = this.f30688b;
         int iHashCode = (str != null ? str.hashCode() : 0) * 31;
-        String str2 = this.f31474f;
+        String str2 = this.f30692f;
         int iHashCode2 = (iHashCode + (str2 != null ? str2.hashCode() : 0)) * 31;
-        String str3 = this.f31471c;
+        String str3 = this.f30689c;
         int iHashCode3 = (iHashCode2 + (str3 != null ? str3.hashCode() : 0)) * 31;
-        String str4 = this.f31472d;
+        String str4 = this.f30690d;
         int iHashCode4 = (iHashCode3 + (str4 != null ? str4.hashCode() : 0)) * 31;
-        String str5 = this.f31473e;
+        String str5 = this.f30691e;
         return iHashCode4 + (str5 != null ? str5.hashCode() : 0);
     }
 
     public void i(String str) {
-        this.f31471c = str;
+        this.f30689c = str;
     }
 
     public void j(String str) {
-        this.f31472d = str;
+        this.f30690d = str;
     }
 
     public void a(String str) {
-        this.f31476h = str;
+        this.f30694h = str;
     }
 
     public void b(String str) {
-        this.f31477i = str;
+        this.f30695i = str;
     }
 
     public void c(String str) {
@@ -157,24 +157,24 @@ public class hf extends hg {
     }
 
     public void e(String str) {
-        this.f31478l = str;
+        this.f30696l = str;
     }
 
     public void f(String str) {
-        this.f31470b = str;
+        this.f30688b = str;
     }
 
     public void g(String str) {
-        this.f31473e = str;
+        this.f30691e = str;
     }
 
     public String h() {
-        return this.f31472d;
+        return this.f30690d;
     }
 
     public void a(String str, String str2) {
-        this.f31474f = str;
-        this.f31475g = str2;
+        this.f30692f = str;
+        this.f30693g = str2;
     }
 
     public void b(boolean z) {
@@ -184,37 +184,37 @@ public class hf extends hg {
     @Override // com.xiaomi.push.hg
     public Bundle a() {
         Bundle bundleA = super.a();
-        if (!TextUtils.isEmpty(this.f31470b)) {
-            bundleA.putString("ext_msg_type", this.f31470b);
+        if (!TextUtils.isEmpty(this.f30688b)) {
+            bundleA.putString("ext_msg_type", this.f30688b);
         }
-        String str = this.f31472d;
+        String str = this.f30690d;
         if (str != null) {
             bundleA.putString("ext_msg_lang", str);
         }
-        String str2 = this.f31473e;
+        String str2 = this.f30691e;
         if (str2 != null) {
             bundleA.putString("ext_msg_sub", str2);
         }
-        String str3 = this.f31474f;
+        String str3 = this.f30692f;
         if (str3 != null) {
             bundleA.putString("ext_msg_body", str3);
         }
-        if (!TextUtils.isEmpty(this.f31475g)) {
-            bundleA.putString("ext_body_encode", this.f31475g);
+        if (!TextUtils.isEmpty(this.f30693g)) {
+            bundleA.putString("ext_body_encode", this.f30693g);
         }
-        String str4 = this.f31471c;
+        String str4 = this.f30689c;
         if (str4 != null) {
             bundleA.putString("ext_msg_thread", str4);
         }
-        String str5 = this.f31476h;
+        String str5 = this.f30694h;
         if (str5 != null) {
             bundleA.putString("ext_msg_appid", str5);
         }
-        if (this.f31469a) {
+        if (this.f30687a) {
             bundleA.putBoolean("ext_msg_trans", true);
         }
-        if (!TextUtils.isEmpty(this.f31477i)) {
-            bundleA.putString("ext_msg_seq", this.f31477i);
+        if (!TextUtils.isEmpty(this.f30695i)) {
+            bundleA.putString("ext_msg_seq", this.f30695i);
         }
         if (!TextUtils.isEmpty(this.j)) {
             bundleA.putString("ext_msg_mseq", this.j);
@@ -225,48 +225,48 @@ public class hf extends hg {
         if (this.f459b) {
             bundleA.putBoolean("ext_msg_encrypt", true);
         }
-        if (!TextUtils.isEmpty(this.f31478l)) {
-            bundleA.putString("ext_msg_status", this.f31478l);
+        if (!TextUtils.isEmpty(this.f30696l)) {
+            bundleA.putString("ext_msg_status", this.f30696l);
         }
         return bundleA;
     }
 
     public hf(Bundle bundle) {
         super(bundle);
-        this.f31470b = null;
-        this.f31471c = null;
-        this.f31469a = false;
-        this.f31477i = "";
+        this.f30688b = null;
+        this.f30689c = null;
+        this.f30687a = false;
+        this.f30695i = "";
         this.j = "";
         this.k = "";
-        this.f31478l = "";
+        this.f30696l = "";
         this.f459b = false;
-        this.f31470b = bundle.getString("ext_msg_type");
-        this.f31472d = bundle.getString("ext_msg_lang");
-        this.f31471c = bundle.getString("ext_msg_thread");
-        this.f31473e = bundle.getString("ext_msg_sub");
-        this.f31474f = bundle.getString("ext_msg_body");
-        this.f31475g = bundle.getString("ext_body_encode");
-        this.f31476h = bundle.getString("ext_msg_appid");
-        this.f31469a = bundle.getBoolean("ext_msg_trans", false);
+        this.f30688b = bundle.getString("ext_msg_type");
+        this.f30690d = bundle.getString("ext_msg_lang");
+        this.f30689c = bundle.getString("ext_msg_thread");
+        this.f30691e = bundle.getString("ext_msg_sub");
+        this.f30692f = bundle.getString("ext_msg_body");
+        this.f30693g = bundle.getString("ext_body_encode");
+        this.f30694h = bundle.getString("ext_msg_appid");
+        this.f30687a = bundle.getBoolean("ext_msg_trans", false);
         this.f459b = bundle.getBoolean("ext_msg_encrypt", false);
-        this.f31477i = bundle.getString("ext_msg_seq");
+        this.f30695i = bundle.getString("ext_msg_seq");
         this.j = bundle.getString("ext_msg_mseq");
         this.k = bundle.getString("ext_msg_fseq");
-        this.f31478l = bundle.getString("ext_msg_status");
+        this.f30696l = bundle.getString("ext_msg_status");
     }
 
     @Override // com.xiaomi.push.hg
     /* JADX INFO: renamed from: a */
-    public String mo555a() {
-        hk hkVarM556a;
+    public String mo554a() {
+        hk hkVarM555a;
         StringBuilder sb2 = new StringBuilder("<message");
         if (p() != null) {
             sb2.append(" xmlns=\"");
             sb2.append(p());
             sb2.append("\"");
         }
-        if (this.f31472d != null) {
+        if (this.f30690d != null) {
             sb2.append(" xml:lang=\"");
             sb2.append(h());
             sb2.append("\"");
@@ -311,46 +311,46 @@ public class hf extends hg {
             sb2.append(hr.a(k()));
             sb2.append("\"");
         }
-        if (this.f31469a) {
+        if (this.f30687a) {
             sb2.append(" transient=\"true\"");
         }
-        if (!TextUtils.isEmpty(this.f31476h)) {
+        if (!TextUtils.isEmpty(this.f30694h)) {
             sb2.append(" appid=\"");
             sb2.append(c());
             sb2.append("\"");
         }
-        if (!TextUtils.isEmpty(this.f31470b)) {
+        if (!TextUtils.isEmpty(this.f30688b)) {
             sb2.append(" type=\"");
-            sb2.append(this.f31470b);
+            sb2.append(this.f30688b);
             sb2.append("\"");
         }
         if (this.f459b) {
             sb2.append(" s=\"1\"");
         }
         sb2.append(">");
-        if (this.f31473e != null) {
+        if (this.f30691e != null) {
             sb2.append("<subject>");
-            sb2.append(hr.a(this.f31473e));
+            sb2.append(hr.a(this.f30691e));
             sb2.append("</subject>");
         }
-        if (this.f31474f != null) {
+        if (this.f30692f != null) {
             sb2.append("<body");
-            if (!TextUtils.isEmpty(this.f31475g)) {
+            if (!TextUtils.isEmpty(this.f30693g)) {
                 sb2.append(" encode=\"");
-                sb2.append(this.f31475g);
+                sb2.append(this.f30693g);
                 sb2.append("\"");
             }
             sb2.append(">");
-            sb2.append(hr.a(this.f31474f));
+            sb2.append(hr.a(this.f30692f));
             sb2.append("</body>");
         }
-        if (this.f31471c != null) {
+        if (this.f30689c != null) {
             sb2.append("<thread>");
-            sb2.append(this.f31471c);
+            sb2.append(this.f30689c);
             sb2.append("</thread>");
         }
-        if ("error".equalsIgnoreCase(this.f31470b) && (hkVarM556a = m556a()) != null) {
-            sb2.append(hkVarM556a.m559a());
+        if ("error".equalsIgnoreCase(this.f30688b) && (hkVarM555a = m555a()) != null) {
+            sb2.append(hkVarM555a.m558a());
         }
         sb2.append(o());
         sb2.append("</message>");

@@ -1,28 +1,28 @@
 package com.remote.provider;
 
-import Ce.i;
-import Oe.k;
-import Vf.f;
+import Ae.q;
+import Ee.j;
+import Qe.k;
+import U3.f;
+import W9.r;
 import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
-import ef.B;
-import ef.D;
 import java.util.Iterator;
 import java.util.Set;
-import p159kf.d;
-import p179m5.a;
-import p357ye.p;
+import p104gf.B;
+import p104gf.D;
+import p189mf.d;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class BaseActivity extends AppCompatActivity implements B {
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    public static final /* synthetic */ int f29735B = 0;
+    public static final /* synthetic */ int f28949B = 0;
     public final /* synthetic */ d z = D.e();
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    public final p f29736A = a.K(new f(9, this));
+    public final q f28950A = f.J(new r(18, this));
 
     public static void I(Bundle bundle) {
         if (bundle == null) {
@@ -42,9 +42,9 @@ public class BaseActivity extends AppCompatActivity implements B {
         }
     }
 
-    @Override // ef.B
-    public final i getCoroutineContext() {
-        return this.z.f40786a;
+    @Override // p104gf.B
+    public final j getCoroutineContext() {
+        return this.z.f42092a;
     }
 
     @Override // androidx.fragment.app.G, p031c.k, android.app.Activity

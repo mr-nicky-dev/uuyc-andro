@@ -22,7 +22,7 @@ import java.util.List;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PluginUtil {
     private PluginUtil() {
@@ -37,7 +37,7 @@ public class PluginUtil {
         }
         Intent intent = new Intent();
         intent.setAction("com.huawei.push.msg.NOTIFY_MSG");
-        Charset charset = m.f26238a;
+        Charset charset = m.f25470a;
         intent.putExtra("selfshow_info", str3.getBytes(charset));
         intent.putExtra("selfshow_token", str2.getBytes(charset));
         intent.setPackage(context.getPackageName());
@@ -63,7 +63,7 @@ public class PluginUtil {
         intent.setPackage(context.getPackageName());
         Bundle bundle = new Bundle();
         bundle.putString("message_id", str);
-        bundle.putByteArray(RemoteMessageConst.MSGBODY, str2.getBytes(m.f26238a));
+        bundle.putByteArray(RemoteMessageConst.MSGBODY, str2.getBytes(m.f25470a));
         bundle.putString("message_type", "received_message");
         return new r().a(context, bundle, intent);
     }
@@ -157,8 +157,8 @@ public class PluginUtil {
         }
         for (ActivityManager.RunningAppProcessInfo runningAppProcessInfo : runningAppProcesses) {
             if (runningAppProcessInfo.processName.equals(context.getPackageName())) {
-                int i10 = runningAppProcessInfo.importance;
-                if (i10 == 100 || i10 == 200) {
+                int i7 = runningAppProcessInfo.importance;
+                if (i7 == 100 || i7 == 200) {
                     break;
                 }
                 return true;

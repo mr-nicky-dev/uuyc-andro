@@ -1,24 +1,40 @@
 .class public final LW9/t;
-.super LW9/w;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:Ljava/util/ArrayList;
+.field public a:Lwa/c0;
+
+.field public b:Lwa/y;
+
+.field public c:Z
+
+.field public d:Z
+
+.field public e:Z
+
+.field public f:I
+
+.field public synthetic g:Ljava/lang/Object;
+
+.field public final synthetic h:LW9/w;
+
+.field public i:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/ArrayList;)V
+.method public constructor <init>(LW9/w;LEe/e;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LW9/t;->h:LW9/w;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, LW9/t;->a:Ljava/util/ArrayList;
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
+    .line 4
     .line 5
     .line 6
     return-void
@@ -26,130 +42,58 @@
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 7
 
     .line 1
-    if-ne p0, p1, :cond_0
+    iput-object p1, p0, LW9/t;->g:Ljava/lang/Object;
 
     .line 2
     .line 3
-    goto :goto_1
+    iget p1, p0, LW9/t;->i:I
 
     .line 4
-    :cond_0
-    instance-of v0, p1, LW9/t;
-
     .line 5
-    .line 6
-    if-nez v0, :cond_1
+    const/high16 v0, -0x80000000
 
+    .line 6
     .line 7
+    or-int/2addr p1, v0
+
     .line 8
-    goto :goto_0
-
-    .line 9
-    :cond_1
-    check-cast p1, LW9/t;
-
-    .line 10
-    .line 11
-    iget-object v0, p0, LW9/t;->a:Ljava/util/ArrayList;
-
-    .line 12
-    .line 13
-    iget-object p1, p1, LW9/t;->a:Ljava/util/ArrayList;
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 16
-    .line 17
-    .line 18
-    move-result p1
-
-    .line 19
-    if-nez p1, :cond_2
-
-    .line 20
-    .line 21
-    :goto_0
-    const/4 p1, 0x0
-
-    .line 22
-    return p1
-
-    .line 23
-    :cond_2
-    :goto_1
-    const/4 p1, 0x1
-
-    .line 24
-    return p1
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, LW9/t;->a:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "ExpiredDisk(disks="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, LW9/t;->a:Ljava/util/ArrayList;
+    iput p1, p0, LW9/t;->i:I
 
     .line 9
     .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    const/4 v4, 0x0
 
     .line 11
-    .line 12
-    .line 13
-    const-string v1, ")"
+    const/4 v5, 0x0
 
+    .line 12
+    iget-object v0, p0, LW9/t;->h:LW9/w;
+
+    .line 13
     .line 14
+    const/4 v1, 0x0
+
     .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    const/4 v2, 0x0
 
     .line 16
+    const/4 v3, 0x0
+
     .line 17
+    move-object v6, p0
+
     .line 18
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual/range {v0 .. v6}, LW9/w;->w(Lwa/c0;ZLwa/y;ZZLEe/e;)Ljava/lang/Object;
 
     .line 19
     .line 20
     .line 21
-    move-result-object v0
+    move-result-object p1
 
     .line 22
-    return-object v0
+    return-object p1
 .end method

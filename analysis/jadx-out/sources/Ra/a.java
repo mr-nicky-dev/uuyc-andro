@@ -1,42 +1,31 @@
 package Ra;
 
-import A0.AbstractC0055b;
+import java.io.Serializable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class a {
+public final class a extends Ge.c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final boolean f12517a;
+    public /* synthetic */ Object f12518a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final boolean f12518b;
+    public final /* synthetic */ b f12519b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final boolean f12519c;
+    public int f12520c;
 
-    public a(boolean z, boolean z2, boolean z10) {
-        this.f12517a = z;
-        this.f12518b = z2;
-        this.f12519c = z10;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public a(b bVar, Ge.c cVar) {
+        super(cVar);
+        this.f12519b = bVar;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof a)) {
-            return false;
-        }
-        a aVar = (a) obj;
-        return this.f12517a == aVar.f12517a && this.f12518b == aVar.f12518b && this.f12519c == aVar.f12519c;
-    }
-
-    public final int hashCode() {
-        return Boolean.hashCode(this.f12519c) + AbstractC0055b.e(Boolean.hashCode(this.f12517a) * 31, 31, this.f12518b);
-    }
-
-    public final String toString() {
-        return H.b.k(H.b.q("GestureActivityState(touchMoveActive=", ", longPressDragActive=", ", twoPointerScrollOrScaleActive=", this.f12517a, this.f12518b), this.f12519c, ")");
+    @Override // Ge.a
+    public final Object invokeSuspend(Object obj) {
+        this.f12518a = obj;
+        this.f12520c |= Integer.MIN_VALUE;
+        Serializable serializableA = this.f12519b.a(null, null, this);
+        return serializableA == Fe.a.f6699a ? serializableA : new Ae.o(serializableA);
     }
 }

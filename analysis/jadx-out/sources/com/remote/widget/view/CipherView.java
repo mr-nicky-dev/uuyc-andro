@@ -1,19 +1,19 @@
 package com.remote.widget.view;
 
-import Ne.d;
-import Oe.k;
+import Pe.d;
+import Qe.k;
 import android.animation.ObjectAnimator;
 import android.view.View;
 import android.widget.RelativeLayout;
 import android.widget.TextView;
-import p059de.a;
+import p089fe.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class CipherView extends RelativeLayout {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final /* synthetic */ int f30163a = 0;
+    public static final /* synthetic */ int f29381a = 0;
 
     private final String getCipherText() {
         throw null;
@@ -33,11 +33,11 @@ public final class CipherView extends RelativeLayout {
     }
 
     @Override // android.widget.RelativeLayout, android.view.View
-    public final void onMeasure(int i10, int i11) {
-        if (View.MeasureSpec.getMode(i10) == Integer.MIN_VALUE) {
-            super.onMeasure(View.MeasureSpec.makeMeasureSpec(0, Integer.MIN_VALUE), i11);
+    public final void onMeasure(int i7, int i10) {
+        if (View.MeasureSpec.getMode(i7) == Integer.MIN_VALUE) {
+            super.onMeasure(View.MeasureSpec.makeMeasureSpec(0, Integer.MIN_VALUE), i10);
         } else {
-            super.onMeasure(i10, i11);
+            super.onMeasure(i7, i10);
             getMeasuredWidth();
         }
     }

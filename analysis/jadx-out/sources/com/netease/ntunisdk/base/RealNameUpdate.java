@@ -2,6 +2,7 @@ package com.netease.ntunisdk.base;
 
 import A0.AbstractC0055b;
 import android.text.TextUtils;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.ntunisdk.base.utils.HashUtil;
 import com.netease.ntunisdk.base.utils.NetUtil;
 import com.netease.ntunisdk.base.utils.WgetDoneCallback;
@@ -9,37 +10,36 @@ import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import org.json.JSONObject;
 import org.json.JSONTokener;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RealNameUpdate {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface RealNameUpdateListener {
         void updateCallback();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a implements WgetDoneCallback {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private SdkBase f27313a;
+        private SdkBase f26542a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private String f27314b;
+        private String f26543b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private boolean f27315c;
+        private boolean f26544c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private RealNameUpdateListener f27316d;
+        private RealNameUpdateListener f26545d;
 
         public a(SdkBase sdkBase, String str, boolean z, RealNameUpdateListener realNameUpdateListener) {
-            this.f27313a = sdkBase;
-            this.f27314b = str;
-            this.f27315c = z;
-            this.f27316d = realNameUpdateListener;
+            this.f26542a = sdkBase;
+            this.f26543b = str;
+            this.f26544c = z;
+            this.f26545d = realNameUpdateListener;
         }
 
         @Override // com.netease.ntunisdk.base.utils.WgetDoneCallback
@@ -47,23 +47,23 @@ public final class RealNameUpdate {
             UniSdkUtils.d("UniSDK RealNameUpdate", "features result:".concat(String.valueOf(str)));
             if (!TextUtils.isEmpty(str)) {
                 String strB = RealNameUpdate.b(str.getBytes());
-                c0.r(strB, "features content md5 result:", "UniSDK RealNameUpdate");
-                if (this.f27314b.equalsIgnoreCase(strB)) {
+                e.r(strB, "features content md5 result:", "UniSDK RealNameUpdate");
+                if (this.f26543b.equalsIgnoreCase(strB)) {
                     try {
-                        JSONObject jSONObjectOptJSONObject = ((JSONObject) new JSONTokener(str).nextValue()).optJSONObject(this.f27313a.getChannel());
+                        JSONObject jSONObjectOptJSONObject = ((JSONObject) new JSONTokener(str).nextValue()).optJSONObject(this.f26542a.getChannel());
                         if (jSONObjectOptJSONObject != null) {
-                            JSONObject jSONObjectOptJSONObject2 = jSONObjectOptJSONObject.optJSONObject(this.f27313a.getSDKVersion());
+                            JSONObject jSONObjectOptJSONObject2 = jSONObjectOptJSONObject.optJSONObject(this.f26542a.getSDKVersion());
                             if (jSONObjectOptJSONObject2 != null) {
                                 String strOptString = jSONObjectOptJSONObject2.optString("is_real_name");
                                 UniSdkUtils.d("UniSDK RealNameUpdate", "is_real_name result:".concat(String.valueOf(strOptString)));
                                 if (!TextUtils.isEmpty(strOptString)) {
-                                    this.f27313a.setPropStr(ConstProp.MODE_REAL_NAME, strOptString);
+                                    this.f26542a.setPropStr(ConstProp.MODE_REAL_NAME, strOptString);
                                 }
                             } else {
                                 String strOptString2 = jSONObjectOptJSONObject.optString("is_real_name");
                                 UniSdkUtils.d("UniSDK RealNameUpdate", "is_real_name result:".concat(String.valueOf(strOptString2)));
                                 if (!TextUtils.isEmpty(strOptString2)) {
-                                    this.f27313a.setPropStr(ConstProp.MODE_REAL_NAME, strOptString2);
+                                    this.f26542a.setPropStr(ConstProp.MODE_REAL_NAME, strOptString2);
                                 }
                             }
                         }
@@ -75,50 +75,50 @@ public final class RealNameUpdate {
                     UniSdkUtils.d("UniSDK RealNameUpdate", "features md5 is difference");
                 }
             }
-            if (this.f27315c) {
-                RealNameUpdate.a(this.f27313a, this.f27316d);
+            if (this.f26544c) {
+                RealNameUpdate.a(this.f26542a, this.f26545d);
             } else {
-                this.f27316d.updateCallback();
+                this.f26545d.updateCallback();
             }
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class b implements WgetDoneCallback {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private SdkBase f27317a;
+        private SdkBase f26546a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private String f27318b;
+        private String f26547b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private boolean f27319c;
+        private boolean f26548c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private RealNameUpdateListener f27320d;
+        private RealNameUpdateListener f26549d;
 
         public b(SdkBase sdkBase, String str, boolean z, RealNameUpdateListener realNameUpdateListener) {
-            this.f27317a = sdkBase;
-            this.f27318b = str;
-            this.f27319c = z;
-            this.f27320d = realNameUpdateListener;
+            this.f26546a = sdkBase;
+            this.f26547b = str;
+            this.f26548c = z;
+            this.f26549d = realNameUpdateListener;
         }
 
         @Override // com.netease.ntunisdk.base.utils.WgetDoneCallback
         public final void ProcessResult(String str) {
             UniSdkUtils.d("UniSDK RealNameUpdate", "features md5 api result:".concat(String.valueOf(str)));
             if (TextUtils.isEmpty(str)) {
-                if (this.f27319c) {
-                    RealNameUpdate.a(this.f27317a, this.f27320d);
+                if (this.f26548c) {
+                    RealNameUpdate.a(this.f26546a, this.f26549d);
                     return;
                 } else {
-                    this.f27320d.updateCallback();
+                    this.f26549d.updateCallback();
                     return;
                 }
             }
-            UniSdkUtils.d("UniSDK RealNameUpdate", "feature url:" + this.f27318b);
-            NetUtil.wgetIncludeNewLine(this.f27318b, new a(this.f27317a, str, this.f27319c, this.f27320d));
+            UniSdkUtils.d("UniSDK RealNameUpdate", "feature url:" + this.f26547b);
+            NetUtil.wgetIncludeNewLine(this.f26547b, new a(this.f26546a, str, this.f26548c, this.f26549d));
         }
     }
 
@@ -168,12 +168,12 @@ public final class RealNameUpdate {
             byte[] bArrDigest = messageDigest.digest();
             char[] cArr = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'};
             char[] cArr2 = new char[bArrDigest.length * 2];
-            int i10 = 0;
+            int i7 = 0;
             for (byte b4 : bArrDigest) {
-                int i11 = i10 + 1;
-                cArr2[i10] = cArr[(b4 >>> 4) & 15];
-                i10 += 2;
-                cArr2[i11] = cArr[b4 & 15];
+                int i10 = i7 + 1;
+                cArr2[i7] = cArr[(b4 >>> 4) & 15];
+                i7 += 2;
+                cArr2[i10] = cArr[b4 & 15];
             }
             return new String(cArr2);
         } catch (NoSuchAlgorithmException unused) {

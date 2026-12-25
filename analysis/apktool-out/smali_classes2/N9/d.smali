@@ -1,123 +1,134 @@
-.class public final enum LN9/d;
-.super Ljava/lang/Enum;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final synthetic LN9/d;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/f;
 
 
-# static fields
-.field public static final enum a:LN9/d;
+# instance fields
+.field public final synthetic a:I
 
-.field public static final enum b:LN9/d;
+.field public final synthetic b:Ldg/b;
 
-.field public static final synthetic c:[LN9/d;
+.field public final synthetic c:Ljava/lang/String;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public synthetic constructor <init>(Ldg/b;Ljava/lang/String;II)V
+    .locals 0
 
     .line 1
-    new-instance v0, LN9/d;
+    iput p4, p0, LN9/d;->a:I
 
     .line 2
     .line 3
-    const-string v1, "REBOOT"
+    iput-object p1, p0, LN9/d;->b:Ldg/b;
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    iput-object p2, p0, LN9/d;->c:Ljava/lang/String;
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 8
     .line 9
-    sput-object v0, LN9/d;->a:LN9/d;
-
     .line 10
-    .line 11
-    new-instance v1, LN9/d;
-
-    .line 12
-    .line 13
-    const-string v2, "SHUTDOWN"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, LN9/d;->b:LN9/d;
-
-    .line 20
-    .line 21
-    filled-new-array {v0, v1}, [LN9/d;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v0
-
-    .line 25
-    sput-object v0, LN9/d;->c:[LN9/d;
-
-    .line 26
-    .line 27
-    invoke-static {v0}, LD5/a;->A([Ljava/lang/Enum;)LFe/b;
-
-    .line 28
-    .line 29
-    .line 30
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)LN9/d;
-    .locals 1
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    const-class v0, LN9/d;
+    iget v0, p0, LN9/d;->a:I
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    check-cast p1, LF0/q;
 
     .line 4
     .line 5
-    .line 6
-    move-result-object p0
+    check-cast p2, Ljava/lang/Integer;
 
+    .line 6
     .line 7
-    check-cast p0, LN9/d;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 8
     .line 9
-    return-object p0
-.end method
+    .line 10
+    packed-switch v0, :pswitch_data_0
 
-.method public static values()[LN9/d;
-    .locals 1
+    .line 11
+    .line 12
+    .line 13
+    const/4 p2, 0x1
 
-    .line 1
-    sget-object v0, LN9/d;->c:[LN9/d;
+    .line 14
+    invoke-static {p2}, LF0/b;->t(I)I
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    .line 15
+    .line 16
+    .line 17
+    move-result p2
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    .line 18
+    iget-object v0, p0, LN9/d;->b:Ldg/b;
 
-    .line 7
-    check-cast v0, [LN9/d;
+    .line 19
+    .line 20
+    iget-object v1, p0, LN9/d;->c:Ljava/lang/String;
 
-    .line 8
-    .line 9
-    return-object v0
+    .line 21
+    .line 22
+    invoke-static {v0, v1, p1, p2}, LP9/n;->g(Ldg/b;Ljava/lang/String;LF0/q;I)V
+
+    .line 23
+    .line 24
+    .line 25
+    :goto_0
+    sget-object p1, LAe/C;->a:LAe/C;
+
+    .line 26
+    .line 27
+    return-object p1
+
+    .line 28
+    :pswitch_0
+    const/4 p2, 0x1
+
+    .line 29
+    invoke-static {p2}, LF0/b;->t(I)I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result p2
+
+    .line 33
+    iget-object v0, p0, LN9/d;->b:Ldg/b;
+
+    .line 34
+    .line 35
+    iget-object v1, p0, LN9/d;->c:Ljava/lang/String;
+
+    .line 36
+    .line 37
+    invoke-static {v0, v1, p1, p2}, LN9/e;->a(Ldg/b;Ljava/lang/String;LF0/q;I)V
+
+    .line 38
+    .line 39
+    .line 40
+    goto :goto_0
+
+    .line 41
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

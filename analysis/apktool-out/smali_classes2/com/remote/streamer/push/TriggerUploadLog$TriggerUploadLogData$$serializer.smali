@@ -1,12 +1,15 @@
 .class public final synthetic Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData$$serializer;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LAf/z;
+.implements LCf/z;
 
 
 # annotations
+.annotation runtime LAe/c;
+.end annotation
+
 .annotation system Ldalvik/annotation/EnclosingClass;
     value = Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;
 .end annotation
@@ -19,11 +22,8 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "LAf/z;"
+        "LCf/z;"
     }
-.end annotation
-
-.annotation runtime Lye/c;
 .end annotation
 
 
@@ -32,7 +32,7 @@
 
 .field public static final INSTANCE:Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData$$serializer;
 
-.field private static final descriptor:Lyf/g;
+.field private static final descriptor:LAf/g;
 
 
 # direct methods
@@ -61,7 +61,7 @@
 
     .line 11
     .line 12
-    new-instance v1, LAf/V;
+    new-instance v1, LCf/V;
 
     .line 13
     .line 14
@@ -72,7 +72,7 @@
     const/4 v3, 0x3
 
     .line 17
-    invoke-direct {v1, v2, v0, v3}, LAf/V;-><init>(Ljava/lang/String;LAf/z;I)V
+    invoke-direct {v1, v2, v0, v3}, LCf/V;-><init>(Ljava/lang/String;LCf/z;I)V
 
     .line 18
     .line 19
@@ -84,7 +84,7 @@
     const/4 v2, 0x1
 
     .line 23
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 24
     .line 25
@@ -93,7 +93,7 @@
 
     .line 27
     .line 28
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 29
     .line 30
@@ -102,12 +102,12 @@
 
     .line 32
     .line 33
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 34
     .line 35
     .line 36
-    sput-object v1, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData$$serializer;->descriptor:Lyf/g;
+    sput-object v1, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData$$serializer;->descriptor:LAf/g;
 
     .line 37
     .line 38
@@ -128,21 +128,21 @@
 
 
 # virtual methods
-.method public final childSerializers()[Lwf/b;
+.method public final childSerializers()[Lyf/b;
     .locals 5
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()[",
-            "Lwf/b;"
+            "Lyf/b;"
         }
     .end annotation
 
     .line 1
-    sget-object v0, LAf/i0;->a:LAf/i0;
+    sget-object v0, LCf/i0;->a:LCf/i0;
 
     .line 2
     .line 3
-    invoke-static {v0}, LOf/l;->K(Lwf/b;)Lwf/b;
+    invoke-static {v0}, LY4/b;->A(Lyf/b;)Lyf/b;
 
     .line 4
     .line 5
@@ -150,7 +150,7 @@
     move-result-object v1
 
     .line 7
-    invoke-static {v0}, LOf/l;->K(Lwf/b;)Lwf/b;
+    invoke-static {v0}, LY4/b;->A(Lyf/b;)Lyf/b;
 
     .line 8
     .line 9
@@ -158,7 +158,7 @@
     move-result-object v2
 
     .line 11
-    invoke-static {v0}, LOf/l;->K(Lwf/b;)Lwf/b;
+    invoke-static {v0}, LY4/b;->A(Lyf/b;)Lyf/b;
 
     .line 12
     .line 13
@@ -169,7 +169,7 @@
     const/4 v3, 0x3
 
     .line 16
-    new-array v3, v3, [Lwf/b;
+    new-array v3, v3, [Lyf/b;
 
     .line 17
     .line 18
@@ -197,17 +197,17 @@
     return-object v3
 .end method
 
-.method public final deserialize(Lzf/c;)Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;
+.method public final deserialize(LBf/c;)Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;
     .locals 10
 
     const-string v0, "decoder"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    sget-object v0, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData$$serializer;->descriptor:Lyf/g;
+    sget-object v0, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData$$serializer;->descriptor:LAf/g;
 
-    invoke-interface {p1, v0}, Lzf/c;->b(Lyf/g;)Lzf/a;
+    invoke-interface {p1, v0}, LBf/c;->b(LAf/g;)LBf/a;
 
     move-result-object p1
 
@@ -230,7 +230,7 @@
     :goto_0
     if-eqz v3, :cond_4
 
-    invoke-interface {p1, v0}, Lzf/a;->k(Lyf/g;)I
+    invoke-interface {p1, v0}, LBf/a;->u(LAf/g;)I
 
     move-result v4
 
@@ -246,9 +246,9 @@
 
     if-ne v4, v9, :cond_0
 
-    sget-object v4, LAf/i0;->a:LAf/i0;
+    sget-object v4, LCf/i0;->a:LCf/i0;
 
-    invoke-interface {p1, v0, v9, v4, v8}, Lzf/a;->g(Lyf/g;ILwf/a;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0, v9, v4, v8}, LBf/a;->z(LAf/g;ILyf/a;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
@@ -261,16 +261,16 @@
     goto :goto_0
 
     :cond_0
-    new-instance p1, LCf/q;
+    new-instance p1, LEf/q;
 
-    invoke-direct {p1, v4}, LCf/q;-><init>(I)V
+    invoke-direct {p1, v4}, LEf/q;-><init>(I)V
 
     throw p1
 
     :cond_1
-    sget-object v4, LAf/i0;->a:LAf/i0;
+    sget-object v4, LCf/i0;->a:LCf/i0;
 
-    invoke-interface {p1, v0, v1, v4, v7}, Lzf/a;->g(Lyf/g;ILwf/a;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0, v1, v4, v7}, LBf/a;->z(LAf/g;ILyf/a;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
@@ -283,9 +283,9 @@
     goto :goto_0
 
     :cond_2
-    sget-object v4, LAf/i0;->a:LAf/i0;
+    sget-object v4, LCf/i0;->a:LCf/i0;
 
-    invoke-interface {p1, v0, v2, v4, v6}, Lzf/a;->g(Lyf/g;ILwf/a;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0, v2, v4, v6}, LBf/a;->z(LAf/g;ILyf/a;Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v4
 
@@ -303,86 +303,86 @@
     goto :goto_0
 
     :cond_4
-    invoke-interface {p1, v0}, Lzf/a;->c(Lyf/g;)V
+    invoke-interface {p1, v0}, LBf/a;->c(LAf/g;)V
 
     new-instance v4, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;
 
     const/4 v9, 0x0
 
-    invoke-direct/range {v4 .. v9}, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;LAf/e0;)V
+    invoke-direct/range {v4 .. v9}, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;-><init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;LCf/e0;)V
 
     return-object v4
 .end method
 
-.method public bridge synthetic deserialize(Lzf/c;)Ljava/lang/Object;
+.method public bridge synthetic deserialize(LBf/c;)Ljava/lang/Object;
     .locals 0
 
     .line 2
-    invoke-virtual {p0, p1}, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData$$serializer;->deserialize(Lzf/c;)Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;
+    invoke-virtual {p0, p1}, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData$$serializer;->deserialize(LBf/c;)Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;
 
     move-result-object p1
 
     return-object p1
 .end method
 
-.method public final getDescriptor()Lyf/g;
+.method public final getDescriptor()LAf/g;
     .locals 1
 
     .line 1
-    sget-object v0, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData$$serializer;->descriptor:Lyf/g;
+    sget-object v0, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData$$serializer;->descriptor:LAf/g;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final serialize(Lzf/d;Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;)V
+.method public final serialize(LBf/d;Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;)V
     .locals 1
 
     const-string v0, "encoder"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "value"
 
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    sget-object v0, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData$$serializer;->descriptor:Lyf/g;
+    sget-object v0, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData$$serializer;->descriptor:LAf/g;
 
-    invoke-interface {p1, v0}, Lzf/d;->b(Lyf/g;)Lzf/b;
+    invoke-interface {p1, v0}, LBf/d;->b(LAf/g;)LBf/b;
 
     move-result-object p1
 
-    invoke-static {p2, p1, v0}, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;->write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;Lzf/b;Lyf/g;)V
+    invoke-static {p2, p1, v0}, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;->write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;LBf/b;LAf/g;)V
 
-    invoke-interface {p1, v0}, Lzf/b;->c(Lyf/g;)V
+    invoke-interface {p1, v0}, LBf/b;->c(LAf/g;)V
 
     return-void
 .end method
 
-.method public bridge synthetic serialize(Lzf/d;Ljava/lang/Object;)V
+.method public bridge synthetic serialize(LBf/d;Ljava/lang/Object;)V
     .locals 0
 
     .line 2
     check-cast p2, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;
 
-    invoke-virtual {p0, p1, p2}, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData$$serializer;->serialize(Lzf/d;Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;)V
+    invoke-virtual {p0, p1, p2}, Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData$$serializer;->serialize(LBf/d;Lcom/remote/streamer/push/TriggerUploadLog$TriggerUploadLogData;)V
 
     return-void
 .end method
 
-.method public bridge typeParametersSerializers()[Lwf/b;
+.method public bridge typeParametersSerializers()[Lyf/b;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()[",
-            "Lwf/b;"
+            "Lyf/b;"
         }
     .end annotation
 
     .line 1
-    sget-object v0, LAf/T;->b:[Lwf/b;
+    sget-object v0, LCf/T;->b:[Lyf/b;
 
     .line 2
     .line 3

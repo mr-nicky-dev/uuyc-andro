@@ -7,7 +7,7 @@ import java.util.EnumSet;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class Logging {
     private static final Logger fallbackLogger = createFallbackLogger();
@@ -16,7 +16,7 @@ public class Logging {
     private static volatile boolean loggingEnabled;
 
     /* JADX INFO: renamed from: org.webrtc.Logging$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static /* synthetic */ class AnonymousClass1 {
         static final /* synthetic */ int[] $SwitchMap$org$webrtc$Logging$Severity;
 
@@ -38,7 +38,7 @@ public class Logging {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum Severity {
         LS_VERBOSE,
         LS_INFO,
@@ -47,7 +47,7 @@ public class Logging {
         LS_NONE
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @Deprecated
     public enum TraceLevel {
         TRACE_NONE(0),
@@ -68,8 +68,8 @@ public class Logging {
 
         public final int level;
 
-        TraceLevel(int i10) {
-            this.level = i10;
+        TraceLevel(int i7) {
+            this.level = i7;
         }
     }
 
@@ -139,11 +139,11 @@ public class Logging {
             nativeLog(severity.ordinal(), str, str2);
             return;
         }
-        int i10 = AnonymousClass1.$SwitchMap$org$webrtc$Logging$Severity[severity.ordinal()];
-        if (i10 == 1) {
+        int i7 = AnonymousClass1.$SwitchMap$org$webrtc$Logging$Severity[severity.ordinal()];
+        if (i7 == 1) {
             level = Level.SEVERE;
-        } else if (i10 != 2) {
-            level = i10 != 3 ? Level.FINE : Level.INFO;
+        } else if (i7 != 2) {
+            level = i7 != 3 ? Level.FINE : Level.INFO;
         } else {
             level = Level.WARNING;
         }
@@ -154,9 +154,9 @@ public class Logging {
 
     private static native void nativeEnableLogTimeStamps();
 
-    private static native void nativeEnableLogToDebugOutput(int i10);
+    private static native void nativeEnableLogToDebugOutput(int i7);
 
-    private static native void nativeLog(int i10, String str, String str2);
+    private static native void nativeLog(int i7, String str, String str2);
 
     public static void v(String str, String str2) {
         log(Severity.LS_VERBOSE, str, str2);

@@ -15,44 +15,44 @@ import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.widget.FrameLayout;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ShimmerFrameLayout extends FrameLayout {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Paint f23429a;
+    public final Paint f22659a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final e f23430b;
+    public final e f22660b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final boolean f23431c;
+    public final boolean f22661c;
 
     public ShimmerFrameLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        this.f23429a = new Paint();
-        this.f23430b = new e();
-        this.f23431c = true;
+        this.f22659a = new Paint();
+        this.f22660b = new e();
+        this.f22661c = true;
         a(context, attributeSet);
     }
 
     public final void a(Context context, AttributeSet attributeSet) {
         b bVar;
         setWillNotDraw(false);
-        this.f23430b.setCallback(this);
+        this.f22660b.setCallback(this);
         if (attributeSet == null) {
-            b(new b(0).d());
+            b(new b(0).a());
             return;
         }
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, a.f8192a, 0, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, a.f8696a, 0, 0);
         try {
             if (typedArrayObtainStyledAttributes.hasValue(4) && typedArrayObtainStyledAttributes.getBoolean(4, false)) {
                 bVar = new b(1);
-                ((c) bVar.f5773b).f8207p = false;
+                ((c) bVar.f6454b).f8711p = false;
             } else {
                 bVar = new b(0);
             }
-            b(bVar.e(typedArrayObtainStyledAttributes).d());
+            b(bVar.e(typedArrayObtainStyledAttributes).a());
         } finally {
             typedArrayObtainStyledAttributes.recycle();
         }
@@ -60,83 +60,83 @@ public class ShimmerFrameLayout extends FrameLayout {
 
     public final void b(c cVar) {
         boolean zIsStarted;
-        e eVar = this.f23430b;
-        eVar.f8219f = cVar;
+        e eVar = this.f22660b;
+        eVar.f8723f = cVar;
         if (cVar != null) {
-            eVar.f8215b.setXfermode(new PorterDuffXfermode(eVar.f8219f.f8207p ? PorterDuff.Mode.DST_IN : PorterDuff.Mode.SRC_IN));
+            eVar.f8719b.setXfermode(new PorterDuffXfermode(eVar.f8723f.f8711p ? PorterDuff.Mode.DST_IN : PorterDuff.Mode.SRC_IN));
         }
         eVar.b();
-        if (eVar.f8219f != null) {
-            ValueAnimator valueAnimator = eVar.f8218e;
+        if (eVar.f8723f != null) {
+            ValueAnimator valueAnimator = eVar.f8722e;
             if (valueAnimator != null) {
                 zIsStarted = valueAnimator.isStarted();
-                eVar.f8218e.cancel();
-                eVar.f8218e.removeAllUpdateListeners();
+                eVar.f8722e.cancel();
+                eVar.f8722e.removeAllUpdateListeners();
             } else {
                 zIsStarted = false;
             }
-            c cVar2 = eVar.f8219f;
-            ValueAnimator valueAnimatorOfFloat = ValueAnimator.ofFloat(0.0f, (cVar2.f8211t / cVar2.f8210s) + 1.0f);
-            eVar.f8218e = valueAnimatorOfFloat;
-            valueAnimatorOfFloat.setRepeatMode(eVar.f8219f.f8209r);
-            eVar.f8218e.setRepeatCount(eVar.f8219f.f8208q);
-            ValueAnimator valueAnimator2 = eVar.f8218e;
-            c cVar3 = eVar.f8219f;
-            valueAnimator2.setDuration(cVar3.f8210s + cVar3.f8211t);
-            eVar.f8218e.addUpdateListener(eVar.f8214a);
+            c cVar2 = eVar.f8723f;
+            ValueAnimator valueAnimatorOfFloat = ValueAnimator.ofFloat(0.0f, (cVar2.f8715t / cVar2.f8714s) + 1.0f);
+            eVar.f8722e = valueAnimatorOfFloat;
+            valueAnimatorOfFloat.setRepeatMode(eVar.f8723f.f8713r);
+            eVar.f8722e.setRepeatCount(eVar.f8723f.f8712q);
+            ValueAnimator valueAnimator2 = eVar.f8722e;
+            c cVar3 = eVar.f8723f;
+            valueAnimator2.setDuration(cVar3.f8714s + cVar3.f8715t);
+            eVar.f8722e.addUpdateListener(eVar.f8718a);
             if (zIsStarted) {
-                eVar.f8218e.start();
+                eVar.f8722e.start();
             }
         }
         eVar.invalidateSelf();
-        if (cVar == null || !cVar.f8205n) {
+        if (cVar == null || !cVar.f8709n) {
             setLayerType(0, null);
         } else {
-            setLayerType(2, this.f23429a);
+            setLayerType(2, this.f22659a);
         }
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void dispatchDraw(Canvas canvas) {
         super.dispatchDraw(canvas);
-        if (this.f23431c) {
-            this.f23430b.draw(canvas);
+        if (this.f22661c) {
+            this.f22660b.draw(canvas);
         }
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        this.f23430b.a();
+        this.f22660b.a();
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        e eVar = this.f23430b;
-        ValueAnimator valueAnimator = eVar.f8218e;
+        e eVar = this.f22660b;
+        ValueAnimator valueAnimator = eVar.f8722e;
         if (valueAnimator == null || !valueAnimator.isStarted()) {
             return;
         }
-        eVar.f8218e.cancel();
+        eVar.f8722e.cancel();
     }
 
     @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
-        super.onLayout(z, i10, i11, i12, i13);
-        this.f23430b.setBounds(0, 0, getWidth(), getHeight());
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
+        super.onLayout(z, i7, i10, i11, i12);
+        this.f22660b.setBounds(0, 0, getWidth(), getHeight());
     }
 
     @Override // android.view.View
     public final boolean verifyDrawable(Drawable drawable) {
-        return super.verifyDrawable(drawable) || drawable == this.f23430b;
+        return super.verifyDrawable(drawable) || drawable == this.f22660b;
     }
 
-    public ShimmerFrameLayout(Context context, AttributeSet attributeSet, int i10) {
+    public ShimmerFrameLayout(Context context, AttributeSet attributeSet, int i7) {
         super(context, attributeSet, 0);
-        this.f23429a = new Paint();
-        this.f23430b = new e();
-        this.f23431c = true;
+        this.f22659a = new Paint();
+        this.f22660b = new e();
+        this.f22661c = true;
         a(context, attributeSet);
     }
 }

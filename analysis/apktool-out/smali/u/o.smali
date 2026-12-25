@@ -1,6 +1,6 @@
 .class public final synthetic Lu/o;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,11 +9,11 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:LU3/r;
+.field public final synthetic b:Lq5/d;
 
 
 # direct methods
-.method public synthetic constructor <init>(LU3/r;I)V
+.method public synthetic constructor <init>(Lq5/d;I)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lu/o;->b:LU3/r;
+    iput-object p1, p0, Lu/o;->b:Lq5/d;
 
     .line 4
     .line 5
@@ -48,19 +48,19 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lu/o;->b:LU3/r;
+    iget-object v0, p0, Lu/o;->b:Lq5/d;
 
     .line 7
     .line 8
-    iget-object v1, v0, LU3/r;->d:Ljava/lang/Object;
+    iget-object v1, v0, Lq5/d;->c:Ljava/lang/Object;
 
     .line 9
     .line 10
-    check-cast v1, LU3/c;
+    check-cast v1, Lt8/a;
 
     .line 11
     .line 12
-    iget-object v1, v1, LU3/c;->c:Ljava/lang/Object;
+    iget-object v1, v1, Lt8/a;->c:Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -83,15 +83,15 @@
 
     .line 22
     .line 23
-    iget-object v0, v0, LU3/r;->d:Ljava/lang/Object;
+    iget-object v0, v0, Lq5/d;->c:Ljava/lang/Object;
 
     .line 24
     .line 25
-    check-cast v0, LU3/c;
+    check-cast v0, Lt8/a;
 
     .line 26
     .line 27
-    iget-object v0, v0, LU3/c;->c:Ljava/lang/Object;
+    iget-object v0, v0, Lt8/a;->c:Ljava/lang/Object;
 
     .line 28
     .line 29
@@ -132,15 +132,15 @@
 
     .line 47
     :cond_0
-    iget-object v1, v0, LU3/r;->d:Ljava/lang/Object;
+    iget-object v1, v0, Lq5/d;->c:Ljava/lang/Object;
 
     .line 48
     .line 49
-    check-cast v1, LU3/c;
+    check-cast v1, Lt8/a;
 
     .line 50
     .line 51
-    iget-object v1, v1, LU3/c;->c:Ljava/lang/Object;
+    iget-object v1, v1, Lt8/a;->c:Ljava/lang/Object;
 
     .line 52
     .line 53
@@ -157,15 +157,15 @@
     .line 58
     .line 59
     .line 60
-    iget-object v1, v0, LU3/r;->d:Ljava/lang/Object;
+    iget-object v1, v0, Lq5/d;->c:Ljava/lang/Object;
 
     .line 61
     .line 62
-    check-cast v1, LU3/c;
+    check-cast v1, Lt8/a;
 
     .line 63
     .line 64
-    iget-object v1, v1, LU3/c;->c:Ljava/lang/Object;
+    iget-object v1, v1, Lt8/a;->c:Ljava/lang/Object;
 
     .line 65
     .line 66
@@ -181,15 +181,15 @@
     .line 70
     .line 71
     .line 72
-    iget-object v0, v0, LU3/r;->d:Ljava/lang/Object;
+    iget-object v0, v0, Lq5/d;->c:Ljava/lang/Object;
 
     .line 73
     .line 74
-    check-cast v0, LU3/c;
+    check-cast v0, Lt8/a;
 
     .line 75
     .line 76
-    iget-object v0, v0, LU3/c;->c:Ljava/lang/Object;
+    iget-object v0, v0, Lt8/a;->c:Ljava/lang/Object;
 
     .line 77
     .line 78
@@ -211,11 +211,11 @@
 
     .line 86
     :pswitch_0
-    iget-object v0, p0, Lu/o;->b:LU3/r;
+    iget-object v0, p0, Lu/o;->b:Lq5/d;
 
     .line 87
     .line 88
-    iget-object v1, v0, LU3/r;->c:Ljava/lang/Object;
+    iget-object v1, v0, Lq5/d;->b:Ljava/lang/Object;
 
     .line 89
     .line 90
@@ -242,15 +242,15 @@
 
     .line 100
     :cond_1
-    iget-object v1, v0, LU3/r;->d:Ljava/lang/Object;
+    iget-object v1, v0, Lq5/d;->c:Ljava/lang/Object;
 
     .line 101
     .line 102
-    check-cast v1, LU3/c;
+    check-cast v1, Lt8/a;
 
     .line 103
     .line 104
-    iget-object v1, v1, LU3/c;->c:Ljava/lang/Object;
+    iget-object v1, v1, Lt8/a;->c:Ljava/lang/Object;
 
     .line 105
     .line 106
@@ -269,7 +269,7 @@
     const/4 v3, 0x1
 
     .line 113
-    invoke-direct {v2, v0, v3}, Lu/o;-><init>(LU3/r;I)V
+    invoke-direct {v2, v0, v3}, Lu/o;-><init>(Lq5/d;I)V
 
     .line 114
     .line 115

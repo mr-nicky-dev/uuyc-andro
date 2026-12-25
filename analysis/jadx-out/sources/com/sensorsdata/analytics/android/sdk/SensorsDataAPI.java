@@ -52,7 +52,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SensorsDataAPI extends AbstractSensorsDataAPI {
     public static String ANDROID_PLUGIN_VERSION = "4.0.6";
@@ -60,7 +60,7 @@ public class SensorsDataAPI extends AbstractSensorsDataAPI {
     static final String VERSION = "6.8.5";
     public static final int VTRACK_SUPPORTED_MIN_API = 16;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum AutoTrackEventType {
         APP_START(1),
         APP_END(2),
@@ -69,19 +69,19 @@ public class SensorsDataAPI extends AbstractSensorsDataAPI {
 
         public final int eventValue;
 
-        AutoTrackEventType(int i10) {
-            this.eventValue = i10;
+        AutoTrackEventType(int i7) {
+            this.eventValue = i7;
         }
 
-        public static String autoTrackEventName(int i10) {
-            if (i10 == 1) {
+        public static String autoTrackEventName(int i7) {
+            if (i7 == 1) {
                 return "$AppStart";
             }
-            if (i10 == 2) {
+            if (i7 == 2) {
                 return "$AppEnd";
             }
-            if (i10 != 4) {
-                return i10 != 8 ? "" : "$AppViewScreen";
+            if (i7 != 4) {
+                return i7 != 8 ? "" : "$AppViewScreen";
             }
             return "$AppClick";
         }
@@ -91,7 +91,7 @@ public class SensorsDataAPI extends AbstractSensorsDataAPI {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum DebugMode {
         DEBUG_OFF(false, false),
         DEBUG_ONLY(true, false),
@@ -114,7 +114,7 @@ public class SensorsDataAPI extends AbstractSensorsDataAPI {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public final class NetworkType {
         public static final int TYPE_2G = 1;
         public static final int TYPE_3G = 2;
@@ -1198,21 +1198,21 @@ public class SensorsDataAPI extends AbstractSensorsDataAPI {
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.ISensorsDataAPI
-    public void setFlushBulkSize(int i10) {
-        if (i10 < 0) {
+    public void setFlushBulkSize(int i7) {
+        if (i7 < 0) {
             SALog.i("SA.SensorsDataAPI", "The value of flushBulkSize is invalid");
         }
-        AbstractSensorsDataAPI.mSAConfigOptions.setFlushBulkSize(i10);
+        AbstractSensorsDataAPI.mSAConfigOptions.setFlushBulkSize(i7);
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.ISensorsDataAPI
-    public void setFlushInterval(int i10) {
-        AbstractSensorsDataAPI.mSAConfigOptions.setFlushInterval(i10);
+    public void setFlushInterval(int i7) {
+        AbstractSensorsDataAPI.mSAConfigOptions.setFlushInterval(i7);
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.ISensorsDataAPI
-    public void setFlushNetworkPolicy(int i10) {
-        AbstractSensorsDataAPI.mSAConfigOptions.setNetworkTypePolicy(i10);
+    public void setFlushNetworkPolicy(int i7) {
+        AbstractSensorsDataAPI.mSAConfigOptions.setNetworkTypePolicy(i7);
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.ISensorsDataAPI
@@ -1231,19 +1231,19 @@ public class SensorsDataAPI extends AbstractSensorsDataAPI {
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.ISensorsDataAPI
-    public void setSessionIntervalTime(int i10) {
+    public void setSessionIntervalTime(int i7) {
         if (DbAdapter.getInstance() == null) {
             SALog.i("SA.SensorsDataAPI", "The static method sharedInstance(context, serverURL, debugMode) should be called before calling sharedInstance()");
             return;
         }
-        if (i10 < 10000 || i10 > 300000) {
-            SALog.i("SA.SensorsDataAPI", "SessionIntervalTime:" + i10 + " is invalid, session interval time is between 10s and 300s.");
+        if (i7 < 10000 || i7 > 300000) {
+            SALog.i("SA.SensorsDataAPI", "SessionIntervalTime:" + i7 + " is invalid, session interval time is between 10s and 300s.");
             return;
         }
         InternalConfigOptions internalConfigOptions = this.mInternalConfigs;
-        if (i10 != internalConfigOptions.sessionTime) {
-            internalConfigOptions.sessionTime = i10;
-            DbAdapter.getInstance().commitSessionIntervalTime(i10);
+        if (i7 != internalConfigOptions.sessionTime) {
+            internalConfigOptions.sessionTime = i7;
+            DbAdapter.getInstance().commitSessionIntervalTime(i7);
         }
     }
 
@@ -1721,8 +1721,8 @@ public class SensorsDataAPI extends AbstractSensorsDataAPI {
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.core.mediator.autotrack.AutoTrackProtocol
-    public boolean isAutoTrackEventTypeIgnored(int i10) {
-        Boolean bool = (Boolean) SAModuleManager.getInstance().invokeModuleFunction(Modules.AutoTrack.MODULE_NAME, Modules.AutoTrack.METHOD_IS_AUTOTRACK_EVENT_TYPE_IGNORED, Integer.valueOf(i10));
+    public boolean isAutoTrackEventTypeIgnored(int i7) {
+        Boolean bool = (Boolean) SAModuleManager.getInstance().invokeModuleFunction(Modules.AutoTrack.MODULE_NAME, Modules.AutoTrack.METHOD_IS_AUTOTRACK_EVENT_TYPE_IGNORED, Integer.valueOf(i7));
         return bool != null && bool.booleanValue();
     }
 

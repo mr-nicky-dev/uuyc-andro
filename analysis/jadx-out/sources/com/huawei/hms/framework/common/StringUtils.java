@@ -8,7 +8,7 @@ import java.util.Collection;
 import java.util.Iterator;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class StringUtils {
     private static final int INIT_CAPACITY = 1024;
@@ -21,9 +21,9 @@ public class StringUtils {
             return str;
         }
         char[] charArray = str.toCharArray();
-        for (int i10 = 0; i10 < charArray.length; i10++) {
-            if (i10 % 2 != 0) {
-                charArray[i10] = '*';
+        for (int i7 = 0; i7 < charArray.length; i7++) {
+            if (i7 % 2 != 0) {
+                charArray[i7] = '*';
             }
         }
         return new String(charArray);
@@ -138,15 +138,15 @@ public class StringUtils {
         }
     }
 
-    public static int stringToInteger(String str, int i10) {
+    public static int stringToInteger(String str, int i7) {
         if (TextUtils.isEmpty(str)) {
-            return i10;
+            return i7;
         }
         try {
             return Integer.parseInt(str);
         } catch (NumberFormatException e5) {
             Logger.w(TAG, "String to Integer catch NumberFormatException." + anonymizeMessage(e5.getMessage()));
-            return i10;
+            return i7;
         }
     }
 
@@ -162,17 +162,17 @@ public class StringUtils {
         }
     }
 
-    public static String substring(String str, int i10) {
+    public static String substring(String str, int i7) {
         if (checkCompatible(SAFE_STRING_PATH)) {
             try {
-                return SafeString.substring(str, i10);
+                return SafeString.substring(str, i7);
             } catch (Throwable unused) {
                 Logger.w(TAG, "SafeString.substring error");
             }
         }
-        if (!TextUtils.isEmpty(str) && str.length() >= i10 && i10 >= 0) {
+        if (!TextUtils.isEmpty(str) && str.length() >= i7 && i7 >= 0) {
             try {
-                return str.substring(i10);
+                return str.substring(i7);
             } catch (Exception unused2) {
             }
         }
@@ -196,17 +196,17 @@ public class StringUtils {
         }
     }
 
-    public static String substring(String str, int i10, int i11) {
+    public static String substring(String str, int i7, int i10) {
         if (isAegisStringLibraryLoaded || checkCompatible(SAFE_STRING_PATH)) {
             try {
-                return SafeString.substring(str, i10, i11);
+                return SafeString.substring(str, i7, i10);
             } catch (Throwable unused) {
                 Logger.w(TAG, "SafeString.substring error");
             }
         }
-        if (!TextUtils.isEmpty(str) && i10 >= 0 && i11 <= str.length() && i11 >= i10) {
+        if (!TextUtils.isEmpty(str) && i7 >= 0 && i10 <= str.length() && i10 >= i7) {
             try {
-                return str.substring(i10, i11);
+                return str.substring(i7, i10);
             } catch (Exception unused2) {
             }
         }

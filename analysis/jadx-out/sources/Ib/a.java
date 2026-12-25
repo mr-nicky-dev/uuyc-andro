@@ -1,46 +1,37 @@
 package Ib;
 
-import Oe.k;
-import bg.b;
+import Ae.q;
+import Nb.d;
+import Qe.w;
+import U3.f;
+import com.netease.pushclient.PushManager;
+import com.remote.app.BlinkApplication;
+import p140ja.i;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class a {
-
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f7751a;
+public final class a extends b {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final String f7752b;
+    public final q f7871b = f.J(new E8.q(28));
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final long f7753c;
+    public a() {
+        d dVarF = f();
+        dVarF.getClass();
+        BlinkApplication blinkApplication = p140ja.f.f39818a;
+        p140ja.f.a().registerActivityLifecycleCallbacks(dVarF.f10199e);
+        if (i.e()) {
+            return;
+        }
+        p296u8.a aVar = lg.a.f41117b;
+        if (aVar == null) {
+            throw new IllegalStateException("KoinApplication has not been started");
+        }
+        ((p322w8.a) ((ug.a) aVar.f47156d).f47605d.c(w.a(p322w8.a.class), null, null)).i().b(f());
+        PushManager.setForceShowMsgOnFront(true);
+    }
 
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final boolean f7754d;
-
-    /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final b f7755e;
-
-    /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final b f7756f;
-
-    /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final Ne.a f7757g;
-
-    public a(String str, String str2, b bVar, b bVar2, Ne.a aVar, int i10) {
-        long j = (i10 & 4) != 0 ? 3000L : com.heytap.mcssdk.constant.a.f25250r;
-        boolean z = (i10 & 8) == 0;
-        bVar2 = (i10 & 64) != 0 ? null : bVar2;
-        aVar = (i10 & 128) != 0 ? null : aVar;
-        k.e(str, "title");
-        k.e(str2, "desc");
-        this.f7751a = str;
-        this.f7752b = str2;
-        this.f7753c = j;
-        this.f7754d = z;
-        this.f7755e = bVar;
-        this.f7756f = bVar2;
-        this.f7757g = aVar;
+    public final d f() {
+        return (d) this.f7871b.getValue();
     }
 }

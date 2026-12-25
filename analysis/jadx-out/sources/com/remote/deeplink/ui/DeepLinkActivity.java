@@ -1,30 +1,29 @@
 package com.remote.deeplink.ui;
 
 import A0.AbstractC0055b;
-import Bf.s;
-import Oe.k;
-import Oe.w;
-import Xb.T;
-import Xb.b0;
-import Xe.o;
+import Ae.q;
+import Df.s;
+import Qe.k;
+import Qe.w;
+import Y4.b;
+import Zb.T;
+import Zb.b0;
+import Ze.n;
 import android.app.Activity;
 import android.net.Uri;
 import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
 import com.alibaba.android.arouter.facade.Postcard;
 import com.remote.app.BlinkApplication;
-import da.h;
+import fa.h;
 import java.util.Iterator;
-import p111ha.f;
-import p111ha.p;
-import p179m5.b;
-import p212oa.c;
-import p212oa.d;
-import p257rb.a;
-import p357ye.m;
-import p357ye.n;
+import p140ja.f;
+import p140ja.o;
+import p241qa.c;
+import p241qa.d;
+import p284tb.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class DeepLinkActivity extends AppCompatActivity {
     public static final /* synthetic */ int z = 0;
@@ -33,7 +32,7 @@ public final class DeepLinkActivity extends AppCompatActivity {
     public final void onCreate(Bundle bundle) {
         Object next;
         String string;
-        Object objP;
+        Object objS;
         super.onCreate(bundle);
         Uri data = getIntent().getData();
         String string2 = data != null ? data.toString() : null;
@@ -47,53 +46,53 @@ public final class DeepLinkActivity extends AppCompatActivity {
             finish();
             return;
         }
-        if (!hc.a.f37039a.a("key_agree_licence", false)) {
+        if (!jc.a.f39866a.a("key_agree_licence", false)) {
             finish();
-            Q4.a.u().getClass();
-            Postcard postcardAddFlags = Q4.a.n("/app/LaunchActivity").withTransition(0, 0).addFlags(335577088);
-            BlinkApplication blinkApplication = f.f36994a;
+            Q4.a.x().getClass();
+            Postcard postcardAddFlags = Q4.a.k("/app/LaunchActivity").withTransition(0, 0).addFlags(335577088);
+            BlinkApplication blinkApplication = f.f39818a;
             postcardAddFlags.navigation(f.a());
             return;
         }
-        p295u8.a aVar = jg.a.f39813b;
+        p296u8.a aVar = lg.a.f41117b;
         if (aVar == null) {
             throw new IllegalStateException("KoinApplication has not been started");
         }
-        if (!((p323w8.a) ((sg.a) aVar.f46998d).f46145d.c(w.a(p323w8.a.class), null, null)).j().g()) {
-            p295u8.a aVar2 = jg.a.f39813b;
+        if (!((p322w8.a) ((ug.a) aVar.f47156d).f47605d.c(w.a(p322w8.a.class), null, null)).i().g()) {
+            p296u8.a aVar2 = lg.a.f41117b;
             if (aVar2 == null) {
                 throw new IllegalStateException("KoinApplication has not been started");
             }
-            p212oa.a aVar3 = (p212oa.a) ((c) ((sg.a) aVar2.f46998d).f46145d.c(w.a(c.class), null, null));
-            if (!o.v0(string2)) {
+            p241qa.a aVar3 = (p241qa.a) ((c) ((ug.a) aVar2.f47156d).f47605d.c(w.a(c.class), null, null));
+            if (!n.M0(string2)) {
                 try {
-                    p pVarD = new p(string2).d();
-                    pVarD.a("flag_pre_login", "true", false);
-                    objP = pVarD.toString();
+                    o oVarD = new o(string2).d();
+                    oVarD.a("flag_pre_login", "true", false);
+                    objS = oVarD.toString();
                 } catch (Throwable th) {
-                    objP = b.p(th);
+                    objS = b.s(th);
                 }
-                Throwable thA = n.a(objP);
+                Throwable thA = Ae.o.a(objS);
                 if (thA != null) {
                     a.c("PluginDeepLink", "setPreLoginDeeplink parse Uri fail：".concat(string2), thA);
                 }
-                if (objP instanceof m) {
-                    objP = null;
+                if (objS instanceof Ae.n) {
+                    objS = null;
                 }
-                String str = (String) objP;
+                String str = (String) objS;
                 if (str != null) {
-                    aVar3.f42795c = new d(str);
+                    aVar3.f44018c = new d(str);
                 }
             }
-            p295u8.a aVar4 = jg.a.f39813b;
+            p296u8.a aVar4 = lg.a.f41117b;
             if (aVar4 == null) {
                 throw new IllegalStateException("KoinApplication has not been started");
             }
-            ((K8.b) ((sg.a) aVar4.f46998d).f46145d.c(w.a(K8.b.class), null, null)).k(b0.Login, null);
+            ((K8.a) ((ug.a) aVar4.f47156d).f47605d.c(w.a(K8.a.class), null, null)).k(b0.Login, null);
             finish();
             return;
         }
-        Iterator it = p010aa.a.f17321c.iterator();
+        Iterator it = p042ca.a.f21781c.iterator();
         do {
             if (!it.hasNext()) {
                 next = null;
@@ -102,36 +101,36 @@ public final class DeepLinkActivity extends AppCompatActivity {
             next = it.next();
         } while (!k.a(((Activity) next).getComponentName().getClassName(), "com.remote.app.ui.activity.ComposeMainActivity"));
         Activity activity = (Activity) next;
-        if (Xe.p.F(activity != null ? Integer.valueOf(activity.getTaskId()) : null) == getTaskId()) {
+        if (p321w7.c.G(activity != null ? Integer.valueOf(activity.getTaskId()) : null) == getTaskId()) {
             finish();
-            p357ye.p pVar = p111ha.c.f36988a;
-            p111ha.c.a().post(new Vb.b(22, string2));
+            q qVar = p140ja.c.f39812a;
+            p140ja.c.a().post(new Xb.b(25, string2));
             return;
         }
-        AbstractC0055b.u("[", a.f44651b, "][DeepLinkActivity]", "main task not found, route to home with deeplink");
-        p295u8.a aVar5 = jg.a.f39813b;
+        AbstractC0055b.u("[", a.f46656b, "][DeepLinkActivity]", "main task not found, route to home with deeplink");
+        p296u8.a aVar5 = lg.a.f41117b;
         if (aVar5 == null) {
             throw new IllegalStateException("KoinApplication has not been started");
         }
-        K8.b bVar = (K8.b) ((sg.a) aVar5.f46998d).f46145d.c(w.a(K8.b.class), null, null);
+        K8.a aVar6 = (K8.a) ((ug.a) aVar5.f47156d).f47605d.c(w.a(K8.a.class), null, null);
         b0 b0Var = b0.Home;
         T t10 = new T(string2);
         try {
-            s sVar = h.f32575a;
+            s sVar = h.f36221a;
             sVar.getClass();
             string = sVar.d(T.Companion.serializer(), t10);
         } catch (IllegalArgumentException unused) {
-            string = p179m5.a.d0(t10).toString();
+            string = og.c.T(t10).toString();
         } catch (Exception e5) {
             String strB = w.a(T.class).b();
             if (strB == null) {
                 strB = "";
             }
             a.c("JsonIO", strB, e5);
-            p357ye.p pVar2 = p010aa.b.f17322a;
+            q qVar2 = p042ca.c.f21783a;
             string = "";
         }
-        bVar.k(b0Var, string);
+        aVar6.k(b0Var, string);
         finish();
     }
 }

@@ -1,7 +1,7 @@
 package com.bun.miitmdid.core;
 
-import F.h;
-import M3.w;
+import U3.f;
+import Y4.b;
 import android.content.Context;
 import android.content.SharedPreferences;
 import android.os.Build;
@@ -18,7 +18,7 @@ import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.lang.reflect.Method;
 import java.util.zip.CRC32;
-import p102h.a;
+import p105h.a;
 
 /* JADX INFO: loaded from: classes.dex */
 @a
@@ -55,10 +55,10 @@ public class Utils {
                 return -1L;
             }
             int length = (int) file.length();
-            FileInputStream fileInputStreamH = h.h(new FileInputStream(str), str);
+            FileInputStream fileInputStreamJ = f.j(new FileInputStream(str), str);
             CRC32 crc32 = new CRC32();
             byte[] bArr = new byte[length];
-            for (int i10 = 0; i10 < length; i10 += fileInputStreamH.read(bArr, i10, length - i10)) {
+            for (int i7 = 0; i7 < length; i7 += fileInputStreamJ.read(bArr, i7, length - i7)) {
             }
             crc32.update(length);
             return crc32.getValue();
@@ -71,11 +71,11 @@ public class Utils {
     public static void getFileListame(String str) {
         File[] fileArrListFiles = new File(str).listFiles();
         if (fileArrListFiles != null) {
-            for (int i10 = 0; i10 < fileArrListFiles.length; i10++) {
-                Log.i("Utils", fileArrListFiles[i10].getName());
-                if (fileArrListFiles[i10].isDirectory()) {
-                    getFileListame(fileArrListFiles[i10].getAbsolutePath());
-                    Log.i("Utils", String.valueOf(fileArrListFiles[i10].getAbsolutePath()) + fileArrListFiles[i10].getName());
+            for (int i7 = 0; i7 < fileArrListFiles.length; i7++) {
+                Log.i("Utils", fileArrListFiles[i7].getName());
+                if (fileArrListFiles[i7].isDirectory()) {
+                    getFileListame(fileArrListFiles[i7].getAbsolutePath());
+                    Log.i("Utils", String.valueOf(fileArrListFiles[i7].getAbsolutePath()) + fileArrListFiles[i7].getName());
                 }
             }
         }
@@ -124,16 +124,16 @@ public class Utils {
         File file = new File(str);
         byte[] bArr = new byte[WXMediaMessage.THUMB_LENGTH_LIMIT];
         BufferedInputStream bufferedInputStream = new BufferedInputStream(inputStream);
-        BufferedOutputStream bufferedOutputStream = new BufferedOutputStream(w.V(new FileOutputStream(file), file));
+        BufferedOutputStream bufferedOutputStream = new BufferedOutputStream(b.q(new FileOutputStream(file), file));
         while (true) {
-            int i10 = bufferedInputStream.read(bArr);
-            if (i10 <= 0) {
+            int i7 = bufferedInputStream.read(bArr);
+            if (i7 <= 0) {
                 bufferedOutputStream.flush();
                 bufferedOutputStream.close();
                 bufferedInputStream.close();
                 return;
             }
-            bufferedOutputStream.write(bArr, 0, i10);
+            bufferedOutputStream.write(bArr, 0, i7);
         }
     }
 

@@ -1,6 +1,6 @@
 package com.huawei.hms.push.constant;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class RemoteMessageConst {
     public static final String ANALYTIC_INFO = "analyticInfo";
@@ -32,7 +32,7 @@ public class RemoteMessageConst {
     public static final String TTL = "ttl";
     public static final String URGENCY = "urgency";
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class MessageBody {
         public static final String MSG = "msg";
         public static final String MSG_CONTENT = "msgContent";
@@ -41,7 +41,7 @@ public class RemoteMessageConst {
         public static final String PS_CONTENT = "psContent";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Notification {
         public static final String AUTO_CANCEL = "autoCancel";
         public static final String BADGE_SET_NUM = "badgeSetNum";

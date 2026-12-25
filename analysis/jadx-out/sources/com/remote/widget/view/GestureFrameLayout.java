@@ -1,82 +1,83 @@
 package com.remote.widget.view;
 
-import Ne.d;
-import Oe.k;
-import Q9.E;
-import Td.e;
-import Vb.b;
+import Ae.q;
+import Pe.d;
+import Qe.k;
+import S.a;
+import U3.f;
+import Vd.e;
+import Xb.b;
 import android.content.res.Configuration;
 import android.view.GestureDetector;
 import android.view.MotionEvent;
 import android.view.ViewConfiguration;
 import android.widget.FrameLayout;
-import p059de.g;
-import p059de.j;
-import p179m5.a;
-import p357ye.p;
+import j8.c;
+import p089fe.g;
+import p089fe.j;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class GestureFrameLayout extends FrameLayout {
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public static final /* synthetic */ int f30220i = 0;
+    public static final /* synthetic */ int f29438i = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final p f30221a;
+    public final q f29439a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f30222b;
+    public final int f29440b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f30223c;
+    public boolean f29441c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public float f30224d;
+    public float f29442d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f30225e;
+    public int f29443e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public j f30226f;
+    public j f29444f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public d f30227g;
+    public d f29445g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final E f30228h;
+    public final a f29446h;
 
     public GestureFrameLayout(e eVar) {
         super(eVar, null);
-        this.f30221a = a.K(new J9.e(24, eVar, this));
-        this.f30222b = ViewConfiguration.get(eVar).getScaledTouchSlop();
-        this.f30225e = getResources().getConfiguration().orientation;
-        this.f30228h = new E(3, this);
+        this.f29439a = f.J(new L9.e(27, eVar, this));
+        this.f29440b = ViewConfiguration.get(eVar).getScaledTouchSlop();
+        this.f29443e = getResources().getConfiguration().orientation;
+        this.f29446h = new a(3, this);
     }
 
     private final GestureDetector getGestureDetector() {
-        return (GestureDetector) this.f30221a.getValue();
+        return (GestureDetector) this.f29439a.getValue();
     }
 
     public final d getOrientationChangeListener() {
-        return this.f30227g;
+        return this.f29445g;
     }
 
     public final j getScrollListener() {
-        return this.f30226f;
+        return this.f29444f;
     }
 
     @Override // android.view.View
     public final void onConfigurationChanged(Configuration configuration) {
         k.e(configuration, "newConfig");
         super.onConfigurationChanged(configuration);
-        int i10 = this.f30225e;
-        int i11 = configuration.orientation;
-        if (i10 != i11) {
-            this.f30225e = i11;
-            d dVar = this.f30227g;
+        int i7 = this.f29443e;
+        int i10 = configuration.orientation;
+        if (i7 != i10) {
+            this.f29443e = i10;
+            d dVar = this.f29445g;
             if (dVar != null) {
-                dVar.e(Integer.valueOf(i11));
+                dVar.f(Integer.valueOf(i10));
             }
         }
     }
@@ -85,7 +86,7 @@ public final class GestureFrameLayout extends FrameLayout {
     public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
         k.e(motionEvent, "ev");
         getGestureDetector().onTouchEvent(motionEvent);
-        return this.f30223c;
+        return this.f29441c;
     }
 
     @Override // android.view.View
@@ -95,24 +96,24 @@ public final class GestureFrameLayout extends FrameLayout {
         boolean zOnTouchEvent = getGestureDetector().onTouchEvent(motionEvent);
         int action = motionEvent.getAction();
         if (action == 1 || action == 3) {
-            if (!zOnTouchEvent && (jVar = this.f30226f) != null) {
-                I4.d dVar = (I4.d) jVar;
-                if (motionEvent.getY() - this.f30224d < 0.0f) {
-                    g gVar = (g) dVar.f7443b;
-                    gVar.f32593b.post(new b(7, gVar));
+            if (!zOnTouchEvent && (jVar = this.f29444f) != null) {
+                c cVar = (c) jVar;
+                if (motionEvent.getY() - this.f29442d < 0.0f) {
+                    g gVar = (g) cVar.f39801b;
+                    gVar.f36243b.post(new b(7, gVar));
                 }
             }
-            this.f30223c = false;
+            this.f29441c = false;
         }
-        return this.f30223c;
+        return this.f29441c;
     }
 
     public final void setOrientationChangeListener(d dVar) {
-        this.f30227g = dVar;
+        this.f29445g = dVar;
     }
 
     public final void setScrollListener(j jVar) {
-        this.f30226f = jVar;
+        this.f29444f = jVar;
     }
 
     @Override // android.widget.FrameLayout, android.view.ViewGroup

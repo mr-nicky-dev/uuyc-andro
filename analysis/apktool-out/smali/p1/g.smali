@@ -1,12 +1,12 @@
 .class public final Lp1/g;
-.super LE/e;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Li1/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final b:Lp1/f;
+.field public final d:Lp1/f;
 
-.field public final c:LF0/b0;
+.field public final e:LF0/b0;
 
 
 # direct methods
@@ -19,7 +19,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lp1/g;->b:Lp1/f;
+    iput-object p1, p0, Lp1/g;->d:Lp1/f;
 
     .line 5
     .line 6
@@ -34,7 +34,7 @@
     move-result-object p1
 
     .line 11
-    iput-object p1, p0, Lp1/g;->c:LF0/b0;
+    iput-object p1, p0, Lp1/g;->e:LF0/b0;
 
     .line 12
     .line 13
@@ -43,36 +43,11 @@
 
 
 # virtual methods
-.method public final B(Lp1/f;)Z
+.method public final D(Lp1/f;)Ljava/lang/Object;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lp1/g;->b:Lp1/f;
-
-    .line 2
-    .line 3
-    if-ne p1, v0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p1, 0x1
-
-    .line 6
-    return p1
-
-    .line 7
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 8
-    return p1
-.end method
-
-.method public final E(Lp1/f;)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lp1/g;->b:Lp1/f;
+    iget-object v0, p0, Lp1/g;->d:Lp1/f;
 
     .line 2
     .line 3
@@ -105,7 +80,7 @@
     .line 14
     .line 15
     :cond_1
-    iget-object p1, p0, Lp1/g;->c:LF0/b0;
+    iget-object p1, p0, Lp1/g;->e:LF0/b0;
 
     .line 16
     .line 17
@@ -130,4 +105,29 @@
     .line 26
     :cond_2
     return-object p1
+.end method
+
+.method public final s(Lp1/f;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lp1/g;->d:Lp1/f;
+
+    .line 2
+    .line 3
+    if-ne p1, v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 p1, 0x1
+
+    .line 6
+    return p1
+
+    .line 7
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 8
+    return p1
 .end method

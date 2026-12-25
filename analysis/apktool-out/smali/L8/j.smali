@@ -1,10 +1,10 @@
 .class public final LL8/j;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
-.annotation runtime Lwf/h;
+.annotation runtime Lyf/h;
 .end annotation
 
 
@@ -78,11 +78,11 @@
     :cond_1
     sget-object p1, LL8/h;->a:LL8/h;
 
-    invoke-virtual {p1}, LL8/h;->getDescriptor()Lyf/g;
+    invoke-virtual {p1}, LL8/h;->getDescriptor()LAf/g;
 
     move-result-object p1
 
-    invoke-static {p5, v1, p1}, LAf/T;->g(IILyf/g;)V
+    invoke-static {p5, v1, p1}, LCf/T;->g(IILAf/g;)V
 
     const/4 p1, 0x0
 
@@ -94,11 +94,11 @@
 
     const-string v0, "connectId"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "remark"
 
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -159,7 +159,7 @@
 
     .line 16
     .line 17
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
@@ -183,7 +183,7 @@
 
     .line 27
     .line 28
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 29
     .line 30

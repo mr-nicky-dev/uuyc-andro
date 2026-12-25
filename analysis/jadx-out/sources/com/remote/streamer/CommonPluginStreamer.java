@@ -1,27 +1,29 @@
 package com.remote.streamer;
 
-import Bf.s;
-import Bf.z;
-import Oe.k;
-import Oe.w;
-import Of.l;
-import Vf.f;
-import Wb.a;
+import Ae.i;
+import Df.s;
+import Df.z;
+import Qe.k;
+import Qe.w;
+import U3.f;
+import W9.r;
+import Wc.d;
+import Y4.b;
+import Yb.a;
 import com.remote.streamer.api.IPluginStreamer;
 import com.remote.streamer.api.service.IControlledService;
 import com.remote.streamer.api.service.IControllerService;
 import com.remote.streamer.service.ControlledService;
 import com.remote.streamer.service.ControllerService;
-import p179m5.b;
-import p357ye.h;
+import fa.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class CommonPluginStreamer extends a implements IPluginStreamer {
     public static final int $stable = 8;
-    private final h controllerService$delegate = p179m5.a.K(new X8.a(7));
-    private final h controlledService$delegate = p179m5.a.K(new X8.a(8));
-    private final h streamerVersion$delegate = p179m5.a.K(new f(3, this));
+    private final i controllerService$delegate = f.J(new d(23));
+    private final i controlledService$delegate = f.J(new d(24));
+    private final i streamerVersion$delegate = f.J(new r(8, this));
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final ControlledService controlledService_delegate$lambda$0() {
@@ -63,27 +65,27 @@ public abstract class CommonPluginStreamer extends a implements IPluginStreamer 
             if (str2.length() == 0) {
                 zVar = null;
             } else {
-                s sVar = da.h.f32575a;
+                s sVar = h.f36221a;
                 try {
                     if (str2.length() == 0) {
                         objB = null;
                     } else {
-                        s sVar2 = da.h.f32575a;
+                        s sVar2 = h.f36221a;
                         sVar2.getClass();
-                        objB = sVar2.b(l.K(z.Companion.serializer()), str2);
+                        objB = sVar2.b(b.A(z.Companion.serializer()), str2);
                     }
                 } catch (Exception e5) {
-                    p257rb.a.c("JsonIO", str2, e5);
+                    p284tb.a.c("JsonIO", str2, e5);
                 }
                 zVar = (z) objB;
             }
-            p295u8.a aVar = jg.a.f39813b;
+            p296u8.a aVar = lg.a.f41117b;
             if (aVar == null) {
                 throw new IllegalStateException("KoinApplication has not been started");
             }
-            ((Nc.a) ((sg.a) aVar.f46998d).f46145d.c(w.a(Nc.a.class), null, null)).c(zVar, str);
+            ((Pc.a) ((ug.a) aVar.f47156d).f47605d.c(w.a(Pc.a.class), null, null)).c(zVar, str);
         } catch (Throwable th) {
-            b.p(th);
+            b.s(th);
         }
     }
 }

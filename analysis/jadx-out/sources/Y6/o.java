@@ -25,39 +25,38 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicIntegerArray;
 import java.util.concurrent.atomic.AtomicLong;
-import p032c0.c0;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class o extends y {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f16067a;
+    public final /* synthetic */ int f16066a;
 
-    public /* synthetic */ o(int i10) {
-        this.f16067a = i10;
+    public /* synthetic */ o(int i7) {
+        this.f16066a = i7;
     }
 
-    public static com.google.gson.m b(p054d7.a aVar, int i10) {
-        int iL = AbstractC2594p.l(i10);
+    public static com.google.gson.m b(p053d7.a aVar, int i7) {
+        int iL = AbstractC2552p.l(i7);
         if (iL == 5) {
-            return new com.google.gson.r(aVar.l0());
+            return new com.google.gson.r(aVar.m0());
         }
         if (iL == 6) {
-            return new com.google.gson.r(new X6.h(aVar.l0()));
+            return new com.google.gson.r(new X6.h(aVar.m0()));
         }
         if (iL == 7) {
-            return new com.google.gson.r(Boolean.valueOf(aVar.H()));
+            return new com.google.gson.r(Boolean.valueOf(aVar.Y()));
         }
         if (iL != 8) {
-            throw new IllegalStateException("Unexpected token: ".concat(c0.A(i10)));
+            throw new IllegalStateException("Unexpected token: ".concat(com.meizu.cloud.pushsdk.handler.e.C(i7)));
         }
-        aVar.f0();
-        return com.google.gson.o.f24333a;
+        aVar.k0();
+        return com.google.gson.o.f23565a;
     }
 
-    public static void c(p054d7.b bVar, com.google.gson.m mVar) throws IOException {
+    public static void c(p053d7.b bVar, com.google.gson.m mVar) throws IOException {
         if (mVar == null || (mVar instanceof com.google.gson.o)) {
             bVar.e();
             return;
@@ -68,13 +67,13 @@ public final class o extends y {
                 throw new IllegalStateException("Not a JSON Primitive: " + mVar);
             }
             com.google.gson.r rVar = (com.google.gson.r) mVar;
-            Serializable serializable = rVar.f24335a;
+            Serializable serializable = rVar.f23567a;
             if (!(serializable instanceof Number)) {
                 if (serializable instanceof Boolean) {
                     boolean zBooleanValue = serializable instanceof Boolean ? ((Boolean) serializable).booleanValue() : Boolean.parseBoolean(rVar.b());
                     bVar.j();
                     bVar.c();
-                    bVar.f32555a.write(zBooleanValue ? "true" : "false");
+                    bVar.f31775a.write(zBooleanValue ? "true" : "false");
                     return;
                 }
                 String strB = rVar.b();
@@ -84,7 +83,7 @@ public final class o extends y {
                 }
                 bVar.j();
                 bVar.c();
-                bVar.i(strB);
+                bVar.h(strB);
                 return;
             }
             Number numberA = rVar.a();
@@ -96,34 +95,34 @@ public final class o extends y {
             String string = numberA.toString();
             if (!string.equals("-Infinity") && !string.equals("Infinity") && !string.equals("NaN")) {
                 Class<?> cls = numberA.getClass();
-                if (cls != Integer.class && cls != Long.class && cls != Double.class && cls != Float.class && cls != Byte.class && cls != Short.class && cls != BigDecimal.class && cls != BigInteger.class && cls != AtomicInteger.class && cls != AtomicLong.class && !p054d7.b.f32553h.matcher(string).matches()) {
+                if (cls != Integer.class && cls != Long.class && cls != Double.class && cls != Float.class && cls != Byte.class && cls != Short.class && cls != BigDecimal.class && cls != BigInteger.class && cls != AtomicInteger.class && cls != AtomicLong.class && !p053d7.b.f31773h.matcher(string).matches()) {
                     throw new IllegalArgumentException("String created by " + cls + " is not a valid JSON number: " + string);
                 }
-            } else if (!bVar.f32559e) {
+            } else if (!bVar.f31779e) {
                 throw new IllegalArgumentException("Numeric values must be finite, but was ".concat(string));
             }
             bVar.c();
-            bVar.f32555a.append((CharSequence) string);
+            bVar.f31775a.append((CharSequence) string);
             return;
         }
         boolean z2 = mVar instanceof com.google.gson.l;
         if (z2) {
             bVar.j();
             bVar.c();
-            int i10 = bVar.f32557c;
-            int[] iArr = bVar.f32556b;
-            if (i10 == iArr.length) {
-                bVar.f32556b = Arrays.copyOf(iArr, i10 * 2);
+            int i7 = bVar.f31777c;
+            int[] iArr = bVar.f31776b;
+            if (i7 == iArr.length) {
+                bVar.f31776b = Arrays.copyOf(iArr, i7 * 2);
             }
-            int[] iArr2 = bVar.f32556b;
-            int i11 = bVar.f32557c;
-            bVar.f32557c = i11 + 1;
-            iArr2[i11] = 1;
-            bVar.f32555a.write(91);
+            int[] iArr2 = bVar.f31776b;
+            int i10 = bVar.f31777c;
+            bVar.f31777c = i10 + 1;
+            iArr2[i10] = 1;
+            bVar.f31775a.write(91);
             if (!z2) {
                 throw new IllegalStateException("Not a JSON Array: " + mVar);
             }
-            Iterator it = ((com.google.gson.l) mVar).f24332a.iterator();
+            Iterator it = ((com.google.gson.l) mVar).f23564a.iterator();
             while (it.hasNext()) {
                 c(bVar, (com.google.gson.m) it.next());
             }
@@ -136,235 +135,235 @@ public final class o extends y {
         }
         bVar.j();
         bVar.c();
-        int i12 = bVar.f32557c;
-        int[] iArr3 = bVar.f32556b;
-        if (i12 == iArr3.length) {
-            bVar.f32556b = Arrays.copyOf(iArr3, i12 * 2);
+        int i11 = bVar.f31777c;
+        int[] iArr3 = bVar.f31776b;
+        if (i11 == iArr3.length) {
+            bVar.f31776b = Arrays.copyOf(iArr3, i11 * 2);
         }
-        int[] iArr4 = bVar.f32556b;
-        int i13 = bVar.f32557c;
-        bVar.f32557c = i13 + 1;
-        iArr4[i13] = 3;
-        bVar.f32555a.write(ConstProp.NT_SHARE_TYPE_BAIDU_TIEBA);
+        int[] iArr4 = bVar.f31776b;
+        int i12 = bVar.f31777c;
+        bVar.f31777c = i12 + 1;
+        iArr4[i12] = 3;
+        bVar.f31775a.write(ConstProp.NT_SHARE_TYPE_BAIDU_TIEBA);
         if (!z10) {
             throw new IllegalStateException("Not a JSON Object: " + mVar);
         }
-        Iterator it2 = ((X6.j) ((com.google.gson.p) mVar).f24334a.entrySet()).iterator();
+        Iterator it2 = ((X6.j) ((com.google.gson.p) mVar).f23566a.entrySet()).iterator();
         while (((X6.i) it2).hasNext()) {
             X6.k kVarB = ((X6.i) it2).b();
             String str = (String) kVarB.getKey();
             Objects.requireNonNull(str, "name == null");
-            if (bVar.f32560f != null) {
+            if (bVar.f31780f != null) {
                 throw new IllegalStateException();
             }
-            if (bVar.f32557c == 0) {
+            if (bVar.f31777c == 0) {
                 throw new IllegalStateException("JsonWriter is closed.");
             }
-            bVar.f32560f = str;
+            bVar.f31780f = str;
             c(bVar, (com.google.gson.m) kVarB.getValue());
         }
         bVar.d(3, 5, '}');
     }
 
     @Override // com.google.gson.y
-    public final Object a(p054d7.a aVar) {
+    public final Object a(p053d7.a aVar) {
         com.google.gson.m lVar;
         com.google.gson.m lVar2;
-        boolean zH;
-        switch (this.f16067a) {
+        boolean zY;
+        switch (this.f16066a) {
             case 0:
                 ArrayList arrayList = new ArrayList();
                 aVar.c();
-                while (aVar.y()) {
+                while (aVar.K()) {
                     try {
-                        arrayList.add(Integer.valueOf(aVar.O()));
+                        arrayList.add(Integer.valueOf(aVar.a0()));
                     } catch (NumberFormatException e5) {
                         throw new com.google.gson.s(e5);
                     }
                 }
-                aVar.k();
+                aVar.x();
                 int size = arrayList.size();
                 AtomicIntegerArray atomicIntegerArray = new AtomicIntegerArray(size);
-                for (int i10 = 0; i10 < size; i10++) {
-                    atomicIntegerArray.set(i10, ((Integer) arrayList.get(i10)).intValue());
+                for (int i7 = 0; i7 < size; i7++) {
+                    atomicIntegerArray.set(i7, ((Integer) arrayList.get(i7)).intValue());
                 }
                 return atomicIntegerArray;
             case 1:
-                if (aVar.n0() == 9) {
-                    aVar.f0();
+                if (aVar.o0() == 9) {
+                    aVar.k0();
                     return null;
                 }
                 try {
-                    return Long.valueOf(aVar.a0());
+                    return Long.valueOf(aVar.b0());
                 } catch (NumberFormatException e8) {
                     throw new com.google.gson.s(e8);
                 }
             case 2:
-                if (aVar.n0() != 9) {
-                    return Float.valueOf((float) aVar.L());
+                if (aVar.o0() != 9) {
+                    return Float.valueOf((float) aVar.Z());
                 }
-                aVar.f0();
+                aVar.k0();
                 return null;
             case 3:
-                if (aVar.n0() != 9) {
-                    return Double.valueOf(aVar.L());
+                if (aVar.o0() != 9) {
+                    return Double.valueOf(aVar.Z());
                 }
-                aVar.f0();
+                aVar.k0();
                 return null;
             case 4:
-                if (aVar.n0() == 9) {
-                    aVar.f0();
+                if (aVar.o0() == 9) {
+                    aVar.k0();
                     return null;
                 }
-                String strL0 = aVar.l0();
-                if (strL0.length() == 1) {
-                    return Character.valueOf(strL0.charAt(0));
+                String strM0 = aVar.m0();
+                if (strM0.length() == 1) {
+                    return Character.valueOf(strM0.charAt(0));
                 }
-                StringBuilder sbK = c0.k("Expecting character, got: ", strL0, "; at ");
-                sbK.append(aVar.x(true));
-                throw new com.google.gson.s(sbK.toString());
+                StringBuilder sbJ = com.meizu.cloud.pushsdk.handler.e.j("Expecting character, got: ", strM0, "; at ");
+                sbJ.append(aVar.J(true));
+                throw new com.google.gson.s(sbJ.toString());
             case 5:
-                int iN0 = aVar.n0();
-                if (iN0 != 9) {
-                    return iN0 == 8 ? Boolean.toString(aVar.H()) : aVar.l0();
+                int iO0 = aVar.o0();
+                if (iO0 != 9) {
+                    return iO0 == 8 ? Boolean.toString(aVar.Y()) : aVar.m0();
                 }
-                aVar.f0();
+                aVar.k0();
                 return null;
             case 6:
-                if (aVar.n0() == 9) {
-                    aVar.f0();
+                if (aVar.o0() == 9) {
+                    aVar.k0();
                     return null;
                 }
-                String strL1 = aVar.l0();
+                String strM1 = aVar.m0();
                 try {
-                    return new BigDecimal(strL1);
+                    return new BigDecimal(strM1);
                 } catch (NumberFormatException e10) {
-                    StringBuilder sbK2 = c0.k("Failed parsing '", strL1, "' as BigDecimal; at path ");
-                    sbK2.append(aVar.x(true));
-                    throw new com.google.gson.s(sbK2.toString(), e10);
+                    StringBuilder sbJ2 = com.meizu.cloud.pushsdk.handler.e.j("Failed parsing '", strM1, "' as BigDecimal; at path ");
+                    sbJ2.append(aVar.J(true));
+                    throw new com.google.gson.s(sbJ2.toString(), e10);
                 }
             case 7:
-                if (aVar.n0() == 9) {
-                    aVar.f0();
+                if (aVar.o0() == 9) {
+                    aVar.k0();
                     return null;
                 }
-                String strL2 = aVar.l0();
+                String strM2 = aVar.m0();
                 try {
-                    return new BigInteger(strL2);
+                    return new BigInteger(strM2);
                 } catch (NumberFormatException e11) {
-                    StringBuilder sbK3 = c0.k("Failed parsing '", strL2, "' as BigInteger; at path ");
-                    sbK3.append(aVar.x(true));
-                    throw new com.google.gson.s(sbK3.toString(), e11);
+                    StringBuilder sbJ3 = com.meizu.cloud.pushsdk.handler.e.j("Failed parsing '", strM2, "' as BigInteger; at path ");
+                    sbJ3.append(aVar.J(true));
+                    throw new com.google.gson.s(sbJ3.toString(), e11);
                 }
             case 8:
-                if (aVar.n0() != 9) {
-                    return new X6.h(aVar.l0());
+                if (aVar.o0() != 9) {
+                    return new X6.h(aVar.m0());
                 }
-                aVar.f0();
+                aVar.k0();
                 return null;
             case 9:
-                if (aVar.n0() != 9) {
-                    return new StringBuilder(aVar.l0());
+                if (aVar.o0() != 9) {
+                    return new StringBuilder(aVar.m0());
                 }
-                aVar.f0();
+                aVar.k0();
                 return null;
             case 10:
                 throw new UnsupportedOperationException("Attempted to deserialize a java.lang.Class. Forgot to register a type adapter?");
             case 11:
-                if (aVar.n0() != 9) {
-                    return new StringBuffer(aVar.l0());
+                if (aVar.o0() != 9) {
+                    return new StringBuffer(aVar.m0());
                 }
-                aVar.f0();
+                aVar.k0();
                 return null;
             case 12:
-                if (aVar.n0() == 9) {
-                    aVar.f0();
+                if (aVar.o0() == 9) {
+                    aVar.k0();
                     return null;
                 }
-                String strL3 = aVar.l0();
-                if ("null".equals(strL3)) {
+                String strM3 = aVar.m0();
+                if ("null".equals(strM3)) {
                     return null;
                 }
-                return new URL(strL3);
+                return new URL(strM3);
             case 13:
-                if (aVar.n0() == 9) {
-                    aVar.f0();
+                if (aVar.o0() == 9) {
+                    aVar.k0();
                     return null;
                 }
                 try {
-                    String strL4 = aVar.l0();
-                    if ("null".equals(strL4)) {
+                    String strM4 = aVar.m0();
+                    if ("null".equals(strM4)) {
                         return null;
                     }
-                    return new URI(strL4);
+                    return new URI(strM4);
                 } catch (URISyntaxException e12) {
                     throw new com.google.gson.n(e12);
                 }
             case 14:
-                if (aVar.n0() != 9) {
-                    return InetAddress.getByName(aVar.l0());
+                if (aVar.o0() != 9) {
+                    return InetAddress.getByName(aVar.m0());
                 }
-                aVar.f0();
+                aVar.k0();
                 return null;
             case 15:
-                if (aVar.n0() == 9) {
-                    aVar.f0();
+                if (aVar.o0() == 9) {
+                    aVar.k0();
                     return null;
                 }
-                String strL5 = aVar.l0();
+                String strM5 = aVar.m0();
                 try {
-                    return UUID.fromString(strL5);
+                    return UUID.fromString(strM5);
                 } catch (IllegalArgumentException e13) {
-                    StringBuilder sbK4 = c0.k("Failed parsing '", strL5, "' as UUID; at path ");
-                    sbK4.append(aVar.x(true));
-                    throw new com.google.gson.s(sbK4.toString(), e13);
+                    StringBuilder sbJ4 = com.meizu.cloud.pushsdk.handler.e.j("Failed parsing '", strM5, "' as UUID; at path ");
+                    sbJ4.append(aVar.J(true));
+                    throw new com.google.gson.s(sbJ4.toString(), e13);
                 }
             case 16:
-                String strL6 = aVar.l0();
+                String strM6 = aVar.m0();
                 try {
-                    return Currency.getInstance(strL6);
+                    return Currency.getInstance(strM6);
                 } catch (IllegalArgumentException e14) {
-                    StringBuilder sbK5 = c0.k("Failed parsing '", strL6, "' as Currency; at path ");
-                    sbK5.append(aVar.x(true));
-                    throw new com.google.gson.s(sbK5.toString(), e14);
+                    StringBuilder sbJ5 = com.meizu.cloud.pushsdk.handler.e.j("Failed parsing '", strM6, "' as Currency; at path ");
+                    sbJ5.append(aVar.J(true));
+                    throw new com.google.gson.s(sbJ5.toString(), e14);
                 }
             case 17:
-                if (aVar.n0() == 9) {
-                    aVar.f0();
+                if (aVar.o0() == 9) {
+                    aVar.k0();
                     return null;
                 }
                 aVar.e();
+                int i10 = 0;
                 int i11 = 0;
                 int i12 = 0;
                 int i13 = 0;
                 int i14 = 0;
                 int i15 = 0;
-                int i16 = 0;
-                while (aVar.n0() != 4) {
-                    String strD0 = aVar.d0();
-                    int iO = aVar.O();
-                    if ("year".equals(strD0)) {
-                        i11 = iO;
-                    } else if ("month".equals(strD0)) {
-                        i12 = iO;
-                    } else if ("dayOfMonth".equals(strD0)) {
-                        i13 = iO;
-                    } else if ("hourOfDay".equals(strD0)) {
-                        i14 = iO;
-                    } else if ("minute".equals(strD0)) {
-                        i15 = iO;
-                    } else if ("second".equals(strD0)) {
-                        i16 = iO;
+                while (aVar.o0() != 4) {
+                    String strE0 = aVar.e0();
+                    int iA0 = aVar.a0();
+                    if ("year".equals(strE0)) {
+                        i10 = iA0;
+                    } else if ("month".equals(strE0)) {
+                        i11 = iA0;
+                    } else if ("dayOfMonth".equals(strE0)) {
+                        i12 = iA0;
+                    } else if ("hourOfDay".equals(strE0)) {
+                        i13 = iA0;
+                    } else if ("minute".equals(strE0)) {
+                        i14 = iA0;
+                    } else if ("second".equals(strE0)) {
+                        i15 = iA0;
                     }
                 }
-                aVar.v();
-                return new GregorianCalendar(i11, i12, i13, i14, i15, i16);
+                aVar.y();
+                return new GregorianCalendar(i10, i11, i12, i13, i14, i15);
             case 18:
-                if (aVar.n0() == 9) {
-                    aVar.f0();
+                if (aVar.o0() == 9) {
+                    aVar.k0();
                     return null;
                 }
-                StringTokenizer stringTokenizer = new StringTokenizer(aVar.l0(), "_");
+                StringTokenizer stringTokenizer = new StringTokenizer(aVar.m0(), "_");
                 String strNextToken = stringTokenizer.hasMoreElements() ? stringTokenizer.nextToken() : null;
                 String strNextToken2 = stringTokenizer.hasMoreElements() ? stringTokenizer.nextToken() : null;
                 String strNextToken3 = stringTokenizer.hasMoreElements() ? stringTokenizer.nextToken() : null;
@@ -373,8 +372,8 @@ public final class o extends y {
                 }
                 return strNextToken3 == null ? new Locale(strNextToken, strNextToken2) : new Locale(strNextToken, strNextToken2, strNextToken3);
             case 19:
-                int iN1 = aVar.n0();
-                int iL = AbstractC2594p.l(iN1);
+                int iO1 = aVar.o0();
+                int iL = AbstractC2552p.l(iO1);
                 if (iL == 0) {
                     aVar.c();
                     lVar = new com.google.gson.l();
@@ -385,14 +384,14 @@ public final class o extends y {
                     lVar = new com.google.gson.p();
                 }
                 if (lVar == null) {
-                    return b(aVar, iN1);
+                    return b(aVar, iO1);
                 }
                 ArrayDeque arrayDeque = new ArrayDeque();
                 while (true) {
-                    if (aVar.y()) {
-                        String strD1 = lVar instanceof com.google.gson.p ? aVar.d0() : null;
-                        int iN2 = aVar.n0();
-                        int iL2 = AbstractC2594p.l(iN2);
+                    if (aVar.K()) {
+                        String strE1 = lVar instanceof com.google.gson.p ? aVar.e0() : null;
+                        int iO2 = aVar.o0();
+                        int iL2 = AbstractC2552p.l(iO2);
                         if (iL2 == 0) {
                             aVar.c();
                             lVar2 = new com.google.gson.l();
@@ -404,12 +403,12 @@ public final class o extends y {
                         }
                         boolean z = lVar2 != null;
                         if (lVar2 == null) {
-                            lVar2 = b(aVar, iN2);
+                            lVar2 = b(aVar, iO2);
                         }
                         if (lVar instanceof com.google.gson.l) {
-                            ((com.google.gson.l) lVar).f24332a.add(lVar2);
+                            ((com.google.gson.l) lVar).f23564a.add(lVar2);
                         } else {
-                            ((com.google.gson.p) lVar).f24334a.put(strD1, lVar2);
+                            ((com.google.gson.p) lVar).f23566a.put(strE1, lVar2);
                         }
                         if (z) {
                             arrayDeque.addLast(lVar);
@@ -417,9 +416,9 @@ public final class o extends y {
                         }
                     } else {
                         if (lVar instanceof com.google.gson.l) {
-                            aVar.k();
+                            aVar.x();
                         } else {
-                            aVar.v();
+                            aVar.y();
                         }
                         if (arrayDeque.isEmpty()) {
                             return lVar;
@@ -431,104 +430,104 @@ public final class o extends y {
             case 20:
                 BitSet bitSet = new BitSet();
                 aVar.c();
-                int iN3 = aVar.n0();
-                int i17 = 0;
-                while (iN3 != 2) {
-                    int iL3 = AbstractC2594p.l(iN3);
+                int iO3 = aVar.o0();
+                int i16 = 0;
+                while (iO3 != 2) {
+                    int iL3 = AbstractC2552p.l(iO3);
                     if (iL3 == 5 || iL3 == 6) {
-                        int iO2 = aVar.O();
-                        if (iO2 == 0) {
-                            zH = false;
+                        int iA1 = aVar.a0();
+                        if (iA1 == 0) {
+                            zY = false;
                         } else {
-                            if (iO2 != 1) {
-                                StringBuilder sbL = H.b.l(iO2, "Invalid bitset value ", ", expected 0 or 1; at path ");
-                                sbL.append(aVar.x(true));
+                            if (iA1 != 1) {
+                                StringBuilder sbL = H.b.l(iA1, "Invalid bitset value ", ", expected 0 or 1; at path ");
+                                sbL.append(aVar.J(true));
                                 throw new com.google.gson.s(sbL.toString());
                             }
-                            zH = true;
+                            zY = true;
                         }
                     } else {
                         if (iL3 != 7) {
-                            throw new com.google.gson.s("Invalid bitset value type: " + c0.A(iN3) + "; at path " + aVar.x(false));
+                            throw new com.google.gson.s("Invalid bitset value type: " + com.meizu.cloud.pushsdk.handler.e.C(iO3) + "; at path " + aVar.J(false));
                         }
-                        zH = aVar.H();
+                        zY = aVar.Y();
                     }
-                    if (zH) {
-                        bitSet.set(i17);
+                    if (zY) {
+                        bitSet.set(i16);
                     }
-                    i17++;
-                    iN3 = aVar.n0();
+                    i16++;
+                    iO3 = aVar.o0();
                 }
-                aVar.k();
+                aVar.x();
                 return bitSet;
             case 21:
-                int iN4 = aVar.n0();
-                if (iN4 != 9) {
-                    return iN4 == 6 ? Boolean.valueOf(Boolean.parseBoolean(aVar.l0())) : Boolean.valueOf(aVar.H());
+                int iO4 = aVar.o0();
+                if (iO4 != 9) {
+                    return iO4 == 6 ? Boolean.valueOf(Boolean.parseBoolean(aVar.m0())) : Boolean.valueOf(aVar.Y());
                 }
-                aVar.f0();
+                aVar.k0();
                 return null;
             case 22:
-                if (aVar.n0() != 9) {
-                    return Boolean.valueOf(aVar.l0());
+                if (aVar.o0() != 9) {
+                    return Boolean.valueOf(aVar.m0());
                 }
-                aVar.f0();
+                aVar.k0();
                 return null;
             case 23:
-                if (aVar.n0() == 9) {
-                    aVar.f0();
+                if (aVar.o0() == 9) {
+                    aVar.k0();
                     return null;
                 }
                 try {
-                    int iO3 = aVar.O();
-                    if (iO3 <= 255 && iO3 >= -128) {
-                        return Byte.valueOf((byte) iO3);
+                    int iA2 = aVar.a0();
+                    if (iA2 <= 255 && iA2 >= -128) {
+                        return Byte.valueOf((byte) iA2);
                     }
-                    StringBuilder sbL2 = H.b.l(iO3, "Lossy conversion from ", " to byte; at path ");
-                    sbL2.append(aVar.x(true));
+                    StringBuilder sbL2 = H.b.l(iA2, "Lossy conversion from ", " to byte; at path ");
+                    sbL2.append(aVar.J(true));
                     throw new com.google.gson.s(sbL2.toString());
                 } catch (NumberFormatException e15) {
                     throw new com.google.gson.s(e15);
                 }
             case 24:
-                if (aVar.n0() == 9) {
-                    aVar.f0();
+                if (aVar.o0() == 9) {
+                    aVar.k0();
                     return null;
                 }
                 try {
-                    int iO4 = aVar.O();
-                    if (iO4 <= 65535 && iO4 >= -32768) {
-                        return Short.valueOf((short) iO4);
+                    int iA3 = aVar.a0();
+                    if (iA3 <= 65535 && iA3 >= -32768) {
+                        return Short.valueOf((short) iA3);
                     }
-                    StringBuilder sbL3 = H.b.l(iO4, "Lossy conversion from ", " to short; at path ");
-                    sbL3.append(aVar.x(true));
+                    StringBuilder sbL3 = H.b.l(iA3, "Lossy conversion from ", " to short; at path ");
+                    sbL3.append(aVar.J(true));
                     throw new com.google.gson.s(sbL3.toString());
                 } catch (NumberFormatException e16) {
                     throw new com.google.gson.s(e16);
                 }
             case 25:
-                if (aVar.n0() == 9) {
-                    aVar.f0();
+                if (aVar.o0() == 9) {
+                    aVar.k0();
                     return null;
                 }
                 try {
-                    return Integer.valueOf(aVar.O());
+                    return Integer.valueOf(aVar.a0());
                 } catch (NumberFormatException e17) {
                     throw new com.google.gson.s(e17);
                 }
             case 26:
                 try {
-                    return new AtomicInteger(aVar.O());
+                    return new AtomicInteger(aVar.a0());
                 } catch (NumberFormatException e18) {
                     throw new com.google.gson.s(e18);
                 }
             case 27:
-                return new AtomicBoolean(aVar.H());
+                return new AtomicBoolean(aVar.Y());
             default:
-                if (aVar.n0() != 9) {
-                    return Double.valueOf(aVar.L());
+                if (aVar.o0() != 9) {
+                    return Double.valueOf(aVar.Z());
                 }
-                aVar.f0();
+                aVar.k0();
                 return null;
         }
     }

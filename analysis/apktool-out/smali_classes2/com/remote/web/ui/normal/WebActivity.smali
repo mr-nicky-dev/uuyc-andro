@@ -1,6 +1,6 @@
 .class public final Lcom/remote/web/ui/normal/WebActivity;
 .super Lcom/remote/provider/BlinkActivity;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -14,9 +14,9 @@
 
 
 # instance fields
-.field public final I:Lye/p;
+.field public final I:LAe/q;
 
-.field public final J:Lye/p;
+.field public final J:LAe/q;
 
 
 # direct methods
@@ -29,19 +29,19 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, LPd/a;
+    new-instance v0, LRd/a;
 
     .line 5
     .line 6
     const/4 v1, 0x0
 
     .line 7
-    invoke-direct {v0, p0, v1}, LPd/a;-><init>(Lcom/remote/web/ui/normal/WebActivity;I)V
+    invoke-direct {v0, p0, v1}, LRd/a;-><init>(Lcom/remote/web/ui/normal/WebActivity;I)V
 
     .line 8
     .line 9
     .line 10
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 11
     .line 12
@@ -49,23 +49,23 @@
     move-result-object v0
 
     .line 14
-    iput-object v0, p0, Lcom/remote/web/ui/normal/WebActivity;->I:Lye/p;
+    iput-object v0, p0, Lcom/remote/web/ui/normal/WebActivity;->I:LAe/q;
 
     .line 15
     .line 16
-    new-instance v0, LPd/a;
+    new-instance v0, LRd/a;
 
     .line 17
     .line 18
     const/4 v1, 0x1
 
     .line 19
-    invoke-direct {v0, p0, v1}, LPd/a;-><init>(Lcom/remote/web/ui/normal/WebActivity;I)V
+    invoke-direct {v0, p0, v1}, LRd/a;-><init>(Lcom/remote/web/ui/normal/WebActivity;I)V
 
     .line 20
     .line 21
     .line 22
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 23
     .line 24
@@ -73,7 +73,7 @@
     move-result-object v0
 
     .line 26
-    iput-object v0, p0, Lcom/remote/web/ui/normal/WebActivity;->J:Lye/p;
+    iput-object v0, p0, Lcom/remote/web/ui/normal/WebActivity;->J:LAe/q;
 
     .line 27
     .line 28
@@ -111,7 +111,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {}, Lha/i;->e()Z
+    invoke-static {}, Lja/i;->e()Z
 
     .line 5
     .line 6
@@ -123,11 +123,11 @@
 
     .line 9
     .line 10
-    iget-object v0, p0, Lcom/remote/web/ui/normal/WebActivity;->I:Lye/p;
+    iget-object v0, p0, Lcom/remote/web/ui/normal/WebActivity;->I:LAe/q;
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -147,11 +147,11 @@
     move-result v0
 
     .line 22
-    iget-object v1, p0, Lcom/remote/web/ui/normal/WebActivity;->J:Lye/p;
+    iget-object v1, p0, Lcom/remote/web/ui/normal/WebActivity;->J:LAe/q;
 
     .line 23
     .line 24
-    invoke-virtual {v1}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v1}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -245,31 +245,31 @@
     move-object v5, p1
 
     .line 31
-    new-instance v4, LI9/D;
+    new-instance v4, LJ9/M;
 
     .line 32
     .line 33
-    const/16 p1, 0xe
+    const/16 p1, 0x14
 
     .line 34
     .line 35
-    invoke-direct {v4, p1, p0}, LI9/D;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v4, p1, p0}, LJ9/M;-><init>(ILjava/lang/Object;)V
 
     .line 36
     .line 37
     .line 38
-    new-instance v1, LD9/W;
+    new-instance v1, LE9/U;
 
     .line 39
     .line 40
-    const/16 v6, 0x8
+    const/16 v6, 0x9
 
     .line 41
     .line 42
     move-object v2, p0
 
     .line 43
-    invoke-direct/range {v1 .. v6}, LD9/W;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct/range {v1 .. v6}, LE9/U;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 44
     .line 45

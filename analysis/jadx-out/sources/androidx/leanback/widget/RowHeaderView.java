@@ -7,7 +7,7 @@ import android.view.ActionMode;
 import android.widget.TextView;
 import com.netease.uuremote.R;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @SuppressLint({"AppCompatCustomView"})
 public final class RowHeaderView extends TextView {
@@ -17,6 +17,6 @@ public final class RowHeaderView extends TextView {
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(M3.w.B0(callback, this));
+        super.setCustomSelectionActionModeCallback(M3.u.N(callback, this));
     }
 }

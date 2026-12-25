@@ -18,95 +18,95 @@ import java.util.concurrent.RejectedExecutionException;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class PushReceiver extends BroadcastReceiver {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final /* synthetic */ int f26333a = 0;
+    public static final /* synthetic */ int f25562a = 0;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class b implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private Context f26334a;
+        private Context f25563a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private Intent f26335b;
+        private Intent f25564b;
 
         @Override // java.lang.Runnable
         public void run() {
             Intent intent = new Intent("com.huawei.push.action.MESSAGING_EVENT");
-            intent.setPackage(this.f26335b.getPackage());
+            intent.setPackage(this.f25564b.getPackage());
             try {
-                JSONObject jSONObjectB = PushReceiver.b(this.f26335b);
+                JSONObject jSONObjectB = PushReceiver.b(this.f25564b);
                 String string = JsonUtil.getString(jSONObjectB, "moduleName", "");
-                int i10 = JsonUtil.getInt(jSONObjectB, "msgType", 0);
+                int i7 = JsonUtil.getInt(jSONObjectB, "msgType", 0);
                 int internalCode = JsonUtil.getInt(jSONObjectB, "status", 0);
                 if (ErrorEnum.SUCCESS.getInternalCode() != internalCode) {
                     internalCode = ErrorEnum.ERROR_APP_SERVER_NOT_ONLINE.getInternalCode();
                 }
                 Bundle bundle = new Bundle();
-                if ("Push".equals(string) && i10 == 1) {
+                if ("Push".equals(string) && i7 == 1) {
                     bundle.putString("message_type", "delivery");
                     bundle.putString("message_id", JsonUtil.getString(jSONObjectB, RemoteMessageConst.MSGID, ""));
                     bundle.putInt("error", internalCode);
                     bundle.putString(CommonCode.MapKey.TRANSACTION_ID, JsonUtil.getString(jSONObjectB, "transactionId", ""));
                 } else {
-                    if (this.f26335b.getExtras() != null) {
-                        bundle.putAll(this.f26335b.getExtras());
+                    if (this.f25564b.getExtras() != null) {
+                        bundle.putAll(this.f25564b.getExtras());
                     }
                     bundle.putString("message_type", "received_message");
-                    bundle.putString("message_id", this.f26335b.getStringExtra("msgIdStr"));
-                    bundle.putByteArray(RemoteMessageConst.MSGBODY, this.f26335b.getByteArrayExtra("msg_data"));
-                    bundle.putString(RemoteMessageConst.DEVICE_TOKEN, com.huawei.hms.push.a.a(this.f26335b.getByteArrayExtra(RemoteMessageConst.DEVICE_TOKEN)));
+                    bundle.putString("message_id", this.f25564b.getStringExtra("msgIdStr"));
+                    bundle.putByteArray(RemoteMessageConst.MSGBODY, this.f25564b.getByteArrayExtra("msg_data"));
+                    bundle.putString(RemoteMessageConst.DEVICE_TOKEN, com.huawei.hms.push.a.a(this.f25564b.getByteArrayExtra(RemoteMessageConst.DEVICE_TOKEN)));
                     bundle.putInt(RemoteMessageConst.INPUT_TYPE, 1);
-                    bundle.putString("message_proxy_type", this.f26335b.getStringExtra("message_proxy_type"));
+                    bundle.putString("message_proxy_type", this.f25564b.getStringExtra("message_proxy_type"));
                 }
-                if (new r().a(this.f26334a, bundle, intent)) {
-                    HMSLog.i("PushReceiver", "receive " + this.f26335b.getAction() + " and start service success");
+                if (new r().a(this.f25563a, bundle, intent)) {
+                    HMSLog.i("PushReceiver", "receive " + this.f25564b.getAction() + " and start service success");
                     return;
                 }
-                HMSLog.e("PushReceiver", "receive " + this.f26335b.getAction() + " and start service failed");
+                HMSLog.e("PushReceiver", "receive " + this.f25564b.getAction() + " and start service failed");
             } catch (RuntimeException unused) {
                 HMSLog.e("PushReceiver", "handle push message occur exception.");
             }
         }
 
         private b(Context context, Intent intent) {
-            this.f26334a = context;
-            this.f26335b = intent;
+            this.f25563a = context;
+            this.f25564b = intent;
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class c implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private Context f26336a;
+        private Context f25565a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private Intent f26337b;
+        private Intent f25566b;
 
         @Override // java.lang.Runnable
         public void run() {
             try {
-                byte[] byteArrayExtra = this.f26337b.getByteArrayExtra(RemoteMessageConst.DEVICE_TOKEN);
+                byte[] byteArrayExtra = this.f25566b.getByteArrayExtra(RemoteMessageConst.DEVICE_TOKEN);
                 if (byteArrayExtra != null && byteArrayExtra.length != 0) {
-                    HMSLog.i("PushReceiver", "receive a push token: " + this.f26336a.getPackageName());
+                    HMSLog.i("PushReceiver", "receive a push token: " + this.f25565a.getPackageName());
                     Intent intent = new Intent("com.huawei.push.action.MESSAGING_EVENT");
-                    intent.setPackage(this.f26337b.getPackage());
+                    intent.setPackage(this.f25566b.getPackage());
                     Bundle bundle = new Bundle();
                     bundle.putString("message_type", "new_token");
                     bundle.putString(RemoteMessageConst.DEVICE_TOKEN, com.huawei.hms.push.a.a(byteArrayExtra));
-                    bundle.putString(CommonCode.MapKey.TRANSACTION_ID, this.f26337b.getStringExtra(CommonCode.MapKey.TRANSACTION_ID));
-                    bundle.putString("subjectId", this.f26337b.getStringExtra("subjectId"));
-                    bundle.putInt("error", this.f26337b.getIntExtra("error", ErrorEnum.SUCCESS.getInternalCode()));
-                    bundle.putString("belongId", this.f26337b.getStringExtra("belongId"));
-                    if (new r().a(this.f26336a, bundle, intent)) {
+                    bundle.putString(CommonCode.MapKey.TRANSACTION_ID, this.f25566b.getStringExtra(CommonCode.MapKey.TRANSACTION_ID));
+                    bundle.putString("subjectId", this.f25566b.getStringExtra("subjectId"));
+                    bundle.putInt("error", this.f25566b.getIntExtra("error", ErrorEnum.SUCCESS.getInternalCode()));
+                    bundle.putString("belongId", this.f25566b.getStringExtra("belongId"));
+                    if (new r().a(this.f25565a, bundle, intent)) {
                         return;
                     }
-                    HMSLog.e("PushReceiver", "receive " + this.f26337b.getAction() + " and start service failed");
+                    HMSLog.e("PushReceiver", "receive " + this.f25566b.getAction() + " and start service failed");
                     return;
                 }
                 HMSLog.i("PushReceiver", "get a deviceToken, but it is null or empty");
@@ -118,8 +118,8 @@ public final class PushReceiver extends BroadcastReceiver {
         }
 
         private c(Context context, Intent intent) {
-            this.f26336a = context;
-            this.f26337b = intent;
+            this.f25565a = context;
+            this.f25566b = intent;
         }
     }
 

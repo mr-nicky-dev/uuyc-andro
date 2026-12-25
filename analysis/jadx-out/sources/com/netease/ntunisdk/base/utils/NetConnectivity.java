@@ -9,7 +9,7 @@ import com.netease.ntunisdk.base.UniSdkUtils;
 import com.netease.ntunisdk.modules.api.ModulesManager;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NetConnectivity {
     private static final String TAG = "NetConnectivity";
@@ -65,14 +65,14 @@ public class NetConnectivity {
         return networkInfo2 != null && networkInfo2.optBoolean("isConnected") && networkInfo2.optInt("getType", -1) == 1;
     }
 
-    public static boolean isConnectionFast(int i10, int i11) {
-        if (i10 == 1) {
+    public static boolean isConnectionFast(int i7, int i10) {
+        if (i7 == 1) {
             return true;
         }
-        if (i10 != 0) {
+        if (i7 != 0) {
             return false;
         }
-        switch (i11) {
+        switch (i10) {
             case 3:
             case 5:
             case 6:

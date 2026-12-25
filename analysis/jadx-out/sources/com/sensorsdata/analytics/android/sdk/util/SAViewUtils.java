@@ -33,7 +33,7 @@ import java.util.LinkedList;
 import java.util.List;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SAViewUtils {
     private static final String TAG = "SA.SAViewUtils";
@@ -124,15 +124,15 @@ public class SAViewUtils {
             ViewGroup viewGroup = (ViewGroup) viewParent;
             String viewId = getViewId(view);
             String canonicalName = SnapCache.getInstance().getCanonicalName(view.getClass());
-            int i10 = 0;
-            for (int i11 = 0; i11 < viewGroup.getChildCount(); i11++) {
-                View childAt = viewGroup.getChildAt(i11);
+            int i7 = 0;
+            for (int i10 = 0; i10 < viewGroup.getChildCount(); i10++) {
+                View childAt = viewGroup.getChildAt(i10);
                 if (Pathfinder.hasClassName(childAt, canonicalName)) {
                     String viewId2 = getViewId(childAt);
                     if ((viewId == null || viewId.equals(viewId2)) && childAt == view) {
-                        return i10;
+                        return i7;
                     }
-                    i10++;
+                    i7++;
                 }
             }
             return -1;
@@ -189,9 +189,9 @@ public class SAViewUtils {
         } while (z);
         Collections.reverse(linkedList);
         StringBuilder sb2 = new StringBuilder();
-        for (int i10 = 1; i10 < linkedList.size(); i10++) {
-            sb2.append((String) linkedList.get(i10));
-            if (i10 != linkedList.size() - 1) {
+        for (int i7 = 1; i7 < linkedList.size(); i7++) {
+            sb2.append((String) linkedList.get(i7));
+            if (i7 != linkedList.size() - 1) {
                 sb2.append("/");
             }
         }
@@ -401,8 +401,8 @@ public class SAViewUtils {
         return false;
     }
 
-    private static boolean isValid(int i10) {
-        return (i10 == -1 || ((-16777216) & i10) == 0 || (i10 & 16711680) == 0) ? false : true;
+    private static boolean isValid(int i7) {
+        return (i7 == -1 || ((-16777216) & i7) == 0 || (i7 & 16711680) == 0) ? false : true;
     }
 
     public static boolean isViewIgnored(View view) {
@@ -468,8 +468,8 @@ public class SAViewUtils {
             return sb2.toString();
         }
         int childCount = viewGroup.getChildCount();
-        for (int i10 = 0; i10 < childCount; i10++) {
-            View childAt = viewGroup.getChildAt(i10);
+        for (int i7 = 0; i7 < childCount; i7++) {
+            View childAt = viewGroup.getChildAt(i7);
             if (childAt != null && childAt.getVisibility() == 0) {
                 if (childAt instanceof ViewGroup) {
                     traverseView(sb2, (ViewGroup) childAt);

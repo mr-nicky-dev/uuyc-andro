@@ -1,73 +1,73 @@
 package V3;
 
-import M3.C0598f;
-import M3.I;
+import M3.C0610e;
+import M3.H;
 import android.view.MotionEvent;
 import androidx.appcompat.widget.ActionMenuView;
 import com.google.android.material.bottomappbar.BottomAppBar;
 import com.termux.view.TerminalView;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class i implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f14423a;
+    public final /* synthetic */ int f14047a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f14424b;
+    public int f14048b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f14425c;
+    public boolean f14049c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public Object f14426d;
+    public Object f14050d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final Object f14427e;
+    public final Object f14051e;
 
-    public i(C0598f c0598f, M3.l lVar, boolean z, int i10) {
-        this.f14423a = 0;
-        Oe.k.e(c0598f, "processor");
-        Oe.k.e(lVar, "token");
-        this.f14426d = c0598f;
-        this.f14427e = lVar;
-        this.f14425c = z;
-        this.f14424b = i10;
+    public i(C0610e c0610e, M3.k kVar, boolean z, int i7) {
+        this.f14047a = 0;
+        Qe.k.e(c0610e, "processor");
+        Qe.k.e(kVar, "token");
+        this.f14050d = c0610e;
+        this.f14051e = kVar;
+        this.f14049c = z;
+        this.f14048b = i7;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
         boolean zD;
-        I iB;
-        switch (this.f14423a) {
+        H hB;
+        switch (this.f14047a) {
             case 0:
-                if (this.f14425c) {
-                    C0598f c0598f = (C0598f) this.f14426d;
-                    M3.l lVar = (M3.l) this.f14427e;
-                    int i10 = this.f14424b;
-                    c0598f.getClass();
-                    String str = lVar.f9139a.f13263a;
-                    synchronized (c0598f.k) {
-                        iB = c0598f.b(str);
+                if (this.f14049c) {
+                    C0610e c0610e = (C0610e) this.f14050d;
+                    M3.k kVar = (M3.k) this.f14051e;
+                    int i7 = this.f14048b;
+                    c0610e.getClass();
+                    String str = kVar.f9391a.f13752a;
+                    synchronized (c0610e.k) {
+                        hB = c0610e.b(str);
                         break;
                     }
-                    zD = C0598f.d(str, iB, i10);
+                    zD = C0610e.d(str, hB, i7);
                 } else {
-                    C0598f c0598f2 = (C0598f) this.f14426d;
-                    M3.l lVar2 = (M3.l) this.f14427e;
-                    int i11 = this.f14424b;
-                    c0598f2.getClass();
-                    String str2 = lVar2.f9139a.f13263a;
-                    synchronized (c0598f2.k) {
+                    C0610e c0610e2 = (C0610e) this.f14050d;
+                    M3.k kVar2 = (M3.k) this.f14051e;
+                    int i10 = this.f14048b;
+                    c0610e2.getClass();
+                    String str2 = kVar2.f9391a.f13752a;
+                    synchronized (c0610e2.k) {
                         try {
-                            if (c0598f2.f9123f.get(str2) != null) {
-                                L3.q.d().a(C0598f.f9117l, "Ignored stopWork. WorkerWrapper " + str2 + " is in foreground");
+                            if (c0610e2.f9375f.get(str2) != null) {
+                                L3.q.d().a(C0610e.f9369l, "Ignored stopWork. WorkerWrapper " + str2 + " is in foreground");
                             } else {
-                                Set set = (Set) c0598f2.f9125h.get(str2);
-                                if (set != null && set.contains(lVar2)) {
-                                    zD = C0598f.d(str2, c0598f2.b(str2), i11);
+                                Set set = (Set) c0610e2.f9377h.get(str2);
+                                if (set != null && set.contains(kVar2)) {
+                                    zD = C0610e.d(str2, c0610e2.b(str2), i10);
                                 }
                             }
                             zD = false;
@@ -76,71 +76,71 @@ public final class i implements Runnable {
                         }
                     }
                 }
-                L3.q.d().a(L3.q.f("StopWorkRunnable"), "StopWorkRunnable for " + ((M3.l) this.f14427e).f9139a.f13263a + "; Processor.stopWork = " + zD);
+                L3.q.d().a(L3.q.f("StopWorkRunnable"), "StopWorkRunnable for " + ((M3.k) this.f14051e).f9391a.f13752a + "; Processor.stopWork = " + zD);
                 return;
             case 1:
-                boolean z = this.f14425c;
-                p254r8.c cVar = (p254r8.c) this.f14427e;
-                if (z != ((TerminalView) cVar.f44609b).f30351b.m()) {
-                    ((TerminalView) cVar.f44609b).f30362o.abortAnimation();
+                boolean z = this.f14049c;
+                p253r8.b bVar = (p253r8.b) this.f14051e;
+                if (z != ((TerminalView) bVar.f44862b).f29568b.m()) {
+                    ((TerminalView) bVar.f44862b).f29579o.abortAnimation();
                     return;
                 }
-                if (((TerminalView) cVar.f44609b).f30362o.isFinished()) {
+                if (((TerminalView) bVar.f44862b).f29579o.isFinished()) {
                     return;
                 }
-                boolean zComputeScrollOffset = ((TerminalView) cVar.f44609b).f30362o.computeScrollOffset();
-                int currY = ((TerminalView) cVar.f44609b).f30362o.getCurrY();
-                ((TerminalView) cVar.f44609b).b((MotionEvent) this.f14426d, currY - (z ? this.f14424b : ((TerminalView) cVar.f44609b).f30358i));
-                this.f14424b = currY;
+                boolean zComputeScrollOffset = ((TerminalView) bVar.f44862b).f29579o.computeScrollOffset();
+                int currY = ((TerminalView) bVar.f44862b).f29579o.getCurrY();
+                ((TerminalView) bVar.f44862b).b((MotionEvent) this.f14050d, currY - (z ? this.f14048b : ((TerminalView) bVar.f44862b).f29575i));
+                this.f14048b = currY;
                 if (zComputeScrollOffset) {
-                    ((TerminalView) cVar.f44609b).post(this);
+                    ((TerminalView) bVar.f44862b).post(this);
                     return;
                 }
                 return;
             case 2:
-                int i12 = this.f14424b;
-                TerminalView terminalView = (TerminalView) this.f14427e;
+                int i11 = this.f14048b;
+                TerminalView terminalView = (TerminalView) this.f14051e;
                 try {
-                    p144je.e eVar = (p144je.e) this.f14426d;
+                    p172le.e eVar = (p172le.e) this.f14050d;
                     if (eVar != null) {
-                        boolean z2 = !this.f14425c;
-                        this.f14425c = z2;
+                        boolean z2 = !this.f14049c;
+                        this.f14049c = z2;
                         eVar.J = z2;
                         terminalView.invalidate();
                         break;
                     }
                     return;
                 } finally {
-                    terminalView.f30355f.postDelayed(this, i12);
+                    terminalView.f29572f.postDelayed(this, i11);
                 }
             default:
-                ActionMenuView actionMenuView = (ActionMenuView) this.f14426d;
-                actionMenuView.setTranslationX(((BottomAppBar) this.f14427e).D(actionMenuView, this.f14424b, this.f14425c));
+                ActionMenuView actionMenuView = (ActionMenuView) this.f14050d;
+                actionMenuView.setTranslationX(((BottomAppBar) this.f14051e).D(actionMenuView, this.f14048b, this.f14049c));
                 return;
         }
     }
 
-    public i(p254r8.c cVar, boolean z, MotionEvent motionEvent) {
-        this.f14423a = 1;
-        this.f14427e = cVar;
-        this.f14425c = z;
-        this.f14426d = motionEvent;
-        this.f14424b = 0;
+    public i(p253r8.b bVar, boolean z, MotionEvent motionEvent) {
+        this.f14047a = 1;
+        this.f14051e = bVar;
+        this.f14049c = z;
+        this.f14050d = motionEvent;
+        this.f14048b = 0;
     }
 
-    public i(BottomAppBar bottomAppBar, ActionMenuView actionMenuView, int i10, boolean z) {
-        this.f14423a = 3;
-        this.f14427e = bottomAppBar;
-        this.f14426d = actionMenuView;
-        this.f14424b = i10;
-        this.f14425c = z;
+    public i(BottomAppBar bottomAppBar, ActionMenuView actionMenuView, int i7, boolean z) {
+        this.f14047a = 3;
+        this.f14051e = bottomAppBar;
+        this.f14050d = actionMenuView;
+        this.f14048b = i7;
+        this.f14049c = z;
     }
 
-    public i(TerminalView terminalView, p144je.e eVar, int i10) {
-        this.f14423a = 2;
-        this.f14427e = terminalView;
-        this.f14425c = false;
-        this.f14426d = eVar;
-        this.f14424b = i10;
+    public i(TerminalView terminalView, p172le.e eVar, int i7) {
+        this.f14047a = 2;
+        this.f14051e = terminalView;
+        this.f14049c = false;
+        this.f14050d = eVar;
+        this.f14048b = i7;
     }
 }

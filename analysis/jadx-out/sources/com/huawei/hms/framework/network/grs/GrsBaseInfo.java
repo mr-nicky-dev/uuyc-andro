@@ -8,7 +8,7 @@ import java.io.UnsupportedEncodingException;
 import java.net.URLEncoder;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class GrsBaseInfo implements Cloneable {
     private static final String TAG = "GrsBaseInfo";
@@ -24,7 +24,7 @@ public class GrsBaseInfo implements Cloneable {
     private String uid;
     private String versionName;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public @interface CountryCodeSource {
         public static final String APP = "APP";
         public static final String LOCALE_INFO = "LOCALE_INFO";
@@ -91,7 +91,7 @@ public class GrsBaseInfo implements Cloneable {
     }
 
     /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] */
-    public GrsBaseInfo m46clone() {
+    public GrsBaseInfo m45clone() {
         return (GrsBaseInfo) super.clone();
     }
 
@@ -273,8 +273,8 @@ public class GrsBaseInfo implements Cloneable {
         this.issueCountry = str != null ? str.toUpperCase(Locale.ENGLISH) : "";
     }
 
-    public void setQueryTimeout(int i10) {
-        this.queryTimeout = i10;
+    public void setQueryTimeout(int i7) {
+        this.queryTimeout = i7;
     }
 
     public void setRegCountry(String str) {

@@ -30,7 +30,7 @@ public class a implements c {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void a(com.heytap.mcssdk.c.b bVar, PushService pushService) {
-        int i10;
+        int i7;
         if (bVar == null) {
             d.e("message is null , please check param of parseCommandMessage(2)");
         }
@@ -84,13 +84,13 @@ public class a implements c {
                 break;
             case MessageConstant.CommandId.COMMAND_APP_NOTIFICATION_GET /* 12318 */:
                 try {
-                    i10 = Integer.parseInt(bVar.f());
+                    i7 = Integer.parseInt(bVar.f());
                 } catch (Exception unused) {
-                    i10 = 0;
+                    i7 = 0;
                 }
                 IGetAppNotificationCallBackService pushGetAppNotificationCallBack = pushService.getPushGetAppNotificationCallBack();
                 if (pushGetAppNotificationCallBack != null) {
-                    pushGetAppNotificationCallBack.onGetAppNotificationSwitch(bVar.g(), i10);
+                    pushGetAppNotificationCallBack.onGetAppNotificationSwitch(bVar.g(), i7);
                 }
                 break;
         }

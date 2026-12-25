@@ -1,6 +1,6 @@
 .class public final LY6/n;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/google/gson/z;
@@ -87,11 +87,11 @@
     .line 16
     .line 17
     .line 18
-    sget-object v1, La7/c;->a:Lm5/c;
+    sget-object v1, La7/c;->a:LO4/c;
 
     .line 19
     .line 20
-    invoke-virtual {v1, v0}, Lm5/c;->i0(Ljava/lang/Class;)Z
+    invoke-virtual {v1, v0}, LO4/c;->H(Ljava/lang/Class;)Z
 
     .line 21
     .line 22
@@ -367,11 +367,11 @@
 
     .line 95
     :cond_4
-    sget-object v12, La7/c;->a:Lm5/c;
+    sget-object v12, La7/c;->a:LO4/c;
 
     .line 96
     .line 97
-    invoke-virtual {v12, v14, v3}, Lm5/c;->o(Ljava/lang/Class;Ljava/lang/reflect/Field;)Ljava/lang/reflect/Method;
+    invoke-virtual {v12, v14, v3}, LO4/c;->x(Ljava/lang/Class;Ljava/lang/reflect/Field;)Ljava/lang/reflect/Method;
 
     .line 98
     .line 99

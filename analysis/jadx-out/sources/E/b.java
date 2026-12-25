@@ -1,26 +1,27 @@
 package E;
 
+import D5.h;
 import android.util.Rational;
 import android.util.Size;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final Rational f4921a = new Rational(4, 3);
+    public static final Rational f4864a = new Rational(4, 3);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final Rational f4922b = new Rational(3, 4);
+    public static final Rational f4865b = new Rational(3, 4);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final Rational f4923c = new Rational(16, 9);
+    public static final Rational f4866c = new Rational(16, 9);
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final Rational f4924d = new Rational(9, 16);
+    public static final Rational f4867d = new Rational(9, 16);
 
     public static boolean a(Rational rational, Size size) {
-        Size size2 = K.a.f8081b;
+        Size size2 = K.a.f8585b;
         if (rational != null) {
             if (rational.equals(new Rational(size.getWidth(), size.getHeight()))) {
                 return true;
@@ -29,13 +30,13 @@ public abstract class b {
                 int width = size.getWidth();
                 int height = size.getHeight();
                 Rational rational2 = new Rational(rational.getDenominator(), rational.getNumerator());
-                int i10 = width % 16;
-                if (i10 == 0 && height % 16 == 0) {
+                int i7 = width % 16;
+                if (i7 == 0 && height % 16 == 0) {
                     if (b(Math.max(0, height - 16), width, rational) || b(Math.max(0, width - 16), height, rational2)) {
                         return true;
                     }
                 } else {
-                    if (i10 == 0) {
+                    if (i7 == 0) {
                         return b(height, width, rational);
                     }
                     if (height % 16 == 0) {
@@ -47,9 +48,9 @@ public abstract class b {
         return false;
     }
 
-    public static boolean b(int i10, int i11, Rational rational) {
-        p059de.e.g(i11 % 16 == 0);
-        double numerator = ((double) (rational.getNumerator() * i10)) / ((double) rational.getDenominator());
-        return numerator > ((double) Math.max(0, i11 + (-16))) && numerator < ((double) (i11 + 16));
+    public static boolean b(int i7, int i10, Rational rational) {
+        h.p(i10 % 16 == 0);
+        double numerator = ((double) (rational.getNumerator() * i7)) / ((double) rational.getDenominator());
+        return numerator > ((double) Math.max(0, i10 + (-16))) && numerator < ((double) (i10 + 16));
     }
 }

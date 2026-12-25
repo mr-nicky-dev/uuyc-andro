@@ -15,9 +15,9 @@ import com.sensorsdata.analytics.android.sdk.encrypt.biz.SAEventEncryptTools;
 import com.sensorsdata.analytics.android.sdk.encrypt.biz.SecretKeyManager;
 import com.sensorsdata.analytics.android.sdk.util.SADisplayUtil;
 import org.json.JSONException;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SAEncryptAPIImpl implements SAEncryptAPI {
     private static final String TAG = "SA.EncryptAPIImpl";
@@ -131,7 +131,7 @@ public class SAEncryptAPIImpl implements SAEncryptAPI {
         String strDecode = Uri.decode(uri.getQueryParameter("key"));
         String strDecode2 = Uri.decode(uri.getQueryParameter("symmetricEncryptType"));
         String strDecode3 = Uri.decode(uri.getQueryParameter("asymmetricEncryptType"));
-        StringBuilder sbI = AbstractC2594p.i("Encrypt, version = ", queryParameter, ", key = ", strDecode, ", symmetricEncryptType = ");
+        StringBuilder sbI = AbstractC2552p.i("Encrypt, version = ", queryParameter, ", key = ", strDecode, ", symmetricEncryptType = ");
         sbI.append(strDecode2);
         sbI.append(", asymmetricEncryptType = ");
         sbI.append(strDecode3);

@@ -1,6 +1,6 @@
 .class public LN6/j;
 .super Landroid/graphics/drawable/Drawable;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LN6/y;
@@ -43,7 +43,7 @@
 
 .field public final p:LM6/a;
 
-.field public final q:LI4/c;
+.field public final q:LU7/e;
 
 .field public final r:LN6/p;
 
@@ -281,13 +281,11 @@
     invoke-virtual {p0, p1}, LN6/j;->o([I)Z
 
     .line 28
-    new-instance p1, LI4/c;
+    new-instance p1, LU7/e;
 
-    const/16 v0, 0x9
+    invoke-direct {p1, p0}, LU7/e;-><init>(Ljava/lang/Object;)V
 
-    invoke-direct {p1, v0, p0}, LI4/c;-><init>(ILjava/lang/Object;)V
-
-    iput-object p1, p0, LN6/j;->q:LI4/c;
+    iput-object p1, p0, LN6/j;->q:LU7/e;
 
     return-void
 .end method
@@ -340,7 +338,7 @@
 
     .line 6
     .line 7
-    iget-object v5, p0, LN6/j;->q:LI4/c;
+    iget-object v5, p0, LN6/j;->q:LU7/e;
 
     .line 8
     .line 9
@@ -354,7 +352,7 @@
     move-object v6, p2
 
     .line 13
-    invoke-virtual/range {v1 .. v6}, LN6/p;->a(LN6/n;FLandroid/graphics/RectF;LI4/c;Landroid/graphics/Path;)V
+    invoke-virtual/range {v1 .. v6}, LN6/p;->a(LN6/n;FLandroid/graphics/RectF;LU7/e;Landroid/graphics/Path;)V
 
     .line 14
     .line 15
@@ -1030,7 +1028,7 @@
 
     .line 138
     .line 139
-    invoke-virtual/range {v13 .. v18}, LN6/p;->a(LN6/n;FLandroid/graphics/RectF;LI4/c;Landroid/graphics/Path;)V
+    invoke-virtual/range {v13 .. v18}, LN6/p;->a(LN6/n;FLandroid/graphics/RectF;LU7/e;Landroid/graphics/Path;)V
 
     .line 140
     .line 141

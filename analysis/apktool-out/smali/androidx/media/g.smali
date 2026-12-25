@@ -1,6 +1,6 @@
 .class public final Landroidx/media/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,17 +9,17 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lm8/b;
+.field public final synthetic b:LI4/c;
 
 .field public final synthetic c:Ljava/lang/String;
 
 .field public final synthetic d:Landroid/support/v4/os/ResultReceiver;
 
-.field public final synthetic e:Lj8/c;
+.field public final synthetic e:Lt8/b;
 
 
 # direct methods
-.method public constructor <init>(Lj8/c;Lm8/b;Ljava/lang/String;Landroid/os/Bundle;Landroid/support/v4/os/ResultReceiver;)V
+.method public constructor <init>(Lt8/b;LI4/c;Ljava/lang/String;Landroid/os/Bundle;Landroid/support/v4/os/ResultReceiver;)V
     .locals 0
 
     const/4 p4, 0x1
@@ -29,9 +29,9 @@
     .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/media/g;->e:Lj8/c;
+    iput-object p1, p0, Landroidx/media/g;->e:Lt8/b;
 
-    iput-object p2, p0, Landroidx/media/g;->b:Lm8/b;
+    iput-object p2, p0, Landroidx/media/g;->b:LI4/c;
 
     iput-object p3, p0, Landroidx/media/g;->c:Ljava/lang/String;
 
@@ -40,7 +40,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lj8/c;Lm8/b;Ljava/lang/String;Landroid/support/v4/os/ResultReceiver;)V
+.method public constructor <init>(Lt8/b;LI4/c;Ljava/lang/String;Landroid/support/v4/os/ResultReceiver;)V
     .locals 1
 
     const/4 v0, 0x0
@@ -50,9 +50,9 @@
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Landroidx/media/g;->e:Lj8/c;
+    iput-object p1, p0, Landroidx/media/g;->e:Lt8/b;
 
-    iput-object p2, p0, Landroidx/media/g;->b:Lm8/b;
+    iput-object p2, p0, Landroidx/media/g;->b:LI4/c;
 
     iput-object p3, p0, Landroidx/media/g;->c:Ljava/lang/String;
 
@@ -76,11 +76,11 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Landroidx/media/g;->b:Lm8/b;
+    iget-object v0, p0, Landroidx/media/g;->b:LI4/c;
 
     .line 7
     .line 8
-    iget-object v0, v0, Lm8/b;->b:Ljava/lang/Object;
+    iget-object v0, v0, LI4/c;->b:Ljava/lang/Object;
 
     .line 9
     .line 10
@@ -96,11 +96,11 @@
     move-result-object v0
 
     .line 16
-    iget-object v1, p0, Landroidx/media/g;->e:Lj8/c;
+    iget-object v1, p0, Landroidx/media/g;->e:Lt8/b;
 
     .line 17
     .line 18
-    iget-object v1, v1, Lj8/c;->a:Ljava/lang/Object;
+    iget-object v1, v1, Lt8/b;->b:Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -191,11 +191,11 @@
 
     .line 62
     :pswitch_0
-    iget-object v0, p0, Landroidx/media/g;->b:Lm8/b;
+    iget-object v0, p0, Landroidx/media/g;->b:LI4/c;
 
     .line 63
     .line 64
-    iget-object v0, v0, Lm8/b;->b:Ljava/lang/Object;
+    iget-object v0, v0, LI4/c;->b:Ljava/lang/Object;
 
     .line 65
     .line 66
@@ -211,11 +211,11 @@
     move-result-object v0
 
     .line 72
-    iget-object v1, p0, Landroidx/media/g;->e:Lj8/c;
+    iget-object v1, p0, Landroidx/media/g;->e:Lt8/b;
 
     .line 73
     .line 74
-    iget-object v1, v1, Lj8/c;->a:Ljava/lang/Object;
+    iget-object v1, v1, Lt8/b;->b:Ljava/lang/Object;
 
     .line 75
     .line 76

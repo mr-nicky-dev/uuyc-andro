@@ -1,6 +1,6 @@
 .class final Landroidx/compose/foundation/layout/WrapContentElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -14,13 +14,13 @@
 # instance fields
 .field public final b:Li0/v;
 
-.field public final c:LNe/f;
+.field public final c:LPe/f;
 
 .field public final d:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Li0/v;LNe/f;Ljava/lang/Object;)V
+.method public constructor <init>(Li0/v;LPe/f;Ljava/lang/Object;)V
     .locals 0
 
     .line 1
@@ -33,7 +33,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Landroidx/compose/foundation/layout/WrapContentElement;->c:LNe/f;
+    iput-object p2, p0, Landroidx/compose/foundation/layout/WrapContentElement;->c:LPe/f;
 
     .line 7
     .line 8
@@ -50,7 +50,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Li0/b0;
+    new-instance v0, Li0/c0;
 
     .line 2
     .line 3
@@ -63,15 +63,15 @@
 
     .line 7
     .line 8
-    iput-object v1, v0, Li0/b0;->o:Li0/v;
+    iput-object v1, v0, Li0/c0;->o:Li0/v;
 
     .line 9
     .line 10
-    iget-object v1, p0, Landroidx/compose/foundation/layout/WrapContentElement;->c:LNe/f;
+    iget-object v1, p0, Landroidx/compose/foundation/layout/WrapContentElement;->c:LPe/f;
 
     .line 11
     .line 12
-    iput-object v1, v0, Li0/b0;->p:LNe/f;
+    iput-object v1, v0, Li0/c0;->p:LPe/f;
 
     .line 13
     .line 14
@@ -146,7 +146,7 @@
 
     .line 28
     .line 29
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 30
     .line 31
@@ -229,7 +229,7 @@
     .locals 1
 
     .line 1
-    check-cast p1, Li0/b0;
+    check-cast p1, Li0/c0;
 
     .line 2
     .line 3
@@ -237,15 +237,15 @@
 
     .line 4
     .line 5
-    iput-object v0, p1, Li0/b0;->o:Li0/v;
+    iput-object v0, p1, Li0/c0;->o:Li0/v;
 
     .line 6
     .line 7
-    iget-object v0, p0, Landroidx/compose/foundation/layout/WrapContentElement;->c:LNe/f;
+    iget-object v0, p0, Landroidx/compose/foundation/layout/WrapContentElement;->c:LPe/f;
 
     .line 8
     .line 9
-    iput-object v0, p1, Li0/b0;->p:LNe/f;
+    iput-object v0, p1, Li0/c0;->p:LPe/f;
 
     .line 10
     .line 11

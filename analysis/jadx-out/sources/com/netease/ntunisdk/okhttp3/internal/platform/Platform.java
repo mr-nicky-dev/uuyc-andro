@@ -34,8 +34,8 @@ public class Platform {
     public static List<String> alpnProtocolNames(List<Protocol> list) {
         ArrayList arrayList = new ArrayList(list.size());
         int size = list.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            Protocol protocol = list.get(i10);
+        for (int i7 = 0; i7 < size; i7++) {
+            Protocol protocol = list.get(i7);
             if (protocol != Protocol.HTTP_1_0) {
                 arrayList.add(protocol.toString());
             }
@@ -46,8 +46,8 @@ public class Platform {
     public static byte[] concatLengthPrefixed(List<Protocol> list) {
         Buffer buffer = new Buffer();
         int size = list.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            Protocol protocol = list.get(i10);
+        for (int i7 = 0; i7 < size; i7++) {
+            Protocol protocol = list.get(i7);
             if (protocol != Protocol.HTTP_1_0) {
                 buffer.writeByte(protocol.toString().length());
                 buffer.writeUtf8(protocol.toString());
@@ -135,8 +135,8 @@ public class Platform {
         return new BasicTrustRootIndex(x509TrustManager.getAcceptedIssuers());
     }
 
-    public void connectSocket(Socket socket, InetSocketAddress inetSocketAddress, int i10) throws IOException {
-        socket.connect(inetSocketAddress, i10);
+    public void connectSocket(Socket socket, InetSocketAddress inetSocketAddress, int i7) throws IOException {
+        socket.connect(inetSocketAddress, i7);
     }
 
     public String getPrefix() {
@@ -173,8 +173,8 @@ public class Platform {
         return true;
     }
 
-    public void log(int i10, String str, @Nullable Throwable th) {
-        logger.log(i10 == 5 ? Level.WARNING : Level.INFO, str, th);
+    public void log(int i7, String str, @Nullable Throwable th) {
+        logger.log(i7 == 5 ? Level.WARNING : Level.INFO, str, th);
     }
 
     public void logCloseableLeak(String str, Object obj) {

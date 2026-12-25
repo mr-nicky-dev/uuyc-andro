@@ -1,6 +1,6 @@
 .class public Lcom/xuexiang/xupdate/widget/NumberProgressBar;
 .super Landroid/view/View;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -263,7 +263,7 @@
     move-result-object p1
 
     .line 102
-    sget-object v3, Lne/a;->a:[I
+    sget-object v3, Lpe/a;->a:[I
 
     .line 103
     .line 104
@@ -2086,7 +2086,7 @@
 
     .line 101
     .line 102
-    sget-object v0, Lwe/c;->a:Lwe/c;
+    sget-object v0, Lye/c;->a:Lye/c;
 
     .line 103
     .line 104
@@ -2094,12 +2094,12 @@
 
     .line 105
     :cond_0
-    sget-object v0, Lwe/c;->b:Lwe/c;
+    sget-object v0, Lye/c;->b:Lye/c;
 
     .line 106
     .line 107
     :goto_0
-    invoke-virtual {p0, v0}, Lcom/xuexiang/xupdate/widget/NumberProgressBar;->setProgressTextVisibility(Lwe/c;)V
+    invoke-virtual {p0, v0}, Lcom/xuexiang/xupdate/widget/NumberProgressBar;->setProgressTextVisibility(Lye/c;)V
 
     .line 108
     .line 109
@@ -2374,7 +2374,7 @@
     return-void
 .end method
 
-.method public setOnProgressBarListener(Lwe/b;)V
+.method public setOnProgressBarListener(Lye/b;)V
     .locals 0
 
     .line 1
@@ -2491,11 +2491,11 @@
     return-void
 .end method
 
-.method public setProgressTextVisibility(Lwe/c;)V
+.method public setProgressTextVisibility(Lye/c;)V
     .locals 1
 
     .line 1
-    sget-object v0, Lwe/c;->a:Lwe/c;
+    sget-object v0, Lye/c;->a:Lye/c;
 
     .line 2
     .line 3

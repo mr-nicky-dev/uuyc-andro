@@ -1,6 +1,6 @@
 .class public final Lc2/n;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -426,163 +426,159 @@
 
     .line 147
     .line 148
-    new-instance v4, Lio/sentry/hints/i;
+    new-instance v4, Lp8/d;
 
     .line 149
     .line 150
-    const/16 v5, 0x18
+    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
 
     .line 151
     .line 152
-    invoke-direct {v4, v5}, Lio/sentry/hints/i;-><init>(I)V
-
     .line 153
+    new-instance v5, Ljava/lang/ref/WeakReference;
+
     .line 154
     .line 155
-    new-instance v5, Ljava/lang/ref/WeakReference;
+    invoke-direct {v5, v3}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
     .line 156
     .line 157
-    invoke-direct {v5, v3}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
-
     .line 158
+    iget-object v5, v3, Lb2/d;->K:Lb2/c;
+
     .line 159
     .line 160
-    iget-object v5, v3, Lb2/d;->K:Lb2/c;
+    invoke-static {v5}, LU1/c;->n(Ljava/lang/Object;)I
 
     .line 161
     .line 162
-    invoke-static {v5}, LU1/c;->n(Ljava/lang/Object;)I
-
     .line 163
+    iget-object v5, v3, Lb2/d;->L:Lb2/c;
+
     .line 164
     .line 165
-    iget-object v5, v3, Lb2/d;->L:Lb2/c;
+    invoke-static {v5}, LU1/c;->n(Ljava/lang/Object;)I
 
     .line 166
     .line 167
-    invoke-static {v5}, LU1/c;->n(Ljava/lang/Object;)I
-
     .line 168
+    iget-object v5, v3, Lb2/d;->M:Lb2/c;
+
     .line 169
     .line 170
-    iget-object v5, v3, Lb2/d;->M:Lb2/c;
+    invoke-static {v5}, LU1/c;->n(Ljava/lang/Object;)I
 
     .line 171
     .line 172
-    invoke-static {v5}, LU1/c;->n(Ljava/lang/Object;)I
-
     .line 173
+    iget-object v5, v3, Lb2/d;->N:Lb2/c;
+
     .line 174
     .line 175
-    iget-object v5, v3, Lb2/d;->N:Lb2/c;
+    invoke-static {v5}, LU1/c;->n(Ljava/lang/Object;)I
 
     .line 176
     .line 177
-    invoke-static {v5}, LU1/c;->n(Ljava/lang/Object;)I
-
     .line 178
+    iget-object v3, v3, Lb2/d;->O:Lb2/c;
+
     .line 179
     .line 180
-    iget-object v3, v3, Lb2/d;->O:Lb2/c;
+    invoke-static {v3}, LU1/c;->n(Ljava/lang/Object;)I
 
     .line 181
     .line 182
-    invoke-static {v3}, LU1/c;->n(Ljava/lang/Object;)I
-
     .line 183
+    iget-object v3, p0, Lc2/n;->d:Ljava/util/ArrayList;
+
     .line 184
     .line 185
-    iget-object v3, p0, Lc2/n;->d:Ljava/util/ArrayList;
+    invoke-virtual {v3, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 186
     .line 187
-    invoke-virtual {v3, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
     .line 188
-    .line 189
-    .line 190
     add-int/lit8 v2, v2, 0x1
 
-    .line 191
-    .line 192
+    .line 189
+    .line 190
     goto :goto_2
 
-    .line 193
+    .line 191
     :cond_4
     if-nez p2, :cond_5
 
+    .line 192
+    .line 193
+    iget-object p2, v1, Lb2/d;->K:Lb2/c;
+
     .line 194
     .line 195
-    iget-object p2, v1, Lb2/d;->K:Lb2/c;
+    invoke-static {p2}, LU1/c;->n(Ljava/lang/Object;)I
 
     .line 196
     .line 197
-    invoke-static {p2}, LU1/c;->n(Ljava/lang/Object;)I
-
     .line 198
-    .line 199
-    .line 200
     move-result p2
 
-    .line 201
+    .line 199
     iget-object v0, v1, Lb2/d;->M:Lb2/c;
+
+    .line 200
+    .line 201
+    invoke-static {v0}, LU1/c;->n(Ljava/lang/Object;)I
 
     .line 202
     .line 203
-    invoke-static {v0}, LU1/c;->n(Ljava/lang/Object;)I
-
     .line 204
-    .line 205
-    .line 206
     move-result v0
 
-    .line 207
+    .line 205
     invoke-virtual {p1}, LU1/c;->t()V
 
+    .line 206
+    .line 207
     .line 208
-    .line 209
-    .line 210
     :goto_3
     sub-int/2addr v0, p2
 
-    .line 211
+    .line 209
     goto :goto_4
 
-    .line 212
+    .line 210
     :cond_5
     iget-object p2, v1, Lb2/d;->L:Lb2/c;
 
-    .line 213
-    .line 214
+    .line 211
+    .line 212
     invoke-static {p2}, LU1/c;->n(Ljava/lang/Object;)I
 
+    .line 213
+    .line 214
     .line 215
-    .line 216
-    .line 217
     move-result p2
 
-    .line 218
+    .line 216
     iget-object v0, v1, Lb2/d;->N:Lb2/c;
+
+    .line 217
+    .line 218
+    invoke-static {v0}, LU1/c;->n(Ljava/lang/Object;)I
 
     .line 219
     .line 220
-    invoke-static {v0}, LU1/c;->n(Ljava/lang/Object;)I
-
     .line 221
-    .line 222
-    .line 223
     move-result v0
 
-    .line 224
+    .line 222
     invoke-virtual {p1}, LU1/c;->t()V
 
+    .line 223
+    .line 224
     .line 225
-    .line 226
-    .line 227
     goto :goto_3
 
-    .line 228
+    .line 226
     :goto_4
     return v0
 .end method

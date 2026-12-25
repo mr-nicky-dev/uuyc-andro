@@ -1,40 +1,29 @@
 package Ra;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class i {
+public final class i extends Ge.c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public float f12542a;
+    public /* synthetic */ Object f12547a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public float f12543b;
+    public final /* synthetic */ q f12548b;
 
-    public /* synthetic */ i() {
-        this(0.0f, 0.0f);
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public int f12549c;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public i(q qVar, Ge.c cVar) {
+        super(cVar);
+        this.f12548b = qVar;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof i)) {
-            return false;
-        }
-        i iVar = (i) obj;
-        return Float.compare(this.f12542a, iVar.f12542a) == 0 && Float.compare(this.f12543b, iVar.f12543b) == 0;
-    }
-
-    public final int hashCode() {
-        return Float.hashCode(this.f12543b) + (Float.hashCode(this.f12542a) * 31);
-    }
-
-    public final String toString() {
-        return "PointF(x=" + this.f12542a + ", y=" + this.f12543b + ")";
-    }
-
-    public i(float f10, float f11) {
-        this.f12542a = f10;
-        this.f12543b = f11;
+    @Override // Ge.a
+    public final Object invokeSuspend(Object obj) {
+        this.f12547a = obj;
+        this.f12549c |= Integer.MIN_VALUE;
+        Object objB = this.f12548b.b(null, this);
+        return objB == Fe.a.f6699a ? objB : new Ae.o(objB);
     }
 }

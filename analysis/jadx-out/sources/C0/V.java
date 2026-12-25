@@ -1,45 +1,26 @@
 package C0;
 
-import A0.AbstractC0055b;
-import android.view.textclassifier.TextClassification;
+import p001a0.C1047l;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class V {
+public abstract class V {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final CharSequence f3159a;
+    public static final C1047l f2884a = new C1047l(Float.NaN, Float.NaN);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final long f3160b;
+    public static final p001a0.m0 f2885b = new p001a0.m0(new Q(0), new Q(1));
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final TextClassification f3161c;
+    public static final long f2886c;
 
-    public V(CharSequence charSequence, long j, TextClassification textClassification) {
-        this.f3159a = charSequence;
-        this.f3160b = j;
-        this.f3161c = textClassification;
-    }
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public static final p001a0.S f2887d;
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof V)) {
-            return false;
-        }
-        V v5 = (V) obj;
-        return Oe.k.a(this.f3159a, v5.f3159a) && B1.Z.b(this.f3160b, v5.f3160b) && Oe.k.a(this.f3161c, v5.f3161c);
-    }
-
-    public final int hashCode() {
-        int iHashCode = this.f3159a.hashCode() * 31;
-        int i10 = B1.Z.f2113c;
-        return this.f3161c.hashCode() + AbstractC0055b.c(iHashCode, 31, this.f3160b);
-    }
-
-    public final String toString() {
-        return "TextClassificationResult(text=" + ((Object) this.f3159a) + ", selection=" + ((Object) B1.Z.h(this.f3160b)) + ", textClassification=" + this.f3161c + ')';
+    static {
+        long jFloatToRawIntBits = (((long) Float.floatToRawIntBits(0.01f)) << 32) | (((long) Float.floatToRawIntBits(0.01f)) & 4294967295L);
+        f2886c = jFloatToRawIntBits;
+        f2887d = new p001a0.S(3, new Y0.b(jFloatToRawIntBits));
     }
 }

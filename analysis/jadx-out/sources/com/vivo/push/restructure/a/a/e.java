@@ -4,7 +4,7 @@ import android.text.TextUtils;
 import com.vivo.push.sdk.PushMessageCallback;
 import com.vivo.push.util.t;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class e extends a<com.vivo.push.restructure.a.a> {
     public e(com.vivo.push.restructure.a.a aVar, i iVar) {
@@ -27,7 +27,7 @@ final class e extends a<com.vivo.push.restructure.a.a> {
         if (pushMessageCallbackB == null) {
             return 2804;
         }
-        int i10 = 0;
+        int i7 = 0;
         if (aVar != null && aVar.g()) {
             com.vivo.push.restructure.request.d.a().a(aVar);
             return 0;
@@ -38,17 +38,17 @@ final class e extends a<com.vivo.push.restructure.a.a> {
             if (iL == 3) {
                 String strI = com.vivo.push.m.a().i();
                 if (TextUtils.isEmpty(strI) || !TextUtils.equals(strI, strM)) {
-                    i10 = 2810;
+                    i7 = 2810;
                 }
             } else if (iL == 4) {
                 com.vivo.push.m.a();
                 if (!com.vivo.push.m.c().contains(strM)) {
-                    i10 = 2811;
+                    i7 = 2811;
                 }
             }
-            if (i10 != 0) {
+            if (i7 != 0) {
                 com.vivo.push.util.g.a().execute(new f(this, iL, strM));
-                return i10;
+                return i7;
             }
         }
         try {

@@ -1,6 +1,6 @@
 .class public final LO/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -8,11 +8,11 @@
 
 .field public final b:LO/c;
 
-.field public final c:LU3/e;
+.field public final c:LU3/c;
 
 
 # direct methods
-.method public constructor <init>(LO/a;LO/c;LU3/e;)V
+.method public constructor <init>(LO/a;LO/c;LU3/c;)V
     .locals 0
 
     .line 1
@@ -29,7 +29,7 @@
 
     .line 7
     .line 8
-    iput-object p3, p0, LO/b;->c:LU3/e;
+    iput-object p3, p0, LO/b;->c:LU3/c;
 
     .line 9
     .line 10

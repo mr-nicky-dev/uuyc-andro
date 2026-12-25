@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/internal/gestures/g;
 .super Lio/sentry/android/core/internal/gestures/i;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -50,36 +50,40 @@
 
     .line 16
     .line 17
-    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
+    const/16 v1, 0x1c
 
     .line 18
     .line 19
-    .line 20
-    invoke-direct {p0, p1}, Lio/sentry/android/core/internal/gestures/i;-><init>(Landroid/view/Window$Callback;)V
+    invoke-direct {p2, v1}, LN6/f;-><init>(I)V
 
+    .line 20
     .line 21
     .line 22
-    .line 23
-    iput-object p1, p0, Lio/sentry/android/core/internal/gestures/g;->b:Landroid/view/Window$Callback;
+    invoke-direct {p0, p1}, Lio/sentry/android/core/internal/gestures/i;-><init>(Landroid/view/Window$Callback;)V
 
+    .line 23
     .line 24
     .line 25
-    iput-object p3, p0, Lio/sentry/android/core/internal/gestures/g;->c:Lio/sentry/android/core/internal/gestures/f;
+    iput-object p1, p0, Lio/sentry/android/core/internal/gestures/g;->b:Landroid/view/Window$Callback;
 
     .line 26
     .line 27
-    iput-object p4, p0, Lio/sentry/android/core/internal/gestures/g;->e:Lio/sentry/o2;
+    iput-object p3, p0, Lio/sentry/android/core/internal/gestures/g;->c:Lio/sentry/android/core/internal/gestures/f;
 
     .line 28
     .line 29
-    iput-object v0, p0, Lio/sentry/android/core/internal/gestures/g;->d:Landroidx/core/view/GestureDetectorCompat;
+    iput-object p4, p0, Lio/sentry/android/core/internal/gestures/g;->e:Lio/sentry/o2;
 
     .line 30
     .line 31
-    iput-object p2, p0, Lio/sentry/android/core/internal/gestures/g;->f:LN6/f;
+    iput-object v0, p0, Lio/sentry/android/core/internal/gestures/g;->d:Landroidx/core/view/GestureDetectorCompat;
 
     .line 32
     .line 33
+    iput-object p2, p0, Lio/sentry/android/core/internal/gestures/g;->f:LN6/f;
+
+    .line 34
+    .line 35
     return-void
 .end method
 
@@ -200,7 +204,7 @@
 
     .line 54
     .line 55
-    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 56
     .line 57
@@ -445,7 +449,7 @@
 
     .line 31
     .line 32
-    invoke-interface {v2, v3, v4, v1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v2, v3, v4, v1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 

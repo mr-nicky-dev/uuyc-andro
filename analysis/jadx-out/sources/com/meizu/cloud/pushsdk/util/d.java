@@ -1,5 +1,6 @@
 package com.meizu.cloud.pushsdk.util;
 
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.ResolveInfo;
@@ -19,7 +20,6 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class d {
@@ -92,7 +92,7 @@ public class d {
                 return intent;
             } catch (Exception e5) {
                 e5.printStackTrace();
-                c0.u(e5, new StringBuilder("getRemotePushTrackerIntent error "), "UxIPUtils");
+                AbstractC0945a.y(e5, new StringBuilder("getRemotePushTrackerIntent error "), "UxIPUtils");
             }
         }
         return null;
@@ -144,36 +144,36 @@ public class d {
                     return mPushMessage.getTaskId();
                 }
             } catch (Exception e5) {
-                c0.u(e5, new StringBuilder("parse MessageV2 error "), "UxIPUtils");
+                AbstractC0945a.y(e5, new StringBuilder("parse MessageV2 error "), "UxIPUtils");
                 return "no push platform task";
             }
         }
         return stringExtra;
     }
 
-    public static void a(Context context, Intent intent, String str, int i10) {
-        a(context, intent, PushManager.TAG, str, i10);
+    public static void a(Context context, Intent intent, String str, int i7) {
+        a(context, intent, PushManager.TAG, str, i7);
     }
 
-    public static void a(Context context, Intent intent, String str, String str2, int i10) {
+    public static void a(Context context, Intent intent, String str, String str2, int i7) {
         if (TextUtils.isEmpty(a(intent))) {
             return;
         }
-        a(context, context.getPackageName(), intent.getStringExtra(PushConstants.MZ_PUSH_MESSAGE_STATISTICS_IMEI_KEY), a(intent), str, str2, i10);
+        a(context, context.getPackageName(), intent.getStringExtra(PushConstants.MZ_PUSH_MESSAGE_STATISTICS_IMEI_KEY), a(intent), str, str2, i7);
     }
 
-    public static void a(Context context, String str, int i10, String str2, String str3) {
+    public static void a(Context context, String str, int i7, String str2, String str3) {
         if (TextUtils.isEmpty(str2)) {
             return;
         }
-        a(context, context.getPackageName(), str3, str2, PushManager.TAG, str, i10);
+        a(context, context.getPackageName(), str3, str2, PushManager.TAG, str, i7);
     }
 
     public static void a(Context context, String str, String str2, String str3, String str4, String str5) {
         a(context, true, str, str2, str3, str4, "dpm", str5);
     }
 
-    public static void a(Context context, String str, String str2, String str3, String str4, String str5, int i10) {
+    public static void a(Context context, String str, String str2, String str3, String str4, String str5, int i7) {
         HashMap map = new HashMap(8);
         map.put("taskId", str3);
         map.put("deviceId", str2);
@@ -181,7 +181,7 @@ public class d {
         map.put("package_name", str);
         map.put("pushsdk_version", str4);
         map.put("push_info", str5);
-        map.put("push_info_type", String.valueOf(i10));
+        map.put("push_info_type", String.valueOf(i7));
         a(context, false, "notification_service_message", (Map<String, String>) map);
     }
 
@@ -235,7 +235,7 @@ public class d {
                 return true;
             } catch (Exception e5) {
                 e5.printStackTrace();
-                c0.u(e5, new StringBuilder("startRemotePushTracker error "), "UxIPUtils");
+                AbstractC0945a.y(e5, new StringBuilder("startRemotePushTracker error "), "UxIPUtils");
                 return false;
             }
         }
@@ -247,7 +247,7 @@ public class d {
                     DebugLogger.i("UxIPUtils", "delayed " + j + " ms start tracker data in mz_tracker process " + intent.getStringExtra(PushConstants.EXTRA_PUSH_TRACKER_JSON_DATA));
                 } catch (Exception e8) {
                     e8.printStackTrace();
-                    c0.u(e8, new StringBuilder("delayed startRemotePushTracker error "), "UxIPUtils");
+                    AbstractC0945a.y(e8, new StringBuilder("delayed startRemotePushTracker error "), "UxIPUtils");
                     d.a(context, z, (String) map.get("en"), (Map<String, String>) map);
                 }
             }

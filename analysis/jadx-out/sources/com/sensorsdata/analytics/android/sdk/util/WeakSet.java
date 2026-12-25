@@ -6,13 +6,13 @@ import java.util.Iterator;
 import java.util.Set;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class WeakSet<T> implements Set<T> {
     private static final Object PRESENT = new Object();
     private transient WeakHashMap<T, Object> map;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class EmptyIterator<E> implements Iterator<E> {
         private static EmptyIterator EMPTY_ITERATOR = new EmptyIterator();
 
@@ -30,7 +30,7 @@ public class WeakSet<T> implements Set<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class NonEmptyIterator<E> implements Iterator<E> {
         private final Iterator<WeakReference<E>> iterator;
 

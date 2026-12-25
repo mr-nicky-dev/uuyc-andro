@@ -1,6 +1,6 @@
 .class public interface abstract Landroidx/lifecycle/a0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
@@ -39,11 +39,11 @@
     return-object p1
 .end method
 
-.method public c(LOe/e;LV2/d;)Landroidx/lifecycle/Y;
+.method public c(LQe/e;LV2/d;)Landroidx/lifecycle/Y;
     .locals 0
 
     .line 1
-    invoke-static {p1}, Lm5/b;->D(LVe/b;)Ljava/lang/Class;
+    invoke-static {p1}, Lm5/d;->S(LXe/b;)Ljava/lang/Class;
 
     .line 2
     .line 3

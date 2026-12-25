@@ -1,32 +1,32 @@
 package U5;
 
-import Oe.k;
-import Uf.G;
-import p066e6.i;
+import Qe.k;
+import Wf.G;
+import p067e6.i;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c implements i {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f13330a;
+    public final String f13817a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Ne.a f13331b;
+    public final Pe.a f13818b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final String f13332c;
+    public final String f13819c;
 
-    public c(String str, Ne.a aVar) {
+    public c(String str, Pe.a aVar) {
         k.e(str, "url");
-        this.f13330a = str;
-        this.f13331b = aVar;
-        this.f13332c = str;
+        this.f13817a = str;
+        this.f13818b = aVar;
+        this.f13819c = str;
     }
 
-    @Override // p066e6.i
+    @Override // p067e6.i
     public final G a() {
-        return (G) this.f13331b.invoke();
+        return (G) this.f13818b.invoke();
     }
 
     public final boolean equals(Object obj) {
@@ -36,19 +36,19 @@ public final class c implements i {
         if (obj == null || c.class != obj.getClass()) {
             return false;
         }
-        return k.a(this.f13330a, ((c) obj).f13330a);
+        return k.a(this.f13817a, ((c) obj).f13817a);
     }
 
-    @Override // p066e6.i
+    @Override // p067e6.i
     public final String getKey() {
-        return this.f13332c;
+        return this.f13819c;
     }
 
     public final int hashCode() {
-        return this.f13330a.hashCode();
+        return this.f13817a.hashCode();
     }
 
     public final String toString() {
-        return H.b.h("CoilHttpImageSource('", this.f13330a, "')");
+        return H.b.h("CoilHttpImageSource('", this.f13817a, "')");
     }
 }

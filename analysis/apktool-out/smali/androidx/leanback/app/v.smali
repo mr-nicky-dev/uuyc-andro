@@ -1,6 +1,6 @@
 .class public final Landroidx/leanback/app/v;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/view/View$OnKeyListener;
@@ -114,7 +114,7 @@
 
     .line 35
     .line 36
-    invoke-virtual {p1}, Landroidx/leanback/app/OnboardingSupportFragment;->m()V
+    invoke-virtual {p1}, Landroidx/leanback/app/OnboardingSupportFragment;->l()V
 
     .line 37
     .line 38
@@ -123,7 +123,7 @@
 
     .line 40
     :cond_4
-    invoke-virtual {p1}, Landroidx/leanback/app/OnboardingSupportFragment;->q()V
+    invoke-virtual {p1}, Landroidx/leanback/app/OnboardingSupportFragment;->n()V
 
     .line 41
     .line 42
@@ -141,7 +141,7 @@
 
     .line 47
     .line 48
-    invoke-virtual {p1}, Landroidx/leanback/app/OnboardingSupportFragment;->q()V
+    invoke-virtual {p1}, Landroidx/leanback/app/OnboardingSupportFragment;->n()V
 
     .line 49
     .line 50
@@ -150,7 +150,7 @@
 
     .line 52
     :cond_6
-    invoke-virtual {p1}, Landroidx/leanback/app/OnboardingSupportFragment;->m()V
+    invoke-virtual {p1}, Landroidx/leanback/app/OnboardingSupportFragment;->l()V
 
     .line 53
     .line 54
@@ -172,7 +172,7 @@
 
     .line 61
     :cond_8
-    invoke-virtual {p1}, Landroidx/leanback/app/OnboardingSupportFragment;->q()V
+    invoke-virtual {p1}, Landroidx/leanback/app/OnboardingSupportFragment;->n()V
 
     .line 62
     .line 63

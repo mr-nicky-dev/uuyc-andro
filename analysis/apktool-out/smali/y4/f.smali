@@ -1,17 +1,17 @@
 .class public final Ly4/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroidx/lifecycle/DefaultLifecycleObserver;
 
 
 # instance fields
-.field public final synthetic a:Lef/m;
+.field public final synthetic a:Lgf/m;
 
 
 # direct methods
-.method public constructor <init>(Lef/m;)V
+.method public constructor <init>(Lgf/m;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ly4/f;->a:Lef/m;
+    iput-object p1, p0, Ly4/f;->a:Lgf/m;
 
     .line 5
     .line 6
@@ -33,15 +33,15 @@
     .locals 1
 
     .line 1
-    iget-object p1, p0, Ly4/f;->a:Lef/m;
+    iget-object p1, p0, Ly4/f;->a:Lgf/m;
 
     .line 2
     .line 3
-    sget-object v0, Lye/A;->a:Lye/A;
+    sget-object v0, LAe/C;->a:LAe/C;
 
     .line 4
     .line 5
-    invoke-virtual {p1, v0}, Lef/m;->resumeWith(Ljava/lang/Object;)V
+    invoke-virtual {p1, v0}, Lgf/m;->resumeWith(Ljava/lang/Object;)V
 
     .line 6
     .line 7

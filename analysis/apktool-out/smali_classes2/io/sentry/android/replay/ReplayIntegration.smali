@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/replay/ReplayIntegration;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/o0;
@@ -27,11 +27,11 @@
 
 .field public f:Lio/sentry/android/replay/gestures/b;
 
-.field public final g:Lye/p;
+.field public final g:LAe/q;
 
-.field public final h:Lye/p;
+.field public final h:LAe/q;
 
-.field public final i:Lye/p;
+.field public final i:LAe/q;
 
 .field public final j:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -41,7 +41,7 @@
 
 .field public m:Lio/sentry/i1;
 
-.field public final n:LM3/b;
+.field public final n:Lm8/b;
 
 .field public final o:Lio/sentry/util/a;
 
@@ -122,7 +122,7 @@
 
     .line 19
     .line 20
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 21
     .line 22
@@ -130,7 +130,7 @@
     move-result-object p1
 
     .line 24
-    iput-object p1, p0, Lio/sentry/android/replay/ReplayIntegration;->g:Lye/p;
+    iput-object p1, p0, Lio/sentry/android/replay/ReplayIntegration;->g:LAe/q;
 
     .line 25
     .line 26
@@ -138,7 +138,7 @@
 
     .line 27
     .line 28
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 29
     .line 30
@@ -146,7 +146,7 @@
     move-result-object p1
 
     .line 32
-    iput-object p1, p0, Lio/sentry/android/replay/ReplayIntegration;->h:Lye/p;
+    iput-object p1, p0, Lio/sentry/android/replay/ReplayIntegration;->h:LAe/q;
 
     .line 33
     .line 34
@@ -154,7 +154,7 @@
 
     .line 35
     .line 36
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 37
     .line 38
@@ -162,7 +162,7 @@
     move-result-object p1
 
     .line 40
-    iput-object p1, p0, Lio/sentry/android/replay/ReplayIntegration;->i:Lye/p;
+    iput-object p1, p0, Lio/sentry/android/replay/ReplayIntegration;->i:LAe/q;
 
     .line 41
     .line 42
@@ -203,62 +203,213 @@
 
     .line 60
     .line 61
-    new-instance p1, LM3/b;
+    new-instance p1, Lm8/b;
 
     .line 62
     .line 63
-    const/4 v0, 0x1
+    const/16 v0, 0x14
 
     .line 64
-    invoke-direct {p1, v0}, LM3/b;-><init>(I)V
-
     .line 65
+    invoke-direct {p1, v0}, Lm8/b;-><init>(I)V
+
     .line 66
     .line 67
-    iput-object p1, p0, Lio/sentry/android/replay/ReplayIntegration;->n:LM3/b;
-
     .line 68
+    iput-object p1, p0, Lio/sentry/android/replay/ReplayIntegration;->n:Lm8/b;
+
     .line 69
+    .line 70
     new-instance p1, Lio/sentry/util/a;
 
-    .line 70
     .line 71
+    .line 72
     invoke-direct {p1}, Ljava/util/concurrent/locks/ReentrantLock;-><init>()V
 
-    .line 72
     .line 73
     .line 74
+    .line 75
     iput-object p1, p0, Lio/sentry/android/replay/ReplayIntegration;->o:Lio/sentry/util/a;
 
-    .line 75
     .line 76
+    .line 77
     new-instance p1, Lio/sentry/android/replay/m;
 
-    .line 77
     .line 78
+    .line 79
     invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
-    .line 79
     .line 80
     .line 81
+    .line 82
     sget-object v0, Lio/sentry/android/replay/n;->INITIAL:Lio/sentry/android/replay/n;
 
-    .line 82
     .line 83
+    .line 84
     iput-object v0, p1, Lio/sentry/android/replay/m;->a:Ljava/lang/Object;
 
-    .line 84
     .line 85
+    .line 86
     iput-object p1, p0, Lio/sentry/android/replay/ReplayIntegration;->p:Lio/sentry/android/replay/m;
 
-    .line 86
     .line 87
+    .line 88
     return-void
 .end method
 
 
 # virtual methods
-.method public final C(II)V
+.method public final D()Z
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lio/sentry/android/replay/ReplayIntegration;->p:Lio/sentry/android/replay/m;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lio/sentry/android/replay/m;->a:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast v0, Lio/sentry/android/replay/n;
+
+    .line 6
+    .line 7
+    sget-object v1, Lio/sentry/android/replay/n;->STARTED:Lio/sentry/android/replay/n;
+
+    .line 8
+    .line 9
+    invoke-virtual {v0, v1}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    if-ltz v0, :cond_0
+
+    .line 14
+    .line 15
+    iget-object v0, p0, Lio/sentry/android/replay/ReplayIntegration;->p:Lio/sentry/android/replay/m;
+
+    .line 16
+    .line 17
+    iget-object v0, v0, Lio/sentry/android/replay/m;->a:Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    check-cast v0, Lio/sentry/android/replay/n;
+
+    .line 20
+    .line 21
+    sget-object v1, Lio/sentry/android/replay/n;->STOPPED:Lio/sentry/android/replay/n;
+
+    .line 22
+    .line 23
+    invoke-virtual {v0, v1}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
+
+    .line 24
+    .line 25
+    .line 26
+    move-result v0
+
+    .line 27
+    if-gez v0, :cond_0
+
+    .line 28
+    .line 29
+    const/4 v0, 0x1
+
+    .line 30
+    return v0
+
+    .line 31
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 32
+    return v0
+.end method
+
+.method public final J(Landroid/graphics/Bitmap;)V
+    .locals 4
+
+    .line 1
+    const-string v0, "bitmap"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, LQe/v;
+
+    .line 7
+    .line 8
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 9
+    .line 10
+    .line 11
+    iget-object v1, p0, Lio/sentry/android/replay/ReplayIntegration;->d:Lio/sentry/v1;
+
+    .line 12
+    .line 13
+    if-eqz v1, :cond_0
+
+    .line 14
+    .line 15
+    new-instance v1, Lio/sentry/android/replay/j;
+
+    .line 16
+    .line 17
+    const/4 v2, 0x0
+
+    .line 18
+    invoke-direct {v1, v0, v2}, Lio/sentry/android/replay/j;-><init>(LQe/v;I)V
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-static {v1}, Lio/sentry/A1;->c(Lio/sentry/r1;)V
+
+    .line 22
+    .line 23
+    .line 24
+    :cond_0
+    iget-object v1, p0, Lio/sentry/android/replay/ReplayIntegration;->l:Lio/sentry/android/replay/capture/o;
+
+    .line 25
+    .line 26
+    if-eqz v1, :cond_1
+
+    .line 27
+    .line 28
+    new-instance v2, LQ9/s;
+
+    .line 29
+    .line 30
+    const/4 v3, 0x1
+
+    .line 31
+    invoke-direct {v2, p1, v0, p0, v3}, LQ9/s;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-interface {v1, v2}, Lio/sentry/android/replay/capture/o;->f(LQ9/s;)V
+
+    .line 35
+    .line 36
+    .line 37
+    :cond_1
+    return-void
+.end method
+
+.method public final K(II)V
     .locals 20
 
     .line 1
@@ -282,7 +433,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {v1}, Lio/sentry/android/replay/ReplayIntegration;->x()Z
+    invoke-virtual {v1}, Lio/sentry/android/replay/ReplayIntegration;->D()Z
 
     .line 12
     .line 13
@@ -354,7 +505,7 @@
 
     .line 45
     .line 46
-    invoke-static {v3, v4}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 47
     .line 48
@@ -363,7 +514,7 @@
 
     .line 50
     .line 51
-    invoke-static {v0, v4}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v4}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 52
     .line 53
@@ -410,7 +561,7 @@
     mul-float/2addr v5, v7
 
     .line 74
-    invoke-static {v5}, LQe/b;->y(F)I
+    invoke-static {v5}, LSe/b;->r(F)I
 
     .line 75
     .line 76
@@ -490,7 +641,7 @@
     mul-float/2addr v0, v7
 
     .line 109
-    invoke-static {v0}, LQe/b;->y(F)I
+    invoke-static {v0}, LSe/b;->r(F)I
 
     .line 110
     .line 111
@@ -587,7 +738,7 @@
 
     .line 150
     .line 151
-    invoke-virtual {v1}, Lio/sentry/android/replay/ReplayIntegration;->x()Z
+    invoke-virtual {v1}, Lio/sentry/android/replay/ReplayIntegration;->D()Z
 
     .line 152
     .line 153
@@ -612,7 +763,7 @@
 
     .line 162
     .line 163
-    invoke-interface {v3, v15}, Lio/sentry/android/replay/capture/o;->c(Lio/sentry/android/replay/t;)V
+    invoke-interface {v3, v15}, Lio/sentry/android/replay/capture/o;->b(Lio/sentry/android/replay/t;)V
 
     .line 164
     .line 165
@@ -655,7 +806,7 @@
 
     .line 183
     .line 184
-    iget-object v5, v3, Lio/sentry/android/replay/y;->d:LM3/b;
+    iget-object v5, v3, Lio/sentry/android/replay/y;->d:Lm8/b;
 
     .line 185
     .line 186
@@ -683,7 +834,7 @@
 
     .line 197
     .line 198
-    invoke-direct/range {v14 .. v19}, Lio/sentry/android/replay/s;-><init>(Lio/sentry/android/replay/t;Lio/sentry/o2;LM3/b;Ljava/util/concurrent/ScheduledExecutorService;Lio/sentry/android/replay/ReplayIntegration;)V
+    invoke-direct/range {v14 .. v19}, Lio/sentry/android/replay/s;-><init>(Lio/sentry/android/replay/t;Lio/sentry/o2;Lm8/b;Ljava/util/concurrent/ScheduledExecutorService;Lio/sentry/android/replay/ReplayIntegration;)V
 
     .line 199
     .line 200
@@ -696,7 +847,7 @@
 
     .line 204
     .line 205
-    invoke-static {v4}, Lze/l;->x0(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {v4}, LBe/m;->G0(Ljava/util/List;)Ljava/lang/Object;
 
     .line 206
     .line 207
@@ -750,11 +901,11 @@
     .line 229
     .line 230
     :cond_7
-    iget-object v4, v3, Lio/sentry/android/replay/y;->l:Lye/p;
+    iget-object v4, v3, Lio/sentry/android/replay/y;->l:LAe/q;
 
     .line 231
     .line 232
-    invoke-virtual {v4}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v4}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 233
     .line 234
@@ -773,7 +924,7 @@
 
     .line 240
     .line 241
-    invoke-static {v5, v4}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 242
     .line 243
@@ -797,7 +948,7 @@
 
     .line 252
     .line 253
-    new-instance v0, LVb/b;
+    new-instance v0, LXb/b;
 
     .line 254
     .line 255
@@ -805,7 +956,7 @@
 
     .line 256
     .line 257
-    invoke-direct {v0, v6, v3}, LVb/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v6, v3}, LXb/b;-><init>(ILjava/lang/Object;)V
 
     .line 258
     .line 259
@@ -814,7 +965,7 @@
 
     .line 261
     .line 262
-    invoke-static {v11, v6}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v11, v6}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 263
     .line 264
@@ -870,7 +1021,7 @@
 
     .line 287
     .line 288
-    invoke-interface {v4, v5, v6, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v4, v5, v6, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 289
     .line 290
@@ -963,7 +1114,7 @@
 
     .line 332
     :cond_a
-    invoke-static {v3}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v3}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 333
     .line 334
@@ -972,7 +1123,7 @@
 
     .line 336
     :cond_b
-    invoke-static {v3}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v3}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 337
     .line 338
@@ -985,7 +1136,7 @@
     return-void
 .end method
 
-.method public final D()V
+.method public final L()V
     .locals 7
 
     .line 1
@@ -1138,7 +1289,7 @@
 
     .line 67
     .line 68
-    invoke-static {v1, v3}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v3}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 69
     .line 70
@@ -1148,7 +1299,7 @@
     .line 72
     :cond_4
     :goto_2
-    invoke-static {v1, v3}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v3}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 73
     .line 74
@@ -1167,7 +1318,7 @@
     move-exception v2
 
     .line 78
-    invoke-static {v1, v0}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v0}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 79
     .line 80
@@ -1175,7 +1326,7 @@
     throw v2
 .end method
 
-.method public final H()V
+.method public final P()V
     .locals 7
 
     .line 1
@@ -1390,7 +1541,7 @@
 
     .line 100
     .line 101
-    invoke-static {}, Lm5/d;->n()Ljava/util/Date;
+    invoke-static {}, LB/e;->J()Ljava/util/Date;
 
     .line 102
     .line 103
@@ -1444,7 +1595,7 @@
 
     .line 127
     .line 128
-    invoke-static {v2, v0}, LD5/h;->h(Landroid/view/View;Lio/sentry/android/replay/s;)V
+    invoke-static {v2, v0}, LQf/l;->c(Landroid/view/View;Lio/sentry/android/replay/s;)V
 
     .line 129
     .line 130
@@ -1462,7 +1613,7 @@
     .line 135
     .line 136
     :cond_5
-    invoke-static {v1, v3}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v3}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 137
     .line 138
@@ -1476,7 +1627,7 @@
 
     .line 141
     .line 142
-    invoke-static {v0}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v0}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 143
     .line 144
@@ -1488,7 +1639,7 @@
     .line 146
     :cond_7
     :goto_0
-    invoke-static {v1, v3}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v3}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 147
     .line 148
@@ -1498,7 +1649,7 @@
     .line 150
     :cond_8
     :goto_1
-    invoke-static {v1, v3}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v3}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 151
     .line 152
@@ -1517,7 +1668,7 @@
     move-exception v2
 
     .line 156
-    invoke-static {v1, v0}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v0}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 157
     .line 158
@@ -1545,7 +1696,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {p0}, Lio/sentry/android/replay/ReplayIntegration;->x()Z
+    invoke-virtual {p0}, Lio/sentry/android/replay/ReplayIntegration;->D()Z
 
     .line 10
     .line 11
@@ -1639,7 +1790,7 @@
 
     .line 51
     .line 52
-    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 53
     .line 54
@@ -1652,7 +1803,7 @@
 
     .line 57
     .line 58
-    invoke-static {p1}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {p1}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 59
     .line 60
@@ -1681,20 +1832,20 @@
     move-result p1
 
     .line 72
-    new-instance v1, LQ/d;
+    new-instance v1, LBg/D;
 
     .line 73
     .line 74
-    const/16 v3, 0x13
+    const/16 v3, 0x14
 
     .line 75
     .line 76
-    invoke-direct {v1, v3, p0}, LQ/d;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v3, p0}, LBg/D;-><init>(ILjava/lang/Object;)V
 
     .line 77
     .line 78
     .line 79
-    invoke-interface {v0, p1, v1}, Lio/sentry/android/replay/capture/o;->b(ZLQ/d;)V
+    invoke-interface {v0, p1, v1}, Lio/sentry/android/replay/capture/o;->e(ZLBg/D;)V
 
     .line 80
     .line 81
@@ -1708,7 +1859,7 @@
 
     .line 85
     .line 86
-    invoke-interface {p1}, Lio/sentry/android/replay/capture/o;->e()Lio/sentry/android/replay/capture/o;
+    invoke-interface {p1}, Lio/sentry/android/replay/capture/o;->c()Lio/sentry/android/replay/capture/o;
 
     .line 87
     .line 88
@@ -1878,11 +2029,11 @@
 
     .line 69
     .line 70
-    iget-object v4, p0, Lio/sentry/android/replay/ReplayIntegration;->h:Lye/p;
+    iget-object v4, p0, Lio/sentry/android/replay/ReplayIntegration;->h:LAe/q;
 
     .line 71
     .line 72
-    invoke-virtual {v4}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v4}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 73
     .line 74
@@ -1899,11 +2050,11 @@
     .line 79
     .line 80
     .line 81
-    iget-object v4, p0, Lio/sentry/android/replay/ReplayIntegration;->i:Lye/p;
+    iget-object v4, p0, Lio/sentry/android/replay/ReplayIntegration;->i:LAe/q;
 
     .line 82
     .line 83
-    invoke-virtual {v4}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v4}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 84
     .line 85
@@ -1919,7 +2070,7 @@
 
     .line 90
     .line 91
-    invoke-static {v4, v6}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v6}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 92
     .line 93
@@ -1932,7 +2083,7 @@
 
     .line 97
     .line 98
-    invoke-static {v4, v6}, LD5/a;->I(Ljava/util/concurrent/ScheduledExecutorService;Lio/sentry/o2;)V
+    invoke-static {v4, v6}, LQf/d;->u(Ljava/util/concurrent/ScheduledExecutorService;Lio/sentry/o2;)V
 
     .line 99
     .line 100
@@ -1943,7 +2094,7 @@
 
     .line 102
     .line 103
-    invoke-static {v1, v3}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v3}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 104
     .line 105
@@ -1953,7 +2104,7 @@
     .line 107
     :cond_3
     :try_start_2
-    invoke-static {v5}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v5}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 108
     .line 109
@@ -1962,7 +2113,7 @@
 
     .line 111
     :cond_4
-    invoke-static {v5}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v5}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 112
     .line 113
@@ -1974,7 +2125,7 @@
     .line 115
     :cond_5
     :goto_1
-    invoke-static {v1, v3}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v3}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 116
     .line 117
@@ -1993,7 +2144,7 @@
     move-exception v2
 
     .line 121
-    invoke-static {v1, v0}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v0}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 122
     .line 123
@@ -2009,7 +2160,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -2038,7 +2189,7 @@
 
     .line 16
     .line 17
-    invoke-virtual {p0}, Lio/sentry/android/replay/ReplayIntegration;->D()V
+    invoke-virtual {p0}, Lio/sentry/android/replay/ReplayIntegration;->L()V
 
     .line 18
     .line 19
@@ -2047,7 +2198,7 @@
 
     .line 21
     :cond_1
-    invoke-virtual {p0}, Lio/sentry/android/replay/ReplayIntegration;->H()V
+    invoke-virtual {p0}, Lio/sentry/android/replay/ReplayIntegration;->P()V
 
     .line 22
     .line 23
@@ -2100,7 +2251,7 @@
 
     .line 18
     .line 19
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 20
     .line 21
@@ -2124,7 +2275,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-virtual {p0}, Lio/sentry/android/replay/ReplayIntegration;->H()V
+    invoke-virtual {p0}, Lio/sentry/android/replay/ReplayIntegration;->P()V
 
     .line 8
     .line 9
@@ -2132,7 +2283,7 @@
     return-void
 .end method
 
-.method public final i(Lio/sentry/transport/p;)V
+.method public final h(Lio/sentry/transport/p;)V
     .locals 1
 
     .line 1
@@ -2188,7 +2339,7 @@
 
     .line 25
     :cond_1
-    invoke-virtual {p0}, Lio/sentry/android/replay/ReplayIntegration;->H()V
+    invoke-virtual {p0}, Lio/sentry/android/replay/ReplayIntegration;->P()V
 
     .line 26
     .line 27
@@ -2198,7 +2349,7 @@
     .line 29
     :cond_2
     :goto_0
-    invoke-virtual {p0}, Lio/sentry/android/replay/ReplayIntegration;->D()V
+    invoke-virtual {p0}, Lio/sentry/android/replay/ReplayIntegration;->L()V
 
     .line 30
     .line 31
@@ -2206,7 +2357,7 @@
     return-void
 .end method
 
-.method public final j(Lio/sentry/o2;)V
+.method public final i(Lio/sentry/o2;)V
     .locals 7
 
     .line 1
@@ -2299,11 +2450,11 @@
 
     .line 43
     .line 44
-    iget-object v2, p0, Lio/sentry/android/replay/ReplayIntegration;->i:Lye/p;
+    iget-object v2, p0, Lio/sentry/android/replay/ReplayIntegration;->i:LAe/q;
 
     .line 45
     .line 46
-    invoke-virtual {v2}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v2}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 47
     .line 48
@@ -2322,12 +2473,12 @@
 
     .line 54
     .line 55
-    invoke-static {v6, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 56
     .line 57
     .line 58
-    iget-object v5, p0, Lio/sentry/android/replay/ReplayIntegration;->n:LM3/b;
+    iget-object v5, p0, Lio/sentry/android/replay/ReplayIntegration;->n:Lm8/b;
 
     .line 59
     .line 60
@@ -2340,7 +2491,7 @@
     move-object v2, p1
 
     .line 63
-    invoke-direct/range {v1 .. v6}, Lio/sentry/android/replay/y;-><init>(Lio/sentry/o2;Lio/sentry/android/replay/ReplayIntegration;Lio/sentry/android/replay/ReplayIntegration;LM3/b;Ljava/util/concurrent/ScheduledExecutorService;)V
+    invoke-direct/range {v1 .. v6}, Lio/sentry/android/replay/y;-><init>(Lio/sentry/o2;Lio/sentry/android/replay/ReplayIntegration;Lio/sentry/android/replay/ReplayIntegration;Lm8/b;Ljava/util/concurrent/ScheduledExecutorService;)V
 
     .line 64
     .line 65
@@ -2413,7 +2564,7 @@
 
     .line 100
     .line 101
-    invoke-static {p1}, LZ4/a;->p(Ljava/lang/String;)V
+    invoke-static {p1}, Lfb/a;->e(Ljava/lang/String;)V
 
     .line 102
     .line 103
@@ -2445,7 +2596,7 @@
 
     .line 116
     .line 117
-    invoke-static {p1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 118
     .line 119
@@ -2458,7 +2609,7 @@
 
     .line 123
     .line 124
-    new-instance v0, LVb/b;
+    new-instance v0, LXb/b;
 
     .line 125
     .line 126
@@ -2466,7 +2617,7 @@
 
     .line 127
     .line 128
-    invoke-direct {v0, v1, p0}, LVb/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LXb/b;-><init>(ILjava/lang/Object;)V
 
     .line 129
     .line 130
@@ -2518,7 +2669,7 @@
 
     .line 151
     .line 152
-    invoke-interface {v0, v1, v2, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v0, v1, v2, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 153
     .line 154
@@ -2527,7 +2678,7 @@
 
     .line 156
     :cond_2
-    invoke-static {v1}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v1}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 157
     .line 158
@@ -2536,7 +2687,7 @@
 
     .line 160
     :cond_3
-    invoke-static {v1}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v1}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 161
     .line 162
@@ -2574,7 +2725,7 @@
 
     .line 176
     .line 177
-    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 178
     .line 179
@@ -2582,7 +2733,7 @@
     return-void
 .end method
 
-.method public final k(Ljava/lang/String;)V
+.method public final j(Ljava/lang/String;)V
     .locals 8
 
     .line 1
@@ -2657,7 +2808,7 @@
 
     .line 34
     .line 35
-    invoke-static {v5, v6}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v6}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 36
     .line 37
@@ -2666,7 +2817,7 @@
 
     .line 39
     .line 40
-    invoke-static {v5, v6, v2}, LXe/v;->g0(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {v5, v6, v2}, LZe/u;->x0(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     .line 41
     .line 42
@@ -2698,12 +2849,12 @@
 
     .line 55
     .line 56
-    invoke-static {v6, v7}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, v7}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 57
     .line 58
     .line 59
-    invoke-static {v5, v6, v2}, LXe/o;->k0(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
+    invoke-static {v5, v6, v2}, LZe/n;->B0(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
 
     .line 60
     .line 61
@@ -2715,7 +2866,7 @@
 
     .line 64
     .line 65
-    invoke-static {p1}, LXe/o;->v0(Ljava/lang/CharSequence;)Z
+    invoke-static {p1}, LZe/n;->M0(Ljava/lang/CharSequence;)Z
 
     .line 66
     .line 67
@@ -2727,7 +2878,7 @@
 
     .line 70
     .line 71
-    invoke-static {v5, p1, v2}, LXe/o;->k0(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
+    invoke-static {v5, p1, v2}, LZe/n;->B0(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
 
     .line 72
     .line 73
@@ -2740,7 +2891,7 @@
     .line 76
     .line 77
     :cond_0
-    invoke-static {v4}, LU3/f;->I(Ljava/io/File;)Z
+    invoke-static {v4}, Landroid/support/v4/media/session/f;->x(Ljava/io/File;)Z
 
     .line 78
     .line 79
@@ -2762,7 +2913,7 @@
 
     .line 85
     .line 86
-    invoke-static {p1}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {p1}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 87
     .line 88
@@ -2789,7 +2940,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-virtual {p0}, Lio/sentry/android/replay/ReplayIntegration;->D()V
+    invoke-virtual {p0}, Lio/sentry/android/replay/ReplayIntegration;->L()V
 
     .line 8
     .line 9
@@ -2869,11 +3020,11 @@
 
     .line 32
     .line 33
-    iget-object v4, p0, Lio/sentry/android/replay/ReplayIntegration;->h:Lye/p;
+    iget-object v4, p0, Lio/sentry/android/replay/ReplayIntegration;->h:LAe/q;
 
     .line 34
     .line 35
-    invoke-virtual {v4}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v4}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 36
     .line 37
@@ -2897,7 +3048,7 @@
 
     .line 46
     .line 47
-    invoke-static {v5, v6}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v6}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 48
     .line 49
@@ -2912,11 +3063,11 @@
     .line 54
     .line 55
     :cond_1
-    iget-object v4, p0, Lio/sentry/android/replay/ReplayIntegration;->h:Lye/p;
+    iget-object v4, p0, Lio/sentry/android/replay/ReplayIntegration;->h:LAe/q;
 
     .line 56
     .line 57
-    invoke-virtual {v4}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v4}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 58
     .line 59
@@ -3018,7 +3169,7 @@
 
     .line 104
     .line 105
-    invoke-static {v1, v3}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v3}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 106
     .line 107
@@ -3028,7 +3179,7 @@
     .line 109
     :cond_6
     :goto_1
-    invoke-static {v1, v3}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v3}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 110
     .line 111
@@ -3047,7 +3198,7 @@
     move-exception v2
 
     .line 115
-    invoke-static {v1, v0}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v0}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 116
     .line 117
@@ -3055,7 +3206,7 @@
     throw v2
 .end method
 
-.method public final v()V
+.method public final x()V
     .locals 15
 
     .line 1
@@ -3097,7 +3248,7 @@
 
     .line 17
     .line 18
-    invoke-static {v1, v3}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v3}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 19
     .line 20
@@ -3161,14 +3312,14 @@
 
     .line 46
     .line 47
-    invoke-interface {v0, v2, v4, v5}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v2, v4, v5}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
     .line 48
     .line 49
     .line 50
-    invoke-static {v1, v3}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v3}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 51
     .line 52
@@ -3189,7 +3340,7 @@
     .line 58
     :cond_1
     :try_start_3
-    invoke-static {v6}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v6}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 59
     .line 60
@@ -3198,11 +3349,11 @@
 
     .line 62
     :cond_2
-    iget-object v4, p0, Lio/sentry/android/replay/ReplayIntegration;->g:Lye/p;
+    iget-object v4, p0, Lio/sentry/android/replay/ReplayIntegration;->g:LAe/q;
 
     .line 63
     .line 64
-    invoke-virtual {v4}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v4}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 65
     .line 66
@@ -3238,7 +3389,7 @@
 
     .line 81
     .line 82
-    invoke-static {v4, v8}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v8}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 83
     .line 84
@@ -3376,14 +3527,14 @@
 
     .line 145
     .line 146
-    invoke-interface {v0, v2, v4, v5}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v2, v4, v5}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
     .line 147
     .line 148
     .line 149
-    invoke-static {v1, v3}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v3}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 150
     .line 151
@@ -3393,7 +3544,7 @@
     .line 153
     :cond_5
     :try_start_4
-    invoke-static {v6}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v6}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 154
     .line 155
@@ -3402,7 +3553,7 @@
 
     .line 157
     :cond_6
-    invoke-static {v6}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v6}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 158
     .line 159
@@ -3446,11 +3597,11 @@
 
     .line 176
     .line 177
-    iget-object v9, p0, Lio/sentry/android/replay/ReplayIntegration;->i:Lye/p;
+    iget-object v9, p0, Lio/sentry/android/replay/ReplayIntegration;->i:LAe/q;
 
     .line 178
     .line 179
-    invoke-virtual {v9}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v9}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 180
     .line 181
@@ -3462,7 +3613,7 @@
 
     .line 184
     .line 185
-    invoke-static {v9, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v9, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 186
     .line 187
@@ -3476,7 +3627,7 @@
 
     .line 192
     :cond_8
-    invoke-static {v6}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v6}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 193
     .line 194
@@ -3505,11 +3656,11 @@
 
     .line 205
     .line 206
-    iget-object v2, p0, Lio/sentry/android/replay/ReplayIntegration;->g:Lye/p;
+    iget-object v2, p0, Lio/sentry/android/replay/ReplayIntegration;->g:LAe/q;
 
     .line 207
     .line 208
-    invoke-virtual {v2}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v2}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 209
     .line 210
@@ -3524,11 +3675,11 @@
 
     .line 214
     .line 215
-    iget-object v2, p0, Lio/sentry/android/replay/ReplayIntegration;->i:Lye/p;
+    iget-object v2, p0, Lio/sentry/android/replay/ReplayIntegration;->i:LAe/q;
 
     .line 216
     .line 217
-    invoke-virtual {v2}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v2}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 218
     .line 219
@@ -3543,7 +3694,7 @@
 
     .line 223
     .line 224
-    invoke-static {v14, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v14, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 225
     .line 226
@@ -3596,7 +3747,7 @@
     .line 249
     .line 250
     .line 251
-    invoke-interface {v0, v5, v2, v3}, Lio/sentry/android/replay/capture/o;->f(ILio/sentry/protocol/t;Lio/sentry/p2;)V
+    invoke-interface {v0, v5, v2, v3}, Lio/sentry/android/replay/capture/o;->d(ILio/sentry/protocol/t;Lio/sentry/p2;)V
 
     .line 252
     .line 253
@@ -3614,11 +3765,11 @@
 
     .line 259
     .line 260
-    iget-object v0, p0, Lio/sentry/android/replay/ReplayIntegration;->h:Lye/p;
+    iget-object v0, p0, Lio/sentry/android/replay/ReplayIntegration;->h:LAe/q;
 
     .line 261
     .line 262
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 263
     .line 264
@@ -3642,7 +3793,7 @@
 
     .line 273
     .line 274
-    invoke-static {v2, v4}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v4}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 275
     .line 276
@@ -3657,11 +3808,11 @@
     .line 281
     .line 282
     :cond_c
-    iget-object v0, p0, Lio/sentry/android/replay/ReplayIntegration;->h:Lye/p;
+    iget-object v0, p0, Lio/sentry/android/replay/ReplayIntegration;->h:LAe/q;
 
     .line 283
     .line 284
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 285
     .line 286
@@ -3688,7 +3839,7 @@
     .line 295
     .line 296
     .line 297
-    invoke-static {v1, v3}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v3}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 298
     .line 299
@@ -3698,7 +3849,7 @@
     .line 301
     :cond_d
     :try_start_6
-    invoke-static {v6}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v6}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 302
     .line 303
@@ -3707,7 +3858,7 @@
 
     .line 305
     :cond_e
-    invoke-static {v6}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v6}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 306
     .line 307
@@ -3728,7 +3879,7 @@
     move-exception v0
 
     .line 311
-    invoke-static {v1, v2}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v2}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 312
     .line 313
@@ -3736,7 +3887,7 @@
     throw v0
 .end method
 
-.method public final w()Lio/sentry/i1;
+.method public final y()Lio/sentry/i1;
     .locals 1
 
     .line 1
@@ -3745,154 +3896,4 @@
     .line 2
     .line 3
     return-object v0
-.end method
-
-.method public final x()Z
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lio/sentry/android/replay/ReplayIntegration;->p:Lio/sentry/android/replay/m;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lio/sentry/android/replay/m;->a:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    check-cast v0, Lio/sentry/android/replay/n;
-
-    .line 6
-    .line 7
-    sget-object v1, Lio/sentry/android/replay/n;->STARTED:Lio/sentry/android/replay/n;
-
-    .line 8
-    .line 9
-    invoke-virtual {v0, v1}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v0
-
-    .line 13
-    if-ltz v0, :cond_0
-
-    .line 14
-    .line 15
-    iget-object v0, p0, Lio/sentry/android/replay/ReplayIntegration;->p:Lio/sentry/android/replay/m;
-
-    .line 16
-    .line 17
-    iget-object v0, v0, Lio/sentry/android/replay/m;->a:Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    check-cast v0, Lio/sentry/android/replay/n;
-
-    .line 20
-    .line 21
-    sget-object v1, Lio/sentry/android/replay/n;->STOPPED:Lio/sentry/android/replay/n;
-
-    .line 22
-    .line 23
-    invoke-virtual {v0, v1}, Ljava/lang/Enum;->compareTo(Ljava/lang/Enum;)I
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v0
-
-    .line 27
-    if-gez v0, :cond_0
-
-    .line 28
-    .line 29
-    const/4 v0, 0x1
-
-    .line 30
-    return v0
-
-    .line 31
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 32
-    return v0
-.end method
-
-.method public final y(Landroid/graphics/Bitmap;)V
-    .locals 4
-
-    .line 1
-    const-string v0, "bitmap"
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance v0, LOe/v;
-
-    .line 7
-    .line 8
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 9
-    .line 10
-    .line 11
-    iget-object v1, p0, Lio/sentry/android/replay/ReplayIntegration;->d:Lio/sentry/v1;
-
-    .line 12
-    .line 13
-    if-eqz v1, :cond_0
-
-    .line 14
-    .line 15
-    new-instance v1, Lio/sentry/android/replay/j;
-
-    .line 16
-    .line 17
-    const/4 v2, 0x0
-
-    .line 18
-    invoke-direct {v1, v0, v2}, Lio/sentry/android/replay/j;-><init>(LOe/v;I)V
-
-    .line 19
-    .line 20
-    .line 21
-    invoke-static {v1}, Lio/sentry/A1;->c(Lio/sentry/r1;)V
-
-    .line 22
-    .line 23
-    .line 24
-    :cond_0
-    iget-object v1, p0, Lio/sentry/android/replay/ReplayIntegration;->l:Lio/sentry/android/replay/capture/o;
-
-    .line 25
-    .line 26
-    if-eqz v1, :cond_1
-
-    .line 27
-    .line 28
-    new-instance v2, LO9/s;
-
-    .line 29
-    .line 30
-    const/4 v3, 0x1
-
-    .line 31
-    invoke-direct {v2, p1, v0, p0, v3}, LO9/s;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
-
-    .line 32
-    .line 33
-    .line 34
-    invoke-interface {v1, v2}, Lio/sentry/android/replay/capture/o;->d(LO9/s;)V
-
-    .line 35
-    .line 36
-    .line 37
-    :cond_1
-    return-void
 .end method

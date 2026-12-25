@@ -15,17 +15,17 @@ import java.util.Comparator;
 import java.util.Date;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class CrashStore {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final CrashStore f27200b = new CrashStore();
+    public static final CrashStore f26429b = new CrashStore();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public String f27201a;
+    public String f26430a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements FilenameFilter {
         @Override // java.io.FilenameFilter
         public boolean accept(File file, String str) {
@@ -36,7 +36,7 @@ public class CrashStore {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class b implements Comparator<File> {
         @Override // java.util.Comparator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
@@ -45,7 +45,7 @@ public class CrashStore {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class c implements FilenameFilter {
         @Override // java.io.FilenameFilter
         public boolean accept(File file, String str) {
@@ -56,7 +56,7 @@ public class CrashStore {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class d implements Comparator<File> {
         @Override // java.util.Comparator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
@@ -66,7 +66,7 @@ public class CrashStore {
     }
 
     public static CrashStore getInstance() {
-        return f27200b;
+        return f26429b;
     }
 
     public void delete(String str) {
@@ -76,15 +76,15 @@ public class CrashStore {
     }
 
     public void initialize(String str) {
-        this.f27201a = str;
+        this.f26430a = str;
         com.netease.nis.basesdk.crash.a.b().b(str);
     }
 
     public File[] loadJava() {
-        if (TextUtils.isEmpty(this.f27201a)) {
+        if (TextUtils.isEmpty(this.f26430a)) {
             return new File[0];
         }
-        File file = new File(this.f27201a);
+        File file = new File(this.f26430a);
         if (!file.exists() || !file.isDirectory()) {
             return new File[0];
         }
@@ -97,10 +97,10 @@ public class CrashStore {
     }
 
     public File[] loadNative() {
-        if (TextUtils.isEmpty(this.f27201a)) {
+        if (TextUtils.isEmpty(this.f26430a)) {
             return new File[0];
         }
-        File file = new File(this.f27201a);
+        File file = new File(this.f26430a);
         if (!file.exists() || !file.isDirectory()) {
             return new File[0];
         }
@@ -195,7 +195,7 @@ public class CrashStore {
         RandomAccessFile randomAccessFile = null;
         r4 = 0;
         try {
-            fileA = com.netease.nis.basesdk.crash.a.b().a(String.format(Locale.US, "%s/%s_%020d_%s", this.f27201a, "tombstone", Long.valueOf(new Date().getTime() * 1000), ".java.crash"));
+            fileA = com.netease.nis.basesdk.crash.a.b().a(String.format(Locale.US, "%s/%s_%020d_%s", this.f26430a, "tombstone", Long.valueOf(new Date().getTime() * 1000), ".java.crash"));
         } catch (Exception unused) {
             Logger.e("CrashCrashStore", "createLogFile failed");
             fileA = null;

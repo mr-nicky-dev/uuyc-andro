@@ -1,6 +1,6 @@
 .class public abstract Lio/sentry/android/core/X;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -405,7 +405,7 @@
 
     .line 59
     .line 60
-    const/16 v4, 0x12
+    const/16 v4, 0x11
 
     .line 61
     .line 62
@@ -464,7 +464,7 @@
     move-result-object p0
 
     .line 88
-    invoke-interface {p0}, Lio/sentry/j1;->v()V
+    invoke-interface {p0}, Lio/sentry/j1;->x()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -550,7 +550,7 @@
 
     .line 113
     .line 114
-    invoke-virtual {p1, p2, v1, p0}, Lio/sentry/android/core/r;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {p1, p2, v1, p0}, Lio/sentry/android/core/r;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 115
     .line 116
@@ -572,7 +572,7 @@
 
     .line 124
     .line 125
-    invoke-virtual {p1, p2, v1, p0}, Lio/sentry/android/core/r;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {p1, p2, v1, p0}, Lio/sentry/android/core/r;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 126
     .line 127
@@ -594,7 +594,7 @@
 
     .line 135
     .line 136
-    invoke-virtual {p1, p2, v1, p0}, Lio/sentry/android/core/r;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {p1, p2, v1, p0}, Lio/sentry/android/core/r;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 137
     .line 138
@@ -616,7 +616,7 @@
 
     .line 146
     .line 147
-    invoke-virtual {p1, p2, v1, p0}, Lio/sentry/android/core/r;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {p1, p2, v1, p0}, Lio/sentry/android/core/r;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 148
     .line 149

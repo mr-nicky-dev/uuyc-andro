@@ -1,6 +1,6 @@
 .class public abstract Lcom/remote/virtual_key/ui/view/VKWidget;
 .super Lcom/remote/widget/view/DragLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -22,9 +22,9 @@
 
 .field public l:Ljava/lang/String;
 
-.field public m:LNe/f;
+.field public m:LPe/f;
 
-.field public n:Lsd/m;
+.field public n:Lud/m;
 
 .field public o:F
 
@@ -44,9 +44,9 @@
 
 .field public w:Z
 
-.field public x:LAd/b;
+.field public x:LCd/b;
 
-.field public final y:Lye/p;
+.field public final y:LAe/q;
 
 .field public z:I
 
@@ -60,7 +60,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -183,54 +183,55 @@
 
     .line 63
     .line 64
-    sget-object p1, LAd/b;->a:LAd/b;
+    sget-object p1, LCd/b;->a:LCd/b;
 
     .line 65
     .line 66
-    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->x:LAd/b;
+    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->x:LCd/b;
 
     .line 67
     .line 68
-    new-instance p1, Lu9/m;
+    new-instance p1, Lu9/l;
 
     .line 69
     .line 70
-    const/4 p2, 0x6
+    const/16 p2, 0x11
 
     .line 71
-    invoke-direct {p1, p2, p0}, Lu9/m;-><init>(ILjava/lang/Object;)V
-
     .line 72
+    invoke-direct {p1, p2, p0}, Lu9/l;-><init>(ILjava/lang/Object;)V
+
     .line 73
     .line 74
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
-
     .line 75
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
+
     .line 76
     .line 77
+    .line 78
     move-result-object p1
 
-    .line 78
-    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->y:Lye/p;
-
     .line 79
+    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->y:LAe/q;
+
     .line 80
+    .line 81
     new-instance p1, Lr1/i;
 
-    .line 81
     .line 82
+    .line 83
     const/4 p2, 0x1
 
-    .line 83
+    .line 84
     invoke-direct {p1, p0, p2}, Lr1/i;-><init>(Landroid/view/ViewGroup;I)V
 
-    .line 84
     .line 85
     .line 86
+    .line 87
     iput-object p1, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->C:Lr1/i;
 
-    .line 87
     .line 88
+    .line 89
     return-void
 .end method
 
@@ -448,7 +449,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/VKWidget;->getOpacityAdapter()Lvd/n;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/VKWidget;->getOpacityAdapter()Lxd/o;
 
     .line 5
     .line 6
@@ -456,12 +457,12 @@
     move-result-object v0
 
     .line 8
-    invoke-virtual {v0}, Lvd/n;->a()V
+    invoke-virtual {v0}, Lxd/o;->a()V
 
     .line 9
     .line 10
     .line 11
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->m:LNe/f;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->m:LPe/f;
 
     .line 12
     .line 13
@@ -485,7 +486,7 @@
     move-result-object p1
 
     .line 23
-    invoke-interface {v0, v1, p1}, LNe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v1, p1}, LPe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 24
     .line 25
@@ -609,7 +610,7 @@
 
     .line 52
     .line 53
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/VKWidget;->getOpacityAdapter()Lvd/n;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/VKWidget;->getOpacityAdapter()Lxd/o;
 
     .line 54
     .line 55
@@ -617,7 +618,7 @@
     move-result-object v0
 
     .line 57
-    invoke-virtual {v0}, Lvd/n;->a()V
+    invoke-virtual {v0}, Lxd/o;->a()V
 
     .line 58
     .line 59
@@ -658,7 +659,7 @@
 
     .line 75
     .line 76
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/VKWidget;->getOpacityAdapter()Lvd/n;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/VKWidget;->getOpacityAdapter()Lxd/o;
 
     .line 77
     .line 78
@@ -666,7 +667,7 @@
     move-result-object v0
 
     .line 80
-    invoke-virtual {v0}, Lvd/n;->a()V
+    invoke-virtual {v0}, Lxd/o;->a()V
 
     .line 81
     .line 82
@@ -859,7 +860,7 @@
     div-float/2addr p1, v0
 
     .line 32
-    invoke-static {p1}, LQe/b;->y(F)I
+    invoke-static {p1}, LSe/b;->r(F)I
 
     .line 33
     .line 34
@@ -1087,12 +1088,12 @@
     return v0
 .end method
 
-.method public final getInitRateXY()Lye/k;
+.method public final getInitRateXY()LAe/l;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lye/k;"
+            "LAe/l;"
         }
     .end annotation
 
@@ -1121,11 +1122,11 @@
     move-result-object v1
 
     .line 13
-    new-instance v2, Lye/k;
+    new-instance v2, LAe/l;
 
     .line 14
     .line 15
-    invoke-direct {v2, v0, v1}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v0, v1}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 16
     .line 17
@@ -1168,7 +1169,7 @@
     add-int/2addr v2, v1
 
     .line 16
-    invoke-static {v0, v2}, Lm5/e;->C(Landroid/content/res/Resources;I)I
+    invoke-static {v0, v2}, LD5/a;->B(Landroid/content/res/Resources;I)I
 
     .line 17
     .line 18
@@ -1232,7 +1233,7 @@
     add-int/2addr v2, v1
 
     .line 16
-    invoke-static {v0, v2}, Lm5/e;->C(Landroid/content/res/Resources;I)I
+    invoke-static {v0, v2}, LD5/a;->B(Landroid/content/res/Resources;I)I
 
     .line 17
     .line 18
@@ -1261,15 +1262,15 @@
     return v0
 .end method
 
-.method public getOpacityAdapter()Lvd/n;
+.method public getOpacityAdapter()Lxd/o;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->y:Lye/p;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->y:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -1277,7 +1278,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Lvd/n;
+    check-cast v0, Lxd/o;
 
     .line 8
     .line 9
@@ -1522,12 +1523,12 @@
     return v0
 .end method
 
-.method public final getRealRateXY()Lye/k;
+.method public final getRealRateXY()LAe/l;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lye/k;"
+            "LAe/l;"
         }
     .end annotation
 
@@ -1660,11 +1661,11 @@
     move-result-object v1
 
     .line 57
-    new-instance v2, Lye/k;
+    new-instance v2, LAe/l;
 
     .line 58
     .line 59
-    invoke-direct {v2, v0, v1}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v0, v1}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 60
     .line 61
@@ -2576,7 +2577,7 @@
     int-to-float v0, v0
 
     .line 39
-    invoke-static {p1, v0, p3, p2}, LZ/a;->b(FFFF)F
+    invoke-static {p1, v0, p3, p2}, LZ/a;->c(FFFF)F
 
     .line 40
     .line 41
@@ -2675,7 +2676,7 @@
     int-to-float v0, v0
 
     .line 37
-    invoke-static {p1, v0, p3, p2}, LZ/a;->b(FFFF)F
+    invoke-static {p1, v0, p3, p2}, LZ/a;->c(FFFF)F
 
     .line 38
     .line 39
@@ -2845,7 +2846,7 @@
 
     .line 8
     :cond_0
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->x:LAd/b;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->x:LCd/b;
 
     .line 9
     .line 10
@@ -2978,7 +2979,7 @@
 
     .line 68
     .line 69
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->x:LAd/b;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->x:LCd/b;
 
     .line 70
     .line 71
@@ -3069,11 +3070,11 @@
     .line 112
     .line 113
     :cond_7
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->x:LAd/b;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->x:LCd/b;
 
     .line 114
     .line 115
-    sget-object v1, LAd/b;->c:LAd/b;
+    sget-object v1, LCd/b;->c:LCd/b;
 
     .line 116
     .line 117
@@ -3180,7 +3181,7 @@
 
     .line 165
     :cond_a
-    iget-object v4, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->n:Lsd/m;
+    iget-object v4, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->n:Lud/m;
 
     .line 166
     .line 167
@@ -3204,7 +3205,7 @@
     move-result-object v3
 
     .line 177
-    invoke-virtual {v4, v2, v3}, Lsd/m;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v4, v2, v3}, Lud/m;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 178
     .line 179
@@ -3236,7 +3237,7 @@
 
     .line 191
     .line 192
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->x:LAd/b;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->x:LCd/b;
 
     .line 193
     .line 194
@@ -3417,11 +3418,11 @@
     .line 278
     .line 279
     :cond_12
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->x:LAd/b;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->x:LCd/b;
 
     .line 280
     .line 281
-    sget-object v1, LAd/b;->c:LAd/b;
+    sget-object v1, LCd/b;->c:LCd/b;
 
     .line 282
     .line 283
@@ -3577,7 +3578,7 @@
     int-to-float v0, v0
 
     .line 37
-    invoke-static {p3, v0, p2, p1}, LZ/a;->b(FFFF)F
+    invoke-static {p3, v0, p2, p1}, LZ/a;->c(FFFF)F
 
     .line 38
     .line 39
@@ -3704,7 +3705,7 @@
     return p1
 .end method
 
-.method public s(Ljava/lang/String;)LAd/b;
+.method public s(Ljava/lang/String;)LCd/b;
     .locals 1
 
     .line 1
@@ -3724,7 +3725,7 @@
 
     .line 8
     .line 9
-    sget-object p1, LAd/b;->b:LAd/b;
+    sget-object p1, LCd/b;->b:LCd/b;
 
     .line 10
     .line 11
@@ -3748,7 +3749,7 @@
 
     .line 19
     .line 20
-    sget-object p1, LAd/b;->c:LAd/b;
+    sget-object p1, LCd/b;->c:LCd/b;
 
     .line 21
     .line 22
@@ -3772,7 +3773,7 @@
 
     .line 30
     .line 31
-    sget-object p1, LAd/b;->d:LAd/b;
+    sget-object p1, LCd/b;->d:LCd/b;
 
     .line 32
     .line 33
@@ -3780,7 +3781,7 @@
 
     .line 34
     :cond_2
-    sget-object p1, LAd/b;->a:LAd/b;
+    sget-object p1, LCd/b;->a:LCd/b;
 
     .line 35
     .line 36
@@ -3806,7 +3807,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/VKWidget;->getOpacityAdapter()Lvd/n;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/VKWidget;->getOpacityAdapter()Lxd/o;
 
     .line 4
     .line 5
@@ -3814,7 +3815,7 @@
     move-result-object p1
 
     .line 7
-    invoke-virtual {p1}, Lvd/n;->a()V
+    invoke-virtual {p1}, Lxd/o;->a()V
 
     .line 8
     .line 9
@@ -3962,7 +3963,7 @@
 .method public abstract u()V
 .end method
 
-.method public v(Ljava/lang/String;LAd/b;)V
+.method public v(Ljava/lang/String;LCd/b;)V
     .locals 3
 
     .line 1
@@ -3970,7 +3971,7 @@
 
     .line 2
     .line 3
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -4000,7 +4001,7 @@
     move-result-object v1
 
     .line 19
-    invoke-static {v1}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 20
     .line 21
@@ -4008,7 +4009,7 @@
     move-result-object v1
 
     .line 23
-    invoke-virtual {v1}, LOe/e;->c()Ljava/lang/String;
+    invoke-virtual {v1}, LQe/e;->c()Ljava/lang/String;
 
     .line 24
     .line 25
@@ -4047,12 +4048,12 @@
 
     .line 43
     .line 44
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 45
     .line 46
     .line 47
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 48
     .line 49
@@ -4069,7 +4070,7 @@
     .line 54
     .line 55
     .line 56
-    iput-object p2, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->x:LAd/b;
+    iput-object p2, p0, Lcom/remote/virtual_key/ui/view/VKWidget;->x:LCd/b;
 
     .line 57
     .line 58

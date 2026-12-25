@@ -1,160 +1,170 @@
-.class public final enum Lg9/B;
-.super Ljava/lang/Enum;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public abstract synthetic Lg9/B;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final enum b:Lg9/B;
+.field public static final synthetic a:[I
 
-.field public static final enum c:Lg9/B;
-
-.field public static final synthetic d:[Lg9/B;
-
-.field public static final synthetic e:LFe/b;
-
-
-# instance fields
-.field public final a:Ljava/lang/String;
+.field public static final synthetic b:[I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 5
+    .locals 6
 
     .line 1
-    new-instance v0, Lg9/B;
+    invoke-static {}, Lr9/y;->values()[Lr9/y;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
     .line 4
-    const-string v2, "touch_mode"
+    move-result-object v0
 
     .line 5
+    array-length v0, v0
+
     .line 6
-    const-string v3, "TOUCH_MODE"
+    new-array v0, v0, [I
 
     .line 7
     .line 8
-    invoke-direct {v0, v3, v1, v2}, Lg9/B;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    const/4 v1, 0x2
 
     .line 9
-    .line 10
-    .line 11
-    sput-object v0, Lg9/B;->b:Lg9/B;
-
-    .line 12
-    .line 13
-    new-instance v1, Lg9/B;
-
-    .line 14
-    .line 15
     const/4 v2, 0x1
 
+    .line 10
+    :try_start_0
+    aput v2, v0, v1
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 11
+    .line 12
+    :catch_0
+    :try_start_1
+    sget-object v3, Lr9/y;->a:Lr9/y;
+
+    .line 13
+    .line 14
+    aput v1, v0, v2
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 15
     .line 16
-    const-string v3, "pointer_mode"
+    :catch_1
+    const/4 v3, 0x0
 
     .line 17
+    const/4 v4, 0x3
+
     .line 18
-    const-string v4, "POINTER_MODE"
+    :try_start_2
+    sget-object v5, Lr9/y;->a:Lr9/y;
 
     .line 19
     .line 20
-    invoke-direct {v1, v4, v2, v3}, Lg9/B;-><init>(Ljava/lang/String;ILjava/lang/String;)V
+    aput v4, v0, v3
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
 
     .line 21
     .line 22
-    .line 23
-    sput-object v1, Lg9/B;->c:Lg9/B;
+    :catch_2
+    invoke-static {}, LN8/d;->values()[LN8/d;
 
+    .line 23
     .line 24
     .line 25
-    filled-new-array {v0, v1}, [Lg9/B;
-
-    .line 26
-    .line 27
-    .line 28
     move-result-object v0
 
+    .line 26
+    array-length v0, v0
+
+    .line 27
+    new-array v0, v0, [I
+
+    .line 28
     .line 29
-    sput-object v0, Lg9/B;->d:[Lg9/B;
+    :try_start_3
+    aput v2, v0, v3
+    :try_end_3
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
 
     .line 30
     .line 31
-    invoke-static {v0}, LD5/a;->A([Ljava/lang/Enum;)LFe/b;
+    :catch_3
+    sput-object v0, Lg9/B;->a:[I
 
     .line 32
     .line 33
+    invoke-static {}, Ldc/E7;->values()[Ldc/E7;
+
     .line 34
-    move-result-object v0
-
     .line 35
-    sput-object v0, Lg9/B;->e:LFe/b;
-
     .line 36
-    .line 37
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p3, p0, Lg9/B;->a:Ljava/lang/String;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)Lg9/B;
-    .locals 1
-
-    .line 1
-    const-class v0, Lg9/B;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Lg9/B;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[Lg9/B;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lg9/B;->d:[Lg9/B;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
     move-result-object v0
 
-    .line 7
-    check-cast v0, [Lg9/B;
+    .line 37
+    array-length v0, v0
 
-    .line 8
-    .line 9
-    return-object v0
+    .line 38
+    new-array v0, v0, [I
+
+    .line 39
+    .line 40
+    :try_start_4
+    aput v2, v0, v1
+    :try_end_4
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+
+    .line 41
+    .line 42
+    :catch_4
+    :try_start_5
+    sget-object v3, Ldc/E7;->b:LN6/f;
+
+    .line 43
+    .line 44
+    aput v1, v0, v4
+    :try_end_5
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
+
+    .line 45
+    .line 46
+    :catch_5
+    :try_start_6
+    sget-object v1, Ldc/E7;->b:LN6/f;
+
+    .line 47
+    .line 48
+    aput v4, v0, v2
+    :try_end_6
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
+
+    .line 49
+    .line 50
+    :catch_6
+    :try_start_7
+    sget-object v1, Ldc/E7;->b:LN6/f;
+
+    .line 51
+    .line 52
+    const/4 v1, 0x4
+
+    .line 53
+    aput v1, v0, v1
+    :try_end_7
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_7 .. :try_end_7} :catch_7
+
+    .line 54
+    .line 55
+    :catch_7
+    sput-object v0, Lg9/B;->b:[I
+
+    .line 56
+    .line 57
+    return-void
 .end method

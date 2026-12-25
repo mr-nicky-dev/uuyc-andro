@@ -22,138 +22,138 @@ import org.json.JSONObject;
 public class b<T extends b> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f26594a = "b";
+    private static final String f25823a = "b";
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    private static final g f26595w = g.a("application/json; charset=utf-8");
+    private static final g f25824w = g.a("application/json; charset=utf-8");
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    private static final g f26596x = g.a("text/x-markdown; charset=utf-8");
+    private static final g f25825x = g.a("text/x-markdown; charset=utf-8");
     private static final Object z = new Object();
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    private com.meizu.cloud.pushsdk.c.c.a f26597A;
+    private com.meizu.cloud.pushsdk.c.c.a f25826A;
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    private int f26598B;
+    private int f25827B;
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    private boolean f26599C;
+    private boolean f25828C;
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    private int f26600D;
+    private int f25829D;
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    private com.meizu.cloud.pushsdk.c.d.a f26601E;
+    private com.meizu.cloud.pushsdk.c.d.a f25830E;
 
     /* JADX INFO: renamed from: F, reason: collision with root package name */
-    private Bitmap.Config f26602F;
+    private Bitmap.Config f25831F;
 
     /* JADX INFO: renamed from: G, reason: collision with root package name */
-    private int f26603G;
+    private int f25832G;
 
     /* JADX INFO: renamed from: H, reason: collision with root package name */
-    private int f26604H;
+    private int f25833H;
 
     /* JADX INFO: renamed from: I, reason: collision with root package name */
-    private ImageView.ScaleType f26605I;
+    private ImageView.ScaleType f25834I;
     private final Executor J;
 
     /* JADX INFO: renamed from: K, reason: collision with root package name */
-    private String f26606K;
+    private String f25835K;
 
     /* JADX INFO: renamed from: L, reason: collision with root package name */
-    private Type f26607L;
+    private Type f25836L;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final int f26608b;
+    private final int f25837b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final com.meizu.cloud.pushsdk.c.a.d f26609c;
+    private final com.meizu.cloud.pushsdk.c.a.d f25838c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final int f26610d;
+    private final int f25839d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private final String f26611e;
+    private final String f25840e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private int f26612f;
+    private int f25841f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private final Object f26613g;
+    private final Object f25842g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private e f26614h;
+    private e f25843h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private final HashMap<String, String> f26615i;
+    private final HashMap<String, String> f25844i;
     private HashMap<String, String> j;
     private HashMap<String, String> k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private HashMap<String, String> f26616l;
+    private HashMap<String, String> f25845l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private final HashMap<String, String> f26617m;
+    private final HashMap<String, String> f25846m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private final HashMap<String, String> f26618n;
+    private final HashMap<String, String> f25847n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    private HashMap<String, File> f26619o;
+    private HashMap<String, File> f25848o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private String f26620p;
+    private String f25849p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    private String f26621q;
+    private String f25850q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    private JSONObject f26622r;
+    private JSONObject f25851r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    private JSONArray f26623s;
+    private JSONArray f25852s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    private String f26624t;
+    private String f25853t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    private byte[] f26625u;
+    private byte[] f25854u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    private File f26626v;
+    private File f25855v;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    private g f26627y;
+    private g f25856y;
 
     /* JADX INFO: renamed from: com.meizu.cloud.pushsdk.c.a.b$2, reason: invalid class name */
     public static /* synthetic */ class AnonymousClass2 {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        static final /* synthetic */ int[] f26629a;
+        static final /* synthetic */ int[] f25858a;
 
         static {
             int[] iArr = new int[e.values().length];
-            f26629a = iArr;
+            f25858a = iArr;
             try {
                 iArr[e.JSON_ARRAY.ordinal()] = 1;
             } catch (NoSuchFieldError unused) {
             }
             try {
-                f26629a[e.JSON_OBJECT.ordinal()] = 2;
+                f25858a[e.JSON_OBJECT.ordinal()] = 2;
             } catch (NoSuchFieldError unused2) {
             }
             try {
-                f26629a[e.STRING.ordinal()] = 3;
+                f25858a[e.STRING.ordinal()] = 3;
             } catch (NoSuchFieldError unused3) {
             }
             try {
-                f26629a[e.BITMAP.ordinal()] = 4;
+                f25858a[e.BITMAP.ordinal()] = 4;
             } catch (NoSuchFieldError unused4) {
             }
             try {
-                f26629a[e.PREFETCH.ordinal()] = 5;
+                f25858a[e.PREFETCH.ordinal()] = 5;
             } catch (NoSuchFieldError unused5) {
             }
         }
@@ -162,38 +162,38 @@ public class b<T extends b> {
     public static class a<T extends a> {
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final String f26631b;
+        private final String f25860b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private Object f26632c;
+        private Object f25861c;
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        private final String f26636g;
+        private final String f25865g;
 
         /* JADX INFO: renamed from: h, reason: collision with root package name */
-        private final String f26637h;
+        private final String f25866h;
         private Executor j;
         private String k;
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private com.meizu.cloud.pushsdk.c.a.d f26630a = com.meizu.cloud.pushsdk.c.a.d.MEDIUM;
+        private com.meizu.cloud.pushsdk.c.a.d f25859a = com.meizu.cloud.pushsdk.c.a.d.MEDIUM;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private final HashMap<String, String> f26633d = new HashMap<>();
+        private final HashMap<String, String> f25862d = new HashMap<>();
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private final HashMap<String, String> f26634e = new HashMap<>();
+        private final HashMap<String, String> f25863e = new HashMap<>();
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private final HashMap<String, String> f26635f = new HashMap<>();
+        private final HashMap<String, String> f25864f = new HashMap<>();
 
         /* JADX INFO: renamed from: i, reason: collision with root package name */
-        private int f26638i = 0;
+        private int f25867i = 0;
 
         public a(String str, String str2, String str3) {
-            this.f26631b = str;
-            this.f26636g = str2;
-            this.f26637h = str3;
+            this.f25860b = str;
+            this.f25865g = str2;
+            this.f25866h = str3;
         }
 
         public b a() {
@@ -205,42 +205,42 @@ public class b<T extends b> {
     public static class C0019b<T extends C0019b> {
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private final String f26641c;
+        private final String f25870c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private Object f26642d;
+        private Object f25871d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private Bitmap.Config f26643e;
+        private Bitmap.Config f25872e;
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private int f26644f;
+        private int f25873f;
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        private int f26645g;
+        private int f25874g;
 
         /* JADX INFO: renamed from: h, reason: collision with root package name */
-        private ImageView.ScaleType f26646h;
+        private ImageView.ScaleType f25875h;
 
         /* JADX INFO: renamed from: l, reason: collision with root package name */
-        private Executor f26648l;
+        private Executor f25877l;
 
         /* JADX INFO: renamed from: m, reason: collision with root package name */
-        private String f26649m;
+        private String f25878m;
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private com.meizu.cloud.pushsdk.c.a.d f26639a = com.meizu.cloud.pushsdk.c.a.d.MEDIUM;
+        private com.meizu.cloud.pushsdk.c.a.d f25868a = com.meizu.cloud.pushsdk.c.a.d.MEDIUM;
 
         /* JADX INFO: renamed from: i, reason: collision with root package name */
-        private final HashMap<String, String> f26647i = new HashMap<>();
+        private final HashMap<String, String> f25876i = new HashMap<>();
         private final HashMap<String, String> j = new HashMap<>();
         private final HashMap<String, String> k = new HashMap<>();
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final int f26640b = 0;
+        private final int f25869b = 0;
 
         public C0019b(String str) {
-            this.f26641c = str;
+            this.f25870c = str;
         }
 
         public T a(HashMap<String, String> map) {
@@ -260,50 +260,50 @@ public class b<T extends b> {
     public static class c<T extends c> {
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final String f26651b;
+        private final String f25880b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private Object f26652c;
+        private Object f25881c;
         private Executor j;
         private String k;
 
         /* JADX INFO: renamed from: l, reason: collision with root package name */
-        private String f26659l;
+        private String f25888l;
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private com.meizu.cloud.pushsdk.c.a.d f26650a = com.meizu.cloud.pushsdk.c.a.d.MEDIUM;
+        private com.meizu.cloud.pushsdk.c.a.d f25879a = com.meizu.cloud.pushsdk.c.a.d.MEDIUM;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private final HashMap<String, String> f26653d = new HashMap<>();
+        private final HashMap<String, String> f25882d = new HashMap<>();
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private final HashMap<String, String> f26654e = new HashMap<>();
+        private final HashMap<String, String> f25883e = new HashMap<>();
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private final HashMap<String, String> f26655f = new HashMap<>();
+        private final HashMap<String, String> f25884f = new HashMap<>();
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        private final HashMap<String, String> f26656g = new HashMap<>();
+        private final HashMap<String, String> f25885g = new HashMap<>();
 
         /* JADX INFO: renamed from: h, reason: collision with root package name */
-        private final HashMap<String, File> f26657h = new HashMap<>();
+        private final HashMap<String, File> f25886h = new HashMap<>();
 
         /* JADX INFO: renamed from: i, reason: collision with root package name */
-        private int f26658i = 0;
+        private int f25887i = 0;
 
         public c(String str) {
-            this.f26651b = str;
+            this.f25880b = str;
         }
 
         public T a(String str, File file) {
-            this.f26657h.put(str, file);
+            this.f25886h.put(str, file);
             return this;
         }
 
         public T a(HashMap<String, String> map) {
             if (map != null) {
                 for (Map.Entry<String, String> entry : map.entrySet()) {
-                    this.f26654e.put(entry.getKey(), entry.getValue());
+                    this.f25883e.put(entry.getKey(), entry.getValue());
                 }
             }
             return this;
@@ -317,54 +317,54 @@ public class b<T extends b> {
     public static class d<T extends d> {
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private final String f26662c;
+        private final String f25891c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private Object f26663d;
+        private Object f25892d;
 
         /* JADX INFO: renamed from: o, reason: collision with root package name */
-        private Executor f26672o;
+        private Executor f25901o;
 
         /* JADX INFO: renamed from: p, reason: collision with root package name */
-        private String f26673p;
+        private String f25902p;
 
         /* JADX INFO: renamed from: q, reason: collision with root package name */
-        private String f26674q;
+        private String f25903q;
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private com.meizu.cloud.pushsdk.c.a.d f26660a = com.meizu.cloud.pushsdk.c.a.d.MEDIUM;
+        private com.meizu.cloud.pushsdk.c.a.d f25889a = com.meizu.cloud.pushsdk.c.a.d.MEDIUM;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private JSONObject f26664e = null;
+        private JSONObject f25893e = null;
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private JSONArray f26665f = null;
+        private JSONArray f25894f = null;
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        private String f26666g = null;
+        private String f25895g = null;
 
         /* JADX INFO: renamed from: h, reason: collision with root package name */
-        private byte[] f26667h = null;
+        private byte[] f25896h = null;
 
         /* JADX INFO: renamed from: i, reason: collision with root package name */
-        private File f26668i = null;
+        private File f25897i = null;
         private final HashMap<String, String> j = new HashMap<>();
         private final HashMap<String, String> k = new HashMap<>();
 
         /* JADX INFO: renamed from: l, reason: collision with root package name */
-        private final HashMap<String, String> f26669l = new HashMap<>();
+        private final HashMap<String, String> f25898l = new HashMap<>();
 
         /* JADX INFO: renamed from: m, reason: collision with root package name */
-        private final HashMap<String, String> f26670m = new HashMap<>();
+        private final HashMap<String, String> f25899m = new HashMap<>();
 
         /* JADX INFO: renamed from: n, reason: collision with root package name */
-        private final HashMap<String, String> f26671n = new HashMap<>();
+        private final HashMap<String, String> f25900n = new HashMap<>();
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final int f26661b = 1;
+        private final int f25890b = 1;
 
         public d(String str) {
-            this.f26662c = str;
+            this.f25891c = str;
         }
 
         public T a(HashMap<String, String> map) {
@@ -384,33 +384,33 @@ public class b<T extends b> {
     public b(a aVar) {
         this.j = new HashMap<>();
         this.k = new HashMap<>();
-        this.f26616l = new HashMap<>();
-        this.f26619o = new HashMap<>();
-        this.f26622r = null;
-        this.f26623s = null;
-        this.f26624t = null;
-        this.f26625u = null;
-        this.f26626v = null;
-        this.f26627y = null;
-        this.f26600D = 0;
-        this.f26607L = null;
-        this.f26610d = 1;
-        this.f26608b = 0;
-        this.f26609c = aVar.f26630a;
-        this.f26611e = aVar.f26631b;
-        this.f26613g = aVar.f26632c;
-        this.f26620p = aVar.f26636g;
-        this.f26621q = aVar.f26637h;
-        this.f26615i = aVar.f26633d;
-        this.f26617m = aVar.f26634e;
-        this.f26618n = aVar.f26635f;
-        this.f26600D = aVar.f26638i;
+        this.f25845l = new HashMap<>();
+        this.f25848o = new HashMap<>();
+        this.f25851r = null;
+        this.f25852s = null;
+        this.f25853t = null;
+        this.f25854u = null;
+        this.f25855v = null;
+        this.f25856y = null;
+        this.f25829D = 0;
+        this.f25836L = null;
+        this.f25839d = 1;
+        this.f25837b = 0;
+        this.f25838c = aVar.f25859a;
+        this.f25840e = aVar.f25860b;
+        this.f25842g = aVar.f25861c;
+        this.f25849p = aVar.f25865g;
+        this.f25850q = aVar.f25866h;
+        this.f25844i = aVar.f25862d;
+        this.f25846m = aVar.f25863e;
+        this.f25847n = aVar.f25864f;
+        this.f25829D = aVar.f25867i;
         this.J = aVar.j;
-        this.f26606K = aVar.k;
+        this.f25835K = aVar.k;
     }
 
     public com.meizu.cloud.pushsdk.c.a.c b() {
-        this.f26614h = e.BITMAP;
+        this.f25843h = e.BITMAP;
         return com.meizu.cloud.pushsdk.c.e.c.a(this);
     }
 
@@ -419,16 +419,16 @@ public class b<T extends b> {
     }
 
     public int d() {
-        return this.f26608b;
+        return this.f25837b;
     }
 
     public String e() {
-        String strReplace = this.f26611e;
-        for (Map.Entry<String, String> entry : this.f26618n.entrySet()) {
+        String strReplace = this.f25840e;
+        for (Map.Entry<String, String> entry : this.f25847n.entrySet()) {
             strReplace = strReplace.replace(AbstractC0055b.o(new StringBuilder("{"), entry.getKey(), "}"), String.valueOf(entry.getValue()));
         }
         f.a aVarF = f.c(strReplace).f();
-        for (Map.Entry<String, String> entry2 : this.f26617m.entrySet()) {
+        for (Map.Entry<String, String> entry2 : this.f25846m.entrySet()) {
             aVarF.a(entry2.getKey(), entry2.getValue());
         }
         return aVarF.b().toString();
@@ -439,15 +439,15 @@ public class b<T extends b> {
     }
 
     public e f() {
-        return this.f26614h;
+        return this.f25843h;
     }
 
     public int g() {
-        return this.f26610d;
+        return this.f25839d;
     }
 
     public String h() {
-        return this.f26606K;
+        return this.f25835K;
     }
 
     public int hashCode() {
@@ -458,52 +458,52 @@ public class b<T extends b> {
         return new com.meizu.cloud.pushsdk.c.d.a() { // from class: com.meizu.cloud.pushsdk.c.a.b.1
             @Override // com.meizu.cloud.pushsdk.c.d.a
             public void a(long j, long j10) {
-                b.this.f26598B = (int) ((100 * j) / j10);
-                if (b.this.f26601E == null || b.this.f26599C) {
+                b.this.f25827B = (int) ((100 * j) / j10);
+                if (b.this.f25830E == null || b.this.f25828C) {
                     return;
                 }
-                b.this.f26601E.a(j, j10);
+                b.this.f25830E.a(j, j10);
             }
         };
     }
 
     public String j() {
-        return this.f26620p;
+        return this.f25849p;
     }
 
     public String k() {
-        return this.f26621q;
+        return this.f25850q;
     }
 
     public com.meizu.cloud.pushsdk.c.c.a l() {
-        return this.f26597A;
+        return this.f25826A;
     }
 
     public j m() {
-        JSONObject jSONObject = this.f26622r;
+        JSONObject jSONObject = this.f25851r;
         if (jSONObject != null) {
-            g gVar = this.f26627y;
-            return gVar != null ? j.a(gVar, jSONObject.toString()) : j.a(f26595w, jSONObject.toString());
+            g gVar = this.f25856y;
+            return gVar != null ? j.a(gVar, jSONObject.toString()) : j.a(f25824w, jSONObject.toString());
         }
-        JSONArray jSONArray = this.f26623s;
+        JSONArray jSONArray = this.f25852s;
         if (jSONArray != null) {
-            g gVar2 = this.f26627y;
-            return gVar2 != null ? j.a(gVar2, jSONArray.toString()) : j.a(f26595w, jSONArray.toString());
+            g gVar2 = this.f25856y;
+            return gVar2 != null ? j.a(gVar2, jSONArray.toString()) : j.a(f25824w, jSONArray.toString());
         }
-        String str = this.f26624t;
+        String str = this.f25853t;
         if (str != null) {
-            g gVar3 = this.f26627y;
-            return gVar3 != null ? j.a(gVar3, str) : j.a(f26596x, str);
+            g gVar3 = this.f25856y;
+            return gVar3 != null ? j.a(gVar3, str) : j.a(f25825x, str);
         }
-        File file = this.f26626v;
+        File file = this.f25855v;
         if (file != null) {
-            g gVar4 = this.f26627y;
-            return gVar4 != null ? j.a(gVar4, file) : j.a(f26596x, file);
+            g gVar4 = this.f25856y;
+            return gVar4 != null ? j.a(gVar4, file) : j.a(f25825x, file);
         }
-        byte[] bArr = this.f26625u;
+        byte[] bArr = this.f25854u;
         if (bArr != null) {
-            g gVar5 = this.f26627y;
-            return gVar5 != null ? j.a(gVar5, bArr) : j.a(f26596x, bArr);
+            g gVar5 = this.f25856y;
+            return gVar5 != null ? j.a(gVar5, bArr) : j.a(f25825x, bArr);
         }
         com.meizu.cloud.pushsdk.c.c.b.a aVar = new com.meizu.cloud.pushsdk.c.c.b.a();
         try {
@@ -524,16 +524,16 @@ public class b<T extends b> {
     }
 
     public j n() {
-        h.a aVarA = new h.a().a(h.f26738e);
+        h.a aVarA = new h.a().a(h.f25967e);
         try {
-            for (Map.Entry<String, String> entry : this.f26616l.entrySet()) {
+            for (Map.Entry<String, String> entry : this.f25845l.entrySet()) {
                 aVarA.a(com.meizu.cloud.pushsdk.c.c.c.a("Content-Disposition", "form-data; name=\"" + entry.getKey() + "\""), j.a((g) null, entry.getValue()));
             }
-            for (Map.Entry<String, File> entry2 : this.f26619o.entrySet()) {
+            for (Map.Entry<String, File> entry2 : this.f25848o.entrySet()) {
                 if (entry2.getValue() != null) {
                     String name = entry2.getValue().getName();
                     aVarA.a(com.meizu.cloud.pushsdk.c.c.c.a("Content-Disposition", "form-data; name=\"" + entry2.getKey() + "\"; filename=\"" + name + "\""), j.a(g.a(com.meizu.cloud.pushsdk.c.h.b.a(name)), entry2.getValue()));
-                    g gVar = this.f26627y;
+                    g gVar = this.f25856y;
                     if (gVar != null) {
                         aVarA.a(gVar);
                     }
@@ -548,7 +548,7 @@ public class b<T extends b> {
     public com.meizu.cloud.pushsdk.c.c.c o() {
         com.meizu.cloud.pushsdk.c.c.c.a aVar = new com.meizu.cloud.pushsdk.c.c.c.a();
         try {
-            for (Map.Entry<String, String> entry : this.f26615i.entrySet()) {
+            for (Map.Entry<String, String> entry : this.f25844i.entrySet()) {
                 aVar.a(entry.getKey(), entry.getValue());
             }
         } catch (Exception e5) {
@@ -559,108 +559,108 @@ public class b<T extends b> {
 
     public String toString() {
         StringBuilder sb2 = new StringBuilder("ANRequest{sequenceNumber='");
-        sb2.append(this.f26612f);
+        sb2.append(this.f25841f);
         sb2.append(", mMethod=");
-        sb2.append(this.f26608b);
+        sb2.append(this.f25837b);
         sb2.append(", mPriority=");
-        sb2.append(this.f26609c);
+        sb2.append(this.f25838c);
         sb2.append(", mRequestType=");
-        sb2.append(this.f26610d);
+        sb2.append(this.f25839d);
         sb2.append(", mUrl=");
-        return AbstractC0055b.m(sb2, this.f26611e, '}');
+        return AbstractC0055b.m(sb2, this.f25840e, '}');
     }
 
     public b(C0019b c0019b) {
         this.j = new HashMap<>();
         this.k = new HashMap<>();
-        this.f26616l = new HashMap<>();
-        this.f26619o = new HashMap<>();
-        this.f26622r = null;
-        this.f26623s = null;
-        this.f26624t = null;
-        this.f26625u = null;
-        this.f26626v = null;
-        this.f26627y = null;
-        this.f26600D = 0;
-        this.f26607L = null;
-        this.f26610d = 0;
-        this.f26608b = c0019b.f26640b;
-        this.f26609c = c0019b.f26639a;
-        this.f26611e = c0019b.f26641c;
-        this.f26613g = c0019b.f26642d;
-        this.f26615i = c0019b.f26647i;
-        this.f26602F = c0019b.f26643e;
-        this.f26604H = c0019b.f26645g;
-        this.f26603G = c0019b.f26644f;
-        this.f26605I = c0019b.f26646h;
-        this.f26617m = c0019b.j;
-        this.f26618n = c0019b.k;
-        this.J = c0019b.f26648l;
-        this.f26606K = c0019b.f26649m;
+        this.f25845l = new HashMap<>();
+        this.f25848o = new HashMap<>();
+        this.f25851r = null;
+        this.f25852s = null;
+        this.f25853t = null;
+        this.f25854u = null;
+        this.f25855v = null;
+        this.f25856y = null;
+        this.f25829D = 0;
+        this.f25836L = null;
+        this.f25839d = 0;
+        this.f25837b = c0019b.f25869b;
+        this.f25838c = c0019b.f25868a;
+        this.f25840e = c0019b.f25870c;
+        this.f25842g = c0019b.f25871d;
+        this.f25844i = c0019b.f25876i;
+        this.f25831F = c0019b.f25872e;
+        this.f25833H = c0019b.f25874g;
+        this.f25832G = c0019b.f25873f;
+        this.f25834I = c0019b.f25875h;
+        this.f25846m = c0019b.j;
+        this.f25847n = c0019b.k;
+        this.J = c0019b.f25877l;
+        this.f25835K = c0019b.f25878m;
     }
 
     public com.meizu.cloud.pushsdk.c.a.c a() {
-        this.f26614h = e.STRING;
+        this.f25843h = e.STRING;
         return com.meizu.cloud.pushsdk.c.e.c.a(this);
     }
 
     public b(c cVar) {
         this.j = new HashMap<>();
         this.k = new HashMap<>();
-        this.f26616l = new HashMap<>();
-        this.f26619o = new HashMap<>();
-        this.f26622r = null;
-        this.f26623s = null;
-        this.f26624t = null;
-        this.f26625u = null;
-        this.f26626v = null;
-        this.f26627y = null;
-        this.f26600D = 0;
-        this.f26607L = null;
-        this.f26610d = 2;
-        this.f26608b = 1;
-        this.f26609c = cVar.f26650a;
-        this.f26611e = cVar.f26651b;
-        this.f26613g = cVar.f26652c;
-        this.f26615i = cVar.f26653d;
-        this.f26617m = cVar.f26655f;
-        this.f26618n = cVar.f26656g;
-        this.f26616l = cVar.f26654e;
-        this.f26619o = cVar.f26657h;
-        this.f26600D = cVar.f26658i;
+        this.f25845l = new HashMap<>();
+        this.f25848o = new HashMap<>();
+        this.f25851r = null;
+        this.f25852s = null;
+        this.f25853t = null;
+        this.f25854u = null;
+        this.f25855v = null;
+        this.f25856y = null;
+        this.f25829D = 0;
+        this.f25836L = null;
+        this.f25839d = 2;
+        this.f25837b = 1;
+        this.f25838c = cVar.f25879a;
+        this.f25840e = cVar.f25880b;
+        this.f25842g = cVar.f25881c;
+        this.f25844i = cVar.f25882d;
+        this.f25846m = cVar.f25884f;
+        this.f25847n = cVar.f25885g;
+        this.f25845l = cVar.f25883e;
+        this.f25848o = cVar.f25886h;
+        this.f25829D = cVar.f25887i;
         this.J = cVar.j;
-        this.f26606K = cVar.k;
-        if (cVar.f26659l != null) {
-            this.f26627y = g.a(cVar.f26659l);
+        this.f25835K = cVar.k;
+        if (cVar.f25888l != null) {
+            this.f25856y = g.a(cVar.f25888l);
         }
     }
 
     public com.meizu.cloud.pushsdk.c.a.c a(k kVar) {
         com.meizu.cloud.pushsdk.c.a.c<Bitmap> cVarA;
-        int i10 = AnonymousClass2.f26629a[this.f26614h.ordinal()];
-        if (i10 == 1) {
+        int i7 = AnonymousClass2.f25858a[this.f25843h.ordinal()];
+        if (i7 == 1) {
             try {
                 return com.meizu.cloud.pushsdk.c.a.c.a(new JSONArray(com.meizu.cloud.pushsdk.c.g.g.a(kVar.b().a()).h()));
             } catch (Exception e5) {
                 return com.meizu.cloud.pushsdk.c.a.c.a(com.meizu.cloud.pushsdk.c.h.b.b(new com.meizu.cloud.pushsdk.c.b.a(e5)));
             }
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             try {
                 return com.meizu.cloud.pushsdk.c.a.c.a(new JSONObject(com.meizu.cloud.pushsdk.c.g.g.a(kVar.b().a()).h()));
             } catch (Exception e8) {
                 return com.meizu.cloud.pushsdk.c.a.c.a(com.meizu.cloud.pushsdk.c.h.b.b(new com.meizu.cloud.pushsdk.c.b.a(e8)));
             }
         }
-        if (i10 == 3) {
+        if (i7 == 3) {
             try {
                 return com.meizu.cloud.pushsdk.c.a.c.a(com.meizu.cloud.pushsdk.c.g.g.a(kVar.b().a()).h());
             } catch (Exception e10) {
                 return com.meizu.cloud.pushsdk.c.a.c.a(com.meizu.cloud.pushsdk.c.h.b.b(new com.meizu.cloud.pushsdk.c.b.a(e10)));
             }
         }
-        if (i10 != 4) {
-            if (i10 != 5) {
+        if (i7 != 4) {
+            if (i7 != 5) {
                 return null;
             }
             return com.meizu.cloud.pushsdk.c.a.c.a("prefetch");
@@ -668,7 +668,7 @@ public class b<T extends b> {
         synchronized (z) {
             try {
                 try {
-                    cVarA = com.meizu.cloud.pushsdk.c.h.b.a(kVar, this.f26603G, this.f26604H, this.f26602F, this.f26605I);
+                    cVarA = com.meizu.cloud.pushsdk.c.h.b.a(kVar, this.f25832G, this.f25833H, this.f25831F, this.f25834I);
                 } catch (Throwable th) {
                     throw th;
                 }
@@ -682,35 +682,35 @@ public class b<T extends b> {
     public b(d dVar) {
         this.j = new HashMap<>();
         this.k = new HashMap<>();
-        this.f26616l = new HashMap<>();
-        this.f26619o = new HashMap<>();
-        this.f26622r = null;
-        this.f26623s = null;
-        this.f26624t = null;
-        this.f26625u = null;
-        this.f26626v = null;
-        this.f26627y = null;
-        this.f26600D = 0;
-        this.f26607L = null;
-        this.f26610d = 0;
-        this.f26608b = dVar.f26661b;
-        this.f26609c = dVar.f26660a;
-        this.f26611e = dVar.f26662c;
-        this.f26613g = dVar.f26663d;
-        this.f26615i = dVar.j;
+        this.f25845l = new HashMap<>();
+        this.f25848o = new HashMap<>();
+        this.f25851r = null;
+        this.f25852s = null;
+        this.f25853t = null;
+        this.f25854u = null;
+        this.f25855v = null;
+        this.f25856y = null;
+        this.f25829D = 0;
+        this.f25836L = null;
+        this.f25839d = 0;
+        this.f25837b = dVar.f25890b;
+        this.f25838c = dVar.f25889a;
+        this.f25840e = dVar.f25891c;
+        this.f25842g = dVar.f25892d;
+        this.f25844i = dVar.j;
         this.j = dVar.k;
-        this.k = dVar.f26669l;
-        this.f26617m = dVar.f26670m;
-        this.f26618n = dVar.f26671n;
-        this.f26622r = dVar.f26664e;
-        this.f26623s = dVar.f26665f;
-        this.f26624t = dVar.f26666g;
-        this.f26626v = dVar.f26668i;
-        this.f26625u = dVar.f26667h;
-        this.J = dVar.f26672o;
-        this.f26606K = dVar.f26673p;
-        if (dVar.f26674q != null) {
-            this.f26627y = g.a(dVar.f26674q);
+        this.k = dVar.f25898l;
+        this.f25846m = dVar.f25899m;
+        this.f25847n = dVar.f25900n;
+        this.f25851r = dVar.f25893e;
+        this.f25852s = dVar.f25894f;
+        this.f25853t = dVar.f25895g;
+        this.f25855v = dVar.f25897i;
+        this.f25854u = dVar.f25896h;
+        this.J = dVar.f25901o;
+        this.f25835K = dVar.f25902p;
+        if (dVar.f25903q != null) {
+            this.f25856y = g.a(dVar.f25903q);
         }
     }
 
@@ -728,10 +728,10 @@ public class b<T extends b> {
     }
 
     public void a(com.meizu.cloud.pushsdk.c.c.a aVar) {
-        this.f26597A = aVar;
+        this.f25826A = aVar;
     }
 
     public void a(String str) {
-        this.f26606K = str;
+        this.f25835K = str;
     }
 }

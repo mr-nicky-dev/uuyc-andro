@@ -1,6 +1,6 @@
 .class public Lcom/remote/widget/floatwindow/FloatingGestureView;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field public a:LYd/k;
+.field public a:Lae/j;
 
 .field public b:Z
 
@@ -28,7 +28,7 @@
 
 .field public final j:I
 
-.field public k:LYd/j;
+.field public k:Lae/i;
 
 .field public final l:Landroid/view/GestureDetector;
 
@@ -51,11 +51,11 @@
     .line 4
     .line 5
     .line 6
-    sget-object v0, LYd/k;->a:LYd/k;
+    sget-object v0, Lae/j;->a:Lae/j;
 
     .line 7
     .line 8
-    iput-object v0, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->a:LYd/k;
+    iput-object v0, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->a:Lae/j;
 
     .line 9
     .line 10
@@ -102,14 +102,14 @@
 
     .line 30
     .line 31
-    new-instance v1, LQ9/E;
+    new-instance v1, LS/a;
 
     .line 32
     .line 33
     const/4 v2, 0x2
 
     .line 34
-    invoke-direct {v1, v2, p0}, LQ9/E;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p0}, LS/a;-><init>(ILjava/lang/Object;)V
 
     .line 35
     .line 36
@@ -127,14 +127,14 @@
 
     .line 43
     .line 44
-    new-instance v1, LYd/l;
+    new-instance v1, Lae/k;
 
     .line 45
     .line 46
     const/4 v2, 0x0
 
     .line 47
-    invoke-direct {v1, v2, p0}, LYd/l;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p0}, Lae/k;-><init>(ILjava/lang/Object;)V
 
     .line 48
     .line 49
@@ -294,11 +294,11 @@
     return-void
 .end method
 
-.method public final d(LYd/k;Landroid/view/MotionEvent;)V
+.method public final d(Lae/j;Landroid/view/MotionEvent;)V
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->a:LYd/k;
+    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->a:Lae/j;
 
     .line 2
     .line 3
@@ -340,7 +340,7 @@
 
     .line 19
     :cond_1
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 20
     .line 21
@@ -422,7 +422,7 @@
 
     .line 59
     :cond_4
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 60
     .line 61
@@ -470,7 +470,7 @@
     .line 83
     :cond_7
     :goto_1
-    iput-object p1, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->a:LYd/k;
+    iput-object p1, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->a:Lae/j;
 
     .line 84
     .line 85
@@ -526,11 +526,11 @@
 
     .line 21
     .line 22
-    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->a:LYd/k;
+    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->a:Lae/j;
 
     .line 23
     .line 24
-    sget-object v2, LYd/k;->c:LYd/k;
+    sget-object v2, Lae/j;->c:Lae/j;
 
     .line 25
     .line 26
@@ -584,11 +584,11 @@
     move-result v2
 
     .line 51
-    iget-object v3, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->a:LYd/k;
+    iget-object v3, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->a:Lae/j;
 
     .line 52
     .line 53
-    sget-object v4, LYd/k;->a:LYd/k;
+    sget-object v4, Lae/j;->a:Lae/j;
 
     .line 54
     .line 55
@@ -655,11 +655,11 @@
 
     .line 85
     :cond_3
-    sget-object v5, LYd/k;->b:LYd/k;
+    sget-object v5, Lae/j;->b:Lae/j;
 
     .line 86
     .line 87
-    invoke-virtual {p0, v5, p1}, Lcom/remote/widget/floatwindow/FloatingGestureView;->d(LYd/k;Landroid/view/MotionEvent;)V
+    invoke-virtual {p0, v5, p1}, Lcom/remote/widget/floatwindow/FloatingGestureView;->d(Lae/j;Landroid/view/MotionEvent;)V
 
     .line 88
     .line 89
@@ -673,7 +673,7 @@
 
     .line 94
     :cond_4
-    sget-object v4, LYd/k;->b:LYd/k;
+    sget-object v4, Lae/j;->b:Lae/j;
 
     .line 95
     .line 96
@@ -840,11 +840,11 @@
     .line 170
     .line 171
     :cond_a
-    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->a:LYd/k;
+    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->a:Lae/j;
 
     .line 172
     .line 173
-    sget-object v3, LYd/k;->a:LYd/k;
+    sget-object v3, Lae/j;->a:Lae/j;
 
     .line 174
     .line 175
@@ -863,7 +863,7 @@
 
     .line 180
     :goto_2
-    invoke-virtual {p0, v3, p1}, Lcom/remote/widget/floatwindow/FloatingGestureView;->d(LYd/k;Landroid/view/MotionEvent;)V
+    invoke-virtual {p0, v3, p1}, Lcom/remote/widget/floatwindow/FloatingGestureView;->d(Lae/j;Landroid/view/MotionEvent;)V
 
     .line 181
     .line 182
@@ -876,7 +876,7 @@
 
     .line 186
     :cond_c
-    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->a:LYd/k;
+    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->a:Lae/j;
 
     .line 187
     .line 188
@@ -904,7 +904,7 @@
 
     .line 199
     :cond_d
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 200
     .line 201
@@ -966,11 +966,11 @@
     return v0
 .end method
 
-.method public final getGestureListener()LYd/j;
+.method public final getGestureListener()Lae/i;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->k:LYd/j;
+    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->k:Lae/i;
 
     .line 2
     .line 3
@@ -1021,11 +1021,11 @@
     return-void
 .end method
 
-.method public final setGestureListener(LYd/j;)V
+.method public final setGestureListener(Lae/i;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->k:LYd/j;
+    iput-object p1, p0, Lcom/remote/widget/floatwindow/FloatingGestureView;->k:Lae/i;
 
     .line 2
     .line 3

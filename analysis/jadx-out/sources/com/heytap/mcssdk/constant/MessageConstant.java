@@ -3,7 +3,7 @@ package com.heytap.mcssdk.constant;
 /* JADX INFO: loaded from: classes.dex */
 public class MessageConstant {
 
-    @p102h.a
+    @p105h.a
     public interface CommandId {
         public static final int COMMAND_APP_NOTIFICATION_CLOSE = 12317;
         public static final int COMMAND_APP_NOTIFICATION_GET = 12318;
@@ -31,7 +31,7 @@ public class MessageConstant {
         public static final int COMMAND_UNREGISTER = 12290;
     }
 
-    @p102h.a
+    @p105h.a
     public interface MessageType {
         public static final int MESSAGE_ALARM = 4100;
         public static final int MESSAGE_APP = 4098;

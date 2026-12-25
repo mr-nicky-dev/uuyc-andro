@@ -1,6 +1,6 @@
 .class public final LU8/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -16,11 +16,11 @@
 
 
 # virtual methods
-.method public final a(LUa/o;)Lm5/d;
+.method public final a(LWa/o;)LF/h;
     .locals 6
 
     .line 1
-    instance-of v0, p1, LUa/y;
+    instance-of v0, p1, LWa/y;
 
     .line 2
     .line 3
@@ -33,7 +33,7 @@
     const/4 v3, 0x1
 
     .line 6
-    sget-object v4, LU8/g;->a:LU8/g;
+    sget-object v4, LU8/g;->c:LU8/g;
 
     .line 7
     .line 8
@@ -41,11 +41,11 @@
 
     .line 9
     .line 10
-    check-cast p1, LUa/y;
+    check-cast p1, LWa/y;
 
     .line 11
     .line 12
-    iget-boolean v0, p1, LUa/y;->a:Z
+    iget-boolean v0, p1, LWa/y;->a:Z
 
     .line 13
     .line 14
@@ -73,7 +73,7 @@
 
     .line 25
     .line 26
-    iget v0, p1, LUa/y;->f:F
+    iget v0, p1, LWa/y;->f:F
 
     .line 27
     .line 28
@@ -85,7 +85,7 @@
 
     .line 31
     .line 32
-    iget p1, p1, LUa/y;->g:F
+    iget p1, p1, LWa/y;->g:F
 
     .line 33
     .line 34
@@ -155,7 +155,7 @@
 
     .line 64
     :cond_3
-    instance-of v0, p1, LUa/a;
+    instance-of v0, p1, LWa/a;
 
     .line 65
     .line 66
@@ -193,7 +193,7 @@
 
     .line 82
     :cond_5
-    instance-of v0, p1, LUa/b;
+    instance-of v0, p1, LWa/b;
 
     .line 83
     .line 84
@@ -227,7 +227,7 @@
 
     .line 98
     :cond_7
-    instance-of v0, p1, LUa/c;
+    instance-of v0, p1, LWa/c;
 
     .line 99
     .line 100
@@ -235,11 +235,11 @@
 
     .line 101
     .line 102
-    check-cast p1, LUa/c;
+    check-cast p1, LWa/c;
 
     .line 103
     .line 104
-    iget-boolean v0, p1, LUa/c;->a:Z
+    iget-boolean v0, p1, LWa/c;->a:Z
 
     .line 105
     .line 106
@@ -255,7 +255,7 @@
 
     .line 111
     .line 112
-    iget v0, p1, LUa/c;->f:F
+    iget v0, p1, LWa/c;->f:F
 
     .line 113
     .line 114
@@ -267,7 +267,7 @@
 
     .line 117
     .line 118
-    iget p1, p1, LUa/c;->g:F
+    iget p1, p1, LWa/c;->g:F
 
     .line 119
     .line 120
@@ -375,7 +375,7 @@
 
     .line 168
     :cond_d
-    instance-of v0, p1, LUa/z;
+    instance-of v0, p1, LWa/z;
 
     .line 169
     .line 170
@@ -383,11 +383,11 @@
 
     .line 171
     .line 172
-    check-cast p1, LUa/z;
+    check-cast p1, LWa/z;
 
     .line 173
     .line 174
-    iget-boolean p1, p1, LUa/z;->a:Z
+    iget-boolean p1, p1, LWa/z;->a:Z
 
     .line 175
     .line 176
@@ -477,7 +477,7 @@
 
     .line 216
     :cond_11
-    instance-of v0, p1, LUa/S;
+    instance-of v0, p1, LWa/S;
 
     .line 217
     .line 218
@@ -489,11 +489,11 @@
 
     .line 221
     .line 222
-    check-cast p1, LUa/S;
+    check-cast p1, LWa/S;
 
     .line 223
     .line 224
-    iget-boolean p1, p1, LUa/S;->a:Z
+    iget-boolean p1, p1, LWa/S;->a:Z
 
     .line 225
     .line 226
@@ -571,7 +571,7 @@
 
     .line 260
     :cond_15
-    instance-of v0, p1, LUa/M;
+    instance-of v0, p1, LWa/M;
 
     .line 261
     .line 262
@@ -604,7 +604,7 @@
 
     .line 275
     :cond_17
-    instance-of v0, p1, LUa/Q;
+    instance-of v0, p1, LWa/Q;
 
     .line 276
     .line 277
@@ -616,11 +616,11 @@
 
     .line 280
     .line 281
-    check-cast p1, LUa/Q;
+    check-cast p1, LWa/Q;
 
     .line 282
     .line 283
-    iget-boolean p1, p1, LUa/Q;->a:Z
+    iget-boolean p1, p1, LWa/Q;->a:Z
 
     .line 284
     .line 285
@@ -698,7 +698,7 @@
 
     .line 319
     :cond_1b
-    instance-of v0, p1, LUa/T;
+    instance-of v0, p1, LWa/T;
 
     .line 320
     .line 321
@@ -731,7 +731,7 @@
 
     .line 334
     :cond_1d
-    instance-of v0, p1, LUa/P;
+    instance-of v0, p1, LWa/P;
 
     .line 335
     .line 336
@@ -764,7 +764,7 @@
 
     .line 349
     :cond_1f
-    instance-of p1, p1, LUa/D;
+    instance-of p1, p1, LWa/D;
 
     .line 350
     .line 351

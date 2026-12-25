@@ -1,434 +1,434 @@
 package p002a1;
 
-import B1.T;
-import Oe.k;
+import B1.S;
+import Qe.k;
 import Z0.I;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class q extends c {
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public static final T f16960r = new T(22);
+    public static final S f17460r = new S(22);
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final s f16961d;
+    public final s f17461d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final float f16962e;
+    public final float f17462e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final float f16963f;
+    public final float f17463f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final r f16964g;
+    public final r f17464g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final float[] f16965h;
+    public final float[] f17465h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final float[] f16966i;
+    public final float[] f17466i;
     public final float[] j;
     public final i k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final p f16967l;
+    public final p f17467l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final m f16968m;
+    public final m f17468m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final i f16969n;
+    public final i f17469n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final p f16970o;
+    public final p f17470o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public final m f16971p;
+    public final m f17471p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public final boolean f16972q;
+    public final boolean f17472q;
 
-    public q(String str, float[] fArr, s sVar, final r rVar, int i10) {
+    public q(String str, float[] fArr, s sVar, final r rVar, int i7) {
         i iVar;
         i iVar2;
-        double d9 = rVar.f16973a;
+        double d9 = rVar.f17473a;
         boolean z = d9 == -3.0d;
-        double d10 = rVar.f16979g;
-        double d11 = rVar.f16978f;
+        double d10 = rVar.f17479g;
+        double d11 = rVar.f17478f;
         if (z) {
-            final int i11 = 4;
+            final int i10 = 4;
             iVar = new i() { // from class: a1.o
                 @Override // p002a1.i
-                public final double h(double d12) {
-                    int i12 = i11;
+                public final double i(double d12) {
+                    int i11 = i10;
                     r rVar2 = rVar;
-                    switch (i12) {
+                    switch (i11) {
                         case 0:
-                            float[] fArr2 = d.f16911a;
+                            float[] fArr2 = d.f17411a;
                             return d.a(rVar2, d12);
                         case 1:
-                            float[] fArr3 = d.f16911a;
+                            float[] fArr3 = d.f17411a;
                             return d.c(rVar2, d12);
                         case 2:
-                            double d13 = rVar2.f16974b;
-                            return d12 >= rVar2.f16977e ? Math.pow((d13 * d12) + rVar2.f16975c, rVar2.f16973a) : d12 * rVar2.f16976d;
+                            double d13 = rVar2.f17474b;
+                            return d12 >= rVar2.f17477e ? Math.pow((d13 * d12) + rVar2.f17475c, rVar2.f17473a) : d12 * rVar2.f17476d;
                         case 3:
-                            double d14 = rVar2.f16974b;
-                            double d15 = rVar2.f16975c;
-                            double d16 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e ? Math.pow((d14 * d12) + d15, rVar2.f16973a) + rVar2.f16978f : (d16 * d12) + rVar2.f16979g;
+                            double d14 = rVar2.f17474b;
+                            double d15 = rVar2.f17475c;
+                            double d16 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e ? Math.pow((d14 * d12) + d15, rVar2.f17473a) + rVar2.f17478f : (d16 * d12) + rVar2.f17479g;
                         case 4:
-                            float[] fArr4 = d.f16911a;
+                            float[] fArr4 = d.f17411a;
                             return d.b(rVar2, d12);
                         case 5:
-                            float[] fArr5 = d.f16911a;
+                            float[] fArr5 = d.f17411a;
                             return d.d(rVar2, d12);
                         case 6:
-                            double d17 = rVar2.f16974b;
-                            double d18 = rVar2.f16975c;
-                            double d19 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d19 ? (Math.pow(d12, 1.0d / rVar2.f16973a) - d18) / d17 : d12 / d19;
+                            double d17 = rVar2.f17474b;
+                            double d18 = rVar2.f17475c;
+                            double d19 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d19 ? (Math.pow(d12, 1.0d / rVar2.f17473a) - d18) / d17 : d12 / d19;
                         default:
-                            double d20 = rVar2.f16974b;
-                            double d21 = rVar2.f16975c;
-                            double d22 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d22 ? (Math.pow(d12 - rVar2.f16978f, 1.0d / rVar2.f16973a) - d21) / d20 : (d12 - rVar2.f16979g) / d22;
+                            double d20 = rVar2.f17474b;
+                            double d21 = rVar2.f17475c;
+                            double d22 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d22 ? (Math.pow(d12 - rVar2.f17478f, 1.0d / rVar2.f17473a) - d21) / d20 : (d12 - rVar2.f17479g) / d22;
                     }
                 }
             };
         } else if (d9 == -2.0d) {
-            final int i12 = 5;
+            final int i11 = 5;
             iVar = new i() { // from class: a1.o
                 @Override // p002a1.i
-                public final double h(double d12) {
-                    int i13 = i12;
+                public final double i(double d12) {
+                    int i12 = i11;
                     r rVar2 = rVar;
-                    switch (i13) {
+                    switch (i12) {
                         case 0:
-                            float[] fArr2 = d.f16911a;
+                            float[] fArr2 = d.f17411a;
                             return d.a(rVar2, d12);
                         case 1:
-                            float[] fArr3 = d.f16911a;
+                            float[] fArr3 = d.f17411a;
                             return d.c(rVar2, d12);
                         case 2:
-                            double d13 = rVar2.f16974b;
-                            return d12 >= rVar2.f16977e ? Math.pow((d13 * d12) + rVar2.f16975c, rVar2.f16973a) : d12 * rVar2.f16976d;
+                            double d13 = rVar2.f17474b;
+                            return d12 >= rVar2.f17477e ? Math.pow((d13 * d12) + rVar2.f17475c, rVar2.f17473a) : d12 * rVar2.f17476d;
                         case 3:
-                            double d14 = rVar2.f16974b;
-                            double d15 = rVar2.f16975c;
-                            double d16 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e ? Math.pow((d14 * d12) + d15, rVar2.f16973a) + rVar2.f16978f : (d16 * d12) + rVar2.f16979g;
+                            double d14 = rVar2.f17474b;
+                            double d15 = rVar2.f17475c;
+                            double d16 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e ? Math.pow((d14 * d12) + d15, rVar2.f17473a) + rVar2.f17478f : (d16 * d12) + rVar2.f17479g;
                         case 4:
-                            float[] fArr4 = d.f16911a;
+                            float[] fArr4 = d.f17411a;
                             return d.b(rVar2, d12);
                         case 5:
-                            float[] fArr5 = d.f16911a;
+                            float[] fArr5 = d.f17411a;
                             return d.d(rVar2, d12);
                         case 6:
-                            double d17 = rVar2.f16974b;
-                            double d18 = rVar2.f16975c;
-                            double d19 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d19 ? (Math.pow(d12, 1.0d / rVar2.f16973a) - d18) / d17 : d12 / d19;
+                            double d17 = rVar2.f17474b;
+                            double d18 = rVar2.f17475c;
+                            double d19 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d19 ? (Math.pow(d12, 1.0d / rVar2.f17473a) - d18) / d17 : d12 / d19;
                         default:
-                            double d20 = rVar2.f16974b;
-                            double d21 = rVar2.f16975c;
-                            double d22 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d22 ? (Math.pow(d12 - rVar2.f16978f, 1.0d / rVar2.f16973a) - d21) / d20 : (d12 - rVar2.f16979g) / d22;
+                            double d20 = rVar2.f17474b;
+                            double d21 = rVar2.f17475c;
+                            double d22 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d22 ? (Math.pow(d12 - rVar2.f17478f, 1.0d / rVar2.f17473a) - d21) / d20 : (d12 - rVar2.f17479g) / d22;
                     }
                 }
             };
         } else if (d11 == 0.0d && d10 == 0.0d) {
-            final int i13 = 6;
+            final int i12 = 6;
             iVar = new i() { // from class: a1.o
                 @Override // p002a1.i
-                public final double h(double d12) {
-                    int i14 = i13;
+                public final double i(double d12) {
+                    int i13 = i12;
                     r rVar2 = rVar;
-                    switch (i14) {
+                    switch (i13) {
                         case 0:
-                            float[] fArr2 = d.f16911a;
+                            float[] fArr2 = d.f17411a;
                             return d.a(rVar2, d12);
                         case 1:
-                            float[] fArr3 = d.f16911a;
+                            float[] fArr3 = d.f17411a;
                             return d.c(rVar2, d12);
                         case 2:
-                            double d13 = rVar2.f16974b;
-                            return d12 >= rVar2.f16977e ? Math.pow((d13 * d12) + rVar2.f16975c, rVar2.f16973a) : d12 * rVar2.f16976d;
+                            double d13 = rVar2.f17474b;
+                            return d12 >= rVar2.f17477e ? Math.pow((d13 * d12) + rVar2.f17475c, rVar2.f17473a) : d12 * rVar2.f17476d;
                         case 3:
-                            double d14 = rVar2.f16974b;
-                            double d15 = rVar2.f16975c;
-                            double d16 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e ? Math.pow((d14 * d12) + d15, rVar2.f16973a) + rVar2.f16978f : (d16 * d12) + rVar2.f16979g;
+                            double d14 = rVar2.f17474b;
+                            double d15 = rVar2.f17475c;
+                            double d16 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e ? Math.pow((d14 * d12) + d15, rVar2.f17473a) + rVar2.f17478f : (d16 * d12) + rVar2.f17479g;
                         case 4:
-                            float[] fArr4 = d.f16911a;
+                            float[] fArr4 = d.f17411a;
                             return d.b(rVar2, d12);
                         case 5:
-                            float[] fArr5 = d.f16911a;
+                            float[] fArr5 = d.f17411a;
                             return d.d(rVar2, d12);
                         case 6:
-                            double d17 = rVar2.f16974b;
-                            double d18 = rVar2.f16975c;
-                            double d19 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d19 ? (Math.pow(d12, 1.0d / rVar2.f16973a) - d18) / d17 : d12 / d19;
+                            double d17 = rVar2.f17474b;
+                            double d18 = rVar2.f17475c;
+                            double d19 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d19 ? (Math.pow(d12, 1.0d / rVar2.f17473a) - d18) / d17 : d12 / d19;
                         default:
-                            double d20 = rVar2.f16974b;
-                            double d21 = rVar2.f16975c;
-                            double d22 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d22 ? (Math.pow(d12 - rVar2.f16978f, 1.0d / rVar2.f16973a) - d21) / d20 : (d12 - rVar2.f16979g) / d22;
+                            double d20 = rVar2.f17474b;
+                            double d21 = rVar2.f17475c;
+                            double d22 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d22 ? (Math.pow(d12 - rVar2.f17478f, 1.0d / rVar2.f17473a) - d21) / d20 : (d12 - rVar2.f17479g) / d22;
                     }
                 }
             };
         } else {
-            final int i14 = 7;
+            final int i13 = 7;
             iVar = new i() { // from class: a1.o
                 @Override // p002a1.i
-                public final double h(double d12) {
-                    int i15 = i14;
+                public final double i(double d12) {
+                    int i14 = i13;
                     r rVar2 = rVar;
-                    switch (i15) {
+                    switch (i14) {
                         case 0:
-                            float[] fArr2 = d.f16911a;
+                            float[] fArr2 = d.f17411a;
                             return d.a(rVar2, d12);
                         case 1:
-                            float[] fArr3 = d.f16911a;
+                            float[] fArr3 = d.f17411a;
                             return d.c(rVar2, d12);
                         case 2:
-                            double d13 = rVar2.f16974b;
-                            return d12 >= rVar2.f16977e ? Math.pow((d13 * d12) + rVar2.f16975c, rVar2.f16973a) : d12 * rVar2.f16976d;
+                            double d13 = rVar2.f17474b;
+                            return d12 >= rVar2.f17477e ? Math.pow((d13 * d12) + rVar2.f17475c, rVar2.f17473a) : d12 * rVar2.f17476d;
                         case 3:
-                            double d14 = rVar2.f16974b;
-                            double d15 = rVar2.f16975c;
-                            double d16 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e ? Math.pow((d14 * d12) + d15, rVar2.f16973a) + rVar2.f16978f : (d16 * d12) + rVar2.f16979g;
+                            double d14 = rVar2.f17474b;
+                            double d15 = rVar2.f17475c;
+                            double d16 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e ? Math.pow((d14 * d12) + d15, rVar2.f17473a) + rVar2.f17478f : (d16 * d12) + rVar2.f17479g;
                         case 4:
-                            float[] fArr4 = d.f16911a;
+                            float[] fArr4 = d.f17411a;
                             return d.b(rVar2, d12);
                         case 5:
-                            float[] fArr5 = d.f16911a;
+                            float[] fArr5 = d.f17411a;
                             return d.d(rVar2, d12);
                         case 6:
-                            double d17 = rVar2.f16974b;
-                            double d18 = rVar2.f16975c;
-                            double d19 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d19 ? (Math.pow(d12, 1.0d / rVar2.f16973a) - d18) / d17 : d12 / d19;
+                            double d17 = rVar2.f17474b;
+                            double d18 = rVar2.f17475c;
+                            double d19 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d19 ? (Math.pow(d12, 1.0d / rVar2.f17473a) - d18) / d17 : d12 / d19;
                         default:
-                            double d20 = rVar2.f16974b;
-                            double d21 = rVar2.f16975c;
-                            double d22 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d22 ? (Math.pow(d12 - rVar2.f16978f, 1.0d / rVar2.f16973a) - d21) / d20 : (d12 - rVar2.f16979g) / d22;
+                            double d20 = rVar2.f17474b;
+                            double d21 = rVar2.f17475c;
+                            double d22 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d22 ? (Math.pow(d12 - rVar2.f17478f, 1.0d / rVar2.f17473a) - d21) / d20 : (d12 - rVar2.f17479g) / d22;
                     }
                 }
             };
         }
         if (d9 == -3.0d) {
-            final int i15 = 0;
+            final int i14 = 0;
             iVar2 = new i() { // from class: a1.o
                 @Override // p002a1.i
-                public final double h(double d12) {
-                    int i16 = i15;
+                public final double i(double d12) {
+                    int i15 = i14;
                     r rVar2 = rVar;
-                    switch (i16) {
+                    switch (i15) {
                         case 0:
-                            float[] fArr2 = d.f16911a;
+                            float[] fArr2 = d.f17411a;
                             return d.a(rVar2, d12);
                         case 1:
-                            float[] fArr3 = d.f16911a;
+                            float[] fArr3 = d.f17411a;
                             return d.c(rVar2, d12);
                         case 2:
-                            double d13 = rVar2.f16974b;
-                            return d12 >= rVar2.f16977e ? Math.pow((d13 * d12) + rVar2.f16975c, rVar2.f16973a) : d12 * rVar2.f16976d;
+                            double d13 = rVar2.f17474b;
+                            return d12 >= rVar2.f17477e ? Math.pow((d13 * d12) + rVar2.f17475c, rVar2.f17473a) : d12 * rVar2.f17476d;
                         case 3:
-                            double d14 = rVar2.f16974b;
-                            double d15 = rVar2.f16975c;
-                            double d16 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e ? Math.pow((d14 * d12) + d15, rVar2.f16973a) + rVar2.f16978f : (d16 * d12) + rVar2.f16979g;
+                            double d14 = rVar2.f17474b;
+                            double d15 = rVar2.f17475c;
+                            double d16 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e ? Math.pow((d14 * d12) + d15, rVar2.f17473a) + rVar2.f17478f : (d16 * d12) + rVar2.f17479g;
                         case 4:
-                            float[] fArr4 = d.f16911a;
+                            float[] fArr4 = d.f17411a;
                             return d.b(rVar2, d12);
                         case 5:
-                            float[] fArr5 = d.f16911a;
+                            float[] fArr5 = d.f17411a;
                             return d.d(rVar2, d12);
                         case 6:
-                            double d17 = rVar2.f16974b;
-                            double d18 = rVar2.f16975c;
-                            double d19 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d19 ? (Math.pow(d12, 1.0d / rVar2.f16973a) - d18) / d17 : d12 / d19;
+                            double d17 = rVar2.f17474b;
+                            double d18 = rVar2.f17475c;
+                            double d19 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d19 ? (Math.pow(d12, 1.0d / rVar2.f17473a) - d18) / d17 : d12 / d19;
                         default:
-                            double d20 = rVar2.f16974b;
-                            double d21 = rVar2.f16975c;
-                            double d22 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d22 ? (Math.pow(d12 - rVar2.f16978f, 1.0d / rVar2.f16973a) - d21) / d20 : (d12 - rVar2.f16979g) / d22;
+                            double d20 = rVar2.f17474b;
+                            double d21 = rVar2.f17475c;
+                            double d22 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d22 ? (Math.pow(d12 - rVar2.f17478f, 1.0d / rVar2.f17473a) - d21) / d20 : (d12 - rVar2.f17479g) / d22;
                     }
                 }
             };
         } else if (d9 == -2.0d) {
-            final int i16 = 1;
+            final int i15 = 1;
             iVar2 = new i() { // from class: a1.o
                 @Override // p002a1.i
-                public final double h(double d12) {
-                    int i17 = i16;
+                public final double i(double d12) {
+                    int i16 = i15;
                     r rVar2 = rVar;
-                    switch (i17) {
+                    switch (i16) {
                         case 0:
-                            float[] fArr2 = d.f16911a;
+                            float[] fArr2 = d.f17411a;
                             return d.a(rVar2, d12);
                         case 1:
-                            float[] fArr3 = d.f16911a;
+                            float[] fArr3 = d.f17411a;
                             return d.c(rVar2, d12);
                         case 2:
-                            double d13 = rVar2.f16974b;
-                            return d12 >= rVar2.f16977e ? Math.pow((d13 * d12) + rVar2.f16975c, rVar2.f16973a) : d12 * rVar2.f16976d;
+                            double d13 = rVar2.f17474b;
+                            return d12 >= rVar2.f17477e ? Math.pow((d13 * d12) + rVar2.f17475c, rVar2.f17473a) : d12 * rVar2.f17476d;
                         case 3:
-                            double d14 = rVar2.f16974b;
-                            double d15 = rVar2.f16975c;
-                            double d16 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e ? Math.pow((d14 * d12) + d15, rVar2.f16973a) + rVar2.f16978f : (d16 * d12) + rVar2.f16979g;
+                            double d14 = rVar2.f17474b;
+                            double d15 = rVar2.f17475c;
+                            double d16 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e ? Math.pow((d14 * d12) + d15, rVar2.f17473a) + rVar2.f17478f : (d16 * d12) + rVar2.f17479g;
                         case 4:
-                            float[] fArr4 = d.f16911a;
+                            float[] fArr4 = d.f17411a;
                             return d.b(rVar2, d12);
                         case 5:
-                            float[] fArr5 = d.f16911a;
+                            float[] fArr5 = d.f17411a;
                             return d.d(rVar2, d12);
                         case 6:
-                            double d17 = rVar2.f16974b;
-                            double d18 = rVar2.f16975c;
-                            double d19 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d19 ? (Math.pow(d12, 1.0d / rVar2.f16973a) - d18) / d17 : d12 / d19;
+                            double d17 = rVar2.f17474b;
+                            double d18 = rVar2.f17475c;
+                            double d19 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d19 ? (Math.pow(d12, 1.0d / rVar2.f17473a) - d18) / d17 : d12 / d19;
                         default:
-                            double d20 = rVar2.f16974b;
-                            double d21 = rVar2.f16975c;
-                            double d22 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d22 ? (Math.pow(d12 - rVar2.f16978f, 1.0d / rVar2.f16973a) - d21) / d20 : (d12 - rVar2.f16979g) / d22;
+                            double d20 = rVar2.f17474b;
+                            double d21 = rVar2.f17475c;
+                            double d22 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d22 ? (Math.pow(d12 - rVar2.f17478f, 1.0d / rVar2.f17473a) - d21) / d20 : (d12 - rVar2.f17479g) / d22;
                     }
                 }
             };
         } else if (d11 == 0.0d && d10 == 0.0d) {
-            final int i17 = 2;
+            final int i16 = 2;
             iVar2 = new i() { // from class: a1.o
                 @Override // p002a1.i
-                public final double h(double d12) {
-                    int i18 = i17;
+                public final double i(double d12) {
+                    int i17 = i16;
                     r rVar2 = rVar;
-                    switch (i18) {
+                    switch (i17) {
                         case 0:
-                            float[] fArr2 = d.f16911a;
+                            float[] fArr2 = d.f17411a;
                             return d.a(rVar2, d12);
                         case 1:
-                            float[] fArr3 = d.f16911a;
+                            float[] fArr3 = d.f17411a;
                             return d.c(rVar2, d12);
                         case 2:
-                            double d13 = rVar2.f16974b;
-                            return d12 >= rVar2.f16977e ? Math.pow((d13 * d12) + rVar2.f16975c, rVar2.f16973a) : d12 * rVar2.f16976d;
+                            double d13 = rVar2.f17474b;
+                            return d12 >= rVar2.f17477e ? Math.pow((d13 * d12) + rVar2.f17475c, rVar2.f17473a) : d12 * rVar2.f17476d;
                         case 3:
-                            double d14 = rVar2.f16974b;
-                            double d15 = rVar2.f16975c;
-                            double d16 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e ? Math.pow((d14 * d12) + d15, rVar2.f16973a) + rVar2.f16978f : (d16 * d12) + rVar2.f16979g;
+                            double d14 = rVar2.f17474b;
+                            double d15 = rVar2.f17475c;
+                            double d16 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e ? Math.pow((d14 * d12) + d15, rVar2.f17473a) + rVar2.f17478f : (d16 * d12) + rVar2.f17479g;
                         case 4:
-                            float[] fArr4 = d.f16911a;
+                            float[] fArr4 = d.f17411a;
                             return d.b(rVar2, d12);
                         case 5:
-                            float[] fArr5 = d.f16911a;
+                            float[] fArr5 = d.f17411a;
                             return d.d(rVar2, d12);
                         case 6:
-                            double d17 = rVar2.f16974b;
-                            double d18 = rVar2.f16975c;
-                            double d19 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d19 ? (Math.pow(d12, 1.0d / rVar2.f16973a) - d18) / d17 : d12 / d19;
+                            double d17 = rVar2.f17474b;
+                            double d18 = rVar2.f17475c;
+                            double d19 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d19 ? (Math.pow(d12, 1.0d / rVar2.f17473a) - d18) / d17 : d12 / d19;
                         default:
-                            double d20 = rVar2.f16974b;
-                            double d21 = rVar2.f16975c;
-                            double d22 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d22 ? (Math.pow(d12 - rVar2.f16978f, 1.0d / rVar2.f16973a) - d21) / d20 : (d12 - rVar2.f16979g) / d22;
+                            double d20 = rVar2.f17474b;
+                            double d21 = rVar2.f17475c;
+                            double d22 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d22 ? (Math.pow(d12 - rVar2.f17478f, 1.0d / rVar2.f17473a) - d21) / d20 : (d12 - rVar2.f17479g) / d22;
                     }
                 }
             };
         } else {
-            final int i18 = 3;
+            final int i17 = 3;
             iVar2 = new i() { // from class: a1.o
                 @Override // p002a1.i
-                public final double h(double d12) {
-                    int i19 = i18;
+                public final double i(double d12) {
+                    int i18 = i17;
                     r rVar2 = rVar;
-                    switch (i19) {
+                    switch (i18) {
                         case 0:
-                            float[] fArr2 = d.f16911a;
+                            float[] fArr2 = d.f17411a;
                             return d.a(rVar2, d12);
                         case 1:
-                            float[] fArr3 = d.f16911a;
+                            float[] fArr3 = d.f17411a;
                             return d.c(rVar2, d12);
                         case 2:
-                            double d13 = rVar2.f16974b;
-                            return d12 >= rVar2.f16977e ? Math.pow((d13 * d12) + rVar2.f16975c, rVar2.f16973a) : d12 * rVar2.f16976d;
+                            double d13 = rVar2.f17474b;
+                            return d12 >= rVar2.f17477e ? Math.pow((d13 * d12) + rVar2.f17475c, rVar2.f17473a) : d12 * rVar2.f17476d;
                         case 3:
-                            double d14 = rVar2.f16974b;
-                            double d15 = rVar2.f16975c;
-                            double d16 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e ? Math.pow((d14 * d12) + d15, rVar2.f16973a) + rVar2.f16978f : (d16 * d12) + rVar2.f16979g;
+                            double d14 = rVar2.f17474b;
+                            double d15 = rVar2.f17475c;
+                            double d16 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e ? Math.pow((d14 * d12) + d15, rVar2.f17473a) + rVar2.f17478f : (d16 * d12) + rVar2.f17479g;
                         case 4:
-                            float[] fArr4 = d.f16911a;
+                            float[] fArr4 = d.f17411a;
                             return d.b(rVar2, d12);
                         case 5:
-                            float[] fArr5 = d.f16911a;
+                            float[] fArr5 = d.f17411a;
                             return d.d(rVar2, d12);
                         case 6:
-                            double d17 = rVar2.f16974b;
-                            double d18 = rVar2.f16975c;
-                            double d19 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d19 ? (Math.pow(d12, 1.0d / rVar2.f16973a) - d18) / d17 : d12 / d19;
+                            double d17 = rVar2.f17474b;
+                            double d18 = rVar2.f17475c;
+                            double d19 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d19 ? (Math.pow(d12, 1.0d / rVar2.f17473a) - d18) / d17 : d12 / d19;
                         default:
-                            double d20 = rVar2.f16974b;
-                            double d21 = rVar2.f16975c;
-                            double d22 = rVar2.f16976d;
-                            return d12 >= rVar2.f16977e * d22 ? (Math.pow(d12 - rVar2.f16978f, 1.0d / rVar2.f16973a) - d21) / d20 : (d12 - rVar2.f16979g) / d22;
+                            double d20 = rVar2.f17474b;
+                            double d21 = rVar2.f17475c;
+                            double d22 = rVar2.f17476d;
+                            return d12 >= rVar2.f17477e * d22 ? (Math.pow(d12 - rVar2.f17478f, 1.0d / rVar2.f17473a) - d21) / d20 : (d12 - rVar2.f17479g) / d22;
                     }
                 }
             };
         }
-        this(str, fArr, sVar, null, iVar, iVar2, 0.0f, 1.0f, rVar, i10);
+        this(str, fArr, sVar, null, iVar, iVar2, 0.0f, 1.0f, rVar, i7);
     }
 
     @Override // p002a1.c
-    public final float a(int i10) {
-        return this.f16963f;
+    public final float a(int i7) {
+        return this.f17463f;
     }
 
     @Override // p002a1.c
-    public final float b(int i10) {
-        return this.f16962e;
+    public final float b(int i7) {
+        return this.f17462e;
     }
 
     @Override // p002a1.c
     public final boolean c() {
-        return this.f16972q;
+        return this.f17472q;
     }
 
     @Override // p002a1.c
     public final long d(float f10, float f11, float f12) {
         double d9 = f10;
-        m mVar = this.f16971p;
-        float fH = (float) mVar.h(d9);
-        float fH2 = (float) mVar.h(f11);
-        float fH3 = (float) mVar.h(f12);
-        float[] fArr = this.f16966i;
+        m mVar = this.f17471p;
+        float fI = (float) mVar.i(d9);
+        float fI2 = (float) mVar.i(f11);
+        float fI3 = (float) mVar.i(f12);
+        float[] fArr = this.f17466i;
         if (fArr.length < 9) {
             return 0L;
         }
-        float f13 = (fArr[6] * fH3) + (fArr[3] * fH2) + (fArr[0] * fH);
-        return (((long) Float.floatToRawIntBits((fArr[7] * fH3) + (fArr[4] * fH2) + (fArr[1] * fH))) & 4294967295L) | (Float.floatToRawIntBits(f13) << 32);
+        float f13 = (fArr[6] * fI3) + (fArr[3] * fI2) + (fArr[0] * fI);
+        return (((long) Float.floatToRawIntBits((fArr[7] * fI3) + (fArr[4] * fI2) + (fArr[1] * fI))) & 4294967295L) | (Float.floatToRawIntBits(f13) << 32);
     }
 
     @Override // p002a1.c
     public final float e(float f10, float f11, float f12) {
         double d9 = f10;
-        m mVar = this.f16971p;
-        float fH = (float) mVar.h(d9);
-        float fH2 = (float) mVar.h(f11);
-        float fH3 = (float) mVar.h(f12);
-        float[] fArr = this.f16966i;
-        return (fArr[8] * fH3) + (fArr[5] * fH2) + (fArr[2] * fH);
+        m mVar = this.f17471p;
+        float fI = (float) mVar.i(d9);
+        float fI2 = (float) mVar.i(f11);
+        float fI3 = (float) mVar.i(f12);
+        float[] fArr = this.f17466i;
+        return (fArr[8] * fI3) + (fArr[5] * fI2) + (fArr[2] * fI);
     }
 
     @Override // p002a1.c
@@ -440,11 +440,11 @@ public final class q extends c {
             return false;
         }
         q qVar = (q) obj;
-        r rVar = qVar.f16964g;
-        if (Float.compare(qVar.f16962e, this.f16962e) != 0 || Float.compare(qVar.f16963f, this.f16963f) != 0 || !k.a(this.f16961d, qVar.f16961d) || !Arrays.equals(this.f16965h, qVar.f16965h)) {
+        r rVar = qVar.f17464g;
+        if (Float.compare(qVar.f17462e, this.f17462e) != 0 || Float.compare(qVar.f17463f, this.f17463f) != 0 || !k.a(this.f17461d, qVar.f17461d) || !Arrays.equals(this.f17465h, qVar.f17465h)) {
             return false;
         }
-        r rVar2 = this.f16964g;
+        r rVar2 = this.f17464g;
         if (rVar2 != null) {
             return k.a(rVar2, rVar);
         }
@@ -452,7 +452,7 @@ public final class q extends c {
             return true;
         }
         if (k.a(this.k, qVar.k)) {
-            return k.a(this.f16969n, qVar.f16969n);
+            return k.a(this.f17469n, qVar.f17469n);
         }
         return false;
     }
@@ -463,21 +463,21 @@ public final class q extends c {
         float f14 = (fArr[6] * f12) + (fArr[3] * f11) + (fArr[0] * f10);
         float f15 = (fArr[7] * f12) + (fArr[4] * f11) + (fArr[1] * f10);
         float f16 = (fArr[8] * f12) + (fArr[5] * f11) + (fArr[2] * f10);
-        m mVar = this.f16968m;
-        return I.b((float) mVar.h(f14), (float) mVar.h(f15), (float) mVar.h(f16), f13, cVar);
+        m mVar = this.f17468m;
+        return I.b((float) mVar.i(f14), (float) mVar.i(f15), (float) mVar.i(f16), f13, cVar);
     }
 
     @Override // p002a1.c
     public final int hashCode() {
-        int iHashCode = (Arrays.hashCode(this.f16965h) + ((this.f16961d.hashCode() + (super.hashCode() * 31)) * 31)) * 31;
-        float f10 = this.f16962e;
+        int iHashCode = (Arrays.hashCode(this.f17465h) + ((this.f17461d.hashCode() + (super.hashCode() * 31)) * 31)) * 31;
+        float f10 = this.f17462e;
         int iFloatToIntBits = (iHashCode + (f10 == 0.0f ? 0 : Float.floatToIntBits(f10))) * 31;
-        float f11 = this.f16963f;
+        float f11 = this.f17463f;
         int iFloatToIntBits2 = (iFloatToIntBits + (f11 == 0.0f ? 0 : Float.floatToIntBits(f11))) * 31;
-        r rVar = this.f16964g;
+        r rVar = this.f17464g;
         int iHashCode2 = iFloatToIntBits2 + (rVar != null ? rVar.hashCode() : 0);
         if (rVar == null) {
-            return this.f16969n.hashCode() + ((this.k.hashCode() + (iHashCode2 * 31)) * 31);
+            return this.f17469n.hashCode() + ((this.k.hashCode() + (iHashCode2 * 31)) * 31);
         }
         return iHashCode2;
     }
@@ -493,28 +493,28 @@ public final class q extends c {
     /* JADX WARN: Code duplicated, block: B:76:0x0214 A[SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:79:0x0263 A[ADDED_TO_REGION, REMOVE, SYNTHETIC] */
     /* JADX WARN: Multi-variable type inference failed */
-    public q(String str, float[] fArr, s sVar, float[] fArr2, i iVar, i iVar2, float f10, float f11, r rVar, int i10) {
-        int i11;
+    public q(String str, float[] fArr, s sVar, float[] fArr2, i iVar, i iVar2, float f10, float f11, r rVar, int i7) {
+        int i10;
         float f12;
         float f13;
         float[] fArr3;
         q qVar;
         double d9;
-        int i12;
-        super(i10, str, b.f16903a);
-        this.f16961d = sVar;
-        this.f16962e = f10;
-        this.f16963f = f11;
-        this.f16964g = rVar;
+        int i11;
+        super(i7, str, b.f17403a);
+        this.f17461d = sVar;
+        this.f17462e = f10;
+        this.f17463f = f11;
+        this.f17464g = rVar;
         this.k = iVar;
         boolean z = 1;
         z = 1;
-        this.f16967l = new p(this, z ? 1 : 0);
-        int i13 = 0;
-        this.f16968m = new m(this, i13);
-        this.f16969n = iVar2;
-        this.f16970o = new p(this, i13);
-        this.f16971p = new m(this, z ? 1 : 0);
+        this.f17467l = new p(this, z ? 1 : 0);
+        int i12 = 0;
+        this.f17468m = new m(this, i12);
+        this.f17469n = iVar2;
+        this.f17470o = new p(this, i12);
+        this.f17471p = new m(this, z ? 1 : 0);
         if (fArr.length != 6 && fArr.length != 9) {
             throw new IllegalArgumentException("The color space's primaries must be defined as an array of 6 floats in xyY or 9 floats in XYZ");
         }
@@ -539,7 +539,7 @@ public final class q extends c {
             } else {
                 System.arraycopy(fArr, 0, fArr4, 0, 6);
             }
-            this.f16965h = fArr4;
+            this.f17465h = fArr4;
             if (fArr2 == null) {
                 float f23 = fArr4[0];
                 float f24 = fArr4[1];
@@ -548,9 +548,9 @@ public final class q extends c {
                 float f27 = fArr4[4];
                 float f28 = fArr4[5];
                 f12 = 1.0f;
-                float f29 = sVar.f16980a;
-                i11 = 0;
-                float f30 = sVar.f16981b;
+                float f29 = sVar.f17480a;
+                i10 = 0;
+                float f30 = sVar.f17481b;
                 float f31 = 1;
                 float f32 = (f31 - f23) / f24;
                 float f33 = (f31 - f25) / f26;
@@ -567,23 +567,23 @@ public final class q extends c {
                 float f44 = f43 / f24;
                 float f45 = f42 / f26;
                 float f46 = f41 / f28;
-                this.f16966i = new float[]{f44 * f23, f43, ((1.0f - f23) - f24) * f44, f45 * f25, f42, ((1.0f - f25) - f26) * f45, f46 * f27, f41, ((1.0f - f27) - f28) * f46};
+                this.f17466i = new float[]{f44 * f23, f43, ((1.0f - f23) - f24) * f44, f45 * f25, f42, ((1.0f - f25) - f26) * f45, f46 * f27, f41, ((1.0f - f27) - f28) * f46};
             } else {
-                i11 = 0;
+                i10 = 0;
                 f12 = 1.0f;
                 if (fArr2.length == 9) {
-                    this.f16966i = fArr2;
+                    this.f17466i = fArr2;
                 } else {
                     throw new IllegalArgumentException("Transform must have 9 entries! Has " + fArr2.length);
                 }
             }
-            this.j = j.f(this.f16966i);
+            this.j = j.f(this.f17466i);
             float fB = j.b(fArr4);
-            float[] fArr5 = d.f16911a;
-            if (fB / j.b(d.f16912b) > 0.9f) {
-                float[] fArr6 = d.f16911a;
-                float f47 = fArr4[i11];
-                float f48 = fArr6[i11];
+            float[] fArr5 = d.f17411a;
+            if (fB / j.b(d.f17412b) > 0.9f) {
+                float[] fArr6 = d.f17411a;
+                float f47 = fArr4[i10];
+                float f48 = fArr6[i10];
                 float f49 = fArr4[1];
                 float f50 = fArr6[1];
                 float f51 = fArr4[2];
@@ -596,13 +596,13 @@ public final class q extends c {
                 float f58 = fArr6[5];
                 f13 = 0.0f;
                 float[] fArr7 = new float[6];
-                fArr7[i11] = f47 - f48;
+                fArr7[i10] = f47 - f48;
                 fArr7[1] = f49 - f50;
                 fArr7[2] = f51 - f52;
                 fArr7[3] = f53 - f54;
                 fArr7[4] = f55 - f56;
                 fArr7[5] = f57 - f58;
-                float f59 = fArr7[i11];
+                float f59 = fArr7[i10];
                 float f60 = fArr7[1];
                 if (((f50 - f58) * f59) - ((f48 - f56) * f60) >= 0.0f && ((f48 - f52) * f60) - ((f50 - f54) * f59) >= 0.0f) {
                     float f61 = fArr7[2];
@@ -614,102 +614,102 @@ public final class q extends c {
                         }
                     }
                 }
-                if (i10 != 0) {
-                    fArr3 = d.f16911a;
+                if (i7 != 0) {
+                    fArr3 = d.f17411a;
                     if (fArr4 == fArr3) {
-                        i12 = i11;
+                        i11 = i10;
                         while (true) {
-                            if (i12 < 6) {
-                                if (Float.compare(fArr4[i12], fArr3[i12]) != 0 || Math.abs(fArr4[i12] - fArr3[i12]) <= 0.001f) {
-                                    i12++;
+                            if (i11 < 6) {
+                                if (Float.compare(fArr4[i11], fArr3[i11]) != 0 || Math.abs(fArr4[i11] - fArr3[i11]) <= 0.001f) {
+                                    i11++;
                                 }
                             } else {
-                                if (j.d(sVar, j.f16945d)) {
+                                if (j.d(sVar, j.f17445d)) {
                                     break;
                                 }
-                                float[] fArr8 = d.f16911a;
-                                qVar = d.f16915e;
+                                float[] fArr8 = d.f17411a;
+                                qVar = d.f17415e;
                                 while (d9 <= 1.0d) {
-                                    if (Math.abs(iVar.h(d9) - qVar.k.h(d9)) <= 0.001d) {
+                                    if (Math.abs(iVar.i(d9) - qVar.k.i(d9)) <= 0.001d) {
                                     }
                                 }
                             }
-                            z = i11;
+                            z = i10;
                             break;
                         }
                     }
-                    if (j.d(sVar, j.f16945d) || f10 != f13 || f11 != f12) {
-                        z = i11;
+                    if (j.d(sVar, j.f17445d) || f10 != f13 || f11 != f12) {
+                        z = i10;
                         break;
                     }
-                    float[] fArr9 = d.f16911a;
-                    qVar = d.f16915e;
+                    float[] fArr9 = d.f17411a;
+                    qVar = d.f17415e;
                     for (d9 = 0.0d; d9 <= 1.0d; d9 += 0.00392156862745098d) {
-                        if (Math.abs(iVar.h(d9) - qVar.k.h(d9)) <= 0.001d || Math.abs(iVar2.h(d9) - qVar.f16969n.h(d9)) > 0.001d) {
-                            z = i11;
+                        if (Math.abs(iVar.i(d9) - qVar.k.i(d9)) <= 0.001d || Math.abs(iVar2.i(d9) - qVar.f17469n.i(d9)) > 0.001d) {
+                            z = i10;
                             break;
                         }
                     }
                 }
-                this.f16972q = z;
+                this.f17472q = z;
                 return;
             }
             f13 = 0.0f;
-            int i14 = (f10 > f13 ? 1 : (f10 == f13 ? 0 : -1));
-            if (i10 != 0) {
-                fArr3 = d.f16911a;
+            int i13 = (f10 > f13 ? 1 : (f10 == f13 ? 0 : -1));
+            if (i7 != 0) {
+                fArr3 = d.f17411a;
                 if (fArr4 == fArr3) {
-                    i12 = i11;
+                    i11 = i10;
                     while (true) {
-                        if (i12 < 6) {
-                            if (Float.compare(fArr4[i12], fArr3[i12]) != 0) {
+                        if (i11 < 6) {
+                            if (Float.compare(fArr4[i11], fArr3[i11]) != 0) {
                             }
-                            i12++;
+                            i11++;
                         } else {
-                            if (j.d(sVar, j.f16945d)) {
+                            if (j.d(sVar, j.f17445d)) {
                                 break;
                             }
-                            float[] fArr10 = d.f16911a;
-                            qVar = d.f16915e;
+                            float[] fArr10 = d.f17411a;
+                            qVar = d.f17415e;
                             while (d9 <= 1.0d) {
-                                if (Math.abs(iVar.h(d9) - qVar.k.h(d9)) <= 0.001d) {
+                                if (Math.abs(iVar.i(d9) - qVar.k.i(d9)) <= 0.001d) {
                                 }
                             }
                         }
-                        z = i11;
+                        z = i10;
                         break;
                     }
                 }
-                if (j.d(sVar, j.f16945d)) {
-                    z = i11;
+                if (j.d(sVar, j.f17445d)) {
+                    z = i10;
                     break;
                 }
-                float[] fArr11 = d.f16911a;
-                qVar = d.f16915e;
+                float[] fArr11 = d.f17411a;
+                qVar = d.f17415e;
                 while (d9 <= 1.0d) {
-                    if (Math.abs(iVar.h(d9) - qVar.k.h(d9)) <= 0.001d) {
+                    if (Math.abs(iVar.i(d9) - qVar.k.i(d9)) <= 0.001d) {
                     }
-                    z = i11;
+                    z = i10;
                 }
             }
-            this.f16972q = z;
+            this.f17472q = z;
             return;
         }
         throw new IllegalArgumentException("Invalid range: min=" + f10 + ", max=" + f11 + "; min must be strictly < max");
     }
 
     /* JADX WARN: Illegal instructions before constructor call */
-    public q(String str, float[] fArr, s sVar, final double d9, float f10, float f11, int i10) {
+    public q(String str, float[] fArr, s sVar, final double d9, float f10, float f11, int i7) {
         i iVar;
-        i iVar2 = f16960r;
+        i iVar2 = f17460r;
         if (d9 == 1.0d) {
             iVar = iVar2;
         } else {
-            final int i11 = 0;
+            final int i10 = 0;
             iVar = new i() { // from class: a1.n
                 @Override // p002a1.i
-                public final double h(double d10) {
-                    switch (i11) {
+                public final double i(double d10) {
+                    switch (i10) {
                         case 0:
                             if (d10 < 0.0d) {
                                 d10 = 0.0d;
@@ -725,11 +725,11 @@ public final class q extends c {
             };
         }
         if (d9 != 1.0d) {
-            final int i12 = 1;
+            final int i11 = 1;
             iVar2 = new i() { // from class: a1.n
                 @Override // p002a1.i
-                public final double h(double d10) {
-                    switch (i12) {
+                public final double i(double d10) {
+                    switch (i11) {
                         case 0:
                             if (d10 < 0.0d) {
                                 d10 = 0.0d;
@@ -744,6 +744,6 @@ public final class q extends c {
                 }
             };
         }
-        this(str, fArr, sVar, null, iVar, iVar2, f10, f11, new r(d9, 1.0d, 0.0d, 0.0d, 0.0d), i10);
+        this(str, fArr, sVar, null, iVar, iVar2, f10, f11, new r(d9, 1.0d, 0.0d, 0.0d, 0.0d), i7);
     }
 }

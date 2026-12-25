@@ -18,7 +18,7 @@ import java.util.Iterator;
 import java.util.List;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ViewTreeStatusObservable {
     private static final String TAG = "SA.ViewTreeStatusObservable";
@@ -297,8 +297,8 @@ public class ViewTreeStatusObservable {
             if (view instanceof ViewGroup) {
                 ViewGroup viewGroup = (ViewGroup) view;
                 int childCount = viewGroup.getChildCount();
-                for (int i10 = 0; i10 < childCount; i10++) {
-                    View childAt = viewGroup.getChildAt(i10);
+                for (int i7 = 0; i7 < childCount; i7++) {
+                    View childAt = viewGroup.getChildAt(i7);
                     if (childAt != null) {
                         traverseNode(childAt, sparseArray, map, map2);
                     }

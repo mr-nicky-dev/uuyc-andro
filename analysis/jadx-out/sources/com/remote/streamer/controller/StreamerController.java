@@ -1,29 +1,29 @@
 package com.remote.streamer.controller;
 
-import Oe.k;
+import Qe.k;
 import com.remote.streamer.model.AudioCaptureConfig;
 import com.remote.streamer.model.AudioRendererConfig;
 import com.remote.streamer.model.IceNetworkConfig;
 import com.remote.streamer.model.StreamerRoomConfig;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class StreamerController {
     private Delegate delegate;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface Delegate {
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class DefaultImpls {
             @Deprecated
-            public static void onConnectionError(Delegate delegate, long j, int i10) {
-                Delegate.super.onConnectionError(j, i10);
+            public static void onConnectionError(Delegate delegate, long j, int i7) {
+                Delegate.super.onConnectionError(j, i7);
             }
 
             @Deprecated
-            public static void onConnectionState(Delegate delegate, long j, int i10, int i11) {
-                Delegate.super.onConnectionState(j, i10, i11);
+            public static void onConnectionState(Delegate delegate, long j, int i7, int i10) {
+                Delegate.super.onConnectionState(j, i7, i10);
             }
 
             @Deprecated
@@ -40,9 +40,9 @@ public abstract class StreamerController {
             }
 
             @Deprecated
-            public static void onFrameChange(Delegate delegate, long j, int i10, int i11, int i12, int i13, String str) {
+            public static void onFrameChange(Delegate delegate, long j, int i7, int i10, int i11, int i12, String str) {
                 k.e(str, "viewPortJson");
-                Delegate.super.onFrameChange(j, i10, i11, i12, i13, str);
+                Delegate.super.onFrameChange(j, i7, i10, i11, i12, str);
             }
 
             @Deprecated
@@ -88,9 +88,9 @@ public abstract class StreamerController {
             }
 
             @Deprecated
-            public static void onReceiveMediaTrack(Delegate delegate, long j, int i10, String str) {
+            public static void onReceiveMediaTrack(Delegate delegate, long j, int i7, String str) {
                 k.e(str, "mediaType");
-                Delegate.super.onReceiveMediaTrack(j, i10, str);
+                Delegate.super.onReceiveMediaTrack(j, i7, str);
             }
 
             @Deprecated
@@ -100,14 +100,14 @@ public abstract class StreamerController {
             }
 
             @Deprecated
-            public static void onRemoveMediaTrack(Delegate delegate, long j, int i10, String str) {
+            public static void onRemoveMediaTrack(Delegate delegate, long j, int i7, String str) {
                 k.e(str, "mediaType");
-                Delegate.super.onRemoveMediaTrack(j, i10, str);
+                Delegate.super.onRemoveMediaTrack(j, i7, str);
             }
 
             @Deprecated
-            public static void onRoomState(Delegate delegate, long j, int i10) {
-                Delegate.super.onRoomState(j, i10);
+            public static void onRoomState(Delegate delegate, long j, int i7) {
+                Delegate.super.onRoomState(j, i7);
             }
 
             @Deprecated
@@ -123,14 +123,14 @@ public abstract class StreamerController {
             }
         }
 
-        static /* synthetic */ void onConnectionState$default(Delegate delegate, long j, int i10, int i11, int i12, Object obj) {
+        static /* synthetic */ void onConnectionState$default(Delegate delegate, long j, int i7, int i10, int i11, Object obj) {
             if (obj != null) {
                 throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: onConnectionState");
             }
-            if ((i12 & 4) != 0) {
-                i11 = 0;
+            if ((i11 & 4) != 0) {
+                i10 = 0;
             }
-            delegate.onConnectionState(j, i10, i11);
+            delegate.onConnectionState(j, i7, i10);
         }
 
         default void onControllerPush(long j, String str) {
@@ -142,7 +142,7 @@ public abstract class StreamerController {
             k.e(str2, "eventData");
         }
 
-        default void onFrameChange(long j, int i10, int i11, int i12, int i13, String str) {
+        default void onFrameChange(long j, int i7, int i10, int i11, int i12, String str) {
             k.e(str, "viewPortJson");
         }
 
@@ -174,7 +174,7 @@ public abstract class StreamerController {
             k.e(bArr, "data");
         }
 
-        default void onReceiveMediaTrack(long j, int i10, String str) {
+        default void onReceiveMediaTrack(long j, int i7, String str) {
             k.e(str, "mediaType");
         }
 
@@ -182,7 +182,7 @@ public abstract class StreamerController {
             k.e(bArr, "data");
         }
 
-        default void onRemoveMediaTrack(long j, int i10, String str) {
+        default void onRemoveMediaTrack(long j, int i7, String str) {
             k.e(str, "mediaType");
         }
 
@@ -194,27 +194,27 @@ public abstract class StreamerController {
             k.e(bArr, "data");
         }
 
-        default void onConnectionError(long j, int i10) {
+        default void onConnectionError(long j, int i7) {
         }
 
-        default void onRoomState(long j, int i10) {
+        default void onRoomState(long j, int i7) {
         }
 
-        default void onConnectionState(long j, int i10, int i11) {
-        }
-    }
-
-    public final void OnConnectionError(long j, int i10) {
-        Delegate delegate = this.delegate;
-        if (delegate != null) {
-            delegate.onConnectionError(j, i10);
+        default void onConnectionState(long j, int i7, int i10) {
         }
     }
 
-    public final void OnConnectionState(long j, int i10, int i11) {
+    public final void OnConnectionError(long j, int i7) {
         Delegate delegate = this.delegate;
         if (delegate != null) {
-            delegate.onConnectionState(j, i10, i11);
+            delegate.onConnectionError(j, i7);
+        }
+    }
+
+    public final void OnConnectionState(long j, int i7, int i10) {
+        Delegate delegate = this.delegate;
+        if (delegate != null) {
+            delegate.onConnectionState(j, i7, i10);
         }
     }
 
@@ -283,11 +283,11 @@ public abstract class StreamerController {
         }
     }
 
-    public final void OnReceiveMediaTrack(long j, int i10, String str) {
+    public final void OnReceiveMediaTrack(long j, int i7, String str) {
         k.e(str, "mediaType");
         Delegate delegate = this.delegate;
         if (delegate != null) {
-            delegate.onReceiveMediaTrack(j, i10, str);
+            delegate.onReceiveMediaTrack(j, i7, str);
         }
     }
 
@@ -299,18 +299,18 @@ public abstract class StreamerController {
         }
     }
 
-    public final void OnRemoveMediaTrack(long j, int i10, String str) {
+    public final void OnRemoveMediaTrack(long j, int i7, String str) {
         k.e(str, "mediaType");
         Delegate delegate = this.delegate;
         if (delegate != null) {
-            delegate.onRemoveMediaTrack(j, i10, str);
+            delegate.onRemoveMediaTrack(j, i7, str);
         }
     }
 
-    public final void OnRoomState(long j, int i10) {
+    public final void OnRoomState(long j, int i7) {
         Delegate delegate = this.delegate;
         if (delegate != null) {
-            delegate.onRoomState(j, i10);
+            delegate.onRoomState(j, i7);
         }
     }
 
@@ -348,11 +348,11 @@ public abstract class StreamerController {
 
     public abstract long loginRoom(StreamerRoomConfig streamerRoomConfig);
 
-    public final void onFrameChange(long j, int i10, int i11, int i12, int i13, String str) {
+    public final void onFrameChange(long j, int i7, int i10, int i11, int i12, String str) {
         k.e(str, "viewPortJson");
         Delegate delegate = this.delegate;
         if (delegate != null) {
-            delegate.onFrameChange(j, i10, i11, i12, i13, str);
+            delegate.onFrameChange(j, i7, i10, i11, i12, str);
         }
     }
 
@@ -372,11 +372,11 @@ public abstract class StreamerController {
 
     public abstract int startAudioRender(long j, AudioRendererConfig audioRendererConfig);
 
-    public abstract int stopAudioCapture(long j, int i10);
+    public abstract int stopAudioCapture(long j, int i7);
 
-    public abstract int stopAudioRender(long j, int i10);
+    public abstract int stopAudioRender(long j, int i7);
 
-    public abstract int stopVideoRender(long j, int i10);
+    public abstract int stopVideoRender(long j, int i7);
 
     public abstract int switchIceNetwork(long j, IceNetworkConfig iceNetworkConfig);
 

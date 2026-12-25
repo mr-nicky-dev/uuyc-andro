@@ -1,24 +1,24 @@
 package com.remote.notification;
 
 import A0.AbstractC0055b;
-import Oe.k;
+import Qe.k;
 import android.content.Context;
 import com.netease.push.utils.NotifyMessage;
 import com.netease.pushclient.PushManager;
 import com.netease.pushservice.NgDefaultPushClientReceiver;
 import com.netease.uuremote.R;
-import p111ha.t;
-import p257rb.a;
+import p140ja.r;
+import p284tb.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class NgPushReceiver extends NgDefaultPushClientReceiver {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static NgPushReceiver f29494b;
+    public static NgPushReceiver f28710b;
 
     public NgPushReceiver() {
-        f29494b = this;
+        f28710b = this;
     }
 
     @Override // com.netease.pushservice.NgDefaultPushClientReceiver, com.netease.pushclient.PushClientReceiver
@@ -46,14 +46,14 @@ public final class NgPushReceiver extends NgDefaultPushClientReceiver {
     @Override // com.netease.pushservice.NgDefaultPushClientReceiver, com.netease.pushclient.PushClientReceiver
     public final void onGetNewToken(Context context, String str) {
         a.b("NgPushReceiver", "onGetNewToken");
-        a.b("NgPushReceiver", "token:" + t.c(str));
+        a.b("NgPushReceiver", "token:" + r.c(str));
     }
 
     @Override // com.netease.pushservice.NgDefaultPushClientReceiver, com.netease.pushclient.PushClientReceiver
     public final void onReceiveNotifyMessage(Context context, NotifyMessage notifyMessage) {
         String str = "onReceiveNotifyMessage：notifyMessage=" + notifyMessage;
         k.e(str, "message");
-        AbstractC0055b.u("[", a.f44651b, "][NgPushReceiver]", str);
+        AbstractC0055b.u("[", a.f46656b, "][NgPushReceiver]", str);
         super.onReceiveNotifyMessage(context, notifyMessage);
     }
 }

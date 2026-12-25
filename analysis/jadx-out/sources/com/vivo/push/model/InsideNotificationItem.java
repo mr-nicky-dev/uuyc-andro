@@ -1,6 +1,6 @@
 package com.vivo.push.model;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class InsideNotificationItem extends UPSNotificationMessage {
     private int mAppType;
@@ -16,8 +16,8 @@ public class InsideNotificationItem extends UPSNotificationMessage {
     private String mWindowPeriod;
 
     private int parsingNotifyStyle() {
-        int i10 = this.mDisplayStyle;
-        return ((i10 & 32) == 0 && (i10 & 16) != 0) ? 1 : 0;
+        int i7 = this.mDisplayStyle;
+        return ((i7 & 32) == 0 && (i7 & 16) != 0) ? 1 : 0;
     }
 
     public int getAppType() {
@@ -72,29 +72,29 @@ public class InsideNotificationItem extends UPSNotificationMessage {
         this.mNoShowOnForeground = true;
     }
 
-    public void setAppType(int i10) {
-        this.mAppType = i10;
+    public void setAppType(int i7) {
+        this.mAppType = i7;
     }
 
-    public void setDisplayStyle(int i10) {
-        this.mDisplayStyle = i10;
+    public void setDisplayStyle(int i7) {
+        this.mDisplayStyle = i7;
         this.mNotifyDisplayStatus = parsingNotifyStyle();
     }
 
-    public void setInnerPriority(int i10) {
-        this.mInnerPriority = i10;
+    public void setInnerPriority(int i7) {
+        this.mInnerPriority = i7;
     }
 
     public void setIsShowBigPicOnMobileNet(boolean z) {
         this.mIsShowBigPicOnMobileNet = z;
     }
 
-    public void setMessageBizType(int i10) {
-        this.mMessageBizType = i10;
+    public void setMessageBizType(int i7) {
+        this.mMessageBizType = i7;
     }
 
-    public void setMessageType(int i10) {
-        this.mMessageType = i10;
+    public void setMessageType(int i7) {
+        this.mMessageType = i7;
     }
 
     public void setReactPackage(String str) {

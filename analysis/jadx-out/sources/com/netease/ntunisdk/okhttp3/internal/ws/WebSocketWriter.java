@@ -88,7 +88,7 @@ final class WebSocketWriter {
         this.maskCursor = z ? new Buffer.UnsafeCursor() : null;
     }
 
-    private void writeControlFrame(int i10, ByteString byteString) throws IOException {
+    private void writeControlFrame(int i7, ByteString byteString) throws IOException {
         if (this.writerClosed) {
             throw new IOException("closed");
         }
@@ -96,7 +96,7 @@ final class WebSocketWriter {
         if (size > 125) {
             throw new IllegalArgumentException("Payload size must be less than or equal to 125");
         }
-        this.sinkBuffer.writeByte(i10 | 128);
+        this.sinkBuffer.writeByte(i7 | 128);
         if (this.isClient) {
             this.sinkBuffer.writeByte(size | 128);
             this.random.nextBytes(this.maskKey);
@@ -116,27 +116,27 @@ final class WebSocketWriter {
         this.sink.flush();
     }
 
-    public Sink newMessageSink(int i10, long j) {
+    public Sink newMessageSink(int i7, long j) {
         if (this.activeWriter) {
             throw new IllegalStateException("Another message writer is active. Did you call close()?");
         }
         this.activeWriter = true;
         FrameSink frameSink = this.frameSink;
-        frameSink.formatOpcode = i10;
+        frameSink.formatOpcode = i7;
         frameSink.contentLength = j;
         frameSink.isFirstFrame = true;
         frameSink.closed = false;
         return frameSink;
     }
 
-    public void writeClose(int i10, ByteString byteString) throws IOException {
+    public void writeClose(int i7, ByteString byteString) throws IOException {
         ByteString byteString2 = ByteString.EMPTY;
-        if (i10 != 0 || byteString != null) {
-            if (i10 != 0) {
-                WebSocketProtocol.validateCloseCode(i10);
+        if (i7 != 0 || byteString != null) {
+            if (i7 != 0) {
+                WebSocketProtocol.validateCloseCode(i7);
             }
             Buffer buffer = new Buffer();
-            buffer.writeShort(i10);
+            buffer.writeShort(i7);
             if (byteString != null) {
                 buffer.write(byteString);
             }
@@ -149,25 +149,25 @@ final class WebSocketWriter {
         }
     }
 
-    public void writeMessageFrame(int i10, long j, boolean z, boolean z2) throws IOException {
+    public void writeMessageFrame(int i7, long j, boolean z, boolean z2) throws IOException {
         if (this.writerClosed) {
             throw new IOException("closed");
         }
         if (!z) {
-            i10 = 0;
+            i7 = 0;
         }
         if (z2) {
-            i10 |= 128;
+            i7 |= 128;
         }
-        this.sinkBuffer.writeByte(i10);
-        int i11 = this.isClient ? 128 : 0;
+        this.sinkBuffer.writeByte(i7);
+        int i10 = this.isClient ? 128 : 0;
         if (j <= 125) {
-            this.sinkBuffer.writeByte(((int) j) | i11);
+            this.sinkBuffer.writeByte(((int) j) | i10);
         } else if (j <= 65535) {
-            this.sinkBuffer.writeByte(i11 | ConstProp.NT_SHARE_TYPE_XIAN_LIAO);
+            this.sinkBuffer.writeByte(i10 | ConstProp.NT_SHARE_TYPE_XIAN_LIAO);
             this.sinkBuffer.writeShort((int) j);
         } else {
-            this.sinkBuffer.writeByte(i11 | 127);
+            this.sinkBuffer.writeByte(i10 | 127);
             this.sinkBuffer.writeLong(j);
         }
         if (this.isClient) {

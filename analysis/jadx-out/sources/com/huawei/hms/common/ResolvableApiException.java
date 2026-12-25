@@ -7,7 +7,7 @@ import android.content.IntentSender;
 import com.huawei.hms.common.internal.ResponseErrorCode;
 import com.huawei.hms.support.api.client.Status;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ResolvableApiException extends ApiException {
     public ResolvableApiException(Status status) {
@@ -22,8 +22,8 @@ public class ResolvableApiException extends ApiException {
         return this.mStatus.getResolutionIntent();
     }
 
-    public void startResolutionForResult(Activity activity, int i10) throws IntentSender.SendIntentException {
-        this.mStatus.startResolutionForResult(activity, i10);
+    public void startResolutionForResult(Activity activity, int i7) throws IntentSender.SendIntentException {
+        this.mStatus.startResolutionForResult(activity, i7);
     }
 
     public ResolvableApiException(ResponseErrorCode responseErrorCode) {

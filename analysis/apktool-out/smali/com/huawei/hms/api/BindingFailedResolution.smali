@@ -1,6 +1,6 @@
 .class public Lcom/huawei/hms/api/BindingFailedResolution;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/huawei/hms/activity/IBridgeActivityDelegate;
@@ -1258,7 +1258,7 @@
     .line 53
     .line 54
     .line 55
-    invoke-static {v1, v2, v0}, Lc0/c0;->q(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {v1, v2, v0}, LZ/a;->u(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     .line 56
     .line 57

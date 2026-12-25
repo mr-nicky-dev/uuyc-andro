@@ -7,21 +7,21 @@ import android.content.Intent;
 import android.util.Log;
 import com.netease.push.utils.NotifyMessage;
 import com.sensorsdata.analytics.android.sdk.aop.push.PushAutoTrackHelper;
-import p109h8.e;
+import p112h8.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PushClientReceiver extends BroadcastReceiver {
     private static final String TAG = "NGPush_PushClientReceiver";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final /* synthetic */ int f28020a = 0;
+    public static final /* synthetic */ int f27236a = 0;
     private Class<?> m_clazzImpl;
     private Object m_instImpl;
 
     public PushClientReceiver() {
         try {
-            int i10 = PushClientReceiverImpl.DEFAULT_NO_REPEAT_INTERVAL;
+            int i7 = PushClientReceiverImpl.DEFAULT_NO_REPEAT_INTERVAL;
             this.m_clazzImpl = PushClientReceiverImpl.class;
             this.m_instImpl = PushClientReceiverImpl.class.newInstance();
             this.m_clazzImpl.getMethod("setCallback", Object.class).invoke(this.m_instImpl, this);

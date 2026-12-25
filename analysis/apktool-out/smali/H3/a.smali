@@ -1,6 +1,6 @@
 .class public final LH3/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LG3/a;
@@ -11,15 +11,15 @@
     .locals 0
 
     .line 1
-    new-instance p1, LF3/k;
+    new-instance p1, LF3/j;
 
     .line 2
     .line 3
-    sget-object p2, Lze/s;->a:Lze/s;
+    sget-object p2, LBe/t;->a:LBe/t;
 
     .line 4
     .line 5
-    invoke-direct {p1, p2}, LF3/k;-><init>(Ljava/util/List;)V
+    invoke-direct {p1, p2}, LF3/j;-><init>(Ljava/util/List;)V
 
     .line 6
     .line 7

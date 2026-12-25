@@ -1,41 +1,40 @@
 package com.remote.app.ui.fragment.screen.toolbar;
 
-import A9.m;
-import B9.H;
-import C0.k0;
-import Oe.k;
-import Z4.b;
+import A9.c;
+import Ae.j;
+import C0.q0;
+import E9.C0380c0;
+import Qe.k;
+import U3.f;
 import android.content.Context;
 import android.os.Bundle;
 import android.view.View;
 import androidx.compose.ui.platform.ComposeView;
-import p004a3.C;
-import p029be.d;
-import p029be.e;
-import p179m5.a;
-import p275t3.t;
-import p357ye.i;
+import p004a3.B;
+import p059de.d;
+import p059de.e;
+import p277t3.t;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class FloatWindowSettingsFragment extends ToolbarBaseFragment {
     public static final /* synthetic */ int k = 0;
-    public final Object j = a.J(i.f48730c, new m(this, new H(13, this), 29));
+    public final Object j = f.I(j.f1684c, new C0380c0(0, this, new c(14, this)));
 
     @Override // com.remote.app.ui.fragment.screen.toolbar.ToolbarBaseFragment, com.remote.provider.BlinkFragment, com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public void onViewCreated(View view, Bundle bundle) {
         k.e(view, "view");
         super.onViewCreated(view, bundle);
         t tVar = new t();
-        d dVar = d.f21882a;
+        d dVar = d.f33103a;
         tVar.J(new e(view));
         tVar.A(200L);
         setEnterTransition(tVar);
-        C cJ = b.j(this);
+        B bM = Qf.d.m(this);
         Context context = view.getContext();
         k.d(context, "getContext(...)");
         ComposeView composeView = new ComposeView(context, null, 6);
-        composeView.setContent(new N0.e(956008760, new k0(5, this, cJ), true));
-        v(composeView);
+        composeView.setContent(new N0.e(956008760, new q0(4, this, bM), true));
+        t(composeView);
     }
 }

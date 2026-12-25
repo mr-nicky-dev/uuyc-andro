@@ -1,10 +1,10 @@
 .class public final Lcom/remote/proto/DrawToggleSendResp;
 .super Lcom/remote/proto/SendRpcResponse;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final m:I
+.field public final c:I
 
 
 # direct methods
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    iput p3, p0, Lcom/remote/proto/DrawToggleSendResp;->m:I
+    iput p3, p0, Lcom/remote/proto/DrawToggleSendResp;->c:I
 
     .line 5
     .line 6
@@ -26,31 +26,31 @@
 
 
 # virtual methods
-.method public final Q()Lbc/k6;
+.method public final K0()Ldc/k6;
     .locals 6
 
     .line 1
-    new-instance v0, Lbc/k6;
+    new-instance v0, Ldc/k6;
 
     .line 2
     .line 3
-    new-instance v4, Lbc/O1;
+    new-instance v4, Ldc/O1;
 
     .line 4
     .line 5
-    new-instance v1, Lbc/W1;
+    new-instance v1, Ldc/W1;
 
     .line 6
     .line 7
-    iget v2, p0, Lcom/remote/proto/DrawToggleSendResp;->m:I
+    iget v2, p0, Lcom/remote/proto/DrawToggleSendResp;->c:I
 
     .line 8
     .line 9
-    sget-object v3, LUf/m;->d:LUf/m;
+    sget-object v3, LWf/m;->d:LWf/m;
 
     .line 10
     .line 11
-    invoke-direct {v1, v2, v3}, Lbc/W1;-><init>(ILUf/m;)V
+    invoke-direct {v1, v2, v3}, Ldc/W1;-><init>(ILWf/m;)V
 
     .line 12
     .line 13
@@ -62,7 +62,7 @@
     const/4 v3, 0x0
 
     .line 17
-    invoke-direct {v4, v3, v3, v1, v2}, Lbc/O1;-><init>(Lbc/S1;Lbc/I1;Lbc/W1;I)V
+    invoke-direct {v4, v3, v3, v1, v2}, Ldc/O1;-><init>(Ldc/S1;Ldc/I1;Ldc/W1;I)V
 
     .line 18
     .line 19
@@ -78,7 +78,7 @@
     const/4 v2, 0x0
 
     .line 25
-    invoke-direct/range {v0 .. v5}, Lbc/k6;-><init>(Lbc/q3;Lbc/E4;Lbc/I4;Lbc/O1;I)V
+    invoke-direct/range {v0 .. v5}, Ldc/k6;-><init>(Ldc/q3;Ldc/E4;Ldc/I4;Ldc/O1;I)V
 
     .line 26
     .line 27

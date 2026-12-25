@@ -12,47 +12,47 @@ import java.util.GregorianCalendar;
 import java.util.Locale;
 import java.util.concurrent.atomic.AtomicReference;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class Month implements Comparable<Month>, Parcelable {
     public static final Parcelable.Creator<Month> CREATOR = new k(0);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Calendar f23747a;
+    public final Calendar f22978a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f23748b;
+    public final int f22979b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final int f23749c;
+    public final int f22980c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final int f23750d;
+    public final int f22981d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final int f23751e;
+    public final int f22982e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final long f23752f;
+    public final long f22983f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public String f23753g;
+    public String f22984g;
 
     public Month(Calendar calendar) {
         calendar.set(5, 1);
         Calendar calendarA = r.a(calendar);
-        this.f23747a = calendarA;
-        this.f23748b = calendarA.get(2);
-        this.f23749c = calendarA.get(1);
-        this.f23750d = calendarA.getMaximum(7);
-        this.f23751e = calendarA.getActualMaximum(5);
-        this.f23752f = calendarA.getTimeInMillis();
+        this.f22978a = calendarA;
+        this.f22979b = calendarA.get(2);
+        this.f22980c = calendarA.get(1);
+        this.f22981d = calendarA.getMaximum(7);
+        this.f22982e = calendarA.getActualMaximum(5);
+        this.f22983f = calendarA.getTimeInMillis();
     }
 
-    public static Month a(int i10, int i11) {
+    public static Month a(int i7, int i10) {
         Calendar calendarC = r.c(null);
-        calendarC.set(1, i10);
-        calendarC.set(2, i11);
+        calendarC.set(1, i7);
+        calendarC.set(2, i10);
         return new Month(calendarC);
     }
 
@@ -63,28 +63,28 @@ final class Month implements Comparable<Month>, Parcelable {
     }
 
     public final String c() {
-        if (this.f23753g == null) {
-            long timeInMillis = this.f23747a.getTimeInMillis();
+        if (this.f22984g == null) {
+            long timeInMillis = this.f22978a.getTimeInMillis();
             Locale locale = Locale.getDefault();
-            AtomicReference atomicReference = r.f23784a;
+            AtomicReference atomicReference = r.f23015a;
             DateFormat instanceForSkeleton = DateFormat.getInstanceForSkeleton("yMMMM", locale);
             instanceForSkeleton.setTimeZone(TimeZone.getTimeZone("UTC"));
             instanceForSkeleton.setContext(DisplayContext.CAPITALIZATION_FOR_STANDALONE);
-            this.f23753g = instanceForSkeleton.format(new Date(timeInMillis));
+            this.f22984g = instanceForSkeleton.format(new Date(timeInMillis));
         }
-        return this.f23753g;
+        return this.f22984g;
     }
 
     @Override // java.lang.Comparable
     public final int compareTo(Month month) {
-        return this.f23747a.compareTo(month.f23747a);
+        return this.f22978a.compareTo(month.f22978a);
     }
 
     public final int d(Month month) {
-        if (!(this.f23747a instanceof GregorianCalendar)) {
+        if (!(this.f22978a instanceof GregorianCalendar)) {
             throw new IllegalArgumentException("Only Gregorian calendars are supported.");
         }
-        return (month.f23748b - this.f23748b) + ((month.f23749c - this.f23749c) * 12);
+        return (month.f22979b - this.f22979b) + ((month.f22980c - this.f22980c) * 12);
     }
 
     @Override // android.os.Parcelable
@@ -100,16 +100,16 @@ final class Month implements Comparable<Month>, Parcelable {
             return false;
         }
         Month month = (Month) obj;
-        return this.f23748b == month.f23748b && this.f23749c == month.f23749c;
+        return this.f22979b == month.f22979b && this.f22980c == month.f22980c;
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(new Object[]{Integer.valueOf(this.f23748b), Integer.valueOf(this.f23749c)});
+        return Arrays.hashCode(new Object[]{Integer.valueOf(this.f22979b), Integer.valueOf(this.f22980c)});
     }
 
     @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i10) {
-        parcel.writeInt(this.f23749c);
-        parcel.writeInt(this.f23748b);
+    public final void writeToParcel(Parcel parcel, int i7) {
+        parcel.writeInt(this.f22980c);
+        parcel.writeInt(this.f22979b);
     }
 }

@@ -4,7 +4,7 @@ import A0.AbstractC0055b;
 import com.huawei.hms.core.aidl.IMessageEntity;
 import com.huawei.hms.core.aidl.annotation.Packed;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ProfileReq implements IMessageEntity {
 
@@ -43,8 +43,8 @@ public class ProfileReq implements IMessageEntity {
         return this.type;
     }
 
-    public void setOperation(int i10) {
-        this.operation = i10;
+    public void setOperation(int i7) {
+        this.operation = i7;
     }
 
     public void setPkgName(String str) {
@@ -59,8 +59,8 @@ public class ProfileReq implements IMessageEntity {
         this.subjectId = str;
     }
 
-    public void setType(int i10) {
-        this.type = i10;
+    public void setType(int i7) {
+        this.type = i7;
     }
 
     public String toString() {

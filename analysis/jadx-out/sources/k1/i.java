@@ -1,50 +1,50 @@
 package k1;
 
-import B.C0110d;
-import X.C0907q;
+import B.C0079d;
+import X.C0935q;
 import X.H;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
-import p204o1.InterfaceC2258y;
-import p236q1.AbstractC2284f;
-import p236q1.AbstractC2291m;
-import p236q1.e0;
-import p236q1.r0;
+import p204o1.InterfaceC2284y;
+import p234q1.AbstractC2293f;
+import p234q1.AbstractC2300m;
+import p234q1.e0;
+import p234q1.r0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class i extends j {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final S0.o f39991c;
+    public final S0.o f40108c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final Cf.w f39992d;
+    public final Ef.w f40109d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final C0907q f39993e;
+    public final C0935q f40110e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public e0 f39994f;
+    public e0 f40111f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public k f39995g;
+    public k f40112g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public boolean f39996h;
+    public boolean f40113h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public boolean f39997i;
+    public boolean f40114i;
     public boolean j;
 
     public i(S0.o oVar) {
-        this.f39991c = oVar;
-        Cf.w wVar = new Cf.w((char) 0, 7);
-        wVar.f3606c = new long[2];
-        this.f39992d = wVar;
-        this.f39993e = new C0907q(2);
-        this.f39997i = true;
+        this.f40108c = oVar;
+        Ef.w wVar = new Ef.w((char) 0, 7);
+        wVar.f5966c = new long[2];
+        this.f40109d = wVar;
+        this.f40110e = new C0935q(2);
+        this.f40114i = true;
         this.j = true;
     }
 
@@ -89,34 +89,34 @@ public final class i extends j {
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
     @Override // k1.j
-    public final boolean a(C0907q c0907q, InterfaceC2258y interfaceC2258y, C0110d c0110d, boolean z) {
-        C0907q c0907q2;
-        Cf.w wVar;
+    public final boolean a(C0935q c0935q, InterfaceC2284y interfaceC2284y, C0079d c0079d, boolean z) {
+        C0935q c0935q2;
+        Ef.w wVar;
         Object obj;
         boolean z2;
         boolean z10;
         k kVar;
+        int i7;
         int i10;
-        int i11;
         boolean z11;
-        boolean zA = super.a(c0907q, interfaceC2258y, c0110d, z);
-        ?? F10 = this.f39991c;
+        boolean zA = super.a(c0935q, interfaceC2284y, c0079d, z);
+        ?? F10 = this.f40108c;
         boolean z12 = true;
-        if (F10.f12611n) {
+        if (F10.f12658n) {
             ?? eVar = 0;
             while (F10 != 0) {
                 if (F10 instanceof r0) {
-                    this.f39994f = AbstractC2284f.t((r0) F10, 16);
-                } else if ((F10.f12602c & 16) != 0 && (F10 instanceof AbstractC2291m)) {
-                    S0.o oVar = ((AbstractC2291m) F10).f43401p;
-                    int i12 = 0;
+                    this.f40111f = AbstractC2293f.t((r0) F10, 16);
+                } else if ((F10.f12649c & 16) != 0 && (F10 instanceof AbstractC2300m)) {
+                    S0.o oVar = ((AbstractC2300m) F10).f43874p;
+                    int i11 = 0;
                     F10 = F10;
                     eVar = eVar;
                     while (oVar != null) {
-                        if ((oVar.f12602c & 16) != 0) {
-                            i12++;
+                        if ((oVar.f12649c & 16) != 0) {
+                            i11++;
                             eVar = eVar;
-                            if (i12 == 1) {
+                            if (i11 == 1) {
                                 F10 = oVar;
                             } else {
                                 if (eVar == 0) {
@@ -129,169 +129,169 @@ public final class i extends j {
                                 eVar.b(oVar);
                             }
                         }
-                        oVar = oVar.f12605f;
+                        oVar = oVar.f12652f;
                         F10 = F10;
                         eVar = eVar;
                     }
-                    if (i12 == 1) {
+                    if (i11 == 1) {
                     }
                 }
-                F10 = AbstractC2284f.f(eVar);
+                F10 = AbstractC2293f.f(eVar);
             }
-            if (this.f39994f != null) {
-                int iH = c0907q.h();
-                int i13 = 0;
+            if (this.f40111f != null) {
+                int iH = c0935q.h();
+                int i12 = 0;
                 while (true) {
-                    c0907q2 = this.f39993e;
-                    wVar = this.f39992d;
-                    if (i13 >= iH) {
+                    c0935q2 = this.f40110e;
+                    wVar = this.f40109d;
+                    if (i12 >= iH) {
                         break;
                     }
-                    long jE = c0907q.e(i13);
-                    t tVar = (t) c0907q.i(i13);
-                    if (wVar.g(jE)) {
+                    long jE = c0935q.e(i12);
+                    t tVar = (t) c0935q.i(i12);
+                    if (wVar.h(jE)) {
                         boolean z13 = z12;
-                        long j = tVar.f40022g;
+                        long j = tVar.f40139g;
                         List list = tVar.k;
-                        long j10 = tVar.f40018c;
+                        long j10 = tVar.f40135c;
                         if ((((j & 9223372034707292159L) + 36028792732385279L) & (-9223372034707292160L)) == 0 && (((j10 & 9223372034707292159L) + 36028792732385279L) & (-9223372034707292160L)) == 0) {
                             z11 = z13;
-                            p370ze.s sVar = p370ze.s.f49141a;
-                            ArrayList arrayList = new ArrayList((list == null ? sVar : list).size());
+                            Be.t tVar2 = Be.t.f2604a;
+                            ArrayList arrayList = new ArrayList((list == null ? tVar2 : list).size());
                             if (list == null) {
-                                list = sVar;
+                                list = tVar2;
                             }
                             int size = list.size();
-                            int i14 = 0;
-                            while (i14 < size) {
-                                int i15 = size;
-                                C2148c c2148c = (C2148c) list.get(i14);
+                            int i13 = 0;
+                            while (i13 < size) {
+                                int i14 = size;
+                                C2143c c2143c = (C2143c) list.get(i13);
                                 long j11 = jE;
                                 List list2 = list;
-                                long j12 = c2148c.f39972b;
+                                long j12 = c2143c.f40089b;
                                 if ((((j12 & 9223372034707292159L) + 36028792732385279L) & (-9223372034707292160L)) == 0) {
-                                    long j13 = c2148c.f39971a;
-                                    e0 e0Var = this.f39994f;
-                                    Oe.k.b(e0Var);
-                                    arrayList.add(new C2148c(j13, e0Var.i1(interfaceC2258y, j12), c2148c.f39973c));
+                                    long j13 = c2143c.f40088a;
+                                    e0 e0Var = this.f40111f;
+                                    Qe.k.b(e0Var);
+                                    arrayList.add(new C2143c(j13, e0Var.i1(interfaceC2284y, j12), c2143c.f40090c));
                                 }
-                                i14++;
+                                i13++;
                                 list = list2;
-                                size = i15;
+                                size = i14;
                                 jE = j11;
                                 tVar = tVar;
                             }
                             long j14 = jE;
-                            e0 e0Var2 = this.f39994f;
-                            Oe.k.b(e0Var2);
-                            long jI1 = e0Var2.i1(interfaceC2258y, j);
-                            e0 e0Var3 = this.f39994f;
-                            Oe.k.b(e0Var3);
-                            t tVar2 = new t(tVar.f40016a, tVar.f40017b, e0Var3.i1(interfaceC2258y, j10), tVar.f40019d, tVar.f40020e, tVar.f40021f, jI1, tVar.f40023h, tVar.f40024i, arrayList, tVar.j, tVar.f40025l);
-                            t tVar3 = tVar.f40028o;
-                            if (tVar3 == null) {
-                                tVar3 = tVar;
+                            e0 e0Var2 = this.f40111f;
+                            Qe.k.b(e0Var2);
+                            long jI1 = e0Var2.i1(interfaceC2284y, j);
+                            e0 e0Var3 = this.f40111f;
+                            Qe.k.b(e0Var3);
+                            t tVar3 = new t(tVar.f40133a, tVar.f40134b, e0Var3.i1(interfaceC2284y, j10), tVar.f40136d, tVar.f40137e, tVar.f40138f, jI1, tVar.f40140h, tVar.f40141i, arrayList, tVar.j, tVar.f40142l);
+                            t tVar4 = tVar.f40145o;
+                            if (tVar4 == null) {
+                                tVar4 = tVar;
                             }
-                            tVar2.f40028o = tVar3;
-                            t tVar4 = tVar.f40028o;
-                            if (tVar4 != null) {
-                                tVar = tVar4;
+                            tVar3.f40145o = tVar4;
+                            t tVar5 = tVar.f40145o;
+                            if (tVar5 != null) {
+                                tVar = tVar5;
                             }
-                            tVar2.f40028o = tVar;
-                            c0907q2.f(j14, tVar2);
+                            tVar3.f40145o = tVar;
+                            c0935q2.f(j14, tVar3);
                         } else {
                             z11 = z13;
                         }
                     } else {
                         z11 = z12;
                     }
-                    i13++;
+                    i12++;
                     z12 = z11;
                     iH = iH;
                     zA = zA;
                 }
                 boolean z14 = zA;
                 boolean z15 = z12;
-                if (c0907q2.d()) {
-                    wVar.f3605b = 0;
-                    this.f39998a.h();
+                if (c0935q2.d()) {
+                    wVar.f5965b = 0;
+                    this.f40115a.h();
                     return z15;
                 }
-                int i16 = wVar.f3605b;
+                int i15 = wVar.f5965b;
                 while (true) {
-                    i16--;
-                    if (-1 >= i16) {
+                    i15--;
+                    if (-1 >= i15) {
                         break;
                     }
-                    if (c0907q.c(((long[]) wVar.f3606c)[i16]) < 0 && i16 < (i11 = wVar.f3605b)) {
-                        int i17 = i11 - 1;
-                        int i18 = i16;
-                        while (i18 < i17) {
-                            long[] jArr = (long[]) wVar.f3606c;
-                            int i19 = i18 + 1;
-                            jArr[i18] = jArr[i19];
-                            i18 = i19;
+                    if (c0935q.c(((long[]) wVar.f5966c)[i15]) < 0 && i15 < (i10 = wVar.f5965b)) {
+                        int i16 = i10 - 1;
+                        int i17 = i15;
+                        while (i17 < i16) {
+                            long[] jArr = (long[]) wVar.f5966c;
+                            int i18 = i17 + 1;
+                            jArr[i17] = jArr[i18];
+                            i17 = i18;
                         }
-                        wVar.f3605b--;
+                        wVar.f5965b--;
                     }
                 }
-                ArrayList arrayList2 = new ArrayList(c0907q2.h());
-                int iH2 = c0907q2.h();
-                for (int i20 = 0; i20 < iH2; i20++) {
-                    arrayList2.add(c0907q2.i(i20));
+                ArrayList arrayList2 = new ArrayList(c0935q2.h());
+                int iH2 = c0935q2.h();
+                for (int i19 = 0; i19 < iH2; i19++) {
+                    arrayList2.add(c0935q2.i(i19));
                 }
-                k kVar2 = new k(arrayList2, c0110d);
+                k kVar2 = new k(arrayList2, c0079d);
                 int size2 = arrayList2.size();
-                int i21 = 0;
+                int i20 = 0;
                 while (true) {
-                    if (i21 >= size2) {
+                    if (i20 >= size2) {
                         obj = null;
                         break;
                     }
-                    obj = arrayList2.get(i21);
-                    if (c0110d.c(((t) obj).f40016a)) {
+                    obj = arrayList2.get(i20);
+                    if (c0079d.b(((t) obj).f40133a)) {
                         break;
                     }
-                    i21++;
+                    i20++;
                 }
-                t tVar5 = (t) obj;
-                if (tVar5 != null) {
-                    boolean z16 = tVar5.f40019d;
+                t tVar6 = (t) obj;
+                if (tVar6 != null) {
+                    boolean z16 = tVar6.f40136d;
                     if (z) {
                         z2 = false;
-                        if (!this.f39997i && (z16 || tVar5.f40023h)) {
-                            e0 e0Var4 = this.f39994f;
-                            Oe.k.b(e0Var4);
-                            long j15 = e0Var4.f42619c;
-                            long j16 = tVar5.f40018c;
+                        if (!this.f40114i && (z16 || tVar6.f40140h)) {
+                            e0 e0Var4 = this.f40111f;
+                            Qe.k.b(e0Var4);
+                            long j15 = e0Var4.f43017c;
+                            long j16 = tVar6.f40135c;
                             float fIntBitsToFloat = Float.intBitsToFloat((int) (j16 >> 32));
                             float fIntBitsToFloat2 = Float.intBitsToFloat((int) (j16 & 4294967295L));
-                            int i22 = (int) (j15 >> 32);
-                            this.f39997i = !((fIntBitsToFloat2 > ((float) ((int) (j15 & 4294967295L))) ? z15 : false) | (fIntBitsToFloat > ((float) i22) ? z15 : false) | (fIntBitsToFloat < 0.0f ? z15 : false) | (fIntBitsToFloat2 < 0.0f ? z15 : false));
+                            int i21 = (int) (j15 >> 32);
+                            this.f40114i = !((fIntBitsToFloat2 > ((float) ((int) (j15 & 4294967295L))) ? z15 : false) | (fIntBitsToFloat > ((float) i21) ? z15 : false) | (fIntBitsToFloat < 0.0f ? z15 : false) | (fIntBitsToFloat2 < 0.0f ? z15 : false));
                         }
                     } else {
                         z2 = false;
-                        this.f39997i = false;
+                        this.f40114i = false;
                     }
-                    boolean z17 = this.f39997i;
-                    boolean z18 = this.f39996h;
-                    if (z17 == z18 || !((i10 = kVar2.f40004e) == 3 || i10 == 4 || i10 == 5)) {
-                        int i23 = kVar2.f40004e;
-                        if (i23 == 4 && z18 && !this.j) {
-                            kVar2.f40004e = 3;
-                        } else if (i23 == 5 && z17 && z16) {
-                            kVar2.f40004e = 3;
+                    boolean z17 = this.f40114i;
+                    boolean z18 = this.f40113h;
+                    if (z17 == z18 || !((i7 = kVar2.f40121e) == 3 || i7 == 4 || i7 == 5)) {
+                        int i22 = kVar2.f40121e;
+                        if (i22 == 4 && z18 && !this.j) {
+                            kVar2.f40121e = 3;
+                        } else if (i22 == 5 && z17 && z16) {
+                            kVar2.f40121e = 3;
                         }
                     } else {
-                        kVar2.f40004e = z17 ? 4 : 5;
+                        kVar2.f40121e = z17 ? 4 : 5;
                     }
                 } else {
                     z2 = false;
                 }
-                if (!z14 && kVar2.f40004e == 3 && (kVar = this.f39995g) != null) {
-                    ?? r4 = kVar.f40000a;
+                if (!z14 && kVar2.f40121e == 3 && (kVar = this.f40112g) != null) {
+                    ?? r4 = kVar.f40117a;
                     int size3 = r4.size();
-                    ?? r5 = kVar2.f40000a;
+                    ?? r5 = kVar2.f40117a;
                     if (size3 != r5.size()) {
                         z10 = z15;
                         break;
@@ -303,7 +303,7 @@ public final class i extends j {
                             z10 = z2;
                             break;
                         }
-                        if (!Y0.b.c(((t) r4.get(r10)).f40018c, ((t) r5.get(r10)).f40018c)) {
+                        if (!Y0.b.c(((t) r4.get(r10)).f40135c, ((t) r5.get(r10)).f40135c)) {
                             z10 = z15;
                             break;
                         }
@@ -313,7 +313,7 @@ public final class i extends j {
                     z10 = z15;
                     break;
                 }
-                this.f39995g = kVar2;
+                this.f40112g = kVar2;
                 return z10;
             }
         }
@@ -322,27 +322,27 @@ public final class i extends j {
 
     /* JADX WARN: Type inference failed for: r1v1, types: [java.lang.Object, java.util.List] */
     @Override // k1.j
-    public final void b(C0110d c0110d) {
-        super.b(c0110d);
-        k kVar = this.f39995g;
+    public final void b(C0079d c0079d) {
+        super.b(c0079d);
+        k kVar = this.f40112g;
         if (kVar == null) {
             return;
         }
-        this.f39996h = this.f39997i;
-        ?? r4 = kVar.f40000a;
+        this.f40113h = this.f40114i;
+        ?? r4 = kVar.f40117a;
         int size = ((Collection) r4).size();
-        for (int i10 = 0; i10 < size; i10++) {
-            t tVar = (t) r4.get(i10);
-            boolean z = tVar.f40019d;
-            long j = tVar.f40016a;
-            boolean zC = c0110d.c(j);
-            boolean z2 = this.f39997i;
-            if ((!z && !zC) || (!z && !z2)) {
-                this.f39992d.p(j);
+        for (int i7 = 0; i7 < size; i7++) {
+            t tVar = (t) r4.get(i7);
+            boolean z = tVar.f40136d;
+            long j = tVar.f40133a;
+            boolean zB = c0079d.b(j);
+            boolean z2 = this.f40114i;
+            if ((!z && !zB) || (!z && !z2)) {
+                this.f40109d.p(j);
             }
         }
-        this.f39997i = false;
-        this.j = kVar.f40004e == 5;
+        this.f40114i = false;
+        this.j = kVar.f40121e == 5;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -370,27 +370,27 @@ public final class i extends j {
     /* JADX WARN: Type inference failed for: r3v8, types: [H0.e] */
     /* JADX WARN: Type inference failed for: r4v4 */
     public final void c() {
-        H0.e eVar = this.f39998a;
-        Object[] objArr = eVar.f6898a;
-        int i10 = eVar.f6900c;
-        for (int i11 = 0; i11 < i10; i11++) {
-            ((i) objArr[i11]).c();
+        H0.e eVar = this.f40115a;
+        Object[] objArr = eVar.f7373a;
+        int i7 = eVar.f7375c;
+        for (int i10 = 0; i10 < i7; i10++) {
+            ((i) objArr[i10]).c();
         }
-        ?? F10 = this.f39991c;
+        ?? F10 = this.f40108c;
         ?? eVar2 = 0;
         while (F10 != 0) {
             if (F10 instanceof r0) {
-                ((r0) F10).J();
-            } else if ((F10.f12602c & 16) != 0 && (F10 instanceof AbstractC2291m)) {
-                S0.o oVar = ((AbstractC2291m) F10).f43401p;
-                int i12 = 0;
+                ((r0) F10).L();
+            } else if ((F10.f12649c & 16) != 0 && (F10 instanceof AbstractC2300m)) {
+                S0.o oVar = ((AbstractC2300m) F10).f43874p;
+                int i11 = 0;
                 F10 = F10;
                 eVar2 = eVar2;
                 while (oVar != null) {
-                    if ((oVar.f12602c & 16) != 0) {
-                        i12++;
+                    if ((oVar.f12649c & 16) != 0) {
+                        i11++;
                         eVar2 = eVar2;
-                        if (i12 == 1) {
+                        if (i11 == 1) {
                             F10 = oVar;
                         } else {
                             if (eVar2 == 0) {
@@ -403,14 +403,14 @@ public final class i extends j {
                             eVar2.b(oVar);
                         }
                     }
-                    oVar = oVar.f12605f;
+                    oVar = oVar.f12652f;
                     F10 = F10;
                     eVar2 = eVar2;
                 }
-                if (i12 == 1) {
+                if (i11 == 1) {
                 }
             }
-            F10 = AbstractC2284f.f(eVar2);
+            F10 = AbstractC2293f.f(eVar2);
         }
     }
 
@@ -438,33 +438,33 @@ public final class i extends j {
     /* JADX WARN: Type inference failed for: r8v6, types: [H0.e] */
     /* JADX WARN: Type inference failed for: r8v8 */
     /* JADX WARN: Type inference failed for: r8v9 */
-    public final boolean d(C0110d c0110d) {
-        C0907q c0907q = this.f39993e;
+    public final boolean d(C0079d c0079d) {
+        C0935q c0935q = this.f40110e;
         boolean z = false;
         z = false;
-        if (!c0907q.d()) {
-            S0.o oVar = this.f39991c;
-            if (oVar.f12611n) {
-                k kVar = this.f39995g;
-                Oe.k.b(kVar);
-                e0 e0Var = this.f39994f;
-                Oe.k.b(e0Var);
-                long j = e0Var.f42619c;
+        if (!c0935q.d()) {
+            S0.o oVar = this.f40108c;
+            if (oVar.f12658n) {
+                k kVar = this.f40112g;
+                Qe.k.b(kVar);
+                e0 e0Var = this.f40111f;
+                Qe.k.b(e0Var);
+                long j = e0Var.f43017c;
                 ?? F10 = oVar;
                 ?? eVar = 0;
                 while (F10 != 0) {
                     if (F10 instanceof r0) {
-                        ((r0) F10).u(kVar, l.f40007c, j);
-                    } else if ((F10.f12602c & 16) != 0 && (F10 instanceof AbstractC2291m)) {
-                        S0.o oVar2 = ((AbstractC2291m) F10).f43401p;
-                        int i10 = 0;
+                        ((r0) F10).w(kVar, l.f40124c, j);
+                    } else if ((F10.f12649c & 16) != 0 && (F10 instanceof AbstractC2300m)) {
+                        S0.o oVar2 = ((AbstractC2300m) F10).f43874p;
+                        int i7 = 0;
                         F10 = F10;
                         eVar = eVar;
                         while (oVar2 != null) {
-                            if ((oVar2.f12602c & 16) != 0) {
-                                i10++;
+                            if ((oVar2.f12649c & 16) != 0) {
+                                i7++;
                                 eVar = eVar;
-                                if (i10 == 1) {
+                                if (i7 == 1) {
                                     F10 = oVar2;
                                 } else {
                                     if (eVar == 0) {
@@ -477,29 +477,29 @@ public final class i extends j {
                                     eVar.b(oVar2);
                                 }
                             }
-                            oVar2 = oVar2.f12605f;
+                            oVar2 = oVar2.f12652f;
                             F10 = F10;
                             eVar = eVar;
                         }
-                        if (i10 == 1) {
+                        if (i7 == 1) {
                         }
                     }
-                    F10 = AbstractC2284f.f(eVar);
+                    F10 = AbstractC2293f.f(eVar);
                 }
-                if (oVar.f12611n) {
-                    H0.e eVar2 = this.f39998a;
-                    Object[] objArr = eVar2.f6898a;
-                    int i11 = eVar2.f6900c;
-                    for (int i12 = 0; i12 < i11; i12++) {
-                        ((i) objArr[i12]).d(c0110d);
+                if (oVar.f12658n) {
+                    H0.e eVar2 = this.f40115a;
+                    Object[] objArr = eVar2.f7373a;
+                    int i10 = eVar2.f7375c;
+                    for (int i11 = 0; i11 < i10; i11++) {
+                        ((i) objArr[i11]).d(c0079d);
                     }
                 }
                 z = true;
             }
         }
-        b(c0110d);
-        c0907q.a();
-        this.f39994f = null;
+        b(c0079d);
+        c0935q.a();
+        this.f40111f = null;
         return z;
     }
 
@@ -550,30 +550,30 @@ public final class i extends j {
     /* JADX WARN: Type inference failed for: r7v7, types: [H0.e] */
     /* JADX WARN: Type inference failed for: r7v8 */
     /* JADX WARN: Type inference failed for: r7v9 */
-    public final boolean e(C0110d c0110d, boolean z) {
-        if (!this.f39993e.d()) {
-            ?? F10 = this.f39991c;
-            if (F10.f12611n) {
-                k kVar = this.f39995g;
-                Oe.k.b(kVar);
-                e0 e0Var = this.f39994f;
-                Oe.k.b(e0Var);
-                long j = e0Var.f42619c;
+    public final boolean e(C0079d c0079d, boolean z) {
+        if (!this.f40110e.d()) {
+            ?? F10 = this.f40108c;
+            if (F10.f12658n) {
+                k kVar = this.f40112g;
+                Qe.k.b(kVar);
+                e0 e0Var = this.f40111f;
+                Qe.k.b(e0Var);
+                long j = e0Var.f43017c;
                 ?? F11 = F10;
                 ?? eVar = 0;
                 while (F11 != 0) {
                     if (F11 instanceof r0) {
-                        ((r0) F11).u(kVar, l.f40005a, j);
-                    } else if ((F11.f12602c & 16) != 0 && (F11 instanceof AbstractC2291m)) {
-                        S0.o oVar = ((AbstractC2291m) F11).f43401p;
-                        int i10 = 0;
+                        ((r0) F11).w(kVar, l.f40122a, j);
+                    } else if ((F11.f12649c & 16) != 0 && (F11 instanceof AbstractC2300m)) {
+                        S0.o oVar = ((AbstractC2300m) F11).f43874p;
+                        int i7 = 0;
                         F11 = F11;
                         eVar = eVar;
                         while (oVar != null) {
-                            if ((oVar.f12602c & 16) != 0) {
-                                i10++;
+                            if ((oVar.f12649c & 16) != 0) {
+                                i7++;
                                 eVar = eVar;
-                                if (i10 == 1) {
+                                if (i7 == 1) {
                                     F11 = oVar;
                                 } else {
                                     if (eVar == 0) {
@@ -586,40 +586,40 @@ public final class i extends j {
                                     eVar.b(oVar);
                                 }
                             }
-                            oVar = oVar.f12605f;
+                            oVar = oVar.f12652f;
                             F11 = F11;
                             eVar = eVar;
                         }
-                        if (i10 == 1) {
+                        if (i7 == 1) {
                         }
                     }
-                    F11 = AbstractC2284f.f(eVar);
+                    F11 = AbstractC2293f.f(eVar);
                 }
-                if (F10.f12611n) {
-                    H0.e eVar2 = this.f39998a;
-                    Object[] objArr = eVar2.f6898a;
-                    int i11 = eVar2.f6900c;
-                    for (int i12 = 0; i12 < i11; i12++) {
-                        i iVar = (i) objArr[i12];
-                        Oe.k.b(this.f39994f);
-                        iVar.e(c0110d, z);
+                if (F10.f12658n) {
+                    H0.e eVar2 = this.f40115a;
+                    Object[] objArr = eVar2.f7373a;
+                    int i10 = eVar2.f7375c;
+                    for (int i11 = 0; i11 < i10; i11++) {
+                        i iVar = (i) objArr[i11];
+                        Qe.k.b(this.f40111f);
+                        iVar.e(c0079d, z);
                     }
                 }
-                if (F10.f12611n) {
+                if (F10.f12658n) {
                     ?? eVar3 = 0;
                     while (F10 != 0) {
                         if (F10 instanceof r0) {
-                            ((r0) F10).u(kVar, l.f40006b, j);
-                        } else if ((F10.f12602c & 16) != 0 && (F10 instanceof AbstractC2291m)) {
-                            S0.o oVar2 = ((AbstractC2291m) F10).f43401p;
-                            int i13 = 0;
+                            ((r0) F10).w(kVar, l.f40123b, j);
+                        } else if ((F10.f12649c & 16) != 0 && (F10 instanceof AbstractC2300m)) {
+                            S0.o oVar2 = ((AbstractC2300m) F10).f43874p;
+                            int i12 = 0;
                             F10 = F10;
                             eVar3 = eVar3;
                             while (oVar2 != null) {
-                                if ((oVar2.f12602c & 16) != 0) {
-                                    i13++;
+                                if ((oVar2.f12649c & 16) != 0) {
+                                    i12++;
                                     eVar3 = eVar3;
-                                    if (i13 == 1) {
+                                    if (i12 == 1) {
                                         F10 = oVar2;
                                     } else {
                                         if (eVar3 == 0) {
@@ -632,14 +632,14 @@ public final class i extends j {
                                         eVar3.b(oVar2);
                                     }
                                 }
-                                oVar2 = oVar2.f12605f;
+                                oVar2 = oVar2.f12652f;
                                 F10 = F10;
                                 eVar3 = eVar3;
                             }
-                            if (i13 == 1) {
+                            if (i12 == 1) {
                             }
                         }
-                        F10 = AbstractC2284f.f(eVar3);
+                        F10 = AbstractC2293f.f(eVar3);
                     }
                 }
                 return true;
@@ -649,20 +649,20 @@ public final class i extends j {
     }
 
     public final void f(long j, H h5) {
-        Cf.w wVar = this.f39992d;
-        if (wVar.g(j) && h5.f(this) < 0) {
+        Ef.w wVar = this.f40109d;
+        if (wVar.h(j) && h5.f(this) < 0) {
             wVar.p(j);
-            this.f39993e.g(j);
+            this.f40110e.g(j);
         }
-        H0.e eVar = this.f39998a;
-        Object[] objArr = eVar.f6898a;
-        int i10 = eVar.f6900c;
-        for (int i11 = 0; i11 < i10; i11++) {
-            ((i) objArr[i11]).f(j, h5);
+        H0.e eVar = this.f40115a;
+        Object[] objArr = eVar.f7373a;
+        int i7 = eVar.f7375c;
+        for (int i10 = 0; i10 < i7; i10++) {
+            ((i) objArr[i10]).f(j, h5);
         }
     }
 
     public final String toString() {
-        return "Node(modifierNode=" + this.f39991c + ", children=" + this.f39998a + ", pointerIds=" + this.f39992d + ')';
+        return "Node(modifierNode=" + this.f40108c + ", children=" + this.f40115a + ", pointerIds=" + this.f40109d + ')';
     }
 }

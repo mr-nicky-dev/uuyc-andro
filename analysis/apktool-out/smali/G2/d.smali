@@ -1,6 +1,6 @@
 .class public final LG2/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements La0/z;
@@ -165,7 +165,7 @@
     return-wide v0
 .end method
 
-.method public c()F
+.method public h()F
     .locals 1
 
     .line 1
@@ -176,7 +176,7 @@
     return v0
 .end method
 
-.method public h(FJ)F
+.method public l(FJ)F
     .locals 2
 
     .line 1
@@ -225,7 +225,7 @@
     return p1
 .end method
 
-.method public i(FFJ)F
+.method public m(FFJ)F
     .locals 2
 
     .line 1
@@ -287,7 +287,7 @@
     return p2
 .end method
 
-.method public m(F)J
+.method public o(F)J
     .locals 4
 
     .line 1
@@ -348,7 +348,7 @@
     return-wide v0
 .end method
 
-.method public o(FF)F
+.method public q(FF)F
     .locals 5
 
     .line 1

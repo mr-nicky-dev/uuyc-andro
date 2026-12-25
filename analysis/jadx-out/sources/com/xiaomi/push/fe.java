@@ -10,17 +10,17 @@ import android.text.TextUtils;
 import android.widget.RemoteViews;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @SuppressLint({"NewApi"})
 public class fe extends Notification.Builder {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f31308a;
+    private Context f30525a;
 
     public fe(Context context) {
         super(context);
-        this.f31308a = context;
+        this.f30525a = context;
     }
 
     public fe a(Map<String, String> map) {
@@ -29,16 +29,16 @@ public class fe extends Notification.Builder {
 
     @Override // android.app.Notification.Builder
     public Notification build() {
-        mo477a();
+        mo476a();
         return super.build();
     }
 
     /* JADX INFO: renamed from: a */
-    public void mo477a() {
+    public void mo476a() {
     }
 
     public Context a() {
-        return this.f31308a;
+        return this.f30525a;
     }
 
     public int a(Resources resources, String str, String str2, String str3) {
@@ -67,7 +67,7 @@ public class fe extends Notification.Builder {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public fe mo479a(String str) {
+    public fe mo478a(String str) {
         if (!TextUtils.isEmpty(str)) {
             try {
                 bj.a((Object) this, "setColor", Integer.valueOf(Color.parseColor(str)));

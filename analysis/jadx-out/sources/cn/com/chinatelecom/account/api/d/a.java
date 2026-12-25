@@ -17,10 +17,10 @@ import org.json.JSONObject;
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f22753a = "a";
+    private static final String f21984a = "a";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static HashMap<String, String> f22754b = new HashMap<>();
+    private static HashMap<String, String> f21985b = new HashMap<>();
 
     public static long a(Context context) {
         return c.b(context, "key_difference_time", 0L);
@@ -31,7 +31,7 @@ public final class a {
         cn.com.chinatelecom.account.api.c.g.a aVar = new cn.com.chinatelecom.account.api.c.g.a();
         aVar.a("reqTimestamp");
         aVar.b(strA);
-        JSONObject jSONObject = new cn.com.chinatelecom.account.api.c.b(context).a(g.b(), "", 1, aVar.a(), false).f22749b;
+        JSONObject jSONObject = new cn.com.chinatelecom.account.api.c.b(context).a(g.b(), "", 1, aVar.a(), false).f21980b;
         if (jSONObject != null) {
             a(context, jSONObject.optLong("msg", -1L));
         }
@@ -48,22 +48,22 @@ public final class a {
             List<String> list = headerFields.get("p");
             if (list != null && list.size() > 0) {
                 String str2 = list.get(0);
-                CtAuth.info(f22753a, "request protocol : " + str2);
-                dVar.f22724b = false;
+                CtAuth.info(f21984a, "request protocol : " + str2);
+                dVar.f21955b = false;
             }
             List<String> list2 = headerFields.get("Set-Cookie");
             if (list2 != null && list2.size() > 0) {
-                for (int i10 = 0; i10 < list2.size(); i10++) {
+                for (int i7 = 0; i7 < list2.size(); i7++) {
                     String str3 = list2.get(0);
                     if (!TextUtils.isEmpty(str3) && str3.contains("gw_auth")) {
-                        dVar.f22723a = a(str3, "gw_auth");
+                        dVar.f21954a = a(str3, "gw_auth");
                         break;
                     }
                 }
             }
             List<String> list3 = headerFields.get("Log-Level");
             if (list3 != null && !list3.isEmpty()) {
-                for (int i11 = 0; i11 < list3.size(); i11++) {
+                for (int i10 = 0; i10 < list3.size(); i10++) {
                     String str4 = list3.get(0);
                     if (!TextUtils.isEmpty(str4)) {
                         f.a(context, str4);
@@ -81,15 +81,15 @@ public final class a {
             if (list5 != null && !list5.isEmpty()) {
                 String str6 = list5.get(0);
                 if (!TextUtils.isEmpty(str6)) {
-                    dVar.f22725c = str6;
-                    g.f22797d = str6;
+                    dVar.f21956c = str6;
+                    g.f22028d = str6;
                 }
             }
             List<String> list6 = headerFields.get("dm");
             if (list6 != null && !list6.isEmpty() && (str = list6.get(0)) != null && (str.equals("1") || str.equals("2"))) {
                 String strJ = g.j(context);
                 if ((!TextUtils.isEmpty(strJ) && !strJ.equals(str)) || (TextUtils.isEmpty(strJ) && str.equals("1"))) {
-                    dVar.f22727e = true;
+                    dVar.f21958e = true;
                 }
                 g.a(context, str);
             }
@@ -106,14 +106,14 @@ public final class a {
             Map<String, List<String>> headerFields = httpURLConnection.getHeaderFields();
             List<String> list = headerFields.get("rdt_allow");
             if (list != null && list.size() > 0) {
-                dVar.f22726d = list.get(0);
-                CtAuth.info(f22753a, "request method : " + dVar.f22726d);
+                dVar.f21957d = list.get(0);
+                CtAuth.info(f21984a, "request method : " + dVar.f21957d);
             }
             List<String> list2 = headerFields.get("p-ikgx");
             if (list2 != null && !list2.isEmpty()) {
                 String str = list2.get(0);
                 if (!TextUtils.isEmpty(str)) {
-                    dVar.f22725c = str;
+                    dVar.f21956c = str;
                 }
             }
             return dVar;
@@ -123,16 +123,16 @@ public final class a {
         }
     }
 
-    public static synchronized String a(int i10) {
-        return i10 == cn.com.chinatelecom.account.api.a.f22656d ? "presdk" : "preauthIfaa";
+    public static synchronized String a(int i7) {
+        return i7 == cn.com.chinatelecom.account.api.a.f21887d ? "presdk" : "preauthIfaa";
     }
 
     private static String a(String str, String str2) {
         try {
             String[] strArrSplit = str.split(";");
-            for (int i10 = 0; i10 < strArrSplit.length; i10++) {
-                if (strArrSplit[i10].contains(str2)) {
-                    return strArrSplit[i10].split(ContainerUtils.KEY_VALUE_DELIMITER)[1];
+            for (int i7 = 0; i7 < strArrSplit.length; i7++) {
+                if (strArrSplit[i7].contains(str2)) {
+                    return strArrSplit[i7].split(ContainerUtils.KEY_VALUE_DELIMITER)[1];
                 }
             }
             return "";
@@ -144,11 +144,11 @@ public final class a {
 
     public static JSONObject a(Context context, cn.com.chinatelecom.account.api.c.h hVar, String str, Network network, boolean z, String str2) {
         JSONObject jSONObject;
-        if (hVar == null || (jSONObject = hVar.f22749b) == null) {
+        if (hVar == null || (jSONObject = hVar.f21980b) == null) {
             return j.b();
         }
         try {
-            if (hVar.f22748a != -1 && !TextUtils.isEmpty(str)) {
+            if (hVar.f21979a != -1 && !TextUtils.isEmpty(str)) {
                 int iOptInt = jSONObject.optInt("result");
                 String strOptString = jSONObject.optString("data");
                 if (!TextUtils.isEmpty(strOptString)) {
@@ -156,11 +156,11 @@ public final class a {
                         String strA = h.a(strOptString, str);
                         if (strA.isEmpty()) {
                             jSONObject.put("result", 80107);
-                            jSONObject.put("msg", cn.com.chinatelecom.account.api.a.d.a(j.f22817r));
+                            jSONObject.put("msg", cn.com.chinatelecom.account.api.a.d.a(j.f22048r));
                         } else {
                             JSONObject jSONObject2 = new JSONObject(strA);
                             if (iOptInt == 0) {
-                                jSONObject2.put("gwAuth", hVar.f22750c);
+                                jSONObject2.put("gwAuth", hVar.f21981c);
                             }
                             if (iOptInt == -10020) {
                                 jSONObject.put("taskId", str);
@@ -168,9 +168,9 @@ public final class a {
                             jSONObject.put("data", jSONObject2);
                         }
                     } catch (Throwable th) {
-                        CtAuth.warn(f22753a, "dct", th);
+                        CtAuth.warn(f21984a, "dct", th);
                         jSONObject.put("result", 80107);
-                        jSONObject.put("msg", cn.com.chinatelecom.account.api.a.d.a(j.f22817r));
+                        jSONObject.put("msg", cn.com.chinatelecom.account.api.a.d.a(j.f22048r));
                         jSONObject.put("data", (Object) null);
                     }
                 }
@@ -179,8 +179,8 @@ public final class a {
                     ArrayList arrayList = new ArrayList();
                     JSONArray jSONArrayOptJSONArray = jSONObject3.optJSONArray("urls");
                     if (jSONArrayOptJSONArray != null) {
-                        for (int i10 = 0; i10 < jSONArrayOptJSONArray.length(); i10++) {
-                            arrayList.add(jSONArrayOptJSONArray.getString(i10));
+                        for (int i7 = 0; i7 < jSONArrayOptJSONArray.length(); i7++) {
+                            arrayList.add(jSONArrayOptJSONArray.getString(i7));
                         }
                     }
                     if (arrayList.isEmpty()) {
@@ -204,9 +204,9 @@ public final class a {
     }
 
     private static JSONObject a(Context context, List<String> list, String str, Network network, String str2) {
-        for (int i10 = 0; i10 < list.size(); i10++) {
+        for (int i7 = 0; i7 < list.size(); i7++) {
             try {
-                String str3 = list.get(i10);
+                String str3 = list.get(i7);
                 if (!TextUtils.isEmpty(str3)) {
                     g.c(context);
                     cn.com.chinatelecom.account.api.c.g.a aVar = new cn.com.chinatelecom.account.api.c.g.a();
@@ -221,7 +221,7 @@ public final class a {
                 th.printStackTrace();
             }
         }
-        return j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22803b) + "- redirect 30002 ");
+        return j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22034b) + "- redirect 30002 ");
     }
 
     private static void a(Context context, long j) {

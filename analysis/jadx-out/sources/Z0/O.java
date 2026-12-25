@@ -2,26 +2,26 @@ package Z0;
 
 import android.graphics.Shader;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class O extends AbstractC1016n {
+public final class O extends AbstractC0983n {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final long f16469a;
+    public final long f16478a;
 
     public O(long j) {
-        this.f16469a = j;
+        this.f16478a = j;
     }
 
-    @Override // Z0.AbstractC1016n
-    public final void a(float f10, long j, Gf.l lVar) {
+    @Override // Z0.AbstractC0983n
+    public final void a(float f10, long j, If.l lVar) {
         lVar.q(1.0f);
-        long jB = this.f16469a;
+        long jB = this.f16478a;
         if (f10 != 1.0f) {
             jB = r.b(r.d(jB) * f10, jB);
         }
         lVar.s(jB);
-        if (((Shader) lVar.f6731d) != null) {
+        if (((Shader) lVar.f7979d) != null) {
             lVar.w(null);
         }
     }
@@ -31,17 +31,17 @@ public final class O extends AbstractC1016n {
             return true;
         }
         if (obj instanceof O) {
-            return r.c(this.f16469a, ((O) obj).f16469a);
+            return r.c(this.f16478a, ((O) obj).f16478a);
         }
         return false;
     }
 
     public final int hashCode() {
-        int i10 = r.f16506h;
-        return Long.hashCode(this.f16469a);
+        int i7 = r.f16515h;
+        return Long.hashCode(this.f16478a);
     }
 
     public final String toString() {
-        return "SolidColor(value=" + ((Object) r.i(this.f16469a)) + ')';
+        return "SolidColor(value=" + ((Object) r.i(this.f16478a)) + ')';
     }
 }

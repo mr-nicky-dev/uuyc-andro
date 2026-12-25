@@ -35,7 +35,7 @@ import java.util.concurrent.Callable;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.ExecutorService;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class b {
     public static String a(byte[] bArr) {
@@ -100,14 +100,14 @@ public class b {
         byte[] bArr = new byte[length];
         try {
             byte[] bytes = upperCase.getBytes(StandardCharsets.UTF_8);
-            for (int i10 = 0; i10 < length; i10++) {
+            for (int i7 = 0; i7 < length; i7++) {
                 StringBuilder sb2 = new StringBuilder();
                 sb2.append("0x");
-                int i11 = i10 * 2;
-                byte[] bArr2 = {bytes[i11]};
+                int i10 = i7 * 2;
+                byte[] bArr2 = {bytes[i10]};
                 Charset charset = StandardCharsets.UTF_8;
                 sb2.append(new String(bArr2, charset));
-                bArr[i10] = (byte) (((byte) (Byte.decode(sb2.toString()).byteValue() << 4)) ^ Byte.decode("0x" + new String(new byte[]{bytes[i11 + 1]}, charset)).byteValue());
+                bArr[i7] = (byte) (((byte) (Byte.decode(sb2.toString()).byteValue() << 4)) ^ Byte.decode("0x" + new String(new byte[]{bytes[i10 + 1]}, charset)).byteValue());
             }
             return bArr;
         } catch (NumberFormatException e5) {
@@ -116,15 +116,15 @@ public class b {
         }
     }
 
-    public static byte[] a(byte[] bArr, int i10) {
+    public static byte[] a(byte[] bArr, int i7) {
         if (bArr == null) {
             return bArr;
         }
-        for (int i11 = 0; i11 < bArr.length; i11++) {
-            if (i10 < 0) {
-                bArr[i11] = (byte) (bArr[i11] << (-i10));
+        for (int i10 = 0; i10 < bArr.length; i10++) {
+            if (i7 < 0) {
+                bArr[i10] = (byte) (bArr[i10] << (-i7));
             } else {
-                bArr[i11] = (byte) (bArr[i11] >> i10);
+                bArr[i10] = (byte) (bArr[i10] >> i7);
             }
         }
         return bArr;
@@ -136,21 +136,21 @@ public class b {
             return null;
         }
         byte[] bArr3 = new byte[length];
-        for (int i10 = 0; i10 < length; i10++) {
-            bArr3[i10] = (byte) (bArr[i10] ^ bArr2[i10]);
+        for (int i7 = 0; i7 < length; i7++) {
+            bArr3[i7] = (byte) (bArr[i7] ^ bArr2[i7]);
         }
         return bArr3;
     }
 
     public static <TResult> a1 a(Callable<TResult> callable) {
-        ExecutorService executorService = o0.f25466c.f25468b;
+        ExecutorService executorService = o0.f24699c.f24701b;
         n0 n0Var = new n0();
         try {
             executorService.execute(new z0(n0Var, callable));
         } catch (Exception e5) {
             n0Var.a(e5);
         }
-        return n0Var.f25464a;
+        return n0Var.f24697a;
     }
 
     public static void a(Handler handler) {
@@ -162,14 +162,14 @@ public class b {
     public static <TResult> TResult a(a1 a1Var) throws ExecutionException, InterruptedException {
         boolean z;
         if (Looper.myLooper() != Looper.getMainLooper()) {
-            synchronized (a1Var.f25403a) {
-                z = a1Var.f25404b;
+            synchronized (a1Var.f24636a) {
+                z = a1Var.f24637b;
             }
             if (!z) {
                 y0 y0Var = new y0();
-                o0 o0Var = o0.f25466c;
-                a1Var.a(new x0(o0Var.f25467a, y0Var)).a(new v0(o0Var.f25467a, y0Var)).a(new r0(o0Var.f25467a, y0Var));
-                y0Var.f25510a.await();
+                o0 o0Var = o0.f24699c;
+                a1Var.a(new x0(o0Var.f24700a, y0Var)).a(new v0(o0Var.f24700a, y0Var)).a(new r0(o0Var.f24700a, y0Var));
+                y0Var.f24743a.await();
             }
             if (a1Var.e()) {
                 return (TResult) a1Var.c();
@@ -181,7 +181,7 @@ public class b {
 
     public static RequestHeader a() throws ApiException {
         String string;
-        Context contextA = l.f25453e.a();
+        Context contextA = l.f24686e.a();
         String strValueOf = null;
         try {
             Object obj = contextA.getPackageManager().getApplicationInfo(contextA.getPackageName(), 128).metaData.get("com.hihonor.push.app_id");
@@ -198,15 +198,15 @@ public class b {
                 requestHeader.setPackageName(contextA.getPackageName());
                 requestHeader.setAppId(strValueOf);
                 requestHeader.setCertificateFingerprint(strA);
-                d dVar = d.f25414b;
+                d dVar = d.f24647b;
                 requestHeader.setPushToken(dVar.b(contextA));
                 synchronized (dVar) {
                     dVar.a(contextA);
-                    SharedPreferences sharedPreferences = d.f25413a.f25444a;
+                    SharedPreferences sharedPreferences = d.f24646a.f24677a;
                     string = sharedPreferences != null ? sharedPreferences.getString("key_aaid", "") : "";
                     if (TextUtils.isEmpty(string)) {
                         string = UUID.randomUUID().toString().replace(Constants.ACCEPT_TIME_SEPARATOR_SERVER, "");
-                        d.f25413a.a("key_aaid", string);
+                        d.f24646a.a("key_aaid", string);
                     }
                 }
                 requestHeader.setAAID(string);

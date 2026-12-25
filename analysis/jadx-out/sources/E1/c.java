@@ -7,23 +7,23 @@ import android.graphics.Paint;
 import android.text.Layout;
 import android.text.style.LeadingMarginSpan;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c implements LeadingMarginSpan {
     @Override // android.text.style.LeadingMarginSpan
-    public final void drawLeadingMargin(Canvas canvas, Paint paint, int i10, int i11, int i12, int i13, int i14, CharSequence charSequence, int i15, int i16, boolean z, Layout layout) {
+    public final void drawLeadingMargin(Canvas canvas, Paint paint, int i7, int i10, int i11, int i12, int i13, CharSequence charSequence, int i14, int i15, boolean z, Layout layout) {
         int lineForOffset;
-        if (layout == null || paint == null || (lineForOffset = layout.getLineForOffset(i15)) != layout.getLineCount() - 1) {
+        if (layout == null || paint == null || (lineForOffset = layout.getLineForOffset(i14)) != layout.getLineCount() - 1) {
             return;
         }
-        l lVar = n.f3389a;
+        l lVar = n.f3126a;
         if (layout.getEllipsisCount(lineForOffset) > 0) {
-            float fU = p056db.a.u(layout, lineForOffset, paint) + p056db.a.t(layout, lineForOffset, paint);
-            if (fU == 0.0f) {
+            float fH = D5.a.H(layout, lineForOffset, paint) + D5.a.G(layout, lineForOffset, paint);
+            if (fH == 0.0f) {
                 return;
             }
-            Oe.k.b(canvas);
-            canvas.translate(fU, 0.0f);
+            Qe.k.b(canvas);
+            canvas.translate(fH, 0.0f);
         }
     }
 

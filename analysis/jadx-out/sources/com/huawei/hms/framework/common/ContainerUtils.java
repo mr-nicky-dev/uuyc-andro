@@ -4,7 +4,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ContainerUtils {
     public static final String FIELD_DELIMITER = "&";
@@ -34,16 +34,16 @@ public class ContainerUtils {
             return "";
         }
         StringBuilder sb2 = new StringBuilder();
-        int i10 = 0;
+        int i7 = 0;
         for (Map.Entry<K, V> entry : map.entrySet()) {
-            int i11 = i10 + 1;
-            if (i10 > 0) {
+            int i10 = i7 + 1;
+            if (i7 > 0) {
                 sb2.append(FIELD_DELIMITER);
             }
             sb2.append(entry.getKey().toString());
             sb2.append(KEY_VALUE_DELIMITER);
             sb2.append(entry.getValue().toString());
-            i10 = i11;
+            i7 = i10;
         }
         return sb2.toString();
     }
@@ -53,14 +53,14 @@ public class ContainerUtils {
             return "";
         }
         StringBuilder sb2 = new StringBuilder();
-        int i10 = 0;
+        int i7 = 0;
         for (K k : set) {
-            int i11 = i10 + 1;
-            if (i10 > 0) {
+            int i10 = i7 + 1;
+            if (i7 > 0) {
                 sb2.append(FIELD_DELIMITER);
             }
             sb2.append(k.toString());
-            i10 = i11;
+            i7 = i10;
         }
         return sb2.toString();
     }
@@ -70,14 +70,14 @@ public class ContainerUtils {
             return "";
         }
         StringBuilder sb2 = new StringBuilder();
-        int i10 = 0;
+        int i7 = 0;
         for (K k : list) {
-            int i11 = i10 + 1;
-            if (i10 > 0) {
+            int i10 = i7 + 1;
+            if (i7 > 0) {
                 sb2.append(FIELD_DELIMITER);
             }
             sb2.append(k.toString());
-            i10 = i11;
+            i7 = i10;
         }
         return sb2.toString();
     }

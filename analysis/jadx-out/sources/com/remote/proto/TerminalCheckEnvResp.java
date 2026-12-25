@@ -1,51 +1,51 @@
 package com.remote.proto;
 
-import Oe.k;
+import N6.f;
+import Qe.k;
 import java.util.Iterator;
-import p012ac.l;
-import p027bc.C1320k6;
-import p027bc.L;
-import w5.a;
+import p044cc.l;
+import p057dc.C1510k6;
+import p057dc.L;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class TerminalCheckEnvResp extends RecvRpcResponse {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f29716d;
+    public int f28930d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public String f29717e;
+    public String f28931e;
 
     public TerminalCheckEnvResp() {
         super(0);
-        this.f29716d = -1;
-        this.f29717e = "";
+        this.f28930d = -1;
+        this.f28931e = "";
     }
 
     @Override // com.remote.proto.RecvRpcResponse
-    public final void b(C1320k6 c1320k6) {
-        k.e(c1320k6, "response");
-        L l10 = c1320k6.f21488A;
+    public final void b(C1510k6 c1510k6) {
+        k.e(c1510k6, "response");
+        L l10 = c1510k6.f32712A;
         if (l10 != null) {
-            this.f29716d = l10.f20862d;
-            this.f29717e = l10.f20863e;
+            this.f28930d = l10.f32086d;
+            this.f28931e = l10.f32087e;
         }
     }
 
     public final l c() {
         Object next;
-        a aVar = l.f17380b;
-        int i10 = this.f29716d;
-        aVar.getClass();
-        Iterator it = l.f17384f.iterator();
+        f fVar = l.f21840b;
+        int i7 = this.f28930d;
+        fVar.getClass();
+        Iterator it = l.f21844f.iterator();
         do {
             if (!it.hasNext()) {
                 next = null;
                 break;
             }
             next = it.next();
-        } while (((l) next).f17385a != i10);
+        } while (((l) next).f21845a != i7);
         l lVar = (l) next;
         return lVar == null ? l.UNKNOWN : lVar;
     }

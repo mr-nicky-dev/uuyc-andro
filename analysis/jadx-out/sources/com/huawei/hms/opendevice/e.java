@@ -1,5 +1,6 @@
 package com.huawei.hms.opendevice;
 
+import Z.AbstractC0945a;
 import android.app.ActivityManager;
 import android.content.Context;
 import android.os.Process;
@@ -13,14 +14,13 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.List;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static String f26149a;
+    private static String f25381a;
 
     private static String a() {
         try {
@@ -72,15 +72,15 @@ public abstract class e {
             HMSLog.e("CommFun", "get current app processes IOException!");
             return "";
         } catch (Exception e5) {
-            c0.q(e5, new StringBuilder("get current app processes exception!"), "CommFun");
+            AbstractC0945a.u(e5, new StringBuilder("get current app processes exception!"), "CommFun");
             return "";
         }
     }
 
     public static boolean b() {
-        int i10 = HwBuildEx.VERSION.EMUI_SDK_INT;
-        HMSLog.d("CommFun", "Emui Api Level:" + i10);
-        return i10 > 0;
+        int i7 = HwBuildEx.VERSION.EMUI_SDK_INT;
+        HMSLog.d("CommFun", "Emui Api Level:" + i7);
+        return i7 > 0;
     }
 
     public static String c(Context context) {
@@ -125,16 +125,16 @@ public abstract class e {
     }
 
     public static String a(Context context) {
-        if (!TextUtils.isEmpty(f26149a)) {
-            return f26149a;
+        if (!TextUtils.isEmpty(f25381a)) {
+            return f25381a;
         }
         String strB = b(context);
-        f26149a = strB;
+        f25381a = strB;
         if (!TextUtils.isEmpty(strB)) {
-            return f26149a;
+            return f25381a;
         }
         String strA = a();
-        f26149a = strA;
+        f25381a = strA;
         return strA;
     }
 }

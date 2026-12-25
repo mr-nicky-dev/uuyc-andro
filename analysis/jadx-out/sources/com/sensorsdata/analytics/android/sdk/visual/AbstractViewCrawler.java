@@ -36,7 +36,7 @@ import javax.net.ssl.HttpsURLConnection;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractViewCrawler implements VTrack {
     private static final int MESSAGE_SEND_STATE_FOR_EDITING = 1;
@@ -54,7 +54,7 @@ public abstract class AbstractViewCrawler implements VTrack {
     private boolean mServiceRunning = false;
     private String mType;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class LifecycleCallbacks implements Application.ActivityLifecycleCallbacks {
         @Override // android.app.Application.ActivityLifecycleCallbacks
         public void onActivityPaused(Activity activity) {
@@ -90,7 +90,7 @@ public abstract class AbstractViewCrawler implements VTrack {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class ViewCrawlerHandler extends Handler {
         private String mAppId;
         private StringBuilder mLastImageHash;
@@ -906,12 +906,12 @@ public abstract class AbstractViewCrawler implements VTrack {
             ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
             byte[] bArr = new byte[8192];
             while (true) {
-                int i10 = inputStream.read(bArr, 0, 8192);
-                if (i10 == -1) {
+                int i7 = inputStream.read(bArr, 0, 8192);
+                if (i7 == -1) {
                     byteArrayOutputStream.flush();
                     return byteArrayOutputStream.toByteArray();
                 }
-                byteArrayOutputStream.write(bArr, 0, i10);
+                byteArrayOutputStream.write(bArr, 0, i7);
             }
         }
 

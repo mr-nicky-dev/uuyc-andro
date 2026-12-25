@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cancel_button">Cancel</string>
+    <string name="continue_button">Continue</string>
+    <string name="netease_permissionkit_sdk__cancel">Cancel</string>
+    <string name="netease_permissionkit_sdk__continue">Continue</string>
+    <string name="netease_permissionkit_sdk__goto_settings">Settings</string>
+    <string name="netease_permissionkit_sdk__goto_settings_tip">Please enable the required permissions in the system settings.</string>
+    <string name="netease_permissionkit_sdk__refuse_tip">This feature requires additional permissions.</string>
+    <string name="permission_tips">In order to avoid missing important push notifications, please allow to request notification bar permission.</string>
+    <string name="setting_reason">Denying permission will result in the notification function not working properly and you can choose to go to system settings to grant permission, or grant permission later.</string>
+</resources>

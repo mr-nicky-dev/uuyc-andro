@@ -9,247 +9,247 @@ import androidx.appcompat.app.AppCompatActivity;
 import com.meizu.cloud.pushsdk.notification.model.NotifyType;
 import java.util.concurrent.CopyOnWriteArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class H {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Object f18971a;
+    public final Object f19511a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Cloneable f18972b;
+    public final Cloneable f19512b;
 
     public H(e0 e0Var) {
-        this.f18971a = e0Var;
-        this.f18972b = new CopyOnWriteArrayList();
+        this.f19511a = e0Var;
+        this.f19512b = new CopyOnWriteArrayList();
     }
 
     public void a(Fragment fragment, boolean z) {
-        Oe.k.e(fragment, "f");
-        Fragment fragment2 = ((e0) this.f18971a).z;
+        Qe.k.e(fragment, "f");
+        Fragment fragment2 = ((e0) this.f19511a).z;
         if (fragment2 != null) {
             e0 parentFragmentManager = fragment2.getParentFragmentManager();
-            Oe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
-            parentFragmentManager.f19077p.a(fragment, true);
+            Qe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
+            parentFragmentManager.f19617p.a(fragment, true);
         }
-        for (N n4 : (CopyOnWriteArrayList) this.f18972b) {
-            if (!z || n4.f18994b) {
-                n4.f18993a.getClass();
+        for (N n4 : (CopyOnWriteArrayList) this.f19512b) {
+            if (!z || n4.f19534b) {
+                n4.f19533a.getClass();
             }
         }
     }
 
     public void b(Fragment fragment, boolean z) {
-        Oe.k.e(fragment, "f");
-        e0 e0Var = (e0) this.f18971a;
-        AppCompatActivity appCompatActivity = e0Var.f19085x.f18979b;
+        Qe.k.e(fragment, "f");
+        e0 e0Var = (e0) this.f19511a;
+        AppCompatActivity appCompatActivity = e0Var.f19625x.f19519b;
         Fragment fragment2 = e0Var.z;
         if (fragment2 != null) {
             e0 parentFragmentManager = fragment2.getParentFragmentManager();
-            Oe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
-            parentFragmentManager.f19077p.b(fragment, true);
+            Qe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
+            parentFragmentManager.f19617p.b(fragment, true);
         }
-        for (N n4 : (CopyOnWriteArrayList) this.f18972b) {
-            if (!z || n4.f18994b) {
-                n4.f18993a.getClass();
+        for (N n4 : (CopyOnWriteArrayList) this.f19512b) {
+            if (!z || n4.f19534b) {
+                n4.f19533a.getClass();
             }
         }
     }
 
     public void c(Fragment fragment, boolean z) {
-        Oe.k.e(fragment, "f");
-        Fragment fragment2 = ((e0) this.f18971a).z;
+        Qe.k.e(fragment, "f");
+        Fragment fragment2 = ((e0) this.f19511a).z;
         if (fragment2 != null) {
             e0 parentFragmentManager = fragment2.getParentFragmentManager();
-            Oe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
-            parentFragmentManager.f19077p.c(fragment, true);
+            Qe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
+            parentFragmentManager.f19617p.c(fragment, true);
         }
-        for (N n4 : (CopyOnWriteArrayList) this.f18972b) {
-            if (!z || n4.f18994b) {
-                n4.f18993a.getClass();
+        for (N n4 : (CopyOnWriteArrayList) this.f19512b) {
+            if (!z || n4.f19534b) {
+                n4.f19533a.getClass();
             }
         }
     }
 
     public void d(Fragment fragment, boolean z) {
-        Oe.k.e(fragment, "f");
-        Fragment fragment2 = ((e0) this.f18971a).z;
+        Qe.k.e(fragment, "f");
+        Fragment fragment2 = ((e0) this.f19511a).z;
         if (fragment2 != null) {
             e0 parentFragmentManager = fragment2.getParentFragmentManager();
-            Oe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
-            parentFragmentManager.f19077p.d(fragment, true);
+            Qe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
+            parentFragmentManager.f19617p.d(fragment, true);
         }
-        for (N n4 : (CopyOnWriteArrayList) this.f18972b) {
-            if (!z || n4.f18994b) {
-                n4.f18993a.getClass();
+        for (N n4 : (CopyOnWriteArrayList) this.f19512b) {
+            if (!z || n4.f19534b) {
+                n4.f19533a.getClass();
             }
         }
     }
 
     public void e(Fragment fragment, boolean z) {
-        Oe.k.e(fragment, "f");
-        Fragment fragment2 = ((e0) this.f18971a).z;
+        Qe.k.e(fragment, "f");
+        Fragment fragment2 = ((e0) this.f19511a).z;
         if (fragment2 != null) {
             e0 parentFragmentManager = fragment2.getParentFragmentManager();
-            Oe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
-            parentFragmentManager.f19077p.e(fragment, true);
+            Qe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
+            parentFragmentManager.f19617p.e(fragment, true);
         }
-        for (N n4 : (CopyOnWriteArrayList) this.f18972b) {
-            if (!z || n4.f18994b) {
-                n4.f18993a.getClass();
+        for (N n4 : (CopyOnWriteArrayList) this.f19512b) {
+            if (!z || n4.f19534b) {
+                n4.f19533a.getClass();
             }
         }
     }
 
     public void f(Fragment fragment, boolean z) {
-        Oe.k.e(fragment, "f");
-        Fragment fragment2 = ((e0) this.f18971a).z;
+        Qe.k.e(fragment, "f");
+        Fragment fragment2 = ((e0) this.f19511a).z;
         if (fragment2 != null) {
             e0 parentFragmentManager = fragment2.getParentFragmentManager();
-            Oe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
-            parentFragmentManager.f19077p.f(fragment, true);
+            Qe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
+            parentFragmentManager.f19617p.f(fragment, true);
         }
-        for (N n4 : (CopyOnWriteArrayList) this.f18972b) {
-            if (!z || n4.f18994b) {
-                n4.f18993a.getClass();
+        for (N n4 : (CopyOnWriteArrayList) this.f19512b) {
+            if (!z || n4.f19534b) {
+                n4.f19533a.getClass();
             }
         }
     }
 
     public void g(Fragment fragment, boolean z) {
-        Oe.k.e(fragment, "f");
-        e0 e0Var = (e0) this.f18971a;
-        AppCompatActivity appCompatActivity = e0Var.f19085x.f18979b;
+        Qe.k.e(fragment, "f");
+        e0 e0Var = (e0) this.f19511a;
+        AppCompatActivity appCompatActivity = e0Var.f19625x.f19519b;
         Fragment fragment2 = e0Var.z;
         if (fragment2 != null) {
             e0 parentFragmentManager = fragment2.getParentFragmentManager();
-            Oe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
-            parentFragmentManager.f19077p.g(fragment, true);
+            Qe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
+            parentFragmentManager.f19617p.g(fragment, true);
         }
-        for (N n4 : (CopyOnWriteArrayList) this.f18972b) {
-            if (!z || n4.f18994b) {
-                n4.f18993a.getClass();
+        for (N n4 : (CopyOnWriteArrayList) this.f19512b) {
+            if (!z || n4.f19534b) {
+                n4.f19533a.getClass();
             }
         }
     }
 
     public void h(Fragment fragment, boolean z) {
-        Oe.k.e(fragment, "f");
-        Fragment fragment2 = ((e0) this.f18971a).z;
+        Qe.k.e(fragment, "f");
+        Fragment fragment2 = ((e0) this.f19511a).z;
         if (fragment2 != null) {
             e0 parentFragmentManager = fragment2.getParentFragmentManager();
-            Oe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
-            parentFragmentManager.f19077p.h(fragment, true);
+            Qe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
+            parentFragmentManager.f19617p.h(fragment, true);
         }
-        for (N n4 : (CopyOnWriteArrayList) this.f18972b) {
-            if (!z || n4.f18994b) {
-                n4.f18993a.getClass();
+        for (N n4 : (CopyOnWriteArrayList) this.f19512b) {
+            if (!z || n4.f19534b) {
+                n4.f19533a.getClass();
             }
         }
     }
 
     public void i(Fragment fragment, boolean z) {
-        Oe.k.e(fragment, "f");
-        Fragment fragment2 = ((e0) this.f18971a).z;
+        Qe.k.e(fragment, "f");
+        Fragment fragment2 = ((e0) this.f19511a).z;
         if (fragment2 != null) {
             e0 parentFragmentManager = fragment2.getParentFragmentManager();
-            Oe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
-            parentFragmentManager.f19077p.i(fragment, true);
+            Qe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
+            parentFragmentManager.f19617p.i(fragment, true);
         }
-        for (N n4 : (CopyOnWriteArrayList) this.f18972b) {
-            if (!z || n4.f18994b) {
-                n4.f18993a.getClass();
+        for (N n4 : (CopyOnWriteArrayList) this.f19512b) {
+            if (!z || n4.f19534b) {
+                n4.f19533a.getClass();
             }
         }
     }
 
     public void j(Fragment fragment, Bundle bundle, boolean z) {
-        Oe.k.e(fragment, "f");
-        Fragment fragment2 = ((e0) this.f18971a).z;
+        Qe.k.e(fragment, "f");
+        Fragment fragment2 = ((e0) this.f19511a).z;
         if (fragment2 != null) {
             e0 parentFragmentManager = fragment2.getParentFragmentManager();
-            Oe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
-            parentFragmentManager.f19077p.j(fragment, bundle, true);
+            Qe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
+            parentFragmentManager.f19617p.j(fragment, bundle, true);
         }
-        for (N n4 : (CopyOnWriteArrayList) this.f18972b) {
-            if (!z || n4.f18994b) {
-                n4.f18993a.getClass();
+        for (N n4 : (CopyOnWriteArrayList) this.f19512b) {
+            if (!z || n4.f19534b) {
+                n4.f19533a.getClass();
             }
         }
     }
 
     public void k(Fragment fragment, boolean z) {
-        Oe.k.e(fragment, "f");
-        Fragment fragment2 = ((e0) this.f18971a).z;
+        Qe.k.e(fragment, "f");
+        Fragment fragment2 = ((e0) this.f19511a).z;
         if (fragment2 != null) {
             e0 parentFragmentManager = fragment2.getParentFragmentManager();
-            Oe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
-            parentFragmentManager.f19077p.k(fragment, true);
+            Qe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
+            parentFragmentManager.f19617p.k(fragment, true);
         }
-        for (N n4 : (CopyOnWriteArrayList) this.f18972b) {
-            if (!z || n4.f18994b) {
-                n4.f18993a.getClass();
+        for (N n4 : (CopyOnWriteArrayList) this.f19512b) {
+            if (!z || n4.f19534b) {
+                n4.f19533a.getClass();
             }
         }
     }
 
     public void l(Fragment fragment, boolean z) {
-        Oe.k.e(fragment, "f");
-        Fragment fragment2 = ((e0) this.f18971a).z;
+        Qe.k.e(fragment, "f");
+        Fragment fragment2 = ((e0) this.f19511a).z;
         if (fragment2 != null) {
             e0 parentFragmentManager = fragment2.getParentFragmentManager();
-            Oe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
-            parentFragmentManager.f19077p.l(fragment, true);
+            Qe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
+            parentFragmentManager.f19617p.l(fragment, true);
         }
-        for (N n4 : (CopyOnWriteArrayList) this.f18972b) {
-            if (!z || n4.f18994b) {
-                n4.f18993a.getClass();
+        for (N n4 : (CopyOnWriteArrayList) this.f19512b) {
+            if (!z || n4.f19534b) {
+                n4.f19533a.getClass();
             }
         }
     }
 
     public void m(Fragment fragment, View view, Bundle bundle, boolean z) {
-        Oe.k.e(fragment, "f");
-        Oe.k.e(view, NotifyType.VIBRATE);
-        e0 e0Var = (e0) this.f18971a;
+        Qe.k.e(fragment, "f");
+        Qe.k.e(view, NotifyType.VIBRATE);
+        e0 e0Var = (e0) this.f19511a;
         Fragment fragment2 = e0Var.z;
         if (fragment2 != null) {
             e0 parentFragmentManager = fragment2.getParentFragmentManager();
-            Oe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
-            parentFragmentManager.f19077p.m(fragment, view, bundle, true);
+            Qe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
+            parentFragmentManager.f19617p.m(fragment, view, bundle, true);
         }
-        for (N n4 : (CopyOnWriteArrayList) this.f18972b) {
-            if (!z || n4.f18994b) {
-                n4.f18993a.h0(e0Var, fragment, view);
+        for (N n4 : (CopyOnWriteArrayList) this.f19512b) {
+            if (!z || n4.f19534b) {
+                n4.f19533a.r(e0Var, fragment, view);
             }
         }
     }
 
     public void n(Fragment fragment, boolean z) {
-        Oe.k.e(fragment, "f");
-        e0 e0Var = (e0) this.f18971a;
+        Qe.k.e(fragment, "f");
+        e0 e0Var = (e0) this.f19511a;
         Fragment fragment2 = e0Var.z;
         if (fragment2 != null) {
             e0 parentFragmentManager = fragment2.getParentFragmentManager();
-            Oe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
-            parentFragmentManager.f19077p.n(fragment, true);
+            Qe.k.d(parentFragmentManager, "parent.getParentFragmentManager()");
+            parentFragmentManager.f19617p.n(fragment, true);
         }
-        for (N n4 : (CopyOnWriteArrayList) this.f18972b) {
-            if (!z || n4.f18994b) {
-                n4.f18993a.i0(e0Var, fragment);
+        for (N n4 : (CopyOnWriteArrayList) this.f19512b) {
+            if (!z || n4.f19534b) {
+                n4.f19533a.s(e0Var, fragment);
             }
         }
     }
 
     public H(Animation animation) {
-        this.f18971a = animation;
-        this.f18972b = null;
+        this.f19511a = animation;
+        this.f19512b = null;
     }
 
     public H(Animator animator) {
-        this.f18971a = null;
+        this.f19511a = null;
         AnimatorSet animatorSet = new AnimatorSet();
-        this.f18972b = animatorSet;
+        this.f19512b = animatorSet;
         animatorSet.play(animator);
     }
 }

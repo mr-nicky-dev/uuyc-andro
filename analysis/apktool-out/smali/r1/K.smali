@@ -1,73 +1,264 @@
 .class public final Lr1/K;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements Lgf/B;
 
 
 # instance fields
-.field public synthetic a:Ljava/lang/Object;
+.field public final a:Landroid/view/View;
 
-.field public final synthetic b:Lr1/L;
+.field public final b:LG1/v;
 
-.field public c:I
+.field public final c:Lgf/B;
+
+.field public final d:Ljava/util/concurrent/atomic/AtomicReference;
 
 
 # direct methods
-.method public constructor <init>(Lr1/L;LEe/c;)V
+.method public constructor <init>(Landroid/view/View;LG1/v;Lgf/B;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lr1/K;->b:Lr1/L;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
-
     .line 4
+    iput-object p1, p0, Lr1/K;->a:Landroid/view/View;
+
     .line 5
     .line 6
+    iput-object p2, p0, Lr1/K;->b:LG1/v;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lr1/K;->c:Lgf/B;
+
+    .line 9
+    .line 10
+    new-instance p1, Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 11
+    .line 12
+    const/4 p2, 0x0
+
+    .line 13
+    invoke-direct {p1, p2}, Ljava/util/concurrent/atomic/AtomicReference;-><init>(Ljava/lang/Object;)V
+
+    .line 14
+    .line 15
+    .line 16
+    iput-object p1, p0, Lr1/K;->d:Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final a(LA0/C;LGe/c;)V
+    .locals 5
 
     .line 1
-    iput-object p1, p0, Lr1/K;->a:Ljava/lang/Object;
+    instance-of v0, p2, Lr1/J;
 
     .line 2
     .line 3
-    iget p1, p0, Lr1/K;->c:I
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
+    move-object v0, p2
 
     .line 6
-    .line 7
-    or-int/2addr p1, v0
+    check-cast v0, Lr1/J;
 
+    .line 7
     .line 8
-    iput p1, p0, Lr1/K;->c:I
+    iget v1, v0, Lr1/J;->c:I
 
     .line 9
     .line 10
-    iget-object p1, p0, Lr1/K;->b:Lr1/L;
+    const/high16 v2, -0x80000000
 
     .line 11
     .line 12
-    const/4 v0, 0x0
+    and-int v3, v1, v2
 
     .line 13
-    invoke-virtual {p1, v0, p0}, Lr1/L;->a(LA0/D;LEe/c;)V
-
     .line 14
+    if-eqz v3, :cond_0
+
     .line 15
     .line 16
-    sget-object p1, LDe/a;->a:LDe/a;
+    sub-int/2addr v1, v2
 
     .line 17
+    iput v1, v0, Lr1/J;->c:I
+
     .line 18
-    return-object p1
+    .line 19
+    goto :goto_0
+
+    .line 20
+    :cond_0
+    new-instance v0, Lr1/J;
+
+    .line 21
+    .line 22
+    invoke-direct {v0, p0, p2}, Lr1/J;-><init>(Lr1/K;LGe/c;)V
+
+    .line 23
+    .line 24
+    .line 25
+    :goto_0
+    iget-object p2, v0, Lr1/J;->a:Ljava/lang/Object;
+
+    .line 26
+    .line 27
+    sget-object v1, LFe/a;->a:LFe/a;
+
+    .line 28
+    .line 29
+    iget v2, v0, Lr1/J;->c:I
+
+    .line 30
+    .line 31
+    const/4 v3, 0x1
+
+    .line 32
+    if-eqz v2, :cond_2
+
+    .line 33
+    .line 34
+    if-eq v2, v3, :cond_1
+
+    .line 35
+    .line 36
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 37
+    .line 38
+    const-string p2, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 39
+    .line 40
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 41
+    .line 42
+    .line 43
+    throw p1
+
+    .line 44
+    :cond_1
+    invoke-static {p2}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 45
+    .line 46
+    .line 47
+    goto :goto_1
+
+    .line 48
+    :cond_2
+    invoke-static {p2}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 49
+    .line 50
+    .line 51
+    new-instance p2, LBg/l;
+
+    .line 52
+    .line 53
+    const/16 v2, 0x13
+
+    .line 54
+    .line 55
+    invoke-direct {p2, v2, p1, p0}, LBg/l;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
+    .line 56
+    .line 57
+    .line 58
+    new-instance p1, Lna/g;
+
+    .line 59
+    .line 60
+    const/16 v2, 0x1b
+
+    .line 61
+    .line 62
+    const/4 v4, 0x0
+
+    .line 63
+    invoke-direct {p1, p0, v4, v2}, Lna/g;-><init>(Ljava/lang/Object;LEe/e;I)V
+
+    .line 64
+    .line 65
+    .line 66
+    iput v3, v0, Lr1/J;->c:I
+
+    .line 67
+    .line 68
+    new-instance v2, LA0/g;
+
+    .line 69
+    .line 70
+    iget-object v3, p0, Lr1/K;->d:Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 71
+    .line 72
+    invoke-direct {v2, p2, v3, p1, v4}, LA0/g;-><init>(LPe/d;Ljava/util/concurrent/atomic/AtomicReference;LPe/f;LEe/e;)V
+
+    .line 73
+    .line 74
+    .line 75
+    invoke-static {v2, v0}, Lgf/D;->o(LPe/f;LEe/e;)Ljava/lang/Object;
+
+    .line 76
+    .line 77
+    .line 78
+    move-result-object p1
+
+    .line 79
+    if-ne p1, v1, :cond_3
+
+    .line 80
+    .line 81
+    return-void
+
+    .line 82
+    :cond_3
+    :goto_1
+    new-instance p1, LAe/g;
+
+    .line 83
+    .line 84
+    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
+
+    .line 85
+    .line 86
+    .line 87
+    throw p1
+.end method
+
+.method public final getCoroutineContext()LEe/j;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lr1/K;->c:Lgf/B;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, Lgf/B;->getCoroutineContext()LEe/j;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
 .end method

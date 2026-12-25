@@ -10,59 +10,59 @@ import java.util.List;
 public class b extends BaseMode {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f25226a = "&";
+    private static final String f24459a = "&";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f25227b;
+    private String f24460b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f25228c;
+    private String f24461c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private String f25229d;
+    private String f24462d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private String f25230e;
+    private String f24463e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private int f25231f;
+    private int f24464f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private String f25232g;
+    private String f24465g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private int f25233h = -2;
+    private int f24466h = -2;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private String f25234i;
+    private String f24467i;
     private String j;
 
     public String a() {
-        return this.f25227b;
+        return this.f24460b;
     }
 
     public String b() {
-        return this.f25228c;
+        return this.f24461c;
     }
 
     public String c() {
-        return this.f25229d;
+        return this.f24462d;
     }
 
     public String d() {
-        return this.f25230e;
+        return this.f24463e;
     }
 
     public int e() {
-        return this.f25231f;
+        return this.f24464f;
     }
 
     public String f() {
-        return this.f25232g;
+        return this.f24465g;
     }
 
     public int g() {
-        return this.f25233h;
+        return this.f24466h;
     }
 
     @Override // com.heytap.msp.push.mode.BaseMode
@@ -75,22 +75,22 @@ public class b extends BaseMode {
     }
 
     public String i() {
-        return this.f25234i;
+        return this.f24467i;
     }
 
     public String toString() {
         StringBuilder sb2 = new StringBuilder("CallBackResult{, mRegisterID='");
-        sb2.append(this.f25229d);
+        sb2.append(this.f24462d);
         sb2.append("', mSdkVersion='");
-        sb2.append(this.f25230e);
+        sb2.append(this.f24463e);
         sb2.append("', mCommand=");
-        sb2.append(this.f25231f);
+        sb2.append(this.f24464f);
         sb2.append("', mContent='");
-        sb2.append(this.f25232g);
+        sb2.append(this.f24465g);
         sb2.append("', mAppPackage=");
-        sb2.append(this.f25234i);
+        sb2.append(this.f24467i);
         sb2.append("', mResponseCode=");
-        sb2.append(this.f25233h);
+        sb2.append(this.f24466h);
         sb2.append(", miniProgramPkg=");
         return AbstractC0055b.m(sb2, this.j, '}');
     }
@@ -105,20 +105,20 @@ public class b extends BaseMode {
         return sb2.toString();
     }
 
-    public void b(int i10) {
-        this.f25233h = i10;
+    public void b(int i7) {
+        this.f24466h = i7;
     }
 
     public void c(String str) {
-        this.f25229d = str;
+        this.f24462d = str;
     }
 
     public void d(String str) {
-        this.f25230e = str;
+        this.f24463e = str;
     }
 
     public void e(String str) {
-        this.f25232g = str;
+        this.f24465g = str;
     }
 
     public void f(String str) {
@@ -126,18 +126,18 @@ public class b extends BaseMode {
     }
 
     public void g(String str) {
-        this.f25234i = str;
+        this.f24467i = str;
     }
 
-    public void a(int i10) {
-        this.f25231f = i10;
+    public void a(int i7) {
+        this.f24464f = i7;
     }
 
     public void b(String str) {
-        this.f25228c = str;
+        this.f24461c = str;
     }
 
     public void a(String str) {
-        this.f25227b = str;
+        this.f24460b = str;
     }
 }

@@ -3,7 +3,7 @@ package com.xiaomi.push.service;
 import android.content.Context;
 import android.text.TextUtils;
 import com.xiaomi.mipush.sdk.Constants;
-import com.xiaomi.push.C1620r;
+import com.xiaomi.push.C1412r;
 import com.xiaomi.push.Cif;
 import com.xiaomi.push.ie;
 import com.xiaomi.push.il;
@@ -15,12 +15,12 @@ import java.util.List;
 import java.util.Map;
 import java.util.concurrent.atomic.AtomicLong;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ca {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static String f32194a;
+    private static String f31414a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static SimpleDateFormat f978a;
@@ -31,16 +31,16 @@ public class ca {
     static {
         SimpleDateFormat simpleDateFormat = new SimpleDateFormat("yyyy/MM/dd");
         f978a = simpleDateFormat;
-        f32194a = simpleDateFormat.format(Long.valueOf(System.currentTimeMillis()));
+        f31414a = simpleDateFormat.format(Long.valueOf(System.currentTimeMillis()));
     }
 
     public static synchronized String a() {
         String str;
         try {
             str = f978a.format(Long.valueOf(System.currentTimeMillis()));
-            if (!TextUtils.equals(f32194a, str)) {
+            if (!TextUtils.equals(f31414a, str)) {
                 f979a.set(0L);
-                f32194a = str;
+                f31414a = str;
             }
         } catch (Throwable th) {
             throw th;
@@ -48,7 +48,7 @@ public class ca {
         return str + Constants.ACCEPT_TIME_SEPARATOR_SERVER + f979a.incrementAndGet();
     }
 
-    public static ArrayList<ja> a(List<Cif> list, String str, String str2, int i10) {
+    public static ArrayList<ja> a(List<Cif> list, String str, String str2, int i7) {
         int length;
         if (list == null) {
             com.xiaomi.channel.commonutils.logger.b.d("requests can not be null in TinyDataHelper.transToThriftObj().");
@@ -60,14 +60,14 @@ public class ca {
         }
         ArrayList<ja> arrayList = new ArrayList<>();
         ie ieVar = new ie();
-        int i11 = 0;
-        for (int i12 = 0; i12 < list.size(); i12++) {
-            Cif cif = list.get(i12);
+        int i10 = 0;
+        for (int i11 = 0; i11 < list.size(); i11++) {
+            Cif cif = list.get(i11);
             if (cif != null) {
-                if (cif.m587a() == null || !cif.m587a().containsKey("item_size")) {
+                if (cif.m586a() == null || !cif.m586a().containsKey("item_size")) {
                     length = 0;
                 } else {
-                    String str3 = cif.m587a().get("item_size");
+                    String str3 = cif.m586a().get("item_size");
                     if (TextUtils.isEmpty(str3)) {
                         length = 0;
                     } else {
@@ -77,8 +77,8 @@ public class ca {
                             length = 0;
                         }
                     }
-                    if (cif.m587a().size() != 1) {
-                        cif.m587a().remove("item_size");
+                    if (cif.m586a().size() != 1) {
+                        cif.m586a().remove("item_size");
                     } else {
                         cif.a((Map<String, String>) null);
                     }
@@ -86,16 +86,16 @@ public class ca {
                 if (length <= 0) {
                     length = jl.a(cif).length;
                 }
-                if (length > i10) {
+                if (length > i7) {
                     com.xiaomi.channel.commonutils.logger.b.d("TinyData is too big, ignore upload request item:" + cif.d());
                 } else {
-                    if (i11 + length > i10) {
+                    if (i10 + length > i7) {
                         arrayList.add(a(str, str2, ieVar));
                         ieVar = new ie();
-                        i11 = 0;
+                        i10 = 0;
                     }
                     ieVar.a(cif);
-                    i11 += length;
+                    i10 += length;
                 }
             }
         }
@@ -111,34 +111,34 @@ public class ca {
 
     public static boolean a(Cif cif, boolean z) {
         if (cif == null) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("item is null, verfiy ClientUploadDataItem failed.");
+            com.xiaomi.channel.commonutils.logger.b.m164a("item is null, verfiy ClientUploadDataItem failed.");
             return true;
         }
         if (!z && TextUtils.isEmpty(cif.f503a)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("item.channel is null or empty, verfiy ClientUploadDataItem failed.");
+            com.xiaomi.channel.commonutils.logger.b.m164a("item.channel is null or empty, verfiy ClientUploadDataItem failed.");
             return true;
         }
         if (TextUtils.isEmpty(cif.f510d)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("item.category is null or empty, verfiy ClientUploadDataItem failed.");
+            com.xiaomi.channel.commonutils.logger.b.m164a("item.category is null or empty, verfiy ClientUploadDataItem failed.");
             return true;
         }
         if (TextUtils.isEmpty(cif.f509c)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("item.name is null or empty, verfiy ClientUploadDataItem failed.");
+            com.xiaomi.channel.commonutils.logger.b.m164a("item.name is null or empty, verfiy ClientUploadDataItem failed.");
             return true;
         }
-        if (!com.xiaomi.push.bo.m292a(cif.f510d)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("item.category can only contain ascii char, verfiy ClientUploadDataItem failed.");
+        if (!com.xiaomi.push.bo.m291a(cif.f510d)) {
+            com.xiaomi.channel.commonutils.logger.b.m164a("item.category can only contain ascii char, verfiy ClientUploadDataItem failed.");
             return true;
         }
-        if (!com.xiaomi.push.bo.m292a(cif.f509c)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("item.name can only contain ascii char, verfiy ClientUploadDataItem failed.");
+        if (!com.xiaomi.push.bo.m291a(cif.f509c)) {
+            com.xiaomi.channel.commonutils.logger.b.m164a("item.name can only contain ascii char, verfiy ClientUploadDataItem failed.");
             return true;
         }
         String str = cif.f508b;
         if (str == null || str.length() <= 30720) {
             return false;
         }
-        com.xiaomi.channel.commonutils.logger.b.m165a("item.data is too large(" + cif.f508b.length() + "), max size for data is 30720 , verfiy ClientUploadDataItem failed.");
+        com.xiaomi.channel.commonutils.logger.b.m164a("item.data is too large(" + cif.f508b.length() + "), max size for data is 30720 , verfiy ClientUploadDataItem failed.");
         return true;
     }
 
@@ -158,6 +158,6 @@ public class ca {
     }
 
     public static boolean a(String str) {
-        return !C1620r.m756b() || Constants.HYBRID_PACKAGE_NAME.equals(str);
+        return !C1412r.m755b() || Constants.HYBRID_PACKAGE_NAME.equals(str);
     }
 }

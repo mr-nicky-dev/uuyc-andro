@@ -8,21 +8,21 @@ import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
-import p105h2.b;
-import p306v2.Q;
+import p108h2.b;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Deprecated
 public abstract class ExpandableBehavior extends b {
     public ExpandableBehavior() {
     }
 
-    @Override // p105h2.b
+    @Override // p108h2.b
     public abstract boolean f(View view, View view2);
 
     /* JADX WARN: Multi-variable type inference failed */
-    @Override // p105h2.b
+    @Override // p108h2.b
     public final boolean h(CoordinatorLayout coordinatorLayout, View view, View view2) {
         ((FloatingActionButton) ((a) view2)).getClass();
         throw null;
@@ -30,15 +30,15 @@ public abstract class ExpandableBehavior extends b {
 
     /* JADX WARN: Code duplicated, block: B:14:0x002b  */
     /* JADX WARN: Multi-variable type inference failed */
-    @Override // p105h2.b
-    public final boolean l(CoordinatorLayout coordinatorLayout, View view, int i10) {
+    @Override // p108h2.b
+    public final boolean l(CoordinatorLayout coordinatorLayout, View view, int i7) {
         a aVar;
-        WeakHashMap weakHashMap = Q.f47586a;
+        WeakHashMap weakHashMap = O.f47660a;
         if (!view.isLaidOut()) {
             ArrayList arrayListJ = coordinatorLayout.j(view);
             int size = arrayListJ.size();
-            for (int i11 = 0; i11 < size; i11++) {
-                View view2 = (View) arrayListJ.get(i11);
+            for (int i10 = 0; i10 < size; i10++) {
+                View view2 = (View) arrayListJ.get(i10);
                 if (f(view, view2)) {
                     aVar = (a) view2;
                     if (aVar != null) {

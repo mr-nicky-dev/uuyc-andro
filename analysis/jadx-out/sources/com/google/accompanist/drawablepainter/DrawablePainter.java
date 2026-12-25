@@ -1,60 +1,63 @@
 package com.google.accompanist.drawablepainter;
 
-import F0.InterfaceC0428b0;
-import F0.InterfaceC0467v0;
+import Ae.g;
+import Ae.q;
+import F0.InterfaceC0466b0;
 import F0.L0;
+import F0.v0;
 import N1.m;
-import Oe.k;
+import Qe.k;
+import U3.f;
 import Y0.e;
-import Z0.AbstractC1005c;
-import Z0.C1014l;
-import Z0.InterfaceC1018p;
+import Z0.AbstractC0972c;
+import Z0.C0981l;
+import Z0.InterfaceC0985p;
 import android.graphics.drawable.Animatable;
 import android.graphics.drawable.Drawable;
 import android.os.Build;
 import androidx.compose.runtime.d;
 import p049d1.a;
-import p138j6.b;
-import p236q1.J;
-import p357ye.p;
+import p099g9.J;
+import p137j6.b;
+import p321w7.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class DrawablePainter extends a implements InterfaceC0467v0 {
+public final class DrawablePainter extends a implements v0 {
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final Drawable f23445f;
+    public final Drawable f22675f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final InterfaceC0428b0 f23446g;
+    public final InterfaceC0466b0 f22676g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final InterfaceC0428b0 f23447h;
+    public final InterfaceC0466b0 f22677h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final p f23448i;
+    public final q f22678i;
 
     public DrawablePainter(Drawable drawable) {
         k.e(drawable, "drawable");
-        this.f23445f = drawable;
-        this.f23446g = d.j(0);
-        this.f23447h = d.j(new e(b.a(drawable)));
-        this.f23448i = p179m5.a.K(new gg.d(5, this));
+        this.f22675f = drawable;
+        this.f22676g = d.j(0);
+        this.f22677h = d.j(new e(b.a(drawable)));
+        this.f22678i = f.J(new J(9, this));
         if (drawable.getIntrinsicWidth() < 0 || drawable.getIntrinsicHeight() < 0) {
             return;
         }
         drawable.setBounds(0, 0, drawable.getIntrinsicWidth(), drawable.getIntrinsicHeight());
     }
 
-    @Override // F0.InterfaceC0467v0
+    @Override // F0.v0
     public final void a() {
         b();
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    @Override // F0.InterfaceC0467v0
+    @Override // F0.v0
     public final void b() {
-        Drawable drawable = this.f23445f;
+        Drawable drawable = this.f22675f;
         if (drawable instanceof Animatable) {
             ((Animatable) drawable).stop();
         }
@@ -64,37 +67,37 @@ public final class DrawablePainter extends a implements InterfaceC0467v0 {
 
     @Override // p049d1.a
     public final boolean c(float f10) {
-        this.f23445f.setAlpha(p277t5.a.v(Qe.b.y(f10 * 255), 0, 255));
+        this.f22675f.setAlpha(c.n(Se.b.r(f10 * 255), 0, 255));
         return true;
     }
 
     @Override // p049d1.a
-    public final boolean d(C1014l c1014l) {
-        this.f23445f.setColorFilter(c1014l != null ? c1014l.f16494a : null);
+    public final boolean d(C0981l c0981l) {
+        this.f22675f.setColorFilter(c0981l != null ? c0981l.f16503a : null);
         return true;
     }
 
     @Override // p049d1.a
     public final void e(m mVar) {
-        int i10;
+        int i7;
         k.e(mVar, "layoutDirection");
         int iOrdinal = mVar.ordinal();
         if (iOrdinal != 0) {
-            i10 = 1;
+            i7 = 1;
             if (iOrdinal != 1) {
-                throw new K4.a();
+                throw new g();
             }
         } else {
-            i10 = 0;
+            i7 = 0;
         }
-        this.f23445f.setLayoutDirection(i10);
+        this.f22675f.setLayoutDirection(i7);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    @Override // F0.InterfaceC0467v0
+    @Override // F0.v0
     public final void f() {
-        Drawable.Callback callback = (Drawable.Callback) this.f23448i.getValue();
-        Drawable drawable = this.f23445f;
+        Drawable.Callback callback = (Drawable.Callback) this.f22678i.getValue();
+        Drawable drawable = this.f22675f;
         drawable.setCallback(callback);
         drawable.setVisible(true, true);
         if (drawable instanceof Animatable) {
@@ -104,26 +107,26 @@ public final class DrawablePainter extends a implements InterfaceC0467v0 {
 
     @Override // p049d1.a
     public final long h() {
-        return ((e) ((L0) this.f23447h).getValue()).f15905a;
+        return ((e) ((L0) this.f22677h).getValue()).f15899a;
     }
 
     @Override // p049d1.a
-    public final void i(J j) {
-        p017b1.b bVar = j.f43215a;
-        InterfaceC1018p interfaceC1018pK = bVar.f20307b.k();
-        ((Number) ((L0) this.f23446g).getValue()).intValue();
+    public final void i(p234q1.J j) {
+        p018b1.b bVar = j.f43688a;
+        InterfaceC0985p interfaceC0985pJ = bVar.f20858b.j();
+        ((Number) ((L0) this.f22676g).getValue()).intValue();
         try {
-            interfaceC1018pK.d();
-            int i10 = Build.VERSION.SDK_INT;
-            Drawable drawable = this.f23445f;
-            if (i10 < 28 || i10 >= 31 || !p124i7.a.z(drawable)) {
-                drawable.setBounds(0, 0, Qe.b.y(e.d(bVar.d())), Qe.b.y(e.b(bVar.d())));
+            interfaceC0985pJ.b();
+            int i7 = Build.VERSION.SDK_INT;
+            Drawable drawable = this.f22675f;
+            if (i7 < 28 || i7 >= 31 || !p135j4.a.A(drawable)) {
+                drawable.setBounds(0, 0, Se.b.r(e.d(bVar.d())), Se.b.r(e.b(bVar.d())));
             } else {
-                interfaceC1018pK.a(e.d(bVar.d()) / e.d(h()), e.b(bVar.d()) / e.b(h()));
+                interfaceC0985pJ.a(e.d(bVar.d()) / e.d(h()), e.b(bVar.d()) / e.b(h()));
             }
-            drawable.draw(AbstractC1005c.a(interfaceC1018pK));
+            drawable.draw(AbstractC0972c.a(interfaceC0985pJ));
         } finally {
-            interfaceC1018pK.q();
+            interfaceC0985pJ.p();
         }
     }
 }

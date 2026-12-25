@@ -1,6 +1,6 @@
 .class public Ld7/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/io/Closeable;
@@ -43,20 +43,20 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lh8/h;
+    new-instance v0, LN6/f;
 
     .line 2
     .line 3
-    const/16 v1, 0x19
+    const/16 v1, 0x12
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lh8/h;-><init>(I)V
+    invoke-direct {v0, v1}, LN6/f;-><init>(I)V
 
     .line 6
     .line 7
     .line 8
-    sput-object v0, Lh8/h;->d:Lh8/h;
+    sput-object v0, LN6/f;->c:LN6/f;
 
     .line 9
     .line 10
@@ -162,7 +162,413 @@
 
 
 # virtual methods
-.method public final C(C)Z
+.method public final D(I)Z
+    .locals 7
+
+    .line 1
+    iget v0, p0, Ld7/a;->g:I
+
+    .line 2
+    .line 3
+    iget v1, p0, Ld7/a;->d:I
+
+    .line 4
+    .line 5
+    sub-int/2addr v0, v1
+
+    .line 6
+    iput v0, p0, Ld7/a;->g:I
+
+    .line 7
+    .line 8
+    iget v0, p0, Ld7/a;->e:I
+
+    .line 9
+    .line 10
+    const/4 v2, 0x0
+
+    .line 11
+    iget-object v3, p0, Ld7/a;->c:[C
+
+    .line 12
+    .line 13
+    if-eq v0, v1, :cond_0
+
+    .line 14
+    .line 15
+    sub-int/2addr v0, v1
+
+    .line 16
+    iput v0, p0, Ld7/a;->e:I
+
+    .line 17
+    .line 18
+    invoke-static {v3, v1, v3, v2, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
+
+    .line 19
+    .line 20
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :cond_0
+    iput v2, p0, Ld7/a;->e:I
+
+    .line 23
+    .line 24
+    :goto_0
+    iput v2, p0, Ld7/a;->d:I
+
+    .line 25
+    .line 26
+    :cond_1
+    iget v0, p0, Ld7/a;->e:I
+
+    .line 27
+    .line 28
+    array-length v1, v3
+
+    .line 29
+    sub-int/2addr v1, v0
+
+    .line 30
+    iget-object v4, p0, Ld7/a;->a:Ljava/io/StringReader;
+
+    .line 31
+    .line 32
+    invoke-virtual {v4, v3, v0, v1}, Ljava/io/Reader;->read([CII)I
+
+    .line 33
+    .line 34
+    .line 35
+    move-result v0
+
+    .line 36
+    const/4 v1, -0x1
+
+    .line 37
+    if-eq v0, v1, :cond_3
+
+    .line 38
+    .line 39
+    iget v1, p0, Ld7/a;->e:I
+
+    .line 40
+    .line 41
+    add-int/2addr v1, v0
+
+    .line 42
+    iput v1, p0, Ld7/a;->e:I
+
+    .line 43
+    .line 44
+    iget v0, p0, Ld7/a;->f:I
+
+    .line 45
+    .line 46
+    const/4 v4, 0x1
+
+    .line 47
+    if-nez v0, :cond_2
+
+    .line 48
+    .line 49
+    iget v0, p0, Ld7/a;->g:I
+
+    .line 50
+    .line 51
+    if-nez v0, :cond_2
+
+    .line 52
+    .line 53
+    if-lez v1, :cond_2
+
+    .line 54
+    .line 55
+    aget-char v5, v3, v2
+
+    .line 56
+    .line 57
+    const v6, 0xfeff
+
+    .line 58
+    .line 59
+    .line 60
+    if-ne v5, v6, :cond_2
+
+    .line 61
+    .line 62
+    iget v5, p0, Ld7/a;->d:I
+
+    .line 63
+    .line 64
+    add-int/2addr v5, v4
+
+    .line 65
+    iput v5, p0, Ld7/a;->d:I
+
+    .line 66
+    .line 67
+    add-int/lit8 v0, v0, 0x1
+
+    .line 68
+    .line 69
+    iput v0, p0, Ld7/a;->g:I
+
+    .line 70
+    .line 71
+    add-int/lit8 p1, p1, 0x1
+
+    .line 72
+    .line 73
+    :cond_2
+    if-lt v1, p1, :cond_1
+
+    .line 74
+    .line 75
+    return v4
+
+    .line 76
+    :cond_3
+    return v2
+.end method
+
+.method public final J(Z)Ljava/lang/String;
+    .locals 5
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "$"
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    const/4 v1, 0x0
+
+    .line 9
+    :goto_0
+    iget v2, p0, Ld7/a;->m:I
+
+    .line 10
+    .line 11
+    if-ge v1, v2, :cond_4
+
+    .line 12
+    .line 13
+    iget-object v3, p0, Ld7/a;->l:[I
+
+    .line 14
+    .line 15
+    aget v3, v3, v1
+
+    .line 16
+    .line 17
+    const/4 v4, 0x1
+
+    .line 18
+    if-eq v3, v4, :cond_1
+
+    .line 19
+    .line 20
+    const/4 v4, 0x2
+
+    .line 21
+    if-eq v3, v4, :cond_1
+
+    .line 22
+    .line 23
+    const/4 v2, 0x3
+
+    .line 24
+    if-eq v3, v2, :cond_0
+
+    .line 25
+    .line 26
+    const/4 v2, 0x4
+
+    .line 27
+    if-eq v3, v2, :cond_0
+
+    .line 28
+    .line 29
+    const/4 v2, 0x5
+
+    .line 30
+    if-eq v3, v2, :cond_0
+
+    .line 31
+    .line 32
+    goto :goto_1
+
+    .line 33
+    :cond_0
+    const/16 v2, 0x2e
+
+    .line 34
+    .line 35
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 36
+    .line 37
+    .line 38
+    iget-object v2, p0, Ld7/a;->n:[Ljava/lang/String;
+
+    .line 39
+    .line 40
+    aget-object v2, v2, v1
+
+    .line 41
+    .line 42
+    if-eqz v2, :cond_3
+
+    .line 43
+    .line 44
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 45
+    .line 46
+    .line 47
+    goto :goto_1
+
+    .line 48
+    :cond_1
+    iget-object v3, p0, Ld7/a;->o:[I
+
+    .line 49
+    .line 50
+    aget v3, v3, v1
+
+    .line 51
+    .line 52
+    if-eqz p1, :cond_2
+
+    .line 53
+    .line 54
+    if-lez v3, :cond_2
+
+    .line 55
+    .line 56
+    add-int/lit8 v2, v2, -0x1
+
+    .line 57
+    .line 58
+    if-ne v1, v2, :cond_2
+
+    .line 59
+    .line 60
+    add-int/lit8 v3, v3, -0x1
+
+    .line 61
+    .line 62
+    :cond_2
+    const/16 v2, 0x5b
+
+    .line 63
+    .line 64
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 65
+    .line 66
+    .line 67
+    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 68
+    .line 69
+    .line 70
+    const/16 v2, 0x5d
+
+    .line 71
+    .line 72
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 73
+    .line 74
+    .line 75
+    :cond_3
+    :goto_1
+    add-int/lit8 v1, v1, 0x1
+
+    .line 76
+    .line 77
+    goto :goto_0
+
+    .line 78
+    :cond_4
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 79
+    .line 80
+    .line 81
+    move-result-object p1
+
+    .line 82
+    return-object p1
+.end method
+
+.method public final K()Z
+    .locals 2
+
+    .line 1
+    iget v0, p0, Ld7/a;->h:I
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Ld7/a;->j()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    :cond_0
+    const/4 v1, 0x2
+
+    .line 10
+    if-eq v0, v1, :cond_1
+
+    .line 11
+    .line 12
+    const/4 v1, 0x4
+
+    .line 13
+    if-eq v0, v1, :cond_1
+
+    .line 14
+    .line 15
+    const/16 v1, 0x11
+
+    .line 16
+    .line 17
+    if-eq v0, v1, :cond_1
+
+    .line 18
+    .line 19
+    const/4 v0, 0x1
+
+    .line 20
+    return v0
+
+    .line 21
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 22
+    return v0
+.end method
+
+.method public final L(C)Z
     .locals 1
 
     .line 1
@@ -304,7 +710,7 @@
     .end packed-switch
 .end method
 
-.method public final D()Ljava/lang/String;
+.method public final P()Ljava/lang/String;
     .locals 5
 
     .line 1
@@ -354,7 +760,7 @@
     const/4 v1, 0x0
 
     .line 23
-    invoke-virtual {p0, v1}, Ld7/a;->x(Z)Ljava/lang/String;
+    invoke-virtual {p0, v1}, Ld7/a;->J(Z)Ljava/lang/String;
 
     .line 24
     .line 25
@@ -378,7 +784,7 @@
     return-object v0
 .end method
 
-.method public final H()Z
+.method public final Y()Z
     .locals 5
 
     .line 1
@@ -496,7 +902,7 @@
     .line 50
     .line 51
     .line 52
-    invoke-virtual {p0}, Ld7/a;->n0()I
+    invoke-virtual {p0}, Ld7/a;->o0()I
 
     .line 53
     .line 54
@@ -504,7 +910,7 @@
     move-result v2
 
     .line 56
-    invoke-static {v2}, Lc0/c0;->A(I)Ljava/lang/String;
+    invoke-static {v2}, Lcom/meizu/cloud/pushsdk/handler/e;->C(I)Ljava/lang/String;
 
     .line 57
     .line 58
@@ -517,7 +923,7 @@
     .line 61
     .line 62
     .line 63
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 64
     .line 65
@@ -546,7 +952,7 @@
     throw v0
 .end method
 
-.method public final L()D
+.method public final Z()D
     .locals 6
 
     .line 1
@@ -701,7 +1107,7 @@
 
     .line 71
     .line 72
-    invoke-virtual {p0}, Ld7/a;->m0()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->n0()Ljava/lang/String;
 
     .line 73
     .line 74
@@ -742,7 +1148,7 @@
     .line 89
     .line 90
     .line 91
-    invoke-virtual {p0}, Ld7/a;->n0()I
+    invoke-virtual {p0}, Ld7/a;->o0()I
 
     .line 92
     .line 93
@@ -750,7 +1156,7 @@
     move-result v2
 
     .line 95
-    invoke-static {v2}, Lc0/c0;->A(I)Ljava/lang/String;
+    invoke-static {v2}, Lcom/meizu/cloud/pushsdk/handler/e;->C(I)Ljava/lang/String;
 
     .line 96
     .line 97
@@ -763,7 +1169,7 @@
     .line 100
     .line 101
     .line 102
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 103
     .line 104
@@ -811,7 +1217,7 @@
     .line 123
     .line 124
     :goto_1
-    invoke-virtual {p0, v0}, Ld7/a;->k0(C)Ljava/lang/String;
+    invoke-virtual {p0, v0}, Ld7/a;->l0(C)Ljava/lang/String;
 
     .line 125
     .line 126
@@ -898,7 +1304,7 @@
     .line 165
     .line 166
     .line 167
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 168
     .line 169
@@ -967,7 +1373,7 @@
     return-wide v0
 .end method
 
-.method public final O()I
+.method public final a0()I
     .locals 7
 
     .line 1
@@ -1075,7 +1481,7 @@
     .line 49
     .line 50
     .line 51
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 52
     .line 53
@@ -1198,7 +1604,7 @@
     .line 109
     .line 110
     .line 111
-    invoke-virtual {p0}, Ld7/a;->n0()I
+    invoke-virtual {p0}, Ld7/a;->o0()I
 
     .line 112
     .line 113
@@ -1206,7 +1612,7 @@
     move-result v2
 
     .line 115
-    invoke-static {v2}, Lc0/c0;->A(I)Ljava/lang/String;
+    invoke-static {v2}, Lcom/meizu/cloud/pushsdk/handler/e;->C(I)Ljava/lang/String;
 
     .line 116
     .line 117
@@ -1219,7 +1625,7 @@
     .line 120
     .line 121
     .line 122
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 123
     .line 124
@@ -1254,7 +1660,7 @@
 
     .line 138
     .line 139
-    invoke-virtual {p0}, Ld7/a;->m0()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->n0()Ljava/lang/String;
 
     .line 140
     .line 141
@@ -1287,7 +1693,7 @@
     .line 152
     .line 153
     :goto_1
-    invoke-virtual {p0, v0}, Ld7/a;->k0(C)Ljava/lang/String;
+    invoke-virtual {p0, v0}, Ld7/a;->l0(C)Ljava/lang/String;
 
     .line 154
     .line 155
@@ -1443,7 +1849,7 @@
     .line 224
     .line 225
     .line 226
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 227
     .line 228
@@ -1472,7 +1878,7 @@
     throw v0
 .end method
 
-.method public final a0()J
+.method public final b0()J
     .locals 8
 
     .line 1
@@ -1637,7 +2043,7 @@
     .line 76
     .line 77
     .line 78
-    invoke-virtual {p0}, Ld7/a;->n0()I
+    invoke-virtual {p0}, Ld7/a;->o0()I
 
     .line 79
     .line 80
@@ -1645,7 +2051,7 @@
     move-result v2
 
     .line 82
-    invoke-static {v2}, Lc0/c0;->A(I)Ljava/lang/String;
+    invoke-static {v2}, Lcom/meizu/cloud/pushsdk/handler/e;->C(I)Ljava/lang/String;
 
     .line 83
     .line 84
@@ -1658,7 +2064,7 @@
     .line 87
     .line 88
     .line 89
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 90
     .line 91
@@ -1693,7 +2099,7 @@
 
     .line 105
     .line 106
-    invoke-virtual {p0}, Ld7/a;->m0()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->n0()Ljava/lang/String;
 
     .line 107
     .line 108
@@ -1726,7 +2132,7 @@
     .line 119
     .line 120
     :goto_1
-    invoke-virtual {p0, v0}, Ld7/a;->k0(C)Ljava/lang/String;
+    invoke-virtual {p0, v0}, Ld7/a;->l0(C)Ljava/lang/String;
 
     .line 121
     .line 122
@@ -1882,7 +2288,7 @@
     .line 191
     .line 192
     .line 193
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 194
     .line 195
@@ -1942,7 +2348,7 @@
     const/4 v0, 0x1
 
     .line 13
-    invoke-virtual {p0, v0}, Ld7/a;->o0(I)V
+    invoke-virtual {p0, v0}, Ld7/a;->p0(I)V
 
     .line 14
     .line 15
@@ -1990,7 +2396,7 @@
     .line 34
     .line 35
     .line 36
-    invoke-virtual {p0}, Ld7/a;->n0()I
+    invoke-virtual {p0}, Ld7/a;->o0()I
 
     .line 37
     .line 38
@@ -1998,7 +2404,7 @@
     move-result v2
 
     .line 40
-    invoke-static {v2}, Lc0/c0;->A(I)Ljava/lang/String;
+    invoke-static {v2}, Lcom/meizu/cloud/pushsdk/handler/e;->C(I)Ljava/lang/String;
 
     .line 41
     .line 42
@@ -2011,7 +2417,7 @@
     .line 45
     .line 46
     .line 47
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 48
     .line 49
@@ -2082,7 +2488,121 @@
     return-void
 .end method
 
-.method public final d0()Ljava/lang/String;
+.method public final e()V
+    .locals 3
+
+    .line 1
+    iget v0, p0, Ld7/a;->h:I
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Ld7/a;->j()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    :cond_0
+    const/4 v1, 0x1
+
+    .line 10
+    if-ne v0, v1, :cond_1
+
+    .line 11
+    .line 12
+    const/4 v0, 0x3
+
+    .line 13
+    invoke-virtual {p0, v0}, Ld7/a;->p0(I)V
+
+    .line 14
+    .line 15
+    .line 16
+    const/4 v0, 0x0
+
+    .line 17
+    iput v0, p0, Ld7/a;->h:I
+
+    .line 18
+    .line 19
+    return-void
+
+    .line 20
+    :cond_1
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 21
+    .line 22
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 23
+    .line 24
+    const-string v2, "Expected BEGIN_OBJECT but was "
+
+    .line 25
+    .line 26
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 27
+    .line 28
+    .line 29
+    invoke-virtual {p0}, Ld7/a;->o0()I
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v2
+
+    .line 33
+    invoke-static {v2}, Lcom/meizu/cloud/pushsdk/handler/e;->C(I)Ljava/lang/String;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v2
+
+    .line 37
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v2
+
+    .line 44
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 45
+    .line 46
+    .line 47
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v1
+
+    .line 51
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 52
+    .line 53
+    .line 54
+    throw v0
+.end method
+
+.method public final e0()Ljava/lang/String;
     .locals 3
 
     .line 1
@@ -2111,7 +2631,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Ld7/a;->m0()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->n0()Ljava/lang/String;
 
     .line 14
     .line 15
@@ -2135,7 +2655,7 @@
 
     .line 23
     .line 24
-    invoke-virtual {p0, v0}, Ld7/a;->k0(C)Ljava/lang/String;
+    invoke-virtual {p0, v0}, Ld7/a;->l0(C)Ljava/lang/String;
 
     .line 25
     .line 26
@@ -2159,7 +2679,7 @@
 
     .line 34
     .line 35
-    invoke-virtual {p0, v0}, Ld7/a;->k0(C)Ljava/lang/String;
+    invoke-virtual {p0, v0}, Ld7/a;->l0(C)Ljava/lang/String;
 
     .line 36
     .line 37
@@ -2212,7 +2732,7 @@
     .line 58
     .line 59
     .line 60
-    invoke-virtual {p0}, Ld7/a;->n0()I
+    invoke-virtual {p0}, Ld7/a;->o0()I
 
     .line 61
     .line 62
@@ -2220,7 +2740,7 @@
     move-result v2
 
     .line 64
-    invoke-static {v2}, Lc0/c0;->A(I)Ljava/lang/String;
+    invoke-static {v2}, Lcom/meizu/cloud/pushsdk/handler/e;->C(I)Ljava/lang/String;
 
     .line 65
     .line 66
@@ -2233,7 +2753,7 @@
     .line 69
     .line 70
     .line 71
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 72
     .line 73
@@ -2262,121 +2782,38 @@
     throw v0
 .end method
 
-.method public final e()V
-    .locals 3
+.method public final g()V
+    .locals 1
 
     .line 1
-    iget v0, p0, Ld7/a;->h:I
+    iget-boolean v0, p0, Ld7/a;->b:Z
 
     .line 2
     .line 3
-    if-nez v0, :cond_0
+    if-eqz v0, :cond_0
 
     .line 4
     .line 5
-    invoke-virtual {p0}, Ld7/a;->j()I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    :cond_0
-    const/4 v1, 0x1
-
-    .line 10
-    if-ne v0, v1, :cond_1
-
-    .line 11
-    .line 12
-    const/4 v0, 0x3
-
-    .line 13
-    invoke-virtual {p0, v0}, Ld7/a;->o0(I)V
-
-    .line 14
-    .line 15
-    .line 16
-    const/4 v0, 0x0
-
-    .line 17
-    iput v0, p0, Ld7/a;->h:I
-
-    .line 18
-    .line 19
     return-void
 
-    .line 20
-    :cond_1
-    new-instance v0, Ljava/lang/IllegalStateException;
+    .line 6
+    :cond_0
+    const-string v0, "Use JsonReader.setLenient(true) to accept malformed JSON"
 
-    .line 21
-    .line 22
-    new-instance v1, Ljava/lang/StringBuilder;
+    .line 7
+    .line 8
+    invoke-virtual {p0, v0}, Ld7/a;->v0(Ljava/lang/String;)V
 
-    .line 23
-    .line 24
-    const-string v2, "Expected BEGIN_OBJECT but was "
+    .line 9
+    .line 10
+    .line 11
+    const/4 v0, 0x0
 
-    .line 25
-    .line 26
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 27
-    .line 28
-    .line 29
-    invoke-virtual {p0}, Ld7/a;->n0()I
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v2
-
-    .line 33
-    invoke-static {v2}, Lc0/c0;->A(I)Ljava/lang/String;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object v2
-
-    .line 37
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 38
-    .line 39
-    .line 40
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object v2
-
-    .line 44
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 45
-    .line 46
-    .line 47
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 48
-    .line 49
-    .line 50
-    move-result-object v1
-
-    .line 51
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 52
-    .line 53
-    .line 54
+    .line 12
     throw v0
 .end method
 
-.method public final e0(Z)I
+.method public final i0(Z)I
     .locals 9
 
     .line 1
@@ -2400,7 +2837,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {p0, v2}, Ld7/a;->w(I)Z
+    invoke-virtual {p0, v2}, Ld7/a;->D(I)Z
 
     .line 11
     .line 12
@@ -2440,7 +2877,7 @@
     .line 27
     .line 28
     .line 29
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 30
     .line 31
@@ -2571,7 +3008,7 @@
 
     .line 91
     .line 92
-    invoke-virtual {p0, v8}, Ld7/a;->w(I)Z
+    invoke-virtual {p0, v8}, Ld7/a;->D(I)Z
 
     .line 93
     .line 94
@@ -2636,7 +3073,7 @@
 
     .line 121
     .line 122
-    invoke-virtual {p0}, Ld7/a;->r0()V
+    invoke-virtual {p0}, Ld7/a;->s0()V
 
     .line 123
     .line 124
@@ -2677,7 +3114,7 @@
 
     .line 140
     .line 141
-    invoke-virtual {p0, v8}, Ld7/a;->w(I)Z
+    invoke-virtual {p0, v8}, Ld7/a;->D(I)Z
 
     .line 142
     .line 143
@@ -2697,7 +3134,7 @@
 
     .line 149
     .line 150
-    invoke-virtual {p0, p1}, Ld7/a;->u0(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Ld7/a;->v0(Ljava/lang/String;)V
 
     .line 151
     .line 152
@@ -2837,7 +3274,7 @@
     .line 210
     .line 211
     .line 212
-    invoke-virtual {p0}, Ld7/a;->r0()V
+    invoke-virtual {p0}, Ld7/a;->s0()V
 
     .line 213
     .line 214
@@ -2868,167 +3305,6 @@
 
     .line 225
     goto/16 :goto_0
-.end method
-
-.method public final f0()V
-    .locals 3
-
-    .line 1
-    iget v0, p0, Ld7/a;->h:I
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Ld7/a;->j()I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    :cond_0
-    const/4 v1, 0x7
-
-    .line 10
-    if-ne v0, v1, :cond_1
-
-    .line 11
-    .line 12
-    const/4 v0, 0x0
-
-    .line 13
-    iput v0, p0, Ld7/a;->h:I
-
-    .line 14
-    .line 15
-    iget-object v0, p0, Ld7/a;->o:[I
-
-    .line 16
-    .line 17
-    iget v1, p0, Ld7/a;->m:I
-
-    .line 18
-    .line 19
-    add-int/lit8 v1, v1, -0x1
-
-    .line 20
-    .line 21
-    aget v2, v0, v1
-
-    .line 22
-    .line 23
-    add-int/lit8 v2, v2, 0x1
-
-    .line 24
-    .line 25
-    aput v2, v0, v1
-
-    .line 26
-    .line 27
-    return-void
-
-    .line 28
-    :cond_1
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    .line 29
-    .line 30
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    const-string v2, "Expected null but was "
-
-    .line 33
-    .line 34
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 35
-    .line 36
-    .line 37
-    invoke-virtual {p0}, Ld7/a;->n0()I
-
-    .line 38
-    .line 39
-    .line 40
-    move-result v2
-
-    .line 41
-    invoke-static {v2}, Lc0/c0;->A(I)Ljava/lang/String;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object v2
-
-    .line 45
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 46
-    .line 47
-    .line 48
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v2
-
-    .line 52
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 53
-    .line 54
-    .line 55
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object v1
-
-    .line 59
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 60
-    .line 61
-    .line 62
-    throw v0
-.end method
-
-.method public final g()V
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, Ld7/a;->b:Z
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    return-void
-
-    .line 6
-    :cond_0
-    const-string v0, "Use JsonReader.setLenient(true) to accept malformed JSON"
-
-    .line 7
-    .line 8
-    invoke-virtual {p0, v0}, Ld7/a;->u0(Ljava/lang/String;)V
-
-    .line 9
-    .line 10
-    .line 11
-    const/4 v0, 0x0
-
-    .line 12
-    throw v0
 .end method
 
 .method public final j()I
@@ -3126,7 +3402,7 @@
 
     .line 40
     .line 41
-    invoke-virtual {v0, v3}, Ld7/a;->e0(Z)I
+    invoke-virtual {v0, v3}, Ld7/a;->i0(Z)I
 
     .line 42
     .line 43
@@ -3158,7 +3434,7 @@
 
     .line 55
     .line 56
-    invoke-virtual {v0, v1}, Ld7/a;->u0(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Ld7/a;->v0(Ljava/lang/String;)V
 
     .line 57
     .line 58
@@ -3206,7 +3482,7 @@
 
     .line 77
     .line 78
-    invoke-virtual {v0, v3}, Ld7/a;->e0(Z)I
+    invoke-virtual {v0, v3}, Ld7/a;->i0(Z)I
 
     .line 79
     .line 80
@@ -3247,7 +3523,7 @@
 
     .line 98
     .line 99
-    invoke-virtual {v0, v3}, Ld7/a;->w(I)Z
+    invoke-virtual {v0, v3}, Ld7/a;->D(I)Z
 
     .line 100
     .line 101
@@ -3291,7 +3567,7 @@
 
     .line 118
     .line 119
-    invoke-virtual {v0, v1}, Ld7/a;->u0(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Ld7/a;->v0(Ljava/lang/String;)V
 
     .line 120
     .line 121
@@ -3312,7 +3588,7 @@
 
     .line 128
     .line 129
-    invoke-virtual {v0, v3}, Ld7/a;->e0(Z)I
+    invoke-virtual {v0, v3}, Ld7/a;->i0(Z)I
 
     .line 130
     .line 131
@@ -3341,7 +3617,7 @@
 
     .line 143
     .line 144
-    invoke-virtual {v0, v9}, Ld7/a;->w(I)Z
+    invoke-virtual {v0, v9}, Ld7/a;->D(I)Z
 
     .line 145
     .line 146
@@ -3465,7 +3741,7 @@
     const/4 v1, 0x0
 
     .line 201
-    invoke-virtual {v0, v1}, Ld7/a;->e0(Z)I
+    invoke-virtual {v0, v1}, Ld7/a;->i0(Z)I
 
     .line 202
     .line 203
@@ -3524,7 +3800,7 @@
     .line 226
     .line 227
     :goto_2
-    invoke-virtual {v0, v3}, Ld7/a;->e0(Z)I
+    invoke-virtual {v0, v3}, Ld7/a;->i0(Z)I
 
     .line 228
     .line 229
@@ -3735,7 +4011,7 @@
 
     .line 319
     .line 320
-    invoke-virtual {v0, v12}, Ld7/a;->w(I)Z
+    invoke-virtual {v0, v12}, Ld7/a;->D(I)Z
 
     .line 321
     .line 322
@@ -3817,7 +4093,7 @@
 
     .line 356
     .line 357
-    invoke-virtual {v0, v2}, Ld7/a;->w(I)Z
+    invoke-virtual {v0, v2}, Ld7/a;->D(I)Z
 
     .line 358
     .line 359
@@ -3841,7 +4117,7 @@
 
     .line 367
     .line 368
-    invoke-virtual {v0, v2}, Ld7/a;->C(C)Z
+    invoke-virtual {v0, v2}, Ld7/a;->L(C)Z
 
     .line 369
     .line 370
@@ -3943,7 +4219,7 @@
 
     .line 410
     .line 411
-    invoke-virtual {v0, v4}, Ld7/a;->w(I)Z
+    invoke-virtual {v0, v4}, Ld7/a;->D(I)Z
 
     .line 412
     .line 413
@@ -4201,7 +4477,7 @@
     .line 524
     :cond_29
     :goto_10
-    invoke-virtual {v0, v12}, Ld7/a;->C(C)Z
+    invoke-virtual {v0, v12}, Ld7/a;->L(C)Z
 
     .line 525
     .line 526
@@ -4441,7 +4717,7 @@
 
     .line 620
     .line 621
-    invoke-virtual {v0, v1}, Ld7/a;->C(C)Z
+    invoke-virtual {v0, v1}, Ld7/a;->L(C)Z
 
     .line 622
     .line 623
@@ -4470,7 +4746,7 @@
 
     .line 634
     .line 635
-    invoke-virtual {v0, v1}, Ld7/a;->u0(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Ld7/a;->v0(Ljava/lang/String;)V
 
     .line 636
     .line 637
@@ -4529,7 +4805,7 @@
 
     .line 658
     .line 659
-    invoke-virtual {v0, v1}, Ld7/a;->u0(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Ld7/a;->v0(Ljava/lang/String;)V
 
     .line 660
     .line 661
@@ -4620,7 +4896,7 @@
 
     .line 699
     .line 700
-    invoke-virtual {v0, v3}, Ld7/a;->e0(Z)I
+    invoke-virtual {v0, v3}, Ld7/a;->i0(Z)I
 
     .line 701
     .line 702
@@ -4655,7 +4931,7 @@
 
     .line 715
     .line 716
-    invoke-virtual {v0, v1}, Ld7/a;->u0(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Ld7/a;->v0(Ljava/lang/String;)V
 
     .line 717
     .line 718
@@ -4670,7 +4946,7 @@
     .line 722
     .line 723
     :cond_44
-    invoke-virtual {v0, v3}, Ld7/a;->e0(Z)I
+    invoke-virtual {v0, v3}, Ld7/a;->i0(Z)I
 
     .line 724
     .line 725
@@ -4717,7 +4993,7 @@
     int-to-char v1, v1
 
     .line 746
-    invoke-virtual {v0, v1}, Ld7/a;->C(C)Z
+    invoke-virtual {v0, v1}, Ld7/a;->L(C)Z
 
     .line 747
     .line 748
@@ -4741,7 +5017,7 @@
 
     .line 757
     :cond_45
-    invoke-virtual {v0, v2}, Ld7/a;->u0(Ljava/lang/String;)V
+    invoke-virtual {v0, v2}, Ld7/a;->v0(Ljava/lang/String;)V
 
     .line 758
     .line 759
@@ -4765,7 +5041,7 @@
 
     .line 767
     :cond_47
-    invoke-virtual {v0, v2}, Ld7/a;->u0(Ljava/lang/String;)V
+    invoke-virtual {v0, v2}, Ld7/a;->v0(Ljava/lang/String;)V
 
     .line 768
     .line 769
@@ -4802,7 +5078,7 @@
     return v1
 .end method
 
-.method public final k()V
+.method public final k0()V
     .locals 3
 
     .line 1
@@ -4823,124 +5099,116 @@
 
     .line 9
     :cond_0
-    const/4 v1, 0x4
+    const/4 v1, 0x7
 
     .line 10
     if-ne v0, v1, :cond_1
 
     .line 11
     .line 12
-    iget v0, p0, Ld7/a;->m:I
-
-    .line 13
-    .line 14
-    add-int/lit8 v1, v0, -0x1
-
-    .line 15
-    .line 16
-    iput v1, p0, Ld7/a;->m:I
-
-    .line 17
-    .line 18
-    iget-object v1, p0, Ld7/a;->o:[I
-
-    .line 19
-    .line 20
-    add-int/lit8 v0, v0, -0x2
-
-    .line 21
-    .line 22
-    aget v2, v1, v0
-
-    .line 23
-    .line 24
-    add-int/lit8 v2, v2, 0x1
-
-    .line 25
-    .line 26
-    aput v2, v1, v0
-
-    .line 27
-    .line 28
     const/4 v0, 0x0
 
-    .line 29
+    .line 13
     iput v0, p0, Ld7/a;->h:I
 
-    .line 30
-    .line 31
+    .line 14
+    .line 15
+    iget-object v0, p0, Ld7/a;->o:[I
+
+    .line 16
+    .line 17
+    iget v1, p0, Ld7/a;->m:I
+
+    .line 18
+    .line 19
+    add-int/lit8 v1, v1, -0x1
+
+    .line 20
+    .line 21
+    aget v2, v0, v1
+
+    .line 22
+    .line 23
+    add-int/lit8 v2, v2, 0x1
+
+    .line 24
+    .line 25
+    aput v2, v0, v1
+
+    .line 26
+    .line 27
     return-void
 
-    .line 32
+    .line 28
     :cond_1
     new-instance v0, Ljava/lang/IllegalStateException;
 
+    .line 29
+    .line 30
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    const-string v2, "Expected null but was "
+
     .line 33
     .line 34
-    new-instance v1, Ljava/lang/StringBuilder;
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 35
     .line 36
-    const-string v2, "Expected END_ARRAY but was "
-
     .line 37
-    .line 38
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {p0}, Ld7/a;->o0()I
 
+    .line 38
     .line 39
     .line 40
+    move-result v2
+
     .line 41
-    invoke-virtual {p0}, Ld7/a;->n0()I
+    invoke-static {v2}, Lcom/meizu/cloud/pushsdk/handler/e;->C(I)Ljava/lang/String;
 
     .line 42
     .line 43
     .line 44
-    move-result v2
+    move-result-object v2
 
     .line 45
-    invoke-static {v2}, Lc0/c0;->A(I)Ljava/lang/String;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 46
     .line 47
     .line 48
-    move-result-object v2
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 49
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 50
     .line 51
+    move-result-object v2
+
     .line 52
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 53
     .line 54
     .line 55
-    move-result-object v2
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 56
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 57
     .line 58
+    move-result-object v1
+
     .line 59
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
     .line 60
     .line 61
     .line 62
-    move-result-object v1
-
-    .line 63
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 64
-    .line 65
-    .line 66
     throw v0
 .end method
 
-.method public final k0(C)Ljava/lang/String;
+.method public final l0(C)Ljava/lang/String;
     .locals 10
 
     .line 1
@@ -5088,7 +5356,7 @@
     .line 65
     .line 66
     .line 67
-    invoke-virtual {p0}, Ld7/a;->p0()C
+    invoke-virtual {p0}, Ld7/a;->q0()C
 
     .line 68
     .line 69
@@ -5190,7 +5458,7 @@
 
     .line 114
     .line 115
-    invoke-virtual {p0, v6}, Ld7/a;->w(I)Z
+    invoke-virtual {p0, v6}, Ld7/a;->D(I)Z
 
     .line 116
     .line 117
@@ -5210,7 +5478,7 @@
 
     .line 123
     .line 124
-    invoke-virtual {p0, p1}, Ld7/a;->u0(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Ld7/a;->v0(Ljava/lang/String;)V
 
     .line 125
     .line 126
@@ -5218,7 +5486,7 @@
     throw v0
 .end method
 
-.method public final l0()Ljava/lang/String;
+.method public final m0()Ljava/lang/String;
     .locals 4
 
     .line 1
@@ -5247,7 +5515,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {p0}, Ld7/a;->m0()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->n0()Ljava/lang/String;
 
     .line 14
     .line 15
@@ -5271,7 +5539,7 @@
 
     .line 23
     .line 24
-    invoke-virtual {p0, v0}, Ld7/a;->k0(C)Ljava/lang/String;
+    invoke-virtual {p0, v0}, Ld7/a;->l0(C)Ljava/lang/String;
 
     .line 25
     .line 26
@@ -5295,7 +5563,7 @@
 
     .line 34
     .line 35
-    invoke-virtual {p0, v0}, Ld7/a;->k0(C)Ljava/lang/String;
+    invoke-virtual {p0, v0}, Ld7/a;->l0(C)Ljava/lang/String;
 
     .line 36
     .line 37
@@ -5451,7 +5719,7 @@
     .line 106
     .line 107
     .line 108
-    invoke-virtual {p0}, Ld7/a;->n0()I
+    invoke-virtual {p0}, Ld7/a;->o0()I
 
     .line 109
     .line 110
@@ -5459,7 +5727,7 @@
     move-result v2
 
     .line 112
-    invoke-static {v2}, Lc0/c0;->A(I)Ljava/lang/String;
+    invoke-static {v2}, Lcom/meizu/cloud/pushsdk/handler/e;->C(I)Ljava/lang/String;
 
     .line 113
     .line 114
@@ -5472,7 +5740,7 @@
     .line 117
     .line 118
     .line 119
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 120
     .line 121
@@ -5501,7 +5769,7 @@
     throw v0
 .end method
 
-.method public final m0()Ljava/lang/String;
+.method public final n0()Ljava/lang/String;
     .locals 7
 
     .line 1
@@ -5681,7 +5949,7 @@
 
     .line 83
     .line 84
-    invoke-virtual {p0, v3}, Ld7/a;->w(I)Z
+    invoke-virtual {p0, v3}, Ld7/a;->D(I)Z
 
     .line 85
     .line 86
@@ -5755,7 +6023,7 @@
     const/4 v2, 0x1
 
     .line 117
-    invoke-virtual {p0, v2}, Ld7/a;->w(I)Z
+    invoke-virtual {p0, v2}, Ld7/a;->D(I)Z
 
     .line 118
     .line 119
@@ -5832,7 +6100,7 @@
     .end packed-switch
 .end method
 
-.method public final n0()I
+.method public final o0()I
     .locals 1
 
     .line 1
@@ -5965,7 +6233,7 @@
     .end packed-switch
 .end method
 
-.method public final o0(I)V
+.method public final p0(I)V
     .locals 3
 
     .line 1
@@ -6060,7 +6328,7 @@
     return-void
 .end method
 
-.method public final p0()C
+.method public final q0()C
     .locals 8
 
     .line 1
@@ -6086,7 +6354,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {p0, v4}, Ld7/a;->w(I)Z
+    invoke-virtual {p0, v4}, Ld7/a;->D(I)Z
 
     .line 12
     .line 13
@@ -6102,7 +6370,7 @@
 
     .line 18
     :cond_0
-    invoke-virtual {p0, v3}, Ld7/a;->u0(Ljava/lang/String;)V
+    invoke-virtual {p0, v3}, Ld7/a;->v0(Ljava/lang/String;)V
 
     .line 19
     .line 20
@@ -6235,7 +6503,7 @@
 
     .line 82
     .line 83
-    invoke-virtual {p0, v6}, Ld7/a;->w(I)Z
+    invoke-virtual {p0, v6}, Ld7/a;->D(I)Z
 
     .line 84
     .line 85
@@ -6251,7 +6519,7 @@
 
     .line 90
     :cond_2
-    invoke-virtual {p0, v3}, Ld7/a;->u0(Ljava/lang/String;)V
+    invoke-virtual {p0, v3}, Ld7/a;->v0(Ljava/lang/String;)V
 
     .line 91
     .line 92
@@ -6428,7 +6696,7 @@
 
     .line 168
     .line 169
-    invoke-virtual {p0, v0}, Ld7/a;->u0(Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, Ld7/a;->v0(Ljava/lang/String;)V
 
     .line 170
     .line 171
@@ -6495,7 +6763,7 @@
     return v6
 .end method
 
-.method public final q0(C)V
+.method public final r0(C)V
     .locals 5
 
     .line 1
@@ -6552,7 +6820,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {p0}, Ld7/a;->p0()C
+    invoke-virtual {p0}, Ld7/a;->q0()C
 
     .line 26
     .line 27
@@ -6604,7 +6872,7 @@
 
     .line 47
     .line 48
-    invoke-virtual {p0, v2}, Ld7/a;->w(I)Z
+    invoke-virtual {p0, v2}, Ld7/a;->D(I)Z
 
     .line 49
     .line 50
@@ -6624,7 +6892,7 @@
 
     .line 56
     .line 57
-    invoke-virtual {p0, p1}, Ld7/a;->u0(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Ld7/a;->v0(Ljava/lang/String;)V
 
     .line 58
     .line 59
@@ -6635,7 +6903,7 @@
     throw p1
 .end method
 
-.method public final r0()V
+.method public final s0()V
     .locals 4
 
     .line 1
@@ -6655,7 +6923,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0, v2}, Ld7/a;->w(I)Z
+    invoke-virtual {p0, v2}, Ld7/a;->D(I)Z
 
     .line 9
     .line 10
@@ -6727,7 +6995,7 @@
     return-void
 .end method
 
-.method public final s0()V
+.method public final t0()V
     .locals 4
 
     .line 1
@@ -6913,7 +7181,7 @@
     const/4 v0, 0x1
 
     .line 86
-    invoke-virtual {p0, v0}, Ld7/a;->w(I)Z
+    invoke-virtual {p0, v0}, Ld7/a;->D(I)Z
 
     .line 87
     .line 88
@@ -6936,7 +7204,61 @@
     .end packed-switch
 .end method
 
-.method public final t0()V
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    const-class v1, Ld7/a;
+
+    .line 7
+    .line 8
+    invoke-virtual {v1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
+
+    .line 12
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-object v1
+
+    .line 19
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object v0
+
+    .line 26
+    return-object v0
+.end method
+
+.method public final u0()V
     .locals 7
 
     .line 1
@@ -7012,7 +7334,7 @@
 
     .line 31
     :pswitch_3
-    invoke-virtual {p0}, Ld7/a;->s0()V
+    invoke-virtual {p0}, Ld7/a;->t0()V
 
     .line 32
     .line 33
@@ -7040,7 +7362,7 @@
 
     .line 44
     :pswitch_4
-    invoke-virtual {p0, v4}, Ld7/a;->q0(C)V
+    invoke-virtual {p0, v4}, Ld7/a;->r0(C)V
 
     .line 45
     .line 46
@@ -7068,7 +7390,7 @@
 
     .line 57
     :pswitch_5
-    invoke-virtual {p0, v3}, Ld7/a;->q0(C)V
+    invoke-virtual {p0, v3}, Ld7/a;->r0(C)V
 
     .line 58
     .line 59
@@ -7096,7 +7418,7 @@
 
     .line 70
     :pswitch_6
-    invoke-virtual {p0}, Ld7/a;->s0()V
+    invoke-virtual {p0}, Ld7/a;->t0()V
 
     .line 71
     .line 72
@@ -7105,7 +7427,7 @@
 
     .line 74
     :pswitch_7
-    invoke-virtual {p0, v4}, Ld7/a;->q0(C)V
+    invoke-virtual {p0, v4}, Ld7/a;->r0(C)V
 
     .line 75
     .line 76
@@ -7114,7 +7436,7 @@
 
     .line 78
     :pswitch_8
-    invoke-virtual {p0, v3}, Ld7/a;->q0(C)V
+    invoke-virtual {p0, v3}, Ld7/a;->r0(C)V
 
     .line 79
     .line 80
@@ -7143,7 +7465,7 @@
 
     .line 90
     :pswitch_a
-    invoke-virtual {p0, v6}, Ld7/a;->o0(I)V
+    invoke-virtual {p0, v6}, Ld7/a;->p0(I)V
 
     .line 91
     .line 92
@@ -7198,7 +7520,7 @@
     const/4 v2, 0x3
 
     .line 113
-    invoke-virtual {p0, v2}, Ld7/a;->o0(I)V
+    invoke-virtual {p0, v2}, Ld7/a;->p0(I)V
 
     .line 114
     .line 115
@@ -7266,61 +7588,7 @@
     .end packed-switch
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    const-class v1, Ld7/a;
-
-    .line 7
-    .line 8
-    invoke-virtual {v1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v1
-
-    .line 12
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 13
-    .line 14
-    .line 15
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-object v1
-
-    .line 19
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 20
-    .line 21
-    .line 22
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-object v0
-
-    .line 26
-    return-object v0
-.end method
-
-.method public final u0(Ljava/lang/String;)V
+.method public final v0(Ljava/lang/String;)V
     .locals 2
 
     .line 1
@@ -7336,7 +7604,7 @@
     move-result-object p1
 
     .line 7
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 8
     .line 9
@@ -7365,7 +7633,145 @@
     throw v0
 .end method
 
-.method public final v()V
+.method public final x()V
+    .locals 3
+
+    .line 1
+    iget v0, p0, Ld7/a;->h:I
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Ld7/a;->j()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    :cond_0
+    const/4 v1, 0x4
+
+    .line 10
+    if-ne v0, v1, :cond_1
+
+    .line 11
+    .line 12
+    iget v0, p0, Ld7/a;->m:I
+
+    .line 13
+    .line 14
+    add-int/lit8 v1, v0, -0x1
+
+    .line 15
+    .line 16
+    iput v1, p0, Ld7/a;->m:I
+
+    .line 17
+    .line 18
+    iget-object v1, p0, Ld7/a;->o:[I
+
+    .line 19
+    .line 20
+    add-int/lit8 v0, v0, -0x2
+
+    .line 21
+    .line 22
+    aget v2, v1, v0
+
+    .line 23
+    .line 24
+    add-int/lit8 v2, v2, 0x1
+
+    .line 25
+    .line 26
+    aput v2, v1, v0
+
+    .line 27
+    .line 28
+    const/4 v0, 0x0
+
+    .line 29
+    iput v0, p0, Ld7/a;->h:I
+
+    .line 30
+    .line 31
+    return-void
+
+    .line 32
+    :cond_1
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 33
+    .line 34
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 35
+    .line 36
+    const-string v2, "Expected END_ARRAY but was "
+
+    .line 37
+    .line 38
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {p0}, Ld7/a;->o0()I
+
+    .line 42
+    .line 43
+    .line 44
+    move-result v2
+
+    .line 45
+    invoke-static {v2}, Lcom/meizu/cloud/pushsdk/handler/e;->C(I)Ljava/lang/String;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object v2
+
+    .line 49
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 50
+    .line 51
+    .line 52
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object v2
+
+    .line 56
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 57
+    .line 58
+    .line 59
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v1
+
+    .line 63
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 64
+    .line 65
+    .line 66
+    throw v0
+.end method
+
+.method public final y()V
     .locals 5
 
     .line 1
@@ -7463,7 +7869,7 @@
     .line 43
     .line 44
     .line 45
-    invoke-virtual {p0}, Ld7/a;->n0()I
+    invoke-virtual {p0}, Ld7/a;->o0()I
 
     .line 46
     .line 47
@@ -7471,7 +7877,7 @@
     move-result v2
 
     .line 49
-    invoke-static {v2}, Lc0/c0;->A(I)Ljava/lang/String;
+    invoke-static {v2}, Lcom/meizu/cloud/pushsdk/handler/e;->C(I)Ljava/lang/String;
 
     .line 50
     .line 51
@@ -7484,7 +7890,7 @@
     .line 54
     .line 55
     .line 56
-    invoke-virtual {p0}, Ld7/a;->D()Ljava/lang/String;
+    invoke-virtual {p0}, Ld7/a;->P()Ljava/lang/String;
 
     .line 57
     .line 58
@@ -7511,410 +7917,4 @@
     .line 69
     .line 70
     throw v0
-.end method
-
-.method public final w(I)Z
-    .locals 7
-
-    .line 1
-    iget v0, p0, Ld7/a;->g:I
-
-    .line 2
-    .line 3
-    iget v1, p0, Ld7/a;->d:I
-
-    .line 4
-    .line 5
-    sub-int/2addr v0, v1
-
-    .line 6
-    iput v0, p0, Ld7/a;->g:I
-
-    .line 7
-    .line 8
-    iget v0, p0, Ld7/a;->e:I
-
-    .line 9
-    .line 10
-    const/4 v2, 0x0
-
-    .line 11
-    iget-object v3, p0, Ld7/a;->c:[C
-
-    .line 12
-    .line 13
-    if-eq v0, v1, :cond_0
-
-    .line 14
-    .line 15
-    sub-int/2addr v0, v1
-
-    .line 16
-    iput v0, p0, Ld7/a;->e:I
-
-    .line 17
-    .line 18
-    invoke-static {v3, v1, v3, v2, v0}, Ljava/lang/System;->arraycopy(Ljava/lang/Object;ILjava/lang/Object;II)V
-
-    .line 19
-    .line 20
-    .line 21
-    goto :goto_0
-
-    .line 22
-    :cond_0
-    iput v2, p0, Ld7/a;->e:I
-
-    .line 23
-    .line 24
-    :goto_0
-    iput v2, p0, Ld7/a;->d:I
-
-    .line 25
-    .line 26
-    :cond_1
-    iget v0, p0, Ld7/a;->e:I
-
-    .line 27
-    .line 28
-    array-length v1, v3
-
-    .line 29
-    sub-int/2addr v1, v0
-
-    .line 30
-    iget-object v4, p0, Ld7/a;->a:Ljava/io/StringReader;
-
-    .line 31
-    .line 32
-    invoke-virtual {v4, v3, v0, v1}, Ljava/io/Reader;->read([CII)I
-
-    .line 33
-    .line 34
-    .line 35
-    move-result v0
-
-    .line 36
-    const/4 v1, -0x1
-
-    .line 37
-    if-eq v0, v1, :cond_3
-
-    .line 38
-    .line 39
-    iget v1, p0, Ld7/a;->e:I
-
-    .line 40
-    .line 41
-    add-int/2addr v1, v0
-
-    .line 42
-    iput v1, p0, Ld7/a;->e:I
-
-    .line 43
-    .line 44
-    iget v0, p0, Ld7/a;->f:I
-
-    .line 45
-    .line 46
-    const/4 v4, 0x1
-
-    .line 47
-    if-nez v0, :cond_2
-
-    .line 48
-    .line 49
-    iget v0, p0, Ld7/a;->g:I
-
-    .line 50
-    .line 51
-    if-nez v0, :cond_2
-
-    .line 52
-    .line 53
-    if-lez v1, :cond_2
-
-    .line 54
-    .line 55
-    aget-char v5, v3, v2
-
-    .line 56
-    .line 57
-    const v6, 0xfeff
-
-    .line 58
-    .line 59
-    .line 60
-    if-ne v5, v6, :cond_2
-
-    .line 61
-    .line 62
-    iget v5, p0, Ld7/a;->d:I
-
-    .line 63
-    .line 64
-    add-int/2addr v5, v4
-
-    .line 65
-    iput v5, p0, Ld7/a;->d:I
-
-    .line 66
-    .line 67
-    add-int/lit8 v0, v0, 0x1
-
-    .line 68
-    .line 69
-    iput v0, p0, Ld7/a;->g:I
-
-    .line 70
-    .line 71
-    add-int/lit8 p1, p1, 0x1
-
-    .line 72
-    .line 73
-    :cond_2
-    if-lt v1, p1, :cond_1
-
-    .line 74
-    .line 75
-    return v4
-
-    .line 76
-    :cond_3
-    return v2
-.end method
-
-.method public final x(Z)Ljava/lang/String;
-    .locals 5
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "$"
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    const/4 v1, 0x0
-
-    .line 9
-    :goto_0
-    iget v2, p0, Ld7/a;->m:I
-
-    .line 10
-    .line 11
-    if-ge v1, v2, :cond_4
-
-    .line 12
-    .line 13
-    iget-object v3, p0, Ld7/a;->l:[I
-
-    .line 14
-    .line 15
-    aget v3, v3, v1
-
-    .line 16
-    .line 17
-    const/4 v4, 0x1
-
-    .line 18
-    if-eq v3, v4, :cond_1
-
-    .line 19
-    .line 20
-    const/4 v4, 0x2
-
-    .line 21
-    if-eq v3, v4, :cond_1
-
-    .line 22
-    .line 23
-    const/4 v2, 0x3
-
-    .line 24
-    if-eq v3, v2, :cond_0
-
-    .line 25
-    .line 26
-    const/4 v2, 0x4
-
-    .line 27
-    if-eq v3, v2, :cond_0
-
-    .line 28
-    .line 29
-    const/4 v2, 0x5
-
-    .line 30
-    if-eq v3, v2, :cond_0
-
-    .line 31
-    .line 32
-    goto :goto_1
-
-    .line 33
-    :cond_0
-    const/16 v2, 0x2e
-
-    .line 34
-    .line 35
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    iget-object v2, p0, Ld7/a;->n:[Ljava/lang/String;
-
-    .line 39
-    .line 40
-    aget-object v2, v2, v1
-
-    .line 41
-    .line 42
-    if-eqz v2, :cond_3
-
-    .line 43
-    .line 44
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 45
-    .line 46
-    .line 47
-    goto :goto_1
-
-    .line 48
-    :cond_1
-    iget-object v3, p0, Ld7/a;->o:[I
-
-    .line 49
-    .line 50
-    aget v3, v3, v1
-
-    .line 51
-    .line 52
-    if-eqz p1, :cond_2
-
-    .line 53
-    .line 54
-    if-lez v3, :cond_2
-
-    .line 55
-    .line 56
-    add-int/lit8 v2, v2, -0x1
-
-    .line 57
-    .line 58
-    if-ne v1, v2, :cond_2
-
-    .line 59
-    .line 60
-    add-int/lit8 v3, v3, -0x1
-
-    .line 61
-    .line 62
-    :cond_2
-    const/16 v2, 0x5b
-
-    .line 63
-    .line 64
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 65
-    .line 66
-    .line 67
-    invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 68
-    .line 69
-    .line 70
-    const/16 v2, 0x5d
-
-    .line 71
-    .line 72
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 73
-    .line 74
-    .line 75
-    :cond_3
-    :goto_1
-    add-int/lit8 v1, v1, 0x1
-
-    .line 76
-    .line 77
-    goto :goto_0
-
-    .line 78
-    :cond_4
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 79
-    .line 80
-    .line 81
-    move-result-object p1
-
-    .line 82
-    return-object p1
-.end method
-
-.method public final y()Z
-    .locals 2
-
-    .line 1
-    iget v0, p0, Ld7/a;->h:I
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Ld7/a;->j()I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    :cond_0
-    const/4 v1, 0x2
-
-    .line 10
-    if-eq v0, v1, :cond_1
-
-    .line 11
-    .line 12
-    const/4 v1, 0x4
-
-    .line 13
-    if-eq v0, v1, :cond_1
-
-    .line 14
-    .line 15
-    const/16 v1, 0x11
-
-    .line 16
-    .line 17
-    if-eq v0, v1, :cond_1
-
-    .line 18
-    .line 19
-    const/4 v0, 0x1
-
-    .line 20
-    return v0
-
-    .line 21
-    :cond_1
-    const/4 v0, 0x0
-
-    .line 22
-    return v0
 .end method

@@ -1,32 +1,32 @@
 package com.remote.streamer.push;
 
-import Af.C0084c;
-import Af.T;
-import Af.e0;
-import Oe.f;
-import Oe.k;
+import Ae.i;
+import Ae.j;
+import Af.g;
+import Cf.C0260c;
+import Cf.T;
+import Cf.e0;
+import Qe.f;
+import Qe.k;
+import com.meizu.cloud.pushsdk.handler.e;
 import java.util.List;
-import p032c0.c0;
-import p179m5.a;
-import p297ua.C2625w;
-import p297ua.C2627y;
-import p330wf.b;
-import p330wf.h;
-import p357ye.i;
-import p358yf.g;
+import p324wa.C2673w;
+import p324wa.C2675y;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class DeviceAppListChangedData {
-    private static final p357ye.h[] $childSerializers;
-    private final List<C2627y> deviceAppList;
+    private static final i[] $childSerializers;
+    private final List<C2675y> deviceAppList;
     private final String deviceId;
     private final List<RemovedDeviceApp> removedDeviceAppList;
     public static final Companion Companion = new Companion(null);
     public static final int $stable = 8;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -41,13 +41,13 @@ public final class DeviceAppListChangedData {
     }
 
     static {
-        i iVar = i.f48729b;
-        $childSerializers = new p357ye.h[]{null, a.J(iVar, new p010aa.f(3)), a.J(iVar, new p010aa.f(4))};
+        j jVar = j.f1683b;
+        $childSerializers = new i[]{null, U3.f.I(jVar, new p042ca.b(6)), U3.f.I(jVar, new p042ca.b(7))};
     }
 
-    public /* synthetic */ DeviceAppListChangedData(int i10, String str, List list, List list2, e0 e0Var) {
-        if (7 != (i10 & 7)) {
-            T.g(i10, 7, DeviceAppListChangedData$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ DeviceAppListChangedData(int i7, String str, List list, List list2, e0 e0Var) {
+        if (7 != (i7 & 7)) {
+            T.g(i7, 7, DeviceAppListChangedData$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
         this.deviceId = str;
@@ -57,40 +57,40 @@ public final class DeviceAppListChangedData {
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final /* synthetic */ b _childSerializers$_anonymous_() {
-        return new C0084c(C2625w.f47165a);
+        return new C0260c(C2673w.f48207a);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final /* synthetic */ b _childSerializers$_anonymous_$0() {
-        return new C0084c(RemovedDeviceApp$$serializer.INSTANCE);
+        return new C0260c(RemovedDeviceApp$$serializer.INSTANCE);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public static /* synthetic */ DeviceAppListChangedData copy$default(DeviceAppListChangedData deviceAppListChangedData, String str, List list, List list2, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ DeviceAppListChangedData copy$default(DeviceAppListChangedData deviceAppListChangedData, String str, List list, List list2, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             str = deviceAppListChangedData.deviceId;
         }
-        if ((i10 & 2) != 0) {
+        if ((i7 & 2) != 0) {
             list = deviceAppListChangedData.deviceAppList;
         }
-        if ((i10 & 4) != 0) {
+        if ((i7 & 4) != 0) {
             list2 = deviceAppListChangedData.removedDeviceAppList;
         }
         return deviceAppListChangedData.copy(str, list, list2);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(DeviceAppListChangedData deviceAppListChangedData, p371zf.b bVar, g gVar) {
-        p357ye.h[] hVarArr = $childSerializers;
-        bVar.m(gVar, 0, deviceAppListChangedData.deviceId);
-        bVar.D(gVar, 1, (b) hVarArr[1].getValue(), deviceAppListChangedData.deviceAppList);
-        bVar.D(gVar, 2, (b) hVarArr[2].getValue(), deviceAppListChangedData.removedDeviceAppList);
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(DeviceAppListChangedData deviceAppListChangedData, Bf.b bVar, g gVar) {
+        i[] iVarArr = $childSerializers;
+        bVar.k(gVar, 0, deviceAppListChangedData.deviceId);
+        bVar.r(gVar, 1, (b) iVarArr[1].getValue(), deviceAppListChangedData.deviceAppList);
+        bVar.r(gVar, 2, (b) iVarArr[2].getValue(), deviceAppListChangedData.removedDeviceAppList);
     }
 
     public final String component1() {
         return this.deviceId;
     }
 
-    public final List<C2627y> component2() {
+    public final List<C2675y> component2() {
         return this.deviceAppList;
     }
 
@@ -98,7 +98,7 @@ public final class DeviceAppListChangedData {
         return this.removedDeviceAppList;
     }
 
-    public final DeviceAppListChangedData copy(String str, List<C2627y> list, List<RemovedDeviceApp> list2) {
+    public final DeviceAppListChangedData copy(String str, List<C2675y> list, List<RemovedDeviceApp> list2) {
         k.e(str, "deviceId");
         k.e(list, "deviceAppList");
         k.e(list2, "removedDeviceAppList");
@@ -116,7 +116,7 @@ public final class DeviceAppListChangedData {
         return k.a(this.deviceId, deviceAppListChangedData.deviceId) && k.a(this.deviceAppList, deviceAppListChangedData.deviceAppList) && k.a(this.removedDeviceAppList, deviceAppListChangedData.removedDeviceAppList);
     }
 
-    public final List<C2627y> getDeviceAppList() {
+    public final List<C2675y> getDeviceAppList() {
         return this.deviceAppList;
     }
 
@@ -129,14 +129,14 @@ public final class DeviceAppListChangedData {
     }
 
     public int hashCode() {
-        return this.removedDeviceAppList.hashCode() + c0.b(this.deviceId.hashCode() * 31, 31, this.deviceAppList);
+        return this.removedDeviceAppList.hashCode() + e.a(this.deviceId.hashCode() * 31, 31, this.deviceAppList);
     }
 
     public String toString() {
         return "DeviceAppListChangedData(deviceId=" + this.deviceId + ", deviceAppList=" + this.deviceAppList + ", removedDeviceAppList=" + this.removedDeviceAppList + ")";
     }
 
-    public DeviceAppListChangedData(String str, List<C2627y> list, List<RemovedDeviceApp> list2) {
+    public DeviceAppListChangedData(String str, List<C2675y> list, List<RemovedDeviceApp> list2) {
         k.e(str, "deviceId");
         k.e(list, "deviceAppList");
         k.e(list2, "removedDeviceAppList");

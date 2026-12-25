@@ -1,6 +1,7 @@
 package com.google.android.material.progressindicator;
 
 import I6.a;
+import I6.b;
 import I6.d;
 import I6.e;
 import android.graphics.Canvas;
@@ -10,10 +11,10 @@ import android.widget.ProgressBar;
 import com.netease.uuremote.R;
 import java.util.Arrays;
 import java.util.WeakHashMap;
-import p020b5.b;
-import p306v2.Q;
+import p305v2.O;
+import p321w7.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class BaseProgressIndicator<S> extends ProgressBar {
     private d getCurrentDrawingDelegate() {
@@ -85,7 +86,7 @@ public abstract class BaseProgressIndicator<S> extends ProgressBar {
         getProgressDrawable();
         getProgressDrawable();
         getIndeterminateDrawable();
-        WeakHashMap weakHashMap = Q.f47586a;
+        WeakHashMap weakHashMap = O.f47660a;
         if (isAttachedToWindow() && getWindowVisibility() == 0) {
             View view = this;
             while (view.getVisibility() == 0) {
@@ -129,18 +130,18 @@ public abstract class BaseProgressIndicator<S> extends ProgressBar {
     }
 
     @Override // android.widget.ProgressBar, android.view.View
-    public final synchronized void onMeasure(int i10, int i11) {
+    public final synchronized void onMeasure(int i7, int i10) {
         getCurrentDrawingDelegate();
     }
 
     @Override // android.view.View
-    public final void onVisibilityChanged(View view, int i10) {
-        super.onVisibilityChanged(view, i10);
+    public final void onVisibilityChanged(View view, int i7) {
+        super.onVisibilityChanged(view, i7);
     }
 
     @Override // android.view.View
-    public final void onWindowVisibilityChanged(int i10) {
-        super.onWindowVisibilityChanged(i10);
+    public final void onWindowVisibilityChanged(int i7) {
+        super.onWindowVisibilityChanged(i7);
     }
 
     public void setAnimatorDurationScaleProvider(a aVar) {
@@ -148,7 +149,7 @@ public abstract class BaseProgressIndicator<S> extends ProgressBar {
         getIndeterminateDrawable();
     }
 
-    public void setHideAnimationBehavior(int i10) {
+    public void setHideAnimationBehavior(int i7) {
         throw null;
     }
 
@@ -180,7 +181,7 @@ public abstract class BaseProgressIndicator<S> extends ProgressBar {
 
     public void setIndicatorColor(int... iArr) {
         if (iArr.length == 0) {
-            iArr = new int[]{b.s(getContext(), R.attr.colorPrimary, -1)};
+            iArr = new int[]{c.s(getContext(), R.attr.colorPrimary, -1)};
         }
         if (!Arrays.equals(getIndicatorColor(), iArr)) {
             throw null;
@@ -188,14 +189,14 @@ public abstract class BaseProgressIndicator<S> extends ProgressBar {
     }
 
     @Override // android.widget.ProgressBar
-    public synchronized void setProgress(int i10) {
+    public synchronized void setProgress(int i7) {
         if (isIndeterminate()) {
             return;
         }
         if (isIndeterminate()) {
             getProgressDrawable();
         } else {
-            super.setProgress(i10);
+            super.setProgress(i7);
             getProgressDrawable();
         }
     }
@@ -208,24 +209,24 @@ public abstract class BaseProgressIndicator<S> extends ProgressBar {
         super.setProgressDrawable(null);
     }
 
-    public void setShowAnimationBehavior(int i10) {
+    public void setShowAnimationBehavior(int i7) {
         throw null;
     }
 
-    public void setTrackColor(int i10) {
+    public void setTrackColor(int i7) {
         throw null;
     }
 
-    public void setTrackCornerRadius(int i10) {
+    public void setTrackCornerRadius(int i7) {
         throw null;
     }
 
-    public void setTrackThickness(int i10) {
+    public void setTrackThickness(int i7) {
         throw null;
     }
 
-    public void setVisibilityAfterHide(int i10) {
-        if (i10 != 0 && i10 != 4 && i10 != 8) {
+    public void setVisibilityAfterHide(int i7) {
+        if (i7 != 0 && i7 != 4 && i7 != 8) {
             throw new IllegalArgumentException("The component's visibility must be one of VISIBLE, INVISIBLE, and GONE defined in View.");
         }
     }
@@ -239,7 +240,7 @@ public abstract class BaseProgressIndicator<S> extends ProgressBar {
     }
 
     @Override // android.widget.ProgressBar
-    public I6.b getProgressDrawable() {
+    public b getProgressDrawable() {
         if (super.getProgressDrawable() == null) {
             return null;
         }

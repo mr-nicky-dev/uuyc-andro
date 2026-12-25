@@ -1,6 +1,6 @@
 .class public abstract LB7/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -682,7 +682,7 @@
 
     .line 59
     .line 60
-    invoke-static {p1}, Lm5/b;->m(I)V
+    invoke-static {p1}, Lm5/c;->n(I)V
 
     .line 61
     .line 62
@@ -700,7 +700,7 @@
     and-long/2addr v0, v2
 
     .line 70
-    invoke-static {p1, v0, v1}, Lm5/c;->w0(IJ)Ljava/lang/String;
+    invoke-static {p1, v0, v1}, LZ4/a;->B(IJ)Ljava/lang/String;
 
     .line 71
     .line 72
@@ -1009,7 +1009,7 @@
 
     .line 96
     :cond_5
-    invoke-static {p1, v7, p2}, Lt5/a;->u(FFF)F
+    invoke-static {p1, v7, p2}, Lw7/c;->m(FFF)F
 
     .line 97
     .line 98
@@ -1021,7 +1021,7 @@
 
     .line 101
     .line 102
-    invoke-static {v2, v7, p0}, Lt5/a;->u(FFF)F
+    invoke-static {v2, v7, p0}, Lw7/c;->m(FFF)F
 
     .line 103
     .line 104
@@ -1036,7 +1036,7 @@
     const/4 p1, 0x2
 
     .line 109
-    invoke-static {v3, v7, p0}, Lt5/a;->u(FFF)F
+    invoke-static {v3, v7, p0}, Lw7/c;->m(FFF)F
 
     .line 110
     .line 111

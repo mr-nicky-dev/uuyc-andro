@@ -1,38 +1,24 @@
 package p009a9;
 
-import Oe.k;
+import Ge.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class p implements s {
+public final class p extends c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final u f17296a;
+    public l f17792a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final h f17297b;
+    public /* synthetic */ Object f17793b;
 
-    public p(u uVar, h hVar) {
-        this.f17296a = uVar;
-        this.f17297b = hVar;
-    }
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public int f17794c;
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof p)) {
-            return false;
-        }
-        p pVar = (p) obj;
-        return k.a(this.f17296a, pVar.f17296a) && k.a(this.f17297b, pVar.f17297b);
-    }
-
-    public final int hashCode() {
-        return this.f17297b.hashCode() + (this.f17296a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return "Purchase(status=" + this.f17296a + ", popupConfig=" + this.f17297b + ")";
+    @Override // Ge.a
+    public final Object invokeSuspend(Object obj) {
+        this.f17793b = obj;
+        this.f17794c |= Integer.MIN_VALUE;
+        return q.g(null, this);
     }
 }

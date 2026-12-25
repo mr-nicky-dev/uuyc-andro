@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/replay/capture/k;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -26,11 +26,11 @@
 
     move-object/from16 v13, p1
 
-    invoke-static {v13, v12}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v13, v12}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "replayId"
 
-    invoke-static {v2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     if-eqz v10, :cond_22
 
@@ -118,7 +118,7 @@
 
     new-array v6, v8, [Ljava/lang/Object;
 
-    invoke-interface {v0, v4, v5, v6}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v4, v5, v6}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     move/from16 v3, p7
 
@@ -177,7 +177,7 @@
     iget-object v7, v0, Lcom/google/protobuf/W1;->e:Ljava/lang/Object;
 
     .line 18
-    invoke-interface {v7}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v7}, LAe/i;->getValue()Ljava/lang/Object;
 
     move-result-object v7
 
@@ -206,7 +206,7 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_7
 
     .line 23
-    invoke-static {v13, v12}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v13, v12}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 24
     iput-object v0, v10, Lio/sentry/android/replay/h;->f:Lcom/google/protobuf/W1;
@@ -221,7 +221,7 @@
     div-long/2addr v6, v8
 
     .line 26
-    invoke-static {v14}, Lze/l;->o0(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {v14}, LBe/m;->x0(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -238,19 +238,19 @@
     if-gtz v13, :cond_2
 
     .line 27
-    sget-object v8, LUe/k;->d:LUe/k;
+    sget-object v8, LWe/k;->d:LWe/k;
 
     goto :goto_0
 
     .line 28
     :cond_2
-    new-instance v13, LUe/k;
+    new-instance v13, LWe/k;
 
     const-wide/16 v22, 0x1
 
     sub-long v3, v16, v22
 
-    invoke-direct {v13, v8, v9, v3, v4}, LUe/k;-><init>(JJ)V
+    invoke-direct {v13, v8, v9, v3, v4}, LWe/k;-><init>(JJ)V
 
     move-object v8, v13
 
@@ -258,7 +258,7 @@
     :goto_0
     const-string v3, "<this>"
 
-    invoke-static {v8, v3}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v8, v3}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     cmp-long v3, v6, v18
 
@@ -277,16 +277,16 @@
 
     move-result-object v4
 
-    invoke-static {v3, v4}, Lt5/a;->r(ZLjava/lang/Number;)V
+    invoke-static {v3, v4}, Lw7/c;->j(ZLjava/lang/Number;)V
 
     .line 31
-    iget-wide v3, v8, LUe/i;->a:J
+    iget-wide v3, v8, LWe/i;->a:J
 
     .line 32
-    iget-wide v12, v8, LUe/i;->b:J
+    iget-wide v12, v8, LWe/i;->b:J
 
     .line 33
-    iget-wide v8, v8, LUe/i;->c:J
+    iget-wide v8, v8, LWe/i;->c:J
 
     cmp-long v8, v8, v18
 
@@ -303,20 +303,20 @@
 
     .line 34
     :goto_2
-    new-instance v25, LUe/i;
+    new-instance v25, LWe/i;
 
     move-wide/from16 v26, v3
 
     move-wide/from16 v28, v12
 
-    invoke-direct/range {v25 .. v31}, LUe/i;-><init>(JJJ)V
+    invoke-direct/range {v25 .. v31}, LWe/i;-><init>(JJJ)V
 
     move-object/from16 v3, v25
 
     cmp-long v4, v30, v18
 
     .line 35
-    iget-wide v8, v3, LUe/i;->b:J
+    iget-wide v8, v3, LWe/i;->b:J
 
     if-lez v4, :cond_5
 
@@ -442,7 +442,7 @@
     :try_start_3
     const-string v6, "bitmap"
 
-    invoke-static {v0, v6}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v6}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     invoke-virtual {v13, v0}, Lcom/google/protobuf/W1;->b(Landroid/graphics/Bitmap;)V
     :try_end_3
@@ -468,7 +468,7 @@
 
     :goto_9
     :try_start_4
-    invoke-static {v4, v6}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v4, v6}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 43
     invoke-virtual {v0}, Landroid/graphics/Bitmap;->recycle()V
@@ -505,7 +505,7 @@
     move-exception v0
 
     :try_start_6
-    invoke-static {v4, v6}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v4, v6}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     throw v0
     :try_end_6
@@ -529,7 +529,7 @@
     const-string v7, "Unable to decode bitmap and encode it into a video, skipping frame"
 
     .line 48
-    invoke-interface {v4, v6, v7, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v4, v6, v7, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     :goto_c
     if-eqz v3, :cond_c
@@ -575,7 +575,7 @@
 
     new-array v7, v6, [Ljava/lang/Object;
 
-    invoke-interface {v0, v3, v4, v7}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v3, v4, v7}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 53
     invoke-virtual {v10, v5}, Lio/sentry/android/replay/h;->c(Ljava/io/File;)V
@@ -656,10 +656,10 @@
     .catchall {:try_start_7 .. :try_end_7} :catchall_5
 
     .line 61
-    invoke-static {v3, v13}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v3, v13}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 62
-    new-instance v8, LOe/v;
+    new-instance v8, LQe/v;
 
     .line 63
     invoke-direct {v8}, Ljava/lang/Object;-><init>()V
@@ -683,10 +683,10 @@
 
     invoke-direct/range {v4 .. v9}, LZ/o;-><init>(JLjava/lang/Object;Ljava/io/Serializable;I)V
 
-    invoke-static {v14, v4}, Lze/q;->d0(Ljava/util/List;LNe/d;)V
+    invoke-static {v14, v4}, LBe/r;->m0(Ljava/util/List;LPe/d;)V
 
     .line 65
-    iget-object v0, v8, LOe/v;->a:Ljava/lang/Object;
+    iget-object v0, v8, LQe/v;->a:Ljava/lang/Object;
 
     check-cast v0, Ljava/lang/String;
 
@@ -713,15 +713,15 @@
     if-nez p14, :cond_15
 
     .line 70
-    new-instance v7, LOe/v;
+    new-instance v7, LQe/v;
 
     .line 71
     invoke-direct {v7}, Ljava/lang/Object;-><init>()V
 
     .line 72
-    sget-object v8, Lze/s;->a:Lze/s;
+    sget-object v8, LBe/t;->a:LBe/t;
 
-    iput-object v8, v7, LOe/v;->a:Ljava/lang/Object;
+    iput-object v8, v7, LQe/v;->a:Ljava/lang/Object;
 
     if-eqz v1, :cond_14
 
@@ -730,14 +730,14 @@
 
     const/4 v9, 0x1
 
-    invoke-direct {v8, v7, v9}, Lio/sentry/android/replay/j;-><init>(LOe/v;I)V
+    invoke-direct {v8, v7, v9}, Lio/sentry/android/replay/j;-><init>(LQe/v;I)V
 
     .line 74
     invoke-interface {v1, v8}, Lio/sentry/Z;->u(Lio/sentry/r1;)V
 
     .line 75
     :cond_14
-    iget-object v1, v7, LOe/v;->a:Ljava/lang/Object;
+    iget-object v1, v7, LQe/v;->a:Ljava/lang/Object;
 
     check-cast v1, Ljava/util/List;
 
@@ -754,13 +754,13 @@
 
     add-long/2addr v7, v5
 
-    invoke-static {v7, v8}, Lm5/d;->o(J)Ljava/util/Date;
+    invoke-static {v7, v8}, LB/e;->K(J)Ljava/util/Date;
 
     move-result-object v7
 
     const-string v8, "getDateTime(segmentTimestamp.time + videoDuration)"
 
-    invoke-static {v7, v8}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, v8}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 77
     new-instance v8, Lio/sentry/q2;
@@ -943,11 +943,11 @@
 
     move-result-object v4
 
-    invoke-interface {v4}, Lio/sentry/j1;->w()Lio/sentry/i1;
+    invoke-interface {v4}, Lio/sentry/j1;->y()Lio/sentry/i1;
 
     move-result-object v4
 
-    invoke-interface {v4, v3}, Lio/sentry/i1;->n(Lio/sentry/e;)Lio/sentry/rrweb/b;
+    invoke-interface {v4, v3}, Lio/sentry/i1;->o(Lio/sentry/e;)Lio/sentry/rrweb/b;
 
     move-result-object v3
 
@@ -985,7 +985,7 @@
     :goto_14
     const-string v5, "navigation"
 
-    invoke-static {v4, v5}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v4, v5}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v4
 
@@ -1020,7 +1020,7 @@
     iget-object v3, v3, Lio/sentry/rrweb/a;->i:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 120
-    invoke-static {v3}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v3}, LQe/k;->b(Ljava/lang/Object;)V
 
     invoke-interface {v3, v5}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -1028,7 +1028,7 @@
 
     const-string v4, "null cannot be cast to non-null type kotlin.String"
 
-    invoke-static {v3, v4}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v4}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     check-cast v3, Ljava/lang/String;
 
@@ -1040,13 +1040,13 @@
     if-eqz p13, :cond_1c
 
     .line 121
-    invoke-static {v0}, Lze/l;->q0(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {v0}, LBe/m;->z0(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object v1
 
     move-object/from16 v11, p13
 
-    invoke-static {v1, v11}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v11}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -1068,7 +1068,7 @@
 
     const-string v5, "events.iterator()"
 
-    invoke-static {v1, v5}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v5}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 125
     :cond_1d
@@ -1270,7 +1270,7 @@
     invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
     .line 166
-    invoke-static {v10, v2}, Lze/l;->H0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
+    invoke-static {v10, v2}, LBe/m;->Q0(Ljava/lang/Iterable;Ljava/util/Comparator;)Ljava/util/List;
 
     move-result-object v2
 
@@ -1297,7 +1297,7 @@
     :catchall_6
     move-exception v0
 
-    invoke-static {v3, v1}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v3, v1}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     throw v0
 
@@ -1321,7 +1321,7 @@
     :catchall_8
     move-exception v0
 
-    invoke-static {v13, v1}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v13, v1}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     throw v0
 

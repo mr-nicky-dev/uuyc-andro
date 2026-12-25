@@ -1,28 +1,28 @@
 package E8;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class v extends Ee.c {
+public final class v extends y {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public /* synthetic */ Object f5225a;
+    public final p011ab.q f5166a;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ w f5226b;
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f5227c;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public v(w wVar, Ee.c cVar) {
-        super(cVar);
-        this.f5226b = wVar;
+    public v(p011ab.q qVar) {
+        this.f5166a = qVar;
     }
 
-    @Override // Ee.a
-    public final Object invokeSuspend(Object obj) {
-        this.f5225a = obj;
-        this.f5227c |= Integer.MIN_VALUE;
-        return w.m(this.f5226b, this);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof v) && Qe.k.a(this.f5166a, ((v) obj).f5166a);
+    }
+
+    public final int hashCode() {
+        return this.f5166a.hashCode();
+    }
+
+    public final String toString() {
+        return "Error(failure=" + this.f5166a + ")";
     }
 }

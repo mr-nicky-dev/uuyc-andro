@@ -4,12 +4,12 @@ import android.app.NotificationChannel;
 import android.content.Context;
 import java.util.concurrent.Callable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class bw implements Callable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ NotificationChannel f31092a;
+    final /* synthetic */ NotificationChannel f30309a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     final /* synthetic */ Context f143a;
@@ -24,12 +24,12 @@ class bw implements Callable {
         this.f144a = buVar;
         this.f143a = context;
         this.f145a = str;
-        this.f31092a = notificationChannel;
+        this.f30309a = notificationChannel;
     }
 
     @Override // java.util.concurrent.Callable
     /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
     public String call() {
-        return String.valueOf(com.xiaomi.push.service.g.a(this.f143a, this.f145a, this.f31092a));
+        return String.valueOf(com.xiaomi.push.service.g.a(this.f143a, this.f145a, this.f30309a));
     }
 }

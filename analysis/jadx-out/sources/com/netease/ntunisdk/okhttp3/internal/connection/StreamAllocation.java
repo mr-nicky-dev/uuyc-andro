@@ -88,7 +88,7 @@ public final class StreamAllocation {
         return null;
     }
 
-    private RealConnection findConnection(int i10, int i11, int i12, int i13, boolean z) throws Throwable {
+    private RealConnection findConnection(int i7, int i10, int i11, int i12, boolean z) throws Throwable {
         RealConnection realConnection;
         Socket socketReleaseIfNoNewStreams;
         RealConnection realConnection2;
@@ -164,8 +164,8 @@ public final class StreamAllocation {
                 if (z10) {
                     List<Route> all = this.routeSelection.getAll();
                     int size = all.size();
-                    for (int i14 = 0; i14 < size; i14++) {
-                        Route route = all.get(i14);
+                    for (int i13 = 0; i13 < size; i13++) {
+                        Route route = all.get(i13);
                         Internal.instance.get(this.connectionPool, this.address, this, route);
                         RealConnection realConnection5 = this.connection;
                         if (realConnection5 != null) {
@@ -191,7 +191,7 @@ public final class StreamAllocation {
             }
         }
         if (!z2) {
-            realConnection3.connect(i10, i11, i12, i13, z, this.call, this.eventListener);
+            realConnection3.connect(i7, i10, i11, i12, z, this.call, this.eventListener);
             routeDatabase().connected(realConnection3.route());
             synchronized (this.connectionPool) {
                 try {
@@ -211,14 +211,14 @@ public final class StreamAllocation {
         return realConnection3;
     }
 
-    private RealConnection findHealthyConnection(int i10, int i11, int i12, int i13, boolean z, boolean z2) throws Throwable {
+    private RealConnection findHealthyConnection(int i7, int i10, int i11, int i12, boolean z, boolean z2) throws Throwable {
         while (true) {
-            RealConnection realConnectionFindConnection = findConnection(i10, i11, i12, i13, z);
+            RealConnection realConnectionFindConnection = findConnection(i7, i10, i11, i12, z);
             boolean z10 = z;
-            int i14 = i13;
-            int i15 = i12;
-            int i16 = i11;
-            int i17 = i10;
+            int i13 = i12;
+            int i14 = i11;
+            int i15 = i10;
+            int i16 = i7;
             synchronized (this.connectionPool) {
                 try {
                     if (realConnectionFindConnection.successCount == 0 && !realConnectionFindConnection.isMultiplexed()) {
@@ -228,10 +228,10 @@ public final class StreamAllocation {
                         return realConnectionFindConnection;
                     }
                     noNewStreams();
-                    i10 = i17;
-                    i11 = i16;
-                    i12 = i15;
-                    i13 = i14;
+                    i7 = i16;
+                    i10 = i15;
+                    i11 = i14;
+                    i12 = i13;
                     z = z10;
                 } catch (Throwable th) {
                     throw th;
@@ -368,9 +368,9 @@ public final class StreamAllocation {
                 if (iOException instanceof StreamResetException) {
                     ErrorCode errorCode = ((StreamResetException) iOException).errorCode;
                     if (errorCode == ErrorCode.REFUSED_STREAM) {
-                        int i10 = this.refusedStreamCount + 1;
-                        this.refusedStreamCount = i10;
-                        if (i10 > 1) {
+                        int i7 = this.refusedStreamCount + 1;
+                        this.refusedStreamCount = i7;
+                        if (i7 > 1) {
                             this.route = null;
                             z = true;
                         } else {
@@ -456,9 +456,9 @@ public final class StreamAllocation {
 
     private void release(RealConnection realConnection) {
         int size = realConnection.allocations.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            if (realConnection.allocations.get(i10).get() == this) {
-                realConnection.allocations.remove(i10);
+        for (int i7 = 0; i7 < size; i7++) {
+            if (realConnection.allocations.get(i7).get() == this) {
+                realConnection.allocations.remove(i7);
                 return;
             }
         }

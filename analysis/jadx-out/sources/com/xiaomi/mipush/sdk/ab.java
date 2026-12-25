@@ -5,12 +5,12 @@ import android.content.SharedPreferences;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ab {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile ab f30940a;
+    private static volatile ab f30157a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Context f38a;
@@ -27,18 +27,18 @@ public class ab {
     }
 
     public static ab a(Context context) {
-        if (f30940a == null) {
+        if (f30157a == null) {
             synchronized (ab.class) {
                 try {
-                    if (f30940a == null) {
-                        f30940a = new ab(context);
+                    if (f30157a == null) {
+                        f30157a = new ab(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f30940a;
+        return f30157a;
     }
 
     public void b(String str) {
@@ -54,7 +54,7 @@ public class ab {
                         }
                     }
                 }
-                tVar.f30995a++;
+                tVar.f30212a++;
                 this.f39a.remove(tVar);
                 this.f39a.add(tVar);
             } catch (Throwable th) {
@@ -78,11 +78,11 @@ public class ab {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m190a(String str) {
+    public void m189a(String str) {
         synchronized (this.f39a) {
             try {
                 t tVar = new t();
-                tVar.f30995a = 0;
+                tVar.f30212a = 0;
                 tVar.f79a = str;
                 if (this.f39a.contains(tVar)) {
                     this.f39a.remove(tVar);
@@ -102,7 +102,7 @@ public class ab {
                 if (this.f39a.contains(tVar)) {
                     for (t tVar2 : this.f39a) {
                         if (tVar2.equals(tVar)) {
-                            return tVar2.f30995a;
+                            return tVar2.f30212a;
                         }
                     }
                 }
@@ -114,7 +114,7 @@ public class ab {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m191a(String str) {
+    public boolean m190a(String str) {
         synchronized (this.f39a) {
             try {
                 t tVar = new t();

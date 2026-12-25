@@ -5,9 +5,9 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.text.TextUtils;
 import com.meizu.cloud.pushinternal.DebugLogger;
+import com.meizu.cloud.pushsdk.handler.e;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class NotificationStyle implements Parcelable {
@@ -22,8 +22,8 @@ public class NotificationStyle implements Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public NotificationStyle[] newArray(int i10) {
-            return new NotificationStyle[i10];
+        public NotificationStyle[] newArray(int i7) {
+            return new NotificationStyle[i7];
         }
     };
     public static final String EXPANDABLE_IMAGE_URL = "ei";
@@ -50,7 +50,7 @@ public class NotificationStyle implements Parcelable {
             try {
                 jSONObject = new JSONObject(str);
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse json string error "), TAG);
+                e.v(e5, new StringBuilder("parse json string error "), TAG);
                 jSONObject = null;
             }
         }
@@ -86,8 +86,8 @@ public class NotificationStyle implements Parcelable {
         this.bannerImageUrl = str;
     }
 
-    public void setBaseStyle(int i10) {
-        this.baseStyle = i10;
+    public void setBaseStyle(int i7) {
+        this.baseStyle = i7;
     }
 
     public void setExpandableImageUrl(String str) {
@@ -98,8 +98,8 @@ public class NotificationStyle implements Parcelable {
         this.expandableText = str;
     }
 
-    public void setInnerStyle(int i10) {
-        this.innerStyle = i10;
+    public void setInnerStyle(int i7) {
+        this.innerStyle = i7;
     }
 
     public String toString() {
@@ -116,7 +116,7 @@ public class NotificationStyle implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         parcel.writeInt(this.baseStyle);
         parcel.writeInt(this.innerStyle);
         parcel.writeString(this.expandableText);
@@ -155,7 +155,7 @@ public class NotificationStyle implements Parcelable {
                 }
                 return notificationStyle;
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse json obj error "), TAG);
+                e.v(e5, new StringBuilder("parse json obj error "), TAG);
                 return notificationStyle;
             }
         }

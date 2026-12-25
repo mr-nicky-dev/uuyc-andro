@@ -6,33 +6,33 @@ import android.text.TextUtils;
 import android.view.View;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final Object f4133d = new Object();
+    public static final Object f4494d = new Object();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Context f4134a;
+    public final Context f4495a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final String f4135b;
+    public final String f4496b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Map f4136c;
+    public final Map f4497c;
 
     public a(Drawable.Callback callback, String str, Map map) {
         if (TextUtils.isEmpty(str) || str.charAt(str.length() - 1) == '/') {
-            this.f4135b = str;
+            this.f4496b = str;
         } else {
-            this.f4135b = str.concat("/");
+            this.f4496b = str.concat("/");
         }
-        this.f4136c = map;
+        this.f4497c = map;
         if (callback instanceof View) {
-            this.f4134a = ((View) callback).getContext().getApplicationContext();
+            this.f4495a = ((View) callback).getContext().getApplicationContext();
         } else {
-            this.f4134a = null;
+            this.f4495a = null;
         }
     }
 }

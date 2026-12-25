@@ -1,36 +1,36 @@
 package androidx.activity.result;
 
-import Gd.a;
-import Oe.k;
+import Id.a;
+import Qe.k;
 import android.annotation.SuppressLint;
 import android.content.Intent;
 import android.content.IntentSender;
 import android.os.Parcel;
 import android.os.Parcelable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @SuppressLint({"BanParcelableUsage"})
 public final class IntentSenderRequest implements Parcelable {
     public static final Parcelable.Creator<IntentSenderRequest> CREATOR = new a(19);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final IntentSender f17480a;
+    public final IntentSender f18019a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Intent f17481b;
+    public final Intent f18020b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final int f17482c;
+    public final int f18021c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final int f17483d;
+    public final int f18022d;
 
-    public IntentSenderRequest(IntentSender intentSender, Intent intent, int i10, int i11) {
-        this.f17480a = intentSender;
-        this.f17481b = intent;
-        this.f17482c = i10;
-        this.f17483d = i11;
+    public IntentSenderRequest(IntentSender intentSender, Intent intent, int i7, int i10) {
+        this.f18019a = intentSender;
+        this.f18020b = intent;
+        this.f18021c = i7;
+        this.f18022d = i10;
     }
 
     @Override // android.os.Parcelable
@@ -39,11 +39,11 @@ public final class IntentSenderRequest implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i10) {
+    public final void writeToParcel(Parcel parcel, int i7) {
         k.e(parcel, "dest");
-        parcel.writeParcelable(this.f17480a, i10);
-        parcel.writeParcelable(this.f17481b, i10);
-        parcel.writeInt(this.f17482c);
-        parcel.writeInt(this.f17483d);
+        parcel.writeParcelable(this.f18019a, i7);
+        parcel.writeParcelable(this.f18020b, i7);
+        parcel.writeInt(this.f18021c);
+        parcel.writeInt(this.f18022d);
     }
 }

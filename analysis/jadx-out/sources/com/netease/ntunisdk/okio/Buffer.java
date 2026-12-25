@@ -22,9 +22,9 @@ import java.util.List;
 import javax.annotation.Nullable;
 import javax.crypto.Mac;
 import javax.crypto.spec.SecretKeySpec;
-import p109h8.e;
+import p112h8.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Buffer implements BufferedSource, BufferedSink, Cloneable, ByteChannel {
     private static final byte[] DIGITS = {48, 49, ProtoClientWrapper.PUSH_TYPE, ProtoClientWrapper.RESET_TYPE, ProtoClientWrapper.NEW_ID_TYPE, 53, 54, 55, 56, 57, 97, 98, 99, 100, 101, 102};
@@ -34,7 +34,7 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
     Segment head;
     long size;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class UnsafeCursor implements Closeable {
         public Buffer buffer;
         public byte[] data;
@@ -57,12 +57,12 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             this.end = -1;
         }
 
-        public final long expandBuffer(int i10) {
-            if (i10 <= 0) {
-                throw new IllegalArgumentException(e.i(i10, "minByteCount <= 0: "));
+        public final long expandBuffer(int i7) {
+            if (i7 <= 0) {
+                throw new IllegalArgumentException(e.i(i7, "minByteCount <= 0: "));
             }
-            if (i10 > 8192) {
-                throw new IllegalArgumentException(e.i(i10, "minByteCount > Segment.SIZE: "));
+            if (i7 > 8192) {
+                throw new IllegalArgumentException(e.i(i7, "minByteCount > Segment.SIZE: "));
             }
             Buffer buffer = this.buffer;
             if (buffer == null) {
@@ -72,15 +72,15 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
                 throw new IllegalStateException("expandBuffer() only permitted for read/write buffers");
             }
             long j = buffer.size;
-            Segment segmentWritableSegment = buffer.writableSegment(i10);
-            int i11 = 8192 - segmentWritableSegment.limit;
+            Segment segmentWritableSegment = buffer.writableSegment(i7);
+            int i10 = 8192 - segmentWritableSegment.limit;
             segmentWritableSegment.limit = 8192;
-            long j10 = i11;
+            long j10 = i10;
             this.buffer.size = j + j10;
             this.segment = segmentWritableSegment;
             this.offset = j;
             this.data = segmentWritableSegment.data;
-            this.start = 8192 - i11;
+            this.start = 8192 - i10;
             this.end = 8192;
             return j10;
         }
@@ -110,10 +110,10 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
                 while (j11 > 0) {
                     Buffer buffer2 = this.buffer;
                     Segment segment = buffer2.head.prev;
-                    int i10 = segment.limit;
-                    long j12 = i10 - segment.pos;
+                    int i7 = segment.limit;
+                    long j12 = i7 - segment.pos;
                     if (j12 > j11) {
-                        segment.limit = (int) (((long) i10) - j11);
+                        segment.limit = (int) (((long) i7) - j11);
                         break;
                     }
                     buffer2.head = segment.pop();
@@ -131,15 +131,15 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
                 while (j13 > 0) {
                     Segment segmentWritableSegment = this.buffer.writableSegment(1);
                     int iMin = (int) Math.min(j13, 8192 - segmentWritableSegment.limit);
-                    int i11 = segmentWritableSegment.limit + iMin;
-                    segmentWritableSegment.limit = i11;
+                    int i10 = segmentWritableSegment.limit + iMin;
+                    segmentWritableSegment.limit = i10;
                     j13 -= (long) iMin;
                     if (z) {
                         this.segment = segmentWritableSegment;
                         this.offset = j10;
                         this.data = segmentWritableSegment.data;
-                        this.start = i11 - iMin;
-                        this.end = i11;
+                        this.start = i10 - iMin;
+                        this.end = i10;
                         z = false;
                     }
                 }
@@ -178,12 +178,12 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
                     }
                     if (j10 - j > j - j11) {
                         while (true) {
-                            int i10 = segmentPush.limit;
-                            int i11 = segmentPush.pos;
-                            if (j < ((long) (i10 - i11)) + j11) {
+                            int i7 = segmentPush.limit;
+                            int i10 = segmentPush.pos;
+                            if (j < ((long) (i7 - i10)) + j11) {
                                 break;
                             }
-                            j11 += (long) (i10 - i11);
+                            j11 += (long) (i7 - i10);
                             segmentPush = segmentPush.next;
                         }
                     } else {
@@ -206,11 +206,11 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
                     this.segment = segmentPush;
                     this.offset = j;
                     this.data = segmentPush.data;
-                    int i12 = segmentPush.pos + ((int) (j - j11));
-                    this.start = i12;
-                    int i13 = segmentPush.limit;
-                    this.end = i13;
-                    return i13 - i12;
+                    int i11 = segmentPush.pos + ((int) (j - j11));
+                    this.start = i11;
+                    int i12 = segmentPush.limit;
+                    this.end = i12;
+                    return i12 - i11;
                 }
             }
             long j13 = this.buffer.size;
@@ -226,8 +226,8 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             Segment segment = this.head;
             if (segment != null) {
                 byte[] bArr = segment.data;
-                int i10 = segment.pos;
-                messageDigest.update(bArr, i10, segment.limit - i10);
+                int i7 = segment.pos;
+                messageDigest.update(bArr, i7, segment.limit - i7);
                 Segment segment2 = this.head;
                 while (true) {
                     segment2 = segment2.next;
@@ -235,8 +235,8 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
                         break;
                     }
                     byte[] bArr2 = segment2.data;
-                    int i11 = segment2.pos;
-                    messageDigest.update(bArr2, i11, segment2.limit - i11);
+                    int i10 = segment2.pos;
+                    messageDigest.update(bArr2, i10, segment2.limit - i10);
                 }
             }
             return ByteString.of(messageDigest.digest());
@@ -252,8 +252,8 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             Segment segment = this.head;
             if (segment != null) {
                 byte[] bArr = segment.data;
-                int i10 = segment.pos;
-                mac.update(bArr, i10, segment.limit - i10);
+                int i7 = segment.pos;
+                mac.update(bArr, i7, segment.limit - i7);
                 Segment segment2 = this.head;
                 while (true) {
                     segment2 = segment2.next;
@@ -261,8 +261,8 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
                         break;
                     }
                     byte[] bArr2 = segment2.data;
-                    int i11 = segment2.pos;
-                    mac.update(bArr2, i11, segment2.limit - i11);
+                    int i10 = segment2.pos;
+                    mac.update(bArr2, i10, segment2.limit - i10);
                 }
             }
             return ByteString.of(mac.doFinal());
@@ -287,8 +287,8 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             return 0L;
         }
         Segment segment = this.head.prev;
-        int i10 = segment.limit;
-        return (i10 >= 8192 || !segment.owner) ? j : j - ((long) (i10 - segment.pos));
+        int i7 = segment.limit;
+        return (i7 >= 8192 || !segment.owner) ? j : j - ((long) (i7 - segment.pos));
     }
 
     public final Buffer copyTo(OutputStream outputStream) throws IOException {
@@ -318,28 +318,28 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
         }
         Segment segment = this.head;
         Segment segment2 = buffer.head;
-        int i10 = segment.pos;
-        int i11 = segment2.pos;
+        int i7 = segment.pos;
+        int i10 = segment2.pos;
         while (j10 < this.size) {
-            long jMin = Math.min(segment.limit - i10, segment2.limit - i11);
-            int i12 = 0;
-            while (i12 < jMin) {
+            long jMin = Math.min(segment.limit - i7, segment2.limit - i10);
+            int i11 = 0;
+            while (i11 < jMin) {
+                int i12 = i7 + 1;
                 int i13 = i10 + 1;
-                int i14 = i11 + 1;
-                if (segment.data[i10] != segment2.data[i11]) {
+                if (segment.data[i7] != segment2.data[i10]) {
                     return false;
                 }
-                i12++;
+                i11++;
+                i7 = i12;
                 i10 = i13;
-                i11 = i14;
             }
-            if (i10 == segment.limit) {
+            if (i7 == segment.limit) {
                 segment = segment.next;
-                i10 = segment.pos;
+                i7 = segment.pos;
             }
-            if (i11 == segment2.limit) {
+            if (i10 == segment2.limit) {
                 segment2 = segment2.next;
-                i11 = segment2.pos;
+                i10 = segment2.pos;
             }
             j10 += jMin;
         }
@@ -352,7 +352,7 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
     }
 
     public final byte getByte(long j) {
-        int i10;
+        int i7;
         long j10 = j;
         Util.checkOffsetAndCount(this.size, j10, 1L);
         long j11 = this.size;
@@ -361,19 +361,19 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             Segment segment = this.head;
             do {
                 segment = segment.prev;
-                int i11 = segment.limit;
-                i10 = segment.pos;
-                j12 += (long) (i11 - i10);
+                int i10 = segment.limit;
+                i7 = segment.pos;
+                j12 += (long) (i10 - i7);
             } while (j12 < 0);
-            return segment.data[i10 + ((int) j12)];
+            return segment.data[i7 + ((int) j12)];
         }
         Segment segment2 = this.head;
         while (true) {
-            int i12 = segment2.limit;
-            int i13 = segment2.pos;
-            long j13 = i12 - i13;
+            int i11 = segment2.limit;
+            int i12 = segment2.pos;
+            long j13 = i11 - i12;
             if (j10 < j13) {
-                return segment2.data[i13 + ((int) j10)];
+                return segment2.data[i12 + ((int) j10)];
             }
             j10 -= j13;
             segment2 = segment2.next;
@@ -385,15 +385,15 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
         if (segment == null) {
             return 0;
         }
-        int i10 = 1;
+        int i7 = 1;
         do {
-            int i11 = segment.limit;
-            for (int i12 = segment.pos; i12 < i11; i12++) {
-                i10 = (i10 * 31) + segment.data[i12];
+            int i10 = segment.limit;
+            for (int i11 = segment.pos; i11 < i10; i11++) {
+                i7 = (i7 * 31) + segment.data[i11];
             }
             segment = segment.next;
         } while (segment != this.head);
-        return i10;
+        return i7;
     }
 
     public final ByteString hmacSha1(ByteString byteString) {
@@ -440,8 +440,8 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             }
 
             @Override // java.io.InputStream
-            public int read(byte[] bArr, int i10, int i11) {
-                return Buffer.this.read(bArr, i10, i11);
+            public int read(byte[] bArr, int i7, int i10) {
+                return Buffer.this.read(bArr, i7, i10);
             }
 
             @Override // java.io.InputStream, java.io.Closeable, java.lang.AutoCloseable
@@ -467,13 +467,13 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             }
 
             @Override // java.io.OutputStream
-            public void write(int i10) {
-                Buffer.this.writeByte((int) ((byte) i10));
+            public void write(int i7) {
+                Buffer.this.writeByte((int) ((byte) i7));
             }
 
             @Override // java.io.OutputStream
-            public void write(byte[] bArr, int i10, int i11) {
-                Buffer.this.write(bArr, i10, i11);
+            public void write(byte[] bArr, int i7, int i10) {
+                Buffer.this.write(bArr, i7, i10);
             }
 
             @Override // java.io.OutputStream, java.io.Closeable, java.lang.AutoCloseable
@@ -516,13 +516,13 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             throw new IllegalStateException("size == 0");
         }
         Segment segment = this.head;
-        int i10 = segment.pos;
-        int i11 = segment.limit;
-        int i12 = i10 + 1;
-        byte b4 = segment.data[i10];
+        int i7 = segment.pos;
+        int i10 = segment.limit;
+        int i11 = i7 + 1;
+        byte b4 = segment.data[i7];
         this.size = j - 1;
-        if (i12 != i11) {
-            segment.pos = i12;
+        if (i11 != i10) {
+            segment.pos = i11;
             return b4;
         }
         this.head = segment.pop();
@@ -549,7 +549,7 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
         if (this.size == 0) {
             throw new IllegalStateException("size == 0");
         }
-        int i10 = 0;
+        int i7 = 0;
         boolean z = false;
         long j = -7;
         long j10 = 0;
@@ -557,23 +557,23 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
         do {
             Segment segment = this.head;
             byte[] bArr = segment.data;
-            int i11 = segment.pos;
-            int i12 = segment.limit;
-            while (i11 < i12) {
-                byte b4 = bArr[i11];
+            int i10 = segment.pos;
+            int i11 = segment.limit;
+            while (i10 < i11) {
+                byte b4 = bArr[i10];
                 if (b4 >= 48 && b4 <= 57) {
-                    int i13 = 48 - b4;
-                    if (j10 < -922337203685477580L || (j10 == -922337203685477580L && i13 < j)) {
+                    int i12 = 48 - b4;
+                    if (j10 < -922337203685477580L || (j10 == -922337203685477580L && i12 < j)) {
                         Buffer bufferWriteByte = new Buffer().writeDecimalLong(j10).writeByte((int) b4);
                         if (!z) {
                             bufferWriteByte.readByte();
                         }
                         throw new NumberFormatException("Number too large: " + bufferWriteByte.readUtf8());
                     }
-                    j10 = (j10 * 10) + ((long) i13);
+                    j10 = (j10 * 10) + ((long) i12);
                 } else {
-                    if (b4 != 45 || i10 != 0) {
-                        if (i10 != 0) {
+                    if (b4 != 45 || i7 != 0) {
+                        if (i7 != 0) {
                             z2 = true;
                             break;
                         }
@@ -582,20 +582,20 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
                     j--;
                     z = true;
                 }
-                i11++;
                 i10++;
+                i7++;
             }
-            if (i11 == i12) {
+            if (i10 == i11) {
                 this.head = segment.pop();
                 SegmentPool.recycle(segment);
             } else {
-                segment.pos = i11;
+                segment.pos = i10;
             }
             if (z2) {
                 break;
             }
         } while (this.head != null);
-        this.size -= (long) i10;
+        this.size -= (long) i7;
         return z ? j10 : -j10;
     }
 
@@ -617,52 +617,52 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
 
     @Override // com.netease.ntunisdk.okio.BufferedSource
     public long readHexadecimalUnsignedLong() {
-        int i10;
+        int i7;
         if (this.size == 0) {
             throw new IllegalStateException("size == 0");
         }
-        int i11 = 0;
+        int i10 = 0;
         boolean z = false;
         long j = 0;
         do {
             Segment segment = this.head;
             byte[] bArr = segment.data;
-            int i12 = segment.pos;
-            int i13 = segment.limit;
-            while (i12 < i13) {
-                byte b4 = bArr[i12];
+            int i11 = segment.pos;
+            int i12 = segment.limit;
+            while (i11 < i12) {
+                byte b4 = bArr[i11];
                 if (b4 >= 48 && b4 <= 57) {
-                    i10 = b4 - 48;
+                    i7 = b4 - 48;
                 } else if (b4 >= 97 && b4 <= 102) {
-                    i10 = b4 - 87;
+                    i7 = b4 - 87;
                 } else {
                     if (b4 < 65 || b4 > 70) {
-                        if (i11 != 0) {
+                        if (i10 != 0) {
                             z = true;
                             break;
                         }
                         throw new NumberFormatException("Expected leading [0-9a-fA-F] character but was 0x" + Integer.toHexString(b4));
                     }
-                    i10 = b4 - 55;
+                    i7 = b4 - 55;
                 }
                 if (((-1152921504606846976L) & j) != 0) {
                     throw new NumberFormatException("Number too large: " + new Buffer().writeHexadecimalUnsignedLong(j).writeByte((int) b4).readUtf8());
                 }
-                j = (j << 4) | ((long) i10);
-                i12++;
+                j = (j << 4) | ((long) i7);
                 i11++;
+                i10++;
             }
-            if (i12 == i13) {
+            if (i11 == i12) {
                 this.head = segment.pop();
                 SegmentPool.recycle(segment);
             } else {
-                segment.pos = i12;
+                segment.pos = i11;
             }
             if (z) {
                 break;
             }
         } while (this.head != null);
-        this.size -= (long) i11;
+        this.size -= (long) i10;
         return j;
     }
 
@@ -673,24 +673,24 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             throw new IllegalStateException("size < 4: " + this.size);
         }
         Segment segment = this.head;
-        int i10 = segment.pos;
-        int i11 = segment.limit;
-        if (i11 - i10 < 4) {
+        int i7 = segment.pos;
+        int i10 = segment.limit;
+        if (i10 - i7 < 4) {
             return ((readByte() & 255) << 24) | ((readByte() & 255) << 16) | ((readByte() & 255) << 8) | (readByte() & 255);
         }
         byte[] bArr = segment.data;
-        int i12 = i10 + 3;
-        int i13 = ((bArr[i10 + 1] & 255) << 16) | ((bArr[i10] & 255) << 24) | ((bArr[i10 + 2] & 255) << 8);
-        int i14 = i10 + 4;
-        int i15 = (bArr[i12] & 255) | i13;
+        int i11 = i7 + 3;
+        int i12 = ((bArr[i7 + 1] & 255) << 16) | ((bArr[i7] & 255) << 24) | ((bArr[i7 + 2] & 255) << 8);
+        int i13 = i7 + 4;
+        int i14 = (bArr[i11] & 255) | i12;
         this.size = j - 4;
-        if (i14 != i11) {
-            segment.pos = i14;
-            return i15;
+        if (i13 != i10) {
+            segment.pos = i13;
+            return i14;
         }
         this.head = segment.pop();
         SegmentPool.recycle(segment);
-        return i15;
+        return i14;
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSource
@@ -705,19 +705,19 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             throw new IllegalStateException("size < 8: " + this.size);
         }
         Segment segment = this.head;
-        int i10 = segment.pos;
-        int i11 = segment.limit;
-        if (i11 - i10 < 8) {
+        int i7 = segment.pos;
+        int i10 = segment.limit;
+        if (i10 - i7 < 8) {
             return ((((long) readInt()) & 4294967295L) << 32) | (4294967295L & ((long) readInt()));
         }
         byte[] bArr = segment.data;
-        int i12 = i10 + 7;
-        long j10 = ((((long) bArr[i10 + 1]) & 255) << 48) | ((((long) bArr[i10]) & 255) << 56) | ((((long) bArr[i10 + 2]) & 255) << 40) | ((((long) bArr[i10 + 3]) & 255) << 32) | ((((long) bArr[i10 + 4]) & 255) << 24) | ((((long) bArr[i10 + 5]) & 255) << 16) | ((((long) bArr[i10 + 6]) & 255) << 8);
-        int i13 = i10 + 8;
-        long j11 = j10 | (((long) bArr[i12]) & 255);
+        int i11 = i7 + 7;
+        long j10 = ((((long) bArr[i7 + 1]) & 255) << 48) | ((((long) bArr[i7]) & 255) << 56) | ((((long) bArr[i7 + 2]) & 255) << 40) | ((((long) bArr[i7 + 3]) & 255) << 32) | ((((long) bArr[i7 + 4]) & 255) << 24) | ((((long) bArr[i7 + 5]) & 255) << 16) | ((((long) bArr[i7 + 6]) & 255) << 8);
+        int i12 = i7 + 8;
+        long j11 = j10 | (((long) bArr[i11]) & 255);
         this.size = j - 8;
-        if (i13 != i11) {
-            segment.pos = i13;
+        if (i12 != i10) {
+            segment.pos = i12;
             return j11;
         }
         this.head = segment.pop();
@@ -737,24 +737,24 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             throw new IllegalStateException("size < 2: " + this.size);
         }
         Segment segment = this.head;
-        int i10 = segment.pos;
-        int i11 = segment.limit;
-        if (i11 - i10 < 2) {
+        int i7 = segment.pos;
+        int i10 = segment.limit;
+        if (i10 - i7 < 2) {
             return (short) (((readByte() & 255) << 8) | (readByte() & 255));
         }
         byte[] bArr = segment.data;
-        int i12 = i10 + 1;
-        int i13 = (bArr[i10] & 255) << 8;
-        int i14 = i10 + 2;
-        int i15 = (bArr[i12] & 255) | i13;
+        int i11 = i7 + 1;
+        int i12 = (bArr[i7] & 255) << 8;
+        int i13 = i7 + 2;
+        int i14 = (bArr[i11] & 255) | i12;
         this.size = j - 2;
-        if (i14 == i11) {
+        if (i13 == i10) {
             this.head = segment.pop();
             SegmentPool.recycle(segment);
         } else {
-            segment.pos = i14;
+            segment.pos = i13;
         }
-        return (short) i15;
+        return (short) i14;
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSource
@@ -786,57 +786,57 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
 
     @Override // com.netease.ntunisdk.okio.BufferedSource
     public int readUtf8CodePoint() throws EOFException {
+        int i7;
         int i10;
         int i11;
-        int i12;
         if (this.size == 0) {
             throw new EOFException();
         }
         byte b4 = getByte(0L);
         if ((b4 & 128) == 0) {
-            i10 = b4 & 127;
-            i12 = 0;
-            i11 = 1;
+            i7 = b4 & 127;
+            i11 = 0;
+            i10 = 1;
         } else if ((b4 & 224) == 192) {
-            i10 = b4 & 31;
-            i11 = 2;
-            i12 = 128;
+            i7 = b4 & 31;
+            i10 = 2;
+            i11 = 128;
         } else if ((b4 & 240) == 224) {
-            i10 = b4 & 15;
-            i11 = 3;
-            i12 = 2048;
+            i7 = b4 & 15;
+            i10 = 3;
+            i11 = 2048;
         } else {
             if ((b4 & 248) != 240) {
                 skip(1L);
                 return REPLACEMENT_CHARACTER;
             }
-            i10 = b4 & 7;
-            i11 = 4;
-            i12 = WXMediaMessage.THUMB_LENGTH_LIMIT;
+            i7 = b4 & 7;
+            i10 = 4;
+            i11 = WXMediaMessage.THUMB_LENGTH_LIMIT;
         }
-        long j = i11;
+        long j = i10;
         if (this.size < j) {
-            StringBuilder sbL = b.l(i11, "size < ", ": ");
+            StringBuilder sbL = b.l(i10, "size < ", ": ");
             sbL.append(this.size);
             sbL.append(" (to read code point prefixed 0x");
             sbL.append(Integer.toHexString(b4));
             sbL.append(")");
             throw new EOFException(sbL.toString());
         }
-        for (int i13 = 1; i13 < i11; i13++) {
-            long j10 = i13;
+        for (int i12 = 1; i12 < i10; i12++) {
+            long j10 = i12;
             byte b10 = getByte(j10);
             if ((b10 & 192) != 128) {
                 skip(j10);
                 return REPLACEMENT_CHARACTER;
             }
-            i10 = (i10 << 6) | (b10 & 63);
+            i7 = (i7 << 6) | (b10 & 63);
         }
         skip(j);
-        if (i10 > 1114111) {
+        if (i7 > 1114111) {
             return REPLACEMENT_CHARACTER;
         }
-        return ((i10 < 55296 || i10 > 57343) && i10 >= i12) ? i10 : REPLACEMENT_CHARACTER;
+        return ((i7 < 55296 || i7 > 57343) && i7 >= i11) ? i7 : REPLACEMENT_CHARACTER;
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSource
@@ -904,13 +904,13 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
     /* JADX WARN: Code duplicated, block: B:48:0x0095 A[LOOP:0: B:9:0x0020->B:48:0x0095, LOOP_END] */
     /* JADX WARN: Code duplicated, block: B:54:0x0094 A[SYNTHETIC] */
     public int selectPrefix(Options options, boolean z) {
+        int i7;
         int i10;
-        int i11;
         Segment segment;
+        int i11;
         int i12;
-        int i13;
         Segment segment2 = this.head;
-        int i14 = -2;
+        int i13 = -2;
         if (segment2 == null) {
             if (z) {
                 return -2;
@@ -918,63 +918,63 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             return options.indexOf(ByteString.EMPTY);
         }
         byte[] bArr = segment2.data;
-        int i15 = segment2.pos;
-        int i16 = segment2.limit;
+        int i14 = segment2.pos;
+        int i15 = segment2.limit;
         int[] iArr = options.trie;
         Segment segment3 = segment2;
-        int i17 = 0;
-        int i18 = -1;
+        int i16 = 0;
+        int i17 = -1;
         loop0: while (true) {
-            int i19 = i17 + 1;
-            int i20 = iArr[i17];
-            int i21 = i17 + 2;
-            int i22 = iArr[i19];
-            if (i22 != -1) {
-                i18 = i22;
+            int i18 = i16 + 1;
+            int i19 = iArr[i16];
+            int i20 = i16 + 2;
+            int i21 = iArr[i18];
+            if (i21 != -1) {
+                i17 = i21;
             }
             if (segment3 == null) {
                 break;
             }
-            if (i20 >= 0) {
-                int i23 = i15 + 1;
-                int i24 = bArr[i15] & 255;
-                int i25 = i21 + i20;
-                while (i21 != i25) {
-                    if (i24 == iArr[i21]) {
-                        i10 = iArr[i21 + i20];
-                        if (i23 == i16) {
+            if (i19 >= 0) {
+                int i22 = i14 + 1;
+                int i23 = bArr[i14] & 255;
+                int i24 = i20 + i19;
+                while (i20 != i24) {
+                    if (i23 == iArr[i20]) {
+                        i7 = iArr[i20 + i19];
+                        if (i22 == i15) {
                             segment3 = segment3.next;
-                            i11 = segment3.pos;
+                            i10 = segment3.pos;
                             bArr = segment3.data;
-                            i16 = segment3.limit;
+                            i15 = segment3.limit;
                             if (segment3 == segment2) {
                                 segment3 = null;
                             }
                         } else {
-                            i11 = i23;
+                            i10 = i22;
                         }
-                        if (i10 >= 0) {
-                            return i10;
+                        if (i7 >= 0) {
+                            return i7;
                         }
-                        i17 = -i10;
-                        i15 = i11;
-                        i14 = -2;
+                        i16 = -i7;
+                        i14 = i10;
+                        i13 = -2;
                     } else {
-                        i21++;
+                        i20++;
                     }
                 }
             }
-            int i26 = (i20 * (-1)) + i21;
+            int i25 = (i19 * (-1)) + i20;
             while (true) {
-                int i27 = i15 + 1;
-                int i28 = i21 + 1;
-                if ((bArr[i15] & 255) == iArr[i21]) {
-                    boolean z2 = i28 == i26;
-                    if (i27 == i16) {
+                int i26 = i14 + 1;
+                int i27 = i20 + 1;
+                if ((bArr[i14] & 255) == iArr[i20]) {
+                    boolean z2 = i27 == i25;
+                    if (i26 == i15) {
                         Segment segment4 = segment3.next;
-                        i13 = segment4.pos;
+                        i12 = segment4.pos;
                         byte[] bArr2 = segment4.data;
-                        i12 = segment4.limit;
+                        i11 = segment4.limit;
                         if (segment4 != segment2) {
                             segment = segment4;
                             bArr = bArr2;
@@ -987,30 +987,30 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
                         }
                     } else {
                         segment = segment3;
-                        i12 = i16;
-                        i13 = i27;
+                        i11 = i15;
+                        i12 = i26;
                     }
                     if (z2) {
-                        i10 = iArr[i28];
-                        i11 = i13;
-                        i16 = i12;
+                        i7 = iArr[i27];
+                        i10 = i12;
+                        i15 = i11;
                         segment3 = segment;
                         break;
                     }
-                    i15 = i13;
-                    i16 = i12;
+                    i14 = i12;
+                    i15 = i11;
                     segment3 = segment;
-                    i21 = i28;
+                    i20 = i27;
                 }
             }
-            if (i10 >= 0) {
-                return i10;
+            if (i7 >= 0) {
+                return i7;
             }
-            i17 = -i10;
-            i15 = i11;
-            i14 = -2;
+            i16 = -i7;
+            i14 = i10;
+            i13 = -2;
         }
-        return z ? i14 : i18;
+        return z ? i13 : i17;
     }
 
     public final ByteString sha1() {
@@ -1041,9 +1041,9 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             this.size -= j10;
             j -= j10;
             Segment segment2 = this.head;
-            int i10 = segment2.pos + iMin;
-            segment2.pos = i10;
-            if (i10 == segment2.limit) {
+            int i7 = segment2.pos + iMin;
+            segment2.pos = i7;
+            if (i7 == segment2.limit) {
                 this.head = segment2.pop();
                 SegmentPool.recycle(segment2);
             }
@@ -1067,14 +1067,14 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
         return snapshot().toString();
     }
 
-    public Segment writableSegment(int i10) {
-        if (i10 < 1 || i10 > 8192) {
+    public Segment writableSegment(int i7) {
+        if (i7 < 1 || i7 > 8192) {
             throw new IllegalArgumentException();
         }
         Segment segment = this.head;
         if (segment != null) {
             Segment segment2 = segment.prev;
-            return (segment2.limit + i10 > 8192 || !segment2.owner) ? segment2.push(SegmentPool.take()) : segment2;
+            return (segment2.limit + i7 > 8192 || !segment2.owner) ? segment2.push(SegmentPool.take()) : segment2;
         }
         Segment segmentTake = SegmentPool.take();
         this.head = segmentTake;
@@ -1103,7 +1103,7 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
     }
 
     /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] */
-    public Buffer m48clone() {
+    public Buffer m47clone() {
         Buffer buffer = new Buffer();
         if (this.size == 0) {
             return buffer;
@@ -1132,20 +1132,20 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
         if (j10 != 0) {
             Segment segment = this.head;
             while (true) {
-                int i10 = segment.limit;
-                int i11 = segment.pos;
-                if (j11 < i10 - i11) {
+                int i7 = segment.limit;
+                int i10 = segment.pos;
+                if (j11 < i7 - i10) {
                     break;
                 }
-                j11 -= (long) (i10 - i11);
+                j11 -= (long) (i7 - i10);
                 segment = segment.next;
             }
             Segment segment2 = segment;
             long j12 = j10;
             while (j12 > 0) {
-                int i12 = (int) (((long) segment2.pos) + j11);
-                int iMin = (int) Math.min(segment2.limit - i12, j12);
-                outputStream.write(segment2.data, i12, iMin);
+                int i11 = (int) (((long) segment2.pos) + j11);
+                int iMin = (int) Math.min(segment2.limit - i11, j12);
+                outputStream.write(segment2.data, i11, iMin);
                 j12 -= (long) iMin;
                 segment2 = segment2.next;
                 j11 = 0;
@@ -1194,11 +1194,11 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             long j14 = j;
             while (j13 < this.size) {
                 byte[] bArr = segment2.data;
-                int i10 = segment2.limit;
-                for (int i11 = (int) ((((long) segment2.pos) + j14) - j13); i11 < i10; i11++) {
-                    byte b11 = bArr[i11];
+                int i7 = segment2.limit;
+                for (int i10 = (int) ((((long) segment2.pos) + j14) - j13); i10 < i7; i10++) {
+                    byte b11 = bArr[i10];
                     if (b11 == b4 || b11 == b10) {
-                        return ((long) (i11 - segment2.pos)) + j13;
+                        return ((long) (i10 - segment2.pos)) + j13;
                     }
                 }
                 j13 += (long) (segment2.limit - segment2.pos);
@@ -1212,13 +1212,13 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             long j16 = j;
             while (j15 < this.size) {
                 byte[] bArr2 = segment3.data;
-                int i12 = (int) ((((long) segment3.pos) + j16) - j15);
-                int i13 = segment3.limit;
-                for (int i14 = i12; i14 < i13; i14++) {
-                    byte b12 = bArr2[i14];
+                int i11 = (int) ((((long) segment3.pos) + j16) - j15);
+                int i12 = segment3.limit;
+                for (int i13 = i11; i13 < i12; i13++) {
+                    byte b12 = bArr2[i13];
                     for (byte b13 : bArrInternalArray) {
                         if (b12 == b13) {
-                            return ((long) (i14 - segment3.pos)) + j15;
+                            return ((long) (i13 - segment3.pos)) + j15;
                         }
                     }
                 }
@@ -1231,12 +1231,12 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSource
-    public boolean rangeEquals(long j, ByteString byteString, int i10, int i11) {
-        if (j < 0 || i10 < 0 || i11 < 0 || this.size - j < i11 || byteString.size() - i10 < i11) {
+    public boolean rangeEquals(long j, ByteString byteString, int i7, int i10) {
+        if (j < 0 || i7 < 0 || i10 < 0 || this.size - j < i10 || byteString.size() - i7 < i10) {
             return false;
         }
-        for (int i12 = 0; i12 < i11; i12++) {
-            if (getByte(((long) i12) + j) != byteString.getByte(i10 + i12)) {
+        for (int i11 = 0; i11 < i10; i11++) {
+            if (getByte(((long) i11) + j) != byteString.getByte(i7 + i11)) {
                 return false;
             }
         }
@@ -1244,18 +1244,18 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSource
-    public int read(byte[] bArr, int i10, int i11) {
-        Util.checkOffsetAndCount(bArr.length, i10, i11);
+    public int read(byte[] bArr, int i7, int i10) {
+        Util.checkOffsetAndCount(bArr.length, i7, i10);
         Segment segment = this.head;
         if (segment == null) {
             return -1;
         }
-        int iMin = Math.min(i11, segment.limit - segment.pos);
-        System.arraycopy(segment.data, segment.pos, bArr, i10, iMin);
-        int i12 = segment.pos + iMin;
-        segment.pos = i12;
+        int iMin = Math.min(i10, segment.limit - segment.pos);
+        System.arraycopy(segment.data, segment.pos, bArr, i7, iMin);
+        int i11 = segment.pos + iMin;
+        segment.pos = i11;
         this.size -= (long) iMin;
-        if (i12 == segment.limit) {
+        if (i11 == segment.limit) {
             this.head = segment.pop();
             SegmentPool.recycle(segment);
         }
@@ -1312,12 +1312,12 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public Buffer writeByte(int i10) {
+    public Buffer writeByte(int i7) {
         Segment segmentWritableSegment = writableSegment(1);
         byte[] bArr = segmentWritableSegment.data;
-        int i11 = segmentWritableSegment.limit;
-        segmentWritableSegment.limit = i11 + 1;
-        bArr[i11] = (byte) i10;
+        int i10 = segmentWritableSegment.limit;
+        segmentWritableSegment.limit = i10 + 1;
+        bArr[i10] = (byte) i7;
         this.size++;
         return this;
     }
@@ -1328,7 +1328,7 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
         if (j == 0) {
             return writeByte(48);
         }
-        int i10 = 1;
+        int i7 = 1;
         if (j < 0) {
             j = -j;
             if (j < 0) {
@@ -1339,50 +1339,50 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             z = false;
         }
         if (j < 100000000) {
-            if (j < a.f25249q) {
+            if (j < a.f24482q) {
                 if (j >= 100) {
-                    i10 = j < 1000 ? 3 : 4;
+                    i7 = j < 1000 ? 3 : 4;
                 } else if (j >= 10) {
-                    i10 = 2;
+                    i7 = 2;
                 }
             } else if (j < 1000000) {
-                i10 = j < 100000 ? 5 : 6;
+                i7 = j < 100000 ? 5 : 6;
             } else {
-                i10 = j < 10000000 ? 7 : 8;
+                i7 = j < 10000000 ? 7 : 8;
             }
         } else if (j < 1000000000000L) {
             if (j < 10000000000L) {
-                i10 = j < 1000000000 ? 9 : 10;
+                i7 = j < 1000000000 ? 9 : 10;
             } else {
-                i10 = j < 100000000000L ? 11 : 12;
+                i7 = j < 100000000000L ? 11 : 12;
             }
         } else if (j < 1000000000000000L) {
             if (j < 10000000000000L) {
-                i10 = 13;
+                i7 = 13;
             } else {
-                i10 = j < 100000000000000L ? 14 : 15;
+                i7 = j < 100000000000000L ? 14 : 15;
             }
         } else if (j < 100000000000000000L) {
-            i10 = j < 10000000000000000L ? 16 : 17;
+            i7 = j < 10000000000000000L ? 16 : 17;
         } else {
-            i10 = j < 1000000000000000000L ? 18 : 19;
+            i7 = j < 1000000000000000000L ? 18 : 19;
         }
         if (z) {
-            i10++;
+            i7++;
         }
-        Segment segmentWritableSegment = writableSegment(i10);
+        Segment segmentWritableSegment = writableSegment(i7);
         byte[] bArr = segmentWritableSegment.data;
-        int i11 = segmentWritableSegment.limit + i10;
+        int i10 = segmentWritableSegment.limit + i7;
         while (j != 0) {
-            i11--;
-            bArr[i11] = DIGITS[(int) (j % 10)];
+            i10--;
+            bArr[i10] = DIGITS[(int) (j % 10)];
             j /= 10;
         }
         if (z) {
-            bArr[i11 - 1] = 45;
+            bArr[i10 - 1] = 45;
         }
-        segmentWritableSegment.limit += i10;
-        this.size += (long) i10;
+        segmentWritableSegment.limit += i7;
+        this.size += (long) i7;
         return this;
     }
 
@@ -1394,9 +1394,9 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
         int iNumberOfTrailingZeros = (Long.numberOfTrailingZeros(Long.highestOneBit(j)) / 4) + 1;
         Segment segmentWritableSegment = writableSegment(iNumberOfTrailingZeros);
         byte[] bArr = segmentWritableSegment.data;
-        int i10 = segmentWritableSegment.limit;
-        for (int i11 = (i10 + iNumberOfTrailingZeros) - 1; i11 >= i10; i11--) {
-            bArr[i11] = DIGITS[(int) (15 & j)];
+        int i7 = segmentWritableSegment.limit;
+        for (int i10 = (i7 + iNumberOfTrailingZeros) - 1; i10 >= i7; i10--) {
+            bArr[i10] = DIGITS[(int) (15 & j)];
             j >>>= 4;
         }
         segmentWritableSegment.limit += iNumberOfTrailingZeros;
@@ -1405,38 +1405,38 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public Buffer writeInt(int i10) {
+    public Buffer writeInt(int i7) {
         Segment segmentWritableSegment = writableSegment(4);
         byte[] bArr = segmentWritableSegment.data;
-        int i11 = segmentWritableSegment.limit;
-        bArr[i11] = (byte) ((i10 >>> 24) & 255);
-        bArr[i11 + 1] = (byte) ((i10 >>> 16) & 255);
-        bArr[i11 + 2] = (byte) ((i10 >>> 8) & 255);
-        bArr[i11 + 3] = (byte) (i10 & 255);
-        segmentWritableSegment.limit = i11 + 4;
+        int i10 = segmentWritableSegment.limit;
+        bArr[i10] = (byte) ((i7 >>> 24) & 255);
+        bArr[i10 + 1] = (byte) ((i7 >>> 16) & 255);
+        bArr[i10 + 2] = (byte) ((i7 >>> 8) & 255);
+        bArr[i10 + 3] = (byte) (i7 & 255);
+        segmentWritableSegment.limit = i10 + 4;
         this.size += 4;
         return this;
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public Buffer writeIntLe(int i10) {
-        return writeInt(Util.reverseBytesInt(i10));
+    public Buffer writeIntLe(int i7) {
+        return writeInt(Util.reverseBytesInt(i7));
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
     public Buffer writeLong(long j) {
         Segment segmentWritableSegment = writableSegment(8);
         byte[] bArr = segmentWritableSegment.data;
-        int i10 = segmentWritableSegment.limit;
-        bArr[i10] = (byte) ((j >>> 56) & 255);
-        bArr[i10 + 1] = (byte) ((j >>> 48) & 255);
-        bArr[i10 + 2] = (byte) ((j >>> 40) & 255);
-        bArr[i10 + 3] = (byte) ((j >>> 32) & 255);
-        bArr[i10 + 4] = (byte) ((j >>> 24) & 255);
-        bArr[i10 + 5] = (byte) ((j >>> 16) & 255);
-        bArr[i10 + 6] = (byte) ((j >>> 8) & 255);
-        bArr[i10 + 7] = (byte) (j & 255);
-        segmentWritableSegment.limit = i10 + 8;
+        int i7 = segmentWritableSegment.limit;
+        bArr[i7] = (byte) ((j >>> 56) & 255);
+        bArr[i7 + 1] = (byte) ((j >>> 48) & 255);
+        bArr[i7 + 2] = (byte) ((j >>> 40) & 255);
+        bArr[i7 + 3] = (byte) ((j >>> 32) & 255);
+        bArr[i7 + 4] = (byte) ((j >>> 24) & 255);
+        bArr[i7 + 5] = (byte) ((j >>> 16) & 255);
+        bArr[i7 + 6] = (byte) ((j >>> 8) & 255);
+        bArr[i7 + 7] = (byte) (j & 255);
+        segmentWritableSegment.limit = i7 + 8;
         this.size += 8;
         return this;
     }
@@ -1447,20 +1447,20 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public Buffer writeShort(int i10) {
+    public Buffer writeShort(int i7) {
         Segment segmentWritableSegment = writableSegment(2);
         byte[] bArr = segmentWritableSegment.data;
-        int i11 = segmentWritableSegment.limit;
-        bArr[i11] = (byte) ((i10 >>> 8) & 255);
-        bArr[i11 + 1] = (byte) (i10 & 255);
-        segmentWritableSegment.limit = i11 + 2;
+        int i10 = segmentWritableSegment.limit;
+        bArr[i10] = (byte) ((i7 >>> 8) & 255);
+        bArr[i10 + 1] = (byte) (i7 & 255);
+        segmentWritableSegment.limit = i10 + 2;
         this.size += 2;
         return this;
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public Buffer writeShortLe(int i10) {
-        return writeShort((int) Util.reverseBytesShort((short) i10));
+    public Buffer writeShortLe(int i7) {
+        return writeShort((int) Util.reverseBytesShort((short) i7));
     }
 
     public final Buffer writeTo(OutputStream outputStream, long j) throws IOException {
@@ -1473,12 +1473,12 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
         while (j10 > 0) {
             int iMin = (int) Math.min(j10, segment.limit - segment.pos);
             outputStream.write(segment.data, segment.pos, iMin);
-            int i10 = segment.pos + iMin;
-            segment.pos = i10;
+            int i7 = segment.pos + iMin;
+            segment.pos = i7;
             long j11 = iMin;
             this.size -= j11;
             j10 -= j11;
-            if (i10 == segment.limit) {
+            if (i7 == segment.limit) {
                 Segment segmentPop = segment.pop();
                 this.head = segmentPop;
                 SegmentPool.recycle(segment);
@@ -1489,33 +1489,33 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public Buffer writeUtf8CodePoint(int i10) {
-        if (i10 < 128) {
-            writeByte(i10);
+    public Buffer writeUtf8CodePoint(int i7) {
+        if (i7 < 128) {
+            writeByte(i7);
             return this;
         }
-        if (i10 < 2048) {
-            writeByte((i10 >> 6) | 192);
-            writeByte((i10 & 63) | 128);
+        if (i7 < 2048) {
+            writeByte((i7 >> 6) | 192);
+            writeByte((i7 & 63) | 128);
             return this;
         }
-        if (i10 < 65536) {
-            if (i10 >= 55296 && i10 <= 57343) {
+        if (i7 < 65536) {
+            if (i7 >= 55296 && i7 <= 57343) {
                 writeByte(63);
                 return this;
             }
-            writeByte((i10 >> 12) | 224);
-            writeByte(((i10 >> 6) & 63) | 128);
-            writeByte((i10 & 63) | 128);
+            writeByte((i7 >> 12) | 224);
+            writeByte(((i7 >> 6) & 63) | 128);
+            writeByte((i7 & 63) | 128);
             return this;
         }
-        if (i10 > 1114111) {
-            throw new IllegalArgumentException("Unexpected code point: " + Integer.toHexString(i10));
+        if (i7 > 1114111) {
+            throw new IllegalArgumentException("Unexpected code point: " + Integer.toHexString(i7));
         }
-        writeByte((i10 >> 18) | 240);
-        writeByte(((i10 >> 12) & 63) | 128);
-        writeByte(((i10 >> 6) & 63) | 128);
-        writeByte((i10 & 63) | 128);
+        writeByte((i7 >> 18) | 240);
+        writeByte(((i7 >> 12) & 63) | 128);
+        writeByte(((i7 >> 6) & 63) | 128);
+        writeByte((i7 & 63) | 128);
         return this;
     }
 
@@ -1552,9 +1552,9 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             while (j12 < j14) {
                 byte[] bArr = segment2.data;
                 int iMin = (int) Math.min(segment2.limit, (((long) segment2.pos) + j14) - j12);
-                for (int i10 = (int) ((((long) segment2.pos) + j11) - j12); i10 < iMin; i10++) {
-                    if (bArr[i10] == b4) {
-                        return ((long) (i10 - segment2.pos)) + j12;
+                for (int i7 = (int) ((((long) segment2.pos) + j11) - j12); i7 < iMin; i7++) {
+                    if (bArr[i7] == b4) {
+                        return ((long) (i7 - segment2.pos)) + j12;
                     }
                 }
                 j12 += (long) (segment2.limit - segment2.pos);
@@ -1594,15 +1594,15 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             return "";
         }
         Segment segment = this.head;
-        int i10 = segment.pos;
-        if (((long) i10) + j > segment.limit) {
+        int i7 = segment.pos;
+        if (((long) i7) + j > segment.limit) {
             return new String(readByteArray(j), charset);
         }
-        String str = new String(segment.data, i10, (int) j, charset);
-        int i11 = (int) (((long) segment.pos) + j);
-        segment.pos = i11;
+        String str = new String(segment.data, i7, (int) j, charset);
+        int i10 = (int) (((long) segment.pos) + j);
+        segment.pos = i10;
         this.size -= j;
-        if (i11 == segment.limit) {
+        if (i10 == segment.limit) {
             this.head = segment.pop();
             SegmentPool.recycle(segment);
         }
@@ -1638,11 +1638,11 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
         return utf9;
     }
 
-    public final ByteString snapshot(int i10) {
-        if (i10 == 0) {
+    public final ByteString snapshot(int i7) {
+        if (i7 == 0) {
             return ByteString.EMPTY;
         }
-        return new SegmentedByteString(this, i10);
+        return new SegmentedByteString(this, i7);
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
@@ -1655,127 +1655,127 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public Buffer writeString(String str, int i10, int i11, Charset charset) {
+    public Buffer writeString(String str, int i7, int i10, Charset charset) {
         if (str == null) {
             throw new IllegalArgumentException("string == null");
         }
-        if (i10 < 0) {
-            throw new IllegalAccessError(e.i(i10, "beginIndex < 0: "));
+        if (i7 < 0) {
+            throw new IllegalAccessError(e.i(i7, "beginIndex < 0: "));
         }
-        if (i11 >= i10) {
-            if (i11 > str.length()) {
-                StringBuilder sbL = b.l(i11, "endIndex > string.length: ", " > ");
+        if (i10 >= i7) {
+            if (i10 > str.length()) {
+                StringBuilder sbL = b.l(i10, "endIndex > string.length: ", " > ");
                 sbL.append(str.length());
                 throw new IllegalArgumentException(sbL.toString());
             }
             if (charset != null) {
                 if (charset.equals(Util.UTF_8)) {
-                    return writeUtf8(str, i10, i11);
+                    return writeUtf8(str, i7, i10);
                 }
-                byte[] bytes = str.substring(i10, i11).getBytes(charset);
+                byte[] bytes = str.substring(i7, i10).getBytes(charset);
                 return write(bytes, 0, bytes.length);
             }
             throw new IllegalArgumentException("charset == null");
         }
-        throw new IllegalArgumentException(b.c(i11, i10, "endIndex < beginIndex: ", " < "));
+        throw new IllegalArgumentException(b.c(i10, i7, "endIndex < beginIndex: ", " < "));
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public Buffer writeUtf8(String str, int i10, int i11) {
+    public Buffer writeUtf8(String str, int i7, int i10) {
         char cCharAt;
         if (str == null) {
             throw new IllegalArgumentException("string == null");
         }
-        if (i10 < 0) {
-            throw new IllegalArgumentException(e.i(i10, "beginIndex < 0: "));
+        if (i7 < 0) {
+            throw new IllegalArgumentException(e.i(i7, "beginIndex < 0: "));
         }
-        if (i11 >= i10) {
-            if (i11 > str.length()) {
-                StringBuilder sbL = b.l(i11, "endIndex > string.length: ", " > ");
+        if (i10 >= i7) {
+            if (i10 > str.length()) {
+                StringBuilder sbL = b.l(i10, "endIndex > string.length: ", " > ");
                 sbL.append(str.length());
                 throw new IllegalArgumentException(sbL.toString());
             }
-            while (i10 < i11) {
-                char cCharAt2 = str.charAt(i10);
+            while (i7 < i10) {
+                char cCharAt2 = str.charAt(i7);
                 if (cCharAt2 < 128) {
                     Segment segmentWritableSegment = writableSegment(1);
                     byte[] bArr = segmentWritableSegment.data;
-                    int i12 = segmentWritableSegment.limit - i10;
-                    int iMin = Math.min(i11, 8192 - i12);
-                    int i13 = i10 + 1;
-                    bArr[i10 + i12] = (byte) cCharAt2;
+                    int i11 = segmentWritableSegment.limit - i7;
+                    int iMin = Math.min(i10, 8192 - i11);
+                    int i12 = i7 + 1;
+                    bArr[i7 + i11] = (byte) cCharAt2;
                     while (true) {
-                        i10 = i13;
-                        if (i10 >= iMin || (cCharAt = str.charAt(i10)) >= 128) {
+                        i7 = i12;
+                        if (i7 >= iMin || (cCharAt = str.charAt(i7)) >= 128) {
                             break;
                         }
-                        i13 = i10 + 1;
-                        bArr[i10 + i12] = (byte) cCharAt;
+                        i12 = i7 + 1;
+                        bArr[i7 + i11] = (byte) cCharAt;
                     }
-                    int i14 = segmentWritableSegment.limit;
-                    int i15 = (i12 + i10) - i14;
-                    segmentWritableSegment.limit = i14 + i15;
-                    this.size += (long) i15;
+                    int i13 = segmentWritableSegment.limit;
+                    int i14 = (i11 + i7) - i13;
+                    segmentWritableSegment.limit = i13 + i14;
+                    this.size += (long) i14;
                 } else {
                     if (cCharAt2 < 2048) {
                         writeByte((cCharAt2 >> 6) | 192);
                         writeByte((cCharAt2 & '?') | 128);
                     } else if (cCharAt2 >= 55296 && cCharAt2 <= 57343) {
-                        int i16 = i10 + 1;
-                        char cCharAt3 = i16 < i11 ? str.charAt(i16) : (char) 0;
+                        int i15 = i7 + 1;
+                        char cCharAt3 = i15 < i10 ? str.charAt(i15) : (char) 0;
                         if (cCharAt2 <= 56319 && cCharAt3 >= 56320 && cCharAt3 <= 57343) {
-                            int i17 = (((cCharAt2 & 10239) << 10) | (9215 & cCharAt3)) + WXMediaMessage.THUMB_LENGTH_LIMIT;
-                            writeByte((i17 >> 18) | 240);
-                            writeByte(((i17 >> 12) & 63) | 128);
-                            writeByte(((i17 >> 6) & 63) | 128);
-                            writeByte((i17 & 63) | 128);
-                            i10 += 2;
+                            int i16 = (((cCharAt2 & 10239) << 10) | (9215 & cCharAt3)) + WXMediaMessage.THUMB_LENGTH_LIMIT;
+                            writeByte((i16 >> 18) | 240);
+                            writeByte(((i16 >> 12) & 63) | 128);
+                            writeByte(((i16 >> 6) & 63) | 128);
+                            writeByte((i16 & 63) | 128);
+                            i7 += 2;
                         } else {
                             writeByte(63);
-                            i10 = i16;
+                            i7 = i15;
                         }
                     } else {
                         writeByte((cCharAt2 >> '\f') | 224);
                         writeByte(((cCharAt2 >> 6) & 63) | 128);
                         writeByte((cCharAt2 & '?') | 128);
                     }
-                    i10++;
+                    i7++;
                 }
             }
             return this;
         }
-        throw new IllegalArgumentException(b.c(i11, i10, "endIndex < beginIndex: ", " < "));
+        throw new IllegalArgumentException(b.c(i10, i7, "endIndex < beginIndex: ", " < "));
     }
 
-    private boolean rangeEquals(Segment segment, int i10, ByteString byteString, int i11, int i12) {
-        int i13 = segment.limit;
+    private boolean rangeEquals(Segment segment, int i7, ByteString byteString, int i10, int i11) {
+        int i12 = segment.limit;
         byte[] bArr = segment.data;
-        while (i11 < i12) {
-            if (i10 == i13) {
+        while (i10 < i11) {
+            if (i7 == i12) {
                 segment = segment.next;
                 byte[] bArr2 = segment.data;
                 bArr = bArr2;
-                i10 = segment.pos;
-                i13 = segment.limit;
+                i7 = segment.pos;
+                i12 = segment.limit;
             }
-            if (bArr[i10] != byteString.getByte(i11)) {
+            if (bArr[i7] != byteString.getByte(i10)) {
                 return false;
             }
+            i7++;
             i10++;
-            i11++;
         }
         return true;
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSource
     public void readFully(byte[] bArr) throws EOFException {
-        int i10 = 0;
-        while (i10 < bArr.length) {
-            int i11 = read(bArr, i10, bArr.length - i10);
-            if (i11 == -1) {
+        int i7 = 0;
+        while (i7 < bArr.length) {
+            int i10 = read(bArr, i7, bArr.length - i7);
+            if (i10 == -1) {
                 throw new EOFException();
             }
-            i10 += i11;
+            i7 += i10;
         }
     }
 
@@ -1788,16 +1788,16 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public Buffer write(byte[] bArr, int i10, int i11) {
+    public Buffer write(byte[] bArr, int i7, int i10) {
         if (bArr != null) {
-            long j = i11;
-            Util.checkOffsetAndCount(bArr.length, i10, j);
-            int i12 = i11 + i10;
-            while (i10 < i12) {
+            long j = i10;
+            Util.checkOffsetAndCount(bArr.length, i7, j);
+            int i11 = i10 + i7;
+            while (i7 < i11) {
                 Segment segmentWritableSegment = writableSegment(1);
-                int iMin = Math.min(i12 - i10, 8192 - segmentWritableSegment.limit);
-                System.arraycopy(bArr, i10, segmentWritableSegment.data, segmentWritableSegment.limit, iMin);
-                i10 += iMin;
+                int iMin = Math.min(i11 - i7, 8192 - segmentWritableSegment.limit);
+                System.arraycopy(bArr, i7, segmentWritableSegment.data, segmentWritableSegment.limit, iMin);
+                i7 += iMin;
                 segmentWritableSegment.limit += iMin;
             }
             this.size += j;
@@ -1815,15 +1815,15 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
                 return;
             }
             Segment segmentWritableSegment = writableSegment(1);
-            int i10 = inputStream.read(segmentWritableSegment.data, segmentWritableSegment.limit, (int) Math.min(j, 8192 - segmentWritableSegment.limit));
-            if (i10 == -1) {
+            int i7 = inputStream.read(segmentWritableSegment.data, segmentWritableSegment.limit, (int) Math.min(j, 8192 - segmentWritableSegment.limit));
+            if (i7 == -1) {
                 if (!z) {
                     throw new EOFException();
                 }
                 return;
             } else {
-                segmentWritableSegment.limit += i10;
-                long j10 = i10;
+                segmentWritableSegment.limit += i7;
+                long j10 = i7;
                 this.size += j10;
                 j -= j10;
             }
@@ -1838,21 +1838,21 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
                 buffer.size += j10;
                 Segment segment = this.head;
                 while (true) {
-                    int i10 = segment.limit;
-                    int i11 = segment.pos;
-                    if (j11 < i10 - i11) {
+                    int i7 = segment.limit;
+                    int i10 = segment.pos;
+                    if (j11 < i7 - i10) {
                         break;
                     }
-                    j11 -= (long) (i10 - i11);
+                    j11 -= (long) (i7 - i10);
                     segment = segment.next;
                 }
                 Segment segment2 = segment;
                 long j12 = j10;
                 while (j12 > 0) {
                     Segment segmentSharedCopy = segment2.sharedCopy();
-                    int i12 = (int) (((long) segmentSharedCopy.pos) + j11);
-                    segmentSharedCopy.pos = i12;
-                    segmentSharedCopy.limit = Math.min(i12 + ((int) j12), segmentSharedCopy.limit);
+                    int i11 = (int) (((long) segmentSharedCopy.pos) + j11);
+                    segmentSharedCopy.pos = i11;
+                    segmentSharedCopy.limit = Math.min(i11 + ((int) j12), segmentSharedCopy.limit);
                     Segment segment3 = buffer.head;
                     if (segment3 == null) {
                         segmentSharedCopy.prev = segmentSharedCopy;
@@ -1879,10 +1879,10 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
         }
         int iMin = Math.min(byteBuffer.remaining(), segment.limit - segment.pos);
         byteBuffer.put(segment.data, segment.pos, iMin);
-        int i10 = segment.pos + iMin;
-        segment.pos = i10;
+        int i7 = segment.pos + iMin;
+        segment.pos = i7;
         this.size -= (long) iMin;
-        if (i10 == segment.limit) {
+        if (i7 == segment.limit) {
             this.head = segment.pop();
             SegmentPool.recycle(segment);
         }
@@ -1893,12 +1893,12 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
     public int write(ByteBuffer byteBuffer) throws IOException {
         if (byteBuffer != null) {
             int iRemaining = byteBuffer.remaining();
-            int i10 = iRemaining;
-            while (i10 > 0) {
+            int i7 = iRemaining;
+            while (i7 > 0) {
                 Segment segmentWritableSegment = writableSegment(1);
-                int iMin = Math.min(i10, 8192 - segmentWritableSegment.limit);
+                int iMin = Math.min(i7, 8192 - segmentWritableSegment.limit);
                 byteBuffer.get(segmentWritableSegment.data, segmentWritableSegment.limit, iMin);
-                i10 -= iMin;
+                i7 -= iMin;
                 segmentWritableSegment.limit += iMin;
             }
             this.size += (long) iRemaining;
@@ -2044,12 +2044,12 @@ public final class Buffer implements BufferedSource, BufferedSink, Cloneable, By
             while (j14 < j15) {
                 byte[] bArr = segment2.data;
                 int iMin = (int) Math.min(segment2.limit, (((long) segment2.pos) + j15) - j14);
-                int i10 = (int) ((((long) segment2.pos) + j16) - j14);
-                while (i10 < iMin) {
-                    if (bArr[i10] == b4 && buffer.rangeEquals(segment2, i10 + 1, byteString, 1, size)) {
-                        return ((long) (i10 - segment2.pos)) + j14;
+                int i7 = (int) ((((long) segment2.pos) + j16) - j14);
+                while (i7 < iMin) {
+                    if (bArr[i7] == b4 && buffer.rangeEquals(segment2, i7 + 1, byteString, 1, size)) {
+                        return ((long) (i7 - segment2.pos)) + j14;
                     }
-                    i10++;
+                    i7++;
                     size = size;
                     buffer = this;
                 }

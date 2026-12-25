@@ -1,123 +1,148 @@
 .class public final LF1/n;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LEe/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
-
-# static fields
-.field public static final c:LF1/m;
+# interfaces
+.implements Lgf/z;
 
 
 # instance fields
-.field public final a:Lq5/d;
-
-.field public final b:Lkf/d;
+.field public final synthetic b:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public synthetic constructor <init>(LEe/i;I)V
+    .locals 0
 
     .line 1
-    sget-object v0, Lef/y;->a:Lef/y;
+    iput p2, p0, LF1/n;->b:I
 
     .line 2
     .line 3
-    new-instance v1, LF1/m;
+    invoke-direct {p0, p1}, LEe/a;-><init>(LEe/i;)V
 
     .line 4
     .line 5
-    const/4 v2, 0x0
-
     .line 6
-    invoke-direct {v1, v0, v2}, LF1/m;-><init>(LCe/h;I)V
-
-    .line 7
-    .line 8
-    .line 9
-    sput-object v1, LF1/n;->c:LF1/m;
-
-    .line 10
-    .line 11
     return-void
 .end method
 
-.method public constructor <init>(Lq5/d;)V
+.method private final k0(LEe/j;Ljava/lang/Throwable;)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+
+# virtual methods
+.method public final e(LEe/j;Ljava/lang/Throwable;)V
     .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iget p1, p0, LF1/n;->b:I
 
     .line 2
     .line 3
+    const-string v0, "e"
+
     .line 4
-    iput-object p1, p0, LF1/n;->a:Lq5/d;
-
     .line 5
-    .line 6
-    sget-object p1, LJ1/h;->a:Lff/d;
+    packed-switch p1, :pswitch_data_0
 
+    .line 6
     .line 7
     .line 8
-    sget-object v0, LF1/n;->c:LF1/m;
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 11
+    sget-object p1, Ltb/a;->b:Ljava/lang/String;
+
     .line 12
     .line 13
-    invoke-static {v0, p1}, LB/e;->B(LCe/g;LCe/i;)LCe/i;
+    const-string v0, "["
 
     .line 14
     .line 15
-    .line 16
-    move-result-object p1
+    const-string v1, "]"
 
+    .line 16
     .line 17
-    sget-object v0, LCe/j;->a:LCe/j;
+    invoke-static {v0, p1, v1}, LH/b;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 18
     .line 19
-    invoke-interface {p1, v0}, LCe/i;->x(LCe/i;)LCe/i;
-
     .line 20
-    .line 21
-    .line 22
     move-result-object p1
 
-    .line 23
-    new-instance v0, Lef/B0;
+    .line 21
+    invoke-static {p2}, LSe/b;->t(Ljava/lang/Throwable;)Ljava/lang/String;
 
+    .line 22
+    .line 23
     .line 24
+    move-result-object p2
+
     .line 25
-    const/4 v1, 0x0
+    invoke-static {p1, p2}, Lcom/tencent/mars/xlog/Log;->e(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 26
-    invoke-direct {v0, v1}, Lef/j0;-><init>(Lef/h0;)V
-
     .line 27
     .line 28
+    return-void
+
     .line 29
-    invoke-interface {p1, v0}, LCe/i;->x(LCe/i;)LCe/i;
+    :pswitch_0
+    sget-object p1, LW7/b;->l:Lc8/e;
 
     .line 30
     .line 31
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 32
-    move-result-object p1
-
     .line 33
-    invoke-static {p1}, Lef/D;->c(LCe/i;)Lkf/d;
-
     .line 34
+    sget-object p1, LW7/b;->l:Lc8/e;
+
     .line 35
     .line 36
-    move-result-object p1
+    invoke-static {p2}, LSe/b;->t(Ljava/lang/Throwable;)Ljava/lang/String;
 
     .line 37
-    iput-object p1, p0, LF1/n;->b:Lkf/d;
-
     .line 38
     .line 39
+    move-result-object p2
+
+    .line 40
+    const-string v0, "uncaught exception: "
+
+    .line 41
+    .line 42
+    invoke-virtual {v0, p2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object p2
+
+    .line 46
+    const/4 v0, 0x6
+
+    .line 47
+    invoke-interface {p1, v0, p2}, Lc8/e;->a(ILjava/lang/String;)V
+
+    .line 48
+    .line 49
+    .line 50
+    :pswitch_1
     return-void
+
+    .line 51
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

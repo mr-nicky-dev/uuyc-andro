@@ -6,12 +6,12 @@ import com.cmic.sso.sdk.e.n;
 import com.cmic.sso.sdk.e.r;
 import java.util.concurrent.atomic.AtomicBoolean;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class d implements b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private b f23274a;
+    private b f22504a;
 
     @Override // com.cmic.sso.sdk.c.a.b
     public void a(final com.cmic.sso.sdk.c.c.c cVar, final com.cmic.sso.sdk.c.d.c cVar2, final com.cmic.sso.sdk.a aVar) {
@@ -19,11 +19,11 @@ public class d implements b {
             r.a((Context) null).a(new r.a() { // from class: com.cmic.sso.sdk.c.a.d.1
 
                 /* JADX INFO: renamed from: e, reason: collision with root package name */
-                private final AtomicBoolean f23279e = new AtomicBoolean(false);
+                private final AtomicBoolean f22509e = new AtomicBoolean(false);
 
                 @Override // com.cmic.sso.sdk.e.r.a
                 public void a(final Network network) {
-                    if (this.f23279e.getAndSet(true)) {
+                    if (this.f22509e.getAndSet(true)) {
                         return;
                     }
                     n.a(new n.a(null, aVar) { // from class: com.cmic.sso.sdk.c.a.d.1.1
@@ -47,7 +47,7 @@ public class d implements b {
     }
 
     public void b(com.cmic.sso.sdk.c.c.c cVar, final com.cmic.sso.sdk.c.d.c cVar2, com.cmic.sso.sdk.a aVar) {
-        b bVar = this.f23274a;
+        b bVar = this.f22504a;
         if (bVar != null) {
             bVar.a(cVar, new com.cmic.sso.sdk.c.d.c() { // from class: com.cmic.sso.sdk.c.a.d.2
                 @Override // com.cmic.sso.sdk.c.d.c
@@ -64,6 +64,6 @@ public class d implements b {
     }
 
     public void a(b bVar) {
-        this.f23274a = bVar;
+        this.f22504a = bVar;
     }
 }

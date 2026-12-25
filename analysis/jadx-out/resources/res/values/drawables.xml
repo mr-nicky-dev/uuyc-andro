@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="mn">@drawable/dm</drawable>
+    <drawable name="l5">@drawable/fy</drawable>
+</resources>

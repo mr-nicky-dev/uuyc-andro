@@ -114,11 +114,11 @@ public final class e {
                                 try {
                                     byte[] bArr = new byte[1024];
                                     while (true) {
-                                        int i10 = inputStream5.read(bArr);
-                                        if (i10 == -1) {
+                                        int i7 = inputStream5.read(bArr);
+                                        if (i7 == -1) {
                                             break;
                                         }
-                                        byteArrayOutputStream2.write(bArr, 0, i10);
+                                        byteArrayOutputStream2.write(bArr, 0, i7);
                                     }
                                     byte[] byteArray = byteArrayOutputStream2.toByteArray();
                                     Log.d("MicroMsg.SDK.NetUtil", "httpGet end");

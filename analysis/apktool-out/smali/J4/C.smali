@@ -1,12 +1,12 @@
 .class public abstract LJ4/C;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final a:Lt8/a;
+.field public static final a:Lio/sentry/internal/debugmeta/c;
 
-.field public static final b:Lt8/a;
+.field public static final b:Lio/sentry/internal/debugmeta/c;
 
 
 # direct methods
@@ -58,7 +58,7 @@
     move-result-object v0
 
     .line 23
-    invoke-static {v0}, Lt8/a;->A([Ljava/lang/String;)Lt8/a;
+    invoke-static {v0}, Lio/sentry/internal/debugmeta/c;->x([Ljava/lang/String;)Lio/sentry/internal/debugmeta/c;
 
     .line 24
     .line 25
@@ -66,7 +66,7 @@
     move-result-object v0
 
     .line 27
-    sput-object v0, LJ4/C;->a:Lt8/a;
+    sput-object v0, LJ4/C;->a:Lio/sentry/internal/debugmeta/c;
 
     .line 28
     .line 29
@@ -86,7 +86,7 @@
     move-result-object v0
 
     .line 37
-    invoke-static {v0}, Lt8/a;->A([Ljava/lang/String;)Lt8/a;
+    invoke-static {v0}, Lio/sentry/internal/debugmeta/c;->x([Ljava/lang/String;)Lio/sentry/internal/debugmeta/c;
 
     .line 38
     .line 39
@@ -94,7 +94,7 @@
     move-result-object v0
 
     .line 41
-    sput-object v0, LJ4/C;->b:Lt8/a;
+    sput-object v0, LJ4/C;->b:Lio/sentry/internal/debugmeta/c;
 
     .line 42
     .line 43

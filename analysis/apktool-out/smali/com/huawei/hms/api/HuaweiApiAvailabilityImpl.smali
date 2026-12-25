@@ -1,6 +1,6 @@
 .class final Lcom/huawei/hms/api/HuaweiApiAvailabilityImpl;
 .super Lcom/huawei/hms/api/HuaweiApiAvailability;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -135,7 +135,7 @@
     const-string v1, "HuaweiApiAvailabilityImpl"
 
     .line 20
-    invoke-static {p2, v0, v1}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, v0, v1}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     const/4 v0, 0x1
 
@@ -356,7 +356,7 @@
     const-string v2, "HuaweiApiAvailabilityImpl"
 
     .line 14
-    invoke-static {p1, v1, v2}, Lc0/c0;->q(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p1, v1, v2}, LZ/a;->u(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     return-object v0
 .end method
@@ -1066,7 +1066,7 @@
     const-string v1, "HuaweiApiAvailabilityImpl"
 
     .line 2
-    invoke-static {p2, v0, v1}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, v0, v1}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     if-nez p1, :cond_0
 
@@ -1197,7 +1197,7 @@
     const-string v1, "HuaweiApiAvailabilityImpl"
 
     .line 17
-    invoke-static {p2, v0, v1}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, v0, v1}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     const/4 v0, 0x1
 
@@ -1323,7 +1323,7 @@
     const-string v1, "HuaweiApiAvailabilityImpl"
 
     .line 2
-    invoke-static {p2, v0, v1}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, v0, v1}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 3
     invoke-virtual {p0, p1, p2}, Lcom/huawei/hms/api/HuaweiApiAvailabilityImpl;->getResolveErrorIntent(Landroid/app/Activity;I)Landroid/content/Intent;
@@ -1358,7 +1358,7 @@
     const-string v1, "HuaweiApiAvailabilityImpl"
 
     .line 11
-    invoke-static {p2, v0, v1}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, v0, v1}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 12
     invoke-virtual {p0, p1, p2}, Lcom/huawei/hms/api/HuaweiApiAvailabilityImpl;->getResolveErrorIntent(Landroid/content/Context;I)Landroid/content/Intent;
@@ -1674,7 +1674,7 @@
     const-string v1, "Enter resolveError, param pendingIntent is not null. and.errorCode: "
 
     .line 4
-    invoke-static {p2, v1, v0}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, v1, v0}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -1683,7 +1683,7 @@
     const-string p4, "Enter resolveError, param pendingIntent is  null. get pendingIntent from error code.and.errorCode: "
 
     .line 6
-    invoke-static {p2, p4, v0}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, p4, v0}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 7
     invoke-virtual {p0, p1, p2}, Lcom/huawei/hms/api/HuaweiApiAvailabilityImpl;->getResolveErrorPendingIntent(Landroid/app/Activity;I)Landroid/app/PendingIntent;
@@ -1697,7 +1697,7 @@
     const-string v1, "In resolveError, start pendingIntent.errorCode: "
 
     .line 9
-    invoke-static {p2, v1, v0}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, v1, v0}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 10
     :try_start_0

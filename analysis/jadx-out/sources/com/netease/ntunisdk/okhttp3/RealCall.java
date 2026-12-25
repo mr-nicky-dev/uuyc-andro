@@ -256,7 +256,7 @@ final class RealCall implements Call {
 
     @Override // com.netease.ntunisdk.okhttp3.Call
     /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] */
-    public RealCall m47clone() {
+    public RealCall m46clone() {
         return newRealCall(this.client, this.originalRequest, this.forWebSocket);
     }
 }

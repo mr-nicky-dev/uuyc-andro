@@ -1,10 +1,10 @@
 .class public abstract Lcom/remote/widget/dialog/FullScreenAnimationDialog;
 .super Lcom/remote/widget/dialog/FullScreenDialog;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final u:Z
+.field public final v:Z
 
 
 # direct methods
@@ -20,7 +20,7 @@
     const/4 v0, 0x1
 
     .line 5
-    iput-boolean v0, p0, Lcom/remote/widget/dialog/FullScreenAnimationDialog;->u:Z
+    iput-boolean v0, p0, Lcom/remote/widget/dialog/FullScreenAnimationDialog;->v:Z
 
     .line 6
     .line 7
@@ -29,7 +29,7 @@
 
 
 # virtual methods
-.method public final i()V
+.method public final h()V
     .locals 1
 
     .line 1
@@ -73,7 +73,7 @@
 
     .line 18
     .line 19
-    invoke-super {p0}, Lcom/remote/widget/dialog/BaseDialog;->i()V
+    invoke-super {p0}, Lcom/remote/widget/dialog/BaseDialog;->h()V
 
     .line 20
     .line 21
@@ -82,7 +82,7 @@
 
     .line 23
     :cond_1
-    invoke-super {p0}, Lcom/remote/widget/dialog/BaseDialog;->i()V
+    invoke-super {p0}, Lcom/remote/widget/dialog/BaseDialog;->h()V
 
     .line 24
     .line 25
@@ -98,7 +98,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -108,7 +108,7 @@
     .line 7
     .line 8
     .line 9
-    iget-boolean p1, p0, Lcom/remote/widget/dialog/FullScreenAnimationDialog;->u:Z
+    iget-boolean p1, p0, Lcom/remote/widget/dialog/FullScreenAnimationDialog;->v:Z
 
     .line 10
     .line 11

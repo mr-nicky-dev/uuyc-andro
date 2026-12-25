@@ -10,7 +10,7 @@ import android.view.inputmethod.EditorBoundsInfo;
 import android.window.OnBackInvokedCallback;
 import android.window.OnBackInvokedDispatcher;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract /* synthetic */ class j {
     public static /* bridge */ /* synthetic */ boolean A(BoringLayout boringLayout) {
@@ -25,8 +25,8 @@ public abstract /* synthetic */ class j {
         return new LineBreakConfig.Builder();
     }
 
-    public static /* synthetic */ BoringLayout k(CharSequence charSequence, TextPaint textPaint, int i10, Layout.Alignment alignment, BoringLayout.Metrics metrics, boolean z, TextUtils.TruncateAt truncateAt, int i11) {
-        return new BoringLayout(charSequence, textPaint, i10, alignment, 1.0f, 0.0f, metrics, z, truncateAt, i11, true);
+    public static /* synthetic */ BoringLayout k(CharSequence charSequence, TextPaint textPaint, int i7, Layout.Alignment alignment, BoringLayout.Metrics metrics, boolean z, TextUtils.TruncateAt truncateAt, int i10) {
+        return new BoringLayout(charSequence, textPaint, i7, alignment, 1.0f, 0.0f, metrics, z, truncateAt, i10, true);
     }
 
     public static /* synthetic */ EditorBoundsInfo.Builder m() {

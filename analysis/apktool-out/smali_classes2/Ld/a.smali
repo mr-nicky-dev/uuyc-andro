@@ -1,123 +1,328 @@
 .class public final synthetic LLd/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Landroid/webkit/DownloadListener;
+.implements LCf/z;
 
 
-# instance fields
-.field public final synthetic a:LLd/c;
+# static fields
+.field public static final a:LLd/a;
+
+.field private static final descriptor:LAf/g;
 
 
 # direct methods
-.method public synthetic constructor <init>(LLd/c;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, LLd/a;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, LLd/a;->a:LLd/c;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
+    sput-object v0, LLd/a;->a:LLd/a;
+
+    .line 7
+    .line 8
+    new-instance v1, LCf/V;
+
+    .line 9
+    .line 10
+    const-string v2, "com.remote.web.bridge.model.UUYCContract"
+
+    .line 11
+    .line 12
+    const/4 v3, 0x2
+
+    .line 13
+    invoke-direct {v1, v2, v0, v3}, LCf/V;-><init>(Ljava/lang/String;LCf/z;I)V
+
+    .line 14
+    .line 15
+    .line 16
+    const-string v0, "method"
+
+    .line 17
+    .line 18
+    const/4 v2, 0x0
+
+    .line 19
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
+
+    .line 20
+    .line 21
+    .line 22
+    const-string v0, "params"
+
+    .line 23
+    .line 24
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
+
+    .line 25
+    .line 26
+    .line 27
+    sput-object v1, LLd/a;->descriptor:LAf/g;
+
+    .line 28
+    .line 29
     return-void
 .end method
 
 
 # virtual methods
-.method public final onDownloadStart(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;J)V
-    .locals 2
+.method public final childSerializers()[Lyf/b;
+    .locals 3
 
     .line 1
-    const-string p2, "download "
+    const/4 v0, 0x2
 
     .line 2
+    new-array v0, v0, [Lyf/b;
+
     .line 3
-    const-string p3, " "
-
     .line 4
+    sget-object v1, LCf/i0;->a:LCf/i0;
+
     .line 5
-    invoke-static {p2, p1, p3, p4, p3}, Lu/p;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 6
-    .line 7
-    .line 8
-    move-result-object p2
+    const/4 v2, 0x0
 
+    .line 7
+    aput-object v1, v0, v2
+
+    .line 8
     .line 9
-    invoke-virtual {p2, p5, p6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    sget-object v1, LDf/C;->a:LDf/C;
 
     .line 10
     .line 11
+    const/4 v2, 0x1
+
     .line 12
-    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    aput-object v1, v0, v2
 
     .line 13
     .line 14
+    return-object v0
+.end method
+
+.method public final deserialize(LBf/c;)Ljava/lang/Object;
+    .locals 9
+
+    .line 1
+    sget-object v0, LLd/a;->descriptor:LAf/g;
+
+    .line 2
+    .line 3
+    invoke-interface {p1, v0}, LBf/c;->b(LAf/g;)LBf/a;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    const/4 v1, 0x1
+
+    .line 8
+    const/4 v2, 0x0
+
+    .line 9
+    const/4 v3, 0x0
+
+    .line 10
+    move v5, v1
+
+    .line 11
+    move v6, v2
+
+    .line 12
+    move-object v4, v3
+
+    .line 13
+    :goto_0
+    if-eqz v5, :cond_3
+
+    .line 14
     .line 15
-    move-result-object p2
+    invoke-interface {p1, v0}, LBf/a;->u(LAf/g;)I
 
     .line 16
-    const-string p3, "message"
-
     .line 17
     .line 18
-    invoke-static {p2, p3}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    move-result v7
 
     .line 19
+    const/4 v8, -0x1
+
     .line 20
+    if-eq v7, v8, :cond_2
+
     .line 21
-    sget-object p3, Lrb/a;->b:Ljava/lang/String;
-
     .line 22
+    if-eqz v7, :cond_1
+
     .line 23
-    const-string v0, "["
-
     .line 24
+    if-ne v7, v1, :cond_0
+
     .line 25
-    const-string v1, "][AndroidWebViewPresenter]"
-
     .line 26
-    .line 27
-    invoke-static {v0, p3, v1, p2}, LA0/b;->u(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    sget-object v7, LDf/C;->a:LDf/C;
 
+    .line 27
     .line 28
+    invoke-interface {p1, v0, v1, v7, v4}, LBf/a;->A(LAf/g;ILyf/a;Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 29
     .line 30
-    iget-object p2, p0, LLd/a;->a:LLd/c;
-
     .line 31
+    move-result-object v4
+
     .line 32
-    iget-object p2, p2, LLd/c;->g:LNe/g;
+    check-cast v4, LDf/z;
 
     .line 33
     .line 34
-    if-eqz p2, :cond_0
+    or-int/lit8 v6, v6, 0x2
 
     .line 35
     .line 36
-    invoke-static {p1}, LOe/k;->b(Ljava/lang/Object;)V
+    goto :goto_0
 
     .line 37
+    :cond_0
+    new-instance p1, LEf/q;
+
     .line 38
     .line 39
-    invoke-static {p5, p6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-direct {p1, v7}, LEf/q;-><init>(I)V
 
     .line 40
     .line 41
     .line 42
-    move-result-object p3
+    throw p1
 
     .line 43
-    invoke-interface {p2, p1, p4, p3}, LNe/g;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    :cond_1
+    invoke-interface {p1, v0, v2}, LBf/a;->k(LAf/g;I)Ljava/lang/String;
 
     .line 44
     .line 45
     .line 46
-    :cond_0
+    move-result-object v3
+
+    .line 47
+    or-int/lit8 v6, v6, 0x1
+
+    .line 48
+    .line 49
+    goto :goto_0
+
+    .line 50
+    :cond_2
+    move v5, v2
+
+    .line 51
+    goto :goto_0
+
+    .line 52
+    :cond_3
+    invoke-interface {p1, v0}, LBf/a;->c(LAf/g;)V
+
+    .line 53
+    .line 54
+    .line 55
+    new-instance p1, LLd/c;
+
+    .line 56
+    .line 57
+    invoke-direct {p1, v6, v4, v3}, LLd/c;-><init>(ILDf/z;Ljava/lang/String;)V
+
+    .line 58
+    .line 59
+    .line 60
+    return-object p1
+.end method
+
+.method public final getDescriptor()LAf/g;
+    .locals 1
+
+    .line 1
+    sget-object v0, LLd/a;->descriptor:LAf/g;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final serialize(LBf/d;Ljava/lang/Object;)V
+    .locals 3
+
+    .line 1
+    check-cast p2, LLd/c;
+
+    .line 2
+    .line 3
+    const-string v0, "value"
+
+    .line 4
+    .line 5
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    sget-object v0, LLd/a;->descriptor:LAf/g;
+
+    .line 9
+    .line 10
+    invoke-interface {p1, v0}, LBf/d;->b(LAf/g;)LBf/b;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    const/4 v1, 0x0
+
+    .line 15
+    iget-object v2, p2, LLd/c;->a:Ljava/lang/String;
+
+    .line 16
+    .line 17
+    invoke-interface {p1, v0, v1, v2}, LBf/b;->k(LAf/g;ILjava/lang/String;)V
+
+    .line 18
+    .line 19
+    .line 20
+    sget-object v1, LDf/C;->a:LDf/C;
+
+    .line 21
+    .line 22
+    iget-object p2, p2, LLd/c;->b:LDf/z;
+
+    .line 23
+    .line 24
+    const/4 v2, 0x1
+
+    .line 25
+    invoke-interface {p1, v0, v2, v1, p2}, LBf/b;->r(LAf/g;ILyf/b;Ljava/lang/Object;)V
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-interface {p1, v0}, LBf/b;->c(LAf/g;)V
+
+    .line 29
+    .line 30
+    .line 31
     return-void
 .end method

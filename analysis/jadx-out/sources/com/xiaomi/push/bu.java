@@ -12,7 +12,7 @@ import java.util.Map;
 import java.util.Random;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class bu implements Runnable {
     private bu() {
@@ -23,9 +23,9 @@ public class bu implements Runnable {
             return;
         }
         a aVar = new a(context);
-        if (aVar.m297a()) {
+        if (aVar.m296a()) {
             new Thread(new bu()).start();
-            aVar.m296a();
+            aVar.m295a();
         }
     }
 
@@ -73,19 +73,19 @@ public class bu implements Runnable {
         ?? r10;
         String str3 = "mipush_";
         String str4 = "com.xiaomi.xmsf";
-        Context contextM752a = C1620r.m752a();
-        if (contextM752a != null) {
+        Context contextM751a = C1412r.m751a();
+        if (contextM751a != null) {
             bq bqVar4 = new bq();
             bp bpVar = new bp(50L, 1000L);
             try {
-                Map<String, ?> all = C1620r.m752a().getSharedPreferences("pref_registered_pkg_names", 0).getAll();
+                Map<String, ?> all = C1412r.m751a().getSharedPreferences("pref_registered_pkg_names", 0).getAll();
                 if (all == null || all.isEmpty()) {
                     bqVar = bqVar4;
                 } else {
                     Set<String> setKeySet = all.keySet();
                     bqVar4.a(setKeySet.contains("com.xiaomi.xmsf") ? setKeySet.size() - 1 : setKeySet.size());
                     bt btVar = new bt();
-                    btVar.put("c", bqVar4.m294a());
+                    btVar.put("c", bqVar4.m293a());
                     Set<Map.Entry<String, ?>> setEntrySet = all.entrySet();
                     bs bsVar2 = new bs();
                     Iterator<Map.Entry<String, ?>> it = setEntrySet.iterator();
@@ -114,24 +114,24 @@ public class bu implements Runnable {
                                 } else {
                                     ?? btVar2 = new bt();
                                     btVar2.put("a", str5);
-                                    btVar2.put(NotifyType.SOUND, (String) bpVar.a(new bv(this, contextM752a, key)));
-                                    List<NotificationChannel> listM815a = com.xiaomi.push.service.ax.a(contextM752a, key).m815a();
-                                    if (listM815a == null || listM815a.isEmpty()) {
+                                    btVar2.put(NotifyType.SOUND, (String) bpVar.a(new bv(this, contextM751a, key)));
+                                    List<NotificationChannel> listM814a = com.xiaomi.push.service.ax.a(contextM751a, key).m814a();
+                                    if (listM814a == null || listM814a.isEmpty()) {
                                         str = str3;
                                         bqVar3 = bqVar4;
                                         r11 = r13;
                                     } else {
                                         bs bsVar3 = new bs();
-                                        bqVar4.b(listM815a.size());
-                                        Iterator<NotificationChannel> it2 = listM815a.iterator();
+                                        bqVar4.b(listM814a.size());
+                                        Iterator<NotificationChannel> it2 = listM814a.iterator();
                                         ?? r14 = r13;
                                         while (it2.hasNext()) {
                                             NotificationChannel next2 = it2.next();
-                                            String id2 = next2.getId();
+                                            String id = next2.getId();
                                             bt btVar3 = new bt();
                                             Iterator<NotificationChannel> it3 = it2;
                                             bqVar2 = bqVar4;
-                                            if (id2.startsWith(str3)) {
+                                            if (id.startsWith(str3)) {
                                                 r19 = r14;
                                                 try {
                                                     StringBuilder sb2 = new StringBuilder();
@@ -139,7 +139,7 @@ public class bu implements Runnable {
                                                     sb2.append(key);
                                                     str2 = str3;
                                                     sb2.append("_");
-                                                    String strReplace = id2.replace(sb2.toString(), "");
+                                                    String strReplace = id.replace(sb2.toString(), "");
                                                     btVar3.put("t", 1);
                                                     btVar3.put("c", strReplace);
                                                 } catch (Exception e5) {
@@ -150,13 +150,13 @@ public class bu implements Runnable {
                                             } else {
                                                 str2 = str3;
                                                 r19 = r14;
-                                                if (id2.startsWith("mipush|")) {
-                                                    String strReplace2 = id2.replace("mipush|" + key + "|", "");
+                                                if (id.startsWith("mipush|")) {
+                                                    String strReplace2 = id.replace("mipush|" + key + "|", "");
                                                     btVar3.put("t", 2);
                                                     btVar3.put("c", strReplace2);
                                                 }
                                             }
-                                            btVar3.put(NotifyType.SOUND, (String) bpVar.a(new bw(this, contextM752a, key, next2)));
+                                            btVar3.put(NotifyType.SOUND, (String) bpVar.a(new bw(this, contextM751a, key, next2)));
                                             bsVar3.put(btVar3);
                                             r14 = r19;
                                             it2 = it3;
@@ -180,13 +180,13 @@ public class bu implements Runnable {
                             }
                         }
                         if (r10.a() > 30720) {
-                            bqVar3.m295a();
+                            bqVar3.m294a();
                             bqVar = bqVar3;
                             try {
                                 bqVar.c(r10.a());
-                                a(contextM752a, r10, bqVar);
+                                a(contextM751a, r10, bqVar);
                                 bt btVar4 = new bt();
-                                btVar4.put("c", bqVar.m294a());
+                                btVar4.put("c", bqVar.m293a());
                                 r10 = btVar4;
                                 bsVar = new bs();
                             } catch (Exception e10) {
@@ -204,9 +204,9 @@ public class bu implements Runnable {
                     }
                     bqVar = bqVar4;
                     if (r13.length() > 0) {
-                        bqVar.m295a();
+                        bqVar.m294a();
                         bqVar.c(r12.a());
-                        a(contextM752a, r12, bqVar);
+                        a(contextM751a, r12, bqVar);
                     }
                 }
                 e = null;
@@ -218,55 +218,55 @@ public class bu implements Runnable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public SharedPreferences f31090a;
+        public SharedPreferences f30307a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private final String f140a = "dc_job_result_time_26";
 
         public a(Context context) {
             SharedPreferences sharedPreferences = context.getSharedPreferences("mipush_extra", 0);
-            this.f31090a = sharedPreferences;
+            this.f30307a = sharedPreferences;
             long j = sharedPreferences.getLong("dc_job_result_time_26", 0L);
             if (j <= 0 || j - System.currentTimeMillis() > 259200000) {
-                this.f31090a.edit().putLong("dc_job_result_time_26", a()).apply();
+                this.f30307a.edit().putLong("dc_job_result_time_26", a()).apply();
             }
         }
 
         private long a() {
             long jCurrentTimeMillis = System.currentTimeMillis();
             Random random = new Random(jCurrentTimeMillis);
-            return (((jCurrentTimeMillis / com.heytap.mcssdk.constant.a.f25240f) + 1) * com.heytap.mcssdk.constant.a.f25240f) + ((long) (random.nextInt(3) * 86400000)) + ((long) random.nextInt(46800000));
+            return (((jCurrentTimeMillis / com.heytap.mcssdk.constant.a.f24473f) + 1) * com.heytap.mcssdk.constant.a.f24473f) + ((long) (random.nextInt(3) * 86400000)) + ((long) random.nextInt(46800000));
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m297a() {
-            return System.currentTimeMillis() - this.f31090a.getLong("dc_job_result_time_26", 0L) > 0;
+        public boolean m296a() {
+            return System.currentTimeMillis() - this.f30307a.getLong("dc_job_result_time_26", 0L) > 0;
         }
 
         private a() {
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public void m296a() {
-            long j = this.f31090a.getLong("dc_job_result_time_26", 0L);
+        public void m295a() {
+            long j = this.f30307a.getLong("dc_job_result_time_26", 0L);
             long jCurrentTimeMillis = System.currentTimeMillis() - j;
             if (jCurrentTimeMillis >= 0) {
-                this.f31090a.edit().putLong("dc_job_result_time_26", (((jCurrentTimeMillis / 259200000) + 1) * 259200000) + j).apply();
+                this.f30307a.edit().putLong("dc_job_result_time_26", (((jCurrentTimeMillis / 259200000) + 1) * 259200000) + j).apply();
             }
         }
     }
 
     private void a(bq bqVar, bp bpVar, Exception exc) {
         HashMap map = new HashMap();
-        String strM872a = com.xiaomi.push.service.w.m872a(C1620r.m752a());
-        if (!TextUtils.isEmpty(strM872a)) {
-            map.put("uuid", strM872a);
+        String strM871a = com.xiaomi.push.service.w.m871a(C1412r.m751a());
+        if (!TextUtils.isEmpty(strM871a)) {
+            map.put("uuid", strM871a);
         }
-        map.put("appCount", Long.valueOf(bqVar.m294a()));
+        map.put("appCount", Long.valueOf(bqVar.m293a()));
         map.put("channels", Long.valueOf(bqVar.b()));
         map.put("packCount", Long.valueOf(bqVar.c()));
         map.put("totalSize", Long.valueOf(bqVar.d()));

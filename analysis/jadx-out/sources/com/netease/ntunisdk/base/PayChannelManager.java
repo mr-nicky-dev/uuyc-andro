@@ -1,33 +1,33 @@
 package com.netease.ntunisdk.base;
 
 import android.text.TextUtils;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.ntunisdk.base.utils.CachedThreadPoolUtil;
 import com.netease.ntunisdk.base.utils.Crypto;
 import com.netease.ntunisdk.base.utils.HTTPCallback;
 import com.netease.ntunisdk.base.utils.HTTPQueue;
 import java.util.HashMap;
 import org.json.JSONObject;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PayChannelManager {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private SdkBase f27304a;
+    private SdkBase f26533a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private boolean f27305b;
+    private boolean f26534b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private boolean f27306c;
+    private boolean f26535c;
 
     public PayChannelManager(SdkBase sdkBase) {
-        this.f27304a = sdkBase;
+        this.f26533a = sdkBase;
     }
 
     public static /* synthetic */ boolean b(PayChannelManager payChannelManager) {
-        payChannelManager.f27306c = true;
+        payChannelManager.f26535c = true;
         return true;
     }
 
@@ -35,7 +35,7 @@ public class PayChannelManager {
         if (a()) {
             return true;
         }
-        return this.f27305b;
+        return this.f26534b;
     }
 
     public void initAsync() {
@@ -52,15 +52,15 @@ public class PayChannelManager {
         if (a()) {
             return false;
         }
-        return this.f27306c;
+        return this.f26535c;
     }
 
     private boolean a() {
-        return "allysdk".equals(this.f27304a.getPropStr("FF_CHANNEL_BY_GAME"));
+        return "allysdk".equals(this.f26533a.getPropStr("FF_CHANNEL_BY_GAME"));
     }
 
     public static /* synthetic */ void a(PayChannelManager payChannelManager) throws Throwable {
-        String propStr = payChannelManager.f27304a.getPropStr(ConstProp.UNISDK_JF_GAS3_URL);
+        String propStr = payChannelManager.f26533a.getPropStr(ConstProp.UNISDK_JF_GAS3_URL);
         if (TextUtils.isEmpty(propStr)) {
             UniSdkUtils.d("UniSDK PCM", "UNISDK_JF_GAS3_URL empty");
             return;
@@ -71,7 +71,7 @@ public class PayChannelManager {
         } else {
             sb2.append("/get_ff_channel?login_channel=%s&support_ff_channels=%s,allysdk");
         }
-        final String channel = payChannelManager.f27304a.getChannel();
+        final String channel = payChannelManager.f26533a.getChannel();
         String str = String.format(sb2.toString(), channel, channel);
         UniSdkUtils.d("UniSDK PCM", "getPayChannelFromJF url = ".concat(str));
         HTTPQueue.QueueItem queueItemNewQueueItem = HTTPQueue.NewQueueItem();
@@ -80,15 +80,15 @@ public class PayChannelManager {
         queueItemNewQueueItem.callback = new HTTPCallback() { // from class: com.netease.ntunisdk.base.PayChannelManager.2
             @Override // com.netease.ntunisdk.base.utils.HTTPCallback
             public final boolean processResult(String str2, String str3) {
-                c0.r(str2, "getPayChannelFromJF Result : ", "UniSDK PCM");
+                e.r(str2, "getPayChannelFromJF Result : ", "UniSDK PCM");
                 try {
                     JSONObject jSONObject = new JSONObject(str2);
                     if (jSONObject.optInt("code") == 200) {
                         String strOptString = jSONObject.optString("ff_channel");
                         if ("allysdk".equals(strOptString)) {
-                            PayChannelManager.this.f27305b = true;
+                            PayChannelManager.this.f26534b = true;
                         } else if (channel.equals(strOptString)) {
-                            PayChannelManager.this.f27305b = false;
+                            PayChannelManager.this.f26534b = false;
                         } else {
                             PayChannelManager.b(PayChannelManager.this);
                         }

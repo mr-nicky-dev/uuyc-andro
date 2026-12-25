@@ -1,13 +1,13 @@
 package com.remote.streamer.api.service;
 
-import Ce.d;
+import Ee.e;
 import com.remote.streamer.controlled.StreamerControlledCallback;
 import com.remote.streamer.model.AudioCaptureConfig;
 import com.remote.streamer.model.StreamerRoomConfig;
 import com.remote.streamer.model.VideoCaptureConfig;
-import p027bc.U3;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface IControlledService {
     void addStreamerCallback(long j, StreamerControlledCallback streamerControlledCallback);
@@ -26,11 +26,11 @@ public interface IControlledService {
 
     void sendTextData(long j, U3 u10);
 
-    Object startAudioCapture(long j, AudioCaptureConfig audioCaptureConfig, d dVar);
+    Object startAudioCapture(long j, AudioCaptureConfig audioCaptureConfig, e eVar);
 
-    Object startVideoCapture(long j, VideoCaptureConfig videoCaptureConfig, d dVar);
+    Object startVideoCapture(long j, VideoCaptureConfig videoCaptureConfig, e eVar);
 
-    int stopAudioCapture(long j, int i10);
+    int stopAudioCapture(long j, int i7);
 
-    int stopVideoCapture(long j, int i10);
+    int stopVideoCapture(long j, int i7);
 }

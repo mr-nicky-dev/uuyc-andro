@@ -1,18 +1,18 @@
 .class public final Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;
 .super Lcom/remote/provider/BlinkFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final synthetic j:[LVe/e;
+.field public static final synthetic j:[LXe/e;
 
 
 # instance fields
-.field public final g:LI7/g;
+.field public final g:Lio/sentry/internal/debugmeta/c;
 
 .field public final h:Ljava/lang/Object;
 
-.field public final i:Lye/p;
+.field public final i:LAe/q;
 
 
 # direct methods
@@ -20,7 +20,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, LOe/p;
+    new-instance v0, LQe/p;
 
     .line 2
     .line 3
@@ -39,12 +39,12 @@
     const/4 v4, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LOe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2, v3, v4}, LQe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v1, LOe/w;->a:LOe/x;
+    sget-object v1, LQe/w;->a:LQe/x;
 
     .line 14
     .line 15
@@ -56,7 +56,7 @@
     const/4 v1, 0x1
 
     .line 19
-    new-array v1, v1, [LVe/e;
+    new-array v1, v1, [LXe/e;
 
     .line 20
     .line 21
@@ -64,7 +64,7 @@
 
     .line 22
     .line 23
-    sput-object v1, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->j:[LVe/e;
+    sput-object v1, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->j:[LXe/e;
 
     .line 24
     .line 25
@@ -80,11 +80,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lsd/o0;->i:Lsd/o0;
+    sget-object v0, Lud/l0;->i:Lud/l0;
 
     .line 5
     .line 6
-    invoke-static {p0, v0}, Lp4/g;->i(Landroidx/fragment/app/Fragment;LNe/d;)LI7/g;
+    invoke-static {p0, v0}, LE/e;->m(Landroidx/fragment/app/Fragment;LPe/d;)Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
@@ -92,40 +92,40 @@
     move-result-object v0
 
     .line 10
-    iput-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->g:LI7/g;
+    iput-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->g:Lio/sentry/internal/debugmeta/c;
 
     .line 11
     .line 12
-    new-instance v0, Lsd/n0;
+    new-instance v0, Lud/k0;
 
     .line 13
     .line 14
     const/4 v1, 0x0
 
     .line 15
-    invoke-direct {v0, p0, v1}, Lsd/n0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;I)V
+    invoke-direct {v0, p0, v1}, Lud/k0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;I)V
 
     .line 16
     .line 17
     .line 18
-    sget-object v1, Lye/i;->c:Lye/i;
+    sget-object v1, LAe/j;->c:LAe/j;
 
     .line 19
     .line 20
-    new-instance v2, Lsd/k;
+    new-instance v2, Lud/k;
 
     .line 21
     .line 22
-    const/16 v3, 0xb
+    const/16 v3, 0xc
 
     .line 23
     .line 24
-    invoke-direct {v2, p0, v0, v3}, Lsd/k;-><init>(Landroidx/fragment/app/Fragment;LNe/a;I)V
+    invoke-direct {v2, p0, v0, v3}, Lud/k;-><init>(Landroidx/fragment/app/Fragment;LPe/a;I)V
 
     .line 25
     .line 26
     .line 27
-    invoke-static {v1, v2}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v1, v2}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 28
     .line 29
@@ -137,19 +137,19 @@
 
     .line 32
     .line 33
-    new-instance v0, Lsd/n0;
+    new-instance v0, Lud/k0;
 
     .line 34
     .line 35
     const/4 v1, 0x1
 
     .line 36
-    invoke-direct {v0, p0, v1}, Lsd/n0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;I)V
+    invoke-direct {v0, p0, v1}, Lud/k0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;I)V
 
     .line 37
     .line 38
     .line 39
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 40
     .line 41
@@ -157,7 +157,7 @@
     move-result-object v0
 
     .line 43
-    iput-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->i:Lye/p;
+    iput-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->i:LAe/q;
 
     .line 44
     .line 45
@@ -166,16 +166,16 @@
 
 
 # virtual methods
-.method public final l()V
+.method public final k()V
     .locals 9
 
     .line 1
-    invoke-super {p0}, Lcom/remote/provider/BlinkFragment;->l()V
+    invoke-super {p0}, Lcom/remote/provider/BlinkFragment;->k()V
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->m()Lld/k;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->l()Lnd/k;
 
     .line 5
     .line 6
@@ -183,7 +183,7 @@
     move-result-object v0
 
     .line 8
-    iget-object v0, v0, Lld/k;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
+    iget-object v0, v0, Lnd/k;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
 
     .line 9
     .line 10
@@ -191,16 +191,16 @@
 
     .line 11
     .line 12
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 13
     .line 14
     .line 15
-    sget-object v1, Lha/s;->a:Lye/p;
+    sget-object v1, Lja/q;->a:LAe/q;
 
     .line 16
     .line 17
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->m()Lld/k;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->l()Lnd/k;
 
     .line 18
     .line 19
@@ -208,7 +208,7 @@
     move-result-object v1
 
     .line 21
-    iget-object v1, v1, Lld/k;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
+    iget-object v1, v1, Lnd/k;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
 
     .line 22
     .line 23
@@ -224,12 +224,12 @@
 
     .line 28
     .line 29
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 30
     .line 31
     .line 32
-    invoke-static {v1}, Lha/s;->b(Landroid/content/Context;)Z
+    invoke-static {v1}, Lja/q;->b(Landroid/content/Context;)Z
 
     .line 33
     .line 34
@@ -267,7 +267,7 @@
 
     .line 49
     .line 50
-    invoke-static {v2}, Lm5/e;->E(I)I
+    invoke-static {v2}, LD5/a;->D(I)I
 
     .line 51
     .line 52
@@ -286,7 +286,7 @@
 
     .line 57
     :goto_0
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->m()Lld/k;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->l()Lnd/k;
 
     .line 58
     .line 59
@@ -294,7 +294,7 @@
     move-result-object v2
 
     .line 61
-    iget-object v2, v2, Lld/k;->e:Landroidx/appcompat/widget/LinearLayoutCompat;
+    iget-object v2, v2, Lnd/k;->e:Landroidx/appcompat/widget/LinearLayoutCompat;
 
     .line 62
     .line 63
@@ -328,7 +328,7 @@
     .line 77
     .line 78
     .line 79
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->m()Lld/k;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->l()Lnd/k;
 
     .line 80
     .line 81
@@ -336,7 +336,7 @@
     move-result-object v2
 
     .line 83
-    iget-object v2, v2, Lld/k;->b:Landroidx/appcompat/widget/AppCompatTextView;
+    iget-object v2, v2, Lnd/k;->b:Landroidx/appcompat/widget/AppCompatTextView;
 
     .line 84
     .line 85
@@ -366,7 +366,7 @@
     .line 97
     .line 98
     .line 99
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->m()Lld/k;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->l()Lnd/k;
 
     .line 100
     .line 101
@@ -374,7 +374,7 @@
     move-result-object v2
 
     .line 103
-    iget-object v3, v2, Lld/k;->f:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v3, v2, Lnd/k;->f:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 104
     .line 105
@@ -404,12 +404,12 @@
     const/4 v5, 0x0
 
     .line 117
-    invoke-static/range {v3 .. v8}, Lba/n;->G(Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;I)V
+    invoke-static/range {v3 .. v8}, Lda/o;->G(Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;I)V
 
     .line 118
     .line 119
     .line 120
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->m()Lld/k;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->l()Lnd/k;
 
     .line 121
     .line 122
@@ -417,7 +417,7 @@
     move-result-object v0
 
     .line 124
-    iget-object v0, v0, Lld/k;->f:Landroidx/recyclerview/widget/RecyclerView;
+    iget-object v0, v0, Lnd/k;->f:Landroidx/recyclerview/widget/RecyclerView;
 
     .line 125
     .line 126
@@ -503,11 +503,11 @@
     throw v0
 .end method
 
-.method public final m()Lld/k;
+.method public final l()Lnd/k;
     .locals 2
 
     .line 1
-    sget-object v0, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->j:[LVe/e;
+    sget-object v0, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->j:[LXe/e;
 
     .line 2
     .line 3
@@ -518,11 +518,11 @@
 
     .line 5
     .line 6
-    iget-object v1, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->g:LI7/g;
+    iget-object v1, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->g:Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v1, p0, v0}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
+    invoke-virtual {v1, p0, v0}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
 
     .line 9
     .line 10
@@ -530,10 +530,33 @@
     move-result-object v0
 
     .line 12
-    check-cast v0, Lld/k;
+    check-cast v0, Lnd/k;
 
     .line 13
     .line 14
+    return-object v0
+.end method
+
+.method public final n()Lzd/e;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->h:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, Lzd/e;
+
+    .line 8
+    .line 9
     return-object v0
 .end method
 
@@ -545,12 +568,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->m()Lld/k;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->l()Lnd/k;
 
     .line 7
     .line 8
@@ -558,7 +581,7 @@
     move-result-object p1
 
     .line 10
-    iget-object p1, p1, Lld/k;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
+    iget-object p1, p1, Lnd/k;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
 
     .line 11
     .line 12
@@ -566,7 +589,7 @@
 
     .line 13
     .line 14
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -582,7 +605,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -616,24 +639,24 @@
     move-result-object p2
 
     .line 21
-    new-instance v0, Lsd/m0;
+    new-instance v0, Lud/j0;
 
     .line 22
     .line 23
     const/4 v1, 0x0
 
     .line 24
-    invoke-direct {v0, p0, v1}, Lsd/m0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;I)V
+    invoke-direct {v0, p0, v1}, Lud/j0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;I)V
 
     .line 25
     .line 26
     .line 27
-    invoke-static {p1, p2, v0}, LO4/c;->R(Lc/y;Landroidx/lifecycle/v;LNe/d;)V
+    invoke-static {p1, p2, v0}, Lw7/c;->f(Lc/y;Landroidx/lifecycle/v;LPe/d;)V
 
     .line 28
     .line 29
     .line 30
-    new-instance p1, Lha/n;
+    new-instance p1, Lja/n;
 
     .line 31
     .line 32
@@ -649,7 +672,7 @@
 
     .line 37
     .line 38
-    invoke-static {p2, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 39
     .line 40
@@ -673,24 +696,24 @@
     const/4 v1, 0x1
 
     .line 50
-    invoke-direct {p1, p2, v0, v1}, Lha/n;-><init>(Landroid/view/View;Landroidx/lifecycle/p;Z)V
+    invoke-direct {p1, p2, v0, v1}, Lja/n;-><init>(Landroid/view/View;Landroidx/lifecycle/p;Z)V
 
     .line 51
     .line 52
     .line 53
-    new-instance p2, Lsd/m0;
+    new-instance p2, Lud/j0;
 
     .line 54
     .line 55
     const/4 v0, 0x1
 
     .line 56
-    invoke-direct {p2, p0, v0}, Lsd/m0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;I)V
+    invoke-direct {p2, p0, v0}, Lud/j0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;I)V
 
     .line 57
     .line 58
     .line 59
-    iput-object p2, p1, Lha/n;->e:LNe/d;
+    iput-object p2, p1, Lja/n;->e:LPe/d;
 
     .line 60
     .line 61
@@ -706,7 +729,7 @@
 
     .line 66
     .line 67
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 68
     .line 69
@@ -719,239 +742,215 @@
     move-result-object p1
 
     .line 74
-    new-instance p2, Lma/p;
+    new-instance p2, Lta/b;
 
     .line 75
     .line 76
     const/4 v0, 0x0
 
     .line 77
-    const/16 v1, 0xe
+    const/4 v1, 0x5
 
     .line 78
-    .line 79
-    invoke-direct {p2, p0, v0, v1}, Lma/p;-><init>(Ljava/lang/Object;LCe/d;I)V
+    invoke-direct {p2, p0, v0, v1}, Lta/b;-><init>(Ljava/lang/Object;LEe/e;I)V
 
+    .line 79
     .line 80
     .line 81
-    .line 82
-    invoke-static {p1, p2}, Lhe/c;->I(Lef/B;LNe/f;)Lef/z0;
+    invoke-static {p1, p2}, Lm5/d;->X(Lgf/B;LPe/f;)Lgf/z0;
 
+    .line 82
     .line 83
     .line 84
-    .line 85
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->m()Lld/k;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->l()Lnd/k;
 
+    .line 85
     .line 86
     .line 87
-    .line 88
     move-result-object p1
 
+    .line 88
+    iget-object p2, p1, Lnd/k;->d:Landroidx/appcompat/widget/AppCompatEditText;
+
     .line 89
-    iget-object p2, p1, Lld/k;->d:Landroidx/appcompat/widget/AppCompatEditText;
-
     .line 90
-    .line 91
-    new-instance v0, Lsd/Q;
+    new-instance v0, Lud/P;
 
+    .line 91
     .line 92
-    .line 93
     const/4 v1, 0x2
+
+    .line 93
+    invoke-direct {v0, p2, v1}, Lud/P;-><init>(Landroidx/appcompat/widget/AppCompatEditText;I)V
 
     .line 94
-    invoke-direct {v0, p2, v1}, Lsd/Q;-><init>(Landroidx/appcompat/widget/AppCompatEditText;I)V
-
     .line 95
     .line 96
-    .line 97
     const-wide/16 v1, 0x258
 
+    .line 97
     .line 98
-    .line 99
     invoke-virtual {p2, v0, v1, v2}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
+    .line 99
     .line 100
     .line 101
-    .line 102
     const v0, 0x7f080191
 
+    .line 102
     .line 103
     .line 104
-    .line 105
-    invoke-static {p2, v0}, Lba/n;->z(Landroid/widget/EditText;I)V
+    invoke-static {p2, v0}, Lda/o;->z(Landroid/widget/EditText;I)V
 
+    .line 105
     .line 106
     .line 107
+    iget-object p2, p1, Lnd/k;->b:Landroidx/appcompat/widget/AppCompatTextView;
+
     .line 108
-    iget-object p2, p1, Lld/k;->b:Landroidx/appcompat/widget/AppCompatTextView;
-
     .line 109
+    new-instance v0, Lud/n;
+
     .line 110
-    new-instance v0, Lsd/D;
-
     .line 111
-    .line 112
-    const/4 v1, 0x2
-
-    .line 113
-    invoke-direct {v0, v1, p1, p0}, Lsd/D;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
-    .line 114
-    .line 115
-    .line 116
-    invoke-static {p2, v0}, Lba/n;->r(Landroid/view/View;LNe/d;)V
-
-    .line 117
-    .line 118
-    .line 119
-    new-instance p1, Lde/k;
-
-    .line 120
-    .line 121
-    const/16 p2, 0x14
-
-    .line 122
-    .line 123
-    invoke-static {p2}, Lm5/e;->E(I)I
-
-    .line 124
-    .line 125
-    .line 126
-    move-result v0
-
-    .line 127
-    invoke-static {p2}, Lm5/e;->E(I)I
-
-    .line 128
-    .line 129
-    .line 130
-    move-result p2
-
-    .line 131
-    const/4 v1, 0x0
-
-    .line 132
-    invoke-direct {p1, v0, p2, v1, v1}, Lde/k;-><init>(IIII)V
-
-    .line 133
-    .line 134
-    .line 135
-    new-instance p2, Lsd/m0;
-
-    .line 136
-    .line 137
-    const/4 v0, 0x2
-
-    .line 138
-    invoke-direct {p2, p0, v0}, Lsd/m0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;I)V
-
-    .line 139
-    .line 140
-    .line 141
-    new-instance v0, Lsd/m0;
-
-    .line 142
-    .line 143
     const/4 v1, 0x3
 
-    .line 144
-    invoke-direct {v0, p0, v1}, Lsd/m0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;I)V
+    .line 112
+    invoke-direct {v0, v1, p1, p0}, Lud/n;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
+    .line 113
+    .line 114
+    .line 115
+    invoke-static {p2, v0}, Lda/o;->r(Landroid/view/View;LPe/d;)V
+
+    .line 116
+    .line 117
+    .line 118
+    new-instance p1, Lfe/k;
+
+    .line 119
+    .line 120
+    const/16 p2, 0x14
+
+    .line 121
+    .line 122
+    invoke-static {p2}, LD5/a;->D(I)I
+
+    .line 123
+    .line 124
+    .line 125
+    move-result v0
+
+    .line 126
+    invoke-static {p2}, LD5/a;->D(I)I
+
+    .line 127
+    .line 128
+    .line 129
+    move-result p2
+
+    .line 130
+    const/4 v1, 0x0
+
+    .line 131
+    invoke-direct {p1, v0, p2, v1, v1}, Lfe/k;-><init>(IIII)V
+
+    .line 132
+    .line 133
+    .line 134
+    new-instance p2, Lud/j0;
+
+    .line 135
+    .line 136
+    const/4 v0, 0x2
+
+    .line 137
+    invoke-direct {p2, p0, v0}, Lud/j0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;I)V
+
+    .line 138
+    .line 139
+    .line 140
+    new-instance v0, Lud/j0;
+
+    .line 141
+    .line 142
+    const/4 v1, 0x3
+
+    .line 143
+    invoke-direct {v0, p0, v1}, Lud/j0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;I)V
+
+    .line 144
     .line 145
     .line 146
-    .line 147
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->m()Lld/k;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->l()Lnd/k;
 
+    .line 147
     .line 148
     .line 149
-    .line 150
     move-result-object v1
 
-    .line 151
-    iget-object v1, v1, Lld/k;->f:Landroidx/recyclerview/widget/RecyclerView;
+    .line 150
+    iget-object v1, v1, Lnd/k;->f:Landroidx/recyclerview/widget/RecyclerView;
 
+    .line 151
     .line 152
-    .line 153
     new-instance v2, Landroidx/recyclerview/widget/GridLayoutManager;
 
+    .line 153
     .line 154
-    .line 155
     invoke-virtual {v1}, Landroid/view/View;->getContext()Landroid/content/Context;
 
+    .line 155
     .line 156
     .line 157
-    .line 158
     invoke-direct {v2}, Landroidx/recyclerview/widget/GridLayoutManager;-><init>()V
 
+    .line 158
     .line 159
     .line 160
-    .line 161
     invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Lf3/L;)V
 
+    .line 161
     .line 162
     .line 163
+    new-instance v2, Lsd/a;
+
     .line 164
-    new-instance v2, Lqd/a;
-
     .line 165
-    .line 166
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->q()Lxd/d;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->n()Lzd/e;
 
+    .line 166
     .line 167
     .line 168
-    .line 169
     move-result-object v3
 
+    .line 169
+    iget-object v3, v3, Lzd/e;->b:Lkc/f;
+
     .line 170
-    iget-object v3, v3, Lxd/d;->b:Lic/f;
-
     .line 171
-    .line 172
-    invoke-virtual {v3}, Lic/f;->b()Z
+    invoke-virtual {v3}, Lkc/f;->b()Z
 
+    .line 172
     .line 173
     .line 174
-    .line 175
     move-result v3
 
-    .line 176
-    invoke-direct {v2, p2, v0, v3}, Lqd/a;-><init>(LNe/d;LNe/d;Z)V
+    .line 175
+    invoke-direct {v2, p2, v0, v3}, Lsd/a;-><init>(LPe/d;LPe/d;Z)V
 
+    .line 176
     .line 177
     .line 178
-    .line 179
     invoke-virtual {v1, v2}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Lf3/D;)V
 
+    .line 179
     .line 180
     .line 181
-    .line 182
     invoke-virtual {v1, p1}, Landroidx/recyclerview/widget/RecyclerView;->i(Lf3/J;)V
 
+    .line 182
     .line 183
     .line 184
-    .line 185
     return-void
-.end method
-
-.method public final q()Lxd/d;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPlanSearchFragment;->h:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, Lxd/d;
-
-    .line 8
-    .line 9
-    return-object v0
 .end method

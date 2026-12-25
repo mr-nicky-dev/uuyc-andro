@@ -7,41 +7,41 @@ import android.util.Log;
 import java.util.ArrayList;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final Object f16006e = new Object();
+    public static final Object f16001e = new Object();
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static a f16007f;
+    public static a f16002f;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Context f16008a;
+    public final Context f16003a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final HashMap f16009b = new HashMap();
+    public final HashMap f16004b = new HashMap();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final HashMap f16010c = new HashMap();
+    public final HashMap f16005c = new HashMap();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final ArrayList f16011d = new ArrayList();
+    public final ArrayList f16006d = new ArrayList();
 
     public a(Context context) {
-        this.f16008a = context;
+        this.f16003a = context;
         new b(this, context.getMainLooper(), 5);
     }
 
     public static a a(Context context) {
         a aVar;
-        synchronized (f16006e) {
+        synchronized (f16001e) {
             try {
-                if (f16007f == null) {
-                    f16007f = new a(context.getApplicationContext());
+                if (f16002f == null) {
+                    f16002f = new a(context.getApplicationContext());
                 }
-                aVar = f16007f;
+                aVar = f16002f;
             } catch (Throwable th) {
                 throw th;
             }
@@ -50,10 +50,10 @@ public final class a {
     }
 
     public final void b(Intent intent) {
-        synchronized (this.f16009b) {
+        synchronized (this.f16004b) {
             try {
                 intent.getAction();
-                String strResolveTypeIfNeeded = intent.resolveTypeIfNeeded(this.f16008a.getContentResolver());
+                String strResolveTypeIfNeeded = intent.resolveTypeIfNeeded(this.f16003a.getContentResolver());
                 intent.getData();
                 String scheme = intent.getScheme();
                 intent.getCategories();
@@ -61,7 +61,7 @@ public final class a {
                 if (z) {
                     Log.v("LocalBroadcastManager", "Resolving type " + strResolveTypeIfNeeded + " scheme " + scheme + " of intent " + intent);
                 }
-                ArrayList arrayList = (ArrayList) this.f16010c.get(intent.getAction());
+                ArrayList arrayList = (ArrayList) this.f16005c.get(intent.getAction());
                 if (arrayList != null) {
                     if (z) {
                         Log.v("LocalBroadcastManager", "Action list: " + arrayList);

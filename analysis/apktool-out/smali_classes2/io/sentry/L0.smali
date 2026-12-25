@@ -1,6 +1,6 @@
 .class public final Lio/sentry/L0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/S;
@@ -33,28 +33,28 @@
 
 
 # virtual methods
-.method public final varargs f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+.method public final varargs d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
     .locals 0
 
     .line 1
     return-void
 .end method
 
-.method public final h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+.method public final f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
     .locals 0
 
     .line 1
     return-void
 .end method
 
-.method public final varargs l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+.method public final varargs k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
     .locals 0
 
     .line 1
     return-void
 .end method
 
-.method public final m(Lio/sentry/U1;)Z
+.method public final n(Lio/sentry/U1;)Z
     .locals 0
 
     .line 1

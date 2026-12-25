@@ -13,7 +13,7 @@ import java.util.concurrent.SynchronousQueue;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 import javax.annotation.Nullable;
-import p109h8.e;
+import p112h8.e;
 
 /* JADX INFO: loaded from: classes.dex */
 public final class Dispatcher {
@@ -34,7 +34,7 @@ public final class Dispatcher {
     }
 
     private boolean promoteAndExecute() {
-        int i10;
+        int i7;
         boolean z;
         ArrayList arrayList = new ArrayList();
         synchronized (this) {
@@ -57,20 +57,20 @@ public final class Dispatcher {
             }
         }
         int size = arrayList.size();
-        for (i10 = 0; i10 < size; i10++) {
-            ((RealCall.AsyncCall) arrayList.get(i10)).executeOn(executorService());
+        for (i7 = 0; i7 < size; i7++) {
+            ((RealCall.AsyncCall) arrayList.get(i7)).executeOn(executorService());
         }
         return z;
     }
 
     private int runningCallsForHost(RealCall.AsyncCall asyncCall) {
-        int i10 = 0;
+        int i7 = 0;
         for (RealCall.AsyncCall asyncCall2 : this.runningAsyncCalls) {
             if (!asyncCall2.get().forWebSocket && asyncCall2.host().equals(asyncCall.host())) {
-                i10++;
+                i7++;
             }
         }
-        return i10;
+        return i7;
     }
 
     public synchronized void cancelAll() {
@@ -167,22 +167,22 @@ public final class Dispatcher {
         this.idleCallback = runnable;
     }
 
-    public void setMaxRequests(int i10) {
-        if (i10 < 1) {
-            throw new IllegalArgumentException(e.i(i10, "max < 1: "));
+    public void setMaxRequests(int i7) {
+        if (i7 < 1) {
+            throw new IllegalArgumentException(e.i(i7, "max < 1: "));
         }
         synchronized (this) {
-            this.maxRequests = i10;
+            this.maxRequests = i7;
         }
         promoteAndExecute();
     }
 
-    public void setMaxRequestsPerHost(int i10) {
-        if (i10 < 1) {
-            throw new IllegalArgumentException(e.i(i10, "max < 1: "));
+    public void setMaxRequestsPerHost(int i7) {
+        if (i7 < 1) {
+            throw new IllegalArgumentException(e.i(i7, "max < 1: "));
         }
         synchronized (this) {
-            this.maxRequestsPerHost = i10;
+            this.maxRequestsPerHost = i7;
         }
         promoteAndExecute();
     }

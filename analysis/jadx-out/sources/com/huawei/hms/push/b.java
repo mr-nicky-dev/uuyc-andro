@@ -10,7 +10,7 @@ import java.util.List;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class b {
     public static List<SubscribedItem> a(String str) {
@@ -23,10 +23,10 @@ public class b {
             Iterator<String> itKeys = jSONObject.keys();
             while (itKeys.hasNext()) {
                 String next = itKeys.next();
-                int i10 = jSONObject.getInt(next);
+                int i7 = jSONObject.getInt(next);
                 SubscribedItem subscribedItem = new SubscribedItem();
                 subscribedItem.setEntityId(next);
-                subscribedItem.setResultCode(i10);
+                subscribedItem.setResultCode(i7);
                 arrayList.add(subscribedItem);
             }
             return arrayList;

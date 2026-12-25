@@ -6,10 +6,10 @@ import com.tencent.mm.opensdk.constants.ConstantsAPI;
 final class k {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static j f26828a;
+    private static j f26057a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static long f26829b;
+    private static long f26058b;
 
     private k() {
     }
@@ -17,13 +17,13 @@ final class k {
     public static j a() {
         synchronized (k.class) {
             try {
-                j jVar = f26828a;
+                j jVar = f26057a;
                 if (jVar == null) {
                     return new j();
                 }
-                f26828a = jVar.f26826f;
-                jVar.f26826f = null;
-                f26829b -= ConstantsAPI.AppSupportContentFlag.MMAPP_SUPPORT_XLSX;
+                f26057a = jVar.f26055f;
+                jVar.f26055f = null;
+                f26058b -= ConstantsAPI.AppSupportContentFlag.MMAPP_SUPPORT_XLSX;
                 return jVar;
             } catch (Throwable th) {
                 throw th;
@@ -32,21 +32,21 @@ final class k {
     }
 
     public static void a(j jVar) {
-        if (jVar.f26826f != null || jVar.f26827g != null) {
+        if (jVar.f26055f != null || jVar.f26056g != null) {
             throw new IllegalArgumentException();
         }
-        if (jVar.f26824d) {
+        if (jVar.f26053d) {
             return;
         }
         synchronized (k.class) {
             try {
-                long j = f26829b;
+                long j = f26058b;
                 if (j + ConstantsAPI.AppSupportContentFlag.MMAPP_SUPPORT_XLSX <= 65536) {
-                    f26829b = j + ConstantsAPI.AppSupportContentFlag.MMAPP_SUPPORT_XLSX;
-                    jVar.f26826f = f26828a;
-                    jVar.f26823c = 0;
-                    jVar.f26822b = 0;
-                    f26828a = jVar;
+                    f26058b = j + ConstantsAPI.AppSupportContentFlag.MMAPP_SUPPORT_XLSX;
+                    jVar.f26055f = f26057a;
+                    jVar.f26052c = 0;
+                    jVar.f26051b = 0;
+                    f26057a = jVar;
                 }
             } catch (Throwable th) {
                 throw th;

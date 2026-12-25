@@ -5,43 +5,43 @@ import android.widget.TextView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import com.remote.app.ui.view.RemoteAuthenticateView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class w implements p320w3.a {
+public final class w implements p319w3.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final ConstraintLayout f10560a;
+    public final ConstraintLayout f10638a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final View f10561b;
+    public final View f10639b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final TextView f10562c;
+    public final TextView f10640c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final Cc.d f10563d;
+    public final Ec.d f10641d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final Cc.e f10564e;
+    public final Ec.e f10642e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final RemoteAuthenticateView f10565f;
+    public final RemoteAuthenticateView f10643f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final ConstraintLayout f10566g;
+    public final ConstraintLayout f10644g;
 
-    public w(ConstraintLayout constraintLayout, View view, TextView textView, Cc.d dVar, Cc.e eVar, RemoteAuthenticateView remoteAuthenticateView, ConstraintLayout constraintLayout2) {
-        this.f10560a = constraintLayout;
-        this.f10561b = view;
-        this.f10562c = textView;
-        this.f10563d = dVar;
-        this.f10564e = eVar;
-        this.f10565f = remoteAuthenticateView;
-        this.f10566g = constraintLayout2;
+    public w(ConstraintLayout constraintLayout, View view, TextView textView, Ec.d dVar, Ec.e eVar, RemoteAuthenticateView remoteAuthenticateView, ConstraintLayout constraintLayout2) {
+        this.f10638a = constraintLayout;
+        this.f10639b = view;
+        this.f10640c = textView;
+        this.f10641d = dVar;
+        this.f10642e = eVar;
+        this.f10643f = remoteAuthenticateView;
+        this.f10644g = constraintLayout2;
     }
 
-    @Override // p320w3.a
+    @Override // p319w3.a
     public final View getRoot() {
-        return this.f10560a;
+        return this.f10638a;
     }
 }

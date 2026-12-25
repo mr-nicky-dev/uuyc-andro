@@ -1,95 +1,95 @@
 package U8;
 
-import Aa.C0078t;
-import E8.C;
-import Oe.k;
-import Ra.i;
-import Ua.AbstractC0814o;
-import Ua.C0800a;
-import Ua.C0801b;
-import Ua.C0815p;
-import Ua.C0823y;
-import Ua.K;
-import Ua.M;
-import Ua.O;
-import Ua.Q;
-import Ua.S;
-import Ua.T;
-import Va.l;
+import Ad.C0066a;
+import J9.C0573m;
+import Qe.k;
+import Ta.i;
+import Wa.AbstractC0847o;
+import Wa.C0833a;
+import Wa.C0834b;
+import Wa.C0848p;
+import Wa.C0856y;
+import Wa.K;
+import Wa.M;
+import Wa.O;
+import Wa.Q;
+import Wa.S;
+import Wa.T;
+import Xa.l;
 import com.remote.app.BlinkApplication;
-import ef.C1853c0;
-import ef.D;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
-import p115hf.X;
+import p104gf.C1936c0;
+import p104gf.D;
+import p158kf.X;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class f implements Va.d {
+public final class f implements Xa.d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final X f13372a;
+    public final X f13861a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final ArrayList f13373b;
+    public final ArrayList f13862b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final a f13374c;
+    public final a f13863c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final LinkedHashSet f13375d;
+    public final LinkedHashSet f13864d;
 
     public f(X x10) {
         k.e(x10, "viewOnly");
-        this.f13372a = x10;
+        this.f13861a = x10;
         ArrayList arrayList = new ArrayList();
-        this.f13373b = arrayList;
-        this.f13374c = new a();
-        this.f13375d = new LinkedHashSet();
-        arrayList.add(new Va.f(this));
-        arrayList.add(new Va.a(this, new C(25)));
-        arrayList.add(new Va.b(this, new C(25), new C(25), E.e.L(K.f13508a)));
+        this.f13862b = arrayList;
+        this.f13863c = new a();
+        this.f13864d = new LinkedHashSet();
+        arrayList.add(new Xa.f(this));
+        arrayList.add(new Xa.a(this, new C0573m(14)));
+        arrayList.add(new Xa.b(this, new C0573m(14), new C0573m(14), p179m5.b.Q(K.f14388a)));
         arrayList.add(new l(this));
-        arrayList.add(new Va.k(this));
+        arrayList.add(new Xa.k(this));
         Iterator it = arrayList.iterator();
         while (it.hasNext()) {
-            ((Va.e) it.next()).f14555b = true;
+            ((Xa.e) it.next()).f15642b = true;
         }
     }
 
-    @Override // Va.d
-    public final void a(AbstractC0814o abstractC0814o) {
-        k.e("gesture detected: " + abstractC0814o, "message");
-        if (this.f13374c.a(abstractC0814o) instanceof h) {
+    @Override // Xa.d
+    public final void c(AbstractC0847o abstractC0847o) {
+        k.e("gesture detected: " + abstractC0847o, "message");
+        if (this.f13863c.a(abstractC0847o) instanceof h) {
             return;
         }
-        if (abstractC0814o instanceof C0823y) {
-            C0823y c0823y = (C0823y) abstractC0814o;
-            p099gc.a.f36689a.d(new C0815p(null, new i(c0823y.f13587f, c0823y.f13588g)));
+        if (abstractC0847o instanceof C0856y) {
+            C0856y c0856y = (C0856y) abstractC0847o;
+            p129ic.a.f37939a.d(new C0848p(null, new i(c0856y.f14467f, c0856y.f14468g)));
             return;
         }
-        boolean z = abstractC0814o instanceof C0800a;
-        C1853c0 c1853c0 = C1853c0.f34858a;
+        boolean z = abstractC0847o instanceof C0833a;
+        C1936c0 c1936c0 = C1936c0.f36839a;
         if (z) {
-            BlinkApplication blinkApplication = p111ha.f.f36994a;
-            D.F(c1853c0, null, null, new C0078t(2, null, 13), 3);
+            BlinkApplication blinkApplication = p140ja.f.f39818a;
+            D.F(c1936c0, null, null, new C0066a(2, null, 17), 3);
             return;
         }
-        if (abstractC0814o instanceof C0801b) {
-            BlinkApplication blinkApplication2 = p111ha.f.f36994a;
-            D.F(c1853c0, null, null, new C0078t(2, null, 14), 3);
+        if (abstractC0847o instanceof C0834b) {
+            BlinkApplication blinkApplication2 = p140ja.f.f39818a;
+            D.F(c1936c0, null, null, new C0066a(2, null, 18), 3);
             return;
         }
-        if (abstractC0814o instanceof S) {
+        if (abstractC0847o instanceof S) {
             return;
         }
-        if (abstractC0814o instanceof M) {
-            p099gc.a.f36689a.d(abstractC0814o);
-        } else if (abstractC0814o instanceof Q) {
-            p099gc.a.f36689a.d(abstractC0814o);
-        } else if (abstractC0814o instanceof T) {
-            p099gc.a.f36689a.d(new O(((T) abstractC0814o).f13524a));
+        if (abstractC0847o instanceof M) {
+            p129ic.a.f37939a.d(abstractC0847o);
+        } else if (abstractC0847o instanceof Q) {
+            p129ic.a.f37939a.d(abstractC0847o);
+        } else if (abstractC0847o instanceof T) {
+            p129ic.a.f37939a.d(new O(((T) abstractC0847o).f14404a));
         }
     }
 }

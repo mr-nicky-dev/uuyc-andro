@@ -1,20 +1,21 @@
 package com.game.platform.code.models;
 
 import A0.AbstractC0055b;
-import Fe.a;
+import Ae.InterfaceC0074c;
+import Be.n;
+import Be.v;
+import Be.z;
+import F.h;
 import H.b;
-import Oe.f;
-import Oe.k;
+import He.a;
+import Qe.f;
+import Qe.k;
 import com.tencent.mm.opensdk.modelmsg.WXMediaMessage;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Set;
-import p357ye.c;
-import p370ze.m;
-import p370ze.u;
-import p370ze.x;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ReaderOptions {
     public static final Companion Companion = new Companion(null);
@@ -37,18 +38,18 @@ public final class ReaderOptions {
     private final boolean validateCode39CheckSum;
     private final boolean validateITFCheckSum;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum Binarizer {
         LOCAL_AVERAGE(0),
         GLOBAL_HISTOGRAM(1),
         FIXED_THRESHOLD(2),
         BOOL_CAST(3);
 
-        private static final /* synthetic */ a $ENTRIES = D5.a.A(values());
+        private static final /* synthetic */ a $ENTRIES = h.t(values());
         private final int cppValue;
 
-        Binarizer(int i10) {
-            this.cppValue = i10;
+        Binarizer(int i7) {
+            this.cppValue = i7;
         }
 
         public static a getEntries() {
@@ -60,7 +61,7 @@ public final class ReaderOptions {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -71,7 +72,7 @@ public final class ReaderOptions {
         }
 
         /* JADX INFO: renamed from: default, reason: not valid java name */
-        public final ReaderOptions m7default() {
+        public final ReaderOptions m6default() {
             return new ReaderOptions(null, false, false, false, false, false, null, 0, 0, 0, 0, false, false, false, false, false, null, null, 262143, null);
         }
 
@@ -81,14 +82,14 @@ public final class ReaderOptions {
 
         public final ReaderOptions forFormats(BarcodeFormat... barcodeFormatArr) {
             k.e(barcodeFormatArr, "formats");
-            return new ReaderOptions(p370ze.k.n0(barcodeFormatArr), false, false, false, false, false, null, 0, 0, 0, 0, false, false, false, false, false, null, null, 262142, null);
+            return new ReaderOptions(Be.k.y0(barcodeFormatArr), false, false, false, false, false, null, 0, 0, 0, 0, false, false, false, false, false, null, null, 262142, null);
         }
 
         private Companion() {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum ContentType {
         TEXT(0),
         BINARY(1),
@@ -99,17 +100,17 @@ public final class ReaderOptions {
 
         private static final Map<Integer, ContentType> valueMap;
         private final int cppValue;
-        private static final /* synthetic */ a $ENTRIES = D5.a.A(values());
+        private static final /* synthetic */ a $ENTRIES = h.t(values());
         public static final Companion Companion = new Companion(null);
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
             }
 
-            public final ContentType fromCppValue(int i10) {
-                ContentType contentType = (ContentType) ContentType.valueMap.get(Integer.valueOf(i10));
+            public final ContentType fromCppValue(int i7) {
+                ContentType contentType = (ContentType) ContentType.valueMap.get(Integer.valueOf(i7));
                 return contentType == null ? ContentType.UNKNOWN_ECI : contentType;
             }
 
@@ -119,16 +120,16 @@ public final class ReaderOptions {
 
         static {
             a entries = getEntries();
-            int iR = x.R(m.Y(entries, 10));
-            LinkedHashMap linkedHashMap = new LinkedHashMap(iR < 16 ? 16 : iR);
+            int iD = z.D(n.h0(entries, 10));
+            LinkedHashMap linkedHashMap = new LinkedHashMap(iD < 16 ? 16 : iD);
             for (Object obj : entries) {
                 linkedHashMap.put(Integer.valueOf(((ContentType) obj).cppValue), obj);
             }
             valueMap = linkedHashMap;
         }
 
-        ContentType(int i10) {
-            this.cppValue = i10;
+        ContentType(int i7) {
+            this.cppValue = i7;
         }
 
         public static a getEntries() {
@@ -140,17 +141,17 @@ public final class ReaderOptions {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum EanAddOnSymbol {
         IGNORE(0),
         READ(1),
         REQUIRE(2);
 
-        private static final /* synthetic */ a $ENTRIES = D5.a.A(values());
+        private static final /* synthetic */ a $ENTRIES = h.t(values());
         private final int cppValue;
 
-        EanAddOnSymbol(int i10) {
-            this.cppValue = i10;
+        EanAddOnSymbol(int i7) {
+            this.cppValue = i7;
         }
 
         public static a getEntries() {
@@ -162,7 +163,7 @@ public final class ReaderOptions {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum TextMode {
         PLAIN(0),
         ECI(1),
@@ -170,11 +171,11 @@ public final class ReaderOptions {
         HEX(3),
         ESCAPED(4);
 
-        private static final /* synthetic */ a $ENTRIES = D5.a.A(values());
+        private static final /* synthetic */ a $ENTRIES = h.t(values());
         private final int cppValue;
 
-        TextMode(int i10) {
-            this.cppValue = i10;
+        TextMode(int i7) {
+            this.cppValue = i7;
         }
 
         public static a getEntries() {
@@ -191,35 +192,35 @@ public final class ReaderOptions {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public static /* synthetic */ ReaderOptions copy$default(ReaderOptions readerOptions, Set set, boolean z, boolean z2, boolean z10, boolean z11, boolean z12, Binarizer binarizer, int i10, int i11, int i12, int i13, boolean z13, boolean z14, boolean z15, boolean z16, boolean z17, EanAddOnSymbol eanAddOnSymbol, TextMode textMode, int i14, Object obj) {
+    public static /* synthetic */ ReaderOptions copy$default(ReaderOptions readerOptions, Set set, boolean z, boolean z2, boolean z10, boolean z11, boolean z12, Binarizer binarizer, int i7, int i10, int i11, int i12, boolean z13, boolean z14, boolean z15, boolean z16, boolean z17, EanAddOnSymbol eanAddOnSymbol, TextMode textMode, int i13, Object obj) {
         TextMode textMode2;
         EanAddOnSymbol eanAddOnSymbol2;
-        Set set2 = (i14 & 1) != 0 ? readerOptions.formats : set;
-        boolean z18 = (i14 & 2) != 0 ? readerOptions.tryHarder : z;
-        boolean z19 = (i14 & 4) != 0 ? readerOptions.tryRotate : z2;
-        boolean z20 = (i14 & 8) != 0 ? readerOptions.tryInvert : z10;
-        boolean z21 = (i14 & 16) != 0 ? readerOptions.tryDownscale : z11;
-        boolean z22 = (i14 & 32) != 0 ? readerOptions.isPure : z12;
-        Binarizer binarizer2 = (i14 & 64) != 0 ? readerOptions.binarizer : binarizer;
-        int i15 = (i14 & 128) != 0 ? readerOptions.downscaleFactor : i10;
-        int i16 = (i14 & 256) != 0 ? readerOptions.downscaleThreshold : i11;
-        int i17 = (i14 & WXMediaMessage.TITLE_LENGTH_LIMIT) != 0 ? readerOptions.minLineCount : i12;
-        int i18 = (i14 & 1024) != 0 ? readerOptions.maxNumberOfSymbols : i13;
-        boolean z23 = (i14 & 2048) != 0 ? readerOptions.tryCode39ExtendedMode : z13;
-        boolean z24 = (i14 & 4096) != 0 ? readerOptions.validateCode39CheckSum : z14;
-        boolean z25 = (i14 & 8192) != 0 ? readerOptions.validateITFCheckSum : z15;
+        Set set2 = (i13 & 1) != 0 ? readerOptions.formats : set;
+        boolean z18 = (i13 & 2) != 0 ? readerOptions.tryHarder : z;
+        boolean z19 = (i13 & 4) != 0 ? readerOptions.tryRotate : z2;
+        boolean z20 = (i13 & 8) != 0 ? readerOptions.tryInvert : z10;
+        boolean z21 = (i13 & 16) != 0 ? readerOptions.tryDownscale : z11;
+        boolean z22 = (i13 & 32) != 0 ? readerOptions.isPure : z12;
+        Binarizer binarizer2 = (i13 & 64) != 0 ? readerOptions.binarizer : binarizer;
+        int i14 = (i13 & 128) != 0 ? readerOptions.downscaleFactor : i7;
+        int i15 = (i13 & 256) != 0 ? readerOptions.downscaleThreshold : i10;
+        int i16 = (i13 & WXMediaMessage.TITLE_LENGTH_LIMIT) != 0 ? readerOptions.minLineCount : i11;
+        int i17 = (i13 & 1024) != 0 ? readerOptions.maxNumberOfSymbols : i12;
+        boolean z23 = (i13 & 2048) != 0 ? readerOptions.tryCode39ExtendedMode : z13;
+        boolean z24 = (i13 & 4096) != 0 ? readerOptions.validateCode39CheckSum : z14;
+        boolean z25 = (i13 & 8192) != 0 ? readerOptions.validateITFCheckSum : z15;
         Set set3 = set2;
-        boolean z26 = (i14 & 16384) != 0 ? readerOptions.returnCodabarStartEnd : z16;
-        boolean z27 = (i14 & 32768) != 0 ? readerOptions.returnErrors : z17;
-        EanAddOnSymbol eanAddOnSymbol3 = (i14 & WXMediaMessage.THUMB_LENGTH_LIMIT) != 0 ? readerOptions.eanAddOnSymbol : eanAddOnSymbol;
-        if ((i14 & WXMediaMessage.MINI_PROGRAM__THUMB_LENGHT) != 0) {
+        boolean z26 = (i13 & 16384) != 0 ? readerOptions.returnCodabarStartEnd : z16;
+        boolean z27 = (i13 & 32768) != 0 ? readerOptions.returnErrors : z17;
+        EanAddOnSymbol eanAddOnSymbol3 = (i13 & WXMediaMessage.THUMB_LENGTH_LIMIT) != 0 ? readerOptions.eanAddOnSymbol : eanAddOnSymbol;
+        if ((i13 & WXMediaMessage.MINI_PROGRAM__THUMB_LENGHT) != 0) {
             eanAddOnSymbol2 = eanAddOnSymbol3;
             textMode2 = readerOptions.textMode;
         } else {
             textMode2 = textMode;
             eanAddOnSymbol2 = eanAddOnSymbol3;
         }
-        return readerOptions.copy(set3, z18, z19, z20, z21, z22, binarizer2, i15, i16, i17, i18, z23, z24, z25, z26, z27, eanAddOnSymbol2, textMode2);
+        return readerOptions.copy(set3, z18, z19, z20, z21, z22, binarizer2, i14, i15, i16, i17, z23, z24, z25, z26, z27, eanAddOnSymbol2, textMode2);
     }
 
     public final Set<BarcodeFormat> component1() {
@@ -294,12 +295,12 @@ public final class ReaderOptions {
         return this.downscaleThreshold;
     }
 
-    public final ReaderOptions copy(Set<? extends BarcodeFormat> set, boolean z, boolean z2, boolean z10, boolean z11, boolean z12, Binarizer binarizer, int i10, int i11, int i12, int i13, boolean z13, boolean z14, boolean z15, boolean z16, boolean z17, EanAddOnSymbol eanAddOnSymbol, TextMode textMode) {
+    public final ReaderOptions copy(Set<? extends BarcodeFormat> set, boolean z, boolean z2, boolean z10, boolean z11, boolean z12, Binarizer binarizer, int i7, int i10, int i11, int i12, boolean z13, boolean z14, boolean z15, boolean z16, boolean z17, EanAddOnSymbol eanAddOnSymbol, TextMode textMode) {
         k.e(set, "formats");
         k.e(binarizer, "binarizer");
         k.e(eanAddOnSymbol, "eanAddOnSymbol");
         k.e(textMode, "textMode");
-        return new ReaderOptions(set, z, z2, z10, z11, z12, binarizer, i10, i11, i12, i13, z13, z14, z15, z16, z17, eanAddOnSymbol, textMode);
+        return new ReaderOptions(set, z, z2, z10, z11, z12, binarizer, i7, i10, i11, i12, z13, z14, z15, z16, z17, eanAddOnSymbol, textMode);
     }
 
     public boolean equals(Object obj) {
@@ -397,10 +398,10 @@ public final class ReaderOptions {
         boolean z11 = this.tryDownscale;
         boolean z12 = this.isPure;
         Binarizer binarizer = this.binarizer;
-        int i10 = this.downscaleFactor;
-        int i11 = this.downscaleThreshold;
-        int i12 = this.minLineCount;
-        int i13 = this.maxNumberOfSymbols;
+        int i7 = this.downscaleFactor;
+        int i10 = this.downscaleThreshold;
+        int i11 = this.minLineCount;
+        int i12 = this.maxNumberOfSymbols;
         boolean z13 = this.tryCode39ExtendedMode;
         boolean z14 = this.validateCode39CheckSum;
         boolean z15 = this.validateITFCheckSum;
@@ -417,10 +418,10 @@ public final class ReaderOptions {
         b.y(sb2, z11, ", isPure=", z12, ", binarizer=");
         sb2.append(binarizer);
         sb2.append(", downscaleFactor=");
-        sb2.append(i10);
+        sb2.append(i7);
         sb2.append(", downscaleThreshold=");
-        b.w(sb2, i11, ", minLineCount=", i12, ", maxNumberOfSymbols=");
-        sb2.append(i13);
+        b.w(sb2, i10, ", minLineCount=", i11, ", maxNumberOfSymbols=");
+        sb2.append(i12);
         sb2.append(", tryCode39ExtendedMode=");
         sb2.append(z13);
         sb2.append(", validateCode39CheckSum=");
@@ -434,7 +435,7 @@ public final class ReaderOptions {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public ReaderOptions(Set<? extends BarcodeFormat> set, boolean z, boolean z2, boolean z10, boolean z11, boolean z12, Binarizer binarizer, int i10, int i11, int i12, int i13, boolean z13, boolean z14, boolean z15, boolean z16, boolean z17, EanAddOnSymbol eanAddOnSymbol, TextMode textMode) {
+    public ReaderOptions(Set<? extends BarcodeFormat> set, boolean z, boolean z2, boolean z10, boolean z11, boolean z12, Binarizer binarizer, int i7, int i10, int i11, int i12, boolean z13, boolean z14, boolean z15, boolean z16, boolean z17, EanAddOnSymbol eanAddOnSymbol, TextMode textMode) {
         k.e(set, "formats");
         k.e(binarizer, "binarizer");
         k.e(eanAddOnSymbol, "eanAddOnSymbol");
@@ -446,10 +447,10 @@ public final class ReaderOptions {
         this.tryDownscale = z11;
         this.isPure = z12;
         this.binarizer = binarizer;
-        this.downscaleFactor = i10;
-        this.downscaleThreshold = i11;
-        this.minLineCount = i12;
-        this.maxNumberOfSymbols = i13;
+        this.downscaleFactor = i7;
+        this.downscaleThreshold = i10;
+        this.minLineCount = i11;
+        this.maxNumberOfSymbols = i12;
         this.tryCode39ExtendedMode = z13;
         this.validateCode39CheckSum = z14;
         this.validateITFCheckSum = z15;
@@ -459,19 +460,19 @@ public final class ReaderOptions {
         this.textMode = textMode;
     }
 
-    public /* synthetic */ ReaderOptions(Set set, boolean z, boolean z2, boolean z10, boolean z11, boolean z12, Binarizer binarizer, int i10, int i11, int i12, int i13, boolean z13, boolean z14, boolean z15, boolean z16, boolean z17, EanAddOnSymbol eanAddOnSymbol, TextMode textMode, int i14, f fVar) {
-        this((i14 & 1) != 0 ? u.f49143a : set, (i14 & 2) != 0 ? false : z, (i14 & 4) != 0 ? false : z2, (i14 & 8) != 0 ? false : z10, (i14 & 16) != 0 ? false : z11, (i14 & 32) != 0 ? false : z12, (i14 & 64) != 0 ? Binarizer.LOCAL_AVERAGE : binarizer, (i14 & 128) != 0 ? 3 : i10, (i14 & 256) != 0 ? 500 : i11, (i14 & WXMediaMessage.TITLE_LENGTH_LIMIT) != 0 ? 2 : i12, (i14 & 1024) != 0 ? 255 : i13, (i14 & 2048) != 0 ? true : z13, (i14 & 4096) != 0 ? false : z14, (i14 & 8192) != 0 ? false : z15, (i14 & 16384) != 0 ? false : z16, (i14 & 32768) != 0 ? false : z17, (i14 & WXMediaMessage.THUMB_LENGTH_LIMIT) != 0 ? EanAddOnSymbol.IGNORE : eanAddOnSymbol, (i14 & WXMediaMessage.MINI_PROGRAM__THUMB_LENGHT) != 0 ? TextMode.HRI : textMode);
+    public /* synthetic */ ReaderOptions(Set set, boolean z, boolean z2, boolean z10, boolean z11, boolean z12, Binarizer binarizer, int i7, int i10, int i11, int i12, boolean z13, boolean z14, boolean z15, boolean z16, boolean z17, EanAddOnSymbol eanAddOnSymbol, TextMode textMode, int i13, f fVar) {
+        this((i13 & 1) != 0 ? v.f2606a : set, (i13 & 2) != 0 ? false : z, (i13 & 4) != 0 ? false : z2, (i13 & 8) != 0 ? false : z10, (i13 & 16) != 0 ? false : z11, (i13 & 32) != 0 ? false : z12, (i13 & 64) != 0 ? Binarizer.LOCAL_AVERAGE : binarizer, (i13 & 128) != 0 ? 3 : i7, (i13 & 256) != 0 ? 500 : i10, (i13 & WXMediaMessage.TITLE_LENGTH_LIMIT) != 0 ? 2 : i11, (i13 & 1024) != 0 ? 255 : i12, (i13 & 2048) != 0 ? true : z13, (i13 & 4096) != 0 ? false : z14, (i13 & 8192) != 0 ? false : z15, (i13 & 16384) != 0 ? false : z16, (i13 & 32768) != 0 ? false : z17, (i13 & WXMediaMessage.THUMB_LENGTH_LIMIT) != 0 ? EanAddOnSymbol.IGNORE : eanAddOnSymbol, (i13 & WXMediaMessage.MINI_PROGRAM__THUMB_LENGHT) != 0 ? TextMode.HRI : textMode);
     }
 
-    @c
+    @InterfaceC0074c
     public static /* synthetic */ void getReturnCodabarStartEnd$annotations() {
     }
 
-    @c
+    @InterfaceC0074c
     public static /* synthetic */ void getValidateCode39CheckSum$annotations() {
     }
 
-    @c
+    @InterfaceC0074c
     public static /* synthetic */ void getValidateITFCheckSum$annotations() {
     }
 }

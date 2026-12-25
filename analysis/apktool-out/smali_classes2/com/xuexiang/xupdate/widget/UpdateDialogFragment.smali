@@ -1,14 +1,14 @@
 .class public Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;
 .super Landroidx/fragment/app/DialogFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
-.implements Lwe/a;
+.implements Lye/a;
 
 
 # static fields
-.field public static D:Lte/a;
+.field public static D:Lud/t0;
 
 
 # instance fields
@@ -60,7 +60,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Landroid/support/v4/media/session/f;->B(Lcom/xuexiang/xupdate/entity/UpdateEntity;)Z
+    invoke-static {v0}, Lio/sentry/config/a;->s(Lcom/xuexiang/xupdate/entity/UpdateEntity;)Z
 
     .line 4
     .line 5
@@ -235,7 +235,7 @@
     return-void
 .end method
 
-.method public final d()V
+.method public final c()V
     .locals 1
 
     .line 1
@@ -272,7 +272,7 @@
 
     .line 17
     :cond_0
-    invoke-virtual {p0}, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->w()V
+    invoke-virtual {p0}, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->v()V
 
     .line 18
     .line 19
@@ -281,7 +281,7 @@
     return-void
 .end method
 
-.method public final o()V
+.method public final m()V
     .locals 2
 
     .line 1
@@ -331,7 +331,7 @@
 
     .line 24
     :cond_0
-    invoke-virtual {p0}, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->w()V
+    invoke-virtual {p0}, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->v()V
 
     .line 25
     .line 26
@@ -386,7 +386,7 @@
 
     .line 21
     .line 22
-    invoke-static {v2}, Landroid/support/v4/media/session/f;->C(Lcom/xuexiang/xupdate/entity/UpdateEntity;)Z
+    invoke-static {v2}, Lio/sentry/config/a;->u(Lcom/xuexiang/xupdate/entity/UpdateEntity;)Z
 
     .line 23
     .line 24
@@ -446,7 +446,7 @@
 
     .line 51
     .line 52
-    sget-object v0, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lte/a;
+    sget-object v0, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lud/t0;
 
     .line 53
     .line 54
@@ -454,11 +454,11 @@
 
     .line 55
     .line 56
-    iget-object v0, v0, Lte/a;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lud/t0;->a:Ljava/lang/Object;
 
     .line 57
     .line 58
-    check-cast v0, Lne/c;
+    check-cast v0, Lpe/c;
 
     .line 59
     .line 60
@@ -470,12 +470,12 @@
 
     .line 63
     .line 64
-    invoke-static {v1}, Lre/b;->d(Ljava/lang/String;)V
+    invoke-static {v1}, Lte/b;->d(Ljava/lang/String;)V
 
     .line 65
     .line 66
     .line 67
-    iget-object v0, v0, Lne/c;->f:LB/d;
+    iget-object v0, v0, Lpe/c;->f:LB/d;
 
     .line 68
     .line 69
@@ -487,7 +487,7 @@
 
     .line 72
     .line 73
-    check-cast v0, Lue/a;
+    check-cast v0, Lwe/a;
 
     .line 74
     .line 75
@@ -495,7 +495,7 @@
 
     .line 76
     .line 77
-    iget-object v0, v0, Lue/a;->c:Lcom/xuexiang/xupdate/service/DownloadService;
+    iget-object v0, v0, Lwe/a;->c:Lcom/xuexiang/xupdate/service/DownloadService;
 
     .line 78
     .line 79
@@ -593,7 +593,7 @@
     .line 127
     .line 128
     :cond_2
-    invoke-virtual {p0}, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->w()V
+    invoke-virtual {p0}, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->v()V
 
     .line 129
     .line 130
@@ -612,7 +612,7 @@
 
     .line 137
     .line 138
-    sget-object v0, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lte/a;
+    sget-object v0, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lud/t0;
 
     .line 139
     .line 140
@@ -620,11 +620,11 @@
 
     .line 141
     .line 142
-    iget-object v1, v0, Lte/a;->a:Ljava/lang/Object;
+    iget-object v1, v0, Lud/t0;->a:Ljava/lang/Object;
 
     .line 143
     .line 144
-    check-cast v1, Lne/c;
+    check-cast v1, Lpe/c;
 
     .line 145
     .line 146
@@ -647,16 +647,16 @@
     .line 152
     .line 153
     :goto_0
-    invoke-static {v1, v2}, Lne/d;->d(Ljava/lang/String;Z)V
+    invoke-static {v1, v2}, Lpe/d;->d(Ljava/lang/String;Z)V
 
     .line 154
     .line 155
     .line 156
-    iget-object v0, v0, Lte/a;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lud/t0;->a:Ljava/lang/Object;
 
     .line 157
     .line 158
-    check-cast v0, Lne/c;
+    check-cast v0, Lpe/c;
 
     .line 159
     .line 160
@@ -668,12 +668,12 @@
 
     .line 163
     .line 164
-    invoke-static {v1}, Lre/b;->a(Ljava/lang/String;)V
+    invoke-static {v1}, Lte/b;->a(Ljava/lang/String;)V
 
     .line 165
     .line 166
     .line 167
-    iget-object v0, v0, Lne/c;->f:LB/d;
+    iget-object v0, v0, Lpe/c;->f:LB/d;
 
     .line 168
     .line 169
@@ -685,7 +685,7 @@
 
     .line 172
     .line 173
-    check-cast v1, Lue/a;
+    check-cast v1, Lwe/a;
 
     .line 174
     .line 175
@@ -693,7 +693,7 @@
 
     .line 176
     .line 177
-    iget-object v4, v1, Lue/a;->a:Lue/c;
+    iget-object v4, v1, Lwe/a;->a:Lwe/c;
 
     .line 178
     .line 179
@@ -701,27 +701,27 @@
 
     .line 180
     .line 181
-    iput-object v3, v4, Lue/c;->b:Lue/d;
+    iput-object v3, v4, Lwe/c;->b:Lwe/d;
 
     .line 182
     .line 183
     const/4 v5, 0x1
 
     .line 184
-    iput-boolean v5, v4, Lue/c;->e:Z
+    iput-boolean v5, v4, Lwe/c;->e:Z
 
     .line 185
     .line 186
-    iput-object v3, v1, Lue/a;->a:Lue/c;
+    iput-object v3, v1, Lwe/a;->a:Lwe/c;
 
     .line 187
     .line 188
     :cond_5
-    iget-object v4, v1, Lue/a;->b:Lcom/xuexiang/xupdate/entity/UpdateEntity;
+    iget-object v4, v1, Lwe/a;->b:Lcom/xuexiang/xupdate/entity/UpdateEntity;
 
     .line 189
     .line 190
-    iget-object v5, v4, Lcom/xuexiang/xupdate/entity/UpdateEntity;->j:Ljd/d;
+    iget-object v5, v4, Lcom/xuexiang/xupdate/entity/UpdateEntity;->j:Lld/d;
 
     .line 191
     .line 192
@@ -741,16 +741,16 @@
 
     .line 199
     .line 200
-    invoke-static {v4, v6}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v6}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 201
     .line 202
     .line 203
-    iget-object v4, v5, Ljd/d;->d:Ljava/lang/Object;
+    iget-object v4, v5, Lld/d;->d:Ljava/lang/Object;
 
     .line 204
     .line 205
-    check-cast v4, Lef/z0;
+    check-cast v4, Lgf/z0;
 
     .line 206
     .line 207
@@ -758,13 +758,13 @@
 
     .line 208
     .line 209
-    invoke-virtual {v4, v3}, Lef/r0;->d(Ljava/util/concurrent/CancellationException;)V
+    invoke-virtual {v4, v3}, Lgf/r0;->d(Ljava/util/concurrent/CancellationException;)V
 
     .line 210
     .line 211
     .line 212
     :cond_6
-    iput-object v3, v5, Ljd/d;->d:Ljava/lang/Object;
+    iput-object v3, v5, Lld/d;->d:Ljava/lang/Object;
 
     .line 213
     .line 214
@@ -776,13 +776,13 @@
 
     .line 216
     .line 217
-    invoke-static {v3}, Lre/b;->b(Ljava/lang/String;)V
+    invoke-static {v3}, Lte/b;->b(Ljava/lang/String;)V
 
     .line 218
     .line 219
     .line 220
     :goto_1
-    iget-object v1, v1, Lue/a;->c:Lcom/xuexiang/xupdate/service/DownloadService;
+    iget-object v1, v1, Lwe/a;->c:Lcom/xuexiang/xupdate/service/DownloadService;
 
     .line 221
     .line 222
@@ -812,7 +812,7 @@
 
     .line 234
     .line 235
-    check-cast v1, Lte/b;
+    check-cast v1, Lve/a;
 
     .line 236
     .line 237
@@ -820,7 +820,7 @@
 
     .line 238
     .line 239
-    invoke-static {}, Lne/c;->b()Landroid/app/Application;
+    invoke-static {}, Lpe/c;->b()Landroid/app/Application;
 
     .line 240
     .line 241
@@ -832,7 +832,7 @@
 
     .line 244
     .line 245
-    check-cast v3, Lte/b;
+    check-cast v3, Lve/a;
 
     .line 246
     .line 247
@@ -846,7 +846,7 @@
     .line 251
     .line 252
     :cond_9
-    invoke-virtual {p0}, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->w()V
+    invoke-virtual {p0}, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->v()V
 
     .line 253
     .line 254
@@ -917,7 +917,7 @@
     .line 286
     .line 287
     .line 288
-    invoke-virtual {p0}, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->w()V
+    invoke-virtual {p0}, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->v()V
 
     .line 289
     .line 290
@@ -1042,7 +1042,7 @@
     .line 2
     .line 3
     .line 4
-    sget-object p1, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lte/a;
+    sget-object p1, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lud/t0;
 
     .line 5
     .line 6
@@ -1054,11 +1054,11 @@
 
     .line 9
     .line 10
-    iget-object p1, p1, Lte/a;->a:Ljava/lang/Object;
+    iget-object p1, p1, Lud/t0;->a:Ljava/lang/Object;
 
     .line 11
     .line 12
-    check-cast p1, Lne/c;
+    check-cast p1, Lpe/c;
 
     .line 13
     .line 14
@@ -1073,7 +1073,7 @@
     const/4 p1, 0x1
 
     .line 18
-    invoke-static {v0, p1}, Lne/d;->d(Ljava/lang/String;Z)V
+    invoke-static {v0, p1}, Lpe/d;->d(Ljava/lang/String;Z)V
 
     .line 19
     .line 20
@@ -1083,7 +1083,7 @@
     .line 22
     .line 23
     .line 24
-    invoke-virtual {p0, p1, v0}, Landroidx/fragment/app/DialogFragment;->t(II)V
+    invoke-virtual {p0, p1, v0}, Landroidx/fragment/app/DialogFragment;->q(II)V
 
     .line 25
     .line 26
@@ -1139,7 +1139,7 @@
     .locals 3
 
     .line 1
-    sget-object v0, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lte/a;
+    sget-object v0, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lud/t0;
 
     .line 2
     .line 3
@@ -1154,11 +1154,11 @@
 
     .line 7
     .line 8
-    iget-object v0, v0, Lte/a;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lud/t0;->a:Ljava/lang/Object;
 
     .line 9
     .line 10
-    check-cast v0, Lne/c;
+    check-cast v0, Lpe/c;
 
     .line 11
     .line 12
@@ -1173,12 +1173,12 @@
     const/4 v0, 0x0
 
     .line 16
-    invoke-static {v2, v0}, Lne/d;->d(Ljava/lang/String;Z)V
+    invoke-static {v2, v0}, Lpe/d;->d(Ljava/lang/String;Z)V
 
     .line 17
     .line 18
     .line 19
-    sget-object v0, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lte/a;
+    sget-object v0, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lud/t0;
 
     .line 20
     .line 21
@@ -1186,11 +1186,11 @@
 
     .line 22
     .line 23
-    iget-object v2, v0, Lte/a;->a:Ljava/lang/Object;
+    iget-object v2, v0, Lud/t0;->a:Ljava/lang/Object;
 
     .line 24
     .line 25
-    check-cast v2, Lne/c;
+    check-cast v2, Lpe/c;
 
     .line 26
     .line 27
@@ -1198,17 +1198,17 @@
 
     .line 28
     .line 29
-    invoke-virtual {v2}, Lne/c;->c()V
+    invoke-virtual {v2}, Lpe/c;->c()V
 
     .line 30
     .line 31
     .line 32
-    iput-object v1, v0, Lte/a;->a:Ljava/lang/Object;
+    iput-object v1, v0, Lud/t0;->a:Ljava/lang/Object;
 
     .line 33
     .line 34
     :cond_1
-    sput-object v1, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lte/a;
+    sput-object v1, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lud/t0;
 
     .line 35
     .line 36
@@ -1269,12 +1269,12 @@
 
     .line 21
     .line 22
-    invoke-static {p1}, Lne/d;->b(I)V
+    invoke-static {p1}, Lpe/d;->b(I)V
 
     .line 23
     .line 24
     .line 25
-    invoke-virtual {p0}, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->w()V
+    invoke-virtual {p0}, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->v()V
 
     .line 26
     .line 27
@@ -1668,7 +1668,7 @@
     return-void
 .end method
 
-.method public final s(F)V
+.method public final r(F)V
     .locals 3
 
     .line 1
@@ -1811,7 +1811,7 @@
     return-void
 .end method
 
-.method public final v(Landroidx/fragment/app/e0;Ljava/lang/String;)V
+.method public final t(Landroidx/fragment/app/e0;Ljava/lang/String;)V
     .locals 1
 
     .line 1
@@ -1840,7 +1840,7 @@
     .line 12
     :cond_0
     :try_start_0
-    invoke-super {p0, p1, p2}, Landroidx/fragment/app/DialogFragment;->v(Landroidx/fragment/app/e0;Ljava/lang/String;)V
+    invoke-super {p0, p1, p2}, Landroidx/fragment/app/DialogFragment;->t(Landroidx/fragment/app/e0;Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1866,7 +1866,7 @@
     move-result-object p1
 
     .line 23
-    invoke-static {p2, p1}, Lne/d;->c(ILjava/lang/String;)V
+    invoke-static {p2, p1}, Lpe/d;->c(ILjava/lang/String;)V
 
     .line 24
     .line 25
@@ -1876,11 +1876,11 @@
     return-void
 .end method
 
-.method public final w()V
+.method public final v()V
     .locals 3
 
     .line 1
-    sget-object v0, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lte/a;
+    sget-object v0, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lud/t0;
 
     .line 2
     .line 3
@@ -1895,11 +1895,11 @@
 
     .line 7
     .line 8
-    iget-object v0, v0, Lte/a;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lud/t0;->a:Ljava/lang/Object;
 
     .line 9
     .line 10
-    check-cast v0, Lne/c;
+    check-cast v0, Lpe/c;
 
     .line 11
     .line 12
@@ -1914,12 +1914,12 @@
     const/4 v0, 0x0
 
     .line 16
-    invoke-static {v2, v0}, Lne/d;->d(Ljava/lang/String;Z)V
+    invoke-static {v2, v0}, Lpe/d;->d(Ljava/lang/String;Z)V
 
     .line 17
     .line 18
     .line 19
-    sget-object v0, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lte/a;
+    sget-object v0, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lud/t0;
 
     .line 20
     .line 21
@@ -1927,11 +1927,11 @@
 
     .line 22
     .line 23
-    iget-object v2, v0, Lte/a;->a:Ljava/lang/Object;
+    iget-object v2, v0, Lud/t0;->a:Ljava/lang/Object;
 
     .line 24
     .line 25
-    check-cast v2, Lne/c;
+    check-cast v2, Lpe/c;
 
     .line 26
     .line 27
@@ -1939,22 +1939,22 @@
 
     .line 28
     .line 29
-    invoke-virtual {v2}, Lne/c;->c()V
+    invoke-virtual {v2}, Lpe/c;->c()V
 
     .line 30
     .line 31
     .line 32
-    iput-object v1, v0, Lte/a;->a:Ljava/lang/Object;
+    iput-object v1, v0, Lud/t0;->a:Ljava/lang/Object;
 
     .line 33
     .line 34
     :cond_1
-    sput-object v1, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lte/a;
+    sput-object v1, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lud/t0;
 
     .line 35
     .line 36
     :cond_2
-    invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->k()V
+    invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->j()V
 
     .line 37
     .line 38
@@ -2088,7 +2088,7 @@
 
     .line 60
     .line 61
-    invoke-static {v2}, LY4/b;->w(I)Z
+    invoke-static {v2}, Landroidx/leanback/widget/f0;->I(I)Z
 
     .line 62
     .line 63
@@ -2121,7 +2121,7 @@
 
     .line 74
     .line 75
-    sget-object v5, Lne/d;->a:Ljava/util/concurrent/ConcurrentHashMap;
+    sget-object v5, Lpe/d;->a:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 76
     .line 77
@@ -2144,7 +2144,7 @@
 
     .line 85
     :cond_6
-    sget-object v5, Lne/d;->b:Landroid/util/LruCache;
+    sget-object v5, Lpe/d;->b:Landroid/util/LruCache;
 
     .line 86
     .line 87
@@ -2200,7 +2200,7 @@
     move-result-object v4
 
     .line 112
-    invoke-static {v4}, Landroid/support/v4/media/session/f;->r(Landroid/content/Context;)I
+    invoke-static {v4}, Lio/sentry/config/a;->h(Landroid/content/Context;)I
 
     .line 113
     .line 114
@@ -2208,7 +2208,7 @@
     move-result v4
 
     .line 116
-    invoke-static {v4, v2}, LZ4/a;->z(II)Landroid/graphics/drawable/StateListDrawable;
+    invoke-static {v4, v2}, Lfb/a;->r(II)Landroid/graphics/drawable/StateListDrawable;
 
     .line 117
     .line 118
@@ -2233,7 +2233,7 @@
     move-result-object v4
 
     .line 129
-    invoke-static {v4}, Landroid/support/v4/media/session/f;->r(Landroid/content/Context;)I
+    invoke-static {v4}, Lio/sentry/config/a;->h(Landroid/content/Context;)I
 
     .line 130
     .line 131
@@ -2241,7 +2241,7 @@
     move-result v4
 
     .line 133
-    invoke-static {v4, v2}, LZ4/a;->z(II)Landroid/graphics/drawable/StateListDrawable;
+    invoke-static {v4, v2}, Lfb/a;->r(II)Landroid/graphics/drawable/StateListDrawable;
 
     .line 134
     .line 135
@@ -2326,7 +2326,7 @@
     move-result-object v2
 
     .line 178
-    invoke-static {v2, v0}, Landroid/support/v4/media/session/f;->y(Landroid/content/Context;Lcom/xuexiang/xupdate/entity/UpdateEntity;)Ljava/lang/String;
+    invoke-static {v2, v0}, Lio/sentry/config/a;->o(Landroid/content/Context;Lcom/xuexiang/xupdate/entity/UpdateEntity;)Ljava/lang/String;
 
     .line 179
     .line 180
@@ -2653,7 +2653,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Landroid/support/v4/media/session/f;->B(Lcom/xuexiang/xupdate/entity/UpdateEntity;)Z
+    invoke-static {v0}, Lio/sentry/config/a;->s(Lcom/xuexiang/xupdate/entity/UpdateEntity;)Z
 
     .line 4
     .line 5
@@ -2677,7 +2677,7 @@
 
     .line 14
     .line 15
-    invoke-static {v1}, Landroid/support/v4/media/session/f;->u(Lcom/xuexiang/xupdate/entity/UpdateEntity;)Ljava/io/File;
+    invoke-static {v1}, Lio/sentry/config/a;->k(Lcom/xuexiang/xupdate/entity/UpdateEntity;)Ljava/io/File;
 
     .line 16
     .line 17
@@ -2693,7 +2693,7 @@
 
     .line 22
     .line 23
-    invoke-static {v0, v1, v2}, Lne/d;->e(Landroid/content/Context;Ljava/io/File;Lcom/xuexiang/xupdate/entity/DownloadEntity;)V
+    invoke-static {v0, v1, v2}, Lpe/d;->e(Landroid/content/Context;Ljava/io/File;Lcom/xuexiang/xupdate/entity/DownloadEntity;)V
 
     .line 24
     .line 25
@@ -2710,7 +2710,7 @@
 
     .line 31
     .line 32
-    invoke-virtual {p0}, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->w()V
+    invoke-virtual {p0}, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->v()V
 
     .line 33
     .line 34
@@ -2728,7 +2728,7 @@
 
     .line 40
     :cond_1
-    sget-object v0, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lte/a;
+    sget-object v0, Lcom/xuexiang/xupdate/widget/UpdateDialogFragment;->D:Lud/t0;
 
     .line 41
     .line 42
@@ -2740,20 +2740,20 @@
 
     .line 45
     .line 46
-    new-instance v2, Ly9/m;
+    new-instance v2, Lw/c;
 
     .line 47
     .line 48
-    invoke-direct {v2, p0}, Ly9/m;-><init>(Lwe/a;)V
+    invoke-direct {v2, p0}, Lw/c;-><init>(Lye/a;)V
 
     .line 49
     .line 50
     .line 51
-    iget-object v0, v0, Lte/a;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lud/t0;->a:Ljava/lang/Object;
 
     .line 52
     .line 53
-    check-cast v0, Lne/c;
+    check-cast v0, Lpe/c;
 
     .line 54
     .line 55
@@ -2761,7 +2761,7 @@
 
     .line 56
     .line 57
-    invoke-virtual {v0, v1, v2}, Lne/c;->d(Lcom/xuexiang/xupdate/entity/UpdateEntity;Lue/d;)V
+    invoke-virtual {v0, v1, v2}, Lpe/c;->d(Lcom/xuexiang/xupdate/entity/UpdateEntity;Lwe/d;)V
 
     .line 58
     .line 59

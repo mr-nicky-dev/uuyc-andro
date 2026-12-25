@@ -1,29 +1,29 @@
 package I1;
 
-import Oe.j;
-import Oe.k;
+import Be.t;
+import Qe.j;
+import Qe.k;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;
 import java.util.function.Predicate;
-import p370ze.s;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class b implements Collection, Pe.a {
+public final class b implements Collection, Re.a {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final b f7406c = new b(s.f49141a);
+    public static final b f7642c = new b(t.f2604a);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final List f7407a;
+    public final List f7643a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f7408b;
+    public final int f7644b;
 
     public b(List list) {
-        this.f7407a = list;
-        this.f7408b = list.size();
+        this.f7643a = list;
+        this.f7644b = list.size();
     }
 
     @Override // java.util.Collection
@@ -46,12 +46,12 @@ public final class b implements Collection, Pe.a {
         if (!(obj instanceof a)) {
             return false;
         }
-        return this.f7407a.contains((a) obj);
+        return this.f7643a.contains((a) obj);
     }
 
     @Override // java.util.Collection
     public final boolean containsAll(Collection collection) {
-        return this.f7407a.containsAll(collection);
+        return this.f7643a.containsAll(collection);
     }
 
     @Override // java.util.Collection
@@ -60,24 +60,24 @@ public final class b implements Collection, Pe.a {
             return true;
         }
         if (obj instanceof b) {
-            return k.a(this.f7407a, ((b) obj).f7407a);
+            return k.a(this.f7643a, ((b) obj).f7643a);
         }
         return false;
     }
 
     @Override // java.util.Collection
     public final int hashCode() {
-        return this.f7407a.hashCode();
+        return this.f7643a.hashCode();
     }
 
     @Override // java.util.Collection
     public final boolean isEmpty() {
-        return this.f7407a.isEmpty();
+        return this.f7643a.isEmpty();
     }
 
     @Override // java.util.Collection, java.lang.Iterable
     public final Iterator iterator() {
-        return this.f7407a.iterator();
+        return this.f7643a.iterator();
     }
 
     @Override // java.util.Collection
@@ -102,7 +102,7 @@ public final class b implements Collection, Pe.a {
 
     @Override // java.util.Collection
     public final int size() {
-        return this.f7408b;
+        return this.f7644b;
     }
 
     @Override // java.util.Collection
@@ -111,7 +111,7 @@ public final class b implements Collection, Pe.a {
     }
 
     public final String toString() {
-        return "LocaleList(localeList=" + this.f7407a + ')';
+        return "LocaleList(localeList=" + this.f7643a + ')';
     }
 
     @Override // java.util.Collection

@@ -1,6 +1,6 @@
 .class public final Landroidx/compose/foundation/layout/VerticalAlignElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -16,7 +16,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Li0/X;
+    new-instance v0, Li0/Y;
 
     .line 2
     .line 3
@@ -29,7 +29,7 @@
     .line 6
     .line 7
     .line 8
-    iput-object v1, v0, Li0/X;->o:LS0/g;
+    iput-object v1, v0, Li0/Y;->o:LS0/g;
 
     .line 9
     .line 10
@@ -119,7 +119,7 @@
     .locals 1
 
     .line 1
-    check-cast p1, Li0/X;
+    check-cast p1, Li0/Y;
 
     .line 2
     .line 3
@@ -127,7 +127,7 @@
 
     .line 4
     .line 5
-    iput-object v0, p1, Li0/X;->o:LS0/g;
+    iput-object v0, p1, Li0/Y;->o:LS0/g;
 
     .line 6
     .line 7

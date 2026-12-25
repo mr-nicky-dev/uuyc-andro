@@ -9,12 +9,12 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ch implements XMPushService.n {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static Context f32200a;
+    private static Context f31420a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static final boolean f985a = Log.isLoggable("UNDatas", 3);
@@ -23,7 +23,7 @@ public class ch implements XMPushService.n {
     private static final Map<Integer, Map<String, List<String>>> f984a = new HashMap();
 
     public ch(Context context) {
-        f32200a = context;
+        f31420a = context;
     }
 
     private static void b() {
@@ -39,11 +39,11 @@ public class ch implements XMPushService.n {
                         sb2.append(Constants.COLON_SEPARATOR);
                         List list = (List) map2.get(str);
                         if (!com.xiaomi.push.s.a(list)) {
-                            for (int i10 = 0; i10 < list.size(); i10++) {
-                                if (i10 != 0) {
+                            for (int i7 = 0; i7 < list.size(); i7++) {
+                                if (i7 != 0) {
                                     sb2.append(",");
                                 }
-                                sb2.append((String) list.get(i10));
+                                sb2.append((String) list.get(i7));
                             }
                         }
                         sb2.append(";");
@@ -52,7 +52,7 @@ public class ch implements XMPushService.n {
                     jaVarA.a("removed_reason", String.valueOf(num));
                     jaVarA.a("all_delete_msgId_appId", sb2.toString());
                     com.xiaomi.channel.commonutils.logger.b.b("UNDatas upload all removed messages reason: " + num + " allIds: " + sb2.toString());
-                    a(f32200a, jaVarA);
+                    a(f31420a, jaVarA);
                 }
                 f984a.remove(num);
             }
@@ -61,7 +61,7 @@ public class ch implements XMPushService.n {
 
     @Override // com.xiaomi.push.service.XMPushService.n
     /* JADX INFO: renamed from: a */
-    public void mo573a() {
+    public void mo572a() {
         Map<Integer, Map<String, List<String>>> map = f984a;
         if (map.size() > 0) {
             synchronized (map) {

@@ -1,28 +1,28 @@
 package androidx.leanback.app;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class q implements androidx.leanback.widget.E {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f19393a;
+    public final /* synthetic */ int f19934a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ GuidedStepSupportFragment f19394b;
+    public final /* synthetic */ GuidedStepSupportFragment f19935b;
 
-    public /* synthetic */ q(GuidedStepSupportFragment guidedStepSupportFragment, int i10) {
-        this.f19393a = i10;
-        this.f19394b = guidedStepSupportFragment;
+    public /* synthetic */ q(GuidedStepSupportFragment guidedStepSupportFragment, int i7) {
+        this.f19934a = i7;
+        this.f19935b = guidedStepSupportFragment;
     }
 
     @Override // androidx.leanback.widget.E
     public void a() {
-        switch (this.f19393a) {
+        switch (this.f19934a) {
             case 1:
-                this.f19394b.f19289d.getClass();
+                this.f19935b.f19830d.getClass();
                 throw null;
             default:
-                this.f19394b.f19289d.getClass();
+                this.f19935b.f19830d.getClass();
                 return;
         }
     }

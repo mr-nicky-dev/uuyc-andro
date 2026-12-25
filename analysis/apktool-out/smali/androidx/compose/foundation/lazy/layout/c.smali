@@ -1,6 +1,6 @@
 .class public final Landroidx/compose/foundation/lazy/layout/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -550,7 +550,7 @@
     return-wide v2
 .end method
 
-.method public final d(IIILjava/util/ArrayList;Landroidx/compose/foundation/lazy/layout/e;LF4/f;ZIZIILef/B;LZ0/v;)V
+.method public final d(IIILjava/util/ArrayList;Landroidx/compose/foundation/lazy/layout/e;LF4/f;ZIZIILgf/B;LZ0/v;)V
     .locals 52
 
     move-object/from16 v0, p0
@@ -654,7 +654,7 @@
     iget v7, v0, Landroidx/compose/foundation/lazy/layout/c;->c:I
 
     .line 12
-    invoke-static {v3}, Lze/l;->q0(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {v3}, LBe/m;->z0(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object v9
 
@@ -958,7 +958,7 @@
     move-object/from16 v32, v9
 
     .line 30
-    invoke-static/range {v31 .. v36}, Lm0/u;->b(Lm0/u;Lm0/D;Lef/B;LZ0/v;II)V
+    invoke-static/range {v31 .. v36}, Lm0/u;->b(Lm0/u;Lm0/D;Lgf/B;LZ0/v;II)V
 
     move/from16 v29, v2
 
@@ -1068,7 +1068,7 @@
     move-object/from16 v32, v9
 
     .line 40
-    invoke-static/range {v31 .. v36}, Lm0/u;->b(Lm0/u;Lm0/D;Lef/B;LZ0/v;II)V
+    invoke-static/range {v31 .. v36}, Lm0/u;->b(Lm0/u;Lm0/D;Lgf/B;LZ0/v;II)V
 
     move-object/from16 v1, v31
 
@@ -1261,7 +1261,7 @@
 
     invoke-direct {v2, v6, v3}, Lm0/v;-><init>(Landroidx/compose/foundation/lazy/layout/e;I)V
 
-    invoke-static {v15, v2}, Lze/p;->a0(Ljava/util/List;Ljava/util/Comparator;)V
+    invoke-static {v15, v2}, LBe/q;->j0(Ljava/util/List;Ljava/util/Comparator;)V
 
     .line 59
     :cond_1e
@@ -1298,7 +1298,7 @@
 
     move-result-object v9
 
-    invoke-static {v9}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v9}, LQe/k;->b(Ljava/lang/Object;)V
 
     check-cast v9, Lm0/u;
 
@@ -1343,7 +1343,7 @@
 
     invoke-direct {v2, v6, v3}, Lm0/v;-><init>(Landroidx/compose/foundation/lazy/layout/e;I)V
 
-    invoke-static {v13, v2}, Lze/p;->a0(Ljava/util/List;Ljava/util/Comparator;)V
+    invoke-static {v13, v2}, LBe/q;->j0(Ljava/util/List;Ljava/util/Comparator;)V
 
     .line 69
     :cond_21
@@ -1387,7 +1387,7 @@
 
     move-result-object v9
 
-    invoke-static {v9}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v9}, LQe/k;->b(Ljava/lang/Object;)V
 
     check-cast v9, Lm0/u;
 
@@ -1771,15 +1771,15 @@
     invoke-virtual {v11, v3}, Lm0/r;->e(Z)V
 
     .line 106
-    iget-object v3, v11, Lm0/r;->a:Lef/B;
+    iget-object v3, v11, Lm0/r;->a:Lgf/B;
 
     move/from16 v44, v10
 
-    new-instance v10, Le9/L4;
+    new-instance v10, Lf9/Y1;
 
     move-object/from16 v45, v15
 
-    const/16 v15, 0x9
+    const/16 v15, 0xd
 
     move/from16 v47, p9
 
@@ -1809,11 +1809,11 @@
 
     move-object/from16 v5, v45
 
-    invoke-direct/range {v10 .. v15}, Le9/L4;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;LCe/d;I)V
+    invoke-direct/range {v10 .. v15}, Lf9/Y1;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;LEe/e;I)V
 
     const/4 v12, 0x3
 
-    invoke-static {v3, v14, v14, v10, v12}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {v3, v14, v14, v10, v12}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     goto :goto_1e
 
@@ -2027,7 +2027,7 @@
     iget-object v10, v5, Lm0/u;->b:LN1/a;
 
     .line 115
-    invoke-static {v10}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v10}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 116
     iget-wide v10, v10, LN1/a;->a:J
@@ -2131,7 +2131,7 @@
     move-object/from16 v31, v5
 
     .line 128
-    invoke-virtual/range {v31 .. v37}, Lm0/u;->a(Lm0/D;Lef/B;LZ0/v;III)V
+    invoke-virtual/range {v31 .. v37}, Lm0/u;->a(Lm0/D;Lgf/B;LZ0/v;III)V
 
     move-object/from16 v4, v32
 
@@ -2329,7 +2329,7 @@
 
     invoke-direct {v2, v4, v3}, Lm0/v;-><init>(Landroidx/compose/foundation/lazy/layout/e;I)V
 
-    invoke-static {v1, v2}, Lze/p;->a0(Ljava/util/List;Ljava/util/Comparator;)V
+    invoke-static {v1, v2}, LBe/q;->j0(Ljava/util/List;Ljava/util/Comparator;)V
 
     goto :goto_27
 
@@ -2366,7 +2366,7 @@
 
     move-result-object v6
 
-    invoke-static {v6}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v6}, LQe/k;->b(Ljava/lang/Object;)V
 
     check-cast v6, Lm0/u;
 
@@ -2380,7 +2380,7 @@
     if-eqz p7, :cond_3c
 
     .line 139
-    invoke-static/range {p4 .. p4}, Lze/l;->o0(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static/range {p4 .. p4}, LBe/m;->x0(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object v11
 
@@ -2496,7 +2496,7 @@
 
     invoke-direct {v2, v4, v3}, Lm0/v;-><init>(Landroidx/compose/foundation/lazy/layout/e;I)V
 
-    invoke-static {v9, v2}, Lze/p;->a0(Ljava/util/List;Ljava/util/Comparator;)V
+    invoke-static {v9, v2}, LBe/q;->j0(Ljava/util/List;Ljava/util/Comparator;)V
 
     .line 148
     :cond_40
@@ -2526,7 +2526,7 @@
 
     move-result-object v5
 
-    invoke-static {v5}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v5}, LQe/k;->b(Ljava/lang/Object;)V
 
     check-cast v5, Lm0/u;
 
@@ -2538,7 +2538,7 @@
     if-eqz p7, :cond_42
 
     .line 153
-    invoke-static/range {p4 .. p4}, Lze/l;->v0(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static/range {p4 .. p4}, LBe/m;->E0(Ljava/util/List;)Ljava/lang/Object;
 
     move-result-object v11
 
@@ -2954,7 +2954,7 @@
     move-result-object v1
 
     .line 13
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 14
     .line 15
@@ -3110,14 +3110,14 @@
 
     .line 88
     .line 89
-    iget-object v5, v6, Lm0/r;->a:Lef/B;
+    iget-object v5, v6, Lm0/r;->a:Lgf/B;
 
     .line 90
     .line 91
     move-object v10, v5
 
     .line 92
-    new-instance v5, LAa/k;
+    new-instance v5, LC0/r;
 
     .line 93
     .line 94
@@ -3139,7 +3139,7 @@
 
     .line 101
     .line 102
-    invoke-direct/range {v5 .. v11}, LAa/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;JLCe/d;I)V
+    invoke-direct/range {v5 .. v11}, LC0/r;-><init>(Ljava/lang/Object;Ljava/lang/Object;JLEe/e;I)V
 
     .line 103
     .line 104
@@ -3150,7 +3150,7 @@
     const/4 v8, 0x0
 
     .line 107
-    invoke-static {v0, v8, v8, v5, v7}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {v0, v8, v8, v5, v7}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 108
     .line 109

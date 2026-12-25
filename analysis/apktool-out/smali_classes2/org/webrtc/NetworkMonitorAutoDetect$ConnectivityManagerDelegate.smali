@@ -1,6 +1,6 @@
 .class Lorg/webrtc/NetworkMonitorAutoDetect$ConnectivityManagerDelegate;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -745,7 +745,7 @@
 
     .line 30
     .line 31
-    invoke-static {v0}, LC0/r;->w(Landroid/net/NetworkRequest$Builder;)V
+    invoke-static {v0}, LC0/s;->w(Landroid/net/NetworkRequest$Builder;)V
 
     .line 32
     .line 33
@@ -859,7 +859,7 @@
 
     .line 44
     .line 45
-    invoke-static {v0}, LC0/r;->w(Landroid/net/NetworkRequest$Builder;)V
+    invoke-static {v0}, LC0/s;->w(Landroid/net/NetworkRequest$Builder;)V
 
     .line 46
     .line 47

@@ -30,7 +30,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class StrUtil {
     private static final int S_OFFSET = 76;
@@ -41,23 +41,23 @@ public class StrUtil {
 
     public static byte[] append(byte[] bArr, byte[] bArr2) {
         byte[] bArr3 = new byte[bArr.length + bArr2.length];
-        for (int i10 = 0; i10 < bArr.length; i10++) {
-            bArr3[i10] = bArr[i10];
+        for (int i7 = 0; i7 < bArr.length; i7++) {
+            bArr3[i7] = bArr[i7];
         }
-        for (int i11 = 0; i11 < bArr2.length; i11++) {
-            bArr3[bArr.length + i11] = bArr2[i11];
+        for (int i10 = 0; i10 < bArr2.length; i10++) {
+            bArr3[bArr.length + i10] = bArr2[i10];
         }
         return bArr3;
     }
 
-    public static byte[] copyOfRange(byte[] bArr, int i10, int i11) {
-        int i12 = i11 - i10;
-        if (i12 < 0) {
+    public static byte[] copyOfRange(byte[] bArr, int i7, int i10) {
+        int i11 = i10 - i7;
+        if (i11 < 0) {
             return null;
         }
-        byte[] bArr2 = new byte[i12];
-        for (int i13 = 0; i13 < i12; i13++) {
-            bArr2[i13] = bArr[i13 + i10];
+        byte[] bArr2 = new byte[i11];
+        for (int i12 = 0; i12 < i11; i12++) {
+            bArr2[i12] = bArr[i12 + i7];
         }
         return bArr2;
     }
@@ -68,8 +68,8 @@ public class StrUtil {
             Collections.sort(arrayList);
         }
         String strK = "";
-        for (int i10 = 0; i10 < arrayList.size(); i10++) {
-            String str = (String) arrayList.get(i10);
+        for (int i7 = 0; i7 < arrayList.size(); i7++) {
+            String str = (String) arrayList.get(i7);
             String strEncode = map.get(str);
             if (z2) {
                 try {
@@ -86,38 +86,38 @@ public class StrUtil {
     }
 
     private static byte[] gs() {
+        int i7;
         int i10;
-        int i11;
         new Random(System.currentTimeMillis());
         byte[] bArr = new byte[S_SIZE];
-        for (int i12 = 0; i12 < 10; i12++) {
-            bArr[i12] = (byte) (i12 + 48);
+        for (int i11 = 0; i11 < 10; i11++) {
+            bArr[i11] = (byte) (i11 + 48);
+        }
+        for (int i12 = 0; i12 < 26; i12++) {
+            bArr[i12 + 10] = (byte) (i12 + 97);
         }
         for (int i13 = 0; i13 < 26; i13++) {
-            bArr[i13 + 10] = (byte) (i13 + 97);
-        }
-        for (int i14 = 0; i14 < 26; i14++) {
-            bArr[i14 + 36] = (byte) (i14 + 65);
+            bArr[i13 + 36] = (byte) (i13 + 65);
         }
         int[] iArr = {0, 10, 16, 36, 42};
         int[] iArr2 = {9, 15, 35, 41, 61};
-        for (int i15 = 0; i15 < S_SIZE; i15++) {
-            int i16 = 0;
+        for (int i14 = 0; i14 < S_SIZE; i14++) {
+            int i15 = 0;
             while (true) {
-                if (i16 >= 5) {
-                    i10 = S_SIZE;
-                    i11 = 0;
+                if (i15 >= 5) {
+                    i7 = S_SIZE;
+                    i10 = 0;
                     break;
                 }
-                i11 = iArr[i16];
-                if (i15 >= i11 && i15 <= (i10 = iArr2[i16])) {
+                i10 = iArr[i15];
+                if (i14 >= i10 && i14 <= (i7 = iArr2[i15])) {
                     break;
                 }
-                i16++;
+                i15++;
             }
-            int iRandInt = randInt(i11, i10);
-            byte b4 = bArr[i15];
-            bArr[i15] = bArr[iRandInt];
+            int iRandInt = randInt(i10, i7);
+            byte b4 = bArr[i14];
+            bArr[i14] = bArr[iRandInt];
             bArr[iRandInt] = b4;
         }
         return bArr;
@@ -131,15 +131,15 @@ public class StrUtil {
         map.put((byte) 77, 1);
         map.put((byte) 49, 1);
         map.put((byte) 48, 1);
-        for (int i10 = 0; i10 < bArrGs.length; i10++) {
-            if (map.containsKey(Byte.valueOf(bArrGs[i10]))) {
-                for (int i11 = 0; i11 < bArrGs2.length; i11++) {
-                    byte b4 = bArrGs[i10];
-                    byte b10 = bArrGs2[i11];
+        for (int i7 = 0; i7 < bArrGs.length; i7++) {
+            if (map.containsKey(Byte.valueOf(bArrGs[i7]))) {
+                for (int i10 = 0; i10 < bArrGs2.length; i10++) {
+                    byte b4 = bArrGs[i7];
+                    byte b10 = bArrGs2[i10];
                     if (b4 == b10) {
-                        byte b11 = bArrGs2[i10];
-                        bArrGs2[i10] = b10;
-                        bArrGs2[i11] = b11;
+                        byte b11 = bArrGs2[i7];
+                        bArrGs2[i7] = b10;
+                        bArrGs2[i10] = b11;
                         break;
                     }
                 }
@@ -147,8 +147,8 @@ public class StrUtil {
         }
         int length = bArrGs.length;
         byte[] bArr = new byte[length];
-        for (int i12 = 0; i12 < length; i12++) {
-            bArr[i12] = (byte) ((bArrGs2[i12] - bArrGs[i12]) + 76);
+        for (int i11 = 0; i11 < length; i11++) {
+            bArr[i11] = (byte) ((bArrGs2[i11] - bArrGs[i11]) + 76);
         }
         return Base64.encodeToString(append(bArr, bArrGs), 0);
     }
@@ -186,8 +186,8 @@ public class StrUtil {
 
     public static JSONArray listToJson(List<Object> list) {
         JSONArray jSONArray = new JSONArray();
-        for (int i10 = 0; i10 < list.size(); i10++) {
-            Object toJson = list.get(i10);
+        for (int i7 = 0; i7 < list.size(); i7++) {
+            Object toJson = list.get(i7);
             if (toJson instanceof Map) {
                 toJson = mapToJson((Map) toJson);
             } else if (toJson instanceof List) {
@@ -245,8 +245,8 @@ public class StrUtil {
         return Pair.create(null, null);
     }
 
-    public static int randInt(int i10, int i11) {
-        return s_rand.nextInt((i11 - i10) + 1) + i10;
+    public static int randInt(int i7, int i10) {
+        return s_rand.nextInt((i10 - i7) + 1) + i7;
     }
 
     public static void setKey(String str) {
@@ -282,14 +282,14 @@ public class StrUtil {
             byte[] bArrCopyOfRange = copyOfRange(bArrDecode, 0, S_SIZE);
             byte[] bArrCopyOfRange2 = copyOfRange(bArrDecode, S_SIZE, ConstProp.NT_SHARE_TYPE_GODLIKE_TIMELINE);
             HashMap map = new HashMap();
-            for (int i10 = 0; i10 < S_SIZE; i10++) {
-                map.put(Byte.valueOf(bArrCopyOfRange2[i10]), Byte.valueOf((byte) ((bArrCopyOfRange[i10] - 76) + bArrCopyOfRange2[i10])));
+            for (int i7 = 0; i7 < S_SIZE; i7++) {
+                map.put(Byte.valueOf(bArrCopyOfRange2[i7]), Byte.valueOf((byte) ((bArrCopyOfRange[i7] - 76) + bArrCopyOfRange2[i7])));
             }
             char[] charArray = str2.toCharArray();
-            for (int i11 = 0; i11 < charArray.length; i11++) {
-                byte b4 = (byte) charArray[i11];
+            for (int i10 = 0; i10 < charArray.length; i10++) {
+                byte b4 = (byte) charArray[i10];
                 if (map.containsKey(Byte.valueOf(b4))) {
-                    charArray[i11] = (char) ((Byte) map.get(Byte.valueOf(b4))).byteValue();
+                    charArray[i10] = (char) ((Byte) map.get(Byte.valueOf(b4))).byteValue();
                 }
             }
             return new String(charArray);
@@ -301,8 +301,8 @@ public class StrUtil {
 
     public static List<Object> toList(JSONArray jSONArray) throws JSONException {
         ArrayList arrayList = new ArrayList();
-        for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-            Object map = jSONArray.get(i10);
+        for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+            Object map = jSONArray.get(i7);
             if (map instanceof JSONArray) {
                 map = toList((JSONArray) map);
             } else if (map instanceof JSONObject) {
@@ -331,8 +331,8 @@ public class StrUtil {
 
     public static Set<Object> toSet(JSONArray jSONArray) throws JSONException {
         TreeSet treeSet = new TreeSet();
-        for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-            Object map = jSONArray.get(i10);
+        for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+            Object map = jSONArray.get(i7);
             if (map instanceof JSONArray) {
                 map = toSet((JSONArray) map);
             } else if (map instanceof JSONObject) {
@@ -356,14 +356,14 @@ public class StrUtil {
             byte[] bArrCopyOfRange = copyOfRange(bArrDecode, 0, S_SIZE);
             byte[] bArrCopyOfRange2 = copyOfRange(bArrDecode, S_SIZE, ConstProp.NT_SHARE_TYPE_GODLIKE_TIMELINE);
             HashMap map = new HashMap();
-            for (int i10 = 0; i10 < S_SIZE; i10++) {
-                map.put(Byte.valueOf((byte) ((bArrCopyOfRange[i10] - 76) + bArrCopyOfRange2[i10])), Byte.valueOf(bArrCopyOfRange2[i10]));
+            for (int i7 = 0; i7 < S_SIZE; i7++) {
+                map.put(Byte.valueOf((byte) ((bArrCopyOfRange[i7] - 76) + bArrCopyOfRange2[i7])), Byte.valueOf(bArrCopyOfRange2[i7]));
             }
             char[] charArray = str.toCharArray();
-            for (int i11 = 0; i11 < charArray.length; i11++) {
-                byte b4 = (byte) charArray[i11];
+            for (int i10 = 0; i10 < charArray.length; i10++) {
+                byte b4 = (byte) charArray[i10];
                 if (map.containsKey(Byte.valueOf(b4))) {
-                    charArray[i11] = (char) ((Byte) map.get(Byte.valueOf(b4))).byteValue();
+                    charArray[i10] = (char) ((Byte) map.get(Byte.valueOf(b4))).byteValue();
                 }
             }
             return new String(charArray);
@@ -398,14 +398,14 @@ public class StrUtil {
         });
     }
 
-    public static String[] copyOfRange(String[] strArr, int i10, int i11) {
-        int i12 = i11 - i10;
-        if (i12 < 0) {
+    public static String[] copyOfRange(String[] strArr, int i7, int i10) {
+        int i11 = i10 - i7;
+        if (i11 < 0) {
             return null;
         }
-        String[] strArr2 = new String[i12];
-        for (int i13 = 0; i13 < i12; i13++) {
-            strArr2[i13] = strArr[i13 + i10];
+        String[] strArr2 = new String[i11];
+        for (int i12 = 0; i12 < i11; i12++) {
+            strArr2[i12] = strArr[i12 + i7];
         }
         return strArr2;
     }

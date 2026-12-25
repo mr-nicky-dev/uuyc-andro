@@ -1,10 +1,12 @@
 .class public final LH7/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
 .field public static b:LH7/d;
+
+.field public static c:LH7/d;
 
 
 # instance fields
@@ -37,7 +39,7 @@
     return-void
 .end method
 
-.method public static b()LH7/d;
+.method public static a()LH7/d;
     .locals 1
 
     .line 1
@@ -72,110 +74,7 @@
 
 
 # virtual methods
-.method public a(Lsf/k;)V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, LH7/d;->a:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    instance-of v1, p1, Lsf/n;
-
-    .line 4
-    .line 5
-    if-eqz v1, :cond_0
-
-    .line 6
-    .line 7
-    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-
-    .line 11
-    :cond_0
-    instance-of v1, p1, Lsf/f;
-
-    .line 12
-    .line 13
-    if-eqz v1, :cond_2
-
-    .line 14
-    .line 15
-    check-cast p1, Lsf/f;
-
-    .line 16
-    .line 17
-    iget-object p1, p1, Lsf/f;->a:Ljava/util/List;
-
-    .line 18
-    .line 19
-    check-cast p1, Ljava/lang/Iterable;
-
-    .line 20
-    .line 21
-    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object p1
-
-    .line 25
-    :goto_0
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 26
-    .line 27
-    .line 28
-    move-result v1
-
-    .line 29
-    if-eqz v1, :cond_1
-
-    .line 30
-    .line 31
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object v1
-
-    .line 35
-    check-cast v1, Lsf/n;
-
-    .line 36
-    .line 37
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 38
-    .line 39
-    .line 40
-    goto :goto_0
-
-    .line 41
-    :cond_1
-    return-void
-
-    .line 42
-    :cond_2
-    new-instance p1, LK4/a;
-
-    .line 43
-    .line 44
-    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
-
-    .line 45
-    .line 46
-    .line 47
-    throw p1
-.end method
-
-.method public c(Ljava/lang/String;)V
+.method public b(Ljava/lang/String;)V
     .locals 1
 
     .line 1
@@ -268,7 +167,7 @@
     return-void
 .end method
 
-.method public d()Ljava/util/ArrayList;
+.method public c()Ljava/util/ArrayList;
     .locals 12
 
     .line 1
@@ -720,7 +619,7 @@
     sub-long/2addr v9, v7
 
     .line 219
-    invoke-virtual {v11, v9, v10, v2}, LB/d;->f(JLjava/lang/String;)V
+    invoke-virtual {v11, v9, v10, v2}, LB/d;->d(JLjava/lang/String;)V
 
     .line 220
     .line 221
@@ -833,7 +732,7 @@
     move-result-object v8
 
     .line 279
-    invoke-virtual {v8, v2, v7}, LB/d;->g(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v8, v2, v7}, LB/d;->e(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/net/UnknownHostException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0

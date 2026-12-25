@@ -8,7 +8,7 @@ import android.os.Build;
 import com.huawei.hms.support.log.HMSLog;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class e {
     public static String a(Context context, String str) {
@@ -61,8 +61,8 @@ public class e {
             List<ResolveInfo> listQueryIntentActivities = context.getPackageManager().queryIntentActivities(intent, 0);
             if (listQueryIntentActivities != null && listQueryIntentActivities.size() > 0) {
                 int size = listQueryIntentActivities.size();
-                for (int i10 = 0; i10 < size; i10++) {
-                    if (listQueryIntentActivities.get(i10).activityInfo != null && str.equals(listQueryIntentActivities.get(i10).activityInfo.applicationInfo.packageName)) {
+                for (int i7 = 0; i7 < size; i7++) {
+                    if (listQueryIntentActivities.get(i7).activityInfo != null && str.equals(listQueryIntentActivities.get(i7).activityInfo.applicationInfo.packageName)) {
                         return Boolean.TRUE;
                     }
                 }

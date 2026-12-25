@@ -7,19 +7,19 @@ import android.os.CancellationSignal;
 import android.util.EventLog;
 import android.util.Log;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class SQLiteQuery extends SQLiteProgram {
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final CancellationSignal f42476i;
+    public final CancellationSignal f42911i;
 
     public SQLiteQuery(SQLiteDatabase sQLiteDatabase, String str, CancellationSignal cancellationSignal) {
         super(sQLiteDatabase, str, null, cancellationSignal);
-        this.f42476i = cancellationSignal;
+        this.f42911i = cancellationSignal;
     }
 
-    public final int j(CursorWindow cursorWindow, int i10, int i11, boolean z) {
+    public final int i(CursorWindow cursorWindow, int i7, int i10, boolean z) {
         CursorWindow cursorWindow2;
         String str;
         c();
@@ -27,33 +27,33 @@ public final class SQLiteQuery extends SQLiteProgram {
             try {
                 cursorWindow.acquireReference();
                 try {
-                    SQLiteSession sQLiteSessionC = this.f42470b.C();
-                    String str2 = this.f42471c;
-                    Object[] objArr = this.f42475g;
-                    SQLiteDatabase sQLiteDatabase = this.f42470b;
-                    boolean z2 = this.f42472d;
+                    SQLiteSession sQLiteSessionK = this.f42905b.K();
+                    String str2 = this.f42906c;
+                    Object[] objArr = this.f42910g;
+                    SQLiteDatabase sQLiteDatabase = this.f42905b;
+                    boolean z2 = this.f42907d;
                     sQLiteDatabase.getClass();
-                    int iY = SQLiteDatabase.y(z2);
+                    int iJ = SQLiteDatabase.J(z2);
                     cursorWindow2 = cursorWindow;
                     try {
-                        int iE = sQLiteSessionC.e(str2, objArr, cursorWindow2, i10, i11, z, iY, this.f42476i);
+                        int iE = sQLiteSessionK.e(str2, objArr, cursorWindow2, i7, i10, z, iJ, this.f42911i);
                         cursorWindow2.releaseReference();
                         g();
                         return iE;
                     } catch (SQLiteDatabaseCorruptException e5) {
                         e = e5;
                         SQLiteDatabaseCorruptException sQLiteDatabaseCorruptException = e;
-                        SQLiteDatabase sQLiteDatabase2 = this.f42470b;
-                        synchronized (sQLiteDatabase2.f42436e) {
-                            str = sQLiteDatabase2.f42438g.f42445b;
+                        SQLiteDatabase sQLiteDatabase2 = this.f42905b;
+                        synchronized (sQLiteDatabase2.f42871e) {
+                            str = sQLiteDatabase2.f42873g.f42880b;
                         }
                         EventLog.writeEvent(75004, str);
-                        sQLiteDatabase2.f42435d.a(sQLiteDatabase2);
+                        sQLiteDatabase2.f42870d.a(sQLiteDatabase2);
                         throw sQLiteDatabaseCorruptException;
                     } catch (SQLiteException e8) {
                         e = e8;
                         SQLiteException sQLiteException = e;
-                        Log.e("SQLiteQuery", "exception: " + sQLiteException.getMessage() + "; query: " + this.f42471c);
+                        Log.e("SQLiteQuery", "exception: " + sQLiteException.getMessage() + "; query: " + this.f42906c);
                         throw sQLiteException;
                     }
                 } catch (SQLiteDatabaseCorruptException e10) {
@@ -78,6 +78,6 @@ public final class SQLiteQuery extends SQLiteProgram {
     }
 
     public final String toString() {
-        return "SQLiteQuery: " + this.f42471c;
+        return "SQLiteQuery: " + this.f42906c;
     }
 }

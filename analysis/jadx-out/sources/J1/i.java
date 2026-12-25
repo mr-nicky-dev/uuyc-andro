@@ -1,15 +1,17 @@
 package J1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+import p104gf.O;
+import p189mf.n;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class i {
+public abstract class i {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final I4.c f7851a;
+    public static final p118hf.d f8148a;
 
     static {
-        I4.c cVar = new I4.c(7, false);
-        cVar.f7439b = H2.k.d() ? cVar.y() : null;
-        f7851a = cVar;
+        p215of.e eVar = O.f36813a;
+        f8148a = n.f42119a;
     }
 }

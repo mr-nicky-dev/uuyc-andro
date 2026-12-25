@@ -1,6 +1,6 @@
 .class public final synthetic Ld4/x;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ld4/v;
@@ -32,7 +32,7 @@
 
     .line 11
     .line 12
-    sget-object v2, Lye/A;->a:Lye/A;
+    sget-object v2, LAe/C;->a:LAe/C;
 
     .line 13
     .line 14

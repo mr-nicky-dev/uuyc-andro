@@ -1,8 +1,8 @@
 package com.remote.app.ui.view;
 
-import Ne.d;
 import O8.F;
-import Oe.k;
+import Pe.d;
+import Qe.k;
 import android.animation.ValueAnimator;
 import android.content.Context;
 import android.content.res.Resources;
@@ -13,229 +13,228 @@ import androidx.appcompat.widget.AppCompatTextView;
 import com.meizu.cloud.pushsdk.notification.model.AdvanceSetting;
 import com.netease.uuremote.R;
 import com.remote.app.ui.view.RemoteAuthenticateView;
-import p025ba.n;
-import p179m5.e;
+import p055da.o;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class RemoteAuthenticateView extends FrameLayout {
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public static final /* synthetic */ int f29404h = 0;
+    public static final /* synthetic */ int f28620h = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final F f29405a;
+    public final F f28621a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public ValueAnimator f29406b;
+    public ValueAnimator f28622b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f29407c;
+    public int f28623c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f29408d;
+    public int f28624d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public Ne.a f29409e;
+    public Pe.a f28625e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public Ne.a f29410f;
+    public Pe.a f28626f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public Ne.a f29411g;
+    public Pe.a f28627g;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public RemoteAuthenticateView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
         k.e(context, "context");
-        final int i10 = 0;
-        final int i11 = 1;
-        this.f29407c = 1;
+        final int i7 = 0;
+        final int i10 = 1;
+        this.f28623c = 1;
         setLayoutParams(new FrameLayout.LayoutParams(-2, -2));
-        setBackgroundResource(R.drawable.f28529i6);
-        int i12 = n.f20592a;
+        setBackgroundResource(R.drawable.i6);
+        int i11 = o.f31816a;
         Resources resources = getResources();
         k.d(resources, "getResources(...)");
-        int iB = e.B(resources, 0.5f);
+        int iA = D5.a.A(resources, 0.5f);
         Resources resources2 = getResources();
         k.d(resources2, "getResources(...)");
-        int iB2 = e.B(resources2, 0.5f);
+        int iA2 = D5.a.A(resources2, 0.5f);
         Resources resources3 = getResources();
         k.d(resources3, "getResources(...)");
-        int iB3 = e.B(resources3, 0.5f);
+        int iA3 = D5.a.A(resources3, 0.5f);
         Resources resources4 = getResources();
         k.d(resources4, "getResources(...)");
-        setPadding(iB, iB2, iB3, e.B(resources4, 0.5f));
+        setPadding(iA, iA2, iA3, D5.a.A(resources4, 0.5f));
         View viewInflate = View.inflate(context, R.layout.di, this);
-        int i13 = R.id.cancelTv;
-        AppCompatTextView appCompatTextView = (AppCompatTextView) p179m5.a.u(viewInflate, R.id.cancelTv);
+        int i12 = R.id.cancelTv;
+        AppCompatTextView appCompatTextView = (AppCompatTextView) p179m5.c.t(viewInflate, R.id.cancelTv);
         if (appCompatTextView != null) {
-            i13 = R.id.line;
-            View viewU = p179m5.a.u(viewInflate, R.id.line);
-            if (viewU != null) {
-                i13 = R.id.titleTv;
-                AppCompatTextView appCompatTextView2 = (AppCompatTextView) p179m5.a.u(viewInflate, R.id.titleTv);
+            i12 = R.id.line;
+            View viewT = p179m5.c.t(viewInflate, R.id.line);
+            if (viewT != null) {
+                i12 = R.id.titleTv;
+                AppCompatTextView appCompatTextView2 = (AppCompatTextView) p179m5.c.t(viewInflate, R.id.titleTv);
                 if (appCompatTextView2 != null) {
-                    F f10 = new F(viewInflate, appCompatTextView, viewU, appCompatTextView2, 2);
-                    this.f29405a = f10;
-                    n.d(appCompatTextView2);
-                    n.d(appCompatTextView);
-                    n.r(appCompatTextView2, new d(this) { // from class: Q9.l
+                    F f10 = new F(viewInflate, appCompatTextView, viewT, appCompatTextView2, 2);
+                    this.f28621a = f10;
+                    o.d(appCompatTextView2);
+                    o.d(appCompatTextView);
+                    o.r(appCompatTextView2, new d(this) { // from class: S9.l
 
                         /* JADX INFO: renamed from: b, reason: collision with root package name */
-                        public final /* synthetic */ RemoteAuthenticateView f11788b;
+                        public final /* synthetic */ RemoteAuthenticateView f12861b;
 
                         {
-                            this.f11788b = this;
+                            this.f12861b = this;
                         }
 
-                        @Override // Ne.d
-                        public final Object e(Object obj) {
-                            int i14 = i10;
-                            p357ye.A a10 = p357ye.A.f48718a;
-                            RemoteAuthenticateView remoteAuthenticateView = this.f11788b;
+                        @Override // Pe.d
+                        public final Object f(Object obj) {
+                            int i13 = i7;
+                            Ae.C c10 = Ae.C.f1672a;
+                            RemoteAuthenticateView remoteAuthenticateView = this.f12861b;
                             View view = (View) obj;
-                            switch (i14) {
+                            switch (i13) {
                                 case 0:
-                                    int i15 = RemoteAuthenticateView.f29404h;
-                                    Oe.k.e(view, AdvanceSetting.NETWORK_TYPE);
-                                    Ne.a aVar = remoteAuthenticateView.f29409e;
+                                    int i14 = RemoteAuthenticateView.f28620h;
+                                    Qe.k.e(view, AdvanceSetting.NETWORK_TYPE);
+                                    Pe.a aVar = remoteAuthenticateView.f28625e;
                                     if (aVar != null) {
                                         aVar.invoke();
                                     }
                                     break;
                                 default:
-                                    int i16 = RemoteAuthenticateView.f29404h;
-                                    Oe.k.e(view, AdvanceSetting.NETWORK_TYPE);
-                                    Ne.a aVar2 = remoteAuthenticateView.f29411g;
+                                    int i15 = RemoteAuthenticateView.f28620h;
+                                    Qe.k.e(view, AdvanceSetting.NETWORK_TYPE);
+                                    Pe.a aVar2 = remoteAuthenticateView.f28627g;
                                     if (aVar2 != null) {
                                         aVar2.invoke();
                                     }
                                     break;
                             }
-                            return a10;
+                            return c10;
                         }
                     });
-                    n.r(appCompatTextView, new d(this) { // from class: Q9.l
+                    o.r(appCompatTextView, new d(this) { // from class: S9.l
 
                         /* JADX INFO: renamed from: b, reason: collision with root package name */
-                        public final /* synthetic */ RemoteAuthenticateView f11788b;
+                        public final /* synthetic */ RemoteAuthenticateView f12861b;
 
                         {
-                            this.f11788b = this;
+                            this.f12861b = this;
                         }
 
-                        @Override // Ne.d
-                        public final Object e(Object obj) {
-                            int i14 = i11;
-                            p357ye.A a10 = p357ye.A.f48718a;
-                            RemoteAuthenticateView remoteAuthenticateView = this.f11788b;
+                        @Override // Pe.d
+                        public final Object f(Object obj) {
+                            int i13 = i10;
+                            Ae.C c10 = Ae.C.f1672a;
+                            RemoteAuthenticateView remoteAuthenticateView = this.f12861b;
                             View view = (View) obj;
-                            switch (i14) {
+                            switch (i13) {
                                 case 0:
-                                    int i15 = RemoteAuthenticateView.f29404h;
-                                    Oe.k.e(view, AdvanceSetting.NETWORK_TYPE);
-                                    Ne.a aVar = remoteAuthenticateView.f29409e;
+                                    int i14 = RemoteAuthenticateView.f28620h;
+                                    Qe.k.e(view, AdvanceSetting.NETWORK_TYPE);
+                                    Pe.a aVar = remoteAuthenticateView.f28625e;
                                     if (aVar != null) {
                                         aVar.invoke();
                                     }
                                     break;
                                 default:
-                                    int i16 = RemoteAuthenticateView.f29404h;
-                                    Oe.k.e(view, AdvanceSetting.NETWORK_TYPE);
-                                    Ne.a aVar2 = remoteAuthenticateView.f29411g;
+                                    int i15 = RemoteAuthenticateView.f28620h;
+                                    Qe.k.e(view, AdvanceSetting.NETWORK_TYPE);
+                                    Pe.a aVar2 = remoteAuthenticateView.f28627g;
                                     if (aVar2 != null) {
                                         aVar2.invoke();
                                     }
                                     break;
                             }
-                            return a10;
+                            return c10;
                         }
                     });
-                    b(f10, this.f29408d);
+                    b(f10, this.f28624d);
                     return;
                 }
             }
         }
-        throw new NullPointerException("Missing required view with ID: ".concat(viewInflate.getResources().getResourceName(i13)));
+        throw new NullPointerException("Missing required view with ID: ".concat(viewInflate.getResources().getResourceName(i12)));
     }
 
-    public final void a(int i10) {
-        this.f29408d = i10;
-        b(this.f29405a, i10);
+    public final void a(int i7) {
+        this.f28624d = i7;
+        b(this.f28621a, i7);
     }
 
-    public final void b(F f10, int i10) {
-        if (this.f29407c == 1) {
-            ((AppCompatTextView) f10.f10299e).setText(R.string.remote_auto_unlock);
-            n.D((AppCompatTextView) f10.f10299e, R.drawable.f28660rg);
-            n.n(f10.f10298d);
-            n.n((AppCompatTextView) f10.f10297c);
+    public final void b(F f10, int i7) {
+        if (this.f28623c == 1) {
+            ((AppCompatTextView) f10.f10377e).setText(R.string.remote_auto_unlock);
+            o.D((AppCompatTextView) f10.f10377e, R.drawable.rg);
+            o.n(f10.f10376d);
+            o.n((AppCompatTextView) f10.f10375c);
             return;
         }
-        AppCompatTextView appCompatTextView = (AppCompatTextView) f10.f10299e;
-        AppCompatTextView appCompatTextView2 = (AppCompatTextView) f10.f10297c;
-        View view = f10.f10298d;
-        n.D(appCompatTextView, R.drawable.lq);
-        if (i10 == 0) {
+        AppCompatTextView appCompatTextView = (AppCompatTextView) f10.f10377e;
+        AppCompatTextView appCompatTextView2 = (AppCompatTextView) f10.f10375c;
+        View view = f10.f10376d;
+        o.D(appCompatTextView, R.drawable.lq);
+        if (i7 == 0) {
             appCompatTextView.setText(R.string.remote_fingerprint_authenticate);
-            n.n(view);
-            n.n(appCompatTextView2);
-        } else if (i10 == 1) {
+            o.n(view);
+            o.n(appCompatTextView2);
+        } else if (i7 == 1) {
             appCompatTextView.setText(R.string.remote_fingerprint_authenticate);
-            n.n(view);
-            n.n(appCompatTextView2);
+            o.n(view);
+            o.n(appCompatTextView2);
         } else {
-            if (i10 != 2) {
+            if (i7 != 2) {
                 return;
             }
             appCompatTextView.setText(R.string.remote_fingerprint_press_finger);
-            n.A(view);
-            n.A(appCompatTextView2);
+            o.A(view);
+            o.A(appCompatTextView2);
         }
     }
 
     public final int getCurrentAuthenticateStatus() {
-        return this.f29408d;
+        return this.f28624d;
     }
 
-    public final Ne.a getOnClickAction() {
-        return this.f29409e;
+    public final Pe.a getOnClickAction() {
+        return this.f28625e;
     }
 
-    public final Ne.a getOnClickCancel() {
-        return this.f29411g;
+    public final Pe.a getOnClickCancel() {
+        return this.f28627g;
     }
 
-    public final Ne.a getOnClickEdit() {
-        return this.f29410f;
+    public final Pe.a getOnClickEdit() {
+        return this.f28626f;
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        ValueAnimator valueAnimator = this.f29406b;
+        ValueAnimator valueAnimator = this.f28622b;
         if (valueAnimator != null) {
             valueAnimator.cancel();
         }
-        this.f29406b = null;
+        this.f28622b = null;
         setTranslationX(0.0f);
     }
 
-    public final void setCurrentMode(int i10) {
-        this.f29407c = i10;
-        b(this.f29405a, this.f29408d);
+    public final void setCurrentMode(int i7) {
+        this.f28623c = i7;
+        b(this.f28621a, this.f28624d);
     }
 
-    public final void setOnClickAction(Ne.a aVar) {
-        this.f29409e = aVar;
+    public final void setOnClickAction(Pe.a aVar) {
+        this.f28625e = aVar;
     }
 
-    public final void setOnClickCancel(Ne.a aVar) {
-        this.f29411g = aVar;
+    public final void setOnClickCancel(Pe.a aVar) {
+        this.f28627g = aVar;
     }
 
-    public final void setOnClickEdit(Ne.a aVar) {
-        this.f29410f = aVar;
+    public final void setOnClickEdit(Pe.a aVar) {
+        this.f28626f = aVar;
     }
 }

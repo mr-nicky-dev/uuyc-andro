@@ -10,7 +10,7 @@ import com.vivo.push.util.t;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class f implements b {
     @Override // com.vivo.push.util.n
@@ -30,8 +30,8 @@ public final class f implements b {
         }
         if (listQueryIntentServices != null && listQueryIntentServices.size() > 0) {
             int size = listQueryIntentServices.size();
-            for (int i10 = 0; i10 < size; i10++) {
-                ResolveInfo resolveInfo = listQueryIntentServices.get(i10);
+            for (int i7 = 0; i7 < size; i7++) {
+                ResolveInfo resolveInfo = listQueryIntentServices.get(i7);
                 if (resolveInfo != null) {
                     String str = resolveInfo.serviceInfo.packageName;
                     if (!TextUtils.isEmpty(str)) {

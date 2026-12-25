@@ -1,31 +1,27 @@
 package J1;
 
-import F0.InterfaceC0428b0;
-import F0.L0;
+import B1.AbstractC0121v;
+import B1.InterfaceC0122w;
+import android.text.style.ClickableSpan;
+import android.view.View;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class g extends H2.i {
+public final class g extends ClickableSpan {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ InterfaceC0428b0 f7848a;
+    public final AbstractC0121v f8145a;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ I4.c f7849b;
-
-    public g(InterfaceC0428b0 interfaceC0428b0, I4.c cVar) {
-        this.f7848a = interfaceC0428b0;
-        this.f7849b = cVar;
+    public g(AbstractC0121v abstractC0121v) {
+        this.f8145a = abstractC0121v;
     }
 
-    @Override // H2.i
-    public final void a() {
-        this.f7849b.f7439b = j.f7852a;
-    }
-
-    @Override // H2.i
-    public final void b() {
-        ((L0) this.f7848a).setValue(Boolean.TRUE);
-        this.f7849b.f7439b = new k(true);
+    @Override // android.text.style.ClickableSpan
+    public final void onClick(View view) {
+        AbstractC0121v abstractC0121v = this.f8145a;
+        InterfaceC0122w interfaceC0122wA = abstractC0121v.a();
+        if (interfaceC0122wA != null) {
+            interfaceC0122wA.d(abstractC0121v);
+        }
     }
 }

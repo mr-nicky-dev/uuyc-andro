@@ -1,6 +1,6 @@
 .class abstract Lcom/google/android/material/slider/BaseSlider;
 .super Landroid/view/View;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -279,7 +279,7 @@
 
     .line 64
     .line 65
-    invoke-static {p1, v1, v2}, LYf/a;->A(Landroid/content/Context;II)I
+    invoke-static {p1, v1, v2}, Lm5/b;->O(Landroid/content/Context;II)I
 
     .line 66
     .line 67
@@ -304,7 +304,7 @@
 
     .line 77
     .line 78
-    invoke-static {v1, v2, v3}, LYf/a;->B(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {v1, v2, v3}, Lm5/b;->P(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     .line 79
     .line 80
@@ -333,7 +333,7 @@
 
     .line 91
     .line 92
-    invoke-static {p1, v1, v2}, LYf/a;->A(Landroid/content/Context;II)I
+    invoke-static {p1, v1, v2}, Lm5/b;->O(Landroid/content/Context;II)I
 
     .line 93
     .line 94
@@ -358,7 +358,7 @@
 
     .line 104
     .line 105
-    invoke-static {v1, v2, v3}, LYf/a;->B(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
+    invoke-static {v1, v2, v3}, Lm5/b;->P(Landroid/content/Context;ILandroid/animation/TimeInterpolator;)Landroid/animation/TimeInterpolator;
 
     .line 106
     .line 107
@@ -979,7 +979,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
@@ -1469,7 +1469,7 @@
 
     .line 24
     .line 25
-    invoke-static {v3, v4, v0, v4}, LZ/a;->b(FFFF)F
+    invoke-static {v3, v4, v0, v4}, LZ/a;->c(FFFF)F
 
     .line 26
     .line 27
@@ -2056,7 +2056,7 @@
 
     .line 59
     .line 60
-    invoke-static {v2, v3, v1, v2}, LZ/a;->b(FFFF)F
+    invoke-static {v2, v3, v1, v2}, LZ/a;->c(FFFF)F
 
     .line 61
     .line 62
@@ -2182,7 +2182,7 @@
 
     .line 117
     :goto_2
-    invoke-static {p1, v1, v2}, Landroid/support/v4/media/session/f;->n(FFF)F
+    invoke-static {p1, v1, v2}, Log/c;->t(FFF)F
 
     .line 118
     .line 119
@@ -4658,7 +4658,7 @@
 .end method
 
 .method public final onVisibilityChanged(Landroid/view/View;I)V
-    .locals 1
+    .locals 2
 
     .line 1
     invoke-super {p0, p1, p2}, Landroid/view/View;->onVisibilityChanged(Landroid/view/View;I)V
@@ -4748,28 +4748,31 @@
 
     .line 39
     .line 40
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
+    const/4 v1, 0x5
 
     .line 41
+    invoke-direct {p1, v1}, LN6/f;-><init>(I)V
+
     .line 42
     .line 43
+    .line 44
     invoke-virtual {p2}, Landroid/view/View;->getOverlay()Landroid/view/ViewOverlay;
 
-    .line 44
     .line 45
     .line 46
+    .line 47
     :goto_1
     if-nez p1, :cond_3
 
-    .line 47
     .line 48
+    .line 49
     goto :goto_2
 
-    .line 49
+    .line 50
     :cond_3
     throw v0
 
-    .line 50
+    .line 51
     :cond_4
     :goto_2
     return-void

@@ -1,10 +1,10 @@
 .class public LJ4/l;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LJ4/E;
-.implements Luf/g;
+.implements Lwf/f;
 
 
 # static fields
@@ -42,7 +42,7 @@
     return-void
 .end method
 
-.method public static c()LJ4/l;
+.method public static b()LJ4/l;
     .locals 2
 
     .line 1
@@ -87,94 +87,7 @@
 
 
 # virtual methods
-.method public a()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    iget v0, p0, LJ4/l;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 7
-    .line 8
-    const-string v1, "expected at most "
-
-    .line 9
-    .line 10
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 11
-    .line 12
-    .line 13
-    iget v1, p0, LJ4/l;->b:I
-
-    .line 14
-    .line 15
-    const-string v2, " digits"
-
-    .line 16
-    .line 17
-    invoke-static {v0, v2, v1}, LA0/b;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object v0
-
-    .line 21
-    return-object v0
-
-    .line 22
-    :pswitch_0
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 23
-    .line 24
-    const-string v1, "expected at least "
-
-    .line 25
-    .line 26
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 27
-    .line 28
-    .line 29
-    iget v1, p0, LJ4/l;->b:I
-
-    .line 30
-    .line 31
-    const-string v2, " digits"
-
-    .line 32
-    .line 33
-    invoke-static {v0, v2, v1}, LA0/b;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object v0
-
-    .line 37
-    return-object v0
-
-    .line 38
-    nop
-
-    .line 39
-    :pswitch_data_0
-    .packed-switch 0x3
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public b(LK4/c;F)Ljava/lang/Object;
+.method public a(LK4/b;F)Ljava/lang/Object;
     .locals 20
 
     .line 1
@@ -191,7 +104,7 @@
     .line 6
     .line 7
     .line 8
-    invoke-virtual/range {p1 .. p1}, LK4/c;->C()I
+    invoke-virtual/range {p1 .. p1}, LK4/b;->L()I
 
     .line 9
     .line 10
@@ -224,14 +137,14 @@
 
     .line 20
     .line 21
-    invoke-virtual/range {p1 .. p1}, LK4/c;->c()V
+    invoke-virtual/range {p1 .. p1}, LK4/b;->c()V
 
     .line 22
     .line 23
     .line 24
     :cond_1
     :goto_1
-    invoke-virtual/range {p1 .. p1}, LK4/c;->k()Z
+    invoke-virtual/range {p1 .. p1}, LK4/b;->x()Z
 
     .line 25
     .line 26
@@ -243,7 +156,7 @@
 
     .line 29
     .line 30
-    invoke-virtual/range {p1 .. p1}, LK4/c;->w()D
+    invoke-virtual/range {p1 .. p1}, LK4/b;->D()D
 
     .line 31
     .line 32
@@ -413,7 +326,7 @@
 
     .line 113
     .line 114
-    invoke-virtual/range {p1 .. p1}, LK4/c;->g()V
+    invoke-virtual/range {p1 .. p1}, LK4/b;->g()V
 
     .line 115
     .line 116
@@ -1460,7 +1373,7 @@
 
     .line 582
     .line 583
-    invoke-static {v13, v12, v14}, LZ4/a;->w(IFI)I
+    invoke-static {v13, v12, v14}, Lfb/b;->n(IFI)I
 
     .line 584
     .line 585
@@ -1557,6 +1470,93 @@
     .line 626
     .line 627
     return-object v2
+.end method
+
+.method public c()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    iget v0, p0, LJ4/l;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 7
+    .line 8
+    const-string v1, "expected at most "
+
+    .line 9
+    .line 10
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    iget v1, p0, LJ4/l;->b:I
+
+    .line 14
+    .line 15
+    const-string v2, " digits"
+
+    .line 16
+    .line 17
+    invoke-static {v0, v2, v1}, LA0/b;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v0
+
+    .line 21
+    return-object v0
+
+    .line 22
+    :pswitch_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 23
+    .line 24
+    const-string v1, "expected at least "
+
+    .line 25
+    .line 26
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 27
+    .line 28
+    .line 29
+    iget v1, p0, LJ4/l;->b:I
+
+    .line 30
+    .line 31
+    const-string v2, " digits"
+
+    .line 32
+    .line 33
+    invoke-static {v0, v2, v1}, LA0/b;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    return-object v0
+
+    .line 38
+    nop
+
+    .line 39
+    :pswitch_data_0
+    .packed-switch 0x3
+        :pswitch_0
+    .end packed-switch
 .end method
 
 .method public d()Z

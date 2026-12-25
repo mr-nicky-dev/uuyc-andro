@@ -1,6 +1,6 @@
 .class public final Lq5/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -90,7 +90,7 @@
 
     .line 16
     .line 17
-    invoke-virtual {v3, v1, v4, v5}, LOf/l;->k(LB5/b;Landroid/content/Context;Ljava/lang/String;)LU3/l;
+    invoke-virtual {v3, v1, v4, v5}, Landroid/support/v4/media/session/f;->b(LB5/b;Landroid/content/Context;Ljava/lang/String;)Laf/h;
 
     .line 18
     .line 19
@@ -102,39 +102,39 @@
 
     .line 22
     .line 23
-    iget-object v3, v3, LU3/l;->c:Ljava/lang/Object;
+    iget-object v3, v3, Laf/h;->c:Ljava/lang/String;
 
     .line 24
     .line 25
-    check-cast v3, Ljava/lang/String;
-
-    .line 26
-    .line 27
     invoke-static {v0, v1, v3}, Lq5/c;->e(Lq5/c;LB5/b;Ljava/lang/String;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    .line 26
+    .line 27
     .line 28
-    .line 29
-    .line 30
     :try_start_1
     invoke-virtual {v0}, Lq5/c;->a()Lorg/json/JSONObject;
 
+    .line 29
+    .line 30
     .line 31
-    .line 32
-    .line 33
     move-result-object v0
 
-    .line 34
-    invoke-static {}, LB5/c;->a()LB5/c;
+    .line 32
+    invoke-static {}, LU7/e;->E()LU7/e;
 
+    .line 33
+    .line 34
     .line 35
-    .line 36
-    .line 37
     move-result-object v3
 
+    .line 36
+    iget-object v3, v3, LU7/e;->a:Ljava/lang/Object;
+
+    .line 37
     .line 38
-    iget-object v3, v3, LB5/c;->a:Landroid/content/Context;
+    check-cast v3, Landroid/content/Context;
 
     .line 39
     .line 40
@@ -153,7 +153,7 @@
     const/4 v5, 0x0
 
     .line 47
-    invoke-static {v5, v3, v4, v0}, LD5/h;->j(LB5/b;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v5, v3, v4, v0}, LD5/h;->k(LB5/b;Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
@@ -169,7 +169,7 @@
 
     .line 52
     :try_start_2
-    invoke-static {v0}, LO4/c;->P(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Landroidx/leanback/widget/f0;->h(Ljava/lang/Throwable;)V
 
     .line 53
     .line 54
@@ -219,7 +219,7 @@
     move-result-object v0
 
     .line 79
-    invoke-static {v1, v0}, Lm5/e;->r(LB5/b;Ljava/lang/String;)V
+    invoke-static {v1, v0}, Lm5/f;->j(LB5/b;Ljava/lang/String;)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
@@ -233,7 +233,7 @@
     move-exception v0
 
     .line 84
-    invoke-static {v0}, LO4/c;->P(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Landroidx/leanback/widget/f0;->h(Ljava/lang/Throwable;)V
 
     .line 85
     .line 86

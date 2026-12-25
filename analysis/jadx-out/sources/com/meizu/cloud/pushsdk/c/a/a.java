@@ -6,24 +6,24 @@ import com.meizu.cloud.pushinternal.DebugLogger;
 public class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static boolean f26592a = false;
+    private static boolean f25821a = false;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static String f26593b = "AndroidNetworking";
+    private static String f25822b = "AndroidNetworking";
 
     public static void a() {
-        f26592a = true;
+        f25821a = true;
     }
 
     public static void b(String str) {
-        if (f26592a) {
-            DebugLogger.i(f26593b, str);
+        if (f25821a) {
+            DebugLogger.i(f25822b, str);
         }
     }
 
     public static void a(String str) {
-        if (f26592a) {
-            DebugLogger.d(f26593b, str);
+        if (f25821a) {
+            DebugLogger.d(f25822b, str);
         }
     }
 }

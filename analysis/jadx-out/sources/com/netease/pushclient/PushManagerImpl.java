@@ -34,6 +34,7 @@ import com.huawei.hms.push.constant.RemoteMessageConst;
 import com.huawei.hms.support.api.push.PushReceiver;
 import com.meizu.cloud.pushsdk.NotificationService;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.inner.pushclient.gcm.GCM;
 import com.netease.inner.pushclient.honor.Honor;
 import com.netease.inner.pushclient.honor.HonorPushService;
@@ -73,9 +74,8 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 import org.json.JSONTokener;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class PushManagerImpl {
     private static final String NOTIFICATIONS_PROMPT_COUNT = "notificationsPromptCount";
@@ -124,21 +124,21 @@ public final class PushManagerImpl {
         }
     };
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface HmsCallback {
         void hmsFail();
 
         void hmsSuccess();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface PushManagerCallback {
         void onInitFailed(String str);
 
         void onInitSuccess();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class TaskSubmitter {
         final ExecutorService m_executorService = Executors.newSingleThreadExecutor();
 
@@ -341,14 +341,14 @@ public final class PushManagerImpl {
             AppOpsManager appOpsManager = (AppOpsManager) s_context.getSystemService("appops");
             ApplicationInfo applicationInfo = s_context.getApplicationInfo();
             String packageName = s_context.getApplicationContext().getPackageName();
-            int i10 = applicationInfo.uid;
+            int i7 = applicationInfo.uid;
             try {
                 Class<?> cls = Class.forName(AppOpsManager.class.getName());
                 Class cls2 = Integer.TYPE;
                 Method method = cls.getMethod("checkOpNoThrow", cls2, cls2, String.class);
                 Integer num = (Integer) cls.getDeclaredField("OP_POST_NOTIFICATION").get(Integer.class);
                 num.intValue();
-                return ((Integer) method.invoke(appOpsManager, num, Integer.valueOf(i10), packageName)).intValue() == 0;
+                return ((Integer) method.invoke(appOpsManager, num, Integer.valueOf(i7), packageName)).intValue() == 0;
             } catch (Exception e5) {
                 e5.printStackTrace();
             }
@@ -367,14 +367,14 @@ public final class PushManagerImpl {
             AppOpsManager appOpsManager = (AppOpsManager) context.getSystemService("appops");
             ApplicationInfo applicationInfo = context.getApplicationInfo();
             String packageName = context.getApplicationContext().getPackageName();
-            int i10 = applicationInfo.uid;
+            int i7 = applicationInfo.uid;
             try {
                 Class<?> cls = Class.forName(AppOpsManager.class.getName());
                 Class cls2 = Integer.TYPE;
                 Method method = cls.getMethod("checkOpNoThrow", cls2, cls2, String.class);
                 Integer num = (Integer) cls.getDeclaredField("OP_POST_NOTIFICATION").get(Integer.class);
                 num.intValue();
-                return ((Integer) method.invoke(appOpsManager, num, Integer.valueOf(i10), packageName)).intValue() == 0;
+                return ((Integer) method.invoke(appOpsManager, num, Integer.valueOf(i7), packageName)).intValue() == 0;
             } catch (Exception e5) {
                 e5.printStackTrace();
             }
@@ -396,7 +396,7 @@ public final class PushManagerImpl {
             String appID = getAppID("miui");
             String appKey = getAppKey("miui");
             try {
-                int i10 = XMPushService.f32030d;
+                int i7 = XMPushService.f31250d;
                 if (CheckAppIdKeyUtil.checkAppIdKeyChanged(context, "miui", appID, appKey)) {
                     setRegid(null, "miui");
                 }
@@ -414,7 +414,7 @@ public final class PushManagerImpl {
             String appID2 = getAppID("huawei");
             PushLog.d(TAG, "HMS appid:" + appID2);
             try {
-                int i11 = PushReceiver.f26333a;
+                int i10 = PushReceiver.f25562a;
                 if (CheckAppIdKeyUtil.checkAppIdKeyChanged(s_context, "hms", appID2, "")) {
                     setRegid(null, "hms");
                 }
@@ -450,7 +450,7 @@ public final class PushManagerImpl {
             String appID4 = getAppID("oppo");
             String appKey2 = getAppKey("oppo");
             try {
-                int i12 = MessageReceiver.f27139a;
+                int i11 = MessageReceiver.f26368a;
                 if (CheckAppIdKeyUtil.checkAppIdKeyChanged(s_context, "oppo", appID4, appKey2)) {
                     setRegid(null, "oppo");
                 }
@@ -468,7 +468,7 @@ public final class PushManagerImpl {
             String appID5 = getAppID("flyme");
             String appKey3 = getAppKey("flyme");
             try {
-                int i13 = NotificationService.f26483a;
+                int i12 = NotificationService.f25712a;
                 if (CheckAppIdKeyUtil.checkAppIdKeyChanged(context, "flyme", appID5, appKey3)) {
                     setRegid(null, "flyme");
                 }
@@ -484,7 +484,7 @@ public final class PushManagerImpl {
         }
         if (DeviceInfo.isVivo(context) && usePlatform.get("vivo").booleanValue()) {
             try {
-                int i14 = com.netease.inner.pushclient.vivo.MessageReceiver.f27141a;
+                int i13 = com.netease.inner.pushclient.vivo.MessageReceiver.f26370a;
                 if (CheckAppIdKeyUtil.checkAppIdKeyChanged(s_context, "vivo", getAppID("vivo"), getAppKey("vivo"))) {
                     setRegid(null, "vivo");
                 }
@@ -496,7 +496,7 @@ public final class PushManagerImpl {
         }
         if (DeviceInfo.isHonor(context) && usePlatform.get(PushConstantsImpl.HONOR).booleanValue()) {
             try {
-                int i15 = HonorPushService.f27138d;
+                int i14 = HonorPushService.f26367d;
                 if (CheckAppIdKeyUtil.checkAppIdKeyChanged(s_context, PushConstantsImpl.HONOR, getAppID(PushConstantsImpl.HONOR), "")) {
                     setRegid(null, PushConstantsImpl.HONOR);
                 }
@@ -827,11 +827,11 @@ public final class PushManagerImpl {
         } catch (Throwable th) {
             th.printStackTrace();
         }
-        int i10 = context.getApplicationInfo().targetSdkVersion;
-        int i11 = Build.VERSION.SDK_INT;
+        int i7 = context.getApplicationInfo().targetSdkVersion;
+        int i10 = Build.VERSION.SDK_INT;
         String str = TAG;
-        PushLog.d(str, "targetSdkVersion:" + i10);
-        PushLog.d(str, "osVersion:" + i11);
+        PushLog.d(str, "targetSdkVersion:" + i7);
+        PushLog.d(str, "osVersion:" + i10);
         s_context = application;
         PushLog.i(str, "s_context:" + s_context);
         PushLog.d(str, "init getAreaZone:" + UnisdkDeviceUtil.getAreaZone());
@@ -910,7 +910,7 @@ public final class PushManagerImpl {
         setDefaultPermissionPromptTimes(s_context);
         String str5 = TAG;
         PushLog.d(str5, "notificationsPermission:" + PushSetting.getVaule(s_context, "notificationsPermission"));
-        if (i10 >= 33 && i11 >= 33 && !"-2".equals(PushSetting.getVaule(s_context, "notificationsPermission")) && ContextCompat.checkSelfPermission(s_context, "android.permission.POST_NOTIFICATIONS") != 0) {
+        if (i7 >= 33 && i10 >= 33 && !"-2".equals(PushSetting.getVaule(s_context, "notificationsPermission")) && ContextCompat.checkSelfPermission(s_context, "android.permission.POST_NOTIFICATIONS") != 0) {
             try {
                 Resources resources = s_context.getResources();
                 try {
@@ -960,15 +960,15 @@ public final class PushManagerImpl {
                                             try {
                                                 String vaule = PushSetting.getVaule(PushManagerImpl.s_context, PushManagerImpl.NOTIFICATIONS_PROMPT_TIMES);
                                                 if (!TextUtils.isEmpty(vaule)) {
-                                                    int i12 = Integer.parseInt(vaule);
-                                                    PushLog.d(PushManagerImpl.TAG, "promptTimes:" + i12);
+                                                    int i11 = Integer.parseInt(vaule);
+                                                    PushLog.d(PushManagerImpl.TAG, "promptTimes:" + i11);
                                                     String vaule2 = PushSetting.getVaule(PushManagerImpl.s_context, PushManagerImpl.NOTIFICATIONS_PROMPT_COUNT);
-                                                    int i13 = (!TextUtils.isEmpty(vaule2) ? Integer.parseInt(vaule2) : 0) + 1;
-                                                    PushLog.d(PushManagerImpl.TAG, "promptCount:" + i13);
-                                                    if (i13 >= i12) {
+                                                    int i12 = (!TextUtils.isEmpty(vaule2) ? Integer.parseInt(vaule2) : 0) + 1;
+                                                    PushLog.d(PushManagerImpl.TAG, "promptCount:" + i12);
+                                                    if (i12 >= i11) {
                                                         strOptString = "-2";
                                                     } else {
-                                                        PushSetting.setKeyVaule(PushManagerImpl.s_context, PushManagerImpl.NOTIFICATIONS_PROMPT_COUNT, String.valueOf(i13));
+                                                        PushSetting.setKeyVaule(PushManagerImpl.s_context, PushManagerImpl.NOTIFICATIONS_PROMPT_COUNT, String.valueOf(i12));
                                                     }
                                                 }
                                             } catch (Exception e10) {
@@ -1034,15 +1034,15 @@ public final class PushManagerImpl {
                                             try {
                                                 String vaule = PushSetting.getVaule(PushManagerImpl.s_context, PushManagerImpl.NOTIFICATIONS_PROMPT_TIMES);
                                                 if (!TextUtils.isEmpty(vaule)) {
-                                                    int i12 = Integer.parseInt(vaule);
-                                                    PushLog.d(PushManagerImpl.TAG, "promptTimes:" + i12);
+                                                    int i11 = Integer.parseInt(vaule);
+                                                    PushLog.d(PushManagerImpl.TAG, "promptTimes:" + i11);
                                                     String vaule2 = PushSetting.getVaule(PushManagerImpl.s_context, PushManagerImpl.NOTIFICATIONS_PROMPT_COUNT);
-                                                    int i13 = (!TextUtils.isEmpty(vaule2) ? Integer.parseInt(vaule2) : 0) + 1;
-                                                    PushLog.d(PushManagerImpl.TAG, "promptCount:" + i13);
-                                                    if (i13 >= i12) {
+                                                    int i12 = (!TextUtils.isEmpty(vaule2) ? Integer.parseInt(vaule2) : 0) + 1;
+                                                    PushLog.d(PushManagerImpl.TAG, "promptCount:" + i12);
+                                                    if (i12 >= i11) {
                                                         strOptString = "-2";
                                                     } else {
-                                                        PushSetting.setKeyVaule(PushManagerImpl.s_context, PushManagerImpl.NOTIFICATIONS_PROMPT_COUNT, String.valueOf(i13));
+                                                        PushSetting.setKeyVaule(PushManagerImpl.s_context, PushManagerImpl.NOTIFICATIONS_PROMPT_COUNT, String.valueOf(i12));
                                                     }
                                                 }
                                             } catch (Exception e11) {
@@ -1083,7 +1083,7 @@ public final class PushManagerImpl {
                     a aVarA = a.a(context);
                     Intent intent2 = new Intent(PushConstantsImpl.CLIENT_ACTION_MPAY_MESSAGE);
                     intent2.setPackage(s_context.getPackageName());
-                    intent2.putExtra(b.f25274b, "token");
+                    intent2.putExtra(b.f24507b, "token");
                     intent2.putExtra("token", vaule);
                     aVarA.b(intent2);
                 } catch (Exception e13) {
@@ -1205,17 +1205,17 @@ public final class PushManagerImpl {
 
                 @Override // com.netease.pushclient.PushManagerImpl.HmsCallback
                 public void hmsSuccess() {
-                    int i10;
+                    int i7;
                     PushLog.d(PushManagerImpl.TAG, "hmsSuccess");
                     try {
                         Class<?> cls = Class.forName("android.os.SystemProperties");
-                        i10 = Integer.parseInt((String) cls.getDeclaredMethod("get", String.class).invoke(cls, "ro.build.hw_emui_api_level"));
+                        i7 = Integer.parseInt((String) cls.getDeclaredMethod("get", String.class).invoke(cls, "ro.build.hw_emui_api_level"));
                     } catch (Exception e5) {
                         e5.printStackTrace();
-                        i10 = 0;
+                        i7 = 0;
                     }
-                    PushLog.d(PushManagerImpl.TAG, "EMUI版本:" + i10);
-                    if (i10 < 10) {
+                    PushLog.d(PushManagerImpl.TAG, "EMUI版本:" + i7);
+                    if (i7 < 10) {
                         PushLog.d(PushManagerImpl.TAG, "EMUI版本低于4.1使用niepush!");
                         PushManagerImpl.setServiceType(PushManagerImpl.s_context, "niepush");
                     }
@@ -1278,8 +1278,8 @@ public final class PushManagerImpl {
         }
     }
 
-    public static void onRequestPermissionsResult(int i10, String[] strArr, int[] iArr) {
-        ModulesManager.getInst().onRequestPermissionsResult(i10, strArr, iArr);
+    public static void onRequestPermissionsResult(int i7, String[] strArr, int[] iArr) {
+        ModulesManager.getInst().onRequestPermissionsResult(i7, strArr, iArr);
     }
 
     private static void readConfig(Context context) {
@@ -1318,9 +1318,9 @@ public final class PushManagerImpl {
             return new String(bArr, Base64Coder.CHARSET_UTF8);
         } catch (Exception e5) {
             String str2 = TAG;
-            StringBuilder sbK = c0.k("config file not found:", str, ", err:");
-            sbK.append(e5.toString());
-            PushLog.w(str2, sbK.toString());
+            StringBuilder sbJ = e.j("config file not found:", str, ", err:");
+            sbJ.append(e5.toString());
+            PushLog.w(str2, sbJ.toString());
             return null;
         }
     }
@@ -1342,9 +1342,9 @@ public final class PushManagerImpl {
             } catch (Exception e8) {
                 e5 = e8;
                 String str3 = TAG;
-                StringBuilder sbK = c0.k("Failed to load meta-data ", str, ", err:");
-                sbK.append(e5.toString());
-                PushLog.e(str3, sbK.toString());
+                StringBuilder sbJ = e.j("Failed to load meta-data ", str, ", err:");
+                sbJ.append(e5.toString());
+                PushLog.e(str3, sbJ.toString());
             }
             PushLog.i(TAG, "readConfigMetadata, name:" + str + ", value:" + str2);
             return str2;
@@ -1353,9 +1353,9 @@ public final class PushManagerImpl {
             strValueOf = "";
         }
         String str4 = TAG;
-        StringBuilder sbK2 = c0.k("Failed to load meta-data ", str, ", err:");
-        sbK2.append(e5.toString());
-        PushLog.e(str4, sbK2.toString());
+        StringBuilder sbJ2 = e.j("Failed to load meta-data ", str, ", err:");
+        sbJ2.append(e5.toString());
+        PushLog.e(str4, sbJ2.toString());
         str2 = strValueOf;
         PushLog.i(TAG, "readConfigMetadata, name:" + str + ", value:" + str2);
         return str2;
@@ -1391,7 +1391,7 @@ public final class PushManagerImpl {
                     setAppID("hms", strOptString3);
                 }
             } catch (Exception e8) {
-                c0.z(e8, c0.k("parse config file:", strK2, ", err:"), TAG);
+                e.A(e8, e.j("parse config file:", strK2, ", err:"), TAG);
             }
         }
         String strK3 = AbstractC0055b.k(packageName, ".ngpush.gcm");
@@ -1403,7 +1403,7 @@ public final class PushManagerImpl {
                     setSenderID("gcm", strOptString4);
                 }
             } catch (Exception e10) {
-                c0.z(e10, c0.k("parse config file:", strK3, ", err:"), TAG);
+                e.A(e10, e.j("parse config file:", strK3, ", err:"), TAG);
             }
         }
         String strK4 = AbstractC0055b.k(packageName, ".ngpush.honor");
@@ -1416,7 +1416,7 @@ public final class PushManagerImpl {
                 }
                 setAppID(PushConstantsImpl.HONOR, strOptString5);
             } catch (Exception e11) {
-                c0.z(e11, c0.k("parse config file:", strK4, ", err:"), TAG);
+                e.A(e11, e.j("parse config file:", strK4, ", err:"), TAG);
             }
         }
     }
@@ -1633,13 +1633,13 @@ public final class PushManagerImpl {
                         String unused2 = PushManagerImpl.access_key = jSONObject2.optJSONObject("data").optString("access_key");
                         PushSetting.setKeyVaule(PushManagerImpl.s_context, "token", PushManagerImpl.token);
                         PushSetting.setKeyVaule(PushManagerImpl.s_context, "access_key", PushManagerImpl.access_key);
-                        PushSetting.setKeyVaule(PushManagerImpl.s_context, b.f25274b, PushManagerImpl.type);
+                        PushSetting.setKeyVaule(PushManagerImpl.s_context, b.f24507b, PushManagerImpl.type);
                         PushLog.d(PushManagerImpl.TAG, "sendBroadcast Token to Mpay");
                         try {
                             a aVarA = a.a(PushManagerImpl.s_context);
                             Intent intent = new Intent(PushConstantsImpl.CLIENT_ACTION_MPAY_MESSAGE);
                             intent.setPackage(PushManagerImpl.s_context.getPackageName());
-                            intent.putExtra(b.f25274b, "token");
+                            intent.putExtra(b.f24507b, "token");
                             intent.putExtra("token", PushManagerImpl.token);
                             aVarA.b(intent);
                         } catch (Exception e8) {
@@ -1766,7 +1766,7 @@ public final class PushManagerImpl {
                 setPermissionPromptTimes(context, 1);
             }
         } catch (Exception e5) {
-            c0.z(e5, new StringBuilder("PushMangerImpl setDefaultPermissionPromptTimes e: "), TAG);
+            e.A(e5, new StringBuilder("PushMangerImpl setDefaultPermissionPromptTimes e: "), TAG);
         }
     }
 
@@ -1839,11 +1839,11 @@ public final class PushManagerImpl {
         PushSetting.setKeyVaule(s_context, "niepushAddr", str);
     }
 
-    public static void setNiepushMode(int i10) {
-        PushLog.i(TAG, "setNiepushMode, s_context:" + s_context + ", mode:" + i10);
+    public static void setNiepushMode(int i7) {
+        PushLog.i(TAG, "setNiepushMode, s_context:" + s_context + ", mode:" + i7);
         Context context = s_context;
         if (context != null) {
-            PushSetting.setNiepushMode2(context, i10);
+            PushSetting.setNiepushMode2(context, i7);
         }
     }
 
@@ -1873,16 +1873,16 @@ public final class PushManagerImpl {
         }
     }
 
-    public static void setPermissionPromptTimes(Context context, int i10) {
+    public static void setPermissionPromptTimes(Context context, int i7) {
         try {
-            Log.i(TAG, "PushMangerImpl setPermissionPromptTimes timesLimit=" + i10);
-            if (i10 > 0) {
-                PushSetting.setKeyVaule(context, NOTIFICATIONS_PROMPT_TIMES, String.valueOf(i10));
+            Log.i(TAG, "PushMangerImpl setPermissionPromptTimes timesLimit=" + i7);
+            if (i7 > 0) {
+                PushSetting.setKeyVaule(context, NOTIFICATIONS_PROMPT_TIMES, String.valueOf(i7));
             } else {
                 PushSetting.setKeyVaule(context, "notificationsPermission", "-2");
             }
         } catch (Exception e5) {
-            c0.z(e5, new StringBuilder("PushMangerImpl setPermissionPromptTimes e: "), TAG);
+            e.A(e5, new StringBuilder("PushMangerImpl setPermissionPromptTimes e: "), TAG);
         }
     }
 
@@ -2035,9 +2035,9 @@ public final class PushManagerImpl {
         }
     }
 
-    public static void setRepeatProtectInterval(int i10) {
+    public static void setRepeatProtectInterval(int i7) {
         if (s_initialized) {
-            com.netease.inner.pushclient.PushManager.getInstance().setRepeatProtectInterval(s_context, i10);
+            com.netease.inner.pushclient.PushManager.getInstance().setRepeatProtectInterval(s_context, i7);
         }
     }
 
@@ -2076,17 +2076,17 @@ public final class PushManagerImpl {
             MessageDigest messageDigest = MessageDigest.getInstance(HashUtil.Algorithm.MD5);
             char[] charArray = str.toCharArray();
             byte[] bArr = new byte[charArray.length];
-            for (int i10 = 0; i10 < charArray.length; i10++) {
-                bArr[i10] = (byte) charArray[i10];
+            for (int i7 = 0; i7 < charArray.length; i7++) {
+                bArr[i7] = (byte) charArray[i7];
             }
             byte[] bArrDigest = messageDigest.digest(bArr);
             StringBuffer stringBuffer = new StringBuffer();
             for (byte b4 : bArrDigest) {
-                int i11 = b4 & 255;
-                if (i11 < 16) {
+                int i10 = b4 & 255;
+                if (i10 < 16) {
                     stringBuffer.append("0");
                 }
-                stringBuffer.append(Integer.toHexString(i11));
+                stringBuffer.append(Integer.toHexString(i10));
             }
             return stringBuffer.toString();
         } catch (Exception e5) {

@@ -1,6 +1,6 @@
 .class public final Lc8/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/app/Application$ActivityLifecycleCallbacks;
@@ -15,7 +15,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroid/app/Application;LU3/m;LN9/v;)V
+.method public constructor <init>(Landroid/app/Application;LU3/m;LP9/q;)V
     .locals 0
 
     .line 1
@@ -23,7 +23,7 @@
 
     .line 2
     .line 3
-    invoke-static {p2, p3}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, p3}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -54,7 +54,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -70,7 +70,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -86,7 +86,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -109,7 +109,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -132,7 +132,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -141,7 +141,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -157,7 +157,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -178,7 +178,7 @@
 
     .line 12
     .line 13
-    check-cast v1, Lef/z0;
+    check-cast v1, Lgf/z0;
 
     .line 14
     .line 15
@@ -189,7 +189,7 @@
     const/4 v2, 0x0
 
     .line 18
-    invoke-virtual {v1, v2}, Lef/r0;->d(Ljava/util/concurrent/CancellationException;)V
+    invoke-virtual {v1, v2}, Lgf/r0;->d(Ljava/util/concurrent/CancellationException;)V
 
     .line 19
     .line 20
@@ -210,11 +210,11 @@
 
     .line 25
     .line 26
-    check-cast v1, Laf/d;
+    check-cast v1, Lcf/d;
 
     .line 27
     .line 28
-    iget-object v1, v1, Laf/d;->a:Ljava/lang/Object;
+    iget-object v1, v1, Lcf/d;->a:Ljava/lang/Object;
 
     .line 29
     .line 30
@@ -238,11 +238,11 @@
 
     .line 39
     .line 40
-    check-cast p1, Laf/d;
+    check-cast p1, Lcf/d;
 
     .line 41
     .line 42
-    invoke-static {}, La/a;->x()LZe/b;
+    invoke-static {}, Log/c;->M()Lbf/b;
 
     .line 43
     .line 44
@@ -250,7 +250,7 @@
     move-result-object v1
 
     .line 46
-    invoke-virtual {v1}, LZe/b;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Lbf/b;->toString()Ljava/lang/String;
 
     .line 47
     .line 48
@@ -258,7 +258,7 @@
     move-result-object v1
 
     .line 50
-    iput-object v1, p1, Laf/d;->a:Ljava/lang/Object;
+    iput-object v1, p1, Lcf/d;->a:Ljava/lang/Object;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -286,7 +286,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -315,7 +315,7 @@
 
     .line 16
     .line 17
-    check-cast v1, Lef/z0;
+    check-cast v1, Lgf/z0;
 
     .line 18
     .line 19
@@ -326,7 +326,7 @@
 
     .line 21
     .line 22
-    invoke-virtual {v1, v2}, Lef/r0;->d(Ljava/util/concurrent/CancellationException;)V
+    invoke-virtual {v1, v2}, Lgf/r0;->d(Ljava/util/concurrent/CancellationException;)V
 
     .line 23
     .line 24
@@ -347,23 +347,23 @@
 
     .line 29
     .line 30
-    sget-object v3, Lef/O;->a:Lmf/e;
+    sget-object v3, Lgf/O;->a:Lof/e;
 
     .line 31
     .line 32
-    sget-object v3, Lmf/d;->c:Lmf/d;
+    sget-object v3, Lof/d;->c:Lof/d;
 
     .line 33
     .line 34
-    new-instance v4, LW9/n;
+    new-instance v4, LZ9/K;
 
     .line 35
     .line 36
-    const/16 v5, 0x1b
+    const/16 v5, 0x10
 
     .line 37
     .line 38
-    invoke-direct {v4, p1, v2, v5}, LW9/n;-><init>(Ljava/lang/Object;LCe/d;I)V
+    invoke-direct {v4, p1, v2, v5}, LZ9/K;-><init>(Ljava/lang/Object;LEe/e;I)V
 
     .line 39
     .line 40
@@ -371,7 +371,7 @@
     const/4 v5, 0x2
 
     .line 42
-    invoke-static {v1, v3, v2, v4, v5}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {v1, v3, v2, v4, v5}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 43
     .line 44

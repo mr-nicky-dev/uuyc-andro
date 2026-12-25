@@ -1,6 +1,6 @@
 .class public final Lcom/netease/push/proto/nano/ClientSdkgate$RegisterRequest;
 .super Lcom/google/protobuf/a2;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/netease/push/proto/nano/ClientSdkgate$RegisterRequestOrBuilder;
@@ -1770,7 +1770,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 13
     .line 14
@@ -1856,7 +1856,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 13
     .line 14
@@ -1942,7 +1942,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 13
     .line 14
@@ -2059,7 +2059,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 13
     .line 14
@@ -2145,7 +2145,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 13
     .line 14
@@ -2259,7 +2259,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 13
     .line 14
@@ -2345,7 +2345,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 13
     .line 14
@@ -2431,7 +2431,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 13
     .line 14
@@ -2517,7 +2517,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 13
     .line 14
@@ -3132,7 +3132,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 13
     .line 14
@@ -3218,7 +3218,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 13
     .line 14

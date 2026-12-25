@@ -2,7 +2,7 @@ package com.vivo.push.model;
 
 import A0.AbstractC0055b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SubscribeAppInfo {
     public static final int SUBSCIRBE = 1;
@@ -11,10 +11,10 @@ public class SubscribeAppInfo {
     private String mName;
     private int mTargetStatus;
 
-    public SubscribeAppInfo(String str, int i10, int i11) {
+    public SubscribeAppInfo(String str, int i7, int i10) {
         this.mName = str;
-        this.mTargetStatus = i10;
-        this.mActualStatus = i11;
+        this.mTargetStatus = i7;
+        this.mActualStatus = i10;
     }
 
     public boolean equals(Object obj) {
@@ -53,16 +53,16 @@ public class SubscribeAppInfo {
         return (((str == null ? 0 : str.hashCode()) + 31) * 31) + this.mTargetStatus;
     }
 
-    public void setActualStatus(int i10) {
-        this.mActualStatus = i10;
+    public void setActualStatus(int i7) {
+        this.mActualStatus = i7;
     }
 
     public void setName(String str) {
         this.mName = str;
     }
 
-    public void setTargetStatus(int i10) {
-        this.mTargetStatus = i10;
+    public void setTargetStatus(int i7) {
+        this.mTargetStatus = i7;
     }
 
     public String toString() {

@@ -15,7 +15,7 @@ import org.bouncycastle.math.ec.ECPoint;
 public final class q {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final byte[] f30485a = "1234567812345678".getBytes();
+    private static final byte[] f29702a = "1234567812345678".getBytes();
 
     static {
         System.setProperty("org.bouncycastle.asn1.allow_unsafe_integer", "true");

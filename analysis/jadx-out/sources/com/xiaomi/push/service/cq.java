@@ -5,15 +5,15 @@ import android.os.Bundle;
 import android.os.Handler;
 import android.os.Message;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class cq extends Handler {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ XMPushService f32210a;
+    final /* synthetic */ XMPushService f31430a;
 
     public cq(XMPushService xMPushService) {
-        this.f32210a = xMPushService;
+        this.f31430a = xMPushService;
     }
 
     @Override // android.os.Handler
@@ -21,22 +21,22 @@ class cq extends Handler {
         super.handleMessage(message);
         if (message != null) {
             try {
-                int i10 = message.what;
-                if (i10 == 17) {
+                int i7 = message.what;
+                if (i7 == 17) {
                     Object obj = message.obj;
                     if (obj != null) {
-                        this.f32210a.onStart((Intent) obj, 1);
+                        this.f31430a.onStart((Intent) obj, 1);
                         return;
                     }
                     return;
                 }
-                if (i10 != 18) {
+                if (i7 != 18) {
                     return;
                 }
                 Message messageObtain = Message.obtain((Handler) null, 0);
                 messageObtain.what = 18;
                 Bundle bundle = new Bundle();
-                bundle.putString("xmsf_region", c.a(this.f32210a.getApplicationContext()).a());
+                bundle.putString("xmsf_region", c.a(this.f31430a.getApplicationContext()).a());
                 messageObtain.setData(bundle);
                 message.replyTo.send(messageObtain);
             } catch (Throwable unused) {

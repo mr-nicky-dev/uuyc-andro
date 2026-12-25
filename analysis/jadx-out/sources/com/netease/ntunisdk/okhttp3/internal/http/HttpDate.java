@@ -48,13 +48,13 @@ public final class HttpDate {
         synchronized (strArr) {
             try {
                 int length = strArr.length;
-                for (int i10 = 0; i10 < length; i10++) {
+                for (int i7 = 0; i7 < length; i7++) {
                     DateFormat[] dateFormatArr = BROWSER_COMPATIBLE_DATE_FORMATS;
-                    DateFormat simpleDateFormat = dateFormatArr[i10];
+                    DateFormat simpleDateFormat = dateFormatArr[i7];
                     if (simpleDateFormat == null) {
-                        simpleDateFormat = new SimpleDateFormat(BROWSER_COMPATIBLE_DATE_FORMAT_STRINGS[i10], Locale.US);
+                        simpleDateFormat = new SimpleDateFormat(BROWSER_COMPATIBLE_DATE_FORMAT_STRINGS[i7], Locale.US);
                         simpleDateFormat.setTimeZone(Util.UTC);
-                        dateFormatArr[i10] = simpleDateFormat;
+                        dateFormatArr[i7] = simpleDateFormat;
                     }
                     parsePosition.setIndex(0);
                     Date date2 = simpleDateFormat.parse(str, parsePosition);

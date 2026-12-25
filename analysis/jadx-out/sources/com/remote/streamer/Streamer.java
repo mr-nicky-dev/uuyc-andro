@@ -3,9 +3,10 @@ package com.remote.streamer;
 import A0.AbstractC0055b;
 import H.b;
 import com.remote.app.BlinkApplication;
-import p111ha.f;
+import p042ca.c;
+import p140ja.f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class Streamer {
     public static final int $stable = 0;
@@ -21,9 +22,9 @@ public final class Streamer {
     private static final String configFile;
 
     static {
-        String strH = b.h("streamer-config-", (String) p010aa.b.f17332m.getValue(), ".json");
+        String strH = b.h("streamer-config-", (String) c.f21793m.getValue(), ".json");
         STREAMER_CONFIG_FILE = strH;
-        BlinkApplication blinkApplication = f.f36994a;
+        BlinkApplication blinkApplication = f.f39818a;
         configFile = AbstractC0055b.k(f.c().concat("/streamer_config/"), strH);
     }
 

@@ -1,129 +1,32 @@
-.class public interface abstract Lha/a;
+.class public abstract Lha/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Landroid/app/Application$ActivityLifecycleCallbacks;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# virtual methods
-.method public onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
+# static fields
+.field public static final a:Lke/a;
 
-    .line 1
-    const-string p2, "activity"
 
-    .line 2
-    .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public onActivityDestroyed(Landroid/app/Activity;)V
+# direct methods
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    const-string v0, "activity"
+    const-string v0, "ApkMMKV"
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0}, Lke/b;->a(Ljava/lang/String;)Lke/a;
 
     .line 4
     .line 5
     .line 6
-    return-void
-.end method
-
-.method public onActivityPaused(Landroid/app/Activity;)V
-    .locals 1
-
-    .line 1
-    const-string v0, "activity"
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public onActivityResumed(Landroid/app/Activity;)V
-    .locals 1
-
-    .line 1
-    const-string v0, "activity"
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public onActivitySaveInstanceState(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 1
-
-    .line 1
-    const-string v0, "activity"
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    const-string p1, "outState"
+    move-result-object v0
 
     .line 7
+    sput-object v0, Lha/a;->a:Lke/a;
+
     .line 8
-    invoke-static {p2, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 9
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public onActivityStarted(Landroid/app/Activity;)V
-    .locals 1
-
-    .line 1
-    const-string v0, "activity"
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public onActivityStopped(Landroid/app/Activity;)V
-    .locals 1
-
-    .line 1
-    const-string v0, "activity"
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
     return-void
 .end method

@@ -1,68 +1,68 @@
 package r6;
 
-import Cf.AbstractC0279g;
+import Ef.AbstractC0456g;
 import android.view.View;
 import java.util.Iterator;
 import java.util.List;
-import p306v2.e0;
-import p306v2.t0;
+import p305v2.c0;
+import p305v2.r0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class e extends AbstractC0279g {
+public final class e extends AbstractC0456g {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final View f44594c;
+    public final View f44848c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f44595d;
+    public int f44849d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f44596e;
+    public int f44850e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final int[] f44597f;
+    public final int[] f44851f;
 
     public e(View view) {
         super(0);
-        this.f44597f = new int[2];
-        this.f44594c = view;
+        this.f44851f = new int[2];
+        this.f44848c = view;
     }
 
-    @Override // Cf.AbstractC0279g
-    public final void a(e0 e0Var) {
-        this.f44594c.setTranslationY(0.0f);
+    @Override // Ef.AbstractC0456g
+    public final void a(c0 c0Var) {
+        this.f44848c.setTranslationY(0.0f);
     }
 
-    @Override // Cf.AbstractC0279g
-    public final void b(e0 e0Var) {
-        View view = this.f44594c;
-        int[] iArr = this.f44597f;
+    @Override // Ef.AbstractC0456g
+    public final void b(c0 c0Var) {
+        View view = this.f44848c;
+        int[] iArr = this.f44851f;
         view.getLocationOnScreen(iArr);
-        this.f44595d = iArr[1];
+        this.f44849d = iArr[1];
     }
 
-    @Override // Cf.AbstractC0279g
-    public final t0 c(t0 t0Var, List list) {
+    @Override // Ef.AbstractC0456g
+    public final r0 c(r0 r0Var, List list) {
         Iterator it = list.iterator();
         while (it.hasNext()) {
-            e0 e0Var = (e0) it.next();
-            if ((e0Var.f47625a.d() & 8) != 0) {
-                this.f44594c.setTranslationY(p166l6.a.c(this.f44596e, e0Var.f47625a.c(), 0));
+            c0 c0Var = (c0) it.next();
+            if ((c0Var.f47693a.d() & 8) != 0) {
+                this.f44848c.setTranslationY(p165l6.a.c(this.f44850e, c0Var.f47693a.c(), 0));
                 break;
             }
         }
-        return t0Var;
+        return r0Var;
     }
 
-    @Override // Cf.AbstractC0279g
-    public final U3.e d(e0 e0Var, U3.e eVar) {
-        View view = this.f44594c;
-        int[] iArr = this.f44597f;
+    @Override // Ef.AbstractC0456g
+    public final U3.c d(c0 c0Var, U3.c cVar) {
+        View view = this.f44848c;
+        int[] iArr = this.f44851f;
         view.getLocationOnScreen(iArr);
-        int i10 = this.f44595d - iArr[1];
-        this.f44596e = i10;
-        view.setTranslationY(i10);
-        return eVar;
+        int i7 = this.f44849d - iArr[1];
+        this.f44850e = i7;
+        view.setTranslationY(i7);
+        return cVar;
     }
 }

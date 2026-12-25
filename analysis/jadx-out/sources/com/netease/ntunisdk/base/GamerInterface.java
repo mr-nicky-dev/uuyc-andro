@@ -7,7 +7,7 @@ import android.os.Bundle;
 import android.view.KeyEvent;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface GamerInterface {
     int DRPF(String str);
@@ -40,7 +40,7 @@ public interface GamerInterface {
 
     String getPlatform();
 
-    int getPropInt(String str, int i10);
+    int getPropInt(String str, int i7);
 
     String getPropStr(String str);
 
@@ -52,7 +52,7 @@ public interface GamerInterface {
 
     String getUserInfo(String str);
 
-    void handleOnActivityResult(int i10, int i11, Intent intent);
+    void handleOnActivityResult(int i7, int i10, Intent intent);
 
     void handleOnBackPressed();
 
@@ -60,7 +60,7 @@ public interface GamerInterface {
 
     void handleOnCreate(Bundle bundle);
 
-    boolean handleOnKeyDown(int i10, KeyEvent keyEvent);
+    boolean handleOnKeyDown(int i7, KeyEvent keyEvent);
 
     void handleOnLowMemory();
 
@@ -68,7 +68,7 @@ public interface GamerInterface {
 
     void handleOnPause();
 
-    void handleOnRequestPermissionsResult(int i10, String[] strArr, int[] iArr);
+    void handleOnRequestPermissionsResult(int i7, String[] strArr, int[] iArr);
 
     void handleOnRestart();
 
@@ -106,7 +106,7 @@ public interface GamerInterface {
 
     void ntCallbackSuccess(String str);
 
-    void ntCancelLocalNotification(int i10);
+    void ntCancelLocalNotification(int i7);
 
     boolean ntCheckArgs(ShareInfo shareInfo);
 
@@ -122,9 +122,9 @@ public interface GamerInterface {
 
     void ntConsume(OrderInfo orderInfo);
 
-    void ntCreateQRCode(String str, int i10, int i11, String str2);
+    void ntCreateQRCode(String str, int i7, int i10, String str2);
 
-    void ntCreateQRCode(String str, int i10, int i11, String str2, String str3);
+    void ntCreateQRCode(String str, int i7, int i10, String str2, String str3);
 
     void ntDeleteInviters(List<String> list);
 
@@ -192,7 +192,7 @@ public interface GamerInterface {
 
     void ntPresentQRCodeScanner();
 
-    void ntPresentQRCodeScanner(String str, int i10);
+    void ntPresentQRCodeScanner(String str, int i7);
 
     void ntQueryAvailablesInvitees();
 
@@ -214,7 +214,7 @@ public interface GamerInterface {
 
     void ntScannerQRCode(String str);
 
-    void ntSelectChannelOption(int i10);
+    void ntSelectChannelOption(int i7);
 
     void ntSendLocalNotification(String str);
 
@@ -252,71 +252,71 @@ public interface GamerInterface {
 
     void ntUpLoadUserInfo();
 
-    void ntUpdateAchievement(String str, int i10);
+    void ntUpdateAchievement(String str, int i7);
 
     void ntUpdateApi(String str, String str2);
 
-    void ntUpdateEvent(String str, int i10);
+    void ntUpdateEvent(String str, int i7);
 
     void ntUpdateRank(String str, double d9);
 
-    void ntVerifyMobile(int i10);
+    void ntVerifyMobile(int i7);
 
     void ntVerifyOrder();
 
     void ntvGenericFunctionCall(String str);
 
-    void setCodeScannerListener(OnCodeScannerListener onCodeScannerListener, int i10);
+    void setCodeScannerListener(OnCodeScannerListener onCodeScannerListener, int i7);
 
-    void setConnectListener(OnConnectListener onConnectListener, int i10);
+    void setConnectListener(OnConnectListener onConnectListener, int i7);
 
-    void setContinueListener(OnContinueListener onContinueListener, int i10);
+    void setContinueListener(OnContinueListener onContinueListener, int i7);
 
-    void setControllerListener(OnControllerListener onControllerListener, int i10);
+    void setControllerListener(OnControllerListener onControllerListener, int i7);
 
     void setDebugMode(boolean z);
 
-    void setExitListener(OnExitListener onExitListener, int i10);
+    void setExitListener(OnExitListener onExitListener, int i7);
 
-    void setExtendFuncListener(OnExtendFuncListener onExtendFuncListener, int i10);
+    void setExtendFuncListener(OnExtendFuncListener onExtendFuncListener, int i7);
 
     void setGlView(GLSurfaceView gLSurfaceView);
 
-    void setLoginListener(OnLoginDoneListener onLoginDoneListener, int i10);
+    void setLoginListener(OnLoginDoneListener onLoginDoneListener, int i7);
 
-    void setLogoutListener(OnLogoutDoneListener onLogoutDoneListener, int i10);
+    void setLogoutListener(OnLogoutDoneListener onLogoutDoneListener, int i7);
 
-    void setOnProtocolFinishListener(OnProtocolFinishListener onProtocolFinishListener, int i10);
+    void setOnProtocolFinishListener(OnProtocolFinishListener onProtocolFinishListener, int i7);
 
-    void setOrderListener(OnOrderCheckListener onOrderCheckListener, int i10);
+    void setOrderListener(OnOrderCheckListener onOrderCheckListener, int i7);
 
-    void setPropInt(String str, int i10);
+    void setPropInt(String str, int i7);
 
     void setPropStr(String str, String str2);
 
-    void setPushListener(OnPushListener onPushListener, int i10);
+    void setPushListener(OnPushListener onPushListener, int i7);
 
-    void setQRCodeListener(OnQRCodeListener onQRCodeListener, int i10);
+    void setQRCodeListener(OnQRCodeListener onQRCodeListener, int i7);
 
-    void setQueryFriendListener(QueryFriendListener queryFriendListener, int i10);
+    void setQueryFriendListener(QueryFriendListener queryFriendListener, int i7);
 
-    void setQueryRankListener(QueryRankListener queryRankListener, int i10);
+    void setQueryRankListener(QueryRankListener queryRankListener, int i7);
 
-    void setQuerySkuDetailsListener(OnQuerySkuDetailsListener onQuerySkuDetailsListener, int i10);
+    void setQuerySkuDetailsListener(OnQuerySkuDetailsListener onQuerySkuDetailsListener, int i7);
 
-    void setQuestListener(OnQuestListener onQuestListener, int i10);
+    void setQuestListener(OnQuestListener onQuestListener, int i7);
 
-    void setReceiveMsgListener(OnReceiveMsgListener onReceiveMsgListener, int i10);
+    void setReceiveMsgListener(OnReceiveMsgListener onReceiveMsgListener, int i7);
 
-    void setShareListener(OnShareListener onShareListener, int i10);
+    void setShareListener(OnShareListener onShareListener, int i7);
 
-    void setShowViewListener(OnShowViewListener onShowViewListener, int i10);
+    void setShowViewListener(OnShowViewListener onShowViewListener, int i7);
 
-    void setStartupListener(OnStartupListener onStartupListener, int i10);
+    void setStartupListener(OnStartupListener onStartupListener, int i7);
 
     void setUserInfo(String str, String str2);
 
-    void setVerifyListener(OnVerifyListener onVerifyListener, int i10);
+    void setVerifyListener(OnVerifyListener onVerifyListener, int i7);
 
-    void setWebViewListener(OnWebViewListener onWebViewListener, int i10);
+    void setWebViewListener(OnWebViewListener onWebViewListener, int i7);
 }

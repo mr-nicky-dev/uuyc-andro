@@ -1,21 +1,21 @@
 package p001a0;
 
 import A0.AbstractC0055b;
-import Oe.k;
+import Qe.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class G {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Float f16693a;
+    public final Float f17193a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public InterfaceC1039v f16694b;
+    public InterfaceC1056v f17194b;
 
-    public G(Float f10, InterfaceC1039v interfaceC1039v) {
-        this.f16693a = f10;
-        this.f16694b = interfaceC1039v;
+    public G(Float f10, InterfaceC1056v interfaceC1056v) {
+        this.f17193a = f10;
+        this.f17194b = interfaceC1056v;
     }
 
     public final boolean equals(Object obj) {
@@ -26,10 +26,10 @@ public final class G {
             return false;
         }
         G g10 = (G) obj;
-        return g10.f16693a.equals(this.f16693a) && k.a(g10.f16694b, this.f16694b);
+        return g10.f17193a.equals(this.f17193a) && k.a(g10.f17194b, this.f17194b);
     }
 
     public final int hashCode() {
-        return this.f16694b.hashCode() + AbstractC0055b.b(0, this.f16693a.hashCode() * 31, 31);
+        return this.f17194b.hashCode() + AbstractC0055b.b(0, this.f17193a.hashCode() * 31, 31);
     }
 }

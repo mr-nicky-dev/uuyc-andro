@@ -13,9 +13,9 @@ import android.widget.ScrollView;
 import android.widget.TextView;
 import com.sensorsdata.analytics.android.autotrack.aop.SensorsDataAutoTrackHelper;
 import com.sensorsdata.analytics.android.sdk.SensorsDataInstrumented;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class CommonUI {
     private static final String NAMESPACE_PREFIX = "ntunisdk_common_";
@@ -26,11 +26,11 @@ public class CommonUI {
     private Button successBtn;
     private TextView valuesCheckTV;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface UICallback {
-        void fail(int i10, String str);
+        void fail(int i7, String str);
 
-        void success(int i10, String str);
+        void success(int i7, String str);
     }
 
     public CommonUI(Context context) {
@@ -49,7 +49,7 @@ public class CommonUI {
     }
 
     public static int getResourceId(Context context, String str, String str2) {
-        return context.getResources().getIdentifier(AbstractC2594p.d(NAMESPACE_PREFIX, str), str2, context.getPackageName());
+        return context.getResources().getIdentifier(AbstractC2552p.d(NAMESPACE_PREFIX, str), str2, context.getPackageName());
     }
 
     public static int getStrResourceId(Context context, String str) {

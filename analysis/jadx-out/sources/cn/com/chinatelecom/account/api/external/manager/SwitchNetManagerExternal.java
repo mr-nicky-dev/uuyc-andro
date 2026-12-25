@@ -89,8 +89,8 @@ public class SwitchNetManagerExternal implements ISwitchNetExternal {
             if (iCompareTo != 0) {
                 cls.getMethod("startUsingNetworkFeature", cls2, String.class).invoke(connectivityManager, 0, "enableHIPRI");
                 try {
-                    int i10 = DELAY_CHECK / 500;
-                    for (int i11 = 0; i11 < i10 && connectivityManager.getNetworkInfo(5).getState().compareTo(NetworkInfo.State.CONNECTED) != 0; i11++) {
+                    int i7 = DELAY_CHECK / 500;
+                    for (int i10 = 0; i10 < i7 && connectivityManager.getNetworkInfo(5).getState().compareTo(NetworkInfo.State.CONNECTED) != 0; i10++) {
                         Thread.sleep(500L);
                     }
                 } catch (Throwable th) {
@@ -149,9 +149,9 @@ public class SwitchNetManagerExternal implements ISwitchNetExternal {
         }
     }
 
-    public SwitchNetManagerExternal(Context context, int i10) {
+    public SwitchNetManagerExternal(Context context, int i7) {
         this.context = context;
-        DELAY_CHECK = i10;
+        DELAY_CHECK = i7;
     }
 
     @Override // cn.com.chinatelecom.account.api.external.manager.ISwitchNetExternal

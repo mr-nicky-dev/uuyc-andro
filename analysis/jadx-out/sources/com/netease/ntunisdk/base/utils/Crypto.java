@@ -20,7 +20,7 @@ import javax.crypto.Mac;
 import javax.crypto.spec.IvParameterSpec;
 import javax.crypto.spec.SecretKeySpec;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Crypto {
     private static final String TAG = "UniSDK_Crypto";
@@ -53,27 +53,27 @@ public class Crypto {
 
     public static byte[] append(byte[] bArr, byte[] bArr2) {
         byte[] bArr3 = new byte[bArr.length + bArr2.length];
-        for (int i10 = 0; i10 < bArr.length; i10++) {
-            bArr3[i10] = bArr[i10];
+        for (int i7 = 0; i7 < bArr.length; i7++) {
+            bArr3[i7] = bArr[i7];
         }
-        for (int i11 = 0; i11 < bArr2.length; i11++) {
-            bArr3[bArr.length + i11] = bArr2[i11];
+        for (int i10 = 0; i10 < bArr2.length; i10++) {
+            bArr3[bArr.length + i10] = bArr2[i10];
         }
         return bArr3;
     }
 
-    private static byte[] blockCipher(Cipher cipher, byte[] bArr, int i10) throws BadPaddingException, IllegalBlockSizeException {
-        int i11 = 0;
+    private static byte[] blockCipher(Cipher cipher, byte[] bArr, int i7) throws BadPaddingException, IllegalBlockSizeException {
+        int i10 = 0;
         byte[] bArrAppend = new byte[0];
         int blockSize = cipher.getBlockSize();
         int length = bArr.length;
-        while (i11 < length) {
-            int i12 = i11 + blockSize;
-            if (i12 > length) {
-                i12 = length;
+        while (i10 < length) {
+            int i11 = i10 + blockSize;
+            if (i11 > length) {
+                i11 = length;
             }
-            bArrAppend = append(bArrAppend, cipher.doFinal(StrUtil.copyOfRange(bArr, i11, i12)));
-            i11 = i12;
+            bArrAppend = append(bArrAppend, cipher.doFinal(StrUtil.copyOfRange(bArr, i10, i11)));
+            i10 = i11;
         }
         return bArrAppend;
     }
@@ -81,12 +81,12 @@ public class Crypto {
     private static String byteArrayToHex(byte[] bArr) {
         char[] cArr = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'};
         char[] cArr2 = new char[bArr.length * 2];
-        int i10 = 0;
+        int i7 = 0;
         for (byte b4 : bArr) {
-            int i11 = i10 + 1;
-            cArr2[i10] = cArr[(b4 >>> 4) & 15];
-            i10 += 2;
-            cArr2[i11] = cArr[b4 & 15];
+            int i10 = i7 + 1;
+            cArr2[i7] = cArr[(b4 >>> 4) & 15];
+            i7 += 2;
+            cArr2[i10] = cArr[b4 & 15];
         }
         return new String(cArr2);
     }

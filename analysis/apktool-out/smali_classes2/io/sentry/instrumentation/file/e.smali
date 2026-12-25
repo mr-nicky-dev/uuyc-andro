@@ -1,6 +1,6 @@
 .class public final Lio/sentry/instrumentation/file/e;
 .super Ljava/io/FileInputStream;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -10,11 +10,11 @@
 
 
 # direct methods
-.method public constructor <init>(Ljd/d;)V
+.method public constructor <init>(Lld/d;)V
     .locals 4
 
     .line 4
-    iget-object v0, p1, Ljd/d;->c:Ljava/lang/Object;
+    iget-object v0, p1, Lld/d;->c:Ljava/lang/Object;
 
     check-cast v0, Ljava/io/FileInputStream;
 
@@ -32,15 +32,15 @@
     .line 7
     new-instance v1, Lio/sentry/instrumentation/file/b;
 
-    iget-object v2, p1, Ljd/d;->b:Ljava/lang/Object;
+    iget-object v2, p1, Lld/d;->b:Ljava/lang/Object;
 
     check-cast v2, Lio/sentry/g0;
 
-    iget-object v3, p1, Ljd/d;->a:Ljava/lang/Object;
+    iget-object v3, p1, Lld/d;->a:Ljava/lang/Object;
 
     check-cast v3, Ljava/io/File;
 
-    iget-object p1, p1, Ljd/d;->d:Ljava/lang/Object;
+    iget-object p1, p1, Lld/d;->d:Ljava/lang/Object;
 
     check-cast p1, Lio/sentry/o2;
 
@@ -64,7 +64,7 @@
     throw p1
 .end method
 
-.method public constructor <init>(Ljd/d;Ljava/io/FileDescriptor;)V
+.method public constructor <init>(Lld/d;Ljava/io/FileDescriptor;)V
     .locals 3
 
     .line 1
@@ -73,15 +73,15 @@
     .line 2
     new-instance p2, Lio/sentry/instrumentation/file/b;
 
-    iget-object v0, p1, Ljd/d;->b:Ljava/lang/Object;
+    iget-object v0, p1, Lld/d;->b:Ljava/lang/Object;
 
     check-cast v0, Lio/sentry/g0;
 
-    iget-object v1, p1, Ljd/d;->a:Ljava/lang/Object;
+    iget-object v1, p1, Lld/d;->a:Ljava/lang/Object;
 
     check-cast v1, Ljava/io/File;
 
-    iget-object v2, p1, Ljd/d;->d:Ljava/lang/Object;
+    iget-object v2, p1, Lld/d;->d:Ljava/lang/Object;
 
     check-cast v2, Lio/sentry/o2;
 
@@ -90,7 +90,7 @@
     iput-object p2, p0, Lio/sentry/instrumentation/file/e;->b:Lio/sentry/instrumentation/file/b;
 
     .line 3
-    iget-object p1, p1, Ljd/d;->c:Ljava/lang/Object;
+    iget-object p1, p1, Lld/d;->c:Ljava/lang/Object;
 
     check-cast p1, Ljava/io/FileInputStream;
 
@@ -99,7 +99,7 @@
     return-void
 .end method
 
-.method public static c(Ljava/io/File;Ljava/io/FileInputStream;)Ljd/d;
+.method public static c(Ljava/io/File;Ljava/io/FileInputStream;)Lld/d;
     .locals 3
 
     .line 1
@@ -186,7 +186,7 @@
     .line 38
     .line 39
     :cond_2
-    new-instance v1, Ljd/d;
+    new-instance v1, Lld/d;
 
     .line 40
     .line 41
@@ -206,7 +206,7 @@
     move-result-object v2
 
     .line 49
-    invoke-direct {v1, p0, v0, p1, v2}, Ljd/d;-><init>(Ljava/io/File;Lio/sentry/g0;Ljava/io/FileInputStream;Lio/sentry/o2;)V
+    invoke-direct {v1, p0, v0, p1, v2}, Lld/d;-><init>(Ljava/io/File;Lio/sentry/g0;Ljava/io/FileInputStream;Lio/sentry/o2;)V
 
     .line 50
     .line 51

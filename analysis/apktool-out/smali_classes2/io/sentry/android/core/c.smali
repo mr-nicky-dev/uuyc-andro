@@ -1,6 +1,6 @@
 .class public final synthetic Lio/sentry/android/core/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,13 +9,13 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lu/M;
+.field public final synthetic b:Lu/N;
 
 .field public final synthetic c:Landroid/app/Activity;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lu/M;Landroid/app/Activity;I)V
+.method public synthetic constructor <init>(Lu/N;Landroid/app/Activity;I)V
     .locals 0
 
     .line 1
@@ -23,7 +23,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lio/sentry/android/core/c;->b:Lu/M;
+    iput-object p1, p0, Lio/sentry/android/core/c;->b:Lu/N;
 
     .line 4
     .line 5
@@ -54,11 +54,11 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lio/sentry/android/core/c;->b:Lu/M;
+    iget-object v0, p0, Lio/sentry/android/core/c;->b:Lu/N;
 
     .line 7
     .line 8
-    iget-object v0, v0, Lu/M;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lu/N;->a:Ljava/lang/Object;
 
     .line 9
     .line 10
@@ -158,11 +158,11 @@
 
     .line 57
     :pswitch_0
-    iget-object v0, p0, Lio/sentry/android/core/c;->b:Lu/M;
+    iget-object v0, p0, Lio/sentry/android/core/c;->b:Lu/N;
 
     .line 58
     .line 59
-    iget-object v0, v0, Lu/M;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lu/N;->a:Ljava/lang/Object;
 
     .line 60
     .line 61

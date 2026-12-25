@@ -1,101 +1,100 @@
 package C0;
 
-import B1.AbstractC0149s;
-
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class d0 extends Ee.i implements Ne.f {
+public final class d0 extends Ge.j implements Pe.d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f3206a;
+    public final /* synthetic */ int f2930a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ C0266t f3207b;
+    public int f2931b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ String f3208c;
-
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ long f3209d;
-
-    /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ B1.Z f3210e;
-
-    /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final /* synthetic */ g0 f3211f;
-
-    /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final /* synthetic */ p004a3.E f3212g;
+    public final /* synthetic */ m0 f2932c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public d0(C0266t c0266t, String str, long j, B1.Z z, g0 g0Var, p004a3.E e5, Ce.d dVar) {
-        super(2, dVar);
-        this.f3207b = c0266t;
-        this.f3208c = str;
-        this.f3209d = j;
-        this.f3210e = z;
-        this.f3211f = g0Var;
-        this.f3212g = e5;
+    public /* synthetic */ d0(m0 m0Var, Ee.e eVar, int i7) {
+        super(1, eVar);
+        this.f2930a = i7;
+        this.f2932c = m0Var;
     }
 
-    @Override // Ee.a
-    public final Ce.d create(Object obj, Ce.d dVar) {
-        return new d0(this.f3207b, this.f3208c, this.f3209d, this.f3210e, this.f3211f, this.f3212g, dVar);
+    @Override // Ge.a
+    public final Ee.e create(Ee.e eVar) {
+        switch (this.f2930a) {
+            case 0:
+                return new d0(this.f2932c, eVar, 0);
+            default:
+                return new d0(this.f2932c, eVar, 1);
+        }
     }
 
-    @Override // Ne.f
-    public final Object invoke(Object obj, Object obj2) {
-        return ((d0) create((ef.B) obj, (Ce.d) obj2)).invokeSuspend(p357ye.A.f48718a);
+    @Override // Pe.d
+    public final Object f(Object obj) {
+        Ee.e eVar = (Ee.e) obj;
+        switch (this.f2930a) {
+            case 0:
+                break;
+        }
+        return ((d0) create(eVar)).invokeSuspend(Ae.C.f1672a);
     }
 
-    /* JADX WARN: Code duplicated, block: B:13:0x0031  */
-    @Override // Ee.a
+    @Override // Ge.a
     public final Object invokeSuspend(Object obj) {
-        De.a aVar = De.a.f4909a;
-        int i10 = this.f3206a;
-        String str = this.f3208c;
-        if (i10 == 0) {
-            p179m5.b.R(obj);
-            this.f3206a = 1;
-            C0266t c0266t = this.f3207b;
-            c0266t.getClass();
-            if (str.length() == 0) {
-                obj = null;
-            } else {
-                long j = this.f3209d;
-                if (B1.Z.c(j)) {
-                    obj = null;
-                } else {
-                    obj = ef.D.R(c0266t.f3322a, new A0.g(c0266t, new C0265s(str, j, c0266t, null), (Ce.d) null), this);
+        switch (this.f2930a) {
+            case 0:
+                Fe.a aVar = Fe.a.f6699a;
+                int i7 = this.f2931b;
+                m0 m0Var = this.f2932c;
+                if (i7 != 0) {
+                    if (i7 == 1) {
+                        Y4.b.P(obj);
+                    } else {
+                        if (i7 != 2) {
+                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+                        }
+                        Y4.b.P(obj);
+                    }
+                    return Ae.C.f1672a;
                 }
-            }
-            if (obj == aVar) {
-                return aVar;
-            }
-        } else {
-            if (i10 != 1) {
-                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
-            }
-            p179m5.b.R(obj);
-        }
-        B1.Z z = (B1.Z) obj;
-        p357ye.A a10 = p357ye.A.f48718a;
-        if (z != null) {
-            long j10 = z.f2114a;
-            int i11 = (int) (j10 >> 32);
-            p004a3.E e5 = this.f3212g;
-            e5.c(i11);
-            int i12 = (int) (j10 & 4294967295L);
-            e5.c(i12);
-            long jB = AbstractC0149s.b(i11, i12);
-            if (!B1.Z.a(jB, this.f3210e)) {
-                g0 g0Var = this.f3211f;
-                if (Oe.k.a(g0Var.o().f6263a.f2141b, str) && e5 == g0Var.f3233b) {
-                    g0Var.f3234c.e(g0.g(g0Var.o().f6263a, jB));
-                    g0Var.f3251v = new B1.Z(jB);
+                Y4.b.P(obj);
+                this.f2931b = 1;
+                if (m0Var.t(this) == aVar) {
+                    return aVar;
                 }
-            }
+                this.f2931b = 2;
+                if (m0.b(m0Var, this) == aVar) {
+                    return aVar;
+                }
+                return Ae.C.f1672a;
+            default:
+                Fe.a aVar2 = Fe.a.f6699a;
+                int i10 = this.f2931b;
+                m0 m0Var2 = this.f2932c;
+                if (i10 != 0) {
+                    if (i10 == 1) {
+                        Y4.b.P(obj);
+                    } else {
+                        if (i10 != 2) {
+                            throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+                        }
+                        Y4.b.P(obj);
+                    }
+                    m0Var2.f2991A = true;
+                    return Ae.C.f1672a;
+                }
+                Y4.b.P(obj);
+                this.f2931b = 1;
+                if (m0Var2.t(this) == aVar2) {
+                    return aVar2;
+                }
+                this.f2931b = 2;
+                if (m0.b(m0Var2, this) == aVar2) {
+                    return aVar2;
+                }
+                m0Var2.f2991A = true;
+                return Ae.C.f1672a;
         }
-        return a10;
     }
 }

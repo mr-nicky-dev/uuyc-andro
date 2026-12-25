@@ -1,13 +1,13 @@
 package com.huawei.hms.support.api.entity.core;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface CommonCode {
     public static final int ERROR = 1;
     public static final int OK = 0;
     public static final int UNBIND_SERVICE = 11;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface ErrorCode {
         public static final int ARGUMENTS_INVALID = 907135000;
         public static final int CLIENT_API_INVALID = 907135003;
@@ -19,14 +19,14 @@ public interface CommonCode {
         public static final int SESSION_INVALID = 907135006;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface Resolution {
         public static final String HAS_RESOLUTION = "hasContextResolution";
         public static final String HAS_RESOLUTION_FROM_APK = "intent";
         public static final String HAS_RESOLUTION_INSTALL_APK = "installHMS";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface StatusCode {
         public static final int API_CLIENT_EXPIRED = 1001;
         public static final int API_UNAVAILABLE = 1000;

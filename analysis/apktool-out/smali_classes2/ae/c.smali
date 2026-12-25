@@ -1,166 +1,266 @@
-.class public final Lae/c;
-.super Landroid/text/style/ClickableSpan;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final synthetic Lae/c;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
-
-# static fields
-.field public static final synthetic e:I
+# interfaces
+.implements LPe/a;
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final synthetic a:I
 
-.field public final b:I
-
-.field public c:Lae/b;
-
-.field public d:J
+.field public final synthetic b:Lcom/remote/widget/floatwindow/FloatingEdgeView;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;ILae/b;)V
-    .locals 1
+.method public synthetic constructor <init>(Lcom/remote/widget/floatwindow/FloatingEdgeView;I)V
+    .locals 0
 
     .line 1
-    const-string v0, "url"
+    iput p2, p0, Lae/c;->a:I
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iput-object p1, p0, Lae/c;->b:Lcom/remote/widget/floatwindow/FloatingEdgeView;
 
     .line 4
     .line 5
-    .line 6
-    invoke-direct {p0}, Landroid/text/style/ClickableSpan;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    .line 9
-    iput-object p1, p0, Lae/c;->a:Ljava/lang/String;
-
-    .line 10
-    .line 11
-    iput p2, p0, Lae/c;->b:I
-
-    .line 12
-    .line 13
-    iput-object p3, p0, Lae/c;->c:Lae/b;
-
-    .line 14
-    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
+.method public final invoke()Ljava/lang/Object;
     .locals 4
 
     .line 1
-    const-string v0, "widget"
+    iget v0, p0, Lae/c;->a:I
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object v1, p0, Lae/c;->b:Lcom/remote/widget/floatwindow/FloatingEdgeView;
 
     .line 4
     .line 5
-    .line 6
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    packed-switch v0, :pswitch_data_0
 
+    .line 6
     .line 7
     .line 8
-    .line 9
-    move-result-wide v0
+    sget v0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->F:I
 
+    .line 9
     .line 10
-    iget-wide v2, p0, Lae/c;->d:J
+    new-instance v0, La0/n0;
 
     .line 11
     .line 12
-    sub-long/2addr v0, v2
+    const/16 v2, 0xf
 
     .line 13
-    const-wide/16 v2, 0x1f4
-
     .line 14
-    .line 15
-    cmp-long v0, v0, v2
+    invoke-direct {v0, v2}, La0/n0;-><init>(I)V
 
+    .line 15
     .line 16
     .line 17
-    if-ltz v0, :cond_1
+    new-instance v2, LSd/c;
 
     .line 18
     .line 19
-    iget-object v0, p0, Lae/c;->c:Lae/b;
+    const/4 v3, 0x6
 
     .line 20
-    .line 21
-    if-eqz v0, :cond_0
+    invoke-direct {v2, v3}, LSd/c;-><init>(I)V
 
+    .line 21
     .line 22
     .line 23
-    iget-object v1, p0, Lae/c;->a:Ljava/lang/String;
+    new-instance v3, Lae/h;
 
     .line 24
     .line 25
-    invoke-interface {v0, p1, v1}, Lae/b;->d(Landroid/view/View;Ljava/lang/String;)V
+    invoke-direct {v3, v0, v2, v1}, Lae/h;-><init>(LPe/d;LPe/f;Lcom/remote/widget/floatwindow/FloatingEdgeView;)V
 
     .line 26
     .line 27
     .line 28
-    :cond_0
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    return-object v3
 
     .line 29
+    :pswitch_0
+    sget v0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->F:I
+
     .line 30
     .line 31
-    move-result-wide v0
+    new-instance v0, La0/n0;
 
     .line 32
-    iput-wide v0, p0, Lae/c;->d:J
-
     .line 33
-    .line 34
-    :cond_1
-    invoke-static {p1}, Lcom/sensorsdata/analytics/android/autotrack/aop/SensorsDataAutoTrackHelper;->trackViewOnClick(Landroid/view/View;)V
+    const/16 v2, 0xc
 
+    .line 34
     .line 35
+    invoke-direct {v0, v2}, La0/n0;-><init>(I)V
+
     .line 36
     .line 37
-    return-void
-.end method
+    .line 38
+    new-instance v2, LSd/c;
 
-.method public final updateDrawState(Landroid/text/TextPaint;)V
-    .locals 1
+    .line 39
+    .line 40
+    const/4 v3, 0x3
 
-    .line 1
-    const-string v0, "ds"
+    .line 41
+    invoke-direct {v2, v3}, LSd/c;-><init>(I)V
 
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 42
+    .line 43
+    .line 44
+    new-instance v3, Lae/h;
 
-    .line 4
-    .line 5
-    .line 6
-    iget v0, p0, Lae/c;->b:I
+    .line 45
+    .line 46
+    invoke-direct {v3, v0, v2, v1}, Lae/h;-><init>(LPe/d;LPe/f;Lcom/remote/widget/floatwindow/FloatingEdgeView;)V
 
-    .line 7
-    .line 8
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setColor(I)V
+    .line 47
+    .line 48
+    .line 49
+    return-object v3
 
-    .line 9
-    .line 10
-    .line 11
-    const/4 v0, 0x0
+    .line 50
+    :pswitch_1
+    sget v0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->F:I
 
-    .line 12
-    invoke-virtual {p1, v0}, Landroid/graphics/Paint;->setUnderlineText(Z)V
+    .line 51
+    .line 52
+    new-instance v0, La0/n0;
 
-    .line 13
-    .line 14
-    .line 15
-    return-void
+    .line 53
+    .line 54
+    const/16 v2, 0xe
+
+    .line 55
+    .line 56
+    invoke-direct {v0, v2}, La0/n0;-><init>(I)V
+
+    .line 57
+    .line 58
+    .line 59
+    new-instance v2, LSd/c;
+
+    .line 60
+    .line 61
+    const/4 v3, 0x5
+
+    .line 62
+    invoke-direct {v2, v3}, LSd/c;-><init>(I)V
+
+    .line 63
+    .line 64
+    .line 65
+    new-instance v3, Lae/h;
+
+    .line 66
+    .line 67
+    invoke-direct {v3, v0, v2, v1}, Lae/h;-><init>(LPe/d;LPe/f;Lcom/remote/widget/floatwindow/FloatingEdgeView;)V
+
+    .line 68
+    .line 69
+    .line 70
+    return-object v3
+
+    .line 71
+    :pswitch_2
+    sget v0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->F:I
+
+    .line 72
+    .line 73
+    new-instance v0, La0/n0;
+
+    .line 74
+    .line 75
+    const/16 v2, 0xd
+
+    .line 76
+    .line 77
+    invoke-direct {v0, v2}, La0/n0;-><init>(I)V
+
+    .line 78
+    .line 79
+    .line 80
+    new-instance v2, LSd/c;
+
+    .line 81
+    .line 82
+    const/4 v3, 0x4
+
+    .line 83
+    invoke-direct {v2, v3}, LSd/c;-><init>(I)V
+
+    .line 84
+    .line 85
+    .line 86
+    new-instance v3, Lae/h;
+
+    .line 87
+    .line 88
+    invoke-direct {v3, v0, v2, v1}, Lae/h;-><init>(LPe/d;LPe/f;Lcom/remote/widget/floatwindow/FloatingEdgeView;)V
+
+    .line 89
+    .line 90
+    .line 91
+    return-object v3
+
+    .line 92
+    :pswitch_3
+    iget-object v0, v1, Lcom/remote/widget/floatwindow/FloatingEdgeView;->u:Lae/d;
+
+    .line 93
+    .line 94
+    if-eqz v0, :cond_0
+
+    .line 95
+    .line 96
+    check-cast v0, Lu/G;
+
+    .line 97
+    .line 98
+    iget-object v0, v0, Lu/G;->b:Ljava/lang/Object;
+
+    .line 99
+    .line 100
+    check-cast v0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;
+
+    .line 101
+    .line 102
+    invoke-static {v0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->x(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;)V
+
+    .line 103
+    .line 104
+    .line 105
+    :cond_0
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 106
+    .line 107
+    return-object v0
+
+    .line 108
+    nop
+
+    .line 109
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

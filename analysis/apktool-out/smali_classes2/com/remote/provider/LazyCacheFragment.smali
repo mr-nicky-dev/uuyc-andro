@@ -1,6 +1,6 @@
 .class public abstract Lcom/remote/provider/LazyCacheFragment;
 .super Lcom/remote/provider/BlinkFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -32,7 +32,7 @@
 
 
 # virtual methods
-.method public final l()V
+.method public final k()V
     .locals 3
 
     .line 1
@@ -68,7 +68,7 @@
 
     .line 16
     .line 17
-    invoke-virtual {p0}, Lcom/remote/provider/LazyCacheFragment;->q()V
+    invoke-virtual {p0}, Lcom/remote/provider/LazyCacheFragment;->n()V
 
     .line 18
     .line 19
@@ -77,14 +77,14 @@
 
     .line 21
     :cond_0
-    new-instance v1, LB9/S0;
+    new-instance v1, LC9/K0;
 
     .line 22
     .line 23
     const/4 v2, 0x7
 
     .line 24
-    invoke-direct {v1, v2, p0}, LB9/S0;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p0}, LC9/K0;-><init>(ILjava/lang/Object;)V
 
     .line 25
     .line 26
@@ -98,7 +98,96 @@
     return-void
 .end method
 
-.method public abstract m()Landroid/view/View;
+.method public abstract l()Landroid/view/View;
+.end method
+
+.method public final n()V
+    .locals 6
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 7
+    .line 8
+    .line 9
+    const-string v1, ", onUpdatePadContent"
+
+    .line 10
+    .line 11
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 12
+    .line 13
+    .line 14
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v0
+
+    .line 18
+    const-string v1, "tag"
+
+    .line 19
+    .line 20
+    iget-object v2, p0, Lcom/remote/provider/LazyCacheFragment;->g:Ljava/lang/String;
+
+    .line 21
+    .line 22
+    invoke-static {v2, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 23
+    .line 24
+    .line 25
+    const-string v1, "message"
+
+    .line 26
+    .line 27
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 28
+    .line 29
+    .line 30
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
+
+    .line 31
+    .line 32
+    const-string v3, "]["
+
+    .line 33
+    .line 34
+    const-string v4, "]"
+
+    .line 35
+    .line 36
+    const-string v5, "["
+
+    .line 37
+    .line 38
+    invoke-static {v5, v1, v3, v2, v4}, Lu/p;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object v1
+
+    .line 42
+    invoke-static {v1, v0}, Lcom/tencent/mars/xlog/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 43
+    .line 44
+    .line 45
+    return-void
 .end method
 
 .method public final onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
@@ -109,7 +198,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -170,7 +259,7 @@
 
     .line 7
     .line 8
-    invoke-static {v0}, Lba/n;->t(Landroid/view/View;)V
+    invoke-static {v0}, Lda/o;->t(Landroid/view/View;)V
 
     .line 9
     .line 10
@@ -214,7 +303,7 @@
 
     .line 31
     .line 32
-    invoke-static {v2, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 33
     .line 34
@@ -223,12 +312,12 @@
 
     .line 36
     .line 37
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 38
     .line 39
     .line 40
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 41
     .line 42
@@ -325,12 +414,12 @@
 
     .line 28
     .line 29
-    invoke-static {v0, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 30
     .line 31
     .line 32
-    invoke-virtual {p0}, Lcom/remote/provider/LazyCacheFragment;->m()Landroid/view/View;
+    invoke-virtual {p0}, Lcom/remote/provider/LazyCacheFragment;->l()Landroid/view/View;
 
     .line 33
     .line 34
@@ -405,7 +494,7 @@
     .line 67
     .line 68
     .line 69
-    invoke-virtual {p0}, Lcom/remote/provider/BlinkFragment;->k()Z
+    invoke-virtual {p0}, Lcom/remote/provider/BlinkFragment;->j()Z
 
     .line 70
     .line 71
@@ -417,7 +506,7 @@
 
     .line 74
     .line 75
-    invoke-virtual {p0}, Lcom/remote/provider/LazyCacheFragment;->l()V
+    invoke-virtual {p0}, Lcom/remote/provider/LazyCacheFragment;->k()V
 
     .line 76
     .line 77
@@ -462,7 +551,7 @@
 
     .line 98
     .line 99
-    invoke-static {v2, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 100
     .line 101
@@ -471,12 +560,12 @@
 
     .line 103
     .line 104
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 105
     .line 106
     .line 107
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 108
     .line 109
@@ -517,7 +606,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -527,94 +616,5 @@
     .line 7
     .line 8
     .line 9
-    return-void
-.end method
-
-.method public final q()V
-    .locals 6
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 7
-    .line 8
-    .line 9
-    const-string v1, ", onUpdatePadContent"
-
-    .line 10
-    .line 11
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 12
-    .line 13
-    .line 14
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object v0
-
-    .line 18
-    const-string v1, "tag"
-
-    .line 19
-    .line 20
-    iget-object v2, p0, Lcom/remote/provider/LazyCacheFragment;->g:Ljava/lang/String;
-
-    .line 21
-    .line 22
-    invoke-static {v2, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 23
-    .line 24
-    .line 25
-    const-string v1, "message"
-
-    .line 26
-    .line 27
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 28
-    .line 29
-    .line 30
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
-
-    .line 31
-    .line 32
-    const-string v3, "]["
-
-    .line 33
-    .line 34
-    const-string v4, "]"
-
-    .line 35
-    .line 36
-    const-string v5, "["
-
-    .line 37
-    .line 38
-    invoke-static {v5, v1, v3, v2, v4}, Lu/p;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object v1
-
-    .line 42
-    invoke-static {v1, v0}, Lcom/tencent/mars/xlog/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 43
-    .line 44
-    .line 45
     return-void
 .end method

@@ -1,6 +1,6 @@
 .class public final LO8/w;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lw3/a;
@@ -13,9 +13,9 @@
 
 .field public final c:Landroid/widget/TextView;
 
-.field public final d:LCc/d;
+.field public final d:LEc/d;
 
-.field public final e:LCc/e;
+.field public final e:LEc/e;
 
 .field public final f:Lcom/remote/app/ui/view/RemoteAuthenticateView;
 
@@ -23,7 +23,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/constraintlayout/widget/ConstraintLayout;Landroid/view/View;Landroid/widget/TextView;LCc/d;LCc/e;Lcom/remote/app/ui/view/RemoteAuthenticateView;Landroidx/constraintlayout/widget/ConstraintLayout;)V
+.method public constructor <init>(Landroidx/constraintlayout/widget/ConstraintLayout;Landroid/view/View;Landroid/widget/TextView;LEc/d;LEc/e;Lcom/remote/app/ui/view/RemoteAuthenticateView;Landroidx/constraintlayout/widget/ConstraintLayout;)V
     .locals 0
 
     .line 1
@@ -44,11 +44,11 @@
 
     .line 9
     .line 10
-    iput-object p4, p0, LO8/w;->d:LCc/d;
+    iput-object p4, p0, LO8/w;->d:LEc/d;
 
     .line 11
     .line 12
-    iput-object p5, p0, LO8/w;->e:LCc/e;
+    iput-object p5, p0, LO8/w;->e:LEc/e;
 
     .line 13
     .line 14

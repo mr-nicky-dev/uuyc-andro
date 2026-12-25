@@ -9,30 +9,30 @@ import java.util.HashMap;
 public class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final HashMap<String, Method> f26541a = new HashMap<>();
+    private static final HashMap<String, Method> f25770a = new HashMap<>();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final com.meizu.cloud.pushsdk.b.b.a f26542b;
+    private final com.meizu.cloud.pushsdk.b.b.a f25771b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final String f26543c;
+    private final String f25772c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private Class<?>[] f26544d;
+    private Class<?>[] f25773d;
 
     public class a {
     }
 
     public c(com.meizu.cloud.pushsdk.b.b.a aVar, String str, Class<?>... clsArr) {
-        this.f26542b = aVar;
-        this.f26543c = str;
-        this.f26544d = clsArr;
+        this.f25771b = aVar;
+        this.f25772c = str;
+        this.f25773d = clsArr;
     }
 
     private String b() throws ClassNotFoundException {
-        StringBuilder sb2 = new StringBuilder(this.f26542b.a().getName());
-        sb2.append(this.f26543c);
-        for (Class<?> cls : this.f26544d) {
+        StringBuilder sb2 = new StringBuilder(this.f25771b.a().getName());
+        sb2.append(this.f25772c);
+        for (Class<?> cls : this.f25773d) {
             sb2.append(cls.getName());
         }
         return sb2.toString();
@@ -42,24 +42,24 @@ public class c {
         d<T> dVar = new d<>();
         try {
             String strB = b();
-            Method methodA = f26541a.get(strB);
+            Method methodA = f25770a.get(strB);
             if (methodA == null) {
-                if (this.f26544d.length == objArr.length) {
-                    methodA = this.f26542b.a().getMethod(this.f26543c, this.f26544d);
+                if (this.f25773d.length == objArr.length) {
+                    methodA = this.f25771b.a().getMethod(this.f25772c, this.f25773d);
                 } else {
                     if (objArr.length > 0) {
-                        this.f26544d = new Class[objArr.length];
-                        for (int i10 = 0; i10 < objArr.length; i10++) {
-                            this.f26544d[i10] = objArr[i10].getClass();
+                        this.f25773d = new Class[objArr.length];
+                        for (int i7 = 0; i7 < objArr.length; i7++) {
+                            this.f25773d[i7] = objArr[i7].getClass();
                         }
                     }
                     methodA = a();
                 }
-                f26541a.put(strB, methodA);
+                f25770a.put(strB, methodA);
             }
             methodA.setAccessible(true);
-            dVar.f26546b = (T) methodA.invoke(obj, objArr);
-            dVar.f26545a = true;
+            dVar.f25775b = (T) methodA.invoke(obj, objArr);
+            dVar.f25774a = true;
             return dVar;
         } catch (Exception e5) {
             DebugLogger.d("ReflectMethod", "invoke exception, " + e5.getMessage());
@@ -69,7 +69,7 @@ public class c {
 
     public <T> d<T> a(Object... objArr) {
         try {
-            return a(this.f26542b.a(), objArr);
+            return a(this.f25771b.a(), objArr);
         } catch (ClassNotFoundException unused) {
             return new d<>();
         }
@@ -110,18 +110,18 @@ public class c {
     }
 
     private Method a() throws NoSuchMethodException, ClassNotFoundException {
-        Class<?> clsA = this.f26542b.a();
+        Class<?> clsA = this.f25771b.a();
         for (Method method : clsA.getMethods()) {
-            if (a(method, this.f26543c, this.f26544d)) {
+            if (a(method, this.f25772c, this.f25773d)) {
                 return method;
             }
         }
         for (Method method2 : clsA.getDeclaredMethods()) {
-            if (a(method2, this.f26543c, this.f26544d)) {
+            if (a(method2, this.f25772c, this.f25773d)) {
                 return method2;
             }
         }
-        throw new NoSuchMethodException("No similar method " + this.f26543c + " with params " + Arrays.toString(this.f26544d) + " could be found on type " + clsA);
+        throw new NoSuchMethodException("No similar method " + this.f25772c + " with params " + Arrays.toString(this.f25773d) + " could be found on type " + clsA);
     }
 
     private boolean a(Method method, String str, Class<?>[] clsArr) {
@@ -132,8 +132,8 @@ public class c {
         if (clsArr.length != clsArr2.length) {
             return false;
         }
-        for (int i10 = 0; i10 < clsArr2.length; i10++) {
-            if (clsArr2[i10] != a.class && !a(clsArr[i10]).isAssignableFrom(a(clsArr2[i10]))) {
+        for (int i7 = 0; i7 < clsArr2.length; i7++) {
+            if (clsArr2[i7] != a.class && !a(clsArr[i7]).isAssignableFrom(a(clsArr2[i7]))) {
                 return false;
             }
         }

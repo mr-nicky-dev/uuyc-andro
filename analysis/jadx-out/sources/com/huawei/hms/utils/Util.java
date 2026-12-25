@@ -1,5 +1,6 @@
 package com.huawei.hms.utils;
 
+import Z.AbstractC0945a;
 import android.app.Activity;
 import android.content.Context;
 import android.content.Intent;
@@ -15,23 +16,22 @@ import com.huawei.hms.common.PackageConstants;
 import com.huawei.hms.common.util.AGCUtils;
 import com.huawei.hms.support.log.HMSLog;
 import com.xiaomi.mipush.sdk.Constants;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Util {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static boolean f26467a = false;
+    private static boolean f25696a = false;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static boolean f26468b = false;
+    private static boolean f25697b = false;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final Object f26469c = new Object();
+    private static final Object f25698c = new Object();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static String f26470d;
+    private static String f25699d;
 
     public static int compareHmsVersion(String str, String str2) {
         if (TextUtils.isEmpty(str)) {
@@ -135,8 +135,8 @@ public class Util {
         return SystemUtils.getNetType(context);
     }
 
-    public static String getProcessName(Context context, int i10) {
-        return UIUtil.getProcessName(context, i10);
+    public static String getProcessName(Context context, int i7) {
+        return UIUtil.getProcessName(context, i7);
     }
 
     @Deprecated
@@ -156,7 +156,7 @@ public class Util {
 
     public static String getServiceActionMetadata(Context context) {
         ResolveInfo resolveInfoResolveService;
-        String str = f26470d;
+        String str = f25699d;
         if (str != null) {
             return str;
         }
@@ -165,14 +165,14 @@ public class Util {
             intent.setPackage(context.getPackageName());
             resolveInfoResolveService = context.getPackageManager().resolveService(intent, 128);
         } catch (Exception e5) {
-            c0.q(e5, new StringBuilder("Exception when getServiceActionMetadata. "), "Util");
+            AbstractC0945a.u(e5, new StringBuilder("Exception when getServiceActionMetadata. "), "Util");
             resolveInfoResolveService = null;
         }
         if (resolveInfoResolveService != null) {
-            f26470d = PackageConstants.INTERNAL_SERVICES_ACTION;
+            f25699d = PackageConstants.INTERNAL_SERVICES_ACTION;
             return PackageConstants.INTERNAL_SERVICES_ACTION;
         }
-        f26470d = "";
+        f25699d = "";
         return "";
     }
 
@@ -195,10 +195,10 @@ public class Util {
         Bundle bundle;
         Object obj;
         if (context == null) {
-            return f26468b;
+            return f25697b;
         }
-        synchronized (f26469c) {
-            if (!f26467a) {
+        synchronized (f25698c) {
+            if (!f25696a) {
                 PackageManager packageManager = context.getPackageManager();
                 if (packageManager == null) {
                     HMSLog.e("Util", "In isAvailableLibExist, Failed to get 'PackageManager' instance.");
@@ -215,16 +215,16 @@ public class Util {
                     } catch (RuntimeException e5) {
                         HMSLog.e("Util", "In isAvailableLibExist, Failed to read meta data for the availableLoaded.", e5);
                     }
-                    f26468b = z;
-                    f26467a = true;
+                    f25697b = z;
+                    f25696a = true;
                 }
                 z = true;
-                f26468b = z;
-                f26467a = true;
+                f25697b = z;
+                f25696a = true;
             }
         }
-        HMSLog.i("Util", "available exist: " + f26468b);
-        return f26468b;
+        HMSLog.i("Util", "available exist: " + f25697b);
+        return f25697b;
     }
 
     @Deprecated
@@ -241,7 +241,7 @@ public class Util {
             HMSLog.i("Util", "Trying to unbind service from " + serviceConnection);
             context.unbindService(serviceConnection);
         } catch (Exception e5) {
-            c0.q(e5, new StringBuilder("On unBindServiceException:"), "Util");
+            AbstractC0945a.u(e5, new StringBuilder("On unBindServiceException:"), "Util");
         }
     }
 }

@@ -1,57 +1,57 @@
 package C5;
 
-import D5.h;
 import H.b;
-import O4.c;
+import Qf.l;
 import android.content.Context;
 import android.content.SharedPreferences;
 import android.text.TextUtils;
+import androidx.leanback.widget.AbstractC1210f0;
 import com.huawei.hms.api.ConnectionResult;
 import java.util.Random;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public static Context f3446g;
+    public static Context f3183g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public static a f3447h;
+    public static a f3184h;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public String f3448a;
+    public String f3185a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public String f3449b;
+    public String f3186b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public long f3450c;
+    public long f3187c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public String f3451d;
+    public String f3188d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public String f3452e;
+    public String f3189e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f3453f;
+    public boolean f3190f;
 
     public static synchronized a a(Context context) {
         try {
-            if (f3447h == null) {
+            if (f3184h == null) {
                 a aVar = new a();
-                aVar.f3453f = false;
-                f3447h = aVar;
+                aVar.f3190f = false;
+                f3184h = aVar;
             }
-            if (f3446g == null) {
-                f3447h.c(context);
+            if (f3183g == null) {
+                f3184h.c(context);
             }
         } catch (Throwable th) {
             throw th;
         }
-        return f3447h;
+        return f3184h;
     }
 
     public static String d() {
@@ -67,31 +67,31 @@ public final class a {
         if (TextUtils.isEmpty(str) || TextUtils.isEmpty(str2)) {
             return;
         }
-        this.f3448a = str;
-        this.f3449b = str2;
-        this.f3450c = System.currentTimeMillis();
+        this.f3185a = str;
+        this.f3186b = str2;
+        this.f3187c = System.currentTimeMillis();
         try {
             JSONObject jSONObject = new JSONObject();
-            jSONObject.put("tid", this.f3448a);
-            jSONObject.put("client_key", this.f3449b);
-            jSONObject.put("timestamp", this.f3450c);
-            jSONObject.put("vimei", this.f3451d);
-            jSONObject.put("vimsi", this.f3452e);
+            jSONObject.put("tid", this.f3185a);
+            jSONObject.put("client_key", this.f3186b);
+            jSONObject.put("timestamp", this.f3187c);
+            jSONObject.put("vimei", this.f3188d);
+            jSONObject.put("vimsi", this.f3189e);
             String string = jSONObject.toString();
-            Context context = f3446g;
+            Context context = f3183g;
             if (context == null) {
                 return;
             }
             SharedPreferences sharedPreferences = context.getSharedPreferences("alipay_tid_storage", 0);
             try {
-                strA = p264s5.a.a(h.k(p277t5.a.n(), string, string.getBytes()));
+                strA = p266s5.a.a(p015ag.a.f(l.b(), string, string.getBytes()));
             } catch (Exception unused) {
                 strA = null;
             }
             TextUtils.isEmpty(strA);
             sharedPreferences.edit().putString("tidinfo", strA).apply();
         } catch (Exception e5) {
-            c.P(e5);
+            AbstractC1210f0.h(e5);
         }
     }
 
@@ -109,23 +109,23 @@ public final class a {
         Context context2;
         String string;
         if (context != null) {
-            f3446g = context.getApplicationContext();
+            f3183g = context.getApplicationContext();
         }
-        if (this.f3453f) {
+        if (this.f3190f) {
             return;
         }
-        this.f3453f = true;
+        this.f3190f = true;
         Long lValueOf = Long.valueOf(System.currentTimeMillis());
         String strOptString4 = null;
         try {
-            Context context3 = f3446g;
+            Context context3 = f3183g;
             if (context3 == null) {
                 string = null;
             } else {
                 string = context3.getSharedPreferences("alipay_tid_storage", 0).getString("tidinfo", null);
                 if (!TextUtils.isEmpty(string)) {
                     try {
-                        string = new String(h.g(p277t5.a.n(), string, p264s5.a.c(string)));
+                        string = new String(p015ag.a.c(l.b(), string, p266s5.a.c(string)));
                     } catch (Exception unused) {
                         string = null;
                     }
@@ -149,7 +149,7 @@ public final class a {
                                 strOptString4 = jSONObject.optString("vimsi", "");
                             } catch (Exception e8) {
                                 e5 = e8;
-                                c.P(e5);
+                                AbstractC1210f0.h(e5);
                             }
                         } catch (Exception e10) {
                             e5 = e10;
@@ -159,22 +159,22 @@ public final class a {
                         e5 = e11;
                         strOptString2 = null;
                         strOptString3 = strOptString2;
-                        c.P(e5);
+                        AbstractC1210f0.h(e5);
                         String str2 = strOptString;
                         str = strOptString4;
                         strOptString4 = str2;
                         if (TextUtils.isEmpty(strOptString4)) {
                         }
-                        this.f3448a = "";
+                        this.f3185a = "";
                         hexString = Long.toHexString(System.currentTimeMillis());
                         if (hexString.length() > 10) {
                             hexString = hexString.substring(hexString.length() - 10);
                         }
-                        this.f3449b = hexString;
-                        this.f3450c = System.currentTimeMillis();
-                        this.f3451d = d();
-                        this.f3452e = d();
-                        context2 = f3446g;
+                        this.f3186b = hexString;
+                        this.f3187c = System.currentTimeMillis();
+                        this.f3188d = d();
+                        this.f3189e = d();
+                        context2 = f3183g;
                         if (context2 == null) {
                             return;
                         }
@@ -189,22 +189,22 @@ public final class a {
                 strOptString = null;
                 strOptString2 = null;
                 strOptString3 = strOptString2;
-                c.P(e5);
+                AbstractC1210f0.h(e5);
                 String str4 = strOptString;
                 str = strOptString4;
                 strOptString4 = str4;
                 if (TextUtils.isEmpty(strOptString4)) {
                 }
-                this.f3448a = "";
+                this.f3185a = "";
                 hexString = Long.toHexString(System.currentTimeMillis());
                 if (hexString.length() > 10) {
                     hexString = hexString.substring(hexString.length() - 10);
                 }
-                this.f3449b = hexString;
-                this.f3450c = System.currentTimeMillis();
-                this.f3451d = d();
-                this.f3452e = d();
-                context2 = f3446g;
+                this.f3186b = hexString;
+                this.f3187c = System.currentTimeMillis();
+                this.f3188d = d();
+                this.f3189e = d();
+                context2 = f3183g;
                 if (context2 == null) {
                     return;
                 }
@@ -214,23 +214,23 @@ public final class a {
             e5 = e13;
         }
         if (TextUtils.isEmpty(strOptString4) && !TextUtils.isEmpty(strOptString2) && !TextUtils.isEmpty(strOptString3) && !TextUtils.isEmpty(str)) {
-            this.f3448a = strOptString4;
-            this.f3449b = strOptString2;
-            this.f3450c = lValueOf.longValue();
-            this.f3451d = strOptString3;
-            this.f3452e = str;
+            this.f3185a = strOptString4;
+            this.f3186b = strOptString2;
+            this.f3187c = lValueOf.longValue();
+            this.f3188d = strOptString3;
+            this.f3189e = str;
             return;
         }
-        this.f3448a = "";
+        this.f3185a = "";
         hexString = Long.toHexString(System.currentTimeMillis());
         if (hexString.length() > 10) {
             hexString = hexString.substring(hexString.length() - 10);
         }
-        this.f3449b = hexString;
-        this.f3450c = System.currentTimeMillis();
-        this.f3451d = d();
-        this.f3452e = d();
-        context2 = f3446g;
+        this.f3186b = hexString;
+        this.f3187c = System.currentTimeMillis();
+        this.f3188d = d();
+        this.f3189e = d();
+        context2 = f3183g;
         if (context2 == null) {
             return;
         }

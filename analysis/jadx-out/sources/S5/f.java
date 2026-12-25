@@ -1,62 +1,63 @@
 package S5;
 
 import A0.v;
-import Aa.C0071l;
-import B.C0124s;
-import B.InterfaceC0119m;
-import B.e0;
-import D.C0289b0;
-import D.C0290c;
-import D.C0299g0;
-import D.InterfaceC0313v;
-import D.InterfaceC0314w;
+import B.C0093s;
+import B.InterfaceC0088m;
+import B.d0;
+import Be.k;
+import Ca.C0252h;
+import D.C0286b0;
+import D.C0287c;
+import D.C0296g0;
+import D.InterfaceC0310v;
+import D.InterfaceC0311w;
+import D5.h;
 import G.i;
 import android.hardware.camera2.CameraCharacteristics;
 import android.hardware.camera2.CaptureRequest;
-import androidx.lifecycle.C1214q;
+import androidx.lifecycle.C1246q;
 import androidx.lifecycle.S;
 import com.game.platform.code.BarcodeReader;
 import com.game.platform.code.models.BarcodeFormat;
 import com.game.platform.code.models.ReaderOptions;
 import com.remote.scan.ui.ScanCodeActivity;
-import ef.D;
-import ef.H;
-import ef.O;
 import java.util.Iterator;
 import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
-import p159kf.n;
-import p286u.C2586h;
-import p286u.C2597t;
-import p370ze.k;
+import p104gf.D;
+import p104gf.H;
+import p104gf.O;
+import p189mf.n;
+import p287u.C2544h;
+import p287u.C2555t;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class f {
-    public static H a(b bVar, ScanCodeActivity scanCodeActivity, v vVar, Bc.d dVar) {
+    public static H a(b bVar, ScanCodeActivity scanCodeActivity, v vVar, Dc.d dVar) {
         BarcodeReader barcodeReader = new BarcodeReader();
-        ReaderOptions readerOptions = new ReaderOptions(k.n0(new BarcodeFormat[]{BarcodeFormat.QR_CODE, BarcodeFormat.MICRO_QR_CODE, BarcodeFormat.RMQR_CODE}), false, true, true, false, false, null, 0, 0, 0, 0, false, false, false, false, false, null, null, 262130, null);
-        C0124s c0124s = C0124s.f1870c;
-        Oe.k.d(c0124s, "DEFAULT_BACK_CAMERA");
+        ReaderOptions readerOptions = new ReaderOptions(k.y0(new BarcodeFormat[]{BarcodeFormat.QR_CODE, BarcodeFormat.MICRO_QR_CODE, BarcodeFormat.RMQR_CODE}), false, true, true, false, false, null, 0, 0, 0, 0, false, false, false, false, false, null, null, 262130, null);
+        C0093s c0093s = C0093s.f1916c;
+        Qe.k.d(c0093s, "DEFAULT_BACK_CAMERA");
         ExecutorService executorServiceNewSingleThreadExecutor = Executors.newSingleThreadExecutor();
-        Oe.k.d(executorServiceNewSingleThreadExecutor, "newSingleThreadExecutor(...)");
-        Oe.k.e(bVar, "<this>");
-        C1214q c1214qJ = S.j(scanCodeActivity);
-        p187mf.e eVar = O.f34832a;
-        return D.h(c1214qJ, n.f40813a, new C0071l(vVar, bVar, scanCodeActivity, c0124s, barcodeReader, readerOptions, executorServiceNewSingleThreadExecutor, dVar, null), 2);
+        Qe.k.d(executorServiceNewSingleThreadExecutor, "newSingleThreadExecutor(...)");
+        Qe.k.e(bVar, "<this>");
+        C1246q c1246qJ = S.j(scanCodeActivity);
+        p215of.e eVar = O.f36813a;
+        return D.h(c1246qJ, n.f42119a, new C0252h(vVar, bVar, scanCodeActivity, c0093s, barcodeReader, readerOptions, executorServiceNewSingleThreadExecutor, dVar, null), 2);
     }
 
-    public static final void b(InterfaceC0119m interfaceC0119m) {
+    public static final void b(InterfaceC0088m interfaceC0088m) {
         Object next;
-        Oe.k.e(interfaceC0119m, "camera");
-        InterfaceC0314w interfaceC0314wA = interfaceC0119m.b().a();
-        p059de.e.f("CameraInfo doesn't contain Camera2 implementation.", interfaceC0314wA instanceof C2597t);
-        I4.c cVar = ((C2597t) interfaceC0314wA).f46827c;
-        Oe.k.d(cVar, "from(...)");
+        Qe.k.e(interfaceC0088m, "camera");
+        InterfaceC0311w interfaceC0311wA = interfaceC0088m.b().a();
+        h.o("CameraInfo doesn't contain Camera2 implementation.", interfaceC0311wA instanceof C2555t);
+        I4.c cVar = ((C2555t) interfaceC0311wA).f46984c;
+        Qe.k.d(cVar, "from(...)");
         int iIntValue = 1;
-        List listN = D5.a.N(3, 4, 1);
-        int[] iArr = (int[]) ((C2597t) cVar.f7439b).f46826b.a(CameraCharacteristics.CONTROL_AF_AVAILABLE_MODES);
+        List listN = p143je.c.N(3, 4, 1);
+        int[] iArr = (int[]) ((C2555t) cVar.f7674b).f46983b.a(CameraCharacteristics.CONTROL_AF_AVAILABLE_MODES);
         if (iArr != null) {
             Iterator it = listN.iterator();
             do {
@@ -65,7 +66,7 @@ public abstract class f {
                     break;
                 }
                 next = it.next();
-            } while (!k.J(iArr, ((Number) next).intValue()));
+            } while (!k.U(iArr, ((Number) next).intValue()));
             Integer numValueOf = (Integer) next;
             if (numValueOf == null) {
                 numValueOf = iArr.length != 0 ? Integer.valueOf(iArr[0]) : null;
@@ -74,27 +75,27 @@ public abstract class f {
                 iIntValue = numValueOf.intValue();
             }
         }
-        InterfaceC0313v interfaceC0313vA = interfaceC0119m.a().a();
-        p059de.e.f("CameraControl doesn't contain Camera2 implementation.", interfaceC0313vA instanceof C2586h);
-        A.e eVar = ((C2586h) interfaceC0313vA).f46744m;
-        C0289b0 c0289b0M = C0289b0.m();
-        c0289b0M.q(p272t.a.a0(CaptureRequest.CONTROL_MODE), 1);
-        c0289b0M.q(p272t.a.a0(CaptureRequest.CONTROL_AF_MODE), Integer.valueOf(iIntValue));
-        c0289b0M.q(p272t.a.a0(CaptureRequest.CONTROL_AE_MODE), 1);
-        c0289b0M.q(p272t.a.a0(CaptureRequest.CONTROL_AE_PRECAPTURE_TRIGGER), 1);
-        c0289b0M.q(p272t.a.a0(CaptureRequest.CONTROL_AF_TRIGGER), 0);
-        C0299g0 c0299g0K = C0299g0.k(c0289b0M);
+        InterfaceC0310v interfaceC0310vA = interfaceC0088m.a().a();
+        h.o("CameraControl doesn't contain Camera2 implementation.", interfaceC0310vA instanceof C2544h);
+        A.e eVar = ((C2544h) interfaceC0310vA).f46901m;
+        C0286b0 c0286b0K = C0286b0.k();
+        c0286b0K.p(p274t.a.V(CaptureRequest.CONTROL_MODE), 1);
+        c0286b0K.p(p274t.a.V(CaptureRequest.CONTROL_AF_MODE), Integer.valueOf(iIntValue));
+        c0286b0K.p(p274t.a.V(CaptureRequest.CONTROL_AE_MODE), 1);
+        c0286b0K.p(p274t.a.V(CaptureRequest.CONTROL_AE_PRECAPTURE_TRIGGER), 1);
+        c0286b0K.p(p274t.a.V(CaptureRequest.CONTROL_AF_TRIGGER), 0);
+        C0296g0 c0296g0J = C0296g0.j(c0286b0K);
         synchronized (eVar.f1051e) {
-            eVar.f1052f = new e0(1);
+            eVar.f1052f = new d0(1);
         }
         synchronized (eVar.f1051e) {
-            e0 e0Var = eVar.f1052f;
-            e0Var.getClass();
-            D.H h5 = D.H.f3669c;
-            for (C0290c c0290c : c0299g0K.b()) {
-                e0Var.f1798b.o(c0290c, h5, c0299g0K.d(c0290c));
+            d0 d0Var = eVar.f1052f;
+            d0Var.getClass();
+            D.H h5 = D.H.f4032c;
+            for (C0287c c0287c : c0296g0J.b()) {
+                d0Var.f1844b.o(c0287c, h5, c0296g0J.d(c0287c));
             }
         }
-        i.d(E.e.F(new A.a(eVar, 0)));
+        i.d(p015ag.a.k(new A.a(eVar, 0)));
     }
 }

@@ -16,7 +16,7 @@ import java.util.HashMap;
 import java.util.Map;
 import javax.net.ssl.HttpsURLConnection;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NetUtil {
     public static final String METHOD_GET = "GET";
@@ -117,15 +117,15 @@ public class NetUtil {
             ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
             byte[] bArr = new byte[2048];
             while (true) {
-                int i10 = inputStream.read(bArr, 0, 2048);
-                if (i10 == -1) {
+                int i7 = inputStream.read(bArr, 0, 2048);
+                if (i7 == -1) {
                     byteArrayOutputStream.flush();
                     string = byteArrayOutputStream.toString(Base64Coder.CHARSET_UTF8);
                     inputStream.close();
                     byteArrayOutputStream.close();
                     return string;
                 }
-                byteArrayOutputStream.write(bArr, 0, i10);
+                byteArrayOutputStream.write(bArr, 0, i7);
             }
         } catch (IOException e5) {
             e5.printStackTrace();

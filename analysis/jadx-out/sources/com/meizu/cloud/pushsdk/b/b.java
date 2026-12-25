@@ -20,47 +20,47 @@ class b implements f {
     private ThreadPoolExecutor j;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private long f26523d = 60;
+    private long f25752d = 60;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private int f26524e = 10;
+    private int f25753e = 10;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private boolean f26528i = false;
+    private boolean f25757i = false;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final SimpleDateFormat f26520a = new SimpleDateFormat("MM-dd HH:mm:ss");
+    private final SimpleDateFormat f25749a = new SimpleDateFormat("MM-dd HH:mm:ss");
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final List<a> f26521b = Collections.synchronizedList(new ArrayList());
+    private final List<a> f25750b = Collections.synchronizedList(new ArrayList());
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final Handler f26522c = new Handler(Looper.getMainLooper());
+    private final Handler f25751c = new Handler(Looper.getMainLooper());
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private String f26526g = Environment.getExternalStorageDirectory().getAbsolutePath() + "/Android/data/pushSdk/defaultLog";
+    private String f25755g = Environment.getExternalStorageDirectory().getAbsolutePath() + "/Android/data/pushSdk/defaultLog";
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private final e f26525f = new e();
+    private final e f25754f = new e();
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private final String f26527h = String.valueOf(Process.myPid());
+    private final String f25756h = String.valueOf(Process.myPid());
 
     public class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final String f26531a;
+        final String f25760a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final String f26532b;
+        final String f25761b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        final String f26533c;
+        final String f25762c;
 
         public a(String str, String str2, String str3) {
-            this.f26531a = b.this.f26520a.format(new Date()) + " " + b.this.f26527h + Constants.ACCEPT_TIME_SEPARATOR_SERVER + Thread.currentThread().getId() + " " + str + "/";
-            this.f26532b = str2;
-            this.f26533c = str3;
+            this.f25760a = b.this.f25749a.format(new Date()) + " " + b.this.f25756h + Constants.ACCEPT_TIME_SEPARATOR_SERVER + Thread.currentThread().getId() + " " + str + "/";
+            this.f25761b = str2;
+            this.f25762c = str3;
         }
     }
 
@@ -72,35 +72,35 @@ class b implements f {
 
     private void a(a aVar) {
         try {
-            this.f26521b.add(aVar);
+            this.f25750b.add(aVar);
         } catch (Exception e5) {
-            p109h8.e.k(e5, new StringBuilder("add logInfo error "), "Logger");
+            p112h8.e.k(e5, new StringBuilder("add logInfo error "), "Logger");
         }
     }
 
     private void b() {
-        if (this.f26521b.size() == 0) {
-            this.f26522c.postDelayed(new Runnable() { // from class: com.meizu.cloud.pushsdk.b.b.1
+        if (this.f25750b.size() == 0) {
+            this.f25751c.postDelayed(new Runnable() { // from class: com.meizu.cloud.pushsdk.b.b.1
                 @Override // java.lang.Runnable
                 public void run() {
                     b.this.a(true);
                 }
-            }, this.f26523d * 1000);
+            }, this.f25752d * 1000);
         }
     }
 
     private void c() {
-        if (this.f26521b.size() == this.f26524e) {
+        if (this.f25750b.size() == this.f25753e) {
             a(true);
         }
     }
 
     @Override // com.meizu.cloud.pushsdk.b.f
     public void d(String str, String str2) {
-        if (this.f26528i) {
+        if (this.f25757i) {
             Log.e(str, str2);
         }
-        synchronized (this.f26521b) {
+        synchronized (this.f25750b) {
             b();
             a(new a("E", str, str2));
             c();
@@ -109,10 +109,10 @@ class b implements f {
 
     @Override // com.meizu.cloud.pushsdk.b.f
     public void b(String str, String str2) {
-        if (this.f26528i) {
+        if (this.f25757i) {
             Log.i(str, str2);
         }
-        synchronized (this.f26521b) {
+        synchronized (this.f25750b) {
             b();
             a(new a("I", str, str2));
             c();
@@ -121,10 +121,10 @@ class b implements f {
 
     @Override // com.meizu.cloud.pushsdk.b.f
     public void c(String str, String str2) {
-        if (this.f26528i) {
+        if (this.f25757i) {
             Log.w(str, str2);
         }
-        synchronized (this.f26521b) {
+        synchronized (this.f25750b) {
             b();
             a(new a("W", str, str2));
             c();
@@ -133,20 +133,20 @@ class b implements f {
 
     @Override // com.meizu.cloud.pushsdk.b.f
     public void b(boolean z) {
-        this.f26528i = z;
+        this.f25757i = z;
     }
 
     @Override // com.meizu.cloud.pushsdk.b.f
     public void a(String str) {
-        this.f26526g = str;
+        this.f25755g = str;
     }
 
     @Override // com.meizu.cloud.pushsdk.b.f
     public void a(String str, String str2) {
-        if (this.f26528i) {
+        if (this.f25757i) {
             Log.d(str, str2);
         }
-        synchronized (this.f26521b) {
+        synchronized (this.f25750b) {
             b();
             a(new a("D", str, str2));
             c();
@@ -155,10 +155,10 @@ class b implements f {
 
     @Override // com.meizu.cloud.pushsdk.b.f
     public void a(String str, String str2, Throwable th) {
-        if (this.f26528i) {
+        if (this.f25757i) {
             Log.e(str, str2, th);
         }
-        synchronized (this.f26521b) {
+        synchronized (this.f25750b) {
             b();
             a(new a("E", str, str2 + "\n" + Log.getStackTraceString(th)));
             c();
@@ -172,26 +172,26 @@ class b implements f {
             @Override // java.lang.Runnable
             public void run() {
                 ArrayList<a> arrayList;
-                synchronized (b.this.f26521b) {
-                    b.this.f26522c.removeCallbacksAndMessages(null);
-                    arrayList = new ArrayList(b.this.f26521b);
-                    b.this.f26521b.clear();
+                synchronized (b.this.f25750b) {
+                    b.this.f25751c.removeCallbacksAndMessages(null);
+                    arrayList = new ArrayList(b.this.f25750b);
+                    b.this.f25750b.clear();
                     try {
                     } catch (Exception unused) {
                         return;
                     }
                 }
                 try {
-                    b.this.f26525f.a(b.this.f26526g);
+                    b.this.f25754f.a(b.this.f25755g);
                     for (a aVar : arrayList) {
-                        b.this.f26525f.a(aVar.f26531a, aVar.f26532b, aVar.f26533c);
+                        b.this.f25754f.a(aVar.f25760a, aVar.f25761b, aVar.f25762c);
                     }
-                    b.this.f26525f.a();
+                    b.this.f25754f.a();
                 } catch (Exception unused2) {
-                    b.this.f26525f.a();
+                    b.this.f25754f.a();
                 } catch (Throwable th) {
                     try {
-                        b.this.f26525f.a();
+                        b.this.f25754f.a();
                     } catch (Exception unused3) {
                     }
                     throw th;
@@ -207,6 +207,6 @@ class b implements f {
 
     @Override // com.meizu.cloud.pushsdk.b.f
     public boolean a() {
-        return this.f26528i;
+        return this.f25757i;
     }
 }

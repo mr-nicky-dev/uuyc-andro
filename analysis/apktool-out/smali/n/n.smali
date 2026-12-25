@@ -1,6 +1,6 @@
 .class public final Ln/n;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lp2/a;
@@ -184,7 +184,7 @@
 
 # virtual methods
 .method public final a(Lv2/c;)Lp2/a;
-    .locals 1
+    .locals 2
 
     .line 1
     const/4 v0, 0x0
@@ -218,32 +218,36 @@
 
     .line 15
     .line 16
-    new-instance v0, Lt8/b;
+    new-instance v0, LI4/c;
 
     .line 17
     .line 18
-    invoke-direct {v0, p0}, Lt8/b;-><init>(Ljava/lang/Object;)V
+    const/16 v1, 0x1a
 
     .line 19
     .line 20
-    .line 21
-    check-cast p1, Ln/o;
+    invoke-direct {v0, v1, p0}, LI4/c;-><init>(ILjava/lang/Object;)V
 
+    .line 21
     .line 22
     .line 23
-    iput-object v0, p1, Ln/o;->a:Lt8/b;
+    check-cast p1, Ln/o;
 
     .line 24
     .line 25
-    iget-object v0, p1, Ln/o;->b:Landroid/view/ActionProvider;
+    iput-object v0, p1, Ln/o;->a:LI4/c;
 
     .line 26
     .line 27
-    invoke-virtual {v0, p1}, Landroid/view/ActionProvider;->setVisibilityListener(Landroid/view/ActionProvider$VisibilityListener;)V
+    iget-object v0, p1, Ln/o;->b:Landroid/view/ActionProvider;
 
     .line 28
     .line 29
+    invoke-virtual {v0, p1}, Landroid/view/ActionProvider;->setVisibilityListener(Landroid/view/ActionProvider$VisibilityListener;)V
+
     .line 30
+    .line 31
+    .line 32
     :cond_0
     return-object p0
 .end method
@@ -768,7 +772,7 @@
 
     .line 17
     .line 18
-    invoke-static {v1, v0}, Lb5/b;->w(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v1, v0}, Lm5/a;->o(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 19
     .line 20

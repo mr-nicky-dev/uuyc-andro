@@ -13,7 +13,7 @@ import java.util.List;
 import java.util.Map;
 import javax.net.ssl.SSLSocketFactory;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class SAConfigOptions extends AbstractSAConfigOptions implements Cloneable {
     boolean mInvokeHeatMapEnabled;
@@ -355,8 +355,8 @@ public final class SAConfigOptions extends AbstractSAConfigOptions implements Cl
         return this;
     }
 
-    public SAConfigOptions setAutoTrackEventType(int i10) {
-        this.mAutoTrackEventType = i10;
+    public SAConfigOptions setAutoTrackEventType(int i7) {
+        this.mAutoTrackEventType = i7;
         return this;
     }
 
@@ -370,8 +370,8 @@ public final class SAConfigOptions extends AbstractSAConfigOptions implements Cl
         return this;
     }
 
-    public SAConfigOptions setEventSessionTimeout(int i10) {
-        this.mEventSessionTimeout = i10;
+    public SAConfigOptions setEventSessionTimeout(int i7) {
+        this.mEventSessionTimeout = i7;
         return this;
     }
 
@@ -380,13 +380,13 @@ public final class SAConfigOptions extends AbstractSAConfigOptions implements Cl
         return this;
     }
 
-    public SAConfigOptions setFlushBulkSize(int i10) {
-        this.mFlushBulkSize = Math.max(50, i10);
+    public SAConfigOptions setFlushBulkSize(int i7) {
+        this.mFlushBulkSize = Math.max(50, i7);
         return this;
     }
 
-    public SAConfigOptions setFlushInterval(int i10) {
-        this.mFlushInterval = Math.max(5000, i10);
+    public SAConfigOptions setFlushInterval(int i7) {
+        this.mFlushInterval = Math.max(5000, i7);
         return this;
     }
 
@@ -400,22 +400,22 @@ public final class SAConfigOptions extends AbstractSAConfigOptions implements Cl
         return this;
     }
 
-    public SAConfigOptions setMaxRequestInterval(int i10) {
-        if (i10 > 0) {
-            this.mMaxRequestInterval = Math.min(i10, OrderInfo.S_SDK_NO_CHANNEL);
+    public SAConfigOptions setMaxRequestInterval(int i7) {
+        if (i7 > 0) {
+            this.mMaxRequestInterval = Math.min(i7, OrderInfo.S_SDK_NO_CHANNEL);
         }
         return this;
     }
 
-    public SAConfigOptions setMinRequestInterval(int i10) {
-        if (i10 > 0) {
-            this.mMinRequestInterval = Math.min(i10, OrderInfo.S_SDK_NO_CHANNEL);
+    public SAConfigOptions setMinRequestInterval(int i7) {
+        if (i7 > 0) {
+            this.mMinRequestInterval = Math.min(i7, OrderInfo.S_SDK_NO_CHANNEL);
         }
         return this;
     }
 
-    public SAConfigOptions setNetworkTypePolicy(int i10) {
-        this.mNetworkTypePolicy = i10;
+    public SAConfigOptions setNetworkTypePolicy(int i7) {
+        this.mNetworkTypePolicy = i7;
         return this;
     }
 
@@ -444,7 +444,7 @@ public final class SAConfigOptions extends AbstractSAConfigOptions implements Cl
     }
 
     /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] */
-    public SAConfigOptions m161clone() {
+    public SAConfigOptions m160clone() {
         try {
             return (SAConfigOptions) super.clone();
         } catch (CloneNotSupportedException e5) {

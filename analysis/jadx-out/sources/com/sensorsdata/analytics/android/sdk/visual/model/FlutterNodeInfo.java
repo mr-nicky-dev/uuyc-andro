@@ -2,13 +2,13 @@ package com.sensorsdata.analytics.android.sdk.visual.model;
 
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FlutterNodeInfo extends NodeInfo {
     private final String flutter_lib_version;
     private final String screen_name;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class FlutterNodeBuilder extends NodeInfo.Builder<FlutterNodeInfo> {
         private String flutter_lib_version;
         private String screen_name;

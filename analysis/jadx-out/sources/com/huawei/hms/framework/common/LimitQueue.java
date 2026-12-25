@@ -5,7 +5,7 @@ import java.util.Iterator;
 import java.util.NoSuchElementException;
 import java.util.concurrent.ConcurrentLinkedQueue;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class LimitQueue<E> extends ConcurrentLinkedQueue<E> {
     private static final String TAG = "LimitQueue";
@@ -13,9 +13,9 @@ public class LimitQueue<E> extends ConcurrentLinkedQueue<E> {
     private boolean deduplication;
     private int limit;
 
-    public LimitQueue(int i10) {
+    public LimitQueue(int i7) {
         this.deduplication = false;
-        this.limit = i10;
+        this.limit = i7;
     }
 
     @Override // java.util.concurrent.ConcurrentLinkedQueue, java.util.AbstractQueue, java.util.AbstractCollection, java.util.Collection, java.util.Queue
@@ -48,10 +48,10 @@ public class LimitQueue<E> extends ConcurrentLinkedQueue<E> {
         super.clear();
     }
 
-    public E get(int i10) {
+    public E get(int i7) {
         Iterator<E> it = iterator();
         E next = null;
-        for (int i11 = 0; i11 <= i10 && it.hasNext(); i11++) {
+        for (int i10 = 0; i10 <= i7 && it.hasNext(); i10++) {
             next = it.next();
         }
         return next;
@@ -96,8 +96,8 @@ public class LimitQueue<E> extends ConcurrentLinkedQueue<E> {
         }
     }
 
-    public LimitQueue(int i10, boolean z) {
-        this.limit = i10;
+    public LimitQueue(int i7, boolean z) {
+        this.limit = i7;
         this.deduplication = z;
     }
 

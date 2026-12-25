@@ -1,24 +1,25 @@
 package io.sentry.android.replay.capture;
 
-import O9.s;
+import Bg.D;
+import Q9.s;
 import android.view.MotionEvent;
 import io.sentry.android.replay.t;
 import io.sentry.p2;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface o {
     void a(MotionEvent motionEvent);
 
-    void b(boolean z, Q.d dVar);
+    void b(t tVar);
 
-    void c(t tVar);
+    o c();
 
-    void d(s sVar);
+    void d(int i7, io.sentry.protocol.t tVar, p2 p2Var);
 
-    o e();
+    void e(boolean z, D d9);
 
-    void f(int i10, io.sentry.protocol.t tVar, p2 p2Var);
+    void f(s sVar);
 
     void pause();
 

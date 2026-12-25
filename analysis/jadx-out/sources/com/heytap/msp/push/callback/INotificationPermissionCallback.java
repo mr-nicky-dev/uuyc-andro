@@ -9,7 +9,7 @@ public interface INotificationPermissionCallback {
     public static final int CODE_SHOWING = 2003;
     public static final int CODE_UNSUPPORT = 2005;
 
-    void onFail(int i10, String str);
+    void onFail(int i7, String str);
 
     void onSuccess();
 }

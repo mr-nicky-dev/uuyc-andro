@@ -14,7 +14,7 @@ import java.util.HashMap;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class EncryptDataOperation extends DataOperation {
     protected boolean mDbEncrypt;
@@ -58,8 +58,8 @@ class EncryptDataOperation extends DataOperation {
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.data.adapter.DataOperation
-    public String[] queryData(Uri uri, int i10) {
-        return queryData(uri, false, i10);
+    public String[] queryData(Uri uri, int i7) {
+        return queryData(uri, false, i7);
     }
 
     /* JADX WARN: Code duplicated, block: B:74:0x01cb  */
@@ -84,7 +84,7 @@ class EncryptDataOperation extends DataOperation {
     /* JADX WARN: Type inference failed for: r1v4, types: [com.sensorsdata.analytics.android.sdk.data.adapter.DataOperation, com.sensorsdata.analytics.android.sdk.data.adapter.EncryptDataOperation] */
     /* JADX WARN: Type inference failed for: r1v5 */
     @Override // com.sensorsdata.analytics.android.sdk.data.adapter.DataOperation
-    public String[] queryData(Uri uri, boolean z, int i10) throws Throwable {
+    public String[] queryData(Uri uri, boolean z, int i7) throws Throwable {
         Cursor cursor;
         String str;
         String[] strArr;
@@ -101,7 +101,7 @@ class EncryptDataOperation extends DataOperation {
             HashMap map = new HashMap();
             JSONArray jSONArray3 = new JSONArray();
             String str4 = z ? "1" : "0";
-            cursorQuery = r4.contentResolver.query(uri, null, "is_instant_event=?", new String[]{str4}, "created_at ASC LIMIT " + i10);
+            cursorQuery = r4.contentResolver.query(uri, null, "is_instant_event=?", new String[]{str4}, "created_at ASC LIMIT " + i7);
             if (cursorQuery != null) {
                 while (cursorQuery.moveToNext()) {
                     try {

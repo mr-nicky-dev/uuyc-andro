@@ -1,26 +1,26 @@
 package com.remote.proto;
 
-import Oe.k;
-import p027bc.C1280g2;
-import p027bc.C1320k6;
+import Qe.k;
+import p057dc.C1470g2;
+import p057dc.C1510k6;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class EnterSuperScreenResp extends RecvRpcResponse {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f29571d;
+    public int f28786d;
 
     public EnterSuperScreenResp() {
         super(0);
     }
 
     @Override // com.remote.proto.RecvRpcResponse
-    public final void b(C1320k6 c1320k6) {
-        k.e(c1320k6, "response");
-        C1280g2 c1280g2 = c1320k6.f21513y;
-        if (c1280g2 != null) {
-            this.f29571d = c1280g2.f21363d;
+    public final void b(C1510k6 c1510k6) {
+        k.e(c1510k6, "response");
+        C1470g2 c1470g2 = c1510k6.f32737y;
+        if (c1470g2 != null) {
+            this.f28786d = c1470g2.f32587d;
         }
     }
 }

@@ -1,12 +1,12 @@
 .class public final Lm0/K;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:LNe/d;
+.field public final a:LPe/d;
 
-.field public final b:Lr8/d;
+.field public final b:Lr8/c;
 
 .field public c:LF0/T;
 
@@ -18,7 +18,7 @@
 
 
 # direct methods
-.method public constructor <init>(LNe/d;)V
+.method public constructor <init>(LPe/d;)V
     .locals 2
 
     .line 1
@@ -27,57 +27,44 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lr8/d;
+    new-instance v0, Lr8/c;
 
     .line 5
     .line 6
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/16 v1, 0xd
 
     .line 7
     .line 8
-    .line 9
-    sget-object v1, LX/S;->a:[J
+    invoke-direct {v0, v1}, Lr8/c;-><init>(I)V
 
+    .line 9
     .line 10
     .line 11
-    new-instance v1, LX/K;
+    iput-object v0, p0, Lm0/K;->b:Lr8/c;
 
     .line 12
     .line 13
-    invoke-direct {v1}, LX/K;-><init>()V
+    const/4 v0, -0x1
 
     .line 14
+    iput v0, p0, Lm0/K;->d:I
+
     .line 15
     .line 16
-    iput-object v1, v0, Lr8/d;->a:Ljava/lang/Object;
+    iput v0, p0, Lm0/K;->e:I
 
     .line 17
     .line 18
-    iput-object v0, p0, Lm0/K;->b:Lr8/d;
+    iput-object p1, p0, Lm0/K;->a:LPe/d;
 
     .line 19
     .line 20
-    const/4 v0, -0x1
-
-    .line 21
-    iput v0, p0, Lm0/K;->d:I
-
-    .line 22
-    .line 23
-    iput v0, p0, Lm0/K;->e:I
-
-    .line 24
-    .line 25
-    iput-object p1, p0, Lm0/K;->a:LNe/d;
-
-    .line 26
-    .line 27
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(IJZLNe/d;)Lm0/J;
+.method public final a(IJZLPe/d;)Lm0/J;
     .locals 5
 
     .line 1
@@ -105,11 +92,11 @@
 
     .line 12
     .line 13
-    iget-object v4, p0, Lm0/K;->b:Lr8/d;
+    iget-object v4, p0, Lm0/K;->b:Lr8/c;
 
     .line 14
     .line 15
-    invoke-direct {v1, v0, p1, v4, p5}, Lm0/U;-><init>(LF0/T;ILr8/d;LNe/d;)V
+    invoke-direct {v1, v0, p1, v4, p5}, Lm0/U;-><init>(LF0/T;ILr8/c;LPe/d;)V
 
     .line 16
     .line 17
@@ -249,7 +236,7 @@
     int-to-long p3, p1
 
     .line 85
-    invoke-static {p3, p4, p2}, Landroid/support/v4/media/session/f;->X(JLjava/lang/String;)V
+    invoke-static {p3, p4, p2}, Lm5/e;->f0(JLjava/lang/String;)V
 
     .line 86
     .line 87

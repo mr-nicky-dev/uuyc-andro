@@ -1,6 +1,6 @@
 .class public final LU1/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -138,115 +138,112 @@
 
     .line 46
     .line 47
-    const/4 v3, 0x7
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 48
-    invoke-direct {v0, v3}, Lq5/d;-><init>(I)V
-
     .line 49
     .line 50
-    .line 51
     new-instance v3, LU1/d;
 
+    .line 51
     .line 52
-    .line 53
     invoke-direct {v3}, LU1/d;-><init>()V
 
+    .line 53
     .line 54
     .line 55
-    .line 56
-    iput-object v3, v0, Lq5/d;->b:Ljava/lang/Object;
+    iput-object v3, v0, Lq5/d;->a:Ljava/lang/Object;
 
+    .line 56
     .line 57
-    .line 58
     new-instance v3, LU1/d;
 
+    .line 58
     .line 59
-    .line 60
     invoke-direct {v3}, LU1/d;-><init>()V
 
+    .line 60
     .line 61
     .line 62
-    .line 63
-    iput-object v3, v0, Lq5/d;->c:Ljava/lang/Object;
+    iput-object v3, v0, Lq5/d;->b:Ljava/lang/Object;
 
+    .line 63
     .line 64
-    .line 65
     new-array v2, v2, [LU1/f;
 
+    .line 65
     .line 66
-    .line 67
-    iput-object v2, v0, Lq5/d;->d:Ljava/lang/Object;
+    iput-object v2, v0, Lq5/d;->c:Ljava/lang/Object;
 
+    .line 67
     .line 68
-    .line 69
     iput-object v0, p0, LU1/c;->m:Lq5/d;
 
+    .line 69
     .line 70
-    .line 71
     new-instance v2, LU1/e;
 
+    .line 71
     .line 72
-    .line 73
     invoke-direct {v2, v0}, LU1/b;-><init>(Lq5/d;)V
 
+    .line 73
     .line 74
     .line 75
-    .line 76
     const/16 v3, 0x80
 
+    .line 76
     .line 77
-    .line 78
     new-array v4, v3, [LU1/f;
 
+    .line 78
     .line 79
-    .line 80
     iput-object v4, v2, LU1/e;->f:[LU1/f;
 
+    .line 80
     .line 81
-    .line 82
     new-array v3, v3, [LU1/f;
 
+    .line 82
     .line 83
-    .line 84
     iput-object v3, v2, LU1/e;->g:[LU1/f;
 
+    .line 84
     .line 85
-    .line 86
     iput v1, v2, LU1/e;->h:I
 
+    .line 86
     .line 87
-    .line 88
     new-instance v1, Lt8/a;
 
+    .line 88
     .line 89
-    .line 90
     invoke-direct {v1, v2}, Lt8/a;-><init>(LU1/e;)V
 
+    .line 90
     .line 91
     .line 92
-    .line 93
     iput-object v1, v2, LU1/e;->i:Lt8/a;
 
+    .line 93
     .line 94
-    .line 95
     iput-object v2, p0, LU1/c;->d:LU1/e;
 
+    .line 95
     .line 96
-    .line 97
     new-instance v1, LU1/b;
 
+    .line 97
     .line 98
-    .line 99
     invoke-direct {v1, v0}, LU1/b;-><init>(Lq5/d;)V
 
+    .line 99
     .line 100
     .line 101
-    .line 102
     iput-object v1, p0, LU1/c;->p:LU1/b;
 
+    .line 102
     .line 103
-    .line 104
     return-void
 .end method
 
@@ -300,7 +297,7 @@
 
     .line 2
     .line 3
-    iget-object v0, v0, Lq5/d;->c:Ljava/lang/Object;
+    iget-object v0, v0, Lq5/d;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -1516,7 +1513,7 @@
 
     .line 329
     .line 330
-    iget-object v8, v5, Lq5/d;->d:Ljava/lang/Object;
+    iget-object v8, v5, Lq5/d;->c:Ljava/lang/Object;
 
     .line 331
     .line 332
@@ -1691,7 +1688,7 @@
     .line 416
     .line 417
     :cond_1b
-    iget-object v2, v5, Lq5/d;->b:Ljava/lang/Object;
+    iget-object v2, v5, Lq5/d;->a:Ljava/lang/Object;
 
     .line 418
     .line 419
@@ -1823,7 +1820,7 @@
 
     .line 18
     .line 19
-    iget-object p2, p2, Lq5/d;->d:Ljava/lang/Object;
+    iget-object p2, p2, Lq5/d;->c:Ljava/lang/Object;
 
     .line 20
     .line 21
@@ -2500,7 +2497,7 @@
 
     .line 71
     .line 72
-    iget-object v2, v2, Lq5/d;->b:Ljava/lang/Object;
+    iget-object v2, v2, Lq5/d;->a:Ljava/lang/Object;
 
     .line 73
     .line 74
@@ -2756,7 +2753,7 @@
 
     .line 36
     .line 37
-    iget-object p1, p1, Lq5/d;->d:Ljava/lang/Object;
+    iget-object p1, p1, Lq5/d;->c:Ljava/lang/Object;
 
     .line 38
     .line 39
@@ -2897,7 +2894,7 @@
 
     .line 40
     .line 41
-    iget-object v4, v3, Lq5/d;->d:Ljava/lang/Object;
+    iget-object v4, v3, Lq5/d;->c:Ljava/lang/Object;
 
     .line 42
     .line 43
@@ -2962,7 +2959,7 @@
 
     .line 69
     .line 70
-    iget-object v1, v3, Lq5/d;->d:Ljava/lang/Object;
+    iget-object v1, v3, Lq5/d;->c:Ljava/lang/Object;
 
     .line 71
     .line 72
@@ -2993,7 +2990,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lq5/d;->b:Ljava/lang/Object;
+    iget-object v1, v0, Lq5/d;->a:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -3161,7 +3158,7 @@
 
     .line 32
     .line 33
-    iget-object v2, v2, Lq5/d;->d:Ljava/lang/Object;
+    iget-object v2, v2, Lq5/d;->c:Ljava/lang/Object;
 
     .line 34
     .line 35
@@ -3216,7 +3213,7 @@
 
     .line 18
     .line 19
-    iget-object v1, v0, Lq5/d;->d:Ljava/lang/Object;
+    iget-object v1, v0, Lq5/d;->c:Ljava/lang/Object;
 
     .line 20
     .line 21
@@ -3240,7 +3237,7 @@
 
     .line 30
     .line 31
-    iput-object v1, v0, Lq5/d;->d:Ljava/lang/Object;
+    iput-object v1, v0, Lq5/d;->c:Ljava/lang/Object;
 
     .line 32
     .line 33
@@ -3696,7 +3693,7 @@
 
     .line 141
     .line 142
-    iget-object v4, v4, Lq5/d;->d:Ljava/lang/Object;
+    iget-object v4, v4, Lq5/d;->c:Ljava/lang/Object;
 
     .line 143
     .line 144
@@ -4227,7 +4224,7 @@
 
     .line 13
     .line 14
-    iget-object v2, v2, Lq5/d;->b:Ljava/lang/Object;
+    iget-object v2, v2, Lq5/d;->a:Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -4278,7 +4275,7 @@
 
     .line 4
     .line 5
-    iget-object v3, v2, Lq5/d;->d:Ljava/lang/Object;
+    iget-object v3, v2, Lq5/d;->c:Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -4315,7 +4312,7 @@
 
     .line 22
     :cond_1
-    iget-object v1, v2, Lq5/d;->c:Ljava/lang/Object;
+    iget-object v1, v2, Lq5/d;->b:Ljava/lang/Object;
 
     .line 23
     .line 24
@@ -4399,7 +4396,7 @@
 
     .line 59
     .line 60
-    iget-object v1, v2, Lq5/d;->d:Ljava/lang/Object;
+    iget-object v1, v2, Lq5/d;->c:Ljava/lang/Object;
 
     .line 61
     .line 62

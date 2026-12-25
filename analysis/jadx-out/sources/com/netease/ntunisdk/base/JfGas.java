@@ -8,6 +8,7 @@ import android.text.TextUtils;
 import android.util.Base64;
 import com.huawei.hms.framework.common.hianalytics.HianalyticsBaseData;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.ntunisdk.base.function.c;
 import com.netease.ntunisdk.base.function.f;
 import com.netease.ntunisdk.base.utils.Crypto;
@@ -29,27 +30,26 @@ import java.util.TreeMap;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class JfGas {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private SdkBase f27244a;
+    private SdkBase f26473a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface CreateOrderCallback {
         void callbackResult(String str);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface QueryProductCallback {
         void callbackResult();
     }
 
     public JfGas(SdkBase sdkBase) {
-        this.f27244a = sdkBase;
+        this.f26473a = sdkBase;
     }
 
     public static void createOrderTips(final SdkBase sdkBase, String str, final String str2, final String str3) {
@@ -107,7 +107,7 @@ public class JfGas {
                                 Iterator<String> it = map.keySet().iterator();
                                 while (it.hasNext()) {
                                     if (orderInfo.getProductId().equals(map.get(it.next()))) {
-                                        c0.r(str, "check reg product id:", "UniSDK JfGas");
+                                        e.r(str, "check reg product id:", "UniSDK JfGas");
                                         orderInfo.setProductId(str);
                                         break loop0;
                                     }
@@ -118,11 +118,11 @@ public class JfGas {
                     JSONObject jSONObject = new JSONObject();
                     try {
                         jSONObject.putOpt("step", "queryOrder_queryProduct");
-                        jSONObject.putOpt("channel", JfGas.this.f27244a.getChannel());
+                        jSONObject.putOpt("channel", JfGas.this.f26473a.getChannel());
                     } catch (JSONException e5) {
-                        c0.v(e5, new StringBuilder("extraJson:"), "UniSDK JfGas");
+                        e.z(e5, new StringBuilder("extraJson:"), "UniSDK JfGas");
                     }
-                    JfGas.this.f27244a.saveClientLog(orderInfo, jSONObject.toString());
+                    JfGas.this.f26473a.saveClientLog(orderInfo, jSONObject.toString());
                     JfGas.this.a(orderInfo, orderInfo.getOrderChannel());
                 }
             });
@@ -146,7 +146,7 @@ public class JfGas {
                                 Iterator<String> it = map.keySet().iterator();
                                 while (it.hasNext()) {
                                     if (orderInfo.getProductId().equals(map.get(it.next()))) {
-                                        c0.r(str, "check reg product id:", "UniSDK JfGas");
+                                        e.r(str, "check reg product id:", "UniSDK JfGas");
                                         orderInfo.setProductId(str);
                                         break loop0;
                                     }
@@ -157,11 +157,11 @@ public class JfGas {
                     JSONObject jSONObject = new JSONObject();
                     try {
                         jSONObject.putOpt("step", "createOrder_queryProduct");
-                        jSONObject.putOpt("channel", JfGas.this.f27244a.getChannel());
+                        jSONObject.putOpt("channel", JfGas.this.f26473a.getChannel());
                     } catch (JSONException e5) {
-                        c0.v(e5, new StringBuilder("extraJson:"), "UniSDK JfGas");
+                        e.z(e5, new StringBuilder("extraJson:"), "UniSDK JfGas");
                     }
-                    JfGas.this.f27244a.saveClientLog(orderInfo, jSONObject.toString());
+                    JfGas.this.f26473a.saveClientLog(orderInfo, jSONObject.toString());
                     JfGas.this.a(orderInfo, createOrderCallback, orderInfo.getOrderChannel());
                 }
             });
@@ -177,7 +177,7 @@ public class JfGas {
             String strOptString2 = jSONObject2.optString("sdkOrderId");
             String strOptString3 = jSONObject2.optString("signature");
             String strOptString4 = jSONObject2.optString("consumesn");
-            if (this.f27244a.hasFeature("VIRTUAL_ORDER") && !TextUtils.isEmpty(strOptString4)) {
+            if (this.f26473a.hasFeature("VIRTUAL_ORDER") && !TextUtils.isEmpty(strOptString4)) {
                 orderInfo.setSdkOrderId(strOptString4);
             }
             if (!TextUtils.isEmpty(strOptString)) {
@@ -191,7 +191,7 @@ public class JfGas {
             }
         }
         UniSdkUtils.i("UniSDK JfGas", "/createorder success");
-        this.f27244a.a(orderInfo);
+        this.f26473a.a(orderInfo);
     }
 
     public void queryProduct(final QueryProductCallback queryProductCallback) {
@@ -200,10 +200,10 @@ public class JfGas {
         try {
             jSONObject.putOpt("step", "queryProduct_in");
         } catch (JSONException e5) {
-            c0.v(e5, new StringBuilder("extraJson:"), "UniSDK JfGas");
+            e.z(e5, new StringBuilder("extraJson:"), "UniSDK JfGas");
         }
-        this.f27244a.saveClientLog(null, jSONObject.toString());
-        String propStr = this.f27244a.getPropStr(ConstProp.UNISDK_JF_GAS3_URL);
+        this.f26473a.saveClientLog(null, jSONObject.toString());
+        String propStr = this.f26473a.getPropStr(ConstProp.UNISDK_JF_GAS3_URL);
         if (TextUtils.isEmpty(propStr)) {
             UniSdkUtils.e("UniSDK JfGas", "ConstProp.UNISDK_JF_GAS3_URL is empty");
             if (queryProductCallback != null) {
@@ -214,13 +214,13 @@ public class JfGas {
         }
         StringBuilder sb2 = new StringBuilder(propStr);
         if (propStr.endsWith("/")) {
-            sb2.append("query_product?platform=" + this.f27244a.getPlatform());
+            sb2.append("query_product?platform=" + this.f26473a.getPlatform());
         } else {
-            sb2.append("/query_product?platform=" + this.f27244a.getPlatform());
+            sb2.append("/query_product?platform=" + this.f26473a.getPlatform());
         }
         String string = sb2.toString();
-        String channel = this.f27244a.getChannel();
-        String payChannel = this.f27244a.getPayChannel();
+        String channel = this.f26473a.getChannel();
+        String payChannel = this.f26473a.getPayChannel();
         if (!TextUtils.isEmpty(payChannel)) {
             StringBuilder sbP = b.p(channel, ",");
             sbP.append(payChannel.replace("+", ","));
@@ -246,9 +246,9 @@ public class JfGas {
                 try {
                     jSONObject2.putOpt("step", "queryProduct_res");
                 } catch (JSONException e10) {
-                    c0.v(e10, new StringBuilder("extraJson:"), "UniSDK JfGas");
+                    e.z(e10, new StringBuilder("extraJson:"), "UniSDK JfGas");
                 }
-                JfGas.this.f27244a.saveClientLog(null, jSONObject2.toString());
+                JfGas.this.f26473a.saveClientLog(null, jSONObject2.toString());
                 UniSdkUtils.d("UniSDK JfGas", "/queryProduct result=".concat(String.valueOf(str)));
                 if (TextUtils.isEmpty(str)) {
                     UniSdkUtils.e("UniSDK JfGas", "/queryProduct no response");
@@ -266,12 +266,12 @@ public class JfGas {
                     } catch (JSONException e11) {
                         UniSdkUtils.d("UniSDK JfGas", "extraJson:" + e11.getMessage());
                     }
-                    JfGas.this.f27244a.saveClientLog(null, jSONObject2.toString());
+                    JfGas.this.f26473a.saveClientLog(null, jSONObject2.toString());
                     if (200 == iOptInt) {
                         JSONArray jSONArrayOptJSONArray = jSONObject3.optJSONArray("product_list");
                         if (jSONArrayOptJSONArray.length() > 0) {
-                            for (int i10 = 0; i10 < jSONArrayOptJSONArray.length(); i10++) {
-                                OrderInfo.a(jSONArrayOptJSONArray.getJSONObject(i10).toString());
+                            for (int i7 = 0; i7 < jSONArrayOptJSONArray.length(); i7++) {
+                                OrderInfo.a(jSONArrayOptJSONArray.getJSONObject(i7).toString());
                             }
                         }
                         UniSdkUtils.i("UniSDK JfGas", "/queryProduct success");
@@ -308,9 +308,9 @@ public class JfGas {
         try {
             jSONObject.putOpt("step", "queryProduct_exe");
         } catch (JSONException e11) {
-            c0.v(e11, new StringBuilder("extraJson:"), "UniSDK JfGas");
+            e.z(e11, new StringBuilder("extraJson:"), "UniSDK JfGas");
         }
-        this.f27244a.saveClientLog(null, jSONObject.toString());
+        this.f26473a.saveClientLog(null, jSONObject.toString());
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -372,7 +372,7 @@ public class JfGas {
     /* JADX WARN: Unreachable blocks removed: 2, instructions: 2 */
     public void a(final OrderInfo orderInfo, final CreateOrderCallback createOrderCallback, String str) throws Throwable {
         String str2;
-        int i10;
+        int i7;
         String str3;
         String uid;
         String userName;
@@ -405,14 +405,14 @@ public class JfGas {
         JSONObject jSONObject4;
         UniSdkUtils.i("UniSDK JfGas", "JfGas createOrder");
         final OrderInfo orderInfo2 = new OrderInfo(orderInfo);
-        PayChannelManager payChannelManager = this.f27244a.getPayChannelManager();
+        PayChannelManager payChannelManager = this.f26473a.getPayChannelManager();
         if (payChannelManager == null || !payChannelManager.allyPayEnabled()) {
             str2 = str;
         } else {
             str2 = "allysdk";
             orderInfo.setOrderChannel("allysdk");
         }
-        if (this.f27244a.hasFeature("VIRTUAL_ORDER")) {
+        if (this.f26473a.hasFeature("VIRTUAL_ORDER")) {
             str2 = "basechannel";
             orderInfo.setOrderChannel("basechannel");
         }
@@ -421,19 +421,19 @@ public class JfGas {
         try {
             jSONObject5.putOpt("step", "createOrder_in");
         } catch (JSONException e5) {
-            c0.v(e5, new StringBuilder("extraJson:"), "UniSDK JfGas");
+            e.z(e5, new StringBuilder("extraJson:"), "UniSDK JfGas");
         }
-        this.f27244a.saveClientLog(orderInfo, jSONObject5.toString());
+        this.f26473a.saveClientLog(orderInfo, jSONObject5.toString());
         if (TextUtils.isEmpty(channel)) {
             UniSdkUtils.i("UniSDK JfGas", "paychannel empty");
             orderInfo.setOrderStatus(3);
             orderInfo.setOrderErrReason("paychannel empty");
-            this.f27244a.checkOrderDone(orderInfo);
+            this.f26473a.checkOrderDone(orderInfo);
             return;
         }
-        String propStr5 = this.f27244a.getPropStr(ConstProp.UNISDK_CREATEORDER_URL);
+        String propStr5 = this.f26473a.getPropStr(ConstProp.UNISDK_CREATEORDER_URL);
         if (TextUtils.isEmpty(propStr5)) {
-            String propStr6 = this.f27244a.getPropStr(ConstProp.UNISDK_JF_GAS3_URL);
+            String propStr6 = this.f26473a.getPropStr(ConstProp.UNISDK_JF_GAS3_URL);
             if (!TextUtils.isEmpty(propStr6)) {
                 StringBuilder sb2 = new StringBuilder(propStr6);
                 if (propStr6.endsWith("/")) {
@@ -464,37 +464,37 @@ public class JfGas {
             UniSdkUtils.e("UniSDK JfGas", "ConstProp.UNISDK_CREATEORDER_URL is empty");
             orderInfo.setOrderStatus(3);
             orderInfo.setOrderErrReason("create order fail");
-            this.f27244a.checkOrderDone(orderInfo);
+            this.f26473a.checkOrderDone(orderInfo);
             return;
         }
-        String propStr7 = this.f27244a.getPropStr(ConstProp.UID);
+        String propStr7 = this.f26473a.getPropStr(ConstProp.UID);
         if (TextUtils.isEmpty(propStr7) || "0".equals(propStr7)) {
-            propStr7 = this.f27244a.getPropStr(ConstProp.GAS3_UID);
+            propStr7 = this.f26473a.getPropStr(ConstProp.GAS3_UID);
         }
         String str8 = propStr7;
         String str9 = "0";
-        String propStr8 = this.f27244a.getPropStr(ConstProp.USERINFO_UID);
-        String propStr9 = this.f27244a.getPropStr(ConstProp.USERINFO_HOSTID);
-        int propInt = this.f27244a.getPropInt(ConstProp.USERINFO_AID, -1);
+        String propStr8 = this.f26473a.getPropStr(ConstProp.USERINFO_UID);
+        String propStr9 = this.f26473a.getPropStr(ConstProp.USERINFO_HOSTID);
+        int propInt = this.f26473a.getPropInt(ConstProp.USERINFO_AID, -1);
         String jfExtInfo = orderInfo.getJfExtInfo();
         if (TextUtils.isEmpty(jfExtInfo)) {
-            jfExtInfo = this.f27244a.getPropStr(ConstProp.UNISDK_EXT_INFO);
+            jfExtInfo = this.f26473a.getPropStr(ConstProp.UNISDK_EXT_INFO);
         }
         boolean zIsWebPayment = orderInfo.isWebPayment();
         String propStr10 = jfExtInfo;
         String str10 = PushConstants.PUSH_TYPE_WITHDRAW_NOTIFICATION;
         if (zIsWebPayment) {
-            String propStr11 = this.f27244a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
+            String propStr11 = this.f26473a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
             if (!TextUtils.isEmpty(propStr11)) {
                 propStr10 = propStr11;
             }
             str9 = PushConstants.PUSH_TYPE_WITHDRAW_NOTIFICATION;
-            i10 = 2;
+            i7 = 2;
         } else {
-            i10 = 1;
+            i7 = 1;
         }
         if (TextUtils.isEmpty(propStr10)) {
-            propStr10 = this.f27244a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
+            propStr10 = this.f26473a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
         }
         String jfExtInfo2 = propStr10;
         String qrCodeParams = orderInfo.getQrCodeParams();
@@ -503,11 +503,11 @@ public class JfGas {
                 try {
                     if (orderInfo.isWebPayment() && !TextUtils.isEmpty(qrCodeParams)) {
                         str3 = ConstProp.UNISDK_CREATEORDER_URL;
-                        c0.r(qrCodeParams, "qrCodeParams=", "UniSDK JfGas");
+                        e.r(qrCodeParams, "qrCodeParams=", "UniSDK JfGas");
                         try {
                             jSONObject4 = new JSONObject(qrCodeParams);
                         } catch (JSONException e8) {
-                            c0.v(e8, new StringBuilder("数据qrCodeParams json解析错误:"), "UniSDK JfGas");
+                            e.z(e8, new StringBuilder("数据qrCodeParams json解析错误:"), "UniSDK JfGas");
                             jSONObject4 = null;
                         }
                         if (jSONObject4 != null) {
@@ -533,7 +533,7 @@ public class JfGas {
                         } else {
                             propInt = Integer.parseInt(orderInfo.getAid());
                         }
-                        int i11 = propInt;
+                        int i10 = propInt;
                         if (TextUtils.isEmpty(orderInfo.getServerId())) {
                             orderInfo.setServerId(serverId);
                         } else {
@@ -549,37 +549,37 @@ public class JfGas {
                         } else {
                             jfExtInfo2 = orderInfo.getJfExtInfo();
                         }
-                        int i12 = Integer.parseInt(serverId);
+                        int i11 = Integer.parseInt(serverId);
                         jSONObject = new JSONObject();
                         if ("netease_simulator".equals(channel)) {
                             UniSdkUtils.d("UniSDK JfGas", "change netease_simulator paychannel");
-                            channel = this.f27244a.getChannel();
+                            channel = this.f26473a.getChannel();
                             orderInfo.setOrderChannel(channel);
                         }
-                        c0.r(channel, "paychannel=", "UniSDK JfGas");
+                        e.r(channel, "paychannel=", "UniSDK JfGas");
                         String str11 = jfExtInfo2;
-                        jSONObject.put("gameid", this.f27244a.getPropStr(ConstProp.JF_GAMEID));
-                        jSONObject.put("hostid", i12);
+                        jSONObject.put("gameid", this.f26473a.getPropStr(ConstProp.JF_GAMEID));
+                        jSONObject.put("hostid", i11);
                         jSONObject.put("login_channel", SdkBase.a());
                         jSONObject.put("pay_channel", channel);
-                        jSONObject.put("app_channel", this.f27244a.getAppChannel());
-                        jSONObject.put("platform", this.f27244a.getPlatform());
+                        jSONObject.put("app_channel", this.f26473a.getAppChannel());
+                        jSONObject.put("platform", this.f26473a.getPlatform());
                         jSONObject.put("sdkuid", uid);
-                        SdkBase sdkBase = this.f27244a;
+                        SdkBase sdkBase = this.f26473a;
                         jSONObject.put(HianalyticsBaseData.SDK_VERSION, sdkBase.getSDKVersion(sdkBase.getChannel()));
-                        jSONObject.put("aid", i11);
+                        jSONObject.put("aid", i10);
                         jSONObject.put("roleid", userName);
                         jSONObject.put("goodsid", orderInfo.getProductId());
                         jSONObject.put("goodscount", orderInfo.getCount());
                         jSONObject.put("timestamp", (int) (System.currentTimeMillis() / 1000));
-                        udid = this.f27244a.getUdid();
+                        udid = this.f26473a.getUdid();
                         if (TextUtils.isEmpty(udid)) {
-                            deviceUDID = UniSdkUtils.getDeviceUDID(this.f27244a.myCtx);
+                            deviceUDID = UniSdkUtils.getDeviceUDID(this.f26473a.myCtx);
                             if (TextUtils.isEmpty(deviceUDID)) {
                                 deviceUDID = "unknown";
                             }
                             String str12 = deviceUDID;
-                            this.f27244a.setPropStr(ConstProp.UDID, str12);
+                            this.f26473a.setPropStr(ConstProp.UDID, str12);
                             JSONObject jSONObject6 = new JSONObject();
                             try {
                                 jSONObject6.putOpt("step", "reset_udid");
@@ -587,18 +587,18 @@ public class JfGas {
                             } catch (JSONException e10) {
                                 UniSdkUtils.d("UniSDK JfGas", "extraJson:" + e10.getMessage());
                             }
-                            this.f27244a.saveClientLog(orderInfo, jSONObject6.toString());
+                            this.f26473a.saveClientLog(orderInfo, jSONObject6.toString());
                             udid = str12;
                         }
                         jSONObject.put("udid", udid);
-                        jSONObject.put("deviceid", this.f27244a.getPropStr(ConstProp.DEVICE_ID));
-                        jSONObject.put("source", i10);
+                        jSONObject.put("deviceid", this.f26473a.getPropStr(ConstProp.DEVICE_ID));
+                        jSONObject.put("source", i7);
                         jSONObject.put("ext_info", str11);
-                        appChannel = this.f27244a.getAppChannel();
-                        platform = this.f27244a.getPlatform();
+                        appChannel = this.f26473a.getAppChannel();
+                        platform = this.f26473a.getPlatform();
                         if (orderInfo.isWebPayment()) {
-                            appChannel = this.f27244a.getPropStr(ConstProp.SOURCE_APP_CHANNEL);
-                            platform = this.f27244a.getPropStr(ConstProp.SOURCE_PLATFORM);
+                            appChannel = this.f26473a.getPropStr(ConstProp.SOURCE_APP_CHANNEL);
+                            platform = this.f26473a.getPropStr(ConstProp.SOURCE_PLATFORM);
                         }
                         if (TextUtils.isEmpty(appChannel)) {
                             appChannel = "";
@@ -608,8 +608,8 @@ public class JfGas {
                             platform = "";
                         }
                         jSONObject.put("source_platform", platform);
-                        jSONObject.putOpt("sdklog", f.a(this.f27244a.myCtx, orderInfo).toString());
-                        propStr = this.f27244a.getPropStr(ConstProp.UNISDK_SERVER_EXTPARAM);
+                        jSONObject.putOpt("sdklog", f.a(this.f26473a.myCtx, orderInfo).toString());
+                        propStr = this.f26473a.getPropStr(ConstProp.UNISDK_SERVER_EXTPARAM);
                         if (!TextUtils.isEmpty(propStr)) {
                             jSONObject2 = new JSONObject(propStr);
                         } else {
@@ -617,7 +617,7 @@ public class JfGas {
                         }
                         unisdkJfExtCid = orderInfo.getUnisdkJfExtCid();
                         if (TextUtils.isEmpty(unisdkJfExtCid)) {
-                            unisdkJfExtCid = this.f27244a.getPropStr(ConstProp.UNISDK_JF_EXT_CID);
+                            unisdkJfExtCid = this.f26473a.getPropStr(ConstProp.UNISDK_JF_EXT_CID);
                         }
                         if (!TextUtils.isEmpty(unisdkJfExtCid)) {
                             jSONObject2.put("cid", unisdkJfExtCid);
@@ -650,8 +650,8 @@ public class JfGas {
                                 jSONObject2.put("serviceid", str6.split(",")[0]);
                             }
                             jSONObject2.put("channelid", channel);
-                            jSONObject2.put("appversion", UniSdkUtils.getAppVersionName(this.f27244a.myCtx));
-                            jSONObject2.put("imei", UniSdkUtils.getMobileIMEI(this.f27244a.myCtx));
+                            jSONObject2.put("appversion", UniSdkUtils.getAppVersionName(this.f26473a.myCtx));
+                            jSONObject2.put("imei", UniSdkUtils.getMobileIMEI(this.f26473a.myCtx));
                         } else if ("youxiqun_sdk".equals(channel)) {
                             jSONObject2.put("sessionid", SdkMgr.getInst().getPropStr(ConstProp.SESSION));
                         } else if ("myapp".equals(channel)) {
@@ -679,12 +679,12 @@ public class JfGas {
                         if (!TextUtils.isEmpty(propStr3)) {
                             jSONObject.put("aas_language", propStr3);
                         }
-                        String appPackageName = UniSdkUtils.getAppPackageName(this.f27244a.myCtx);
+                        String appPackageName = UniSdkUtils.getAppPackageName(this.f26473a.myCtx);
                         strA = c.a();
-                        jfPaylMap = this.f27244a.getJfPaylMap(orderInfo);
-                        it = this.f27244a.sdkInstMap.keySet().iterator();
+                        jfPaylMap = this.f26473a.getJfPaylMap(orderInfo);
+                        it = this.f26473a.sdkInstMap.keySet().iterator();
                         while (it.hasNext()) {
-                            jfPaylMap2 = this.f27244a.sdkInstMap.get(it.next()).getJfPaylMap(orderInfo);
+                            jfPaylMap2 = this.f26473a.sdkInstMap.get(it.next()).getJfPaylMap(orderInfo);
                             if (jfPaylMap != null) {
                                 jfPaylMap = jfPaylMap2;
                             } else if (jfPaylMap2 != null) {
@@ -740,15 +740,15 @@ public class JfGas {
                                     jSONObject7.putOpt("step", "createOrder_res");
                                     jSONObject7.putOpt("res", str15);
                                 } catch (JSONException e11) {
-                                    c0.v(e11, new StringBuilder("extraJson:"), "UniSDK JfGas");
+                                    e.z(e11, new StringBuilder("extraJson:"), "UniSDK JfGas");
                                 }
-                                JfGas.this.f27244a.saveClientLog(orderInfo, jSONObject7.toString());
+                                JfGas.this.f26473a.saveClientLog(orderInfo, jSONObject7.toString());
                                 UniSdkUtils.d("UniSDK JfGas", "/createorder result=".concat(String.valueOf(str15)));
                                 if (TextUtils.isEmpty(str15)) {
                                     UniSdkUtils.e("UniSDK JfGas", "/createorder no response");
                                     orderInfo.setOrderStatus(3);
                                     orderInfo.setOrderErrReason("create order fail");
-                                    JfGas.this.f27244a.checkOrderDone(orderInfo);
+                                    JfGas.this.f26473a.checkOrderDone(orderInfo);
                                     return false;
                                 }
                                 try {
@@ -766,12 +766,12 @@ public class JfGas {
                                         try {
                                             StringBuilder sb5 = new StringBuilder();
                                             str17 = "create order fail";
-                                            for (int i13 = 0; i13 < jSONArrayOptJSONArray.length(); i13++) {
+                                            for (int i12 = 0; i12 < jSONArrayOptJSONArray.length(); i12++) {
                                                 try {
-                                                    if (i13 == jSONArrayOptJSONArray.length() - 1) {
-                                                        sb5.append(jSONArrayOptJSONArray.optString(i13));
+                                                    if (i12 == jSONArrayOptJSONArray.length() - 1) {
+                                                        sb5.append(jSONArrayOptJSONArray.optString(i12));
                                                     } else {
-                                                        sb5.append(jSONArrayOptJSONArray.optString(i13));
+                                                        sb5.append(jSONArrayOptJSONArray.optString(i12));
                                                         sb5.append(",");
                                                     }
                                                 } catch (JSONException e12) {
@@ -780,7 +780,7 @@ public class JfGas {
                                                     orderInfo.setOrderStatus(3);
                                                 }
                                             }
-                                            JfGas.this.f27244a.setPropStr(ConstProp.AAS_VERSION, sb5.toString());
+                                            JfGas.this.f26473a.setPropStr(ConstProp.AAS_VERSION, sb5.toString());
                                         } catch (JSONException e13) {
                                             e = e13;
                                             str17 = "create order fail";
@@ -819,10 +819,10 @@ public class JfGas {
                                     } else {
                                         orderInfo.setOrderStatus(3);
                                     }
-                                    JfGas.createOrderTips(JfGas.this.f27244a, strOptString4, strOptString3, strOptString5);
+                                    JfGas.createOrderTips(JfGas.this.f26473a, strOptString4, strOptString3, strOptString5);
                                     UniSdkUtils.e("UniSDK JfGas", "/createorder fail");
                                     orderInfo.setOrderErrReason(str17);
-                                    JfGas.this.f27244a.checkOrderDone(orderInfo);
+                                    JfGas.this.f26473a.checkOrderDone(orderInfo);
                                     return z;
                                 } catch (JSONException e14) {
                                     e = e14;
@@ -845,7 +845,7 @@ public class JfGas {
                         }
                         HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).addItem(queueItemNewQueueItem);
                         jSONObject5.putOpt("step", "createOrder_exe");
-                        this.f27244a.saveClientLog(orderInfo, jSONObject5.toString());
+                        this.f26473a.saveClientLog(orderInfo, jSONObject5.toString());
                         return;
                     }
                     str7 = str7;
@@ -853,46 +853,46 @@ public class JfGas {
                     str10 = str9;
                     jSONObject5.putOpt("step", "createOrder_exe");
                 } catch (JSONException e12) {
-                    c0.v(e12, new StringBuilder("extraJson:"), "UniSDK JfGas");
+                    e.z(e12, new StringBuilder("extraJson:"), "UniSDK JfGas");
                 }
                 String str15 = jfExtInfo2;
-                jSONObject.put("gameid", this.f27244a.getPropStr(ConstProp.JF_GAMEID));
-                jSONObject.put("hostid", i12);
+                jSONObject.put("gameid", this.f26473a.getPropStr(ConstProp.JF_GAMEID));
+                jSONObject.put("hostid", i11);
                 jSONObject.put("login_channel", SdkBase.a());
                 jSONObject.put("pay_channel", channel);
-                jSONObject.put("app_channel", this.f27244a.getAppChannel());
-                jSONObject.put("platform", this.f27244a.getPlatform());
+                jSONObject.put("app_channel", this.f26473a.getAppChannel());
+                jSONObject.put("platform", this.f26473a.getPlatform());
                 jSONObject.put("sdkuid", uid);
-                SdkBase sdkBase2 = this.f27244a;
+                SdkBase sdkBase2 = this.f26473a;
                 jSONObject.put(HianalyticsBaseData.SDK_VERSION, sdkBase2.getSDKVersion(sdkBase2.getChannel()));
-                jSONObject.put("aid", i11);
+                jSONObject.put("aid", i10);
                 jSONObject.put("roleid", userName);
                 jSONObject.put("goodsid", orderInfo.getProductId());
                 jSONObject.put("goodscount", orderInfo.getCount());
                 jSONObject.put("timestamp", (int) (System.currentTimeMillis() / 1000));
-                udid = this.f27244a.getUdid();
+                udid = this.f26473a.getUdid();
                 if (TextUtils.isEmpty(udid)) {
-                    deviceUDID = UniSdkUtils.getDeviceUDID(this.f27244a.myCtx);
+                    deviceUDID = UniSdkUtils.getDeviceUDID(this.f26473a.myCtx);
                     if (TextUtils.isEmpty(deviceUDID)) {
                         deviceUDID = "unknown";
                     }
                     String str16 = deviceUDID;
-                    this.f27244a.setPropStr(ConstProp.UDID, str16);
+                    this.f26473a.setPropStr(ConstProp.UDID, str16);
                     JSONObject jSONObject7 = new JSONObject();
                     jSONObject7.putOpt("step", "reset_udid");
                     jSONObject7.putOpt("udid", str16);
-                    this.f27244a.saveClientLog(orderInfo, jSONObject7.toString());
+                    this.f26473a.saveClientLog(orderInfo, jSONObject7.toString());
                     udid = str16;
                 }
                 jSONObject.put("udid", udid);
-                jSONObject.put("deviceid", this.f27244a.getPropStr(ConstProp.DEVICE_ID));
-                jSONObject.put("source", i10);
+                jSONObject.put("deviceid", this.f26473a.getPropStr(ConstProp.DEVICE_ID));
+                jSONObject.put("source", i7);
                 jSONObject.put("ext_info", str15);
-                appChannel = this.f27244a.getAppChannel();
-                platform = this.f27244a.getPlatform();
+                appChannel = this.f26473a.getAppChannel();
+                platform = this.f26473a.getPlatform();
                 if (orderInfo.isWebPayment()) {
-                    appChannel = this.f27244a.getPropStr(ConstProp.SOURCE_APP_CHANNEL);
-                    platform = this.f27244a.getPropStr(ConstProp.SOURCE_PLATFORM);
+                    appChannel = this.f26473a.getPropStr(ConstProp.SOURCE_APP_CHANNEL);
+                    platform = this.f26473a.getPropStr(ConstProp.SOURCE_PLATFORM);
                 }
                 if (TextUtils.isEmpty(appChannel)) {
                     appChannel = "";
@@ -902,8 +902,8 @@ public class JfGas {
                     platform = "";
                 }
                 jSONObject.put("source_platform", platform);
-                jSONObject.putOpt("sdklog", f.a(this.f27244a.myCtx, orderInfo).toString());
-                propStr = this.f27244a.getPropStr(ConstProp.UNISDK_SERVER_EXTPARAM);
+                jSONObject.putOpt("sdklog", f.a(this.f26473a.myCtx, orderInfo).toString());
+                propStr = this.f26473a.getPropStr(ConstProp.UNISDK_SERVER_EXTPARAM);
                 if (!TextUtils.isEmpty(propStr)) {
                     jSONObject2 = new JSONObject(propStr);
                 } else {
@@ -911,7 +911,7 @@ public class JfGas {
                 }
                 unisdkJfExtCid = orderInfo.getUnisdkJfExtCid();
                 if (TextUtils.isEmpty(unisdkJfExtCid)) {
-                    unisdkJfExtCid = this.f27244a.getPropStr(ConstProp.UNISDK_JF_EXT_CID);
+                    unisdkJfExtCid = this.f26473a.getPropStr(ConstProp.UNISDK_JF_EXT_CID);
                 }
                 if (!TextUtils.isEmpty(unisdkJfExtCid)) {
                     jSONObject2.put("cid", unisdkJfExtCid);
@@ -941,8 +941,8 @@ public class JfGas {
                         jSONObject2.put("serviceid", str6.split(",")[0]);
                     }
                     jSONObject2.put("channelid", channel);
-                    jSONObject2.put("appversion", UniSdkUtils.getAppVersionName(this.f27244a.myCtx));
-                    jSONObject2.put("imei", UniSdkUtils.getMobileIMEI(this.f27244a.myCtx));
+                    jSONObject2.put("appversion", UniSdkUtils.getAppVersionName(this.f26473a.myCtx));
+                    jSONObject2.put("imei", UniSdkUtils.getMobileIMEI(this.f26473a.myCtx));
                 } else if ("youxiqun_sdk".equals(channel)) {
                     jSONObject2.put("sessionid", SdkMgr.getInst().getPropStr(ConstProp.SESSION));
                 } else if ("myapp".equals(channel)) {
@@ -970,12 +970,12 @@ public class JfGas {
                 if (!TextUtils.isEmpty(propStr3)) {
                     jSONObject.put("aas_language", propStr3);
                 }
-                String appPackageName2 = UniSdkUtils.getAppPackageName(this.f27244a.myCtx);
+                String appPackageName2 = UniSdkUtils.getAppPackageName(this.f26473a.myCtx);
                 strA = c.a();
-                jfPaylMap = this.f27244a.getJfPaylMap(orderInfo);
-                it = this.f27244a.sdkInstMap.keySet().iterator();
+                jfPaylMap = this.f26473a.getJfPaylMap(orderInfo);
+                it = this.f26473a.sdkInstMap.keySet().iterator();
                 while (it.hasNext()) {
-                    jfPaylMap2 = this.f27244a.sdkInstMap.get(it.next()).getJfPaylMap(orderInfo);
+                    jfPaylMap2 = this.f26473a.sdkInstMap.get(it.next()).getJfPaylMap(orderInfo);
                     if (jfPaylMap != null) {
                         jfPaylMap = jfPaylMap2;
                     } else if (jfPaylMap2 != null) {
@@ -1031,15 +1031,15 @@ public class JfGas {
                             jSONObject8.putOpt("step", "createOrder_res");
                             jSONObject8.putOpt("res", str18);
                         } catch (JSONException e13) {
-                            c0.v(e13, new StringBuilder("extraJson:"), "UniSDK JfGas");
+                            e.z(e13, new StringBuilder("extraJson:"), "UniSDK JfGas");
                         }
-                        JfGas.this.f27244a.saveClientLog(orderInfo, jSONObject8.toString());
+                        JfGas.this.f26473a.saveClientLog(orderInfo, jSONObject8.toString());
                         UniSdkUtils.d("UniSDK JfGas", "/createorder result=".concat(String.valueOf(str18)));
                         if (TextUtils.isEmpty(str18)) {
                             UniSdkUtils.e("UniSDK JfGas", "/createorder no response");
                             orderInfo.setOrderStatus(3);
                             orderInfo.setOrderErrReason("create order fail");
-                            JfGas.this.f27244a.checkOrderDone(orderInfo);
+                            JfGas.this.f26473a.checkOrderDone(orderInfo);
                             return false;
                         }
                         try {
@@ -1057,12 +1057,12 @@ public class JfGas {
                                 try {
                                     StringBuilder sb6 = new StringBuilder();
                                     str110 = "create order fail";
-                                    for (int i13 = 0; i13 < jSONArrayOptJSONArray.length(); i13++) {
+                                    for (int i12 = 0; i12 < jSONArrayOptJSONArray.length(); i12++) {
                                         try {
-                                            if (i13 == jSONArrayOptJSONArray.length() - 1) {
-                                                sb6.append(jSONArrayOptJSONArray.optString(i13));
+                                            if (i12 == jSONArrayOptJSONArray.length() - 1) {
+                                                sb6.append(jSONArrayOptJSONArray.optString(i12));
                                             } else {
-                                                sb6.append(jSONArrayOptJSONArray.optString(i13));
+                                                sb6.append(jSONArrayOptJSONArray.optString(i12));
                                                 sb6.append(",");
                                             }
                                         } catch (JSONException e14) {
@@ -1071,7 +1071,7 @@ public class JfGas {
                                             orderInfo.setOrderStatus(3);
                                         }
                                     }
-                                    JfGas.this.f27244a.setPropStr(ConstProp.AAS_VERSION, sb6.toString());
+                                    JfGas.this.f26473a.setPropStr(ConstProp.AAS_VERSION, sb6.toString());
                                 } catch (JSONException e15) {
                                     e = e15;
                                     str110 = "create order fail";
@@ -1110,10 +1110,10 @@ public class JfGas {
                             } else {
                                 orderInfo.setOrderStatus(3);
                             }
-                            JfGas.createOrderTips(JfGas.this.f27244a, strOptString4, strOptString3, strOptString5);
+                            JfGas.createOrderTips(JfGas.this.f26473a, strOptString4, strOptString3, strOptString5);
                             UniSdkUtils.e("UniSDK JfGas", "/createorder fail");
                             orderInfo.setOrderErrReason(str110);
-                            JfGas.this.f27244a.checkOrderDone(orderInfo);
+                            JfGas.this.f26473a.checkOrderDone(orderInfo);
                             return z;
                         } catch (JSONException e16) {
                             e = e16;
@@ -1131,29 +1131,29 @@ public class JfGas {
                     UniSdkUtils.d("UniSDK JfGas", "JF_CLIENT_KEY empty");
                 }
                 HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).addItem(queueItemNewQueueItem);
-                this.f27244a.saveClientLog(orderInfo, jSONObject5.toString());
+                this.f26473a.saveClientLog(orderInfo, jSONObject5.toString());
                 return;
             } catch (JSONException e13) {
                 e13.printStackTrace();
                 UniSdkUtils.e("UniSDK JfGas", "JSONException:" + e13.getMessage());
                 orderInfo.setOrderStatus(3);
                 orderInfo.setOrderErrReason("create order fail");
-                this.f27244a.checkOrderDone(orderInfo);
+                this.f26473a.checkOrderDone(orderInfo);
                 return;
             }
-            int i13 = Integer.parseInt(serverId);
+            int i12 = Integer.parseInt(serverId);
             jSONObject = new JSONObject();
             if ("netease_simulator".equals(channel)) {
                 UniSdkUtils.d("UniSDK JfGas", "change netease_simulator paychannel");
-                channel = this.f27244a.getChannel();
+                channel = this.f26473a.getChannel();
                 orderInfo.setOrderChannel(channel);
             }
-            c0.r(channel, "paychannel=", "UniSDK JfGas");
+            e.r(channel, "paychannel=", "UniSDK JfGas");
         } catch (Exception unused2) {
             UniSdkUtils.e("UniSDK JfGas", "set ConstProp.USERINFO_HOSTID value must int");
             orderInfo.setOrderStatus(3);
             orderInfo.setOrderErrReason("set ConstProp.USERINFO_HOSTID value must int");
-            this.f27244a.checkOrderDone(orderInfo);
+            this.f26473a.checkOrderDone(orderInfo);
             return;
         }
         uid = str8;
@@ -1169,7 +1169,7 @@ public class JfGas {
         } else {
             propInt = Integer.parseInt(orderInfo.getAid());
         }
-        int i14 = propInt;
+        int i13 = propInt;
         if (TextUtils.isEmpty(orderInfo.getServerId())) {
             orderInfo.setServerId(serverId);
         } else {
@@ -1290,14 +1290,14 @@ public class JfGas {
         try {
             jSONObject4.putOpt("step", "queryOrder_in");
         } catch (JSONException e5) {
-            c0.v(e5, new StringBuilder("extraJson:"), "UniSDK JfGas");
+            e.z(e5, new StringBuilder("extraJson:"), "UniSDK JfGas");
         }
-        this.f27244a.saveClientLog(orderInfo, jSONObject4.toString());
+        this.f26473a.saveClientLog(orderInfo, jSONObject4.toString());
         String propStr4 = SdkMgr.getInst().getPropStr(ConstProp.UNISDK_QUERYORDER_URL);
         if (TextUtils.isEmpty(propStr4)) {
             str3 = ConstProp.UNISDK_QUERYORDER_URL;
             str2 = "OrdersEncrypted_";
-            String propStr5 = this.f27244a.getPropStr(ConstProp.UNISDK_JF_GAS3_URL);
+            String propStr5 = this.f26473a.getPropStr(ConstProp.UNISDK_JF_GAS3_URL);
             if (!TextUtils.isEmpty(propStr5)) {
                 StringBuilder sb3 = new StringBuilder(propStr5);
                 if (propStr5.endsWith("/")) {
@@ -1330,7 +1330,7 @@ public class JfGas {
             obj = str;
             if ("netease_simulator".equals(obj)) {
                 UniSdkUtils.d("UniSDK JfGas", "change netease_simulator paychannel");
-                String channel = this.f27244a.getChannel();
+                String channel = this.f26473a.getChannel();
                 orderInfo.setOrderChannel(channel);
                 obj = channel;
             }
@@ -1345,15 +1345,15 @@ public class JfGas {
                             }
                             String str11 = propStr2;
                             String propStr6 = SdkMgr.getInst().getPropStr(ConstProp.USERINFO_UID);
-                            String propStr7 = this.f27244a.getPropStr(ConstProp.USERINFO_HOSTID);
-                            propInt = this.f27244a.getPropInt(ConstProp.USERINFO_AID, -1);
+                            String propStr7 = this.f26473a.getPropStr(ConstProp.USERINFO_HOSTID);
+                            propInt = this.f26473a.getPropInt(ConstProp.USERINFO_AID, -1);
                             jfExtInfo = orderInfo.getJfExtInfo();
                             if (TextUtils.isEmpty(jfExtInfo)) {
-                                jfExtInfo = this.f27244a.getPropStr(ConstProp.UNISDK_EXT_INFO);
+                                jfExtInfo = this.f26473a.getPropStr(ConstProp.UNISDK_EXT_INFO);
                             }
                             str5 = jfExtInfo;
                             if (orderInfo.isWebPayment()) {
-                                jfExtInfo2 = this.f27244a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
+                                jfExtInfo2 = this.f26473a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
                                 if (TextUtils.isEmpty(jfExtInfo2)) {
                                     jfExtInfo2 = str5;
                                 }
@@ -1361,16 +1361,16 @@ public class JfGas {
                                 jfExtInfo2 = str5;
                             }
                             if (TextUtils.isEmpty(jfExtInfo2)) {
-                                jfExtInfo2 = this.f27244a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
+                                jfExtInfo2 = this.f26473a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
                             }
                             String qrCodeParams = orderInfo.getQrCodeParams();
                             if (!orderInfo.isWebPayment() && !TextUtils.isEmpty(qrCodeParams)) {
                                 str6 = "OrdersCreated_";
-                                c0.r(qrCodeParams, "qrCodeParams=", "UniSDK JfGas");
+                                e.r(qrCodeParams, "qrCodeParams=", "UniSDK JfGas");
                                 try {
                                     jSONObject3 = new JSONObject(qrCodeParams);
                                 } catch (JSONException e8) {
-                                    c0.v(e8, new StringBuilder("数据qrCodeParams json解析错误:"), "UniSDK JfGas");
+                                    e.z(e8, new StringBuilder("数据qrCodeParams json解析错误:"), "UniSDK JfGas");
                                     jSONObject3 = null;
                                 }
                                 if (jSONObject3 != null) {
@@ -1396,7 +1396,7 @@ public class JfGas {
                                 } else {
                                     propInt = Integer.parseInt(orderInfo.getAid());
                                 }
-                                int i10 = propInt;
+                                int i7 = propInt;
                                 if (TextUtils.isEmpty(orderInfo.getServerId())) {
                                     orderInfo.setServerId(serverId);
                                 } else {
@@ -1413,19 +1413,19 @@ public class JfGas {
                                 } else {
                                     jfExtInfo2 = orderInfo.getJfExtInfo();
                                 }
-                                int i11 = Integer.parseInt(serverId);
+                                int i10 = Integer.parseInt(serverId);
                                 jSONObject = new JSONObject();
-                                jSONObject.put("gameid", this.f27244a.getPropStr(ConstProp.JF_GAMEID));
-                                jSONObject.put("hostid", i11);
+                                jSONObject.put("gameid", this.f26473a.getPropStr(ConstProp.JF_GAMEID));
+                                jSONObject.put("hostid", i10);
                                 jSONObject.put("login_channel", SdkBase.a());
                                 jSONObject.put("pay_channel", obj);
-                                jSONObject.put("app_channel", this.f27244a.getAppChannel());
-                                jSONObject.put("platform", this.f27244a.getPlatform());
+                                jSONObject.put("app_channel", this.f26473a.getAppChannel());
+                                jSONObject.put("platform", this.f26473a.getPlatform());
                                 jSONObject.put("sn", orderInfo.getOrderId());
                                 jSONObject.put("sdkuid", uid);
-                                SdkBase sdkBase = this.f27244a;
+                                SdkBase sdkBase = this.f26473a;
                                 jSONObject.put(HianalyticsBaseData.SDK_VERSION, sdkBase.getSDKVersion(sdkBase.getChannel()));
-                                jSONObject.put("aid", i10);
+                                jSONObject.put("aid", i7);
                                 jSONObject.put("roleid", str7);
                                 if (TextUtils.isEmpty(orderInfo.getOrderCurrency())) {
                                     orderCurrency = "CNY";
@@ -1435,14 +1435,14 @@ public class JfGas {
                                 jSONObject.put(ConstProp.CURRENCY, orderCurrency);
                                 jSONObject.put("ext_info", jfExtInfo2);
                                 jSONObject.put("state", orderInfo.getOrderStatus());
-                                udid = this.f27244a.getUdid();
+                                udid = this.f26473a.getUdid();
                                 if (TextUtils.isEmpty(udid)) {
-                                    deviceUDID = UniSdkUtils.getDeviceUDID(this.f27244a.myCtx);
+                                    deviceUDID = UniSdkUtils.getDeviceUDID(this.f26473a.myCtx);
                                     if (TextUtils.isEmpty(deviceUDID)) {
                                         deviceUDID = "unknown";
                                     }
                                     String str12 = deviceUDID;
-                                    this.f27244a.setPropStr(ConstProp.UDID, str12);
+                                    this.f26473a.setPropStr(ConstProp.UDID, str12);
                                     JSONObject jSONObject5 = new JSONObject();
                                     try {
                                         jSONObject5.putOpt("step", "reset_udid");
@@ -1451,7 +1451,7 @@ public class JfGas {
                                         UniSdkUtils.d("UniSDK JfGas", "extraJson:" + e10.getMessage());
                                     }
                                     orderInfo2 = orderInfo;
-                                    this.f27244a.saveClientLog(orderInfo2, jSONObject5.toString());
+                                    this.f26473a.saveClientLog(orderInfo2, jSONObject5.toString());
                                     udid = str12;
                                 } else {
                                     orderInfo2 = orderInfo;
@@ -1466,7 +1466,7 @@ public class JfGas {
                                 }
                                 unisdkJfExtCid = orderInfo2.getUnisdkJfExtCid();
                                 if (TextUtils.isEmpty(unisdkJfExtCid)) {
-                                    unisdkJfExtCid = this.f27244a.getPropStr(ConstProp.UNISDK_JF_EXT_CID);
+                                    unisdkJfExtCid = this.f26473a.getPropStr(ConstProp.UNISDK_JF_EXT_CID);
                                 }
                                 if (!TextUtils.isEmpty(unisdkJfExtCid)) {
                                     jSONObject2.put("cid", unisdkJfExtCid);
@@ -1489,7 +1489,7 @@ public class JfGas {
                                     sb4.append(str13);
                                     String string3 = sb4.toString();
                                     String str14 = str6;
-                                    String string4 = this.f27244a.getSharedPrefUniSDKServer().getString(str14.concat(String.valueOf(str7)), "");
+                                    String string4 = this.f26473a.getSharedPrefUniSDKServer().getString(str14.concat(String.valueOf(str7)), "");
                                     TreeMap treeMap2 = new TreeMap();
                                     try {
                                         try {
@@ -1515,7 +1515,7 @@ public class JfGas {
                                                     UniSdkUtils.d("UniSDK JfGas", "orders_created=".concat(String.valueOf(string5)));
                                                     String strEncodeToString = Base64.encodeToString(string5.getBytes(), 0);
                                                     String str15 = str2;
-                                                    string2 = this.f27244a.getSharedPrefUniSDKServer().getString(str15.concat(String.valueOf(str7)), "");
+                                                    string2 = this.f26473a.getSharedPrefUniSDKServer().getString(str15.concat(String.valueOf(str7)), "");
                                                     treeMap = new TreeMap();
                                                     if (!TextUtils.isEmpty(string2)) {
                                                         treeMap.put("encrypted", string2);
@@ -1527,15 +1527,15 @@ public class JfGas {
                                                     treeMap3.put("sn", str13);
                                                     treeMap3.put("timestamp", Long.valueOf(System.currentTimeMillis() / 1000));
                                                     String strEncodeToString2 = Base64.encodeToString(Crypto.aesEncrypt(StrUtil.mapToJson(treeMap3).toString().getBytes(str10), strGenAESKey), 0);
-                                                    SharedPreferences.Editor editorEdit = this.f27244a.getSharedPrefUniSDKServer().edit();
+                                                    SharedPreferences.Editor editorEdit = this.f26473a.getSharedPrefUniSDKServer().edit();
                                                     editorEdit.putString(str14.concat(String.valueOf(str7)), strEncodeToString);
                                                     editorEdit.putString(str15.concat(String.valueOf(str7)), strRsaEncrypt);
                                                     editorEdit.putString(string3, strEncodeToString2);
                                                     editorEdit.commit();
-                                                    jfQueryOrderlMap = this.f27244a.getJfQueryOrderlMap(orderInfo2);
-                                                    it = this.f27244a.sdkInstMap.keySet().iterator();
+                                                    jfQueryOrderlMap = this.f26473a.getJfQueryOrderlMap(orderInfo2);
+                                                    it = this.f26473a.sdkInstMap.keySet().iterator();
                                                     while (it.hasNext()) {
-                                                        jfQueryOrderlMap2 = this.f27244a.sdkInstMap.get(it.next()).getJfQueryOrderlMap(orderInfo2);
+                                                        jfQueryOrderlMap2 = this.f26473a.sdkInstMap.get(it.next()).getJfQueryOrderlMap(orderInfo2);
                                                         if (jfQueryOrderlMap != null) {
                                                             jfQueryOrderlMap = jfQueryOrderlMap2;
                                                         } else if (jfQueryOrderlMap2 != null) {
@@ -1572,9 +1572,9 @@ public class JfGas {
                                                                 jSONObject7.putOpt("step", "queryOrder_res");
                                                                 jSONObject7.putOpt("res", str17);
                                                             } catch (JSONException e13) {
-                                                                c0.v(e13, new StringBuilder("extraJson:"), "UniSDK JfGas");
+                                                                e.z(e13, new StringBuilder("extraJson:"), "UniSDK JfGas");
                                                             }
-                                                            JfGas.this.f27244a.saveClientLog(orderInfo2, jSONObject7.toString());
+                                                            JfGas.this.f26473a.saveClientLog(orderInfo2, jSONObject7.toString());
                                                             UniSdkUtils.d("UniSDK JfGas", "/queryOrder result=".concat(String.valueOf(str17)));
                                                             if (TextUtils.isEmpty(str17)) {
                                                                 return true;
@@ -1586,7 +1586,7 @@ public class JfGas {
                                                                     return true;
                                                                 }
                                                                 UniSdkUtils.i("UniSDK JfGas", "/queryorder success");
-                                                                JfGas.this.f27244a.ntConsume(orderInfo2);
+                                                                JfGas.this.f26473a.ntConsume(orderInfo2);
                                                                 return false;
                                                             } catch (Exception e14) {
                                                                 e14.printStackTrace();
@@ -1609,14 +1609,14 @@ public class JfGas {
                                                     HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).checkResend();
                                                     HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).addItem(queueItemNewQueueItem);
                                                     jSONObject4.putOpt(str8, "queryOrder_exe");
-                                                    this.f27244a.saveClientLog(orderInfo2, jSONObject4.toString());
+                                                    this.f26473a.saveClientLog(orderInfo2, jSONObject4.toString());
                                                 }
                                             } catch (Exception e14) {
                                                 e = e14;
                                                 str8 = "step";
                                             }
                                             String strEncodeToString3 = Base64.encodeToString(Crypto.aesEncrypt(StrUtil.mapToJson(treeMap3).toString().getBytes(str10), strGenAESKey), 0);
-                                            SharedPreferences.Editor editorEdit2 = this.f27244a.getSharedPrefUniSDKServer().edit();
+                                            SharedPreferences.Editor editorEdit2 = this.f26473a.getSharedPrefUniSDKServer().edit();
                                             editorEdit2.putString(str14.concat(String.valueOf(str7)), strEncodeToString);
                                             editorEdit2.putString(str15.concat(String.valueOf(str7)), strRsaEncrypt);
                                             editorEdit2.putString(string3, strEncodeToString3);
@@ -1639,17 +1639,17 @@ public class JfGas {
                                     UniSdkUtils.d("UniSDK JfGas", "orders_created=".concat(String.valueOf(string7)));
                                     String strEncodeToString4 = Base64.encodeToString(string7.getBytes(), 0);
                                     String str17 = str2;
-                                    string2 = this.f27244a.getSharedPrefUniSDKServer().getString(str17.concat(String.valueOf(str7)), "");
+                                    string2 = this.f26473a.getSharedPrefUniSDKServer().getString(str17.concat(String.valueOf(str7)), "");
                                     treeMap = new TreeMap();
                                     if (!TextUtils.isEmpty(string2)) {
                                         treeMap.put("encrypted", string2);
                                     }
                                     treeMap.put(string3, strGenAESKey);
                                 }
-                                jfQueryOrderlMap = this.f27244a.getJfQueryOrderlMap(orderInfo2);
-                                it = this.f27244a.sdkInstMap.keySet().iterator();
+                                jfQueryOrderlMap = this.f26473a.getJfQueryOrderlMap(orderInfo2);
+                                it = this.f26473a.sdkInstMap.keySet().iterator();
                                 while (it.hasNext()) {
-                                    jfQueryOrderlMap2 = this.f27244a.sdkInstMap.get(it.next()).getJfQueryOrderlMap(orderInfo2);
+                                    jfQueryOrderlMap2 = this.f26473a.sdkInstMap.get(it.next()).getJfQueryOrderlMap(orderInfo2);
                                     if (jfQueryOrderlMap != null) {
                                         jfQueryOrderlMap = jfQueryOrderlMap2;
                                     } else if (jfQueryOrderlMap2 != null) {
@@ -1686,9 +1686,9 @@ public class JfGas {
                                             jSONObject8.putOpt("step", "queryOrder_res");
                                             jSONObject8.putOpt("res", str18);
                                         } catch (JSONException e17) {
-                                            c0.v(e17, new StringBuilder("extraJson:"), "UniSDK JfGas");
+                                            e.z(e17, new StringBuilder("extraJson:"), "UniSDK JfGas");
                                         }
-                                        JfGas.this.f27244a.saveClientLog(orderInfo2, jSONObject8.toString());
+                                        JfGas.this.f26473a.saveClientLog(orderInfo2, jSONObject8.toString());
                                         UniSdkUtils.d("UniSDK JfGas", "/queryOrder result=".concat(String.valueOf(str18)));
                                         if (TextUtils.isEmpty(str18)) {
                                             return true;
@@ -1700,7 +1700,7 @@ public class JfGas {
                                                 return true;
                                             }
                                             UniSdkUtils.i("UniSDK JfGas", "/queryorder success");
-                                            JfGas.this.f27244a.ntConsume(orderInfo2);
+                                            JfGas.this.f26473a.ntConsume(orderInfo2);
                                             return false;
                                         } catch (Exception e18) {
                                             e18.printStackTrace();
@@ -1719,7 +1719,7 @@ public class JfGas {
                                 HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).checkResend();
                                 HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).addItem(queueItemNewQueueItem);
                                 jSONObject4.putOpt(str8, "queryOrder_exe");
-                                this.f27244a.saveClientLog(orderInfo2, jSONObject4.toString());
+                                this.f26473a.saveClientLog(orderInfo2, jSONObject4.toString());
                             }
                             str6 = "OrdersCreated_";
                             orderId = orderId;
@@ -1736,7 +1736,7 @@ public class JfGas {
                             } else {
                                 propInt = Integer.parseInt(orderInfo.getAid());
                             }
-                            int i12 = propInt;
+                            int i11 = propInt;
                             if (TextUtils.isEmpty(orderInfo.getServerId())) {
                                 orderInfo.setServerId(serverId);
                             } else {
@@ -1753,19 +1753,19 @@ public class JfGas {
                             } else {
                                 jfExtInfo2 = orderInfo.getJfExtInfo();
                             }
-                            int i13 = Integer.parseInt(serverId);
+                            int i12 = Integer.parseInt(serverId);
                             jSONObject = new JSONObject();
-                            jSONObject.put("gameid", this.f27244a.getPropStr(ConstProp.JF_GAMEID));
-                            jSONObject.put("hostid", i13);
+                            jSONObject.put("gameid", this.f26473a.getPropStr(ConstProp.JF_GAMEID));
+                            jSONObject.put("hostid", i12);
                             jSONObject.put("login_channel", SdkBase.a());
                             jSONObject.put("pay_channel", obj);
-                            jSONObject.put("app_channel", this.f27244a.getAppChannel());
-                            jSONObject.put("platform", this.f27244a.getPlatform());
+                            jSONObject.put("app_channel", this.f26473a.getAppChannel());
+                            jSONObject.put("platform", this.f26473a.getPlatform());
                             jSONObject.put("sn", orderInfo.getOrderId());
                             jSONObject.put("sdkuid", uid);
-                            SdkBase sdkBase2 = this.f27244a;
+                            SdkBase sdkBase2 = this.f26473a;
                             jSONObject.put(HianalyticsBaseData.SDK_VERSION, sdkBase2.getSDKVersion(sdkBase2.getChannel()));
-                            jSONObject.put("aid", i12);
+                            jSONObject.put("aid", i11);
                             jSONObject.put("roleid", str7);
                             if (TextUtils.isEmpty(orderInfo.getOrderCurrency())) {
                                 orderCurrency = "CNY";
@@ -1775,19 +1775,19 @@ public class JfGas {
                             jSONObject.put(ConstProp.CURRENCY, orderCurrency);
                             jSONObject.put("ext_info", jfExtInfo2);
                             jSONObject.put("state", orderInfo.getOrderStatus());
-                            udid = this.f27244a.getUdid();
+                            udid = this.f26473a.getUdid();
                             if (TextUtils.isEmpty(udid)) {
-                                deviceUDID = UniSdkUtils.getDeviceUDID(this.f27244a.myCtx);
+                                deviceUDID = UniSdkUtils.getDeviceUDID(this.f26473a.myCtx);
                                 if (TextUtils.isEmpty(deviceUDID)) {
                                     deviceUDID = "unknown";
                                 }
                                 String str18 = deviceUDID;
-                                this.f27244a.setPropStr(ConstProp.UDID, str18);
+                                this.f26473a.setPropStr(ConstProp.UDID, str18);
                                 JSONObject jSONObject8 = new JSONObject();
                                 jSONObject8.putOpt("step", "reset_udid");
                                 jSONObject8.putOpt("udid", str18);
                                 orderInfo2 = orderInfo;
-                                this.f27244a.saveClientLog(orderInfo2, jSONObject8.toString());
+                                this.f26473a.saveClientLog(orderInfo2, jSONObject8.toString());
                                 udid = str18;
                             } else {
                                 orderInfo2 = orderInfo;
@@ -1802,7 +1802,7 @@ public class JfGas {
                             }
                             unisdkJfExtCid = orderInfo2.getUnisdkJfExtCid();
                             if (TextUtils.isEmpty(unisdkJfExtCid)) {
-                                unisdkJfExtCid = this.f27244a.getPropStr(ConstProp.UNISDK_JF_EXT_CID);
+                                unisdkJfExtCid = this.f26473a.getPropStr(ConstProp.UNISDK_JF_EXT_CID);
                             }
                             if (!TextUtils.isEmpty(unisdkJfExtCid)) {
                                 jSONObject2.put("cid", unisdkJfExtCid);
@@ -1825,7 +1825,7 @@ public class JfGas {
                                 sb7.append(str19);
                                 String string9 = sb7.toString();
                                 String str110 = str6;
-                                String string10 = this.f27244a.getSharedPrefUniSDKServer().getString(str110.concat(String.valueOf(str7)), "");
+                                String string10 = this.f26473a.getSharedPrefUniSDKServer().getString(str110.concat(String.valueOf(str7)), "");
                                 TreeMap treeMap5 = new TreeMap();
                                 str8 = "step";
                                 byte[] bArrDecode2 = Base64.decode(string10, 0);
@@ -1836,7 +1836,7 @@ public class JfGas {
                                 UniSdkUtils.d("UniSDK JfGas", "orders_created=".concat(String.valueOf(string11)));
                                 String strEncodeToString5 = Base64.encodeToString(string11.getBytes(), 0);
                                 String str111 = str2;
-                                string2 = this.f27244a.getSharedPrefUniSDKServer().getString(str111.concat(String.valueOf(str7)), "");
+                                string2 = this.f26473a.getSharedPrefUniSDKServer().getString(str111.concat(String.valueOf(str7)), "");
                                 treeMap = new TreeMap();
                                 if (!TextUtils.isEmpty(string2)) {
                                     treeMap.put("encrypted", string2);
@@ -1848,16 +1848,16 @@ public class JfGas {
                                 treeMap6.put("sn", str19);
                                 treeMap6.put("timestamp", Long.valueOf(System.currentTimeMillis() / 1000));
                                 String strEncodeToString6 = Base64.encodeToString(Crypto.aesEncrypt(StrUtil.mapToJson(treeMap6).toString().getBytes(str10), strGenAESKey2), 0);
-                                SharedPreferences.Editor editorEdit3 = this.f27244a.getSharedPrefUniSDKServer().edit();
+                                SharedPreferences.Editor editorEdit3 = this.f26473a.getSharedPrefUniSDKServer().edit();
                                 editorEdit3.putString(str110.concat(String.valueOf(str7)), strEncodeToString5);
                                 editorEdit3.putString(str111.concat(String.valueOf(str7)), strRsaEncrypt3);
                                 editorEdit3.putString(string9, strEncodeToString6);
                                 editorEdit3.commit();
                             }
-                            jfQueryOrderlMap = this.f27244a.getJfQueryOrderlMap(orderInfo2);
-                            it = this.f27244a.sdkInstMap.keySet().iterator();
+                            jfQueryOrderlMap = this.f26473a.getJfQueryOrderlMap(orderInfo2);
+                            it = this.f26473a.sdkInstMap.keySet().iterator();
                             while (it.hasNext()) {
-                                jfQueryOrderlMap2 = this.f27244a.sdkInstMap.get(it.next()).getJfQueryOrderlMap(orderInfo2);
+                                jfQueryOrderlMap2 = this.f26473a.sdkInstMap.get(it.next()).getJfQueryOrderlMap(orderInfo2);
                                 if (jfQueryOrderlMap != null) {
                                     jfQueryOrderlMap = jfQueryOrderlMap2;
                                 } else if (jfQueryOrderlMap2 != null) {
@@ -1894,9 +1894,9 @@ public class JfGas {
                                         jSONObject10.putOpt("step", "queryOrder_res");
                                         jSONObject10.putOpt("res", str112);
                                     } catch (JSONException e17) {
-                                        c0.v(e17, new StringBuilder("extraJson:"), "UniSDK JfGas");
+                                        e.z(e17, new StringBuilder("extraJson:"), "UniSDK JfGas");
                                     }
-                                    JfGas.this.f27244a.saveClientLog(orderInfo2, jSONObject10.toString());
+                                    JfGas.this.f26473a.saveClientLog(orderInfo2, jSONObject10.toString());
                                     UniSdkUtils.d("UniSDK JfGas", "/queryOrder result=".concat(String.valueOf(str112)));
                                     if (TextUtils.isEmpty(str112)) {
                                         return true;
@@ -1908,7 +1908,7 @@ public class JfGas {
                                             return true;
                                         }
                                         UniSdkUtils.i("UniSDK JfGas", "/queryorder success");
-                                        JfGas.this.f27244a.ntConsume(orderInfo2);
+                                        JfGas.this.f26473a.ntConsume(orderInfo2);
                                         return false;
                                     } catch (Exception e18) {
                                         e18.printStackTrace();
@@ -1927,24 +1927,24 @@ public class JfGas {
                             HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).checkResend();
                             HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).addItem(queueItemNewQueueItem);
                             jSONObject4.putOpt(str8, "queryOrder_exe");
-                            this.f27244a.saveClientLog(orderInfo2, jSONObject4.toString());
+                            this.f26473a.saveClientLog(orderInfo2, jSONObject4.toString());
                         }
                         str4 = string;
                         jSONObject4.putOpt(str8, "queryOrder_exe");
                     } catch (JSONException e17) {
-                        c0.v(e17, new StringBuilder("extraJson:"), "UniSDK JfGas");
+                        e.z(e17, new StringBuilder("extraJson:"), "UniSDK JfGas");
                     }
-                    jSONObject.put("gameid", this.f27244a.getPropStr(ConstProp.JF_GAMEID));
-                    jSONObject.put("hostid", i13);
+                    jSONObject.put("gameid", this.f26473a.getPropStr(ConstProp.JF_GAMEID));
+                    jSONObject.put("hostid", i12);
                     jSONObject.put("login_channel", SdkBase.a());
                     jSONObject.put("pay_channel", obj);
-                    jSONObject.put("app_channel", this.f27244a.getAppChannel());
-                    jSONObject.put("platform", this.f27244a.getPlatform());
+                    jSONObject.put("app_channel", this.f26473a.getAppChannel());
+                    jSONObject.put("platform", this.f26473a.getPlatform());
                     jSONObject.put("sn", orderInfo.getOrderId());
                     jSONObject.put("sdkuid", uid);
-                    SdkBase sdkBase3 = this.f27244a;
+                    SdkBase sdkBase3 = this.f26473a;
                     jSONObject.put(HianalyticsBaseData.SDK_VERSION, sdkBase3.getSDKVersion(sdkBase3.getChannel()));
-                    jSONObject.put("aid", i12);
+                    jSONObject.put("aid", i11);
                     jSONObject.put("roleid", str7);
                     if (TextUtils.isEmpty(orderInfo.getOrderCurrency())) {
                         orderCurrency = "CNY";
@@ -1954,19 +1954,19 @@ public class JfGas {
                     jSONObject.put(ConstProp.CURRENCY, orderCurrency);
                     jSONObject.put("ext_info", jfExtInfo2);
                     jSONObject.put("state", orderInfo.getOrderStatus());
-                    udid = this.f27244a.getUdid();
+                    udid = this.f26473a.getUdid();
                     if (TextUtils.isEmpty(udid)) {
-                        deviceUDID = UniSdkUtils.getDeviceUDID(this.f27244a.myCtx);
+                        deviceUDID = UniSdkUtils.getDeviceUDID(this.f26473a.myCtx);
                         if (TextUtils.isEmpty(deviceUDID)) {
                             deviceUDID = "unknown";
                         }
                         String str112 = deviceUDID;
-                        this.f27244a.setPropStr(ConstProp.UDID, str112);
+                        this.f26473a.setPropStr(ConstProp.UDID, str112);
                         JSONObject jSONObject10 = new JSONObject();
                         jSONObject10.putOpt("step", "reset_udid");
                         jSONObject10.putOpt("udid", str112);
                         orderInfo2 = orderInfo;
-                        this.f27244a.saveClientLog(orderInfo2, jSONObject10.toString());
+                        this.f26473a.saveClientLog(orderInfo2, jSONObject10.toString());
                         udid = str112;
                     } else {
                         orderInfo2 = orderInfo;
@@ -1981,7 +1981,7 @@ public class JfGas {
                     }
                     unisdkJfExtCid = orderInfo2.getUnisdkJfExtCid();
                     if (TextUtils.isEmpty(unisdkJfExtCid)) {
-                        unisdkJfExtCid = this.f27244a.getPropStr(ConstProp.UNISDK_JF_EXT_CID);
+                        unisdkJfExtCid = this.f26473a.getPropStr(ConstProp.UNISDK_JF_EXT_CID);
                     }
                     if (!TextUtils.isEmpty(unisdkJfExtCid)) {
                         jSONObject2.put("cid", unisdkJfExtCid);
@@ -2004,7 +2004,7 @@ public class JfGas {
                         sb9.append(str113);
                         String string13 = sb9.toString();
                         String str114 = str6;
-                        String string14 = this.f27244a.getSharedPrefUniSDKServer().getString(str114.concat(String.valueOf(str7)), "");
+                        String string14 = this.f26473a.getSharedPrefUniSDKServer().getString(str114.concat(String.valueOf(str7)), "");
                         TreeMap treeMap7 = new TreeMap();
                         str8 = "step";
                         byte[] bArrDecode3 = Base64.decode(string14, 0);
@@ -2015,7 +2015,7 @@ public class JfGas {
                         UniSdkUtils.d("UniSDK JfGas", "orders_created=".concat(String.valueOf(string15)));
                         String strEncodeToString7 = Base64.encodeToString(string15.getBytes(), 0);
                         String str115 = str2;
-                        string2 = this.f27244a.getSharedPrefUniSDKServer().getString(str115.concat(String.valueOf(str7)), "");
+                        string2 = this.f26473a.getSharedPrefUniSDKServer().getString(str115.concat(String.valueOf(str7)), "");
                         treeMap = new TreeMap();
                         if (!TextUtils.isEmpty(string2)) {
                             treeMap.put("encrypted", string2);
@@ -2027,16 +2027,16 @@ public class JfGas {
                         treeMap8.put("sn", str113);
                         treeMap8.put("timestamp", Long.valueOf(System.currentTimeMillis() / 1000));
                         String strEncodeToString8 = Base64.encodeToString(Crypto.aesEncrypt(StrUtil.mapToJson(treeMap8).toString().getBytes(str10), strGenAESKey3), 0);
-                        SharedPreferences.Editor editorEdit4 = this.f27244a.getSharedPrefUniSDKServer().edit();
+                        SharedPreferences.Editor editorEdit4 = this.f26473a.getSharedPrefUniSDKServer().edit();
                         editorEdit4.putString(str114.concat(String.valueOf(str7)), strEncodeToString7);
                         editorEdit4.putString(str115.concat(String.valueOf(str7)), strRsaEncrypt4);
                         editorEdit4.putString(string13, strEncodeToString8);
                         editorEdit4.commit();
                     }
-                    jfQueryOrderlMap = this.f27244a.getJfQueryOrderlMap(orderInfo2);
-                    it = this.f27244a.sdkInstMap.keySet().iterator();
+                    jfQueryOrderlMap = this.f26473a.getJfQueryOrderlMap(orderInfo2);
+                    it = this.f26473a.sdkInstMap.keySet().iterator();
                     while (it.hasNext()) {
-                        jfQueryOrderlMap2 = this.f27244a.sdkInstMap.get(it.next()).getJfQueryOrderlMap(orderInfo2);
+                        jfQueryOrderlMap2 = this.f26473a.sdkInstMap.get(it.next()).getJfQueryOrderlMap(orderInfo2);
                         if (jfQueryOrderlMap != null) {
                             jfQueryOrderlMap = jfQueryOrderlMap2;
                         } else if (jfQueryOrderlMap2 != null) {
@@ -2073,9 +2073,9 @@ public class JfGas {
                                 jSONObject12.putOpt("step", "queryOrder_res");
                                 jSONObject12.putOpt("res", str116);
                             } catch (JSONException e18) {
-                                c0.v(e18, new StringBuilder("extraJson:"), "UniSDK JfGas");
+                                e.z(e18, new StringBuilder("extraJson:"), "UniSDK JfGas");
                             }
-                            JfGas.this.f27244a.saveClientLog(orderInfo2, jSONObject12.toString());
+                            JfGas.this.f26473a.saveClientLog(orderInfo2, jSONObject12.toString());
                             UniSdkUtils.d("UniSDK JfGas", "/queryOrder result=".concat(String.valueOf(str116)));
                             if (TextUtils.isEmpty(str116)) {
                                 return true;
@@ -2087,7 +2087,7 @@ public class JfGas {
                                     return true;
                                 }
                                 UniSdkUtils.i("UniSDK JfGas", "/queryorder success");
-                                JfGas.this.f27244a.ntConsume(orderInfo2);
+                                JfGas.this.f26473a.ntConsume(orderInfo2);
                                 return false;
                             } catch (Exception e19) {
                                 e19.printStackTrace();
@@ -2105,30 +2105,30 @@ public class JfGas {
                     }
                     HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).checkResend();
                     HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).addItem(queueItemNewQueueItem);
-                    this.f27244a.saveClientLog(orderInfo2, jSONObject4.toString());
+                    this.f26473a.saveClientLog(orderInfo2, jSONObject4.toString());
                 } catch (JSONException e18) {
                     e18.printStackTrace();
                     UniSdkUtils.e("UniSDK JfGas", "queryOrder fail, JSONException:" + e18.getMessage());
                     return;
                 }
-                int i14 = Integer.parseInt(serverId);
+                int i13 = Integer.parseInt(serverId);
                 jSONObject = new JSONObject();
             } catch (Exception unused) {
                 UniSdkUtils.e("UniSDK JfGas", "set ConstProp.USERINFO_HOSTID value must int");
                 return;
             }
-            propStr2 = this.f27244a.getPropStr(ConstProp.GAS3_UID);
+            propStr2 = this.f26473a.getPropStr(ConstProp.GAS3_UID);
             String str116 = propStr2;
             String propStr8 = SdkMgr.getInst().getPropStr(ConstProp.USERINFO_UID);
-            String propStr9 = this.f27244a.getPropStr(ConstProp.USERINFO_HOSTID);
-            propInt = this.f27244a.getPropInt(ConstProp.USERINFO_AID, -1);
+            String propStr9 = this.f26473a.getPropStr(ConstProp.USERINFO_HOSTID);
+            propInt = this.f26473a.getPropInt(ConstProp.USERINFO_AID, -1);
             jfExtInfo = orderInfo.getJfExtInfo();
             if (TextUtils.isEmpty(jfExtInfo)) {
-                jfExtInfo = this.f27244a.getPropStr(ConstProp.UNISDK_EXT_INFO);
+                jfExtInfo = this.f26473a.getPropStr(ConstProp.UNISDK_EXT_INFO);
             }
             str5 = jfExtInfo;
             if (orderInfo.isWebPayment()) {
-                jfExtInfo2 = this.f27244a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
+                jfExtInfo2 = this.f26473a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
                 if (TextUtils.isEmpty(jfExtInfo2)) {
                     jfExtInfo2 = str5;
                 }
@@ -2136,7 +2136,7 @@ public class JfGas {
                 jfExtInfo2 = str5;
             }
             if (TextUtils.isEmpty(jfExtInfo2)) {
-                jfExtInfo2 = this.f27244a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
+                jfExtInfo2 = this.f26473a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
             }
             String qrCodeParams2 = orderInfo.getQrCodeParams();
             if (!orderInfo.isWebPayment()) {
@@ -2160,7 +2160,7 @@ public class JfGas {
             } else {
                 propInt = Integer.parseInt(orderInfo.getAid());
             }
-            int i15 = propInt;
+            int i14 = propInt;
             if (TextUtils.isEmpty(orderInfo.getServerId())) {
                 orderInfo.setServerId(serverId);
             } else {
@@ -2215,7 +2215,7 @@ public class JfGas {
         obj = str;
         if ("netease_simulator".equals(obj)) {
             UniSdkUtils.d("UniSDK JfGas", "change netease_simulator paychannel");
-            String channel2 = this.f27244a.getChannel();
+            String channel2 = this.f26473a.getChannel();
             orderInfo.setOrderChannel(channel2);
             obj = channel2;
         }
@@ -2227,15 +2227,15 @@ public class JfGas {
             }
             String str117 = propStr2;
             String propStr10 = SdkMgr.getInst().getPropStr(ConstProp.USERINFO_UID);
-            String propStr11 = this.f27244a.getPropStr(ConstProp.USERINFO_HOSTID);
-            propInt = this.f27244a.getPropInt(ConstProp.USERINFO_AID, -1);
+            String propStr11 = this.f26473a.getPropStr(ConstProp.USERINFO_HOSTID);
+            propInt = this.f26473a.getPropInt(ConstProp.USERINFO_AID, -1);
             jfExtInfo = orderInfo.getJfExtInfo();
             if (TextUtils.isEmpty(jfExtInfo)) {
-                jfExtInfo = this.f27244a.getPropStr(ConstProp.UNISDK_EXT_INFO);
+                jfExtInfo = this.f26473a.getPropStr(ConstProp.UNISDK_EXT_INFO);
             }
             str5 = jfExtInfo;
             if (orderInfo.isWebPayment()) {
-                jfExtInfo2 = this.f27244a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
+                jfExtInfo2 = this.f26473a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
                 if (TextUtils.isEmpty(jfExtInfo2)) {
                     jfExtInfo2 = str5;
                 }
@@ -2243,7 +2243,7 @@ public class JfGas {
                 jfExtInfo2 = str5;
             }
             if (TextUtils.isEmpty(jfExtInfo2)) {
-                jfExtInfo2 = this.f27244a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
+                jfExtInfo2 = this.f26473a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
             }
             String qrCodeParams3 = orderInfo.getQrCodeParams();
             if (!orderInfo.isWebPayment()) {
@@ -2267,7 +2267,7 @@ public class JfGas {
             } else {
                 propInt = Integer.parseInt(orderInfo.getAid());
             }
-            int i16 = propInt;
+            int i15 = propInt;
             if (TextUtils.isEmpty(orderInfo.getServerId())) {
                 orderInfo.setServerId(serverId);
             } else {
@@ -2284,19 +2284,19 @@ public class JfGas {
             } else {
                 jfExtInfo2 = orderInfo.getJfExtInfo();
             }
-            int i17 = Integer.parseInt(serverId);
+            int i16 = Integer.parseInt(serverId);
             jSONObject = new JSONObject();
-            jSONObject.put("gameid", this.f27244a.getPropStr(ConstProp.JF_GAMEID));
-            jSONObject.put("hostid", i17);
+            jSONObject.put("gameid", this.f26473a.getPropStr(ConstProp.JF_GAMEID));
+            jSONObject.put("hostid", i16);
             jSONObject.put("login_channel", SdkBase.a());
             jSONObject.put("pay_channel", obj);
-            jSONObject.put("app_channel", this.f27244a.getAppChannel());
-            jSONObject.put("platform", this.f27244a.getPlatform());
+            jSONObject.put("app_channel", this.f26473a.getAppChannel());
+            jSONObject.put("platform", this.f26473a.getPlatform());
             jSONObject.put("sn", orderInfo.getOrderId());
             jSONObject.put("sdkuid", uid);
-            SdkBase sdkBase4 = this.f27244a;
+            SdkBase sdkBase4 = this.f26473a;
             jSONObject.put(HianalyticsBaseData.SDK_VERSION, sdkBase4.getSDKVersion(sdkBase4.getChannel()));
-            jSONObject.put("aid", i16);
+            jSONObject.put("aid", i15);
             jSONObject.put("roleid", str7);
             if (TextUtils.isEmpty(orderInfo.getOrderCurrency())) {
                 orderCurrency = "CNY";
@@ -2306,19 +2306,19 @@ public class JfGas {
             jSONObject.put(ConstProp.CURRENCY, orderCurrency);
             jSONObject.put("ext_info", jfExtInfo2);
             jSONObject.put("state", orderInfo.getOrderStatus());
-            udid = this.f27244a.getUdid();
+            udid = this.f26473a.getUdid();
             if (TextUtils.isEmpty(udid)) {
-                deviceUDID = UniSdkUtils.getDeviceUDID(this.f27244a.myCtx);
+                deviceUDID = UniSdkUtils.getDeviceUDID(this.f26473a.myCtx);
                 if (TextUtils.isEmpty(deviceUDID)) {
                     deviceUDID = "unknown";
                 }
                 String str118 = deviceUDID;
-                this.f27244a.setPropStr(ConstProp.UDID, str118);
+                this.f26473a.setPropStr(ConstProp.UDID, str118);
                 JSONObject jSONObject12 = new JSONObject();
                 jSONObject12.putOpt("step", "reset_udid");
                 jSONObject12.putOpt("udid", str118);
                 orderInfo2 = orderInfo;
-                this.f27244a.saveClientLog(orderInfo2, jSONObject12.toString());
+                this.f26473a.saveClientLog(orderInfo2, jSONObject12.toString());
                 udid = str118;
             } else {
                 orderInfo2 = orderInfo;
@@ -2333,7 +2333,7 @@ public class JfGas {
             }
             unisdkJfExtCid = orderInfo2.getUnisdkJfExtCid();
             if (TextUtils.isEmpty(unisdkJfExtCid)) {
-                unisdkJfExtCid = this.f27244a.getPropStr(ConstProp.UNISDK_JF_EXT_CID);
+                unisdkJfExtCid = this.f26473a.getPropStr(ConstProp.UNISDK_JF_EXT_CID);
             }
             if (!TextUtils.isEmpty(unisdkJfExtCid)) {
                 jSONObject2.put("cid", unisdkJfExtCid);
@@ -2356,7 +2356,7 @@ public class JfGas {
                 sb11.append(str119);
                 String string17 = sb11.toString();
                 String str1110 = str6;
-                String string18 = this.f27244a.getSharedPrefUniSDKServer().getString(str1110.concat(String.valueOf(str7)), "");
+                String string18 = this.f26473a.getSharedPrefUniSDKServer().getString(str1110.concat(String.valueOf(str7)), "");
                 TreeMap treeMap9 = new TreeMap();
                 str8 = "step";
                 byte[] bArrDecode4 = Base64.decode(string18, 0);
@@ -2367,7 +2367,7 @@ public class JfGas {
                 UniSdkUtils.d("UniSDK JfGas", "orders_created=".concat(String.valueOf(string19)));
                 String strEncodeToString9 = Base64.encodeToString(string19.getBytes(), 0);
                 String str1111 = str2;
-                string2 = this.f27244a.getSharedPrefUniSDKServer().getString(str1111.concat(String.valueOf(str7)), "");
+                string2 = this.f26473a.getSharedPrefUniSDKServer().getString(str1111.concat(String.valueOf(str7)), "");
                 treeMap = new TreeMap();
                 if (!TextUtils.isEmpty(string2)) {
                     treeMap.put("encrypted", string2);
@@ -2379,16 +2379,16 @@ public class JfGas {
                 treeMap10.put("sn", str119);
                 treeMap10.put("timestamp", Long.valueOf(System.currentTimeMillis() / 1000));
                 String strEncodeToString10 = Base64.encodeToString(Crypto.aesEncrypt(StrUtil.mapToJson(treeMap10).toString().getBytes(str10), strGenAESKey4), 0);
-                SharedPreferences.Editor editorEdit5 = this.f27244a.getSharedPrefUniSDKServer().edit();
+                SharedPreferences.Editor editorEdit5 = this.f26473a.getSharedPrefUniSDKServer().edit();
                 editorEdit5.putString(str1110.concat(String.valueOf(str7)), strEncodeToString9);
                 editorEdit5.putString(str1111.concat(String.valueOf(str7)), strRsaEncrypt5);
                 editorEdit5.putString(string17, strEncodeToString10);
                 editorEdit5.commit();
             }
-            jfQueryOrderlMap = this.f27244a.getJfQueryOrderlMap(orderInfo2);
-            it = this.f27244a.sdkInstMap.keySet().iterator();
+            jfQueryOrderlMap = this.f26473a.getJfQueryOrderlMap(orderInfo2);
+            it = this.f26473a.sdkInstMap.keySet().iterator();
             while (it.hasNext()) {
-                jfQueryOrderlMap2 = this.f27244a.sdkInstMap.get(it.next()).getJfQueryOrderlMap(orderInfo2);
+                jfQueryOrderlMap2 = this.f26473a.sdkInstMap.get(it.next()).getJfQueryOrderlMap(orderInfo2);
                 if (jfQueryOrderlMap != null) {
                     jfQueryOrderlMap = jfQueryOrderlMap2;
                 } else if (jfQueryOrderlMap2 != null) {
@@ -2425,9 +2425,9 @@ public class JfGas {
                         jSONObject14.putOpt("step", "queryOrder_res");
                         jSONObject14.putOpt("res", str1112);
                     } catch (JSONException e19) {
-                        c0.v(e19, new StringBuilder("extraJson:"), "UniSDK JfGas");
+                        e.z(e19, new StringBuilder("extraJson:"), "UniSDK JfGas");
                     }
-                    JfGas.this.f27244a.saveClientLog(orderInfo2, jSONObject14.toString());
+                    JfGas.this.f26473a.saveClientLog(orderInfo2, jSONObject14.toString());
                     UniSdkUtils.d("UniSDK JfGas", "/queryOrder result=".concat(String.valueOf(str1112)));
                     if (TextUtils.isEmpty(str1112)) {
                         return true;
@@ -2439,7 +2439,7 @@ public class JfGas {
                             return true;
                         }
                         UniSdkUtils.i("UniSDK JfGas", "/queryorder success");
-                        JfGas.this.f27244a.ntConsume(orderInfo2);
+                        JfGas.this.f26473a.ntConsume(orderInfo2);
                         return false;
                     } catch (Exception e110) {
                         e110.printStackTrace();
@@ -2458,21 +2458,21 @@ public class JfGas {
             HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).checkResend();
             HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).addItem(queueItemNewQueueItem);
             jSONObject4.putOpt(str8, "queryOrder_exe");
-            this.f27244a.saveClientLog(orderInfo2, jSONObject4.toString());
+            this.f26473a.saveClientLog(orderInfo2, jSONObject4.toString());
         }
         str4 = string;
-        propStr2 = this.f27244a.getPropStr(ConstProp.GAS3_UID);
+        propStr2 = this.f26473a.getPropStr(ConstProp.GAS3_UID);
         String str1112 = propStr2;
         String propStr12 = SdkMgr.getInst().getPropStr(ConstProp.USERINFO_UID);
-        String propStr13 = this.f27244a.getPropStr(ConstProp.USERINFO_HOSTID);
-        propInt = this.f27244a.getPropInt(ConstProp.USERINFO_AID, -1);
+        String propStr13 = this.f26473a.getPropStr(ConstProp.USERINFO_HOSTID);
+        propInt = this.f26473a.getPropInt(ConstProp.USERINFO_AID, -1);
         jfExtInfo = orderInfo.getJfExtInfo();
         if (TextUtils.isEmpty(jfExtInfo)) {
-            jfExtInfo = this.f27244a.getPropStr(ConstProp.UNISDK_EXT_INFO);
+            jfExtInfo = this.f26473a.getPropStr(ConstProp.UNISDK_EXT_INFO);
         }
         str5 = jfExtInfo;
         if (orderInfo.isWebPayment()) {
-            jfExtInfo2 = this.f27244a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
+            jfExtInfo2 = this.f26473a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
             if (TextUtils.isEmpty(jfExtInfo2)) {
                 jfExtInfo2 = str5;
             }
@@ -2480,7 +2480,7 @@ public class JfGas {
             jfExtInfo2 = str5;
         }
         if (TextUtils.isEmpty(jfExtInfo2)) {
-            jfExtInfo2 = this.f27244a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
+            jfExtInfo2 = this.f26473a.getPropStr(ConstProp.UNISDK_SERVER_PRIVATEPARAM);
         }
         String qrCodeParams4 = orderInfo.getQrCodeParams();
         if (!orderInfo.isWebPayment()) {
@@ -2504,7 +2504,7 @@ public class JfGas {
         } else {
             propInt = Integer.parseInt(orderInfo.getAid());
         }
-        int i18 = propInt;
+        int i17 = propInt;
         if (TextUtils.isEmpty(orderInfo.getServerId())) {
             orderInfo.setServerId(serverId);
         } else {
@@ -2521,19 +2521,19 @@ public class JfGas {
         } else {
             jfExtInfo2 = orderInfo.getJfExtInfo();
         }
-        int i19 = Integer.parseInt(serverId);
+        int i18 = Integer.parseInt(serverId);
         jSONObject = new JSONObject();
-        jSONObject.put("gameid", this.f27244a.getPropStr(ConstProp.JF_GAMEID));
-        jSONObject.put("hostid", i19);
+        jSONObject.put("gameid", this.f26473a.getPropStr(ConstProp.JF_GAMEID));
+        jSONObject.put("hostid", i18);
         jSONObject.put("login_channel", SdkBase.a());
         jSONObject.put("pay_channel", obj);
-        jSONObject.put("app_channel", this.f27244a.getAppChannel());
-        jSONObject.put("platform", this.f27244a.getPlatform());
+        jSONObject.put("app_channel", this.f26473a.getAppChannel());
+        jSONObject.put("platform", this.f26473a.getPlatform());
         jSONObject.put("sn", orderInfo.getOrderId());
         jSONObject.put("sdkuid", uid);
-        SdkBase sdkBase5 = this.f27244a;
+        SdkBase sdkBase5 = this.f26473a;
         jSONObject.put(HianalyticsBaseData.SDK_VERSION, sdkBase5.getSDKVersion(sdkBase5.getChannel()));
-        jSONObject.put("aid", i18);
+        jSONObject.put("aid", i17);
         jSONObject.put("roleid", str7);
         if (TextUtils.isEmpty(orderInfo.getOrderCurrency())) {
             orderCurrency = "CNY";
@@ -2543,19 +2543,19 @@ public class JfGas {
         jSONObject.put(ConstProp.CURRENCY, orderCurrency);
         jSONObject.put("ext_info", jfExtInfo2);
         jSONObject.put("state", orderInfo.getOrderStatus());
-        udid = this.f27244a.getUdid();
+        udid = this.f26473a.getUdid();
         if (TextUtils.isEmpty(udid)) {
-            deviceUDID = UniSdkUtils.getDeviceUDID(this.f27244a.myCtx);
+            deviceUDID = UniSdkUtils.getDeviceUDID(this.f26473a.myCtx);
             if (TextUtils.isEmpty(deviceUDID)) {
                 deviceUDID = "unknown";
             }
             String str1113 = deviceUDID;
-            this.f27244a.setPropStr(ConstProp.UDID, str1113);
+            this.f26473a.setPropStr(ConstProp.UDID, str1113);
             JSONObject jSONObject14 = new JSONObject();
             jSONObject14.putOpt("step", "reset_udid");
             jSONObject14.putOpt("udid", str1113);
             orderInfo2 = orderInfo;
-            this.f27244a.saveClientLog(orderInfo2, jSONObject14.toString());
+            this.f26473a.saveClientLog(orderInfo2, jSONObject14.toString());
             udid = str1113;
         } else {
             orderInfo2 = orderInfo;
@@ -2570,7 +2570,7 @@ public class JfGas {
         }
         unisdkJfExtCid = orderInfo2.getUnisdkJfExtCid();
         if (TextUtils.isEmpty(unisdkJfExtCid)) {
-            unisdkJfExtCid = this.f27244a.getPropStr(ConstProp.UNISDK_JF_EXT_CID);
+            unisdkJfExtCid = this.f26473a.getPropStr(ConstProp.UNISDK_JF_EXT_CID);
         }
         if (!TextUtils.isEmpty(unisdkJfExtCid)) {
             jSONObject2.put("cid", unisdkJfExtCid);
@@ -2593,7 +2593,7 @@ public class JfGas {
             sb13.append(str1114);
             String string111 = sb13.toString();
             String str1115 = str6;
-            String string112 = this.f27244a.getSharedPrefUniSDKServer().getString(str1115.concat(String.valueOf(str7)), "");
+            String string112 = this.f26473a.getSharedPrefUniSDKServer().getString(str1115.concat(String.valueOf(str7)), "");
             TreeMap treeMap11 = new TreeMap();
             str8 = "step";
             byte[] bArrDecode5 = Base64.decode(string112, 0);
@@ -2604,7 +2604,7 @@ public class JfGas {
             UniSdkUtils.d("UniSDK JfGas", "orders_created=".concat(String.valueOf(string113)));
             String strEncodeToString11 = Base64.encodeToString(string113.getBytes(), 0);
             String str1116 = str2;
-            string2 = this.f27244a.getSharedPrefUniSDKServer().getString(str1116.concat(String.valueOf(str7)), "");
+            string2 = this.f26473a.getSharedPrefUniSDKServer().getString(str1116.concat(String.valueOf(str7)), "");
             treeMap = new TreeMap();
             if (!TextUtils.isEmpty(string2)) {
                 treeMap.put("encrypted", string2);
@@ -2616,16 +2616,16 @@ public class JfGas {
             treeMap12.put("sn", str1114);
             treeMap12.put("timestamp", Long.valueOf(System.currentTimeMillis() / 1000));
             String strEncodeToString12 = Base64.encodeToString(Crypto.aesEncrypt(StrUtil.mapToJson(treeMap12).toString().getBytes(str10), strGenAESKey5), 0);
-            SharedPreferences.Editor editorEdit6 = this.f27244a.getSharedPrefUniSDKServer().edit();
+            SharedPreferences.Editor editorEdit6 = this.f26473a.getSharedPrefUniSDKServer().edit();
             editorEdit6.putString(str1115.concat(String.valueOf(str7)), strEncodeToString11);
             editorEdit6.putString(str1116.concat(String.valueOf(str7)), strRsaEncrypt6);
             editorEdit6.putString(string111, strEncodeToString12);
             editorEdit6.commit();
         }
-        jfQueryOrderlMap = this.f27244a.getJfQueryOrderlMap(orderInfo2);
-        it = this.f27244a.sdkInstMap.keySet().iterator();
+        jfQueryOrderlMap = this.f26473a.getJfQueryOrderlMap(orderInfo2);
+        it = this.f26473a.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            jfQueryOrderlMap2 = this.f27244a.sdkInstMap.get(it.next()).getJfQueryOrderlMap(orderInfo2);
+            jfQueryOrderlMap2 = this.f26473a.sdkInstMap.get(it.next()).getJfQueryOrderlMap(orderInfo2);
             if (jfQueryOrderlMap != null) {
                 jfQueryOrderlMap = jfQueryOrderlMap2;
             } else if (jfQueryOrderlMap2 != null) {
@@ -2662,9 +2662,9 @@ public class JfGas {
                     jSONObject16.putOpt("step", "queryOrder_res");
                     jSONObject16.putOpt("res", str1117);
                 } catch (JSONException e19) {
-                    c0.v(e19, new StringBuilder("extraJson:"), "UniSDK JfGas");
+                    e.z(e19, new StringBuilder("extraJson:"), "UniSDK JfGas");
                 }
-                JfGas.this.f27244a.saveClientLog(orderInfo2, jSONObject16.toString());
+                JfGas.this.f26473a.saveClientLog(orderInfo2, jSONObject16.toString());
                 UniSdkUtils.d("UniSDK JfGas", "/queryOrder result=".concat(String.valueOf(str1117)));
                 if (TextUtils.isEmpty(str1117)) {
                     return true;
@@ -2676,7 +2676,7 @@ public class JfGas {
                         return true;
                     }
                     UniSdkUtils.i("UniSDK JfGas", "/queryorder success");
-                    JfGas.this.f27244a.ntConsume(orderInfo2);
+                    JfGas.this.f26473a.ntConsume(orderInfo2);
                     return false;
                 } catch (Exception e110) {
                     e110.printStackTrace();
@@ -2695,6 +2695,6 @@ public class JfGas {
         HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).checkResend();
         HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).addItem(queueItemNewQueueItem);
         jSONObject4.putOpt(str8, "queryOrder_exe");
-        this.f27244a.saveClientLog(orderInfo2, jSONObject4.toString());
+        this.f26473a.saveClientLog(orderInfo2, jSONObject4.toString());
     }
 }

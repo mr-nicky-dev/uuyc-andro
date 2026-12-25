@@ -25,7 +25,7 @@ import com.sensorsdata.analytics.android.sdk.util.WeakSet;
 import java.util.Set;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FragmentViewScreenCallbacks implements SAFragmentLifecycleCallbacks {
     private static final String TAG = "SA.FragmentViewScreenCallbacks";
@@ -85,8 +85,8 @@ public class FragmentViewScreenCallbacks implements SAFragmentLifecycleCallbacks
         try {
             if (!TextUtils.isEmpty(str) && viewGroup != null) {
                 int childCount = viewGroup.getChildCount();
-                for (int i10 = 0; i10 < childCount; i10++) {
-                    View childAt = viewGroup.getChildAt(i10);
+                for (int i7 = 0; i7 < childCount; i7++) {
+                    View childAt = viewGroup.getChildAt(i7);
                     childAt.setTag(R.id.sensors_analytics_tag_view_fragment_name, str);
                     if ((childAt instanceof ViewGroup) && !(childAt instanceof ListView) && !(childAt instanceof GridView) && !(childAt instanceof Spinner) && !(childAt instanceof RadioGroup)) {
                         traverseView(str, (ViewGroup) childAt);

@@ -20,45 +20,45 @@ import com.huawei.hms.opendevice.h;
 import com.huawei.hms.support.log.HMSLog;
 import java.util.UUID;
 import p209o7.e;
-import p225p7.c;
-import p286u.AbstractC2594p;
+import p223p7.c;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Deprecated
 public class HmsInstanceIdEx {
     public static final String TAG = "HmsInstanceIdEx";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f25529a;
+    private Context f24762a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private PushPreferences f25530b;
+    private PushPreferences f24763b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private HuaweiApi<Api.ApiOptions.NoOptions> f25531c;
+    private HuaweiApi<Api.ApiOptions.NoOptions> f24764c;
 
     private HmsInstanceIdEx(Context context) {
-        this.f25530b = null;
-        this.f25529a = context;
-        this.f25530b = new PushPreferences(context, "aaid");
+        this.f24763b = null;
+        this.f24762a = context;
+        this.f24763b = new PushPreferences(context, "aaid");
         Api api = new Api(HuaweiApiAvailability.HMS_API_NAME_PUSH);
         if (context instanceof Activity) {
-            this.f25531c = new HuaweiApi<>((Activity) context, (Api<Api.ApiOptions>) api, (Api.ApiOptions) null, (AbstractClientBuilder) new PushClientBuilder());
+            this.f24764c = new HuaweiApi<>((Activity) context, (Api<Api.ApiOptions>) api, (Api.ApiOptions) null, (AbstractClientBuilder) new PushClientBuilder());
         } else {
-            this.f25531c = new HuaweiApi<>(context, (Api<Api.ApiOptions>) api, (Api.ApiOptions) null, new PushClientBuilder());
+            this.f24764c = new HuaweiApi<>(context, (Api<Api.ApiOptions>) api, (Api.ApiOptions) null, new PushClientBuilder());
         }
-        this.f25531c.setKitSdkVersion(61200300);
+        this.f24764c.setKitSdkVersion(61200300);
     }
 
     private e a(Exception exc) {
         c cVar = new c();
-        synchronized (cVar.f43059a) {
+        synchronized (cVar.f43488a) {
             try {
-                if (!cVar.f43060b) {
-                    cVar.f43060b = true;
-                    cVar.f43062d = exc;
-                    cVar.f43059a.notifyAll();
+                if (!cVar.f43489b) {
+                    cVar.f43489b = true;
+                    cVar.f43491d = exc;
+                    cVar.f43488a.notifyAll();
                     cVar.e();
                 }
             } catch (Throwable th) {
@@ -78,9 +78,9 @@ public class HmsInstanceIdEx {
             throw ErrorEnum.ERROR_ARGUMENTS_INVALID.toApiException();
         }
         try {
-            if (this.f25530b.containsKey(str)) {
-                this.f25530b.removeKey(str);
-                this.f25530b.removeKey(a(str));
+            if (this.f24763b.containsKey(str)) {
+                this.f24763b.removeKey(str);
+                this.f24763b.removeKey(a(str));
             }
         } catch (RuntimeException unused) {
             throw ErrorEnum.ERROR_INTERNAL_ERROR.toApiException();
@@ -94,12 +94,12 @@ public class HmsInstanceIdEx {
             throw ErrorEnum.ERROR_ARGUMENTS_INVALID.toApiException();
         }
         try {
-            if (this.f25530b.containsKey(str)) {
-                return this.f25530b.getString(str);
+            if (this.f24763b.containsKey(str)) {
+                return this.f24763b.getString(str);
             }
             String string = UUID.randomUUID().toString();
-            this.f25530b.saveString(str, string);
-            this.f25530b.saveLong(a(str), Long.valueOf(System.currentTimeMillis()));
+            this.f24763b.saveString(str, string);
+            this.f24763b.saveLong(a(str), Long.valueOf(System.currentTimeMillis()));
             return string;
         } catch (RuntimeException unused) {
             throw ErrorEnum.ERROR_INTERNAL_ERROR.toApiException();
@@ -113,10 +113,10 @@ public class HmsInstanceIdEx {
             throw ErrorEnum.ERROR_ARGUMENTS_INVALID.toApiException();
         }
         try {
-            if (!this.f25530b.containsKey(a(str))) {
+            if (!this.f24763b.containsKey(a(str))) {
                 getAAId(str);
             }
-            return this.f25530b.getLong(a(str));
+            return this.f24763b.getLong(a(str));
         } catch (RuntimeException unused) {
             throw ErrorEnum.ERROR_INTERNAL_ERROR.toApiException();
         } catch (Exception unused2) {
@@ -126,18 +126,18 @@ public class HmsInstanceIdEx {
 
     public e getToken() {
         if (ProxyCenter.getProxy() == null) {
-            String strA = h.a(this.f25529a, "push.gettoken");
+            String strA = h.a(this.f24762a, "push.gettoken");
             try {
-                TokenReq tokenReqB = b.b(this.f25529a, null, null);
-                tokenReqB.setAaid(HmsInstanceId.getInstance(this.f25529a).getId());
-                return this.f25531c.doWrite(new g("push.gettoken", tokenReqB, this.f25529a, strA));
+                TokenReq tokenReqB = b.b(this.f24762a, null, null);
+                tokenReqB.setAaid(HmsInstanceId.getInstance(this.f24762a).getId());
+                return this.f24764c.doWrite(new g("push.gettoken", tokenReqB, this.f24762a, strA));
             } catch (RuntimeException unused) {
-                Context context = this.f25529a;
+                Context context = this.f24762a;
                 ErrorEnum errorEnum = ErrorEnum.ERROR_INTERNAL_ERROR;
                 h.a(context, "push.gettoken", strA, errorEnum);
                 return a(errorEnum.toApiException());
             } catch (Exception unused2) {
-                Context context2 = this.f25529a;
+                Context context2 = this.f24762a;
                 ErrorEnum errorEnum2 = ErrorEnum.ERROR_INTERNAL_ERROR;
                 h.a(context2, "push.gettoken", strA, errorEnum2);
                 return a(errorEnum2.toApiException());
@@ -145,15 +145,15 @@ public class HmsInstanceIdEx {
         }
         try {
             HMSLog.i(TAG, "use proxy get token, please check HmsMessageService.onNewToken receive result.");
-            ProxyCenter.getProxy().getToken(this.f25529a, null, null);
+            ProxyCenter.getProxy().getToken(this.f24762a, null, null);
             c cVar = new c();
             TokenResult tokenResult = new TokenResult();
-            synchronized (cVar.f43059a) {
+            synchronized (cVar.f43488a) {
                 try {
-                    if (!cVar.f43060b) {
-                        cVar.f43060b = true;
-                        cVar.f43061c = tokenResult;
-                        cVar.f43059a.notifyAll();
+                    if (!cVar.f43489b) {
+                        cVar.f43489b = true;
+                        cVar.f43490c = tokenResult;
+                        cVar.f43488a.notifyAll();
                         cVar.e();
                     }
                 } catch (Throwable th) {
@@ -169,6 +169,6 @@ public class HmsInstanceIdEx {
     }
 
     private String a(String str) {
-        return AbstractC2594p.d("creationTime", str);
+        return AbstractC2552p.d("creationTime", str);
     }
 }

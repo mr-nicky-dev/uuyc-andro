@@ -1,28 +1,26 @@
 package io.sentry;
 
-import io.sentry.protocol.C2104c;
+import io.sentry.protocol.C2107c;
 import java.util.List;
 import java.util.Map;
 import java.util.Queue;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface X {
-    void A(p239q5.d dVar);
-
     void B(O1 o5);
 
-    C2104c C();
+    C2107c C();
 
-    p239q5.d D(InterfaceC2091m1 interfaceC2091m1);
+    U3.m D(InterfaceC2094m1 interfaceC2094m1);
 
     String E();
 
-    void F(InterfaceC2098o1 interfaceC2098o1);
+    void F(InterfaceC2101o1 interfaceC2101o1);
 
     void G(io.sentry.protocol.t tVar);
 
-    void H(InterfaceC2074i0 interfaceC2074i0);
+    void H(InterfaceC2077i0 interfaceC2077i0);
 
     List I();
 
@@ -32,7 +30,7 @@ public interface X {
 
     String M();
 
-    InterfaceC2066g0 b();
+    InterfaceC2069g0 b();
 
     void c(Throwable th, z2 z2Var, String str);
 
@@ -40,7 +38,7 @@ public interface X {
 
     X clone();
 
-    void d(C2057e c2057e, G g10);
+    void d(C2060e c2060e, G g10);
 
     io.sentry.protocol.t e();
 
@@ -54,15 +52,17 @@ public interface X {
 
     void i(io.sentry.protocol.E e5);
 
-    InterfaceC2074i0 j();
+    InterfaceC2077i0 j();
 
     void k(String str, String str2);
 
     y2 l();
 
-    U3.e m();
+    U3.c m();
 
     io.sentry.protocol.n n();
+
+    void o(U3.m mVar);
 
     void p();
 
@@ -72,13 +72,13 @@ public interface X {
 
     U1 s();
 
-    p239q5.d t();
+    U3.m t();
 
-    y2 u(InterfaceC2095n1 interfaceC2095n1);
+    y2 u(InterfaceC2098n1 interfaceC2098n1);
 
     void v(String str);
 
-    InterfaceC2046b0 w();
+    InterfaceC2049b0 w();
 
     Map x();
 

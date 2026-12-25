@@ -1,84 +1,197 @@
 .class public final Lyc/d;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/j;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lnc/c;
+.implements LPe/f;
 
 
 # instance fields
-.field public final synthetic a:Lua/b0;
+.field public final synthetic a:I
 
-.field public final synthetic b:Lef/r;
+.field public b:I
+
+.field public synthetic c:Z
+
+.field public final synthetic d:Lyc/k;
+
+.field public final synthetic e:Lpc/a;
 
 
 # direct methods
-.method public constructor <init>(Lyc/h;Lua/b0;Lef/r;)V
+.method public synthetic constructor <init>(Lyc/k;Lpc/a;LEe/e;I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p4, p0, Lyc/d;->a:I
 
     .line 2
     .line 3
+    iput-object p1, p0, Lyc/d;->d:Lyc/k;
+
     .line 4
-    iput-object p2, p0, Lyc/d;->a:Lua/b0;
-
     .line 5
-    .line 6
-    iput-object p3, p0, Lyc/d;->b:Lef/r;
+    iput-object p2, p0, Lyc/d;->e:Lpc/a;
 
+    .line 6
     .line 7
+    const/4 p1, 0x2
+
     .line 8
+    invoke-direct {p0, p1, p3}, LGe/j;-><init>(ILEe/e;)V
+
+    .line 9
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final w(Ljava/lang/String;Lcom/remote/streamer/push/TransportRPC$Data;)V
-    .locals 3
+.method public final create(Ljava/lang/Object;LEe/e;)LEe/e;
+    .locals 4
 
     .line 1
-    const-string v0, "p"
+    iget v0, p0, Lyc/d;->a:I
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    const-string v0, "data"
+    new-instance v0, Lyc/d;
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object v1, p0, Lyc/d;->e:Lpc/a;
 
     .line 9
     .line 10
+    const/4 v2, 0x1
+
     .line 11
-    const-string v0, "android_control_result"
+    iget-object v3, p0, Lyc/d;->d:Lyc/k;
 
     .line 12
     .line 13
-    invoke-virtual {p1, v0}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    invoke-direct {v0, v3, v1, p2, v2}, Lyc/d;-><init>(Lyc/k;Lpc/a;LEe/e;I)V
 
     .line 14
     .line 15
     .line 16
-    move-result p1
+    check-cast p1, Ljava/lang/Boolean;
 
     .line 17
-    if-nez p1, :cond_0
+    .line 18
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 19
+    .line 20
+    .line 21
+    move-result p1
+
+    .line 22
+    iput-boolean p1, v0, Lyc/d;->c:Z
+
+    .line 23
+    .line 24
+    return-object v0
+
+    .line 25
+    :pswitch_0
+    new-instance v0, Lyc/d;
+
+    .line 26
+    .line 27
+    iget-object v1, p0, Lyc/d;->e:Lpc/a;
+
+    .line 28
+    .line 29
+    const/4 v2, 0x0
+
+    .line 30
+    iget-object v3, p0, Lyc/d;->d:Lyc/k;
+
+    .line 31
+    .line 32
+    invoke-direct {v0, v3, v1, p2, v2}, Lyc/d;-><init>(Lyc/k;Lpc/a;LEe/e;I)V
+
+    .line 33
+    .line 34
+    .line 35
+    check-cast p1, Ljava/lang/Boolean;
+
+    .line 36
+    .line 37
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 38
+    .line 39
+    .line 40
+    move-result p1
+
+    .line 41
+    iput-boolean p1, v0, Lyc/d;->c:Z
+
+    .line 42
+    .line 43
+    return-object v0
+
+    .line 44
+    nop
+
+    .line 45
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lyc/d;->a:I
+
+    .line 2
+    .line 3
+    check-cast p1, Ljava/lang/Boolean;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 6
+    .line 7
+    .line 8
+    check-cast p2, LEe/e;
+
+    .line 9
+    .line 10
+    packed-switch v0, :pswitch_data_0
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1, p2}, Lyc/d;->create(Ljava/lang/Object;LEe/e;)LEe/e;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    check-cast p1, Lyc/d;
 
     .line 18
     .line 19
-    goto/16 :goto_2
+    sget-object p2, LAe/C;->a:LAe/C;
 
     .line 20
     .line 21
-    :cond_0
-    invoke-virtual {p2}, Lcom/remote/streamer/push/TransportRPC$Data;->getData()LBf/z;
+    invoke-virtual {p1, p2}, Lyc/d;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 22
     .line 23
@@ -86,325 +199,343 @@
     move-result-object p1
 
     .line 25
-    if-nez p1, :cond_1
+    return-object p1
 
     .line 26
-    .line 27
-    goto/16 :goto_2
+    :pswitch_0
+    invoke-virtual {p0, p1, p2}, Lyc/d;->create(Ljava/lang/Object;LEe/e;)LEe/e;
 
+    .line 27
     .line 28
     .line 29
-    :cond_1
-    iget-object p2, p0, Lyc/d;->a:Lua/b0;
+    move-result-object p1
 
     .line 30
+    check-cast p1, Lyc/d;
+
     .line 31
-    iget-object p2, p2, Lua/b0;->a:Ljava/lang/String;
-
     .line 32
-    .line 33
-    const/4 v0, 0x0
+    sget-object p2, LAe/C;->a:LAe/C;
 
+    .line 33
     .line 34
-    :try_start_0
-    sget-object v1, Lda/h;->a:LBf/s;
+    invoke-virtual {p1, p2}, Lyc/d;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 35
     .line 36
-    invoke-virtual {v1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 37
+    move-result-object p1
+
+    .line 38
+    return-object p1
+
+    .line 39
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 10
+
+    .line 1
+    iget v0, p0, Lyc/d;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-boolean v0, p0, Lyc/d;->c:Z
+
+    .line 7
+    .line 8
+    sget-object v1, LFe/a;->a:LFe/a;
+
+    .line 9
+    .line 10
+    iget v2, p0, Lyc/d;->b:I
+
+    .line 11
+    .line 12
+    const/4 v3, 0x1
+
+    .line 13
+    if-eqz v2, :cond_1
+
+    .line 14
+    .line 15
+    if-ne v2, v3, :cond_0
+
+    .line 16
+    .line 17
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 18
+    .line 19
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 22
+    .line 23
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    .line 24
+    .line 25
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    throw p1
+
+    .line 29
+    :cond_1
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 30
+    .line 31
+    .line 32
+    if-eqz v0, :cond_2
+
+    .line 33
+    .line 34
+    iget-object p1, p0, Lyc/d;->d:Lyc/k;
+
+    .line 35
+    .line 36
+    iget-object v2, p1, Lyc/k;->c:Lkf/Z;
 
     .line 37
     .line 38
-    .line 39
-    sget-object v2, Lrc/c;->Companion:Lrc/b;
+    new-instance v4, Lvc/e;
 
+    .line 39
     .line 40
+    const/4 v5, 0x0
+
     .line 41
-    invoke-virtual {v2}, Lrc/b;->serializer()Lwf/b;
+    const/16 v6, 0x9
 
     .line 42
     .line 43
-    .line 44
-    move-result-object v2
+    iget-object v7, p0, Lyc/d;->e:Lpc/a;
 
+    .line 44
     .line 45
-    check-cast v2, Lwf/a;
+    invoke-direct {v4, p1, v7, v5, v6}, Lvc/e;-><init>(Ljava/lang/Object;Ljava/lang/Object;LEe/e;I)V
 
     .line 46
     .line 47
-    invoke-virtual {v1, v2, p1}, LBf/c;->a(Lwf/a;LBf/m;)Ljava/lang/Object;
-
     .line 48
+    iput-boolean v0, p0, Lyc/d;->c:Z
+
     .line 49
     .line 50
-    move-result-object p1
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+    iput v3, p0, Lyc/d;->b:I
 
     .line 51
-    goto :goto_0
-
     .line 52
-    :catch_0
-    move-exception v1
+    invoke-static {v2, v4, p0}, Lkf/N;->j(Lkf/g;LPe/f;LEe/e;)Ljava/lang/Object;
 
     .line 53
-    const-string v2, "JsonIO"
-
     .line 54
     .line 55
-    invoke-virtual {p1}, LBf/z;->toString()Ljava/lang/String;
-
-    .line 56
-    .line 57
-    .line 58
     move-result-object p1
 
+    .line 56
+    if-ne p1, v1, :cond_2
+
+    .line 57
+    .line 58
+    goto :goto_1
+
     .line 59
-    invoke-static {v2, p1, v1}, Lrb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    :cond_2
+    :goto_0
+    sget-object v1, LAe/C;->a:LAe/C;
 
     .line 60
     .line 61
+    :goto_1
+    return-object v1
+
     .line 62
-    move-object p1, v0
+    :pswitch_0
+    iget-boolean v0, p0, Lyc/d;->c:Z
 
     .line 63
-    :goto_0
-    check-cast p1, Lrc/c;
-
     .line 64
+    sget-object v1, LFe/a;->a:LFe/a;
+
     .line 65
-    if-nez p1, :cond_2
-
     .line 66
-    .line 67
-    goto :goto_1
+    iget v2, p0, Lyc/d;->b:I
 
+    .line 67
     .line 68
-    :cond_2
-    iget-object v1, p1, Lrc/c;->a:Ljava/lang/String;
+    sget-object v3, LAe/C;->a:LAe/C;
 
     .line 69
     .line 70
-    iget-object p1, p1, Lrc/c;->b:Lrc/i;
+    const/4 v4, 0x1
 
     .line 71
+    if-eqz v2, :cond_5
+
     .line 72
-    iget-object p1, p1, Lrc/i;->a:Ljava/lang/String;
-
     .line 73
-    .line 74
-    invoke-static {p1, p2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    if-ne v2, v4, :cond_4
 
+    .line 74
     .line 75
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
     .line 76
     .line 77
-    move-result p1
-
     .line 78
-    if-nez p1, :cond_3
+    :cond_3
+    :goto_2
+    move-object v1, v3
 
     .line 79
+    goto :goto_3
+
     .line 80
-    goto :goto_1
+    :cond_4
+    new-instance p1, Ljava/lang/IllegalStateException;
 
     .line 81
-    :cond_3
-    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
-
     .line 82
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
     .line 83
     .line 84
-    move-result p1
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
     .line 85
-    sparse-switch p1, :sswitch_data_0
-
     .line 86
     .line 87
+    throw p1
+
     .line 88
-    goto :goto_1
+    :cond_5
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 89
-    :sswitch_0
-    const-string p1, "switch_is_off"
-
     .line 90
     .line 91
-    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    if-nez v0, :cond_6
 
     .line 92
     .line 93
+    goto :goto_2
+
     .line 94
-    move-result p1
+    :cond_6
+    iget-object p1, p0, Lyc/d;->d:Lyc/k;
 
     .line 95
-    if-nez p1, :cond_6
-
     .line 96
-    .line 97
-    goto :goto_1
+    iget-object v2, p1, Lyc/k;->f:LAc/u;
 
+    .line 97
     .line 98
-    :sswitch_1
-    const-string p1, "accept_control"
+    iget-object v2, v2, LAc/u;->c:LAc/s;
 
     .line 99
     .line 100
-    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    iget-object v2, v2, LAc/s;->m:Lkf/I;
 
     .line 101
     .line 102
-    .line 103
-    move-result p1
+    iget-object p1, p1, Lyc/k;->d:Lkf/Z;
 
+    .line 103
     .line 104
-    if-nez p1, :cond_4
+    sget-object v5, Lae/b;->c:Lkf/I;
 
     .line 105
     .line 106
-    goto :goto_1
+    new-instance v6, Lr9/b;
 
     .line 107
-    :cond_4
-    sget-object v0, Lsc/a;->a:Lsc/a;
-
     .line 108
+    const/4 v7, 0x4
+
     .line 109
-    goto :goto_1
+    const/4 v8, 0x1
 
     .line 110
-    :sswitch_2
-    const-string p1, "during_request"
+    const/4 v9, 0x0
 
     .line 111
-    .line 112
-    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-direct {v6, v7, v9, v8}, Lr9/b;-><init>(ILEe/e;I)V
 
+    .line 112
     .line 113
     .line 114
+    invoke-static {v2, p1, v5, v6}, Lkf/N;->k(Lkf/X;Lkf/g;Lkf/g;LPe/h;)Lkf/D;
+
     .line 115
-    move-result p1
-
     .line 116
-    if-nez p1, :cond_6
-
     .line 117
+    move-result-object p1
+
     .line 118
-    goto :goto_1
+    new-instance v2, Lg9/b0;
 
     .line 119
-    :sswitch_3
-    const-string p1, "during_control"
-
     .line 120
-    .line 121
-    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    iget-object v5, p0, Lyc/d;->e:Lpc/a;
 
+    .line 121
     .line 122
+    const/16 v6, 0xb
+
     .line 123
     .line 124
-    move-result p1
+    invoke-direct {v2, v6, v5}, Lg9/b0;-><init>(ILjava/lang/Object;)V
 
     .line 125
-    if-nez p1, :cond_6
-
     .line 126
     .line 127
-    goto :goto_1
+    iput-boolean v0, p0, Lyc/d;->c:Z
 
     .line 128
-    :sswitch_4
-    const-string p1, "reject_request"
-
     .line 129
-    .line 130
-    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    iput v4, p0, Lyc/d;->b:I
 
+    .line 130
     .line 131
+    invoke-virtual {p1, v2, p0}, Lkf/D;->a(Lkf/h;LEe/e;)Ljava/lang/Object;
+
     .line 132
     .line 133
-    move-result p1
-
     .line 134
-    if-nez p1, :cond_5
+    move-result-object p1
 
     .line 135
-    .line 136
-    goto :goto_1
+    if-ne p1, v1, :cond_3
 
+    .line 136
     .line 137
-    :cond_5
-    sget-object v0, Lsc/f;->a:Lsc/f;
+    :goto_3
+    return-object v1
 
     .line 138
+    nop
+
     .line 139
-    goto :goto_1
-
-    .line 140
-    :sswitch_5
-    const-string p1, "not_foreground"
-
-    .line 141
-    .line 142
-    invoke-virtual {v1, p1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    .line 143
-    .line 144
-    .line 145
-    move-result p1
-
-    .line 146
-    if-nez p1, :cond_6
-
-    .line 147
-    .line 148
-    goto :goto_1
-
-    .line 149
-    :cond_6
-    new-instance v0, Lsc/e;
-
-    .line 150
-    .line 151
-    invoke-direct {v0, v1}, Lsc/e;-><init>(Ljava/lang/String;)V
-
-    .line 152
-    .line 153
-    .line 154
-    :goto_1
-    if-nez v0, :cond_7
-
-    .line 155
-    .line 156
-    :goto_2
-    return-void
-
-    .line 157
-    :cond_7
-    iget-object p1, p0, Lyc/d;->b:Lef/r;
-
-    .line 158
-    .line 159
-    check-cast p1, Lef/s;
-
-    .line 160
-    .line 161
-    invoke-virtual {p1, v0}, Lef/r0;->U(Ljava/lang/Object;)Z
-
-    .line 162
-    .line 163
-    .line 164
-    return-void
-
-    .line 165
-    :sswitch_data_0
-    .sparse-switch
-        -0x543dddd1 -> :sswitch_5
-        0x1185fdef -> :sswitch_4
-        0x1fcc015f -> :sswitch_3
-        0x28638e91 -> :sswitch_2
-        0x5e0d3926 -> :sswitch_1
-        0x6093c845 -> :sswitch_0
-    .end sparse-switch
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

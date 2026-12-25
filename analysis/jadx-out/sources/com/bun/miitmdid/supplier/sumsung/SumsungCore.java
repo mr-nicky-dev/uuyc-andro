@@ -8,46 +8,46 @@ import android.os.IBinder;
 import com.samsung.android.deviceidservice.IDeviceIdService;
 
 /* JADX INFO: loaded from: classes.dex */
-@p102h.a
+@p105h.a
 public class SumsungCore {
 
-    @p102h.a
+    @p105h.a
     private static boolean DBG = false;
 
-    @p102h.a
+    @p105h.a
     private static String SAMSUNGTAG = "Samsung_DeviceIdService";
 
-    @p102h.a
+    @p105h.a
     private static String TAG = "SumsungCore library";
 
-    @p102h.a
+    @p105h.a
     private com.bun.miitmdid.c.e.a mCallerCallBack;
 
-    @p102h.a
+    @p105h.a
     private ServiceConnection mConnection;
 
-    @p102h.a
+    @p105h.a
     private Context mContext;
 
-    @p102h.a
+    @p105h.a
     private IDeviceIdService mDeviceidInterface;
 
-    @p102h.a
+    @p105h.a
     public class a implements ServiceConnection {
-        @p102h.a
+        @p105h.a
         public a() {
         }
 
         @Override // android.content.ServiceConnection
-        @p102h.a
+        @p105h.a
         public native synchronized void onServiceConnected(ComponentName componentName, IBinder iBinder);
 
         @Override // android.content.ServiceConnection
-        @p102h.a
+        @p105h.a
         public native void onServiceDisconnected(ComponentName componentName);
     }
 
-    @p102h.a
+    @p105h.a
     public SumsungCore(Context context, com.bun.miitmdid.c.e.a aVar) {
         this.mContext = null;
         this.mCallerCallBack = null;
@@ -71,30 +71,30 @@ public class SumsungCore {
         }
     }
 
-    @p102h.a
+    @p105h.a
     public static native /* synthetic */ IDeviceIdService access$002(SumsungCore sumsungCore, IDeviceIdService iDeviceIdService);
 
-    @p102h.a
+    @p105h.a
     public static native /* synthetic */ com.bun.miitmdid.c.e.a access$100(SumsungCore sumsungCore);
 
-    @p102h.a
+    @p105h.a
     public static native /* synthetic */ String access$200();
 
-    @p102h.a
+    @p105h.a
     public native String getAAID();
 
-    @p102h.a
+    @p105h.a
     public native String getOAID();
 
-    @p102h.a
+    @p105h.a
     public native String getUDID();
 
-    @p102h.a
+    @p105h.a
     public native String getVAID();
 
-    @p102h.a
+    @p105h.a
     public native boolean isSupported();
 
-    @p102h.a
+    @p105h.a
     public native void shutdown();
 }

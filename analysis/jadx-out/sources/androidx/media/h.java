@@ -1,6 +1,6 @@
 package androidx.media;
 
-import Oc.l;
+import Qc.m;
 import android.content.Context;
 import android.os.Build;
 import android.os.Bundle;
@@ -9,35 +9,35 @@ import android.service.media.MediaBrowserService;
 import java.util.ArrayList;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class h extends MediaBrowserService {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final l f19992a;
+    public final m f20542a;
 
-    public h(Context context, l lVar) {
+    public h(Context context, m mVar) {
         attachBaseContext(context);
-        this.f19992a = lVar;
+        this.f20542a = mVar;
     }
 
     @Override // android.service.media.MediaBrowserService
-    public final MediaBrowserService.BrowserRoot onGetRoot(String str, int i10, Bundle bundle) {
-        android.support.v4.media.session.f.s(bundle);
+    public final MediaBrowserService.BrowserRoot onGetRoot(String str, int i7, Bundle bundle) {
+        android.support.v4.media.session.f.y(bundle);
         Bundle bundle2 = bundle == null ? null : new Bundle(bundle);
-        l lVar = this.f19992a;
-        MediaBrowserServiceCompat mediaBrowserServiceCompat = (MediaBrowserServiceCompat) lVar.f11040d;
+        m mVar = this.f20542a;
+        MediaBrowserServiceCompat mediaBrowserServiceCompat = (MediaBrowserServiceCompat) mVar.f12209d;
         if (bundle2 != null && bundle2.getInt("extra_client_version", 0) != 0) {
             bundle2.remove("extra_client_version");
-            lVar.f11039c = new Messenger(mediaBrowserServiceCompat.f19965c);
+            mVar.f12208c = new Messenger(mediaBrowserServiceCompat.f20515c);
             Bundle bundle3 = new Bundle();
             bundle3.putInt("extra_service_version", 2);
-            bundle3.putBinder("extra_messenger", ((Messenger) lVar.f11039c).getBinder());
-            ((ArrayList) lVar.f11037a).add(bundle3);
+            bundle3.putBinder("extra_messenger", ((Messenger) mVar.f12208c).getBinder());
+            ((ArrayList) mVar.f12206a).add(bundle3);
         }
         new HashMap();
         if (Build.VERSION.SDK_INT >= 28) {
-            defpackage.c.j(-1, i10, str);
+            defpackage.c.k(-1, i7, str);
         }
         mediaBrowserServiceCompat.a();
         return null;
@@ -45,24 +45,24 @@ public final class h extends MediaBrowserService {
 
     @Override // android.service.media.MediaBrowserService
     public final void onLoadChildren(String str, MediaBrowserService.Result result, Bundle bundle) {
-        android.support.v4.media.session.f.s(bundle);
-        b bVar = (b) this.f19992a;
+        android.support.v4.media.session.f.y(bundle);
+        b bVar = (b) this.f20542a;
         bVar.getClass();
-        bVar.f19971f.b();
+        bVar.f20521f.b();
     }
 
     @Override // android.service.media.MediaBrowserService
     public final void onLoadItem(String str, MediaBrowserService.Result result) {
-        b bVar = (b) this.f19992a;
-        p279t8.b bVar2 = new p279t8.b(result);
-        MediaBrowserServiceCompat mediaBrowserServiceCompat = bVar.f19970e;
-        ((MediaBrowserService.Result) bVar2.f46416a).sendResult(null);
+        b bVar = (b) this.f20542a;
+        I4.d dVar = new I4.d(11, result);
+        MediaBrowserServiceCompat mediaBrowserServiceCompat = bVar.f20520e;
+        ((MediaBrowserService.Result) dVar.f7676b).sendResult(null);
     }
 
     @Override // android.service.media.MediaBrowserService
     public final void onLoadChildren(String str, MediaBrowserService.Result result) {
-        l lVar = this.f19992a;
-        lVar.getClass();
-        ((MediaBrowserServiceCompat) lVar.f11040d).b();
+        m mVar = this.f20542a;
+        mVar.getClass();
+        ((MediaBrowserServiceCompat) mVar.f12209d).b();
     }
 }

@@ -1,6 +1,6 @@
 .class public final Lcom/google/android/material/timepicker/MaterialTimePicker;
 .super Landroidx/fragment/app/DialogFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -139,6 +139,236 @@
 
 
 # virtual methods
+.method public final n(Landroid/os/Bundle;)Landroid/app/Dialog;
+    .locals 7
+
+    .line 1
+    new-instance p1, Landroid/app/Dialog;
+
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    iget v1, p0, Lcom/google/android/material/timepicker/MaterialTimePicker;->M:I
+
+    .line 8
+    .line 9
+    const/4 v2, 0x0
+
+    .line 10
+    if-eqz v1, :cond_0
+
+    .line 11
+    .line 12
+    goto :goto_0
+
+    .line 13
+    :cond_0
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v1
+
+    .line 17
+    const v3, 0x7f0403c1
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-static {v1, v3}, Lfb/a;->x(Landroid/content/Context;I)Landroid/util/TypedValue;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v1
+
+    .line 24
+    if-nez v1, :cond_1
+
+    .line 25
+    .line 26
+    move v1, v2
+
+    .line 27
+    goto :goto_0
+
+    .line 28
+    :cond_1
+    iget v1, v1, Landroid/util/TypedValue;->data:I
+
+    .line 29
+    .line 30
+    :goto_0
+    invoke-direct {p1, v0, v1}, Landroid/app/Dialog;-><init>(Landroid/content/Context;I)V
+
+    .line 31
+    .line 32
+    .line 33
+    invoke-virtual {p1}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    new-instance v1, LN6/j;
+
+    .line 38
+    .line 39
+    const/4 v3, 0x0
+
+    .line 40
+    const v4, 0x7f0403c0
+
+    .line 41
+    .line 42
+    .line 43
+    const v5, 0x7f150520
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-direct {v1, v0, v3, v4, v5}, LN6/j;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+
+    .line 47
+    .line 48
+    .line 49
+    sget-object v6, Lk6/a;->y:[I
+
+    .line 50
+    .line 51
+    invoke-virtual {v0, v3, v6, v4, v5}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v3
+
+    .line 55
+    const/4 v4, 0x1
+
+    .line 56
+    invoke-virtual {v3, v4, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    .line 57
+    .line 58
+    .line 59
+    move-result v5
+
+    .line 60
+    iput v5, p0, Lcom/google/android/material/timepicker/MaterialTimePicker;->B:I
+
+    .line 61
+    .line 62
+    const/4 v5, 0x2
+
+    .line 63
+    invoke-virtual {v3, v5, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
+
+    .line 64
+    .line 65
+    .line 66
+    move-result v5
+
+    .line 67
+    iput v5, p0, Lcom/google/android/material/timepicker/MaterialTimePicker;->A:I
+
+    .line 68
+    .line 69
+    invoke-virtual {v3, v2, v2}, Landroid/content/res/TypedArray;->getColor(II)I
+
+    .line 70
+    .line 71
+    .line 72
+    move-result v2
+
+    .line 73
+    invoke-virtual {v3}, Landroid/content/res/TypedArray;->recycle()V
+
+    .line 74
+    .line 75
+    .line 76
+    invoke-virtual {v1, v0}, LN6/j;->j(Landroid/content/Context;)V
+
+    .line 77
+    .line 78
+    .line 79
+    invoke-static {v2}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
+
+    .line 80
+    .line 81
+    .line 82
+    move-result-object v0
+
+    .line 83
+    invoke-virtual {v1, v0}, LN6/j;->l(Landroid/content/res/ColorStateList;)V
+
+    .line 84
+    .line 85
+    .line 86
+    invoke-virtual {p1}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
+
+    .line 87
+    .line 88
+    .line 89
+    move-result-object v0
+
+    .line 90
+    invoke-virtual {v0, v1}, Landroid/view/Window;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    .line 91
+    .line 92
+    .line 93
+    invoke-virtual {v0, v4}, Landroid/view/Window;->requestFeature(I)Z
+
+    .line 94
+    .line 95
+    .line 96
+    const/4 v2, -0x2
+
+    .line 97
+    invoke-virtual {v0, v2, v2}, Landroid/view/Window;->setLayout(II)V
+
+    .line 98
+    .line 99
+    .line 100
+    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
+
+    .line 101
+    .line 102
+    .line 103
+    move-result-object v0
+
+    .line 104
+    sget-object v2, Lv2/O;->a:Ljava/util/WeakHashMap;
+
+    .line 105
+    .line 106
+    invoke-static {v0}, Lv2/F;->e(Landroid/view/View;)F
+
+    .line 107
+    .line 108
+    .line 109
+    move-result v0
+
+    .line 110
+    invoke-virtual {v1, v0}, LN6/j;->k(F)V
+
+    .line 111
+    .line 112
+    .line 113
+    return-object p1
+.end method
+
 .method public final onCancel(Landroid/content/DialogInterface;)V
     .locals 2
 
@@ -574,7 +804,7 @@
 
     .line 76
     .line 77
-    invoke-virtual {p0, p2}, Lcom/google/android/material/timepicker/MaterialTimePicker;->w(Lcom/google/android/material/button/MaterialButton;)V
+    invoke-virtual {p0, p2}, Lcom/google/android/material/timepicker/MaterialTimePicker;->v(Lcom/google/android/material/button/MaterialButton;)V
 
     .line 78
     .line 79
@@ -1082,237 +1312,7 @@
     return-void
 .end method
 
-.method public final q(Landroid/os/Bundle;)Landroid/app/Dialog;
-    .locals 7
-
-    .line 1
-    new-instance p1, Landroid/app/Dialog;
-
-    .line 2
-    .line 3
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    iget v1, p0, Lcom/google/android/material/timepicker/MaterialTimePicker;->M:I
-
-    .line 8
-    .line 9
-    const/4 v2, 0x0
-
-    .line 10
-    if-eqz v1, :cond_0
-
-    .line 11
-    .line 12
-    goto :goto_0
-
-    .line 13
-    :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v1
-
-    .line 17
-    const v3, 0x7f0403c1
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-static {v1, v3}, Landroidx/leanback/widget/f0;->u(Landroid/content/Context;I)Landroid/util/TypedValue;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v1
-
-    .line 24
-    if-nez v1, :cond_1
-
-    .line 25
-    .line 26
-    move v1, v2
-
-    .line 27
-    goto :goto_0
-
-    .line 28
-    :cond_1
-    iget v1, v1, Landroid/util/TypedValue;->data:I
-
-    .line 29
-    .line 30
-    :goto_0
-    invoke-direct {p1, v0, v1}, Landroid/app/Dialog;-><init>(Landroid/content/Context;I)V
-
-    .line 31
-    .line 32
-    .line 33
-    invoke-virtual {p1}, Landroid/app/Dialog;->getContext()Landroid/content/Context;
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-object v0
-
-    .line 37
-    new-instance v1, LN6/j;
-
-    .line 38
-    .line 39
-    const/4 v3, 0x0
-
-    .line 40
-    const v4, 0x7f0403c0
-
-    .line 41
-    .line 42
-    .line 43
-    const v5, 0x7f150520
-
-    .line 44
-    .line 45
-    .line 46
-    invoke-direct {v1, v0, v3, v4, v5}, LN6/j;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
-
-    .line 47
-    .line 48
-    .line 49
-    sget-object v6, Lk6/a;->y:[I
-
-    .line 50
-    .line 51
-    invoke-virtual {v0, v3, v6, v4, v5}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
-
-    .line 52
-    .line 53
-    .line 54
-    move-result-object v3
-
-    .line 55
-    const/4 v4, 0x1
-
-    .line 56
-    invoke-virtual {v3, v4, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
-
-    .line 57
-    .line 58
-    .line 59
-    move-result v5
-
-    .line 60
-    iput v5, p0, Lcom/google/android/material/timepicker/MaterialTimePicker;->B:I
-
-    .line 61
-    .line 62
-    const/4 v5, 0x2
-
-    .line 63
-    invoke-virtual {v3, v5, v2}, Landroid/content/res/TypedArray;->getResourceId(II)I
-
-    .line 64
-    .line 65
-    .line 66
-    move-result v5
-
-    .line 67
-    iput v5, p0, Lcom/google/android/material/timepicker/MaterialTimePicker;->A:I
-
-    .line 68
-    .line 69
-    invoke-virtual {v3, v2, v2}, Landroid/content/res/TypedArray;->getColor(II)I
-
-    .line 70
-    .line 71
-    .line 72
-    move-result v2
-
-    .line 73
-    invoke-virtual {v3}, Landroid/content/res/TypedArray;->recycle()V
-
-    .line 74
-    .line 75
-    .line 76
-    invoke-virtual {v1, v0}, LN6/j;->j(Landroid/content/Context;)V
-
-    .line 77
-    .line 78
-    .line 79
-    invoke-static {v2}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
-
-    .line 80
-    .line 81
-    .line 82
-    move-result-object v0
-
-    .line 83
-    invoke-virtual {v1, v0}, LN6/j;->l(Landroid/content/res/ColorStateList;)V
-
-    .line 84
-    .line 85
-    .line 86
-    invoke-virtual {p1}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
-
-    .line 87
-    .line 88
-    .line 89
-    move-result-object v0
-
-    .line 90
-    invoke-virtual {v0, v1}, Landroid/view/Window;->setBackgroundDrawable(Landroid/graphics/drawable/Drawable;)V
-
-    .line 91
-    .line 92
-    .line 93
-    invoke-virtual {v0, v4}, Landroid/view/Window;->requestFeature(I)Z
-
-    .line 94
-    .line 95
-    .line 96
-    const/4 v2, -0x2
-
-    .line 97
-    invoke-virtual {v0, v2, v2}, Landroid/view/Window;->setLayout(II)V
-
-    .line 98
-    .line 99
-    .line 100
-    invoke-virtual {v0}, Landroid/view/Window;->getDecorView()Landroid/view/View;
-
-    .line 101
-    .line 102
-    .line 103
-    move-result-object v0
-
-    .line 104
-    sget-object v2, Lv2/Q;->a:Ljava/util/WeakHashMap;
-
-    .line 105
-    .line 106
-    invoke-static {v0}, Lv2/H;->e(Landroid/view/View;)F
-
-    .line 107
-    .line 108
-    .line 109
-    move-result v0
-
-    .line 110
-    invoke-virtual {v1, v0}, LN6/j;->k(F)V
-
-    .line 111
-    .line 112
-    .line 113
-    return-object p1
-.end method
-
-.method public final w(Lcom/google/android/material/button/MaterialButton;)V
+.method public final v(Lcom/google/android/material/button/MaterialButton;)V
     .locals 3
 
     .line 1

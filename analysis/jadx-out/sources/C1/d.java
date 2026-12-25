@@ -2,22 +2,22 @@ package C1;
 
 import java.text.CharacterIterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d implements CharacterIterator {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final CharSequence f3353a;
+    public final CharSequence f3090a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f3354b;
+    public final int f3091b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f3355c = 0;
+    public int f3092c = 0;
 
-    public d(int i10, CharSequence charSequence) {
-        this.f3353a = charSequence;
-        this.f3354b = i10;
+    public d(int i7, CharSequence charSequence) {
+        this.f3090a = charSequence;
+        this.f3091b = i7;
     }
 
     @Override // java.text.CharacterIterator
@@ -31,16 +31,16 @@ public final class d implements CharacterIterator {
 
     @Override // java.text.CharacterIterator
     public final char current() {
-        int i10 = this.f3355c;
-        if (i10 == this.f3354b) {
+        int i7 = this.f3092c;
+        if (i7 == this.f3091b) {
             return (char) 65535;
         }
-        return this.f3353a.charAt(i10);
+        return this.f3090a.charAt(i7);
     }
 
     @Override // java.text.CharacterIterator
     public final char first() {
-        this.f3355c = 0;
+        this.f3092c = 0;
         return current();
     }
 
@@ -51,55 +51,55 @@ public final class d implements CharacterIterator {
 
     @Override // java.text.CharacterIterator
     public final int getEndIndex() {
-        return this.f3354b;
+        return this.f3091b;
     }
 
     @Override // java.text.CharacterIterator
     public final int getIndex() {
-        return this.f3355c;
+        return this.f3092c;
     }
 
     @Override // java.text.CharacterIterator
     public final char last() {
-        int i10 = this.f3354b;
-        if (i10 == 0) {
-            this.f3355c = i10;
+        int i7 = this.f3091b;
+        if (i7 == 0) {
+            this.f3092c = i7;
             return (char) 65535;
         }
-        int i11 = i10 - 1;
-        this.f3355c = i11;
-        return this.f3353a.charAt(i11);
+        int i10 = i7 - 1;
+        this.f3092c = i10;
+        return this.f3090a.charAt(i10);
     }
 
     @Override // java.text.CharacterIterator
     public final char next() {
-        int i10 = this.f3355c + 1;
-        this.f3355c = i10;
-        int i11 = this.f3354b;
-        if (i10 < i11) {
-            return this.f3353a.charAt(i10);
+        int i7 = this.f3092c + 1;
+        this.f3092c = i7;
+        int i10 = this.f3091b;
+        if (i7 < i10) {
+            return this.f3090a.charAt(i7);
         }
-        this.f3355c = i11;
+        this.f3092c = i10;
         return (char) 65535;
     }
 
     @Override // java.text.CharacterIterator
     public final char previous() {
-        int i10 = this.f3355c;
-        if (i10 <= 0) {
+        int i7 = this.f3092c;
+        if (i7 <= 0) {
             return (char) 65535;
         }
-        int i11 = i10 - 1;
-        this.f3355c = i11;
-        return this.f3353a.charAt(i11);
+        int i10 = i7 - 1;
+        this.f3092c = i10;
+        return this.f3090a.charAt(i10);
     }
 
     @Override // java.text.CharacterIterator
-    public final char setIndex(int i10) {
-        if (i10 > this.f3354b || i10 < 0) {
+    public final char setIndex(int i7) {
+        if (i7 > this.f3091b || i7 < 0) {
             throw new IllegalArgumentException("invalid position");
         }
-        this.f3355c = i10;
+        this.f3092c = i7;
         return current();
     }
 }

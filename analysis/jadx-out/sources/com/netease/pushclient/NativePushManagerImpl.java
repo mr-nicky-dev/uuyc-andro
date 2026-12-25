@@ -4,7 +4,7 @@ import android.content.Context;
 import com.netease.inner.pushclient.NativePushData;
 import com.netease.push.utils.PushLog;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NativePushManagerImpl {
     private static final String TAG = "NGPush_NativePushManagerImpl";
@@ -52,37 +52,37 @@ public class NativePushManagerImpl {
         return false;
     }
 
-    public static boolean setAlarmTime(String str, int i10, int i11) {
+    public static boolean setAlarmTime(String str, int i7, int i10) {
         if (mContext != null) {
-            return com.netease.inner.pushclient.NativePushManager.getInstance().setAlarmTime(str, i10, i11);
+            return com.netease.inner.pushclient.NativePushManager.getInstance().setAlarmTime(str, i7, i10);
         }
         return false;
     }
 
-    public static boolean setMonthRepeat(String str, int i10) {
+    public static boolean setMonthRepeat(String str, int i7) {
         if (mContext != null) {
-            return com.netease.inner.pushclient.NativePushManager.getInstance().setMonthRepeat(str, i10);
+            return com.netease.inner.pushclient.NativePushManager.getInstance().setMonthRepeat(str, i7);
         }
         return false;
     }
 
-    public static boolean setMonthRepeatBackwards(String str, int i10) {
+    public static boolean setMonthRepeatBackwards(String str, int i7) {
         if (mContext != null) {
-            return com.netease.inner.pushclient.NativePushManager.getInstance().setMonthRepeatBackwards(str, i10);
+            return com.netease.inner.pushclient.NativePushManager.getInstance().setMonthRepeatBackwards(str, i7);
         }
         return false;
     }
 
-    public static boolean setOnce(String str, int i10, int i11, int i12) {
+    public static boolean setOnce(String str, int i7, int i10, int i11) {
         if (mContext != null) {
-            return com.netease.inner.pushclient.NativePushManager.getInstance().setOnce(str, i10, i11, i12);
+            return com.netease.inner.pushclient.NativePushManager.getInstance().setOnce(str, i7, i10, i11);
         }
         return false;
     }
 
-    public static boolean setOnceLater(String str, int i10) {
+    public static boolean setOnceLater(String str, int i7) {
         if (mContext != null) {
-            return com.netease.inner.pushclient.NativePushManager.getInstance().setOnceUnixtime(str, (System.currentTimeMillis() / 1000) + ((long) i10));
+            return com.netease.inner.pushclient.NativePushManager.getInstance().setOnceUnixtime(str, (System.currentTimeMillis() / 1000) + ((long) i7));
         }
         return false;
     }
@@ -94,9 +94,9 @@ public class NativePushManagerImpl {
         return false;
     }
 
-    public static boolean setWeekRepeat(String str, int i10) {
+    public static boolean setWeekRepeat(String str, int i7) {
         if (mContext != null) {
-            return com.netease.inner.pushclient.NativePushManager.getInstance().setWeekRepeat(str, i10);
+            return com.netease.inner.pushclient.NativePushManager.getInstance().setWeekRepeat(str, i7);
         }
         return false;
     }
@@ -126,9 +126,9 @@ public class NativePushManagerImpl {
         return false;
     }
 
-    public static boolean setAlarmTime(String str, int i10, int i11, String str2) {
+    public static boolean setAlarmTime(String str, int i7, int i10, String str2) {
         if (mContext != null) {
-            return com.netease.inner.pushclient.NativePushManager.getInstance().setAlarmTime(str, i10, i11, str2);
+            return com.netease.inner.pushclient.NativePushManager.getInstance().setAlarmTime(str, i7, i10, str2);
         }
         return false;
     }
@@ -140,9 +140,9 @@ public class NativePushManagerImpl {
         return false;
     }
 
-    public static boolean setAlarmTime(String str, int i10, int i11, int i12, String str2) {
+    public static boolean setAlarmTime(String str, int i7, int i10, int i11, String str2) {
         if (mContext != null) {
-            return com.netease.inner.pushclient.NativePushManager.getInstance().setAlarmTime(str, i10, i11, i12, str2);
+            return com.netease.inner.pushclient.NativePushManager.getInstance().setAlarmTime(str, i7, i10, i11, str2);
         }
         return false;
     }

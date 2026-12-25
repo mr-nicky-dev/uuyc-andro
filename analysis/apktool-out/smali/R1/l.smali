@@ -1,34 +1,34 @@
 .class public final LR1/l;
-.super LOe/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # instance fields
 .field public final synthetic b:I
 
-.field public final synthetic c:Lo1/c0;
+.field public final synthetic c:Ljava/util/ArrayList;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lo1/c0;I)V
+.method public synthetic constructor <init>(ILjava/util/ArrayList;)V
     .locals 0
 
     .line 1
-    iput p2, p0, LR1/l;->b:I
+    iput p1, p0, LR1/l;->b:I
 
     .line 2
     .line 3
-    iput-object p1, p0, LR1/l;->c:Lo1/c0;
+    iput-object p2, p0, LR1/l;->c:Ljava/util/ArrayList;
 
     .line 4
     .line 5
     const/4 p1, 0x1
 
     .line 6
-    invoke-direct {p0, p1}, LOe/l;-><init>(I)V
+    invoke-direct {p0, p1}, LQe/l;-><init>(I)V
 
     .line 7
     .line 8
@@ -38,8 +38,8 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
 
     .line 1
     iget v0, p0, LR1/l;->b:I
@@ -55,175 +55,187 @@
 
     .line 7
     .line 8
-    iget-object v0, p0, LR1/l;->c:Lo1/c0;
+    iget-object v0, p0, LR1/l;->c:Ljava/util/ArrayList;
 
     .line 9
     .line 10
-    const/4 v1, 0x0
+    invoke-interface {v0}, Ljava/util/Collection;->size()I
 
     .line 11
-    invoke-static {p1, v0, v1, v1}, Lo1/b0;->g(Lo1/b0;Lo1/c0;II)V
-
     .line 12
     .line 13
+    move-result v1
+
     .line 14
-    sget-object p1, Lye/A;->a:Lye/A;
+    const/4 v2, 0x0
 
     .line 15
+    move v3, v2
+
     .line 16
-    return-object p1
+    :goto_0
+    if-ge v3, v1, :cond_0
 
     .line 17
-    :pswitch_0
-    check-cast p1, Lo1/b0;
-
     .line 18
-    .line 19
-    iget-object v0, p0, LR1/l;->c:Lo1/c0;
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
+    .line 19
     .line 20
     .line 21
-    const/4 v1, 0x0
+    move-result-object v4
 
     .line 22
-    invoke-static {p1, v0, v1, v1}, Lo1/b0;->k(Lo1/b0;Lo1/c0;II)V
+    check-cast v4, Lo1/c0;
 
     .line 23
     .line 24
-    .line 25
-    sget-object p1, Lye/A;->a:Lye/A;
+    invoke-static {p1, v4, v2, v2}, Lo1/b0;->j(Lo1/b0;Lo1/c0;II)V
 
+    .line 25
     .line 26
     .line 27
-    return-object p1
+    add-int/lit8 v3, v3, 0x1
 
     .line 28
-    :pswitch_1
-    check-cast p1, Lo1/b0;
-
     .line 29
+    goto :goto_0
+
     .line 30
-    iget-object v0, p0, LR1/l;->c:Lo1/c0;
+    :cond_0
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 31
     .line 32
-    const/4 v1, 0x0
+    return-object p1
 
     .line 33
-    invoke-static {p1, v0, v1, v1}, Lo1/b0;->g(Lo1/b0;Lo1/c0;II)V
+    :pswitch_0
+    check-cast p1, Lo1/b0;
 
     .line 34
     .line 35
+    iget-object v0, p0, LR1/l;->c:Ljava/util/ArrayList;
+
     .line 36
-    sget-object p1, Lye/A;->a:Lye/A;
-
     .line 37
+    invoke-interface {v0}, Ljava/util/Collection;->size()I
+
     .line 38
-    return-object p1
-
     .line 39
-    :pswitch_2
-    check-cast p1, Lo1/b0;
-
     .line 40
+    move-result v1
+
     .line 41
-    iget-object v0, p0, LR1/l;->c:Lo1/c0;
+    const/4 v2, 0x0
 
     .line 42
+    move v3, v2
+
     .line 43
-    const/4 v1, 0x0
+    :goto_1
+    if-ge v3, v1, :cond_1
 
     .line 44
-    invoke-static {p1, v0, v1, v1}, Lo1/b0;->g(Lo1/b0;Lo1/c0;II)V
-
     .line 45
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
     .line 46
     .line 47
-    sget-object p1, Lye/A;->a:Lye/A;
-
     .line 48
+    move-result-object v4
+
     .line 49
-    return-object p1
+    check-cast v4, Lo1/c0;
 
     .line 50
-    :pswitch_3
-    check-cast p1, Lo1/b0;
-
     .line 51
-    .line 52
-    iget-object v0, p0, LR1/l;->c:Lo1/c0;
+    invoke-static {p1, v4, v2, v2}, Lo1/b0;->g(Lo1/b0;Lo1/c0;II)V
 
+    .line 52
     .line 53
     .line 54
-    const/4 v1, 0x0
+    add-int/lit8 v3, v3, 0x1
 
     .line 55
-    invoke-static {p1, v0, v1, v1}, Lo1/b0;->g(Lo1/b0;Lo1/c0;II)V
-
     .line 56
-    .line 57
-    .line 58
-    sget-object p1, Lye/A;->a:Lye/A;
+    goto :goto_1
 
+    .line 57
+    :cond_1
+    sget-object p1, LAe/C;->a:LAe/C;
+
+    .line 58
     .line 59
-    .line 60
     return-object p1
+
+    .line 60
+    :pswitch_1
+    check-cast p1, Lo1/b0;
 
     .line 61
-    :pswitch_4
-    check-cast p1, Lo1/b0;
-
     .line 62
+    iget-object v0, p0, LR1/l;->c:Ljava/util/ArrayList;
+
     .line 63
-    iget-object v0, p0, LR1/l;->c:Lo1/c0;
-
     .line 64
+    invoke-static {v0}, Lje/c;->y(Ljava/util/List;)I
+
     .line 65
-    const/4 v1, 0x0
-
     .line 66
-    invoke-static {p1, v0, v1, v1}, Lo1/b0;->i(Lo1/b0;Lo1/c0;II)V
-
     .line 67
-    .line 68
-    .line 69
-    sget-object p1, Lye/A;->a:Lye/A;
+    move-result v1
 
+    .line 68
+    if-ltz v1, :cond_2
+
+    .line 69
     .line 70
+    const/4 v2, 0x0
+
     .line 71
-    return-object p1
+    move v3, v2
 
     .line 72
-    :pswitch_5
-    check-cast p1, Lo1/b0;
+    :goto_2
+    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
 
     .line 73
     .line 74
-    iget-object v0, p0, LR1/l;->c:Lo1/c0;
-
     .line 75
+    move-result-object v4
+
     .line 76
-    const/4 v1, 0x0
+    check-cast v4, Lo1/c0;
 
     .line 77
-    invoke-static {p1, v0, v1, v1}, Lo1/b0;->i(Lo1/b0;Lo1/c0;II)V
-
     .line 78
+    invoke-static {p1, v4, v2, v2}, Lo1/b0;->i(Lo1/b0;Lo1/c0;II)V
+
     .line 79
     .line 80
-    sget-object p1, Lye/A;->a:Lye/A;
-
     .line 81
+    if-eq v3, v1, :cond_2
+
     .line 82
+    .line 83
+    add-int/lit8 v3, v3, 0x1
+
+    .line 84
+    .line 85
+    goto :goto_2
+
+    .line 86
+    :cond_2
+    sget-object p1, LAe/C;->a:LAe/C;
+
+    .line 87
+    .line 88
     return-object p1
 
-    .line 83
+    .line 89
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
         :pswitch_1
         :pswitch_0
     .end packed-switch

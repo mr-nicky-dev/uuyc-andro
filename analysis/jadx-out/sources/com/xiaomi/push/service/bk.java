@@ -1,135 +1,135 @@
 package com.xiaomi.push.service;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class bk {
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    public static String f32122A = "ext_auth_method";
+    public static String f31342A = "ext_auth_method";
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    public static String f32123B = "ext_security";
+    public static String f31343B = "ext_security";
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    public static String f32124C = "ext_kick";
+    public static String f31344C = "ext_kick";
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    public static String f32125D = "ext_client_attr";
+    public static String f31345D = "ext_client_attr";
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    public static String f32126E = "ext_cloud_attr";
+    public static String f31346E = "ext_cloud_attr";
 
     /* JADX INFO: renamed from: F, reason: collision with root package name */
-    public static String f32127F = "ext_pkg_name";
+    public static String f31347F = "ext_pkg_name";
 
     /* JADX INFO: renamed from: G, reason: collision with root package name */
-    public static String f32128G = "ext_notify_id";
+    public static String f31348G = "ext_notify_id";
 
     /* JADX INFO: renamed from: H, reason: collision with root package name */
-    public static String f32129H = "ext_clicked_button";
+    public static String f31349H = "ext_clicked_button";
 
     /* JADX INFO: renamed from: I, reason: collision with root package name */
-    public static String f32130I = "ext_notify_type";
+    public static String f31350I = "ext_notify_type";
     public static String J = "ext_session";
 
     /* JADX INFO: renamed from: K, reason: collision with root package name */
-    public static String f32131K = "sig";
+    public static String f31351K = "sig";
 
     /* JADX INFO: renamed from: L, reason: collision with root package name */
-    public static String f32132L = "ext_notify_title";
+    public static String f31352L = "ext_notify_title";
 
     /* JADX INFO: renamed from: M, reason: collision with root package name */
-    public static String f32133M = "ext_notify_description";
+    public static String f31353M = "ext_notify_description";
 
     /* JADX INFO: renamed from: N, reason: collision with root package name */
-    public static String f32134N = "ext_messenger";
+    public static String f31354N = "ext_messenger";
 
     /* JADX INFO: renamed from: O, reason: collision with root package name */
-    public static String f32135O = "title";
+    public static String f31355O = "title";
 
     /* JADX INFO: renamed from: P, reason: collision with root package name */
-    public static String f32136P = "description";
+    public static String f31356P = "description";
 
     /* JADX INFO: renamed from: Q, reason: collision with root package name */
-    public static String f32137Q = "notifyId";
+    public static String f31357Q = "notifyId";
 
     /* JADX INFO: renamed from: R, reason: collision with root package name */
-    public static String f32138R = "dump";
+    public static String f31358R = "dump";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static String f32139a = "1";
+    public static String f31359a = "1";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static String f32140b = "2";
+    public static String f31360b = "2";
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static String f32141c = "3";
+    public static String f31361c = "3";
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static String f32142d = "com.xiaomi.push.OPEN_CHANNEL";
+    public static String f31362d = "com.xiaomi.push.OPEN_CHANNEL";
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static String f32143e = "com.xiaomi.push.SEND_MESSAGE";
+    public static String f31363e = "com.xiaomi.push.SEND_MESSAGE";
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static String f32144f = "com.xiaomi.push.SEND_IQ";
+    public static String f31364f = "com.xiaomi.push.SEND_IQ";
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public static String f32145g = "com.xiaomi.push.BATCH_SEND_MESSAGE";
+    public static String f31365g = "com.xiaomi.push.BATCH_SEND_MESSAGE";
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public static String f32146h = "com.xiaomi.push.SEND_PRES";
+    public static String f31366h = "com.xiaomi.push.SEND_PRES";
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public static String f32147i = "com.xiaomi.push.CLOSE_CHANNEL";
+    public static String f31367i = "com.xiaomi.push.CLOSE_CHANNEL";
     public static String j = "com.xiaomi.push.FORCE_RECONN";
     public static String k = "com.xiaomi.push.RESET_CONN";
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public static String f32148l = "com.xiaomi.push.UPDATE_CHANNEL_INFO";
+    public static String f31368l = "com.xiaomi.push.UPDATE_CHANNEL_INFO";
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public static String f32149m = "com.xiaomi.push.SEND_STATS";
+    public static String f31369m = "com.xiaomi.push.SEND_STATS";
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public static String f32150n = "com.xiaomi.push.HANDLE_FCM_MSG";
+    public static String f31370n = "com.xiaomi.push.HANDLE_FCM_MSG";
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public static String f32151o = "com.xiaomi.push.APP_NOTIFY_MSG";
+    public static String f31371o = "com.xiaomi.push.APP_NOTIFY_MSG";
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public static String f32152p = "com.xiaomi.push.CHANGE_HOST";
+    public static String f31372p = "com.xiaomi.push.CHANGE_HOST";
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public static String f32153q = "com.xiaomi.push.PING_TIMER";
+    public static String f31373q = "com.xiaomi.push.PING_TIMER";
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public static String f32154r = "com.xiaomi.push.APP_CHANNEL_SWITCH";
+    public static String f31374r = "com.xiaomi.push.APP_CHANNEL_SWITCH";
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public static String f32155s = "ext_user_id";
+    public static String f31375s = "ext_user_id";
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public static String f32156t = "ext_user_server";
+    public static String f31376t = "ext_user_server";
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public static String f32157u = "ext_user_res";
+    public static String f31377u = "ext_user_res";
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public static String f32158v = "ext_chid";
+    public static String f31378v = "ext_chid";
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public static String f32159w = "ext_receive_time";
+    public static String f31379w = "ext_receive_time";
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public static String f32160x = "ext_broadcast_time";
+    public static String f31380x = "ext_broadcast_time";
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public static String f32161y = "ext_sid";
+    public static String f31381y = "ext_sid";
     public static String z = "ext_token";
 
-    public static String a(int i10) {
-        switch (i10) {
+    public static String a(int i7) {
+        switch (i7) {
             case 0:
                 return "ERROR_OK";
             case 1:
@@ -177,7 +177,7 @@ public abstract class bk {
             case 22:
                 return "ERROR_PING_TIMEOUT";
             default:
-                return String.valueOf(i10);
+                return String.valueOf(i7);
         }
     }
 }

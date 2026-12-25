@@ -1,44 +1,44 @@
 package com.netease.ntunisdk.base;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import com.heytap.mcssdk.constant.b;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SkuDetailsInfo {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    String f27826a;
+    String f27055a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    String f27827b;
+    String f27056b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    String f27828c;
+    String f27057c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    String f27829d;
+    String f27058d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    String f27830e;
+    String f27059e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    String f27831f;
+    String f27060f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    String f27832g;
+    String f27061g;
 
     public SkuDetailsInfo(String str, String str2, String str3, String str4, String str5, String str6, String str7) {
-        this.f27826a = str;
-        this.f27827b = str2;
-        this.f27828c = str3;
-        this.f27829d = str4;
-        this.f27830e = str5;
-        this.f27831f = str6;
-        this.f27832g = str7;
+        this.f27055a = str;
+        this.f27056b = str2;
+        this.f27057c = str3;
+        this.f27058d = str4;
+        this.f27059e = str5;
+        this.f27060f = str6;
+        this.f27061g = str7;
     }
 
     public static JSONObject obj2Json(SkuDetailsInfo skuDetailsInfo) {
@@ -48,12 +48,12 @@ public class SkuDetailsInfo {
         }
         try {
             jSONObject.put("productId", skuDetailsInfo.getProductId());
-            jSONObject.put(b.f25274b, skuDetailsInfo.getType());
+            jSONObject.put(b.f24507b, skuDetailsInfo.getType());
             jSONObject.put("price", skuDetailsInfo.getPrice());
             jSONObject.put("priceAmountMicros", skuDetailsInfo.getPriceAmountMicros());
             jSONObject.put("priceCurrencyCode", skuDetailsInfo.getPriceCurrencyCode());
             jSONObject.put("title", skuDetailsInfo.getTitle());
-            jSONObject.put(b.f25281i, skuDetailsInfo.getDescription());
+            jSONObject.put(b.f24514i, skuDetailsInfo.getDescription());
             return jSONObject;
         } catch (JSONException e5) {
             UniSdkUtils.e("UniSDK SkuDetailsInfo", "obj2Json error");
@@ -63,70 +63,70 @@ public class SkuDetailsInfo {
     }
 
     public String getDescription() {
-        return this.f27832g;
+        return this.f27061g;
     }
 
     public String getPrice() {
-        return this.f27828c;
+        return this.f27057c;
     }
 
     public String getPriceAmountMicros() {
-        return this.f27829d;
+        return this.f27058d;
     }
 
     public String getPriceCurrencyCode() {
-        return this.f27830e;
+        return this.f27059e;
     }
 
     public String getProductId() {
-        return this.f27826a;
+        return this.f27055a;
     }
 
     public String getTitle() {
-        return this.f27831f;
+        return this.f27060f;
     }
 
     public String getType() {
-        return this.f27827b;
+        return this.f27056b;
     }
 
     public void setDescription(String str) {
-        this.f27832g = str;
+        this.f27061g = str;
     }
 
     public void setPrice(String str) {
-        this.f27828c = str;
+        this.f27057c = str;
     }
 
     public void setPriceAmountMicros(String str) {
-        this.f27829d = str;
+        this.f27058d = str;
     }
 
     public void setPriceCurrencyCode(String str) {
-        this.f27830e = str;
+        this.f27059e = str;
     }
 
     public void setSku(String str) {
-        this.f27826a = str;
+        this.f27055a = str;
     }
 
     public void setTitle(String str) {
-        this.f27831f = str;
+        this.f27060f = str;
     }
 
     public void setType(String str) {
-        this.f27827b = str;
+        this.f27056b = str;
     }
 
     public String toString() {
-        String str = this.f27826a;
-        String str2 = this.f27828c;
-        String str3 = this.f27829d;
-        String str4 = this.f27830e;
-        String str5 = this.f27831f;
-        String str6 = this.f27832g;
-        StringBuilder sbI = AbstractC2594p.i("Skudetails: productId:", str, ", price:", str2, ", priceAmountMicros:");
-        AbstractC0978a.w(sbI, str3, ", priceCurrencyCode:", str4, ", title:");
-        return AbstractC2594p.g(sbI, str5, ", description:", str6);
+        String str = this.f27055a;
+        String str2 = this.f27057c;
+        String str3 = this.f27058d;
+        String str4 = this.f27059e;
+        String str5 = this.f27060f;
+        String str6 = this.f27061g;
+        StringBuilder sbI = AbstractC2552p.i("Skudetails: productId:", str, ", price:", str2, ", priceAmountMicros:");
+        AbstractC0945a.v(sbI, str3, ", priceCurrencyCode:", str4, ", title:");
+        return AbstractC2552p.g(sbI, str5, ", description:", str6);
     }
 }

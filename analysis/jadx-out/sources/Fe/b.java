@@ -1,78 +1,46 @@
 package Fe;
 
-import Oe.k;
-import java.io.InvalidObjectException;
-import java.io.ObjectInputStream;
-import java.io.Serializable;
-import p370ze.d;
+import Ge.h;
+import Pe.f;
+import Qe.k;
+import Qe.y;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class b extends d implements a, Serializable {
+public final class b extends h {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Enum[] f6106a;
+    public int f6703a;
 
-    public b(Enum[] enumArr) {
-        k.e(enumArr, "entries");
-        this.f6106a = enumArr;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final /* synthetic */ f f6704b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final /* synthetic */ Ee.e f6705c;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public b(Ee.e eVar, Ee.e eVar2, f fVar) {
+        super(eVar);
+        this.f6704b = fVar;
+        this.f6705c = eVar2;
     }
 
-    private final void readObject(ObjectInputStream objectInputStream) throws InvalidObjectException {
-        throw new InvalidObjectException("Deserialization is supported via proxy only");
-    }
-
-    private final Object writeReplace() {
-        return new c(this.f6106a);
-    }
-
-    @Override // p370ze.AbstractC2702a
-    public final int a() {
-        return this.f6106a.length;
-    }
-
-    @Override // p370ze.AbstractC2702a, java.util.Collection, java.util.List
-    public final boolean contains(Object obj) {
-        if (!(obj instanceof Enum)) {
-            return false;
+    @Override // Ge.a
+    public final Object invokeSuspend(Object obj) {
+        int i7 = this.f6703a;
+        if (i7 != 0) {
+            if (i7 != 1) {
+                throw new IllegalStateException("This coroutine had already completed");
+            }
+            this.f6703a = 2;
+            Y4.b.P(obj);
+            return obj;
         }
-        Enum r4 = (Enum) obj;
-        return ((Enum) p370ze.k.b0(r4.ordinal(), this.f6106a)) == r4;
-    }
-
-    @Override // java.util.List
-    public final Object get(int i10) {
-        Enum[] enumArr = this.f6106a;
-        int length = enumArr.length;
-        if (i10 < 0 || i10 >= length) {
-            throw new IndexOutOfBoundsException(H.b.c(i10, length, "index: ", ", size: "));
-        }
-        return enumArr[i10];
-    }
-
-    @Override // p370ze.d, java.util.List
-    public final int indexOf(Object obj) {
-        if (!(obj instanceof Enum)) {
-            return -1;
-        }
-        Enum r4 = (Enum) obj;
-        int iOrdinal = r4.ordinal();
-        if (((Enum) p370ze.k.b0(iOrdinal, this.f6106a)) == r4) {
-            return iOrdinal;
-        }
-        return -1;
-    }
-
-    @Override // p370ze.d, java.util.List
-    public final int lastIndexOf(Object obj) {
-        if (!(obj instanceof Enum)) {
-            return -1;
-        }
-        Enum r4 = (Enum) obj;
-        int iOrdinal = r4.ordinal();
-        if (((Enum) p370ze.k.b0(iOrdinal, this.f6106a)) == r4) {
-            return iOrdinal;
-        }
-        return -1;
+        this.f6703a = 1;
+        Y4.b.P(obj);
+        f fVar = this.f6704b;
+        k.c(fVar, "null cannot be cast to non-null type kotlin.Function2<R of kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsJvmKt.createCoroutineUnintercepted, kotlin.coroutines.Continuation<T of kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsJvmKt.createCoroutineUnintercepted>, kotlin.Any?>");
+        y.c(2, fVar);
+        return fVar.invoke(this.f6705c, this);
     }
 }

@@ -13,7 +13,7 @@ import java.util.Set;
 import java.util.concurrent.locks.Lock;
 import java.util.concurrent.locks.ReentrantLock;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractStoreManager {
     private static final String TAG = "SA.AbstractStoreManager";
@@ -25,12 +25,12 @@ public abstract class AbstractStoreManager {
     private final Lock mLock = new ReentrantLock(true);
     private final Set<String> mStoreTypes = new HashSet();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class LruCacheData {
         private LruCache<String, Object> mCacheSPData;
 
-        public LruCacheData(int i10) {
-            this.mCacheSPData = new LruCache<>(i10);
+        public LruCacheData(int i7) {
+            this.mCacheSPData = new LruCache<>(i7);
         }
 
         public Object get(String str) {
@@ -199,7 +199,7 @@ public abstract class AbstractStoreManager {
         }
     }
 
-    public int getInteger(String str, int i10) {
+    public int getInteger(String str, int i7) {
         int iIntValue;
         this.mLock.lock();
         try {
@@ -223,11 +223,11 @@ public abstract class AbstractStoreManager {
                             num = integer;
                         }
                         if (num != null) {
-                            i10 = num.intValue();
+                            i7 = num.intValue();
                         }
-                        return i10;
+                        return i7;
                     }
-                    iIntValue = ((Integer) getValue(str, "Integer", Integer.valueOf(i10))).intValue();
+                    iIntValue = ((Integer) getValue(str, "Integer", Integer.valueOf(i7))).intValue();
                 }
                 return iIntValue;
             } catch (Exception e5) {
@@ -433,19 +433,19 @@ public abstract class AbstractStoreManager {
         }
     }
 
-    public void setInteger(String str, int i10) {
+    public void setInteger(String str, int i7) {
         this.mLock.lock();
         try {
             try {
                 if (this.mDefaultState) {
-                    storeKeys(str, Integer.valueOf(i10), "Integer");
+                    storeKeys(str, Integer.valueOf(i7), "Integer");
                 } else {
                     removeUselessValue(str);
-                    this.mMaxPriorityPlugin.setInteger(this.mMaxPluginType + str, i10);
-                    this.mLruCacheSPData.put(str, Integer.valueOf(i10));
+                    this.mMaxPriorityPlugin.setInteger(this.mMaxPluginType + str, i7);
+                    this.mLruCacheSPData.put(str, Integer.valueOf(i7));
                 }
             } catch (Exception e5) {
-                SALog.i(TAG, "save data failed,key = " + str + "value = " + i10, e5);
+                SALog.i(TAG, "save data failed,key = " + str + "value = " + i7, e5);
             }
         } finally {
             this.mLock.unlock();
@@ -500,8 +500,8 @@ public abstract class AbstractStoreManager {
         try {
             for (int size = this.mStorePluginList.size() - 1; size >= 0; size--) {
                 StorePlugin storePlugin = this.mStorePluginList.get(size);
-                int i10 = size - 1;
-                StorePlugin storePlugin2 = i10 >= 0 ? this.mStorePluginList.get(i10) : null;
+                int i7 = size - 1;
+                StorePlugin storePlugin2 = i7 >= 0 ? this.mStorePluginList.get(i7) : null;
                 if (storePlugin2 != null) {
                     storePlugin2.upgrade(storePlugin);
                 }

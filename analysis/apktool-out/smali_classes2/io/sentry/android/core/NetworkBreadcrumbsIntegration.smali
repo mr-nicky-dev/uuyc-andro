@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/NetworkBreadcrumbsIntegration;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/o0;
@@ -78,7 +78,7 @@
 
     .line 25
     .line 26
-    invoke-static {p2, p1}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, p1}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 27
     .line 28
@@ -112,7 +112,7 @@
 
     .line 7
     .line 8
-    invoke-static {v0, v1}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -125,7 +125,7 @@
     move-result-object v0
 
     .line 15
-    new-instance v1, LVb/b;
+    new-instance v1, LXb/b;
 
     .line 16
     .line 17
@@ -133,7 +133,7 @@
 
     .line 18
     .line 19
-    invoke-direct {v1, v2, p0}, LVb/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p0}, LXb/b;-><init>(ILjava/lang/Object;)V
 
     .line 20
     .line 21
@@ -164,7 +164,7 @@
 
     .line 32
     .line 33
-    invoke-interface {v1, v2, v3, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v1, v2, v3, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 34
     .line 35
@@ -172,7 +172,7 @@
     return-void
 .end method
 
-.method public final j(Lio/sentry/o2;)V
+.method public final i(Lio/sentry/o2;)V
     .locals 5
 
     .line 1
@@ -203,7 +203,7 @@
 
     .line 11
     .line 12
-    invoke-static {v0, v1}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 13
     .line 14
@@ -244,7 +244,7 @@
 
     .line 32
     .line 33
-    invoke-interface {v3, v1, v4, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v3, v1, v4, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 34
     .line 35
@@ -321,7 +321,7 @@
 
     .line 69
     .line 70
-    invoke-interface {v3, v0, v1, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v3, v0, v1, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 71
     .line 72

@@ -9,31 +9,31 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class l0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f26058a;
+    private String f25290a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f26059b;
+    private String f25291b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f26060c;
+    private String f25292c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private List<b1> f26061d;
+    private List<b1> f25293d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private String f26062e;
+    private String f25294e;
 
     public l0(String str, String str2, String str3, List<b1> list, String str4) {
-        this.f26058a = str;
-        this.f26059b = str2;
-        this.f26060c = str3;
-        this.f26061d = list;
-        this.f26062e = str4;
+        this.f25290a = str;
+        this.f25291b = str2;
+        this.f25292c = str3;
+        this.f25293d = list;
+        this.f25294e = str4;
     }
 
     private String a(String str, String str2) {
@@ -62,14 +62,14 @@ public class l0 {
             return;
         }
         JSONArray jSONArrayC = c();
-        String strA = n1.a(this.f26058a, this.f26059b, this.f26062e);
+        String strA = n1.a(this.f25290a, this.f25291b, this.f25294e);
         v.c("hmsSdk", "Update data cached into backup,spKey: " + strA);
         d.b(q0.i(), "backup_event", strA, jSONArrayC.toString());
     }
 
     private JSONArray c() {
         JSONArray jSONArray = new JSONArray();
-        Iterator<b1> it = this.f26061d.iterator();
+        Iterator<b1> it = this.f25293d.iterator();
         while (it.hasNext()) {
             try {
                 jSONArray.put(it.next().d());
@@ -81,28 +81,28 @@ public class l0 {
     }
 
     private h1 d() {
-        return k.a(this.f26061d, this.f26058a, this.f26059b, this.f26062e, this.f26060c);
+        return k.a(this.f25293d, this.f25290a, this.f25291b, this.f25294e, this.f25292c);
     }
 
     public void a() {
-        String strA = a(this.f26058a, this.f26059b);
-        if (TextUtils.isEmpty(strA) && !"preins".equals(this.f26059b)) {
+        String strA = a(this.f25290a, this.f25291b);
+        if (TextUtils.isEmpty(strA) && !"preins".equals(this.f25291b)) {
             v.e("hmsSdk", "collectUrl is empty");
             return;
         }
-        if (!"_hms_config_tag".equals(this.f26058a) && !"_openness_config_tag".equals(this.f26058a)) {
+        if (!"_hms_config_tag".equals(this.f25290a) && !"_openness_config_tag".equals(this.f25290a)) {
             b();
         }
         h1 h1VarD = d();
         if (h1VarD == null) {
-            b0.c().a(new d1(this.f26061d, this.f26058a, this.f26062e, this.f26059b));
+            b0.c().a(new d1(this.f25293d, this.f25290a, this.f25294e, this.f25291b));
             return;
         }
         byte[] bArrA = a(h1VarD);
         if (bArrA.length == 0) {
             v.e("hmsSdk", "request body is empty");
         } else {
-            b0.b().a(new f(bArrA, strA, this.f26058a, this.f26059b, this.f26062e, this.f26061d));
+            b0.b().a(new f(bArrA, strA, this.f25290a, this.f25291b, this.f25294e, this.f25293d));
         }
     }
 

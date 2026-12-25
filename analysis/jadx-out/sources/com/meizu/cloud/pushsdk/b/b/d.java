@@ -4,8 +4,8 @@ package com.meizu.cloud.pushsdk.b.b;
 public class d<T> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public boolean f26545a;
+    public boolean f25774a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public T f26546b;
+    public T f25775b;
 }

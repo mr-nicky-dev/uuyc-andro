@@ -8,9 +8,9 @@ import java.text.SimpleDateFormat;
 import java.util.HashSet;
 import java.util.Locale;
 import java.util.Set;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class n1 {
     public static long a(String str, long j) {
@@ -40,15 +40,15 @@ public abstract class n1 {
         return new Pair<>(strSubstring, str2);
     }
 
-    public static String a(int i10) {
-        if (i10 == 0) {
+    public static String a(int i7) {
+        if (i7 == 0) {
             return "oper";
         }
-        if (i10 == 1) {
+        if (i7 == 1) {
             return "maint";
         }
-        if (i10 != 2) {
-            return i10 != 3 ? "alltype" : "diffprivacy";
+        if (i7 != 2) {
+            return i7 != 3 ? "alltype" : "diffprivacy";
         }
         return "preins";
     }
@@ -59,7 +59,7 @@ public abstract class n1 {
 
     public static String a(String str, String str2, String str3) {
         if ("_default_config_tag".equals(str)) {
-            return AbstractC2594p.d("_default_config_tag#", str3);
+            return AbstractC2552p.d("_default_config_tag#", str3);
         }
         return str + Constants.ACCEPT_TIME_SEPARATOR_SERVER + str2 + "#" + str3;
     }

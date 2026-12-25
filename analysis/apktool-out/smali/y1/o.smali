@@ -1,6 +1,6 @@
 .class public abstract Ly1/o;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -39,11 +39,11 @@
     .locals 8
 
     .line 1
-    iget-object v0, p0, Lq1/H;->E:Lga/f;
+    iget-object v0, p0, Lq1/H;->E:Lia/f;
 
     .line 2
     .line 3
-    iget-object v0, v0, Lga/f;->g:Ljava/lang/Object;
+    iget-object v0, v0, Lia/f;->g:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -269,7 +269,7 @@
     .line 103
     :cond_8
     :goto_4
-    invoke-static {v2}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v2}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 104
     .line 105
@@ -387,129 +387,123 @@
     .line 30
     .line 31
     .line 32
-    new-instance v1, Lv2/x;
+    new-instance v1, Lud/j;
 
     .line 33
     .line 34
-    const/4 v2, 0x3
+    invoke-direct {v1}, Lud/j;-><init>()V
 
     .line 35
-    invoke-direct {v1, v2}, Lv2/x;-><init>(I)V
-
     .line 36
     .line 37
-    .line 38
     invoke-virtual {p0}, Ly1/l;->g()LY0/c;
 
+    .line 38
     .line 39
     .line 40
-    .line 41
     move-result-object v2
+
+    .line 41
+    invoke-static {v2}, LQf/l;->z(LY0/c;)LN1/k;
 
     .line 42
-    invoke-static {v2}, Lp4/g;->H(LY0/c;)LN1/k;
-
     .line 43
     .line 44
-    .line 45
     move-result-object v2
 
-    .line 46
-    iget-object v3, v1, Lv2/x;->a:Ljava/lang/Object;
+    .line 45
+    iget-object v3, v1, Lud/j;->a:Ljava/lang/Object;
 
+    .line 46
     .line 47
-    .line 48
     check-cast v3, Landroid/graphics/Region;
 
+    .line 48
     .line 49
-    .line 50
     iget v4, v2, LN1/k;->a:I
 
+    .line 50
     .line 51
-    .line 52
     iget v5, v2, LN1/k;->b:I
 
+    .line 52
     .line 53
-    .line 54
     iget v6, v2, LN1/k;->c:I
 
+    .line 54
     .line 55
-    .line 56
     iget v2, v2, LN1/k;->d:I
 
+    .line 56
     .line 57
-    .line 58
     invoke-virtual {v3, v4, v5, v6, v2}, Landroid/graphics/Region;->set(IIII)Z
 
+    .line 58
     .line 59
     .line 60
+    new-instance v2, Lud/j;
+
     .line 61
-    new-instance v2, Lv2/x;
-
     .line 62
+    invoke-direct {v2}, Lud/j;-><init>()V
+
     .line 63
-    const/4 v3, 0x3
-
     .line 64
-    invoke-direct {v2, v3}, Lv2/x;-><init>(I)V
-
     .line 65
-    .line 66
-    .line 67
-    invoke-static {v1, p0, v0, p0, v2}, Ly1/o;->c(Lv2/x;Ly1/l;LX/y;Ly1/l;Lv2/x;)V
+    invoke-static {v1, p0, v0, p0, v2}, Ly1/o;->c(Lud/j;Ly1/l;LX/y;Ly1/l;Lud/j;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
+    .line 66
+    .line 67
     .line 68
-    .line 69
-    .line 70
     invoke-static {}, Landroid/os/Trace;->endSection()V
 
+    .line 69
+    .line 70
     .line 71
-    .line 72
-    .line 73
     return-object v0
 
-    .line 74
+    .line 72
     :cond_1
     :goto_0
     :try_start_1
     sget-object p0, LX/m;->a:LX/y;
 
-    .line 75
-    .line 76
+    .line 73
+    .line 74
     const-string v0, "null cannot be cast to non-null type androidx.collection.IntObjectMap<V of androidx.collection.IntObjectMapKt.emptyIntObjectMap>"
 
-    .line 77
-    .line 78
-    invoke-static {p0, v0}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 75
+    .line 76
+    invoke-static {p0, v0}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
+    .line 77
+    .line 78
     .line 79
-    .line 80
-    .line 81
     invoke-static {}, Landroid/os/Trace;->endSection()V
 
+    .line 80
+    .line 81
     .line 82
-    .line 83
-    .line 84
     return-object p0
 
-    .line 85
+    .line 83
     :catchall_0
     move-exception p0
 
-    .line 86
+    .line 84
     invoke-static {}, Landroid/os/Trace;->endSection()V
 
+    .line 85
+    .line 86
     .line 87
-    .line 88
-    .line 89
     throw p0
 .end method
 
-.method public static final c(Lv2/x;Ly1/l;LX/y;Ly1/l;Lv2/x;)V
+.method public static final c(Lud/j;Ly1/l;LX/y;Ly1/l;Lud/j;)V
     .locals 19
 
     .line 1
@@ -537,7 +531,7 @@
 
     .line 12
     .line 13
-    iget-object v6, v4, Lv2/x;->a:Ljava/lang/Object;
+    iget-object v6, v4, Lud/j;->a:Ljava/lang/Object;
 
     .line 14
     .line 15
@@ -599,7 +593,7 @@
 
     .line 39
     :goto_1
-    iget-object v12, v0, Lv2/x;->a:Ljava/lang/Object;
+    iget-object v12, v0, Lud/j;->a:Ljava/lang/Object;
 
     .line 40
     .line 41
@@ -656,11 +650,11 @@
 
     .line 65
     .line 66
-    iget-object v7, v7, Lq1/H;->E:Lga/f;
+    iget-object v7, v7, Lq1/H;->E:Lia/f;
 
     .line 67
     .line 68
-    iget-object v7, v7, Lga/f;->d:Ljava/lang/Object;
+    iget-object v7, v7, Lia/f;->d:Ljava/lang/Object;
 
     .line 69
     .line 70
@@ -797,7 +791,7 @@
 
     .line 131
     :goto_2
-    invoke-static {v7}, Lp4/g;->H(LY0/c;)LN1/k;
+    invoke-static {v7}, LQf/l;->z(LY0/c;)LN1/k;
 
     .line 132
     .line 133
@@ -983,7 +977,7 @@
 
     .line 221
     .line 222
-    invoke-static {v0, v1, v2, v8, v4}, Ly1/o;->c(Lv2/x;Ly1/l;LX/y;Ly1/l;Lv2/x;)V
+    invoke-static {v0, v1, v2, v8, v4}, Ly1/o;->c(Lud/j;Ly1/l;LX/y;Ly1/l;Lud/j;)V
 
     .line 223
     .line 224
@@ -1107,7 +1101,7 @@
 
     .line 280
     .line 281
-    invoke-static {v0}, Lp4/g;->H(LY0/c;)LN1/k;
+    invoke-static {v0}, LQf/l;->z(LY0/c;)LN1/k;
 
     .line 282
     .line 283

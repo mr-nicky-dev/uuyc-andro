@@ -1,10 +1,10 @@
 .class public abstract LC8/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final a:Lie/a;
+.field public static final a:Lke/a;
 
 
 # direct methods
@@ -16,7 +16,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lie/b;->a(Ljava/lang/String;)Lie/a;
+    invoke-static {v0}, Lke/b;->a(Ljava/lang/String;)Lke/a;
 
     .line 4
     .line 5
@@ -24,7 +24,7 @@
     move-result-object v0
 
     .line 7
-    sput-object v0, LC8/b;->a:Lie/a;
+    sput-object v0, LC8/b;->a:Lke/a;
 
     .line 8
     .line 9

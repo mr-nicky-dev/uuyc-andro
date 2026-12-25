@@ -1,19 +1,19 @@
 .class public final synthetic Le0/q;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/g;
+.implements LPe/g;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:LNe/d;
+.field public final synthetic b:LPe/d;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILNe/d;)V
+.method public synthetic constructor <init>(ILPe/d;)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p2, p0, Le0/q;->b:LNe/d;
+    iput-object p2, p0, Le0/q;->b:LPe/d;
 
     .line 4
     .line 5
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+.method public final c(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
     .line 1
@@ -52,21 +52,21 @@
 
     .line 7
     .line 8
-    check-cast p3, LCe/i;
+    check-cast p3, LEe/j;
 
     .line 9
     .line 10
-    iget-object p2, p0, Le0/q;->b:LNe/d;
+    iget-object p2, p0, Le0/q;->b:LPe/d;
 
     .line 11
     .line 12
-    invoke-interface {p2, p1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p2, p1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 13
     .line 14
     .line 15
     :goto_0
-    sget-object p1, Lye/A;->a:Lye/A;
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 16
     .line 17
@@ -99,11 +99,11 @@
     .line 29
     .line 30
     .line 31
-    iget-object p1, p0, Le0/q;->b:LNe/d;
+    iget-object p1, p0, Le0/q;->b:LPe/d;
 
     .line 32
     .line 33
-    invoke-interface {p1, p3}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p3}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 34
     .line 35

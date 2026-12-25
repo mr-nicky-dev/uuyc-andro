@@ -1,6 +1,6 @@
 .class public Landroidx/camera/camera2/internal/compat/quirk/AeFpsRangeLegacyQuirk;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LD/i0;
@@ -11,7 +11,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lv/j;)V
+.method public constructor <init>(Lv/k;)V
     .locals 8
 
     .line 1
@@ -24,7 +24,7 @@
 
     .line 5
     .line 6
-    invoke-virtual {p1, v0}, Lv/j;->a(Landroid/hardware/camera2/CameraCharacteristics$Key;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, Lv/k;->a(Landroid/hardware/camera2/CameraCharacteristics$Key;)Ljava/lang/Object;
 
     .line 7
     .line 8

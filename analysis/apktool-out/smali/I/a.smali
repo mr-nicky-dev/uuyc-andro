@@ -1,6 +1,6 @@
 .class public abstract LI/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -9,14 +9,14 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 4
+    .locals 5
 
     .line 1
     sget-object v0, LD/k0;->c:LD/k0;
 
     .line 2
     .line 3
-    invoke-static {}, Lm5/b;->u()LF/a;
+    invoke-static {}, LQf/l;->j()LF/a;
 
     .line 4
     .line 5
@@ -40,19 +40,22 @@
 
     .line 14
     .line 15
-    new-instance v3, Lt8/b;
+    new-instance v3, Lm8/b;
 
     .line 16
     .line 17
-    invoke-direct {v3, v2}, Lt8/b;-><init>(Ljava/lang/Object;)V
+    const/4 v4, 0x4
 
     .line 18
+    invoke-direct {v3, v4, v2}, Lm8/b;-><init>(ILjava/lang/Object;)V
+
     .line 19
     .line 20
-    invoke-virtual {v0, v1, v3}, LD/c0;->d(Ljava/util/concurrent/Executor;LD/e0;)V
-
     .line 21
+    invoke-virtual {v0, v1, v3}, LD/c0;->f(Ljava/util/concurrent/Executor;LD/e0;)V
+
     .line 22
     .line 23
+    .line 24
     return-void
 .end method

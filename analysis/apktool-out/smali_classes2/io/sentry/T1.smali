@@ -1,6 +1,6 @@
 .class public final enum Lio/sentry/T1;
 .super Ljava/lang/Enum;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/A0;
@@ -778,11 +778,11 @@
 
     .line 2
     .line 3
-    check-cast p1, LA0/w;
+    check-cast p1, Lt8/a;
 
     .line 4
     .line 5
-    invoke-virtual {p1, p2}, LA0/w;->q(Ljava/lang/String;)LA0/w;
+    invoke-virtual {p1, p2}, Lt8/a;->z(Ljava/lang/String;)Lt8/a;
 
     .line 6
     .line 7

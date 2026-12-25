@@ -1,13 +1,13 @@
 package com.vivo.push.util;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class j {
     public static String a(byte[] bArr) {
         int length = bArr.length;
         char[] cArr = new char[length];
-        for (int i10 = 0; i10 < length; i10++) {
-            cArr[i10] = (char) (bArr[i10] ^ 16);
+        for (int i7 = 0; i7 < length; i7++) {
+            cArr[i7] = (char) (bArr[i7] ^ 16);
         }
         return new String(cArr);
     }

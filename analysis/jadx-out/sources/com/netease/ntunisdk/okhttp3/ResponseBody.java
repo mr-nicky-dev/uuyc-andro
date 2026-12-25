@@ -45,7 +45,7 @@ public abstract class ResponseBody implements Closeable {
         }
 
         @Override // java.io.Reader
-        public int read(char[] cArr, int i10, int i11) throws IOException {
+        public int read(char[] cArr, int i7, int i10) throws IOException {
             if (this.closed) {
                 throw new IOException("Stream closed");
             }
@@ -55,7 +55,7 @@ public abstract class ResponseBody implements Closeable {
                 this.delegate = inputStreamReader;
                 reader = inputStreamReader;
             }
-            return reader.read(cArr, i10, i11);
+            return reader.read(cArr, i7, i10);
         }
     }
 

@@ -1,6 +1,6 @@
 .class public abstract La0/w;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,7 +8,7 @@
 
 .field public static final b:La0/r;
 
-.field public static final c:LB1/T;
+.field public static final c:LB1/S;
 
 
 # direct methods
@@ -68,7 +68,7 @@
     .line 27
     .line 28
     .line 29
-    new-instance v0, LB1/T;
+    new-instance v0, LB1/S;
 
     .line 30
     .line 31
@@ -76,12 +76,12 @@
 
     .line 32
     .line 33
-    invoke-direct {v0, v1}, LB1/T;-><init>(I)V
+    invoke-direct {v0, v1}, LB1/S;-><init>(I)V
 
     .line 34
     .line 35
     .line 36
-    sput-object v0, La0/w;->c:LB1/T;
+    sput-object v0, La0/w;->c:LB1/S;
 
     .line 37
     .line 38

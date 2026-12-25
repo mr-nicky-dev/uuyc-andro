@@ -32,7 +32,7 @@ import java.util.concurrent.ScheduledFuture;
 import java.util.concurrent.ScheduledThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 import javax.annotation.Nullable;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes.dex */
 public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCallback {
@@ -79,8 +79,8 @@ public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCall
         final int code;
         final ByteString reason;
 
-        public Close(int i10, ByteString byteString, long j) {
-            this.code = i10;
+        public Close(int i7, ByteString byteString, long j) {
+            this.code = i7;
             this.reason = byteString;
             this.cancelAfterCloseMillis = j;
         }
@@ -90,8 +90,8 @@ public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCall
         final ByteString data;
         final int formatOpcode;
 
-        public Message(int i10, ByteString byteString) {
-            this.formatOpcode = i10;
+        public Message(int i7, ByteString byteString) {
+            this.formatOpcode = i7;
             this.data = byteString;
         }
     }
@@ -150,8 +150,8 @@ public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCall
         }
     }
 
-    public void awaitTermination(int i10, TimeUnit timeUnit) throws InterruptedException {
-        this.executor.awaitTermination(i10, timeUnit);
+    public void awaitTermination(int i7, TimeUnit timeUnit) throws InterruptedException {
+        this.executor.awaitTermination(i7, timeUnit);
     }
 
     @Override // com.netease.ntunisdk.okhttp3.WebSocket
@@ -174,13 +174,13 @@ public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCall
         String strHeader3 = response.header("Sec-WebSocket-Accept");
         String strBase64 = ByteString.encodeUtf8(this.key + "258EAFA5-E914-47DA-95CA-C5AB0DC85B11").sha1().base64();
         if (!strBase64.equals(strHeader3)) {
-            throw new ProtocolException(AbstractC2594p.f("Expected 'Sec-WebSocket-Accept' header value '", strBase64, "' but was '", strHeader3, "'"));
+            throw new ProtocolException(AbstractC2552p.f("Expected 'Sec-WebSocket-Accept' header value '", strBase64, "' but was '", strHeader3, "'"));
         }
     }
 
     @Override // com.netease.ntunisdk.okhttp3.WebSocket
-    public boolean close(int i10, String str) {
-        return close(i10, str, 60000L);
+    public boolean close(int i7, String str) {
+        return close(i7, str, 60000L);
     }
 
     public void connect(OkHttpClient okHttpClient) {
@@ -276,9 +276,9 @@ public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCall
     }
 
     @Override // com.netease.ntunisdk.okhttp3.internal.ws.WebSocketReader.FrameCallback
-    public void onReadClose(int i10, String str) {
+    public void onReadClose(int i7, String str) {
         Streams streams;
-        if (i10 == -1) {
+        if (i7 == -1) {
             throw new IllegalArgumentException();
         }
         synchronized (this) {
@@ -286,7 +286,7 @@ public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCall
                 if (this.receivedCloseCode != -1) {
                     throw new IllegalStateException("already closed");
                 }
-                this.receivedCloseCode = i10;
+                this.receivedCloseCode = i7;
                 this.receivedCloseReason = str;
                 streams = null;
                 if (this.enqueuedClose && this.messageAndCloseQueue.isEmpty()) {
@@ -304,9 +304,9 @@ public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCall
             }
         }
         try {
-            this.listener.onClosing(this, i10, str);
+            this.listener.onClosing(this, i7, str);
             if (streams != null) {
-                this.listener.onClosed(this, i10, str);
+                this.listener.onClosed(this, i7, str);
             }
         } finally {
             Util.closeQuietly(streams);
@@ -401,7 +401,7 @@ public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCall
 
     public boolean writeOneFrame() throws IOException {
         String str;
-        int i10;
+        int i7;
         Streams streams;
         synchronized (this) {
             try {
@@ -412,9 +412,9 @@ public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCall
                     if (byteStringPoll == null) {
                         Object objPoll = this.messageAndCloseQueue.poll();
                         if (objPoll instanceof Close) {
-                            i10 = this.receivedCloseCode;
+                            i7 = this.receivedCloseCode;
                             str = this.receivedCloseReason;
-                            if (i10 != -1) {
+                            if (i7 != -1) {
                                 streams = this.streams;
                                 this.streams = null;
                                 this.executor.shutdown();
@@ -424,13 +424,13 @@ public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCall
                             }
                         } else if (objPoll != null) {
                             str = null;
-                            i10 = -1;
+                            i7 = -1;
                             streams = null;
                         }
                         obj = objPoll;
                     } else {
                         str = null;
-                        i10 = -1;
+                        i7 = -1;
                         streams = null;
                     }
                     try {
@@ -451,7 +451,7 @@ public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCall
                             Close close = (Close) obj;
                             webSocketWriter.writeClose(close.code, close.reason);
                             if (streams != null) {
-                                this.listener.onClosed(this, i10, str);
+                                this.listener.onClosed(this, i7, str);
                             }
                         }
                         Util.closeQuietly(streams);
@@ -475,14 +475,14 @@ public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCall
                     return;
                 }
                 WebSocketWriter webSocketWriter = this.writer;
-                int i10 = this.awaitingPong ? this.sentPingCount : -1;
+                int i7 = this.awaitingPong ? this.sentPingCount : -1;
                 this.sentPingCount++;
                 this.awaitingPong = true;
-                if (i10 != -1) {
+                if (i7 != -1) {
                     StringBuilder sb2 = new StringBuilder("sent ping but didn't receive pong within ");
                     sb2.append(this.pingIntervalMillis);
                     sb2.append("ms (after ");
-                    failWebSocket(new SocketTimeoutException(AbstractC0055b.n(sb2, " successful ping/pongs)", i10 - 1)), null);
+                    failWebSocket(new SocketTimeoutException(AbstractC0055b.n(sb2, " successful ping/pongs)", i7 - 1)), null);
                     return;
                 }
                 try {
@@ -496,24 +496,24 @@ public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCall
         }
     }
 
-    private synchronized boolean send(ByteString byteString, int i10) {
+    private synchronized boolean send(ByteString byteString, int i7) {
         if (!this.failed && !this.enqueuedClose) {
             if (this.queueSize + ((long) byteString.size()) > MAX_QUEUE_SIZE) {
                 close(1001, null);
                 return false;
             }
             this.queueSize += (long) byteString.size();
-            this.messageAndCloseQueue.add(new Message(i10, byteString));
+            this.messageAndCloseQueue.add(new Message(i7, byteString));
             runWriter();
             return true;
         }
         return false;
     }
 
-    public synchronized boolean close(int i10, String str, long j) {
+    public synchronized boolean close(int i7, String str, long j) {
         ByteString byteStringEncodeUtf8;
         try {
-            WebSocketProtocol.validateCloseCode(i10);
+            WebSocketProtocol.validateCloseCode(i7);
             if (str != null) {
                 byteStringEncodeUtf8 = ByteString.encodeUtf8(str);
                 if (byteStringEncodeUtf8.size() > 123) {
@@ -524,7 +524,7 @@ public final class RealWebSocket implements WebSocket, WebSocketReader.FrameCall
             }
             if (!this.failed && !this.enqueuedClose) {
                 this.enqueuedClose = true;
-                this.messageAndCloseQueue.add(new Close(i10, byteStringEncodeUtf8, j));
+                this.messageAndCloseQueue.add(new Close(i7, byteStringEncodeUtf8, j));
                 runWriter();
                 return true;
             }

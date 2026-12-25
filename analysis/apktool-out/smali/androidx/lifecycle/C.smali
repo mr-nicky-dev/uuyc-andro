@@ -1,6 +1,6 @@
 .class public abstract Landroidx/lifecycle/C;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -152,7 +152,7 @@
     .locals 3
 
     .line 1
-    invoke-static {}, Lo/a;->X()Lo/a;
+    invoke-static {}, Lo/a;->K0()Lo/a;
 
     .line 2
     .line 3
@@ -300,7 +300,7 @@
 
     .line 29
     .line 30
-    invoke-interface {p1, v0}, Landroidx/lifecycle/G;->d(Ljava/lang/Object;)V
+    invoke-interface {p1, v0}, Landroidx/lifecycle/G;->f(Ljava/lang/Object;)V
 
     .line 31
     .line 32

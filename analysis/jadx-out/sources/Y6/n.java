@@ -1,7 +1,7 @@
 package Y6;
 
 import A0.AbstractC0055b;
-import B.C0110d;
+import B.C0079d;
 import com.google.gson.y;
 import com.google.gson.z;
 import java.lang.reflect.Field;
@@ -15,37 +15,37 @@ import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class n implements z {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final C0110d f16063a;
+    public final C0079d f16062a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final com.google.gson.h f16064b;
+    public final com.google.gson.h f16063b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final X6.f f16065c;
+    public final X6.f f16064c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final ArrayList f16066d;
+    public final ArrayList f16065d;
 
-    public n(C0110d c0110d, com.google.gson.h hVar, X6.f fVar, c cVar, ArrayList arrayList) {
-        this.f16063a = c0110d;
-        this.f16064b = hVar;
-        this.f16065c = fVar;
-        this.f16066d = arrayList;
+    public n(C0079d c0079d, com.google.gson.h hVar, X6.f fVar, c cVar, ArrayList arrayList) {
+        this.f16062a = c0079d;
+        this.f16063b = hVar;
+        this.f16064c = fVar;
+        this.f16065d = arrayList;
     }
 
     @Override // com.google.gson.z
-    public final y a(p295u8.a aVar, p039c7.a aVar2) {
-        Class cls = aVar2.f22480a;
+    public final y a(p296u8.a aVar, p039c7.a aVar2) {
+        Class cls = aVar2.f21766a;
         if (!Object.class.isAssignableFrom(cls)) {
             return null;
         }
-        X6.d.e(this.f16066d);
-        return p007a7.c.f17245a.i0(cls) ? new m(cls, b(aVar, aVar2, cls, true)) : new l(this.f16063a.J(aVar2), b(aVar, aVar2, cls, false));
+        X6.d.e(this.f16065d);
+        return p007a7.c.f17740a.H(cls) ? new m(cls, b(aVar, aVar2, cls, true)) : new l(this.f16062a.J(aVar2), b(aVar, aVar2, cls, false));
     }
 
     /* JADX WARN: Code duplicated, block: B:44:0x00d9  */
@@ -61,17 +61,17 @@ public final class n implements z {
     /* JADX WARN: Code duplicated, block: B:84:0x018c A[SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:87:0x017c A[SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:90:0x015c A[SYNTHETIC] */
-    public final LinkedHashMap b(p295u8.a aVar, p039c7.a aVar2, Class cls, boolean z) {
-        Method methodO;
+    public final LinkedHashMap b(p296u8.a aVar, p039c7.a aVar2, Class cls, boolean z) {
+        Method methodX;
         Field[] fieldArr;
         List listSingletonList;
         List list;
         int size;
         j jVar;
-        int i10;
+        int i7;
         List list2;
+        int i10;
         int i11;
-        int i12;
         j jVar2;
         boolean z2;
         p039c7.a aVar3;
@@ -88,43 +88,43 @@ public final class n implements z {
             p039c7.a aVar5 = aVar2;
             Class cls3 = cls;
             while (true) {
-                Type type = aVar5.f22481b;
+                Type type = aVar5.f21767b;
                 if (cls3 == Object.class) {
                     break;
                 }
                 Field[] declaredFields = cls3.getDeclaredFields();
                 if (cls3 != cls && declaredFields.length > 0) {
-                    X6.d.e(this.f16066d);
+                    X6.d.e(this.f16065d);
                 }
                 int length = declaredFields.length;
                 boolean z13 = false;
-                int i13 = 0;
-                while (i13 < length) {
-                    int i14 = length;
-                    Field field = declaredFields[i13];
+                int i12 = 0;
+                while (i12 < length) {
+                    int i13 = length;
+                    Field field = declaredFields[i12];
                     boolean zC = this.c(field, true);
                     boolean zC2 = this.c(field, z13);
                     if (zC || zC2) {
                         if (!z) {
-                            methodO = null;
+                            methodX = null;
                         } else if (Modifier.isStatic(field.getModifiers())) {
                             zC2 = z13;
-                            methodO = null;
+                            methodX = null;
                         } else {
-                            methodO = p007a7.c.f17245a.o(cls3, field);
-                            p007a7.c.e(methodO);
-                            if (methodO.getAnnotation(W6.b.class) != null && field.getAnnotation(W6.b.class) == null) {
-                                throw new com.google.gson.n(H.b.h("@SerializedName on ", p007a7.c.d(methodO, z13), " is not supported"));
+                            methodX = p007a7.c.f17740a.x(cls3, field);
+                            p007a7.c.e(methodX);
+                            if (methodX.getAnnotation(W6.b.class) != null && field.getAnnotation(W6.b.class) == null) {
+                                throw new com.google.gson.n(H.b.h("@SerializedName on ", p007a7.c.d(methodX, z13), " is not supported"));
                             }
                         }
-                        if (methodO == null) {
+                        if (methodX == null) {
                             p007a7.c.e(field);
                         }
                         boolean z14 = true;
                         Type typeI = X6.d.i(type, cls3, field.getGenericType(), new HashMap());
                         W6.b bVar = (W6.b) field.getAnnotation(W6.b.class);
                         if (bVar == null) {
-                            listSingletonList = Collections.singletonList(this.f16064b.b(field));
+                            listSingletonList = Collections.singletonList(this.f16063b.b(field));
                             fieldArr = declaredFields;
                         } else {
                             String strValue = bVar.value();
@@ -140,18 +140,18 @@ public final class n implements z {
                             }
                             size = list.size();
                             jVar = null;
-                            i10 = 0;
+                            i7 = 0;
                             list2 = list;
-                            while (i10 < size) {
-                                String str = (String) list2.get(i10);
-                                if (i10 != 0) {
+                            while (i7 < size) {
+                                String str = (String) list2.get(i7);
+                                if (i7 != 0) {
                                     zC = false;
                                 }
-                                int i15 = i13;
+                                int i14 = i12;
                                 boolean z15 = zC2;
                                 aVar3 = new p039c7.a(typeI);
                                 List list3 = list2;
-                                cls2 = aVar3.f22480a;
+                                cls2 = aVar3.f21766a;
                                 if (cls2 == null && cls2.isPrimitive()) {
                                     z10 = z14;
                                 } else {
@@ -165,13 +165,13 @@ public final class n implements z {
                                 }
                                 jVar3 = jVar;
                                 aVar4 = (W6.a) field.getAnnotation(W6.a.class);
-                                int i16 = size;
+                                int i15 = size;
                                 if (aVar4 != null) {
-                                    yVarH = c.b(this.f16063a, aVar, aVar3, aVar4);
+                                    yVarH = c.b(this.f16062a, aVar, aVar3, aVar4);
                                 } else {
                                     yVarH = null;
                                 }
-                                int i17 = i10;
+                                int i16 = i7;
                                 if (yVarH != null) {
                                     z12 = z14;
                                 } else {
@@ -183,46 +183,46 @@ public final class n implements z {
                                 boolean z16 = z14;
                                 Type type2 = typeI;
                                 boolean z17 = zC;
-                                jVar = (j) linkedHashMap.put(str, new j(str, field, z17, z15, methodO, z12, yVarH, aVar, aVar3, z10, z11));
+                                jVar = (j) linkedHashMap.put(str, new j(str, field, z17, z15, methodX, z12, yVarH, aVar, aVar3, z10, z11));
                                 if (jVar3 == null) {
                                     jVar = jVar3;
                                 }
-                                i10 = i17 + 1;
+                                i7 = i16 + 1;
                                 this = this;
                                 aVar = aVar;
                                 zC = z17;
                                 zC2 = z15;
-                                methodO = methodO;
+                                methodX = methodX;
                                 typeI = type2;
-                                i13 = i15;
+                                i12 = i14;
                                 list2 = list3;
-                                i14 = i14;
+                                i13 = i13;
                                 z14 = z16;
-                                size = i16;
+                                size = i15;
                             }
+                            i10 = i12;
                             i11 = i13;
-                            i12 = i14;
                             jVar2 = jVar;
                             z2 = false;
                             if (jVar2 == null) {
-                                throw new IllegalArgumentException("Class " + cls.getName() + " declares multiple JSON fields named '" + jVar2.f16050a + "'; conflict is caused by fields " + p007a7.c.c(jVar2.f16051b) + " and " + p007a7.c.c(field));
+                                throw new IllegalArgumentException("Class " + cls.getName() + " declares multiple JSON fields named '" + jVar2.f16049a + "'; conflict is caused by fields " + p007a7.c.c(jVar2.f16050b) + " and " + p007a7.c.c(field));
                             }
                         }
                         list = listSingletonList;
                         size = list.size();
                         jVar = null;
-                        i10 = 0;
+                        i7 = 0;
                         list2 = list;
-                        while (i10 < size) {
-                            String str2 = (String) list2.get(i10);
-                            if (i10 != 0) {
+                        while (i7 < size) {
+                            String str2 = (String) list2.get(i7);
+                            if (i7 != 0) {
                                 zC = false;
                             }
-                            int i18 = i13;
+                            int i17 = i12;
                             boolean z18 = zC2;
                             aVar3 = new p039c7.a(typeI);
                             List list4 = list2;
-                            cls2 = aVar3.f22480a;
+                            cls2 = aVar3.f21766a;
                             if (cls2 == null) {
                                 z10 = false;
                             } else {
@@ -236,13 +236,13 @@ public final class n implements z {
                             }
                             jVar3 = jVar;
                             aVar4 = (W6.a) field.getAnnotation(W6.a.class);
-                            int i19 = size;
+                            int i18 = size;
                             if (aVar4 != null) {
-                                yVarH = c.b(this.f16063a, aVar, aVar3, aVar4);
+                                yVarH = c.b(this.f16062a, aVar, aVar3, aVar4);
                             } else {
                                 yVarH = null;
                             }
-                            int i110 = i10;
+                            int i19 = i7;
                             if (yVarH != null) {
                                 z12 = z14;
                             } else {
@@ -254,45 +254,45 @@ public final class n implements z {
                             boolean z19 = z14;
                             Type type3 = typeI;
                             boolean z110 = zC;
-                            jVar = (j) linkedHashMap.put(str2, new j(str2, field, z110, z18, methodO, z12, yVarH, aVar, aVar3, z10, z11));
+                            jVar = (j) linkedHashMap.put(str2, new j(str2, field, z110, z18, methodX, z12, yVarH, aVar, aVar3, z10, z11));
                             if (jVar3 == null) {
                                 jVar = jVar3;
                             }
-                            i10 = i110 + 1;
+                            i7 = i19 + 1;
                             this = this;
                             aVar = aVar;
                             zC = z110;
                             zC2 = z18;
-                            methodO = methodO;
+                            methodX = methodX;
                             typeI = type3;
-                            i13 = i18;
+                            i12 = i17;
                             list2 = list4;
-                            i14 = i14;
+                            i13 = i13;
                             z14 = z19;
-                            size = i19;
+                            size = i18;
                         }
+                        i10 = i12;
                         i11 = i13;
-                        i12 = i14;
                         jVar2 = jVar;
                         z2 = false;
                         if (jVar2 == null) {
-                            throw new IllegalArgumentException("Class " + cls.getName() + " declares multiple JSON fields named '" + jVar2.f16050a + "'; conflict is caused by fields " + p007a7.c.c(jVar2.f16051b) + " and " + p007a7.c.c(field));
+                            throw new IllegalArgumentException("Class " + cls.getName() + " declares multiple JSON fields named '" + jVar2.f16049a + "'; conflict is caused by fields " + p007a7.c.c(jVar2.f16050b) + " and " + p007a7.c.c(field));
                         }
                     } else {
                         fieldArr = declaredFields;
                         z2 = z13;
+                        i10 = i12;
                         i11 = i13;
-                        i12 = i14;
                     }
-                    i13 = i11 + 1;
+                    i12 = i10 + 1;
                     this = this;
                     aVar = aVar;
                     declaredFields = fieldArr;
-                    length = i12;
+                    length = i11;
                     z13 = z2;
                 }
                 aVar5 = new p039c7.a(X6.d.i(type, cls3, cls3.getGenericSuperclass(), new HashMap()));
-                cls3 = aVar5.f22480a;
+                cls3 = aVar5.f21766a;
             }
         }
         return linkedHashMap;
@@ -300,7 +300,7 @@ public final class n implements z {
 
     public final boolean c(Field field, boolean z) {
         Class<?> type = field.getType();
-        X6.f fVar = this.f16065c;
+        X6.f fVar = this.f16064c;
         fVar.getClass();
         if (X6.f.c(type)) {
             return false;
@@ -309,7 +309,7 @@ public final class n implements z {
         if ((136 & field.getModifiers()) != 0 || field.isSynthetic() || X6.f.c(field.getType())) {
             return false;
         }
-        List list = z ? fVar.f15257a : fVar.f15258b;
+        List list = z ? fVar.f15516a : fVar.f15517b;
         if (list.isEmpty()) {
             return true;
         }

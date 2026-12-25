@@ -1,6 +1,6 @@
 .class public final Lcom/remote/proto/FileTransferAskRecvReq;
 .super Lcom/remote/proto/FileTransferFtpRecvReq;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -31,7 +31,7 @@
 
 
 # virtual methods
-.method public final c(Lbc/o3;)V
+.method public final c(Ldc/o3;)V
     .locals 3
 
     .line 1
@@ -39,12 +39,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object p1, p1, Lbc/o3;->f:Lbc/c3;
+    iget-object p1, p1, Ldc/o3;->f:Ldc/c3;
 
     .line 7
     .line 8
@@ -52,7 +52,7 @@
 
     .line 9
     .line 10
-    iget-object v0, p1, Lbc/c3;->d:Lbc/i7;
+    iget-object v0, p1, Ldc/c3;->d:Ldc/i7;
 
     .line 11
     .line 12
@@ -63,7 +63,7 @@
 
     .line 14
     .line 15
-    iget v2, v0, Lbc/i7;->d:I
+    iget v2, v0, Ldc/i7;->d:I
 
     .line 16
     .line 17
@@ -83,7 +83,7 @@
 
     .line 23
     :goto_0
-    invoke-static {v2}, LXe/p;->F(Ljava/lang/Integer;)I
+    invoke-static {v2}, Lw7/c;->G(Ljava/lang/Integer;)I
 
     .line 24
     .line 25
@@ -99,7 +99,7 @@
 
     .line 30
     .line 31
-    iget v0, v0, Lbc/i7;->e:I
+    iget v0, v0, Ldc/i7;->e:I
 
     .line 32
     .line 33
@@ -112,7 +112,7 @@
 
     .line 37
     :cond_1
-    invoke-static {v1}, LXe/p;->F(Ljava/lang/Integer;)I
+    invoke-static {v1}, Lw7/c;->G(Ljava/lang/Integer;)I
 
     .line 38
     .line 39
@@ -124,7 +124,7 @@
 
     .line 42
     .line 43
-    iget-wide v0, p1, Lbc/c3;->f:J
+    iget-wide v0, p1, Ldc/c3;->f:J
 
     .line 44
     .line 45
@@ -132,7 +132,7 @@
 
     .line 46
     .line 47
-    iget-wide v0, p1, Lbc/c3;->e:J
+    iget-wide v0, p1, Ldc/c3;->e:J
 
     .line 48
     .line 49

@@ -1,15 +1,15 @@
 package com.remote.streamer.controller;
 
 import A0.AbstractC0055b;
-import Af.T;
-import Af.e0;
-import Oe.f;
-import p286u.AbstractC2594p;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.T;
+import Cf.e0;
+import Qe.f;
+import p287u.AbstractC2552p;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class DecodeCapability {
@@ -19,7 +19,7 @@ public final class DecodeCapability {
     private final int height;
     private final int width;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -33,29 +33,29 @@ public final class DecodeCapability {
         }
     }
 
-    public DecodeCapability(int i10, int i11, int i12) {
-        this.width = i10;
-        this.height = i11;
-        this.fps = i12;
+    public DecodeCapability(int i7, int i10, int i11) {
+        this.width = i7;
+        this.height = i10;
+        this.fps = i11;
     }
 
-    public static /* synthetic */ DecodeCapability copy$default(DecodeCapability decodeCapability, int i10, int i11, int i12, int i13, Object obj) {
-        if ((i13 & 1) != 0) {
-            i10 = decodeCapability.width;
+    public static /* synthetic */ DecodeCapability copy$default(DecodeCapability decodeCapability, int i7, int i10, int i11, int i12, Object obj) {
+        if ((i12 & 1) != 0) {
+            i7 = decodeCapability.width;
         }
-        if ((i13 & 2) != 0) {
-            i11 = decodeCapability.height;
+        if ((i12 & 2) != 0) {
+            i10 = decodeCapability.height;
         }
-        if ((i13 & 4) != 0) {
-            i12 = decodeCapability.fps;
+        if ((i12 & 4) != 0) {
+            i11 = decodeCapability.fps;
         }
-        return decodeCapability.copy(i10, i11, i12);
+        return decodeCapability.copy(i7, i10, i11);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(DecodeCapability decodeCapability, p371zf.b bVar, g gVar) {
-        bVar.w(0, decodeCapability.width, gVar);
-        bVar.w(1, decodeCapability.height, gVar);
-        bVar.w(2, decodeCapability.fps, gVar);
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(DecodeCapability decodeCapability, Bf.b bVar, g gVar) {
+        bVar.C(0, decodeCapability.width, gVar);
+        bVar.C(1, decodeCapability.height, gVar);
+        bVar.C(2, decodeCapability.fps, gVar);
     }
 
     public final int component1() {
@@ -70,8 +70,8 @@ public final class DecodeCapability {
         return this.fps;
     }
 
-    public final DecodeCapability copy(int i10, int i11, int i12) {
-        return new DecodeCapability(i10, i11, i12);
+    public final DecodeCapability copy(int i7, int i10, int i11) {
+        return new DecodeCapability(i7, i10, i11);
     }
 
     public boolean equals(Object obj) {
@@ -102,18 +102,18 @@ public final class DecodeCapability {
     }
 
     public String toString() {
-        int i10 = this.width;
-        int i11 = this.height;
-        return AbstractC0055b.n(AbstractC2594p.h(i10, i11, "DecodeCapability(width=", ", height=", ", fps="), ")", this.fps);
+        int i7 = this.width;
+        int i10 = this.height;
+        return AbstractC0055b.n(AbstractC2552p.h(i7, i10, "DecodeCapability(width=", ", height=", ", fps="), ")", this.fps);
     }
 
-    public /* synthetic */ DecodeCapability(int i10, int i11, int i12, int i13, e0 e0Var) {
-        if (7 != (i10 & 7)) {
-            T.g(i10, 7, DecodeCapability$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ DecodeCapability(int i7, int i10, int i11, int i12, e0 e0Var) {
+        if (7 != (i7 & 7)) {
+            T.g(i7, 7, DecodeCapability$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
-        this.width = i11;
-        this.height = i12;
-        this.fps = i13;
+        this.width = i10;
+        this.height = i11;
+        this.fps = i12;
     }
 }

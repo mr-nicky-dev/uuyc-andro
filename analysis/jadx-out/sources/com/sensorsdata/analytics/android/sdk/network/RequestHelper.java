@@ -8,13 +8,13 @@ import java.io.UnsupportedEncodingException;
 import java.net.URLEncoder;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class RequestHelper {
     private boolean isRedirected;
 
     /* JADX INFO: renamed from: com.sensorsdata.analytics.android.sdk.network.RequestHelper$3, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static /* synthetic */ class AnonymousClass3 {
         static final /* synthetic */ int[] $SwitchMap$com$sensorsdata$analytics$android$sdk$network$HttpMethod;
 
@@ -32,7 +32,7 @@ public class RequestHelper {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Builder {
         private HttpCallback callBack;
         private Map<String, String> headerMap;
@@ -53,11 +53,11 @@ public class RequestHelper {
             return this;
         }
 
-        public Builder connectionTimeout(int i10) {
+        public Builder connectionTimeout(int i7) {
             if (this.httpConfig == null) {
                 this.httpConfig = new HttpConfig();
             }
-            this.httpConfig.setConnectionTimeout(i10);
+            this.httpConfig.setConnectionTimeout(i7);
             return this;
         }
 
@@ -85,16 +85,16 @@ public class RequestHelper {
             return this;
         }
 
-        public Builder readTimeout(int i10) {
+        public Builder readTimeout(int i7) {
             if (this.httpConfig == null) {
                 this.httpConfig = new HttpConfig();
             }
-            this.httpConfig.setReadTimeout(i10);
+            this.httpConfig.setReadTimeout(i7);
             return this;
         }
 
-        public Builder retryCount(int i10) {
-            this.retryCount = i10;
+        public Builder retryCount(int i7) {
+            this.retryCount = i7;
             return this;
         }
     }
@@ -157,14 +157,14 @@ public class RequestHelper {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void urlHttpGet(final String str, final HttpConfig httpConfig, final Map<String, String> map, final Map<String, String> map2, final int i10, final HttpCallback httpCallback) {
-        final int i11 = i10 - 1;
+    public void urlHttpGet(final String str, final HttpConfig httpConfig, final Map<String, String> map, final Map<String, String> map2, final int i7, final HttpCallback httpCallback) {
+        final int i10 = i7 - 1;
         HttpTaskManager.execute(new Runnable() { // from class: com.sensorsdata.analytics.android.sdk.network.RequestHelper.1
             @Override // java.lang.Runnable
             public void run() {
                 RealResponse data = new RealRequest().setHttpConfig(httpConfig).getData(RequestHelper.this.getUrl(str, map), map2);
-                int i12 = data.code;
-                if (i12 == 200 || i12 == 204) {
+                int i11 = data.code;
+                if (i11 == 200 || i11 == 204) {
                     HttpCallback httpCallback2 = httpCallback;
                     if (httpCallback2 != null) {
                         httpCallback2.onSuccess(data);
@@ -174,12 +174,12 @@ public class RequestHelper {
                 }
                 if (!RequestHelper.this.isRedirected && HttpUtils.needRedirects(data.code)) {
                     RequestHelper.this.isRedirected = true;
-                    RequestHelper.this.urlHttpGet(data.location, httpConfig, map, map2, i10, httpCallback);
+                    RequestHelper.this.urlHttpGet(data.location, httpConfig, map, map2, i7, httpCallback);
                     return;
                 }
-                int i13 = i11;
-                if (i13 != 0) {
-                    RequestHelper.this.urlHttpGet(str, httpConfig, map, map2, i13, httpCallback);
+                int i12 = i10;
+                if (i12 != 0) {
+                    RequestHelper.this.urlHttpGet(str, httpConfig, map, map2, i12, httpCallback);
                     return;
                 }
                 HttpCallback httpCallback3 = httpCallback;
@@ -191,14 +191,14 @@ public class RequestHelper {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void urlHttpPost(final String str, final HttpConfig httpConfig, final Map<String, String> map, final String str2, final Map<String, String> map2, final int i10, final HttpCallback httpCallback) {
-        final int i11 = i10 - 1;
+    public void urlHttpPost(final String str, final HttpConfig httpConfig, final Map<String, String> map, final String str2, final Map<String, String> map2, final int i7, final HttpCallback httpCallback) {
+        final int i10 = i7 - 1;
         HttpTaskManager.execute(new Runnable() { // from class: com.sensorsdata.analytics.android.sdk.network.RequestHelper.2
             @Override // java.lang.Runnable
             public void run() {
                 RealResponse realResponsePostData = new RealRequest().setHttpConfig(httpConfig).postData(str, RequestHelper.this.getPostBody(map, str2), RequestHelper.this.getPostBodyType(map, str2), map2);
-                int i12 = realResponsePostData.code;
-                if (i12 == 200 || i12 == 204) {
+                int i11 = realResponsePostData.code;
+                if (i11 == 200 || i11 == 204) {
                     HttpCallback httpCallback2 = httpCallback;
                     if (httpCallback2 != null) {
                         httpCallback2.onSuccess(realResponsePostData);
@@ -208,12 +208,12 @@ public class RequestHelper {
                 }
                 if (!RequestHelper.this.isRedirected && HttpUtils.needRedirects(realResponsePostData.code)) {
                     RequestHelper.this.isRedirected = true;
-                    RequestHelper.this.urlHttpPost(realResponsePostData.location, httpConfig, map, str2, map2, i10, httpCallback);
+                    RequestHelper.this.urlHttpPost(realResponsePostData.location, httpConfig, map, str2, map2, i7, httpCallback);
                     return;
                 }
-                int i13 = i11;
-                if (i13 != 0) {
-                    RequestHelper.this.urlHttpPost(str, httpConfig, map, str2, map2, i13, httpCallback);
+                int i12 = i10;
+                if (i12 != 0) {
+                    RequestHelper.this.urlHttpPost(str, httpConfig, map, str2, map2, i12, httpCallback);
                     return;
                 }
                 HttpCallback httpCallback3 = httpCallback;
@@ -224,21 +224,21 @@ public class RequestHelper {
         });
     }
 
-    private RequestHelper(HttpMethod httpMethod, String str, HttpConfig httpConfig, Map<String, String> map, Map<String, String> map2, int i10, HttpCallback httpCallback) {
+    private RequestHelper(HttpMethod httpMethod, String str, HttpConfig httpConfig, Map<String, String> map, Map<String, String> map2, int i7, HttpCallback httpCallback) {
         this.isRedirected = false;
-        int i11 = AnonymousClass3.$SwitchMap$com$sensorsdata$analytics$android$sdk$network$HttpMethod[httpMethod.ordinal()];
-        if (i11 == 1) {
-            urlHttpGet(str, httpConfig, map, map2, i10, httpCallback);
+        int i10 = AnonymousClass3.$SwitchMap$com$sensorsdata$analytics$android$sdk$network$HttpMethod[httpMethod.ordinal()];
+        if (i10 == 1) {
+            urlHttpGet(str, httpConfig, map, map2, i7, httpCallback);
         } else {
-            if (i11 != 2) {
+            if (i10 != 2) {
                 return;
             }
-            urlHttpPost(str, httpConfig, map, "", map2, i10, httpCallback);
+            urlHttpPost(str, httpConfig, map, "", map2, i7, httpCallback);
         }
     }
 
-    private RequestHelper(String str, HttpConfig httpConfig, String str2, Map<String, String> map, int i10, HttpCallback httpCallback) {
+    private RequestHelper(String str, HttpConfig httpConfig, String str2, Map<String, String> map, int i7, HttpCallback httpCallback) {
         this.isRedirected = false;
-        urlHttpPost(str, httpConfig, null, str2, map, i10, httpCallback);
+        urlHttpPost(str, httpConfig, null, str2, map, i7, httpCallback);
     }
 }

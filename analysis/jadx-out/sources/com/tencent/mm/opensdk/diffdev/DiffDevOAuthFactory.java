@@ -17,13 +17,13 @@ public class DiffDevOAuthFactory {
         return getDiffDevOAuth(1);
     }
 
-    public static IDiffDevOAuth getDiffDevOAuth(int i10) {
-        Log.v(TAG, "getDiffDevOAuth, version = ".concat(String.valueOf(i10)));
-        if (i10 > 1) {
-            Log.e(TAG, "getDiffDevOAuth fail, unsupported version = ".concat(String.valueOf(i10)));
+    public static IDiffDevOAuth getDiffDevOAuth(int i7) {
+        Log.v(TAG, "getDiffDevOAuth, version = ".concat(String.valueOf(i7)));
+        if (i7 > 1) {
+            Log.e(TAG, "getDiffDevOAuth fail, unsupported version = ".concat(String.valueOf(i7)));
             return null;
         }
-        if (i10 != 1) {
+        if (i7 != 1) {
             return null;
         }
         if (v1Instance == null) {

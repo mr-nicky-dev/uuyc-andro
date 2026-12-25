@@ -30,11 +30,11 @@ public enum o {
 
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    public final String f30482A;
+    public final String f29699A;
     public final String z;
 
     o(String str, String str2) {
         this.z = str;
-        this.f30482A = str2;
+        this.f29699A = str2;
     }
 }

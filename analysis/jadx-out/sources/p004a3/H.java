@@ -1,343 +1,169 @@
 package p004a3;
 
-import D5.a;
-import Oe.k;
-import Z.AbstractC0978a;
+import Qe.k;
+import Z.AbstractC0945a;
+import Ze.u;
 import android.os.Bundle;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Iterator;
-import java.util.List;
-import p370ze.l;
-import p370ze.s;
+import p179m5.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class H extends O {
+public final class H extends N {
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public final /* synthetic */ int f17052r;
+    public final /* synthetic */ int f17550r;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ H(boolean z, int i10) {
+    public /* synthetic */ H(boolean z, int i7) {
         super(z);
-        this.f17052r = i10;
+        this.f17550r = i7;
     }
 
-    public static float[] f(String str) {
-        k.e(str, "value");
-        return new float[]{((Number) O.f17066i.d(str)).floatValue()};
-    }
-
-    public static int[] g(String str) {
-        k.e(str, "value");
-        return new int[]{((Number) O.f17059b.d(str)).intValue()};
-    }
-
-    public static long[] h(String str) {
-        k.e(str, "value");
-        return new long[]{((Number) O.f17063f.d(str)).longValue()};
-    }
-
-    public static boolean[] i(String str) {
-        k.e(str, "value");
-        return new boolean[]{((Boolean) O.f17067l.d(str)).booleanValue()};
-    }
-
-    @Override // p004a3.O
+    @Override // p004a3.N
     public final Object a(Bundle bundle, String str) {
-        switch (this.f17052r) {
+        switch (this.f17550r) {
             case 0:
-                return (boolean[]) AbstractC0978a.j(bundle, "bundle", str, "key", str);
+                return (Boolean) AbstractC0945a.i(bundle, "bundle", str, "key", str);
             case 1:
-                boolean[] zArr = (boolean[]) AbstractC0978a.j(bundle, "bundle", str, "key", str);
-                if (zArr == null) {
-                    return null;
-                }
-                k.e(zArr, "<this>");
-                int length = zArr.length;
-                if (length == 0) {
-                    return s.f49141a;
-                }
-                if (length == 1) {
-                    return a.M(Boolean.valueOf(zArr[0]));
-                }
-                ArrayList arrayList = new ArrayList(zArr.length);
-                for (boolean z : zArr) {
-                    arrayList.add(Boolean.valueOf(z));
-                }
-                return arrayList;
+                Object objI = AbstractC0945a.i(bundle, "bundle", str, "key", str);
+                k.c(objI, "null cannot be cast to non-null type kotlin.Float");
+                return (Float) objI;
             case 2:
-                return (float[]) AbstractC0978a.j(bundle, "bundle", str, "key", str);
+                Object objI2 = AbstractC0945a.i(bundle, "bundle", str, "key", str);
+                k.c(objI2, "null cannot be cast to non-null type kotlin.Int");
+                return (Integer) objI2;
             case 3:
-                float[] fArr = (float[]) AbstractC0978a.j(bundle, "bundle", str, "key", str);
-                if (fArr == null) {
-                    return null;
-                }
-                k.e(fArr, "<this>");
-                int length2 = fArr.length;
-                if (length2 == 0) {
-                    return s.f49141a;
-                }
-                if (length2 == 1) {
-                    return a.M(Float.valueOf(fArr[0]));
-                }
-                ArrayList arrayList2 = new ArrayList(fArr.length);
-                for (float f10 : fArr) {
-                    arrayList2.add(Float.valueOf(f10));
-                }
-                return arrayList2;
+                Object objI3 = AbstractC0945a.i(bundle, "bundle", str, "key", str);
+                k.c(objI3, "null cannot be cast to non-null type kotlin.Long");
+                return (Long) objI3;
             case 4:
-                return (int[]) AbstractC0978a.j(bundle, "bundle", str, "key", str);
-            case 5:
-                int[] iArr = (int[]) AbstractC0978a.j(bundle, "bundle", str, "key", str);
-                if (iArr != null) {
-                    return p370ze.k.j0(iArr);
-                }
-                return null;
-            case 6:
-                return (long[]) AbstractC0978a.j(bundle, "bundle", str, "key", str);
-            case 7:
-                long[] jArr = (long[]) AbstractC0978a.j(bundle, "bundle", str, "key", str);
-                if (jArr == null) {
-                    return null;
-                }
-                k.e(jArr, "<this>");
-                int length3 = jArr.length;
-                if (length3 == 0) {
-                    return s.f49141a;
-                }
-                if (length3 == 1) {
-                    return a.M(Long.valueOf(jArr[0]));
-                }
-                ArrayList arrayList3 = new ArrayList(jArr.length);
-                for (long j : jArr) {
-                    arrayList3.add(Long.valueOf(j));
-                }
-                return arrayList3;
-            case 8:
-                return (String[]) AbstractC0978a.j(bundle, "bundle", str, "key", str);
+                Object objI4 = AbstractC0945a.i(bundle, "bundle", str, "key", str);
+                k.c(objI4, "null cannot be cast to non-null type kotlin.Int");
+                return (Integer) objI4;
             default:
-                String[] strArr = (String[]) AbstractC0978a.j(bundle, "bundle", str, "key", str);
-                if (strArr != null) {
-                    return p370ze.k.k0(strArr);
-                }
-                return null;
+                return (String) AbstractC0945a.i(bundle, "bundle", str, "key", str);
         }
     }
 
-    @Override // p004a3.O
+    @Override // p004a3.N
     public final String b() {
-        switch (this.f17052r) {
+        switch (this.f17550r) {
             case 0:
-                return "boolean[]";
+                return "boolean";
             case 1:
-                return "List<Boolean>";
+                return "float";
             case 2:
-                return "float[]";
+                return "integer";
             case 3:
-                return "List<Float>";
+                return "long";
             case 4:
-                return "integer[]";
-            case 5:
-                return "List<Int>";
-            case 6:
-                return "long[]";
-            case 7:
-                return "List<Long>";
-            case 8:
-                return "string[]";
+                return "reference";
             default:
-                return "List<String>";
+                return "string";
         }
     }
 
-    @Override // p004a3.O
-    public final Object c(Object obj, String str) {
-        switch (this.f17052r) {
-            case 0:
-                boolean[] zArr = (boolean[]) obj;
-                if (zArr == null) {
-                    return i(str);
-                }
-                boolean[] zArrI = i(str);
-                int length = zArr.length;
-                boolean[] zArrCopyOf = Arrays.copyOf(zArr, length + 1);
-                System.arraycopy(zArrI, 0, zArrCopyOf, length, 1);
-                k.b(zArrCopyOf);
-                return zArrCopyOf;
-            case 1:
-                List list = (List) obj;
-                I i10 = O.f17067l;
-                if (list == null) {
-                    return a.M(i10.d(str));
-                }
-                return l.C0(a.M(i10.d(str)), list);
-            case 2:
-                float[] fArr = (float[]) obj;
-                if (fArr == null) {
-                    return f(str);
-                }
-                float[] fArrF = f(str);
-                int length2 = fArr.length;
-                float[] fArrCopyOf = Arrays.copyOf(fArr, length2 + 1);
-                System.arraycopy(fArrF, 0, fArrCopyOf, length2, 1);
-                k.b(fArrCopyOf);
-                return fArrCopyOf;
-            case 3:
-                List list2 = (List) obj;
-                I i11 = O.f17066i;
-                if (list2 == null) {
-                    return a.M(i11.d(str));
-                }
-                return l.C0(a.M(i11.d(str)), list2);
-            case 4:
-                int[] iArr = (int[]) obj;
-                if (iArr == null) {
-                    return g(str);
-                }
-                int[] iArrG = g(str);
-                int length3 = iArr.length;
-                int[] iArrCopyOf = Arrays.copyOf(iArr, length3 + 1);
-                System.arraycopy(iArrG, 0, iArrCopyOf, length3, 1);
-                k.b(iArrCopyOf);
-                return iArrCopyOf;
-            case 5:
-                List list3 = (List) obj;
-                I i12 = O.f17059b;
-                if (list3 == null) {
-                    return a.M(i12.d(str));
-                }
-                return l.C0(a.M(i12.d(str)), list3);
-            case 6:
-                long[] jArr = (long[]) obj;
-                if (jArr == null) {
-                    return h(str);
-                }
-                long[] jArrH = h(str);
-                int length4 = jArr.length;
-                long[] jArrCopyOf = Arrays.copyOf(jArr, length4 + 1);
-                System.arraycopy(jArrH, 0, jArrCopyOf, length4, 1);
-                k.b(jArrCopyOf);
-                return jArrCopyOf;
-            case 7:
-                List list4 = (List) obj;
-                I i13 = O.f17063f;
-                if (list4 == null) {
-                    return a.M(i13.d(str));
-                }
-                return l.C0(a.M(i13.d(str)), list4);
-            case 8:
-                String[] strArr = (String[]) obj;
-                if (strArr == null) {
-                    return new String[]{str};
-                }
-                int length5 = strArr.length;
-                Object[] objArrCopyOf = Arrays.copyOf(strArr, length5 + 1);
-                System.arraycopy(new String[]{str}, 0, objArrCopyOf, length5, 1);
-                k.b(objArrCopyOf);
-                return (String[]) objArrCopyOf;
-            default:
-                List list5 = (List) obj;
-                if (list5 == null) {
-                    return a.M(str);
-                }
-                return l.C0(a.M(str), list5);
-        }
-    }
-
-    @Override // p004a3.O
+    @Override // p004a3.N
     public final Object d(String str) {
-        switch (this.f17052r) {
+        boolean z;
+        int i7;
+        String strSubstring;
+        long j;
+        int i10;
+        switch (this.f17550r) {
             case 0:
-                return i(str);
+                k.e(str, "value");
+                if (str.equals("true")) {
+                    z = true;
+                } else {
+                    if (!str.equals("false")) {
+                        throw new IllegalArgumentException("A boolean NavType only accepts \"true\" or \"false\" values.");
+                    }
+                    z = false;
+                }
+                return Boolean.valueOf(z);
             case 1:
                 k.e(str, "value");
-                return a.M(O.f17067l.d(str));
+                return Float.valueOf(Float.parseFloat(str));
             case 2:
-                return f(str);
+                k.e(str, "value");
+                if (u.x0(str, "0x", false)) {
+                    String strSubstring2 = str.substring(2);
+                    k.d(strSubstring2, "substring(...)");
+                    c.n(16);
+                    i7 = Integer.parseInt(strSubstring2, 16);
+                } else {
+                    i7 = Integer.parseInt(str);
+                }
+                return Integer.valueOf(i7);
             case 3:
                 k.e(str, "value");
-                return a.M(O.f17066i.d(str));
+                if (u.p0(str, "L", false)) {
+                    strSubstring = str.substring(0, str.length() - 1);
+                    k.d(strSubstring, "substring(...)");
+                } else {
+                    strSubstring = str;
+                }
+                if (u.x0(str, "0x", false)) {
+                    String strSubstring3 = strSubstring.substring(2);
+                    k.d(strSubstring3, "substring(...)");
+                    c.n(16);
+                    j = Long.parseLong(strSubstring3, 16);
+                } else {
+                    j = Long.parseLong(strSubstring);
+                }
+                return Long.valueOf(j);
             case 4:
-                return g(str);
-            case 5:
                 k.e(str, "value");
-                return a.M(O.f17059b.d(str));
-            case 6:
-                return h(str);
-            case 7:
-                k.e(str, "value");
-                return a.M(O.f17063f.d(str));
-            case 8:
-                k.e(str, "value");
-                return new String[]{str};
+                if (u.x0(str, "0x", false)) {
+                    String strSubstring4 = str.substring(2);
+                    k.d(strSubstring4, "substring(...)");
+                    c.n(16);
+                    i10 = Integer.parseInt(strSubstring4, 16);
+                } else {
+                    i10 = Integer.parseInt(str);
+                }
+                return Integer.valueOf(i10);
             default:
                 k.e(str, "value");
-                return a.M(str);
+                if (str.equals("null")) {
+                    return null;
+                }
+                return str;
         }
     }
 
-    @Override // p004a3.O
+    @Override // p004a3.N
     public final void e(String str, Bundle bundle, Object obj) {
-        long[] jArr;
-        switch (this.f17052r) {
+        switch (this.f17550r) {
             case 0:
+                boolean zBooleanValue = ((Boolean) obj).booleanValue();
                 k.e(str, "key");
-                bundle.putBooleanArray(str, (boolean[]) obj);
+                bundle.putBoolean(str, zBooleanValue);
                 break;
             case 1:
-                List list = (List) obj;
+                float fFloatValue = ((Number) obj).floatValue();
                 k.e(str, "key");
-                bundle.putBooleanArray(str, list != null ? l.J0(list) : null);
+                bundle.putFloat(str, fFloatValue);
                 break;
             case 2:
+                int iIntValue = ((Number) obj).intValue();
                 k.e(str, "key");
-                bundle.putFloatArray(str, (float[]) obj);
+                bundle.putInt(str, iIntValue);
                 break;
             case 3:
-                List list2 = (List) obj;
+                long jLongValue = ((Number) obj).longValue();
                 k.e(str, "key");
-                bundle.putFloatArray(str, list2 != null ? l.M0(list2) : null);
+                bundle.putLong(str, jLongValue);
                 break;
             case 4:
+                int iIntValue2 = ((Number) obj).intValue();
                 k.e(str, "key");
-                bundle.putIntArray(str, (int[]) obj);
-                break;
-            case 5:
-                List list3 = (List) obj;
-                k.e(str, "key");
-                bundle.putIntArray(str, list3 != null ? l.N0(list3) : null);
-                break;
-            case 6:
-                k.e(str, "key");
-                bundle.putLongArray(str, (long[]) obj);
-                break;
-            case 7:
-                List list4 = (List) obj;
-                k.e(str, "key");
-                if (list4 != null) {
-                    List list5 = list4;
-                    jArr = new long[list5.size()];
-                    Iterator it = list5.iterator();
-                    int i10 = 0;
-                    while (it.hasNext()) {
-                        jArr[i10] = ((Number) it.next()).longValue();
-                        i10++;
-                    }
-                } else {
-                    jArr = null;
-                }
-                bundle.putLongArray(str, jArr);
-                break;
-            case 8:
-                k.e(str, "key");
-                bundle.putStringArray(str, (String[]) obj);
+                bundle.putInt(str, iIntValue2);
                 break;
             default:
-                List list6 = (List) obj;
                 k.e(str, "key");
-                bundle.putStringArray(str, list6 != null ? (String[]) list6.toArray(new String[0]) : null);
+                bundle.putString(str, (String) obj);
                 break;
         }
     }

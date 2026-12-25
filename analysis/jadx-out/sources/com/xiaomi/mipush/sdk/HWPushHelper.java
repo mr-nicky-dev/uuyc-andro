@@ -6,19 +6,19 @@ import android.text.TextUtils;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class HWPushHelper {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static boolean f30930a = false;
+    private static boolean f30147a = false;
 
     public static void convertMessage(Intent intent) {
         h.a(intent);
     }
 
     public static boolean hasNetwork(Context context) {
-        return h.m236a(context);
+        return h.m235a(context);
     }
 
     public static boolean isHmsTokenSynced(Context context) {
@@ -32,7 +32,7 @@ public class HWPushHelper {
     }
 
     public static boolean needConnect() {
-        return f30930a;
+        return f30147a;
     }
 
     public static void notifyHmsNotificationMessageClicked(Context context, String str) {
@@ -41,8 +41,8 @@ public class HWPushHelper {
             try {
                 JSONArray jSONArray = new JSONArray(str);
                 if (jSONArray.length() > 0) {
-                    for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                        JSONObject jSONObject = jSONArray.getJSONObject(i10);
+                    for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                        JSONObject jSONObject = jSONArray.getJSONObject(i7);
                         if (jSONObject.has("pushMsg")) {
                             string = jSONObject.getString("pushMsg");
                             break;
@@ -88,8 +88,8 @@ public class HWPushHelper {
         }
     }
 
-    public static void reportError(String str, int i10) {
-        h.a(str, i10);
+    public static void reportError(String str, int i7) {
+        h.a(str, i7);
     }
 
     public static synchronized void setConnectTime(Context context) {
@@ -101,7 +101,7 @@ public class HWPushHelper {
     }
 
     public static void setNeedConnect(boolean z) {
-        f30930a = z;
+        f30147a = z;
     }
 
     public static synchronized boolean shouldGetToken(Context context) {
@@ -109,10 +109,10 @@ public class HWPushHelper {
     }
 
     public static synchronized boolean shouldTryConnect(Context context) {
-        return Math.abs(System.currentTimeMillis() - context.getSharedPreferences("mipush_extra", 0).getLong("last_connect_time", -1L)) > com.heytap.mcssdk.constant.a.f25250r;
+        return Math.abs(System.currentTimeMillis() - context.getSharedPreferences("mipush_extra", 0).getLong("last_connect_time", -1L)) > com.heytap.mcssdk.constant.a.f24483r;
     }
 
     public static void uploadToken(Context context, String str) {
-        h.m235a(context, d.ASSEMBLE_PUSH_HUAWEI, str);
+        h.m234a(context, d.ASSEMBLE_PUSH_HUAWEI, str);
     }
 }

@@ -1,6 +1,6 @@
 .class public final Li0/z;
 .super LS0/o;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lq1/p0;
@@ -15,7 +15,7 @@
     .locals 1
 
     .line 1
-    instance-of p1, p2, Li0/O;
+    instance-of p1, p2, Li0/P;
 
     .line 2
     .line 3
@@ -23,7 +23,7 @@
 
     .line 4
     .line 5
-    check-cast p2, Li0/O;
+    check-cast p2, Li0/P;
 
     .line 6
     .line 7
@@ -39,11 +39,11 @@
 
     .line 10
     .line 11
-    new-instance p2, Li0/O;
+    new-instance p2, Li0/P;
 
     .line 12
     .line 13
-    invoke-direct {p2}, Li0/O;-><init>()V
+    invoke-direct {p2}, Li0/P;-><init>()V
 
     .line 14
     .line 15
@@ -62,7 +62,7 @@
     .line 21
     .line 22
     .line 23
-    iput-object v0, p2, Li0/O;->c:Li0/c;
+    iput-object v0, p2, Li0/P;->c:Li0/c;
 
     .line 24
     .line 25

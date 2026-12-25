@@ -1,38 +1,24 @@
 package S9;
 
-import p032c0.c0;
-
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class k implements l {
+public abstract /* synthetic */ class k {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f12797a;
+    public static final /* synthetic */ int[] f12859a;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final String f12798b;
-
-    public k(int i10, String str) {
-        this.f12797a = i10;
-        this.f12798b = str;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    static {
+        int[] iArr = new int[p325wb.B.values().length];
+        try {
+            p325wb.B b4 = p325wb.B.f48229a;
+            iArr[0] = 1;
+        } catch (NoSuchFieldError unused) {
         }
-        if (!(obj instanceof k)) {
-            return false;
+        try {
+            p325wb.B b10 = p325wb.B.f48229a;
+            iArr[1] = 2;
+        } catch (NoSuchFieldError unused2) {
         }
-        k kVar = (k) obj;
-        return this.f12797a == kVar.f12797a && this.f12798b.equals(kVar.f12798b);
-    }
-
-    public final int hashCode() {
-        return this.f12798b.hashCode() + (Integer.hashCode(this.f12797a) * 31);
-    }
-
-    public final String toString() {
-        return c0.e(this.f12797a, "Single(keyCode=", ", label=", this.f12798b, ")");
+        f12859a = iArr;
     }
 }

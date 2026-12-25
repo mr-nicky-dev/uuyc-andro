@@ -1,6 +1,6 @@
 .class final Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -14,13 +14,13 @@
 # instance fields
 .field public final b:Lm0/l;
 
-.field public final c:LI4/c;
+.field public final c:LI4/d;
 
-.field public final d:Le0/b0;
+.field public final d:Le0/a0;
 
 
 # direct methods
-.method public constructor <init>(Lm0/l;LI4/c;Le0/b0;)V
+.method public constructor <init>(Lm0/l;LI4/d;Le0/a0;)V
     .locals 0
 
     .line 1
@@ -33,11 +33,11 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->c:LI4/c;
+    iput-object p2, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->c:LI4/d;
 
     .line 7
     .line 8
-    iput-object p3, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->d:Le0/b0;
+    iput-object p3, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->d:Le0/a0;
 
     .line 9
     .line 10
@@ -67,19 +67,19 @@
 
     .line 9
     .line 10
-    iget-object v1, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->c:LI4/c;
+    iget-object v1, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->c:LI4/d;
 
     .line 11
     .line 12
-    iput-object v1, v0, Lm0/k;->p:LI4/c;
+    iput-object v1, v0, Lm0/k;->p:LI4/d;
 
     .line 13
     .line 14
-    iget-object v1, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->d:Le0/b0;
+    iget-object v1, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->d:Le0/a0;
 
     .line 15
     .line 16
-    iput-object v1, v0, Lm0/k;->q:Le0/b0;
+    iput-object v1, v0, Lm0/k;->q:Le0/a0;
 
     .line 17
     .line 18
@@ -122,7 +122,7 @@
 
     .line 14
     .line 15
-    invoke-static {v1, v0}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v0}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 16
     .line 17
@@ -138,15 +138,15 @@
 
     .line 22
     :cond_2
-    iget-object v0, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->c:LI4/c;
+    iget-object v0, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->c:LI4/d;
 
     .line 23
     .line 24
-    iget-object v1, p1, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->c:LI4/c;
+    iget-object v1, p1, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->c:LI4/d;
 
     .line 25
     .line 26
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 27
     .line 28
@@ -162,11 +162,11 @@
 
     .line 33
     :cond_3
-    iget-object v0, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->d:Le0/b0;
+    iget-object v0, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->d:Le0/a0;
 
     .line 34
     .line 35
-    iget-object p1, p1, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->d:Le0/b0;
+    iget-object p1, p1, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->d:Le0/a0;
 
     .line 36
     .line 37
@@ -212,7 +212,7 @@
     mul-int/2addr v0, v1
 
     .line 10
-    iget-object v2, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->c:LI4/c;
+    iget-object v2, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->c:LI4/d;
 
     .line 11
     .line 12
@@ -241,7 +241,7 @@
     move-result v0
 
     .line 23
-    iget-object v1, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->d:Le0/b0;
+    iget-object v1, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->d:Le0/a0;
 
     .line 24
     .line 25
@@ -275,19 +275,19 @@
 
     .line 6
     .line 7
-    iget-object v0, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->c:LI4/c;
+    iget-object v0, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->c:LI4/d;
 
     .line 8
     .line 9
-    iput-object v0, p1, Lm0/k;->p:LI4/c;
+    iput-object v0, p1, Lm0/k;->p:LI4/d;
 
     .line 10
     .line 11
-    iget-object v0, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->d:Le0/b0;
+    iget-object v0, p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutBeyondBoundsModifierElement;->d:Le0/a0;
 
     .line 12
     .line 13
-    iput-object v0, p1, Lm0/k;->q:Le0/b0;
+    iput-object v0, p1, Lm0/k;->q:Le0/a0;
 
     .line 14
     .line 15

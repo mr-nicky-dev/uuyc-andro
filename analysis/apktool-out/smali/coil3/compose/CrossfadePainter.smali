@@ -1,6 +1,6 @@
 .class public final Lcoil3/compose/CrossfadePainter;
 .super Ld1/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -10,13 +10,13 @@
 
 .field public final h:J
 
-.field public final i:LYe/n;
+.field public final i:Laf/o;
 
 .field public final j:Z
 
 .field public final k:LF0/H0;
 
-.field public l:LYe/l;
+.field public l:Laf/m;
 
 .field public m:Z
 
@@ -51,11 +51,11 @@
 
     .line 9
     .line 10
-    sget-object p3, LYe/m;->a:LYe/m;
+    sget-object p3, Laf/n;->a:Laf/n;
 
     .line 11
     .line 12
-    iput-object p3, p0, Lcoil3/compose/CrossfadePainter;->i:LYe/n;
+    iput-object p3, p0, Lcoil3/compose/CrossfadePainter;->i:Laf/o;
 
     .line 13
     .line 14
@@ -371,7 +371,7 @@
 
     .line 13
     :cond_0
-    iget-object v0, p0, Lcoil3/compose/CrossfadePainter;->l:LYe/l;
+    iget-object v0, p0, Lcoil3/compose/CrossfadePainter;->l:Laf/m;
 
     .line 14
     .line 15
@@ -379,11 +379,11 @@
 
     .line 16
     .line 17
-    iget-object v0, p0, Lcoil3/compose/CrossfadePainter;->i:LYe/n;
+    iget-object v0, p0, Lcoil3/compose/CrossfadePainter;->i:Laf/o;
 
     .line 18
     .line 19
-    invoke-interface {v0}, LYe/n;->a()LYe/l;
+    invoke-interface {v0}, Laf/o;->a()Laf/m;
 
     .line 20
     .line 21
@@ -391,16 +391,16 @@
     move-result-object v0
 
     .line 23
-    iput-object v0, p0, Lcoil3/compose/CrossfadePainter;->l:LYe/l;
+    iput-object v0, p0, Lcoil3/compose/CrossfadePainter;->l:Laf/m;
 
     .line 24
     .line 25
     :cond_1
-    iget-wide v2, v0, LYe/l;->a:J
+    iget-wide v2, v0, Laf/m;->a:J
 
     .line 26
     .line 27
-    invoke-static {v2, v3}, LYe/l;->a(J)J
+    invoke-static {v2, v3}, Laf/m;->a(J)J
 
     .line 28
     .line 29
@@ -408,7 +408,7 @@
     move-result-wide v2
 
     .line 31
-    invoke-static {v2, v3}, LYe/b;->d(J)J
+    invoke-static {v2, v3}, Laf/b;->d(J)J
 
     .line 32
     .line 33
@@ -423,7 +423,7 @@
 
     .line 37
     .line 38
-    invoke-static {v2, v3}, LYe/b;->d(J)J
+    invoke-static {v2, v3}, Laf/b;->d(J)J
 
     .line 39
     .line 40
@@ -444,7 +444,7 @@
 
     .line 46
     .line 47
-    invoke-static {v0, v2, v3}, Lt5/a;->u(FFF)F
+    invoke-static {v0, v2, v3}, Lw7/c;->m(FFF)F
 
     .line 48
     .line 49
@@ -839,15 +839,15 @@
 
     .line 126
     .line 127
-    iget-object v0, v0, Lq5/d;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lq5/d;->a:Ljava/lang/Object;
 
     .line 128
     .line 129
-    check-cast v0, LI4/c;
+    check-cast v0, LU7/e;
 
     .line 130
     .line 131
-    invoke-virtual {v0, v8, v9, v8, v9}, LI4/c;->z(FFFF)V
+    invoke-virtual {v0, v8, v9, v8, v9}, LU7/e;->M(FFFF)V
 
     .line 132
     .line 133
@@ -877,11 +877,11 @@
 
     .line 143
     .line 144
-    iget-object v0, v0, Lq5/d;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lq5/d;->a:Ljava/lang/Object;
 
     .line 145
     .line 146
-    check-cast v0, LI4/c;
+    check-cast v0, LU7/e;
 
     .line 147
     .line 148
@@ -891,7 +891,7 @@
     neg-float v2, v9
 
     .line 150
-    invoke-virtual {v0, v1, v2, v1, v2}, LI4/c;->z(FFFF)V
+    invoke-virtual {v0, v1, v2, v1, v2}, LU7/e;->M(FFFF)V
 
     .line 151
     .line 152
@@ -907,11 +907,11 @@
 
     .line 156
     .line 157
-    iget-object v1, v1, Lq5/d;->b:Ljava/lang/Object;
+    iget-object v1, v1, Lq5/d;->a:Ljava/lang/Object;
 
     .line 158
     .line 159
-    check-cast v1, LI4/c;
+    check-cast v1, LU7/e;
 
     .line 160
     .line 161
@@ -921,7 +921,7 @@
     neg-float v3, v9
 
     .line 163
-    invoke-virtual {v1, v2, v3, v2, v3}, LI4/c;->z(FFFF)V
+    invoke-virtual {v1, v2, v3, v2, v3}, LU7/e;->M(FFFF)V
 
     .line 164
     .line 165

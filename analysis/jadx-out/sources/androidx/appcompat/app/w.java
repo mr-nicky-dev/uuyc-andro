@@ -3,7 +3,7 @@ package androidx.appcompat.app;
 import android.content.res.Configuration;
 import android.os.LocaleList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class w {
     public static void a(Configuration configuration, Configuration configuration2, Configuration configuration3) {
@@ -16,15 +16,15 @@ public abstract class w {
         configuration3.locale = configuration2.locale;
     }
 
-    public static p251r2.c b(Configuration configuration) {
-        return p251r2.c.a(configuration.getLocales().toLanguageTags());
+    public static p250r2.c b(Configuration configuration) {
+        return p250r2.c.a(configuration.getLocales().toLanguageTags());
     }
 
-    public static void c(p251r2.c cVar) {
-        LocaleList.setDefault(LocaleList.forLanguageTags(cVar.f44576a.f44577a.toLanguageTags()));
+    public static void c(p250r2.c cVar) {
+        LocaleList.setDefault(LocaleList.forLanguageTags(cVar.f44830a.f44831a.toLanguageTags()));
     }
 
-    public static void d(Configuration configuration, p251r2.c cVar) {
-        configuration.setLocales(LocaleList.forLanguageTags(cVar.f44576a.f44577a.toLanguageTags()));
+    public static void d(Configuration configuration, p250r2.c cVar) {
+        configuration.setLocales(LocaleList.forLanguageTags(cVar.f44830a.f44831a.toLanguageTags()));
     }
 }

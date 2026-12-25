@@ -2,64 +2,64 @@ package p177m2;
 
 import android.graphics.Color;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final float f41514a;
+    public final float f41331a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final float f41515b;
+    public final float f41332b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final float f41516c;
+    public final float f41333c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final float f41517d;
+    public final float f41334d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final float f41518e;
+    public final float f41335e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final float f41519f;
+    public final float f41336f;
 
     public a(float f10, float f11, float f12, float f13, float f14, float f15) {
-        this.f41514a = f10;
-        this.f41515b = f11;
-        this.f41516c = f12;
-        this.f41517d = f13;
-        this.f41518e = f14;
-        this.f41519f = f15;
+        this.f41331a = f10;
+        this.f41332b = f11;
+        this.f41333c = f12;
+        this.f41334d = f13;
+        this.f41335e = f14;
+        this.f41336f = f15;
     }
 
-    public static a a(int i10) {
+    public static a a(int i7) {
         l lVar = l.k;
-        float f10 = b.f(Color.red(i10));
-        float f11 = b.f(Color.green(i10));
-        float f12 = b.f(Color.blue(i10));
-        float[][] fArr = b.f41523d;
+        float f10 = b.f(Color.red(i7));
+        float f11 = b.f(Color.green(i7));
+        float f12 = b.f(Color.blue(i7));
+        float[][] fArr = b.f41340d;
         float[] fArr2 = fArr[0];
         float f13 = (fArr2[2] * f12) + (fArr2[1] * f11) + (fArr2[0] * f10);
         float[] fArr3 = fArr[1];
         float f14 = (fArr3[2] * f12) + (fArr3[1] * f11) + (fArr3[0] * f10);
         float[] fArr4 = fArr[2];
         float f15 = (f12 * fArr4[2]) + (f11 * fArr4[1]) + (f10 * fArr4[0]);
-        float[][] fArr5 = b.f41520a;
+        float[][] fArr5 = b.f41337a;
         float[] fArr6 = fArr5[0];
         float f16 = (fArr6[2] * f15) + (fArr6[1] * f14) + (fArr6[0] * f13);
         float[] fArr7 = fArr5[1];
         float f17 = (fArr7[2] * f15) + (fArr7[1] * f14) + (fArr7[0] * f13);
         float[] fArr8 = fArr5[2];
         float f18 = (f15 * fArr8[2]) + (f14 * fArr8[1]) + (f13 * fArr8[0]);
-        float[] fArr9 = lVar.f41554g;
-        float f19 = lVar.f41556i;
-        float f20 = lVar.f41551d;
-        float f21 = lVar.f41548a;
+        float[] fArr9 = lVar.f41371g;
+        float f19 = lVar.f41373i;
+        float f20 = lVar.f41368d;
+        float f21 = lVar.f41365a;
         float f22 = fArr9[0] * f16;
         float f23 = fArr9[1] * f17;
         float f24 = fArr9[2] * f18;
-        float f25 = lVar.f41555h;
+        float f25 = lVar.f41372h;
         float fPow = (float) Math.pow(((double) (Math.abs(f22) * f25)) / 100.0d, 0.42d);
         float fPow2 = (float) Math.pow(((double) (Math.abs(f23) * f25)) / 100.0d, 0.42d);
         float fPow3 = (float) Math.pow(((double) (Math.abs(f24) * f25)) / 100.0d, 0.42d);
@@ -79,10 +79,10 @@ public final class a {
             fAtan2 -= 360.0f;
         }
         float f31 = (3.1415927f * fAtan2) / 180.0f;
-        float fPow4 = ((float) Math.pow((f30 * lVar.f41549b) / f21, lVar.j * f20)) * 100.0f;
+        float fPow4 = ((float) Math.pow((f30 * lVar.f41366b) / f21, lVar.j * f20)) * 100.0f;
         Math.sqrt(fPow4 / 100.0f);
         float f32 = f21 + 4.0f;
-        float fPow5 = ((float) Math.pow(1.64d - Math.pow(0.29d, lVar.f41553f), 0.73d)) * ((float) Math.pow((((((((float) (Math.cos(((((double) (((double) fAtan2) < 20.14d ? 360.0f + fAtan2 : fAtan2)) * 3.141592653589793d) / 180.0d) + 2.0d) + 3.8d)) * 0.25f) * 3846.1538f) * lVar.f41552e) * lVar.f41550c) * ((float) Math.sqrt((f27 * f27) + (f26 * f26)))) / (f29 + 0.305f), 0.9d));
+        float fPow5 = ((float) Math.pow(1.64d - Math.pow(0.29d, lVar.f41370f), 0.73d)) * ((float) Math.pow((((((((float) (Math.cos(((((double) (((double) fAtan2) < 20.14d ? 360.0f + fAtan2 : fAtan2)) * 3.141592653589793d) / 180.0d) + 2.0d) + 3.8d)) * 0.25f) * 3846.1538f) * lVar.f41369e) * lVar.f41367c) * ((float) Math.sqrt((f27 * f27) + (f26 * f26)))) / (f29 + 0.305f), 0.9d));
         float fSqrt = fPow5 * ((float) Math.sqrt(((double) fPow4) / 100.0d));
         Math.sqrt((fPow5 * f20) / f32);
         float f33 = (1.7f * fPow4) / ((0.007f * fPow4) + 1.0f);
@@ -93,12 +93,12 @@ public final class a {
 
     public static a b(float f10, float f11, float f12) {
         l lVar = l.k;
-        float f13 = lVar.f41551d;
+        float f13 = lVar.f41368d;
         double d9 = ((double) f10) / 100.0d;
         Math.sqrt(d9);
-        float f14 = lVar.f41548a + 4.0f;
-        float f15 = lVar.f41556i * f11;
-        Math.sqrt(((f11 / ((float) Math.sqrt(d9))) * lVar.f41551d) / f14);
+        float f14 = lVar.f41365a + 4.0f;
+        float f15 = lVar.f41373i * f11;
+        Math.sqrt(((f11 / ((float) Math.sqrt(d9))) * lVar.f41368d) / f14);
         float f16 = (1.7f * f10) / ((0.007f * f10) + 1.0f);
         float fLog = ((float) Math.log((((double) f15) * 0.0228d) + 1.0d)) * 43.85965f;
         double d10 = (3.1415927f * f12) / 180.0f;
@@ -108,9 +108,9 @@ public final class a {
     /* JADX WARN: Code duplicated, block: B:8:0x001f  */
     public final int c(l lVar) {
         float fSqrt;
-        float f10 = this.f41515b;
+        float f10 = this.f41332b;
         double d9 = f10;
-        float f11 = this.f41516c;
+        float f11 = this.f41333c;
         if (d9 != 0.0d) {
             double d10 = f11;
             if (d10 == 0.0d) {
@@ -121,14 +121,14 @@ public final class a {
         } else {
             fSqrt = 0.0f;
         }
-        float f12 = lVar.f41553f;
-        float f13 = lVar.f41555h;
+        float f12 = lVar.f41370f;
+        float f13 = lVar.f41372h;
         float fPow = (float) Math.pow(((double) fSqrt) / Math.pow(1.64d - Math.pow(0.29d, f12), 0.73d), 1.1111111111111112d);
-        double d11 = (this.f41514a * 3.1415927f) / 180.0f;
+        double d11 = (this.f41331a * 3.1415927f) / 180.0f;
         float fCos = ((float) (Math.cos(2.0d + d11) + 3.8d)) * 0.25f;
-        float fPow2 = lVar.f41548a * ((float) Math.pow(((double) f11) / 100.0d, (1.0d / ((double) lVar.f41551d)) / ((double) lVar.j)));
-        float f14 = fCos * 3846.1538f * lVar.f41552e * lVar.f41550c;
-        float f15 = fPow2 / lVar.f41549b;
+        float fPow2 = lVar.f41365a * ((float) Math.pow(((double) f11) / 100.0d, (1.0d / ((double) lVar.f41368d)) / ((double) lVar.j)));
+        float f14 = fCos * 3846.1538f * lVar.f41369e * lVar.f41367c;
+        float f15 = fPow2 / lVar.f41366b;
         float fSin = (float) Math.sin(d11);
         float fCos2 = (float) Math.cos(d11);
         float f16 = (((0.305f + f15) * 23.0f) * fPow) / (((fPow * 108.0f) * fSin) + (((11.0f * fPow) * fCos2) + (f14 * 23.0f)));
@@ -142,16 +142,16 @@ public final class a {
         float fSignum = Math.signum(f20) * f23 * ((float) Math.pow((float) Math.max(0.0d, (((double) Math.abs(f20)) * 27.13d) / (400.0d - ((double) Math.abs(f20)))), 2.380952380952381d));
         float fSignum2 = Math.signum(f21) * f23 * ((float) Math.pow((float) Math.max(0.0d, (((double) Math.abs(f21)) * 27.13d) / (400.0d - ((double) Math.abs(f21)))), 2.380952380952381d));
         float fSignum3 = Math.signum(f22) * f23 * ((float) Math.pow((float) Math.max(0.0d, (((double) Math.abs(f22)) * 27.13d) / (400.0d - ((double) Math.abs(f22)))), 2.380952380952381d));
-        float[] fArr = lVar.f41554g;
+        float[] fArr = lVar.f41371g;
         float f24 = fSignum / fArr[0];
         float f25 = fSignum2 / fArr[1];
         float f26 = fSignum3 / fArr[2];
-        float[][] fArr2 = b.f41521b;
+        float[][] fArr2 = b.f41338b;
         float[] fArr3 = fArr2[0];
         float f27 = (fArr3[2] * f26) + (fArr3[1] * f25) + (fArr3[0] * f24);
         float[] fArr4 = fArr2[1];
         float f28 = (fArr4[2] * f26) + (fArr4[1] * f25) + (fArr4[0] * f24);
         float[] fArr5 = fArr2[2];
-        return p191n2.a.a(f27, f28, (f26 * fArr5[2]) + (f25 * fArr5[1]) + (f24 * fArr5[0]));
+        return p193n2.a.a(f27, f28, (f26 * fArr5[2]) + (f25 * fArr5[1]) + (f24 * fArr5[0]));
     }
 }

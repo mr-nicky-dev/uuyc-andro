@@ -1,6 +1,6 @@
 .class public Lk1/j;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -179,11 +179,11 @@
 
     .line 15
     .line 16
-    iget-object v1, v1, Lk1/i;->d:LCf/w;
+    iget-object v1, v1, Lk1/i;->d:LEf/w;
 
     .line 17
     .line 18
-    iget v1, v1, LCf/w;->b:I
+    iget v1, v1, LEf/w;->b:I
 
     .line 19
     .line 20

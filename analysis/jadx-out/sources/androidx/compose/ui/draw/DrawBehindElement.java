@@ -1,24 +1,24 @@
 package androidx.compose.ui.draw;
 
-import Ne.d;
+import Pe.d;
 import S0.o;
-import p236q1.AbstractC2278a0;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class DrawBehindElement extends AbstractC2278a0 {
+final class DrawBehindElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final d f18433b;
+    public final d f18972b;
 
     public DrawBehindElement(d dVar) {
-        this.f18433b = dVar;
+        this.f18972b = dVar;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
         W0.d dVar = new W0.d();
-        dVar.f14811o = this.f18433b;
+        dVar.f14210o = this.f18972b;
         return dVar;
     }
 
@@ -27,17 +27,17 @@ final class DrawBehindElement extends AbstractC2278a0 {
             return true;
         }
         if (obj instanceof DrawBehindElement) {
-            return this.f18433b == ((DrawBehindElement) obj).f18433b;
+            return this.f18972b == ((DrawBehindElement) obj).f18972b;
         }
         return false;
     }
 
     public final int hashCode() {
-        return this.f18433b.hashCode();
+        return this.f18972b.hashCode();
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        ((W0.d) oVar).f14811o = this.f18433b;
+        ((W0.d) oVar).f14210o = this.f18972b;
     }
 }

@@ -9,7 +9,7 @@ import com.netease.ntunisdk.modules.base.utils.LogModule;
 import java.util.HashMap;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ModulesManager extends LifecycleManager implements InnerModulesCallback {
     private static ModulesManager ModulesManagerInst = new ModulesManager();
@@ -38,7 +38,7 @@ public class ModulesManager extends LifecycleManager implements InnerModulesCall
             if (TextUtils.isEmpty(str)) {
                 for (String str4 : this.sourceCallbackMap.keySet()) {
                     ModulesCallbackEntiy modulesCallbackEntiy = this.sourceCallbackMap.get(str2);
-                    if (modulesCallbackEntiy != null && modulesCallbackEntiy.recPush && (modulesCallback = modulesCallbackEntiy.f28008cb) != null) {
+                    if (modulesCallbackEntiy != null && modulesCallbackEntiy.recPush && (modulesCallback = modulesCallbackEntiy.f27235cb) != null) {
                         modulesCallback.extendFuncCallback(modulesCallbackEntiy.source, str2, str3);
                     }
                 }
@@ -50,7 +50,7 @@ public class ModulesManager extends LifecycleManager implements InnerModulesCall
                             if (modulesCallbackEntiy2 == null || !modulesCallbackEntiy2.recPush) {
                                 LogModule.d(TAG, "source " + str5 + " not receive " + str2 + " push");
                             } else {
-                                ModulesCallback modulesCallback2 = modulesCallbackEntiy2.f28008cb;
+                                ModulesCallback modulesCallback2 = modulesCallbackEntiy2.f27235cb;
                                 if (modulesCallback2 != null) {
                                     modulesCallback2.extendFuncCallback(modulesCallbackEntiy2.source, str2, str3);
                                 }
@@ -62,17 +62,17 @@ public class ModulesManager extends LifecycleManager implements InnerModulesCall
                 }
             } else if (this.sourceCallbackMap.containsKey(str)) {
                 ModulesCallbackEntiy modulesCallbackEntiy3 = this.sourceCallbackMap.get(str);
-                if (modulesCallbackEntiy3 != null && modulesCallbackEntiy3.f28008cb != null) {
+                if (modulesCallbackEntiy3 != null && modulesCallbackEntiy3.f27235cb != null) {
                     LogModule.d(TAG, "source callback");
-                    modulesCallbackEntiy3.f28008cb.extendFuncCallback(modulesCallbackEntiy3.source, str2, str3);
+                    modulesCallbackEntiy3.f27235cb.extendFuncCallback(modulesCallbackEntiy3.source, str2, str3);
                 }
             } else {
                 HashMap<String, ModulesCallbackEntiy> map2 = this.callbackMap.get(str);
                 if (map2 != null) {
                     ModulesCallbackEntiy modulesCallbackEntiy4 = map2.get(str2);
-                    if (modulesCallbackEntiy4 != null && modulesCallbackEntiy4.f28008cb != null) {
+                    if (modulesCallbackEntiy4 != null && modulesCallbackEntiy4.f27235cb != null) {
                         LogModule.d(TAG, "source and module callback");
-                        modulesCallbackEntiy4.f28008cb.extendFuncCallback(modulesCallbackEntiy4.source, str2, str3);
+                        modulesCallbackEntiy4.f27235cb.extendFuncCallback(modulesCallbackEntiy4.source, str2, str3);
                     }
                 } else {
                     LogModule.e(TAG, "callbackMap have not contain source：" + str);
@@ -117,9 +117,9 @@ public class ModulesManager extends LifecycleManager implements InnerModulesCall
         this.isInit = true;
     }
 
-    public synchronized void removeModuleCallback(int i10) {
+    public synchronized void removeModuleCallback(int i7) {
         for (String str : this.sourceCallbackMap.keySet()) {
-            if (i10 == this.sourceCallbackMap.get(str).cbId) {
+            if (i7 == this.sourceCallbackMap.get(str).cbId) {
                 this.sourceCallbackMap.remove(str);
                 return;
             }
@@ -128,7 +128,7 @@ public class ModulesManager extends LifecycleManager implements InnerModulesCall
         while (it.hasNext()) {
             HashMap<String, ModulesCallbackEntiy> map = this.callbackMap.get(it.next());
             for (String str2 : map.keySet()) {
-                if (i10 == map.get(str2).cbId) {
+                if (i7 == map.get(str2).cbId) {
                     map.remove(str2);
                     return;
                 }

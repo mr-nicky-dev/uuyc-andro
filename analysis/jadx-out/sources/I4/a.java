@@ -6,19 +6,19 @@ import java.io.IOException;
 import java.io.InputStreamReader;
 import java.net.HttpURLConnection;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a implements Closeable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final HttpURLConnection f7431a;
+    public final HttpURLConnection f7667a;
 
     public a(HttpURLConnection httpURLConnection) {
-        this.f7431a = httpURLConnection;
+        this.f7667a = httpURLConnection;
     }
 
     public final String c() {
-        HttpURLConnection httpURLConnection = this.f7431a;
+        HttpURLConnection httpURLConnection = this.f7667a;
         boolean z = false;
         try {
             if (httpURLConnection.getResponseCode() / 100 == 2) {
@@ -69,6 +69,6 @@ public final class a implements Closeable {
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
     public final void close() {
-        this.f7431a.disconnect();
+        this.f7667a.disconnect();
     }
 }

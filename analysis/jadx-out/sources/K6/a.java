@@ -7,44 +7,44 @@ import android.os.Build;
 import android.util.Log;
 import android.util.StateSet;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final int[] f8220a = {R.attr.state_pressed};
+    public static final int[] f8724a = {R.attr.state_pressed};
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final int[] f8221b = {R.attr.state_focused};
+    public static final int[] f8725b = {R.attr.state_focused};
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final int[] f8222c = {R.attr.state_selected, R.attr.state_pressed};
+    public static final int[] f8726c = {R.attr.state_selected, R.attr.state_pressed};
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final int[] f8223d = {R.attr.state_selected};
+    public static final int[] f8727d = {R.attr.state_selected};
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final int[] f8224e = {R.attr.state_enabled, R.attr.state_pressed};
+    public static final int[] f8728e = {R.attr.state_enabled, R.attr.state_pressed};
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static final String f8225f = a.class.getSimpleName();
+    public static final String f8729f = a.class.getSimpleName();
 
     public static ColorStateList a(ColorStateList colorStateList) {
-        int[] iArr = f8221b;
-        return new ColorStateList(new int[][]{f8223d, iArr, StateSet.NOTHING}, new int[]{b(colorStateList, f8222c), b(colorStateList, iArr), b(colorStateList, f8220a)});
+        int[] iArr = f8725b;
+        return new ColorStateList(new int[][]{f8727d, iArr, StateSet.NOTHING}, new int[]{b(colorStateList, f8726c), b(colorStateList, iArr), b(colorStateList, f8724a)});
     }
 
     public static int b(ColorStateList colorStateList, int[] iArr) {
         int colorForState = colorStateList != null ? colorStateList.getColorForState(iArr, colorStateList.getDefaultColor()) : 0;
-        return p191n2.a.e(colorForState, Math.min(Color.alpha(colorForState) * 2, 255));
+        return p193n2.a.e(colorForState, Math.min(Color.alpha(colorForState) * 2, 255));
     }
 
     public static ColorStateList c(ColorStateList colorStateList) {
         if (colorStateList == null) {
             return ColorStateList.valueOf(0);
         }
-        if (Build.VERSION.SDK_INT <= 27 && Color.alpha(colorStateList.getDefaultColor()) == 0 && Color.alpha(colorStateList.getColorForState(f8224e, 0)) != 0) {
-            Log.w(f8225f, "Use a non-transparent color for the default color as it will be used to finish ripple animations.");
+        if (Build.VERSION.SDK_INT <= 27 && Color.alpha(colorStateList.getDefaultColor()) == 0 && Color.alpha(colorStateList.getColorForState(f8728e, 0)) != 0) {
+            Log.w(f8729f, "Use a non-transparent color for the default color as it will be used to finish ripple animations.");
         }
         return colorStateList;
     }
@@ -52,10 +52,10 @@ public abstract class a {
     public static boolean d(int[] iArr) {
         boolean z = false;
         boolean z2 = false;
-        for (int i10 : iArr) {
-            if (i10 == 16842910) {
+        for (int i7 : iArr) {
+            if (i7 == 16842910) {
                 z = true;
-            } else if (i10 == 16842908 || i10 == 16842919 || i10 == 16843623) {
+            } else if (i7 == 16842908 || i7 == 16842919 || i7 == 16843623) {
                 z2 = true;
             }
         }

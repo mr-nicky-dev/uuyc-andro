@@ -1,15 +1,15 @@
 .class public final LD8/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public final serializer()Lwf/b;
+.method public final serializer()Lyf/b;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lwf/b;"
+            "Lyf/b;"
         }
     .end annotation
 
@@ -18,7 +18,7 @@
 
     .line 2
     .line 3
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -26,7 +26,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Lwf/b;
+    check-cast v0, Lyf/b;
 
     .line 8
     .line 9

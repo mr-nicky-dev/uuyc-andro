@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/view/DrawingView;
 .super Landroid/view/View;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,13 +8,13 @@
 
 
 # instance fields
-.field public a:LNe/a;
+.field public a:LPe/a;
 
-.field public b:LNe/f;
+.field public b:LPe/f;
 
-.field public c:LNe/f;
+.field public c:LPe/f;
 
-.field public d:LNe/d;
+.field public d:LPe/d;
 
 .field public e:Z
 
@@ -32,7 +32,7 @@
 
 .field public final l:Landroid/graphics/Paint;
 
-.field public m:LQ9/e;
+.field public m:LS9/e;
 
 .field public n:Landroid/view/MotionEvent;
 
@@ -44,7 +44,7 @@
     .line 1
     const-string v0, "context"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v0, 0x4
 
@@ -139,7 +139,7 @@
 
     const-string v1, "getResources(...)"
 
-    invoke-static {p1, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     int-to-float v0, v0
 
@@ -172,9 +172,9 @@
     iput-object p3, p0, Lcom/remote/app/ui/view/DrawingView;->l:Landroid/graphics/Paint;
 
     .line 20
-    sget-object p1, LQ9/e;->a:LQ9/e;
+    sget-object p1, LS9/e;->a:LS9/e;
 
-    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LQ9/e;
+    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LS9/e;
 
     return-void
 .end method
@@ -208,11 +208,11 @@
     .line 12
     .line 13
     .line 14
-    sget-object v0, LQ9/e;->a:LQ9/e;
+    sget-object v0, LS9/e;->a:LS9/e;
 
     .line 15
     .line 16
-    iput-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->m:LQ9/e;
+    iput-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->m:LS9/e;
 
     .line 17
     .line 18
@@ -306,7 +306,7 @@
     .line 36
     .line 37
     :cond_1
-    iget-object v1, p0, Lcom/remote/app/ui/view/DrawingView;->c:LNe/f;
+    iget-object v1, p0, Lcom/remote/app/ui/view/DrawingView;->c:LPe/f;
 
     .line 38
     .line 39
@@ -330,17 +330,17 @@
     move-result-object v0
 
     .line 49
-    invoke-interface {v1, p1, v0}, LNe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v1, p1, v0}, LPe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 50
     .line 51
     .line 52
     :cond_2
-    sget-object p1, LQ9/e;->a:LQ9/e;
+    sget-object p1, LS9/e;->a:LS9/e;
 
     .line 53
     .line 54
-    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LQ9/e;
+    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LS9/e;
 
     .line 55
     .line 56
@@ -373,7 +373,7 @@
     .line 68
     .line 69
     .line 70
-    invoke-static {v3, v4}, LXa/a;->c(Landroid/graphics/PointF;Landroid/graphics/PointF;)Z
+    invoke-static {v3, v4}, LZa/a;->c(Landroid/graphics/PointF;Landroid/graphics/PointF;)Z
 
     .line 71
     .line 72
@@ -489,7 +489,7 @@
     .line 122
     .line 123
     :cond_9
-    iget-object v1, p0, Lcom/remote/app/ui/view/DrawingView;->c:LNe/f;
+    iget-object v1, p0, Lcom/remote/app/ui/view/DrawingView;->c:LPe/f;
 
     .line 124
     .line 125
@@ -513,17 +513,17 @@
     move-result-object p1
 
     .line 135
-    invoke-interface {v1, v0, p1}, LNe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v1, v0, p1}, LPe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 136
     .line 137
     .line 138
     :cond_a
-    sget-object p1, LQ9/e;->a:LQ9/e;
+    sget-object p1, LS9/e;->a:LS9/e;
 
     .line 139
     .line 140
-    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LQ9/e;
+    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LS9/e;
 
     .line 141
     .line 142
@@ -608,7 +608,7 @@
     .line 23
     .line 24
     :cond_1
-    iget-object p3, p0, Lcom/remote/app/ui/view/DrawingView;->b:LNe/f;
+    iget-object p3, p0, Lcom/remote/app/ui/view/DrawingView;->b:LPe/f;
 
     .line 25
     .line 26
@@ -632,7 +632,7 @@
     move-result-object p2
 
     .line 36
-    invoke-interface {p3, p1, p2}, LNe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, p1, p2}, LPe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 37
     .line 38
@@ -663,68 +663,68 @@
     return v0
 .end method
 
-.method public final getOnDrawingFinished()LNe/f;
+.method public final getOnDrawingFinished()LPe/f;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/f;"
+            "LPe/f;"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->c:LNe/f;
+    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->c:LPe/f;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final getOnDrawingStarted()LNe/a;
+.method public final getOnDrawingStarted()LPe/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/a;"
+            "LPe/a;"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->a:LNe/a;
+    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->a:LPe/a;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final getOnDrawingUpdate()LNe/f;
+.method public final getOnDrawingUpdate()LPe/f;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/f;"
+            "LPe/f;"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->b:LNe/f;
+    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->b:LPe/f;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final getOnTouchEventRedirected()LNe/d;
+.method public final getOnTouchEventRedirected()LPe/d;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/d;"
+            "LPe/d;"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->d:LNe/d;
+    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->d:LPe/d;
 
     .line 2
     .line 3
@@ -745,11 +745,11 @@
     .line 5
     .line 6
     .line 7
-    sget-object v0, LQ9/e;->a:LQ9/e;
+    sget-object v0, LS9/e;->a:LS9/e;
 
     .line 8
     .line 9
-    iput-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->m:LQ9/e;
+    iput-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->m:LS9/e;
 
     .line 10
     .line 11
@@ -764,7 +764,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -815,15 +815,15 @@
     move-result-object v1
 
     .line 29
-    check-cast v1, LQ9/d;
+    check-cast v1, LS9/d;
 
     .line 30
     .line 31
-    iget-object v2, v1, LQ9/d;->a:Landroid/graphics/Path;
+    iget-object v2, v1, LS9/d;->a:Landroid/graphics/Path;
 
     .line 32
     .line 33
-    iget-object v1, v1, LQ9/d;->b:Landroid/graphics/Paint;
+    iget-object v1, v1, LS9/d;->b:Landroid/graphics/Paint;
 
     .line 34
     .line 35
@@ -869,7 +869,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -889,7 +889,7 @@
 
     .line 12
     :cond_0
-    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->m:LQ9/e;
+    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->m:LS9/e;
 
     .line 13
     .line 14
@@ -930,7 +930,7 @@
 
     .line 30
     .line 31
-    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->d:LNe/d;
+    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->d:LPe/d;
 
     .line 32
     .line 33
@@ -938,7 +938,7 @@
 
     .line 34
     .line 35
-    invoke-interface {v0, p1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 36
     .line 37
@@ -969,11 +969,11 @@
     .line 49
     .line 50
     :cond_2
-    sget-object p1, LQ9/e;->a:LQ9/e;
+    sget-object p1, LS9/e;->a:LS9/e;
 
     .line 51
     .line 52
-    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LQ9/e;
+    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LS9/e;
 
     .line 53
     .line 54
@@ -981,7 +981,7 @@
 
     .line 55
     :cond_3
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 56
     .line 57
@@ -1011,11 +1011,11 @@
 
     .line 68
     .line 69
-    sget-object p1, LQ9/e;->a:LQ9/e;
+    sget-object p1, LS9/e;->a:LS9/e;
 
     .line 70
     .line 71
-    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LQ9/e;
+    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LS9/e;
 
     .line 72
     .line 73
@@ -1075,7 +1075,7 @@
 
     .line 99
     .line 100
-    sget-object v5, LQ9/c;->d:LQ9/c;
+    sget-object v5, LS9/c;->d:LS9/c;
 
     .line 101
     .line 102
@@ -1083,7 +1083,7 @@
 
     .line 103
     :cond_7
-    invoke-static {v5, v6}, LXa/a;->e(J)Z
+    invoke-static {v5, v6}, LZa/a;->e(J)Z
 
     .line 104
     .line 105
@@ -1095,7 +1095,7 @@
 
     .line 108
     .line 109
-    sget-object v5, LQ9/c;->a:LQ9/c;
+    sget-object v5, LS9/c;->a:LS9/c;
 
     .line 110
     .line 111
@@ -1103,7 +1103,7 @@
 
     .line 112
     :cond_8
-    sget-object v5, LQ9/c;->d:LQ9/c;
+    sget-object v5, LS9/c;->d:LS9/c;
 
     .line 113
     .line 114
@@ -1111,7 +1111,7 @@
 
     .line 115
     :cond_9
-    sget-object v5, LQ9/c;->b:LQ9/c;
+    sget-object v5, LS9/c;->b:LS9/c;
 
     .line 116
     .line 117
@@ -1169,7 +1169,7 @@
     .line 142
     .line 143
     .line 144
-    invoke-static {v9, v10}, LXa/a;->c(Landroid/graphics/PointF;Landroid/graphics/PointF;)Z
+    invoke-static {v9, v10}, LZa/a;->c(Landroid/graphics/PointF;Landroid/graphics/PointF;)Z
 
     .line 145
     .line 146
@@ -1181,7 +1181,7 @@
 
     .line 149
     .line 150
-    invoke-static {v5, v6}, LXa/a;->e(J)Z
+    invoke-static {v5, v6}, LZa/a;->e(J)Z
 
     .line 151
     .line 152
@@ -1193,7 +1193,7 @@
 
     .line 155
     .line 156
-    sget-object v5, LQ9/c;->c:LQ9/c;
+    sget-object v5, LS9/c;->c:LS9/c;
 
     .line 157
     .line 158
@@ -1201,7 +1201,7 @@
 
     .line 159
     :cond_b
-    sget-object v5, LQ9/c;->d:LQ9/c;
+    sget-object v5, LS9/c;->d:LS9/c;
 
     .line 160
     .line 161
@@ -1246,11 +1246,11 @@
     move-result v0
 
     .line 181
-    sget-object v4, LQ9/e;->c:LQ9/e;
+    sget-object v4, LS9/e;->c:LS9/e;
 
     .line 182
     .line 183
-    iput-object v4, p0, Lcom/remote/app/ui/view/DrawingView;->m:LQ9/e;
+    iput-object v4, p0, Lcom/remote/app/ui/view/DrawingView;->m:LS9/e;
 
     .line 184
     .line 185
@@ -1259,7 +1259,7 @@
     .line 186
     .line 187
     .line 188
-    iget-object v1, p0, Lcom/remote/app/ui/view/DrawingView;->a:LNe/a;
+    iget-object v1, p0, Lcom/remote/app/ui/view/DrawingView;->a:LPe/a;
 
     .line 189
     .line 190
@@ -1267,7 +1267,7 @@
 
     .line 191
     .line 192
-    invoke-interface {v1}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v1}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 193
     .line 194
@@ -1292,7 +1292,7 @@
 
     .line 205
     :cond_d
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 206
     .line 207
@@ -1310,11 +1310,11 @@
     .line 212
     .line 213
     .line 214
-    sget-object p1, LQ9/e;->a:LQ9/e;
+    sget-object p1, LS9/e;->a:LS9/e;
 
     .line 215
     .line 216
-    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LQ9/e;
+    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LS9/e;
 
     .line 217
     .line 218
@@ -1322,15 +1322,15 @@
 
     .line 219
     :cond_f
-    sget-object v1, LQ9/e;->d:LQ9/e;
+    sget-object v1, LS9/e;->d:LS9/e;
 
     .line 220
     .line 221
-    iput-object v1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LQ9/e;
+    iput-object v1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LS9/e;
 
     .line 222
     .line 223
-    iget-object v1, p0, Lcom/remote/app/ui/view/DrawingView;->d:LNe/d;
+    iget-object v1, p0, Lcom/remote/app/ui/view/DrawingView;->d:LPe/d;
 
     .line 224
     .line 225
@@ -1338,13 +1338,13 @@
 
     .line 226
     .line 227
-    invoke-interface {v1, v0}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v1, v0}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 228
     .line 229
     .line 230
     :cond_10
-    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->d:LNe/d;
+    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->d:LPe/d;
 
     .line 231
     .line 232
@@ -1352,7 +1352,7 @@
 
     .line 233
     .line 234
-    invoke-interface {v0, p1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 235
     .line 236
@@ -1384,7 +1384,7 @@
 
     .line 248
     :cond_14
-    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->d:LNe/d;
+    iget-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->d:LPe/d;
 
     .line 249
     .line 250
@@ -1408,11 +1408,11 @@
     move-result p1
 
     .line 260
-    sget-object v3, LQ9/e;->c:LQ9/e;
+    sget-object v3, LS9/e;->c:LS9/e;
 
     .line 261
     .line 262
-    iput-object v3, p0, Lcom/remote/app/ui/view/DrawingView;->m:LQ9/e;
+    iput-object v3, p0, Lcom/remote/app/ui/view/DrawingView;->m:LS9/e;
 
     .line 263
     .line 264
@@ -1421,7 +1421,7 @@
     .line 265
     .line 266
     .line 267
-    iget-object v1, p0, Lcom/remote/app/ui/view/DrawingView;->a:LNe/a;
+    iget-object v1, p0, Lcom/remote/app/ui/view/DrawingView;->a:LPe/a;
 
     .line 268
     .line 269
@@ -1429,7 +1429,7 @@
 
     .line 270
     .line 271
-    invoke-interface {v1}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v1}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 272
     .line 273
@@ -1456,11 +1456,11 @@
 
     .line 283
     .line 284
-    sget-object p1, LQ9/e;->b:LQ9/e;
+    sget-object p1, LS9/e;->b:LS9/e;
 
     .line 285
     .line 286
-    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LQ9/e;
+    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->m:LS9/e;
 
     .line 287
     .line 288
@@ -1501,11 +1501,11 @@
     .line 14
     .line 15
     .line 16
-    sget-object v0, LQ9/e;->a:LQ9/e;
+    sget-object v0, LS9/e;->a:LS9/e;
 
     .line 17
     .line 18
-    iput-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->m:LQ9/e;
+    iput-object v0, p0, Lcom/remote/app/ui/view/DrawingView;->m:LS9/e;
 
     .line 19
     .line 20
@@ -1533,72 +1533,72 @@
     return-void
 .end method
 
-.method public final setOnDrawingFinished(LNe/f;)V
+.method public final setOnDrawingFinished(LPe/f;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/f;",
+            "LPe/f;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->c:LNe/f;
+    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->c:LPe/f;
 
     .line 2
     .line 3
     return-void
 .end method
 
-.method public final setOnDrawingStarted(LNe/a;)V
+.method public final setOnDrawingStarted(LPe/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/a;",
+            "LPe/a;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->a:LNe/a;
+    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->a:LPe/a;
 
     .line 2
     .line 3
     return-void
 .end method
 
-.method public final setOnDrawingUpdate(LNe/f;)V
+.method public final setOnDrawingUpdate(LPe/f;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/f;",
+            "LPe/f;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->b:LNe/f;
+    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->b:LPe/f;
 
     .line 2
     .line 3
     return-void
 .end method
 
-.method public final setOnTouchEventRedirected(LNe/d;)V
+.method public final setOnTouchEventRedirected(LPe/d;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/d;",
+            "LPe/d;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->d:LNe/d;
+    iput-object p1, p0, Lcom/remote/app/ui/view/DrawingView;->d:LPe/d;
 
     .line 2
     .line 3

@@ -1,6 +1,6 @@
 .class public final LO4/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -900,7 +900,7 @@
     move-exception v0
 
     .line 421
-    new-instance v2, LK4/a;
+    new-instance v2, LAe/g;
 
     .line 422
     .line 423
@@ -983,7 +983,7 @@
     .line 463
     .line 464
     .line 465
-    sget-object v0, LQ4/a;->c:Lio/sentry/hints/i;
+    sget-object v0, LQ4/a;->c:Lh8/h;
 
     .line 466
     .line 467
@@ -995,7 +995,7 @@
 
     .line 470
     .line 471
-    invoke-virtual {v0, v1, v2}, Lio/sentry/hints/i;->info(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v1, v2}, Lh8/h;->info(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 472
     .line 473

@@ -1,10 +1,10 @@
 .class public final LY8/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method public static a(Lbc/m6;ZILN8/d;ILjava/lang/Integer;LUc/i;Ljava/lang/Integer;Lrc/o;Z)Lcom/remote/proto/CaptureSetting;
+.method public static a(Ldc/m6;ZILN8/d;ILjava/lang/Integer;LWc/j;Ljava/lang/Integer;Ltc/o;Z)Lcom/remote/proto/CaptureSetting;
     .locals 20
 
     .line 1
@@ -40,7 +40,7 @@
 
     .line 16
     .line 17
-    invoke-static {v1, v7}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v7}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
     .line 19
@@ -95,7 +95,7 @@
 
     .line 39
     .line 40
-    iget-object v12, v0, Lbc/m6;->f:Lbc/U7;
+    iget-object v12, v0, Ldc/m6;->f:Ldc/U7;
 
     .line 41
     .line 42
@@ -114,7 +114,7 @@
 
     .line 46
     .line 47
-    invoke-static {v4}, Lp4/g;->u(LUc/i;)Lbc/N;
+    invoke-static {v4}, Lt5/a;->w(LWc/j;)Ldc/N;
 
     .line 48
     .line 49
@@ -122,11 +122,11 @@
     move-result-object v0
 
     .line 51
-    new-instance v7, Lye/k;
+    new-instance v7, LAe/l;
 
     .line 52
     .line 53
-    invoke-direct {v7, v0, v4}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v7, v0, v4}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 54
     .line 55
@@ -143,11 +143,11 @@
 
     .line 60
     .line 61
-    iget-object v0, v0, Lbc/m6;->m:Lbc/N;
+    iget-object v0, v0, Ldc/m6;->m:Ldc/N;
 
     .line 62
     .line 63
-    new-instance v14, LUc/i;
+    new-instance v14, LWc/j;
 
     .line 64
     .line 65
@@ -155,7 +155,7 @@
 
     .line 66
     .line 67
-    invoke-static {v0, v7}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v7}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 68
     .line 69
@@ -186,7 +186,7 @@
 
     .line 81
     .line 82
-    sget-object v7, LUc/j;->a:LUc/j;
+    sget-object v7, LWc/k;->a:LWc/k;
 
     .line 83
     .line 84
@@ -194,7 +194,7 @@
 
     .line 85
     :cond_4
-    sget-object v7, LUc/j;->b:LUc/j;
+    sget-object v7, LWc/k;->b:LWc/k;
 
     .line 86
     .line 87
@@ -202,7 +202,7 @@
 
     .line 88
     :cond_5
-    sget-object v7, LUc/j;->d:LUc/j;
+    sget-object v7, LWc/k;->d:LWc/k;
 
     .line 89
     .line 90
@@ -210,7 +210,7 @@
 
     .line 91
     :cond_6
-    sget-object v7, LUc/j;->c:LUc/j;
+    sget-object v7, LWc/k;->c:LWc/k;
 
     .line 92
     .line 93
@@ -223,19 +223,19 @@
     move-result v15
 
     .line 97
-    iget v7, v12, Lbc/U7;->f:I
+    iget v7, v12, Ldc/U7;->f:I
 
     .line 98
     .line 99
-    iget v11, v12, Lbc/U7;->g:I
+    iget v11, v12, Ldc/U7;->g:I
 
     .line 100
     .line 101
-    iget v13, v12, Lbc/U7;->h:I
+    iget v13, v12, Ldc/U7;->h:I
 
     .line 102
     .line 103
-    iget v12, v12, Lbc/U7;->i:I
+    iget v12, v12, Ldc/U7;->i:I
 
     .line 104
     .line 105
@@ -255,16 +255,16 @@
 
     .line 112
     .line 113
-    invoke-direct/range {v14 .. v19}, LUc/i;-><init>(IIIII)V
+    invoke-direct/range {v14 .. v19}, LWc/j;-><init>(IIIII)V
 
     .line 114
     .line 115
     .line 116
-    new-instance v7, Lye/k;
+    new-instance v7, LAe/l;
 
     .line 117
     .line 118
-    invoke-direct {v7, v0, v14}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v7, v0, v14}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 119
     .line 120
@@ -273,46 +273,46 @@
 
     .line 122
     :cond_7
-    sget-object v0, Lbc/N;->e:Lbc/N;
+    sget-object v0, Ldc/N;->e:Ldc/N;
 
     .line 123
     .line 124
-    new-instance v11, LUc/i;
+    new-instance v11, LWc/j;
 
     .line 125
     .line 126
-    sget-object v12, LUc/j;->a:LUc/j;
+    sget-object v12, LWc/k;->a:LWc/k;
 
     .line 127
     .line 128
-    invoke-direct {v11, v9, v7, v7}, LUc/i;-><init>(III)V
+    invoke-direct {v11, v9, v7, v7}, LWc/j;-><init>(III)V
 
     .line 129
     .line 130
     .line 131
-    new-instance v7, Lye/k;
+    new-instance v7, LAe/l;
 
     .line 132
     .line 133
-    invoke-direct {v7, v0, v11}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v7, v0, v11}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 134
     .line 135
     .line 136
     :goto_4
-    iget-object v0, v7, Lye/k;->a:Ljava/lang/Object;
+    iget-object v0, v7, LAe/l;->a:Ljava/lang/Object;
 
     .line 137
     .line 138
-    check-cast v0, Lbc/N;
+    check-cast v0, Ldc/N;
 
     .line 139
     .line 140
-    iget-object v7, v7, Lye/k;->b:Ljava/lang/Object;
+    iget-object v7, v7, LAe/l;->b:Ljava/lang/Object;
 
     .line 141
     .line 142
-    check-cast v7, LUc/i;
+    check-cast v7, LWc/j;
 
     .line 143
     .line 144
@@ -406,7 +406,7 @@
 
     .line 193
     .line 194
-    invoke-static {v11, v5}, Lrb/a;->e(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v11, v5}, Ltb/a;->e(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 195
     .line 196
@@ -505,7 +505,7 @@
     move-result-object v3
 
     .line 251
-    invoke-static {v11, v3}, Lrb/a;->e(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v11, v3}, Ltb/a;->e(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 252
     .line 253
@@ -514,11 +514,11 @@
 
     .line 255
     .line 256
-    sget-object v3, Lbc/S0;->b:Lh8/h;
+    sget-object v3, Ldc/S0;->b:Lh8/h;
 
     .line 257
     .line 258
-    iget v4, v6, Lrc/o;->a:I
+    iget v4, v6, Ltc/o;->a:I
 
     .line 259
     .line 260
@@ -552,7 +552,7 @@
 
     .line 273
     :cond_8
-    sget-object v11, Lbc/S0;->f:Lbc/S0;
+    sget-object v11, Ldc/S0;->f:Ldc/S0;
 
     .line 274
     .line 275
@@ -560,7 +560,7 @@
 
     .line 276
     :cond_9
-    sget-object v11, Lbc/S0;->e:Lbc/S0;
+    sget-object v11, Ldc/S0;->e:Ldc/S0;
 
     .line 277
     .line 278
@@ -568,7 +568,7 @@
 
     .line 279
     :cond_a
-    sget-object v11, Lbc/S0;->d:Lbc/S0;
+    sget-object v11, Ldc/S0;->d:Ldc/S0;
 
     .line 280
     .line 281
@@ -578,7 +578,7 @@
     .line 282
     .line 283
     :cond_b
-    sget-object v11, Lbc/S0;->d:Lbc/S0;
+    sget-object v11, Ldc/S0;->d:Ldc/S0;
 
     .line 284
     .line 285
@@ -587,7 +587,7 @@
 
     .line 286
     .line 287
-    iget v3, v6, Lrc/o;->e:I
+    iget v3, v6, Ltc/o;->e:I
 
     .line 288
     .line 289
@@ -606,7 +606,7 @@
 
     .line 293
     .line 294
-    iget v3, v6, Lrc/o;->f:I
+    iget v3, v6, Ltc/o;->f:I
 
     .line 295
     .line 296
@@ -632,7 +632,7 @@
 
     .line 302
     .line 303
-    invoke-static {v2}, LE/e;->N(I)Lbc/y2;
+    invoke-static {v2}, La/a;->U(I)Ldc/y2;
 
     .line 304
     .line 305
@@ -643,7 +643,7 @@
     move-object v4, v3
 
     .line 308
-    invoke-static {v1}, LM3/w;->x0(LN8/d;)Lbc/E7;
+    invoke-static {v1}, Landroid/support/v4/media/session/f;->G0(LN8/d;)Ldc/E7;
 
     .line 309
     .line 310
@@ -651,19 +651,19 @@
     move-result-object v3
 
     .line 312
-    new-instance v5, Laa/h;
+    new-instance v5, Lca/h;
 
     .line 313
     .line 314
-    iget v15, v7, LUc/i;->b:I
+    iget v15, v7, LWc/j;->b:I
 
     .line 315
     .line 316
-    iget v9, v7, LUc/i;->c:I
+    iget v9, v7, LWc/j;->c:I
 
     .line 317
     .line 318
-    invoke-direct {v5, v15, v9}, Laa/h;-><init>(II)V
+    invoke-direct {v5, v15, v9}, Lca/h;-><init>(II)V
 
     .line 319
     .line 320
@@ -674,19 +674,19 @@
     move v5, v8
 
     .line 323
-    new-instance v8, Laa/h;
+    new-instance v8, Lca/h;
 
     .line 324
     .line 325
-    iget v15, v7, LUc/i;->d:I
+    iget v15, v7, LWc/j;->d:I
 
     .line 326
     .line 327
-    iget v7, v7, LUc/i;->e:I
+    iget v7, v7, LWc/j;->e:I
 
     .line 328
     .line 329
-    invoke-direct {v8, v15, v7}, Laa/h;-><init>(II)V
+    invoke-direct {v8, v15, v7}, Lca/h;-><init>(II)V
 
     .line 330
     .line 331
@@ -734,7 +734,7 @@
 
     .line 348
     :goto_a
-    invoke-direct/range {v0 .. v14}, Lcom/remote/proto/CaptureSetting;-><init>(Lbc/y2;ILbc/E7;ZILbc/N;Laa/h;Laa/h;IILbc/S0;IIZ)V
+    invoke-direct/range {v0 .. v14}, Lcom/remote/proto/CaptureSetting;-><init>(Ldc/y2;ILdc/E7;ZILdc/N;Lca/h;Lca/h;IILdc/S0;IIZ)V
 
     .line 349
     .line 350

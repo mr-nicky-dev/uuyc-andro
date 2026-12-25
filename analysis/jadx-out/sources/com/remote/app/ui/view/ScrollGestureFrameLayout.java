@@ -1,10 +1,11 @@
 package com.remote.app.ui.view;
 
+import Ae.q;
 import G2.g;
-import J9.e;
-import Oe.k;
-import Q9.C;
-import Q9.E;
+import L9.e;
+import Qe.k;
+import S9.C;
+import U3.f;
 import android.content.Context;
 import android.util.AttributeSet;
 import android.view.GestureDetector;
@@ -13,69 +14,68 @@ import android.view.View;
 import android.view.ViewConfiguration;
 import android.widget.FrameLayout;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
-import p025ba.n;
-import p357ye.p;
+import p055da.o;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ScrollGestureFrameLayout extends FrameLayout {
     public static final /* synthetic */ int j = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final p f29439a;
+    public final q f28655a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f29440b;
+    public final int f28656b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final int f29441c;
+    public final int f28657c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public boolean f29442d;
+    public boolean f28658d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public g f29443e;
+    public g f28659e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public float f29444f;
+    public float f28660f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public View f29445g;
+    public View f28661g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public C f29446h;
+    public C f28662h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final E f29447i;
+    public final S.a f28663i;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public ScrollGestureFrameLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         k.e(context, "context");
-        this.f29439a = p179m5.a.K(new e(7, context, this));
-        this.f29440b = PushConstants.WORK_RECEIVER_EVENT_CORE_ERROR;
-        this.f29441c = ViewConfiguration.get(context).getScaledTouchSlop();
-        this.f29447i = new E(0, this);
+        this.f28655a = f.J(new e(8, context, this));
+        this.f28656b = PushConstants.WORK_RECEIVER_EVENT_CORE_ERROR;
+        this.f28657c = ViewConfiguration.get(context).getScaledTouchSlop();
+        this.f28663i = new S.a(1, this);
     }
 
     private final GestureDetector getGestureDetector() {
-        return (GestureDetector) this.f29439a.getValue();
+        return (GestureDetector) this.f28655a.getValue();
     }
 
     public final View getIndicator() {
-        return this.f29445g;
+        return this.f28661g;
     }
 
     public final C getListener() {
-        return this.f29446h;
+        return this.f28662h;
     }
 
     @Override // android.view.ViewGroup
     public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
         k.e(motionEvent, "ev");
-        k.e("onInterceptTouchEvent, isDragging " + this.f29442d, "message");
+        k.e("onInterceptTouchEvent, isDragging " + this.f28658d, "message");
         getGestureDetector().onTouchEvent(motionEvent);
-        return this.f29442d;
+        return this.f28658d;
     }
 
     @Override // android.view.View
@@ -86,24 +86,24 @@ public final class ScrollGestureFrameLayout extends FrameLayout {
         boolean zOnTouchEvent = getGestureDetector().onTouchEvent(motionEvent);
         int action = motionEvent.getAction();
         if (action == 1 || action == 3) {
-            if (!zOnTouchEvent && (view = this.f29445g) != null) {
-                C c10 = this.f29446h;
+            if (!zOnTouchEvent && (view = this.f28661g) != null) {
+                C c10 = this.f28662h;
                 if (c10 != null) {
-                    ((p279t8.b) c10).x(view.getY() - this.f29444f);
+                    ((U7.e) c10).O(view.getY() - this.f28660f);
                 }
-                n.p(view);
+                o.p(view);
             }
-            this.f29442d = false;
+            this.f28658d = false;
         }
-        return this.f29442d;
+        return this.f28658d;
     }
 
     public final void setIndicator(View view) {
-        this.f29445g = view;
+        this.f28661g = view;
     }
 
     public final void setListener(C c10) {
-        this.f29446h = c10;
+        this.f28662h = c10;
     }
 
     @Override // android.widget.FrameLayout, android.view.ViewGroup

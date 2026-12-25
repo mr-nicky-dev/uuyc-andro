@@ -3,95 +3,95 @@ package J4;
 import android.graphics.Color;
 import android.graphics.PointF;
 import java.util.ArrayList;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class o {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final p279t8.a f7916a = p279t8.a.A("x", "y");
+    public static final io.sentry.internal.debugmeta.c f8214a = io.sentry.internal.debugmeta.c.x("x", "y");
 
-    public static int a(K4.c cVar) {
-        cVar.c();
-        int iW = (int) (cVar.w() * 255.0d);
-        int iW2 = (int) (cVar.w() * 255.0d);
-        int iW3 = (int) (cVar.w() * 255.0d);
-        while (cVar.k()) {
-            cVar.O();
+    public static int a(K4.b bVar) {
+        bVar.c();
+        int iD = (int) (bVar.D() * 255.0d);
+        int iD2 = (int) (bVar.D() * 255.0d);
+        int iD3 = (int) (bVar.D() * 255.0d);
+        while (bVar.x()) {
+            bVar.a0();
         }
-        cVar.g();
-        return Color.argb(255, iW, iW2, iW3);
+        bVar.g();
+        return Color.argb(255, iD, iD2, iD3);
     }
 
-    public static PointF b(K4.c cVar, float f10) {
-        int iL = AbstractC2594p.l(cVar.C());
+    public static PointF b(K4.b bVar, float f10) {
+        int iL = AbstractC2552p.l(bVar.L());
         if (iL == 0) {
-            cVar.c();
-            float fW = (float) cVar.w();
-            float fW2 = (float) cVar.w();
-            while (cVar.C() != 2) {
-                cVar.O();
+            bVar.c();
+            float fD = (float) bVar.D();
+            float fD2 = (float) bVar.D();
+            while (bVar.L() != 2) {
+                bVar.a0();
             }
-            cVar.g();
-            return new PointF(fW * f10, fW2 * f10);
+            bVar.g();
+            return new PointF(fD * f10, fD2 * f10);
         }
         if (iL != 2) {
             if (iL != 6) {
-                throw new IllegalArgumentException("Unknown point starts with ".concat(H.b.z(cVar.C())));
+                throw new IllegalArgumentException("Unknown point starts with ".concat(H.b.z(bVar.L())));
             }
-            float fW3 = (float) cVar.w();
-            float fW4 = (float) cVar.w();
-            while (cVar.k()) {
-                cVar.O();
+            float fD3 = (float) bVar.D();
+            float fD4 = (float) bVar.D();
+            while (bVar.x()) {
+                bVar.a0();
             }
-            return new PointF(fW3 * f10, fW4 * f10);
+            return new PointF(fD3 * f10, fD4 * f10);
         }
-        cVar.e();
-        float fD = 0.0f;
-        float fD2 = 0.0f;
-        while (cVar.k()) {
-            int iH = cVar.H(f7916a);
-            if (iH == 0) {
-                fD = d(cVar);
-            } else if (iH != 1) {
-                cVar.L();
-                cVar.O();
+        bVar.e();
+        float fD5 = 0.0f;
+        float fD6 = 0.0f;
+        while (bVar.x()) {
+            int iY = bVar.Y(f8214a);
+            if (iY == 0) {
+                fD5 = d(bVar);
+            } else if (iY != 1) {
+                bVar.Z();
+                bVar.a0();
             } else {
-                fD2 = d(cVar);
+                fD6 = d(bVar);
             }
         }
-        cVar.j();
-        return new PointF(fD * f10, fD2 * f10);
+        bVar.j();
+        return new PointF(fD5 * f10, fD6 * f10);
     }
 
-    public static ArrayList c(K4.c cVar, float f10) {
+    public static ArrayList c(K4.b bVar, float f10) {
         ArrayList arrayList = new ArrayList();
-        cVar.c();
-        while (cVar.C() == 1) {
-            cVar.c();
-            arrayList.add(b(cVar, f10));
-            cVar.g();
+        bVar.c();
+        while (bVar.L() == 1) {
+            bVar.c();
+            arrayList.add(b(bVar, f10));
+            bVar.g();
         }
-        cVar.g();
+        bVar.g();
         return arrayList;
     }
 
-    public static float d(K4.c cVar) {
-        int iC = cVar.C();
-        int iL = AbstractC2594p.l(iC);
-        if (iL != 0) {
-            if (iL == 6) {
-                return (float) cVar.w();
+    public static float d(K4.b bVar) {
+        int iL = bVar.L();
+        int iL2 = AbstractC2552p.l(iL);
+        if (iL2 != 0) {
+            if (iL2 == 6) {
+                return (float) bVar.D();
             }
-            throw new IllegalArgumentException("Unknown value for token of type ".concat(H.b.z(iC)));
+            throw new IllegalArgumentException("Unknown value for token of type ".concat(H.b.z(iL)));
         }
-        cVar.c();
-        float fW = (float) cVar.w();
-        while (cVar.k()) {
-            cVar.O();
+        bVar.c();
+        float fD = (float) bVar.D();
+        while (bVar.x()) {
+            bVar.a0();
         }
-        cVar.g();
-        return fW;
+        bVar.g();
+        return fD;
     }
 }

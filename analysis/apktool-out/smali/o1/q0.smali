@@ -1,11 +1,11 @@
 .class public interface abstract Lo1/q0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public abstract a(LX/X;)V
+.method public abstract b(LX/X;)V
 .end method
 
-.method public abstract b(Ljava/lang/Object;Ljava/lang/Object;)Z
+.method public abstract g(Ljava/lang/Object;Ljava/lang/Object;)Z
 .end method

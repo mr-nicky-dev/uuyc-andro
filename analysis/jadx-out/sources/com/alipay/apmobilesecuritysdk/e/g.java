@@ -3,16 +3,16 @@ package com.alipay.apmobilesecuritysdk.e;
 import android.content.Context;
 import android.content.SharedPreferences;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class g {
     public static synchronized String a(Context context, String str) {
         String string = context.getSharedPreferences("openapi_file_pri", 0).getString("openApi" + str, "");
-        if (U3.f.r(string)) {
+        if (p143je.c.f(string)) {
             return "";
         }
-        String strT = O4.c.T(O4.c.M(), string);
-        return U3.f.r(strT) ? "" : strT;
+        String strQ = android.support.v4.media.session.f.q(android.support.v4.media.session.f.d(), string);
+        return p143je.c.f(strQ) ? "" : strQ;
     }
 
     public static synchronized void a() {
@@ -30,7 +30,7 @@ public final class g {
         try {
             SharedPreferences.Editor editorEdit = context.getSharedPreferences("openapi_file_pri", 0).edit();
             if (editorEdit != null) {
-                editorEdit.putString("openApi" + str, O4.c.N(O4.c.M(), str2));
+                editorEdit.putString("openApi" + str, android.support.v4.media.session.f.h(android.support.v4.media.session.f.d(), str2));
                 editorEdit.commit();
             }
         } catch (Throwable unused) {

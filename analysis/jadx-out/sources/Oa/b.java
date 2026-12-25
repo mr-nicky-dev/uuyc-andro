@@ -1,35 +1,22 @@
 package Oa;
 
-import A0.AbstractC0055b;
-import Oe.k;
-import p286u.AbstractC2594p;
+import Qe.k;
+import Z.AbstractC0945a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class b {
+public final class b implements j {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f10743a;
+    public final long f10701a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final String f10744b;
+    public final String f10702b;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final long f10745c;
-
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final String f10746d;
-
-    public b(String str, String str2, long j, String str3) {
-        k.e(str, "value");
-        this.f10743a = str;
-        this.f10744b = str2;
-        this.f10745c = j;
-        this.f10746d = str3;
-    }
-
-    public final long a() {
-        return this.f10745c;
+    public b(long j, String str) {
+        k.e(str, "deviceId");
+        this.f10701a = j;
+        this.f10702b = str;
     }
 
     public final boolean equals(Object obj) {
@@ -40,19 +27,16 @@ public final class b {
             return false;
         }
         b bVar = (b) obj;
-        return k.a(this.f10743a, bVar.f10743a) && k.a(this.f10744b, bVar.f10744b) && this.f10745c == bVar.f10745c && k.a(this.f10746d, bVar.f10746d);
+        return this.f10701a == bVar.f10701a && k.a(this.f10702b, bVar.f10702b);
     }
 
     public final int hashCode() {
-        return this.f10746d.hashCode() + AbstractC0055b.c(AbstractC0055b.d(this.f10743a.hashCode() * 31, 31, this.f10744b), 31, this.f10745c);
+        return this.f10702b.hashCode() + (Long.hashCode(this.f10701a) * 31);
     }
 
     public final String toString() {
-        StringBuilder sbI = AbstractC2594p.i("TransferFileInfo(value=", this.f10743a, ", displayName=", this.f10744b, ", size=");
-        sbI.append(this.f10745c);
-        sbI.append(", mimeType=");
-        sbI.append(this.f10746d);
-        sbI.append(")");
-        return sbI.toString();
+        StringBuilder sbQ = AbstractC0945a.q("TaskAdded(taskId=", ", deviceId=", this.f10701a, this.f10702b);
+        sbQ.append(")");
+        return sbQ.toString();
     }
 }

@@ -1,58 +1,47 @@
 package Ka;
 
-import java.util.Set;
+import Ge.c;
+import I8.e;
+import androidx.lifecycle.Y;
+import p011ab.G;
+import p179m5.d;
 
-/* JADX WARN: Enum visitor error
-jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v1 Ka.b[], still in use, count: 1, list:
-  (r0v1 Ka.b[]) from 0x011b: INVOKE (r0v1 Ka.b[]) STATIC call: D5.a.A(java.lang.Enum[]):Fe.b A[MD:(java.lang.Enum[]):Fe.b (m)] (LINE:284)
-	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
-	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
-	at jadx.core.utils.InsnRemover.lambda$unbindInsns$1(InsnRemover.java:101)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
-	at jadx.core.utils.InsnRemover.unbindInsns(InsnRemover.java:100)
-	at jadx.core.utils.InsnRemover.removeAllAndUnbind(InsnRemover.java:257)
-	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
-	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
- */
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class b {
-    /* JADX INFO: Fake field, exist only in values array */
-    NONE(E.e.L("")),
-    COMPUTER(E.e.L("computer")),
-    DISK(E.e.L("disk")),
-    /* JADX INFO: Fake field, exist only in values array */
-    DESKTOP(E.e.L("desktop")),
-    PICTURE(p370ze.k.n0(new String[]{".jpg", ".jpeg", ".png", ".webp"})),
-    VIDEO(p370ze.k.n0(new String[]{".mp4", ".mkv", ".flv", ".mvi", ".mov", ".avi", ".wmv", ".webm"})),
-    /* JADX INFO: Fake field, exist only in values array */
-    MUSIC(p370ze.k.n0(new String[]{".mp3", ".wav", ".aac", ".flac", ".ogg", ".wma", ".m4a"})),
-    PDF(E.e.L(".pdf")),
-    EXCEL(p370ze.k.n0(new String[]{".xls", ".xlsx", ".xlsm", ".xlsb"})),
-    WORD(p370ze.k.n0(new String[]{".doc", ".docx", ".docm"})),
-    PPT(p370ze.k.n0(new String[]{".ppt", ".pptx", ".pptm"})),
-    TEXT(E.e.L(".txt")),
-    LINK(E.e.L(".lnk"));
-
-
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Set f8530a;
-
-    static {
-        D5.a.A(bVarArr);
-    }
-
-    public b(Set set) {
-        super(str, i);
-        this.f8530a = set;
-    }
-
-    public static b valueOf(String str) {
-        return (b) Enum.valueOf(b.class, str);
-    }
-
-    public static b[] values() {
-        return (b[]) f8529l.clone();
+public final class b extends Y {
+    /* JADX WARN: Code duplicated, block: B:7:0x0013  */
+    public final Object y(c cVar) {
+        a aVar;
+        String str;
+        if (cVar instanceof a) {
+            aVar = (a) cVar;
+            int i7 = aVar.f8857c;
+            if ((i7 & Integer.MIN_VALUE) != 0) {
+                aVar.f8857c = i7 - Integer.MIN_VALUE;
+            } else {
+                aVar = new a(this, cVar);
+            }
+        } else {
+            aVar = new a(this, cVar);
+        }
+        Object objM0 = aVar.f8855a;
+        Fe.a aVar2 = Fe.a.f6699a;
+        int i10 = aVar.f8857c;
+        if (i10 == 0) {
+            Y4.b.P(objM0);
+            e eVar = new e(new B8.b("/api/v1/tool/feedback_3rd/configure", G.GET, 3), (Ee.e) null, 10);
+            aVar.f8857c = 1;
+            objM0 = d.m0(eVar, aVar);
+            if (objM0 == aVar2) {
+                return aVar2;
+            }
+        } else {
+            if (i10 != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            Y4.b.P(objM0);
+        }
+        Ga.c cVar2 = (Ga.c) objM0;
+        return (cVar2 == null || (str = cVar2.f7268a) == null) ? "" : str;
     }
 }

@@ -21,10 +21,6 @@
       2
     ],
     [
-      "https://mobilegw.alipay.com/mgw.htm",
-      2
-    ],
-    [
       "https://uuyc.163.com",
       2
     ],
@@ -34,6 +30,10 @@
     ],
     [
       "https://goo.gle/compose-feedback",
+      1
+    ],
+    [
+      "https://issuetracker.google.com/issues/new?component=618491&template=1257717",
       1
     ],
     [
@@ -141,10 +141,6 @@
       1
     ],
     [
-      "https://api.nrd.nie.163.com/api/v1/release/dl/",
-      1
-    ],
-    [
       "https://appdump.nie.easebar.com/device",
       1
     ],
@@ -205,6 +201,14 @@
       1
     ],
     [
+      "https://docs.sentry.io/platforms/android/troubleshooting/mixed-versions",
+      1
+    ],
+    [
+      "https://docs.sentry.io/platforms/java/troubleshooting/mixed-versions",
+      1
+    ],
+    [
       "https://drpf-",
       1
     ],
@@ -246,6 +250,10 @@
     ],
     [
       "https://g0.gsf.netease.com/feature2/",
+      1
+    ],
+    [
+      "https://gv.163.com",
       1
     ],
     [
@@ -293,11 +301,19 @@
       1
     ],
     [
+      "https://mobilegw.alipay.com/mgw.htm",
+      1
+    ],
+    [
       "https://mobilegwpre.alipay.com/mgw.htm",
       1
     ],
     [
       "https://msv6.wosms.cn/html/oauth/protocol2.html",
+      1
+    ],
+    [
+      "https://mumu.163.com/product/pocketmumu/",
       1
     ],
     [
@@ -433,10 +449,6 @@
       1
     ],
     [
-      "https://issuetracker.google.com/issues/new?component=618491&template=1257717",
-      1
-    ],
-    [
       "https://youtrack.jetbrains.com/issue/KT-55980",
       1
     ],
@@ -466,18 +478,6 @@
     ],
     [
       "https://adl.netease.com/d/g/uuremote/c/qrcode",
-      1
-    ],
-    [
-      "https://adl.netease.com/d/g/uuremote/c/uuwol?type=android&direct=1",
-      1
-    ],
-    [
-      "https://cn.register.xmpush.xiaomi.com",
-      1
-    ],
-    [
-      "https://docs.sentry.io/platforms/android/troubleshooting/mixed-versions",
       1
     ]
   ],
@@ -535,10 +535,6 @@
       4
     ],
     [
-      "javax.net",
-      4
-    ],
-    [
       "schemas.android.com",
       3
     ],
@@ -559,6 +555,10 @@
       3
     ],
     [
+      "javax.net",
+      3
+    ],
+    [
       "action.com",
       2
     ],
@@ -575,11 +575,11 @@
       2
     ],
     [
-      "api-push.in.meizu.com",
+      "easebar.com",
       2
     ],
     [
-      "api.nrd.nie.163.com",
+      "api-push.in.meizu.com",
       2
     ],
     [
@@ -587,7 +587,7 @@
       2
     ],
     [
-      "mobilegw.alipay.com",
+      "docs.sentry.io",
       2
     ],
     [
@@ -615,6 +615,14 @@
       2
     ],
     [
+      "netease.com",
+      2
+    ],
+    [
+      "sun.net",
+      2
+    ],
+    [
       "manual.sensorsdata.cn",
       2
     ],
@@ -627,11 +635,11 @@
       2
     ],
     [
-      "com.vivo.pushservice.app",
+      "api.nrd.nie.163.com",
       2
     ],
     [
-      "docs.sentry.io",
+      "com.vivo.pushservice.app",
       2
     ],
     [
@@ -683,6 +691,10 @@
       1
     ],
     [
+      "issuetracker.google.com",
+      1
+    ],
+    [
       "developer.android.com",
       1
     ],
@@ -708,10 +720,6 @@
     ],
     [
       "e189.21cn.com",
-      1
-    ],
-    [
-      "easebar.com",
       1
     ],
     [
@@ -799,6 +807,10 @@
       1
     ],
     [
+      "gv.163.com",
+      1
+    ],
+    [
       "h5.m.taobao.com",
       1
     ],
@@ -811,7 +823,15 @@
       1
     ],
     [
+      "mobilegw.alipay.com",
+      1
+    ],
+    [
       "mobilegwpre.alipay.com",
+      1
+    ],
+    [
+      "mumu.163.com",
       1
     ],
     [
@@ -927,10 +947,6 @@
       1
     ],
     [
-      "netease.com",
-      1
-    ],
-    [
       "push-statics.in.meizu.com",
       1
     ],
@@ -944,22 +960,6 @@
     ],
     [
       "research.163.com",
-      1
-    ],
-    [
-      "research.easebar.com",
-      1
-    ],
-    [
-      "sun.net",
-      1
-    ],
-    [
-      "survey.163.com",
-      1
-    ],
-    [
-      "survey.easebar.com",
       1
     ]
   ],

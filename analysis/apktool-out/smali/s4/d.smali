@@ -1,6 +1,6 @@
 .class public final Ls4/d;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -36,7 +36,7 @@
     const/4 p1, 0x0
 
     .line 11
-    invoke-static {p1, p0}, Lw7/c;->l(Lp4/p;LEe/c;)LGf/w;
+    invoke-static {p1, p0}, LZ4/a;->j(Lp4/p;LGe/c;)LIf/w;
 
     .line 12
     .line 13

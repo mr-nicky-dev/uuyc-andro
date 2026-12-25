@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/internal/util/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -259,7 +259,7 @@
     .line 82
     :cond_3
     :try_start_3
-    invoke-static {v6}, LU3/f;->b0(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v6}, Landroid/support/v4/media/session/f;->z0(Ljava/io/File;)Ljava/lang/String;
 
     .line 83
     .line 84

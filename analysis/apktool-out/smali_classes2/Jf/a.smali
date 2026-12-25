@@ -1,68 +1,74 @@
-.class public abstract LJf/a;
+.class public final synthetic LJf/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements Ljava/util/concurrent/ThreadFactory;
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final synthetic a:Ljava/lang/String;
 
-.field public final b:Z
-
-.field public c:LJf/c;
-
-.field public d:J
+.field public final synthetic b:Z
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Z)V
-    .locals 1
+.method public synthetic constructor <init>(Ljava/lang/String;Z)V
+    .locals 0
 
     .line 1
-    const-string v0, "name"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 4
+    iput-object p1, p0, LJf/a;->a:Ljava/lang/String;
+
     .line 5
     .line 6
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-boolean p2, p0, LJf/a;->b:Z
 
     .line 7
     .line 8
-    .line 9
-    iput-object p1, p0, LJf/a;->a:Ljava/lang/String;
-
-    .line 10
-    .line 11
-    iput-boolean p2, p0, LJf/a;->b:Z
-
-    .line 12
-    .line 13
-    const-wide/16 p1, -0x1
-
-    .line 14
-    .line 15
-    iput-wide p1, p0, LJf/a;->d:J
-
-    .line 16
-    .line 17
     return-void
 .end method
 
 
 # virtual methods
-.method public abstract a()J
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
+.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
+    .locals 2
 
     .line 1
-    iget-object v0, p0, LJf/a;->a:Ljava/lang/String;
+    const-string v0, "$name"
 
     .line 2
     .line 3
+    iget-object v1, p0, LJf/a;->a:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    invoke-static {v1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    new-instance v0, Ljava/lang/Thread;
+
+    .line 9
+    .line 10
+    invoke-direct {v0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    iget-boolean p1, p0, LJf/a;->b:Z
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, p1}, Ljava/lang/Thread;->setDaemon(Z)V
+
+    .line 16
+    .line 17
+    .line 18
     return-object v0
 .end method

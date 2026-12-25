@@ -1,6 +1,6 @@
 .class public final synthetic Lio/sentry/android/replay/capture/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -17,13 +17,13 @@
 
 .field public final synthetic e:Lio/sentry/android/replay/t;
 
-.field public final synthetic f:LOe/l;
+.field public final synthetic f:LQe/l;
 
 .field public final synthetic g:Lio/sentry/android/replay/capture/f;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lio/sentry/android/replay/capture/i;JLjava/util/Date;Lio/sentry/protocol/t;Lio/sentry/android/replay/t;LNe/d;)V
+.method public synthetic constructor <init>(Lio/sentry/android/replay/capture/i;JLjava/util/Date;Lio/sentry/protocol/t;Lio/sentry/android/replay/t;LPe/d;)V
     .locals 1
 
     .line 1
@@ -43,14 +43,14 @@
 
     iput-object p6, p0, Lio/sentry/android/replay/capture/g;->e:Lio/sentry/android/replay/t;
 
-    check-cast p7, LOe/l;
+    check-cast p7, LQe/l;
 
-    iput-object p7, p0, Lio/sentry/android/replay/capture/g;->f:LOe/l;
+    iput-object p7, p0, Lio/sentry/android/replay/capture/g;->f:LQe/l;
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lio/sentry/android/replay/capture/r;JLjava/util/Date;Lio/sentry/protocol/t;Lio/sentry/android/replay/t;LNe/d;)V
+.method public synthetic constructor <init>(Lio/sentry/android/replay/capture/r;JLjava/util/Date;Lio/sentry/protocol/t;Lio/sentry/android/replay/t;LPe/d;)V
     .locals 1
 
     .line 2
@@ -70,9 +70,9 @@
 
     iput-object p6, p0, Lio/sentry/android/replay/capture/g;->e:Lio/sentry/android/replay/t;
 
-    check-cast p7, LOe/l;
+    check-cast p7, LQe/l;
 
-    iput-object p7, p0, Lio/sentry/android/replay/capture/g;->f:LOe/l;
+    iput-object p7, p0, Lio/sentry/android/replay/capture/g;->f:LQe/l;
 
     return-void
 .end method
@@ -111,7 +111,7 @@
 
     .line 14
     .line 15
-    invoke-static {v5, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 16
     .line 17
@@ -160,11 +160,11 @@
     move-result-object v0
 
     .line 40
-    iget-object v1, p0, Lio/sentry/android/replay/capture/g;->f:LOe/l;
+    iget-object v1, p0, Lio/sentry/android/replay/capture/g;->f:LQe/l;
 
     .line 41
     .line 42
-    invoke-interface {v1, v0}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v1, v0}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 43
     .line 44
@@ -192,7 +192,7 @@
 
     .line 54
     .line 55
-    invoke-static {v5, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 56
     .line 57
@@ -241,11 +241,11 @@
     move-result-object v0
 
     .line 80
-    iget-object v1, p0, Lio/sentry/android/replay/capture/g;->f:LOe/l;
+    iget-object v1, p0, Lio/sentry/android/replay/capture/g;->f:LQe/l;
 
     .line 81
     .line 82
-    invoke-interface {v1, v0}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v1, v0}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 83
     .line 84

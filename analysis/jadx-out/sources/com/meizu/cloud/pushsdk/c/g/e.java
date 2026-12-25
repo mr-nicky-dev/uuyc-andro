@@ -1,5 +1,6 @@
 package com.meizu.cloud.pushsdk.c.g;
 
+import Z.AbstractC0945a;
 import com.netease.ntunisdk.base.utils.HashUtil;
 import java.io.EOFException;
 import java.io.IOException;
@@ -11,29 +12,28 @@ import java.lang.reflect.Field;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.util.Arrays;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class e implements Serializable, Comparable<e> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    static final char[] f26803a = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'};
+    static final char[] f26032a = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'};
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final e f26804b = a(new byte[0]);
+    public static final e f26033b = a(new byte[0]);
     private static final long serialVersionUID = 1;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    final byte[] f26805c;
+    final byte[] f26034c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    transient int f26806d;
+    transient int f26035d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    transient String f26807e;
+    transient String f26036e;
 
     public e(byte[] bArr) {
-        this.f26805c = bArr;
+        this.f26034c = bArr;
     }
 
     private void readObject(ObjectInputStream objectInputStream) throws IOException {
@@ -41,7 +41,7 @@ public class e implements Serializable, Comparable<e> {
         try {
             Field declaredField = e.class.getDeclaredField("c");
             declaredField.setAccessible(true);
-            declaredField.set(this, eVarA.f26805c);
+            declaredField.set(this, eVarA.f26034c);
         } catch (IllegalAccessException unused) {
             throw new AssertionError();
         } catch (NoSuchFieldException unused2) {
@@ -50,12 +50,12 @@ public class e implements Serializable, Comparable<e> {
     }
 
     private void writeObject(ObjectOutputStream objectOutputStream) throws IOException {
-        objectOutputStream.writeInt(this.f26805c.length);
-        objectOutputStream.write(this.f26805c);
+        objectOutputStream.writeInt(this.f26034c.length);
+        objectOutputStream.write(this.f26034c);
     }
 
-    public byte a(int i10) {
-        return this.f26805c[i10];
+    public byte a(int i7) {
+        return this.f26034c[i7];
     }
 
     public e b() {
@@ -63,21 +63,21 @@ public class e implements Serializable, Comparable<e> {
     }
 
     public String c() {
-        byte[] bArr = this.f26805c;
+        byte[] bArr = this.f26034c;
         char[] cArr = new char[bArr.length * 2];
-        int i10 = 0;
+        int i7 = 0;
         for (byte b4 : bArr) {
-            int i11 = i10 + 1;
-            char[] cArr2 = f26803a;
-            cArr[i10] = cArr2[(b4 >> 4) & 15];
-            i10 += 2;
-            cArr[i11] = cArr2[b4 & 15];
+            int i10 = i7 + 1;
+            char[] cArr2 = f26032a;
+            cArr[i7] = cArr2[(b4 >> 4) & 15];
+            i7 += 2;
+            cArr[i10] = cArr2[b4 & 15];
         }
         return new String(cArr);
     }
 
     public int d() {
-        return this.f26805c.length;
+        return this.f26034c.length;
     }
 
     public boolean equals(Object obj) {
@@ -87,7 +87,7 @@ public class e implements Serializable, Comparable<e> {
         if (obj instanceof e) {
             e eVar = (e) obj;
             int iD = eVar.d();
-            byte[] bArr = this.f26805c;
+            byte[] bArr = this.f26034c;
             if (iD == bArr.length && eVar.a(0, bArr, 0, bArr.length)) {
                 return true;
             }
@@ -96,12 +96,12 @@ public class e implements Serializable, Comparable<e> {
     }
 
     public int hashCode() {
-        int i10 = this.f26806d;
-        if (i10 != 0) {
-            return i10;
+        int i7 = this.f26035d;
+        if (i7 != 0) {
+            return i7;
         }
-        int iHashCode = Arrays.hashCode(this.f26805c);
-        this.f26806d = iHashCode;
+        int iHashCode = Arrays.hashCode(this.f26034c);
+        this.f26035d = iHashCode;
         return iHashCode;
     }
 
@@ -109,7 +109,7 @@ public class e implements Serializable, Comparable<e> {
         int length;
         String strC;
         String str;
-        byte[] bArr = this.f26805c;
+        byte[] bArr = this.f26034c;
         if (bArr.length == 0) {
             return "ByteString[size=0]";
         }
@@ -122,12 +122,12 @@ public class e implements Serializable, Comparable<e> {
             strC = b().c();
             str = " md5=";
         }
-        return c0.e(length, "ByteString[size=", str, strC, "]");
+        return AbstractC0945a.j(length, "ByteString[size=", str, strC, "]");
     }
 
     private e b(String str) {
         try {
-            return a(MessageDigest.getInstance(str).digest(this.f26805c));
+            return a(MessageDigest.getInstance(str).digest(this.f26034c));
         } catch (NoSuchAlgorithmException e5) {
             throw new AssertionError(e5);
         }
@@ -139,9 +139,9 @@ public class e implements Serializable, Comparable<e> {
         int iD = d();
         int iD2 = eVar.d();
         int iMin = Math.min(iD, iD2);
-        for (int i10 = 0; i10 < iMin; i10++) {
-            int iA = a(i10) & 255;
-            int iA2 = eVar.a(i10) & 255;
+        for (int i7 = 0; i7 < iMin; i7++) {
+            int iA = a(i7) & 255;
+            int iA2 = eVar.a(i7) & 255;
             if (iA != iA2) {
                 return iA < iA2 ? -1 : 1;
             }
@@ -152,21 +152,21 @@ public class e implements Serializable, Comparable<e> {
         return iD < iD2 ? -1 : 1;
     }
 
-    public static e a(InputStream inputStream, int i10) throws IOException {
+    public static e a(InputStream inputStream, int i7) throws IOException {
         if (inputStream == null) {
             throw new IllegalArgumentException("in == null");
         }
-        if (i10 < 0) {
-            throw new IllegalArgumentException(p109h8.e.i(i10, "byteCount < 0: "));
+        if (i7 < 0) {
+            throw new IllegalArgumentException(p112h8.e.i(i7, "byteCount < 0: "));
         }
-        byte[] bArr = new byte[i10];
-        int i11 = 0;
-        while (i11 < i10) {
-            int i12 = inputStream.read(bArr, i11, i10 - i11);
-            if (i12 == -1) {
+        byte[] bArr = new byte[i7];
+        int i10 = 0;
+        while (i10 < i7) {
+            int i11 = inputStream.read(bArr, i10, i7 - i10);
+            if (i11 == -1) {
                 throw new EOFException();
             }
-            i11 += i12;
+            i10 += i11;
         }
         return new e(bArr);
     }
@@ -175,8 +175,8 @@ public class e implements Serializable, Comparable<e> {
         if (str == null) {
             throw new IllegalArgumentException("s == null");
         }
-        e eVar = new e(str.getBytes(o.f26833a));
-        eVar.f26807e = str;
+        e eVar = new e(str.getBytes(o.f26062a));
+        eVar.f26036e = str;
         return eVar;
     }
 
@@ -188,22 +188,22 @@ public class e implements Serializable, Comparable<e> {
     }
 
     public String a() {
-        String str = this.f26807e;
+        String str = this.f26036e;
         if (str != null) {
             return str;
         }
-        String str2 = new String(this.f26805c, o.f26833a);
-        this.f26807e = str2;
+        String str2 = new String(this.f26034c, o.f26062a);
+        this.f26036e = str2;
         return str2;
     }
 
     public void a(b bVar) {
-        byte[] bArr = this.f26805c;
+        byte[] bArr = this.f26034c;
         bVar.c(bArr, 0, bArr.length);
     }
 
-    public boolean a(int i10, byte[] bArr, int i11, int i12) {
-        byte[] bArr2 = this.f26805c;
-        return i10 <= bArr2.length - i12 && i11 <= bArr.length - i12 && o.a(bArr2, i10, bArr, i11, i12);
+    public boolean a(int i7, byte[] bArr, int i10, int i11) {
+        byte[] bArr2 = this.f26034c;
+        return i7 <= bArr2.length - i11 && i10 <= bArr.length - i11 && o.a(bArr2, i7, bArr, i10, i11);
     }
 }

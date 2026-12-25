@@ -1,17 +1,30 @@
 .class public abstract Lr/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method public static a()I
+.method public static a(Landroid/graphics/drawable/Drawable;)V
     .locals 1
 
     .line 1
-    const v0, 0x7f040127
+    instance-of v0, p0, Landroid/graphics/drawable/AnimatedVectorDrawable;
 
     .line 2
     .line 3
+    if-eqz v0, :cond_0
+
     .line 4
-    return v0
+    .line 5
+    check-cast p0, Landroid/graphics/drawable/AnimatedVectorDrawable;
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Landroid/graphics/drawable/AnimatedVectorDrawable;->start()V
+
+    .line 8
+    .line 9
+    .line 10
+    :cond_0
+    return-void
 .end method

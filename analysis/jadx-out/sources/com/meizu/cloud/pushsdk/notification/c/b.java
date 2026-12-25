@@ -22,31 +22,31 @@ import java.util.concurrent.ConcurrentHashMap;
 public class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static Field f27053a;
+    private static Field f26282a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static Field f27054b;
+    private static Field f26283b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static Field f27055c;
+    private static Field f26284c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static final Object f27056d = new Object();
+    private static final Object f26285d = new Object();
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static final Map<String, Set<String>> f27057e = new ConcurrentHashMap();
+    private static final Map<String, Set<String>> f26286e = new ConcurrentHashMap();
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static Map<String, Uri> f27058f;
+    private static Map<String, Uri> f26287f;
 
     static {
         try {
-            f27053a = Notification.class.getDeclaredField("mFlymeNotification");
+            f26282a = Notification.class.getDeclaredField("mFlymeNotification");
             Field declaredField = Class.forName("android.app.NotificationExt").getDeclaredField("internalApp");
-            f27054b = declaredField;
+            f26283b = declaredField;
             declaredField.setAccessible(true);
             Field declaredField2 = Notification.class.getDeclaredField("replyIntent");
-            f27055c = declaredField2;
+            f26284c = declaredField2;
             declaredField2.setAccessible(true);
         } catch (ClassNotFoundException e5) {
             e5.printStackTrace();
@@ -56,7 +56,7 @@ public class b {
     }
 
     public static void a(Notification notification, PendingIntent pendingIntent) {
-        Field field = f27055c;
+        Field field = f26284c;
         if (field != null) {
             try {
                 field.set(notification, pendingIntent);
@@ -70,38 +70,38 @@ public class b {
         if (context == null || TextUtils.isEmpty(str) || RingtoneManager.getActualDefaultRingtoneUri(context, 2) == null) {
             return null;
         }
-        if (f27058f == null) {
+        if (f26287f == null) {
             b(context);
         }
-        Map<String, Uri> map = f27058f;
+        Map<String, Uri> map = f26287f;
         if (map != null && map.size() != 0) {
-            return f27058f.get(str.toLowerCase());
+            return f26287f.get(str.toLowerCase());
         }
         return null;
     }
 
-    public static void c(Context context, String str, int i10) {
-        Set<String> set = f27057e.get(str);
+    public static void c(Context context, String str, int i7) {
+        Set<String> set = f26286e.get(str);
         if (set != null) {
-            set.remove(String.valueOf(i10));
-            DebugLogger.i("NotificationUtils", "remove notifyId " + i10);
+            set.remove(String.valueOf(i7));
+            DebugLogger.i("NotificationUtils", "remove notifyId " + i7);
         }
     }
 
     public static void a(Notification notification, boolean z) {
-        Field field = f27053a;
-        if (field == null || f27054b == null) {
+        Field field = f26282a;
+        if (field == null || f26283b == null) {
             return;
         }
         try {
-            f27054b.set(field.get(notification), Integer.valueOf(z ? 1 : 0));
+            f26283b.set(field.get(notification), Integer.valueOf(z ? 1 : 0));
         } catch (IllegalAccessException e5) {
             DebugLogger.e("NotificationUtils", "setInternalApp error " + e5.getMessage());
         }
     }
 
     private static synchronized void b(Context context) {
-        if (f27058f != null) {
+        if (f26287f != null) {
             return;
         }
         Cursor cursor = null;
@@ -116,12 +116,12 @@ public class b {
                     }
                     return;
                 }
-                f27058f = new HashMap(cursor.getCount());
+                f26287f = new HashMap(cursor.getCount());
                 for (boolean zMoveToFirst = cursor.moveToFirst(); zMoveToFirst; zMoveToFirst = cursor.moveToNext()) {
                     String string = cursor.getString(1);
                     Uri uriWithAppendedId = ContentUris.withAppendedId(Uri.parse(cursor.getString(2)), cursor.getLong(0));
                     if (!TextUtils.isEmpty(string) && uriWithAppendedId != null) {
-                        f27058f.put(string.toLowerCase(), uriWithAppendedId);
+                        f26287f.put(string.toLowerCase(), uriWithAppendedId);
                     }
                 }
             } catch (Exception e5) {
@@ -145,23 +145,23 @@ public class b {
         }
     }
 
-    public static void b(Context context, String str, int i10) {
-        Map<String, Set<String>> map = f27057e;
+    public static void b(Context context, String str, int i7) {
+        Map<String, Set<String>> map = f26286e;
         Set<String> set = map.get(str);
-        DebugLogger.i("NotificationUtils", "store notifyId " + i10);
+        DebugLogger.i("NotificationUtils", "store notifyId " + i7);
         if (set != null) {
-            set.add(String.valueOf(i10));
+            set.add(String.valueOf(i7));
             return;
         }
         HashSet hashSet = new HashSet();
-        hashSet.add(String.valueOf(i10));
+        hashSet.add(String.valueOf(i7));
         map.put(str, hashSet);
     }
 
     public static void a(Context context, String str) {
         Set<String> set;
         NotificationManager notificationManager = (NotificationManager) context.getSystemService(RemoteMessageConst.NOTIFICATION);
-        if (notificationManager == null || TextUtils.isEmpty(str) || (set = f27057e.get(str)) == null) {
+        if (notificationManager == null || TextUtils.isEmpty(str) || (set = f26286e.get(str)) == null) {
             return;
         }
         for (String str2 : set) {
@@ -171,27 +171,27 @@ public class b {
         set.clear();
     }
 
-    public static void a(Context context, String str, int i10) {
+    public static void a(Context context, String str, int i7) {
         NotificationManager notificationManager = (NotificationManager) context.getSystemService(RemoteMessageConst.NOTIFICATION);
         if (notificationManager != null) {
-            DebugLogger.i("NotificationUtils", "clear clearNotification notifyId " + i10);
-            notificationManager.cancel(i10);
-            Set<String> set = f27057e.get(str);
+            DebugLogger.i("NotificationUtils", "clear clearNotification notifyId " + i7);
+            notificationManager.cancel(i7);
+            Set<String> set = f26286e.get(str);
             if (set != null) {
-                set.remove(String.valueOf(i10));
+                set.remove(String.valueOf(i7));
             }
         }
     }
 
     public static boolean a(Context context, String str, String str2) {
-        synchronized (f27056d) {
+        synchronized (f26285d) {
             try {
                 if (TextUtils.isEmpty(str2)) {
                     return false;
                 }
-                int i10 = com.meizu.cloud.pushsdk.util.b.i(context, str, str2);
-                DebugLogger.e("NotificationUtils", "removeNotifyKey " + str2 + " notifyId " + i10);
-                c(context, str, i10);
+                int i7 = com.meizu.cloud.pushsdk.util.b.i(context, str, str2);
+                DebugLogger.e("NotificationUtils", "removeNotifyKey " + str2 + " notifyId " + i7);
+                c(context, str, i7);
                 return com.meizu.cloud.pushsdk.util.b.j(context, str, str2);
             } catch (Throwable th) {
                 throw th;

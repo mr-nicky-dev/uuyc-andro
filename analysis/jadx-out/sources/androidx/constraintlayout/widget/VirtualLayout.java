@@ -4,15 +4,15 @@ import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewParent;
-import p018b2.l;
-import p076f2.q;
+import p019b2.l;
+import p078f2.q;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class VirtualLayout extends ConstraintHelper {
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public boolean f18769i;
+    public boolean f19309i;
     public boolean j;
 
     @Override // androidx.constraintlayout.widget.ConstraintHelper
@@ -24,12 +24,12 @@ public abstract class VirtualLayout extends ConstraintHelper {
     public void i(AttributeSet attributeSet) {
         super.i(attributeSet);
         if (attributeSet != null) {
-            TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, q.f35216b);
+            TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, q.f34272b);
             int indexCount = typedArrayObtainStyledAttributes.getIndexCount();
-            for (int i10 = 0; i10 < indexCount; i10++) {
-                int index = typedArrayObtainStyledAttributes.getIndex(i10);
+            for (int i7 = 0; i7 < indexCount; i7++) {
+                int index = typedArrayObtainStyledAttributes.getIndex(i7);
                 if (index == 6) {
-                    this.f18769i = true;
+                    this.f19309i = true;
                 } else if (index == 22) {
                     this.j = true;
                 }
@@ -41,16 +41,16 @@ public abstract class VirtualLayout extends ConstraintHelper {
     @Override // androidx.constraintlayout.widget.ConstraintHelper, android.view.View
     public void onAttachedToWindow() {
         super.onAttachedToWindow();
-        if (this.f18769i || this.j) {
+        if (this.f19309i || this.j) {
             ViewParent parent = getParent();
             if (parent instanceof ConstraintLayout) {
                 ConstraintLayout constraintLayout = (ConstraintLayout) parent;
                 int visibility = getVisibility();
                 float elevation = getElevation();
-                for (int i10 = 0; i10 < this.f18740b; i10++) {
-                    View viewB = constraintLayout.b(this.f18739a[i10]);
+                for (int i7 = 0; i7 < this.f19280b; i7++) {
+                    View viewB = constraintLayout.b(this.f19279a[i7]);
                     if (viewB != null) {
-                        if (this.f18769i) {
+                        if (this.f19309i) {
                             viewB.setVisibility(visibility);
                         }
                         if (this.j && elevation > 0.0f) {
@@ -69,11 +69,11 @@ public abstract class VirtualLayout extends ConstraintHelper {
     }
 
     @Override // android.view.View
-    public void setVisibility(int i10) {
-        super.setVisibility(i10);
+    public void setVisibility(int i7) {
+        super.setVisibility(i7);
         d();
     }
 
-    public void n(l lVar, int i10, int i11) {
+    public void n(l lVar, int i7, int i10) {
     }
 }

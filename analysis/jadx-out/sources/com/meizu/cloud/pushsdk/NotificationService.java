@@ -1,5 +1,6 @@
 package com.meizu.cloud.pushsdk;
 
+import Z.AbstractC0945a;
 import android.app.IntentService;
 import android.content.Context;
 import android.content.Intent;
@@ -10,13 +11,12 @@ import com.meizu.cloud.pushinternal.DebugLogger;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 import com.meizu.cloud.pushsdk.util.d;
 import java.util.List;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class NotificationService extends IntentService {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final /* synthetic */ int f26483a = 0;
+    public static final /* synthetic */ int f25712a = 0;
 
     public NotificationService() {
         super("NotificationService");
@@ -61,7 +61,7 @@ public class NotificationService extends IntentService {
                 a(intent);
             }
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("onHandleIntent error "), "NotificationService");
+            AbstractC0945a.y(e5, new StringBuilder("onHandleIntent error "), "NotificationService");
         }
     }
 
@@ -87,11 +87,11 @@ public class NotificationService extends IntentService {
             d.a(this, intent, "reflectReceiver startservice", 2003);
             intent.setClassName(getPackageName(), strA);
             com.meizu.cloud.pushsdk.b.b.d dVarA = com.meizu.cloud.pushsdk.b.b.a.a(strA).a((Class<?>[]) null).a(null);
-            if (!dVarA.f26545a || dVarA.f26546b == 0) {
+            if (!dVarA.f25774a || dVarA.f25775b == 0) {
                 return;
             }
             DebugLogger.i("NotificationService", "Reflect MzPushReceiver true");
-            com.meizu.cloud.pushsdk.b.b.a.a(dVarA.f26546b).a("onReceive", Context.class, Intent.class).a(dVarA.f26546b, getApplicationContext(), intent);
+            com.meizu.cloud.pushsdk.b.b.a.a(dVarA.f25775b).a("onReceive", Context.class, Intent.class).a(dVarA.f25775b, getApplicationContext(), intent);
         } catch (Exception e5) {
             DebugLogger.i("NotificationService", "reflect e: " + e5);
             d.a(this, intent, e5.getMessage(), 2004);

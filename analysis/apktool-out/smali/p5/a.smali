@@ -1,12 +1,12 @@
 .class public abstract Lp5/a;
-.super LO4/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lm5/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final j:[I
+.field public static final a:[I
 
-.field public static final k:[B
+.field public static final b:[B
 
 
 # direct methods
@@ -27,7 +27,7 @@
     .line 6
     .line 7
     .line 8
-    sput-object v0, Lp5/a;->j:[I
+    sput-object v0, Lp5/a;->a:[I
 
     .line 9
     .line 10
@@ -44,7 +44,7 @@
     .line 15
     .line 16
     .line 17
-    sput-object v0, Lp5/a;->k:[B
+    sput-object v0, Lp5/a;->b:[B
 
     .line 18
     .line 19

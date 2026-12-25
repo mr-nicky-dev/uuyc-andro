@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/W;
@@ -121,7 +121,7 @@
 
     .line 46
     .line 47
-    invoke-static {p1, v0}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 48
     .line 49
@@ -255,7 +255,7 @@
 
     .line 4
     .line 5
-    invoke-static {v1}, LU3/f;->b0(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v1}, Landroid/support/v4/media/session/f;->z0(Ljava/io/File;)Ljava/lang/String;
 
     .line 6
     .line 7
@@ -287,7 +287,7 @@
 
     .line 17
     .line 18
-    invoke-interface {v0, v2, v3, v1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v0, v2, v3, v1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 19
     .line 20
@@ -437,7 +437,7 @@
 
     .line 83
     .line 84
-    invoke-interface {v0, v4, v5, v1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v0, v4, v5, v1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 85
     .line 86

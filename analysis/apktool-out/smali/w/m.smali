@@ -1,30 +1,67 @@
-.class public final Lw/m;
-.super Lw/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public Lw/m;
+.super Lw/k;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public final a()Ljava/lang/Object;
+.method public a()Ljava/lang/Object;
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lw/j;->a:Ljava/lang/Object;
+    iget-object v0, p0, Lw/k;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
-    instance-of v1, v0, Landroid/hardware/camera2/params/OutputConfiguration;
+    instance-of v1, v0, Lw/l;
 
     .line 4
     .line 5
-    invoke-static {v1}, Lde/e;->g(Z)V
+    invoke-static {v1}, LD5/h;->p(Z)V
 
     .line 6
     .line 7
     .line 8
+    check-cast v0, Lw/l;
+
+    .line 9
+    .line 10
+    iget-object v0, v0, Lw/l;->a:Landroid/hardware/camera2/params/OutputConfiguration;
+
+    .line 11
+    .line 12
     return-object v0
 .end method
 
-.method public final d(J)V
+.method public final b()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return-object v0
+.end method
+
+.method public d(J)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lw/k;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Lw/l;
+
+    .line 4
+    .line 5
+    iput-wide p1, v0, Lw/l;->b:J
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final f(Ljava/lang/String;)V
     .locals 1
 
     .line 1
@@ -40,74 +77,10 @@
 
     .line 6
     .line 7
-    invoke-virtual {v0, p1, p2}, Landroid/hardware/camera2/params/OutputConfiguration;->setDynamicRangeProfile(J)V
+    invoke-virtual {v0, p1}, Landroid/hardware/camera2/params/OutputConfiguration;->setPhysicalCameraId(Ljava/lang/String;)V
 
     .line 8
     .line 9
     .line 10
-    return-void
-.end method
-
-.method public final e(I)V
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Lw/m;->a()Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    check-cast v0, Landroid/hardware/camera2/params/OutputConfiguration;
-
-    .line 6
-    .line 7
-    invoke-virtual {v0, p1}, Landroid/hardware/camera2/params/OutputConfiguration;->setMirrorMode(I)V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public final g(J)V
-    .locals 2
-
-    .line 1
-    const-wide/16 v0, -0x1
-
-    .line 2
-    .line 3
-    cmp-long v0, p1, v0
-
-    .line 4
-    .line 5
-    if-nez v0, :cond_0
-
-    .line 6
-    .line 7
-    return-void
-
-    .line 8
-    :cond_0
-    invoke-virtual {p0}, Lw/m;->a()Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v0
-
-    .line 12
-    check-cast v0, Landroid/hardware/camera2/params/OutputConfiguration;
-
-    .line 13
-    .line 14
-    invoke-virtual {v0, p1, p2}, Landroid/hardware/camera2/params/OutputConfiguration;->setStreamUseCase(J)V
-
-    .line 15
-    .line 16
-    .line 17
     return-void
 .end method

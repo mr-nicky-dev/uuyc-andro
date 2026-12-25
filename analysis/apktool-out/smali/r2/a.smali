@@ -1,12 +1,12 @@
 .class public final Lr2/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public a:Z
 
-.field public b:Lsd/j;
+.field public b:LI4/c;
 
 .field public c:Landroid/os/CancellationSignal;
 
@@ -55,7 +55,7 @@
 
     .line 14
     .line 15
-    iget-object v0, p0, Lr2/a;->b:Lsd/j;
+    iget-object v0, p0, Lr2/a;->b:LI4/c;
 
     .line 16
     .line 17
@@ -76,7 +76,7 @@
     .line 22
     .line 23
     :try_start_1
-    iget-object v0, v0, Lsd/j;->b:Ljava/lang/Object;
+    iget-object v0, v0, LI4/c;->b:Ljava/lang/Object;
 
     .line 24
     .line 25

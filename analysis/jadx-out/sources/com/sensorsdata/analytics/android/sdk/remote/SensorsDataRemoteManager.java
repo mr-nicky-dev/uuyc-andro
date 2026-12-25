@@ -19,7 +19,7 @@ import com.sensorsdata.analytics.android.sdk.util.Dispatcher;
 import java.security.SecureRandom;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SensorsDataRemoteManager extends BaseSensorsDataSDKRemoteManager {
     private static final String SHARED_PREF_REQUEST_TIME = "sensorsdata.request.time";
@@ -30,7 +30,7 @@ public class SensorsDataRemoteManager extends BaseSensorsDataSDKRemoteManager {
     private final SAStoreManager mStorageManager;
 
     /* JADX INFO: renamed from: com.sensorsdata.analytics.android.sdk.remote.SensorsDataRemoteManager$4, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static /* synthetic */ class AnonymousClass4 {
         static final /* synthetic */ int[] $SwitchMap$com$sensorsdata$analytics$android$sdk$remote$BaseSensorsDataSDKRemoteManager$RandomTimeType;
 
@@ -90,11 +90,11 @@ public class SensorsDataRemoteManager extends BaseSensorsDataSDKRemoteManager {
                 if ((sensorsDataAPI == null || sensorsDataAPI.isNetworkRequestEnable()) && !SensorsDataRemoteManager.this.mContextManager.getInternalConfigs().saConfigOptions.isDisableSDK() && (SensorsDataRemoteManager.this.mContextManager.getInternalConfigs().isRemoteConfigEnabled || SensorsDataRemoteManager.this.mContextManager.getInternalConfigs().saConfigOptions.isEnableEncrypt())) {
                     SensorsDataRemoteManager.this.requestRemoteConfig(z, new HttpCallback.StringCallback() { // from class: com.sensorsdata.analytics.android.sdk.remote.SensorsDataRemoteManager.2.1
                         @Override // com.sensorsdata.analytics.android.sdk.network.HttpCallback
-                        public void onFailure(int i10, String str) {
-                            if (i10 == 304 || i10 == 404) {
+                        public void onFailure(int i7, String str) {
+                            if (i7 == 304 || i7 == 404) {
                                 SensorsDataRemoteManager.this.resetPullSDKConfigTimer();
                             }
-                            SALog.i(SensorsDataRemoteManager.TAG, "Remote request failed,responseCode is " + i10 + ",errorMessage is " + str);
+                            SALog.i(SensorsDataRemoteManager.TAG, "Remote request failed,responseCode is " + i7 + ",errorMessage is " + str);
                         }
 
                         @Override // com.sensorsdata.analytics.android.sdk.network.HttpCallback
@@ -200,10 +200,10 @@ public class SensorsDataRemoteManager extends BaseSensorsDataSDKRemoteManager {
             SALog.i(TAG, "disableDefaultRemoteConfig is true");
             return;
         }
-        int i10 = AnonymousClass4.$SwitchMap$com$sensorsdata$analytics$android$sdk$remote$BaseSensorsDataSDKRemoteManager$RandomTimeType[randomTimeType.ordinal()];
-        if (i10 == 1) {
+        int i7 = AnonymousClass4.$SwitchMap$com$sensorsdata$analytics$android$sdk$remote$BaseSensorsDataSDKRemoteManager$RandomTimeType[randomTimeType.ordinal()];
+        if (i7 == 1) {
             writeRemoteRequestRandomTime();
-        } else if (i10 == 2) {
+        } else if (i7 == 2) {
             cleanRemoteRequestRandomTime();
         }
         Dispatcher.getInstance().post(new Runnable() { // from class: com.sensorsdata.analytics.android.sdk.remote.SensorsDataRemoteManager.1

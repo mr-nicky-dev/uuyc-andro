@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/push/CpcDiskInfoChanged$Data;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -20,7 +20,7 @@
     }
 .end annotation
 
-.annotation runtime Lwf/h;
+.annotation runtime Lyf/h;
 .end annotation
 
 
@@ -48,7 +48,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/remote/streamer/push/CpcDiskInfoChanged$Data$Companion;-><init>(LOe/f;)V
+    invoke-direct {v0, v1}, Lcom/remote/streamer/push/CpcDiskInfoChanged$Data$Companion;-><init>(LQe/f;)V
 
     .line 5
     .line 6
@@ -68,12 +68,12 @@
 
     const/4 v1, 0x3
 
-    invoke-direct {p0, v0, v0, v1, v0}, Lcom/remote/streamer/push/CpcDiskInfoChanged$Data;-><init>(Ljava/lang/String;Ljava/lang/String;ILOe/f;)V
+    invoke-direct {p0, v0, v0, v1, v0}, Lcom/remote/streamer/push/CpcDiskInfoChanged$Data;-><init>(Ljava/lang/String;Ljava/lang/String;ILQe/f;)V
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(ILjava/lang/String;Ljava/lang/String;LAf/e0;)V
+.method public synthetic constructor <init>(ILjava/lang/String;Ljava/lang/String;LCf/e0;)V
     .locals 1
 
     .line 2
@@ -122,7 +122,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/String;ILOe/f;)V
+.method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/String;ILQe/f;)V
     .locals 1
 
     and-int/lit8 p4, p3, 0x1
@@ -202,11 +202,11 @@
     return-void
 .end method
 
-.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/CpcDiskInfoChanged$Data;Lzf/b;Lyf/g;)V
+.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/CpcDiskInfoChanged$Data;LBf/b;LAf/g;)V
     .locals 3
 
     .line 1
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 2
     .line 3
@@ -231,7 +231,7 @@
     .line 11
     .line 12
     :goto_0
-    sget-object v0, LAf/i0;->a:LAf/i0;
+    sget-object v0, LCf/i0;->a:LCf/i0;
 
     .line 13
     .line 14
@@ -242,13 +242,13 @@
     const/4 v2, 0x0
 
     .line 17
-    invoke-interface {p1, p2, v2, v0, v1}, Lzf/b;->p(Lyf/g;ILwf/b;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, v2, v0, v1}, LBf/b;->A(LAf/g;ILyf/b;Ljava/lang/Object;)V
 
     .line 18
     .line 19
     .line 20
     :cond_1
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 21
     .line 22
@@ -273,7 +273,7 @@
     .line 30
     .line 31
     :goto_1
-    sget-object v0, LAf/i0;->a:LAf/i0;
+    sget-object v0, LCf/i0;->a:LCf/i0;
 
     .line 32
     .line 33
@@ -284,7 +284,7 @@
     const/4 v1, 0x1
 
     .line 36
-    invoke-interface {p1, p2, v1, v0, p0}, Lzf/b;->p(Lyf/g;ILwf/b;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, v1, v0, p0}, LBf/b;->A(LAf/g;ILyf/b;Ljava/lang/Object;)V
 
     .line 37
     .line 38
@@ -375,7 +375,7 @@
 
     .line 16
     .line 17
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
@@ -399,7 +399,7 @@
 
     .line 27
     .line 28
-    invoke-static {v1, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 29
     .line 30

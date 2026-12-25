@@ -1,6 +1,6 @@
 .class public final La4/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ln3/f;
@@ -24,7 +24,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -33,7 +33,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -156,7 +156,7 @@
     return-void
 .end method
 
-.method public final d(LNe/d;)Ljava/lang/Object;
+.method public final d(LPe/d;)Ljava/lang/Object;
     .locals 2
 
     .line 1
@@ -164,7 +164,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -191,7 +191,7 @@
     .line 15
     .line 16
     .line 17
-    invoke-interface {p1, v1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -235,12 +235,23 @@
     move-exception v1
 
     .line 34
-    invoke-static {v0, p1}, Lio/sentry/config/a;->c(Ljava/io/Closeable;Ljava/lang/Throwable;)V
+    invoke-static {v0, p1}, Lio/sentry/config/a;->d(Ljava/io/Closeable;Ljava/lang/Throwable;)V
 
     .line 35
     .line 36
     .line 37
     throw v1
+.end method
+
+.method public final e()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, La4/c;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
 .end method
 
 .method public final execute()J
@@ -259,29 +270,7 @@
     throw v0
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, La4/c;->a:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    return-object v0
-.end method
-
-.method public final v()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, La4/c;->a:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    return-object v0
-.end method
-
-.method public final w(Ln3/e;)V
+.method public final g(Ln3/e;)V
     .locals 2
 
     .line 1
@@ -318,16 +307,16 @@
     move-result-object v1
 
     .line 17
-    check-cast v1, LNe/d;
+    check-cast v1, LPe/d;
 
     .line 18
     .line 19
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 20
     .line 21
     .line 22
-    invoke-interface {v1, p1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v1, p1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 23
     .line 24
@@ -337,4 +326,15 @@
     .line 26
     :cond_0
     return-void
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, La4/c;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
 .end method

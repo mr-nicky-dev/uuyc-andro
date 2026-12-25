@@ -14,13 +14,13 @@ import com.sensorsdata.analytics.android.sdk.util.SensorsDataUtils;
 import java.util.HashMap;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PairingCodeRequestHelper {
     private static final String TAG = "SA.ParingCodeHttpRequest";
     private static final String URL_VERIFY_SUFFIX = "api/sdk/heat_maps/scanning/pairing_code";
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface IApiCallback {
         void onFailure(String str);
 
@@ -42,7 +42,7 @@ public class PairingCodeRequestHelper {
             map2.put("sensorsdata-project", uri.getQueryParameter("project"));
             new RequestHelper.Builder(HttpMethod.GET, builder.appendEncodedPath(URL_VERIFY_SUFFIX).toString()).params(map).header(map2).callback(new HttpCallback.JsonCallback() { // from class: com.sensorsdata.analytics.android.sdk.visual.view.PairingCodeRequestHelper.1
                 @Override // com.sensorsdata.analytics.android.sdk.network.HttpCallback
-                public void onFailure(int i10, String str2) {
+                public void onFailure(int i7, String str2) {
                     IApiCallback iApiCallback2 = iApiCallback;
                     if (iApiCallback2 != null) {
                         iApiCallback2.onFailure(str2);

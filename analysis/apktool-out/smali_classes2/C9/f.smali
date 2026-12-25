@@ -1,397 +1,264 @@
 .class public final synthetic LC9/f;
-.super LOe/i;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/a;
 
 
-# static fields
-.field public static final i:LC9/f;
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lcom/remote/app/ui/fragment/screen/SKAddFragment;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public synthetic constructor <init>(Lcom/remote/app/ui/fragment/screen/SKAddFragment;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, LC9/f;
+    iput p2, p0, LC9/f;->a:I
 
     .line 2
     .line 3
-    const-string v4, "inflate(Landroid/view/LayoutInflater;)Lcom/remote/app/databinding/FragmentGestureGuideFirstBinding;"
+    iput-object p1, p0, LC9/f;->b:Lcom/remote/app/ui/fragment/screen/SKAddFragment;
 
     .line 4
     .line 5
-    const/4 v5, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    const/4 v1, 0x1
-
     .line 7
-    const-class v2, LO8/l;
-
     .line 8
-    .line 9
-    const-string v3, "inflate"
-
-    .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, LOe/i;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    sput-object v0, LC9/f;->i:LC9/f;
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 9
+.method public final invoke()Ljava/lang/Object;
+    .locals 4
 
     .line 1
-    check-cast p1, Landroid/view/LayoutInflater;
+    iget v0, p0, LC9/f;->a:I
 
     .line 2
     .line 3
-    const-string v0, "p0"
+    sget-object v1, LAe/C;->a:LAe/C;
 
     .line 4
     .line 5
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object v2, p0, LC9/f;->b:Lcom/remote/app/ui/fragment/screen/SKAddFragment;
 
     .line 6
     .line 7
-    .line 8
-    const v0, 0x7f0e0051
+    packed-switch v0, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
-    .line 11
-    const/4 v1, 0x0
+    sget-object v0, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->k:Lw5/a;
 
+    .line 11
     .line 12
-    const/4 v2, 0x0
+    sget-object v0, Lfa/h;->a:LDf/s;
 
     .line 13
-    invoke-virtual {p1, v0, v2, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
-
     .line 14
+    invoke-virtual {v2}, Landroidx/fragment/app/Fragment;->getArguments()Landroid/os/Bundle;
+
     .line 15
     .line 16
-    move-result-object p1
-
     .line 17
-    const v0, 0x7f0b016e
+    move-result-object v0
 
     .line 18
-    .line 19
-    .line 20
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    const/4 v1, 0x0
 
+    .line 19
+    if-eqz v0, :cond_0
+
+    .line 20
     .line 21
+    const-string v2, "arg_key_replace"
+
     .line 22
     .line 23
-    move-result-object v1
+    invoke-virtual {v0, v2}, Landroid/os/BaseBundle;->getString(Ljava/lang/String;)Ljava/lang/String;
 
     .line 24
-    move-object v4, v1
-
     .line 25
-    check-cast v4, Landroid/widget/TextView;
-
     .line 26
+    move-result-object v0
+
     .line 27
-    if-eqz v4, :cond_0
+    goto :goto_0
 
     .line 28
+    :cond_0
+    move-object v0, v1
+
     .line 29
-    const v0, 0x7f0b0293
+    :goto_0
+    if-nez v0, :cond_1
 
     .line 30
     .line 31
-    .line 32
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    const-string v0, ""
 
+    .line 32
     .line 33
+    :cond_1
+    :try_start_0
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
     .line 34
     .line 35
-    move-result-object v1
-
     .line 36
-    check-cast v1, Landroid/widget/TextView;
+    move-result v2
 
     .line 37
-    .line 38
-    if-eqz v1, :cond_0
+    if-nez v2, :cond_2
 
+    .line 38
     .line 39
+    goto :goto_1
+
     .line 40
-    const v0, 0x7f0b0294
+    :cond_2
+    sget-object v2, Lfa/h;->a:LDf/s;
 
     .line 41
     .line 42
-    .line 43
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 43
     .line 44
     .line 45
-    .line 46
-    move-result-object v1
+    sget-object v3, LWc/c;->Companion:LWc/b;
 
+    .line 46
     .line 47
-    check-cast v1, Landroid/widget/TextView;
+    invoke-virtual {v3}, LWc/b;->serializer()Lyf/b;
 
     .line 48
     .line 49
-    if-eqz v1, :cond_0
-
     .line 50
+    move-result-object v3
+
     .line 51
-    const v0, 0x7f0b0295
+    invoke-static {v3}, LY4/b;->A(Lyf/b;)Lyf/b;
 
     .line 52
     .line 53
     .line 54
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    move-result-object v3
 
     .line 55
+    check-cast v3, Lyf/a;
+
     .line 56
     .line 57
-    move-result-object v1
+    invoke-virtual {v2, v3, v0}, LDf/c;->b(Lyf/a;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 58
-    check-cast v1, Landroid/widget/TextView;
-
     .line 59
     .line 60
-    if-eqz v1, :cond_0
+    move-result-object v1
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 61
+    goto :goto_1
+
     .line 62
-    const v0, 0x7f0b02a0
+    :catch_0
+    move-exception v2
 
     .line 63
+    const-string v3, "JsonIO"
+
     .line 64
     .line 65
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {v3, v0, v2}, Ltb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 66
     .line 67
     .line 68
-    move-result-object v1
+    :goto_1
+    check-cast v1, LWc/c;
 
     .line 69
-    move-object v5, v1
-
     .line 70
-    check-cast v5, Landroid/widget/TextView;
+    return-object v1
 
     .line 71
+    :pswitch_0
+    sget-object v0, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->k:Lw5/a;
+
     .line 72
-    if-eqz v5, :cond_0
-
     .line 73
-    .line 74
-    const v0, 0x7f0b02ca
+    invoke-virtual {v2}, Landroidx/fragment/app/Fragment;->requireParentFragment()Landroidx/fragment/app/Fragment;
 
+    .line 74
     .line 75
     .line 76
+    move-result-object v0
+
     .line 77
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    const-string v1, "requireParentFragment(...)"
 
     .line 78
     .line 79
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 80
-    move-result-object v1
-
     .line 81
-    move-object v6, v1
-
     .line 82
-    check-cast v6, Landroidx/constraintlayout/widget/Guideline;
+    return-object v0
 
     .line 83
-    .line 84
-    if-eqz v6, :cond_0
+    :pswitch_1
+    iget-object v0, v2, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->i:Ljava/util/ArrayList;
 
+    .line 84
     .line 85
+    return-object v0
+
     .line 86
-    const v0, 0x7f0b0371
+    :pswitch_2
+    sget-object v0, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->k:Lw5/a;
 
     .line 87
     .line 88
-    .line 89
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-virtual {v2}, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->v()V
 
+    .line 89
     .line 90
     .line 91
+    return-object v1
+
     .line 92
-    move-result-object v1
+    :pswitch_3
+    sget-object v0, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->k:Lw5/a;
 
     .line 93
-    check-cast v1, Lcom/airbnb/lottie/LottieAnimationView;
-
     .line 94
-    .line 95
-    if-eqz v1, :cond_0
+    invoke-virtual {v2}, Lcom/remote/app/ui/fragment/screen/SKAddFragment;->x()V
 
+    .line 95
     .line 96
     .line 97
-    const v0, 0x7f0b0372
+    return-object v1
 
     .line 98
+    nop
+
     .line 99
-    .line 100
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
-
-    .line 101
-    .line 102
-    .line 103
-    move-result-object v1
-
-    .line 104
-    check-cast v1, Lcom/airbnb/lottie/LottieAnimationView;
-
-    .line 105
-    .line 106
-    if-eqz v1, :cond_0
-
-    .line 107
-    .line 108
-    const v0, 0x7f0b0373
-
-    .line 109
-    .line 110
-    .line 111
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
-
-    .line 112
-    .line 113
-    .line 114
-    move-result-object v1
-
-    .line 115
-    check-cast v1, Lcom/airbnb/lottie/LottieAnimationView;
-
-    .line 116
-    .line 117
-    if-eqz v1, :cond_0
-
-    .line 118
-    .line 119
-    const v0, 0x7f0b0651
-
-    .line 120
-    .line 121
-    .line 122
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
-
-    .line 123
-    .line 124
-    .line 125
-    move-result-object v7
-
-    .line 126
-    if-eqz v7, :cond_0
-
-    .line 127
-    .line 128
-    const v0, 0x7f0b0652
-
-    .line 129
-    .line 130
-    .line 131
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
-
-    .line 132
-    .line 133
-    .line 134
-    move-result-object v1
-
-    .line 135
-    if-eqz v1, :cond_0
-
-    .line 136
-    .line 137
-    const v0, 0x7f0b0653
-
-    .line 138
-    .line 139
-    .line 140
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
-
-    .line 141
-    .line 142
-    .line 143
-    move-result-object v8
-
-    .line 144
-    if-eqz v8, :cond_0
-
-    .line 145
-    .line 146
-    new-instance v2, LO8/l;
-
-    .line 147
-    .line 148
-    move-object v3, p1
-
-    .line 149
-    check-cast v3, Landroidx/constraintlayout/widget/ConstraintLayout;
-
-    .line 150
-    .line 151
-    invoke-direct/range {v2 .. v8}, LO8/l;-><init>(Landroidx/constraintlayout/widget/ConstraintLayout;Landroid/widget/TextView;Landroid/widget/TextView;Landroidx/constraintlayout/widget/Guideline;Landroid/view/View;Landroid/view/View;)V
-
-    .line 152
-    .line 153
-    .line 154
-    return-object v2
-
-    .line 155
-    :cond_0
-    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
-    .line 156
-    .line 157
-    .line 158
-    move-result-object p1
-
-    .line 159
-    invoke-virtual {p1, v0}, Landroid/content/res/Resources;->getResourceName(I)Ljava/lang/String;
-
-    .line 160
-    .line 161
-    .line 162
-    move-result-object p1
-
-    .line 163
-    new-instance v0, Ljava/lang/NullPointerException;
-
-    .line 164
-    .line 165
-    const-string v1, "Missing required view with ID: "
-
-    .line 166
-    .line 167
-    invoke-virtual {v1, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 168
-    .line 169
-    .line 170
-    move-result-object p1
-
-    .line 171
-    invoke-direct {v0, p1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
-
-    .line 172
-    .line 173
-    .line 174
-    throw v0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

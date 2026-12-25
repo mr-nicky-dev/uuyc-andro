@@ -18,7 +18,7 @@ import java.util.List;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class Identities {
     public static final String ANDROID_ID = "$identity_android_id";
@@ -35,7 +35,7 @@ public class Identities {
     private JSONObject mUnbindIdentities;
 
     /* JADX INFO: renamed from: com.sensorsdata.analytics.android.sdk.useridentity.Identities$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static /* synthetic */ class AnonymousClass1 {
         static final /* synthetic */ int[] $SwitchMap$com$sensorsdata$analytics$android$sdk$useridentity$Identities$SpecialID;
         static final /* synthetic */ int[] $SwitchMap$com$sensorsdata$analytics$android$sdk$useridentity$Identities$State;
@@ -72,7 +72,7 @@ public class Identities {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Local {
         public static String getIdentitiesFromLocal() {
             try {
@@ -108,14 +108,14 @@ public class Identities {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum SpecialID {
         ANONYMOUS_ID,
         ANDROID_ID,
         ANDROID_UUID
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum State {
         LOGIN_KEY,
         REMOVE_KEYID,
@@ -268,12 +268,12 @@ public class Identities {
     }
 
     public JSONObject getIdentities(State state) {
-        int i10 = AnonymousClass1.$SwitchMap$com$sensorsdata$analytics$android$sdk$useridentity$Identities$State[state.ordinal()];
-        if (i10 == 1) {
+        int i7 = AnonymousClass1.$SwitchMap$com$sensorsdata$analytics$android$sdk$useridentity$Identities$State[state.ordinal()];
+        if (i7 == 1) {
             return this.mLoginIdentities;
         }
-        if (i10 != 2) {
-            if (i10 != 3) {
+        if (i7 != 2) {
+            if (i7 != 3) {
                 return null;
             }
             JSONObject jSONObject = this.mIdentities;
@@ -388,12 +388,12 @@ public class Identities {
     }
 
     public void updateSpecialIDKeyAndValue(SpecialID specialID, String str) throws JSONException {
-        int i10 = AnonymousClass1.$SwitchMap$com$sensorsdata$analytics$android$sdk$useridentity$Identities$SpecialID[specialID.ordinal()];
-        if (i10 == 1) {
+        int i7 = AnonymousClass1.$SwitchMap$com$sensorsdata$analytics$android$sdk$useridentity$Identities$SpecialID[specialID.ordinal()];
+        if (i7 == 1) {
             this.mIdentities.put(ANONYMOUS_ID, str);
-        } else if (i10 == 2) {
+        } else if (i7 == 2) {
             this.mIdentities.put(ANDROID_ID, str);
-        } else if (i10 == 3) {
+        } else if (i7 == 3) {
             this.mIdentities.put(ANDROID_UUID, str);
         }
         saveIdentities();

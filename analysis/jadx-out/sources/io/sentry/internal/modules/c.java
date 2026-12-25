@@ -1,5 +1,6 @@
 package io.sentry.internal.modules;
 
+import Ye.k;
 import io.sentry.S;
 import io.sentry.U1;
 import java.net.URL;
@@ -10,26 +11,26 @@ import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class c extends d {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final Pattern f38816e;
+    public final Pattern f39105e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final Pattern f38817f;
+    public final Pattern f39106f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final ClassLoader f38818g;
+    public final ClassLoader f39107g;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public c(S s10) {
         super(s10);
         ClassLoader classLoader = c.class.getClassLoader();
-        this.f38816e = Pattern.compile(".*/(.+)!/META-INF/MANIFEST.MF");
-        this.f38817f = Pattern.compile("(.*?)-(\\d+\\.\\d+.*).jar");
-        this.f38818g = Of.d.p(classLoader);
+        this.f39105e = Pattern.compile(".*/(.+)!/META-INF/MANIFEST.MF");
+        this.f39106f = Pattern.compile("(.*?)-(\\d+\\.\\d+.*).jar");
+        this.f39107g = k.i(classLoader);
     }
 
     @Override // io.sentry.internal.modules.d
@@ -37,13 +38,13 @@ public final class c extends d {
         HashMap map = new HashMap();
         ArrayList<b> arrayList = new ArrayList();
         try {
-            Enumeration<URL> resources = this.f38818g.getResources("META-INF/MANIFEST.MF");
+            Enumeration<URL> resources = this.f39107g.getResources("META-INF/MANIFEST.MF");
             while (resources.hasMoreElements()) {
-                Matcher matcher = this.f38816e.matcher(resources.nextElement().toString());
+                Matcher matcher = this.f39105e.matcher(resources.nextElement().toString());
                 b bVar = null;
                 String strGroup = (matcher.matches() && matcher.groupCount() == 1) ? matcher.group(1) : null;
                 if (strGroup != null) {
-                    Matcher matcher2 = this.f38817f.matcher(strGroup);
+                    Matcher matcher2 = this.f39106f.matcher(strGroup);
                     if (matcher2.matches() && matcher2.groupCount() == 2) {
                         bVar = new b(matcher2.group(1), matcher2.group(2));
                     }
@@ -53,10 +54,10 @@ public final class c extends d {
                 }
             }
         } catch (Throwable th) {
-            this.f38820a.h(U1.ERROR, "Unable to detect modules via manifest files.", th);
+            this.f39109a.f(U1.ERROR, "Unable to detect modules via manifest files.", th);
         }
         for (b bVar2 : arrayList) {
-            map.put(bVar2.f38814a, bVar2.f38815b);
+            map.put(bVar2.f39103a, bVar2.f39104b);
         }
         return map;
     }

@@ -1,51 +1,51 @@
 package com.google.protobuf;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import java.io.IOException;
 import java.io.Serializable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class X0 extends AbstractC1492a2 implements Q2 {
+public final class X0 extends AbstractC1284a2 implements Q2 {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final X0 f24638e = new X0();
+    public static final X0 f23870e = new X0();
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static final V0 f24639f = new V0();
+    public static final V0 f23871f = new V0();
     private static final long serialVersionUID = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f24640a;
+    public int f23872a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public volatile Serializable f24641b;
+    public volatile Serializable f23873b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f24642c = false;
+    public boolean f23874c = false;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public byte f24643d = -1;
+    public byte f23875d = -1;
 
     public X0() {
-        this.f24641b = "";
-        this.f24641b = "";
+        this.f23873b = "";
+        this.f23873b = "";
     }
 
     public final String e() {
-        Serializable serializable = this.f24641b;
+        Serializable serializable = this.f23873b;
         if (serializable instanceof String) {
             return (String) serializable;
         }
-        AbstractC1559o abstractC1559o = (AbstractC1559o) serializable;
-        String strR = abstractC1559o.r();
-        if (abstractC1559o.m()) {
-            this.f24641b = strR;
+        AbstractC1351o abstractC1351o = (AbstractC1351o) serializable;
+        String strQ = abstractC1351o.q();
+        if (abstractC1351o.l()) {
+            this.f23873b = strQ;
         }
-        return strR;
+        return strQ;
     }
 
-    @Override // com.google.protobuf.AbstractC1499c
+    @Override // com.google.protobuf.AbstractC1291c
     public final boolean equals(Object obj) {
         if (obj == this) {
             return true;
@@ -58,33 +58,33 @@ public final class X0 extends AbstractC1492a2 implements Q2 {
             return false;
         }
         if ((!g() || e().equals(x10.e())) && f() == x10.f()) {
-            return (!f() || this.f24642c == x10.f24642c) && this.unknownFields.equals(x10.unknownFields);
+            return (!f() || this.f23874c == x10.f23874c) && this.unknownFields.equals(x10.unknownFields);
         }
         return false;
     }
 
     public final boolean f() {
-        return (this.f24640a & 2) != 0;
+        return (this.f23872a & 2) != 0;
     }
 
     public final boolean g() {
-        return (this.f24640a & 1) != 0;
+        return (this.f23872a & 1) != 0;
     }
 
     @Override // com.google.protobuf.P2, com.google.protobuf.Q2
     public final L2 getDefaultInstanceForType() {
-        return f24638e;
+        return f23870e;
     }
 
     @Override // com.google.protobuf.O2
     public final int getSerializedSize() {
-        int i10 = this.memoizedSize;
-        if (i10 != -1) {
-            return i10;
+        int i7 = this.memoizedSize;
+        if (i7 != -1) {
+            return i7;
         }
-        int iComputeStringSize = (this.f24640a & 1) != 0 ? AbstractC1492a2.computeStringSize(1, this.f24641b) : 0;
-        if ((this.f24640a & 2) != 0) {
-            iComputeStringSize += AbstractC1596w.r(2);
+        int iComputeStringSize = (this.f23872a & 1) != 0 ? AbstractC1284a2.computeStringSize(1, this.f23873b) : 0;
+        if ((this.f23872a & 2) != 0) {
+            iComputeStringSize += AbstractC1388w.r(2);
         }
         int serializedSize = this.unknownFields.getSerializedSize() + iComputeStringSize;
         this.memoizedSize = serializedSize;
@@ -99,7 +99,7 @@ public final class X0 extends AbstractC1492a2 implements Q2 {
     @Override // com.google.protobuf.O2, com.google.protobuf.L2
     /* JADX INFO: renamed from: h, reason: merged with bridge method [inline-methods] */
     public final W0 toBuilder() {
-        if (this == f24638e) {
+        if (this == f23870e) {
             return new W0();
         }
         W0 w4 = new W0();
@@ -107,34 +107,34 @@ public final class X0 extends AbstractC1492a2 implements Q2 {
         return w4;
     }
 
-    @Override // com.google.protobuf.AbstractC1499c
+    @Override // com.google.protobuf.AbstractC1291c
     public final int hashCode() {
-        int i10 = this.memoizedHashCode;
-        if (i10 != 0) {
-            return i10;
+        int i7 = this.memoizedHashCode;
+        if (i7 != 0) {
+            return i7;
         }
-        int iHashCode = Z0.f24684Q.hashCode() + 779;
+        int iHashCode = Z0.f23916Q.hashCode() + 779;
         if (g()) {
-            iHashCode = AbstractC0978a.d(iHashCode, 37, 1, 53) + e().hashCode();
+            iHashCode = AbstractC0945a.e(iHashCode, 37, 1, 53) + e().hashCode();
         }
         if (f()) {
-            iHashCode = AbstractC0978a.d(iHashCode, 37, 2, 53) + AbstractC1542k2.b(this.f24642c);
+            iHashCode = AbstractC0945a.e(iHashCode, 37, 2, 53) + AbstractC1334k2.b(this.f23874c);
         }
         int iHashCode2 = this.unknownFields.hashCode() + (iHashCode * 29);
         this.memoizedHashCode = iHashCode2;
         return iHashCode2;
     }
 
-    @Override // com.google.protobuf.AbstractC1492a2
+    @Override // com.google.protobuf.AbstractC1284a2
     public final Y1 internalGetFieldAccessorTable() {
-        Y1 y6 = Z0.f24685R;
+        Y1 y6 = Z0.f23917R;
         y6.c(X0.class, W0.class);
         return y6;
     }
 
     @Override // com.google.protobuf.P2
     public final boolean isInitialized() {
-        byte b4 = this.f24643d;
+        byte b4 = this.f23875d;
         if (b4 == 1) {
             return true;
         }
@@ -142,47 +142,47 @@ public final class X0 extends AbstractC1492a2 implements Q2 {
             return false;
         }
         if (!g()) {
-            this.f24643d = (byte) 0;
+            this.f23875d = (byte) 0;
             return false;
         }
         if (f()) {
-            this.f24643d = (byte) 1;
+            this.f23875d = (byte) 1;
             return true;
         }
-        this.f24643d = (byte) 0;
+        this.f23875d = (byte) 0;
         return false;
     }
 
     @Override // com.google.protobuf.O2, com.google.protobuf.L2
     public final K2 newBuilderForType() {
-        return f24638e.toBuilder();
+        return f23870e.toBuilder();
     }
 
-    @Override // com.google.protobuf.AbstractC1492a2
+    @Override // com.google.protobuf.AbstractC1284a2
     public final Object newInstance(Z1 z2) {
         return new X0();
     }
 
     @Override // com.google.protobuf.O2
-    public final void writeTo(AbstractC1596w abstractC1596w) throws IOException {
-        if ((this.f24640a & 1) != 0) {
-            AbstractC1492a2.writeString(abstractC1596w, 1, this.f24641b);
+    public final void writeTo(AbstractC1388w abstractC1388w) throws IOException {
+        if ((this.f23872a & 1) != 0) {
+            AbstractC1284a2.writeString(abstractC1388w, 1, this.f23873b);
         }
-        if ((this.f24640a & 2) != 0) {
-            abstractC1596w.K(2, this.f24642c);
+        if ((this.f23872a & 2) != 0) {
+            abstractC1388w.K(2, this.f23874c);
         }
-        this.unknownFields.writeTo(abstractC1596w);
+        this.unknownFields.writeTo(abstractC1388w);
     }
 
     @Override // com.google.protobuf.O2, com.google.protobuf.L2
     public final N2 newBuilderForType() {
-        return f24638e.toBuilder();
+        return f23870e.toBuilder();
     }
 
-    @Override // com.google.protobuf.AbstractC1492a2
+    @Override // com.google.protobuf.AbstractC1284a2
     public final K2 newBuilderForType(O1 o5) {
         W0 w4 = new W0(o5);
-        w4.f24628b = "";
+        w4.f23860b = "";
         return w4;
     }
 }

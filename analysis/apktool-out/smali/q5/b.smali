@@ -1,6 +1,6 @@
 .class public final Lq5/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -118,7 +118,7 @@
     move-exception p0
 
     .line 36
-    invoke-static {p0}, LO4/c;->P(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Landroidx/leanback/widget/f0;->h(Ljava/lang/Throwable;)V
 
     .line 37
     .line 38

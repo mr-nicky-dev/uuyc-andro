@@ -1,15 +1,16 @@
 package com.game.platform.code;
 
-import Fe.a;
-import Oe.f;
-import Oe.k;
+import F.h;
+import He.a;
+import Qe.f;
+import Qe.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class BarcodeWriteException extends BarcodeException {
     private final ErrorCode errorCode;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum ErrorCode {
         UNKNOWN,
         NULL_INPUT,
@@ -20,7 +21,7 @@ public final class BarcodeWriteException extends BarcodeException {
         INVALID_HANDLE,
         INTERNAL_ERROR;
 
-        private static final /* synthetic */ a $ENTRIES = D5.a.A(values());
+        private static final /* synthetic */ a $ENTRIES = h.t(values());
 
         public static a getEntries() {
             return $ENTRIES;
@@ -39,7 +40,7 @@ public final class BarcodeWriteException extends BarcodeException {
         return this.errorCode;
     }
 
-    public /* synthetic */ BarcodeWriteException(String str, ErrorCode errorCode, Throwable th, int i10, f fVar) {
-        this(str, (i10 & 2) != 0 ? ErrorCode.UNKNOWN : errorCode, (i10 & 4) != 0 ? null : th);
+    public /* synthetic */ BarcodeWriteException(String str, ErrorCode errorCode, Throwable th, int i7, f fVar) {
+        this(str, (i7 & 2) != 0 ? ErrorCode.UNKNOWN : errorCode, (i7 & 4) != 0 ? null : th);
     }
 }

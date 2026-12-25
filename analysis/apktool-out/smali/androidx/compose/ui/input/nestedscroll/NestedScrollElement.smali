@@ -1,6 +1,6 @@
 .class final Landroidx/compose/ui/input/nestedscroll/NestedScrollElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -95,7 +95,7 @@
 
     .line 12
     .line 13
-    invoke-static {v0, v2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v2}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 14
     .line 15
@@ -119,7 +119,7 @@
 
     .line 23
     .line 24
-    invoke-static {p1, v0}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1, v0}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 25
     .line 26
@@ -294,24 +294,24 @@
 
     .line 47
     .line 48
-    new-instance v1, LD3/a;
+    new-instance v1, LBg/t;
 
     .line 49
     .line 50
-    const/16 v2, 0x11
+    const/16 v2, 0x13
 
     .line 51
     .line 52
-    invoke-direct {v1, v2, p1}, LD3/a;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p1}, LBg/t;-><init>(ILjava/lang/Object;)V
 
     .line 53
     .line 54
     .line 55
-    iput-object v1, v0, Lj1/d;->c:LOe/l;
+    iput-object v1, v0, Lj1/d;->c:LQe/l;
 
     .line 56
     .line 57
-    invoke-virtual {p1}, LS0/o;->G0()Lef/B;
+    invoke-virtual {p1}, LS0/o;->G0()Lgf/B;
 
     .line 58
     .line 59
@@ -319,7 +319,7 @@
     move-result-object p1
 
     .line 61
-    iput-object p1, v0, Lj1/d;->d:Lef/B;
+    iput-object p1, v0, Lj1/d;->d:Lgf/B;
 
     .line 62
     .line 63

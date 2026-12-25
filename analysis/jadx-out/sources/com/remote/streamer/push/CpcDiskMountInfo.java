@@ -1,16 +1,16 @@
 package com.remote.streamer.push;
 
 import A0.AbstractC0055b;
-import Af.e0;
-import Oe.f;
-import Oe.k;
-import Z.AbstractC0978a;
-import p286u.AbstractC2594p;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.e0;
+import Qe.f;
+import Qe.k;
+import Z.AbstractC0945a;
+import p287u.AbstractC2552p;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class CpcDiskMountInfo extends PushMsg {
@@ -18,7 +18,7 @@ public final class CpcDiskMountInfo extends PushMsg {
     public static final Companion Companion = new Companion(null);
     private final Data data;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -32,7 +32,7 @@ public final class CpcDiskMountInfo extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class Data {
         public static final int $stable = 0;
@@ -44,7 +44,7 @@ public final class CpcDiskMountInfo extends PushMsg {
         private final int result;
         private final int type;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -62,50 +62,50 @@ public final class CpcDiskMountInfo extends PushMsg {
             this((String) null, (String) null, 0, 0, (String) null, (String) null, 63, (f) null);
         }
 
-        public static /* synthetic */ Data copy$default(Data data, String str, String str2, int i10, int i11, String str3, String str4, int i12, Object obj) {
-            if ((i12 & 1) != 0) {
+        public static /* synthetic */ Data copy$default(Data data, String str, String str2, int i7, int i10, String str3, String str4, int i11, Object obj) {
+            if ((i11 & 1) != 0) {
                 str = data.diskId;
             }
-            if ((i12 & 2) != 0) {
+            if ((i11 & 2) != 0) {
                 str2 = data.name;
             }
-            if ((i12 & 4) != 0) {
-                i10 = data.type;
+            if ((i11 & 4) != 0) {
+                i7 = data.type;
             }
-            if ((i12 & 8) != 0) {
-                i11 = data.result;
+            if ((i11 & 8) != 0) {
+                i10 = data.result;
             }
-            if ((i12 & 16) != 0) {
+            if ((i11 & 16) != 0) {
                 str3 = data.deviceId;
             }
-            if ((i12 & 32) != 0) {
+            if ((i11 & 32) != 0) {
                 str4 = data.msg;
             }
             String str5 = str3;
             String str6 = str4;
-            return data.copy(str, str2, i10, i11, str5, str6);
+            return data.copy(str, str2, i7, i10, str5, str6);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, p371zf.b bVar, g gVar) {
-            if (bVar.g(gVar) || !k.a(data.diskId, "")) {
-                bVar.m(gVar, 0, data.diskId);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, Bf.b bVar, g gVar) {
+            if (bVar.p(gVar) || !k.a(data.diskId, "")) {
+                bVar.k(gVar, 0, data.diskId);
             }
-            if (bVar.g(gVar) || !k.a(data.name, "")) {
-                bVar.m(gVar, 1, data.name);
+            if (bVar.p(gVar) || !k.a(data.name, "")) {
+                bVar.k(gVar, 1, data.name);
             }
-            if (bVar.g(gVar) || data.type != 0) {
-                bVar.w(2, data.type, gVar);
+            if (bVar.p(gVar) || data.type != 0) {
+                bVar.C(2, data.type, gVar);
             }
-            if (bVar.g(gVar) || data.result != 0) {
-                bVar.w(3, data.result, gVar);
+            if (bVar.p(gVar) || data.result != 0) {
+                bVar.C(3, data.result, gVar);
             }
-            if (bVar.g(gVar) || !k.a(data.deviceId, "")) {
-                bVar.m(gVar, 4, data.deviceId);
+            if (bVar.p(gVar) || !k.a(data.deviceId, "")) {
+                bVar.k(gVar, 4, data.deviceId);
             }
-            if (!bVar.g(gVar) && k.a(data.msg, "")) {
+            if (!bVar.p(gVar) && k.a(data.msg, "")) {
                 return;
             }
-            bVar.m(gVar, 5, data.msg);
+            bVar.k(gVar, 5, data.msg);
         }
 
         public final String component1() {
@@ -132,12 +132,12 @@ public final class CpcDiskMountInfo extends PushMsg {
             return this.msg;
         }
 
-        public final Data copy(String str, String str2, int i10, int i11, String str3, String str4) {
+        public final Data copy(String str, String str2, int i7, int i10, String str3, String str4) {
             k.e(str, "diskId");
             k.e(str2, "name");
             k.e(str3, "deviceId");
             k.e(str4, "msg");
-            return new Data(str, str2, i10, i11, str3, str4);
+            return new Data(str, str2, i7, i10, str3, str4);
         }
 
         public boolean equals(Object obj) {
@@ -182,63 +182,63 @@ public final class CpcDiskMountInfo extends PushMsg {
         public String toString() {
             String str = this.diskId;
             String str2 = this.name;
-            int i10 = this.type;
-            int i11 = this.result;
+            int i7 = this.type;
+            int i10 = this.result;
             String str3 = this.deviceId;
             String str4 = this.msg;
-            StringBuilder sbI = AbstractC2594p.i("Data(diskId=", str, ", name=", str2, ", type=");
-            H.b.w(sbI, i10, ", result=", i11, ", deviceId=");
-            return AbstractC0978a.o(sbI, str3, ", msg=", str4, ")");
+            StringBuilder sbI = AbstractC2552p.i("Data(diskId=", str, ", name=", str2, ", type=");
+            H.b.w(sbI, i7, ", result=", i10, ", deviceId=");
+            return AbstractC0945a.o(sbI, str3, ", msg=", str4, ")");
         }
 
-        public /* synthetic */ Data(int i10, String str, String str2, int i11, int i12, String str3, String str4, e0 e0Var) {
-            if ((i10 & 1) == 0) {
+        public /* synthetic */ Data(int i7, String str, String str2, int i10, int i11, String str3, String str4, e0 e0Var) {
+            if ((i7 & 1) == 0) {
                 this.diskId = "";
             } else {
                 this.diskId = str;
             }
-            if ((i10 & 2) == 0) {
+            if ((i7 & 2) == 0) {
                 this.name = "";
             } else {
                 this.name = str2;
             }
-            if ((i10 & 4) == 0) {
+            if ((i7 & 4) == 0) {
                 this.type = 0;
             } else {
-                this.type = i11;
+                this.type = i10;
             }
-            if ((i10 & 8) == 0) {
+            if ((i7 & 8) == 0) {
                 this.result = 0;
             } else {
-                this.result = i12;
+                this.result = i11;
             }
-            if ((i10 & 16) == 0) {
+            if ((i7 & 16) == 0) {
                 this.deviceId = "";
             } else {
                 this.deviceId = str3;
             }
-            if ((i10 & 32) == 0) {
+            if ((i7 & 32) == 0) {
                 this.msg = "";
             } else {
                 this.msg = str4;
             }
         }
 
-        public Data(String str, String str2, int i10, int i11, String str3, String str4) {
+        public Data(String str, String str2, int i7, int i10, String str3, String str4) {
             k.e(str, "diskId");
             k.e(str2, "name");
             k.e(str3, "deviceId");
             k.e(str4, "msg");
             this.diskId = str;
             this.name = str2;
-            this.type = i10;
-            this.result = i11;
+            this.type = i7;
+            this.result = i10;
             this.deviceId = str3;
             this.msg = str4;
         }
 
-        public /* synthetic */ Data(String str, String str2, int i10, int i11, String str3, String str4, int i12, f fVar) {
-            this((i12 & 1) != 0 ? "" : str, (i12 & 2) != 0 ? "" : str2, (i12 & 4) != 0 ? 0 : i10, (i12 & 8) != 0 ? 0 : i11, (i12 & 16) != 0 ? "" : str3, (i12 & 32) != 0 ? "" : str4);
+        public /* synthetic */ Data(String str, String str2, int i7, int i10, String str3, String str4, int i11, f fVar) {
+            this((i11 & 1) != 0 ? "" : str, (i11 & 2) != 0 ? "" : str2, (i11 & 4) != 0 ? 0 : i7, (i11 & 8) != 0 ? 0 : i10, (i11 & 16) != 0 ? "" : str3, (i11 & 32) != 0 ? "" : str4);
         }
 
         public static /* synthetic */ void getDeviceId$annotations() {
@@ -265,21 +265,21 @@ public final class CpcDiskMountInfo extends PushMsg {
         this((Data) null, 1, (f) (0 == true ? 1 : 0));
     }
 
-    public static /* synthetic */ CpcDiskMountInfo copy$default(CpcDiskMountInfo cpcDiskMountInfo, Data data, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ CpcDiskMountInfo copy$default(CpcDiskMountInfo cpcDiskMountInfo, Data data, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             data = cpcDiskMountInfo.data;
         }
         return cpcDiskMountInfo.copy(data);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(CpcDiskMountInfo cpcDiskMountInfo, p371zf.b bVar, g gVar) {
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(CpcDiskMountInfo cpcDiskMountInfo, Bf.b bVar, g gVar) {
         PushMsg.write$Self(cpcDiskMountInfo, bVar, gVar);
-        if (!bVar.g(gVar)) {
+        if (!bVar.p(gVar)) {
             if (k.a(cpcDiskMountInfo.data, new Data((String) null, (String) null, 0, 0, (String) null, (String) null, 63, (f) null))) {
                 return;
             }
         }
-        bVar.D(gVar, 0, CpcDiskMountInfo$Data$$serializer.INSTANCE, cpcDiskMountInfo.data);
+        bVar.r(gVar, 0, CpcDiskMountInfo$Data$$serializer.INSTANCE, cpcDiskMountInfo.data);
     }
 
     public final Data component1() {
@@ -310,9 +310,9 @@ public final class CpcDiskMountInfo extends PushMsg {
         return "CpcDiskMountInfo(data=" + this.data + ")";
     }
 
-    public /* synthetic */ CpcDiskMountInfo(int i10, Data data, e0 e0Var) {
-        super(i10, e0Var);
-        if ((i10 & 1) != 0) {
+    public /* synthetic */ CpcDiskMountInfo(int i7, Data data, e0 e0Var) {
+        super(i7, e0Var);
+        if ((i7 & 1) != 0) {
             this.data = data;
             return;
         }
@@ -326,8 +326,8 @@ public final class CpcDiskMountInfo extends PushMsg {
         this.data = data;
     }
 
-    public /* synthetic */ CpcDiskMountInfo(Data data, int i10, f fVar) {
-        if ((i10 & 1) != 0) {
+    public /* synthetic */ CpcDiskMountInfo(Data data, int i7, f fVar) {
+        if ((i7 & 1) != 0) {
             data = new Data((String) null, (String) null, 0, 0, (String) null, (String) null, 63, (f) null);
         }
         this(data);

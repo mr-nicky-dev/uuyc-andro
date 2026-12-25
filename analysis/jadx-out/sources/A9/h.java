@@ -1,115 +1,121 @@
 package A9;
 
-import F0.G;
+import Ae.C;
+import com.remote.app.ui.fragment.screen.toolbar.ToolbarSelectorFragment;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class h implements G {
+public final /* synthetic */ class h implements Pe.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f1282a;
+    public final /* synthetic */ int f1286a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Zd.a f1283b;
+    public final /* synthetic */ Pe.a f1287b;
 
-    public /* synthetic */ h(Zd.a aVar, int i10) {
-        this.f1282a = i10;
-        this.f1283b = aVar;
+    public /* synthetic */ h(int i7, Pe.a aVar) {
+        this.f1286a = i7;
+        this.f1287b = aVar;
     }
 
-    @Override // F0.G
-    public final void a() {
-        switch (this.f1282a) {
+    @Override // Pe.a
+    public final Object invoke() {
+        int i7 = this.f1286a;
+        C c10 = C.f1672a;
+        Pe.a aVar = this.f1287b;
+        switch (i7) {
             case 0:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 1:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 2:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 3:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 4:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 5:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 6:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 7:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 8:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 9:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 10:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 11:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 12:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 13:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 14:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 15:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 16:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 17:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 18:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 19:
-                this.f1283b.h();
+                int i10 = ToolbarSelectorFragment.j;
+                aVar.invoke();
                 break;
             case 20:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 21:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 22:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 23:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 24:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 25:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 26:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 27:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             case 28:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
             default:
-                this.f1283b.h();
+                aVar.invoke();
                 break;
         }
+        return c10;
     }
 }

@@ -1,24 +1,25 @@
 .class public final LVb/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Lha/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:Lye/p;
+.field public final a:F
 
-.field public final b:J
+.field public final b:F
 
-.field public c:I
+.field public final c:F
 
-.field public final d:LF5/b;
+.field public final d:I
+
+.field public final e:I
+
+.field public final f:J
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 3
+.method public constructor <init>(FFFIIJ)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -26,181 +27,396 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, LQ8/w;
+    iput p1, p0, LVb/a;->a:F
 
     .line 5
     .line 6
-    const/16 v1, 0x1b
+    iput p2, p0, LVb/a;->b:F
 
     .line 7
     .line 8
-    invoke-direct {v0, v1}, LQ8/w;-><init>(I)V
+    iput p3, p0, LVb/a;->c:F
 
     .line 9
     .line 10
-    .line 11
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    iput p4, p0, LVb/a;->d:I
 
+    .line 11
     .line 12
+    iput p5, p0, LVb/a;->e:I
+
     .line 13
     .line 14
-    move-result-object v0
+    iput-wide p6, p0, LVb/a;->f:J
 
     .line 15
-    iput-object v0, p0, LVb/a;->a:Lye/p;
-
     .line 16
-    .line 17
-    const-wide/16 v0, 0x5dc
-
-    .line 18
-    .line 19
-    iput-wide v0, p0, LVb/a;->b:J
-
-    .line 20
-    .line 21
-    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v0
-
-    .line 25
-    new-instance v1, LF5/b;
-
-    .line 26
-    .line 27
-    const/4 v2, 0x4
-
-    .line 28
-    invoke-direct {v1, p0, v0, v2}, LF5/b;-><init>(Ljava/lang/Object;Landroid/os/Looper;I)V
-
-    .line 29
-    .line 30
-    .line 31
-    iput-object v1, p0, LVb/a;->d:LF5/b;
-
-    .line 32
-    .line 33
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(I)V
-    .locals 2
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 7
 
     .line 1
-    iget v0, p0, LVb/a;->c:I
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    if-ge v0, p1, :cond_0
+    if-ne p0, p1, :cond_0
 
+    .line 3
     .line 4
+    return v0
+
     .line 5
-    iput p1, p0, LVb/a;->c:I
+    :cond_0
+    instance-of v1, p1, LVb/a;
 
     .line 6
     .line 7
-    :cond_0
-    iget-object p1, p0, LVb/a;->d:LF5/b;
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, LVb/a;
+
+    .line 12
+    .line 13
+    iget v1, p0, LVb/a;->a:F
+
+    .line 14
+    .line 15
+    iget v3, p1, LVb/a;->a:F
+
+    .line 16
+    .line 17
+    invoke-static {v1, v3}, Ljava/lang/Float;->compare(FF)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    if-eqz v1, :cond_2
+
+    .line 22
+    .line 23
+    return v2
+
+    .line 24
+    :cond_2
+    iget v1, p0, LVb/a;->b:F
+
+    .line 25
+    .line 26
+    iget v3, p1, LVb/a;->b:F
+
+    .line 27
+    .line 28
+    invoke-static {v1, v3}, Ljava/lang/Float;->compare(FF)I
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v1
+
+    .line 32
+    if-eqz v1, :cond_3
+
+    .line 33
+    .line 34
+    return v2
+
+    .line 35
+    :cond_3
+    iget v1, p0, LVb/a;->c:F
+
+    .line 36
+    .line 37
+    iget v3, p1, LVb/a;->c:F
+
+    .line 38
+    .line 39
+    invoke-static {v1, v3}, Ljava/lang/Float;->compare(FF)I
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v1
+
+    .line 43
+    if-eqz v1, :cond_4
+
+    .line 44
+    .line 45
+    return v2
+
+    .line 46
+    :cond_4
+    iget v1, p0, LVb/a;->d:I
+
+    .line 47
+    .line 48
+    iget v3, p1, LVb/a;->d:I
+
+    .line 49
+    .line 50
+    if-eq v1, v3, :cond_5
+
+    .line 51
+    .line 52
+    return v2
+
+    .line 53
+    :cond_5
+    iget v1, p0, LVb/a;->e:I
+
+    .line 54
+    .line 55
+    iget v3, p1, LVb/a;->e:I
+
+    .line 56
+    .line 57
+    if-eq v1, v3, :cond_6
+
+    .line 58
+    .line 59
+    return v2
+
+    .line 60
+    :cond_6
+    iget-wide v3, p0, LVb/a;->f:J
+
+    .line 61
+    .line 62
+    iget-wide v5, p1, LVb/a;->f:J
+
+    .line 63
+    .line 64
+    cmp-long p1, v3, v5
+
+    .line 65
+    .line 66
+    if-eqz p1, :cond_7
+
+    .line 67
+    .line 68
+    return v2
+
+    .line 69
+    :cond_7
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    iget v0, p0, LVb/a;->a:F
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/16 v1, 0x1f
 
     .line 8
     .line 9
-    const/4 v0, 0x0
+    mul-int/2addr v0, v1
 
     .line 10
-    invoke-virtual {p1, v0}, Landroid/os/Handler;->hasMessages(I)Z
+    iget v2, p0, LVb/a;->b:F
 
     .line 11
     .line 12
+    invoke-static {v0, v2, v1}, LZ/a;->d(IFI)I
+
     .line 13
-    move-result v1
-
     .line 14
-    if-nez v1, :cond_1
-
     .line 15
+    move-result v0
+
     .line 16
-    invoke-virtual {p1, v0}, Landroid/os/Handler;->sendEmptyMessage(I)Z
+    iget v2, p0, LVb/a;->c:F
 
     .line 17
     .line 18
+    invoke-static {v0, v2, v1}, LZ/a;->d(IFI)I
+
     .line 19
-    :cond_1
-    return-void
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    iget v2, p0, LVb/a;->d:I
+
+    .line 23
+    .line 24
+    invoke-static {v2, v0, v1}, LA0/b;->b(III)I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v0
+
+    .line 28
+    iget v2, p0, LVb/a;->e:I
+
+    .line 29
+    .line 30
+    invoke-static {v2, v0, v1}, LA0/b;->b(III)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    iget-wide v1, p0, LVb/a;->f:J
+
+    .line 35
+    .line 36
+    invoke-static {v1, v2}, Ljava/lang/Long;->hashCode(J)I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v1
+
+    .line 40
+    add-int/2addr v1, v0
+
+    .line 41
+    return v1
 .end method
 
-.method public final onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
-    .locals 0
+.method public final toString()Ljava/lang/String;
+    .locals 5
 
     .line 1
-    const-string p2, "activity"
+    const-string v0, ", rssPeakMB="
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v1, ", cpuUsage="
 
     .line 4
     .line 5
-    .line 6
-    const/4 p1, 0x3
+    const-string v2, "PerfSnapshot(rssMemoryMB="
 
+    .line 6
     .line 7
-    invoke-virtual {p0, p1}, LVb/a;->a(I)V
+    iget v3, p0, LVb/a;->a:F
 
     .line 8
     .line 9
+    iget v4, p0, LVb/a;->b:F
+
     .line 10
-    return-void
-.end method
+    .line 11
+    invoke-static {v2, v3, v0, v4, v1}, LZ/a;->p(Ljava/lang/String;FLjava/lang/String;FLjava/lang/String;)Ljava/lang/StringBuilder;
 
-.method public final onActivityDestroyed(Landroid/app/Activity;)V
-    .locals 1
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
 
-    .line 1
-    const-string v0, "activity"
+    .line 15
+    iget v1, p0, LVb/a;->c:F
 
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 16
+    .line 17
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
-    .line 4
-    .line 5
-    .line 6
-    const/4 p1, 0x3
+    .line 18
+    .line 19
+    .line 20
+    const-string v1, ", threadCount="
 
-    .line 7
-    invoke-virtual {p0, p1}, LVb/a;->a(I)V
+    .line 21
+    .line 22
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
+    .line 23
+    .line 24
+    .line 25
+    iget v1, p0, LVb/a;->d:I
 
-.method public final onActivityResumed(Landroid/app/Activity;)V
-    .locals 1
+    .line 26
+    .line 27
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    .line 1
-    const-string v0, "activity"
+    .line 28
+    .line 29
+    .line 30
+    const-string v1, ", fdCount="
 
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 31
+    .line 32
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    .line 4
-    .line 5
-    .line 6
-    const/4 p1, 0x1
+    .line 33
+    .line 34
+    .line 35
+    iget v1, p0, LVb/a;->e:I
 
-    .line 7
-    invoke-virtual {p0, p1}, LVb/a;->a(I)V
+    .line 36
+    .line 37
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
-    .line 8
-    .line 9
-    .line 10
-    return-void
+    .line 38
+    .line 39
+    .line 40
+    const-string v1, ", timestamp="
+
+    .line 41
+    .line 42
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 43
+    .line 44
+    .line 45
+    iget-wide v1, p0, LVb/a;->f:J
+
+    .line 46
+    .line 47
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 48
+    .line 49
+    .line 50
+    const-string v1, ")"
+
+    .line 51
+    .line 52
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 53
+    .line 54
+    .line 55
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 56
+    .line 57
+    .line 58
+    move-result-object v0
+
+    .line 59
+    return-object v0
 .end method

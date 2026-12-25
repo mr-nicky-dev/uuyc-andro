@@ -1,25 +1,50 @@
 .class public final Lkf/l;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:I
+.field public a:LQe/v;
+
+.field public synthetic b:Ljava/lang/Object;
+
+.field public c:I
 
 
-# direct methods
-.method public constructor <init>(I)V
-    .locals 0
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lkf/l;->b:Ljava/lang/Object;
 
     .line 2
     .line 3
-    .line 4
-    iput p1, p0, Lkf/l;->a:I
+    iget p1, p0, Lkf/l;->c:I
 
+    .line 4
     .line 5
+    const/high16 v0, -0x80000000
+
     .line 6
-    return-void
+    .line 7
+    or-int/2addr p1, v0
+
+    .line 8
+    iput p1, p0, Lkf/l;->c:I
+
+    .line 9
+    .line 10
+    const/4 p1, 0x0
+
+    .line 11
+    invoke-static {p1, p1, p0}, Lkf/N;->h(LQ3/i;Lkf/h;LGe/c;)Ljava/io/Serializable;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    return-object p1
 .end method

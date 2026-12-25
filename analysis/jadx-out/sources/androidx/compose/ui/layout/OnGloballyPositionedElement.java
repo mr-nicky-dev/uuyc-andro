@@ -1,25 +1,25 @@
 package androidx.compose.ui.layout;
 
-import Ne.d;
+import Pe.d;
 import S0.o;
 import p204o1.W;
-import p236q1.AbstractC2278a0;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class OnGloballyPositionedElement extends AbstractC2278a0 {
+final class OnGloballyPositionedElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final d f18496b;
+    public final d f19035b;
 
     public OnGloballyPositionedElement(d dVar) {
-        this.f18496b = dVar;
+        this.f19035b = dVar;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
         W w4 = new W();
-        w4.f42607o = this.f18496b;
+        w4.f43005o = this.f19035b;
         return w4;
     }
 
@@ -28,17 +28,17 @@ final class OnGloballyPositionedElement extends AbstractC2278a0 {
             return true;
         }
         if (obj instanceof OnGloballyPositionedElement) {
-            return this.f18496b == ((OnGloballyPositionedElement) obj).f18496b;
+            return this.f19035b == ((OnGloballyPositionedElement) obj).f19035b;
         }
         return false;
     }
 
     public final int hashCode() {
-        return this.f18496b.hashCode();
+        return this.f19035b.hashCode();
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        ((W) oVar).f42607o = this.f18496b;
+        ((W) oVar).f43005o = this.f19035b;
     }
 }

@@ -1,10 +1,11 @@
 package androidx.biometric;
 
-import Oe.e;
-import Oe.k;
-import Oe.w;
+import F5.g;
+import Qe.e;
+import Qe.k;
+import Qe.w;
+import U3.i;
 import V2.b;
-import android.R;
 import android.app.Dialog;
 import android.content.Context;
 import android.content.DialogInterface;
@@ -21,49 +22,90 @@ import android.view.ViewGroup;
 import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.appcompat.app.AlertDialog;
-import androidx.appcompat.app.C1069g;
-import androidx.appcompat.app.C1072j;
+import androidx.appcompat.app.C1101g;
+import androidx.appcompat.app.C1104j;
 import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.G;
 import androidx.lifecycle.F;
 import androidx.lifecycle.a0;
 import androidx.lifecycle.d0;
+import com.netease.uuremote.R;
 import io.sentry.android.replay.capture.d;
-import p248r.g;
-import p254r8.a;
+import p247r.f;
+import p247r.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class FingerprintDialogFragment extends DialogFragment {
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public final Handler f18159r = new Handler(Looper.getMainLooper());
+    public final Handler f18698r = new Handler(Looper.getMainLooper());
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public final d f18160s = new d(12, this);
+    public final d f18699s = new d(12, this);
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public p248r.d f18161t;
+    public p247r.d f18700t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public int f18162u;
+    public int f18701u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public int f18163v;
+    public int f18702v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public ImageView f18164w;
+    public ImageView f18703w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public TextView f18165x;
+    public TextView f18704x;
+
+    @Override // androidx.fragment.app.DialogFragment
+    public final Dialog n(Bundle bundle) {
+        C1104j c1104j = new C1104j(requireContext());
+        this.f18700t.getClass();
+        C1101g c1101g = c1104j.f18183a;
+        c1101g.f18130d = null;
+        View viewInflate = LayoutInflater.from(c1101g.f18127a).inflate(R.layout.eo, (ViewGroup) null);
+        TextView textView = (TextView) viewInflate.findViewById(R.id.fingerprint_subtitle);
+        if (textView != null) {
+            this.f18700t.getClass();
+            if (TextUtils.isEmpty(null)) {
+                textView.setVisibility(8);
+            } else {
+                textView.setVisibility(0);
+                textView.setText((CharSequence) null);
+            }
+        }
+        TextView textView2 = (TextView) viewInflate.findViewById(R.id.fingerprint_description);
+        if (textView2 != null) {
+            this.f18700t.getClass();
+            if (TextUtils.isEmpty(null)) {
+                textView2.setVisibility(8);
+            } else {
+                textView2.setVisibility(0);
+                textView2.setText((CharSequence) null);
+            }
+        }
+        this.f18703w = (ImageView) viewInflate.findViewById(R.id.fingerprint_icon);
+        this.f18704x = (TextView) viewInflate.findViewById(R.id.fingerprint_error);
+        this.f18700t.getClass();
+        this.f18700t.getClass();
+        g gVar = new g(1, this);
+        c1101g.f18135i = null;
+        c1101g.j = gVar;
+        c1101g.f18141q = viewInflate;
+        AlertDialog alertDialogA = c1104j.a();
+        alertDialogA.setCanceledOnTouchOutside(false);
+        return alertDialogA;
+    }
 
     @Override // androidx.fragment.app.DialogFragment, android.content.DialogInterface.OnCancelListener
     public final void onCancel(DialogInterface dialogInterface) {
-        p248r.d dVar = this.f18161t;
-        if (dVar.f43919i == null) {
-            dVar.f43919i = new F();
+        p247r.d dVar = this.f18700t;
+        if (dVar.f44169i == null) {
+            dVar.f44169i = new F();
         }
-        p248r.d.A(dVar.f43919i, Boolean.TRUE);
+        p247r.d.A(dVar.f44169i, Boolean.TRUE);
     }
 
     @Override // androidx.fragment.app.DialogFragment, androidx.fragment.app.Fragment
@@ -75,84 +117,44 @@ public class FingerprintDialogFragment extends DialogFragment {
             a0 a0VarA = activity.A();
             b defaultViewModelCreationExtras = activity.getDefaultViewModelCreationExtras();
             k.e(a0VarA, "factory");
-            a aVar = new a(viewModelStore, a0VarA, defaultViewModelCreationExtras);
-            e eVarA = w.a(p248r.d.class);
+            i iVar = new i(viewModelStore, a0VarA, defaultViewModelCreationExtras);
+            e eVarA = w.a(p247r.d.class);
             String strB = eVarA.b();
             if (strB == null) {
                 throw new IllegalArgumentException("Local and anonymous classes can not be ViewModels");
             }
-            p248r.d dVar = (p248r.d) aVar.g(eVarA, "androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strB));
-            this.f18161t = dVar;
+            p247r.d dVar = (p247r.d) iVar.f(eVarA, "androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strB));
+            this.f18700t = dVar;
             if (dVar.k == null) {
                 dVar.k = new F();
             }
-            dVar.k.e(this, new p248r.e(this, 0));
-            p248r.d dVar2 = this.f18161t;
-            if (dVar2.f43920l == null) {
-                dVar2.f43920l = new F();
+            dVar.k.e(this, new f(this, 0));
+            p247r.d dVar2 = this.f18700t;
+            if (dVar2.f44170l == null) {
+                dVar2.f44170l = new F();
             }
-            dVar2.f43920l.e(this, new p248r.e(this, 1));
+            dVar2.f44170l.e(this, new f(this, 1));
         }
-        this.f18162u = w(g.a());
-        this.f18163v = w(R.attr.textColorSecondary);
+        this.f18701u = v(h.a());
+        this.f18702v = v(android.R.attr.textColorSecondary);
     }
 
     @Override // androidx.fragment.app.Fragment
     public final void onPause() {
         super.onPause();
-        this.f18159r.removeCallbacksAndMessages(null);
+        this.f18698r.removeCallbacksAndMessages(null);
     }
 
     @Override // androidx.fragment.app.Fragment
     public void onResume() {
         super.onResume();
-        p248r.d dVar = this.f18161t;
+        p247r.d dVar = this.f18700t;
         dVar.j = 0;
         dVar.z(1);
-        this.f18161t.y(getString(com.netease.uuremote.R.string.fingerprint_dialog_touch_sensor));
+        this.f18700t.y(getString(R.string.fingerprint_dialog_touch_sensor));
     }
 
-    @Override // androidx.fragment.app.DialogFragment
-    public final Dialog q(Bundle bundle) {
-        C1072j c1072j = new C1072j(requireContext());
-        this.f18161t.getClass();
-        C1069g c1069g = c1072j.f17643a;
-        c1069g.f17590d = null;
-        View viewInflate = LayoutInflater.from(c1069g.f17587a).inflate(com.netease.uuremote.R.layout.eo, (ViewGroup) null);
-        TextView textView = (TextView) viewInflate.findViewById(com.netease.uuremote.R.id.fingerprint_subtitle);
-        if (textView != null) {
-            this.f18161t.getClass();
-            if (TextUtils.isEmpty(null)) {
-                textView.setVisibility(8);
-            } else {
-                textView.setVisibility(0);
-                textView.setText((CharSequence) null);
-            }
-        }
-        TextView textView2 = (TextView) viewInflate.findViewById(com.netease.uuremote.R.id.fingerprint_description);
-        if (textView2 != null) {
-            this.f18161t.getClass();
-            if (TextUtils.isEmpty(null)) {
-                textView2.setVisibility(8);
-            } else {
-                textView2.setVisibility(0);
-                textView2.setText((CharSequence) null);
-            }
-        }
-        this.f18164w = (ImageView) viewInflate.findViewById(com.netease.uuremote.R.id.fingerprint_icon);
-        this.f18165x = (TextView) viewInflate.findViewById(com.netease.uuremote.R.id.fingerprint_error);
-        this.f18161t.getClass();
-        this.f18161t.getClass();
-        F5.g gVar = new F5.g(1, this);
-        c1069g.f17595i = null;
-        c1069g.j = gVar;
-        c1069g.f17601q = viewInflate;
-        AlertDialog alertDialogA = c1072j.a();
-        alertDialogA.setCanceledOnTouchOutside(false);
-        return alertDialogA;
-    }
-
-    public final int w(int i10) {
+    public final int v(int i7) {
         Context context = getContext();
         G activity = getActivity();
         if (context == null || activity == null) {
@@ -160,8 +162,8 @@ public class FingerprintDialogFragment extends DialogFragment {
             return 0;
         }
         TypedValue typedValue = new TypedValue();
-        context.getTheme().resolveAttribute(i10, typedValue, true);
-        TypedArray typedArrayObtainStyledAttributes = activity.obtainStyledAttributes(typedValue.data, new int[]{i10});
+        context.getTheme().resolveAttribute(i7, typedValue, true);
+        TypedArray typedArrayObtainStyledAttributes = activity.obtainStyledAttributes(typedValue.data, new int[]{i7});
         int color = typedArrayObtainStyledAttributes.getColor(0, 0);
         typedArrayObtainStyledAttributes.recycle();
         return color;

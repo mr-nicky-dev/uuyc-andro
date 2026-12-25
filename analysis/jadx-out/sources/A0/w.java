@@ -1,246 +1,537 @@
 package A0;
 
-import B.C0117k;
-import B.r0;
+import B.AbstractC0080e;
+import B.q0;
+import F0.D0;
+import G0.K;
 import android.content.Context;
+import android.content.res.Configuration;
+import android.graphics.Bitmap;
 import android.graphics.Rect;
-import android.graphics.SurfaceTexture;
+import android.hardware.camera2.CameraCaptureSession;
+import android.hardware.camera2.CaptureRequest;
+import android.text.TextUtils;
+import android.util.Log;
 import android.view.View;
-import android.view.ViewGroup;
 import android.view.inputmethod.InputMethodManager;
 import androidx.cardview.widget.CardView;
-import com.alipay.tscenter.biz.rpc.deviceFp.BugTrackMessageService;
-import com.google.android.material.bottomsheet.BottomSheetBehavior;
+import androidx.leanback.widget.AbstractC1210f0;
+import com.huawei.hms.framework.common.NetworkUtil;
 import com.netease.ntunisdk.base.ConstProp;
 import com.netease.ntunisdk.base.PadEvent;
 import com.xiaomi.mipush.sdk.Constants;
-import io.sentry.S;
+import io.sentry.EnumC2092m;
+import io.sentry.I1;
+import io.sentry.M1;
+import io.sentry.T1;
 import io.sentry.U1;
-import io.sentry.Y0;
-import java.io.BufferedInputStream;
-import java.io.File;
-import java.io.FileNotFoundException;
-import java.io.IOException;
-import java.io.Writer;
+import io.sentry.o2;
+import java.io.UnsupportedEncodingException;
 import java.lang.ref.Reference;
 import java.lang.ref.ReferenceQueue;
-import java.text.SimpleDateFormat;
+import java.net.MalformedURLException;
+import java.net.URI;
 import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Calendar;
-import java.util.Collections;
+import java.util.Date;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
 import java.util.List;
-import java.util.Properties;
+import java.util.Map;
+import java.util.concurrent.ArrayBlockingQueue;
 import java.util.concurrent.CancellationException;
 import java.util.concurrent.ConcurrentHashMap;
-import org.json.JSONObject;
-import p062e1.AbstractC1657a;
-import p062e1.C1664h;
-import p286u.AbstractC2594p;
-import p286u.H;
-import p306v2.q0;
-import p306v2.t0;
+import java.util.concurrent.atomic.AtomicLong;
+import p063e1.AbstractC1680a;
+import p063e1.C1687h;
+import p287u.AbstractC2552p;
+import p287u.C2542f;
+import p287u.S;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class w implements G.c, p306v2.r, Y0, io.sentry.internal.debugmeta.a, p151k7.c {
+public class w implements G.c, K, io.sentry.clientreport.f, p150k7.c {
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public static w f1143d;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f1145a;
+    public final /* synthetic */ int f1144a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Object f1146b;
+    public Object f1145b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Object f1147c;
+    public Object f1146c;
 
-    public /* synthetic */ w(int i10, Object obj, Object obj2) {
-        this.f1145a = i10;
-        this.f1146b = obj;
-        this.f1147c = obj2;
+    public /* synthetic */ w(int i7, Object obj, Object obj2) {
+        this.f1144a = i7;
+        this.f1145b = obj;
+        this.f1146c = obj2;
     }
 
-    /* JADX WARN: Code duplicated, block: B:33:0x00cc  */
-    public static void a(w wVar) {
-        String string;
-        BugTrackMessageService bugTrackMessageService;
-        String strLogCollect;
-        boolean zBooleanValue;
-        synchronized (wVar) {
-            try {
-                File file = (File) wVar.f1146b;
-                if (file == null) {
-                    return;
-                }
-                if (file.exists() && ((File) wVar.f1146b).isDirectory() && ((File) wVar.f1146b).list().length != 0) {
-                    ArrayList arrayList = new ArrayList();
-                    for (String str : ((File) wVar.f1146b).list()) {
-                        arrayList.add(str);
-                    }
-                    Collections.sort(arrayList);
-                    String str2 = (String) arrayList.get(arrayList.size() - 1);
-                    int size = arrayList.size();
-                    if (str2.equals(new SimpleDateFormat("yyyyMMdd").format(Calendar.getInstance().getTime()) + ".log")) {
-                        if (arrayList.size() < 2) {
-                            return;
-                        }
-                        str2 = (String) arrayList.get(arrayList.size() - 2);
-                        size--;
-                    }
-                    String strH = Y4.b.h(((File) wVar.f1146b).getAbsolutePath(), str2);
-                    JSONObject jSONObject = new JSONObject();
-                    try {
-                        jSONObject.put(com.heytap.mcssdk.constant.b.f25274b, "id");
-                        jSONObject.put("error", strH);
-                        string = jSONObject.toString();
-                    } catch (Exception unused) {
-                        string = "";
-                    }
-                    ((p226p8.d) wVar.f1147c).getClass();
-                    p037c5.a aVar = p226p8.d.f43089e;
-                    aVar.getClass();
-                    if (U3.f.r(string) || (bugTrackMessageService = (BugTrackMessageService) aVar.f22361a) == null) {
-                        zBooleanValue = false;
-                    } else {
-                        try {
-                            strLogCollect = bugTrackMessageService.logCollect(U3.f.O(string));
-                        } catch (Throwable unused2) {
-                            strLogCollect = null;
-                        }
-                        if (U3.f.r(strLogCollect)) {
-                            zBooleanValue = false;
-                        } else {
-                            zBooleanValue = ((Boolean) new JSONObject(strLogCollect).get("success")).booleanValue();
-                        }
-                    }
-                    if (!zBooleanValue) {
-                        size--;
-                    }
-                    for (int i10 = 0; i10 < size; i10++) {
-                        new File((File) wVar.f1146b, (String) arrayList.get(i10)).delete();
-                    }
-                }
-            } catch (Throwable th) {
-                throw th;
-            }
+    public static EnumC2092m c(T1 t1) {
+        if (T1.Event.equals(t1)) {
+            return EnumC2092m.Error;
         }
+        if (T1.Session.equals(t1)) {
+            return EnumC2092m.Session;
+        }
+        if (T1.Transaction.equals(t1)) {
+            return EnumC2092m.Transaction;
+        }
+        if (T1.UserFeedback.equals(t1)) {
+            return EnumC2092m.UserReport;
+        }
+        if (T1.Feedback.equals(t1)) {
+            return EnumC2092m.Feedback;
+        }
+        if (T1.Profile.equals(t1)) {
+            return EnumC2092m.Profile;
+        }
+        if (T1.ProfileChunk.equals(t1)) {
+            return EnumC2092m.ProfileChunkUi;
+        }
+        if (T1.Attachment.equals(t1)) {
+            return EnumC2092m.Attachment;
+        }
+        if (T1.CheckIn.equals(t1)) {
+            return EnumC2092m.Monitor;
+        }
+        if (T1.ReplayVideo.equals(t1)) {
+            return EnumC2092m.Replay;
+        }
+        return T1.Log.equals(t1) ? EnumC2092m.LogItem : EnumC2092m.Default;
+    }
+
+    public static void e() {
+        p296u8.b.i().getClass();
+        U7.b.l("ReporetCore [close] 日志上传模块---持久化结束，发起结束命令");
+        U7.b.l("ReporetCore [finish] 日志上传模块---持久化结束，发起结束命令");
+        R.d dVarG = R.d.g();
+        dVarG.getClass();
+        U7.b.l("ReportFile [cleanAndAdd] start");
+        ArrayBlockingQueue arrayBlockingQueue = (ArrayBlockingQueue) dVarG.f12365c;
+        if (arrayBlockingQueue == null) {
+            U7.b.t("ReportFile [cleanAndAdd] mQueue is null");
+            return;
+        }
+        U7.b.l("ReportFile [cleanAndAdd] start mQueue=" + arrayBlockingQueue.size());
+        arrayBlockingQueue.clear();
+        if (p224p8.d.f43515b == null) {
+            p224p8.d.f43515b = new p224p8.d();
+        }
+        p224p8.d.f43515b.getClass();
+        arrayBlockingQueue.add(p224p8.d.t(false));
+        arrayBlockingQueue.add("finish_over");
+    }
+
+    public static w m() {
+        if (f1143d == null) {
+            w wVar = new w(5, false);
+            wVar.f1145b = null;
+            wVar.f1146c = null;
+            f1143d = wVar;
+        }
+        return f1143d;
     }
 
     @Override // G.c
     public void J(Throwable th) {
-        switch (this.f1145a) {
+        switch (this.f1144a) {
             case 1:
-                if (th instanceof r0) {
-                    p059de.e.k(null, ((S1.l) this.f1147c).cancel(false));
-                    return;
+                if (!(th instanceof q0)) {
+                    D5.h.x(null, ((S1.i) this.f1145b).b(null));
                 } else {
-                    p059de.e.k(null, ((S1.i) this.f1146b).b(null));
-                    return;
+                    D5.h.x(null, ((S1.l) this.f1146c).cancel(false));
                 }
-            case 2:
-            case 3:
+                break;
             default:
-                return;
-            case 4:
-                int i10 = ((L.l) this.f1146b).f8679f;
-                if (i10 == 2 && (th instanceof CancellationException)) {
-                    Y4.b.n("SurfaceProcessorNode", "Downstream VideoCapture failed to provide Surface.");
-                    return;
+                int i7 = ((L.l) this.f1145b).f8951f;
+                if (i7 == 2 && (th instanceof CancellationException)) {
+                    AbstractC1210f0.n("SurfaceProcessorNode", "Downstream VideoCapture failed to provide Surface.");
+                } else {
+                    AbstractC1210f0.U("SurfaceProcessorNode", "Downstream node failed to provide Surface. Target: " + Ye.k.p(i7), th);
                 }
-                Y4.b.M("SurfaceProcessorNode", "Downstream node failed to provide Surface. Target: " + O4.c.d0(i10), th);
-                return;
-            case 5:
-                throw new IllegalStateException("SurfaceReleaseFuture did not complete nicely.", th);
+                break;
         }
     }
 
-    public w b() throws IOException {
-        io.sentry.vendor.gson.stream.c cVar = (io.sentry.vendor.gson.stream.c) this.f1146b;
-        cVar.v();
-        cVar.c();
-        int i10 = cVar.f39279c;
-        int[] iArr = cVar.f39278b;
-        if (i10 == iArr.length) {
-            cVar.f39278b = Arrays.copyOf(iArr, i10 * 2);
+    @Override // G0.K
+    public List a(Integer num) {
+        List listA = ((K) this.f1145b).a(null);
+        D0 d9 = (D0) this.f1146c;
+        int i7 = d9.f6043v;
+        if (i7 < 0) {
+            return listA;
         }
-        int[] iArr2 = cVar.f39278b;
-        int i11 = cVar.f39279c;
-        cVar.f39279c = i11 + 1;
-        iArr2[i11] = 3;
-        cVar.f39277a.write(ConstProp.NT_SHARE_TYPE_BAIDU_TIEBA);
-        return this;
+        return Be.m.L0(listA, Qf.d.j(d9, num, i7, Integer.valueOf(d9.D(d9.f6025b, i7))));
     }
 
-    public w c() throws IOException {
-        ((io.sentry.vendor.gson.stream.c) this.f1146b).d(3, 5, '}');
-        return this;
+    public int b(ArrayList arrayList, F.i iVar, CameraCaptureSession.CaptureCallback captureCallback) {
+        return ((CameraCaptureSession) this.f1145b).captureBurst(arrayList, new C2542f(iVar, captureCallback), ((p302v.i) this.f1146c).f47628a);
     }
 
-    /* JADX WARN: Type inference failed for: r0v0, types: [java.lang.Object, ye.h] */
-    public InputMethodManager d() {
-        return (InputMethodManager) this.f1147c.getValue();
+    @Override // io.sentry.clientreport.f
+    public void d(io.sentry.clientreport.d dVar, EnumC2092m enumC2092m) {
+        h(dVar, enumC2092m, 1L);
     }
 
-    @Override // io.sentry.internal.debugmeta.a
-    public List e() {
-        S s10 = (S) this.f1147c;
+    @Override // io.sentry.clientreport.f
+    public void f(io.sentry.clientreport.d dVar, U3.e eVar) {
+        if (eVar == null) {
+            return;
+        }
         try {
-            BufferedInputStream bufferedInputStream = new BufferedInputStream(((Context) this.f1146b).getAssets().open("sentry-debug-meta.properties"));
-            try {
-                Properties properties = new Properties();
-                properties.load(bufferedInputStream);
-                List listSingletonList = Collections.singletonList(properties);
-                bufferedInputStream.close();
-                return listSingletonList;
-            } catch (Throwable th) {
-                try {
-                    bufferedInputStream.close();
-                } catch (Throwable th2) {
-                    th.addSuppressed(th2);
-                }
-                throw th;
+            Iterator it = ((Iterable) eVar.f13742b).iterator();
+            while (it.hasNext()) {
+                j(dVar, (M1) it.next());
             }
-        } catch (FileNotFoundException unused) {
-            s10.l(U1.INFO, "%s file was not found.", "sentry-debug-meta.properties");
-            return null;
-        } catch (IOException e5) {
-            s10.h(U1.ERROR, "Error getting Proguard UUIDs.", e5);
-            return null;
-        } catch (RuntimeException e8) {
-            s10.f(U1.ERROR, e8, "%s file is malformed.", "sentry-debug-meta.properties");
-            return null;
+        } catch (Throwable th) {
+            ((o2) this.f1146c).getLogger().d(U1.ERROR, th, "Unable to record lost envelope.", new Object[0]);
         }
     }
 
-    public w f(String str) {
-        io.sentry.vendor.gson.stream.c cVar = (io.sentry.vendor.gson.stream.c) this.f1146b;
-        if (str == null) {
-            cVar.getClass();
-            throw new NullPointerException("name == null");
+    @Override // io.sentry.clientreport.f
+    public U3.e g(U3.e eVar) {
+        o2 o2Var = (o2) this.f1146c;
+        Date dateJ = AbstractC0080e.J();
+        I4.c cVar = (I4.c) this.f1145b;
+        cVar.getClass();
+        ArrayList arrayList = new ArrayList();
+        for (Map.Entry entry : ((Map) ((io.sentry.util.d) cVar.f7674b).a()).entrySet()) {
+            long andSet = ((AtomicLong) entry.getValue()).getAndSet(0L);
+            Long lValueOf = Long.valueOf(andSet);
+            if (andSet > 0) {
+                arrayList.add(new io.sentry.clientreport.e(((io.sentry.clientreport.c) entry.getKey()).f38969a, ((io.sentry.clientreport.c) entry.getKey()).f38970b, lValueOf));
+            }
         }
-        if (cVar.f39283g != null) {
-            throw new IllegalStateException();
+        io.sentry.clientreport.b bVar = arrayList.isEmpty() ? null : new io.sentry.clientreport.b(dateJ, arrayList);
+        if (bVar == null) {
+            return eVar;
         }
-        if (cVar.f39279c == 0) {
-            throw new IllegalStateException("JsonWriter is closed.");
+        try {
+            o2Var.getLogger().k(U1.DEBUG, "Attaching client report to envelope.", new Object[0]);
+            ArrayList arrayList2 = new ArrayList();
+            Iterator it = ((Iterable) eVar.f13742b).iterator();
+            while (it.hasNext()) {
+                arrayList2.add((M1) it.next());
+            }
+            arrayList2.add(M1.b(o2Var.getSerializer(), bVar));
+            return new U3.e((I1) eVar.f13741a, (List) arrayList2);
+        } catch (Throwable th) {
+            o2Var.getLogger().d(U1.ERROR, th, "Unable to attach client report to envelope.", new Object[0]);
+            return eVar;
         }
-        cVar.f39283g = str;
-        return this;
     }
 
-    @Override // p151k7.c
+    @Override // p150k7.c
     public String getString(String str, String str2) {
-        ConcurrentHashMap concurrentHashMap = (ConcurrentHashMap) this.f1146b;
+        ConcurrentHashMap concurrentHashMap = (ConcurrentHashMap) this.f1145b;
         String str3 = (String) concurrentHashMap.get(str);
         if (str3 != null) {
             return str3;
         }
-        String strA = ((p151k7.b) ((I4.d) this.f1147c).f7443b).a(str);
+        String strA = ((p150k7.b) ((U7.e) this.f1146c).f13835a).a(str);
         if (strA == null) {
             return null;
         }
         concurrentHashMap.put(str, strA);
         return strA;
+    }
+
+    @Override // io.sentry.clientreport.f
+    public void h(io.sentry.clientreport.d dVar, EnumC2092m enumC2092m, long j) {
+        try {
+            q(dVar.getReason(), enumC2092m.getCategory(), Long.valueOf(j));
+        } catch (Throwable th) {
+            ((o2) this.f1146c).getLogger().d(U1.ERROR, th, "Unable to record lost event.", new Object[0]);
+        }
+    }
+
+    public synchronized void i(p030bg.j jVar) {
+        try {
+            p030bg.j jVar2 = (p030bg.j) this.f1146c;
+            if (jVar2 != null) {
+                jVar2.f21172c = jVar;
+                this.f1146c = jVar;
+            } else {
+                if (((p030bg.j) this.f1145b) != null) {
+                    throw new IllegalStateException("Head present, but no tail");
+                }
+                this.f1146c = jVar;
+                this.f1145b = jVar;
+            }
+            notifyAll();
+        } catch (Throwable th) {
+            throw th;
+        }
+    }
+
+    @Override // io.sentry.clientreport.f
+    public void j(io.sentry.clientreport.d dVar, M1 m4) {
+        io.sentry.protocol.A aG;
+        o2 o2Var = (o2) this.f1146c;
+        if (m4 == null) {
+            return;
+        }
+        try {
+            T1 t1 = m4.f38181a.f38195e;
+            if (T1.ClientReport.equals(t1)) {
+                try {
+                    r(m4.e(o2Var.getSerializer()));
+                } catch (Exception unused) {
+                    o2Var.getLogger().k(U1.ERROR, "Unable to restore counts from previous client report.", new Object[0]);
+                }
+            } else {
+                EnumC2092m enumC2092mC = c(t1);
+                if (enumC2092mC.equals(EnumC2092m.Transaction) && (aG = m4.g(o2Var.getSerializer())) != null) {
+                    q(dVar.getReason(), EnumC2092m.Span.getCategory(), Long.valueOf(((long) aG.f39179s.size()) + 1));
+                }
+                q(dVar.getReason(), enumC2092mC.getCategory(), 1L);
+            }
+        } catch (Throwable th) {
+            o2Var.getLogger().d(U1.ERROR, th, "Unable to record lost envelope item.", new Object[0]);
+        }
+    }
+
+    /* JADX WARN: Code duplicated, block: B:103:0x01e1  */
+    /* JADX WARN: Code duplicated, block: B:114:0x022d A[RETURN] */
+    /* JADX WARN: Code duplicated, block: B:116:? A[RETURN, SYNTHETIC] */
+    public p207o4.b k(p278t4.h hVar, p207o4.a aVar, p292u4.i iVar, p292u4.g gVar) {
+        boolean zJ;
+        p207o4.b bVar;
+        int iAbs;
+        boolean z;
+        p207o4.b bVar2;
+        p278t4.b bVar3 = hVar.j;
+        p292u4.d dVar = hVar.f45561s;
+        Object obj = hVar.f45546b;
+        if (bVar3.f45502a) {
+            p207o4.c cVarD = ((p050d4.s) this.f1145b).d();
+            p207o4.b bVarA = cVarD != null ? cVarD.a(aVar) : null;
+            if (bVarA != null) {
+                p050d4.k kVar = bVarA.f43157a;
+                p030bg.i iVar2 = (p030bg.i) this.f1146c;
+                p050d4.a aVar2 = kVar instanceof p050d4.a ? (p050d4.a) kVar : null;
+                if (aVar2 == null) {
+                    zJ = true;
+                } else {
+                    Bitmap.Config config = aVar2.f31646a.getConfig();
+                    if (config == null) {
+                        config = Bitmap.Config.ARGB_8888;
+                    }
+                    zJ = U3.e.j(hVar, config);
+                }
+                if (zJ) {
+                    String str = (String) aVar.f43156b.get("coil#size");
+                    if (str == null) {
+                        Object obj2 = bVarA.f43158b.get("coil#is_sampled");
+                        Boolean bool = obj2 instanceof Boolean ? (Boolean) obj2 : null;
+                        if ((bool != null ? bool.booleanValue() : false) || (!Qe.k.a(iVar, p292u4.i.f47102c) && dVar != p292u4.d.f47091b)) {
+                            int iM = kVar.m();
+                            int iL = kVar.l();
+                            p292u4.i iVar3 = kVar instanceof p050d4.a ? (p292u4.i) p050d4.n.e(hVar, p278t4.i.f45566b) : p292u4.i.f47102c;
+                            p292u4.c cVar = iVar.f47103a;
+                            int i7 = cVar instanceof p292u4.a ? ((p292u4.a) cVar).f47088a : NetworkUtil.UNAVAILABLE;
+                            p292u4.c cVar2 = iVar3.f47103a;
+                            int iMin = Math.min(i7, cVar2 instanceof p292u4.a ? ((p292u4.a) cVar2).f47088a : NetworkUtil.UNAVAILABLE);
+                            p292u4.c cVar3 = iVar.f47104b;
+                            int i10 = cVar3 instanceof p292u4.a ? ((p292u4.a) cVar3).f47088a : NetworkUtil.UNAVAILABLE;
+                            p292u4.c cVar4 = iVar3.f47104b;
+                            int iMin2 = Math.min(i10, cVar4 instanceof p292u4.a ? ((p292u4.a) cVar4).f47088a : NetworkUtil.UNAVAILABLE);
+                            bVar = bVarA;
+                            double d9 = ((double) iMin) / ((double) iM);
+                            double d10 = ((double) iMin2) / ((double) iL);
+                            int iOrdinal = ((iMin == Integer.MAX_VALUE || iMin2 == Integer.MAX_VALUE) ? p292u4.g.f47095b : gVar).ordinal();
+                            if (iOrdinal != 0) {
+                                if (iOrdinal != 1) {
+                                    throw new Ae.g();
+                                }
+                                if (d9 < d10) {
+                                    iAbs = Math.abs(iMin - iM);
+                                    d10 = d9;
+                                } else {
+                                    iAbs = Math.abs(iMin2 - iL);
+                                }
+                            } else if (d9 > d10) {
+                                iAbs = Math.abs(iMin - iM);
+                                d10 = d9;
+                            } else {
+                                iAbs = Math.abs(iMin2 - iL);
+                            }
+                            z = true;
+                            if (iAbs > 1) {
+                                int iOrdinal2 = dVar.ordinal();
+                                if (iOrdinal2 != 0) {
+                                    if (iOrdinal2 != 1) {
+                                        throw new Ae.g();
+                                    }
+                                    if (d10 > 1.0d) {
+                                        if (iVar2 != null) {
+                                            p351y4.g gVar2 = p351y4.g.f48911b;
+                                            if (((p351y4.g) iVar2.f21168b).compareTo(gVar2) <= 0) {
+                                                bVar2 = null;
+                                                iVar2.v("MemoryCacheService", gVar2, obj + ": Memory cached image's size (" + iM + ", " + iL + ") is smaller than the target size (" + iMin + ", " + iMin2 + ").", null);
+                                            } else {
+                                                bVar2 = null;
+                                            }
+                                        } else {
+                                            bVar2 = null;
+                                        }
+                                        z = false;
+                                    }
+                                } else if (d10 != 1.0d) {
+                                    if (iVar2 != null) {
+                                        p351y4.g gVar3 = p351y4.g.f48911b;
+                                        if (((p351y4.g) iVar2.f21168b).compareTo(gVar3) <= 0) {
+                                            bVar2 = null;
+                                            iVar2.v("MemoryCacheService", gVar3, obj + ": Memory cached image's size (" + iM + ", " + iL + ") does not exactly match the target size (" + iMin + ", " + iMin2 + ").", null);
+                                        } else {
+                                            bVar2 = null;
+                                        }
+                                    } else {
+                                        bVar2 = null;
+                                    }
+                                    z = false;
+                                }
+                                if (z) {
+                                    return bVar;
+                                }
+                                return bVar2;
+                            }
+                        }
+                        bVar2 = null;
+                        if (z) {
+                            return bVar;
+                        }
+                        return bVar2;
+                    }
+                    if (!str.equals(iVar.toString())) {
+                        if (iVar2 != null) {
+                            p351y4.g gVar4 = p351y4.g.f48911b;
+                            if (((p351y4.g) iVar2.f21168b).compareTo(gVar4) <= 0) {
+                                iVar2.v("MemoryCacheService", gVar4, obj + ": Memory cached image's size (" + str + ") does not exactly match the target size (" + iVar + ").", null);
+                            }
+                        }
+                    }
+                    bVar = bVarA;
+                    z = true;
+                    bVar2 = null;
+                    if (z) {
+                        return bVar;
+                    }
+                    return bVar2;
+                }
+                if (iVar2 != null) {
+                    p351y4.g gVar5 = p351y4.g.f48911b;
+                    if (((p351y4.g) iVar2.f21168b).compareTo(gVar5) <= 0) {
+                        iVar2.v("MemoryCacheService", gVar5, obj + ": Cached bitmap is hardware-backed, which is incompatible with the request.", null);
+                    }
+                }
+                bVar = bVarA;
+                bVar2 = null;
+                z = false;
+                if (z) {
+                    return bVar;
+                }
+                return bVar2;
+            }
+        }
+        return null;
+    }
+
+    /* JADX WARN: Type inference failed for: r0v0, types: [Ae.i, java.lang.Object] */
+    public InputMethodManager l() {
+        return (InputMethodManager) this.f1146c.getValue();
+    }
+
+    /* JADX WARN: Code duplicated, block: B:32:0x00bb  */
+    public p207o4.a n(p278t4.h hVar, Object obj, p278t4.o oVar, p050d4.f fVar) {
+        String strO;
+        String strG;
+        p278t4.b bVar = hVar.j;
+        Map map = hVar.f45549e;
+        if (bVar != p278t4.b.DISABLED) {
+            String str = hVar.f45548d;
+            if (str != null) {
+                return new p207o4.a(str, map);
+            }
+            p050d4.d dVar = ((p050d4.s) this.f1145b).f31694d;
+            p030bg.i iVar = (p030bg.i) this.f1146c;
+            List list = dVar.f31653c;
+            int size = list.size();
+            int i7 = 0;
+            boolean z = false;
+            while (true) {
+                if (i7 < size) {
+                    Ae.l lVar = (Ae.l) list.get(i7);
+                    X8.c cVar = (X8.c) lVar.f1686a;
+                    if (((Qe.e) ((Xe.b) lVar.f1687b)).d(obj)) {
+                        Qe.k.c(cVar, "null cannot be cast to non-null type coil3.key.Keyer<kotlin.Any>");
+                        switch (cVar.f15565a) {
+                            case 0:
+                                p371za.a aVar = (p371za.a) obj;
+                                Qe.k.e(aVar, "data");
+                                Object obj2 = X8.e.f15572e;
+                                strO = Q4.a.o(aVar.f49284a, aVar.f49285b);
+                                break;
+                            case 1:
+                                p050d4.z zVar = (p050d4.z) obj;
+                                if (!Qe.k.a(zVar.f31703c, "android.resource")) {
+                                    strO = null;
+                                } else {
+                                    Configuration configuration = oVar.f45579a.getResources().getConfiguration();
+                                    Bitmap.Config[] configArr = p351y4.l.f48921a;
+                                    strO = zVar + Constants.COLON_SEPARATOR + (configuration.uiMode & 48);
+                                }
+                                break;
+                            case 2:
+                                p050d4.z zVar2 = (p050d4.z) obj;
+                                String str2 = zVar2.f31703c;
+                                if (!(str2 == null || str2.equals("file")) || zVar2.f31705e == null) {
+                                    strO = null;
+                                } else {
+                                    Bitmap.Config[] configArr2 = p351y4.l.f48921a;
+                                    if ((Qe.k.a(zVar2.f31703c, "file") && Qe.k.a(Be.m.z0(p050d4.n.h(zVar2)), "android_asset")) || !((Boolean) p050d4.n.f(oVar, p278t4.i.f45567c)).booleanValue() || (strG = p050d4.n.g(zVar2)) == null) {
+                                        strO = null;
+                                    } else {
+                                        Wf.p pVar = oVar.f45584f;
+                                        String str3 = Wf.y.f15257b;
+                                        strO = zVar2 + Constants.ACCEPT_TIME_SEPARATOR_SERVER + ((Long) pVar.y(p224p8.d.q(strG, false)).f15234g);
+                                    }
+                                }
+                                break;
+                            default:
+                                strO = ((p050d4.z) obj).f31701a;
+                                break;
+                        }
+                        if (strO == null) {
+                            z = true;
+                        }
+                    }
+                    i7++;
+                } else {
+                    if (!z && iVar != null) {
+                        p351y4.g gVar = p351y4.g.f48913d;
+                        if (((p351y4.g) iVar.f21168b).compareTo(gVar) <= 0) {
+                            iVar.v("MemoryCacheService", gVar, AbstractC2552p.f("No keyer is registered for data with type '", Qe.w.a(obj.getClass()).c(), "'. Register Keyer<", Qe.w.a(obj.getClass()).c(), "> in the component registry to cache the output image in the memory cache."), null);
+                        }
+                    }
+                    strO = null;
+                }
+            }
+            if (strO != null) {
+                if (((List) p050d4.n.e(hVar, p278t4.i.f45565a)).isEmpty()) {
+                    return new p207o4.a(strO, map);
+                }
+                LinkedHashMap linkedHashMapN = Be.z.N(map);
+                linkedHashMapN.put("coil#size", oVar.f45580b.toString());
+                return new p207o4.a(strO, linkedHashMapN);
+            }
+        }
+        return null;
     }
 
     /* JADX WARN: Code duplicated, block: B:101:0x01c7  */
@@ -289,26 +580,26 @@ public final class w implements G.c, p306v2.r, Y0, io.sentry.internal.debugmeta.
     /* JADX WARN: Code duplicated, block: B:95:0x01bb  */
     /* JADX WARN: Code duplicated, block: B:96:0x01be  */
     /* JADX WARN: Multi-variable type inference failed */
-    public void h(String str, ArrayList arrayList) {
+    public void o(String str, ArrayList arrayList) {
+        int i7;
         int i10;
-        int i11;
         char cCharAt;
-        int i12;
+        int i11;
         char c10;
-        int i13;
+        int i12;
         long j;
         char cCharAt2;
+        int i13;
         int i14;
         int i15;
-        int i16;
         char c11;
         char c12;
+        int i16;
         int i17;
         int i18;
         int i19;
         int i20;
         int i21;
-        int i22;
         long j10;
         char c13;
         long j11;
@@ -316,99 +607,99 @@ public final class w implements G.c, p306v2.r, Y0, io.sentry.internal.debugmeta.
         float f10;
         long jFloatToRawIntBits;
         char cCharAt3;
+        int i22;
         int i23;
-        int i24;
         long j12;
         char cCharAt4;
+        int i24;
         int i25;
-        int i26;
         char cCharAt5;
         char c14;
         char cCharAt6;
+        int i26;
         int i27;
-        int i28;
         char cCharAt7;
         long j13;
         long jFloatToRawIntBits2;
-        int i29;
+        int i28;
         float fIntBitsToFloat;
         float[] fArr;
         int length = str.length();
-        int i30 = 0;
+        int i29 = 0;
         while (true) {
-            i10 = 32;
-            if (i30 >= length || Oe.k.f(str.charAt(i30), 32) > 0) {
+            i7 = 32;
+            if (i29 >= length || Qe.k.f(str.charAt(i29), 32) > 0) {
                 break;
             } else {
-                i30++;
+                i29++;
             }
         }
-        while (length > i30 && Oe.k.f(str.charAt(length - 1), 32) <= 0) {
+        while (length > i29 && Qe.k.f(str.charAt(length - 1), 32) <= 0) {
             length--;
         }
-        int i31 = 0;
-        while (i30 < length) {
+        int i30 = 0;
+        while (i29 < length) {
             while (true) {
-                i11 = i30 + 1;
-                cCharAt = str.charAt(i30);
-                int i32 = cCharAt | ' ';
-                if ((i32 - 122) * (i32 - 97) > 0 || i32 == 101) {
-                    if (i11 >= length) {
+                i10 = i29 + 1;
+                cCharAt = str.charAt(i29);
+                int i31 = cCharAt | ' ';
+                if ((i31 - 122) * (i31 - 97) > 0 || i31 == 101) {
+                    if (i10 >= length) {
                         cCharAt = 0;
                     } else {
-                        i30 = i11;
+                        i29 = i10;
                     }
                 }
             }
             if (cCharAt != 0) {
                 if ((cCharAt | ' ') != 122) {
-                    i31 = 0;
+                    i30 = 0;
                     while (true) {
-                        if (i11 >= length || Oe.k.f(str.charAt(i11), i10) > 0) {
-                            if (i11 == length) {
-                                int i33 = i10;
-                                i13 = i31;
-                                jFloatToRawIntBits = (((long) i11) << i33) | (((long) Float.floatToRawIntBits(Float.NaN)) & 4294967295L);
-                                i12 = i33;
+                        if (i10 >= length || Qe.k.f(str.charAt(i10), i7) > 0) {
+                            if (i10 == length) {
+                                int i32 = i7;
+                                i12 = i30;
+                                jFloatToRawIntBits = (((long) i10) << i32) | (((long) Float.floatToRawIntBits(Float.NaN)) & 4294967295L);
+                                i11 = i32;
                             } else {
-                                int i34 = i10;
-                                i13 = i31;
-                                char cCharAt8 = str.charAt(i11);
+                                int i33 = i7;
+                                i12 = i30;
+                                char cCharAt8 = str.charAt(i10);
                                 boolean z = cCharAt8 == '-';
-                                i12 = i34;
+                                i11 = i33;
                                 if (z) {
-                                    i14 = i11 + 1;
-                                    if (i14 == length) {
-                                        jFloatToRawIntBits = (((long) i14) << i12) | (((long) Float.floatToRawIntBits(Float.NaN)) & 4294967295L);
+                                    i13 = i10 + 1;
+                                    if (i13 == length) {
+                                        jFloatToRawIntBits = (((long) i13) << i11) | (((long) Float.floatToRawIntBits(Float.NaN)) & 4294967295L);
                                     } else {
                                         c10 = 1;
-                                        cCharAt2 = str.charAt(i14);
+                                        cCharAt2 = str.charAt(i13);
                                         j = 4294967295L;
                                         if (((char) (cCharAt2 - '0')) >= '\n' && cCharAt2 != '.') {
-                                            j13 = ((long) i14) << i12;
+                                            j13 = ((long) i13) << i11;
                                             jFloatToRawIntBits2 = Float.floatToRawIntBits(Float.NaN);
                                         }
                                         jFloatToRawIntBits = j13 | (jFloatToRawIntBits2 & j);
                                         cCharAt = cCharAt;
-                                        i11 = (int) (jFloatToRawIntBits >>> i12);
+                                        i10 = (int) (jFloatToRawIntBits >>> i11);
                                         fIntBitsToFloat = Float.intBitsToFloat((int) (jFloatToRawIntBits & j));
                                         if (Float.isNaN(fIntBitsToFloat)) {
-                                            i31 = i13;
+                                            i30 = i12;
                                         } else {
-                                            fArr = (float[]) this.f1147c;
-                                            i31 = i13 + 1;
-                                            fArr[i13] = fIntBitsToFloat;
-                                            if (i31 >= fArr.length) {
-                                                float[] fArr2 = new float[i31 * 2];
-                                                this.f1147c = fArr2;
+                                            fArr = (float[]) this.f1146c;
+                                            i30 = i12 + 1;
+                                            fArr[i12] = fIntBitsToFloat;
+                                            if (i30 >= fArr.length) {
+                                                float[] fArr2 = new float[i30 * 2];
+                                                this.f1146c = fArr2;
                                                 System.arraycopy(fArr, 0, fArr2, 0, fArr.length);
                                             }
                                         }
-                                        while (i11 < length && str.charAt(i11) == ',') {
-                                            i11++;
+                                        while (i10 < length && str.charAt(i10) == ',') {
+                                            i10++;
                                         }
-                                        if (i11 >= length && !Float.isNaN(fIntBitsToFloat)) {
-                                            i10 = i12;
+                                        if (i10 >= length && !Float.isNaN(fIntBitsToFloat)) {
+                                            i7 = i11;
                                             cCharAt = cCharAt;
                                         }
                                     }
@@ -416,53 +707,53 @@ public final class w implements G.c, p306v2.r, Y0, io.sentry.internal.debugmeta.
                                     j = 4294967295L;
                                     c10 = 1;
                                     cCharAt2 = cCharAt8;
-                                    i14 = i11;
+                                    i13 = i10;
                                 }
                                 int length2 = str.length();
-                                int i35 = i14;
+                                int i34 = i13;
                                 long j14 = 0;
-                                while (i35 != length) {
-                                    int i36 = cCharAt2 - '0';
-                                    if (((char) i36) < '\n') {
-                                        int i37 = i11;
-                                        j14 = (j14 * 10) + ((long) i36);
-                                        i35++;
-                                        cCharAt2 = i35 < length2 ? str.charAt(i35) : (char) 0;
-                                        i11 = i37;
+                                while (i34 != length) {
+                                    int i35 = cCharAt2 - '0';
+                                    if (((char) i35) < '\n') {
+                                        int i36 = i10;
+                                        j14 = (j14 * 10) + ((long) i35);
+                                        i34++;
+                                        cCharAt2 = i34 < length2 ? str.charAt(i34) : (char) 0;
+                                        i10 = i36;
                                     } else {
-                                        i15 = i11;
-                                        i16 = i35 - i14;
-                                        if (i35 == length && cCharAt2 == '.') {
-                                            int i38 = i35 + 1;
-                                            i17 = i38;
+                                        i14 = i10;
+                                        i15 = i34 - i13;
+                                        if (i34 == length && cCharAt2 == '.') {
+                                            int i37 = i34 + 1;
+                                            i16 = i37;
                                             c11 = 16;
                                             while (true) {
                                                 c12 = '0';
-                                                if (length - i17 >= 4) {
-                                                    i29 = i38;
-                                                    long jCharAt = ((long) str.charAt(i17)) | (((long) str.charAt(i17 + 1)) << 16) | (((long) str.charAt(i17 + 2)) << i12) | (((long) str.charAt(i17 + 3)) << 48);
+                                                if (length - i16 >= 4) {
+                                                    i28 = i37;
+                                                    long jCharAt = ((long) str.charAt(i16)) | (((long) str.charAt(i16 + 1)) << 16) | (((long) str.charAt(i16 + 2)) << i11) | (((long) str.charAt(i16 + 3)) << 48);
                                                     long j15 = jCharAt - 13511005043687472L;
-                                                    int i39 = (((jCharAt + 19703549022044230L) | j15) & (-35747867511423104L)) != 0 ? -1 : (int) ((j15 * 281475406208040961L) >>> 48);
-                                                    if (i39 >= 0) {
-                                                        j14 = (j14 * com.heytap.mcssdk.constant.a.f25249q) + ((long) i39);
-                                                        i17 += 4;
-                                                        i38 = i29;
+                                                    int i38 = (((jCharAt + 19703549022044230L) | j15) & (-35747867511423104L)) != 0 ? -1 : (int) ((j15 * 281475406208040961L) >>> 48);
+                                                    if (i38 >= 0) {
+                                                        j14 = (j14 * com.heytap.mcssdk.constant.a.f24482q) + ((long) i38);
+                                                        i16 += 4;
+                                                        i37 = i28;
                                                     }
                                                 } else {
-                                                    i29 = i38;
+                                                    i28 = i37;
                                                 }
                                             }
-                                            char cCharAt9 = i17 < length2 ? str.charAt(i17) : (char) 0;
+                                            char cCharAt9 = i16 < length2 ? str.charAt(i16) : (char) 0;
                                             while (true) {
                                                 cCharAt2 = cCharAt9;
                                                 while (true) {
-                                                    if (i17 != length) {
-                                                        int i40 = cCharAt2 - '0';
-                                                        if (((char) i40) < '\n') {
-                                                            j14 = (j14 * 10) + ((long) i40);
-                                                            i17++;
-                                                            if (i17 < length2) {
-                                                                cCharAt9 = str.charAt(i17);
+                                                    if (i16 != length) {
+                                                        int i39 = cCharAt2 - '0';
+                                                        if (((char) i39) < '\n') {
+                                                            j14 = (j14 * 10) + ((long) i39);
+                                                            i16++;
+                                                            if (i16 < length2) {
+                                                                cCharAt9 = str.charAt(i16);
                                                             } else {
                                                                 cCharAt2 = 0;
                                                             }
@@ -470,27 +761,27 @@ public final class w implements G.c, p306v2.r, Y0, io.sentry.internal.debugmeta.
                                                     }
                                                 }
                                             }
-                                            int i41 = i29 - i17;
-                                            i16 -= i41;
-                                            i19 = i41;
-                                            i18 = i29;
+                                            int i40 = i28 - i16;
+                                            i15 -= i40;
+                                            i18 = i40;
+                                            i17 = i28;
                                         } else {
                                             c11 = 16;
                                             c12 = '0';
-                                            i17 = i35;
-                                            i18 = i17;
-                                            i19 = 0;
+                                            i16 = i34;
+                                            i17 = i16;
+                                            i18 = 0;
                                         }
-                                        if (i16 == 0) {
-                                            j13 = ((long) i17) << i12;
+                                        if (i15 == 0) {
+                                            j13 = ((long) i16) << i11;
                                             jFloatToRawIntBits2 = Float.floatToRawIntBits(Float.NaN);
                                             jFloatToRawIntBits = j13 | (jFloatToRawIntBits2 & j);
                                             cCharAt = cCharAt;
                                         } else {
                                             if ((cCharAt2 | ' ') == 101) {
-                                                i20 = i17 + 1;
-                                                if (i20 < length2) {
-                                                    cCharAt5 = str.charAt(i20);
+                                                i19 = i16 + 1;
+                                                if (i19 < length2) {
+                                                    cCharAt5 = str.charAt(i19);
                                                 } else {
                                                     cCharAt5 = 0;
                                                 }
@@ -500,85 +791,85 @@ public final class w implements G.c, p306v2.r, Y0, io.sentry.internal.debugmeta.
                                                     c14 = 0;
                                                 }
                                                 if (c14 == 0 || cCharAt5 == '+') {
-                                                    i20 = i17 + 2;
+                                                    i19 = i16 + 2;
                                                 }
-                                                cCharAt6 = str.charAt(i20);
-                                                i21 = 0;
+                                                cCharAt6 = str.charAt(i19);
+                                                i20 = 0;
                                                 while (true) {
-                                                    if (i20 != length) {
-                                                        i28 = cCharAt6 - '0';
-                                                        i27 = i19;
-                                                        if (((char) i28) < '\n') {
-                                                            if (i21 < 1024) {
-                                                                i21 = (i21 * 10) + i28;
+                                                    if (i19 != length) {
+                                                        i27 = cCharAt6 - '0';
+                                                        i26 = i18;
+                                                        if (((char) i27) < '\n') {
+                                                            if (i20 < 1024) {
+                                                                i20 = (i20 * 10) + i27;
                                                             }
-                                                            i20++;
-                                                            if (i20 < length2) {
-                                                                cCharAt7 = str.charAt(i20);
+                                                            i19++;
+                                                            if (i19 < length2) {
+                                                                cCharAt7 = str.charAt(i19);
                                                             } else {
                                                                 cCharAt7 = 0;
                                                             }
                                                             cCharAt6 = cCharAt7;
-                                                            i19 = i27;
+                                                            i18 = i26;
                                                         }
                                                     } else {
-                                                        i27 = i19;
+                                                        i26 = i18;
                                                     }
                                                 }
                                                 if (c14 != 0) {
-                                                    i21 = -i21;
+                                                    i20 = -i20;
                                                 }
-                                                i19 = i27 + i21;
+                                                i18 = i26 + i20;
                                             } else {
-                                                i20 = i17;
-                                                i21 = 0;
+                                                i19 = i16;
+                                                i20 = 0;
                                             }
-                                            i22 = 19;
-                                            if (i16 > 19) {
-                                                cCharAt3 = str.charAt(i14);
-                                                i23 = i14;
-                                                while (i20 != length) {
+                                            i21 = 19;
+                                            if (i15 > 19) {
+                                                cCharAt3 = str.charAt(i13);
+                                                i22 = i13;
+                                                while (i19 != length) {
                                                     if (cCharAt3 != c12 || cCharAt3 == '.') {
                                                         if (cCharAt3 == '0') {
-                                                            i16--;
+                                                            i15--;
                                                         }
-                                                        i26 = i23 + 1;
-                                                        if (i26 < length2) {
-                                                            cCharAt3 = str.charAt(i26);
+                                                        i25 = i22 + 1;
+                                                        if (i25 < length2) {
+                                                            cCharAt3 = str.charAt(i25);
                                                         } else {
                                                             cCharAt3 = 0;
                                                         }
-                                                        i23 = i26;
-                                                        i22 = 19;
+                                                        i22 = i25;
+                                                        i21 = 19;
                                                         c12 = '0';
                                                     } else {
-                                                        i22 = 19;
-                                                        if (i16 > i22) {
-                                                            char cCharAt10 = str.charAt(i14);
-                                                            i24 = i21;
+                                                        i21 = 19;
+                                                        if (i15 > i21) {
+                                                            char cCharAt10 = str.charAt(i13);
+                                                            i23 = i20;
                                                             j10 = 0;
                                                             while (true) {
-                                                                if (i14 == i35 && Long.compareUnsigned(j10, 1000000000000000000L) < 0) {
+                                                                if (i13 == i34 && Long.compareUnsigned(j10, 1000000000000000000L) < 0) {
                                                                     j10 = (j10 * 10) + ((long) (cCharAt10 - '0'));
-                                                                    i14++;
-                                                                    cCharAt10 = i14 < length2 ? str.charAt(i14) : (char) 0;
+                                                                    i13++;
+                                                                    cCharAt10 = i13 < length2 ? str.charAt(i13) : (char) 0;
                                                                 }
                                                             }
                                                             if (Long.compareUnsigned(j10, 1000000000000000000L) >= 0) {
-                                                                i19 = (i35 - i14) + i24;
+                                                                i18 = (i34 - i13) + i23;
                                                             } else {
-                                                                cCharAt4 = str.charAt(i18);
-                                                                i25 = i18;
-                                                                for (j12 = 1000000000000000000L; i25 != i17 && Long.compareUnsigned(j10, j12) < 0; j12 = 1000000000000000000L) {
+                                                                cCharAt4 = str.charAt(i17);
+                                                                i24 = i17;
+                                                                for (j12 = 1000000000000000000L; i24 != i16 && Long.compareUnsigned(j10, j12) < 0; j12 = 1000000000000000000L) {
                                                                     j10 = (j10 * 10) + ((long) (cCharAt4 - '0'));
-                                                                    i25++;
-                                                                    if (i25 < length2) {
-                                                                        cCharAt4 = str.charAt(i25);
+                                                                    i24++;
+                                                                    if (i24 < length2) {
+                                                                        cCharAt4 = str.charAt(i24);
                                                                     } else {
                                                                         cCharAt4 = 0;
                                                                     }
                                                                 }
-                                                                i19 = (i18 - i25) + i24;
+                                                                i18 = (i17 - i24) + i23;
                                                             }
                                                             c13 = c10;
                                                         } else {
@@ -587,28 +878,28 @@ public final class w implements G.c, p306v2.r, Y0, io.sentry.internal.debugmeta.
                                                         }
                                                     }
                                                 }
-                                                if (i16 > i22) {
-                                                    char cCharAt11 = str.charAt(i14);
-                                                    i24 = i21;
+                                                if (i15 > i21) {
+                                                    char cCharAt11 = str.charAt(i13);
+                                                    i23 = i20;
                                                     j10 = 0;
                                                     while (true) {
-                                                        if (i14 == i35) {
+                                                        if (i13 == i34) {
                                                         }
                                                         if (Long.compareUnsigned(j10, 1000000000000000000L) >= 0) {
-                                                            i19 = (i35 - i14) + i24;
+                                                            i18 = (i34 - i13) + i23;
                                                         } else {
-                                                            cCharAt4 = str.charAt(i18);
-                                                            i25 = i18;
-                                                            while (i25 != i17) {
+                                                            cCharAt4 = str.charAt(i17);
+                                                            i24 = i17;
+                                                            while (i24 != i16) {
                                                                 j10 = (j10 * 10) + ((long) (cCharAt4 - '0'));
-                                                                i25++;
-                                                                if (i25 < length2) {
-                                                                    cCharAt4 = str.charAt(i25);
+                                                                i24++;
+                                                                if (i24 < length2) {
+                                                                    cCharAt4 = str.charAt(i24);
                                                                 } else {
                                                                     cCharAt4 = 0;
                                                                 }
                                                             }
-                                                            i19 = (i18 - i25) + i24;
+                                                            i18 = (i17 - i24) + i23;
                                                         }
                                                         c13 = c10;
                                                     }
@@ -620,14 +911,14 @@ public final class w implements G.c, p306v2.r, Y0, io.sentry.internal.debugmeta.
                                                 j10 = j14;
                                                 c13 = 0;
                                             }
-                                            if (-10 > i19 && i19 < 11 && c13 == 0 && Long.compareUnsigned(j10, 16777216L) <= 0) {
+                                            if (-10 > i18 && i18 < 11 && c13 == 0 && Long.compareUnsigned(j10, 16777216L) <= 0) {
                                                 float f11 = j10;
-                                                float[] fArr3 = AbstractC1657a.f33012a;
-                                                float f12 = i19 < 0 ? f11 / fArr3[-i19] : f11 * fArr3[i19];
+                                                float[] fArr3 = AbstractC1680a.f33498a;
+                                                float f12 = i18 < 0 ? f11 / fArr3[-i18] : f11 * fArr3[i18];
                                                 if (z) {
                                                     f12 = -f12;
                                                 }
-                                                j11 = ((long) i20) << i12;
+                                                j11 = ((long) i19) << i11;
                                                 iFloatToRawIntBits = Float.floatToRawIntBits(f12);
                                             } else if (j10 == 0) {
                                                 if (z) {
@@ -635,100 +926,100 @@ public final class w implements G.c, p306v2.r, Y0, io.sentry.internal.debugmeta.
                                                 } else {
                                                     f10 = 0.0f;
                                                 }
-                                                j11 = ((long) i20) << i12;
+                                                j11 = ((long) i19) << i11;
                                                 iFloatToRawIntBits = Float.floatToRawIntBits(f10);
-                                            } else if (-126 <= i19 || i19 >= 128) {
-                                                String strSubstring = str.substring(i15, i20);
-                                                Oe.k.d(strSubstring, "substring(...)");
-                                                j11 = ((long) i20) << i12;
+                                            } else if (-126 <= i18 || i18 >= 128) {
+                                                String strSubstring = str.substring(i14, i19);
+                                                Qe.k.d(strSubstring, "substring(...)");
+                                                j11 = ((long) i19) << i11;
                                                 iFloatToRawIntBits = Float.floatToRawIntBits(Float.parseFloat(strSubstring));
                                             } else {
-                                                long j16 = AbstractC1657a.f33013b[i19 + 325];
+                                                long j16 = AbstractC1680a.f33499b[i18 + 325];
                                                 int iNumberOfLeadingZeros = Long.numberOfLeadingZeros(j10);
                                                 long j17 = j10 << iNumberOfLeadingZeros;
                                                 long j18 = j17 & j;
-                                                long j19 = j17 >>> i12;
+                                                long j19 = j17 >>> i11;
                                                 long j20 = j16 & j;
-                                                long j21 = j16 >>> i12;
+                                                long j21 = j16 >>> i11;
                                                 long j22 = j19 * j21;
                                                 long j23 = j21 * j18;
-                                                long j24 = j22 + ((((j19 * j20) + ((j18 * j20) >>> i12)) + (j23 & j)) >>> i12) + (j23 >>> i12);
-                                                int i42 = (int) (j24 >>> 63);
-                                                long j25 = j24 >>> (i42 + 9);
-                                                int i43 = iNumberOfLeadingZeros + (i42 ^ 1);
+                                                long j24 = j22 + ((((j19 * j20) + ((j18 * j20) >>> i11)) + (j23 & j)) >>> i11) + (j23 >>> i11);
+                                                int i41 = (int) (j24 >>> 63);
+                                                long j25 = j24 >>> (i41 + 9);
+                                                int i42 = iNumberOfLeadingZeros + (i41 ^ 1);
                                                 long j26 = j24 & 511;
                                                 if (j26 == 511 || (j26 == 0 && (3 & j25) == 1)) {
-                                                    String strSubstring2 = str.substring(i15, i20);
-                                                    Oe.k.d(strSubstring2, "substring(...)");
-                                                    j11 = ((long) i20) << i12;
+                                                    String strSubstring2 = str.substring(i14, i19);
+                                                    Qe.k.d(strSubstring2, "substring(...)");
+                                                    j11 = ((long) i19) << i11;
                                                     iFloatToRawIntBits = Float.floatToRawIntBits(Float.parseFloat(strSubstring2));
                                                 } else {
                                                     long j27 = (j25 + 1) >>> c10;
                                                     if (j27 >= 9007199254740992L) {
-                                                        i43--;
+                                                        i42--;
                                                         j27 = 4503599627370496L;
                                                     }
                                                     long j28 = j27 & (-4503599627370497L);
-                                                    long j29 = ((((((long) i19) * 217706) >> c11) + ((long) 1024)) + ((long) 63)) - ((long) i43);
+                                                    long j29 = ((((((long) i18) * 217706) >> c11) + ((long) 1024)) + ((long) 63)) - ((long) i42);
                                                     if (j29 < 1 || j29 > 2046) {
-                                                        String strSubstring3 = str.substring(i15, i20);
-                                                        Oe.k.d(strSubstring3, "substring(...)");
-                                                        j11 = ((long) i20) << i12;
+                                                        String strSubstring3 = str.substring(i14, i19);
+                                                        Qe.k.d(strSubstring3, "substring(...)");
+                                                        j11 = ((long) i19) << i11;
                                                         iFloatToRawIntBits = Float.floatToRawIntBits(Float.parseFloat(strSubstring3));
                                                     } else {
-                                                        j11 = ((long) i20) << i12;
+                                                        j11 = ((long) i19) << i11;
                                                         iFloatToRawIntBits = Float.floatToRawIntBits((float) Double.longBitsToDouble((j29 << 52) | j28 | (z ? Long.MIN_VALUE : 0L)));
                                                     }
                                                 }
                                             }
                                             jFloatToRawIntBits = j11 | (((long) iFloatToRawIntBits) & j);
                                         }
-                                        i11 = (int) (jFloatToRawIntBits >>> i12);
+                                        i10 = (int) (jFloatToRawIntBits >>> i11);
                                         fIntBitsToFloat = Float.intBitsToFloat((int) (jFloatToRawIntBits & j));
                                         if (Float.isNaN(fIntBitsToFloat)) {
-                                            fArr = (float[]) this.f1147c;
-                                            i31 = i13 + 1;
-                                            fArr[i13] = fIntBitsToFloat;
-                                            if (i31 >= fArr.length) {
-                                                float[] fArr4 = new float[i31 * 2];
-                                                this.f1147c = fArr4;
+                                            fArr = (float[]) this.f1146c;
+                                            i30 = i12 + 1;
+                                            fArr[i12] = fIntBitsToFloat;
+                                            if (i30 >= fArr.length) {
+                                                float[] fArr4 = new float[i30 * 2];
+                                                this.f1146c = fArr4;
                                                 System.arraycopy(fArr, 0, fArr4, 0, fArr.length);
                                             }
                                         } else {
-                                            i31 = i13;
+                                            i30 = i12;
                                         }
-                                        while (i11 < length) {
-                                            i11++;
+                                        while (i10 < length) {
+                                            i10++;
                                         }
-                                        if (i11 >= length) {
+                                        if (i10 >= length) {
                                         }
                                     }
                                 }
-                                i15 = i11;
-                                i16 = i35 - i14;
-                                if (i35 == length) {
+                                i14 = i10;
+                                i15 = i34 - i13;
+                                if (i34 == length) {
                                     c11 = 16;
                                     c12 = '0';
-                                    i17 = i35;
-                                    i18 = i17;
-                                    i19 = 0;
+                                    i16 = i34;
+                                    i17 = i16;
+                                    i18 = 0;
                                 } else {
                                     c11 = 16;
                                     c12 = '0';
-                                    i17 = i35;
-                                    i18 = i17;
-                                    i19 = 0;
+                                    i16 = i34;
+                                    i17 = i16;
+                                    i18 = 0;
                                 }
-                                if (i16 == 0) {
-                                    j13 = ((long) i17) << i12;
+                                if (i15 == 0) {
+                                    j13 = ((long) i16) << i11;
                                     jFloatToRawIntBits2 = Float.floatToRawIntBits(Float.NaN);
                                     jFloatToRawIntBits = j13 | (jFloatToRawIntBits2 & j);
                                     cCharAt = cCharAt;
                                 } else {
                                     if ((cCharAt2 | ' ') == 101) {
-                                        i20 = i17 + 1;
-                                        if (i20 < length2) {
-                                            cCharAt5 = str.charAt(i20);
+                                        i19 = i16 + 1;
+                                        if (i19 < length2) {
+                                            cCharAt5 = str.charAt(i19);
                                         } else {
                                             cCharAt5 = 0;
                                         }
@@ -738,83 +1029,83 @@ public final class w implements G.c, p306v2.r, Y0, io.sentry.internal.debugmeta.
                                             c14 = 0;
                                         }
                                         if (c14 == 0) {
-                                            i20 = i17 + 2;
+                                            i19 = i16 + 2;
                                         } else {
-                                            i20 = i17 + 2;
+                                            i19 = i16 + 2;
                                         }
-                                        cCharAt6 = str.charAt(i20);
-                                        i21 = 0;
+                                        cCharAt6 = str.charAt(i19);
+                                        i20 = 0;
                                         while (true) {
-                                            if (i20 != length) {
-                                                i28 = cCharAt6 - '0';
-                                                i27 = i19;
-                                                if (((char) i28) < '\n') {
-                                                    if (i21 < 1024) {
-                                                        i21 = (i21 * 10) + i28;
+                                            if (i19 != length) {
+                                                i27 = cCharAt6 - '0';
+                                                i26 = i18;
+                                                if (((char) i27) < '\n') {
+                                                    if (i20 < 1024) {
+                                                        i20 = (i20 * 10) + i27;
                                                     }
-                                                    i20++;
-                                                    if (i20 < length2) {
-                                                        cCharAt7 = str.charAt(i20);
+                                                    i19++;
+                                                    if (i19 < length2) {
+                                                        cCharAt7 = str.charAt(i19);
                                                     } else {
                                                         cCharAt7 = 0;
                                                     }
                                                     cCharAt6 = cCharAt7;
-                                                    i19 = i27;
+                                                    i18 = i26;
                                                 }
                                             } else {
-                                                i27 = i19;
+                                                i26 = i18;
                                             }
                                         }
                                         if (c14 != 0) {
-                                            i21 = -i21;
+                                            i20 = -i20;
                                         }
-                                        i19 = i27 + i21;
+                                        i18 = i26 + i20;
                                     } else {
-                                        i20 = i17;
-                                        i21 = 0;
+                                        i19 = i16;
+                                        i20 = 0;
                                     }
-                                    i22 = 19;
-                                    if (i16 > 19) {
-                                        cCharAt3 = str.charAt(i14);
-                                        i23 = i14;
-                                        while (i20 != length) {
+                                    i21 = 19;
+                                    if (i15 > 19) {
+                                        cCharAt3 = str.charAt(i13);
+                                        i22 = i13;
+                                        while (i19 != length) {
                                             if (cCharAt3 != c12) {
                                             }
                                             if (cCharAt3 == '0') {
-                                                i16--;
+                                                i15--;
                                             }
-                                            i26 = i23 + 1;
-                                            if (i26 < length2) {
-                                                cCharAt3 = str.charAt(i26);
+                                            i25 = i22 + 1;
+                                            if (i25 < length2) {
+                                                cCharAt3 = str.charAt(i25);
                                             } else {
                                                 cCharAt3 = 0;
                                             }
-                                            i23 = i26;
-                                            i22 = 19;
+                                            i22 = i25;
+                                            i21 = 19;
                                             c12 = '0';
                                         }
-                                        if (i16 > i22) {
-                                            char cCharAt12 = str.charAt(i14);
-                                            i24 = i21;
+                                        if (i15 > i21) {
+                                            char cCharAt12 = str.charAt(i13);
+                                            i23 = i20;
                                             j10 = 0;
                                             while (true) {
-                                                if (i14 == i35) {
+                                                if (i13 == i34) {
                                                 }
                                                 if (Long.compareUnsigned(j10, 1000000000000000000L) >= 0) {
-                                                    i19 = (i35 - i14) + i24;
+                                                    i18 = (i34 - i13) + i23;
                                                 } else {
-                                                    cCharAt4 = str.charAt(i18);
-                                                    i25 = i18;
-                                                    while (i25 != i17) {
+                                                    cCharAt4 = str.charAt(i17);
+                                                    i24 = i17;
+                                                    while (i24 != i16) {
                                                         j10 = (j10 * 10) + ((long) (cCharAt4 - '0'));
-                                                        i25++;
-                                                        if (i25 < length2) {
-                                                            cCharAt4 = str.charAt(i25);
+                                                        i24++;
+                                                        if (i24 < length2) {
+                                                            cCharAt4 = str.charAt(i24);
                                                         } else {
                                                             cCharAt4 = 0;
                                                         }
                                                     }
-                                                    i19 = (i18 - i25) + i24;
+                                                    i18 = (i17 - i24) + i23;
                                                 }
                                                 c13 = c10;
                                             }
@@ -826,24 +1117,24 @@ public final class w implements G.c, p306v2.r, Y0, io.sentry.internal.debugmeta.
                                         j10 = j14;
                                         c13 = 0;
                                     }
-                                    if (-10 > i19) {
+                                    if (-10 > i18) {
                                         if (j10 == 0) {
                                             if (z) {
                                                 f10 = -0.0f;
                                             } else {
                                                 f10 = 0.0f;
                                             }
-                                            j11 = ((long) i20) << i12;
+                                            j11 = ((long) i19) << i11;
                                             iFloatToRawIntBits = Float.floatToRawIntBits(f10);
-                                        } else if (-126 <= i19) {
-                                            String strSubstring4 = str.substring(i15, i20);
-                                            Oe.k.d(strSubstring4, "substring(...)");
-                                            j11 = ((long) i20) << i12;
+                                        } else if (-126 <= i18) {
+                                            String strSubstring4 = str.substring(i14, i19);
+                                            Qe.k.d(strSubstring4, "substring(...)");
+                                            j11 = ((long) i19) << i11;
                                             iFloatToRawIntBits = Float.floatToRawIntBits(Float.parseFloat(strSubstring4));
                                         } else {
-                                            String strSubstring5 = str.substring(i15, i20);
-                                            Oe.k.d(strSubstring5, "substring(...)");
-                                            j11 = ((long) i20) << i12;
+                                            String strSubstring5 = str.substring(i14, i19);
+                                            Qe.k.d(strSubstring5, "substring(...)");
+                                            j11 = ((long) i19) << i11;
                                             iFloatToRawIntBits = Float.floatToRawIntBits(Float.parseFloat(strSubstring5));
                                         }
                                     } else if (j10 == 0) {
@@ -852,434 +1143,279 @@ public final class w implements G.c, p306v2.r, Y0, io.sentry.internal.debugmeta.
                                         } else {
                                             f10 = 0.0f;
                                         }
-                                        j11 = ((long) i20) << i12;
+                                        j11 = ((long) i19) << i11;
                                         iFloatToRawIntBits = Float.floatToRawIntBits(f10);
-                                    } else if (-126 <= i19) {
-                                        String strSubstring6 = str.substring(i15, i20);
-                                        Oe.k.d(strSubstring6, "substring(...)");
-                                        j11 = ((long) i20) << i12;
+                                    } else if (-126 <= i18) {
+                                        String strSubstring6 = str.substring(i14, i19);
+                                        Qe.k.d(strSubstring6, "substring(...)");
+                                        j11 = ((long) i19) << i11;
                                         iFloatToRawIntBits = Float.floatToRawIntBits(Float.parseFloat(strSubstring6));
                                     } else {
-                                        String strSubstring7 = str.substring(i15, i20);
-                                        Oe.k.d(strSubstring7, "substring(...)");
-                                        j11 = ((long) i20) << i12;
+                                        String strSubstring7 = str.substring(i14, i19);
+                                        Qe.k.d(strSubstring7, "substring(...)");
+                                        j11 = ((long) i19) << i11;
                                         iFloatToRawIntBits = Float.floatToRawIntBits(Float.parseFloat(strSubstring7));
                                     }
                                     jFloatToRawIntBits = j11 | (((long) iFloatToRawIntBits) & j);
                                 }
-                                i11 = (int) (jFloatToRawIntBits >>> i12);
+                                i10 = (int) (jFloatToRawIntBits >>> i11);
                                 fIntBitsToFloat = Float.intBitsToFloat((int) (jFloatToRawIntBits & j));
                                 if (Float.isNaN(fIntBitsToFloat)) {
-                                    fArr = (float[]) this.f1147c;
-                                    i31 = i13 + 1;
-                                    fArr[i13] = fIntBitsToFloat;
-                                    if (i31 >= fArr.length) {
-                                        float[] fArr5 = new float[i31 * 2];
-                                        this.f1147c = fArr5;
+                                    fArr = (float[]) this.f1146c;
+                                    i30 = i12 + 1;
+                                    fArr[i12] = fIntBitsToFloat;
+                                    if (i30 >= fArr.length) {
+                                        float[] fArr5 = new float[i30 * 2];
+                                        this.f1146c = fArr5;
                                         System.arraycopy(fArr, 0, fArr5, 0, fArr.length);
                                     }
                                 } else {
-                                    i31 = i13;
+                                    i30 = i12;
                                 }
-                                while (i11 < length) {
-                                    i11++;
+                                while (i10 < length) {
+                                    i10++;
                                 }
-                                if (i11 >= length) {
+                                if (i10 >= length) {
                                 }
                             }
                             j = 4294967295L;
                             c10 = 1;
-                            i11 = (int) (jFloatToRawIntBits >>> i12);
+                            i10 = (int) (jFloatToRawIntBits >>> i11);
                             fIntBitsToFloat = Float.intBitsToFloat((int) (jFloatToRawIntBits & j));
                             if (Float.isNaN(fIntBitsToFloat)) {
-                                fArr = (float[]) this.f1147c;
-                                i31 = i13 + 1;
-                                fArr[i13] = fIntBitsToFloat;
-                                if (i31 >= fArr.length) {
-                                    float[] fArr6 = new float[i31 * 2];
-                                    this.f1147c = fArr6;
+                                fArr = (float[]) this.f1146c;
+                                i30 = i12 + 1;
+                                fArr[i12] = fIntBitsToFloat;
+                                if (i30 >= fArr.length) {
+                                    float[] fArr6 = new float[i30 * 2];
+                                    this.f1146c = fArr6;
                                     System.arraycopy(fArr, 0, fArr6, 0, fArr.length);
                                 }
                             } else {
-                                i31 = i13;
+                                i30 = i12;
                             }
-                            while (i11 < length) {
-                                i11++;
+                            while (i10 < length) {
+                                i10++;
                             }
-                            if (i11 >= length) {
+                            if (i10 >= length) {
                             }
                         } else {
-                            i11++;
+                            i10++;
                         }
                     }
                 } else {
                     cCharAt = cCharAt;
-                    i12 = i10;
+                    i11 = i7;
                     c10 = 1;
                 }
-                i30 = i11;
-                float[] fArr7 = (float[]) this.f1147c;
-                int i44 = 2;
+                i29 = i10;
+                float[] fArr7 = (float[]) this.f1146c;
+                int i43 = 2;
                 switch (cCharAt) {
                     case 'A':
-                        int i45 = i31 - 7;
-                        for (int i46 = 0; i46 <= i45; i46 += 7) {
-                            arrayList.add(new C1664h(fArr7[i46], fArr7[i46 + 1], fArr7[i46 + 2], Float.compare(fArr7[i46 + 3], 0.0f) != 0 ? c10 : 0, Float.compare(fArr7[i46 + 4], 0.0f) != 0 ? c10 : 0, fArr7[i46 + 5], fArr7[i46 + 6]));
+                        int i44 = i30 - 7;
+                        for (int i45 = 0; i45 <= i44; i45 += 7) {
+                            arrayList.add(new C1687h(fArr7[i45], fArr7[i45 + 1], fArr7[i45 + 2], Float.compare(fArr7[i45 + 3], 0.0f) != 0 ? c10 : 0, Float.compare(fArr7[i45 + 4], 0.0f) != 0 ? c10 : 0, fArr7[i45 + 5], fArr7[i45 + 6]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case 'C':
-                        int i47 = i31 - 6;
-                        for (int i48 = 0; i48 <= i47; i48 += 6) {
-                            arrayList.add(new p062e1.j(fArr7[i48], fArr7[i48 + 1], fArr7[i48 + 2], fArr7[i48 + 3], fArr7[i48 + 4], fArr7[i48 + 5]));
+                        int i46 = i30 - 6;
+                        for (int i47 = 0; i47 <= i46; i47 += 6) {
+                            arrayList.add(new p063e1.j(fArr7[i47], fArr7[i47 + 1], fArr7[i47 + 2], fArr7[i47 + 3], fArr7[i47 + 4], fArr7[i47 + 5]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case 'H':
-                        int i49 = i31 - 1;
-                        for (int i50 = 0; i50 <= i49; i50++) {
-                            arrayList.add(new p062e1.k(fArr7[i50]));
+                        int i48 = i30 - 1;
+                        for (int i49 = 0; i49 <= i48; i49++) {
+                            arrayList.add(new p063e1.k(fArr7[i49]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case 'L':
-                        int i51 = i31 - 2;
-                        for (int i52 = 0; i52 <= i51; i52 += 2) {
-                            arrayList.add(new p062e1.l(fArr7[i52], fArr7[i52 + 1]));
+                        int i50 = i30 - 2;
+                        for (int i51 = 0; i51 <= i50; i51 += 2) {
+                            arrayList.add(new p063e1.l(fArr7[i51], fArr7[i51 + 1]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case 'M':
-                        int i53 = i31 - 2;
-                        if (i53 >= 0) {
-                            arrayList.add(new p062e1.m(fArr7[0], fArr7[c10]));
-                            while (i44 <= i53) {
-                                arrayList.add(new p062e1.l(fArr7[i44], fArr7[i44 + 1]));
-                                i44 += 2;
+                        int i52 = i30 - 2;
+                        if (i52 >= 0) {
+                            arrayList.add(new p063e1.m(fArr7[0], fArr7[c10]));
+                            while (i43 <= i52) {
+                                arrayList.add(new p063e1.l(fArr7[i43], fArr7[i43 + 1]));
+                                i43 += 2;
                             }
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case 'Q':
-                        int i54 = i31 - 4;
-                        for (int i55 = 0; i55 <= i54; i55 += 4) {
-                            arrayList.add(new p062e1.n(fArr7[i55], fArr7[i55 + 1], fArr7[i55 + 2], fArr7[i55 + 3]));
+                        int i53 = i30 - 4;
+                        for (int i54 = 0; i54 <= i53; i54 += 4) {
+                            arrayList.add(new p063e1.n(fArr7[i54], fArr7[i54 + 1], fArr7[i54 + 2], fArr7[i54 + 3]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case 'S':
-                        int i56 = i31 - 4;
-                        for (int i57 = 0; i57 <= i56; i57 += 4) {
-                            arrayList.add(new p062e1.o(fArr7[i57], fArr7[i57 + 1], fArr7[i57 + 2], fArr7[i57 + 3]));
+                        int i55 = i30 - 4;
+                        for (int i56 = 0; i56 <= i55; i56 += 4) {
+                            arrayList.add(new p063e1.o(fArr7[i56], fArr7[i56 + 1], fArr7[i56 + 2], fArr7[i56 + 3]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case 'T':
-                        int i58 = i31 - 2;
-                        for (int i59 = 0; i59 <= i58; i59 += 2) {
-                            arrayList.add(new p062e1.p(fArr7[i59], fArr7[i59 + 1]));
+                        int i57 = i30 - 2;
+                        for (int i58 = 0; i58 <= i57; i58 += 2) {
+                            arrayList.add(new p063e1.p(fArr7[i58], fArr7[i58 + 1]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case 'V':
-                        int i60 = i31 - 1;
-                        for (int i61 = 0; i61 <= i60; i61++) {
-                            arrayList.add(new p062e1.z(fArr7[i61]));
+                        int i59 = i30 - 1;
+                        for (int i60 = 0; i60 <= i59; i60++) {
+                            arrayList.add(new p063e1.z(fArr7[i60]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case 'Z':
                     case 'z':
-                        arrayList.add(p062e1.i.f33085c);
-                        i10 = i12;
+                        arrayList.add(p063e1.i.f33571c);
+                        i7 = i11;
                         break;
                     case PadEvent.KEYCODE_BUTTON_B /* 97 */:
-                        int i62 = i31 - 7;
-                        for (int i63 = 0; i63 <= i62; i63 += 7) {
-                            arrayList.add(new p062e1.q(fArr7[i63], fArr7[i63 + 1], fArr7[i63 + 2], Float.compare(fArr7[i63 + 3], 0.0f) != 0 ? c10 : 0, Float.compare(fArr7[i63 + 4], 0.0f) != 0 ? c10 : 0, fArr7[i63 + 5], fArr7[i63 + 6]));
+                        int i61 = i30 - 7;
+                        for (int i62 = 0; i62 <= i61; i62 += 7) {
+                            arrayList.add(new p063e1.q(fArr7[i62], fArr7[i62 + 1], fArr7[i62 + 2], Float.compare(fArr7[i62 + 3], 0.0f) != 0 ? c10 : 0, Float.compare(fArr7[i62 + 4], 0.0f) != 0 ? c10 : 0, fArr7[i62 + 5], fArr7[i62 + 6]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case 'c':
-                        int i64 = i31 - 6;
-                        for (int i65 = 0; i65 <= i64; i65 += 6) {
-                            arrayList.add(new p062e1.r(fArr7[i65], fArr7[i65 + 1], fArr7[i65 + 2], fArr7[i65 + 3], fArr7[i65 + 4], fArr7[i65 + 5]));
+                        int i63 = i30 - 6;
+                        for (int i64 = 0; i64 <= i63; i64 += 6) {
+                            arrayList.add(new p063e1.r(fArr7[i64], fArr7[i64 + 1], fArr7[i64 + 2], fArr7[i64 + 3], fArr7[i64 + 4], fArr7[i64 + 5]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case 'h':
-                        int i66 = i31 - 1;
-                        for (int i67 = 0; i67 <= i66; i67++) {
-                            arrayList.add(new p062e1.s(fArr7[i67]));
+                        int i65 = i30 - 1;
+                        for (int i66 = 0; i66 <= i65; i66++) {
+                            arrayList.add(new p063e1.s(fArr7[i66]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case 'l':
-                        int i68 = i31 - 2;
-                        for (int i69 = 0; i69 <= i68; i69 += 2) {
-                            arrayList.add(new p062e1.t(fArr7[i69], fArr7[i69 + 1]));
+                        int i67 = i30 - 2;
+                        for (int i68 = 0; i68 <= i67; i68 += 2) {
+                            arrayList.add(new p063e1.t(fArr7[i68], fArr7[i68 + 1]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case ConstProp.NT_SHARE_TYPE_GARENA /* 109 */:
-                        int i70 = i31 - 2;
-                        if (i70 >= 0) {
-                            arrayList.add(new p062e1.u(fArr7[0], fArr7[c10]));
-                            while (i44 <= i70) {
-                                arrayList.add(new p062e1.t(fArr7[i44], fArr7[i44 + 1]));
-                                i44 += 2;
+                        int i69 = i30 - 2;
+                        if (i69 >= 0) {
+                            arrayList.add(new p063e1.u(fArr7[0], fArr7[c10]));
+                            while (i43 <= i69) {
+                                arrayList.add(new p063e1.t(fArr7[i43], fArr7[i43 + 1]));
+                                i43 += 2;
                             }
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case ConstProp.NT_SHARE_TYPE_VK /* 113 */:
-                        int i71 = i31 - 4;
-                        for (int i72 = 0; i72 <= i71; i72 += 4) {
-                            arrayList.add(new p062e1.v(fArr7[i72], fArr7[i72 + 1], fArr7[i72 + 2], fArr7[i72 + 3]));
+                        int i70 = i30 - 4;
+                        for (int i71 = 0; i71 <= i70; i71 += 4) {
+                            arrayList.add(new p063e1.v(fArr7[i71], fArr7[i71 + 1], fArr7[i71 + 2], fArr7[i71 + 3]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case ConstProp.NT_SHARE_TYPE_FACEBOOK_MESSENGER /* 115 */:
-                        int i73 = i31 - 4;
-                        for (int i74 = 0; i74 <= i73; i74 += 4) {
-                            arrayList.add(new p062e1.w(fArr7[i74], fArr7[i74 + 1], fArr7[i74 + 2], fArr7[i74 + 3]));
+                        int i72 = i30 - 4;
+                        for (int i73 = 0; i73 <= i72; i73 += 4) {
+                            arrayList.add(new p063e1.w(fArr7[i73], fArr7[i73 + 1], fArr7[i73 + 2], fArr7[i73 + 3]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case ConstProp.NT_SHARE_TYPE_FACEBOOK_LIKE /* 116 */:
-                        int i75 = i31 - 2;
-                        for (int i76 = 0; i76 <= i75; i76 += 2) {
-                            arrayList.add(new p062e1.x(fArr7[i76], fArr7[i76 + 1]));
+                        int i74 = i30 - 2;
+                        for (int i75 = 0; i75 <= i74; i75 += 2) {
+                            arrayList.add(new p063e1.x(fArr7[i75], fArr7[i75 + 1]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     case ConstProp.NT_SHARE_TYPE_WEIXIN_ATTENTION /* 118 */:
-                        int i77 = i31 - 1;
-                        for (int i78 = 0; i78 <= i77; i78++) {
-                            arrayList.add(new p062e1.y(fArr7[i78]));
+                        int i76 = i30 - 1;
+                        for (int i77 = 0; i77 <= i76; i77++) {
+                            arrayList.add(new p063e1.y(fArr7[i77]));
                         }
-                        i10 = i12;
+                        i7 = i11;
                         break;
                     default:
                         throw new IllegalArgumentException("Unknown command for: " + cCharAt);
                 }
             } else {
-                i30 = i11;
+                i29 = i10;
             }
         }
-    }
-
-    public void i(String str) {
-        io.sentry.vendor.gson.stream.c cVar = (io.sentry.vendor.gson.stream.c) this.f1146b;
-        if (str != null) {
-            cVar.getClass();
-            if (str.length() != 0) {
-                cVar.f39280d = str;
-                cVar.f39281e = ": ";
-                return;
-            }
-        }
-        cVar.f39280d = null;
-        cVar.f39281e = Constants.COLON_SEPARATOR;
-    }
-
-    public void j(int i10, int i11, int i12, int i13) {
-        CardView cardView = (CardView) this.f1147c;
-        cardView.f18218d.set(i10, i11, i12, i13);
-        Rect rect = cardView.f18217c;
-        super/*android.view.View*/.setPadding(i10 + rect.left, i11 + rect.top, i12 + rect.right, i13 + rect.bottom);
-    }
-
-    public w k(double d9) throws IOException {
-        io.sentry.vendor.gson.stream.c cVar = (io.sentry.vendor.gson.stream.c) this.f1146b;
-        cVar.v();
-        if (cVar.f39282f || !(Double.isNaN(d9) || Double.isInfinite(d9))) {
-            cVar.c();
-            cVar.f39277a.append((CharSequence) Double.toString(d9));
-            return this;
-        }
-        throw new IllegalArgumentException("Numeric values must be finite, but was " + d9);
-    }
-
-    public w l(long j) throws IOException {
-        io.sentry.vendor.gson.stream.c cVar = (io.sentry.vendor.gson.stream.c) this.f1146b;
-        cVar.v();
-        cVar.c();
-        cVar.f39277a.write(Long.toString(j));
-        return this;
-    }
-
-    public w m(S s10, Object obj) {
-        ((I4.d) this.f1147c).V(this, s10, obj);
-        return this;
-    }
-
-    /* JADX WARN: Code duplicated, block: B:33:0x008a  */
-    @Override // p306v2.r
-    public t0 n(View view, t0 t0Var) {
-        boolean z;
-        p254r8.f fVar = (p254r8.f) this.f1146b;
-        F6.n nVar = (F6.n) this.f1147c;
-        int i10 = nVar.f5878a;
-        int i11 = nVar.f5879b;
-        int i12 = nVar.f5880c;
-        q0 q0Var = t0Var.f47671a;
-        p191n2.b bVarG = q0Var.g(519);
-        p191n2.b bVarG2 = q0Var.g(32);
-        BottomSheetBehavior bottomSheetBehavior = (BottomSheetBehavior) fVar.f44618b;
-        int i13 = bVarG.f42209b;
-        int i14 = bVarG.f42210c;
-        int i15 = bVarG.f42208a;
-        bottomSheetBehavior.f23612w = i13;
-        boolean zF = F6.k.f(view);
-        int paddingBottom = view.getPaddingBottom();
-        int paddingLeft = view.getPaddingLeft();
-        int paddingRight = view.getPaddingRight();
-        boolean z2 = bottomSheetBehavior.f23604o;
-        if (z2) {
-            int iA = t0Var.a();
-            bottomSheetBehavior.f23611v = iA;
-            paddingBottom = iA + i12;
-        }
-        if (bottomSheetBehavior.f23605p) {
-            paddingLeft = (zF ? i11 : i10) + i15;
-        }
-        if (bottomSheetBehavior.f23606q) {
-            if (!zF) {
-                i10 = i11;
-            }
-            paddingRight = i10 + i14;
-        }
-        ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
-        boolean z10 = true;
-        if (!bottomSheetBehavior.f23608s || marginLayoutParams.leftMargin == i15) {
-            z = false;
-        } else {
-            marginLayoutParams.leftMargin = i15;
-            z = true;
-        }
-        if (bottomSheetBehavior.f23609t && marginLayoutParams.rightMargin != i14) {
-            marginLayoutParams.rightMargin = i14;
-            z = true;
-        }
-        if (bottomSheetBehavior.f23610u) {
-            int i16 = marginLayoutParams.topMargin;
-            int i17 = bVarG.f42209b;
-            if (i16 != i17) {
-                marginLayoutParams.topMargin = i17;
-            } else {
-                z10 = z;
-            }
-        } else {
-            z10 = z;
-        }
-        if (z10) {
-            view.setLayoutParams(marginLayoutParams);
-        }
-        view.setPadding(paddingLeft, view.getPaddingTop(), paddingRight, paddingBottom);
-        boolean z11 = fVar.f44617a;
-        if (z11) {
-            bottomSheetBehavior.f23602m = bVarG2.f42211d;
-        }
-        if (!z2 && !z11) {
-            return t0Var;
-        }
-        bottomSheetBehavior.T();
-        return t0Var;
-    }
-
-    public w o(Boolean bool) throws IOException {
-        io.sentry.vendor.gson.stream.c cVar = (io.sentry.vendor.gson.stream.c) this.f1146b;
-        if (bool == null) {
-            cVar.g();
-            return this;
-        }
-        cVar.v();
-        cVar.c();
-        cVar.f39277a.write(bool.booleanValue() ? "true" : "false");
-        return this;
     }
 
     @Override // G.c
     public void onSuccess(Object obj) {
-        switch (this.f1145a) {
+        switch (this.f1144a) {
             case 1:
-                p059de.e.k(null, ((S1.i) this.f1146b).b(null));
+                D5.h.x(null, ((S1.i) this.f1145b).b(null));
                 break;
-            case 2:
-            case 3:
             default:
-                ((p286u.r) this.f1147c).f46810m.remove((H) this.f1146b);
-                int iL = AbstractC2594p.l(((p286u.r) this.f1147c).f46799H);
-                if (iL != 1 && iL != 4) {
-                    if (iL == 5 || (iL == 6 && ((p286u.r) this.f1147c).k != 0)) {
-                        ((p286u.r) this.f1147c).u("Camera reopen required. Checking if the current camera can be closed safely.", null);
-                    }
-                }
-                if (((p286u.r) this.f1147c).f46810m.isEmpty()) {
-                    p286u.r rVar = (p286u.r) this.f1147c;
-                    if (rVar.j != null) {
-                        rVar.u("closing camera", null);
-                        ((p286u.r) this.f1147c).j.close();
-                        ((p286u.r) this.f1147c).j = null;
-                    }
-                }
-                break;
-            case 4:
                 L.m mVar = (L.m) obj;
                 mVar.getClass();
-                ((L.c) ((U3.m) this.f1147c).f13272b).a(mVar);
-                break;
-            case 5:
-                p059de.e.k("Unexpected result from SurfaceRequest. Surface was provided twice.", ((C0117k) obj).f1830a != 3);
-                Y4.b.n("TextureViewImpl", "SurfaceTexture about to manually be destroyed");
-                ((SurfaceTexture) this.f1146b).release();
-                R.r rVar2 = ((R.q) this.f1147c).f12384a;
-                if (rVar2.j != null) {
-                    rVar2.j = null;
-                }
+                ((L.c) ((U3.m) this.f1146c).f13760b).a(mVar);
                 break;
         }
     }
 
-    public w p(Number number) throws IOException {
-        io.sentry.vendor.gson.stream.c cVar = (io.sentry.vendor.gson.stream.c) this.f1146b;
-        if (number == null) {
-            cVar.g();
-            return this;
+    public synchronized p030bg.j p() {
+        p030bg.j jVar;
+        jVar = (p030bg.j) this.f1145b;
+        if (jVar != null) {
+            p030bg.j jVar2 = jVar.f21172c;
+            this.f1145b = jVar2;
+            if (jVar2 == null) {
+                this.f1146c = null;
+            }
         }
-        cVar.v();
-        String string = number.toString();
-        if (cVar.f39282f || !(string.equals("-Infinity") || string.equals("Infinity") || string.equals("NaN"))) {
-            cVar.c();
-            cVar.f39277a.append((CharSequence) string);
-            return this;
-        }
-        throw new IllegalArgumentException("Numeric values must be finite, but was " + number);
+        return jVar;
     }
 
-    public w q(String str) {
-        io.sentry.vendor.gson.stream.c cVar = (io.sentry.vendor.gson.stream.c) this.f1146b;
-        if (str == null) {
-            cVar.g();
-            return this;
+    public void q(String str, String str2, Long l10) {
+        AtomicLong atomicLong = (AtomicLong) ((Map) ((io.sentry.util.d) ((I4.c) this.f1145b).f7674b).a()).get(new io.sentry.clientreport.c(str, str2));
+        if (atomicLong != null) {
+            atomicLong.addAndGet(l10.longValue());
         }
-        cVar.v();
-        cVar.c();
-        cVar.k(str);
-        return this;
     }
 
-    public w r(boolean z) throws IOException {
-        io.sentry.vendor.gson.stream.c cVar = (io.sentry.vendor.gson.stream.c) this.f1146b;
-        cVar.v();
-        cVar.c();
-        cVar.f39277a.write(z ? "true" : "false");
-        return this;
+    public void r(io.sentry.clientreport.b bVar) {
+        if (bVar == null) {
+            return;
+        }
+        for (io.sentry.clientreport.e eVar : bVar.f38967b) {
+            q(eVar.f38971a, eVar.f38972b, eVar.f38973c);
+        }
+    }
+
+    public void s(int i7, int i10, int i11, int i12) {
+        CardView cardView = (CardView) this.f1146c;
+        cardView.f18757d.set(i7, i10, i11, i12);
+        Rect rect = cardView.f18756c;
+        super/*android.view.View*/.setPadding(i7 + rect.left, i10 + rect.top, i11 + rect.right, i12 + rect.bottom);
+    }
+
+    public int t(CaptureRequest captureRequest, F.i iVar, CameraCaptureSession.CaptureCallback captureCallback) {
+        return ((CameraCaptureSession) this.f1145b).setRepeatingRequest(captureRequest, new C2542f(iVar, captureCallback), ((p302v.i) this.f1146c).f47628a);
     }
 
     public String toString() {
-        switch (this.f1145a) {
+        switch (this.f1144a) {
             case 11:
                 return "SecurityResourcesReader{mKey=, encrypt=true}";
             default:
@@ -1287,71 +1423,115 @@ public final class w implements G.c, p306v2.r, Y0, io.sentry.internal.debugmeta.
         }
     }
 
+    public /* synthetic */ w(int i7, boolean z) {
+        this.f1144a = i7;
+    }
+
     public w(Context context, String str) {
-        this.f1145a = 11;
-        this.f1146b = new ConcurrentHashMap();
-        this.f1147c = new I4.d(context, str);
+        String str2;
+        Object rVar;
+        this.f1144a = 11;
+        this.f1145b = new ConcurrentHashMap();
+        U7.e eVar = new U7.e();
+        String strD = p179m5.a.d(context, str, "agc_plugin_", "crypto");
+        if (strD != null) {
+            try {
+                str2 = new String(p166l7.a.a(strD), "utf-8");
+            } catch (UnsupportedEncodingException | IllegalArgumentException e5) {
+                p112h8.e.k(e5, new StringBuilder("UnsupportedEncodingException"), "ReaderStrategy");
+                str2 = null;
+            }
+        } else {
+            str2 = null;
+        }
+        if (TextUtils.isEmpty(str2)) {
+            rVar = new U3.r(context, str);
+        } else {
+            p237q5.d dVar = new p237q5.d();
+            Log.d("AGC_FlexibleDecrypt", "init");
+            dVar.f43969b = context;
+            dVar.f43968a = str;
+            rVar = dVar;
+        }
+        eVar.f13835a = rVar;
+        this.f1146c = eVar;
     }
 
-    public /* synthetic */ w(Object obj, Object obj2, boolean z, int i10) {
-        this.f1145a = i10;
-        this.f1147c = obj;
-        this.f1146b = obj2;
+    public /* synthetic */ w(Object obj, Object obj2, boolean z, int i7) {
+        this.f1144a = i7;
+        this.f1146c = obj;
+        this.f1145b = obj2;
     }
 
-    public w(Writer writer, int i10) {
-        this.f1145a = 9;
-        this.f1146b = new io.sentry.vendor.gson.stream.c(writer);
-        this.f1147c = new I4.d(i10);
+    public w(String str, HashMap map) {
+        this.f1144a = 9;
+        p121i1.c.R(str, "url is required");
+        try {
+            this.f1145b = URI.create(str).toURL();
+            this.f1146c = map;
+        } catch (MalformedURLException e5) {
+            throw new IllegalArgumentException("Failed to compose the Sentry's server URL.", e5);
+        }
     }
 
-    public w(Context context, S s10) {
-        this.f1145a = 10;
-        io.sentry.util.d dVar = io.sentry.android.core.E.f38037a;
-        Context applicationContext = context.getApplicationContext();
-        this.f1146b = applicationContext != null ? applicationContext : context;
-        this.f1147c = s10;
+    public w(o2 o2Var) {
+        this.f1144a = 10;
+        this.f1146c = o2Var;
+        this.f1145b = new I4.c(23);
     }
 
-    public w(int i10) {
-        this.f1145a = i10;
-        switch (i10) {
-            case 8:
-                this.f1147c = new float[64];
-                break;
+    public w(p050d4.s sVar, U3.e eVar, p030bg.i iVar) {
+        this.f1144a = 12;
+        this.f1145b = sVar;
+        this.f1146c = iVar;
+    }
+
+    public w(CameraCaptureSession cameraCaptureSession, p302v.i iVar) {
+        this.f1144a = 15;
+        cameraCaptureSession.getClass();
+        this.f1145b = cameraCaptureSession;
+        this.f1146c = iVar;
+    }
+
+    public w(int i7) {
+        this.f1144a = i7;
+        switch (i7) {
             case 13:
-                this.f1146b = new H0.e(new Reference[16]);
-                this.f1147c = new ReferenceQueue();
+                this.f1145b = new H0.e(new Reference[16]);
+                this.f1146c = new ReferenceQueue();
+                break;
+            default:
+                this.f1146c = new float[64];
                 break;
         }
     }
 
     public w(View view) {
-        this.f1145a = 0;
-        this.f1146b = view;
-        this.f1147c = p179m5.a.J(p357ye.i.f48730c, new v(0, this));
+        this.f1144a = 0;
+        this.f1145b = view;
+        this.f1146c = U3.f.I(Ae.j.f1684c, new v(0, this));
     }
 
-    public w(p101gf.h hVar, p101gf.b bVar) {
-        this.f1145a = 12;
-        p101gf.d dVar = p101gf.d.f36759i;
-        p101gf.e eVar = p101gf.e.f36760i;
-        this.f1146b = hVar;
-        this.f1147c = bVar;
+    public w(Context context, Object obj, LinkedHashSet linkedHashSet) {
+        p302v.r rVarA;
+        this.f1144a = 14;
+        p247r.e eVar = new p247r.e();
+        this.f1145b = new HashMap();
+        this.f1146c = eVar;
+        if (obj instanceof p302v.r) {
+            rVarA = (p302v.r) obj;
+        } else {
+            rVarA = p302v.r.a(context, E.e.x());
+        }
+        Iterator it = linkedHashSet.iterator();
+        while (it.hasNext()) {
+            String str = (String) it.next();
+            ((HashMap) this.f1145b).put(str, new S(context, str, rVarA, (p247r.e) this.f1146c));
+        }
     }
 
     public w(CardView cardView) {
-        this.f1145a = 6;
-        this.f1147c = cardView;
-    }
-
-    public w(p293u6.e eVar, p293u6.e eVar2) {
-        this.f1145a = 15;
-        p059de.e.g(eVar.f46972a <= eVar2.f46972a);
-        this.f1146b = eVar;
-        this.f1147c = eVar2;
-    }
-
-    private final void g(Throwable th) {
+        this.f1144a = 6;
+        this.f1146c = cardView;
     }
 }

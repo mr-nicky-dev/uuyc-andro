@@ -1,6 +1,6 @@
 package com.netease.ntunisdk.base.utils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class CRC64 {
     private static final long[] crcTable = new long[256];
@@ -8,12 +8,12 @@ public class CRC64 {
     private long crc = -1;
 
     static {
-        for (int i10 = 0; i10 < crcTable.length; i10++) {
-            long j = i10;
-            for (int i11 = 0; i11 < 8; i11++) {
+        for (int i7 = 0; i7 < crcTable.length; i7++) {
+            long j = i7;
+            for (int i10 = 0; i10 < 8; i10++) {
                 j = (j & 1) == 1 ? (j >>> 1) ^ poly : j >>> 1;
             }
-            crcTable[i10] = j;
+            crcTable[i7] = j;
         }
     }
 
@@ -31,15 +31,15 @@ public class CRC64 {
         update(bArr, 0, bArr.length);
     }
 
-    public void update(byte[] bArr, int i10, int i11) {
-        int i12 = i11 + i10;
-        while (i10 < i12) {
+    public void update(byte[] bArr, int i7, int i10) {
+        int i11 = i10 + i7;
+        while (i7 < i11) {
             long[] jArr = crcTable;
-            int i13 = i10 + 1;
-            byte b4 = bArr[i10];
+            int i12 = i7 + 1;
+            byte b4 = bArr[i7];
             long j = this.crc;
             this.crc = (j >>> 8) ^ jArr[(b4 ^ ((int) j)) & 255];
-            i10 = i13;
+            i7 = i12;
         }
     }
 }

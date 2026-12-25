@@ -1,5 +1,6 @@
 package com.meizu.cloud.pushsdk;
 
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.content.Intent;
 import android.util.SparseArray;
@@ -21,25 +22,24 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class b {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static volatile b f26504b;
+    private static volatile b f25733b;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final SparseArray<c> f26505a;
+    private final SparseArray<c> f25734a;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private Map<String, com.meizu.cloud.pushsdk.handler.a> f26506c;
+    private Map<String, com.meizu.cloud.pushsdk.handler.a> f25735c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private com.meizu.cloud.pushsdk.handler.a.f.a f26507d;
+    private com.meizu.cloud.pushsdk.handler.a.f.a f25736d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private com.meizu.cloud.pushsdk.handler.a.a.a f26508e;
+    private com.meizu.cloud.pushsdk.handler.a.a.a f25737e;
 
     public class a extends com.meizu.cloud.pushsdk.handler.a {
         public a() {
@@ -47,7 +47,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.a
         public void a(Context context, Intent intent) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -58,7 +58,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.b
         public void b(Context context, MzPushMessage mzPushMessage) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -69,7 +69,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.b
         public void c(Context context, MzPushMessage mzPushMessage) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -80,7 +80,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.b
         public void a(Context context, MzPushMessage mzPushMessage) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -91,7 +91,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.b
         public void b(Context context, String str) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -102,7 +102,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.b
         public void c(Context context, String str) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -113,7 +113,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.b
         public void a(Context context, PushSwitchStatus pushSwitchStatus) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -124,7 +124,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.b
         public void a(Context context, RegisterStatus registerStatus) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -135,7 +135,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.b
         public void a(Context context, SubAliasStatus subAliasStatus) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -146,7 +146,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.b
         public void a(Context context, SubTagsStatus subTagsStatus) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -157,7 +157,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.b
         public void a(Context context, UnRegisterStatus unRegisterStatus) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -168,7 +168,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.b
         public void a(Context context, String str) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -179,7 +179,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.b
         public void a(Context context, String str, String str2) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -190,7 +190,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.b
         public void a(Context context, boolean z) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -201,7 +201,7 @@ public class b {
 
         @Override // com.meizu.cloud.pushsdk.handler.b
         public void a(PushNotificationBuilder pushNotificationBuilder) {
-            Iterator it = b.this.f26506c.entrySet().iterator();
+            Iterator it = b.this.f25735c.entrySet().iterator();
             while (it.hasNext()) {
                 com.meizu.cloud.pushsdk.handler.a aVar = (com.meizu.cloud.pushsdk.handler.a) ((Map.Entry) it.next()).getValue();
                 if (aVar != null) {
@@ -216,23 +216,23 @@ public class b {
     }
 
     public static b a(Context context) {
-        if (f26504b == null) {
+        if (f25733b == null) {
             synchronized (b.class) {
                 try {
-                    if (f26504b == null) {
+                    if (f25733b == null) {
                         DebugLogger.i("PushMessageProxy", "PushMessageProxy init");
-                        f26504b = new b(context);
+                        f25733b = new b(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f26504b;
+        return f25733b;
     }
 
     public com.meizu.cloud.pushsdk.handler.a.a.a b() {
-        return this.f26508e;
+        return this.f25737e;
     }
 
     public b(Context context, List<c> list) {
@@ -240,22 +240,22 @@ public class b {
     }
 
     public b a(c cVar) {
-        this.f26505a.put(cVar.a(), cVar);
+        this.f25734a.put(cVar.a(), cVar);
         return this;
     }
 
     public b(Context context, List<c> list, com.meizu.cloud.pushsdk.handler.a aVar) {
-        this.f26505a = new SparseArray<>();
+        this.f25734a = new SparseArray<>();
         if (context == null) {
             throw new IllegalArgumentException("Context must not be null.");
         }
         Context applicationContext = context.getApplicationContext();
-        this.f26506c = new HashMap();
+        this.f25735c = new HashMap();
         a aVar2 = new a();
         if (PushConstants.PUSH_PACKAGE_NAME.equalsIgnoreCase(applicationContext.getPackageName())) {
-            this.f26507d = new com.meizu.cloud.pushsdk.handler.a.f.a(applicationContext);
+            this.f25736d = new com.meizu.cloud.pushsdk.handler.a.f.a(applicationContext);
             if (MinSdkChecker.isSupportNotificationSort()) {
-                this.f26508e = new com.meizu.cloud.pushsdk.handler.a.a.a(applicationContext);
+                this.f25737e = new com.meizu.cloud.pushsdk.handler.a.a.a(applicationContext);
             }
         }
         if (list != null) {
@@ -285,7 +285,7 @@ public class b {
     }
 
     public b a(String str, com.meizu.cloud.pushsdk.handler.a aVar) {
-        this.f26506c.put(str, aVar);
+        this.f25735c.put(str, aVar);
         return this;
     }
 
@@ -301,17 +301,17 @@ public class b {
     }
 
     public com.meizu.cloud.pushsdk.handler.a.f.a a() {
-        return this.f26507d;
+        return this.f25736d;
     }
 
     public void a(Intent intent) {
         DebugLogger.e("PushMessageProxy", "process message start");
         try {
             DebugLogger.i("PushMessageProxy", "receive action " + intent.getAction() + " method " + intent.getStringExtra("method"));
-            for (int i10 = 0; i10 < this.f26505a.size() && !this.f26505a.valueAt(i10).b(intent); i10++) {
+            for (int i7 = 0; i7 < this.f25734a.size() && !this.f25734a.valueAt(i7).b(intent); i7++) {
             }
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("process message error "), "PushMessageProxy");
+            AbstractC0945a.y(e5, new StringBuilder("process message error "), "PushMessageProxy");
         }
     }
 }

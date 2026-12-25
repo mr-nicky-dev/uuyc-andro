@@ -16,24 +16,24 @@ import java.util.Map;
 public class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f26499a = "b";
+    private static final String f25728a = "b";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final HashMap<String, String> f26500b;
+    private final HashMap<String, String> f25729b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final HashMap<String, Object> f26501c;
+    private final HashMap<String, Object> f25730c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final HashMap<String, Object> f26502d;
+    private final HashMap<String, Object> f25731d;
 
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private Context f26503a = null;
+        private Context f25732a = null;
 
         public a a(Context context) {
-            this.f26503a = context;
+            this.f25732a = context;
             return this;
         }
 
@@ -43,17 +43,17 @@ public class b {
     }
 
     private b(a aVar) {
-        this.f26500b = new HashMap<>();
-        this.f26501c = new HashMap<>();
-        this.f26502d = new HashMap<>();
+        this.f25729b = new HashMap<>();
+        this.f25730c = new HashMap<>();
+        this.f25731d = new HashMap<>();
         d();
-        if (aVar.f26503a != null) {
-            b(aVar.f26503a);
-            a(aVar.f26503a);
-            c(aVar.f26503a);
-            d(aVar.f26503a);
+        if (aVar.f25732a != null) {
+            b(aVar.f25732a);
+            a(aVar.f25732a);
+            c(aVar.f25732a);
+            d(aVar.f25732a);
         }
-        DebugLogger.i(f26499a, "Subject created successfully.");
+        DebugLogger.i(f25728a, "Subject created successfully.");
     }
 
     private void d() {
@@ -65,15 +65,15 @@ public class b {
     }
 
     public Map<String, String> a() {
-        return this.f26500b;
+        return this.f25729b;
     }
 
     public Map<String, Object> b() {
-        return this.f26501c;
+        return this.f25730c;
     }
 
     public Map<String, Object> c() {
-        return this.f26502d;
+        return this.f25731d;
     }
 
     private void b(Context context) {
@@ -94,14 +94,14 @@ public class b {
     public void a(Context context) {
         Point pointD = e.d(context);
         if (pointD == null) {
-            DebugLogger.e(f26499a, "screen information not available.");
+            DebugLogger.e(f25728a, "screen information not available.");
         } else {
             a("ss", pointD.x, pointD.y);
         }
     }
 
-    private void a(String str, int i10, int i11) {
-        this.f26500b.put(str, i10 + PushConstantsImpl.KEY_SEPARATOR + i11);
+    private void a(String str, int i7, int i10) {
+        this.f25729b.put(str, i7 + PushConstantsImpl.KEY_SEPARATOR + i10);
     }
 
     private void b(String str, Object obj) {
@@ -111,7 +111,7 @@ public class b {
         if ((obj instanceof String) && ((String) obj).isEmpty()) {
             return;
         }
-        this.f26502d.put(str, obj);
+        this.f25731d.put(str, obj);
     }
 
     private void a(String str, Object obj) {
@@ -121,13 +121,13 @@ public class b {
         if ((obj instanceof String) && ((String) obj).isEmpty()) {
             return;
         }
-        this.f26501c.put(str, obj);
+        this.f25730c.put(str, obj);
     }
 
     private void a(String str, String str2) {
         if (TextUtils.isEmpty(str) || TextUtils.isEmpty(str2)) {
             return;
         }
-        this.f26500b.put(str, str2);
+        this.f25729b.put(str, str2);
     }
 }

@@ -1,14 +1,14 @@
 package com.remote.proto;
 
-import p027bc.D6;
-import p027bc.E6;
-import p027bc.U3;
+import p057dc.D6;
+import p057dc.E6;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class SendRotationToRoom extends SendToRom {
-    @Override // p277t5.a
-    public final U3 q() {
-        return U3.c(super.q(), null, null, null, null, null, new E6(D6.RomMsg_Rotation, null, 0), null, null, null, null, null, null, null, 536869887);
+    @Override // android.support.v4.media.session.f
+    public final U3 u() {
+        return U3.c(super.u(), null, null, null, null, null, new E6(D6.RomMsg_Rotation, null, 0), null, null, null, null, null, null, null, 536869887);
     }
 }

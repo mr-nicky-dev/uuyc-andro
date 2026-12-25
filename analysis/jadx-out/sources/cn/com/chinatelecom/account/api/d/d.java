@@ -1,6 +1,6 @@
 package cn.com.chinatelecom.account.api.d;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.content.pm.PackageManager;
 import android.os.Process;
@@ -25,16 +25,16 @@ import java.util.regex.Pattern;
 public class d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f22764a = "cn.com.chinatelecom.account.api.d.d";
+    private static final String f21995a = "cn.com.chinatelecom.account.api.d.d";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static String f22765b = "";
+    private static String f21996b = "";
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final Pattern f22766c = Pattern.compile("^(25[0-5]|2[0-4]\\d|[0-1]?\\d?\\d)(\\.(25[0-5]|2[0-4]\\d|[0-1]?\\d?\\d)){3}$");
+    private static final Pattern f21997c = Pattern.compile("^(25[0-5]|2[0-4]\\d|[0-1]?\\d?\\d)(\\.(25[0-5]|2[0-4]\\d|[0-1]?\\d?\\d)){3}$");
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static String f22767d = "";
+    private static String f21998d = "";
 
     public static String a() {
         String string = UUID.randomUUID().toString();
@@ -58,10 +58,10 @@ public class d {
     public static boolean c() {
         String strA = l.a(new byte[]{67, 31, 21, 31, 24, 9, 1, 67, 14, 5, 2, 67, 31, 25});
         String strA2 = l.a(new byte[]{67, 31, 21, 31, 24, 9, 1, 67, 20, 14, 5, 2, 67, 31, 25});
-        if (AbstractC0978a.z(strA) && c(strA)) {
+        if (AbstractC0945a.x(strA) && c(strA)) {
             return true;
         }
-        return AbstractC0978a.z(strA2) && c(strA2);
+        return AbstractC0945a.x(strA2) && c(strA2);
     }
 
     public static boolean d() throws SocketException {
@@ -210,9 +210,9 @@ public class d {
             String strA5 = l.a(new byte[]{1, 13, 5, 2});
             String strA6 = l.a(new byte[]{4, 13, 2, 8, 0, 9, 36, 3, 3, 7, 9, 8, 33, 9, 24, 4, 3, 8});
             String strA7 = l.a(new byte[]{15, 3, 1, 66, 31, 13, 25, 30, 5, 7, 66, 31, 25, 14, 31, 24, 30, 13, 24, 9, 66, 33, 63, 72, 94});
-            int i10 = 0;
+            int i7 = 0;
             for (StackTraceElement stackTraceElement : e5.getStackTrace()) {
-                if (stackTraceElement.getClassName().equals(strA) && (i10 = i10 + 1) == 2) {
+                if (stackTraceElement.getClassName().equals(strA) && (i7 = i7 + 1) == 2) {
                     return true;
                 }
                 if (stackTraceElement.getClassName().equals(strA7) && stackTraceElement.getMethodName().equals(strA4)) {
@@ -230,16 +230,16 @@ public class d {
     }
 
     public static String a(Context context) {
-        if (TextUtils.isEmpty(f22767d)) {
+        if (TextUtils.isEmpty(f21998d)) {
             String strE = e(context);
-            f22767d = strE;
+            f21998d = strE;
             if (TextUtils.isEmpty(strE)) {
                 String strF = f(context);
-                f22767d = strF;
+                f21998d = strF;
                 a(context, strF);
             }
         }
-        return f22767d;
+        return f21998d;
     }
 
     private static String b(String str) {
@@ -250,12 +250,12 @@ public class d {
             messageDigest.update(bytes);
             byte[] bArrDigest = messageDigest.digest();
             char[] cArr2 = new char[bArrDigest.length * 2];
-            int i10 = 0;
+            int i7 = 0;
             for (byte b4 : bArrDigest) {
-                int i11 = i10 + 1;
-                cArr2[i10] = cArr[(b4 >>> 4) & 15];
-                i10 += 2;
-                cArr2[i11] = cArr[b4 & 15];
+                int i10 = i7 + 1;
+                cArr2[i7] = cArr[(b4 >>> 4) & 15];
+                i7 += 2;
+                cArr2[i10] = cArr[b4 & 15];
             }
             return new String(cArr2);
         } catch (Exception unused) {
@@ -333,7 +333,7 @@ public class d {
     }
 
     public static boolean a(String str) {
-        return str != null && f22766c.matcher(str).matches();
+        return str != null && f21997c.matcher(str).matches();
     }
 
     public static boolean c(Context context) {

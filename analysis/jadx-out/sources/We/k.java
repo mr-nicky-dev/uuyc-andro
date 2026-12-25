@@ -1,51 +1,56 @@
 package We;
 
-import Vc.p;
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.List;
-import p370ze.s;
-
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class k extends l {
-    public static i E(Iterator it) {
-        Oe.k.e(it, "<this>");
-        return new a(new Je.b(2, it));
+public final class k extends i implements e {
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public static final k f15169d = new k(1, 0);
+
+    public k(long j, long j10) {
+        super(j, j10, 1L);
     }
 
-    public static g F(Je.b bVar, Ne.d dVar) {
-        return new g(bVar, true, dVar);
+    @Override // We.e
+    public final Comparable a() {
+        return Long.valueOf(this.f15162a);
     }
 
-    public static g G(i iVar) {
-        return new g(iVar, false, new p(8));
+    @Override // We.e
+    public final Comparable b() {
+        return Long.valueOf(this.f15163b);
     }
 
-    public static i H(Object obj, Ne.d dVar) {
-        if (obj == null) {
-            return e.f14985a;
+    @Override // We.i
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof k)) {
+            return false;
         }
-        return new h(0, new Vf.f(2, obj), dVar);
+        if (isEmpty() && ((k) obj).isEmpty()) {
+            return true;
+        }
+        k kVar = (k) obj;
+        return this.f15162a == kVar.f15162a && this.f15163b == kVar.f15163b;
     }
 
-    public static i I(Object... objArr) {
-        return objArr.length == 0 ? e.f14985a : new Je.b(4, objArr);
+    @Override // We.i
+    public final int hashCode() {
+        if (isEmpty()) {
+            return -1;
+        }
+        long j = this.f15162a;
+        long j10 = ((long) 31) * (j ^ (j >>> 32));
+        long j11 = this.f15163b;
+        return (int) (j10 + (j11 ^ (j11 >>> 32)));
     }
 
-    public static List J(i iVar) {
-        Iterator it = iVar.iterator();
-        if (!it.hasNext()) {
-            return s.f49141a;
-        }
-        Object next = it.next();
-        if (!it.hasNext()) {
-            return D5.a.M(next);
-        }
-        ArrayList arrayList = new ArrayList();
-        arrayList.add(next);
-        while (it.hasNext()) {
-            arrayList.add(it.next());
-        }
-        return arrayList;
+    @Override // We.i, We.e
+    public final boolean isEmpty() {
+        return this.f15162a > this.f15163b;
+    }
+
+    @Override // We.i
+    public final String toString() {
+        return this.f15162a + ".." + this.f15163b;
     }
 }

@@ -1,22 +1,22 @@
 package I3;
 
+import Be.t;
 import androidx.window.sidecar.SidecarDeviceState;
 import androidx.window.sidecar.SidecarWindowLayoutInfo;
 import java.lang.reflect.InvocationTargetException;
 import java.util.List;
-import p370ze.s;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class b {
     public static int a(SidecarDeviceState sidecarDeviceState) {
-        Oe.k.e(sidecarDeviceState, "sidecarDeviceState");
+        Qe.k.e(sidecarDeviceState, "sidecarDeviceState");
         try {
             try {
                 return sidecarDeviceState.posture;
             } catch (NoSuchFieldError unused) {
                 Object objInvoke = SidecarDeviceState.class.getMethod("getPosture", null).invoke(sidecarDeviceState, null);
-                Oe.k.c(objInvoke, "null cannot be cast to non-null type kotlin.Int");
+                Qe.k.c(objInvoke, "null cannot be cast to non-null type kotlin.Int");
                 return ((Integer) objInvoke).intValue();
             }
         } catch (IllegalAccessException | NoSuchMethodException | InvocationTargetException unused2) {
@@ -25,7 +25,7 @@ public abstract class b {
     }
 
     public static int b(SidecarDeviceState sidecarDeviceState) {
-        Oe.k.e(sidecarDeviceState, "sidecarDeviceState");
+        Qe.k.e(sidecarDeviceState, "sidecarDeviceState");
         int iA = a(sidecarDeviceState);
         if (iA < 0 || iA > 4) {
             return 0;
@@ -34,29 +34,29 @@ public abstract class b {
     }
 
     public static List c(SidecarWindowLayoutInfo sidecarWindowLayoutInfo) {
-        s sVar = s.f49141a;
-        Oe.k.e(sidecarWindowLayoutInfo, "info");
+        t tVar = t.f2604a;
+        Qe.k.e(sidecarWindowLayoutInfo, "info");
         try {
             try {
                 List list = sidecarWindowLayoutInfo.displayFeatures;
-                return list == null ? sVar : list;
+                return list == null ? tVar : list;
             } catch (NoSuchFieldError unused) {
                 Object objInvoke = SidecarWindowLayoutInfo.class.getMethod("getDisplayFeatures", null).invoke(sidecarWindowLayoutInfo, null);
-                Oe.k.c(objInvoke, "null cannot be cast to non-null type kotlin.collections.List<androidx.window.sidecar.SidecarDisplayFeature>");
+                Qe.k.c(objInvoke, "null cannot be cast to non-null type kotlin.collections.List<androidx.window.sidecar.SidecarDisplayFeature>");
                 return (List) objInvoke;
             }
         } catch (IllegalAccessException | NoSuchMethodException | InvocationTargetException unused2) {
         }
     }
 
-    public static void d(SidecarDeviceState sidecarDeviceState, int i10) {
+    public static void d(SidecarDeviceState sidecarDeviceState, int i7) {
         try {
             try {
-                sidecarDeviceState.posture = i10;
+                sidecarDeviceState.posture = i7;
             } catch (IllegalAccessException | NoSuchMethodException | InvocationTargetException unused) {
             }
         } catch (NoSuchFieldError unused2) {
-            SidecarDeviceState.class.getMethod("setPosture", Integer.TYPE).invoke(sidecarDeviceState, Integer.valueOf(i10));
+            SidecarDeviceState.class.getMethod("setPosture", Integer.TYPE).invoke(sidecarDeviceState, Integer.valueOf(i7));
         }
     }
 }

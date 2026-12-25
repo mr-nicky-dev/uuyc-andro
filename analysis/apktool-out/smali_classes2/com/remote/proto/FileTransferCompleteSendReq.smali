@@ -1,18 +1,18 @@
 .class public final Lcom/remote/proto/FileTransferCompleteSendReq;
 .super Lcom/remote/proto/FileTransferFtpSendReq;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final o:I
+.field public final e:I
 
-.field public final p:I
+.field public final f:I
 
-.field public final q:Lbc/m3;
+.field public final g:Ldc/m3;
 
 
 # direct methods
-.method public constructor <init>(IILbc/m3;)V
+.method public constructor <init>(IILdc/m3;)V
     .locals 1
 
     .line 1
@@ -24,15 +24,15 @@
     .line 3
     .line 4
     .line 5
-    iput p1, p0, Lcom/remote/proto/FileTransferCompleteSendReq;->o:I
+    iput p1, p0, Lcom/remote/proto/FileTransferCompleteSendReq;->e:I
 
     .line 6
     .line 7
-    iput p2, p0, Lcom/remote/proto/FileTransferCompleteSendReq;->p:I
+    iput p2, p0, Lcom/remote/proto/FileTransferCompleteSendReq;->f:I
 
     .line 8
     .line 9
-    iput-object p3, p0, Lcom/remote/proto/FileTransferCompleteSendReq;->q:Lbc/m3;
+    iput-object p3, p0, Lcom/remote/proto/FileTransferCompleteSendReq;->g:Ldc/m3;
 
     .line 10
     .line 11
@@ -41,7 +41,7 @@
 
 
 # virtual methods
-.method public final Q()Lbc/i6;
+.method public final K0()Ldc/i6;
     .locals 26
 
     .line 1
@@ -49,47 +49,47 @@
 
     .line 2
     .line 3
-    new-instance v1, Lbc/i6;
+    new-instance v1, Ldc/i6;
 
     .line 4
     .line 5
-    new-instance v2, Lbc/o3;
+    new-instance v2, Ldc/o3;
 
     .line 6
     .line 7
-    new-instance v7, Lbc/i3;
+    new-instance v7, Ldc/i3;
 
     .line 8
     .line 9
-    new-instance v3, Lbc/i7;
+    new-instance v3, Ldc/i7;
 
     .line 10
     .line 11
-    iget v4, v0, Lcom/remote/proto/FileTransferCompleteSendReq;->p:I
+    iget v4, v0, Lcom/remote/proto/FileTransferCompleteSendReq;->f:I
 
     .line 12
     .line 13
     const/4 v5, 0x4
 
     .line 14
-    iget v6, v0, Lcom/remote/proto/FileTransferCompleteSendReq;->o:I
+    iget v6, v0, Lcom/remote/proto/FileTransferCompleteSendReq;->e:I
 
     .line 15
     .line 16
-    invoke-direct {v3, v6, v4, v5}, Lbc/i7;-><init>(III)V
+    invoke-direct {v3, v6, v4, v5}, Ldc/i7;-><init>(III)V
 
     .line 17
     .line 18
     .line 19
-    iget-object v4, v0, Lcom/remote/proto/FileTransferCompleteSendReq;->q:Lbc/m3;
+    iget-object v4, v0, Lcom/remote/proto/FileTransferCompleteSendReq;->g:Ldc/m3;
 
     .line 20
     .line 21
-    sget-object v5, LUf/m;->d:LUf/m;
+    sget-object v5, LWf/m;->d:LWf/m;
 
     .line 22
     .line 23
-    invoke-direct {v7, v3, v4, v5}, Lbc/i3;-><init>(Lbc/i7;Lbc/m3;LUf/m;)V
+    invoke-direct {v7, v3, v4, v5}, Ldc/i3;-><init>(Ldc/i7;Ldc/m3;LWf/m;)V
 
     .line 24
     .line 25
@@ -119,7 +119,7 @@
     const/4 v9, 0x0
 
     .line 35
-    invoke-direct/range {v2 .. v11}, Lbc/o3;-><init>(Lbc/s3;Lbc/y3;Lbc/c3;Lbc/e3;Lbc/i3;Lbc/C5;Lbc/I2;Lbc/S;I)V
+    invoke-direct/range {v2 .. v11}, Ldc/o3;-><init>(Ldc/s3;Ldc/y3;Ldc/c3;Ldc/e3;Ldc/i3;Ldc/C5;Ldc/I2;Ldc/S;I)V
 
     .line 36
     .line 37
@@ -188,7 +188,7 @@
 
     .line 65
     .line 66
-    invoke-direct/range {v1 .. v25}, Lbc/i6;-><init>(Lbc/D;Lbc/O4;Lbc/o3;Lbc/M0;Lbc/Q7;Lbc/y5;Lbc/W4;Lbc/s7;Lbc/W6;Lbc/I7;Lbc/y6;Lbc/s5;Lbc/e5;Lbc/w7;Lbc/e2;Lbc/M1;Lbc/J;Lbc/M5;Lbc/A7;Lbc/o5;Lbc/q1;Lbc/Q3;II)V
+    invoke-direct/range {v1 .. v25}, Ldc/i6;-><init>(Ldc/D;Ldc/O4;Ldc/o3;Ldc/M0;Ldc/Q7;Ldc/y5;Ldc/W4;Ldc/s7;Ldc/W6;Ldc/I7;Ldc/y6;Ldc/s5;Ldc/e5;Ldc/w7;Ldc/e2;Ldc/M1;Ldc/J;Ldc/M5;Ldc/A7;Ldc/o5;Ldc/q1;Ldc/Q3;II)V
 
     .line 67
     .line 68

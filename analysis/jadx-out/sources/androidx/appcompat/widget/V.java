@@ -17,47 +17,47 @@ import java.util.Arrays;
 import java.util.Collections;
 import java.util.concurrent.ConcurrentHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class V {
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public static final RectF f17986l = new RectF();
+    public static final RectF f18527l = new RectF();
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public static final ConcurrentHashMap f17987m = new ConcurrentHashMap();
+    public static final ConcurrentHashMap f18528m = new ConcurrentHashMap();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f17988a = 0;
+    public int f18529a = 0;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f17989b = false;
+    public boolean f18530b = false;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public float f17990c = -1.0f;
+    public float f18531c = -1.0f;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public float f17991d = -1.0f;
+    public float f18532d = -1.0f;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public float f17992e = -1.0f;
+    public float f18533e = -1.0f;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public int[] f17993f = new int[0];
+    public int[] f18534f = new int[0];
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public boolean f17994g = false;
+    public boolean f18535g = false;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public TextPaint f17995h;
+    public TextPaint f18536h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final TextView f17996i;
+    public final TextView f18537i;
     public final Context j;
     public final S k;
 
     public V(TextView textView) {
-        this.f17996i = textView;
+        this.f18537i = textView;
         this.j = textView.getContext();
         if (Build.VERSION.SDK_INT >= 29) {
             this.k = new T();
@@ -71,16 +71,16 @@ public final class V {
         if (length != 0) {
             Arrays.sort(iArr);
             ArrayList arrayList = new ArrayList();
-            for (int i10 : iArr) {
-                if (i10 > 0 && Collections.binarySearch(arrayList, Integer.valueOf(i10)) < 0) {
-                    arrayList.add(Integer.valueOf(i10));
+            for (int i7 : iArr) {
+                if (i7 > 0 && Collections.binarySearch(arrayList, Integer.valueOf(i7)) < 0) {
+                    arrayList.add(Integer.valueOf(i7));
                 }
             }
             if (length != arrayList.size()) {
                 int size = arrayList.size();
                 int[] iArr2 = new int[size];
-                for (int i11 = 0; i11 < size; i11++) {
-                    iArr2[i11] = ((Integer) arrayList.get(i11)).intValue();
+                for (int i10 = 0; i10 < size; i10++) {
+                    iArr2[i10] = ((Integer) arrayList.get(i10)).intValue();
                 }
                 return iArr2;
             }
@@ -90,7 +90,7 @@ public final class V {
 
     public static Method d(String str) {
         try {
-            ConcurrentHashMap concurrentHashMap = f17987m;
+            ConcurrentHashMap concurrentHashMap = f18528m;
             Method declaredMethod = (Method) concurrentHashMap.get(str);
             if (declaredMethod != null || (declaredMethod = TextView.class.getDeclaredMethod(str, null)) == null) {
                 return declaredMethod;
@@ -115,23 +115,23 @@ public final class V {
 
     public final void a() {
         if (f()) {
-            if (this.f17989b) {
-                if (this.f17996i.getMeasuredHeight() <= 0 || this.f17996i.getMeasuredWidth() <= 0) {
+            if (this.f18530b) {
+                if (this.f18537i.getMeasuredHeight() <= 0 || this.f18537i.getMeasuredWidth() <= 0) {
                     return;
                 }
-                int measuredWidth = this.k.b(this.f17996i) ? 1048576 : (this.f17996i.getMeasuredWidth() - this.f17996i.getTotalPaddingLeft()) - this.f17996i.getTotalPaddingRight();
-                int height = (this.f17996i.getHeight() - this.f17996i.getCompoundPaddingBottom()) - this.f17996i.getCompoundPaddingTop();
+                int measuredWidth = this.k.b(this.f18537i) ? 1048576 : (this.f18537i.getMeasuredWidth() - this.f18537i.getTotalPaddingLeft()) - this.f18537i.getTotalPaddingRight();
+                int height = (this.f18537i.getHeight() - this.f18537i.getCompoundPaddingBottom()) - this.f18537i.getCompoundPaddingTop();
                 if (measuredWidth <= 0 || height <= 0) {
                     return;
                 }
-                RectF rectF = f17986l;
+                RectF rectF = f18527l;
                 synchronized (rectF) {
                     try {
                         rectF.setEmpty();
                         rectF.right = measuredWidth;
                         rectF.bottom = height;
                         float fC = c(rectF);
-                        if (fC != this.f17996i.getTextSize()) {
+                        if (fC != this.f18537i.getTextSize()) {
                             g(0, fC);
                         }
                     } catch (Throwable th) {
@@ -139,61 +139,61 @@ public final class V {
                     }
                 }
             }
-            this.f17989b = true;
+            this.f18530b = true;
         }
     }
 
     public final int c(RectF rectF) {
         CharSequence transformation;
-        int length = this.f17993f.length;
+        int length = this.f18534f.length;
         if (length == 0) {
             throw new IllegalStateException("No available text sizes to choose from.");
         }
-        int i10 = length - 1;
-        int i11 = 0;
-        int i12 = 1;
-        while (i12 <= i10) {
-            int i13 = (i12 + i10) / 2;
-            int i14 = this.f17993f[i13];
-            TextView textView = this.f17996i;
+        int i7 = length - 1;
+        int i10 = 0;
+        int i11 = 1;
+        while (i11 <= i7) {
+            int i12 = (i11 + i7) / 2;
+            int i13 = this.f18534f[i12];
+            TextView textView = this.f18537i;
             CharSequence text = textView.getText();
             TransformationMethod transformationMethod = textView.getTransformationMethod();
             CharSequence charSequence = (transformationMethod == null || (transformation = transformationMethod.getTransformation(text, textView)) == null) ? text : transformation;
             int maxLines = textView.getMaxLines();
-            TextPaint textPaint = this.f17995h;
+            TextPaint textPaint = this.f18536h;
             if (textPaint == null) {
-                this.f17995h = new TextPaint();
+                this.f18536h = new TextPaint();
             } else {
                 textPaint.reset();
             }
-            this.f17995h.set(textView.getPaint());
-            this.f17995h.setTextSize(i14);
-            StaticLayout staticLayoutA = Q.a(charSequence, (Layout.Alignment) e(textView, "getLayoutAlignment", Layout.Alignment.ALIGN_NORMAL), Math.round(rectF.right), maxLines, this.f17996i, this.f17995h, this.k);
+            this.f18536h.set(textView.getPaint());
+            this.f18536h.setTextSize(i13);
+            StaticLayout staticLayoutA = Q.a(charSequence, (Layout.Alignment) e(textView, "getLayoutAlignment", Layout.Alignment.ALIGN_NORMAL), Math.round(rectF.right), maxLines, this.f18537i, this.f18536h, this.k);
             if ((maxLines == -1 || (staticLayoutA.getLineCount() <= maxLines && staticLayoutA.getLineEnd(staticLayoutA.getLineCount() - 1) == charSequence.length())) && staticLayoutA.getHeight() <= rectF.bottom) {
-                int i15 = i13 + 1;
-                i11 = i12;
-                i12 = i15;
-            } else {
-                i11 = i13 - 1;
+                int i14 = i12 + 1;
                 i10 = i11;
+                i11 = i14;
+            } else {
+                i10 = i12 - 1;
+                i7 = i10;
             }
         }
-        return this.f17993f[i11];
+        return this.f18534f[i10];
     }
 
     public final boolean f() {
-        return j() && this.f17988a != 0;
+        return j() && this.f18529a != 0;
     }
 
-    public final void g(int i10, float f10) {
+    public final void g(int i7, float f10) {
         Context context = this.j;
-        float fApplyDimension = TypedValue.applyDimension(i10, f10, (context == null ? Resources.getSystem() : context.getResources()).getDisplayMetrics());
-        TextView textView = this.f17996i;
+        float fApplyDimension = TypedValue.applyDimension(i7, f10, (context == null ? Resources.getSystem() : context.getResources()).getDisplayMetrics());
+        TextView textView = this.f18537i;
         if (fApplyDimension != textView.getPaint().getTextSize()) {
             textView.getPaint().setTextSize(fApplyDimension);
             boolean zIsInLayout = textView.isInLayout();
             if (textView.getLayout() != null) {
-                this.f17989b = false;
+                this.f18530b = false;
                 try {
                     Method methodD = d("nullLayouts");
                     if (methodD != null) {
@@ -213,38 +213,38 @@ public final class V {
     }
 
     public final boolean h() {
-        if (j() && this.f17988a == 1) {
-            if (!this.f17994g || this.f17993f.length == 0) {
-                int iFloor = ((int) Math.floor((this.f17992e - this.f17991d) / this.f17990c)) + 1;
+        if (j() && this.f18529a == 1) {
+            if (!this.f18535g || this.f18534f.length == 0) {
+                int iFloor = ((int) Math.floor((this.f18533e - this.f18532d) / this.f18531c)) + 1;
                 int[] iArr = new int[iFloor];
-                for (int i10 = 0; i10 < iFloor; i10++) {
-                    iArr[i10] = Math.round((i10 * this.f17990c) + this.f17991d);
+                for (int i7 = 0; i7 < iFloor; i7++) {
+                    iArr[i7] = Math.round((i7 * this.f18531c) + this.f18532d);
                 }
-                this.f17993f = b(iArr);
+                this.f18534f = b(iArr);
             }
-            this.f17989b = true;
+            this.f18530b = true;
         } else {
-            this.f17989b = false;
+            this.f18530b = false;
         }
-        return this.f17989b;
+        return this.f18530b;
     }
 
     public final boolean i() {
-        int[] iArr = this.f17993f;
+        int[] iArr = this.f18534f;
         int length = iArr.length;
         boolean z = length > 0;
-        this.f17994g = z;
+        this.f18535g = z;
         if (z) {
-            this.f17988a = 1;
-            this.f17991d = iArr[0];
-            this.f17992e = iArr[length - 1];
-            this.f17990c = -1.0f;
+            this.f18529a = 1;
+            this.f18532d = iArr[0];
+            this.f18533e = iArr[length - 1];
+            this.f18531c = -1.0f;
         }
         return z;
     }
 
     public final boolean j() {
-        return !(this.f17996i instanceof AppCompatEditText);
+        return !(this.f18537i instanceof AppCompatEditText);
     }
 
     public final void k(float f10, float f11, float f12) {
@@ -257,10 +257,10 @@ public final class V {
         if (f12 <= 0.0f) {
             throw new IllegalArgumentException("The auto-size step granularity (" + f12 + "px) is less or equal to (0px)");
         }
-        this.f17988a = 1;
-        this.f17991d = f10;
-        this.f17992e = f11;
-        this.f17990c = f12;
-        this.f17994g = false;
+        this.f18529a = 1;
+        this.f18532d = f10;
+        this.f18533e = f11;
+        this.f18531c = f12;
+        this.f18535g = false;
     }
 }

@@ -7,27 +7,27 @@ import android.view.accessibility.AccessibilityEvent;
 import android.widget.EditText;
 import com.google.android.material.internal.CheckableImageButton;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class i {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final TextInputLayout f24190a;
+    public final TextInputLayout f23422a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final EndCompoundLayout f24191b;
+    public final EndCompoundLayout f23423b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Context f24192c;
+    public final Context f23424c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final CheckableImageButton f24193d;
+    public final CheckableImageButton f23425d;
 
     public i(EndCompoundLayout endCompoundLayout) {
-        this.f24190a = endCompoundLayout.f24053a;
-        this.f24191b = endCompoundLayout;
-        this.f24192c = endCompoundLayout.getContext();
-        this.f24193d = endCompoundLayout.f24059g;
+        this.f23422a = endCompoundLayout.f23284a;
+        this.f23423b = endCompoundLayout;
+        this.f23424c = endCompoundLayout.getContext();
+        this.f23425d = endCompoundLayout.f23290g;
     }
 
     public int c() {
@@ -54,7 +54,7 @@ public abstract class i {
         return null;
     }
 
-    public boolean i(int i10) {
+    public boolean i(int i7) {
         return true;
     }
 
@@ -67,7 +67,7 @@ public abstract class i {
     }
 
     public final void p() {
-        this.f24191b.f(false);
+        this.f23423b.f(false);
     }
 
     public void a() {
@@ -85,7 +85,7 @@ public abstract class i {
     public void l(EditText editText) {
     }
 
-    public void m(p319w2.f fVar) {
+    public void m(p318w2.f fVar) {
     }
 
     public void n(AccessibilityEvent accessibilityEvent) {

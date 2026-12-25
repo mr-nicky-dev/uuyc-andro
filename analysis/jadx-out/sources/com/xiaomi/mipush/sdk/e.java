@@ -6,12 +6,12 @@ import com.xiaomi.push.service.ba;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class e implements AbstractPushManager {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile e f30980a;
+    private static volatile e f30197a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Context f70a;
@@ -40,7 +40,7 @@ public class e implements AbstractPushManager {
     public boolean b(com.xiaomi.mipush.sdk.d r3) {
         /*
             r2 = this;
-            int[] r0 = com.xiaomi.mipush.sdk.g.f30982a
+            int[] r0 = com.xiaomi.mipush.sdk.g.f30199a
             int r3 = r3.ordinal()
             r3 = r0[r3]
             r0 = 1
@@ -82,7 +82,7 @@ public class e implements AbstractPushManager {
 
     @Override // com.xiaomi.mipush.sdk.AbstractPushManager
     public void register() {
-        com.xiaomi.channel.commonutils.logger.b.m165a("ASSEMBLE_PUSH : assemble push register");
+        com.xiaomi.channel.commonutils.logger.b.m164a("ASSEMBLE_PUSH : assemble push register");
         if (this.f72a.size() <= 0) {
             a();
         }
@@ -92,13 +92,13 @@ public class e implements AbstractPushManager {
                     abstractPushManager.register();
                 }
             }
-            h.m233a(this.f70a);
+            h.m232a(this.f70a);
         }
     }
 
     @Override // com.xiaomi.mipush.sdk.AbstractPushManager
     public void unregister() {
-        com.xiaomi.channel.commonutils.logger.b.m165a("ASSEMBLE_PUSH : assemble push unregister");
+        com.xiaomi.channel.commonutils.logger.b.m164a("ASSEMBLE_PUSH : assemble push unregister");
         for (AbstractPushManager abstractPushManager : this.f72a.values()) {
             if (abstractPushManager != null) {
                 abstractPushManager.unregister();
@@ -108,18 +108,18 @@ public class e implements AbstractPushManager {
     }
 
     public static e a(Context context) {
-        if (f30980a == null) {
+        if (f30197a == null) {
             synchronized (e.class) {
                 try {
-                    if (f30980a == null) {
-                        f30980a = new e(context);
+                    if (f30197a == null) {
+                        f30197a = new e(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f30980a;
+        return f30197a;
     }
 
     public void a(PushConfiguration pushConfiguration) {
@@ -140,12 +140,12 @@ public class e implements AbstractPushManager {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m230a(d dVar) {
+    public void m229a(d dVar) {
         this.f72a.remove(dVar);
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m231a(d dVar) {
+    public boolean m230a(d dVar) {
         return this.f72a.containsKey(dVar);
     }
 
@@ -168,95 +168,95 @@ public class e implements AbstractPushManager {
         if (pushConfiguration != null) {
             if (pushConfiguration.getOpenHmsPush()) {
                 StringBuilder sb2 = new StringBuilder("ASSEMBLE_PUSH : ");
-                sb2.append(" HW user switch : " + this.f71a.getOpenHmsPush() + " HW online switch : " + h.m237a(this.f70a, d.ASSEMBLE_PUSH_HUAWEI) + " HW isSupport : " + m.m241a(this.f70a));
-                com.xiaomi.channel.commonutils.logger.b.m165a(sb2.toString());
+                sb2.append(" HW user switch : " + this.f71a.getOpenHmsPush() + " HW online switch : " + h.m236a(this.f70a, d.ASSEMBLE_PUSH_HUAWEI) + " HW isSupport : " + m.m240a(this.f70a));
+                com.xiaomi.channel.commonutils.logger.b.m164a(sb2.toString());
             }
             if (this.f71a.getOpenHmsPush()) {
                 Context context = this.f70a;
                 d dVar4 = d.ASSEMBLE_PUSH_HUAWEI;
-                if (h.m237a(context, dVar4) && m.m241a(this.f70a)) {
-                    if (!m231a(dVar4)) {
+                if (h.m236a(context, dVar4) && m.m240a(this.f70a)) {
+                    if (!m230a(dVar4)) {
                         a(dVar4, ag.a(this.f70a, dVar4));
                     }
                     com.xiaomi.channel.commonutils.logger.b.c("hw manager add to list");
                 } else {
                     dVar = d.ASSEMBLE_PUSH_HUAWEI;
-                    if (m231a(dVar) && (abstractPushManagerA = a(dVar)) != null) {
-                        m230a(dVar);
+                    if (m230a(dVar) && (abstractPushManagerA = a(dVar)) != null) {
+                        m229a(dVar);
                         abstractPushManagerA.unregister();
                     }
                 }
             } else {
                 dVar = d.ASSEMBLE_PUSH_HUAWEI;
-                if (m231a(dVar)) {
-                    m230a(dVar);
+                if (m230a(dVar)) {
+                    m229a(dVar);
                     abstractPushManagerA.unregister();
                 }
             }
             if (this.f71a.getOpenFCMPush()) {
                 StringBuilder sb3 = new StringBuilder("ASSEMBLE_PUSH : ");
-                sb3.append(" FCM user switch : " + this.f71a.getOpenFCMPush() + " FCM online switch : " + h.m237a(this.f70a, d.ASSEMBLE_PUSH_FCM) + " FCM isSupport : " + m.b(this.f70a));
-                com.xiaomi.channel.commonutils.logger.b.m165a(sb3.toString());
+                sb3.append(" FCM user switch : " + this.f71a.getOpenFCMPush() + " FCM online switch : " + h.m236a(this.f70a, d.ASSEMBLE_PUSH_FCM) + " FCM isSupport : " + m.b(this.f70a));
+                com.xiaomi.channel.commonutils.logger.b.m164a(sb3.toString());
             }
             if (this.f71a.getOpenFCMPush()) {
                 Context context2 = this.f70a;
                 d dVar5 = d.ASSEMBLE_PUSH_FCM;
-                if (h.m237a(context2, dVar5) && m.b(this.f70a)) {
-                    if (!m231a(dVar5)) {
+                if (h.m236a(context2, dVar5) && m.b(this.f70a)) {
+                    if (!m230a(dVar5)) {
                         a(dVar5, ag.a(this.f70a, dVar5));
                     }
                     com.xiaomi.channel.commonutils.logger.b.c("fcm manager add to list");
                 } else {
                     dVar2 = d.ASSEMBLE_PUSH_FCM;
-                    if (m231a(dVar2) && (abstractPushManagerA2 = a(dVar2)) != null) {
-                        m230a(dVar2);
+                    if (m230a(dVar2) && (abstractPushManagerA2 = a(dVar2)) != null) {
+                        m229a(dVar2);
                         abstractPushManagerA2.unregister();
                     }
                 }
             } else {
                 dVar2 = d.ASSEMBLE_PUSH_FCM;
-                if (m231a(dVar2)) {
-                    m230a(dVar2);
+                if (m230a(dVar2)) {
+                    m229a(dVar2);
                     abstractPushManagerA2.unregister();
                 }
             }
             if (this.f71a.getOpenCOSPush()) {
                 StringBuilder sb4 = new StringBuilder("ASSEMBLE_PUSH : ");
-                sb4.append(" COS user switch : " + this.f71a.getOpenCOSPush() + " COS online switch : " + h.m237a(this.f70a, d.ASSEMBLE_PUSH_COS) + " COS isSupport : " + m.c(this.f70a));
-                com.xiaomi.channel.commonutils.logger.b.m165a(sb4.toString());
+                sb4.append(" COS user switch : " + this.f71a.getOpenCOSPush() + " COS online switch : " + h.m236a(this.f70a, d.ASSEMBLE_PUSH_COS) + " COS isSupport : " + m.c(this.f70a));
+                com.xiaomi.channel.commonutils.logger.b.m164a(sb4.toString());
             }
             if (this.f71a.getOpenCOSPush()) {
                 Context context3 = this.f70a;
                 d dVar6 = d.ASSEMBLE_PUSH_COS;
-                if (h.m237a(context3, dVar6) && m.c(this.f70a)) {
+                if (h.m236a(context3, dVar6) && m.c(this.f70a)) {
                     a(dVar6, ag.a(this.f70a, dVar6));
                 } else {
                     dVar3 = d.ASSEMBLE_PUSH_COS;
-                    if (m231a(dVar3) && (abstractPushManagerA3 = a(dVar3)) != null) {
-                        m230a(dVar3);
+                    if (m230a(dVar3) && (abstractPushManagerA3 = a(dVar3)) != null) {
+                        m229a(dVar3);
                         abstractPushManagerA3.unregister();
                     }
                 }
             } else {
                 dVar3 = d.ASSEMBLE_PUSH_COS;
-                if (m231a(dVar3)) {
-                    m230a(dVar3);
+                if (m230a(dVar3)) {
+                    m229a(dVar3);
                     abstractPushManagerA3.unregister();
                 }
             }
             if (this.f71a.getOpenFTOSPush()) {
                 Context context4 = this.f70a;
                 d dVar7 = d.ASSEMBLE_PUSH_FTOS;
-                if (h.m237a(context4, dVar7) && m.d(this.f70a)) {
+                if (h.m236a(context4, dVar7) && m.d(this.f70a)) {
                     a(dVar7, ag.a(this.f70a, dVar7));
                     return;
                 }
             }
             d dVar8 = d.ASSEMBLE_PUSH_FTOS;
-            if (!m231a(dVar8) || (abstractPushManagerA4 = a(dVar8)) == null) {
+            if (!m230a(dVar8) || (abstractPushManagerA4 = a(dVar8)) == null) {
                 return;
             }
-            m230a(dVar8);
+            m229a(dVar8);
             abstractPushManagerA4.unregister();
         }
     }

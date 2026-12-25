@@ -5,7 +5,7 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class iy implements jm<iy, Object>, Serializable, Cloneable {
 
@@ -16,7 +16,7 @@ public class iy implements jm<iy, Object>, Serializable, Cloneable {
     private static final kc f660a = new kc("XmPushActionCustomConfig");
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final ju f31845a = new ju("", (byte) 15, 1);
+    private static final ju f31065a = new ju("", (byte) 15, 1);
 
     public List<im> a() {
         return this.f661a;
@@ -24,10 +24,10 @@ public class iy implements jm<iy, Object>, Serializable, Cloneable {
 
     @Override // com.xiaomi.push.jm
     public void b(jx jxVar) throws jy {
-        m661a();
+        m660a();
         jxVar.a(f660a);
         if (this.f661a != null) {
-            jxVar.a(f31845a);
+            jxVar.a(f31065a);
             jxVar.a(new jv((byte) 12, this.f661a.size()));
             Iterator<im> it = this.f661a.iterator();
             while (it.hasNext()) {
@@ -37,12 +37,12 @@ public class iy implements jm<iy, Object>, Serializable, Cloneable {
             jxVar.b();
         }
         jxVar.c();
-        jxVar.mo745a();
+        jxVar.mo744a();
     }
 
     public boolean equals(Object obj) {
         if (obj != null && (obj instanceof iy)) {
-            return m663a((iy) obj);
+            return m662a((iy) obj);
         }
         return false;
     }
@@ -64,19 +64,19 @@ public class iy implements jm<iy, Object>, Serializable, Cloneable {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m662a() {
+    public boolean m661a() {
         return this.f661a != null;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m663a(iy iyVar) {
+    public boolean m662a(iy iyVar) {
         if (iyVar == null) {
             return false;
         }
-        boolean zM662a = m662a();
-        boolean zM662a2 = iyVar.m662a();
-        if (zM662a || zM662a2) {
-            return zM662a && zM662a2 && this.f661a.equals(iyVar.f661a);
+        boolean zM661a = m661a();
+        boolean zM661a2 = iyVar.m661a();
+        if (zM661a || zM661a2) {
+            return zM661a && zM661a2 && this.f661a.equals(iyVar.f661a);
         }
         return true;
     }
@@ -88,11 +88,11 @@ public class iy implements jm<iy, Object>, Serializable, Cloneable {
         if (!getClass().equals(iyVar.getClass())) {
             return getClass().getName().compareTo(iyVar.getClass().getName());
         }
-        int iCompareTo = Boolean.valueOf(m662a()).compareTo(Boolean.valueOf(iyVar.m662a()));
+        int iCompareTo = Boolean.valueOf(m661a()).compareTo(Boolean.valueOf(iyVar.m661a()));
         if (iCompareTo != 0) {
             return iCompareTo;
         }
-        if (!m662a() || (iA = jn.a(this.f661a, iyVar.f661a)) == 0) {
+        if (!m661a() || (iA = jn.a(this.f661a, iyVar.f661a)) == 0) {
             return 0;
         }
         return iA;
@@ -100,21 +100,21 @@ public class iy implements jm<iy, Object>, Serializable, Cloneable {
 
     @Override // com.xiaomi.push.jm
     public void a(jx jxVar) throws jy {
-        jxVar.mo741a();
+        jxVar.mo740a();
         while (true) {
-            ju juVarMo737a = jxVar.mo737a();
-            byte b4 = juVarMo737a.f31989a;
+            ju juVarMo736a = jxVar.mo736a();
+            byte b4 = juVarMo736a.f31209a;
             if (b4 == 0) {
                 jxVar.f();
-                m661a();
+                m660a();
                 return;
             }
-            if (juVarMo737a.f833a != 1) {
+            if (juVarMo736a.f833a != 1) {
                 ka.a(jxVar, b4);
             } else if (b4 == 15) {
-                jv jvVarMo738a = jxVar.mo738a();
-                this.f661a = new ArrayList(jvVarMo738a.f834a);
-                for (int i10 = 0; i10 < jvVarMo738a.f834a; i10++) {
+                jv jvVarMo737a = jxVar.mo737a();
+                this.f661a = new ArrayList(jvVarMo737a.f834a);
+                for (int i7 = 0; i7 < jvVarMo737a.f834a; i7++) {
                     im imVar = new im();
                     imVar.a(jxVar);
                     this.f661a.add(imVar);
@@ -128,7 +128,7 @@ public class iy implements jm<iy, Object>, Serializable, Cloneable {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m661a() throws jy {
+    public void m660a() throws jy {
         if (this.f661a != null) {
             return;
         }

@@ -11,47 +11,47 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public HashMap f6437a;
+    public HashMap f7036a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f6438b;
+    public boolean f7037b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f6439c;
+    public int f7038c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f6440d;
+    public int f7039d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f6441e;
+    public int f7040e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public int f6442f;
+    public int f7041f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public int f6443g;
+    public int f7042g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public boolean f6444h;
+    public boolean f7043h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public String f6445i;
+    public String f7044i;
     public String[] j;
     public boolean k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public String f6446l;
+    public String f7045l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public String[] f6447m;
+    public String[] f7046m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public int[] f6448n;
+    public int[] f7047n;
 
     /* JADX WARN: Code duplicated, block: B:101:0x0217 A[Catch: Exception -> 0x0222, TRY_LEAVE, TryCatch #9 {Exception -> 0x0222, blocks: (B:99:0x0211, B:101:0x0217), top: B:187:0x0211 }] */
     /* JADX WARN: Code duplicated, block: B:107:0x023d A[Catch: Exception -> 0x0248, TRY_LEAVE, TryCatch #6 {Exception -> 0x0248, blocks: (B:105:0x0237, B:107:0x023d), top: B:181:0x0237 }] */
@@ -96,22 +96,22 @@ public final class d {
         JSONObject jSONObject;
         JSONArray jSONArray;
         boolean z10;
-        int i10;
+        int i7;
         String str3;
         JSONArray jSONArrayOptJSONArray;
         int length;
-        int i11;
+        int i10;
         String[] strArr;
         JSONArray jSONArrayOptJSONArray2;
         int length2;
-        int i12;
+        int i11;
         String[] strArr2;
         boolean z11;
         JSONArray jSONArrayOptJSONArray3;
-        int i13;
+        int i12;
         String strOptString;
         JSONArray jSONArrayOptJSONArray4;
-        int i14;
+        int i13;
         String strOptString2;
         JSONArray jSONArrayOptJSONArray5;
         if (TextUtils.isEmpty(str)) {
@@ -141,8 +141,8 @@ public final class d {
                     jSONArrayOptJSONArray4 = jSONObject.optJSONArray("GDLList");
                     if (jSONArrayOptJSONArray4 != null) {
                         U7.b.l("ConfigParams [ConfigParams] GDLList=" + jSONArrayOptJSONArray4.toString());
-                        for (i14 = 0; i14 < jSONArrayOptJSONArray4.length(); i14++) {
-                            strOptString2 = jSONArrayOptJSONArray4.optString(i14);
+                        for (i13 = 0; i13 < jSONArrayOptJSONArray4.length(); i13++) {
+                            strOptString2 = jSONArrayOptJSONArray4.optString(i13);
                             if (TextUtils.isEmpty(strOptString2)) {
                             }
                         }
@@ -153,8 +153,8 @@ public final class d {
                     jSONArrayOptJSONArray3 = jSONObject.optJSONArray("CDNList");
                     if (jSONArrayOptJSONArray3 != null) {
                         U7.b.l("ConfigParams [ConfigParams] CDNList=" + jSONArrayOptJSONArray3.toString());
-                        for (i13 = 0; i13 < jSONArrayOptJSONArray3.length(); i13++) {
-                            strOptString = jSONArrayOptJSONArray3.optString(i13);
+                        for (i12 = 0; i12 < jSONArrayOptJSONArray3.length(); i12++) {
+                            strOptString = jSONArrayOptJSONArray3.optString(i12);
                             if (TextUtils.isEmpty(strOptString)) {
                             }
                         }
@@ -163,11 +163,11 @@ public final class d {
                 b(jSONArray);
                 U7.b.l("ConfigParams [ConfigParams] cdnList=" + jSONArray.toString());
                 if (jSONArray.length() > 0) {
-                    this.f6448n = new int[jSONArray.length()];
-                    for (i10 = 0; i10 != jSONArray.length(); i10++) {
-                        String string = jSONArray.getString(i10);
-                        this.f6448n[i10] = Integer.parseInt(string.substring(string.indexOf("<") + 1, string.indexOf(">")));
-                        int i15 = this.f6448n[i10];
+                    this.f7047n = new int[jSONArray.length()];
+                    for (i7 = 0; i7 != jSONArray.length(); i7++) {
+                        String string = jSONArray.getString(i7);
+                        this.f7047n[i7] = Integer.parseInt(string.substring(string.indexOf("<") + 1, string.indexOf(">")));
+                        int i14 = this.f7047n[i7];
                     }
                     if (jSONObject.has("Removable")) {
                         if ("true".equals(jSONObject.getString("Removable"))) {
@@ -175,43 +175,43 @@ public final class d {
                         } else {
                             z11 = true;
                         }
-                        this.f6438b = z11;
+                        this.f7037b = z11;
                     }
                     if (jSONObject.has("SplitThreshold")) {
-                        this.f6443g = Integer.parseInt(jSONObject.getString("SplitThreshold"));
+                        this.f7042g = Integer.parseInt(jSONObject.getString("SplitThreshold"));
                     }
                     if (jSONObject.has("RemoveSlowCDNTopSpeed")) {
-                        this.f6439c = Integer.parseInt(jSONObject.getString("RemoveSlowCDNTopSpeed"));
+                        this.f7038c = Integer.parseInt(jSONObject.getString("RemoveSlowCDNTopSpeed"));
                     }
                     if (jSONObject.has("RemoveSlowCDNPercent")) {
-                        this.f6440d = Integer.parseInt(jSONObject.getString("RemoveSlowCDNPercent"));
+                        this.f7039d = Integer.parseInt(jSONObject.getString("RemoveSlowCDNPercent"));
                     }
                     if (jSONObject.has("RemoveSlowCDNSpeed")) {
-                        this.f6441e = Integer.parseInt(jSONObject.getString("RemoveSlowCDNSpeed"));
+                        this.f7040e = Integer.parseInt(jSONObject.getString("RemoveSlowCDNSpeed"));
                     }
                     if (jSONObject.has("RemoveSlowCDNTime")) {
-                        this.f6442f = Integer.parseInt(jSONObject.getString("RemoveSlowCDNTime"));
+                        this.f7041f = Integer.parseInt(jSONObject.getString("RemoveSlowCDNTime"));
                     }
                     if (jSONObject.has("Report")) {
-                        this.f6444h = Boolean.parseBoolean(jSONObject.getString("Report"));
+                        this.f7043h = Boolean.parseBoolean(jSONObject.getString("Report"));
                     }
                     if (jSONObject.has("ReportUrl")) {
-                        this.f6445i = jSONObject.getString("ReportUrl");
+                        this.f7044i = jSONObject.getString("ReportUrl");
                     }
                     str3 = str2;
                     if (jSONObject.has(str3)) {
                         length2 = jSONArrayOptJSONArray2.length();
                         this.j = new String[length2];
                         if (length2 > 0) {
-                            i12 = 0;
+                            i11 = 0;
                             while (true) {
                                 strArr2 = this.j;
-                                if (i12 == strArr2.length) {
+                                if (i11 == strArr2.length) {
                                     break;
                                     break;
                                 }
-                                strArr2[i12] = jSONArrayOptJSONArray2.getString(i12);
-                                i12++;
+                                strArr2[i11] = jSONArrayOptJSONArray2.getString(i11);
+                                i11++;
                             }
                         }
                     }
@@ -219,21 +219,21 @@ public final class d {
                         this.k = Boolean.parseBoolean(jSONObject.getString("IPDNSPicker"));
                     }
                     if (jSONObject.has("PickerURL")) {
-                        this.f6446l = jSONObject.getString("PickerURL");
+                        this.f7045l = jSONObject.getString("PickerURL");
                     }
                     if (jSONObject.has("ListLVSIP")) {
                         length = jSONArrayOptJSONArray.length();
-                        this.f6447m = new String[length];
+                        this.f7046m = new String[length];
                         if (length > 0) {
-                            i11 = 0;
+                            i10 = 0;
                             while (true) {
-                                strArr = this.f6447m;
-                                if (i11 >= strArr.length) {
+                                strArr = this.f7046m;
+                                if (i10 >= strArr.length) {
                                     break;
                                     break;
                                 }
-                                strArr[i11] = jSONArrayOptJSONArray.getString(i11);
-                                i11++;
+                                strArr[i10] = jSONArrayOptJSONArray.getString(i10);
+                                i10++;
                             }
                         }
                     }
@@ -276,8 +276,8 @@ public final class d {
                     jSONArrayOptJSONArray5 = jSONObject.optJSONArray("GPHList");
                     if (jSONArrayOptJSONArray5 == null && jSONArrayOptJSONArray5.length() > 0 && jSONArrayOptJSONArray5.length() > 0) {
                         U7.b.l("ConfigParams [ConfigParams] GPHList=" + jSONArrayOptJSONArray5.toString());
-                        for (int i16 = 0; i16 < jSONArrayOptJSONArray5.length(); i16++) {
-                            String strOptString3 = jSONArrayOptJSONArray5.optString(i16);
+                        for (int i15 = 0; i15 < jSONArrayOptJSONArray5.length(); i15++) {
+                            String strOptString3 = jSONArrayOptJSONArray5.optString(i15);
                             if (!TextUtils.isEmpty(strOptString3) && !strOptString3.contains("<0>")) {
                                 jSONArray.put(strOptString3);
                             }
@@ -289,8 +289,8 @@ public final class d {
                     jSONArrayOptJSONArray4 = jSONObject.optJSONArray("GDLList");
                     if (jSONArrayOptJSONArray4 != null && jSONArrayOptJSONArray4.length() > 0) {
                         U7.b.l("ConfigParams [ConfigParams] GDLList=" + jSONArrayOptJSONArray4.toString());
-                        while (i14 < jSONArrayOptJSONArray4.length()) {
-                            strOptString2 = jSONArrayOptJSONArray4.optString(i14);
+                        while (i13 < jSONArrayOptJSONArray4.length()) {
+                            strOptString2 = jSONArrayOptJSONArray4.optString(i13);
                             if (TextUtils.isEmpty(strOptString2) && !strOptString2.contains("<0>")) {
                                 jSONArray.put(strOptString2);
                             }
@@ -302,8 +302,8 @@ public final class d {
                     jSONArrayOptJSONArray3 = jSONObject.optJSONArray("CDNList");
                     if (jSONArrayOptJSONArray3 != null && jSONArrayOptJSONArray3.length() > 0) {
                         U7.b.l("ConfigParams [ConfigParams] CDNList=" + jSONArrayOptJSONArray3.toString());
-                        while (i13 < jSONArrayOptJSONArray3.length()) {
-                            strOptString = jSONArrayOptJSONArray3.optString(i13);
+                        while (i12 < jSONArrayOptJSONArray3.length()) {
+                            strOptString = jSONArrayOptJSONArray3.optString(i12);
                             if (TextUtils.isEmpty(strOptString) && !strOptString.contains("<0>")) {
                                 jSONArray.put(strOptString);
                             }
@@ -313,12 +313,12 @@ public final class d {
                 b(jSONArray);
                 U7.b.l("ConfigParams [ConfigParams] cdnList=" + jSONArray.toString());
                 if (jSONArray.length() > 0) {
-                    this.f6448n = new int[jSONArray.length()];
-                    while (i10 != jSONArray.length()) {
+                    this.f7047n = new int[jSONArray.length()];
+                    while (i7 != jSONArray.length()) {
                         try {
-                            String string2 = jSONArray.getString(i10);
-                            this.f6448n[i10] = Integer.parseInt(string2.substring(string2.indexOf("<") + 1, string2.indexOf(">")));
-                            int i17 = this.f6448n[i10];
+                            String string2 = jSONArray.getString(i7);
+                            this.f7047n[i7] = Integer.parseInt(string2.substring(string2.indexOf("<") + 1, string2.indexOf(">")));
+                            int i16 = this.f7047n[i7];
                         } catch (Exception e10) {
                             U7.b.l("ConfigParams [ConfigParams] Exception0=" + e10);
                         }
@@ -329,62 +329,62 @@ public final class d {
                         } else {
                             z11 = false;
                         }
-                        this.f6438b = z11;
+                        this.f7037b = z11;
                     }
                     try {
                         if (jSONObject.has("SplitThreshold")) {
-                            this.f6443g = Integer.parseInt(jSONObject.getString("SplitThreshold"));
+                            this.f7042g = Integer.parseInt(jSONObject.getString("SplitThreshold"));
                         }
                     } catch (Exception e11) {
                         U7.b.l("ConfigParams [ConfigParams] Exception1=" + e11);
                     }
                     try {
                         if (jSONObject.has("RemoveSlowCDNTopSpeed")) {
-                            this.f6439c = Integer.parseInt(jSONObject.getString("RemoveSlowCDNTopSpeed"));
+                            this.f7038c = Integer.parseInt(jSONObject.getString("RemoveSlowCDNTopSpeed"));
                         }
                     } catch (Exception e12) {
                         U7.b.l("ConfigParams [ConfigParams] Exception2=" + e12);
                     }
                     try {
                         if (jSONObject.has("RemoveSlowCDNPercent")) {
-                            this.f6440d = Integer.parseInt(jSONObject.getString("RemoveSlowCDNPercent"));
+                            this.f7039d = Integer.parseInt(jSONObject.getString("RemoveSlowCDNPercent"));
                         }
                     } catch (Exception e13) {
                         U7.b.l("ConfigParams [ConfigParams] Exception3=" + e13);
                     }
                     try {
                         if (jSONObject.has("RemoveSlowCDNSpeed")) {
-                            this.f6441e = Integer.parseInt(jSONObject.getString("RemoveSlowCDNSpeed"));
+                            this.f7040e = Integer.parseInt(jSONObject.getString("RemoveSlowCDNSpeed"));
                         }
                     } catch (Exception e14) {
                         U7.b.l("ConfigParams [ConfigParams] Exception4=" + e14);
                     }
                     try {
                         if (jSONObject.has("RemoveSlowCDNTime")) {
-                            this.f6442f = Integer.parseInt(jSONObject.getString("RemoveSlowCDNTime"));
+                            this.f7041f = Integer.parseInt(jSONObject.getString("RemoveSlowCDNTime"));
                         }
                     } catch (Exception e15) {
                         U7.b.l("ConfigParams [ConfigParams] Exception5=" + e15);
                     }
                     if (jSONObject.has("Report")) {
-                        this.f6444h = Boolean.parseBoolean(jSONObject.getString("Report"));
+                        this.f7043h = Boolean.parseBoolean(jSONObject.getString("Report"));
                     }
                     if (jSONObject.has("ReportUrl")) {
-                        this.f6445i = jSONObject.getString("ReportUrl");
+                        this.f7044i = jSONObject.getString("ReportUrl");
                     }
                     str3 = str2;
                     if (jSONObject.has(str3) && (jSONArrayOptJSONArray2 = jSONObject.optJSONArray(str3)) != null && jSONArrayOptJSONArray2.length() > 0) {
                         length2 = jSONArrayOptJSONArray2.length();
                         this.j = new String[length2];
                         if (length2 > 0) {
-                            i12 = 0;
+                            i11 = 0;
                             while (true) {
                                 strArr2 = this.j;
-                                if (i12 == strArr2.length) {
+                                if (i11 == strArr2.length) {
                                     break;
                                 }
-                                strArr2[i12] = jSONArrayOptJSONArray2.getString(i12);
-                                i12++;
+                                strArr2[i11] = jSONArrayOptJSONArray2.getString(i11);
+                                i11++;
                             }
                         }
                     }
@@ -392,20 +392,20 @@ public final class d {
                         this.k = Boolean.parseBoolean(jSONObject.getString("IPDNSPicker"));
                     }
                     if (jSONObject.has("PickerURL")) {
-                        this.f6446l = jSONObject.getString("PickerURL");
+                        this.f7045l = jSONObject.getString("PickerURL");
                     }
                     if (jSONObject.has("ListLVSIP") && (jSONArrayOptJSONArray = jSONObject.optJSONArray("ListLVSIP")) != null && jSONArrayOptJSONArray.length() > 0) {
                         length = jSONArrayOptJSONArray.length();
-                        this.f6447m = new String[length];
+                        this.f7046m = new String[length];
                         if (length > 0) {
-                            i11 = 0;
+                            i10 = 0;
                             while (true) {
-                                strArr = this.f6447m;
-                                if (i11 >= strArr.length) {
+                                strArr = this.f7046m;
+                                if (i10 >= strArr.length) {
                                     break;
                                 }
-                                strArr[i11] = jSONArrayOptJSONArray.getString(i11);
-                                i11++;
+                                strArr[i10] = jSONArrayOptJSONArray.getString(i10);
+                                i10++;
                             }
                         }
                     }
@@ -440,8 +440,8 @@ public final class d {
                 jSONArrayOptJSONArray4 = jSONObject.optJSONArray("GDLList");
                 if (jSONArrayOptJSONArray4 != null) {
                     U7.b.l("ConfigParams [ConfigParams] GDLList=" + jSONArrayOptJSONArray4.toString());
-                    while (i14 < jSONArrayOptJSONArray4.length()) {
-                        strOptString2 = jSONArrayOptJSONArray4.optString(i14);
+                    while (i13 < jSONArrayOptJSONArray4.length()) {
+                        strOptString2 = jSONArrayOptJSONArray4.optString(i13);
                         if (TextUtils.isEmpty(strOptString2)) {
                         }
                     }
@@ -452,8 +452,8 @@ public final class d {
                 jSONArrayOptJSONArray3 = jSONObject.optJSONArray("CDNList");
                 if (jSONArrayOptJSONArray3 != null) {
                     U7.b.l("ConfigParams [ConfigParams] CDNList=" + jSONArrayOptJSONArray3.toString());
-                    while (i13 < jSONArrayOptJSONArray3.length()) {
-                        strOptString = jSONArrayOptJSONArray3.optString(i13);
+                    while (i12 < jSONArrayOptJSONArray3.length()) {
+                        strOptString = jSONArrayOptJSONArray3.optString(i12);
                         if (TextUtils.isEmpty(strOptString)) {
                         }
                     }
@@ -462,11 +462,11 @@ public final class d {
             b(jSONArray);
             U7.b.l("ConfigParams [ConfigParams] cdnList=" + jSONArray.toString());
             if (jSONArray.length() > 0) {
-                this.f6448n = new int[jSONArray.length()];
-                while (i10 != jSONArray.length()) {
-                    String string3 = jSONArray.getString(i10);
-                    this.f6448n[i10] = Integer.parseInt(string3.substring(string3.indexOf("<") + 1, string3.indexOf(">")));
-                    int i18 = this.f6448n[i10];
+                this.f7047n = new int[jSONArray.length()];
+                while (i7 != jSONArray.length()) {
+                    String string3 = jSONArray.getString(i7);
+                    this.f7047n[i7] = Integer.parseInt(string3.substring(string3.indexOf("<") + 1, string3.indexOf(">")));
+                    int i17 = this.f7047n[i7];
                 }
                 if (jSONObject.has("Removable")) {
                     if ("true".equals(jSONObject.getString("Removable"))) {
@@ -474,43 +474,43 @@ public final class d {
                     } else {
                         z11 = true;
                     }
-                    this.f6438b = z11;
+                    this.f7037b = z11;
                 }
                 if (jSONObject.has("SplitThreshold")) {
-                    this.f6443g = Integer.parseInt(jSONObject.getString("SplitThreshold"));
+                    this.f7042g = Integer.parseInt(jSONObject.getString("SplitThreshold"));
                 }
                 if (jSONObject.has("RemoveSlowCDNTopSpeed")) {
-                    this.f6439c = Integer.parseInt(jSONObject.getString("RemoveSlowCDNTopSpeed"));
+                    this.f7038c = Integer.parseInt(jSONObject.getString("RemoveSlowCDNTopSpeed"));
                 }
                 if (jSONObject.has("RemoveSlowCDNPercent")) {
-                    this.f6440d = Integer.parseInt(jSONObject.getString("RemoveSlowCDNPercent"));
+                    this.f7039d = Integer.parseInt(jSONObject.getString("RemoveSlowCDNPercent"));
                 }
                 if (jSONObject.has("RemoveSlowCDNSpeed")) {
-                    this.f6441e = Integer.parseInt(jSONObject.getString("RemoveSlowCDNSpeed"));
+                    this.f7040e = Integer.parseInt(jSONObject.getString("RemoveSlowCDNSpeed"));
                 }
                 if (jSONObject.has("RemoveSlowCDNTime")) {
-                    this.f6442f = Integer.parseInt(jSONObject.getString("RemoveSlowCDNTime"));
+                    this.f7041f = Integer.parseInt(jSONObject.getString("RemoveSlowCDNTime"));
                 }
                 if (jSONObject.has("Report")) {
-                    this.f6444h = Boolean.parseBoolean(jSONObject.getString("Report"));
+                    this.f7043h = Boolean.parseBoolean(jSONObject.getString("Report"));
                 }
                 if (jSONObject.has("ReportUrl")) {
-                    this.f6445i = jSONObject.getString("ReportUrl");
+                    this.f7044i = jSONObject.getString("ReportUrl");
                 }
                 str3 = str2;
                 if (jSONObject.has(str3)) {
                     length2 = jSONArrayOptJSONArray2.length();
                     this.j = new String[length2];
                     if (length2 > 0) {
-                        i12 = 0;
+                        i11 = 0;
                         while (true) {
                             strArr2 = this.j;
-                            if (i12 == strArr2.length) {
+                            if (i11 == strArr2.length) {
                                 break;
                                 break;
                             }
-                            strArr2[i12] = jSONArrayOptJSONArray2.getString(i12);
-                            i12++;
+                            strArr2[i11] = jSONArrayOptJSONArray2.getString(i11);
+                            i11++;
                         }
                     }
                 }
@@ -518,21 +518,21 @@ public final class d {
                     this.k = Boolean.parseBoolean(jSONObject.getString("IPDNSPicker"));
                 }
                 if (jSONObject.has("PickerURL")) {
-                    this.f6446l = jSONObject.getString("PickerURL");
+                    this.f7045l = jSONObject.getString("PickerURL");
                 }
                 if (jSONObject.has("ListLVSIP")) {
                     length = jSONArrayOptJSONArray.length();
-                    this.f6447m = new String[length];
+                    this.f7046m = new String[length];
                     if (length > 0) {
-                        i11 = 0;
+                        i10 = 0;
                         while (true) {
-                            strArr = this.f6447m;
-                            if (i11 >= strArr.length) {
+                            strArr = this.f7046m;
+                            if (i10 >= strArr.length) {
                                 break;
                                 break;
                             }
-                            strArr[i11] = jSONArrayOptJSONArray.getString(i11);
-                            i11++;
+                            strArr[i10] = jSONArrayOptJSONArray.getString(i10);
+                            i10++;
                         }
                     }
                 }
@@ -549,7 +549,7 @@ public final class d {
 
     /* JADX WARN: Code duplicated, block: B:31:0x00b3  */
     public final void b(JSONArray jSONArray) {
-        HashMap map = this.f6437a;
+        HashMap map = this.f7036a;
         String str = "gdl";
         if (jSONArray.length() <= 0) {
             U7.b.t("ConfigParams [parseCdnInfo] param error");
@@ -558,14 +558,14 @@ public final class d {
         U7.b.l("ConfigParams [parseCdnInfo] cdnArray=" + jSONArray.toString());
         try {
             ArrayList arrayList = new ArrayList();
+            int i7 = 0;
             int i10 = 0;
             int i11 = 0;
-            int i12 = 0;
             String strSubstring = null;
             String strSubstring2 = null;
-            while (i11 != jSONArray.length()) {
-                String string = jSONArray.getString(i11);
-                String strSubstring3 = string.substring(i10, string.indexOf("<"));
+            while (i10 != jSONArray.length()) {
+                String string = jSONArray.getString(i10);
+                String strSubstring3 = string.substring(i7, string.indexOf("<"));
                 if (strSubstring3 != null && !strSubstring3.isEmpty()) {
                     String[] strArrSplit = strSubstring3.split(Constants.COLON_SEPARATOR);
                     if (strArrSplit == null || strArrSplit.length <= 2) {
@@ -573,15 +573,15 @@ public final class d {
                         strSubstring2 = null;
                         strSubstring3 = null;
                     } else {
-                        strSubstring = string.substring(i10, strSubstring3.lastIndexOf(Constants.COLON_SEPARATOR));
+                        strSubstring = string.substring(i7, strSubstring3.lastIndexOf(Constants.COLON_SEPARATOR));
                         strSubstring2 = string.substring(strSubstring3.lastIndexOf(Constants.COLON_SEPARATOR) + 1, strSubstring3.length());
                     }
                 }
-                int i13 = Integer.parseInt(string.substring(string.indexOf("<") + 1, string.indexOf(">")));
-                i12 += i13;
-                arrayList.add(new c(strSubstring3, strSubstring, strSubstring2, i13));
-                i11++;
-                i10 = 0;
+                int i12 = Integer.parseInt(string.substring(string.indexOf("<") + 1, string.indexOf(">")));
+                i11 += i12;
+                arrayList.add(new c(strSubstring3, strSubstring, strSubstring2, i12));
+                i10++;
+                i7 = 0;
             }
             String strE = U7.b.e(strSubstring);
             if (strE.isEmpty()) {
@@ -593,9 +593,9 @@ public final class d {
             }
             b bVar = new b();
             new ArrayList();
-            bVar.f6429a = arrayList;
-            bVar.f6430b = i12;
-            bVar.f6431c = str;
+            bVar.f7028a = arrayList;
+            bVar.f7029b = i11;
+            bVar.f7030c = str;
             map.put(str, bVar);
             U7.b.l("ConfigParams [parseCdnInfo] mCdnMap=" + map.toString());
         } catch (Exception e5) {
@@ -606,30 +606,30 @@ public final class d {
 
     public final String toString() {
         StringBuilder sb2 = new StringBuilder("ConfigParams{weights=");
-        sb2.append(Arrays.toString(this.f6448n));
+        sb2.append(Arrays.toString(this.f7047n));
         sb2.append(", removable=");
-        sb2.append(this.f6438b);
+        sb2.append(this.f7037b);
         sb2.append(", removeSlowCDNTopSpeed=");
-        sb2.append(this.f6439c);
+        sb2.append(this.f7038c);
         sb2.append(", removeSlowCDNPercent=");
-        sb2.append(this.f6440d);
+        sb2.append(this.f7039d);
         sb2.append(", removeSlowCDNSpeed=");
-        sb2.append(this.f6441e);
+        sb2.append(this.f7040e);
         sb2.append(", removeSlowCDNTime=");
-        sb2.append(this.f6442f);
+        sb2.append(this.f7041f);
         sb2.append(", splitThreshold=");
-        sb2.append(this.f6443g);
+        sb2.append(this.f7042g);
         sb2.append(", report=");
-        sb2.append(this.f6444h);
+        sb2.append(this.f7043h);
         sb2.append(", reportUrl='");
-        sb2.append(this.f6445i);
+        sb2.append(this.f7044i);
         sb2.append("', reportIpArray='");
         sb2.append(Arrays.toString(this.j));
         sb2.append("', ipDnsPicker=");
         sb2.append(this.k);
         sb2.append(", pickerURL='");
-        sb2.append(this.f6446l);
+        sb2.append(this.f7045l);
         sb2.append("', lvsipArray=");
-        return AbstractC0055b.m(sb2, Arrays.toString(this.f6447m), '}');
+        return AbstractC0055b.m(sb2, Arrays.toString(this.f7046m), '}');
     }
 }

@@ -1,6 +1,6 @@
 .class public final LJ2/g;
-.super La/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Landroidx/leanback/widget/f0;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -35,7 +35,54 @@
 
 
 # virtual methods
-.method public final A(Z)V
+.method public final J()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, LJ2/g;->b:LJ2/f;
+
+    .line 2
+    .line 3
+    iget-boolean v0, v0, LJ2/f;->d:Z
+
+    .line 4
+    .line 5
+    return v0
+.end method
+
+.method public final O(Z)V
+    .locals 1
+
+    .line 1
+    invoke-static {}, LH2/k;->d()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    return-void
+
+    .line 8
+    :cond_0
+    iget-object v0, p0, LJ2/g;->b:LJ2/f;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, p1}, LJ2/f;->O(Z)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public final P(Z)V
     .locals 2
 
     .line 1
@@ -63,7 +110,7 @@
 
     .line 12
     :cond_0
-    invoke-virtual {v1, p1}, LJ2/f;->A(Z)V
+    invoke-virtual {v1, p1}, LJ2/f;->P(Z)V
 
     .line 13
     .line 14
@@ -71,7 +118,7 @@
     return-void
 .end method
 
-.method public final D(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
+.method public final V(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
     .locals 1
 
     .line 1
@@ -95,7 +142,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {v0, p1}, LJ2/f;->D(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
+    invoke-virtual {v0, p1}, LJ2/f;->V(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
 
     .line 11
     .line 12
@@ -106,7 +153,7 @@
     return-object p1
 .end method
 
-.method public final q([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
+.method public final s([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
     .locals 1
 
     .line 1
@@ -130,7 +177,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {v0, p1}, LJ2/f;->q([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
+    invoke-virtual {v0, p1}, LJ2/f;->s([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
 
     .line 11
     .line 12
@@ -139,51 +186,4 @@
 
     .line 14
     return-object p1
-.end method
-
-.method public final t()Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, LJ2/g;->b:LJ2/f;
-
-    .line 2
-    .line 3
-    iget-boolean v0, v0, LJ2/f;->d:Z
-
-    .line 4
-    .line 5
-    return v0
-.end method
-
-.method public final z(Z)V
-    .locals 1
-
-    .line 1
-    invoke-static {}, LH2/k;->d()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    if-nez v0, :cond_0
-
-    .line 6
-    .line 7
-    return-void
-
-    .line 8
-    :cond_0
-    iget-object v0, p0, LJ2/g;->b:LJ2/f;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, p1}, LJ2/f;->z(Z)V
-
-    .line 11
-    .line 12
-    .line 13
-    return-void
 .end method

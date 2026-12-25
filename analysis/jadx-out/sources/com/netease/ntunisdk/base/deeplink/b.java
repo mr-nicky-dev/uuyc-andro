@@ -6,25 +6,25 @@ import com.netease.ntunisdk.base.UniSdkUtils;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static Map<String, String> f27924a = new HashMap();
+    private static Map<String, String> f27153a = new HashMap();
 
     public static void a(String str, String str2) {
         UniSdkUtils.i("UniDeepLink", "key=" + str + ", value=" + str2);
-        f27924a.put(str, str2);
+        f27153a.put(str, str2);
     }
 
     public static Map<String, String> b() {
-        return f27924a;
+        return f27153a;
     }
 
     public static void a() {
         UniSdkUtils.i("UniDeepLink", "clearKeyValue");
-        f27924a.clear();
+        f27153a.clear();
     }
 
     public static void a(Intent intent) {

@@ -15,8 +15,8 @@ import java.net.URLConnection;
 
 /* JADX INFO: loaded from: classes.dex */
 public class b {
-    public static int a(int i10, int i11, int i12, int i13) {
-        double dMin = Math.min(((double) i10) / ((double) i12), ((double) i11) / ((double) i13));
+    public static int a(int i7, int i10, int i11, int i12) {
+        double dMin = Math.min(((double) i7) / ((double) i11), ((double) i10) / ((double) i12));
         float f10 = 1.0f;
         while (true) {
             float f11 = 2.0f * f10;
@@ -34,31 +34,31 @@ public class b {
         return aVar;
     }
 
-    private static int a(int i10, int i11, int i12, int i13, ImageView.ScaleType scaleType) {
-        if (i10 != 0 || i11 != 0) {
+    private static int a(int i7, int i10, int i11, int i12, ImageView.ScaleType scaleType) {
+        if (i7 != 0 || i10 != 0) {
             if (scaleType != ImageView.ScaleType.FIT_XY) {
+                if (i7 == 0) {
+                    return (int) (((double) i11) * (((double) i10) / ((double) i12)));
+                }
                 if (i10 == 0) {
-                    return (int) (((double) i12) * (((double) i11) / ((double) i13)));
+                    return i7;
                 }
-                if (i11 == 0) {
-                    return i10;
-                }
-                double d9 = ((double) i13) / ((double) i12);
+                double d9 = ((double) i12) / ((double) i11);
                 if (scaleType == ImageView.ScaleType.CENTER_CROP) {
-                    double d10 = i11;
-                    return ((double) i10) * d9 < d10 ? (int) (d10 / d9) : i10;
+                    double d10 = i10;
+                    return ((double) i7) * d9 < d10 ? (int) (d10 / d9) : i7;
                 }
-                double d11 = i11;
-                return ((double) i10) * d9 > d11 ? (int) (d11 / d9) : i10;
+                double d11 = i10;
+                return ((double) i7) * d9 > d11 ? (int) (d11 / d9) : i7;
             }
-            if (i10 != 0) {
-                return i10;
+            if (i7 != 0) {
+                return i7;
             }
         }
-        return i12;
+        return i11;
     }
 
-    public static c<Bitmap> a(k kVar, int i10, int i11, Bitmap.Config config, ImageView.ScaleType scaleType) {
+    public static c<Bitmap> a(k kVar, int i7, int i10, Bitmap.Config config, ImageView.ScaleType scaleType) {
         Bitmap bitmapCreateScaledBitmap;
         byte[] bArrI = new byte[0];
         try {
@@ -67,15 +67,15 @@ public class b {
             e5.printStackTrace();
         }
         BitmapFactory.Options options = new BitmapFactory.Options();
-        if (i10 != 0 || i11 != 0) {
+        if (i7 != 0 || i10 != 0) {
             options.inJustDecodeBounds = true;
             BitmapFactory.decodeByteArray(bArrI, 0, bArrI.length, options);
-            int i12 = options.outWidth;
-            int i13 = options.outHeight;
-            int iA = a(i10, i11, i12, i13, scaleType);
-            int iA2 = a(i11, i10, i13, i12, scaleType);
+            int i11 = options.outWidth;
+            int i12 = options.outHeight;
+            int iA = a(i7, i10, i11, i12, scaleType);
+            int iA2 = a(i10, i7, i12, i11, scaleType);
             options.inJustDecodeBounds = false;
-            options.inSampleSize = a(i12, i13, iA, iA2);
+            options.inSampleSize = a(i11, i12, iA, iA2);
             Bitmap bitmapDecodeByteArray = BitmapFactory.decodeByteArray(bArrI, 0, bArrI.length, options);
             if (a(bitmapDecodeByteArray, iA, iA2)) {
                 bitmapCreateScaledBitmap = Bitmap.createScaledBitmap(bitmapDecodeByteArray, iA, iA2, true);
@@ -97,9 +97,9 @@ public class b {
         return aVar;
     }
 
-    public static com.meizu.cloud.pushsdk.c.b.a a(com.meizu.cloud.pushsdk.c.b.a aVar, com.meizu.cloud.pushsdk.c.a.b bVar, int i10) {
+    public static com.meizu.cloud.pushsdk.c.b.a a(com.meizu.cloud.pushsdk.c.b.a aVar, com.meizu.cloud.pushsdk.c.a.b bVar, int i7) {
         com.meizu.cloud.pushsdk.c.b.a aVarA = bVar.a(aVar);
-        aVarA.a(i10);
+        aVarA.a(i7);
         aVarA.a("responseFromServerError");
         return aVarA;
     }
@@ -130,11 +130,11 @@ public class b {
                 fileOutputStream = new FileOutputStream(new File(file, str2));
                 while (true) {
                     try {
-                        int i10 = inputStreamB.read(bArr);
-                        if (i10 == -1) {
+                        int i7 = inputStreamB.read(bArr);
+                        if (i7 == -1) {
                             break;
                         } else {
-                            fileOutputStream.write(bArr, 0, i10);
+                            fileOutputStream.write(bArr, 0, i7);
                         }
                     } catch (Throwable th) {
                         th = th;
@@ -179,10 +179,10 @@ public class b {
         }
     }
 
-    private static boolean a(Bitmap bitmap, int i10, int i11) {
+    private static boolean a(Bitmap bitmap, int i7, int i10) {
         if (bitmap == null) {
             return false;
         }
-        return bitmap.getWidth() > i10 || bitmap.getHeight() > i11;
+        return bitmap.getWidth() > i7 || bitmap.getHeight() > i10;
     }
 }

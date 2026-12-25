@@ -13,12 +13,12 @@ import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserException;
 import org.xmlpull.v1.XmlPullParserFactory;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ho {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static XmlPullParser f31532a;
+    private static XmlPullParser f30750a;
 
     public static hg a(XmlPullParser xmlPullParser) throws XmlPullParserException, IOException, ha {
         String attributeValue;
@@ -29,7 +29,7 @@ public class ho {
             String attributeValue3 = xmlPullParser.getAttributeValue("", "id");
             String attributeValue4 = xmlPullParser.getAttributeValue("", RemoteMessageConst.FROM);
             String attributeValue5 = xmlPullParser.getAttributeValue("", RemoteMessageConst.TO);
-            String attributeValue6 = xmlPullParser.getAttributeValue("", com.heytap.mcssdk.constant.b.f25274b);
+            String attributeValue6 = xmlPullParser.getAttributeValue("", com.heytap.mcssdk.constant.b.f24507b);
             com.xiaomi.push.service.bg.b bVarA = com.xiaomi.push.service.bg.a().a(attributeValue2, attributeValue5);
             if (bVarA == null) {
                 bVarA = com.xiaomi.push.service.bg.a().a(attributeValue2, attributeValue4);
@@ -57,13 +57,13 @@ public class ho {
                         hfVar.k(attributeValue3);
                         hfVar.f(attributeValue6);
                         hd hdVar = new hd(NotifyType.SOUND, null, null, null);
-                        hdVar.m553a(text);
+                        hdVar.m552a(text);
                         hfVar.a(hdVar);
                         return hfVar;
                     }
-                    a(com.xiaomi.push.service.bo.a(com.xiaomi.push.service.bo.a(bVarA.f32109h, attributeValue3), text));
-                    f31532a.next();
-                    hgVarA = a(f31532a);
+                    a(com.xiaomi.push.service.bo.a(com.xiaomi.push.service.bo.a(bVarA.f31329h, attributeValue3), text));
+                    f30750a.next();
+                    hgVarA = a(f30750a);
                 } else if (next == 3 && xmlPullParser.getName().equals("message")) {
                     z = true;
                 }
@@ -117,7 +117,7 @@ public class ho {
         } catch (Exception unused5) {
         }
         hfVar2.a(!TextUtils.isEmpty(attributeValue) && attributeValue.equalsIgnoreCase("true"));
-        hfVar2.f(xmlPullParser.getAttributeValue("", com.heytap.mcssdk.constant.b.f25274b));
+        hfVar2.f(xmlPullParser.getAttributeValue("", com.heytap.mcssdk.constant.b.f24507b));
         String strB = b(xmlPullParser);
         if (strB == null || "".equals(strB.trim())) {
             hg.q();
@@ -134,21 +134,21 @@ public class ho {
                 }
                 if (name.equals("subject")) {
                     b(xmlPullParser);
-                    hfVar2.g(m567a(xmlPullParser));
+                    hfVar2.g(m566a(xmlPullParser));
                 } else if (name.equals("body")) {
                     String attributeValue12 = xmlPullParser.getAttributeValue("", "encode");
-                    String strM567a = m567a(xmlPullParser);
+                    String strM566a = m566a(xmlPullParser);
                     if (TextUtils.isEmpty(attributeValue12)) {
-                        hfVar2.h(strM567a);
+                        hfVar2.h(strM566a);
                     } else {
-                        hfVar2.a(strM567a, attributeValue12);
+                        hfVar2.a(strM566a, attributeValue12);
                     }
                 } else if (name.equals("thread")) {
                     if (strNextText == null) {
                         strNextText = xmlPullParser.nextText();
                     }
                 } else if (name.equals("error")) {
-                    hfVar2.a(m566a(xmlPullParser));
+                    hfVar2.a(m565a(xmlPullParser));
                 } else {
                     hfVar2.a(a(name, namespace, xmlPullParser));
                 }
@@ -161,30 +161,30 @@ public class ho {
     }
 
     private static String b(XmlPullParser xmlPullParser) {
-        for (int i10 = 0; i10 < xmlPullParser.getAttributeCount(); i10++) {
-            String attributeName = xmlPullParser.getAttributeName(i10);
-            if ("xml:lang".equals(attributeName) || ("lang".equals(attributeName) && "xml".equals(xmlPullParser.getAttributePrefix(i10)))) {
-                return xmlPullParser.getAttributeValue(i10);
+        for (int i7 = 0; i7 < xmlPullParser.getAttributeCount(); i7++) {
+            String attributeName = xmlPullParser.getAttributeName(i7);
+            if ("xml:lang".equals(attributeName) || ("lang".equals(attributeName) && "xml".equals(xmlPullParser.getAttributePrefix(i7)))) {
+                return xmlPullParser.getAttributeValue(i7);
             }
         }
         return null;
     }
 
     private static void a(byte[] bArr) throws XmlPullParserException {
-        if (f31532a == null) {
+        if (f30750a == null) {
             try {
                 XmlPullParser xmlPullParserNewPullParser = XmlPullParserFactory.newInstance().newPullParser();
-                f31532a = xmlPullParserNewPullParser;
+                f30750a = xmlPullParserNewPullParser;
                 xmlPullParserNewPullParser.setFeature("http://xmlpull.org/v1/doc/features.html#process-namespaces", true);
             } catch (XmlPullParserException e5) {
                 e5.printStackTrace();
             }
         }
-        f31532a.setInput(new InputStreamReader(new ByteArrayInputStream(bArr)));
+        f30750a.setInput(new InputStreamReader(new ByteArrayInputStream(bArr)));
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private static String m567a(XmlPullParser xmlPullParser) {
+    private static String m566a(XmlPullParser xmlPullParser) {
         int depth = xmlPullParser.getDepth();
         String string = "";
         while (true) {
@@ -198,9 +198,9 @@ public class ho {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static hi m564a(XmlPullParser xmlPullParser) throws XmlPullParserException, IOException {
+    public static hi m563a(XmlPullParser xmlPullParser) throws XmlPullParserException, IOException {
         hi.b bVarValueOf = hi.b.available;
-        String attributeValue = xmlPullParser.getAttributeValue("", com.heytap.mcssdk.constant.b.f25274b);
+        String attributeValue = xmlPullParser.getAttributeValue("", com.heytap.mcssdk.constant.b.f24507b);
         if (attributeValue != null && !attributeValue.equals("")) {
             try {
                 bVarValueOf = hi.b.valueOf(attributeValue);
@@ -240,7 +240,7 @@ public class ho {
                         System.err.println("Found invalid presence mode " + strNextText);
                     }
                 } else if (name.equals("error")) {
-                    hiVar.a(m566a(xmlPullParser));
+                    hiVar.a(m565a(xmlPullParser));
                 } else {
                     hiVar.a(a(name, namespace, xmlPullParser));
                 }
@@ -256,22 +256,22 @@ public class ho {
         String attributeValue2 = xmlPullParser.getAttributeValue("", RemoteMessageConst.TO);
         String attributeValue3 = xmlPullParser.getAttributeValue("", RemoteMessageConst.FROM);
         String attributeValue4 = xmlPullParser.getAttributeValue("", "chid");
-        he.a aVarA = he.a.a(xmlPullParser.getAttributeValue("", com.heytap.mcssdk.constant.b.f25274b));
+        he.a aVarA = he.a.a(xmlPullParser.getAttributeValue("", com.heytap.mcssdk.constant.b.f24507b));
         HashMap map = new HashMap();
         boolean z = false;
-        for (int i10 = 0; i10 < xmlPullParser.getAttributeCount(); i10++) {
-            String attributeName = xmlPullParser.getAttributeName(i10);
+        for (int i7 = 0; i7 < xmlPullParser.getAttributeCount(); i7++) {
+            String attributeName = xmlPullParser.getAttributeName(i7);
             map.put(attributeName, xmlPullParser.getAttributeValue("", attributeName));
         }
         he hqVar = null;
-        hk hkVarM566a = null;
+        hk hkVarM565a = null;
         while (!z) {
             int next = xmlPullParser.next();
             if (next == 2) {
                 String name = xmlPullParser.getName();
                 String namespace = xmlPullParser.getNamespace();
                 if (name.equals("error")) {
-                    hkVarM566a = m566a(xmlPullParser);
+                    hkVarM565a = m565a(xmlPullParser);
                 } else {
                     hqVar = new he();
                     hqVar.a(a(name, namespace, xmlPullParser));
@@ -281,16 +281,16 @@ public class ho {
             }
         }
         if (hqVar == null) {
-            if (he.a.f31464a != aVarA && he.a.f31465b != aVarA) {
+            if (he.a.f30682a != aVarA && he.a.f30683b != aVarA) {
                 hqVar = new hq();
             } else {
                 hp hpVar = new hp();
                 hpVar.k(attributeValue);
                 hpVar.m(attributeValue3);
                 hpVar.n(attributeValue2);
-                hpVar.a(he.a.f31467d);
+                hpVar.a(he.a.f30685d);
                 hpVar.l(attributeValue4);
-                hpVar.a(new hk(hk.a.f31512e));
+                hpVar.a(new hk(hk.a.f30730e));
                 gpVar.a(hpVar);
                 com.xiaomi.channel.commonutils.logger.b.d("iq usage error. send packet in packet parser.");
                 return null;
@@ -301,13 +301,13 @@ public class ho {
         hqVar.l(attributeValue4);
         hqVar.n(attributeValue3);
         hqVar.a(aVarA);
-        hqVar.a(hkVarM566a);
+        hqVar.a(hkVarM565a);
         hqVar.a(map);
         return hqVar;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static hj m565a(XmlPullParser xmlPullParser) throws XmlPullParserException, IOException {
+    public static hj m564a(XmlPullParser xmlPullParser) throws XmlPullParserException, IOException {
         hj hjVar = null;
         boolean z = false;
         while (!z) {
@@ -322,21 +322,21 @@ public class ho {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static hk m566a(XmlPullParser xmlPullParser) throws XmlPullParserException, IOException {
+    public static hk m565a(XmlPullParser xmlPullParser) throws XmlPullParserException, IOException {
         ArrayList arrayList = new ArrayList();
         String attributeValue = "-1";
         String str = null;
         boolean z = false;
         String attributeValue2 = null;
         String attributeValue3 = null;
-        for (int i10 = 0; i10 < xmlPullParser.getAttributeCount(); i10++) {
-            if (xmlPullParser.getAttributeName(i10).equals("code")) {
+        for (int i7 = 0; i7 < xmlPullParser.getAttributeCount(); i7++) {
+            if (xmlPullParser.getAttributeName(i7).equals("code")) {
                 attributeValue = xmlPullParser.getAttributeValue("", "code");
             }
-            if (xmlPullParser.getAttributeName(i10).equals(com.heytap.mcssdk.constant.b.f25274b)) {
-                attributeValue2 = xmlPullParser.getAttributeValue("", com.heytap.mcssdk.constant.b.f25274b);
+            if (xmlPullParser.getAttributeName(i7).equals(com.heytap.mcssdk.constant.b.f24507b)) {
+                attributeValue2 = xmlPullParser.getAttributeValue("", com.heytap.mcssdk.constant.b.f24507b);
             }
-            if (xmlPullParser.getAttributeName(i10).equals("reason")) {
+            if (xmlPullParser.getAttributeName(i7).equals("reason")) {
                 attributeValue3 = xmlPullParser.getAttributeValue("", "reason");
             }
         }
@@ -371,10 +371,10 @@ public class ho {
     }
 
     public static hd a(String str, String str2, XmlPullParser xmlPullParser) {
-        Object objM562a = hn.a().m562a("all", "xm:chat");
-        if (objM562a == null || !(objM562a instanceof com.xiaomi.push.service.m)) {
+        Object objM561a = hn.a().m561a("all", "xm:chat");
+        if (objM561a == null || !(objM561a instanceof com.xiaomi.push.service.m)) {
             return null;
         }
-        return ((com.xiaomi.push.service.m) objM562a).b(xmlPullParser);
+        return ((com.xiaomi.push.service.m) objM561a).b(xmlPullParser);
     }
 }

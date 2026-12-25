@@ -3,28 +3,28 @@ package com.xiaomi.push;
 import java.util.ArrayList;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class de extends cy {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    cy f31146a;
+    cy f30363a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     final /* synthetic */ dc f196a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    final /* synthetic */ cy f31147b;
+    final /* synthetic */ cy f30364b;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public de(dc dcVar, String str, cy cyVar) {
         super(str);
         this.f196a = dcVar;
-        this.f31147b = cyVar;
-        this.f31146a = cyVar;
+        this.f30364b = cyVar;
+        this.f30363a = cyVar;
         ((cy) this).f182b = ((cy) this).f182b;
         if (cyVar != null) {
-            this.f31135f = cyVar.f31135f;
+            this.f30352f = cyVar.f30352f;
         }
     }
 
@@ -33,11 +33,11 @@ class de extends cy {
         ArrayList<String> arrayList;
         try {
             arrayList = new ArrayList<>();
-            cy cyVar = this.f31146a;
+            cy cyVar = this.f30363a;
             if (cyVar != null) {
                 arrayList.addAll(cyVar.a(true));
             }
-            Map<String, cy> map = dc.f31142b;
+            Map<String, cy> map = dc.f30359b;
             synchronized (map) {
                 try {
                     cy cyVar2 = map.get(((cy) this).f182b);
@@ -67,7 +67,7 @@ class de extends cy {
 
     @Override // com.xiaomi.push.cy
     public synchronized void a(String str, cx cxVar) {
-        cy cyVar = this.f31146a;
+        cy cyVar = this.f30363a;
         if (cyVar != null) {
             cyVar.a(str, cxVar);
         }

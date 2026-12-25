@@ -1,123 +1,69 @@
-.class public final enum Le0/b0;
-.super Ljava/lang/Enum;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final Le0/b0;
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# static fields
-.field public static final enum a:Le0/b0;
+# instance fields
+.field public synthetic a:Ljava/lang/Object;
 
-.field public static final enum b:Le0/b0;
+.field public final synthetic b:Le0/d0;
 
-.field public static final synthetic c:[Le0/b0;
+.field public c:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Le0/d0;LGe/c;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Le0/b0;
+    iput-object p1, p0, Le0/b0;->b:Le0/d0;
 
     .line 2
     .line 3
-    const-string v1, "Vertical"
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
     .line 4
     .line 5
-    const/4 v2, 0x0
-
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 7
-    .line 8
-    .line 9
-    sput-object v0, Le0/b0;->a:Le0/b0;
-
-    .line 10
-    .line 11
-    new-instance v1, Le0/b0;
-
-    .line 12
-    .line 13
-    const-string v2, "Horizontal"
-
-    .line 14
-    .line 15
-    const/4 v3, 0x1
-
-    .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, Le0/b0;->b:Le0/b0;
-
-    .line 20
-    .line 21
-    filled-new-array {v0, v1}, [Le0/b0;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v0
-
-    .line 25
-    sput-object v0, Le0/b0;->c:[Le0/b0;
-
-    .line 26
-    .line 27
-    invoke-static {v0}, LD5/a;->A([Ljava/lang/Enum;)LFe/b;
-
-    .line 28
-    .line 29
-    .line 30
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Le0/b0;
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
     .line 1
-    const-class v0, Le0/b0;
+    iput-object p1, p0, Le0/b0;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    iget p1, p0, Le0/b0;->c:I
 
     .line 4
     .line 5
-    .line 6
-    move-result-object p0
+    const/high16 v0, -0x80000000
 
+    .line 6
     .line 7
-    check-cast p0, Le0/b0;
+    or-int/2addr p1, v0
 
     .line 8
+    iput p1, p0, Le0/b0;->c:I
+
     .line 9
-    return-object p0
-.end method
+    .line 10
+    iget-object p1, p0, Le0/b0;->b:Le0/d0;
 
-.method public static values()[Le0/b0;
-    .locals 1
+    .line 11
+    .line 12
+    invoke-virtual {p1, p0}, Le0/d0;->c(LGe/c;)Ljava/lang/Object;
 
-    .line 1
-    sget-object v0, Le0/b0;->c:[Le0/b0;
+    .line 13
+    .line 14
+    .line 15
+    move-result-object p1
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Le0/b0;
-
-    .line 8
-    .line 9
-    return-object v0
+    .line 16
+    return-object p1
 .end method

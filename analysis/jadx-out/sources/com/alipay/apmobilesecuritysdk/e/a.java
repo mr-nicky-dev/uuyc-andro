@@ -3,12 +3,12 @@ package com.alipay.apmobilesecuritysdk.e;
 import android.content.Context;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
     private static b a(String str) {
         try {
-            if (U3.f.r(str)) {
+            if (p143je.c.f(str)) {
                 return null;
             }
             JSONObject jSONObject = new JSONObject(str);
@@ -21,7 +21,7 @@ public final class a {
 
     public static synchronized b b() {
         String strA = com.alipay.apmobilesecuritysdk.f.a.a("wxcasxx_v3", "wxcasxx");
-        if (U3.f.r(strA)) {
+        if (p143je.c.f(strA)) {
             return null;
         }
         return a(strA);
@@ -29,7 +29,7 @@ public final class a {
 
     public static synchronized b c(Context context) {
         String strA = com.alipay.apmobilesecuritysdk.f.a.a(context, "vkeyid_profiles_v3", "deviceid");
-        if (U3.f.r(strA)) {
+        if (p143je.c.f(strA)) {
             return null;
         }
         return a(strA);
@@ -42,7 +42,7 @@ public final class a {
         String strA;
         try {
             strA = com.alipay.apmobilesecuritysdk.f.a.a(context, "vkeyid_profiles_v3", "deviceid");
-            if (U3.f.r(strA)) {
+            if (p143je.c.f(strA)) {
                 strA = com.alipay.apmobilesecuritysdk.f.a.a("wxcasxx_v3", "wxcasxx");
             }
         } catch (Throwable th) {
@@ -59,9 +59,9 @@ public final class a {
     public static synchronized void a(Context context, b bVar) {
         try {
             JSONObject jSONObject = new JSONObject();
-            jSONObject.put("apdid", bVar.f22982a);
-            jSONObject.put("deviceInfoHash", bVar.f22983b);
-            jSONObject.put("timestamp", bVar.f22984c);
+            jSONObject.put("apdid", bVar.f22212a);
+            jSONObject.put("deviceInfoHash", bVar.f22213b);
+            jSONObject.put("timestamp", bVar.f22214c);
             String string = jSONObject.toString();
             com.alipay.apmobilesecuritysdk.f.a.a(context, "vkeyid_profiles_v3", "deviceid", string);
             com.alipay.apmobilesecuritysdk.f.a.a("wxcasxx_v3", "wxcasxx", string);

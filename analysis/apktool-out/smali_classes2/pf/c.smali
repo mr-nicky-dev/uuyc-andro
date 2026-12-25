@@ -1,35 +1,148 @@
-.class public abstract Lpf/c;
-.super Lpf/j;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final Lpf/c;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# annotations
-.annotation runtime Lwf/h;
-    with = Lvf/a;
-.end annotation
+# instance fields
+.field public final a:Ljava/lang/Object;
 
+.field public final b:LPe/g;
 
-# static fields
-.field public static final Companion:Lpf/b;
+.field public final c:LPe/g;
+
+.field public final d:Ljava/lang/Object;
+
+.field public final e:LGe/j;
+
+.field public final f:LPe/g;
+
+.field public g:Ljava/lang/Object;
+
+.field public h:I
+
+.field public final synthetic i:Lpf/e;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Lpf/e;Ljava/lang/Object;LPe/g;LPe/g;LEf/F;LGe/j;LPe/g;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lpf/b;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Lpf/c;->i:Lpf/e;
+
     .line 5
     .line 6
-    sput-object v0, Lpf/c;->Companion:Lpf/b;
+    iput-object p2, p0, Lpf/c;->a:Ljava/lang/Object;
 
     .line 7
     .line 8
+    iput-object p3, p0, Lpf/c;->b:LPe/g;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lpf/c;->c:LPe/g;
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Lpf/c;->d:Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    iput-object p6, p0, Lpf/c;->e:LGe/j;
+
+    .line 15
+    .line 16
+    iput-object p7, p0, Lpf/c;->f:LPe/g;
+
+    .line 17
+    .line 18
+    const/4 p1, -0x1
+
+    .line 19
+    iput p1, p0, Lpf/c;->h:I
+
+    .line 20
+    .line 21
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lpf/c;->g:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    instance-of v1, v0, Lmf/r;
+
+    .line 4
+    .line 5
+    if-eqz v1, :cond_0
+
+    .line 6
+    .line 7
+    check-cast v0, Lmf/r;
+
+    .line 8
+    .line 9
+    iget v1, p0, Lpf/c;->h:I
+
+    .line 10
+    .line 11
+    iget-object v2, p0, Lpf/c;->i:Lpf/e;
+
+    .line 12
+    .line 13
+    iget-object v2, v2, Lpf/e;->a:LEe/j;
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1, v2}, Lmf/r;->h(ILEe/j;)V
+
+    .line 16
+    .line 17
+    .line 18
+    return-void
+
+    .line 19
+    :cond_0
+    instance-of v1, v0, Lgf/Q;
+
+    .line 20
+    .line 21
+    if-eqz v1, :cond_1
+
+    .line 22
+    .line 23
+    check-cast v0, Lgf/Q;
+
+    .line 24
+    .line 25
+    goto :goto_0
+
+    .line 26
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 27
+    :goto_0
+    if-eqz v0, :cond_2
+
+    .line 28
+    .line 29
+    invoke-interface {v0}, Lgf/Q;->a()V
+
+    .line 30
+    .line 31
+    .line 32
+    :cond_2
     return-void
 .end method

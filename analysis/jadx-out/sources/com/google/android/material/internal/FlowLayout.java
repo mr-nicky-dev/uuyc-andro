@@ -6,59 +6,59 @@ import com.huawei.hms.framework.common.NetworkUtil;
 import com.netease.uuremote.R;
 import com.tencent.mm.opensdk.modelmsg.WXVideoFileObject;
 import java.util.WeakHashMap;
-import p306v2.Q;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class FlowLayout extends ViewGroup {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f23826a;
+    public int f23057a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f23827b;
+    public int f23058b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f23828c;
+    public boolean f23059c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f23829d;
+    public int f23060d;
 
     public boolean a() {
-        return this.f23828c;
+        return this.f23059c;
     }
 
     public int getItemSpacing() {
-        return this.f23827b;
+        return this.f23058b;
     }
 
     public int getLineSpacing() {
-        return this.f23826a;
+        return this.f23057a;
     }
 
     public int getRowCount() {
-        return this.f23829d;
+        return this.f23060d;
     }
 
     @Override // android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
         int marginEnd;
         int marginStart;
         if (getChildCount() == 0) {
-            this.f23829d = 0;
+            this.f23060d = 0;
             return;
         }
-        this.f23829d = 1;
-        WeakHashMap weakHashMap = Q.f47586a;
+        this.f23060d = 1;
+        WeakHashMap weakHashMap = O.f47660a;
         boolean z2 = getLayoutDirection() == 1;
         int paddingRight = z2 ? getPaddingRight() : getPaddingLeft();
         int paddingLeft = z2 ? getPaddingLeft() : getPaddingRight();
         int paddingTop = getPaddingTop();
-        int i14 = (i12 - i10) - paddingLeft;
+        int i13 = (i11 - i7) - paddingLeft;
         int measuredWidth = paddingRight;
-        int i15 = paddingTop;
-        for (int i16 = 0; i16 < getChildCount(); i16++) {
-            View childAt = getChildAt(i16);
+        int i14 = paddingTop;
+        for (int i15 = 0; i15 < getChildCount(); i15++) {
+            View childAt = getChildAt(i15);
             if (childAt.getVisibility() == 8) {
                 childAt.setTag(R.id.row_index_key, -1);
             } else {
@@ -72,100 +72,100 @@ public class FlowLayout extends ViewGroup {
                     marginStart = 0;
                 }
                 int measuredWidth2 = childAt.getMeasuredWidth() + measuredWidth + marginStart;
-                if (!this.f23828c && measuredWidth2 > i14) {
-                    i15 = this.f23826a + paddingTop;
-                    this.f23829d++;
+                if (!this.f23059c && measuredWidth2 > i13) {
+                    i14 = this.f23057a + paddingTop;
+                    this.f23060d++;
                     measuredWidth = paddingRight;
                 }
-                childAt.setTag(R.id.row_index_key, Integer.valueOf(this.f23829d - 1));
-                int i17 = measuredWidth + marginStart;
-                int measuredWidth3 = childAt.getMeasuredWidth() + i17;
-                int measuredHeight = childAt.getMeasuredHeight() + i15;
+                childAt.setTag(R.id.row_index_key, Integer.valueOf(this.f23060d - 1));
+                int i16 = measuredWidth + marginStart;
+                int measuredWidth3 = childAt.getMeasuredWidth() + i16;
+                int measuredHeight = childAt.getMeasuredHeight() + i14;
                 if (z2) {
-                    childAt.layout(i14 - measuredWidth3, i15, (i14 - measuredWidth) - marginStart, measuredHeight);
+                    childAt.layout(i13 - measuredWidth3, i14, (i13 - measuredWidth) - marginStart, measuredHeight);
                 } else {
-                    childAt.layout(i17, i15, measuredWidth3, measuredHeight);
+                    childAt.layout(i16, i14, measuredWidth3, measuredHeight);
                 }
-                measuredWidth += childAt.getMeasuredWidth() + marginStart + marginEnd + this.f23827b;
+                measuredWidth += childAt.getMeasuredWidth() + marginStart + marginEnd + this.f23058b;
                 paddingTop = measuredHeight;
             }
         }
     }
 
     @Override // android.view.View
-    public final void onMeasure(int i10, int i11) {
+    public final void onMeasure(int i7, int i10) {
+        int i11;
         int i12;
         int i13;
-        int i14;
-        int size = View.MeasureSpec.getSize(i10);
-        int mode = View.MeasureSpec.getMode(i10);
-        int size2 = View.MeasureSpec.getSize(i11);
-        int mode2 = View.MeasureSpec.getMode(i11);
-        int i15 = (mode == Integer.MIN_VALUE || mode == 1073741824) ? size : NetworkUtil.UNAVAILABLE;
+        int size = View.MeasureSpec.getSize(i7);
+        int mode = View.MeasureSpec.getMode(i7);
+        int size2 = View.MeasureSpec.getSize(i10);
+        int mode2 = View.MeasureSpec.getMode(i10);
+        int i14 = (mode == Integer.MIN_VALUE || mode == 1073741824) ? size : NetworkUtil.UNAVAILABLE;
         int paddingLeft = getPaddingLeft();
         int paddingTop = getPaddingTop();
-        int paddingRight = i15 - getPaddingRight();
-        int i16 = paddingTop;
-        int i17 = 0;
-        for (int i18 = 0; i18 < getChildCount(); i18++) {
-            View childAt = getChildAt(i18);
+        int paddingRight = i14 - getPaddingRight();
+        int i15 = paddingTop;
+        int i16 = 0;
+        for (int i17 = 0; i17 < getChildCount(); i17++) {
+            View childAt = getChildAt(i17);
             if (childAt.getVisibility() != 8) {
-                measureChild(childAt, i10, i11);
+                measureChild(childAt, i7, i10);
                 ViewGroup.LayoutParams layoutParams = childAt.getLayoutParams();
                 if (layoutParams instanceof ViewGroup.MarginLayoutParams) {
                     ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) layoutParams;
-                    i14 = marginLayoutParams.leftMargin;
-                    i13 = marginLayoutParams.rightMargin;
+                    i13 = marginLayoutParams.leftMargin;
+                    i12 = marginLayoutParams.rightMargin;
                 } else {
+                    i12 = 0;
                     i13 = 0;
-                    i14 = 0;
                 }
-                int i19 = i13;
-                if (childAt.getMeasuredWidth() + paddingLeft + i14 > paddingRight && !a()) {
+                int i18 = i12;
+                if (childAt.getMeasuredWidth() + paddingLeft + i13 > paddingRight && !a()) {
                     paddingLeft = getPaddingLeft();
-                    i16 = paddingTop + this.f23826a;
+                    i15 = paddingTop + this.f23057a;
                 }
-                int measuredWidth = childAt.getMeasuredWidth() + paddingLeft + i14;
-                int measuredHeight = childAt.getMeasuredHeight() + i16;
-                if (measuredWidth > i17) {
-                    i17 = measuredWidth;
+                int measuredWidth = childAt.getMeasuredWidth() + paddingLeft + i13;
+                int measuredHeight = childAt.getMeasuredHeight() + i15;
+                if (measuredWidth > i16) {
+                    i16 = measuredWidth;
                 }
-                int measuredWidth2 = childAt.getMeasuredWidth() + i14 + i19 + this.f23827b + paddingLeft;
-                if (i18 == getChildCount() - 1) {
-                    i17 += i19;
+                int measuredWidth2 = childAt.getMeasuredWidth() + i13 + i18 + this.f23058b + paddingLeft;
+                if (i17 == getChildCount() - 1) {
+                    i16 += i18;
                 }
                 paddingLeft = measuredWidth2;
                 paddingTop = measuredHeight;
             }
         }
-        int paddingRight2 = getPaddingRight() + i17;
+        int paddingRight2 = getPaddingRight() + i16;
         int paddingBottom = getPaddingBottom() + paddingTop;
         if (mode != Integer.MIN_VALUE) {
-            i12 = WXVideoFileObject.FILE_SIZE_LIMIT;
+            i11 = WXVideoFileObject.FILE_SIZE_LIMIT;
             if (mode != 1073741824) {
                 size = paddingRight2;
             }
         } else {
-            i12 = WXVideoFileObject.FILE_SIZE_LIMIT;
+            i11 = WXVideoFileObject.FILE_SIZE_LIMIT;
             size = Math.min(paddingRight2, size);
         }
         if (mode2 == Integer.MIN_VALUE) {
             size2 = Math.min(paddingBottom, size2);
-        } else if (mode2 != i12) {
+        } else if (mode2 != i11) {
             size2 = paddingBottom;
         }
         setMeasuredDimension(size, size2);
     }
 
-    public void setItemSpacing(int i10) {
-        this.f23827b = i10;
+    public void setItemSpacing(int i7) {
+        this.f23058b = i7;
     }
 
-    public void setLineSpacing(int i10) {
-        this.f23826a = i10;
+    public void setLineSpacing(int i7) {
+        this.f23057a = i7;
     }
 
     public void setSingleLine(boolean z) {
-        this.f23828c = z;
+        this.f23059c = z;
     }
 }

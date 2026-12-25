@@ -1,15 +1,15 @@
 package com.remote.streamer.push;
 
-import Af.T;
-import Af.e0;
-import Oe.f;
-import Oe.k;
-import p032c0.c0;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.T;
+import Cf.e0;
+import Qe.f;
+import Qe.k;
+import Z.AbstractC0945a;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class PrivilegeUpdated extends PushMsg {
@@ -17,7 +17,7 @@ public final class PrivilegeUpdated extends PushMsg {
     public static final Companion Companion = new Companion(null);
     private final Data data;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -31,7 +31,7 @@ public final class PrivilegeUpdated extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class Data {
         public static final int $stable = 0;
@@ -39,7 +39,7 @@ public final class PrivilegeUpdated extends PushMsg {
         private final String updateType;
         private final int version;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -53,28 +53,28 @@ public final class PrivilegeUpdated extends PushMsg {
             }
         }
 
-        public /* synthetic */ Data(int i10, int i11, String str, e0 e0Var) {
-            if (3 != (i10 & 3)) {
-                T.g(i10, 3, PrivilegeUpdated$Data$$serializer.INSTANCE.getDescriptor());
+        public /* synthetic */ Data(int i7, int i10, String str, e0 e0Var) {
+            if (3 != (i7 & 3)) {
+                T.g(i7, 3, PrivilegeUpdated$Data$$serializer.INSTANCE.getDescriptor());
                 throw null;
             }
-            this.version = i11;
+            this.version = i10;
             this.updateType = str;
         }
 
-        public static /* synthetic */ Data copy$default(Data data, int i10, String str, int i11, Object obj) {
-            if ((i11 & 1) != 0) {
-                i10 = data.version;
+        public static /* synthetic */ Data copy$default(Data data, int i7, String str, int i10, Object obj) {
+            if ((i10 & 1) != 0) {
+                i7 = data.version;
             }
-            if ((i11 & 2) != 0) {
+            if ((i10 & 2) != 0) {
                 str = data.updateType;
             }
-            return data.copy(i10, str);
+            return data.copy(i7, str);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, p371zf.b bVar, g gVar) {
-            bVar.w(0, data.version, gVar);
-            bVar.m(gVar, 1, data.updateType);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, Bf.b bVar, g gVar) {
+            bVar.C(0, data.version, gVar);
+            bVar.k(gVar, 1, data.updateType);
         }
 
         public final int component1() {
@@ -85,9 +85,9 @@ public final class PrivilegeUpdated extends PushMsg {
             return this.updateType;
         }
 
-        public final Data copy(int i10, String str) {
+        public final Data copy(int i7, String str) {
             k.e(str, "updateType");
-            return new Data(i10, str);
+            return new Data(i7, str);
         }
 
         public boolean equals(Object obj) {
@@ -114,12 +114,12 @@ public final class PrivilegeUpdated extends PushMsg {
         }
 
         public String toString() {
-            return c0.e(this.version, "Data(version=", ", updateType=", this.updateType, ")");
+            return AbstractC0945a.j(this.version, "Data(version=", ", updateType=", this.updateType, ")");
         }
 
-        public Data(int i10, String str) {
+        public Data(int i7, String str) {
             k.e(str, "updateType");
-            this.version = i10;
+            this.version = i7;
             this.updateType = str;
         }
 
@@ -131,25 +131,25 @@ public final class PrivilegeUpdated extends PushMsg {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ PrivilegeUpdated(int i10, Data data, e0 e0Var) {
-        super(i10, e0Var);
-        if (1 != (i10 & 1)) {
-            T.g(i10, 1, PrivilegeUpdated$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ PrivilegeUpdated(int i7, Data data, e0 e0Var) {
+        super(i7, e0Var);
+        if (1 != (i7 & 1)) {
+            T.g(i7, 1, PrivilegeUpdated$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
         this.data = data;
     }
 
-    public static /* synthetic */ PrivilegeUpdated copy$default(PrivilegeUpdated privilegeUpdated, Data data, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ PrivilegeUpdated copy$default(PrivilegeUpdated privilegeUpdated, Data data, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             data = privilegeUpdated.data;
         }
         return privilegeUpdated.copy(data);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(PrivilegeUpdated privilegeUpdated, p371zf.b bVar, g gVar) {
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(PrivilegeUpdated privilegeUpdated, Bf.b bVar, g gVar) {
         PushMsg.write$Self(privilegeUpdated, bVar, gVar);
-        bVar.D(gVar, 0, PrivilegeUpdated$Data$$serializer.INSTANCE, privilegeUpdated.data);
+        bVar.r(gVar, 0, PrivilegeUpdated$Data$$serializer.INSTANCE, privilegeUpdated.data);
     }
 
     public final Data component1() {

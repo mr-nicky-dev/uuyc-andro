@@ -2,29 +2,29 @@ package L;
 
 import D.L;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class h implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f8660a;
+    public final /* synthetic */ int f8932a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ L f8661b;
+    public final /* synthetic */ L f8933b;
 
-    public /* synthetic */ h(L l10, int i10) {
-        this.f8660a = i10;
-        this.f8661b = l10;
+    public /* synthetic */ h(L l10, int i7) {
+        this.f8932a = i7;
+        this.f8933b = l10;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        switch (this.f8660a) {
+        switch (this.f8932a) {
             case 0:
-                this.f8661b.a();
+                this.f8933b.a();
                 break;
             default:
-                this.f8661b.b();
+                this.f8933b.b();
                 break;
         }
     }

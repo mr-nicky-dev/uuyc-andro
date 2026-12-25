@@ -14,7 +14,7 @@ public interface c extends l {
 
     c c(byte[] bArr) throws IOException;
 
-    c c(byte[] bArr, int i10, int i11) throws IOException;
+    c c(byte[] bArr, int i7, int i10) throws IOException;
 
     c e(long j) throws IOException;
 }

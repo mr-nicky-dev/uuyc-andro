@@ -2,7 +2,7 @@ package com.sensorsdata.analytics.android.sdk.visual.model;
 
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class NodeInfo {
     protected List<AlertInfo> alertInfos;
@@ -10,7 +10,7 @@ public class NodeInfo {
     protected String title;
     protected List<? extends CommonNode> webNodes;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class AlertInfo {
         public String linkText;
         public String linkUrl;
@@ -25,7 +25,7 @@ public class NodeInfo {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Builder<T extends NodeInfo> {
         protected List<AlertInfo> alertInfos;
         protected Status status;
@@ -57,7 +57,7 @@ public class NodeInfo {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum Status {
         SUCCESS,
         FAILURE

@@ -16,54 +16,54 @@ import java.lang.reflect.Field;
 import java.lang.reflect.InvocationTargetException;
 
 /* JADX INFO: Access modifiers changed from: package-private */
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class DropDownListView extends ListView {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Rect f17856a;
+    public final Rect f18396a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f17857b;
+    public int f18397b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f17858c;
+    public int f18398c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f17859d;
+    public int f18399d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f17860e;
+    public int f18400e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public int f17861f;
+    public int f18401f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public C1090f0 f17862g;
+    public C1122f0 f18402g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public boolean f17863h;
+    public boolean f18403h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final boolean f17864i;
+    public final boolean f18404i;
     public boolean j;
     public A2.e k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public RunnableC1094h0 f17865l;
+    public RunnableC1126h0 f18405l;
 
     public DropDownListView(Context context, boolean z) {
         super(context, null, R.attr.dropDownListViewStyle);
-        this.f17856a = new Rect();
-        this.f17857b = 0;
-        this.f17858c = 0;
-        this.f17859d = 0;
-        this.f17860e = 0;
-        this.f17864i = z;
+        this.f18396a = new Rect();
+        this.f18397b = 0;
+        this.f18398c = 0;
+        this.f18399d = 0;
+        this.f18400e = 0;
+        this.f18404i = z;
         setCacheColorHint(0);
     }
 
-    public int a(int i10, int i11) {
+    public int a(int i7, int i10) {
         int listPaddingTop = getListPaddingTop();
         int listPaddingBottom = getListPaddingBottom();
         int dividerHeight = getDividerHeight();
@@ -77,29 +77,29 @@ public class DropDownListView extends ListView {
             dividerHeight = 0;
         }
         int count = adapter.getCount();
-        int i12 = 0;
+        int i11 = 0;
         View view = null;
-        for (int i13 = 0; i13 < count; i13++) {
-            int itemViewType = adapter.getItemViewType(i13);
-            if (itemViewType != i12) {
+        for (int i12 = 0; i12 < count; i12++) {
+            int itemViewType = adapter.getItemViewType(i12);
+            if (itemViewType != i11) {
                 view = null;
-                i12 = itemViewType;
+                i11 = itemViewType;
             }
-            view = adapter.getView(i13, view, this);
+            view = adapter.getView(i12, view, this);
             ViewGroup.LayoutParams layoutParams = view.getLayoutParams();
             if (layoutParams == null) {
                 layoutParams = generateDefaultLayoutParams();
                 view.setLayoutParams(layoutParams);
             }
-            int i14 = layoutParams.height;
-            view.measure(i10, i14 > 0 ? View.MeasureSpec.makeMeasureSpec(i14, WXVideoFileObject.FILE_SIZE_LIMIT) : View.MeasureSpec.makeMeasureSpec(0, 0));
+            int i13 = layoutParams.height;
+            view.measure(i7, i13 > 0 ? View.MeasureSpec.makeMeasureSpec(i13, WXVideoFileObject.FILE_SIZE_LIMIT) : View.MeasureSpec.makeMeasureSpec(0, 0));
             view.forceLayout();
-            if (i13 > 0) {
+            if (i12 > 0) {
                 measuredHeight += dividerHeight;
             }
             measuredHeight += view.getMeasuredHeight();
-            if (measuredHeight >= i11) {
-                return i11;
+            if (measuredHeight >= i10) {
+                return i10;
             }
         }
         return measuredHeight;
@@ -113,7 +113,7 @@ public class DropDownListView extends ListView {
     /* JADX WARN: Code duplicated, block: B:92:0x0181  */
     /* JADX WARN: Code duplicated, block: B:94:0x0185  */
     /* JADX WARN: Code duplicated, block: B:9:0x0015  */
-    public boolean b(MotionEvent motionEvent, int i10) {
+    public boolean b(MotionEvent motionEvent, int i7) {
         boolean z;
         boolean zA;
         View childAt;
@@ -133,7 +133,7 @@ public class DropDownListView extends ListView {
                 this.j = false;
                 setPressed(false);
                 drawableStateChanged();
-                childAt2 = getChildAt(this.f17861f - getFirstVisiblePosition());
+                childAt2 = getChildAt(this.f18401f - getFirstVisiblePosition());
                 if (childAt2 != null) {
                     childAt2.setPressed(false);
                 }
@@ -143,22 +143,22 @@ public class DropDownListView extends ListView {
                     this.k = new A2.e(this);
                 }
                 A2.e eVar2 = this.k;
-                boolean z10 = eVar2.f1196p;
-                eVar2.f1196p = true;
+                boolean z10 = eVar2.f1195p;
+                eVar2.f1195p = true;
                 eVar2.onTouch(this, motionEvent);
             } else {
                 eVar = this.k;
                 if (eVar != null) {
-                    if (eVar.f1196p) {
+                    if (eVar.f1195p) {
                         eVar.d();
                     }
-                    eVar.f1196p = false;
+                    eVar.f1195p = false;
                 }
             }
             return z;
         }
         z = false;
-        int iFindPointerIndex = motionEvent.findPointerIndex(i10);
+        int iFindPointerIndex = motionEvent.findPointerIndex(i7);
         if (iFindPointerIndex < 0) {
             z = false;
         } else {
@@ -172,18 +172,18 @@ public class DropDownListView extends ListView {
                 float f10 = x10;
                 float f11 = y6;
                 this.j = true;
-                int i11 = Build.VERSION.SDK_INT;
-                AbstractC1084c0.a(this, f10, f11);
+                int i10 = Build.VERSION.SDK_INT;
+                AbstractC1116c0.a(this, f10, f11);
                 if (!isPressed()) {
                     setPressed(true);
                 }
                 layoutChildren();
-                int i12 = this.f17861f;
-                if (i12 != -1 && (childAt = getChildAt(i12 - getFirstVisiblePosition())) != null && childAt != childAt3 && childAt.isPressed()) {
+                int i11 = this.f18401f;
+                if (i11 != -1 && (childAt = getChildAt(i11 - getFirstVisiblePosition())) != null && childAt != childAt3 && childAt.isPressed()) {
                     childAt.setPressed(false);
                 }
-                this.f17861f = iPointToPosition;
-                AbstractC1084c0.a(childAt3, f10 - childAt3.getLeft(), f11 - childAt3.getTop());
+                this.f18401f = iPointToPosition;
+                AbstractC1116c0.a(childAt3, f10 - childAt3.getLeft(), f11 - childAt3.getTop());
                 if (!childAt3.isPressed()) {
                     childAt3.setPressed(true);
                 }
@@ -196,16 +196,16 @@ public class DropDownListView extends ListView {
                 int top = childAt3.getTop();
                 int right = childAt3.getRight();
                 int bottom = childAt3.getBottom();
-                Rect rect = this.f17856a;
+                Rect rect = this.f18396a;
                 rect.set(left, top, right, bottom);
-                rect.left -= this.f17857b;
-                rect.top -= this.f17858c;
-                rect.right += this.f17859d;
-                rect.bottom += this.f17860e;
-                if (i11 >= 33) {
-                    zA = AbstractC1088e0.a(this);
+                rect.left -= this.f18397b;
+                rect.top -= this.f18398c;
+                rect.right += this.f18399d;
+                rect.bottom += this.f18400e;
+                if (i10 >= 33) {
+                    zA = AbstractC1120e0.a(this);
                 } else {
-                    Field field = AbstractC1092g0.f18053a;
+                    Field field = AbstractC1124g0.f18592a;
                     if (field != null) {
                         try {
                             zA = field.getBoolean(this);
@@ -220,9 +220,9 @@ public class DropDownListView extends ListView {
                 if (childAt3.isEnabled() != zA) {
                     boolean z12 = !zA;
                     if (Build.VERSION.SDK_INT >= 33) {
-                        AbstractC1088e0.b(this, z12);
+                        AbstractC1120e0.b(this, z12);
                     } else {
-                        Field field2 = AbstractC1092g0.f18053a;
+                        Field field2 = AbstractC1124g0.f18592a;
                         if (field2 != null) {
                             try {
                                 field2.set(this, Boolean.valueOf(z12));
@@ -245,9 +245,9 @@ public class DropDownListView extends ListView {
                 if (selector2 != null && iPointToPosition != -1) {
                     selector2.setHotspot(f10, f11);
                 }
-                C1090f0 c1090f0 = this.f17862g;
-                if (c1090f0 != null) {
-                    c1090f0.f18050b = false;
+                C1122f0 c1122f0 = this.f18402g;
+                if (c1122f0 != null) {
+                    c1122f0.f18589b = false;
                 }
                 refreshDrawableState();
                 if (actionMasked == 1) {
@@ -261,7 +261,7 @@ public class DropDownListView extends ListView {
             this.j = false;
             setPressed(false);
             drawableStateChanged();
-            childAt2 = getChildAt(this.f17861f - getFirstVisiblePosition());
+            childAt2 = getChildAt(this.f18401f - getFirstVisiblePosition());
             if (childAt2 != null) {
                 childAt2.setPressed(false);
             }
@@ -269,7 +269,7 @@ public class DropDownListView extends ListView {
             this.j = false;
             setPressed(false);
             drawableStateChanged();
-            childAt2 = getChildAt(this.f17861f - getFirstVisiblePosition());
+            childAt2 = getChildAt(this.f18401f - getFirstVisiblePosition());
             if (childAt2 != null) {
                 childAt2.setPressed(false);
             }
@@ -279,16 +279,16 @@ public class DropDownListView extends ListView {
                 this.k = new A2.e(this);
             }
             A2.e eVar3 = this.k;
-            boolean z13 = eVar3.f1196p;
-            eVar3.f1196p = true;
+            boolean z13 = eVar3.f1195p;
+            eVar3.f1195p = true;
             eVar3.onTouch(this, motionEvent);
         } else {
             eVar = this.k;
             if (eVar != null) {
-                if (eVar.f1196p) {
+                if (eVar.f1195p) {
                     eVar.d();
                 }
-                eVar.f1196p = false;
+                eVar.f1195p = false;
             }
         }
         return z;
@@ -297,7 +297,7 @@ public class DropDownListView extends ListView {
     @Override // android.widget.ListView, android.widget.AbsListView, android.view.ViewGroup, android.view.View
     public final void dispatchDraw(Canvas canvas) {
         Drawable selector;
-        Rect rect = this.f17856a;
+        Rect rect = this.f18396a;
         if (!rect.isEmpty() && (selector = getSelector()) != null) {
             selector.setBounds(rect);
             selector.draw(canvas);
@@ -307,13 +307,13 @@ public class DropDownListView extends ListView {
 
     @Override // android.widget.AbsListView, android.view.ViewGroup, android.view.View
     public final void drawableStateChanged() {
-        if (this.f17865l != null) {
+        if (this.f18405l != null) {
             return;
         }
         super.drawableStateChanged();
-        C1090f0 c1090f0 = this.f17862g;
-        if (c1090f0 != null) {
-            c1090f0.f18050b = true;
+        C1122f0 c1122f0 = this.f18402g;
+        if (c1122f0 != null) {
+            c1122f0.f18589b = true;
         }
         Drawable selector = getSelector();
         if (selector != null && this.j && isPressed()) {
@@ -323,38 +323,38 @@ public class DropDownListView extends ListView {
 
     @Override // android.view.ViewGroup, android.view.View
     public boolean hasFocus() {
-        return this.f17864i || super.hasFocus();
+        return this.f18404i || super.hasFocus();
     }
 
     @Override // android.view.View
     public boolean hasWindowFocus() {
-        return this.f17864i || super.hasWindowFocus();
+        return this.f18404i || super.hasWindowFocus();
     }
 
     @Override // android.view.View
     public boolean isFocused() {
-        return this.f17864i || super.isFocused();
+        return this.f18404i || super.isFocused();
     }
 
     @Override // android.view.View
     public boolean isInTouchMode() {
-        return (this.f17864i && this.f17863h) || super.isInTouchMode();
+        return (this.f18404i && this.f18403h) || super.isInTouchMode();
     }
 
     @Override // android.widget.ListView, android.widget.AbsListView, android.widget.AdapterView, android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
-        this.f17865l = null;
+        this.f18405l = null;
         super.onDetachedFromWindow();
     }
 
     @Override // android.view.View
     public boolean onHoverEvent(MotionEvent motionEvent) {
-        int i10 = Build.VERSION.SDK_INT;
+        int i7 = Build.VERSION.SDK_INT;
         int actionMasked = motionEvent.getActionMasked();
-        if (actionMasked == 10 && this.f17865l == null) {
-            RunnableC1094h0 runnableC1094h0 = new RunnableC1094h0(this, 0);
-            this.f17865l = runnableC1094h0;
-            post(runnableC1094h0);
+        if (actionMasked == 10 && this.f18405l == null) {
+            RunnableC1126h0 runnableC1126h0 = new RunnableC1126h0(this, 0);
+            this.f18405l = runnableC1126h0;
+            post(runnableC1126h0);
         }
         boolean zOnHoverEvent = super.onHoverEvent(motionEvent);
         if (actionMasked != 9 && actionMasked != 7) {
@@ -366,13 +366,13 @@ public class DropDownListView extends ListView {
             View childAt = getChildAt(iPointToPosition - getFirstVisiblePosition());
             if (childAt.isEnabled()) {
                 requestFocus();
-                if (i10 < 30 || !AbstractC1086d0.f18045d) {
+                if (i7 < 30 || !AbstractC1118d0.f18584d) {
                     setSelectionFromTop(iPointToPosition, childAt.getTop() - getTop());
                 } else {
                     try {
-                        AbstractC1086d0.f18042a.invoke(this, Integer.valueOf(iPointToPosition), childAt, Boolean.FALSE, -1, -1);
-                        AbstractC1086d0.f18043b.invoke(this, Integer.valueOf(iPointToPosition));
-                        AbstractC1086d0.f18044c.invoke(this, Integer.valueOf(iPointToPosition));
+                        AbstractC1118d0.f18581a.invoke(this, Integer.valueOf(iPointToPosition), childAt, Boolean.FALSE, -1, -1);
+                        AbstractC1118d0.f18582b.invoke(this, Integer.valueOf(iPointToPosition));
+                        AbstractC1118d0.f18583c.invoke(this, Integer.valueOf(iPointToPosition));
                     } catch (IllegalAccessException e5) {
                         e5.printStackTrace();
                     } catch (InvocationTargetException e8) {
@@ -391,44 +391,44 @@ public class DropDownListView extends ListView {
     @Override // android.widget.AbsListView, android.view.View
     public boolean onTouchEvent(MotionEvent motionEvent) {
         if (motionEvent.getAction() == 0) {
-            this.f17861f = pointToPosition((int) motionEvent.getX(), (int) motionEvent.getY());
+            this.f18401f = pointToPosition((int) motionEvent.getX(), (int) motionEvent.getY());
         }
-        RunnableC1094h0 runnableC1094h0 = this.f17865l;
-        if (runnableC1094h0 != null) {
-            DropDownListView dropDownListView = (DropDownListView) runnableC1094h0.f18056b;
-            dropDownListView.f17865l = null;
-            dropDownListView.removeCallbacks(runnableC1094h0);
+        RunnableC1126h0 runnableC1126h0 = this.f18405l;
+        if (runnableC1126h0 != null) {
+            DropDownListView dropDownListView = (DropDownListView) runnableC1126h0.f18595b;
+            dropDownListView.f18405l = null;
+            dropDownListView.removeCallbacks(runnableC1126h0);
         }
         return super.onTouchEvent(motionEvent);
     }
 
     public void setListSelectionHidden(boolean z) {
-        this.f17863h = z;
+        this.f18403h = z;
     }
 
     @Override // android.widget.AbsListView
     public void setSelector(Drawable drawable) {
-        C1090f0 c1090f0 = null;
+        C1122f0 c1122f0 = null;
         if (drawable != null) {
-            C1090f0 c1090f1 = new C1090f0();
-            Drawable drawable2 = c1090f1.f18049a;
+            C1122f0 c1122f1 = new C1122f0();
+            Drawable drawable2 = c1122f1.f18588a;
             if (drawable2 != null) {
                 drawable2.setCallback(null);
             }
-            c1090f1.f18049a = drawable;
-            drawable.setCallback(c1090f1);
-            c1090f1.f18050b = true;
-            c1090f0 = c1090f1;
+            c1122f1.f18588a = drawable;
+            drawable.setCallback(c1122f1);
+            c1122f1.f18589b = true;
+            c1122f0 = c1122f1;
         }
-        this.f17862g = c1090f0;
-        super.setSelector(c1090f0);
+        this.f18402g = c1122f0;
+        super.setSelector(c1122f0);
         Rect rect = new Rect();
         if (drawable != null) {
             drawable.getPadding(rect);
         }
-        this.f17857b = rect.left;
-        this.f17858c = rect.top;
-        this.f17859d = rect.right;
-        this.f17860e = rect.bottom;
+        this.f18397b = rect.left;
+        this.f18398c = rect.top;
+        this.f18399d = rect.right;
+        this.f18400e = rect.bottom;
     }
 }

@@ -6,44 +6,44 @@ import android.view.ViewGroup;
 import android.widget.TextView;
 import com.netease.uuremote.R;
 import java.util.Locale;
-import p077f3.D;
-import p077f3.b0;
+import p079f3.D;
+import p079f3.b0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class t extends D {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final MaterialCalendar f23786d;
+    public final MaterialCalendar f23017d;
 
     public t(MaterialCalendar materialCalendar) {
-        this.f23786d = materialCalendar;
+        this.f23017d = materialCalendar;
     }
 
-    @Override // p077f3.D
-    public final int c() {
-        return this.f23786d.f23718d.f23714f;
+    @Override // p079f3.D
+    public final int a() {
+        return this.f23017d.f22949d.f22945f;
     }
 
-    @Override // p077f3.D
-    public final void k(b0 b0Var, int i10) {
-        MaterialCalendar materialCalendar = this.f23786d;
-        int i11 = materialCalendar.f23718d.f23709a.f23749c + i10;
-        TextView textView = ((s) b0Var).f23785u;
-        textView.setText(String.format(Locale.getDefault(), "%d", Integer.valueOf(i11)));
+    @Override // p079f3.D
+    public final void l(b0 b0Var, int i7) {
+        MaterialCalendar materialCalendar = this.f23017d;
+        int i10 = materialCalendar.f22949d.f22940a.f22980c + i7;
+        TextView textView = ((s) b0Var).f23016u;
+        textView.setText(String.format(Locale.getDefault(), "%d", Integer.valueOf(i10)));
         Context context = textView.getContext();
-        textView.setContentDescription(r.b().get(1) == i11 ? String.format(context.getString(R.string.mtrl_picker_navigate_to_current_year_description), Integer.valueOf(i11)) : String.format(context.getString(R.string.mtrl_picker_navigate_to_year_description), Integer.valueOf(i11)));
-        d dVar = materialCalendar.f23721g;
-        if (r.b().get(1) == i11) {
-            c cVar = dVar.f23758b;
+        textView.setContentDescription(r.b().get(1) == i10 ? String.format(context.getString(R.string.mtrl_picker_navigate_to_current_year_description), Integer.valueOf(i10)) : String.format(context.getString(R.string.mtrl_picker_navigate_to_year_description), Integer.valueOf(i10)));
+        d dVar = materialCalendar.f22952g;
+        if (r.b().get(1) == i10) {
+            c cVar = dVar.f22989b;
         } else {
-            c cVar2 = dVar.f23757a;
+            c cVar2 = dVar.f22988a;
         }
         throw null;
     }
 
-    @Override // p077f3.D
-    public final b0 n(ViewGroup viewGroup, int i10) {
-        return new s((TextView) LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.f28923fa, viewGroup, false));
+    @Override // p079f3.D
+    public final b0 n(ViewGroup viewGroup, int i7) {
+        return new s((TextView) LayoutInflater.from(viewGroup.getContext()).inflate(R.layout.fa, viewGroup, false));
     }
 }

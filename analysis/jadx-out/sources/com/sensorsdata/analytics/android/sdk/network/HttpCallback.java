@@ -7,12 +7,12 @@ import com.sensorsdata.analytics.android.sdk.SALog;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class HttpCallback<T> {
     static Handler sMainHandler = new Handler(Looper.getMainLooper());
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class JsonCallback extends HttpCallback<JSONObject> {
         @Override // com.sensorsdata.analytics.android.sdk.network.HttpCallback
         public JSONObject onParseResponse(String str) {
@@ -32,7 +32,7 @@ public abstract class HttpCallback<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class StringCallback extends HttpCallback<String> {
         @Override // com.sensorsdata.analytics.android.sdk.network.HttpCallback
         public String onParseResponse(String str) {
@@ -61,7 +61,7 @@ public abstract class HttpCallback<T> {
         });
     }
 
-    public abstract void onFailure(int i10, String str);
+    public abstract void onFailure(int i7, String str);
 
     public abstract T onParseResponse(String str);
 

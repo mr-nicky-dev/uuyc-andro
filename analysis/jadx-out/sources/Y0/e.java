@@ -1,16 +1,14 @@
 package Y0;
 
-import p223p4.g;
-
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final long f15905a;
+    public final long f15899a;
 
     public /* synthetic */ e(long j) {
-        this.f15905a = j;
+        this.f15899a = j;
     }
 
     public static final boolean a(long j, long j10) {
@@ -37,21 +35,21 @@ public final class e {
         if (j == 9205357640488583168L) {
             return "Size.Unspecified";
         }
-        return "Size(" + g.N(Float.intBitsToFloat((int) (j >> 32))) + ", " + g.N(Float.intBitsToFloat((int) (j & 4294967295L))) + ')';
+        return "Size(" + E.e.U(Float.intBitsToFloat((int) (j >> 32))) + ", " + E.e.U(Float.intBitsToFloat((int) (j & 4294967295L))) + ')';
     }
 
     public final boolean equals(Object obj) {
         if (obj instanceof e) {
-            return this.f15905a == ((e) obj).f15905a;
+            return this.f15899a == ((e) obj).f15899a;
         }
         return false;
     }
 
     public final int hashCode() {
-        return Long.hashCode(this.f15905a);
+        return Long.hashCode(this.f15899a);
     }
 
     public final String toString() {
-        return f(this.f15905a);
+        return f(this.f15899a);
     }
 }

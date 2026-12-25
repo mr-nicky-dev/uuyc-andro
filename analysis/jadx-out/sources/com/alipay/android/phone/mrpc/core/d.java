@@ -9,17 +9,17 @@ import org.apache.http.protocol.BasicHttpContext;
 import org.apache.http.protocol.BasicHttpProcessor;
 import org.apache.http.protocol.HttpContext;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class d extends DefaultHttpClient {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ b f22908a;
+    public final /* synthetic */ b f22138a;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public d(b bVar, ClientConnectionManager clientConnectionManager, HttpParams httpParams) {
         super(clientConnectionManager, httpParams);
-        this.f22908a = bVar;
+        this.f22138a = bVar;
     }
 
     @Override // org.apache.http.impl.client.DefaultHttpClient, org.apache.http.impl.client.AbstractHttpClient
@@ -39,8 +39,8 @@ final class d extends DefaultHttpClient {
     @Override // org.apache.http.impl.client.DefaultHttpClient, org.apache.http.impl.client.AbstractHttpClient
     public final BasicHttpProcessor createHttpProcessor() {
         BasicHttpProcessor basicHttpProcessorCreateHttpProcessor = super.createHttpProcessor();
-        basicHttpProcessorCreateHttpProcessor.addRequestInterceptor(b.f22901c);
-        basicHttpProcessorCreateHttpProcessor.addRequestInterceptor(new b.a(this.f22908a, (byte) 0));
+        basicHttpProcessorCreateHttpProcessor.addRequestInterceptor(b.f22131c);
+        basicHttpProcessorCreateHttpProcessor.addRequestInterceptor(new b.a(this.f22138a, (byte) 0));
         return basicHttpProcessorCreateHttpProcessor;
     }
 

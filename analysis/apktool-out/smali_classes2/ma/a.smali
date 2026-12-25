@@ -1,71 +1,31 @@
 .class public final Lma/a;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lma/b;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public a:LYa/K;
+.field public final a:I
 
-.field public synthetic b:Ljava/lang/Object;
-
-.field public final synthetic c:Lma/d;
-
-.field public d:I
+.field public final b:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lma/d;LCe/d;)V
+.method public constructor <init>(ILjava/lang/String;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lma/a;->c:Lma/d;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
-
     .line 4
+    iput p1, p0, Lma/a;->a:I
+
     .line 5
     .line 6
-    return-void
-.end method
+    iput-object p2, p0, Lma/a;->b:Ljava/lang/String;
 
-
-# virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iput-object p1, p0, Lma/a;->b:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    iget p1, p0, Lma/a;->d:I
-
-    .line 4
-    .line 5
-    const/high16 v0, -0x80000000
-
-    .line 6
     .line 7
-    or-int/2addr p1, v0
-
     .line 8
-    iput p1, p0, Lma/a;->d:I
-
-    .line 9
-    .line 10
-    iget-object p1, p0, Lma/a;->c:Lma/d;
-
-    .line 11
-    .line 12
-    invoke-virtual {p1, p0}, Lma/d;->a(LCe/d;)Ljava/lang/Object;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p1
-
-    .line 16
-    return-object p1
+    return-void
 .end method

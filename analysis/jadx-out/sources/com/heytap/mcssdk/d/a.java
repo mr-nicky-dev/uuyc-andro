@@ -12,7 +12,7 @@ import com.huawei.hms.push.constant.RemoteMessageConst;
 public class a {
     public static Notification a(Context context, String str, PushNotification.Builder builder) {
         Notification.Builder builder2 = new Notification.Builder(context);
-        builder2.setChannelId(com.heytap.mcssdk.b.a.f25216a);
+        builder2.setChannelId(com.heytap.mcssdk.b.a.f24449a);
         builder2.setGroup(str);
         builder2.setGroupSummary(true);
         if (a(builder2, builder)) {
@@ -51,11 +51,11 @@ public class a {
         return true;
     }
 
-    public static boolean a(NotificationManager notificationManager, String str, int i10) {
+    public static boolean a(NotificationManager notificationManager, String str, int i7) {
         StatusBarNotification[] statusBarNotificationArrA = a(notificationManager, str);
         if (statusBarNotificationArrA != null && statusBarNotificationArrA.length != 0) {
             for (StatusBarNotification statusBarNotification : statusBarNotificationArrA) {
-                if (statusBarNotification.getId() == i10) {
+                if (statusBarNotification.getId() == i7) {
                     return true;
                 }
             }

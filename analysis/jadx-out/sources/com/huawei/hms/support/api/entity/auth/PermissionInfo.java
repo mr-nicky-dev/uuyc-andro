@@ -6,7 +6,7 @@ import com.huawei.hms.common.internal.Objects;
 import com.huawei.hms.core.aidl.IMessageEntity;
 import com.huawei.hms.core.aidl.annotation.Packed;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PermissionInfo implements IMessageEntity, Parcelable {
     public static final Parcelable.Creator<PermissionInfo> CREATOR = new a();
@@ -20,7 +20,7 @@ public class PermissionInfo implements IMessageEntity, Parcelable {
     @Packed
     private String permission;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Parcelable.Creator<PermissionInfo> {
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
@@ -30,8 +30,8 @@ public class PermissionInfo implements IMessageEntity, Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public PermissionInfo[] newArray(int i10) {
-            return new PermissionInfo[i10];
+        public PermissionInfo[] newArray(int i7) {
+            return new PermissionInfo[i7];
         }
     }
 
@@ -88,7 +88,7 @@ public class PermissionInfo implements IMessageEntity, Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         if (parcel == null) {
             return;
         }

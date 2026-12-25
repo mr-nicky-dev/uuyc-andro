@@ -1,12 +1,12 @@
 .class public final Lq4/c;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public a:Lp4/r;
 
-.field public b:LUf/j;
+.field public b:LWf/j;
 
 .field public synthetic c:Ljava/lang/Object;
 
@@ -40,7 +40,7 @@
     const/4 p1, 0x0
 
     .line 11
-    invoke-static {p1, p0}, Landroidx/leanback/widget/f0;->t(Lp4/r;LEe/c;)Ljava/lang/Object;
+    invoke-static {p1, p0}, Lp4/g;->C(Lp4/r;LGe/c;)Ljava/lang/Object;
 
     .line 12
     .line 13

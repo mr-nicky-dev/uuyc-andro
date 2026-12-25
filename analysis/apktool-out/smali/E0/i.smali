@@ -1,10 +1,10 @@
 .class public abstract LE0/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final a:LF0/T0;
+.field public static final a:LF0/S0;
 
 .field public static final b:LE0/e;
 
@@ -20,7 +20,7 @@
 
     .line 2
     .line 3
-    const/16 v1, 0x17
+    const/16 v1, 0x19
 
     .line 4
     .line 5
@@ -29,16 +29,16 @@
     .line 6
     .line 7
     .line 8
-    new-instance v1, LF0/T0;
+    new-instance v1, LF0/S0;
 
     .line 9
     .line 10
-    invoke-direct {v1, v0}, Landroidx/compose/runtime/e;-><init>(LNe/a;)V
+    invoke-direct {v1, v0}, Landroidx/compose/runtime/e;-><init>(LPe/a;)V
 
     .line 11
     .line 12
     .line 13
-    sput-object v1, LE0/i;->a:LF0/T0;
+    sput-object v1, LE0/i;->a:LF0/S0;
 
     .line 14
     .line 15

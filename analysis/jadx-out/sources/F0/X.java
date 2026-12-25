@@ -1,12 +1,12 @@
 package F0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public interface X extends Ce.g {
-    Object C(Ne.d dVar, Ce.d dVar2);
+public interface X extends Ee.h {
+    Object K(Pe.d dVar, Ee.e eVar);
 
-    @Override // Ce.g
-    default Ce.h getKey() {
-        return W.f5426b;
+    @Override // Ee.h
+    default Ee.i getKey() {
+        return W.f6108b;
     }
 }

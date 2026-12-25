@@ -1,20 +1,20 @@
 .class public final Lcom/remote/app/ui/dialog/LicenseDialog;
 .super Lcom/remote/widget/dialog/AnimationDialog;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final y:Lqe/a;
+.field public static final synthetic A:[LXe/e;
 
-.field public static final synthetic z:[LVe/e;
+.field public static final z:Lr/e;
 
 
 # instance fields
-.field public final v:LI7/g;
+.field public final w:Lio/sentry/internal/debugmeta/c;
 
-.field public w:Lt9/s;
+.field public x:Lu9/t;
 
-.field public x:Landroid/text/Spannable;
+.field public y:Landroid/text/Spannable;
 
 
 # direct methods
@@ -22,7 +22,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, LOe/p;
+    new-instance v0, LQe/p;
 
     .line 2
     .line 3
@@ -41,12 +41,12 @@
     const/4 v4, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LOe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2, v3, v4}, LQe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v1, LOe/w;->a:LOe/x;
+    sget-object v1, LQe/w;->a:LQe/x;
 
     .line 14
     .line 15
@@ -58,7 +58,7 @@
     const/4 v1, 0x1
 
     .line 19
-    new-array v1, v1, [LVe/e;
+    new-array v1, v1, [LXe/e;
 
     .line 20
     .line 21
@@ -66,11 +66,11 @@
 
     .line 22
     .line 23
-    sput-object v1, Lcom/remote/app/ui/dialog/LicenseDialog;->z:[LVe/e;
+    sput-object v1, Lcom/remote/app/ui/dialog/LicenseDialog;->A:[LXe/e;
 
     .line 24
     .line 25
-    new-instance v0, Lqe/a;
+    new-instance v0, Lr/e;
 
     .line 26
     .line 27
@@ -79,7 +79,7 @@
     .line 28
     .line 29
     .line 30
-    sput-object v0, Lcom/remote/app/ui/dialog/LicenseDialog;->y:Lqe/a;
+    sput-object v0, Lcom/remote/app/ui/dialog/LicenseDialog;->z:Lr/e;
 
     .line 31
     .line 32
@@ -95,11 +95,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lw9/w;->i:Lw9/w;
+    sget-object v0, Lx9/v;->i:Lx9/v;
 
     .line 5
     .line 6
-    invoke-static {p0, v0}, Lp4/g;->i(Landroidx/fragment/app/Fragment;LNe/d;)LI7/g;
+    invoke-static {p0, v0}, LE/e;->m(Landroidx/fragment/app/Fragment;LPe/d;)Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
@@ -107,7 +107,7 @@
     move-result-object v0
 
     .line 10
-    iput-object v0, p0, Lcom/remote/app/ui/dialog/LicenseDialog;->v:LI7/g;
+    iput-object v0, p0, Lcom/remote/app/ui/dialog/LicenseDialog;->w:Lio/sentry/internal/debugmeta/c;
 
     .line 11
     .line 12
@@ -116,11 +116,11 @@
 
 
 # virtual methods
-.method public final D()LVd/d;
+.method public final D()LXd/d;
     .locals 2
 
     .line 1
-    sget-object v0, Lcom/remote/app/ui/dialog/LicenseDialog;->z:[LVe/e;
+    sget-object v0, Lcom/remote/app/ui/dialog/LicenseDialog;->A:[LXe/e;
 
     .line 2
     .line 3
@@ -131,11 +131,11 @@
 
     .line 5
     .line 6
-    iget-object v1, p0, Lcom/remote/app/ui/dialog/LicenseDialog;->v:LI7/g;
+    iget-object v1, p0, Lcom/remote/app/ui/dialog/LicenseDialog;->w:Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v1, p0, v0}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
+    invoke-virtual {v1, p0, v0}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
 
     .line 9
     .line 10
@@ -143,7 +143,7 @@
     move-result-object v0
 
     .line 12
-    check-cast v0, LVd/d;
+    check-cast v0, LXd/d;
 
     .line 13
     .line 14
@@ -158,7 +158,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -168,7 +168,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->w()Z
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->v()Z
 
     .line 10
     .line 11
@@ -188,7 +188,7 @@
 
     .line 18
     .line 19
-    invoke-static {p1}, Lm5/e;->E(I)I
+    invoke-static {p1}, LD5/a;->D(I)I
 
     .line 20
     .line 21
@@ -200,7 +200,7 @@
 
     .line 24
     :cond_0
-    sget-object p1, Lha/s;->a:Lye/p;
+    sget-object p1, Lja/q;->a:LAe/q;
 
     .line 25
     .line 26
@@ -212,12 +212,12 @@
     move-result-object p1
 
     .line 30
-    invoke-static {p1, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 31
     .line 32
     .line 33
-    invoke-static {p1}, Lha/s;->h(Landroid/content/Context;)I
+    invoke-static {p1}, Lja/q;->h(Landroid/content/Context;)I
 
     .line 34
     .line 35
@@ -237,7 +237,7 @@
 
     .line 42
     .line 43
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 44
     .line 45
@@ -246,7 +246,7 @@
 
     .line 47
     .line 48
-    invoke-static {v1, v2}, Lm5/e;->C(Landroid/content/res/Resources;I)I
+    invoke-static {v1, v2}, LD5/a;->B(Landroid/content/res/Resources;I)I
 
     .line 49
     .line 50
@@ -262,7 +262,7 @@
 
     .line 55
     :goto_0
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->w()Z
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->v()Z
 
     .line 56
     .line 57
@@ -278,7 +278,7 @@
 
     .line 62
     .line 63
-    invoke-static {v0}, Lm5/e;->E(I)I
+    invoke-static {v0}, LD5/a;->D(I)I
 
     .line 64
     .line 65
@@ -290,7 +290,7 @@
 
     .line 68
     :cond_1
-    sget-object v1, Lha/s;->a:Lye/p;
+    sget-object v1, Lja/q;->a:LAe/q;
 
     .line 69
     .line 70
@@ -302,7 +302,7 @@
     move-result-object v1
 
     .line 74
-    invoke-static {v1, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 75
     .line 76
@@ -395,7 +395,7 @@
     .line 9
     .line 10
     .line 11
-    invoke-virtual {p0, p1, v0}, Landroidx/fragment/app/DialogFragment;->t(II)V
+    invoke-virtual {p0, p1, v0}, Landroidx/fragment/app/DialogFragment;->q(II)V
 
     .line 12
     .line 13
@@ -411,12 +411,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lcom/remote/app/ui/dialog/LicenseDialog;->D()LVd/d;
+    invoke-virtual {p0}, Lcom/remote/app/ui/dialog/LicenseDialog;->D()LXd/d;
 
     .line 7
     .line 8
@@ -424,7 +424,7 @@
     move-result-object p1
 
     .line 10
-    iget-object p1, p1, LVd/d;->a:Landroid/widget/LinearLayout;
+    iget-object p1, p1, LXd/d;->a:Landroid/widget/LinearLayout;
 
     .line 11
     .line 12
@@ -432,7 +432,7 @@
 
     .line 13
     .line 14
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -444,7 +444,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/dialog/LicenseDialog;->x:Landroid/text/Spannable;
+    iget-object v0, p0, Lcom/remote/app/ui/dialog/LicenseDialog;->y:Landroid/text/Spannable;
 
     .line 2
     .line 3
@@ -455,7 +455,7 @@
 
     .line 5
     .line 6
-    sget v2, Lae/c;->e:I
+    sget v2, Lce/c;->e:I
 
     .line 7
     .line 8
@@ -467,7 +467,7 @@
     move-result v2
 
     .line 12
-    const-class v3, Lae/c;
+    const-class v3, Lce/c;
 
     .line 13
     .line 14
@@ -486,7 +486,7 @@
 
     .line 20
     .line 21
-    invoke-static {v0, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 22
     .line 23
@@ -503,11 +503,11 @@
 
     .line 28
     .line 29
-    check-cast v3, Lae/c;
+    check-cast v3, Lce/c;
 
     .line 30
     .line 31
-    iput-object v1, v3, Lae/c;->c:Lae/b;
+    iput-object v1, v3, Lce/c;->c:Lce/b;
 
     .line 32
     .line 33
@@ -519,7 +519,7 @@
 
     .line 36
     :cond_0
-    iput-object v1, p0, Lcom/remote/app/ui/dialog/LicenseDialog;->x:Landroid/text/Spannable;
+    iput-object v1, p0, Lcom/remote/app/ui/dialog/LicenseDialog;->y:Landroid/text/Spannable;
 
     .line 37
     .line 38
@@ -539,7 +539,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -549,7 +549,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->w()Z
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->v()Z
 
     .line 10
     .line 11
@@ -569,7 +569,7 @@
 
     .line 18
     .line 19
-    invoke-static {p1}, Lm5/e;->E(I)I
+    invoke-static {p1}, LD5/a;->D(I)I
 
     .line 20
     .line 21
@@ -581,7 +581,7 @@
 
     .line 24
     :cond_0
-    sget-object p1, Lha/s;->a:Lye/p;
+    sget-object p1, Lja/q;->a:LAe/q;
 
     .line 25
     .line 26
@@ -593,12 +593,12 @@
     move-result-object p1
 
     .line 30
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 31
     .line 32
     .line 33
-    invoke-static {p1}, Lha/s;->h(Landroid/content/Context;)I
+    invoke-static {p1}, Lja/q;->h(Landroid/content/Context;)I
 
     .line 34
     .line 35
@@ -618,7 +618,7 @@
 
     .line 42
     .line 43
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 44
     .line 45
@@ -627,7 +627,7 @@
 
     .line 47
     .line 48
-    invoke-static {v0, v1}, Lm5/e;->C(Landroid/content/res/Resources;I)I
+    invoke-static {v0, v1}, LD5/a;->B(Landroid/content/res/Resources;I)I
 
     .line 49
     .line 50
@@ -643,7 +643,7 @@
 
     .line 55
     :goto_0
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->w()Z
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->v()Z
 
     .line 56
     .line 57
@@ -659,7 +659,7 @@
 
     .line 62
     .line 63
-    invoke-static {p2}, Lm5/e;->E(I)I
+    invoke-static {p2}, LD5/a;->D(I)I
 
     .line 64
     .line 65
@@ -671,7 +671,7 @@
 
     .line 68
     :cond_1
-    sget-object v0, Lha/s;->a:Lye/p;
+    sget-object v0, Lja/q;->a:LAe/q;
 
     .line 69
     .line 70
@@ -683,7 +683,7 @@
     move-result-object v0
 
     .line 74
-    invoke-static {v0, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 75
     .line 76
@@ -751,7 +751,7 @@
     .line 107
     .line 108
     :cond_2
-    invoke-virtual {p0}, Lcom/remote/app/ui/dialog/LicenseDialog;->D()LVd/d;
+    invoke-virtual {p0}, Lcom/remote/app/ui/dialog/LicenseDialog;->D()LXd/d;
 
     .line 109
     .line 110
@@ -759,28 +759,28 @@
     move-result-object p1
 
     .line 112
-    iget-object p1, p1, LVd/d;->b:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/d;->b:Landroid/widget/TextView;
 
     .line 113
     .line 114
-    new-instance p2, Lw9/u;
+    new-instance p2, Lx9/t;
 
     .line 115
     .line 116
     const/4 v0, 0x0
 
     .line 117
-    invoke-direct {p2, p0, v0}, Lw9/u;-><init>(Lcom/remote/app/ui/dialog/LicenseDialog;I)V
+    invoke-direct {p2, p0, v0}, Lx9/t;-><init>(Lcom/remote/app/ui/dialog/LicenseDialog;I)V
 
     .line 118
     .line 119
     .line 120
-    invoke-static {p1, p2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p1, p2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 121
     .line 122
     .line 123
-    invoke-virtual {p0}, Lcom/remote/app/ui/dialog/LicenseDialog;->D()LVd/d;
+    invoke-virtual {p0}, Lcom/remote/app/ui/dialog/LicenseDialog;->D()LXd/d;
 
     .line 124
     .line 125
@@ -788,28 +788,28 @@
     move-result-object p1
 
     .line 127
-    iget-object p1, p1, LVd/d;->d:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/d;->d:Landroid/widget/TextView;
 
     .line 128
     .line 129
-    new-instance p2, Lw9/u;
+    new-instance p2, Lx9/t;
 
     .line 130
     .line 131
     const/4 v1, 0x1
 
     .line 132
-    invoke-direct {p2, p0, v1}, Lw9/u;-><init>(Lcom/remote/app/ui/dialog/LicenseDialog;I)V
+    invoke-direct {p2, p0, v1}, Lx9/t;-><init>(Lcom/remote/app/ui/dialog/LicenseDialog;I)V
 
     .line 133
     .line 134
     .line 135
-    invoke-static {p1, p2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p1, p2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 136
     .line 137
     .line 138
-    invoke-virtual {p0}, Lcom/remote/app/ui/dialog/LicenseDialog;->D()LVd/d;
+    invoke-virtual {p0}, Lcom/remote/app/ui/dialog/LicenseDialog;->D()LXd/d;
 
     .line 139
     .line 140
@@ -817,7 +817,7 @@
     move-result-object p1
 
     .line 142
-    iget-object p1, p1, LVd/d;->c:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/d;->c:Landroid/widget/TextView;
 
     .line 143
     .line 144
@@ -839,11 +839,11 @@
     .line 152
     .line 153
     .line 154
-    sget p1, Lae/c;->e:I
+    sget p1, Lce/c;->e:I
 
     .line 155
     .line 156
-    invoke-virtual {p0}, Lcom/remote/app/ui/dialog/LicenseDialog;->D()LVd/d;
+    invoke-virtual {p0}, Lcom/remote/app/ui/dialog/LicenseDialog;->D()LXd/d;
 
     .line 157
     .line 158
@@ -851,7 +851,7 @@
     move-result-object p1
 
     .line 160
-    iget-object p1, p1, LVd/d;->c:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/d;->c:Landroid/widget/TextView;
 
     .line 161
     .line 162
@@ -868,7 +868,7 @@
     move-result-object v1
 
     .line 169
-    new-instance v2, Lye/k;
+    new-instance v2, LAe/l;
 
     .line 170
     .line 171
@@ -876,7 +876,7 @@
 
     .line 172
     .line 173
-    invoke-direct {v2, v1, v3}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v1, v3}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 174
     .line 175
@@ -894,7 +894,7 @@
     move-result-object v1
 
     .line 183
-    new-instance v4, Lye/k;
+    new-instance v4, LAe/l;
 
     .line 184
     .line 185
@@ -902,7 +902,7 @@
 
     .line 186
     .line 187
-    invoke-direct {v4, v1, v5}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v4, v1, v5}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 188
     .line 189
@@ -920,7 +920,7 @@
     move-result-object v1
 
     .line 197
-    new-instance v5, Lye/k;
+    new-instance v5, LAe/l;
 
     .line 198
     .line 199
@@ -928,7 +928,7 @@
 
     .line 200
     .line 201
-    invoke-direct {v5, v1, v6}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v5, v1, v6}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 202
     .line 203
@@ -941,16 +941,16 @@
     move-result-object p2
 
     .line 208
-    new-instance v1, Lye/k;
+    new-instance v1, LAe/l;
 
     .line 209
     .line 210
-    invoke-direct {v1, p2, v3}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, p2, v3}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 211
     .line 212
     .line 213
-    filled-new-array {v2, v4, v5, v1}, [Lye/k;
+    filled-new-array {v2, v4, v5, v1}, [LAe/l;
 
     .line 214
     .line 215
@@ -958,7 +958,7 @@
     move-result-object p2
 
     .line 217
-    invoke-static {p2}, LD5/a;->N([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p2}, Lje/c;->N([Ljava/lang/Object;)Ljava/util/List;
 
     .line 218
     .line 219
@@ -971,7 +971,7 @@
     .line 222
     .line 223
     .line 224
-    invoke-static {v1}, Lm5/e;->O(I)I
+    invoke-static {v1}, LD5/a;->V(I)I
 
     .line 225
     .line 226
@@ -984,7 +984,7 @@
     .line 229
     .line 230
     .line 231
-    invoke-static {v2}, Lm5/e;->O(I)I
+    invoke-static {v2}, LD5/a;->V(I)I
 
     .line 232
     .line 233
@@ -992,7 +992,7 @@
     move-result v2
 
     .line 235
-    new-instance v3, Lqe/b;
+    new-instance v3, Lr8/e;
 
     .line 236
     .line 237
@@ -1054,16 +1054,16 @@
     move-result-object v7
 
     .line 265
-    check-cast v7, Lye/k;
+    check-cast v7, LAe/l;
 
     .line 266
     .line 267
-    invoke-static {v4}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v4}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 268
     .line 269
     .line 270
-    iget-object v8, v7, Lye/k;->a:Ljava/lang/Object;
+    iget-object v8, v7, LAe/l;->a:Ljava/lang/Object;
 
     .line 271
     .line 272
@@ -1074,7 +1074,7 @@
     const/4 v9, 0x4
 
     .line 275
-    invoke-static {v4, v8, v6, v0, v9}, LXe/o;->t0(Ljava/lang/CharSequence;Ljava/lang/String;IZI)I
+    invoke-static {v4, v8, v6, v0, v9}, LZe/n;->K0(Ljava/lang/CharSequence;Ljava/lang/String;IZI)I
 
     .line 276
     .line 277
@@ -1086,7 +1086,7 @@
 
     .line 280
     .line 281
-    iget-object v8, v7, Lye/k;->a:Ljava/lang/Object;
+    iget-object v8, v7, LAe/l;->a:Ljava/lang/Object;
 
     .line 282
     .line 283
@@ -1105,11 +1105,11 @@
     add-int/2addr v8, v6
 
     .line 290
-    new-instance v9, Lae/c;
+    new-instance v9, Lce/c;
 
     .line 291
     .line 292
-    iget-object v7, v7, Lye/k;->b:Ljava/lang/Object;
+    iget-object v7, v7, LAe/l;->b:Ljava/lang/Object;
 
     .line 293
     .line 294
@@ -1117,7 +1117,7 @@
 
     .line 295
     .line 296
-    invoke-direct {v9, v7, v1, v3}, Lae/c;-><init>(Ljava/lang/String;ILae/b;)V
+    invoke-direct {v9, v7, v1, v3}, Lce/c;-><init>(Ljava/lang/String;ILce/b;)V
 
     .line 297
     .line 298
@@ -1151,7 +1151,7 @@
     move-result-object p2
 
     .line 313
-    instance-of p2, p2, LTd/a;
+    instance-of p2, p2, LVd/a;
 
     .line 314
     .line 315
@@ -1159,11 +1159,11 @@
 
     .line 316
     .line 317
-    new-instance p2, LTd/a;
+    new-instance p2, LVd/a;
 
     .line 318
     .line 319
-    invoke-direct {p2, v2}, LTd/a;-><init>(I)V
+    invoke-direct {p2, v2}, LVd/a;-><init>(I)V
 
     .line 320
     .line 321
@@ -1179,7 +1179,7 @@
     .line 326
     .line 327
     .line 328
-    invoke-virtual {p0}, Lcom/remote/app/ui/dialog/LicenseDialog;->D()LVd/d;
+    invoke-virtual {p0}, Lcom/remote/app/ui/dialog/LicenseDialog;->D()LXd/d;
 
     .line 329
     .line 330
@@ -1187,7 +1187,7 @@
     move-result-object p1
 
     .line 332
-    iget-object p1, p1, LVd/d;->c:Landroid/widget/TextView;
+    iget-object p1, p1, LXd/d;->c:Landroid/widget/TextView;
 
     .line 333
     .line 334
@@ -1219,7 +1219,7 @@
 
     .line 346
     :goto_3
-    iput-object p1, p0, Lcom/remote/app/ui/dialog/LicenseDialog;->x:Landroid/text/Spannable;
+    iput-object p1, p0, Lcom/remote/app/ui/dialog/LicenseDialog;->y:Landroid/text/Spannable;
 
     .line 347
     .line 348

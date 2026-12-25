@@ -1,6 +1,6 @@
 .class public final synthetic Lio/sentry/r0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/t0;
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final d()Ljava/lang/Object;
+.method public final e()Ljava/lang/Object;
     .locals 1
 
     .line 1
@@ -60,7 +60,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->C()Z
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->L()Z
 
     .line 13
     .line 14
@@ -92,7 +92,7 @@
 
     .line 26
     .line 27
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->f0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->k0()Ljava/lang/String;
 
     .line 28
     .line 29

@@ -1,29 +1,27 @@
 .class public final LF1/u;
-.super LF1/A;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final f:Ljava/lang/String;
-
-.field public final g:Ljava/lang/String;
+# static fields
+.field public static final a:LF1/u;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, LF1/u;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, LF1/u;->f:Ljava/lang/String;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput-object p2, p0, LF1/u;->g:Ljava/lang/String;
+    sput-object v0, LF1/u;->a:LF1/u;
 
     .line 7
     .line 8
@@ -32,13 +30,33 @@
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 1
+.method public final a(Landroid/content/Context;)I
+    .locals 0
 
     .line 1
-    iget-object v0, p0, LF1/u;->g:Ljava/lang/String;
+    invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
     .line 2
     .line 3
-    return-object v0
+    .line 4
+    move-result-object p1
+
+    .line 5
+    invoke-virtual {p1}, Landroid/content/res/Resources;->getConfiguration()Landroid/content/res/Configuration;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    invoke-static {p1}, LC0/s;->a(Landroid/content/res/Configuration;)I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result p1
+
+    .line 13
+    return p1
 .end method

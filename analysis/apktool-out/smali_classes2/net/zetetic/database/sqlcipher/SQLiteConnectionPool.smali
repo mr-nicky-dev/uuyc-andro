@@ -1,6 +1,6 @@
 .class public final Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/io/Closeable;
@@ -129,7 +129,7 @@
 
     .line 45
     .line 46
-    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->C()V
+    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->K()V
 
     .line 47
     .line 48
@@ -199,7 +199,287 @@
 
 
 # virtual methods
-.method public final C()V
+.method public final D(Lnet/zetetic/database/sqlcipher/SQLiteConnection;Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;)Z
+    .locals 3
+
+    .line 1
+    sget-object v0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;->b:Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;
+
+    .line 2
+    .line 3
+    sget-object v1, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;->c:Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;
+
+    .line 4
+    .line 5
+    if-ne p2, v0, :cond_0
+
+    .line 6
+    .line 7
+    :try_start_0
+    iget-object v0, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->d:Lnet/zetetic/database/sqlcipher/SQLiteDatabaseConfiguration;
+
+    .line 8
+    .line 9
+    invoke-virtual {p1, v0}, Lnet/zetetic/database/sqlcipher/SQLiteConnection;->r(Lnet/zetetic/database/sqlcipher/SQLiteDatabaseConfiguration;)V
+    :try_end_0
+    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 10
+    .line 11
+    .line 12
+    goto :goto_0
+
+    .line 13
+    :catch_0
+    move-exception p2
+
+    .line 14
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 15
+    .line 16
+    const-string v2, "Failed to reconfigure released connection, closing it: "
+
+    .line 17
+    .line 18
+    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 22
+    .line 23
+    .line 24
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v0
+
+    .line 28
+    const-string v2, "SQLiteConnectionPool"
+
+    .line 29
+    .line 30
+    invoke-static {v2, v0, p2}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-object p2, v1
+
+    .line 34
+    :cond_0
+    :goto_0
+    if-ne p2, v1, :cond_1
+
+    .line 35
+    .line 36
+    invoke-static {p1}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->d(Lnet/zetetic/database/sqlcipher/SQLiteConnection;)V
+
+    .line 37
+    .line 38
+    .line 39
+    const/4 p1, 0x0
+
+    .line 40
+    return p1
+
+    .line 41
+    :cond_1
+    const/4 p1, 0x1
+
+    .line 42
+    return p1
+.end method
+
+.method public final J(Lnet/zetetic/database/sqlcipher/SQLiteConnection;)V
+    .locals 4
+
+    .line 1
+    iget-object v0, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    monitor-enter v0
+
+    .line 4
+    :try_start_0
+    iget-object v1, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->l:Ljava/util/WeakHashMap;
+
+    .line 5
+    .line 6
+    invoke-virtual {v1, p1}, Ljava/util/WeakHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v1
+
+    .line 10
+    check-cast v1, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;
+
+    .line 11
+    .line 12
+    if-eqz v1, :cond_5
+
+    .line 13
+    .line 14
+    iget-boolean v2, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->f:Z
+
+    .line 15
+    .line 16
+    if-nez v2, :cond_0
+
+    .line 17
+    .line 18
+    invoke-static {p1}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->d(Lnet/zetetic/database/sqlcipher/SQLiteConnection;)V
+
+    .line 19
+    .line 20
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :catchall_0
+    move-exception p1
+
+    .line 23
+    goto :goto_1
+
+    .line 24
+    :cond_0
+    iget-boolean v2, p1, Lnet/zetetic/database/sqlcipher/SQLiteConnection;->e:Z
+
+    .line 25
+    .line 26
+    if-eqz v2, :cond_2
+
+    .line 27
+    .line 28
+    invoke-virtual {p0, p1, v1}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->D(Lnet/zetetic/database/sqlcipher/SQLiteConnection;Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;)Z
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v1
+
+    .line 32
+    if-eqz v1, :cond_1
+
+    .line 33
+    .line 34
+    iput-object p1, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->k:Lnet/zetetic/database/sqlcipher/SQLiteConnection;
+
+    .line 35
+    .line 36
+    :cond_1
+    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->Z()V
+
+    .line 37
+    .line 38
+    .line 39
+    goto :goto_0
+
+    .line 40
+    :cond_2
+    iget-object v2, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->j:Ljava/util/ArrayList;
+
+    .line 41
+    .line 42
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v2
+
+    .line 46
+    iget v3, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->e:I
+
+    .line 47
+    .line 48
+    add-int/lit8 v3, v3, -0x1
+
+    .line 49
+    .line 50
+    if-lt v2, v3, :cond_3
+
+    .line 51
+    .line 52
+    invoke-static {p1}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->d(Lnet/zetetic/database/sqlcipher/SQLiteConnection;)V
+
+    .line 53
+    .line 54
+    .line 55
+    goto :goto_0
+
+    .line 56
+    :cond_3
+    invoke-virtual {p0, p1, v1}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->D(Lnet/zetetic/database/sqlcipher/SQLiteConnection;Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;)Z
+
+    .line 57
+    .line 58
+    .line 59
+    move-result v1
+
+    .line 60
+    if-eqz v1, :cond_4
+
+    .line 61
+    .line 62
+    iget-object v1, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->j:Ljava/util/ArrayList;
+
+    .line 63
+    .line 64
+    invoke-virtual {v1, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 65
+    .line 66
+    .line 67
+    :cond_4
+    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->Z()V
+
+    .line 68
+    .line 69
+    .line 70
+    :goto_0
+    monitor-exit v0
+
+    .line 71
+    return-void
+
+    .line 72
+    :cond_5
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 73
+    .line 74
+    const-string v1, "Cannot perform this operation because the specified connection was not acquired from this pool or has already been released."
+
+    .line 75
+    .line 76
+    invoke-direct {p1, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 77
+    .line 78
+    .line 79
+    throw p1
+
+    .line 80
+    :goto_1
+    monitor-exit v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 81
+    throw p1
+.end method
+
+.method public final K()V
     .locals 2
 
     .line 1
@@ -255,7 +535,7 @@
     return-void
 .end method
 
-.method public final D()V
+.method public final L()V
     .locals 2
 
     .line 1
@@ -287,7 +567,7 @@
     throw v0
 .end method
 
-.method public final H(ILjava/lang/String;)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
+.method public final P(ILjava/lang/String;)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
     .locals 7
 
     .line 1
@@ -447,7 +727,7 @@
 
     .line 72
     .line 73
-    invoke-virtual {p0, p2, v2}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->k(Lnet/zetetic/database/sqlcipher/SQLiteDatabaseConfiguration;Z)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
+    invoke-virtual {p0, p2, v2}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->j(Lnet/zetetic/database/sqlcipher/SQLiteDatabaseConfiguration;Z)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
 
     .line 74
     .line 75
@@ -463,7 +743,7 @@
     return-object p2
 .end method
 
-.method public final L(I)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
+.method public final Y(I)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
     .locals 3
 
     .line 1
@@ -555,7 +835,7 @@
     const/4 v1, 0x1
 
     .line 42
-    invoke-virtual {p0, v0, v1}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->k(Lnet/zetetic/database/sqlcipher/SQLiteDatabaseConfiguration;Z)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
+    invoke-virtual {p0, v0, v1}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->j(Lnet/zetetic/database/sqlcipher/SQLiteDatabaseConfiguration;Z)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
 
     .line 43
     .line 44
@@ -571,7 +851,7 @@
     return-object v0
 .end method
 
-.method public final O()V
+.method public final Z()V
     .locals 9
 
     .line 1
@@ -635,7 +915,7 @@
 
     .line 25
     .line 26
-    invoke-virtual {p0, v8, v6}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->H(ILjava/lang/String;)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
+    invoke-virtual {p0, v8, v6}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->P(ILjava/lang/String;)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
 
     .line 27
     .line 28
@@ -678,7 +958,7 @@
 
     .line 42
     .line 43
-    invoke-virtual {p0, v6}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->L(I)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
+    invoke-virtual {p0, v6}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->Y(I)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
 
     .line 44
     .line 45
@@ -918,7 +1198,7 @@
 
     .line 26
     :try_start_0
-    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->D()V
+    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->L()V
 
     .line 27
     .line 28
@@ -1043,7 +1323,7 @@
     .line 89
     :cond_2
     :goto_0
-    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->O()V
+    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->Z()V
 
     .line 90
     .line 91
@@ -1209,7 +1489,7 @@
     throw v0
 .end method
 
-.method public final i(IJ)V
+.method public final h(IJ)V
     .locals 5
 
     .line 1
@@ -1720,7 +2000,7 @@
     return-void
 .end method
 
-.method public final j(Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;)V
+.method public final i(Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;)V
     .locals 6
 
     .line 1
@@ -1888,7 +2168,7 @@
     return-void
 .end method
 
-.method public final k(Lnet/zetetic/database/sqlcipher/SQLiteDatabaseConfiguration;Z)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
+.method public final j(Lnet/zetetic/database/sqlcipher/SQLiteDatabaseConfiguration;Z)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
     .locals 2
 
     .line 1
@@ -1980,7 +2260,7 @@
     return-object v0
 .end method
 
-.method public final v(Lnet/zetetic/database/sqlcipher/SQLiteDatabaseConfiguration;)V
+.method public final x(Lnet/zetetic/database/sqlcipher/SQLiteDatabaseConfiguration;)V
     .locals 6
 
     .line 1
@@ -1996,7 +2276,7 @@
 
     .line 6
     :try_start_0
-    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->D()V
+    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->L()V
 
     .line 7
     .line 8
@@ -2156,7 +2436,7 @@
     .line 80
     .line 81
     .line 82
-    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->w()V
+    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->y()V
 
     .line 83
     .line 84
@@ -2208,7 +2488,7 @@
     .line 107
     .line 108
     :cond_4
-    invoke-virtual {p0, p1, v2}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->k(Lnet/zetetic/database/sqlcipher/SQLiteDatabaseConfiguration;Z)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
+    invoke-virtual {p0, p1, v2}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->j(Lnet/zetetic/database/sqlcipher/SQLiteDatabaseConfiguration;Z)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
 
     .line 109
     .line 110
@@ -2243,7 +2523,7 @@
 
     .line 125
     .line 126
-    invoke-virtual {p0, v2}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->j(Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;)V
+    invoke-virtual {p0, v2}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->i(Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;)V
 
     .line 127
     .line 128
@@ -2261,7 +2541,7 @@
     .line 134
     .line 135
     .line 136
-    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->C()V
+    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->K()V
 
     .line 137
     .line 138
@@ -2275,7 +2555,7 @@
     .line 141
     .line 142
     .line 143
-    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->C()V
+    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->K()V
 
     .line 144
     .line 145
@@ -2332,13 +2612,13 @@
 
     .line 170
     :cond_7
-    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->w()V
+    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->y()V
 
     .line 171
     .line 172
     .line 173
     :goto_3
-    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->O()V
+    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->Z()V
 
     .line 174
     .line 175
@@ -2375,7 +2655,7 @@
     throw p1
 .end method
 
-.method public final w()V
+.method public final y()V
     .locals 9
 
     .line 1
@@ -2575,290 +2855,10 @@
 
     .line 93
     .line 94
-    invoke-virtual {p0, v0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->j(Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;)V
+    invoke-virtual {p0, v0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->i(Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;)V
 
     .line 95
     .line 96
     .line 97
     return-void
-.end method
-
-.method public final x(Lnet/zetetic/database/sqlcipher/SQLiteConnection;Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;)Z
-    .locals 3
-
-    .line 1
-    sget-object v0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;->b:Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;
-
-    .line 2
-    .line 3
-    sget-object v1, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;->c:Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;
-
-    .line 4
-    .line 5
-    if-ne p2, v0, :cond_0
-
-    .line 6
-    .line 7
-    :try_start_0
-    iget-object v0, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->d:Lnet/zetetic/database/sqlcipher/SQLiteDatabaseConfiguration;
-
-    .line 8
-    .line 9
-    invoke-virtual {p1, v0}, Lnet/zetetic/database/sqlcipher/SQLiteConnection;->r(Lnet/zetetic/database/sqlcipher/SQLiteDatabaseConfiguration;)V
-    :try_end_0
-    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 10
-    .line 11
-    .line 12
-    goto :goto_0
-
-    .line 13
-    :catch_0
-    move-exception p2
-
-    .line 14
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 15
-    .line 16
-    const-string v2, "Failed to reconfigure released connection, closing it: "
-
-    .line 17
-    .line 18
-    invoke-direct {v0, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 19
-    .line 20
-    .line 21
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 22
-    .line 23
-    .line 24
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object v0
-
-    .line 28
-    const-string v2, "SQLiteConnectionPool"
-
-    .line 29
-    .line 30
-    invoke-static {v2, v0, p2}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)I
-
-    .line 31
-    .line 32
-    .line 33
-    move-object p2, v1
-
-    .line 34
-    :cond_0
-    :goto_0
-    if-ne p2, v1, :cond_1
-
-    .line 35
-    .line 36
-    invoke-static {p1}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->d(Lnet/zetetic/database/sqlcipher/SQLiteConnection;)V
-
-    .line 37
-    .line 38
-    .line 39
-    const/4 p1, 0x0
-
-    .line 40
-    return p1
-
-    .line 41
-    :cond_1
-    const/4 p1, 0x1
-
-    .line 42
-    return p1
-.end method
-
-.method public final y(Lnet/zetetic/database/sqlcipher/SQLiteConnection;)V
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->b:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    monitor-enter v0
-
-    .line 4
-    :try_start_0
-    iget-object v1, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->l:Ljava/util/WeakHashMap;
-
-    .line 5
-    .line 6
-    invoke-virtual {v1, p1}, Ljava/util/WeakHashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v1
-
-    .line 10
-    check-cast v1, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;
-
-    .line 11
-    .line 12
-    if-eqz v1, :cond_5
-
-    .line 13
-    .line 14
-    iget-boolean v2, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->f:Z
-
-    .line 15
-    .line 16
-    if-nez v2, :cond_0
-
-    .line 17
-    .line 18
-    invoke-static {p1}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->d(Lnet/zetetic/database/sqlcipher/SQLiteConnection;)V
-
-    .line 19
-    .line 20
-    .line 21
-    goto :goto_0
-
-    .line 22
-    :catchall_0
-    move-exception p1
-
-    .line 23
-    goto :goto_1
-
-    .line 24
-    :cond_0
-    iget-boolean v2, p1, Lnet/zetetic/database/sqlcipher/SQLiteConnection;->e:Z
-
-    .line 25
-    .line 26
-    if-eqz v2, :cond_2
-
-    .line 27
-    .line 28
-    invoke-virtual {p0, p1, v1}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->x(Lnet/zetetic/database/sqlcipher/SQLiteConnection;Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;)Z
-
-    .line 29
-    .line 30
-    .line 31
-    move-result v1
-
-    .line 32
-    if-eqz v1, :cond_1
-
-    .line 33
-    .line 34
-    iput-object p1, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->k:Lnet/zetetic/database/sqlcipher/SQLiteConnection;
-
-    .line 35
-    .line 36
-    :cond_1
-    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->O()V
-
-    .line 37
-    .line 38
-    .line 39
-    goto :goto_0
-
-    .line 40
-    :cond_2
-    iget-object v2, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->j:Ljava/util/ArrayList;
-
-    .line 41
-    .line 42
-    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
-
-    .line 43
-    .line 44
-    .line 45
-    move-result v2
-
-    .line 46
-    iget v3, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->e:I
-
-    .line 47
-    .line 48
-    add-int/lit8 v3, v3, -0x1
-
-    .line 49
-    .line 50
-    if-lt v2, v3, :cond_3
-
-    .line 51
-    .line 52
-    invoke-static {p1}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->d(Lnet/zetetic/database/sqlcipher/SQLiteConnection;)V
-
-    .line 53
-    .line 54
-    .line 55
-    goto :goto_0
-
-    .line 56
-    :cond_3
-    invoke-virtual {p0, p1, v1}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->x(Lnet/zetetic/database/sqlcipher/SQLiteConnection;Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool$AcquiredConnectionStatus;)Z
-
-    .line 57
-    .line 58
-    .line 59
-    move-result v1
-
-    .line 60
-    if-eqz v1, :cond_4
-
-    .line 61
-    .line 62
-    iget-object v1, p0, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->j:Ljava/util/ArrayList;
-
-    .line 63
-    .line 64
-    invoke-virtual {v1, p1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 65
-    .line 66
-    .line 67
-    :cond_4
-    invoke-virtual {p0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->O()V
-
-    .line 68
-    .line 69
-    .line 70
-    :goto_0
-    monitor-exit v0
-
-    .line 71
-    return-void
-
-    .line 72
-    :cond_5
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    .line 73
-    .line 74
-    const-string v1, "Cannot perform this operation because the specified connection was not acquired from this pool or has already been released."
-
-    .line 75
-    .line 76
-    invoke-direct {p1, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 77
-    .line 78
-    .line 79
-    throw p1
-
-    .line 80
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 81
-    throw p1
 .end method

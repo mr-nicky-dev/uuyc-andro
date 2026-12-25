@@ -1,10 +1,10 @@
 .class public abstract Lio/sentry/android/core/J;
 .super Landroid/content/ContentProvider;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:LI4/d;
+.field public final a:Lbg/i;
 
 
 # direct methods
@@ -17,23 +17,23 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, LI4/d;
+    new-instance v0, Lbg/i;
 
     .line 5
     .line 6
-    const/16 v1, 0x18
+    const/16 v1, 0x17
 
     .line 7
     .line 8
     const/4 v2, 0x0
 
     .line 9
-    invoke-direct {v0, v2, v1}, LI4/d;-><init>(BI)V
+    invoke-direct {v0, v2, v1}, Lbg/i;-><init>(BI)V
 
     .line 10
     .line 11
     .line 12
-    iput-object v0, p0, Lio/sentry/android/core/J;->a:LI4/d;
+    iput-object v0, p0, Lio/sentry/android/core/J;->a:Lbg/i;
 
     .line 13
     .line 14
@@ -46,11 +46,11 @@
     .locals 0
 
     .line 1
-    iget-object p1, p0, Lio/sentry/android/core/J;->a:LI4/d;
+    iget-object p1, p0, Lio/sentry/android/core/J;->a:Lbg/i;
 
     .line 2
     .line 3
-    invoke-virtual {p1, p0}, LI4/d;->A(Lio/sentry/android/core/J;)V
+    invoke-virtual {p1, p0}, Lbg/i;->j(Lio/sentry/android/core/J;)V
 
     .line 4
     .line 5
@@ -65,11 +65,11 @@
     .locals 0
 
     .line 1
-    iget-object p1, p0, Lio/sentry/android/core/J;->a:LI4/d;
+    iget-object p1, p0, Lio/sentry/android/core/J;->a:Lbg/i;
 
     .line 2
     .line 3
-    invoke-virtual {p1, p0}, LI4/d;->A(Lio/sentry/android/core/J;)V
+    invoke-virtual {p1, p0}, Lbg/i;->j(Lio/sentry/android/core/J;)V
 
     .line 4
     .line 5
@@ -84,11 +84,11 @@
     .locals 0
 
     .line 1
-    iget-object p1, p0, Lio/sentry/android/core/J;->a:LI4/d;
+    iget-object p1, p0, Lio/sentry/android/core/J;->a:Lbg/i;
 
     .line 2
     .line 3
-    invoke-virtual {p1, p0}, LI4/d;->A(Lio/sentry/android/core/J;)V
+    invoke-virtual {p1, p0}, Lbg/i;->j(Lio/sentry/android/core/J;)V
 
     .line 4
     .line 5
@@ -103,11 +103,11 @@
     .locals 0
 
     .line 1
-    iget-object p1, p0, Lio/sentry/android/core/J;->a:LI4/d;
+    iget-object p1, p0, Lio/sentry/android/core/J;->a:Lbg/i;
 
     .line 2
     .line 3
-    invoke-virtual {p1, p0}, LI4/d;->A(Lio/sentry/android/core/J;)V
+    invoke-virtual {p1, p0}, Lbg/i;->j(Lio/sentry/android/core/J;)V
 
     .line 4
     .line 5

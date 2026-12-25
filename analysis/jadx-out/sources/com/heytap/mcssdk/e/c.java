@@ -10,26 +10,26 @@ import java.util.List;
 /* JADX INFO: loaded from: classes.dex */
 public abstract class c implements d {
     public static List<BaseMode> a(Context context, Intent intent) {
-        int i10;
+        int i7;
         BaseMode baseModeA;
         if (intent == null) {
             return null;
         }
         try {
-            i10 = Integer.parseInt(com.heytap.mcssdk.utils.b.d(intent.getStringExtra(com.heytap.mcssdk.constant.b.f25274b)));
+            i7 = Integer.parseInt(com.heytap.mcssdk.utils.b.d(intent.getStringExtra(com.heytap.mcssdk.constant.b.f24507b)));
         } catch (Exception e5) {
             com.heytap.mcssdk.utils.d.e("MessageParser--getMessageByIntent--Exception:" + e5.getMessage());
-            i10 = 4096;
+            i7 = 4096;
         }
-        com.heytap.mcssdk.utils.d.b("MessageParser--getMessageByIntent--type:" + i10);
+        com.heytap.mcssdk.utils.d.b("MessageParser--getMessageByIntent--type:" + i7);
         ArrayList arrayList = new ArrayList();
         for (d dVar : PushService.getInstance().getParsers()) {
-            if (dVar != null && (baseModeA = dVar.a(context, i10, intent)) != null) {
+            if (dVar != null && (baseModeA = dVar.a(context, i7, intent)) != null) {
                 arrayList.add(baseModeA);
             }
         }
         return arrayList;
     }
 
-    public abstract BaseMode a(Intent intent, int i10);
+    public abstract BaseMode a(Intent intent, int i7);
 }

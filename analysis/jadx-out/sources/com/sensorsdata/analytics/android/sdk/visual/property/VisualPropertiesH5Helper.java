@@ -25,7 +25,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class VisualPropertiesH5Helper implements WebViewJavascriptBridge {
     private SAEventListener mSAEventListener;
@@ -59,8 +59,8 @@ public class VisualPropertiesH5Helper implements WebViewJavascriptBridge {
                                     JSONArray jSONArray = new JSONArray(strDecodeString);
                                     ViewTreeStatusObservable.getInstance().clearViewNodeCache();
                                     if (jSONArray.length() > 0) {
-                                        for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                                            JSONObject jSONObject2 = jSONArray.getJSONObject(i10);
+                                        for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                                            JSONObject jSONObject2 = jSONArray.getJSONObject(i7);
                                             VisualConfig.VisualProperty visualProperty = new VisualConfig.VisualProperty();
                                             visualProperty.elementPath = jSONObject2.optString("element_path");
                                             visualProperty.elementPosition = jSONObject2.optString("element_position");
@@ -68,7 +68,7 @@ public class VisualPropertiesH5Helper implements WebViewJavascriptBridge {
                                             visualProperty.name = jSONObject2.optString("name");
                                             visualProperty.regular = jSONObject2.optString("regular");
                                             visualProperty.isH5 = jSONObject2.optBoolean("h5");
-                                            visualProperty.type = jSONObject2.optString(b.f25274b);
+                                            visualProperty.type = jSONObject2.optString(b.f24507b);
                                             visualProperty.webViewElementPath = jSONObject2.optString("webview_element_path");
                                             VisualPropertiesManager.getInstance().mergeAppVisualProperty(visualProperty, null, jSONObjectOptJSONObject, null);
                                         }
@@ -121,17 +121,17 @@ public class VisualPropertiesH5Helper implements WebViewJavascriptBridge {
         }
     }
 
-    public void clearCache(int i10) {
+    public void clearCache(int i7) {
         try {
-            this.mSparseArray.remove(i10);
+            this.mSparseArray.remove(i7);
         } catch (Exception e5) {
             SALog.printStackTrace(e5);
         }
     }
 
-    public JSONArray getEventName(int i10) {
+    public JSONArray getEventName(int i7) {
         try {
-            return this.mSparseArray.get(i10);
+            return this.mSparseArray.get(i7);
         } catch (Exception e5) {
             SALog.printStackTrace(e5);
             return null;

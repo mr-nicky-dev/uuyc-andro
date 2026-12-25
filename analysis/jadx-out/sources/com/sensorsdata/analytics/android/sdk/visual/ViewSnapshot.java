@@ -71,7 +71,7 @@ import java.util.concurrent.TimeoutException;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ViewSnapshot {
     private static final int JS_NOT_INTEGRATED_ALERT_TIME_OUT = 5000;
@@ -84,7 +84,7 @@ public class ViewSnapshot {
     private final RootViewFinder mRootViewFinder = new RootViewFinder();
     private final ClassNameCache mClassnameCache = new ClassNameCache(255);
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class CachedBitmap {
         private String mImageHash = "";
         private final Paint mPaint = new Paint(2);
@@ -104,18 +104,18 @@ public class ViewSnapshot {
 
         private String toHex(byte[] bArr) {
             String string = "";
-            for (int i10 = 0; i10 < bArr.length; i10++) {
+            for (int i7 = 0; i7 < bArr.length; i7++) {
                 StringBuilder sbO = b.o(string);
-                sbO.append("0123456789ABCDEF".charAt((bArr[i10] >> 4) & 15));
+                sbO.append("0123456789ABCDEF".charAt((bArr[i7] >> 4) & 15));
                 StringBuilder sbO2 = b.o(sbO.toString());
-                sbO2.append("0123456789ABCDEF".charAt(bArr[i10] & 15));
+                sbO2.append("0123456789ABCDEF".charAt(bArr[i7] & 15));
                 string = sbO2.toString();
             }
             return string;
         }
 
         /* JADX WARN: Code duplicated, block: B:22:0x0030 A[Catch: all -> 0x0016, TRY_LEAVE, TryCatch #2 {, blocks: (B:4:0x0003, B:6:0x0007, B:8:0x000d, B:20:0x002c, B:22:0x0030, B:23:0x003d, B:25:0x0061, B:27:0x0067, B:29:0x006a, B:32:0x0071, B:34:0x0083, B:36:0x0089, B:38:0x008c, B:39:0x0090, B:41:0x009e, B:43:0x00a4, B:45:0x00a7, B:46:0x00ab, B:48:0x00bc, B:17:0x0025, B:19:0x0029, B:16:0x0023, B:13:0x0019), top: B:57:0x0003, inners: #0, #1 }] */
-        public synchronized void recreate(int i10, int i11, int i12, Bitmap bitmap) {
+        public synchronized void recreate(int i7, int i10, int i11, Bitmap bitmap) {
             byte[] byteArray;
             String lastThirdMsg;
             String lastThirdMsg2;
@@ -124,15 +124,15 @@ public class ViewSnapshot {
             byte[] bytes2;
             byte[] bytes3;
             Bitmap bitmap2 = this.mCached;
-            if (bitmap2 == null || bitmap2.getWidth() != i10 || this.mCached.getHeight() != i11) {
+            if (bitmap2 == null || bitmap2.getWidth() != i7 || this.mCached.getHeight() != i10) {
                 try {
-                    this.mCached = Bitmap.createBitmap(i10, i11, Bitmap.Config.RGB_565);
+                    this.mCached = Bitmap.createBitmap(i7, i10, Bitmap.Config.RGB_565);
                 } catch (Throwable unused) {
                     this.mCached = null;
                 }
                 Bitmap bitmap3 = this.mCached;
                 if (bitmap3 != null) {
-                    bitmap3.setDensity(i12);
+                    bitmap3.setDensity(i11);
                 }
                 if (this.mCached != null) {
                     new Canvas(this.mCached).drawBitmap(bitmap, 0.0f, 0.0f, this.mPaint);
@@ -179,7 +179,7 @@ public class ViewSnapshot {
             throw th;
         }
 
-        public synchronized void writeBitmapJSON(Bitmap.CompressFormat compressFormat, int i10, OutputStream outputStream) throws IOException {
+        public synchronized void writeBitmapJSON(Bitmap.CompressFormat compressFormat, int i7, OutputStream outputStream) throws IOException {
             try {
                 Bitmap bitmap = this.mCached;
                 if (bitmap == null || bitmap.getWidth() == 0 || this.mCached.getHeight() == 0) {
@@ -198,11 +198,11 @@ public class ViewSnapshot {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @SuppressLint({"NewApi"})
     public static class ClassNameCache extends LruCache<Class<?>, String> {
-        public ClassNameCache(int i10) {
-            super(i10);
+        public ClassNameCache(int i7) {
+            super(i7);
         }
 
         @Override // android.util.LruCache
@@ -211,7 +211,7 @@ public class ViewSnapshot {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class RootViewFinder implements Callable<List<RootViewInfo>> {
         private final int mClientDensity = 160;
         private final List<RootViewInfo> mRootViews = new ArrayList();
@@ -348,7 +348,7 @@ public class ViewSnapshot {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class RootViewInfo {
         final String activityTitle;
         final View rootView;
@@ -417,11 +417,11 @@ public class ViewSnapshot {
     }
 
     private String getResName(View view) {
-        int id2 = view.getId();
-        if (-1 == id2) {
+        int id = view.getId();
+        if (-1 == id) {
             return null;
         }
-        return this.mResourceIds.nameForId(id2);
+        return this.mResourceIds.nameForId(id);
     }
 
     private void getVisibleRect(View view, Rect rect, boolean z) {
@@ -452,9 +452,9 @@ public class ViewSnapshot {
                 jSONObject.put("element_content", commonNode.get$element_content());
             }
             SnapInfo snapInfo = this.mSnapInfo;
-            int i10 = snapInfo.elementLevel + 1;
-            snapInfo.elementLevel = i10;
-            jSONObject.put("element_level", i10);
+            int i7 = snapInfo.elementLevel + 1;
+            snapInfo.elementLevel = i7;
+            jSONObject.put("element_level", i7);
             if (f10 == 0.0f) {
                 f10 = commonNode.getScale();
             }
@@ -531,7 +531,7 @@ public class ViewSnapshot {
         }
         FlutterNodeInfo flutterNodeInfo = (FlutterNodeInfo) NodesProcess.getInstance().getFlutterNodesManager().getNodes(str);
         if (flutterNodeInfo == null) {
-            Dispatcher.getInstance().postDelayed(new AlertMessageUtils.AlertRunnable(AlertMessageUtils.AlertRunnable.AlertType.FLUTTER, str), a.f25250r);
+            Dispatcher.getInstance().postDelayed(new AlertMessageUtils.AlertRunnable(AlertMessageUtils.AlertRunnable.AlertType.FLUTTER, str), a.f24483r);
             return;
         }
         if (flutterNodeInfo.getStatus() != NodeInfo.Status.SUCCESS) {
@@ -555,11 +555,11 @@ public class ViewSnapshot {
         }
     }
 
-    private void snapshotView(JSONArray jSONArray, final View view, int i10) throws Exception {
+    private void snapshotView(JSONArray jSONArray, final View view, int i7) throws Exception {
         Activity foregroundActivity;
         if (SAViewUtils.isViewSelfVisible(view)) {
             ArrayList arrayList = new ArrayList();
-            int i11 = this.mSnapInfo.elementLevel;
+            int i10 = this.mSnapInfo.elementLevel;
             if (ViewUtil.instanceOfFlutterSurfaceView(view)) {
                 SnapInfo snapInfo = this.mSnapInfo;
                 snapInfo.isFlutter = true;
@@ -605,7 +605,7 @@ public class ViewSnapshot {
                 if (!TextUtils.isEmpty(this.mSnapInfo.webViewUrl)) {
                     WebNodeInfo webNodeInfo = (WebNodeInfo) NodesProcess.getInstance().getWebNodesManager().getNodes(this.mSnapInfo.webViewUrl);
                     if (webNodeInfo == null) {
-                        Dispatcher.getInstance().postDelayed(new AlertMessageUtils.AlertRunnable(AlertMessageUtils.AlertRunnable.AlertType.H5, this.mSnapInfo.webViewUrl), a.f25250r);
+                        Dispatcher.getInstance().postDelayed(new AlertMessageUtils.AlertRunnable(AlertMessageUtils.AlertRunnable.AlertType.H5, this.mSnapInfo.webViewUrl), a.f24483r);
                     } else if (webNodeInfo.getStatus() == NodeInfo.Status.SUCCESS) {
                         List<? extends CommonNode> nodes = webNodeInfo.getNodes();
                         if (nodes != null && nodes.size() > 0) {
@@ -627,12 +627,12 @@ public class ViewSnapshot {
             jSONObject.put("id", view.getId());
             jSONObject.put("index", SAViewUtils.getChildIndex(view.getParent(), view));
             if (ViewUtil.instanceOfWebView(view) || ViewUtil.instanceOfFlutterSurfaceView(view)) {
-                jSONObject.put("element_level", i11);
+                jSONObject.put("element_level", i10);
             } else {
                 SnapInfo snapInfo2 = this.mSnapInfo;
-                int i12 = snapInfo2.elementLevel + 1;
-                snapInfo2.elementLevel = i12;
-                jSONObject.put("element_level", i12);
+                int i11 = snapInfo2.elementLevel + 1;
+                snapInfo2.elementLevel = i11;
+                jSONObject.put("element_level", i11);
             }
             jSONObject.put("element_selector", SAViewUtils.getElementSelector(view));
             JSONObject screenNameAndTitle = VisualUtil.getScreenNameAndTitle(view, this.mSnapInfo);
@@ -646,7 +646,7 @@ public class ViewSnapshot {
                     jSONObject.put("title", strOptString2);
                 }
             }
-            ViewNode viewNode = ViewUtil.getViewNode(view, i10, true);
+            ViewNode viewNode = ViewUtil.getViewNode(view, i7, true);
             if (viewNode != null) {
                 if (!TextUtils.isEmpty(viewNode.getViewPath())) {
                     jSONObject.put("element_path", viewNode.getViewPath());
@@ -676,12 +676,12 @@ public class ViewSnapshot {
                 jSONObject.put("height", view.getHeight());
             } else if (WindowHelper.isDecorView(view.getClass())) {
                 DisplayMetrics displayMetrics = view.getContext().getResources().getDisplayMetrics();
-                int i13 = displayMetrics.widthPixels;
-                int i14 = displayMetrics.heightPixels;
+                int i12 = displayMetrics.widthPixels;
+                int i13 = displayMetrics.heightPixels;
                 jSONObject.put("top", view.getTop());
                 jSONObject.put("left", view.getLeft());
-                jSONObject.put("width", i13);
-                jSONObject.put("height", i14);
+                jSONObject.put("width", i12);
+                jSONObject.put("height", i13);
             } else {
                 ViewParent parent = view.getParent();
                 if (parent == null || !WindowHelper.isDecorView(parent.getClass())) {
@@ -733,8 +733,8 @@ public class ViewSnapshot {
             if (layoutParams instanceof RelativeLayout.LayoutParams) {
                 int[] rules = ((RelativeLayout.LayoutParams) layoutParams).getRules();
                 JSONArray jSONArray3 = new JSONArray();
-                for (int i15 : rules) {
-                    jSONArray3.put(i15);
+                for (int i14 : rules) {
+                    jSONArray3.put(i14);
                 }
                 jSONObject.put("layoutRules", jSONArray3);
             }
@@ -747,8 +747,8 @@ public class ViewSnapshot {
             } else if (view instanceof ViewGroup) {
                 ViewGroup viewGroup = (ViewGroup) view;
                 int childCount = viewGroup.getChildCount();
-                for (int i16 = 0; i16 < childCount; i16++) {
-                    View childAt = viewGroup.getChildAt(i16);
+                for (int i15 = 0; i15 < childCount; i15++) {
+                    View childAt = viewGroup.getChildAt(i15);
                     if (childAt != null) {
                         jSONArray4.put(childAt.hashCode());
                     }
@@ -760,10 +760,10 @@ public class ViewSnapshot {
         if (view instanceof ViewGroup) {
             ViewGroup viewGroup2 = (ViewGroup) view;
             int childCount2 = viewGroup2.getChildCount();
-            for (int i17 = 0; i17 < childCount2; i17++) {
-                View childAt2 = viewGroup2.getChildAt(i17);
+            for (int i16 = 0; i16 < childCount2; i16++) {
+                View childAt2 = viewGroup2.getChildAt(i16);
                 if (childAt2 != null) {
-                    snapshotView(jSONArray, childAt2, i17);
+                    snapshotView(jSONArray, childAt2, i16);
                 }
             }
         }
@@ -824,15 +824,15 @@ public class ViewSnapshot {
         sbL.append(System.currentTimeMillis() - jCurrentTimeMillis);
         SALog.i(TAG, sbL.toString());
         String str = null;
-        int i10 = 0;
+        int i7 = 0;
         String str2 = null;
-        while (i10 < size) {
-            RootViewInfo rootViewInfo = (RootViewInfo) list.get(i10);
-            if (i10 > 0) {
+        while (i7 < size) {
+            RootViewInfo rootViewInfo = (RootViewInfo) list.get(i7);
+            if (i7 > 0) {
                 bufferedOutputStream.write(",".getBytes());
             }
             if (rootViewInfo != null && (cachedBitmap = rootViewInfo.screenshot) != null) {
-                if (isSnapShotUpdated(cachedBitmap.getImageHash(), sb2) || i10 > 0) {
+                if (isSnapShotUpdated(cachedBitmap.getImageHash(), sb2) || i7 > 0) {
                     bufferedOutputStream.write("{".getBytes());
                     bufferedOutputStream.write("\"activity\":".getBytes());
                     String str3 = rootViewInfo.screenName;
@@ -875,12 +875,12 @@ public class ViewSnapshot {
                     str = str3;
                     str2 = str4;
                 }
-                i10++;
+                i7++;
                 jCurrentTimeMillis = j;
             }
             j = jCurrentTimeMillis;
             bufferedOutputStream.write("{}".getBytes());
-            i10++;
+            i7++;
             jCurrentTimeMillis = j;
         }
         bufferedOutputStream.write("]".getBytes());

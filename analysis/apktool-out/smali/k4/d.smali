@@ -1,16 +1,16 @@
 .class public final Lk4/d;
 .super Lu3/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic b:LNe/a;
+.field public final synthetic b:LPe/a;
 
-.field public final synthetic c:LNe/a;
+.field public final synthetic c:LPe/a;
 
 
 # direct methods
-.method public constructor <init>(LNe/a;LNe/a;)V
+.method public constructor <init>(LPe/a;LPe/a;)V
     .locals 0
 
     .line 1
@@ -19,11 +19,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lk4/d;->b:LNe/a;
+    iput-object p1, p0, Lk4/d;->b:LPe/a;
 
     .line 5
     .line 6
-    iput-object p2, p0, Lk4/d;->c:LNe/a;
+    iput-object p2, p0, Lk4/d;->c:LPe/a;
 
     .line 7
     .line 8
@@ -36,7 +36,7 @@
     .locals 0
 
     .line 1
-    iget-object p1, p0, Lk4/d;->c:LNe/a;
+    iget-object p1, p0, Lk4/d;->c:LPe/a;
 
     .line 2
     .line 3
@@ -44,7 +44,7 @@
 
     .line 4
     .line 5
-    invoke-interface {p1}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -57,7 +57,7 @@
     .locals 0
 
     .line 1
-    iget-object p1, p0, Lk4/d;->b:LNe/a;
+    iget-object p1, p0, Lk4/d;->b:LPe/a;
 
     .line 2
     .line 3
@@ -65,7 +65,7 @@
 
     .line 4
     .line 5
-    invoke-interface {p1}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 6
     .line 7

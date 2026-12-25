@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/service/ControlledService;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/remote/streamer/api/service/IControlledService;
@@ -24,11 +24,11 @@
     .end annotation
 .end field
 
-.field private final pluginStreamer$delegate:Lye/h;
+.field private final pluginStreamer$delegate:LAe/i;
 
-.field private final streamerCallbackContext:Lef/a0;
+.field private final streamerCallbackContext:Lgf/a0;
 
-.field private final streamerControlled$delegate:Lye/h;
+.field private final streamerControlled$delegate:LAe/i;
 
 .field private final syncObject:Ljava/lang/Object;
 
@@ -81,7 +81,7 @@
 
     .line 23
     .line 24
-    invoke-static {v2}, Lef/D;->H(Ljava/lang/String;)Lef/b0;
+    invoke-static {v2}, Lgf/D;->H(Ljava/lang/String;)Lgf/b0;
 
     .line 25
     .line 26
@@ -89,11 +89,11 @@
     move-result-object v2
 
     .line 28
-    iput-object v2, p0, Lcom/remote/streamer/service/ControlledService;->streamerCallbackContext:Lef/a0;
+    iput-object v2, p0, Lcom/remote/streamer/service/ControlledService;->streamerCallbackContext:Lgf/a0;
 
     .line 29
     .line 30
-    sget-object v2, Lye/i;->a:Lye/i;
+    sget-object v2, LAe/j;->a:LAe/j;
 
     .line 31
     .line 32
@@ -104,12 +104,12 @@
     const/4 v4, 0x0
 
     .line 35
-    invoke-direct {v3, v4, v4}, Lcom/remote/streamer/service/ControlledService$special$$inlined$kInject$default$1;-><init>(Lrg/a;LNe/a;)V
+    invoke-direct {v3, v4, v4}, Lcom/remote/streamer/service/ControlledService$special$$inlined$kInject$default$1;-><init>(Ltg/a;LPe/a;)V
 
     .line 36
     .line 37
     .line 38
-    invoke-static {v2, v3}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v2, v3}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 39
     .line 40
@@ -117,7 +117,7 @@
     move-result-object v3
 
     .line 42
-    iput-object v3, p0, Lcom/remote/streamer/service/ControlledService;->pluginStreamer$delegate:Lye/h;
+    iput-object v3, p0, Lcom/remote/streamer/service/ControlledService;->pluginStreamer$delegate:LAe/i;
 
     .line 43
     .line 44
@@ -125,12 +125,12 @@
 
     .line 45
     .line 46
-    invoke-direct {v3, v4, v4}, Lcom/remote/streamer/service/ControlledService$special$$inlined$kInject$default$2;-><init>(Lrg/a;LNe/a;)V
+    invoke-direct {v3, v4, v4}, Lcom/remote/streamer/service/ControlledService$special$$inlined$kInject$default$2;-><init>(Ltg/a;LPe/a;)V
 
     .line 47
     .line 48
     .line 49
-    invoke-static {v2, v3}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v2, v3}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 50
     .line 51
@@ -138,7 +138,7 @@
     move-result-object v2
 
     .line 53
-    iput-object v2, p0, Lcom/remote/streamer/service/ControlledService;->streamerControlled$delegate:Lye/h;
+    iput-object v2, p0, Lcom/remote/streamer/service/ControlledService;->streamerControlled$delegate:LAe/i;
 
     .line 54
     .line 55
@@ -160,7 +160,7 @@
 
     .line 63
     .line 64
-    invoke-static {v0, v3}, Lrb/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v3}, Ltb/a;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 65
     .line 66
@@ -181,7 +181,7 @@
 
     .line 74
     .line 75
-    invoke-static {v3, v4}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v4}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 76
     .line 77
@@ -245,7 +245,7 @@
     move-result-object v1
 
     .line 108
-    invoke-static {v0, v1}, Lrb/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1}, Ltb/a;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 109
     .line 110
@@ -258,11 +258,11 @@
     move-result-object v0
 
     .line 115
-    sget-object v1, Lha/f;->a:Lcom/remote/app/BlinkApplication;
+    sget-object v1, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 116
     .line 117
-    invoke-static {}, Lha/f;->c()Ljava/lang/String;
+    invoke-static {}, Lja/f;->c()Ljava/lang/String;
 
     .line 118
     .line 119
@@ -302,11 +302,11 @@
     move-result-object v0
 
     .line 135
-    sget-object v1, Lha/f;->a:Lcom/remote/app/BlinkApplication;
+    sget-object v1, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 136
     .line 137
-    invoke-static {}, Lha/f;->c()Ljava/lang/String;
+    invoke-static {}, Lja/f;->c()Ljava/lang/String;
 
     .line 138
     .line 139
@@ -345,7 +345,7 @@
     .line 155
     .line 156
     .line 157
-    sget-object v0, Lye/A;->a:Lye/A;
+    sget-object v0, LAe/C;->a:LAe/C;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -355,7 +355,7 @@
 
     .line 160
     :goto_1
-    invoke-static {v0}, Lm5/b;->p(Ljava/lang/Throwable;)Lye/m;
+    invoke-static {v0}, LY4/b;->s(Ljava/lang/Throwable;)LAe/n;
 
     .line 161
     .line 162
@@ -364,7 +364,7 @@
 
     .line 164
     :goto_2
-    invoke-static {v0}, Lye/n;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
+    invoke-static {v0}, LAe/o;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
 
     .line 165
     .line 166
@@ -376,7 +376,7 @@
 
     .line 169
     .line 170
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 171
     .line 172
@@ -396,7 +396,7 @@
     move-result-object v1
 
     .line 180
-    invoke-static {v0}, Lio/sentry/config/a;->s(Ljava/lang/Throwable;)Ljava/lang/String;
+    invoke-static {v0}, LSe/b;->t(Ljava/lang/Throwable;)Ljava/lang/String;
 
     .line 181
     .line 182
@@ -413,11 +413,11 @@
     return-void
 .end method
 
-.method public static final synthetic access$dispatchCallback(Lcom/remote/streamer/service/ControlledService;LNe/a;)V
+.method public static final synthetic access$dispatchCallback(Lcom/remote/streamer/service/ControlledService;LPe/a;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, Lcom/remote/streamer/service/ControlledService;->dispatchCallback(LNe/a;)V
+    invoke-direct {p0, p1}, Lcom/remote/streamer/service/ControlledService;->dispatchCallback(LPe/a;)V
 
     .line 2
     .line 3
@@ -455,22 +455,22 @@
     return-object p0
 .end method
 
-.method private final dispatchCallback(LNe/a;)V
+.method private final dispatchCallback(LPe/a;)V
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/a;",
+            "LPe/a;",
             ")V"
         }
     .end annotation
 
     .line 1
-    sget-object v0, Lha/f;->a:Lcom/remote/app/BlinkApplication;
+    sget-object v0, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 2
     .line 3
-    iget-object v0, p0, Lcom/remote/streamer/service/ControlledService;->streamerCallbackContext:Lef/a0;
+    iget-object v0, p0, Lcom/remote/streamer/service/ControlledService;->streamerCallbackContext:Lgf/a0;
 
     .line 4
     .line 5
@@ -481,7 +481,7 @@
     const/4 v2, 0x0
 
     .line 8
-    invoke-direct {v1, p1, v2}, Lcom/remote/streamer/service/ControlledService$dispatchCallback$1;-><init>(LNe/a;LCe/d;)V
+    invoke-direct {v1, p1, v2}, Lcom/remote/streamer/service/ControlledService$dispatchCallback$1;-><init>(LPe/a;LEe/e;)V
 
     .line 9
     .line 10
@@ -489,11 +489,11 @@
     const/4 p1, 0x2
 
     .line 12
-    sget-object v3, Lef/c0;->a:Lef/c0;
+    sget-object v3, Lgf/c0;->a:Lgf/c0;
 
     .line 13
     .line 14
-    invoke-static {v3, v0, v2, v1, p1}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {v3, v0, v2, v1, p1}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 15
     .line 16
@@ -559,11 +559,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/streamer/service/ControlledService;->pluginStreamer$delegate:Lye/h;
+    iget-object v0, p0, Lcom/remote/streamer/service/ControlledService;->pluginStreamer$delegate:LAe/i;
 
     .line 2
     .line 3
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -638,7 +638,7 @@
 
     .line 2
     .line 3
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -729,12 +729,12 @@
 
     .line 21
     .line 22
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 23
     .line 24
     .line 25
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 26
     .line 27
@@ -788,7 +788,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -832,12 +832,12 @@
 
     .line 26
     .line 27
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 28
     .line 29
     .line 30
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 31
     .line 32
@@ -947,12 +947,12 @@
 
     .line 27
     .line 28
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 29
     .line 30
     .line 31
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 32
     .line 33
@@ -1040,11 +1040,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/streamer/service/ControlledService;->streamerControlled$delegate:Lye/h;
+    iget-object v0, p0, Lcom/remote/streamer/service/ControlledService;->streamerControlled$delegate:LAe/i;
 
     .line 2
     .line 3
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -1136,7 +1136,7 @@
     throw p1
 .end method
 
-.method public sendControlData(JLbc/U3;)V
+.method public sendControlData(JLdc/U3;)V
     .locals 4
 
     .line 1
@@ -1144,12 +1144,12 @@
 
     .line 2
     .line 3
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-static {p3}, Lac/n;->a(Lbc/U3;)Lbc/U3;
+    invoke-static {p3}, Lcc/n;->a(Ldc/U3;)Ldc/U3;
 
     .line 7
     .line 8
@@ -1205,7 +1205,7 @@
     move-result-object v0
 
     .line 36
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 37
     .line 38
@@ -1246,7 +1246,7 @@
     move-result-object v0
 
     .line 56
-    invoke-virtual {p3}, Lge/j;->a()[B
+    invoke-virtual {p3}, Lie/j;->a()[B
 
     .line 57
     .line 58
@@ -1270,7 +1270,7 @@
 
     .line 2
     .line 3
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1314,7 +1314,7 @@
 
     .line 26
     .line 27
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 28
     .line 29
@@ -1352,11 +1352,11 @@
 
     .line 44
     :cond_1
-    sget-object v0, Lda/h;->a:LBf/s;
+    sget-object v0, Lfa/h;->a:LDf/s;
 
     .line 45
     .line 46
-    new-instance v0, Lye/k;
+    new-instance v0, LAe/l;
 
     .line 47
     .line 48
@@ -1368,12 +1368,12 @@
 
     .line 51
     .line 52
-    invoke-direct {v0, v1, v2}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, v2}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 53
     .line 54
     .line 55
-    new-instance v1, Lye/k;
+    new-instance v1, LAe/l;
 
     .line 56
     .line 57
@@ -1381,12 +1381,12 @@
 
     .line 58
     .line 59
-    invoke-direct {v1, v2, p3}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p3}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 60
     .line 61
     .line 62
-    filled-new-array {v0, v1}, [Lye/k;
+    filled-new-array {v0, v1}, [LAe/l;
 
     .line 63
     .line 64
@@ -1394,7 +1394,7 @@
     move-result-object p3
 
     .line 66
-    invoke-static {p3}, Lze/x;->T([Lye/k;)Ljava/util/Map;
+    invoke-static {p3}, LBe/z;->F([LAe/l;)Ljava/util/Map;
 
     .line 67
     .line 68
@@ -1403,7 +1403,7 @@
 
     .line 70
     :try_start_0
-    sget-object v0, Lda/h;->a:LBf/s;
+    sget-object v0, Lfa/h;->a:LDf/s;
 
     .line 71
     .line 72
@@ -1412,23 +1412,23 @@
     .line 73
     .line 74
     .line 75
-    new-instance v1, LAf/B;
+    new-instance v1, LCf/B;
 
     .line 76
     .line 77
-    sget-object v2, LAf/i0;->a:LAf/i0;
+    sget-object v2, LCf/i0;->a:LCf/i0;
 
     .line 78
     .line 79
     const/4 v3, 0x1
 
     .line 80
-    invoke-direct {v1, v2, v3}, LAf/B;-><init>(Lwf/b;I)V
+    invoke-direct {v1, v2, v3}, LCf/B;-><init>(Lyf/b;I)V
 
     .line 81
     .line 82
     .line 83
-    invoke-virtual {v0, v1, p3}, LBf/c;->d(Lwf/b;Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v0, v1, p3}, LDf/c;->d(Lyf/b;Ljava/lang/Object;)Ljava/lang/String;
 
     .line 84
     .line 85
@@ -1470,12 +1470,12 @@
 
     .line 99
     .line 100
-    invoke-static {v2, p3, v0}, Lrb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v2, p3, v0}, Ltb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 101
     .line 102
     .line 103
-    sget-object p3, Laa/b;->a:Lye/p;
+    sget-object p3, Lca/c;->a:LAe/q;
 
     .line 104
     .line 105
@@ -1486,7 +1486,7 @@
 
     .line 107
     :catch_1
-    invoke-static {p3}, Lm5/a;->d0(Ljava/lang/Object;)LBf/m;
+    invoke-static {p3}, Log/c;->T(Ljava/lang/Object;)LDf/m;
 
     .line 108
     .line 109
@@ -1503,7 +1503,7 @@
 
     .line 115
     :goto_1
-    invoke-static {p3}, LXe/v;->X(Ljava/lang/String;)[B
+    invoke-static {p3}, LZe/u;->o0(Ljava/lang/String;)[B
 
     .line 116
     .line 117
@@ -1527,7 +1527,7 @@
     return-void
 .end method
 
-.method public sendTextData(JLbc/U3;)V
+.method public sendTextData(JLdc/U3;)V
     .locals 4
 
     .line 1
@@ -1535,12 +1535,12 @@
 
     .line 2
     .line 3
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-static {p3}, Lac/n;->a(Lbc/U3;)Lbc/U3;
+    invoke-static {p3}, Lcc/n;->a(Ldc/U3;)Ldc/U3;
 
     .line 7
     .line 8
@@ -1578,12 +1578,12 @@
 
     .line 25
     .line 26
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 27
     .line 28
     .line 29
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 30
     .line 31
@@ -1624,7 +1624,7 @@
     move-result-object v0
 
     .line 49
-    invoke-virtual {p3}, Lge/j;->a()[B
+    invoke-virtual {p3}, Lie/j;->a()[B
 
     .line 50
     .line 51
@@ -1640,13 +1640,13 @@
     return-void
 .end method
 
-.method public startAudioCapture(JLcom/remote/streamer/model/AudioCaptureConfig;LCe/d;)Ljava/lang/Object;
+.method public startAudioCapture(JLcom/remote/streamer/model/AudioCaptureConfig;LEe/e;)Ljava/lang/Object;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
             "Lcom/remote/streamer/model/AudioCaptureConfig;",
-            "LCe/d;",
+            "LEe/e;",
             ")",
             "Ljava/lang/Object;"
         }
@@ -1701,7 +1701,7 @@
     move-result-object p4
 
     .line 27
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 28
     .line 29
@@ -1774,13 +1774,13 @@
     return-object p2
 .end method
 
-.method public startVideoCapture(JLcom/remote/streamer/model/VideoCaptureConfig;LCe/d;)Ljava/lang/Object;
+.method public startVideoCapture(JLcom/remote/streamer/model/VideoCaptureConfig;LEe/e;)Ljava/lang/Object;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(J",
             "Lcom/remote/streamer/model/VideoCaptureConfig;",
-            "LCe/d;",
+            "LEe/e;",
             ")",
             "Ljava/lang/Object;"
         }
@@ -1835,7 +1835,7 @@
     move-result-object p4
 
     .line 27
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 28
     .line 29
@@ -1960,7 +1960,7 @@
     move-result-object v0
 
     .line 27
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 28
     .line 29
@@ -2067,7 +2067,7 @@
     move-result-object v0
 
     .line 27
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 28
     .line 29

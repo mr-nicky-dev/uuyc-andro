@@ -9,38 +9,38 @@ import java.util.concurrent.Future;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c extends ThreadPoolExecutor implements AutoCloseable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final int f12484a;
+    public static final int f12504a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final int f12485b;
+    public static final int f12505b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static volatile c f12486c;
+    public static volatile c f12506c;
 
     static {
         int iAvailableProcessors = Runtime.getRuntime().availableProcessors() + 1;
-        f12484a = iAvailableProcessors;
-        f12485b = iAvailableProcessors;
+        f12504a = iAvailableProcessors;
+        f12505b = iAvailableProcessors;
     }
 
     public static c c() {
-        if (f12486c == null) {
+        if (f12506c == null) {
             synchronized (c.class) {
                 try {
-                    if (f12486c == null) {
-                        f12486c = new c(f12484a, f12485b, 30L, TimeUnit.SECONDS, new ArrayBlockingQueue(64), new e(), new b());
+                    if (f12506c == null) {
+                        f12506c = new c(f12504a, f12505b, 30L, TimeUnit.SECONDS, new ArrayBlockingQueue(64), new e(), new b());
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f12486c;
+        return f12506c;
     }
 
     @Override // java.util.concurrent.ThreadPoolExecutor
@@ -58,7 +58,7 @@ public final class c extends ThreadPoolExecutor implements AutoCloseable {
             }
         }
         if (th != null) {
-            Q4.a.f11585c.warning(ILogger.defaultTag, "Running task appeared exception! Thread [" + Thread.currentThread().getName() + "], because [" + th.getMessage() + "]\n" + Of.d.r(th.getStackTrace()));
+            Q4.a.f11602c.warning(ILogger.defaultTag, "Running task appeared exception! Thread [" + Thread.currentThread().getName() + "], because [" + th.getMessage() + "]\n" + p086fb.a.j(th.getStackTrace()));
         }
     }
 

@@ -6,29 +6,29 @@ import android.graphics.Path;
 import android.graphics.PathMeasure;
 import java.io.Closeable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final F.b f8811a = new F.b(1);
+    public static final F.b f9083a = new F.b(1);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final F.b f8812b = new F.b(2);
+    public static final F.b f9084b = new F.b(2);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final F.b f8813c = new F.b(3);
+    public static final F.b f9085c = new F.b(3);
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final F.b f8814d = new F.b(4);
+    public static final F.b f9086d = new F.b(4);
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final float f8815e = (float) (Math.sqrt(2.0d) / 2.0d);
+    public static final float f9087e = (float) (Math.sqrt(2.0d) / 2.0d);
 
     public static void a(Path path, float f10, float f11, float f12) {
-        PathMeasure pathMeasure = (PathMeasure) f8811a.get();
-        Path path2 = (Path) f8812b.get();
-        Path path3 = (Path) f8813c.get();
+        PathMeasure pathMeasure = (PathMeasure) f9083a.get();
+        Path path2 = (Path) f9084b.get();
+        Path path3 = (Path) f9085c.get();
         pathMeasure.setPath(path, false);
         float length = pathMeasure.getLength();
         if (!(f10 == 1.0f && f11 == 0.0f) && length >= 1.0f && Math.abs((f11 - f10) - 1.0f) >= 0.01d) {
@@ -83,10 +83,10 @@ public abstract class g {
     }
 
     public static float d(Matrix matrix) {
-        float[] fArr = (float[]) f8814d.get();
+        float[] fArr = (float[]) f9086d.get();
         fArr[0] = 0.0f;
         fArr[1] = 0.0f;
-        float f10 = f8815e;
+        float f10 = f9087e;
         fArr[2] = f10;
         fArr[3] = f10;
         matrix.mapPoints(fArr);

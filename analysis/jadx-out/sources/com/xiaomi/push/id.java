@@ -1,6 +1,6 @@
 package com.xiaomi.push;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum id {
     DeviceInfo(1),
@@ -32,16 +32,16 @@ public enum id {
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final int f498a;
 
-    id(int i10) {
-        this.f498a = i10;
+    id(int i7) {
+        this.f498a = i7;
     }
 
     public int a() {
         return this.f498a;
     }
 
-    public static id a(int i10) {
-        switch (i10) {
+    public static id a(int i7) {
+        switch (i7) {
             case 1:
                 return DeviceInfo;
             case 2:

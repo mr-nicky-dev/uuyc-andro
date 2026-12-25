@@ -20,12 +20,12 @@ import java.util.zip.GZIPOutputStream;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipOutputStream;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class x {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final String[] f32267a = {"jpg", "png", "bmp", "gif", "webp"};
+    public static final String[] f31487a = {"jpg", "png", "bmp", "gif", "webp"};
 
     public static void a(File file, File file2) throws Throwable {
         ZipOutputStream zipOutputStream = null;
@@ -41,7 +41,7 @@ public class x {
                 } catch (IOException e5) {
                     e = e5;
                     zipOutputStream = zipOutputStream2;
-                    com.xiaomi.channel.commonutils.logger.b.m165a("zip file failure + " + e.getMessage());
+                    com.xiaomi.channel.commonutils.logger.b.m164a("zip file failure + " + e.getMessage());
                     a(zipOutputStream);
                 } catch (Throwable th) {
                     th = th;
@@ -71,13 +71,13 @@ public class x {
                 try {
                     byte[] bArr = new byte[1024];
                     while (true) {
-                        int i10 = fileInputStream2.read(bArr);
-                        if (i10 < 0) {
+                        int i7 = fileInputStream2.read(bArr);
+                        if (i7 < 0) {
                             fileInputStream2.close();
                             fileOutputStream.close();
                             return;
                         }
-                        fileOutputStream.write(bArr, 0, i10);
+                        fileOutputStream.write(bArr, 0, i7);
                     }
                 } catch (Throwable th) {
                     th = th;
@@ -123,8 +123,8 @@ public class x {
                     if (!TextUtils.isEmpty(str)) {
                         str2 = str + str3;
                     }
-                    for (int i10 = 0; i10 < fileArrListFiles.length; i10++) {
-                        a(zipOutputStream, fileArrListFiles[i10], str2 + fileArrListFiles[i10].getName(), null);
+                    for (int i7 = 0; i7 < fileArrListFiles.length; i7++) {
+                        a(zipOutputStream, fileArrListFiles[i7], str2 + fileArrListFiles[i7].getName(), null);
                     }
                     File[] fileArrListFiles2 = file.listFiles(new y());
                     if (fileArrListFiles2 != null) {
@@ -142,11 +142,11 @@ public class x {
                     try {
                         byte[] bArr = new byte[1024];
                         while (true) {
-                            int i11 = fileInputStream2.read(bArr);
-                            if (i11 == -1) {
+                            int i10 = fileInputStream2.read(bArr);
+                            if (i10 == -1) {
                                 break;
                             } else {
-                                zipOutputStream.write(bArr, 0, i11);
+                                zipOutputStream.write(bArr, 0, i10);
                             }
                         }
                         fileInputStream = fileInputStream2;
@@ -191,9 +191,9 @@ public class x {
                 try {
                     char[] cArr = new char[2048];
                     while (true) {
-                        int i10 = inputStreamReader.read(cArr);
-                        if (i10 != -1) {
-                            stringWriter.write(cArr, 0, i10);
+                        int i7 = inputStreamReader.read(cArr);
+                        if (i7 != -1) {
+                            stringWriter.write(cArr, 0, i7);
                         } else {
                             String string = stringWriter.toString();
                             a(inputStreamReader);
@@ -262,9 +262,9 @@ public class x {
         while (true) {
             try {
                 try {
-                    int i10 = inputStream.read(bArr, 0, 8192);
-                    if (i10 > 0) {
-                        byteArrayOutputStream.write(bArr, 0, i10);
+                    int i7 = inputStream.read(bArr, 0, 8192);
+                    if (i7 > 0) {
+                        byteArrayOutputStream.write(bArr, 0, i7);
                     } else {
                         byte[] byteArray = byteArrayOutputStream.toByteArray();
                         a((Closeable) inputStream);
@@ -286,7 +286,7 @@ public class x {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m879a(File file) {
+    public static boolean m878a(File file) {
         try {
             if (file.isDirectory()) {
                 return false;

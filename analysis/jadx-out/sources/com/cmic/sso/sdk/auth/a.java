@@ -14,25 +14,25 @@ import java.util.UUID;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class a {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
     @SuppressLint({"StaticFieldLeak"})
-    private static a f23246c;
+    private static a f22476c;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final Context f23248b;
+    private final Context f22478b;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final Object f23249d = new Object();
+    private final Object f22479d = new Object();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final com.cmic.sso.sdk.c.c.a f23247a = com.cmic.sso.sdk.c.c.a.a();
+    private final com.cmic.sso.sdk.c.c.a f22477a = com.cmic.sso.sdk.c.c.a.a();
 
     private a(Context context) {
-        this.f23248b = context.getApplicationContext();
+        this.f22478b = context.getApplicationContext();
     }
 
     private void b(final com.cmic.sso.sdk.a aVar, final b bVar) {
@@ -53,7 +53,7 @@ public class a {
                 aVar.a("userCapaid", "50");
             }
         }
-        this.f23247a.a(aVar, new d() { // from class: com.cmic.sso.sdk.auth.a.1
+        this.f22477a.a(aVar, new d() { // from class: com.cmic.sso.sdk.auth.a.1
             @Override // com.cmic.sso.sdk.c.c.d
             public void a(String str, String str2, JSONObject jSONObject) {
                 a.this.a(aVar, bVar, str, str2, jSONObject);
@@ -75,24 +75,24 @@ public class a {
             }
         }
         byte[] bArrA = com.cmic.sso.sdk.e.a.a();
-        aVar.a(com.cmic.sso.sdk.b.a.f23254a, bytes);
-        aVar.a(com.cmic.sso.sdk.b.a.f23255b, bArrA);
+        aVar.a(com.cmic.sso.sdk.b.a.f22484a, bytes);
+        aVar.a(com.cmic.sso.sdk.b.a.f22485b, bArrA);
         aVar.a("authType", PushConstants.PUSH_FLYME_3_CHANGE_VERSION_START);
     }
 
     public static a a(Context context) {
-        if (f23246c == null) {
+        if (f22476c == null) {
             synchronized (a.class) {
                 try {
-                    if (f23246c == null) {
-                        f23246c = new a(context);
+                    if (f22476c == null) {
+                        f22476c = new a(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f23246c;
+        return f22476c;
     }
 
     public void a(com.cmic.sso.sdk.a aVar, b bVar) {
@@ -120,21 +120,21 @@ public class a {
     }
 
     private void b(com.cmic.sso.sdk.a aVar) {
-        String packageName = this.f23248b.getPackageName();
-        String strA = com.cmic.sso.sdk.e.d.a(l.a(this.f23248b, packageName));
+        String packageName = this.f22478b.getPackageName();
+        String strA = com.cmic.sso.sdk.e.d.a(l.a(this.f22478b, packageName));
         aVar.a("apppackage", packageName);
         aVar.a("appsign", strA);
     }
 
     private boolean a(com.cmic.sso.sdk.a aVar) {
         boolean zA;
-        synchronized (this.f23249d) {
+        synchronized (this.f22479d) {
             try {
                 zA = h.a(aVar);
                 if (zA) {
                     aVar.a("securityphone", k.b("securityphone", ""));
                     if (3 != aVar.c("logintype")) {
-                        String strA = h.a(this.f23248b);
+                        String strA = h.a(this.f22478b);
                         StringBuilder sb2 = new StringBuilder("解密phoneScript ");
                         sb2.append(!TextUtils.isEmpty(strA));
                         com.cmic.sso.sdk.e.c.b("AuthnBusiness", sb2.toString());
@@ -179,7 +179,7 @@ public class a {
             if (TextUtils.isEmpty(strOptString2)) {
                 strB = jSONObject.toString();
             } else {
-                strB = com.cmic.sso.sdk.e.a.b(aVar.a(com.cmic.sso.sdk.b.a.f23254a), strOptString2, aVar.a(com.cmic.sso.sdk.b.a.f23255b));
+                strB = com.cmic.sso.sdk.e.a.b(aVar.a(com.cmic.sso.sdk.b.a.f22484a), strOptString2, aVar.a(com.cmic.sso.sdk.b.a.f22485b));
             }
             String strOptString3 = null;
             try {
@@ -225,7 +225,7 @@ public class a {
                     aVar.a("securityphone", str4);
                     if (jSONObject2 != null) {
                         if (!aVar.b("isRisk", false)) {
-                            h.a(this.f23248b, str5, Long.parseLong(jSONObject2.optString("scripExpiresIn", "0")), aVar.b("scripKey", ""), aVar.b("scripType", ""));
+                            h.a(this.f22478b, str5, Long.parseLong(jSONObject2.optString("scripExpiresIn", "0")), aVar.b("scripKey", ""), aVar.b("scripType", ""));
                         }
                         if (aVar.c("logintype") == 3) {
                             bVar.a(str, "true", aVar, c.a(str4));
@@ -256,7 +256,7 @@ public class a {
             aVar.a("securityphone", str4);
             if (jSONObject2 != null) {
                 if (!aVar.b("isRisk", false)) {
-                    h.a(this.f23248b, str5, Long.parseLong(jSONObject2.optString("scripExpiresIn", "0")), aVar.b("scripKey", ""), aVar.b("scripType", ""));
+                    h.a(this.f22478b, str5, Long.parseLong(jSONObject2.optString("scripExpiresIn", "0")), aVar.b("scripKey", ""), aVar.b("scripType", ""));
                 }
                 if (aVar.c("logintype") == 3) {
                     bVar.a(str, "true", aVar, c.a(str4));

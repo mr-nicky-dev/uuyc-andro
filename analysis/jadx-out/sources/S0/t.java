@@ -1,27 +1,28 @@
 package S0;
 
-import M3.J;
-import Z.AbstractC0978a;
+import Be.u;
+import Bg.C0158l;
+import Z.AbstractC0945a;
 import p204o1.O;
 import p204o1.Q;
 import p204o1.S;
 import p204o1.c0;
-import p236q1.InterfaceC2301x;
+import p234q1.InterfaceC2310x;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class t extends o implements InterfaceC2301x {
+public final class t extends o implements InterfaceC2310x {
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public float f12614o;
+    public float f12661o;
 
-    @Override // p236q1.InterfaceC2301x
-    public final Q b(S s10, O o5, long j) {
-        c0 c0VarB = o5.B(j);
-        return s10.F(c0VarB.f42617a, c0VarB.f42618b, p370ze.t.f49142a, new J(3, c0VarB, this));
+    @Override // p234q1.InterfaceC2310x
+    public final Q a(S s10, O o5, long j) {
+        c0 c0VarW = o5.w(j);
+        return s10.I(c0VarW.f43015a, c0VarW.f43016b, u.f2605a, new C0158l(5, c0VarW, this));
     }
 
     public final String toString() {
-        return AbstractC0978a.m(new StringBuilder("ZIndexModifier(zIndex="), this.f12614o, ')');
+        return AbstractC0945a.m(new StringBuilder("ZIndexModifier(zIndex="), this.f12661o, ')');
     }
 }

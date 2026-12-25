@@ -1,16 +1,16 @@
 package com.remote.streamer.push;
 
 import A0.AbstractC0055b;
-import Af.T;
-import Af.e0;
-import Oe.f;
-import Oe.k;
-import p032c0.c0;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.T;
+import Cf.e0;
+import Qe.f;
+import Qe.k;
+import com.meizu.cloud.pushsdk.handler.e;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class MemberInfoChanged extends PushMsg {
@@ -18,7 +18,7 @@ public final class MemberInfoChanged extends PushMsg {
     public static final Companion Companion = new Companion(null);
     private final Data data;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -32,7 +32,7 @@ public final class MemberInfoChanged extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class Data {
         public static final int $stable = 0;
@@ -46,7 +46,7 @@ public final class MemberInfoChanged extends PushMsg {
         private final String changeType;
         private final boolean isRecovered;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -64,34 +64,34 @@ public final class MemberInfoChanged extends PushMsg {
             this((String) null, 0, 0, false, 15, (f) null);
         }
 
-        public static /* synthetic */ Data copy$default(Data data, String str, int i10, int i11, boolean z, int i12, Object obj) {
-            if ((i12 & 1) != 0) {
+        public static /* synthetic */ Data copy$default(Data data, String str, int i7, int i10, boolean z, int i11, Object obj) {
+            if ((i11 & 1) != 0) {
                 str = data.changeType;
             }
-            if ((i12 & 2) != 0) {
-                i10 = data.beforeMemberType;
+            if ((i11 & 2) != 0) {
+                i7 = data.beforeMemberType;
             }
-            if ((i12 & 4) != 0) {
-                i11 = data.afterMemberType;
+            if ((i11 & 4) != 0) {
+                i10 = data.afterMemberType;
             }
-            if ((i12 & 8) != 0) {
+            if ((i11 & 8) != 0) {
                 z = data.isRecovered;
             }
-            return data.copy(str, i10, i11, z);
+            return data.copy(str, i7, i10, z);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, p371zf.b bVar, g gVar) {
-            if (bVar.g(gVar) || !k.a(data.changeType, "")) {
-                bVar.m(gVar, 0, data.changeType);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, Bf.b bVar, g gVar) {
+            if (bVar.p(gVar) || !k.a(data.changeType, "")) {
+                bVar.k(gVar, 0, data.changeType);
             }
-            if (bVar.g(gVar) || data.beforeMemberType != 0) {
-                bVar.w(1, data.beforeMemberType, gVar);
+            if (bVar.p(gVar) || data.beforeMemberType != 0) {
+                bVar.C(1, data.beforeMemberType, gVar);
             }
-            if (bVar.g(gVar) || data.afterMemberType != 0) {
-                bVar.w(2, data.afterMemberType, gVar);
+            if (bVar.p(gVar) || data.afterMemberType != 0) {
+                bVar.C(2, data.afterMemberType, gVar);
             }
-            if (bVar.g(gVar) || data.isRecovered) {
-                bVar.q(gVar, 3, data.isRecovered);
+            if (bVar.p(gVar) || data.isRecovered) {
+                bVar.w(gVar, 3, data.isRecovered);
             }
         }
 
@@ -111,9 +111,9 @@ public final class MemberInfoChanged extends PushMsg {
             return this.isRecovered;
         }
 
-        public final Data copy(String str, int i10, int i11, boolean z) {
+        public final Data copy(String str, int i7, int i10, boolean z) {
             k.e(str, "changeType");
-            return new Data(str, i10, i11, z);
+            return new Data(str, i7, i10, z);
         }
 
         public boolean equals(Object obj) {
@@ -149,46 +149,46 @@ public final class MemberInfoChanged extends PushMsg {
 
         public String toString() {
             String str = this.changeType;
-            int i10 = this.beforeMemberType;
-            int i11 = this.afterMemberType;
+            int i7 = this.beforeMemberType;
+            int i10 = this.afterMemberType;
             boolean z = this.isRecovered;
-            StringBuilder sbI = c0.i(i10, "Data(changeType=", str, ", beforeMemberType=", ", afterMemberType=");
-            sbI.append(i11);
+            StringBuilder sbI = e.i(i7, "Data(changeType=", str, ", beforeMemberType=", ", afterMemberType=");
+            sbI.append(i10);
             sbI.append(", isRecovered=");
             sbI.append(z);
             sbI.append(")");
             return sbI.toString();
         }
 
-        public /* synthetic */ Data(int i10, String str, int i11, int i12, boolean z, e0 e0Var) {
-            this.changeType = (i10 & 1) == 0 ? "" : str;
-            if ((i10 & 2) == 0) {
+        public /* synthetic */ Data(int i7, String str, int i10, int i11, boolean z, e0 e0Var) {
+            this.changeType = (i7 & 1) == 0 ? "" : str;
+            if ((i7 & 2) == 0) {
                 this.beforeMemberType = 0;
             } else {
-                this.beforeMemberType = i11;
+                this.beforeMemberType = i10;
             }
-            if ((i10 & 4) == 0) {
+            if ((i7 & 4) == 0) {
                 this.afterMemberType = 0;
             } else {
-                this.afterMemberType = i12;
+                this.afterMemberType = i11;
             }
-            if ((i10 & 8) == 0) {
+            if ((i7 & 8) == 0) {
                 this.isRecovered = false;
             } else {
                 this.isRecovered = z;
             }
         }
 
-        public Data(String str, int i10, int i11, boolean z) {
+        public Data(String str, int i7, int i10, boolean z) {
             k.e(str, "changeType");
             this.changeType = str;
-            this.beforeMemberType = i10;
-            this.afterMemberType = i11;
+            this.beforeMemberType = i7;
+            this.afterMemberType = i10;
             this.isRecovered = z;
         }
 
-        public /* synthetic */ Data(String str, int i10, int i11, boolean z, int i12, f fVar) {
-            this((i12 & 1) != 0 ? "" : str, (i12 & 2) != 0 ? 0 : i10, (i12 & 4) != 0 ? 0 : i11, (i12 & 8) != 0 ? false : z);
+        public /* synthetic */ Data(String str, int i7, int i10, boolean z, int i11, f fVar) {
+            this((i11 & 1) != 0 ? "" : str, (i11 & 2) != 0 ? 0 : i7, (i11 & 4) != 0 ? 0 : i10, (i11 & 8) != 0 ? false : z);
         }
 
         public static /* synthetic */ void getAfterMemberType$annotations() {
@@ -205,25 +205,25 @@ public final class MemberInfoChanged extends PushMsg {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ MemberInfoChanged(int i10, Data data, e0 e0Var) {
-        super(i10, e0Var);
-        if (1 != (i10 & 1)) {
-            T.g(i10, 1, MemberInfoChanged$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ MemberInfoChanged(int i7, Data data, e0 e0Var) {
+        super(i7, e0Var);
+        if (1 != (i7 & 1)) {
+            T.g(i7, 1, MemberInfoChanged$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
         this.data = data;
     }
 
-    public static /* synthetic */ MemberInfoChanged copy$default(MemberInfoChanged memberInfoChanged, Data data, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ MemberInfoChanged copy$default(MemberInfoChanged memberInfoChanged, Data data, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             data = memberInfoChanged.data;
         }
         return memberInfoChanged.copy(data);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(MemberInfoChanged memberInfoChanged, p371zf.b bVar, g gVar) {
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(MemberInfoChanged memberInfoChanged, Bf.b bVar, g gVar) {
         PushMsg.write$Self(memberInfoChanged, bVar, gVar);
-        bVar.D(gVar, 0, MemberInfoChanged$Data$$serializer.INSTANCE, memberInfoChanged.data);
+        bVar.r(gVar, 0, MemberInfoChanged$Data$$serializer.INSTANCE, memberInfoChanged.data);
     }
 
     public final Data component1() {

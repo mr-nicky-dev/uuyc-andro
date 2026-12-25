@@ -13,38 +13,38 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class fb {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static a f31303a;
+    private static a f30520a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static Map<String, il> f333a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface a {
         void uploader(Context context, Cif cif);
     }
 
-    public static int a(int i10) {
-        if (i10 > 0) {
-            return i10 + 1000;
+    public static int a(int i7) {
+        if (i7 > 0) {
+            return i7 + 1000;
         }
         return -1;
     }
 
     public static void a(a aVar) {
-        f31303a = aVar;
+        f30520a = aVar;
     }
 
     private static void a(Context context, Cif cif) {
-        if (m476a(context.getApplicationContext())) {
+        if (m475a(context.getApplicationContext())) {
             com.xiaomi.push.service.cb.a(context.getApplicationContext(), cif);
             return;
         }
-        a aVar = f31303a;
+        a aVar = f30520a;
         if (aVar != null) {
             aVar.uploader(context, cif);
         }
@@ -66,42 +66,42 @@ public class fb {
         return perfClientReport;
     }
 
-    public static EventClientReport a(Context context, String str, String str2, int i10, long j, String str3) {
+    public static EventClientReport a(Context context, String str, String str2, int i7, long j, String str3) {
         EventClientReport eventClientReportA = a(str);
         eventClientReportA.eventId = str2;
-        eventClientReportA.eventType = i10;
+        eventClientReportA.eventType = i7;
         eventClientReportA.eventTime = j;
         eventClientReportA.eventContent = str3;
         return eventClientReportA;
     }
 
-    public static PerfClientReport a(Context context, int i10, long j, long j10) {
+    public static PerfClientReport a(Context context, int i7, long j, long j10) {
         PerfClientReport perfClientReportA = a();
-        perfClientReportA.code = i10;
+        perfClientReportA.code = i7;
         perfClientReportA.perfCounts = j;
         perfClientReportA.perfLatencies = j10;
         return perfClientReportA;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static String m474a(int i10) {
-        if (i10 == 1000) {
+    public static String m473a(int i7) {
+        if (i7 == 1000) {
             return "E100000";
         }
-        if (i10 == 3000) {
+        if (i7 == 3000) {
             return "E100002";
         }
-        if (i10 == 2000) {
+        if (i7 == 2000) {
             return "E100001";
         }
-        if (i10 == 6000) {
+        if (i7 == 6000) {
             return "E100003";
         }
         return "";
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m476a(Context context) {
+    public static boolean m475a(Context context) {
         return (context == null || TextUtils.isEmpty(context.getPackageName()) || !"com.xiaomi.xmsf".equals(context.getPackageName())) ? false : true;
     }
 
@@ -145,7 +145,7 @@ public class fb {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static void m475a(Context context) {
+    public static void m474a(Context context) {
         ClientReportClient.updateConfig(context, a(context));
     }
 
@@ -172,7 +172,7 @@ public class fb {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static il m473a(String str) {
+    public static il m472a(String str) {
         if (f333a == null) {
             synchronized (il.class) {
                 try {

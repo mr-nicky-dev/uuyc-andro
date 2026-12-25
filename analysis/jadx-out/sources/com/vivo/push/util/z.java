@@ -21,15 +21,15 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class z {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static Boolean f30893a;
+    private static Boolean f30110a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static String f30894b;
+    private static String f30111b;
 
     public static com.vivo.push.model.a a(Context context, n nVar) {
         com.vivo.push.model.a aVarE;
@@ -71,8 +71,8 @@ public final class z {
                 aVarE3 = null;
             }
             int size = listA.size();
-            for (int i10 = 0; i10 < size; i10++) {
-                String str = listA.get(i10);
+            for (int i7 = 0; i7 < size; i7++) {
+                String str = listA.get(i7);
                 if (!TextUtils.isEmpty(str) && (aVarE2 = e(applicationContext, str)) != null) {
                     map.put(str, aVarE2);
                     if (aVarE2.d()) {
@@ -108,7 +108,7 @@ public final class z {
 
     public static boolean b(Context context) {
         ProviderInfo providerInfoResolveContentProvider;
-        Boolean bool = f30893a;
+        Boolean bool = f30110a;
         if (bool != null) {
             return bool.booleanValue();
         }
@@ -117,7 +117,7 @@ public final class z {
             str = providerInfoResolveContentProvider.packageName;
         }
         boolean zEquals = "BCC35D4D3606F154F0402AB7634E8490C0B244C2675C3C6238986987024F0C02".equals(f(context, str));
-        f30893a = Boolean.valueOf(zEquals);
+        f30110a = Boolean.valueOf(zEquals);
         return zEquals;
     }
 
@@ -198,11 +198,11 @@ public final class z {
     }
 
     public static int b(Context context, String str) {
-        int i10 = a(context, str, "com.vivo.pushservice.action.RECEIVE") ? 0 : -1;
+        int i7 = a(context, str, "com.vivo.pushservice.action.RECEIVE") ? 0 : -1;
         if (a(context, str, "com.vivo.pushclient.action.RECEIVE")) {
             return 1;
         }
-        return i10;
+        return i7;
     }
 
     public static boolean c(Context context, String str) {
@@ -240,14 +240,14 @@ public final class z {
         Throwable th2;
         Cursor cursorQuery;
         boolean z;
-        if (!TextUtils.isEmpty(f30894b)) {
-            return f30894b;
+        if (!TextUtils.isEmpty(f30111b)) {
+            return f30111b;
         }
         Cursor cursor = null;
         try {
             try {
                 ContentResolver contentResolver = context.getContentResolver();
-                Uri uri = com.vivo.push.x.f30897a;
+                Uri uri = com.vivo.push.x.f30114a;
                 contentProviderClientAcquireUnstableContentProviderClient = contentResolver.acquireUnstableContentProviderClient(uri);
                 if (contentProviderClientAcquireUnstableContentProviderClient != null) {
                     try {
@@ -340,7 +340,7 @@ public final class z {
                                     }
                                 }
                             }
-                            f30894b = string;
+                            f30111b = string;
                             if (TextUtils.isEmpty(string)) {
                                 try {
                                     cursorQuery.close();
@@ -414,7 +414,7 @@ public final class z {
                             z = Boolean.parseBoolean(cursorQuery.getString(cursorQuery.getColumnIndex("value")));
                         }
                     }
-                    f30894b = string;
+                    f30111b = string;
                     if (TextUtils.isEmpty(string)) {
                         cursorQuery.close();
                         if (contentProviderClientAcquireUnstableContentProviderClient != 0) {
@@ -458,8 +458,8 @@ public final class z {
             if (listQueryIntentServices != null && listQueryIntentServices.size() > 0) {
                 int size = listQueryIntentServices.size();
                 boolean z = false;
-                for (int i10 = 0; i10 < size; i10++) {
-                    ResolveInfo resolveInfo = listQueryIntentServices.get(i10);
+                for (int i7 = 0; i7 < size; i7++) {
+                    ResolveInfo resolveInfo = listQueryIntentServices.get(i7);
                     if (resolveInfo != null && (serviceInfo = resolveInfo.serviceInfo) != null) {
                         String str2 = serviceInfo.name;
                         boolean z2 = serviceInfo.exported;

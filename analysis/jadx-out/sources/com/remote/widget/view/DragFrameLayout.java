@@ -1,55 +1,56 @@
 package com.remote.widget.view;
 
-import Ne.d;
-import Oe.k;
-import X7.a;
+import Ae.q;
+import Pe.d;
+import Qe.k;
+import W9.r;
+import Xc.o;
 import android.content.Context;
 import android.util.AttributeSet;
 import android.view.MotionEvent;
 import android.widget.FrameLayout;
-import p045ce.j;
-import p059de.e;
-import p059de.f;
-import p357ye.p;
+import p073ee.j;
+import p089fe.e;
+import p089fe.f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DragFrameLayout extends FrameLayout {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final /* synthetic */ int f30170e = 0;
+    public static final /* synthetic */ int f29388e = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public f f30171a;
+    public f f29389a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public d f30172b;
+    public d f29390b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final p f30173c;
+    public final q f29391c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final e f30174d;
+    public final e f29392d;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public DragFrameLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         k.e(context, "context");
-        this.f30172b = new a(17, this);
-        this.f30173c = p179m5.a.K(new Vf.f(13, this));
-        this.f30174d = new e(this, 1);
+        this.f29390b = new o(27, this);
+        this.f29391c = U3.f.J(new r(26, this));
+        this.f29392d = new e(this, 1);
     }
 
     private final j getDragHelper() {
-        return (j) this.f30173c.getValue();
+        return (j) this.f29391c.getValue();
     }
 
     public final f getDragCallback() {
-        return this.f30171a;
+        return this.f29389a;
     }
 
     public final d getGetDragLimitArea() {
-        return this.f30172b;
+        return this.f29390b;
     }
 
     @Override // android.view.ViewGroup
@@ -65,15 +66,15 @@ public class DragFrameLayout extends FrameLayout {
         k.e(motionEvent, "event");
         getDragHelper().e(motionEvent);
         k.e("onTouchEvent, event " + motionEvent, "message");
-        return getDragHelper().f22600a == 1;
+        return getDragHelper().f33940a == 1;
     }
 
     public final void setDragCallback(f fVar) {
-        this.f30171a = fVar;
+        this.f29389a = fVar;
     }
 
     public final void setGetDragLimitArea(d dVar) {
         k.e(dVar, "<set-?>");
-        this.f30172b = dVar;
+        this.f29390b = dVar;
     }
 }

@@ -200,7 +200,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-static {v0, p0}, LF/h;->h(Ljava/io/FileInputStream;Ljava/lang/String;)Ljava/io/FileInputStream;
+    invoke-static {v0, p0}, LU3/f;->j(Ljava/io/FileInputStream;Ljava/lang/String;)Ljava/io/FileInputStream;
 
     .line 7
     .line 8
@@ -553,7 +553,7 @@
 
     .line 32
     .line 33
-    invoke-static {v1, p1, v2}, Lc0/c0;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v1, p1, v2}, Lcom/meizu/cloud/pushsdk/handler/e;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 34
     .line 35

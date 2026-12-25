@@ -8,98 +8,98 @@ import java.util.Map;
 public class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public Network f22730a;
+    public Network f21961a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f22731b;
+    public int f21962b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public String f22732c;
+    public String f21963c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public String f22733d;
+    public String f21964d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public boolean f22734e;
+    public boolean f21965e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f22735f;
+    public boolean f21966f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public String f22736g;
+    public String f21967g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public String f22737h;
+    public String f21968h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public Map<String, String> f22738i;
+    public Map<String, String> f21969i;
     private int j;
     private int k;
 
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private int f22739a;
+        private int f21970a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private int f22740b;
+        private int f21971b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private Network f22741c;
+        private Network f21972c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private int f22742d;
+        private int f21973d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private String f22743e;
+        private String f21974e;
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private String f22744f;
+        private String f21975f;
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        private boolean f22745g;
+        private boolean f21976g;
 
         /* JADX INFO: renamed from: h, reason: collision with root package name */
-        private boolean f22746h;
+        private boolean f21977h;
 
         /* JADX INFO: renamed from: i, reason: collision with root package name */
-        private String f22747i;
+        private String f21978i;
         private String j;
         private Map<String, String> k;
 
-        public a a(int i10) {
-            this.f22739a = i10;
+        public a a(int i7) {
+            this.f21970a = i7;
             return this;
         }
 
-        public a b(int i10) {
-            this.f22740b = i10;
+        public a b(int i7) {
+            this.f21971b = i7;
             return this;
         }
 
         public a a(Network network) {
-            this.f22741c = network;
+            this.f21972c = network;
             return this;
         }
 
         public a b(String str) {
-            this.f22744f = str;
+            this.f21975f = str;
             return this;
         }
 
         public a a(String str) {
-            this.f22743e = str;
+            this.f21974e = str;
             return this;
         }
 
         public a a(boolean z) {
-            this.f22745g = z;
+            this.f21976g = z;
             return this;
         }
 
         public a a(boolean z, String str, String str2) {
-            this.f22746h = z;
-            this.f22747i = str;
+            this.f21977h = z;
+            this.f21978i = str;
             this.j = str2;
             return this;
         }
@@ -110,26 +110,26 @@ public class g {
     }
 
     public g(a aVar) {
-        this.j = aVar.f22739a;
-        this.k = aVar.f22740b;
-        this.f22730a = aVar.f22741c;
-        this.f22731b = aVar.f22742d;
-        this.f22732c = aVar.f22743e;
-        this.f22733d = aVar.f22744f;
-        this.f22734e = aVar.f22745g;
-        this.f22735f = aVar.f22746h;
-        this.f22736g = aVar.f22747i;
-        this.f22737h = aVar.j;
-        this.f22738i = aVar.k;
+        this.j = aVar.f21970a;
+        this.k = aVar.f21971b;
+        this.f21961a = aVar.f21972c;
+        this.f21962b = aVar.f21973d;
+        this.f21963c = aVar.f21974e;
+        this.f21964d = aVar.f21975f;
+        this.f21965e = aVar.f21976g;
+        this.f21966f = aVar.f21977h;
+        this.f21967g = aVar.f21978i;
+        this.f21968h = aVar.j;
+        this.f21969i = aVar.k;
     }
 
     public int a() {
-        int i10 = this.j;
-        return i10 > 0 ? i10 : PushConstants.WORK_RECEIVER_EVENT_CORE_ERROR;
+        int i7 = this.j;
+        return i7 > 0 ? i7 : PushConstants.WORK_RECEIVER_EVENT_CORE_ERROR;
     }
 
     public int b() {
-        int i10 = this.k;
-        return i10 > 0 ? i10 : PushConstants.WORK_RECEIVER_EVENT_CORE_ERROR;
+        int i7 = this.k;
+        return i7 > 0 ? i7 : PushConstants.WORK_RECEIVER_EVENT_CORE_ERROR;
     }
 }

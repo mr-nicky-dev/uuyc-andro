@@ -1,19 +1,19 @@
 package com.netease.ntunisdk.base.utils;
 
-import F.h;
+import U3.f;
 import android.content.Context;
 import android.content.res.Resources;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.ntunisdk.base.UniSdkUtils;
 import com.sensorsdata.analytics.android.sdk.util.Base64Coder;
-import io.sentry.instrumentation.file.f;
+import io.sentry.instrumentation.file.h;
 import java.io.BufferedReader;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.io.InputStreamReader;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class FileUtil {
     private static final String TAG = "UniSDK#FileUtil";
@@ -40,9 +40,9 @@ public class FileUtil {
             }
             bufferedReader.close();
         } catch (Exception e5) {
-            StringBuilder sbK = c0.k("read <", str, "> exception : ");
-            sbK.append(e5.getMessage());
-            UniSdkUtils.e(TAG, sbK.toString());
+            StringBuilder sbJ = e.j("read <", str, "> exception : ");
+            sbJ.append(e5.getMessage());
+            UniSdkUtils.e(TAG, sbJ.toString());
         }
         return sb2.toString();
     }
@@ -59,7 +59,7 @@ public class FileUtil {
                 return null;
             }
             StringBuilder sb2 = new StringBuilder();
-            bufferedReader = new BufferedReader(new InputStreamReader(h.f(file, new FileInputStream(file)), str2));
+            bufferedReader = new BufferedReader(new InputStreamReader(f.h(file, new FileInputStream(file)), str2));
             while (true) {
                 try {
                     try {
@@ -124,9 +124,9 @@ public class FileUtil {
             }
             bufferedReader.close();
         } catch (Exception e5) {
-            StringBuilder sbK = c0.k("read <", str, "> exception : ");
-            sbK.append(e5.getMessage());
-            UniSdkUtils.e(TAG, sbK.toString());
+            StringBuilder sbJ = e.j("read <", str, "> exception : ");
+            sbJ.append(e5.getMessage());
+            UniSdkUtils.e(TAG, sbJ.toString());
         }
         return sb2.toString();
     }
@@ -134,7 +134,7 @@ public class FileUtil {
     public static boolean writeFile(String str, String str2) {
         try {
             File file = new File(str);
-            io.sentry.instrumentation.file.h hVar = new io.sentry.instrumentation.file.h(new f(f.c(file, null, false)));
+            h hVar = new h(new io.sentry.instrumentation.file.f(io.sentry.instrumentation.file.f.c(file, null, false)));
             hVar.write(str2);
             hVar.close();
             return file.exists();

@@ -1,6 +1,6 @@
 .class public final LJ4/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LJ4/E;
@@ -9,7 +9,7 @@
 # static fields
 .field public static final a:LJ4/h;
 
-.field public static final b:Lt8/a;
+.field public static final b:Lio/sentry/internal/debugmeta/c;
 
 
 # direct methods
@@ -90,7 +90,7 @@
     move-result-object v0
 
     .line 38
-    invoke-static {v0}, Lt8/a;->A([Ljava/lang/String;)Lt8/a;
+    invoke-static {v0}, Lio/sentry/internal/debugmeta/c;->x([Ljava/lang/String;)Lio/sentry/internal/debugmeta/c;
 
     .line 39
     .line 40
@@ -98,7 +98,7 @@
     move-result-object v0
 
     .line 42
-    sput-object v0, LJ4/h;->b:Lt8/a;
+    sput-object v0, LJ4/h;->b:Lio/sentry/internal/debugmeta/c;
 
     .line 43
     .line 44
@@ -107,11 +107,11 @@
 
 
 # virtual methods
-.method public final b(LK4/c;F)Ljava/lang/Object;
+.method public final a(LK4/b;F)Ljava/lang/Object;
     .locals 18
 
     .line 1
-    invoke-virtual/range {p1 .. p1}, LK4/c;->e()V
+    invoke-virtual/range {p1 .. p1}, LK4/b;->e()V
 
     .line 2
     .line 3
@@ -165,7 +165,7 @@
 
     .line 20
     :goto_0
-    invoke-virtual/range {p1 .. p1}, LK4/c;->k()Z
+    invoke-virtual/range {p1 .. p1}, LK4/b;->x()Z
 
     .line 21
     .line 22
@@ -177,7 +177,7 @@
 
     .line 25
     .line 26
-    sget-object v14, LJ4/h;->b:Lt8/a;
+    sget-object v14, LJ4/h;->b:Lio/sentry/internal/debugmeta/c;
 
     .line 27
     .line 28
@@ -185,7 +185,7 @@
 
     .line 29
     .line 30
-    invoke-virtual {v15, v14}, LK4/c;->H(Lt8/a;)I
+    invoke-virtual {v15, v14}, LK4/b;->Y(Lio/sentry/internal/debugmeta/c;)I
 
     .line 31
     .line 32
@@ -198,12 +198,12 @@
     .line 35
     .line 36
     .line 37
-    invoke-virtual {v15}, LK4/c;->L()V
+    invoke-virtual {v15}, LK4/b;->Z()V
 
     .line 38
     .line 39
     .line 40
-    invoke-virtual {v15}, LK4/c;->O()V
+    invoke-virtual {v15}, LK4/b;->a0()V
 
     .line 41
     .line 42
@@ -212,7 +212,7 @@
 
     .line 44
     :pswitch_0
-    invoke-virtual {v15}, LK4/c;->c()V
+    invoke-virtual {v15}, LK4/b;->c()V
 
     .line 45
     .line 46
@@ -228,7 +228,7 @@
     const/4 v14, 0x3
 
     .line 52
-    invoke-virtual {v15}, LK4/c;->w()D
+    invoke-virtual {v15}, LK4/b;->D()D
 
     .line 53
     .line 54
@@ -246,7 +246,7 @@
     move v3, v14
 
     .line 60
-    invoke-virtual/range {p1 .. p1}, LK4/c;->w()D
+    invoke-virtual/range {p1 .. p1}, LK4/b;->D()D
 
     .line 61
     .line 62
@@ -266,7 +266,7 @@
     .line 68
     .line 69
     .line 70
-    invoke-virtual/range {p1 .. p1}, LK4/c;->g()V
+    invoke-virtual/range {p1 .. p1}, LK4/b;->g()V
 
     .line 71
     .line 72
@@ -283,7 +283,7 @@
     const/4 v3, 0x3
 
     .line 77
-    invoke-virtual/range {p1 .. p1}, LK4/c;->c()V
+    invoke-virtual/range {p1 .. p1}, LK4/b;->c()V
 
     .line 78
     .line 79
@@ -292,7 +292,7 @@
 
     .line 81
     .line 82
-    invoke-virtual/range {p1 .. p1}, LK4/c;->w()D
+    invoke-virtual/range {p1 .. p1}, LK4/b;->D()D
 
     .line 83
     .line 84
@@ -314,7 +314,7 @@
 
     .line 91
     .line 92
-    invoke-virtual/range {p1 .. p1}, LK4/c;->w()D
+    invoke-virtual/range {p1 .. p1}, LK4/b;->D()D
 
     .line 93
     .line 94
@@ -334,7 +334,7 @@
     .line 100
     .line 101
     .line 102
-    invoke-virtual/range {p1 .. p1}, LK4/c;->g()V
+    invoke-virtual/range {p1 .. p1}, LK4/b;->g()V
 
     .line 103
     .line 104
@@ -362,7 +362,7 @@
     const/4 v15, 0x3
 
     .line 114
-    invoke-virtual/range {p1 .. p1}, LK4/c;->v()Z
+    invoke-virtual/range {p1 .. p1}, LK4/b;->y()Z
 
     .line 115
     .line 116
@@ -385,7 +385,7 @@
     const/4 v15, 0x3
 
     .line 124
-    invoke-virtual/range {p1 .. p1}, LK4/c;->w()D
+    invoke-virtual/range {p1 .. p1}, LK4/b;->D()D
 
     .line 125
     .line 126
@@ -411,7 +411,7 @@
     const/4 v15, 0x3
 
     .line 135
-    invoke-static/range {p1 .. p1}, LJ4/o;->a(LK4/c;)I
+    invoke-static/range {p1 .. p1}, LJ4/o;->a(LK4/b;)I
 
     .line 136
     .line 137
@@ -434,7 +434,7 @@
     const/4 v15, 0x3
 
     .line 145
-    invoke-static/range {p1 .. p1}, LJ4/o;->a(LK4/c;)I
+    invoke-static/range {p1 .. p1}, LJ4/o;->a(LK4/b;)I
 
     .line 146
     .line 147
@@ -458,7 +458,7 @@
     const/4 v15, 0x3
 
     .line 156
-    invoke-virtual/range {p1 .. p1}, LK4/c;->w()D
+    invoke-virtual/range {p1 .. p1}, LK4/b;->D()D
 
     .line 157
     .line 158
@@ -484,7 +484,7 @@
     const/4 v15, 0x3
 
     .line 167
-    invoke-virtual/range {p1 .. p1}, LK4/c;->w()D
+    invoke-virtual/range {p1 .. p1}, LK4/b;->D()D
 
     .line 168
     .line 169
@@ -510,7 +510,7 @@
     const/4 v15, 0x3
 
     .line 178
-    invoke-virtual/range {p1 .. p1}, LK4/c;->x()I
+    invoke-virtual/range {p1 .. p1}, LK4/b;->J()I
 
     .line 179
     .line 180
@@ -534,7 +534,7 @@
     const/4 v15, 0x3
 
     .line 189
-    invoke-virtual/range {p1 .. p1}, LK4/c;->x()I
+    invoke-virtual/range {p1 .. p1}, LK4/b;->J()I
 
     .line 190
     .line 191
@@ -597,7 +597,7 @@
     const/4 v15, 0x3
 
     .line 215
-    invoke-virtual/range {p1 .. p1}, LK4/c;->w()D
+    invoke-virtual/range {p1 .. p1}, LK4/b;->D()D
 
     .line 216
     .line 217
@@ -624,7 +624,7 @@
     const/4 v15, 0x3
 
     .line 227
-    invoke-virtual/range {p1 .. p1}, LK4/c;->y()Ljava/lang/String;
+    invoke-virtual/range {p1 .. p1}, LK4/b;->K()Ljava/lang/String;
 
     .line 228
     .line 229
@@ -648,7 +648,7 @@
     const/4 v15, 0x3
 
     .line 238
-    invoke-virtual/range {p1 .. p1}, LK4/c;->y()Ljava/lang/String;
+    invoke-virtual/range {p1 .. p1}, LK4/b;->K()Ljava/lang/String;
 
     .line 239
     .line 240
@@ -669,7 +669,7 @@
 
     .line 247
     .line 248
-    invoke-virtual/range {p1 .. p1}, LK4/c;->j()V
+    invoke-virtual/range {p1 .. p1}, LK4/b;->j()V
 
     .line 249
     .line 250

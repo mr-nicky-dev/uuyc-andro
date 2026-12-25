@@ -1,6 +1,6 @@
 .class final Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -16,11 +16,11 @@
 
 .field public final c:Lr0/P;
 
-.field public final d:LC0/g0;
+.field public final d:LC0/m0;
 
 
 # direct methods
-.method public constructor <init>(LA0/h;Lr0/P;LC0/g0;)V
+.method public constructor <init>(LA0/h;Lr0/P;LC0/m0;)V
     .locals 0
 
     .line 1
@@ -37,7 +37,7 @@
 
     .line 7
     .line 8
-    iput-object p3, p0, Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;->d:LC0/g0;
+    iput-object p3, p0, Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;->d:LC0/m0;
 
     .line 9
     .line 10
@@ -58,7 +58,7 @@
 
     .line 4
     .line 5
-    iget-object v2, p0, Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;->d:LC0/g0;
+    iget-object v2, p0, Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;->d:LC0/m0;
 
     .line 6
     .line 7
@@ -66,7 +66,7 @@
 
     .line 8
     .line 9
-    invoke-direct {v0, v3, v1, v2}, LA0/x;-><init>(LA0/h;Lr0/P;LC0/g0;)V
+    invoke-direct {v0, v3, v1, v2}, LA0/x;-><init>(LA0/h;Lr0/P;LC0/m0;)V
 
     .line 10
     .line 11
@@ -116,7 +116,7 @@
 
     .line 16
     .line 17
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
@@ -140,7 +140,7 @@
 
     .line 27
     .line 28
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 29
     .line 30
@@ -156,15 +156,15 @@
 
     .line 35
     :cond_3
-    iget-object v1, p0, Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;->d:LC0/g0;
+    iget-object v1, p0, Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;->d:LC0/m0;
 
     .line 36
     .line 37
-    iget-object p1, p1, Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;->d:LC0/g0;
+    iget-object p1, p1, Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;->d:LC0/m0;
 
     .line 38
     .line 39
-    invoke-static {v1, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 40
     .line 41
@@ -222,7 +222,7 @@
 
     .line 17
     .line 18
-    iget-object v0, p0, Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;->d:LC0/g0;
+    iget-object v0, p0, Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;->d:LC0/m0;
 
     .line 19
     .line 20
@@ -293,7 +293,7 @@
     .line 26
     .line 27
     .line 28
-    iget-object v1, p0, Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;->d:LC0/g0;
+    iget-object v1, p0, Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;->d:LC0/m0;
 
     .line 29
     .line 30
@@ -342,7 +342,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {v0}, LA0/h;->d()V
+    invoke-virtual {v0}, LA0/h;->e()V
 
     .line 10
     .line 11
@@ -408,11 +408,11 @@
 
     .line 40
     .line 41
-    iget-object v0, p0, Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;->d:LC0/g0;
+    iget-object v0, p0, Landroidx/compose/foundation/text/input/internal/LegacyAdaptingPlatformTextInputModifier;->d:LC0/m0;
 
     .line 42
     .line 43
-    iput-object v0, p1, LA0/x;->q:LC0/g0;
+    iput-object v0, p1, LA0/x;->q:LC0/m0;
 
     .line 44
     .line 45

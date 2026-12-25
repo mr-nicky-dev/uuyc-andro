@@ -8,19 +8,19 @@ import com.netease.push.utils.PushConstantsImpl;
 import com.netease.push.utils.PushLog;
 import com.vivo.push.model.UnvarnishedMessage;
 import com.vivo.push.sdk.OpenClientPushMessageReceiver;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MessageReceiver extends OpenClientPushMessageReceiver {
     private static final String TAG = "NGPush_VIVO_MessageReceiver";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final /* synthetic */ int f27141a = 0;
+    public static final /* synthetic */ int f26370a = 0;
 
     @Override // com.vivo.push.sdk.OpenClientPushMessageReceiver, com.vivo.push.sdk.PushMessageCallback
     public void onReceiveRegId(Context context, String str) {
-        PushLog.d(TAG, AbstractC2594p.d("onReceiveRegId regId = ", str));
+        PushLog.d(TAG, AbstractC2552p.d("onReceiveRegId regId = ", str));
     }
 
     @Override // com.vivo.push.sdk.OpenClientPushMessageReceiver, com.vivo.push.sdk.BasePushMessageReceiver, com.vivo.push.sdk.PushMessageCallback

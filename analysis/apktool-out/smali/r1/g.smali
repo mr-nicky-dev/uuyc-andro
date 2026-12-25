@@ -1,9 +1,9 @@
 .class public final Lr1/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lr1/d0;
+.implements Lr1/c0;
 
 
 # instance fields
@@ -29,7 +29,7 @@
 
 
 # virtual methods
-.method public final a(Lr1/c0;)V
+.method public final a(Lr1/b0;)V
     .locals 2
 
     .line 1
@@ -57,7 +57,7 @@
 
     .line 12
     .line 13
-    invoke-static {v0}, Li7/a;->q(Landroid/content/ClipboardManager;)V
+    invoke-static {v0}, Lj4/a;->q(Landroid/content/ClipboardManager;)V
 
     .line 14
     .line 15
@@ -87,7 +87,7 @@
 
     .line 27
     :cond_1
-    iget-object p1, p1, Lr1/c0;->a:Landroid/content/ClipData;
+    iget-object p1, p1, Lr1/b0;->a:Landroid/content/ClipData;
 
     .line 28
     .line 29

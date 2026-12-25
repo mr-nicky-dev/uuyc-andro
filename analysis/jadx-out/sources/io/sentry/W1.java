@@ -6,57 +6,57 @@ import java.math.RoundingMode;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class W1 implements A0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public io.sentry.protocol.t f37957a;
+    public io.sentry.protocol.t f38249a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Double f37958b;
+    public Double f38250b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public String f37959c;
+    public String f38251c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public Y1 f37960d;
+    public Y1 f38252d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public Integer f37961e;
+    public Integer f38253e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public Map f37962f;
+    public Map f38254f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public HashMap f37963g;
+    public HashMap f38255g;
 
     @Override // io.sentry.A0
     public final void serialize(Y0 y6, S s10) throws IOException {
-        A0.w wVar = (A0.w) y6;
-        wVar.b();
-        wVar.f("timestamp");
-        wVar.m(s10, BigDecimal.valueOf(this.f37958b.doubleValue()).setScale(6, RoundingMode.DOWN));
-        wVar.f("trace_id");
-        wVar.m(s10, this.f37957a);
-        wVar.f("body");
-        wVar.q(this.f37959c);
-        wVar.f("level");
-        wVar.m(s10, this.f37960d);
-        if (this.f37961e != null) {
-            wVar.f("severity_number");
-            wVar.m(s10, this.f37961e);
+        p281t8.a aVar = (p281t8.a) y6;
+        aVar.h();
+        aVar.q("timestamp");
+        aVar.w(s10, BigDecimal.valueOf(this.f38250b.doubleValue()).setScale(6, RoundingMode.DOWN));
+        aVar.q("trace_id");
+        aVar.w(s10, this.f38249a);
+        aVar.q("body");
+        aVar.z(this.f38251c);
+        aVar.q("level");
+        aVar.w(s10, this.f38252d);
+        if (this.f38253e != null) {
+            aVar.q("severity_number");
+            aVar.w(s10, this.f38253e);
         }
-        if (this.f37962f != null) {
-            wVar.f("attributes");
-            wVar.m(s10, this.f37962f);
+        if (this.f38254f != null) {
+            aVar.q("attributes");
+            aVar.w(s10, this.f38254f);
         }
-        HashMap map = this.f37963g;
+        HashMap map = this.f38255g;
         if (map != null) {
             for (String str : map.keySet()) {
-                p109h8.e.m(this.f37963g, str, wVar, str, s10);
+                p112h8.e.m(this.f38255g, str, aVar, str, s10);
             }
         }
-        wVar.c();
+        aVar.k();
     }
 }

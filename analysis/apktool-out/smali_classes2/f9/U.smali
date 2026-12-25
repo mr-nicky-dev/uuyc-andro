@@ -1,72 +1,90 @@
 .class public final Lf9/U;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements Lf9/W;
 
 
-# instance fields
-.field public synthetic a:Ljava/lang/Object;
-
-.field public final synthetic b:Lf9/V;
-
-.field public c:I
+# static fields
+.field public static final a:Lf9/U;
 
 
 # direct methods
-.method public constructor <init>(Lf9/V;LCe/d;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    iput-object p1, p0, Lf9/U;->b:Lf9/V;
+    new-instance v0, Lf9/U;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
     .line 6
+    sput-object v0, Lf9/U;->a:Lf9/U;
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final equals(Ljava/lang/Object;)Z
     .locals 1
 
     .line 1
-    iput-object p1, p0, Lf9/U;->a:Ljava/lang/Object;
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    iget p1, p0, Lf9/U;->c:I
+    if-ne p0, p1, :cond_0
 
+    .line 3
     .line 4
+    return v0
+
     .line 5
-    const/high16 v0, -0x80000000
+    :cond_0
+    instance-of p1, p1, Lf9/U;
 
     .line 6
     .line 7
-    or-int/2addr p1, v0
+    if-nez p1, :cond_1
 
     .line 8
-    iput p1, p0, Lf9/U;->c:I
-
     .line 9
+    const/4 p1, 0x0
+
     .line 10
-    iget-object p1, p0, Lf9/U;->b:Lf9/V;
+    return p1
 
     .line 11
-    .line 12
-    const/4 v0, 0x0
+    :cond_1
+    return v0
+.end method
 
-    .line 13
-    invoke-virtual {p1, v0, p0}, Lf9/V;->a(ZLCe/d;)Ljava/lang/Object;
+.method public final hashCode()I
+    .locals 1
 
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p1
+    .line 1
+    const v0, 0x53cd57b5
 
-    .line 17
-    return-object p1
+    .line 2
+    .line 3
+    .line 4
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    const-string v0, "Loaded"
+
+    .line 2
+    .line 3
+    return-object v0
 .end method

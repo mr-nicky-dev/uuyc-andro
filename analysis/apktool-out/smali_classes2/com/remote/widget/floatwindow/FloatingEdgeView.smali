@@ -1,6 +1,6 @@
 .class public Lcom/remote/widget/floatwindow/FloatingEdgeView;
 .super Lcom/remote/widget/floatwindow/FloatingGestureView;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -10,13 +10,13 @@
 # instance fields
 .field public final A:LU3/c;
 
-.field public final B:Lye/p;
+.field public final B:LAe/q;
 
-.field public final C:Lye/p;
+.field public final C:LAe/q;
 
-.field public final D:Lye/p;
+.field public final D:LAe/q;
 
-.field public final E:Lye/p;
+.field public final E:LAe/q;
 
 .field public o:Z
 
@@ -30,7 +30,7 @@
 
 .field public t:F
 
-.field public u:LYd/e;
+.field public u:Lae/d;
 
 .field public v:Landroid/view/WindowManager$LayoutParams;
 
@@ -98,16 +98,16 @@
 
     .line 26
     .line 27
-    new-instance p1, Lt8/b;
+    new-instance p1, LU7/e;
 
     .line 28
     .line 29
-    invoke-direct {p1, p0}, Lt8/b;-><init>(Ljava/lang/Object;)V
+    invoke-direct {p1, p0}, LU7/e;-><init>(Ljava/lang/Object;)V
 
     .line 30
     .line 31
     .line 32
-    invoke-virtual {p0, p1}, Lcom/remote/widget/floatwindow/FloatingGestureView;->setGestureListener(LYd/j;)V
+    invoke-virtual {p0, p1}, Lcom/remote/widget/floatwindow/FloatingGestureView;->setGestureListener(Lae/i;)V
 
     .line 33
     .line 34
@@ -130,19 +130,19 @@
 
     .line 44
     .line 45
-    new-instance p1, LYd/d;
+    new-instance p1, Lae/c;
 
     .line 46
     .line 47
     const/4 v0, 0x1
 
     .line 48
-    invoke-direct {p1, p0, v0}, LYd/d;-><init>(Lcom/remote/widget/floatwindow/FloatingEdgeView;I)V
+    invoke-direct {p1, p0, v0}, Lae/c;-><init>(Lcom/remote/widget/floatwindow/FloatingEdgeView;I)V
 
     .line 49
     .line 50
     .line 51
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 52
     .line 53
@@ -150,23 +150,23 @@
     move-result-object p1
 
     .line 55
-    iput-object p1, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->B:Lye/p;
+    iput-object p1, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->B:LAe/q;
 
     .line 56
     .line 57
-    new-instance p1, LYd/d;
+    new-instance p1, Lae/c;
 
     .line 58
     .line 59
     const/4 v0, 0x2
 
     .line 60
-    invoke-direct {p1, p0, v0}, LYd/d;-><init>(Lcom/remote/widget/floatwindow/FloatingEdgeView;I)V
+    invoke-direct {p1, p0, v0}, Lae/c;-><init>(Lcom/remote/widget/floatwindow/FloatingEdgeView;I)V
 
     .line 61
     .line 62
     .line 63
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 64
     .line 65
@@ -174,23 +174,23 @@
     move-result-object p1
 
     .line 67
-    iput-object p1, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->C:Lye/p;
+    iput-object p1, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->C:LAe/q;
 
     .line 68
     .line 69
-    new-instance p1, LYd/d;
+    new-instance p1, Lae/c;
 
     .line 70
     .line 71
     const/4 v0, 0x3
 
     .line 72
-    invoke-direct {p1, p0, v0}, LYd/d;-><init>(Lcom/remote/widget/floatwindow/FloatingEdgeView;I)V
+    invoke-direct {p1, p0, v0}, Lae/c;-><init>(Lcom/remote/widget/floatwindow/FloatingEdgeView;I)V
 
     .line 73
     .line 74
     .line 75
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 76
     .line 77
@@ -198,23 +198,23 @@
     move-result-object p1
 
     .line 79
-    iput-object p1, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->D:Lye/p;
+    iput-object p1, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->D:LAe/q;
 
     .line 80
     .line 81
-    new-instance p1, LYd/d;
+    new-instance p1, Lae/c;
 
     .line 82
     .line 83
     const/4 v0, 0x4
 
     .line 84
-    invoke-direct {p1, p0, v0}, LYd/d;-><init>(Lcom/remote/widget/floatwindow/FloatingEdgeView;I)V
+    invoke-direct {p1, p0, v0}, Lae/c;-><init>(Lcom/remote/widget/floatwindow/FloatingEdgeView;I)V
 
     .line 85
     .line 86
     .line 87
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 88
     .line 89
@@ -222,7 +222,7 @@
     move-result-object p1
 
     .line 91
-    iput-object p1, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->E:Lye/p;
+    iput-object p1, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->E:LAe/q;
 
     .line 92
     .line 93
@@ -297,7 +297,7 @@
 
     .line 30
     :goto_0
-    invoke-virtual {p0, v1, p1, p2}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->h(FFF)LYd/f;
+    invoke-virtual {p0, v1, p1, p2}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->h(FFF)Lae/e;
 
     .line 31
     .line 32
@@ -314,19 +314,19 @@
     .line 37
     .line 38
     :cond_2
-    iget p2, p1, LYd/f;->b:I
+    iget p2, p1, Lae/e;->b:I
 
     .line 39
     .line 40
-    iget v0, p1, LYd/f;->a:I
+    iget v0, p1, Lae/e;->a:I
 
     .line 41
     .line 42
-    iget v1, p1, LYd/f;->d:I
+    iget v1, p1, Lae/e;->d:I
 
     .line 43
     .line 44
-    iget p1, p1, LYd/f;->c:I
+    iget p1, p1, Lae/e;->c:I
 
     .line 45
     .line 46
@@ -392,7 +392,7 @@
     sub-int/2addr v2, p2
 
     .line 74
-    invoke-static {v1, v3, v2}, Lt5/a;->v(III)I
+    invoke-static {v1, v3, v2}, Lw7/c;->n(III)I
 
     .line 75
     .line 76
@@ -416,11 +416,11 @@
     move-result-object v1
 
     .line 86
-    new-instance v2, Lye/k;
+    new-instance v2, LAe/l;
 
     .line 87
     .line 88
-    invoke-direct {v2, p1, v1}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, p1, v1}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 89
     .line 90
@@ -445,17 +445,17 @@
     move-result-object v1
 
     .line 100
-    new-instance v2, Lye/k;
+    new-instance v2, LAe/l;
 
     .line 101
     .line 102
-    invoke-direct {v2, p1, v1}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, p1, v1}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 103
     .line 104
     .line 105
     :goto_2
-    iget-object p1, v2, Lye/k;->a:Ljava/lang/Object;
+    iget-object p1, v2, LAe/l;->a:Ljava/lang/Object;
 
     .line 106
     .line 107
@@ -471,7 +471,7 @@
     move-result p1
 
     .line 113
-    iget-object v1, v2, Lye/k;->b:Ljava/lang/Object;
+    iget-object v1, v2, LAe/l;->b:Ljava/lang/Object;
 
     .line 114
     .line 115
@@ -491,15 +491,15 @@
 
     .line 122
     .line 123
-    new-instance v3, LX7/a;
+    new-instance v3, LXc/o;
 
     .line 124
     .line 125
-    const/16 v4, 0x9
+    const/16 v4, 0xe
 
     .line 126
     .line 127
-    invoke-direct {v3, v4, p0}, LX7/a;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v3, v4, p0}, LXc/o;-><init>(ILjava/lang/Object;)V
 
     .line 128
     .line 129
@@ -532,12 +532,12 @@
 
     .line 143
     :cond_5
-    invoke-virtual {v2}, LU3/c;->f()V
+    invoke-virtual {v2}, LU3/c;->l()V
 
     .line 144
     .line 145
     .line 146
-    invoke-direct {v4}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->getWidthProp()LYd/i;
+    invoke-direct {v4}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->getWidthProp()Lae/h;
 
     .line 147
     .line 148
@@ -545,7 +545,7 @@
     move-result-object v2
 
     .line 150
-    invoke-static {v5, v2, v0}, LU3/c;->e(Landroid/view/WindowManager$LayoutParams;LYd/i;I)LG2/h;
+    invoke-static {v5, v2, v0}, LU3/c;->k(Landroid/view/WindowManager$LayoutParams;Lae/h;I)LG2/h;
 
     .line 151
     .line 152
@@ -553,11 +553,11 @@
     move-result-object v0
 
     .line 154
-    new-instance v2, LYd/h;
+    new-instance v2, Lae/g;
 
     .line 155
     .line 156
-    invoke-direct {v2, v3, v4}, LYd/h;-><init>(LX7/a;Lcom/remote/widget/floatwindow/FloatingEdgeView;)V
+    invoke-direct {v2, v3, v4}, Lae/g;-><init>(LXc/o;Lcom/remote/widget/floatwindow/FloatingEdgeView;)V
 
     .line 157
     .line 158
@@ -597,7 +597,7 @@
     .line 175
     .line 176
     .line 177
-    invoke-direct {v4}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->getHeightProp()LYd/i;
+    invoke-direct {v4}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->getHeightProp()Lae/h;
 
     .line 178
     .line 179
@@ -605,7 +605,7 @@
     move-result-object v0
 
     .line 181
-    invoke-static {v5, v0, p2}, LU3/c;->e(Landroid/view/WindowManager$LayoutParams;LYd/i;I)LG2/h;
+    invoke-static {v5, v0, p2}, LU3/c;->k(Landroid/view/WindowManager$LayoutParams;Lae/h;I)LG2/h;
 
     .line 182
     .line 183
@@ -618,7 +618,7 @@
     .line 186
     .line 187
     .line 188
-    invoke-direct {v4}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->getXProp()LYd/i;
+    invoke-direct {v4}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->getXProp()Lae/h;
 
     .line 189
     .line 190
@@ -626,7 +626,7 @@
     move-result-object p2
 
     .line 192
-    invoke-static {v5, p2, p1}, LU3/c;->e(Landroid/view/WindowManager$LayoutParams;LYd/i;I)LG2/h;
+    invoke-static {v5, p2, p1}, LU3/c;->k(Landroid/view/WindowManager$LayoutParams;Lae/h;I)LG2/h;
 
     .line 193
     .line 194
@@ -639,7 +639,7 @@
     .line 197
     .line 198
     .line 199
-    invoke-direct {v4}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->getYProp()LYd/i;
+    invoke-direct {v4}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->getYProp()Lae/h;
 
     .line 200
     .line 201
@@ -647,7 +647,7 @@
     move-result-object p1
 
     .line 203
-    invoke-static {v5, p1, v1}, LU3/c;->e(Landroid/view/WindowManager$LayoutParams;LYd/i;I)LG2/h;
+    invoke-static {v5, p1, v1}, LU3/c;->k(Landroid/view/WindowManager$LayoutParams;Lae/h;I)LG2/h;
 
     .line 204
     .line 205
@@ -742,15 +742,15 @@
     return-void
 .end method
 
-.method private final getHeightProp()LYd/i;
+.method private final getHeightProp()Lae/h;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->E:Lye/p;
+    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->E:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -758,7 +758,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LYd/i;
+    check-cast v0, Lae/h;
 
     .line 8
     .line 9
@@ -781,11 +781,11 @@
 
     .line 6
     .line 7
-    sget-object v0, LYd/c;->a:Lye/p;
+    sget-object v0, Lae/b;->a:LAe/q;
 
     .line 8
     .line 9
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 10
     .line 11
@@ -809,7 +809,7 @@
 
     .line 20
     .line 21
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 22
     .line 23
@@ -826,7 +826,7 @@
 
     .line 29
     .line 30
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 31
     .line 32
@@ -839,7 +839,7 @@
     move-result v2
 
     .line 37
-    invoke-static {v1, v2}, Lv2/a0;->e(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
+    invoke-static {v1, v2}, Lv2/Y;->e(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
 
     .line 38
     .line 39
@@ -851,12 +851,12 @@
 
     .line 42
     .line 43
-    invoke-static {v2, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 44
     .line 45
     .line 46
-    invoke-static {}, Lv2/a0;->D()I
+    invoke-static {}, Lv2/Y;->D()I
 
     .line 47
     .line 48
@@ -864,7 +864,7 @@
     move-result v4
 
     .line 50
-    invoke-static {v1, v4}, Lv2/a0;->e(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
+    invoke-static {v1, v4}, Lv2/Y;->e(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
 
     .line 51
     .line 52
@@ -872,7 +872,7 @@
     move-result-object v1
 
     .line 54
-    invoke-static {v1, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 55
     .line 56
@@ -1103,11 +1103,11 @@
     .line 166
     .line 167
     .line 168
-    sget-object v1, LYd/c;->a:Lye/p;
+    sget-object v1, Lae/b;->a:LAe/q;
 
     .line 169
     .line 170
-    invoke-virtual {v1}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v1}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 171
     .line 172
@@ -1162,15 +1162,15 @@
     return-object v1
 .end method
 
-.method private final getWidthProp()LYd/i;
+.method private final getWidthProp()Lae/h;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->D:Lye/p;
+    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->D:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -1178,22 +1178,22 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LYd/i;
+    check-cast v0, Lae/h;
 
     .line 8
     .line 9
     return-object v0
 .end method
 
-.method private final getXProp()LYd/i;
+.method private final getXProp()Lae/h;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->B:Lye/p;
+    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->B:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -1201,22 +1201,22 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LYd/i;
+    check-cast v0, Lae/h;
 
     .line 8
     .line 9
     return-object v0
 .end method
 
-.method private final getYProp()LYd/i;
+.method private final getYProp()Lae/h;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->C:Lye/p;
+    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->C:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -1224,14 +1224,14 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LYd/i;
+    check-cast v0, Lae/h;
 
     .line 8
     .line 9
     return-object v0
 .end method
 
-.method public static l(Lcom/remote/widget/floatwindow/FloatingEdgeView;ZLYd/d;I)V
+.method public static l(Lcom/remote/widget/floatwindow/FloatingEdgeView;ZLae/c;I)V
     .locals 7
 
     .line 1
@@ -1458,7 +1458,7 @@
     sub-int/2addr v4, v5
 
     .line 98
-    invoke-static {p1, v2, v4}, Lt5/a;->v(III)I
+    invoke-static {p1, v2, v4}, Lw7/c;->n(III)I
 
     .line 99
     .line 100
@@ -1478,7 +1478,7 @@
 
     .line 107
     .line 108
-    invoke-virtual {p3}, LU3/c;->f()V
+    invoke-virtual {p3}, LU3/c;->l()V
 
     .line 109
     .line 110
@@ -1491,7 +1491,7 @@
 
     .line 114
     .line 115
-    invoke-direct {p3}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->getXProp()LYd/i;
+    invoke-direct {p3}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->getXProp()Lae/h;
 
     .line 116
     .line 117
@@ -1499,7 +1499,7 @@
     move-result-object v0
 
     .line 119
-    invoke-static {v3, v0, v1}, LU3/c;->e(Landroid/view/WindowManager$LayoutParams;LYd/i;I)LG2/h;
+    invoke-static {v3, v0, v1}, LU3/c;->k(Landroid/view/WindowManager$LayoutParams;Lae/h;I)LG2/h;
 
     .line 120
     .line 121
@@ -1507,7 +1507,7 @@
     move-result-object v0
 
     .line 123
-    invoke-direct {p3}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->getYProp()LYd/i;
+    invoke-direct {p3}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->getYProp()Lae/h;
 
     .line 124
     .line 125
@@ -1515,7 +1515,7 @@
     move-result-object p3
 
     .line 127
-    invoke-static {v3, p3, p1}, LU3/c;->e(Landroid/view/WindowManager$LayoutParams;LYd/i;I)LG2/h;
+    invoke-static {v3, p3, p1}, LU3/c;->k(Landroid/view/WindowManager$LayoutParams;Lae/h;I)LG2/h;
 
     .line 128
     .line 129
@@ -1527,7 +1527,7 @@
 
     .line 132
     .line 133
-    new-instance p3, LOe/t;
+    new-instance p3, LQe/t;
 
     .line 134
     .line 135
@@ -1536,23 +1536,23 @@
     .line 136
     .line 137
     .line 138
-    new-instance v1, LB9/j1;
+    new-instance v1, LC9/d1;
 
     .line 139
     .line 140
-    invoke-direct {v1, p3, p2}, LB9/j1;-><init>(LOe/t;LNe/a;)V
+    invoke-direct {v1, p3, p2}, LC9/d1;-><init>(LQe/t;LPe/a;)V
 
     .line 141
     .line 142
     .line 143
-    new-instance p2, LYd/g;
+    new-instance p2, Lae/f;
 
     .line 144
     .line 145
     const/4 p3, 0x0
 
     .line 146
-    invoke-direct {p2, v1, p3}, LYd/g;-><init>(LB9/j1;I)V
+    invoke-direct {p2, v1, p3}, Lae/f;-><init>(LC9/d1;I)V
 
     .line 147
     .line 148
@@ -1579,14 +1579,14 @@
     .line 159
     .line 160
     :cond_7
-    new-instance p2, LYd/g;
+    new-instance p2, Lae/f;
 
     .line 161
     .line 162
     const/4 p3, 0x1
 
     .line 163
-    invoke-direct {p2, v1, p3}, LYd/g;-><init>(LB9/j1;I)V
+    invoke-direct {p2, v1, p3}, Lae/f;-><init>(LC9/d1;I)V
 
     .line 164
     .line 165
@@ -1665,7 +1665,7 @@
 
     .line 203
     :cond_9
-    invoke-virtual {p3}, LU3/c;->f()V
+    invoke-virtual {p3}, LU3/c;->l()V
 
     .line 204
     .line 205
@@ -1678,7 +1678,7 @@
 
     .line 209
     .line 210
-    invoke-static {p0, v3}, LYd/c;->e(Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
+    invoke-static {p0, v3}, Lae/b;->e(Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
 
     .line 211
     .line 212
@@ -1687,7 +1687,7 @@
 
     .line 214
     .line 215
-    invoke-virtual {p2}, LYd/d;->invoke()Ljava/lang/Object;
+    invoke-virtual {p2}, Lae/c;->invoke()Ljava/lang/Object;
 
     .line 216
     .line 217
@@ -1798,7 +1798,7 @@
 
     .line 40
     .line 41
-    invoke-static {p0, v0}, LYd/c;->e(Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
+    invoke-static {p0, v0}, Lae/b;->e(Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
 
     .line 42
     .line 43
@@ -1852,7 +1852,7 @@
     const/4 v1, 0x6
 
     .line 20
-    invoke-static {p0, p1, v0, v1}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->l(Lcom/remote/widget/floatwindow/FloatingEdgeView;ZLYd/d;I)V
+    invoke-static {p0, p1, v0, v1}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->l(Lcom/remote/widget/floatwindow/FloatingEdgeView;ZLae/c;I)V
 
     .line 21
     .line 22
@@ -1889,7 +1889,7 @@
 
     .line 12
     .line 13
-    invoke-static {p2, v0, v1}, Lt5/a;->u(FFF)F
+    invoke-static {p2, v0, v1}, Lw7/c;->m(FFF)F
 
     .line 14
     .line 15
@@ -1955,7 +1955,7 @@
 
     .line 42
     .line 43
-    invoke-static {p0, p1}, LYd/c;->a(Landroid/widget/FrameLayout;Landroid/view/WindowManager$LayoutParams;)V
+    invoke-static {p0, p1}, Lae/b;->a(Landroid/widget/FrameLayout;Landroid/view/WindowManager$LayoutParams;)V
 
     .line 44
     .line 45
@@ -1963,11 +1963,11 @@
     return-void
 .end method
 
-.method public final getCallback()LYd/e;
+.method public final getCallback()Lae/d;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->u:LYd/e;
+    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->u:Lae/d;
 
     .line 2
     .line 3
@@ -2140,7 +2140,7 @@
     return v0
 .end method
 
-.method public final h(FFF)LYd/f;
+.method public final h(FFF)Lae/e;
     .locals 7
 
     .line 1
@@ -2259,11 +2259,11 @@
     add-int/2addr p2, p3
 
     .line 46
-    new-instance p3, LYd/f;
+    new-instance p3, Lae/e;
 
     .line 47
     .line 48
-    invoke-direct {p3, v3, p1, v4, p2}, LYd/f;-><init>(IIII)V
+    invoke-direct {p3, v3, p1, v4, p2}, Lae/e;-><init>(IIII)V
 
     .line 49
     .line 50
@@ -2457,7 +2457,7 @@
     return v1
 .end method
 
-.method public final j()Lye/k;
+.method public final j()LAe/l;
     .locals 5
 
     .line 1
@@ -2480,11 +2480,11 @@
 
     .line 9
     .line 10
-    new-instance v1, Lye/k;
+    new-instance v1, LAe/l;
 
     .line 11
     .line 12
-    invoke-direct {v1, v0, v0}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v0, v0}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 13
     .line 14
@@ -2579,7 +2579,7 @@
     sub-int/2addr v0, v4
 
     .line 56
-    invoke-static {v1, v3, v0}, Lt5/a;->v(III)I
+    invoke-static {v1, v3, v0}, Lw7/c;->n(III)I
 
     .line 57
     .line 58
@@ -2603,11 +2603,11 @@
     move-result-object v0
 
     .line 68
-    new-instance v2, Lye/k;
+    new-instance v2, LAe/l;
 
     .line 69
     .line 70
-    invoke-direct {v2, v1, v0}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v1, v0}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 71
     .line 72
@@ -2619,7 +2619,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->u:LYd/e;
+    iget-object v0, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->u:Lae/d;
 
     .line 2
     .line 3
@@ -2627,11 +2627,11 @@
 
     .line 4
     .line 5
-    check-cast v0, Ly9/m;
+    check-cast v0, Lu/G;
 
     .line 6
     .line 7
-    iget-object v0, v0, Ly9/m;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lu/G;->b:Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -2722,7 +2722,7 @@
     .line 19
     .line 20
     .line 21
-    invoke-static {v0}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v0}, Lje/c;->M(Ljava/lang/Object;)Ljava/util/List;
 
     .line 22
     .line 23
@@ -2730,7 +2730,7 @@
     move-result-object v0
 
     .line 25
-    invoke-static {p0, v0}, LC1/b;->n(Lcom/remote/widget/floatwindow/FloatingEdgeView;Ljava/util/List;)V
+    invoke-static {p0, v0}, LZ0/a;->l(Lcom/remote/widget/floatwindow/FloatingEdgeView;Ljava/util/List;)V
 
     .line 26
     .line 27
@@ -2760,14 +2760,14 @@
 
     .line 9
     :cond_0
-    new-instance v0, LB9/S0;
+    new-instance v0, LC9/K0;
 
     .line 10
     .line 11
     const/4 v1, 0x6
 
     .line 12
-    invoke-direct {v0, v1, p0}, LB9/S0;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LC9/K0;-><init>(ILjava/lang/Object;)V
 
     .line 13
     .line 14
@@ -2788,7 +2788,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -2810,14 +2810,14 @@
 
     .line 14
     :cond_0
-    new-instance p1, LB9/S0;
+    new-instance p1, LC9/K0;
 
     .line 15
     .line 16
     const/4 v0, 0x6
 
     .line 17
-    invoke-direct {p1, v0, p0}, LB9/S0;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v0, p0}, LC9/K0;-><init>(ILjava/lang/Object;)V
 
     .line 18
     .line 19
@@ -2843,7 +2843,7 @@
 
     .line 5
     .line 6
-    invoke-virtual {v0}, LU3/c;->f()V
+    invoke-virtual {v0}, LU3/c;->l()V
 
     .line 7
     .line 8
@@ -2880,11 +2880,11 @@
     return-void
 .end method
 
-.method public final setCallback(LYd/e;)V
+.method public final setCallback(Lae/d;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->u:LYd/e;
+    iput-object p1, p0, Lcom/remote/widget/floatwindow/FloatingEdgeView;->u:Lae/d;
 
     .line 2
     .line 3
@@ -2926,7 +2926,7 @@
 
     .line 5
     .line 6
-    invoke-static {p1, v0, v1}, Lt5/a;->u(FFF)F
+    invoke-static {p1, v0, v1}, Lw7/c;->m(FFF)F
 
     .line 7
     .line 8
@@ -2963,7 +2963,7 @@
 
     .line 3
     .line 4
-    invoke-static {p1, v0, v1}, Lt5/a;->u(FFF)F
+    invoke-static {p1, v0, v1}, Lw7/c;->m(FFF)F
 
     .line 5
     .line 6
@@ -2989,7 +2989,7 @@
 
     .line 3
     .line 4
-    invoke-static {p1, v0, v1}, Lt5/a;->u(FFF)F
+    invoke-static {p1, v0, v1}, Lw7/c;->m(FFF)F
 
     .line 5
     .line 6

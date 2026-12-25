@@ -5,21 +5,20 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.HashMap;
 import java.util.Map;
-import p032c0.c0;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class bj {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final Map<Class<?>, Class<?>> f31068a;
+    private static final Map<Class<?>, Class<?>> f30285a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a<T> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public final Class<? extends T> f31069a;
+        public final Class<? extends T> f30286a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         public final T f133a;
@@ -27,7 +26,7 @@ public class bj {
 
     static {
         HashMap map = new HashMap();
-        f31068a = map;
+        f30285a = map;
         Class cls = Boolean.TYPE;
         map.put(Boolean.class, cls);
         Class cls2 = Byte.TYPE;
@@ -84,24 +83,24 @@ public class bj {
         try {
             return (T) a(cls, (Object) null, str);
         } catch (Exception e5) {
-            StringBuilder sbK = c0.k("Meet exception when call getStaticField '", str, "' in ");
-            sbK.append(cls != null ? cls.getSimpleName() : "");
-            sbK.append(", ");
-            sbK.append(e5);
-            Log.w("JavaCalls", sbK.toString());
+            StringBuilder sbJ = com.meizu.cloud.pushsdk.handler.e.j("Meet exception when call getStaticField '", str, "' in ");
+            sbJ.append(cls != null ? cls.getSimpleName() : "");
+            sbJ.append(", ");
+            sbJ.append(e5);
+            Log.w("JavaCalls", sbJ.toString());
             return null;
         }
     }
 
     public static <T> T b(Object obj, String str, Object... objArr) {
-        return (T) a(obj.getClass(), str, a(objArr)).invoke(obj, m286a(objArr));
+        return (T) a(obj.getClass(), str, a(objArr)).invoke(obj, m285a(objArr));
     }
 
     public static <T> T a(String str, String str2) {
         try {
-            return (T) a((Class<? extends Object>) C1620r.a(null, str), (Object) null, str2);
+            return (T) a((Class<? extends Object>) C1412r.a(null, str), (Object) null, str2);
         } catch (Exception e5) {
-            StringBuilder sbI = AbstractC2594p.i("Meet exception when call getStaticField '", str2, "' in ", str, ", ");
+            StringBuilder sbI = AbstractC2552p.i("Meet exception when call getStaticField '", str2, "' in ", str, ", ");
             sbI.append(e5);
             Log.w("JavaCalls", sbI.toString());
             return null;
@@ -144,9 +143,9 @@ public class bj {
 
     public static <T> T a(String str, String str2, Object... objArr) {
         try {
-            return (T) a(C1620r.a(null, str), str2, objArr);
+            return (T) a(C1412r.a(null, str), str2, objArr);
         } catch (Exception e5) {
-            StringBuilder sbI = AbstractC2594p.i("Meet exception when call Method '", str2, "' in ", str, ", ");
+            StringBuilder sbI = AbstractC2552p.i("Meet exception when call Method '", str2, "' in ", str, ", ");
             sbI.append(e5);
             Log.w("JavaCalls", sbI.toString());
             return null;
@@ -187,11 +186,11 @@ public class bj {
         if (clsArr.length != clsArr2.length) {
             return false;
         }
-        for (int i10 = 0; i10 < clsArr.length; i10++) {
-            Class<?> cls = clsArr2[i10];
-            if (cls != null && !clsArr[i10].isAssignableFrom(cls)) {
-                Map<Class<?>, Class<?>> map = f31068a;
-                if (!map.containsKey(clsArr[i10]) || !map.get(clsArr[i10]).equals(map.get(clsArr2[i10]))) {
+        for (int i7 = 0; i7 < clsArr.length; i7++) {
+            Class<?> cls = clsArr2[i7];
+            if (cls != null && !clsArr[i7].isAssignableFrom(cls)) {
+                Map<Class<?>, Class<?>> map = f30285a;
+                if (!map.containsKey(clsArr[i7]) || !map.get(clsArr[i7]).equals(map.get(clsArr2[i7]))) {
                     return false;
                 }
             }
@@ -200,7 +199,7 @@ public class bj {
     }
 
     public static <T> T a(Class<?> cls, String str, Object... objArr) {
-        return (T) a(cls, str, a(objArr)).invoke(null, m286a(objArr));
+        return (T) a(cls, str, a(objArr)).invoke(null, m285a(objArr));
     }
 
     private static Class<?>[] a(Object... objArr) {
@@ -208,29 +207,29 @@ public class bj {
             return null;
         }
         Class<?>[] clsArr = new Class[objArr.length];
-        for (int i10 = 0; i10 < objArr.length; i10++) {
-            Object obj = objArr[i10];
+        for (int i7 = 0; i7 < objArr.length; i7++) {
+            Object obj = objArr[i7];
             if (obj != null && (obj instanceof a)) {
-                clsArr[i10] = ((a) obj).f31069a;
+                clsArr[i7] = ((a) obj).f30286a;
             } else {
-                clsArr[i10] = obj == null ? null : obj.getClass();
+                clsArr[i7] = obj == null ? null : obj.getClass();
             }
         }
         return clsArr;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private static Object[] m286a(Object... objArr) {
+    private static Object[] m285a(Object... objArr) {
         if (objArr == null || objArr.length <= 0) {
             return null;
         }
         Object[] objArr2 = new Object[objArr.length];
-        for (int i10 = 0; i10 < objArr.length; i10++) {
-            Object obj = objArr[i10];
+        for (int i7 = 0; i7 < objArr.length; i7++) {
+            Object obj = objArr[i7];
             if (obj != null && (obj instanceof a)) {
-                objArr2[i10] = ((a) obj).f133a;
+                objArr2[i7] = ((a) obj).f133a;
             } else {
-                objArr2[i10] = obj;
+                objArr2[i7] = obj;
             }
         }
         return objArr2;

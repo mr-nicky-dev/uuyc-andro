@@ -5,12 +5,12 @@ import android.text.TextUtils;
 import com.xiaomi.push.service.XMPushService;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class gl extends gw {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private gg f31424a;
+    private gg f30642a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private gh f417a;
@@ -27,9 +27,9 @@ public class gl extends gw {
 
     private void h() throws ha {
         try {
-            this.f31424a = new gg(((gw) this).f447a.getInputStream(), this);
+            this.f30642a = new gg(((gw) this).f447a.getInputStream(), this);
             this.f417a = new gh(((gw) this).f447a.getOutputStream(), this);
-            gm gmVar = new gm(this, "Blob Reader (" + ((gp) this).f31431b + ")");
+            gm gmVar = new gm(this, "Blob Reader (" + ((gp) this).f30649b + ")");
             this.f418a = gmVar;
             gmVar.start();
         } catch (Exception e5) {
@@ -39,7 +39,7 @@ public class gl extends gw {
 
     @Override // com.xiaomi.push.gp
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean mo531a() {
+    public boolean mo530a() {
         return true;
     }
 
@@ -54,14 +54,14 @@ public class gl extends gw {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public synchronized byte[] m532a() {
+    public synchronized byte[] m531a() {
         try {
             if (this.f419a == null && !TextUtils.isEmpty(((gp) this).f433a)) {
-                String strM835a = com.xiaomi.push.service.bw.m835a();
+                String strM834a = com.xiaomi.push.service.bw.m834a();
                 StringBuilder sb2 = new StringBuilder();
                 String str = ((gp) this).f433a;
                 sb2.append(str.substring(str.length() / 2));
-                sb2.append(strM835a.substring(strM835a.length() / 2));
+                sb2.append(strM834a.substring(strM834a.length() / 2));
                 this.f419a = com.xiaomi.push.service.bo.a(((gp) this).f433a.getBytes(), sb2.toString().getBytes());
             }
         } catch (Throwable th) {
@@ -76,7 +76,7 @@ public class gl extends gw {
         if (ghVar != null) {
             try {
                 int iA = ghVar.a(geVar);
-                ((gp) this).f31433d = SystemClock.elapsedRealtime();
+                ((gp) this).f30651d = SystemClock.elapsedRealtime();
                 String strF = geVar.f();
                 if (!TextUtils.isEmpty(strF)) {
                     hu.a(((gp) this).f432a, strF, iA, false, true, System.currentTimeMillis());
@@ -98,21 +98,21 @@ public class gl extends gw {
         if (z) {
             gkVar.a("1");
         }
-        byte[] bArrM512a = gc.m512a();
-        if (bArrM512a != null) {
+        byte[] bArrM511a = gc.m511a();
+        if (bArrM511a != null) {
             ey.j jVar = new ey.j();
-            jVar.a(a.a(bArrM512a));
-            gkVar.a(jVar.m377a(), (String) null);
+            jVar.a(a.a(bArrM511a));
+            gkVar.a(jVar.m376a(), (String) null);
         }
         return gkVar;
     }
 
     @Override // com.xiaomi.push.gw
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void mo530a(boolean z) throws ha {
+    public void mo529a(boolean z) throws ha {
         if (this.f417a != null) {
             ge geVarA = a(z);
-            com.xiaomi.channel.commonutils.logger.b.m165a("[Slim] SND ping id=" + geVarA.e());
+            com.xiaomi.channel.commonutils.logger.b.m164a("[Slim] SND ping id=" + geVarA.e());
             b(geVarA);
             f();
             return;
@@ -131,12 +131,12 @@ public class gl extends gw {
     }
 
     @Override // com.xiaomi.push.gw
-    public synchronized void a(int i10, Exception exc) {
+    public synchronized void a(int i7, Exception exc) {
         try {
-            gg ggVar = this.f31424a;
+            gg ggVar = this.f30642a;
             if (ggVar != null) {
                 ggVar.b();
-                this.f31424a = null;
+                this.f30642a = null;
             }
             gh ghVar = this.f417a;
             if (ghVar != null) {
@@ -148,7 +148,7 @@ public class gl extends gw {
                 this.f417a = null;
             }
             this.f419a = null;
-            super.a(i10, exc);
+            super.a(i7, exc);
         } catch (Throwable th) {
             throw th;
         }
@@ -169,7 +169,7 @@ public class gl extends gw {
 
     @Override // com.xiaomi.push.gw
     /* JADX INFO: renamed from: a */
-    public synchronized void mo550a() {
+    public synchronized void mo549a() {
         h();
         this.f417a.a();
     }
@@ -183,19 +183,19 @@ public class gl extends gw {
             geVar2.a(geVar.a());
             geVar2.a("SYNC", "ACK_RTT");
             geVar2.a(geVar.e());
-            geVar2.b(geVar.m520b());
-            geVar2.a(geVar.m523c());
+            geVar2.b(geVar.m519b());
+            geVar2.a(geVar.m522c());
             XMPushService xMPushService = ((gp) this).f432a;
             xMPushService.a(new com.xiaomi.push.service.bu(xMPushService, geVar2));
         }
-        if (geVar.m517a()) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("[Slim] RCV blob chid=" + geVar.a() + "; id=" + geVar.e() + "; errCode=" + geVar.b() + "; err=" + geVar.m524c());
+        if (geVar.m516a()) {
+            com.xiaomi.channel.commonutils.logger.b.m164a("[Slim] RCV blob chid=" + geVar.a() + "; id=" + geVar.e() + "; errCode=" + geVar.b() + "; err=" + geVar.m523c());
         }
         if (geVar.a() == 0) {
-            if ("PING".equals(geVar.m514a())) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("[Slim] RCV ping id=" + geVar.e());
+            if ("PING".equals(geVar.m513a())) {
+                com.xiaomi.channel.commonutils.logger.b.m164a("[Slim] RCV ping id=" + geVar.e());
                 g();
-            } else if ("CLOSE".equals(geVar.m514a())) {
+            } else if ("CLOSE".equals(geVar.m513a())) {
                 c(13, null);
             }
         }

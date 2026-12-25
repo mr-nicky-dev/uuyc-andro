@@ -1,13 +1,13 @@
 .class public abstract Lorg/koin/androidx/scope/ScopeFragment;
 .super Landroidx/fragment/app/Fragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lfg/a;
+.implements Lhg/a;
 
 
 # instance fields
-.field public final b:Lye/p;
+.field public final b:LAe/q;
 
 
 # direct methods
@@ -23,19 +23,19 @@
     .line 3
     .line 4
     .line 5
-    new-instance v0, Lgg/d;
+    new-instance v0, Lg9/J;
 
     .line 6
     .line 7
-    const/4 v1, 0x0
+    const/4 v1, 0x6
 
     .line 8
-    invoke-direct {v0, v1, p0}, Lgg/d;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lg9/J;-><init>(ILjava/lang/Object;)V
 
     .line 9
     .line 10
     .line 11
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 12
     .line 13
@@ -43,7 +43,7 @@
     move-result-object v0
 
     .line 15
-    iput-object v0, p0, Lorg/koin/androidx/scope/ScopeFragment;->b:Lye/p;
+    iput-object v0, p0, Lorg/koin/androidx/scope/ScopeFragment;->b:LAe/q;
 
     .line 16
     .line 17
@@ -52,15 +52,15 @@
 
 
 # virtual methods
-.method public final e()Lug/a;
+.method public final e()Lwg/a;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lorg/koin/androidx/scope/ScopeFragment;->b:Lye/p;
+    iget-object v0, p0, Lorg/koin/androidx/scope/ScopeFragment;->b:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -68,7 +68,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Lug/a;
+    check-cast v0, Lwg/a;
 
     .line 8
     .line 9
@@ -85,7 +85,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -95,7 +95,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-virtual {p0}, Lorg/koin/androidx/scope/ScopeFragment;->e()Lug/a;
+    invoke-virtual {p0}, Lorg/koin/androidx/scope/ScopeFragment;->e()Lwg/a;
 
     .line 10
     .line 11

@@ -1,6 +1,6 @@
 .class public final Li0/G;
 .super LZ/W;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -34,7 +34,7 @@
     move-result p2
 
     .line 11
-    invoke-interface {p1, p2}, Lo1/O;->s(I)I
+    invoke-interface {p1, p2}, Lo1/O;->n(I)I
 
     .line 12
     .line 13
@@ -54,7 +54,7 @@
     move-result p2
 
     .line 20
-    invoke-interface {p1, p2}, Lo1/O;->u(I)I
+    invoke-interface {p1, p2}, Lo1/O;->q(I)I
 
     .line 21
     .line 22
@@ -135,7 +135,7 @@
 
     .line 6
     .line 7
-    invoke-interface {p2, p3}, Lo1/O;->s(I)I
+    invoke-interface {p2, p3}, Lo1/O;->n(I)I
 
     .line 8
     .line 9
@@ -147,7 +147,7 @@
 
     .line 12
     :cond_0
-    invoke-interface {p2, p3}, Lo1/O;->u(I)I
+    invoke-interface {p2, p3}, Lo1/O;->q(I)I
 
     .line 13
     .line 14
@@ -174,7 +174,7 @@
 
     .line 6
     .line 7
-    invoke-interface {p2, p3}, Lo1/O;->s(I)I
+    invoke-interface {p2, p3}, Lo1/O;->n(I)I
 
     .line 8
     .line 9
@@ -186,7 +186,7 @@
 
     .line 12
     :cond_0
-    invoke-interface {p2, p3}, Lo1/O;->u(I)I
+    invoke-interface {p2, p3}, Lo1/O;->q(I)I
 
     .line 13
     .line 14

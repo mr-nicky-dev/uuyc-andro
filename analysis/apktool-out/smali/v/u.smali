@@ -1,40 +1,47 @@
 .class public final Lv/u;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lv/t;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final a:Ljava/util/HashMap;
-
-.field public final b:Landroid/os/Handler;
-
-
-# direct methods
-.method public constructor <init>(Landroid/os/Handler;)V
-    .locals 1
+# virtual methods
+.method public final m()Ljava/util/Set;
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    :try_start_0
+    iget-object v0, p0, LI7/g;->b:Ljava/lang/Object;
 
     .line 2
     .line 3
+    check-cast v0, Landroid/hardware/camera2/CameraManager;
+
     .line 4
-    new-instance v0, Ljava/util/HashMap;
-
     .line 5
-    .line 6
-    invoke-direct {v0}, Ljava/util/HashMap;-><init>()V
+    invoke-virtual {v0}, Landroid/hardware/camera2/CameraManager;->getConcurrentCameraIds()Ljava/util/Set;
 
+    .line 6
     .line 7
     .line 8
+    move-result-object v0
+    :try_end_0
+    .catch Landroid/hardware/camera2/CameraAccessException; {:try_start_0 .. :try_end_0} :catch_0
+
     .line 9
-    iput-object v0, p0, Lv/u;->a:Ljava/util/HashMap;
+    return-object v0
 
     .line 10
+    :catch_0
+    move-exception v0
+
     .line 11
-    iput-object p1, p0, Lv/u;->b:Landroid/os/Handler;
+    new-instance v1, Lv/a;
 
     .line 12
     .line 13
-    return-void
+    invoke-direct {v1, v0}, Lv/a;-><init>(Landroid/hardware/camera2/CameraAccessException;)V
+
+    .line 14
+    .line 15
+    .line 16
+    throw v1
 .end method

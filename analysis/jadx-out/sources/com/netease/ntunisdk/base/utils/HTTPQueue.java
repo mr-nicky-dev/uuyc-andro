@@ -6,6 +6,7 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.text.TextUtils;
 import com.huawei.hms.framework.common.ContainerUtils;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.ntunisdk.base.ConstProp;
 import com.netease.ntunisdk.base.SdkBase;
 import com.netease.ntunisdk.base.SdkMgr;
@@ -38,9 +39,8 @@ import javax.net.ssl.SSLSession;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class HTTPQueue {
     private static final int CAPACITY = 100;
@@ -63,9 +63,9 @@ public class HTTPQueue {
     private SharedPreferences sp;
     private Object obj = new Object();
     private LinkedBlockingQueue<Runnable> linkedQueue = new LinkedBlockingQueue<>();
-    private ExecutorService m_executorService = new ThreadPoolExecutor(1, 3, com.heytap.mcssdk.constant.a.f25250r, TimeUnit.MILLISECONDS, this.linkedQueue);
+    private ExecutorService m_executorService = new ThreadPoolExecutor(1, 3, com.heytap.mcssdk.constant.a.f24483r, TimeUnit.MILLISECONDS, this.linkedQueue);
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class QueueItem {
         private static final String TAG = "UniSDK_QueueItem";
         private static AtomicInteger s_index = new AtomicInteger(0);
@@ -76,9 +76,7 @@ public class HTTPQueue {
         public int connectionTimeout;
         private Map<String, String> headers;
         public String host;
-
-        /* JADX INFO: renamed from: id, reason: collision with root package name */
-        public String f27966id;
+        public String id;
         public boolean isNeedHttpDns;
         public String keyRSA;
         public int leftRetry;
@@ -90,7 +88,7 @@ public class HTTPQueue {
 
         public String marshal() throws JSONException {
             TreeMap treeMap = new TreeMap();
-            treeMap.put("id", this.f27966id);
+            treeMap.put("id", this.id);
             treeMap.put("bSync", this.bSync);
             treeMap.put("method", this.method);
             treeMap.put("url", this.url);
@@ -125,7 +123,7 @@ public class HTTPQueue {
         }
 
         public String toString() {
-            StringBuilder sbO = b.o(b.h("id=", this.f27966id, "\n"));
+            StringBuilder sbO = b.o(b.h("id=", this.id, "\n"));
             sbO.append("bSync=" + this.bSync + "\n");
             StringBuilder sbO2 = b.o(sbO.toString());
             sbO2.append("method=" + this.method + "\n");
@@ -155,7 +153,7 @@ public class HTTPQueue {
             UniSdkUtils.d(TAG, "unmarshal strJson=".concat(String.valueOf(str)));
             UniSdkUtils.d(TAG, "unmarshal map=".concat(String.valueOf(mapJsonToMapSet)));
             if (mapJsonToMapSet.containsKey("id")) {
-                this.f27966id = (String) mapJsonToMapSet.get("id");
+                this.id = (String) mapJsonToMapSet.get("id");
             }
             if (mapJsonToMapSet.containsKey("bSync")) {
                 this.bSync = (Boolean) mapJsonToMapSet.get("bSync");
@@ -204,7 +202,7 @@ public class HTTPQueue {
             this.transParam = "";
             this.connectionTimeout = 15000;
             this.soTimeout = 15000;
-            this.f27966id = "";
+            this.id = "";
             this.leftRetry = 5;
             this.isNeedHttpDns = false;
             this.host = "";
@@ -220,7 +218,7 @@ public class HTTPQueue {
             StringBuilder sb3 = new StringBuilder();
             sb3.append(iIncrementAndGet);
             sb2.append(sb3.toString());
-            this.f27966id = sb2.toString();
+            this.id = sb2.toString();
             if (SdkMgr.getInst() != null) {
                 this.connectionTimeout = SdkMgr.getInst().getPropInt(ConstProp.UNISDK_JF_TIMEOUT, 15000);
                 this.soTimeout = SdkMgr.getInst().getPropInt(ConstProp.UNISDK_JF_TIMEOUT, 15000);
@@ -233,7 +231,7 @@ public class HTTPQueue {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class QueueItemRunnable implements Runnable {
         public QueueItem mItem;
 
@@ -247,7 +245,7 @@ public class HTTPQueue {
         }
     }
 
-    public HTTPQueue(String str, int i10) {
+    public HTTPQueue(String str, int i7) {
         this.TAG = "UniSDK HTTPQ_";
         this.TAG = AbstractC0055b.o(new StringBuilder(), this.TAG, str);
         this.m_name = str;
@@ -261,7 +259,7 @@ public class HTTPQueue {
             jSONObject.put("domain", url.getHost());
             jSONObject.put("oversea", SdkMgr.getInst().hasFeature("EB") ? "1" : "0");
             HttpDNSProxy.getInstance().httpdns(jSONObject, new HttpDnsCallBack() { // from class: com.netease.ntunisdk.base.utils.HTTPQueue.3
-                public void onResult(int i10, JSONObject jSONObject2) {
+                public void onResult(int i7, JSONObject jSONObject2) {
                     InputStream inputStream;
                     JSONObject jSONObjectOptJSONObject;
                     JSONArray jSONArrayOptJSONArray;
@@ -273,7 +271,7 @@ public class HTTPQueue {
                     String httpResponse = "";
                     try {
                         try {
-                            if (i10 == 0 || 3 == i10) {
+                            if (i7 == 0 || 3 == i7) {
                                 final String strOptString = jSONObject2.optString("domain");
                                 JSONObject jSONObjectOptJSONObject2 = jSONObject2.optJSONObject("httpdnsips");
                                 final String strOptString2 = (jSONObjectOptJSONObject2 == null || (jSONArrayOptJSONArray2 = jSONObjectOptJSONObject2.optJSONArray("addrs")) == null || (length2 = jSONArrayOptJSONArray2.length()) <= 0) ? null : jSONArrayOptJSONArray2.optString(new Random().nextInt(length2));
@@ -353,11 +351,11 @@ public class HTTPQueue {
                                         inputStream = httpURLConnection.getInputStream();
                                     }
                                     httpResponse = inputStream != null ? HTTPQueue.this.readHttpResponse(inputStream) : "";
-                                    UniSdkUtils.d(HTTPQueue.this.TAG, String.format("HTTPDnsDo, httpdns success, code=%s, result=%s", Integer.valueOf(i10), jSONObject2));
+                                    UniSdkUtils.d(HTTPQueue.this.TAG, String.format("HTTPDnsDo, httpdns success, code=%s, result=%s", Integer.valueOf(i7), jSONObject2));
                                     UniSdkUtils.d(HTTPQueue.this.TAG, String.format("HTTPDnsDo, strResp=%s, item=%s", httpResponse, queueItem));
                                 }
                             } else {
-                                UniSdkUtils.e(HTTPQueue.this.TAG, String.format("HTTPDnsDo, httpdns failed, code=%s, result=%s", Integer.valueOf(i10), jSONObject2));
+                                UniSdkUtils.e(HTTPQueue.this.TAG, String.format("HTTPDnsDo, httpdns failed, code=%s, result=%s", Integer.valueOf(i7), jSONObject2));
                             }
                             if (httpURLConnection != null) {
                                 httpURLConnection.disconnect();
@@ -535,20 +533,20 @@ public class HTTPQueue {
     }
 
     private void handleResponse(QueueItem queueItem, boolean z) {
-        int i10;
+        int i7;
         String strMarshal;
-        UniSdkUtils.d(this.TAG, "handleResponse, item.id=" + queueItem.f27966id + ", bResend=" + z);
-        if (!z || (i10 = queueItem.leftRetry) <= 0) {
+        UniSdkUtils.d(this.TAG, "handleResponse, item.id=" + queueItem.id + ", bResend=" + z);
+        if (!z || (i7 = queueItem.leftRetry) <= 0) {
             if (z && queueItem.leftRetry <= 0) {
                 UniSdkUtils.e(this.TAG, "reach max retry limit, give up");
             }
             if (this.m_context != null) {
-                getSharedPref().edit().remove(KEY_QUEUE_ITEM_PREFIX + queueItem.f27966id).commit();
+                getSharedPref().edit().remove(KEY_QUEUE_ITEM_PREFIX + queueItem.id).commit();
                 return;
             }
             return;
         }
-        queueItem.leftRetry = i10 - 1;
+        queueItem.leftRetry = i7 - 1;
         try {
             strMarshal = queueItem.marshal();
             UniSdkUtils.d(this.TAG, "item to resend:".concat(String.valueOf(strMarshal)));
@@ -558,7 +556,7 @@ public class HTTPQueue {
         }
         if (this.m_context != null) {
             if (TextUtils.isEmpty(strMarshal)) {
-                getSharedPref().edit().remove(KEY_QUEUE_ITEM_PREFIX + queueItem.f27966id).commit();
+                getSharedPref().edit().remove(KEY_QUEUE_ITEM_PREFIX + queueItem.id).commit();
                 return;
             }
             String string = getSharedPref().getString(KEY_QUEUE_RESEND, "");
@@ -566,9 +564,9 @@ public class HTTPQueue {
                 string = AbstractC0055b.k(string, ",");
             }
             StringBuilder sbO = b.o(string);
-            sbO.append(queueItem.f27966id);
+            sbO.append(queueItem.id);
             getSharedPref().edit().putString(KEY_QUEUE_RESEND, sbO.toString());
-            getSharedPref().edit().putString(KEY_QUEUE_ITEM_PREFIX + queueItem.f27966id, strMarshal).commit();
+            getSharedPref().edit().putString(KEY_QUEUE_ITEM_PREFIX + queueItem.id, strMarshal).commit();
         }
     }
 
@@ -587,15 +585,15 @@ public class HTTPQueue {
             ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
             byte[] bArr = new byte[2048];
             while (true) {
-                int i10 = inputStream.read(bArr, 0, 2048);
-                if (i10 == -1) {
+                int i7 = inputStream.read(bArr, 0, 2048);
+                if (i7 == -1) {
                     byteArrayOutputStream.flush();
                     string = byteArrayOutputStream.toString(Base64Coder.CHARSET_UTF8);
                     inputStream.close();
                     byteArrayOutputStream.close();
                     return string;
                 }
-                byteArrayOutputStream.write(bArr, 0, i10);
+                byteArrayOutputStream.write(bArr, 0, i7);
             }
         } catch (IOException e5) {
             e5.printStackTrace();
@@ -606,14 +604,14 @@ public class HTTPQueue {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void send(QueueItem queueItem) {
-        UniSdkUtils.d(this.TAG, "send itemId:" + queueItem.f27966id);
+        UniSdkUtils.d(this.TAG, "send itemId:" + queueItem.id);
         try {
             String strMarshal = queueItem.marshal();
             if (!TextUtils.isEmpty(strMarshal) && this.m_context != null) {
-                getSharedPref().edit().putString(KEY_QUEUE_ITEM_PREFIX + queueItem.f27966id, strMarshal).commit();
+                getSharedPref().edit().putString(KEY_QUEUE_ITEM_PREFIX + queueItem.id, strMarshal).commit();
             }
         } catch (JSONException e5) {
-            c0.v(e5, new StringBuilder("item.marshal()："), this.TAG);
+            e.z(e5, new StringBuilder("item.marshal()："), this.TAG);
         }
         String strHTTPDo = HTTPDo(queueItem);
         if (hasHttpDnsSDK(queueItem.isNeedHttpDns, queueItem.host)) {
@@ -670,12 +668,12 @@ public class HTTPQueue {
                 if (!TextUtils.isEmpty(string)) {
                     string = string + ",";
                 }
-                String str2 = string + queueItem.f27966id;
+                String str2 = string + queueItem.id;
                 getSharedPref().edit().putString("resend_" + str + "_delay", str2);
-                getSharedPref().edit().putString(KEY_QUEUE_ITEM_PREFIX + queueItem.f27966id, strMarshal).commit();
+                getSharedPref().edit().putString(KEY_QUEUE_ITEM_PREFIX + queueItem.id, strMarshal).commit();
                 return;
             }
-            getSharedPref().edit().remove(KEY_QUEUE_ITEM_PREFIX + queueItem.f27966id).commit();
+            getSharedPref().edit().remove(KEY_QUEUE_ITEM_PREFIX + queueItem.id).commit();
         }
     }
 
@@ -710,9 +708,9 @@ public class HTTPQueue {
                                 UniSdkUtils.d(this.TAG, "checkResend, item.method empty, ship");
                             } else if ("POST".equalsIgnoreCase(queueItemNewQueueItem.method) && TextUtils.isEmpty(queueItemNewQueueItem.bodyStr) && (queueItemNewQueueItem.bodyPairs == null || queueItemNewQueueItem.bodyPairs.isEmpty())) {
                                 UniSdkUtils.d(this.TAG, "checkResend, item null, ship");
-                                getSharedPref().edit().remove(KEY_QUEUE_ITEM_PREFIX + queueItemNewQueueItem.f27966id).commit();
+                                getSharedPref().edit().remove(KEY_QUEUE_ITEM_PREFIX + queueItemNewQueueItem.id).commit();
                             } else {
-                                UniSdkUtils.d(this.TAG, "checkResend, itemId=" + queueItemNewQueueItem.f27966id);
+                                UniSdkUtils.d(this.TAG, "checkResend, itemId=" + queueItemNewQueueItem.id);
                                 addItem(queueItemNewQueueItem);
                             }
                         } catch (Exception e5) {
@@ -752,9 +750,9 @@ public class HTTPQueue {
                                     UniSdkUtils.d(HTTPQueue.this.TAG, "checkResendDelay, item.method empty, ship");
                                 } else if ("POST".equalsIgnoreCase(queueItemNewQueueItem.method) && TextUtils.isEmpty(queueItemNewQueueItem.bodyStr) && (queueItemNewQueueItem.bodyPairs == null || queueItemNewQueueItem.bodyPairs.isEmpty())) {
                                     UniSdkUtils.d(HTTPQueue.this.TAG, "checkResendDelay, item null, ship");
-                                    HTTPQueue.this.getSharedPref().edit().remove(HTTPQueue.KEY_QUEUE_ITEM_PREFIX + queueItemNewQueueItem.f27966id).commit();
+                                    HTTPQueue.this.getSharedPref().edit().remove(HTTPQueue.KEY_QUEUE_ITEM_PREFIX + queueItemNewQueueItem.id).commit();
                                 } else {
-                                    UniSdkUtils.d(HTTPQueue.this.TAG, "checkResendDelay, itemId=" + queueItemNewQueueItem.f27966id);
+                                    UniSdkUtils.d(HTTPQueue.this.TAG, "checkResendDelay, itemId=" + queueItemNewQueueItem.id);
                                     HTTPQueue.this.addItem(queueItemNewQueueItem);
                                 }
                             } catch (Exception e5) {
@@ -780,7 +778,7 @@ public class HTTPQueue {
                         if (!TextUtils.isEmpty(str)) {
                             str = str + ",";
                         }
-                        str = str + queueItem.f27966id;
+                        str = str + queueItem.id;
                     }
                     if (!TextUtils.isEmpty(str) && this.m_context != null) {
                         String string = getSharedPref().getString(KEY_QUEUE_RESEND, "");
@@ -865,6 +863,6 @@ public class HTTPQueue {
     public void onNetworkConnected() {
     }
 
-    public void setCapacity(int i10) {
+    public void setCapacity(int i7) {
     }
 }

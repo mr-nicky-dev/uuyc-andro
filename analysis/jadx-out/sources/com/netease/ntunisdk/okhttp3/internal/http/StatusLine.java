@@ -14,9 +14,9 @@ public final class StatusLine {
     public final String message;
     public final Protocol protocol;
 
-    public StatusLine(Protocol protocol, int i10, String str) {
+    public StatusLine(Protocol protocol, int i7, String str) {
         this.protocol = protocol;
-        this.code = i10;
+        this.code = i7;
         this.message = str;
     }
 
@@ -26,10 +26,10 @@ public final class StatusLine {
 
     public static StatusLine parse(String str) throws IOException {
         Protocol protocol;
-        int i10;
+        int i7;
         String strSubstring;
         if (str.startsWith("HTTP/1.")) {
-            i10 = 9;
+            i7 = 9;
             if (str.length() < 9 || str.charAt(8) != ' ') {
                 throw new ProtocolException("Unexpected status line: ".concat(str));
             }
@@ -47,23 +47,23 @@ public final class StatusLine {
                 throw new ProtocolException("Unexpected status line: ".concat(str));
             }
             protocol = Protocol.HTTP_1_0;
-            i10 = 4;
+            i7 = 4;
         }
-        int i11 = i10 + 3;
-        if (str.length() < i11) {
+        int i10 = i7 + 3;
+        if (str.length() < i10) {
             throw new ProtocolException("Unexpected status line: ".concat(str));
         }
         try {
-            int i12 = Integer.parseInt(str.substring(i10, i11));
-            if (str.length() <= i11) {
+            int i11 = Integer.parseInt(str.substring(i7, i10));
+            if (str.length() <= i10) {
                 strSubstring = "";
             } else {
-                if (str.charAt(i11) != ' ') {
+                if (str.charAt(i10) != ' ') {
                     throw new ProtocolException("Unexpected status line: ".concat(str));
                 }
-                strSubstring = str.substring(i10 + 4);
+                strSubstring = str.substring(i7 + 4);
             }
-            return new StatusLine(protocol, i12, strSubstring);
+            return new StatusLine(protocol, i11, strSubstring);
         } catch (NumberFormatException unused) {
             throw new ProtocolException("Unexpected status line: ".concat(str));
         }

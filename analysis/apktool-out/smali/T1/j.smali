@@ -1,6 +1,6 @@
 .class public final LT1/j;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LF0/v0;
@@ -11,7 +11,7 @@
 
 .field public b:Landroid/os/Handler;
 
-.field public final c:LQ0/u;
+.field public final c:LQ0/v;
 
 .field public d:Z
 
@@ -34,7 +34,7 @@
 
     .line 5
     .line 6
-    new-instance p1, LQ0/u;
+    new-instance p1, LQ0/v;
 
     .line 7
     .line 8
@@ -50,12 +50,12 @@
     .line 12
     .line 13
     .line 14
-    invoke-direct {p1, v0}, LQ0/u;-><init>(LNe/d;)V
+    invoke-direct {p1, v0}, LQ0/v;-><init>(LPe/d;)V
 
     .line 15
     .line 16
     .line 17
-    iput-object p1, p0, LT1/j;->c:LQ0/u;
+    iput-object p1, p0, LT1/j;->c:LQ0/v;
 
     .line 18
     .line 19
@@ -111,11 +111,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, LT1/j;->c:LQ0/u;
+    iget-object v0, p0, LT1/j;->c:LQ0/v;
 
     .line 2
     .line 3
-    iget-object v1, v0, LQ0/u;->h:LQ0/f;
+    iget-object v1, v0, LQ0/v;->h:LQ0/f;
 
     .line 4
     .line 5
@@ -129,7 +129,7 @@
     .line 9
     .line 10
     :cond_0
-    invoke-virtual {v0}, LQ0/u;->a()V
+    invoke-virtual {v0}, LQ0/v;->a()V
 
     .line 11
     .line 12
@@ -141,11 +141,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, LT1/j;->c:LQ0/u;
+    iget-object v0, p0, LT1/j;->c:LQ0/v;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, LQ0/u;->d()V
+    invoke-virtual {v0}, LQ0/v;->d()V
 
     .line 4
     .line 5

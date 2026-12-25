@@ -1,9 +1,8 @@
 package com.meizu.cloud.pushsdk.handler;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.text.TextUtils;
 import com.meizu.cloud.pushinternal.DebugLogger;
-import com.meizu.cloud.pushsdk.d.f.e;
 import java.io.Serializable;
 import java.util.Map;
 
@@ -33,7 +32,7 @@ public class MzPushMessage implements Serializable {
             if (map != null) {
                 str = map.get("sk");
                 if (TextUtils.isEmpty(str)) {
-                    str = e.a((Map) map).toString();
+                    str = com.meizu.cloud.pushsdk.d.f.e.a((Map) map).toString();
                 }
             } else {
                 str = null;
@@ -71,12 +70,12 @@ public class MzPushMessage implements Serializable {
         this.content = str;
     }
 
-    public void setNotifyId(int i10) {
-        this.notifyId = i10;
+    public void setNotifyId(int i7) {
+        this.notifyId = i7;
     }
 
-    public void setPushType(int i10) {
-        this.pushType = i10;
+    public void setPushType(int i7) {
+        this.pushType = i7;
     }
 
     public void setSelfDefineContentString(String str) {
@@ -103,6 +102,6 @@ public class MzPushMessage implements Serializable {
         sb2.append("', selfDefineContentString='");
         sb2.append(this.selfDefineContentString);
         sb2.append("', notifyId=");
-        return AbstractC0978a.n(sb2, this.notifyId, '}');
+        return AbstractC0945a.n(sb2, this.notifyId, '}');
     }
 }

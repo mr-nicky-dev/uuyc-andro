@@ -5,66 +5,66 @@ import android.graphics.SurfaceTexture;
 import android.view.Surface;
 import java.util.concurrent.atomic.AtomicBoolean;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class e implements p289u2.a {
+public final /* synthetic */ class e implements p290u2.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f6849a;
+    public final /* synthetic */ int f7324a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Object f6850b;
+    public final /* synthetic */ Object f7325b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ Object f6851c;
+    public final /* synthetic */ Object f7326c;
 
-    public /* synthetic */ e(int i10, Object obj, Object obj2) {
-        this.f6849a = i10;
-        this.f6850b = obj;
-        this.f6851c = obj2;
+    public /* synthetic */ e(int i7, Object obj, Object obj2) {
+        this.f7324a = i7;
+        this.f7325b = obj;
+        this.f7326c = obj2;
     }
 
-    @Override // p289u2.a
+    @Override // p290u2.a
     public final void accept(Object obj) {
-        switch (this.f6849a) {
+        switch (this.f7324a) {
             case 0:
-                Surface surface = (Surface) this.f6850b;
-                SurfaceTexture surfaceTexture = (SurfaceTexture) this.f6851c;
+                Surface surface = (Surface) this.f7325b;
+                SurfaceTexture surfaceTexture = (SurfaceTexture) this.f7326c;
                 surface.release();
                 surfaceTexture.release();
                 break;
             case 1:
-                I3.j jVar = (I3.j) this.f6850b;
-                Activity activity = (Activity) this.f6851c;
-                Oe.k.e(jVar, "this$0");
-                Oe.k.e(activity, "$activity");
-                p239q5.d dVar = jVar.f7423e;
-                if (dVar != null) {
-                    dVar.s(activity, jVar.a(activity));
+                I3.j jVar = (I3.j) this.f7325b;
+                Activity activity = (Activity) this.f7326c;
+                Qe.k.e(jVar, "this$0");
+                Qe.k.e(activity, "$activity");
+                U3.m mVar = jVar.f7659e;
+                if (mVar != null) {
+                    mVar.n(activity, jVar.a(activity));
                 }
                 break;
             case 2:
-                L.c cVar = (L.c) this.f6850b;
-                L.m mVar = (L.m) this.f6851c;
-                mVar.close();
-                Surface surface2 = (Surface) cVar.f8641h.remove(mVar);
+                L.c cVar = (L.c) this.f7325b;
+                L.m mVar2 = (L.m) this.f7326c;
+                mVar2.close();
+                Surface surface2 = (Surface) cVar.f8913h.remove(mVar2);
                 if (surface2 != null) {
-                    L.e eVar = cVar.f8634a;
-                    N.i.d((AtomicBoolean) eVar.f8647c, true);
-                    N.i.c((Thread) eVar.f8649e);
-                    eVar.s(surface2, true);
+                    L.e eVar = cVar.f8906a;
+                    N.i.d((AtomicBoolean) eVar.f8919c, true);
+                    N.i.c((Thread) eVar.f8921e);
+                    eVar.q(surface2, true);
                 }
                 break;
             default:
-                M.e eVar2 = (M.e) this.f6850b;
-                L.m mVar2 = (L.m) this.f6851c;
-                mVar2.close();
-                Surface surface3 = (Surface) eVar2.f9020h.remove(mVar2);
+                M.e eVar2 = (M.e) this.f7325b;
+                L.m mVar3 = (L.m) this.f7326c;
+                mVar3.close();
+                Surface surface3 = (Surface) eVar2.f9277h.remove(mVar3);
                 if (surface3 != null) {
-                    M.c cVar2 = eVar2.f9013a;
-                    N.i.d((AtomicBoolean) cVar2.f8647c, true);
-                    N.i.c((Thread) cVar2.f8649e);
-                    cVar2.s(surface3, true);
+                    M.c cVar2 = eVar2.f9270a;
+                    N.i.d((AtomicBoolean) cVar2.f8919c, true);
+                    N.i.c((Thread) cVar2.f8921e);
+                    cVar2.q(surface3, true);
                 }
                 break;
         }

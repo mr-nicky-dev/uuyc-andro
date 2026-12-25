@@ -33,7 +33,7 @@ public class StatUtil {
             Intent intent = new Intent();
             intent.setAction(PushService.getInstance().getReceiveSdkAction(context));
             intent.setPackage(PushService.getInstance().getMcsPackageName(context));
-            intent.putExtra(com.heytap.mcssdk.constant.b.f25277e, context.getPackageName());
+            intent.putExtra(com.heytap.mcssdk.constant.b.f24510e, context.getPackageName());
             intent.putExtra("type", MessageConstant.CommandId.COMMAND_STATISTIC);
             intent.putExtra(COUNT, list.size());
             ArrayList<String> arrayList = new ArrayList<>();

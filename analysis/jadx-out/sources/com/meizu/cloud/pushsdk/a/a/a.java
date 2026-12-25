@@ -29,53 +29,53 @@ import javax.crypto.NoSuchPaddingException;
 import javax.crypto.spec.IvParameterSpec;
 import javax.crypto.spec.SecretKeySpec;
 import org.json.JSONObject;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes.dex */
 public class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static a f26485a;
+    private static a f25714a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final Object f26486b = new Object();
+    private static final Object f25715b = new Object();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private byte[] f26487c;
+    private byte[] f25716c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private byte[] f26488d;
+    private byte[] f25717d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private byte[] f26489e;
+    private byte[] f25718e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private byte[] f26490f;
+    private byte[] f25719f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private byte[] f26491g;
+    private byte[] f25720g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private PublicKey f26492h;
+    private PublicKey f25721h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private final SharedPreferences f26493i;
+    private final SharedPreferences f25722i;
     private final SharedPreferences j;
     private long k = 0;
 
     private a(Context context) {
         SharedPreferences sharedPreferences = context.getSharedPreferences("com.x.y.1", 0);
-        this.f26493i = sharedPreferences;
+        this.f25722i = sharedPreferences;
         this.j = context.getSharedPreferences("com.x.y.2", 0);
         Integer.parseInt(sharedPreferences.getString("keyTimeout", "0"));
         sharedPreferences.getLong("createDate", 0L);
         e();
-        byte[] bArr = this.f26487c;
+        byte[] bArr = this.f25716c;
         if (bArr != null && bArr.length != 0) {
-            byte[] bArr2 = this.f26488d;
+            byte[] bArr2 = this.f25717d;
             if (bArr2 == null || bArr2.length == 0) {
                 PublicKey publicKeyB = b(context);
-                this.f26492h = publicKeyB;
+                this.f25721h = publicKeyB;
                 if (publicKeyB != null) {
                     h();
                     return;
@@ -85,7 +85,7 @@ public class a {
             return;
         }
         PublicKey publicKeyB2 = b(context);
-        this.f26492h = publicKeyB2;
+        this.f25721h = publicKeyB2;
         if (publicKeyB2 != null) {
             f();
             return;
@@ -94,7 +94,7 @@ public class a {
         try {
             d();
             PublicKey publicKeyB3 = b(context);
-            this.f26492h = publicKeyB3;
+            this.f25721h = publicKeyB3;
             if (publicKeyB3 != null) {
                 f();
             }
@@ -104,7 +104,7 @@ public class a {
     }
 
     public static a a() {
-        a aVar = f26485a;
+        a aVar = f25714a;
         if (aVar != null) {
             return aVar;
         }
@@ -184,27 +184,27 @@ public class a {
 
     private void e() {
         b("loadKeys");
-        String string = this.f26493i.getString("sKey64", "");
-        b(AbstractC2594p.d("saved sKey64: ", string));
+        String string = this.f25722i.getString("sKey64", "");
+        b(AbstractC2552p.d("saved sKey64: ", string));
         if (!TextUtils.isEmpty(string)) {
-            this.f26491g = string.getBytes();
+            this.f25720g = string.getBytes();
         }
-        String string2 = this.f26493i.getString("aKey64", "");
-        b(AbstractC2594p.d("saved aKey64: ", string2));
+        String string2 = this.f25722i.getString("aKey64", "");
+        b(AbstractC2552p.d("saved aKey64: ", string2));
         if (!TextUtils.isEmpty(string2)) {
             byte[] bytes = string2.getBytes();
-            this.f26490f = bytes;
-            this.f26488d = Base64.decode(bytes, 2);
+            this.f25719f = bytes;
+            this.f25717d = Base64.decode(bytes, 2);
         }
-        String string3 = this.f26493i.getString("rKey64", "");
-        b(AbstractC2594p.d("saved rKey64: ", string3));
+        String string3 = this.f25722i.getString("rKey64", "");
+        b(AbstractC2552p.d("saved rKey64: ", string3));
         if (TextUtils.isEmpty(string3)) {
             return;
         }
         byte[] bytes2 = string3.getBytes();
-        this.f26489e = bytes2;
+        this.f25718e = bytes2;
         byte[] bArrDecode = Base64.decode(bytes2, 2);
-        this.f26487c = bArrDecode;
+        this.f25716c = bArrDecode;
         b("saved rKey: ".concat(new String(bArrDecode)));
     }
 
@@ -218,12 +218,12 @@ public class a {
             KeyGenerator keyGenerator = KeyGenerator.getInstance("AES");
             keyGenerator.init(128);
             byte[] encoded = keyGenerator.generateKey().getEncoded();
-            this.f26487c = encoded;
+            this.f25716c = encoded;
             byte[] bArrEncode = Base64.encode(encoded, 2);
-            this.f26489e = bArrEncode;
+            this.f25718e = bArrEncode;
             b("***** rKey64: ".concat(new String(bArrEncode)));
-            SharedPreferences.Editor editorEdit = this.f26493i.edit();
-            editorEdit.putString("rKey64", new String(this.f26489e));
+            SharedPreferences.Editor editorEdit = this.f25722i.edit();
+            editorEdit.putString("rKey64", new String(this.f25718e));
             editorEdit.apply();
         } catch (Exception e5) {
             e5.printStackTrace();
@@ -233,14 +233,14 @@ public class a {
     private void h() {
         try {
             Cipher cipher = Cipher.getInstance("RSA/ECB/PKCS1Padding");
-            cipher.init(1, this.f26492h);
-            byte[] bArrDoFinal = cipher.doFinal(this.f26487c);
-            this.f26488d = bArrDoFinal;
+            cipher.init(1, this.f25721h);
+            byte[] bArrDoFinal = cipher.doFinal(this.f25716c);
+            this.f25717d = bArrDoFinal;
             byte[] bArrEncode = Base64.encode(bArrDoFinal, 2);
-            this.f26490f = bArrEncode;
+            this.f25719f = bArrEncode;
             b("***** aKey64: ".concat(new String(bArrEncode)));
-            SharedPreferences.Editor editorEdit = this.f26493i.edit();
-            editorEdit.putString("aKey64", new String(this.f26490f));
+            SharedPreferences.Editor editorEdit = this.f25722i.edit();
+            editorEdit.putString("aKey64", new String(this.f25719f));
             editorEdit.apply();
         } catch (InvalidKeyException | NoSuchAlgorithmException | BadPaddingException | IllegalBlockSizeException | NoSuchPaddingException e5) {
             e5.printStackTrace();
@@ -252,8 +252,8 @@ public class a {
         while (true) {
             try {
                 try {
-                    int i10 = inputStream.read();
-                    if (i10 == -1) {
+                    int i7 = inputStream.read();
+                    if (i7 == -1) {
                         String string = byteArrayOutputStream.toString();
                         try {
                             byteArrayOutputStream.close();
@@ -262,7 +262,7 @@ public class a {
                             return string;
                         }
                     }
-                    byteArrayOutputStream.write(i10);
+                    byteArrayOutputStream.write(i7);
                 } catch (IOException unused2) {
                 }
             } catch (IOException unused3) {
@@ -284,15 +284,15 @@ public class a {
     }
 
     public byte[] c() {
-        return this.f26491g;
+        return this.f25720g;
     }
 
     public static void a(Context context) {
-        if (f26485a == null) {
-            synchronized (f26486b) {
+        if (f25714a == null) {
+            synchronized (f25715b) {
                 try {
-                    if (f26485a == null) {
-                        f26485a = new a(context);
+                    if (f25714a == null) {
+                        f25714a = new a(context);
                     }
                 } catch (Throwable th) {
                     throw th;
@@ -302,19 +302,19 @@ public class a {
     }
 
     public byte[] b() {
-        return this.f26490f;
+        return this.f25719f;
     }
 
     public void a(String str) {
-        this.f26491g = str.getBytes();
-        SharedPreferences.Editor editorEdit = this.f26493i.edit();
-        editorEdit.putString("sKey64", new String(this.f26491g));
+        this.f25720g = str.getBytes();
+        SharedPreferences.Editor editorEdit = this.f25722i.edit();
+        editorEdit.putString("sKey64", new String(this.f25720g));
         editorEdit.apply();
     }
 
     public byte[] a(byte[] bArr) {
         String str;
-        byte[] bArr2 = this.f26487c;
+        byte[] bArr2 = this.f25716c;
         if (bArr2 == null || bArr2.length == 0) {
             str = "rKey null!";
         } else {
@@ -323,7 +323,7 @@ public class a {
                 b("<<<<<<<<<< encrypt input <<<<<<<<<<");
                 try {
                     Cipher cipher = Cipher.getInstance("AES/CBC/PKCS5Padding");
-                    cipher.init(1, new SecretKeySpec(this.f26487c, "AES"), new IvParameterSpec(this.f26487c));
+                    cipher.init(1, new SecretKeySpec(this.f25716c, "AES"), new IvParameterSpec(this.f25716c));
                     byte[] bArrDoFinal = cipher.doFinal(bArr);
                     b(">>>>>>>>>> encrypt output >>>>>>>>>>\n".concat(new String(Base64.encode(bArrDoFinal, 2))));
                     b("<<<<<<<<<< encrypt output <<<<<<<<<<");

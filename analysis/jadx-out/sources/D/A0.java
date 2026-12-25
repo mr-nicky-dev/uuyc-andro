@@ -1,30 +1,30 @@
 package D;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class A0 implements B.j0 {
+public final class A0 implements B.i0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final long f3617b;
+    public final long f3980b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final B.j0 f3618c;
+    public final B.i0 f3981c;
 
-    public A0(long j, B.j0 j0Var) {
-        p059de.e.f("Timeout must be non-negative.", j >= 0);
-        this.f3617b = j;
-        this.f3618c = j0Var;
+    public A0(long j, B.i0 i0Var) {
+        D5.h.o("Timeout must be non-negative.", j >= 0);
+        this.f3980b = j;
+        this.f3981c = i0Var;
     }
 
-    @Override // B.j0
+    @Override // B.i0
     public final long a() {
-        return this.f3617b;
+        return this.f3980b;
     }
 
-    @Override // B.j0
-    public final B.i0 b(C0317z c0317z) {
-        B.i0 i0VarB = this.f3618c.b(c0317z);
-        long j = this.f3617b;
-        return (j <= 0 || c0317z.f3860c < j - i0VarB.f1825a) ? i0VarB : B.i0.f1822d;
+    @Override // B.i0
+    public final B.h0 b(C0314z c0314z) {
+        B.h0 h0VarB = this.f3981c.b(c0314z);
+        long j = this.f3980b;
+        return (j <= 0 || c0314z.f4223c < j - h0VarB.f1866a) ? h0VarB : B.h0.f1863d;
     }
 }

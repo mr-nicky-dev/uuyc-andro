@@ -5,26 +5,26 @@ import android.graphics.Matrix;
 import java.util.ArrayList;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class q extends w {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ ArrayList f9566c;
+    public final /* synthetic */ ArrayList f10068c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ Matrix f9567d;
+    public final /* synthetic */ Matrix f10069d;
 
     public q(ArrayList arrayList, Matrix matrix) {
-        this.f9566c = arrayList;
-        this.f9567d = matrix;
+        this.f10068c = arrayList;
+        this.f10069d = matrix;
     }
 
     @Override // N6.w
-    public final void a(Matrix matrix, M6.a aVar, int i10, Canvas canvas) {
-        Iterator it = this.f9566c.iterator();
+    public final void a(Matrix matrix, M6.a aVar, int i7, Canvas canvas) {
+        Iterator it = this.f10068c.iterator();
         while (it.hasNext()) {
-            ((w) it.next()).a(this.f9567d, aVar, i10, canvas);
+            ((w) it.next()).a(this.f10069d, aVar, i7, canvas);
         }
     }
 }

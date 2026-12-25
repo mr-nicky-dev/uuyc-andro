@@ -7,16 +7,16 @@ import java.net.InetAddress;
 import java.net.NetworkInterface;
 import java.net.SocketException;
 import java.util.Enumeration;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes2.dex */
 public class i {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f30451a = "i";
+    private static final String f29668a = "i";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static Boolean f30452b = Boolean.TRUE;
+    private static Boolean f29669b = Boolean.TRUE;
 
     private static String a() {
         try {
@@ -40,7 +40,7 @@ public class i {
         String strA = ah.a(context);
         String strA2 = a();
         if (aj.a(strA2).booleanValue()) {
-            return AbstractC2594p.f("accessCode", strA, strA2, str, str2);
+            return AbstractC2552p.f("accessCode", strA, strA2, str, str2);
         }
         return null;
     }

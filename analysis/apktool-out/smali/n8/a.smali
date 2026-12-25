@@ -1,6 +1,6 @@
 .class public final Ln8/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -17,11 +17,11 @@
 
 .field public final synthetic e:J
 
-.field public final synthetic f:Lr8/a;
+.field public final synthetic f:LU3/i;
 
 
 # direct methods
-.method public constructor <init>(Lr8/a;Ljava/nio/channels/Selector;ILjava/util/HashMap;IJ)V
+.method public constructor <init>(LU3/i;Ljava/nio/channels/Selector;ILjava/util/HashMap;IJ)V
     .locals 0
 
     .line 1
@@ -30,7 +30,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Ln8/a;->f:Lr8/a;
+    iput-object p1, p0, Ln8/a;->f:LU3/i;
 
     .line 5
     .line 6
@@ -67,11 +67,11 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Ln8/a;->f:Lr8/a;
+    iget-object v1, p0, Ln8/a;->f:LU3/i;
 
     .line 4
     .line 5
-    iget-object v2, v1, Lr8/a;->e:Ljava/lang/Object;
+    iget-object v2, v1, LU3/i;->e:Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -497,7 +497,7 @@
     move-result-object v7
 
     .line 212
-    invoke-static {v7}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v7}, LF/h;->z(Ljava/lang/String;)V
 
     .line 213
     .line 214
@@ -539,7 +539,7 @@
     move-result-object v5
 
     .line 235
-    invoke-static {v5}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v5}, LF/h;->z(Ljava/lang/String;)V
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_0
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
@@ -651,16 +651,16 @@
     move-result-object v3
 
     .line 287
-    invoke-static {v3}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v3}, LF/h;->z(Ljava/lang/String;)V
 
     .line 288
     .line 289
     .line 290
-    iget-object v3, v1, Lr8/a;->b:Ljava/lang/Object;
+    iget-object v3, v1, LU3/i;->b:Ljava/lang/Object;
 
     .line 291
     .line 292
-    check-cast v3, LA0/C;
+    check-cast v3, Lj8/c;
 
     .line 293
     .line 294
@@ -680,7 +680,7 @@
 
     .line 301
     .line 302
-    iget-object v3, v1, Lr8/a;->c:Ljava/lang/Object;
+    iget-object v3, v1, LU3/i;->c:Ljava/lang/Object;
 
     .line 303
     .line 304
@@ -696,7 +696,7 @@
 
     .line 309
     .line 310
-    invoke-static {v5, v4, v3}, Lm5/d;->k(Ljava/util/ArrayList;Ljava/util/HashMap;I)Lorg/json/JSONObject;
+    invoke-static {v5, v4, v3}, La/a;->x(Ljava/util/ArrayList;Ljava/util/HashMap;I)Lorg/json/JSONObject;
 
     .line 311
     .line 312
@@ -704,15 +704,15 @@
     move-result-object v3
 
     .line 314
-    iget-object v1, v1, Lr8/a;->b:Ljava/lang/Object;
+    iget-object v1, v1, LU3/i;->b:Ljava/lang/Object;
 
     .line 315
     .line 316
-    check-cast v1, LA0/C;
+    check-cast v1, Lj8/c;
 
     .line 317
     .line 318
-    invoke-static {v3}, Lt8/a;->B(Lorg/json/JSONObject;)Lt8/a;
+    invoke-static {v3}, Lt8/a;->s(Lorg/json/JSONObject;)Lt8/a;
 
     .line 319
     .line 320
@@ -720,7 +720,7 @@
     move-result-object v3
 
     .line 322
-    invoke-virtual {v1, v3}, LA0/C;->u(Lt8/a;)V
+    invoke-virtual {v1, v3}, Lj8/c;->t(Lt8/a;)V
     :try_end_4
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_2
     .catchall {:try_start_4 .. :try_end_4} :catchall_0

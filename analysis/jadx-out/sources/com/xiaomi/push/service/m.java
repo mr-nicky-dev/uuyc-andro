@@ -9,7 +9,7 @@ import java.util.ArrayList;
 import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class m implements hm {
     public void a() {
@@ -40,9 +40,9 @@ public class m implements hm {
         if (xmlPullParser.getAttributeCount() > 0) {
             String[] strArr3 = new String[xmlPullParser.getAttributeCount()];
             String[] strArr4 = new String[xmlPullParser.getAttributeCount()];
-            for (int i10 = 0; i10 < xmlPullParser.getAttributeCount(); i10++) {
-                strArr3[i10] = xmlPullParser.getAttributeName(i10);
-                strArr4[i10] = hr.b(xmlPullParser.getAttributeValue(i10));
+            for (int i7 = 0; i7 < xmlPullParser.getAttributeCount(); i7++) {
+                strArr3[i7] = xmlPullParser.getAttributeName(i7);
+                strArr4[i7] = hr.b(xmlPullParser.getAttributeValue(i7));
             }
             strArr = strArr3;
             strTrim = null;

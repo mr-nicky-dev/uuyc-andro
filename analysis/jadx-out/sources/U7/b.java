@@ -1,10 +1,9 @@
 package U7;
 
-import B.C0110d;
+import B.C0079d;
 import E0.k;
-import F.h;
 import I7.i;
-import M3.w;
+import U3.f;
 import android.text.TextUtils;
 import android.util.Log;
 import com.netease.push.utils.PushConstantsImpl;
@@ -21,18 +20,18 @@ import java.util.Iterator;
 import java.util.Random;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final a f13337a = new a(0);
+    public static final a f13824a = new a(0);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static boolean f13338b = true;
+    public static boolean f13825b = true;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static boolean f13339c = false;
+    public static boolean f13826c = false;
 
     public static long a(I7.c cVar, long j, String str) {
         if (TextUtils.isEmpty(str)) {
@@ -41,27 +40,27 @@ public abstract class b {
         }
         File file = new File(str);
         if (file.exists()) {
-            l("StrUtil [checkAndCount] file.length()=" + file.length() + ", 文件路径=" + cVar.f7470h);
+            l("StrUtil [checkAndCount] file.length()=" + file.length() + ", 文件路径=" + cVar.f7703h);
             return file.length() + j;
         }
-        l("参数MD5=" + cVar.h() + ", 真实文件md5=null, 文件路径=" + cVar.f7470h);
+        l("参数MD5=" + cVar.h() + ", 真实文件md5=null, 文件路径=" + cVar.f7703h);
         return j;
     }
 
     public static void b(String str) {
-        if (f13338b) {
+        if (f13825b) {
             Log.d("Downloader", str);
         }
-        if (i.f7511t0) {
+        if (i.f7743t0) {
             k.u().h(str + " \n");
         }
     }
 
     public static void c(String str) {
-        if (f13338b) {
+        if (f13825b) {
             Log.e("Downloader", str);
         }
-        if (i.f7511t0) {
+        if (i.f7743t0) {
             k.u().h(str + " \n");
         }
     }
@@ -80,16 +79,16 @@ public abstract class b {
         }
         StringBuilder sb2 = new StringBuilder("");
         try {
-            FileInputStream fileInputStreamF = h.f(file, new FileInputStream(file));
+            FileInputStream fileInputStreamH = f.h(file, new FileInputStream(file));
             byte[] bArr = new byte[1024];
             while (true) {
-                int i10 = fileInputStreamF.read(bArr);
-                if (i10 <= 0) {
+                int i7 = fileInputStreamH.read(bArr);
+                if (i7 <= 0) {
                     break;
                 }
-                sb2.append(new String(bArr, 0, i10));
+                sb2.append(new String(bArr, 0, i7));
             }
-            fileInputStreamF.close();
+            fileInputStreamH.close();
         } catch (Exception e5) {
             e5.printStackTrace();
         }
@@ -152,27 +151,27 @@ public abstract class b {
 
     public static long i(ArrayList arrayList) {
         long jA = 0;
-        if (!C0110d.L().M().f7512A) {
+        if (!C0079d.L().M().f7744A) {
             Iterator it = arrayList.iterator();
-            int i10 = 0;
+            int i7 = 0;
             while (it.hasNext()) {
                 I7.c cVar = (I7.c) it.next();
-                if (!cVar.f7478r) {
-                    ArrayList arrayList2 = cVar.f7485y;
+                if (!cVar.f7711r) {
+                    ArrayList arrayList2 = cVar.f7718y;
                     l("getDownloadedSize list size=" + arrayList2.size());
                     if (arrayList2.size() > 0) {
                         Iterator it2 = arrayList2.iterator();
                         while (it2.hasNext()) {
-                            String str = ((I7.b) it2.next()).f7459a;
-                            i10++;
-                            l("扫描 第" + i10 + " 个文件");
+                            String str = ((I7.b) it2.next()).f7692a;
+                            i7++;
+                            l("扫描 第" + i7 + " 个文件");
                             jA = a(cVar, jA, str);
                             l("getDownloadedSize size=" + jA);
                         }
                     } else {
-                        i10++;
-                        l("扫描 第" + i10 + " 个文件");
-                        jA = a(cVar, jA, cVar.f7470h);
+                        i7++;
+                        l("扫描 第" + i7 + " 个文件");
+                        jA = a(cVar, jA, cVar.f7703h);
                     }
                 }
             }
@@ -181,8 +180,8 @@ public abstract class b {
         l("StrUtil [getDownloadedSize] 已下载好的文件总大小 =" + j);
         N7.b.c();
         F5.b bVarA = N7.b.a();
-        long j10 = C0110d.L().M().f7572t;
-        bVarA.h("xxxx", "xxxx", C0110d.L().M().f7576x, C0110d.L().M().z, j);
+        long j10 = C0079d.L().M().f7805t;
+        bVarA.h("xxxx", "xxxx", C0079d.L().M().f7809x, C0079d.L().M().z, j);
         return j;
     }
 
@@ -191,13 +190,13 @@ public abstract class b {
     }
 
     public static String k(String str) {
-        int i10;
+        int i7;
         if (str.contains("https://")) {
-            i10 = 9;
+            i7 = 9;
         } else {
-            i10 = str.contains("http://") ? 8 : 0;
+            i7 = str.contains("http://") ? 8 : 0;
         }
-        int iIndexOf = str.indexOf("/", i10);
+        int iIndexOf = str.indexOf("/", i7);
         if (iIndexOf < 0) {
             iIndexOf = str.length();
         }
@@ -205,10 +204,10 @@ public abstract class b {
     }
 
     public static void l(String str) {
-        if (f13338b) {
+        if (f13825b) {
             Log.i("Downloader", str);
         }
-        if (i.f7511t0) {
+        if (i.f7743t0) {
             k.u().h(str + " \n");
         }
     }
@@ -258,7 +257,7 @@ public abstract class b {
         }
         try {
             try {
-                bufferedWriter = new BufferedWriter(new OutputStreamWriter(w.U(file, new FileOutputStream(file, true), true)));
+                bufferedWriter = new BufferedWriter(new OutputStreamWriter(Y4.b.p(file, new FileOutputStream(file, true), true)));
                 try {
                     l("StrUtil [cofing2File] config=" + str2);
                     bufferedWriter.write(str2);
@@ -418,7 +417,7 @@ public abstract class b {
     }
 
     public static void s(String str) {
-        if (f13338b) {
+        if (f13825b) {
             Log.i("Downloader", "=============================================");
             Log.i("Downloader", str);
             Log.i("Downloader", "=============================================");
@@ -426,10 +425,10 @@ public abstract class b {
     }
 
     public static void t(String str) {
-        if (f13338b) {
+        if (f13825b) {
             Log.w("Downloader", str);
         }
-        if (i.f7511t0) {
+        if (i.f7743t0) {
             k.u().h(str + " \n");
         }
     }

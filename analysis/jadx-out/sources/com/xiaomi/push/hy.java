@@ -7,7 +7,7 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class hy {
     public static void a(Context context, ia iaVar, List<Cif> list) {
@@ -16,7 +16,7 @@ public class hy {
             a(context, iaVar, mapA);
             return;
         }
-        com.xiaomi.channel.commonutils.logger.b.m165a("TinyData TinyDataCacheUploader.uploadTinyData itemsUploading == null || itemsUploading.size() == 0  ts:" + System.currentTimeMillis());
+        com.xiaomi.channel.commonutils.logger.b.m164a("TinyData TinyDataCacheUploader.uploadTinyData itemsUploading == null || itemsUploading.size() == 0  ts:" + System.currentTimeMillis());
     }
 
     private static HashMap<String, ArrayList<Cif>> a(Context context, List<Cif> list) {

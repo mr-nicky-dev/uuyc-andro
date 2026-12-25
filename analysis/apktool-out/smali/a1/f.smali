@@ -1,6 +1,6 @@
 .class public final La1/f;
 .super La1/g;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -284,7 +284,7 @@
     float-to-double v3, v0
 
     .line 22
-    invoke-virtual {p2, v3, v4}, La1/m;->h(D)D
+    invoke-virtual {p2, v3, v4}, La1/m;->i(D)D
 
     .line 23
     .line 24
@@ -298,7 +298,7 @@
     float-to-double v3, v1
 
     .line 28
-    invoke-virtual {p2, v3, v4}, La1/m;->h(D)D
+    invoke-virtual {p2, v3, v4}, La1/m;->i(D)D
 
     .line 29
     .line 30
@@ -312,7 +312,7 @@
     float-to-double v2, v2
 
     .line 34
-    invoke-virtual {p2, v2, v3}, La1/m;->h(D)D
+    invoke-virtual {p2, v2, v3}, La1/m;->i(D)D
 
     .line 35
     .line 36
@@ -447,7 +447,7 @@
     float-to-double v2, v2
 
     .line 89
-    invoke-virtual {v0, v2, v3}, La1/m;->h(D)D
+    invoke-virtual {v0, v2, v3}, La1/m;->i(D)D
 
     .line 90
     .line 91
@@ -465,7 +465,7 @@
     float-to-double v3, v4
 
     .line 97
-    invoke-virtual {v2, v3, v4}, La1/m;->h(D)D
+    invoke-virtual {v2, v3, v4}, La1/m;->i(D)D
 
     .line 98
     .line 99
@@ -479,7 +479,7 @@
     float-to-double v4, v1
 
     .line 103
-    invoke-virtual {v2, v4, v5}, La1/m;->h(D)D
+    invoke-virtual {v2, v4, v5}, La1/m;->i(D)D
 
     .line 104
     .line 105

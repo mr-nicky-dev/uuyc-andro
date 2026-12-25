@@ -1,17 +1,17 @@
 .class public interface abstract Lf3/z;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public abstract a(ILjava/lang/Object;I)V
+.method public abstract b(ILjava/lang/Object;I)V
 .end method
 
-.method public abstract b(II)V
+.method public abstract d(II)V
 .end method
 
 .method public abstract e(II)V
 .end method
 
-.method public abstract l(II)V
+.method public abstract h(II)V
 .end method

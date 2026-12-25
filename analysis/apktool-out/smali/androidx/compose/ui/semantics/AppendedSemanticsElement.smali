@@ -1,6 +1,6 @@
 .class public final Landroidx/compose/ui/semantics/AppendedSemanticsElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LS0/n;
@@ -18,11 +18,11 @@
 # instance fields
 .field public final b:Z
 
-.field public final c:LNe/d;
+.field public final c:LPe/d;
 
 
 # direct methods
-.method public constructor <init>(ZLNe/d;)V
+.method public constructor <init>(ZLPe/d;)V
     .locals 0
 
     .line 1
@@ -35,7 +35,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LNe/d;
+    iput-object p2, p0, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LPe/d;
 
     .line 7
     .line 8
@@ -65,11 +65,11 @@
 
     .line 9
     .line 10
-    iget-object v1, p0, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LNe/d;
+    iget-object v1, p0, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LPe/d;
 
     .line 11
     .line 12
-    iput-object v1, v0, Ly1/c;->p:LNe/d;
+    iput-object v1, v0, Ly1/c;->p:LPe/d;
 
     .line 13
     .line 14
@@ -120,11 +120,11 @@
 
     .line 18
     :cond_2
-    iget-object v0, p0, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LNe/d;
+    iget-object v0, p0, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LPe/d;
 
     .line 19
     .line 20
-    iget-object p1, p1, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LNe/d;
+    iget-object p1, p1, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LPe/d;
 
     .line 21
     .line 22
@@ -167,7 +167,7 @@
 
     .line 8
     .line 9
-    iget-object v1, p0, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LNe/d;
+    iget-object v1, p0, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LPe/d;
 
     .line 10
     .line 11
@@ -201,11 +201,11 @@
 
     .line 6
     .line 7
-    iget-object v0, p0, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LNe/d;
+    iget-object v0, p0, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LPe/d;
 
     .line 8
     .line 9
-    iput-object v0, p1, Ly1/c;->p:LNe/d;
+    iput-object v0, p1, Ly1/c;->p:LPe/d;
 
     .line 10
     .line 11

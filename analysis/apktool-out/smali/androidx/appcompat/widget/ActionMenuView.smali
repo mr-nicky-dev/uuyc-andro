@@ -1,6 +1,6 @@
 .class public Landroidx/appcompat/widget/ActionMenuView;
 .super Landroidx/appcompat/widget/LinearLayoutCompat;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ln/k;
@@ -449,58 +449,54 @@
 
     .line 40
     :cond_0
-    new-instance v0, Lio/sentry/hints/i;
+    new-instance v0, Lp8/d;
 
     .line 41
     .line 42
-    const/16 v2, 0x10
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 43
     .line 44
-    invoke-direct {v0, v2}, Lio/sentry/hints/i;-><init>(I)V
-
     .line 45
-    .line 46
-    .line 47
     :goto_0
     iput-object v0, v1, Landroidx/appcompat/widget/l;->e:Ln/u;
 
+    .line 46
+    .line 47
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionMenuView;->p:Ln/l;
+
     .line 48
     .line 49
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionMenuView;->p:Ln/l;
+    iget-object v2, p0, Landroidx/appcompat/widget/ActionMenuView;->q:Landroid/content/Context;
 
     .line 50
     .line 51
-    iget-object v2, p0, Landroidx/appcompat/widget/ActionMenuView;->q:Landroid/content/Context;
+    invoke-virtual {v0, v1, v2}, Ln/l;->b(Ln/v;Landroid/content/Context;)V
 
     .line 52
     .line 53
-    invoke-virtual {v0, v1, v2}, Ln/l;->b(Ln/v;Landroid/content/Context;)V
-
     .line 54
+    iget-object v0, p0, Landroidx/appcompat/widget/ActionMenuView;->t:Landroidx/appcompat/widget/l;
+
     .line 55
     .line 56
-    iget-object v0, p0, Landroidx/appcompat/widget/ActionMenuView;->t:Landroidx/appcompat/widget/l;
+    iput-object p0, v0, Landroidx/appcompat/widget/l;->h:Ln/x;
 
     .line 57
     .line 58
-    iput-object p0, v0, Landroidx/appcompat/widget/l;->h:Ln/x;
+    iget-object v0, v0, Landroidx/appcompat/widget/l;->c:Ln/l;
 
     .line 59
     .line 60
-    iget-object v0, v0, Landroidx/appcompat/widget/l;->c:Ln/l;
+    iput-object v0, p0, Landroidx/appcompat/widget/ActionMenuView;->p:Ln/l;
 
     .line 61
     .line 62
-    iput-object v0, p0, Landroidx/appcompat/widget/ActionMenuView;->p:Ln/l;
-
-    .line 63
-    .line 64
     :cond_1
     iget-object v0, p0, Landroidx/appcompat/widget/ActionMenuView;->p:Ln/l;
 
-    .line 65
-    .line 66
+    .line 63
+    .line 64
     return-object v0
 .end method
 

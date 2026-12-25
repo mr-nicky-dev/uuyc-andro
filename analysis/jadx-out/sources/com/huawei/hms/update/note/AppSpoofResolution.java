@@ -13,37 +13,37 @@ import com.huawei.hms.ui.AbstractPromptDialog;
 import com.huawei.hms.utils.PackageManagerHelper;
 import com.huawei.hms.utils.ResourceLoaderUtil;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AppSpoofResolution implements IBridgeActivityDelegate {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Activity f26385a;
+    private Activity f25614a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private b f26386b;
+    private b f25615b;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements AbstractDialog.Callback {
         public a() {
         }
 
         @Override // com.huawei.hms.ui.AbstractDialog.Callback
         public void onCancel(AbstractDialog abstractDialog) {
-            com.huawei.hms.availableupdate.a.f25674c.a(true);
-            AppSpoofResolution.this.f26386b = null;
+            com.huawei.hms.availableupdate.a.f24906c.a(true);
+            AppSpoofResolution.this.f25615b = null;
             AppSpoofResolution.this.a();
         }
 
         @Override // com.huawei.hms.ui.AbstractDialog.Callback
         public void onDoWork(AbstractDialog abstractDialog) {
-            com.huawei.hms.availableupdate.a.f25674c.a(true);
-            AppSpoofResolution.this.f26386b = null;
+            com.huawei.hms.availableupdate.a.f24906c.a(true);
+            AppSpoofResolution.this.f25615b = null;
             AppSpoofResolution.this.a();
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class b extends AbstractPromptDialog {
         private b() {
         }
@@ -84,18 +84,18 @@ public class AppSpoofResolution implements IBridgeActivityDelegate {
         if (activity == null || activity.isFinishing()) {
             return;
         }
-        b bVar = this.f26386b;
+        b bVar = this.f25615b;
         if (bVar == null) {
-            this.f26386b = new b(null);
+            this.f25615b = new b(null);
         } else {
             bVar.dismiss();
         }
         HMSLog.i("AppSpoofResolution", "enter AppSpoofResolution showPromptdlg to resolve conn error");
-        this.f26386b.show(activity, new a());
+        this.f25615b.show(activity, new a());
     }
 
     public Activity getActivity() {
-        return this.f26385a;
+        return this.f25614a;
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
@@ -110,8 +110,8 @@ public class AppSpoofResolution implements IBridgeActivityDelegate {
             HMSLog.e("AppSpoofResolution", "activity is null or finishing");
             return;
         }
-        this.f26385a = activity;
-        com.huawei.hms.availableupdate.a aVar = com.huawei.hms.availableupdate.a.f25674c;
+        this.f25614a = activity;
+        com.huawei.hms.availableupdate.a aVar = com.huawei.hms.availableupdate.a.f24906c;
         aVar.a(activity);
         aVar.a(false);
         b();
@@ -120,17 +120,17 @@ public class AppSpoofResolution implements IBridgeActivityDelegate {
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
     public void onBridgeActivityDestroy() {
         HMSLog.i("AppSpoofResolution", "enter AppSpoofResolution onBridgeActivityDestroy");
-        com.huawei.hms.availableupdate.a aVar = com.huawei.hms.availableupdate.a.f25674c;
+        com.huawei.hms.availableupdate.a aVar = com.huawei.hms.availableupdate.a.f24906c;
         if (aVar.a().compareAndSet(true, false)) {
             SystemManager.getInstance().notifyNoticeResult(29);
         }
-        aVar.b(this.f26385a);
-        this.f26385a = null;
+        aVar.b(this.f25614a);
+        this.f25614a = null;
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public boolean onBridgeActivityResult(int i10, int i11, Intent intent) {
-        if (i10 != getRequestCode()) {
+    public boolean onBridgeActivityResult(int i7, int i10, Intent intent) {
+        if (i7 != getRequestCode()) {
             return false;
         }
         HMSLog.i("AppSpoofResolution", "enter AppSpoofResolution onBridgeActivityResult");
@@ -139,7 +139,7 @@ public class AppSpoofResolution implements IBridgeActivityDelegate {
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
     public void onBridgeConfigurationChanged() {
-        if (this.f26386b == null) {
+        if (this.f25615b == null) {
             return;
         }
         HMSLog.i("AppSpoofResolution", "enter AppSpoofResolution re show prompt dialog");
@@ -147,7 +147,7 @@ public class AppSpoofResolution implements IBridgeActivityDelegate {
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public void onKeyUp(int i10, KeyEvent keyEvent) {
+    public void onKeyUp(int i7, KeyEvent keyEvent) {
         HMSLog.i("AppSpoofResolution", "enter AppSpoofResolution On key up when resolve spoof error");
     }
 
@@ -158,7 +158,7 @@ public class AppSpoofResolution implements IBridgeActivityDelegate {
             return;
         }
         HMSLog.i("AppSpoofResolution", "enter AppSpoofResolution finishBridgeActivity：");
-        if (com.huawei.hms.availableupdate.a.f25674c.a().compareAndSet(true, false)) {
+        if (com.huawei.hms.availableupdate.a.f24906c.a().compareAndSet(true, false)) {
             SystemManager.getInstance().notifyNoticeResult(29);
         }
         activity.finish();

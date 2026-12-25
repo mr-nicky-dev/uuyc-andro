@@ -4,54 +4,54 @@ import java.util.Collection;
 import java.util.Iterator;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class M implements Pe.f, Set, Pe.a {
+public final class M implements Re.f, Set, Re.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final L f15064a;
+    public final L f15323a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final L f15065b;
+    public final L f15324b;
 
     public M(L l10) {
-        this.f15064a = l10;
-        this.f15065b = l10;
+        this.f15323a = l10;
+        this.f15324b = l10;
     }
 
     @Override // java.util.Set, java.util.Collection
     public final boolean add(Object obj) {
-        return this.f15065b.a(obj);
+        return this.f15324b.a(obj);
     }
 
     @Override // java.util.Set, java.util.Collection
     public final boolean addAll(Collection collection) {
-        Oe.k.e(collection, "elements");
-        L l10 = this.f15065b;
-        int i10 = l10.f15062d;
+        Qe.k.e(collection, "elements");
+        L l10 = this.f15324b;
+        int i7 = l10.f15321d;
         Iterator it = collection.iterator();
         while (it.hasNext()) {
             l10.k(it.next());
         }
-        return i10 != l10.f15062d;
+        return i7 != l10.f15321d;
     }
 
     @Override // java.util.Set, java.util.Collection
     public final void clear() {
-        this.f15065b.b();
+        this.f15324b.b();
     }
 
     @Override // java.util.Set, java.util.Collection
     public final boolean contains(Object obj) {
-        return this.f15064a.c(obj);
+        return this.f15323a.c(obj);
     }
 
     @Override // java.util.Set, java.util.Collection
     public final boolean containsAll(Collection collection) {
-        Oe.k.e(collection, "elements");
+        Qe.k.e(collection, "elements");
         Iterator it = collection.iterator();
         while (it.hasNext()) {
-            if (!this.f15064a.c(it.next())) {
+            if (!this.f15323a.c(it.next())) {
                 return false;
             }
         }
@@ -66,17 +66,17 @@ public final class M implements Pe.f, Set, Pe.a {
         if (obj == null || M.class != obj.getClass()) {
             return false;
         }
-        return Oe.k.a(this.f15064a, ((M) obj).f15064a);
+        return Qe.k.a(this.f15323a, ((M) obj).f15323a);
     }
 
     @Override // java.util.Set, java.util.Collection
     public final int hashCode() {
-        return this.f15064a.hashCode();
+        return this.f15323a.hashCode();
     }
 
     @Override // java.util.Set, java.util.Collection
     public final boolean isEmpty() {
-        return this.f15064a.g();
+        return this.f15323a.g();
     }
 
     @Override // java.util.Set, java.util.Collection, java.lang.Iterable
@@ -86,63 +86,63 @@ public final class M implements Pe.f, Set, Pe.a {
 
     @Override // java.util.Set, java.util.Collection
     public final boolean remove(Object obj) {
-        return this.f15065b.l(obj);
+        return this.f15324b.l(obj);
     }
 
     @Override // java.util.Set, java.util.Collection
     public final boolean removeAll(Collection collection) {
-        Oe.k.e(collection, "elements");
-        L l10 = this.f15065b;
+        Qe.k.e(collection, "elements");
+        L l10 = this.f15324b;
         l10.getClass();
-        int i10 = l10.f15062d;
+        int i7 = l10.f15321d;
         Iterator it = collection.iterator();
         while (it.hasNext()) {
             l10.i(it.next());
         }
-        return i10 != l10.f15062d;
+        return i7 != l10.f15321d;
     }
 
     @Override // java.util.Set, java.util.Collection
     public final boolean retainAll(Collection collection) {
         boolean z;
-        Oe.k.e(collection, "elements");
-        L l10 = this.f15065b;
+        Qe.k.e(collection, "elements");
+        L l10 = this.f15324b;
         l10.getClass();
-        Object[] objArr = l10.f15060b;
-        int i10 = l10.f15062d;
-        long[] jArr = l10.f15059a;
+        Object[] objArr = l10.f15319b;
+        int i7 = l10.f15321d;
+        long[] jArr = l10.f15318a;
         int length = jArr.length - 2;
         if (length >= 0) {
-            int i11 = 0;
+            int i10 = 0;
             while (true) {
-                long j = jArr[i11];
+                long j = jArr[i10];
                 if ((((~j) << 7) & j & (-9187201950435737472L)) != -9187201950435737472L) {
-                    int i12 = 8 - ((~(i11 - length)) >>> 31);
-                    for (int i13 = 0; i13 < i12; i13++) {
+                    int i11 = 8 - ((~(i10 - length)) >>> 31);
+                    for (int i12 = 0; i12 < i11; i12++) {
                         if ((255 & j) < 128) {
-                            int i14 = (i11 << 3) + i13;
-                            if (!p370ze.l.k0(collection, objArr[i14])) {
-                                l10.m(i14);
+                            int i13 = (i10 << 3) + i12;
+                            if (!Be.m.t0(collection, objArr[i13])) {
+                                l10.m(i13);
                             }
                         }
                         j >>= 8;
                     }
                     z = false;
-                    if (i12 != 8) {
+                    if (i11 != 8) {
                         break;
                     }
                 } else {
                     z = false;
                 }
-                if (i11 == length) {
+                if (i10 == length) {
                     break;
                 }
-                i11++;
+                i10++;
             }
         } else {
             z = false;
         }
-        if (i10 != l10.f15062d) {
+        if (i7 != l10.f15321d) {
             return true;
         }
         return z;
@@ -150,21 +150,21 @@ public final class M implements Pe.f, Set, Pe.a {
 
     @Override // java.util.Set, java.util.Collection
     public final int size() {
-        return this.f15064a.f15062d;
+        return this.f15323a.f15321d;
     }
 
     @Override // java.util.Set, java.util.Collection
     public final Object[] toArray() {
-        return Oe.j.a(this);
+        return Qe.j.a(this);
     }
 
     public final String toString() {
-        return this.f15064a.toString();
+        return this.f15323a.toString();
     }
 
     @Override // java.util.Set, java.util.Collection
     public final Object[] toArray(Object[] objArr) {
-        Oe.k.e(objArr, "array");
-        return Oe.j.b(this, objArr);
+        Qe.k.e(objArr, "array");
+        return Qe.j.b(this, objArr);
     }
 }

@@ -1,61 +1,63 @@
 package com.remote.app.ui.fragment.screen.toolbar;
 
 import A0.s;
-import B9.H;
-import D9.C0374k0;
-import D9.Q0;
-import D9.Z1;
-import D9.a2;
-import D9.b2;
-import I7.g;
-import Ne.d;
+import Ae.g;
+import Ae.j;
+import D5.a;
+import E9.C0380c0;
+import E9.O0;
+import E9.W1;
+import E9.X1;
+import E9.Y1;
 import O8.A;
-import Oc.h;
-import Oe.k;
-import Oe.p;
-import Oe.w;
-import Ve.e;
-import Z4.b;
+import Qc.h;
+import Qc.i;
+import Qe.k;
+import Qe.p;
+import Qe.w;
+import Qf.d;
+import U3.f;
+import Xe.e;
+import Y9.r;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.LinearLayout;
-import androidx.lifecycle.AbstractC1213p;
-import androidx.lifecycle.InterfaceC1218v;
+import androidx.lifecycle.AbstractC1245p;
+import androidx.lifecycle.InterfaceC1250v;
 import androidx.lifecycle.S;
 import com.meizu.cloud.pushsdk.notification.model.AdvanceSetting;
 import com.netease.uuremote.R;
 import com.remote.app.ui.fragment.screen.toolbar.TimedShutdownFragment;
 import com.remote.widget.view.TimeRangePicker;
-import ef.D;
+import io.sentry.internal.debugmeta.c;
 import java.util.Arrays;
 import java.util.Locale;
-import p025ba.n;
-import p179m5.a;
-import p357ye.i;
+import p055da.o;
+import p104gf.D;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class TimedShutdownFragment extends ToolbarBaseFragment {
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public static final /* synthetic */ e[] f29370m;
-    public final g j = p223p4.g.i(this, a2.f4461i);
-    public final Object k = a.J(i.f48730c, new C0374k0(17, this, new H(22, this)));
+    public static final /* synthetic */ e[] f28586m;
+    public final c j = E.e.m(this, X1.f5361i);
+    public final Object k = f.I(j.f1684c, new C0380c0(18, this, new A9.c(23, this)));
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public Q0 f29371l = Q0.f4343a;
+    public O0 f28587l = O0.f5272a;
 
     static {
         p pVar = new p(TimedShutdownFragment.class, "binding", "getBinding()Lcom/remote/app/databinding/FragmentTimedShutdownBinding;", 0);
-        w.f11157a.getClass();
-        f29370m = new e[]{pVar};
+        w.f12327a.getClass();
+        f28586m = new e[]{pVar};
     }
 
-    public final void A(int i10) {
+    public final void A(int i7) {
         String string;
-        int iV = p277t5.a.v(i10, 5, 1439);
-        Integer numValueOf = Integer.valueOf(iV / 60);
-        Integer numValueOf2 = Integer.valueOf(iV % 60);
+        int iN = p321w7.c.n(i7, 5, 1439);
+        Integer numValueOf = Integer.valueOf(iN / 60);
+        Integer numValueOf2 = Integer.valueOf(iN % 60);
         int iIntValue = numValueOf.intValue();
         int iIntValue2 = numValueOf2.intValue();
         if (iIntValue2 == 0 && iIntValue == 0) {
@@ -67,242 +69,242 @@ public final class TimedShutdownFragment extends ToolbarBaseFragment {
             string = iIntValue == 0 ? getString(R.string.hint_shutdown_set_time_minute, Integer.valueOf(iIntValue2)) : getString(R.string.hint_shutdown_set_time_hour_minute, Integer.valueOf(iIntValue), Integer.valueOf(iIntValue2));
         }
         k.b(string);
-        w().k.setText(string);
+        v().k.setText(string);
     }
 
-    public final void B(Q0 q2) {
-        this.f29371l = q2;
-        int iOrdinal = q2.ordinal();
+    public final void B(O0 o5) {
+        this.f28587l = o5;
+        int iOrdinal = o5.ordinal();
         if (iOrdinal == 0) {
-            w().f10262i.setVisibility(0);
-            w().f10259f.setVisibility(8);
-            w().f10257d.setVisibility(0);
-            w().f10258e.setVisibility(8);
-            w().f10263l.setText(getString(R.string.toolbar_timed_shutdown));
-            w().f10256c.setText(getString(R.string.start));
-            int iV = p277t5.a.v(((Number) y().f14939n.getValue()).intValue(), 5, 1439);
-            Integer numValueOf = Integer.valueOf(iV / 60);
-            Integer numValueOf2 = Integer.valueOf(iV % 60);
-            w().f10262i.o(numValueOf.intValue(), numValueOf2.intValue());
+            v().f10340i.setVisibility(0);
+            v().f10337f.setVisibility(8);
+            v().f10335d.setVisibility(0);
+            v().f10336e.setVisibility(8);
+            v().f10341l.setText(getString(R.string.toolbar_timed_shutdown));
+            v().f10334c.setText(getString(R.string.start));
+            int iN = p321w7.c.n(((Number) y().f16184n.getValue()).intValue(), 5, 1439);
+            Integer numValueOf = Integer.valueOf(iN / 60);
+            Integer numValueOf2 = Integer.valueOf(iN % 60);
+            v().f10340i.o(numValueOf.intValue(), numValueOf2.intValue());
             return;
         }
         if (iOrdinal == 1) {
-            w().f10262i.setVisibility(8);
-            w().f10259f.setVisibility(0);
-            w().f10257d.setVisibility(0);
-            w().f10258e.setVisibility(0);
-            w().f10263l.setText(getString(R.string.toolbar_timed_shutdown));
-            w().f10256c.setText(getString(R.string.modify));
-            A(((Number) y().f14939n.getValue()).intValue());
-            z(((Number) y().f14942q.f37071a.getValue()).intValue());
+            v().f10340i.setVisibility(8);
+            v().f10337f.setVisibility(0);
+            v().f10335d.setVisibility(0);
+            v().f10336e.setVisibility(0);
+            v().f10341l.setText(getString(R.string.toolbar_timed_shutdown));
+            v().f10334c.setText(getString(R.string.modify));
+            A(((Number) y().f16184n.getValue()).intValue());
+            z(((Number) y().f16187q.f40419a.getValue()).intValue());
             return;
         }
         if (iOrdinal != 2) {
-            throw new K4.a();
+            throw new g();
         }
-        w().f10262i.setVisibility(0);
-        w().f10259f.setVisibility(8);
-        w().f10257d.setVisibility(8);
-        w().f10258e.setVisibility(8);
-        w().f10263l.setText(getString(R.string.toolbar_modify_timed_shutdown));
-        w().f10256c.setText(getString(R.string.modify));
-        int iV2 = p277t5.a.v(((Number) y().f14939n.getValue()).intValue(), 5, 1439);
-        Integer numValueOf3 = Integer.valueOf(iV2 / 60);
-        Integer numValueOf4 = Integer.valueOf(iV2 % 60);
-        w().f10262i.o(numValueOf3.intValue(), numValueOf4.intValue());
+        v().f10340i.setVisibility(0);
+        v().f10337f.setVisibility(8);
+        v().f10335d.setVisibility(8);
+        v().f10336e.setVisibility(8);
+        v().f10341l.setText(getString(R.string.toolbar_modify_timed_shutdown));
+        v().f10334c.setText(getString(R.string.modify));
+        int iN2 = p321w7.c.n(((Number) y().f16184n.getValue()).intValue(), 5, 1439);
+        Integer numValueOf3 = Integer.valueOf(iN2 / 60);
+        Integer numValueOf4 = Integer.valueOf(iN2 % 60);
+        v().f10340i.o(numValueOf3.intValue(), numValueOf4.intValue());
     }
 
     @Override // com.remote.provider.BlinkFragment
-    public final void l() {
+    public final void k() {
         int width;
-        super.l();
-        A aW = w();
-        if (r()) {
-            width = p179m5.e.E(16);
+        super.k();
+        A aV = v();
+        if (p()) {
+            width = a.D(16);
         } else {
             View view = getView();
             width = (int) ((view != null ? view.getWidth() : 0) * 0.05f);
         }
-        n.G(aW.f10260g, Integer.valueOf(width), null, Integer.valueOf(width), null, 10);
+        o.G(aV.f10338g, Integer.valueOf(width), null, Integer.valueOf(width), null, 10);
     }
 
     @Override // com.remote.provider.BlinkFragment, com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public final void onPause() {
         super.onPause();
-        if (this.f29371l == Q0.f4343a) {
-            D.F(S.i(requireActivity().f21919a), null, null, new b2(this, null, 7), 3);
+        if (this.f28587l == O0.f5272a) {
+            D.F(S.i(requireActivity().f21212a), null, null, new Y1(this, null, 7), 3);
         }
     }
 
     @Override // androidx.fragment.app.Fragment
     public final void onStart() {
         super.onStart();
-        new h(Oc.i.cloud_timer_feature_pageshow).a();
+        new h(i.cloud_timer_feature_pageshow).a();
     }
 
     @Override // com.remote.app.ui.fragment.screen.toolbar.ToolbarBaseFragment, com.remote.provider.BlinkFragment, com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public void onViewCreated(View view, Bundle bundle) {
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        LinearLayout linearLayout = w().f10254a;
+        LinearLayout linearLayout = v().f10332a;
         k.d(linearLayout, "getRoot(...)");
-        v(linearLayout);
-        n.r(w().f10255b, new s(15, this, b.j(this)));
-        final int i10 = 0;
-        n.r(w().f10256c, new d(this) { // from class: D9.Y1
+        t(linearLayout);
+        o.r(v().f10333b, new s(15, this, d.m(this)));
+        final int i7 = 0;
+        o.r(v().f10334c, new Pe.d(this) { // from class: E9.V1
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ TimedShutdownFragment f4429b;
+            public final /* synthetic */ TimedShutdownFragment f5348b;
 
             {
-                this.f4429b = this;
+                this.f5348b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
-                int i11 = i10;
-                p357ye.A a10 = p357ye.A.f48718a;
-                int i12 = 2;
-                Ce.d dVar = null;
-                TimedShutdownFragment timedShutdownFragment = this.f4429b;
+            @Override // Pe.d
+            public final Object f(Object obj) {
+                int i10 = i7;
+                Ae.C c10 = Ae.C.f1672a;
+                int i11 = 2;
+                Ee.e eVar = null;
+                TimedShutdownFragment timedShutdownFragment = this.f5348b;
                 View view2 = (View) obj;
-                switch (i11) {
+                switch (i10) {
                     case 0:
-                        Ve.e[] eVarArr = TimedShutdownFragment.f29370m;
-                        Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                        int iOrdinal = timedShutdownFragment.f29371l.ordinal();
+                        Xe.e[] eVarArr = TimedShutdownFragment.f28586m;
+                        Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                        int iOrdinal = timedShutdownFragment.f28587l.ordinal();
                         if (iOrdinal != 0) {
-                            int i13 = 1;
+                            int i12 = 1;
                             if (iOrdinal == 1) {
-                                timedShutdownFragment.B(Q0.f4345c);
+                                timedShutdownFragment.B(O0.f5274c);
                             } else {
                                 if (iOrdinal != 2) {
-                                    throw new K4.a();
+                                    throw new Ae.g();
                                 }
-                                AbstractC1213p lifecycle = timedShutdownFragment.getLifecycle();
-                                Oe.k.d(lifecycle, "<get-lifecycle>(...)");
-                                ef.D.F(androidx.lifecycle.S.i(lifecycle), null, null, new b2(timedShutdownFragment, dVar, i13), 3);
+                                AbstractC1245p lifecycle = timedShutdownFragment.getLifecycle();
+                                Qe.k.d(lifecycle, "<get-lifecycle>(...)");
+                                p104gf.D.F(androidx.lifecycle.S.i(lifecycle), null, null, new Y1(timedShutdownFragment, eVar, i12), 3);
                             }
                         } else {
-                            AbstractC1213p lifecycle2 = timedShutdownFragment.getLifecycle();
-                            Oe.k.d(lifecycle2, "<get-lifecycle>(...)");
-                            ef.D.F(androidx.lifecycle.S.i(lifecycle2), null, null, new b2(timedShutdownFragment, dVar, 0), 3);
+                            AbstractC1245p lifecycle2 = timedShutdownFragment.getLifecycle();
+                            Qe.k.d(lifecycle2, "<get-lifecycle>(...)");
+                            p104gf.D.F(androidx.lifecycle.S.i(lifecycle2), null, null, new Y1(timedShutdownFragment, eVar, 0), 3);
                         }
-                        return a10;
+                        return c10;
                     default:
-                        Ve.e[] eVarArr2 = TimedShutdownFragment.f29370m;
-                        Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                        AbstractC1213p lifecycle3 = timedShutdownFragment.getLifecycle();
-                        Oe.k.d(lifecycle3, "<get-lifecycle>(...)");
-                        ef.D.F(androidx.lifecycle.S.i(lifecycle3), null, null, new b2(timedShutdownFragment, dVar, i12), 3);
-                        return a10;
+                        Xe.e[] eVarArr2 = TimedShutdownFragment.f28586m;
+                        Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                        AbstractC1245p lifecycle3 = timedShutdownFragment.getLifecycle();
+                        Qe.k.d(lifecycle3, "<get-lifecycle>(...)");
+                        p104gf.D.F(androidx.lifecycle.S.i(lifecycle3), null, null, new Y1(timedShutdownFragment, eVar, i11), 3);
+                        return c10;
                 }
             }
         });
-        TimeRangePicker timeRangePicker = w().f10262i;
+        TimeRangePicker timeRangePicker = v().f10340i;
         timeRangePicker.p();
-        Ce.d dVar = null;
+        Ee.e eVar = null;
         timeRangePicker.setTimeColor(timeRangePicker.getResources().getColor(R.color.white, null));
         timeRangePicker.setLabelColor(timeRangePicker.getResources().getColor(R.color.white_alpha_70, null));
         timeRangePicker.setSelectionColor(timeRangePicker.getResources().getColor(R.color.white_alpha_10, null));
-        w().f10261h.setOnCheckedChangeListener(new Z1(0, this));
-        final int i11 = 1;
-        n.r(w().f10258e, new d(this) { // from class: D9.Y1
+        v().f10339h.setOnCheckedChangeListener(new W1(0, this));
+        final int i10 = 1;
+        o.r(v().f10336e, new Pe.d(this) { // from class: E9.V1
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ TimedShutdownFragment f4429b;
+            public final /* synthetic */ TimedShutdownFragment f5348b;
 
             {
-                this.f4429b = this;
+                this.f5348b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
-                int i12 = i11;
-                p357ye.A a10 = p357ye.A.f48718a;
-                int i13 = 2;
-                Ce.d dVar2 = null;
-                TimedShutdownFragment timedShutdownFragment = this.f4429b;
+            @Override // Pe.d
+            public final Object f(Object obj) {
+                int i11 = i10;
+                Ae.C c10 = Ae.C.f1672a;
+                int i12 = 2;
+                Ee.e eVar2 = null;
+                TimedShutdownFragment timedShutdownFragment = this.f5348b;
                 View view2 = (View) obj;
-                switch (i12) {
+                switch (i11) {
                     case 0:
-                        Ve.e[] eVarArr = TimedShutdownFragment.f29370m;
-                        Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                        int iOrdinal = timedShutdownFragment.f29371l.ordinal();
+                        Xe.e[] eVarArr = TimedShutdownFragment.f28586m;
+                        Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                        int iOrdinal = timedShutdownFragment.f28587l.ordinal();
                         if (iOrdinal != 0) {
-                            int i14 = 1;
+                            int i13 = 1;
                             if (iOrdinal == 1) {
-                                timedShutdownFragment.B(Q0.f4345c);
+                                timedShutdownFragment.B(O0.f5274c);
                             } else {
                                 if (iOrdinal != 2) {
-                                    throw new K4.a();
+                                    throw new Ae.g();
                                 }
-                                AbstractC1213p lifecycle = timedShutdownFragment.getLifecycle();
-                                Oe.k.d(lifecycle, "<get-lifecycle>(...)");
-                                ef.D.F(androidx.lifecycle.S.i(lifecycle), null, null, new b2(timedShutdownFragment, dVar2, i14), 3);
+                                AbstractC1245p lifecycle = timedShutdownFragment.getLifecycle();
+                                Qe.k.d(lifecycle, "<get-lifecycle>(...)");
+                                p104gf.D.F(androidx.lifecycle.S.i(lifecycle), null, null, new Y1(timedShutdownFragment, eVar2, i13), 3);
                             }
                         } else {
-                            AbstractC1213p lifecycle2 = timedShutdownFragment.getLifecycle();
-                            Oe.k.d(lifecycle2, "<get-lifecycle>(...)");
-                            ef.D.F(androidx.lifecycle.S.i(lifecycle2), null, null, new b2(timedShutdownFragment, dVar2, 0), 3);
+                            AbstractC1245p lifecycle2 = timedShutdownFragment.getLifecycle();
+                            Qe.k.d(lifecycle2, "<get-lifecycle>(...)");
+                            p104gf.D.F(androidx.lifecycle.S.i(lifecycle2), null, null, new Y1(timedShutdownFragment, eVar2, 0), 3);
                         }
-                        return a10;
+                        return c10;
                     default:
-                        Ve.e[] eVarArr2 = TimedShutdownFragment.f29370m;
-                        Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                        AbstractC1213p lifecycle3 = timedShutdownFragment.getLifecycle();
-                        Oe.k.d(lifecycle3, "<get-lifecycle>(...)");
-                        ef.D.F(androidx.lifecycle.S.i(lifecycle3), null, null, new b2(timedShutdownFragment, dVar2, i13), 3);
-                        return a10;
+                        Xe.e[] eVarArr2 = TimedShutdownFragment.f28586m;
+                        Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                        AbstractC1245p lifecycle3 = timedShutdownFragment.getLifecycle();
+                        Qe.k.d(lifecycle3, "<get-lifecycle>(...)");
+                        p104gf.D.F(androidx.lifecycle.S.i(lifecycle3), null, null, new Y1(timedShutdownFragment, eVar2, i12), 3);
+                        return c10;
                 }
             }
         });
         B(x());
-        InterfaceC1218v viewLifecycleOwner = getViewLifecycleOwner();
+        InterfaceC1250v viewLifecycleOwner = getViewLifecycleOwner();
         k.d(viewLifecycleOwner, "getViewLifecycleOwner(...)");
-        D.F(S.j(viewLifecycleOwner), null, null, new b2(this, dVar, 3), 3);
-        InterfaceC1218v viewLifecycleOwner2 = getViewLifecycleOwner();
+        D.F(S.j(viewLifecycleOwner), null, null, new Y1(this, eVar, 3), 3);
+        InterfaceC1250v viewLifecycleOwner2 = getViewLifecycleOwner();
         k.d(viewLifecycleOwner2, "getViewLifecycleOwner(...)");
-        D.F(S.j(viewLifecycleOwner2), null, null, new b2(this, dVar, 4), 3);
-        InterfaceC1218v viewLifecycleOwner3 = getViewLifecycleOwner();
+        D.F(S.j(viewLifecycleOwner2), null, null, new Y1(this, eVar, 4), 3);
+        InterfaceC1250v viewLifecycleOwner3 = getViewLifecycleOwner();
         k.d(viewLifecycleOwner3, "getViewLifecycleOwner(...)");
-        D.F(S.j(viewLifecycleOwner3), null, null, new b2(this, dVar, 5), 3);
-        InterfaceC1218v viewLifecycleOwner4 = getViewLifecycleOwner();
+        D.F(S.j(viewLifecycleOwner3), null, null, new Y1(this, eVar, 5), 3);
+        InterfaceC1250v viewLifecycleOwner4 = getViewLifecycleOwner();
         k.d(viewLifecycleOwner4, "getViewLifecycleOwner(...)");
-        D.F(S.j(viewLifecycleOwner4), null, null, new b2(this, dVar, 6), 3);
+        D.F(S.j(viewLifecycleOwner4), null, null, new Y1(this, eVar, 6), 3);
     }
 
     @Override // com.remote.app.ui.fragment.screen.toolbar.ToolbarBaseFragment
-    public final void t(boolean z) {
-        super.t(z);
-        if (k()) {
+    public final void q(boolean z) {
+        super.q(z);
+        if (j()) {
             return;
         }
         if (z) {
-            w().f10262i.setVisibleItemCount(5);
-            w().f10262i.getLayoutParams().height = p179m5.e.E(220);
+            v().f10340i.setVisibleItemCount(5);
+            v().f10340i.getLayoutParams().height = a.D(220);
         } else {
-            w().f10262i.setVisibleItemCount(3);
-            w().f10262i.getLayoutParams().height = p179m5.e.E(132);
+            v().f10340i.setVisibleItemCount(3);
+            v().f10340i.getLayoutParams().height = a.D(132);
         }
     }
 
-    public final A w() {
-        return (A) this.j.z(this, f29370m[0]);
+    public final A v() {
+        return (A) this.j.v(this, f28586m[0]);
     }
 
-    public final Q0 x() {
-        return ((Boolean) y().f14941p.f37071a.getValue()).booleanValue() ? Q0.f4344b : Q0.f4343a;
+    public final O0 x() {
+        return ((Boolean) y().f16186p.f40419a.getValue()).booleanValue() ? O0.f5273b : O0.f5272a;
     }
 
-    /* JADX WARN: Type inference failed for: r0v0, types: [java.lang.Object, ye.h] */
-    public final W9.s y() {
-        return (W9.s) this.k.getValue();
+    /* JADX WARN: Type inference failed for: r0v0, types: [Ae.i, java.lang.Object] */
+    public final r y() {
+        return (r) this.k.getValue();
     }
 
-    public final void z(int i10) {
-        int i11 = i10 / 3600;
-        int i12 = i10 % 3600;
-        w().j.setText(String.format(Locale.US, "%02d:%02d:%02d", Arrays.copyOf(new Object[]{Integer.valueOf(i11), Integer.valueOf(i12 / 60), Integer.valueOf(i12 % 60)}, 3)));
+    public final void z(int i7) {
+        int i10 = i7 / 3600;
+        int i11 = i7 % 3600;
+        v().j.setText(String.format(Locale.US, "%02d:%02d:%02d", Arrays.copyOf(new Object[]{Integer.valueOf(i10), Integer.valueOf(i11 / 60), Integer.valueOf(i11 % 60)}, 3)));
     }
 }

@@ -1,6 +1,6 @@
 .class public final Lf3/r;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -102,11 +102,11 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->f:LGf/l;
+    iget-object v0, p0, Landroidx/recyclerview/widget/RecyclerView;->f:LIf/l;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, LGf/l;->m()I
+    invoke-virtual {v0}, LIf/l;->m()I
 
     .line 4
     .line 5
@@ -125,11 +125,11 @@
 
     .line 10
     .line 11
-    iget-object v3, p0, Landroidx/recyclerview/widget/RecyclerView;->f:LGf/l;
+    iget-object v3, p0, Landroidx/recyclerview/widget/RecyclerView;->f:LIf/l;
 
     .line 12
     .line 13
-    invoke-virtual {v3, v2}, LGf/l;->l(I)Landroid/view/View;
+    invoke-virtual {v3, v2}, LIf/l;->l(I)Landroid/view/View;
 
     .line 14
     .line 15
@@ -417,15 +417,15 @@
     .line 42
     .line 43
     :cond_2
-    iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView;->S0:LC0/v;
+    iget-object p1, p1, Landroidx/recyclerview/widget/RecyclerView;->S0:LC0/x;
 
     .line 44
     .line 45
-    iput p2, p1, LC0/v;->b:I
+    iput p2, p1, LC0/x;->b:I
 
     .line 46
     .line 47
-    iput p3, p1, LC0/v;->c:I
+    iput p3, p1, LC0/x;->c:I
 
     .line 48
     .line 49
@@ -490,7 +490,7 @@
     move-result v9
 
     .line 26
-    iget-object v10, v8, Landroidx/recyclerview/widget/RecyclerView;->S0:LC0/v;
+    iget-object v10, v8, Landroidx/recyclerview/widget/RecyclerView;->S0:LC0/x;
 
     .line 27
     .line 28
@@ -498,12 +498,12 @@
 
     .line 29
     .line 30
-    invoke-virtual {v10, v8, v5}, LC0/v;->c(Landroidx/recyclerview/widget/RecyclerView;Z)V
+    invoke-virtual {v10, v8, v5}, LC0/x;->c(Landroidx/recyclerview/widget/RecyclerView;Z)V
 
     .line 31
     .line 32
     .line 33
-    iget v8, v10, LC0/v;->d:I
+    iget v8, v10, LC0/x;->d:I
 
     .line 34
     .line 35
@@ -567,11 +567,11 @@
 
     .line 61
     :cond_2
-    iget-object v11, v10, Landroidx/recyclerview/widget/RecyclerView;->S0:LC0/v;
+    iget-object v11, v10, Landroidx/recyclerview/widget/RecyclerView;->S0:LC0/x;
 
     .line 62
     .line 63
-    iget v12, v11, LC0/v;->b:I
+    iget v12, v11, LC0/x;->b:I
 
     .line 64
     .line 65
@@ -583,7 +583,7 @@
     move-result v12
 
     .line 69
-    iget v13, v11, LC0/v;->c:I
+    iget v13, v11, LC0/x;->c:I
 
     .line 70
     .line 71
@@ -602,7 +602,7 @@
 
     .line 77
     :goto_2
-    iget v14, v11, LC0/v;->d:I
+    iget v14, v11, LC0/x;->d:I
 
     .line 78
     .line 79
@@ -657,7 +657,7 @@
     .line 103
     .line 104
     :goto_3
-    iget-object v15, v11, LC0/v;->e:Ljava/lang/Object;
+    iget-object v15, v11, LC0/x;->e:Ljava/lang/Object;
 
     .line 105
     .line 106
@@ -899,11 +899,11 @@
 
     .line 214
     .line 215
-    iget-object v7, v5, Landroidx/recyclerview/widget/RecyclerView;->f:LGf/l;
+    iget-object v7, v5, Landroidx/recyclerview/widget/RecyclerView;->f:LIf/l;
 
     .line 216
     .line 217
-    invoke-virtual {v7}, LGf/l;->m()I
+    invoke-virtual {v7}, LIf/l;->m()I
 
     .line 218
     .line 219
@@ -971,19 +971,19 @@
     .line 251
     .line 252
     :cond_d
-    iget-object v7, v5, Landroidx/recyclerview/widget/RecyclerView;->S0:LC0/v;
+    iget-object v7, v5, Landroidx/recyclerview/widget/RecyclerView;->S0:LC0/x;
 
     .line 253
     .line 254
     const/4 v10, 0x1
 
     .line 255
-    invoke-virtual {v7, v5, v10}, LC0/v;->c(Landroidx/recyclerview/widget/RecyclerView;Z)V
+    invoke-virtual {v7, v5, v10}, LC0/x;->c(Landroidx/recyclerview/widget/RecyclerView;Z)V
 
     .line 256
     .line 257
     .line 258
-    iget v10, v7, LC0/v;->d:I
+    iget v10, v7, LC0/x;->d:I
 
     .line 259
     .line 260
@@ -1040,7 +1040,7 @@
 
     .line 282
     .line 283
-    invoke-virtual {v9}, Lf3/D;->c()I
+    invoke-virtual {v9}, Lf3/D;->a()I
 
     .line 284
     .line 285
@@ -1071,7 +1071,7 @@
 
     .line 297
     :goto_9
-    iget v8, v7, LC0/v;->d:I
+    iget v8, v7, LC0/x;->d:I
 
     .line 298
     .line 299
@@ -1083,7 +1083,7 @@
 
     .line 302
     .line 303
-    iget-object v8, v7, LC0/v;->e:Ljava/lang/Object;
+    iget-object v8, v7, LC0/x;->e:Ljava/lang/Object;
 
     .line 304
     .line 305

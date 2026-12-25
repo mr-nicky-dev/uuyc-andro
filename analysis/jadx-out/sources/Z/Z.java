@@ -1,17 +1,17 @@
 package Z;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Z {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final boolean f16316a;
+    public final boolean f16325a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Ne.f f16317b;
+    public final Pe.f f16326b;
 
-    public Z(boolean z, Ne.f fVar) {
-        this.f16316a = z;
-        this.f16317b = fVar;
+    public Z(boolean z, Pe.f fVar) {
+        this.f16325a = z;
+        this.f16326b = fVar;
     }
 }

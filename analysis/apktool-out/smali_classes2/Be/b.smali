@@ -1,209 +1,229 @@
 .class public final LBe/b;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LAe/t;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Ljava/util/Comparator;
-
-
-# static fields
-.field public static final b:LBe/b;
-
-.field public static final c:LBe/b;
+.implements Ljava/util/ListIterator;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic d:LBe/d;
 
 
 # direct methods
-.method static synthetic constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(LBe/d;I)V
+    .locals 3
 
     .line 1
-    new-instance v0, LBe/b;
+    iput-object p1, p0, LBe/b;->d:LBe/d;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    const/4 v0, 0x6
 
     .line 4
-    invoke-direct {v0, v1}, LBe/b;-><init>(I)V
+    invoke-direct {p0, v0, p1}, LAe/t;-><init>(ILjava/lang/Object;)V
 
     .line 5
     .line 6
     .line 7
-    sput-object v0, LBe/b;->b:LBe/b;
+    invoke-virtual {p1}, LBe/a;->a()I
 
     .line 8
     .line 9
-    new-instance v0, LBe/b;
-
     .line 10
+    move-result p1
+
     .line 11
-    const/4 v1, 0x1
+    if-ltz p2, :cond_0
 
     .line 12
-    invoke-direct {v0, v1}, LBe/b;-><init>(I)V
-
     .line 13
+    if-gt p2, p1, :cond_0
+
     .line 14
     .line 15
-    sput-object v0, LBe/b;->c:LBe/b;
+    iput p2, p0, LAe/t;->b:I
 
     .line 16
     .line 17
     return-void
-.end method
 
-.method public synthetic constructor <init>(I)V
-    .locals 0
+    .line 18
+    :cond_0
+    new-instance v0, Ljava/lang/IndexOutOfBoundsException;
 
-    .line 1
-    iput p1, p0, LBe/b;->a:I
+    .line 19
+    .line 20
+    const-string v1, "index: "
 
-    .line 2
-    .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 21
+    .line 22
+    const-string v2, ", size: "
 
-    .line 4
-    .line 5
-    .line 6
-    return-void
+    .line 23
+    .line 24
+    invoke-static {p2, p1, v1, v2}, LH/b;->c(IILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object p1
+
+    .line 28
+    invoke-direct {v0, p1}, Ljava/lang/IndexOutOfBoundsException;-><init>(Ljava/lang/String;)V
+
+    .line 29
+    .line 30
+    .line 31
+    throw v0
 .end method
 
 
 # virtual methods
-.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+.method public final add(Ljava/lang/Object;)V
     .locals 1
 
     .line 1
-    iget v0, p0, LBe/b;->a:I
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    const-string v0, "Operation is not supported for read-only collection"
 
     .line 4
     .line 5
-    .line 6
-    check-cast p1, Ljava/lang/Comparable;
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
 
+    .line 6
     .line 7
     .line 8
-    check-cast p2, Ljava/lang/Comparable;
+    throw p1
+.end method
 
+.method public final hasPrevious()Z
+    .locals 1
+
+    .line 1
+    iget v0, p0, LAe/t;->b:I
+
+    .line 2
+    .line 3
+    if-lez v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v0, 0x1
+
+    .line 6
+    return v0
+
+    .line 7
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 8
+    return v0
+.end method
+
+.method public final nextIndex()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, LAe/t;->b:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public final previous()Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, LBe/b;->hasPrevious()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_0
+
+    .line 6
+    .line 7
+    iget v0, p0, LAe/t;->b:I
+
+    .line 8
     .line 9
+    add-int/lit8 v0, v0, -0x1
+
     .line 10
-    const-string v0, "a"
-
     .line 11
-    .line 12
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iput v0, p0, LAe/t;->b:I
 
+    .line 12
     .line 13
+    iget-object v1, p0, LBe/b;->d:LBe/d;
+
     .line 14
     .line 15
-    const-string v0, "b"
+    invoke-interface {v1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     .line 16
     .line 17
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 18
+    move-result-object v0
+
     .line 19
+    return-object v0
+
     .line 20
-    invoke-interface {p2, p1}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
+    :cond_0
+    new-instance v0, Ljava/util/NoSuchElementException;
 
     .line 21
     .line 22
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
     .line 23
-    move-result p1
-
     .line 24
-    return p1
-
     .line 25
-    :pswitch_0
-    check-cast p1, Ljava/lang/Comparable;
-
-    .line 26
-    .line 27
-    check-cast p2, Ljava/lang/Comparable;
-
-    .line 28
-    .line 29
-    const-string v0, "a"
-
-    .line 30
-    .line 31
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 32
-    .line 33
-    .line 34
-    const-string v0, "b"
-
-    .line 35
-    .line 36
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 37
-    .line 38
-    .line 39
-    invoke-interface {p1, p2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
-
-    .line 40
-    .line 41
-    .line 42
-    move-result p1
-
-    .line 43
-    return p1
-
-    .line 44
-    nop
-
-    .line 45
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    throw v0
 .end method
 
-.method public final reversed()Ljava/util/Comparator;
+.method public final previousIndex()I
     .locals 1
 
     .line 1
-    iget v0, p0, LBe/b;->a:I
+    iget v0, p0, LAe/t;->b:I
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    add-int/lit8 v0, v0, -0x1
 
     .line 4
     .line 5
-    .line 6
-    sget-object v0, LBe/b;->b:LBe/b;
+    return v0
+.end method
 
+.method public final set(Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string v0, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
     .line 7
     .line 8
-    return-object v0
-
-    .line 9
-    :pswitch_0
-    sget-object v0, LBe/b;->c:LBe/b;
-
-    .line 10
-    .line 11
-    return-object v0
-
-    .line 12
-    nop
-
-    .line 13
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    throw p1
 .end method

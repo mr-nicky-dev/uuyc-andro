@@ -3,26 +3,26 @@ package N;
 import A0.AbstractC0055b;
 import android.opengl.EGLSurface;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final EGLSurface f9388a;
+    public final EGLSurface f9888a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f9389b;
+    public final int f9889b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final int f9390c;
+    public final int f9890c;
 
-    public c(EGLSurface eGLSurface, int i10, int i11) {
+    public c(EGLSurface eGLSurface, int i7, int i10) {
         if (eGLSurface == null) {
             throw new NullPointerException("Null eglSurface");
         }
-        this.f9388a = eGLSurface;
-        this.f9389b = i10;
-        this.f9390c = i11;
+        this.f9888a = eGLSurface;
+        this.f9889b = i7;
+        this.f9890c = i10;
     }
 
     public final boolean equals(Object obj) {
@@ -31,7 +31,7 @@ public final class c {
         }
         if (obj instanceof c) {
             c cVar = (c) obj;
-            if (this.f9388a.equals(cVar.f9388a) && this.f9389b == cVar.f9389b && this.f9390c == cVar.f9390c) {
+            if (this.f9888a.equals(cVar.f9888a) && this.f9889b == cVar.f9889b && this.f9890c == cVar.f9890c) {
                 return true;
             }
         }
@@ -39,15 +39,15 @@ public final class c {
     }
 
     public final int hashCode() {
-        return ((((this.f9388a.hashCode() ^ 1000003) * 1000003) ^ this.f9389b) * 1000003) ^ this.f9390c;
+        return ((((this.f9888a.hashCode() ^ 1000003) * 1000003) ^ this.f9889b) * 1000003) ^ this.f9890c;
     }
 
     public final String toString() {
         StringBuilder sb2 = new StringBuilder("OutputSurface{eglSurface=");
-        sb2.append(this.f9388a);
+        sb2.append(this.f9888a);
         sb2.append(", width=");
-        sb2.append(this.f9389b);
+        sb2.append(this.f9889b);
         sb2.append(", height=");
-        return AbstractC0055b.n(sb2, "}", this.f9390c);
+        return AbstractC0055b.n(sb2, "}", this.f9890c);
     }
 }

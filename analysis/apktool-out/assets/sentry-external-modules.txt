@@ -191,7 +191,7 @@ com.remote:kmp-androidx-palette-android:0.0.1-1.0.0
 com.remote:kmp-compose-resources-android:0.0.8-1.0.0
 com.remote:kmp-log-android:0.0.15-1.0.0
 com.remote:kmp-mmkv-android:0.0.9-1.0.0
-com.remote:streamer-jni-android:5.2.0.437714
+com.remote:streamer-jni-android:5.3.1.449272
 com.remote:uuyc-sign-android:0.0.5-1.0.0
 com.sensorsdata.analytics.android:SensorsAnalyticsSDK:6.8.5
 com.sensorsdata.analytics.android:advert:0.3.5

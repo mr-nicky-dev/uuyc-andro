@@ -4,48 +4,37 @@ import com.google.protobuf.B2;
 import java.io.IOException;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class d extends e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final h f38654a;
+    public final h f38946a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final c f38655b = new c();
+    public final c f38947b = new c();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final j8.c f38656c;
+    public final p281t8.b f38948c;
 
-    public d(h hVar, j8.c cVar) {
-        this.f38654a = hVar;
-        this.f38656c = cVar;
+    public d(h hVar, p281t8.b bVar) {
+        this.f38946a = hVar;
+        this.f38948c = bVar;
+    }
+
+    @Override // io.sentry.cache.tape.e
+    public final void D(int i7) {
+        this.f38946a.P(i7);
     }
 
     @Override // io.sentry.cache.tape.e
     public final void clear() throws IOException {
-        this.f38654a.clear();
+        this.f38946a.clear();
     }
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
     public final void close() throws IOException {
-        this.f38654a.close();
-    }
-
-    @Override // java.lang.Iterable
-    public final Iterator iterator() {
-        h hVar = this.f38654a;
-        hVar.getClass();
-        return new B2(this, new g(hVar));
-    }
-
-    @Override // io.sentry.cache.tape.e
-    public final int size() {
-        return this.f38654a.f38667d;
-    }
-
-    public final String toString() {
-        return "FileObjectQueue{queueFile=" + this.f38654a + '}';
+        this.f38946a.close();
     }
 
     /* JADX WARN: Failed to calculate best type for var: r12v1 ??
@@ -587,16 +576,27 @@ public final class d extends e {
         	... 5 more
         */
     @Override // io.sentry.cache.tape.e
-    public final void w(java.lang.Object r28) {
+    public final void h(java.lang.Object r28) {
         /*
             Method dump skipped, instruction units count: 423
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: io.sentry.cache.tape.d.w(java.lang.Object):void");
+        throw new UnsupportedOperationException("Method not decompiled: io.sentry.cache.tape.d.h(java.lang.Object):void");
+    }
+
+    @Override // java.lang.Iterable
+    public final Iterator iterator() {
+        h hVar = this.f38946a;
+        hVar.getClass();
+        return new B2(this, new g(hVar));
     }
 
     @Override // io.sentry.cache.tape.e
-    public final void x(int i10) {
-        this.f38654a.H(i10);
+    public final int size() {
+        return this.f38946a.f38959d;
+    }
+
+    public final String toString() {
+        return "FileObjectQueue{queueFile=" + this.f38946a + '}';
     }
 }

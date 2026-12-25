@@ -1,48 +1,48 @@
 package com.github.panpf.zoomimage.compose.zoom;
 
-import Oe.k;
+import Qe.k;
 import S0.o;
 import p038c6.d;
 import p038c6.s;
-import p236q1.AbstractC2278a0;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class MouseZoomElement extends AbstractC2278a0 {
+public final class MouseZoomElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final s f23439b;
+    public final s f22669b;
 
     public MouseZoomElement(s sVar) {
-        this.f23439b = sVar;
+        this.f22669b = sVar;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        return new d(this.f23439b);
+        return new d(this.f22669b);
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof MouseZoomElement) && k.a(this.f23439b, ((MouseZoomElement) obj).f23439b);
+        return (obj instanceof MouseZoomElement) && k.a(this.f22669b, ((MouseZoomElement) obj).f22669b);
     }
 
     public final int hashCode() {
-        return this.f23439b.hashCode();
+        return this.f22669b.hashCode();
     }
 
     public final String toString() {
-        return "MouseZoomElement(zoomable=" + this.f23439b + ")";
+        return "MouseZoomElement(zoomable=" + this.f22669b + ")";
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
         d dVar = (d) oVar;
         k.e(dVar, "node");
-        dVar.f22373q = this.f23439b;
-        dVar.f22375s.U0();
-        dVar.f22376t.U0();
+        dVar.f21659q = this.f22669b;
+        dVar.f21661s.U0();
+        dVar.f21662t.U0();
     }
 }

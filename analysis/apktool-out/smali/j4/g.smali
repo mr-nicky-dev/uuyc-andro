@@ -1,67 +1,88 @@
 .class public final Lj4/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lg4/k;
-
-
-# instance fields
-.field public final a:Lg4/q;
-
-.field public final b:Lt4/p;
-
-
-# direct methods
-.method public constructor <init>(Lg4/q;Lt4/p;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lj4/g;->a:Lg4/q;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lj4/g;->b:Lt4/p;
-
-    .line 7
-    .line 8
-    return-void
-.end method
+.implements Lg4/j;
 
 
 # virtual methods
-.method public final a(LCe/d;)Ljava/lang/Object;
-    .locals 2
+.method public final a(Li4/f;Lt4/o;)Lg4/k;
+    .locals 4
 
     .line 1
-    new-instance v0, Lgg/d;
+    iget-object v0, p1, Li4/f;->a:Lg4/q;
 
     .line 2
     .line 3
-    const/4 v1, 0x4
+    invoke-interface {v0}, Lg4/q;->d0()LWf/l;
 
     .line 4
-    invoke-direct {v0, v1, p0}, Lgg/d;-><init>(ILjava/lang/Object;)V
-
     .line 5
     .line 6
+    move-result-object v0
+
     .line 7
-    check-cast p1, LEe/c;
+    sget-object v1, Lj4/f;->b:LWf/m;
 
     .line 8
     .line 9
-    invoke-static {v0, p1}, Lef/D;->L(LNe/a;LEe/c;)Ljava/lang/Object;
+    const-wide/16 v2, 0x0
 
     .line 10
     .line 11
-    .line 12
-    move-result-object p1
+    invoke-interface {v0, v2, v3, v1}, LWf/l;->S(JLWf/m;)Z
 
+    .line 12
     .line 13
+    .line 14
+    move-result v1
+
+    .line 15
+    if-nez v1, :cond_1
+
+    .line 16
+    .line 17
+    sget-object v1, Lj4/f;->a:LWf/m;
+
+    .line 18
+    .line 19
+    invoke-interface {v0, v2, v3, v1}, LWf/l;->S(JLWf/m;)Z
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v0
+
+    .line 23
+    if-eqz v0, :cond_0
+
+    .line 24
+    .line 25
+    goto :goto_0
+
+    .line 26
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 27
     return-object p1
+
+    .line 28
+    :cond_1
+    :goto_0
+    new-instance v0, Lj4/h;
+
+    .line 29
+    .line 30
+    iget-object p1, p1, Li4/f;->a:Lg4/q;
+
+    .line 31
+    .line 32
+    invoke-direct {v0, p1, p2}, Lj4/h;-><init>(Lg4/q;Lt4/o;)V
+
+    .line 33
+    .line 34
+    .line 35
+    return-object v0
 .end method

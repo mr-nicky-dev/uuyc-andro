@@ -3,15 +3,15 @@ package com.google.gson;
 import java.io.IOException;
 import java.io.StringWriter;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class m {
     public final String toString() {
         try {
             StringWriter stringWriter = new StringWriter();
-            p054d7.b bVar = new p054d7.b(stringWriter);
-            bVar.f32559e = true;
-            Y6.p pVar = Y6.s.f16076a;
+            p053d7.b bVar = new p053d7.b(stringWriter);
+            bVar.f31779e = true;
+            Y6.p pVar = Y6.s.f16075a;
             Y6.o.c(bVar, this);
             return stringWriter.toString();
         } catch (IOException e5) {

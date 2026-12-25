@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/view/ScrollRollerView;
 .super Landroid/widget/LinearLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -20,7 +20,7 @@
 
 .field public f:I
 
-.field public g:LQ9/F;
+.field public g:LS9/E;
 
 
 # direct methods
@@ -32,7 +32,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -42,7 +42,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-static {p0}, Lba/n;->l(Landroid/view/ViewGroup;)Landroid/view/LayoutInflater;
+    invoke-static {p0}, Lda/o;->l(Landroid/view/ViewGroup;)Landroid/view/LayoutInflater;
 
     .line 10
     .line 11
@@ -65,7 +65,7 @@
     .line 20
     .line 21
     .line 22
-    invoke-static {p0, p1}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p0, p1}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 23
     .line 24
@@ -109,7 +109,7 @@
     .line 42
     .line 43
     .line 44
-    invoke-static {p1}, Lm5/e;->P(I)Landroid/graphics/drawable/Drawable;
+    invoke-static {p1}, LD5/a;->W(I)Landroid/graphics/drawable/Drawable;
 
     .line 45
     .line 46
@@ -131,11 +131,11 @@
     .line 54
     .line 55
     .line 56
-    new-instance p1, LQ9/f;
+    new-instance p1, LS9/f;
 
     .line 57
     .line 58
-    invoke-direct {p1, v0, p0}, LQ9/f;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v0, p0}, LS9/f;-><init>(ILjava/lang/Object;)V
 
     .line 59
     .line 60
@@ -263,7 +263,7 @@
     .line 32
     .line 33
     .line 34
-    iget-object v0, p0, Lcom/remote/app/ui/view/ScrollRollerView;->g:LQ9/F;
+    iget-object v0, p0, Lcom/remote/app/ui/view/ScrollRollerView;->g:LS9/E;
 
     .line 35
     .line 36
@@ -271,7 +271,7 @@
 
     .line 37
     .line 38
-    new-instance v0, LOc/d;
+    new-instance v0, LQc/d;
 
     .line 39
     .line 40
@@ -283,12 +283,12 @@
 
     .line 43
     .line 44
-    invoke-direct {v0, v1, v2}, LOc/d;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2}, LQc/d;-><init>(Ljava/lang/String;I)V
 
     .line 45
     .line 46
     .line 47
-    invoke-virtual {v0}, LOc/l;->a()V
+    invoke-virtual {v0}, LQc/m;->a()V
 
     .line 48
     .line 49
@@ -305,22 +305,22 @@
     return-void
 .end method
 
-.method public final getRollerCallback()LQ9/F;
+.method public final getRollerCallback()LS9/E;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/ScrollRollerView;->g:LQ9/F;
+    iget-object v0, p0, Lcom/remote/app/ui/view/ScrollRollerView;->g:LS9/E;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final setRollerCallback(LQ9/F;)V
+.method public final setRollerCallback(LS9/E;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/view/ScrollRollerView;->g:LQ9/F;
+    iput-object p1, p0, Lcom/remote/app/ui/view/ScrollRollerView;->g:LS9/E;
 
     .line 2
     .line 3

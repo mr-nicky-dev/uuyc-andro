@@ -1,17 +1,17 @@
 package androidx.compose.ui.viewinterop;
 
-import B.AbstractC0111e;
-import F0.InterfaceC0441i;
-import M3.J;
+import Be.k;
+import Bg.C0158l;
+import Bg.x;
+import F0.InterfaceC0479i;
+import M3.u;
 import N1.c;
-import Q0.t;
-import Q0.u;
+import Q0.v;
 import Q1.b;
 import Q1.e;
 import Q1.f;
 import Q1.h;
 import Q1.i;
-import Q1.j;
 import S0.m;
 import S0.p;
 import X.G;
@@ -23,266 +23,264 @@ import android.view.ViewGroup;
 import android.view.ViewParent;
 import androidx.compose.ui.node.Owner;
 import androidx.compose.ui.semantics.AppendedSemanticsElement;
-import androidx.lifecycle.InterfaceC1218v;
+import androidx.lifecycle.InterfaceC1250v;
 import androidx.lifecycle.S;
 import com.netease.uuremote.R;
 import com.tencent.mm.opensdk.modelmsg.WXVideoFileObject;
-import ef.D;
 import java.util.LinkedHashMap;
 import k1.y;
-import p004a3.E;
-import p133j1.d;
-import p135j3.g;
+import p004a3.D;
+import p132j1.d;
+import p134j3.g;
 import p204o1.k0;
-import p236q1.AbstractC2284f;
-import p236q1.C2297t;
-import p236q1.H;
-import p236q1.n0;
-import p236q1.o0;
-import p250r1.F;
-import p250r1.Q0;
-import p306v2.InterfaceC2670q;
-import p306v2.Q;
-import p306v2.q0;
-import p306v2.r;
-import p306v2.t0;
-import p370ze.k;
+import p234q1.AbstractC2293f;
+import p234q1.C2306t;
+import p234q1.H;
+import p234q1.n0;
+import p234q1.o0;
+import p249r1.Q0;
+import p305v2.F;
+import p305v2.InterfaceC2642p;
+import p305v2.InterfaceC2643q;
+import p305v2.O;
+import p305v2.r0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class AndroidViewHolder extends ViewGroup implements InterfaceC2670q, InterfaceC0441i, n0, r {
+public class AndroidViewHolder extends ViewGroup implements InterfaceC2642p, InterfaceC0479i, n0, InterfaceC2643q {
     public static final /* synthetic */ int z = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final d f18618a;
+    public final d f19158a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final View f18619b;
+    public final View f19159b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Owner f18620c;
+    public final Owner f19160c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public Ne.a f18621d;
+    public Pe.a f19161d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public boolean f18622e;
+    public boolean f19162e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public Ne.a f18623f;
+    public Pe.a f19163f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public Ne.a f18624g;
+    public Pe.a f19164g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public p f18625h;
+    public p f19165h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public Ne.d f18626i;
+    public Pe.d f19166i;
     public c j;
-    public Ne.d k;
+    public Pe.d k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public InterfaceC1218v f18627l;
+    public InterfaceC1250v f19167l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public g f18628m;
+    public g f19168m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final int[] f18629n;
+    public final int[] f19169n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public long f18630o;
+    public long f19170o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public t0 f18631p;
+    public r0 f19171p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public final i f18632q;
+    public final h f19172q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public final i f18633r;
+    public final h f19173r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public Ne.d f18634s;
+    public Pe.d f19174s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public final int[] f18635t;
+    public final int[] f19175t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public int f18636u;
+    public int f19176u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public int f18637v;
+    public int f19177v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public final E f18638w;
+    public final D f19178w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public boolean f18639x;
+    public boolean f19179x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public final H f18640y;
+    public final H f19180y;
 
-    public AndroidViewHolder(Context context, androidx.compose.runtime.a aVar, int i10, d dVar, View view, Owner owner) {
+    public AndroidViewHolder(Context context, androidx.compose.runtime.a aVar, int i7, d dVar, View view, Owner owner) {
         super(context);
-        this.f18618a = dVar;
-        this.f18619b = view;
-        this.f18620c = owner;
-        LinkedHashMap linkedHashMap = Q0.f44363a;
+        this.f19158a = dVar;
+        this.f19159b = view;
+        this.f19160c = owner;
+        LinkedHashMap linkedHashMap = Q0.f44616a;
         setTag(R.id.androidx_compose_ui_view_composition_context, aVar);
-        int i11 = 0;
+        int i10 = 0;
         setSaveFromParentEnabled(false);
         addView(view);
         ViewFactoryHolder viewFactoryHolder = (ViewFactoryHolder) this;
-        Q.p(this, new Q1.a(viewFactoryHolder));
-        p306v2.H.m(this, this);
-        this.f18621d = h.f11525e;
-        this.f18623f = h.f11524d;
-        this.f18624g = h.f11523c;
-        m mVar = m.f12599b;
-        this.f18625h = mVar;
-        this.j = p179m5.d.a();
-        int i12 = 2;
-        this.f18629n = new int[2];
-        this.f18630o = 0L;
-        int i13 = 1;
-        this.f18632q = new i(viewFactoryHolder, i13);
-        this.f18633r = new i(viewFactoryHolder, i11);
-        this.f18635t = new int[2];
-        this.f18636u = Integer.MIN_VALUE;
-        this.f18637v = Integer.MIN_VALUE;
-        this.f18638w = new E();
+        O.p(this, new Q1.a(viewFactoryHolder));
+        F.m(this, this);
+        this.f19161d = Q1.g.f11542e;
+        this.f19163f = Q1.g.f11541d;
+        this.f19164g = Q1.g.f11540c;
+        m mVar = m.f12646b;
+        this.f19165h = mVar;
+        this.j = u.f();
+        int i11 = 2;
+        this.f19169n = new int[2];
+        this.f19170o = 0L;
+        int i12 = 1;
+        this.f19172q = new h(viewFactoryHolder, i12);
+        this.f19173r = new h(viewFactoryHolder, i10);
+        this.f19175t = new int[2];
+        this.f19176u = Integer.MIN_VALUE;
+        this.f19177v = Integer.MIN_VALUE;
+        this.f19178w = new D();
+        int i13 = 3;
         H h5 = new H(3);
-        h5.f43194n = viewFactoryHolder;
-        p pVarF = androidx.compose.ui.input.nestedscroll.a.a(mVar, j.f11529a, dVar).f(new AppendedSemanticsElement(true, b.f11505e));
+        h5.f43667n = viewFactoryHolder;
+        p pVarF = androidx.compose.ui.input.nestedscroll.a.a(mVar, i.f11546a, dVar).f(new AppendedSemanticsElement(true, b.f11526e));
         y yVar = new y();
-        yVar.f40045b = new Q1.d(viewFactoryHolder, i13);
-        Bc.h hVar = new Bc.h();
-        Bc.h hVar2 = yVar.f40046c;
+        yVar.f40162b = new Q1.d(viewFactoryHolder, i12);
+        Dc.h hVar = new Dc.h();
+        Dc.h hVar2 = yVar.f40163c;
         if (hVar2 != null) {
-            hVar2.f2843b = null;
+            hVar2.f4632b = null;
         }
-        yVar.f40046c = hVar;
-        hVar.f2843b = yVar;
+        yVar.f40163c = hVar;
+        hVar.f4632b = yVar;
         setOnRequestDisallowInterceptTouchEvent$ui_release(hVar);
-        p pVarD = androidx.compose.ui.layout.a.d(androidx.compose.ui.draw.a.a(pVarF.f(yVar), new f(viewFactoryHolder, h5, viewFactoryHolder)), new Q1.c(viewFactoryHolder, h5, i12));
-        h5.B0(this.f18625h.f(pVarD));
-        this.f18626i = new J(i13, h5, pVarD);
+        p pVarD = androidx.compose.ui.layout.a.d(androidx.compose.ui.draw.a.a(pVarF.f(yVar), new x(viewFactoryHolder, h5, viewFactoryHolder, i12)), new Q1.c(viewFactoryHolder, h5, i11));
+        h5.B0(this.f19165h.f(pVarD));
+        this.f19166i = new C0158l(i13, h5, pVarD);
         h5.x0(this.j);
-        this.k = new Q.d(i12, h5);
-        h5.f43178K = new Q1.c(viewFactoryHolder, h5, i11);
-        h5.f43179L = new Q1.d(viewFactoryHolder, i11);
+        this.k = new Bg.D(i13, h5);
+        h5.f43651K = new Q1.c(viewFactoryHolder, h5, i10);
+        h5.f43652L = new Q1.d(viewFactoryHolder, i10);
         h5.A0(new e(viewFactoryHolder, h5));
-        this.f18640y = h5;
+        this.f19180y = h5;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public final o0 getSnapshotObserver() {
         if (!isAttachedToWindow()) {
-            p190n1.a.b("Expected AndroidViewHolder to be attached when observing reads.");
+            p192n1.a.b("Expected AndroidViewHolder to be attached when observing reads.");
         }
-        return this.f18620c.getSnapshotObserver();
+        return this.f19160c.getSnapshotObserver();
     }
 
-    public static final int j(ViewFactoryHolder viewFactoryHolder, int i10, int i11, int i12) {
-        if (i12 >= 0 || i10 == i11) {
-            return View.MeasureSpec.makeMeasureSpec(p277t5.a.v(i12, i10, i11), WXVideoFileObject.FILE_SIZE_LIMIT);
+    public static final int j(ViewFactoryHolder viewFactoryHolder, int i7, int i10, int i11) {
+        if (i11 >= 0 || i7 == i10) {
+            return View.MeasureSpec.makeMeasureSpec(p321w7.c.n(i11, i7, i10), WXVideoFileObject.FILE_SIZE_LIMIT);
         }
-        if (i12 != -2 || i11 == Integer.MAX_VALUE) {
-            return (i12 != -1 || i11 == Integer.MAX_VALUE) ? View.MeasureSpec.makeMeasureSpec(0, 0) : View.MeasureSpec.makeMeasureSpec(i11, WXVideoFileObject.FILE_SIZE_LIMIT);
+        if (i11 != -2 || i10 == Integer.MAX_VALUE) {
+            return (i11 != -1 || i10 == Integer.MAX_VALUE) ? View.MeasureSpec.makeMeasureSpec(0, 0) : View.MeasureSpec.makeMeasureSpec(i10, WXVideoFileObject.FILE_SIZE_LIMIT);
         }
-        return View.MeasureSpec.makeMeasureSpec(i11, Integer.MIN_VALUE);
+        return View.MeasureSpec.makeMeasureSpec(i10, Integer.MIN_VALUE);
     }
 
-    public static p191n2.b k(p191n2.b bVar, int i10, int i11, int i12, int i13) {
-        int i14 = bVar.f42208a - i10;
+    public static p193n2.b k(p193n2.b bVar, int i7, int i10, int i11, int i12) {
+        int i13 = bVar.f42430a - i7;
+        if (i13 < 0) {
+            i13 = 0;
+        }
+        int i14 = bVar.f42431b - i10;
         if (i14 < 0) {
             i14 = 0;
         }
-        int i15 = bVar.f42209b - i11;
+        int i15 = bVar.f42432c - i11;
         if (i15 < 0) {
             i15 = 0;
         }
-        int i16 = bVar.f42210c - i12;
-        if (i16 < 0) {
-            i16 = 0;
-        }
-        int i17 = bVar.f42211d - i13;
-        return p191n2.b.c(i14, i15, i16, i17 >= 0 ? i17 : 0);
+        int i16 = bVar.f42433d - i12;
+        return p193n2.b.c(i13, i14, i15, i16 >= 0 ? i16 : 0);
     }
 
-    @Override // F0.InterfaceC0441i
+    @Override // F0.InterfaceC0479i
     public final void a() {
-        this.f18624g.invoke();
+        this.f19164g.invoke();
     }
 
-    @Override // F0.InterfaceC0441i
+    @Override // F0.InterfaceC0479i
     public final void b() {
-        this.f18623f.invoke();
+        this.f19163f.invoke();
         removeAllViewsInLayout();
     }
 
-    @Override // p306v2.InterfaceC2670q
-    public final void c(View view, int i10, int i11, int i12, int i13, int i14, int[] iArr) {
-        if (this.f18619b.isNestedScrollingEnabled()) {
-            float f10 = i10;
+    @Override // p305v2.InterfaceC2642p
+    public final void c(View view, int i7, int i10, int i11, int i12, int i13, int[] iArr) {
+        if (this.f19159b.isNestedScrollingEnabled()) {
+            float f10 = i7;
             float f11 = -1;
-            long jFloatToRawIntBits = (((long) Float.floatToRawIntBits(f10 * f11)) << 32) | (((long) Float.floatToRawIntBits(i11 * f11)) & 4294967295L);
-            long jFloatToRawIntBits2 = (((long) Float.floatToRawIntBits(i12 * f11)) << 32) | (((long) Float.floatToRawIntBits(i13 * f11)) & 4294967295L);
-            int i15 = i14 == 0 ? 1 : 2;
-            p133j1.g gVar = this.f18618a.f39347a;
-            p133j1.g gVar2 = null;
-            if (gVar != null && gVar.f12611n) {
-                gVar2 = (p133j1.g) AbstractC2284f.j(gVar);
+            long jFloatToRawIntBits = (((long) Float.floatToRawIntBits(f10 * f11)) << 32) | (((long) Float.floatToRawIntBits(i10 * f11)) & 4294967295L);
+            long jFloatToRawIntBits2 = (((long) Float.floatToRawIntBits(i11 * f11)) << 32) | (((long) Float.floatToRawIntBits(i12 * f11)) & 4294967295L);
+            int i14 = i13 == 0 ? 1 : 2;
+            p132j1.g gVar = this.f19158a.f39638a;
+            p132j1.g gVar2 = null;
+            if (gVar != null && gVar.f12658n) {
+                gVar2 = (p132j1.g) AbstractC2293f.j(gVar);
             }
-            p133j1.g gVar3 = gVar2;
-            long jZ0 = gVar3 != null ? gVar3.z0(jFloatToRawIntBits, jFloatToRawIntBits2, i15) : 0L;
-            iArr[0] = F.m(Float.intBitsToFloat((int) (jZ0 >> 32)));
-            iArr[1] = F.m(Float.intBitsToFloat((int) (jZ0 & 4294967295L)));
+            p132j1.g gVar3 = gVar2;
+            long jZ0 = gVar3 != null ? gVar3.z0(jFloatToRawIntBits, jFloatToRawIntBits2, i14) : 0L;
+            iArr[0] = p249r1.F.m(Float.intBitsToFloat((int) (jZ0 >> 32)));
+            iArr[1] = p249r1.F.m(Float.intBitsToFloat((int) (jZ0 & 4294967295L)));
         }
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final void d(View view, int i10, int i11, int i12, int i13, int i14) {
-        if (this.f18619b.isNestedScrollingEnabled()) {
+    @Override // p305v2.InterfaceC2641o
+    public final void d(View view, int i7, int i10, int i11, int i12, int i13) {
+        if (this.f19159b.isNestedScrollingEnabled()) {
             float f10 = -1;
-            long jFloatToRawIntBits = (((long) Float.floatToRawIntBits(i10 * f10)) << 32) | (((long) Float.floatToRawIntBits(i11 * f10)) & 4294967295L);
-            long jFloatToRawIntBits2 = (((long) Float.floatToRawIntBits(i12 * f10)) << 32) | (((long) Float.floatToRawIntBits(i13 * f10)) & 4294967295L);
-            int i15 = i14 == 0 ? 1 : 2;
-            p133j1.g gVar = this.f18618a.f39347a;
-            p133j1.g gVar2 = null;
-            if (gVar != null && gVar.f12611n) {
-                gVar2 = (p133j1.g) AbstractC2284f.j(gVar);
+            long jFloatToRawIntBits = (((long) Float.floatToRawIntBits(i7 * f10)) << 32) | (((long) Float.floatToRawIntBits(i10 * f10)) & 4294967295L);
+            long jFloatToRawIntBits2 = (((long) Float.floatToRawIntBits(i11 * f10)) << 32) | (((long) Float.floatToRawIntBits(i12 * f10)) & 4294967295L);
+            int i14 = i13 == 0 ? 1 : 2;
+            p132j1.g gVar = this.f19158a.f39638a;
+            p132j1.g gVar2 = null;
+            if (gVar != null && gVar.f12658n) {
+                gVar2 = (p132j1.g) AbstractC2293f.j(gVar);
             }
             if (gVar2 != null) {
-                gVar2.z0(jFloatToRawIntBits, jFloatToRawIntBits2, i15);
+                gVar2.z0(jFloatToRawIntBits, jFloatToRawIntBits2, i14);
             }
         }
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final boolean e(View view, View view2, int i10, int i11) {
-        return ((i10 & 2) == 0 && (i10 & 1) == 0) ? false : true;
+    @Override // p305v2.InterfaceC2641o
+    public final boolean e(View view, View view2, int i7, int i10) {
+        return ((i7 & 2) == 0 && (i7 & 1) == 0) ? false : true;
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final void f(View view, View view2, int i10, int i11) {
-        E e5 = this.f18638w;
-        if (i11 == 1) {
-            e5.f17037b = i10;
+    @Override // p305v2.InterfaceC2641o
+    public final void f(View view, View view2, int i7, int i10) {
+        D d9 = this.f19178w;
+        if (i10 == 1) {
+            d9.f17534b = i7;
         } else {
-            e5.f17036a = i10;
+            d9.f17533a = i7;
         }
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final void g(View view, int i10) {
-        E e5 = this.f18638w;
-        if (i10 == 1) {
-            e5.f17037b = 0;
+    @Override // p305v2.InterfaceC2641o
+    public final void g(View view, int i7) {
+        D d9 = this.f19178w;
+        if (i7 == 1) {
+            d9.f17534b = 0;
         } else {
-            e5.f17036a = 0;
+            d9.f17533a = 0;
         }
     }
 
@@ -291,10 +289,10 @@ public class AndroidViewHolder extends ViewGroup implements InterfaceC2670q, Int
         if (region == null) {
             return true;
         }
-        int[] iArr = this.f18635t;
+        int[] iArr = this.f19175t;
         getLocationInWindow(iArr);
-        int i10 = iArr[0];
-        region.op(i10, iArr[1], getWidth() + i10, getHeight() + iArr[1], Region.Op.DIFFERENCE);
+        int i7 = iArr[0];
+        region.op(i7, iArr[1], getWidth() + i7, getHeight() + iArr[1], Region.Op.DIFFERENCE);
         return true;
     }
 
@@ -308,153 +306,147 @@ public class AndroidViewHolder extends ViewGroup implements InterfaceC2670q, Int
     }
 
     public final View getInteropView() {
-        return this.f18619b;
+        return this.f19159b;
     }
 
     public final H getLayoutNode() {
-        return this.f18640y;
+        return this.f19180y;
     }
 
     @Override // android.view.View
     public ViewGroup.LayoutParams getLayoutParams() {
-        ViewGroup.LayoutParams layoutParams = this.f18619b.getLayoutParams();
+        ViewGroup.LayoutParams layoutParams = this.f19159b.getLayoutParams();
         return layoutParams == null ? new ViewGroup.LayoutParams(-1, -1) : layoutParams;
     }
 
-    public final InterfaceC1218v getLifecycleOwner() {
-        return this.f18627l;
+    public final InterfaceC1250v getLifecycleOwner() {
+        return this.f19167l;
     }
 
     public final p getModifier() {
-        return this.f18625h;
+        return this.f19165h;
     }
 
     @Override // android.view.ViewGroup
     public int getNestedScrollAxes() {
-        E e5 = this.f18638w;
-        return e5.f17037b | e5.f17036a;
+        D d9 = this.f19178w;
+        return d9.f17534b | d9.f17533a;
     }
 
-    public final Ne.d getOnDensityChanged$ui_release() {
+    public final Pe.d getOnDensityChanged$ui_release() {
         return this.k;
     }
 
-    public final Ne.d getOnModifierChanged$ui_release() {
-        return this.f18626i;
+    public final Pe.d getOnModifierChanged$ui_release() {
+        return this.f19166i;
     }
 
-    public final Ne.d getOnRequestDisallowInterceptTouchEvent$ui_release() {
-        return this.f18634s;
+    public final Pe.d getOnRequestDisallowInterceptTouchEvent$ui_release() {
+        return this.f19174s;
     }
 
-    public final Ne.a getRelease() {
-        return this.f18624g;
+    public final Pe.a getRelease() {
+        return this.f19164g;
     }
 
-    public final Ne.a getReset() {
-        return this.f18623f;
+    public final Pe.a getReset() {
+        return this.f19163f;
     }
 
     public final g getSavedStateRegistryOwner() {
-        return this.f18628m;
+        return this.f19168m;
     }
 
-    public final Ne.a getUpdate() {
-        return this.f18621d;
+    public final Pe.a getUpdate() {
+        return this.f19161d;
     }
 
     public final View getView() {
-        return this.f18619b;
+        return this.f19159b;
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final void h(View view, int i10, int i11, int[] iArr, int i12) {
-        if (this.f18619b.isNestedScrollingEnabled()) {
-            float f10 = i10;
+    @Override // p305v2.InterfaceC2641o
+    public final void h(View view, int i7, int i10, int[] iArr, int i11) {
+        if (this.f19159b.isNestedScrollingEnabled()) {
+            float f10 = i7;
             float f11 = -1;
-            long jFloatToRawIntBits = (((long) Float.floatToRawIntBits(f10 * f11)) << 32) | (((long) Float.floatToRawIntBits(i11 * f11)) & 4294967295L);
-            int i13 = i12 == 0 ? 1 : 2;
-            p133j1.g gVar = this.f18618a.f39347a;
-            p133j1.g gVar2 = null;
-            if (gVar != null && gVar.f12611n) {
-                gVar2 = (p133j1.g) AbstractC2284f.j(gVar);
+            long jFloatToRawIntBits = (((long) Float.floatToRawIntBits(f10 * f11)) << 32) | (((long) Float.floatToRawIntBits(i10 * f11)) & 4294967295L);
+            int i12 = i11 == 0 ? 1 : 2;
+            p132j1.g gVar = this.f19158a.f39638a;
+            p132j1.g gVar2 = null;
+            if (gVar != null && gVar.f12658n) {
+                gVar2 = (p132j1.g) AbstractC2293f.j(gVar);
             }
-            long jO = gVar2 != null ? gVar2.O(i13, jFloatToRawIntBits) : 0L;
-            iArr[0] = F.m(Float.intBitsToFloat((int) (jO >> 32)));
-            iArr[1] = F.m(Float.intBitsToFloat((int) (jO & 4294967295L)));
+            long jQ = gVar2 != null ? gVar2.Q(i12, jFloatToRawIntBits) : 0L;
+            iArr[0] = p249r1.F.m(Float.intBitsToFloat((int) (jQ >> 32)));
+            iArr[1] = p249r1.F.m(Float.intBitsToFloat((int) (jQ & 4294967295L)));
         }
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final ViewParent invalidateChildInParent(int[] iArr, Rect rect) {
         super.invalidateChildInParent(iArr, rect);
-        if (!this.f18639x) {
-            this.f18640y.O();
+        if (!this.f19179x) {
+            this.f19180y.O();
             return null;
         }
-        this.f18619b.postOnAnimation(new H9.o0(5, this.f18633r));
+        this.f19159b.postOnAnimation(new J9.r0(5, this.f19173r));
         return null;
     }
 
     @Override // android.view.View
     public final boolean isNestedScrollingEnabled() {
-        return this.f18619b.isNestedScrollingEnabled();
+        return this.f19159b.isNestedScrollingEnabled();
     }
 
-    public final t0 l(t0 t0Var) {
-        q0 q0Var = t0Var.f47671a;
-        p191n2.b bVarG = q0Var.g(-1);
-        p191n2.b bVar = p191n2.b.f42207e;
-        if (!bVarG.equals(bVar) || !q0Var.h(-9).equals(bVar) || q0Var.f() != null) {
-            C2297t c2297t = (C2297t) this.f18640y.f43173E.f36682d;
-            if (c2297t.f43423P.f12611n) {
-                long jB = mg.c.B(c2297t.Q(0L));
-                int i10 = (int) (jB >> 32);
+    public final r0 l(r0 r0Var) {
+        p305v2.o0 o0Var = r0Var.f47742a;
+        p193n2.b bVarG = o0Var.g(-1);
+        p193n2.b bVar = p193n2.b.f42429e;
+        if (!bVarG.equals(bVar) || !o0Var.h(-9).equals(bVar) || o0Var.f() != null) {
+            C2306t c2306t = (C2306t) this.f19180y.f43646E.f37932d;
+            if (c2306t.f43896P.f12658n) {
+                long jB = Qf.d.B(c2306t.R(0L));
+                int i7 = (int) (jB >> 32);
+                if (i7 < 0) {
+                    i7 = 0;
+                }
+                int i10 = (int) (jB & 4294967295L);
                 if (i10 < 0) {
                     i10 = 0;
                 }
-                int i11 = (int) (jB & 4294967295L);
-                if (i11 < 0) {
-                    i11 = 0;
+                long jK = k0.i(c2306t).k();
+                int i11 = (int) (jK >> 32);
+                int i12 = (int) (jK & 4294967295L);
+                long j = c2306t.f43017c;
+                long jB2 = Qf.d.B(c2306t.R((((long) Float.floatToRawIntBits((int) (j >> 32))) << 32) | (((long) Float.floatToRawIntBits((int) (j & 4294967295L))) & 4294967295L)));
+                int i13 = i11 - ((int) (jB2 >> 32));
+                if (i13 < 0) {
+                    i13 = 0;
                 }
-                long jL = k0.i(c2297t).l();
-                int i12 = (int) (jL >> 32);
-                int i13 = (int) (jL & 4294967295L);
-                long j = c2297t.f42619c;
-                long jB2 = mg.c.B(c2297t.Q((((long) Float.floatToRawIntBits((int) (j >> 32))) << 32) | (((long) Float.floatToRawIntBits((int) (j & 4294967295L))) & 4294967295L)));
-                int i14 = i12 - ((int) (jB2 >> 32));
-                if (i14 < 0) {
-                    i14 = 0;
-                }
-                int i15 = i13 - ((int) (4294967295L & jB2));
-                int i16 = i15 >= 0 ? i15 : 0;
-                if (i10 != 0 || i11 != 0 || i14 != 0 || i16 != 0) {
-                    return t0Var.f47671a.n(i10, i11, i14, i16);
+                int i14 = i12 - ((int) (4294967295L & jB2));
+                int i15 = i14 >= 0 ? i14 : 0;
+                if (i7 != 0 || i10 != 0 || i13 != 0 || i15 != 0) {
+                    return r0Var.f47742a.n(i7, i10, i13, i15);
                 }
             }
         }
-        return t0Var;
-    }
-
-    @Override // p306v2.r
-    public final t0 n(View view, t0 t0Var) {
-        this.f18631p = new t0(t0Var);
-        return l(t0Var);
+        return r0Var;
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        this.f18632q.invoke();
+        this.f19172q.invoke();
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final void onDescendantInvalidated(View view, View view2) {
         super.onDescendantInvalidated(view, view2);
-        if (!this.f18639x) {
-            this.f18640y.O();
+        if (!this.f19179x) {
+            this.f19180y.O();
         } else {
-            this.f18619b.postOnAnimation(new H9.o0(5, this.f18633r));
+            this.f19159b.postOnAnimation(new J9.r0(5, this.f19173r));
         }
     }
 
@@ -464,78 +456,78 @@ public class AndroidViewHolder extends ViewGroup implements InterfaceC2670q, Int
     /* JADX WARN: Code duplicated, block: B:8:0x0026  */
     @Override // android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
-        int i10;
+        int i7;
         super.onDetachedFromWindow();
-        u uVar = getSnapshotObserver().f43406a;
-        synchronized (uVar.f11486g) {
+        v vVar = getSnapshotObserver().f43879a;
+        synchronized (vVar.f11508g) {
             try {
-                H0.e eVar = uVar.f11485f;
-                int i11 = eVar.f6900c;
+                H0.e eVar = vVar.f11507f;
+                int i10 = eVar.f7375c;
+                int i11 = 0;
                 int i12 = 0;
-                int i13 = 0;
-                while (i12 < i11) {
-                    t tVar = (t) eVar.f6898a[i12];
-                    G g10 = (G) tVar.f11475f.k(this);
+                while (i11 < i10) {
+                    Q0.u uVar = (Q0.u) eVar.f7373a[i11];
+                    G g10 = (G) uVar.f11497f.k(this);
                     if (g10 == null) {
-                        i10 = i12;
+                        i7 = i11;
                     } else {
-                        Object[] objArr = g10.f15035b;
-                        int[] iArr = g10.f15036c;
-                        long[] jArr = g10.f15034a;
+                        Object[] objArr = g10.f15294b;
+                        int[] iArr = g10.f15295c;
+                        long[] jArr = g10.f15293a;
                         int length = jArr.length - 2;
                         if (length >= 0) {
-                            int i14 = 0;
+                            int i13 = 0;
                             while (true) {
-                                long j = jArr[i14];
-                                i10 = i12;
+                                long j = jArr[i13];
+                                i7 = i11;
                                 if ((((~j) << 7) & j & (-9187201950435737472L)) == -9187201950435737472L) {
-                                    if (i14 != length) {
+                                    if (i13 != length) {
                                         break;
                                         break;
                                     } else {
-                                        i14++;
-                                        i12 = i10;
+                                        i13++;
+                                        i11 = i7;
                                     }
                                 } else {
-                                    int i15 = 8;
-                                    int i16 = 8 - ((~(i14 - length)) >>> 31);
-                                    int i17 = 0;
-                                    while (i17 < i16) {
+                                    int i14 = 8;
+                                    int i15 = 8 - ((~(i13 - length)) >>> 31);
+                                    int i16 = 0;
+                                    while (i16 < i15) {
                                         if ((j & 255) < 128) {
-                                            int i18 = (i14 << 3) + i17;
-                                            Object obj = objArr[i18];
-                                            int i19 = iArr[i18];
-                                            tVar.d(this, obj);
+                                            int i17 = (i13 << 3) + i16;
+                                            Object obj = objArr[i17];
+                                            int i18 = iArr[i17];
+                                            uVar.d(this, obj);
                                         }
-                                        j >>= i15;
-                                        i17++;
-                                        i15 = i15;
+                                        j >>= i14;
+                                        i16++;
+                                        i14 = i14;
                                     }
-                                    if (i16 != i15) {
+                                    if (i15 != i14) {
                                         break;
                                     }
-                                    if (i14 != length) {
+                                    if (i13 != length) {
                                         break;
                                     }
-                                    i14++;
-                                    i12 = i10;
+                                    i13++;
+                                    i11 = i7;
                                 }
                             }
                         } else {
-                            i10 = i12;
+                            i7 = i11;
                         }
                     }
-                    if (!tVar.f11475f.j()) {
-                        i13++;
-                    } else if (i13 > 0) {
-                        Object[] objArr2 = eVar.f6898a;
-                        objArr2[i10 - i13] = objArr2[i10];
+                    if (!uVar.f11497f.j()) {
+                        i12++;
+                    } else if (i12 > 0) {
+                        Object[] objArr2 = eVar.f7373a;
+                        objArr2[i7 - i12] = objArr2[i7];
                     }
-                    i12 = i10 + 1;
+                    i11 = i7 + 1;
                 }
-                int i20 = i11 - i13;
-                k.V(i20, i11, null, eVar.f6898a);
-                eVar.f6900c = i20;
+                int i19 = i10 - i12;
+                k.g0(i19, i10, null, eVar.f7373a);
+                eVar.f7375c = i19;
             } catch (Throwable th) {
                 throw th;
             }
@@ -543,60 +535,60 @@ public class AndroidViewHolder extends ViewGroup implements InterfaceC2670q, Int
     }
 
     @Override // android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z2, int i10, int i11, int i12, int i13) {
-        this.f18619b.layout(0, 0, i12 - i10, i13 - i11);
+    public final void onLayout(boolean z2, int i7, int i10, int i11, int i12) {
+        this.f19159b.layout(0, 0, i11 - i7, i12 - i10);
     }
 
     @Override // android.view.View
-    public final void onMeasure(int i10, int i11) {
-        View view = this.f18619b;
+    public final void onMeasure(int i7, int i10) {
+        View view = this.f19159b;
         if (view.getParent() != this) {
-            setMeasuredDimension(View.MeasureSpec.getSize(i10), View.MeasureSpec.getSize(i11));
+            setMeasuredDimension(View.MeasureSpec.getSize(i7), View.MeasureSpec.getSize(i10));
             return;
         }
         if (view.getVisibility() == 8) {
             setMeasuredDimension(0, 0);
             return;
         }
-        view.measure(i10, i11);
+        view.measure(i7, i10);
         setMeasuredDimension(view.getMeasuredWidth(), view.getMeasuredHeight());
-        this.f18636u = i10;
-        this.f18637v = i11;
+        this.f19176u = i7;
+        this.f19177v = i10;
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final boolean onNestedFling(View view, float f10, float f11, boolean z2) {
-        if (!this.f18619b.isNestedScrollingEnabled()) {
+        if (!this.f19159b.isNestedScrollingEnabled()) {
             return false;
         }
-        D.F(this.f18618a.c(), null, null, new Q1.g(z2, this, AbstractC0111e.g(f10 * (-1.0f), f11 * (-1.0f)), null), 3);
+        p104gf.D.F(this.f19158a.c(), null, null, new f(z2, this, Y4.b.k(f10 * (-1.0f), f11 * (-1.0f)), null), 3);
         return false;
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final boolean onNestedPreFling(View view, float f10, float f11) {
-        if (!this.f18619b.isNestedScrollingEnabled()) {
+        if (!this.f19159b.isNestedScrollingEnabled()) {
             return false;
         }
-        D.F(this.f18618a.c(), null, null, new Ba.h(this, AbstractC0111e.g(f10 * (-1.0f), f11 * (-1.0f)), (Ce.d) null, 2), 3);
+        p104gf.D.F(this.f19158a.c(), null, null, new Bg.F(this, Y4.b.k(f10 * (-1.0f), f11 * (-1.0f)), (Ee.e) null, 3), 3);
         return false;
     }
 
     @Override // android.view.View
-    public final void onWindowVisibilityChanged(int i10) {
-        super.onWindowVisibilityChanged(i10);
+    public final void onWindowVisibilityChanged(int i7) {
+        super.onWindowVisibilityChanged(i7);
     }
 
-    @Override // p236q1.n0
-    public final boolean q() {
+    @Override // p234q1.n0
+    public final boolean r() {
         return isAttachedToWindow();
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final void requestDisallowInterceptTouchEvent(boolean z2) {
-        Ne.d dVar = this.f18634s;
+        Pe.d dVar = this.f19174s;
         if (dVar != null) {
-            dVar.e(Boolean.valueOf(z2));
+            dVar.f(Boolean.valueOf(z2));
         }
         super.requestDisallowInterceptTouchEvent(z2);
     }
@@ -604,65 +596,71 @@ public class AndroidViewHolder extends ViewGroup implements InterfaceC2670q, Int
     public final void setDensity(c cVar) {
         if (cVar != this.j) {
             this.j = cVar;
-            Ne.d dVar = this.k;
+            Pe.d dVar = this.k;
             if (dVar != null) {
-                dVar.e(cVar);
+                dVar.f(cVar);
             }
         }
     }
 
-    public final void setLifecycleOwner(InterfaceC1218v interfaceC1218v) {
-        if (interfaceC1218v != this.f18627l) {
-            this.f18627l = interfaceC1218v;
-            S.n(this, interfaceC1218v);
+    public final void setLifecycleOwner(InterfaceC1250v interfaceC1250v) {
+        if (interfaceC1250v != this.f19167l) {
+            this.f19167l = interfaceC1250v;
+            S.n(this, interfaceC1250v);
         }
     }
 
     public final void setModifier(p pVar) {
-        if (pVar != this.f18625h) {
-            this.f18625h = pVar;
-            Ne.d dVar = this.f18626i;
+        if (pVar != this.f19165h) {
+            this.f19165h = pVar;
+            Pe.d dVar = this.f19166i;
             if (dVar != null) {
-                dVar.e(pVar);
+                dVar.f(pVar);
             }
         }
     }
 
-    public final void setOnDensityChanged$ui_release(Ne.d dVar) {
+    public final void setOnDensityChanged$ui_release(Pe.d dVar) {
         this.k = dVar;
     }
 
-    public final void setOnModifierChanged$ui_release(Ne.d dVar) {
-        this.f18626i = dVar;
+    public final void setOnModifierChanged$ui_release(Pe.d dVar) {
+        this.f19166i = dVar;
     }
 
-    public final void setOnRequestDisallowInterceptTouchEvent$ui_release(Ne.d dVar) {
-        this.f18634s = dVar;
+    public final void setOnRequestDisallowInterceptTouchEvent$ui_release(Pe.d dVar) {
+        this.f19174s = dVar;
     }
 
-    public final void setRelease(Ne.a aVar) {
-        this.f18624g = aVar;
+    public final void setRelease(Pe.a aVar) {
+        this.f19164g = aVar;
     }
 
-    public final void setReset(Ne.a aVar) {
-        this.f18623f = aVar;
+    public final void setReset(Pe.a aVar) {
+        this.f19163f = aVar;
     }
 
     public final void setSavedStateRegistryOwner(g gVar) {
-        if (gVar != this.f18628m) {
-            this.f18628m = gVar;
-            p059de.e.a0(this, gVar);
+        if (gVar != this.f19168m) {
+            this.f19168m = gVar;
+            p179m5.c.D(this, gVar);
         }
     }
 
-    public final void setUpdate(Ne.a aVar) {
-        this.f18621d = aVar;
-        this.f18622e = true;
-        this.f18632q.invoke();
+    public final void setUpdate(Pe.a aVar) {
+        this.f19161d = aVar;
+        this.f19162e = true;
+        this.f19172q.invoke();
     }
 
     @Override // android.view.ViewGroup
     public final boolean shouldDelayChildPressedState() {
         return true;
+    }
+
+    @Override // p305v2.InterfaceC2643q
+    public final r0 u(View view, r0 r0Var) {
+        this.f19171p = new r0(r0Var);
+        return l(r0Var);
     }
 }

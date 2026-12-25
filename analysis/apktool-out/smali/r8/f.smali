@@ -1,6 +1,6 @@
 .class public final Lr8/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/android/replay/util/e;
@@ -139,92 +139,6 @@
 
 
 # virtual methods
-.method public A(I)I
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lr8/f;->b:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, LB1/W;
-
-    .line 4
-    .line 5
-    iget-object v0, v0, LB1/W;->b:LB1/z;
-
-    .line 6
-    .line 7
-    invoke-virtual {v0, p1}, LB1/z;->m(I)V
-
-    .line 8
-    .line 9
-    .line 10
-    iget-object v0, v0, LB1/z;->h:Ljava/util/ArrayList;
-
-    .line 11
-    .line 12
-    invoke-static {p1, v0}, LB1/s;->e(ILjava/util/List;)I
-
-    .line 13
-    .line 14
-    .line 15
-    move-result v1
-
-    .line 16
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    check-cast v0, LB1/B;
-
-    .line 21
-    .line 22
-    iget-object v0, v0, LB1/B;->a:LB1/a;
-
-    .line 23
-    .line 24
-    iget-object v0, v0, LB1/a;->d:LC1/m;
-
-    .line 25
-    .line 26
-    iget-object v0, v0, LC1/m;->f:Landroid/text/Layout;
-
-    .line 27
-    .line 28
-    sget-object v1, LC1/n;->a:LC1/l;
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, p1}, Landroid/text/Layout;->getEllipsisCount(I)I
-
-    .line 31
-    .line 32
-    .line 33
-    move-result p1
-
-    .line 34
-    if-lez p1, :cond_0
-
-    .line 35
-    .line 36
-    const/4 p1, 0x1
-
-    .line 37
-    return p1
-
-    .line 38
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 39
-    return p1
-.end method
-
 .method public a()V
     .locals 2
 
@@ -233,7 +147,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -242,7 +156,7 @@
 
     .line 7
     .line 8
-    check-cast v0, Lg3/b;
+    check-cast v0, Lg3/c;
 
     .line 9
     .line 10
@@ -253,7 +167,7 @@
 
     .line 12
     .line 13
-    iput v1, v0, Lg3/b;->e:I
+    iput v1, v0, Lg3/c;->e:I
 
     .line 14
     .line 15
@@ -273,7 +187,7 @@
 
     .line 2
     .line 3
-    check-cast v0, Lg3/b;
+    check-cast v0, Lg3/c;
 
     .line 4
     .line 5
@@ -281,7 +195,7 @@
 
     .line 6
     .line 7
-    iget-object v1, v0, Lg3/b;->h:Ljava/lang/Object;
+    iget-object v1, v0, Lg3/c;->h:Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -289,7 +203,7 @@
 
     .line 10
     .line 11
-    iget-object v0, v0, Lg3/b;->g:Ljava/lang/Object;
+    iget-object v0, v0, Lg3/c;->g:Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -306,7 +220,7 @@
     .line 18
     .line 19
     .line 20
-    invoke-static {}, Lg3/b;->c()Z
+    invoke-static {}, Lg3/c;->c()Z
 
     .line 21
     .line 22
@@ -435,7 +349,7 @@
     move-result-object v0
 
     .line 81
-    invoke-static {v0}, Li1/c;->O(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->I(Ljava/lang/String;)V
 
     .line 82
     .line 83
@@ -450,7 +364,42 @@
     return-object v0
 .end method
 
-.method public d()V
+.method public d(I)I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lr8/f;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, LB1/V;
+
+    .line 4
+    .line 5
+    iget-object v0, v0, LB1/V;->b:LB1/z;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, p1}, LB1/z;->f(I)F
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p1
+
+    .line 11
+    invoke-static {p1}, LSe/b;->r(F)I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result p1
+
+    .line 15
+    return p1
+.end method
+
+.method public e()V
     .locals 22
 
     .line 1
@@ -470,7 +419,7 @@
 
     .line 8
     .line 9
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -479,7 +428,7 @@
 
     .line 13
     .line 14
-    check-cast v0, Lg3/b;
+    check-cast v0, Lg3/c;
 
     .line 15
     .line 16
@@ -487,11 +436,11 @@
 
     .line 17
     .line 18
-    new-instance v0, Lg3/b;
+    new-instance v0, Lg3/c;
 
     .line 19
     .line 20
-    invoke-direct {v0}, Lg3/b;-><init>()V
+    invoke-direct {v0}, Lg3/c;-><init>()V
 
     .line 21
     .line 22
@@ -508,11 +457,11 @@
     move-object v2, v0
 
     .line 28
-    check-cast v2, Lg3/b;
+    check-cast v2, Lg3/c;
 
     .line 29
     .line 30
-    invoke-static {}, LI7/g;->x()LI7/g;
+    invoke-static {}, LI7/g;->p()LI7/g;
 
     .line 31
     .line 32
@@ -558,7 +507,7 @@
     move-result-object v4
 
     .line 54
-    invoke-static {v4}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v4}, LF/h;->z(Ljava/lang/String;)V
 
     .line 55
     .line 56
@@ -665,7 +614,7 @@
     .line 100
     :cond_1
     :goto_0
-    iget-object v0, v2, Lg3/b;->g:Ljava/lang/Object;
+    iget-object v0, v2, Lg3/c;->g:Ljava/lang/Object;
 
     .line 101
     .line 102
@@ -676,7 +625,7 @@
 
     .line 104
     .line 105
-    iget-object v0, v2, Lg3/b;->h:Ljava/lang/Object;
+    iget-object v0, v2, Lg3/c;->h:Ljava/lang/Object;
 
     .line 106
     .line 107
@@ -687,7 +636,7 @@
 
     .line 109
     .line 110
-    iput-object v6, v2, Lg3/b;->f:Ljava/lang/Object;
+    iput-object v6, v2, Lg3/c;->f:Ljava/lang/Object;
 
     .line 111
     .line 112
@@ -753,7 +702,7 @@
     move-result-object v0
 
     .line 142
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 143
     .line 144
@@ -825,7 +774,7 @@
     .line 177
     .line 178
     .line 179
-    iget-object v8, v2, Lg3/b;->j:Ljava/lang/Object;
+    iget-object v8, v2, Lg3/c;->j:Ljava/lang/Object;
 
     .line 180
     .line 181
@@ -847,7 +796,7 @@
     .line 189
     .line 190
     .line 191
-    iget-object v9, v2, Lg3/b;->c:Ljava/lang/String;
+    iget-object v9, v2, Lg3/c;->c:Ljava/lang/String;
 
     .line 192
     .line 193
@@ -864,7 +813,7 @@
     move-result-object v7
 
     .line 200
-    invoke-static {v7}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v7}, LF/h;->z(Ljava/lang/String;)V
 
     .line 201
     .line 202
@@ -901,7 +850,7 @@
 
     .line 219
     .line 220
-    iget-object v5, v2, Lg3/b;->j:Ljava/lang/Object;
+    iget-object v5, v2, Lg3/c;->j:Ljava/lang/Object;
 
     .line 221
     .line 222
@@ -949,13 +898,13 @@
     move-result-object v0
 
     .line 243
-    invoke-static {v0}, Li1/c;->O(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->I(Ljava/lang/String;)V
 
     .line 244
     .line 245
     .line 246
     :goto_2
-    iget-object v0, v2, Lg3/b;->f:Ljava/lang/Object;
+    iget-object v0, v2, Lg3/c;->f:Ljava/lang/Object;
 
     .line 247
     .line 248
@@ -980,7 +929,7 @@
     .line 257
     .line 258
     .line 259
-    iget-object v2, v2, Lg3/b;->f:Ljava/lang/Object;
+    iget-object v2, v2, Lg3/c;->f:Ljava/lang/Object;
 
     .line 260
     .line 261
@@ -1001,7 +950,7 @@
     move-result-object v0
 
     .line 270
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 271
     .line 272
@@ -1040,7 +989,7 @@
     move-result-object v0
 
     .line 291
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 292
     .line 293
@@ -1079,7 +1028,7 @@
     move-result-object v0
 
     .line 312
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 313
     .line 314
@@ -1089,7 +1038,7 @@
 
     .line 316
     .line 317
-    check-cast v0, Lg3/b;
+    check-cast v0, Lg3/c;
 
     .line 318
     .line 319
@@ -1106,7 +1055,7 @@
     .line 324
     .line 325
     .line 326
-    iget v3, v0, Lg3/b;->e:I
+    iget v3, v0, Lg3/c;->e:I
 
     .line 327
     .line 328
@@ -1123,12 +1072,12 @@
     move-result-object v2
 
     .line 335
-    invoke-static {v2}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v2}, LF/h;->z(Ljava/lang/String;)V
 
     .line 336
     .line 337
     .line 338
-    iget-object v2, v0, Lg3/b;->f:Ljava/lang/Object;
+    iget-object v2, v0, Lg3/c;->f:Ljava/lang/Object;
 
     .line 339
     .line 340
@@ -1167,7 +1116,7 @@
 
     .line 355
     .line 356
-    iget-object v2, v0, Lg3/b;->f:Ljava/lang/Object;
+    iget-object v2, v0, Lg3/c;->f:Ljava/lang/Object;
 
     .line 357
     .line 358
@@ -1183,12 +1132,12 @@
     move-result v2
 
     .line 364
-    iput-boolean v2, v0, Lg3/b;->a:Z
+    iput-boolean v2, v0, Lg3/c;->a:Z
 
     .line 365
     .line 366
     :cond_4
-    iget-object v2, v0, Lg3/b;->f:Ljava/lang/Object;
+    iget-object v2, v0, Lg3/c;->f:Ljava/lang/Object;
 
     .line 367
     .line 368
@@ -1212,7 +1161,7 @@
 
     .line 377
     .line 378
-    iget-object v2, v0, Lg3/b;->f:Ljava/lang/Object;
+    iget-object v2, v0, Lg3/c;->f:Ljava/lang/Object;
 
     .line 379
     .line 380
@@ -1228,12 +1177,12 @@
     move-result v2
 
     .line 386
-    iput-boolean v2, v0, Lg3/b;->b:Z
+    iput-boolean v2, v0, Lg3/c;->b:Z
 
     .line 387
     .line 388
     :cond_5
-    iget-object v2, v0, Lg3/b;->f:Ljava/lang/Object;
+    iget-object v2, v0, Lg3/c;->f:Ljava/lang/Object;
 
     .line 389
     .line 390
@@ -1257,7 +1206,7 @@
 
     .line 399
     .line 400
-    iget-object v2, v0, Lg3/b;->f:Ljava/lang/Object;
+    iget-object v2, v0, Lg3/c;->f:Ljava/lang/Object;
 
     .line 401
     .line 402
@@ -1273,12 +1222,12 @@
     move-result-object v2
 
     .line 408
-    iput-object v2, v0, Lg3/b;->c:Ljava/lang/String;
+    iput-object v2, v0, Lg3/c;->c:Ljava/lang/String;
 
     .line 409
     .line 410
     :cond_6
-    iget-object v2, v0, Lg3/b;->f:Ljava/lang/Object;
+    iget-object v2, v0, Lg3/c;->f:Ljava/lang/Object;
 
     .line 411
     .line 412
@@ -1305,7 +1254,7 @@
 
     .line 422
     .line 423
-    iget-object v2, v0, Lg3/b;->f:Ljava/lang/Object;
+    iget-object v2, v0, Lg3/c;->f:Ljava/lang/Object;
 
     .line 424
     .line 425
@@ -1345,7 +1294,7 @@
     move-result-object v6
 
     .line 443
-    invoke-static {v6}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v6}, LF/h;->z(Ljava/lang/String;)V
 
     .line 444
     .line 445
@@ -1412,7 +1361,7 @@
     move-result-object v4
 
     .line 478
-    invoke-static {v4}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v4}, LF/h;->z(Ljava/lang/String;)V
 
     .line 479
     .line 480
@@ -1511,7 +1460,7 @@
     move-result-object v10
 
     .line 529
-    invoke-static {v10}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v10}, LF/h;->z(Ljava/lang/String;)V
 
     .line 530
     .line 531
@@ -1560,7 +1509,7 @@
     move-result-object v6
 
     .line 554
-    iput-object v6, v0, Lg3/b;->i:Ljava/lang/Object;
+    iput-object v6, v0, Lg3/c;->i:Ljava/lang/Object;
 
     .line 555
     .line 556
@@ -1580,7 +1529,7 @@
 
     .line 563
     .line 564
-    iget-object v7, v0, Lg3/b;->i:Ljava/lang/Object;
+    iget-object v7, v0, Lg3/c;->i:Ljava/lang/Object;
 
     .line 565
     .line 566
@@ -1609,7 +1558,7 @@
     .line 577
     .line 578
     .line 579
-    iput-object v6, v0, Lg3/b;->i:Ljava/lang/Object;
+    iput-object v6, v0, Lg3/c;->i:Ljava/lang/Object;
 
     .line 580
     .line 581
@@ -1617,7 +1566,7 @@
 
     .line 582
     :cond_8
-    iput-object v7, v0, Lg3/b;->i:Ljava/lang/Object;
+    iput-object v7, v0, Lg3/c;->i:Ljava/lang/Object;
 
     .line 583
     .line 584
@@ -1625,7 +1574,7 @@
 
     .line 585
     :cond_9
-    iget-object v4, v0, Lg3/b;->i:Ljava/lang/Object;
+    iget-object v4, v0, Lg3/c;->i:Ljava/lang/Object;
 
     .line 586
     .line 587
@@ -1669,7 +1618,7 @@
     move-result-object v2
 
     .line 607
-    iput-object v2, v0, Lg3/b;->i:Ljava/lang/Object;
+    iput-object v2, v0, Lg3/c;->i:Ljava/lang/Object;
 
     .line 608
     .line 609
@@ -1689,7 +1638,7 @@
 
     .line 616
     .line 617
-    iget-object v4, v0, Lg3/b;->i:Ljava/lang/Object;
+    iget-object v4, v0, Lg3/c;->i:Ljava/lang/Object;
 
     .line 618
     .line 619
@@ -1718,7 +1667,7 @@
     .line 630
     .line 631
     .line 632
-    iput-object v2, v0, Lg3/b;->i:Ljava/lang/Object;
+    iput-object v2, v0, Lg3/c;->i:Ljava/lang/Object;
 
     .line 633
     .line 634
@@ -1726,13 +1675,13 @@
 
     .line 635
     :cond_a
-    iput-object v7, v0, Lg3/b;->i:Ljava/lang/Object;
+    iput-object v7, v0, Lg3/c;->i:Ljava/lang/Object;
 
     .line 636
     .line 637
     :cond_b
     :goto_4
-    iget-object v2, v0, Lg3/b;->f:Ljava/lang/Object;
+    iget-object v2, v0, Lg3/c;->f:Ljava/lang/Object;
 
     .line 638
     .line 639
@@ -1756,7 +1705,7 @@
 
     .line 648
     .line 649
-    iget-object v2, v0, Lg3/b;->f:Ljava/lang/Object;
+    iget-object v2, v0, Lg3/c;->f:Ljava/lang/Object;
 
     .line 650
     .line 651
@@ -1873,7 +1822,7 @@
 
     .line 706
     .line 707
-    invoke-static {v9, v12, v6, v10, v11}, Lc0/c0;->i(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v9, v12, v6, v10, v11}, Lcom/meizu/cloud/pushsdk/handler/e;->i(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 708
     .line 709
@@ -1894,7 +1843,7 @@
     move-result-object v10
 
     .line 718
-    invoke-static {v10}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v10}, LF/h;->z(Ljava/lang/String;)V
 
     .line 719
     .line 720
@@ -2052,7 +2001,7 @@
     move-result-object v5
 
     .line 799
-    invoke-static {v5}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v5}, LF/h;->z(Ljava/lang/String;)V
 
     .line 800
     .line 801
@@ -2196,7 +2145,7 @@
     move-result-object v5
 
     .line 870
-    invoke-static {v5}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v5}, LF/h;->z(Ljava/lang/String;)V
 
     .line 871
     .line 872
@@ -2330,7 +2279,7 @@
     move-result-object v5
 
     .line 937
-    invoke-static {v5}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v5}, LF/h;->z(Ljava/lang/String;)V
 
     .line 938
     .line 939
@@ -2483,7 +2432,7 @@
     move-result-object v5
 
     .line 1013
-    invoke-static {v5}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v5}, LF/h;->z(Ljava/lang/String;)V
 
     .line 1014
     .line 1015
@@ -2644,7 +2593,7 @@
     move-result-object v5
 
     .line 1091
-    invoke-static {v5}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v5}, LF/h;->z(Ljava/lang/String;)V
 
     .line 1092
     .line 1093
@@ -2792,7 +2741,7 @@
     move-result-object v5
 
     .line 1164
-    invoke-static {v5}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v5}, LF/h;->z(Ljava/lang/String;)V
 
     .line 1165
     .line 1166
@@ -2841,7 +2790,7 @@
     .line 1186
     .line 1187
     :goto_8
-    iput-boolean v10, v0, Lg3/b;->d:Z
+    iput-boolean v10, v0, Lg3/c;->d:Z
 
     .line 1188
     .line 1189
@@ -2853,7 +2802,7 @@
 
     .line 1191
     .line 1192
-    invoke-static {v3}, Li1/c;->O(Ljava/lang/String;)V
+    invoke-static {v3}, LF/h;->I(Ljava/lang/String;)V
 
     .line 1193
     .line 1194
@@ -2895,7 +2844,7 @@
     .line 1207
     .line 1208
     .line 1209
-    iget-boolean v3, v0, Lg3/b;->a:Z
+    iget-boolean v3, v0, Lg3/c;->a:Z
 
     .line 1210
     .line 1211
@@ -2913,7 +2862,7 @@
     .line 1217
     .line 1218
     .line 1219
-    iget-boolean v3, v0, Lg3/b;->b:Z
+    iget-boolean v3, v0, Lg3/c;->b:Z
 
     .line 1220
     .line 1221
@@ -2927,7 +2876,7 @@
     .line 1225
     .line 1226
     .line 1227
-    iget-object v3, v0, Lg3/b;->c:Ljava/lang/String;
+    iget-object v3, v0, Lg3/c;->c:Ljava/lang/String;
 
     .line 1228
     .line 1229
@@ -2945,7 +2894,7 @@
     .line 1235
     .line 1236
     .line 1237
-    iget-object v3, v0, Lg3/b;->i:Ljava/lang/Object;
+    iget-object v3, v0, Lg3/c;->i:Ljava/lang/Object;
 
     .line 1238
     .line 1239
@@ -2967,7 +2916,7 @@
     .line 1247
     .line 1248
     .line 1249
-    iget-boolean v0, v0, Lg3/b;->d:Z
+    iget-boolean v0, v0, Lg3/c;->d:Z
 
     .line 1250
     .line 1251
@@ -2984,7 +2933,7 @@
     move-result-object v0
 
     .line 1258
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 1259
     .line 1260
@@ -3005,7 +2954,7 @@
 
     .line 1266
     .line 1267
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 1268
     .line 1269
@@ -3013,7 +2962,7 @@
     return-void
 .end method
 
-.method public e()V
+.method public f()V
     .locals 3
 
     .line 1
@@ -3021,7 +2970,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -3030,7 +2979,7 @@
 
     .line 7
     .line 8
-    check-cast v0, Lg3/b;
+    check-cast v0, Lg3/c;
 
     .line 9
     .line 10
@@ -3042,7 +2991,7 @@
 
     .line 13
     .line 14
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -3052,11 +3001,11 @@
 
     .line 18
     .line 19
-    check-cast v0, Lg3/b;
+    check-cast v0, Lg3/c;
 
     .line 20
     .line 21
-    invoke-virtual {v0}, Lg3/b;->b()V
+    invoke-virtual {v0}, Lg3/c;->b()V
     :try_end_0
     .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -3096,7 +3045,7 @@
     move-result-object v0
 
     .line 40
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 41
     .line 42
@@ -3105,42 +3054,7 @@
     return-void
 .end method
 
-.method public m(I)I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lr8/f;->b:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, LB1/W;
-
-    .line 4
-    .line 5
-    iget-object v0, v0, LB1/W;->b:LB1/z;
-
-    .line 6
-    .line 7
-    invoke-virtual {v0, p1}, LB1/z;->f(I)F
-
-    .line 8
-    .line 9
-    .line 10
-    move-result p1
-
-    .line 11
-    invoke-static {p1}, LQe/b;->y(F)I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result p1
-
-    .line 15
-    return p1
-.end method
-
-.method public n(II)F
+.method public h(II)F
     .locals 3
 
     .line 1
@@ -3148,14 +3062,14 @@
 
     .line 2
     .line 3
-    check-cast v0, LB1/W;
+    check-cast v0, LB1/V;
 
     .line 4
     .line 5
     const/4 v1, 0x1
 
     .line 6
-    invoke-virtual {v0, p2, v1}, LB1/W;->e(IZ)F
+    invoke-virtual {v0, p2, v1}, LB1/V;->e(IZ)F
 
     .line 7
     .line 8
@@ -3171,7 +3085,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {p0}, Lr8/f;->t()I
+    invoke-virtual {p0}, Lr8/f;->m()I
 
     .line 15
     .line 16
@@ -3183,7 +3097,7 @@
 
     .line 19
     .line 20
-    invoke-virtual {v0, p1}, LB1/W;->f(I)F
+    invoke-virtual {v0, p1}, LB1/V;->f(I)F
 
     .line 21
     .line 22
@@ -3198,7 +3112,7 @@
     return p2
 .end method
 
-.method public o(I)I
+.method public k(I)I
     .locals 1
 
     .line 1
@@ -3206,11 +3120,11 @@
 
     .line 2
     .line 3
-    check-cast v0, LB1/W;
+    check-cast v0, LB1/V;
 
     .line 4
     .line 5
-    iget-object v0, v0, LB1/W;->b:LB1/z;
+    iget-object v0, v0, LB1/V;->b:LB1/z;
 
     .line 6
     .line 7
@@ -3222,7 +3136,7 @@
     move-result p1
 
     .line 11
-    invoke-static {p1}, LQe/b;->y(F)I
+    invoke-static {p1}, LSe/b;->r(F)I
 
     .line 12
     .line 13
@@ -3233,7 +3147,7 @@
     return p1
 .end method
 
-.method public q(I)I
+.method public l(I)I
     .locals 1
 
     .line 1
@@ -3241,11 +3155,11 @@
 
     .line 2
     .line 3
-    check-cast v0, LB1/W;
+    check-cast v0, LB1/V;
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1}, LB1/W;->h(I)I
+    invoke-virtual {v0, p1}, LB1/V;->h(I)I
 
     .line 6
     .line 7
@@ -3256,7 +3170,7 @@
     return p1
 .end method
 
-.method public t()I
+.method public m()I
     .locals 1
 
     .line 1
@@ -3264,11 +3178,11 @@
 
     .line 2
     .line 3
-    check-cast v0, LB1/W;
+    check-cast v0, LB1/V;
 
     .line 4
     .line 5
-    iget-object v0, v0, LB1/W;->b:LB1/z;
+    iget-object v0, v0, LB1/V;->b:LB1/z;
 
     .line 6
     .line 7
@@ -3279,7 +3193,7 @@
     return v0
 .end method
 
-.method public v()Ljava/lang/Integer;
+.method public n()Ljava/lang/Integer;
     .locals 1
 
     .line 1
@@ -3289,7 +3203,7 @@
     return-object v0
 .end method
 
-.method public y(I)I
+.method public o(I)I
     .locals 2
 
     .line 1
@@ -3297,14 +3211,14 @@
 
     .line 2
     .line 3
-    check-cast v0, LB1/W;
+    check-cast v0, LB1/V;
 
     .line 4
     .line 5
     const/4 v1, 0x1
 
     .line 6
-    iget-object v0, v0, LB1/W;->b:LB1/z;
+    iget-object v0, v0, LB1/V;->b:LB1/z;
 
     .line 7
     .line 8
@@ -3316,5 +3230,91 @@
     move-result p1
 
     .line 12
+    return p1
+.end method
+
+.method public r(I)I
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lr8/f;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, LB1/V;
+
+    .line 4
+    .line 5
+    iget-object v0, v0, LB1/V;->b:LB1/z;
+
+    .line 6
+    .line 7
+    invoke-virtual {v0, p1}, LB1/z;->m(I)V
+
+    .line 8
+    .line 9
+    .line 10
+    iget-object v0, v0, LB1/z;->h:Ljava/util/ArrayList;
+
+    .line 11
+    .line 12
+    invoke-static {p1, v0}, LB1/s;->e(ILjava/util/List;)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v1
+
+    .line 16
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v0
+
+    .line 20
+    check-cast v0, LB1/B;
+
+    .line 21
+    .line 22
+    iget-object v0, v0, LB1/B;->a:LB1/a;
+
+    .line 23
+    .line 24
+    iget-object v0, v0, LB1/a;->d:LC1/m;
+
+    .line 25
+    .line 26
+    iget-object v0, v0, LC1/m;->f:Landroid/text/Layout;
+
+    .line 27
+    .line 28
+    sget-object v1, LC1/n;->a:LC1/l;
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, p1}, Landroid/text/Layout;->getEllipsisCount(I)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result p1
+
+    .line 34
+    if-lez p1, :cond_0
+
+    .line 35
+    .line 36
+    const/4 p1, 0x1
+
+    .line 37
+    return p1
+
+    .line 38
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 39
     return p1
 .end method

@@ -8,71 +8,71 @@ import android.os.Build;
 import android.os.Handler;
 import android.os.HandlerThread;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class l {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile Handler f32008a;
+    private static volatile Handler f31228a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static final Object f840a = new Object();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static volatile Handler f32009b;
+    private static volatile Handler f31229b;
 
     public static Handler a() {
-        if (f32009b == null) {
+        if (f31229b == null) {
             synchronized (f840a) {
                 try {
-                    if (f32009b == null) {
+                    if (f31229b == null) {
                         HandlerThread handlerThread = new HandlerThread("receiver_task");
                         handlerThread.start();
-                        f32009b = new Handler(handlerThread.getLooper());
+                        f31229b = new Handler(handlerThread.getLooper());
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f32009b;
+        return f31229b;
     }
 
     private static Handler b() {
-        if (f32008a == null) {
+        if (f31228a == null) {
             synchronized (l.class) {
                 try {
-                    if (f32008a == null) {
+                    if (f31228a == null) {
                         HandlerThread handlerThread = new HandlerThread("handle_receiver");
                         handlerThread.start();
-                        f32008a = new Handler(handlerThread.getLooper());
+                        f31228a = new Handler(handlerThread.getLooper());
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f32008a;
+        return f31228a;
     }
 
-    public static Intent a(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter, int i10) {
-        return a(context, broadcastReceiver, intentFilter, (String) null, i10);
+    public static Intent a(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter, int i7) {
+        return a(context, broadcastReceiver, intentFilter, (String) null, i7);
     }
 
-    public static Intent a(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter, String str, int i10) {
-        return a(context, broadcastReceiver, intentFilter, str, b(), i10);
+    public static Intent a(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter, String str, int i7) {
+        return a(context, broadcastReceiver, intentFilter, str, b(), i7);
     }
 
     public static Intent a(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter, String str, Handler handler) {
         return a(context, broadcastReceiver, intentFilter, str, handler, 2);
     }
 
-    public static Intent a(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter, String str, Handler handler, int i10) {
+    public static Intent a(Context context, BroadcastReceiver broadcastReceiver, IntentFilter intentFilter, String str, Handler handler, int i7) {
         if (context == null || broadcastReceiver == null || intentFilter == null) {
             return null;
         }
         if (Build.VERSION.SDK_INT >= 33) {
-            return context.registerReceiver(broadcastReceiver, intentFilter, str, handler, i10);
+            return context.registerReceiver(broadcastReceiver, intentFilter, str, handler, i7);
         }
         return context.registerReceiver(broadcastReceiver, intentFilter, str, handler);
     }

@@ -1,5 +1,5 @@
 {
-  "own_class_count": 746,
+  "own_class_count": 747,
   "own_packages": [
     [
       "com.remote.streamer",
@@ -11,7 +11,7 @@
     ],
     [
       "com.remote.app",
-      105
+      106
     ],
     [
       "com.remote.widget",
@@ -131,6 +131,7 @@
     "com.remote.app.ui.dialog.LicenseDialog",
     "com.remote.app.ui.dialog.MemberCampaignDialog",
     "com.remote.app.ui.dialog.ModifyShutdownTimeDialog",
+    "com.remote.app.ui.dialog.PocketMuMuGuideDialog",
     "com.remote.app.ui.dialog.PrivilegeGuideDialog",
     "com.remote.app.ui.dialog.ReceiveControlledRequestDialog",
     "com.remote.app.ui.dialog.RecentConnectionsBottomSheetDialog",

@@ -21,7 +21,7 @@ import java.net.URLEncoder;
 import java.util.HashSet;
 import java.util.concurrent.LinkedBlockingQueue;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class GaidUtils implements Runnable {
     private static final String KEY_GAID_CACHED = "gaid_cached";
@@ -32,7 +32,7 @@ public class GaidUtils implements Runnable {
     private static SharedPreferences sharedPreferences;
     private WeakReference<Context> mRef;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class AdvertisingInterface implements IInterface {
         private IBinder binder;
 
@@ -81,7 +81,7 @@ public class GaidUtils implements Runnable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface Callback {
         void done(String str);
     }
@@ -225,7 +225,7 @@ public class GaidUtils implements Runnable {
         return getCachedGaid();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class AdvertisingConnection implements ServiceConnection {
         private final LinkedBlockingQueue<IBinder> queue;
         boolean retrieved;

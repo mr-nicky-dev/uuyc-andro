@@ -1,6 +1,6 @@
 .class public Landroidx/recyclerview/widget/StaggeredGridLayoutManager;
 .super Lf3/L;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lf3/W;
@@ -730,7 +730,7 @@
 
     .line 32
     .line 33
-    sget-object v2, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v2, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 34
     .line 35
@@ -799,7 +799,7 @@
 
     .line 64
     .line 65
-    sget-object v1, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v1, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 66
     .line 67
@@ -1312,7 +1312,7 @@
     move-object v1, p1
 
     .line 29
-    invoke-static/range {v1 .. v7}, Lf3/o;->j(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;ZZ)I
+    invoke-static/range {v1 .. v7}, Lf3/o;->k(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;ZZ)I
 
     .line 30
     .line 31
@@ -5660,7 +5660,7 @@
     .line 35
     .line 36
     :cond_2
-    invoke-static {p2, v1, v0, v0, p3}, Ld4/i;->a(IIIIZ)Ld4/i;
+    invoke-static {p2, v1, v0, v0, p3}, LQ6/e;->a(IIIIZ)LQ6/e;
 
     .line 37
     .line 38
@@ -5668,7 +5668,7 @@
     move-result-object p1
 
     .line 40
-    invoke-virtual {p4, p1}, Lw2/f;->l(Ld4/i;)V
+    invoke-virtual {p4, p1}, Lw2/f;->l(LQ6/e;)V
 
     .line 41
     .line 42
@@ -5710,7 +5710,7 @@
     .line 57
     .line 58
     :cond_5
-    invoke-static {v0, v0, p2, v1, p3}, Ld4/i;->a(IIIIZ)Ld4/i;
+    invoke-static {v0, v0, p2, v1, p3}, LQ6/e;->a(IIIIZ)LQ6/e;
 
     .line 59
     .line 60
@@ -5718,7 +5718,7 @@
     move-result-object p1
 
     .line 62
-    invoke-virtual {p4, p1}, Lw2/f;->l(Ld4/i;)V
+    invoke-virtual {p4, p1}, Lw2/f;->l(LQ6/e;)V
 
     .line 63
     .line 64
@@ -6449,7 +6449,7 @@
     return-void
 .end method
 
-.method public final i(IILf3/X;LC0/v;)V
+.method public final i(IILf3/X;LC0/x;)V
     .locals 4
 
     .line 1
@@ -6687,7 +6687,7 @@
 
     .line 106
     .line 107
-    invoke-virtual {p4, p2, v1}, LC0/v;->a(II)V
+    invoke-virtual {p4, p2, v1}, LC0/x;->a(II)V
 
     .line 108
     .line 109
@@ -9291,7 +9291,7 @@
     move-object v1, p1
 
     .line 27
-    invoke-static/range {v1 .. v6}, Lf3/o;->i(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;Z)I
+    invoke-static/range {v1 .. v6}, Lf3/o;->j(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;Z)I
 
     .line 28
     .line 29
@@ -9775,7 +9775,7 @@
     move-object v1, p1
 
     .line 27
-    invoke-static/range {v1 .. v6}, Lf3/o;->k(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;Z)I
+    invoke-static/range {v1 .. v6}, Lf3/o;->l(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;Z)I
 
     .line 28
     .line 29
@@ -10077,7 +10077,7 @@
     move-object v1, p1
 
     .line 27
-    invoke-static/range {v1 .. v6}, Lf3/o;->i(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;Z)I
+    invoke-static/range {v1 .. v6}, Lf3/o;->j(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;Z)I
 
     .line 28
     .line 29
@@ -10483,7 +10483,7 @@
     move-object v1, p1
 
     .line 27
-    invoke-static/range {v1 .. v6}, Lf3/o;->k(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;Z)I
+    invoke-static/range {v1 .. v6}, Lf3/o;->l(Lf3/X;LH2/g;Landroid/view/View;Landroid/view/View;Lf3/L;Z)I
 
     .line 28
     .line 29

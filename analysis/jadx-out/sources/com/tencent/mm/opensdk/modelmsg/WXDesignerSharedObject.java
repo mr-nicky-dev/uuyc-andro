@@ -48,10 +48,10 @@ public class WXDesignerSharedObject implements WXMediaMessage.IMediaObject {
         this.url = bundle.getString("_wxwebpageobject_url");
     }
 
-    public WXDesignerSharedObject(String str, int i10, String str2, String str3) {
+    public WXDesignerSharedObject(String str, int i7, String str2, String str3) {
         this.url = str2;
         this.thumburl = str;
-        this.designerUIN = i10;
+        this.designerUIN = i7;
         this.designerName = str3;
     }
 }

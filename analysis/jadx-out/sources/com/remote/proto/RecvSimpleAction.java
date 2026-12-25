@@ -1,27 +1,27 @@
 package com.remote.proto;
 
-import p012ac.k;
-import p027bc.S6;
-import p027bc.U3;
-import p027bc.U6;
+import p044cc.k;
+import p057dc.S6;
+import p057dc.U3;
+import p057dc.U6;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class RecvSimpleAction extends k {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public S6 f29677c;
+    public S6 f28891c;
 
-    public /* synthetic */ RecvSimpleAction(int i10) {
+    public /* synthetic */ RecvSimpleAction(int i7) {
         this();
     }
 
-    @Override // p012ac.k
+    @Override // p044cc.k
     public void a(U3 u10) {
         super.a(u10);
-        U6 u11 = u10.f21086f;
+        U6 u11 = u10.f32310f;
         if (u11 != null) {
-            this.f29677c = u11.f21120d;
+            this.f28891c = u11.f32344d;
         }
     }
 

@@ -1,11 +1,11 @@
 package com.sensorsdata.analytics.android.sdk.advert;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface SAAdvertConstants {
     public static final String TAG = "SA.Advert";
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface EventName {
         public static final String APP_INTERACT = "$AppInteract";
         public static final String DEEPLINK_LAUNCH = "$AppDeeplinkLaunch";
@@ -14,7 +14,7 @@ public interface SAAdvertConstants {
         public static final String MATCH_RESULT = "$AppDeeplinkMatchedResult";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface Properties {
         public static final String CHANNEL_INFO = "$ad_deeplink_channel_info";
         public static final String DEEPLINK_OPTIONS = "$deeplink_options";

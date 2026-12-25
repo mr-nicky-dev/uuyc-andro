@@ -2,9 +2,9 @@ package androidx.constraintlayout.widget;
 
 import android.content.Context;
 import android.util.AttributeSet;
-import p076f2.c;
+import p078f2.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Group extends ConstraintHelper {
     public Group(Context context, AttributeSet attributeSet) {
@@ -19,8 +19,8 @@ public class Group extends ConstraintHelper {
     @Override // androidx.constraintlayout.widget.ConstraintHelper
     public final void k() {
         c cVar = (c) getLayoutParams();
-        cVar.f35065q0.S(0);
-        cVar.f35065q0.N(0);
+        cVar.f34120q0.S(0);
+        cVar.f34120q0.N(0);
     }
 
     @Override // androidx.constraintlayout.widget.ConstraintHelper, android.view.View
@@ -36,8 +36,8 @@ public class Group extends ConstraintHelper {
     }
 
     @Override // android.view.View
-    public void setVisibility(int i10) {
-        super.setVisibility(i10);
+    public void setVisibility(int i7) {
+        super.setVisibility(i7);
         d();
     }
 }

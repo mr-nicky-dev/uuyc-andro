@@ -1,68 +1,58 @@
 package U3;
 
 import A0.AbstractC0055b;
-import B.C0110d;
-import B.C0112f;
-import B.C0125t;
-import B.Z;
-import D.D;
-import X.C0907q;
-import X.U;
-import android.graphics.Matrix;
-import android.graphics.Rect;
+import B.C0079d;
+import B.C0094t;
+import B.Y;
+import D.EnumC0302m;
+import D.EnumC0303n;
+import D.EnumC0304o;
+import D.InterfaceC0305p;
+import D.z0;
+import X.C0936s;
+import android.hardware.camera2.CaptureResult;
+import android.os.Bundle;
+import android.os.Message;
+import android.os.Messenger;
+import android.os.RemoteException;
 import android.text.TextUtils;
 import android.util.Log;
-import androidx.fragment.app.Fragment;
-import androidx.lifecycle.F;
-import androidx.work.impl.WorkDatabase_Impl;
-import com.netease.nis.basesdk.Logger;
+import androidx.leanback.widget.AbstractC1210f0;
 import com.netease.nis.quicklogin.QuickLogin;
-import com.netease.nis.quicklogin.listener.QuickLoginPreMobileListener;
-import com.netease.uuremote.R;
-import com.remote.app.ui.activity.ScreenActivity;
-import com.remote.app.ui.fragment.screen.ScreenGestureFragment;
+import com.netease.nis.quicklogin.listener.QuickLoginTokenListener;
 import com.xiaomi.mipush.sdk.Constants;
-import io.sentry.I1;
-import io.sentry.M1;
-import io.sentry.protocol.t;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
-import java.util.List;
 import java.util.concurrent.ArrayBlockingQueue;
-import p004a3.E;
-import p032c0.c0;
-import p077f3.b0;
-import p077f3.j0;
-import p236q1.H;
-import p286u.AbstractC2594p;
-import p286u.C2587i;
-import p362z4.C;
+import java.util.concurrent.Callable;
+import p234q1.H;
+import p287u.AbstractC2552p;
+import p287u.C2545i;
+import p365z4.C;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class l implements com.netease.nis.quicklogin.b, Wa.a {
-
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static l f13267d;
-
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f13268a;
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Object f13269b;
+public class l implements com.netease.nis.quicklogin.b, InterfaceC0305p {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Object f13270c;
+    public static l f13756c;
 
-    public /* synthetic */ l(int i10, boolean z) {
-        this.f13268a = i10;
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public Object f13757a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public Object f13758b;
+
+    public /* synthetic */ l(Object obj, Object obj2) {
+        this.f13757a = obj;
+        this.f13758b = obj2;
     }
 
-    public static HashMap c(HashMap map) {
+    public static HashMap g(HashMap map) {
         HashMap map2 = new HashMap();
         if (map == null || map.size() <= 0) {
             U7.b.t("CdnIpController [CdnIpController] param error");
@@ -71,265 +61,220 @@ public class l implements com.netease.nis.quicklogin.b, Wa.a {
         U7.b.t("CdnIpController [CdnIpController] cdnUnit=" + map.toString());
         Iterator it = map.keySet().iterator();
         while (it.hasNext()) {
-            ArrayList<G7.c> arrayList = ((G7.b) map.get((String) it.next())).f6429a;
+            ArrayList<G7.c> arrayList = ((G7.b) map.get((String) it.next())).f7028a;
             if (arrayList != null && arrayList.size() > 0) {
                 for (G7.c cVar : arrayList) {
-                    ArrayList arrayList2 = cVar.f6435d;
-                    int i10 = cVar.f6436e;
-                    String strH = U7.b.h(cVar.f6433b);
-                    map2.put(strH, new H7.a(strH, arrayList2, i10, cVar.f6434c));
+                    ArrayList arrayList2 = cVar.f7034d;
+                    int i7 = cVar.f7035e;
+                    String strH = U7.b.h(cVar.f7032b);
+                    map2.put(strH, new H7.a(strH, arrayList2, i7, cVar.f7033c));
                 }
             }
         }
         return map2;
     }
 
-    public static void d(H h5) {
-        if (h5.f43181N > 0) {
+    public static void j(H h5) {
+        if (h5.f43654N > 0) {
             h5.i();
-            h5.f43180M = false;
+            h5.f43653M = false;
             H0.e eVarL = h5.L();
-            Object[] objArr = eVarL.f6898a;
-            int i10 = eVarL.f6900c;
-            for (int i11 = 0; i11 < i10; i11++) {
-                d((H) objArr[i11]);
+            Object[] objArr = eVarL.f7373a;
+            int i7 = eVarL.f7375c;
+            for (int i10 = 0; i10 < i7; i10++) {
+                j((H) objArr[i10]);
             }
         }
     }
 
-    public static l g() {
-        if (f13267d == null) {
-            l lVar = new l(3, false);
-            lVar.f13269b = new HashMap();
-            lVar.f13270c = new HashMap();
-            f13267d = lVar;
+    public static l m() {
+        if (f13756c == null) {
+            l lVar = new l();
+            lVar.f13757a = new HashMap();
+            lVar.f13758b = new HashMap();
+            f13756c = lVar;
         }
-        return f13267d;
+        return f13756c;
     }
 
-    public static void u(l lVar, T1.d dVar) {
+    public static void s(l lVar, T1.d dVar) {
         float f10 = 0;
         float f11 = 0;
         lVar.getClass();
-        int i10 = dVar.f12936b;
+        int i7 = dVar.f13436b;
         String str = "top";
-        if (i10 != 0) {
-            if (i10 != 1) {
+        if (i7 != 0) {
+            if (i7 != 1) {
                 Log.e("CCL", "horizontalAnchorIndexToAnchorName: Unknown horizontal index");
             } else {
                 str = "bottom";
             }
         }
         X1.a aVar = new X1.a(new char[0]);
-        aVar.n(X1.i.n(dVar.f12935a.toString()));
-        aVar.n(X1.i.n(str));
-        aVar.n(new X1.e(f10));
-        aVar.n(new X1.e(f11));
-        ((X1.g) lVar.f13269b).C((String) lVar.f13270c, aVar);
+        aVar.m(X1.i.m(dVar.f13435a.toString()));
+        aVar.m(X1.i.m(str));
+        aVar.m(new X1.e(f10));
+        aVar.m(new X1.e(f11));
+        ((X1.g) lVar.f13757a).C((String) lVar.f13758b, aVar);
     }
 
-    public void A(String str, String str2) {
-        H7.a aVar;
-        HashMap map = (HashMap) this.f13270c;
-        C0110d.L().M().f7567q0 = true;
-        C0110d c0110dL = C0110d.L();
-        c0110dL.getClass();
-        U7.b.l("TaskHandleOp [addRemoveIpsMap] start");
-        if (((ArrayBlockingQueue) c0110dL.f1796d) != null) {
-            I7.j jVar = new I7.j();
-            jVar.f7578a = "RemoveIpsMap";
-            jVar.f7581d = str;
-            jVar.f7584g = str2;
-            c0110dL.d(jVar);
-        }
-        if (!map.containsKey(str) || (aVar = (H7.a) map.get(str)) == null) {
-            return;
-        }
-        ArrayList arrayList = aVar.f7077b;
-        for (int i10 = 0; i10 < arrayList.size(); i10++) {
-            if (str2.contains(((H7.b) arrayList.get(i10)).f7080a)) {
-                arrayList.remove(i10);
-            }
-        }
-    }
-
-    public void B(b0 b0Var) {
-        C0907q c0907q = (C0907q) this.f13270c;
-        for (int iH = c0907q.h() - 1; iH >= 0; iH--) {
-            if (b0Var == c0907q.i(iH)) {
-                Object[] objArr = c0907q.f15121c;
-                Object obj = objArr[iH];
-                Object obj2 = X.r.f15123a;
-                if (obj == obj2) {
-                    break;
-                }
-                objArr[iH] = obj2;
-                c0907q.f15119a = true;
-                break;
-            }
-        }
-        j0 j0Var = (j0) ((U) this.f13269b).remove(b0Var);
-        if (j0Var != null) {
-            j0Var.f35399a = 0;
-            j0Var.f35400b = null;
-            j0Var.f35401c = null;
-            j0.f35398d.c(j0Var);
-        }
+    @Override // D.InterfaceC0305p
+    public z0 a() {
+        return (z0) this.f13757a;
     }
 
     @Override // com.netease.nis.quicklogin.b
-    public void a(com.netease.nis.quicklogin.d dVar) {
-        QuickLogin quickLogin = (QuickLogin) this.f13270c;
-        quickLogin.f27210c = dVar;
+    public void b(com.netease.nis.quicklogin.d dVar) {
+        QuickLogin quickLogin = (QuickLogin) this.f13758b;
+        quickLogin.f26439c = dVar;
         QuickLogin.prefetchDataStartTime = System.currentTimeMillis();
-        Logger.d("prefetchMobileNumber [startTime] " + QuickLogin.prefetchDataStartTime);
-        com.netease.nis.quicklogin.d dVar2 = quickLogin.f27210c;
-        String str = quickLogin.f27214g;
-        QuickLoginPreMobileListener quickLoginPreMobileListener = (QuickLoginPreMobileListener) this.f13269b;
+        com.netease.nis.quicklogin.d dVar2 = quickLogin.f26439c;
+        String str = quickLogin.f26442f;
+        QuickLoginTokenListener quickLoginTokenListener = (QuickLoginTokenListener) this.f13757a;
         dVar2.getClass();
+        String str2 = dVar2.f26458c;
         try {
-            dVar2.a().c(str, quickLoginPreMobileListener);
+            dVar2.a().b(dVar2.f26456a, str, str2, quickLoginTokenListener);
         } catch (Exception e5) {
             e5.printStackTrace();
-            quickLoginPreMobileListener.onGetMobileNumberError(str, e5.toString());
+            quickLoginTokenListener.onGetTokenError(str2, e5.toString());
         }
     }
 
-    public void b(b0 b0Var, E e5) {
-        U u10 = (U) this.f13269b;
-        j0 j0VarA = (j0) u10.get(b0Var);
-        if (j0VarA == null) {
-            j0VarA = j0.a();
-            u10.put(b0Var, j0VarA);
+    @Override // D.InterfaceC0305p
+    public long c() {
+        Long l10 = (Long) ((CaptureResult) this.f13758b).get(CaptureResult.SENSOR_TIMESTAMP);
+        if (l10 == null) {
+            return -1L;
         }
-        j0VarA.f35401c = e5;
-        j0VarA.f35399a |= 8;
+        return l10.longValue();
     }
 
-    public synchronized void e(Zf.j jVar) {
-        try {
-            Zf.j jVar2 = (Zf.j) this.f13270c;
-            if (jVar2 != null) {
-                jVar2.f16654c = jVar;
-                this.f13270c = jVar;
-            } else {
-                if (((Zf.j) this.f13269b) != null) {
-                    throw new IllegalStateException("Head present, but no tail");
-                }
-                this.f13270c = jVar;
-                this.f13269b = jVar;
+    @Override // D.InterfaceC0305p
+    public EnumC0304o d() {
+        Integer num = (Integer) ((CaptureResult) this.f13758b).get(CaptureResult.CONTROL_AWB_STATE);
+        EnumC0304o enumC0304o = EnumC0304o.f4157a;
+        if (num == null) {
+            return enumC0304o;
+        }
+        int iIntValue = num.intValue();
+        if (iIntValue == 0) {
+            return EnumC0304o.f4158b;
+        }
+        if (iIntValue == 1) {
+            return EnumC0304o.f4159c;
+        }
+        if (iIntValue == 2) {
+            return EnumC0304o.f4160d;
+        }
+        if (iIntValue == 3) {
+            return EnumC0304o.f4161e;
+        }
+        AbstractC1210f0.p("C2CameraCaptureResult", "Undefined awb state: " + num);
+        return enumC0304o;
+    }
+
+    public boolean e() {
+        return ((Boolean) this.f13758b) != null;
+    }
+
+    @Override // D.InterfaceC0305p
+    public EnumC0302m f() {
+        Integer num = (Integer) ((CaptureResult) this.f13758b).get(CaptureResult.CONTROL_AE_STATE);
+        EnumC0302m enumC0302m = EnumC0302m.f4141a;
+        if (num == null) {
+            return enumC0302m;
+        }
+        int iIntValue = num.intValue();
+        if (iIntValue == 0) {
+            return EnumC0302m.f4142b;
+        }
+        if (iIntValue != 1) {
+            if (iIntValue == 2) {
+                return EnumC0302m.f4145e;
             }
-            notifyAll();
-        } catch (Throwable th) {
-            throw th;
+            if (iIntValue == 3) {
+                return EnumC0302m.f4146f;
+            }
+            if (iIntValue == 4) {
+                return EnumC0302m.f4144d;
+            }
+            if (iIntValue != 5) {
+                AbstractC1210f0.p("C2CameraCaptureResult", "Undefined ae state: " + num);
+                return enumC0302m;
+            }
+        }
+        return EnumC0302m.f4143c;
+    }
+
+    @Override // D.InterfaceC0305p
+    public CaptureResult h() {
+        return (CaptureResult) this.f13758b;
+    }
+
+    @Override // D.InterfaceC0305p
+    public EnumC0303n i() {
+        Integer num = (Integer) ((CaptureResult) this.f13758b).get(CaptureResult.CONTROL_AF_STATE);
+        EnumC0303n enumC0303n = EnumC0303n.f4148a;
+        if (num == null) {
+            return enumC0303n;
+        }
+        switch (num.intValue()) {
+            case 0:
+                return EnumC0303n.f4149b;
+            case 1:
+            case 3:
+                return EnumC0303n.f4150c;
+            case 2:
+                return EnumC0303n.f4151d;
+            case 4:
+                return EnumC0303n.f4153f;
+            case 5:
+                return EnumC0303n.f4154g;
+            case 6:
+                return EnumC0303n.f4152e;
+            default:
+                AbstractC1210f0.p("C2CameraCaptureResult", "Undefined af state: " + num);
+                return enumC0303n;
         }
     }
 
-    public LinkedHashSet f() {
+    public byte[] k() {
+        Callable callable;
+        if (((byte[]) this.f13757a) == null && (callable = (Callable) this.f13758b) != null) {
+            this.f13757a = (byte[]) callable.call();
+        }
+        byte[] bArr = (byte[]) this.f13757a;
+        return bArr != null ? bArr : new byte[0];
+    }
+
+    public LinkedHashSet l() {
         LinkedHashSet linkedHashSet;
-        synchronized (this.f13269b) {
-            linkedHashSet = new LinkedHashSet(((LinkedHashMap) this.f13270c).values());
+        synchronized (this.f13757a) {
+            linkedHashSet = new LinkedHashSet(((LinkedHashMap) this.f13758b).values());
         }
         return linkedHashSet;
     }
 
-    public Rect h() {
-        ScreenActivity screenActivity = (ScreenActivity) this.f13270c;
-        int i10 = ScreenActivity.f29063p1;
-        Fragment fragmentE = screenActivity.F().E("tag_gesture");
-        ScreenGestureFragment screenGestureFragment = fragmentE instanceof ScreenGestureFragment ? (ScreenGestureFragment) fragmentE : null;
-        if (screenGestureFragment != null) {
-            Rect rectM = screenGestureFragment.u().equals("pointer_mode") ? screenGestureFragment.m() : screenGestureFragment.r().f10556b.getLimitDragMargin();
-            if (rectM != null) {
-                return rectM;
-            }
-        }
-        if (!((Boolean) screenActivity.j0().f15438O.getValue()).booleanValue()) {
-            return new Rect(p179m5.e.Q(R.dimen.f28444nf), p179m5.e.Q(R.dimen.f28444nf), p179m5.e.Q(R.dimen.f28444nf), p179m5.e.Q(R.dimen.f28444nf));
-        }
-        Object objD = screenActivity.j0().f15538r1.d();
-        Oe.k.b(objD);
-        int iIntValue = ((Number) objD).intValue();
-        Object objD2 = screenActivity.j0().f15538r1.d();
-        Oe.k.b(objD2);
-        int iIntValue2 = ((Number) objD2).intValue();
-        Object objD3 = screenActivity.j0().f15538r1.d();
-        Oe.k.b(objD3);
-        int iIntValue3 = ((Number) objD3).intValue();
-        Object objD4 = screenActivity.j0().f15538r1.d();
-        Oe.k.b(objD4);
-        return new Rect(iIntValue, iIntValue2, iIntValue3, ((Number) objD4).intValue());
+    public Object n(M4.b bVar) {
+        return (C) this.f13758b;
     }
 
-    public int i() {
-        return ((ScreenActivity) this.f13270c).h0().getHeight();
+    public Object o(float f10, float f11, Object obj, Object obj2, float f12, float f13, float f14) {
+        M4.b bVar = (M4.b) this.f13757a;
+        bVar.f9452a = f10;
+        bVar.f9453b = f11;
+        bVar.f9454c = obj;
+        bVar.f9455d = obj2;
+        bVar.f9456e = f12;
+        bVar.f9457f = f13;
+        bVar.f9458g = f14;
+        return n(bVar);
     }
 
-    public float j() {
-        float[] fArr = new float[9];
-        ((Matrix) this.f13269b).getValues(fArr);
-        return fArr[0];
-    }
-
-    public float k() {
-        float[] fArr = new float[9];
-        ((Matrix) this.f13269b).getValues(fArr);
-        float width = (((fArr[0] - 1) * ((ScreenActivity) this.f13270c).h0().getWidth()) / 2) + fArr[2];
-        if (Math.abs(width) < 5.0E-4f) {
-            return 0.0f;
-        }
-        return width;
-    }
-
-    public float l() {
-        float[] fArr = new float[9];
-        ((Matrix) this.f13269b).getValues(fArr);
-        float height = (((fArr[4] - 1) * ((ScreenActivity) this.f13270c).h0().getHeight()) / 2) + fArr[5];
-        if (Math.abs(height) < 5.0E-4f) {
-            return 0.0f;
-        }
-        return height;
-    }
-
-    public int m() {
-        return ((ScreenActivity) this.f13270c).h0().getWidth();
-    }
-
-    public int n() {
-        ScreenActivity screenActivity = (ScreenActivity) this.f13270c;
-        int i10 = ScreenActivity.f29063p1;
-        Object objD = screenActivity.j0().f15447R0.d();
-        Oe.k.b(objD);
-        return ((p010aa.h) objD).f17345b;
-    }
-
-    public int o() {
-        ScreenActivity screenActivity = (ScreenActivity) this.f13270c;
-        int i10 = ScreenActivity.f29063p1;
-        Object objD = screenActivity.j0().f15447R0.d();
-        Oe.k.b(objD);
-        return ((p010aa.h) objD).f17344a;
-    }
-
-    public Object p(M4.b bVar) {
-        return (C) this.f13270c;
-    }
-
-    public Object q(float f10, float f11, Object obj, Object obj2, float f12, float f13, float f14) {
-        M4.b bVar = (M4.b) this.f13269b;
-        bVar.f9199a = f10;
-        bVar.f9200b = f11;
-        bVar.f9201c = obj;
-        bVar.f9202d = obj2;
-        bVar.f9203e = f12;
-        bVar.f9204f = f13;
-        bVar.f9205g = f14;
-        return p(bVar);
-    }
-
-    public boolean r(String str) {
+    public boolean p(String str) {
         H7.a aVar;
-        HashMap map = (HashMap) this.f13270c;
+        HashMap map = (HashMap) this.f13758b;
         U7.b.l("CdnIpController [hasNextIp] 参数 domain=" + str);
         if (TextUtils.isEmpty(str)) {
             U7.b.l("CdnIpController [hasNextIp] domain is null");
@@ -341,12 +286,12 @@ public class l implements com.netease.nis.quicklogin.b, Wa.a {
             U7.b.l("CdnIpController [hasNextIp] mActualTimeMap=" + map);
         }
         if (map != null && map.size() > 0 && (aVar = (H7.a) map.get(str)) != null) {
-            ArrayList arrayList = aVar.f7077b;
-            StringBuilder sbK = c0.k("domain=", str, ", list列表=");
-            sbK.append(arrayList.toString());
-            sbK.append(", list大小=");
-            sbK.append(arrayList.size());
-            U7.b.l(sbK.toString());
+            ArrayList arrayList = aVar.f7551b;
+            StringBuilder sbJ = com.meizu.cloud.pushsdk.handler.e.j("domain=", str, ", list列表=");
+            sbJ.append(arrayList.toString());
+            sbJ.append(", list大小=");
+            sbJ.append(arrayList.size());
+            U7.b.l(sbJ.toString());
             if (arrayList.size() > 0) {
                 return true;
             }
@@ -354,17 +299,17 @@ public class l implements com.netease.nis.quicklogin.b, Wa.a {
         return false;
     }
 
-    public boolean s(String str) {
+    public boolean q(String str) {
         U7.b.l("CdnIpController [hasNextUnit] 频道=" + str);
         boolean z = false;
         if (TextUtils.isEmpty(str)) {
             U7.b.l("CdnIpController [hasNextUnit] 参数错误");
             return false;
         }
-        for (H7.a aVar : ((HashMap) this.f13270c).values()) {
-            if (U7.b.e(aVar.f7076a).equals(str)) {
+        for (H7.a aVar : ((HashMap) this.f13758b).values()) {
+            if (U7.b.e(aVar.f7550a).equals(str)) {
                 U7.b.l("CdnIpController [hasNextUnit] unit=" + aVar.toString());
-                if (aVar.f7077b.size() > 0) {
+                if (aVar.f7551b.size() > 0) {
                     z = true;
                     break;
                 }
@@ -374,72 +319,63 @@ public class l implements com.netease.nis.quicklogin.b, Wa.a {
         return z;
     }
 
-    public void t(C2587i c2587i) {
-        synchronized (this.f13269b) {
+    public void r(C2545i c2545i) {
+        synchronized (this.f13757a) {
             try {
-                c2587i.getClass();
-                for (String str : new LinkedHashSet(c2587i.f46761f)) {
-                    Y4.b.n("CameraRepository", "Added camera: " + str);
-                    ((LinkedHashMap) this.f13270c).put(str, c2587i.a(str));
+                c2545i.getClass();
+                for (String str : new LinkedHashSet(c2545i.f46918f)) {
+                    AbstractC1210f0.n("CameraRepository", "Added camera: " + str);
+                    ((LinkedHashMap) this.f13758b).put(str, c2545i.a(str));
                 }
-            } catch (C0125t e5) {
-                throw new Z(e5);
+            } catch (C0094t e5) {
+                throw new Y(e5);
             }
         }
     }
 
-    public String toString() {
-        switch (this.f13268a) {
-            case 15:
-                return AbstractC2594p.f("<Letter envelop=", (String) this.f13269b, " body=", (String) this.f13270c, ">");
-            default:
-                return super.toString();
-        }
-    }
-
-    public String v(String str) {
+    public String t(String str) {
         H7.b bVar;
         String strE;
-        H7.a aVar = (H7.a) ((HashMap) this.f13270c).get(str);
-        String str2 = aVar.f7079d;
-        ArrayList<H7.b> arrayList = aVar.f7077b;
+        H7.a aVar = (H7.a) ((HashMap) this.f13758b).get(str);
+        String str2 = aVar.f7553d;
+        ArrayList<H7.b> arrayList = aVar.f7551b;
         if (arrayList == null || arrayList.size() <= 0) {
             bVar = null;
         } else {
             bVar = (H7.b) arrayList.get((int) ((Math.random() * ((double) arrayList.size())) + 0.0d));
-            int i10 = bVar.f7081b;
+            int i7 = bVar.f7555b;
             for (H7.b bVar2 : arrayList) {
-                int i11 = bVar2.f7081b;
-                if (i11 < i10) {
+                int i10 = bVar2.f7555b;
+                if (i10 < i7) {
                     bVar = bVar2;
-                    i10 = i11;
+                    i7 = i10;
                 }
             }
         }
         if (bVar != null) {
-            bVar.f7081b++;
-            strE = bVar.f7080a;
+            bVar.f7555b++;
+            strE = bVar.f7554a;
         } else {
             strE = "";
         }
         if (!TextUtils.isEmpty(str2)) {
-            strE = U7.b.n(strE) ? AbstractC2594p.e("[", strE, "]:", str2) : AbstractC0055b.w(strE, Constants.COLON_SEPARATOR, str2);
+            strE = U7.b.n(strE) ? AbstractC2552p.e("[", strE, "]:", str2) : AbstractC0055b.w(strE, Constants.COLON_SEPARATOR, str2);
         }
         U7.b.l("CdnIpController [nextIp] result=" + strE);
         return strE;
     }
 
-    public H7.a w(String str) {
-        int i10;
+    public H7.a u(String str) {
+        int i7;
         U7.b.l("nextUnit 频道=" + str);
-        HashMap map = (HashMap) this.f13270c;
-        int i11 = 0;
+        HashMap map = (HashMap) this.f13758b;
+        int i10 = 0;
         H7.a aVar = null;
         for (H7.a aVar2 : map.values()) {
-            if (U7.b.e(aVar2.f7076a).equals(str)) {
-                H7.a aVar3 = (H7.a) map.get(aVar2.f7076a);
-                if (!aVar3.f7077b.isEmpty() && i11 < (i10 = aVar2.f7078c)) {
-                    i11 = i10;
+            if (U7.b.e(aVar2.f7550a).equals(str)) {
+                H7.a aVar3 = (H7.a) map.get(aVar2.f7550a);
+                if (!aVar3.f7551b.isEmpty() && i10 < (i7 = aVar2.f7552c)) {
+                    i10 = i7;
                     aVar = aVar3;
                 }
             }
@@ -452,173 +388,210 @@ public class l implements com.netease.nis.quicklogin.b, Wa.a {
         return aVar;
     }
 
-    public synchronized Zf.j x() {
-        Zf.j jVar;
-        jVar = (Zf.j) this.f13269b;
-        if (jVar != null) {
-            Zf.j jVar2 = jVar.f16654c;
-            this.f13269b = jVar2;
-            if (jVar2 == null) {
-                this.f13270c = null;
-            }
+    public void v(String str, String str2) {
+        H7.a aVar;
+        HashMap map = (HashMap) this.f13758b;
+        C0079d.L().M().f7800q0 = true;
+        C0079d c0079dL = C0079d.L();
+        c0079dL.getClass();
+        U7.b.l("TaskHandleOp [addRemoveIpsMap] start");
+        if (((ArrayBlockingQueue) c0079dL.f1842d) != null) {
+            I7.j jVar = new I7.j();
+            jVar.f7811a = "RemoveIpsMap";
+            jVar.f7814d = str;
+            jVar.f7817g = str2;
+            c0079dL.c(jVar);
         }
-        return jVar;
-    }
-
-    public E y(b0 b0Var, int i10) {
-        j0 j0Var;
-        E e5;
-        U u10 = (U) this.f13269b;
-        int iD = u10.d(b0Var);
-        if (iD >= 0 && (j0Var = (j0) u10.i(iD)) != null) {
-            int i11 = j0Var.f35399a;
-            if ((i11 & i10) != 0) {
-                int i12 = i11 & (~i10);
-                j0Var.f35399a = i12;
-                if (i10 == 4) {
-                    e5 = j0Var.f35400b;
-                } else {
-                    if (i10 != 8) {
-                        throw new IllegalArgumentException("Must provide flag PRE or POST");
-                    }
-                    e5 = j0Var.f35401c;
-                }
-                if ((i12 & 12) == 0) {
-                    u10.g(iD);
-                    j0Var.f35399a = 0;
-                    j0Var.f35400b = null;
-                    j0Var.f35401c = null;
-                    j0.f35398d.c(j0Var);
-                }
-                return e5;
-            }
-        }
-        return null;
-    }
-
-    public void z(b0 b0Var) {
-        j0 j0Var = (j0) ((U) this.f13269b).get(b0Var);
-        if (j0Var == null) {
+        if (!map.containsKey(str) || (aVar = (H7.a) map.get(str)) == null) {
             return;
         }
-        j0Var.f35399a &= -2;
+        ArrayList arrayList = aVar.f7551b;
+        for (int i7 = 0; i7 < arrayList.size(); i7++) {
+            if (str2.contains(((H7.b) arrayList.get(i7)).f7554a)) {
+                arrayList.remove(i7);
+            }
+        }
     }
 
-    public l(QuickLogin quickLogin, QuickLoginPreMobileListener quickLoginPreMobileListener) {
-        this.f13268a = 7;
-        this.f13270c = quickLogin;
-        this.f13269b = quickLoginPreMobileListener;
+    /* JADX WARN: Code duplicated, block: B:23:0x0090  */
+    /* JADX WARN: Code duplicated, block: B:36:0x00c3  */
+    /* JADX WARN: Code duplicated, block: B:45:0x00f2  */
+    public Object w(wg.a aVar, p136j5.a aVar2, boolean z) {
+        Object objA;
+        Object objT;
+        Object obj;
+        tg.a aVar3 = aVar.f48549a;
+        p237q5.d dVar = (p237q5.d) ((p296u8.a) this.f13757a).f47157e;
+        sg.a aVar4 = (sg.a) aVar2.f39759e;
+        tg.a aVar5 = (tg.a) aVar2.f39758d;
+        String str = (String) aVar2.f39760f;
+        Qe.e eVar = (Qe.e) aVar2.f39757c;
+        F4.f fVar = (F4.f) aVar2.f39755a;
+        if (aVar4 == null || aVar4.f45380a.isEmpty()) {
+            objA = null;
+        } else {
+            fVar.g("|- ? " + str + " look in injected parameters");
+            objA = aVar4.a(eVar);
+        }
+        if (objA != null) {
+            return objA;
+        }
+        boolean z2 = aVar.f48551c;
+        Object objT2 = dVar.t(aVar5, eVar, aVar3, aVar2);
+        if (objT2 == null) {
+            ThreadLocal threadLocal = aVar.f48557i;
+            Be.j jVar = threadLocal != null ? (Be.j) threadLocal.get() : null;
+            if (jVar == null || jVar.isEmpty()) {
+                objT2 = null;
+            } else {
+                fVar.g("|- ? " + str + " look in stack parameters");
+                sg.a aVar6 = (sg.a) jVar.k();
+                if (aVar6 != null) {
+                    objT2 = aVar6.a(eVar);
+                } else {
+                    objT2 = null;
+                }
+            }
+            if (objT2 == null) {
+                if (z2 || (obj = aVar.f48555g) == null || !eVar.d(obj) || aVar5 != null) {
+                    objT2 = null;
+                } else {
+                    fVar.g("|- ? " + str + " look at scope source");
+                    if (!eVar.d(aVar.f48555g) || (objT2 = aVar.f48555g) == null) {
+                        objT2 = null;
+                    }
+                }
+                if (objT2 == null) {
+                    if (z2 || !(aVar3 instanceof tg.c)) {
+                        objT = null;
+                    } else {
+                        fVar.g("|- ? " + str + " look at scope archetype");
+                        dVar.getClass();
+                        tg.c cVar = ((wg.a) aVar2.f39756b).f48552d;
+                        if (cVar != null) {
+                            objT = dVar.t(aVar5, eVar, cVar, aVar2);
+                        } else {
+                            objT = null;
+                        }
+                    }
+                    if (objT != null) {
+                        return objT;
+                    }
+                    if (!z) {
+                        Iterator it = ((ArrayList) this.f13758b).iterator();
+                        if (it.hasNext()) {
+                            throw AbstractC0055b.h(it);
+                        }
+                    } else if (!z2) {
+                        fVar.g("|- ? " + str + " look in other scopes");
+                        ArrayList arrayList = aVar.f48554f;
+                        int size = arrayList.size();
+                        Iterable<wg.a> iterable = arrayList;
+                        if (size > 1) {
+                            LinkedHashSet linkedHashSet = new LinkedHashSet();
+                            Be.j jVar2 = new Be.j(Be.m.q0(arrayList));
+                            while (!jVar2.isEmpty()) {
+                                wg.a aVar7 = (wg.a) jVar2.removeLast();
+                                if (linkedHashSet.add(aVar7)) {
+                                    Iterator it2 = aVar7.f48554f.iterator();
+                                    Qe.k.d(it2, "iterator(...)");
+                                    while (it2.hasNext()) {
+                                        Object next = it2.next();
+                                        Qe.k.d(next, "next(...)");
+                                        wg.a aVar8 = (wg.a) next;
+                                        if (!linkedHashSet.contains(aVar8)) {
+                                            jVar2.addLast(aVar8);
+                                        }
+                                    }
+                                }
+                            }
+                            iterable = linkedHashSet;
+                        }
+                        for (wg.a aVar9 : iterable) {
+                            StringBuilder sbJ = com.meizu.cloud.pushsdk.handler.e.j("|- ? ", str, " look in scope '");
+                            sbJ.append(aVar9.f48550b);
+                            sbJ.append('\'');
+                            fVar.g(sbJ.toString());
+                            Object objW = w(aVar9, !aVar9.f48551c ? new p136j5.a((F4.f) aVar2.f39755a, aVar9, eVar, (tg.a) aVar2.f39758d, (sg.a) aVar2.f39759e) : aVar2, false);
+                            if (objW != null) {
+                                return objW;
+                            }
+                        }
+                    }
+                    return null;
+                }
+            }
+        }
+        return objT2;
     }
 
-    public l(String str, String str2) {
-        this.f13268a = 15;
-        this.f13269b = str;
-        this.f13270c = str2;
+    /* JADX WARN: Code duplicated, block: B:26:0x00a0 A[PHI: r9
+      0x00a0: PHI (r9v5 java.util.Iterator) = (r9v3 java.util.Iterator), (r9v6 java.util.Iterator) binds: [B:25:0x0097, B:34:0x00cb] A[DONT_GENERATE, DONT_INLINE]] */
+    /* JADX WARN: Code duplicated, block: B:28:0x00a6  */
+    /* JADX WARN: Code duplicated, block: B:30:0x00bb A[RETURN] */
+    /* JADX WARN: Code duplicated, block: B:33:0x00c8  */
+    /* JADX WARN: Code duplicated, block: B:35:0x00cd  */
+    /* JADX WARN: Code duplicated, block: B:7:0x0017  */
+    /* JADX WARN: Type inference failed for: r13v12, types: [Ge.j, Pe.d] */
+    /* JADX WARN: Unsupported multi-entry loop pattern (BACK_EDGE: B:29:0x00b9 -> B:31:0x00bc). Please report as a decompilation issue!!! */
+    /*  JADX ERROR: JadxOverflowException in pass: RegionMakerVisitor
+        jadx.core.utils.exceptions.JadxOverflowException: Regions stack size limit reached
+        	at jadx.core.utils.ErrorsCounter.addError(ErrorsCounter.java:59)
+        	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
+        	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
+        */
+    public java.lang.Object x(Ge.c r13) {
+        /*
+            Method dump skipped, instruction units count: 258
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: U3.l.x(Ge.c):java.lang.Object");
     }
 
-    public l(WorkDatabase_Impl workDatabase_Impl) {
-        this.f13268a = 0;
-        this.f13269b = workDatabase_Impl;
-        this.f13270c = new b(workDatabase_Impl, 3);
+    public void y(int i7, Bundle bundle, Messenger messenger) throws RemoteException {
+        Message messageObtain = Message.obtain();
+        messageObtain.what = i7;
+        messageObtain.arg1 = 1;
+        messageObtain.setData(bundle);
+        messageObtain.replyTo = messenger;
+        ((Messenger) this.f13757a).send(messageObtain);
     }
 
-    public l(I1 i10, List list) {
-        this.f13268a = 9;
-        p000a.a.y(i10, "SentryEnvelopeHeader is required.");
-        this.f13269b = i10;
-        p000a.a.y(list, "SentryEnvelope items are required.");
-        this.f13270c = list;
-    }
-
-    public l(C c10) {
-        this.f13268a = 4;
-        this.f13269b = new M4.b();
-        this.f13270c = c10;
-    }
-
-    public l(D d9) {
-        this.f13268a = 14;
-        this.f13269b = d9;
-        F f10 = new F();
-        this.f13270c = f10;
-        f10.k(new C0112f(5, null));
-    }
-
-    public l(int i10) {
-        this.f13268a = i10;
-        switch (i10) {
-            case 4:
-                this.f13269b = new M4.b();
-                this.f13270c = null;
+    public l(int i7) {
+        switch (i7) {
+            case 2:
+                this.f13757a = new p112h8.h();
+                this.f13758b = new C0936s(16);
                 break;
-            case 8:
-                this.f13269b = new U(0);
-                this.f13270c = new C0907q((Object) null);
+            case 4:
+                this.f13757a = new M4.b();
+                this.f13758b = null;
                 break;
             case 12:
-                this.f13269b = new H0.e(new H[16]);
+                this.f13757a = new H0.e(new H[16]);
                 break;
             default:
-                this.f13269b = new Object();
-                this.f13270c = new LinkedHashMap();
+                this.f13757a = new Object();
+                this.f13758b = new LinkedHashMap();
                 new HashSet();
                 break;
         }
     }
 
-    public l(Uf.l lVar) {
-        this.f13268a = 2;
-        this.f13270c = lVar;
-    }
-
-    public l(t tVar, io.sentry.protocol.r rVar, M1 m4) {
-        this.f13268a = 9;
-        this.f13269b = new I1(tVar, rVar, null);
-        ArrayList arrayList = new ArrayList(1);
-        arrayList.add(m4);
-        this.f13270c = arrayList;
-    }
-
-    public l(int i10, X1.g gVar) {
-        this.f13268a = 5;
-        this.f13269b = gVar;
+    public l(int i7, X1.g gVar) {
+        this.f13757a = gVar;
         String str = "top";
-        if (i10 != 0) {
-            if (i10 != 1) {
+        if (i7 != 0) {
+            if (i7 != 1) {
                 Log.e("CCL", "horizontalAnchorIndexToAnchorName: Unknown horizontal index");
             } else {
                 str = "bottom";
             }
         }
-        this.f13270c = str;
+        this.f13758b = str;
     }
 
-    public l(ArrayList arrayList, ArrayList arrayList2) {
-        this.f13268a = 11;
-        int size = arrayList.size();
-        this.f13269b = new int[size];
-        this.f13270c = new float[size];
-        for (int i10 = 0; i10 < size; i10++) {
-            ((int[]) this.f13269b)[i10] = ((Integer) arrayList.get(i10)).intValue();
-            ((float[]) this.f13270c)[i10] = ((Float) arrayList2.get(i10)).floatValue();
-        }
-    }
-
-    public l(int i10, int i11) {
-        this.f13268a = 11;
-        this.f13269b = new int[]{i10, i11};
-        this.f13270c = new float[]{0.0f, 1.0f};
-    }
-
-    public l(int i10, int i11, int i12) {
-        this.f13268a = 11;
-        this.f13269b = new int[]{i10, i11, i12};
-        this.f13270c = new float[]{0.0f, 0.5f, 1.0f};
-    }
-
-    public l(ScreenActivity screenActivity) {
-        this.f13268a = 13;
-        this.f13270c = screenActivity;
-        this.f13269b = new Matrix(screenActivity.h0().getMatrix());
+    public l(Callable callable) {
+        this.f13758b = callable;
     }
 }

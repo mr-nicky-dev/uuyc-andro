@@ -1,10 +1,10 @@
 package com.game.platform.code.models;
 
 import A0.AbstractC0055b;
-import Oe.f;
-import Oe.k;
+import Qe.f;
+import Qe.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class BarcodePosition {
     public static final Companion Companion = new Companion(null);
@@ -15,7 +15,7 @@ public final class BarcodePosition {
     private final Point topLeft;
     private final Point topRight;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -29,18 +29,18 @@ public final class BarcodePosition {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Point {
         public static final Companion Companion = new Companion(null);
         private static final Point ZERO = new Point(0, 0);
 
         /* JADX INFO: renamed from: x, reason: collision with root package name */
-        private final int f23432x;
+        private final int f22662x;
 
         /* JADX INFO: renamed from: y, reason: collision with root package name */
-        private final int f23433y;
+        private final int f22663y;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -54,31 +54,31 @@ public final class BarcodePosition {
             }
         }
 
-        public Point(int i10, int i11) {
-            this.f23432x = i10;
-            this.f23433y = i11;
+        public Point(int i7, int i10) {
+            this.f22662x = i7;
+            this.f22663y = i10;
         }
 
-        public static /* synthetic */ Point copy$default(Point point, int i10, int i11, int i12, Object obj) {
-            if ((i12 & 1) != 0) {
-                i10 = point.f23432x;
+        public static /* synthetic */ Point copy$default(Point point, int i7, int i10, int i11, Object obj) {
+            if ((i11 & 1) != 0) {
+                i7 = point.f22662x;
             }
-            if ((i12 & 2) != 0) {
-                i11 = point.f23433y;
+            if ((i11 & 2) != 0) {
+                i10 = point.f22663y;
             }
-            return point.copy(i10, i11);
+            return point.copy(i7, i10);
         }
 
         public final int component1() {
-            return this.f23432x;
+            return this.f22662x;
         }
 
         public final int component2() {
-            return this.f23433y;
+            return this.f22663y;
         }
 
-        public final Point copy(int i10, int i11) {
-            return new Point(i10, i11);
+        public final Point copy(int i7, int i10) {
+            return new Point(i7, i10);
         }
 
         public boolean equals(Object obj) {
@@ -89,23 +89,23 @@ public final class BarcodePosition {
                 return false;
             }
             Point point = (Point) obj;
-            return this.f23432x == point.f23432x && this.f23433y == point.f23433y;
+            return this.f22662x == point.f22662x && this.f22663y == point.f22663y;
         }
 
         public final int getX() {
-            return this.f23432x;
+            return this.f22662x;
         }
 
         public final int getY() {
-            return this.f23433y;
+            return this.f22663y;
         }
 
         public int hashCode() {
-            return Integer.hashCode(this.f23433y) + (Integer.hashCode(this.f23432x) * 31);
+            return Integer.hashCode(this.f22663y) + (Integer.hashCode(this.f22662x) * 31);
         }
 
         public String toString() {
-            return AbstractC0055b.j(this.f23432x, this.f23433y, "Point(x=", ", y=", ")");
+            return AbstractC0055b.j(this.f22662x, this.f22663y, "Point(x=", ", y=", ")");
         }
     }
 
@@ -126,20 +126,20 @@ public final class BarcodePosition {
         this.orientation = d9;
     }
 
-    public static /* synthetic */ BarcodePosition copy$default(BarcodePosition barcodePosition, Point point, Point point2, Point point3, Point point4, double d9, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ BarcodePosition copy$default(BarcodePosition barcodePosition, Point point, Point point2, Point point3, Point point4, double d9, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             point = barcodePosition.topLeft;
         }
-        if ((i10 & 2) != 0) {
+        if ((i7 & 2) != 0) {
             point2 = barcodePosition.topRight;
         }
-        if ((i10 & 4) != 0) {
+        if ((i7 & 4) != 0) {
             point3 = barcodePosition.bottomRight;
         }
-        if ((i10 & 8) != 0) {
+        if ((i7 & 8) != 0) {
             point4 = barcodePosition.bottomLeft;
         }
-        if ((i10 & 16) != 0) {
+        if ((i7 & 16) != 0) {
             d9 = barcodePosition.orientation;
         }
         double d10 = d9;

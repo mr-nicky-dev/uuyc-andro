@@ -1,14 +1,14 @@
 .class public final Landroidx/media/h;
 .super Landroid/service/media/MediaBrowserService;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:LOc/l;
+.field public final a:LQc/m;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;LOc/l;)V
+.method public constructor <init>(Landroid/content/Context;LQc/m;)V
     .locals 0
 
     .line 1
@@ -22,7 +22,7 @@
     .line 5
     .line 6
     .line 7
-    iput-object p2, p0, Landroidx/media/h;->a:LOc/l;
+    iput-object p2, p0, Landroidx/media/h;->a:LQc/m;
 
     .line 8
     .line 9
@@ -35,7 +35,7 @@
     .locals 5
 
     .line 1
-    invoke-static {p3}, Landroid/support/v4/media/session/f;->s(Landroid/os/Bundle;)V
+    invoke-static {p3}, Landroid/support/v4/media/session/f;->y(Landroid/os/Bundle;)V
 
     .line 2
     .line 3
@@ -64,11 +64,11 @@
     .line 13
     .line 14
     :goto_0
-    iget-object p3, p0, Landroidx/media/h;->a:LOc/l;
+    iget-object p3, p0, Landroidx/media/h;->a:LQc/m;
 
     .line 15
     .line 16
-    iget-object v2, p3, LOc/l;->d:Ljava/lang/Object;
+    iget-object v2, p3, LQc/m;->d:Ljava/lang/Object;
 
     .line 17
     .line 18
@@ -117,7 +117,7 @@
     .line 39
     .line 40
     .line 41
-    iput-object v1, p3, LOc/l;->c:Ljava/lang/Object;
+    iput-object v1, p3, LQc/m;->c:Ljava/lang/Object;
 
     .line 42
     .line 43
@@ -142,7 +142,7 @@
     .line 52
     .line 53
     .line 54
-    iget-object v3, p3, LOc/l;->c:Ljava/lang/Object;
+    iget-object v3, p3, LQc/m;->c:Ljava/lang/Object;
 
     .line 55
     .line 56
@@ -167,7 +167,7 @@
     .line 65
     .line 66
     .line 67
-    iget-object p3, p3, LOc/l;->a:Ljava/io/Serializable;
+    iget-object p3, p3, LQc/m;->a:Ljava/io/Serializable;
 
     .line 68
     .line 69
@@ -205,13 +205,13 @@
     const/4 p3, -0x1
 
     .line 86
-    invoke-static {p3, p2, p1}, Lc;->j(IILjava/lang/String;)Landroid/media/session/MediaSessionManager$RemoteUserInfo;
+    invoke-static {p3, p2, p1}, Lc;->k(IILjava/lang/String;)Landroid/media/session/MediaSessionManager$RemoteUserInfo;
 
     .line 87
     .line 88
     .line 89
     :cond_2
-    invoke-virtual {v2}, Landroidx/media/MediaBrowserServiceCompat;->a()La/a;
+    invoke-virtual {v2}, Landroidx/media/MediaBrowserServiceCompat;->a()Lm5/b;
 
     .line 90
     .line 91
@@ -223,12 +223,12 @@
     .locals 0
 
     .line 5
-    iget-object p1, p0, Landroidx/media/h;->a:LOc/l;
+    iget-object p1, p0, Landroidx/media/h;->a:LQc/m;
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 6
-    iget-object p1, p1, LOc/l;->d:Ljava/lang/Object;
+    iget-object p1, p1, LQc/m;->d:Ljava/lang/Object;
 
     check-cast p1, Landroidx/media/MediaBrowserServiceCompat;
 
@@ -241,10 +241,10 @@
     .locals 0
 
     .line 1
-    invoke-static {p3}, Landroid/support/v4/media/session/f;->s(Landroid/os/Bundle;)V
+    invoke-static {p3}, Landroid/support/v4/media/session/f;->y(Landroid/os/Bundle;)V
 
     .line 2
-    iget-object p1, p0, Landroidx/media/h;->a:LOc/l;
+    iget-object p1, p0, Landroidx/media/h;->a:LQc/m;
 
     check-cast p1, Landroidx/media/b;
 
@@ -260,10 +260,10 @@
 .end method
 
 .method public final onLoadItem(Ljava/lang/String;Landroid/service/media/MediaBrowserService$Result;)V
-    .locals 1
+    .locals 2
 
     .line 1
-    iget-object p1, p0, Landroidx/media/h;->a:LOc/l;
+    iget-object p1, p0, Landroidx/media/h;->a:LQc/m;
 
     .line 2
     .line 3
@@ -271,34 +271,38 @@
 
     .line 4
     .line 5
-    new-instance v0, Lt8/b;
+    new-instance v0, LI4/d;
 
     .line 6
     .line 7
-    invoke-direct {v0, p2}, Lt8/b;-><init>(Ljava/lang/Object;)V
+    const/16 v1, 0xb
 
     .line 8
     .line 9
-    .line 10
-    iget-object p1, p1, Landroidx/media/b;->e:Landroidx/media/MediaBrowserServiceCompat;
+    invoke-direct {v0, v1, p2}, LI4/d;-><init>(ILjava/lang/Object;)V
 
+    .line 10
     .line 11
     .line 12
-    iget-object p1, v0, Lt8/b;->a:Ljava/lang/Object;
+    iget-object p1, p1, Landroidx/media/b;->e:Landroidx/media/MediaBrowserServiceCompat;
 
     .line 13
     .line 14
-    check-cast p1, Landroid/service/media/MediaBrowserService$Result;
+    iget-object p1, v0, LI4/d;->b:Ljava/lang/Object;
 
     .line 15
     .line 16
-    const/4 p2, 0x0
+    check-cast p1, Landroid/service/media/MediaBrowserService$Result;
 
     .line 17
+    .line 18
+    const/4 p2, 0x0
+
+    .line 19
     invoke-virtual {p1, p2}, Landroid/service/media/MediaBrowserService$Result;->sendResult(Ljava/lang/Object;)V
 
-    .line 18
-    .line 19
     .line 20
+    .line 21
+    .line 22
     return-void
 .end method

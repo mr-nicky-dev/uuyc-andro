@@ -1,14 +1,14 @@
 .class public final Lcom/remote/proto/SendSnapshotToRom;
 .super Lcom/remote/proto/SendToRom;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final l:I
+.field public final b:I
 
-.field public final m:I
+.field public final c:I
 
-.field public final n:I
+.field public final d:I
 
 
 # direct methods
@@ -24,15 +24,15 @@
     .line 3
     .line 4
     .line 5
-    iput p1, p0, Lcom/remote/proto/SendSnapshotToRom;->l:I
+    iput p1, p0, Lcom/remote/proto/SendSnapshotToRom;->b:I
 
     .line 6
     .line 7
-    iput p2, p0, Lcom/remote/proto/SendSnapshotToRom;->m:I
+    iput p2, p0, Lcom/remote/proto/SendSnapshotToRom;->c:I
 
     .line 8
     .line 9
-    iput p3, p0, Lcom/remote/proto/SendSnapshotToRom;->n:I
+    iput p3, p0, Lcom/remote/proto/SendSnapshotToRom;->d:I
 
     .line 10
     .line 11
@@ -41,7 +41,7 @@
 
 
 # virtual methods
-.method public final q()Lbc/U3;
+.method public final u()Ldc/U3;
     .locals 17
 
     .line 1
@@ -49,7 +49,7 @@
 
     .line 2
     .line 3
-    invoke-super {v1}, Lt5/a;->q()Lbc/U3;
+    invoke-super {v1}, Landroid/support/v4/media/session/f;->u()Ldc/U3;
 
     .line 4
     .line 5
@@ -57,11 +57,11 @@
     move-result-object v2
 
     .line 7
-    sget-object v0, Lda/h;->a:LBf/s;
+    sget-object v0, Lfa/h;->a:LDf/s;
 
     .line 8
     .line 9
-    iget v0, v1, Lcom/remote/proto/SendSnapshotToRom;->m:I
+    iget v0, v1, Lcom/remote/proto/SendSnapshotToRom;->c:I
 
     .line 10
     .line 11
@@ -73,7 +73,7 @@
     move-result-object v0
 
     .line 15
-    new-instance v3, Lye/k;
+    new-instance v3, LAe/l;
 
     .line 16
     .line 17
@@ -81,12 +81,12 @@
 
     .line 18
     .line 19
-    invoke-direct {v3, v4, v0}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v3, v4, v0}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 20
     .line 21
     .line 22
-    iget v0, v1, Lcom/remote/proto/SendSnapshotToRom;->n:I
+    iget v0, v1, Lcom/remote/proto/SendSnapshotToRom;->d:I
 
     .line 23
     .line 24
@@ -98,7 +98,7 @@
     move-result-object v0
 
     .line 28
-    new-instance v4, Lye/k;
+    new-instance v4, LAe/l;
 
     .line 29
     .line 30
@@ -106,12 +106,12 @@
 
     .line 31
     .line 32
-    invoke-direct {v4, v5, v0}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v4, v5, v0}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 33
     .line 34
     .line 35
-    filled-new-array {v3, v4}, [Lye/k;
+    filled-new-array {v3, v4}, [LAe/l;
 
     .line 36
     .line 37
@@ -119,7 +119,7 @@
     move-result-object v0
 
     .line 39
-    invoke-static {v0}, Lze/x;->T([Lye/k;)Ljava/util/Map;
+    invoke-static {v0}, LBe/z;->F([LAe/l;)Ljava/util/Map;
 
     .line 40
     .line 41
@@ -128,7 +128,7 @@
 
     .line 43
     :try_start_0
-    sget-object v0, Lda/h;->a:LBf/s;
+    sget-object v0, Lfa/h;->a:LDf/s;
 
     .line 44
     .line 45
@@ -137,27 +137,27 @@
     .line 46
     .line 47
     .line 48
-    new-instance v4, LAf/B;
+    new-instance v4, LCf/B;
 
     .line 49
     .line 50
-    sget-object v5, LAf/i0;->a:LAf/i0;
+    sget-object v5, LCf/i0;->a:LCf/i0;
 
     .line 51
     .line 52
-    sget-object v5, LAf/H;->a:LAf/H;
+    sget-object v5, LCf/H;->a:LCf/H;
 
     .line 53
     .line 54
     const/4 v6, 0x1
 
     .line 55
-    invoke-direct {v4, v5, v6}, LAf/B;-><init>(Lwf/b;I)V
+    invoke-direct {v4, v5, v6}, LCf/B;-><init>(Lyf/b;I)V
 
     .line 56
     .line 57
     .line 58
-    invoke-virtual {v0, v4, v3}, LBf/c;->d(Lwf/b;Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v0, v4, v3}, LDf/c;->d(Lyf/b;Ljava/lang/Object;)Ljava/lang/String;
 
     .line 59
     .line 60
@@ -199,12 +199,12 @@
 
     .line 74
     .line 75
-    invoke-static {v5, v3, v0}, Lrb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v5, v3, v0}, Ltb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 76
     .line 77
     .line 78
-    sget-object v0, Laa/b;->a:Lye/p;
+    sget-object v0, Lca/c;->a:LAe/q;
 
     .line 79
     .line 80
@@ -215,7 +215,7 @@
 
     .line 82
     :catch_1
-    invoke-static {v3}, Lm5/a;->d0(Ljava/lang/Object;)LBf/m;
+    invoke-static {v3}, Log/c;->T(Ljava/lang/Object;)LDf/m;
 
     .line 83
     .line 84
@@ -232,19 +232,19 @@
 
     .line 90
     :goto_0
-    sget-object v3, Lbc/D6;->f:Lbc/D6;
+    sget-object v3, Ldc/D6;->f:Ldc/D6;
 
     .line 91
     .line 92
-    new-instance v8, Lbc/E6;
+    new-instance v8, Ldc/E6;
 
     .line 93
     .line 94
-    iget v4, v1, Lcom/remote/proto/SendSnapshotToRom;->l:I
+    iget v4, v1, Lcom/remote/proto/SendSnapshotToRom;->b:I
 
     .line 95
     .line 96
-    invoke-direct {v8, v3, v0, v4}, Lbc/E6;-><init>(Lbc/D6;Ljava/lang/String;I)V
+    invoke-direct {v8, v3, v0, v4}, Ldc/E6;-><init>(Ldc/D6;Ljava/lang/String;I)V
 
     .line 97
     .line 98
@@ -290,7 +290,7 @@
     const/4 v14, 0x0
 
     .line 114
-    invoke-static/range {v2 .. v16}, Lbc/U3;->c(Lbc/U3;Lbc/U6;Lbc/M3;Lbc/k4;Lbc/s6;Lbc/g6;Lbc/E6;Lbc/c7;Lbc/g7;Lbc/c5;Lbc/I3;Lbc/i6;Lbc/k6;Lbc/O3;I)Lbc/U3;
+    invoke-static/range {v2 .. v16}, Ldc/U3;->c(Ldc/U3;Ldc/U6;Ldc/M3;Ldc/k4;Ldc/s6;Ldc/g6;Ldc/E6;Ldc/c7;Ldc/g7;Ldc/c5;Ldc/I3;Ldc/i6;Ldc/k6;Ldc/O3;I)Ldc/U3;
 
     .line 115
     .line 116

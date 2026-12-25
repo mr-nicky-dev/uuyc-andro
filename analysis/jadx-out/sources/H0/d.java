@@ -3,29 +3,29 @@ package H0;
 import java.util.List;
 import java.util.ListIterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class d implements ListIterator, Pe.a {
+public final class d implements ListIterator, Re.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f6895a;
+    public final /* synthetic */ int f7370a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Object f6896b;
+    public final Object f7371b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f6897c;
+    public int f7372c;
 
-    public d(int i10, int i11, List list) {
-        this.f6895a = i11;
-        switch (i11) {
+    public d(int i7, int i10, List list) {
+        this.f7370a = i10;
+        switch (i10) {
             case 1:
-                this.f6896b = list;
-                this.f6897c = i10 - 1;
+                this.f7371b = list;
+                this.f7372c = i7 - 1;
                 break;
             default:
-                this.f6896b = list;
-                this.f6897c = i10;
+                this.f7371b = list;
+                this.f7372c = i7;
                 break;
         }
     }
@@ -34,15 +34,15 @@ public final class d implements ListIterator, Pe.a {
     /* JADX WARN: Type inference failed for: r1v1, types: [java.lang.Object, java.util.List] */
     @Override // java.util.ListIterator
     public final void add(Object obj) {
-        switch (this.f6895a) {
+        switch (this.f7370a) {
             case 0:
-                this.f6896b.add(this.f6897c, obj);
-                this.f6897c++;
+                this.f7371b.add(this.f7372c, obj);
+                this.f7372c++;
                 break;
             default:
-                int i10 = this.f6897c + 1;
-                this.f6897c = i10;
-                this.f6896b.add(i10, obj);
+                int i7 = this.f7372c + 1;
+                this.f7372c = i7;
+                this.f7371b.add(i7, obj);
                 break;
         }
     }
@@ -51,21 +51,21 @@ public final class d implements ListIterator, Pe.a {
     /* JADX WARN: Type inference failed for: r1v2, types: [java.lang.Object, java.util.List] */
     @Override // java.util.ListIterator, java.util.Iterator
     public final boolean hasNext() {
-        switch (this.f6895a) {
+        switch (this.f7370a) {
             case 0:
-                return this.f6897c < this.f6896b.size();
+                return this.f7372c < this.f7371b.size();
             default:
-                return this.f6897c < this.f6896b.size() - 1;
+                return this.f7372c < this.f7371b.size() - 1;
         }
     }
 
     @Override // java.util.ListIterator
     public final boolean hasPrevious() {
-        switch (this.f6895a) {
+        switch (this.f7370a) {
             case 0:
-                return this.f6897c > 0;
+                return this.f7372c > 0;
             default:
-                return this.f6897c >= 0;
+                return this.f7372c >= 0;
         }
     }
 
@@ -73,25 +73,25 @@ public final class d implements ListIterator, Pe.a {
     /* JADX WARN: Type inference failed for: r1v2, types: [java.lang.Object, java.util.List] */
     @Override // java.util.ListIterator, java.util.Iterator
     public final Object next() {
-        switch (this.f6895a) {
+        switch (this.f7370a) {
             case 0:
-                int i10 = this.f6897c;
-                this.f6897c = i10 + 1;
-                return this.f6896b.get(i10);
+                int i7 = this.f7372c;
+                this.f7372c = i7 + 1;
+                return this.f7371b.get(i7);
             default:
-                int i11 = this.f6897c + 1;
-                this.f6897c = i11;
-                return this.f6896b.get(i11);
+                int i10 = this.f7372c + 1;
+                this.f7372c = i10;
+                return this.f7371b.get(i10);
         }
     }
 
     @Override // java.util.ListIterator
     public final int nextIndex() {
-        switch (this.f6895a) {
+        switch (this.f7370a) {
             case 0:
-                return this.f6897c;
+                return this.f7372c;
             default:
-                return this.f6897c + 1;
+                return this.f7372c + 1;
         }
     }
 
@@ -99,25 +99,25 @@ public final class d implements ListIterator, Pe.a {
     /* JADX WARN: Type inference failed for: r1v2, types: [java.lang.Object, java.util.List] */
     @Override // java.util.ListIterator
     public final Object previous() {
-        switch (this.f6895a) {
+        switch (this.f7370a) {
             case 0:
-                int i10 = this.f6897c - 1;
-                this.f6897c = i10;
-                return this.f6896b.get(i10);
+                int i7 = this.f7372c - 1;
+                this.f7372c = i7;
+                return this.f7371b.get(i7);
             default:
-                int i11 = this.f6897c;
-                this.f6897c = i11 - 1;
-                return this.f6896b.get(i11);
+                int i10 = this.f7372c;
+                this.f7372c = i10 - 1;
+                return this.f7371b.get(i10);
         }
     }
 
     @Override // java.util.ListIterator
     public final int previousIndex() {
-        switch (this.f6895a) {
+        switch (this.f7370a) {
             case 0:
-                return this.f6897c - 1;
+                return this.f7372c - 1;
             default:
-                return this.f6897c;
+                return this.f7372c;
         }
     }
 
@@ -125,15 +125,15 @@ public final class d implements ListIterator, Pe.a {
     /* JADX WARN: Type inference failed for: r1v0, types: [java.lang.Object, java.util.List] */
     @Override // java.util.ListIterator, java.util.Iterator
     public final void remove() {
-        switch (this.f6895a) {
+        switch (this.f7370a) {
             case 0:
-                int i10 = this.f6897c - 1;
-                this.f6897c = i10;
-                this.f6896b.remove(i10);
+                int i7 = this.f7372c - 1;
+                this.f7372c = i7;
+                this.f7371b.remove(i7);
                 break;
             default:
-                this.f6896b.remove(this.f6897c);
-                this.f6897c--;
+                this.f7371b.remove(this.f7372c);
+                this.f7372c--;
                 break;
         }
     }
@@ -142,12 +142,12 @@ public final class d implements ListIterator, Pe.a {
     /* JADX WARN: Type inference failed for: r0v2, types: [java.lang.Object, java.util.List] */
     @Override // java.util.ListIterator
     public final void set(Object obj) {
-        switch (this.f6895a) {
+        switch (this.f7370a) {
             case 0:
-                this.f6896b.set(this.f6897c, obj);
+                this.f7371b.set(this.f7372c, obj);
                 break;
             default:
-                this.f6896b.set(this.f6897c, obj);
+                this.f7371b.set(this.f7372c, obj);
                 break;
         }
     }

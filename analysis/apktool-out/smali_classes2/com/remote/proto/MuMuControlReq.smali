@@ -1,16 +1,16 @@
 .class public final Lcom/remote/proto/MuMuControlReq;
 .super Lcom/remote/proto/MuMuOperateReq;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final l:I
+.field public final b:I
 
-.field public final m:Lbc/Z3;
+.field public final c:Ldc/Z3;
 
 
 # direct methods
-.method public constructor <init>(ILbc/Z3;)V
+.method public constructor <init>(ILdc/Z3;)V
     .locals 1
 
     .line 1
@@ -22,11 +22,11 @@
     .line 3
     .line 4
     .line 5
-    iput p1, p0, Lcom/remote/proto/MuMuControlReq;->l:I
+    iput p1, p0, Lcom/remote/proto/MuMuControlReq;->b:I
 
     .line 6
     .line 7
-    iput-object p2, p0, Lcom/remote/proto/MuMuControlReq;->m:Lbc/Z3;
+    iput-object p2, p0, Lcom/remote/proto/MuMuControlReq;->c:Ldc/Z3;
 
     .line 8
     .line 9
@@ -35,11 +35,11 @@
 
 
 # virtual methods
-.method public final q()Lbc/U3;
+.method public final u()Ldc/U3;
     .locals 15
 
     .line 1
-    invoke-super {p0}, Lt5/a;->q()Lbc/U3;
+    invoke-super {p0}, Landroid/support/v4/media/session/f;->u()Ldc/U3;
 
     .line 2
     .line 3
@@ -50,7 +50,7 @@
     const/4 v1, 0x0
 
     .line 6
-    iget v2, p0, Lcom/remote/proto/MuMuControlReq;->l:I
+    iget v2, p0, Lcom/remote/proto/MuMuControlReq;->b:I
 
     .line 7
     .line 8
@@ -58,11 +58,11 @@
 
     .line 9
     .line 10
-    new-instance v3, Lbc/k4;
+    new-instance v3, Ldc/k4;
 
     .line 11
     .line 12
-    new-instance v4, Lbc/a4;
+    new-instance v4, Ldc/a4;
 
     .line 13
     .line 14
@@ -74,7 +74,7 @@
     move-result-object v2
 
     .line 18
-    invoke-static {v2}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v2}, Lje/c;->M(Ljava/lang/Object;)Ljava/util/List;
 
     .line 19
     .line 20
@@ -82,11 +82,11 @@
     move-result-object v2
 
     .line 22
-    iget-object v5, p0, Lcom/remote/proto/MuMuControlReq;->m:Lbc/Z3;
+    iget-object v5, p0, Lcom/remote/proto/MuMuControlReq;->c:Ldc/Z3;
 
     .line 23
     .line 24
-    invoke-direct {v4, v2, v5}, Lbc/a4;-><init>(Ljava/util/List;Lbc/Z3;)V
+    invoke-direct {v4, v2, v5}, Ldc/a4;-><init>(Ljava/util/List;Ldc/Z3;)V
 
     .line 25
     .line 26
@@ -95,7 +95,7 @@
 
     .line 28
     .line 29
-    invoke-direct {v3, v1, v4, v1, v2}, Lbc/k4;-><init>(Lbc/m4;Lbc/a4;Lbc/q4;I)V
+    invoke-direct {v3, v1, v4, v1, v2}, Ldc/k4;-><init>(Ldc/m4;Ldc/a4;Ldc/q4;I)V
 
     .line 30
     .line 31
@@ -104,7 +104,7 @@
 
     .line 33
     :cond_0
-    new-instance v3, Lbc/k4;
+    new-instance v3, Ldc/k4;
 
     .line 34
     .line 35
@@ -112,7 +112,7 @@
 
     .line 36
     .line 37
-    invoke-direct {v3, v1, v1, v1, v2}, Lbc/k4;-><init>(Lbc/m4;Lbc/a4;Lbc/q4;I)V
+    invoke-direct {v3, v1, v1, v1, v2}, Ldc/k4;-><init>(Ldc/m4;Ldc/a4;Ldc/q4;I)V
 
     .line 38
     .line 39
@@ -159,7 +159,7 @@
     const/4 v12, 0x0
 
     .line 55
-    invoke-static/range {v0 .. v14}, Lbc/U3;->c(Lbc/U3;Lbc/U6;Lbc/M3;Lbc/k4;Lbc/s6;Lbc/g6;Lbc/E6;Lbc/c7;Lbc/g7;Lbc/c5;Lbc/I3;Lbc/i6;Lbc/k6;Lbc/O3;I)Lbc/U3;
+    invoke-static/range {v0 .. v14}, Ldc/U3;->c(Ldc/U3;Ldc/U6;Ldc/M3;Ldc/k4;Ldc/s6;Ldc/g6;Ldc/E6;Ldc/c7;Ldc/g7;Ldc/c5;Ldc/I3;Ldc/i6;Ldc/k6;Ldc/O3;I)Ldc/U3;
 
     .line 56
     .line 57

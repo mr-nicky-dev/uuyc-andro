@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/ndk/d;
 .super Lio/sentry/s1;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -32,7 +32,7 @@
 
     .line 10
     .line 11
-    invoke-static {p1, v1}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 12
     .line 13
@@ -117,7 +117,7 @@
     move-result-object p1
 
     .line 30
-    invoke-interface {v0, v2, v1, v3, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v2, v1, v3, p1}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 31
     .line 32
@@ -199,7 +199,7 @@
 
     .line 31
     .line 32
-    invoke-interface {p2, v0, p1, v2, v1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p2, v0, p1, v2, v1}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 33
     .line 34
@@ -274,7 +274,7 @@
     move-result-object p1
 
     .line 30
-    invoke-interface {v0, v1, p2, v2, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, p2, v2, p1}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 31
     .line 32
@@ -348,7 +348,7 @@
 
     .line 28
     .line 29
-    invoke-interface {v0, v1, p1, v3, v2}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, p1, v3, v2}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 30
     .line 31
@@ -423,7 +423,7 @@
     move-result-object p1
 
     .line 30
-    invoke-interface {v0, v2, v1, v3, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v2, v1, v3, p1}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 31
     .line 32
@@ -498,7 +498,7 @@
     move-result-object p1
 
     .line 30
-    invoke-interface {v0, v1, p2, v2, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, p2, v2, p1}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 31
     .line 32
@@ -572,7 +572,7 @@
 
     .line 28
     .line 29
-    invoke-interface {v0, v1, p1, v3, v2}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, p1, v3, v2}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 30
     .line 31

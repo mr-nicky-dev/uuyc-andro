@@ -6,12 +6,12 @@ import com.xiaomi.push.ha;
 import com.xiaomi.push.service.XMPushService.b;
 import java.util.Collection;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class y extends XMPushService.j {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private XMPushService f32259a;
+    private XMPushService f31479a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private String f1025a;
@@ -20,64 +20,64 @@ public class y extends XMPushService.j {
     private byte[] f1026a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f32260b;
+    private String f31480b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f32261c;
+    private String f31481c;
 
     public y(XMPushService xMPushService, String str, String str2, String str3, byte[] bArr) {
         super(9);
-        this.f32259a = xMPushService;
+        this.f31479a = xMPushService;
         this.f1025a = str;
         this.f1026a = bArr;
-        this.f32260b = str2;
-        this.f32261c = str3;
+        this.f31480b = str2;
+        this.f31481c = str3;
     }
 
     @Override // com.xiaomi.push.service.XMPushService.j
     /* JADX INFO: renamed from: a */
-    public void mo494a() {
+    public void mo493a() {
         bg.b next;
-        v vVarM871a = w.m871a((Context) this.f32259a);
-        if (vVarM871a == null) {
+        v vVarM870a = w.m870a((Context) this.f31479a);
+        if (vVarM870a == null) {
             try {
-                vVarM871a = w.a(this.f32259a, this.f1025a, this.f32260b, this.f32261c);
+                vVarM870a = w.a(this.f31479a, this.f1025a, this.f31480b, this.f31481c);
             } catch (Exception e5) {
                 com.xiaomi.channel.commonutils.logger.b.d("fail to register push account. " + e5);
             }
         }
-        if (vVarM871a == null) {
+        if (vVarM870a == null) {
             com.xiaomi.channel.commonutils.logger.b.d("no account for registration.");
-            z.a(this.f32259a, ErrorCode.ERROR_AUTHERICATION_ERROR, "no account.");
+            z.a(this.f31479a, ErrorCode.ERROR_AUTHERICATION_ERROR, "no account.");
             return;
         }
-        com.xiaomi.channel.commonutils.logger.b.m165a("do registration now.");
-        Collection<bg.b> collectionM823a = bg.a().m823a("5");
-        if (collectionM823a.isEmpty()) {
-            next = vVarM871a.a(this.f32259a);
-            aj.a(this.f32259a, next);
+        com.xiaomi.channel.commonutils.logger.b.m164a("do registration now.");
+        Collection<bg.b> collectionM822a = bg.a().m822a("5");
+        if (collectionM822a.isEmpty()) {
+            next = vVarM870a.a(this.f31479a);
+            aj.a(this.f31479a, next);
             bg.a().a(next);
         } else {
-            next = collectionM823a.iterator().next();
+            next = collectionM822a.iterator().next();
         }
-        if (!this.f32259a.m784c()) {
+        if (!this.f31479a.m783c()) {
             z.a(this.f1025a, this.f1026a);
-            this.f32259a.a(true);
+            this.f31479a.a(true);
             return;
         }
         try {
             bg.c cVar = next.f944a;
             if (cVar == bg.c.binded) {
-                aj.a(this.f32259a, this.f1025a, this.f1026a);
+                aj.a(this.f31479a, this.f1025a, this.f1026a);
             } else if (cVar == bg.c.unbind) {
                 z.a(this.f1025a, this.f1026a);
-                XMPushService xMPushService = this.f32259a;
+                XMPushService xMPushService = this.f31479a;
                 xMPushService.getClass();
                 xMPushService.a(xMPushService.new b(next));
             }
         } catch (ha e8) {
             com.xiaomi.channel.commonutils.logger.b.d("meet error, disconnect connection. " + e8);
-            this.f32259a.a(10, e8);
+            this.f31479a.a(10, e8);
         }
     }
 

@@ -1,6 +1,6 @@
 .class public Landroidx/lifecycle/N;
 .super Landroid/app/Fragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -16,7 +16,7 @@
 
 
 # instance fields
-.field public a:LA0/C;
+.field public a:Lm8/b;
 
 
 # direct methods
@@ -62,7 +62,7 @@
 
     .line 12
     .line 13
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 14
     .line 15
@@ -118,7 +118,7 @@
     const/4 v0, 0x0
 
     .line 10
-    iput-object v0, p0, Landroidx/lifecycle/N;->a:LA0/C;
+    iput-object v0, p0, Landroidx/lifecycle/N;->a:Lm8/b;
 
     .line 11
     .line 12
@@ -155,7 +155,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Landroidx/lifecycle/N;->a:LA0/C;
+    iget-object v0, p0, Landroidx/lifecycle/N;->a:Lm8/b;
 
     .line 5
     .line 6
@@ -163,7 +163,7 @@
 
     .line 7
     .line 8
-    iget-object v0, v0, LA0/C;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lm8/b;->b:Ljava/lang/Object;
 
     .line 9
     .line 10
@@ -198,7 +198,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Landroidx/lifecycle/N;->a:LA0/C;
+    iget-object v0, p0, Landroidx/lifecycle/N;->a:Lm8/b;
 
     .line 5
     .line 6
@@ -206,7 +206,7 @@
 
     .line 7
     .line 8
-    iget-object v0, v0, LA0/C;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lm8/b;->b:Ljava/lang/Object;
 
     .line 9
     .line 10

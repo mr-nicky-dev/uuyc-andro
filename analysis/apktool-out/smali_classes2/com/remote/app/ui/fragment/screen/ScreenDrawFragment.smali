@@ -1,10 +1,10 @@
 .class public final Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;
 .super Lcom/remote/provider/BlinkFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final synthetic n:[LVe/e;
+.field public static final synthetic n:[LXe/e;
 
 
 # instance fields
@@ -12,7 +12,7 @@
 
 .field public final h:Ljava/lang/Object;
 
-.field public final i:LI7/g;
+.field public final i:Lio/sentry/internal/debugmeta/c;
 
 .field public j:I
 
@@ -28,7 +28,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, LOe/p;
+    new-instance v0, LQe/p;
 
     .line 2
     .line 3
@@ -47,12 +47,12 @@
     const/4 v4, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LOe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2, v3, v4}, LQe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v1, LOe/w;->a:LOe/x;
+    sget-object v1, LQe/w;->a:LQe/x;
 
     .line 14
     .line 15
@@ -64,7 +64,7 @@
     const/4 v1, 0x1
 
     .line 19
-    new-array v1, v1, [LVe/e;
+    new-array v1, v1, [LXe/e;
 
     .line 20
     .line 21
@@ -72,7 +72,7 @@
 
     .line 22
     .line 23
-    sput-object v1, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->n:[LVe/e;
+    sput-object v1, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->n:[LXe/e;
 
     .line 24
     .line 25
@@ -96,35 +96,35 @@
 
     .line 7
     .line 8
-    new-instance v0, LB9/H;
+    new-instance v0, LA9/c;
 
     .line 9
     .line 10
-    const/4 v1, 0x0
+    const/4 v1, 0x1
 
     .line 11
-    invoke-direct {v0, v1, p0}, LB9/H;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LA9/c;-><init>(ILjava/lang/Object;)V
 
     .line 12
     .line 13
     .line 14
-    sget-object v1, Lye/i;->c:Lye/i;
+    sget-object v1, LAe/j;->c:LAe/j;
 
     .line 15
     .line 16
-    new-instance v2, LA9/m;
+    new-instance v2, LA9/d;
 
     .line 17
     .line 18
-    const/4 v3, 0x5
+    const/4 v3, 0x6
 
     .line 19
-    invoke-direct {v2, p0, v0, v3}, LA9/m;-><init>(Landroidx/fragment/app/Fragment;LNe/a;I)V
+    invoke-direct {v2, p0, v0, v3}, LA9/d;-><init>(Landroidx/fragment/app/Fragment;LPe/a;I)V
 
     .line 20
     .line 21
     .line 22
-    invoke-static {v1, v2}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v1, v2}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 23
     .line 24
@@ -136,11 +136,11 @@
 
     .line 27
     .line 28
-    sget-object v0, LB9/G;->i:LB9/G;
+    sget-object v0, LC9/E;->i:LC9/E;
 
     .line 29
     .line 30
-    invoke-static {p0, v0}, Lp4/g;->i(Landroidx/fragment/app/Fragment;LNe/d;)LI7/g;
+    invoke-static {p0, v0}, LE/e;->m(Landroidx/fragment/app/Fragment;LPe/d;)Lio/sentry/internal/debugmeta/c;
 
     .line 31
     .line 32
@@ -148,7 +148,7 @@
     move-result-object v0
 
     .line 34
-    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->i:LI7/g;
+    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->i:Lio/sentry/internal/debugmeta/c;
 
     .line 35
     .line 36
@@ -157,7 +157,7 @@
 
 
 # virtual methods
-.method public final i()Ljava/lang/String;
+.method public final h()Ljava/lang/String;
     .locals 1
 
     .line 1
@@ -168,7 +168,7 @@
     return-object v0
 .end method
 
-.method public final m()LX9/Z;
+.method public final l()LZ9/Z;
     .locals 1
 
     .line 1
@@ -176,7 +176,7 @@
 
     .line 2
     .line 3
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -184,10 +184,44 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LX9/Z;
+    check-cast v0, LZ9/Z;
 
     .line 8
     .line 9
+    return-object v0
+.end method
+
+.method public final n()LO8/t;
+    .locals 2
+
+    .line 1
+    sget-object v0, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->n:[LXe/e;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    aget-object v0, v0, v1
+
+    .line 5
+    .line 6
+    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->i:Lio/sentry/internal/debugmeta/c;
+
+    .line 7
+    .line 8
+    invoke-virtual {v1, p0, v0}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    check-cast v0, LO8/t;
+
+    .line 13
+    .line 14
     return-object v0
 .end method
 
@@ -199,7 +233,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -274,7 +308,7 @@
 
     .line 40
     .line 41
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->q()LO8/t;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->n()LO8/t;
 
     .line 42
     .line 43
@@ -303,12 +337,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->q()LO8/t;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->n()LO8/t;
 
     .line 7
     .line 8
@@ -324,7 +358,7 @@
 
     .line 13
     .line 14
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -340,7 +374,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -350,7 +384,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->m()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->l()LZ9/Z;
 
     .line 10
     .line 11
@@ -358,11 +392,11 @@
     move-result-object p1
 
     .line 13
-    iget-object p1, p1, LX9/Z;->n:LX9/b;
+    iget-object p1, p1, LZ9/Z;->n:LZ9/b;
 
     .line 14
     .line 15
-    invoke-interface {p1}, LX9/b;->n()Z
+    invoke-interface {p1}, LZ9/b;->n()Z
 
     .line 16
     .line 17
@@ -370,7 +404,7 @@
     move-result p1
 
     .line 19
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->q()LO8/t;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->n()LO8/t;
 
     .line 20
     .line 21
@@ -387,7 +421,7 @@
     .line 26
     .line 27
     .line 28
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->q()LO8/t;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->n()LO8/t;
 
     .line 29
     .line 30
@@ -403,193 +437,160 @@
 
     .line 35
     .line 36
-    const/4 v1, 0x7
+    const/16 v1, 0xb
 
     .line 37
+    .line 38
     invoke-direct {v0, v1, p0}, LA0/v;-><init>(ILjava/lang/Object;)V
 
-    .line 38
     .line 39
     .line 40
-    invoke-virtual {p2, v0}, Lcom/remote/app/ui/view/DrawingView;->setOnDrawingStarted(LNe/a;)V
-
     .line 41
+    invoke-virtual {p2, v0}, Lcom/remote/app/ui/view/DrawingView;->setOnDrawingStarted(LPe/a;)V
+
     .line 42
     .line 43
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->q()LO8/t;
-
     .line 44
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->n()LO8/t;
+
     .line 45
     .line 46
-    move-result-object p2
-
     .line 47
-    iget-object p2, p2, LO8/t;->b:Lcom/remote/app/ui/view/DrawingView;
+    move-result-object p2
 
     .line 48
-    .line 49
-    new-instance v0, LB9/F;
-
-    .line 50
-    .line 51
-    const/4 v1, 0x0
-
-    .line 52
-    invoke-direct {v0, p0, v1}, LB9/F;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;I)V
-
-    .line 53
-    .line 54
-    .line 55
-    invoke-virtual {p2, v0}, Lcom/remote/app/ui/view/DrawingView;->setOnDrawingUpdate(LNe/f;)V
-
-    .line 56
-    .line 57
-    .line 58
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->q()LO8/t;
-
-    .line 59
-    .line 60
-    .line 61
-    move-result-object p2
-
-    .line 62
     iget-object p2, p2, LO8/t;->b:Lcom/remote/app/ui/view/DrawingView;
 
-    .line 63
-    .line 64
-    new-instance v0, LB9/F;
+    .line 49
+    .line 50
+    new-instance v0, LC9/D;
 
+    .line 51
+    .line 52
+    const/4 v1, 0x0
+
+    .line 53
+    invoke-direct {v0, p0, v1}, LC9/D;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;I)V
+
+    .line 54
+    .line 55
+    .line 56
+    invoke-virtual {p2, v0}, Lcom/remote/app/ui/view/DrawingView;->setOnDrawingUpdate(LPe/f;)V
+
+    .line 57
+    .line 58
+    .line 59
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->n()LO8/t;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object p2
+
+    .line 63
+    iget-object p2, p2, LO8/t;->b:Lcom/remote/app/ui/view/DrawingView;
+
+    .line 64
     .line 65
+    new-instance v0, LC9/D;
+
     .line 66
+    .line 67
     const/4 v1, 0x1
 
-    .line 67
-    invoke-direct {v0, p0, v1}, LB9/F;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;I)V
-
     .line 68
+    invoke-direct {v0, p0, v1}, LC9/D;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;I)V
+
     .line 69
     .line 70
-    invoke-virtual {p2, v0}, Lcom/remote/app/ui/view/DrawingView;->setOnDrawingFinished(LNe/f;)V
-
     .line 71
+    invoke-virtual {p2, v0}, Lcom/remote/app/ui/view/DrawingView;->setOnDrawingFinished(LPe/f;)V
+
     .line 72
     .line 73
+    .line 74
     if-nez p1, :cond_0
 
-    .line 74
     .line 75
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->q()LO8/t;
-
     .line 76
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->n()LO8/t;
+
     .line 77
     .line 78
+    .line 79
     move-result-object p1
 
-    .line 79
+    .line 80
     iget-object p1, p1, LO8/t;->b:Lcom/remote/app/ui/view/DrawingView;
 
-    .line 80
     .line 81
-    new-instance p2, LB1/O;
-
     .line 82
+    new-instance p2, LC0/Q;
+
     .line 83
+    .line 84
     const/4 v0, 0x5
 
-    .line 84
-    invoke-direct {p2, v0}, LB1/O;-><init>(I)V
-
     .line 85
+    invoke-direct {p2, v0}, LC0/Q;-><init>(I)V
+
     .line 86
     .line 87
-    invoke-virtual {p1, p2}, Lcom/remote/app/ui/view/DrawingView;->setOnTouchEventRedirected(LNe/d;)V
-
     .line 88
+    invoke-virtual {p1, p2}, Lcom/remote/app/ui/view/DrawingView;->setOnTouchEventRedirected(LPe/d;)V
+
     .line 89
     .line 90
+    .line 91
     :cond_0
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getViewLifecycleOwner()Landroidx/lifecycle/v;
 
-    .line 91
     .line 92
     .line 93
-    move-result-object p1
-
     .line 94
-    const-string p2, "getViewLifecycleOwner(...)"
+    move-result-object p1
 
     .line 95
-    .line 96
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string p2, "getViewLifecycleOwner(...)"
 
+    .line 96
     .line 97
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 98
     .line 99
+    .line 100
     invoke-static {p1}, Landroidx/lifecycle/S;->j(Landroidx/lifecycle/v;)Landroidx/lifecycle/q;
 
-    .line 100
     .line 101
     .line 102
+    .line 103
     move-result-object p1
 
-    .line 103
-    new-instance p2, LA9/l;
-
     .line 104
+    new-instance p2, LAc/q;
+
     .line 105
-    const/16 v0, 0x12
-
     .line 106
-    .line 107
-    const/4 v1, 0x0
+    const/16 v0, 0x16
 
+    .line 107
     .line 108
-    invoke-direct {p2, p0, v1, v0}, LA9/l;-><init>(Ljava/lang/Object;LCe/d;I)V
+    const/4 v1, 0x0
 
     .line 109
+    invoke-direct {p2, p0, v1, v0}, LAc/q;-><init>(Ljava/lang/Object;LEe/e;I)V
+
     .line 110
     .line 111
+    .line 112
     const/4 v0, 0x3
 
-    .line 112
-    invoke-static {p1, v1, v1, p2, v0}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
-
     .line 113
+    invoke-static {p1, v1, v1, p2, v0}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
+
     .line 114
     .line 115
+    .line 116
     return-void
-.end method
-
-.method public final q()LO8/t;
-    .locals 2
-
-    .line 1
-    sget-object v0, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->n:[LVe/e;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    aget-object v0, v0, v1
-
-    .line 5
-    .line 6
-    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/ScreenDrawFragment;->i:LI7/g;
-
-    .line 7
-    .line 8
-    invoke-virtual {v1, p0, v0}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v0
-
-    .line 12
-    check-cast v0, LO8/t;
-
-    .line 13
-    .line 14
-    return-object v0
 .end method

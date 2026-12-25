@@ -2,22 +2,22 @@ package G7;
 
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public ArrayList f6429a;
+    public ArrayList f7028a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f6430b;
+    public int f7029b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public String f6431c;
+    public String f7030c;
 
     public final String toString() {
-        String string = "mCdnChannel=" + this.f6431c + ", mTotalWeight=" + this.f6430b;
-        for (c cVar : this.f6429a) {
+        String string = "mCdnChannel=" + this.f7030c + ", mTotalWeight=" + this.f7029b;
+        for (c cVar : this.f7028a) {
             StringBuilder sbP = H.b.p(string, ", cdnUrlUnit=");
             sbP.append(cVar.toString());
             sbP.append(" ");

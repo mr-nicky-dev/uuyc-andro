@@ -1,6 +1,6 @@
 .class public final Lio/sentry/K;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/Q;
@@ -341,7 +341,7 @@
     return v0
 .end method
 
-.method public final p(LU3/l;Lio/sentry/G;)Lio/sentry/protocol/t;
+.method public final p(LU3/e;Lio/sentry/G;)Lio/sentry/protocol/t;
     .locals 1
 
     .line 1
@@ -349,7 +349,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1, p2}, Lio/sentry/u1;->p(LU3/l;Lio/sentry/G;)Lio/sentry/protocol/t;
+    invoke-virtual {v0, p1, p2}, Lio/sentry/u1;->p(LU3/e;Lio/sentry/G;)Lio/sentry/protocol/t;
 
     .line 4
     .line 5

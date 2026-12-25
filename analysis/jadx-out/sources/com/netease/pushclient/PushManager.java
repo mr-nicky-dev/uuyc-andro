@@ -14,10 +14,9 @@ import com.netease.push.utils.ApplicationLifeListener;
 import com.netease.push.utils.PushConstantsImpl;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
-import p109h8.e;
+import p112h8.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class PushManager {
     public static final String NGPUSHLIB_VERSION = "3.0.9";
@@ -31,14 +30,14 @@ public final class PushManager {
     private static Class<?> s_clazzImpl;
     private static OnSubscriberListener subscriberListener;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface NgPushCallback {
-        void onFailed(String str, int i10, String str2);
+        void onFailed(String str, int i7, String str2);
 
         void onSuccess(String str);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface PushManagerCallback {
         void onInitFailed(String str);
 
@@ -92,7 +91,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("bindAccount exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("bindAccount exception:"), TAG);
         }
     }
 
@@ -104,7 +103,7 @@ public final class PushManager {
             return ((Boolean) ReflectInterface.refectCall(null, jSONObject.toString())).booleanValue();
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("checkNotifySetting exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("checkNotifySetting exception:"), TAG);
             return false;
         }
     }
@@ -117,7 +116,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("clearContext exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("clearContext exception:"), TAG);
         }
     }
 
@@ -137,7 +136,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("createPushChannel exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("createPushChannel exception:"), TAG);
         }
     }
 
@@ -149,7 +148,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("enableLight exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("enableLight exception:"), TAG);
         }
     }
 
@@ -161,7 +160,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("enableMultiPackSupport exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("enableMultiPackSupport exception:"), TAG);
         }
     }
 
@@ -173,7 +172,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("enableRepeatProtect exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("enableRepeatProtect exception:"), TAG);
         }
     }
 
@@ -185,7 +184,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("enableSound exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("enableSound exception:"), TAG);
         }
     }
 
@@ -197,7 +196,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("enableVibrate exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("enableVibrate exception:"), TAG);
         }
     }
 
@@ -210,7 +209,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("extendFunc exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("extendFunc exception:"), TAG);
         }
     }
 
@@ -222,7 +221,7 @@ public final class PushManager {
             return (String) ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("find exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("find exception:"), TAG);
             return "";
         }
     }
@@ -235,7 +234,7 @@ public final class PushManager {
             return (String) ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("getAppID exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("getAppID exception:"), TAG);
             return "";
         }
     }
@@ -248,7 +247,7 @@ public final class PushManager {
             return (String) ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("getAppKey exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("getAppKey exception:"), TAG);
             return "";
         }
     }
@@ -260,7 +259,7 @@ public final class PushManager {
             return (Context) ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("getContext exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("getContext exception:"), TAG);
             return null;
         }
     }
@@ -272,7 +271,7 @@ public final class PushManager {
             return (String) ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("getDevId exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("getDevId exception:"), TAG);
             return "";
         }
     }
@@ -284,7 +283,7 @@ public final class PushManager {
             return (String) ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("getSdkVersion exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("getSdkVersion exception:"), TAG);
             return "";
         }
     }
@@ -298,7 +297,7 @@ public final class PushManager {
             return "";
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("getSenderID exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("getSenderID exception:"), TAG);
             return "";
         }
     }
@@ -311,7 +310,7 @@ public final class PushManager {
             return "";
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("getSenderID exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("getSenderID exception:"), TAG);
             return "";
         }
     }
@@ -323,7 +322,7 @@ public final class PushManager {
             return (String) ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("getDevId exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("getDevId exception:"), TAG);
             return "";
         }
     }
@@ -335,7 +334,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("goToNotificationSetting exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("goToNotificationSetting exception:"), TAG);
         }
     }
 
@@ -352,7 +351,7 @@ public final class PushManager {
         } catch (JSONException e5) {
             e5.printStackTrace();
             onInitFailed(1, e5.toString());
-            c0.x(e5, new StringBuilder("init exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("init exception:"), TAG);
         }
     }
 
@@ -371,7 +370,7 @@ public final class PushManager {
         } catch (JSONException e5) {
             e5.printStackTrace();
             onInitFailed(1, e5.toString());
-            c0.x(e5, new StringBuilder("initWithProductId exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("initWithProductId exception:"), TAG);
         }
     }
 
@@ -385,12 +384,12 @@ public final class PushManager {
         return onFront;
     }
 
-    public static void onCallbackFailed(String str, int i10, String str2) {
+    public static void onCallbackFailed(String str, int i7, String str2) {
         String str3 = TAG;
         Log.i(str3, "onCallbacFailed, resultDataJson:" + str);
-        Log.i(str3, "onCallbacFailed, errorCode:" + i10);
+        Log.i(str3, "onCallbacFailed, errorCode:" + i7);
         Log.i(str3, "onCallbacFailed, msg:" + str2);
-        ngpush_callback.onFailed(str, i10, str2);
+        ngpush_callback.onFailed(str, i7, str2);
     }
 
     public static void onCallbackSuccess(String str) {
@@ -404,7 +403,7 @@ public final class PushManager {
         }
     }
 
-    public static void onInitFailed(int i10, String str) {
+    public static void onInitFailed(int i7, String str) {
         Log.i(TAG, "onInitFailed, reason:" + str);
         s_callback.onInitFailed(str);
     }
@@ -414,12 +413,12 @@ public final class PushManager {
         s_callback.onInitSuccess();
     }
 
-    public static void onRequestPermissionsResult(int i10, String[] strArr, int[] iArr) {
+    public static void onRequestPermissionsResult(int i7, String[] strArr, int[] iArr) {
         Log.i(TAG, "onRequestPermissionsResult");
         try {
             Context context = PushManagerImpl.s_context;
             s_clazzImpl = PushManagerImpl.class;
-            PushManagerImpl.class.getMethod("onRequestPermissionsResult", Integer.TYPE, strArr.getClass(), iArr.getClass()).invoke(null, Integer.valueOf(i10), strArr, iArr);
+            PushManagerImpl.class.getMethod("onRequestPermissionsResult", Integer.TYPE, strArr.getClass(), iArr.getClass()).invoke(null, Integer.valueOf(i7), strArr, iArr);
         } catch (Exception e5) {
             e5.printStackTrace();
             e.k(e5, new StringBuilder("onRequestPermissionsResult exception:"), TAG);
@@ -484,7 +483,7 @@ public final class PushManager {
             ReflectInterface.refectCall(context, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("reportClickNotification exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("reportClickNotification exception:"), TAG);
         }
     }
 
@@ -498,7 +497,7 @@ public final class PushManager {
             ReflectInterface.refectCall(context, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("reportNotificationOpened exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("reportNotificationOpened exception:"), TAG);
         }
     }
 
@@ -511,11 +510,11 @@ public final class PushManager {
             JSONObject jSONObject = new JSONObject();
             jSONObject.put("methodId", "setAppID");
             jSONObject.put("serviceType", str);
-            jSONObject.put(b.f25291u, str2);
+            jSONObject.put(b.f24524u, str2);
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setAppID exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setAppID exception:"), TAG);
         }
     }
 
@@ -528,7 +527,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setAppKey exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setAppKey exception:"), TAG);
         }
     }
 
@@ -541,7 +540,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setEnableStartOtherService exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setEnableStartOtherService exception:"), TAG);
         }
     }
 
@@ -556,7 +555,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setFeature exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setFeature exception:"), TAG);
         }
     }
 
@@ -576,7 +575,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setIsShowDefualtDialog exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setIsShowDefualtDialog exception:"), TAG);
         }
     }
 
@@ -591,22 +590,22 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setNiePushAddr exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setNiePushAddr exception:"), TAG);
         }
     }
 
-    public static void setNiepushMode(int i10) {
+    public static void setNiepushMode(int i7) {
         String str = TAG;
         Log.i(str, "setNiepushMode");
-        Log.d(str, "mode:" + i10);
+        Log.d(str, "mode:" + i7);
         try {
             JSONObject jSONObject = new JSONObject();
             jSONObject.put("methodId", "setNiepushMode");
-            jSONObject.put("mode", i10);
+            jSONObject.put("mode", i7);
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setNiepushMode exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setNiepushMode exception:"), TAG);
         }
     }
 
@@ -615,12 +614,12 @@ public final class PushManager {
         try {
             JSONObject jSONObject = new JSONObject();
             jSONObject.put("methodId", "setNotUsePushPlatform");
-            jSONObject.put(b.f25274b, str);
+            jSONObject.put(b.f24507b, str);
             jSONObject.put("result", z);
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setNotUsePushPlatform exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setNotUsePushPlatform exception:"), TAG);
         }
     }
 
@@ -631,18 +630,18 @@ public final class PushManager {
         Log.e(str, "setOnFront after PushManager.onFront:" + onFront);
     }
 
-    public static void setPermissionPromptTimes(Context context, int i10) {
+    public static void setPermissionPromptTimes(Context context, int i7) {
         String str = TAG;
         Log.i(str, "setPermissionPromptTimes");
-        Log.d(str, "timesLimit:" + i10);
+        Log.d(str, "timesLimit:" + i7);
         try {
             JSONObject jSONObject = new JSONObject();
             jSONObject.put("methodId", "setPermissionPromptTimes");
-            jSONObject.put("timesLimit", i10);
+            jSONObject.put("timesLimit", i7);
             ReflectInterface.refectCall(context, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setPermissionPromptTimes exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setPermissionPromptTimes exception:"), TAG);
         }
     }
 
@@ -657,7 +656,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setPermissionTips exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setPermissionTips exception:"), TAG);
         }
     }
 
@@ -671,7 +670,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setProductId exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setProductId exception:"), TAG);
         }
     }
 
@@ -686,7 +685,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setPushAddr exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setPushAddr exception:"), TAG);
         }
     }
 
@@ -700,19 +699,19 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setRefuseTime exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setRefuseTime exception:"), TAG);
         }
     }
 
-    public static void setRepeatProtectInterval(int i10) {
+    public static void setRepeatProtectInterval(int i7) {
         try {
             JSONObject jSONObject = new JSONObject();
             jSONObject.put("methodId", "setRepeatProtectInterval");
-            jSONObject.put("interval", i10);
+            jSONObject.put("interval", i7);
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setRepeatProtectInterval exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setRepeatProtectInterval exception:"), TAG);
         }
     }
 
@@ -727,7 +726,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setSdkgate exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setSdkgate exception:"), TAG);
         }
     }
 
@@ -744,7 +743,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("setSenderID exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("setSenderID exception:"), TAG);
         }
     }
 
@@ -761,7 +760,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("startService exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("startService exception:"), TAG);
         }
     }
 
@@ -773,7 +772,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("stopService exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("stopService exception:"), TAG);
         }
     }
 
@@ -814,7 +813,7 @@ public final class PushManager {
             ReflectInterface.refectCall(null, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("terminatePush exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("terminatePush exception:"), TAG);
         }
     }
 
@@ -846,7 +845,7 @@ public final class PushManager {
             ReflectInterface.refectCall(context, jSONObject.toString());
         } catch (JSONException e5) {
             e5.printStackTrace();
-            c0.x(e5, new StringBuilder("reportNotificationOpened exception:"), TAG);
+            com.meizu.cloud.pushsdk.handler.e.B(e5, new StringBuilder("reportNotificationOpened exception:"), TAG);
         }
     }
 

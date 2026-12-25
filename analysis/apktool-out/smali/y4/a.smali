@@ -1,6 +1,6 @@
 .class public final Ly4/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/app/Application$ActivityLifecycleCallbacks;
@@ -132,7 +132,7 @@
 
     .line 15
     .line 16
-    invoke-static {p1, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 17
     .line 18
@@ -194,11 +194,11 @@
 
     .line 47
     :try_start_0
-    iget-object v4, p1, Lo4/c;->a:LP/h;
+    iget-object v4, p1, Lo4/c;->a:LP/g;
 
     .line 48
     .line 49
-    iget-wide v4, v4, LP/h;->b:J
+    iget-wide v4, v4, LP/g;->b:J
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
@@ -225,7 +225,7 @@
 
     .line 59
     .line 60
-    iget-object v0, v0, Ld4/p;->g:LU7/e;
+    iget-object v0, v0, Ld4/p;->g:Lbg/i;
 
     .line 61
     .line 62
@@ -241,7 +241,7 @@
 
     .line 67
     .line 68
-    iget-object v3, v0, LU7/e;->a:Ljava/lang/Object;
+    iget-object v3, v0, Lbg/i;->b:Ljava/lang/Object;
 
     .line 69
     .line 70
@@ -269,11 +269,11 @@
 
     .line 81
     :try_start_1
-    iget-object v4, p1, Lo4/c;->a:LP/h;
+    iget-object v4, p1, Lo4/c;->a:LP/g;
 
     .line 82
     .line 83
-    iget-object v4, v4, LP/h;->d:Ljava/lang/Object;
+    iget-object v4, v4, LP/g;->d:Ljava/lang/Object;
 
     .line 84
     .line 85
@@ -342,7 +342,7 @@
     const/4 v3, 0x0
 
     .line 118
-    invoke-virtual {v0, v1, v2, p1, v3}, LU7/e;->Q(Ljava/lang/String;Ly4/g;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, v1, v2, p1, v3}, Lbg/i;->v(Ljava/lang/String;Ly4/g;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 119
     .line 120
@@ -420,7 +420,7 @@
 
     .line 15
     .line 16
-    invoke-static {p1, v0}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 17
     .line 18
@@ -482,11 +482,11 @@
 
     .line 47
     :try_start_0
-    iget-object v2, p1, Lo4/c;->a:LP/h;
+    iget-object v2, p1, Lo4/c;->a:LP/g;
 
     .line 48
     .line 49
-    iget-wide v2, v2, LP/h;->b:J
+    iget-wide v2, v2, LP/g;->b:J
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
@@ -504,7 +504,7 @@
 
     .line 56
     .line 57
-    iget-object v0, v0, Ld4/p;->g:LU7/e;
+    iget-object v0, v0, Ld4/p;->g:Lbg/i;
 
     .line 58
     .line 59
@@ -520,7 +520,7 @@
 
     .line 64
     .line 65
-    iget-object v3, v0, LU7/e;->a:Ljava/lang/Object;
+    iget-object v3, v0, Lbg/i;->b:Ljava/lang/Object;
 
     .line 66
     .line 67
@@ -548,11 +548,11 @@
 
     .line 78
     :try_start_1
-    iget-object v4, p1, Lo4/c;->a:LP/h;
+    iget-object v4, p1, Lo4/c;->a:LP/g;
 
     .line 79
     .line 80
-    iget-object v4, v4, LP/h;->d:Ljava/lang/Object;
+    iget-object v4, v4, LP/g;->d:Ljava/lang/Object;
 
     .line 81
     .line 82
@@ -621,7 +621,7 @@
     const/4 v3, 0x0
 
     .line 115
-    invoke-virtual {v0, v1, v2, p1, v3}, LU7/e;->Q(Ljava/lang/String;Ly4/g;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, v1, v2, p1, v3}, Lbg/i;->v(Ljava/lang/String;Ly4/g;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 116
     .line 117

@@ -1,12 +1,12 @@
 package com.meizu.cloud.pushsdk;
 
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.content.Intent;
 import android.text.TextUtils;
 import com.meizu.cloud.pushinternal.DebugLogger;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 import com.meizu.cloud.pushsdk.util.MzSystemUtils;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class a {
@@ -43,7 +43,7 @@ public class a {
         try {
             context.startService(intent);
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("start service error "), "PullUpPush");
+            AbstractC0945a.y(e5, new StringBuilder("start service error "), "PullUpPush");
         }
     }
 

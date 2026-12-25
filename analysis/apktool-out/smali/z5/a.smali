@@ -1,6 +1,6 @@
 .class public final Lz5/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -496,7 +496,7 @@
 
     .line 18
     .line 19
-    invoke-static {}, LB5/c;->a()LB5/c;
+    invoke-static {}, LU7/e;->E()LU7/e;
 
     .line 20
     .line 21
@@ -504,73 +504,77 @@
     move-result-object v0
 
     .line 23
-    iget-object v0, v0, LB5/c;->a:Landroid/content/Context;
+    iget-object v0, v0, LU7/e;->a:Ljava/lang/Object;
 
     .line 24
     .line 25
-    invoke-static {v0}, LC5/a;->a(Landroid/content/Context;)LC5/a;
+    check-cast v0, Landroid/content/Context;
 
     .line 26
     .line 27
+    invoke-static {v0}, LC5/a;->a(Landroid/content/Context;)LC5/a;
+
     .line 28
+    .line 29
+    .line 30
     move-result-object v0
 
-    .line 29
+    .line 31
     const/4 v1, 0x1
 
-    .line 30
-    aget-object v2, p0, v1
-
-    .line 31
     .line 32
-    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    aget-object v2, p0, v1
 
     .line 33
     .line 34
+    invoke-static {v2}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
     .line 35
+    .line 36
+    .line 37
     move-result v2
 
-    .line 36
+    .line 38
     if-nez v2, :cond_2
 
-    .line 37
-    .line 38
+    .line 39
+    .line 40
     const/4 v2, 0x2
 
-    .line 39
-    aget-object v3, p0, v2
-
-    .line 40
     .line 41
-    invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+    aget-object v3, p0, v2
 
     .line 42
     .line 43
+    invoke-static {v3}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
     .line 44
+    .line 45
+    .line 46
     move-result v3
 
-    .line 45
+    .line 47
     if-eqz v3, :cond_1
 
-    .line 46
-    .line 47
+    .line 48
+    .line 49
     goto :goto_0
 
-    .line 48
+    .line 50
     :cond_1
     aget-object v1, p0, v1
 
-    .line 49
-    .line 50
-    aget-object p0, p0, v2
-
     .line 51
     .line 52
-    invoke-virtual {v0, v1, p0}, LC5/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    aget-object p0, p0, v2
 
     .line 53
     .line 54
+    invoke-virtual {v0, v1, p0}, LC5/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+
     .line 55
+    .line 56
+    .line 57
     :cond_2
     :goto_0
     return-void

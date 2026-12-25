@@ -1,82 +1,82 @@
 package androidx.compose.foundation.gestures;
 
-import Aa.C0070k;
-import Ce.d;
-import Ee.c;
-import Oe.s;
+import C0.r;
+import Ee.e;
+import Ge.c;
+import Qe.s;
 import S0.p;
+import Y4.b;
 import p032c0.W;
-import p032c0.f0;
-import p061e0.C1642k0;
-import p061e0.EnumC1624b0;
-import p061e0.l0;
-import p061e0.m0;
-import p061e0.n0;
-import p061e0.y0;
-import p179m5.b;
-import p249r0.g0;
+import p055da.h;
+import p062e0.C1664j0;
+import p062e0.EnumC1646a0;
+import p062e0.k0;
+import p062e0.l0;
+import p062e0.m0;
+import p062e0.x0;
+import p248r0.h0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final f0 f18272a = new f0(5);
+    public static final h f18811a = new h(5);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final l0 f18273b = new l0();
+    public static final k0 f18812b = new k0();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final C1642k0 f18274c = new C1642k0();
+    public static final C1664j0 f18813c = new C1664j0();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final m0 f18275d = new m0();
+    public static final l0 f18814d = new l0();
 
     /* JADX WARN: Code duplicated, block: B:7:0x0013  */
-    public static final Object a(y0 y0Var, long j, c cVar) {
-        n0 n0Var;
+    public static final Object a(x0 x0Var, long j, c cVar) {
+        m0 m0Var;
         s sVar;
-        y0 y0Var2;
-        if (cVar instanceof n0) {
-            n0Var = (n0) cVar;
-            int i10 = n0Var.f32842d;
-            if ((i10 & Integer.MIN_VALUE) != 0) {
-                n0Var.f32842d = i10 - Integer.MIN_VALUE;
+        x0 x0Var2;
+        if (cVar instanceof m0) {
+            m0Var = (m0) cVar;
+            int i7 = m0Var.f33324d;
+            if ((i7 & Integer.MIN_VALUE) != 0) {
+                m0Var.f33324d = i7 - Integer.MIN_VALUE;
             } else {
-                n0Var = new n0(cVar);
+                m0Var = new m0(cVar);
             }
         } else {
-            n0Var = new n0(cVar);
+            m0Var = new m0(cVar);
         }
-        Object obj = n0Var.f32841c;
-        De.a aVar = De.a.f4909a;
-        int i11 = n0Var.f32842d;
-        if (i11 == 0) {
-            b.R(obj);
+        Object obj = m0Var.f33323c;
+        Fe.a aVar = Fe.a.f6699a;
+        int i10 = m0Var.f33324d;
+        if (i10 == 0) {
+            b.P(obj);
             sVar = new s();
-            W w4 = W.f22032a;
-            C0070k c0070k = new C0070k(y0Var, j, sVar, (d) null, 6);
-            n0Var.f32839a = y0Var;
-            n0Var.f32840b = sVar;
-            n0Var.f32842d = 1;
-            if (y0Var.f(w4, c0070k, n0Var) == aVar) {
+            W w4 = W.f21325a;
+            r rVar = new r(x0Var, j, sVar, (e) null, 6);
+            m0Var.f33321a = x0Var;
+            m0Var.f33322b = sVar;
+            m0Var.f33324d = 1;
+            if (x0Var.f(w4, rVar, m0Var) == aVar) {
                 return aVar;
             }
-            y0Var2 = y0Var;
+            x0Var2 = x0Var;
         } else {
-            if (i11 != 1) {
+            if (i10 != 1) {
                 throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
             }
-            s sVar2 = n0Var.f32840b;
-            y0 y0Var3 = n0Var.f32839a;
-            b.R(obj);
+            s sVar2 = m0Var.f33322b;
+            x0 x0Var3 = m0Var.f33321a;
+            b.P(obj);
             sVar = sVar2;
-            y0Var2 = y0Var3;
+            x0Var2 = x0Var3;
         }
-        return new Y0.b(y0Var2.h(sVar.f11153a));
+        return new Y0.b(x0Var2.h(sVar.f12323a));
     }
 
-    public static p b(g0 g0Var, EnumC1624b0 enumC1624b0, boolean z, boolean z2) {
-        return new ScrollableElement(g0Var, enumC1624b0, z, z2);
+    public static p b(h0 h0Var, EnumC1646a0 enumC1646a0, boolean z, boolean z2) {
+        return new ScrollableElement(h0Var, enumC1646a0, z, z2);
     }
 }

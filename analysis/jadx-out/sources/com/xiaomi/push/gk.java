@@ -2,7 +2,7 @@ package com.xiaomi.push;
 
 import java.nio.ByteBuffer;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class gk extends ge {
     public gk() {
@@ -13,13 +13,13 @@ public final class gk extends ge {
 
     @Override // com.xiaomi.push.ge
     /* JADX INFO: renamed from: a */
-    public ByteBuffer mo515a(ByteBuffer byteBuffer) {
-        return m518a().length == 0 ? byteBuffer : super.mo515a(byteBuffer);
+    public ByteBuffer mo514a(ByteBuffer byteBuffer) {
+        return m517a().length == 0 ? byteBuffer : super.mo514a(byteBuffer);
     }
 
     @Override // com.xiaomi.push.ge
     public int c() {
-        if (m518a().length == 0) {
+        if (m517a().length == 0) {
             return 0;
         }
         return super.c();

@@ -1,6 +1,6 @@
 .class public Landroidx/appcompat/widget/ScrollingTabContainerView;
 .super Landroid/widget/HorizontalScrollView;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/widget/AdapterView$OnItemSelectedListener;
@@ -466,7 +466,7 @@
     move-result-object p1
 
     .line 8
-    invoke-static {p1}, Lt8/b;->s(Landroid/content/Context;)Lt8/b;
+    invoke-static {p1}, LI4/c;->j(Landroid/content/Context;)LI4/c;
 
     .line 9
     .line 10
@@ -474,7 +474,7 @@
     move-result-object p1
 
     .line 12
-    invoke-virtual {p1}, Lt8/b;->v()I
+    invoke-virtual {p1}, LI4/c;->s()I
 
     .line 13
     .line 14
@@ -487,7 +487,7 @@
     .line 17
     .line 18
     .line 19
-    iget-object p1, p1, Lt8/b;->a:Ljava/lang/Object;
+    iget-object p1, p1, LI4/c;->b:Ljava/lang/Object;
 
     .line 20
     .line 21

@@ -5,7 +5,7 @@ import java.util.BitSet;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ir implements jm<ir, Object>, Serializable, Cloneable {
 
@@ -70,60 +70,60 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
     private static final kc f586a = new kc("XmPushActionAckMessage");
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final ju f31789a = new ju("", (byte) 11, 1);
+    private static final ju f31009a = new ju("", (byte) 11, 1);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final ju f31790b = new ju("", (byte) 12, 2);
+    private static final ju f31010b = new ju("", (byte) 12, 2);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final ju f31791c = new ju("", (byte) 11, 3);
+    private static final ju f31011c = new ju("", (byte) 11, 3);
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static final ju f31792d = new ju("", (byte) 11, 4);
+    private static final ju f31012d = new ju("", (byte) 11, 4);
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static final ju f31793e = new ju("", (byte) 10, 5);
+    private static final ju f31013e = new ju("", (byte) 10, 5);
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static final ju f31794f = new ju("", (byte) 11, 6);
+    private static final ju f31014f = new ju("", (byte) 11, 6);
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private static final ju f31795g = new ju("", (byte) 11, 7);
+    private static final ju f31015g = new ju("", (byte) 11, 7);
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private static final ju f31796h = new ju("", (byte) 12, 8);
+    private static final ju f31016h = new ju("", (byte) 12, 8);
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private static final ju f31797i = new ju("", (byte) 11, 9);
+    private static final ju f31017i = new ju("", (byte) 11, 9);
     private static final ju j = new ju("", (byte) 11, 10);
     private static final ju k = new ju("", (byte) 2, 11);
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private static final ju f31798l = new ju("", (byte) 11, 12);
+    private static final ju f31018l = new ju("", (byte) 11, 12);
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private static final ju f31799m = new ju("", (byte) 11, 13);
+    private static final ju f31019m = new ju("", (byte) 11, 13);
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private static final ju f31800n = new ju("", (byte) 11, 14);
+    private static final ju f31020n = new ju("", (byte) 11, 14);
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    private static final ju f31801o = new ju("", (byte) 6, 15);
+    private static final ju f31021o = new ju("", (byte) 6, 15);
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private static final ju f31802p = new ju("", (byte) 6, 16);
+    private static final ju f31022p = new ju("", (byte) 6, 16);
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    private static final ju f31803q = new ju("", (byte) 11, 20);
+    private static final ju f31023q = new ju("", (byte) 11, 20);
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    private static final ju f31804r = new ju("", (byte) 11, 21);
+    private static final ju f31024r = new ju("", (byte) 11, 21);
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    private static final ju f31805s = new ju("", (byte) 8, 22);
+    private static final ju f31025s = new ju("", (byte) 8, 22);
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    private static final ju f31806t = new ju("", (byte) 13, 23);
+    private static final ju f31026t = new ju("", (byte) 13, 23);
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private BitSet f592a = new BitSet(5);
@@ -132,7 +132,7 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
     public boolean f595a = false;
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m631a() {
+    public boolean m630a() {
         return this.f591a != null;
     }
 
@@ -154,7 +154,7 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
 
     public boolean equals(Object obj) {
         if (obj != null && (obj instanceof ir)) {
-            return m632a((ir) obj);
+            return m631a((ir) obj);
         }
         return false;
     }
@@ -227,7 +227,7 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
         boolean z;
         StringBuilder sb2 = new StringBuilder("XmPushActionAckMessage(");
         boolean z2 = false;
-        if (m631a()) {
+        if (m630a()) {
             sb2.append("debug:");
             String str = this.f591a;
             if (str == null) {
@@ -454,46 +454,46 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
     public void b(jx jxVar) throws jy {
         a();
         jxVar.a(f586a);
-        if (this.f591a != null && m631a()) {
-            jxVar.a(f31789a);
+        if (this.f591a != null && m630a()) {
+            jxVar.a(f31009a);
             jxVar.a(this.f591a);
             jxVar.b();
         }
         if (this.f589a != null && b()) {
-            jxVar.a(f31790b);
+            jxVar.a(f31010b);
             this.f589a.b(jxVar);
             jxVar.b();
         }
         if (this.f596b != null) {
-            jxVar.a(f31791c);
+            jxVar.a(f31011c);
             jxVar.a(this.f596b);
             jxVar.b();
         }
         if (this.f598c != null) {
-            jxVar.a(f31792d);
+            jxVar.a(f31012d);
             jxVar.a(this.f598c);
             jxVar.b();
         }
-        jxVar.a(f31793e);
+        jxVar.a(f31013e);
         jxVar.a(this.f588a);
         jxVar.b();
         if (this.f599d != null && f()) {
-            jxVar.a(f31794f);
+            jxVar.a(f31014f);
             jxVar.a(this.f599d);
             jxVar.b();
         }
         if (this.f600e != null && g()) {
-            jxVar.a(f31795g);
+            jxVar.a(f31015g);
             jxVar.a(this.f600e);
             jxVar.b();
         }
         if (this.f590a != null && h()) {
-            jxVar.a(f31796h);
+            jxVar.a(f31016h);
             this.f590a.b(jxVar);
             jxVar.b();
         }
         if (this.f601f != null && i()) {
-            jxVar.a(f31797i);
+            jxVar.a(f31017i);
             jxVar.a(this.f601f);
             jxVar.b();
         }
@@ -508,47 +508,47 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
             jxVar.b();
         }
         if (this.f603h != null && l()) {
-            jxVar.a(f31798l);
+            jxVar.a(f31018l);
             jxVar.a(this.f603h);
             jxVar.b();
         }
         if (this.f604i != null && m()) {
-            jxVar.a(f31799m);
+            jxVar.a(f31019m);
             jxVar.a(this.f604i);
             jxVar.b();
         }
         if (this.f605j != null && n()) {
-            jxVar.a(f31800n);
+            jxVar.a(f31020n);
             jxVar.a(this.f605j);
             jxVar.b();
         }
         if (o()) {
-            jxVar.a(f31801o);
+            jxVar.a(f31021o);
             jxVar.a(this.f594a);
             jxVar.b();
         }
         if (p()) {
-            jxVar.a(f31802p);
+            jxVar.a(f31022p);
             jxVar.a(this.f597b);
             jxVar.b();
         }
         if (this.f606k != null && q()) {
-            jxVar.a(f31803q);
+            jxVar.a(f31023q);
             jxVar.a(this.f606k);
             jxVar.b();
         }
         if (this.f607l != null && r()) {
-            jxVar.a(f31804r);
+            jxVar.a(f31024r);
             jxVar.a(this.f607l);
             jxVar.b();
         }
         if (s()) {
-            jxVar.a(f31805s);
-            jxVar.mo746a(this.f587a);
+            jxVar.a(f31025s);
+            jxVar.mo745a(this.f587a);
             jxVar.b();
         }
         if (this.f593a != null && t()) {
-            jxVar.a(f31806t);
+            jxVar.a(f31026t);
             jxVar.a(new jw((byte) 11, (byte) 11, this.f593a.size()));
             for (Map.Entry<String, String> entry : this.f593a.entrySet()) {
                 jxVar.a(entry.getKey());
@@ -558,7 +558,7 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
             jxVar.b();
         }
         jxVar.c();
-        jxVar.mo745a();
+        jxVar.mo744a();
     }
 
     public void a(boolean z) {
@@ -572,18 +572,18 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m632a(ir irVar) {
+    public boolean m631a(ir irVar) {
         if (irVar == null) {
             return false;
         }
-        boolean zM631a = m631a();
-        boolean zM631a2 = irVar.m631a();
-        if ((zM631a || zM631a2) && !(zM631a && zM631a2 && this.f591a.equals(irVar.f591a))) {
+        boolean zM630a = m630a();
+        boolean zM630a2 = irVar.m630a();
+        if ((zM630a || zM630a2) && !(zM630a && zM630a2 && this.f591a.equals(irVar.f591a))) {
             return false;
         }
         boolean zB = b();
         boolean zB2 = irVar.b();
-        if ((zB || zB2) && !(zB && zB2 && this.f589a.m630a(irVar.f589a))) {
+        if ((zB || zB2) && !(zB && zB2 && this.f589a.m629a(irVar.f589a))) {
             return false;
         }
         boolean zC = c();
@@ -608,7 +608,7 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
         }
         boolean zH = h();
         boolean zH2 = irVar.h();
-        if ((zH || zH2) && !(zH && zH2 && this.f590a.m705a(irVar.f590a))) {
+        if ((zH || zH2) && !(zH && zH2 && this.f590a.m704a(irVar.f590a))) {
             return false;
         }
         boolean zI = i();
@@ -700,11 +700,11 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
         if (!getClass().equals(irVar.getClass())) {
             return getClass().getName().compareTo(irVar.getClass().getName());
         }
-        int iCompareTo = Boolean.valueOf(m631a()).compareTo(Boolean.valueOf(irVar.m631a()));
+        int iCompareTo = Boolean.valueOf(m630a()).compareTo(Boolean.valueOf(irVar.m630a()));
         if (iCompareTo != 0) {
             return iCompareTo;
         }
-        if (m631a() && (iA20 = jn.a(this.f591a, irVar.f591a)) != 0) {
+        if (m630a() && (iA20 = jn.a(this.f591a, irVar.f591a)) != 0) {
             return iA20;
         }
         int iCompareTo2 = Boolean.valueOf(b()).compareTo(Boolean.valueOf(irVar.b()));
@@ -845,10 +845,10 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
 
     @Override // com.xiaomi.push.jm
     public void a(jx jxVar) throws jy {
-        jxVar.mo741a();
+        jxVar.mo740a();
         while (true) {
-            ju juVarMo737a = jxVar.mo737a();
-            byte b4 = juVarMo737a.f31989a;
+            ju juVarMo736a = jxVar.mo736a();
+            byte b4 = juVarMo736a.f31209a;
             if (b4 == 0) {
                 jxVar.f();
                 if (e()) {
@@ -857,10 +857,10 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
                 }
                 throw new jy("Required field 'messageTs' was not found in serialized data! Struct: " + toString());
             }
-            switch (juVarMo737a.f833a) {
+            switch (juVarMo736a.f833a) {
                 case 1:
                     if (b4 == 11) {
-                        this.f591a = jxVar.mo742a();
+                        this.f591a = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
@@ -876,21 +876,21 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
                     break;
                 case 3:
                     if (b4 == 11) {
-                        this.f596b = jxVar.mo742a();
+                        this.f596b = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 4:
                     if (b4 == 11) {
-                        this.f598c = jxVar.mo742a();
+                        this.f598c = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 5:
                     if (b4 == 10) {
-                        this.f588a = jxVar.mo736a();
+                        this.f588a = jxVar.mo735a();
                         a(true);
                     } else {
                         ka.a(jxVar, b4);
@@ -898,14 +898,14 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
                     break;
                 case 6:
                     if (b4 == 11) {
-                        this.f599d = jxVar.mo742a();
+                        this.f599d = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 7:
                     if (b4 == 11) {
-                        this.f600e = jxVar.mo742a();
+                        this.f600e = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
@@ -921,21 +921,21 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
                     break;
                 case 9:
                     if (b4 == 11) {
-                        this.f601f = jxVar.mo742a();
+                        this.f601f = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 10:
                     if (b4 == 11) {
-                        this.f602g = jxVar.mo742a();
+                        this.f602g = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 11:
                     if (b4 == 2) {
-                        this.f595a = jxVar.mo747a();
+                        this.f595a = jxVar.mo746a();
                         b(true);
                     } else {
                         ka.a(jxVar, b4);
@@ -943,28 +943,28 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
                     break;
                 case 12:
                     if (b4 == 11) {
-                        this.f603h = jxVar.mo742a();
+                        this.f603h = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 13:
                     if (b4 == 11) {
-                        this.f604i = jxVar.mo742a();
+                        this.f604i = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 14:
                     if (b4 == 11) {
-                        this.f605j = jxVar.mo742a();
+                        this.f605j = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 15:
                     if (b4 == 6) {
-                        this.f594a = jxVar.mo744a();
+                        this.f594a = jxVar.mo743a();
                         c(true);
                     } else {
                         ka.a(jxVar, b4);
@@ -972,7 +972,7 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
                     break;
                 case 16:
                     if (b4 == 6) {
-                        this.f597b = jxVar.mo744a();
+                        this.f597b = jxVar.mo743a();
                         d(true);
                     } else {
                         ka.a(jxVar, b4);
@@ -986,21 +986,21 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
                     break;
                 case 20:
                     if (b4 == 11) {
-                        this.f606k = jxVar.mo742a();
+                        this.f606k = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 21:
                     if (b4 == 11) {
-                        this.f607l = jxVar.mo742a();
+                        this.f607l = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 22:
                     if (b4 == 8) {
-                        this.f587a = jxVar.mo735a();
+                        this.f587a = jxVar.mo734a();
                         e(true);
                     } else {
                         ka.a(jxVar, b4);
@@ -1008,10 +1008,10 @@ public class ir implements jm<ir, Object>, Serializable, Cloneable {
                     break;
                 case 23:
                     if (b4 == 13) {
-                        jw jwVarMo739a = jxVar.mo739a();
-                        this.f593a = new HashMap(jwVarMo739a.f835a * 2);
-                        for (int i10 = 0; i10 < jwVarMo739a.f835a; i10++) {
-                            this.f593a.put(jxVar.mo742a(), jxVar.mo742a());
+                        jw jwVarMo738a = jxVar.mo738a();
+                        this.f593a = new HashMap(jwVarMo738a.f835a * 2);
+                        for (int i7 = 0; i7 < jwVarMo738a.f835a; i7++) {
+                            this.f593a.put(jxVar.mo741a(), jxVar.mo741a());
                         }
                         jxVar.h();
                     } else {

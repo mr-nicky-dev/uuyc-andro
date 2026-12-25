@@ -1,6 +1,6 @@
 .class public abstract Lz3/b;
 .super Lf3/D;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lz3/d;
@@ -19,7 +19,7 @@
 
 .field public i:Lio/sentry/instrumentation/file/b;
 
-.field public final j:Lr8/b;
+.field public final j:Lx0/h;
 
 .field public k:Z
 
@@ -94,7 +94,7 @@
 
     .line 33
     .line 34
-    new-instance v1, Lr8/b;
+    new-instance v1, Lx0/h;
 
     .line 35
     .line 36
@@ -112,11 +112,11 @@
     .line 42
     .line 43
     .line 44
-    iput-object v2, v1, Lr8/b;->a:Ljava/lang/Object;
+    iput-object v2, v1, Lx0/h;->a:Ljava/lang/Object;
 
     .line 45
     .line 46
-    iput-object v1, p0, Lz3/b;->j:Lr8/b;
+    iput-object v1, p0, Lz3/b;->j:Lx0/h;
 
     .line 47
     .line 48
@@ -399,7 +399,7 @@
 
     .line 66
     .line 67
-    invoke-direct {v1, p1, v5}, Landroidx/fragment/app/N;-><init>(LM3/w;Z)V
+    invoke-direct {v1, p1, v5}, Landroidx/fragment/app/N;-><init>(Lag/a;Z)V
 
     .line 68
     .line 69
@@ -521,7 +521,7 @@
 
     .line 127
     .line 128
-    invoke-direct {v4, v2, v5}, Landroidx/fragment/app/N;-><init>(LM3/w;Z)V
+    invoke-direct {v4, v2, v5}, Landroidx/fragment/app/N;-><init>(Lag/a;Z)V
 
     .line 129
     .line 130
@@ -531,7 +531,7 @@
     .line 132
     .line 133
     .line 134
-    iget-object v2, p0, Lz3/b;->j:Lr8/b;
+    iget-object v2, p0, Lz3/b;->j:Lx0/h;
 
     .line 135
     .line 136
@@ -549,7 +549,7 @@
     .line 142
     .line 143
     .line 144
-    iget-object v2, v2, Lr8/b;->a:Ljava/lang/Object;
+    iget-object v2, v2, Lx0/h;->a:Ljava/lang/Object;
 
     .line 145
     .line 146
@@ -651,7 +651,7 @@
     .line 195
     .line 196
     .line 197
-    invoke-static {v3}, Lr8/b;->b(Ljava/util/List;)V
+    invoke-static {v3}, Lx0/h;->a(Ljava/util/List;)V
 
     .line 198
     .line 199
@@ -663,7 +663,7 @@
     move-exception p1
 
     .line 202
-    invoke-static {v3}, Lr8/b;->b(Ljava/util/List;)V
+    invoke-static {v3}, Lx0/h;->a(Ljava/util/List;)V
 
     .line 203
     .line 204
@@ -879,7 +879,7 @@
     move-result v4
 
     .line 70
-    iget-object v5, p0, Lz3/b;->j:Lr8/b;
+    iget-object v5, p0, Lz3/b;->j:Lx0/h;
 
     .line 71
     .line 72
@@ -913,7 +913,7 @@
     .line 86
     .line 87
     .line 88
-    iget-object v6, v5, Lr8/b;->a:Ljava/lang/Object;
+    iget-object v6, v5, Lx0/h;->a:Ljava/lang/Object;
 
     .line 89
     .line 90
@@ -949,7 +949,7 @@
     move-result-object v6
 
     .line 106
-    invoke-static {v4}, Lr8/b;->b(Ljava/util/List;)V
+    invoke-static {v4}, Lx0/h;->a(Ljava/util/List;)V
 
     .line 107
     .line 108
@@ -990,7 +990,7 @@
     .line 124
     .line 125
     .line 126
-    iget-object v4, v5, Lr8/b;->a:Ljava/lang/Object;
+    iget-object v4, v5, Lx0/h;->a:Ljava/lang/Object;
 
     .line 127
     .line 128
@@ -1045,7 +1045,7 @@
     .line 152
     .line 153
     .line 154
-    invoke-static {v3}, Lr8/b;->b(Ljava/util/List;)V
+    invoke-static {v3}, Lx0/h;->a(Ljava/util/List;)V
 
     .line 155
     .line 156
@@ -1057,7 +1057,7 @@
     move-exception p1
 
     .line 159
-    invoke-static {v3}, Lr8/b;->b(Ljava/util/List;)V
+    invoke-static {v3}, Lx0/h;->a(Ljava/util/List;)V
 
     .line 160
     .line 161
@@ -1077,7 +1077,7 @@
     throw p1
 .end method
 
-.method public final d(I)J
+.method public final c(I)J
     .locals 2
 
     .line 1
@@ -1087,7 +1087,7 @@
     return-wide v0
 .end method
 
-.method public final j(Landroidx/recyclerview/widget/RecyclerView;)V
+.method public final k(Landroidx/recyclerview/widget/RecyclerView;)V
     .locals 3
 
     .line 1
@@ -1110,7 +1110,7 @@
 
     .line 8
     :goto_0
-    invoke-static {v0}, Lde/e;->g(Z)V
+    invoke-static {v0}, LD5/h;->p(Z)V
 
     .line 9
     .line 10
@@ -1223,7 +1223,7 @@
     return-void
 .end method
 
-.method public final k(Lf3/b0;I)V
+.method public final l(Lf3/b0;I)V
     .locals 8
 
     .line 1
@@ -1705,7 +1705,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {p0}, Lf3/D;->c()I
+    invoke-virtual {p0}, Lf3/D;->a()I
 
     .line 8
     .line 9

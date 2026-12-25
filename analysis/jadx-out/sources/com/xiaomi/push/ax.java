@@ -13,12 +13,12 @@ import android.os.Parcel;
 import com.netease.ntunisdk.base.utils.HashUtil;
 import java.security.MessageDigest;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class ax implements aq {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static boolean f31036a;
+    private static boolean f30253a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Context f119a;
@@ -35,30 +35,30 @@ class ax implements aq {
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final Object f122a = new Object();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a {
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         String f123a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        String f31038b;
+        String f30255b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        String f31039c;
+        String f30256c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        String f31040d;
+        String f30257d;
 
         private a() {
             this.f123a = null;
-            this.f31038b = null;
-            this.f31039c = null;
-            this.f31040d = null;
+            this.f30255b = null;
+            this.f30256c = null;
+            this.f30257d = null;
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class c {
         public static String a(IBinder iBinder, String str, String str2, String str3) {
             Parcel parcelObtain = Parcel.obtain();
@@ -85,7 +85,7 @@ class ax implements aq {
 
     /* JADX INFO: Access modifiers changed from: private */
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public void m258b() {
+    public void m257b() {
         ServiceConnection serviceConnection = this.f120a;
         if (serviceConnection != null) {
             try {
@@ -112,18 +112,18 @@ class ax implements aq {
 
     @Override // com.xiaomi.push.aq
     /* JADX INFO: renamed from: a */
-    public boolean mo252a() {
-        return f31036a;
+    public boolean mo251a() {
+        return f30253a;
     }
 
     @Override // com.xiaomi.push.aq
     /* JADX INFO: renamed from: a */
-    public String mo251a() {
+    public String mo250a() {
         a("getOAID");
         if (this.f121a == null) {
             return null;
         }
-        return this.f121a.f31038b;
+        return this.f121a.f30255b;
     }
 
     private void a() {
@@ -146,7 +146,7 @@ class ax implements aq {
         }
         synchronized (this.f122a) {
             try {
-                com.xiaomi.channel.commonutils.logger.b.m165a("oppo's " + str + " wait...");
+                com.xiaomi.channel.commonutils.logger.b.m164a("oppo's " + str + " wait...");
                 this.f122a.wait(3000L);
             } catch (Exception unused) {
             }
@@ -164,7 +164,7 @@ class ax implements aq {
                     longVersionCode = packageInfo.versionCode;
                 }
                 boolean z = (packageInfo.applicationInfo.flags & 1) != 0;
-                f31036a = longVersionCode >= 1;
+                f30253a = longVersionCode >= 1;
                 if (z) {
                     return true;
                 }
@@ -174,7 +174,7 @@ class ax implements aq {
         return false;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class b implements ServiceConnection {
         private b() {
         }

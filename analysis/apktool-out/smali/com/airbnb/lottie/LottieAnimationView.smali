@@ -1,6 +1,6 @@
 .class public Lcom/airbnb/lottie/LottieAnimationView;
 .super Landroidx/appcompat/widget/AppCompatImageView;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -769,243 +769,260 @@
 
     .line 346
     .line 347
-    invoke-direct {v4, v3}, LU3/l;-><init>(Lz4/C;)V
+    invoke-direct {v4}, Ljava/lang/Object;-><init>()V
 
     .line 348
     .line 349
     .line 350
-    sget-object v3, Lz4/v;->F:Landroid/graphics/ColorFilter;
+    new-instance v5, LM4/b;
 
     .line 351
     .line 352
-    invoke-virtual {p1, v2, v3, v4}, Lz4/s;->a(LE4/e;Ljava/lang/Object;LU3/l;)V
+    invoke-direct {v5}, Ljava/lang/Object;-><init>()V
 
     .line 353
     .line 354
     .line 355
-    :cond_10
-    const/16 v2, 0xf
+    iput-object v5, v4, LU3/l;->a:Ljava/lang/Object;
 
     .line 356
     .line 357
-    invoke-virtual {p2, v2}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    iput-object v3, v4, LU3/l;->b:Ljava/lang/Object;
 
     .line 358
     .line 359
-    .line 360
-    move-result v3
+    sget-object v3, Lz4/v;->F:Landroid/graphics/ColorFilter;
 
+    .line 360
     .line 361
-    if-eqz v3, :cond_12
+    invoke-virtual {p1, v2, v3, v4}, Lz4/s;->a(LE4/e;Ljava/lang/Object;LU3/l;)V
 
     .line 362
     .line 363
-    invoke-virtual {p2, v2, v1}, Landroid/content/res/TypedArray;->getInt(II)I
-
     .line 364
+    :cond_10
+    const/16 v2, 0xf
+
     .line 365
     .line 366
-    move-result v2
+    invoke-virtual {p2, v2}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     .line 367
-    invoke-static {}, Lz4/B;->values()[Lz4/B;
-
     .line 368
     .line 369
+    move-result v3
+
     .line 370
-    move-result-object v3
+    if-eqz v3, :cond_12
 
     .line 371
-    array-length v3, v3
-
     .line 372
-    if-lt v2, v3, :cond_11
+    invoke-virtual {p2, v2, v1}, Landroid/content/res/TypedArray;->getInt(II)I
 
     .line 373
     .line 374
-    move v2, v1
-
     .line 375
-    :cond_11
-    invoke-static {}, Lz4/B;->values()[Lz4/B;
+    move-result v2
 
     .line 376
+    invoke-static {}, Lz4/B;->values()[Lz4/B;
+
     .line 377
     .line 378
+    .line 379
     move-result-object v3
 
-    .line 379
-    aget-object v2, v3, v2
-
     .line 380
+    array-length v3, v3
+
     .line 381
-    invoke-virtual {p0, v2}, Lcom/airbnb/lottie/LottieAnimationView;->setRenderMode(Lz4/B;)V
+    if-lt v2, v3, :cond_11
 
     .line 382
     .line 383
+    move v2, v1
+
     .line 384
-    :cond_12
-    invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    :cond_11
+    invoke-static {}, Lz4/B;->values()[Lz4/B;
 
     .line 385
     .line 386
     .line 387
-    move-result v2
+    move-result-object v3
 
     .line 388
-    if-eqz v2, :cond_14
+    aget-object v2, v3, v2
 
     .line 389
     .line 390
-    invoke-virtual {p2, v1, v1}, Landroid/content/res/TypedArray;->getInt(II)I
+    invoke-virtual {p0, v2}, Lcom/airbnb/lottie/LottieAnimationView;->setRenderMode(Lz4/B;)V
 
     .line 391
     .line 392
     .line 393
-    move-result v2
+    :cond_12
+    invoke-virtual {p2, v1}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     .line 394
-    invoke-static {}, Lz4/B;->values()[Lz4/B;
-
     .line 395
     .line 396
+    move-result v2
+
     .line 397
-    move-result-object v3
+    if-eqz v2, :cond_14
 
     .line 398
-    array-length v3, v3
-
     .line 399
-    if-lt v2, v3, :cond_13
+    invoke-virtual {p2, v1, v1}, Landroid/content/res/TypedArray;->getInt(II)I
 
     .line 400
     .line 401
-    move v2, v1
-
     .line 402
-    :cond_13
-    invoke-static {}, Lz4/a;->values()[Lz4/a;
+    move-result v2
 
     .line 403
+    invoke-static {}, Lz4/B;->values()[Lz4/B;
+
     .line 404
     .line 405
+    .line 406
     move-result-object v3
 
-    .line 406
-    aget-object v2, v3, v2
-
     .line 407
+    array-length v3, v3
+
     .line 408
-    invoke-virtual {p0, v2}, Lcom/airbnb/lottie/LottieAnimationView;->setAsyncUpdates(Lz4/a;)V
+    if-lt v2, v3, :cond_13
 
     .line 409
     .line 410
+    move v2, v1
+
     .line 411
-    :cond_14
-    const/16 v2, 0xa
+    :cond_13
+    invoke-static {}, Lz4/a;->values()[Lz4/a;
 
     .line 412
     .line 413
-    invoke-virtual {p2, v2, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
-
     .line 414
-    .line 415
-    .line 416
-    move-result v2
+    move-result-object v3
 
+    .line 415
+    aget-object v2, v3, v2
+
+    .line 416
     .line 417
-    invoke-virtual {p0, v2}, Lcom/airbnb/lottie/LottieAnimationView;->setIgnoreDisabledSystemAnimations(Z)V
+    invoke-virtual {p0, v2}, Lcom/airbnb/lottie/LottieAnimationView;->setAsyncUpdates(Lz4/a;)V
 
     .line 418
     .line 419
     .line 420
-    const/16 v2, 0x14
+    :cond_14
+    const/16 v2, 0xa
 
     .line 421
     .line 422
-    invoke-virtual {p2, v2}, Landroid/content/res/TypedArray;->hasValue(I)Z
+    invoke-virtual {p2, v2, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
     .line 423
     .line 424
     .line 425
-    move-result v3
+    move-result v2
 
     .line 426
-    if-eqz v3, :cond_15
+    invoke-virtual {p0, v2}, Lcom/airbnb/lottie/LottieAnimationView;->setIgnoreDisabledSystemAnimations(Z)V
 
     .line 427
     .line 428
-    invoke-virtual {p2, v2, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
-
     .line 429
+    const/16 v2, 0x14
+
     .line 430
     .line 431
-    move-result v2
+    invoke-virtual {p2, v2}, Landroid/content/res/TypedArray;->hasValue(I)Z
 
     .line 432
-    invoke-virtual {p0, v2}, Lcom/airbnb/lottie/LottieAnimationView;->setUseCompositionFrameRate(Z)V
-
     .line 433
     .line 434
+    move-result v3
+
     .line 435
-    :cond_15
-    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
+    if-eqz v3, :cond_15
 
     .line 436
     .line 437
-    .line 438
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {p2, v2, v1}, Landroid/content/res/TypedArray;->getBoolean(IZ)Z
 
+    .line 438
     .line 439
     .line 440
+    move-result v2
+
     .line 441
-    move-result-object p2
+    invoke-virtual {p0, v2}, Lcom/airbnb/lottie/LottieAnimationView;->setUseCompositionFrameRate(Z)V
 
     .line 442
-    sget-object v2, LL4/g;->a:LF/b;
-
     .line 443
     .line 444
-    invoke-virtual {p2}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
+    :cond_15
+    invoke-virtual {p2}, Landroid/content/res/TypedArray;->recycle()V
 
     .line 445
     .line 446
     .line 447
-    move-result-object p2
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 448
-    const-string v2, "animator_duration_scale"
-
     .line 449
     .line 450
-    invoke-static {p2, v2, v6}, Landroid/provider/Settings$Global;->getFloat(Landroid/content/ContentResolver;Ljava/lang/String;F)F
+    move-result-object p2
 
     .line 451
+    sget-object v2, LL4/g;->a:LF/b;
+
     .line 452
     .line 453
-    move-result p2
+    invoke-virtual {p2}, Landroid/content/Context;->getContentResolver()Landroid/content/ContentResolver;
 
     .line 454
-    cmpl-float p2, p2, v7
-
     .line 455
     .line 456
-    if-eqz p2, :cond_16
+    move-result-object p2
 
     .line 457
+    const-string v2, "animator_duration_scale"
+
     .line 458
+    .line 459
+    invoke-static {p2, v2, v6}, Landroid/provider/Settings$Global;->getFloat(Landroid/content/ContentResolver;Ljava/lang/String;F)F
+
+    .line 460
+    .line 461
+    .line 462
+    move-result p2
+
+    .line 463
+    cmpl-float p2, p2, v7
+
+    .line 464
+    .line 465
+    if-eqz p2, :cond_16
+
+    .line 466
+    .line 467
     goto :goto_3
 
-    .line 459
+    .line 468
     :cond_16
     move v0, v1
 
-    .line 460
+    .line 469
     :goto_3
     iput-boolean v0, p1, Lz4/s;->c:Z
 
-    .line 461
-    .line 462
+    .line 470
+    .line 471
     return-void
 .end method
 
@@ -2266,7 +2283,7 @@
 
     invoke-direct {v4, v3, v1, p1, v2}, Lz4/j;-><init>(Ljava/lang/ref/WeakReference;Landroid/content/Context;ILjava/lang/String;)V
 
-    invoke-static {v2, v4, v0}, Lz4/k;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lt9/u;)Lz4/y;
+    invoke-static {v2, v4, v0}, Lz4/k;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lu/F;)Lz4/y;
 
     move-result-object v0
 
@@ -2295,7 +2312,7 @@
 
     invoke-direct {v3, v2, v1, p1, v0}, Lz4/j;-><init>(Ljava/lang/ref/WeakReference;Landroid/content/Context;ILjava/lang/String;)V
 
-    invoke-static {v0, v3, v0}, Lz4/k;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lt9/u;)Lz4/y;
+    invoke-static {v0, v3, v0}, Lz4/k;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lu/F;)Lz4/y;
 
     move-result-object v0
 
@@ -2329,11 +2346,11 @@
     .line 19
     new-instance v0, Lz4/y;
 
-    new-instance v2, LM3/E;
+    new-instance v2, LM3/D;
 
     const/4 v3, 0x7
 
-    invoke-direct {v2, v3, p0, p1}, LM3/E;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, p0, p1}, LM3/D;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     invoke-direct {v0, v2, v1}, Lz4/y;-><init>(Ljava/util/concurrent/Callable;Z)V
 
@@ -2372,7 +2389,7 @@
 
     invoke-direct {v4, v0, p1, v3, v1}, Lz4/h;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;I)V
 
-    invoke-static {v3, v4, v2}, Lz4/k;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lt9/u;)Lz4/y;
+    invoke-static {v3, v4, v2}, Lz4/k;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lu/F;)Lz4/y;
 
     move-result-object v0
 
@@ -2396,7 +2413,7 @@
 
     invoke-direct {v3, v0, p1, v2, v1}, Lz4/h;-><init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;I)V
 
-    invoke-static {v2, v3, v2}, Lz4/k;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lt9/u;)Lz4/y;
+    invoke-static {v2, v3, v2}, Lz4/k;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lu/F;)Lz4/y;
 
     move-result-object v0
 
@@ -2442,7 +2459,7 @@
     .line 14
     .line 15
     .line 16
-    new-instance v1, Lt9/u;
+    new-instance v1, Lu/F;
 
     .line 17
     .line 18
@@ -2450,7 +2467,7 @@
 
     .line 19
     .line 20
-    invoke-direct {v1, v2, v0}, Lt9/u;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, v0}, Lu/F;-><init>(ILjava/lang/Object;)V
 
     .line 21
     .line 22
@@ -2458,7 +2475,7 @@
     const/4 v0, 0x0
 
     .line 24
-    invoke-static {v0, p1, v1}, Lz4/k;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lt9/u;)Lz4/y;
+    invoke-static {v0, p1, v1}, Lz4/k;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lu/F;)Lz4/y;
 
     .line 25
     .line 26
@@ -2525,7 +2542,7 @@
     .line 22
     .line 23
     .line 24
-    invoke-static {v3, v4, v2}, Lz4/k;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lt9/u;)Lz4/y;
+    invoke-static {v3, v4, v2}, Lz4/k;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lu/F;)Lz4/y;
 
     .line 25
     .line 26
@@ -2554,7 +2571,7 @@
     .line 36
     .line 37
     .line 38
-    invoke-static {v2, v3, v2}, Lz4/k;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lt9/u;)Lz4/y;
+    invoke-static {v2, v3, v2}, Lz4/k;->a(Ljava/lang/String;Ljava/util/concurrent/Callable;Lu/F;)Lz4/y;
 
     .line 39
     .line 40

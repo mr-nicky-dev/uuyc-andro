@@ -1,9 +1,9 @@
 package com.remote.image;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class Transformer {
-    public final native void nativeGaussianBlur(int[] iArr, int i10, int i11, int[] iArr2, int i12);
+    public final native void nativeGaussianBlur(int[] iArr, int i7, int i10, int[] iArr2, int i11);
 
-    public final native void nativeOriginWithGaussBackground(int[] iArr, int i10, int i11, int i12, int i13, int[] iArr2, int i14);
+    public final native void nativeOriginWithGaussBackground(int[] iArr, int i7, int i10, int i11, int i12, int[] iArr2, int i13);
 }

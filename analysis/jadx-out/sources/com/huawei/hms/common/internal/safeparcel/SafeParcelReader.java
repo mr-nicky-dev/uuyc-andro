@@ -13,14 +13,14 @@ import java.math.BigDecimal;
 import java.math.BigInteger;
 import java.util.ArrayList;
 import java.util.List;
-import p109h8.e;
-import p286u.AbstractC2594p;
+import p112h8.e;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SafeParcelReader {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class ParseException extends RuntimeException {
         public ParseException(String str, Parcel parcel) {
             StringBuffer stringBuffer = new StringBuffer(String.valueOf(str).length() + 41);
@@ -36,57 +36,57 @@ public class SafeParcelReader {
     private SafeParcelReader() {
     }
 
-    private static boolean a(int i10, int i11) {
-        long j = ((long) i10) + ((long) i11);
+    private static boolean a(int i7, int i10) {
+        long j = ((long) i7) + ((long) i10);
         return j > 2147483647L || j < -2147483648L;
     }
 
-    private static void b(Parcel parcel, int i10, int i11) {
-        int size = readSize(parcel, i10);
-        if (size == i11) {
+    private static void b(Parcel parcel, int i7, int i10) {
+        int size = readSize(parcel, i7);
+        if (size == i10) {
             return;
         }
         String hexString = Integer.toHexString(size);
         StringBuilder sb2 = new StringBuilder(hexString.length() + 46);
         sb2.append("Expected size ");
-        sb2.append(i11);
+        sb2.append(i10);
         sb2.append(" got ");
         sb2.append(size);
-        throw new ParseException(AbstractC2594p.g(sb2, " (0x", hexString, ")"), parcel);
+        throw new ParseException(AbstractC2552p.g(sb2, " (0x", hexString, ")"), parcel);
     }
 
-    public static BigDecimal createBigDecimal(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static BigDecimal createBigDecimal(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
         byte[] bArrCreateByteArray = parcel.createByteArray();
-        int i11 = parcel.readInt();
+        int i10 = parcel.readInt();
         parcel.setDataPosition(size + iDataPosition);
-        return new BigDecimal(new BigInteger(bArrCreateByteArray), i11);
+        return new BigDecimal(new BigInteger(bArrCreateByteArray), i10);
     }
 
-    public static BigDecimal[] createBigDecimalArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static BigDecimal[] createBigDecimalArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return new BigDecimal[0];
         }
         a(parcel, size, iDataPosition);
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        BigDecimal[] bigDecimalArr = new BigDecimal[i11];
-        for (int i12 = 0; i12 < i11; i12++) {
-            bigDecimalArr[i12] = new BigDecimal(new BigInteger(parcel.createByteArray()), parcel.readInt());
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        BigDecimal[] bigDecimalArr = new BigDecimal[i10];
+        for (int i11 = 0; i11 < i10; i11++) {
+            bigDecimalArr[i11] = new BigDecimal(new BigInteger(parcel.createByteArray()), parcel.readInt());
         }
         parcel.setDataPosition(iDataPosition + size);
         return bigDecimalArr;
     }
 
-    public static BigInteger createBigInteger(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static BigInteger createBigInteger(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
@@ -97,25 +97,25 @@ public class SafeParcelReader {
         return new BigInteger(bArrCreateByteArray);
     }
 
-    public static BigInteger[] createBigIntegerArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static BigInteger[] createBigIntegerArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return new BigInteger[0];
         }
         a(parcel, size, iDataPosition);
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        BigInteger[] bigIntegerArr = new BigInteger[i11];
-        for (int i12 = 0; i12 < i11; i12++) {
-            bigIntegerArr[i12] = new BigInteger(parcel.createByteArray());
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        BigInteger[] bigIntegerArr = new BigInteger[i10];
+        for (int i11 = 0; i11 < i10; i11++) {
+            bigIntegerArr[i11] = new BigInteger(parcel.createByteArray());
         }
         parcel.setDataPosition(iDataPosition + size);
         return bigIntegerArr;
     }
 
-    public static boolean[] createBooleanArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static boolean[] createBooleanArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return new boolean[0];
@@ -126,25 +126,25 @@ public class SafeParcelReader {
         return zArrCreateBooleanArray;
     }
 
-    public static ArrayList<Boolean> createBooleanList(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static ArrayList<Boolean> createBooleanList(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
         ArrayList<Boolean> arrayList = new ArrayList<>();
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        for (int i12 = 0; i12 < i11; i12++) {
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        for (int i11 = 0; i11 < i10; i11++) {
             arrayList.add(Boolean.valueOf(parcel.readInt() != 0));
         }
         parcel.setDataPosition(iDataPosition + size);
         return arrayList;
     }
 
-    public static Bundle createBundle(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static Bundle createBundle(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
@@ -155,8 +155,8 @@ public class SafeParcelReader {
         return bundle;
     }
 
-    public static byte[] createByteArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static byte[] createByteArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return new byte[0];
@@ -167,42 +167,42 @@ public class SafeParcelReader {
         return bArrCreateByteArray;
     }
 
-    public static byte[][] createByteArrayArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static byte[][] createByteArrayArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        byte[][] bArr = new byte[i11][];
-        for (int i12 = 0; i12 < i11; i12++) {
-            bArr[i12] = parcel.createByteArray();
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        byte[][] bArr = new byte[i10][];
+        for (int i11 = 0; i11 < i10; i11++) {
+            bArr[i11] = parcel.createByteArray();
         }
         parcel.setDataPosition(iDataPosition + size);
         return bArr;
     }
 
-    public static SparseArray<byte[]> createByteArraySparseArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static SparseArray<byte[]> createByteArraySparseArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        SparseArray<byte[]> sparseArray = new SparseArray<>(i11);
-        for (int i12 = 0; i12 < i11; i12++) {
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        SparseArray<byte[]> sparseArray = new SparseArray<>(i10);
+        for (int i11 = 0; i11 < i10; i11++) {
             sparseArray.append(parcel.readInt(), parcel.createByteArray());
         }
         parcel.setDataPosition(iDataPosition + size);
         return sparseArray;
     }
 
-    public static char[] createCharArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static char[] createCharArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return new char[0];
@@ -213,8 +213,8 @@ public class SafeParcelReader {
         return cArrCreateCharArray;
     }
 
-    public static double[] createDoubleArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static double[] createDoubleArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return new double[0];
@@ -225,42 +225,42 @@ public class SafeParcelReader {
         return dArrCreateDoubleArray;
     }
 
-    public static ArrayList<Double> createDoubleList(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static ArrayList<Double> createDoubleList(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
         ArrayList<Double> arrayList = new ArrayList<>();
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        for (int i12 = 0; i12 < i11; i12++) {
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        for (int i11 = 0; i11 < i10; i11++) {
             arrayList.add(Double.valueOf(parcel.readDouble()));
         }
         parcel.setDataPosition(iDataPosition + size);
         return arrayList;
     }
 
-    public static SparseArray<Double> createDoubleSparseArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static SparseArray<Double> createDoubleSparseArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
         SparseArray<Double> sparseArray = new SparseArray<>();
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        for (int i12 = 0; i12 < i11; i12++) {
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        for (int i11 = 0; i11 < i10; i11++) {
             sparseArray.append(parcel.readInt(), Double.valueOf(parcel.readDouble()));
         }
         parcel.setDataPosition(iDataPosition + size);
         return sparseArray;
     }
 
-    public static float[] createFloatArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static float[] createFloatArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return new float[0];
@@ -271,42 +271,42 @@ public class SafeParcelReader {
         return fArrCreateFloatArray;
     }
 
-    public static ArrayList<Float> createFloatList(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static ArrayList<Float> createFloatList(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
         ArrayList<Float> arrayList = new ArrayList<>();
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        for (int i12 = 0; i12 < i11; i12++) {
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        for (int i11 = 0; i11 < i10; i11++) {
             arrayList.add(Float.valueOf(parcel.readFloat()));
         }
         parcel.setDataPosition(iDataPosition + size);
         return arrayList;
     }
 
-    public static SparseArray<Float> createFloatSparseArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static SparseArray<Float> createFloatSparseArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
         SparseArray<Float> sparseArray = new SparseArray<>();
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        for (int i12 = 0; i12 < i11; i12++) {
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        for (int i11 = 0; i11 < i10; i11++) {
             sparseArray.append(parcel.readInt(), Float.valueOf(parcel.readFloat()));
         }
         parcel.setDataPosition(iDataPosition + size);
         return sparseArray;
     }
 
-    public static IBinder[] createIBinderArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static IBinder[] createIBinderArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return new IBinder[0];
@@ -317,8 +317,8 @@ public class SafeParcelReader {
         return iBinderArrCreateBinderArray;
     }
 
-    public static ArrayList<IBinder> createIBinderList(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static ArrayList<IBinder> createIBinderList(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
@@ -329,25 +329,25 @@ public class SafeParcelReader {
         return arrayListCreateBinderArrayList;
     }
 
-    public static SparseArray<IBinder> createIBinderSparseArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static SparseArray<IBinder> createIBinderSparseArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        SparseArray<IBinder> sparseArray = new SparseArray<>(i11);
-        for (int i12 = 0; i12 < i11; i12++) {
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        SparseArray<IBinder> sparseArray = new SparseArray<>(i10);
+        for (int i11 = 0; i11 < i10; i11++) {
             sparseArray.append(parcel.readInt(), parcel.readStrongBinder());
         }
         parcel.setDataPosition(iDataPosition + size);
         return sparseArray;
     }
 
-    public static int[] createIntArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static int[] createIntArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return new int[0];
@@ -358,25 +358,25 @@ public class SafeParcelReader {
         return iArrCreateIntArray;
     }
 
-    public static ArrayList<Integer> createIntegerList(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static ArrayList<Integer> createIntegerList(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
         ArrayList<Integer> arrayList = new ArrayList<>();
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        for (int i12 = 0; i12 < i11; i12++) {
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        for (int i11 = 0; i11 < i10; i11++) {
             arrayList.add(Integer.valueOf(parcel.readInt()));
         }
         parcel.setDataPosition(iDataPosition + size);
         return arrayList;
     }
 
-    public static long[] createLongArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static long[] createLongArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return new long[0];
@@ -387,25 +387,25 @@ public class SafeParcelReader {
         return jArrCreateLongArray;
     }
 
-    public static ArrayList<Long> createLongList(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static ArrayList<Long> createLongList(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
         ArrayList<Long> arrayList = new ArrayList<>();
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        for (int i12 = 0; i12 < i11; i12++) {
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        for (int i11 = 0; i11 < i10; i11++) {
             arrayList.add(Long.valueOf(parcel.readLong()));
         }
         parcel.setDataPosition(iDataPosition + size);
         return arrayList;
     }
 
-    public static Parcel createParcel(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static Parcel createParcel(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
@@ -417,90 +417,90 @@ public class SafeParcelReader {
         return parcelObtain;
     }
 
-    public static Parcel[] createParcelArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static Parcel[] createParcelArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return new Parcel[0];
         }
         a(parcel, size, iDataPosition);
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        Parcel[] parcelArr = new Parcel[i11];
-        for (int i12 = 0; i12 < i11; i12++) {
-            int i13 = parcel.readInt();
-            if (i13 == 0) {
-                parcelArr[i12] = null;
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        Parcel[] parcelArr = new Parcel[i10];
+        for (int i11 = 0; i11 < i10; i11++) {
+            int i12 = parcel.readInt();
+            if (i12 == 0) {
+                parcelArr[i11] = null;
             } else {
                 int iDataPosition2 = parcel.dataPosition();
-                a(parcel, i13, iDataPosition2);
+                a(parcel, i12, iDataPosition2);
                 Parcel parcelObtain = Parcel.obtain();
-                parcelObtain.appendFrom(parcel, iDataPosition2, i13);
-                parcelArr[i12] = parcelObtain;
-                parcel.setDataPosition(i13 + iDataPosition2);
+                parcelObtain.appendFrom(parcel, iDataPosition2, i12);
+                parcelArr[i11] = parcelObtain;
+                parcel.setDataPosition(i12 + iDataPosition2);
             }
         }
         parcel.setDataPosition(iDataPosition + size);
         return parcelArr;
     }
 
-    public static ArrayList<Parcel> createParcelList(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static ArrayList<Parcel> createParcelList(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
-        int i11 = parcel.readInt();
-        a(parcel, i11);
+        int i10 = parcel.readInt();
+        a(parcel, i10);
         ArrayList<Parcel> arrayList = new ArrayList<>();
-        for (int i12 = 0; i12 < i11; i12++) {
-            int i13 = parcel.readInt();
-            if (i13 == 0) {
+        for (int i11 = 0; i11 < i10; i11++) {
+            int i12 = parcel.readInt();
+            if (i12 == 0) {
                 arrayList.add(null);
             } else {
                 int iDataPosition2 = parcel.dataPosition();
-                a(parcel, i13, iDataPosition2);
+                a(parcel, i12, iDataPosition2);
                 Parcel parcelObtain = Parcel.obtain();
-                parcelObtain.appendFrom(parcel, iDataPosition2, i13);
+                parcelObtain.appendFrom(parcel, iDataPosition2, i12);
                 arrayList.add(parcelObtain);
-                parcel.setDataPosition(i13 + iDataPosition2);
+                parcel.setDataPosition(i12 + iDataPosition2);
             }
         }
         parcel.setDataPosition(iDataPosition + size);
         return arrayList;
     }
 
-    public static SparseArray<Parcel> createParcelSparseArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static SparseArray<Parcel> createParcelSparseArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
-        int i11 = parcel.readInt();
-        a(parcel, i11);
+        int i10 = parcel.readInt();
+        a(parcel, i10);
         SparseArray<Parcel> sparseArray = new SparseArray<>();
-        for (int i12 = 0; i12 < i11; i12++) {
+        for (int i11 = 0; i11 < i10; i11++) {
+            int i12 = parcel.readInt();
             int i13 = parcel.readInt();
-            int i14 = parcel.readInt();
-            if (i14 == 0) {
-                sparseArray.append(i13, null);
+            if (i13 == 0) {
+                sparseArray.append(i12, null);
             } else {
                 int iDataPosition2 = parcel.dataPosition();
-                a(parcel, i14, iDataPosition2);
+                a(parcel, i13, iDataPosition2);
                 Parcel parcelObtain = Parcel.obtain();
-                parcelObtain.appendFrom(parcel, iDataPosition2, i14);
-                sparseArray.append(i13, parcelObtain);
-                parcel.setDataPosition(iDataPosition2 + i14);
+                parcelObtain.appendFrom(parcel, iDataPosition2, i13);
+                sparseArray.append(i12, parcelObtain);
+                parcel.setDataPosition(iDataPosition2 + i13);
             }
         }
         parcel.setDataPosition(iDataPosition + size);
         return sparseArray;
     }
 
-    public static <P extends Parcelable> P createParcelable(Parcel parcel, int i10, Parcelable.Creator<P> creator) {
-        int size = readSize(parcel, i10);
+    public static <P extends Parcelable> P createParcelable(Parcel parcel, int i7, Parcelable.Creator<P> creator) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
@@ -511,8 +511,8 @@ public class SafeParcelReader {
         return pCreateFromParcel;
     }
 
-    public static SparseBooleanArray createSparseBooleanArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static SparseBooleanArray createSparseBooleanArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
@@ -523,45 +523,45 @@ public class SafeParcelReader {
         return sparseBooleanArray;
     }
 
-    public static SparseIntArray createSparseIntArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static SparseIntArray createSparseIntArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
         SparseIntArray sparseIntArray = new SparseIntArray();
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        for (int i12 = 0; i12 < i11; i12++) {
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        for (int i11 = 0; i11 < i10; i11++) {
             sparseIntArray.append(parcel.readInt(), parcel.readInt());
         }
         parcel.setDataPosition(iDataPosition + size);
         return sparseIntArray;
     }
 
-    public static SparseLongArray createSparseLongArray(Parcel parcel, int i10) {
+    public static SparseLongArray createSparseLongArray(Parcel parcel, int i7) {
         if (parcel == null) {
             return null;
         }
-        int size = readSize(parcel, i10);
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
         SparseLongArray sparseLongArray = new SparseLongArray();
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        for (int i12 = 0; i12 < i11; i12++) {
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        for (int i11 = 0; i11 < i10; i11++) {
             sparseLongArray.append(parcel.readInt(), parcel.readLong());
         }
         parcel.setDataPosition(iDataPosition + size);
         return sparseLongArray;
     }
 
-    public static String createString(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static String createString(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
@@ -572,8 +572,8 @@ public class SafeParcelReader {
         return string;
     }
 
-    public static String[] createStringArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static String[] createStringArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return new String[0];
@@ -584,8 +584,8 @@ public class SafeParcelReader {
         return strArrCreateStringArray;
     }
 
-    public static ArrayList<String> createStringList(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static ArrayList<String> createStringList(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
@@ -596,25 +596,25 @@ public class SafeParcelReader {
         return arrayListCreateStringArrayList;
     }
 
-    public static SparseArray<String> createStringSparseArray(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static SparseArray<String> createStringSparseArray(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
         SparseArray<String> sparseArray = new SparseArray<>();
-        int i11 = parcel.readInt();
-        a(parcel, i11);
-        for (int i12 = 0; i12 < i11; i12++) {
+        int i10 = parcel.readInt();
+        a(parcel, i10);
+        for (int i11 = 0; i11 < i10; i11++) {
             sparseArray.append(parcel.readInt(), parcel.readString());
         }
         parcel.setDataPosition(iDataPosition + size);
         return sparseArray;
     }
 
-    public static <C> C[] createTypedArray(Parcel parcel, int i10, Parcelable.Creator<C> creator) {
-        int size = readSize(parcel, i10);
+    public static <C> C[] createTypedArray(Parcel parcel, int i7, Parcelable.Creator<C> creator) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return creator.newArray(0);
@@ -625,8 +625,8 @@ public class SafeParcelReader {
         return cArr;
     }
 
-    public static <C> ArrayList<C> createTypedList(Parcel parcel, int i10, Parcelable.Creator<C> creator) {
-        int size = readSize(parcel, i10);
+    public static <C> ArrayList<C> createTypedList(Parcel parcel, int i7, Parcelable.Creator<C> creator) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
@@ -637,82 +637,82 @@ public class SafeParcelReader {
         return arrayListCreateTypedArrayList;
     }
 
-    public static <C> SparseArray<C> createTypedSparseArray(Parcel parcel, int i10, Parcelable.Creator<C> creator) {
-        int size = readSize(parcel, i10);
+    public static <C> SparseArray<C> createTypedSparseArray(Parcel parcel, int i7, Parcelable.Creator<C> creator) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
         }
         a(parcel, size, iDataPosition);
-        int i11 = parcel.readInt();
-        a(parcel, i11);
+        int i10 = parcel.readInt();
+        a(parcel, i10);
         SparseArray<C> sparseArray = new SparseArray<>();
-        for (int i12 = 0; i12 < i11; i12++) {
+        for (int i11 = 0; i11 < i10; i11++) {
             sparseArray.append(parcel.readInt(), parcel.readInt() != 0 ? creator.createFromParcel(parcel) : null);
         }
         parcel.setDataPosition(iDataPosition + size);
         return sparseArray;
     }
 
-    public static void ensureAtEnd(Parcel parcel, int i10) {
-        if (parcel.dataPosition() != i10) {
-            throw new ParseException(e.i(i10, "Overread allowed size end="), parcel);
+    public static void ensureAtEnd(Parcel parcel, int i7) {
+        if (parcel.dataPosition() != i7) {
+            throw new ParseException(e.i(i7, "Overread allowed size end="), parcel);
         }
     }
 
-    public static int getFieldId(int i10) {
-        return i10 & 65535;
+    public static int getFieldId(int i7) {
+        return i7 & 65535;
     }
 
-    public static boolean readBoolean(Parcel parcel, int i10) {
-        b(parcel, i10, 4);
+    public static boolean readBoolean(Parcel parcel, int i7) {
+        b(parcel, i7, 4);
         return parcel.readInt() != 0;
     }
 
-    public static Boolean readBooleanObject(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static Boolean readBooleanObject(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         if (size == 0) {
             return Boolean.FALSE;
         }
-        a(parcel, i10, size, 4);
+        a(parcel, i7, size, 4);
         return Boolean.valueOf(parcel.readInt() != 0);
     }
 
-    public static byte readByte(Parcel parcel, int i10) {
-        b(parcel, i10, 4);
+    public static byte readByte(Parcel parcel, int i7) {
+        b(parcel, i7, 4);
         return (byte) parcel.readInt();
     }
 
-    public static char readChar(Parcel parcel, int i10) {
-        b(parcel, i10, 4);
+    public static char readChar(Parcel parcel, int i7) {
+        b(parcel, i7, 4);
         return (char) parcel.readInt();
     }
 
-    public static double readDouble(Parcel parcel, int i10) {
-        b(parcel, i10, 8);
+    public static double readDouble(Parcel parcel, int i7) {
+        b(parcel, i7, 8);
         return parcel.readDouble();
     }
 
-    public static Double readDoubleObject(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static Double readDoubleObject(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         if (size == 0) {
             return null;
         }
-        a(parcel, i10, size, 8);
+        a(parcel, i7, size, 8);
         return Double.valueOf(parcel.readDouble());
     }
 
-    public static float readFloat(Parcel parcel, int i10) {
-        b(parcel, i10, 4);
+    public static float readFloat(Parcel parcel, int i7) {
+        b(parcel, i7, 4);
         return parcel.readFloat();
     }
 
-    public static Float readFloatObject(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static Float readFloatObject(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         if (size == 0) {
             return null;
         }
-        a(parcel, i10, size, 4);
+        a(parcel, i7, size, 4);
         return Float.valueOf(parcel.readFloat());
     }
 
@@ -720,8 +720,8 @@ public class SafeParcelReader {
         return parcel.readInt();
     }
 
-    public static IBinder readIBinder(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static IBinder readIBinder(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size == 0) {
             return null;
@@ -732,22 +732,22 @@ public class SafeParcelReader {
         return strongBinder;
     }
 
-    public static int readInt(Parcel parcel, int i10) {
-        b(parcel, i10, 4);
+    public static int readInt(Parcel parcel, int i7) {
+        b(parcel, i7, 4);
         return parcel.readInt();
     }
 
-    public static Integer readIntegerObject(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static Integer readIntegerObject(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         if (size == 0) {
             return null;
         }
-        a(parcel, i10, size, 4);
+        a(parcel, i7, size, 4);
         return Integer.valueOf(parcel.readInt());
     }
 
-    public static void readList(Parcel parcel, int i10, List list, ClassLoader classLoader) {
-        int size = readSize(parcel, i10);
+    public static void readList(Parcel parcel, int i7, List list, ClassLoader classLoader) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         if (size != 0) {
             a(parcel, size, iDataPosition);
@@ -756,31 +756,31 @@ public class SafeParcelReader {
         }
     }
 
-    public static long readLong(Parcel parcel, int i10) {
-        b(parcel, i10, 8);
+    public static long readLong(Parcel parcel, int i7) {
+        b(parcel, i7, 8);
         return parcel.readLong();
     }
 
-    public static Long readLongObject(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static Long readLongObject(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         if (size == 0) {
             return null;
         }
-        a(parcel, i10, size, 8);
+        a(parcel, i7, size, 8);
         return Long.valueOf(parcel.readLong());
     }
 
-    public static short readShort(Parcel parcel, int i10) {
-        b(parcel, i10, 4);
+    public static short readShort(Parcel parcel, int i7) {
+        b(parcel, i7, 4);
         return (short) parcel.readInt();
     }
 
-    public static int readSize(Parcel parcel, int i10) {
-        return (i10 & (-65536)) != -65536 ? (i10 >> 16) & 65535 : parcel.readInt();
+    public static int readSize(Parcel parcel, int i7) {
+        return (i7 & (-65536)) != -65536 ? (i7 >> 16) & 65535 : parcel.readInt();
     }
 
-    public static void skipUnknownField(Parcel parcel, int i10) {
-        int size = readSize(parcel, i10);
+    public static void skipUnknownField(Parcel parcel, int i7) {
+        int size = readSize(parcel, i7);
         int iDataPosition = parcel.dataPosition();
         a(parcel, size, iDataPosition);
         parcel.setDataPosition(size + iDataPosition);
@@ -794,34 +794,34 @@ public class SafeParcelReader {
             String hexString = Integer.toHexString(header);
             throw new ParseException(hexString.length() != 0 ? "Expected object header. Got 0x".concat(hexString) : "Expected object header. Got 0x", parcel);
         }
-        int i10 = size + iDataPosition;
-        if (i10 < iDataPosition || i10 > parcel.dataSize()) {
-            throw new ParseException(b.c(iDataPosition, i10, "invalid start=", " end="), parcel);
+        int i7 = size + iDataPosition;
+        if (i7 < iDataPosition || i7 > parcel.dataSize()) {
+            throw new ParseException(b.c(iDataPosition, i7, "invalid start=", " end="), parcel);
         }
-        return i10;
+        return i7;
     }
 
-    private static void a(Parcel parcel, int i10, int i11, int i12) {
-        if (i11 == i12) {
+    private static void a(Parcel parcel, int i7, int i10, int i11) {
+        if (i10 == i11) {
             return;
         }
-        String hexString = Integer.toHexString(i11);
+        String hexString = Integer.toHexString(i10);
         StringBuilder sb2 = new StringBuilder(hexString.length() + 46);
         sb2.append("Expected size ");
-        sb2.append(i12);
-        sb2.append(" got ");
         sb2.append(i11);
-        throw new ParseException(AbstractC2594p.g(sb2, " (0x", hexString, ")"), parcel);
+        sb2.append(" got ");
+        sb2.append(i10);
+        throw new ParseException(AbstractC2552p.g(sb2, " (0x", hexString, ")"), parcel);
     }
 
-    private static void a(Parcel parcel, int i10, int i11) {
-        if (i10 < 0 || a(i10, i11)) {
+    private static void a(Parcel parcel, int i7, int i10) {
+        if (i7 < 0 || a(i7, i10)) {
             throw new ParseException("dataPosition cannot be beyond integer scope", parcel);
         }
     }
 
-    private static void a(Parcel parcel, int i10) {
-        if (i10 > 1024) {
+    private static void a(Parcel parcel, int i7) {
+        if (i7 > 1024) {
             throw new ParseException("arraySize cannot be beyond 65535", parcel);
         }
     }

@@ -2,9 +2,9 @@ package com.remote.streamer.api.model;
 
 import A0.AbstractC0055b;
 import H.b;
-import Oe.k;
+import Qe.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class LocalDisplayInfo {
     public static final int $stable = 0;
@@ -14,34 +14,34 @@ public final class LocalDisplayInfo {
     private final String name;
     private final int width;
 
-    public LocalDisplayInfo(int i10, String str, int i11, int i12, int i13) {
+    public LocalDisplayInfo(int i7, String str, int i10, int i11, int i12) {
         k.e(str, "name");
-        this.displayId = i10;
+        this.displayId = i7;
         this.name = str;
-        this.width = i11;
-        this.height = i12;
-        this.fps = i13;
+        this.width = i10;
+        this.height = i11;
+        this.fps = i12;
     }
 
-    public static /* synthetic */ LocalDisplayInfo copy$default(LocalDisplayInfo localDisplayInfo, int i10, String str, int i11, int i12, int i13, int i14, Object obj) {
-        if ((i14 & 1) != 0) {
-            i10 = localDisplayInfo.displayId;
+    public static /* synthetic */ LocalDisplayInfo copy$default(LocalDisplayInfo localDisplayInfo, int i7, String str, int i10, int i11, int i12, int i13, Object obj) {
+        if ((i13 & 1) != 0) {
+            i7 = localDisplayInfo.displayId;
         }
-        if ((i14 & 2) != 0) {
+        if ((i13 & 2) != 0) {
             str = localDisplayInfo.name;
         }
-        if ((i14 & 4) != 0) {
-            i11 = localDisplayInfo.width;
+        if ((i13 & 4) != 0) {
+            i10 = localDisplayInfo.width;
         }
-        if ((i14 & 8) != 0) {
-            i12 = localDisplayInfo.height;
+        if ((i13 & 8) != 0) {
+            i11 = localDisplayInfo.height;
         }
-        if ((i14 & 16) != 0) {
-            i13 = localDisplayInfo.fps;
+        if ((i13 & 16) != 0) {
+            i12 = localDisplayInfo.fps;
         }
-        int i15 = i13;
-        int i16 = i11;
-        return localDisplayInfo.copy(i10, str, i16, i12, i15);
+        int i14 = i12;
+        int i15 = i10;
+        return localDisplayInfo.copy(i7, str, i15, i11, i14);
     }
 
     public final int component1() {
@@ -64,9 +64,9 @@ public final class LocalDisplayInfo {
         return this.fps;
     }
 
-    public final LocalDisplayInfo copy(int i10, String str, int i11, int i12, int i13) {
+    public final LocalDisplayInfo copy(int i7, String str, int i10, int i11, int i12) {
         k.e(str, "name");
-        return new LocalDisplayInfo(i10, str, i11, i12, i13);
+        return new LocalDisplayInfo(i7, str, i10, i11, i12);
     }
 
     public boolean equals(Object obj) {
@@ -105,13 +105,13 @@ public final class LocalDisplayInfo {
     }
 
     public String toString() {
-        int i10 = this.displayId;
+        int i7 = this.displayId;
         String str = this.name;
-        int i11 = this.width;
-        int i12 = this.height;
-        int i13 = this.fps;
-        StringBuilder sbM = b.m(i10, "LocalDisplayInfo(displayId=", ", name=", str, ", width=");
-        b.w(sbM, i11, ", height=", i12, ", fps=");
-        return AbstractC0055b.n(sbM, ")", i13);
+        int i10 = this.width;
+        int i11 = this.height;
+        int i12 = this.fps;
+        StringBuilder sbM = b.m(i7, "LocalDisplayInfo(displayId=", ", name=", str, ", width=");
+        b.w(sbM, i10, ", height=", i11, ", fps=");
+        return AbstractC0055b.n(sbM, ")", i12);
     }
 }

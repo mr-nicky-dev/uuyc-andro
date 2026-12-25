@@ -1,6 +1,6 @@
 .class public abstract Landroidx/compose/foundation/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -90,7 +90,7 @@
     return-object p0
 .end method
 
-.method public static c(LS0/p;Lg0/i;Lc0/N;ZLNe/a;I)LS0/p;
+.method public static c(LS0/p;Lg0/i;Lc0/N;ZLPe/a;I)LS0/p;
     .locals 7
 
     .line 1
@@ -140,7 +140,7 @@
     move-object v6, p4
 
     .line 20
-    invoke-direct/range {v0 .. v6}, Landroidx/compose/foundation/ClickableElement;-><init>(Lg0/i;Lc0/S;ZZLjava/lang/String;LNe/a;)V
+    invoke-direct/range {v0 .. v6}, Landroidx/compose/foundation/ClickableElement;-><init>(Lg0/i;Lc0/S;ZZLjava/lang/String;LPe/a;)V
 
     .line 21
     .line 22
@@ -169,7 +169,7 @@
     const/4 v2, 0x0
 
     .line 32
-    invoke-direct/range {v0 .. v6}, Landroidx/compose/foundation/ClickableElement;-><init>(Lg0/i;Lc0/S;ZZLjava/lang/String;LNe/a;)V
+    invoke-direct/range {v0 .. v6}, Landroidx/compose/foundation/ClickableElement;-><init>(Lg0/i;Lc0/S;ZZLjava/lang/String;LPe/a;)V
 
     .line 33
     .line 34
@@ -200,7 +200,7 @@
     const/4 v2, 0x0
 
     .line 46
-    invoke-direct/range {v0 .. v6}, Landroidx/compose/foundation/ClickableElement;-><init>(Lg0/i;Lc0/S;ZZLjava/lang/String;LNe/a;)V
+    invoke-direct/range {v0 .. v6}, Landroidx/compose/foundation/ClickableElement;-><init>(Lg0/i;Lc0/S;ZZLjava/lang/String;LPe/a;)V
 
     .line 47
     .line 48
@@ -221,7 +221,7 @@
 
     .line 55
     .line 56
-    invoke-direct {p1, p2, v4, v6}, Landroidx/compose/foundation/b;-><init>(Lc0/N;ZLNe/a;)V
+    invoke-direct {p1, p2, v4, v6}, Landroidx/compose/foundation/b;-><init>(Lc0/N;ZLPe/a;)V
 
     .line 57
     .line 58
@@ -230,7 +230,7 @@
 
     .line 60
     .line 61
-    invoke-static {p2, p1}, LS0/a;->a(LS0/p;LNe/g;)LS0/p;
+    invoke-static {p2, p1}, LS0/a;->a(LS0/p;LPe/g;)LS0/p;
 
     .line 62
     .line 63
@@ -250,7 +250,7 @@
     return-object p0
 .end method
 
-.method public static d(LS0/p;Ljava/lang/String;LNe/a;)LS0/p;
+.method public static d(LS0/p;Ljava/lang/String;LPe/a;)LS0/p;
     .locals 7
 
     .line 1
@@ -276,7 +276,7 @@
     move-object v6, p2
 
     .line 9
-    invoke-direct/range {v0 .. v6}, Landroidx/compose/foundation/ClickableElement;-><init>(Lg0/i;Lc0/S;ZZLjava/lang/String;LNe/a;)V
+    invoke-direct/range {v0 .. v6}, Landroidx/compose/foundation/ClickableElement;-><init>(Lg0/i;Lc0/S;ZZLjava/lang/String;LPe/a;)V
 
     .line 10
     .line 11
@@ -292,7 +292,7 @@
     return-object p0
 .end method
 
-.method public static e(LS0/p;Lg0/i;LNe/a;)LS0/p;
+.method public static e(LS0/p;Lg0/i;LPe/a;)LS0/p;
     .locals 1
 
     .line 1
@@ -300,7 +300,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p2, p1}, Landroidx/compose/foundation/CombinedClickableElement;-><init>(LNe/a;Lg0/i;)V
+    invoke-direct {v0, p2, p1}, Landroidx/compose/foundation/CombinedClickableElement;-><init>(LPe/a;Lg0/i;)V
 
     .line 4
     .line 5
@@ -381,7 +381,7 @@
     .locals 4
 
     .line 1
-    invoke-static {p0}, Li1/c;->w(Landroid/view/KeyEvent;)J
+    invoke-static {p0}, Li1/c;->E(Landroid/view/KeyEvent;)J
 
     .line 2
     .line 3
@@ -475,7 +475,7 @@
     return p0
 .end method
 
-.method public static final i(LS0/p;Le0/s0;Le0/b0;ZLe0/M;Lg0/i;ZLc0/i;Ln0/h;)LS0/p;
+.method public static final i(LS0/p;Le0/r0;Le0/a0;ZLe0/M;Lg0/i;ZLc0/i;Ln0/h;)LS0/p;
     .locals 9
 
     .line 1
@@ -483,7 +483,7 @@
 
     .line 2
     .line 3
-    sget-object v0, Le0/b0;->a:Le0/b0;
+    sget-object v0, Le0/a0;->a:Le0/a0;
 
     .line 4
     .line 5
@@ -499,7 +499,7 @@
 
     .line 10
     .line 11
-    invoke-static {v1, v0}, LQe/b;->m(LS0/p;LZ0/M;)LS0/p;
+    invoke-static {v1, v0}, Lm5/b;->s(LS0/p;LZ0/M;)LS0/p;
 
     .line 12
     .line 13
@@ -515,7 +515,7 @@
 
     .line 17
     .line 18
-    invoke-static {v1, v0}, LQe/b;->m(LS0/p;LZ0/M;)LS0/p;
+    invoke-static {v1, v0}, Lm5/b;->s(LS0/p;LZ0/M;)LS0/p;
 
     .line 19
     .line 20
@@ -562,7 +562,7 @@
 
     .line 37
     .line 38
-    invoke-direct/range {v0 .. v8}, Landroidx/compose/foundation/ScrollingContainerElement;-><init>(Lc0/i;Le0/c;Le0/M;Le0/b0;Le0/s0;Lg0/i;ZZ)V
+    invoke-direct/range {v0 .. v8}, Landroidx/compose/foundation/ScrollingContainerElement;-><init>(Lc0/i;Le0/c;Le0/M;Le0/a0;Le0/r0;Lg0/i;ZZ)V
 
     .line 39
     .line 40

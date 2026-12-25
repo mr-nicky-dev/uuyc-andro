@@ -14,7 +14,7 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ar {
     /* JADX INFO: Access modifiers changed from: private */
@@ -58,21 +58,21 @@ public class ar {
     }
 
     public static void a(Context context, ja jaVar) {
-        com.xiaomi.channel.commonutils.logger.b.m165a("need to update local info with: " + jaVar.m679a());
-        String str = jaVar.m679a().get(Constants.EXTRA_KEY_ACCEPT_TIME);
+        com.xiaomi.channel.commonutils.logger.b.m164a("need to update local info with: " + jaVar.m678a());
+        String str = jaVar.m678a().get(Constants.EXTRA_KEY_ACCEPT_TIME);
         if (str != null) {
             MiPushClient.removeAcceptTime(context);
             String[] strArrSplit = str.split(Constants.ACCEPT_TIME_SEPARATOR_SERVER);
             if (strArrSplit.length == 2) {
                 MiPushClient.addAcceptTime(context, strArrSplit[0], strArrSplit[1]);
                 if ("00:00".equals(strArrSplit[0]) && "00:00".equals(strArrSplit[1])) {
-                    b.m213a(context).a(true);
+                    b.m212a(context).a(true);
                 } else {
-                    b.m213a(context).a(false);
+                    b.m212a(context).a(false);
                 }
             }
         }
-        String str2 = jaVar.m679a().get(Constants.EXTRA_KEY_ALIASES);
+        String str2 = jaVar.m678a().get(Constants.EXTRA_KEY_ALIASES);
         if (str2 != null) {
             MiPushClient.removeAllAliases(context);
             if (!"".equals(str2)) {
@@ -81,7 +81,7 @@ public class ar {
                 }
             }
         }
-        String str4 = jaVar.m679a().get(Constants.EXTRA_KEY_TOPICS);
+        String str4 = jaVar.m678a().get(Constants.EXTRA_KEY_TOPICS);
         if (str4 != null) {
             MiPushClient.removeAllTopics(context);
             if (!"".equals(str4)) {
@@ -90,7 +90,7 @@ public class ar {
                 }
             }
         }
-        String str6 = jaVar.m679a().get(Constants.EXTRA_KEY_ACCOUNTS);
+        String str6 = jaVar.m678a().get(Constants.EXTRA_KEY_ACCOUNTS);
         if (str6 != null) {
             MiPushClient.removeAllAccounts(context);
             if ("".equals(str6)) {

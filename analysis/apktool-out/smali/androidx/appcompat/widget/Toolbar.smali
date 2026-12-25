@@ -1,9 +1,9 @@
 .class public Landroidx/appcompat/widget/Toolbar;
 .super Landroid/view/ViewGroup;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lv2/m;
+.implements Lv2/l;
 
 
 # annotations
@@ -197,12 +197,12 @@
 
     sget-object v2, Li/a;->x:[I
 
-    invoke-static {v0, p2, v2, v5}, Lq5/d;->r(Landroid/content/Context;Landroid/util/AttributeSet;[II)Lq5/d;
+    invoke-static {v0, p2, v2, v5}, Lq5/d;->q(Landroid/content/Context;Landroid/util/AttributeSet;[II)Lq5/d;
 
     move-result-object v7
 
     .line 12
-    iget-object v0, v7, Lq5/d;->c:Ljava/lang/Object;
+    iget-object v0, v7, Lq5/d;->b:Ljava/lang/Object;
 
     move-object v4, v0
 
@@ -215,10 +215,10 @@
     move-object v3, p2
 
     .line 13
-    invoke-static/range {v0 .. v5}, Lv2/Q;->m(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
+    invoke-static/range {v0 .. v5}, Lv2/O;->m(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
 
     .line 14
-    iget-object p1, v7, Lq5/d;->c:Ljava/lang/Object;
+    iget-object p1, v7, Lq5/d;->b:Ljava/lang/Object;
 
     check-cast p1, Landroid/content/res/TypedArray;
 
@@ -443,7 +443,7 @@
     const/4 p2, 0x4
 
     .line 50
-    invoke-virtual {v7, p2}, Lq5/d;->m(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v7, p2}, Lq5/d;->l(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p2
 
@@ -515,7 +515,7 @@
     const/16 p2, 0x10
 
     .line 62
-    invoke-virtual {v7, p2}, Lq5/d;->m(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v7, p2}, Lq5/d;->l(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p2
 
@@ -546,7 +546,7 @@
     const/16 p2, 0xb
 
     .line 67
-    invoke-virtual {v7, p2}, Lq5/d;->m(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {v7, p2}, Lq5/d;->l(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p2
 
@@ -584,7 +584,7 @@
     if-eqz p3, :cond_f
 
     .line 73
-    invoke-virtual {v7, p2}, Lq5/d;->l(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v7, p2}, Lq5/d;->k(I)Landroid/content/res/ColorStateList;
 
     move-result-object p2
 
@@ -601,7 +601,7 @@
     if-eqz p3, :cond_10
 
     .line 75
-    invoke-virtual {v7, p2}, Lq5/d;->l(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {v7, p2}, Lq5/d;->k(I)Landroid/content/res/ColorStateList;
 
     move-result-object p2
 
@@ -627,7 +627,7 @@
 
     .line 79
     :cond_11
-    invoke-virtual {v7}, Lq5/d;->u()V
+    invoke-virtual {v7}, Lq5/d;->s()V
 
     return-void
 .end method
@@ -907,7 +907,7 @@
     return-object v0
 .end method
 
-.method public static k(Landroid/view/View;)I
+.method public static l(Landroid/view/View;)I
     .locals 1
 
     .line 1
@@ -3058,7 +3058,7 @@
     return p1
 .end method
 
-.method public final l(Landroidx/fragment/app/S;)V
+.method public final k(Landroidx/fragment/app/S;)V
     .locals 2
 
     .line 1
@@ -3526,7 +3526,7 @@
 
     .line 45
     .line 46
-    sget-object v12, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v12, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 47
     .line 48
@@ -5320,7 +5320,7 @@
 
     .line 43
     .line 44
-    invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->k(Landroid/view/View;)I
+    invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->l(Landroid/view/View;)I
 
     .line 45
     .line 46
@@ -5461,7 +5461,7 @@
 
     .line 108
     .line 109
-    invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->k(Landroid/view/View;)I
+    invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->l(Landroid/view/View;)I
 
     .line 110
     .line 111
@@ -5621,7 +5621,7 @@
 
     .line 185
     .line 186
-    invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->k(Landroid/view/View;)I
+    invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->l(Landroid/view/View;)I
 
     .line 187
     .line 188
@@ -5762,7 +5762,7 @@
 
     .line 250
     .line 251
-    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->t(Landroid/view/View;IIII[I)I
+    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->u(Landroid/view/View;IIII[I)I
 
     .line 252
     .line 253
@@ -5862,7 +5862,7 @@
 
     .line 297
     .line 298
-    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->t(Landroid/view/View;IIII[I)I
+    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->u(Landroid/view/View;IIII[I)I
 
     .line 299
     .line 300
@@ -6006,7 +6006,7 @@
 
     .line 363
     .line 364
-    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->t(Landroid/view/View;IIII[I)I
+    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->u(Landroid/view/View;IIII[I)I
 
     .line 365
     .line 366
@@ -6147,7 +6147,7 @@
 
     .line 427
     .line 428
-    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->t(Landroid/view/View;IIII[I)I
+    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->u(Landroid/view/View;IIII[I)I
 
     .line 429
     .line 430
@@ -6168,7 +6168,7 @@
 
     .line 438
     .line 439
-    invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->k(Landroid/view/View;)I
+    invoke-static {v2}, Landroidx/appcompat/widget/Toolbar;->l(Landroid/view/View;)I
 
     .line 440
     .line 441
@@ -6286,7 +6286,7 @@
 
     .line 490
     .line 491
-    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->t(Landroid/view/View;IIII[I)I
+    invoke-virtual/range {v0 .. v6}, Landroidx/appcompat/widget/Toolbar;->u(Landroid/view/View;IIII[I)I
 
     .line 492
     .line 493
@@ -7399,7 +7399,7 @@
 
     move-result-object v0
 
-    invoke-static {v0, p1}, Lb5/b;->w(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p1}, Lm5/a;->o(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
@@ -7554,7 +7554,7 @@
 
     move-result-object v0
 
-    invoke-static {v0, p1}, Lb5/b;->w(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p1}, Lm5/a;->o(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
@@ -7770,7 +7770,7 @@
 
     move-result-object v0
 
-    invoke-static {v0, p1}, Lb5/b;->w(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p1}, Lm5/a;->o(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     move-result-object p1
 
@@ -8361,7 +8361,77 @@
     return-void
 .end method
 
-.method public final t(Landroid/view/View;IIII[I)I
+.method public final t(Landroidx/fragment/app/S;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->G:LU3/m;
+
+    .line 2
+    .line 3
+    iget-object v1, v0, LU3/m;->c:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    check-cast v1, Ljava/util/concurrent/CopyOnWriteArrayList;
+
+    .line 6
+    .line 7
+    invoke-virtual {v1, p1}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
+
+    .line 8
+    .line 9
+    .line 10
+    iget-object v1, v0, LU3/m;->d:Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    check-cast v1, Ljava/util/HashMap;
+
+    .line 13
+    .line 14
+    invoke-virtual {v1, p1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p1
+
+    .line 18
+    if-nez p1, :cond_0
+
+    .line 19
+    .line 20
+    iget-object p1, v0, LU3/m;->b:Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    check-cast p1, Ljava/lang/Runnable;
+
+    .line 23
+    .line 24
+    invoke-interface {p1}, Ljava/lang/Runnable;->run()V
+
+    .line 25
+    .line 26
+    .line 27
+    return-void
+
+    .line 28
+    :cond_0
+    new-instance p1, Ljava/lang/ClassCastException;
+
+    .line 29
+    .line 30
+    invoke-direct {p1}, Ljava/lang/ClassCastException;-><init>()V
+
+    .line 31
+    .line 32
+    .line 33
+    throw p1
+.end method
+
+.method public final u(Landroid/view/View;IIII[I)I
     .locals 7
 
     .line 1
@@ -8556,76 +8626,6 @@
 
     .line 89
     return p1
-.end method
-
-.method public final u(Landroidx/fragment/app/S;)V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Landroidx/appcompat/widget/Toolbar;->G:LU3/m;
-
-    .line 2
-    .line 3
-    iget-object v1, v0, LU3/m;->c:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    check-cast v1, Ljava/util/concurrent/CopyOnWriteArrayList;
-
-    .line 6
-    .line 7
-    invoke-virtual {v1, p1}, Ljava/util/concurrent/CopyOnWriteArrayList;->remove(Ljava/lang/Object;)Z
-
-    .line 8
-    .line 9
-    .line 10
-    iget-object v1, v0, LU3/m;->d:Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    check-cast v1, Ljava/util/HashMap;
-
-    .line 13
-    .line 14
-    invoke-virtual {v1, p1}, Ljava/util/HashMap;->remove(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object p1
-
-    .line 18
-    if-nez p1, :cond_0
-
-    .line 19
-    .line 20
-    iget-object p1, v0, LU3/m;->b:Ljava/lang/Object;
-
-    .line 21
-    .line 22
-    check-cast p1, Ljava/lang/Runnable;
-
-    .line 23
-    .line 24
-    invoke-interface {p1}, Ljava/lang/Runnable;->run()V
-
-    .line 25
-    .line 26
-    .line 27
-    return-void
-
-    .line 28
-    :cond_0
-    new-instance p1, Ljava/lang/ClassCastException;
-
-    .line 29
-    .line 30
-    invoke-direct {p1}, Ljava/lang/ClassCastException;-><init>()V
-
-    .line 31
-    .line 32
-    .line 33
-    throw p1
 .end method
 
 .method public final v(Landroid/view/View;IIII)V

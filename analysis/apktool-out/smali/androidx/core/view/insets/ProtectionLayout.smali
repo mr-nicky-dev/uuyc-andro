@@ -1,6 +1,6 @@
 .class public Landroidx/core/view/insets/ProtectionLayout;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -235,14 +235,14 @@
 
     .line 34
     .line 35
-    new-instance v4, Lt9/u;
+    new-instance v4, Lu/F;
 
     .line 36
     .line 37
     const/4 v5, 0x7
 
     .line 38
-    invoke-direct {v4, v5, v2}, Lt9/u;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v4, v5, v2}, Lu/F;-><init>(ILjava/lang/Object;)V
 
     .line 39
     .line 40

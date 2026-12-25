@@ -12,7 +12,7 @@ import com.huawei.hms.push.constant.RemoteMessageConst;
 import com.xiaomi.clientreport.data.Config;
 import com.xiaomi.clientreport.manager.ClientReportClient;
 import com.xiaomi.push.BuildConfig;
-import com.xiaomi.push.C1620r;
+import com.xiaomi.push.C1412r;
 import com.xiaomi.push.Cif;
 import com.xiaomi.push.aw;
 import com.xiaomi.push.bf;
@@ -45,7 +45,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.TimeZone;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class MiPushClient {
     public static final String COMMAND_REGISTER = "register";
@@ -61,7 +61,7 @@ public abstract class MiPushClient {
     private static Context sContext;
     private static long sCurMsgId = System.currentTimeMillis();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class CodeResult {
         private long resultCode = -1;
 
@@ -74,12 +74,12 @@ public abstract class MiPushClient {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface ICallbackResult<R> {
         void onResult(R r4);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @Deprecated
     public static abstract class MiPushClientCallback {
         private String category;
@@ -111,7 +111,7 @@ public abstract class MiPushClient {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class TokenResult {
         private String token = null;
         private long resultCode = -1;
@@ -133,15 +133,15 @@ public abstract class MiPushClient {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface UPSRegisterCallBack extends ICallbackResult<TokenResult> {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface UPSTurnCallBack extends ICallbackResult<CodeResult> {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface UPSUnRegisterCallBack extends ICallbackResult<TokenResult> {
     }
 
@@ -261,8 +261,8 @@ public abstract class MiPushClient {
         ak.a(context).f();
     }
 
-    public static void clearNotification(Context context, int i10) {
-        ak.a(context).a(i10);
+    public static void clearNotification(Context context, int i7) {
+        ak.a(context).a(i7);
     }
 
     public static void disablePush(Context context) {
@@ -308,14 +308,14 @@ public abstract class MiPushClient {
     }
 
     public static String getAppRegion(Context context) {
-        if (b.m213a(context).m222c()) {
-            return b.m213a(context).f();
+        if (b.m212a(context).m221c()) {
+            return b.m212a(context).f();
         }
         return null;
     }
 
     private static boolean getDefaultSwitch() {
-        return com.xiaomi.push.j.m674b();
+        return com.xiaomi.push.j.m673b();
     }
 
     public static boolean getOpenFCMPush(Context context) {
@@ -338,8 +338,8 @@ public abstract class MiPushClient {
     }
 
     public static String getRegId(Context context) {
-        if (b.m213a(context).m222c()) {
-            return b.m213a(context).m221c();
+        if (b.m212a(context).m221c()) {
+            return b.m212a(context).m220c();
         }
         return null;
     }
@@ -359,7 +359,7 @@ public abstract class MiPushClient {
         ba.a(context).a(new ba.a(100, "perf event job update") { // from class: com.xiaomi.mipush.sdk.MiPushClient.6
             @Override // com.xiaomi.push.service.ba.a
             public void onCallback() {
-                fb.m475a(context);
+                fb.m474a(context);
             }
         });
     }
@@ -403,20 +403,20 @@ public abstract class MiPushClient {
     public static void reInitialize(Context context, ip ipVar) {
         com.xiaomi.channel.commonutils.logger.b.e("re-register reason: " + ipVar);
         String strA = bo.a(6);
-        String strM214a = b.m213a(context).m214a();
-        String strB = b.m213a(context).b();
-        b.m213a(context).m215a();
+        String strM213a = b.m212a(context).m213a();
+        String strB = b.m212a(context).b();
+        b.m212a(context).m214a();
         clearExtrasForInitialize(context);
         clearNotification(context);
-        b.m213a(context).a(Constants.a());
-        b.m213a(context).a(strM214a, strB, strA);
+        b.m212a(context).a(Constants.a());
+        b.m212a(context).a(strM213a, strB, strA);
         jb jbVar = new jb();
         jbVar.a(bd.b());
-        jbVar.b(strM214a);
+        jbVar.b(strM213a);
         jbVar.e(strB);
         jbVar.f(strA);
         jbVar.d(context.getPackageName());
-        jbVar.c(com.xiaomi.push.g.m499a(context, context.getPackageName()));
+        jbVar.c(com.xiaomi.push.g.m498a(context, context.getPackageName()));
         jbVar.b(com.xiaomi.push.g.a(context, context.getPackageName()));
         jbVar.h(BuildConfig.VERSION_NAME);
         jbVar.a(BuildConfig.VERSION_CODE);
@@ -440,9 +440,9 @@ public abstract class MiPushClient {
             intentFilter.addCategory("android.intent.category.DEFAULT");
             com.xiaomi.push.l.a(context.getApplicationContext(), new NetworkStatusReceiver(null), intentFilter, 2);
         } catch (Throwable th) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("dynamic register network status receiver failed:" + th);
+            com.xiaomi.channel.commonutils.logger.b.m164a("dynamic register network status receiver failed:" + th);
         }
-        bf.m275a(sContext);
+        bf.m274a(sContext);
     }
 
     public static void registerPush(Context context, String str, String str2) {
@@ -493,14 +493,14 @@ public abstract class MiPushClient {
     }
 
     public static void removeWindow(Context context) {
-        ak.a(context).m212e();
+        ak.a(context).m211e();
     }
 
     public static void reportAppRunInBackground(Context context, boolean z) {
-        if (b.m213a(context).m220b()) {
+        if (b.m212a(context).m219b()) {
             il ilVar = z ? il.APP_SLEEP : il.APP_WAKEUP;
             ja jaVar = new ja();
-            jaVar.b(b.m213a(context).m214a());
+            jaVar.b(b.m212a(context).m213a());
             jaVar.c(ilVar.f531a);
             jaVar.d(context.getPackageName());
             jaVar.a(bd.a());
@@ -547,19 +547,19 @@ public abstract class MiPushClient {
         com.xiaomi.push.ag.a(sContext).a(new aa(sContext), ba.a(sContext).a(ig.OcVersionCheckFrequency.a(), RemoteMessageConst.DEFAULT_TTL), 5);
     }
 
-    public static void setAcceptTime(Context context, int i10, int i11, int i12, int i13, String str) {
-        if (i10 < 0 || i10 >= 24 || i12 < 0 || i12 >= 24 || i11 < 0 || i11 >= 60 || i13 < 0 || i13 >= 60) {
+    public static void setAcceptTime(Context context, int i7, int i10, int i11, int i12, String str) {
+        if (i7 < 0 || i7 >= 24 || i11 < 0 || i11 >= 24 || i10 < 0 || i10 >= 60 || i12 < 0 || i12 >= 60) {
             throw new IllegalArgumentException("the input parameter is not valid.");
         }
         long rawOffset = ((TimeZone.getTimeZone("GMT+08").getRawOffset() - TimeZone.getDefault().getRawOffset()) / 1000) / 60;
-        long j = ((((long) ((i10 * 60) + i11)) + rawOffset) + 1440) % 1440;
-        long j10 = ((((long) ((i12 * 60) + i13)) + rawOffset) + 1440) % 1440;
+        long j = ((((long) ((i7 * 60) + i10)) + rawOffset) + 1440) % 1440;
+        long j10 = ((((long) ((i11 * 60) + i12)) + rawOffset) + 1440) % 1440;
         ArrayList arrayList = new ArrayList();
         arrayList.add(String.format("%1$02d:%2$02d", Long.valueOf(j / 60), Long.valueOf(j % 60)));
         arrayList.add(String.format("%1$02d:%2$02d", Long.valueOf(j10 / 60), Long.valueOf(j10 % 60)));
         ArrayList arrayList2 = new ArrayList();
-        arrayList2.add(String.format("%1$02d:%2$02d", Integer.valueOf(i10), Integer.valueOf(i11)));
-        arrayList2.add(String.format("%1$02d:%2$02d", Integer.valueOf(i12), Integer.valueOf(i13)));
+        arrayList2.add(String.format("%1$02d:%2$02d", Integer.valueOf(i7), Integer.valueOf(i10)));
+        arrayList2.add(String.format("%1$02d:%2$02d", Integer.valueOf(i11), Integer.valueOf(i12)));
         if (!acceptTimeSet(context, (String) arrayList.get(0), (String) arrayList.get(1))) {
             setCommand(context, fm.COMMAND_SET_ACCEPT_TIME.f355a, (ArrayList<String>) arrayList, str);
         } else if (1 == PushMessageHelper.getPushMode(context)) {
@@ -582,7 +582,7 @@ public abstract class MiPushClient {
             arrayList.add(str2);
         }
         fm fmVar = fm.COMMAND_SET_ALIAS;
-        if (fmVar.f355a.equalsIgnoreCase(str) && Math.abs(System.currentTimeMillis() - aliasSetTime(context, str2)) < com.heytap.mcssdk.constant.a.f25240f) {
+        if (fmVar.f355a.equalsIgnoreCase(str) && Math.abs(System.currentTimeMillis() - aliasSetTime(context, str2)) < com.heytap.mcssdk.constant.a.f24473f) {
             if (1 == PushMessageHelper.getPushMode(context)) {
                 PushMessageHandler.a(context, str3, str, 0L, null, arrayList);
                 return;
@@ -592,11 +592,11 @@ public abstract class MiPushClient {
             }
         }
         if (fm.COMMAND_UNSET_ALIAS.f355a.equalsIgnoreCase(str) && aliasSetTime(context, str2) < 0) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("Don't cancel alias for " + bo.a(arrayList.toString(), 3) + " is unseted");
+            com.xiaomi.channel.commonutils.logger.b.m164a("Don't cancel alias for " + bo.a(arrayList.toString(), 3) + " is unseted");
             return;
         }
         fm fmVar2 = fm.COMMAND_SET_ACCOUNT;
-        if (fmVar2.f355a.equalsIgnoreCase(str) && Math.abs(System.currentTimeMillis() - accountSetTime(context, str2)) < com.heytap.mcssdk.constant.a.f25239e) {
+        if (fmVar2.f355a.equalsIgnoreCase(str) && Math.abs(System.currentTimeMillis() - accountSetTime(context, str2)) < com.heytap.mcssdk.constant.a.f24472e) {
             if (1 == PushMessageHelper.getPushMode(context)) {
                 PushMessageHandler.a(context, str3, str, 0L, null, arrayList);
                 return;
@@ -609,11 +609,11 @@ public abstract class MiPushClient {
             setCommand(context, str, (ArrayList<String>) arrayList, str3);
             return;
         }
-        com.xiaomi.channel.commonutils.logger.b.m165a("Don't cancel account for " + bo.a(arrayList.toString(), 3) + " is unseted");
+        com.xiaomi.channel.commonutils.logger.b.m164a("Don't cancel account for " + bo.a(arrayList.toString(), 3) + " is unseted");
     }
 
-    public static void setLocalNotificationType(Context context, int i10) {
-        ak.a(context).b(i10);
+    public static void setLocalNotificationType(Context context, int i7) {
+        ak.a(context).b(i7);
     }
 
     public static void setUserAccount(Context context, String str, String str2) {
@@ -628,18 +628,18 @@ public abstract class MiPushClient {
     }
 
     private static boolean shouldSendRegRequest(Context context) {
-        return Math.abs(System.currentTimeMillis() - context.getSharedPreferences("mipush_extra", 0).getLong("last_reg_request", -1L)) > com.heytap.mcssdk.constant.a.f25250r;
+        return Math.abs(System.currentTimeMillis() - context.getSharedPreferences("mipush_extra", 0).getLong("last_reg_request", -1L)) > com.heytap.mcssdk.constant.a.f24483r;
     }
 
     public static boolean shouldUseMIUIPush(Context context) {
-        return ak.a(context).m206a();
+        return ak.a(context).m205a();
     }
 
     public static void subscribe(Context context, String str, String str2) {
-        if (TextUtils.isEmpty(b.m213a(context).m214a()) || TextUtils.isEmpty(str)) {
+        if (TextUtils.isEmpty(b.m212a(context).m213a()) || TextUtils.isEmpty(str)) {
             return;
         }
-        if (Math.abs(System.currentTimeMillis() - topicSubscribedTime(context, str)) <= com.heytap.mcssdk.constant.a.f25240f) {
+        if (Math.abs(System.currentTimeMillis() - topicSubscribedTime(context, str)) <= com.heytap.mcssdk.constant.a.f24473f) {
             if (1 == PushMessageHelper.getPushMode(context)) {
                 PushMessageHandler.a(context, str2, 0L, null, str);
                 return;
@@ -652,7 +652,7 @@ public abstract class MiPushClient {
         jf jfVar = new jf();
         String strA = bd.a();
         jfVar.a(strA);
-        jfVar.b(b.m213a(context).m214a());
+        jfVar.b(b.m212a(context).m213a());
         jfVar.c(str);
         jfVar.d(context.getPackageName());
         jfVar.e(str2);
@@ -703,17 +703,17 @@ public abstract class MiPushClient {
     public static void unregisterPush(Context context) {
         h.c(context);
         ba.a(context).a();
-        if (b.m213a(context).m220b()) {
+        if (b.m212a(context).m219b()) {
             jh jhVar = new jh();
             jhVar.a(bd.a());
-            jhVar.b(b.m213a(context).m214a());
-            jhVar.c(b.m213a(context).m221c());
-            jhVar.e(b.m213a(context).b());
+            jhVar.b(b.m212a(context).m213a());
+            jhVar.c(b.m212a(context).m220c());
+            jhVar.e(b.m212a(context).b());
             jhVar.d(context.getPackageName());
             ak.a(context).a(jhVar);
             PushMessageHandler.a();
             PushMessageHandler.b();
-            b.m213a(context).m219b();
+            b.m212a(context).m218b();
             clearLocalNotificationType(context);
             clearNotification(context);
             clearExtras(context);
@@ -729,15 +729,15 @@ public abstract class MiPushClient {
     }
 
     public static void unsubscribe(Context context, String str, String str2) {
-        if (b.m213a(context).m220b()) {
+        if (b.m212a(context).m219b()) {
             if (topicSubscribedTime(context, str) < 0) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("Don't cancel subscribe for " + bo.a(str, 3) + " is unsubscribed");
+                com.xiaomi.channel.commonutils.logger.b.m164a("Don't cancel subscribe for " + bo.a(str, 3) + " is unsubscribed");
                 return;
             }
             jj jjVar = new jj();
             String strA = bd.a();
             jjVar.a(strA);
-            jjVar.b(b.m213a(context).m214a());
+            jjVar.b(b.m212a(context).m213a());
             jjVar.c(str);
             jjVar.d(context.getPackageName());
             jjVar.e(str2);
@@ -750,12 +750,12 @@ public abstract class MiPushClient {
         new Thread(new Runnable() { // from class: com.xiaomi.mipush.sdk.MiPushClient.3
             @Override // java.lang.Runnable
             public void run() {
-                if (com.xiaomi.push.j.m676d()) {
+                if (com.xiaomi.push.j.m675d()) {
                     return;
                 }
-                if (com.xiaomi.push.i.c(MiPushClient.sContext) != null || aw.a(MiPushClient.sContext).mo252a()) {
+                if (com.xiaomi.push.i.c(MiPushClient.sContext) != null || aw.a(MiPushClient.sContext).mo251a()) {
                     ja jaVar = new ja();
-                    jaVar.b(b.m213a(MiPushClient.sContext).m214a());
+                    jaVar.b(b.m212a(MiPushClient.sContext).m213a());
                     jaVar.c(il.ClientInfoUpdate.f531a);
                     jaVar.a(bd.a());
                     jaVar.a(new HashMap());
@@ -769,12 +769,12 @@ public abstract class MiPushClient {
                         strW = AbstractC0055b.w(strW, ",", strE);
                     }
                     if (!TextUtils.isEmpty(strW)) {
-                        jaVar.m679a().put(Constants.EXTRA_KEY_IMEI_MD5, strW);
+                        jaVar.m678a().put(Constants.EXTRA_KEY_IMEI_MD5, strW);
                     }
-                    aw.a(MiPushClient.sContext).a(jaVar.m679a());
+                    aw.a(MiPushClient.sContext).a(jaVar.m678a());
                     int iA = com.xiaomi.push.i.a();
                     if (iA >= 0) {
-                        jaVar.m679a().put("space_id", Integer.toString(iA));
+                        jaVar.m678a().put("space_id", Integer.toString(iA));
                     }
                     ak.a(MiPushClient.sContext).a(jaVar, ib.Notification, false, (io) null);
                 }
@@ -799,20 +799,20 @@ public abstract class MiPushClient {
             if (iCallbackResult != null) {
                 PushMessageHandler.a(iCallbackResult);
             }
-            if (C1620r.m755a(sContext)) {
+            if (C1412r.m754a(sContext)) {
                 r.a(sContext);
             }
-            boolean z = b.m213a(sContext).a() != Constants.a();
+            boolean z = b.m212a(sContext).a() != Constants.a();
             if (!z && !shouldSendRegRequest(sContext)) {
-                ak.a(sContext).m203a();
-                com.xiaomi.channel.commonutils.logger.b.m165a("Could not send  register message within 5s repeatly .");
+                ak.a(sContext).m202a();
+                com.xiaomi.channel.commonutils.logger.b.m164a("Could not send  register message within 5s repeatly .");
                 return;
             }
-            if (z || !b.m213a(sContext).a(str, str2) || b.m213a(sContext).m225f()) {
+            if (z || !b.m212a(sContext).a(str, str2) || b.m212a(sContext).m224f()) {
                 String strA = bo.a(6);
-                b.m213a(sContext).m215a();
-                b.m213a(sContext).a(Constants.a());
-                b.m213a(sContext).a(str, str2, strA);
+                b.m212a(sContext).m214a();
+                b.m212a(sContext).a(Constants.a());
+                b.m212a(sContext).a(str, str2, strA);
                 MiTinyDataClient.a.a().b(MiTinyDataClient.PENDING_REASON_APPID);
                 clearExtras(sContext);
                 clearNotification(context);
@@ -823,7 +823,7 @@ public abstract class MiPushClient {
                 jbVar.d(sContext.getPackageName());
                 jbVar.f(strA);
                 Context context2 = sContext;
-                jbVar.c(com.xiaomi.push.g.m499a(context2, context2.getPackageName()));
+                jbVar.c(com.xiaomi.push.g.m498a(context2, context2.getPackageName()));
                 Context context3 = sContext;
                 jbVar.b(com.xiaomi.push.g.a(context3, context3.getPackageName()));
                 jbVar.h(BuildConfig.VERSION_NAME);
@@ -832,7 +832,7 @@ public abstract class MiPushClient {
                 if (!TextUtils.isEmpty(str3)) {
                     jbVar.g(str3);
                 }
-                if (!com.xiaomi.push.j.m676d()) {
+                if (!com.xiaomi.push.j.m675d()) {
                     String strD = com.xiaomi.push.i.d(sContext);
                     if (!TextUtils.isEmpty(strD)) {
                         jbVar.i(bo.a(strD) + "," + com.xiaomi.push.i.f(sContext));
@@ -847,41 +847,41 @@ public abstract class MiPushClient {
             } else {
                 if (1 == PushMessageHelper.getPushMode(sContext)) {
                     checkNotNull(miPushClientCallback, "callback");
-                    miPushClientCallback.onInitializeResult(0L, null, b.m213a(sContext).m221c());
+                    miPushClientCallback.onInitializeResult(0L, null, b.m212a(sContext).m220c());
                 } else {
                     ArrayList arrayList = new ArrayList();
-                    arrayList.add(b.m213a(sContext).m221c());
+                    arrayList.add(b.m212a(sContext).m220c());
                     PushMessageHelper.sendCommandMessageBroadcast(sContext, PushMessageHelper.generateCommandMessage(fm.COMMAND_REGISTER.f355a, arrayList, 0L, null, null, null));
                 }
-                ak.a(sContext).m203a();
-                if (b.m213a(sContext).m217a()) {
+                ak.a(sContext).m202a();
+                if (b.m212a(sContext).m216a()) {
                     ja jaVar = new ja();
-                    jaVar.b(b.m213a(sContext).m214a());
+                    jaVar.b(b.m212a(sContext).m213a());
                     jaVar.c(il.ClientInfoUpdate.f531a);
                     jaVar.a(bd.a());
                     HashMap map = new HashMap();
                     jaVar.f671a = map;
                     Context context4 = sContext;
-                    map.put(Constants.EXTRA_KEY_APP_VERSION, com.xiaomi.push.g.m499a(context4, context4.getPackageName()));
+                    map.put(Constants.EXTRA_KEY_APP_VERSION, com.xiaomi.push.g.m498a(context4, context4.getPackageName()));
                     Map<String, String> map2 = jaVar.f671a;
                     Context context5 = sContext;
                     map2.put(Constants.EXTRA_KEY_APP_VERSION_CODE, Integer.toString(com.xiaomi.push.g.a(context5, context5.getPackageName())));
                     jaVar.f671a.put("push_sdk_vn", BuildConfig.VERSION_NAME);
                     jaVar.f671a.put("push_sdk_vc", Integer.toString(BuildConfig.VERSION_CODE));
-                    String strE = b.m213a(sContext).e();
+                    String strE = b.m212a(sContext).e();
                     if (!TextUtils.isEmpty(strE)) {
                         jaVar.f671a.put("deviceid", strE);
                     }
                     ak.a(sContext).a(jaVar, ib.Notification, false, (io) null);
-                    ak.a(sContext).m204a(sContext);
+                    ak.a(sContext).m203a(sContext);
                 }
-                if (!com.xiaomi.push.k.m748a(sContext, "update_devId", false)) {
+                if (!com.xiaomi.push.k.m747a(sContext, "update_devId", false)) {
                     updateImeiOrOaid();
                     com.xiaomi.push.k.a(sContext, "update_devId", true);
                 }
                 if (shouldUseMIUIPush(sContext) && shouldPullNotification(sContext)) {
                     ja jaVar2 = new ja();
-                    jaVar2.b(b.m213a(sContext).m214a());
+                    jaVar2.b(b.m212a(sContext).m213a());
                     jaVar2.c(il.PullOfflineMessage.f531a);
                     jaVar2.a(bd.a());
                     jaVar2.a(false);
@@ -933,7 +933,7 @@ public abstract class MiPushClient {
 
     private static void registerPush(Context context, final String str, final String str2, PushConfiguration pushConfiguration, final String str3, final ICallbackResult iCallbackResult) {
         checkNotNull(context, "context");
-        checkNotNull(str, com.heytap.mcssdk.constant.b.f25291u);
+        checkNotNull(str, com.heytap.mcssdk.constant.b.f24524u);
         checkNotNull(str2, "appToken");
         Context applicationContext = context.getApplicationContext();
         sContext = applicationContext;
@@ -941,7 +941,7 @@ public abstract class MiPushClient {
             sContext = context;
         }
         Context context2 = sContext;
-        C1620r.a(context2);
+        C1412r.a(context2);
         if (!NetworkStatusReceiver.a()) {
             registerNetworkReceiver(sContext);
         }
@@ -957,8 +957,8 @@ public abstract class MiPushClient {
     public static void reportMessageClicked(Context context, String str, io ioVar, String str2) {
         ja jaVar = new ja();
         if (TextUtils.isEmpty(str2)) {
-            if (b.m213a(context).m220b()) {
-                jaVar.b(b.m213a(context).m214a());
+            if (b.m212a(context).m219b()) {
+                jaVar.b(b.m212a(context).m213a());
             } else {
                 com.xiaomi.channel.commonutils.logger.b.d("do not report clicked message");
                 return;
@@ -973,17 +973,17 @@ public abstract class MiPushClient {
     }
 
     public static void setCommand(Context context, String str, ArrayList<String> arrayList, String str2) {
-        if (TextUtils.isEmpty(b.m213a(context).m214a())) {
+        if (TextUtils.isEmpty(b.m212a(context).m213a())) {
             return;
         }
         iv ivVar = new iv();
         String strA = bd.a();
         ivVar.a(strA);
-        ivVar.b(b.m213a(context).m214a());
+        ivVar.b(b.m212a(context).m213a());
         ivVar.c(str);
         Iterator<String> it = arrayList.iterator();
         while (it.hasNext()) {
-            ivVar.m643a(it.next());
+            ivVar.m642a(it.next());
         }
         ivVar.e(str2);
         ivVar.d(context.getPackageName());

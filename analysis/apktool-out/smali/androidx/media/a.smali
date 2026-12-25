@@ -1,6 +1,6 @@
 .class public final Landroidx/media/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/os/IBinder$DeathRecipient;
@@ -9,7 +9,7 @@
 # instance fields
 .field public final a:Ljava/lang/String;
 
-.field public final b:Lm8/b;
+.field public final b:LI4/c;
 
 .field public final c:Ljava/util/HashMap;
 
@@ -17,7 +17,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/media/MediaBrowserServiceCompat;Ljava/lang/String;IILm8/b;)V
+.method public constructor <init>(Landroidx/media/MediaBrowserServiceCompat;Ljava/lang/String;IILI4/c;)V
     .locals 1
 
     .line 1
@@ -59,13 +59,13 @@
 
     .line 20
     .line 21
-    invoke-static {p3, p4, p2}, Lc;->j(IILjava/lang/String;)Landroid/media/session/MediaSessionManager$RemoteUserInfo;
+    invoke-static {p3, p4, p2}, Lc;->k(IILjava/lang/String;)Landroid/media/session/MediaSessionManager$RemoteUserInfo;
 
     .line 22
     .line 23
     .line 24
     :cond_0
-    iput-object p5, p0, Landroidx/media/a;->b:Lm8/b;
+    iput-object p5, p0, Landroidx/media/a;->b:LI4/c;
 
     .line 25
     .line 26

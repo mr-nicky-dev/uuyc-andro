@@ -1,9 +1,9 @@
 package com.google.android.material.navigation;
 
-import D5.h;
 import H6.c;
 import H6.d;
 import N6.n;
+import Ye.k;
 import android.content.res.ColorStateList;
 import android.graphics.drawable.Drawable;
 import android.os.Bundle;
@@ -13,28 +13,28 @@ import android.view.Menu;
 import android.view.MenuInflater;
 import android.widget.FrameLayout;
 import androidx.customview.view.AbsSavedState;
-import p188n.x;
+import p190n.x;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class NavigationBarView extends FrameLayout {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public Bundle f23884c;
+        public Bundle f23115c;
 
         public SavedState(Parcel parcel, ClassLoader classLoader) {
             super(parcel, classLoader);
-            this.f23884c = parcel.readBundle(classLoader == null ? getClass().getClassLoader() : classLoader);
+            this.f23115c = parcel.readBundle(classLoader == null ? getClass().getClassLoader() : classLoader);
         }
 
         @Override // androidx.customview.view.AbsSavedState, android.os.Parcelable
-        public final void writeToParcel(Parcel parcel, int i10) {
-            super.writeToParcel(parcel, i10);
-            parcel.writeBundle(this.f23884c);
+        public final void writeToParcel(Parcel parcel, int i7) {
+            super.writeToParcel(parcel, i7);
+            parcel.writeBundle(this.f23115c);
         }
     }
 
@@ -132,13 +132,13 @@ public abstract class NavigationBarView extends FrameLayout {
     @Override // android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        h.L(this);
+        k.D(this);
     }
 
     @Override // android.view.View
     public final void onRestoreInstanceState(Parcelable parcelable) {
         if (parcelable instanceof SavedState) {
-            super.onRestoreInstanceState(((SavedState) parcelable).f18857a);
+            super.onRestoreInstanceState(((SavedState) parcelable).f19397a);
             throw null;
         }
         super.onRestoreInstanceState(parcelable);
@@ -146,18 +146,18 @@ public abstract class NavigationBarView extends FrameLayout {
 
     @Override // android.view.View
     public final Parcelable onSaveInstanceState() {
-        new SavedState(super.onSaveInstanceState()).f23884c = new Bundle();
+        new SavedState(super.onSaveInstanceState()).f23115c = new Bundle();
         throw null;
     }
 
-    public void setActiveIndicatorLabelPadding(int i10) {
+    public void setActiveIndicatorLabelPadding(int i7) {
         throw null;
     }
 
     @Override // android.view.View
     public void setElevation(float f10) {
         super.setElevation(f10);
-        h.J(this, f10);
+        k.B(this, f10);
     }
 
     public void setItemActiveIndicatorColor(ColorStateList colorStateList) {
@@ -168,11 +168,11 @@ public abstract class NavigationBarView extends FrameLayout {
         throw null;
     }
 
-    public void setItemActiveIndicatorHeight(int i10) {
+    public void setItemActiveIndicatorHeight(int i7) {
         throw null;
     }
 
-    public void setItemActiveIndicatorMarginHorizontal(int i10) {
+    public void setItemActiveIndicatorMarginHorizontal(int i7) {
         throw null;
     }
 
@@ -180,7 +180,7 @@ public abstract class NavigationBarView extends FrameLayout {
         throw null;
     }
 
-    public void setItemActiveIndicatorWidth(int i10) {
+    public void setItemActiveIndicatorWidth(int i7) {
         throw null;
     }
 
@@ -188,27 +188,27 @@ public abstract class NavigationBarView extends FrameLayout {
         throw null;
     }
 
-    public void setItemBackgroundResource(int i10) {
+    public void setItemBackgroundResource(int i7) {
         throw null;
     }
 
-    public void setItemIconSize(int i10) {
+    public void setItemIconSize(int i7) {
         throw null;
     }
 
-    public void setItemIconSizeRes(int i10) {
-        setItemIconSize(getResources().getDimensionPixelSize(i10));
+    public void setItemIconSizeRes(int i7) {
+        setItemIconSize(getResources().getDimensionPixelSize(i7));
     }
 
     public void setItemIconTintList(ColorStateList colorStateList) {
         throw null;
     }
 
-    public void setItemPaddingBottom(int i10) {
+    public void setItemPaddingBottom(int i7) {
         throw null;
     }
 
-    public void setItemPaddingTop(int i10) {
+    public void setItemPaddingTop(int i7) {
         throw null;
     }
 
@@ -216,7 +216,7 @@ public abstract class NavigationBarView extends FrameLayout {
         throw null;
     }
 
-    public void setItemTextAppearanceActive(int i10) {
+    public void setItemTextAppearanceActive(int i7) {
         throw null;
     }
 
@@ -224,7 +224,7 @@ public abstract class NavigationBarView extends FrameLayout {
         throw null;
     }
 
-    public void setItemTextAppearanceInactive(int i10) {
+    public void setItemTextAppearanceInactive(int i7) {
         throw null;
     }
 
@@ -232,11 +232,11 @@ public abstract class NavigationBarView extends FrameLayout {
         throw null;
     }
 
-    public void setLabelVisibilityMode(int i10) {
+    public void setLabelVisibilityMode(int i7) {
         throw null;
     }
 
-    public void setSelectedItemId(int i10) {
+    public void setSelectedItemId(int i7) {
         throw null;
     }
 

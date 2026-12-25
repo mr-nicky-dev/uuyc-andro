@@ -55,14 +55,14 @@ public class WXEmojiPageSharedObject implements WXMediaMessage.IMediaObject {
         this.url = bundle.getString("_wxwebpageobject_url");
     }
 
-    public WXEmojiPageSharedObject(int i10, int i11, String str, String str2, String str3, String str4, int i12, String str5) {
-        this.tid = i11;
+    public WXEmojiPageSharedObject(int i7, int i10, String str, String str2, String str3, String str4, int i11, String str5) {
+        this.tid = i10;
         this.title = str;
         this.desc = str2;
         this.iconUrl = str3;
         this.secondUrl = str4;
-        this.pageType = i12;
+        this.pageType = i11;
         this.url = str5;
-        this.type = i10;
+        this.type = i7;
     }
 }

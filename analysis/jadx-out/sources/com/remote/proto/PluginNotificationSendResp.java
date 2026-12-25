@@ -1,23 +1,23 @@
 package com.remote.proto;
 
-import Uf.m;
-import p027bc.C1320k6;
-import p027bc.I4;
+import Wf.m;
+import p057dc.C1510k6;
+import p057dc.I4;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class PluginNotificationSendResp extends SendRpcResponse {
 
-    /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final int f29655m;
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final int f28869c;
 
-    public PluginNotificationSendResp(long j, int i10) {
+    public PluginNotificationSendResp(long j, int i7) {
         super(j);
-        this.f29655m = i10;
+        this.f28869c = i7;
     }
 
     @Override // com.remote.proto.SendRpcResponse
-    public final C1320k6 Q() {
-        return new C1320k6(null, null, new I4(this.f29655m, m.f14340d, ""), null, 1073709055);
+    public final C1510k6 K0() {
+        return new C1510k6(null, null, new I4(this.f28869c, m.f15221d, ""), null, 1073709055);
     }
 }

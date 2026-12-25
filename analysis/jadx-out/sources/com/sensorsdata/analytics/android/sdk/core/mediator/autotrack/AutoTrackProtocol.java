@@ -7,7 +7,7 @@ import com.sensorsdata.analytics.android.sdk.SensorsDataAPI;
 import java.util.List;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface AutoTrackProtocol extends IFragmentAPI {
     void clearLastScreenUrl();
@@ -42,7 +42,7 @@ public interface AutoTrackProtocol extends IFragmentAPI {
 
     boolean isAutoTrackEnabled();
 
-    boolean isAutoTrackEventTypeIgnored(int i10);
+    boolean isAutoTrackEventTypeIgnored(int i7);
 
     boolean isAutoTrackEventTypeIgnored(SensorsDataAPI.AutoTrackEventType autoTrackEventType);
 

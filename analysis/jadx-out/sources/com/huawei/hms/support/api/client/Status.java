@@ -10,7 +10,7 @@ import com.huawei.hms.core.aidl.annotation.Packed;
 import com.netease.pushclient.OnSubscriberListener;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Status extends Result implements Parcelable {
 
@@ -46,7 +46,7 @@ public final class Status extends Result implements Parcelable {
     public static final Status CoreException = new Status(500);
     public static final Parcelable.Creator<Status> CREATOR = new a();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Parcelable.Creator {
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
@@ -56,13 +56,13 @@ public final class Status extends Result implements Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public Status[] newArray(int i10) {
-            return new Status[i10];
+        public Status[] newArray(int i7) {
+            return new Status[i7];
         }
     }
 
-    public Status(int i10) {
-        this(i10, null);
+    public Status(int i7) {
+        this(i7, null);
     }
 
     private static boolean equal(Object obj, Object obj2) {
@@ -138,13 +138,13 @@ public final class Status extends Result implements Parcelable {
         this.pendingIntent = pendingIntent;
     }
 
-    public void startResolutionForResult(Activity activity, int i10) throws IntentSender.SendIntentException {
+    public void startResolutionForResult(Activity activity, int i7) throws IntentSender.SendIntentException {
         if (activity != null && hasResolution()) {
             PendingIntent pendingIntent = this.pendingIntent;
             if (pendingIntent != null) {
-                activity.startIntentSenderForResult(pendingIntent.getIntentSender(), i10, null, 0, 0, 0);
+                activity.startIntentSenderForResult(pendingIntent.getIntentSender(), i7, null, 0, 0, 0);
             } else {
-                activity.startActivityForResult(this.intent, i10);
+                activity.startActivityForResult(this.intent, i7);
             }
         }
     }
@@ -154,7 +154,7 @@ public final class Status extends Result implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         if (parcel == null) {
             return;
         }
@@ -162,28 +162,28 @@ public final class Status extends Result implements Parcelable {
         parcel.writeString(this.statusMessage);
         PendingIntent pendingIntent = this.pendingIntent;
         if (pendingIntent != null) {
-            pendingIntent.writeToParcel(parcel, i10);
+            pendingIntent.writeToParcel(parcel, i7);
         }
         PendingIntent.writePendingIntentOrNullToParcel(this.pendingIntent, parcel);
         Intent intent = this.intent;
         if (intent != null) {
-            intent.writeToParcel(parcel, i10);
+            intent.writeToParcel(parcel, i7);
         }
     }
 
-    public Status(int i10, String str) {
-        this.statusCode = i10;
+    public Status(int i7, String str) {
+        this.statusCode = i7;
         this.statusMessage = str;
     }
 
-    public Status(int i10, String str, PendingIntent pendingIntent) {
-        this.statusCode = i10;
+    public Status(int i7, String str, PendingIntent pendingIntent) {
+        this.statusCode = i7;
         this.statusMessage = str;
         this.pendingIntent = pendingIntent;
     }
 
-    public Status(int i10, String str, Intent intent) {
-        this.statusCode = i10;
+    public Status(int i7, String str, Intent intent) {
+        this.statusCode = i7;
         this.statusMessage = str;
         this.intent = intent;
     }

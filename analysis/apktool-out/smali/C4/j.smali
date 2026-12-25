@@ -1,6 +1,6 @@
 .class public final LC4/j;
 .super LC4/k;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -262,7 +262,7 @@
     move v8, p2
 
     .line 43
-    invoke-virtual/range {v3 .. v10}, LU3/l;->q(FFLjava/lang/Object;Ljava/lang/Object;FFF)Ljava/lang/Object;
+    invoke-virtual/range {v3 .. v10}, LU3/l;->o(FFLjava/lang/Object;Ljava/lang/Object;FFF)Ljava/lang/Object;
 
     .line 44
     .line 45
@@ -528,7 +528,7 @@
 
     .line 164
     .line 165
-    invoke-static {v6, v8, v7}, LZ4/a;->w(IFI)I
+    invoke-static {v6, v8, v7}, Lfb/b;->n(IFI)I
 
     .line 166
     .line 167
@@ -792,7 +792,7 @@
     move v8, p2
 
     .line 38
-    invoke-virtual/range {v3 .. v10}, LU3/l;->q(FFLjava/lang/Object;Ljava/lang/Object;FFF)Ljava/lang/Object;
+    invoke-virtual/range {v3 .. v10}, LU3/l;->o(FFLjava/lang/Object;Ljava/lang/Object;FFF)Ljava/lang/Object;
 
     .line 39
     .line 40
@@ -820,7 +820,7 @@
 
     .line 50
     .line 51
-    invoke-static {p2, p1, p3, p1}, LZ/a;->b(FFFF)F
+    invoke-static {p2, p1, p3, p1}, LZ/a;->c(FFFF)F
 
     .line 52
     .line 53
@@ -836,7 +836,7 @@
 
     .line 58
     .line 59
-    invoke-static {p3, p2, p4, p2}, LZ/a;->b(FFFF)F
+    invoke-static {p3, p2, p4, p2}, LZ/a;->c(FFFF)F
 
     .line 60
     .line 61

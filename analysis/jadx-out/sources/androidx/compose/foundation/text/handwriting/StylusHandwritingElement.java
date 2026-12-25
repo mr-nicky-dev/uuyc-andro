@@ -1,22 +1,22 @@
 package androidx.compose.foundation.text.handwriting;
 
 import S0.o;
-import p236q1.AbstractC2278a0;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class StylusHandwritingElement extends AbstractC2278a0 {
+final class StylusHandwritingElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Ne.a f18362b;
+    public final Pe.a f18901b;
 
-    public StylusHandwritingElement(Ne.a aVar) {
-        this.f18362b = aVar;
+    public StylusHandwritingElement(Pe.a aVar) {
+        this.f18901b = aVar;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        return new p359z0.a(this.f18362b);
+        return new p362z0.a(this.f18901b);
     }
 
     public final boolean equals(Object obj) {
@@ -24,17 +24,17 @@ final class StylusHandwritingElement extends AbstractC2278a0 {
             return true;
         }
         if (obj instanceof StylusHandwritingElement) {
-            return this.f18362b == ((StylusHandwritingElement) obj).f18362b;
+            return this.f18901b == ((StylusHandwritingElement) obj).f18901b;
         }
         return false;
     }
 
     public final int hashCode() {
-        return this.f18362b.hashCode();
+        return this.f18901b.hashCode();
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        ((p359z0.a) oVar).f48791q = this.f18362b;
+        ((p362z0.a) oVar).f49059q = this.f18901b;
     }
 }

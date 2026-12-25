@@ -1,30 +1,30 @@
 package com.netease.push.proto.nano;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import com.google.protobuf.A3;
-import com.google.protobuf.AbstractC1489a;
-import com.google.protobuf.AbstractC1492a2;
-import com.google.protobuf.AbstractC1509e;
-import com.google.protobuf.AbstractC1514f;
-import com.google.protobuf.AbstractC1519g;
-import com.google.protobuf.AbstractC1542k2;
-import com.google.protobuf.AbstractC1559o;
-import com.google.protobuf.AbstractC1578s;
-import com.google.protobuf.AbstractC1596w;
-import com.google.protobuf.C1491a1;
-import com.google.protobuf.C1503c3;
-import com.google.protobuf.C1508d3;
-import com.google.protobuf.C1523g3;
-import com.google.protobuf.C1536j1;
-import com.google.protobuf.C1541k1;
-import com.google.protobuf.C1552m2;
-import com.google.protobuf.C1554n;
-import com.google.protobuf.C1556n1;
-import com.google.protobuf.C1576r2;
-import com.google.protobuf.C1598w1;
-import com.google.protobuf.C1610z1;
-import com.google.protobuf.InterfaceC1498b3;
-import com.google.protobuf.InterfaceC1581s2;
+import com.google.protobuf.AbstractC1281a;
+import com.google.protobuf.AbstractC1284a2;
+import com.google.protobuf.AbstractC1301e;
+import com.google.protobuf.AbstractC1306f;
+import com.google.protobuf.AbstractC1311g;
+import com.google.protobuf.AbstractC1334k2;
+import com.google.protobuf.AbstractC1351o;
+import com.google.protobuf.AbstractC1370s;
+import com.google.protobuf.AbstractC1388w;
+import com.google.protobuf.C1283a1;
+import com.google.protobuf.C1295c3;
+import com.google.protobuf.C1300d3;
+import com.google.protobuf.C1315g3;
+import com.google.protobuf.C1328j1;
+import com.google.protobuf.C1333k1;
+import com.google.protobuf.C1344m2;
+import com.google.protobuf.C1346n;
+import com.google.protobuf.C1348n1;
+import com.google.protobuf.C1368r2;
+import com.google.protobuf.C1390w1;
+import com.google.protobuf.C1402z1;
+import com.google.protobuf.InterfaceC1290b3;
+import com.google.protobuf.InterfaceC1373s2;
 import com.google.protobuf.L2;
 import com.google.protobuf.N1;
 import com.google.protobuf.O1;
@@ -43,45 +43,45 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ClientSdkgate {
-    private static C1541k1 descriptor;
-    private static final C1491a1 internal_static_proto_sdkgate_APNS_descriptor;
+    private static C1333k1 descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_APNS_descriptor;
     private static final Y1 internal_static_proto_sdkgate_APNS_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_AckReceiveNotification_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_AckReceiveNotification_descriptor;
     private static final Y1 internal_static_proto_sdkgate_AckReceiveNotification_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_Android_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_Android_descriptor;
     private static final Y1 internal_static_proto_sdkgate_Android_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_Channel_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_Channel_descriptor;
     private static final Y1 internal_static_proto_sdkgate_Channel_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_EmptyMsg_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_EmptyMsg_descriptor;
     private static final Y1 internal_static_proto_sdkgate_EmptyMsg_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_ErrMsg_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_ErrMsg_descriptor;
     private static final Y1 internal_static_proto_sdkgate_ErrMsg_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_FindOfflineNotificationRequest_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_FindOfflineNotificationRequest_descriptor;
     private static final Y1 internal_static_proto_sdkgate_FindOfflineNotificationRequest_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_FindOfflineNotificationResponse_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_FindOfflineNotificationResponse_descriptor;
     private static final Y1 internal_static_proto_sdkgate_FindOfflineNotificationResponse_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_HeartbeatRequest_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_HeartbeatRequest_descriptor;
     private static final Y1 internal_static_proto_sdkgate_HeartbeatRequest_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_LoginRequest_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_LoginRequest_descriptor;
     private static final Y1 internal_static_proto_sdkgate_LoginRequest_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_Notification_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_Notification_descriptor;
     private static final Y1 internal_static_proto_sdkgate_Notification_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_PreRegisterRequest_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_PreRegisterRequest_descriptor;
     private static final Y1 internal_static_proto_sdkgate_PreRegisterRequest_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_PreRegisterResponse_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_PreRegisterResponse_descriptor;
     private static final Y1 internal_static_proto_sdkgate_PreRegisterResponse_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_RegisterRequest_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_RegisterRequest_descriptor;
     private static final Y1 internal_static_proto_sdkgate_RegisterRequest_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_RegisterResponse_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_RegisterResponse_descriptor;
     private static final Y1 internal_static_proto_sdkgate_RegisterResponse_fieldAccessorTable;
-    private static final C1491a1 internal_static_proto_sdkgate_SystemContent_descriptor;
+    private static final C1283a1 internal_static_proto_sdkgate_SystemContent_descriptor;
     private static final Y1 internal_static_proto_sdkgate_SystemContent_fieldAccessorTable;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class APNS extends AbstractC1492a2 implements APNSOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class APNS extends AbstractC1284a2 implements APNSOrBuilder {
         public static final int BADGE_FIELD_NUMBER = 6;
         public static final int CATEGORY_FIELD_NUMBER = 4;
         public static final int COLLAPSE_ID_FIELD_NUMBER = 8;
@@ -101,10 +101,10 @@ public final class ClientSdkgate {
         private volatile Object sound_;
         private volatile Object threadId_;
         private static final APNS DEFAULT_INSTANCE = new APNS();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.APNS.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.APNS.1
             @Override // com.google.protobuf.Y2
-            public APNS parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new APNS(abstractC1578s, c1610z1);
+            public APNS parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new APNS(abstractC1370s, c1402z1);
             }
         };
 
@@ -112,7 +112,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_APNS_descriptor;
         }
 
@@ -121,18 +121,18 @@ public final class ClientSdkgate {
         }
 
         public static APNS parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (APNS) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (APNS) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static APNS parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (APNS) PARSER.parseFrom(abstractC1559o);
+        public static APNS parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (APNS) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -155,20 +155,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.category_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.category_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
-        public AbstractC1559o getCategoryBytes() {
+        public AbstractC1351o getCategoryBytes() {
             Object obj = this.category_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.category_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.category_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
@@ -177,20 +177,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.collapseId_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.collapseId_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
-        public AbstractC1559o getCollapseIdBytes() {
+        public AbstractC1351o getCollapseIdBytes() {
             Object obj = this.collapseId_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.collapseId_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.collapseId_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
@@ -199,20 +199,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.customContent_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.customContent_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
-        public AbstractC1559o getCustomContentBytes() {
+        public AbstractC1351o getCustomContentBytes() {
             Object obj = this.customContent_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.customContent_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.customContent_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
@@ -221,20 +221,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.mediaUrl_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.mediaUrl_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
-        public AbstractC1559o getMediaUrlBytes() {
+        public AbstractC1351o getMediaUrlBytes() {
             Object obj = this.mediaUrl_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.mediaUrl_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.mediaUrl_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
@@ -248,33 +248,33 @@ public final class ClientSdkgate {
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
             long j = this.mutableContent_;
-            int iA = j != 0 ? AbstractC1596w.A(1, j) : 0;
+            int iA = j != 0 ? AbstractC1388w.A(1, j) : 0;
             if (!getMediaUrlBytes().isEmpty()) {
-                iA += AbstractC1492a2.computeStringSize(2, this.mediaUrl_);
+                iA += AbstractC1284a2.computeStringSize(2, this.mediaUrl_);
             }
             if (!getSoundBytes().isEmpty()) {
-                iA += AbstractC1492a2.computeStringSize(3, this.sound_);
+                iA += AbstractC1284a2.computeStringSize(3, this.sound_);
             }
             if (!getCategoryBytes().isEmpty()) {
-                iA += AbstractC1492a2.computeStringSize(4, this.category_);
+                iA += AbstractC1284a2.computeStringSize(4, this.category_);
             }
             if (!getThreadIdBytes().isEmpty()) {
-                iA += AbstractC1492a2.computeStringSize(5, this.threadId_);
+                iA += AbstractC1284a2.computeStringSize(5, this.threadId_);
             }
             long j10 = this.badge_;
             if (j10 != 0) {
-                iA += AbstractC1596w.A(6, j10);
+                iA += AbstractC1388w.A(6, j10);
             }
             if (!getCustomContentBytes().isEmpty()) {
-                iA += AbstractC1492a2.computeStringSize(7, this.customContent_);
+                iA += AbstractC1284a2.computeStringSize(7, this.customContent_);
             }
             if (!getCollapseIdBytes().isEmpty()) {
-                iA += AbstractC1492a2.computeStringSize(8, this.collapseId_);
+                iA += AbstractC1284a2.computeStringSize(8, this.collapseId_);
             }
             int serializedSize = this.unknownFields.getSerializedSize() + iA;
             this.memoizedSize = serializedSize;
@@ -287,20 +287,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.sound_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.sound_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
-        public AbstractC1559o getSoundBytes() {
+        public AbstractC1351o getSoundBytes() {
             Object obj = this.sound_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.sound_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.sound_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
@@ -309,20 +309,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.threadId_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.threadId_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
-        public AbstractC1559o getThreadIdBytes() {
+        public AbstractC1351o getThreadIdBytes() {
             Object obj = this.threadId_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.threadId_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.threadId_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.google.protobuf.Q2
@@ -330,18 +330,18 @@ public final class ClientSdkgate {
             return this.unknownFields;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
-            int iHashCode = this.unknownFields.hashCode() + ((getCollapseId().hashCode() + ((((getCustomContent().hashCode() + ((((AbstractC1542k2.c(getBadge()) + ((((getThreadId().hashCode() + ((((getCategory().hashCode() + ((((getSound().hashCode() + ((((getMediaUrl().hashCode() + ((((AbstractC1542k2.c(getMutableContent()) + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 37) + 3) * 53)) * 37) + 4) * 53)) * 37) + 5) * 53)) * 37) + 6) * 53)) * 37) + 7) * 53)) * 37) + 8) * 53)) * 29);
+            int iHashCode = this.unknownFields.hashCode() + ((getCollapseId().hashCode() + ((((getCustomContent().hashCode() + ((((AbstractC1334k2.c(getBadge()) + ((((getThreadId().hashCode() + ((((getCategory().hashCode() + ((((getSound().hashCode() + ((((getMediaUrl().hashCode() + ((((AbstractC1334k2.c(getMutableContent()) + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 37) + 3) * 53)) * 37) + 4) * 53)) * 37) + 5) * 53)) * 37) + 6) * 53)) * 37) + 7) * 53)) * 37) + 8) * 53)) * 29);
             this.memoizedHashCode = iHashCode;
             return iHashCode;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_APNS_fieldAccessorTable;
             y6.c(APNS.class, Builder.class);
@@ -362,37 +362,37 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
             long j = this.mutableContent_;
             if (j != 0) {
-                abstractC1596w.d0(1, j);
+                abstractC1388w.d0(1, j);
             }
             if (!getMediaUrlBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 2, this.mediaUrl_);
+                AbstractC1284a2.writeString(abstractC1388w, 2, this.mediaUrl_);
             }
             if (!getSoundBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 3, this.sound_);
+                AbstractC1284a2.writeString(abstractC1388w, 3, this.sound_);
             }
             if (!getCategoryBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 4, this.category_);
+                AbstractC1284a2.writeString(abstractC1388w, 4, this.category_);
             }
             if (!getThreadIdBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 5, this.threadId_);
+                AbstractC1284a2.writeString(abstractC1388w, 5, this.threadId_);
             }
             long j10 = this.badge_;
             if (j10 != 0) {
-                abstractC1596w.d0(6, j10);
+                abstractC1388w.d0(6, j10);
             }
             if (!getCustomContentBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 7, this.customContent_);
+                AbstractC1284a2.writeString(abstractC1388w, 7, this.customContent_);
             }
             if (!getCollapseIdBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 8, this.collapseId_);
+                AbstractC1284a2.writeString(abstractC1388w, 8, this.collapseId_);
             }
-            this.unknownFields.writeTo(abstractC1596w);
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements APNSOrBuilder {
             private long badge_;
             private Object category_;
@@ -414,12 +414,12 @@ public final class ClientSdkgate {
                 maybeForceBuilderInitialization();
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_APNS_descriptor;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             public Builder clearBadge() {
@@ -481,20 +481,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.category_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.category_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
-            public AbstractC1559o getCategoryBytes() {
+            public AbstractC1351o getCategoryBytes() {
                 Object obj = this.category_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.category_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.category_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
@@ -503,20 +503,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.collapseId_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.collapseId_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
-            public AbstractC1559o getCollapseIdBytes() {
+            public AbstractC1351o getCollapseIdBytes() {
                 Object obj = this.collapseId_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.collapseId_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.collapseId_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
@@ -525,24 +525,24 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.customContent_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.customContent_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
-            public AbstractC1559o getCustomContentBytes() {
+            public AbstractC1351o getCustomContentBytes() {
                 Object obj = this.customContent_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.customContent_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.customContent_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_APNS_descriptor;
             }
 
@@ -552,20 +552,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.mediaUrl_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.mediaUrl_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
-            public AbstractC1559o getMediaUrlBytes() {
+            public AbstractC1351o getMediaUrlBytes() {
                 Object obj = this.mediaUrl_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.mediaUrl_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.mediaUrl_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
@@ -579,20 +579,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.sound_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.sound_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
-            public AbstractC1559o getSoundBytes() {
+            public AbstractC1351o getSoundBytes() {
                 Object obj = this.sound_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.sound_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.sound_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
@@ -601,20 +601,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.threadId_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.threadId_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.APNSOrBuilder
-            public AbstractC1559o getThreadIdBytes() {
+            public AbstractC1351o getThreadIdBytes() {
                 Object obj = this.threadId_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.threadId_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.threadId_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.N1
@@ -642,10 +642,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setCategoryBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.category_ = abstractC1559o;
+            public Builder setCategoryBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.category_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -657,10 +657,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setCollapseIdBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.collapseId_ = abstractC1559o;
+            public Builder setCollapseIdBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.collapseId_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -672,10 +672,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setCustomContentBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.customContent_ = abstractC1559o;
+            public Builder setCustomContentBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.customContent_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -687,10 +687,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setMediaUrlBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.mediaUrl_ = abstractC1559o;
+            public Builder setMediaUrlBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.mediaUrl_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -708,10 +708,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setSoundBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.sound_ = abstractC1559o;
+            public Builder setSoundBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.sound_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -723,17 +723,17 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setThreadIdBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.threadId_ = abstractC1559o;
+            public Builder setThreadIdBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.threadId_ = abstractC1351o;
                 onChanged();
                 return this;
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -743,7 +743,7 @@ public final class ClientSdkgate {
                 if (apnsBuildPartial.isInitialized()) {
                     return apnsBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) apnsBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) apnsBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
@@ -762,8 +762,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -773,14 +773,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -792,12 +792,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] */
-            public Builder m51clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m50clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -805,8 +805,8 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m50clear() {
-                super.m155clear();
+            public Builder m49clear() {
+                super.m154clear();
                 this.mutableContent_ = 0L;
                 this.mediaUrl_ = "";
                 this.sound_ = "";
@@ -820,11 +820,11 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m55clone() {
-                return (Builder) super.m160clone();
+            public Builder m54clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof APNS) {
                     return mergeFrom((APNS) l10);
@@ -867,7 +867,7 @@ public final class ClientSdkgate {
                     this.collapseId_ = apns.collapseId_;
                     onChanged();
                 }
-                mergeUnknownFields(((AbstractC1492a2) apns).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) apns).unknownFields);
                 onChanged();
                 return this;
             }
@@ -884,18 +884,18 @@ public final class ClientSdkgate {
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 APNS apns = null;
                 try {
                     try {
-                        APNS apns2 = (APNS) APNS.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        APNS apns2 = (APNS) APNS.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (apns2 != null) {
                             mergeFrom(apns2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        APNS apns3 = (APNS) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        APNS apns3 = (APNS) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -921,8 +921,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(apns);
         }
 
-        public static APNS parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (APNS) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static APNS parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (APNS) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private APNS(N1 n4) {
@@ -930,11 +930,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static APNS parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (APNS) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static APNS parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (APNS) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static APNS parseFrom(byte[] bArr) throws C1552m2 {
+        public static APNS parseFrom(byte[] bArr) throws C1344m2 {
             return (APNS) PARSER.parseFrom(bArr);
         }
 
@@ -948,8 +948,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static APNS parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (APNS) PARSER.parseFrom(bArr, c1610z1);
+        public static APNS parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (APNS) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -968,66 +968,66 @@ public final class ClientSdkgate {
         }
 
         public static APNS parseFrom(InputStream inputStream) throws IOException {
-            return (APNS) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (APNS) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        public static APNS parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (APNS) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static APNS parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (APNS) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static APNS parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (APNS) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static APNS parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (APNS) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        public static APNS parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (APNS) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static APNS parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (APNS) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
 
-        private APNS(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private APNS(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             while (!z) {
                 try {
                     try {
                         try {
-                            int iF = abstractC1578s.F();
+                            int iF = abstractC1370s.F();
                             if (iF != 0) {
                                 if (iF == 8) {
-                                    this.mutableContent_ = abstractC1578s.u();
+                                    this.mutableContent_ = abstractC1370s.u();
                                 } else if (iF == 18) {
-                                    this.mediaUrl_ = abstractC1578s.E();
+                                    this.mediaUrl_ = abstractC1370s.E();
                                 } else if (iF == 26) {
-                                    this.sound_ = abstractC1578s.E();
+                                    this.sound_ = abstractC1370s.E();
                                 } else if (iF == 34) {
-                                    this.category_ = abstractC1578s.E();
+                                    this.category_ = abstractC1370s.E();
                                 } else if (iF == 42) {
-                                    this.threadId_ = abstractC1578s.E();
+                                    this.threadId_ = abstractC1370s.E();
                                 } else if (iF == 48) {
-                                    this.badge_ = abstractC1578s.u();
+                                    this.badge_ = abstractC1370s.u();
                                 } else if (iF == 58) {
-                                    this.customContent_ = abstractC1578s.E();
+                                    this.customContent_ = abstractC1370s.E();
                                 } else if (iF != 66) {
-                                    if (!parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                                    if (!parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                     }
                                 } else {
-                                    this.collapseId_ = abstractC1578s.E();
+                                    this.collapseId_ = abstractC1370s.E();
                                 }
                             }
                             z = true;
                         } catch (IOException e5) {
-                            C1552m2 c1552m2 = new C1552m2(e5);
-                            c1552m2.f24933a = this;
-                            throw c1552m2;
+                            C1344m2 c1344m2 = new C1344m2(e5);
+                            c1344m2.f24166a = this;
+                            throw c1344m2;
                         }
-                    } catch (C1552m2 e8) {
-                        e8.f24933a = this;
+                    } catch (C1344m2 e8) {
+                        e8.f24166a = this;
                         throw e8;
                     }
                 } catch (Throwable th) {
@@ -1041,7 +1041,7 @@ public final class ClientSdkgate {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface APNSOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
@@ -1052,15 +1052,15 @@ public final class ClientSdkgate {
 
         String getCategory();
 
-        AbstractC1559o getCategoryBytes();
+        AbstractC1351o getCategoryBytes();
 
         String getCollapseId();
 
-        AbstractC1559o getCollapseIdBytes();
+        AbstractC1351o getCollapseIdBytes();
 
         String getCustomContent();
 
-        AbstractC1559o getCustomContentBytes();
+        AbstractC1351o getCustomContentBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ L2 getDefaultInstanceForType();
@@ -1069,88 +1069,88 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
         String getMediaUrl();
 
-        AbstractC1559o getMediaUrlBytes();
+        AbstractC1351o getMediaUrlBytes();
 
         long getMutableContent();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         String getSound();
 
-        AbstractC1559o getSoundBytes();
+        AbstractC1351o getSoundBytes();
 
         String getThreadId();
 
-        AbstractC1559o getThreadIdBytes();
+        AbstractC1351o getThreadIdBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class AckReceiveNotification extends AbstractC1492a2 implements AckReceiveNotificationOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class AckReceiveNotification extends AbstractC1284a2 implements AckReceiveNotificationOrBuilder {
         private static final AckReceiveNotification DEFAULT_INSTANCE = new AckReceiveNotification();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.AckReceiveNotification.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.AckReceiveNotification.1
             @Override // com.google.protobuf.Y2
-            public AckReceiveNotification parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new AckReceiveNotification(abstractC1578s, c1610z1);
+            public AckReceiveNotification parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new AckReceiveNotification(abstractC1370s, c1402z1);
             }
         };
         public static final int PUSH_IDS_FIELD_NUMBER = 1;
         private static final long serialVersionUID = 0;
         private byte memoizedIsInitialized;
-        private InterfaceC1581s2 pushIds_;
+        private InterfaceC1373s2 pushIds_;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements AckReceiveNotificationOrBuilder {
             private int bitField0_;
-            private InterfaceC1581s2 pushIds_;
+            private InterfaceC1373s2 pushIds_;
 
             private Builder() {
                 super(null);
-                this.pushIds_ = C1576r2.f25065c;
+                this.pushIds_ = C1368r2.f24298c;
                 maybeForceBuilderInitialization();
             }
 
             private void ensurePushIdsIsMutable() {
                 if ((this.bitField0_ & 1) == 0) {
-                    this.pushIds_ = new C1576r2(this.pushIds_);
+                    this.pushIds_ = new C1368r2(this.pushIds_);
                     this.bitField0_ |= 1;
                 }
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_AckReceiveNotification_descriptor;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             public Builder addAllPushIds(Iterable<String> iterable) {
                 ensurePushIdsIsMutable();
-                AbstractC1509e.addAll((Iterable) iterable, (List) this.pushIds_);
+                AbstractC1301e.addAll((Iterable) iterable, (List) this.pushIds_);
                 onChanged();
                 return this;
             }
@@ -1163,35 +1163,35 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder addPushIdsBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
+            public Builder addPushIdsBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
                 ensurePushIdsIsMutable();
-                this.pushIds_.d(abstractC1559o);
+                this.pushIds_.d(abstractC1351o);
                 onChanged();
                 return this;
             }
 
             public Builder clearPushIds() {
-                this.pushIds_ = C1576r2.f25065c;
+                this.pushIds_ = C1368r2.f24298c;
                 this.bitField0_ &= -2;
                 onChanged();
                 return this;
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_AckReceiveNotification_descriptor;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AckReceiveNotificationOrBuilder
-            public String getPushIds(int i10) {
-                return (String) this.pushIds_.get(i10);
+            public String getPushIds(int i7) {
+                return (String) this.pushIds_.get(i7);
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AckReceiveNotificationOrBuilder
-            public AbstractC1559o getPushIdsBytes(int i10) {
-                return this.pushIds_.i(i10);
+            public AbstractC1351o getPushIdsBytes(int i7) {
+                return this.pushIds_.i(i7);
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AckReceiveNotificationOrBuilder
@@ -1211,22 +1211,22 @@ public final class ClientSdkgate {
                 return true;
             }
 
-            public Builder setPushIds(int i10, String str) {
+            public Builder setPushIds(int i7, String str) {
                 str.getClass();
                 ensurePushIdsIsMutable();
-                this.pushIds_.set(i10, str);
+                this.pushIds_.set(i7, str);
                 onChanged();
                 return this;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AckReceiveNotificationOrBuilder
-            public InterfaceC1498b3 getPushIdsList() {
-                return this.pushIds_.k();
+            public InterfaceC1290b3 getPushIdsList() {
+                return this.pushIds_.j();
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -1236,14 +1236,14 @@ public final class ClientSdkgate {
                 if (ackReceiveNotificationBuildPartial.isInitialized()) {
                     return ackReceiveNotificationBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) ackReceiveNotificationBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) ackReceiveNotificationBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
             public AckReceiveNotification buildPartial() {
                 AckReceiveNotification ackReceiveNotification = new AckReceiveNotification(this);
                 if ((this.bitField0_ & 1) != 0) {
-                    this.pushIds_ = this.pushIds_.k();
+                    this.pushIds_ = this.pushIds_.j();
                     this.bitField0_ &= -2;
                 }
                 ackReceiveNotification.pushIds_ = this.pushIds_;
@@ -1252,8 +1252,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -1263,14 +1263,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -1282,12 +1282,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m58clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m57clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -1295,26 +1295,26 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m57clear() {
-                super.m155clear();
-                this.pushIds_ = C1576r2.f25065c;
+            public Builder m56clear() {
+                super.m154clear();
+                this.pushIds_ = C1368r2.f24298c;
                 this.bitField0_ &= -2;
                 return this;
             }
 
             private Builder(O1 o5) {
                 super(o5);
-                this.pushIds_ = C1576r2.f25065c;
+                this.pushIds_ = C1368r2.f24298c;
                 maybeForceBuilderInitialization();
             }
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m62clone() {
-                return (Builder) super.m160clone();
+            public Builder m61clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof AckReceiveNotification) {
                     return mergeFrom((AckReceiveNotification) l10);
@@ -1337,24 +1337,24 @@ public final class ClientSdkgate {
                     }
                     onChanged();
                 }
-                mergeUnknownFields(((AbstractC1492a2) ackReceiveNotification).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) ackReceiveNotification).unknownFields);
                 onChanged();
                 return this;
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 AckReceiveNotification ackReceiveNotification = null;
                 try {
                     try {
-                        AckReceiveNotification ackReceiveNotification2 = (AckReceiveNotification) AckReceiveNotification.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        AckReceiveNotification ackReceiveNotification2 = (AckReceiveNotification) AckReceiveNotification.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (ackReceiveNotification2 != null) {
                             mergeFrom(ackReceiveNotification2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        AckReceiveNotification ackReceiveNotification3 = (AckReceiveNotification) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        AckReceiveNotification ackReceiveNotification3 = (AckReceiveNotification) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -1380,7 +1380,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_AckReceiveNotification_descriptor;
         }
 
@@ -1389,18 +1389,18 @@ public final class ClientSdkgate {
         }
 
         public static AckReceiveNotification parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (AckReceiveNotification) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (AckReceiveNotification) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static AckReceiveNotification parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (AckReceiveNotification) PARSER.parseFrom(abstractC1559o);
+        public static AckReceiveNotification parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (AckReceiveNotification) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -1417,13 +1417,13 @@ public final class ClientSdkgate {
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AckReceiveNotificationOrBuilder
-        public String getPushIds(int i10) {
-            return (String) this.pushIds_.get(i10);
+        public String getPushIds(int i7) {
+            return (String) this.pushIds_.get(i7);
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AckReceiveNotificationOrBuilder
-        public AbstractC1559o getPushIdsBytes(int i10) {
-            return this.pushIds_.i(i10);
+        public AbstractC1351o getPushIdsBytes(int i7) {
+            return this.pushIds_.i(i7);
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AckReceiveNotificationOrBuilder
@@ -1433,13 +1433,13 @@ public final class ClientSdkgate {
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
             int iComputeStringSizeNoTag = 0;
-            for (int i11 = 0; i11 < this.pushIds_.size(); i11++) {
-                iComputeStringSizeNoTag += AbstractC1492a2.computeStringSizeNoTag(this.pushIds_.v(i11));
+            for (int i10 = 0; i10 < this.pushIds_.size(); i10++) {
+                iComputeStringSizeNoTag += AbstractC1284a2.computeStringSizeNoTag(this.pushIds_.y(i10));
             }
             int serializedSize = this.unknownFields.getSerializedSize() + getPushIdsList().size() + iComputeStringSizeNoTag;
             this.memoizedSize = serializedSize;
@@ -1451,22 +1451,22 @@ public final class ClientSdkgate {
             return this.unknownFields;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
             int iHashCode = getDescriptor().hashCode() + 779;
             if (getPushIdsCount() > 0) {
-                iHashCode = AbstractC0978a.d(iHashCode, 37, 1, 53) + getPushIdsList().hashCode();
+                iHashCode = AbstractC0945a.e(iHashCode, 37, 1, 53) + getPushIdsList().hashCode();
             }
             int iHashCode2 = this.unknownFields.hashCode() + (iHashCode * 29);
             this.memoizedHashCode = iHashCode2;
             return iHashCode2;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_AckReceiveNotification_fieldAccessorTable;
             y6.c(AckReceiveNotification.class, Builder.class);
@@ -1487,23 +1487,23 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
-            for (int i10 = 0; i10 < this.pushIds_.size(); i10++) {
-                AbstractC1492a2.writeString(abstractC1596w, 1, this.pushIds_.v(i10));
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
+            for (int i7 = 0; i7 < this.pushIds_.size(); i7++) {
+                AbstractC1284a2.writeString(abstractC1388w, 1, this.pushIds_.y(i7));
             }
-            this.unknownFields.writeTo(abstractC1596w);
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
         public static Builder newBuilder(AckReceiveNotification ackReceiveNotification) {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(ackReceiveNotification);
         }
 
-        public static AckReceiveNotification parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (AckReceiveNotification) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static AckReceiveNotification parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (AckReceiveNotification) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AckReceiveNotificationOrBuilder
-        public InterfaceC1498b3 getPushIdsList() {
+        public InterfaceC1290b3 getPushIdsList() {
             return this.pushIds_;
         }
 
@@ -1512,11 +1512,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static AckReceiveNotification parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (AckReceiveNotification) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static AckReceiveNotification parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (AckReceiveNotification) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static AckReceiveNotification parseFrom(byte[] bArr) throws C1552m2 {
+        public static AckReceiveNotification parseFrom(byte[] bArr) throws C1344m2 {
             return (AckReceiveNotification) PARSER.parseFrom(bArr);
         }
 
@@ -1530,8 +1530,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static AckReceiveNotification parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (AckReceiveNotification) PARSER.parseFrom(bArr, c1610z1);
+        public static AckReceiveNotification parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (AckReceiveNotification) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -1541,25 +1541,25 @@ public final class ClientSdkgate {
 
         private AckReceiveNotification() {
             this.memoizedIsInitialized = (byte) -1;
-            this.pushIds_ = C1576r2.f25065c;
+            this.pushIds_ = C1368r2.f24298c;
         }
 
         public static AckReceiveNotification parseFrom(InputStream inputStream) throws IOException {
-            return (AckReceiveNotification) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (AckReceiveNotification) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        public static AckReceiveNotification parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (AckReceiveNotification) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static AckReceiveNotification parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (AckReceiveNotification) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        private AckReceiveNotification(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private AckReceiveNotification(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             boolean z2 = false;
@@ -1567,15 +1567,15 @@ public final class ClientSdkgate {
                 try {
                     try {
                         try {
-                            int iF = abstractC1578s.F();
+                            int iF = abstractC1370s.F();
                             if (iF != 0) {
                                 if (iF != 10) {
-                                    if (!parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                                    if (!parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                     }
                                 } else {
-                                    String strE = abstractC1578s.E();
+                                    String strE = abstractC1370s.E();
                                     if (!z2) {
-                                        this.pushIds_ = new C1576r2();
+                                        this.pushIds_ = new C1368r2();
                                         z2 = true;
                                     }
                                     this.pushIds_.add(strE);
@@ -1583,17 +1583,17 @@ public final class ClientSdkgate {
                             }
                             z = true;
                         } catch (IOException e5) {
-                            C1552m2 c1552m2 = new C1552m2(e5);
-                            c1552m2.f24933a = this;
-                            throw c1552m2;
+                            C1344m2 c1344m2 = new C1344m2(e5);
+                            c1344m2.f24166a = this;
+                            throw c1344m2;
                         }
-                    } catch (C1552m2 e8) {
-                        e8.f24933a = this;
+                    } catch (C1344m2 e8) {
+                        e8.f24166a = this;
                         throw e8;
                     }
                 } catch (Throwable th) {
                     if (z2) {
-                        this.pushIds_ = this.pushIds_.k();
+                        this.pushIds_ = this.pushIds_.j();
                     }
                     this.unknownFields = w3VarA.build();
                     makeExtensionsImmutable();
@@ -1601,22 +1601,22 @@ public final class ClientSdkgate {
                 }
             }
             if (z2) {
-                this.pushIds_ = this.pushIds_.k();
+                this.pushIds_ = this.pushIds_.j();
             }
             this.unknownFields = w3VarA.build();
             makeExtensionsImmutable();
         }
 
-        public static AckReceiveNotification parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (AckReceiveNotification) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static AckReceiveNotification parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (AckReceiveNotification) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        public static AckReceiveNotification parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (AckReceiveNotification) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static AckReceiveNotification parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (AckReceiveNotification) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface AckReceiveNotificationOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
@@ -1630,41 +1630,41 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
-        String getPushIds(int i10);
+        String getPushIds(int i7);
 
-        AbstractC1559o getPushIdsBytes(int i10);
+        AbstractC1351o getPushIdsBytes(int i7);
 
         int getPushIdsCount();
 
         List<String> getPushIdsList();
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class Android extends AbstractC1492a2 implements AndroidOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class Android extends AbstractC1284a2 implements AndroidOrBuilder {
         public static final int AUDIO_URL_FIELD_NUMBER = 3;
         public static final int BADGE_FIELD_NUMBER = 10;
         public static final int BIG_IMAGE_URL_FIELD_NUMBER = 2;
@@ -1694,10 +1694,10 @@ public final class ClientSdkgate {
         private boolean sound_;
         private boolean vibrate_;
         private static final Android DEFAULT_INSTANCE = new Android();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.Android.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.Android.1
             @Override // com.google.protobuf.Y2
-            public Android parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new Android(abstractC1578s, c1610z1);
+            public Android parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new Android(abstractC1370s, c1402z1);
             }
         };
 
@@ -1705,7 +1705,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_Android_descriptor;
         }
 
@@ -1714,18 +1714,18 @@ public final class ClientSdkgate {
         }
 
         public static Android parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (Android) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (Android) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static Android parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (Android) PARSER.parseFrom(abstractC1559o);
+        public static Android parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (Android) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -1746,20 +1746,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.audioUrl_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.audioUrl_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
-        public AbstractC1559o getAudioUrlBytes() {
+        public AbstractC1351o getAudioUrlBytes() {
             Object obj = this.audioUrl_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.audioUrl_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.audioUrl_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
@@ -1773,20 +1773,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.bigImageUrl_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.bigImageUrl_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
-        public AbstractC1559o getBigImageUrlBytes() {
+        public AbstractC1351o getBigImageUrlBytes() {
             Object obj = this.bigImageUrl_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.bigImageUrl_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.bigImageUrl_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
@@ -1806,20 +1806,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.clickActionParam_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.clickActionParam_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
-        public AbstractC1559o getClickActionParamBytes() {
+        public AbstractC1351o getClickActionParamBytes() {
             Object obj = this.clickActionParam_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.clickActionParam_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.clickActionParam_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
@@ -1828,20 +1828,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.clickActionType_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.clickActionType_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
-        public AbstractC1559o getClickActionTypeBytes() {
+        public AbstractC1351o getClickActionTypeBytes() {
             Object obj = this.clickActionType_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.clickActionType_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.clickActionType_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
@@ -1850,20 +1850,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.customContent_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.customContent_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
-        public AbstractC1559o getCustomContentBytes() {
+        public AbstractC1351o getCustomContentBytes() {
             Object obj = this.customContent_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.customContent_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.customContent_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
@@ -1882,48 +1882,48 @@ public final class ClientSdkgate {
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
-            int iComputeStringSize = !getSmallImageUrlBytes().isEmpty() ? AbstractC1492a2.computeStringSize(1, this.smallImageUrl_) : 0;
+            int iComputeStringSize = !getSmallImageUrlBytes().isEmpty() ? AbstractC1284a2.computeStringSize(1, this.smallImageUrl_) : 0;
             if (!getBigImageUrlBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(2, this.bigImageUrl_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(2, this.bigImageUrl_);
             }
             if (!getAudioUrlBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(3, this.audioUrl_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(3, this.audioUrl_);
             }
             if (!getClickActionTypeBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(4, this.clickActionType_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(4, this.clickActionType_);
             }
             if (!getClickActionParamBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(5, this.clickActionParam_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(5, this.clickActionParam_);
             }
             if (this.sound_) {
-                iComputeStringSize += AbstractC1596w.r(6);
+                iComputeStringSize += AbstractC1388w.r(6);
             }
             if (!getSoundResourceBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(7, this.soundResource_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(7, this.soundResource_);
             }
             if (this.vibrate_) {
-                iComputeStringSize += AbstractC1596w.r(8);
+                iComputeStringSize += AbstractC1388w.r(8);
             }
             if (this.light_) {
-                iComputeStringSize += AbstractC1596w.r(9);
+                iComputeStringSize += AbstractC1388w.r(9);
             }
             long j = this.badge_;
             if (j != 0) {
-                iComputeStringSize += AbstractC1596w.A(10, j);
+                iComputeStringSize += AbstractC1388w.A(10, j);
             }
             if (!getCustomContentBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(11, this.customContent_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(11, this.customContent_);
             }
-            int i11 = this.notifyId_;
-            if (i11 != 0) {
-                iComputeStringSize += AbstractC1596w.y(12, i11);
+            int i10 = this.notifyId_;
+            if (i10 != 0) {
+                iComputeStringSize += AbstractC1388w.y(12, i10);
             }
             if (this.channel_ != null) {
-                iComputeStringSize += AbstractC1596w.B(100, getChannel());
+                iComputeStringSize += AbstractC1388w.B(100, getChannel());
             }
             int serializedSize = this.unknownFields.getSerializedSize() + iComputeStringSize;
             this.memoizedSize = serializedSize;
@@ -1936,20 +1936,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.smallImageUrl_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.smallImageUrl_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
-        public AbstractC1559o getSmallImageUrlBytes() {
+        public AbstractC1351o getSmallImageUrlBytes() {
             Object obj = this.smallImageUrl_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.smallImageUrl_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.smallImageUrl_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
@@ -1963,20 +1963,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.soundResource_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.soundResource_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
-        public AbstractC1559o getSoundResourceBytes() {
+        public AbstractC1351o getSoundResourceBytes() {
             Object obj = this.soundResource_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.soundResource_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.soundResource_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.google.protobuf.Q2
@@ -1994,22 +1994,22 @@ public final class ClientSdkgate {
             return this.channel_ != null;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
-            int notifyId = getNotifyId() + ((((getCustomContent().hashCode() + ((((AbstractC1542k2.c(getBadge()) + ((((AbstractC1542k2.b(getLight()) + ((((AbstractC1542k2.b(getVibrate()) + ((((getSoundResource().hashCode() + ((((AbstractC1542k2.b(getSound()) + ((((getClickActionParam().hashCode() + ((((getClickActionType().hashCode() + ((((getAudioUrl().hashCode() + ((((getBigImageUrl().hashCode() + ((((getSmallImageUrl().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 37) + 3) * 53)) * 37) + 4) * 53)) * 37) + 5) * 53)) * 37) + 6) * 53)) * 37) + 7) * 53)) * 37) + 8) * 53)) * 37) + 9) * 53)) * 37) + 10) * 53)) * 37) + 11) * 53)) * 37) + 12) * 53);
+            int notifyId = getNotifyId() + ((((getCustomContent().hashCode() + ((((AbstractC1334k2.c(getBadge()) + ((((AbstractC1334k2.b(getLight()) + ((((AbstractC1334k2.b(getVibrate()) + ((((getSoundResource().hashCode() + ((((AbstractC1334k2.b(getSound()) + ((((getClickActionParam().hashCode() + ((((getClickActionType().hashCode() + ((((getAudioUrl().hashCode() + ((((getBigImageUrl().hashCode() + ((((getSmallImageUrl().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 37) + 3) * 53)) * 37) + 4) * 53)) * 37) + 5) * 53)) * 37) + 6) * 53)) * 37) + 7) * 53)) * 37) + 8) * 53)) * 37) + 9) * 53)) * 37) + 10) * 53)) * 37) + 11) * 53)) * 37) + 12) * 53);
             if (hasChannel()) {
-                notifyId = AbstractC0978a.d(notifyId, 37, 100, 53) + getChannel().hashCode();
+                notifyId = AbstractC0945a.e(notifyId, 37, 100, 53) + getChannel().hashCode();
             }
             int iHashCode = this.unknownFields.hashCode() + (notifyId * 29);
             this.memoizedHashCode = iHashCode;
             return iHashCode;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_Android_fieldAccessorTable;
             y6.c(Android.class, Builder.class);
@@ -2030,60 +2030,60 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
             if (!getSmallImageUrlBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 1, this.smallImageUrl_);
+                AbstractC1284a2.writeString(abstractC1388w, 1, this.smallImageUrl_);
             }
             if (!getBigImageUrlBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 2, this.bigImageUrl_);
+                AbstractC1284a2.writeString(abstractC1388w, 2, this.bigImageUrl_);
             }
             if (!getAudioUrlBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 3, this.audioUrl_);
+                AbstractC1284a2.writeString(abstractC1388w, 3, this.audioUrl_);
             }
             if (!getClickActionTypeBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 4, this.clickActionType_);
+                AbstractC1284a2.writeString(abstractC1388w, 4, this.clickActionType_);
             }
             if (!getClickActionParamBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 5, this.clickActionParam_);
+                AbstractC1284a2.writeString(abstractC1388w, 5, this.clickActionParam_);
             }
             boolean z = this.sound_;
             if (z) {
-                abstractC1596w.K(6, z);
+                abstractC1388w.K(6, z);
             }
             if (!getSoundResourceBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 7, this.soundResource_);
+                AbstractC1284a2.writeString(abstractC1388w, 7, this.soundResource_);
             }
             boolean z2 = this.vibrate_;
             if (z2) {
-                abstractC1596w.K(8, z2);
+                abstractC1388w.K(8, z2);
             }
             boolean z10 = this.light_;
             if (z10) {
-                abstractC1596w.K(9, z10);
+                abstractC1388w.K(9, z10);
             }
             long j = this.badge_;
             if (j != 0) {
-                abstractC1596w.d0(10, j);
+                abstractC1388w.d0(10, j);
             }
             if (!getCustomContentBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 11, this.customContent_);
+                AbstractC1284a2.writeString(abstractC1388w, 11, this.customContent_);
             }
-            int i10 = this.notifyId_;
-            if (i10 != 0) {
-                abstractC1596w.T(12, i10);
+            int i7 = this.notifyId_;
+            if (i7 != 0) {
+                abstractC1388w.T(12, i7);
             }
             if (this.channel_ != null) {
-                abstractC1596w.V(100, getChannel());
+                abstractC1388w.V(100, getChannel());
             }
-            this.unknownFields.writeTo(abstractC1596w);
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements AndroidOrBuilder {
             private Object audioUrl_;
             private long badge_;
             private Object bigImageUrl_;
-            private C1523g3 channelBuilder_;
+            private C1315g3 channelBuilder_;
             private Channel channel_;
             private Object clickActionParam_;
             private Object clickActionType_;
@@ -2107,20 +2107,20 @@ public final class ClientSdkgate {
                 maybeForceBuilderInitialization();
             }
 
-            private C1523g3 getChannelFieldBuilder() {
+            private C1315g3 getChannelFieldBuilder() {
                 if (this.channelBuilder_ == null) {
-                    this.channelBuilder_ = new C1523g3(getChannel(), getParentForChildren(), isClean());
+                    this.channelBuilder_ = new C1315g3(getChannel(), getParentForChildren(), isClean());
                     this.channel_ = null;
                 }
                 return this.channelBuilder_;
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_Android_descriptor;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             public Builder clearAudioUrl() {
@@ -2212,20 +2212,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.audioUrl_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.audioUrl_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
-            public AbstractC1559o getAudioUrlBytes() {
+            public AbstractC1351o getAudioUrlBytes() {
                 Object obj = this.audioUrl_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.audioUrl_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.audioUrl_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
@@ -2239,27 +2239,27 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.bigImageUrl_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.bigImageUrl_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
-            public AbstractC1559o getBigImageUrlBytes() {
+            public AbstractC1351o getBigImageUrlBytes() {
                 Object obj = this.bigImageUrl_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.bigImageUrl_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.bigImageUrl_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
             public Channel getChannel() {
-                C1523g3 c1523g3 = this.channelBuilder_;
-                if (c1523g3 != null) {
-                    return (Channel) c1523g3.c();
+                C1315g3 c1315g3 = this.channelBuilder_;
+                if (c1315g3 != null) {
+                    return (Channel) c1315g3.c();
                 }
                 Channel channel = this.channel_;
                 return channel == null ? Channel.getDefaultInstance() : channel;
@@ -2272,14 +2272,14 @@ public final class ClientSdkgate {
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
             public ChannelOrBuilder getChannelOrBuilder() {
-                C1523g3 c1523g3 = this.channelBuilder_;
-                if (c1523g3 == null) {
+                C1315g3 c1315g3 = this.channelBuilder_;
+                if (c1315g3 == null) {
                     Channel channel = this.channel_;
                     return channel == null ? Channel.getDefaultInstance() : channel;
                 }
-                Object obj = c1523g3.f24815b;
+                Object obj = c1315g3.f24048b;
                 if (obj == null) {
-                    obj = c1523g3.f24816c;
+                    obj = c1315g3.f24049c;
                 }
                 return (ChannelOrBuilder) obj;
             }
@@ -2290,20 +2290,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.clickActionParam_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.clickActionParam_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
-            public AbstractC1559o getClickActionParamBytes() {
+            public AbstractC1351o getClickActionParamBytes() {
                 Object obj = this.clickActionParam_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.clickActionParam_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.clickActionParam_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
@@ -2312,20 +2312,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.clickActionType_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.clickActionType_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
-            public AbstractC1559o getClickActionTypeBytes() {
+            public AbstractC1351o getClickActionTypeBytes() {
                 Object obj = this.clickActionType_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.clickActionType_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.clickActionType_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
@@ -2334,24 +2334,24 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.customContent_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.customContent_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
-            public AbstractC1559o getCustomContentBytes() {
+            public AbstractC1351o getCustomContentBytes() {
                 Object obj = this.customContent_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.customContent_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.customContent_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_Android_descriptor;
             }
 
@@ -2371,20 +2371,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.smallImageUrl_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.smallImageUrl_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
-            public AbstractC1559o getSmallImageUrlBytes() {
+            public AbstractC1351o getSmallImageUrlBytes() {
                 Object obj = this.smallImageUrl_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.smallImageUrl_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.smallImageUrl_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
@@ -2398,20 +2398,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.soundResource_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.soundResource_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
-            public AbstractC1559o getSoundResourceBytes() {
+            public AbstractC1351o getSoundResourceBytes() {
                 Object obj = this.soundResource_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.soundResource_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.soundResource_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.AndroidOrBuilder
@@ -2437,9 +2437,9 @@ public final class ClientSdkgate {
             }
 
             public Builder mergeChannel(Channel channel) {
-                C1523g3 c1523g3 = this.channelBuilder_;
-                if (c1523g3 != null) {
-                    c1523g3.d(channel);
+                C1315g3 c1315g3 = this.channelBuilder_;
+                if (c1315g3 != null) {
+                    c1315g3.d(channel);
                     return this;
                 }
                 Channel channel2 = this.channel_;
@@ -2459,10 +2459,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setAudioUrlBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.audioUrl_ = abstractC1559o;
+            public Builder setAudioUrlBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.audioUrl_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -2480,18 +2480,18 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setBigImageUrlBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.bigImageUrl_ = abstractC1559o;
+            public Builder setBigImageUrlBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.bigImageUrl_ = abstractC1351o;
                 onChanged();
                 return this;
             }
 
             public Builder setChannel(Channel channel) {
-                C1523g3 c1523g3 = this.channelBuilder_;
-                if (c1523g3 != null) {
-                    c1523g3.f(channel);
+                C1315g3 c1315g3 = this.channelBuilder_;
+                if (c1315g3 != null) {
+                    c1315g3.f(channel);
                     return this;
                 }
                 channel.getClass();
@@ -2507,10 +2507,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setClickActionParamBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.clickActionParam_ = abstractC1559o;
+            public Builder setClickActionParamBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.clickActionParam_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -2522,10 +2522,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setClickActionTypeBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.clickActionType_ = abstractC1559o;
+            public Builder setClickActionTypeBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.clickActionType_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -2537,10 +2537,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setCustomContentBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.customContent_ = abstractC1559o;
+            public Builder setCustomContentBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.customContent_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -2551,8 +2551,8 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setNotifyId(int i10) {
-                this.notifyId_ = i10;
+            public Builder setNotifyId(int i7) {
+                this.notifyId_ = i7;
                 onChanged();
                 return this;
             }
@@ -2564,10 +2564,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setSmallImageUrlBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.smallImageUrl_ = abstractC1559o;
+            public Builder setSmallImageUrlBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.smallImageUrl_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -2585,10 +2585,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setSoundResourceBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.soundResource_ = abstractC1559o;
+            public Builder setSoundResourceBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.soundResource_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -2600,8 +2600,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -2611,7 +2611,7 @@ public final class ClientSdkgate {
                 if (androidBuildPartial.isInitialized()) {
                     return androidBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) androidBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) androidBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
@@ -2629,19 +2629,19 @@ public final class ClientSdkgate {
                 android2.badge_ = this.badge_;
                 android2.customContent_ = this.customContent_;
                 android2.notifyId_ = this.notifyId_;
-                C1523g3 c1523g3 = this.channelBuilder_;
-                if (c1523g3 == null) {
+                C1315g3 c1315g3 = this.channelBuilder_;
+                if (c1315g3 == null) {
                     android2.channel_ = this.channel_;
                 } else {
-                    android2.channel_ = (Channel) c1523g3.a();
+                    android2.channel_ = (Channel) c1315g3.a();
                 }
                 onBuilt();
                 return android2;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -2651,14 +2651,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -2670,12 +2670,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m65clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m64clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -2683,8 +2683,8 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m64clear() {
-                super.m155clear();
+            public Builder m63clear() {
+                super.m154clear();
                 this.smallImageUrl_ = "";
                 this.bigImageUrl_ = "";
                 this.audioUrl_ = "";
@@ -2707,23 +2707,23 @@ public final class ClientSdkgate {
             }
 
             public Builder setChannel(Channel.Builder builder) {
-                C1523g3 c1523g3 = this.channelBuilder_;
-                if (c1523g3 == null) {
+                C1315g3 c1315g3 = this.channelBuilder_;
+                if (c1315g3 == null) {
                     this.channel_ = builder.build();
                     onChanged();
                     return this;
                 }
-                c1523g3.f(builder.build());
+                c1315g3.f(builder.build());
                 return this;
             }
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m69clone() {
-                return (Builder) super.m160clone();
+            public Builder m68clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof Android) {
                     return mergeFrom((Android) l10);
@@ -2782,7 +2782,7 @@ public final class ClientSdkgate {
                 if (android2.hasChannel()) {
                     mergeChannel(android2.getChannel());
                 }
-                mergeUnknownFields(((AbstractC1492a2) android2).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) android2).unknownFields);
                 onChanged();
                 return this;
             }
@@ -2800,18 +2800,18 @@ public final class ClientSdkgate {
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 Android android2 = null;
                 try {
                     try {
-                        Android android3 = (Android) Android.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        Android android3 = (Android) Android.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (android3 != null) {
                             mergeFrom(android3);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        Android android4 = (Android) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        Android android4 = (Android) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -2837,8 +2837,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(android2);
         }
 
-        public static Android parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (Android) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static Android parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (Android) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private Android(N1 n4) {
@@ -2846,11 +2846,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static Android parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (Android) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static Android parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (Android) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static Android parseFrom(byte[] bArr) throws C1552m2 {
+        public static Android parseFrom(byte[] bArr) throws C1344m2 {
             return (Android) PARSER.parseFrom(bArr);
         }
 
@@ -2864,8 +2864,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static Android parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (Android) PARSER.parseFrom(bArr, c1610z1);
+        public static Android parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (Android) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -2885,78 +2885,78 @@ public final class ClientSdkgate {
         }
 
         public static Android parseFrom(InputStream inputStream) throws IOException {
-            return (Android) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (Android) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        public static Android parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (Android) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static Android parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (Android) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static Android parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (Android) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static Android parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (Android) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        public static Android parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (Android) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static Android parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (Android) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
 
-        private Android(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private Android(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             while (!z) {
                 try {
                     try {
-                        int iF = abstractC1578s.F();
+                        int iF = abstractC1370s.F();
                         switch (iF) {
                             case 0:
                                 break;
                             case 10:
-                                this.smallImageUrl_ = abstractC1578s.E();
+                                this.smallImageUrl_ = abstractC1370s.E();
                                 continue;
                             case 18:
-                                this.bigImageUrl_ = abstractC1578s.E();
+                                this.bigImageUrl_ = abstractC1370s.E();
                                 continue;
                             case 26:
-                                this.audioUrl_ = abstractC1578s.E();
+                                this.audioUrl_ = abstractC1370s.E();
                                 continue;
                             case 34:
-                                this.clickActionType_ = abstractC1578s.E();
+                                this.clickActionType_ = abstractC1370s.E();
                                 continue;
                             case ConstantsAPI.COMMAND_FINDER_BIND /* 42 */:
-                                this.clickActionParam_ = abstractC1578s.E();
+                                this.clickActionParam_ = abstractC1370s.E();
                                 continue;
                             case 48:
-                                this.sound_ = abstractC1578s.l();
+                                this.sound_ = abstractC1370s.l();
                                 continue;
                             case 58:
-                                this.soundResource_ = abstractC1578s.E();
+                                this.soundResource_ = abstractC1370s.E();
                                 continue;
                             case 64:
-                                this.vibrate_ = abstractC1578s.l();
+                                this.vibrate_ = abstractC1370s.l();
                                 continue;
                             case 72:
-                                this.light_ = abstractC1578s.l();
+                                this.light_ = abstractC1370s.l();
                                 continue;
                             case Notification.SYSTEM_CONTENT_FIELD_NUMBER /* 80 */:
-                                this.badge_ = abstractC1578s.u();
+                                this.badge_ = abstractC1370s.u();
                                 continue;
                             case 90:
-                                this.customContent_ = abstractC1578s.E();
+                                this.customContent_ = abstractC1370s.E();
                                 continue;
                             case 96:
-                                this.notifyId_ = abstractC1578s.t();
+                                this.notifyId_ = abstractC1370s.t();
                                 continue;
                             case 802:
                                 Channel channel = this.channel_;
                                 Channel.Builder builder = channel != null ? channel.toBuilder() : null;
-                                Channel channel2 = (Channel) abstractC1578s.v(Channel.parser(), c1610z1);
+                                Channel channel2 = (Channel) abstractC1370s.v(Channel.parser(), c1402z1);
                                 this.channel_ = channel2;
                                 if (builder != null) {
                                     builder.mergeFrom(channel2);
@@ -2966,19 +2966,19 @@ public final class ClientSdkgate {
                                 }
                                 break;
                             default:
-                                if (!parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                                if (!parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                     break;
                                 }
                                 break;
                         }
                         z = true;
-                    } catch (C1552m2 e5) {
-                        e5.f24933a = this;
+                    } catch (C1344m2 e5) {
+                        e5.f24166a = this;
                         throw e5;
                     } catch (IOException e8) {
-                        C1552m2 c1552m2 = new C1552m2(e8);
-                        c1552m2.f24933a = this;
-                        throw c1552m2;
+                        C1344m2 c1344m2 = new C1344m2(e8);
+                        c1344m2.f24166a = this;
+                        throw c1344m2;
                     }
                 } catch (Throwable th) {
                     this.unknownFields = w3VarA.build();
@@ -2991,7 +2991,7 @@ public final class ClientSdkgate {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface AndroidOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
@@ -3000,13 +3000,13 @@ public final class ClientSdkgate {
 
         String getAudioUrl();
 
-        AbstractC1559o getAudioUrlBytes();
+        AbstractC1351o getAudioUrlBytes();
 
         long getBadge();
 
         String getBigImageUrl();
 
-        AbstractC1559o getBigImageUrlBytes();
+        AbstractC1351o getBigImageUrlBytes();
 
         Channel getChannel();
 
@@ -3014,15 +3014,15 @@ public final class ClientSdkgate {
 
         String getClickActionParam();
 
-        AbstractC1559o getClickActionParamBytes();
+        AbstractC1351o getClickActionParamBytes();
 
         String getClickActionType();
 
-        AbstractC1559o getClickActionTypeBytes();
+        AbstractC1351o getClickActionTypeBytes();
 
         String getCustomContent();
 
-        AbstractC1559o getCustomContentBytes();
+        AbstractC1351o getCustomContentBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ L2 getDefaultInstanceForType();
@@ -3031,10 +3031,10 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
@@ -3042,21 +3042,21 @@ public final class ClientSdkgate {
 
         int getNotifyId();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         String getSmallImageUrl();
 
-        AbstractC1559o getSmallImageUrlBytes();
+        AbstractC1351o getSmallImageUrlBytes();
 
         boolean getSound();
 
         String getSoundResource();
 
-        AbstractC1559o getSoundResourceBytes();
+        AbstractC1351o getSoundResourceBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
@@ -3066,25 +3066,25 @@ public final class ClientSdkgate {
         boolean hasChannel();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class Channel extends AbstractC1492a2 implements ChannelOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class Channel extends AbstractC1284a2 implements ChannelOrBuilder {
         public static final int CHANNEL_GROUP_ID_FIELD_NUMBER = 3;
         public static final int CHANNEL_GROUP_NAME_FIELD_NUMBER = 4;
         public static final int CHANNEL_ID_FIELD_NUMBER = 1;
         public static final int CHANNEL_NAME_FIELD_NUMBER = 2;
         private static final Channel DEFAULT_INSTANCE = new Channel();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.Channel.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.Channel.1
             @Override // com.google.protobuf.Y2
-            public Channel parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new Channel(abstractC1578s, c1610z1);
+            public Channel parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new Channel(abstractC1370s, c1402z1);
             }
         };
         private static final long serialVersionUID = 0;
@@ -3098,7 +3098,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_Channel_descriptor;
         }
 
@@ -3107,18 +3107,18 @@ public final class ClientSdkgate {
         }
 
         public static Channel parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (Channel) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (Channel) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static Channel parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (Channel) PARSER.parseFrom(abstractC1559o);
+        public static Channel parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (Channel) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -3136,20 +3136,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.channelGroupId_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.channelGroupId_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.ChannelOrBuilder
-        public AbstractC1559o getChannelGroupIdBytes() {
+        public AbstractC1351o getChannelGroupIdBytes() {
             Object obj = this.channelGroupId_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.channelGroupId_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.channelGroupId_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.ChannelOrBuilder
@@ -3158,20 +3158,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.channelGroupName_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.channelGroupName_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.ChannelOrBuilder
-        public AbstractC1559o getChannelGroupNameBytes() {
+        public AbstractC1351o getChannelGroupNameBytes() {
             Object obj = this.channelGroupName_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.channelGroupName_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.channelGroupName_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.ChannelOrBuilder
@@ -3180,20 +3180,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.channelId_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.channelId_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.ChannelOrBuilder
-        public AbstractC1559o getChannelIdBytes() {
+        public AbstractC1351o getChannelIdBytes() {
             Object obj = this.channelId_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.channelId_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.channelId_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.ChannelOrBuilder
@@ -3202,20 +3202,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.channelName_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.channelName_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.ChannelOrBuilder
-        public AbstractC1559o getChannelNameBytes() {
+        public AbstractC1351o getChannelNameBytes() {
             Object obj = this.channelName_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.channelName_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.channelName_ = c1346nH;
+            return c1346nH;
         }
 
         public Y2 getParserForType() {
@@ -3224,19 +3224,19 @@ public final class ClientSdkgate {
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
-            int iComputeStringSize = !getChannelIdBytes().isEmpty() ? AbstractC1492a2.computeStringSize(1, this.channelId_) : 0;
+            int iComputeStringSize = !getChannelIdBytes().isEmpty() ? AbstractC1284a2.computeStringSize(1, this.channelId_) : 0;
             if (!getChannelNameBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(2, this.channelName_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(2, this.channelName_);
             }
             if (!getChannelGroupIdBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(3, this.channelGroupId_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(3, this.channelGroupId_);
             }
             if (!getChannelGroupNameBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(4, this.channelGroupName_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(4, this.channelGroupName_);
             }
             int serializedSize = this.unknownFields.getSerializedSize() + iComputeStringSize;
             this.memoizedSize = serializedSize;
@@ -3248,18 +3248,18 @@ public final class ClientSdkgate {
             return this.unknownFields;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
             int iHashCode = this.unknownFields.hashCode() + ((getChannelGroupName().hashCode() + ((((getChannelGroupId().hashCode() + ((((getChannelName().hashCode() + ((((getChannelId().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 37) + 3) * 53)) * 37) + 4) * 53)) * 29);
             this.memoizedHashCode = iHashCode;
             return iHashCode;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_Channel_fieldAccessorTable;
             y6.c(Channel.class, Builder.class);
@@ -3280,23 +3280,23 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
             if (!getChannelIdBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 1, this.channelId_);
+                AbstractC1284a2.writeString(abstractC1388w, 1, this.channelId_);
             }
             if (!getChannelNameBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 2, this.channelName_);
+                AbstractC1284a2.writeString(abstractC1388w, 2, this.channelName_);
             }
             if (!getChannelGroupIdBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 3, this.channelGroupId_);
+                AbstractC1284a2.writeString(abstractC1388w, 3, this.channelGroupId_);
             }
             if (!getChannelGroupNameBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 4, this.channelGroupName_);
+                AbstractC1284a2.writeString(abstractC1388w, 4, this.channelGroupName_);
             }
-            this.unknownFields.writeTo(abstractC1596w);
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements ChannelOrBuilder {
             private Object channelGroupId_;
             private Object channelGroupName_;
@@ -3312,12 +3312,12 @@ public final class ClientSdkgate {
                 maybeForceBuilderInitialization();
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_Channel_descriptor;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             public Builder clearChannelGroupId() {
@@ -3350,20 +3350,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.channelGroupId_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.channelGroupId_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.ChannelOrBuilder
-            public AbstractC1559o getChannelGroupIdBytes() {
+            public AbstractC1351o getChannelGroupIdBytes() {
                 Object obj = this.channelGroupId_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.channelGroupId_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.channelGroupId_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.ChannelOrBuilder
@@ -3372,20 +3372,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.channelGroupName_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.channelGroupName_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.ChannelOrBuilder
-            public AbstractC1559o getChannelGroupNameBytes() {
+            public AbstractC1351o getChannelGroupNameBytes() {
                 Object obj = this.channelGroupName_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.channelGroupName_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.channelGroupName_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.ChannelOrBuilder
@@ -3394,20 +3394,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.channelId_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.channelId_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.ChannelOrBuilder
-            public AbstractC1559o getChannelIdBytes() {
+            public AbstractC1351o getChannelIdBytes() {
                 Object obj = this.channelId_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.channelId_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.channelId_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.ChannelOrBuilder
@@ -3416,24 +3416,24 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.channelName_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.channelName_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.ChannelOrBuilder
-            public AbstractC1559o getChannelNameBytes() {
+            public AbstractC1351o getChannelNameBytes() {
                 Object obj = this.channelName_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.channelName_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.channelName_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_Channel_descriptor;
             }
 
@@ -3456,10 +3456,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setChannelGroupIdBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.channelGroupId_ = abstractC1559o;
+            public Builder setChannelGroupIdBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.channelGroupId_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -3471,10 +3471,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setChannelGroupNameBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.channelGroupName_ = abstractC1559o;
+            public Builder setChannelGroupNameBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.channelGroupName_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -3486,10 +3486,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setChannelIdBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.channelId_ = abstractC1559o;
+            public Builder setChannelIdBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.channelId_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -3501,17 +3501,17 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setChannelNameBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.channelName_ = abstractC1559o;
+            public Builder setChannelNameBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.channelName_ = abstractC1351o;
                 onChanged();
                 return this;
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -3521,7 +3521,7 @@ public final class ClientSdkgate {
                 if (channelBuildPartial.isInitialized()) {
                     return channelBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) channelBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) channelBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
@@ -3536,8 +3536,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -3547,14 +3547,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -3566,12 +3566,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m72clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m71clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -3579,8 +3579,8 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m71clear() {
-                super.m155clear();
+            public Builder m70clear() {
+                super.m154clear();
                 this.channelId_ = "";
                 this.channelName_ = "";
                 this.channelGroupId_ = "";
@@ -3590,11 +3590,11 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m76clone() {
-                return (Builder) super.m160clone();
+            public Builder m75clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof Channel) {
                     return mergeFrom((Channel) l10);
@@ -3632,24 +3632,24 @@ public final class ClientSdkgate {
                     this.channelGroupName_ = channel.channelGroupName_;
                     onChanged();
                 }
-                mergeUnknownFields(((AbstractC1492a2) channel).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) channel).unknownFields);
                 onChanged();
                 return this;
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 Channel channel = null;
                 try {
                     try {
-                        Channel channel2 = (Channel) Channel.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        Channel channel2 = (Channel) Channel.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (channel2 != null) {
                             mergeFrom(channel2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        Channel channel3 = (Channel) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        Channel channel3 = (Channel) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -3675,8 +3675,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(channel);
         }
 
-        public static Channel parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (Channel) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static Channel parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (Channel) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private Channel(N1 n4) {
@@ -3684,11 +3684,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static Channel parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (Channel) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static Channel parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (Channel) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static Channel parseFrom(byte[] bArr) throws C1552m2 {
+        public static Channel parseFrom(byte[] bArr) throws C1344m2 {
             return (Channel) PARSER.parseFrom(bArr);
         }
 
@@ -3702,8 +3702,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static Channel parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (Channel) PARSER.parseFrom(bArr, c1610z1);
+        public static Channel parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (Channel) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -3720,54 +3720,54 @@ public final class ClientSdkgate {
         }
 
         public static Channel parseFrom(InputStream inputStream) throws IOException {
-            return (Channel) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (Channel) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        public static Channel parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (Channel) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static Channel parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (Channel) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static Channel parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (Channel) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static Channel parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (Channel) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        private Channel(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private Channel(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             while (!z) {
                 try {
                     try {
                         try {
-                            int iF = abstractC1578s.F();
+                            int iF = abstractC1370s.F();
                             if (iF != 0) {
                                 if (iF == 10) {
-                                    this.channelId_ = abstractC1578s.E();
+                                    this.channelId_ = abstractC1370s.E();
                                 } else if (iF == 18) {
-                                    this.channelName_ = abstractC1578s.E();
+                                    this.channelName_ = abstractC1370s.E();
                                 } else if (iF == 26) {
-                                    this.channelGroupId_ = abstractC1578s.E();
+                                    this.channelGroupId_ = abstractC1370s.E();
                                 } else if (iF != 34) {
-                                    if (!parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                                    if (!parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                     }
                                 } else {
-                                    this.channelGroupName_ = abstractC1578s.E();
+                                    this.channelGroupName_ = abstractC1370s.E();
                                 }
                             }
                             z = true;
                         } catch (IOException e5) {
-                            C1552m2 c1552m2 = new C1552m2(e5);
-                            c1552m2.f24933a = this;
-                            throw c1552m2;
+                            C1344m2 c1344m2 = new C1344m2(e5);
+                            c1344m2.f24166a = this;
+                            throw c1344m2;
                         }
-                    } catch (C1552m2 e8) {
-                        e8.f24933a = this;
+                    } catch (C1344m2 e8) {
+                        e8.f24166a = this;
                         throw e8;
                     }
                 } catch (Throwable th) {
@@ -3780,12 +3780,12 @@ public final class ClientSdkgate {
             makeExtensionsImmutable();
         }
 
-        public static Channel parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (Channel) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static Channel parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (Channel) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface ChannelOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
@@ -3794,19 +3794,19 @@ public final class ClientSdkgate {
 
         String getChannelGroupId();
 
-        AbstractC1559o getChannelGroupIdBytes();
+        AbstractC1351o getChannelGroupIdBytes();
 
         String getChannelGroupName();
 
-        AbstractC1559o getChannelGroupNameBytes();
+        AbstractC1351o getChannelGroupNameBytes();
 
         String getChannelId();
 
-        AbstractC1559o getChannelIdBytes();
+        AbstractC1351o getChannelIdBytes();
 
         String getChannelName();
 
-        AbstractC1559o getChannelNameBytes();
+        AbstractC1351o getChannelNameBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ L2 getDefaultInstanceForType();
@@ -3815,38 +3815,38 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class EmptyMsg extends AbstractC1492a2 implements EmptyMsgOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class EmptyMsg extends AbstractC1284a2 implements EmptyMsgOrBuilder {
         private static final EmptyMsg DEFAULT_INSTANCE = new EmptyMsg();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.EmptyMsg.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.EmptyMsg.1
             @Override // com.google.protobuf.Y2
-            public EmptyMsg parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new EmptyMsg(abstractC1578s, c1610z1);
+            public EmptyMsg parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new EmptyMsg(abstractC1370s, c1402z1);
             }
         };
         private static final long serialVersionUID = 0;
@@ -3856,7 +3856,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_EmptyMsg_descriptor;
         }
 
@@ -3865,18 +3865,18 @@ public final class ClientSdkgate {
         }
 
         public static EmptyMsg parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (EmptyMsg) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (EmptyMsg) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static EmptyMsg parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (EmptyMsg) PARSER.parseFrom(abstractC1559o);
+        public static EmptyMsg parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (EmptyMsg) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -3893,9 +3893,9 @@ public final class ClientSdkgate {
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
             int serializedSize = this.unknownFields.getSerializedSize();
             this.memoizedSize = serializedSize;
@@ -3907,18 +3907,18 @@ public final class ClientSdkgate {
             return this.unknownFields;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
             int iHashCode = this.unknownFields.hashCode() + ((getDescriptor().hashCode() + 779) * 29);
             this.memoizedHashCode = iHashCode;
             return iHashCode;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_EmptyMsg_fieldAccessorTable;
             y6.c(EmptyMsg.class, Builder.class);
@@ -3939,27 +3939,27 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
-            this.unknownFields.writeTo(abstractC1596w);
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements EmptyMsgOrBuilder {
             private Builder() {
                 super(null);
                 maybeForceBuilderInitialization();
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_EmptyMsg_descriptor;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_EmptyMsg_descriptor;
             }
 
@@ -3976,8 +3976,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -3987,7 +3987,7 @@ public final class ClientSdkgate {
                 if (emptyMsgBuildPartial.isInitialized()) {
                     return emptyMsgBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) emptyMsgBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) emptyMsgBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
@@ -3998,8 +3998,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -4009,14 +4009,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -4028,12 +4028,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m79clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m78clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -4046,18 +4046,18 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m78clear() {
-                super.m155clear();
+            public Builder m77clear() {
+                super.m154clear();
                 return this;
             }
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m83clone() {
-                return (Builder) super.m160clone();
+            public Builder m82clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof EmptyMsg) {
                     return mergeFrom((EmptyMsg) l10);
@@ -4070,24 +4070,24 @@ public final class ClientSdkgate {
                 if (emptyMsg == EmptyMsg.getDefaultInstance()) {
                     return this;
                 }
-                mergeUnknownFields(((AbstractC1492a2) emptyMsg).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) emptyMsg).unknownFields);
                 onChanged();
                 return this;
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 EmptyMsg emptyMsg = null;
                 try {
                     try {
-                        EmptyMsg emptyMsg2 = (EmptyMsg) EmptyMsg.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        EmptyMsg emptyMsg2 = (EmptyMsg) EmptyMsg.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (emptyMsg2 != null) {
                             mergeFrom(emptyMsg2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        EmptyMsg emptyMsg3 = (EmptyMsg) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        EmptyMsg emptyMsg3 = (EmptyMsg) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -4113,8 +4113,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(emptyMsg);
         }
 
-        public static EmptyMsg parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (EmptyMsg) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static EmptyMsg parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (EmptyMsg) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private EmptyMsg(N1 n4) {
@@ -4122,11 +4122,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static EmptyMsg parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (EmptyMsg) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static EmptyMsg parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (EmptyMsg) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static EmptyMsg parseFrom(byte[] bArr) throws C1552m2 {
+        public static EmptyMsg parseFrom(byte[] bArr) throws C1344m2 {
             return (EmptyMsg) PARSER.parseFrom(bArr);
         }
 
@@ -4140,8 +4140,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static EmptyMsg parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (EmptyMsg) PARSER.parseFrom(bArr, c1610z1);
+        public static EmptyMsg parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (EmptyMsg) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -4154,34 +4154,34 @@ public final class ClientSdkgate {
         }
 
         public static EmptyMsg parseFrom(InputStream inputStream) throws IOException {
-            return (EmptyMsg) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (EmptyMsg) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        private EmptyMsg(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private EmptyMsg(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             while (!z) {
                 try {
                     try {
                         try {
-                            int iF = abstractC1578s.F();
-                            if (iF == 0 || !parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                            int iF = abstractC1370s.F();
+                            if (iF == 0 || !parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                 z = true;
                             }
                         } catch (IOException e5) {
-                            C1552m2 c1552m2 = new C1552m2(e5);
-                            c1552m2.f24933a = this;
-                            throw c1552m2;
+                            C1344m2 c1344m2 = new C1344m2(e5);
+                            c1344m2.f24166a = this;
+                            throw c1344m2;
                         }
-                    } catch (C1552m2 e8) {
-                        e8.f24933a = this;
+                    } catch (C1344m2 e8) {
+                        e8.f24166a = this;
                         throw e8;
                     }
                 } catch (Throwable th) {
@@ -4194,20 +4194,20 @@ public final class ClientSdkgate {
             makeExtensionsImmutable();
         }
 
-        public static EmptyMsg parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (EmptyMsg) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static EmptyMsg parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (EmptyMsg) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static EmptyMsg parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (EmptyMsg) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static EmptyMsg parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (EmptyMsg) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        public static EmptyMsg parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (EmptyMsg) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static EmptyMsg parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (EmptyMsg) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface EmptyMsgOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
@@ -4221,42 +4221,42 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class ErrMsg extends AbstractC1492a2 implements ErrMsgOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class ErrMsg extends AbstractC1284a2 implements ErrMsgOrBuilder {
         public static final int ERR_MSG_FIELD_NUMBER = 1;
         private static final long serialVersionUID = 0;
         private volatile Object errMsg_;
         private byte memoizedIsInitialized;
         private static final ErrMsg DEFAULT_INSTANCE = new ErrMsg();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.ErrMsg.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.ErrMsg.1
             @Override // com.google.protobuf.Y2
-            public ErrMsg parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new ErrMsg(abstractC1578s, c1610z1);
+            public ErrMsg parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new ErrMsg(abstractC1370s, c1402z1);
             }
         };
 
@@ -4264,7 +4264,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_ErrMsg_descriptor;
         }
 
@@ -4273,18 +4273,18 @@ public final class ClientSdkgate {
         }
 
         public static ErrMsg parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (ErrMsg) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (ErrMsg) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static ErrMsg parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (ErrMsg) PARSER.parseFrom(abstractC1559o);
+        public static ErrMsg parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (ErrMsg) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -4302,20 +4302,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.errMsg_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.errMsg_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.ErrMsgOrBuilder
-        public AbstractC1559o getErrMsgBytes() {
+        public AbstractC1351o getErrMsgBytes() {
             Object obj = this.errMsg_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.errMsg_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.errMsg_ = c1346nH;
+            return c1346nH;
         }
 
         public Y2 getParserForType() {
@@ -4324,11 +4324,11 @@ public final class ClientSdkgate {
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
-            int serializedSize = this.unknownFields.getSerializedSize() + (!getErrMsgBytes().isEmpty() ? AbstractC1492a2.computeStringSize(1, this.errMsg_) : 0);
+            int serializedSize = this.unknownFields.getSerializedSize() + (!getErrMsgBytes().isEmpty() ? AbstractC1284a2.computeStringSize(1, this.errMsg_) : 0);
             this.memoizedSize = serializedSize;
             return serializedSize;
         }
@@ -4338,18 +4338,18 @@ public final class ClientSdkgate {
             return this.unknownFields;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
             int iHashCode = this.unknownFields.hashCode() + ((getErrMsg().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 29);
             this.memoizedHashCode = iHashCode;
             return iHashCode;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_ErrMsg_fieldAccessorTable;
             y6.c(ErrMsg.class, Builder.class);
@@ -4370,23 +4370,23 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
             if (!getErrMsgBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 1, this.errMsg_);
+                AbstractC1284a2.writeString(abstractC1388w, 1, this.errMsg_);
             }
-            this.unknownFields.writeTo(abstractC1596w);
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements ErrMsgOrBuilder {
             private Object errMsg_;
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_ErrMsg_descriptor;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             public Builder clearErrMsg() {
@@ -4396,7 +4396,7 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_ErrMsg_descriptor;
             }
 
@@ -4406,20 +4406,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.errMsg_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.errMsg_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.ErrMsgOrBuilder
-            public AbstractC1559o getErrMsgBytes() {
+            public AbstractC1351o getErrMsgBytes() {
                 Object obj = this.errMsg_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.errMsg_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.errMsg_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.N1
@@ -4441,10 +4441,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setErrMsgBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.errMsg_ = abstractC1559o;
+            public Builder setErrMsgBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.errMsg_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -4456,8 +4456,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -4467,7 +4467,7 @@ public final class ClientSdkgate {
                 if (errMsgBuildPartial.isInitialized()) {
                     return errMsgBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) errMsgBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) errMsgBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
@@ -4479,8 +4479,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -4490,14 +4490,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -4509,12 +4509,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m86clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m85clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -4522,8 +4522,8 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m85clear() {
-                super.m155clear();
+            public Builder m84clear() {
+                super.m154clear();
                 this.errMsg_ = "";
                 return this;
             }
@@ -4536,11 +4536,11 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m90clone() {
-                return (Builder) super.m160clone();
+            public Builder m89clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof ErrMsg) {
                     return mergeFrom((ErrMsg) l10);
@@ -4557,24 +4557,24 @@ public final class ClientSdkgate {
                     this.errMsg_ = errMsg.errMsg_;
                     onChanged();
                 }
-                mergeUnknownFields(((AbstractC1492a2) errMsg).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) errMsg).unknownFields);
                 onChanged();
                 return this;
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 ErrMsg errMsg = null;
                 try {
                     try {
-                        ErrMsg errMsg2 = (ErrMsg) ErrMsg.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        ErrMsg errMsg2 = (ErrMsg) ErrMsg.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (errMsg2 != null) {
                             mergeFrom(errMsg2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        ErrMsg errMsg3 = (ErrMsg) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        ErrMsg errMsg3 = (ErrMsg) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -4600,8 +4600,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(errMsg);
         }
 
-        public static ErrMsg parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (ErrMsg) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static ErrMsg parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (ErrMsg) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private ErrMsg(N1 n4) {
@@ -4609,11 +4609,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static ErrMsg parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (ErrMsg) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static ErrMsg parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (ErrMsg) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static ErrMsg parseFrom(byte[] bArr) throws C1552m2 {
+        public static ErrMsg parseFrom(byte[] bArr) throws C1344m2 {
             return (ErrMsg) PARSER.parseFrom(bArr);
         }
 
@@ -4627,8 +4627,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static ErrMsg parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (ErrMsg) PARSER.parseFrom(bArr, c1610z1);
+        public static ErrMsg parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (ErrMsg) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -4642,44 +4642,44 @@ public final class ClientSdkgate {
         }
 
         public static ErrMsg parseFrom(InputStream inputStream) throws IOException {
-            return (ErrMsg) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (ErrMsg) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        public static ErrMsg parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (ErrMsg) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static ErrMsg parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (ErrMsg) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        private ErrMsg(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private ErrMsg(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             while (!z) {
                 try {
                     try {
                         try {
-                            int iF = abstractC1578s.F();
+                            int iF = abstractC1370s.F();
                             if (iF != 0) {
                                 if (iF != 10) {
-                                    if (!parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                                    if (!parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                     }
                                 } else {
-                                    this.errMsg_ = abstractC1578s.E();
+                                    this.errMsg_ = abstractC1370s.E();
                                 }
                             }
                             z = true;
                         } catch (IOException e5) {
-                            C1552m2 c1552m2 = new C1552m2(e5);
-                            c1552m2.f24933a = this;
-                            throw c1552m2;
+                            C1344m2 c1344m2 = new C1344m2(e5);
+                            c1344m2.f24166a = this;
+                            throw c1344m2;
                         }
-                    } catch (C1552m2 e8) {
-                        e8.f24933a = this;
+                    } catch (C1344m2 e8) {
+                        e8.f24166a = this;
                         throw e8;
                     }
                 } catch (Throwable th) {
@@ -4692,16 +4692,16 @@ public final class ClientSdkgate {
             makeExtensionsImmutable();
         }
 
-        public static ErrMsg parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (ErrMsg) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static ErrMsg parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (ErrMsg) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        public static ErrMsg parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (ErrMsg) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static ErrMsg parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (ErrMsg) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface ErrMsgOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
@@ -4715,42 +4715,42 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         String getErrMsg();
 
-        AbstractC1559o getErrMsgBytes();
+        AbstractC1351o getErrMsgBytes();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class FindOfflineNotificationRequest extends AbstractC1492a2 implements FindOfflineNotificationRequestOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class FindOfflineNotificationRequest extends AbstractC1284a2 implements FindOfflineNotificationRequestOrBuilder {
         private static final FindOfflineNotificationRequest DEFAULT_INSTANCE = new FindOfflineNotificationRequest();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.FindOfflineNotificationRequest.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.FindOfflineNotificationRequest.1
             @Override // com.google.protobuf.Y2
-            public FindOfflineNotificationRequest parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new FindOfflineNotificationRequest(abstractC1578s, c1610z1);
+            public FindOfflineNotificationRequest parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new FindOfflineNotificationRequest(abstractC1370s, c1402z1);
             }
         };
         private static final long serialVersionUID = 0;
@@ -4760,7 +4760,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_FindOfflineNotificationRequest_descriptor;
         }
 
@@ -4769,18 +4769,18 @@ public final class ClientSdkgate {
         }
 
         public static FindOfflineNotificationRequest parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (FindOfflineNotificationRequest) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (FindOfflineNotificationRequest) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static FindOfflineNotificationRequest parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (FindOfflineNotificationRequest) PARSER.parseFrom(abstractC1559o);
+        public static FindOfflineNotificationRequest parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (FindOfflineNotificationRequest) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -4797,9 +4797,9 @@ public final class ClientSdkgate {
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
             int serializedSize = this.unknownFields.getSerializedSize();
             this.memoizedSize = serializedSize;
@@ -4811,18 +4811,18 @@ public final class ClientSdkgate {
             return this.unknownFields;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
             int iHashCode = this.unknownFields.hashCode() + ((getDescriptor().hashCode() + 779) * 29);
             this.memoizedHashCode = iHashCode;
             return iHashCode;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_FindOfflineNotificationRequest_fieldAccessorTable;
             y6.c(FindOfflineNotificationRequest.class, Builder.class);
@@ -4843,27 +4843,27 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
-            this.unknownFields.writeTo(abstractC1596w);
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements FindOfflineNotificationRequestOrBuilder {
             private Builder() {
                 super(null);
                 maybeForceBuilderInitialization();
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_FindOfflineNotificationRequest_descriptor;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_FindOfflineNotificationRequest_descriptor;
             }
 
@@ -4880,8 +4880,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -4891,7 +4891,7 @@ public final class ClientSdkgate {
                 if (findOfflineNotificationRequestBuildPartial.isInitialized()) {
                     return findOfflineNotificationRequestBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) findOfflineNotificationRequestBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) findOfflineNotificationRequestBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
@@ -4902,8 +4902,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -4913,14 +4913,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -4932,12 +4932,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m93clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m92clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -4950,18 +4950,18 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m92clear() {
-                super.m155clear();
+            public Builder m91clear() {
+                super.m154clear();
                 return this;
             }
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m97clone() {
-                return (Builder) super.m160clone();
+            public Builder m96clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof FindOfflineNotificationRequest) {
                     return mergeFrom((FindOfflineNotificationRequest) l10);
@@ -4974,24 +4974,24 @@ public final class ClientSdkgate {
                 if (findOfflineNotificationRequest == FindOfflineNotificationRequest.getDefaultInstance()) {
                     return this;
                 }
-                mergeUnknownFields(((AbstractC1492a2) findOfflineNotificationRequest).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) findOfflineNotificationRequest).unknownFields);
                 onChanged();
                 return this;
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 FindOfflineNotificationRequest findOfflineNotificationRequest = null;
                 try {
                     try {
-                        FindOfflineNotificationRequest findOfflineNotificationRequest2 = (FindOfflineNotificationRequest) FindOfflineNotificationRequest.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        FindOfflineNotificationRequest findOfflineNotificationRequest2 = (FindOfflineNotificationRequest) FindOfflineNotificationRequest.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (findOfflineNotificationRequest2 != null) {
                             mergeFrom(findOfflineNotificationRequest2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        FindOfflineNotificationRequest findOfflineNotificationRequest3 = (FindOfflineNotificationRequest) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        FindOfflineNotificationRequest findOfflineNotificationRequest3 = (FindOfflineNotificationRequest) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -5017,8 +5017,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(findOfflineNotificationRequest);
         }
 
-        public static FindOfflineNotificationRequest parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (FindOfflineNotificationRequest) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static FindOfflineNotificationRequest parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (FindOfflineNotificationRequest) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private FindOfflineNotificationRequest(N1 n4) {
@@ -5026,11 +5026,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static FindOfflineNotificationRequest parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (FindOfflineNotificationRequest) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static FindOfflineNotificationRequest parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (FindOfflineNotificationRequest) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static FindOfflineNotificationRequest parseFrom(byte[] bArr) throws C1552m2 {
+        public static FindOfflineNotificationRequest parseFrom(byte[] bArr) throws C1344m2 {
             return (FindOfflineNotificationRequest) PARSER.parseFrom(bArr);
         }
 
@@ -5044,8 +5044,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static FindOfflineNotificationRequest parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (FindOfflineNotificationRequest) PARSER.parseFrom(bArr, c1610z1);
+        public static FindOfflineNotificationRequest parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (FindOfflineNotificationRequest) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -5058,34 +5058,34 @@ public final class ClientSdkgate {
         }
 
         public static FindOfflineNotificationRequest parseFrom(InputStream inputStream) throws IOException {
-            return (FindOfflineNotificationRequest) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (FindOfflineNotificationRequest) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        private FindOfflineNotificationRequest(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private FindOfflineNotificationRequest(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             while (!z) {
                 try {
                     try {
                         try {
-                            int iF = abstractC1578s.F();
-                            if (iF == 0 || !parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                            int iF = abstractC1370s.F();
+                            if (iF == 0 || !parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                 z = true;
                             }
                         } catch (IOException e5) {
-                            C1552m2 c1552m2 = new C1552m2(e5);
-                            c1552m2.f24933a = this;
-                            throw c1552m2;
+                            C1344m2 c1344m2 = new C1344m2(e5);
+                            c1344m2.f24166a = this;
+                            throw c1344m2;
                         }
-                    } catch (C1552m2 e8) {
-                        e8.f24933a = this;
+                    } catch (C1344m2 e8) {
+                        e8.f24166a = this;
                         throw e8;
                     }
                 } catch (Throwable th) {
@@ -5098,20 +5098,20 @@ public final class ClientSdkgate {
             makeExtensionsImmutable();
         }
 
-        public static FindOfflineNotificationRequest parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (FindOfflineNotificationRequest) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static FindOfflineNotificationRequest parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (FindOfflineNotificationRequest) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static FindOfflineNotificationRequest parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (FindOfflineNotificationRequest) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static FindOfflineNotificationRequest parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (FindOfflineNotificationRequest) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        public static FindOfflineNotificationRequest parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (FindOfflineNotificationRequest) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static FindOfflineNotificationRequest parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (FindOfflineNotificationRequest) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface FindOfflineNotificationRequestOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
@@ -5125,42 +5125,42 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class FindOfflineNotificationResponse extends AbstractC1492a2 implements FindOfflineNotificationResponseOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class FindOfflineNotificationResponse extends AbstractC1284a2 implements FindOfflineNotificationResponseOrBuilder {
         public static final int NOTIFICATIONS_FIELD_NUMBER = 1;
         private static final long serialVersionUID = 0;
         private byte memoizedIsInitialized;
         private List<Notification> notifications_;
         private static final FindOfflineNotificationResponse DEFAULT_INSTANCE = new FindOfflineNotificationResponse();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.FindOfflineNotificationResponse.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.FindOfflineNotificationResponse.1
             @Override // com.google.protobuf.Y2
-            public FindOfflineNotificationResponse parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new FindOfflineNotificationResponse(abstractC1578s, c1610z1);
+            public FindOfflineNotificationResponse parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new FindOfflineNotificationResponse(abstractC1370s, c1402z1);
             }
         };
 
@@ -5168,7 +5168,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_FindOfflineNotificationResponse_descriptor;
         }
 
@@ -5177,18 +5177,18 @@ public final class ClientSdkgate {
         }
 
         public static FindOfflineNotificationResponse parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (FindOfflineNotificationResponse) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (FindOfflineNotificationResponse) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static FindOfflineNotificationResponse parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (FindOfflineNotificationResponse) PARSER.parseFrom(abstractC1559o);
+        public static FindOfflineNotificationResponse parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (FindOfflineNotificationResponse) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -5201,8 +5201,8 @@ public final class ClientSdkgate {
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.FindOfflineNotificationResponseOrBuilder
-        public Notification getNotifications(int i10) {
-            return this.notifications_.get(i10);
+        public Notification getNotifications(int i7) {
+            return this.notifications_.get(i7);
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.FindOfflineNotificationResponseOrBuilder
@@ -5216,8 +5216,8 @@ public final class ClientSdkgate {
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.FindOfflineNotificationResponseOrBuilder
-        public NotificationOrBuilder getNotificationsOrBuilder(int i10) {
-            return this.notifications_.get(i10);
+        public NotificationOrBuilder getNotificationsOrBuilder(int i7) {
+            return this.notifications_.get(i7);
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.FindOfflineNotificationResponseOrBuilder
@@ -5231,13 +5231,13 @@ public final class ClientSdkgate {
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
             int iB = 0;
-            for (int i11 = 0; i11 < this.notifications_.size(); i11++) {
-                iB += AbstractC1596w.B(1, this.notifications_.get(i11));
+            for (int i10 = 0; i10 < this.notifications_.size(); i10++) {
+                iB += AbstractC1388w.B(1, this.notifications_.get(i10));
             }
             int serializedSize = this.unknownFields.getSerializedSize() + iB;
             this.memoizedSize = serializedSize;
@@ -5249,22 +5249,22 @@ public final class ClientSdkgate {
             return this.unknownFields;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
             int iHashCode = getDescriptor().hashCode() + 779;
             if (getNotificationsCount() > 0) {
-                iHashCode = AbstractC0978a.d(iHashCode, 37, 1, 53) + getNotificationsList().hashCode();
+                iHashCode = AbstractC0945a.e(iHashCode, 37, 1, 53) + getNotificationsList().hashCode();
             }
             int iHashCode2 = this.unknownFields.hashCode() + (iHashCode * 29);
             this.memoizedHashCode = iHashCode2;
             return iHashCode2;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_FindOfflineNotificationResponse_fieldAccessorTable;
             y6.c(FindOfflineNotificationResponse.class, Builder.class);
@@ -5285,17 +5285,17 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
-            for (int i10 = 0; i10 < this.notifications_.size(); i10++) {
-                abstractC1596w.V(1, this.notifications_.get(i10));
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
+            for (int i7 = 0; i7 < this.notifications_.size(); i7++) {
+                abstractC1388w.V(1, this.notifications_.get(i7));
             }
-            this.unknownFields.writeTo(abstractC1596w);
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements FindOfflineNotificationResponseOrBuilder {
             private int bitField0_;
-            private C1508d3 notificationsBuilder_;
+            private C1300d3 notificationsBuilder_;
             private List<Notification> notifications_;
 
             private Builder() {
@@ -5311,40 +5311,40 @@ public final class ClientSdkgate {
                 }
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_FindOfflineNotificationResponse_descriptor;
             }
 
-            private C1508d3 getNotificationsFieldBuilder() {
+            private C1300d3 getNotificationsFieldBuilder() {
                 if (this.notificationsBuilder_ == null) {
-                    this.notificationsBuilder_ = new C1508d3(this.notifications_, (this.bitField0_ & 1) != 0, getParentForChildren(), isClean());
+                    this.notificationsBuilder_ = new C1300d3(this.notifications_, (this.bitField0_ & 1) != 0, getParentForChildren(), isClean());
                     this.notifications_ = null;
                 }
                 return this.notificationsBuilder_;
             }
 
             private void maybeForceBuilderInitialization() {
-                if (AbstractC1492a2.alwaysUseFieldBuilders) {
+                if (AbstractC1284a2.alwaysUseFieldBuilders) {
                     getNotificationsFieldBuilder();
                 }
             }
 
             public Builder addAllNotifications(Iterable<? extends Notification> iterable) {
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                if (c1508d3 != null) {
-                    c1508d3.a(iterable);
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                if (c1300d3 != null) {
+                    c1300d3.a(iterable);
                     return this;
                 }
                 ensureNotificationsIsMutable();
-                AbstractC1509e.addAll((Iterable) iterable, (List) this.notifications_);
+                AbstractC1301e.addAll((Iterable) iterable, (List) this.notifications_);
                 onChanged();
                 return this;
             }
 
             public Builder addNotifications(Notification notification) {
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                if (c1508d3 != null) {
-                    c1508d3.c(notification);
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                if (c1300d3 != null) {
+                    c1300d3.c(notification);
                     return this;
                 }
                 notification.getClass();
@@ -5355,22 +5355,22 @@ public final class ClientSdkgate {
             }
 
             public Notification.Builder addNotificationsBuilder() {
-                C1508d3 notificationsFieldBuilder = getNotificationsFieldBuilder();
+                C1300d3 notificationsFieldBuilder = getNotificationsFieldBuilder();
                 Notification defaultInstance = Notification.getDefaultInstance();
                 notificationsFieldBuilder.g();
                 notificationsFieldBuilder.f();
-                C1523g3 c1523g3 = new C1523g3(defaultInstance, notificationsFieldBuilder, notificationsFieldBuilder.f24773e);
-                notificationsFieldBuilder.f24770b.add(null);
-                notificationsFieldBuilder.f24772d.add(c1523g3);
+                C1315g3 c1315g3 = new C1315g3(defaultInstance, notificationsFieldBuilder, notificationsFieldBuilder.f24006e);
+                notificationsFieldBuilder.f24003b.add(null);
+                notificationsFieldBuilder.f24005d.add(c1315g3);
                 notificationsFieldBuilder.m();
                 notificationsFieldBuilder.k();
-                return (Notification.Builder) c1523g3.b();
+                return (Notification.Builder) c1315g3.b();
             }
 
             public Builder clearNotifications() {
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                if (c1508d3 != null) {
-                    c1508d3.e();
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                if (c1300d3 != null) {
+                    c1300d3.e();
                     return this;
                 }
                 this.notifications_ = Collections.EMPTY_LIST;
@@ -5380,62 +5380,62 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_FindOfflineNotificationResponse_descriptor;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.FindOfflineNotificationResponseOrBuilder
-            public Notification getNotifications(int i10) {
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                return c1508d3 == null ? this.notifications_.get(i10) : (Notification) c1508d3.i(i10, false);
+            public Notification getNotifications(int i7) {
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                return c1300d3 == null ? this.notifications_.get(i7) : (Notification) c1300d3.i(i7, false);
             }
 
-            public Notification.Builder getNotificationsBuilder(int i10) {
-                return (Notification.Builder) getNotificationsFieldBuilder().h(i10);
+            public Notification.Builder getNotificationsBuilder(int i7) {
+                return (Notification.Builder) getNotificationsFieldBuilder().h(i7);
             }
 
             public List<Notification.Builder> getNotificationsBuilderList() {
-                C1508d3 notificationsFieldBuilder = getNotificationsFieldBuilder();
-                if (notificationsFieldBuilder.f24775g == null) {
-                    notificationsFieldBuilder.f24775g = new C1503c3(notificationsFieldBuilder, 0);
+                C1300d3 notificationsFieldBuilder = getNotificationsFieldBuilder();
+                if (notificationsFieldBuilder.f24008g == null) {
+                    notificationsFieldBuilder.f24008g = new C1295c3(notificationsFieldBuilder, 0);
                 }
-                return notificationsFieldBuilder.f24775g;
+                return notificationsFieldBuilder.f24008g;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.FindOfflineNotificationResponseOrBuilder
             public int getNotificationsCount() {
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                return c1508d3 == null ? this.notifications_.size() : c1508d3.f24770b.size();
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                return c1300d3 == null ? this.notifications_.size() : c1300d3.f24003b.size();
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.FindOfflineNotificationResponseOrBuilder
             public List<Notification> getNotificationsList() {
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                if (c1508d3 == null) {
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                if (c1300d3 == null) {
                     return Collections.unmodifiableList(this.notifications_);
                 }
-                if (c1508d3.f24774f == null) {
-                    c1508d3.f24774f = new C1503c3(c1508d3, 1);
+                if (c1300d3.f24007f == null) {
+                    c1300d3.f24007f = new C1295c3(c1300d3, 1);
                 }
-                return c1508d3.f24774f;
+                return c1300d3.f24007f;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.FindOfflineNotificationResponseOrBuilder
-            public NotificationOrBuilder getNotificationsOrBuilder(int i10) {
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                return c1508d3 == null ? this.notifications_.get(i10) : (NotificationOrBuilder) c1508d3.j(i10);
+            public NotificationOrBuilder getNotificationsOrBuilder(int i7) {
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                return c1300d3 == null ? this.notifications_.get(i7) : (NotificationOrBuilder) c1300d3.j(i7);
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.FindOfflineNotificationResponseOrBuilder
             public List<? extends NotificationOrBuilder> getNotificationsOrBuilderList() {
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                if (c1508d3 == null) {
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                if (c1300d3 == null) {
                     return Collections.unmodifiableList(this.notifications_);
                 }
-                if (c1508d3.f24776h == null) {
-                    c1508d3.f24776h = new C1503c3(c1508d3, 2);
+                if (c1300d3.f24009h == null) {
+                    c1300d3.f24009h = new C1295c3(c1300d3, 2);
                 }
-                return c1508d3.f24776h;
+                return c1300d3.f24009h;
             }
 
             @Override // com.google.protobuf.N1
@@ -5450,42 +5450,42 @@ public final class ClientSdkgate {
                 return true;
             }
 
-            public Builder removeNotifications(int i10) {
-                C1523g3 c1523g3;
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                if (c1508d3 == null) {
+            public Builder removeNotifications(int i7) {
+                C1315g3 c1315g3;
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                if (c1300d3 == null) {
                     ensureNotificationsIsMutable();
-                    this.notifications_.remove(i10);
+                    this.notifications_.remove(i7);
                     onChanged();
                     return this;
                 }
-                c1508d3.g();
-                c1508d3.f24770b.remove(i10);
-                ArrayList arrayList = c1508d3.f24772d;
-                if (arrayList != null && (c1523g3 = (C1523g3) arrayList.remove(i10)) != null) {
-                    c1523g3.f24814a = null;
+                c1300d3.g();
+                c1300d3.f24003b.remove(i7);
+                ArrayList arrayList = c1300d3.f24005d;
+                if (arrayList != null && (c1315g3 = (C1315g3) arrayList.remove(i7)) != null) {
+                    c1315g3.f24047a = null;
                 }
-                c1508d3.m();
-                c1508d3.k();
+                c1300d3.m();
+                c1300d3.k();
                 return this;
             }
 
-            public Builder setNotifications(int i10, Notification notification) {
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                if (c1508d3 != null) {
-                    c1508d3.n(i10, notification);
+            public Builder setNotifications(int i7, Notification notification) {
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                if (c1300d3 != null) {
+                    c1300d3.n(i7, notification);
                     return this;
                 }
                 notification.getClass();
                 ensureNotificationsIsMutable();
-                this.notifications_.set(i10, notification);
+                this.notifications_.set(i7, notification);
                 onChanged();
                 return this;
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -5495,30 +5495,30 @@ public final class ClientSdkgate {
                 if (findOfflineNotificationResponseBuildPartial.isInitialized()) {
                     return findOfflineNotificationResponseBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) findOfflineNotificationResponseBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) findOfflineNotificationResponseBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
             public FindOfflineNotificationResponse buildPartial() {
                 FindOfflineNotificationResponse findOfflineNotificationResponse = new FindOfflineNotificationResponse(this);
-                int i10 = this.bitField0_;
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                if (c1508d3 == null) {
-                    if ((i10 & 1) != 0) {
+                int i7 = this.bitField0_;
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                if (c1300d3 == null) {
+                    if ((i7 & 1) != 0) {
                         this.notifications_ = Collections.unmodifiableList(this.notifications_);
                         this.bitField0_ &= -2;
                     }
                     findOfflineNotificationResponse.notifications_ = this.notifications_;
                 } else {
-                    findOfflineNotificationResponse.notifications_ = c1508d3.d();
+                    findOfflineNotificationResponse.notifications_ = c1300d3.d();
                 }
                 onBuilt();
                 return findOfflineNotificationResponse;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -5528,14 +5528,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -5547,12 +5547,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m100clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m99clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -5560,15 +5560,15 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m99clear() {
-                super.m155clear();
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                if (c1508d3 == null) {
+            public Builder m98clear() {
+                super.m154clear();
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                if (c1300d3 == null) {
                     this.notifications_ = Collections.EMPTY_LIST;
                     this.bitField0_ &= -2;
                     return this;
                 }
-                c1508d3.e();
+                c1300d3.e();
                 return this;
             }
 
@@ -5578,26 +5578,26 @@ public final class ClientSdkgate {
                 maybeForceBuilderInitialization();
             }
 
-            public Builder addNotifications(int i10, Notification notification) {
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                if (c1508d3 == null) {
+            public Builder addNotifications(int i7, Notification notification) {
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                if (c1300d3 == null) {
                     notification.getClass();
                     ensureNotificationsIsMutable();
-                    this.notifications_.add(i10, notification);
+                    this.notifications_.add(i7, notification);
                     onChanged();
                     return this;
                 }
-                c1508d3.b(i10, notification);
+                c1300d3.b(i7, notification);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m104clone() {
-                return (Builder) super.m160clone();
+            public Builder m103clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof FindOfflineNotificationResponse) {
                     return mergeFrom((FindOfflineNotificationResponse) l10);
@@ -5606,15 +5606,15 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setNotifications(int i10, Notification.Builder builder) {
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                if (c1508d3 == null) {
+            public Builder setNotifications(int i7, Notification.Builder builder) {
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                if (c1300d3 == null) {
                     ensureNotificationsIsMutable();
-                    this.notifications_.set(i10, builder.build());
+                    this.notifications_.set(i7, builder.build());
                     onChanged();
                     return this;
                 }
-                c1508d3.n(i10, builder.build());
+                c1300d3.n(i7, builder.build());
                 return this;
             }
 
@@ -5634,71 +5634,71 @@ public final class ClientSdkgate {
                         onChanged();
                     }
                 } else if (!findOfflineNotificationResponse.notifications_.isEmpty()) {
-                    if (!this.notificationsBuilder_.f24770b.isEmpty()) {
+                    if (!this.notificationsBuilder_.f24003b.isEmpty()) {
                         this.notificationsBuilder_.a(findOfflineNotificationResponse.notifications_);
                     } else {
-                        this.notificationsBuilder_.f24769a = null;
+                        this.notificationsBuilder_.f24002a = null;
                         this.notificationsBuilder_ = null;
                         this.notifications_ = findOfflineNotificationResponse.notifications_;
                         this.bitField0_ &= -2;
-                        this.notificationsBuilder_ = AbstractC1492a2.alwaysUseFieldBuilders ? getNotificationsFieldBuilder() : null;
+                        this.notificationsBuilder_ = AbstractC1284a2.alwaysUseFieldBuilders ? getNotificationsFieldBuilder() : null;
                     }
                 }
-                mergeUnknownFields(((AbstractC1492a2) findOfflineNotificationResponse).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) findOfflineNotificationResponse).unknownFields);
                 onChanged();
                 return this;
             }
 
-            public Notification.Builder addNotificationsBuilder(int i10) {
-                C1508d3 notificationsFieldBuilder = getNotificationsFieldBuilder();
+            public Notification.Builder addNotificationsBuilder(int i7) {
+                C1300d3 notificationsFieldBuilder = getNotificationsFieldBuilder();
                 Notification defaultInstance = Notification.getDefaultInstance();
                 notificationsFieldBuilder.g();
                 notificationsFieldBuilder.f();
-                C1523g3 c1523g3 = new C1523g3(defaultInstance, notificationsFieldBuilder, notificationsFieldBuilder.f24773e);
-                notificationsFieldBuilder.f24770b.add(i10, null);
-                notificationsFieldBuilder.f24772d.add(i10, c1523g3);
+                C1315g3 c1315g3 = new C1315g3(defaultInstance, notificationsFieldBuilder, notificationsFieldBuilder.f24006e);
+                notificationsFieldBuilder.f24003b.add(i7, null);
+                notificationsFieldBuilder.f24005d.add(i7, c1315g3);
                 notificationsFieldBuilder.m();
                 notificationsFieldBuilder.k();
-                return (Notification.Builder) c1523g3.b();
+                return (Notification.Builder) c1315g3.b();
             }
 
             public Builder addNotifications(Notification.Builder builder) {
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                if (c1508d3 == null) {
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                if (c1300d3 == null) {
                     ensureNotificationsIsMutable();
                     this.notifications_.add(builder.build());
                     onChanged();
                     return this;
                 }
-                c1508d3.c(builder.build());
+                c1300d3.c(builder.build());
                 return this;
             }
 
-            public Builder addNotifications(int i10, Notification.Builder builder) {
-                C1508d3 c1508d3 = this.notificationsBuilder_;
-                if (c1508d3 == null) {
+            public Builder addNotifications(int i7, Notification.Builder builder) {
+                C1300d3 c1300d3 = this.notificationsBuilder_;
+                if (c1300d3 == null) {
                     ensureNotificationsIsMutable();
-                    this.notifications_.add(i10, builder.build());
+                    this.notifications_.add(i7, builder.build());
                     onChanged();
                     return this;
                 }
-                c1508d3.b(i10, builder.build());
+                c1300d3.b(i7, builder.build());
                 return this;
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 FindOfflineNotificationResponse findOfflineNotificationResponse = null;
                 try {
                     try {
-                        FindOfflineNotificationResponse findOfflineNotificationResponse2 = (FindOfflineNotificationResponse) FindOfflineNotificationResponse.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        FindOfflineNotificationResponse findOfflineNotificationResponse2 = (FindOfflineNotificationResponse) FindOfflineNotificationResponse.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (findOfflineNotificationResponse2 != null) {
                             mergeFrom(findOfflineNotificationResponse2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        FindOfflineNotificationResponse findOfflineNotificationResponse3 = (FindOfflineNotificationResponse) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        FindOfflineNotificationResponse findOfflineNotificationResponse3 = (FindOfflineNotificationResponse) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -5724,8 +5724,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(findOfflineNotificationResponse);
         }
 
-        public static FindOfflineNotificationResponse parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (FindOfflineNotificationResponse) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static FindOfflineNotificationResponse parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (FindOfflineNotificationResponse) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private FindOfflineNotificationResponse(N1 n4) {
@@ -5733,11 +5733,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static FindOfflineNotificationResponse parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (FindOfflineNotificationResponse) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static FindOfflineNotificationResponse parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (FindOfflineNotificationResponse) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static FindOfflineNotificationResponse parseFrom(byte[] bArr) throws C1552m2 {
+        public static FindOfflineNotificationResponse parseFrom(byte[] bArr) throws C1344m2 {
             return (FindOfflineNotificationResponse) PARSER.parseFrom(bArr);
         }
 
@@ -5751,8 +5751,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static FindOfflineNotificationResponse parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (FindOfflineNotificationResponse) PARSER.parseFrom(bArr, c1610z1);
+        public static FindOfflineNotificationResponse parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (FindOfflineNotificationResponse) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -5766,21 +5766,21 @@ public final class ClientSdkgate {
         }
 
         public static FindOfflineNotificationResponse parseFrom(InputStream inputStream) throws IOException {
-            return (FindOfflineNotificationResponse) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (FindOfflineNotificationResponse) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        public static FindOfflineNotificationResponse parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (FindOfflineNotificationResponse) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static FindOfflineNotificationResponse parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (FindOfflineNotificationResponse) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        private FindOfflineNotificationResponse(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private FindOfflineNotificationResponse(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             boolean z2 = false;
@@ -5788,27 +5788,27 @@ public final class ClientSdkgate {
                 try {
                     try {
                         try {
-                            int iF = abstractC1578s.F();
+                            int iF = abstractC1370s.F();
                             if (iF != 0) {
                                 if (iF != 10) {
-                                    if (!parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                                    if (!parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                     }
                                 } else {
                                     if (!z2) {
                                         this.notifications_ = new ArrayList();
                                         z2 = true;
                                     }
-                                    this.notifications_.add((Notification) abstractC1578s.v(Notification.parser(), c1610z1));
+                                    this.notifications_.add((Notification) abstractC1370s.v(Notification.parser(), c1402z1));
                                 }
                             }
                             z = true;
                         } catch (IOException e5) {
-                            C1552m2 c1552m2 = new C1552m2(e5);
-                            c1552m2.f24933a = this;
-                            throw c1552m2;
+                            C1344m2 c1344m2 = new C1344m2(e5);
+                            c1344m2.f24166a = this;
+                            throw c1344m2;
                         }
-                    } catch (C1552m2 e8) {
-                        e8.f24933a = this;
+                    } catch (C1344m2 e8) {
+                        e8.f24166a = this;
                         throw e8;
                     }
                 } catch (Throwable th) {
@@ -5827,16 +5827,16 @@ public final class ClientSdkgate {
             makeExtensionsImmutable();
         }
 
-        public static FindOfflineNotificationResponse parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (FindOfflineNotificationResponse) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static FindOfflineNotificationResponse parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (FindOfflineNotificationResponse) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        public static FindOfflineNotificationResponse parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (FindOfflineNotificationResponse) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static FindOfflineNotificationResponse parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (FindOfflineNotificationResponse) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface FindOfflineNotificationResponseOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
@@ -5850,48 +5850,48 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
-        Notification getNotifications(int i10);
+        Notification getNotifications(int i7);
 
         int getNotificationsCount();
 
         List<Notification> getNotificationsList();
 
-        NotificationOrBuilder getNotificationsOrBuilder(int i10);
+        NotificationOrBuilder getNotificationsOrBuilder(int i7);
 
         List<? extends NotificationOrBuilder> getNotificationsOrBuilderList();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class HeartbeatRequest extends AbstractC1492a2 implements HeartbeatRequestOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class HeartbeatRequest extends AbstractC1284a2 implements HeartbeatRequestOrBuilder {
         private static final HeartbeatRequest DEFAULT_INSTANCE = new HeartbeatRequest();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.HeartbeatRequest.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.HeartbeatRequest.1
             @Override // com.google.protobuf.Y2
-            public HeartbeatRequest parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new HeartbeatRequest(abstractC1578s, c1610z1);
+            public HeartbeatRequest parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new HeartbeatRequest(abstractC1370s, c1402z1);
             }
         };
         private static final long serialVersionUID = 0;
@@ -5901,7 +5901,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_HeartbeatRequest_descriptor;
         }
 
@@ -5910,18 +5910,18 @@ public final class ClientSdkgate {
         }
 
         public static HeartbeatRequest parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (HeartbeatRequest) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (HeartbeatRequest) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static HeartbeatRequest parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (HeartbeatRequest) PARSER.parseFrom(abstractC1559o);
+        public static HeartbeatRequest parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (HeartbeatRequest) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -5938,9 +5938,9 @@ public final class ClientSdkgate {
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
             int serializedSize = this.unknownFields.getSerializedSize();
             this.memoizedSize = serializedSize;
@@ -5952,18 +5952,18 @@ public final class ClientSdkgate {
             return this.unknownFields;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
             int iHashCode = this.unknownFields.hashCode() + ((getDescriptor().hashCode() + 779) * 29);
             this.memoizedHashCode = iHashCode;
             return iHashCode;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_HeartbeatRequest_fieldAccessorTable;
             y6.c(HeartbeatRequest.class, Builder.class);
@@ -5984,27 +5984,27 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
-            this.unknownFields.writeTo(abstractC1596w);
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements HeartbeatRequestOrBuilder {
             private Builder() {
                 super(null);
                 maybeForceBuilderInitialization();
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_HeartbeatRequest_descriptor;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_HeartbeatRequest_descriptor;
             }
 
@@ -6021,8 +6021,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -6032,7 +6032,7 @@ public final class ClientSdkgate {
                 if (heartbeatRequestBuildPartial.isInitialized()) {
                     return heartbeatRequestBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) heartbeatRequestBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) heartbeatRequestBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
@@ -6043,8 +6043,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -6054,14 +6054,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -6073,12 +6073,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m107clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m106clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -6091,18 +6091,18 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m106clear() {
-                super.m155clear();
+            public Builder m105clear() {
+                super.m154clear();
                 return this;
             }
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m111clone() {
-                return (Builder) super.m160clone();
+            public Builder m110clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof HeartbeatRequest) {
                     return mergeFrom((HeartbeatRequest) l10);
@@ -6115,24 +6115,24 @@ public final class ClientSdkgate {
                 if (heartbeatRequest == HeartbeatRequest.getDefaultInstance()) {
                     return this;
                 }
-                mergeUnknownFields(((AbstractC1492a2) heartbeatRequest).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) heartbeatRequest).unknownFields);
                 onChanged();
                 return this;
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 HeartbeatRequest heartbeatRequest = null;
                 try {
                     try {
-                        HeartbeatRequest heartbeatRequest2 = (HeartbeatRequest) HeartbeatRequest.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        HeartbeatRequest heartbeatRequest2 = (HeartbeatRequest) HeartbeatRequest.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (heartbeatRequest2 != null) {
                             mergeFrom(heartbeatRequest2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        HeartbeatRequest heartbeatRequest3 = (HeartbeatRequest) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        HeartbeatRequest heartbeatRequest3 = (HeartbeatRequest) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -6158,8 +6158,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(heartbeatRequest);
         }
 
-        public static HeartbeatRequest parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (HeartbeatRequest) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static HeartbeatRequest parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (HeartbeatRequest) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private HeartbeatRequest(N1 n4) {
@@ -6167,11 +6167,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static HeartbeatRequest parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (HeartbeatRequest) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static HeartbeatRequest parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (HeartbeatRequest) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static HeartbeatRequest parseFrom(byte[] bArr) throws C1552m2 {
+        public static HeartbeatRequest parseFrom(byte[] bArr) throws C1344m2 {
             return (HeartbeatRequest) PARSER.parseFrom(bArr);
         }
 
@@ -6185,8 +6185,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static HeartbeatRequest parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (HeartbeatRequest) PARSER.parseFrom(bArr, c1610z1);
+        public static HeartbeatRequest parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (HeartbeatRequest) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -6199,34 +6199,34 @@ public final class ClientSdkgate {
         }
 
         public static HeartbeatRequest parseFrom(InputStream inputStream) throws IOException {
-            return (HeartbeatRequest) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (HeartbeatRequest) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        private HeartbeatRequest(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private HeartbeatRequest(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             while (!z) {
                 try {
                     try {
                         try {
-                            int iF = abstractC1578s.F();
-                            if (iF == 0 || !parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                            int iF = abstractC1370s.F();
+                            if (iF == 0 || !parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                 z = true;
                             }
                         } catch (IOException e5) {
-                            C1552m2 c1552m2 = new C1552m2(e5);
-                            c1552m2.f24933a = this;
-                            throw c1552m2;
+                            C1344m2 c1344m2 = new C1344m2(e5);
+                            c1344m2.f24166a = this;
+                            throw c1344m2;
                         }
-                    } catch (C1552m2 e8) {
-                        e8.f24933a = this;
+                    } catch (C1344m2 e8) {
+                        e8.f24166a = this;
                         throw e8;
                     }
                 } catch (Throwable th) {
@@ -6239,20 +6239,20 @@ public final class ClientSdkgate {
             makeExtensionsImmutable();
         }
 
-        public static HeartbeatRequest parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (HeartbeatRequest) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static HeartbeatRequest parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (HeartbeatRequest) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static HeartbeatRequest parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (HeartbeatRequest) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static HeartbeatRequest parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (HeartbeatRequest) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        public static HeartbeatRequest parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (HeartbeatRequest) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static HeartbeatRequest parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (HeartbeatRequest) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface HeartbeatRequestOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
@@ -6266,33 +6266,33 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class LoginRequest extends AbstractC1492a2 implements LoginRequestOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class LoginRequest extends AbstractC1284a2 implements LoginRequestOrBuilder {
         public static final int ACCESS_KEY_FIELD_NUMBER = 2;
         public static final int APP_VERSION_FIELD_NUMBER = 11;
         public static final int DEVICE_BRAND_FIELD_NUMBER = 15;
@@ -6316,10 +6316,10 @@ public final class ClientSdkgate {
         private volatile Object token_;
         private volatile Object transid_;
         private static final LoginRequest DEFAULT_INSTANCE = new LoginRequest();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.LoginRequest.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.LoginRequest.1
             @Override // com.google.protobuf.Y2
-            public LoginRequest parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new LoginRequest(abstractC1578s, c1610z1);
+            public LoginRequest parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new LoginRequest(abstractC1370s, c1402z1);
             }
         };
 
@@ -6327,7 +6327,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_LoginRequest_descriptor;
         }
 
@@ -6336,18 +6336,18 @@ public final class ClientSdkgate {
         }
 
         public static LoginRequest parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (LoginRequest) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (LoginRequest) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static LoginRequest parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (LoginRequest) PARSER.parseFrom(abstractC1559o);
+        public static LoginRequest parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (LoginRequest) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -6365,20 +6365,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.accessKey_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.accessKey_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-        public AbstractC1559o getAccessKeyBytes() {
+        public AbstractC1351o getAccessKeyBytes() {
             Object obj = this.accessKey_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.accessKey_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.accessKey_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
@@ -6387,20 +6387,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.appVersion_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.appVersion_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-        public AbstractC1559o getAppVersionBytes() {
+        public AbstractC1351o getAppVersionBytes() {
             Object obj = this.appVersion_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.appVersion_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.appVersion_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
@@ -6409,20 +6409,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.deviceBrand_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.deviceBrand_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-        public AbstractC1559o getDeviceBrandBytes() {
+        public AbstractC1351o getDeviceBrandBytes() {
             Object obj = this.deviceBrand_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.deviceBrand_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.deviceBrand_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
@@ -6431,20 +6431,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.deviceModel_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.deviceModel_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-        public AbstractC1559o getDeviceModelBytes() {
+        public AbstractC1351o getDeviceModelBytes() {
             Object obj = this.deviceModel_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.deviceModel_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.deviceModel_ = c1346nH;
+            return c1346nH;
         }
 
         public Y2 getParserForType() {
@@ -6462,55 +6462,55 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.sdkVersion_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.sdkVersion_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-        public AbstractC1559o getSdkVersionBytes() {
+        public AbstractC1351o getSdkVersionBytes() {
             Object obj = this.sdkVersion_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.sdkVersion_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.sdkVersion_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
-            int iComputeStringSize = !getTokenBytes().isEmpty() ? AbstractC1492a2.computeStringSize(1, this.token_) : 0;
+            int iComputeStringSize = !getTokenBytes().isEmpty() ? AbstractC1284a2.computeStringSize(1, this.token_) : 0;
             if (!getAccessKeyBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(2, this.accessKey_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(2, this.accessKey_);
             }
             if (this.permitNotice_) {
-                iComputeStringSize += AbstractC1596w.r(10);
+                iComputeStringSize += AbstractC1388w.r(10);
             }
             if (!getAppVersionBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(11, this.appVersion_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(11, this.appVersion_);
             }
             if (!getSdkVersionBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(12, this.sdkVersion_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(12, this.sdkVersion_);
             }
             if (!getSystemVersionBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(13, this.systemVersion_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(13, this.systemVersion_);
             }
             if (!getTimeZoneBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(14, this.timeZone_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(14, this.timeZone_);
             }
             if (!getDeviceBrandBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(15, this.deviceBrand_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(15, this.deviceBrand_);
             }
             if (!getDeviceModelBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(16, this.deviceModel_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(16, this.deviceModel_);
             }
             if (!getTransidBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(50, this.transid_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(50, this.transid_);
             }
             int serializedSize = this.unknownFields.getSerializedSize() + iComputeStringSize;
             this.memoizedSize = serializedSize;
@@ -6523,20 +6523,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.systemVersion_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.systemVersion_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-        public AbstractC1559o getSystemVersionBytes() {
+        public AbstractC1351o getSystemVersionBytes() {
             Object obj = this.systemVersion_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.systemVersion_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.systemVersion_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
@@ -6545,20 +6545,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.timeZone_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.timeZone_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-        public AbstractC1559o getTimeZoneBytes() {
+        public AbstractC1351o getTimeZoneBytes() {
             Object obj = this.timeZone_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.timeZone_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.timeZone_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
@@ -6567,20 +6567,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.token_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.token_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-        public AbstractC1559o getTokenBytes() {
+        public AbstractC1351o getTokenBytes() {
             Object obj = this.token_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.token_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.token_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
@@ -6589,20 +6589,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.transid_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.transid_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-        public AbstractC1559o getTransidBytes() {
+        public AbstractC1351o getTransidBytes() {
             Object obj = this.transid_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.transid_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.transid_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.google.protobuf.Q2
@@ -6610,18 +6610,18 @@ public final class ClientSdkgate {
             return this.unknownFields;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
-            int iHashCode = this.unknownFields.hashCode() + ((getTransid().hashCode() + ((((getDeviceModel().hashCode() + ((((getDeviceBrand().hashCode() + ((((getTimeZone().hashCode() + ((((getSystemVersion().hashCode() + ((((getSdkVersion().hashCode() + ((((getAppVersion().hashCode() + ((((AbstractC1542k2.b(getPermitNotice()) + ((((getAccessKey().hashCode() + ((((getToken().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 37) + 10) * 53)) * 37) + 11) * 53)) * 37) + 12) * 53)) * 37) + 13) * 53)) * 37) + 14) * 53)) * 37) + 15) * 53)) * 37) + 16) * 53)) * 37) + 50) * 53)) * 29);
+            int iHashCode = this.unknownFields.hashCode() + ((getTransid().hashCode() + ((((getDeviceModel().hashCode() + ((((getDeviceBrand().hashCode() + ((((getTimeZone().hashCode() + ((((getSystemVersion().hashCode() + ((((getSdkVersion().hashCode() + ((((getAppVersion().hashCode() + ((((AbstractC1334k2.b(getPermitNotice()) + ((((getAccessKey().hashCode() + ((((getToken().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 37) + 10) * 53)) * 37) + 11) * 53)) * 37) + 12) * 53)) * 37) + 13) * 53)) * 37) + 14) * 53)) * 37) + 15) * 53)) * 37) + 16) * 53)) * 37) + 50) * 53)) * 29);
             this.memoizedHashCode = iHashCode;
             return iHashCode;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_LoginRequest_fieldAccessorTable;
             y6.c(LoginRequest.class, Builder.class);
@@ -6642,42 +6642,42 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
             if (!getTokenBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 1, this.token_);
+                AbstractC1284a2.writeString(abstractC1388w, 1, this.token_);
             }
             if (!getAccessKeyBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 2, this.accessKey_);
+                AbstractC1284a2.writeString(abstractC1388w, 2, this.accessKey_);
             }
             boolean z = this.permitNotice_;
             if (z) {
-                abstractC1596w.K(10, z);
+                abstractC1388w.K(10, z);
             }
             if (!getAppVersionBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 11, this.appVersion_);
+                AbstractC1284a2.writeString(abstractC1388w, 11, this.appVersion_);
             }
             if (!getSdkVersionBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 12, this.sdkVersion_);
+                AbstractC1284a2.writeString(abstractC1388w, 12, this.sdkVersion_);
             }
             if (!getSystemVersionBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 13, this.systemVersion_);
+                AbstractC1284a2.writeString(abstractC1388w, 13, this.systemVersion_);
             }
             if (!getTimeZoneBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 14, this.timeZone_);
+                AbstractC1284a2.writeString(abstractC1388w, 14, this.timeZone_);
             }
             if (!getDeviceBrandBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 15, this.deviceBrand_);
+                AbstractC1284a2.writeString(abstractC1388w, 15, this.deviceBrand_);
             }
             if (!getDeviceModelBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 16, this.deviceModel_);
+                AbstractC1284a2.writeString(abstractC1388w, 16, this.deviceModel_);
             }
             if (!getTransidBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 50, this.transid_);
+                AbstractC1284a2.writeString(abstractC1388w, 50, this.transid_);
             }
-            this.unknownFields.writeTo(abstractC1596w);
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements LoginRequestOrBuilder {
             private Object accessKey_;
             private Object appVersion_;
@@ -6704,12 +6704,12 @@ public final class ClientSdkgate {
                 maybeForceBuilderInitialization();
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_LoginRequest_descriptor;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             public Builder clearAccessKey() {
@@ -6778,20 +6778,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.accessKey_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.accessKey_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-            public AbstractC1559o getAccessKeyBytes() {
+            public AbstractC1351o getAccessKeyBytes() {
                 Object obj = this.accessKey_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.accessKey_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.accessKey_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
@@ -6800,24 +6800,24 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.appVersion_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.appVersion_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-            public AbstractC1559o getAppVersionBytes() {
+            public AbstractC1351o getAppVersionBytes() {
                 Object obj = this.appVersion_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.appVersion_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.appVersion_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_LoginRequest_descriptor;
             }
 
@@ -6827,20 +6827,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.deviceBrand_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.deviceBrand_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-            public AbstractC1559o getDeviceBrandBytes() {
+            public AbstractC1351o getDeviceBrandBytes() {
                 Object obj = this.deviceBrand_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.deviceBrand_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.deviceBrand_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
@@ -6849,20 +6849,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.deviceModel_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.deviceModel_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-            public AbstractC1559o getDeviceModelBytes() {
+            public AbstractC1351o getDeviceModelBytes() {
                 Object obj = this.deviceModel_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.deviceModel_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.deviceModel_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
@@ -6876,20 +6876,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.sdkVersion_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.sdkVersion_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-            public AbstractC1559o getSdkVersionBytes() {
+            public AbstractC1351o getSdkVersionBytes() {
                 Object obj = this.sdkVersion_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.sdkVersion_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.sdkVersion_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
@@ -6898,20 +6898,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.systemVersion_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.systemVersion_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-            public AbstractC1559o getSystemVersionBytes() {
+            public AbstractC1351o getSystemVersionBytes() {
                 Object obj = this.systemVersion_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.systemVersion_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.systemVersion_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
@@ -6920,20 +6920,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.timeZone_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.timeZone_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-            public AbstractC1559o getTimeZoneBytes() {
+            public AbstractC1351o getTimeZoneBytes() {
                 Object obj = this.timeZone_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.timeZone_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.timeZone_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
@@ -6942,20 +6942,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.token_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.token_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-            public AbstractC1559o getTokenBytes() {
+            public AbstractC1351o getTokenBytes() {
                 Object obj = this.token_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.token_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.token_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
@@ -6964,20 +6964,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.transid_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.transid_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.LoginRequestOrBuilder
-            public AbstractC1559o getTransidBytes() {
+            public AbstractC1351o getTransidBytes() {
                 Object obj = this.transid_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.transid_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.transid_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.N1
@@ -6999,10 +6999,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setAccessKeyBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.accessKey_ = abstractC1559o;
+            public Builder setAccessKeyBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.accessKey_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -7014,10 +7014,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setAppVersionBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.appVersion_ = abstractC1559o;
+            public Builder setAppVersionBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.appVersion_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -7029,10 +7029,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setDeviceBrandBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.deviceBrand_ = abstractC1559o;
+            public Builder setDeviceBrandBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.deviceBrand_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -7044,10 +7044,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setDeviceModelBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.deviceModel_ = abstractC1559o;
+            public Builder setDeviceModelBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.deviceModel_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -7065,10 +7065,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setSdkVersionBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.sdkVersion_ = abstractC1559o;
+            public Builder setSdkVersionBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.sdkVersion_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -7080,10 +7080,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setSystemVersionBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.systemVersion_ = abstractC1559o;
+            public Builder setSystemVersionBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.systemVersion_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -7095,10 +7095,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setTimeZoneBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.timeZone_ = abstractC1559o;
+            public Builder setTimeZoneBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.timeZone_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -7110,10 +7110,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setTokenBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.token_ = abstractC1559o;
+            public Builder setTokenBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.token_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -7125,17 +7125,17 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setTransidBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.transid_ = abstractC1559o;
+            public Builder setTransidBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.transid_ = abstractC1351o;
                 onChanged();
                 return this;
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -7145,7 +7145,7 @@ public final class ClientSdkgate {
                 if (loginRequestBuildPartial.isInitialized()) {
                     return loginRequestBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) loginRequestBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) loginRequestBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
@@ -7166,8 +7166,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -7177,14 +7177,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -7196,12 +7196,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m114clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m113clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -7209,8 +7209,8 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m113clear() {
-                super.m155clear();
+            public Builder m112clear() {
+                super.m154clear();
                 this.token_ = "";
                 this.accessKey_ = "";
                 this.permitNotice_ = false;
@@ -7226,11 +7226,11 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m118clone() {
-                return (Builder) super.m160clone();
+            public Builder m117clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof LoginRequest) {
                     return mergeFrom((LoginRequest) l10);
@@ -7282,7 +7282,7 @@ public final class ClientSdkgate {
                     this.transid_ = loginRequest.transid_;
                     onChanged();
                 }
-                mergeUnknownFields(((AbstractC1492a2) loginRequest).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) loginRequest).unknownFields);
                 onChanged();
                 return this;
             }
@@ -7302,18 +7302,18 @@ public final class ClientSdkgate {
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 LoginRequest loginRequest = null;
                 try {
                     try {
-                        LoginRequest loginRequest2 = (LoginRequest) LoginRequest.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        LoginRequest loginRequest2 = (LoginRequest) LoginRequest.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (loginRequest2 != null) {
                             mergeFrom(loginRequest2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        LoginRequest loginRequest3 = (LoginRequest) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        LoginRequest loginRequest3 = (LoginRequest) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -7339,8 +7339,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(loginRequest);
         }
 
-        public static LoginRequest parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (LoginRequest) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static LoginRequest parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (LoginRequest) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private LoginRequest(N1 n4) {
@@ -7348,11 +7348,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static LoginRequest parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (LoginRequest) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static LoginRequest parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (LoginRequest) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static LoginRequest parseFrom(byte[] bArr) throws C1552m2 {
+        public static LoginRequest parseFrom(byte[] bArr) throws C1344m2 {
             return (LoginRequest) PARSER.parseFrom(bArr);
         }
 
@@ -7366,8 +7366,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static LoginRequest parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (LoginRequest) PARSER.parseFrom(bArr, c1610z1);
+        public static LoginRequest parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (LoginRequest) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -7389,82 +7389,82 @@ public final class ClientSdkgate {
         }
 
         public static LoginRequest parseFrom(InputStream inputStream) throws IOException {
-            return (LoginRequest) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (LoginRequest) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        public static LoginRequest parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (LoginRequest) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static LoginRequest parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (LoginRequest) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static LoginRequest parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (LoginRequest) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static LoginRequest parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (LoginRequest) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        public static LoginRequest parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (LoginRequest) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static LoginRequest parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (LoginRequest) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
 
-        private LoginRequest(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private LoginRequest(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             while (!z) {
                 try {
                     try {
-                        int iF = abstractC1578s.F();
+                        int iF = abstractC1370s.F();
                         switch (iF) {
                             case 0:
                                 break;
                             case 10:
-                                this.token_ = abstractC1578s.E();
+                                this.token_ = abstractC1370s.E();
                                 continue;
                             case 18:
-                                this.accessKey_ = abstractC1578s.E();
+                                this.accessKey_ = abstractC1370s.E();
                                 continue;
                             case Notification.SYSTEM_CONTENT_FIELD_NUMBER /* 80 */:
-                                this.permitNotice_ = abstractC1578s.l();
+                                this.permitNotice_ = abstractC1370s.l();
                                 continue;
                             case 90:
-                                this.appVersion_ = abstractC1578s.E();
+                                this.appVersion_ = abstractC1370s.E();
                                 continue;
                             case 98:
-                                this.sdkVersion_ = abstractC1578s.E();
+                                this.sdkVersion_ = abstractC1370s.E();
                                 continue;
                             case 106:
-                                this.systemVersion_ = abstractC1578s.E();
+                                this.systemVersion_ = abstractC1370s.E();
                                 continue;
                             case ConstProp.NT_SHARE_TYPE_LINE /* 114 */:
-                                this.timeZone_ = abstractC1578s.E();
+                                this.timeZone_ = abstractC1370s.E();
                                 continue;
                             case 122:
-                                this.deviceBrand_ = abstractC1578s.E();
+                                this.deviceBrand_ = abstractC1370s.E();
                                 continue;
                             case OnLoginDoneListener.UNISDK_BIND_OK /* 130 */:
-                                this.deviceModel_ = abstractC1578s.E();
+                                this.deviceModel_ = abstractC1370s.E();
                                 continue;
                             case 402:
-                                this.transid_ = abstractC1578s.E();
+                                this.transid_ = abstractC1370s.E();
                                 continue;
                             default:
-                                if (!parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                                if (!parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                     break;
                                 }
                                 break;
                         }
                         z = true;
-                    } catch (C1552m2 e5) {
-                        e5.f24933a = this;
+                    } catch (C1344m2 e5) {
+                        e5.f24166a = this;
                         throw e5;
                     } catch (IOException e8) {
-                        C1552m2 c1552m2 = new C1552m2(e8);
-                        c1552m2.f24933a = this;
-                        throw c1552m2;
+                        C1344m2 c1344m2 = new C1344m2(e8);
+                        c1344m2.f24166a = this;
+                        throw c1344m2;
                     }
                 } catch (Throwable th) {
                     this.unknownFields = w3VarA.build();
@@ -7477,20 +7477,20 @@ public final class ClientSdkgate {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface LoginRequestOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
         String getAccessKey();
 
-        AbstractC1559o getAccessKeyBytes();
+        AbstractC1351o getAccessKeyBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ Map getAllFields();
 
         String getAppVersion();
 
-        AbstractC1559o getAppVersionBytes();
+        AbstractC1351o getAppVersionBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ L2 getDefaultInstanceForType();
@@ -7499,63 +7499,63 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         String getDeviceBrand();
 
-        AbstractC1559o getDeviceBrandBytes();
+        AbstractC1351o getDeviceBrandBytes();
 
         String getDeviceModel();
 
-        AbstractC1559o getDeviceModelBytes();
+        AbstractC1351o getDeviceModelBytes();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
         boolean getPermitNotice();
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         String getSdkVersion();
 
-        AbstractC1559o getSdkVersionBytes();
+        AbstractC1351o getSdkVersionBytes();
 
         String getSystemVersion();
 
-        AbstractC1559o getSystemVersionBytes();
+        AbstractC1351o getSystemVersionBytes();
 
         String getTimeZone();
 
-        AbstractC1559o getTimeZoneBytes();
+        AbstractC1351o getTimeZoneBytes();
 
         String getToken();
 
-        AbstractC1559o getTokenBytes();
+        AbstractC1351o getTokenBytes();
 
         String getTransid();
 
-        AbstractC1559o getTransidBytes();
+        AbstractC1351o getTransidBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class Notification extends AbstractC1492a2 implements NotificationOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class Notification extends AbstractC1284a2 implements NotificationOrBuilder {
         public static final int ANDROID_FIELD_NUMBER = 51;
         public static final int APNS_FIELD_NUMBER = 50;
         public static final int CONTENT_FIELD_NUMBER = 3;
@@ -7579,10 +7579,10 @@ public final class ClientSdkgate {
         private SystemContent systemContent_;
         private volatile Object title_;
         private static final Notification DEFAULT_INSTANCE = new Notification();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.Notification.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.Notification.1
             @Override // com.google.protobuf.Y2
-            public Notification parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new Notification(abstractC1578s, c1610z1);
+            public Notification parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new Notification(abstractC1370s, c1402z1);
             }
         };
 
@@ -7590,7 +7590,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_Notification_descriptor;
         }
 
@@ -7599,18 +7599,18 @@ public final class ClientSdkgate {
         }
 
         public static Notification parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (Notification) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (Notification) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static Notification parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (Notification) PARSER.parseFrom(abstractC1559o);
+        public static Notification parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (Notification) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -7659,20 +7659,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.content_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.content_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
-        public AbstractC1559o getContentBytes() {
+        public AbstractC1351o getContentBytes() {
             Object obj = this.content_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.content_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.content_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
@@ -7681,20 +7681,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.featureContent_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.featureContent_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
-        public AbstractC1559o getFeatureContentBytes() {
+        public AbstractC1351o getFeatureContentBytes() {
             Object obj = this.featureContent_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.featureContent_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.featureContent_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
@@ -7703,20 +7703,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.featureSubTitle_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.featureSubTitle_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
-        public AbstractC1559o getFeatureSubTitleBytes() {
+        public AbstractC1351o getFeatureSubTitleBytes() {
             Object obj = this.featureSubTitle_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.featureSubTitle_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.featureSubTitle_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
@@ -7725,20 +7725,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.featureTitle_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.featureTitle_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
-        public AbstractC1559o getFeatureTitleBytes() {
+        public AbstractC1351o getFeatureTitleBytes() {
             Object obj = this.featureTitle_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.featureTitle_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.featureTitle_ = c1346nH;
+            return c1346nH;
         }
 
         public Y2 getParserForType() {
@@ -7747,37 +7747,37 @@ public final class ClientSdkgate {
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
-            int iComputeStringSize = !getTitleBytes().isEmpty() ? AbstractC1492a2.computeStringSize(1, this.title_) : 0;
+            int iComputeStringSize = !getTitleBytes().isEmpty() ? AbstractC1284a2.computeStringSize(1, this.title_) : 0;
             if (!getSubTitleBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(2, this.subTitle_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(2, this.subTitle_);
             }
             if (!getContentBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(3, this.content_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(3, this.content_);
             }
             if (this.silent_) {
-                iComputeStringSize += AbstractC1596w.r(4);
+                iComputeStringSize += AbstractC1388w.r(4);
             }
             if (this.apns_ != null) {
-                iComputeStringSize += AbstractC1596w.B(50, getApns());
+                iComputeStringSize += AbstractC1388w.B(50, getApns());
             }
             if (this.android_ != null) {
-                iComputeStringSize += AbstractC1596w.B(51, getAndroid());
+                iComputeStringSize += AbstractC1388w.B(51, getAndroid());
             }
             if (this.systemContent_ != null) {
-                iComputeStringSize += AbstractC1596w.B(80, getSystemContent());
+                iComputeStringSize += AbstractC1388w.B(80, getSystemContent());
             }
             if (!getFeatureTitleBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(100, this.featureTitle_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(100, this.featureTitle_);
             }
             if (!getFeatureSubTitleBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(101, this.featureSubTitle_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(101, this.featureSubTitle_);
             }
             if (!getFeatureContentBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(102, this.featureContent_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(102, this.featureContent_);
             }
             int serializedSize = this.unknownFields.getSerializedSize() + iComputeStringSize;
             this.memoizedSize = serializedSize;
@@ -7795,20 +7795,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.subTitle_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.subTitle_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
-        public AbstractC1559o getSubTitleBytes() {
+        public AbstractC1351o getSubTitleBytes() {
             Object obj = this.subTitle_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.subTitle_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.subTitle_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
@@ -7828,20 +7828,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.title_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.title_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
-        public AbstractC1559o getTitleBytes() {
+        public AbstractC1351o getTitleBytes() {
             Object obj = this.title_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.title_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.title_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.google.protobuf.Q2
@@ -7864,28 +7864,28 @@ public final class ClientSdkgate {
             return this.systemContent_ != null;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
-            int iB = AbstractC1542k2.b(getSilent()) + ((((getContent().hashCode() + ((((getSubTitle().hashCode() + ((((getTitle().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 37) + 3) * 53)) * 37) + 4) * 53);
+            int iB = AbstractC1334k2.b(getSilent()) + ((((getContent().hashCode() + ((((getSubTitle().hashCode() + ((((getTitle().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 37) + 3) * 53)) * 37) + 4) * 53);
             if (hasApns()) {
-                iB = AbstractC0978a.d(iB, 37, 50, 53) + getApns().hashCode();
+                iB = AbstractC0945a.e(iB, 37, 50, 53) + getApns().hashCode();
             }
             if (hasAndroid()) {
-                iB = AbstractC0978a.d(iB, 37, 51, 53) + getAndroid().hashCode();
+                iB = AbstractC0945a.e(iB, 37, 51, 53) + getAndroid().hashCode();
             }
             if (hasSystemContent()) {
-                iB = AbstractC0978a.d(iB, 37, 80, 53) + getSystemContent().hashCode();
+                iB = AbstractC0945a.e(iB, 37, 80, 53) + getSystemContent().hashCode();
             }
-            int iHashCode = this.unknownFields.hashCode() + ((getFeatureContent().hashCode() + ((((getFeatureSubTitle().hashCode() + ((((getFeatureTitle().hashCode() + AbstractC0978a.d(iB, 37, 100, 53)) * 37) + 101) * 53)) * 37) + 102) * 53)) * 29);
+            int iHashCode = this.unknownFields.hashCode() + ((getFeatureContent().hashCode() + ((((getFeatureSubTitle().hashCode() + ((((getFeatureTitle().hashCode() + AbstractC0945a.e(iB, 37, 100, 53)) * 37) + 101) * 53)) * 37) + 102) * 53)) * 29);
             this.memoizedHashCode = iHashCode;
             return iHashCode;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_Notification_fieldAccessorTable;
             y6.c(Notification.class, Builder.class);
@@ -7906,46 +7906,46 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
             if (!getTitleBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 1, this.title_);
+                AbstractC1284a2.writeString(abstractC1388w, 1, this.title_);
             }
             if (!getSubTitleBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 2, this.subTitle_);
+                AbstractC1284a2.writeString(abstractC1388w, 2, this.subTitle_);
             }
             if (!getContentBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 3, this.content_);
+                AbstractC1284a2.writeString(abstractC1388w, 3, this.content_);
             }
             boolean z = this.silent_;
             if (z) {
-                abstractC1596w.K(4, z);
+                abstractC1388w.K(4, z);
             }
             if (this.apns_ != null) {
-                abstractC1596w.V(50, getApns());
+                abstractC1388w.V(50, getApns());
             }
             if (this.android_ != null) {
-                abstractC1596w.V(51, getAndroid());
+                abstractC1388w.V(51, getAndroid());
             }
             if (this.systemContent_ != null) {
-                abstractC1596w.V(80, getSystemContent());
+                abstractC1388w.V(80, getSystemContent());
             }
             if (!getFeatureTitleBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 100, this.featureTitle_);
+                AbstractC1284a2.writeString(abstractC1388w, 100, this.featureTitle_);
             }
             if (!getFeatureSubTitleBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 101, this.featureSubTitle_);
+                AbstractC1284a2.writeString(abstractC1388w, 101, this.featureSubTitle_);
             }
             if (!getFeatureContentBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 102, this.featureContent_);
+                AbstractC1284a2.writeString(abstractC1388w, 102, this.featureContent_);
             }
-            this.unknownFields.writeTo(abstractC1596w);
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements NotificationOrBuilder {
-            private C1523g3 androidBuilder_;
+            private C1315g3 androidBuilder_;
             private Android android_;
-            private C1523g3 apnsBuilder_;
+            private C1315g3 apnsBuilder_;
             private APNS apns_;
             private Object content_;
             private Object featureContent_;
@@ -7953,7 +7953,7 @@ public final class ClientSdkgate {
             private Object featureTitle_;
             private boolean silent_;
             private Object subTitle_;
-            private C1523g3 systemContentBuilder_;
+            private C1315g3 systemContentBuilder_;
             private SystemContent systemContent_;
             private Object title_;
 
@@ -7968,36 +7968,36 @@ public final class ClientSdkgate {
                 maybeForceBuilderInitialization();
             }
 
-            private C1523g3 getAndroidFieldBuilder() {
+            private C1315g3 getAndroidFieldBuilder() {
                 if (this.androidBuilder_ == null) {
-                    this.androidBuilder_ = new C1523g3(getAndroid(), getParentForChildren(), isClean());
+                    this.androidBuilder_ = new C1315g3(getAndroid(), getParentForChildren(), isClean());
                     this.android_ = null;
                 }
                 return this.androidBuilder_;
             }
 
-            private C1523g3 getApnsFieldBuilder() {
+            private C1315g3 getApnsFieldBuilder() {
                 if (this.apnsBuilder_ == null) {
-                    this.apnsBuilder_ = new C1523g3(getApns(), getParentForChildren(), isClean());
+                    this.apnsBuilder_ = new C1315g3(getApns(), getParentForChildren(), isClean());
                     this.apns_ = null;
                 }
                 return this.apnsBuilder_;
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_Notification_descriptor;
             }
 
-            private C1523g3 getSystemContentFieldBuilder() {
+            private C1315g3 getSystemContentFieldBuilder() {
                 if (this.systemContentBuilder_ == null) {
-                    this.systemContentBuilder_ = new C1523g3(getSystemContent(), getParentForChildren(), isClean());
+                    this.systemContentBuilder_ = new C1315g3(getSystemContent(), getParentForChildren(), isClean());
                     this.systemContent_ = null;
                 }
                 return this.systemContentBuilder_;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             public Builder clearAndroid() {
@@ -8077,9 +8077,9 @@ public final class ClientSdkgate {
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
             public Android getAndroid() {
-                C1523g3 c1523g3 = this.androidBuilder_;
-                if (c1523g3 != null) {
-                    return (Android) c1523g3.c();
+                C1315g3 c1315g3 = this.androidBuilder_;
+                if (c1315g3 != null) {
+                    return (Android) c1315g3.c();
                 }
                 Android android2 = this.android_;
                 return android2 == null ? Android.getDefaultInstance() : android2;
@@ -8092,23 +8092,23 @@ public final class ClientSdkgate {
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
             public AndroidOrBuilder getAndroidOrBuilder() {
-                C1523g3 c1523g3 = this.androidBuilder_;
-                if (c1523g3 == null) {
+                C1315g3 c1315g3 = this.androidBuilder_;
+                if (c1315g3 == null) {
                     Android android2 = this.android_;
                     return android2 == null ? Android.getDefaultInstance() : android2;
                 }
-                Object obj = c1523g3.f24815b;
+                Object obj = c1315g3.f24048b;
                 if (obj == null) {
-                    obj = c1523g3.f24816c;
+                    obj = c1315g3.f24049c;
                 }
                 return (AndroidOrBuilder) obj;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
             public APNS getApns() {
-                C1523g3 c1523g3 = this.apnsBuilder_;
-                if (c1523g3 != null) {
-                    return (APNS) c1523g3.c();
+                C1315g3 c1315g3 = this.apnsBuilder_;
+                if (c1315g3 != null) {
+                    return (APNS) c1315g3.c();
                 }
                 APNS apns = this.apns_;
                 return apns == null ? APNS.getDefaultInstance() : apns;
@@ -8121,14 +8121,14 @@ public final class ClientSdkgate {
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
             public APNSOrBuilder getApnsOrBuilder() {
-                C1523g3 c1523g3 = this.apnsBuilder_;
-                if (c1523g3 == null) {
+                C1315g3 c1315g3 = this.apnsBuilder_;
+                if (c1315g3 == null) {
                     APNS apns = this.apns_;
                     return apns == null ? APNS.getDefaultInstance() : apns;
                 }
-                Object obj = c1523g3.f24815b;
+                Object obj = c1315g3.f24048b;
                 if (obj == null) {
-                    obj = c1523g3.f24816c;
+                    obj = c1315g3.f24049c;
                 }
                 return (APNSOrBuilder) obj;
             }
@@ -8139,24 +8139,24 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.content_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.content_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
-            public AbstractC1559o getContentBytes() {
+            public AbstractC1351o getContentBytes() {
                 Object obj = this.content_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.content_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.content_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_Notification_descriptor;
             }
 
@@ -8166,20 +8166,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.featureContent_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.featureContent_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
-            public AbstractC1559o getFeatureContentBytes() {
+            public AbstractC1351o getFeatureContentBytes() {
                 Object obj = this.featureContent_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.featureContent_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.featureContent_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
@@ -8188,20 +8188,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.featureSubTitle_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.featureSubTitle_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
-            public AbstractC1559o getFeatureSubTitleBytes() {
+            public AbstractC1351o getFeatureSubTitleBytes() {
                 Object obj = this.featureSubTitle_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.featureSubTitle_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.featureSubTitle_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
@@ -8210,20 +8210,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.featureTitle_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.featureTitle_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
-            public AbstractC1559o getFeatureTitleBytes() {
+            public AbstractC1351o getFeatureTitleBytes() {
                 Object obj = this.featureTitle_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.featureTitle_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.featureTitle_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
@@ -8237,27 +8237,27 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.subTitle_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.subTitle_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
-            public AbstractC1559o getSubTitleBytes() {
+            public AbstractC1351o getSubTitleBytes() {
                 Object obj = this.subTitle_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.subTitle_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.subTitle_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
             public SystemContent getSystemContent() {
-                C1523g3 c1523g3 = this.systemContentBuilder_;
-                if (c1523g3 != null) {
-                    return (SystemContent) c1523g3.c();
+                C1315g3 c1315g3 = this.systemContentBuilder_;
+                if (c1315g3 != null) {
+                    return (SystemContent) c1315g3.c();
                 }
                 SystemContent systemContent = this.systemContent_;
                 return systemContent == null ? SystemContent.getDefaultInstance() : systemContent;
@@ -8270,14 +8270,14 @@ public final class ClientSdkgate {
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
             public SystemContentOrBuilder getSystemContentOrBuilder() {
-                C1523g3 c1523g3 = this.systemContentBuilder_;
-                if (c1523g3 == null) {
+                C1315g3 c1315g3 = this.systemContentBuilder_;
+                if (c1315g3 == null) {
                     SystemContent systemContent = this.systemContent_;
                     return systemContent == null ? SystemContent.getDefaultInstance() : systemContent;
                 }
-                Object obj = c1523g3.f24815b;
+                Object obj = c1315g3.f24048b;
                 if (obj == null) {
-                    obj = c1523g3.f24816c;
+                    obj = c1315g3.f24049c;
                 }
                 return (SystemContentOrBuilder) obj;
             }
@@ -8288,20 +8288,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.title_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.title_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
-            public AbstractC1559o getTitleBytes() {
+            public AbstractC1351o getTitleBytes() {
                 Object obj = this.title_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.title_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.title_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.NotificationOrBuilder
@@ -8332,9 +8332,9 @@ public final class ClientSdkgate {
             }
 
             public Builder mergeAndroid(Android android2) {
-                C1523g3 c1523g3 = this.androidBuilder_;
-                if (c1523g3 != null) {
-                    c1523g3.d(android2);
+                C1315g3 c1315g3 = this.androidBuilder_;
+                if (c1315g3 != null) {
+                    c1315g3.d(android2);
                     return this;
                 }
                 Android android3 = this.android_;
@@ -8348,9 +8348,9 @@ public final class ClientSdkgate {
             }
 
             public Builder mergeApns(APNS apns) {
-                C1523g3 c1523g3 = this.apnsBuilder_;
-                if (c1523g3 != null) {
-                    c1523g3.d(apns);
+                C1315g3 c1315g3 = this.apnsBuilder_;
+                if (c1315g3 != null) {
+                    c1315g3.d(apns);
                     return this;
                 }
                 APNS apns2 = this.apns_;
@@ -8364,9 +8364,9 @@ public final class ClientSdkgate {
             }
 
             public Builder mergeSystemContent(SystemContent systemContent) {
-                C1523g3 c1523g3 = this.systemContentBuilder_;
-                if (c1523g3 != null) {
-                    c1523g3.d(systemContent);
+                C1315g3 c1315g3 = this.systemContentBuilder_;
+                if (c1315g3 != null) {
+                    c1315g3.d(systemContent);
                     return this;
                 }
                 SystemContent systemContent2 = this.systemContent_;
@@ -8380,9 +8380,9 @@ public final class ClientSdkgate {
             }
 
             public Builder setAndroid(Android android2) {
-                C1523g3 c1523g3 = this.androidBuilder_;
-                if (c1523g3 != null) {
-                    c1523g3.f(android2);
+                C1315g3 c1315g3 = this.androidBuilder_;
+                if (c1315g3 != null) {
+                    c1315g3.f(android2);
                     return this;
                 }
                 android2.getClass();
@@ -8392,9 +8392,9 @@ public final class ClientSdkgate {
             }
 
             public Builder setApns(APNS apns) {
-                C1523g3 c1523g3 = this.apnsBuilder_;
-                if (c1523g3 != null) {
-                    c1523g3.f(apns);
+                C1315g3 c1315g3 = this.apnsBuilder_;
+                if (c1315g3 != null) {
+                    c1315g3.f(apns);
                     return this;
                 }
                 apns.getClass();
@@ -8410,10 +8410,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setContentBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.content_ = abstractC1559o;
+            public Builder setContentBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.content_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -8425,10 +8425,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setFeatureContentBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.featureContent_ = abstractC1559o;
+            public Builder setFeatureContentBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.featureContent_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -8440,10 +8440,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setFeatureSubTitleBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.featureSubTitle_ = abstractC1559o;
+            public Builder setFeatureSubTitleBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.featureSubTitle_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -8455,10 +8455,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setFeatureTitleBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.featureTitle_ = abstractC1559o;
+            public Builder setFeatureTitleBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.featureTitle_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -8476,18 +8476,18 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setSubTitleBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.subTitle_ = abstractC1559o;
+            public Builder setSubTitleBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.subTitle_ = abstractC1351o;
                 onChanged();
                 return this;
             }
 
             public Builder setSystemContent(SystemContent systemContent) {
-                C1523g3 c1523g3 = this.systemContentBuilder_;
-                if (c1523g3 != null) {
-                    c1523g3.f(systemContent);
+                C1315g3 c1315g3 = this.systemContentBuilder_;
+                if (c1315g3 != null) {
+                    c1315g3.f(systemContent);
                     return this;
                 }
                 systemContent.getClass();
@@ -8503,17 +8503,17 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setTitleBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.title_ = abstractC1559o;
+            public Builder setTitleBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.title_ = abstractC1351o;
                 onChanged();
                 return this;
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -8523,7 +8523,7 @@ public final class ClientSdkgate {
                 if (notificationBuildPartial.isInitialized()) {
                     return notificationBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) notificationBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) notificationBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
@@ -8533,23 +8533,23 @@ public final class ClientSdkgate {
                 notification.subTitle_ = this.subTitle_;
                 notification.content_ = this.content_;
                 notification.silent_ = this.silent_;
-                C1523g3 c1523g3 = this.apnsBuilder_;
-                if (c1523g3 == null) {
+                C1315g3 c1315g3 = this.apnsBuilder_;
+                if (c1315g3 == null) {
                     notification.apns_ = this.apns_;
                 } else {
-                    notification.apns_ = (APNS) c1523g3.a();
+                    notification.apns_ = (APNS) c1315g3.a();
                 }
-                C1523g3 c1523g4 = this.androidBuilder_;
-                if (c1523g4 == null) {
+                C1315g3 c1315g4 = this.androidBuilder_;
+                if (c1315g4 == null) {
                     notification.android_ = this.android_;
                 } else {
-                    notification.android_ = (Android) c1523g4.a();
+                    notification.android_ = (Android) c1315g4.a();
                 }
-                C1523g3 c1523g5 = this.systemContentBuilder_;
-                if (c1523g5 == null) {
+                C1315g3 c1315g5 = this.systemContentBuilder_;
+                if (c1315g5 == null) {
                     notification.systemContent_ = this.systemContent_;
                 } else {
-                    notification.systemContent_ = (SystemContent) c1523g5.a();
+                    notification.systemContent_ = (SystemContent) c1315g5.a();
                 }
                 notification.featureTitle_ = this.featureTitle_;
                 notification.featureSubTitle_ = this.featureSubTitle_;
@@ -8559,8 +8559,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -8570,14 +8570,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -8589,12 +8589,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m121clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m120clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -8602,8 +8602,8 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m120clear() {
-                super.m155clear();
+            public Builder m119clear() {
+                super.m154clear();
                 this.title_ = "";
                 this.subTitle_ = "";
                 this.content_ = "";
@@ -8633,45 +8633,45 @@ public final class ClientSdkgate {
             }
 
             public Builder setAndroid(Android.Builder builder) {
-                C1523g3 c1523g3 = this.androidBuilder_;
-                if (c1523g3 == null) {
+                C1315g3 c1315g3 = this.androidBuilder_;
+                if (c1315g3 == null) {
                     this.android_ = builder.build();
                     onChanged();
                     return this;
                 }
-                c1523g3.f(builder.build());
+                c1315g3.f(builder.build());
                 return this;
             }
 
             public Builder setApns(APNS.Builder builder) {
-                C1523g3 c1523g3 = this.apnsBuilder_;
-                if (c1523g3 == null) {
+                C1315g3 c1315g3 = this.apnsBuilder_;
+                if (c1315g3 == null) {
                     this.apns_ = builder.build();
                     onChanged();
                     return this;
                 }
-                c1523g3.f(builder.build());
+                c1315g3.f(builder.build());
                 return this;
             }
 
             public Builder setSystemContent(SystemContent.Builder builder) {
-                C1523g3 c1523g3 = this.systemContentBuilder_;
-                if (c1523g3 == null) {
+                C1315g3 c1315g3 = this.systemContentBuilder_;
+                if (c1315g3 == null) {
                     this.systemContent_ = builder.build();
                     onChanged();
                     return this;
                 }
-                c1523g3.f(builder.build());
+                c1315g3.f(builder.build());
                 return this;
             }
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m125clone() {
-                return (Builder) super.m160clone();
+            public Builder m124clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof Notification) {
                     return mergeFrom((Notification) l10);
@@ -8720,7 +8720,7 @@ public final class ClientSdkgate {
                     this.featureContent_ = notification.featureContent_;
                     onChanged();
                 }
-                mergeUnknownFields(((AbstractC1492a2) notification).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) notification).unknownFields);
                 onChanged();
                 return this;
             }
@@ -8737,18 +8737,18 @@ public final class ClientSdkgate {
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 Notification notification = null;
                 try {
                     try {
-                        Notification notification2 = (Notification) Notification.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        Notification notification2 = (Notification) Notification.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (notification2 != null) {
                             mergeFrom(notification2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        Notification notification3 = (Notification) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        Notification notification3 = (Notification) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -8774,8 +8774,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(notification);
         }
 
-        public static Notification parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (Notification) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static Notification parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (Notification) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private Notification(N1 n4) {
@@ -8783,11 +8783,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static Notification parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (Notification) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static Notification parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (Notification) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static Notification parseFrom(byte[] bArr) throws C1552m2 {
+        public static Notification parseFrom(byte[] bArr) throws C1344m2 {
             return (Notification) PARSER.parseFrom(bArr);
         }
 
@@ -8801,8 +8801,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static Notification parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (Notification) PARSER.parseFrom(bArr, c1610z1);
+        public static Notification parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (Notification) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -8821,54 +8821,54 @@ public final class ClientSdkgate {
         }
 
         public static Notification parseFrom(InputStream inputStream) throws IOException {
-            return (Notification) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (Notification) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        public static Notification parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (Notification) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static Notification parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (Notification) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static Notification parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (Notification) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static Notification parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (Notification) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        public static Notification parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (Notification) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static Notification parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (Notification) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
 
-        private Notification(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private Notification(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             while (!z) {
                 try {
                     try {
-                        int iF = abstractC1578s.F();
+                        int iF = abstractC1370s.F();
                         switch (iF) {
                             case 0:
                                 break;
                             case 10:
-                                this.title_ = abstractC1578s.E();
+                                this.title_ = abstractC1370s.E();
                                 continue;
                             case 18:
-                                this.subTitle_ = abstractC1578s.E();
+                                this.subTitle_ = abstractC1370s.E();
                                 continue;
                             case 26:
-                                this.content_ = abstractC1578s.E();
+                                this.content_ = abstractC1370s.E();
                                 continue;
                             case 32:
-                                this.silent_ = abstractC1578s.l();
+                                this.silent_ = abstractC1370s.l();
                                 continue;
                             case 402:
                                 APNS apns = this.apns_;
                                 APNS.Builder builder = apns != null ? apns.toBuilder() : null;
-                                APNS apns2 = (APNS) abstractC1578s.v(APNS.parser(), c1610z1);
+                                APNS apns2 = (APNS) abstractC1370s.v(APNS.parser(), c1402z1);
                                 this.apns_ = apns2;
                                 if (builder != null) {
                                     builder.mergeFrom(apns2);
@@ -8880,7 +8880,7 @@ public final class ClientSdkgate {
                             case 410:
                                 Android android2 = this.android_;
                                 Android.Builder builder2 = android2 != null ? android2.toBuilder() : null;
-                                Android android3 = (Android) abstractC1578s.v(Android.parser(), c1610z1);
+                                Android android3 = (Android) abstractC1370s.v(Android.parser(), c1402z1);
                                 this.android_ = android3;
                                 if (builder2 != null) {
                                     builder2.mergeFrom(android3);
@@ -8892,7 +8892,7 @@ public final class ClientSdkgate {
                             case 642:
                                 SystemContent systemContent = this.systemContent_;
                                 SystemContent.Builder builder3 = systemContent != null ? systemContent.toBuilder() : null;
-                                SystemContent systemContent2 = (SystemContent) abstractC1578s.v(SystemContent.parser(), c1610z1);
+                                SystemContent systemContent2 = (SystemContent) abstractC1370s.v(SystemContent.parser(), c1402z1);
                                 this.systemContent_ = systemContent2;
                                 if (builder3 != null) {
                                     builder3.mergeFrom(systemContent2);
@@ -8902,28 +8902,28 @@ public final class ClientSdkgate {
                                 }
                                 break;
                             case 802:
-                                this.featureTitle_ = abstractC1578s.E();
+                                this.featureTitle_ = abstractC1370s.E();
                                 continue;
                             case 810:
-                                this.featureSubTitle_ = abstractC1578s.E();
+                                this.featureSubTitle_ = abstractC1370s.E();
                                 continue;
                             case 818:
-                                this.featureContent_ = abstractC1578s.E();
+                                this.featureContent_ = abstractC1370s.E();
                                 continue;
                             default:
-                                if (!parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                                if (!parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                     break;
                                 }
                                 break;
                         }
                         z = true;
-                    } catch (C1552m2 e5) {
-                        e5.f24933a = this;
+                    } catch (C1344m2 e5) {
+                        e5.f24166a = this;
                         throw e5;
                     } catch (IOException e8) {
-                        C1552m2 c1552m2 = new C1552m2(e8);
-                        c1552m2.f24933a = this;
-                        throw c1552m2;
+                        C1344m2 c1344m2 = new C1344m2(e8);
+                        c1344m2.f24166a = this;
+                        throw c1344m2;
                     }
                 } catch (Throwable th) {
                     this.unknownFields = w3VarA.build();
@@ -8936,7 +8936,7 @@ public final class ClientSdkgate {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface NotificationOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
@@ -8953,7 +8953,7 @@ public final class ClientSdkgate {
 
         String getContent();
 
-        AbstractC1559o getContentBytes();
+        AbstractC1351o getContentBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ L2 getDefaultInstanceForType();
@@ -8962,36 +8962,36 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         String getFeatureContent();
 
-        AbstractC1559o getFeatureContentBytes();
+        AbstractC1351o getFeatureContentBytes();
 
         String getFeatureSubTitle();
 
-        AbstractC1559o getFeatureSubTitleBytes();
+        AbstractC1351o getFeatureSubTitleBytes();
 
         String getFeatureTitle();
 
-        AbstractC1559o getFeatureTitleBytes();
+        AbstractC1351o getFeatureTitleBytes();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         boolean getSilent();
 
         String getSubTitle();
 
-        AbstractC1559o getSubTitleBytes();
+        AbstractC1351o getSubTitleBytes();
 
         SystemContent getSystemContent();
 
@@ -8999,7 +8999,7 @@ public final class ClientSdkgate {
 
         String getTitle();
 
-        AbstractC1559o getTitleBytes();
+        AbstractC1351o getTitleBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
@@ -9009,9 +9009,9 @@ public final class ClientSdkgate {
         boolean hasApns();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         boolean hasSystemContent();
 
@@ -9019,15 +9019,15 @@ public final class ClientSdkgate {
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class PreRegisterRequest extends AbstractC1492a2 implements PreRegisterRequestOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class PreRegisterRequest extends AbstractC1284a2 implements PreRegisterRequestOrBuilder {
         public static final int CHANNEL_FIELD_NUMBER = 3;
         public static final int CLIENT_KEY_FIELD_NUMBER = 2;
         private static final PreRegisterRequest DEFAULT_INSTANCE = new PreRegisterRequest();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.PreRegisterRequest.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.PreRegisterRequest.1
             @Override // com.google.protobuf.Y2
-            public PreRegisterRequest parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new PreRegisterRequest(abstractC1578s, c1610z1);
+            public PreRegisterRequest parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new PreRegisterRequest(abstractC1370s, c1402z1);
             }
         };
         public static final int PKG_FIELD_NUMBER = 4;
@@ -9043,7 +9043,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_PreRegisterRequest_descriptor;
         }
 
@@ -9052,18 +9052,18 @@ public final class ClientSdkgate {
         }
 
         public static PreRegisterRequest parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (PreRegisterRequest) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (PreRegisterRequest) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static PreRegisterRequest parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (PreRegisterRequest) PARSER.parseFrom(abstractC1559o);
+        public static PreRegisterRequest parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (PreRegisterRequest) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -9081,20 +9081,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.channel_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.channel_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.PreRegisterRequestOrBuilder
-        public AbstractC1559o getChannelBytes() {
+        public AbstractC1351o getChannelBytes() {
             Object obj = this.channel_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.channel_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.channel_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.PreRegisterRequestOrBuilder
@@ -9103,20 +9103,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.clientKey_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.clientKey_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.PreRegisterRequestOrBuilder
-        public AbstractC1559o getClientKeyBytes() {
+        public AbstractC1351o getClientKeyBytes() {
             Object obj = this.clientKey_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.clientKey_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.clientKey_ = c1346nH;
+            return c1346nH;
         }
 
         public Y2 getParserForType() {
@@ -9129,20 +9129,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.pkg_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.pkg_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.PreRegisterRequestOrBuilder
-        public AbstractC1559o getPkgBytes() {
+        public AbstractC1351o getPkgBytes() {
             Object obj = this.pkg_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.pkg_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.pkg_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.PreRegisterRequestOrBuilder
@@ -9151,37 +9151,37 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.productId_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.productId_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.PreRegisterRequestOrBuilder
-        public AbstractC1559o getProductIdBytes() {
+        public AbstractC1351o getProductIdBytes() {
             Object obj = this.productId_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.productId_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.productId_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
-            int iComputeStringSize = !getProductIdBytes().isEmpty() ? AbstractC1492a2.computeStringSize(1, this.productId_) : 0;
+            int iComputeStringSize = !getProductIdBytes().isEmpty() ? AbstractC1284a2.computeStringSize(1, this.productId_) : 0;
             if (!getClientKeyBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(2, this.clientKey_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(2, this.clientKey_);
             }
             if (!getChannelBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(3, this.channel_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(3, this.channel_);
             }
             if (!getPkgBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(4, this.pkg_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(4, this.pkg_);
             }
             int serializedSize = this.unknownFields.getSerializedSize() + iComputeStringSize;
             this.memoizedSize = serializedSize;
@@ -9193,18 +9193,18 @@ public final class ClientSdkgate {
             return this.unknownFields;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
             int iHashCode = this.unknownFields.hashCode() + ((getPkg().hashCode() + ((((getChannel().hashCode() + ((((getClientKey().hashCode() + ((((getProductId().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 37) + 3) * 53)) * 37) + 4) * 53)) * 29);
             this.memoizedHashCode = iHashCode;
             return iHashCode;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_PreRegisterRequest_fieldAccessorTable;
             y6.c(PreRegisterRequest.class, Builder.class);
@@ -9225,23 +9225,23 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
             if (!getProductIdBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 1, this.productId_);
+                AbstractC1284a2.writeString(abstractC1388w, 1, this.productId_);
             }
             if (!getClientKeyBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 2, this.clientKey_);
+                AbstractC1284a2.writeString(abstractC1388w, 2, this.clientKey_);
             }
             if (!getChannelBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 3, this.channel_);
+                AbstractC1284a2.writeString(abstractC1388w, 3, this.channel_);
             }
             if (!getPkgBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 4, this.pkg_);
+                AbstractC1284a2.writeString(abstractC1388w, 4, this.pkg_);
             }
-            this.unknownFields.writeTo(abstractC1596w);
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements PreRegisterRequestOrBuilder {
             private Object channel_;
             private Object clientKey_;
@@ -9257,12 +9257,12 @@ public final class ClientSdkgate {
                 maybeForceBuilderInitialization();
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_PreRegisterRequest_descriptor;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             public Builder clearChannel() {
@@ -9295,20 +9295,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.channel_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.channel_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.PreRegisterRequestOrBuilder
-            public AbstractC1559o getChannelBytes() {
+            public AbstractC1351o getChannelBytes() {
                 Object obj = this.channel_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.channel_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.channel_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.PreRegisterRequestOrBuilder
@@ -9317,24 +9317,24 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.clientKey_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.clientKey_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.PreRegisterRequestOrBuilder
-            public AbstractC1559o getClientKeyBytes() {
+            public AbstractC1351o getClientKeyBytes() {
                 Object obj = this.clientKey_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.clientKey_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.clientKey_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_PreRegisterRequest_descriptor;
             }
 
@@ -9344,20 +9344,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.pkg_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.pkg_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.PreRegisterRequestOrBuilder
-            public AbstractC1559o getPkgBytes() {
+            public AbstractC1351o getPkgBytes() {
                 Object obj = this.pkg_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.pkg_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.pkg_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.PreRegisterRequestOrBuilder
@@ -9366,20 +9366,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.productId_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.productId_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.PreRegisterRequestOrBuilder
-            public AbstractC1559o getProductIdBytes() {
+            public AbstractC1351o getProductIdBytes() {
                 Object obj = this.productId_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.productId_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.productId_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.N1
@@ -9401,10 +9401,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setChannelBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.channel_ = abstractC1559o;
+            public Builder setChannelBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.channel_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -9416,10 +9416,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setClientKeyBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.clientKey_ = abstractC1559o;
+            public Builder setClientKeyBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.clientKey_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -9431,10 +9431,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setPkgBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.pkg_ = abstractC1559o;
+            public Builder setPkgBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.pkg_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -9446,17 +9446,17 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setProductIdBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.productId_ = abstractC1559o;
+            public Builder setProductIdBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.productId_ = abstractC1351o;
                 onChanged();
                 return this;
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -9466,7 +9466,7 @@ public final class ClientSdkgate {
                 if (preRegisterRequestBuildPartial.isInitialized()) {
                     return preRegisterRequestBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) preRegisterRequestBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) preRegisterRequestBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
@@ -9481,8 +9481,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -9492,14 +9492,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -9511,12 +9511,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m128clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m127clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -9524,8 +9524,8 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m127clear() {
-                super.m155clear();
+            public Builder m126clear() {
+                super.m154clear();
                 this.productId_ = "";
                 this.clientKey_ = "";
                 this.channel_ = "";
@@ -9535,11 +9535,11 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m132clone() {
-                return (Builder) super.m160clone();
+            public Builder m131clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof PreRegisterRequest) {
                     return mergeFrom((PreRegisterRequest) l10);
@@ -9577,24 +9577,24 @@ public final class ClientSdkgate {
                     this.pkg_ = preRegisterRequest.pkg_;
                     onChanged();
                 }
-                mergeUnknownFields(((AbstractC1492a2) preRegisterRequest).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) preRegisterRequest).unknownFields);
                 onChanged();
                 return this;
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 PreRegisterRequest preRegisterRequest = null;
                 try {
                     try {
-                        PreRegisterRequest preRegisterRequest2 = (PreRegisterRequest) PreRegisterRequest.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        PreRegisterRequest preRegisterRequest2 = (PreRegisterRequest) PreRegisterRequest.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (preRegisterRequest2 != null) {
                             mergeFrom(preRegisterRequest2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        PreRegisterRequest preRegisterRequest3 = (PreRegisterRequest) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        PreRegisterRequest preRegisterRequest3 = (PreRegisterRequest) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -9620,8 +9620,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(preRegisterRequest);
         }
 
-        public static PreRegisterRequest parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (PreRegisterRequest) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static PreRegisterRequest parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (PreRegisterRequest) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private PreRegisterRequest(N1 n4) {
@@ -9629,11 +9629,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static PreRegisterRequest parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (PreRegisterRequest) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static PreRegisterRequest parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (PreRegisterRequest) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static PreRegisterRequest parseFrom(byte[] bArr) throws C1552m2 {
+        public static PreRegisterRequest parseFrom(byte[] bArr) throws C1344m2 {
             return (PreRegisterRequest) PARSER.parseFrom(bArr);
         }
 
@@ -9647,8 +9647,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static PreRegisterRequest parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (PreRegisterRequest) PARSER.parseFrom(bArr, c1610z1);
+        public static PreRegisterRequest parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (PreRegisterRequest) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -9665,54 +9665,54 @@ public final class ClientSdkgate {
         }
 
         public static PreRegisterRequest parseFrom(InputStream inputStream) throws IOException {
-            return (PreRegisterRequest) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (PreRegisterRequest) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        public static PreRegisterRequest parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (PreRegisterRequest) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static PreRegisterRequest parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (PreRegisterRequest) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static PreRegisterRequest parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (PreRegisterRequest) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static PreRegisterRequest parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (PreRegisterRequest) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        private PreRegisterRequest(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private PreRegisterRequest(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             while (!z) {
                 try {
                     try {
                         try {
-                            int iF = abstractC1578s.F();
+                            int iF = abstractC1370s.F();
                             if (iF != 0) {
                                 if (iF == 10) {
-                                    this.productId_ = abstractC1578s.E();
+                                    this.productId_ = abstractC1370s.E();
                                 } else if (iF == 18) {
-                                    this.clientKey_ = abstractC1578s.E();
+                                    this.clientKey_ = abstractC1370s.E();
                                 } else if (iF == 26) {
-                                    this.channel_ = abstractC1578s.E();
+                                    this.channel_ = abstractC1370s.E();
                                 } else if (iF != 34) {
-                                    if (!parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                                    if (!parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                     }
                                 } else {
-                                    this.pkg_ = abstractC1578s.E();
+                                    this.pkg_ = abstractC1370s.E();
                                 }
                             }
                             z = true;
                         } catch (IOException e5) {
-                            C1552m2 c1552m2 = new C1552m2(e5);
-                            c1552m2.f24933a = this;
-                            throw c1552m2;
+                            C1344m2 c1344m2 = new C1344m2(e5);
+                            c1344m2.f24166a = this;
+                            throw c1344m2;
                         }
-                    } catch (C1552m2 e8) {
-                        e8.f24933a = this;
+                    } catch (C1344m2 e8) {
+                        e8.f24166a = this;
                         throw e8;
                     }
                 } catch (Throwable th) {
@@ -9725,12 +9725,12 @@ public final class ClientSdkgate {
             makeExtensionsImmutable();
         }
 
-        public static PreRegisterRequest parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (PreRegisterRequest) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static PreRegisterRequest parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (PreRegisterRequest) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface PreRegisterRequestOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
@@ -9739,11 +9739,11 @@ public final class ClientSdkgate {
 
         String getChannel();
 
-        AbstractC1559o getChannelBytes();
+        AbstractC1351o getChannelBytes();
 
         String getClientKey();
 
-        AbstractC1559o getClientKeyBytes();
+        AbstractC1351o getClientKeyBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ L2 getDefaultInstanceForType();
@@ -9752,47 +9752,47 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
         String getPkg();
 
-        AbstractC1559o getPkgBytes();
+        AbstractC1351o getPkgBytes();
 
         String getProductId();
 
-        AbstractC1559o getProductIdBytes();
+        AbstractC1351o getProductIdBytes();
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class PreRegisterResponse extends AbstractC1492a2 implements PreRegisterResponseOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class PreRegisterResponse extends AbstractC1284a2 implements PreRegisterResponseOrBuilder {
         public static final int AUTH_FIELD_NUMBER = 1;
         private static final PreRegisterResponse DEFAULT_INSTANCE = new PreRegisterResponse();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.PreRegisterResponse.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.PreRegisterResponse.1
             @Override // com.google.protobuf.Y2
-            public PreRegisterResponse parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new PreRegisterResponse(abstractC1578s, c1610z1);
+            public PreRegisterResponse parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new PreRegisterResponse(abstractC1370s, c1402z1);
             }
         };
         private static final long serialVersionUID = 0;
@@ -9803,7 +9803,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_PreRegisterResponse_descriptor;
         }
 
@@ -9812,18 +9812,18 @@ public final class ClientSdkgate {
         }
 
         public static PreRegisterResponse parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (PreRegisterResponse) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (PreRegisterResponse) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static PreRegisterResponse parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (PreRegisterResponse) PARSER.parseFrom(abstractC1559o);
+        public static PreRegisterResponse parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (PreRegisterResponse) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -9841,20 +9841,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.auth_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.auth_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.PreRegisterResponseOrBuilder
-        public AbstractC1559o getAuthBytes() {
+        public AbstractC1351o getAuthBytes() {
             Object obj = this.auth_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.auth_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.auth_ = c1346nH;
+            return c1346nH;
         }
 
         public Y2 getParserForType() {
@@ -9863,11 +9863,11 @@ public final class ClientSdkgate {
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
-            int serializedSize = this.unknownFields.getSerializedSize() + (!getAuthBytes().isEmpty() ? AbstractC1492a2.computeStringSize(1, this.auth_) : 0);
+            int serializedSize = this.unknownFields.getSerializedSize() + (!getAuthBytes().isEmpty() ? AbstractC1284a2.computeStringSize(1, this.auth_) : 0);
             this.memoizedSize = serializedSize;
             return serializedSize;
         }
@@ -9877,18 +9877,18 @@ public final class ClientSdkgate {
             return this.unknownFields;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
             int iHashCode = this.unknownFields.hashCode() + ((getAuth().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 29);
             this.memoizedHashCode = iHashCode;
             return iHashCode;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_PreRegisterResponse_fieldAccessorTable;
             y6.c(PreRegisterResponse.class, Builder.class);
@@ -9909,14 +9909,14 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
             if (!getAuthBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 1, this.auth_);
+                AbstractC1284a2.writeString(abstractC1388w, 1, this.auth_);
             }
-            this.unknownFields.writeTo(abstractC1596w);
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements PreRegisterResponseOrBuilder {
             private Object auth_;
 
@@ -9926,12 +9926,12 @@ public final class ClientSdkgate {
                 maybeForceBuilderInitialization();
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_PreRegisterResponse_descriptor;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             public Builder clearAuth() {
@@ -9946,24 +9946,24 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.auth_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.auth_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.PreRegisterResponseOrBuilder
-            public AbstractC1559o getAuthBytes() {
+            public AbstractC1351o getAuthBytes() {
                 Object obj = this.auth_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.auth_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.auth_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_PreRegisterResponse_descriptor;
             }
 
@@ -9986,17 +9986,17 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setAuthBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.auth_ = abstractC1559o;
+            public Builder setAuthBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.auth_ = abstractC1351o;
                 onChanged();
                 return this;
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -10006,7 +10006,7 @@ public final class ClientSdkgate {
                 if (preRegisterResponseBuildPartial.isInitialized()) {
                     return preRegisterResponseBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) preRegisterResponseBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) preRegisterResponseBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
@@ -10018,8 +10018,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -10029,14 +10029,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -10048,12 +10048,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m135clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m134clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -10061,8 +10061,8 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m134clear() {
-                super.m155clear();
+            public Builder m133clear() {
+                super.m154clear();
                 this.auth_ = "";
                 return this;
             }
@@ -10075,11 +10075,11 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m139clone() {
-                return (Builder) super.m160clone();
+            public Builder m138clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof PreRegisterResponse) {
                     return mergeFrom((PreRegisterResponse) l10);
@@ -10096,24 +10096,24 @@ public final class ClientSdkgate {
                     this.auth_ = preRegisterResponse.auth_;
                     onChanged();
                 }
-                mergeUnknownFields(((AbstractC1492a2) preRegisterResponse).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) preRegisterResponse).unknownFields);
                 onChanged();
                 return this;
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 PreRegisterResponse preRegisterResponse = null;
                 try {
                     try {
-                        PreRegisterResponse preRegisterResponse2 = (PreRegisterResponse) PreRegisterResponse.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        PreRegisterResponse preRegisterResponse2 = (PreRegisterResponse) PreRegisterResponse.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (preRegisterResponse2 != null) {
                             mergeFrom(preRegisterResponse2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        PreRegisterResponse preRegisterResponse3 = (PreRegisterResponse) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        PreRegisterResponse preRegisterResponse3 = (PreRegisterResponse) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -10139,8 +10139,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(preRegisterResponse);
         }
 
-        public static PreRegisterResponse parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (PreRegisterResponse) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static PreRegisterResponse parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (PreRegisterResponse) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private PreRegisterResponse(N1 n4) {
@@ -10148,11 +10148,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static PreRegisterResponse parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (PreRegisterResponse) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static PreRegisterResponse parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (PreRegisterResponse) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static PreRegisterResponse parseFrom(byte[] bArr) throws C1552m2 {
+        public static PreRegisterResponse parseFrom(byte[] bArr) throws C1344m2 {
             return (PreRegisterResponse) PARSER.parseFrom(bArr);
         }
 
@@ -10166,8 +10166,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static PreRegisterResponse parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (PreRegisterResponse) PARSER.parseFrom(bArr, c1610z1);
+        public static PreRegisterResponse parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (PreRegisterResponse) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -10181,44 +10181,44 @@ public final class ClientSdkgate {
         }
 
         public static PreRegisterResponse parseFrom(InputStream inputStream) throws IOException {
-            return (PreRegisterResponse) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (PreRegisterResponse) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        public static PreRegisterResponse parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (PreRegisterResponse) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static PreRegisterResponse parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (PreRegisterResponse) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        private PreRegisterResponse(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private PreRegisterResponse(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             while (!z) {
                 try {
                     try {
                         try {
-                            int iF = abstractC1578s.F();
+                            int iF = abstractC1370s.F();
                             if (iF != 0) {
                                 if (iF != 10) {
-                                    if (!parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                                    if (!parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                     }
                                 } else {
-                                    this.auth_ = abstractC1578s.E();
+                                    this.auth_ = abstractC1370s.E();
                                 }
                             }
                             z = true;
                         } catch (IOException e5) {
-                            C1552m2 c1552m2 = new C1552m2(e5);
-                            c1552m2.f24933a = this;
-                            throw c1552m2;
+                            C1344m2 c1344m2 = new C1344m2(e5);
+                            c1344m2.f24166a = this;
+                            throw c1344m2;
                         }
-                    } catch (C1552m2 e8) {
-                        e8.f24933a = this;
+                    } catch (C1344m2 e8) {
+                        e8.f24166a = this;
                         throw e8;
                     }
                 } catch (Throwable th) {
@@ -10231,16 +10231,16 @@ public final class ClientSdkgate {
             makeExtensionsImmutable();
         }
 
-        public static PreRegisterResponse parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (PreRegisterResponse) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static PreRegisterResponse parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (PreRegisterResponse) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        public static PreRegisterResponse parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (PreRegisterResponse) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static PreRegisterResponse parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (PreRegisterResponse) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface PreRegisterResponseOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
@@ -10249,7 +10249,7 @@ public final class ClientSdkgate {
 
         String getAuth();
 
-        AbstractC1559o getAuthBytes();
+        AbstractC1351o getAuthBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ L2 getDefaultInstanceForType();
@@ -10258,33 +10258,33 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class RegisterRequest extends AbstractC1492a2 implements RegisterRequestOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class RegisterRequest extends AbstractC1284a2 implements RegisterRequestOrBuilder {
         public static final int APNS_PRODUCTION_FIELD_NUMBER = 50;
         public static final int APP_VERSION_FIELD_NUMBER = 11;
         public static final int AUTH_FIELD_NUMBER = 1;
@@ -10314,10 +10314,10 @@ public final class ClientSdkgate {
         private volatile Object systemVersion_;
         private volatile Object timeZone_;
         private static final RegisterRequest DEFAULT_INSTANCE = new RegisterRequest();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.RegisterRequest.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.RegisterRequest.1
             @Override // com.google.protobuf.Y2
-            public RegisterRequest parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new RegisterRequest(abstractC1578s, c1610z1);
+            public RegisterRequest parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new RegisterRequest(abstractC1370s, c1402z1);
             }
         };
 
@@ -10325,7 +10325,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_RegisterRequest_descriptor;
         }
 
@@ -10334,18 +10334,18 @@ public final class ClientSdkgate {
         }
 
         public static RegisterRequest parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (RegisterRequest) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (RegisterRequest) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static RegisterRequest parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (RegisterRequest) PARSER.parseFrom(abstractC1559o);
+        public static RegisterRequest parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (RegisterRequest) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -10368,20 +10368,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.appVersion_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.appVersion_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-        public AbstractC1559o getAppVersionBytes() {
+        public AbstractC1351o getAppVersionBytes() {
             Object obj = this.appVersion_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.appVersion_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.appVersion_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -10390,20 +10390,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.auth_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.auth_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-        public AbstractC1559o getAuthBytes() {
+        public AbstractC1351o getAuthBytes() {
             Object obj = this.auth_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.auth_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.auth_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -10412,20 +10412,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.channel_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.channel_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-        public AbstractC1559o getChannelBytes() {
+        public AbstractC1351o getChannelBytes() {
             Object obj = this.channel_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.channel_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.channel_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -10434,20 +10434,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.deviceBrand_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.deviceBrand_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-        public AbstractC1559o getDeviceBrandBytes() {
+        public AbstractC1351o getDeviceBrandBytes() {
             Object obj = this.deviceBrand_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.deviceBrand_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.deviceBrand_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -10456,20 +10456,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.deviceModel_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.deviceModel_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-        public AbstractC1559o getDeviceModelBytes() {
+        public AbstractC1351o getDeviceModelBytes() {
             Object obj = this.deviceModel_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.deviceModel_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.deviceModel_ = c1346nH;
+            return c1346nH;
         }
 
         public Y2 getParserForType() {
@@ -10487,20 +10487,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.pkg_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.pkg_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-        public AbstractC1559o getPkgBytes() {
+        public AbstractC1351o getPkgBytes() {
             Object obj = this.pkg_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.pkg_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.pkg_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -10509,20 +10509,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.productId_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.productId_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-        public AbstractC1559o getProductIdBytes() {
+        public AbstractC1351o getProductIdBytes() {
             Object obj = this.productId_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.productId_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.productId_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -10531,20 +10531,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.regid_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.regid_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-        public AbstractC1559o getRegidBytes() {
+        public AbstractC1351o getRegidBytes() {
             Object obj = this.regid_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.regid_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.regid_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -10553,64 +10553,64 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.sdkVersion_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.sdkVersion_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-        public AbstractC1559o getSdkVersionBytes() {
+        public AbstractC1351o getSdkVersionBytes() {
             Object obj = this.sdkVersion_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.sdkVersion_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.sdkVersion_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
-            int iComputeStringSize = !getAuthBytes().isEmpty() ? AbstractC1492a2.computeStringSize(1, this.auth_) : 0;
+            int iComputeStringSize = !getAuthBytes().isEmpty() ? AbstractC1284a2.computeStringSize(1, this.auth_) : 0;
             if (!getChannelBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(2, this.channel_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(2, this.channel_);
             }
             if (!getPkgBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(3, this.pkg_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(3, this.pkg_);
             }
             if (!getRegidBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(4, this.regid_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(4, this.regid_);
             }
             if (this.permitNotice_) {
-                iComputeStringSize += AbstractC1596w.r(10);
+                iComputeStringSize += AbstractC1388w.r(10);
             }
             if (!getAppVersionBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(11, this.appVersion_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(11, this.appVersion_);
             }
             if (!getSdkVersionBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(12, this.sdkVersion_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(12, this.sdkVersion_);
             }
             if (!getSystemVersionBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(13, this.systemVersion_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(13, this.systemVersion_);
             }
             if (!getTimeZoneBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(14, this.timeZone_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(14, this.timeZone_);
             }
             if (!getDeviceBrandBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(15, this.deviceBrand_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(15, this.deviceBrand_);
             }
             if (!getDeviceModelBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(16, this.deviceModel_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(16, this.deviceModel_);
             }
             if (this.apnsProduction_) {
-                iComputeStringSize += AbstractC1596w.r(50);
+                iComputeStringSize += AbstractC1388w.r(50);
             }
             if (!getProductIdBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(100, this.productId_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(100, this.productId_);
             }
             int serializedSize = this.unknownFields.getSerializedSize() + iComputeStringSize;
             this.memoizedSize = serializedSize;
@@ -10623,20 +10623,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.systemVersion_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.systemVersion_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-        public AbstractC1559o getSystemVersionBytes() {
+        public AbstractC1351o getSystemVersionBytes() {
             Object obj = this.systemVersion_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.systemVersion_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.systemVersion_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -10645,20 +10645,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.timeZone_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.timeZone_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-        public AbstractC1559o getTimeZoneBytes() {
+        public AbstractC1351o getTimeZoneBytes() {
             Object obj = this.timeZone_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.timeZone_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.timeZone_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.google.protobuf.Q2
@@ -10666,18 +10666,18 @@ public final class ClientSdkgate {
             return this.unknownFields;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
-            int iHashCode = this.unknownFields.hashCode() + ((getProductId().hashCode() + ((((AbstractC1542k2.b(getApnsProduction()) + ((((getDeviceModel().hashCode() + ((((getDeviceBrand().hashCode() + ((((getTimeZone().hashCode() + ((((getSystemVersion().hashCode() + ((((getSdkVersion().hashCode() + ((((getAppVersion().hashCode() + ((((AbstractC1542k2.b(getPermitNotice()) + ((((getRegid().hashCode() + ((((getPkg().hashCode() + ((((getChannel().hashCode() + ((((getAuth().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 37) + 3) * 53)) * 37) + 4) * 53)) * 37) + 10) * 53)) * 37) + 11) * 53)) * 37) + 12) * 53)) * 37) + 13) * 53)) * 37) + 14) * 53)) * 37) + 15) * 53)) * 37) + 16) * 53)) * 37) + 50) * 53)) * 37) + 100) * 53)) * 29);
+            int iHashCode = this.unknownFields.hashCode() + ((getProductId().hashCode() + ((((AbstractC1334k2.b(getApnsProduction()) + ((((getDeviceModel().hashCode() + ((((getDeviceBrand().hashCode() + ((((getTimeZone().hashCode() + ((((getSystemVersion().hashCode() + ((((getSdkVersion().hashCode() + ((((getAppVersion().hashCode() + ((((AbstractC1334k2.b(getPermitNotice()) + ((((getRegid().hashCode() + ((((getPkg().hashCode() + ((((getChannel().hashCode() + ((((getAuth().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 37) + 3) * 53)) * 37) + 4) * 53)) * 37) + 10) * 53)) * 37) + 11) * 53)) * 37) + 12) * 53)) * 37) + 13) * 53)) * 37) + 14) * 53)) * 37) + 15) * 53)) * 37) + 16) * 53)) * 37) + 50) * 53)) * 37) + 100) * 53)) * 29);
             this.memoizedHashCode = iHashCode;
             return iHashCode;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_RegisterRequest_fieldAccessorTable;
             y6.c(RegisterRequest.class, Builder.class);
@@ -10698,52 +10698,52 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
             if (!getAuthBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 1, this.auth_);
+                AbstractC1284a2.writeString(abstractC1388w, 1, this.auth_);
             }
             if (!getChannelBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 2, this.channel_);
+                AbstractC1284a2.writeString(abstractC1388w, 2, this.channel_);
             }
             if (!getPkgBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 3, this.pkg_);
+                AbstractC1284a2.writeString(abstractC1388w, 3, this.pkg_);
             }
             if (!getRegidBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 4, this.regid_);
+                AbstractC1284a2.writeString(abstractC1388w, 4, this.regid_);
             }
             boolean z = this.permitNotice_;
             if (z) {
-                abstractC1596w.K(10, z);
+                abstractC1388w.K(10, z);
             }
             if (!getAppVersionBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 11, this.appVersion_);
+                AbstractC1284a2.writeString(abstractC1388w, 11, this.appVersion_);
             }
             if (!getSdkVersionBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 12, this.sdkVersion_);
+                AbstractC1284a2.writeString(abstractC1388w, 12, this.sdkVersion_);
             }
             if (!getSystemVersionBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 13, this.systemVersion_);
+                AbstractC1284a2.writeString(abstractC1388w, 13, this.systemVersion_);
             }
             if (!getTimeZoneBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 14, this.timeZone_);
+                AbstractC1284a2.writeString(abstractC1388w, 14, this.timeZone_);
             }
             if (!getDeviceBrandBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 15, this.deviceBrand_);
+                AbstractC1284a2.writeString(abstractC1388w, 15, this.deviceBrand_);
             }
             if (!getDeviceModelBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 16, this.deviceModel_);
+                AbstractC1284a2.writeString(abstractC1388w, 16, this.deviceModel_);
             }
             boolean z2 = this.apnsProduction_;
             if (z2) {
-                abstractC1596w.K(50, z2);
+                abstractC1388w.K(50, z2);
             }
             if (!getProductIdBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 100, this.productId_);
+                AbstractC1284a2.writeString(abstractC1388w, 100, this.productId_);
             }
-            this.unknownFields.writeTo(abstractC1596w);
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements RegisterRequestOrBuilder {
             private boolean apnsProduction_;
             private Object appVersion_;
@@ -10775,12 +10775,12 @@ public final class ClientSdkgate {
                 maybeForceBuilderInitialization();
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_RegisterRequest_descriptor;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             public Builder clearApnsProduction() {
@@ -10872,20 +10872,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.appVersion_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.appVersion_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-            public AbstractC1559o getAppVersionBytes() {
+            public AbstractC1351o getAppVersionBytes() {
                 Object obj = this.appVersion_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.appVersion_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.appVersion_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -10894,20 +10894,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.auth_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.auth_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-            public AbstractC1559o getAuthBytes() {
+            public AbstractC1351o getAuthBytes() {
                 Object obj = this.auth_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.auth_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.auth_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -10916,24 +10916,24 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.channel_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.channel_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-            public AbstractC1559o getChannelBytes() {
+            public AbstractC1351o getChannelBytes() {
                 Object obj = this.channel_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.channel_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.channel_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_RegisterRequest_descriptor;
             }
 
@@ -10943,20 +10943,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.deviceBrand_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.deviceBrand_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-            public AbstractC1559o getDeviceBrandBytes() {
+            public AbstractC1351o getDeviceBrandBytes() {
                 Object obj = this.deviceBrand_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.deviceBrand_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.deviceBrand_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -10965,20 +10965,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.deviceModel_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.deviceModel_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-            public AbstractC1559o getDeviceModelBytes() {
+            public AbstractC1351o getDeviceModelBytes() {
                 Object obj = this.deviceModel_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.deviceModel_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.deviceModel_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -10992,20 +10992,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.pkg_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.pkg_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-            public AbstractC1559o getPkgBytes() {
+            public AbstractC1351o getPkgBytes() {
                 Object obj = this.pkg_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.pkg_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.pkg_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -11014,20 +11014,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.productId_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.productId_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-            public AbstractC1559o getProductIdBytes() {
+            public AbstractC1351o getProductIdBytes() {
                 Object obj = this.productId_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.productId_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.productId_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -11036,20 +11036,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.regid_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.regid_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-            public AbstractC1559o getRegidBytes() {
+            public AbstractC1351o getRegidBytes() {
                 Object obj = this.regid_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.regid_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.regid_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -11058,20 +11058,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.sdkVersion_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.sdkVersion_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-            public AbstractC1559o getSdkVersionBytes() {
+            public AbstractC1351o getSdkVersionBytes() {
                 Object obj = this.sdkVersion_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.sdkVersion_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.sdkVersion_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -11080,20 +11080,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.systemVersion_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.systemVersion_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-            public AbstractC1559o getSystemVersionBytes() {
+            public AbstractC1351o getSystemVersionBytes() {
                 Object obj = this.systemVersion_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.systemVersion_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.systemVersion_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
@@ -11102,20 +11102,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.timeZone_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.timeZone_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterRequestOrBuilder
-            public AbstractC1559o getTimeZoneBytes() {
+            public AbstractC1351o getTimeZoneBytes() {
                 Object obj = this.timeZone_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.timeZone_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.timeZone_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.N1
@@ -11143,10 +11143,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setAppVersionBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.appVersion_ = abstractC1559o;
+            public Builder setAppVersionBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.appVersion_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -11158,10 +11158,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setAuthBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.auth_ = abstractC1559o;
+            public Builder setAuthBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.auth_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -11173,10 +11173,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setChannelBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.channel_ = abstractC1559o;
+            public Builder setChannelBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.channel_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -11188,10 +11188,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setDeviceBrandBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.deviceBrand_ = abstractC1559o;
+            public Builder setDeviceBrandBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.deviceBrand_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -11203,10 +11203,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setDeviceModelBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.deviceModel_ = abstractC1559o;
+            public Builder setDeviceModelBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.deviceModel_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -11224,10 +11224,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setPkgBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.pkg_ = abstractC1559o;
+            public Builder setPkgBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.pkg_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -11239,10 +11239,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setProductIdBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.productId_ = abstractC1559o;
+            public Builder setProductIdBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.productId_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -11254,10 +11254,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setRegidBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.regid_ = abstractC1559o;
+            public Builder setRegidBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.regid_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -11269,10 +11269,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setSdkVersionBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.sdkVersion_ = abstractC1559o;
+            public Builder setSdkVersionBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.sdkVersion_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -11284,10 +11284,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setSystemVersionBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.systemVersion_ = abstractC1559o;
+            public Builder setSystemVersionBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.systemVersion_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -11299,17 +11299,17 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setTimeZoneBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.timeZone_ = abstractC1559o;
+            public Builder setTimeZoneBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.timeZone_ = abstractC1351o;
                 onChanged();
                 return this;
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -11319,7 +11319,7 @@ public final class ClientSdkgate {
                 if (registerRequestBuildPartial.isInitialized()) {
                     return registerRequestBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) registerRequestBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) registerRequestBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
@@ -11343,8 +11343,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -11354,14 +11354,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -11373,12 +11373,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m142clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m141clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -11386,8 +11386,8 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m141clear() {
-                super.m155clear();
+            public Builder m140clear() {
+                super.m154clear();
                 this.auth_ = "";
                 this.channel_ = "";
                 this.pkg_ = "";
@@ -11406,11 +11406,11 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m146clone() {
-                return (Builder) super.m160clone();
+            public Builder m145clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof RegisterRequest) {
                     return mergeFrom((RegisterRequest) l10);
@@ -11473,7 +11473,7 @@ public final class ClientSdkgate {
                     this.productId_ = registerRequest.productId_;
                     onChanged();
                 }
-                mergeUnknownFields(((AbstractC1492a2) registerRequest).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) registerRequest).unknownFields);
                 onChanged();
                 return this;
             }
@@ -11495,18 +11495,18 @@ public final class ClientSdkgate {
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 RegisterRequest registerRequest = null;
                 try {
                     try {
-                        RegisterRequest registerRequest2 = (RegisterRequest) RegisterRequest.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        RegisterRequest registerRequest2 = (RegisterRequest) RegisterRequest.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (registerRequest2 != null) {
                             mergeFrom(registerRequest2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        RegisterRequest registerRequest3 = (RegisterRequest) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        RegisterRequest registerRequest3 = (RegisterRequest) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -11532,8 +11532,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(registerRequest);
         }
 
-        public static RegisterRequest parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (RegisterRequest) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static RegisterRequest parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (RegisterRequest) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private RegisterRequest(N1 n4) {
@@ -11541,11 +11541,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static RegisterRequest parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (RegisterRequest) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static RegisterRequest parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (RegisterRequest) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static RegisterRequest parseFrom(byte[] bArr) throws C1552m2 {
+        public static RegisterRequest parseFrom(byte[] bArr) throws C1344m2 {
             return (RegisterRequest) PARSER.parseFrom(bArr);
         }
 
@@ -11559,8 +11559,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static RegisterRequest parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (RegisterRequest) PARSER.parseFrom(bArr, c1610z1);
+        public static RegisterRequest parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (RegisterRequest) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -11584,91 +11584,91 @@ public final class ClientSdkgate {
         }
 
         public static RegisterRequest parseFrom(InputStream inputStream) throws IOException {
-            return (RegisterRequest) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (RegisterRequest) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        public static RegisterRequest parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (RegisterRequest) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static RegisterRequest parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (RegisterRequest) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static RegisterRequest parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (RegisterRequest) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static RegisterRequest parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (RegisterRequest) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        public static RegisterRequest parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (RegisterRequest) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static RegisterRequest parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (RegisterRequest) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
 
-        private RegisterRequest(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private RegisterRequest(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             while (!z) {
                 try {
                     try {
-                        int iF = abstractC1578s.F();
+                        int iF = abstractC1370s.F();
                         switch (iF) {
                             case 0:
                                 break;
                             case 10:
-                                this.auth_ = abstractC1578s.E();
+                                this.auth_ = abstractC1370s.E();
                                 continue;
                             case 18:
-                                this.channel_ = abstractC1578s.E();
+                                this.channel_ = abstractC1370s.E();
                                 continue;
                             case 26:
-                                this.pkg_ = abstractC1578s.E();
+                                this.pkg_ = abstractC1370s.E();
                                 continue;
                             case 34:
-                                this.regid_ = abstractC1578s.E();
+                                this.regid_ = abstractC1370s.E();
                                 continue;
                             case Notification.SYSTEM_CONTENT_FIELD_NUMBER /* 80 */:
-                                this.permitNotice_ = abstractC1578s.l();
+                                this.permitNotice_ = abstractC1370s.l();
                                 continue;
                             case 90:
-                                this.appVersion_ = abstractC1578s.E();
+                                this.appVersion_ = abstractC1370s.E();
                                 continue;
                             case 98:
-                                this.sdkVersion_ = abstractC1578s.E();
+                                this.sdkVersion_ = abstractC1370s.E();
                                 continue;
                             case 106:
-                                this.systemVersion_ = abstractC1578s.E();
+                                this.systemVersion_ = abstractC1370s.E();
                                 continue;
                             case ConstProp.NT_SHARE_TYPE_LINE /* 114 */:
-                                this.timeZone_ = abstractC1578s.E();
+                                this.timeZone_ = abstractC1370s.E();
                                 continue;
                             case 122:
-                                this.deviceBrand_ = abstractC1578s.E();
+                                this.deviceBrand_ = abstractC1370s.E();
                                 continue;
                             case OnLoginDoneListener.UNISDK_BIND_OK /* 130 */:
-                                this.deviceModel_ = abstractC1578s.E();
+                                this.deviceModel_ = abstractC1370s.E();
                                 continue;
                             case 400:
-                                this.apnsProduction_ = abstractC1578s.l();
+                                this.apnsProduction_ = abstractC1370s.l();
                                 continue;
                             case 802:
-                                this.productId_ = abstractC1578s.E();
+                                this.productId_ = abstractC1370s.E();
                                 continue;
                             default:
-                                if (!parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                                if (!parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                     break;
                                 }
                                 break;
                         }
                         z = true;
-                    } catch (C1552m2 e5) {
-                        e5.f24933a = this;
+                    } catch (C1344m2 e5) {
+                        e5.f24166a = this;
                         throw e5;
                     } catch (IOException e8) {
-                        C1552m2 c1552m2 = new C1552m2(e8);
-                        c1552m2.f24933a = this;
-                        throw c1552m2;
+                        C1344m2 c1344m2 = new C1344m2(e8);
+                        c1344m2.f24166a = this;
+                        throw c1344m2;
                     }
                 } catch (Throwable th) {
                     this.unknownFields = w3VarA.build();
@@ -11681,7 +11681,7 @@ public final class ClientSdkgate {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface RegisterRequestOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
@@ -11692,15 +11692,15 @@ public final class ClientSdkgate {
 
         String getAppVersion();
 
-        AbstractC1559o getAppVersionBytes();
+        AbstractC1351o getAppVersionBytes();
 
         String getAuth();
 
-        AbstractC1559o getAuthBytes();
+        AbstractC1351o getAuthBytes();
 
         String getChannel();
 
-        AbstractC1559o getChannelBytes();
+        AbstractC1351o getChannelBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ L2 getDefaultInstanceForType();
@@ -11709,73 +11709,73 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         String getDeviceBrand();
 
-        AbstractC1559o getDeviceBrandBytes();
+        AbstractC1351o getDeviceBrandBytes();
 
         String getDeviceModel();
 
-        AbstractC1559o getDeviceModelBytes();
+        AbstractC1351o getDeviceModelBytes();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
         boolean getPermitNotice();
 
         String getPkg();
 
-        AbstractC1559o getPkgBytes();
+        AbstractC1351o getPkgBytes();
 
         String getProductId();
 
-        AbstractC1559o getProductIdBytes();
+        AbstractC1351o getProductIdBytes();
 
         String getRegid();
 
-        AbstractC1559o getRegidBytes();
+        AbstractC1351o getRegidBytes();
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         String getSdkVersion();
 
-        AbstractC1559o getSdkVersionBytes();
+        AbstractC1351o getSdkVersionBytes();
 
         String getSystemVersion();
 
-        AbstractC1559o getSystemVersionBytes();
+        AbstractC1351o getSystemVersionBytes();
 
         String getTimeZone();
 
-        AbstractC1559o getTimeZoneBytes();
+        AbstractC1351o getTimeZoneBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class RegisterResponse extends AbstractC1492a2 implements RegisterResponseOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class RegisterResponse extends AbstractC1284a2 implements RegisterResponseOrBuilder {
         public static final int ACCESS_KEY_FIELD_NUMBER = 2;
         private static final RegisterResponse DEFAULT_INSTANCE = new RegisterResponse();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.RegisterResponse.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.RegisterResponse.1
             @Override // com.google.protobuf.Y2
-            public RegisterResponse parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new RegisterResponse(abstractC1578s, c1610z1);
+            public RegisterResponse parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new RegisterResponse(abstractC1370s, c1402z1);
             }
         };
         public static final int TOKEN_FIELD_NUMBER = 1;
@@ -11788,7 +11788,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_RegisterResponse_descriptor;
         }
 
@@ -11797,18 +11797,18 @@ public final class ClientSdkgate {
         }
 
         public static RegisterResponse parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (RegisterResponse) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (RegisterResponse) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static RegisterResponse parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (RegisterResponse) PARSER.parseFrom(abstractC1559o);
+        public static RegisterResponse parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (RegisterResponse) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -11826,20 +11826,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.accessKey_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.accessKey_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterResponseOrBuilder
-        public AbstractC1559o getAccessKeyBytes() {
+        public AbstractC1351o getAccessKeyBytes() {
             Object obj = this.accessKey_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.accessKey_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.accessKey_ = c1346nH;
+            return c1346nH;
         }
 
         public Y2 getParserForType() {
@@ -11848,13 +11848,13 @@ public final class ClientSdkgate {
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
-            int iComputeStringSize = !getTokenBytes().isEmpty() ? AbstractC1492a2.computeStringSize(1, this.token_) : 0;
+            int iComputeStringSize = !getTokenBytes().isEmpty() ? AbstractC1284a2.computeStringSize(1, this.token_) : 0;
             if (!getAccessKeyBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(2, this.accessKey_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(2, this.accessKey_);
             }
             int serializedSize = this.unknownFields.getSerializedSize() + iComputeStringSize;
             this.memoizedSize = serializedSize;
@@ -11867,20 +11867,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.token_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.token_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterResponseOrBuilder
-        public AbstractC1559o getTokenBytes() {
+        public AbstractC1351o getTokenBytes() {
             Object obj = this.token_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.token_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.token_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.google.protobuf.Q2
@@ -11888,18 +11888,18 @@ public final class ClientSdkgate {
             return this.unknownFields;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
             int iHashCode = this.unknownFields.hashCode() + ((getAccessKey().hashCode() + ((((getToken().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 29);
             this.memoizedHashCode = iHashCode;
             return iHashCode;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_RegisterResponse_fieldAccessorTable;
             y6.c(RegisterResponse.class, Builder.class);
@@ -11920,17 +11920,17 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
             if (!getTokenBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 1, this.token_);
+                AbstractC1284a2.writeString(abstractC1388w, 1, this.token_);
             }
             if (!getAccessKeyBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 2, this.accessKey_);
+                AbstractC1284a2.writeString(abstractC1388w, 2, this.accessKey_);
             }
-            this.unknownFields.writeTo(abstractC1596w);
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements RegisterResponseOrBuilder {
             private Object accessKey_;
             private Object token_;
@@ -11942,12 +11942,12 @@ public final class ClientSdkgate {
                 maybeForceBuilderInitialization();
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_RegisterResponse_descriptor;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             public Builder clearAccessKey() {
@@ -11968,24 +11968,24 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.accessKey_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.accessKey_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterResponseOrBuilder
-            public AbstractC1559o getAccessKeyBytes() {
+            public AbstractC1351o getAccessKeyBytes() {
                 Object obj = this.accessKey_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.accessKey_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.accessKey_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_RegisterResponse_descriptor;
             }
 
@@ -11995,20 +11995,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.token_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.token_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.RegisterResponseOrBuilder
-            public AbstractC1559o getTokenBytes() {
+            public AbstractC1351o getTokenBytes() {
                 Object obj = this.token_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.token_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.token_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.N1
@@ -12030,10 +12030,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setAccessKeyBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.accessKey_ = abstractC1559o;
+            public Builder setAccessKeyBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.accessKey_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -12045,17 +12045,17 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setTokenBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.token_ = abstractC1559o;
+            public Builder setTokenBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.token_ = abstractC1351o;
                 onChanged();
                 return this;
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -12065,7 +12065,7 @@ public final class ClientSdkgate {
                 if (registerResponseBuildPartial.isInitialized()) {
                     return registerResponseBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) registerResponseBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) registerResponseBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
@@ -12078,8 +12078,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -12089,14 +12089,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -12108,12 +12108,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m149clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m148clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -12121,8 +12121,8 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m148clear() {
-                super.m155clear();
+            public Builder m147clear() {
+                super.m154clear();
                 this.token_ = "";
                 this.accessKey_ = "";
                 return this;
@@ -12137,11 +12137,11 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m153clone() {
-                return (Builder) super.m160clone();
+            public Builder m152clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof RegisterResponse) {
                     return mergeFrom((RegisterResponse) l10);
@@ -12162,24 +12162,24 @@ public final class ClientSdkgate {
                     this.accessKey_ = registerResponse.accessKey_;
                     onChanged();
                 }
-                mergeUnknownFields(((AbstractC1492a2) registerResponse).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) registerResponse).unknownFields);
                 onChanged();
                 return this;
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 RegisterResponse registerResponse = null;
                 try {
                     try {
-                        RegisterResponse registerResponse2 = (RegisterResponse) RegisterResponse.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        RegisterResponse registerResponse2 = (RegisterResponse) RegisterResponse.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (registerResponse2 != null) {
                             mergeFrom(registerResponse2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        RegisterResponse registerResponse3 = (RegisterResponse) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        RegisterResponse registerResponse3 = (RegisterResponse) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -12205,8 +12205,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(registerResponse);
         }
 
-        public static RegisterResponse parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (RegisterResponse) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static RegisterResponse parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (RegisterResponse) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private RegisterResponse(N1 n4) {
@@ -12214,11 +12214,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static RegisterResponse parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (RegisterResponse) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static RegisterResponse parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (RegisterResponse) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static RegisterResponse parseFrom(byte[] bArr) throws C1552m2 {
+        public static RegisterResponse parseFrom(byte[] bArr) throws C1344m2 {
             return (RegisterResponse) PARSER.parseFrom(bArr);
         }
 
@@ -12232,8 +12232,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static RegisterResponse parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (RegisterResponse) PARSER.parseFrom(bArr, c1610z1);
+        public static RegisterResponse parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (RegisterResponse) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -12248,46 +12248,46 @@ public final class ClientSdkgate {
         }
 
         public static RegisterResponse parseFrom(InputStream inputStream) throws IOException {
-            return (RegisterResponse) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (RegisterResponse) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        public static RegisterResponse parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (RegisterResponse) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static RegisterResponse parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (RegisterResponse) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        private RegisterResponse(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private RegisterResponse(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             while (!z) {
                 try {
                     try {
                         try {
-                            int iF = abstractC1578s.F();
+                            int iF = abstractC1370s.F();
                             if (iF != 0) {
                                 if (iF == 10) {
-                                    this.token_ = abstractC1578s.E();
+                                    this.token_ = abstractC1370s.E();
                                 } else if (iF != 18) {
-                                    if (!parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                                    if (!parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                     }
                                 } else {
-                                    this.accessKey_ = abstractC1578s.E();
+                                    this.accessKey_ = abstractC1370s.E();
                                 }
                             }
                             z = true;
                         } catch (IOException e5) {
-                            C1552m2 c1552m2 = new C1552m2(e5);
-                            c1552m2.f24933a = this;
-                            throw c1552m2;
+                            C1344m2 c1344m2 = new C1344m2(e5);
+                            c1344m2.f24166a = this;
+                            throw c1344m2;
                         }
-                    } catch (C1552m2 e8) {
-                        e8.f24933a = this;
+                    } catch (C1344m2 e8) {
+                        e8.f24166a = this;
                         throw e8;
                     }
                 } catch (Throwable th) {
@@ -12300,22 +12300,22 @@ public final class ClientSdkgate {
             makeExtensionsImmutable();
         }
 
-        public static RegisterResponse parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (RegisterResponse) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static RegisterResponse parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (RegisterResponse) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        public static RegisterResponse parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (RegisterResponse) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static RegisterResponse parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (RegisterResponse) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface RegisterResponseOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
         String getAccessKey();
 
-        AbstractC1559o getAccessKeyBytes();
+        AbstractC1351o getAccessKeyBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ Map getAllFields();
@@ -12327,37 +12327,37 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         /* synthetic */ String getInitializationErrorString();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         String getToken();
 
-        AbstractC1559o getTokenBytes();
+        AbstractC1351o getTokenBytes();
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static final class SystemContent extends AbstractC1492a2 implements SystemContentOrBuilder {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static final class SystemContent extends AbstractC1284a2 implements SystemContentOrBuilder {
         public static final int FROM_MPAY_FIELD_NUMBER = 2;
         public static final int PLAN_ID_FIELD_NUMBER = 3;
         public static final int PUSH_ID_FIELD_NUMBER = 1;
@@ -12367,10 +12367,10 @@ public final class ClientSdkgate {
         private volatile Object planId_;
         private volatile Object pushId_;
         private static final SystemContent DEFAULT_INSTANCE = new SystemContent();
-        private static final Y2 PARSER = new AbstractC1519g() { // from class: com.netease.push.proto.nano.ClientSdkgate.SystemContent.1
+        private static final Y2 PARSER = new AbstractC1311g() { // from class: com.netease.push.proto.nano.ClientSdkgate.SystemContent.1
             @Override // com.google.protobuf.Y2
-            public SystemContent parsePartialFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
-                return new SystemContent(abstractC1578s, c1610z1);
+            public SystemContent parsePartialFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
+                return new SystemContent(abstractC1370s, c1402z1);
             }
         };
 
@@ -12378,7 +12378,7 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE;
         }
 
-        public static final C1491a1 getDescriptor() {
+        public static final C1283a1 getDescriptor() {
             return ClientSdkgate.internal_static_proto_sdkgate_SystemContent_descriptor;
         }
 
@@ -12387,18 +12387,18 @@ public final class ClientSdkgate {
         }
 
         public static SystemContent parseDelimitedFrom(InputStream inputStream) throws IOException {
-            return (SystemContent) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream);
+            return (SystemContent) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream);
         }
 
-        public static SystemContent parseFrom(AbstractC1559o abstractC1559o) throws C1552m2 {
-            return (SystemContent) PARSER.parseFrom(abstractC1559o);
+        public static SystemContent parseFrom(AbstractC1351o abstractC1351o) throws C1344m2 {
+            return (SystemContent) PARSER.parseFrom(abstractC1351o);
         }
 
         public static Y2 parser() {
             return PARSER;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public boolean equals(Object obj) {
             if (obj == this) {
                 return true;
@@ -12425,20 +12425,20 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.planId_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.planId_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.SystemContentOrBuilder
-        public AbstractC1559o getPlanIdBytes() {
+        public AbstractC1351o getPlanIdBytes() {
             Object obj = this.planId_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.planId_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.planId_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.SystemContentOrBuilder
@@ -12447,34 +12447,34 @@ public final class ClientSdkgate {
             if (obj instanceof String) {
                 return (String) obj;
             }
-            String strR = ((AbstractC1559o) obj).r();
-            this.pushId_ = strR;
-            return strR;
+            String strQ = ((AbstractC1351o) obj).q();
+            this.pushId_ = strQ;
+            return strQ;
         }
 
         @Override // com.netease.push.proto.nano.ClientSdkgate.SystemContentOrBuilder
-        public AbstractC1559o getPushIdBytes() {
+        public AbstractC1351o getPushIdBytes() {
             Object obj = this.pushId_;
             if (!(obj instanceof String)) {
-                return (AbstractC1559o) obj;
+                return (AbstractC1351o) obj;
             }
-            C1554n c1554nH = AbstractC1559o.h((String) obj);
-            this.pushId_ = c1554nH;
-            return c1554nH;
+            C1346n c1346nH = AbstractC1351o.h((String) obj);
+            this.pushId_ = c1346nH;
+            return c1346nH;
         }
 
         @Override // com.google.protobuf.O2
         public int getSerializedSize() {
-            int i10 = this.memoizedSize;
-            if (i10 != -1) {
-                return i10;
+            int i7 = this.memoizedSize;
+            if (i7 != -1) {
+                return i7;
             }
-            int iComputeStringSize = !getPushIdBytes().isEmpty() ? AbstractC1492a2.computeStringSize(1, this.pushId_) : 0;
+            int iComputeStringSize = !getPushIdBytes().isEmpty() ? AbstractC1284a2.computeStringSize(1, this.pushId_) : 0;
             if (this.fromMpay_) {
-                iComputeStringSize += AbstractC1596w.r(2);
+                iComputeStringSize += AbstractC1388w.r(2);
             }
             if (!getPlanIdBytes().isEmpty()) {
-                iComputeStringSize += AbstractC1492a2.computeStringSize(3, this.planId_);
+                iComputeStringSize += AbstractC1284a2.computeStringSize(3, this.planId_);
             }
             int serializedSize = this.unknownFields.getSerializedSize() + iComputeStringSize;
             this.memoizedSize = serializedSize;
@@ -12486,18 +12486,18 @@ public final class ClientSdkgate {
             return this.unknownFields;
         }
 
-        @Override // com.google.protobuf.AbstractC1499c
+        @Override // com.google.protobuf.AbstractC1291c
         public int hashCode() {
-            int i10 = this.memoizedHashCode;
-            if (i10 != 0) {
-                return i10;
+            int i7 = this.memoizedHashCode;
+            if (i7 != 0) {
+                return i7;
             }
-            int iHashCode = this.unknownFields.hashCode() + ((getPlanId().hashCode() + ((((AbstractC1542k2.b(getFromMpay()) + ((((getPushId().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 37) + 3) * 53)) * 29);
+            int iHashCode = this.unknownFields.hashCode() + ((getPlanId().hashCode() + ((((AbstractC1334k2.b(getFromMpay()) + ((((getPushId().hashCode() + ((((getDescriptor().hashCode() + 779) * 37) + 1) * 53)) * 37) + 2) * 53)) * 37) + 3) * 53)) * 29);
             this.memoizedHashCode = iHashCode;
             return iHashCode;
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Y1 internalGetFieldAccessorTable() {
             Y1 y6 = ClientSdkgate.internal_static_proto_sdkgate_SystemContent_fieldAccessorTable;
             y6.c(SystemContent.class, Builder.class);
@@ -12518,21 +12518,21 @@ public final class ClientSdkgate {
         }
 
         @Override // com.google.protobuf.O2
-        public void writeTo(AbstractC1596w abstractC1596w) throws IOException {
+        public void writeTo(AbstractC1388w abstractC1388w) throws IOException {
             if (!getPushIdBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 1, this.pushId_);
+                AbstractC1284a2.writeString(abstractC1388w, 1, this.pushId_);
             }
             boolean z = this.fromMpay_;
             if (z) {
-                abstractC1596w.K(2, z);
+                abstractC1388w.K(2, z);
             }
             if (!getPlanIdBytes().isEmpty()) {
-                AbstractC1492a2.writeString(abstractC1596w, 3, this.planId_);
+                AbstractC1284a2.writeString(abstractC1388w, 3, this.planId_);
             }
-            this.unknownFields.writeTo(abstractC1596w);
+            this.unknownFields.writeTo(abstractC1388w);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Builder extends N1 implements SystemContentOrBuilder {
             private boolean fromMpay_;
             private Object planId_;
@@ -12545,12 +12545,12 @@ public final class ClientSdkgate {
                 maybeForceBuilderInitialization();
             }
 
-            public static final C1491a1 getDescriptor() {
+            public static final C1283a1 getDescriptor() {
                 return ClientSdkgate.internal_static_proto_sdkgate_SystemContent_descriptor;
             }
 
             private void maybeForceBuilderInitialization() {
-                boolean unused = AbstractC1492a2.alwaysUseFieldBuilders;
+                boolean unused = AbstractC1284a2.alwaysUseFieldBuilders;
             }
 
             public Builder clearFromMpay() {
@@ -12572,7 +12572,7 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.K2, com.google.protobuf.Q2
-            public C1491a1 getDescriptorForType() {
+            public C1283a1 getDescriptorForType() {
                 return ClientSdkgate.internal_static_proto_sdkgate_SystemContent_descriptor;
             }
 
@@ -12587,20 +12587,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.planId_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.planId_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.SystemContentOrBuilder
-            public AbstractC1559o getPlanIdBytes() {
+            public AbstractC1351o getPlanIdBytes() {
                 Object obj = this.planId_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.planId_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.planId_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.SystemContentOrBuilder
@@ -12609,20 +12609,20 @@ public final class ClientSdkgate {
                 if (obj instanceof String) {
                     return (String) obj;
                 }
-                String strR = ((AbstractC1559o) obj).r();
-                this.pushId_ = strR;
-                return strR;
+                String strQ = ((AbstractC1351o) obj).q();
+                this.pushId_ = strQ;
+                return strQ;
             }
 
             @Override // com.netease.push.proto.nano.ClientSdkgate.SystemContentOrBuilder
-            public AbstractC1559o getPushIdBytes() {
+            public AbstractC1351o getPushIdBytes() {
                 Object obj = this.pushId_;
                 if (!(obj instanceof String)) {
-                    return (AbstractC1559o) obj;
+                    return (AbstractC1351o) obj;
                 }
-                C1554n c1554nH = AbstractC1559o.h((String) obj);
-                this.pushId_ = c1554nH;
-                return c1554nH;
+                C1346n c1346nH = AbstractC1351o.h((String) obj);
+                this.pushId_ = c1346nH;
+                return c1346nH;
             }
 
             @Override // com.google.protobuf.N1
@@ -12650,10 +12650,10 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setPlanIdBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.planId_ = abstractC1559o;
+            public Builder setPlanIdBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.planId_ = abstractC1351o;
                 onChanged();
                 return this;
             }
@@ -12665,17 +12665,17 @@ public final class ClientSdkgate {
                 return this;
             }
 
-            public Builder setPushIdBytes(AbstractC1559o abstractC1559o) {
-                abstractC1559o.getClass();
-                AbstractC1514f.checkByteStringIsUtf8(abstractC1559o);
-                this.pushId_ = abstractC1559o;
+            public Builder setPushIdBytes(AbstractC1351o abstractC1351o) {
+                abstractC1351o.getClass();
+                AbstractC1306f.checkByteStringIsUtf8(abstractC1351o);
+                this.pushId_ = abstractC1351o;
                 onChanged();
                 return this;
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder addRepeatedField(C1536j1 c1536j1, Object obj) {
-                super.addRepeatedField(c1536j1, obj);
+            public Builder addRepeatedField(C1328j1 c1328j1, Object obj) {
+                super.addRepeatedField(c1328j1, obj);
                 return this;
             }
 
@@ -12685,7 +12685,7 @@ public final class ClientSdkgate {
                 if (systemContentBuildPartial.isInitialized()) {
                     return systemContentBuildPartial;
                 }
-                throw AbstractC1489a.newUninitializedMessageException((L2) systemContentBuildPartial);
+                throw AbstractC1281a.newUninitializedMessageException((L2) systemContentBuildPartial);
             }
 
             @Override // com.google.protobuf.N2, com.google.protobuf.K2
@@ -12699,8 +12699,8 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1
-            public Builder clearField(C1536j1 c1536j1) {
-                super.clearField(c1536j1);
+            public Builder clearField(C1328j1 c1328j1) {
+                super.clearField(c1328j1);
                 return this;
             }
 
@@ -12710,14 +12710,14 @@ public final class ClientSdkgate {
             }
 
             @Override // com.google.protobuf.N1, com.google.protobuf.K2
-            public Builder setField(C1536j1 c1536j1, Object obj) {
-                super.setField(c1536j1, obj);
+            public Builder setField(C1328j1 c1328j1, Object obj) {
+                super.setField(c1328j1, obj);
                 return this;
             }
 
             @Override // com.google.protobuf.N1
-            public Builder setRepeatedField(C1536j1 c1536j1, int i10, Object obj) {
-                super.setRepeatedField(c1536j1, i10, obj);
+            public Builder setRepeatedField(C1328j1 c1328j1, int i7, Object obj) {
+                super.setRepeatedField(c1328j1, i7, obj);
                 return this;
             }
 
@@ -12729,12 +12729,12 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clearOneof, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m156clearOneof(C1556n1 c1556n1) {
-                super.m156clearOneof(c1556n1);
+            public Builder m155clearOneof(C1348n1 c1348n1) {
+                super.m155clearOneof(c1348n1);
                 return this;
             }
 
-            @Override // com.google.protobuf.AbstractC1489a
+            @Override // com.google.protobuf.AbstractC1281a
             public final Builder mergeUnknownFields(A3 a10) {
                 super.mergeUnknownFields(a10);
                 return this;
@@ -12742,8 +12742,8 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clear, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m155clear() {
-                super.m155clear();
+            public Builder m154clear() {
+                super.m154clear();
                 this.pushId_ = "";
                 this.fromMpay_ = false;
                 this.planId_ = "";
@@ -12759,11 +12759,11 @@ public final class ClientSdkgate {
 
             @Override // com.google.protobuf.N1
             /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-            public Builder m160clone() {
-                return (Builder) super.m160clone();
+            public Builder m159clone() {
+                return (Builder) super.m159clone();
             }
 
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.K2
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.K2
             public Builder mergeFrom(L2 l10) {
                 if (l10 instanceof SystemContent) {
                     return mergeFrom((SystemContent) l10);
@@ -12787,24 +12787,24 @@ public final class ClientSdkgate {
                     this.planId_ = systemContent.planId_;
                     onChanged();
                 }
-                mergeUnknownFields(((AbstractC1492a2) systemContent).unknownFields);
+                mergeUnknownFields(((AbstractC1284a2) systemContent).unknownFields);
                 onChanged();
                 return this;
             }
 
             /* JADX WARN: Code duplicated, block: B:16:0x0021  */
-            @Override // com.google.protobuf.AbstractC1489a, com.google.protobuf.N2
-            public Builder mergeFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws Throwable {
+            @Override // com.google.protobuf.AbstractC1281a, com.google.protobuf.N2
+            public Builder mergeFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws Throwable {
                 SystemContent systemContent = null;
                 try {
                     try {
-                        SystemContent systemContent2 = (SystemContent) SystemContent.PARSER.parsePartialFrom(abstractC1578s, c1610z1);
+                        SystemContent systemContent2 = (SystemContent) SystemContent.PARSER.parsePartialFrom(abstractC1370s, c1402z1);
                         if (systemContent2 != null) {
                             mergeFrom(systemContent2);
                         }
                         return this;
-                    } catch (C1552m2 e5) {
-                        SystemContent systemContent3 = (SystemContent) e5.f24933a;
+                    } catch (C1344m2 e5) {
+                        SystemContent systemContent3 = (SystemContent) e5.f24166a;
                         try {
                             throw e5.g();
                         } catch (Throwable th) {
@@ -12830,8 +12830,8 @@ public final class ClientSdkgate {
             return DEFAULT_INSTANCE.toBuilder().mergeFrom(systemContent);
         }
 
-        public static SystemContent parseFrom(AbstractC1559o abstractC1559o, C1610z1 c1610z1) throws C1552m2 {
-            return (SystemContent) PARSER.parseFrom(abstractC1559o, c1610z1);
+        public static SystemContent parseFrom(AbstractC1351o abstractC1351o, C1402z1 c1402z1) throws C1344m2 {
+            return (SystemContent) PARSER.parseFrom(abstractC1351o, c1402z1);
         }
 
         private SystemContent(N1 n4) {
@@ -12839,11 +12839,11 @@ public final class ClientSdkgate {
             this.memoizedIsInitialized = (byte) -1;
         }
 
-        public static SystemContent parseDelimitedFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (SystemContent) AbstractC1492a2.parseDelimitedWithIOException(PARSER, inputStream, c1610z1);
+        public static SystemContent parseDelimitedFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (SystemContent) AbstractC1284a2.parseDelimitedWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        public static SystemContent parseFrom(byte[] bArr) throws C1552m2 {
+        public static SystemContent parseFrom(byte[] bArr) throws C1344m2 {
             return (SystemContent) PARSER.parseFrom(bArr);
         }
 
@@ -12857,8 +12857,8 @@ public final class ClientSdkgate {
             return this == DEFAULT_INSTANCE ? new Builder() : new Builder().mergeFrom(this);
         }
 
-        public static SystemContent parseFrom(byte[] bArr, C1610z1 c1610z1) throws C1552m2 {
-            return (SystemContent) PARSER.parseFrom(bArr, c1610z1);
+        public static SystemContent parseFrom(byte[] bArr, C1402z1 c1402z1) throws C1344m2 {
+            return (SystemContent) PARSER.parseFrom(bArr, c1402z1);
         }
 
         @Override // com.google.protobuf.O2, com.google.protobuf.L2
@@ -12873,47 +12873,47 @@ public final class ClientSdkgate {
         }
 
         public static SystemContent parseFrom(InputStream inputStream) throws IOException {
-            return (SystemContent) AbstractC1492a2.parseWithIOException(PARSER, inputStream);
+            return (SystemContent) AbstractC1284a2.parseWithIOException(PARSER, inputStream);
         }
 
-        @Override // com.google.protobuf.AbstractC1492a2
+        @Override // com.google.protobuf.AbstractC1284a2
         public Builder newBuilderForType(O1 o5) {
             return new Builder(o5);
         }
 
-        public static SystemContent parseFrom(InputStream inputStream, C1610z1 c1610z1) throws IOException {
-            return (SystemContent) AbstractC1492a2.parseWithIOException(PARSER, inputStream, c1610z1);
+        public static SystemContent parseFrom(InputStream inputStream, C1402z1 c1402z1) throws IOException {
+            return (SystemContent) AbstractC1284a2.parseWithIOException(PARSER, inputStream, c1402z1);
         }
 
-        private SystemContent(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws C1552m2 {
+        private SystemContent(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws C1344m2 {
             this();
-            c1610z1.getClass();
+            c1402z1.getClass();
             w3 w3VarA = A3.a();
             boolean z = false;
             while (!z) {
                 try {
                     try {
-                        int iF = abstractC1578s.F();
+                        int iF = abstractC1370s.F();
                         if (iF != 0) {
                             if (iF == 10) {
-                                this.pushId_ = abstractC1578s.E();
+                                this.pushId_ = abstractC1370s.E();
                             } else if (iF == 16) {
-                                this.fromMpay_ = abstractC1578s.l();
+                                this.fromMpay_ = abstractC1370s.l();
                             } else if (iF != 26) {
-                                if (!parseUnknownField(abstractC1578s, w3VarA, c1610z1, iF)) {
+                                if (!parseUnknownField(abstractC1370s, w3VarA, c1402z1, iF)) {
                                 }
                             } else {
-                                this.planId_ = abstractC1578s.E();
+                                this.planId_ = abstractC1370s.E();
                             }
                         }
                         z = true;
-                    } catch (C1552m2 e5) {
-                        e5.f24933a = this;
+                    } catch (C1344m2 e5) {
+                        e5.f24166a = this;
                         throw e5;
                     } catch (IOException e8) {
-                        C1552m2 c1552m2 = new C1552m2(e8);
-                        c1552m2.f24933a = this;
-                        throw c1552m2;
+                        C1344m2 c1344m2 = new C1344m2(e8);
+                        c1344m2.f24166a = this;
+                        throw c1344m2;
                     }
                 } catch (Throwable th) {
                     this.unknownFields = w3VarA.build();
@@ -12925,16 +12925,16 @@ public final class ClientSdkgate {
             makeExtensionsImmutable();
         }
 
-        public static SystemContent parseFrom(AbstractC1578s abstractC1578s) throws IOException {
-            return (SystemContent) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s);
+        public static SystemContent parseFrom(AbstractC1370s abstractC1370s) throws IOException {
+            return (SystemContent) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s);
         }
 
-        public static SystemContent parseFrom(AbstractC1578s abstractC1578s, C1610z1 c1610z1) throws IOException {
-            return (SystemContent) AbstractC1492a2.parseWithIOException(PARSER, abstractC1578s, c1610z1);
+        public static SystemContent parseFrom(AbstractC1370s abstractC1370s, C1402z1 c1402z1) throws IOException {
+            return (SystemContent) AbstractC1284a2.parseWithIOException(PARSER, abstractC1370s, c1402z1);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface SystemContentOrBuilder extends Q2 {
         /* synthetic */ List findInitializationErrors();
 
@@ -12948,103 +12948,103 @@ public final class ClientSdkgate {
         /* synthetic */ O2 getDefaultInstanceForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ C1491a1 getDescriptorForType();
+        /* synthetic */ C1283a1 getDescriptorForType();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ Object getField(C1536j1 c1536j1);
+        /* synthetic */ Object getField(C1328j1 c1328j1);
 
         boolean getFromMpay();
 
         /* synthetic */ String getInitializationErrorString();
 
-        /* synthetic */ C1536j1 getOneofFieldDescriptor(C1556n1 c1556n1);
+        /* synthetic */ C1328j1 getOneofFieldDescriptor(C1348n1 c1348n1);
 
         String getPlanId();
 
-        AbstractC1559o getPlanIdBytes();
+        AbstractC1351o getPlanIdBytes();
 
         String getPushId();
 
-        AbstractC1559o getPushIdBytes();
+        AbstractC1351o getPushIdBytes();
 
-        /* synthetic */ Object getRepeatedField(C1536j1 c1536j1, int i10);
+        /* synthetic */ Object getRepeatedField(C1328j1 c1328j1, int i7);
 
-        /* synthetic */ int getRepeatedFieldCount(C1536j1 c1536j1);
+        /* synthetic */ int getRepeatedFieldCount(C1328j1 c1328j1);
 
         @Override // com.google.protobuf.Q2
         /* synthetic */ A3 getUnknownFields();
 
         @Override // com.google.protobuf.Q2
-        /* synthetic */ boolean hasField(C1536j1 c1536j1);
+        /* synthetic */ boolean hasField(C1328j1 c1328j1);
 
-        /* synthetic */ boolean hasOneof(C1556n1 c1556n1);
+        /* synthetic */ boolean hasOneof(C1348n1 c1348n1);
 
         @Override // com.google.protobuf.P2
         /* synthetic */ boolean isInitialized();
     }
 
     static {
-        C1491a1 c1491a1 = (C1491a1) getDescriptor().g().get(0);
-        internal_static_proto_sdkgate_ErrMsg_descriptor = c1491a1;
-        internal_static_proto_sdkgate_ErrMsg_fieldAccessorTable = new Y1(c1491a1, new String[]{"ErrMsg"});
-        C1491a1 c1491a2 = (C1491a1) getDescriptor().g().get(1);
-        internal_static_proto_sdkgate_EmptyMsg_descriptor = c1491a2;
-        internal_static_proto_sdkgate_EmptyMsg_fieldAccessorTable = new Y1(c1491a2, new String[0]);
-        C1491a1 c1491a3 = (C1491a1) getDescriptor().g().get(2);
-        internal_static_proto_sdkgate_PreRegisterRequest_descriptor = c1491a3;
-        internal_static_proto_sdkgate_PreRegisterRequest_fieldAccessorTable = new Y1(c1491a3, new String[]{"ProductId", "ClientKey", "Channel", "Pkg"});
-        C1491a1 c1491a4 = (C1491a1) getDescriptor().g().get(3);
-        internal_static_proto_sdkgate_PreRegisterResponse_descriptor = c1491a4;
-        internal_static_proto_sdkgate_PreRegisterResponse_fieldAccessorTable = new Y1(c1491a4, new String[]{"Auth"});
-        C1491a1 c1491a5 = (C1491a1) getDescriptor().g().get(4);
-        internal_static_proto_sdkgate_RegisterRequest_descriptor = c1491a5;
-        internal_static_proto_sdkgate_RegisterRequest_fieldAccessorTable = new Y1(c1491a5, new String[]{"Auth", "Channel", "Pkg", "Regid", "PermitNotice", "AppVersion", "SdkVersion", "SystemVersion", "TimeZone", "DeviceBrand", "DeviceModel", "ApnsProduction", "ProductId"});
-        C1491a1 c1491a6 = (C1491a1) getDescriptor().g().get(5);
-        internal_static_proto_sdkgate_RegisterResponse_descriptor = c1491a6;
-        internal_static_proto_sdkgate_RegisterResponse_fieldAccessorTable = new Y1(c1491a6, new String[]{"Token", "AccessKey"});
-        C1491a1 c1491a7 = (C1491a1) getDescriptor().g().get(6);
-        internal_static_proto_sdkgate_LoginRequest_descriptor = c1491a7;
-        internal_static_proto_sdkgate_LoginRequest_fieldAccessorTable = new Y1(c1491a7, new String[]{"Token", "AccessKey", "PermitNotice", "AppVersion", "SdkVersion", "SystemVersion", "TimeZone", "DeviceBrand", "DeviceModel", "Transid"});
-        C1491a1 c1491a8 = (C1491a1) getDescriptor().g().get(7);
-        internal_static_proto_sdkgate_HeartbeatRequest_descriptor = c1491a8;
-        internal_static_proto_sdkgate_HeartbeatRequest_fieldAccessorTable = new Y1(c1491a8, new String[0]);
-        C1491a1 c1491a9 = (C1491a1) getDescriptor().g().get(8);
-        internal_static_proto_sdkgate_Notification_descriptor = c1491a9;
-        internal_static_proto_sdkgate_Notification_fieldAccessorTable = new Y1(c1491a9, new String[]{"Title", "SubTitle", "Content", "Silent", "Apns", "Android", "SystemContent", "FeatureTitle", "FeatureSubTitle", "FeatureContent"});
-        C1491a1 c1491a10 = (C1491a1) getDescriptor().g().get(9);
-        internal_static_proto_sdkgate_APNS_descriptor = c1491a10;
-        internal_static_proto_sdkgate_APNS_fieldAccessorTable = new Y1(c1491a10, new String[]{"MutableContent", "MediaUrl", "Sound", "Category", "ThreadId", "Badge", "CustomContent", "CollapseId"});
-        C1491a1 c1491a11 = (C1491a1) getDescriptor().g().get(10);
-        internal_static_proto_sdkgate_Android_descriptor = c1491a11;
-        internal_static_proto_sdkgate_Android_fieldAccessorTable = new Y1(c1491a11, new String[]{"SmallImageUrl", "BigImageUrl", "AudioUrl", "ClickActionType", "ClickActionParam", "Sound", "SoundResource", "Vibrate", "Light", "Badge", "CustomContent", "NotifyId", "Channel"});
-        C1491a1 c1491a12 = (C1491a1) getDescriptor().g().get(11);
-        internal_static_proto_sdkgate_Channel_descriptor = c1491a12;
-        internal_static_proto_sdkgate_Channel_fieldAccessorTable = new Y1(c1491a12, new String[]{"ChannelId", "ChannelName", "ChannelGroupId", "ChannelGroupName"});
-        C1491a1 c1491a13 = (C1491a1) getDescriptor().g().get(12);
-        internal_static_proto_sdkgate_SystemContent_descriptor = c1491a13;
-        internal_static_proto_sdkgate_SystemContent_fieldAccessorTable = new Y1(c1491a13, new String[]{"PushId", "FromMpay", "PlanId"});
-        C1491a1 c1491a14 = (C1491a1) getDescriptor().g().get(13);
-        internal_static_proto_sdkgate_AckReceiveNotification_descriptor = c1491a14;
-        internal_static_proto_sdkgate_AckReceiveNotification_fieldAccessorTable = new Y1(c1491a14, new String[]{"PushIds"});
-        C1491a1 c1491a15 = (C1491a1) getDescriptor().g().get(14);
-        internal_static_proto_sdkgate_FindOfflineNotificationRequest_descriptor = c1491a15;
-        internal_static_proto_sdkgate_FindOfflineNotificationRequest_fieldAccessorTable = new Y1(c1491a15, new String[0]);
-        C1491a1 c1491a16 = (C1491a1) getDescriptor().g().get(15);
-        internal_static_proto_sdkgate_FindOfflineNotificationResponse_descriptor = c1491a16;
-        internal_static_proto_sdkgate_FindOfflineNotificationResponse_fieldAccessorTable = new Y1(c1491a16, new String[]{"Notifications"});
+        C1283a1 c1283a1 = (C1283a1) getDescriptor().g().get(0);
+        internal_static_proto_sdkgate_ErrMsg_descriptor = c1283a1;
+        internal_static_proto_sdkgate_ErrMsg_fieldAccessorTable = new Y1(c1283a1, new String[]{"ErrMsg"});
+        C1283a1 c1283a2 = (C1283a1) getDescriptor().g().get(1);
+        internal_static_proto_sdkgate_EmptyMsg_descriptor = c1283a2;
+        internal_static_proto_sdkgate_EmptyMsg_fieldAccessorTable = new Y1(c1283a2, new String[0]);
+        C1283a1 c1283a3 = (C1283a1) getDescriptor().g().get(2);
+        internal_static_proto_sdkgate_PreRegisterRequest_descriptor = c1283a3;
+        internal_static_proto_sdkgate_PreRegisterRequest_fieldAccessorTable = new Y1(c1283a3, new String[]{"ProductId", "ClientKey", "Channel", "Pkg"});
+        C1283a1 c1283a4 = (C1283a1) getDescriptor().g().get(3);
+        internal_static_proto_sdkgate_PreRegisterResponse_descriptor = c1283a4;
+        internal_static_proto_sdkgate_PreRegisterResponse_fieldAccessorTable = new Y1(c1283a4, new String[]{"Auth"});
+        C1283a1 c1283a5 = (C1283a1) getDescriptor().g().get(4);
+        internal_static_proto_sdkgate_RegisterRequest_descriptor = c1283a5;
+        internal_static_proto_sdkgate_RegisterRequest_fieldAccessorTable = new Y1(c1283a5, new String[]{"Auth", "Channel", "Pkg", "Regid", "PermitNotice", "AppVersion", "SdkVersion", "SystemVersion", "TimeZone", "DeviceBrand", "DeviceModel", "ApnsProduction", "ProductId"});
+        C1283a1 c1283a6 = (C1283a1) getDescriptor().g().get(5);
+        internal_static_proto_sdkgate_RegisterResponse_descriptor = c1283a6;
+        internal_static_proto_sdkgate_RegisterResponse_fieldAccessorTable = new Y1(c1283a6, new String[]{"Token", "AccessKey"});
+        C1283a1 c1283a7 = (C1283a1) getDescriptor().g().get(6);
+        internal_static_proto_sdkgate_LoginRequest_descriptor = c1283a7;
+        internal_static_proto_sdkgate_LoginRequest_fieldAccessorTable = new Y1(c1283a7, new String[]{"Token", "AccessKey", "PermitNotice", "AppVersion", "SdkVersion", "SystemVersion", "TimeZone", "DeviceBrand", "DeviceModel", "Transid"});
+        C1283a1 c1283a8 = (C1283a1) getDescriptor().g().get(7);
+        internal_static_proto_sdkgate_HeartbeatRequest_descriptor = c1283a8;
+        internal_static_proto_sdkgate_HeartbeatRequest_fieldAccessorTable = new Y1(c1283a8, new String[0]);
+        C1283a1 c1283a9 = (C1283a1) getDescriptor().g().get(8);
+        internal_static_proto_sdkgate_Notification_descriptor = c1283a9;
+        internal_static_proto_sdkgate_Notification_fieldAccessorTable = new Y1(c1283a9, new String[]{"Title", "SubTitle", "Content", "Silent", "Apns", "Android", "SystemContent", "FeatureTitle", "FeatureSubTitle", "FeatureContent"});
+        C1283a1 c1283a10 = (C1283a1) getDescriptor().g().get(9);
+        internal_static_proto_sdkgate_APNS_descriptor = c1283a10;
+        internal_static_proto_sdkgate_APNS_fieldAccessorTable = new Y1(c1283a10, new String[]{"MutableContent", "MediaUrl", "Sound", "Category", "ThreadId", "Badge", "CustomContent", "CollapseId"});
+        C1283a1 c1283a11 = (C1283a1) getDescriptor().g().get(10);
+        internal_static_proto_sdkgate_Android_descriptor = c1283a11;
+        internal_static_proto_sdkgate_Android_fieldAccessorTable = new Y1(c1283a11, new String[]{"SmallImageUrl", "BigImageUrl", "AudioUrl", "ClickActionType", "ClickActionParam", "Sound", "SoundResource", "Vibrate", "Light", "Badge", "CustomContent", "NotifyId", "Channel"});
+        C1283a1 c1283a12 = (C1283a1) getDescriptor().g().get(11);
+        internal_static_proto_sdkgate_Channel_descriptor = c1283a12;
+        internal_static_proto_sdkgate_Channel_fieldAccessorTable = new Y1(c1283a12, new String[]{"ChannelId", "ChannelName", "ChannelGroupId", "ChannelGroupName"});
+        C1283a1 c1283a13 = (C1283a1) getDescriptor().g().get(12);
+        internal_static_proto_sdkgate_SystemContent_descriptor = c1283a13;
+        internal_static_proto_sdkgate_SystemContent_fieldAccessorTable = new Y1(c1283a13, new String[]{"PushId", "FromMpay", "PlanId"});
+        C1283a1 c1283a14 = (C1283a1) getDescriptor().g().get(13);
+        internal_static_proto_sdkgate_AckReceiveNotification_descriptor = c1283a14;
+        internal_static_proto_sdkgate_AckReceiveNotification_fieldAccessorTable = new Y1(c1283a14, new String[]{"PushIds"});
+        C1283a1 c1283a15 = (C1283a1) getDescriptor().g().get(14);
+        internal_static_proto_sdkgate_FindOfflineNotificationRequest_descriptor = c1283a15;
+        internal_static_proto_sdkgate_FindOfflineNotificationRequest_fieldAccessorTable = new Y1(c1283a15, new String[0]);
+        C1283a1 c1283a16 = (C1283a1) getDescriptor().g().get(15);
+        internal_static_proto_sdkgate_FindOfflineNotificationResponse_descriptor = c1283a16;
+        internal_static_proto_sdkgate_FindOfflineNotificationResponse_fieldAccessorTable = new Y1(c1283a16, new String[]{"Notifications"});
     }
 
     private ClientSdkgate() {
     }
 
-    public static C1541k1 getDescriptor() {
+    public static C1333k1 getDescriptor() {
         return descriptor;
     }
 
-    public static void registerAllExtensions(C1610z1 c1610z1) {
+    public static void registerAllExtensions(C1402z1 c1402z1) {
     }
 
-    public static void registerAllExtensions(C1598w1 c1598w1) {
-        registerAllExtensions((C1610z1) c1598w1);
+    public static void registerAllExtensions(C1390w1 c1390w1) {
+        registerAllExtensions((C1402z1) c1390w1);
     }
 }

@@ -1,23 +1,24 @@
 package E;
 
+import D5.h;
 import android.graphics.Matrix;
 import android.graphics.Rect;
 import android.graphics.RectF;
 import android.util.Size;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final RectF f4927a = new RectF(-1.0f, -1.0f, 1.0f, 1.0f);
+    public static final RectF f4870a = new RectF(-1.0f, -1.0f, 1.0f, 1.0f);
 
-    public static Matrix a(RectF rectF, RectF rectF2, int i10, boolean z) {
+    public static Matrix a(RectF rectF, RectF rectF2, int i7, boolean z) {
         Matrix matrix = new Matrix();
         Matrix.ScaleToFit scaleToFit = Matrix.ScaleToFit.FILL;
-        RectF rectF3 = f4927a;
+        RectF rectF3 = f4870a;
         matrix.setRectToRect(rectF, rectF3, scaleToFit);
-        matrix.postRotate(i10);
+        matrix.postRotate(i7);
         if (z) {
             matrix.postScale(-1.0f, 1.0f);
         }
@@ -27,14 +28,14 @@ public abstract class f {
         return matrix;
     }
 
-    public static boolean b(int i10) {
-        if (i10 == 90 || i10 == 270) {
+    public static boolean b(int i7) {
+        if (i7 == 90 || i7 == 270) {
             return true;
         }
-        if (i10 == 0 || i10 == 180) {
+        if (i7 == 0 || i7 == 180) {
             return false;
         }
-        throw new IllegalArgumentException(p109h8.e.i(i10, "Invalid rotation degrees: "));
+        throw new IllegalArgumentException(p112h8.e.i(i7, "Invalid rotation degrees: "));
     }
 
     public static boolean c(Size size, boolean z, Size size2) {
@@ -54,12 +55,12 @@ public abstract class f {
         return new Size(rect.width(), rect.height());
     }
 
-    public static Size e(Size size, int i10) {
-        p059de.e.f("Invalid rotation degrees: " + i10, i10 % 90 == 0);
-        return b(f(i10)) ? new Size(size.getHeight(), size.getWidth()) : size;
+    public static Size e(Size size, int i7) {
+        h.o("Invalid rotation degrees: " + i7, i7 % 90 == 0);
+        return b(f(i7)) ? new Size(size.getHeight(), size.getWidth()) : size;
     }
 
-    public static int f(int i10) {
-        return ((i10 % 360) + 360) % 360;
+    public static int f(int i7) {
+        return ((i7 % 360) + 360) % 360;
     }
 }

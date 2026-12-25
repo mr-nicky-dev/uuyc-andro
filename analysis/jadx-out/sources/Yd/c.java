@@ -1,99 +1,57 @@
 package Yd;
 
-import android.content.Intent;
-import android.net.Uri;
-import android.provider.Settings;
+import android.animation.ValueAnimator;
 import android.view.View;
-import android.view.WindowManager;
-import android.widget.FrameLayout;
-import com.remote.app.BlinkApplication;
-import com.tencent.mars.xlog.Log;
-import ef.C1853c0;
-import java.util.LinkedHashSet;
-import p115hf.I;
-import p115hf.InterfaceC1972g;
-import p115hf.N;
-import p115hf.Q;
-import p357ye.A;
-import p357ye.n;
-import p357ye.p;
+import com.meizu.cloud.pushsdk.notification.model.AdvanceSetting;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class c {
+public final /* synthetic */ class c implements ValueAnimator.AnimatorUpdateListener {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final p f16186a = p179m5.a.K(new X8.a(13));
+    public final /* synthetic */ int f16201a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final LinkedHashSet f16187b = new LinkedHashSet();
+    public final /* synthetic */ View f16202b;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final I f16188c;
-
-    static {
-        InterfaceC1972g interfaceC1972gN = N.n(N.g(new b(2, (Ce.d) null, 0)));
-        BlinkApplication blinkApplication = p111ha.f.f36994a;
-        f16188c = N.w(interfaceC1972gN, C1853c0.f34858a, Q.a(3), Boolean.FALSE);
+    public /* synthetic */ c(View view, int i7) {
+        this.f16201a = i7;
+        this.f16202b = view;
     }
 
-    public static void a(FrameLayout frameLayout, WindowManager.LayoutParams layoutParams) {
-        Object objP;
-        try {
-            ((WindowManager) f16186a.getValue()).addView(frameLayout, layoutParams);
-            objP = Boolean.valueOf(f16187b.add(Integer.valueOf(frameLayout.hashCode())));
-        } catch (Throwable th) {
-            objP = p179m5.b.p(th);
-        }
-        Throwable thA = n.a(objP);
-        if (thA != null) {
-            Log.e(H.b.h("[", p257rb.a.f44651b, "]"), io.sentry.config.a.s(thA));
-        }
-    }
-
-    public static boolean b() {
-        BlinkApplication blinkApplication = p111ha.f.f36994a;
-        return Settings.canDrawOverlays(p111ha.f.a());
-    }
-
-    public static void c() {
-        Object objP;
-        try {
-            BlinkApplication blinkApplication = p111ha.f.f36994a;
-            Intent intent = new Intent("android.settings.action.MANAGE_OVERLAY_PERMISSION", Uri.parse("package:" + p111ha.f.a().getPackageName()));
-            intent.addFlags(268435456);
-            p111ha.f.a().startActivity(intent);
-            objP = A.f48718a;
-        } catch (Throwable th) {
-            objP = p179m5.b.p(th);
-        }
-        Throwable thA = n.a(objP);
-        if (thA != null) {
-            Log.e(H.b.h("[", p257rb.a.f44651b, "]"), io.sentry.config.a.s(thA));
-        }
-    }
-
-    public static void d(FrameLayout frameLayout) {
-        Object objP;
-        try {
-            ((WindowManager) f16186a.getValue()).removeViewImmediate(frameLayout.getRootView());
-            objP = Boolean.valueOf(f16187b.remove(Integer.valueOf(frameLayout.hashCode())));
-        } catch (Throwable th) {
-            objP = p179m5.b.p(th);
-        }
-        Throwable thA = n.a(objP);
-        if (thA != null) {
-            Log.e(H.b.h("[", p257rb.a.f44651b, "]"), io.sentry.config.a.s(thA));
-        }
-    }
-
-    public static void e(View view, WindowManager.LayoutParams layoutParams) {
-        Oe.k.e(view, "view");
-        Oe.k.e(layoutParams, "layoutParams");
-        try {
-            ((WindowManager) f16186a.getValue()).updateViewLayout(view, layoutParams);
-        } catch (Exception e5) {
-            Log.e(H.b.h("[", p257rb.a.f44651b, "]"), io.sentry.config.a.s(e5));
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        switch (this.f16201a) {
+            case 0:
+                Qe.k.e(valueAnimator, AdvanceSetting.NETWORK_TYPE);
+                Object animatedValue = valueAnimator.getAnimatedValue();
+                Qe.k.c(animatedValue, "null cannot be cast to non-null type kotlin.Float");
+                float fFloatValue = ((Float) animatedValue).floatValue();
+                View view = this.f16202b;
+                view.setScaleX(fFloatValue);
+                view.setScaleY(fFloatValue);
+                break;
+            case 1:
+                Qe.k.e(valueAnimator, AdvanceSetting.NETWORK_TYPE);
+                Object animatedValue2 = valueAnimator.getAnimatedValue();
+                Qe.k.c(animatedValue2, "null cannot be cast to non-null type kotlin.Float");
+                float fFloatValue2 = ((Float) animatedValue2).floatValue();
+                View view2 = this.f16202b;
+                view2.setScaleX(fFloatValue2);
+                view2.setScaleY(fFloatValue2);
+                break;
+            case 2:
+                Qe.k.e(valueAnimator, AdvanceSetting.NETWORK_TYPE);
+                Object animatedValue3 = valueAnimator.getAnimatedValue();
+                Qe.k.c(animatedValue3, "null cannot be cast to non-null type kotlin.Float");
+                this.f16202b.setTranslationY(((Float) animatedValue3).floatValue());
+                break;
+            default:
+                Qe.k.e(valueAnimator, AdvanceSetting.NETWORK_TYPE);
+                Object animatedValue4 = valueAnimator.getAnimatedValue();
+                Qe.k.c(animatedValue4, "null cannot be cast to non-null type kotlin.Float");
+                this.f16202b.setTranslationY(((Float) animatedValue4).floatValue());
+                break;
         }
     }
 }

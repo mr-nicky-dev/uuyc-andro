@@ -2,10 +2,10 @@ package com.tencent.mm.opensdk.modelmsg;
 
 import android.graphics.Bitmap;
 import android.os.Bundle;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.tencent.mm.opensdk.utils.Log;
 import com.tencent.mm.opensdk.utils.d;
 import java.io.ByteArrayOutputStream;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes2.dex */
 public class WXImageObject implements WXMediaMessage.IMediaObject {
@@ -87,7 +87,7 @@ public class WXImageObject implements WXMediaMessage.IMediaObject {
             this.imageData = byteArrayOutputStream.toByteArray();
             byteArrayOutputStream.close();
         } catch (Exception e5) {
-            c0.y(e5, new StringBuilder("WXImageObject <init>, exception:"), TAG);
+            e.y(e5, new StringBuilder("WXImageObject <init>, exception:"), TAG);
         }
     }
 

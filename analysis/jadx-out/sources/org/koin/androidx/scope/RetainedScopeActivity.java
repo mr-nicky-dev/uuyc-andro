@@ -2,13 +2,13 @@ package org.koin.androidx.scope;
 
 import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
-import fg.a;
+import hg.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class RetainedScopeActivity extends AppCompatActivity implements a {
-    @Override // fg.a
-    public final ug.a e() {
+    @Override // hg.a
+    public final wg.a e() {
         throw null;
     }
 

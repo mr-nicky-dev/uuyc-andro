@@ -7,9 +7,9 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import com.huawei.hms.common.internal.Objects;
 import com.huawei.hms.framework.network.grs.GrsBaseInfo;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ConnectionResult implements Parcelable {
     public static final int API_UNAVAILABLE = 1000;
@@ -42,7 +42,7 @@ public final class ConnectionResult implements Parcelable {
     private String connectionErrorMessage;
     private PendingIntent pendingIntent;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Parcelable.Creator<ConnectionResult> {
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
@@ -52,8 +52,8 @@ public final class ConnectionResult implements Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public ConnectionResult[] newArray(int i10) {
-            return new ConnectionResult[i10];
+        public ConnectionResult[] newArray(int i7) {
+            return new ConnectionResult[i7];
         }
     }
 
@@ -61,35 +61,35 @@ public final class ConnectionResult implements Parcelable {
         this(parcel);
     }
 
-    public static String getErrorString(int i10) {
-        if (i10 == -1) {
+    public static String getErrorString(int i7) {
+        if (i7 == -1) {
             return GrsBaseInfo.CountryCodeSource.UNKNOWN;
         }
-        if (i10 == 0) {
+        if (i7 == 0) {
             return "SUCCESS";
         }
-        if (i10 == 1) {
+        if (i7 == 1) {
             return "SERVICE_MISSING";
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             return "SERVICE_VERSION_UPDATE_REQUIRED";
         }
-        if (i10 == 3) {
+        if (i7 == 3) {
             return "SERVICE_DISABLED";
         }
-        if (i10 == 13) {
+        if (i7 == 13) {
             return "CANCELED";
         }
-        if (i10 == 14) {
+        if (i7 == 14) {
             return "TIMEOUT";
         }
-        if (i10 == 19) {
+        if (i7 == 19) {
             return "SERVICE_MISSING_PERMISSION";
         }
-        if (i10 == 21) {
+        if (i7 == 21) {
             return "API_VERSION_UPDATE_REQUIRED";
         }
-        switch (i10) {
+        switch (i7) {
             case 6:
                 return "RESOLUTION_REQUIRED";
             case 7:
@@ -103,7 +103,7 @@ public final class ConnectionResult implements Parcelable {
             case 11:
                 return "LICENSE_CHECK_FAILED";
             default:
-                return AbstractC2594p.c(i10, "UNKNOWN_ERROR_CODE(", ")");
+                return AbstractC2552p.c(i7, "UNKNOWN_ERROR_CODE(", ")");
         }
     }
 
@@ -146,40 +146,40 @@ public final class ConnectionResult implements Parcelable {
         return this.connectionErrorCode == 0;
     }
 
-    public final void startResolutionForResult(Activity activity, int i10) throws IntentSender.SendIntentException {
+    public final void startResolutionForResult(Activity activity, int i7) throws IntentSender.SendIntentException {
         if (hasResolution()) {
-            HuaweiApiAvailability.getInstance().resolveError(activity, this.connectionErrorCode, i10, this.pendingIntent);
+            HuaweiApiAvailability.getInstance().resolveError(activity, this.connectionErrorCode, i7, this.pendingIntent);
         }
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         if (parcel == null) {
             return;
         }
         parcel.writeInt(this.apiVersion);
         parcel.writeInt(this.connectionErrorCode);
         parcel.writeString(this.connectionErrorMessage);
-        this.pendingIntent.writeToParcel(parcel, i10);
+        this.pendingIntent.writeToParcel(parcel, i7);
     }
 
-    public ConnectionResult(int i10, int i11, PendingIntent pendingIntent, String str) {
-        this.apiVersion = i10;
-        this.connectionErrorCode = i11;
+    public ConnectionResult(int i7, int i10, PendingIntent pendingIntent, String str) {
+        this.apiVersion = i7;
+        this.connectionErrorCode = i10;
         this.pendingIntent = pendingIntent;
         this.connectionErrorMessage = str;
     }
 
-    public ConnectionResult(int i10) {
-        this(i10, (PendingIntent) null);
+    public ConnectionResult(int i7) {
+        this(i7, (PendingIntent) null);
     }
 
-    public ConnectionResult(int i10, PendingIntent pendingIntent) {
-        this(i10, pendingIntent, null);
+    public ConnectionResult(int i7, PendingIntent pendingIntent) {
+        this(i7, pendingIntent, null);
     }
 
-    public ConnectionResult(int i10, PendingIntent pendingIntent, String str) {
-        this(1, i10, pendingIntent, str);
+    public ConnectionResult(int i7, PendingIntent pendingIntent, String str) {
+        this(1, i7, pendingIntent, str);
     }
 
     private ConnectionResult(Parcel parcel) {

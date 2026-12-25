@@ -1,5 +1,5 @@
 version: 3.0.3
-apkFileName: uuyc_4.52.0.apk
+apkFileName: uuyc_4.53.0.apk
 usesFramework:
   ids:
   - 1
@@ -7,8 +7,8 @@ sdkInfo:
   minSdkVersion: 26
   targetSdkVersion: 35
 versionInfo:
-  versionCode: 452000
-  versionName: 4.52.0
+  versionCode: 453000
+  versionName: 4.53.0
 resourcesInfo:
   packageId: 127
 doNotCompress:

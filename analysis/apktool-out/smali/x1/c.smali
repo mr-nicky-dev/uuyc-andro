@@ -1,6 +1,6 @@
 .class public final Lx1/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/view/ScrollCaptureCallback;
@@ -11,17 +11,17 @@
 
 .field public final b:LN1/k;
 
-.field public final c:Lte/a;
+.field public final c:Lu/G;
 
 .field public final d:Landroidx/compose/ui/platform/AndroidComposeView;
 
-.field public final e:Lkf/d;
+.field public final e:Lmf/d;
 
 .field public final f:LC1/e;
 
 
 # direct methods
-.method public constructor <init>(Ly1/l;LN1/k;Lkf/d;Lte/a;Landroidx/compose/ui/platform/AndroidComposeView;)V
+.method public constructor <init>(Ly1/l;LN1/k;Lmf/d;Lu/G;Landroidx/compose/ui/platform/AndroidComposeView;)V
     .locals 0
 
     .line 1
@@ -38,7 +38,7 @@
 
     .line 7
     .line 8
-    iput-object p4, p0, Lx1/c;->c:Lte/a;
+    iput-object p4, p0, Lx1/c;->c:Lu/G;
 
     .line 9
     .line 10
@@ -46,19 +46,19 @@
 
     .line 11
     .line 12
-    new-instance p1, Lkf/d;
+    new-instance p1, Lmf/d;
 
     .line 13
     .line 14
-    iget-object p3, p3, Lkf/d;->a:LCe/i;
+    iget-object p3, p3, Lmf/d;->a:LEe/j;
 
     .line 15
     .line 16
-    sget-object p4, Lx1/e;->a:Lx1/e;
+    sget-object p4, Lx1/d;->a:Lx1/d;
 
     .line 17
     .line 18
-    invoke-interface {p3, p4}, LCe/i;->x(LCe/i;)LCe/i;
+    invoke-interface {p3, p4}, LEe/j;->Z(LEe/j;)LEe/j;
 
     .line 19
     .line 20
@@ -66,12 +66,12 @@
     move-result-object p3
 
     .line 22
-    invoke-direct {p1, p3}, Lkf/d;-><init>(LCe/i;)V
+    invoke-direct {p1, p3}, Lmf/d;-><init>(LEe/j;)V
 
     .line 23
     .line 24
     .line 25
-    iput-object p1, p0, Lx1/c;->e:Lkf/d;
+    iput-object p1, p0, Lx1/c;->e:Lmf/d;
 
     .line 26
     .line 27
@@ -87,19 +87,19 @@
     move-result p2
 
     .line 33
-    new-instance p3, LUd/t;
+    new-instance p3, LWd/t;
 
     .line 34
     .line 35
     const/4 p4, 0x0
 
     .line 36
-    invoke-direct {p3, p0, p4}, LUd/t;-><init>(Lx1/c;LCe/d;)V
+    invoke-direct {p3, p0, p4}, LWd/t;-><init>(Lx1/c;LEe/e;)V
 
     .line 37
     .line 38
     .line 39
-    invoke-direct {p1, p2, p3}, LC1/e;-><init>(ILUd/t;)V
+    invoke-direct {p1, p2, p3}, LC1/e;-><init>(ILWd/t;)V
 
     .line 40
     .line 41
@@ -111,7 +111,7 @@
     return-void
 .end method
 
-.method public static final a(Lx1/c;Landroid/view/ScrollCaptureSession;LN1/k;LEe/c;)Ljava/lang/Object;
+.method public static final a(Lx1/c;Landroid/view/ScrollCaptureSession;LN1/k;LGe/c;)Ljava/lang/Object;
     .locals 11
 
     .line 1
@@ -161,7 +161,7 @@
 
     .line 21
     .line 22
-    invoke-direct {v0, p0, p3}, Lx1/a;-><init>(Lx1/c;LEe/c;)V
+    invoke-direct {v0, p0, p3}, Lx1/a;-><init>(Lx1/c;LGe/c;)V
 
     .line 23
     .line 24
@@ -171,7 +171,7 @@
 
     .line 26
     .line 27
-    sget-object v1, LDe/a;->a:LDe/a;
+    sget-object v1, LFe/a;->a:LFe/a;
 
     .line 28
     .line 29
@@ -221,7 +221,7 @@
     move-result-object v0
 
     .line 51
-    invoke-static {p3}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p3}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 52
     .line 53
@@ -272,7 +272,7 @@
     move-result-object v4
 
     .line 76
-    invoke-static {p3}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p3}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 77
     .line 78
@@ -293,7 +293,7 @@
 
     .line 84
     :cond_3
-    invoke-static {p3}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p3}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 85
     .line 86
@@ -357,7 +357,7 @@
 
     .line 115
     .line 116
-    sget-object v9, Lye/A;->a:Lye/A;
+    sget-object v9, LAe/C;->a:LAe/C;
 
     .line 117
     .line 118
@@ -412,7 +412,7 @@
     sub-float/2addr v4, v7
 
     .line 138
-    invoke-virtual {v5, v4, v0}, LC1/e;->b(FLEe/c;)Ljava/lang/Object;
+    invoke-virtual {v5, v4, v0}, LC1/e;->b(FLGe/c;)Ljava/lang/Object;
 
     .line 139
     .line 140
@@ -474,7 +474,7 @@
 
     .line 163
     .line 164
-    invoke-interface {v0}, LCe/d;->getContext()LCe/i;
+    invoke-interface {v0}, LEe/e;->getContext()LEe/j;
 
     .line 165
     .line 166
@@ -482,7 +482,7 @@
     move-result-object v3
 
     .line 168
-    invoke-static {v3}, LF0/b;->n(LCe/i;)LF0/X;
+    invoke-static {v3}, LF0/b;->n(LEe/j;)LF0/X;
 
     .line 169
     .line 170
@@ -490,7 +490,7 @@
     move-result-object v3
 
     .line 172
-    invoke-interface {v3, v4, v0}, LF0/X;->C(LNe/d;LCe/d;)Ljava/lang/Object;
+    invoke-interface {v3, v4, v0}, LF0/X;->K(LPe/d;LEe/e;)Ljava/lang/Object;
 
     .line 173
     .line 174
@@ -528,7 +528,7 @@
 
     .line 186
     .line 187
-    invoke-static {v2}, LQe/b;->y(F)I
+    invoke-static {v2}, LSe/b;->r(F)I
 
     .line 188
     .line 189
@@ -546,7 +546,7 @@
     const/4 v2, 0x0
 
     .line 195
-    invoke-static {p2, v2, p3}, Lt5/a;->v(III)I
+    invoke-static {p2, v2, p3}, Lw7/c;->n(III)I
 
     .line 196
     .line 197
@@ -562,7 +562,7 @@
 
     .line 202
     .line 203
-    invoke-static {v3}, LQe/b;->y(F)I
+    invoke-static {v3}, LSe/b;->r(F)I
 
     .line 204
     .line 205
@@ -577,7 +577,7 @@
 
     .line 209
     .line 210
-    invoke-static {p1, v2, p3}, Lt5/a;->v(III)I
+    invoke-static {p1, v2, p3}, Lw7/c;->n(III)I
 
     .line 211
     .line 212
@@ -713,7 +713,7 @@
 
     .line 273
     .line 274
-    invoke-static {p0}, LQe/b;->y(F)I
+    invoke-static {p0}, LSe/b;->r(F)I
 
     .line 275
     .line 276
@@ -839,22 +839,22 @@
     .locals 4
 
     .line 1
-    sget-object v0, Lef/v0;->b:Lef/v0;
+    sget-object v0, Lgf/v0;->b:Lgf/v0;
 
     .line 2
     .line 3
-    new-instance v1, Luc/n;
+    new-instance v1, Lr9/k;
 
     .line 4
     .line 5
-    const/16 v2, 0x9
+    const/16 v2, 0x18
 
     .line 6
     .line 7
     const/4 v3, 0x0
 
     .line 8
-    invoke-direct {v1, p0, p1, v3, v2}, Luc/n;-><init>(Ljava/lang/Object;Ljava/lang/Object;LCe/d;I)V
+    invoke-direct {v1, p0, p1, v3, v2}, Lr9/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;LEe/e;I)V
 
     .line 9
     .line 10
@@ -862,11 +862,11 @@
     const/4 p1, 0x2
 
     .line 12
-    iget-object v2, p0, Lx1/c;->e:Lkf/d;
+    iget-object v2, p0, Lx1/c;->e:Lmf/d;
 
     .line 13
     .line 14
-    invoke-static {v2, v0, v3, v1, p1}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {v2, v0, v3, v1, p1}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 15
     .line 16
@@ -878,14 +878,14 @@
     .locals 7
 
     .line 1
-    new-instance v0, Lg9/U;
+    new-instance v0, Lg3/b;
 
     .line 2
     .line 3
     const/4 v5, 0x0
 
     .line 4
-    const/16 v6, 0x11
+    const/16 v6, 0x12
 
     .line 5
     .line 6
@@ -901,7 +901,7 @@
     move-object v4, p4
 
     .line 10
-    invoke-direct/range {v0 .. v6}, Lg9/U;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;LCe/d;I)V
+    invoke-direct/range {v0 .. v6}, Lg3/b;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;LEe/e;I)V
 
     .line 11
     .line 12
@@ -912,11 +912,11 @@
     const/4 p3, 0x3
 
     .line 15
-    iget-object p4, v1, Lx1/c;->e:Lkf/d;
+    iget-object p4, v1, Lx1/c;->e:Lmf/d;
 
     .line 16
     .line 17
-    invoke-static {p4, p1, p1, v0, p3}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {p4, p1, p1, v0, p3}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 18
     .line 19
@@ -924,19 +924,19 @@
     move-result-object p1
 
     .line 21
-    new-instance p3, Lx1/d;
+    new-instance p3, Lr1/o0;
 
     .line 22
     .line 23
-    const/4 p4, 0x0
+    const/4 p4, 0x1
 
     .line 24
-    invoke-direct {p3, p4, p2}, Lx1/d;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p3, p4, p2}, Lr1/o0;-><init>(ILjava/lang/Object;)V
 
     .line 25
     .line 26
     .line 27
-    invoke-virtual {p1, p3}, Lef/r0;->v(LNe/d;)Lef/Q;
+    invoke-virtual {p1, p3}, Lgf/r0;->e0(LPe/d;)Lgf/Q;
 
     .line 28
     .line 29
@@ -945,19 +945,16 @@
 
     .line 31
     .line 32
-    const/4 p4, 0x1
-
-    .line 33
     invoke-direct {p3, p4, p1}, LA0/t;-><init>(ILjava/lang/Object;)V
 
+    .line 33
     .line 34
     .line 35
-    .line 36
     invoke-virtual {p2, p3}, Landroid/os/CancellationSignal;->setOnCancelListener(Landroid/os/CancellationSignal$OnCancelListener;)V
 
+    .line 36
     .line 37
     .line 38
-    .line 39
     return-void
 .end method
 
@@ -1000,11 +997,11 @@
 
     .line 5
     .line 6
-    iget-object p1, p0, Lx1/c;->c:Lte/a;
+    iget-object p1, p0, Lx1/c;->c:Lu/G;
 
     .line 7
     .line 8
-    iget-object p1, p1, Lte/a;->a:Ljava/lang/Object;
+    iget-object p1, p1, Lu/G;->b:Ljava/lang/Object;
 
     .line 9
     .line 10

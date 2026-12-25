@@ -1,12 +1,12 @@
 .class public final LL7/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public a:Ljava/lang/String;
 
-.field public b:Lio/sentry/hints/i;
+.field public b:Lh8/h;
 
 
 # virtual methods
@@ -217,7 +217,7 @@
     move-result-object p2
 
     .line 101
-    iget-object v2, p0, LL7/d;->b:Lio/sentry/hints/i;
+    iget-object v2, p0, LL7/d;->b:Lh8/h;
 
     .line 102
     .line 103

@@ -1,84 +1,56 @@
 package We;
 
 import java.util.Iterator;
-import p370ze.v;
+import java.util.NoSuchElementException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class b implements Iterator, Pe.a {
+public final class b implements Iterator, Re.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f14980a = 0;
+    public final int f15148a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Iterator f14981b;
+    public final int f15149b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f14982c;
+    public boolean f15150c;
 
-    public b(Iterator it) {
-        Oe.k.e(it, "iterator");
-        this.f14981b = it;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public int f15151d;
+
+    public b(char c10, char c11, int i7) {
+        this.f15148a = i7;
+        this.f15149b = c11;
+        boolean z = false;
+        if (i7 <= 0 ? Qe.k.f(c10, c11) >= 0 : Qe.k.f(c10, c11) <= 0) {
+            z = true;
+        }
+        this.f15150c = z;
+        this.f15151d = z ? c10 : c11;
     }
 
     @Override // java.util.Iterator
     public final boolean hasNext() {
-        Iterator it;
-        switch (this.f14980a) {
-            case 0:
-                break;
-            default:
-                return this.f14981b.hasNext();
-        }
-        while (true) {
-            int i10 = this.f14982c;
-            it = this.f14981b;
-            if (i10 > 0 && it.hasNext()) {
-                it.next();
-                this.f14982c--;
-            }
-        }
-        return it.hasNext();
+        return this.f15150c;
     }
 
     @Override // java.util.Iterator
     public final Object next() {
-        Iterator it;
-        switch (this.f14980a) {
-            case 0:
-                break;
-            default:
-                int i10 = this.f14982c;
-                this.f14982c = i10 + 1;
-                if (i10 >= 0) {
-                    return new v(i10, this.f14981b.next());
-                }
-                D5.a.X();
-                throw null;
-        }
-        while (true) {
-            int i11 = this.f14982c;
-            it = this.f14981b;
-            if (i11 > 0 && it.hasNext()) {
-                it.next();
-                this.f14982c--;
+        int i7 = this.f15151d;
+        if (i7 != this.f15149b) {
+            this.f15151d = this.f15148a + i7;
+        } else {
+            if (!this.f15150c) {
+                throw new NoSuchElementException();
             }
+            this.f15150c = false;
         }
-        return it.next();
+        return Character.valueOf((char) i7);
     }
 
     @Override // java.util.Iterator
     public final void remove() {
-        switch (this.f14980a) {
-            case 0:
-                throw new UnsupportedOperationException("Operation is not supported for read-only collection");
-            default:
-                throw new UnsupportedOperationException("Operation is not supported for read-only collection");
-        }
-    }
-
-    public b(c cVar) {
-        this.f14981b = cVar.f14983a.iterator();
-        this.f14982c = cVar.f14984b;
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 }

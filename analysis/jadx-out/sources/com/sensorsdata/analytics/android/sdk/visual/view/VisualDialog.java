@@ -11,7 +11,7 @@ import com.sensorsdata.analytics.android.sdk.util.SADisplayUtil;
 import com.sensorsdata.analytics.android.sdk.visual.HeatMapService;
 import com.sensorsdata.analytics.android.sdk.visual.VisualizedAutoTrackService;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class VisualDialog {
     public static void showOpenHeatMapDialog(final Activity activity, final String str, final String str2) {
@@ -32,13 +32,13 @@ public class VisualDialog {
         builder.setCancelable(false);
         builder.setNegativeButton(SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_common_cancel), new DialogInterface.OnClickListener() { // from class: com.sensorsdata.analytics.android.sdk.visual.view.VisualDialog.1
             @Override // android.content.DialogInterface.OnClickListener
-            public void onClick(DialogInterface dialogInterface, int i10) {
+            public void onClick(DialogInterface dialogInterface, int i7) {
                 SensorsDataDialogUtils.startLaunchActivity(activity);
             }
         });
         builder.setPositiveButton(SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_common_continue), new DialogInterface.OnClickListener() { // from class: com.sensorsdata.analytics.android.sdk.visual.view.VisualDialog.2
             @Override // android.content.DialogInterface.OnClickListener
-            public void onClick(DialogInterface dialogInterface, int i10) {
+            public void onClick(DialogInterface dialogInterface, int i7) {
                 HeatMapService.getInstance().start(activity, str, str2);
                 SensorsDataDialogUtils.startLaunchActivity(activity);
             }
@@ -74,13 +74,13 @@ public class VisualDialog {
         builder.setCancelable(false);
         builder.setNegativeButton(SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_common_cancel), new DialogInterface.OnClickListener() { // from class: com.sensorsdata.analytics.android.sdk.visual.view.VisualDialog.3
             @Override // android.content.DialogInterface.OnClickListener
-            public void onClick(DialogInterface dialogInterface, int i10) {
+            public void onClick(DialogInterface dialogInterface, int i7) {
                 SensorsDataDialogUtils.startLaunchActivity(activity);
             }
         });
         builder.setPositiveButton(SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_common_continue), new DialogInterface.OnClickListener() { // from class: com.sensorsdata.analytics.android.sdk.visual.view.VisualDialog.4
             @Override // android.content.DialogInterface.OnClickListener
-            public void onClick(DialogInterface dialogInterface, int i10) {
+            public void onClick(DialogInterface dialogInterface, int i7) {
                 VisualizedAutoTrackService.getInstance().start(activity, str, str2);
                 SensorsDataDialogUtils.startLaunchActivity(activity);
             }

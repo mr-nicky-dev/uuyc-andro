@@ -1,6 +1,6 @@
 .class public final Lf3/p;
 .super Lf3/J;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lf3/O;
@@ -203,14 +203,14 @@
 
     .line 47
     .line 48
-    new-instance v3, LB9/i;
+    new-instance v3, LC9/h;
 
     .line 49
     .line 50
     const/4 v4, 0x4
 
     .line 51
-    invoke-direct {v3, v4, p0}, LB9/i;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v3, v4, p0}, LC9/h;-><init>(ILjava/lang/Object;)V
 
     .line 52
     .line 53

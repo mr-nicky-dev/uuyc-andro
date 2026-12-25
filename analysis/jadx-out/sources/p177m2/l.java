@@ -1,42 +1,42 @@
 package p177m2;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class l {
     public static final l k;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final float f41548a;
+    public final float f41365a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final float f41549b;
+    public final float f41366b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final float f41550c;
+    public final float f41367c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final float f41551d;
+    public final float f41368d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final float f41552e;
+    public final float f41369e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final float f41553f;
+    public final float f41370f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final float[] f41554g;
+    public final float[] f41371g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final float f41555h;
+    public final float f41372h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final float f41556i;
+    public final float f41373i;
     public final float j;
 
     static {
-        float[] fArr = b.f41522c;
+        float[] fArr = b.f41339c;
         float fM = (float) ((((double) b.m()) * 63.66197723675813d) / 100.0d);
-        float[][] fArr2 = b.f41520a;
+        float[][] fArr2 = b.f41337a;
         float f10 = fArr[0];
         float[] fArr3 = fArr2[0];
         float f11 = fArr3[0] * f10;
@@ -76,15 +76,15 @@ public final class l {
     }
 
     public l(float f10, float f11, float f12, float f13, float f14, float f15, float[] fArr, float f16, float f17, float f18) {
-        this.f41553f = f10;
-        this.f41548a = f11;
-        this.f41549b = f12;
-        this.f41550c = f13;
-        this.f41551d = f14;
-        this.f41552e = f15;
-        this.f41554g = fArr;
-        this.f41555h = f16;
-        this.f41556i = f17;
+        this.f41370f = f10;
+        this.f41365a = f11;
+        this.f41366b = f12;
+        this.f41367c = f13;
+        this.f41368d = f14;
+        this.f41369e = f15;
+        this.f41371g = fArr;
+        this.f41372h = f16;
+        this.f41373i = f17;
         this.j = f18;
     }
 }

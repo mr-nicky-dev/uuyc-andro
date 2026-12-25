@@ -4,10 +4,10 @@ package com.unicom.online.account.kernel;
 public final class p {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static q f30483a = q.a();
+    private static q f29700a = q.a();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static s f30484b = new s();
+    private static s f29701b = new s();
 
     public static byte[] a(byte[] bArr, byte[] bArr2) {
         return q.a(bArr2, bArr);

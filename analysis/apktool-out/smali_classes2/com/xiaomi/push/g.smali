@@ -1,6 +1,6 @@
 .class public Lcom/xiaomi/push/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -632,7 +632,7 @@
     if-lt v0, v1, :cond_0
 
     .line 55
-    invoke-static {}, Lc;->m()Ljava/lang/String;
+    invoke-static {}, Lj4/a;->o()Ljava/lang/String;
 
     move-result-object v0
 

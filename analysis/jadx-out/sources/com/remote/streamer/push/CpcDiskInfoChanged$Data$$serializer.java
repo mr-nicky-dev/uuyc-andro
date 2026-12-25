@@ -1,23 +1,23 @@
 package com.remote.streamer.push;
 
-import Af.InterfaceC0106z;
-import Af.T;
-import Af.V;
-import Af.e0;
-import Af.i0;
-import Cf.q;
-import Oe.k;
-import Of.l;
-import p330wf.b;
-import p357ye.c;
-import p358yf.g;
-import p371zf.a;
-import p371zf.d;
+import Ae.InterfaceC0074c;
+import Af.g;
+import Bf.a;
+import Bf.c;
+import Bf.d;
+import Cf.InterfaceC0282z;
+import Cf.T;
+import Cf.V;
+import Cf.e0;
+import Cf.i0;
+import Ef.q;
+import Qe.k;
+import p361yf.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@c
-public final /* synthetic */ class CpcDiskInfoChanged$Data$$serializer implements InterfaceC0106z {
+@InterfaceC0074c
+public final /* synthetic */ class CpcDiskInfoChanged$Data$$serializer implements InterfaceC0282z {
     public static final int $stable;
     public static final CpcDiskInfoChanged$Data$$serializer INSTANCE;
     private static final g descriptor;
@@ -35,57 +35,57 @@ public final /* synthetic */ class CpcDiskInfoChanged$Data$$serializer implement
     private CpcDiskInfoChanged$Data$$serializer() {
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public final b[] childSerializers() {
-        i0 i0Var = i0.f1636a;
-        return new b[]{l.K(i0Var), l.K(i0Var)};
+        i0 i0Var = i0.f3915a;
+        return new b[]{Y4.b.A(i0Var), Y4.b.A(i0Var)};
     }
 
-    @Override // p330wf.a
-    public final CpcDiskInfoChanged.Data deserialize(p371zf.c cVar) {
+    @Override // p361yf.a
+    public final CpcDiskInfoChanged.Data deserialize(c cVar) {
         k.e(cVar, "decoder");
         g gVar = descriptor;
         a aVarB = cVar.b(gVar);
         boolean z = true;
-        int i10 = 0;
+        int i7 = 0;
         String str = null;
         String str2 = null;
         while (z) {
-            int iK = aVarB.k(gVar);
-            if (iK == -1) {
+            int iU = aVarB.u(gVar);
+            if (iU == -1) {
                 z = false;
-            } else if (iK == 0) {
-                str = (String) aVarB.g(gVar, 0, i0.f1636a, str);
-                i10 |= 1;
+            } else if (iU == 0) {
+                str = (String) aVarB.z(gVar, 0, i0.f3915a, str);
+                i7 |= 1;
             } else {
-                if (iK != 1) {
-                    throw new q(iK);
+                if (iU != 1) {
+                    throw new q(iU);
                 }
-                str2 = (String) aVarB.g(gVar, 1, i0.f1636a, str2);
-                i10 |= 2;
+                str2 = (String) aVarB.z(gVar, 1, i0.f3915a, str2);
+                i7 |= 2;
             }
         }
         aVarB.c(gVar);
-        return new CpcDiskInfoChanged.Data(i10, str, str2, (e0) null);
+        return new CpcDiskInfoChanged.Data(i7, str, str2, (e0) null);
     }
 
-    @Override // p330wf.a
+    @Override // p361yf.a
     public final g getDescriptor() {
         return descriptor;
     }
 
-    @Override // p330wf.b
+    @Override // p361yf.b
     public final void serialize(d dVar, CpcDiskInfoChanged.Data data) {
         k.e(dVar, "encoder");
         k.e(data, "value");
         g gVar = descriptor;
-        p371zf.b bVarB = dVar.b(gVar);
+        Bf.b bVarB = dVar.b(gVar);
         CpcDiskInfoChanged.Data.write$Self$api_streamer_phoneProductionRelease(data, bVarB, gVar);
         bVarB.c(gVar);
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public /* bridge */ b[] typeParametersSerializers() {
-        return T.f1593b;
+        return T.f3872b;
     }
 }

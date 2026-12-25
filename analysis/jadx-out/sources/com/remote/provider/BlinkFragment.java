@@ -1,42 +1,42 @@
 package com.remote.provider;
 
 import A0.AbstractC0055b;
-import Oe.k;
+import Ae.q;
+import D5.h;
+import Qe.k;
 import android.content.Context;
 import android.content.res.Configuration;
 import android.os.Bundle;
 import android.view.View;
-import p044cc.b;
-import p059de.e;
-import p111ha.s;
-import p257rb.a;
-import p357ye.p;
+import p072ec.b;
+import p179m5.c;
+import p284tb.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class BlinkFragment extends BaseFragment {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final String f29745d = "";
+    public final String f28959d = "";
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final boolean f29746e = true;
+    public final boolean f28960e = true;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final Configuration f29747f = new Configuration();
+    public final Configuration f28961f = new Configuration();
 
-    public String i() {
-        return this.f29745d;
+    public String h() {
+        return this.f28959d;
     }
 
-    public final boolean k() {
-        p pVar = s.f37025a;
+    public final boolean j() {
+        q qVar = p140ja.q.f39844a;
         Context contextRequireContext = requireContext();
         k.d(contextRequireContext, "requireContext(...)");
-        return s.b(contextRequireContext);
+        return p140ja.q.b(contextRequireContext);
     }
 
-    public void l() {
+    public void k() {
         k.e(this + ", update pad layout", "message");
     }
 
@@ -45,8 +45,8 @@ public class BlinkFragment extends BaseFragment {
         View view;
         k.e(configuration, "newConfig");
         super.onConfigurationChanged(configuration);
-        Configuration configuration2 = this.f29747f;
-        if (e.F(configuration2, configuration) && (view = getView()) != null) {
+        Configuration configuration2 = this.f28961f;
+        if (c.v(configuration2, configuration) && (view = getView()) != null) {
             view.addOnLayoutChangeListener(new b(this, 0));
         }
         configuration2.updateFrom(configuration);
@@ -57,7 +57,7 @@ public class BlinkFragment extends BaseFragment {
         super.onPause();
         String str = this + ", onPause";
         k.e(str, "message");
-        AbstractC0055b.u("[", a.f44651b, "][BlinkFragment]", str);
+        AbstractC0055b.u("[", a.f46656b, "][BlinkFragment]", str);
     }
 
     @Override // com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
@@ -65,9 +65,9 @@ public class BlinkFragment extends BaseFragment {
         super.onResume();
         String str = this + ", onResume";
         k.e(str, "message");
-        AbstractC0055b.u("[", a.f44651b, "][BlinkFragment]", str);
-        if (this.f29746e) {
-            Y4.b.F(i());
+        AbstractC0055b.u("[", a.f46656b, "][BlinkFragment]", str);
+        if (this.f28960e) {
+            h.M(h());
         }
     }
 
@@ -75,11 +75,11 @@ public class BlinkFragment extends BaseFragment {
     public void onViewCreated(View view, Bundle bundle) {
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        this.f29747f.updateFrom(getResources().getConfiguration());
+        this.f28961f.updateFrom(getResources().getConfiguration());
         if (!view.isLaidOut() || view.isLayoutRequested()) {
             view.addOnLayoutChangeListener(new b(this, 1));
-        } else if (k()) {
-            l();
+        } else if (j()) {
+            k();
         }
     }
 }

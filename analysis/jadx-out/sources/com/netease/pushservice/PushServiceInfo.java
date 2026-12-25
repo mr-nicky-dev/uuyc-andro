@@ -18,7 +18,7 @@ import org.json.JSONException;
 import org.json.JSONObject;
 import org.json.JSONTokener;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PushServiceInfo {
     public static String EB = "";
@@ -30,33 +30,33 @@ public class PushServiceInfo {
     private char[] charArray = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z'};
 
     @SuppressLint({"DefaultLocale"})
-    private void appendString(StringBuilder sb2, String str, int i10) {
-        int iAbs = Math.abs(i10);
+    private void appendString(StringBuilder sb2, String str, int i7) {
+        int iAbs = Math.abs(i7);
         String strReplaceAll = str.toLowerCase().replaceAll("\\W+", "");
         if (strReplaceAll.length() > iAbs) {
-            strReplaceAll = i10 > 0 ? strReplaceAll.substring(0, iAbs) : strReplaceAll.substring(strReplaceAll.length() - iAbs);
+            strReplaceAll = i7 > 0 ? strReplaceAll.substring(0, iAbs) : strReplaceAll.substring(strReplaceAll.length() - iAbs);
         }
         StringBuilder sb3 = new StringBuilder(strReplaceAll);
         Random random = new Random();
-        for (int i11 = 0; i11 < iAbs; i11++) {
-            if (i11 == strReplaceAll.length()) {
+        for (int i10 = 0; i10 < iAbs; i10++) {
+            if (i10 == strReplaceAll.length()) {
                 sb3.append('_');
-            } else if (i11 > strReplaceAll.length()) {
+            } else if (i10 > strReplaceAll.length()) {
                 char[] cArr = this.charArray;
                 sb3.append(cArr[random.nextInt(cArr.length)]);
-            } else if (Arrays.binarySearch(this.charArray, strReplaceAll.charAt(i11)) < 0) {
+            } else if (Arrays.binarySearch(this.charArray, strReplaceAll.charAt(i10)) < 0) {
                 char[] cArr2 = this.charArray;
-                sb3.setCharAt(i11, cArr2[random.nextInt(cArr2.length)]);
+                sb3.setCharAt(i10, cArr2[random.nextInt(cArr2.length)]);
             }
         }
         sb2.append(sb3.subSequence(0, iAbs));
     }
 
-    private String createRandom(int i10, char[] cArr) {
+    private String createRandom(int i7, char[] cArr) {
         int length = cArr.length;
         StringBuilder sb2 = new StringBuilder();
         Random random = new Random();
-        for (int i11 = 0; i11 < i10; i11++) {
+        for (int i10 = 0; i10 < i7; i10++) {
             sb2.append(cArr[random.nextInt(length)]);
         }
         return sb2.toString();
@@ -71,7 +71,7 @@ public class PushServiceInfo {
         int length = this.charArray.length;
         StringBuilder sb3 = new StringBuilder();
         long jCurrentTimeMillis = System.currentTimeMillis();
-        for (int i10 = 0; i10 < 8; i10++) {
+        for (int i7 = 0; i7 < 8; i7++) {
             long j = length;
             sb3.append(this.charArray[(int) (jCurrentTimeMillis % j)]);
             jCurrentTimeMillis /= j;

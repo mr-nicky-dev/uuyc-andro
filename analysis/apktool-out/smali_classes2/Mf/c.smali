@@ -1,21 +1,27 @@
 .class public final LMf/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LUf/F;
+.implements LWf/F;
 
 
 # instance fields
-.field public final a:LUf/r;
+.field public final a:LWf/F;
 
-.field public b:Z
+.field public final b:J
 
-.field public final synthetic c:LMf/h;
+.field public c:Z
+
+.field public d:J
+
+.field public e:Z
+
+.field public final synthetic f:LE0/k;
 
 
 # direct methods
-.method public constructor <init>(LMf/h;)V
+.method public constructor <init>(LE0/k;LWf/F;J)V
     .locals 1
 
     .line 1
@@ -24,295 +30,480 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LMf/c;->c:LMf/h;
+    const-string v0, "delegate"
 
     .line 5
     .line 6
-    new-instance v0, LUf/r;
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 7
     .line 8
-    iget-object p1, p1, LMf/h;->d:LUf/k;
-
     .line 9
-    .line 10
-    invoke-interface {p1}, LUf/F;->timeout()LUf/I;
+    iput-object p1, p0, LMf/c;->f:LE0/k;
 
+    .line 10
     .line 11
+    iput-object p2, p0, LMf/c;->a:LWf/F;
+
     .line 12
     .line 13
-    move-result-object p1
+    iput-wide p3, p0, LMf/c;->b:J
 
     .line 14
-    invoke-direct {v0, p1}, LUf/r;-><init>(LUf/I;)V
-
     .line 15
-    .line 16
-    .line 17
-    iput-object v0, p0, LMf/c;->a:LUf/r;
-
-    .line 18
-    .line 19
     return-void
 .end method
 
 
 # virtual methods
-.method public final I(LUf/j;J)V
-    .locals 3
+.method public final G(LWf/j;J)V
+    .locals 4
 
     .line 1
-    iget-object v0, p0, LMf/c;->c:LMf/h;
+    iget-boolean v0, p0, LMf/c;->e:Z
 
     .line 2
     .line 3
-    iget-object v0, v0, LMf/h;->d:LUf/k;
+    if-nez v0, :cond_2
 
     .line 4
     .line 5
-    iget-boolean v1, p0, LMf/c;->b:Z
+    const-wide/16 v0, -0x1
 
     .line 6
     .line 7
-    if-nez v1, :cond_1
+    iget-wide v2, p0, LMf/c;->b:J
 
     .line 8
     .line 9
-    const-wide/16 v1, 0x0
+    cmp-long v0, v2, v0
 
     .line 10
     .line 11
-    cmp-long v1, p2, v1
+    if-eqz v0, :cond_1
 
     .line 12
     .line 13
-    if-nez v1, :cond_0
+    iget-wide v0, p0, LMf/c;->d:J
 
     .line 14
     .line 15
-    return-void
+    add-long/2addr v0, p2
 
     .line 16
-    :cond_0
-    invoke-interface {v0, p2, p3}, LUf/k;->writeHexadecimalUnsignedLong(J)LUf/k;
+    cmp-long v0, v0, v2
 
     .line 17
     .line 18
-    .line 19
-    const-string v1, "\r\n"
+    if-gtz v0, :cond_0
 
+    .line 19
     .line 20
+    goto :goto_0
+
     .line 21
-    invoke-interface {v0, v1}, LUf/k;->writeUtf8(Ljava/lang/String;)LUf/k;
+    :cond_0
+    new-instance p1, Ljava/net/ProtocolException;
 
     .line 22
     .line 23
-    .line 24
-    invoke-interface {v0, p1, p2, p3}, LUf/F;->I(LUf/j;J)V
+    const-string v0, "expected "
 
+    .line 24
     .line 25
+    const-string v1, " bytes but received "
+
     .line 26
     .line 27
-    invoke-interface {v0, v1}, LUf/k;->writeUtf8(Ljava/lang/String;)LUf/k;
+    invoke-static {v2, v3, v0, v1}, LH/b;->n(JLjava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 28
     .line 29
     .line 30
-    return-void
+    move-result-object v0
 
     .line 31
-    :cond_1
-    new-instance p1, Ljava/lang/IllegalStateException;
+    iget-wide v1, p0, LMf/c;->d:J
 
     .line 32
     .line 33
-    const-string p2, "closed"
+    add-long/2addr v1, p2
 
     .line 34
-    .line 35
-    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 36
-    .line 37
-    .line 38
-    throw p1
-.end method
-
-.method public final declared-synchronized close()V
-    .locals 3
-
-    .line 1
-    monitor-enter p0
-
-    .line 2
-    :try_start_0
-    iget-boolean v0, p0, LMf/c;->b:Z
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 3
-    .line 4
-    if-eqz v0, :cond_0
-
-    .line 5
-    .line 6
-    monitor-exit p0
-
-    .line 7
-    return-void
-
-    .line 8
-    :cond_0
-    const/4 v0, 0x1
-
-    .line 9
-    :try_start_1
-    iput-boolean v0, p0, LMf/c;->b:Z
-
-    .line 10
-    .line 11
-    iget-object v0, p0, LMf/c;->c:LMf/h;
-
-    .line 12
-    .line 13
-    iget-object v0, v0, LMf/h;->d:LUf/k;
-
-    .line 14
-    .line 15
-    const-string v1, "0\r\n\r\n"
-
-    .line 16
-    .line 17
-    invoke-interface {v0, v1}, LUf/k;->writeUtf8(Ljava/lang/String;)LUf/k;
-
-    .line 18
-    .line 19
-    .line 20
-    iget-object v0, p0, LMf/c;->a:LUf/r;
-
-    .line 21
-    .line 22
-    iget-object v1, v0, LUf/r;->e:LUf/I;
-
-    .line 23
-    .line 24
-    sget-object v2, LUf/I;->d:LUf/H;
-
-    .line 25
-    .line 26
-    iput-object v2, v0, LUf/r;->e:LUf/I;
-
-    .line 27
-    .line 28
-    invoke-virtual {v1}, LUf/I;->a()LUf/I;
-
-    .line 29
-    .line 30
-    .line 31
-    invoke-virtual {v1}, LUf/I;->b()LUf/I;
-
-    .line 32
-    .line 33
-    .line 34
-    iget-object v0, p0, LMf/c;->c:LMf/h;
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
 
     .line 35
     .line 36
-    const/4 v1, 0x3
-
     .line 37
-    iput v1, v0, LMf/h;->e:I
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 38
     .line 39
-    monitor-exit p0
-
     .line 40
-    return-void
+    move-result-object p2
 
     .line 41
-    :catchall_0
-    move-exception v0
+    invoke-direct {p1, p2}, Ljava/net/ProtocolException;-><init>(Ljava/lang/String;)V
 
     .line 42
-    :try_start_2
-    monitor-exit p0
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
     .line 43
-    throw v0
+    .line 44
+    throw p1
+
+    .line 45
+    :cond_1
+    :goto_0
+    :try_start_0
+    iget-object v0, p0, LMf/c;->a:LWf/F;
+
+    .line 46
+    .line 47
+    invoke-interface {v0, p1, p2, p3}, LWf/F;->G(LWf/j;J)V
+
+    .line 48
+    .line 49
+    .line 50
+    iget-wide v0, p0, LMf/c;->d:J
+
+    .line 51
+    .line 52
+    add-long/2addr v0, p2
+
+    .line 53
+    iput-wide v0, p0, LMf/c;->d:J
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 54
+    .line 55
+    return-void
+
+    .line 56
+    :catch_0
+    move-exception p1
+
+    .line 57
+    invoke-virtual {p0, p1}, LMf/c;->d(Ljava/io/IOException;)Ljava/io/IOException;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object p1
+
+    .line 61
+    throw p1
+
+    .line 62
+    :cond_2
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 63
+    .line 64
+    const-string p2, "closed"
+
+    .line 65
+    .line 66
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 67
+    .line 68
+    .line 69
+    throw p1
 .end method
 
-.method public final declared-synchronized flush()V
+.method public final c()V
     .locals 1
 
     .line 1
-    monitor-enter p0
+    iget-object v0, p0, LMf/c;->a:LWf/F;
 
     .line 2
-    :try_start_0
-    iget-boolean v0, p0, LMf/c;->b:Z
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 3
-    .line 4
-    if-eqz v0, :cond_0
+    invoke-interface {v0}, LWf/F;->close()V
 
+    .line 4
     .line 5
     .line 6
-    monitor-exit p0
+    return-void
+.end method
 
-    .line 7
+.method public final close()V
+    .locals 4
+
+    .line 1
+    iget-boolean v0, p0, LMf/c;->e:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
     return-void
 
-    .line 8
+    .line 6
     :cond_0
-    :try_start_1
-    iget-object v0, p0, LMf/c;->c:LMf/h;
+    const/4 v0, 0x1
 
+    .line 7
+    iput-boolean v0, p0, LMf/c;->e:Z
+
+    .line 8
     .line 9
-    .line 10
-    iget-object v0, v0, LMf/h;->d:LUf/k;
+    const-wide/16 v0, -0x1
 
+    .line 10
     .line 11
+    iget-wide v2, p0, LMf/c;->b:J
+
     .line 12
-    invoke-interface {v0}, LUf/k;->flush()V
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+    .line 13
+    cmp-long v0, v2, v0
+
+    .line 14
+    .line 15
+    if-eqz v0, :cond_2
+
+    .line 16
+    .line 17
+    iget-wide v0, p0, LMf/c;->d:J
+
+    .line 18
+    .line 19
+    cmp-long v0, v0, v2
+
+    .line 20
+    .line 21
+    if-nez v0, :cond_1
+
+    .line 22
+    .line 23
+    goto :goto_0
+
+    .line 24
+    :cond_1
+    new-instance v0, Ljava/net/ProtocolException;
+
+    .line 25
+    .line 26
+    const-string v1, "unexpected end of stream"
+
+    .line 27
+    .line 28
+    invoke-direct {v0, v1}, Ljava/net/ProtocolException;-><init>(Ljava/lang/String;)V
+
+    .line 29
+    .line 30
+    .line 31
+    throw v0
+
+    .line 32
+    :cond_2
+    :goto_0
+    :try_start_0
+    invoke-virtual {p0}, LMf/c;->c()V
+
+    .line 33
+    .line 34
+    .line 35
+    const/4 v0, 0x0
+
+    .line 36
+    invoke-virtual {p0, v0}, LMf/c;->d(Ljava/io/IOException;)Ljava/io/IOException;
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 37
+    .line 38
+    .line 39
+    return-void
+
+    .line 40
+    :catch_0
+    move-exception v0
+
+    .line 41
+    invoke-virtual {p0, v0}, LMf/c;->d(Ljava/io/IOException;)Ljava/io/IOException;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v0
+
+    .line 45
+    throw v0
+.end method
+
+.method public final d(Ljava/io/IOException;)Ljava/io/IOException;
+    .locals 3
+
+    .line 1
+    iget-boolean v0, p0, LMf/c;->c:Z
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    return-object p1
+
+    .line 6
+    :cond_0
+    const/4 v0, 0x1
+
+    .line 7
+    iput-boolean v0, p0, LMf/c;->c:Z
+
+    .line 8
+    .line 9
+    iget-object v1, p0, LMf/c;->f:LE0/k;
+
+    .line 10
+    .line 11
+    const/4 v2, 0x0
+
+    .line 12
+    invoke-virtual {v1, v2, v0, p1}, LE0/k;->k(ZZLjava/io/IOException;)Ljava/io/IOException;
 
     .line 13
     .line 14
     .line 15
-    monitor-exit p0
+    move-result-object p1
 
     .line 16
-    return-void
-
-    .line 17
-    :catchall_0
-    move-exception v0
-
-    .line 18
-    :try_start_2
-    monitor-exit p0
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    .line 19
-    throw v0
+    return-object p1
 .end method
 
-.method public final timeout()LUf/I;
+.method public final e()V
     .locals 1
 
     .line 1
-    iget-object v0, p0, LMf/c;->a:LUf/r;
+    iget-object v0, p0, LMf/c;->a:LWf/F;
 
     .line 2
     .line 3
+    invoke-interface {v0}, LWf/F;->flush()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final flush()V
+    .locals 1
+
+    .line 1
+    :try_start_0
+    invoke-virtual {p0}, LMf/c;->e()V
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+
+    .line 5
+    :catch_0
+    move-exception v0
+
+    .line 6
+    invoke-virtual {p0, v0}, LMf/c;->d(Ljava/io/IOException;)Ljava/io/IOException;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    throw v0
+.end method
+
+.method public final timeout()LWf/I;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, LMf/c;->a:LWf/F;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, LWf/F;->timeout()LWf/I;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    const-class v1, LMf/c;
+
+    .line 7
+    .line 8
+    invoke-virtual {v1}, Ljava/lang/Class;->getSimpleName()Ljava/lang/String;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
+
+    .line 12
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 13
+    .line 14
+    .line 15
+    const/16 v1, 0x28
+
+    .line 16
+    .line 17
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 18
+    .line 19
+    .line 20
+    iget-object v1, p0, LMf/c;->a:LWf/F;
+
+    .line 21
+    .line 22
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 23
+    .line 24
+    .line 25
+    const/16 v1, 0x29
+
+    .line 26
+    .line 27
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 28
+    .line 29
+    .line 30
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v0
+
+    .line 34
     return-object v0
 .end method

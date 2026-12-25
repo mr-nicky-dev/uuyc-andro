@@ -1,83 +1,82 @@
 package androidx.compose.foundation.text.modifiers;
 
 import A0.AbstractC0055b;
-import B0.i;
-import B1.C0138g;
-import B1.a0;
-import F1.h;
-import Ne.d;
-import Oe.k;
+import B1.C0107g;
+import B1.Z;
+import F1.i;
+import Pe.d;
+import Qe.k;
 import S0.o;
 import Z0.s;
 import java.util.List;
-import p236q1.AbstractC2278a0;
-import p236q1.AbstractC2284f;
+import p234q1.AbstractC2287a0;
+import p234q1.AbstractC2293f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class TextAnnotatedStringElement extends AbstractC2278a0 {
+public final class TextAnnotatedStringElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final C0138g f18375b;
+    public final C0107g f18914b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final a0 f18376c;
+    public final Z f18915c;
     private final s color;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final h f18377d;
+    public final i f18916d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final d f18378e;
+    public final d f18917e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final int f18379f;
+    public final int f18918f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final boolean f18380g;
+    public final boolean f18919g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final int f18381h;
+    public final int f18920h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final int f18382i;
+    public final int f18921i;
     public final List j;
     public final d k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final d f18383l;
+    public final d f18922l;
 
-    public TextAnnotatedStringElement(C0138g c0138g, a0 a0Var, h hVar, d dVar, int i10, boolean z, int i11, int i12, List list, d dVar2, s sVar, d dVar3) {
-        this.f18375b = c0138g;
-        this.f18376c = a0Var;
-        this.f18377d = hVar;
-        this.f18378e = dVar;
-        this.f18379f = i10;
-        this.f18380g = z;
-        this.f18381h = i11;
-        this.f18382i = i12;
+    public TextAnnotatedStringElement(C0107g c0107g, Z z, i iVar, d dVar, int i7, boolean z2, int i10, int i11, List list, d dVar2, s sVar, d dVar3) {
+        this.f18914b = c0107g;
+        this.f18915c = z;
+        this.f18916d = iVar;
+        this.f18917e = dVar;
+        this.f18918f = i7;
+        this.f18919g = z2;
+        this.f18920h = i10;
+        this.f18921i = i11;
         this.j = list;
         this.k = dVar2;
         this.color = sVar;
-        this.f18383l = dVar3;
+        this.f18922l = dVar3;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
         s sVar = this.color;
-        i iVar = new i();
-        iVar.f1988o = this.f18375b;
-        iVar.f1989p = this.f18376c;
-        iVar.f1990q = this.f18377d;
-        iVar.f1991r = this.f18378e;
-        iVar.f1992s = this.f18379f;
-        iVar.f1993t = this.f18380g;
-        iVar.f1994u = this.f18381h;
-        iVar.f1995v = this.f18382i;
-        iVar.f1996w = this.j;
-        iVar.f1997x = this.k;
-        iVar.f1998y = sVar;
-        iVar.z = this.f18383l;
+        B0.i iVar = new B0.i();
+        iVar.f2034o = this.f18914b;
+        iVar.f2035p = this.f18915c;
+        iVar.f2036q = this.f18916d;
+        iVar.f2037r = this.f18917e;
+        iVar.f2038s = this.f18918f;
+        iVar.f2039t = this.f18919g;
+        iVar.f2040u = this.f18920h;
+        iVar.f2041v = this.f18921i;
+        iVar.f2042w = this.j;
+        iVar.f2043x = this.k;
+        iVar.f2044y = sVar;
+        iVar.z = this.f18922l;
         return iVar;
     }
 
@@ -89,160 +88,160 @@ public final class TextAnnotatedStringElement extends AbstractC2278a0 {
             return false;
         }
         TextAnnotatedStringElement textAnnotatedStringElement = (TextAnnotatedStringElement) obj;
-        return k.a(this.color, textAnnotatedStringElement.color) && k.a(this.f18375b, textAnnotatedStringElement.f18375b) && k.a(this.f18376c, textAnnotatedStringElement.f18376c) && k.a(this.j, textAnnotatedStringElement.j) && k.a(this.f18377d, textAnnotatedStringElement.f18377d) && this.f18378e == textAnnotatedStringElement.f18378e && this.f18383l == textAnnotatedStringElement.f18383l && this.f18379f == textAnnotatedStringElement.f18379f && this.f18380g == textAnnotatedStringElement.f18380g && this.f18381h == textAnnotatedStringElement.f18381h && this.f18382i == textAnnotatedStringElement.f18382i && this.k == textAnnotatedStringElement.k;
+        return k.a(this.color, textAnnotatedStringElement.color) && k.a(this.f18914b, textAnnotatedStringElement.f18914b) && k.a(this.f18915c, textAnnotatedStringElement.f18915c) && k.a(this.j, textAnnotatedStringElement.j) && k.a(this.f18916d, textAnnotatedStringElement.f18916d) && this.f18917e == textAnnotatedStringElement.f18917e && this.f18922l == textAnnotatedStringElement.f18922l && this.f18918f == textAnnotatedStringElement.f18918f && this.f18919g == textAnnotatedStringElement.f18919g && this.f18920h == textAnnotatedStringElement.f18920h && this.f18921i == textAnnotatedStringElement.f18921i && this.k == textAnnotatedStringElement.k;
     }
 
     public final int hashCode() {
-        int iHashCode = (this.f18377d.hashCode() + ((this.f18376c.hashCode() + (this.f18375b.hashCode() * 31)) * 31)) * 31;
-        d dVar = this.f18378e;
-        int iE = (((AbstractC0055b.e(AbstractC0055b.b(this.f18379f, (iHashCode + (dVar != null ? dVar.hashCode() : 0)) * 31, 31), 31, this.f18380g) + this.f18381h) * 31) + this.f18382i) * 31;
+        int iHashCode = (this.f18916d.hashCode() + ((this.f18915c.hashCode() + (this.f18914b.hashCode() * 31)) * 31)) * 31;
+        d dVar = this.f18917e;
+        int iE = (((AbstractC0055b.e(AbstractC0055b.b(this.f18918f, (iHashCode + (dVar != null ? dVar.hashCode() : 0)) * 31, 31), 31, this.f18919g) + this.f18920h) * 31) + this.f18921i) * 31;
         List list = this.j;
         int iHashCode2 = (iE + (list != null ? list.hashCode() : 0)) * 31;
         d dVar2 = this.k;
         int iHashCode3 = (iHashCode2 + (dVar2 != null ? dVar2.hashCode() : 0)) * 961;
         s sVar = this.color;
         int iHashCode4 = (iHashCode3 + (sVar != null ? sVar.hashCode() : 0)) * 31;
-        d dVar3 = this.f18383l;
+        d dVar3 = this.f18922l;
         return iHashCode4 + (dVar3 != null ? dVar3.hashCode() : 0);
     }
 
     /* JADX WARN: Code duplicated, block: B:11:0x0028  */
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
         boolean z;
         boolean z2;
-        i iVar = (i) oVar;
+        B0.i iVar = (B0.i) oVar;
         s sVar = this.color;
-        boolean zA = k.a(sVar, iVar.f1998y);
-        iVar.f1998y = sVar;
+        boolean zA = k.a(sVar, iVar.f2044y);
+        iVar.f2044y = sVar;
         if (zA) {
-            a0 a0Var = iVar.f1989p;
-            a0 a0Var2 = this.f18376c;
-            if (a0Var2 == a0Var) {
-                a0Var2.getClass();
-            } else if (!a0Var2.f2122a.b(a0Var.f2122a)) {
+            Z z10 = iVar.f2035p;
+            Z z11 = this.f18915c;
+            if (z11 == z10) {
+                z11.getClass();
+            } else if (!z11.f2161a.b(z10.f2161a)) {
                 z = true;
             }
             z = false;
         } else {
             z = true;
         }
-        String str = iVar.f1988o.f2141b;
-        C0138g c0138g = this.f18375b;
-        boolean zA2 = k.a(str, c0138g.f2141b);
-        boolean z10 = (zA2 && k.a(iVar.f1988o.f2140a, c0138g.f2140a)) ? false : true;
-        if (z10) {
-            iVar.f1988o = c0138g;
+        String str = iVar.f2034o.f2186b;
+        C0107g c0107g = this.f18914b;
+        boolean zA2 = k.a(str, c0107g.f2186b);
+        boolean z12 = (zA2 && k.a(iVar.f2034o.f2185a, c0107g.f2185a)) ? false : true;
+        if (z12) {
+            iVar.f2034o = c0107g;
         }
         if (!zA2) {
-            iVar.f1987D = null;
+            iVar.f2033D = null;
         }
-        a0 a0Var3 = iVar.f1989p;
-        a0 a0Var4 = this.f18376c;
-        boolean z11 = true;
-        boolean z12 = !a0Var3.c(a0Var4);
-        iVar.f1989p = a0Var4;
-        List list = iVar.f1996w;
+        Z z13 = iVar.f2035p;
+        Z z14 = this.f18915c;
+        boolean z15 = true;
+        boolean z16 = !z13.c(z14);
+        iVar.f2035p = z14;
+        List list = iVar.f2042w;
         List list2 = this.j;
         if (!k.a(list, list2)) {
-            iVar.f1996w = list2;
-            z12 = true;
+            iVar.f2042w = list2;
+            z16 = true;
         }
-        int i10 = iVar.f1995v;
-        int i11 = this.f18382i;
-        if (i10 != i11) {
-            iVar.f1995v = i11;
-            z12 = true;
+        int i7 = iVar.f2041v;
+        int i10 = this.f18921i;
+        if (i7 != i10) {
+            iVar.f2041v = i10;
+            z16 = true;
         }
-        int i12 = iVar.f1994u;
-        int i13 = this.f18381h;
-        if (i12 != i13) {
-            iVar.f1994u = i13;
-            z12 = true;
+        int i11 = iVar.f2040u;
+        int i12 = this.f18920h;
+        if (i11 != i12) {
+            iVar.f2040u = i12;
+            z16 = true;
         }
-        boolean z13 = iVar.f1993t;
-        boolean z14 = this.f18380g;
-        if (z13 != z14) {
-            iVar.f1993t = z14;
-            z12 = true;
+        boolean z17 = iVar.f2039t;
+        boolean z18 = this.f18919g;
+        if (z17 != z18) {
+            iVar.f2039t = z18;
+            z16 = true;
         }
-        h hVar = iVar.f1990q;
-        h hVar2 = this.f18377d;
-        if (!k.a(hVar, hVar2)) {
-            iVar.f1990q = hVar2;
-            z12 = true;
+        i iVar2 = iVar.f2036q;
+        i iVar3 = this.f18916d;
+        if (!k.a(iVar2, iVar3)) {
+            iVar.f2036q = iVar3;
+            z16 = true;
         }
-        int i14 = iVar.f1992s;
-        int i15 = this.f18379f;
-        if (i14 == i15) {
-            z11 = z12;
+        int i13 = iVar.f2038s;
+        int i14 = this.f18918f;
+        if (i13 == i14) {
+            z15 = z16;
         } else {
-            iVar.f1992s = i15;
+            iVar.f2038s = i14;
         }
-        d dVar = iVar.f1991r;
-        d dVar2 = this.f18378e;
-        boolean z15 = true;
+        d dVar = iVar.f2037r;
+        d dVar2 = this.f18917e;
+        boolean z19 = true;
         if (dVar != dVar2) {
-            iVar.f1991r = dVar2;
+            iVar.f2037r = dVar2;
             z2 = true;
         } else {
             z2 = false;
         }
-        d dVar3 = iVar.f1997x;
+        d dVar3 = iVar.f2043x;
         d dVar4 = this.k;
         if (dVar3 != dVar4) {
-            iVar.f1997x = dVar4;
+            iVar.f2043x = dVar4;
             z2 = true;
         }
         d dVar5 = iVar.z;
-        d dVar6 = this.f18383l;
+        d dVar6 = this.f18922l;
         if (dVar5 != dVar6) {
             iVar.z = dVar6;
         } else {
-            z15 = z2;
+            z19 = z2;
         }
-        if (z10 || z11 || z15) {
+        if (z12 || z15 || z19) {
             B0.d dVarS0 = iVar.S0();
-            C0138g c0138g2 = iVar.f1988o;
-            a0 a0Var5 = iVar.f1989p;
-            h hVar3 = iVar.f1990q;
-            int i16 = iVar.f1992s;
-            boolean z16 = iVar.f1993t;
-            int i17 = iVar.f1994u;
-            int i18 = iVar.f1995v;
-            List list3 = iVar.f1996w;
-            dVarS0.f1944a = c0138g2;
-            boolean zC = a0Var5.c(dVarS0.k);
-            dVarS0.k = a0Var5;
+            C0107g c0107g2 = iVar.f2034o;
+            Z z20 = iVar.f2035p;
+            i iVar4 = iVar.f2036q;
+            int i15 = iVar.f2038s;
+            boolean z21 = iVar.f2039t;
+            int i16 = iVar.f2040u;
+            int i17 = iVar.f2041v;
+            List list3 = iVar.f2042w;
+            dVarS0.f1990a = c0107g2;
+            boolean zC = z20.c(dVarS0.k);
+            dVarS0.k = z20;
             if (!zC) {
-                dVarS0.f1958q <<= 2;
-                dVarS0.f1953l = null;
-                dVarS0.f1955n = null;
-                dVarS0.f1957p = -1;
-                dVarS0.f1956o = -1;
+                dVarS0.f2004q <<= 2;
+                dVarS0.f1999l = null;
+                dVarS0.f2001n = null;
+                dVarS0.f2003p = -1;
+                dVarS0.f2002o = -1;
             }
-            dVarS0.f1945b = hVar3;
-            dVarS0.f1946c = i16;
-            dVarS0.f1947d = z16;
-            dVarS0.f1948e = i17;
-            dVarS0.f1949f = i18;
-            dVarS0.f1950g = list3;
-            dVarS0.f1958q = (dVarS0.f1958q << 2) | 2;
-            dVarS0.f1953l = null;
-            dVarS0.f1955n = null;
-            dVarS0.f1957p = -1;
-            dVarS0.f1956o = -1;
+            dVarS0.f1991b = iVar4;
+            dVarS0.f1992c = i15;
+            dVarS0.f1993d = z21;
+            dVarS0.f1994e = i16;
+            dVarS0.f1995f = i17;
+            dVarS0.f1996g = list3;
+            dVarS0.f2004q = (dVarS0.f2004q << 2) | 2;
+            dVarS0.f1999l = null;
+            dVarS0.f2001n = null;
+            dVarS0.f2003p = -1;
+            dVarS0.f2002o = -1;
         }
-        if (iVar.f12611n) {
-            if (z10 || (z && iVar.f1986C != null)) {
-                AbstractC2284f.n(iVar);
+        if (iVar.f12658n) {
+            if (z12 || (z && iVar.f2032C != null)) {
+                AbstractC2293f.n(iVar);
             }
-            if (z10 || z11 || z15) {
-                AbstractC2284f.m(iVar);
-                AbstractC2284f.l(iVar);
+            if (z12 || z15 || z19) {
+                AbstractC2293f.m(iVar);
+                AbstractC2293f.l(iVar);
             }
             if (z) {
-                AbstractC2284f.l(iVar);
+                AbstractC2293f.l(iVar);
             }
         }
     }

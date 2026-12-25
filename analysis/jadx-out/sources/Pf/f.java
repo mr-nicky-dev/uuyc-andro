@@ -1,90 +1,97 @@
 package Pf;
 
-import java.lang.reflect.InvocationTargetException;
-import java.lang.reflect.Method;
-import java.util.List;
-import javax.net.ssl.SSLSocket;
+import A0.AbstractC0055b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class f implements m {
-
-    /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static final e f11368f = new e();
+public abstract class f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Class f11369a;
+    public static final Wf.m f11305a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Method f11370b;
+    public static final String[] f11306b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Method f11371c;
+    public static final String[] f11307c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final Method f11372d;
+    public static final String[] f11308d;
 
-    /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final Method f11373e;
-
-    public f(Class cls) throws NoSuchMethodException {
-        this.f11369a = cls;
-        Method declaredMethod = cls.getDeclaredMethod("setUseSessionTickets", Boolean.TYPE);
-        Oe.k.d(declaredMethod, "sslSocketClass.getDeclar…:class.javaPrimitiveType)");
-        this.f11370b = declaredMethod;
-        this.f11371c = cls.getMethod("setHostname", String.class);
-        this.f11372d = cls.getMethod("getAlpnSelectedProtocol", null);
-        this.f11373e = cls.getMethod("setAlpnProtocols", byte[].class);
-    }
-
-    @Override // Pf.m
-    public final boolean a(SSLSocket sSLSocket) {
-        return this.f11369a.isInstance(sSLSocket);
-    }
-
-    @Override // Pf.m
-    public final String b(SSLSocket sSLSocket) {
-        if (this.f11369a.isInstance(sSLSocket)) {
-            try {
-                byte[] bArr = (byte[]) this.f11372d.invoke(sSLSocket, null);
-                if (bArr != null) {
-                    return new String(bArr, Xe.a.f15844a);
-                }
-            } catch (IllegalAccessException e5) {
-                throw new AssertionError(e5);
-            } catch (InvocationTargetException e8) {
-                Throwable cause = e8.getCause();
-                if (!(cause instanceof NullPointerException) || !Oe.k.a(((NullPointerException) cause).getMessage(), "ssl == null")) {
-                    throw new AssertionError(e8);
-                }
-            }
+    static {
+        Wf.m mVar = Wf.m.f15221d;
+        f11305a = p151k8.c.f("PRI * HTTP/2.0\r\n\r\nSM\r\n\r\n");
+        f11306b = new String[]{"DATA", "HEADERS", "PRIORITY", "RST_STREAM", "SETTINGS", "PUSH_PROMISE", "PING", "GOAWAY", "WINDOW_UPDATE", "CONTINUATION"};
+        f11307c = new String[64];
+        String[] strArr = new String[256];
+        for (int i7 = 0; i7 < 256; i7++) {
+            String binaryString = Integer.toBinaryString(i7);
+            Qe.k.d(binaryString, "toBinaryString(it)");
+            strArr[i7] = Ze.u.u0(Jf.b.h("%8s", binaryString), ' ', '0');
         }
-        return null;
-    }
-
-    @Override // Pf.m
-    public final void c(SSLSocket sSLSocket, String str, List list) {
-        Oe.k.e(list, "protocols");
-        if (this.f11369a.isInstance(sSLSocket)) {
-            try {
-                this.f11370b.invoke(sSLSocket, Boolean.TRUE);
-                if (str != null) {
-                    this.f11371c.invoke(sSLSocket, str);
-                }
-                Method method = this.f11373e;
-                Of.n nVar = Of.n.f11181a;
-                method.invoke(sSLSocket, w5.a.j(list));
-            } catch (IllegalAccessException e5) {
-                throw new AssertionError(e5);
-            } catch (InvocationTargetException e8) {
-                throw new AssertionError(e8);
+        f11308d = strArr;
+        String[] strArr2 = f11307c;
+        strArr2[0] = "";
+        strArr2[1] = "END_STREAM";
+        int[] iArr = {1};
+        strArr2[8] = "PADDED";
+        int i10 = iArr[0];
+        strArr2[i10 | 8] = AbstractC0055b.o(new StringBuilder(), strArr2[i10], "|PADDED");
+        strArr2[4] = "END_HEADERS";
+        strArr2[32] = "PRIORITY";
+        strArr2[36] = "END_HEADERS|PRIORITY";
+        int[] iArr2 = {4, 32, 36};
+        for (int i11 = 0; i11 < 3; i11++) {
+            int i12 = iArr2[i11];
+            int i13 = iArr[0];
+            String[] strArr3 = f11307c;
+            int i14 = i13 | i12;
+            strArr3[i14] = strArr3[i13] + '|' + strArr3[i12];
+            StringBuilder sb2 = new StringBuilder();
+            sb2.append(strArr3[i13]);
+            sb2.append('|');
+            strArr3[i14 | 8] = AbstractC0055b.o(sb2, strArr3[i12], "|PADDED");
+        }
+        int length = f11307c.length;
+        for (int i15 = 0; i15 < length; i15++) {
+            String[] strArr4 = f11307c;
+            if (strArr4[i15] == null) {
+                strArr4[i15] = f11308d[i15];
             }
         }
     }
 
-    @Override // Pf.m
-    public final boolean isSupported() {
-        boolean z = Of.c.f11162e;
-        return Of.c.f11162e;
+    /* JADX WARN: Code duplicated, block: B:38:0x0067  */
+    public static String a(int i7, int i10, int i11, int i12, boolean z) {
+        String strV0;
+        String str;
+        String[] strArr = f11306b;
+        String strH = i11 < strArr.length ? strArr[i11] : Jf.b.h("0x%02x", Integer.valueOf(i11));
+        if (i12 == 0) {
+            strV0 = "";
+        } else {
+            String[] strArr2 = f11308d;
+            if (i11 == 2 || i11 == 3) {
+                strV0 = strArr2[i12];
+            } else if (i11 == 4 || i11 == 6) {
+                strV0 = i12 == 1 ? "ACK" : strArr2[i12];
+            } else if (i11 == 7 || i11 == 8) {
+                strV0 = strArr2[i12];
+            } else {
+                String[] strArr3 = f11307c;
+                if (i12 < strArr3.length) {
+                    str = strArr3[i12];
+                    Qe.k.b(str);
+                } else {
+                    str = strArr2[i12];
+                }
+                if (i11 != 5 || (i12 & 4) == 0) {
+                    strV0 = (i11 != 0 || (i12 & 32) == 0) ? str : Ze.u.v0(str, "PRIORITY", "COMPRESSED");
+                } else {
+                    strV0 = Ze.u.v0(str, "HEADERS", "PUSH_PROMISE");
+                }
+            }
+        }
+        return Jf.b.h("%s 0x%08x %5d %-13s %s", z ? "<<" : ">>", Integer.valueOf(i7), Integer.valueOf(i10), strH, strV0);
     }
 }

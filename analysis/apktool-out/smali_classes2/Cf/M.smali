@@ -1,218 +1,290 @@
-.class public final enum LCf/M;
-.super Ljava/lang/Enum;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final LCf/M;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
-
-# static fields
-.field public static final enum c:LCf/M;
-
-.field public static final enum d:LCf/M;
-
-.field public static final enum e:LCf/M;
-
-.field public static final enum f:LCf/M;
-
-.field public static final synthetic g:[LCf/M;
-
-.field public static final synthetic h:LFe/b;
+# interfaces
+.implements Ljava/util/Map$Entry;
+.implements LRe/a;
 
 
 # instance fields
-.field public final a:C
+.field public final a:Ljava/lang/Object;
 
-.field public final b:C
+.field public final b:Ljava/lang/Object;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 9
+.method public constructor <init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    .locals 0
 
     .line 1
-    new-instance v0, LCf/M;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "OBJ"
-
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    iput-object p1, p0, LCf/M;->a:Ljava/lang/Object;
 
+    .line 5
     .line 6
-    const/16 v3, 0x7b
+    iput-object p2, p0, LCf/M;->b:Ljava/lang/Object;
 
     .line 7
     .line 8
-    const/16 v4, 0x7d
+    return-void
+.end method
+
+
+# virtual methods
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, LCf/M;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
 
     .line 9
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LCf/M;-><init>(Ljava/lang/String;ICC)V
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, LCf/M;
+
+    .line 12
+    .line 13
+    iget-object v1, p0, LCf/M;->a:Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    iget-object v3, p1, LCf/M;->a:Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    if-nez v1, :cond_2
+
+    .line 22
+    .line 23
+    return v2
+
+    .line 24
+    :cond_2
+    iget-object v1, p0, LCf/M;->b:Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    iget-object p1, p1, LCf/M;->b:Ljava/lang/Object;
+
+    .line 27
+    .line 28
+    invoke-static {v1, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 29
+    .line 30
+    .line 31
+    move-result p1
+
+    .line 32
+    if-nez p1, :cond_3
+
+    .line 33
+    .line 34
+    return v2
+
+    .line 35
+    :cond_3
+    return v0
+.end method
+
+.method public final getKey()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, LCf/M;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final getValue()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, LCf/M;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final hashCode()I
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    iget-object v1, p0, LCf/M;->a:Ljava/lang/Object;
+
+    .line 3
+    .line 4
+    if-nez v1, :cond_0
+
+    .line 5
+    .line 6
+    move v1, v0
+
+    .line 7
+    goto :goto_0
+
+    .line 8
+    :cond_0
+    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result v1
+
+    .line 12
+    :goto_0
+    mul-int/lit8 v1, v1, 0x1f
+
+    .line 13
+    .line 14
+    iget-object v2, p0, LCf/M;->b:Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    if-nez v2, :cond_1
+
+    .line 17
+    .line 18
+    goto :goto_1
+
+    .line 19
+    :cond_1
+    invoke-virtual {v2}, Ljava/lang/Object;->hashCode()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v0
+
+    .line 23
+    :goto_1
+    add-int/2addr v1, v0
+
+    .line 24
+    return v1
+.end method
+
+.method public final setValue(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    new-instance p1, Ljava/lang/UnsupportedOperationException;
+
+    .line 2
+    .line 3
+    const-string v0, "Operation is not supported for read-only collection"
+
+    .line 4
+    .line 5
+    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    throw p1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "MapEntry(key="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, LCf/M;->a:Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 11
     .line 12
     .line 13
-    sput-object v0, LCf/M;->c:LCf/M;
+    const-string v1, ", value="
 
     .line 14
     .line 15
-    new-instance v1, LCf/M;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 16
     .line 17
-    const-string v2, "LIST"
-
     .line 18
-    .line 19
-    const/4 v5, 0x1
+    iget-object v1, p0, LCf/M;->b:Ljava/lang/Object;
 
+    .line 19
     .line 20
-    const/16 v6, 0x5b
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 21
     .line 22
-    const/16 v7, 0x5d
-
     .line 23
-    .line 24
-    invoke-direct {v1, v2, v5, v6, v7}, LCf/M;-><init>(Ljava/lang/String;ICC)V
+    const/16 v1, 0x29
 
+    .line 24
     .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
     .line 26
     .line 27
-    sput-object v1, LCf/M;->d:LCf/M;
-
     .line 28
-    .line 29
-    new-instance v2, LCf/M;
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
+    .line 29
     .line 30
     .line 31
-    const-string v5, "MAP"
+    move-result-object v0
 
     .line 32
-    .line 33
-    const/4 v8, 0x2
-
-    .line 34
-    invoke-direct {v2, v5, v8, v3, v4}, LCf/M;-><init>(Ljava/lang/String;ICC)V
-
-    .line 35
-    .line 36
-    .line 37
-    sput-object v2, LCf/M;->e:LCf/M;
-
-    .line 38
-    .line 39
-    new-instance v3, LCf/M;
-
-    .line 40
-    .line 41
-    const-string v4, "POLY_OBJ"
-
-    .line 42
-    .line 43
-    const/4 v5, 0x3
-
-    .line 44
-    invoke-direct {v3, v4, v5, v6, v7}, LCf/M;-><init>(Ljava/lang/String;ICC)V
-
-    .line 45
-    .line 46
-    .line 47
-    sput-object v3, LCf/M;->f:LCf/M;
-
-    .line 48
-    .line 49
-    filled-new-array {v0, v1, v2, v3}, [LCf/M;
-
-    .line 50
-    .line 51
-    .line 52
-    move-result-object v0
-
-    .line 53
-    sput-object v0, LCf/M;->g:[LCf/M;
-
-    .line 54
-    .line 55
-    invoke-static {v0}, LD5/a;->A([Ljava/lang/Enum;)LFe/b;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object v0
-
-    .line 59
-    sput-object v0, LCf/M;->h:LFe/b;
-
-    .line 60
-    .line 61
-    return-void
-.end method
-
-.method public constructor <init>(Ljava/lang/String;ICC)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0, p1, p2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-char p3, p0, LCf/M;->a:C
-
-    .line 5
-    .line 6
-    iput-char p4, p0, LCf/M;->b:C
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-.method public static valueOf(Ljava/lang/String;)LCf/M;
-    .locals 1
-
-    .line 1
-    const-class v0, LCf/M;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, LCf/M;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[LCf/M;
-    .locals 1
-
-    .line 1
-    sget-object v0, LCf/M;->g:[LCf/M;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [LCf/M;
-
-    .line 8
-    .line 9
     return-object v0
 .end method

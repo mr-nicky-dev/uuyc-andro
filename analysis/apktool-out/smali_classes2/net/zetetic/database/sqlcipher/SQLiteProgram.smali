@@ -1,6 +1,6 @@
 .class public abstract Lnet/zetetic/database/sqlcipher/SQLiteProgram;
 .super Lnet/zetetic/database/sqlcipher/SQLiteClosable;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ln3/e;
@@ -124,7 +124,7 @@
     .line 34
     .line 35
     .line 36
-    invoke-virtual {p1}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->C()Lnet/zetetic/database/sqlcipher/SQLiteSession;
+    invoke-virtual {p1}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->K()Lnet/zetetic/database/sqlcipher/SQLiteSession;
 
     .line 37
     .line 38
@@ -132,7 +132,7 @@
     move-result-object p1
 
     .line 40
-    invoke-static {v1}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->y(Z)I
+    invoke-static {v1}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->J(Z)I
 
     .line 41
     .line 42
@@ -379,31 +379,11 @@
 
 
 # virtual methods
-.method public final E(IJ)V
+.method public final E(I[B)V
     .locals 0
 
     .line 1
-    invoke-static {p2, p3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p2
-
-    .line 5
-    invoke-virtual {p0, p1, p2}, Lnet/zetetic/database/sqlcipher/SQLiteProgram;->i(ILjava/lang/Object;)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-.method public final M(I[B)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Lnet/zetetic/database/sqlcipher/SQLiteProgram;->i(ILjava/lang/Object;)V
+    invoke-virtual {p0, p1, p2}, Lnet/zetetic/database/sqlcipher/SQLiteProgram;->h(ILjava/lang/Object;)V
 
     .line 2
     .line 3
@@ -411,7 +391,7 @@
     return-void
 .end method
 
-.method public final V(DI)V
+.method public final Q(DI)V
     .locals 0
 
     .line 1
@@ -423,7 +403,7 @@
     move-result-object p1
 
     .line 5
-    invoke-virtual {p0, p3, p1}, Lnet/zetetic/database/sqlcipher/SQLiteProgram;->i(ILjava/lang/Object;)V
+    invoke-virtual {p0, p3, p1}, Lnet/zetetic/database/sqlcipher/SQLiteProgram;->h(ILjava/lang/Object;)V
 
     .line 6
     .line 7
@@ -431,14 +411,14 @@
     return-void
 .end method
 
-.method public final W(I)V
+.method public final R(I)V
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-virtual {p0, p1, v0}, Lnet/zetetic/database/sqlcipher/SQLiteProgram;->i(ILjava/lang/Object;)V
+    invoke-virtual {p0, p1, v0}, Lnet/zetetic/database/sqlcipher/SQLiteProgram;->h(ILjava/lang/Object;)V
 
     .line 3
     .line 4
@@ -454,7 +434,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p0, p1, p2}, Lnet/zetetic/database/sqlcipher/SQLiteProgram;->i(ILjava/lang/Object;)V
+    invoke-virtual {p0, p1, p2}, Lnet/zetetic/database/sqlcipher/SQLiteProgram;->h(ILjava/lang/Object;)V
 
     .line 4
     .line 5
@@ -515,7 +495,7 @@
     return-void
 .end method
 
-.method public final i(ILjava/lang/Object;)V
+.method public final h(ILjava/lang/Object;)V
     .locals 4
 
     .line 1
@@ -579,4 +559,24 @@
     .line 28
     .line 29
     throw p2
+.end method
+
+.method public final z(IJ)V
+    .locals 0
+
+    .line 1
+    invoke-static {p2, p3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p2
+
+    .line 5
+    invoke-virtual {p0, p1, p2}, Lnet/zetetic/database/sqlcipher/SQLiteProgram;->h(ILjava/lang/Object;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
 .end method

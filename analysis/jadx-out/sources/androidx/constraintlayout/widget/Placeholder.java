@@ -5,27 +5,27 @@ import android.graphics.Paint;
 import android.graphics.Rect;
 import android.graphics.Typeface;
 import android.view.View;
-import p076f2.c;
+import p078f2.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Placeholder extends View {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f18764a;
+    public int f19304a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public View f18765b;
+    public View f19305b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f18766c;
+    public int f19306c;
 
     public View getContent() {
-        return this.f18765b;
+        return this.f19305b;
     }
 
     public int getEmptyVisibility() {
-        return this.f18766c;
+        return this.f19306c;
     }
 
     @Override // android.view.View
@@ -47,25 +47,25 @@ public class Placeholder extends View {
         }
     }
 
-    public void setContentId(int i10) {
+    public void setContentId(int i7) {
         View viewFindViewById;
-        if (this.f18764a == i10) {
+        if (this.f19304a == i7) {
             return;
         }
-        View view = this.f18765b;
+        View view = this.f19305b;
         if (view != null) {
             view.setVisibility(0);
-            ((c) this.f18765b.getLayoutParams()).f35045f0 = false;
-            this.f18765b = null;
+            ((c) this.f19305b.getLayoutParams()).f34100f0 = false;
+            this.f19305b = null;
         }
-        this.f18764a = i10;
-        if (i10 == -1 || (viewFindViewById = ((View) getParent()).findViewById(i10)) == null) {
+        this.f19304a = i7;
+        if (i7 == -1 || (viewFindViewById = ((View) getParent()).findViewById(i7)) == null) {
             return;
         }
         viewFindViewById.setVisibility(8);
     }
 
-    public void setEmptyVisibility(int i10) {
-        this.f18766c = i10;
+    public void setEmptyVisibility(int i7) {
+        this.f19306c = i7;
     }
 }

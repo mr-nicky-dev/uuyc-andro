@@ -1,12 +1,12 @@
 package androidx.compose.ui.platform;
 
-import Oe.k;
-import p236q1.AbstractC2278a0;
-import p250r1.C0;
+import Qe.k;
+import p234q1.AbstractC2287a0;
+import p249r1.C0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class TestTagElement extends AbstractC2278a0 {
+final class TestTagElement extends AbstractC2287a0 {
     private final String tag;
 
     public TestTagElement(String str) {
@@ -27,16 +27,16 @@ final class TestTagElement extends AbstractC2278a0 {
         return this.tag.hashCode();
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public C0 create() {
         String str = this.tag;
         C0 c10 = new C0();
-        c10.f44293o = str;
+        c10.f44547o = str;
         return c10;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public void update(C0 c10) {
-        c10.f44293o = this.tag;
+        c10.f44547o = this.tag;
     }
 }

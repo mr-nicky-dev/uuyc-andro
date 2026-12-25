@@ -1,14 +1,14 @@
 .class public final Lcom/remote/proto/MuMuNotifyResult;
 .super Lcom/remote/proto/MuMuOperateResp;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public c:I
 
-.field public d:Lbc/Y7;
+.field public d:Ldc/Y7;
 
-.field public e:Lbc/W7;
+.field public e:Ldc/W7;
 
 
 # direct methods
@@ -36,16 +36,16 @@
 
 
 # virtual methods
-.method public final a(Lbc/U3;)V
+.method public final a(Ldc/U3;)V
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, Lac/k;->a(Lbc/U3;)V
+    invoke-super {p0, p1}, Lcc/k;->a(Ldc/U3;)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p1, Lbc/U3;->i:Lbc/k4;
+    iget-object p1, p1, Ldc/U3;->i:Ldc/k4;
 
     .line 5
     .line 6
@@ -53,7 +53,7 @@
 
     .line 7
     .line 8
-    iget-object p1, p1, Lbc/k4;->i:Lbc/i4;
+    iget-object p1, p1, Ldc/k4;->i:Ldc/i4;
 
     .line 9
     .line 10
@@ -61,7 +61,7 @@
 
     .line 11
     .line 12
-    iget v0, p1, Lbc/i4;->d:I
+    iget v0, p1, Ldc/i4;->d:I
 
     .line 13
     .line 14
@@ -69,19 +69,19 @@
 
     .line 15
     .line 16
-    iget-object v0, p1, Lbc/i4;->e:Lbc/Y7;
+    iget-object v0, p1, Ldc/i4;->e:Ldc/Y7;
 
     .line 17
     .line 18
-    iput-object v0, p0, Lcom/remote/proto/MuMuNotifyResult;->d:Lbc/Y7;
+    iput-object v0, p0, Lcom/remote/proto/MuMuNotifyResult;->d:Ldc/Y7;
 
     .line 19
     .line 20
-    iget-object p1, p1, Lbc/i4;->f:Lbc/W7;
+    iget-object p1, p1, Ldc/i4;->f:Ldc/W7;
 
     .line 21
     .line 22
-    iput-object p1, p0, Lcom/remote/proto/MuMuNotifyResult;->e:Lbc/W7;
+    iput-object p1, p0, Lcom/remote/proto/MuMuNotifyResult;->e:Ldc/W7;
 
     .line 23
     .line 24

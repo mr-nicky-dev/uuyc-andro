@@ -9,51 +9,50 @@ import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserFactory;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class hn {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static hn f31530a;
+    private static hn f30748a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Map<String, Object> f473a = new ConcurrentHashMap();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Map<String, Object> f31531b = new ConcurrentHashMap();
+    private Map<String, Object> f30749b = new ConcurrentHashMap();
 
     private hn() throws Throwable {
-        m563a();
+        m562a();
     }
 
     private String a(String str, String str2) {
-        StringBuilder sbK = c0.k("<", str, "/>");
+        StringBuilder sbJ = com.meizu.cloud.pushsdk.handler.e.j("<", str, "/>");
         if (str != null) {
-            sbK.append("<");
-            sbK.append(str2);
-            sbK.append("/>");
+            sbJ.append("<");
+            sbJ.append(str2);
+            sbJ.append("/>");
         }
-        return sbK.toString();
+        return sbJ.toString();
     }
 
     public static synchronized hn a() {
         try {
-            if (f31530a == null) {
-                f31530a = new hn();
+            if (f30748a == null) {
+                f30748a = new hn();
             }
         } catch (Throwable th) {
             throw th;
         }
-        return f31530a;
+        return f30748a;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m563a() throws Throwable {
+    public void m562a() throws Throwable {
         InputStream inputStreamOpenStream;
         try {
-            for (ClassLoader classLoader : m561a()) {
+            for (ClassLoader classLoader : m560a()) {
                 Enumeration<URL> resources = classLoader.getResources("META-INF/smack.providers");
                 while (resources.hasMoreElements()) {
                     try {
@@ -76,13 +75,13 @@ public class hn {
                                         xmlPullParserNewPullParser.next();
                                         String strNextText3 = xmlPullParserNewPullParser.nextText();
                                         String strA = a(strNextText, strNextText2);
-                                        if (!this.f31531b.containsKey(strA)) {
+                                        if (!this.f30749b.containsKey(strA)) {
                                             try {
                                                 Class<?> cls = Class.forName(strNextText3);
                                                 if (hl.class.isAssignableFrom(cls)) {
-                                                    this.f31531b.put(strA, cls.newInstance());
+                                                    this.f30749b.put(strA, cls.newInstance());
                                                 } else if (he.class.isAssignableFrom(cls)) {
-                                                    this.f31531b.put(strA, cls);
+                                                    this.f30749b.put(strA, cls);
                                                 }
                                             } catch (ClassNotFoundException e5) {
                                                 e5.printStackTrace();
@@ -136,7 +135,7 @@ public class hn {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public Object m562a(String str, String str2) {
+    public Object m561a(String str, String str2) {
         return this.f473a.get(a(str, str2));
     }
 
@@ -148,11 +147,11 @@ public class hn {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private ClassLoader[] m561a() {
+    private ClassLoader[] m560a() {
         ClassLoader[] classLoaderArr = {hn.class.getClassLoader(), Thread.currentThread().getContextClassLoader()};
         ArrayList arrayList = new ArrayList();
-        for (int i10 = 0; i10 < 2; i10++) {
-            ClassLoader classLoader = classLoaderArr[i10];
+        for (int i7 = 0; i7 < 2; i7++) {
+            ClassLoader classLoader = classLoaderArr[i7];
             if (classLoader != null) {
                 arrayList.add(classLoader);
             }

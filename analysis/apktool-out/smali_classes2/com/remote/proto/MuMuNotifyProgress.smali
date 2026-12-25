@@ -1,6 +1,6 @@
 .class public final Lcom/remote/proto/MuMuNotifyProgress;
 .super Lcom/remote/proto/MuMuOperateResp;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -34,16 +34,16 @@
 
 
 # virtual methods
-.method public final a(Lbc/U3;)V
+.method public final a(Ldc/U3;)V
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, Lac/k;->a(Lbc/U3;)V
+    invoke-super {p0, p1}, Lcc/k;->a(Ldc/U3;)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p1, Lbc/U3;->i:Lbc/k4;
+    iget-object p1, p1, Ldc/U3;->i:Ldc/k4;
 
     .line 5
     .line 6
@@ -51,7 +51,7 @@
 
     .line 7
     .line 8
-    iget-object p1, p1, Lbc/k4;->h:Lbc/g4;
+    iget-object p1, p1, Ldc/k4;->h:Ldc/g4;
 
     .line 9
     .line 10
@@ -59,7 +59,7 @@
 
     .line 11
     .line 12
-    iget v0, p1, Lbc/g4;->d:I
+    iget v0, p1, Ldc/g4;->d:I
 
     .line 13
     .line 14
@@ -67,7 +67,7 @@
 
     .line 15
     .line 16
-    iget p1, p1, Lbc/g4;->f:I
+    iget p1, p1, Ldc/g4;->f:I
 
     .line 17
     .line 18

@@ -1,14 +1,14 @@
 .class public final Lw8/a;
-.super LWb/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LYb/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:Lye/p;
+.field public final a:LAe/q;
 
-.field public final b:Lye/p;
+.field public final b:LAe/q;
 
-.field public final c:Lye/p;
+.field public final c:LAe/q;
 
 
 # direct methods
@@ -16,321 +16,328 @@
     .locals 4
 
     .line 1
-    invoke-direct {p0}, LWb/a;-><init>()V
+    invoke-direct {p0}, LYb/a;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lvf/i;
+    new-instance v0, Lt9/D2;
 
     .line 5
     .line 6
-    const/4 v1, 0x3
+    const/16 v1, 0x18
 
     .line 7
-    invoke-direct {v0, v1}, Lvf/i;-><init>(I)V
-
     .line 8
+    invoke-direct {v0, v1}, Lt9/D2;-><init>(I)V
+
     .line 9
     .line 10
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
-
     .line 11
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
+
     .line 12
     .line 13
+    .line 14
     move-result-object v0
 
-    .line 14
-    iput-object v0, p0, Lw8/a;->a:Lye/p;
-
     .line 15
+    iput-object v0, p0, Lw8/a;->a:LAe/q;
+
     .line 16
-    new-instance v0, Lvf/i;
-
     .line 17
-    .line 18
-    const/4 v1, 0x4
+    new-instance v0, Lt9/D2;
 
+    .line 18
     .line 19
-    invoke-direct {v0, v1}, Lvf/i;-><init>(I)V
+    const/16 v1, 0x19
 
     .line 20
     .line 21
-    .line 22
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-direct {v0, v1}, Lt9/D2;-><init>(I)V
 
+    .line 22
     .line 23
     .line 24
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
+
     .line 25
+    .line 26
+    .line 27
     move-result-object v0
 
-    .line 26
-    iput-object v0, p0, Lw8/a;->b:Lye/p;
-
-    .line 27
     .line 28
-    sget-object v0, Lha/f;->a:Lcom/remote/app/BlinkApplication;
+    iput-object v0, p0, Lw8/a;->b:LAe/q;
 
     .line 29
     .line 30
-    new-instance v0, Lia/l;
+    sget-object v0, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 31
     .line 32
-    const/4 v1, 0x6
+    new-instance v0, Lh9/q;
 
     .line 33
-    const/4 v2, 0x2
-
     .line 34
-    const/4 v3, 0x0
+    const/4 v1, 0x2
 
     .line 35
-    invoke-direct {v0, v2, v3, v1}, Lia/l;-><init>(ILCe/d;I)V
+    const/16 v2, 0xa
 
     .line 36
     .line 37
+    const/4 v3, 0x0
+
     .line 38
-    sget-object v1, Lef/c0;->a:Lef/c0;
+    invoke-direct {v0, v1, v3, v2}, Lh9/q;-><init>(ILEe/e;I)V
 
     .line 39
     .line 40
-    invoke-static {v1, v0}, Lhe/c;->G(Lef/B;LNe/f;)Lef/z0;
-
     .line 41
+    sget-object v1, Lgf/c0;->a:Lgf/c0;
+
     .line 42
     .line 43
-    new-instance v0, Lvf/i;
+    invoke-static {v1, v0}, Lm5/d;->V(Lgf/B;LPe/f;)Lgf/z0;
 
     .line 44
     .line 45
-    invoke-direct {v0, v2}, Lvf/i;-><init>(I)V
-
     .line 46
+    new-instance v0, Lt9/D2;
+
     .line 47
     .line 48
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    const/16 v1, 0x17
 
     .line 49
     .line 50
+    invoke-direct {v0, v1}, Lt9/D2;-><init>(I)V
+
     .line 51
-    move-result-object v0
-
     .line 52
-    iput-object v0, p0, Lw8/a;->c:Lye/p;
-
     .line 53
-    .line 54
-    invoke-static {}, Lcom/netease/nis/quicklogin/QuickLogin;->getInstance()Lcom/netease/nis/quicklogin/QuickLogin;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
+    .line 54
     .line 55
     .line 56
-    .line 57
     move-result-object v0
 
+    .line 57
+    iput-object v0, p0, Lw8/a;->c:LAe/q;
+
     .line 58
-    sget-object v1, Lha/f;->a:Lcom/remote/app/BlinkApplication;
-
     .line 59
-    .line 60
-    invoke-static {}, Lha/f;->a()Landroid/app/Application;
+    invoke-static {}, Lcom/netease/nis/quicklogin/QuickLogin;->getInstance()Lcom/netease/nis/quicklogin/QuickLogin;
 
+    .line 60
     .line 61
     .line 62
+    move-result-object v0
+
     .line 63
-    move-result-object v1
+    sget-object v1, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 64
-    const-string v2, "f4d911b822574eada7dd2ce3db55829f"
-
     .line 65
-    .line 66
-    invoke-virtual {v0, v1, v2}, Lcom/netease/nis/quicklogin/QuickLogin;->init(Landroid/content/Context;Ljava/lang/String;)V
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
 
+    .line 66
     .line 67
     .line 68
+    move-result-object v1
+
     .line 69
-    invoke-static {}, Lcom/netease/nis/quicklogin/QuickLogin;->getInstance()Lcom/netease/nis/quicklogin/QuickLogin;
+    const-string v2, "f4d911b822574eada7dd2ce3db55829f"
 
     .line 70
     .line 71
+    invoke-virtual {v0, v1, v2}, Lcom/netease/nis/quicklogin/QuickLogin;->init(Landroid/content/Context;Ljava/lang/String;)V
+
     .line 72
-    move-result-object v0
-
     .line 73
-    const/4 v1, 0x0
-
     .line 74
-    invoke-virtual {v0, v1}, Lcom/netease/nis/quicklogin/QuickLogin;->setDebugMode(Z)V
+    invoke-static {}, Lcom/netease/nis/quicklogin/QuickLogin;->getInstance()Lcom/netease/nis/quicklogin/QuickLogin;
 
     .line 75
     .line 76
     .line 77
-    invoke-virtual {p0}, Lw8/a;->j()LF8/i;
-
-    .line 78
-    .line 79
-    .line 80
     move-result-object v0
 
-    .line 81
-    invoke-virtual {p0}, Lw8/a;->h()Lz8/a;
+    .line 78
+    const/4 v1, 0x0
 
+    .line 79
+    invoke-virtual {v0, v1}, Lcom/netease/nis/quicklogin/QuickLogin;->setDebugMode(Z)V
+
+    .line 80
+    .line 81
     .line 82
+    invoke-virtual {p0}, Lw8/a;->i()LF8/i;
+
     .line 83
     .line 84
-    move-result-object v1
-
     .line 85
-    const-string v2, "null cannot be cast to non-null type com.remote.account.service.ConfigService"
+    move-result-object v0
 
     .line 86
-    .line 87
-    invoke-static {v1, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0}, Lw8/a;->g()Lz8/a;
 
+    .line 87
     .line 88
     .line 89
+    move-result-object v1
+
     .line 90
-    check-cast v1, LF8/q;
+    const-string v2, "null cannot be cast to non-null type com.remote.account.service.ConfigService"
 
     .line 91
     .line 92
-    invoke-virtual {v0, v1}, LF8/i;->b(Lx8/a;)V
+    invoke-static {v1, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 93
     .line 94
     .line 95
-    invoke-virtual {p0}, Lw8/a;->j()LF8/i;
+    check-cast v1, LF8/q;
 
     .line 96
     .line 97
+    invoke-virtual {v0, v1}, LF8/i;->b(Lx8/a;)V
+
     .line 98
-    move-result-object v0
-
     .line 99
-    invoke-virtual {p0}, Lw8/a;->c()LF8/f;
-
     .line 100
+    invoke-virtual {p0}, Lw8/a;->i()LF8/i;
+
     .line 101
     .line 102
-    move-result-object v1
-
     .line 103
-    const-string v2, "null cannot be cast to non-null type com.remote.account.service.AccountService"
+    move-result-object v0
 
     .line 104
-    .line 105
-    invoke-static {v1, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0}, Lw8/a;->f()LF8/f;
 
+    .line 105
     .line 106
     .line 107
+    move-result-object v1
+
     .line 108
-    invoke-virtual {v0, v1}, LF8/i;->b(Lx8/a;)V
+    const-string v2, "null cannot be cast to non-null type com.remote.account.service.AccountService"
 
     .line 109
     .line 110
-    .line 111
-    sget-object v0, Ljg/a;->b:Lu8/a;
+    invoke-static {v1, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 111
     .line 112
     .line 113
-    if-eqz v0, :cond_0
+    invoke-virtual {v0, v1}, LF8/i;->b(Lx8/a;)V
 
     .line 114
     .line 115
+    .line 116
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 117
+    .line 118
+    if-eqz v0, :cond_0
+
+    .line 119
+    .line 120
     iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
 
-    .line 116
-    .line 117
-    check-cast v0, Lsg/a;
-
-    .line 118
-    .line 119
-    iget-object v0, v0, Lsg/a;->d:Lug/a;
-
-    .line 120
     .line 121
-    const-class v1, Lzc/a;
-
     .line 122
-    .line 123
-    invoke-static {v1}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    check-cast v0, Lug/a;
 
+    .line 123
     .line 124
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
     .line 125
     .line 126
-    move-result-object v1
+    const-class v1, LBc/a;
 
     .line 127
-    invoke-virtual {v0, v1, v3, v3}, Lug/a;->c(LOe/e;Lqg/a;Lrg/a;)Ljava/lang/Object;
-
     .line 128
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
     .line 129
     .line 130
-    move-result-object v0
-
     .line 131
-    check-cast v0, Lzc/a;
-
-    .line 132
-    .line 133
-    iget-object v0, v0, Lzc/a;->a:Lzc/b;
-
-    .line 134
-    .line 135
-    invoke-virtual {p0}, Lw8/a;->j()LF8/i;
-
-    .line 136
-    .line 137
-    .line 138
     move-result-object v1
 
+    .line 132
+    invoke-virtual {v0, v1, v3, v3}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 133
+    .line 134
+    .line 135
+    move-result-object v0
+
+    .line 136
+    check-cast v0, LBc/a;
+
+    .line 137
+    .line 138
+    iget-object v0, v0, LBc/a;->a:LBc/b;
+
     .line 139
-    const-string v2, "null cannot be cast to non-null type com.remote.account.service.AndroidLoginService"
-
     .line 140
-    .line 141
-    invoke-static {v1, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {p0}, Lw8/a;->i()LF8/i;
 
+    .line 141
     .line 142
     .line 143
+    move-result-object v1
+
     .line 144
-    invoke-virtual {v0, v1}, Lzc/b;->a(LAc/a;)V
+    const-string v2, "null cannot be cast to non-null type com.remote.account.service.AndroidLoginService"
 
     .line 145
     .line 146
+    invoke-static {v1, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 147
+    .line 148
+    .line 149
+    invoke-virtual {v0, v1}, LBc/b;->a(LCc/a;)V
+
+    .line 150
+    .line 151
+    .line 152
     return-void
 
-    .line 148
+    .line 153
     :cond_0
     new-instance v0, Ljava/lang/IllegalStateException;
 
-    .line 149
-    .line 150
-    const-string v1, "KoinApplication has not been started"
-
-    .line 151
-    .line 152
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 153
     .line 154
     .line 155
+    const-string v1, "KoinApplication has not been started"
+
+    .line 156
+    .line 157
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 158
+    .line 159
+    .line 160
     throw v0
 .end method
 
 
 # virtual methods
-.method public final c()LF8/f;
+.method public final f()LF8/f;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lw8/a;->a:Lye/p;
+    iget-object v0, p0, Lw8/a;->a:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -345,15 +352,15 @@
     return-object v0
 .end method
 
-.method public final h()Lz8/a;
+.method public final g()Lz8/a;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lw8/a;->b:Lye/p;
+    iget-object v0, p0, Lw8/a;->b:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -368,15 +375,15 @@
     return-object v0
 .end method
 
-.method public final j()LF8/i;
+.method public final i()LF8/i;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lw8/a;->c:Lye/p;
+    iget-object v0, p0, Lw8/a;->c:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5

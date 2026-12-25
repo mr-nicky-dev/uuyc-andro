@@ -9,11 +9,11 @@ import android.view.ScrollCaptureSession;
 import android.view.ScrollCaptureTarget;
 import androidx.compose.ui.platform.AndroidComposeView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract /* synthetic */ class a {
-    public static /* synthetic */ ContentInfo.Builder e(ClipData clipData, int i10) {
-        return new ContentInfo.Builder(clipData, i10);
+    public static /* synthetic */ ContentInfo.Builder e(ClipData clipData, int i7) {
+        return new ContentInfo.Builder(clipData, i7);
     }
 
     public static /* bridge */ /* synthetic */ ContentInfo g(Object obj) {

@@ -4,19 +4,19 @@ import android.content.Context;
 import android.text.TextUtils;
 import com.vivo.push.util.ag;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class aa implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ String f30516a;
+    final /* synthetic */ String f29733a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    final /* synthetic */ z f30517b;
+    final /* synthetic */ z f29734b;
 
     public aa(z zVar, String str) {
-        this.f30517b = zVar;
-        this.f30516a = str;
+        this.f29734b = zVar;
+        this.f29733a = str;
     }
 
     @Override // java.lang.Runnable
@@ -26,10 +26,10 @@ final class aa implements Runnable {
             return;
         }
         long j = m.a().f() ? 504L : 354L;
-        if (TextUtils.isEmpty(this.f30516a) || !ag.a(contextB, contextB.getPackageName(), this.f30516a, j)) {
+        if (TextUtils.isEmpty(this.f29733a) || !ag.a(contextB, contextB.getPackageName(), this.f29733a, j)) {
             return;
         }
         com.vivo.push.restructure.a.a().e().e();
-        this.f30517b.f30907d = "";
+        this.f29734b.f30124d = "";
     }
 }

@@ -12,7 +12,7 @@ import javax.crypto.NoSuchPaddingException;
 import javax.crypto.spec.IvParameterSpec;
 import javax.crypto.spec.SecretKeySpec;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class EncryptUtil {
     public static String AESDecrypt(String str, String str2, String str3) throws NoSuchPaddingException, NoSuchAlgorithmException, InvalidKeyException, InvalidAlgorithmParameterException {
@@ -41,9 +41,9 @@ public class EncryptUtil {
         }
     }
 
-    public static String getRandomString(int i10) {
+    public static String getRandomString(int i7) {
         StringBuilder sb2 = new StringBuilder();
-        for (int i11 = 0; i11 < i10; i11++) {
+        for (int i10 = 0; i10 < i7; i10++) {
             sb2.append("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789".charAt((int) Math.round(Math.random() * ((double) 61))));
         }
         return sb2.toString();

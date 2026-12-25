@@ -18,174 +18,174 @@ import java.nio.charset.Charset;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class HiAnalyticsUtils {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final Object f26343c = new Object();
+    private static final Object f25572c = new Object();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static final Object f26344d = new Object();
+    private static final Object f25573d = new Object();
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static HiAnalyticsUtils f26345e;
+    private static HiAnalyticsUtils f25574e;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f26346a = 0;
+    private int f25575a = 0;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final boolean f26347b = HianalyticsExist.isHianalyticsExist();
+    private final boolean f25576b = HianalyticsExist.isHianalyticsExist();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ Context f26348a;
+        final /* synthetic */ Context f25577a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final /* synthetic */ String f26349b;
+        final /* synthetic */ String f25578b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        final /* synthetic */ Map f26350c;
+        final /* synthetic */ Map f25579c;
 
         public a(Context context, String str, Map map) {
-            this.f26348a = context;
-            this.f26349b = str;
-            this.f26350c = map;
+            this.f25577a = context;
+            this.f25578b = str;
+            this.f25579c = map;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            HiAnalyticsUtils.getInstance().onEvent(this.f26348a, this.f26349b, this.f26350c);
+            HiAnalyticsUtils.getInstance().onEvent(this.f25577a, this.f25578b, this.f25579c);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class b implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ Context f26352a;
+        final /* synthetic */ Context f25581a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final /* synthetic */ String f26353b;
+        final /* synthetic */ String f25582b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        final /* synthetic */ String f26354c;
+        final /* synthetic */ String f25583c;
 
         public b(Context context, String str, String str2) {
-            this.f26352a = context;
-            this.f26353b = str;
-            this.f26354c = str2;
+            this.f25581a = context;
+            this.f25582b = str;
+            this.f25583c = str2;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            HiAnalyticsUtils.getInstance().onEvent2(this.f26352a, this.f26353b, this.f26354c);
+            HiAnalyticsUtils.getInstance().onEvent2(this.f25581a, this.f25582b, this.f25583c);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class c implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ Context f26356a;
+        final /* synthetic */ Context f25585a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final /* synthetic */ String f26357b;
+        final /* synthetic */ String f25586b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        final /* synthetic */ Map f26358c;
+        final /* synthetic */ Map f25587c;
 
         public c(Context context, String str, Map map) {
-            this.f26356a = context;
-            this.f26357b = str;
-            this.f26358c = map;
+            this.f25585a = context;
+            this.f25586b = str;
+            this.f25587c = map;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            HiAnalyticsUtils.getInstance().onNewEvent(this.f26356a, this.f26357b, this.f26358c);
+            HiAnalyticsUtils.getInstance().onNewEvent(this.f25585a, this.f25586b, this.f25587c);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class d implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ Context f26360a;
+        final /* synthetic */ Context f25589a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final /* synthetic */ String f26361b;
+        final /* synthetic */ String f25590b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        final /* synthetic */ Map f26362c;
+        final /* synthetic */ Map f25591c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        final /* synthetic */ int f26363d;
+        final /* synthetic */ int f25592d;
 
-        public d(Context context, String str, Map map, int i10) {
-            this.f26360a = context;
-            this.f26361b = str;
-            this.f26362c = map;
-            this.f26363d = i10;
+        public d(Context context, String str, Map map, int i7) {
+            this.f25589a = context;
+            this.f25590b = str;
+            this.f25591c = map;
+            this.f25592d = i7;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            HiAnalyticsUtils.getInstance().onNewEvent(this.f26360a, this.f26361b, this.f26362c, this.f26363d);
+            HiAnalyticsUtils.getInstance().onNewEvent(this.f25589a, this.f25590b, this.f25591c, this.f25592d);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class e implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ Context f26365a;
+        final /* synthetic */ Context f25594a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final /* synthetic */ String f26366b;
+        final /* synthetic */ String f25595b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        final /* synthetic */ Map f26367c;
+        final /* synthetic */ Map f25596c;
 
         public e(Context context, String str, Map map) {
-            this.f26365a = context;
-            this.f26366b = str;
-            this.f26367c = map;
+            this.f25594a = context;
+            this.f25595b = str;
+            this.f25596c = map;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            HiAnalyticsUtils.getInstance().onReport(this.f26365a, this.f26366b, this.f26367c);
+            HiAnalyticsUtils.getInstance().onReport(this.f25594a, this.f25595b, this.f25596c);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class f implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ Context f26369a;
+        final /* synthetic */ Context f25598a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final /* synthetic */ String f26370b;
+        final /* synthetic */ String f25599b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        final /* synthetic */ Map f26371c;
+        final /* synthetic */ Map f25600c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        final /* synthetic */ int f26372d;
+        final /* synthetic */ int f25601d;
 
-        public f(Context context, String str, Map map, int i10) {
-            this.f26369a = context;
-            this.f26370b = str;
-            this.f26371c = map;
-            this.f26372d = i10;
+        public f(Context context, String str, Map map, int i7) {
+            this.f25598a = context;
+            this.f25599b = str;
+            this.f25600c = map;
+            this.f25601d = i7;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            HiAnalyticsUtils.getInstance().onReport(this.f26369a, this.f26370b, this.f26371c, this.f26372d);
+            HiAnalyticsUtils.getInstance().onReport(this.f25598a, this.f25599b, this.f25600c, this.f25601d);
         }
     }
 
@@ -203,14 +203,14 @@ public class HiAnalyticsUtils {
     }
 
     private void b(Context context) {
-        synchronized (f26344d) {
+        synchronized (f25573d) {
             try {
-                int i10 = this.f26346a;
-                if (i10 < 60) {
-                    this.f26346a = i10 + 1;
+                int i7 = this.f25575a;
+                if (i7 < 60) {
+                    this.f25575a = i7 + 1;
                 } else {
-                    this.f26346a = 0;
-                    if (this.f26347b) {
+                    this.f25575a = 0;
+                    if (this.f25576b) {
                         HiAnalyticsOfCpUtils.onReport(context, 0);
                         HiAnalyticsOfCpUtils.onReport(context, 1);
                     } else {
@@ -233,12 +233,12 @@ public class HiAnalyticsUtils {
 
     public static HiAnalyticsUtils getInstance() {
         HiAnalyticsUtils hiAnalyticsUtils;
-        synchronized (f26343c) {
+        synchronized (f25572c) {
             try {
-                if (f26345e == null) {
-                    f26345e = new HiAnalyticsUtils();
+                if (f25574e == null) {
+                    f25574e = new HiAnalyticsUtils();
                 }
-                hiAnalyticsUtils = f26345e;
+                hiAnalyticsUtils = f25574e;
             } catch (Throwable th) {
                 throw th;
             }
@@ -259,7 +259,7 @@ public class HiAnalyticsUtils {
 
     public void enableLog(Context context) {
         HMSLog.i("HiAnalyticsUtils", "Enable Log");
-        if (this.f26347b) {
+        if (this.f25576b) {
             HiAnalyticTools.enableLog(context);
         } else {
             HmsHiAnalyticsUtils.enableLog();
@@ -267,7 +267,7 @@ public class HiAnalyticsUtils {
     }
 
     public boolean getInitFlag() {
-        return !this.f26347b ? HmsHiAnalyticsUtils.getInitFlag() : HiAnalyticsManager.getInitFlag(HiAnalyticsConstant.HA_SERVICE_TAG);
+        return !this.f25576b ? HmsHiAnalyticsUtils.getInitFlag() : HiAnalyticsManager.getInitFlag(HiAnalyticsConstant.HA_SERVICE_TAG);
     }
 
     public int getOobeAnalyticsState(Context context) {
@@ -319,7 +319,7 @@ public class HiAnalyticsUtils {
             a(context, str, map);
         }
         if (andRefreshAnalyticsState == 1 && initFlag) {
-            if (this.f26347b) {
+            if (this.f25576b) {
                 HiAnalyticsOfCpUtils.onEvent(context, 0, str, a(map));
                 HiAnalyticsOfCpUtils.onEvent(context, 1, str, a(map));
             } else {
@@ -341,7 +341,7 @@ public class HiAnalyticsUtils {
             a(context, str, str2);
         }
         if (andRefreshAnalyticsState == 1 && initFlag) {
-            if (this.f26347b) {
+            if (this.f25576b) {
                 HiAnalyticsOfCpUtils.onEvent(context, str, str2);
             } else {
                 HmsHiAnalyticsUtils.onEvent(context, str, str2);
@@ -360,7 +360,7 @@ public class HiAnalyticsUtils {
             b(context, str, map);
         }
         if (andRefreshAnalyticsState == 1 && initFlag) {
-            if (this.f26347b) {
+            if (this.f25576b) {
                 HiAnalyticsOfCpUtils.onEvent(context, 0, str, a((Map<String, String>) map));
                 HiAnalyticsOfCpUtils.onEvent(context, 1, str, a((Map<String, String>) map));
             } else {
@@ -382,7 +382,7 @@ public class HiAnalyticsUtils {
             c(context, str, map);
         }
         if (andRefreshAnalyticsState == 1 && initFlag) {
-            if (this.f26347b) {
+            if (this.f25576b) {
                 HiAnalyticsOfCpUtils.onStreamEvent(context, 0, str, a((Map<String, String>) map));
                 HiAnalyticsOfCpUtils.onStreamEvent(context, 1, str, a((Map<String, String>) map));
             } else {
@@ -394,7 +394,7 @@ public class HiAnalyticsUtils {
 
     public void enableLog() {
         HMSLog.i("HiAnalyticsUtils", "Enable Log");
-        if (!this.f26347b) {
+        if (!this.f25576b) {
             HmsHiAnalyticsUtils.enableLog();
         } else {
             HMSLog.i("HiAnalyticsUtils", "cp needs to pass in the context, this method is not supported");
@@ -402,14 +402,14 @@ public class HiAnalyticsUtils {
     }
 
     private int a(Context context) {
-        int i10 = 0;
+        int i7 = 0;
         try {
-            i10 = Settings.Secure.getInt(context.getContentResolver(), "hw_app_analytics_state");
-            HMSLog.i("HiAnalyticsUtils", "getOobeStateForSettings value is " + i10);
-            return i10;
+            i7 = Settings.Secure.getInt(context.getContentResolver(), "hw_app_analytics_state");
+            HMSLog.i("HiAnalyticsUtils", "getOobeStateForSettings value is " + i7);
+            return i7;
         } catch (Settings.SettingNotFoundException e5) {
             HMSLog.i("HiAnalyticsUtils", "Settings.SettingNotFoundException " + e5.getMessage());
-            return i10;
+            return i7;
         }
     }
 
@@ -444,8 +444,8 @@ public class HiAnalyticsUtils {
         }
     }
 
-    public void onReport(Context context, String str, Map map, int i10) {
-        if (i10 != 0 && i10 != 1) {
+    public void onReport(Context context, String str, Map map, int i7) {
+        if (i7 != 0 && i7 != 1) {
             HMSLog.e("HiAnalyticsUtils", "<onReport with type> Data reporting type is not supported");
             return;
         }
@@ -453,14 +453,14 @@ public class HiAnalyticsUtils {
         if (map != null && !map.isEmpty() && context != null) {
             boolean initFlag = getInitFlag();
             if (a(initFlag, andRefreshAnalyticsState != 2, (Map<?, ?>) map)) {
-                b(context, str, map, i10);
+                b(context, str, map, i7);
             }
             if (andRefreshAnalyticsState == 1 && initFlag) {
-                if (!this.f26347b) {
-                    HmsHiAnalyticsUtils.onStreamEvent(i10, str, a((Map<String, String>) map));
+                if (!this.f25576b) {
+                    HmsHiAnalyticsUtils.onStreamEvent(i7, str, a((Map<String, String>) map));
                     return;
                 } else {
-                    HiAnalyticsOfCpUtils.onStreamEvent(context, i10, str, a((Map<String, String>) map));
+                    HiAnalyticsOfCpUtils.onStreamEvent(context, i7, str, a((Map<String, String>) map));
                     return;
                 }
             }
@@ -477,8 +477,8 @@ public class HiAnalyticsUtils {
         }
     }
 
-    public void onNewEvent(Context context, String str, Map map, int i10) {
-        if (i10 != 0 && i10 != 1) {
+    public void onNewEvent(Context context, String str, Map map, int i7) {
+        if (i7 != 0 && i7 != 1) {
             HMSLog.e("HiAnalyticsUtils", "<onNewEvent with type> Data reporting type is not supported");
             return;
         }
@@ -486,13 +486,13 @@ public class HiAnalyticsUtils {
         if (map != null && !map.isEmpty() && context != null) {
             boolean initFlag = getInitFlag();
             if (a(initFlag, andRefreshAnalyticsState != 2, (Map<?, ?>) map)) {
-                a(context, str, map, i10);
+                a(context, str, map, i7);
             }
             if (andRefreshAnalyticsState == 1 && initFlag) {
-                if (!this.f26347b) {
-                    HmsHiAnalyticsUtils.onEvent(i10, str, a((Map<String, String>) map));
+                if (!this.f25576b) {
+                    HmsHiAnalyticsUtils.onEvent(i7, str, a((Map<String, String>) map));
                 } else {
-                    HiAnalyticsOfCpUtils.onEvent(context, i10, str, a((Map<String, String>) map));
+                    HiAnalyticsOfCpUtils.onEvent(context, i7, str, a((Map<String, String>) map));
                 }
                 b(context);
                 return;
@@ -518,17 +518,17 @@ public class HiAnalyticsUtils {
         }
     }
 
-    private void b(Context context, String str, Map map, int i10) {
+    private void b(Context context, String str, Map map, int i7) {
         try {
-            com.huawei.hms.stats.a.c().a(new f(context.getApplicationContext(), str, map, i10));
+            com.huawei.hms.stats.a.c().a(new f(context.getApplicationContext(), str, map, i7));
         } catch (Throwable th) {
             HMSLog.e("HiAnalyticsUtils", "<addOnReportToCache with type> failed. " + th.getMessage());
         }
     }
 
-    private void a(Context context, String str, Map map, int i10) {
+    private void a(Context context, String str, Map map, int i7) {
         try {
-            com.huawei.hms.stats.a.c().a(new d(context.getApplicationContext(), str, map, i10));
+            com.huawei.hms.stats.a.c().a(new d(context.getApplicationContext(), str, map, i7));
         } catch (Throwable th) {
             HMSLog.e("HiAnalyticsUtils", "<addOnNewEventToCache with type> failed. " + th.getMessage());
         }

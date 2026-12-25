@@ -1,5 +1,6 @@
 package com.huawei.hms.framework.common;
 
+import B.AbstractC0080e;
 import H.b;
 import android.annotation.SuppressLint;
 import android.content.Context;
@@ -36,7 +37,7 @@ import java.util.List;
 import java.util.Map;
 import p033c1.f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NetworkUtil {
     private static final int INVALID_RSSI = -127;
@@ -47,7 +48,7 @@ public class NetworkUtil {
     public static final int UNAVAILABLE = Integer.MAX_VALUE;
     public static volatile int networkTypeByReceiver;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class NetType {
         public static final int TYPE_2G = 2;
         public static final int TYPE_3G = 3;
@@ -61,7 +62,7 @@ public class NetworkUtil {
         public static final int TYPE_WIFI = 1;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class SignalType {
         public static final String LTE_CQI = "lteCqi";
         public static final String LTE_DBM = "lteDbm";
@@ -115,7 +116,7 @@ public class NetworkUtil {
     }
 
     public static String getHost(String str) {
-        return TextUtils.isEmpty(str) ? "" : p056db.a.A(str);
+        return TextUtils.isEmpty(str) ? "" : AbstractC0080e.N(str);
     }
 
     public static int getInfoWithReflect(SignalStrength signalStrength, String str) {
@@ -318,7 +319,7 @@ public class NetworkUtil {
                     if (cellSignalStrengths.size() > 0) {
                         return ((CellSignalStrengthCdma) cellSignalStrengths.get(0)).getDbm();
                     }
-                    List cellSignalStrengths2 = signalStrength.getCellSignalStrengths(f.s());
+                    List cellSignalStrengths2 = signalStrength.getCellSignalStrengths(f.w());
                     if (cellSignalStrengths2.size() > 0) {
                         return f.i(cellSignalStrengths2.get(0)).getDbm();
                     }
@@ -554,8 +555,8 @@ public class NetworkUtil {
             Object systemService = ContextCompat.getSystemService(context.getApplicationContext(), "wifi");
             if (systemService instanceof WifiManager) {
                 try {
-                    int i10 = ((WifiManager) systemService).getDhcpInfo().gateway;
-                    return InetAddress.getByAddress(new byte[]{(byte) (i10 & 255), (byte) ((i10 >> 8) & 255), (byte) ((i10 >> 16) & 255), (byte) ((i10 >> 24) & 255)}).getHostAddress();
+                    int i7 = ((WifiManager) systemService).getDhcpInfo().gateway;
+                    return InetAddress.getByAddress(new byte[]{(byte) (i7 & 255), (byte) ((i7 >> 8) & 255), (byte) ((i7 >> 16) & 255), (byte) ((i7 >> 24) & 255)}).getHostAddress();
                 } catch (RuntimeException | UnknownHostException e5) {
                     Logger.i(TAG, "getWifiGatewayIp error!" + e5.getClass().getSimpleName() + e5.getMessage());
                 }
@@ -600,15 +601,15 @@ public class NetworkUtil {
         return WifiManager.calculateSignalLevel(getWifiRssi(context), 5);
     }
 
-    private static int groupNetworkType(int i10) {
-        int i11 = -1;
-        if (i10 != -1) {
-            i11 = 1;
-            if (i10 != 1) {
-                return (i10 == 2 || i10 == 3 || i10 == 4 || i10 == 5) ? 6 : 0;
+    private static int groupNetworkType(int i7) {
+        int i10 = -1;
+        if (i7 != -1) {
+            i10 = 1;
+            if (i7 != 1) {
+                return (i7 == 2 || i7 == 3 || i7 == 4 || i7 == 5) ? 6 : 0;
             }
         }
-        return i11;
+        return i10;
     }
 
     public static boolean isChangeToConnected(NetworkInfo networkInfo, NetworkInfo networkInfo2) {
@@ -708,14 +709,14 @@ public class NetworkUtil {
     }
 
     public static int getNetworkType(NetworkInfo networkInfo, Context context) {
-        int i10;
+        int i7;
         if (networkInfo == null || !networkInfo.isConnected()) {
             return -1;
         }
         int type = networkInfo.getType();
-        int i11 = 1;
+        int i10 = 1;
         if (1 != type && 13 != type) {
-            i11 = 0;
+            i10 = 0;
             if (type == 0) {
                 int subtype = networkInfo.getSubtype();
                 Logger.v(TAG, "getHwNetworkType return is: " + subtype);
@@ -729,7 +730,7 @@ public class NetworkUtil {
                         case 4:
                         case 7:
                         case 11:
-                            i10 = 2;
+                            i7 = 2;
                             break;
                         case 3:
                         case 5:
@@ -740,20 +741,20 @@ public class NetworkUtil {
                         case 12:
                         case 14:
                         case 15:
-                            i10 = 3;
+                            i7 = 3;
                             break;
                         case 13:
-                            i10 = 4;
+                            i7 = 4;
                             break;
                         default:
-                            i10 = 0;
+                            i7 = 0;
                             break;
                     }
                 } else {
-                    i10 = 5;
+                    i7 = 5;
                 }
-                if (i10 != 0) {
-                    return i10;
+                if (i7 != 0) {
+                    return i7;
                 }
                 if (subtype != 16) {
                     return subtype != 17 ? 0 : 3;
@@ -761,7 +762,7 @@ public class NetworkUtil {
                 return 2;
             }
         }
-        return i11;
+        return i10;
     }
 
     public static int getPrimaryNetworkType(NetworkInfo networkInfo) {

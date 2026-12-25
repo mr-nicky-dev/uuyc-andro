@@ -2,19 +2,19 @@ package com.xiaomi.mipush.sdk;
 
 import android.content.Context;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class v implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ Context f30997a;
+    final /* synthetic */ Context f30214a;
 
     public v(Context context) {
-        this.f30997a = context;
+        this.f30214a = context;
     }
 
     @Override // java.lang.Runnable
     public void run() {
-        MessageHandleService.c(this.f30997a);
+        MessageHandleService.c(this.f30214a);
     }
 }

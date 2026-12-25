@@ -1,9 +1,9 @@
 .class public final synthetic Li6/k;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # instance fields
@@ -41,7 +41,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 10
 
     .line 1
@@ -165,7 +165,7 @@
 
     .line 58
     .line 59
-    invoke-virtual {p1, v2, v0}, Lg6/f;->a(Lg6/e;LNe/a;)V
+    invoke-virtual {p1, v2, v0}, Lg6/f;->a(Lg6/e;LPe/a;)V
 
     .line 60
     .line 61

@@ -1,6 +1,6 @@
 .class public interface abstract Lio/sentry/j1;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
@@ -19,8 +19,8 @@
 .method public abstract stop()V
 .end method
 
-.method public abstract v()V
+.method public abstract x()V
 .end method
 
-.method public abstract w()Lio/sentry/i1;
+.method public abstract y()Lio/sentry/i1;
 .end method

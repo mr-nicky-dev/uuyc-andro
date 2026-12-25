@@ -7,12 +7,12 @@ import java.util.LinkedList;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class dh implements Comparable<dh> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    protected int f31149a;
+    protected int f30366a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private long f197a;
@@ -33,16 +33,16 @@ class dh implements Comparable<dh> {
                 this.f199a.add(cxVar);
                 int iA = cxVar.a();
                 if (iA > 0) {
-                    this.f31149a += cxVar.a();
+                    this.f30366a += cxVar.a();
                 } else {
-                    int i10 = 0;
+                    int i7 = 0;
                     for (int size = this.f199a.size() - 1; size >= 0 && this.f199a.get(size).a() < 0; size--) {
-                        i10++;
+                        i7++;
                     }
-                    this.f31149a = (iA * i10) + this.f31149a;
+                    this.f30366a = (iA * i7) + this.f30366a;
                 }
                 if (this.f199a.size() > 30) {
-                    this.f31149a -= this.f199a.remove().a();
+                    this.f30366a -= this.f199a.remove().a();
                 }
             } catch (Throwable th) {
                 throw th;
@@ -51,18 +51,18 @@ class dh implements Comparable<dh> {
     }
 
     public String toString() {
-        return this.f198a + Constants.COLON_SEPARATOR + this.f31149a;
+        return this.f198a + Constants.COLON_SEPARATOR + this.f30366a;
     }
 
     public dh(String str) {
         this(str, 0);
     }
 
-    public dh(String str, int i10) {
+    public dh(String str, int i7) {
         this.f199a = new LinkedList<>();
         this.f197a = 0L;
         this.f198a = str;
-        this.f31149a = i10;
+        this.f30366a = i7;
     }
 
     @Override // java.lang.Comparable
@@ -71,7 +71,7 @@ class dh implements Comparable<dh> {
         if (dhVar == null) {
             return 1;
         }
-        return dhVar.f31149a - this.f31149a;
+        return dhVar.f30366a - this.f30366a;
     }
 
     public synchronized JSONObject a() {
@@ -79,12 +79,12 @@ class dh implements Comparable<dh> {
         try {
             jSONObject = new JSONObject();
             jSONObject.put(PushConstants.PUSH_NOTIFICATION_CREATE_TIMES_TAMP, this.f197a);
-            jSONObject.put("wt", this.f31149a);
+            jSONObject.put("wt", this.f30366a);
             jSONObject.put("host", this.f198a);
             JSONArray jSONArray = new JSONArray();
             Iterator<cx> it = this.f199a.iterator();
             while (it.hasNext()) {
-                jSONArray.put(it.next().m332a());
+                jSONArray.put(it.next().m331a());
             }
             jSONObject.put("ah", jSONArray);
         } catch (Throwable th) {
@@ -95,11 +95,11 @@ class dh implements Comparable<dh> {
 
     public synchronized dh a(JSONObject jSONObject) {
         this.f197a = jSONObject.getLong(PushConstants.PUSH_NOTIFICATION_CREATE_TIMES_TAMP);
-        this.f31149a = jSONObject.getInt("wt");
+        this.f30366a = jSONObject.getInt("wt");
         this.f198a = jSONObject.getString("host");
         JSONArray jSONArray = jSONObject.getJSONArray("ah");
-        for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-            this.f199a.add(new cx().a(jSONArray.getJSONObject(i10)));
+        for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+            this.f199a.add(new cx().a(jSONArray.getJSONObject(i7)));
         }
         return this;
     }

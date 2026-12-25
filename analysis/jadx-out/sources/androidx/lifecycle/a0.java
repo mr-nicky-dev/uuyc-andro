@@ -1,6 +1,6 @@
 package androidx.lifecycle;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface a0 {
     default Y a(Class cls) {
@@ -11,7 +11,7 @@ public interface a0 {
         return a(cls);
     }
 
-    default Y c(Oe.e eVar, V2.d dVar) {
-        return b(p179m5.b.D(eVar), dVar);
+    default Y c(Qe.e eVar, V2.d dVar) {
+        return b(p179m5.d.S(eVar), dVar);
     }
 }

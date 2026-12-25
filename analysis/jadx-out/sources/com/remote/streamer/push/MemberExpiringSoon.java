@@ -1,16 +1,16 @@
 package com.remote.streamer.push;
 
 import A0.AbstractC0055b;
-import Af.T;
-import Af.e0;
-import Oe.f;
-import Oe.k;
-import p286u.AbstractC2594p;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.T;
+import Cf.e0;
+import Qe.f;
+import Qe.k;
+import p287u.AbstractC2552p;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class MemberExpiringSoon extends PushMsg {
@@ -18,7 +18,7 @@ public final class MemberExpiringSoon extends PushMsg {
     public static final Companion Companion = new Companion(null);
     private final Data data;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -32,7 +32,7 @@ public final class MemberExpiringSoon extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class Data {
         public static final int $stable = 0;
@@ -43,7 +43,7 @@ public final class MemberExpiringSoon extends PushMsg {
         private final long expireAt;
         private final int remainSeconds;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -61,43 +61,43 @@ public final class MemberExpiringSoon extends PushMsg {
             this(0, 0, 0L, 0, (String) null, 31, (f) null);
         }
 
-        public static /* synthetic */ Data copy$default(Data data, int i10, int i11, long j, int i12, String str, int i13, Object obj) {
-            if ((i13 & 1) != 0) {
-                i10 = data.beforeMemberType;
+        public static /* synthetic */ Data copy$default(Data data, int i7, int i10, long j, int i11, String str, int i12, Object obj) {
+            if ((i12 & 1) != 0) {
+                i7 = data.beforeMemberType;
             }
-            if ((i13 & 2) != 0) {
-                i11 = data.afterMemberType;
+            if ((i12 & 2) != 0) {
+                i10 = data.afterMemberType;
             }
-            if ((i13 & 4) != 0) {
+            if ((i12 & 4) != 0) {
                 j = data.expireAt;
             }
-            if ((i13 & 8) != 0) {
-                i12 = data.remainSeconds;
+            if ((i12 & 8) != 0) {
+                i11 = data.remainSeconds;
             }
-            if ((i13 & 16) != 0) {
+            if ((i12 & 16) != 0) {
                 str = data.content;
             }
             long j10 = j;
-            return data.copy(i10, i11, j10, i12, str);
+            return data.copy(i7, i10, j10, i11, str);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, p371zf.b bVar, g gVar) {
-            if (bVar.g(gVar) || data.beforeMemberType != 0) {
-                bVar.w(0, data.beforeMemberType, gVar);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, Bf.b bVar, g gVar) {
+            if (bVar.p(gVar) || data.beforeMemberType != 0) {
+                bVar.C(0, data.beforeMemberType, gVar);
             }
-            if (bVar.g(gVar) || data.afterMemberType != 0) {
-                bVar.w(1, data.afterMemberType, gVar);
+            if (bVar.p(gVar) || data.afterMemberType != 0) {
+                bVar.C(1, data.afterMemberType, gVar);
             }
-            if (bVar.g(gVar) || data.expireAt != 0) {
-                bVar.f(gVar, 2, data.expireAt);
+            if (bVar.p(gVar) || data.expireAt != 0) {
+                bVar.s(gVar, 2, data.expireAt);
             }
-            if (bVar.g(gVar) || data.remainSeconds != 0) {
-                bVar.w(3, data.remainSeconds, gVar);
+            if (bVar.p(gVar) || data.remainSeconds != 0) {
+                bVar.C(3, data.remainSeconds, gVar);
             }
-            if (!bVar.g(gVar) && k.a(data.content, "")) {
+            if (!bVar.p(gVar) && k.a(data.content, "")) {
                 return;
             }
-            bVar.m(gVar, 4, data.content);
+            bVar.k(gVar, 4, data.content);
         }
 
         public final int component1() {
@@ -120,9 +120,9 @@ public final class MemberExpiringSoon extends PushMsg {
             return this.content;
         }
 
-        public final Data copy(int i10, int i11, long j, int i12, String str) {
+        public final Data copy(int i7, int i10, long j, int i11, String str) {
             k.e(str, "content");
-            return new Data(i10, i11, j, i12, str);
+            return new Data(i7, i10, j, i11, str);
         }
 
         public boolean equals(Object obj) {
@@ -161,57 +161,57 @@ public final class MemberExpiringSoon extends PushMsg {
         }
 
         public String toString() {
-            int i10 = this.beforeMemberType;
-            int i11 = this.afterMemberType;
+            int i7 = this.beforeMemberType;
+            int i10 = this.afterMemberType;
             long j = this.expireAt;
-            int i12 = this.remainSeconds;
+            int i11 = this.remainSeconds;
             String str = this.content;
-            StringBuilder sbH = AbstractC2594p.h(i10, i11, "Data(beforeMemberType=", ", afterMemberType=", ", expireAt=");
+            StringBuilder sbH = AbstractC2552p.h(i7, i10, "Data(beforeMemberType=", ", afterMemberType=", ", expireAt=");
             sbH.append(j);
             sbH.append(", remainSeconds=");
-            sbH.append(i12);
-            return AbstractC2594p.g(sbH, ", content=", str, ")");
+            sbH.append(i11);
+            return AbstractC2552p.g(sbH, ", content=", str, ")");
         }
 
-        public /* synthetic */ Data(int i10, int i11, int i12, long j, int i13, String str, e0 e0Var) {
-            if ((i10 & 1) == 0) {
+        public /* synthetic */ Data(int i7, int i10, int i11, long j, int i12, String str, e0 e0Var) {
+            if ((i7 & 1) == 0) {
                 this.beforeMemberType = 0;
             } else {
-                this.beforeMemberType = i11;
+                this.beforeMemberType = i10;
             }
-            if ((i10 & 2) == 0) {
+            if ((i7 & 2) == 0) {
                 this.afterMemberType = 0;
             } else {
-                this.afterMemberType = i12;
+                this.afterMemberType = i11;
             }
-            if ((i10 & 4) == 0) {
+            if ((i7 & 4) == 0) {
                 this.expireAt = 0L;
             } else {
                 this.expireAt = j;
             }
-            if ((i10 & 8) == 0) {
+            if ((i7 & 8) == 0) {
                 this.remainSeconds = 0;
             } else {
-                this.remainSeconds = i13;
+                this.remainSeconds = i12;
             }
-            if ((i10 & 16) == 0) {
+            if ((i7 & 16) == 0) {
                 this.content = "";
             } else {
                 this.content = str;
             }
         }
 
-        public Data(int i10, int i11, long j, int i12, String str) {
+        public Data(int i7, int i10, long j, int i11, String str) {
             k.e(str, "content");
-            this.beforeMemberType = i10;
-            this.afterMemberType = i11;
+            this.beforeMemberType = i7;
+            this.afterMemberType = i10;
             this.expireAt = j;
-            this.remainSeconds = i12;
+            this.remainSeconds = i11;
             this.content = str;
         }
 
-        public /* synthetic */ Data(int i10, int i11, long j, int i12, String str, int i13, f fVar) {
-            this((i13 & 1) != 0 ? 0 : i10, (i13 & 2) != 0 ? 0 : i11, (i13 & 4) != 0 ? 0L : j, (i13 & 8) != 0 ? 0 : i12, (i13 & 16) != 0 ? "" : str);
+        public /* synthetic */ Data(int i7, int i10, long j, int i11, String str, int i12, f fVar) {
+            this((i12 & 1) != 0 ? 0 : i7, (i12 & 2) != 0 ? 0 : i10, (i12 & 4) != 0 ? 0L : j, (i12 & 8) != 0 ? 0 : i11, (i12 & 16) != 0 ? "" : str);
         }
 
         public static /* synthetic */ void getAfterMemberType$annotations() {
@@ -231,25 +231,25 @@ public final class MemberExpiringSoon extends PushMsg {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ MemberExpiringSoon(int i10, Data data, e0 e0Var) {
-        super(i10, e0Var);
-        if (1 != (i10 & 1)) {
-            T.g(i10, 1, MemberExpiringSoon$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ MemberExpiringSoon(int i7, Data data, e0 e0Var) {
+        super(i7, e0Var);
+        if (1 != (i7 & 1)) {
+            T.g(i7, 1, MemberExpiringSoon$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
         this.data = data;
     }
 
-    public static /* synthetic */ MemberExpiringSoon copy$default(MemberExpiringSoon memberExpiringSoon, Data data, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ MemberExpiringSoon copy$default(MemberExpiringSoon memberExpiringSoon, Data data, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             data = memberExpiringSoon.data;
         }
         return memberExpiringSoon.copy(data);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(MemberExpiringSoon memberExpiringSoon, p371zf.b bVar, g gVar) {
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(MemberExpiringSoon memberExpiringSoon, Bf.b bVar, g gVar) {
         PushMsg.write$Self(memberExpiringSoon, bVar, gVar);
-        bVar.D(gVar, 0, MemberExpiringSoon$Data$$serializer.INSTANCE, memberExpiringSoon.data);
+        bVar.r(gVar, 0, MemberExpiringSoon$Data$$serializer.INSTANCE, memberExpiringSoon.data);
     }
 
     public final Data component1() {

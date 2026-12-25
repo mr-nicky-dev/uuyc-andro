@@ -1,36 +1,36 @@
 package p002a1;
 
 import A0.AbstractC0055b;
-import Oe.k;
+import Qe.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f16908a;
+    public final String f17408a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final long f16909b;
+    public final long f17409b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final int f16910c;
+    public final int f17410c;
 
-    public c(int i10, String str, long j) {
-        this.f16908a = str;
-        this.f16909b = j;
-        this.f16910c = i10;
+    public c(int i7, String str, long j) {
+        this.f17408a = str;
+        this.f17409b = j;
+        this.f17410c = i7;
         if (str.length() == 0) {
             throw new IllegalArgumentException("The name of a color space cannot be null and must contain at least 1 character");
         }
-        if (i10 < -1 || i10 > 63) {
+        if (i7 < -1 || i7 > 63) {
             throw new IllegalArgumentException("The id must be between -1 and 63");
         }
     }
 
-    public abstract float a(int i10);
+    public abstract float a(int i7);
 
-    public abstract float b(int i10);
+    public abstract float b(int i7);
 
     public boolean c() {
         return false;
@@ -48,8 +48,8 @@ public abstract class c {
             return false;
         }
         c cVar = (c) obj;
-        if (this.f16910c == cVar.f16910c && k.a(this.f16908a, cVar.f16908a)) {
-            return b.a(this.f16909b, cVar.f16909b);
+        if (this.f17410c == cVar.f17410c && k.a(this.f17408a, cVar.f17408a)) {
+            return b.a(this.f17409b, cVar.f17409b);
         }
         return false;
     }
@@ -57,12 +57,12 @@ public abstract class c {
     public abstract long f(float f10, float f11, float f12, float f13, c cVar);
 
     public int hashCode() {
-        int iHashCode = this.f16908a.hashCode() * 31;
-        int i10 = b.f16907e;
-        return AbstractC0055b.c(iHashCode, 31, this.f16909b) + this.f16910c;
+        int iHashCode = this.f17408a.hashCode() * 31;
+        int i7 = b.f17407e;
+        return AbstractC0055b.c(iHashCode, 31, this.f17409b) + this.f17410c;
     }
 
     public final String toString() {
-        return this.f16908a + " (id=" + this.f16910c + ", model=" + ((Object) b.b(this.f16909b)) + ')';
+        return this.f17408a + " (id=" + this.f17410c + ", model=" + ((Object) b.b(this.f17409b)) + ')';
     }
 }

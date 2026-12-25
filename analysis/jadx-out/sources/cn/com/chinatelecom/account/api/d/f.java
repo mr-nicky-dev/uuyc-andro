@@ -15,27 +15,27 @@ import org.json.JSONObject;
 public class f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f22789a = "f";
+    private static final String f22020a = "f";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static int f22790b;
+    private static int f22021b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static Map<String, e> f22791c = new HashMap();
+    private static Map<String, e> f22022c = new HashMap();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static List<e> f22792d = new ArrayList();
+    private static List<e> f22023d = new ArrayList();
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static e f22793e = null;
+    private static e f22024e = null;
 
     public static synchronized e a(String str) {
         e eVar;
         try {
-            eVar = f22791c.containsKey(str) ? f22791c.get(str) : null;
+            eVar = f22022c.containsKey(str) ? f22022c.get(str) : null;
             if (eVar == null) {
                 eVar = new e(str);
-                f22791c.put(str, eVar);
+                f22022c.put(str, eVar);
             }
         } catch (Throwable th) {
             th.printStackTrace();
@@ -53,17 +53,17 @@ public class f {
             ArrayList arrayList = new ArrayList();
             synchronized (f.class) {
                 try {
-                    e eVar = f22793e;
+                    e eVar = f22024e;
                     if (eVar != null) {
                         arrayList.add(eVar.toString());
-                        f22793e = null;
+                        f22024e = null;
                     }
-                    Iterator<e> it = f22792d.iterator();
+                    Iterator<e> it = f22023d.iterator();
                     while (it.hasNext()) {
                         arrayList.add(it.next().toString());
                     }
-                    f22790b = 0;
-                    f22792d.clear();
+                    f22021b = 0;
+                    f22023d.clear();
                 } catch (Throwable th) {
                     throw th;
                 }
@@ -81,14 +81,14 @@ public class f {
         try {
             synchronized (f.class) {
                 try {
-                    if (f22791c.containsKey(str)) {
-                        e eVar = f22791c.get(str);
+                    if (f22022c.containsKey(str)) {
+                        e eVar = f22022c.get(str);
                         eVar.b();
-                        f22792d.add(eVar);
-                        f22791c.remove(str);
+                        f22023d.add(eVar);
+                        f22022c.remove(str);
                     }
-                    if (f22790b != 1 && !f22792d.isEmpty()) {
-                        f22790b = 1;
+                    if (f22021b != 1 && !f22023d.isEmpty()) {
+                        f22021b = 1;
                         new Timer().schedule(new TimerTask() { // from class: cn.com.chinatelecom.account.api.d.f.1
                             @Override // java.util.TimerTask, java.lang.Runnable
                             public void run() {
@@ -107,11 +107,11 @@ public class f {
 
     public static synchronized void b(String str) {
         try {
-            if (f22791c.containsKey(str)) {
-                e eVar = f22791c.get(str);
-                f22793e = eVar;
+            if (f22022c.containsKey(str)) {
+                e eVar = f22022c.get(str);
+                f22024e = eVar;
                 eVar.b();
-                f22791c.remove(str);
+                f22022c.remove(str);
             }
         } catch (Throwable th) {
             th.printStackTrace();
@@ -138,12 +138,12 @@ public class f {
 
     public static synchronized void a(String str, JSONObject jSONObject, String str2) {
         try {
-            if (f22791c.containsKey(str)) {
-                f22791c.get(str).g(str2);
+            if (f22022c.containsKey(str)) {
+                f22022c.get(str).g(str2);
                 return;
             }
-            if (f22792d.size() > 0) {
-                for (e eVar : f22792d) {
+            if (f22023d.size() > 0) {
+                for (e eVar : f22023d) {
                     if (eVar.a() != null && eVar.a().equals(str) && jSONObject != null) {
                         jSONObject.remove("data");
                         eVar.g(jSONObject.toString());

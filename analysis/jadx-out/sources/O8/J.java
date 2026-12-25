@@ -3,23 +3,23 @@ package O8;
 import android.view.View;
 import androidx.appcompat.widget.AppCompatTextView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class J implements p320w3.a {
+public final class J implements p319w3.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final AppCompatTextView f10315a;
+    public final AppCompatTextView f10393a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final AppCompatTextView f10316b;
+    public final AppCompatTextView f10394b;
 
     public J(AppCompatTextView appCompatTextView, AppCompatTextView appCompatTextView2) {
-        this.f10315a = appCompatTextView;
-        this.f10316b = appCompatTextView2;
+        this.f10393a = appCompatTextView;
+        this.f10394b = appCompatTextView2;
     }
 
-    @Override // p320w3.a
+    @Override // p319w3.a
     public final View getRoot() {
-        return this.f10315a;
+        return this.f10393a;
     }
 }

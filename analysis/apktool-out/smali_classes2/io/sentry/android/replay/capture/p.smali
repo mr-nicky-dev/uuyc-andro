@@ -1,6 +1,6 @@
 .class public final synthetic Lio/sentry/android/replay/capture/p;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,7 +9,7 @@
 # instance fields
 .field public final synthetic a:Lio/sentry/android/replay/capture/r;
 
-.field public final synthetic b:LO9/s;
+.field public final synthetic b:LQ9/s;
 
 .field public final synthetic c:J
 
@@ -17,7 +17,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lio/sentry/android/replay/capture/r;LO9/s;JLio/sentry/android/replay/t;)V
+.method public synthetic constructor <init>(Lio/sentry/android/replay/capture/r;LQ9/s;JLio/sentry/android/replay/t;)V
     .locals 0
 
     .line 1
@@ -30,7 +30,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Lio/sentry/android/replay/capture/p;->b:LO9/s;
+    iput-object p2, p0, Lio/sentry/android/replay/capture/p;->b:LQ9/s;
 
     .line 7
     .line 8
@@ -83,11 +83,11 @@
     move-result-object v3
 
     .line 17
-    iget-object v4, v0, Lio/sentry/android/replay/capture/p;->b:LO9/s;
+    iget-object v4, v0, Lio/sentry/android/replay/capture/p;->b:LQ9/s;
 
     .line 18
     .line 19
-    invoke-virtual {v4, v2, v3}, LO9/s;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v4, v2, v3}, LQ9/s;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 20
     .line 21
@@ -97,7 +97,7 @@
 
     .line 23
     .line 24
-    sget-object v3, Lio/sentry/android/replay/capture/f;->q:[LVe/e;
+    sget-object v3, Lio/sentry/android/replay/capture/f;->q:[LXe/e;
 
     .line 25
     .line 26
@@ -117,7 +117,7 @@
 
     .line 33
     .line 34
-    invoke-static {v3, v4}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v4}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 35
     .line 36
@@ -168,7 +168,7 @@
 
     .line 58
     .line 59
-    invoke-interface {v1, v2, v3, v4}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v2, v3, v4}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 60
     .line 61
@@ -213,7 +213,7 @@
 
     .line 80
     .line 81
-    invoke-interface {v1, v2, v3, v4}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v2, v3, v4}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 82
     .line 83
@@ -250,7 +250,7 @@
 
     .line 98
     .line 99
-    invoke-interface {v1, v2, v3, v4}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v2, v3, v4}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 100
     .line 101
@@ -494,7 +494,7 @@
 
     .line 218
     .line 219
-    invoke-interface {v1, v2, v3, v4}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v2, v3, v4}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 220
     .line 221

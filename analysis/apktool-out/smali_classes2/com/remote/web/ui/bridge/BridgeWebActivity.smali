@@ -1,6 +1,6 @@
 .class public final Lcom/remote/web/ui/bridge/BridgeWebActivity;
 .super Lcom/remote/provider/BlinkActivity;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -81,7 +81,7 @@
     .line 14
     .line 15
     .line 16
-    invoke-static {}, Lha/i;->e()Z
+    invoke-static {}, Lja/i;->e()Z
 
     .line 17
     .line 18
@@ -155,11 +155,11 @@
 
     .line 19
     .line 20
-    new-instance v1, LBc/q;
+    new-instance v1, LDc/o;
 
     .line 21
     .line 22
-    invoke-direct {v1, p1, p0, v0}, LBc/q;-><init>(Lcom/remote/web/api/AndroidWebParams;Lcom/remote/web/ui/bridge/BridgeWebActivity;Z)V
+    invoke-direct {v1, p1, p0, v0}, LDc/o;-><init>(Lcom/remote/web/api/AndroidWebParams;Lcom/remote/web/ui/bridge/BridgeWebActivity;Z)V
 
     .line 23
     .line 24

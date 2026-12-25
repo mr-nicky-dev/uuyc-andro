@@ -2,15 +2,15 @@ package com.vivo.push.b;
 
 import android.text.TextUtils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class h extends com.vivo.push.v {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f30539a;
+    private String f29756a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f30540b;
+    private String f29757b;
 
     public h() {
         super(2013);
@@ -18,26 +18,26 @@ public final class h extends com.vivo.push.v {
 
     @Override // com.vivo.push.v
     public final void c(com.vivo.push.d dVar) {
-        dVar.a("MsgArriveCommand.MSG_TAG", this.f30539a);
-        if (TextUtils.isEmpty(this.f30540b)) {
+        dVar.a("MsgArriveCommand.MSG_TAG", this.f29756a);
+        if (TextUtils.isEmpty(this.f29757b)) {
             return;
         }
-        dVar.a("MsgArriveCommand.NODE_INFO", this.f30540b);
+        dVar.a("MsgArriveCommand.NODE_INFO", this.f29757b);
     }
 
     @Override // com.vivo.push.v
     public final void d(com.vivo.push.d dVar) {
-        this.f30539a = dVar.a("MsgArriveCommand.MSG_TAG");
-        this.f30540b = dVar.a("MsgArriveCommand.NODE_INFO");
+        this.f29756a = dVar.a("MsgArriveCommand.MSG_TAG");
+        this.f29757b = dVar.a("MsgArriveCommand.NODE_INFO");
     }
 
     public h(String str) {
         this();
-        this.f30539a = str;
+        this.f29756a = str;
     }
 
     public h(String str, String str2) {
         this(str);
-        this.f30540b = str2;
+        this.f29757b = str2;
     }
 }

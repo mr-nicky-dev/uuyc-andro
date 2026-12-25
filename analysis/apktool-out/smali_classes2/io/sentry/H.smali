@@ -1,6 +1,6 @@
 .class public final synthetic Lio/sentry/H;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/concurrent/Callable;
@@ -91,6 +91,7 @@
     .line 26
     nop
 
+    .line 27
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_2

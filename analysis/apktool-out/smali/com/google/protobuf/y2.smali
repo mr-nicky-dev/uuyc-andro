@@ -1,6 +1,6 @@
 .class public final Lcom/google/protobuf/y2;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/google/protobuf/O1;
@@ -374,17 +374,7 @@
     .end packed-switch
 .end method
 
-.method public b()Lcom/google/protobuf/K2;
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    throw v0
-.end method
-
-.method public c(Lcom/google/protobuf/s;Lcom/google/protobuf/z1;Lcom/google/protobuf/j1;)V
+.method public b(Lcom/google/protobuf/s;Lcom/google/protobuf/z1;Lcom/google/protobuf/j1;)V
     .locals 3
 
     .line 1
@@ -581,6 +571,16 @@
     .end packed-switch
 .end method
 
+.method public c()Lcom/google/protobuf/K2;
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    throw v0
+.end method
+
 .method public d(Lcom/google/protobuf/N1;I)Lcom/google/protobuf/K2;
     .locals 0
 
@@ -663,7 +663,46 @@
     return p1
 .end method
 
-.method public g(Lcom/google/protobuf/N1;)V
+.method public g(Lcom/google/protobuf/w1;Lcom/google/protobuf/a1;I)V
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lcom/google/protobuf/y2;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p1, p2, p3}, Lcom/google/protobuf/w1;->b(Lcom/google/protobuf/a1;I)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-void
+
+    .line 10
+    :pswitch_0
+    invoke-virtual {p1, p2, p3}, Lcom/google/protobuf/w1;->b(Lcom/google/protobuf/a1;I)V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+
+    .line 14
+    nop
+
+    .line 15
+    :pswitch_data_0
+    .packed-switch 0x3
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public h(Lcom/google/protobuf/N1;)V
     .locals 1
 
     .line 1
@@ -709,45 +748,6 @@
     .line 21
     .line 22
     return-void
-.end method
-
-.method public h(Lcom/google/protobuf/w1;Lcom/google/protobuf/a1;I)V
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lcom/google/protobuf/y2;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p1, p2, p3}, Lcom/google/protobuf/w1;->b(Lcom/google/protobuf/a1;I)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-void
-
-    .line 10
-    :pswitch_0
-    invoke-virtual {p1, p2, p3}, Lcom/google/protobuf/w1;->b(Lcom/google/protobuf/a1;I)V
-
-    .line 11
-    .line 12
-    .line 13
-    return-void
-
-    .line 14
-    nop
-
-    .line 15
-    :pswitch_data_0
-    .packed-switch 0x3
-        :pswitch_0
-    .end packed-switch
 .end method
 
 .method public i(Lcom/google/protobuf/a2;)I
@@ -937,7 +937,7 @@
     .locals 1
 
     .line 1
-    invoke-virtual {p0, p1}, Lcom/google/protobuf/y2;->g(Lcom/google/protobuf/N1;)V
+    invoke-virtual {p0, p1}, Lcom/google/protobuf/y2;->h(Lcom/google/protobuf/N1;)V
 
     .line 2
     .line 3

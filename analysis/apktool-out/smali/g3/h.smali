@@ -1,297 +1,79 @@
-.class public final Lg3/h;
+.class public abstract Lg3/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-
-# instance fields
-.field public final a:Lc5/a;
-
-.field public final b:[I
-
-.field public final c:[Ljava/lang/String;
-
-.field public final d:Ljava/util/Set;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method public constructor <init>(Lc5/a;[I[Ljava/lang/String;)V
-    .locals 0
+.method public static a(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const-string v0, "tableName"
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lg3/h;->a:Lc5/a;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, Lg3/h;->b:[I
-
-    .line 7
-    .line 8
-    iput-object p3, p0, Lg3/h;->c:[Ljava/lang/String;
-
-    .line 9
-    .line 10
-    array-length p1, p3
-
-    .line 11
-    if-nez p1, :cond_0
-
-    .line 12
-    .line 13
-    sget-object p1, Lze/u;->a:Lze/u;
-
-    .line 14
-    .line 15
-    goto :goto_0
-
-    .line 16
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 17
-    aget-object p1, p3, p1
-
-    .line 18
-    .line 19
-    invoke-static {p1}, LE/e;->L(Ljava/lang/Object;)Ljava/util/Set;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object p1
-
-    .line 23
-    :goto_0
-    iput-object p1, p0, Lg3/h;->d:Ljava/util/Set;
-
-    .line 24
-    .line 25
-    array-length p1, p2
-
-    .line 26
-    array-length p2, p3
-
-    .line 27
-    if-ne p1, p2, :cond_1
-
-    .line 28
-    .line 29
-    return-void
-
-    .line 30
-    :cond_1
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    .line 31
-    .line 32
-    const-string p2, "Check failed."
-
-    .line 33
-    .line 34
-    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 35
-    .line 36
-    .line 37
-    throw p1
-.end method
-
-
-# virtual methods
-.method public final a(Ljava/util/Set;)V
-    .locals 7
-
-    .line 1
-    const-string v0, "invalidatedTablesIds"
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lg3/h;->b:[I
+    const-string v0, "triggerType"
 
     .line 7
     .line 8
-    array-length v1, v0
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
-    sget-object v2, Lze/u;->a:Lze/u;
-
     .line 10
     .line 11
-    if-eqz v1, :cond_3
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 12
     .line 13
-    const/4 v3, 0x0
+    const-string v1, "`room_table_modification_trigger_"
 
     .line 14
-    const/4 v4, 0x1
-
     .line 15
-    if-eq v1, v4, :cond_2
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 16
     .line 17
-    new-instance v1, LAe/l;
-
     .line 18
-    .line 19
-    invoke-direct {v1}, LAe/l;-><init>()V
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 19
     .line 20
     .line 21
-    .line 22
-    array-length v2, v0
+    const/16 p0, 0x5f
 
+    .line 22
     .line 23
-    move v4, v3
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
     .line 24
-    :goto_0
-    if-ge v3, v2, :cond_1
-
     .line 25
     .line 26
-    aget v5, v0, v3
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 27
     .line 28
-    add-int/lit8 v6, v4, 0x1
-
     .line 29
-    .line 30
-    invoke-static {v5}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    const/16 p0, 0x60
 
+    .line 30
     .line 31
+    invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
     .line 32
     .line 33
-    move-result-object v5
-
     .line 34
-    invoke-interface {p1, v5}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 35
     .line 36
     .line 37
-    move-result v5
+    move-result-object p0
 
     .line 38
-    if-eqz v5, :cond_0
-
-    .line 39
-    .line 40
-    iget-object v5, p0, Lg3/h;->c:[Ljava/lang/String;
-
-    .line 41
-    .line 42
-    aget-object v4, v5, v4
-
-    .line 43
-    .line 44
-    invoke-virtual {v1, v4}, LAe/l;->add(Ljava/lang/Object;)Z
-
-    .line 45
-    .line 46
-    .line 47
-    :cond_0
-    add-int/lit8 v3, v3, 0x1
-
-    .line 48
-    .line 49
-    move v4, v6
-
-    .line 50
-    goto :goto_0
-
-    .line 51
-    :cond_1
-    invoke-static {v1}, LE/e;->y(LAe/l;)LAe/l;
-
-    .line 52
-    .line 53
-    .line 54
-    move-result-object v2
-
-    .line 55
-    goto :goto_1
-
-    .line 56
-    :cond_2
-    aget v0, v0, v3
-
-    .line 57
-    .line 58
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
-    .line 59
-    .line 60
-    .line 61
-    move-result-object v0
-
-    .line 62
-    invoke-interface {p1, v0}, Ljava/util/Set;->contains(Ljava/lang/Object;)Z
-
-    .line 63
-    .line 64
-    .line 65
-    move-result p1
-
-    .line 66
-    if-eqz p1, :cond_3
-
-    .line 67
-    .line 68
-    iget-object v2, p0, Lg3/h;->d:Ljava/util/Set;
-
-    .line 69
-    .line 70
-    :cond_3
-    :goto_1
-    check-cast v2, Ljava/util/Collection;
-
-    .line 71
-    .line 72
-    invoke-interface {v2}, Ljava/util/Collection;->isEmpty()Z
-
-    .line 73
-    .line 74
-    .line 75
-    move-result p1
-
-    .line 76
-    if-nez p1, :cond_4
-
-    .line 77
-    .line 78
-    iget-object p1, p0, Lg3/h;->a:Lc5/a;
-
-    .line 79
-    .line 80
-    iget-object p1, p1, Lc5/a;->b:Ljava/lang/Object;
-
-    .line 81
-    .line 82
-    check-cast p1, Lgf/h;
-
-    .line 83
-    .line 84
-    sget-object v0, Lye/A;->a:Lye/A;
-
-    .line 85
-    .line 86
-    invoke-interface {p1, v0}, Lgf/y;->m(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 87
-    .line 88
-    .line 89
-    :cond_4
-    return-void
+    return-object p0
 .end method

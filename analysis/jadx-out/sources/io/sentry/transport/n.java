@@ -11,42 +11,42 @@ import java.util.concurrent.LinkedBlockingQueue;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class n extends ThreadPoolExecutor implements AutoCloseable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f39208a;
+    public final int f39497a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public G1 f39209b;
+    public G1 f39498b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final S f39210c;
+    public final S f39499c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final H1 f39211d;
+    public final H1 f39500d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final p279t8.b f39212e;
+    public final I4.d f39501e;
 
-    public n(int i10, I i11, a aVar, S s10, H1 h5) {
-        super(1, 1, 0L, TimeUnit.MILLISECONDS, new LinkedBlockingQueue(), i11, aVar);
-        this.f39209b = null;
-        this.f39212e = new p279t8.b(22);
-        this.f39208a = i10;
-        this.f39210c = s10;
-        this.f39211d = h5;
+    public n(int i7, I i10, a aVar, S s10, H1 h5) {
+        super(1, 1, 0L, TimeUnit.MILLISECONDS, new LinkedBlockingQueue(), i10, aVar);
+        this.f39498b = null;
+        this.f39501e = new I4.d(16);
+        this.f39497a = i7;
+        this.f39499c = s10;
+        this.f39500d = h5;
     }
 
     @Override // java.util.concurrent.ThreadPoolExecutor
     public final void afterExecute(Runnable runnable, Throwable th) {
-        p279t8.b bVar = this.f39212e;
+        I4.d dVar = this.f39501e;
         try {
             super.afterExecute(runnable, th);
         } finally {
-            q qVar = (q) bVar.f46416a;
-            int i10 = q.f39219a;
+            q qVar = (q) dVar.f7676b;
+            int i7 = q.f39508a;
             qVar.releaseShared(1);
         }
     }
@@ -76,13 +76,13 @@ public final class n extends ThreadPoolExecutor implements AutoCloseable {
 
     @Override // java.util.concurrent.AbstractExecutorService, java.util.concurrent.ExecutorService
     public final Future submit(Runnable runnable) {
-        p279t8.b bVar = this.f39212e;
-        if (q.a((q) bVar.f46416a) < this.f39208a) {
-            q.b((q) bVar.f46416a);
+        I4.d dVar = this.f39501e;
+        if (q.a((q) dVar.f7676b) < this.f39497a) {
+            q.b((q) dVar.f7676b);
             return super.submit(runnable);
         }
-        this.f39209b = this.f39211d.c();
-        this.f39210c.l(U1.WARNING, "Submit cancelled", new Object[0]);
+        this.f39498b = this.f39500d.b();
+        this.f39499c.k(U1.WARNING, "Submit cancelled", new Object[0]);
         return new m();
     }
 }

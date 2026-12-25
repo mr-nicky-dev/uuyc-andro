@@ -1,6 +1,6 @@
 .class public Lcom/alipay/apmobilesecuritysdk/e/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -26,11 +26,11 @@
     .line 1
     const-string v0, "update_time_interval"
 
-    invoke-static {p0, v0}, LZ4/a;->m(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LZ4/a;->f(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {p0}, LU3/f;->y(Ljava/lang/String;)Z
+    invoke-static {p0}, Lje/c;->l(Ljava/lang/String;)Z
 
     move-result v0
 
@@ -78,7 +78,7 @@
 
     move-result-object p2
 
-    invoke-static {p0, p1, p2}, LZ4/a;->n(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2}, LZ4/a;->g(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -87,7 +87,7 @@
     .locals 0
 
     .line 9
-    invoke-static {p0, p1, p2}, LZ4/a;->n(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2}, LZ4/a;->g(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -119,7 +119,7 @@
     .line 1
     const-string v0, "last_apdid_env"
 
-    invoke-static {p0, v0}, LZ4/a;->m(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LZ4/a;->f(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -154,7 +154,7 @@
     .line 2
     const-string v0, "log_switch"
 
-    invoke-static {p0, v0}, LZ4/a;->m(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LZ4/a;->f(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -184,7 +184,7 @@
     .line 1
     const-string v0, "dynamic_key"
 
-    invoke-static {p0, v0}, LZ4/a;->m(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LZ4/a;->f(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -208,7 +208,7 @@
     .line 1
     const-string v0, "apse_degrade"
 
-    invoke-static {p0, v0}, LZ4/a;->m(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, v0}, LZ4/a;->f(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -236,7 +236,7 @@
     :try_start_0
     sget-object v1, Lcom/alipay/apmobilesecuritysdk/e/h;->a:Ljava/lang/String;
 
-    invoke-static {v1}, LU3/f;->r(Ljava/lang/String;)Z
+    invoke-static {v1}, Lje/c;->f(Ljava/lang/String;)Z
 
     move-result v1
 
@@ -262,7 +262,7 @@
     .line 2
     sput-object v1, Lcom/alipay/apmobilesecuritysdk/e/h;->a:Ljava/lang/String;
 
-    invoke-static {v1}, LU3/f;->r(Ljava/lang/String;)Z
+    invoke-static {v1}, Lje/c;->f(Ljava/lang/String;)Z
 
     move-result v1
 
@@ -276,7 +276,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, LM3/w;->L(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, Lag/a;->b(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -383,7 +383,7 @@
     move-result-object p1
 
     .line 15
-    invoke-static {p0, p1}, LZ4/a;->m(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1}, LZ4/a;->f(Landroid/content/Context;Ljava/lang/String;)Ljava/lang/String;
 
     .line 16
     .line 17
@@ -391,7 +391,7 @@
     move-result-object p0
 
     .line 19
-    invoke-static {p0}, LU3/f;->r(Ljava/lang/String;)Z
+    invoke-static {p0}, Lje/c;->f(Ljava/lang/String;)Z
 
     .line 20
     .line 21

@@ -1,6 +1,6 @@
 .class public abstract Ld3/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,7 +8,7 @@
 
 .field public static final b:Ljava/lang/Object;
 
-.field public static c:LQ4/a;
+.field public static c:Lw5/a;
 
 
 # direct methods
@@ -45,7 +45,7 @@
     const/4 v0, 0x0
 
     .line 16
-    sput-object v0, Ld3/h;->c:LQ4/a;
+    sput-object v0, Ld3/h;->c:Lw5/a;
 
     .line 17
     .line 18
@@ -126,36 +126,40 @@
     return-wide v0
 .end method
 
-.method public static b()LQ4/a;
+.method public static b()Lw5/a;
     .locals 2
 
     .line 1
-    new-instance v0, LQ4/a;
+    new-instance v0, Lw5/a;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/16 v1, 0x11
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, Ld3/h;->c:LQ4/a;
+    invoke-direct {v0, v1}, Lw5/a;-><init>(I)V
 
+    .line 6
     .line 7
     .line 8
-    sget-object v1, Ld3/h;->a:LS1/n;
+    sput-object v0, Ld3/h;->c:Lw5/a;
 
     .line 9
     .line 10
-    invoke-virtual {v1, v0}, LS1/n;->j(Ljava/lang/Object;)Z
+    sget-object v1, Ld3/h;->a:LS1/n;
 
     .line 11
     .line 12
-    .line 13
-    sget-object v0, Ld3/h;->c:LQ4/a;
+    invoke-virtual {v1, v0}, LS1/n;->j(Ljava/lang/Object;)Z
 
+    .line 13
     .line 14
     .line 15
+    sget-object v0, Ld3/h;->c:Lw5/a;
+
+    .line 16
+    .line 17
     return-object v0
 .end method
 
@@ -167,7 +171,7 @@
 
     .line 2
     .line 3
-    sget-object v0, Ld3/h;->c:LQ4/a;
+    sget-object v0, Ld3/h;->c:Lw5/a;
 
     .line 4
     .line 5
@@ -192,7 +196,7 @@
     .line 13
     .line 14
     :try_start_0
-    sget-object v0, Ld3/h;->c:LQ4/a;
+    sget-object v0, Ld3/h;->c:Lw5/a;
 
     .line 15
     .line 16
@@ -577,7 +581,7 @@
     .line 174
     :catch_1
     :try_start_a
-    invoke-static {}, Ld3/h;->b()LQ4/a;
+    invoke-static {}, Ld3/h;->b()Lw5/a;
 
     .line 175
     .line 176
@@ -758,7 +762,7 @@
     :catch_2
     :cond_10
     :try_start_c
-    invoke-static {}, Ld3/h;->b()LQ4/a;
+    invoke-static {}, Ld3/h;->b()Lw5/a;
 
     .line 249
     .line 250
@@ -770,7 +774,7 @@
 
     .line 253
     :catch_3
-    invoke-static {}, Ld3/h;->b()LQ4/a;
+    invoke-static {}, Ld3/h;->b()Lw5/a;
 
     .line 254
     .line 255
@@ -783,7 +787,7 @@
     .line 258
     :cond_11
     :goto_8
-    invoke-static {}, Ld3/h;->b()LQ4/a;
+    invoke-static {}, Ld3/h;->b()Lw5/a;
 
     .line 259
     .line 260

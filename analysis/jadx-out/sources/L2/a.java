@@ -6,8 +6,8 @@ import android.R;
 public abstract class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final int[] f8721a = {R.attr.name, R.attr.id, R.attr.tag};
+    public static final int[] f8993a = {R.attr.name, R.attr.id, R.attr.tag};
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final int[] f8722b = {R.attr.name, R.attr.tag};
+    public static final int[] f8994b = {R.attr.name, R.attr.tag};
 }

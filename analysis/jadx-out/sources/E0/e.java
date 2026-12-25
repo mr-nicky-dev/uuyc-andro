@@ -1,28 +1,28 @@
 package E0;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final float f4942a;
+    public final float f4885a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final float f4943b;
+    public final float f4886b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final float f4944c;
+    public final float f4887c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final float f4945d;
+    public final float f4888d;
 
     public e(float f10, float f11, float f12, float f13) {
-        this.f4942a = f10;
-        this.f4943b = f11;
-        this.f4944c = f12;
-        this.f4945d = f13;
+        this.f4885a = f10;
+        this.f4886b = f11;
+        this.f4887c = f12;
+        this.f4888d = f13;
     }
 
     public final boolean equals(Object obj) {
@@ -33,21 +33,21 @@ public final class e {
             return false;
         }
         e eVar = (e) obj;
-        return this.f4942a == eVar.f4942a && this.f4943b == eVar.f4943b && this.f4944c == eVar.f4944c && this.f4945d == eVar.f4945d;
+        return this.f4885a == eVar.f4885a && this.f4886b == eVar.f4886b && this.f4887c == eVar.f4887c && this.f4888d == eVar.f4888d;
     }
 
     public final int hashCode() {
-        return Float.hashCode(this.f4945d) + AbstractC0978a.c(AbstractC0978a.c(Float.hashCode(this.f4942a) * 31, this.f4943b, 31), this.f4944c, 31);
+        return Float.hashCode(this.f4888d) + AbstractC0945a.d(AbstractC0945a.d(Float.hashCode(this.f4885a) * 31, this.f4886b, 31), this.f4887c, 31);
     }
 
     public final String toString() {
         StringBuilder sb2 = new StringBuilder("RippleAlpha(draggedAlpha=");
-        sb2.append(this.f4942a);
+        sb2.append(this.f4885a);
         sb2.append(", focusedAlpha=");
-        sb2.append(this.f4943b);
+        sb2.append(this.f4886b);
         sb2.append(", hoveredAlpha=");
-        sb2.append(this.f4944c);
+        sb2.append(this.f4887c);
         sb2.append(", pressedAlpha=");
-        return AbstractC0978a.m(sb2, this.f4945d, ')');
+        return AbstractC0945a.m(sb2, this.f4888d, ')');
     }
 }

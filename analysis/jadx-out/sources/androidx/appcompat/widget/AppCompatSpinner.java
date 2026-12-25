@@ -22,48 +22,48 @@ import android.widget.Spinner;
 import android.widget.SpinnerAdapter;
 import android.widget.ThemedSpinnerAdapter;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AppCompatSpinner extends Spinner {
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public static final int[] f17810i = {R.attr.spinnerMode};
+    public static final int[] f18350i = {R.attr.spinnerMode};
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Kf.o f17811a;
+    public final Mf.n f18351a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Context f17812b;
+    public final Context f18352b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final C1124x f17813c;
+    public final C1156x f18353c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public SpinnerAdapter f17814d;
+    public SpinnerAdapter f18354d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final boolean f17815e;
+    public final boolean f18355e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final G f17816f;
+    public final G f18356f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public int f17817g;
+    public int f18357g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final Rect f17818h;
+    public final Rect f18358h;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class SavedState extends View.BaseSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new F();
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public boolean f17819a;
+        public boolean f18359a;
 
         @Override // android.view.View.BaseSavedState, android.view.AbsSavedState, android.os.Parcelable
-        public final void writeToParcel(Parcel parcel, int i10) {
-            super.writeToParcel(parcel, i10);
-            parcel.writeByte(this.f17819a ? (byte) 1 : (byte) 0);
+        public final void writeToParcel(Parcel parcel, int i7) {
+            super.writeToParcel(parcel, i7);
+            parcel.writeByte(this.f18359a ? (byte) 1 : (byte) 0);
         }
     }
 
@@ -73,65 +73,65 @@ public class AppCompatSpinner extends Spinner {
     /* JADX WARN: Code duplicated, block: B:32:0x00ad  */
     /* JADX WARN: Code duplicated, block: B:35:0x00c7  */
     /* JADX WARN: Code duplicated, block: B:39:0x00d4  */
-    public AppCompatSpinner(Context context, AttributeSet attributeSet, int i10) throws Throwable {
+    public AppCompatSpinner(Context context, AttributeSet attributeSet, int i7) throws Throwable {
         TypedArray typedArrayObtainStyledAttributes;
         CharSequence[] textArray;
         SpinnerAdapter spinnerAdapter;
-        super(context, attributeSet, i10);
-        this.f17818h = new Rect();
+        super(context, attributeSet, i7);
+        this.f18358h = new Rect();
         M0.a(getContext(), this);
-        int[] iArr = p116i.a.f37230u;
-        p239q5.d dVarR = p239q5.d.r(context, attributeSet, iArr, i10);
-        TypedArray typedArray = (TypedArray) dVarR.f43497c;
-        this.f17811a = new Kf.o(this);
+        int[] iArr = p119i.a.f37511u;
+        p237q5.d dVarQ = p237q5.d.q(context, attributeSet, iArr, i7);
+        TypedArray typedArray = (TypedArray) dVarQ.f43969b;
+        this.f18351a = new Mf.n(this);
         int resourceId = typedArray.getResourceId(4, 0);
         if (resourceId != 0) {
-            this.f17812b = new p174m.d(context, resourceId);
+            this.f18352b = new p174m.d(context, resourceId);
         } else {
-            this.f17812b = context;
+            this.f18352b = context;
         }
-        int i11 = -1;
+        int i10 = -1;
         TypedArray typedArray2 = null;
         try {
-            typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, f17810i, i10, 0);
+            typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, f18350i, i7, 0);
             try {
                 try {
                     if (typedArrayObtainStyledAttributes.hasValue(0)) {
-                        i11 = typedArrayObtainStyledAttributes.getInt(0, 0);
+                        i10 = typedArrayObtainStyledAttributes.getInt(0, 0);
                     }
                 } catch (Exception e5) {
                     e = e5;
                     Log.i("AppCompatSpinner", "Could not read android:spinnerMode", e);
                     if (typedArrayObtainStyledAttributes != null) {
                     }
-                    if (i11 != 0) {
+                    if (i10 != 0) {
                         A a10 = new A(this);
-                        this.f17816f = a10;
-                        a10.f17703c = typedArray.getString(2);
-                    } else if (i11 == 1) {
-                        E e8 = new E(this, this.f17812b, attributeSet, i10);
-                        p239q5.d dVarR2 = p239q5.d.r(this.f17812b, attributeSet, iArr, i10);
-                        this.f17817g = ((TypedArray) dVarR2.f43497c).getLayoutDimension(3, -2);
-                        e8.k(dVarR2.m(1));
-                        e8.f17866C = typedArray.getString(2);
-                        dVarR2.u();
-                        this.f17816f = e8;
-                        this.f17813c = new C1124x(this, this, e8);
+                        this.f18356f = a10;
+                        a10.f18243c = typedArray.getString(2);
+                    } else if (i10 == 1) {
+                        E e8 = new E(this, this.f18352b, attributeSet, i7);
+                        p237q5.d dVarQ2 = p237q5.d.q(this.f18352b, attributeSet, iArr, i7);
+                        this.f18357g = ((TypedArray) dVarQ2.f43969b).getLayoutDimension(3, -2);
+                        e8.k(dVarQ2.l(1));
+                        e8.f18406C = typedArray.getString(2);
+                        dVarQ2.s();
+                        this.f18356f = e8;
+                        this.f18353c = new C1156x(this, this, e8);
                     }
                     textArray = typedArray.getTextArray(0);
                     if (textArray != null) {
                         ArrayAdapter arrayAdapter = new ArrayAdapter(context, R.layout.simple_spinner_item, textArray);
-                        arrayAdapter.setDropDownViewResource(com.netease.uuremote.R.layout.f28943ef);
+                        arrayAdapter.setDropDownViewResource(com.netease.uuremote.R.layout.ef);
                         setAdapter((SpinnerAdapter) arrayAdapter);
                     }
-                    dVarR.u();
-                    this.f17815e = true;
-                    spinnerAdapter = this.f17814d;
+                    dVarQ.s();
+                    this.f18355e = true;
+                    spinnerAdapter = this.f18354d;
                     if (spinnerAdapter != null) {
                         setAdapter(spinnerAdapter);
-                        this.f17814d = null;
+                        this.f18354d = null;
                     }
-                    this.f17811a.l(attributeSet, i10);
+                    this.f18351a.l(attributeSet, i7);
                 }
             } catch (Throwable th) {
                 th = th;
@@ -152,38 +152,38 @@ public class AppCompatSpinner extends Spinner {
             throw th;
         }
         typedArrayObtainStyledAttributes.recycle();
-        if (i11 != 0) {
+        if (i10 != 0) {
             A a11 = new A(this);
-            this.f17816f = a11;
-            a11.f17703c = typedArray.getString(2);
-        } else if (i11 == 1) {
-            E e11 = new E(this, this.f17812b, attributeSet, i10);
-            p239q5.d dVarR3 = p239q5.d.r(this.f17812b, attributeSet, iArr, i10);
-            this.f17817g = ((TypedArray) dVarR3.f43497c).getLayoutDimension(3, -2);
-            e11.k(dVarR3.m(1));
-            e11.f17866C = typedArray.getString(2);
-            dVarR3.u();
-            this.f17816f = e11;
-            this.f17813c = new C1124x(this, this, e11);
+            this.f18356f = a11;
+            a11.f18243c = typedArray.getString(2);
+        } else if (i10 == 1) {
+            E e11 = new E(this, this.f18352b, attributeSet, i7);
+            p237q5.d dVarQ3 = p237q5.d.q(this.f18352b, attributeSet, iArr, i7);
+            this.f18357g = ((TypedArray) dVarQ3.f43969b).getLayoutDimension(3, -2);
+            e11.k(dVarQ3.l(1));
+            e11.f18406C = typedArray.getString(2);
+            dVarQ3.s();
+            this.f18356f = e11;
+            this.f18353c = new C1156x(this, this, e11);
         }
         textArray = typedArray.getTextArray(0);
         if (textArray != null) {
             ArrayAdapter arrayAdapter2 = new ArrayAdapter(context, R.layout.simple_spinner_item, textArray);
-            arrayAdapter2.setDropDownViewResource(com.netease.uuremote.R.layout.f28943ef);
+            arrayAdapter2.setDropDownViewResource(com.netease.uuremote.R.layout.ef);
             setAdapter((SpinnerAdapter) arrayAdapter2);
         }
-        dVarR.u();
-        this.f17815e = true;
-        spinnerAdapter = this.f17814d;
+        dVarQ.s();
+        this.f18355e = true;
+        spinnerAdapter = this.f18354d;
         if (spinnerAdapter != null) {
             setAdapter(spinnerAdapter);
-            this.f17814d = null;
+            this.f18354d = null;
         }
-        this.f17811a.l(attributeSet, i10);
+        this.f18351a.l(attributeSet, i7);
     }
 
     public final int a(SpinnerAdapter spinnerAdapter, Drawable drawable) {
-        int i10 = 0;
+        int i7 = 0;
         if (spinnerAdapter == null) {
             return 0;
         }
@@ -195,9 +195,9 @@ public class AppCompatSpinner extends Spinner {
         int iMax2 = 0;
         for (int iMax3 = Math.max(0, iMax - (15 - (iMin - iMax))); iMax3 < iMin; iMax3++) {
             int itemViewType = spinnerAdapter.getItemViewType(iMax3);
-            if (itemViewType != i10) {
+            if (itemViewType != i7) {
                 view = null;
-                i10 = itemViewType;
+                i7 = itemViewType;
             }
             view = spinnerAdapter.getView(iMax3, view, this);
             if (view.getLayoutParams() == null) {
@@ -209,7 +209,7 @@ public class AppCompatSpinner extends Spinner {
         if (drawable == null) {
             return iMax2;
         }
-        Rect rect = this.f17818h;
+        Rect rect = this.f18358h;
         drawable.getPadding(rect);
         return rect.left + rect.right + iMax2;
     }
@@ -217,62 +217,62 @@ public class AppCompatSpinner extends Spinner {
     @Override // android.view.ViewGroup, android.view.View
     public final void drawableStateChanged() {
         super.drawableStateChanged();
-        Kf.o oVar = this.f17811a;
-        if (oVar != null) {
-            oVar.a();
+        Mf.n nVar = this.f18351a;
+        if (nVar != null) {
+            nVar.a();
         }
     }
 
     @Override // android.widget.Spinner
     public int getDropDownHorizontalOffset() {
-        G g10 = this.f17816f;
+        G g10 = this.f18356f;
         return g10 != null ? g10.d() : super.getDropDownHorizontalOffset();
     }
 
     @Override // android.widget.Spinner
     public int getDropDownVerticalOffset() {
-        G g10 = this.f17816f;
+        G g10 = this.f18356f;
         return g10 != null ? g10.o() : super.getDropDownVerticalOffset();
     }
 
     @Override // android.widget.Spinner
     public int getDropDownWidth() {
-        return this.f17816f != null ? this.f17817g : super.getDropDownWidth();
+        return this.f18356f != null ? this.f18357g : super.getDropDownWidth();
     }
 
     public final G getInternalPopup() {
-        return this.f17816f;
+        return this.f18356f;
     }
 
     @Override // android.widget.Spinner
     public Drawable getPopupBackground() {
-        G g10 = this.f17816f;
+        G g10 = this.f18356f;
         return g10 != null ? g10.h() : super.getPopupBackground();
     }
 
     @Override // android.widget.Spinner
     public Context getPopupContext() {
-        return this.f17812b;
+        return this.f18352b;
     }
 
     @Override // android.widget.Spinner
     public CharSequence getPrompt() {
-        G g10 = this.f17816f;
+        G g10 = this.f18356f;
         return g10 != null ? g10.g() : super.getPrompt();
     }
 
     public ColorStateList getSupportBackgroundTintList() {
-        Kf.o oVar = this.f17811a;
-        if (oVar != null) {
-            return oVar.h();
+        Mf.n nVar = this.f18351a;
+        if (nVar != null) {
+            return nVar.h();
         }
         return null;
     }
 
     public PorterDuff.Mode getSupportBackgroundTintMode() {
-        Kf.o oVar = this.f17811a;
-        if (oVar != null) {
-            return oVar.i();
+        Mf.n nVar = this.f18351a;
+        if (nVar != null) {
+            return nVar.i();
         }
         return null;
     }
@@ -280,7 +280,7 @@ public class AppCompatSpinner extends Spinner {
     @Override // android.widget.Spinner, android.widget.AdapterView, android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        G g10 = this.f17816f;
+        G g10 = this.f18356f;
         if (g10 == null || !g10.b()) {
             return;
         }
@@ -288,12 +288,12 @@ public class AppCompatSpinner extends Spinner {
     }
 
     @Override // android.widget.Spinner, android.widget.AbsSpinner, android.view.View
-    public final void onMeasure(int i10, int i11) {
-        super.onMeasure(i10, i11);
-        if (this.f17816f == null || View.MeasureSpec.getMode(i10) != Integer.MIN_VALUE) {
+    public final void onMeasure(int i7, int i10) {
+        super.onMeasure(i7, i10);
+        if (this.f18356f == null || View.MeasureSpec.getMode(i7) != Integer.MIN_VALUE) {
             return;
         }
-        setMeasuredDimension(Math.min(Math.max(getMeasuredWidth(), a(getAdapter(), getBackground())), View.MeasureSpec.getSize(i10)), getMeasuredHeight());
+        setMeasuredDimension(Math.min(Math.max(getMeasuredWidth(), a(getAdapter(), getBackground())), View.MeasureSpec.getSize(i7)), getMeasuredHeight());
     }
 
     @Override // android.widget.Spinner, android.widget.AbsSpinner, android.view.View
@@ -301,24 +301,24 @@ public class AppCompatSpinner extends Spinner {
         ViewTreeObserver viewTreeObserver;
         SavedState savedState = (SavedState) parcelable;
         super.onRestoreInstanceState(savedState.getSuperState());
-        if (!savedState.f17819a || (viewTreeObserver = getViewTreeObserver()) == null) {
+        if (!savedState.f18359a || (viewTreeObserver = getViewTreeObserver()) == null) {
             return;
         }
-        viewTreeObserver.addOnGlobalLayoutListener(new ViewTreeObserverOnGlobalLayoutListenerC1126y(0, this));
+        viewTreeObserver.addOnGlobalLayoutListener(new ViewTreeObserverOnGlobalLayoutListenerC1158y(0, this));
     }
 
     @Override // android.widget.Spinner, android.widget.AbsSpinner, android.view.View
     public final Parcelable onSaveInstanceState() {
         SavedState savedState = new SavedState(super.onSaveInstanceState());
-        G g10 = this.f17816f;
-        savedState.f17819a = g10 != null && g10.b();
+        G g10 = this.f18356f;
+        savedState.f18359a = g10 != null && g10.b();
         return savedState;
     }
 
     @Override // android.widget.Spinner, android.view.View
     public final boolean onTouchEvent(MotionEvent motionEvent) {
-        C1124x c1124x = this.f17813c;
-        if (c1124x == null || !c1124x.onTouch(this, motionEvent)) {
+        C1156x c1156x = this.f18353c;
+        if (c1156x == null || !c1156x.onTouch(this, motionEvent)) {
             return super.onTouchEvent(motionEvent);
         }
         return true;
@@ -326,7 +326,7 @@ public class AppCompatSpinner extends Spinner {
 
     @Override // android.widget.Spinner, android.view.View
     public final boolean performClick() {
-        G g10 = this.f17816f;
+        G g10 = this.f18356f;
         if (g10 == null) {
             return super.performClick();
         }
@@ -340,54 +340,54 @@ public class AppCompatSpinner extends Spinner {
     @Override // android.view.View
     public void setBackgroundDrawable(Drawable drawable) {
         super.setBackgroundDrawable(drawable);
-        Kf.o oVar = this.f17811a;
-        if (oVar != null) {
-            oVar.n();
+        Mf.n nVar = this.f18351a;
+        if (nVar != null) {
+            nVar.n();
         }
     }
 
     @Override // android.view.View
-    public void setBackgroundResource(int i10) {
-        super.setBackgroundResource(i10);
-        Kf.o oVar = this.f17811a;
-        if (oVar != null) {
-            oVar.o(i10);
+    public void setBackgroundResource(int i7) {
+        super.setBackgroundResource(i7);
+        Mf.n nVar = this.f18351a;
+        if (nVar != null) {
+            nVar.o(i7);
         }
     }
 
     @Override // android.widget.Spinner
-    public void setDropDownHorizontalOffset(int i10) {
-        G g10 = this.f17816f;
+    public void setDropDownHorizontalOffset(int i7) {
+        G g10 = this.f18356f;
         if (g10 == null) {
-            super.setDropDownHorizontalOffset(i10);
+            super.setDropDownHorizontalOffset(i7);
         } else {
-            g10.m(i10);
-            g10.f(i10);
+            g10.m(i7);
+            g10.f(i7);
         }
     }
 
     @Override // android.widget.Spinner
-    public void setDropDownVerticalOffset(int i10) {
-        G g10 = this.f17816f;
+    public void setDropDownVerticalOffset(int i7) {
+        G g10 = this.f18356f;
         if (g10 != null) {
-            g10.l(i10);
+            g10.l(i7);
         } else {
-            super.setDropDownVerticalOffset(i10);
+            super.setDropDownVerticalOffset(i7);
         }
     }
 
     @Override // android.widget.Spinner
-    public void setDropDownWidth(int i10) {
-        if (this.f17816f != null) {
-            this.f17817g = i10;
+    public void setDropDownWidth(int i7) {
+        if (this.f18356f != null) {
+            this.f18357g = i7;
         } else {
-            super.setDropDownWidth(i10);
+            super.setDropDownWidth(i7);
         }
     }
 
     @Override // android.widget.Spinner
     public void setPopupBackgroundDrawable(Drawable drawable) {
-        G g10 = this.f17816f;
+        G g10 = this.f18356f;
         if (g10 != null) {
             g10.k(drawable);
         } else {
@@ -396,13 +396,13 @@ public class AppCompatSpinner extends Spinner {
     }
 
     @Override // android.widget.Spinner
-    public void setPopupBackgroundResource(int i10) {
-        setPopupBackgroundDrawable(p020b5.b.w(getPopupContext(), i10));
+    public void setPopupBackgroundResource(int i7) {
+        setPopupBackgroundDrawable(p179m5.a.o(getPopupContext(), i7));
     }
 
     @Override // android.widget.Spinner
     public void setPrompt(CharSequence charSequence) {
-        G g10 = this.f17816f;
+        G g10 = this.f18356f;
         if (g10 != null) {
             g10.j(charSequence);
         } else {
@@ -411,42 +411,42 @@ public class AppCompatSpinner extends Spinner {
     }
 
     public void setSupportBackgroundTintList(ColorStateList colorStateList) {
-        Kf.o oVar = this.f17811a;
-        if (oVar != null) {
-            oVar.t(colorStateList);
+        Mf.n nVar = this.f18351a;
+        if (nVar != null) {
+            nVar.t(colorStateList);
         }
     }
 
     public void setSupportBackgroundTintMode(PorterDuff.Mode mode) {
-        Kf.o oVar = this.f17811a;
-        if (oVar != null) {
-            oVar.u(mode);
+        Mf.n nVar = this.f18351a;
+        if (nVar != null) {
+            nVar.u(mode);
         }
     }
 
     @Override // android.widget.AdapterView
     public void setAdapter(SpinnerAdapter spinnerAdapter) {
-        if (!this.f17815e) {
-            this.f17814d = spinnerAdapter;
+        if (!this.f18355e) {
+            this.f18354d = spinnerAdapter;
             return;
         }
         super.setAdapter(spinnerAdapter);
-        G g10 = this.f17816f;
+        G g10 = this.f18356f;
         if (g10 != null) {
-            Context context = this.f17812b;
+            Context context = this.f18352b;
             if (context == null) {
                 context = getContext();
             }
             Resources.Theme theme = context.getTheme();
             B b4 = new B();
-            b4.f17830a = spinnerAdapter;
+            b4.f18370a = spinnerAdapter;
             if (spinnerAdapter instanceof ListAdapter) {
-                b4.f17831b = (ListAdapter) spinnerAdapter;
+                b4.f18371b = (ListAdapter) spinnerAdapter;
             }
             if (theme != null && (spinnerAdapter instanceof ThemedSpinnerAdapter)) {
-                AbstractC1128z.a((ThemedSpinnerAdapter) spinnerAdapter, theme);
+                AbstractC1160z.a((ThemedSpinnerAdapter) spinnerAdapter, theme);
             }
-            g10.q(b4);
+            g10.p(b4);
         }
     }
 }

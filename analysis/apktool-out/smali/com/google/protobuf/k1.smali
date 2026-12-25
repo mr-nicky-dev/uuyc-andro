@@ -1,6 +1,6 @@
 .class public final Lcom/google/protobuf/k1;
 .super Lcom/google/protobuf/l1;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -163,7 +163,7 @@
     move-result-object p2
 
     .line 21
-    invoke-virtual {p3, p0, p2}, LB/d;->q(Lcom/google/protobuf/k1;Ljava/lang/String;)V
+    invoke-virtual {p3, p0, p2}, LB/d;->p(Lcom/google/protobuf/k1;Ljava/lang/String;)V
 
     .line 22
     iget-object p2, p1, Lcom/google/protobuf/m0;->g:Ljava/util/List;
@@ -589,10 +589,10 @@
     iput-object v1, p0, Lcom/google/protobuf/k1;->e:[Lcom/google/protobuf/j1;
 
     .line 91
-    invoke-virtual {v0, p0, p1}, LB/d;->q(Lcom/google/protobuf/k1;Ljava/lang/String;)V
+    invoke-virtual {v0, p0, p1}, LB/d;->p(Lcom/google/protobuf/k1;Ljava/lang/String;)V
 
     .line 92
-    invoke-virtual {v0, p2}, LB/d;->r(Lcom/google/protobuf/l1;)V
+    invoke-virtual {v0, p2}, LB/d;->q(Lcom/google/protobuf/l1;)V
 
     return-void
 

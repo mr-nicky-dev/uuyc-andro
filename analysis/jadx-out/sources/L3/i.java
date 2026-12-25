@@ -4,20 +4,20 @@ import java.util.concurrent.Executor;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class i implements Executor {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final i f8761a;
+    public static final i f9033a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final /* synthetic */ i[] f8762b;
+    public static final /* synthetic */ i[] f9034b;
 
     static {
         i iVar = new i("INSTANCE", 0);
-        f8761a = iVar;
-        f8762b = new i[]{iVar};
+        f9033a = iVar;
+        f9034b = new i[]{iVar};
     }
 
     public static i valueOf(String str) {
@@ -25,12 +25,12 @@ public final class i implements Executor {
     }
 
     public static i[] values() {
-        return (i[]) f8762b.clone();
+        return (i[]) f9034b.clone();
     }
 
     @Override // java.util.concurrent.Executor
     public final void execute(Runnable runnable) {
-        Oe.k.e(runnable, com.heytap.mcssdk.constant.b.f25295y);
+        Qe.k.e(runnable, com.heytap.mcssdk.constant.b.f24528y);
         runnable.run();
     }
 

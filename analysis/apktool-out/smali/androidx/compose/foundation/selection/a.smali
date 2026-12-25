@@ -1,9 +1,9 @@
 .class public final Landroidx/compose/foundation/selection/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/g;
+.implements LPe/g;
 
 
 # instance fields
@@ -15,11 +15,11 @@
 
 .field public final synthetic d:Ly1/g;
 
-.field public final synthetic e:LNe/a;
+.field public final synthetic e:LPe/a;
 
 
 # direct methods
-.method public constructor <init>(Lc0/N;ZZLy1/g;LNe/a;)V
+.method public constructor <init>(Lc0/N;ZZLy1/g;LPe/a;)V
     .locals 0
 
     .line 1
@@ -44,7 +44,7 @@
 
     .line 11
     .line 12
-    iput-object p5, p0, Landroidx/compose/foundation/selection/a;->e:LNe/a;
+    iput-object p5, p0, Landroidx/compose/foundation/selection/a;->e:LPe/a;
 
     .line 13
     .line 14
@@ -53,7 +53,7 @@
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+.method public final c(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 7
 
     .line 1
@@ -100,7 +100,7 @@
 
     .line 23
     .line 24
-    invoke-static {p2}, LZ/a;->h(LF0/q;)Lg0/i;
+    invoke-static {p2}, LZ/a;->g(LF0/q;)Lg0/i;
 
     .line 25
     .line 26
@@ -136,7 +136,7 @@
 
     .line 40
     .line 41
-    iget-object v6, p0, Landroidx/compose/foundation/selection/a;->e:LNe/a;
+    iget-object v6, p0, Landroidx/compose/foundation/selection/a;->e:LPe/a;
 
     .line 42
     .line 43
@@ -151,7 +151,7 @@
 
     .line 47
     .line 48
-    invoke-direct/range {v0 .. v6}, Landroidx/compose/foundation/selection/SelectableElement;-><init>(ZLg0/i;Lc0/S;ZLy1/g;LNe/a;)V
+    invoke-direct/range {v0 .. v6}, Landroidx/compose/foundation/selection/SelectableElement;-><init>(ZLg0/i;Lc0/S;ZLy1/g;LPe/a;)V
 
     .line 49
     .line 50

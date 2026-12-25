@@ -1,35 +1,35 @@
 package O1;
 
-import Oe.k;
+import Qe.k;
+import io.sentry.hints.i;
 import java.util.Arrays;
-import p226p8.d;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c implements a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final float[] f10167a;
+    public final float[] f10249a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final float[] f10168b;
+    public final float[] f10250b;
 
     public c(float[] fArr, float[] fArr2) {
         if (fArr.length != fArr2.length || fArr.length == 0) {
             throw new IllegalArgumentException("Array lengths must match and be nonzero");
         }
-        this.f10167a = fArr;
-        this.f10168b = fArr2;
+        this.f10249a = fArr;
+        this.f10250b = fArr2;
     }
 
     @Override // O1.a
     public final float a(float f10) {
-        return d.e(f10, this.f10168b, this.f10167a);
+        return i.e(f10, this.f10250b, this.f10249a);
     }
 
     @Override // O1.a
     public final float b(float f10) {
-        return d.e(f10, this.f10167a, this.f10168b);
+        return i.e(f10, this.f10249a, this.f10250b);
     }
 
     public final boolean equals(Object obj) {
@@ -40,20 +40,20 @@ public final class c implements a {
             return false;
         }
         c cVar = (c) obj;
-        return Arrays.equals(this.f10167a, cVar.f10167a) && Arrays.equals(this.f10168b, cVar.f10168b);
+        return Arrays.equals(this.f10249a, cVar.f10249a) && Arrays.equals(this.f10250b, cVar.f10250b);
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(this.f10168b) + (Arrays.hashCode(this.f10167a) * 31);
+        return Arrays.hashCode(this.f10250b) + (Arrays.hashCode(this.f10249a) * 31);
     }
 
     public final String toString() {
         StringBuilder sb2 = new StringBuilder("FontScaleConverter{fromSpValues=");
-        String string = Arrays.toString(this.f10167a);
+        String string = Arrays.toString(this.f10249a);
         k.d(string, "toString(...)");
         sb2.append(string);
         sb2.append(", toDpValues=");
-        String string2 = Arrays.toString(this.f10168b);
+        String string2 = Arrays.toString(this.f10250b);
         k.d(string2, "toString(...)");
         sb2.append(string2);
         sb2.append('}');

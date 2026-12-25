@@ -12,19 +12,19 @@ import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.ScheduledFuture;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d extends AbstractExecutorService implements ScheduledExecutorService, AutoCloseable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Handler f5292a;
+    public final Handler f5983a;
 
     static {
         new b(0);
     }
 
     public d(Handler handler) {
-        this.f5292a = handler;
+        this.f5983a = handler;
     }
 
     @Override // java.util.concurrent.ExecutorService
@@ -43,7 +43,7 @@ public final class d extends AbstractExecutorService implements ScheduledExecuto
 
     @Override // java.util.concurrent.Executor
     public final void execute(Runnable runnable) {
-        Handler handler = this.f5292a;
+        Handler handler = this.f5983a;
         if (handler.post(runnable)) {
             return;
         }
@@ -88,7 +88,7 @@ public final class d extends AbstractExecutorService implements ScheduledExecuto
     @Override // java.util.concurrent.ScheduledExecutorService
     public final ScheduledFuture schedule(Callable callable, long j, TimeUnit timeUnit) {
         long jConvert = TimeUnit.MILLISECONDS.convert(j, timeUnit) + SystemClock.uptimeMillis();
-        Handler handler = this.f5292a;
+        Handler handler = this.f5983a;
         c cVar = new c(handler, jConvert, callable);
         if (handler.postAtTime(cVar, jConvert)) {
             return cVar;

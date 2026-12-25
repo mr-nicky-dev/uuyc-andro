@@ -1,48 +1,48 @@
 package T1;
 
-import H9.o0;
+import Ae.C;
+import J9.r0;
 import android.os.Handler;
 import android.os.Looper;
-import p357ye.A;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class i extends Oe.l implements Ne.d {
+public final class i extends Qe.l implements Pe.d {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f12950b;
+    public final /* synthetic */ int f13450b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ j f12951c;
+    public final /* synthetic */ j f13451c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ i(j jVar, int i10) {
+    public /* synthetic */ i(j jVar, int i7) {
         super(1);
-        this.f12950b = i10;
-        this.f12951c = jVar;
+        this.f13450b = i7;
+        this.f13451c = jVar;
     }
 
-    @Override // Ne.d
-    public final Object e(Object obj) {
-        switch (this.f12950b) {
+    @Override // Pe.d
+    public final Object f(Object obj) {
+        switch (this.f13450b) {
             case 0:
-                Ne.a aVar = (Ne.a) obj;
-                if (Oe.k.a(Looper.myLooper(), Looper.getMainLooper())) {
+                Pe.a aVar = (Pe.a) obj;
+                if (Qe.k.a(Looper.myLooper(), Looper.getMainLooper())) {
                     aVar.invoke();
                 } else {
-                    j jVar = this.f12951c;
-                    Handler handler = jVar.f12953b;
+                    j jVar = this.f13451c;
+                    Handler handler = jVar.f13453b;
                     if (handler == null) {
                         handler = new Handler(Looper.getMainLooper());
-                        jVar.f12953b = handler;
+                        jVar.f13453b = handler;
                     }
-                    handler.post(new o0(9, aVar));
+                    handler.post(new r0(9, aVar));
                 }
                 break;
             default:
-                this.f12951c.f12955d = true;
+                this.f13451c.f13455d = true;
                 break;
         }
-        return A.f48718a;
+        return C.f1672a;
     }
 }

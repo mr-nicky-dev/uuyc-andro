@@ -3,7 +3,7 @@ package com.alipay.apmobilesecuritysdk.e;
 import android.content.Context;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e {
     public static f a(Context context) {
@@ -11,10 +11,10 @@ public final class e {
             return null;
         }
         String strA = com.alipay.apmobilesecuritysdk.f.a.a(context, "device_feature_prefs_name", "device_feature_prefs_key");
-        if (U3.f.r(strA)) {
+        if (p143je.c.f(strA)) {
             strA = com.alipay.apmobilesecuritysdk.f.a.a("device_feature_file_name", "device_feature_file_key");
         }
-        if (U3.f.r(strA)) {
+        if (p143je.c.f(strA)) {
             return null;
         }
         try {

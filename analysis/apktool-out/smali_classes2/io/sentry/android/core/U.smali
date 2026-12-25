@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/U;
 .super Landroid/net/ConnectivityManager$NetworkCallback;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -58,7 +58,7 @@
 
     .line 18
     .line 19
-    invoke-static {p1, v0}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 20
     .line 21
@@ -71,7 +71,7 @@
 
     .line 25
     .line 26
-    invoke-static {p2, p1}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, p1}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 27
     .line 28
@@ -234,7 +234,7 @@
 
     .line 18
     .line 19
-    invoke-interface {v2}, Lio/sentry/H1;->c()Lio/sentry/G1;
+    invoke-interface {v2}, Lio/sentry/H1;->b()Lio/sentry/G1;
 
     .line 20
     .line 21
@@ -284,7 +284,7 @@
 
     .line 43
     .line 44
-    invoke-static {v7, v8}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, v8}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 45
     .line 46
@@ -320,7 +320,7 @@
 
     .line 61
     .line 62
-    invoke-static {v4}, Lcom/huawei/hms/framework/common/a;->c(Landroid/net/NetworkCapabilities;)I
+    invoke-static {v4}, Ldb/a;->c(Landroid/net/NetworkCapabilities;)I
 
     .line 63
     .line 64

@@ -1,27 +1,27 @@
-.class public final LA9/h;
+.class public final synthetic LA9/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LF0/G;
+.implements LPe/a;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:LZd/a;
+.field public final synthetic b:LPe/a;
 
 
 # direct methods
-.method public synthetic constructor <init>(LZd/a;I)V
+.method public synthetic constructor <init>(ILPe/a;)V
     .locals 0
 
     .line 1
-    iput p2, p0, LA9/h;->a:I
+    iput p1, p0, LA9/h;->a:I
 
     .line 2
     .line 3
-    iput-object p1, p0, LA9/h;->b:LZd/a;
+    iput-object p2, p0, LA9/h;->b:LPe/a;
 
     .line 4
     .line 5
@@ -35,411 +35,303 @@
 
 
 # virtual methods
-.method public final a()V
-    .locals 1
+.method public final invoke()Ljava/lang/Object;
+    .locals 3
 
     .line 1
     iget v0, p0, LA9/h;->a:I
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    sget-object v1, LAe/C;->a:LAe/C;
 
     .line 4
     .line 5
+    iget-object v2, p0, LA9/h;->b:LPe/a;
+
     .line 6
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
     .line 7
-    .line 8
-    invoke-virtual {v0}, LZd/a;->h()V
+    packed-switch v0, :pswitch_data_0
 
+    .line 8
     .line 9
     .line 10
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
+
     .line 11
-    return-void
-
     .line 12
-    :pswitch_0
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
     .line 13
+    return-object v1
+
     .line 14
-    invoke-virtual {v0}, LZd/a;->h()V
+    :pswitch_0
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 15
     .line 16
     .line 17
-    return-void
+    return-object v1
 
     .line 18
     :pswitch_1
-    iget-object v0, p0, LA9/h;->b:LZd/a;
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 19
     .line 20
-    invoke-virtual {v0}, LZd/a;->h()V
-
     .line 21
+    return-object v1
+
     .line 22
-    .line 23
-    return-void
-
-    .line 24
     :pswitch_2
-    iget-object v0, p0, LA9/h;->b:LZd/a;
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
+    .line 23
+    .line 24
     .line 25
+    return-object v1
+
     .line 26
-    invoke-virtual {v0}, LZd/a;->h()V
+    :pswitch_3
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 27
     .line 28
     .line 29
-    return-void
+    return-object v1
 
     .line 30
-    :pswitch_3
-    iget-object v0, p0, LA9/h;->b:LZd/a;
+    :pswitch_4
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 31
     .line 32
-    invoke-virtual {v0}, LZd/a;->h()V
-
     .line 33
+    return-object v1
+
     .line 34
+    :pswitch_5
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
+
     .line 35
-    return-void
-
     .line 36
-    :pswitch_4
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
     .line 37
+    return-object v1
+
     .line 38
-    invoke-virtual {v0}, LZd/a;->h()V
+    :pswitch_6
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 39
     .line 40
     .line 41
-    return-void
+    return-object v1
 
     .line 42
-    :pswitch_5
-    iget-object v0, p0, LA9/h;->b:LZd/a;
+    :pswitch_7
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 43
     .line 44
-    invoke-virtual {v0}, LZd/a;->h()V
-
     .line 45
+    return-object v1
+
     .line 46
+    :pswitch_8
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
+
     .line 47
-    return-void
-
     .line 48
-    :pswitch_6
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
     .line 49
+    return-object v1
+
     .line 50
-    invoke-virtual {v0}, LZd/a;->h()V
+    :pswitch_9
+    sget v0, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarSelectorFragment;->j:I
 
     .line 51
     .line 52
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
+
     .line 53
-    return-void
-
     .line 54
-    :pswitch_7
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
     .line 55
+    return-object v1
+
     .line 56
-    invoke-virtual {v0}, LZd/a;->h()V
+    :pswitch_a
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 57
     .line 58
     .line 59
-    return-void
+    return-object v1
 
     .line 60
-    :pswitch_8
-    iget-object v0, p0, LA9/h;->b:LZd/a;
+    :pswitch_b
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 61
     .line 62
-    invoke-virtual {v0}, LZd/a;->h()V
-
     .line 63
+    return-object v1
+
     .line 64
+    :pswitch_c
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
+
     .line 65
-    return-void
-
     .line 66
-    :pswitch_9
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
     .line 67
+    return-object v1
+
     .line 68
-    invoke-virtual {v0}, LZd/a;->h()V
+    :pswitch_d
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 69
     .line 70
     .line 71
-    return-void
+    return-object v1
 
     .line 72
-    :pswitch_a
-    iget-object v0, p0, LA9/h;->b:LZd/a;
+    :pswitch_e
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 73
     .line 74
-    invoke-virtual {v0}, LZd/a;->h()V
-
     .line 75
+    return-object v1
+
     .line 76
+    :pswitch_f
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
+
     .line 77
-    return-void
-
     .line 78
-    :pswitch_b
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
     .line 79
+    return-object v1
+
     .line 80
-    invoke-virtual {v0}, LZd/a;->h()V
+    :pswitch_10
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 81
     .line 82
     .line 83
-    return-void
+    return-object v1
 
     .line 84
-    :pswitch_c
-    iget-object v0, p0, LA9/h;->b:LZd/a;
+    :pswitch_11
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 85
     .line 86
-    invoke-virtual {v0}, LZd/a;->h()V
-
     .line 87
+    return-object v1
+
     .line 88
+    :pswitch_12
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
+
     .line 89
-    return-void
-
     .line 90
-    :pswitch_d
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
     .line 91
+    return-object v1
+
     .line 92
-    invoke-virtual {v0}, LZd/a;->h()V
+    :pswitch_13
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 93
     .line 94
     .line 95
-    return-void
+    return-object v1
 
     .line 96
-    :pswitch_e
-    iget-object v0, p0, LA9/h;->b:LZd/a;
+    :pswitch_14
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 97
     .line 98
-    invoke-virtual {v0}, LZd/a;->h()V
-
     .line 99
+    return-object v1
+
     .line 100
+    :pswitch_15
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
+
     .line 101
-    return-void
-
     .line 102
-    :pswitch_f
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
     .line 103
+    return-object v1
+
     .line 104
-    invoke-virtual {v0}, LZd/a;->h()V
+    :pswitch_16
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 105
     .line 106
     .line 107
-    return-void
+    return-object v1
 
     .line 108
-    :pswitch_10
-    iget-object v0, p0, LA9/h;->b:LZd/a;
+    :pswitch_17
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 109
     .line 110
-    invoke-virtual {v0}, LZd/a;->h()V
-
     .line 111
+    return-object v1
+
     .line 112
+    :pswitch_18
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
+
     .line 113
-    return-void
-
     .line 114
-    :pswitch_11
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
     .line 115
+    return-object v1
+
     .line 116
-    invoke-virtual {v0}, LZd/a;->h()V
+    :pswitch_19
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 117
     .line 118
     .line 119
-    return-void
+    return-object v1
 
     .line 120
-    :pswitch_12
-    iget-object v0, p0, LA9/h;->b:LZd/a;
+    :pswitch_1a
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 121
     .line 122
-    invoke-virtual {v0}, LZd/a;->h()V
-
     .line 123
+    return-object v1
+
     .line 124
+    :pswitch_1b
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
+
     .line 125
-    return-void
-
     .line 126
-    :pswitch_13
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
     .line 127
+    return-object v1
+
     .line 128
-    invoke-virtual {v0}, LZd/a;->h()V
+    :pswitch_1c
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 129
     .line 130
     .line 131
-    return-void
+    return-object v1
 
     .line 132
-    :pswitch_14
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
-    .line 133
-    .line 134
-    invoke-virtual {v0}, LZd/a;->h()V
-
-    .line 135
-    .line 136
-    .line 137
-    return-void
-
-    .line 138
-    :pswitch_15
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
-    .line 139
-    .line 140
-    invoke-virtual {v0}, LZd/a;->h()V
-
-    .line 141
-    .line 142
-    .line 143
-    return-void
-
-    .line 144
-    :pswitch_16
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
-    .line 145
-    .line 146
-    invoke-virtual {v0}, LZd/a;->h()V
-
-    .line 147
-    .line 148
-    .line 149
-    return-void
-
-    .line 150
-    :pswitch_17
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
-    .line 151
-    .line 152
-    invoke-virtual {v0}, LZd/a;->h()V
-
-    .line 153
-    .line 154
-    .line 155
-    return-void
-
-    .line 156
-    :pswitch_18
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
-    .line 157
-    .line 158
-    invoke-virtual {v0}, LZd/a;->h()V
-
-    .line 159
-    .line 160
-    .line 161
-    return-void
-
-    .line 162
-    :pswitch_19
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
-    .line 163
-    .line 164
-    invoke-virtual {v0}, LZd/a;->h()V
-
-    .line 165
-    .line 166
-    .line 167
-    return-void
-
-    .line 168
-    :pswitch_1a
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
-    .line 169
-    .line 170
-    invoke-virtual {v0}, LZd/a;->h()V
-
-    .line 171
-    .line 172
-    .line 173
-    return-void
-
-    .line 174
-    :pswitch_1b
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
-    .line 175
-    .line 176
-    invoke-virtual {v0}, LZd/a;->h()V
-
-    .line 177
-    .line 178
-    .line 179
-    return-void
-
-    .line 180
-    :pswitch_1c
-    iget-object v0, p0, LA9/h;->b:LZd/a;
-
-    .line 181
-    .line 182
-    invoke-virtual {v0}, LZd/a;->h()V
-
-    .line 183
-    .line 184
-    .line 185
-    return-void
-
-    .line 186
     nop
 
-    .line 187
+    .line 133
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_1c

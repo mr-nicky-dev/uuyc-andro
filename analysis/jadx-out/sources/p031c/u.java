@@ -1,39 +1,39 @@
 package p031c;
 
-import Ne.a;
-import Oe.l;
-import p357ye.A;
+import Ae.C;
+import Pe.a;
+import Qe.l;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class u extends l implements a {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f21945b;
+    public final /* synthetic */ int f21238b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ y f21946c;
+    public final /* synthetic */ y f21239c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ u(y yVar, int i10) {
+    public /* synthetic */ u(y yVar, int i7) {
         super(0);
-        this.f21945b = i10;
-        this.f21946c = yVar;
+        this.f21238b = i7;
+        this.f21239c = yVar;
     }
 
-    @Override // Ne.a
+    @Override // Pe.a
     public final Object invoke() {
-        switch (this.f21945b) {
+        switch (this.f21238b) {
             case 0:
-                this.f21946c.d();
+                this.f21239c.d();
                 break;
             case 1:
-                this.f21946c.c();
+                this.f21239c.c();
                 break;
             default:
-                this.f21946c.d();
+                this.f21239c.d();
                 break;
         }
-        return A.f48718a;
+        return C.f1672a;
     }
 }

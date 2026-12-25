@@ -20,7 +20,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class BaseSensorsDataSDKRemoteManager {
     protected static final String TAG = "SA.SensorsDataSDKRemoteConfigBase";
@@ -29,7 +29,7 @@ public abstract class BaseSensorsDataSDKRemoteManager {
     protected boolean mDisableDefaultRemoteConfig;
     protected SensorsDataAPI mSensorsDataAPI;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum RandomTimeType {
         RandomTimeTypeWrite,
         RandomTimeTypeClean,
@@ -115,8 +115,8 @@ public abstract class BaseSensorsDataSDKRemoteManager {
         if (sensorsDataSDKRemoteConfig != null && sensorsDataSDKRemoteConfig.getEventBlacklist() != null) {
             try {
                 int length = mSDKRemoteConfig.getEventBlacklist().length();
-                for (int i10 = 0; i10 < length; i10++) {
-                    if (str.equals(mSDKRemoteConfig.getEventBlacklist().get(i10))) {
+                for (int i7 = 0; i7 < length; i7++) {
+                    if (str.equals(mSDKRemoteConfig.getEventBlacklist().get(i7))) {
                         SALog.i(TAG, "remote config: " + str + " is ignored by remote config");
                         return true;
                     }
@@ -143,13 +143,13 @@ public abstract class BaseSensorsDataSDKRemoteManager {
         return null;
     }
 
-    public Boolean isAutoTrackEventTypeIgnored(int i10) {
+    public Boolean isAutoTrackEventTypeIgnored(int i7) {
         try {
             SensorsDataSDKRemoteConfig sensorsDataSDKRemoteConfig = mSDKRemoteConfig;
             if (sensorsDataSDKRemoteConfig == null || sensorsDataSDKRemoteConfig.getAutoTrackMode() == -1) {
                 return null;
             }
-            return mSDKRemoteConfig.getAutoTrackMode() == 0 ? Boolean.TRUE : Boolean.valueOf(mSDKRemoteConfig.isAutoTrackEventTypeIgnored(i10));
+            return mSDKRemoteConfig.getAutoTrackMode() == 0 ? Boolean.TRUE : Boolean.valueOf(mSDKRemoteConfig.isAutoTrackEventTypeIgnored(i7));
         } catch (Exception e5) {
             SALog.printStackTrace(e5);
             return null;

@@ -3,7 +3,7 @@ package com.netease.pushservice;
 import android.annotation.SuppressLint;
 import android.content.Context;
 import android.util.Base64;
-import com.google.protobuf.C1552m2;
+import com.google.protobuf.C1344m2;
 import com.netease.push.proto.ProtoClientWrapper;
 import com.netease.push.proto.nano.ClientSdkgate;
 import com.netease.push.utils.PushLog;
@@ -25,7 +25,7 @@ import javax.net.ssl.SSLSocket;
 import javax.net.ssl.SSLSocketFactory;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @SuppressLint({"DefaultLocale"})
 public class Network implements Runnable {
@@ -53,17 +53,17 @@ public class Network implements Runnable {
     }
 
     public static int byteArrayToInt(byte[] bArr) {
-        int i10 = 0;
-        for (int i11 = 0; i11 < 4; i11++) {
-            i10 += (bArr[i11] & 255) << ((3 - i11) * 8);
+        int i7 = 0;
+        for (int i10 = 0; i10 < 4; i10++) {
+            i7 += (bArr[i10] & 255) << ((3 - i10) * 8);
         }
-        return i10;
+        return i7;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void connectRetry(int i10) {
+    public void connectRetry(int i7) {
         String str = TAG;
-        PushLog.i(str, "connectRetry:" + i10);
+        PushLog.i(str, "connectRetry:" + i7);
         this.mLock.lock();
         if (this.mbConnected) {
             PushLog.w(str, "already connected");
@@ -74,13 +74,13 @@ public class Network implements Runnable {
                 this.mLock.unlock();
                 return;
             }
-            PushLog.d(str, "retry connect after:" + i10);
+            PushLog.d(str, "retry connect after:" + i7);
             this.mTimer.schedule(new TimerTask() { // from class: com.netease.pushservice.Network.2
                 @Override // java.util.TimerTask, java.lang.Runnable
                 public void run() {
                     PushServiceHelper.getInstance().connect(false);
                 }
-            }, (long) (i10 * 1000));
+            }, (long) (i7 * 1000));
             this.mLock.unlock();
         }
     }
@@ -112,17 +112,17 @@ public class Network implements Runnable {
         if (this.retryCount > 7) {
             this.retryCount = 7;
         }
-        int i10 = this.retryCount;
-        int i11 = i10 * 36 * i10;
-        if (i11 <= 0) {
-            i11 = 2;
+        int i7 = this.retryCount;
+        int i10 = i7 * 36 * i7;
+        if (i10 <= 0) {
+            i10 = 2;
         }
-        this.retryCount = i10 + 1;
-        return i11;
+        this.retryCount = i7 + 1;
+        return i10;
     }
 
-    public static byte[] intToByteArray(int i10) {
-        return new byte[]{(byte) ((i10 >> 24) & 255), (byte) ((i10 >> 16) & 255), (byte) ((i10 >> 8) & 255), (byte) (i10 & 255)};
+    public static byte[] intToByteArray(int i7) {
+        return new byte[]{(byte) ((i7 >> 24) & 255), (byte) ((i7 >> 16) & 255), (byte) ((i7 >> 8) & 255), (byte) (i7 & 255)};
     }
 
     private void onReceive(byte[] bArr) {
@@ -136,7 +136,7 @@ public class Network implements Runnable {
             }
             sendSdkgateData(ClientSdkgate.AckReceiveNotification.newBuilder().addPushIds(from.getSystemContent().getPushId()).build().toByteArray(), 10, 2);
             PushLog.d(str, "ackReceiveNotification PushId:" + from.getSystemContent().getPushId());
-        } catch (C1552m2 e5) {
+        } catch (C1344m2 e5) {
             e5.printStackTrace();
         }
     }
@@ -146,12 +146,12 @@ public class Network implements Runnable {
         byte[] bArr = new byte[16384];
         while (true) {
             try {
-                int i10 = dataInputStream.read(bArr, 0, 16384);
-                if (i10 == -1) {
+                int i7 = dataInputStream.read(bArr, 0, 16384);
+                if (i7 == -1) {
                     break;
                 }
                 PushLog.d(TAG, "in.read");
-                byteArrayOutputStream.write(bArr, 0, i10);
+                byteArrayOutputStream.write(bArr, 0, i7);
             } catch (IOException e5) {
                 e5.printStackTrace();
             }
@@ -185,8 +185,8 @@ public class Network implements Runnable {
         PushLog.d(str, "mTimer schedule");
         Timer timer = this.mTimer;
         TimerTask timerTask = this.heartBeatTask;
-        int i10 = this.HEART_BEAT_TIME;
-        timer.schedule(timerTask, i10, i10);
+        int i7 = this.HEART_BEAT_TIME;
+        timer.schedule(timerTask, i7, i7);
     }
 
     private Socket upgradeToTls(Socket socket, String str) {
@@ -201,12 +201,12 @@ public class Network implements Runnable {
         }
     }
 
-    public void connect(String str, int i10) {
+    public void connect(String str, int i7) {
         this.mLock.lock();
         String str2 = TAG;
         PushLog.i(str2, "connect");
         PushLog.d(str2, "host:" + str);
-        PushLog.d(str2, "port:" + i10);
+        PushLog.d(str2, "port:" + i7);
         PushLog.d(str2, "connect, this=" + this);
         if (this.mbConnected) {
             PushLog.w(str2, "already connected");
@@ -220,7 +220,7 @@ public class Network implements Runnable {
         }
         try {
             this.inetAddr = InetAddress.getByName(str);
-            this.socketAddr = new InetSocketAddress(this.inetAddr, i10);
+            this.socketAddr = new InetSocketAddress(this.inetAddr, i7);
             Socket socket = new Socket();
             this.socket = socket;
             socket.setKeepAlive(true);
@@ -259,9 +259,9 @@ public class Network implements Runnable {
         if (iIndexOf != -1) {
             String strSubstring = connectUrl.substring(0, iIndexOf);
             String strSubstring2 = connectUrl.substring(iIndexOf + 1);
-            int i10 = Integer.parseInt(strSubstring2);
+            int i7 = Integer.parseInt(strSubstring2);
             PushLog.d(str, "connect to unipush " + strSubstring + Constants.COLON_SEPARATOR + strSubstring2);
-            connect(strSubstring, i10);
+            connect(strSubstring, i7);
         }
     }
 
@@ -344,14 +344,14 @@ public class Network implements Runnable {
                 byte b4 = bArr2[0];
                 byte b10 = bArr2[1];
                 byte[] bArr3 = {bArr2[4], bArr2[5]};
-                int i10 = (bArr3[0] << 8) | (bArr3[1] & 255);
+                int i7 = (bArr3[0] << 8) | (bArr3[1] & 255);
                 PushLog.d(str, "mainCmd:" + ((int) b4));
                 PushLog.d(str, "subCmd:" + ((int) b10));
-                PushLog.d(str, "code:" + i10);
+                PushLog.d(str, "code:" + i7);
                 byte[] bArr4 = new byte[byteArrayToInt(bArr) - 6];
                 System.arraycopy(bArr2, 6, bArr4, 0, byteArrayToInt(bArr) - 6);
                 PushLog.d(str, "onReceive");
-                if (i10 == 0) {
+                if (i7 == 0) {
                     if (b4 == 2 && b10 == 2) {
                         PushLog.d(str, "receive heartbeat reply");
                         this.mHbRecvTime = System.currentTimeMillis();
@@ -380,7 +380,7 @@ public class Network implements Runnable {
                             }
                         }
                     }
-                } else if (i10 == 404) {
+                } else if (i7 == 404) {
                     PushLog.d(str, "reget Token");
                     PushServiceHelper.regetToken = true;
                     PushServiceHelper.getInstance().onConnectSuccess();
@@ -388,7 +388,7 @@ public class Network implements Runnable {
                     ClientSdkgate.ErrMsg from = ClientSdkgate.ErrMsg.parseFrom(bArr4);
                     PushLog.d(str, "loginRequest Failed reply:" + from.getErrMsg());
                     JSONObject jSONObject2 = new JSONObject();
-                    jSONObject2.put("errorCode", i10);
+                    jSONObject2.put("errorCode", i7);
                     jSONObject2.put("msg", from.getErrMsg());
                     PushServiceHelper.getInstance().broadcastLoginCallback(jSONObject2.toString());
                 }
@@ -427,18 +427,18 @@ public class Network implements Runnable {
         this.mLock.unlock();
     }
 
-    public void sendSdkgateData(byte[] bArr, int i10, int i11) {
+    public void sendSdkgateData(byte[] bArr, int i7, int i10) {
         String str = TAG;
         PushLog.d(str, "sendSdkgateData");
         int length = bArr.length;
-        int i12 = length + 6;
-        PushLog.d(str, "length:" + i12);
-        PushLog.d(str, "sdkmainCmd：" + i10);
-        PushLog.d(str, "sdksubCmd：" + i11);
+        int i11 = length + 6;
+        PushLog.d(str, "length:" + i11);
+        PushLog.d(str, "sdkmainCmd：" + i7);
+        PushLog.d(str, "sdksubCmd：" + i10);
         byte[] bArr2 = new byte[length + 10];
-        System.arraycopy(intToByteArray(i12), 0, bArr2, 0, 4);
-        System.arraycopy(new byte[]{(byte) i10}, 0, bArr2, 4, 1);
-        System.arraycopy(new byte[]{(byte) i11}, 0, bArr2, 5, 1);
+        System.arraycopy(intToByteArray(i11), 0, bArr2, 0, 4);
+        System.arraycopy(new byte[]{(byte) i7}, 0, bArr2, 4, 1);
+        System.arraycopy(new byte[]{(byte) i10}, 0, bArr2, 5, 1);
         System.arraycopy(new byte[2], 0, bArr2, 6, 2);
         System.arraycopy(new byte[]{0, 0}, 0, bArr2, 8, 2);
         System.arraycopy(bArr, 0, bArr2, 10, bArr.length);
@@ -456,9 +456,9 @@ public class Network implements Runnable {
         this.mLock.unlock();
     }
 
-    public void setHeartBeatTime(int i10) {
-        PushLog.d(TAG, "setHeartBeatTime:" + i10);
-        this.HEART_BEAT_TIME = i10;
+    public void setHeartBeatTime(int i7) {
+        PushLog.d(TAG, "setHeartBeatTime:" + i7);
+        this.HEART_BEAT_TIME = i7;
     }
 
     public void stop() {

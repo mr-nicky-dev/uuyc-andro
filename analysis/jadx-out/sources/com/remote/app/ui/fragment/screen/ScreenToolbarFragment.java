@@ -1,41 +1,41 @@
 package com.remote.app.ui.fragment.screen;
 
-import A.d;
 import A0.AbstractC0055b;
 import A0.v;
-import A9.m;
-import B.AbstractC0111e;
-import B9.A1;
-import B9.B1;
-import B9.C1;
-import B9.D1;
-import B9.E1;
-import B9.H;
-import B9.U;
-import B9.x1;
-import B9.y1;
-import B9.z1;
-import D9.L;
-import I7.g;
+import A9.d;
+import Ae.g;
+import Ae.j;
+import Ae.l;
+import Ae.q;
+import C9.r1;
+import C9.s1;
+import C9.t1;
+import C9.u1;
+import C9.v1;
+import C9.w1;
+import C9.x1;
+import C9.y1;
+import D5.a;
+import E9.J;
 import O8.N;
 import O8.z;
-import Oe.k;
-import Oe.p;
-import Oe.w;
-import Q9.q;
-import Q9.s;
-import Q9.t;
-import Q9.x;
-import Q9.y;
-import Ve.e;
-import X9.Z;
+import Qe.k;
+import Qe.p;
+import Qe.w;
+import S9.s;
+import S9.t;
+import S9.x;
+import S9.y;
+import U3.f;
+import Xe.e;
+import Z9.Z;
 import android.content.res.Configuration;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import androidx.lifecycle.AbstractC1213p;
+import androidx.lifecycle.AbstractC1245p;
 import androidx.lifecycle.F;
 import androidx.navigation.fragment.NavHostFragment;
 import com.meizu.cloud.pushsdk.notification.model.AdvanceSetting;
@@ -53,89 +53,86 @@ import com.remote.proto.ShowDesktop;
 import com.remote.proto.ShowWindows;
 import com.remote.provider.BlinkFragment;
 import com.remote.streamer.controller.PeerConnectionState;
+import io.sentry.internal.debugmeta.c;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.WeakHashMap;
-import p004a3.C;
-import p025ba.n;
-import p111ha.c;
-import p129ic.f;
-import p179m5.a;
-import p191n2.b;
-import p306v2.Q;
-import p306v2.r;
-import p306v2.t0;
-import p357ye.i;
+import p004a3.B;
+import p055da.o;
+import p193n2.b;
+import p305v2.InterfaceC2643q;
+import p305v2.O;
+import p305v2.r0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class ScreenToolbarFragment extends BlinkFragment implements r {
+public final class ScreenToolbarFragment extends BlinkFragment implements InterfaceC2643q {
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public static final /* synthetic */ e[] f29300n;
+    public static final /* synthetic */ e[] f28516n;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final g f29301g = p223p4.g.i(this, D1.f2411i);
+    public final c f28517g = E.e.m(this, x1.f3581i);
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final Object f29302h = a.J(i.f48730c, new m(this, new H(6, this), 15));
+    public final Object f28518h = f.I(j.f1684c, new d(this, new A9.c(7, this), 16));
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final String f29303i = "toolbar";
-    public final int j = p179m5.e.Q(R.dimen.f28444nf);
-    public final int k = p179m5.e.E(18);
+    public final String f28519i = "toolbar";
+    public final int j = a.X(R.dimen.nf);
+    public final int k = a.D(18);
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final d f29304l = new d(3, this);
+    public final A.d f28520l = new A.d(5, this);
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final y1 f29305m = new y1(0, this);
+    public final s1 f28521m = new s1(0, this);
 
     static {
         p pVar = new p(ScreenToolbarFragment.class, "binding", "getBinding()Lcom/remote/app/databinding/FragmentScreenToolbarBinding;", 0);
-        w.f11157a.getClass();
-        f29300n = new e[]{pVar};
+        w.f12327a.getClass();
+        f28516n = new e[]{pVar};
     }
 
     public final void A(SendToRom sendToRom) {
-        t().S().B(sendToRom);
+        q().S().B(sendToRom);
     }
 
     public final void B(y yVar) {
-        p357ye.p pVar = c.f36988a;
-        boolean zBooleanValue = ((Boolean) t().f15438O.getValue()).booleanValue();
+        q qVar = p140ja.c.f39812a;
+        boolean zBooleanValue = ((Boolean) q().f16732O.getValue()).booleanValue();
         String str = "set toolbar mode " + yVar.name() + ", isLandscape " + zBooleanValue;
         k.e(str, "message");
-        AbstractC0055b.u("[", p257rb.a.f44651b, "][ScreenToolbarFragment]", str);
-        if (yVar == y.f11800b && zBooleanValue) {
-            n.p(u().f10580c);
-            u().f10582e.setIndicator(u().f10580c);
-        } else if (zBooleanValue && t().t0() && (yVar == y.f11799a || yVar == y.f11801c || yVar == y.f11804f)) {
-            n.p(u().f10580c);
-            u().f10582e.setIndicator(u().f10580c);
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][ScreenToolbarFragment]", str);
+        if (yVar == y.f12873b && zBooleanValue) {
+            o.p(s().f10658c);
+            s().f10660e.setIndicator(s().f10658c);
+        } else if (zBooleanValue && q().t0() && (yVar == y.f12872a || yVar == y.f12874c || yVar == y.f12877f)) {
+            o.p(s().f10658c);
+            s().f10660e.setIndicator(s().f10658c);
         } else {
-            n.n(u().f10580c);
-            u().f10582e.setIndicator(null);
+            o.n(s().f10658c);
+            s().f10660e.setIndicator(null);
         }
-        u().f10581d.setMode(yVar);
+        s().f10659d.setMode(yVar);
     }
 
-    public final void C(L l10) {
-        new Oc.d(3).a();
-        C cV = v();
-        cV.s(R.id.controlCenter, true);
-        io.sentry.config.a.q(cV, R.id.action_to_control_center, l10 != null ? a.j(new p357ye.k("arg_destination", Integer.valueOf(l10.f4312a)), new p357ye.k("arg_extra_params", l10.c())) : null, null, 12);
+    public final void C(J j) {
+        new Qc.d(3).a();
+        B bT = t();
+        bT.s(R.id.controlCenter, true);
+        p179m5.a.t(bT, R.id.action_to_control_center, j != null ? E.e.o(new l("arg_destination", Integer.valueOf(j.f5240a)), new l("arg_extra_params", j.c())) : null, null, 12);
     }
 
     public final void D(boolean z) {
-        z zVarU = u();
-        n.p(zVarU.f10579b);
-        ScrollGestureFrameLayout scrollGestureFrameLayout = zVarU.f10582e;
-        n.A(scrollGestureFrameLayout);
+        z zVarS = s();
+        o.p(zVarS.f10657b);
+        ScrollGestureFrameLayout scrollGestureFrameLayout = zVarS.f10660e;
+        o.A(scrollGestureFrameLayout);
         scrollGestureFrameLayout.requestLayout();
         z();
-        F f10 = t().s1;
+        F f10 = q().s1;
         k.c(f10, "null cannot be cast to non-null type androidx.lifecycle.MutableLiveData<kotlin.Boolean>");
         f10.k(Boolean.TRUE);
         if (z) {
@@ -144,78 +141,78 @@ public final class ScreenToolbarFragment extends BlinkFragment implements r {
     }
 
     public final void E() {
-        String strQ = t().Q();
-        Boolean bool = (Boolean) t().f15485d1.d();
-        f fVarY = t().Y();
+        String strQ = q().Q();
+        Boolean bool = (Boolean) q().f16780d1.d();
+        p155kc.f fVarY = q().Y();
         String str = "update toolbar mode, control mode: " + strQ + ", manageShowFlag: " + bool + ", deviceAttr: " + fVarY;
         k.e(str, "message");
-        AbstractC0055b.u("[", p257rb.a.f44651b, "][ScreenToolbarFragment]", str);
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][ScreenToolbarFragment]", str);
         if (k.a(bool, Boolean.TRUE)) {
-            B(y.f11802d);
-            u().f10580c.setVisibility(8);
+            B(y.f12875d);
+            s().f10658c.setVisibility(8);
             return;
         }
         if (strQ.equals("mode_mumu")) {
-            B(y.f11800b);
+            B(y.f12873b);
         } else if (strQ.equals("mode_adr")) {
-            B(y.f11803e);
-        } else if (((Boolean) t().s0().getValue()).booleanValue() && ((fVarY.a() || a.c0(fVarY, p129ic.a.f37664Y, p129ic.a.f37665Z)) && !t().u0())) {
-            B(y.f11804f);
+            B(y.f12876e);
+        } else if (((Boolean) q().s0().getValue()).booleanValue() && ((fVarY.a() || f.X(fVarY, p155kc.a.f40350Y, p155kc.a.f40351Z)) && !q().u0())) {
+            B(y.f12877f);
         } else if (strQ.equals("mode_vk")) {
-            B(y.f11801c);
+            B(y.f12874c);
         } else {
-            B(y.f11799a);
+            B(y.f12872a);
         }
-        ScreenMenuToolbar screenMenuToolbar = u().f10581d;
-        boolean z = !((Boolean) t().s0().getValue()).booleanValue();
-        LinkedHashMap linkedHashMap = screenMenuToolbar.f29417p;
+        ScreenMenuToolbar screenMenuToolbar = s().f10659d;
+        boolean z = !((Boolean) q().s0().getValue()).booleanValue();
+        LinkedHashMap linkedHashMap = screenMenuToolbar.f28633p;
         LinkedHashMap linkedHashMap2 = new LinkedHashMap();
         for (Map.Entry entry : linkedHashMap.entrySet()) {
             x xVar = (x) entry.getValue();
-            if ((xVar instanceof t) || (xVar instanceof q) || (xVar instanceof s)) {
+            if ((xVar instanceof t) || (xVar instanceof S9.q) || (xVar instanceof s)) {
                 linkedHashMap2.put(entry.getKey(), entry.getValue());
             }
         }
         for (Map.Entry entry2 : linkedHashMap2.entrySet()) {
             int iIntValue = ((Number) entry2.getKey()).intValue();
-            ((x) entry2.getValue()).f11795c = z;
-            N n4 = (N) screenMenuToolbar.f29418q.get(Integer.valueOf(iIntValue));
+            ((x) entry2.getValue()).f12868c = z;
+            N n4 = (N) screenMenuToolbar.f28634q.get(Integer.valueOf(iIntValue));
             if (n4 != null) {
-                n.i(n4.f10331a, z);
+                o.i(n4.f10409a, z);
             }
         }
     }
 
     @Override // com.remote.provider.BlinkFragment
-    public final String i() {
-        return this.f29303i;
+    public final String h() {
+        return this.f28519i;
     }
 
     /* JADX WARN: Code duplicated, block: B:16:0x0046  */
-    public final void m() {
-        if (!isAdded() || k.a(t().f15485d1.d(), Boolean.TRUE) || y()) {
+    public final void l() {
+        if (!isAdded() || k.a(q().f16780d1.d(), Boolean.TRUE) || y()) {
             return;
         }
         boolean zEquals = false;
-        if (!t().Y().a()) {
-            if (t().Q().equals("mode_casting")) {
+        if (!q().Y().a()) {
+            if (q().Q().equals("mode_casting")) {
                 zEquals = true;
             } else {
-                p295u8.a aVar = jg.a.f39813b;
+                p296u8.a aVar = lg.a.f41117b;
                 if (aVar == null) {
                     throw new IllegalStateException("KoinApplication has not been started");
                 }
-                Integer numB = ((F8.q) ((p323w8.a) ((sg.a) aVar.f46998d).f46145d.c(w.a(p323w8.a.class), null, null)).h()).b();
+                Integer numB = ((F8.q) ((p322w8.a) ((ug.a) aVar.f47156d).f47605d.c(w.a(p322w8.a.class), null, null)).g()).b();
                 if (numB != null && numB.intValue() == 1) {
                     zEquals = true;
                 } else {
-                    p295u8.a aVar2 = jg.a.f39813b;
+                    p296u8.a aVar2 = lg.a.f41117b;
                     if (aVar2 == null) {
                         throw new IllegalStateException("KoinApplication has not been started");
                     }
-                    Integer numB2 = ((F8.q) ((p323w8.a) ((sg.a) aVar2.f46998d).f46145d.c(w.a(p323w8.a.class), null, null)).h()).b();
+                    Integer numB2 = ((F8.q) ((p322w8.a) ((ug.a) aVar2.f47156d).f47605d.c(w.a(p322w8.a.class), null, null)).g()).b();
                     if (numB2 != null && numB2.intValue() == 0) {
-                        zEquals = t().Q().equals("mode_vk");
+                        zEquals = q().Q().equals("mode_vk");
                     }
                 }
             }
@@ -225,53 +222,43 @@ public final class ScreenToolbarFragment extends BlinkFragment implements r {
         }
     }
 
-    @Override // p306v2.r
-    public final t0 n(View view, t0 t0Var) {
-        k.e(view, NotifyType.VIBRATE);
-        b bVarG = t0Var.f47671a.g(128);
-        k.d(bVarG, "getInsets(...)");
-        int i10 = bVarG.f42210c;
-        int rotation = u().f10578a.getDisplay().getRotation();
-        String str = this.f29303i;
-        p257rb.a.e(str, "rotation " + rotation + ", cutout " + bVarG);
-        if (rotation != 3 || i10 <= 0) {
-            ScrollGestureFrameLayout scrollGestureFrameLayout = u().f10582e;
-            ViewGroup.LayoutParams layoutParams = scrollGestureFrameLayout.getLayoutParams();
-            if (layoutParams == null) {
-                throw new NullPointerException("null cannot be cast to non-null type androidx.constraintlayout.widget.ConstraintLayout.LayoutParams");
-            }
-            p076f2.c cVar = (p076f2.c) layoutParams;
-            ((ViewGroup.MarginLayoutParams) cVar).width = w();
-            scrollGestureFrameLayout.setLayoutParams(cVar);
-            u().f10581d.setMenuCutout(0);
-            return t0Var;
+    public final void n() {
+        Integer num = (Integer) q().f16692A1.d();
+        boolean z = (num != null && num.intValue() == R.id.vkGuideFragment) || (num != null && num.intValue() == R.id.vkEditFragment) || ((num != null && num.intValue() == R.id.vkPlanFragment) || (num != null && num.intValue() == R.id.vkPlanSearchFragment));
+        boolean zEquals = ((p200nb.f) q().J.getValue()).equals(p200nb.a.f42664a);
+        StringBuilder sb2 = new StringBuilder("hideInVK ");
+        sb2.append(z);
+        sb2.append(", keyboardShown ");
+        sb2.append(!zEquals);
+        String string = sb2.toString();
+        k.e(string, "message");
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][ScreenToolbarFragment]", string);
+        if (!z && zEquals) {
+            ConstraintLayout constraintLayout = s().f10656a;
+            k.d(constraintLayout, "getRoot(...)");
+            o.A(constraintLayout);
+            return;
         }
-        p257rb.a.e(str, "onApplyWindowInsets, adjust toolbar padding");
-        ScrollGestureFrameLayout scrollGestureFrameLayout2 = u().f10582e;
-        ViewGroup.LayoutParams layoutParams2 = scrollGestureFrameLayout2.getLayoutParams();
-        if (layoutParams2 == null) {
-            throw new NullPointerException("null cannot be cast to non-null type androidx.constraintlayout.widget.ConstraintLayout.LayoutParams");
+        ConstraintLayout constraintLayout2 = s().f10656a;
+        k.d(constraintLayout2, "getRoot(...)");
+        if (constraintLayout2.getVisibility() == 0) {
+            ConstraintLayout constraintLayout3 = s().f10656a;
+            k.d(constraintLayout3, "getRoot(...)");
+            o.p(constraintLayout3);
         }
-        p076f2.c cVar2 = (p076f2.c) layoutParams2;
-        int iW = w() + i10;
-        int i11 = this.k;
-        ((ViewGroup.MarginLayoutParams) cVar2).width = iW - i11;
-        scrollGestureFrameLayout2.setLayoutParams(cVar2);
-        u().f10581d.setMenuCutout(i10 - i11);
-        return t0Var;
     }
 
     @Override // com.remote.provider.BlinkFragment, androidx.fragment.app.Fragment, android.content.ComponentCallbacks
     public final void onConfigurationChanged(Configuration configuration) {
         k.e(configuration, "newConfig");
         super.onConfigurationChanged(configuration);
-        u().f10579b.f29461h = 0;
+        s().f10657b.f28677h = 0;
     }
 
     @Override // androidx.fragment.app.Fragment
     public final View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
         k.e(layoutInflater, "inflater");
-        ConstraintLayout constraintLayout = u().f10578a;
+        ConstraintLayout constraintLayout = s().f10656a;
         k.d(constraintLayout, "getRoot(...)");
         return constraintLayout;
     }
@@ -279,17 +266,17 @@ public final class ScreenToolbarFragment extends BlinkFragment implements r {
     @Override // com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public final void onDestroyView() {
         super.onDestroyView();
-        Zf.d dVar = p099gc.a.f36689a;
-        p099gc.a.f36689a.l(this);
+        p030bg.d dVar = p129ic.a.f37939a;
+        p129ic.a.f37939a.l(this);
     }
 
     @Override // com.remote.provider.BlinkFragment, com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public final void onPause() {
         super.onPause();
-        ConstraintLayout constraintLayout = u().f10578a;
-        WeakHashMap weakHashMap = Q.f47586a;
-        p306v2.H.m(constraintLayout, null);
-        u().f10578a.removeCallbacks(this.f29304l);
+        ConstraintLayout constraintLayout = s().f10656a;
+        WeakHashMap weakHashMap = O.f47660a;
+        p305v2.F.m(constraintLayout, null);
+        s().f10656a.removeCallbacks(this.f28520l);
     }
 
     @Override // com.remote.provider.BlinkFragment, com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
@@ -298,18 +285,18 @@ public final class ScreenToolbarFragment extends BlinkFragment implements r {
         z();
     }
 
-    @Zf.k
-    public final void onToolbarEvent(C1 c10) {
-        k.e(c10, "event");
-        if (c10 instanceof A1) {
-            m();
-        } else if (c10 instanceof z1) {
-            r();
+    @p030bg.k
+    public final void onToolbarEvent(w1 w1Var) {
+        k.e(w1Var, "event");
+        if (w1Var instanceof u1) {
+            l();
+        } else if (w1Var instanceof t1) {
+            p();
         } else {
-            if (!(c10 instanceof B1)) {
-                throw new K4.a();
+            if (!(w1Var instanceof v1)) {
+                throw new g();
             }
-            C(((B1) c10).f2393a);
+            C(((v1) w1Var).f3553a);
         }
     }
 
@@ -317,128 +304,128 @@ public final class ScreenToolbarFragment extends BlinkFragment implements r {
     public void onViewCreated(View view, Bundle bundle) {
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        z zVarU = u();
-        zVarU.f10581d.setBackgroundColor(p179m5.e.O(R.color.black_alpha_70));
-        final int i10 = 3;
-        zVarU.f10581d.setOnItemClick(new Ne.d(this) { // from class: B9.w1
+        z zVarS = s();
+        zVarS.f10659d.setBackgroundColor(a.V(R.color.black_alpha_70));
+        final int i7 = 3;
+        zVarS.f10659d.setOnItemClick(new Pe.d(this) { // from class: C9.q1
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenToolbarFragment f2766b;
+            public final /* synthetic */ ScreenToolbarFragment f3498b;
 
             {
-                this.f2766b = this;
+                this.f3498b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
-                int i11 = i10;
-                p357ye.A a10 = p357ye.A.f48718a;
-                ScreenToolbarFragment screenToolbarFragment = this.f2766b;
-                switch (i11) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
+                int i10 = i7;
+                Ae.C c10 = Ae.C.f1672a;
+                ScreenToolbarFragment screenToolbarFragment = this.f3498b;
+                switch (i10) {
                     case 0:
-                        Ve.e[] eVarArr = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 1:
-                        Ve.e[] eVarArr2 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr2 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 2:
-                        Ve.e[] eVarArr3 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr3 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 3:
-                        Q9.x xVar = (Q9.x) obj;
-                        Ve.e[] eVarArr4 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
+                        S9.x xVar = (S9.x) obj;
+                        Xe.e[] eVarArr4 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
                         screenToolbarFragment.z();
-                        if (xVar instanceof Q9.q) {
-                            screenToolbarFragment.r();
-                            new Oc.d(16).a();
-                            screenToolbarFragment.t().S().y(new ShowDesktop());
-                        } else if (xVar instanceof Q9.t) {
-                            screenToolbarFragment.r();
-                            new Oc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
-                            p099gc.a.f36689a.d(new p085fc.b(true, "control_tab"));
-                        } else if (!(xVar instanceof Q9.p)) {
-                            if (xVar instanceof Q9.s) {
-                                screenToolbarFragment.r();
-                                new Oc.d(7).a();
-                                screenToolbarFragment.t().S().y(new ShowWindows());
-                            } else if (xVar instanceof Q9.r) {
-                                screenToolbarFragment.r();
-                                p129ic.f fVarY = screenToolbarFragment.t().Y();
+                        if (xVar instanceof S9.q) {
+                            screenToolbarFragment.p();
+                            new Qc.d(16).a();
+                            screenToolbarFragment.q().S().y(new ShowDesktop());
+                        } else if (xVar instanceof S9.t) {
+                            screenToolbarFragment.p();
+                            new Qc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
+                            p129ic.a.f37939a.d(new p115hc.b(true, "control_tab"));
+                        } else if (!(xVar instanceof S9.p)) {
+                            if (xVar instanceof S9.s) {
+                                screenToolbarFragment.p();
+                                new Qc.d(7).a();
+                                screenToolbarFragment.q().S().y(new ShowWindows());
+                            } else if (xVar instanceof S9.r) {
+                                screenToolbarFragment.p();
+                                p155kc.f fVarY = screenToolbarFragment.q().Y();
                                 if (!fVarY.a()) {
-                                    new Oc.p(19).a();
+                                    new Qc.q(20).a();
                                 }
-                                if (!p179m5.a.w(fVarY)) {
-                                    AbstractC0055b.s(p099gc.a.f36689a);
+                                if (!U3.f.u(fVarY)) {
+                                    AbstractC0055b.s(p129ic.a.f37939a);
                                 } else {
-                                    screenToolbarFragment.t().p();
+                                    screenToolbarFragment.q().p();
                                 }
-                            } else if (xVar instanceof Q9.o) {
-                                screenToolbarFragment.t().K0(!((Boolean) ((p115hf.X) screenToolbarFragment.t().f15443Q.getValue()).getValue()).booleanValue());
-                            } else if (xVar instanceof Q9.u) {
+                            } else if (xVar instanceof S9.o) {
+                                screenToolbarFragment.q().K0(!((Boolean) ((p158kf.X) screenToolbarFragment.q().f16737Q.getValue()).getValue()).booleanValue());
+                            } else if (xVar instanceof S9.u) {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                Integer numF0 = screenToolbarFragment.t().f0();
+                                Integer numF0 = screenToolbarFragment.q().f0();
                                 if (numF0 != null) {
                                     int iIntValue = numF0.intValue();
-                                    ActiveDisplay activeDisplayT = screenToolbarFragment.t().T();
+                                    ActiveDisplay activeDisplayT = screenToolbarFragment.q().T();
                                     if (activeDisplayT != null) {
-                                        new Oc.f(Oc.i.click_mumu_control_view_back).a();
-                                        int i12 = p142jb.e.f39659a;
+                                        new Qc.f(Qc.i.click_mumu_control_view_back).a();
+                                        int i11 = p170lb.e.f40967a;
                                         MuMuSystemKey muMuSystemKey = MuMuSystemKey.BACK;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, true, activeDisplayT.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, false, activeDisplayT.f29501d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, true, activeDisplayT.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, false, activeDisplayT.f28717d)));
                                     }
                                 }
-                            } else if (xVar instanceof Q9.v) {
+                            } else if (xVar instanceof S9.v) {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                new Oc.f(Oc.i.click_mumu_control_view_home).a();
-                                Integer numF1 = screenToolbarFragment.t().f0();
+                                new Qc.f(Qc.i.click_mumu_control_view_home).a();
+                                Integer numF1 = screenToolbarFragment.q().f0();
                                 if (numF1 != null) {
                                     int iIntValue2 = numF1.intValue();
-                                    if (screenToolbarFragment.t().T() != null) {
+                                    if (screenToolbarFragment.q().T() != null) {
                                         screenToolbarFragment.A(new SendTabMangeToRoom(iIntValue2));
                                     }
                                 }
-                            } else if (!(xVar instanceof Q9.w)) {
-                                screenToolbarFragment.r();
+                            } else if (!(xVar instanceof S9.w)) {
+                                screenToolbarFragment.p();
                             } else {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                new Oc.f(Oc.i.click_mumu_control_view_tasks).a();
-                                Integer numF2 = screenToolbarFragment.t().f0();
+                                new Qc.f(Qc.i.click_mumu_control_view_tasks).a();
+                                Integer numF2 = screenToolbarFragment.q().f0();
                                 if (numF2 != null) {
                                     int iIntValue3 = numF2.intValue();
-                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.t().T();
+                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.q().T();
                                     if (activeDisplayT2 != null) {
-                                        int i13 = p142jb.e.f39659a;
+                                        int i12 = p170lb.e.f40967a;
                                         MuMuSystemKey muMuSystemKey2 = MuMuSystemKey.MENU;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, true, activeDisplayT2.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, false, activeDisplayT2.f29501d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, true, activeDisplayT2.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, false, activeDisplayT2.f28717d)));
                                     }
                                 }
                             }
                         } else if (!screenToolbarFragment.y()) {
                             screenToolbarFragment.C(null);
                         } else {
-                            screenToolbarFragment.r();
+                            screenToolbarFragment.p();
                         }
                         break;
                     case 4:
                         p041c9.a aVar = (p041c9.a) obj;
-                        Ve.e[] eVarArr5 = ScreenToolbarFragment.f29300n;
-                        String str = "peerState, " + aVar.f22491b;
-                        Oe.k.e(str, "message");
-                        AbstractC0055b.u("[", p257rb.a.f44651b, "][ScreenToolbarFragment]", str);
-                        if (aVar.f22491b == PeerConnectionState.kPeerConnected) {
-                            if (!screenToolbarFragment.t().u0()) {
+                        Xe.e[] eVarArr5 = ScreenToolbarFragment.f28516n;
+                        String str = "peerState, " + aVar.f21777b;
+                        Qe.k.e(str, "message");
+                        AbstractC0055b.u("[", p284tb.a.f46656b, "][ScreenToolbarFragment]", str);
+                        if (aVar.f21777b == PeerConnectionState.kPeerConnected) {
+                            if (!screenToolbarFragment.q().u0()) {
                                 screenToolbarFragment.D(false);
                             } else {
                                 screenToolbarFragment.x();
@@ -446,148 +433,294 @@ public final class ScreenToolbarFragment extends BlinkFragment implements r {
                         }
                         break;
                     case 5:
-                        Ve.e[] eVarArr6 = ScreenToolbarFragment.f29300n;
+                        Xe.e[] eVarArr6 = ScreenToolbarFragment.f28516n;
                         if (!((Boolean) obj).booleanValue()) {
-                            screenToolbarFragment.m();
+                            screenToolbarFragment.l();
                         }
                         screenToolbarFragment.E();
                         break;
                     case 6:
-                        Ve.e[] eVarArr7 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e("control mode " + ((String) obj), "message");
+                        Xe.e[] eVarArr7 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e("control mode " + ((String) obj), "message");
                         screenToolbarFragment.E();
                         break;
                     default:
-                        Ve.e[] eVarArr8 = ScreenToolbarFragment.f29300n;
+                        Xe.e[] eVarArr8 = ScreenToolbarFragment.f28516n;
                         screenToolbarFragment.E();
                         break;
                 }
-                return a10;
+                return c10;
             }
         });
-        zVarU.f10582e.setListener(new p279t8.b(this));
-        zVarU.f10579b.setOnClickListener(new v(9, this));
-        v().b(new x1(this, 0));
-        final int i11 = 4;
-        t().f15444Q0.e(getViewLifecycleOwner(), new U(3, new Ne.d(this) { // from class: B9.w1
+        zVarS.f10660e.setListener(new U7.e(this));
+        zVarS.f10657b.setOnClickListener(new v(13, this));
+        t().b(new r1(this, 0));
+        final int i10 = 4;
+        q().f16738Q0.e(getViewLifecycleOwner(), new C9.O(3, new Pe.d(this) { // from class: C9.q1
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenToolbarFragment f2766b;
+            public final /* synthetic */ ScreenToolbarFragment f3498b;
 
             {
-                this.f2766b = this;
+                this.f3498b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
+                int i11 = i10;
+                Ae.C c10 = Ae.C.f1672a;
+                ScreenToolbarFragment screenToolbarFragment = this.f3498b;
+                switch (i11) {
+                    case 0:
+                        Xe.e[] eVarArr = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
+                        break;
+                    case 1:
+                        Xe.e[] eVarArr2 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
+                        break;
+                    case 2:
+                        Xe.e[] eVarArr3 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
+                        break;
+                    case 3:
+                        S9.x xVar = (S9.x) obj;
+                        Xe.e[] eVarArr4 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
+                        screenToolbarFragment.z();
+                        if (xVar instanceof S9.q) {
+                            screenToolbarFragment.p();
+                            new Qc.d(16).a();
+                            screenToolbarFragment.q().S().y(new ShowDesktop());
+                        } else if (xVar instanceof S9.t) {
+                            screenToolbarFragment.p();
+                            new Qc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
+                            p129ic.a.f37939a.d(new p115hc.b(true, "control_tab"));
+                        } else if (!(xVar instanceof S9.p)) {
+                            if (xVar instanceof S9.s) {
+                                screenToolbarFragment.p();
+                                new Qc.d(7).a();
+                                screenToolbarFragment.q().S().y(new ShowWindows());
+                            } else if (xVar instanceof S9.r) {
+                                screenToolbarFragment.p();
+                                p155kc.f fVarY = screenToolbarFragment.q().Y();
+                                if (!fVarY.a()) {
+                                    new Qc.q(20).a();
+                                }
+                                if (!U3.f.u(fVarY)) {
+                                    AbstractC0055b.s(p129ic.a.f37939a);
+                                } else {
+                                    screenToolbarFragment.q().p();
+                                }
+                            } else if (xVar instanceof S9.o) {
+                                screenToolbarFragment.q().K0(!((Boolean) ((p158kf.X) screenToolbarFragment.q().f16737Q.getValue()).getValue()).booleanValue());
+                            } else if (xVar instanceof S9.u) {
+                                if (screenToolbarFragment.y()) {
+                                    screenToolbarFragment.p();
+                                }
+                                Integer numF0 = screenToolbarFragment.q().f0();
+                                if (numF0 != null) {
+                                    int iIntValue = numF0.intValue();
+                                    ActiveDisplay activeDisplayT = screenToolbarFragment.q().T();
+                                    if (activeDisplayT != null) {
+                                        new Qc.f(Qc.i.click_mumu_control_view_back).a();
+                                        int i12 = p170lb.e.f40967a;
+                                        MuMuSystemKey muMuSystemKey = MuMuSystemKey.BACK;
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, true, activeDisplayT.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, false, activeDisplayT.f28717d)));
+                                    }
+                                }
+                            } else if (xVar instanceof S9.v) {
+                                if (screenToolbarFragment.y()) {
+                                    screenToolbarFragment.p();
+                                }
+                                new Qc.f(Qc.i.click_mumu_control_view_home).a();
+                                Integer numF1 = screenToolbarFragment.q().f0();
+                                if (numF1 != null) {
+                                    int iIntValue2 = numF1.intValue();
+                                    if (screenToolbarFragment.q().T() != null) {
+                                        screenToolbarFragment.A(new SendTabMangeToRoom(iIntValue2));
+                                    }
+                                }
+                            } else if (!(xVar instanceof S9.w)) {
+                                screenToolbarFragment.p();
+                            } else {
+                                if (screenToolbarFragment.y()) {
+                                    screenToolbarFragment.p();
+                                }
+                                new Qc.f(Qc.i.click_mumu_control_view_tasks).a();
+                                Integer numF2 = screenToolbarFragment.q().f0();
+                                if (numF2 != null) {
+                                    int iIntValue3 = numF2.intValue();
+                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.q().T();
+                                    if (activeDisplayT2 != null) {
+                                        int i13 = p170lb.e.f40967a;
+                                        MuMuSystemKey muMuSystemKey2 = MuMuSystemKey.MENU;
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, true, activeDisplayT2.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, false, activeDisplayT2.f28717d)));
+                                    }
+                                }
+                            }
+                        } else if (!screenToolbarFragment.y()) {
+                            screenToolbarFragment.C(null);
+                        } else {
+                            screenToolbarFragment.p();
+                        }
+                        break;
+                    case 4:
+                        p041c9.a aVar = (p041c9.a) obj;
+                        Xe.e[] eVarArr5 = ScreenToolbarFragment.f28516n;
+                        String str = "peerState, " + aVar.f21777b;
+                        Qe.k.e(str, "message");
+                        AbstractC0055b.u("[", p284tb.a.f46656b, "][ScreenToolbarFragment]", str);
+                        if (aVar.f21777b == PeerConnectionState.kPeerConnected) {
+                            if (!screenToolbarFragment.q().u0()) {
+                                screenToolbarFragment.D(false);
+                            } else {
+                                screenToolbarFragment.x();
+                            }
+                        }
+                        break;
+                    case 5:
+                        Xe.e[] eVarArr6 = ScreenToolbarFragment.f28516n;
+                        if (!((Boolean) obj).booleanValue()) {
+                            screenToolbarFragment.l();
+                        }
+                        screenToolbarFragment.E();
+                        break;
+                    case 6:
+                        Xe.e[] eVarArr7 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e("control mode " + ((String) obj), "message");
+                        screenToolbarFragment.E();
+                        break;
+                    default:
+                        Xe.e[] eVarArr8 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.E();
+                        break;
+                }
+                return c10;
+            }
+        }));
+        final int i11 = 5;
+        q().f16780d1.e(getViewLifecycleOwner(), new C9.O(3, new Pe.d(this) { // from class: C9.q1
+
+            /* JADX INFO: renamed from: b, reason: collision with root package name */
+            public final /* synthetic */ ScreenToolbarFragment f3498b;
+
+            {
+                this.f3498b = this;
+            }
+
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i12 = i11;
-                p357ye.A a10 = p357ye.A.f48718a;
-                ScreenToolbarFragment screenToolbarFragment = this.f2766b;
+                Ae.C c10 = Ae.C.f1672a;
+                ScreenToolbarFragment screenToolbarFragment = this.f3498b;
                 switch (i12) {
                     case 0:
-                        Ve.e[] eVarArr = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 1:
-                        Ve.e[] eVarArr2 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr2 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 2:
-                        Ve.e[] eVarArr3 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr3 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 3:
-                        Q9.x xVar = (Q9.x) obj;
-                        Ve.e[] eVarArr4 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
+                        S9.x xVar = (S9.x) obj;
+                        Xe.e[] eVarArr4 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
                         screenToolbarFragment.z();
-                        if (xVar instanceof Q9.q) {
-                            screenToolbarFragment.r();
-                            new Oc.d(16).a();
-                            screenToolbarFragment.t().S().y(new ShowDesktop());
-                        } else if (xVar instanceof Q9.t) {
-                            screenToolbarFragment.r();
-                            new Oc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
-                            p099gc.a.f36689a.d(new p085fc.b(true, "control_tab"));
-                        } else if (!(xVar instanceof Q9.p)) {
-                            if (xVar instanceof Q9.s) {
-                                screenToolbarFragment.r();
-                                new Oc.d(7).a();
-                                screenToolbarFragment.t().S().y(new ShowWindows());
-                            } else if (xVar instanceof Q9.r) {
-                                screenToolbarFragment.r();
-                                p129ic.f fVarY = screenToolbarFragment.t().Y();
+                        if (xVar instanceof S9.q) {
+                            screenToolbarFragment.p();
+                            new Qc.d(16).a();
+                            screenToolbarFragment.q().S().y(new ShowDesktop());
+                        } else if (xVar instanceof S9.t) {
+                            screenToolbarFragment.p();
+                            new Qc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
+                            p129ic.a.f37939a.d(new p115hc.b(true, "control_tab"));
+                        } else if (!(xVar instanceof S9.p)) {
+                            if (xVar instanceof S9.s) {
+                                screenToolbarFragment.p();
+                                new Qc.d(7).a();
+                                screenToolbarFragment.q().S().y(new ShowWindows());
+                            } else if (xVar instanceof S9.r) {
+                                screenToolbarFragment.p();
+                                p155kc.f fVarY = screenToolbarFragment.q().Y();
                                 if (!fVarY.a()) {
-                                    new Oc.p(19).a();
+                                    new Qc.q(20).a();
                                 }
-                                if (!p179m5.a.w(fVarY)) {
-                                    AbstractC0055b.s(p099gc.a.f36689a);
+                                if (!U3.f.u(fVarY)) {
+                                    AbstractC0055b.s(p129ic.a.f37939a);
                                 } else {
-                                    screenToolbarFragment.t().p();
+                                    screenToolbarFragment.q().p();
                                 }
-                            } else if (xVar instanceof Q9.o) {
-                                screenToolbarFragment.t().K0(!((Boolean) ((p115hf.X) screenToolbarFragment.t().f15443Q.getValue()).getValue()).booleanValue());
-                            } else if (xVar instanceof Q9.u) {
+                            } else if (xVar instanceof S9.o) {
+                                screenToolbarFragment.q().K0(!((Boolean) ((p158kf.X) screenToolbarFragment.q().f16737Q.getValue()).getValue()).booleanValue());
+                            } else if (xVar instanceof S9.u) {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                Integer numF0 = screenToolbarFragment.t().f0();
+                                Integer numF0 = screenToolbarFragment.q().f0();
                                 if (numF0 != null) {
                                     int iIntValue = numF0.intValue();
-                                    ActiveDisplay activeDisplayT = screenToolbarFragment.t().T();
+                                    ActiveDisplay activeDisplayT = screenToolbarFragment.q().T();
                                     if (activeDisplayT != null) {
-                                        new Oc.f(Oc.i.click_mumu_control_view_back).a();
-                                        int i13 = p142jb.e.f39659a;
+                                        new Qc.f(Qc.i.click_mumu_control_view_back).a();
+                                        int i13 = p170lb.e.f40967a;
                                         MuMuSystemKey muMuSystemKey = MuMuSystemKey.BACK;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, true, activeDisplayT.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, false, activeDisplayT.f29501d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, true, activeDisplayT.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, false, activeDisplayT.f28717d)));
                                     }
                                 }
-                            } else if (xVar instanceof Q9.v) {
+                            } else if (xVar instanceof S9.v) {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                new Oc.f(Oc.i.click_mumu_control_view_home).a();
-                                Integer numF1 = screenToolbarFragment.t().f0();
+                                new Qc.f(Qc.i.click_mumu_control_view_home).a();
+                                Integer numF1 = screenToolbarFragment.q().f0();
                                 if (numF1 != null) {
                                     int iIntValue2 = numF1.intValue();
-                                    if (screenToolbarFragment.t().T() != null) {
+                                    if (screenToolbarFragment.q().T() != null) {
                                         screenToolbarFragment.A(new SendTabMangeToRoom(iIntValue2));
                                     }
                                 }
-                            } else if (!(xVar instanceof Q9.w)) {
-                                screenToolbarFragment.r();
+                            } else if (!(xVar instanceof S9.w)) {
+                                screenToolbarFragment.p();
                             } else {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                new Oc.f(Oc.i.click_mumu_control_view_tasks).a();
-                                Integer numF2 = screenToolbarFragment.t().f0();
+                                new Qc.f(Qc.i.click_mumu_control_view_tasks).a();
+                                Integer numF2 = screenToolbarFragment.q().f0();
                                 if (numF2 != null) {
                                     int iIntValue3 = numF2.intValue();
-                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.t().T();
+                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.q().T();
                                     if (activeDisplayT2 != null) {
-                                        int i14 = p142jb.e.f39659a;
+                                        int i14 = p170lb.e.f40967a;
                                         MuMuSystemKey muMuSystemKey2 = MuMuSystemKey.MENU;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, true, activeDisplayT2.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, false, activeDisplayT2.f29501d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, true, activeDisplayT2.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, false, activeDisplayT2.f28717d)));
                                     }
                                 }
                             }
                         } else if (!screenToolbarFragment.y()) {
                             screenToolbarFragment.C(null);
                         } else {
-                            screenToolbarFragment.r();
+                            screenToolbarFragment.p();
                         }
                         break;
                     case 4:
                         p041c9.a aVar = (p041c9.a) obj;
-                        Ve.e[] eVarArr5 = ScreenToolbarFragment.f29300n;
-                        String str = "peerState, " + aVar.f22491b;
-                        Oe.k.e(str, "message");
-                        AbstractC0055b.u("[", p257rb.a.f44651b, "][ScreenToolbarFragment]", str);
-                        if (aVar.f22491b == PeerConnectionState.kPeerConnected) {
-                            if (!screenToolbarFragment.t().u0()) {
+                        Xe.e[] eVarArr5 = ScreenToolbarFragment.f28516n;
+                        String str = "peerState, " + aVar.f21777b;
+                        Qe.k.e(str, "message");
+                        AbstractC0055b.u("[", p284tb.a.f46656b, "][ScreenToolbarFragment]", str);
+                        if (aVar.f21777b == PeerConnectionState.kPeerConnected) {
+                            if (!screenToolbarFragment.q().u0()) {
                                 screenToolbarFragment.D(false);
                             } else {
                                 screenToolbarFragment.x();
@@ -595,145 +728,145 @@ public final class ScreenToolbarFragment extends BlinkFragment implements r {
                         }
                         break;
                     case 5:
-                        Ve.e[] eVarArr6 = ScreenToolbarFragment.f29300n;
+                        Xe.e[] eVarArr6 = ScreenToolbarFragment.f28516n;
                         if (!((Boolean) obj).booleanValue()) {
-                            screenToolbarFragment.m();
+                            screenToolbarFragment.l();
                         }
                         screenToolbarFragment.E();
                         break;
                     case 6:
-                        Ve.e[] eVarArr7 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e("control mode " + ((String) obj), "message");
+                        Xe.e[] eVarArr7 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e("control mode " + ((String) obj), "message");
                         screenToolbarFragment.E();
                         break;
                     default:
-                        Ve.e[] eVarArr8 = ScreenToolbarFragment.f29300n;
+                        Xe.e[] eVarArr8 = ScreenToolbarFragment.f28516n;
                         screenToolbarFragment.E();
                         break;
                 }
-                return a10;
+                return c10;
             }
         }));
-        final int i12 = 5;
-        t().f15485d1.e(getViewLifecycleOwner(), new U(3, new Ne.d(this) { // from class: B9.w1
+        final int i12 = 6;
+        q().f16723L.e(getViewLifecycleOwner(), new C9.O(3, new Pe.d(this) { // from class: C9.q1
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenToolbarFragment f2766b;
+            public final /* synthetic */ ScreenToolbarFragment f3498b;
 
             {
-                this.f2766b = this;
+                this.f3498b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i13 = i12;
-                p357ye.A a10 = p357ye.A.f48718a;
-                ScreenToolbarFragment screenToolbarFragment = this.f2766b;
+                Ae.C c10 = Ae.C.f1672a;
+                ScreenToolbarFragment screenToolbarFragment = this.f3498b;
                 switch (i13) {
                     case 0:
-                        Ve.e[] eVarArr = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 1:
-                        Ve.e[] eVarArr2 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr2 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 2:
-                        Ve.e[] eVarArr3 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr3 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 3:
-                        Q9.x xVar = (Q9.x) obj;
-                        Ve.e[] eVarArr4 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
+                        S9.x xVar = (S9.x) obj;
+                        Xe.e[] eVarArr4 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
                         screenToolbarFragment.z();
-                        if (xVar instanceof Q9.q) {
-                            screenToolbarFragment.r();
-                            new Oc.d(16).a();
-                            screenToolbarFragment.t().S().y(new ShowDesktop());
-                        } else if (xVar instanceof Q9.t) {
-                            screenToolbarFragment.r();
-                            new Oc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
-                            p099gc.a.f36689a.d(new p085fc.b(true, "control_tab"));
-                        } else if (!(xVar instanceof Q9.p)) {
-                            if (xVar instanceof Q9.s) {
-                                screenToolbarFragment.r();
-                                new Oc.d(7).a();
-                                screenToolbarFragment.t().S().y(new ShowWindows());
-                            } else if (xVar instanceof Q9.r) {
-                                screenToolbarFragment.r();
-                                p129ic.f fVarY = screenToolbarFragment.t().Y();
+                        if (xVar instanceof S9.q) {
+                            screenToolbarFragment.p();
+                            new Qc.d(16).a();
+                            screenToolbarFragment.q().S().y(new ShowDesktop());
+                        } else if (xVar instanceof S9.t) {
+                            screenToolbarFragment.p();
+                            new Qc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
+                            p129ic.a.f37939a.d(new p115hc.b(true, "control_tab"));
+                        } else if (!(xVar instanceof S9.p)) {
+                            if (xVar instanceof S9.s) {
+                                screenToolbarFragment.p();
+                                new Qc.d(7).a();
+                                screenToolbarFragment.q().S().y(new ShowWindows());
+                            } else if (xVar instanceof S9.r) {
+                                screenToolbarFragment.p();
+                                p155kc.f fVarY = screenToolbarFragment.q().Y();
                                 if (!fVarY.a()) {
-                                    new Oc.p(19).a();
+                                    new Qc.q(20).a();
                                 }
-                                if (!p179m5.a.w(fVarY)) {
-                                    AbstractC0055b.s(p099gc.a.f36689a);
+                                if (!U3.f.u(fVarY)) {
+                                    AbstractC0055b.s(p129ic.a.f37939a);
                                 } else {
-                                    screenToolbarFragment.t().p();
+                                    screenToolbarFragment.q().p();
                                 }
-                            } else if (xVar instanceof Q9.o) {
-                                screenToolbarFragment.t().K0(!((Boolean) ((p115hf.X) screenToolbarFragment.t().f15443Q.getValue()).getValue()).booleanValue());
-                            } else if (xVar instanceof Q9.u) {
+                            } else if (xVar instanceof S9.o) {
+                                screenToolbarFragment.q().K0(!((Boolean) ((p158kf.X) screenToolbarFragment.q().f16737Q.getValue()).getValue()).booleanValue());
+                            } else if (xVar instanceof S9.u) {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                Integer numF0 = screenToolbarFragment.t().f0();
+                                Integer numF0 = screenToolbarFragment.q().f0();
                                 if (numF0 != null) {
                                     int iIntValue = numF0.intValue();
-                                    ActiveDisplay activeDisplayT = screenToolbarFragment.t().T();
+                                    ActiveDisplay activeDisplayT = screenToolbarFragment.q().T();
                                     if (activeDisplayT != null) {
-                                        new Oc.f(Oc.i.click_mumu_control_view_back).a();
-                                        int i14 = p142jb.e.f39659a;
+                                        new Qc.f(Qc.i.click_mumu_control_view_back).a();
+                                        int i14 = p170lb.e.f40967a;
                                         MuMuSystemKey muMuSystemKey = MuMuSystemKey.BACK;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, true, activeDisplayT.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, false, activeDisplayT.f29501d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, true, activeDisplayT.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, false, activeDisplayT.f28717d)));
                                     }
                                 }
-                            } else if (xVar instanceof Q9.v) {
+                            } else if (xVar instanceof S9.v) {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                new Oc.f(Oc.i.click_mumu_control_view_home).a();
-                                Integer numF1 = screenToolbarFragment.t().f0();
+                                new Qc.f(Qc.i.click_mumu_control_view_home).a();
+                                Integer numF1 = screenToolbarFragment.q().f0();
                                 if (numF1 != null) {
                                     int iIntValue2 = numF1.intValue();
-                                    if (screenToolbarFragment.t().T() != null) {
+                                    if (screenToolbarFragment.q().T() != null) {
                                         screenToolbarFragment.A(new SendTabMangeToRoom(iIntValue2));
                                     }
                                 }
-                            } else if (!(xVar instanceof Q9.w)) {
-                                screenToolbarFragment.r();
+                            } else if (!(xVar instanceof S9.w)) {
+                                screenToolbarFragment.p();
                             } else {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                new Oc.f(Oc.i.click_mumu_control_view_tasks).a();
-                                Integer numF2 = screenToolbarFragment.t().f0();
+                                new Qc.f(Qc.i.click_mumu_control_view_tasks).a();
+                                Integer numF2 = screenToolbarFragment.q().f0();
                                 if (numF2 != null) {
                                     int iIntValue3 = numF2.intValue();
-                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.t().T();
+                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.q().T();
                                     if (activeDisplayT2 != null) {
-                                        int i15 = p142jb.e.f39659a;
+                                        int i15 = p170lb.e.f40967a;
                                         MuMuSystemKey muMuSystemKey2 = MuMuSystemKey.MENU;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, true, activeDisplayT2.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, false, activeDisplayT2.f29501d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, true, activeDisplayT2.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, false, activeDisplayT2.f28717d)));
                                     }
                                 }
                             }
                         } else if (!screenToolbarFragment.y()) {
                             screenToolbarFragment.C(null);
                         } else {
-                            screenToolbarFragment.r();
+                            screenToolbarFragment.p();
                         }
                         break;
                     case 4:
                         p041c9.a aVar = (p041c9.a) obj;
-                        Ve.e[] eVarArr5 = ScreenToolbarFragment.f29300n;
-                        String str = "peerState, " + aVar.f22491b;
-                        Oe.k.e(str, "message");
-                        AbstractC0055b.u("[", p257rb.a.f44651b, "][ScreenToolbarFragment]", str);
-                        if (aVar.f22491b == PeerConnectionState.kPeerConnected) {
-                            if (!screenToolbarFragment.t().u0()) {
+                        Xe.e[] eVarArr5 = ScreenToolbarFragment.f28516n;
+                        String str = "peerState, " + aVar.f21777b;
+                        Qe.k.e(str, "message");
+                        AbstractC0055b.u("[", p284tb.a.f46656b, "][ScreenToolbarFragment]", str);
+                        if (aVar.f21777b == PeerConnectionState.kPeerConnected) {
+                            if (!screenToolbarFragment.q().u0()) {
                                 screenToolbarFragment.D(false);
                             } else {
                                 screenToolbarFragment.x();
@@ -741,145 +874,145 @@ public final class ScreenToolbarFragment extends BlinkFragment implements r {
                         }
                         break;
                     case 5:
-                        Ve.e[] eVarArr6 = ScreenToolbarFragment.f29300n;
+                        Xe.e[] eVarArr6 = ScreenToolbarFragment.f28516n;
                         if (!((Boolean) obj).booleanValue()) {
-                            screenToolbarFragment.m();
+                            screenToolbarFragment.l();
                         }
                         screenToolbarFragment.E();
                         break;
                     case 6:
-                        Ve.e[] eVarArr7 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e("control mode " + ((String) obj), "message");
+                        Xe.e[] eVarArr7 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e("control mode " + ((String) obj), "message");
                         screenToolbarFragment.E();
                         break;
                     default:
-                        Ve.e[] eVarArr8 = ScreenToolbarFragment.f29300n;
+                        Xe.e[] eVarArr8 = ScreenToolbarFragment.f28516n;
                         screenToolbarFragment.E();
                         break;
                 }
-                return a10;
+                return c10;
             }
         }));
-        final int i13 = 6;
-        t().f15429L.e(getViewLifecycleOwner(), new U(3, new Ne.d(this) { // from class: B9.w1
+        final int i13 = 7;
+        q().f16842u0.e(getViewLifecycleOwner(), new C9.O(3, new Pe.d(this) { // from class: C9.q1
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenToolbarFragment f2766b;
+            public final /* synthetic */ ScreenToolbarFragment f3498b;
 
             {
-                this.f2766b = this;
+                this.f3498b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i14 = i13;
-                p357ye.A a10 = p357ye.A.f48718a;
-                ScreenToolbarFragment screenToolbarFragment = this.f2766b;
+                Ae.C c10 = Ae.C.f1672a;
+                ScreenToolbarFragment screenToolbarFragment = this.f3498b;
                 switch (i14) {
                     case 0:
-                        Ve.e[] eVarArr = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 1:
-                        Ve.e[] eVarArr2 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr2 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 2:
-                        Ve.e[] eVarArr3 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr3 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 3:
-                        Q9.x xVar = (Q9.x) obj;
-                        Ve.e[] eVarArr4 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
+                        S9.x xVar = (S9.x) obj;
+                        Xe.e[] eVarArr4 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
                         screenToolbarFragment.z();
-                        if (xVar instanceof Q9.q) {
-                            screenToolbarFragment.r();
-                            new Oc.d(16).a();
-                            screenToolbarFragment.t().S().y(new ShowDesktop());
-                        } else if (xVar instanceof Q9.t) {
-                            screenToolbarFragment.r();
-                            new Oc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
-                            p099gc.a.f36689a.d(new p085fc.b(true, "control_tab"));
-                        } else if (!(xVar instanceof Q9.p)) {
-                            if (xVar instanceof Q9.s) {
-                                screenToolbarFragment.r();
-                                new Oc.d(7).a();
-                                screenToolbarFragment.t().S().y(new ShowWindows());
-                            } else if (xVar instanceof Q9.r) {
-                                screenToolbarFragment.r();
-                                p129ic.f fVarY = screenToolbarFragment.t().Y();
+                        if (xVar instanceof S9.q) {
+                            screenToolbarFragment.p();
+                            new Qc.d(16).a();
+                            screenToolbarFragment.q().S().y(new ShowDesktop());
+                        } else if (xVar instanceof S9.t) {
+                            screenToolbarFragment.p();
+                            new Qc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
+                            p129ic.a.f37939a.d(new p115hc.b(true, "control_tab"));
+                        } else if (!(xVar instanceof S9.p)) {
+                            if (xVar instanceof S9.s) {
+                                screenToolbarFragment.p();
+                                new Qc.d(7).a();
+                                screenToolbarFragment.q().S().y(new ShowWindows());
+                            } else if (xVar instanceof S9.r) {
+                                screenToolbarFragment.p();
+                                p155kc.f fVarY = screenToolbarFragment.q().Y();
                                 if (!fVarY.a()) {
-                                    new Oc.p(19).a();
+                                    new Qc.q(20).a();
                                 }
-                                if (!p179m5.a.w(fVarY)) {
-                                    AbstractC0055b.s(p099gc.a.f36689a);
+                                if (!U3.f.u(fVarY)) {
+                                    AbstractC0055b.s(p129ic.a.f37939a);
                                 } else {
-                                    screenToolbarFragment.t().p();
+                                    screenToolbarFragment.q().p();
                                 }
-                            } else if (xVar instanceof Q9.o) {
-                                screenToolbarFragment.t().K0(!((Boolean) ((p115hf.X) screenToolbarFragment.t().f15443Q.getValue()).getValue()).booleanValue());
-                            } else if (xVar instanceof Q9.u) {
+                            } else if (xVar instanceof S9.o) {
+                                screenToolbarFragment.q().K0(!((Boolean) ((p158kf.X) screenToolbarFragment.q().f16737Q.getValue()).getValue()).booleanValue());
+                            } else if (xVar instanceof S9.u) {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                Integer numF0 = screenToolbarFragment.t().f0();
+                                Integer numF0 = screenToolbarFragment.q().f0();
                                 if (numF0 != null) {
                                     int iIntValue = numF0.intValue();
-                                    ActiveDisplay activeDisplayT = screenToolbarFragment.t().T();
+                                    ActiveDisplay activeDisplayT = screenToolbarFragment.q().T();
                                     if (activeDisplayT != null) {
-                                        new Oc.f(Oc.i.click_mumu_control_view_back).a();
-                                        int i15 = p142jb.e.f39659a;
+                                        new Qc.f(Qc.i.click_mumu_control_view_back).a();
+                                        int i15 = p170lb.e.f40967a;
                                         MuMuSystemKey muMuSystemKey = MuMuSystemKey.BACK;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, true, activeDisplayT.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, false, activeDisplayT.f29501d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, true, activeDisplayT.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, false, activeDisplayT.f28717d)));
                                     }
                                 }
-                            } else if (xVar instanceof Q9.v) {
+                            } else if (xVar instanceof S9.v) {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                new Oc.f(Oc.i.click_mumu_control_view_home).a();
-                                Integer numF1 = screenToolbarFragment.t().f0();
+                                new Qc.f(Qc.i.click_mumu_control_view_home).a();
+                                Integer numF1 = screenToolbarFragment.q().f0();
                                 if (numF1 != null) {
                                     int iIntValue2 = numF1.intValue();
-                                    if (screenToolbarFragment.t().T() != null) {
+                                    if (screenToolbarFragment.q().T() != null) {
                                         screenToolbarFragment.A(new SendTabMangeToRoom(iIntValue2));
                                     }
                                 }
-                            } else if (!(xVar instanceof Q9.w)) {
-                                screenToolbarFragment.r();
+                            } else if (!(xVar instanceof S9.w)) {
+                                screenToolbarFragment.p();
                             } else {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                new Oc.f(Oc.i.click_mumu_control_view_tasks).a();
-                                Integer numF2 = screenToolbarFragment.t().f0();
+                                new Qc.f(Qc.i.click_mumu_control_view_tasks).a();
+                                Integer numF2 = screenToolbarFragment.q().f0();
                                 if (numF2 != null) {
                                     int iIntValue3 = numF2.intValue();
-                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.t().T();
+                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.q().T();
                                     if (activeDisplayT2 != null) {
-                                        int i16 = p142jb.e.f39659a;
+                                        int i16 = p170lb.e.f40967a;
                                         MuMuSystemKey muMuSystemKey2 = MuMuSystemKey.MENU;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, true, activeDisplayT2.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, false, activeDisplayT2.f29501d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, true, activeDisplayT2.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, false, activeDisplayT2.f28717d)));
                                     }
                                 }
                             }
                         } else if (!screenToolbarFragment.y()) {
                             screenToolbarFragment.C(null);
                         } else {
-                            screenToolbarFragment.r();
+                            screenToolbarFragment.p();
                         }
                         break;
                     case 4:
                         p041c9.a aVar = (p041c9.a) obj;
-                        Ve.e[] eVarArr5 = ScreenToolbarFragment.f29300n;
-                        String str = "peerState, " + aVar.f22491b;
-                        Oe.k.e(str, "message");
-                        AbstractC0055b.u("[", p257rb.a.f44651b, "][ScreenToolbarFragment]", str);
-                        if (aVar.f22491b == PeerConnectionState.kPeerConnected) {
-                            if (!screenToolbarFragment.t().u0()) {
+                        Xe.e[] eVarArr5 = ScreenToolbarFragment.f28516n;
+                        String str = "peerState, " + aVar.f21777b;
+                        Qe.k.e(str, "message");
+                        AbstractC0055b.u("[", p284tb.a.f46656b, "][ScreenToolbarFragment]", str);
+                        if (aVar.f21777b == PeerConnectionState.kPeerConnected) {
+                            if (!screenToolbarFragment.q().u0()) {
                                 screenToolbarFragment.D(false);
                             } else {
                                 screenToolbarFragment.x();
@@ -887,145 +1020,149 @@ public final class ScreenToolbarFragment extends BlinkFragment implements r {
                         }
                         break;
                     case 5:
-                        Ve.e[] eVarArr6 = ScreenToolbarFragment.f29300n;
+                        Xe.e[] eVarArr6 = ScreenToolbarFragment.f28516n;
                         if (!((Boolean) obj).booleanValue()) {
-                            screenToolbarFragment.m();
+                            screenToolbarFragment.l();
                         }
                         screenToolbarFragment.E();
                         break;
                     case 6:
-                        Ve.e[] eVarArr7 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e("control mode " + ((String) obj), "message");
+                        Xe.e[] eVarArr7 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e("control mode " + ((String) obj), "message");
                         screenToolbarFragment.E();
                         break;
                     default:
-                        Ve.e[] eVarArr8 = ScreenToolbarFragment.f29300n;
+                        Xe.e[] eVarArr8 = ScreenToolbarFragment.f28516n;
                         screenToolbarFragment.E();
                         break;
                 }
-                return a10;
+                return c10;
             }
         }));
-        final int i14 = 7;
-        t().f15547u0.e(getViewLifecycleOwner(), new U(3, new Ne.d(this) { // from class: B9.w1
+        AbstractC1245p lifecycle = getLifecycle();
+        k.d(lifecycle, "<get-lifecycle>(...)");
+        Ee.e eVar = null;
+        p221p4.g.y(lifecycle, new y1(this, eVar, 1));
+        final int i14 = 0;
+        q().f16692A1.e(getViewLifecycleOwner(), new C9.O(3, new Pe.d(this) { // from class: C9.q1
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenToolbarFragment f2766b;
+            public final /* synthetic */ ScreenToolbarFragment f3498b;
 
             {
-                this.f2766b = this;
+                this.f3498b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i15 = i14;
-                p357ye.A a10 = p357ye.A.f48718a;
-                ScreenToolbarFragment screenToolbarFragment = this.f2766b;
+                Ae.C c10 = Ae.C.f1672a;
+                ScreenToolbarFragment screenToolbarFragment = this.f3498b;
                 switch (i15) {
                     case 0:
-                        Ve.e[] eVarArr = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 1:
-                        Ve.e[] eVarArr2 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr2 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 2:
-                        Ve.e[] eVarArr3 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr3 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 3:
-                        Q9.x xVar = (Q9.x) obj;
-                        Ve.e[] eVarArr4 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
+                        S9.x xVar = (S9.x) obj;
+                        Xe.e[] eVarArr4 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
                         screenToolbarFragment.z();
-                        if (xVar instanceof Q9.q) {
-                            screenToolbarFragment.r();
-                            new Oc.d(16).a();
-                            screenToolbarFragment.t().S().y(new ShowDesktop());
-                        } else if (xVar instanceof Q9.t) {
-                            screenToolbarFragment.r();
-                            new Oc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
-                            p099gc.a.f36689a.d(new p085fc.b(true, "control_tab"));
-                        } else if (!(xVar instanceof Q9.p)) {
-                            if (xVar instanceof Q9.s) {
-                                screenToolbarFragment.r();
-                                new Oc.d(7).a();
-                                screenToolbarFragment.t().S().y(new ShowWindows());
-                            } else if (xVar instanceof Q9.r) {
-                                screenToolbarFragment.r();
-                                p129ic.f fVarY = screenToolbarFragment.t().Y();
+                        if (xVar instanceof S9.q) {
+                            screenToolbarFragment.p();
+                            new Qc.d(16).a();
+                            screenToolbarFragment.q().S().y(new ShowDesktop());
+                        } else if (xVar instanceof S9.t) {
+                            screenToolbarFragment.p();
+                            new Qc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
+                            p129ic.a.f37939a.d(new p115hc.b(true, "control_tab"));
+                        } else if (!(xVar instanceof S9.p)) {
+                            if (xVar instanceof S9.s) {
+                                screenToolbarFragment.p();
+                                new Qc.d(7).a();
+                                screenToolbarFragment.q().S().y(new ShowWindows());
+                            } else if (xVar instanceof S9.r) {
+                                screenToolbarFragment.p();
+                                p155kc.f fVarY = screenToolbarFragment.q().Y();
                                 if (!fVarY.a()) {
-                                    new Oc.p(19).a();
+                                    new Qc.q(20).a();
                                 }
-                                if (!p179m5.a.w(fVarY)) {
-                                    AbstractC0055b.s(p099gc.a.f36689a);
+                                if (!U3.f.u(fVarY)) {
+                                    AbstractC0055b.s(p129ic.a.f37939a);
                                 } else {
-                                    screenToolbarFragment.t().p();
+                                    screenToolbarFragment.q().p();
                                 }
-                            } else if (xVar instanceof Q9.o) {
-                                screenToolbarFragment.t().K0(!((Boolean) ((p115hf.X) screenToolbarFragment.t().f15443Q.getValue()).getValue()).booleanValue());
-                            } else if (xVar instanceof Q9.u) {
+                            } else if (xVar instanceof S9.o) {
+                                screenToolbarFragment.q().K0(!((Boolean) ((p158kf.X) screenToolbarFragment.q().f16737Q.getValue()).getValue()).booleanValue());
+                            } else if (xVar instanceof S9.u) {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                Integer numF0 = screenToolbarFragment.t().f0();
+                                Integer numF0 = screenToolbarFragment.q().f0();
                                 if (numF0 != null) {
                                     int iIntValue = numF0.intValue();
-                                    ActiveDisplay activeDisplayT = screenToolbarFragment.t().T();
+                                    ActiveDisplay activeDisplayT = screenToolbarFragment.q().T();
                                     if (activeDisplayT != null) {
-                                        new Oc.f(Oc.i.click_mumu_control_view_back).a();
-                                        int i16 = p142jb.e.f39659a;
+                                        new Qc.f(Qc.i.click_mumu_control_view_back).a();
+                                        int i16 = p170lb.e.f40967a;
                                         MuMuSystemKey muMuSystemKey = MuMuSystemKey.BACK;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, true, activeDisplayT.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, false, activeDisplayT.f29501d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, true, activeDisplayT.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, false, activeDisplayT.f28717d)));
                                     }
                                 }
-                            } else if (xVar instanceof Q9.v) {
+                            } else if (xVar instanceof S9.v) {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                new Oc.f(Oc.i.click_mumu_control_view_home).a();
-                                Integer numF1 = screenToolbarFragment.t().f0();
+                                new Qc.f(Qc.i.click_mumu_control_view_home).a();
+                                Integer numF1 = screenToolbarFragment.q().f0();
                                 if (numF1 != null) {
                                     int iIntValue2 = numF1.intValue();
-                                    if (screenToolbarFragment.t().T() != null) {
+                                    if (screenToolbarFragment.q().T() != null) {
                                         screenToolbarFragment.A(new SendTabMangeToRoom(iIntValue2));
                                     }
                                 }
-                            } else if (!(xVar instanceof Q9.w)) {
-                                screenToolbarFragment.r();
+                            } else if (!(xVar instanceof S9.w)) {
+                                screenToolbarFragment.p();
                             } else {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                new Oc.f(Oc.i.click_mumu_control_view_tasks).a();
-                                Integer numF2 = screenToolbarFragment.t().f0();
+                                new Qc.f(Qc.i.click_mumu_control_view_tasks).a();
+                                Integer numF2 = screenToolbarFragment.q().f0();
                                 if (numF2 != null) {
                                     int iIntValue3 = numF2.intValue();
-                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.t().T();
+                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.q().T();
                                     if (activeDisplayT2 != null) {
-                                        int i17 = p142jb.e.f39659a;
+                                        int i17 = p170lb.e.f40967a;
                                         MuMuSystemKey muMuSystemKey2 = MuMuSystemKey.MENU;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, true, activeDisplayT2.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, false, activeDisplayT2.f29501d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, true, activeDisplayT2.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, false, activeDisplayT2.f28717d)));
                                     }
                                 }
                             }
                         } else if (!screenToolbarFragment.y()) {
                             screenToolbarFragment.C(null);
                         } else {
-                            screenToolbarFragment.r();
+                            screenToolbarFragment.p();
                         }
                         break;
                     case 4:
                         p041c9.a aVar = (p041c9.a) obj;
-                        Ve.e[] eVarArr5 = ScreenToolbarFragment.f29300n;
-                        String str = "peerState, " + aVar.f22491b;
-                        Oe.k.e(str, "message");
-                        AbstractC0055b.u("[", p257rb.a.f44651b, "][ScreenToolbarFragment]", str);
-                        if (aVar.f22491b == PeerConnectionState.kPeerConnected) {
-                            if (!screenToolbarFragment.t().u0()) {
+                        Xe.e[] eVarArr5 = ScreenToolbarFragment.f28516n;
+                        String str = "peerState, " + aVar.f21777b;
+                        Qe.k.e(str, "message");
+                        AbstractC0055b.u("[", p284tb.a.f46656b, "][ScreenToolbarFragment]", str);
+                        if (aVar.f21777b == PeerConnectionState.kPeerConnected) {
+                            if (!screenToolbarFragment.q().u0()) {
                                 screenToolbarFragment.D(false);
                             } else {
                                 screenToolbarFragment.x();
@@ -1033,149 +1170,145 @@ public final class ScreenToolbarFragment extends BlinkFragment implements r {
                         }
                         break;
                     case 5:
-                        Ve.e[] eVarArr6 = ScreenToolbarFragment.f29300n;
+                        Xe.e[] eVarArr6 = ScreenToolbarFragment.f28516n;
                         if (!((Boolean) obj).booleanValue()) {
-                            screenToolbarFragment.m();
+                            screenToolbarFragment.l();
                         }
                         screenToolbarFragment.E();
                         break;
                     case 6:
-                        Ve.e[] eVarArr7 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e("control mode " + ((String) obj), "message");
+                        Xe.e[] eVarArr7 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e("control mode " + ((String) obj), "message");
                         screenToolbarFragment.E();
                         break;
                     default:
-                        Ve.e[] eVarArr8 = ScreenToolbarFragment.f29300n;
+                        Xe.e[] eVarArr8 = ScreenToolbarFragment.f28516n;
                         screenToolbarFragment.E();
                         break;
                 }
-                return a10;
+                return c10;
             }
         }));
-        AbstractC1213p lifecycle = getLifecycle();
-        k.d(lifecycle, "<get-lifecycle>(...)");
-        Ce.d dVar = null;
-        p179m5.b.L(lifecycle, new E1(this, dVar, 1));
-        final int i15 = 0;
-        t().f15398A1.e(getViewLifecycleOwner(), new U(3, new Ne.d(this) { // from class: B9.w1
+        final int i15 = 1;
+        q().f16768a1.e(getViewLifecycleOwner(), new C9.O(3, new Pe.d(this) { // from class: C9.q1
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenToolbarFragment f2766b;
+            public final /* synthetic */ ScreenToolbarFragment f3498b;
 
             {
-                this.f2766b = this;
+                this.f3498b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i16 = i15;
-                p357ye.A a10 = p357ye.A.f48718a;
-                ScreenToolbarFragment screenToolbarFragment = this.f2766b;
+                Ae.C c10 = Ae.C.f1672a;
+                ScreenToolbarFragment screenToolbarFragment = this.f3498b;
                 switch (i16) {
                     case 0:
-                        Ve.e[] eVarArr = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 1:
-                        Ve.e[] eVarArr2 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr2 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 2:
-                        Ve.e[] eVarArr3 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr3 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 3:
-                        Q9.x xVar = (Q9.x) obj;
-                        Ve.e[] eVarArr4 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
+                        S9.x xVar = (S9.x) obj;
+                        Xe.e[] eVarArr4 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
                         screenToolbarFragment.z();
-                        if (xVar instanceof Q9.q) {
-                            screenToolbarFragment.r();
-                            new Oc.d(16).a();
-                            screenToolbarFragment.t().S().y(new ShowDesktop());
-                        } else if (xVar instanceof Q9.t) {
-                            screenToolbarFragment.r();
-                            new Oc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
-                            p099gc.a.f36689a.d(new p085fc.b(true, "control_tab"));
-                        } else if (!(xVar instanceof Q9.p)) {
-                            if (xVar instanceof Q9.s) {
-                                screenToolbarFragment.r();
-                                new Oc.d(7).a();
-                                screenToolbarFragment.t().S().y(new ShowWindows());
-                            } else if (xVar instanceof Q9.r) {
-                                screenToolbarFragment.r();
-                                p129ic.f fVarY = screenToolbarFragment.t().Y();
+                        if (xVar instanceof S9.q) {
+                            screenToolbarFragment.p();
+                            new Qc.d(16).a();
+                            screenToolbarFragment.q().S().y(new ShowDesktop());
+                        } else if (xVar instanceof S9.t) {
+                            screenToolbarFragment.p();
+                            new Qc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
+                            p129ic.a.f37939a.d(new p115hc.b(true, "control_tab"));
+                        } else if (!(xVar instanceof S9.p)) {
+                            if (xVar instanceof S9.s) {
+                                screenToolbarFragment.p();
+                                new Qc.d(7).a();
+                                screenToolbarFragment.q().S().y(new ShowWindows());
+                            } else if (xVar instanceof S9.r) {
+                                screenToolbarFragment.p();
+                                p155kc.f fVarY = screenToolbarFragment.q().Y();
                                 if (!fVarY.a()) {
-                                    new Oc.p(19).a();
+                                    new Qc.q(20).a();
                                 }
-                                if (!p179m5.a.w(fVarY)) {
-                                    AbstractC0055b.s(p099gc.a.f36689a);
+                                if (!U3.f.u(fVarY)) {
+                                    AbstractC0055b.s(p129ic.a.f37939a);
                                 } else {
-                                    screenToolbarFragment.t().p();
+                                    screenToolbarFragment.q().p();
                                 }
-                            } else if (xVar instanceof Q9.o) {
-                                screenToolbarFragment.t().K0(!((Boolean) ((p115hf.X) screenToolbarFragment.t().f15443Q.getValue()).getValue()).booleanValue());
-                            } else if (xVar instanceof Q9.u) {
+                            } else if (xVar instanceof S9.o) {
+                                screenToolbarFragment.q().K0(!((Boolean) ((p158kf.X) screenToolbarFragment.q().f16737Q.getValue()).getValue()).booleanValue());
+                            } else if (xVar instanceof S9.u) {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                Integer numF0 = screenToolbarFragment.t().f0();
+                                Integer numF0 = screenToolbarFragment.q().f0();
                                 if (numF0 != null) {
                                     int iIntValue = numF0.intValue();
-                                    ActiveDisplay activeDisplayT = screenToolbarFragment.t().T();
+                                    ActiveDisplay activeDisplayT = screenToolbarFragment.q().T();
                                     if (activeDisplayT != null) {
-                                        new Oc.f(Oc.i.click_mumu_control_view_back).a();
-                                        int i17 = p142jb.e.f39659a;
+                                        new Qc.f(Qc.i.click_mumu_control_view_back).a();
+                                        int i17 = p170lb.e.f40967a;
                                         MuMuSystemKey muMuSystemKey = MuMuSystemKey.BACK;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, true, activeDisplayT.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, false, activeDisplayT.f29501d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, true, activeDisplayT.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, false, activeDisplayT.f28717d)));
                                     }
                                 }
-                            } else if (xVar instanceof Q9.v) {
+                            } else if (xVar instanceof S9.v) {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                new Oc.f(Oc.i.click_mumu_control_view_home).a();
-                                Integer numF1 = screenToolbarFragment.t().f0();
+                                new Qc.f(Qc.i.click_mumu_control_view_home).a();
+                                Integer numF1 = screenToolbarFragment.q().f0();
                                 if (numF1 != null) {
                                     int iIntValue2 = numF1.intValue();
-                                    if (screenToolbarFragment.t().T() != null) {
+                                    if (screenToolbarFragment.q().T() != null) {
                                         screenToolbarFragment.A(new SendTabMangeToRoom(iIntValue2));
                                     }
                                 }
-                            } else if (!(xVar instanceof Q9.w)) {
-                                screenToolbarFragment.r();
+                            } else if (!(xVar instanceof S9.w)) {
+                                screenToolbarFragment.p();
                             } else {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                new Oc.f(Oc.i.click_mumu_control_view_tasks).a();
-                                Integer numF2 = screenToolbarFragment.t().f0();
+                                new Qc.f(Qc.i.click_mumu_control_view_tasks).a();
+                                Integer numF2 = screenToolbarFragment.q().f0();
                                 if (numF2 != null) {
                                     int iIntValue3 = numF2.intValue();
-                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.t().T();
+                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.q().T();
                                     if (activeDisplayT2 != null) {
-                                        int i18 = p142jb.e.f39659a;
+                                        int i18 = p170lb.e.f40967a;
                                         MuMuSystemKey muMuSystemKey2 = MuMuSystemKey.MENU;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, true, activeDisplayT2.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, false, activeDisplayT2.f29501d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, true, activeDisplayT2.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, false, activeDisplayT2.f28717d)));
                                     }
                                 }
                             }
                         } else if (!screenToolbarFragment.y()) {
                             screenToolbarFragment.C(null);
                         } else {
-                            screenToolbarFragment.r();
+                            screenToolbarFragment.p();
                         }
                         break;
                     case 4:
                         p041c9.a aVar = (p041c9.a) obj;
-                        Ve.e[] eVarArr5 = ScreenToolbarFragment.f29300n;
-                        String str = "peerState, " + aVar.f22491b;
-                        Oe.k.e(str, "message");
-                        AbstractC0055b.u("[", p257rb.a.f44651b, "][ScreenToolbarFragment]", str);
-                        if (aVar.f22491b == PeerConnectionState.kPeerConnected) {
-                            if (!screenToolbarFragment.t().u0()) {
+                        Xe.e[] eVarArr5 = ScreenToolbarFragment.f28516n;
+                        String str = "peerState, " + aVar.f21777b;
+                        Qe.k.e(str, "message");
+                        AbstractC0055b.u("[", p284tb.a.f46656b, "][ScreenToolbarFragment]", str);
+                        if (aVar.f21777b == PeerConnectionState.kPeerConnected) {
+                            if (!screenToolbarFragment.q().u0()) {
                                 screenToolbarFragment.D(false);
                             } else {
                                 screenToolbarFragment.x();
@@ -1183,145 +1316,145 @@ public final class ScreenToolbarFragment extends BlinkFragment implements r {
                         }
                         break;
                     case 5:
-                        Ve.e[] eVarArr6 = ScreenToolbarFragment.f29300n;
+                        Xe.e[] eVarArr6 = ScreenToolbarFragment.f28516n;
                         if (!((Boolean) obj).booleanValue()) {
-                            screenToolbarFragment.m();
+                            screenToolbarFragment.l();
                         }
                         screenToolbarFragment.E();
                         break;
                     case 6:
-                        Ve.e[] eVarArr7 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e("control mode " + ((String) obj), "message");
+                        Xe.e[] eVarArr7 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e("control mode " + ((String) obj), "message");
                         screenToolbarFragment.E();
                         break;
                     default:
-                        Ve.e[] eVarArr8 = ScreenToolbarFragment.f29300n;
+                        Xe.e[] eVarArr8 = ScreenToolbarFragment.f28516n;
                         screenToolbarFragment.E();
                         break;
                 }
-                return a10;
+                return c10;
             }
         }));
-        final int i16 = 1;
-        t().f15473a1.e(getViewLifecycleOwner(), new U(3, new Ne.d(this) { // from class: B9.w1
+        final int i16 = 2;
+        q().f16696B1.e(getViewLifecycleOwner(), new C9.O(3, new Pe.d(this) { // from class: C9.q1
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenToolbarFragment f2766b;
+            public final /* synthetic */ ScreenToolbarFragment f3498b;
 
             {
-                this.f2766b = this;
+                this.f3498b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i17 = i16;
-                p357ye.A a10 = p357ye.A.f48718a;
-                ScreenToolbarFragment screenToolbarFragment = this.f2766b;
+                Ae.C c10 = Ae.C.f1672a;
+                ScreenToolbarFragment screenToolbarFragment = this.f3498b;
                 switch (i17) {
                     case 0:
-                        Ve.e[] eVarArr = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 1:
-                        Ve.e[] eVarArr2 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr2 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 2:
-                        Ve.e[] eVarArr3 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
+                        Xe.e[] eVarArr3 = ScreenToolbarFragment.f28516n;
+                        screenToolbarFragment.n();
                         break;
                     case 3:
-                        Q9.x xVar = (Q9.x) obj;
-                        Ve.e[] eVarArr4 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
+                        S9.x xVar = (S9.x) obj;
+                        Xe.e[] eVarArr4 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
                         screenToolbarFragment.z();
-                        if (xVar instanceof Q9.q) {
-                            screenToolbarFragment.r();
-                            new Oc.d(16).a();
-                            screenToolbarFragment.t().S().y(new ShowDesktop());
-                        } else if (xVar instanceof Q9.t) {
-                            screenToolbarFragment.r();
-                            new Oc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
-                            p099gc.a.f36689a.d(new p085fc.b(true, "control_tab"));
-                        } else if (!(xVar instanceof Q9.p)) {
-                            if (xVar instanceof Q9.s) {
-                                screenToolbarFragment.r();
-                                new Oc.d(7).a();
-                                screenToolbarFragment.t().S().y(new ShowWindows());
-                            } else if (xVar instanceof Q9.r) {
-                                screenToolbarFragment.r();
-                                p129ic.f fVarY = screenToolbarFragment.t().Y();
+                        if (xVar instanceof S9.q) {
+                            screenToolbarFragment.p();
+                            new Qc.d(16).a();
+                            screenToolbarFragment.q().S().y(new ShowDesktop());
+                        } else if (xVar instanceof S9.t) {
+                            screenToolbarFragment.p();
+                            new Qc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
+                            p129ic.a.f37939a.d(new p115hc.b(true, "control_tab"));
+                        } else if (!(xVar instanceof S9.p)) {
+                            if (xVar instanceof S9.s) {
+                                screenToolbarFragment.p();
+                                new Qc.d(7).a();
+                                screenToolbarFragment.q().S().y(new ShowWindows());
+                            } else if (xVar instanceof S9.r) {
+                                screenToolbarFragment.p();
+                                p155kc.f fVarY = screenToolbarFragment.q().Y();
                                 if (!fVarY.a()) {
-                                    new Oc.p(19).a();
+                                    new Qc.q(20).a();
                                 }
-                                if (!p179m5.a.w(fVarY)) {
-                                    AbstractC0055b.s(p099gc.a.f36689a);
+                                if (!U3.f.u(fVarY)) {
+                                    AbstractC0055b.s(p129ic.a.f37939a);
                                 } else {
-                                    screenToolbarFragment.t().p();
+                                    screenToolbarFragment.q().p();
                                 }
-                            } else if (xVar instanceof Q9.o) {
-                                screenToolbarFragment.t().K0(!((Boolean) ((p115hf.X) screenToolbarFragment.t().f15443Q.getValue()).getValue()).booleanValue());
-                            } else if (xVar instanceof Q9.u) {
+                            } else if (xVar instanceof S9.o) {
+                                screenToolbarFragment.q().K0(!((Boolean) ((p158kf.X) screenToolbarFragment.q().f16737Q.getValue()).getValue()).booleanValue());
+                            } else if (xVar instanceof S9.u) {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                Integer numF0 = screenToolbarFragment.t().f0();
+                                Integer numF0 = screenToolbarFragment.q().f0();
                                 if (numF0 != null) {
                                     int iIntValue = numF0.intValue();
-                                    ActiveDisplay activeDisplayT = screenToolbarFragment.t().T();
+                                    ActiveDisplay activeDisplayT = screenToolbarFragment.q().T();
                                     if (activeDisplayT != null) {
-                                        new Oc.f(Oc.i.click_mumu_control_view_back).a();
-                                        int i18 = p142jb.e.f39659a;
+                                        new Qc.f(Qc.i.click_mumu_control_view_back).a();
+                                        int i18 = p170lb.e.f40967a;
                                         MuMuSystemKey muMuSystemKey = MuMuSystemKey.BACK;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, true, activeDisplayT.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, false, activeDisplayT.f29501d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, true, activeDisplayT.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p170lb.e.b(muMuSystemKey, false, activeDisplayT.f28717d)));
                                     }
                                 }
-                            } else if (xVar instanceof Q9.v) {
+                            } else if (xVar instanceof S9.v) {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                new Oc.f(Oc.i.click_mumu_control_view_home).a();
-                                Integer numF1 = screenToolbarFragment.t().f0();
+                                new Qc.f(Qc.i.click_mumu_control_view_home).a();
+                                Integer numF1 = screenToolbarFragment.q().f0();
                                 if (numF1 != null) {
                                     int iIntValue2 = numF1.intValue();
-                                    if (screenToolbarFragment.t().T() != null) {
+                                    if (screenToolbarFragment.q().T() != null) {
                                         screenToolbarFragment.A(new SendTabMangeToRoom(iIntValue2));
                                     }
                                 }
-                            } else if (!(xVar instanceof Q9.w)) {
-                                screenToolbarFragment.r();
+                            } else if (!(xVar instanceof S9.w)) {
+                                screenToolbarFragment.p();
                             } else {
                                 if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
+                                    screenToolbarFragment.p();
                                 }
-                                new Oc.f(Oc.i.click_mumu_control_view_tasks).a();
-                                Integer numF2 = screenToolbarFragment.t().f0();
+                                new Qc.f(Qc.i.click_mumu_control_view_tasks).a();
+                                Integer numF2 = screenToolbarFragment.q().f0();
                                 if (numF2 != null) {
                                     int iIntValue3 = numF2.intValue();
-                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.t().T();
+                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.q().T();
                                     if (activeDisplayT2 != null) {
-                                        int i19 = p142jb.e.f39659a;
+                                        int i19 = p170lb.e.f40967a;
                                         MuMuSystemKey muMuSystemKey2 = MuMuSystemKey.MENU;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, true, activeDisplayT2.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, false, activeDisplayT2.f29501d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, true, activeDisplayT2.f28717d)));
+                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p170lb.e.b(muMuSystemKey2, false, activeDisplayT2.f28717d)));
                                     }
                                 }
                             }
                         } else if (!screenToolbarFragment.y()) {
                             screenToolbarFragment.C(null);
                         } else {
-                            screenToolbarFragment.r();
+                            screenToolbarFragment.p();
                         }
                         break;
                     case 4:
                         p041c9.a aVar = (p041c9.a) obj;
-                        Ve.e[] eVarArr5 = ScreenToolbarFragment.f29300n;
-                        String str = "peerState, " + aVar.f22491b;
-                        Oe.k.e(str, "message");
-                        AbstractC0055b.u("[", p257rb.a.f44651b, "][ScreenToolbarFragment]", str);
-                        if (aVar.f22491b == PeerConnectionState.kPeerConnected) {
-                            if (!screenToolbarFragment.t().u0()) {
+                        Xe.e[] eVarArr5 = ScreenToolbarFragment.f28516n;
+                        String str = "peerState, " + aVar.f21777b;
+                        Qe.k.e(str, "message");
+                        AbstractC0055b.u("[", p284tb.a.f46656b, "][ScreenToolbarFragment]", str);
+                        if (aVar.f21777b == PeerConnectionState.kPeerConnected) {
+                            if (!screenToolbarFragment.q().u0()) {
                                 screenToolbarFragment.D(false);
                             } else {
                                 screenToolbarFragment.x();
@@ -1329,249 +1462,113 @@ public final class ScreenToolbarFragment extends BlinkFragment implements r {
                         }
                         break;
                     case 5:
-                        Ve.e[] eVarArr6 = ScreenToolbarFragment.f29300n;
+                        Xe.e[] eVarArr6 = ScreenToolbarFragment.f28516n;
                         if (!((Boolean) obj).booleanValue()) {
-                            screenToolbarFragment.m();
+                            screenToolbarFragment.l();
                         }
                         screenToolbarFragment.E();
                         break;
                     case 6:
-                        Ve.e[] eVarArr7 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e("control mode " + ((String) obj), "message");
+                        Xe.e[] eVarArr7 = ScreenToolbarFragment.f28516n;
+                        Qe.k.e("control mode " + ((String) obj), "message");
                         screenToolbarFragment.E();
                         break;
                     default:
-                        Ve.e[] eVarArr8 = ScreenToolbarFragment.f29300n;
+                        Xe.e[] eVarArr8 = ScreenToolbarFragment.f28516n;
                         screenToolbarFragment.E();
                         break;
                 }
-                return a10;
+                return c10;
             }
         }));
-        final int i17 = 2;
-        t().f15402B1.e(getViewLifecycleOwner(), new U(3, new Ne.d(this) { // from class: B9.w1
-
-            /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenToolbarFragment f2766b;
-
-            {
-                this.f2766b = this;
-            }
-
-            @Override // Ne.d
-            public final Object e(Object obj) {
-                int i18 = i17;
-                p357ye.A a10 = p357ye.A.f48718a;
-                ScreenToolbarFragment screenToolbarFragment = this.f2766b;
-                switch (i18) {
-                    case 0:
-                        Ve.e[] eVarArr = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
-                        break;
-                    case 1:
-                        Ve.e[] eVarArr2 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
-                        break;
-                    case 2:
-                        Ve.e[] eVarArr3 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.q();
-                        break;
-                    case 3:
-                        Q9.x xVar = (Q9.x) obj;
-                        Ve.e[] eVarArr4 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e(xVar, AdvanceSetting.NETWORK_TYPE);
-                        screenToolbarFragment.z();
-                        if (xVar instanceof Q9.q) {
-                            screenToolbarFragment.r();
-                            new Oc.d(16).a();
-                            screenToolbarFragment.t().S().y(new ShowDesktop());
-                        } else if (xVar instanceof Q9.t) {
-                            screenToolbarFragment.r();
-                            new Oc.d(screenToolbarFragment.getResources().getConfiguration().orientation == 1 ? "portrait" : "landscape", 9).a();
-                            p099gc.a.f36689a.d(new p085fc.b(true, "control_tab"));
-                        } else if (!(xVar instanceof Q9.p)) {
-                            if (xVar instanceof Q9.s) {
-                                screenToolbarFragment.r();
-                                new Oc.d(7).a();
-                                screenToolbarFragment.t().S().y(new ShowWindows());
-                            } else if (xVar instanceof Q9.r) {
-                                screenToolbarFragment.r();
-                                p129ic.f fVarY = screenToolbarFragment.t().Y();
-                                if (!fVarY.a()) {
-                                    new Oc.p(19).a();
-                                }
-                                if (!p179m5.a.w(fVarY)) {
-                                    AbstractC0055b.s(p099gc.a.f36689a);
-                                } else {
-                                    screenToolbarFragment.t().p();
-                                }
-                            } else if (xVar instanceof Q9.o) {
-                                screenToolbarFragment.t().K0(!((Boolean) ((p115hf.X) screenToolbarFragment.t().f15443Q.getValue()).getValue()).booleanValue());
-                            } else if (xVar instanceof Q9.u) {
-                                if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
-                                }
-                                Integer numF0 = screenToolbarFragment.t().f0();
-                                if (numF0 != null) {
-                                    int iIntValue = numF0.intValue();
-                                    ActiveDisplay activeDisplayT = screenToolbarFragment.t().T();
-                                    if (activeDisplayT != null) {
-                                        new Oc.f(Oc.i.click_mumu_control_view_back).a();
-                                        int i19 = p142jb.e.f39659a;
-                                        MuMuSystemKey muMuSystemKey = MuMuSystemKey.BACK;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, true, activeDisplayT.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue, p142jb.e.b(muMuSystemKey, false, activeDisplayT.f29501d)));
-                                    }
-                                }
-                            } else if (xVar instanceof Q9.v) {
-                                if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
-                                }
-                                new Oc.f(Oc.i.click_mumu_control_view_home).a();
-                                Integer numF1 = screenToolbarFragment.t().f0();
-                                if (numF1 != null) {
-                                    int iIntValue2 = numF1.intValue();
-                                    if (screenToolbarFragment.t().T() != null) {
-                                        screenToolbarFragment.A(new SendTabMangeToRoom(iIntValue2));
-                                    }
-                                }
-                            } else if (!(xVar instanceof Q9.w)) {
-                                screenToolbarFragment.r();
-                            } else {
-                                if (screenToolbarFragment.y()) {
-                                    screenToolbarFragment.r();
-                                }
-                                new Oc.f(Oc.i.click_mumu_control_view_tasks).a();
-                                Integer numF2 = screenToolbarFragment.t().f0();
-                                if (numF2 != null) {
-                                    int iIntValue3 = numF2.intValue();
-                                    ActiveDisplay activeDisplayT2 = screenToolbarFragment.t().T();
-                                    if (activeDisplayT2 != null) {
-                                        int i110 = p142jb.e.f39659a;
-                                        MuMuSystemKey muMuSystemKey2 = MuMuSystemKey.MENU;
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, true, activeDisplayT2.f29501d)));
-                                        screenToolbarFragment.A(new SendInputToRoom(iIntValue3, p142jb.e.b(muMuSystemKey2, false, activeDisplayT2.f29501d)));
-                                    }
-                                }
-                            }
-                        } else if (!screenToolbarFragment.y()) {
-                            screenToolbarFragment.C(null);
-                        } else {
-                            screenToolbarFragment.r();
-                        }
-                        break;
-                    case 4:
-                        p041c9.a aVar = (p041c9.a) obj;
-                        Ve.e[] eVarArr5 = ScreenToolbarFragment.f29300n;
-                        String str = "peerState, " + aVar.f22491b;
-                        Oe.k.e(str, "message");
-                        AbstractC0055b.u("[", p257rb.a.f44651b, "][ScreenToolbarFragment]", str);
-                        if (aVar.f22491b == PeerConnectionState.kPeerConnected) {
-                            if (!screenToolbarFragment.t().u0()) {
-                                screenToolbarFragment.D(false);
-                            } else {
-                                screenToolbarFragment.x();
-                            }
-                        }
-                        break;
-                    case 5:
-                        Ve.e[] eVarArr6 = ScreenToolbarFragment.f29300n;
-                        if (!((Boolean) obj).booleanValue()) {
-                            screenToolbarFragment.m();
-                        }
-                        screenToolbarFragment.E();
-                        break;
-                    case 6:
-                        Ve.e[] eVarArr7 = ScreenToolbarFragment.f29300n;
-                        Oe.k.e("control mode " + ((String) obj), "message");
-                        screenToolbarFragment.E();
-                        break;
-                    default:
-                        Ve.e[] eVarArr8 = ScreenToolbarFragment.f29300n;
-                        screenToolbarFragment.E();
-                        break;
-                }
-                return a10;
-            }
-        }));
-        AbstractC1213p lifecycle2 = getLifecycle();
+        AbstractC1245p lifecycle2 = getLifecycle();
         k.d(lifecycle2, "<get-lifecycle>(...)");
-        p179m5.b.L(lifecycle2, new E1(this, dVar, 2));
-        AbstractC1213p lifecycle3 = getLifecycle();
+        p221p4.g.y(lifecycle2, new y1(this, eVar, 2));
+        AbstractC1245p lifecycle3 = getLifecycle();
         k.d(lifecycle3, "<get-lifecycle>(...)");
-        p179m5.b.L(lifecycle3, new E1(this, dVar, 0));
-        Zf.d dVar2 = p099gc.a.f36689a;
-        k.d(dVar2, "<get-DEFAULT>(...)");
-        AbstractC0111e.D(dVar2, this);
+        p221p4.g.y(lifecycle3, new y1(this, eVar, 0));
+        p030bg.d dVar = p129ic.a.f37939a;
+        k.d(dVar, "<get-DEFAULT>(...)");
+        p221p4.g.D(dVar, this);
     }
 
-    public final void q() {
-        Integer num = (Integer) t().f15398A1.d();
-        boolean z = (num != null && num.intValue() == R.id.vkGuideFragment) || (num != null && num.intValue() == R.id.vkEditFragment) || ((num != null && num.intValue() == R.id.vkPlanFragment) || (num != null && num.intValue() == R.id.vkPlanSearchFragment));
-        boolean zEquals = ((p171lb.f) t().J.getValue()).equals(p171lb.a.f41168a);
-        StringBuilder sb2 = new StringBuilder("hideInVK ");
-        sb2.append(z);
-        sb2.append(", keyboardShown ");
-        sb2.append(!zEquals);
-        String string = sb2.toString();
-        k.e(string, "message");
-        AbstractC0055b.u("[", p257rb.a.f44651b, "][ScreenToolbarFragment]", string);
-        if (!z && zEquals) {
-            ConstraintLayout constraintLayout = u().f10578a;
-            k.d(constraintLayout, "getRoot(...)");
-            n.A(constraintLayout);
-            return;
+    public final void p() {
+        p179m5.a.t(t(), R.id.action_to_empty, null, null, 14);
+        t().r();
+        p284tb.a.a("pop stack size: " + ((List) t().f17515i.f40419a.getValue()).size());
+    }
+
+    /* JADX WARN: Type inference failed for: r0v0, types: [Ae.i, java.lang.Object] */
+    public final Z q() {
+        return (Z) this.f28518h.getValue();
+    }
+
+    public final z s() {
+        return (z) this.f28517g.v(this, f28516n[0]);
+    }
+
+    public final B t() {
+        return ((NavHostFragment) s().f10661f.getFragment()).g();
+    }
+
+    @Override // p305v2.InterfaceC2643q
+    public final r0 u(View view, r0 r0Var) {
+        k.e(view, NotifyType.VIBRATE);
+        b bVarG = r0Var.f47742a.g(128);
+        k.d(bVarG, "getInsets(...)");
+        int i7 = bVarG.f42432c;
+        int rotation = s().f10656a.getDisplay().getRotation();
+        String str = this.f28519i;
+        p284tb.a.e(str, "rotation " + rotation + ", cutout " + bVarG);
+        if (rotation != 3 || i7 <= 0) {
+            ScrollGestureFrameLayout scrollGestureFrameLayout = s().f10660e;
+            ViewGroup.LayoutParams layoutParams = scrollGestureFrameLayout.getLayoutParams();
+            if (layoutParams == null) {
+                throw new NullPointerException("null cannot be cast to non-null type androidx.constraintlayout.widget.ConstraintLayout.LayoutParams");
+            }
+            p078f2.c cVar = (p078f2.c) layoutParams;
+            ((ViewGroup.MarginLayoutParams) cVar).width = v();
+            scrollGestureFrameLayout.setLayoutParams(cVar);
+            s().f10659d.setMenuCutout(0);
+            return r0Var;
         }
-        ConstraintLayout constraintLayout2 = u().f10578a;
-        k.d(constraintLayout2, "getRoot(...)");
-        if (constraintLayout2.getVisibility() == 0) {
-            ConstraintLayout constraintLayout3 = u().f10578a;
-            k.d(constraintLayout3, "getRoot(...)");
-            n.p(constraintLayout3);
+        p284tb.a.e(str, "onApplyWindowInsets, adjust toolbar padding");
+        ScrollGestureFrameLayout scrollGestureFrameLayout2 = s().f10660e;
+        ViewGroup.LayoutParams layoutParams2 = scrollGestureFrameLayout2.getLayoutParams();
+        if (layoutParams2 == null) {
+            throw new NullPointerException("null cannot be cast to non-null type androidx.constraintlayout.widget.ConstraintLayout.LayoutParams");
         }
+        p078f2.c cVar2 = (p078f2.c) layoutParams2;
+        int iV = v() + i7;
+        int i10 = this.k;
+        ((ViewGroup.MarginLayoutParams) cVar2).width = iV - i10;
+        scrollGestureFrameLayout2.setLayoutParams(cVar2);
+        s().f10659d.setMenuCutout(i7 - i10);
+        return r0Var;
     }
 
-    public final void r() {
-        io.sentry.config.a.q(v(), R.id.action_to_empty, null, null, 14);
-        v().r();
-        p257rb.a.a("pop stack size: " + ((List) v().f17018i.f37071a.getValue()).size());
-    }
-
-    /* JADX WARN: Type inference failed for: r0v0, types: [java.lang.Object, ye.h] */
-    public final Z t() {
-        return (Z) this.f29302h.getValue();
-    }
-
-    public final z u() {
-        return (z) this.f29301g.z(this, f29300n[0]);
-    }
-
-    public final C v() {
-        return ((NavHostFragment) u().f10583f.getFragment()).h();
-    }
-
-    public final int w() {
-        return p179m5.e.Q(k() ? R.dimen.gm : R.dimen.f28443ee);
+    public final int v() {
+        return a.X(j() ? R.dimen.gm : R.dimen.ee);
     }
 
     public final void x() {
-        z zVarU = u();
-        n.p(zVarU.f10582e);
-        n.A(zVarU.f10579b);
-        F f10 = t().s1;
+        z zVarS = s();
+        o.p(zVarS.f10660e);
+        o.A(zVarS.f10657b);
+        F f10 = q().s1;
         k.c(f10, "null cannot be cast to non-null type androidx.lifecycle.MutableLiveData<kotlin.Boolean>");
         f10.k(Boolean.FALSE);
     }
 
     public final boolean y() {
-        p004a3.y yVarH = v().h();
-        return (yVarH != null ? yVarH.f17179h : R.id.emptyFragment) != R.id.emptyFragment;
+        p004a3.x xVarH = t().h();
+        return (xVarH != null ? xVarH.f17671h : R.id.emptyFragment) != R.id.emptyFragment;
     }
 
     public final void z() {
-        ConstraintLayout constraintLayout = u().f10578a;
-        d dVar = this.f29304l;
+        ConstraintLayout constraintLayout = s().f10656a;
+        A.d dVar = this.f28520l;
         constraintLayout.removeCallbacks(dVar);
-        u().f10578a.postDelayed(dVar, com.heytap.mcssdk.constant.a.f25250r);
+        s().f10656a.postDelayed(dVar, com.heytap.mcssdk.constant.a.f24483r);
     }
 }

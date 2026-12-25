@@ -1,24 +1,28 @@
-.class public final Ljf/l;
-.super Ljava/util/concurrent/CancellationException;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public interface abstract Ljf/l;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements Ljf/y;
+.implements Ljf/x;
 
 
-# virtual methods
-.method public final fillInStackTrace()Ljava/lang/Throwable;
+# static fields
+.field public static final J0:Ljf/k;
+
+
+# direct methods
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    const/4 v0, 0x0
+    sget-object v0, Ljf/k;->a:Ljf/k;
 
     .line 2
-    new-array v0, v0, [Ljava/lang/StackTraceElement;
-
     .line 3
-    .line 4
-    invoke-virtual {p0, v0}, Ljava/lang/Throwable;->setStackTrace([Ljava/lang/StackTraceElement;)V
+    sput-object v0, Ljf/l;->J0:Ljf/k;
 
+    .line 4
     .line 5
-    .line 6
-    .line 7
-    return-object p0
+    return-void
 .end method

@@ -17,19 +17,19 @@ import com.huawei.hms.utils.HMSPackageManager;
 import com.huawei.hms.utils.PackageManagerHelper;
 import com.huawei.hms.utils.ReadApkFileUtil;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class HuaweiMobileServicesUtil {
     public static final String HMS_ERROR_DIALOG = "HuaweiMobileServicesErrorDialog";
     private static final int HMS_VERSION_CODE_NOMDM = 20500000;
     private static final String TAG = "HuaweiMobileServicesUtil";
 
-    public static Dialog getErrorDialog(int i10, Activity activity, int i11) {
-        return HuaweiApiAvailability.getInstance().getErrorDialog(activity, i10, i11, null);
+    public static Dialog getErrorDialog(int i7, Activity activity, int i10) {
+        return HuaweiApiAvailability.getInstance().getErrorDialog(activity, i7, i10, null);
     }
 
-    public static String getErrorString(int i10) {
-        return HuaweiApiAvailability.getInstance().getErrorString(i10);
+    public static String getErrorString(int i7) {
+        return HuaweiApiAvailability.getInstance().getErrorString(i7);
     }
 
     private static String getHMSPackageName(Context context) {
@@ -58,7 +58,7 @@ public abstract class HuaweiMobileServicesUtil {
         }
     }
 
-    public static int isHuaweiMobileServicesAvailable(Context context, int i10) {
+    public static int isHuaweiMobileServicesAvailable(Context context, int i7) {
         Checker.checkNonNull(context, "context must not be null.");
         if (HMSPackageManager.getInstance(context).isUseOldCertificate()) {
             HMSLog.e(TAG, "The CP uses the old certificate to terminate the connection.");
@@ -97,39 +97,39 @@ public abstract class HuaweiMobileServicesUtil {
             }
         }
         HMSLog.i(TAG, "connect versionCode:" + HMSPackageManager.getInstance(context).getHmsMultiServiceVersion());
-        if (!HMSPackageManager.getInstance(context).isApkUpdateNecessary(i10)) {
+        if (!HMSPackageManager.getInstance(context).isApkUpdateNecessary(i7)) {
             return 0;
         }
         HMSLog.i(TAG, "The current version does not meet the minimum version requirements");
         return 2;
     }
 
-    public static boolean isUserRecoverableError(int i10) {
-        return HuaweiApiAvailability.getInstance().isUserResolvableError(i10);
+    public static boolean isUserRecoverableError(int i7) {
+        return HuaweiApiAvailability.getInstance().isUserResolvableError(i7);
     }
 
-    public static boolean popupErrDlgFragment(int i10, Activity activity, int i11, DialogInterface.OnCancelListener onCancelListener) {
-        return HuaweiApiAvailability.getInstance().showErrorDialogFragment(activity, i10, i11, onCancelListener);
+    public static boolean popupErrDlgFragment(int i7, Activity activity, int i10, DialogInterface.OnCancelListener onCancelListener) {
+        return HuaweiApiAvailability.getInstance().showErrorDialogFragment(activity, i7, i10, onCancelListener);
     }
 
     public static void setApplication(Application application) {
         ActivityMgr.INST.init(application);
     }
 
-    public static boolean showErrorDialogFragment(int i10, Activity activity, int i11) {
-        return HuaweiApiAvailability.getInstance().showErrorDialogFragment(activity, i10, i11, null);
+    public static boolean showErrorDialogFragment(int i7, Activity activity, int i10) {
+        return HuaweiApiAvailability.getInstance().showErrorDialogFragment(activity, i7, i10, null);
     }
 
-    public static void showErrorNotification(int i10, Context context) {
-        HuaweiApiAvailability.getInstance().showErrorNotification(context, i10);
+    public static void showErrorNotification(int i7, Context context) {
+        HuaweiApiAvailability.getInstance().showErrorNotification(context, i7);
     }
 
-    public static Dialog getErrorDialog(int i10, Activity activity, int i11, DialogInterface.OnCancelListener onCancelListener) {
-        return HuaweiApiAvailability.getInstance().getErrorDialog(activity, i10, i11, onCancelListener);
+    public static Dialog getErrorDialog(int i7, Activity activity, int i10, DialogInterface.OnCancelListener onCancelListener) {
+        return HuaweiApiAvailability.getInstance().getErrorDialog(activity, i7, i10, onCancelListener);
     }
 
-    public static boolean popupErrDlgFragment(int i10, Activity activity, Fragment fragment, int i11, DialogInterface.OnCancelListener onCancelListener) {
-        return HuaweiApiAvailability.getInstance().showErrorDialogFragment(activity, i10, fragment, i11, onCancelListener);
+    public static boolean popupErrDlgFragment(int i7, Activity activity, Fragment fragment, int i10, DialogInterface.OnCancelListener onCancelListener) {
+        return HuaweiApiAvailability.getInstance().showErrorDialogFragment(activity, i7, fragment, i10, onCancelListener);
     }
 
     public static int isHuaweiMobileServicesAvailable(Context context) {

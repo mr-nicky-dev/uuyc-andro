@@ -20,18 +20,18 @@ public final class Settings {
         Arrays.fill(this.values, 0);
     }
 
-    public int get(int i10) {
-        return this.values[i10];
+    public int get(int i7) {
+        return this.values[i7];
     }
 
     public boolean getEnablePush(boolean z) {
-        int i10;
+        int i7;
         if ((this.set & 4) != 0) {
-            i10 = this.values[2];
+            i7 = this.values[2];
         } else {
-            i10 = z ? 1 : 0;
+            i7 = z ? 1 : 0;
         }
-        return i10 == 1;
+        return i7 == 1;
     }
 
     public int getHeaderTableSize() {
@@ -45,36 +45,36 @@ public final class Settings {
         return (this.set & 128) != 0 ? this.values[7] : DEFAULT_INITIAL_WINDOW_SIZE;
     }
 
-    public int getMaxConcurrentStreams(int i10) {
-        return (this.set & 16) != 0 ? this.values[4] : i10;
+    public int getMaxConcurrentStreams(int i7) {
+        return (this.set & 16) != 0 ? this.values[4] : i7;
     }
 
-    public int getMaxFrameSize(int i10) {
-        return (this.set & 32) != 0 ? this.values[5] : i10;
+    public int getMaxFrameSize(int i7) {
+        return (this.set & 32) != 0 ? this.values[5] : i7;
     }
 
-    public int getMaxHeaderListSize(int i10) {
-        return (this.set & 64) != 0 ? this.values[6] : i10;
+    public int getMaxHeaderListSize(int i7) {
+        return (this.set & 64) != 0 ? this.values[6] : i7;
     }
 
-    public boolean isSet(int i10) {
-        return ((1 << i10) & this.set) != 0;
+    public boolean isSet(int i7) {
+        return ((1 << i7) & this.set) != 0;
     }
 
     public void merge(Settings settings) {
-        for (int i10 = 0; i10 < 10; i10++) {
-            if (settings.isSet(i10)) {
-                set(i10, settings.get(i10));
+        for (int i7 = 0; i7 < 10; i7++) {
+            if (settings.isSet(i7)) {
+                set(i7, settings.get(i7));
             }
         }
     }
 
-    public Settings set(int i10, int i11) {
-        if (i10 >= 0) {
+    public Settings set(int i7, int i10) {
+        if (i7 >= 0) {
             int[] iArr = this.values;
-            if (i10 < iArr.length) {
-                this.set = (1 << i10) | this.set;
-                iArr[i10] = i11;
+            if (i7 < iArr.length) {
+                this.set = (1 << i7) | this.set;
+                iArr[i7] = i10;
             }
         }
         return this;

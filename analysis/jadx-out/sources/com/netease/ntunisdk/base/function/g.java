@@ -13,120 +13,120 @@ import com.netease.ntunisdk.base.UniSdkUtils;
 import java.lang.ref.WeakReference;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static a f27935a;
+    private static a f27164a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a extends Handler {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private static final int f27936a;
+        private static final int f27165a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private static final int f27937b;
+        private static final int f27166b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private final WeakReference<Context> f27938c;
+        private final WeakReference<Context> f27167c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private final WeakReference<SdkBase> f27939d;
+        private final WeakReference<SdkBase> f27168d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private long f27940e;
+        private long f27169e;
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private long f27941f;
+        private long f27170f;
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        private long f27942g;
+        private long f27171g;
 
         /* JADX INFO: renamed from: h, reason: collision with root package name */
-        private long f27943h;
+        private long f27172h;
 
         /* JADX INFO: renamed from: i, reason: collision with root package name */
-        private boolean f27944i;
+        private boolean f27173i;
 
         static {
             int iAbs = Math.abs(1520147008) & 65535;
-            f27936a = iAbs;
-            f27937b = Math.abs(iAbs + 1) & 65535;
+            f27165a = iAbs;
+            f27166b = Math.abs(iAbs + 1) & 65535;
         }
 
         public a(Context context, SdkBase sdkBase) {
             super(Looper.getMainLooper());
-            this.f27944i = false;
-            this.f27938c = new WeakReference<>(context);
-            this.f27939d = new WeakReference<>(sdkBase);
+            this.f27173i = false;
+            this.f27167c = new WeakReference<>(context);
+            this.f27168d = new WeakReference<>(sdkBase);
         }
 
         public final void a() {
-            removeMessages(f27936a);
-            this.f27940e = 0L;
-            this.f27941f = 0L;
-            this.f27944i = false;
+            removeMessages(f27165a);
+            this.f27169e = 0L;
+            this.f27170f = 0L;
+            this.f27173i = false;
         }
 
         public final void b() {
             a();
             long jCurrentTimeMillis = System.currentTimeMillis();
-            this.f27942g = jCurrentTimeMillis;
-            this.f27943h = 300000L;
-            this.f27940e = jCurrentTimeMillis / 1000;
-            sendEmptyMessageDelayed(f27936a, 300000L);
-            this.f27944i = true;
+            this.f27171g = jCurrentTimeMillis;
+            this.f27172h = 300000L;
+            this.f27169e = jCurrentTimeMillis / 1000;
+            sendEmptyMessageDelayed(f27165a, 300000L);
+            this.f27173i = true;
         }
 
         public final void c() {
-            Message.obtain(this, f27937b, Long.valueOf(this.f27940e)).sendToTarget();
+            Message.obtain(this, f27166b, Long.valueOf(this.f27169e)).sendToTarget();
         }
 
         public final void d() {
-            if (this.f27944i && this.f27941f == 0 && this.f27940e > 0) {
+            if (this.f27173i && this.f27170f == 0 && this.f27169e > 0) {
                 long jCurrentTimeMillis = System.currentTimeMillis();
-                this.f27943h -= jCurrentTimeMillis - this.f27942g;
-                this.f27941f = jCurrentTimeMillis / 1000;
-                removeMessages(f27936a);
+                this.f27172h -= jCurrentTimeMillis - this.f27171g;
+                this.f27170f = jCurrentTimeMillis / 1000;
+                removeMessages(f27165a);
             }
         }
 
         public final void e() {
-            if (!this.f27944i || this.f27941f <= 0 || this.f27940e <= 0) {
+            if (!this.f27173i || this.f27170f <= 0 || this.f27169e <= 0) {
                 return;
             }
-            this.f27940e += (System.currentTimeMillis() / 1000) - this.f27941f;
-            this.f27941f = 0L;
-            sendEmptyMessageDelayed(f27936a, this.f27943h);
+            this.f27169e += (System.currentTimeMillis() / 1000) - this.f27170f;
+            this.f27170f = 0L;
+            sendEmptyMessageDelayed(f27165a, this.f27172h);
         }
 
         @Override // android.os.Handler
         public final void handleMessage(Message message) throws Throwable {
-            if (this.f27938c.get() == null || this.f27939d.get() == null) {
+            if (this.f27167c.get() == null || this.f27168d.get() == null) {
                 UniSdkUtils.e("LogoutHandler", "invalid record, invalid context or sdk instance");
                 return;
             }
-            int i10 = f27936a;
-            int i11 = message.what;
-            if (i10 == i11) {
-                if (0 == this.f27940e) {
+            int i7 = f27165a;
+            int i10 = message.what;
+            if (i7 == i10) {
+                if (0 == this.f27169e) {
                     UniSdkUtils.e("LogoutHandler", "invalid record, call PxLogInfo.registerLogoutLog");
                     return;
                 }
-                this.f27939d.get().dispatchDrpf(g.a(this.f27938c.get(), this.f27940e), "LogoutRole");
-                sendEmptyMessageDelayed(i10, 300000L);
-                this.f27942g = System.currentTimeMillis();
-                this.f27943h = 300000L;
+                this.f27168d.get().dispatchDrpf(g.a(this.f27167c.get(), this.f27169e), "LogoutRole");
+                sendEmptyMessageDelayed(i7, 300000L);
+                this.f27171g = System.currentTimeMillis();
+                this.f27172h = 300000L;
                 return;
             }
-            if (f27937b == i11) {
+            if (f27166b == i10) {
                 long jLongValue = ((Long) message.obj).longValue();
                 if (0 == jLongValue) {
                     UniSdkUtils.w("LogoutHandler", "invalid record, call PxLogInfo.registerLogoutLog");
                 } else {
-                    this.f27939d.get().dispatchDrpf(g.a(this.f27938c.get(), jLongValue), "LogoutRole");
+                    this.f27168d.get().dispatchDrpf(g.a(this.f27167c.get(), jLongValue), "LogoutRole");
                 }
             }
         }
@@ -148,24 +148,24 @@ public final class g {
     }
 
     public static void c() {
-        a aVar = f27935a;
+        a aVar = f27164a;
         if (aVar != null) {
             aVar.d();
         }
     }
 
     public static void d() {
-        a aVar = f27935a;
+        a aVar = f27164a;
         if (aVar != null) {
             aVar.e();
         }
     }
 
     public static void e() {
-        a aVar = f27935a;
+        a aVar = f27164a;
         if (aVar != null) {
             aVar.c();
-            f27935a.a();
+            f27164a.a();
         }
     }
 
@@ -257,9 +257,9 @@ public final class g {
     }
 
     public static void a(Context context, SdkBase sdkBase) {
-        if (f27935a == null) {
-            f27935a = new a(context, sdkBase);
+        if (f27164a == null) {
+            f27164a = new a(context, sdkBase);
         }
-        f27935a.b();
+        f27164a.b();
     }
 }

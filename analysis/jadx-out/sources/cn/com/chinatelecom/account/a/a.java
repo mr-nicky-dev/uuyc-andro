@@ -15,7 +15,7 @@ import java.net.URL;
 public class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f22645a = "a";
+    private static final String f21876a = "a";
 
     /* JADX WARN: Code duplicated, block: B:29:0x00a0 A[Catch: Exception -> 0x009c, PHI: r0 r6
       0x00a0: PHI (r0v4 java.lang.String) = (r0v0 java.lang.String), (r0v5 java.lang.String) binds: [B:36:0x00b3, B:28:0x009e] A[DONT_GENERATE, DONT_INLINE]

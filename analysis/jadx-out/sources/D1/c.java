@@ -2,26 +2,26 @@ package D1;
 
 import java.text.BreakIterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class c extends E.e {
+public final class c extends p000a.a {
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final BreakIterator f4125b;
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final BreakIterator f4488c;
 
     public c(CharSequence charSequence) {
         BreakIterator characterInstance = BreakIterator.getCharacterInstance();
         characterInstance.setText(charSequence.toString());
-        this.f4125b = characterInstance;
+        this.f4488c = characterInstance;
     }
 
-    @Override // E.e
-    public final int H(int i10) {
-        return this.f4125b.following(i10);
+    @Override // p000a.a
+    public final int H(int i7) {
+        return this.f4488c.following(i7);
     }
 
-    @Override // E.e
-    public final int I(int i10) {
-        return this.f4125b.preceding(i10);
+    @Override // p000a.a
+    public final int J(int i7) {
+        return this.f4488c.preceding(i7);
     }
 }

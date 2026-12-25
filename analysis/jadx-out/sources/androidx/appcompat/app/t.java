@@ -4,77 +4,76 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.PopupWindow;
 import java.util.WeakHashMap;
-import p306v2.Q;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class t extends E.e {
+public final class t extends Y4.b {
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f17662b;
+    /* JADX INFO: renamed from: h, reason: collision with root package name */
+    public final /* synthetic */ int f18202h;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ Object f17663c;
+    /* JADX INFO: renamed from: i, reason: collision with root package name */
+    public final /* synthetic */ Object f18203i;
 
-    public /* synthetic */ t(int i10, Object obj) {
-        this.f17662b = i10;
-        this.f17663c = obj;
+    public /* synthetic */ t(int i7, Object obj) {
+        this.f18202h = i7;
+        this.f18203i = obj;
     }
 
-    @Override // E.e, p306v2.V
-    public void c() {
-        int i10 = this.f17662b;
-        Object obj = this.f17663c;
-        switch (i10) {
+    @Override // Y4.b, p305v2.T
+    public void b() {
+        int i7 = this.f18202h;
+        Object obj = this.f18203i;
+        switch (i7) {
             case 0:
-                ((C) ((r) obj).f17659b).f17548v.setVisibility(0);
+                ((C) ((r) obj).f18199b).f18088v.setVisibility(0);
                 break;
             case 1:
                 C c10 = (C) obj;
-                c10.f17548v.setVisibility(0);
-                if (c10.f17548v.getParent() instanceof View) {
-                    View view = (View) c10.f17548v.getParent();
-                    WeakHashMap weakHashMap = Q.f47586a;
-                    p306v2.F.c(view);
+                c10.f18088v.setVisibility(0);
+                if (c10.f18088v.getParent() instanceof View) {
+                    View view = (View) c10.f18088v.getParent();
+                    WeakHashMap weakHashMap = p305v2.O.f47660a;
+                    p305v2.D.c(view);
                 }
                 break;
         }
     }
 
-    @Override // p306v2.V
-    public final void d() {
-        int i10 = this.f17662b;
-        Object obj = this.f17663c;
-        switch (i10) {
+    @Override // p305v2.T
+    public final void c() {
+        int i7 = this.f18202h;
+        Object obj = this.f18203i;
+        switch (i7) {
             case 0:
-                C c10 = (C) ((r) obj).f17659b;
-                c10.f17548v.setAlpha(1.0f);
-                c10.f17551y.d(null);
-                c10.f17551y = null;
+                C c10 = (C) ((r) obj).f18199b;
+                c10.f18088v.setAlpha(1.0f);
+                c10.f18091y.d(null);
+                c10.f18091y = null;
                 break;
             case 1:
                 C c11 = (C) obj;
-                c11.f17548v.setAlpha(1.0f);
-                c11.f17551y.d(null);
-                c11.f17551y = null;
+                c11.f18088v.setAlpha(1.0f);
+                c11.f18091y.d(null);
+                c11.f18091y = null;
                 break;
             default:
-                C c12 = (C) ((io.sentry.internal.debugmeta.c) obj).f38808b;
-                c12.f17548v.setVisibility(8);
-                PopupWindow popupWindow = c12.f17549w;
+                C c12 = (C) ((p037c5.a) obj).f21648b;
+                c12.f18088v.setVisibility(8);
+                PopupWindow popupWindow = c12.f18089w;
                 if (popupWindow != null) {
                     popupWindow.dismiss();
-                } else if (c12.f17548v.getParent() instanceof View) {
-                    View view = (View) c12.f17548v.getParent();
-                    WeakHashMap weakHashMap = Q.f47586a;
-                    p306v2.F.c(view);
+                } else if (c12.f18088v.getParent() instanceof View) {
+                    View view = (View) c12.f18088v.getParent();
+                    WeakHashMap weakHashMap = p305v2.O.f47660a;
+                    p305v2.D.c(view);
                 }
-                c12.f17548v.g();
-                c12.f17551y.d(null);
-                c12.f17551y = null;
-                ViewGroup viewGroup = c12.f17508A;
-                WeakHashMap weakHashMap2 = Q.f47586a;
-                p306v2.F.c(viewGroup);
+                c12.f18088v.g();
+                c12.f18091y.d(null);
+                c12.f18091y = null;
+                ViewGroup viewGroup = c12.f18047A;
+                WeakHashMap weakHashMap2 = p305v2.O.f47660a;
+                p305v2.D.c(viewGroup);
                 break;
         }
     }

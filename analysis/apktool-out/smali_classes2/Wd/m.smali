@@ -1,195 +1,339 @@
 .class public final synthetic LWd/m;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Landroidx/compose/foundation/layout/c;
 
-.field public final synthetic b:Lcom/remote/widget/dialog/MessageConfirmDialog;
+.field public final synthetic b:LB1/g;
+
+.field public final synthetic c:LB1/Z;
+
+.field public final synthetic d:F
+
+.field public final synthetic e:I
+
+.field public final synthetic f:LN1/m;
+
+.field public final synthetic g:Z
+
+.field public final synthetic h:LN1/c;
+
+.field public final synthetic i:LF1/i;
+
+.field public final synthetic j:LB1/X;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/remote/widget/dialog/MessageConfirmDialog;I)V
+.method public synthetic constructor <init>(Landroidx/compose/foundation/layout/c;LB1/g;LB1/Z;FILN1/m;ZLN1/c;LF1/i;LB1/X;)V
     .locals 0
 
     .line 1
-    iput p2, p0, LWd/m;->a:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, LWd/m;->b:Lcom/remote/widget/dialog/MessageConfirmDialog;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LWd/m;->a:Landroidx/compose/foundation/layout/c;
 
+    .line 5
     .line 6
+    iput-object p2, p0, LWd/m;->b:LB1/g;
+
     .line 7
     .line 8
+    iput-object p3, p0, LWd/m;->c:LB1/Z;
+
+    .line 9
+    .line 10
+    iput p4, p0, LWd/m;->d:F
+
+    .line 11
+    .line 12
+    iput p5, p0, LWd/m;->e:I
+
+    .line 13
+    .line 14
+    iput-object p6, p0, LWd/m;->f:LN1/m;
+
+    .line 15
+    .line 16
+    iput-boolean p7, p0, LWd/m;->g:Z
+
+    .line 17
+    .line 18
+    iput-object p8, p0, LWd/m;->h:LN1/c;
+
+    .line 19
+    .line 20
+    iput-object p9, p0, LWd/m;->i:LF1/i;
+
+    .line 21
+    .line 22
+    iput-object p10, p0, LWd/m;->j:LB1/X;
+
+    .line 23
+    .line 24
     return-void
 .end method
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 4
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 32
 
     .line 1
-    iget v0, p0, LWd/m;->a:I
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    sget-object v1, Lye/A;->a:Lye/A;
+    move-object/from16 v1, p1
 
     .line 4
     .line 5
-    const-string v2, "it"
+    check-cast v1, LN1/o;
 
     .line 6
     .line 7
-    iget-object v3, p0, LWd/m;->b:Lcom/remote/widget/dialog/MessageConfirmDialog;
+    iget-wide v2, v1, LN1/o;->a:J
 
     .line 8
     .line 9
-    check-cast p1, Landroid/view/View;
+    const/4 v4, 0x0
 
     .line 10
-    .line 11
-    packed-switch v0, :pswitch_data_0
+    invoke-static {v4}, LU3/f;->t(I)J
 
+    .line 11
     .line 12
     .line 13
+    move-result-wide v5
+
     .line 14
-    sget-object v0, Lcom/remote/widget/dialog/MessageConfirmDialog;->B:[LVe/e;
+    invoke-static {v2, v3, v5, v6}, LU3/f;->e(JJ)V
 
     .line 15
     .line 16
-    invoke-static {p1, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 17
+    invoke-static {v2, v3}, LN1/o;->c(J)F
+
     .line 18
     .line 19
-    invoke-virtual {v3}, Lcom/remote/widget/dialog/MessageConfirmDialog;->D()LVd/c;
-
     .line 20
+    move-result v2
+
     .line 21
+    invoke-static {v5, v6}, LN1/o;->c(J)F
+
     .line 22
-    move-result-object p1
-
     .line 23
-    iget-object p1, p1, LVd/c;->c:Landroid/widget/ImageView;
-
     .line 24
+    move-result v3
+
     .line 25
-    invoke-virtual {v3}, Lcom/remote/widget/dialog/MessageConfirmDialog;->D()LVd/c;
+    invoke-static {v2, v3}, Ljava/lang/Float;->compare(FF)I
 
     .line 26
     .line 27
     .line 28
-    move-result-object v0
+    move-result v2
 
     .line 29
-    iget-object v0, v0, LVd/c;->c:Landroid/widget/ImageView;
+    if-gtz v2, :cond_0
 
     .line 30
     .line 31
-    invoke-virtual {v0}, Landroid/view/View;->isSelected()Z
+    goto :goto_0
 
     .line 32
+    :cond_0
+    iget-wide v8, v1, LN1/o;->a:J
+
     .line 33
     .line 34
-    move-result v0
+    invoke-static {v8, v9}, LU3/f;->d(J)V
 
     .line 35
-    xor-int/lit8 v0, v0, 0x1
-
     .line 36
     .line 37
-    invoke-virtual {p1, v0}, Landroid/widget/ImageView;->setSelected(Z)V
+    const-wide v1, 0xff00000000L
 
     .line 38
     .line 39
     .line 40
-    invoke-virtual {v3}, Lcom/remote/widget/dialog/MessageConfirmDialog;->D()LVd/c;
-
     .line 41
     .line 42
+    and-long/2addr v1, v8
+
     .line 43
-    move-result-object p1
+    invoke-static {v8, v9}, LN1/o;->c(J)F
 
     .line 44
-    iget-object p1, p1, LVd/c;->c:Landroid/widget/ImageView;
-
     .line 45
     .line 46
-    invoke-virtual {p1}, Landroid/view/View;->isSelected()Z
+    move-result v3
 
     .line 47
+    iget v4, v0, LWd/m;->d:F
+
     .line 48
     .line 49
-    move-result p1
+    mul-float/2addr v3, v4
 
     .line 50
-    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-static {v3, v1, v2}, LU3/f;->N(FJ)J
 
     .line 51
     .line 52
     .line 53
-    move-result-object p1
+    move-result-wide v17
 
     .line 54
-    iput-object p1, v3, Lcom/remote/widget/dialog/MessageConfirmDialog;->z:Ljava/lang/Boolean;
+    const/16 v19, 0x0
 
     .line 55
     .line 56
-    return-object v1
+    const v20, 0xfdfffd
 
     .line 57
-    :pswitch_0
-    sget-object v0, Lcom/remote/widget/dialog/MessageConfirmDialog;->B:[LVe/e;
-
     .line 58
     .line 59
-    invoke-static {p1, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-object v5, v0, LWd/m;->c:LB1/Z;
 
     .line 60
     .line 61
-    .line 62
-    iget-object p1, v3, Lcom/remote/widget/dialog/MessageConfirmDialog;->A:LNe/d;
+    const-wide/16 v6, 0x0
 
+    .line 62
     .line 63
+    const/4 v10, 0x0
+
     .line 64
-    if-eqz p1, :cond_0
+    const/4 v11, 0x0
 
     .line 65
+    const/4 v12, 0x0
+
     .line 66
-    invoke-interface {p1, v3}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    const-wide/16 v13, 0x0
 
     .line 67
     .line 68
+    const/4 v15, 0x0
+
     .line 69
-    goto :goto_0
+    const/16 v16, 0x0
 
     .line 70
-    :cond_0
-    invoke-virtual {v3}, Landroidx/fragment/app/DialogFragment;->k()V
-
     .line 71
+    invoke-static/range {v5 .. v20}, LB1/Z;->a(LB1/Z;JJLF1/t;LF1/p;LF1/j;JLM1/l;IJLM1/i;I)LB1/Z;
+
     .line 72
     .line 73
-    :goto_0
-    return-object v1
-
     .line 74
-    nop
+    move-result-object v23
 
     .line 75
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    iget-object v1, v0, LWd/m;->a:Landroidx/compose/foundation/layout/c;
+
+    .line 76
+    .line 77
+    iget-wide v1, v1, Landroidx/compose/foundation/layout/c;->b:J
+
+    .line 78
+    .line 79
+    const/16 v31, 0x420
+
+    .line 80
+    .line 81
+    iget-object v3, v0, LWd/m;->j:LB1/X;
+
+    .line 82
+    .line 83
+    iget-object v4, v0, LWd/m;->b:LB1/g;
+
+    .line 84
+    .line 85
+    iget-boolean v5, v0, LWd/m;->g:Z
+
+    .line 86
+    .line 87
+    iget v6, v0, LWd/m;->e:I
+
+    .line 88
+    .line 89
+    iget-object v7, v0, LWd/m;->f:LN1/m;
+
+    .line 90
+    .line 91
+    iget-object v8, v0, LWd/m;->h:LN1/c;
+
+    .line 92
+    .line 93
+    iget-object v9, v0, LWd/m;->i:LF1/i;
+
+    .line 94
+    .line 95
+    move-wide/from16 v26, v1
+
+    .line 96
+    .line 97
+    move-object/from16 v21, v3
+
+    .line 98
+    .line 99
+    move-object/from16 v22, v4
+
+    .line 100
+    .line 101
+    move/from16 v24, v5
+
+    .line 102
+    .line 103
+    move/from16 v25, v6
+
+    .line 104
+    .line 105
+    move-object/from16 v28, v7
+
+    .line 106
+    .line 107
+    move-object/from16 v29, v8
+
+    .line 108
+    .line 109
+    move-object/from16 v30, v9
+
+    .line 110
+    .line 111
+    invoke-static/range {v21 .. v31}, LB1/X;->b(LB1/X;LB1/g;LB1/Z;ZIJLN1/m;LN1/c;LF1/i;I)LB1/V;
+
+    .line 112
+    .line 113
+    .line 114
+    move-result-object v1
+
+    .line 115
+    invoke-virtual {v1}, LB1/V;->d()Z
+
+    .line 116
+    .line 117
+    .line 118
+    move-result v4
+
+    .line 119
+    :goto_0
+    invoke-static {v4}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 120
+    .line 121
+    .line 122
+    move-result-object v1
+
+    .line 123
+    return-object v1
 .end method

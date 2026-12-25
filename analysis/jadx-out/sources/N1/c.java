@@ -2,29 +2,29 @@ package N1;
 
 import com.huawei.hms.framework.common.NetworkUtil;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface c {
     default float B0(long j) {
         if (!p.a(o.b(j), 4294967296L)) {
             i.b("Only Sp can convert to Px");
         }
-        return g0(x(j));
+        return g0(z(j));
     }
 
-    default long L(int i10) {
-        return m(T(i10));
+    default long N(int i7) {
+        return o(V(i7));
     }
 
-    default long N(float f10) {
-        return m(W(f10));
+    default long P(float f10) {
+        return o(Y(f10));
     }
 
-    default float T(int i10) {
-        return i10 / getDensity();
+    default float V(int i7) {
+        return i7 / getDensity();
     }
 
-    default float W(float f10) {
+    default float Y(float f10) {
         return f10 / getDensity();
     }
 
@@ -36,22 +36,22 @@ public interface c {
 
     float getDensity();
 
-    default long m(float f10) {
-        float[] fArr = O1.b.f10164a;
-        if (c0() < 1.03f) {
-            return p322w7.c.H(f10 / c0(), 4294967296L);
-        }
-        O1.a aVarA = O1.b.a(c0());
-        return p322w7.c.H(aVarA != null ? aVarA.a(f10) : f10 / c0(), 4294967296L);
-    }
-
     default int m0(long j) {
         return Math.round(B0(j));
     }
 
-    default long n(long j) {
+    default long o(float f10) {
+        float[] fArr = O1.b.f10246a;
+        if (c0() < 1.03f) {
+            return U3.f.N(f10 / c0(), 4294967296L);
+        }
+        O1.a aVarA = O1.b.a(c0());
+        return U3.f.N(aVarA != null ? aVarA.a(f10) : f10 / c0(), 4294967296L);
+    }
+
+    default long p(long j) {
         if (j != 9205357640488583168L) {
-            return p179m5.e.g(W(Float.intBitsToFloat((int) (j >> 32))), W(Float.intBitsToFloat((int) (j & 4294967295L))));
+            return O4.c.b(Y(Float.intBitsToFloat((int) (j >> 32))), Y(Float.intBitsToFloat((int) (j & 4294967295L))));
         }
         return 9205357640488583168L;
     }
@@ -69,13 +69,13 @@ public interface c {
         return (((long) Float.floatToRawIntBits(g0(h.a(j)))) & 4294967295L) | (Float.floatToRawIntBits(fG0) << 32);
     }
 
-    default float x(long j) {
+    default float z(long j) {
         float fC;
         float fC0;
         if (!p.a(o.b(j), 4294967296L)) {
             i.b("Only Sp can convert to Px");
         }
-        float[] fArr = O1.b.f10164a;
+        float[] fArr = O1.b.f10246a;
         if (c0() >= 1.03f) {
             O1.a aVarA = O1.b.a(c0());
             fC = o.c(j);

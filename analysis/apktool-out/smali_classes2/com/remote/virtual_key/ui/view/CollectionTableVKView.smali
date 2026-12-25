@@ -1,9 +1,9 @@
 .class public final Lcom/remote/virtual_key/ui/view/CollectionTableVKView;
 .super Lcom/remote/virtual_key/ui/view/VKWidget;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lvd/i;
+.implements Lxd/j;
 
 
 # static fields
@@ -19,7 +19,7 @@
 
 .field public final H:Ljava/util/ArrayList;
 
-.field public I:[LBd/o;
+.field public I:[LDd/o;
 
 .field public J:I
 
@@ -43,17 +43,17 @@
 
 .field public final S:Landroid/widget/ImageView;
 
-.field public T:Lsd/j;
+.field public T:Lud/j;
 
-.field public U:LNe/f;
+.field public U:LPe/f;
 
-.field public V:LNe/d;
+.field public V:LPe/d;
 
-.field public final W:Lye/p;
+.field public final W:LAe/q;
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lic/f;ILandroid/widget/FrameLayout;I)V
+.method public constructor <init>(Landroid/content/Context;Lkc/f;ILandroid/widget/FrameLayout;I)V
     .locals 7
 
     .line 1
@@ -132,7 +132,7 @@
 
     .line 29
     .line 30
-    invoke-static {p2, v4}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v4}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 31
     .line 32
@@ -153,7 +153,7 @@
     const/4 p1, 0x5
 
     .line 41
-    invoke-static {p1}, Lm5/e;->E(I)I
+    invoke-static {p1}, LD5/a;->D(I)I
 
     .line 42
     .line 43
@@ -230,19 +230,19 @@
 
     .line 77
     .line 78
-    new-instance v4, Lvd/b;
+    new-instance v4, Lxd/b;
 
     .line 79
     .line 80
     const/4 v5, 0x0
 
     .line 81
-    invoke-direct {v4, p0, v5}, Lvd/b;-><init>(Lcom/remote/virtual_key/ui/view/CollectionTableVKView;I)V
+    invoke-direct {v4, p0, v5}, Lxd/b;-><init>(Lcom/remote/virtual_key/ui/view/CollectionTableVKView;I)V
 
     .line 82
     .line 83
     .line 84
-    invoke-static {v4}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v4}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 85
     .line 86
@@ -250,7 +250,7 @@
     move-result-object v4
 
     .line 88
-    iput-object v4, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->W:Lye/p;
+    iput-object v4, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->W:LAe/q;
 
     .line 89
     .line 90
@@ -317,12 +317,12 @@
 
     .line 122
     .line 123
-    invoke-static {v5, v6}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v6}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 124
     .line 125
     .line 126
-    invoke-direct {v0, v5, p2, p5}, Lcom/remote/virtual_key/ui/view/CollectionTableView;-><init>(Landroid/content/Context;Lic/f;Z)V
+    invoke-direct {v0, v5, p2, p5}, Lcom/remote/virtual_key/ui/view/CollectionTableView;-><init>(Landroid/content/Context;Lkc/f;Z)V
 
     .line 127
     .line 128
@@ -331,510 +331,515 @@
 
     .line 130
     .line 131
-    new-instance p2, Lvd/b;
+    new-instance p2, Lxd/b;
 
     .line 132
     .line 133
     const/4 p5, 0x1
 
     .line 134
-    invoke-direct {p2, p0, p5}, Lvd/b;-><init>(Lcom/remote/virtual_key/ui/view/CollectionTableVKView;I)V
+    invoke-direct {p2, p0, p5}, Lxd/b;-><init>(Lcom/remote/virtual_key/ui/view/CollectionTableVKView;I)V
 
     .line 135
     .line 136
     .line 137
-    invoke-virtual {v0, p2}, Lcom/remote/virtual_key/ui/view/CollectionTableView;->setSelectedSlotChecker(LNe/a;)V
+    invoke-virtual {v0, p2}, Lcom/remote/virtual_key/ui/view/CollectionTableView;->setSelectedSlotChecker(LPe/a;)V
 
     .line 138
     .line 139
     .line 140
-    new-instance p2, Lvd/b;
+    new-instance p2, Lxd/b;
 
     .line 141
     .line 142
     const/4 p5, 0x2
 
     .line 143
-    invoke-direct {p2, p0, p5}, Lvd/b;-><init>(Lcom/remote/virtual_key/ui/view/CollectionTableVKView;I)V
+    invoke-direct {p2, p0, p5}, Lxd/b;-><init>(Lcom/remote/virtual_key/ui/view/CollectionTableVKView;I)V
 
     .line 144
     .line 145
     .line 146
-    invoke-virtual {v0, p2}, Lcom/remote/virtual_key/ui/view/CollectionTableView;->setSelectedLockChecker(LNe/a;)V
+    invoke-virtual {v0, p2}, Lcom/remote/virtual_key/ui/view/CollectionTableView;->setSelectedLockChecker(LPe/a;)V
 
     .line 147
     .line 148
     .line 149
-    new-instance p2, Lt4/i;
+    new-instance p2, Lt9/d2;
 
     .line 150
     .line 151
-    const/4 p5, 0x5
+    const/16 p5, 0xf
 
     .line 152
-    invoke-direct {p2, p5, p0}, Lt4/i;-><init>(ILjava/lang/Object;)V
-
     .line 153
+    invoke-direct {p2, p5, p0}, Lt9/d2;-><init>(ILjava/lang/Object;)V
+
     .line 154
     .line 155
-    invoke-virtual {v0, p2}, Lcom/remote/virtual_key/ui/view/CollectionTableView;->setTouchIntercept(LNe/d;)V
-
     .line 156
+    invoke-virtual {v0, p2}, Lcom/remote/virtual_key/ui/view/CollectionTableView;->setTouchIntercept(LPe/d;)V
+
     .line 157
     .line 158
-    new-instance p2, Lsd/n;
-
     .line 159
-    .line 160
-    invoke-direct {p2, p0, v0}, Lsd/n;-><init>(Lcom/remote/virtual_key/ui/view/CollectionTableVKView;Lcom/remote/virtual_key/ui/view/CollectionTableView;)V
+    new-instance p2, Lud/o;
 
+    .line 160
     .line 161
+    const/16 p5, 0xe
+
     .line 162
     .line 163
-    invoke-virtual {v0, p2}, Lcom/remote/virtual_key/ui/view/CollectionTableView;->setSlotSelectedCallback(LNe/f;)V
+    invoke-direct {p2, p5, p0, v0}, Lud/o;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 164
     .line 165
     .line 166
-    if-eqz p4, :cond_5
+    invoke-virtual {v0, p2}, Lcom/remote/virtual_key/ui/view/CollectionTableView;->setSlotSelectedCallback(LPe/f;)V
 
     .line 167
     .line 168
-    invoke-virtual {p4, v0, v4, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;II)V
-
     .line 169
+    if-eqz p4, :cond_5
+
     .line 170
     .line 171
-    :cond_5
-    new-instance p2, LI3/i;
+    invoke-virtual {p4, v0, v4, v4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;II)V
 
     .line 172
     .line 173
-    const/4 p4, 0x3
-
     .line 174
-    invoke-direct {p2, p4, p0, v0}, LI3/i;-><init>(ILandroid/view/View;Ljava/lang/Object;)V
+    :cond_5
+    new-instance p2, LI3/i;
 
     .line 175
     .line 176
+    const/4 p4, 0x3
+
     .line 177
-    invoke-virtual {p0, p2}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
+    invoke-direct {p2, p4, p0, v0}, LI3/i;-><init>(ILandroid/view/View;Ljava/lang/Object;)V
 
     .line 178
     .line 179
     .line 180
-    :cond_6
-    const/16 p2, 0x11
+    invoke-virtual {p0, p2}, Landroid/view/View;->addOnAttachStateChangeListener(Landroid/view/View$OnAttachStateChangeListener;)V
 
     .line 181
     .line 182
+    .line 183
+    :cond_6
+    const/16 p2, 0x11
+
+    .line 184
+    .line 185
     if-eq p3, v3, :cond_7
 
-    .line 183
-    .line 184
+    .line 186
+    .line 187
     new-instance p4, Landroid/view/View;
 
-    .line 185
-    .line 186
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
-    .line 187
     .line 188
     .line 189
-    move-result-object p5
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 190
-    invoke-direct {p4, p5}, Landroid/view/View;-><init>(Landroid/content/Context;)V
-
     .line 191
     .line 192
+    move-result-object p5
+
     .line 193
-    new-instance p5, Landroid/graphics/drawable/ShapeDrawable;
+    invoke-direct {p4, p5}, Landroid/view/View;-><init>(Landroid/content/Context;)V
 
     .line 194
     .line 195
-    invoke-direct {p5}, Landroid/graphics/drawable/ShapeDrawable;-><init>()V
-
     .line 196
+    new-instance p5, Landroid/graphics/drawable/ShapeDrawable;
+
     .line 197
     .line 198
-    new-instance v0, Landroid/graphics/drawable/shapes/OvalShape;
+    invoke-direct {p5}, Landroid/graphics/drawable/ShapeDrawable;-><init>()V
 
     .line 199
     .line 200
-    invoke-direct {v0}, Landroid/graphics/drawable/shapes/OvalShape;-><init>()V
-
     .line 201
+    new-instance v0, Landroid/graphics/drawable/shapes/OvalShape;
+
     .line 202
     .line 203
-    invoke-virtual {p5, v0}, Landroid/graphics/drawable/ShapeDrawable;->setShape(Landroid/graphics/drawable/shapes/Shape;)V
+    invoke-direct {v0}, Landroid/graphics/drawable/shapes/OvalShape;-><init>()V
 
     .line 204
     .line 205
     .line 206
-    invoke-virtual {p5}, Landroid/graphics/drawable/ShapeDrawable;->getPaint()Landroid/graphics/Paint;
+    invoke-virtual {p5, v0}, Landroid/graphics/drawable/ShapeDrawable;->setShape(Landroid/graphics/drawable/shapes/Shape;)V
 
     .line 207
     .line 208
     .line 209
-    move-result-object v0
+    invoke-virtual {p5}, Landroid/graphics/drawable/ShapeDrawable;->getPaint()Landroid/graphics/Paint;
 
     .line 210
-    invoke-virtual {v0, v3}, Landroid/graphics/Paint;->setAntiAlias(Z)V
-
     .line 211
     .line 212
+    move-result-object v0
+
     .line 213
-    invoke-virtual {p5}, Landroid/graphics/drawable/ShapeDrawable;->getPaint()Landroid/graphics/Paint;
+    invoke-virtual {v0, v3}, Landroid/graphics/Paint;->setAntiAlias(Z)V
 
     .line 214
     .line 215
     .line 216
-    move-result-object v0
+    invoke-virtual {p5}, Landroid/graphics/drawable/ShapeDrawable;->getPaint()Landroid/graphics/Paint;
 
     .line 217
-    const/high16 v5, 0x7f060000
-
     .line 218
     .line 219
-    invoke-static {v5}, Lm5/e;->O(I)I
+    move-result-object v0
 
     .line 220
+    const/high16 v5, 0x7f060000
+
     .line 221
     .line 222
-    move-result v5
+    invoke-static {v5}, LD5/a;->V(I)I
 
     .line 223
-    invoke-virtual {v0, v5}, Landroid/graphics/Paint;->setColor(I)V
-
     .line 224
     .line 225
+    move-result v5
+
     .line 226
-    invoke-virtual {p4, p5}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
+    invoke-virtual {v0, v5}, Landroid/graphics/Paint;->setColor(I)V
 
     .line 227
     .line 228
     .line 229
-    iput-object p4, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->P:Landroid/view/View;
+    invoke-virtual {p4, p5}, Landroid/view/View;->setBackground(Landroid/graphics/drawable/Drawable;)V
 
     .line 230
     .line 231
+    .line 232
+    iput-object p4, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->P:Landroid/view/View;
+
+    .line 233
+    .line 234
     new-instance p5, Landroid/widget/FrameLayout$LayoutParams;
 
-    .line 232
-    .line 233
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/VKWidget;->getCurrentSize()I
-
-    .line 234
     .line 235
     .line 236
-    move-result v0
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/VKWidget;->getCurrentSize()I
 
     .line 237
-    mul-int/lit8 p1, p1, 0x2
-
     .line 238
     .line 239
-    sub-int/2addr v0, p1
+    move-result v0
 
     .line 240
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/VKWidget;->getCurrentSize()I
+    mul-int/lit8 p1, p1, 0x2
 
     .line 241
     .line 242
+    sub-int/2addr v0, p1
+
     .line 243
-    move-result v5
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/VKWidget;->getCurrentSize()I
 
     .line 244
+    .line 245
+    .line 246
+    move-result v5
+
+    .line 247
     sub-int/2addr v5, p1
 
-    .line 245
-    invoke-direct {p5, v0, v5}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
-
-    .line 246
-    .line 247
     .line 248
-    iput p2, p5, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+    invoke-direct {p5, v0, v5}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
     .line 249
     .line 250
-    invoke-virtual {p0, p4, p5}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
     .line 251
+    iput p2, p5, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+
     .line 252
     .line 253
-    iget-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->P:Landroid/view/View;
+    invoke-virtual {p0, p4, p5}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 254
     .line 255
+    .line 256
+    iget-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->P:Landroid/view/View;
+
+    .line 257
+    .line 258
     if-eqz p1, :cond_7
 
-    .line 256
-    .line 257
-    invoke-static {p1}, Lba/n;->p(Landroid/view/View;)V
-
-    .line 258
     .line 259
     .line 260
-    :cond_7
-    new-instance p1, Landroidx/constraintlayout/widget/ConstraintLayout;
+    invoke-static {p1}, Lda/o;->p(Landroid/view/View;)V
 
     .line 261
     .line 262
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
     .line 263
+    :cond_7
+    new-instance p1, Landroidx/constraintlayout/widget/ConstraintLayout;
+
     .line 264
     .line 265
-    move-result-object p4
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 266
-    invoke-direct {p1, p4}, Landroidx/constraintlayout/widget/ConstraintLayout;-><init>(Landroid/content/Context;)V
-
     .line 267
     .line 268
+    move-result-object p4
+
     .line 269
-    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->O:Landroidx/constraintlayout/widget/ConstraintLayout;
+    invoke-direct {p1, p4}, Landroidx/constraintlayout/widget/ConstraintLayout;-><init>(Landroid/content/Context;)V
 
     .line 270
     .line 271
+    .line 272
+    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->O:Landroidx/constraintlayout/widget/ConstraintLayout;
+
+    .line 273
+    .line 274
     new-instance p4, Landroid/widget/FrameLayout$LayoutParams;
 
-    .line 272
-    .line 273
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/VKWidget;->getCurrentSize()I
-
-    .line 274
     .line 275
     .line 276
-    move-result p5
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/VKWidget;->getCurrentSize()I
 
     .line 277
+    .line 278
+    .line 279
+    move-result p5
+
+    .line 280
     int-to-float p5, p5
 
-    .line 278
+    .line 281
     const v0, 0x3f333333    # 0.7f
 
-    .line 279
-    .line 280
-    .line 281
+    .line 282
+    .line 283
+    .line 284
     mul-float/2addr p5, v0
 
-    .line 282
+    .line 285
     float-to-int p5, p5
 
-    .line 283
-    invoke-direct {p4, p5, v4}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
-
-    .line 284
-    .line 285
     .line 286
-    iput p2, p4, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+    invoke-direct {p4, p5, v4}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
     .line 287
     .line 288
-    invoke-virtual {p0, p1, p4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
     .line 289
+    iput p2, p4, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+
     .line 290
     .line 291
-    new-instance p1, Landroid/widget/ImageView;
+    invoke-virtual {p0, p1, p4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 292
     .line 293
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
     .line 294
+    new-instance p1, Landroid/widget/ImageView;
+
     .line 295
     .line 296
-    move-result-object p4
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 297
-    invoke-direct {p1, p4}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
-
     .line 298
     .line 299
+    move-result-object p4
+
     .line 300
-    sget-object p4, Landroid/widget/ImageView$ScaleType;->FIT_XY:Landroid/widget/ImageView$ScaleType;
+    invoke-direct {p1, p4}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
 
     .line 301
     .line 302
-    invoke-virtual {p1, p4}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
-
     .line 303
+    sget-object p4, Landroid/widget/ImageView$ScaleType;->FIT_XY:Landroid/widget/ImageView$ScaleType;
+
     .line 304
     .line 305
-    const p5, 0x7f0801a9
+    invoke-virtual {p1, p4}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
 
     .line 306
     .line 307
     .line 308
-    invoke-virtual {p1, p5}, Landroid/widget/ImageView;->setImageResource(I)V
+    const p5, 0x7f0801a9
 
     .line 309
     .line 310
     .line 311
-    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->R:Landroid/widget/ImageView;
+    invoke-virtual {p1, p5}, Landroid/widget/ImageView;->setImageResource(I)V
 
     .line 312
     .line 313
+    .line 314
+    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->R:Landroid/widget/ImageView;
+
+    .line 315
+    .line 316
     iget-object p5, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->O:Landroidx/constraintlayout/widget/ConstraintLayout;
 
-    .line 314
-    .line 315
+    .line 317
+    .line 318
     if-eqz p5, :cond_9
 
-    .line 316
-    .line 317
+    .line 319
+    .line 320
     new-instance v0, Lf2/c;
 
-    .line 318
-    .line 319
-    invoke-direct {p0}, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->getCurrentTitleIconSize()I
-
-    .line 320
     .line 321
     .line 322
-    move-result v2
-
-    .line 323
     invoke-direct {p0}, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->getCurrentTitleIconSize()I
 
+    .line 323
     .line 324
     .line 325
+    move-result v2
+
     .line 326
-    move-result v4
+    invoke-direct {p0}, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->getCurrentTitleIconSize()I
 
     .line 327
-    invoke-direct {v0, v2, v4}, Lf2/c;-><init>(II)V
-
     .line 328
     .line 329
+    move-result v4
+
     .line 330
-    iput v1, v0, Lf2/c;->t:I
+    invoke-direct {v0, v2, v4}, Lf2/c;-><init>(II)V
 
     .line 331
     .line 332
+    .line 333
+    iput v1, v0, Lf2/c;->t:I
+
+    .line 334
+    .line 335
     iput v1, v0, Lf2/c;->v:I
 
-    .line 333
-    .line 334
+    .line 336
+    .line 337
     iput v1, v0, Lf2/c;->i:I
 
-    .line 335
-    .line 336
+    .line 338
+    .line 339
     iput v1, v0, Lf2/c;->l:I
 
-    .line 337
-    .line 338
-    invoke-virtual {p5, p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 339
     .line 340
     .line 341
-    new-instance p1, Landroid/widget/ImageView;
+    invoke-virtual {p5, p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 342
     .line 343
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
-
     .line 344
+    new-instance p1, Landroid/widget/ImageView;
+
     .line 345
     .line 346
-    move-result-object p5
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     .line 347
-    invoke-direct {p1, p5}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
-
     .line 348
     .line 349
+    move-result-object p5
+
     .line 350
-    invoke-virtual {p1, p4}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
+    invoke-direct {p1, p5}, Landroid/widget/ImageView;-><init>(Landroid/content/Context;)V
 
     .line 351
     .line 352
     .line 353
-    const p4, 0x7f080324
+    invoke-virtual {p1, p4}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
 
     .line 354
     .line 355
     .line 356
-    invoke-virtual {p1, p4}, Landroid/widget/ImageView;->setImageResource(I)V
+    const p4, 0x7f080324
 
     .line 357
     .line 358
     .line 359
-    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->S:Landroid/widget/ImageView;
+    invoke-virtual {p1, p4}, Landroid/widget/ImageView;->setImageResource(I)V
 
     .line 360
     .line 361
+    .line 362
+    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->S:Landroid/widget/ImageView;
+
+    .line 363
+    .line 364
     new-instance p4, Landroid/widget/FrameLayout$LayoutParams;
 
-    .line 362
-    .line 363
-    invoke-direct {p0}, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->getCurrentCloseIconSize()I
-
-    .line 364
     .line 365
     .line 366
-    move-result p5
-
-    .line 367
     invoke-direct {p0}, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->getCurrentCloseIconSize()I
 
+    .line 367
     .line 368
     .line 369
+    move-result p5
+
     .line 370
-    move-result v0
+    invoke-direct {p0}, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->getCurrentCloseIconSize()I
 
     .line 371
-    invoke-direct {p4, p5, v0}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
-
     .line 372
     .line 373
+    move-result v0
+
     .line 374
-    iput p2, p4, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+    invoke-direct {p4, p5, v0}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
 
     .line 375
     .line 376
-    invoke-virtual {p0, p1, p4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
-
     .line 377
+    iput p2, p4, Landroid/widget/FrameLayout$LayoutParams;->gravity:I
+
     .line 378
     .line 379
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->y()V
+    invoke-virtual {p0, p1, p4}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 380
     .line 381
     .line 382
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->x()V
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->y()V
 
     .line 383
     .line 384
     .line 385
-    if-ne p3, v3, :cond_8
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->x()V
 
     .line 386
     .line 387
-    invoke-static {p0}, Lba/n;->p(Landroid/view/View;)V
-
     .line 388
+    if-ne p3, v3, :cond_8
+
     .line 389
     .line 390
+    invoke-static {p0}, Lda/o;->p(Landroid/view/View;)V
+
+    .line 391
+    .line 392
+    .line 393
     :cond_8
     return-void
 
-    .line 391
+    .line 394
     :cond_9
     const-string p1, "titleContainer"
 
-    .line 392
-    .line 393
-    invoke-static {p1}, LOe/k;->k(Ljava/lang/String;)V
-
-    .line 394
     .line 395
     .line 396
+    invoke-static {p1}, LQe/k;->k(Ljava/lang/String;)V
+
+    .line 397
+    .line 398
+    .line 399
     throw v2
 .end method
 
@@ -973,11 +978,11 @@
 
 
 # virtual methods
-.method public final a([LBd/o;I)V
+.method public final a([LDd/o;I)V
     .locals 3
 
     .line 1
-    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->I:[LBd/o;
+    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->I:[LDd/o;
 
     .line 2
     .line 3
@@ -1005,11 +1010,11 @@
 
     .line 13
     .line 14
-    new-instance v2, Lvd/e;
+    new-instance v2, Lxd/e;
 
     .line 15
     .line 16
-    invoke-direct {v2, v0, p1}, Lvd/e;-><init>(Lcom/remote/virtual_key/ui/view/CollectionTableView;[LBd/o;)V
+    invoke-direct {v2, v0, p1}, Lxd/e;-><init>(Lcom/remote/virtual_key/ui/view/CollectionTableView;[LDd/o;)V
 
     .line 17
     .line 18
@@ -1079,7 +1084,7 @@
     .line 47
     .line 48
     .line 49
-    iget-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->T:Lsd/j;
+    iget-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->T:Lud/j;
 
     .line 50
     .line 51
@@ -1087,13 +1092,13 @@
 
     .line 52
     .line 53
-    invoke-virtual {p1}, Lsd/j;->e()V
+    invoke-virtual {p1}, Lud/j;->b()V
 
     .line 54
     .line 55
     .line 56
     :cond_3
-    new-instance p1, LB9/S0;
+    new-instance p1, LC9/K0;
 
     .line 57
     .line 58
@@ -1101,7 +1106,7 @@
 
     .line 59
     .line 60
-    invoke-direct {p1, p2, p0}, LB9/S0;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, p2, p0}, LC9/K0;-><init>(ILjava/lang/Object;)V
 
     .line 61
     .line 62
@@ -1149,7 +1154,7 @@
     .end annotation
 
     .line 1
-    invoke-static {p0}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {p0}, Lje/c;->M(Ljava/lang/Object;)Ljava/util/List;
 
     .line 2
     .line 3
@@ -1165,7 +1170,7 @@
 
     .line 8
     .line 9
-    invoke-static {v1}, LD5/a;->O(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v1}, Lje/c;->O(Ljava/lang/Object;)Ljava/util/List;
 
     .line 10
     .line 11
@@ -1177,7 +1182,7 @@
 
     .line 14
     .line 15
-    invoke-static {v1, v0}, Lze/l;->C0(Ljava/lang/Iterable;Ljava/util/Collection;)Ljava/util/ArrayList;
+    invoke-static {v1, v0}, LBe/m;->L0(Ljava/lang/Iterable;Ljava/util/Collection;)Ljava/util/ArrayList;
 
     .line 16
     .line 17
@@ -1210,15 +1215,15 @@
     return v0
 .end method
 
-.method public getOpacityAdapter()Lvd/n;
+.method public getOpacityAdapter()Lxd/o;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->W:Lye/p;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->W:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -1226,7 +1231,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Lvd/n;
+    check-cast v0, Lxd/o;
 
     .line 8
     .line 9
@@ -1286,7 +1291,7 @@
 
     .line 13
     .line 14
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 15
     .line 16
@@ -1451,7 +1456,7 @@
 
     .line 92
     .line 93
-    invoke-static {v0}, Lba/n;->p(Landroid/view/View;)V
+    invoke-static {v0}, Lda/o;->p(Landroid/view/View;)V
 
     .line 94
     .line 95
@@ -1583,7 +1588,7 @@
 
     .line 157
     .line 158
-    invoke-static {p1}, Lba/n;->A(Landroid/view/View;)V
+    invoke-static {p1}, Lda/o;->A(Landroid/view/View;)V
 
     .line 159
     .line 160
@@ -1663,7 +1668,7 @@
     .line 18
     .line 19
     .line 20
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->getOpacityAdapter()Lvd/n;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->getOpacityAdapter()Lxd/o;
 
     .line 21
     .line 22
@@ -1671,12 +1676,12 @@
     move-result-object v0
 
     .line 24
-    invoke-virtual {v0}, Lvd/n;->a()V
+    invoke-virtual {v0}, Lxd/o;->a()V
 
     .line 25
     .line 26
     .line 27
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->V:LNe/d;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->V:LPe/d;
 
     .line 28
     .line 29
@@ -1692,7 +1697,7 @@
     move-result-object p1
 
     .line 35
-    invoke-interface {v0, p1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 36
     .line 37
@@ -1702,12 +1707,12 @@
     return-void
 .end method
 
-.method public final setKeyFireListener(LNe/f;)V
+.method public final setKeyFireListener(LPe/f;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/f;",
+            "LPe/f;",
             ")V"
         }
     .end annotation
@@ -1717,12 +1722,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->U:LNe/f;
+    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->U:LPe/f;
 
     .line 7
     .line 8
@@ -1737,7 +1742,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1901,7 +1906,7 @@
 
     .line 88
     :cond_0
-    invoke-static {v0}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v0}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 89
     .line 90
@@ -1910,7 +1915,7 @@
 
     .line 92
     :cond_1
-    invoke-static {v0}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v0}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 93
     .line 94
@@ -1922,18 +1927,18 @@
     return-void
 .end method
 
-.method public setOnExpandListener(LNe/d;)V
+.method public setOnExpandListener(LPe/d;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/d;",
+            "LPe/d;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->V:LNe/d;
+    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->V:LPe/d;
 
     .line 2
     .line 3
@@ -1971,7 +1976,7 @@
 
     .line 12
     .line 13
-    iget-object v3, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->I:[LBd/o;
+    iget-object v3, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->I:[LDd/o;
 
     .line 14
     .line 15
@@ -2032,7 +2037,7 @@
     .line 37
     .line 38
     .line 39
-    iget-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->T:Lsd/j;
+    iget-object p1, p0, Lcom/remote/virtual_key/ui/view/CollectionTableVKView;->T:Lud/j;
 
     .line 40
     .line 41
@@ -2040,7 +2045,7 @@
 
     .line 42
     .line 43
-    invoke-virtual {p1}, Lsd/j;->e()V
+    invoke-virtual {p1}, Lud/j;->b()V
 
     .line 44
     .line 45
@@ -2486,7 +2491,7 @@
 
     .line 178
     .line 179
-    invoke-static {v1}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v1}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 180
     .line 181
@@ -2512,7 +2517,7 @@
 
     .line 190
     .line 191
-    invoke-static {v1}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v1}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 192
     .line 193
@@ -2520,7 +2525,7 @@
     throw v0
 .end method
 
-.method public final v(Ljava/lang/String;LAd/b;)V
+.method public final v(Ljava/lang/String;LCd/b;)V
     .locals 1
 
     .line 1
@@ -2528,12 +2533,12 @@
 
     .line 2
     .line 3
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-super {p0, p1, p2}, Lcom/remote/virtual_key/ui/view/VKWidget;->v(Ljava/lang/String;LAd/b;)V
+    invoke-super {p0, p1, p2}, Lcom/remote/virtual_key/ui/view/VKWidget;->v(Ljava/lang/String;LCd/b;)V
 
     .line 7
     .line 8
@@ -2562,7 +2567,7 @@
 
     .line 20
     .line 21
-    invoke-static {p1}, Lba/n;->t(Landroid/view/View;)V
+    invoke-static {p1}, Lda/o;->t(Landroid/view/View;)V
 
     .line 22
     .line 23
@@ -2696,7 +2701,7 @@
 
     .line 52
     :cond_1
-    invoke-static {v5}, Lm5/e;->E(I)I
+    invoke-static {v5}, LD5/a;->D(I)I
 
     .line 53
     .line 54
@@ -3137,7 +3142,7 @@
 
     .line 22
     :cond_1
-    invoke-static {v0}, Lba/n;->p(Landroid/view/View;)V
+    invoke-static {v0}, Lda/o;->p(Landroid/view/View;)V
 
     .line 23
     .line 24
@@ -3147,7 +3152,7 @@
     .line 26
     :cond_2
     :goto_0
-    invoke-static {v0}, Lba/n;->A(Landroid/view/View;)V
+    invoke-static {v0}, Lda/o;->A(Landroid/view/View;)V
 
     .line 27
     .line 28
@@ -3243,7 +3248,7 @@
 
     .line 33
     .line 34
-    invoke-static {v1}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v1}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 35
     .line 36
@@ -3256,7 +3261,7 @@
 
     .line 39
     .line 40
-    invoke-static {v1}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v1}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 41
     .line 42
@@ -3280,7 +3285,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 8
     .line 9

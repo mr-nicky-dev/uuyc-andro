@@ -1,12 +1,13 @@
 package com.huawei.hms.aaid.encrypt;
 
-import Qe.b;
-import U3.f;
 import android.content.Context;
 import android.text.TextUtils;
 import com.huawei.hms.opendevice.l;
+import p179m5.b;
+import p179m5.c;
+import p279t5.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PushEncrypter {
     public static String decrypter(Context context, String str) {
@@ -15,18 +16,18 @@ public class PushEncrypter {
         }
         String strB = l.b(context);
         if (TextUtils.isEmpty(str)) {
-            f.x("CBC", "decrypt 1 content is null");
+            c.i("CBC", "decrypt 1 content is null");
             return "";
         }
         if (TextUtils.isEmpty(strB)) {
-            f.x("CBC", "decrypt 1 key is null");
+            c.i("CBC", "decrypt 1 key is null");
             return "";
         }
-        byte[] bArrS = b.s(strB);
-        if (bArrS.length >= 16) {
-            return p020b5.b.n(str, bArrS);
+        byte[] bArrH = b.H(strB);
+        if (bArrH.length >= 16) {
+            return a.r(str, bArrH);
         }
-        f.x("CBC", "decrypt 1 key error: 1 key length less than 16 bytes.");
+        c.i("CBC", "decrypt 1 key error: 1 key length less than 16 bytes.");
         return "";
     }
 
@@ -36,22 +37,22 @@ public class PushEncrypter {
         }
         String strB = l.b(context);
         if (TextUtils.isEmpty(str)) {
-            f.x("CBC", "encrypt 1 content is null");
+            c.i("CBC", "encrypt 1 content is null");
             return "";
         }
         if (TextUtils.isEmpty(strB)) {
-            f.x("CBC", "encrypt 1 key is null");
+            c.i("CBC", "encrypt 1 key is null");
             return "";
         }
-        byte[] bArrS = b.s(strB);
-        if (bArrS.length >= 16) {
-            return p020b5.b.p(str, bArrS);
+        byte[] bArrH = b.H(strB);
+        if (bArrH.length >= 16) {
+            return a.u(str, bArrH);
         }
-        f.x("CBC", "encrypt 1 key error: 1 key length less than 16 bytes.");
+        c.i("CBC", "encrypt 1 key error: 1 key length less than 16 bytes.");
         return "";
     }
 
     public static String encrypterOld(Context context, String str) {
-        return TextUtils.isEmpty(str) ? "" : p020b5.b.p(str, l.a(context));
+        return TextUtils.isEmpty(str) ? "" : a.u(str, l.a(context));
     }
 }

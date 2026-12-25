@@ -1,6 +1,6 @@
 .class public final Ln0/l;
 .super Landroidx/compose/foundation/lazy/layout/b;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -8,7 +8,7 @@
 
 
 # direct methods
-.method public constructor <init>(LNe/h;LNe/d;I)V
+.method public constructor <init>(LPe/h;LPe/d;I)V
     .locals 2
 
     .line 1
@@ -30,7 +30,7 @@
 
     .line 10
     .line 11
-    invoke-direct {v1, p2, p1}, Ln0/i;-><init>(LNe/d;LNe/h;)V
+    invoke-direct {v1, p2, p1}, Ln0/i;-><init>(LPe/d;LPe/h;)V
 
     .line 12
     .line 13

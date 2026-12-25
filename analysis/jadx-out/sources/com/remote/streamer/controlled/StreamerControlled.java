@@ -1,34 +1,34 @@
 package com.remote.streamer.controlled;
 
-import Oe.k;
+import Qe.k;
 import com.remote.streamer.model.AudioCaptureConfig;
 import com.remote.streamer.model.NewControlInfo;
 import com.remote.streamer.model.StreamerRoomConfig;
 import com.remote.streamer.model.VideoCaptureConfig;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class StreamerControlled {
     private Delegate delegate;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface Delegate {
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class DefaultImpls {
             @Deprecated
-            public static void onCaptureFailed(Delegate delegate, long j, int i10, int i11, int i12, int i13) {
-                Delegate.super.onCaptureFailed(j, i10, i11, i12, i13);
+            public static void onCaptureFailed(Delegate delegate, long j, int i7, int i10, int i11, int i12) {
+                Delegate.super.onCaptureFailed(j, i7, i10, i11, i12);
             }
 
             @Deprecated
-            public static void onConnectionError(Delegate delegate, long j, int i10) {
-                Delegate.super.onConnectionError(j, i10);
+            public static void onConnectionError(Delegate delegate, long j, int i7) {
+                Delegate.super.onConnectionError(j, i7);
             }
 
             @Deprecated
-            public static void onConnectionState(Delegate delegate, long j, int i10) {
-                Delegate.super.onConnectionState(j, i10);
+            public static void onConnectionState(Delegate delegate, long j, int i7) {
+                Delegate.super.onConnectionState(j, i7);
             }
 
             @Deprecated
@@ -87,8 +87,8 @@ public abstract class StreamerControlled {
             }
 
             @Deprecated
-            public static void onRoomState(Delegate delegate, long j, int i10) {
-                Delegate.super.onRoomState(j, i10);
+            public static void onRoomState(Delegate delegate, long j, int i7) {
+                Delegate.super.onRoomState(j, i7);
             }
 
             @Deprecated
@@ -139,30 +139,30 @@ public abstract class StreamerControlled {
             k.e(bArr, "data");
         }
 
-        default void onConnectionError(long j, int i10) {
+        default void onConnectionError(long j, int i7) {
         }
 
-        default void onConnectionState(long j, int i10) {
+        default void onConnectionState(long j, int i7) {
         }
 
-        default void onRoomState(long j, int i10) {
+        default void onRoomState(long j, int i7) {
         }
 
-        default void onCaptureFailed(long j, int i10, int i11, int i12, int i13) {
-        }
-    }
-
-    public final void OnConnectionError(long j, int i10) {
-        Delegate delegate = this.delegate;
-        if (delegate != null) {
-            delegate.onConnectionError(j, i10);
+        default void onCaptureFailed(long j, int i7, int i10, int i11, int i12) {
         }
     }
 
-    public final void OnConnectionState(long j, int i10) {
+    public final void OnConnectionError(long j, int i7) {
         Delegate delegate = this.delegate;
         if (delegate != null) {
-            delegate.onConnectionState(j, i10);
+            delegate.onConnectionError(j, i7);
+        }
+    }
+
+    public final void OnConnectionState(long j, int i7) {
+        Delegate delegate = this.delegate;
+        if (delegate != null) {
+            delegate.onConnectionState(j, i7);
         }
     }
 
@@ -231,10 +231,10 @@ public abstract class StreamerControlled {
         }
     }
 
-    public final void OnRoomState(long j, int i10) {
+    public final void OnRoomState(long j, int i7) {
         Delegate delegate = this.delegate;
         if (delegate != null) {
-            delegate.onRoomState(j, i10);
+            delegate.onRoomState(j, i7);
         }
     }
 
@@ -264,10 +264,10 @@ public abstract class StreamerControlled {
 
     public abstract int initialize(String str, String str2);
 
-    public final void onCaptureFailed(long j, int i10, int i11, int i12, int i13) {
+    public final void onCaptureFailed(long j, int i7, int i10, int i11, int i12) {
         Delegate delegate = this.delegate;
         if (delegate != null) {
-            delegate.onCaptureFailed(j, i10, i11, i12, i13);
+            delegate.onCaptureFailed(j, i7, i10, i11, i12);
         }
     }
 
@@ -289,9 +289,9 @@ public abstract class StreamerControlled {
 
     public abstract int startVideoCapture(long j, VideoCaptureConfig videoCaptureConfig);
 
-    public abstract int stopAudioCapture(long j, int i10);
+    public abstract int stopAudioCapture(long j, int i7);
 
-    public abstract int stopVideoCapture(long j, int i10);
+    public abstract int stopVideoCapture(long j, int i7);
 
     public final void OnReceiveControlData(long j, byte[] bArr) {
         k.e(bArr, "data");

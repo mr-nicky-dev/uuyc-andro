@@ -6,7 +6,7 @@ import io.sentry.Y0;
 import java.io.IOException;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class DebugImage implements A0 {
     public static final String JVM = "jvm";
@@ -64,53 +64,53 @@ public final class DebugImage implements A0 {
 
     @Override // io.sentry.A0
     public void serialize(Y0 y6, S s10) throws IOException {
-        A0.w wVar = (A0.w) y6;
-        wVar.b();
+        p281t8.a aVar = (p281t8.a) y6;
+        aVar.h();
         if (this.uuid != null) {
-            wVar.f("uuid");
-            wVar.q(this.uuid);
+            aVar.q("uuid");
+            aVar.z(this.uuid);
         }
         if (this.type != null) {
-            wVar.f(com.heytap.mcssdk.constant.b.f25274b);
-            wVar.q(this.type);
+            aVar.q(com.heytap.mcssdk.constant.b.f24507b);
+            aVar.z(this.type);
         }
         if (this.debugId != null) {
-            wVar.f("debug_id");
-            wVar.q(this.debugId);
+            aVar.q("debug_id");
+            aVar.z(this.debugId);
         }
         if (this.debugFile != null) {
-            wVar.f("debug_file");
-            wVar.q(this.debugFile);
+            aVar.q("debug_file");
+            aVar.z(this.debugFile);
         }
         if (this.codeId != null) {
-            wVar.f("code_id");
-            wVar.q(this.codeId);
+            aVar.q("code_id");
+            aVar.z(this.codeId);
         }
         if (this.codeFile != null) {
-            wVar.f("code_file");
-            wVar.q(this.codeFile);
+            aVar.q("code_file");
+            aVar.z(this.codeFile);
         }
         if (this.imageAddr != null) {
-            wVar.f("image_addr");
-            wVar.q(this.imageAddr);
+            aVar.q("image_addr");
+            aVar.z(this.imageAddr);
         }
         if (this.imageSize != null) {
-            wVar.f("image_size");
-            wVar.p(this.imageSize);
+            aVar.q("image_size");
+            aVar.y(this.imageSize);
         }
         if (this.arch != null) {
-            wVar.f("arch");
-            wVar.q(this.arch);
+            aVar.q("arch");
+            aVar.z(this.arch);
         }
         Map<String, Object> map = this.unknown;
         if (map != null) {
             for (String str : map.keySet()) {
                 Object obj = this.unknown.get(str);
-                wVar.f(str);
-                wVar.m(s10, obj);
+                aVar.q(str);
+                aVar.w(s10, obj);
             }
         }
-        wVar.c();
+        aVar.k();
     }
 
     public void setArch(String str) {

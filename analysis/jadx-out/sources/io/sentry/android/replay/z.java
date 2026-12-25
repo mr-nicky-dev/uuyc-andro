@@ -1,18 +1,18 @@
 package io.sentry.android.replay;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class z {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final Object f38614a;
+    public static final Object f38906a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final Object f38615b;
+    public static final Object f38907b;
 
     static {
-        p357ye.i iVar = p357ye.i.f48730c;
-        f38614a = p179m5.a.J(iVar, a.f38440m);
-        f38615b = p179m5.a.J(iVar, a.f38441n);
+        Ae.j jVar = Ae.j.f1684c;
+        f38906a = U3.f.I(jVar, a.f38732m);
+        f38907b = U3.f.I(jVar, a.f38733n);
     }
 }

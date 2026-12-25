@@ -3,7 +3,7 @@ package com.bun.miitmdid.c;
 import com.huawei.hms.android.SystemUtils;
 
 /* JADX INFO: loaded from: classes.dex */
-@p102h.a
+@p105h.a
 public enum a {
     UNSUPPORT(-1, "unsupport"),
     HUA_WEI(0, SystemUtils.PRODUCT_HUAWEI),
@@ -24,20 +24,20 @@ public enum a {
 
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    @p102h.a
-    private String f23113a;
+    @p105h.a
+    private String f22343a;
 
-    @p102h.a
-    a(int i10, String str) {
-        this.f23113a = str;
+    @p105h.a
+    a(int i7, String str) {
+        this.f22343a = str;
     }
 
-    @p102h.a
+    @p105h.a
     public static native a a(String str);
 
-    @p102h.a
+    @p105h.a
     public static native a valueOf(String str);
 
-    @p102h.a
+    @p105h.a
     public static native a[] values();
 }

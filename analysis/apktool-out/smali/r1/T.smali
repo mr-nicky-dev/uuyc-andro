@@ -1,46 +1,17 @@
-.class public final Lr1/T;
+.class public abstract Lr1/T;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-
-# static fields
-.field public static final a:Lr1/T;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Lr1/T;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lr1/T;->a:Lr1/T;
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Landroid/view/View;)Z
+.method public static final a(Landroid/view/View;F)V
     .locals 0
 
     .line 1
-    invoke-virtual {p1}, Landroid/view/View;->isShowingLayoutBounds()Z
+    invoke-virtual {p0, p1}, Landroid/view/View;->setRequestedFrameRate(F)V
 
     .line 2
     .line 3
     .line 4
-    move-result p1
-
-    .line 5
-    return p1
+    return-void
 .end method

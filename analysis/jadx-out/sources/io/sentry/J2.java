@@ -1,41 +1,39 @@
 package io.sentry;
 
-import androidx.leanback.widget.AbstractC1178f0;
-
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class J2 extends A2 {
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public static final io.sentry.protocol.C f37864q = io.sentry.protocol.C.CUSTOM;
+    public static final io.sentry.protocol.C f38156q = io.sentry.protocol.C.CUSTOM;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public String f37865n;
+    public String f38157n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public io.sentry.protocol.C f37866o;
+    public io.sentry.protocol.C f38158o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public p295u8.a f37867p;
+    public p296u8.a f38159p;
 
-    public J2(String str, io.sentry.protocol.C c10, String str2, p295u8.a aVar) {
+    public J2(String str, io.sentry.protocol.C c10, String str2, p296u8.a aVar) {
         super(new io.sentry.protocol.t(), new D2(), str2, null);
-        p000a.a.y(str, "name is required");
-        this.f37865n = str;
-        this.f37866o = c10;
+        p121i1.c.R(str, "name is required");
+        this.f38157n = str;
+        this.f38158o = c10;
         a(aVar);
-        this.f37733m = AbstractC1178f0.i(null, aVar == null ? null : (Boolean) aVar.f46996b, aVar == null ? null : (Double) aVar.f46997c, aVar == null ? null : (Double) aVar.f46998d);
+        this.f38025m = p143je.c.u(null, aVar == null ? null : (Boolean) aVar.f47154b, aVar == null ? null : (Double) aVar.f47155c, aVar == null ? null : (Double) aVar.f47156d);
     }
 
-    public static J2 b(p239q5.d dVar) {
-        dVar.getClass();
-        C2049c c2049c = (C2049c) dVar.f43498d;
-        Double d9 = c2049c.f38628c;
-        J2 j10 = new J2((io.sentry.protocol.t) dVar.f43496b, (D2) dVar.f43497c, "default", (D2) null);
-        j10.f37865n = "<unlabeled transaction>";
-        j10.f37867p = null;
-        j10.f37866o = f37864q;
-        j10.f37733m = AbstractC1178f0.i(c2049c, null, null, null);
+    public static J2 b(U3.m mVar) {
+        mVar.getClass();
+        C2052c c2052c = (C2052c) mVar.f13762d;
+        Double d9 = c2052c.f38920c;
+        J2 j10 = new J2((io.sentry.protocol.t) mVar.f13760b, (D2) mVar.f13761c, "default", (D2) null);
+        j10.f38157n = "<unlabeled transaction>";
+        j10.f38159p = null;
+        j10.f38158o = f38156q;
+        j10.f38025m = p143je.c.u(c2052c, null, null, null);
         return j10;
     }
 }

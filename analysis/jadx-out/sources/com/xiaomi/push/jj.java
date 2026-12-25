@@ -5,7 +5,7 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class jj implements jm<jj, Object>, Serializable, Cloneable {
 
@@ -37,31 +37,31 @@ public class jj implements jm<jj, Object>, Serializable, Cloneable {
     private static final kc f803a = new kc("XmPushActionUnSubscription");
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final ju f31959a = new ju("", (byte) 11, 1);
+    private static final ju f31179a = new ju("", (byte) 11, 1);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final ju f31960b = new ju("", (byte) 12, 2);
+    private static final ju f31180b = new ju("", (byte) 12, 2);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final ju f31961c = new ju("", (byte) 11, 3);
+    private static final ju f31181c = new ju("", (byte) 11, 3);
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static final ju f31962d = new ju("", (byte) 11, 4);
+    private static final ju f31182d = new ju("", (byte) 11, 4);
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static final ju f31963e = new ju("", (byte) 11, 5);
+    private static final ju f31183e = new ju("", (byte) 11, 5);
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static final ju f31964f = new ju("", (byte) 11, 6);
+    private static final ju f31184f = new ju("", (byte) 11, 6);
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private static final ju f31965g = new ju("", (byte) 11, 7);
+    private static final ju f31185g = new ju("", (byte) 11, 7);
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private static final ju f31966h = new ju("", (byte) 15, 8);
+    private static final ju f31186h = new ju("", (byte) 15, 8);
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m723a() {
+    public boolean m722a() {
         return this.f805a != null;
     }
 
@@ -83,7 +83,7 @@ public class jj implements jm<jj, Object>, Serializable, Cloneable {
 
     public boolean equals(Object obj) {
         if (obj != null && (obj instanceof jj)) {
-            return m724a((jj) obj);
+            return m723a((jj) obj);
         }
         return false;
     }
@@ -108,7 +108,7 @@ public class jj implements jm<jj, Object>, Serializable, Cloneable {
         boolean z;
         StringBuilder sb2 = new StringBuilder("XmPushActionUnSubscription(");
         boolean z2 = false;
-        if (m723a()) {
+        if (m722a()) {
             sb2.append("debug:");
             String str = this.f805a;
             if (str == null) {
@@ -220,18 +220,18 @@ public class jj implements jm<jj, Object>, Serializable, Cloneable {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m724a(jj jjVar) {
+    public boolean m723a(jj jjVar) {
         if (jjVar == null) {
             return false;
         }
-        boolean zM723a = m723a();
-        boolean zM723a2 = jjVar.m723a();
-        if ((zM723a || zM723a2) && !(zM723a && zM723a2 && this.f805a.equals(jjVar.f805a))) {
+        boolean zM722a = m722a();
+        boolean zM722a2 = jjVar.m722a();
+        if ((zM722a || zM722a2) && !(zM722a && zM722a2 && this.f805a.equals(jjVar.f805a))) {
             return false;
         }
         boolean zB = b();
         boolean zB2 = jjVar.b();
-        if ((zB || zB2) && !(zB && zB2 && this.f804a.m630a(jjVar.f804a))) {
+        if ((zB || zB2) && !(zB && zB2 && this.f804a.m629a(jjVar.f804a))) {
             return false;
         }
         boolean zC = c();
@@ -271,43 +271,43 @@ public class jj implements jm<jj, Object>, Serializable, Cloneable {
     public void b(jx jxVar) throws jy {
         a();
         jxVar.a(f803a);
-        if (this.f805a != null && m723a()) {
-            jxVar.a(f31959a);
+        if (this.f805a != null && m722a()) {
+            jxVar.a(f31179a);
             jxVar.a(this.f805a);
             jxVar.b();
         }
         if (this.f804a != null && b()) {
-            jxVar.a(f31960b);
+            jxVar.a(f31180b);
             this.f804a.b(jxVar);
             jxVar.b();
         }
         if (this.f807b != null) {
-            jxVar.a(f31961c);
+            jxVar.a(f31181c);
             jxVar.a(this.f807b);
             jxVar.b();
         }
         if (this.f808c != null) {
-            jxVar.a(f31962d);
+            jxVar.a(f31182d);
             jxVar.a(this.f808c);
             jxVar.b();
         }
         if (this.f809d != null) {
-            jxVar.a(f31963e);
+            jxVar.a(f31183e);
             jxVar.a(this.f809d);
             jxVar.b();
         }
         if (this.f810e != null && f()) {
-            jxVar.a(f31964f);
+            jxVar.a(f31184f);
             jxVar.a(this.f810e);
             jxVar.b();
         }
         if (this.f811f != null && g()) {
-            jxVar.a(f31965g);
+            jxVar.a(f31185g);
             jxVar.a(this.f811f);
             jxVar.b();
         }
         if (this.f806a != null && h()) {
-            jxVar.a(f31966h);
+            jxVar.a(f31186h);
             jxVar.a(new jv((byte) 11, this.f806a.size()));
             Iterator<String> it = this.f806a.iterator();
             while (it.hasNext()) {
@@ -317,7 +317,7 @@ public class jj implements jm<jj, Object>, Serializable, Cloneable {
             jxVar.b();
         }
         jxVar.c();
-        jxVar.mo745a();
+        jxVar.mo744a();
     }
 
     @Override // java.lang.Comparable
@@ -334,11 +334,11 @@ public class jj implements jm<jj, Object>, Serializable, Cloneable {
         if (!getClass().equals(jjVar.getClass())) {
             return getClass().getName().compareTo(jjVar.getClass().getName());
         }
-        int iCompareTo = Boolean.valueOf(m723a()).compareTo(Boolean.valueOf(jjVar.m723a()));
+        int iCompareTo = Boolean.valueOf(m722a()).compareTo(Boolean.valueOf(jjVar.m722a()));
         if (iCompareTo != 0) {
             return iCompareTo;
         }
-        if (m723a() && (iA8 = jn.a(this.f805a, jjVar.f805a)) != 0) {
+        if (m722a() && (iA8 = jn.a(this.f805a, jjVar.f805a)) != 0) {
             return iA8;
         }
         int iCompareTo2 = Boolean.valueOf(b()).compareTo(Boolean.valueOf(jjVar.b()));
@@ -395,19 +395,19 @@ public class jj implements jm<jj, Object>, Serializable, Cloneable {
 
     @Override // com.xiaomi.push.jm
     public void a(jx jxVar) throws jy {
-        jxVar.mo741a();
+        jxVar.mo740a();
         while (true) {
-            ju juVarMo737a = jxVar.mo737a();
-            byte b4 = juVarMo737a.f31989a;
+            ju juVarMo736a = jxVar.mo736a();
+            byte b4 = juVarMo736a.f31209a;
             if (b4 == 0) {
                 jxVar.f();
                 a();
                 return;
             }
-            switch (juVarMo737a.f833a) {
+            switch (juVarMo736a.f833a) {
                 case 1:
                     if (b4 == 11) {
-                        this.f805a = jxVar.mo742a();
+                        this.f805a = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
@@ -423,45 +423,45 @@ public class jj implements jm<jj, Object>, Serializable, Cloneable {
                     break;
                 case 3:
                     if (b4 == 11) {
-                        this.f807b = jxVar.mo742a();
+                        this.f807b = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 4:
                     if (b4 == 11) {
-                        this.f808c = jxVar.mo742a();
+                        this.f808c = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 5:
                     if (b4 == 11) {
-                        this.f809d = jxVar.mo742a();
+                        this.f809d = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 6:
                     if (b4 == 11) {
-                        this.f810e = jxVar.mo742a();
+                        this.f810e = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 7:
                     if (b4 == 11) {
-                        this.f811f = jxVar.mo742a();
+                        this.f811f = jxVar.mo741a();
                     } else {
                         ka.a(jxVar, b4);
                     }
                     break;
                 case 8:
                     if (b4 == 15) {
-                        jv jvVarMo738a = jxVar.mo738a();
-                        this.f806a = new ArrayList(jvVarMo738a.f834a);
-                        for (int i10 = 0; i10 < jvVarMo738a.f834a; i10++) {
-                            this.f806a.add(jxVar.mo742a());
+                        jv jvVarMo737a = jxVar.mo737a();
+                        this.f806a = new ArrayList(jvVarMo737a.f834a);
+                        for (int i7 = 0; i7 < jvVarMo737a.f834a; i7++) {
+                            this.f806a.add(jxVar.mo741a());
                         }
                         jxVar.i();
                     } else {

@@ -1,12 +1,12 @@
 .class public final Lv2/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public final a:Landroid/content/Context;
 
-.field public final b:Lv2/i;
+.field public final b:Lj8/c;
 
 .field public c:Landroid/view/VelocityTracker;
 
@@ -22,7 +22,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lv2/i;)V
+.method public constructor <init>(Landroid/content/Context;Lj8/c;)V
     .locals 2
 
     .line 1
@@ -70,7 +70,7 @@
 
     .line 22
     .line 23
-    iput-object p2, p0, Lv2/h;->b:Lv2/i;
+    iput-object p2, p0, Lv2/h;->b:Lj8/c;
 
     .line 24
     .line 25
@@ -537,7 +537,7 @@
 
     .line 212
     .line 213
-    if-eqz v1, :cond_27
+    if-eqz v1, :cond_29
 
     .line 214
     .line 215
@@ -582,7 +582,7 @@
 
     .line 233
     .line 234
-    sget-object v4, Lv2/A;->a:Ljava/util/Map;
+    sget-object v4, Lv2/y;->a:Ljava/util/Map;
 
     .line 235
     .line 236
@@ -622,7 +622,7 @@
 
     .line 252
     .line 253
-    sget-object v4, Lv2/A;->a:Ljava/util/Map;
+    sget-object v4, Lv2/y;->a:Ljava/util/Map;
 
     .line 254
     .line 255
@@ -638,11 +638,11 @@
 
     .line 260
     .line 261
-    new-instance v8, Lv2/B;
+    new-instance v8, Lv2/z;
 
     .line 262
     .line 263
-    invoke-direct {v8}, Lv2/B;-><init>()V
+    invoke-direct {v8}, Lv2/z;-><init>()V
 
     .line 264
     .line 265
@@ -661,11 +661,11 @@
     move-result-object v4
 
     .line 273
-    check-cast v4, Lv2/B;
+    check-cast v4, Lv2/z;
 
     .line 274
     .line 275
-    iget-object v8, v4, Lv2/B;->b:[J
+    iget-object v8, v4, Lv2/z;->b:[J
 
     .line 276
     .line 277
@@ -677,7 +677,7 @@
     move-result-wide v13
 
     .line 281
-    iget v9, v4, Lv2/B;->d:I
+    iget v9, v4, Lv2/z;->d:I
 
     .line 282
     .line 283
@@ -685,23 +685,23 @@
 
     .line 284
     .line 285
-    iget v9, v4, Lv2/B;->e:I
+    iget v9, v4, Lv2/z;->e:I
 
     .line 286
     .line 287
-    aget-wide v19, v8, v9
+    aget-wide v18, v8, v9
 
     .line 288
     .line 289
-    sub-long v19, v13, v19
+    sub-long v18, v13, v18
 
     .line 290
     .line 291
-    const-wide/16 v21, 0x28
+    const-wide/16 v20, 0x28
 
     .line 292
     .line 293
-    cmp-long v9, v19, v21
+    cmp-long v9, v18, v20
 
     .line 294
     .line 295
@@ -713,16 +713,16 @@
 
     .line 298
     .line 299
-    iput v9, v4, Lv2/B;->d:I
+    iput v9, v4, Lv2/z;->d:I
 
     .line 300
     .line 301
-    iput v5, v4, Lv2/B;->c:F
+    iput v5, v4, Lv2/z;->c:F
 
     .line 302
     .line 303
     :cond_10
-    iget v9, v4, Lv2/B;->e:I
+    iget v9, v4, Lv2/z;->e:I
 
     .line 304
     .line 305
@@ -733,11 +733,11 @@
     rem-int/2addr v9, v7
 
     .line 308
-    iput v9, v4, Lv2/B;->e:I
+    iput v9, v4, Lv2/z;->e:I
 
     .line 309
     .line 310
-    iget v11, v4, Lv2/B;->d:I
+    iget v11, v4, Lv2/z;->d:I
 
     .line 311
     .line 312
@@ -749,12 +749,12 @@
 
     .line 315
     .line 316
-    iput v11, v4, Lv2/B;->d:I
+    iput v11, v4, Lv2/z;->d:I
 
     .line 317
     .line 318
     :cond_11
-    iget-object v11, v4, Lv2/B;->a:[F
+    iget-object v11, v4, Lv2/z;->a:[F
 
     .line 319
     .line 320
@@ -774,7 +774,7 @@
 
     .line 327
     .line 328
-    iget v1, v4, Lv2/B;->e:I
+    iget v1, v4, Lv2/z;->e:I
 
     .line 329
     .line 330
@@ -798,7 +798,7 @@
     .line 338
     .line 339
     .line 340
-    sget-object v8, Lv2/A;->a:Ljava/util/Map;
+    sget-object v8, Lv2/y;->a:Ljava/util/Map;
 
     .line 341
     .line 342
@@ -810,7 +810,7 @@
     move-result-object v8
 
     .line 346
-    check-cast v8, Lv2/B;
+    check-cast v8, Lv2/z;
 
     .line 347
     .line 348
@@ -818,15 +818,15 @@
 
     .line 349
     .line 350
-    iget-object v9, v8, Lv2/B;->a:[F
+    iget-object v9, v8, Lv2/z;->a:[F
 
     .line 351
     .line 352
-    iget-object v11, v8, Lv2/B;->b:[J
+    iget-object v11, v8, Lv2/z;->b:[J
 
     .line 353
     .line 354
-    iget v13, v8, Lv2/B;->d:I
+    iget v13, v8, Lv2/z;->d:I
 
     .line 355
     .line 356
@@ -854,7 +854,7 @@
     .line 365
     .line 366
     :cond_13
-    iget v15, v8, Lv2/B;->e:I
+    iget v15, v8, Lv2/z;->e:I
 
     .line 367
     .line 368
@@ -899,7 +899,7 @@
 
     .line 387
     .line 388
-    iget v13, v8, Lv2/B;->d:I
+    iget v13, v8, Lv2/z;->d:I
 
     .line 389
     .line 390
@@ -907,7 +907,7 @@
 
     .line 391
     .line 392
-    iput v13, v8, Lv2/B;->d:I
+    iput v13, v8, Lv2/z;->d:I
 
     .line 393
     .line 394
@@ -923,7 +923,7 @@
 
     .line 399
     :cond_14
-    iget v13, v8, Lv2/B;->d:I
+    iget v13, v8, Lv2/z;->d:I
 
     .line 400
     .line 401
@@ -1004,7 +1004,7 @@
 
     .line 434
     :goto_b
-    iget v4, v8, Lv2/B;->d:I
+    iget v4, v8, Lv2/z;->d:I
 
     .line 435
     .line 436
@@ -1249,7 +1249,7 @@
     mul-float/2addr v7, v1
 
     .line 546
-    iput v7, v8, Lv2/B;->c:F
+    iput v7, v8, Lv2/z;->c:F
 
     .line 547
     .line 548
@@ -1283,7 +1283,7 @@
     neg-float v1, v1
 
     .line 562
-    iput v1, v8, Lv2/B;->c:F
+    iput v1, v8, Lv2/z;->c:F
 
     .line 563
     .line 564
@@ -1291,7 +1291,7 @@
 
     .line 565
     :cond_1d
-    iget v1, v8, Lv2/B;->c:F
+    iget v1, v8, Lv2/z;->c:F
 
     .line 566
     .line 567
@@ -1319,7 +1319,7 @@
     move-result v1
 
     .line 579
-    iput v1, v8, Lv2/B;->c:F
+    iput v1, v8, Lv2/z;->c:F
 
     .line 580
     .line 581
@@ -1392,7 +1392,7 @@
 
     .line 610
     :cond_22
-    sget-object v1, Lv2/A;->a:Ljava/util/Map;
+    sget-object v1, Lv2/y;->a:Ljava/util/Map;
 
     .line 611
     .line 612
@@ -1404,7 +1404,7 @@
     move-result-object v1
 
     .line 616
-    check-cast v1, Lv2/B;
+    check-cast v1, Lv2/z;
 
     .line 617
     .line 618
@@ -1424,7 +1424,7 @@
 
     .line 625
     :cond_23
-    iget v1, v1, Lv2/B;->c:F
+    iget v1, v1, Lv2/z;->c:F
 
     .line 626
     .line 627
@@ -1438,160 +1438,426 @@
     .line 629
     .line 630
     :goto_10
-    iget-object v2, v0, Lv2/h;->b:Lv2/i;
+    iget-object v2, v0, Lv2/h;->b:Lj8/c;
 
     .line 631
     .line 632
-    invoke-interface {v2}, Lv2/i;->p()F
+    iget v3, v2, Lj8/c;->a:I
 
     .line 633
     .line 634
+    packed-switch v3, :pswitch_data_0
+
     .line 635
-    move-result v3
-
     .line 636
-    mul-float/2addr v3, v1
-
     .line 637
-    invoke-static {v3}, Ljava/lang/Math;->signum(F)F
+    iget-object v3, v2, Lj8/c;->b:Ljava/lang/Object;
 
     .line 638
     .line 639
-    .line 640
-    move-result v1
+    check-cast v3, Landroidx/recyclerview/widget/RecyclerView;
 
+    .line 640
     .line 641
-    if-nez v12, :cond_25
+    iget-object v4, v3, Landroidx/recyclerview/widget/RecyclerView;->n:Lf3/L;
 
     .line 642
     .line 643
-    iget v4, v0, Lv2/h;->d:F
+    invoke-virtual {v4}, Lf3/L;->f()Z
 
     .line 644
     .line 645
-    invoke-static {v4}, Ljava/lang/Math;->signum(F)F
-
     .line 646
-    .line 647
-    .line 648
     move-result v4
 
+    .line 647
+    if-eqz v4, :cond_25
+
+    .line 648
     .line 649
-    cmpl-float v4, v1, v4
+    iget v3, v3, Landroidx/recyclerview/widget/RecyclerView;->O0:F
 
     .line 650
     .line 651
-    if-eqz v4, :cond_26
+    goto :goto_11
 
     .line 652
+    :cond_25
+    iget-object v4, v3, Landroidx/recyclerview/widget/RecyclerView;->n:Lf3/L;
+
     .line 653
-    cmpl-float v1, v1, v24
-
     .line 654
-    .line 655
-    if-eqz v1, :cond_26
+    invoke-virtual {v4}, Lf3/L;->e()Z
 
+    .line 655
     .line 656
     .line 657
-    :cond_25
-    invoke-interface {v2}, Lv2/i;->s()V
+    move-result v4
 
     .line 658
+    if-eqz v4, :cond_26
+
     .line 659
     .line 660
-    :cond_26
-    invoke-static {v3}, Ljava/lang/Math;->abs(F)F
+    iget v3, v3, Landroidx/recyclerview/widget/RecyclerView;->N0:F
 
     .line 661
     .line 662
+    goto :goto_11
+
     .line 663
-    move-result v1
+    :cond_26
+    move/from16 v3, v24
 
     .line 664
-    const/16 v17, 0x0
-
     .line 665
+    goto :goto_12
+
     .line 666
-    aget v4, v10, v17
+    :pswitch_0
+    iget-object v3, v2, Lj8/c;->b:Ljava/lang/Object;
 
     .line 667
     .line 668
-    int-to-float v4, v4
+    check-cast v3, Landroidx/core/widget/NestedScrollView;
 
     .line 669
-    cmpg-float v1, v1, v4
-
     .line 670
-    .line 671
-    if-gez v1, :cond_28
+    invoke-virtual {v3}, Landroidx/core/widget/NestedScrollView;->getVerticalScrollFactorCompat()F
 
+    .line 671
     .line 672
     .line 673
-    :cond_27
-    return-void
+    move-result v3
 
     .line 674
-    :cond_28
-    const/16 v16, 0x1
+    :goto_11
+    neg-float v3, v3
 
     .line 675
+    :goto_12
+    mul-float/2addr v3, v1
+
     .line 676
-    aget v1, v10, v16
+    invoke-static {v3}, Ljava/lang/Math;->signum(F)F
 
     .line 677
     .line 678
-    neg-int v4, v1
-
     .line 679
-    int-to-float v4, v4
+    move-result v1
 
     .line 680
-    int-to-float v1, v1
+    if-nez v12, :cond_27
 
     .line 681
-    invoke-static {v3, v1}, Ljava/lang/Math;->min(FF)F
-
     .line 682
+    iget v4, v0, Lv2/h;->d:F
+
     .line 683
     .line 684
-    move-result v1
+    invoke-static {v4}, Ljava/lang/Math;->signum(F)F
 
     .line 685
-    invoke-static {v4, v1}, Ljava/lang/Math;->max(FF)F
-
     .line 686
     .line 687
+    move-result v4
+
     .line 688
-    move-result v1
+    cmpl-float v4, v1, v4
 
     .line 689
-    invoke-interface {v2, v1}, Lv2/i;->l(F)Z
-
     .line 690
+    if-eqz v4, :cond_28
+
     .line 691
     .line 692
-    move-result v2
+    cmpl-float v1, v1, v24
 
     .line 693
-    if-eqz v2, :cond_29
-
     .line 694
-    .line 695
-    move v5, v1
+    if-eqz v1, :cond_28
 
+    .line 695
     .line 696
-    goto :goto_11
+    :cond_27
+    invoke-virtual {v2}, Lj8/c;->N()V
 
     .line 697
-    :cond_29
-    move/from16 v5, v24
-
     .line 698
     .line 699
-    :goto_11
-    iput v5, v0, Lv2/h;->d:F
+    :cond_28
+    invoke-static {v3}, Ljava/lang/Math;->abs(F)F
 
     .line 700
     .line 701
+    .line 702
+    move-result v1
+
+    .line 703
+    const/16 v17, 0x0
+
+    .line 704
+    .line 705
+    aget v4, v10, v17
+
+    .line 706
+    .line 707
+    int-to-float v4, v4
+
+    .line 708
+    cmpg-float v1, v1, v4
+
+    .line 709
+    .line 710
+    if-gez v1, :cond_2a
+
+    .line 711
+    .line 712
+    :cond_29
     return-void
+
+    .line 713
+    :cond_2a
+    const/16 v16, 0x1
+
+    .line 714
+    .line 715
+    aget v1, v10, v16
+
+    .line 716
+    .line 717
+    neg-int v4, v1
+
+    .line 718
+    int-to-float v4, v4
+
+    .line 719
+    int-to-float v1, v1
+
+    .line 720
+    invoke-static {v3, v1}, Ljava/lang/Math;->min(FF)F
+
+    .line 721
+    .line 722
+    .line 723
+    move-result v1
+
+    .line 724
+    invoke-static {v4, v1}, Ljava/lang/Math;->max(FF)F
+
+    .line 725
+    .line 726
+    .line 727
+    move-result v1
+
+    .line 728
+    iget v3, v2, Lj8/c;->a:I
+
+    .line 729
+    .line 730
+    packed-switch v3, :pswitch_data_1
+
+    .line 731
+    .line 732
+    .line 733
+    iget-object v2, v2, Lj8/c;->b:Ljava/lang/Object;
+
+    .line 734
+    .line 735
+    check-cast v2, Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 736
+    .line 737
+    iget-object v3, v2, Landroidx/recyclerview/widget/RecyclerView;->n:Lf3/L;
+
+    .line 738
+    .line 739
+    invoke-virtual {v3}, Lf3/L;->f()Z
+
+    .line 740
+    .line 741
+    .line 742
+    move-result v3
+
+    .line 743
+    if-eqz v3, :cond_2b
+
+    .line 744
+    .line 745
+    float-to-int v9, v1
+
+    .line 746
+    move v3, v9
+
+    .line 747
+    :goto_13
+    const/4 v9, 0x0
+
+    .line 748
+    goto :goto_14
+
+    .line 749
+    :cond_2b
+    iget-object v3, v2, Landroidx/recyclerview/widget/RecyclerView;->n:Lf3/L;
+
+    .line 750
+    .line 751
+    invoke-virtual {v3}, Lf3/L;->e()Z
+
+    .line 752
+    .line 753
+    .line 754
+    move-result v3
+
+    .line 755
+    if-eqz v3, :cond_2c
+
+    .line 756
+    .line 757
+    float-to-int v9, v1
+
+    .line 758
+    const/4 v3, 0x0
+
+    .line 759
+    goto :goto_14
+
+    .line 760
+    :cond_2c
+    const/4 v3, 0x0
+
+    .line 761
+    goto :goto_13
+
+    .line 762
+    :goto_14
+    if-nez v9, :cond_2d
+
+    .line 763
+    .line 764
+    if-nez v3, :cond_2d
+
+    .line 765
+    .line 766
+    const/4 v12, 0x0
+
+    .line 767
+    goto :goto_16
+
+    .line 768
+    :cond_2d
+    invoke-virtual {v2}, Landroidx/recyclerview/widget/RecyclerView;->v0()V
+
+    .line 769
+    .line 770
+    .line 771
+    const v4, 0x7fffffff
+
+    .line 772
+    .line 773
+    .line 774
+    const/4 v5, 0x0
+
+    .line 775
+    invoke-virtual {v2, v9, v3, v5, v4}, Landroidx/recyclerview/widget/RecyclerView;->J(IIII)Z
+
+    .line 776
+    .line 777
+    .line 778
+    move-result v12
+
+    .line 779
+    goto :goto_16
+
+    .line 780
+    :pswitch_1
+    const/4 v5, 0x0
+
+    .line 781
+    cmpl-float v3, v1, v24
+
+    .line 782
+    .line 783
+    if-nez v3, :cond_2e
+
+    .line 784
+    .line 785
+    move v11, v5
+
+    .line 786
+    goto :goto_15
+
+    .line 787
+    :cond_2e
+    invoke-virtual {v2}, Lj8/c;->N()V
+
+    .line 788
+    .line 789
+    .line 790
+    iget-object v2, v2, Lj8/c;->b:Ljava/lang/Object;
+
+    .line 791
+    .line 792
+    check-cast v2, Landroidx/core/widget/NestedScrollView;
+
+    .line 793
+    .line 794
+    float-to-int v3, v1
+
+    .line 795
+    invoke-virtual {v2, v3}, Landroidx/core/widget/NestedScrollView;->j(I)V
+
+    .line 796
+    .line 797
+    .line 798
+    move/from16 v11, v16
+
+    .line 799
+    .line 800
+    :goto_15
+    move v12, v11
+
+    .line 801
+    :goto_16
+    if-eqz v12, :cond_2f
+
+    .line 802
+    .line 803
+    move v5, v1
+
+    .line 804
+    goto :goto_17
+
+    .line 805
+    :cond_2f
+    move/from16 v5, v24
+
+    .line 806
+    .line 807
+    :goto_17
+    iput v5, v0, Lv2/h;->d:F
+
+    .line 808
+    .line 809
+    return-void
+
+    .line 810
+    nop
+
+    .line 811
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
+
+    .line 812
+    .line 813
+    .line 814
+    .line 815
+    .line 816
+    .line 817
+    :pswitch_data_1
+    .packed-switch 0x1
+        :pswitch_1
+    .end packed-switch
 .end method

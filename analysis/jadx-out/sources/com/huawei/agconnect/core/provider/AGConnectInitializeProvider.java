@@ -8,8 +8,8 @@ import android.net.Uri;
 import android.util.Log;
 import io.sentry.android.core.performance.f;
 import java.util.ArrayList;
-import p151k7.a;
-import p194n7.c;
+import p150k7.a;
+import p196n7.c;
 
 /* JADX INFO: loaded from: classes.dex */
 public class AGConnectInitializeProvider extends ContentProvider {
@@ -34,10 +34,10 @@ public class AGConnectInitializeProvider extends ContentProvider {
         Log.i("AGConnectProvider", "AGConnectInitializeProvider#onCreate");
         Context context = getContext();
         Log.i("AGConnectInstance", "AGConnectInstance#initialize");
-        ArrayList arrayList = c.f42255b;
+        ArrayList arrayList = c.f42477b;
         synchronized (c.class) {
             Log.w("AGC_Instance", "agc sdk initialize");
-            if (c.f42256c.size() > 0) {
+            if (c.f42478c.size() > 0) {
                 Log.w("AGC_Instance", "Repeated invoking initialize");
             } else {
                 c.c(context, a.c(context));

@@ -1,6 +1,6 @@
 .class public final LG1/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -57,7 +57,7 @@
 
     .line 19
     .line 20
-    invoke-static {p2, p3}, LB1/Z;->f(J)I
+    invoke-static {p2, p3}, LB1/Y;->f(J)I
 
     .line 21
     .line 22
@@ -69,7 +69,7 @@
 
     .line 25
     .line 26
-    invoke-static {p2, p3}, LB1/Z;->e(J)I
+    invoke-static {p2, p3}, LB1/Y;->e(J)I
 
     .line 27
     .line 28
@@ -89,7 +89,7 @@
 
     .line 35
     .line 36
-    invoke-static {p2, p3}, LB1/Z;->f(J)I
+    invoke-static {p2, p3}, LB1/Y;->f(J)I
 
     .line 37
     .line 38
@@ -97,7 +97,7 @@
     move-result v0
 
     .line 40
-    invoke-static {p2, p3}, LB1/Z;->e(J)I
+    invoke-static {p2, p3}, LB1/Y;->e(J)I
 
     .line 41
     .line 42
@@ -312,7 +312,7 @@
     move-result-wide p1
 
     .line 20
-    invoke-static {p1, p2, v0, v1}, LO4/c;->G0(JJ)J
+    invoke-static {p1, p2, v0, v1}, Lfb/a;->C(JJ)J
 
     .line 21
     .line 22
@@ -320,7 +320,7 @@
     move-result-wide p1
 
     .line 24
-    invoke-static {p1, p2}, LB1/Z;->f(J)I
+    invoke-static {p1, p2}, LB1/Y;->f(J)I
 
     .line 25
     .line 26
@@ -333,7 +333,7 @@
     .line 29
     .line 30
     .line 31
-    invoke-static {p1, p2}, LB1/Z;->e(J)I
+    invoke-static {p1, p2}, LB1/Y;->e(J)I
 
     .line 32
     .line 33
@@ -369,7 +369,7 @@
     move-result-wide v2
 
     .line 49
-    invoke-static {v2, v3, v0, v1}, LO4/c;->G0(JJ)J
+    invoke-static {v2, v3, v0, v1}, Lfb/a;->C(JJ)J
 
     .line 50
     .line 51
@@ -377,7 +377,7 @@
     move-result-wide v0
 
     .line 53
-    invoke-static {v0, v1}, LB1/Z;->c(J)Z
+    invoke-static {v0, v1}, LB1/Y;->c(J)Z
 
     .line 54
     .line 55
@@ -401,7 +401,7 @@
 
     .line 64
     :cond_0
-    invoke-static {v0, v1}, LB1/Z;->f(J)I
+    invoke-static {v0, v1}, LB1/Y;->f(J)I
 
     .line 65
     .line 66
@@ -413,7 +413,7 @@
 
     .line 69
     .line 70
-    invoke-static {v0, v1}, LB1/Z;->e(J)I
+    invoke-static {v0, v1}, LB1/Y;->e(J)I
 
     .line 71
     .line 72
@@ -441,7 +441,7 @@
 
     .line 4
     .line 5
-    check-cast v1, LC0/v;
+    check-cast v1, LC0/x;
 
     .line 6
     .line 7
@@ -497,11 +497,11 @@
 
     .line 31
     :cond_1
-    iget v2, v1, LC0/v;->b:I
+    iget v2, v1, LC0/x;->b:I
 
     .line 32
     .line 33
-    invoke-virtual {v1}, LC0/v;->e()I
+    invoke-virtual {v1}, LC0/x;->e()I
 
     .line 34
     .line 35
@@ -527,7 +527,7 @@
     sub-int/2addr p1, v3
 
     .line 45
-    iget v0, v1, LC0/v;->c:I
+    iget v0, v1, LC0/x;->c:I
 
     .line 46
     .line 47
@@ -535,7 +535,7 @@
 
     .line 48
     .line 49
-    iget-object v0, v1, LC0/v;->e:Ljava/lang/Object;
+    iget-object v0, v1, LC0/x;->e:Ljava/lang/Object;
 
     .line 50
     .line 51
@@ -551,7 +551,7 @@
 
     .line 56
     :cond_2
-    iget-object v2, v1, LC0/v;->e:Ljava/lang/Object;
+    iget-object v2, v1, LC0/x;->e:Ljava/lang/Object;
 
     .line 57
     .line 58
@@ -562,7 +562,7 @@
     sub-int/2addr p1, v0
 
     .line 61
-    iget v0, v1, LC0/v;->d:I
+    iget v0, v1, LC0/x;->d:I
 
     .line 62
     .line 63
@@ -609,7 +609,7 @@
     return p1
 .end method
 
-.method public final c()LB1/Z;
+.method public final c()LB1/Y;
     .locals 3
 
     .line 1
@@ -636,11 +636,11 @@
     move-result-wide v0
 
     .line 12
-    new-instance v2, LB1/Z;
+    new-instance v2, LB1/Y;
 
     .line 13
     .line 14
-    invoke-direct {v2, v0, v1}, LB1/Z;-><init>(J)V
+    invoke-direct {v2, v0, v1}, LB1/Y;-><init>(J)V
 
     .line 15
     .line 16

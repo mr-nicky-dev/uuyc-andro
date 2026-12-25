@@ -1,6 +1,6 @@
 .class public final Lcom/remote/pay/sdk/wx/WXPayEntryActivity;
 .super Landroid/app/Activity;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/tencent/mm/opensdk/openapi/IWXAPIEventHandler;
@@ -30,20 +30,20 @@
     .line 2
     .line 3
     .line 4
-    sget-object p1, LSd/d;->a:Lye/p;
+    sget-object p1, LUd/d;->a:LAe/q;
 
     .line 5
     .line 6
-    invoke-static {}, LSd/d;->b()V
+    invoke-static {}, LUd/d;->b()V
 
     .line 7
     .line 8
     .line 9
-    sget-object p1, LPb/f;->a:LPb/f;
+    sget-object p1, LRb/f;->a:LRb/f;
 
     .line 10
     .line 11
-    invoke-static {}, LSd/d;->a()Lcom/tencent/mm/opensdk/openapi/IWXAPI;
+    invoke-static {}, LUd/d;->a()Lcom/tencent/mm/opensdk/openapi/IWXAPI;
 
     .line 12
     .line 13
@@ -86,15 +86,15 @@
     .line 8
     .line 9
     .line 10
-    sget-object v0, LPb/f;->a:LPb/f;
+    sget-object v0, LRb/f;->a:LRb/f;
 
     .line 11
     .line 12
-    sget-object v0, LSd/d;->a:Lye/p;
+    sget-object v0, LUd/d;->a:LAe/q;
 
     .line 13
     .line 14
-    invoke-static {}, LSd/d;->a()Lcom/tencent/mm/opensdk/openapi/IWXAPI;
+    invoke-static {}, LUd/d;->a()Lcom/tencent/mm/opensdk/openapi/IWXAPI;
 
     .line 15
     .line 16
@@ -144,12 +144,12 @@
 
     .line 16
     .line 17
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
     .line 19
     .line 20
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 21
     .line 22
@@ -235,12 +235,12 @@
 
     .line 16
     .line 17
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
     .line 19
     .line 20
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 21
     .line 22
@@ -261,11 +261,11 @@
 
     .line 30
     .line 31
-    sget-object v0, LPb/f;->b:Lhf/M;
+    sget-object v0, LRb/f;->b:Lkf/M;
 
     .line 32
     .line 33
-    invoke-virtual {v0, p1}, Lhf/M;->f(Ljava/lang/Object;)Z
+    invoke-virtual {v0, p1}, Lkf/M;->g(Ljava/lang/Object;)Z
 
     .line 34
     .line 35

@@ -16,30 +16,30 @@ import java.util.Enumeration;
 import java.util.HashMap;
 import java.util.Iterator;
 import java.util.Map;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SdkMgr {
     public static final String TAG = "UniSDK Mgr";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static Map<String, SdkBase> f27787a;
+    private static Map<String, SdkBase> f27016a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static Map<String, SdkBase> f27788b;
+    private static Map<String, SdkBase> f27017b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static SdkBase f27789c;
+    private static SdkBase f27018c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static volatile SdkDownload f27790d;
+    private static volatile SdkDownload f27019d;
 
     private static void a(Context context, String str) throws Throwable {
         DexFile dexFile;
         boolean z;
         String str2;
-        if (f27789c == null) {
+        if (f27018c == null) {
             try {
                 InputStream inputStreamOpen = context.getAssets().open("ntunisdk_data", 3);
                 int iAvailable = inputStreamOpen.available();
@@ -64,7 +64,7 @@ public class SdkMgr {
             }
         }
         a();
-        if (f27789c == null) {
+        if (f27018c == null) {
             try {
                 dexFile = new DexFile(context.getPackageManager().getPackageInfo(context.getPackageName(), 0).applicationInfo.sourceDir);
                 Enumeration<String> enumerationEntries = dexFile.entries();
@@ -82,77 +82,77 @@ public class SdkMgr {
         } else {
             dexFile = null;
         }
-        if ("netease".equals(f27789c.getChannel()) && f27787a.size() == 1 && f27787a.containsKey("g_10086")) {
-            f27787a.put("netease", f27789c);
-            f27789c = f27787a.get("g_10086");
-            f27787a.remove("g_10086");
+        if ("netease".equals(f27018c.getChannel()) && f27016a.size() == 1 && f27016a.containsKey("g_10086")) {
+            f27016a.put("netease", f27018c);
+            f27018c = f27016a.get("g_10086");
+            f27016a.remove("g_10086");
             z = true;
         } else {
             z = false;
         }
-        if ("g_10086".equals(f27789c.getChannel()) && f27787a.size() > 1 && f27787a.containsKey("netease")) {
-            f27787a.put("g_10086", f27789c);
-            f27789c = f27787a.get("netease");
-            f27787a.remove("netease");
-        } else if (f27787a.containsKey("netease") && !z) {
-            f27788b.put("netease", f27787a.get("netease"));
-            f27787a.remove("netease");
+        if ("g_10086".equals(f27018c.getChannel()) && f27016a.size() > 1 && f27016a.containsKey("netease")) {
+            f27016a.put("g_10086", f27018c);
+            f27018c = f27016a.get("netease");
+            f27016a.remove("netease");
+        } else if (f27016a.containsKey("netease") && !z) {
+            f27017b.put("netease", f27016a.get("netease"));
+            f27016a.remove("netease");
         }
-        for (String str4 : f27788b.keySet()) {
-            SdkBase sdkBase = f27788b.get(str4);
+        for (String str4 : f27017b.keySet()) {
+            SdkBase sdkBase = f27017b.get(str4);
             if ("SdkUniSDKGuest".equals(sdkBase.getClass().getSimpleName()) || "SdkNeteaseGlobal".equals(sdkBase.getClass().getSimpleName()) || "SdkNeteaseAsia".equals(sdkBase.getClass().getSimpleName()) || "SdkQeon".equals(sdkBase.getClass().getSimpleName()) || "SdkBridge".equals(sdkBase.getClass().getSimpleName()) || sdkBase.getPropInt(ConstProp.INNER_MODE_SPECIAL_LOGIN_CHANNEL, 0) != 0) {
-                f27788b.put(f27789c.getChannel(), f27789c);
-                if (!str4.equals(f27789c.getChannel())) {
-                    f27788b.remove(str4);
+                f27017b.put(f27018c.getChannel(), f27018c);
+                if (!str4.equals(f27018c.getChannel())) {
+                    f27017b.remove(str4);
                 }
-                f27789c = sdkBase;
+                f27018c = sdkBase;
                 break;
             }
         }
-        if (!f27788b.isEmpty() && "facebook_sdk".equals(f27789c.getChannel())) {
-            Map<String, SdkBase> map = f27788b;
+        if (!f27017b.isEmpty() && "facebook_sdk".equals(f27018c.getChannel())) {
+            Map<String, SdkBase> map = f27017b;
             SdkBase sdkBase2 = map.get(map.keySet().iterator().next());
-            f27788b.put(f27789c.getChannel(), f27789c);
-            f27788b.remove(sdkBase2.getChannel());
-            f27789c = sdkBase2;
+            f27017b.put(f27018c.getChannel(), f27018c);
+            f27017b.remove(sdkBase2.getChannel());
+            f27018c = sdkBase2;
         }
         StringBuilder sb2 = new StringBuilder();
-        Map<String, SdkBase> map2 = f27787a;
+        Map<String, SdkBase> map2 = f27016a;
         if (map2 != null) {
             for (String str5 : map2.keySet()) {
                 if (sb2.length() > 0) {
                     sb2.append("+");
                 }
-                sb2.append(f27787a.get(str5).getChannel());
+                sb2.append(f27016a.get(str5).getChannel());
             }
         }
         StringBuilder sb3 = new StringBuilder();
-        Map<String, SdkBase> map3 = f27788b;
+        Map<String, SdkBase> map3 = f27017b;
         if (map3 != null) {
             for (String str6 : map3.keySet()) {
                 if (sb3.length() > 0) {
                     sb3.append("+");
                 }
-                sb3.append(f27788b.get(str6).getChannel());
+                sb3.append(f27017b.get(str6).getChannel());
             }
         }
-        String channel = f27789c.getChannel();
+        String channel = f27018c.getChannel();
         String string = sb2.toString();
         String string2 = sb3.toString();
-        StringBuilder sbI = AbstractC2594p.i("checkCurrentPlatform, inst=", channel, ", sdkMap=", string, ", loginSdkMap=");
+        StringBuilder sbI = AbstractC2552p.i("checkCurrentPlatform, inst=", channel, ", sdkMap=", string, ", loginSdkMap=");
         sbI.append(string2);
         Log.i(TAG, sbI.toString());
-        f27789c.b(f27788b);
-        f27789c.a(f27787a);
-        Map<String, SdkBase> map4 = f27787a;
+        f27018c.b(f27017b);
+        f27018c.a(f27016a);
+        Map<String, SdkBase> map4 = f27016a;
         if (map4 != null) {
             map4.clear();
-            f27787a = null;
+            f27016a = null;
         }
-        Map<String, SdkBase> map5 = f27788b;
+        Map<String, SdkBase> map5 = f27017b;
         if (map5 != null) {
             map5.clear();
-            f27788b = null;
+            f27017b = null;
         }
         if (dexFile != null) {
             try {
@@ -164,20 +164,20 @@ public class SdkMgr {
     }
 
     public static void destroyInst() {
-        Map<String, SdkBase> map = f27789c.loginSdkInstMap;
+        Map<String, SdkBase> map = f27018c.loginSdkInstMap;
         if (map != null) {
             map.clear();
         }
-        Map<String, SdkBase> map2 = f27789c.sdkInstMap;
+        Map<String, SdkBase> map2 = f27018c.sdkInstMap;
         if (map2 != null) {
             map2.clear();
         }
-        Map<String, SdkBase> map3 = f27788b;
+        Map<String, SdkBase> map3 = f27017b;
         if (map3 != null) {
             map3.clear();
-            f27788b = null;
+            f27017b = null;
         }
-        f27789c = null;
+        f27018c = null;
         HTTPQueue.clear();
     }
 
@@ -190,78 +190,78 @@ public class SdkMgr {
     }
 
     public static SdkDownload getDLInst() {
-        if (f27790d == null) {
+        if (f27019d == null) {
             synchronized (SdkDownload.class) {
                 try {
-                    if (f27790d == null) {
-                        f27790d = new SdkDownload();
+                    if (f27019d == null) {
+                        f27019d = new SdkDownload();
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f27790d;
+        return f27019d;
     }
 
     public static GamerInterface getInst() {
-        return f27789c;
+        return f27018c;
     }
 
     public static void init(Context context) throws Throwable {
-        f27787a = new HashMap();
-        f27788b = new HashMap();
-        if (f27789c == null) {
+        f27016a = new HashMap();
+        f27017b = new HashMap();
+        if (f27018c == null) {
             a(context);
             a(context, null);
         } else {
             Log.i(TAG, "setCtx again");
-            f27789c.setCtx(context);
+            f27018c.setCtx(context);
         }
     }
 
     public static GamerInterface getInst(String str) {
-        if (!TextUtils.isEmpty(str) && f27788b.containsKey(str)) {
-            SdkBase sdkBase = f27788b.get(str);
-            SdkBase sdkBase2 = f27789c;
+        if (!TextUtils.isEmpty(str) && f27017b.containsKey(str)) {
+            SdkBase sdkBase = f27017b.get(str);
+            SdkBase sdkBase2 = f27018c;
             sdkBase.hasInit = sdkBase2.hasInit;
             sdkBase2.loginSdkInstMap.remove(str);
-            SdkBase sdkBase3 = f27789c;
-            sdkBase3.loginSdkInstMap.put(sdkBase3.getChannel(), f27789c);
-            sdkBase.b(f27789c.loginSdkInstMap);
-            f27789c.loginSdkInstMap.clear();
-            sdkBase.a(f27789c.sdkInstMap);
-            f27789c.sdkInstMap.clear();
-            f27788b.put(f27789c.getChannel(), f27789c);
-            f27789c = sdkBase;
+            SdkBase sdkBase3 = f27018c;
+            sdkBase3.loginSdkInstMap.put(sdkBase3.getChannel(), f27018c);
+            sdkBase.b(f27018c.loginSdkInstMap);
+            f27018c.loginSdkInstMap.clear();
+            sdkBase.a(f27018c.sdkInstMap);
+            f27018c.sdkInstMap.clear();
+            f27017b.put(f27018c.getChannel(), f27018c);
+            f27018c = sdkBase;
         }
-        return f27789c;
+        return f27018c;
     }
 
     public static void init(Context context, String str) throws Throwable {
-        f27787a = new HashMap();
-        f27788b = new HashMap();
-        if (f27789c == null) {
+        f27016a = new HashMap();
+        f27017b = new HashMap();
+        if (f27018c == null) {
             a(context);
             a(context, str);
         } else {
             Log.i(TAG, "setCtx again");
-            f27789c.setCtx(context);
+            f27018c.setCtx(context);
         }
     }
 
     private static void a() {
-        if (f27789c == null) {
-            if (f27787a.containsKey("playpark")) {
-                f27789c = f27787a.get("playpark");
-                f27787a.remove("playpark");
+        if (f27018c == null) {
+            if (f27016a.containsKey("playpark")) {
+                f27018c = f27016a.get("playpark");
+                f27016a.remove("playpark");
                 return;
             }
-            Iterator<String> it = f27787a.keySet().iterator();
+            Iterator<String> it = f27016a.keySet().iterator();
             if (it.hasNext()) {
                 String next = it.next();
-                f27789c = f27787a.get(next);
-                f27787a.remove(next);
+                f27018c = f27016a.get(next);
+                f27016a.remove(next);
             }
         }
     }
@@ -275,47 +275,47 @@ public class SdkMgr {
             Log.d(TAG, "Class.forName(" + str + ")");
             Constructor<?>[] constructors = Class.forName(str).getConstructors();
             if (constructors != null) {
-                for (int i10 = 0; i10 < constructors.length; i10++) {
-                    Type[] genericParameterTypes = constructors[i10].getGenericParameterTypes();
+                for (int i7 = 0; i7 < constructors.length; i7++) {
+                    Type[] genericParameterTypes = constructors[i7].getGenericParameterTypes();
                     if (genericParameterTypes != null && genericParameterTypes.length == 1) {
-                        SdkBase sdkBase = (SdkBase) constructors[i10].newInstance(context);
+                        SdkBase sdkBase = (SdkBase) constructors[i7].newInstance(context);
                         sdkBase.setCtx(context);
                         String channel = sdkBase.getChannel();
-                        if (!"common".equals(channel) || (f27789c == null && f27787a.size() == 0)) {
-                            SdkBase sdkBase2 = f27789c;
+                        if (!"common".equals(channel) || (f27018c == null && f27016a.size() == 0)) {
+                            SdkBase sdkBase2 = f27018c;
                             if (sdkBase2 != null && "common".equals(sdkBase2.getChannel())) {
-                                f27789c = null;
+                                f27018c = null;
                             }
                             Log.i(TAG, "new instance " + channel + ": " + str);
                             if (!channel.equals("cc_record") && !channel.equals("ngshare") && !channel.equals("nstore") && !channel.equals("mm_10086") && !channel.equals("wo_app") && !channel.equals("mdo_mm_10086") && ((!channel.equals("play_telecom") || str.endsWith("PlayLogin")) && ((!channel.equals("play") || str.endsWith("Yixin")) && ((!channel.equals(ConstProp.NT_AUTH_NAME_YIXIN) || str.endsWith("Yixin")) && !channel.equals("playpark") && !channel.equals("google_play") && !channel.equals("google_play_mto") && !channel.equals("google_play_ck") && !channel.equals("tstore_ck") && !channel.equals("nstore_ck") && !channel.equals("olleh_ck") && !channel.equals("lgustore") && ((!channel.equals(ConstProp.NT_AUTH_NAME_JOYBOMB) || !str.endsWith("SdkJoybombPay")) && !channel.equals("google_play_jn") && !channel.equals("xinyou") && !channel.equals("helpshift") && !channel.equals("gpGameSrv") && !channel.equals("swrve") && !channel.equals("nmarket") && !channel.equals("ngadvert") && sdkBase.getPropInt(ConstProp.INNER_MODE_SECOND_CHANNEL, 0) == 0))))) {
                                 if (!channel.equals("g_10086") && !channel.equals("netease")) {
                                     if (str2 == null || channel.equals(str2)) {
-                                        SdkBase sdkBase3 = f27789c;
+                                        SdkBase sdkBase3 = f27018c;
                                         if (sdkBase3 == null) {
-                                            f27789c = sdkBase;
+                                            f27018c = sdkBase;
                                             return;
                                         }
-                                        if (!sdkBase3.getChannel().equals("g_10086") && !f27789c.getChannel().equals("netease")) {
+                                        if (!sdkBase3.getChannel().equals("g_10086") && !f27018c.getChannel().equals("netease")) {
                                             Log.e(TAG, "dup common SdkBase, put into loginSdkMap");
-                                            f27788b.put(channel, sdkBase);
+                                            f27017b.put(channel, sdkBase);
                                             return;
                                         }
-                                        f27787a.put(f27789c.getChannel(), f27789c);
-                                        f27789c = sdkBase;
+                                        f27016a.put(f27018c.getChannel(), f27018c);
+                                        f27018c = sdkBase;
                                         return;
                                     }
                                     return;
                                 }
-                                if (f27789c == null) {
-                                    f27789c = sdkBase;
+                                if (f27018c == null) {
+                                    f27018c = sdkBase;
                                     return;
                                 } else {
-                                    f27787a.put(channel, sdkBase);
+                                    f27016a.put(channel, sdkBase);
                                     return;
                                 }
                             }
                             Log.i(TAG, "tmpChannel=".concat(channel));
-                            f27787a.put(channel, sdkBase);
+                            f27016a.put(channel, sdkBase);
                             return;
                         }
                     }

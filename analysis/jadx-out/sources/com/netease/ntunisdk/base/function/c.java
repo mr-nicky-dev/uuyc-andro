@@ -8,25 +8,25 @@ import com.netease.ntunisdk.base.SdkMgr;
 import java.util.Locale;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static String f27928a;
+    private static String f27157a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static String f27929b;
+    private static String f27158b;
 
     public static String a() {
-        if (TextUtils.isEmpty(f27928a)) {
-            f27928a = b();
+        if (TextUtils.isEmpty(f27157a)) {
+            f27157a = b();
         }
-        if (TextUtils.isEmpty(f27928a)) {
+        if (TextUtils.isEmpty(f27157a)) {
             Locale locale = LocaleList.getDefault().get(0);
-            f27928a = locale != null ? locale.getCountry() : null;
+            f27157a = locale != null ? locale.getCountry() : null;
         }
-        return f27928a;
+        return f27157a;
     }
 
     private static String b() {
@@ -42,7 +42,7 @@ public final class c {
         if (TextUtils.isEmpty(strA)) {
             return null;
         }
-        if (TextUtils.isEmpty(f27929b)) {
+        if (TextUtils.isEmpty(f27158b)) {
             int identifier = context.getResources().getIdentifier("unisdk_country_codes", "array", context.getPackageName());
             if (identifier <= 0) {
                 return null;
@@ -50,11 +50,11 @@ public final class c {
             for (String str : context.getResources().getStringArray(identifier)) {
                 String[] strArrSplit = str.split(",");
                 if (strArrSplit[1].trim().equals(strA)) {
-                    f27929b = strArrSplit[0];
+                    f27158b = strArrSplit[0];
                     break;
                 }
             }
         }
-        return f27929b;
+        return f27158b;
     }
 }

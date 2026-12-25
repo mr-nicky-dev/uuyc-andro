@@ -27,7 +27,7 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class NetworkMonitorAutoDetect extends BroadcastReceiver implements NetworkChangeDetector {
     private static final long INVALID_NET_ID = -1;
@@ -47,7 +47,7 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
     private WifiManagerDelegate wifiManagerDelegate;
     private String wifiSSID;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class ConnectivityManagerDelegate {
         private final Set<Network> availableNetworks;
         private final ConnectivityManager connectivityManager;
@@ -170,10 +170,10 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
         public NetworkChangeDetector.IPAddress[] getIPAddresses(LinkProperties linkProperties) {
             NetworkChangeDetector.IPAddress[] iPAddressArr = new NetworkChangeDetector.IPAddress[linkProperties.getLinkAddresses().size()];
             Iterator<LinkAddress> it = linkProperties.getLinkAddresses().iterator();
-            int i10 = 0;
+            int i7 = 0;
             while (it.hasNext()) {
-                iPAddressArr[i10] = new NetworkChangeDetector.IPAddress(it.next().getAddress().getAddress());
-                i10++;
+                iPAddressArr[i7] = new NetworkChangeDetector.IPAddress(it.next().getAddress().getAddress());
+                i7++;
             }
             return iPAddressArr;
         }
@@ -263,7 +263,7 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class NetworkState {
         private final boolean connected;
         private final int subtype;
@@ -271,12 +271,12 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
         private final int underlyingNetworkSubtypeForVpn;
         private final int underlyingNetworkTypeForVpn;
 
-        public NetworkState(boolean z, int i10, int i11, int i12, int i13) {
+        public NetworkState(boolean z, int i7, int i10, int i11, int i12) {
             this.connected = z;
-            this.type = i10;
-            this.subtype = i11;
-            this.underlyingNetworkTypeForVpn = i12;
-            this.underlyingNetworkSubtypeForVpn = i13;
+            this.type = i7;
+            this.subtype = i10;
+            this.underlyingNetworkTypeForVpn = i11;
+            this.underlyingNetworkSubtypeForVpn = i12;
         }
 
         public int getNetworkSubType() {
@@ -300,7 +300,7 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @SuppressLint({"NewApi"})
     public class SimpleNetworkCallback extends ConnectivityManager.NetworkCallback {
         final Set<Network> availableNetworks;
@@ -350,8 +350,8 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
         }
 
         @Override // android.net.ConnectivityManager.NetworkCallback
-        public void onLosing(Network network, int i10) {
-            Logging.d(NetworkMonitorAutoDetect.TAG, "Network " + network.toString() + " is about to lose in " + i10 + "ms");
+        public void onLosing(Network network, int i7) {
+            Logging.d(NetworkMonitorAutoDetect.TAG, "Network " + network.toString() + " is about to lose in " + i7 + "ms");
         }
 
         @Override // android.net.ConnectivityManager.NetworkCallback
@@ -364,7 +364,7 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class WifiDirectManagerDelegate extends BroadcastReceiver {
         private static final int WIFI_P2P_NETWORK_HANDLE = 0;
         private final Context context;
@@ -389,7 +389,7 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
                         wifiP2pManager.requestGroupInfo(wifiP2pManager.initialize(context, context.getMainLooper(), null), new WifiP2pManager.GroupInfoListener() { // from class: org.webrtc.a
                             @Override // android.net.wifi.p2p.WifiP2pManager.GroupInfoListener
                             public final void onGroupInfoAvailable(WifiP2pGroup wifiP2pGroup) {
-                                this.f42961a.lambda$new$0(wifiP2pGroup);
+                                this.f43388a.lambda$new$0(wifiP2pGroup);
                             }
                         });
                     }
@@ -408,8 +408,8 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
             try {
                 ArrayList list = Collections.list(NetworkInterface.getByName(wifiP2pGroup.getInterface()).getInetAddresses());
                 NetworkChangeDetector.IPAddress[] iPAddressArr = new NetworkChangeDetector.IPAddress[list.size()];
-                for (int i10 = 0; i10 < list.size(); i10++) {
-                    iPAddressArr[i10] = new NetworkChangeDetector.IPAddress(((InetAddress) list.get(i10)).getAddress());
+                for (int i7 = 0; i7 < list.size(); i7++) {
+                    iPAddressArr[i7] = new NetworkChangeDetector.IPAddress(((InetAddress) list.get(i7)).getAddress());
                 }
                 NetworkChangeDetector.NetworkInformation networkInformation = new NetworkChangeDetector.NetworkInformation(wifiP2pGroup.getInterface(), NetworkChangeDetector.ConnectionType.CONNECTION_WIFI, NetworkChangeDetector.ConnectionType.CONNECTION_NONE, 0L, iPAddressArr);
                 this.wifiP2pNetworkInfo = networkInformation;
@@ -419,8 +419,8 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
             }
         }
 
-        private void onWifiP2pStateChange(int i10) {
-            if (i10 == 1) {
+        private void onWifiP2pStateChange(int i7) {
+            if (i7 == 1) {
                 this.wifiP2pNetworkInfo = null;
                 this.observer.onNetworkDisconnect(0L);
             }
@@ -513,12 +513,12 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
         this.observer.onConnectionTypeChanged(connectionType);
     }
 
-    private static NetworkChangeDetector.ConnectionType getConnectionType(boolean z, int i10, int i11) {
+    private static NetworkChangeDetector.ConnectionType getConnectionType(boolean z, int i7, int i10) {
         if (!z) {
             return NetworkChangeDetector.ConnectionType.CONNECTION_NONE;
         }
-        if (i10 == 0) {
-            switch (i11) {
+        if (i7 == 0) {
+            switch (i10) {
                 case 1:
                 case 2:
                 case 4:
@@ -547,17 +547,17 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
                     return NetworkChangeDetector.ConnectionType.CONNECTION_5G;
             }
         }
-        if (i10 == 1) {
+        if (i7 == 1) {
             return NetworkChangeDetector.ConnectionType.CONNECTION_WIFI;
         }
-        if (i10 == 6) {
+        if (i7 == 6) {
             return NetworkChangeDetector.ConnectionType.CONNECTION_4G;
         }
-        if (i10 == 7) {
+        if (i7 == 7) {
             return NetworkChangeDetector.ConnectionType.CONNECTION_BLUETOOTH;
         }
-        if (i10 != 9) {
-            return i10 != 17 ? NetworkChangeDetector.ConnectionType.CONNECTION_UNKNOWN : NetworkChangeDetector.ConnectionType.CONNECTION_VPN;
+        if (i7 != 9) {
+            return i7 != 17 ? NetworkChangeDetector.ConnectionType.CONNECTION_UNKNOWN : NetworkChangeDetector.ConnectionType.CONNECTION_VPN;
         }
         return NetworkChangeDetector.ConnectionType.CONNECTION_ETHERNET;
     }
@@ -694,7 +694,7 @@ public class NetworkMonitorAutoDetect extends BroadcastReceiver implements Netwo
         return this.connectivityManagerDelegate.supportNetworkCallback();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class WifiManagerDelegate {
         private final Context context;
 

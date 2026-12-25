@@ -2,20 +2,20 @@ package G2;
 
 import android.view.View;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class c extends Qe.b {
+public final class c extends io.sentry.config.a {
 
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f6295a;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ int f6894d;
 
-    public /* synthetic */ c(int i10) {
-        this.f6295a = i10;
+    public /* synthetic */ c(int i7) {
+        this.f6894d = i7;
     }
 
-    @Override // Qe.b
-    public final void A(Object obj, float f10) {
-        switch (this.f6295a) {
+    @Override // io.sentry.config.a
+    public final void L(Object obj, float f10) {
+        switch (this.f6894d) {
             case 0:
                 ((View) obj).setY(f10);
                 break;
@@ -40,9 +40,9 @@ public final class c extends Qe.b {
         }
     }
 
-    @Override // Qe.b
+    @Override // io.sentry.config.a
     public final float r(Object obj) {
-        switch (this.f6295a) {
+        switch (this.f6894d) {
             case 0:
                 return ((View) obj).getY();
             case 1:

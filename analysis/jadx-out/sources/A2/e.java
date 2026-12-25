@@ -7,78 +7,78 @@ import android.view.animation.AccelerateInterpolator;
 import android.view.animation.AnimationUtils;
 import android.widget.ListView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e implements View.OnTouchListener {
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public static final int f1182r = ViewConfiguration.getTapTimeout();
+    public static final int f1181r = ViewConfiguration.getTapTimeout();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final a f1183a;
+    public final a f1182a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final AccelerateInterpolator f1184b;
+    public final AccelerateInterpolator f1183b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final View f1185c;
+    public final View f1184c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public b f1186d;
+    public b f1185d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final float[] f1187e;
+    public final float[] f1186e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final float[] f1188f;
+    public final float[] f1187f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final int f1189g;
+    public final int f1188g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final int f1190h;
+    public final int f1189h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final float[] f1191i;
+    public final float[] f1190i;
     public final float[] j;
     public final float[] k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public boolean f1192l;
+    public boolean f1191l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public boolean f1193m;
+    public boolean f1192m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public boolean f1194n;
+    public boolean f1193n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public boolean f1195o;
+    public boolean f1194o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public boolean f1196p;
+    public boolean f1195p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public final ListView f1197q;
+    public final ListView f1196q;
 
     public e(ListView listView) {
         a aVar = new a();
-        aVar.f1175e = Long.MIN_VALUE;
-        aVar.f1177g = -1L;
-        aVar.f1176f = 0L;
-        this.f1183a = aVar;
-        this.f1184b = new AccelerateInterpolator();
+        aVar.f1174e = Long.MIN_VALUE;
+        aVar.f1176g = -1L;
+        aVar.f1175f = 0L;
+        this.f1182a = aVar;
+        this.f1183b = new AccelerateInterpolator();
         float[] fArr = {0.0f, 0.0f};
-        this.f1187e = fArr;
+        this.f1186e = fArr;
         float[] fArr2 = {Float.MAX_VALUE, Float.MAX_VALUE};
-        this.f1188f = fArr2;
+        this.f1187f = fArr2;
         float[] fArr3 = {0.0f, 0.0f};
-        this.f1191i = fArr3;
+        this.f1190i = fArr3;
         float[] fArr4 = {0.0f, 0.0f};
         this.j = fArr4;
         float[] fArr5 = {Float.MAX_VALUE, Float.MAX_VALUE};
         this.k = fArr5;
-        this.f1185c = listView;
+        this.f1184c = listView;
         float f10 = Resources.getSystem().getDisplayMetrics().density;
         float f11 = ((int) ((1575.0f * f10) + 0.5f)) / 1000.0f;
         fArr5[0] = f11;
@@ -86,17 +86,17 @@ public final class e implements View.OnTouchListener {
         float f12 = ((int) ((f10 * 315.0f) + 0.5f)) / 1000.0f;
         fArr4[0] = f12;
         fArr4[1] = f12;
-        this.f1189g = 1;
+        this.f1188g = 1;
         fArr2[0] = Float.MAX_VALUE;
         fArr2[1] = Float.MAX_VALUE;
         fArr[0] = 0.2f;
         fArr[1] = 0.2f;
         fArr3[0] = 0.001f;
         fArr3[1] = 0.001f;
-        this.f1190h = f1182r;
-        aVar.f1171a = 500;
-        aVar.f1172b = 500;
-        this.f1197q = listView;
+        this.f1189h = f1181r;
+        aVar.f1170a = 500;
+        aVar.f1171b = 500;
+        this.f1196q = listView;
     }
 
     public static float b(float f10, float f11, float f12) {
@@ -110,12 +110,12 @@ public final class e implements View.OnTouchListener {
     /* JADX WARN: Code duplicated, block: B:13:0x003c  */
     /* JADX WARN: Code duplicated, block: B:15:0x004b  */
     /* JADX WARN: Code duplicated, block: B:17:0x0051  */
-    public final float a(int i10, float f10, float f11, float f12) {
+    public final float a(int i7, float f10, float f11, float f12) {
         float fB;
         float interpolation;
-        float fB2 = b(this.f1187e[i10] * f11, 0.0f, this.f1188f[i10]);
+        float fB2 = b(this.f1186e[i7] * f11, 0.0f, this.f1187f[i7]);
         float fC = c(f11 - f10, fB2) - c(f10, fB2);
-        AccelerateInterpolator accelerateInterpolator = this.f1184b;
+        AccelerateInterpolator accelerateInterpolator = this.f1183b;
         if (fC >= 0.0f) {
             if (fC > 0.0f) {
                 interpolation = accelerateInterpolator.getInterpolation(fC);
@@ -125,9 +125,9 @@ public final class e implements View.OnTouchListener {
             if (fB == 0.0f) {
                 return 0.0f;
             }
-            float f13 = this.f1191i[i10];
-            float f14 = this.j[i10];
-            float f15 = this.k[i10];
+            float f13 = this.f1190i[i7];
+            float f14 = this.j[i7];
+            float f15 = this.k[i7];
             float f16 = f13 * f12;
             return fB > 0.0f ? b(fB * f16, f14, f15) : -b((-fB) * f16, f14, f15);
         }
@@ -136,9 +136,9 @@ public final class e implements View.OnTouchListener {
         if (fB == 0.0f) {
             return 0.0f;
         }
-        float f17 = this.f1191i[i10];
-        float f18 = this.j[i10];
-        float f19 = this.k[i10];
+        float f17 = this.f1190i[i7];
+        float f18 = this.j[i7];
+        float f19 = this.k[i7];
         float f110 = f17 * f12;
         if (fB > 0.0f) {
         }
@@ -146,17 +146,17 @@ public final class e implements View.OnTouchListener {
 
     public final float c(float f10, float f11) {
         if (f11 != 0.0f) {
-            int i10 = this.f1189g;
-            if (i10 == 0 || i10 == 1) {
+            int i7 = this.f1188g;
+            if (i7 == 0 || i7 == 1) {
                 if (f10 < f11) {
                     if (f10 >= 0.0f) {
                         return 1.0f - (f10 / f11);
                     }
-                    if (this.f1195o && i10 == 1) {
+                    if (this.f1194o && i7 == 1) {
                         return 1.0f;
                     }
                 }
-            } else if (i10 == 2 && f10 < 0.0f) {
+            } else if (i7 == 2 && f10 < 0.0f) {
                 return f10 / (-f11);
             }
         }
@@ -164,37 +164,37 @@ public final class e implements View.OnTouchListener {
     }
 
     public final void d() {
-        int i10 = 0;
-        if (this.f1193m) {
-            this.f1195o = false;
+        int i7 = 0;
+        if (this.f1192m) {
+            this.f1194o = false;
             return;
         }
         long jCurrentAnimationTimeMillis = AnimationUtils.currentAnimationTimeMillis();
-        a aVar = this.f1183a;
-        int i11 = (int) (jCurrentAnimationTimeMillis - aVar.f1175e);
-        int i12 = aVar.f1172b;
-        if (i11 > i12) {
-            i10 = i12;
-        } else if (i11 >= 0) {
-            i10 = i11;
+        a aVar = this.f1182a;
+        int i10 = (int) (jCurrentAnimationTimeMillis - aVar.f1174e);
+        int i11 = aVar.f1171b;
+        if (i10 > i11) {
+            i7 = i11;
+        } else if (i10 >= 0) {
+            i7 = i10;
         }
-        aVar.f1179i = i10;
-        aVar.f1178h = aVar.a(jCurrentAnimationTimeMillis);
-        aVar.f1177g = jCurrentAnimationTimeMillis;
+        aVar.f1178i = i7;
+        aVar.f1177h = aVar.a(jCurrentAnimationTimeMillis);
+        aVar.f1176g = jCurrentAnimationTimeMillis;
     }
 
     public final boolean e() {
         ListView listView;
         int count;
-        a aVar = this.f1183a;
-        float f10 = aVar.f1174d;
+        a aVar = this.f1182a;
+        float f10 = aVar.f1173d;
         int iAbs = (int) (f10 / Math.abs(f10));
-        Math.abs(aVar.f1173c);
-        if (iAbs != 0 && (count = (listView = this.f1197q).getCount()) != 0) {
+        Math.abs(aVar.f1172c);
+        if (iAbs != 0 && (count = (listView = this.f1196q).getCount()) != 0) {
             int childCount = listView.getChildCount();
             int firstVisiblePosition = listView.getFirstVisiblePosition();
-            int i10 = firstVisiblePosition + childCount;
-            if (iAbs <= 0 ? !(iAbs >= 0 || (firstVisiblePosition <= 0 && listView.getChildAt(0).getTop() >= 0)) : !(i10 >= count && listView.getChildAt(childCount - 1).getBottom() <= listView.getHeight())) {
+            int i7 = firstVisiblePosition + childCount;
+            if (iAbs <= 0 ? !(iAbs >= 0 || (firstVisiblePosition <= 0 && listView.getChildAt(0).getTop() >= 0)) : !(i7 >= count && listView.getChildAt(childCount - 1).getBottom() <= listView.getHeight())) {
                 return true;
             }
         }
@@ -213,7 +213,7 @@ public final class e implements View.OnTouchListener {
     public final boolean onTouch(android.view.View r8, android.view.MotionEvent r9) {
         /*
             r7 = this;
-            boolean r0 = r7.f1196p
+            boolean r0 = r7.f1195p
             r1 = 0
             if (r0 != 0) goto L7
             goto L7c
@@ -231,13 +231,13 @@ public final class e implements View.OnTouchListener {
             r7.d()
             return r1
         L1b:
-            r7.f1194n = r2
-            r7.f1192l = r1
+            r7.f1193n = r2
+            r7.f1191l = r1
         L1f:
             float r0 = r9.getX()
             int r3 = r8.getWidth()
             float r3 = (float) r3
-            android.view.View r4 = r7.f1185c
+            android.view.View r4 = r7.f1184c
             int r5 = r4.getWidth()
             float r5 = (float) r5
             float r0 = r7.a(r1, r0, r3, r5)
@@ -247,35 +247,35 @@ public final class e implements View.OnTouchListener {
             int r3 = r4.getHeight()
             float r3 = (float) r3
             float r8 = r7.a(r2, r9, r8, r3)
-            A2.a r9 = r7.f1183a
-            r9.f1173c = r0
-            r9.f1174d = r8
-            boolean r8 = r7.f1195o
+            A2.a r9 = r7.f1182a
+            r9.f1172c = r0
+            r9.f1173d = r8
+            boolean r8 = r7.f1194o
             if (r8 != 0) goto L7c
             boolean r8 = r7.e()
             if (r8 == 0) goto L7c
-            A2.b r8 = r7.f1186d
+            A2.b r8 = r7.f1185d
             if (r8 != 0) goto L60
             A2.b r8 = new A2.b
             r8.<init>(r1, r7)
-            r7.f1186d = r8
+            r7.f1185d = r8
         L60:
-            r7.f1195o = r2
-            r7.f1193m = r2
-            boolean r8 = r7.f1192l
+            r7.f1194o = r2
+            r7.f1192m = r2
+            boolean r8 = r7.f1191l
             if (r8 != 0) goto L75
-            int r8 = r7.f1190h
+            int r8 = r7.f1189h
             if (r8 <= 0) goto L75
-            A2.b r9 = r7.f1186d
+            A2.b r9 = r7.f1185d
             long r5 = (long) r8
-            java.util.WeakHashMap r8 = p306v2.Q.f47586a
+            java.util.WeakHashMap r8 = p305v2.O.f47660a
             r4.postOnAnimationDelayed(r9, r5)
             goto L7a
         L75:
-            A2.b r8 = r7.f1186d
+            A2.b r8 = r7.f1185d
             r8.run()
         L7a:
-            r7.f1192l = r2
+            r7.f1191l = r2
         L7c:
             return r1
         */

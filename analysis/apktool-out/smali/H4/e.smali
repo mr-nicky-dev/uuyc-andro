@@ -1,6 +1,6 @@
 .class public final LH4/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -38,7 +38,7 @@
 
 .field public final q:LF4/a;
 
-.field public final r:Lr8/a;
+.field public final r:LU3/i;
 
 .field public final s:LF4/b;
 
@@ -48,7 +48,7 @@
 
 .field public final v:Z
 
-.field public final w:Lj8/c;
+.field public final w:Lm8/b;
 
 .field public final x:Lu8/a;
 
@@ -56,7 +56,7 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/List;Lz4/g;Ljava/lang/String;JIJLjava/lang/String;Ljava/util/List;LF4/d;IIIFFFFLF4/a;Lr8/a;Ljava/util/List;ILF4/b;ZLj8/c;Lu8/a;I)V
+.method public constructor <init>(Ljava/util/List;Lz4/g;Ljava/lang/String;JIJLjava/lang/String;Ljava/util/List;LF4/d;IIIFFFFLF4/a;LU3/i;Ljava/util/List;ILF4/b;ZLm8/b;Lu8/a;I)V
     .locals 0
 
     .line 1
@@ -124,7 +124,7 @@
     move-object/from16 p1, p20
 
     .line 19
-    iput-object p1, p0, LH4/e;->r:Lr8/a;
+    iput-object p1, p0, LH4/e;->r:LU3/i;
 
     move-object/from16 p1, p21
 
@@ -149,7 +149,7 @@
     move-object/from16 p1, p25
 
     .line 24
-    iput-object p1, p0, LH4/e;->w:Lj8/c;
+    iput-object p1, p0, LH4/e;->w:Lm8/b;
 
     move-object/from16 p1, p26
 

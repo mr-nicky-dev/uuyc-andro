@@ -1,21 +1,21 @@
 .class public abstract LB/A;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LB/X;
+.implements LB/W;
 
 
 # instance fields
 .field public final a:Ljava/lang/Object;
 
-.field public final b:LB/X;
+.field public final b:LB/W;
 
 .field public final c:Ljava/util/HashSet;
 
 
 # direct methods
-.method public constructor <init>(LB/X;)V
+.method public constructor <init>(LB/W;)V
     .locals 1
 
     .line 1
@@ -50,7 +50,7 @@
 
     .line 17
     .line 18
-    iput-object p1, p0, LB/A;->b:LB/X;
+    iput-object p1, p0, LB/A;->b:LB/W;
 
     .line 19
     .line 20
@@ -59,15 +59,15 @@
 
 
 # virtual methods
-.method public T()LB/V;
+.method public N()LB/U;
     .locals 1
 
     .line 1
-    iget-object v0, p0, LB/A;->b:LB/X;
+    iget-object v0, p0, LB/A;->b:LB/W;
 
     .line 2
     .line 3
-    invoke-interface {v0}, LB/X;->T()LB/V;
+    invoke-interface {v0}, LB/W;->N()LB/U;
 
     .line 4
     .line 5
@@ -121,7 +121,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, LB/A;->b:LB/X;
+    iget-object v0, p0, LB/A;->b:LB/W;
 
     .line 2
     .line 3
@@ -218,11 +218,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, LB/A;->b:LB/X;
+    iget-object v0, p0, LB/A;->b:LB/W;
 
     .line 2
     .line 3
-    invoke-interface {v0}, LB/X;->getFormat()I
+    invoke-interface {v0}, LB/W;->getFormat()I
 
     .line 4
     .line 5
@@ -237,11 +237,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, LB/A;->b:LB/X;
+    iget-object v0, p0, LB/A;->b:LB/W;
 
     .line 2
     .line 3
-    invoke-interface {v0}, LB/X;->l()I
+    invoke-interface {v0}, LB/W;->l()I
 
     .line 4
     .line 5
@@ -256,11 +256,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, LB/A;->b:LB/X;
+    iget-object v0, p0, LB/A;->b:LB/W;
 
     .line 2
     .line 3
-    invoke-interface {v0}, LB/X;->m()I
+    invoke-interface {v0}, LB/W;->m()I
 
     .line 4
     .line 5
@@ -271,15 +271,15 @@
     return v0
 .end method
 
-.method public final q()[LI4/d;
+.method public final q()[LI4/c;
     .locals 1
 
     .line 1
-    iget-object v0, p0, LB/A;->b:LB/X;
+    iget-object v0, p0, LB/A;->b:LB/W;
 
     .line 2
     .line 3
-    invoke-interface {v0}, LB/X;->q()[LI4/d;
+    invoke-interface {v0}, LB/W;->q()[LI4/c;
 
     .line 4
     .line 5

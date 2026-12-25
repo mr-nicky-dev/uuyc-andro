@@ -1,106 +1,44 @@
 package B;
 
-import D.C0;
-import D.C0289b0;
-import D.C0299g0;
+import D.C0286b0;
+import D.C0296g0;
 import D.D0;
-import D.F0;
-import D.InterfaceC0287a0;
-import com.xiaomi.mipush.sdk.Constants;
-import java.util.UUID;
+import android.util.Size;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class F implements C0 {
+public final class F {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f1707a;
+    public static final D.Q f1755a;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final C0289b0 f1708b;
-
-    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
-    public F() {
-        this(C0289b0.m(), 0);
-        this.f1707a = 0;
-    }
-
-    @Override // B.InterfaceC0130y
-    public final InterfaceC0287a0 i() {
-        switch (this.f1707a) {
-            case 0:
-                break;
+    /* JADX WARN: Type inference fix 'apply assigned field type' failed
+    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$UnknownArg
+    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
+    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
+    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
+     */
+    static {
+        Object size = new Size(640, 480);
+        Size size2 = K.a.f8585b;
+        O.c cVar = new O.c();
+        cVar.f10244a = size2;
+        cVar.f10245b = 1;
+        Object bVar = new O.b(O.a.f10239a, cVar, null);
+        C0286b0 c0286b0 = (C0286b0) new U7.e(2).f13835a;
+        c0286b0.p(D.U.f4080m0, size);
+        c0286b0.p(D0.f4006v0, 1);
+        c0286b0.p(D.U.f4075h0, 0);
+        c0286b0.p(D.U.f4083p0, bVar);
+        C0098x c0098x = C0098x.f1970d;
+        if (!c0098x.equals(c0098x)) {
+            throw new UnsupportedOperationException("ImageAnalysis currently only supports SDR");
         }
-        return this.f1708b;
-    }
-
-    @Override // D.C0
-    public final D0 k() {
-        switch (this.f1707a) {
-            case 0:
-                return new D.Q(C0299g0.k(this.f1708b));
-            default:
-                return new P.e(C0299g0.k(this.f1708b));
-        }
-    }
-
-    public F(C0289b0 c0289b0, int i10) {
-        Object objD;
-        Object objD2;
-        this.f1707a = i10;
-        switch (i10) {
-            case 1:
-                this.f1708b = c0289b0;
-                Object objD3 = null;
-                try {
-                    objD = c0289b0.d(H.m.f6886F0);
-                    break;
-                } catch (IllegalArgumentException unused) {
-                    objD = null;
-                }
-                Class cls = (Class) objD;
-                if (cls != null && !cls.equals(P.d.class)) {
-                    throw new IllegalArgumentException("Invalid target class configuration for " + this + ": " + cls);
-                }
-                this.f1708b.q(D0.f3647z0, F0.f3654e);
-                C0289b0 c0289b1 = this.f1708b;
-                c0289b1.q(H.m.f6886F0, P.d.class);
-                try {
-                    objD3 = c0289b1.d(H.m.f6885E0);
-                    break;
-                } catch (IllegalArgumentException unused2) {
-                }
-                if (objD3 == null) {
-                    c0289b1.q(H.m.f6885E0, P.d.class.getCanonicalName() + Constants.ACCEPT_TIME_SEPARATOR_SERVER + UUID.randomUUID());
-                    return;
-                }
-                return;
-            default:
-                this.f1708b = c0289b0;
-                Object objD4 = null;
-                try {
-                    objD2 = c0289b0.d(H.m.f6886F0);
-                    break;
-                } catch (IllegalArgumentException unused3) {
-                    objD2 = null;
-                }
-                Class cls2 = (Class) objD2;
-                if (cls2 != null && !cls2.equals(I.class)) {
-                    throw new IllegalArgumentException("Invalid target class configuration for " + this + ": " + cls2);
-                }
-                this.f1708b.q(D0.f3647z0, F0.f3652c);
-                C0289b0 c0289b2 = this.f1708b;
-                c0289b2.q(H.m.f6886F0, I.class);
-                try {
-                    objD4 = c0289b2.d(H.m.f6885E0);
-                    break;
-                } catch (IllegalArgumentException unused4) {
-                }
-                if (objD4 == null) {
-                    c0289b2.q(H.m.f6885E0, I.class.getCanonicalName() + Constants.ACCEPT_TIME_SEPARATOR_SERVER + UUID.randomUUID());
-                    return;
-                }
-                return;
-        }
+        c0286b0.p(D.T.f4074g0, c0098x);
+        f1755a = new D.Q(C0296g0.j(c0286b0));
     }
 }

@@ -1,31 +1,31 @@
 package com.remote.proto;
 
-import Oe.k;
-import p027bc.C1317k3;
-import p027bc.C1371q3;
+import Qe.k;
+import p057dc.C1507k3;
+import p057dc.C1561q3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class FileTransferConfirmRecvResp extends FileTransferFtpRecvResp {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public long f29604e;
+    public long f28819e;
 
     public FileTransferConfirmRecvResp() {
         super(0);
     }
 
     @Override // com.remote.proto.FileTransferFtpRecvResp
-    public final void c(C1371q3 c1371q3) {
-        k.e(c1371q3, "fileTransferFtpResponse");
-        C1317k3 c1317k3 = c1371q3.f21662f;
-        if (c1317k3 != null) {
-            this.f29604e = c1317k3.f21478g;
-            d(c1317k3.f21477f);
+    public final void c(C1561q3 c1561q3) {
+        k.e(c1561q3, "fileTransferFtpResponse");
+        C1507k3 c1507k3 = c1561q3.f32886f;
+        if (c1507k3 != null) {
+            this.f28819e = c1507k3.f32702g;
+            d(c1507k3.f32701f);
         }
     }
 
     public final long e() {
-        return this.f29604e;
+        return this.f28819e;
     }
 }

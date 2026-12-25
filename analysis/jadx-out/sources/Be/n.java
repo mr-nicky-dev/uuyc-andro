@@ -1,0 +1,12 @@
+package Be;
+
+import java.util.Collection;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+/* JADX INFO: loaded from: classes2.dex */
+public abstract class n extends p143je.c {
+    public static int h0(Iterable iterable, int i7) {
+        Qe.k.e(iterable, "<this>");
+        return iterable instanceof Collection ? ((Collection) iterable).size() : i7;
+    }
+}

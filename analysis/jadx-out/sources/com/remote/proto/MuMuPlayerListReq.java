@@ -1,34 +1,33 @@
 package com.remote.proto;
 
-import Uf.m;
+import Be.m;
+import Be.t;
 import com.netease.ntunisdk.base.ConstProp;
 import java.util.ArrayList;
-import p027bc.C1318k4;
-import p027bc.C1336m4;
-import p027bc.U3;
-import p370ze.l;
-import p370ze.s;
+import p057dc.C1508k4;
+import p057dc.C1526m4;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class MuMuPlayerListReq extends MuMuOperateReq {
 
-    /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public boolean f29641l;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public boolean f28855b;
 
-    /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final ArrayList f29642m;
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final ArrayList f28856c;
 
     public MuMuPlayerListReq() {
         super(0);
-        this.f29642m = new ArrayList();
+        this.f28856c = new ArrayList();
     }
 
-    @Override // p277t5.a
-    public final U3 q() {
-        U3 u3Q = super.q();
-        boolean z = this.f29641l;
-        s sVar = s.f49141a;
-        return U3.c(u3Q, null, null, new C1318k4(new C1336m4(z, sVar, !z ? l.O0(this.f29642m) : sVar, m.f14340d), null, null, ConstProp.NT_SHARE_TYPE_XIAN_LIAO), null, null, null, null, null, null, null, null, null, null, 536870879);
+    @Override // android.support.v4.media.session.f
+    public final U3 u() {
+        U3 u3U = super.u();
+        boolean z = this.f28855b;
+        t tVar = t.f2604a;
+        return U3.c(u3U, null, null, new C1508k4(new C1526m4(z, tVar, !z ? m.X0(this.f28856c) : tVar, Wf.m.f15221d), null, null, ConstProp.NT_SHARE_TYPE_XIAN_LIAO), null, null, null, null, null, null, null, null, null, null, 536870879);
     }
 }

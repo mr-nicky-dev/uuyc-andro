@@ -1,5 +1,6 @@
 package com.meizu.cloud.pushsdk.util;
 
+import Z.AbstractC0945a;
 import android.text.TextUtils;
 import com.meizu.cloud.pushinternal.DebugLogger;
 import com.sensorsdata.analytics.android.sdk.util.Base64Coder;
@@ -11,22 +12,21 @@ import java.security.interfaces.RSAPublicKey;
 import java.security.spec.InvalidKeySpecException;
 import java.security.spec.X509EncodedKeySpec;
 import javax.crypto.Cipher;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final Charset f27117a = Charset.forName(Base64Coder.CHARSET_UTF8);
+    private static final Charset f26346a = Charset.forName(Base64Coder.CHARSET_UTF8);
 
     public static String a(String str, String str2) {
         if (str != null) {
             try {
                 if (!TextUtils.isEmpty(str2)) {
-                    return new String(a(a(str), b(str2)), f27117a);
+                    return new String(a(a(str), b(str2)), f26346a);
                 }
             } catch (Exception e5) {
-                c0.u(e5, new StringBuilder("decrypt "), "RSAUtils");
+                AbstractC0945a.y(e5, new StringBuilder("decrypt "), "RSAUtils");
             }
         }
         return null;

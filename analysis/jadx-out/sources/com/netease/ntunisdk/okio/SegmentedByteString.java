@@ -6,51 +6,51 @@ import java.nio.ByteBuffer;
 import java.nio.charset.Charset;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class SegmentedByteString extends ByteString {
     final transient int[] directory;
     final transient byte[][] segments;
 
-    public SegmentedByteString(Buffer buffer, int i10) {
+    public SegmentedByteString(Buffer buffer, int i7) {
         super(null);
-        Util.checkOffsetAndCount(buffer.size, 0L, i10);
+        Util.checkOffsetAndCount(buffer.size, 0L, i7);
         Segment segment = buffer.head;
+        int i10 = 0;
         int i11 = 0;
         int i12 = 0;
-        int i13 = 0;
-        while (i12 < i10) {
-            int i14 = segment.limit;
-            int i15 = segment.pos;
-            if (i14 == i15) {
+        while (i11 < i7) {
+            int i13 = segment.limit;
+            int i14 = segment.pos;
+            if (i13 == i14) {
                 throw new AssertionError("s.limit == s.pos");
             }
-            i12 += i14 - i15;
-            i13++;
+            i11 += i13 - i14;
+            i12++;
             segment = segment.next;
         }
-        this.segments = new byte[i13][];
-        this.directory = new int[i13 * 2];
+        this.segments = new byte[i12][];
+        this.directory = new int[i12 * 2];
         Segment segment2 = buffer.head;
-        int i16 = 0;
-        while (i11 < i10) {
+        int i15 = 0;
+        while (i10 < i7) {
             byte[][] bArr = this.segments;
-            bArr[i16] = segment2.data;
-            int i17 = segment2.limit;
-            int i18 = segment2.pos;
-            int i19 = (i17 - i18) + i11;
-            i11 = i19 > i10 ? i10 : i19;
+            bArr[i15] = segment2.data;
+            int i16 = segment2.limit;
+            int i17 = segment2.pos;
+            int i18 = (i16 - i17) + i10;
+            i10 = i18 > i7 ? i7 : i18;
             int[] iArr = this.directory;
-            iArr[i16] = i11;
-            iArr[bArr.length + i16] = i18;
+            iArr[i15] = i10;
+            iArr[bArr.length + i15] = i17;
             segment2.shared = true;
-            i16++;
+            i15++;
             segment2 = segment2.next;
         }
     }
 
-    private int segment(int i10) {
-        int iBinarySearch = Arrays.binarySearch(this.directory, 0, this.segments.length, i10 + 1);
+    private int segment(int i7) {
+        int iBinarySearch = Arrays.binarySearch(this.directory, 0, this.segments.length, i7 + 1);
         return iBinarySearch >= 0 ? iBinarySearch : ~iBinarySearch;
     }
 
@@ -92,40 +92,40 @@ final class SegmentedByteString extends ByteString {
     }
 
     @Override // com.netease.ntunisdk.okio.ByteString
-    public byte getByte(int i10) {
-        Util.checkOffsetAndCount(this.directory[this.segments.length - 1], i10, 1L);
-        int iSegment = segment(i10);
-        int i11 = iSegment == 0 ? 0 : this.directory[iSegment - 1];
+    public byte getByte(int i7) {
+        Util.checkOffsetAndCount(this.directory[this.segments.length - 1], i7, 1L);
+        int iSegment = segment(i7);
+        int i10 = iSegment == 0 ? 0 : this.directory[iSegment - 1];
         int[] iArr = this.directory;
         byte[][] bArr = this.segments;
-        return bArr[iSegment][(i10 - i11) + iArr[bArr.length + iSegment]];
+        return bArr[iSegment][(i7 - i10) + iArr[bArr.length + iSegment]];
     }
 
     @Override // com.netease.ntunisdk.okio.ByteString
     public int hashCode() {
-        int i10 = this.hashCode;
-        if (i10 != 0) {
-            return i10;
+        int i7 = this.hashCode;
+        if (i7 != 0) {
+            return i7;
         }
         int length = this.segments.length;
-        int i11 = 0;
-        int i12 = 1;
-        int i13 = 0;
-        while (i11 < length) {
-            byte[] bArr = this.segments[i11];
+        int i10 = 0;
+        int i11 = 1;
+        int i12 = 0;
+        while (i10 < length) {
+            byte[] bArr = this.segments[i10];
             int[] iArr = this.directory;
-            int i14 = iArr[length + i11];
-            int i15 = iArr[i11];
-            int i16 = (i15 - i13) + i14;
-            while (i14 < i16) {
-                i12 = (i12 * 31) + bArr[i14];
-                i14++;
+            int i13 = iArr[length + i10];
+            int i14 = iArr[i10];
+            int i15 = (i14 - i12) + i13;
+            while (i13 < i15) {
+                i11 = (i11 * 31) + bArr[i13];
+                i13++;
             }
-            i11++;
-            i13 = i15;
+            i10++;
+            i12 = i14;
         }
-        this.hashCode = i12;
-        return i12;
+        this.hashCode = i11;
+        return i11;
     }
 
     @Override // com.netease.ntunisdk.okio.ByteString
@@ -144,8 +144,8 @@ final class SegmentedByteString extends ByteString {
     }
 
     @Override // com.netease.ntunisdk.okio.ByteString
-    public int indexOf(byte[] bArr, int i10) {
-        return toByteString().indexOf(bArr, i10);
+    public int indexOf(byte[] bArr, int i7) {
+        return toByteString().indexOf(bArr, i7);
     }
 
     @Override // com.netease.ntunisdk.okio.ByteString
@@ -154,8 +154,8 @@ final class SegmentedByteString extends ByteString {
     }
 
     @Override // com.netease.ntunisdk.okio.ByteString
-    public int lastIndexOf(byte[] bArr, int i10) {
-        return toByteString().lastIndexOf(bArr, i10);
+    public int lastIndexOf(byte[] bArr, int i7) {
+        return toByteString().lastIndexOf(bArr, i7);
     }
 
     @Override // com.netease.ntunisdk.okio.ByteString
@@ -164,22 +164,22 @@ final class SegmentedByteString extends ByteString {
     }
 
     @Override // com.netease.ntunisdk.okio.ByteString
-    public boolean rangeEquals(int i10, ByteString byteString, int i11, int i12) {
-        if (i10 < 0 || i10 > size() - i12) {
+    public boolean rangeEquals(int i7, ByteString byteString, int i10, int i11) {
+        if (i7 < 0 || i7 > size() - i11) {
             return false;
         }
-        int iSegment = segment(i10);
-        while (i12 > 0) {
-            int i13 = iSegment == 0 ? 0 : this.directory[iSegment - 1];
-            int iMin = Math.min(i12, ((this.directory[iSegment] - i13) + i13) - i10);
+        int iSegment = segment(i7);
+        while (i11 > 0) {
+            int i12 = iSegment == 0 ? 0 : this.directory[iSegment - 1];
+            int iMin = Math.min(i11, ((this.directory[iSegment] - i12) + i12) - i7);
             int[] iArr = this.directory;
             byte[][] bArr = this.segments;
-            if (!byteString.rangeEquals(i11, bArr[iSegment], (i10 - i13) + iArr[bArr.length + iSegment], iMin)) {
+            if (!byteString.rangeEquals(i10, bArr[iSegment], (i7 - i12) + iArr[bArr.length + iSegment], iMin)) {
                 return false;
             }
+            i7 += iMin;
             i10 += iMin;
-            i11 += iMin;
-            i12 -= iMin;
+            i11 -= iMin;
             iSegment++;
         }
         return true;
@@ -206,8 +206,8 @@ final class SegmentedByteString extends ByteString {
     }
 
     @Override // com.netease.ntunisdk.okio.ByteString
-    public ByteString substring(int i10) {
-        return toByteString().substring(i10);
+    public ByteString substring(int i7) {
+        return toByteString().substring(i7);
     }
 
     @Override // com.netease.ntunisdk.okio.ByteString
@@ -226,15 +226,15 @@ final class SegmentedByteString extends ByteString {
         byte[][] bArr = this.segments;
         byte[] bArr2 = new byte[iArr[bArr.length - 1]];
         int length = bArr.length;
+        int i7 = 0;
         int i10 = 0;
-        int i11 = 0;
-        while (i10 < length) {
+        while (i7 < length) {
             int[] iArr2 = this.directory;
-            int i12 = iArr2[length + i10];
-            int i13 = iArr2[i10];
-            System.arraycopy(this.segments[i10], i12, bArr2, i11, i13 - i11);
-            i10++;
-            i11 = i13;
+            int i11 = iArr2[length + i7];
+            int i12 = iArr2[i7];
+            System.arraycopy(this.segments[i7], i11, bArr2, i10, i12 - i10);
+            i7++;
+            i10 = i12;
         }
         return bArr2;
     }
@@ -255,33 +255,33 @@ final class SegmentedByteString extends ByteString {
             throw new IllegalArgumentException("out == null");
         }
         int length = this.segments.length;
+        int i7 = 0;
         int i10 = 0;
-        int i11 = 0;
-        while (i10 < length) {
+        while (i7 < length) {
             int[] iArr = this.directory;
-            int i12 = iArr[length + i10];
-            int i13 = iArr[i10];
-            outputStream.write(this.segments[i10], i12, i13 - i11);
-            i10++;
-            i11 = i13;
+            int i11 = iArr[length + i7];
+            int i12 = iArr[i7];
+            outputStream.write(this.segments[i7], i11, i12 - i10);
+            i7++;
+            i10 = i12;
         }
     }
 
     @Override // com.netease.ntunisdk.okio.ByteString
-    public ByteString substring(int i10, int i11) {
-        return toByteString().substring(i10, i11);
+    public ByteString substring(int i7, int i10) {
+        return toByteString().substring(i7, i10);
     }
 
     @Override // com.netease.ntunisdk.okio.ByteString
     public void write(Buffer buffer) {
         int length = this.segments.length;
+        int i7 = 0;
         int i10 = 0;
-        int i11 = 0;
-        while (i10 < length) {
+        while (i7 < length) {
             int[] iArr = this.directory;
-            int i12 = iArr[length + i10];
-            int i13 = iArr[i10];
-            Segment segment = new Segment(this.segments[i10], i12, (i12 + i13) - i11, true, false);
+            int i11 = iArr[length + i7];
+            int i12 = iArr[i7];
+            Segment segment = new Segment(this.segments[i7], i11, (i11 + i12) - i10, true, false);
             Segment segment2 = buffer.head;
             if (segment2 == null) {
                 segment.prev = segment;
@@ -290,29 +290,29 @@ final class SegmentedByteString extends ByteString {
             } else {
                 segment2.prev.push(segment);
             }
-            i10++;
-            i11 = i13;
+            i7++;
+            i10 = i12;
         }
-        buffer.size += (long) i11;
+        buffer.size += (long) i10;
     }
 
     @Override // com.netease.ntunisdk.okio.ByteString
-    public boolean rangeEquals(int i10, byte[] bArr, int i11, int i12) {
-        if (i10 < 0 || i10 > size() - i12 || i11 < 0 || i11 > bArr.length - i12) {
+    public boolean rangeEquals(int i7, byte[] bArr, int i10, int i11) {
+        if (i7 < 0 || i7 > size() - i11 || i10 < 0 || i10 > bArr.length - i11) {
             return false;
         }
-        int iSegment = segment(i10);
-        while (i12 > 0) {
-            int i13 = iSegment == 0 ? 0 : this.directory[iSegment - 1];
-            int iMin = Math.min(i12, ((this.directory[iSegment] - i13) + i13) - i10);
+        int iSegment = segment(i7);
+        while (i11 > 0) {
+            int i12 = iSegment == 0 ? 0 : this.directory[iSegment - 1];
+            int iMin = Math.min(i11, ((this.directory[iSegment] - i12) + i12) - i7);
             int[] iArr = this.directory;
             byte[][] bArr2 = this.segments;
-            if (!Util.arrayRangeEquals(bArr2[iSegment], (i10 - i13) + iArr[bArr2.length + iSegment], bArr, i11, iMin)) {
+            if (!Util.arrayRangeEquals(bArr2[iSegment], (i7 - i12) + iArr[bArr2.length + iSegment], bArr, i10, iMin)) {
                 return false;
             }
+            i7 += iMin;
             i10 += iMin;
-            i11 += iMin;
-            i12 -= iMin;
+            i11 -= iMin;
             iSegment++;
         }
         return true;

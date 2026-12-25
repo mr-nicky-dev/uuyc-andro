@@ -7,38 +7,38 @@ import android.view.KeyEvent;
 import android.view.View;
 import android.view.ViewGroup;
 import com.netease.uuremote.R;
-import p306v2.InterfaceC2665l;
+import p305v2.InterfaceC2637k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class E extends p031c.l implements InterfaceC1075m {
+public class E extends p031c.l implements InterfaceC1107m {
     private q mDelegate;
-    private final InterfaceC2665l mKeyDispatcher;
+    private final InterfaceC2637k mKeyDispatcher;
 
-    public E(Context context, int i10) {
-        int i11;
-        if (i10 == 0) {
+    public E(Context context, int i7) {
+        int i10;
+        if (i7 == 0) {
             TypedValue typedValue = new TypedValue();
             context.getTheme().resolveAttribute(R.attr.dialogTheme, typedValue, true);
-            i11 = typedValue.resourceId;
+            i10 = typedValue.resourceId;
         } else {
-            i11 = i10;
+            i10 = i7;
         }
-        super(context, i11);
-        this.mKeyDispatcher = new InterfaceC2665l() { // from class: androidx.appcompat.app.D
-            @Override // p306v2.InterfaceC2665l
-            public final boolean m(KeyEvent keyEvent) {
-                return this.f17552a.superDispatchKeyEvent(keyEvent);
+        super(context, i10);
+        this.mKeyDispatcher = new InterfaceC2637k() { // from class: androidx.appcompat.app.D
+            @Override // p305v2.InterfaceC2637k
+            public final boolean l(KeyEvent keyEvent) {
+                return this.f18092a.superDispatchKeyEvent(keyEvent);
             }
         };
         q delegate = getDelegate();
-        if (i10 == 0) {
+        if (i7 == 0) {
             TypedValue typedValue2 = new TypedValue();
             context.getTheme().resolveAttribute(R.attr.dialogTheme, typedValue2, true);
-            i10 = typedValue2.resourceId;
+            i7 = typedValue2.resourceId;
         }
-        ((C) delegate).f17531T = i10;
-        delegate.e();
+        ((C) delegate).f18071T = i7;
+        delegate.d();
     }
 
     @Override // p031c.l, android.app.Dialog
@@ -46,8 +46,8 @@ public class E extends p031c.l implements InterfaceC1075m {
         initializeViewTreeOwners();
         C c10 = (C) getDelegate();
         c10.v();
-        ((ViewGroup) c10.f17508A.findViewById(android.R.id.content)).addView(view, layoutParams);
-        c10.f17539m.a(c10.f17538l.getCallback());
+        ((ViewGroup) c10.f18047A.findViewById(android.R.id.content)).addView(view, layoutParams);
+        c10.f18079m.a(c10.f18078l.getCallback());
     }
 
     @Override // android.app.Dialog, android.content.DialogInterface
@@ -58,19 +58,19 @@ public class E extends p031c.l implements InterfaceC1075m {
 
     @Override // android.app.Dialog, android.view.Window.Callback
     public boolean dispatchKeyEvent(KeyEvent keyEvent) {
-        return D5.a.z(this.mKeyDispatcher, getWindow().getDecorView(), this, keyEvent);
+        return Se.b.h(this.mKeyDispatcher, getWindow().getDecorView(), this, keyEvent);
     }
 
     @Override // android.app.Dialog
-    public <T extends View> T findViewById(int i10) {
+    public <T extends View> T findViewById(int i7) {
         C c10 = (C) getDelegate();
         c10.v();
-        return (T) c10.f17538l.findViewById(i10);
+        return (T) c10.f18078l.findViewById(i7);
     }
 
     public q getDelegate() {
         if (this.mDelegate == null) {
-            V3.h hVar = q.f17649a;
+            V3.h hVar = q.f18189a;
             this.mDelegate = new C(getContext(), getWindow(), this, this);
         }
         return this.mDelegate;
@@ -79,15 +79,15 @@ public class E extends p031c.l implements InterfaceC1075m {
     public ActionBar getSupportActionBar() {
         C c10 = (C) getDelegate();
         c10.z();
-        return c10.f17541o;
+        return c10.f18081o;
     }
 
     @Override // android.app.Dialog
     public void invalidateOptionsMenu() {
         C c10 = (C) getDelegate();
-        if (c10.f17541o != null) {
+        if (c10.f18081o != null) {
             c10.z();
-            if (c10.f17541o.invalidateOptionsMenu()) {
+            if (c10.f18081o.invalidateOptionsMenu()) {
                 return;
             }
             c10.A(0);
@@ -98,7 +98,7 @@ public class E extends p031c.l implements InterfaceC1075m {
     public void onCreate(Bundle bundle) {
         getDelegate().a();
         super.onCreate(bundle);
-        getDelegate().e();
+        getDelegate().d();
     }
 
     @Override // p031c.l, android.app.Dialog
@@ -106,21 +106,21 @@ public class E extends p031c.l implements InterfaceC1075m {
         super.onStop();
         C c10 = (C) getDelegate();
         c10.z();
-        WindowDecorActionBar windowDecorActionBar = c10.f17541o;
+        WindowDecorActionBar windowDecorActionBar = c10.f18081o;
         if (windowDecorActionBar != null) {
             windowDecorActionBar.setShowHideAnimationEnabled(false);
         }
     }
 
-    @Override // androidx.appcompat.app.InterfaceC1075m
+    @Override // androidx.appcompat.app.InterfaceC1107m
     public p174m.b onWindowStartingSupportActionMode(p174m.a aVar) {
         return null;
     }
 
     @Override // p031c.l, android.app.Dialog
-    public void setContentView(int i10) {
+    public void setContentView(int i7) {
         initializeViewTreeOwners();
-        getDelegate().i(i10);
+        getDelegate().i(i7);
     }
 
     @Override // android.app.Dialog
@@ -133,8 +133,8 @@ public class E extends p031c.l implements InterfaceC1075m {
         return super.dispatchKeyEvent(keyEvent);
     }
 
-    public boolean supportRequestWindowFeature(int i10) {
-        return getDelegate().h(i10);
+    public boolean supportRequestWindowFeature(int i7) {
+        return getDelegate().h(i7);
     }
 
     @Override // p031c.l, android.app.Dialog
@@ -144,9 +144,9 @@ public class E extends p031c.l implements InterfaceC1075m {
     }
 
     @Override // android.app.Dialog
-    public void setTitle(int i10) {
-        super.setTitle(i10);
-        getDelegate().l(getContext().getString(i10));
+    public void setTitle(int i7) {
+        super.setTitle(i7);
+        getDelegate().l(getContext().getString(i7));
     }
 
     @Override // p031c.l, android.app.Dialog
@@ -155,11 +155,11 @@ public class E extends p031c.l implements InterfaceC1075m {
         getDelegate().k(view, layoutParams);
     }
 
-    @Override // androidx.appcompat.app.InterfaceC1075m
+    @Override // androidx.appcompat.app.InterfaceC1107m
     public void onSupportActionModeFinished(p174m.b bVar) {
     }
 
-    @Override // androidx.appcompat.app.InterfaceC1075m
+    @Override // androidx.appcompat.app.InterfaceC1107m
     public void onSupportActionModeStarted(p174m.b bVar) {
     }
 }

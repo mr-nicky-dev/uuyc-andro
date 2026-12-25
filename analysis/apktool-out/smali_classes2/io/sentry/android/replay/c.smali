@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/replay/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/i1;
@@ -21,7 +21,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lye/i;->c:Lye/i;
+    sget-object v0, LAe/j;->c:LAe/j;
 
     .line 2
     .line 3
@@ -29,7 +29,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v0, v1}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 6
     .line 7
@@ -113,7 +113,7 @@
 
 
 # virtual methods
-.method public final n(Lio/sentry/e;)Lio/sentry/rrweb/b;
+.method public final o(Lio/sentry/e;)Lio/sentry/rrweb/b;
     .locals 10
 
     .line 1
@@ -134,7 +134,7 @@
 
     .line 9
     .line 10
-    invoke-static {v1, v2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v2}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 11
     .line 12
@@ -225,7 +225,7 @@
 
     .line 53
     .line 54
-    invoke-static {v0, v6}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v6}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 55
     .line 56
@@ -250,7 +250,7 @@
 
     .line 66
     .line 67
-    invoke-static {v0, v6}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v6}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 68
     .line 69
@@ -348,7 +348,7 @@
 
     .line 116
     .line 117
-    invoke-static {v1, v7}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v7}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 118
     .line 119
@@ -393,7 +393,7 @@
 
     .line 138
     :cond_2
-    invoke-static {v0, v7}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v7}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 139
     .line 140
@@ -449,7 +449,7 @@
 
     .line 163
     :cond_3
-    invoke-static {v5, v7}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v7}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 164
     .line 165
@@ -490,7 +490,7 @@
 
     .line 182
     .line 183
-    invoke-static {p1, v4}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 184
     .line 185
@@ -577,7 +577,7 @@
 
     .line 225
     .line 226
-    invoke-static {v2, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 227
     .line 228
@@ -590,7 +590,7 @@
 
     .line 232
     .line 233
-    invoke-static {v2, v3, v4}, LXe/v;->e0(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3, v4}, LZe/u;->v0(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 234
     .line 235
@@ -602,7 +602,7 @@
 
     .line 238
     .line 239
-    invoke-static {v2, v3, v2}, LXe/o;->K0(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v3, v2}, LZe/n;->b1(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 240
     .line 241
@@ -614,7 +614,7 @@
 
     .line 244
     .line 245
-    invoke-interface {v3}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v3}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 246
     .line 247
@@ -622,7 +622,7 @@
     move-result-object v3
 
     .line 249
-    check-cast v3, LXe/m;
+    check-cast v3, LZe/l;
 
     .line 250
     .line 251
@@ -630,7 +630,7 @@
 
     .line 252
     .line 253
-    invoke-virtual {v3, v2, v4}, LXe/m;->b(Ljava/lang/String;LNe/d;)Ljava/lang/String;
+    invoke-virtual {v3, v2, v4}, LZe/l;->b(Ljava/lang/String;LPe/d;)Ljava/lang/String;
 
     .line 254
     .line 255
@@ -672,7 +672,7 @@
 
     .line 272
     .line 273
-    invoke-static {v1, v6}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v6}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 274
     .line 275
@@ -696,7 +696,7 @@
 
     .line 284
     .line 285
-    invoke-static {v1, v8}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v8}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 286
     .line 287
@@ -762,7 +762,7 @@
 
     .line 316
     .line 317
-    invoke-static {v1, v6}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v6}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 318
     .line 319
@@ -782,7 +782,7 @@
 
     .line 326
     .line 327
-    invoke-static {v1, v8}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v8}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 328
     .line 329
@@ -798,7 +798,7 @@
 
     .line 334
     .line 335
-    invoke-static {v6}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v6}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 336
     .line 337
@@ -823,7 +823,7 @@
 
     .line 347
     .line 348
-    invoke-static {v1, v7}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v7}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 349
     .line 350
@@ -839,7 +839,7 @@
 
     .line 355
     .line 356
-    invoke-static {v1, v7}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v7}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 357
     .line 358
@@ -865,7 +865,7 @@
 
     .line 367
     .line 368
-    invoke-static {v1, v6}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v6}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 369
     .line 370
@@ -893,7 +893,7 @@
 
     .line 381
     .line 382
-    invoke-static {v1, v7}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v7}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 383
     .line 384
@@ -953,7 +953,7 @@
 
     .line 409
     .line 410
-    invoke-static {v4, v1, v1}, LXe/o;->L0(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v4, v1, v1}, LZe/n;->c1(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 411
     .line 412
@@ -976,7 +976,7 @@
 
     .line 418
     .line 419
-    invoke-static {v1, v4}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 420
     .line 421
@@ -1045,7 +1045,7 @@
 
     .line 452
     .line 453
-    invoke-static {v1, v6}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v6}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 454
     .line 455
@@ -1147,7 +1147,7 @@
 
     .line 500
     .line 501
-    invoke-static {v6, v4}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 502
     .line 503
@@ -1177,7 +1177,7 @@
 
     .line 515
     .line 516
-    invoke-static {v1, v6}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v6}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 517
     .line 518
@@ -1201,7 +1201,7 @@
 
     .line 527
     .line 528
-    invoke-static {v1, v8}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v8}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 529
     .line 530
@@ -1229,7 +1229,7 @@
 
     .line 541
     .line 542
-    invoke-static {v1, v6}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v6}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 543
     .line 544
@@ -1253,7 +1253,7 @@
 
     .line 552
     .line 553
-    invoke-static {v1, v4}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 554
     .line 555
@@ -1357,7 +1357,7 @@
     move-result-object v4
 
     .line 603
-    invoke-static {v1, v4}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v4}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 604
     .line 605
@@ -1431,7 +1431,7 @@
 
     .line 636
     .line 637
-    invoke-static {v1, v6}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v6}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 638
     .line 639
@@ -1447,7 +1447,7 @@
 
     .line 644
     .line 645
-    invoke-static {v1, v4}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 646
     .line 647
@@ -1519,7 +1519,7 @@
 
     .line 680
     .line 681
-    invoke-static {v7, v8}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v7, v8}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 682
     .line 683
@@ -1535,7 +1535,7 @@
 
     .line 688
     .line 689
-    invoke-static {v7, v8}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v7, v8}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 690
     .line 691
@@ -1603,7 +1603,7 @@
 
     .line 721
     .line 722
-    invoke-static {v8, v4}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v8, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 723
     .line 724

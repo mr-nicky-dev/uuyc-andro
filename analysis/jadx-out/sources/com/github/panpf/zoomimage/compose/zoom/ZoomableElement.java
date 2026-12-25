@@ -1,35 +1,35 @@
 package com.github.panpf.zoomimage.compose.zoom;
 
 import A0.AbstractC0055b;
-import Ne.d;
-import Oe.k;
+import Pe.d;
+import Qe.k;
 import S0.o;
 import p038c6.r;
 import p038c6.s;
-import p236q1.AbstractC2278a0;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ZoomableElement extends AbstractC2278a0 {
+public final class ZoomableElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final s f23442b;
+    public final s f22672b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final d f23443c;
+    public final d f22673c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final d f23444d;
+    public final d f22674d;
 
     public ZoomableElement(s sVar, d dVar, d dVar2) {
-        this.f23442b = sVar;
-        this.f23443c = dVar;
-        this.f23444d = dVar2;
+        this.f22672b = sVar;
+        this.f22673c = dVar;
+        this.f22674d = dVar2;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        return new r(this.f23442b, this.f23443c, this.f23444d);
+        return new r(this.f22672b, this.f22673c, this.f22674d);
     }
 
     public final boolean equals(Object obj) {
@@ -40,46 +40,46 @@ public final class ZoomableElement extends AbstractC2278a0 {
             return false;
         }
         ZoomableElement zoomableElement = (ZoomableElement) obj;
-        return this.f23442b.equals(zoomableElement.f23442b) && k.a(this.f23443c, zoomableElement.f23443c) && k.a(this.f23444d, zoomableElement.f23444d);
+        return this.f22672b.equals(zoomableElement.f22672b) && k.a(this.f22673c, zoomableElement.f22673c) && k.a(this.f22674d, zoomableElement.f22674d);
     }
 
     public final int hashCode() {
-        int iE = AbstractC0055b.e(this.f23442b.hashCode() * 31, 31, true);
-        d dVar = this.f23443c;
+        int iE = AbstractC0055b.e(this.f22672b.hashCode() * 31, 31, true);
+        d dVar = this.f22673c;
         int iHashCode = (iE + (dVar == null ? 0 : dVar.hashCode())) * 31;
-        d dVar2 = this.f23444d;
+        d dVar2 = this.f22674d;
         return iHashCode + (dVar2 != null ? dVar2.hashCode() : 0);
     }
 
     public final String toString() {
-        return "ZoomableElement(zoomable=" + this.f23442b + ", userSetupContentSize=true, onLongPress=" + this.f23443c + ", onTap=" + this.f23444d + ")";
+        return "ZoomableElement(zoomable=" + this.f22672b + ", userSetupContentSize=true, onLongPress=" + this.f22673c + ", onTap=" + this.f22674d + ")";
     }
 
     /* JADX WARN: Code duplicated, block: B:20:0x0031  */
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
         boolean z;
         r rVar = (r) oVar;
         k.e(rVar, "node");
-        s sVar = rVar.f22438q;
-        s sVar2 = this.f23442b;
+        s sVar = rVar.f21724q;
+        s sVar2 = this.f22672b;
         boolean zA = k.a(sVar, sVar2);
-        boolean z2 = rVar.f22441t == null;
-        d dVar = this.f23444d;
+        boolean z2 = rVar.f21727t == null;
+        d dVar = this.f22674d;
         boolean z10 = dVar == null;
-        d dVar2 = this.f23443c;
+        d dVar2 = this.f22673c;
         if (z2 == z10) {
-            z = (rVar.f22440s == null) != (dVar2 == null);
+            z = (rVar.f21726s == null) != (dVar2 == null);
         }
-        rVar.f22438q = sVar2;
-        rVar.f22439r = true;
-        rVar.f22440s = dVar2;
-        rVar.f22441t = dVar;
+        rVar.f21724q = sVar2;
+        rVar.f21725r = true;
+        rVar.f21726s = dVar2;
+        rVar.f21727t = dVar;
         if (!zA || z) {
-            rVar.f22436A.U0();
+            rVar.f21722A.U0();
         }
         if (!zA) {
-            rVar.f22437B.U0();
+            rVar.f21723B.U0();
         }
         long j = Integer.MIN_VALUE;
         rVar.z = (j & 4294967295L) | (j << 32);

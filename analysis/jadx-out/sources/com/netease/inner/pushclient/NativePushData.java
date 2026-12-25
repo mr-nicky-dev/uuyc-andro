@@ -19,7 +19,7 @@ import java.util.TimeZone;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NativePushData {
     static final /* synthetic */ boolean $assertionsDisabled = false;
@@ -49,12 +49,12 @@ public class NativePushData {
         this.mNotifyMessage.mNative = true;
     }
 
-    private long getRepeatNextTime(Calendar calendar, int i10, int i11) {
+    private long getRepeatNextTime(Calendar calendar, int i7, int i10) {
         long timeInMillis = calendar.getTimeInMillis();
         long jCurrentTimeMillis = System.currentTimeMillis() + ((long) (this.delayTriggerSec * 1000));
         if (this.mRepeatMode != 3) {
             while (true) {
-                if (timeInMillis >= jCurrentTimeMillis && ((1 << (calendar.get(i10) - 1)) & i11) != 0) {
+                if (timeInMillis >= jCurrentTimeMillis && ((1 << (calendar.get(i7) - 1)) & i10) != 0) {
                     break;
                 }
                 calendar.add(5, 1);
@@ -63,7 +63,7 @@ public class NativePushData {
         } else {
             GregorianCalendar gregorianCalendar = new GregorianCalendar(calendar.get(1), calendar.get(2), calendar.get(5));
             while (true) {
-                if (timeInMillis >= jCurrentTimeMillis && ((1 << (gregorianCalendar.getActualMaximum(5) - calendar.get(i10))) & i11) != 0) {
+                if (timeInMillis >= jCurrentTimeMillis && ((1 << (gregorianCalendar.getActualMaximum(5) - calendar.get(i7))) & i10) != 0) {
                     break;
                 }
                 calendar.add(5, 1);
@@ -94,22 +94,22 @@ public class NativePushData {
         calendar.set(12, this.mMinute);
         calendar.set(13, this.mSecond);
         calendar.set(14, 0);
-        int i10 = this.mRepeatMode;
-        if (i10 == 0) {
+        int i7 = this.mRepeatMode;
+        if (i7 == 0) {
             calendar.set(this.mYear, this.mMonth, this.mDay);
             repeatNextTime = calendar.getTimeInMillis();
-        } else if (i10 == 1) {
+        } else if (i7 == 1) {
+            int i10 = this.mMode;
+            if (i10 == 0) {
+                return 0L;
+            }
+            repeatNextTime = getRepeatNextTime(calendar, 7, ((i10 << 1) | ((i10 & 64) != 0 ? 1 : 0)) & 127);
+        } else if (i7 == 2 || i7 == 3) {
             int i11 = this.mMode;
             if (i11 == 0) {
                 return 0L;
             }
-            repeatNextTime = getRepeatNextTime(calendar, 7, ((i11 << 1) | ((i11 & 64) != 0 ? 1 : 0)) & 127);
-        } else if (i10 == 2 || i10 == 3) {
-            int i12 = this.mMode;
-            if (i12 == 0) {
-                return 0L;
-            }
-            repeatNextTime = getRepeatNextTime(calendar, 5, i12);
+            repeatNextTime = getRepeatNextTime(calendar, 5, i11);
         } else {
             repeatNextTime = 0;
         }
@@ -185,9 +185,9 @@ public class NativePushData {
         return this.mRepeatMode;
     }
 
-    public void setDelayTriggerSec(int i10) {
-        this.delayTriggerSec = i10;
-        PushLog.i(TAG, "delay trigger second:" + i10);
+    public void setDelayTriggerSec(int i7) {
+        this.delayTriggerSec = i7;
+        PushLog.i(TAG, "delay trigger second:" + i7);
     }
 
     public void setMessage(String str, String str2, String str3) {
@@ -197,21 +197,21 @@ public class NativePushData {
         notifyMessageImpl.mExt = str3;
     }
 
-    public void setMonthRepeat(int i10) {
+    public void setMonthRepeat(int i7) {
         this.mRepeatMode = 2;
-        this.mMode = i10;
+        this.mMode = i7;
     }
 
-    public void setMonthRepeatBackwards(int i10) {
+    public void setMonthRepeatBackwards(int i7) {
         this.mRepeatMode = 3;
-        this.mMode = i10;
+        this.mMode = i7;
     }
 
-    public void setOnce(int i10, int i11, int i12) {
+    public void setOnce(int i7, int i10, int i11) {
         this.mRepeatMode = 0;
-        this.mYear = i10;
-        this.mMonth = i11;
-        this.mDay = i12;
+        this.mYear = i7;
+        this.mMonth = i10;
+        this.mDay = i11;
     }
 
     public void setOnceUnixtime(long j) {
@@ -231,15 +231,15 @@ public class NativePushData {
         this.mRepeatMode = 0;
     }
 
-    public void setTime(int i10, int i11) {
-        this.mHour = i10;
-        this.mMinute = i11;
+    public void setTime(int i7, int i10) {
+        this.mHour = i7;
+        this.mMinute = i10;
         this.mSecond = 0;
     }
 
-    public void setWeekRepeat(int i10) {
+    public void setWeekRepeat(int i7) {
         this.mRepeatMode = 1;
-        this.mMode = i10;
+        this.mMode = i7;
     }
 
     public void startAlarm(Context context) {
@@ -249,10 +249,10 @@ public class NativePushData {
     public void stopAlarm(Context context) {
         PushLog.i(TAG, "stopAlarm mPushName=" + this.mPushName);
         Intent nativeNotifyIntent = getNativeNotifyIntent(context.getPackageName());
-        int i10 = this.mPushID;
-        PushAutoTrackHelper.hookIntentGetBroadcast(context, i10, nativeNotifyIntent, 67108864);
-        PendingIntent broadcast = PendingIntent.getBroadcast(context, i10, nativeNotifyIntent, 67108864);
-        PushAutoTrackHelper.hookPendingIntentGetBroadcast(broadcast, context, i10, nativeNotifyIntent, 67108864);
+        int i7 = this.mPushID;
+        PushAutoTrackHelper.hookIntentGetBroadcast(context, i7, nativeNotifyIntent, 67108864);
+        PendingIntent broadcast = PendingIntent.getBroadcast(context, i7, nativeNotifyIntent, 67108864);
+        PushAutoTrackHelper.hookPendingIntentGetBroadcast(broadcast, context, i7, nativeNotifyIntent, 67108864);
         ((AlarmManager) context.getSystemService("alarm")).cancel(broadcast);
         broadcast.cancel();
     }
@@ -285,20 +285,20 @@ public class NativePushData {
         notifyMessageImpl.mSound = str4;
     }
 
-    public void setTime(int i10, int i11, int i12) {
-        this.mHour = i10;
-        this.mMinute = i11;
-        this.mSecond = i12;
+    public void setTime(int i7, int i10, int i11) {
+        this.mHour = i7;
+        this.mMinute = i10;
+        this.mSecond = i11;
     }
 
     @SuppressLint({"NewApi"})
     public void startAlarm(Context context, Intent intent) {
         String str = TAG;
         PushLog.i(str, "startAlarm mPushName=" + this.mPushName);
-        int i10 = this.mPushID;
-        PushAutoTrackHelper.hookIntentGetBroadcast(context, i10, intent, 67108864);
-        PendingIntent broadcast = PendingIntent.getBroadcast(context, i10, intent, 67108864);
-        PushAutoTrackHelper.hookPendingIntentGetBroadcast(broadcast, context, i10, intent, 67108864);
+        int i7 = this.mPushID;
+        PushAutoTrackHelper.hookIntentGetBroadcast(context, i7, intent, 67108864);
+        PendingIntent broadcast = PendingIntent.getBroadcast(context, i7, intent, 67108864);
+        PushAutoTrackHelper.hookPendingIntentGetBroadcast(broadcast, context, i7, intent, 67108864);
         AlarmManager alarmManager = (AlarmManager) context.getSystemService("alarm");
         long triggerAtMillis = getTriggerAtMillis();
         if (triggerAtMillis > 0) {
@@ -317,9 +317,9 @@ public class NativePushData {
         PushSetting.rmNativePushName(context, this.mPushName);
     }
 
-    public void setTime(int i10, int i11, String str) {
-        this.mHour = i10;
-        this.mMinute = i11;
+    public void setTime(int i7, int i10, String str) {
+        this.mHour = i7;
+        this.mMinute = i10;
         this.mSecond = 0;
         this.mTimeZone = str;
     }
@@ -336,10 +336,10 @@ public class NativePushData {
         notifyMessageImpl.mChannelName = str8;
     }
 
-    public void setTime(int i10, int i11, int i12, String str) {
-        this.mHour = i10;
-        this.mMinute = i11;
-        this.mSecond = i12;
+    public void setTime(int i7, int i10, int i11, String str) {
+        this.mHour = i7;
+        this.mMinute = i10;
+        this.mSecond = i11;
         this.mTimeZone = str;
     }
 }

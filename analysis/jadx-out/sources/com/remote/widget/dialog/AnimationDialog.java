@@ -1,22 +1,22 @@
 package com.remote.widget.dialog;
 
 import F6.l;
-import Oe.k;
-import Vf.f;
+import Qe.k;
+import W9.r;
 import android.app.Dialog;
 import android.os.Bundle;
 import android.view.View;
 import android.view.Window;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AnimationDialog extends BaseDialog {
 
-    /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public final boolean f30084u = true;
+    /* JADX INFO: renamed from: v, reason: collision with root package name */
+    public final boolean f29301v = true;
 
     public static void A(AnimationDialog animationDialog) {
-        super.i();
+        super.h();
     }
 
     public void B(View view) {
@@ -25,19 +25,19 @@ public abstract class AnimationDialog extends BaseDialog {
         view.post(new l(view, 1));
     }
 
-    public void C(View view, f fVar) throws Exception {
-        fVar.invoke();
+    public void C(View view, r rVar) throws Exception {
+        rVar.invoke();
     }
 
     @Override // com.remote.widget.dialog.BaseDialog, androidx.fragment.app.DialogFragment
-    public final void i() {
+    public final void h() {
         Window window;
-        Dialog dialog = this.f18927m;
+        Dialog dialog = this.f19467m;
         View decorView = (dialog == null || (window = dialog.getWindow()) == null) ? null : window.getDecorView();
         if (decorView == null) {
-            super.i();
+            super.h();
         } else {
-            C(decorView, new f(1, this));
+            C(decorView, new r(6, this));
         }
     }
 
@@ -48,7 +48,7 @@ public abstract class AnimationDialog extends BaseDialog {
         View decorView;
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        if (!this.f30084u || (dialog = this.f18927m) == null || (window = dialog.getWindow()) == null || (decorView = window.getDecorView()) == null) {
+        if (!this.f29301v || (dialog = this.f19467m) == null || (window = dialog.getWindow()) == null || (decorView = window.getDecorView()) == null) {
             return;
         }
         B(decorView);

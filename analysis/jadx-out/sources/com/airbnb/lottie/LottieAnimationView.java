@@ -1,10 +1,9 @@
 package com.airbnb.lottie;
 
 import A0.AbstractC0055b;
-import F.b;
 import L4.d;
 import L4.g;
-import M3.E;
+import M4.b;
 import U3.l;
 import V3.c;
 import android.content.Context;
@@ -31,124 +30,124 @@ import java.util.HashSet;
 import java.util.Iterator;
 import java.util.Map;
 import java.util.concurrent.Callable;
-import p280t9.RunnableC2573u;
-import p286u.AbstractC2594p;
-import p362z4.A;
-import p362z4.AbstractC2683b;
-import p362z4.B;
-import p362z4.C;
-import p362z4.C2685d;
-import p362z4.D;
-import p362z4.EnumC2682a;
-import p362z4.InterfaceC2684c;
-import p362z4.e;
-import p362z4.f;
-import p362z4.h;
-import p362z4.k;
-import p362z4.o;
-import p362z4.r;
-import p362z4.s;
-import p362z4.u;
-import p362z4.v;
-import p362z4.w;
-import p362z4.y;
-import p362z4.z;
+import p287u.AbstractC2552p;
+import p287u.F;
+import p365z4.A;
+import p365z4.AbstractC2703b;
+import p365z4.B;
+import p365z4.C;
+import p365z4.C2705d;
+import p365z4.D;
+import p365z4.EnumC2702a;
+import p365z4.InterfaceC2704c;
+import p365z4.e;
+import p365z4.f;
+import p365z4.h;
+import p365z4.k;
+import p365z4.o;
+import p365z4.r;
+import p365z4.s;
+import p365z4.u;
+import p365z4.v;
+import p365z4.w;
+import p365z4.y;
+import p365z4.z;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class LottieAnimationView extends AppCompatImageView {
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public static final C2685d f22861q = new C2685d();
+    public static final C2705d f22092q = new C2705d();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final f f22862d;
+    public final f f22093d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final f f22863e;
+    public final f f22094e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public u f22864f;
+    public u f22095f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public int f22865g;
+    public int f22096g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final s f22866h;
+    public final s f22097h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public String f22867i;
+    public String f22098i;
     public int j;
     public boolean k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public boolean f22868l;
+    public boolean f22099l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public boolean f22869m;
+    public boolean f22100m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final HashSet f22870n;
+    public final HashSet f22101n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final HashSet f22871o;
+    public final HashSet f22102o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public y f22872p;
+    public y f22103p;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class SavedState extends View.BaseSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public String f22873a;
+        public String f22104a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public int f22874b;
+        public int f22105b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public float f22875c;
+        public float f22106c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public boolean f22876d;
+        public boolean f22107d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public String f22877e;
+        public String f22108e;
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        public int f22878f;
+        public int f22109f;
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        public int f22879g;
+        public int f22110g;
 
         @Override // android.view.View.BaseSavedState, android.view.AbsSavedState, android.os.Parcelable
-        public final void writeToParcel(Parcel parcel, int i10) {
-            super.writeToParcel(parcel, i10);
-            parcel.writeString(this.f22873a);
-            parcel.writeFloat(this.f22875c);
-            parcel.writeInt(this.f22876d ? 1 : 0);
-            parcel.writeString(this.f22877e);
-            parcel.writeInt(this.f22878f);
-            parcel.writeInt(this.f22879g);
+        public final void writeToParcel(Parcel parcel, int i7) {
+            super.writeToParcel(parcel, i7);
+            parcel.writeString(this.f22104a);
+            parcel.writeFloat(this.f22106c);
+            parcel.writeInt(this.f22107d ? 1 : 0);
+            parcel.writeString(this.f22108e);
+            parcel.writeInt(this.f22109f);
+            parcel.writeInt(this.f22110g);
         }
     }
 
     public LottieAnimationView(Context context, AttributeSet attributeSet) {
         String string;
         super(context, attributeSet);
-        this.f22862d = new f(this, 1);
-        this.f22863e = new f(this, 0);
-        this.f22865g = 0;
+        this.f22093d = new f(this, 1);
+        this.f22094e = new f(this, 0);
+        this.f22096g = 0;
         s sVar = new s();
-        this.f22866h = sVar;
+        this.f22097h = sVar;
         this.k = false;
-        this.f22868l = false;
-        this.f22869m = true;
+        this.f22099l = false;
+        this.f22100m = true;
         HashSet hashSet = new HashSet();
-        this.f22870n = hashSet;
-        this.f22871o = new HashSet();
-        TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, A.f48819a, R.attr.lottieAnimationViewStyle, 0);
-        this.f22869m = typedArrayObtainStyledAttributes.getBoolean(2, true);
+        this.f22101n = hashSet;
+        this.f22102o = new HashSet();
+        TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, A.f49087a, R.attr.lottieAnimationViewStyle, 0);
+        this.f22100m = typedArrayObtainStyledAttributes.getBoolean(2, true);
         boolean zHasValue = typedArrayObtainStyledAttributes.hasValue(14);
         boolean zHasValue2 = typedArrayObtainStyledAttributes.hasValue(9);
         boolean zHasValue3 = typedArrayObtainStyledAttributes.hasValue(19);
@@ -170,10 +169,10 @@ public class LottieAnimationView extends AppCompatImageView {
         }
         setFallbackResource(typedArrayObtainStyledAttributes.getResourceId(8, 0));
         if (typedArrayObtainStyledAttributes.getBoolean(1, false)) {
-            this.f22868l = true;
+            this.f22099l = true;
         }
         if (typedArrayObtainStyledAttributes.getBoolean(12, false)) {
-            sVar.f48899b.setRepeatCount(-1);
+            sVar.f49167b.setRepeatCount(-1);
         }
         if (typedArrayObtainStyledAttributes.hasValue(17)) {
             setRepeatMode(typedArrayObtainStyledAttributes.getInt(17, 1));
@@ -197,26 +196,31 @@ public class LottieAnimationView extends AppCompatImageView {
         boolean zHasValue4 = typedArrayObtainStyledAttributes.hasValue(13);
         float f10 = typedArrayObtainStyledAttributes.getFloat(13, 0.0f);
         if (zHasValue4) {
-            hashSet.add(e.f48828b);
+            hashSet.add(e.f49096b);
         }
         sVar.s(f10);
         boolean z = typedArrayObtainStyledAttributes.getBoolean(7, false);
-        if (sVar.f48907l != z) {
-            sVar.f48907l = z;
-            if (sVar.f48898a != null) {
+        if (sVar.f49175l != z) {
+            sVar.f49175l = z;
+            if (sVar.f49166a != null) {
                 sVar.c();
             }
         }
         if (typedArrayObtainStyledAttributes.hasValue(5)) {
-            sVar.a(new E4.e("**"), v.f48932F, new l(new C(ContextCompat.getColorStateList(getContext(), typedArrayObtainStyledAttributes.getResourceId(5, -1)).getDefaultColor(), PorterDuff.Mode.SRC_ATOP)));
+            C c10 = new C(ContextCompat.getColorStateList(getContext(), typedArrayObtainStyledAttributes.getResourceId(5, -1)).getDefaultColor(), PorterDuff.Mode.SRC_ATOP);
+            E4.e eVar = new E4.e("**");
+            l lVar = new l();
+            lVar.f13757a = new b();
+            lVar.f13758b = c10;
+            sVar.a(eVar, v.f49200F, lVar);
         }
         if (typedArrayObtainStyledAttributes.hasValue(15)) {
-            int i10 = typedArrayObtainStyledAttributes.getInt(15, 0);
-            setRenderMode(B.values()[i10 >= B.values().length ? 0 : i10]);
+            int i7 = typedArrayObtainStyledAttributes.getInt(15, 0);
+            setRenderMode(B.values()[i7 >= B.values().length ? 0 : i7]);
         }
         if (typedArrayObtainStyledAttributes.hasValue(0)) {
-            int i11 = typedArrayObtainStyledAttributes.getInt(0, 0);
-            setAsyncUpdates(EnumC2682a.values()[i11 >= B.values().length ? 0 : i11]);
+            int i10 = typedArrayObtainStyledAttributes.getInt(0, 0);
+            setAsyncUpdates(EnumC2702a.values()[i10 >= B.values().length ? 0 : i10]);
         }
         setIgnoreDisabledSystemAnimations(typedArrayObtainStyledAttributes.getBoolean(10, false));
         if (typedArrayObtainStyledAttributes.hasValue(20)) {
@@ -224,71 +228,71 @@ public class LottieAnimationView extends AppCompatImageView {
         }
         typedArrayObtainStyledAttributes.recycle();
         Context context2 = getContext();
-        b bVar = g.f8811a;
-        sVar.f48900c = Settings.Global.getFloat(context2.getContentResolver(), "animator_duration_scale", 1.0f) != 0.0f;
+        F.b bVar = g.f9083a;
+        sVar.f49168c = Settings.Global.getFloat(context2.getContentResolver(), "animator_duration_scale", 1.0f) != 0.0f;
     }
 
     private void setCompositionTask(y yVar) {
-        w wVar = yVar.f48967d;
-        s sVar = this.f22866h;
-        if (wVar != null && sVar == getDrawable() && sVar.f48898a == wVar.f48960a) {
+        w wVar = yVar.f49235d;
+        s sVar = this.f22097h;
+        if (wVar != null && sVar == getDrawable() && sVar.f49166a == wVar.f49228a) {
             return;
         }
-        this.f22870n.add(e.f48827a);
-        this.f22866h.d();
+        this.f22101n.add(e.f49095a);
+        this.f22097h.d();
         a();
-        yVar.b(this.f22862d);
-        yVar.a(this.f22863e);
-        this.f22872p = yVar;
+        yVar.b(this.f22093d);
+        yVar.a(this.f22094e);
+        this.f22103p = yVar;
     }
 
     public final void a() {
-        y yVar = this.f22872p;
+        y yVar = this.f22103p;
         if (yVar != null) {
-            f fVar = this.f22862d;
+            f fVar = this.f22093d;
             synchronized (yVar) {
-                yVar.f48964a.remove(fVar);
+                yVar.f49232a.remove(fVar);
             }
-            y yVar2 = this.f22872p;
-            f fVar2 = this.f22863e;
+            y yVar2 = this.f22103p;
+            f fVar2 = this.f22094e;
             synchronized (yVar2) {
-                yVar2.f48965b.remove(fVar2);
+                yVar2.f49233b.remove(fVar2);
             }
         }
     }
 
-    public EnumC2682a getAsyncUpdates() {
-        EnumC2682a enumC2682a = this.f22866h.J;
-        return enumC2682a != null ? enumC2682a : EnumC2682a.f48824a;
+    public EnumC2702a getAsyncUpdates() {
+        EnumC2702a enumC2702a = this.f22097h.J;
+        return enumC2702a != null ? enumC2702a : EnumC2702a.f49092a;
     }
 
     public boolean getAsyncUpdatesEnabled() {
-        EnumC2682a enumC2682a = this.f22866h.J;
-        if (enumC2682a == null) {
-            enumC2682a = EnumC2682a.f48824a;
+        EnumC2702a enumC2702a = this.f22097h.J;
+        if (enumC2702a == null) {
+            enumC2702a = EnumC2702a.f49092a;
         }
-        return enumC2682a == EnumC2682a.f48825b;
+        return enumC2702a == EnumC2702a.f49093b;
     }
 
     public boolean getClipTextToBoundingBox() {
-        return this.f22866h.f48915t;
+        return this.f22097h.f49183t;
     }
 
     public boolean getClipToCompositionBounds() {
-        return this.f22866h.f48909n;
+        return this.f22097h.f49177n;
     }
 
-    public p362z4.g getComposition() {
+    public p365z4.g getComposition() {
         Drawable drawable = getDrawable();
-        s sVar = this.f22866h;
+        s sVar = this.f22097h;
         if (drawable == sVar) {
-            return sVar.f48898a;
+            return sVar.f49166a;
         }
         return null;
     }
 
     public long getDuration() {
-        p362z4.g composition = getComposition();
+        p365z4.g composition = getComposition();
         if (composition != null) {
             return (long) composition.b();
         }
@@ -296,51 +300,51 @@ public class LottieAnimationView extends AppCompatImageView {
     }
 
     public int getFrame() {
-        return (int) this.f22866h.f48899b.f8804h;
+        return (int) this.f22097h.f49167b.f9076h;
     }
 
     public String getImageAssetsFolder() {
-        return this.f22866h.f48905h;
+        return this.f22097h.f49173h;
     }
 
     public boolean getMaintainOriginalImageBounds() {
-        return this.f22866h.f48908m;
+        return this.f22097h.f49176m;
     }
 
     public float getMaxFrame() {
-        return this.f22866h.f48899b.b();
+        return this.f22097h.f49167b.b();
     }
 
     public float getMinFrame() {
-        return this.f22866h.f48899b.c();
+        return this.f22097h.f49167b.c();
     }
 
     public z getPerformanceTracker() {
-        p362z4.g gVar = this.f22866h.f48898a;
+        p365z4.g gVar = this.f22097h.f49166a;
         if (gVar != null) {
-            return gVar.f48836a;
+            return gVar.f49104a;
         }
         return null;
     }
 
     public float getProgress() {
-        return this.f22866h.f48899b.a();
+        return this.f22097h.f49167b.a();
     }
 
     public B getRenderMode() {
-        return this.f22866h.f48917v ? B.f48822c : B.f48821b;
+        return this.f22097h.f49185v ? B.f49090c : B.f49089b;
     }
 
     public int getRepeatCount() {
-        return this.f22866h.f48899b.getRepeatCount();
+        return this.f22097h.f49167b.getRepeatCount();
     }
 
     public int getRepeatMode() {
-        return this.f22866h.f48899b.getRepeatMode();
+        return this.f22097h.f49167b.getRepeatMode();
     }
 
     public float getSpeed() {
-        return this.f22866h.f48899b.f8800d;
+        return this.f22097h.f49167b.f9072d;
     }
 
     @Override // android.view.View
@@ -348,10 +352,10 @@ public class LottieAnimationView extends AppCompatImageView {
         super.invalidate();
         Drawable drawable = getDrawable();
         if (drawable instanceof s) {
-            boolean z = ((s) drawable).f48917v;
-            B b4 = B.f48822c;
-            if ((z ? b4 : B.f48821b) == b4) {
-                this.f22866h.invalidateSelf();
+            boolean z = ((s) drawable).f49185v;
+            B b4 = B.f49090c;
+            if ((z ? b4 : B.f49089b) == b4) {
+                this.f22097h.invalidateSelf();
             }
         }
     }
@@ -359,7 +363,7 @@ public class LottieAnimationView extends AppCompatImageView {
     @Override // android.widget.ImageView, android.view.View, android.graphics.drawable.Drawable.Callback
     public final void invalidateDrawable(Drawable drawable) {
         Drawable drawable2 = getDrawable();
-        s sVar = this.f22866h;
+        s sVar = this.f22097h;
         if (drawable2 == sVar) {
             super.invalidateDrawable(sVar);
         } else {
@@ -370,86 +374,86 @@ public class LottieAnimationView extends AppCompatImageView {
     @Override // android.widget.ImageView, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        if (isInEditMode() || !this.f22868l) {
+        if (isInEditMode() || !this.f22099l) {
             return;
         }
-        this.f22866h.j();
+        this.f22097h.j();
     }
 
     @Override // android.view.View
     public final void onRestoreInstanceState(Parcelable parcelable) {
-        int i10;
+        int i7;
         if (!(parcelable instanceof SavedState)) {
             super.onRestoreInstanceState(parcelable);
             return;
         }
         SavedState savedState = (SavedState) parcelable;
         super.onRestoreInstanceState(savedState.getSuperState());
-        this.f22867i = savedState.f22873a;
-        HashSet hashSet = this.f22870n;
-        e eVar = e.f48827a;
-        if (!hashSet.contains(eVar) && !TextUtils.isEmpty(this.f22867i)) {
-            setAnimation(this.f22867i);
+        this.f22098i = savedState.f22104a;
+        HashSet hashSet = this.f22101n;
+        e eVar = e.f49095a;
+        if (!hashSet.contains(eVar) && !TextUtils.isEmpty(this.f22098i)) {
+            setAnimation(this.f22098i);
         }
-        this.j = savedState.f22874b;
-        if (!hashSet.contains(eVar) && (i10 = this.j) != 0) {
-            setAnimation(i10);
+        this.j = savedState.f22105b;
+        if (!hashSet.contains(eVar) && (i7 = this.j) != 0) {
+            setAnimation(i7);
         }
-        boolean zContains = hashSet.contains(e.f48828b);
-        s sVar = this.f22866h;
+        boolean zContains = hashSet.contains(e.f49096b);
+        s sVar = this.f22097h;
         if (!zContains) {
-            sVar.s(savedState.f22875c);
+            sVar.s(savedState.f22106c);
         }
-        e eVar2 = e.f48832f;
-        if (!hashSet.contains(eVar2) && savedState.f22876d) {
+        e eVar2 = e.f49100f;
+        if (!hashSet.contains(eVar2) && savedState.f22107d) {
             hashSet.add(eVar2);
             sVar.j();
         }
-        if (!hashSet.contains(e.f48831e)) {
-            setImageAssetsFolder(savedState.f22877e);
+        if (!hashSet.contains(e.f49099e)) {
+            setImageAssetsFolder(savedState.f22108e);
         }
-        if (!hashSet.contains(e.f48829c)) {
-            setRepeatMode(savedState.f22878f);
+        if (!hashSet.contains(e.f49097c)) {
+            setRepeatMode(savedState.f22109f);
         }
-        if (hashSet.contains(e.f48830d)) {
+        if (hashSet.contains(e.f49098d)) {
             return;
         }
-        setRepeatCount(savedState.f22879g);
+        setRepeatCount(savedState.f22110g);
     }
 
     @Override // android.view.View
     public final Parcelable onSaveInstanceState() {
         boolean z;
         SavedState savedState = new SavedState(super.onSaveInstanceState());
-        savedState.f22873a = this.f22867i;
-        savedState.f22874b = this.j;
-        s sVar = this.f22866h;
-        d dVar = sVar.f48899b;
-        d dVar2 = sVar.f48899b;
-        savedState.f22875c = dVar.a();
+        savedState.f22104a = this.f22098i;
+        savedState.f22105b = this.j;
+        s sVar = this.f22097h;
+        d dVar = sVar.f49167b;
+        d dVar2 = sVar.f49167b;
+        savedState.f22106c = dVar.a();
         if (sVar.isVisible()) {
-            z = dVar2.f8807m;
+            z = dVar2.f9079m;
         } else {
-            int i10 = sVar.f48897N;
-            z = i10 == 2 || i10 == 3;
+            int i7 = sVar.f49165N;
+            z = i7 == 2 || i7 == 3;
         }
-        savedState.f22876d = z;
-        savedState.f22877e = sVar.f48905h;
-        savedState.f22878f = dVar2.getRepeatMode();
-        savedState.f22879g = dVar2.getRepeatCount();
+        savedState.f22107d = z;
+        savedState.f22108e = sVar.f49173h;
+        savedState.f22109f = dVar2.getRepeatMode();
+        savedState.f22110g = dVar2.getRepeatCount();
         return savedState;
     }
 
-    public void setAnimation(final int i10) {
+    public void setAnimation(final int i7) {
         y yVarA;
-        this.j = i10;
+        this.j = i7;
         final String str = null;
-        this.f22867i = null;
+        this.f22098i = null;
         if (isInEditMode()) {
-            yVarA = new y(new V3.d(this, i10, 1), true);
-        } else if (this.f22869m) {
+            yVarA = new y(new V3.d(this, i7, 1), true);
+        } else if (this.f22100m) {
             Context context = getContext();
-            final String strJ = k.j(context, i10);
+            final String strJ = k.j(context, i7);
             final WeakReference weakReference = new WeakReference(context);
             final Context applicationContext = context.getApplicationContext();
             yVarA = k.a(strJ, new Callable() { // from class: z4.j
@@ -459,12 +463,12 @@ public class LottieAnimationView extends AppCompatImageView {
                     if (context2 == null) {
                         context2 = applicationContext;
                     }
-                    return k.e(i10, strJ, context2);
+                    return k.e(i7, strJ, context2);
                 }
             }, null);
         } else {
             Context context2 = getContext();
-            HashMap map = k.f48861a;
+            HashMap map = k.f49129a;
             final WeakReference weakReference2 = new WeakReference(context2);
             final Context applicationContext2 = context2.getApplicationContext();
             yVarA = k.a(null, new Callable() { // from class: z4.j
@@ -474,7 +478,7 @@ public class LottieAnimationView extends AppCompatImageView {
                     if (context3 == null) {
                         context3 = applicationContext2;
                     }
-                    return k.e(i10, str, context3);
+                    return k.e(i7, str, context3);
                 }
             }, null);
         }
@@ -484,80 +488,80 @@ public class LottieAnimationView extends AppCompatImageView {
     @Deprecated
     public void setAnimationFromJson(String str) {
         ByteArrayInputStream byteArrayInputStream = new ByteArrayInputStream(str.getBytes());
-        setCompositionTask(k.a(null, new c(3, byteArrayInputStream), new RunnableC2573u(8, byteArrayInputStream)));
+        setCompositionTask(k.a(null, new c(3, byteArrayInputStream), new F(8, byteArrayInputStream)));
     }
 
     public void setAnimationFromUrl(String str) {
         y yVarA;
-        int i10 = 0;
+        int i7 = 0;
         String str2 = null;
-        if (this.f22869m) {
+        if (this.f22100m) {
             Context context = getContext();
-            HashMap map = k.f48861a;
-            String strD = AbstractC2594p.d("url_", str);
-            yVarA = k.a(strD, new h(context, str, strD, i10), null);
+            HashMap map = k.f49129a;
+            String strD = AbstractC2552p.d("url_", str);
+            yVarA = k.a(strD, new h(context, str, strD, i7), null);
         } else {
-            yVarA = k.a(null, new h(getContext(), str, str2, i10), null);
+            yVarA = k.a(null, new h(getContext(), str, str2, i7), null);
         }
         setCompositionTask(yVarA);
     }
 
     public void setApplyingOpacityToLayersEnabled(boolean z) {
-        this.f22866h.f48914s = z;
+        this.f22097h.f49182s = z;
     }
 
-    public void setAsyncUpdates(EnumC2682a enumC2682a) {
-        this.f22866h.J = enumC2682a;
+    public void setAsyncUpdates(EnumC2702a enumC2702a) {
+        this.f22097h.J = enumC2702a;
     }
 
     public void setCacheComposition(boolean z) {
-        this.f22869m = z;
+        this.f22100m = z;
     }
 
     public void setClipTextToBoundingBox(boolean z) {
-        s sVar = this.f22866h;
-        if (z != sVar.f48915t) {
-            sVar.f48915t = z;
+        s sVar = this.f22097h;
+        if (z != sVar.f49183t) {
+            sVar.f49183t = z;
             sVar.invalidateSelf();
         }
     }
 
     public void setClipToCompositionBounds(boolean z) {
-        s sVar = this.f22866h;
-        if (z != sVar.f48909n) {
-            sVar.f48909n = z;
-            H4.c cVar = sVar.f48910o;
+        s sVar = this.f22097h;
+        if (z != sVar.f49177n) {
+            sVar.f49177n = z;
+            H4.c cVar = sVar.f49178o;
             if (cVar != null) {
-                cVar.f7015I = z;
+                cVar.f7488I = z;
             }
             sVar.invalidateSelf();
         }
     }
 
-    public void setComposition(p362z4.g gVar) {
-        s sVar = this.f22866h;
+    public void setComposition(p365z4.g gVar) {
+        s sVar = this.f22097h;
         sVar.setCallback(this);
         boolean z = true;
         this.k = true;
-        ArrayList arrayList = sVar.f48903f;
-        d dVar = sVar.f48899b;
-        if (sVar.f48898a == gVar) {
+        ArrayList arrayList = sVar.f49171f;
+        d dVar = sVar.f49167b;
+        if (sVar.f49166a == gVar) {
             z = false;
         } else {
-            sVar.f48893I = true;
+            sVar.f49161I = true;
             sVar.d();
-            sVar.f48898a = gVar;
+            sVar.f49166a = gVar;
             sVar.c();
-            boolean z2 = dVar.f8806l == null;
-            dVar.f8806l = gVar;
+            boolean z2 = dVar.f9078l == null;
+            dVar.f9078l = gVar;
             if (z2) {
-                dVar.i(Math.max(dVar.j, gVar.f48845l), Math.min(dVar.k, gVar.f48846m));
+                dVar.i(Math.max(dVar.j, gVar.f49113l), Math.min(dVar.k, gVar.f49114m));
             } else {
-                dVar.i((int) gVar.f48845l, (int) gVar.f48846m);
+                dVar.i((int) gVar.f49113l, (int) gVar.f49114m);
             }
-            float f10 = dVar.f8804h;
-            dVar.f8804h = 0.0f;
-            dVar.f8803g = 0.0f;
+            float f10 = dVar.f9076h;
+            dVar.f9076h = 0.0f;
+            dVar.f9075g = 0.0f;
             dVar.h((int) f10);
             dVar.f();
             sVar.s(dVar.getAnimatedFraction());
@@ -570,7 +574,7 @@ public class LottieAnimationView extends AppCompatImageView {
                 it.remove();
             }
             arrayList.clear();
-            gVar.f48836a.f48968a = sVar.f48912q;
+            gVar.f49104a.f49236a = sVar.f49180q;
             sVar.e();
             Drawable.Callback callback = sVar.getCallback();
             if (callback instanceof ImageView) {
@@ -579,13 +583,13 @@ public class LottieAnimationView extends AppCompatImageView {
                 imageView.setImageDrawable(sVar);
             }
         }
-        if (this.f22868l) {
+        if (this.f22099l) {
             sVar.j();
         }
         this.k = false;
         if (getDrawable() != sVar || z) {
             if (!z) {
-                boolean z10 = dVar != null ? dVar.f8807m : false;
+                boolean z10 = dVar != null ? dVar.f9079m : false;
                 setImageDrawable(null);
                 setImageDrawable(sVar);
                 if (z10) {
@@ -594,7 +598,7 @@ public class LottieAnimationView extends AppCompatImageView {
             }
             onVisibilityChanged(this, getVisibility());
             requestLayout();
-            Iterator it2 = this.f22871o.iterator();
+            Iterator it2 = this.f22102o.iterator();
             if (it2.hasNext()) {
                 throw AbstractC0055b.h(it2);
             }
@@ -602,28 +606,28 @@ public class LottieAnimationView extends AppCompatImageView {
     }
 
     public void setDefaultFontFileExtension(String str) {
-        s sVar = this.f22866h;
+        s sVar = this.f22097h;
         sVar.k = str;
-        p295u8.a aVarH = sVar.h();
+        p296u8.a aVarH = sVar.h();
         if (aVarH != null) {
-            aVarH.f47000f = str;
+            aVarH.f47158f = str;
         }
     }
 
     public void setFailureListener(u uVar) {
-        this.f22864f = uVar;
+        this.f22095f = uVar;
     }
 
-    public void setFallbackResource(int i10) {
-        this.f22865g = i10;
+    public void setFallbackResource(int i7) {
+        this.f22096g = i7;
     }
 
-    public void setFontAssetDelegate(AbstractC2683b abstractC2683b) {
-        p295u8.a aVar = this.f22866h.f48906i;
+    public void setFontAssetDelegate(AbstractC2703b abstractC2703b) {
+        p296u8.a aVar = this.f22097h.f49174i;
     }
 
     public void setFontMap(Map<String, Typeface> map) {
-        s sVar = this.f22866h;
+        s sVar = this.f22097h;
         if (map == sVar.j) {
             return;
         }
@@ -631,26 +635,26 @@ public class LottieAnimationView extends AppCompatImageView {
         sVar.invalidateSelf();
     }
 
-    public void setFrame(int i10) {
-        this.f22866h.m(i10);
+    public void setFrame(int i7) {
+        this.f22097h.m(i7);
     }
 
     public void setIgnoreDisabledSystemAnimations(boolean z) {
-        this.f22866h.f48901d = z;
+        this.f22097h.f49169d = z;
     }
 
-    public void setImageAssetDelegate(InterfaceC2684c interfaceC2684c) {
-        D4.a aVar = this.f22866h.f48904g;
+    public void setImageAssetDelegate(InterfaceC2704c interfaceC2704c) {
+        D4.a aVar = this.f22097h.f49172g;
     }
 
     public void setImageAssetsFolder(String str) {
-        this.f22866h.f48905h = str;
+        this.f22097h.f49173h = str;
     }
 
     @Override // androidx.appcompat.widget.AppCompatImageView, android.widget.ImageView
     public void setImageBitmap(Bitmap bitmap) {
         this.j = 0;
-        this.f22867i = null;
+        this.f22098i = null;
         a();
         super.setImageBitmap(bitmap);
     }
@@ -658,112 +662,112 @@ public class LottieAnimationView extends AppCompatImageView {
     @Override // androidx.appcompat.widget.AppCompatImageView, android.widget.ImageView
     public void setImageDrawable(Drawable drawable) {
         this.j = 0;
-        this.f22867i = null;
+        this.f22098i = null;
         a();
         super.setImageDrawable(drawable);
     }
 
     @Override // androidx.appcompat.widget.AppCompatImageView, android.widget.ImageView
-    public void setImageResource(int i10) {
+    public void setImageResource(int i7) {
         this.j = 0;
-        this.f22867i = null;
+        this.f22098i = null;
         a();
-        super.setImageResource(i10);
+        super.setImageResource(i7);
     }
 
     public void setMaintainOriginalImageBounds(boolean z) {
-        this.f22866h.f48908m = z;
+        this.f22097h.f49176m = z;
     }
 
-    public void setMaxFrame(int i10) {
-        this.f22866h.n(i10);
+    public void setMaxFrame(int i7) {
+        this.f22097h.n(i7);
     }
 
     public void setMaxProgress(float f10) {
-        s sVar = this.f22866h;
-        p362z4.g gVar = sVar.f48898a;
+        s sVar = this.f22097h;
+        p365z4.g gVar = sVar.f49166a;
         if (gVar == null) {
-            sVar.f48903f.add(new o(sVar, f10, 0));
+            sVar.f49171f.add(new o(sVar, f10, 0));
             return;
         }
-        d dVar = sVar.f48899b;
-        dVar.i(dVar.j, L4.f.e(gVar.f48845l, gVar.f48846m, f10));
+        d dVar = sVar.f49167b;
+        dVar.i(dVar.j, L4.f.e(gVar.f49113l, gVar.f49114m, f10));
     }
 
     public void setMinAndMaxFrame(String str) {
-        this.f22866h.p(str);
+        this.f22097h.p(str);
     }
 
-    public void setMinFrame(int i10) {
-        this.f22866h.q(i10);
+    public void setMinFrame(int i7) {
+        this.f22097h.q(i7);
     }
 
     public void setMinProgress(float f10) {
-        s sVar = this.f22866h;
-        p362z4.g gVar = sVar.f48898a;
+        s sVar = this.f22097h;
+        p365z4.g gVar = sVar.f49166a;
         if (gVar == null) {
-            sVar.f48903f.add(new o(sVar, f10, 1));
+            sVar.f49171f.add(new o(sVar, f10, 1));
         } else {
-            sVar.q((int) L4.f.e(gVar.f48845l, gVar.f48846m, f10));
+            sVar.q((int) L4.f.e(gVar.f49113l, gVar.f49114m, f10));
         }
     }
 
     public void setOutlineMasksAndMattes(boolean z) {
-        s sVar = this.f22866h;
-        if (sVar.f48913r == z) {
+        s sVar = this.f22097h;
+        if (sVar.f49181r == z) {
             return;
         }
-        sVar.f48913r = z;
-        H4.c cVar = sVar.f48910o;
+        sVar.f49181r = z;
+        H4.c cVar = sVar.f49178o;
         if (cVar != null) {
             cVar.q(z);
         }
     }
 
     public void setPerformanceTrackingEnabled(boolean z) {
-        s sVar = this.f22866h;
-        sVar.f48912q = z;
-        p362z4.g gVar = sVar.f48898a;
+        s sVar = this.f22097h;
+        sVar.f49180q = z;
+        p365z4.g gVar = sVar.f49166a;
         if (gVar != null) {
-            gVar.f48836a.f48968a = z;
+            gVar.f49104a.f49236a = z;
         }
     }
 
     public void setProgress(float f10) {
-        this.f22870n.add(e.f48828b);
-        this.f22866h.s(f10);
+        this.f22101n.add(e.f49096b);
+        this.f22097h.s(f10);
     }
 
     public void setRenderMode(B b4) {
-        s sVar = this.f22866h;
-        sVar.f48916u = b4;
+        s sVar = this.f22097h;
+        sVar.f49184u = b4;
         sVar.e();
     }
 
-    public void setRepeatCount(int i10) {
-        this.f22870n.add(e.f48830d);
-        this.f22866h.f48899b.setRepeatCount(i10);
+    public void setRepeatCount(int i7) {
+        this.f22101n.add(e.f49098d);
+        this.f22097h.f49167b.setRepeatCount(i7);
     }
 
-    public void setRepeatMode(int i10) {
-        this.f22870n.add(e.f48829c);
-        this.f22866h.f48899b.setRepeatMode(i10);
+    public void setRepeatMode(int i7) {
+        this.f22101n.add(e.f49097c);
+        this.f22097h.f49167b.setRepeatMode(i7);
     }
 
     public void setSafeMode(boolean z) {
-        this.f22866h.f48902e = z;
+        this.f22097h.f49170e = z;
     }
 
     public void setSpeed(float f10) {
-        this.f22866h.f48899b.f8800d = f10;
+        this.f22097h.f49167b.f9072d = f10;
     }
 
     public void setTextDelegate(D d9) {
-        this.f22866h.getClass();
+        this.f22097h.getClass();
     }
 
     public void setUseCompositionFrameRate(boolean z) {
-        this.f22866h.f48899b.f8808n = z;
+        this.f22097h.f49167b.f9080n = z;
     }
 
     /* JADX WARN: Code duplicated, block: B:12:0x0019  */
@@ -775,22 +779,22 @@ public class LottieAnimationView extends AppCompatImageView {
         d dVar;
         s sVar2;
         boolean z = this.k;
-        if (!z && drawable == (sVar2 = this.f22866h)) {
-            d dVar2 = sVar2.f48899b;
-            if (dVar2 == null ? false : dVar2.f8807m) {
-                this.f22868l = false;
+        if (!z && drawable == (sVar2 = this.f22097h)) {
+            d dVar2 = sVar2.f49167b;
+            if (dVar2 == null ? false : dVar2.f9079m) {
+                this.f22099l = false;
                 sVar2.i();
             } else if (!z) {
                 sVar = (s) drawable;
-                dVar = sVar.f48899b;
-                if (dVar != null ? dVar.f8807m : false) {
+                dVar = sVar.f49167b;
+                if (dVar != null ? dVar.f9079m : false) {
                     sVar.i();
                 }
             }
         } else if (!z && (drawable instanceof s)) {
             sVar = (s) drawable;
-            dVar = sVar.f48899b;
-            if (dVar != null ? dVar.f8807m : false) {
+            dVar = sVar.f49167b;
+            if (dVar != null ? dVar.f9079m : false) {
                 sVar.i();
             }
         }
@@ -798,31 +802,31 @@ public class LottieAnimationView extends AppCompatImageView {
     }
 
     public void setMaxFrame(String str) {
-        this.f22866h.o(str);
+        this.f22097h.o(str);
     }
 
     public void setMinFrame(String str) {
-        this.f22866h.r(str);
+        this.f22097h.r(str);
     }
 
     public void setAnimation(String str) {
         y yVarA;
-        this.f22867i = str;
+        this.f22098i = str;
         this.j = 0;
-        int i10 = 1;
+        int i7 = 1;
         if (isInEditMode()) {
-            yVarA = new y(new E(7, this, str), true);
+            yVarA = new y(new M3.D(7, this, str), true);
         } else {
             String str2 = null;
-            if (this.f22869m) {
+            if (this.f22100m) {
                 Context context = getContext();
-                HashMap map = k.f48861a;
-                String strD = AbstractC2594p.d("asset_", str);
-                yVarA = k.a(strD, new h(context.getApplicationContext(), str, strD, i10), null);
+                HashMap map = k.f49129a;
+                String strD = AbstractC2552p.d("asset_", str);
+                yVarA = k.a(strD, new h(context.getApplicationContext(), str, strD, i7), null);
             } else {
                 Context context2 = getContext();
-                HashMap map2 = k.f48861a;
-                yVarA = k.a(null, new h(context2.getApplicationContext(), str, str2, i10), null);
+                HashMap map2 = k.f49129a;
+                yVarA = k.a(null, new h(context2.getApplicationContext(), str, str2, i7), null);
             }
         }
         setCompositionTask(yVarA);

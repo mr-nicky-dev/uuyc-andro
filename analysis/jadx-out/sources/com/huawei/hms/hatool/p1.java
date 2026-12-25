@@ -8,12 +8,12 @@ import java.net.URI;
 import java.net.URISyntaxException;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class p1 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String[] f26092a = {"e2f856b9f9a4fd4cb2795aeaf83268e4bff189aaec05d691ffde76e075b82648", "173cf86fe9894a0f70dadd09d4fd88c380836099d4939f8c3754361bdc16a32b", "b368b110e3b565fe97c91f786e11bc48754cc8e4e6f21d8a94a68ac6ad67aaaf", "db48223fd9e143f7e133c57f5d08a4e38549ce3ebd921fe3b4003c26e5e35bed", "4bdecdf772491e35c4e8b48f88aee22bae1311984f2e1da4dfad0b78ee7f5163", "3081a0adab3018d57165e6dd24074bdbac640f6dbe21a9e24d3474a87ebf38b8", "db53fcdc9ab71e9bdd4eab257fe1aba7989ad2b24fbe3a85dfef72ea1dd6bae2", "d80f18e8081b624cc64985f87f70118f1702985d2e10dbc985ee7be334fd3c7d", "5fed96c85bd58c58aadbd465c172a4c9a794d8eb2f86cbc7bcee6caf4c7a2c5f", "07ff9b7aeeff969173c45b285fe0fecdbaae244576ff7a2796a36f1c0c11adb4", "92974c6802419e4d18b5ec536cbfa167b8e8eff09ec4c8510a5b95750b1e0c82", "403f14ad2f0e5eb3c4f3a0bcd5c1592cc4492662ad53191c92905255d4990656", "4230baa077b401374d0fc012375047e79ea0790d58d095ef18d97d95470c738d", "f8d927750a0952ffb5bd87dfb83d781ae65f7bed043a7886d1d3cdcfc94bb77a", "e9702f1e92e97fce49cdf81a5fa730a4e913554d09b3fe41e1d8a7fba00a8459", "24fbae40bcd50b759b26e3ba0f46aa25e932fa7da05f226d75ec507bcf53bce5"};
+    private static final String[] f25324a = {"e2f856b9f9a4fd4cb2795aeaf83268e4bff189aaec05d691ffde76e075b82648", "173cf86fe9894a0f70dadd09d4fd88c380836099d4939f8c3754361bdc16a32b", "b368b110e3b565fe97c91f786e11bc48754cc8e4e6f21d8a94a68ac6ad67aaaf", "db48223fd9e143f7e133c57f5d08a4e38549ce3ebd921fe3b4003c26e5e35bed", "4bdecdf772491e35c4e8b48f88aee22bae1311984f2e1da4dfad0b78ee7f5163", "3081a0adab3018d57165e6dd24074bdbac640f6dbe21a9e24d3474a87ebf38b8", "db53fcdc9ab71e9bdd4eab257fe1aba7989ad2b24fbe3a85dfef72ea1dd6bae2", "d80f18e8081b624cc64985f87f70118f1702985d2e10dbc985ee7be334fd3c7d", "5fed96c85bd58c58aadbd465c172a4c9a794d8eb2f86cbc7bcee6caf4c7a2c5f", "07ff9b7aeeff969173c45b285fe0fecdbaae244576ff7a2796a36f1c0c11adb4", "92974c6802419e4d18b5ec536cbfa167b8e8eff09ec4c8510a5b95750b1e0c82", "403f14ad2f0e5eb3c4f3a0bcd5c1592cc4492662ad53191c92905255d4990656", "4230baa077b401374d0fc012375047e79ea0790d58d095ef18d97d95470c738d", "f8d927750a0952ffb5bd87dfb83d781ae65f7bed043a7886d1d3cdcfc94bb77a", "e9702f1e92e97fce49cdf81a5fa730a4e913554d09b3fe41e1d8a7fba00a8459", "24fbae40bcd50b759b26e3ba0f46aa25e932fa7da05f226d75ec507bcf53bce5"};
 
     @TargetApi(9)
     public static String a(String str) {
@@ -34,10 +34,10 @@ public class p1 {
     }
 
     public static boolean b(String str) {
-        if (p.f26084a.booleanValue()) {
+        if (p.f25316a.booleanValue()) {
             return true;
         }
-        for (String str2 : f26092a) {
+        for (String str2 : f25324a) {
             if (a(str, str2, 2)) {
                 return true;
             }
@@ -45,37 +45,37 @@ public class p1 {
         return false;
     }
 
-    private static String a(String str, int i10) {
-        if (TextUtils.isEmpty(str) || i10 <= 0) {
+    private static String a(String str, int i7) {
+        if (TextUtils.isEmpty(str) || i7 <= 0) {
             v.c("hmsSdk", "url is null");
             return str;
         }
         String[] strArrSplit = str.split("\\.");
-        if (strArrSplit.length < i10) {
+        if (strArrSplit.length < i7) {
             return "";
         }
         StringBuffer stringBuffer = new StringBuffer();
-        stringBuffer.append(strArrSplit[strArrSplit.length - i10]);
-        for (int i11 = 1; i11 < i10; i11++) {
+        stringBuffer.append(strArrSplit[strArrSplit.length - i7]);
+        for (int i10 = 1; i10 < i7; i10++) {
             stringBuffer.append(PushConstantsImpl.KEY_SEPARATOR);
-            stringBuffer.append(strArrSplit[(strArrSplit.length - i10) + i11]);
+            stringBuffer.append(strArrSplit[(strArrSplit.length - i7) + i10]);
         }
         return stringBuffer.toString();
     }
 
-    public static boolean a(String str, String str2, int i10) {
+    public static boolean a(String str, String str2, int i7) {
         String string;
         StringBuilder sb2;
         String strA = a(str);
         if (TextUtils.isEmpty(strA) || TextUtils.isEmpty(str2)) {
             string = "url or whitelistHash is null";
         } else {
-            String strA2 = a(strA, i10);
+            String strA2 = a(strA, i7);
             if (!TextUtils.isEmpty(strA2)) {
-                if (str2.equals(p253r7.a.b(strA))) {
+                if (str2.equals(p252r7.a.b(strA))) {
                     return true;
                 }
-                if (!str2.equals(p253r7.a.b(strA2))) {
+                if (!str2.equals(p252r7.a.b(strA2))) {
                     return false;
                 }
                 try {

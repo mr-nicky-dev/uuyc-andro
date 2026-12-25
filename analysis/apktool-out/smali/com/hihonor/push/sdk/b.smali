@@ -1,6 +1,6 @@
 .class public Lcom/hihonor/push/sdk/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -608,14 +608,14 @@
     if-eqz p0, :cond_2
 
     .line 81
-    invoke-static {p0}, Lc;->x(Landroid/content/pm/SigningInfo;)Z
+    invoke-static {p0}, Lc;->w(Landroid/content/pm/SigningInfo;)Z
 
     move-result p1
 
     if-eqz p1, :cond_0
 
     .line 82
-    invoke-static {p0}, Lc;->z(Landroid/content/pm/SigningInfo;)[Landroid/content/pm/Signature;
+    invoke-static {p0}, Lc;->y(Landroid/content/pm/SigningInfo;)[Landroid/content/pm/Signature;
 
     move-result-object p0
 
@@ -623,7 +623,7 @@
 
     .line 83
     :cond_0
-    invoke-static {p0}, Li7/a;->A(Landroid/content/pm/SigningInfo;)[Landroid/content/pm/Signature;
+    invoke-static {p0}, Lc;->D(Landroid/content/pm/SigningInfo;)[Landroid/content/pm/Signature;
 
     move-result-object p0
 

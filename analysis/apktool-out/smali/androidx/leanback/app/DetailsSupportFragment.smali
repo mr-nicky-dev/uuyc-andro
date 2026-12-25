@@ -1,10 +1,10 @@
 .class public Landroidx/leanback/app/DetailsSupportFragment;
 .super Landroidx/leanback/app/BaseSupportFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final A:LR2/a;
+.field public final A:LR2/b;
 
 .field public final B:Landroidx/leanback/app/n;
 
@@ -12,15 +12,15 @@
 
 .field public final D:Landroidx/leanback/app/n;
 
-.field public final E:LH2/s;
+.field public final E:LR2/a;
 
-.field public final F:LH2/s;
+.field public final F:LR2/a;
 
-.field public final G:LH2/s;
+.field public final G:LR2/a;
 
-.field public final H:LH2/s;
+.field public final H:LR2/a;
 
-.field public final I:LH2/s;
+.field public final I:LR2/a;
 
 .field public final J:Landroidx/leanback/app/p;
 
@@ -38,7 +38,7 @@
 
 .field public final w:Landroidx/leanback/app/n;
 
-.field public final x:LR2/a;
+.field public final x:LR2/b;
 
 .field public final y:Landroidx/leanback/app/n;
 
@@ -71,7 +71,7 @@
 
     .line 11
     .line 12
-    new-instance v0, LR2/a;
+    new-instance v0, LR2/b;
 
     .line 13
     .line 14
@@ -79,12 +79,12 @@
 
     .line 15
     .line 16
-    invoke-direct {v0, v1}, LR2/a;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, LR2/b;-><init>(Ljava/lang/String;)V
 
     .line 17
     .line 18
     .line 19
-    iput-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->x:LR2/a;
+    iput-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->x:LR2/b;
 
     .line 20
     .line 21
@@ -120,7 +120,7 @@
 
     .line 36
     .line 37
-    new-instance v0, LR2/a;
+    new-instance v0, LR2/b;
 
     .line 38
     .line 39
@@ -134,12 +134,12 @@
     const/4 v3, 0x0
 
     .line 43
-    invoke-direct {v0, v1, v2, v3}, LR2/a;-><init>(Ljava/lang/String;ZZ)V
+    invoke-direct {v0, v1, v2, v3}, LR2/b;-><init>(Ljava/lang/String;ZZ)V
 
     .line 44
     .line 45
     .line 46
-    iput-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->A:LR2/a;
+    iput-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->A:LR2/b;
 
     .line 47
     .line 48
@@ -194,7 +194,7 @@
 
     .line 72
     .line 73
-    new-instance v0, LH2/s;
+    new-instance v0, LR2/a;
 
     .line 74
     .line 75
@@ -202,16 +202,16 @@
 
     .line 76
     .line 77
-    invoke-direct {v0, v1, v2}, LH2/s;-><init>(Ljava/lang/String;Z)V
+    invoke-direct {v0, v1}, LR2/a;-><init>(Ljava/lang/String;)V
 
     .line 78
     .line 79
     .line 80
-    iput-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->E:LH2/s;
+    iput-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->E:LR2/a;
 
     .line 81
     .line 82
-    new-instance v0, LH2/s;
+    new-instance v0, LR2/a;
 
     .line 83
     .line 84
@@ -219,16 +219,16 @@
 
     .line 85
     .line 86
-    invoke-direct {v0, v1, v2}, LH2/s;-><init>(Ljava/lang/String;Z)V
+    invoke-direct {v0, v1}, LR2/a;-><init>(Ljava/lang/String;)V
 
     .line 87
     .line 88
     .line 89
-    iput-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->F:LH2/s;
+    iput-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->F:LR2/a;
 
     .line 90
     .line 91
-    new-instance v0, LH2/s;
+    new-instance v0, LR2/a;
 
     .line 92
     .line 93
@@ -236,16 +236,16 @@
 
     .line 94
     .line 95
-    invoke-direct {v0, v1, v2}, LH2/s;-><init>(Ljava/lang/String;Z)V
+    invoke-direct {v0, v1}, LR2/a;-><init>(Ljava/lang/String;)V
 
     .line 96
     .line 97
     .line 98
-    iput-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->G:LH2/s;
+    iput-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->G:LR2/a;
 
     .line 99
     .line 100
-    new-instance v0, LH2/s;
+    new-instance v0, LR2/a;
 
     .line 101
     .line 102
@@ -253,16 +253,16 @@
 
     .line 103
     .line 104
-    invoke-direct {v0, v1, v2}, LH2/s;-><init>(Ljava/lang/String;Z)V
+    invoke-direct {v0, v1}, LR2/a;-><init>(Ljava/lang/String;)V
 
     .line 105
     .line 106
     .line 107
-    iput-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->H:LH2/s;
+    iput-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->H:LR2/a;
 
     .line 108
     .line 109
-    new-instance v0, LH2/s;
+    new-instance v0, LR2/a;
 
     .line 110
     .line 111
@@ -270,12 +270,12 @@
 
     .line 112
     .line 113
-    invoke-direct {v0, v1, v2}, LH2/s;-><init>(Ljava/lang/String;Z)V
+    invoke-direct {v0, v1}, LR2/a;-><init>(Ljava/lang/String;)V
 
     .line 114
     .line 115
     .line 116
-    iput-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->I:LH2/s;
+    iput-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->I:LR2/a;
 
     .line 117
     .line 118
@@ -329,7 +329,7 @@
 
 
 # virtual methods
-.method public final m()Ljava/lang/Object;
+.method public final l()Ljava/lang/Object;
     .locals 2
 
     .line 1
@@ -363,6 +363,94 @@
 
     .line 16
     return-object v0
+.end method
+
+.method public final n()V
+    .locals 2
+
+    .line 1
+    invoke-super {p0}, Landroidx/leanback/app/BaseSupportFragment;->n()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->w:Landroidx/leanback/app/n;
+
+    .line 5
+    .line 6
+    iget-object v1, p0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/m;
+
+    .line 7
+    .line 8
+    invoke-virtual {v1, v0}, LU3/m;->b(LR2/b;)V
+
+    .line 9
+    .line 10
+    .line 11
+    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->D:Landroidx/leanback/app/n;
+
+    .line 12
+    .line 13
+    invoke-virtual {v1, v0}, LU3/m;->b(LR2/b;)V
+
+    .line 14
+    .line 15
+    .line 16
+    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->y:Landroidx/leanback/app/n;
+
+    .line 17
+    .line 18
+    invoke-virtual {v1, v0}, LU3/m;->b(LR2/b;)V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->x:LR2/b;
+
+    .line 22
+    .line 23
+    invoke-virtual {v1, v0}, LU3/m;->b(LR2/b;)V
+
+    .line 24
+    .line 25
+    .line 26
+    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->B:Landroidx/leanback/app/n;
+
+    .line 27
+    .line 28
+    invoke-virtual {v1, v0}, LU3/m;->b(LR2/b;)V
+
+    .line 29
+    .line 30
+    .line 31
+    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->z:Landroidx/leanback/app/n;
+
+    .line 32
+    .line 33
+    invoke-virtual {v1, v0}, LU3/m;->b(LR2/b;)V
+
+    .line 34
+    .line 35
+    .line 36
+    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->C:Landroidx/leanback/app/n;
+
+    .line 37
+    .line 38
+    invoke-virtual {v1, v0}, LU3/m;->b(LR2/b;)V
+
+    .line 39
+    .line 40
+    .line 41
+    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->A:LR2/b;
+
+    .line 42
+    .line 43
+    invoke-virtual {v1, v0}, LU3/m;->b(LR2/b;)V
+
+    .line 44
+    .line 45
+    .line 46
+    return-void
 .end method
 
 .method public final onCreate(Landroid/os/Bundle;)V
@@ -407,11 +495,11 @@
     move-result-object p1
 
     .line 21
-    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->F:LH2/s;
+    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->F:LR2/a;
 
     .line 22
     .line 23
-    iget-object v1, p0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/r;
+    iget-object v1, p0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/m;
 
     .line 24
     .line 25
@@ -439,7 +527,7 @@
 
     .line 36
     .line 37
-    invoke-virtual {v1, v0}, LU3/r;->Q(LH2/s;)V
+    invoke-virtual {v1, v0}, LU3/m;->k(LR2/a;)V
 
     .line 38
     .line 39
@@ -469,7 +557,7 @@
 
     .line 51
     .line 52
-    invoke-static {p1, v0}, LQe/b;->i(Ljava/lang/Object;LU3/f;)V
+    invoke-static {p1, v0}, Lfb/a;->g(Ljava/lang/Object;Lfb/b;)V
 
     .line 53
     .line 54
@@ -479,7 +567,7 @@
 
     .line 56
     :cond_2
-    invoke-virtual {v1, v0}, LU3/r;->Q(LH2/s;)V
+    invoke-virtual {v1, v0}, LU3/m;->k(LR2/a;)V
 
     .line 57
     .line 58
@@ -628,7 +716,7 @@
 
     .line 71
     .line 72
-    invoke-virtual {p0, p1, p2, p3}, Landroidx/leanback/app/BrandedSupportFragment;->h(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)V
+    invoke-virtual {p0, p1, p2, p3}, Landroidx/leanback/app/BrandedSupportFragment;->g(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)V
 
     .line 73
     .line 74
@@ -637,7 +725,7 @@
 
     .line 76
     .line 77
-    invoke-virtual {p1, v0}, Landroidx/leanback/app/BaseRowSupportFragment;->q(Lr8/d;)V
+    invoke-virtual {p1, v0}, Landroidx/leanback/app/BaseRowSupportFragment;->n(Lr8/c;)V
 
     .line 78
     .line 79
@@ -680,7 +768,7 @@
     .line 98
     .line 99
     .line 100
-    invoke-static {p1, p2}, LQe/b;->o(Landroid/view/ViewGroup;Ljava/lang/Runnable;)Landroid/transition/Scene;
+    invoke-static {p1, p2}, Lfb/a;->i(Landroid/view/ViewGroup;Ljava/lang/Runnable;)Landroid/transition/Scene;
 
     .line 101
     .line 102
@@ -762,7 +850,7 @@
     .line 142
     .line 143
     .line 144
-    iput-object p2, p1, Landroidx/leanback/app/RowsSupportFragment;->o:LYf/a;
+    iput-object p2, p1, Landroidx/leanback/app/RowsSupportFragment;->o:Lio/sentry/config/a;
 
     .line 145
     .line 146
@@ -856,15 +944,15 @@
     .line 27
     .line 28
     .line 29
-    iget-object v0, p0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/r;
+    iget-object v0, p0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/m;
 
     .line 30
     .line 31
-    iget-object v1, p0, Landroidx/leanback/app/DetailsSupportFragment;->E:LH2/s;
+    iget-object v1, p0, Landroidx/leanback/app/DetailsSupportFragment;->E:LR2/a;
 
     .line 32
     .line 33
-    invoke-virtual {v0, v1}, LU3/r;->Q(LH2/s;)V
+    invoke-virtual {v0, v1}, LU3/m;->k(LR2/a;)V
 
     .line 34
     .line 35
@@ -906,104 +994,16 @@
     return-void
 .end method
 
-.method public final q()V
-    .locals 2
-
-    .line 1
-    invoke-super {p0}, Landroidx/leanback/app/BaseSupportFragment;->q()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->w:Landroidx/leanback/app/n;
-
-    .line 5
-    .line 6
-    iget-object v1, p0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/r;
-
-    .line 7
-    .line 8
-    invoke-virtual {v1, v0}, LU3/r;->N(LR2/a;)V
-
-    .line 9
-    .line 10
-    .line 11
-    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->D:Landroidx/leanback/app/n;
-
-    .line 12
-    .line 13
-    invoke-virtual {v1, v0}, LU3/r;->N(LR2/a;)V
-
-    .line 14
-    .line 15
-    .line 16
-    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->y:Landroidx/leanback/app/n;
-
-    .line 17
-    .line 18
-    invoke-virtual {v1, v0}, LU3/r;->N(LR2/a;)V
-
-    .line 19
-    .line 20
-    .line 21
-    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->x:LR2/a;
-
-    .line 22
-    .line 23
-    invoke-virtual {v1, v0}, LU3/r;->N(LR2/a;)V
-
-    .line 24
-    .line 25
-    .line 26
-    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->B:Landroidx/leanback/app/n;
-
-    .line 27
-    .line 28
-    invoke-virtual {v1, v0}, LU3/r;->N(LR2/a;)V
-
-    .line 29
-    .line 30
-    .line 31
-    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->z:Landroidx/leanback/app/n;
-
-    .line 32
-    .line 33
-    invoke-virtual {v1, v0}, LU3/r;->N(LR2/a;)V
-
-    .line 34
-    .line 35
-    .line 36
-    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->C:Landroidx/leanback/app/n;
-
-    .line 37
-    .line 38
-    invoke-virtual {v1, v0}, LU3/r;->N(LR2/a;)V
-
-    .line 39
-    .line 40
-    .line 41
-    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->A:LR2/a;
-
-    .line 42
-    .line 43
-    invoke-virtual {v1, v0}, LU3/r;->N(LR2/a;)V
-
-    .line 44
-    .line 45
-    .line 46
-    return-void
-.end method
-
-.method public final r()V
+.method public final p()V
     .locals 7
 
     .line 1
-    invoke-super {p0}, Landroidx/leanback/app/BaseSupportFragment;->r()V
+    invoke-super {p0}, Landroidx/leanback/app/BaseSupportFragment;->p()V
 
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/r;
+    iget-object v0, p0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/m;
 
     .line 5
     .line 6
@@ -1012,28 +1012,28 @@
     .line 7
     .line 8
     .line 9
-    iget-object v0, p0, Landroidx/leanback/app/BaseSupportFragment;->g:LR2/a;
+    iget-object v0, p0, Landroidx/leanback/app/BaseSupportFragment;->g:LR2/b;
 
     .line 10
     .line 11
-    iget-object v1, p0, Landroidx/leanback/app/DetailsSupportFragment;->x:LR2/a;
+    iget-object v1, p0, Landroidx/leanback/app/DetailsSupportFragment;->x:LR2/b;
 
     .line 12
     .line 13
-    iget-object v2, p0, Landroidx/leanback/app/BaseSupportFragment;->n:LH2/s;
+    iget-object v2, p0, Landroidx/leanback/app/BaseSupportFragment;->n:LR2/a;
 
     .line 14
     .line 15
-    invoke-static {v0, v1, v2}, LU3/r;->P(LR2/a;LR2/a;LH2/s;)V
+    invoke-static {v0, v1, v2}, LU3/m;->e(LR2/b;LR2/b;LR2/a;)V
 
     .line 16
     .line 17
     .line 18
-    new-instance v2, LR2/b;
+    new-instance v2, LR2/c;
 
     .line 19
     .line 20
-    iget-object v3, p0, Landroidx/leanback/app/DetailsSupportFragment;->A:LR2/a;
+    iget-object v3, p0, Landroidx/leanback/app/DetailsSupportFragment;->A:LR2/b;
 
     .line 21
     .line 22
@@ -1041,26 +1041,26 @@
 
     .line 23
     .line 24
-    invoke-direct {v2, v1, v3, v4}, LR2/b;-><init>(LR2/a;LR2/a;Landroidx/leanback/app/d;)V
+    invoke-direct {v2, v1, v3, v4}, LR2/c;-><init>(LR2/b;LR2/b;Landroidx/leanback/app/d;)V
 
     .line 25
     .line 26
     .line 27
-    invoke-virtual {v3, v2}, LR2/a;->a(LR2/b;)V
+    invoke-virtual {v3, v2}, LR2/b;->a(LR2/c;)V
 
     .line 28
     .line 29
     .line 30
-    invoke-virtual {v1, v2}, LR2/a;->b(LR2/b;)V
+    invoke-virtual {v1, v2}, LR2/b;->b(LR2/c;)V
 
     .line 31
     .line 32
     .line 33
-    iget-object v2, p0, Landroidx/leanback/app/DetailsSupportFragment;->F:LH2/s;
+    iget-object v2, p0, Landroidx/leanback/app/DetailsSupportFragment;->F:LR2/a;
 
     .line 34
     .line 35
-    invoke-static {v1, v3, v2}, LU3/r;->P(LR2/a;LR2/a;LH2/s;)V
+    invoke-static {v1, v3, v2}, LU3/m;->e(LR2/b;LR2/b;LR2/a;)V
 
     .line 36
     .line 37
@@ -1069,21 +1069,21 @@
 
     .line 39
     .line 40
-    iget-object v4, p0, Landroidx/leanback/app/DetailsSupportFragment;->I:LH2/s;
+    iget-object v4, p0, Landroidx/leanback/app/DetailsSupportFragment;->I:LR2/a;
 
     .line 41
     .line 42
-    invoke-static {v1, v2, v4}, LU3/r;->P(LR2/a;LR2/a;LH2/s;)V
+    invoke-static {v1, v2, v4}, LU3/m;->e(LR2/b;LR2/b;LR2/a;)V
 
     .line 43
     .line 44
     .line 45
-    invoke-static {v2, v3}, LU3/r;->O(LR2/a;LR2/a;)V
+    invoke-static {v2, v3}, LU3/m;->c(LR2/b;LR2/b;)V
 
     .line 46
     .line 47
     .line 48
-    iget-object v2, p0, Landroidx/leanback/app/BaseSupportFragment;->o:LH2/s;
+    iget-object v2, p0, Landroidx/leanback/app/BaseSupportFragment;->o:LR2/a;
 
     .line 49
     .line 50
@@ -1091,21 +1091,21 @@
 
     .line 51
     .line 52
-    invoke-static {v1, v5, v2}, LU3/r;->P(LR2/a;LR2/a;LH2/s;)V
+    invoke-static {v1, v5, v2}, LU3/m;->e(LR2/b;LR2/b;LR2/a;)V
 
     .line 53
     .line 54
     .line 55
-    iget-object v1, p0, Landroidx/leanback/app/DetailsSupportFragment;->H:LH2/s;
+    iget-object v1, p0, Landroidx/leanback/app/DetailsSupportFragment;->H:LR2/a;
 
     .line 56
     .line 57
-    invoke-static {v5, v3, v1}, LU3/r;->P(LR2/a;LR2/a;LH2/s;)V
+    invoke-static {v5, v3, v1}, LU3/m;->e(LR2/b;LR2/b;LR2/a;)V
 
     .line 58
     .line 59
     .line 60
-    iget-object v2, p0, Landroidx/leanback/app/DetailsSupportFragment;->G:LH2/s;
+    iget-object v2, p0, Landroidx/leanback/app/DetailsSupportFragment;->G:LR2/a;
 
     .line 61
     .line 62
@@ -1113,12 +1113,12 @@
 
     .line 63
     .line 64
-    invoke-static {v5, v6, v2}, LU3/r;->P(LR2/a;LR2/a;LH2/s;)V
+    invoke-static {v5, v6, v2}, LU3/m;->e(LR2/b;LR2/b;LR2/a;)V
 
     .line 65
     .line 66
     .line 67
-    invoke-static {v6, v3, v1}, LU3/r;->P(LR2/a;LR2/a;LH2/s;)V
+    invoke-static {v6, v3, v1}, LU3/m;->e(LR2/b;LR2/b;LR2/a;)V
 
     .line 68
     .line 69
@@ -1127,12 +1127,12 @@
 
     .line 71
     .line 72
-    invoke-static {v3, v1}, LU3/r;->O(LR2/a;LR2/a;)V
+    invoke-static {v3, v1}, LU3/m;->c(LR2/b;LR2/b;)V
 
     .line 73
     .line 74
     .line 75
-    iget-object v1, p0, Landroidx/leanback/app/BaseSupportFragment;->h:LR2/a;
+    iget-object v1, p0, Landroidx/leanback/app/BaseSupportFragment;->h:LR2/b;
 
     .line 76
     .line 77
@@ -1140,21 +1140,21 @@
 
     .line 78
     .line 79
-    invoke-static {v1, v2, v4}, LU3/r;->P(LR2/a;LR2/a;LH2/s;)V
+    invoke-static {v1, v2, v4}, LU3/m;->e(LR2/b;LR2/b;LR2/a;)V
 
     .line 80
     .line 81
     .line 82
-    iget-object v1, p0, Landroidx/leanback/app/BaseSupportFragment;->m:LR2/a;
+    iget-object v1, p0, Landroidx/leanback/app/BaseSupportFragment;->m:LR2/b;
 
     .line 83
     .line 84
-    invoke-static {v2, v1}, LU3/r;->O(LR2/a;LR2/a;)V
+    invoke-static {v2, v1}, LU3/m;->c(LR2/b;LR2/b;)V
 
     .line 85
     .line 86
     .line 87
-    invoke-static {v1, v2, v4}, LU3/r;->P(LR2/a;LR2/a;LH2/s;)V
+    invoke-static {v1, v2, v4}, LU3/m;->e(LR2/b;LR2/b;LR2/a;)V
 
     .line 88
     .line 89
@@ -1167,11 +1167,11 @@
 
     .line 93
     .line 94
-    iget-object v5, p0, Landroidx/leanback/app/DetailsSupportFragment;->E:LH2/s;
+    iget-object v5, p0, Landroidx/leanback/app/DetailsSupportFragment;->E:LR2/a;
 
     .line 95
     .line 96
-    invoke-static {v2, v4, v5}, LU3/r;->P(LR2/a;LR2/a;LH2/s;)V
+    invoke-static {v2, v4, v5}, LU3/m;->e(LR2/b;LR2/b;LR2/a;)V
 
     .line 97
     .line 98
@@ -1180,21 +1180,53 @@
 
     .line 100
     .line 101
-    invoke-static {v0, v2, v5}, LU3/r;->P(LR2/a;LR2/a;LH2/s;)V
+    invoke-static {v0, v2, v5}, LU3/m;->e(LR2/b;LR2/b;LR2/a;)V
 
     .line 102
     .line 103
     .line 104
-    invoke-static {v1, v2}, LU3/r;->O(LR2/a;LR2/a;)V
+    invoke-static {v1, v2}, LU3/m;->c(LR2/b;LR2/b;)V
 
     .line 105
     .line 106
     .line 107
-    invoke-static {v3, v2}, LU3/r;->O(LR2/a;LR2/a;)V
+    invoke-static {v3, v2}, LU3/m;->c(LR2/b;LR2/b;)V
 
     .line 108
     .line 109
     .line 110
+    return-void
+.end method
+
+.method public final q()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->M:Landroidx/leanback/app/RowsSupportFragment;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroidx/leanback/app/RowsSupportFragment;->k()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final s()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->M:Landroidx/leanback/app/RowsSupportFragment;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroidx/leanback/app/RowsSupportFragment;->l()Z
+
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
@@ -1206,7 +1238,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroidx/leanback/app/RowsSupportFragment;->l()V
+    invoke-virtual {v0}, Landroidx/leanback/app/RowsSupportFragment;->s()V
 
     .line 4
     .line 5
@@ -1214,39 +1246,7 @@
     return-void
 .end method
 
-.method public final u()V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->M:Landroidx/leanback/app/RowsSupportFragment;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroidx/leanback/app/RowsSupportFragment;->m()Z
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final v()V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Landroidx/leanback/app/DetailsSupportFragment;->M:Landroidx/leanback/app/RowsSupportFragment;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroidx/leanback/app/RowsSupportFragment;->u()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final w(Ljava/lang/Object;)V
+.method public final v(Ljava/lang/Object;)V
     .locals 1
 
     .line 1

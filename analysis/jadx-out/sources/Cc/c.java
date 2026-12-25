@@ -1,44 +1,34 @@
 package Cc;
 
-import android.view.View;
-import android.widget.FrameLayout;
-import androidx.constraintlayout.widget.ConstraintLayout;
-import androidx.viewpager2.widget.ViewPager2;
-import com.remote.screen_keyboard.ui.view.InvisibleEditText;
+import Qe.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class c implements p320w3.a {
+public final class c extends d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final ConstraintLayout f3492a;
+    public final Pe.a f3788a;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final FrameLayout f3493b;
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final InvisibleEditText f3494c;
-
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final e f3495d;
-
-    /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final ViewPager2 f3496e;
-
-    /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final d f3497f;
-
-    public c(ConstraintLayout constraintLayout, FrameLayout frameLayout, InvisibleEditText invisibleEditText, e eVar, ViewPager2 viewPager2, d dVar) {
-        this.f3492a = constraintLayout;
-        this.f3493b = frameLayout;
-        this.f3494c = invisibleEditText;
-        this.f3495d = eVar;
-        this.f3496e = viewPager2;
-        this.f3497f = dVar;
+    public c(Pe.a aVar) {
+        this.f3788a = aVar;
     }
 
-    @Override // p320w3.a
-    public final View getRoot() {
-        return this.f3492a;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof c) && k.a(this.f3788a, ((c) obj).f3788a);
+    }
+
+    public final int hashCode() {
+        Pe.a aVar = this.f3788a;
+        if (aVar == null) {
+            return 0;
+        }
+        return aVar.hashCode();
+    }
+
+    public final String toString() {
+        return "FinishScan(action=" + this.f3788a + ")";
     }
 }

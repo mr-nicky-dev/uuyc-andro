@@ -1,9 +1,9 @@
 package com.bun.miitmdid.a.c;
 
 /* JADX INFO: loaded from: classes.dex */
-@p102h.a
+@p105h.a
 public class a {
-    @p102h.a
+    @p105h.a
     public a() {
     }
 }

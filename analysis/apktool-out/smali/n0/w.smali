@@ -1,9 +1,9 @@
 .class public final synthetic Ln0/w;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements LPe/a;
 
 
 # instance fields
@@ -11,11 +11,11 @@
 
 .field public final synthetic b:F
 
-.field public final synthetic c:LNe/a;
+.field public final synthetic c:LPe/a;
 
 
 # direct methods
-.method public synthetic constructor <init>(IFLNe/a;)V
+.method public synthetic constructor <init>(IFLPe/a;)V
     .locals 0
 
     .line 1
@@ -32,7 +32,7 @@
 
     .line 7
     .line 8
-    iput-object p3, p0, Ln0/w;->c:LNe/a;
+    iput-object p3, p0, Ln0/w;->c:LPe/a;
 
     .line 9
     .line 10
@@ -57,11 +57,11 @@
 
     .line 6
     .line 7
-    iget-object v3, p0, Ln0/w;->c:LNe/a;
+    iget-object v3, p0, Ln0/w;->c:LPe/a;
 
     .line 8
     .line 9
-    invoke-direct {v0, v1, v2, v3}, Ln0/b;-><init>(IFLNe/a;)V
+    invoke-direct {v0, v1, v2, v3}, Ln0/b;-><init>(IFLPe/a;)V
 
     .line 10
     .line 11

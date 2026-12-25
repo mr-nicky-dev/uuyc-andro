@@ -5,44 +5,44 @@ import P3.d;
 import android.content.Context;
 import android.os.Build;
 import android.widget.EdgeEffect;
-import p061e0.EnumC1624b0;
+import p062e0.EnumC1646a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class B {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Context f21967a;
+    public final Context f21260a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f21968b;
+    public final int f21261b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public long f21969c = 0;
+    public long f21262c = 0;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public EdgeEffect f21970d;
+    public EdgeEffect f21263d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public EdgeEffect f21971e;
+    public EdgeEffect f21264e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public EdgeEffect f21972f;
+    public EdgeEffect f21265f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public EdgeEffect f21973g;
+    public EdgeEffect f21266g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public EdgeEffect f21974h;
+    public EdgeEffect f21267h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public EdgeEffect f21975i;
+    public EdgeEffect f21268i;
     public EdgeEffect j;
     public EdgeEffect k;
 
-    public B(Context context, int i10) {
-        this.f21967a = context;
-        this.f21968b = i10;
+    public B(Context context, int i7) {
+        this.f21260a = context;
+        this.f21261b = i7;
     }
 
     public static boolean f(EdgeEffect edgeEffect) {
@@ -59,60 +59,60 @@ public final class B {
         return !((Build.VERSION.SDK_INT >= 31 ? d.b(edgeEffect) : 0.0f) == 0.0f);
     }
 
-    public final EdgeEffect a(EnumC1624b0 enumC1624b0) {
-        int i10 = Build.VERSION.SDK_INT;
-        Context context = this.f21967a;
-        EdgeEffect edgeEffectA = i10 >= 31 ? d.a(context) : new E(context);
-        edgeEffectA.setColor(this.f21968b);
-        if (!l.a(this.f21969c, 0L)) {
-            if (enumC1624b0 == EnumC1624b0.f32777a) {
-                long j = this.f21969c;
+    public final EdgeEffect a(EnumC1646a0 enumC1646a0) {
+        int i7 = Build.VERSION.SDK_INT;
+        Context context = this.f21260a;
+        EdgeEffect edgeEffectA = i7 >= 31 ? d.a(context) : new E(context);
+        edgeEffectA.setColor(this.f21261b);
+        if (!l.a(this.f21262c, 0L)) {
+            if (enumC1646a0 == EnumC1646a0.f33257a) {
+                long j = this.f21262c;
                 edgeEffectA.setSize((int) (j >> 32), (int) (j & 4294967295L));
                 return edgeEffectA;
             }
-            long j10 = this.f21969c;
+            long j10 = this.f21262c;
             edgeEffectA.setSize((int) (j10 & 4294967295L), (int) (j10 >> 32));
         }
         return edgeEffectA;
     }
 
     public final EdgeEffect b() {
-        EdgeEffect edgeEffect = this.f21971e;
+        EdgeEffect edgeEffect = this.f21264e;
         if (edgeEffect != null) {
             return edgeEffect;
         }
-        EdgeEffect edgeEffectA = a(EnumC1624b0.f32777a);
-        this.f21971e = edgeEffectA;
+        EdgeEffect edgeEffectA = a(EnumC1646a0.f33257a);
+        this.f21264e = edgeEffectA;
         return edgeEffectA;
     }
 
     public final EdgeEffect c() {
-        EdgeEffect edgeEffect = this.f21972f;
+        EdgeEffect edgeEffect = this.f21265f;
         if (edgeEffect != null) {
             return edgeEffect;
         }
-        EdgeEffect edgeEffectA = a(EnumC1624b0.f32778b);
-        this.f21972f = edgeEffectA;
+        EdgeEffect edgeEffectA = a(EnumC1646a0.f33258b);
+        this.f21265f = edgeEffectA;
         return edgeEffectA;
     }
 
     public final EdgeEffect d() {
-        EdgeEffect edgeEffect = this.f21973g;
+        EdgeEffect edgeEffect = this.f21266g;
         if (edgeEffect != null) {
             return edgeEffect;
         }
-        EdgeEffect edgeEffectA = a(EnumC1624b0.f32778b);
-        this.f21973g = edgeEffectA;
+        EdgeEffect edgeEffectA = a(EnumC1646a0.f33258b);
+        this.f21266g = edgeEffectA;
         return edgeEffectA;
     }
 
     public final EdgeEffect e() {
-        EdgeEffect edgeEffect = this.f21970d;
+        EdgeEffect edgeEffect = this.f21263d;
         if (edgeEffect != null) {
             return edgeEffect;
         }
-        EdgeEffect edgeEffectA = a(EnumC1624b0.f32777a);
-        this.f21970d = edgeEffectA;
+        EdgeEffect edgeEffectA = a(EnumC1646a0.f33257a);
+        this.f21263d = edgeEffectA;
         return edgeEffectA;
     }
 }

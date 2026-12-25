@@ -2,22 +2,22 @@ package E3;
 
 import java.lang.reflect.Method;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ Method f5046a;
+    public final /* synthetic */ Method f4989a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Object f5047b;
+    public final /* synthetic */ Object f4990b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ Object f5048c;
+    public final /* synthetic */ Object f4991c;
 
     public d(Method method, Object obj, Object obj2) {
-        this.f5046a = method;
-        this.f5047b = obj;
-        this.f5048c = obj2;
+        this.f4989a = method;
+        this.f4990b = obj;
+        this.f4991c = obj2;
     }
 }

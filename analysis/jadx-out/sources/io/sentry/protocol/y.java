@@ -7,48 +7,48 @@ import java.io.IOException;
 import java.util.List;
 import java.util.concurrent.ConcurrentHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class y implements A0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public List f39086a;
+    public List f39375a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public ConcurrentHashMap f39087b;
+    public ConcurrentHashMap f39376b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Boolean f39088c;
+    public Boolean f39377c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public ConcurrentHashMap f39089d;
+    public ConcurrentHashMap f39378d;
 
     public y(List list) {
-        this.f39086a = list;
+        this.f39375a = list;
     }
 
     @Override // io.sentry.A0
     public final void serialize(Y0 y6, S s10) throws IOException {
-        A0.w wVar = (A0.w) y6;
-        wVar.b();
-        if (this.f39086a != null) {
-            wVar.f("frames");
-            wVar.m(s10, this.f39086a);
+        p281t8.a aVar = (p281t8.a) y6;
+        aVar.h();
+        if (this.f39375a != null) {
+            aVar.q("frames");
+            aVar.w(s10, this.f39375a);
         }
-        if (this.f39087b != null) {
-            wVar.f("registers");
-            wVar.m(s10, this.f39087b);
+        if (this.f39376b != null) {
+            aVar.q("registers");
+            aVar.w(s10, this.f39376b);
         }
-        if (this.f39088c != null) {
-            wVar.f("snapshot");
-            wVar.o(this.f39088c);
+        if (this.f39377c != null) {
+            aVar.q("snapshot");
+            aVar.x(this.f39377c);
         }
-        ConcurrentHashMap concurrentHashMap = this.f39089d;
+        ConcurrentHashMap concurrentHashMap = this.f39378d;
         if (concurrentHashMap != null) {
             for (String str : concurrentHashMap.keySet()) {
-                p109h8.e.n(this.f39089d, str, wVar, str, s10);
+                p112h8.e.n(this.f39378d, str, aVar, str, s10);
             }
         }
-        wVar.c();
+        aVar.k();
     }
 }

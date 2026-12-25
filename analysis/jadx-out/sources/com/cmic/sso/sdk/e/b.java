@@ -14,12 +14,12 @@ import javax.crypto.KeyGenerator;
 import javax.crypto.SecretKey;
 import javax.crypto.spec.IvParameterSpec;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static byte[] f23392a;
+    private static byte[] f22622a;
 
     public static boolean a(Context context, boolean z) {
         try {
@@ -43,7 +43,7 @@ public class b {
         }
         byte[] bArrB = b(context);
         if (bArrB != null) {
-            return a.b(bArrB, str, f23392a);
+            return a.b(bArrB, str, f22622a);
         }
         a();
         return null;
@@ -67,12 +67,12 @@ public class b {
                 String strB = b();
                 if (TextUtils.isEmpty(strB)) {
                     bArrDoFinal = q.a();
-                    f23392a = q.a();
+                    f22622a = q.a();
                     Key key = keyStore.getKey("CMCC_SDK_V1", null);
                     if (key instanceof SecretKey) {
                         c.b("KeystoreUtil", "随机生成aes秘钥");
                         cipher2 = Cipher.getInstance("AES/CBC/PKCS7Padding");
-                        cipher2.init(1, key, new IvParameterSpec(f23392a));
+                        cipher2.init(1, key, new IvParameterSpec(f22622a));
                     } else {
                         if (!(key instanceof PrivateKey)) {
                             return null;
@@ -83,13 +83,13 @@ public class b {
                         cipher2.init(1, publicKey);
                     }
                     String strEncodeToString = Base64.encodeToString(cipher2.doFinal(bArrDoFinal), 0);
-                    String strEncodeToString2 = Base64.encodeToString(f23392a, 0);
+                    String strEncodeToString2 = Base64.encodeToString(f22622a, 0);
                     HashMap map = new HashMap();
                     map.put("AES_IV", strEncodeToString2);
                     map.put("AES_KEY", strEncodeToString);
                     k.a(map);
                 } else {
-                    f23392a = Base64.decode(c(), 0);
+                    f22622a = Base64.decode(c(), 0);
                     byte[] bArrDecode = Base64.decode(strB, 0);
                     Key key2 = keyStore.getKey("CMCC_SDK_V1", null);
                     if (key2 == null) {
@@ -97,7 +97,7 @@ public class b {
                     }
                     if (key2 instanceof SecretKey) {
                         cipher = Cipher.getInstance("AES/CBC/PKCS7Padding");
-                        cipher.init(2, key2, new IvParameterSpec(f23392a));
+                        cipher.init(2, key2, new IvParameterSpec(f22622a));
                         c.b("KeystoreUtil", "使用aes");
                     } else {
                         if (!(key2 instanceof PrivateKey)) {
@@ -139,7 +139,7 @@ public class b {
         a();
         byte[] bArrB = b(context);
         if (bArrB != null) {
-            return a.a(bArrB, str, f23392a);
+            return a.a(bArrB, str, f22622a);
         }
         a();
         return null;

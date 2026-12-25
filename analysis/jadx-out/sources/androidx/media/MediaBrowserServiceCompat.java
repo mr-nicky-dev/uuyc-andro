@@ -1,6 +1,6 @@
 package androidx.media;
 
-import X.C0896f;
+import X.C0924f;
 import android.app.Service;
 import android.content.Intent;
 import android.os.Build;
@@ -9,45 +9,45 @@ import android.util.Log;
 import java.io.FileDescriptor;
 import java.io.PrintWriter;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class MediaBrowserServiceCompat extends Service {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public b f19963a;
+    public b f20513a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final C0896f f19964b = new C0896f(0);
+    public final C0924f f20514b = new C0924f(0);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final F5.b f19965c = new F5.b(this);
+    public final F5.b f20515c = new F5.b(this);
 
     static {
         Log.isLoggable("MBServiceCompat", 3);
     }
 
-    public abstract p000a.a a();
+    public abstract p179m5.b a();
 
     public abstract void b();
 
     @Override // android.app.Service
     public final IBinder onBind(Intent intent) {
-        return ((h) this.f19963a.f11038b).onBind(intent);
+        return ((h) this.f20513a.f12207b).onBind(intent);
     }
 
     @Override // android.app.Service
     public final void onCreate() {
         super.onCreate();
         if (Build.VERSION.SDK_INT >= 28) {
-            this.f19963a = new c(this);
+            this.f20513a = new c(this);
         } else {
-            this.f19963a = new b(this);
+            this.f20513a = new b(this);
         }
-        b bVar = this.f19963a;
-        MediaBrowserServiceCompat mediaBrowserServiceCompat = bVar.f19971f;
-        int i10 = i.f19993a;
+        b bVar = this.f20513a;
+        MediaBrowserServiceCompat mediaBrowserServiceCompat = bVar.f20521f;
+        int i7 = i.f20543a;
         h hVar = new h(mediaBrowserServiceCompat, bVar);
-        bVar.f11038b = hVar;
+        bVar.f12207b = hVar;
         hVar.onCreate();
     }
 

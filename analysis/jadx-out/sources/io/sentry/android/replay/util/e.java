@@ -1,21 +1,21 @@
 package io.sentry.android.replay.util;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface e {
-    int A(int i10);
+    int d(int i7);
 
-    int m(int i10);
+    float h(int i7, int i10);
 
-    float n(int i10, int i11);
+    int k(int i7);
 
-    int o(int i10);
+    int l(int i7);
 
-    int q(int i10);
+    int m();
 
-    int t();
+    Integer n();
 
-    Integer v();
+    int o(int i7);
 
-    int y(int i10);
+    int r(int i7);
 }

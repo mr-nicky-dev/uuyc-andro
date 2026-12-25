@@ -1,6 +1,6 @@
 .class public final LB1/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Appendable;
@@ -95,11 +95,11 @@
 
     .line 2
     .line 3
-    new-instance v1, LB1/S;
+    new-instance v1, LB1/Q;
 
     .line 4
     .line 5
-    invoke-direct {v1, p4}, LB1/S;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, p4}, LB1/Q;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -165,7 +165,7 @@
     return-object p0
 .end method
 
-.method public final b(LB1/P;II)V
+.method public final b(LB1/O;II)V
     .locals 2
 
     .line 1
@@ -651,7 +651,7 @@
     return-void
 .end method
 
-.method public final h(LB1/P;)I
+.method public final h(LB1/O;)I
     .locals 4
 
     .line 1

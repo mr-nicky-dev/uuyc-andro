@@ -10,7 +10,7 @@ import com.huawei.hms.utils.JsonUtil;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ResponseHeader implements IMessageEntity, ResponseErrorCode {
     private static final String TAG = "ResponseHeader";
@@ -147,8 +147,8 @@ public class ResponseHeader implements IMessageEntity, ResponseErrorCode {
         this.app_id = str;
     }
 
-    public void setErrorCode(int i10) {
-        this.error_code = i10;
+    public void setErrorCode(int i7) {
+        this.error_code = i7;
     }
 
     public void setErrorReason(String str) {
@@ -175,8 +175,8 @@ public class ResponseHeader implements IMessageEntity, ResponseErrorCode {
         this.srv_name = str;
     }
 
-    public void setStatusCode(int i10) {
-        this.status_code = i10;
+    public void setStatusCode(int i7) {
+        this.status_code = i7;
     }
 
     public void setTransactionId(String str) {
@@ -208,9 +208,9 @@ public class ResponseHeader implements IMessageEntity, ResponseErrorCode {
         return "status_code:" + this.status_code + ", error_code:" + this.error_code + ", api_name:" + this.api_name + ", app_id:" + this.app_id + ", pkg_name:" + this.pkg_name + ", session_id:*, transaction_id:" + this.transaction_id + ", resolution:" + this.resolution;
     }
 
-    public ResponseHeader(int i10, int i11, String str) {
-        this.status_code = i10;
-        this.error_code = i11;
+    public ResponseHeader(int i7, int i10, String str) {
+        this.status_code = i7;
+        this.error_code = i10;
         this.error_reason = str;
     }
 }

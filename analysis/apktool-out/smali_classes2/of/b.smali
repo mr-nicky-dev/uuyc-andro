@@ -1,221 +1,189 @@
-.class public final Lof/b;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Lef/l;
-.implements Lef/L0;
+.class public final enum Lof/b;
+.super Ljava/lang/Enum;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final a:Lef/m;
+# static fields
+.field public static final enum a:Lof/b;
 
-.field public final synthetic b:Lof/c;
+.field public static final enum b:Lof/b;
+
+.field public static final enum c:Lof/b;
+
+.field public static final enum d:Lof/b;
+
+.field public static final enum e:Lof/b;
+
+.field public static final synthetic f:[Lof/b;
 
 
 # direct methods
-.method public constructor <init>(Lof/c;Lef/m;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 7
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Lof/b;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lof/b;->b:Lof/c;
+    const-string v1, "CPU_ACQUIRED"
 
+    .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    iput-object p2, p0, Lof/b;->a:Lef/m;
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Lkf/r;I)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lof/b;->a:Lef/m;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1, p2}, Lef/m;->a(Lkf/r;I)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final getContext()LCe/i;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lof/b;->a:Lef/m;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lef/m;->e:LCe/i;
-
-    .line 4
-    .line 5
-    return-object v0
-.end method
-
-.method public final i(Ljava/lang/Object;LNe/g;)V
-    .locals 1
-
-    .line 1
-    sget-object p1, Lof/c;->h:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 2
-    .line 3
-    const/4 p2, 0x0
-
-    .line 4
-    iget-object v0, p0, Lof/b;->b:Lof/c;
-
-    .line 5
-    .line 6
-    invoke-virtual {p1, v0, p2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->set(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
     .line 9
-    new-instance p1, Lha/r;
+    sput-object v0, Lof/b;->a:Lof/b;
 
     .line 10
     .line 11
-    const/16 p2, 0xb
+    new-instance v1, Lof/b;
 
     .line 12
     .line 13
-    invoke-direct {p1, p2, v0, p0}, Lha/r;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    const-string v2, "BLOCKING"
 
     .line 14
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    iget-object p2, p0, Lof/b;->a:Lef/m;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
-    sget-object v0, Lye/A;->a:Lye/A;
-
     .line 19
+    sput-object v1, Lof/b;->b:Lof/b;
+
     .line 20
-    invoke-virtual {p2, v0, p1}, Lef/m;->B(Ljava/lang/Object;LNe/d;)V
-
     .line 21
-    .line 22
-    .line 23
-    return-void
-.end method
-
-.method public final l(Ljava/lang/Throwable;)Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lof/b;->a:Lef/m;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1}, Lef/m;->l(Ljava/lang/Throwable;)Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p1
-
-    .line 7
-    return p1
-.end method
-
-.method public final p(Ljava/lang/Object;LNe/g;)Lm8/b;
-    .locals 2
-
-    .line 1
-    check-cast p1, Lye/A;
-
-    .line 2
-    .line 3
-    new-instance p2, LA0/m;
-
-    .line 4
-    .line 5
-    iget-object v0, p0, Lof/b;->b:Lof/c;
-
-    .line 6
-    .line 7
-    invoke-direct {p2, v0, p0}, LA0/m;-><init>(Lof/c;Lof/b;)V
-
-    .line 8
-    .line 9
-    .line 10
-    iget-object v1, p0, Lof/b;->a:Lef/m;
-
-    .line 11
-    .line 12
-    invoke-virtual {v1, p1, p2}, Lef/m;->F(Ljava/lang/Object;LNe/g;)Lm8/b;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p1
-
-    .line 16
-    if-eqz p1, :cond_0
-
-    .line 17
-    .line 18
-    sget-object p2, Lof/c;->h:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 19
-    .line 20
-    const/4 v1, 0x0
-
-    .line 21
-    invoke-virtual {p2, v0, v1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->set(Ljava/lang/Object;Ljava/lang/Object;)V
+    new-instance v2, Lof/b;
 
     .line 22
     .line 23
+    const-string v3, "PARKING"
+
     .line 24
-    :cond_0
-    return-object p1
+    .line 25
+    const/4 v4, 0x2
+
+    .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, Lof/b;->c:Lof/b;
+
+    .line 30
+    .line 31
+    new-instance v3, Lof/b;
+
+    .line 32
+    .line 33
+    const-string v4, "DORMANT"
+
+    .line 34
+    .line 35
+    const/4 v5, 0x3
+
+    .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v3, Lof/b;->d:Lof/b;
+
+    .line 40
+    .line 41
+    new-instance v4, Lof/b;
+
+    .line 42
+    .line 43
+    const-string v5, "TERMINATED"
+
+    .line 44
+    .line 45
+    const/4 v6, 0x4
+
+    .line 46
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 47
+    .line 48
+    .line 49
+    sput-object v4, Lof/b;->e:Lof/b;
+
+    .line 50
+    .line 51
+    filled-new-array {v0, v1, v2, v3, v4}, [Lof/b;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object v0
+
+    .line 55
+    sput-object v0, Lof/b;->f:[Lof/b;
+
+    .line 56
+    .line 57
+    invoke-static {v0}, LF/h;->t([Ljava/lang/Enum;)LHe/b;
+
+    .line 58
+    .line 59
+    .line 60
+    return-void
 .end method
 
-.method public final q(Ljava/lang/Object;)V
+.method public static valueOf(Ljava/lang/String;)Lof/b;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lof/b;->a:Lef/m;
+    const-class v0, Lof/b;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Lef/m;->q(Ljava/lang/Object;)V
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
     .line 4
     .line 5
     .line 6
-    return-void
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lof/b;
+
+    .line 8
+    .line 9
+    return-object p0
 .end method
 
-.method public final resumeWith(Ljava/lang/Object;)V
+.method public static values()[Lof/b;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lof/b;->a:Lef/m;
+    sget-object v0, Lof/b;->f:[Lof/b;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Lef/m;->resumeWith(Ljava/lang/Object;)V
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
     .line 4
     .line 5
     .line 6
-    return-void
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lof/b;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

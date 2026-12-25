@@ -1,10 +1,10 @@
 package coil3.compose;
 
-import Oe.k;
+import Qe.k;
 import p049d1.a;
-import p065e4.d;
+import p066e4.d;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class AsyncImagePainter$State$Loading implements d {
     private final a painter;
@@ -13,7 +13,7 @@ public final class AsyncImagePainter$State$Loading implements d {
         this.painter = aVar;
     }
 
-    @Override // p065e4.d
+    @Override // p066e4.d
     public final a a() {
         return this.painter;
     }

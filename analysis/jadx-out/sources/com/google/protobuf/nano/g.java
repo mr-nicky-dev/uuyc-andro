@@ -6,21 +6,21 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final byte[][] f24967a = new byte[0][];
+    public static final byte[][] f24200a = new byte[0][];
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final byte[] f24968b = new byte[0];
+    public static final byte[] f24201b = new byte[0];
 
     public static String a(String str) {
         StringBuffer stringBuffer = new StringBuffer();
-        for (int i10 = 0; i10 < str.length(); i10++) {
-            char cCharAt = str.charAt(i10);
-            if (i10 == 0) {
+        for (int i7 = 0; i7 < str.length(); i7++) {
+            char cCharAt = str.charAt(i7);
+            if (i7 == 0) {
                 stringBuffer.append(Character.toLowerCase(cCharAt));
             } else if (Character.isUpperCase(cCharAt)) {
                 stringBuffer.append('_');
@@ -33,32 +33,32 @@ public abstract class g {
     }
 
     public static final int b(a aVar) {
-        int i10 = aVar.f24960e;
-        int i11 = aVar.f24957b;
-        int i12 = i10 - i11;
+        int i7 = aVar.f24193e;
+        int i10 = aVar.f24190b;
+        int i11 = i7 - i10;
         aVar.i(18);
-        int i13 = 1;
+        int i12 = 1;
         while (aVar.h() == 18) {
             aVar.i(18);
-            i13++;
+            i12++;
         }
-        if (i12 > aVar.f24960e - i11) {
-            StringBuilder sbL = H.b.l(i12, "Position ", " is beyond current ");
-            sbL.append(aVar.f24960e - i11);
+        if (i11 > aVar.f24193e - i10) {
+            StringBuilder sbL = H.b.l(i11, "Position ", " is beyond current ");
+            sbL.append(aVar.f24193e - i10);
             throw new IllegalArgumentException(sbL.toString());
         }
-        if (i12 < 0) {
-            throw new IllegalArgumentException(p109h8.e.i(i12, "Bad position "));
+        if (i11 < 0) {
+            throw new IllegalArgumentException(p112h8.e.i(i11, "Bad position "));
         }
-        aVar.f24960e = i11 + i12;
-        return i13;
+        aVar.f24193e = i10 + i11;
+        return i12;
     }
 
     public static void c(String str, Object obj, StringBuffer stringBuffer, StringBuffer stringBuffer2) {
         if (obj == null) {
             return;
         }
-        int i10 = 0;
+        int i7 = 0;
         if (obj instanceof f) {
             int length = stringBuffer.length();
             if (str != null) {
@@ -80,16 +80,16 @@ public abstract class g {
                         c(name, obj2, stringBuffer, stringBuffer2);
                     } else {
                         int length2 = obj2 == null ? 0 : Array.getLength(obj2);
-                        for (int i11 = 0; i11 < length2; i11++) {
-                            c(name, Array.get(obj2, i11), stringBuffer, stringBuffer2);
+                        for (int i10 = 0; i10 < length2; i10++) {
+                            c(name, Array.get(obj2, i10), stringBuffer, stringBuffer2);
                         }
                     }
                 }
             }
             Method[] methods = cls.getMethods();
             int length3 = methods.length;
-            while (i10 < length3) {
-                String name2 = methods[i10].getName();
+            while (i7 < length3) {
+                String name2 = methods[i7].getName();
                 if (name2.startsWith("set")) {
                     String strSubstring = name2.substring(3);
                     try {
@@ -99,7 +99,7 @@ public abstract class g {
                     } catch (NoSuchMethodException unused) {
                     }
                 }
-                i10++;
+                i7++;
             }
             if (str != null) {
                 stringBuffer.setLength(length);
@@ -136,14 +136,14 @@ public abstract class g {
             }
             int length5 = str2.length();
             StringBuilder sb2 = new StringBuilder(length5);
-            while (i10 < length5) {
-                char cCharAt = str2.charAt(i10);
+            while (i7 < length5) {
+                char cCharAt = str2.charAt(i7);
                 if (cCharAt < ' ' || cCharAt > '~' || cCharAt == '\"' || cCharAt == '\'') {
                     sb2.append(String.format("\\u%04x", Integer.valueOf(cCharAt)));
                 } else {
                     sb2.append(cCharAt);
                 }
-                i10++;
+                i7++;
             }
             String string = sb2.toString();
             stringBuffer2.append("\"");
@@ -152,17 +152,17 @@ public abstract class g {
         } else if (obj instanceof byte[]) {
             byte[] bArr = (byte[]) obj;
             stringBuffer2.append('\"');
-            while (i10 < bArr.length) {
-                int i12 = bArr[i10] & 255;
-                if (i12 == 92 || i12 == 34) {
+            while (i7 < bArr.length) {
+                int i11 = bArr[i7] & 255;
+                if (i11 == 92 || i11 == 34) {
                     stringBuffer2.append('\\');
-                    stringBuffer2.append((char) i12);
-                } else if (i12 < 32 || i12 >= 127) {
-                    stringBuffer2.append(String.format("\\%03o", Integer.valueOf(i12)));
+                    stringBuffer2.append((char) i11);
+                } else if (i11 < 32 || i11 >= 127) {
+                    stringBuffer2.append(String.format("\\%03o", Integer.valueOf(i11)));
                 } else {
-                    stringBuffer2.append((char) i12);
+                    stringBuffer2.append((char) i11);
                 }
-                i10++;
+                i7++;
             }
             stringBuffer2.append('\"');
         } else {

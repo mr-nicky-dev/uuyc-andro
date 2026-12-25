@@ -1,208 +1,29 @@
-.class public final Lw/q;
+.class public interface abstract Lw/q;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-
-# instance fields
-.field public final a:Lw/p;
-
-
-# direct methods
-.method public constructor <init>(Ljava/util/ArrayList;LF/i;Lu/A;)V
-    .locals 2
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
-
-    .line 5
-    .line 6
-    const/16 v1, 0x1c
-
-    .line 7
-    .line 8
-    if-ge v0, v1, :cond_0
-
-    .line 9
-    .line 10
-    new-instance v0, Lw/o;
-
-    .line 11
-    .line 12
-    invoke-direct {v0, p1, p2, p3}, Lw/o;-><init>(Ljava/util/ArrayList;LF/i;Lu/A;)V
-
-    .line 13
-    .line 14
-    .line 15
-    iput-object v0, p0, Lw/q;->a:Lw/p;
-
-    .line 16
-    .line 17
-    return-void
-
-    .line 18
-    :cond_0
-    new-instance v0, Lw/n;
-
-    .line 19
-    .line 20
-    invoke-direct {v0, p1, p2, p3}, Lw/n;-><init>(Ljava/util/ArrayList;LF/i;Lu/A;)V
-
-    .line 21
-    .line 22
-    .line 23
-    iput-object v0, p0, Lw/q;->a:Lw/p;
-
-    .line 24
-    .line 25
-    return-void
-.end method
-
-.method public static a(Ljava/util/List;)Ljava/util/ArrayList;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-interface {p0}, Ljava/util/List;->size()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v1
-
-    .line 7
-    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
-
-    .line 8
-    .line 9
-    .line 10
-    invoke-interface {p0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p0
-
-    .line 14
-    :goto_0
-    invoke-interface {p0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 15
-    .line 16
-    .line 17
-    move-result v1
-
-    .line 18
-    if-eqz v1, :cond_0
-
-    .line 19
-    .line 20
-    invoke-interface {p0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v1
-
-    .line 24
-    check-cast v1, Lw/h;
-
-    .line 25
-    .line 26
-    iget-object v1, v1, Lw/h;->a:Lw/j;
-
-    .line 27
-    .line 28
-    invoke-virtual {v1}, Lw/j;->a()Ljava/lang/Object;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object v1
-
-    .line 32
-    check-cast v1, Landroid/hardware/camera2/params/OutputConfiguration;
-
-    .line 33
-    .line 34
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
-
-    .line 35
-    .line 36
-    .line 37
-    goto :goto_0
-
-    .line 38
-    :cond_0
-    return-object v0
-.end method
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    instance-of v0, p1, Lw/q;
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 p1, 0x0
-
-    .line 6
-    return p1
-
-    .line 7
-    :cond_0
-    check-cast p1, Lw/q;
-
-    .line 8
-    .line 9
-    iget-object p1, p1, Lw/q;->a:Lw/p;
-
-    .line 10
-    .line 11
-    iget-object v0, p0, Lw/q;->a:Lw/p;
-
-    .line 12
-    .line 13
-    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 14
-    .line 15
-    .line 16
-    move-result p1
-
-    .line 17
-    return p1
+.method public abstract a()Ljava/lang/Object;
 .end method
 
-.method public final hashCode()I
-    .locals 1
+.method public abstract b()Lw/h;
+.end method
 
-    .line 1
-    iget-object v0, p0, Lw/q;->a:Lw/p;
+.method public abstract c()Ljava/util/concurrent/Executor;
+.end method
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+.method public abstract d()I
+.end method
 
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
+.method public abstract e()Landroid/hardware/camera2/CameraCaptureSession$StateCallback;
+.end method
 
-    .line 7
-    return v0
+.method public abstract f()Ljava/util/List;
+.end method
+
+.method public abstract g(Lw/h;)V
+.end method
+
+.method public abstract h(Landroid/hardware/camera2/CaptureRequest;)V
 .end method

@@ -1,7 +1,7 @@
 package com.sensorsdata.analytics.android.sdk.aop.push;
 
 import H.b;
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.app.Activity;
 import android.app.Notification;
 import android.app.NotificationManager;
@@ -22,9 +22,9 @@ import com.sensorsdata.analytics.android.sdk.push.utils.PushUtils;
 import com.sensorsdata.analytics.android.sdk.util.ReflectUtil;
 import java.util.Date;
 import org.json.JSONObject;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PushAutoTrackHelper {
     private static final String TAG = "SA.PushAutoTrackHelper";
@@ -50,23 +50,23 @@ public class PushAutoTrackHelper {
         }
     }
 
-    public static void hookIntentGetActivity(Context context, int i10, Intent intent, int i11) {
+    public static void hookIntentGetActivity(Context context, int i7, Intent intent, int i10) {
         hookIntent(intent);
     }
 
-    public static void hookIntentGetActivityBundle(Context context, int i10, Intent intent, int i11, Bundle bundle) {
+    public static void hookIntentGetActivityBundle(Context context, int i7, Intent intent, int i10, Bundle bundle) {
         hookIntent(intent);
     }
 
-    public static void hookIntentGetBroadcast(Context context, int i10, Intent intent, int i11) {
+    public static void hookIntentGetBroadcast(Context context, int i7, Intent intent, int i10) {
         hookIntent(intent);
     }
 
-    public static void hookIntentGetForegroundService(Context context, int i10, Intent intent, int i11) {
+    public static void hookIntentGetForegroundService(Context context, int i7, Intent intent, int i10) {
         hookIntent(intent);
     }
 
-    public static void hookIntentGetService(Context context, int i10, Intent intent, int i11) {
+    public static void hookIntentGetService(Context context, int i7, Intent intent, int i10) {
         hookIntent(intent);
     }
 
@@ -81,23 +81,23 @@ public class PushAutoTrackHelper {
         }
     }
 
-    public static void hookPendingIntentGetActivity(PendingIntent pendingIntent, Context context, int i10, Intent intent, int i11) {
+    public static void hookPendingIntentGetActivity(PendingIntent pendingIntent, Context context, int i7, Intent intent, int i10) {
         hookPendingIntent(intent, pendingIntent);
     }
 
-    public static void hookPendingIntentGetActivityBundle(PendingIntent pendingIntent, Context context, int i10, Intent intent, int i11, Bundle bundle) {
+    public static void hookPendingIntentGetActivityBundle(PendingIntent pendingIntent, Context context, int i7, Intent intent, int i10, Bundle bundle) {
         hookPendingIntent(intent, pendingIntent);
     }
 
-    public static void hookPendingIntentGetBroadcast(PendingIntent pendingIntent, Context context, int i10, Intent intent, int i11) {
+    public static void hookPendingIntentGetBroadcast(PendingIntent pendingIntent, Context context, int i7, Intent intent, int i10) {
         hookPendingIntent(intent, pendingIntent);
     }
 
-    public static void hookPendingIntentGetForegroundService(PendingIntent pendingIntent, Context context, int i10, Intent intent, int i11) {
+    public static void hookPendingIntentGetForegroundService(PendingIntent pendingIntent, Context context, int i7, Intent intent, int i10) {
         hookPendingIntent(intent, pendingIntent);
     }
 
-    public static void hookPendingIntentGetService(PendingIntent pendingIntent, Context context, int i10, Intent intent, int i11) {
+    public static void hookPendingIntentGetService(PendingIntent pendingIntent, Context context, int i7, Intent intent, int i10) {
         hookPendingIntent(intent, pendingIntent);
     }
 
@@ -193,10 +193,10 @@ public class PushAutoTrackHelper {
         }
     }
 
-    public static void onNotify(NotificationManager notificationManager, String str, int i10, Notification notification) {
+    public static void onNotify(NotificationManager notificationManager, String str, int i7, Notification notification) {
         if (isTrackPushEnabled()) {
             try {
-                PushProcess.getInstance().onNotify(str, i10, notification);
+                PushProcess.getInstance().onNotify(str, i7, notification);
                 SALog.i(TAG, "onNotify");
             } catch (Exception e5) {
                 SALog.printStackTrace(e5);
@@ -204,11 +204,11 @@ public class PushAutoTrackHelper {
         }
     }
 
-    public static void onServiceStart(Service service, Intent intent, int i10) {
+    public static void onServiceStart(Service service, Intent intent, int i7) {
         onBroadcastServiceIntent(intent);
     }
 
-    public static void onServiceStartCommand(Service service, Intent intent, int i10, int i11) {
+    public static void onServiceStartCommand(Service service, Intent intent, int i7, int i10) {
         onBroadcastServiceIntent(intent);
     }
 
@@ -268,7 +268,7 @@ public class PushAutoTrackHelper {
 
     public static void trackJPushAppOpenNotification(String str, String str2, String str3, String str4) {
         if (isTrackPushEnabled()) {
-            SALog.i(TAG, AbstractC0978a.o(AbstractC2594p.i("trackJPushAppOpenNotification is called, title is ", str2, ", content is ", str3, ", extras is "), str, ", appPushChannel is ", str4, ", appPushServiceName is JPush"));
+            SALog.i(TAG, AbstractC0945a.o(AbstractC2552p.i("trackJPushAppOpenNotification is called, title is ", str2, ", content is ", str3, ", extras is "), str, ", appPushChannel is ", str4, ", appPushServiceName is JPush"));
             trackNotificationOpenedEvent(getSFData(str), str2, str3, "JPush", str4);
         }
     }
@@ -310,7 +310,7 @@ public class PushAutoTrackHelper {
         JSONObject jSONObject;
         JSONObject jSONObjectOptJSONObject;
         if (isTrackPushEnabled()) {
-            StringBuilder sbI = AbstractC2594p.i("trackMeizuAppOpenNotification is called, title is ", str2, ", content is ", str3, ", extras is ");
+            StringBuilder sbI = AbstractC2552p.i("trackMeizuAppOpenNotification is called, title is ", str2, ", content is ", str3, ", extras is ");
             sbI.append(str);
             sbI.append(", appPushChannel is Meizu, appPushServiceName is ");
             sbI.append(str4);
@@ -416,10 +416,10 @@ public class PushAutoTrackHelper {
         }
     }
 
-    public static void onNotify(NotificationManager notificationManager, int i10, Notification notification) {
+    public static void onNotify(NotificationManager notificationManager, int i7, Notification notification) {
         if (isTrackPushEnabled()) {
             try {
-                onNotify(notificationManager, null, i10, notification);
+                onNotify(notificationManager, null, i7, notification);
             } catch (Exception e5) {
                 SALog.printStackTrace(e5);
             }

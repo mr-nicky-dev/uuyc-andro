@@ -1,6 +1,6 @@
 .class public Lcom/huawei/hms/adapter/ui/UpdateAdapter;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/huawei/hms/activity/IBridgeActivityDelegate;
@@ -1187,7 +1187,7 @@
 
     .line 15
     .line 16
-    invoke-static {p2, p1, v0}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, p1, v0}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 17
     .line 18

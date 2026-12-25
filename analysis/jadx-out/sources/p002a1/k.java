@@ -2,34 +2,34 @@ package p002a1;
 
 import Z0.I;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class k extends c {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ int f16947d;
+    public final /* synthetic */ int f17447d;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ k(long j, String str, int i10, int i11) {
-        super(i10, str, j);
-        this.f16947d = i11;
+    public /* synthetic */ k(long j, String str, int i7, int i10) {
+        super(i7, str, j);
+        this.f17447d = i10;
     }
 
     @Override // p002a1.c
-    public final float a(int i10) {
-        switch (this.f16947d) {
+    public final float a(int i7) {
+        switch (this.f17447d) {
             case 0:
-                return i10 == 0 ? 100.0f : 128.0f;
+                return i7 == 0 ? 100.0f : 128.0f;
             default:
                 return 2.0f;
         }
     }
 
     @Override // p002a1.c
-    public final float b(int i10) {
-        switch (this.f16947d) {
+    public final float b(int i7) {
+        switch (this.f17447d) {
             case 0:
-                return i10 == 0 ? 0.0f : -128.0f;
+                return i7 == 0 ? 0.0f : -128.0f;
             default:
                 return -2.0f;
         }
@@ -37,7 +37,7 @@ public final class k extends c {
 
     @Override // p002a1.c
     public final long d(float f10, float f11, float f12) {
-        switch (this.f16947d) {
+        switch (this.f17447d) {
             case 0:
                 if (f10 < 0.0f) {
                     f10 = 0.0f;
@@ -55,7 +55,7 @@ public final class k extends c {
                 float f14 = (f11 * 0.002f) + f13;
                 float f15 = f14 > 0.20689656f ? f14 * f14 * f14 : (f14 - 0.13793103f) * 0.12841855f;
                 float f16 = f13 > 0.20689656f ? f13 * f13 * f13 : (f13 - 0.13793103f) * 0.12841855f;
-                float[] fArr = j.f16946e;
+                float[] fArr = j.f17446e;
                 return (((long) Float.floatToRawIntBits(f16 * fArr[1])) & 4294967295L) | (((long) Float.floatToRawIntBits(f15 * fArr[0])) << 32);
             default:
                 if (f10 < -2.0f) {
@@ -73,7 +73,7 @@ public final class k extends c {
 
     @Override // p002a1.c
     public final float e(float f10, float f11, float f12) {
-        switch (this.f16947d) {
+        switch (this.f17447d) {
             case 0:
                 if (f10 < 0.0f) {
                     f10 = 0.0f;
@@ -88,7 +88,7 @@ public final class k extends c {
                     f12 = 128.0f;
                 }
                 float f13 = ((f10 + 16.0f) / 116.0f) - (f12 * 0.005f);
-                return (f13 > 0.20689656f ? f13 * f13 * f13 : 0.12841855f * (f13 - 0.13793103f)) * j.f16946e[2];
+                return (f13 > 0.20689656f ? f13 * f13 * f13 : 0.12841855f * (f13 - 0.13793103f)) * j.f17446e[2];
             default:
                 if (f12 < -2.0f) {
                     f12 = -2.0f;
@@ -102,9 +102,9 @@ public final class k extends c {
 
     @Override // p002a1.c
     public final long f(float f10, float f11, float f12, float f13, c cVar) {
-        switch (this.f16947d) {
+        switch (this.f17447d) {
             case 0:
-                float[] fArr = j.f16946e;
+                float[] fArr = j.f17446e;
                 float f14 = f10 / fArr[0];
                 float f15 = f11 / fArr[1];
                 float f16 = f12 / fArr[2];

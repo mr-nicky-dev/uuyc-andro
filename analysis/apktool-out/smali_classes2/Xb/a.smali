@@ -1,260 +1,206 @@
-.class public final synthetic LXb/a;
+.class public final LXb/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LAf/z;
+.implements Lja/a;
 
 
-# static fields
-.field public static final a:LXb/a;
+# instance fields
+.field public final a:LAe/q;
 
-.field private static final descriptor:Lyf/g;
+.field public final b:J
+
+.field public c:I
+
+.field public final d:LF5/b;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>()V
+    .locals 3
 
     .line 1
-    new-instance v0, LXb/a;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    new-instance v0, LWc/d;
+
     .line 5
     .line 6
-    sput-object v0, LXb/a;->a:LXb/a;
+    const/16 v1, 0x11
 
     .line 7
     .line 8
-    new-instance v1, LAf/V;
+    invoke-direct {v0, v1}, LWc/d;-><init>(I)V
 
     .line 9
     .line 10
-    const-string v2, "com.remote.plugin.router.AiChatParam"
-
     .line 11
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
+
     .line 12
-    const/4 v3, 0x1
-
     .line 13
-    invoke-direct {v1, v2, v0, v3}, LAf/V;-><init>(Ljava/lang/String;LAf/z;I)V
-
     .line 14
+    move-result-object v0
+
     .line 15
+    iput-object v0, p0, LXb/a;->a:LAe/q;
+
     .line 16
-    const-string v0, "deviceId"
-
     .line 17
-    .line 18
-    const/4 v2, 0x0
+    const-wide/16 v0, 0x5dc
 
+    .line 18
     .line 19
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    iput-wide v0, p0, LXb/a;->b:J
 
     .line 20
     .line 21
-    .line 22
-    sput-object v1, LXb/a;->descriptor:Lyf/g;
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
+    .line 22
     .line 23
     .line 24
+    move-result-object v0
+
+    .line 25
+    new-instance v1, LF5/b;
+
+    .line 26
+    .line 27
+    const/4 v2, 0x4
+
+    .line 28
+    invoke-direct {v1, p0, v0, v2}, LF5/b;-><init>(Ljava/lang/Object;Landroid/os/Looper;I)V
+
+    .line 29
+    .line 30
+    .line 31
+    iput-object v1, p0, LXb/a;->d:LF5/b;
+
+    .line 32
+    .line 33
     return-void
 .end method
 
 
 # virtual methods
-.method public final childSerializers()[Lwf/b;
-    .locals 3
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    new-array v0, v0, [Lwf/b;
-
-    .line 3
-    .line 4
-    sget-object v1, LAf/i0;->a:LAf/i0;
-
-    .line 5
-    .line 6
-    const/4 v2, 0x0
-
-    .line 7
-    aput-object v1, v0, v2
-
-    .line 8
-    .line 9
-    return-object v0
-.end method
-
-.method public final deserialize(Lzf/c;)Ljava/lang/Object;
-    .locals 8
-
-    .line 1
-    sget-object v0, LXb/a;->descriptor:Lyf/g;
-
-    .line 2
-    .line 3
-    invoke-interface {p1, v0}, Lzf/c;->b(Lyf/g;)Lzf/a;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    const/4 v1, 0x1
-
-    .line 8
-    const/4 v2, 0x0
-
-    .line 9
-    const/4 v3, 0x0
-
-    .line 10
-    move v4, v1
-
-    .line 11
-    move v5, v2
-
-    .line 12
-    :goto_0
-    if-eqz v4, :cond_2
-
-    .line 13
-    .line 14
-    invoke-interface {p1, v0}, Lzf/a;->k(Lyf/g;)I
-
-    .line 15
-    .line 16
-    .line 17
-    move-result v6
-
-    .line 18
-    const/4 v7, -0x1
-
-    .line 19
-    if-eq v6, v7, :cond_1
-
-    .line 20
-    .line 21
-    if-nez v6, :cond_0
-
-    .line 22
-    .line 23
-    invoke-interface {p1, v0, v2}, Lzf/a;->u(Lyf/g;I)Ljava/lang/String;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object v3
-
-    .line 27
-    move v5, v1
-
-    .line 28
-    goto :goto_0
-
-    .line 29
-    :cond_0
-    new-instance p1, LCf/q;
-
-    .line 30
-    .line 31
-    invoke-direct {p1, v6}, LCf/q;-><init>(I)V
-
-    .line 32
-    .line 33
-    .line 34
-    throw p1
-
-    .line 35
-    :cond_1
-    move v4, v2
-
-    .line 36
-    goto :goto_0
-
-    .line 37
-    :cond_2
-    invoke-interface {p1, v0}, Lzf/a;->c(Lyf/g;)V
-
-    .line 38
-    .line 39
-    .line 40
-    new-instance p1, LXb/c;
-
-    .line 41
-    .line 42
-    invoke-direct {p1, v5, v3}, LXb/c;-><init>(ILjava/lang/String;)V
-
-    .line 43
-    .line 44
-    .line 45
-    return-object p1
-.end method
-
-.method public final getDescriptor()Lyf/g;
-    .locals 1
-
-    .line 1
-    sget-object v0, LXb/a;->descriptor:Lyf/g;
-
-    .line 2
-    .line 3
-    return-object v0
-.end method
-
-.method public final serialize(Lzf/d;Ljava/lang/Object;)V
+.method public final a(I)V
     .locals 2
 
     .line 1
-    check-cast p2, LXb/c;
+    iget v0, p0, LXb/a;->c:I
 
     .line 2
     .line 3
-    const-string v0, "value"
+    if-ge v0, p1, :cond_0
 
     .line 4
     .line 5
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iput p1, p0, LXb/a;->c:I
 
     .line 6
     .line 7
-    .line 8
-    sget-object v0, LXb/a;->descriptor:Lyf/g;
+    :cond_0
+    iget-object p1, p0, LXb/a;->d:LF5/b;
 
+    .line 8
     .line 9
+    const/4 v0, 0x0
+
     .line 10
-    invoke-interface {p1, v0}, Lzf/d;->b(Lyf/g;)Lzf/b;
+    invoke-virtual {p1, v0}, Landroid/os/Handler;->hasMessages(I)Z
 
     .line 11
     .line 12
     .line 13
-    move-result-object p1
+    move-result v1
 
     .line 14
-    const/4 v1, 0x0
+    if-nez v1, :cond_1
 
     .line 15
-    iget-object p2, p2, LXb/c;->a:Ljava/lang/String;
-
     .line 16
-    .line 17
-    invoke-interface {p1, v0, v1, p2}, Lzf/b;->m(Lyf/g;ILjava/lang/String;)V
+    invoke-virtual {p1, v0}, Landroid/os/Handler;->sendEmptyMessage(I)Z
 
+    .line 17
     .line 18
     .line 19
-    .line 20
-    invoke-interface {p1, v0}, Lzf/b;->c(Lyf/g;)V
+    :cond_1
+    return-void
+.end method
 
-    .line 21
-    .line 22
-    .line 23
+.method public final onActivityCreated(Landroid/app/Activity;Landroid/os/Bundle;)V
+    .locals 0
+
+    .line 1
+    const-string p2, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const/4 p1, 0x3
+
+    .line 7
+    invoke-virtual {p0, p1}, LXb/a;->a(I)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public final onActivityDestroyed(Landroid/app/Activity;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const/4 p1, 0x3
+
+    .line 7
+    invoke-virtual {p0, p1}, LXb/a;->a(I)V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+.method public final onActivityResumed(Landroid/app/Activity;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "activity"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const/4 p1, 0x1
+
+    .line 7
+    invoke-virtual {p0, p1}, LXb/a;->a(I)V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method

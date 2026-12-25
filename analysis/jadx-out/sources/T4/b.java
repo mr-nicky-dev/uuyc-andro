@@ -1,8 +1,8 @@
 package T4;
 
-import C0.C0259l;
+import C0.C0176l;
 import G.l;
-import U3.f;
+import U7.e;
 import android.app.Activity;
 import android.content.Intent;
 import android.content.pm.PackageInfo;
@@ -21,42 +21,42 @@ import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p179m5.e;
-import p286u.AbstractC2594p;
+import p179m5.f;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final ConcurrentHashMap f12994e = new ConcurrentHashMap();
+    public static final ConcurrentHashMap f13494e = new ConcurrentHashMap();
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static long f12995f = -1;
+    public static long f13495f = -1;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Activity f12997b;
+    public final Activity f13497b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Ob.a f12998c;
+    public Qb.a f13498c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public volatile boolean f12996a = false;
+    public volatile boolean f13496a = false;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final Handler f12999d = new Handler(Looper.getMainLooper());
+    public final Handler f13499d = new Handler(Looper.getMainLooper());
 
     public b(Activity activity) {
-        this.f12997b = activity;
-        B5.c cVarA = B5.c.a();
-        cVarA.getClass();
-        p239q5.d.d();
-        cVarA.f2347a = activity.getApplicationContext();
+        this.f13497b = activity;
+        e eVarE = e.E();
+        eVarE.getClass();
+        p237q5.d.c();
+        eVarE.f13835a = activity.getApplicationContext();
     }
 
     public static String b(HashMap map) {
         Uri.Builder builderAppendQueryParameter = new Uri.Builder().scheme("alipays").authority("platformapi").path("startapp").appendQueryParameter("appId", "60000157");
-        if (a.f12993a[AbstractC2594p.l(3)] == 1) {
+        if (a.f13493a[AbstractC2552p.l(3)] == 1) {
             builderAppendQueryParameter.appendQueryParameter("appClearTop", "false").appendQueryParameter("startMultApp", "YES");
         }
         for (Map.Entry entry : map.entrySet()) {
@@ -69,43 +69,43 @@ public final class b {
         JSONObject jSONObject = new JSONObject();
         jSONObject.put("startTime", String.valueOf(j));
         jSONObject.put("session", str);
-        jSONObject.put("package", this.f12997b.getPackageName());
+        jSONObject.put("package", this.f13497b.getPackageName());
         jSONObject.put("appId", "60000157");
-        jSONObject.put(com.heytap.mcssdk.constant.b.f25270C, "h.a.3.8.33");
+        jSONObject.put(com.heytap.mcssdk.constant.b.f24503C, "h.a.3.8.33");
         jSONObject.put("mqpURL", str2);
         return Base64.encodeToString(jSONObject.toString().getBytes(Charset.forName(Base64Coder.CHARSET_UTF8)), 2);
     }
 
     public final boolean c(B5.b bVar, String str, Map map) {
         String strA;
-        if (this.f12996a) {
-            this.f12999d.post(new l(this, 4000, "该 OpenAuthTask 已在执行", 3));
+        if (this.f13496a) {
+            this.f13499d.post(new l(this, 4000, "该 OpenAuthTask 已在执行", 3));
             return true;
         }
-        this.f12996a = true;
+        this.f13496a = true;
         long jElapsedRealtime = SystemClock.elapsedRealtime();
-        if (jElapsedRealtime - f12995f <= 3000) {
-            this.f12999d.post(new l(this, 5000, "3s 内重复支付", 3));
+        if (jElapsedRealtime - f13495f <= 3000) {
+            this.f13499d.post(new l(this, 5000, "3s 内重复支付", 3));
             return true;
         }
-        f12995f = jElapsedRealtime;
-        p149k5.a.a("");
-        String strG = f.g(32);
+        f13495f = jElapsedRealtime;
+        p148k5.a.a("");
+        String strD = p121i1.c.d(32);
         HashMap map2 = new HashMap(map);
-        map2.put("mqpPkgName", this.f12997b.getPackageName());
+        map2.put("mqpPkgName", this.f13497b.getPackageName());
         map2.put("mqpScene", "sdk");
-        ArrayList arrayList = p239q5.c.g().f43469A;
-        p239q5.c.g().getClass();
-        C0259l c0259lF = f.f(bVar, this.f12997b, p149k5.a.f40063d);
-        if (c0259lF == null || c0259lF.c(bVar) || c0259lF.b() || ((PackageInfo) c0259lF.f3280c).versionCode < 122) {
+        ArrayList arrayList = p237q5.c.g().f43942A;
+        p237q5.c.g().getClass();
+        C0176l c0176lC = p121i1.c.c(bVar, this.f13497b, p148k5.a.f40180d);
+        if (c0176lC == null || c0176lC.c(bVar) || c0176lC.b() || ((PackageInfo) c0176lC.f2981c).versionCode < 122) {
             map2.put("mqpScheme", String.valueOf(str));
-            map2.put("mqpNotifyName", strG);
+            map2.put("mqpNotifyName", strD);
             map2.put("mqpScene", "landing");
             String strB = b(map2);
-            Intent intent = new Intent(this.f12997b, (Class<?>) H5OpenAuthActivity.class);
+            Intent intent = new Intent(this.f13497b, (Class<?>) H5OpenAuthActivity.class);
             intent.putExtra("url", "https://render.alipay.com/p/s/i?scheme=" + Uri.encode(strB));
             B5.a.b(bVar, intent);
-            this.f12997b.startActivity(intent);
+            this.f13497b.startActivity(intent);
             return false;
         }
         try {
@@ -114,36 +114,36 @@ public final class b {
                 mapD.put("ts_scheme", String.valueOf(SystemClock.elapsedRealtime()));
                 map2.put("mqpLoc", new JSONObject(mapD).toString());
             } catch (Throwable th) {
-                e.t(bVar, "biz", "OpenAuthLocEx", th);
+                f.l(bVar, "biz", "OpenAuthLocEx", th);
             }
             String strB2 = b(map2);
-            f12994e.put(strG, this.f12998c);
+            f13494e.put(strD, this.f13498c);
             try {
-                strA = a(jElapsedRealtime, strG, strB2);
+                strA = a(jElapsedRealtime, strD, strB2);
             } catch (JSONException e5) {
-                e.t(bVar, "biz", "JSONEx", e5);
+                f.l(bVar, "biz", "JSONEx", e5);
                 strA = null;
             }
             if (TextUtils.isEmpty(strA)) {
-                this.f12999d.post(new l(this, 4000, "参数错误", 3));
+                this.f13499d.post(new l(this, 4000, "参数错误", 3));
                 return true;
             }
             Intent intent2 = new Intent("android.intent.action.VIEW", new Uri.Builder().scheme("alipays").authority("platformapi").path("startapp").appendQueryParameter("appId", "20001129").appendQueryParameter("payload", strA).build());
             intent2.addFlags(268435456);
-            intent2.setPackage(((PackageInfo) c0259lF.f3280c).packageName);
+            intent2.setPackage(((PackageInfo) c0176lC.f2981c).packageName);
             try {
-                e.s(bVar, "biz", "PgOpenStarting", "" + jElapsedRealtime);
-                HashMap map3 = B5.a.f2334a;
-                if (!TextUtils.isEmpty(strG)) {
-                    B5.a.f2335b.put(strG, bVar);
+                f.k(bVar, "biz", "PgOpenStarting", "" + jElapsedRealtime);
+                HashMap map3 = B5.a.f2377a;
+                if (!TextUtils.isEmpty(strD)) {
+                    B5.a.f2378b.put(strD, bVar);
                 }
-                this.f12997b.startActivity(intent2);
+                this.f13497b.startActivity(intent2);
             } catch (Throwable th2) {
-                e.t(bVar, "biz", "StartWalletEx", th2);
+                f.l(bVar, "biz", "StartWalletEx", th2);
             }
             return false;
         } catch (Throwable unused) {
-            this.f12999d.post(new l(this, 4000, "业务参数错误", 3));
+            this.f13499d.post(new l(this, 4000, "业务参数错误", 3));
             return true;
         }
     }

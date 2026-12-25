@@ -5,48 +5,48 @@ import android.animation.AnimatorListenerAdapter;
 import android.widget.TextView;
 import androidx.appcompat.widget.AppCompatTextView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class f extends AnimatorListenerAdapter {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f13039a;
+    public final /* synthetic */ int f13539a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ TextView f13040b;
+    public final /* synthetic */ TextView f13540b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ int f13041c;
+    public final /* synthetic */ int f13541c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ TextView f13042d;
+    public final /* synthetic */ TextView f13542d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ h f13043e;
+    public final /* synthetic */ h f13543e;
 
-    public f(h hVar, int i10, TextView textView, int i11, TextView textView2) {
-        this.f13043e = hVar;
-        this.f13039a = i10;
-        this.f13040b = textView;
-        this.f13041c = i11;
-        this.f13042d = textView2;
+    public f(h hVar, int i7, TextView textView, int i10, TextView textView2) {
+        this.f13543e = hVar;
+        this.f13539a = i7;
+        this.f13540b = textView;
+        this.f13541c = i10;
+        this.f13542d = textView2;
     }
 
     @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
     public final void onAnimationEnd(Animator animator) {
         AppCompatTextView appCompatTextView;
-        int i10 = this.f13039a;
-        h hVar = this.f13043e;
-        hVar.f13059n = i10;
-        hVar.f13057l = null;
-        TextView textView = this.f13040b;
+        int i7 = this.f13539a;
+        h hVar = this.f13543e;
+        hVar.f13559n = i7;
+        hVar.f13557l = null;
+        TextView textView = this.f13540b;
         if (textView != null) {
             textView.setVisibility(4);
-            if (this.f13041c == 1 && (appCompatTextView = hVar.f13063r) != null) {
+            if (this.f13541c == 1 && (appCompatTextView = hVar.f13563r) != null) {
                 appCompatTextView.setText((CharSequence) null);
             }
         }
-        TextView textView2 = this.f13042d;
+        TextView textView2 = this.f13542d;
         if (textView2 != null) {
             textView2.setTranslationY(0.0f);
             textView2.setAlpha(1.0f);
@@ -55,7 +55,7 @@ public final class f extends AnimatorListenerAdapter {
 
     @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
     public final void onAnimationStart(Animator animator) {
-        TextView textView = this.f13042d;
+        TextView textView = this.f13542d;
         if (textView != null) {
             textView.setVisibility(0);
             textView.setAlpha(0.0f);

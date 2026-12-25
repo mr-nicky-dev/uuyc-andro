@@ -13,15 +13,15 @@ import com.huawei.hms.push.constant.RemoteMessageConst;
 import com.huawei.hms.support.log.HMSLog;
 import com.huawei.hms.utils.Util;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class a implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f25533a;
+    private Context f24765a;
 
     public a(Context context) {
-        this.f25533a = context;
+        this.f24765a = context;
     }
 
     @Override // java.lang.Runnable
@@ -30,7 +30,7 @@ public class a implements Runnable {
             int internalCode = ErrorEnum.SUCCESS.getInternalCode();
             String token = null;
             try {
-                token = HmsInstanceId.getInstance(this.f25533a).getToken(Util.getAppId(this.f25533a), null);
+                token = HmsInstanceId.getInstance(this.f24765a).getToken(Util.getAppId(this.f24765a), null);
                 HMSLog.i("AutoInit", "Push init succeed");
                 if (TextUtils.isEmpty(token)) {
                     return;
@@ -40,17 +40,17 @@ public class a implements Runnable {
                 HMSLog.e("AutoInit", "new Push init failed");
             }
             try {
-                Bundle bundle = this.f25533a.getPackageManager().getApplicationInfo(this.f25533a.getPackageName(), 128).metaData;
+                Bundle bundle = this.f24765a.getPackageManager().getApplicationInfo(this.f24765a.getPackageName(), 128).metaData;
                 if (bundle == null || bundle.getString("com.huawei.hms.client.service.name:push") == null) {
                     HMSLog.i("AutoInit", "push kit sdk not exists");
                 } else {
                     Intent intent = new Intent("com.huawei.push.action.MESSAGING_EVENT");
-                    intent.setPackage(this.f25533a.getPackageName());
+                    intent.setPackage(this.f24765a.getPackageName());
                     Bundle bundle2 = new Bundle();
                     bundle2.putString("message_type", "new_token");
                     bundle2.putString(RemoteMessageConst.DEVICE_TOKEN, token);
                     bundle2.putInt("error", internalCode);
-                    if (!new k().a(this.f25533a, bundle2, intent)) {
+                    if (!new k().a(this.f24765a, bundle2, intent)) {
                         HMSLog.e("AutoInit", "start service failed");
                     }
                 }

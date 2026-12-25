@@ -1,6 +1,6 @@
 .class public final Landroidx/camera/camera2/Camera2Config$DefaultProvider;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -49,69 +49,65 @@
     .line 14
     .line 15
     .line 16
-    new-instance v3, LU7/e;
+    new-instance v3, LA/g;
 
     .line 17
     .line 18
-    const/4 v4, 0x2
+    const/4 v4, 0x1
 
     .line 19
-    invoke-direct {v3, v4}, LU7/e;-><init>(I)V
+    invoke-direct {v3, v4}, LA/g;-><init>(I)V
 
     .line 20
     .line 21
     .line 22
-    iget-object v3, v3, LU7/e;->a:Ljava/lang/Object;
+    sget-object v4, LB/w;->b:LD/c;
 
     .line 23
     .line 24
-    check-cast v3, LD/b0;
+    iget-object v3, v3, LA/g;->a:LD/b0;
 
     .line 25
     .line 26
-    sget-object v4, LB/w;->b:LD/c;
+    invoke-virtual {v3, v4, v0}, LD/b0;->p(LD/c;Ljava/lang/Object;)V
 
     .line 27
     .line 28
-    invoke-virtual {v3, v4, v0}, LD/b0;->q(LD/c;Ljava/lang/Object;)V
-
     .line 29
+    sget-object v0, LB/w;->c:LD/c;
+
     .line 30
     .line 31
-    sget-object v0, LB/w;->c:LD/c;
+    invoke-virtual {v3, v0, v1}, LD/b0;->p(LD/c;Ljava/lang/Object;)V
 
     .line 32
     .line 33
-    invoke-virtual {v3, v0, v1}, LD/b0;->q(LD/c;Ljava/lang/Object;)V
-
     .line 34
+    sget-object v0, LB/w;->d:LD/c;
+
     .line 35
     .line 36
-    sget-object v0, LB/w;->d:LD/c;
+    invoke-virtual {v3, v0, v2}, LD/b0;->p(LD/c;Ljava/lang/Object;)V
 
     .line 37
     .line 38
-    invoke-virtual {v3, v0, v2}, LD/b0;->q(LD/c;Ljava/lang/Object;)V
-
     .line 39
+    new-instance v0, LB/w;
+
     .line 40
     .line 41
-    new-instance v0, LB/w;
+    invoke-static {v3}, LD/g0;->j(LD/I;)LD/g0;
 
     .line 42
     .line 43
-    invoke-static {v3}, LD/g0;->k(LD/I;)LD/g0;
-
     .line 44
-    .line 45
-    .line 46
     move-result-object v1
 
-    .line 47
+    .line 45
     invoke-direct {v0, v1}, LB/w;-><init>(LD/g0;)V
 
+    .line 46
+    .line 47
     .line 48
-    .line 49
-    .line 50
     return-object v0
 .end method

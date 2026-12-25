@@ -14,7 +14,7 @@ import com.huawei.hms.support.log.HMSLog;
 import com.huawei.hms.utils.Util;
 import java.util.UUID;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class b {
     public static DeleteTokenReq a(Context context, String str, String str2, String str3, String str4) {
@@ -41,7 +41,7 @@ public class b {
     }
 
     public static String c(Context context) {
-        return ((p167l7.c) p151k7.a.c(context)).getString("client/project_id");
+        return ((p166l7.c) p150k7.a.c(context)).getString("client/project_id");
     }
 
     public static boolean d(Context context) {

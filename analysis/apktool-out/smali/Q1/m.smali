@@ -1,141 +1,127 @@
 .class public final LQ1/m;
-.super LOe/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/f;
+.implements LPe/a;
 
 
 # instance fields
-.field public final synthetic b:LNe/d;
+.field public final synthetic b:Landroid/content/Context;
 
-.field public final synthetic c:LS0/p;
+.field public final synthetic c:LPe/d;
 
-.field public final synthetic d:LNe/d;
+.field public final synthetic d:Landroidx/compose/runtime/a;
 
-.field public final synthetic e:LNe/d;
+.field public final synthetic e:LP0/f;
 
-.field public final synthetic f:LNe/d;
+.field public final synthetic f:I
 
-.field public final synthetic g:I
-
-.field public final synthetic h:I
+.field public final synthetic g:Landroid/view/View;
 
 
 # direct methods
-.method public constructor <init>(LNe/d;LS0/p;LNe/d;LNe/d;LNe/d;II)V
+.method public constructor <init>(Landroid/content/Context;LPe/d;Landroidx/compose/runtime/a;LP0/f;ILandroid/view/View;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, LQ1/m;->b:LNe/d;
+    iput-object p1, p0, LQ1/m;->b:Landroid/content/Context;
 
     .line 2
     .line 3
-    iput-object p2, p0, LQ1/m;->c:LS0/p;
+    iput-object p2, p0, LQ1/m;->c:LPe/d;
 
     .line 4
     .line 5
-    iput-object p3, p0, LQ1/m;->d:LNe/d;
+    iput-object p3, p0, LQ1/m;->d:Landroidx/compose/runtime/a;
 
     .line 6
     .line 7
-    iput-object p4, p0, LQ1/m;->e:LNe/d;
+    iput-object p4, p0, LQ1/m;->e:LP0/f;
 
     .line 8
     .line 9
-    iput-object p5, p0, LQ1/m;->f:LNe/d;
+    iput p5, p0, LQ1/m;->f:I
 
     .line 10
     .line 11
-    iput p6, p0, LQ1/m;->g:I
+    iput-object p6, p0, LQ1/m;->g:Landroid/view/View;
 
     .line 12
     .line 13
-    iput p7, p0, LQ1/m;->h:I
+    const/4 p1, 0x0
 
     .line 14
+    invoke-direct {p0, p1}, LQe/l;-><init>(I)V
+
     .line 15
-    const/4 p1, 0x2
-
     .line 16
-    invoke-direct {p0, p1}, LOe/l;-><init>(I)V
-
     .line 17
-    .line 18
-    .line 19
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 8
+.method public final invoke()Ljava/lang/Object;
+    .locals 7
 
     .line 1
-    move-object v5, p1
+    new-instance v0, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
 
     .line 2
-    check-cast v5, LF0/q;
-
     .line 3
+    const-string v1, "null cannot be cast to non-null type androidx.compose.ui.node.Owner"
+
     .line 4
-    check-cast p2, Ljava/lang/Number;
-
     .line 5
-    .line 6
-    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
+    iget-object v2, p0, LQ1/m;->g:Landroid/view/View;
 
+    .line 6
     .line 7
+    invoke-static {v2, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 8
     .line 9
-    iget p1, p0, LQ1/m;->g:I
-
     .line 10
+    move-object v6, v2
+
     .line 11
-    or-int/lit8 p1, p1, 0x1
+    check-cast v6, Landroidx/compose/ui/node/Owner;
 
     .line 12
     .line 13
-    invoke-static {p1}, LF0/b;->t(I)I
+    iget-object v1, p0, LQ1/m;->b:Landroid/content/Context;
 
     .line 14
     .line 15
-    .line 16
-    move-result v6
+    iget-object v2, p0, LQ1/m;->c:LPe/d;
 
+    .line 16
     .line 17
-    iget v7, p0, LQ1/m;->h:I
+    iget-object v3, p0, LQ1/m;->d:Landroidx/compose/runtime/a;
 
     .line 18
     .line 19
-    iget-object v0, p0, LQ1/m;->b:LNe/d;
+    iget-object v4, p0, LQ1/m;->e:LP0/f;
 
     .line 20
     .line 21
-    iget-object v1, p0, LQ1/m;->c:LS0/p;
+    iget v5, p0, LQ1/m;->f:I
 
     .line 22
     .line 23
-    iget-object v2, p0, LQ1/m;->d:LNe/d;
+    invoke-direct/range {v0 .. v6}, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;-><init>(Landroid/content/Context;LPe/d;Landroidx/compose/runtime/a;LP0/f;ILandroidx/compose/ui/node/Owner;)V
 
     .line 24
     .line 25
-    iget-object v3, p0, LQ1/m;->e:LNe/d;
-
     .line 26
-    .line 27
-    iget-object v4, p0, LQ1/m;->f:LNe/d;
+    invoke-virtual {v0}, Landroidx/compose/ui/viewinterop/AndroidViewHolder;->getLayoutNode()Lq1/H;
 
+    .line 27
     .line 28
     .line 29
-    invoke-static/range {v0 .. v7}, Landroidx/compose/ui/viewinterop/a;->b(LNe/d;LS0/p;LNe/d;LNe/d;LNe/d;LF0/q;II)V
+    move-result-object v0
 
     .line 30
-    .line 31
-    .line 32
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 33
-    .line 34
-    return-object p1
+    return-object v0
 .end method

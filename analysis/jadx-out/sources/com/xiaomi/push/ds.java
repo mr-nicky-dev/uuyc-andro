@@ -3,12 +3,12 @@ package com.xiaomi.push;
 import android.content.Context;
 import android.text.TextUtils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ds {
     public static int a(jm jmVar, ib ibVar) {
         int iA;
-        switch (dt.f31179a[ibVar.ordinal()]) {
+        switch (dt.f30396a[ibVar.ordinal()]) {
             case 1:
             case 2:
             case 3:
@@ -26,16 +26,16 @@ public class ds {
                     try {
                         if (jmVar instanceof is) {
                             String str = ((is) jmVar).f616d;
-                            if (!TextUtils.isEmpty(str) && fb.a(fb.m473a(str)) != -1) {
-                                return fb.a(fb.m473a(str));
+                            if (!TextUtils.isEmpty(str) && fb.a(fb.m472a(str)) != -1) {
+                                return fb.a(fb.m472a(str));
                             }
                         } else if (jmVar instanceof ja) {
                             String str2 = ((ja) jmVar).f676d;
                             if (!TextUtils.isEmpty(str2)) {
-                                if (fb.a(fb.m473a(str2)) != -1) {
-                                    iA = fb.a(fb.m473a(str2));
+                                if (fb.a(fb.m472a(str2)) != -1) {
+                                    iA = fb.a(fb.m472a(str2));
                                 }
-                                if (il.UploadTinyData.equals(fb.m473a(str2))) {
+                                if (il.UploadTinyData.equals(fb.m472a(str2))) {
                                     return -1;
                                 }
                                 return iA;
@@ -72,12 +72,12 @@ public class ds {
         }
     }
 
-    public static int a(Context context, int i10) {
+    public static int a(Context context, int i7) {
         int iA = hu.a(context);
         if (-1 == iA) {
             return -1;
         }
-        return (i10 * (iA == 0 ? 13 : 11)) / 10;
+        return (i7 * (iA == 0 ? 13 : 11)) / 10;
     }
 
     public static int a(ib ibVar) {
@@ -93,34 +93,34 @@ public class ds {
             jl.a(ixVar, bArr);
             a(str, context, ixVar, bArr.length);
         } catch (jr unused) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("fail to convert bytes to container");
+            com.xiaomi.channel.commonutils.logger.b.m164a("fail to convert bytes to container");
         }
     }
 
-    public static void a(String str, Context context, ix ixVar, int i10) {
+    public static void a(String str, Context context, ix ixVar, int i7) {
         ib ibVarA;
         if (context == null || ixVar == null || (ibVarA = ixVar.a()) == null) {
             return;
         }
         int iA = a(ibVarA);
-        if (i10 <= 0) {
+        if (i7 <= 0) {
             byte[] bArrA = jl.a(ixVar);
-            i10 = bArrA != null ? bArrA.length : 0;
+            i7 = bArrA != null ? bArrA.length : 0;
         }
-        a(str, context, iA, i10);
+        a(str, context, iA, i7);
     }
 
-    public static void a(String str, Context context, int i10, int i11) {
-        if (i10 <= 0 || i11 <= 0) {
+    public static void a(String str, Context context, int i7, int i10) {
+        if (i7 <= 0 || i10 <= 0) {
             return;
         }
-        int iA = a(context, i11);
-        if (i10 != fb.a(il.UploadTinyData)) {
-            fc.a(context.getApplicationContext()).a(str, i10, 1L, iA);
+        int iA = a(context, i10);
+        if (i7 != fb.a(il.UploadTinyData)) {
+            fc.a(context.getApplicationContext()).a(str, i7, 1L, iA);
         }
     }
 
-    public static void a(String str, Context context, jm jmVar, ib ibVar, int i10) {
-        a(str, context, a(jmVar, ibVar), i10);
+    public static void a(String str, Context context, jm jmVar, ib ibVar, int i7) {
+        a(str, context, a(jmVar, ibVar), i7);
     }
 }

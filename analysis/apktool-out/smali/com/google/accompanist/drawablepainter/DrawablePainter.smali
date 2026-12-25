@@ -1,6 +1,6 @@
 .class public final Lcom/google/accompanist/drawablepainter/DrawablePainter;
 .super Ld1/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LF0/v0;
@@ -13,7 +13,7 @@
 
 .field public final h:LF0/b0;
 
-.field public final i:Lye/p;
+.field public final i:LAe/q;
 
 
 # direct methods
@@ -25,7 +25,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -91,75 +91,76 @@
 
     .line 36
     .line 37
-    new-instance v1, Lgg/d;
+    new-instance v1, Lg9/J;
 
     .line 38
     .line 39
-    const/4 v2, 0x5
+    const/16 v2, 0x9
 
     .line 40
-    invoke-direct {v1, v2, p0}, Lgg/d;-><init>(ILjava/lang/Object;)V
-
     .line 41
+    invoke-direct {v1, v2, p0}, Lg9/J;-><init>(ILjava/lang/Object;)V
+
     .line 42
     .line 43
-    invoke-static {v1}, Lm5/a;->K(LNe/a;)Lye/p;
-
     .line 44
+    invoke-static {v1}, LU3/f;->J(LPe/a;)LAe/q;
+
     .line 45
     .line 46
+    .line 47
     move-result-object v1
 
-    .line 47
-    iput-object v1, p0, Lcom/google/accompanist/drawablepainter/DrawablePainter;->i:Lye/p;
-
     .line 48
+    iput-object v1, p0, Lcom/google/accompanist/drawablepainter/DrawablePainter;->i:LAe/q;
+
     .line 49
+    .line 50
     invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
 
-    .line 50
     .line 51
     .line 52
-    move-result v1
-
     .line 53
-    if-ltz v1, :cond_0
+    move-result v1
 
     .line 54
-    .line 55
-    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
-
-    .line 56
-    .line 57
-    .line 58
-    move-result v1
-
-    .line 59
     if-ltz v1, :cond_0
 
-    .line 60
-    .line 61
-    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
-
-    .line 62
-    .line 63
-    .line 64
-    move-result v1
-
-    .line 65
+    .line 55
+    .line 56
     invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
 
+    .line 57
+    .line 58
+    .line 59
+    move-result v1
+
+    .line 60
+    if-ltz v1, :cond_0
+
+    .line 61
+    .line 62
+    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->getIntrinsicWidth()I
+
+    .line 63
+    .line 64
+    .line 65
+    move-result v1
+
     .line 66
+    invoke-virtual {p1}, Landroid/graphics/drawable/Drawable;->getIntrinsicHeight()I
+
     .line 67
     .line 68
+    .line 69
     move-result v2
 
-    .line 69
+    .line 70
     invoke-virtual {p1, v0, v0, v1, v2}, Landroid/graphics/drawable/Drawable;->setBounds(IIII)V
 
-    .line 70
     .line 71
     .line 72
+    .line 73
     :cond_0
     return-void
 .end method
@@ -240,7 +241,7 @@
     mul-float/2addr p1, v1
 
     .line 5
-    invoke-static {p1}, LQe/b;->y(F)I
+    invoke-static {p1}, LSe/b;->r(F)I
 
     .line 6
     .line 7
@@ -251,7 +252,7 @@
     const/4 v1, 0x0
 
     .line 10
-    invoke-static {p1, v1, v0}, Lt5/a;->v(III)I
+    invoke-static {p1, v1, v0}, Lw7/c;->n(III)I
 
     .line 11
     .line 12
@@ -317,7 +318,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -345,7 +346,7 @@
 
     .line 16
     :cond_0
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 17
     .line 18
@@ -378,11 +379,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/accompanist/drawablepainter/DrawablePainter;->i:Lye/p;
+    iget-object v0, p0, Lcom/google/accompanist/drawablepainter/DrawablePainter;->i:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -475,7 +476,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Lq5/d;->k()LZ0/p;
+    invoke-virtual {v0}, Lq5/d;->j()LZ0/p;
 
     .line 6
     .line 7
@@ -509,7 +510,7 @@
     .line 21
     .line 22
     :try_start_0
-    invoke-interface {v0}, LZ0/p;->d()V
+    invoke-interface {v0}, LZ0/p;->b()V
 
     .line 23
     .line 24
@@ -541,7 +542,7 @@
     .line 36
     .line 37
     :try_start_1
-    invoke-static {v3}, Li7/a;->z(Ljava/lang/Object;)Z
+    invoke-static {v3}, Lj4/a;->A(Ljava/lang/Object;)Z
 
     .line 38
     .line 39
@@ -655,7 +656,7 @@
     move-result v1
 
     .line 91
-    invoke-static {v1}, LQe/b;->y(F)I
+    invoke-static {v1}, LSe/b;->r(F)I
 
     .line 92
     .line 93
@@ -679,7 +680,7 @@
     move-result p1
 
     .line 103
-    invoke-static {p1}, LQe/b;->y(F)I
+    invoke-static {p1}, LSe/b;->r(F)I
 
     .line 104
     .line 105
@@ -711,7 +712,7 @@
     .line 116
     .line 117
     .line 118
-    invoke-interface {v0}, LZ0/p;->q()V
+    invoke-interface {v0}, LZ0/p;->p()V
 
     .line 119
     .line 120
@@ -720,7 +721,7 @@
 
     .line 122
     :goto_1
-    invoke-interface {v0}, LZ0/p;->q()V
+    invoke-interface {v0}, LZ0/p;->p()V
 
     .line 123
     .line 124

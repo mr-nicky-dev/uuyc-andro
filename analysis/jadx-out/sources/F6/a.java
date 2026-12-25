@@ -10,29 +10,29 @@ import com.google.android.material.datepicker.MaterialCalendar;
 import com.google.android.material.internal.CheckableImageButton;
 import com.google.android.material.internal.NavigationMenuItemView;
 import com.netease.uuremote.R;
-import p306v2.C2655b;
+import p305v2.C2628b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class a extends C2655b {
+public final class a extends C2628b {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ int f5798d;
+    public final /* synthetic */ int f6479d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ Object f5799e;
+    public final /* synthetic */ Object f6480e;
 
-    public /* synthetic */ a(int i10, Object obj) {
-        this.f5798d = i10;
-        this.f5799e = obj;
+    public /* synthetic */ a(int i7, Object obj) {
+        this.f6479d = i7;
+        this.f6480e = obj;
     }
 
-    @Override // p306v2.C2655b
+    @Override // p305v2.C2628b
     public void c(View view, AccessibilityEvent accessibilityEvent) {
-        switch (this.f5798d) {
+        switch (this.f6479d) {
             case 0:
                 super.c(view, accessibilityEvent);
-                accessibilityEvent.setChecked(((CheckableImageButton) this.f5799e).f23822d);
+                accessibilityEvent.setChecked(((CheckableImageButton) this.f6480e).f23053d);
                 break;
             default:
                 super.c(view, accessibilityEvent);
@@ -40,34 +40,34 @@ public final class a extends C2655b {
         }
     }
 
-    @Override // p306v2.C2655b
-    public final void d(View view, p319w2.f fVar) {
-        int i10 = this.f5798d;
-        Object obj = this.f5799e;
-        View.AccessibilityDelegate accessibilityDelegate = this.f47608a;
-        switch (i10) {
+    @Override // p305v2.C2628b
+    public final void d(View view, p318w2.f fVar) {
+        int i7 = this.f6479d;
+        Object obj = this.f6480e;
+        View.AccessibilityDelegate accessibilityDelegate = this.f47687a;
+        switch (i7) {
             case 0:
-                AccessibilityNodeInfo accessibilityNodeInfo = fVar.f47882a;
+                AccessibilityNodeInfo accessibilityNodeInfo = fVar.f47996a;
                 accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
                 CheckableImageButton checkableImageButton = (CheckableImageButton) obj;
-                accessibilityNodeInfo.setCheckable(checkableImageButton.f23823e);
-                accessibilityNodeInfo.setChecked(checkableImageButton.f23822d);
+                accessibilityNodeInfo.setCheckable(checkableImageButton.f23054e);
+                accessibilityNodeInfo.setChecked(checkableImageButton.f23053d);
                 break;
             case 1:
-                AccessibilityNodeInfo accessibilityNodeInfo2 = fVar.f47882a;
+                AccessibilityNodeInfo accessibilityNodeInfo2 = fVar.f47996a;
                 accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo2);
-                accessibilityNodeInfo2.setCheckable(((NavigationMenuItemView) obj).f23845x);
+                accessibilityNodeInfo2.setCheckable(((NavigationMenuItemView) obj).f23076x);
                 break;
             case 2:
-                AccessibilityNodeInfo accessibilityNodeInfo3 = fVar.f47882a;
+                AccessibilityNodeInfo accessibilityNodeInfo3 = fVar.f47996a;
                 accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo3);
                 MaterialCalendar materialCalendar = (MaterialCalendar) obj;
-                accessibilityNodeInfo3.setHintText(materialCalendar.f23725m.getVisibility() == 0 ? materialCalendar.getString(R.string.mtrl_picker_toggle_to_year_selection) : materialCalendar.getString(R.string.mtrl_picker_toggle_to_day_selection));
+                accessibilityNodeInfo3.setHintText(materialCalendar.f22956m.getVisibility() == 0 ? materialCalendar.getString(R.string.mtrl_picker_toggle_to_year_selection) : materialCalendar.getString(R.string.mtrl_picker_toggle_to_day_selection));
                 break;
             case 3:
-                AccessibilityNodeInfo accessibilityNodeInfo4 = fVar.f47882a;
+                AccessibilityNodeInfo accessibilityNodeInfo4 = fVar.f47996a;
                 accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo4);
-                if (((r6.d) obj).f44589e) {
+                if (((r6.d) obj).f44843e) {
                     fVar.a(1048576);
                     accessibilityNodeInfo4.setDismissable(true);
                 } else {
@@ -75,41 +75,41 @@ public final class a extends C2655b {
                 }
                 break;
             default:
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, fVar.f47882a);
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, fVar.f47996a);
                 MaterialButtonToggleGroup materialButtonToggleGroup = (MaterialButtonToggleGroup) obj;
-                int i11 = MaterialButtonToggleGroup.k;
-                int i12 = -1;
+                int i10 = MaterialButtonToggleGroup.k;
+                int i11 = -1;
                 if (view instanceof MaterialButton) {
-                    int i13 = 0;
-                    for (int i14 = 0; i14 < materialButtonToggleGroup.getChildCount(); i14++) {
-                        if (materialButtonToggleGroup.getChildAt(i14) == view) {
-                            i12 = i13;
+                    int i12 = 0;
+                    for (int i13 = 0; i13 < materialButtonToggleGroup.getChildCount(); i13++) {
+                        if (materialButtonToggleGroup.getChildAt(i13) == view) {
+                            i11 = i12;
                         } else {
-                            if ((materialButtonToggleGroup.getChildAt(i14) instanceof MaterialButton) && materialButtonToggleGroup.c(i14)) {
-                                i13++;
+                            if ((materialButtonToggleGroup.getChildAt(i13) instanceof MaterialButton) && materialButtonToggleGroup.c(i13)) {
+                                i12++;
                             }
                         }
                     }
                 }
-                fVar.l(p051d4.i.a(0, 1, i12, 1, ((MaterialButton) view).f23635o));
+                fVar.l(Q6.e.a(0, 1, i11, 1, ((MaterialButton) view).f22866o));
                 break;
         }
     }
 
-    @Override // p306v2.C2655b
-    public boolean g(View view, int i10, Bundle bundle) {
-        switch (this.f5798d) {
+    @Override // p305v2.C2628b
+    public boolean g(View view, int i7, Bundle bundle) {
+        switch (this.f6479d) {
             case 3:
-                if (i10 == 1048576) {
-                    r6.d dVar = (r6.d) this.f5799e;
-                    if (dVar.f44589e) {
+                if (i7 == 1048576) {
+                    r6.d dVar = (r6.d) this.f6480e;
+                    if (dVar.f44843e) {
                         dVar.cancel();
                         return true;
                     }
                 }
-                return super.g(view, i10, bundle);
+                return super.g(view, i7, bundle);
             default:
-                return super.g(view, i10, bundle);
+                return super.g(view, i7, bundle);
         }
     }
 }

@@ -3,25 +3,25 @@ package com.huawei.hms.framework.network.grs.g.j;
 import android.os.SystemClock;
 import java.util.concurrent.Future;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final Future<com.huawei.hms.framework.network.grs.g.d> f25926a;
+    private final Future<com.huawei.hms.framework.network.grs.g.d> f25158a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final long f25927b = SystemClock.elapsedRealtime();
+    private final long f25159b = SystemClock.elapsedRealtime();
 
     public b(Future<com.huawei.hms.framework.network.grs.g.d> future) {
-        this.f25926a = future;
+        this.f25158a = future;
     }
 
     public Future<com.huawei.hms.framework.network.grs.g.d> a() {
-        return this.f25926a;
+        return this.f25158a;
     }
 
     public boolean b() {
-        return SystemClock.elapsedRealtime() - this.f25927b <= 300000;
+        return SystemClock.elapsedRealtime() - this.f25159b <= 300000;
     }
 }

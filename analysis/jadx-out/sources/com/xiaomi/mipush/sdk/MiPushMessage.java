@@ -5,7 +5,7 @@ import android.text.TextUtils;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class MiPushMessage implements PushMessageHandler.a {
     private static final String KEY_ALIAS = "alias";
@@ -153,24 +153,24 @@ public class MiPushMessage implements PushMessageHandler.a {
         this.messageId = str;
     }
 
-    public void setMessageType(int i10) {
-        this.messageType = i10;
+    public void setMessageType(int i7) {
+        this.messageType = i7;
     }
 
     public void setNotified(boolean z) {
         this.isNotified = z;
     }
 
-    public void setNotifyId(int i10) {
-        this.notifyId = i10;
+    public void setNotifyId(int i7) {
+        this.notifyId = i7;
     }
 
-    public void setNotifyType(int i10) {
-        this.notifyType = i10;
+    public void setNotifyType(int i7) {
+        this.notifyType = i7;
     }
 
-    public void setPassThrough(int i10) {
-        this.passThrough = i10;
+    public void setPassThrough(int i7) {
+        this.passThrough = i7;
     }
 
     public void setTitle(String str) {

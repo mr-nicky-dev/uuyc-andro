@@ -20,7 +20,7 @@ import android.view.ViewGroup;
 import android.widget.TextView;
 import android.window.OnBackInvokedCallback;
 import android.window.OnBackInvokedDispatcher;
-import androidx.appcompat.app.C1063a;
+import androidx.appcompat.app.C1095a;
 import androidx.customview.view.AbsSavedState;
 import com.netease.uuremote.R;
 import com.tencent.mm.opensdk.modelmsg.WXVideoFileObject;
@@ -29,161 +29,163 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.WeakHashMap;
 import java.util.concurrent.CopyOnWriteArrayList;
-import p306v2.InterfaceC2666m;
+import p305v2.InterfaceC2638l;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class Toolbar extends ViewGroup implements InterfaceC2666m {
+public class Toolbar extends ViewGroup implements InterfaceC2638l {
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    public ColorStateList f17943A;
+    public ColorStateList f18483A;
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    public boolean f17944B;
+    public boolean f18484B;
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    public boolean f17945C;
+    public boolean f18485C;
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    public final ArrayList f17946D;
+    public final ArrayList f18486D;
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    public final ArrayList f17947E;
+    public final ArrayList f18487E;
 
     /* JADX INFO: renamed from: F, reason: collision with root package name */
-    public final int[] f17948F;
+    public final int[] f18488F;
 
     /* JADX INFO: renamed from: G, reason: collision with root package name */
-    public final U3.m f17949G;
+    public final U3.m f18489G;
 
     /* JADX INFO: renamed from: H, reason: collision with root package name */
-    public ArrayList f17950H;
+    public ArrayList f18490H;
 
     /* JADX INFO: renamed from: I, reason: collision with root package name */
-    public U0 f17951I;
+    public U0 f18491I;
     public final Q0 J;
 
     /* JADX INFO: renamed from: K, reason: collision with root package name */
-    public Y0 f17952K;
+    public Y0 f18492K;
 
     /* JADX INFO: renamed from: L, reason: collision with root package name */
-    public C1101l f17953L;
+    public C1133l f18493L;
 
     /* JADX INFO: renamed from: M, reason: collision with root package name */
-    public S0 f17954M;
+    public S0 f18494M;
 
     /* JADX INFO: renamed from: N, reason: collision with root package name */
-    public androidx.appcompat.app.K f17955N;
+    public androidx.appcompat.app.K f18495N;
 
     /* JADX INFO: renamed from: O, reason: collision with root package name */
-    public androidx.appcompat.app.J f17956O;
+    public androidx.appcompat.app.J f18496O;
 
     /* JADX INFO: renamed from: P, reason: collision with root package name */
-    public boolean f17957P;
+    public boolean f18497P;
 
     /* JADX INFO: renamed from: Q, reason: collision with root package name */
-    public OnBackInvokedCallback f17958Q;
+    public OnBackInvokedCallback f18498Q;
 
     /* JADX INFO: renamed from: R, reason: collision with root package name */
-    public OnBackInvokedDispatcher f17959R;
-    public boolean S;
+    public OnBackInvokedDispatcher f18499R;
+
+    /* JADX INFO: renamed from: S, reason: collision with root package name */
+    public boolean f18500S;
 
     /* JADX INFO: renamed from: T, reason: collision with root package name */
-    public final RunnableC1094h0 f17960T;
+    public final RunnableC1126h0 f18501T;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public ActionMenuView f17961a;
+    public ActionMenuView f18502a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public AppCompatTextView f17962b;
+    public AppCompatTextView f18503b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public AppCompatTextView f17963c;
+    public AppCompatTextView f18504c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public AppCompatImageButton f17964d;
+    public AppCompatImageButton f18505d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public AppCompatImageView f17965e;
+    public AppCompatImageView f18506e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final Drawable f17966f;
+    public final Drawable f18507f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final CharSequence f17967g;
+    public final CharSequence f18508g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public AppCompatImageButton f17968h;
+    public AppCompatImageButton f18509h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public View f17969i;
+    public View f18510i;
     public Context j;
     public int k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public int f17970l;
+    public int f18511l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public int f17971m;
+    public int f18512m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final int f17972n;
+    public final int f18513n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final int f17973o;
+    public final int f18514o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public int f17974p;
+    public int f18515p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public int f17975q;
+    public int f18516q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public int f17976r;
+    public int f18517r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public int f17977s;
+    public int f18518s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public B0 f17978t;
+    public B0 f18519t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public int f17979u;
+    public int f18520u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public int f17980v;
+    public int f18521v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public final int f17981w;
+    public final int f18522w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public CharSequence f17982x;
+    public CharSequence f18523x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public CharSequence f17983y;
+    public CharSequence f18524y;
     public ColorStateList z;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new V0();
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public int f17984c;
+        public int f18525c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public boolean f17985d;
+        public boolean f18526d;
 
         public SavedState(Parcel parcel, ClassLoader classLoader) {
             super(parcel, classLoader);
-            this.f17984c = parcel.readInt();
-            this.f17985d = parcel.readInt() != 0;
+            this.f18525c = parcel.readInt();
+            this.f18526d = parcel.readInt() != 0;
         }
 
         @Override // androidx.customview.view.AbsSavedState, android.os.Parcelable
-        public final void writeToParcel(Parcel parcel, int i10) {
-            super.writeToParcel(parcel, i10);
-            parcel.writeInt(this.f17984c);
-            parcel.writeInt(this.f17985d ? 1 : 0);
+        public final void writeToParcel(Parcel parcel, int i7) {
+            super.writeToParcel(parcel, i7);
+            parcel.writeInt(this.f18525c);
+            parcel.writeInt(this.f18526d ? 1 : 0);
         }
     }
 
@@ -194,8 +196,8 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     private ArrayList<MenuItem> getCurrentMenuItems() {
         ArrayList<MenuItem> arrayList = new ArrayList<>();
         Menu menu = getMenu();
-        for (int i10 = 0; i10 < menu.size(); i10++) {
-            arrayList.add(menu.getItem(i10));
+        for (int i7 = 0; i7 < menu.size(); i7++) {
+            arrayList.add(menu.getItem(i7));
         }
         return arrayList;
     }
@@ -206,8 +208,8 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
 
     public static T0 h() {
         T0 t1 = new T0();
-        t1.f17942b = 0;
-        t1.f17583a = 8388627;
+        t1.f18482b = 0;
+        t1.f18123a = 8388627;
         return t1;
     }
 
@@ -215,23 +217,23 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
         if (layoutParams instanceof T0) {
             T0 t1 = (T0) layoutParams;
             T0 t10 = new T0(t1);
-            t10.f17942b = 0;
-            t10.f17942b = t1.f17942b;
+            t10.f18482b = 0;
+            t10.f18482b = t1.f18482b;
             return t10;
         }
-        if (layoutParams instanceof C1063a) {
-            T0 t11 = new T0((C1063a) layoutParams);
-            t11.f17942b = 0;
+        if (layoutParams instanceof C1095a) {
+            T0 t11 = new T0((C1095a) layoutParams);
+            t11.f18482b = 0;
             return t11;
         }
         if (!(layoutParams instanceof ViewGroup.MarginLayoutParams)) {
             T0 t12 = new T0(layoutParams);
-            t12.f17942b = 0;
+            t12.f18482b = 0;
             return t12;
         }
         ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) layoutParams;
         T0 t13 = new T0(marginLayoutParams);
-        t13.f17942b = 0;
+        t13.f18482b = 0;
         ((ViewGroup.MarginLayoutParams) t13).leftMargin = marginLayoutParams.leftMargin;
         ((ViewGroup.MarginLayoutParams) t13).topMargin = marginLayoutParams.topMargin;
         ((ViewGroup.MarginLayoutParams) t13).rightMargin = marginLayoutParams.rightMargin;
@@ -239,7 +241,7 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
         return t13;
     }
 
-    public static int k(View view) {
+    public static int l(View view) {
         ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
         return marginLayoutParams.getMarginEnd() + marginLayoutParams.getMarginStart();
     }
@@ -249,19 +251,19 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
         return marginLayoutParams.topMargin + marginLayoutParams.bottomMargin;
     }
 
-    public final void a(int i10, ArrayList arrayList) {
+    public final void a(int i7, ArrayList arrayList) {
         boolean z = getLayoutDirection() == 1;
         int childCount = getChildCount();
-        int absoluteGravity = Gravity.getAbsoluteGravity(i10, getLayoutDirection());
+        int absoluteGravity = Gravity.getAbsoluteGravity(i7, getLayoutDirection());
         arrayList.clear();
         if (!z) {
-            for (int i11 = 0; i11 < childCount; i11++) {
-                View childAt = getChildAt(i11);
+            for (int i10 = 0; i10 < childCount; i10++) {
+                View childAt = getChildAt(i10);
                 T0 t1 = (T0) childAt.getLayoutParams();
-                if (t1.f17942b == 0 && w(childAt)) {
-                    int i12 = t1.f17583a;
+                if (t1.f18482b == 0 && w(childAt)) {
+                    int i11 = t1.f18123a;
                     int layoutDirection = getLayoutDirection();
-                    int absoluteGravity2 = Gravity.getAbsoluteGravity(i12, layoutDirection) & 7;
+                    int absoluteGravity2 = Gravity.getAbsoluteGravity(i11, layoutDirection) & 7;
                     if (absoluteGravity2 != 1 && absoluteGravity2 != 3 && absoluteGravity2 != 5) {
                         absoluteGravity2 = layoutDirection == 1 ? 5 : 3;
                     }
@@ -272,13 +274,13 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
             }
             return;
         }
-        for (int i13 = childCount - 1; i13 >= 0; i13--) {
-            View childAt2 = getChildAt(i13);
+        for (int i12 = childCount - 1; i12 >= 0; i12--) {
+            View childAt2 = getChildAt(i12);
             T0 t10 = (T0) childAt2.getLayoutParams();
-            if (t10.f17942b == 0 && w(childAt2)) {
-                int i14 = t10.f17583a;
+            if (t10.f18482b == 0 && w(childAt2)) {
+                int i13 = t10.f18123a;
                 int layoutDirection2 = getLayoutDirection();
-                int absoluteGravity3 = Gravity.getAbsoluteGravity(i14, layoutDirection2) & 7;
+                int absoluteGravity3 = Gravity.getAbsoluteGravity(i13, layoutDirection2) & 7;
                 if (absoluteGravity3 != 1 && absoluteGravity3 != 3 && absoluteGravity3 != 5) {
                     absoluteGravity3 = layoutDirection2 == 1 ? 5 : 3;
                 }
@@ -297,26 +299,26 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
         } else {
             t0I = !checkLayoutParams(layoutParams) ? i(layoutParams) : (T0) layoutParams;
         }
-        t0I.f17942b = 1;
-        if (!z || this.f17969i == null) {
+        t0I.f18482b = 1;
+        if (!z || this.f18510i == null) {
             addView(view, t0I);
         } else {
             view.setLayoutParams(t0I);
-            this.f17947E.add(view);
+            this.f18487E.add(view);
         }
     }
 
     public final void c() {
-        if (this.f17968h == null) {
+        if (this.f18509h == null) {
             AppCompatImageButton appCompatImageButton = new AppCompatImageButton(getContext(), null, R.attr.toolbarNavigationButtonStyle);
-            this.f17968h = appCompatImageButton;
-            appCompatImageButton.setImageDrawable(this.f17966f);
-            this.f17968h.setContentDescription(this.f17967g);
+            this.f18509h = appCompatImageButton;
+            appCompatImageButton.setImageDrawable(this.f18507f);
+            this.f18509h.setContentDescription(this.f18508g);
             T0 t0H = h();
-            t0H.f17583a = (this.f17972n & 112) | 8388611;
-            t0H.f17942b = 2;
-            this.f17968h.setLayoutParams(t0H);
-            this.f17968h.setOnClickListener(new ViewOnClickListenerC1083c(1, this));
+            t0H.f18123a = (this.f18513n & 112) | 8388611;
+            t0H.f18482b = 2;
+            this.f18509h.setLayoutParams(t0H);
+            this.f18509h.setOnClickListener(new ViewOnClickListenerC1115c(1, this));
         }
     }
 
@@ -326,58 +328,58 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     }
 
     public final void d() {
-        if (this.f17978t == null) {
+        if (this.f18519t == null) {
             B0 b4 = new B0();
-            b4.f17832a = 0;
-            b4.f17833b = 0;
-            b4.f17834c = Integer.MIN_VALUE;
-            b4.f17835d = Integer.MIN_VALUE;
-            b4.f17836e = 0;
-            b4.f17837f = 0;
-            b4.f17838g = false;
-            b4.f17839h = false;
-            this.f17978t = b4;
+            b4.f18372a = 0;
+            b4.f18373b = 0;
+            b4.f18374c = Integer.MIN_VALUE;
+            b4.f18375d = Integer.MIN_VALUE;
+            b4.f18376e = 0;
+            b4.f18377f = 0;
+            b4.f18378g = false;
+            b4.f18379h = false;
+            this.f18519t = b4;
         }
     }
 
     public final void e() {
         f();
-        ActionMenuView actionMenuView = this.f17961a;
-        if (actionMenuView.f17762p == null) {
-            p188n.l lVar = (p188n.l) actionMenuView.getMenu();
-            if (this.f17954M == null) {
-                this.f17954M = new S0(this);
+        ActionMenuView actionMenuView = this.f18502a;
+        if (actionMenuView.f18302p == null) {
+            p190n.l lVar = (p190n.l) actionMenuView.getMenu();
+            if (this.f18494M == null) {
+                this.f18494M = new S0(this);
             }
-            this.f17961a.setExpandedActionViewsExclusive(true);
-            lVar.b(this.f17954M, this.j);
+            this.f18502a.setExpandedActionViewsExclusive(true);
+            lVar.b(this.f18494M, this.j);
             y();
         }
     }
 
     public final void f() {
-        if (this.f17961a == null) {
+        if (this.f18502a == null) {
             ActionMenuView actionMenuView = new ActionMenuView(getContext(), null);
-            this.f17961a = actionMenuView;
+            this.f18502a = actionMenuView;
             actionMenuView.setPopupTheme(this.k);
-            this.f17961a.setOnMenuItemClickListener(this.J);
-            ActionMenuView actionMenuView2 = this.f17961a;
-            androidx.appcompat.app.K k = this.f17955N;
+            this.f18502a.setOnMenuItemClickListener(this.J);
+            ActionMenuView actionMenuView2 = this.f18502a;
+            androidx.appcompat.app.K k = this.f18495N;
             Q0 q2 = new Q0(this);
-            actionMenuView2.f17767u = k;
-            actionMenuView2.f17768v = q2;
+            actionMenuView2.f18307u = k;
+            actionMenuView2.f18308v = q2;
             T0 t0H = h();
-            t0H.f17583a = (this.f17972n & 112) | 8388613;
-            this.f17961a.setLayoutParams(t0H);
-            b(this.f17961a, false);
+            t0H.f18123a = (this.f18513n & 112) | 8388613;
+            this.f18502a.setLayoutParams(t0H);
+            b(this.f18502a, false);
         }
     }
 
     public final void g() {
-        if (this.f17964d == null) {
-            this.f17964d = new AppCompatImageButton(getContext(), null, R.attr.toolbarNavigationButtonStyle);
+        if (this.f18505d == null) {
+            this.f18505d = new AppCompatImageButton(getContext(), null, R.attr.toolbarNavigationButtonStyle);
             T0 t0H = h();
-            t0H.f17583a = (this.f17972n & 112) | 8388611;
-            this.f17964d.setLayoutParams(t0H);
+            t0H.f18123a = (this.f18513n & 112) | 8388611;
+            this.f18505d.setLayoutParams(t0H);
         }
     }
 
@@ -392,7 +394,7 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     }
 
     public CharSequence getCollapseContentDescription() {
-        AppCompatImageButton appCompatImageButton = this.f17968h;
+        AppCompatImageButton appCompatImageButton = this.f18509h;
         if (appCompatImageButton != null) {
             return appCompatImageButton.getContentDescription();
         }
@@ -400,7 +402,7 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     }
 
     public Drawable getCollapseIcon() {
-        AppCompatImageButton appCompatImageButton = this.f17968h;
+        AppCompatImageButton appCompatImageButton = this.f18509h;
         if (appCompatImageButton != null) {
             return appCompatImageButton.getDrawable();
         }
@@ -408,51 +410,51 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     }
 
     public int getContentInsetEnd() {
-        B0 b4 = this.f17978t;
+        B0 b4 = this.f18519t;
         if (b4 != null) {
-            return b4.f17838g ? b4.f17832a : b4.f17833b;
+            return b4.f18378g ? b4.f18372a : b4.f18373b;
         }
         return 0;
     }
 
     public int getContentInsetEndWithActions() {
-        int i10 = this.f17980v;
-        return i10 != Integer.MIN_VALUE ? i10 : getContentInsetEnd();
+        int i7 = this.f18521v;
+        return i7 != Integer.MIN_VALUE ? i7 : getContentInsetEnd();
     }
 
     public int getContentInsetLeft() {
-        B0 b4 = this.f17978t;
+        B0 b4 = this.f18519t;
         if (b4 != null) {
-            return b4.f17832a;
+            return b4.f18372a;
         }
         return 0;
     }
 
     public int getContentInsetRight() {
-        B0 b4 = this.f17978t;
+        B0 b4 = this.f18519t;
         if (b4 != null) {
-            return b4.f17833b;
+            return b4.f18373b;
         }
         return 0;
     }
 
     public int getContentInsetStart() {
-        B0 b4 = this.f17978t;
+        B0 b4 = this.f18519t;
         if (b4 != null) {
-            return b4.f17838g ? b4.f17833b : b4.f17832a;
+            return b4.f18378g ? b4.f18373b : b4.f18372a;
         }
         return 0;
     }
 
     public int getContentInsetStartWithNavigation() {
-        int i10 = this.f17979u;
-        return i10 != Integer.MIN_VALUE ? i10 : getContentInsetStart();
+        int i7 = this.f18520u;
+        return i7 != Integer.MIN_VALUE ? i7 : getContentInsetStart();
     }
 
     public int getCurrentContentInsetEnd() {
-        p188n.l lVar;
-        ActionMenuView actionMenuView = this.f17961a;
-        return (actionMenuView == null || (lVar = actionMenuView.f17762p) == null || !lVar.hasVisibleItems()) ? getContentInsetEnd() : Math.max(getContentInsetEnd(), Math.max(this.f17980v, 0));
+        p190n.l lVar;
+        ActionMenuView actionMenuView = this.f18502a;
+        return (actionMenuView == null || (lVar = actionMenuView.f18302p) == null || !lVar.hasVisibleItems()) ? getContentInsetEnd() : Math.max(getContentInsetEnd(), Math.max(this.f18521v, 0));
     }
 
     public int getCurrentContentInsetLeft() {
@@ -464,11 +466,11 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     }
 
     public int getCurrentContentInsetStart() {
-        return getNavigationIcon() != null ? Math.max(getContentInsetStart(), Math.max(this.f17979u, 0)) : getContentInsetStart();
+        return getNavigationIcon() != null ? Math.max(getContentInsetStart(), Math.max(this.f18520u, 0)) : getContentInsetStart();
     }
 
     public Drawable getLogo() {
-        AppCompatImageView appCompatImageView = this.f17965e;
+        AppCompatImageView appCompatImageView = this.f18506e;
         if (appCompatImageView != null) {
             return appCompatImageView.getDrawable();
         }
@@ -476,7 +478,7 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     }
 
     public CharSequence getLogoDescription() {
-        AppCompatImageView appCompatImageView = this.f17965e;
+        AppCompatImageView appCompatImageView = this.f18506e;
         if (appCompatImageView != null) {
             return appCompatImageView.getContentDescription();
         }
@@ -485,15 +487,15 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
 
     public Menu getMenu() {
         e();
-        return this.f17961a.getMenu();
+        return this.f18502a.getMenu();
     }
 
     public View getNavButtonView() {
-        return this.f17964d;
+        return this.f18505d;
     }
 
     public CharSequence getNavigationContentDescription() {
-        AppCompatImageButton appCompatImageButton = this.f17964d;
+        AppCompatImageButton appCompatImageButton = this.f18505d;
         if (appCompatImageButton != null) {
             return appCompatImageButton.getContentDescription();
         }
@@ -501,20 +503,20 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     }
 
     public Drawable getNavigationIcon() {
-        AppCompatImageButton appCompatImageButton = this.f17964d;
+        AppCompatImageButton appCompatImageButton = this.f18505d;
         if (appCompatImageButton != null) {
             return appCompatImageButton.getDrawable();
         }
         return null;
     }
 
-    public C1101l getOuterActionMenuPresenter() {
-        return this.f17953L;
+    public C1133l getOuterActionMenuPresenter() {
+        return this.f18493L;
     }
 
     public Drawable getOverflowIcon() {
         e();
-        return this.f17961a.getOverflowIcon();
+        return this.f18502a.getOverflowIcon();
     }
 
     public Context getPopupContext() {
@@ -526,101 +528,101 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     }
 
     public CharSequence getSubtitle() {
-        return this.f17983y;
+        return this.f18524y;
     }
 
     public final TextView getSubtitleTextView() {
-        return this.f17963c;
+        return this.f18504c;
     }
 
     public CharSequence getTitle() {
-        return this.f17982x;
+        return this.f18523x;
     }
 
     public int getTitleMarginBottom() {
-        return this.f17977s;
+        return this.f18518s;
     }
 
     public int getTitleMarginEnd() {
-        return this.f17975q;
+        return this.f18516q;
     }
 
     public int getTitleMarginStart() {
-        return this.f17974p;
+        return this.f18515p;
     }
 
     public int getTitleMarginTop() {
-        return this.f17976r;
+        return this.f18517r;
     }
 
     public final TextView getTitleTextView() {
-        return this.f17962b;
+        return this.f18503b;
     }
 
     public Y getWrapper() {
-        if (this.f17952K == null) {
-            this.f17952K = new Y0(this, true);
+        if (this.f18492K == null) {
+            this.f18492K = new Y0(this, true);
         }
-        return this.f17952K;
+        return this.f18492K;
     }
 
-    public final int j(View view, int i10) {
+    public final int j(View view, int i7) {
         T0 t1 = (T0) view.getLayoutParams();
         int measuredHeight = view.getMeasuredHeight();
-        int i11 = i10 > 0 ? (measuredHeight - i10) / 2 : 0;
-        int i12 = t1.f17583a & 112;
-        if (i12 != 16 && i12 != 48 && i12 != 80) {
-            i12 = this.f17981w & 112;
+        int i10 = i7 > 0 ? (measuredHeight - i7) / 2 : 0;
+        int i11 = t1.f18123a & 112;
+        if (i11 != 16 && i11 != 48 && i11 != 80) {
+            i11 = this.f18522w & 112;
         }
-        if (i12 == 48) {
-            return getPaddingTop() - i11;
+        if (i11 == 48) {
+            return getPaddingTop() - i10;
         }
-        if (i12 == 80) {
-            return (((getHeight() - getPaddingBottom()) - measuredHeight) - ((ViewGroup.MarginLayoutParams) t1).bottomMargin) - i11;
+        if (i11 == 80) {
+            return (((getHeight() - getPaddingBottom()) - measuredHeight) - ((ViewGroup.MarginLayoutParams) t1).bottomMargin) - i10;
         }
         int paddingTop = getPaddingTop();
         int paddingBottom = getPaddingBottom();
         int height = getHeight();
         int iMax = (((height - paddingTop) - paddingBottom) - measuredHeight) / 2;
-        int i13 = ((ViewGroup.MarginLayoutParams) t1).topMargin;
-        if (iMax < i13) {
-            iMax = i13;
+        int i12 = ((ViewGroup.MarginLayoutParams) t1).topMargin;
+        if (iMax < i12) {
+            iMax = i12;
         } else {
-            int i14 = (((height - paddingBottom) - measuredHeight) - iMax) - paddingTop;
-            int i15 = ((ViewGroup.MarginLayoutParams) t1).bottomMargin;
-            if (i14 < i15) {
-                iMax = Math.max(0, iMax - (i15 - i14));
+            int i13 = (((height - paddingBottom) - measuredHeight) - iMax) - paddingTop;
+            int i14 = ((ViewGroup.MarginLayoutParams) t1).bottomMargin;
+            if (i13 < i14) {
+                iMax = Math.max(0, iMax - (i14 - i13));
             }
         }
         return paddingTop + iMax;
     }
 
-    @Override // p306v2.InterfaceC2666m
-    public final void l(androidx.fragment.app.S s10) {
-        U3.m mVar = this.f17949G;
-        ((CopyOnWriteArrayList) mVar.f13273c).add(s10);
-        ((Runnable) mVar.f13272b).run();
+    @Override // p305v2.InterfaceC2638l
+    public final void k(androidx.fragment.app.S s10) {
+        U3.m mVar = this.f18489G;
+        ((CopyOnWriteArrayList) mVar.f13761c).add(s10);
+        ((Runnable) mVar.f13760b).run();
     }
 
-    public void n(int i10) {
-        getMenuInflater().inflate(i10, getMenu());
+    public void n(int i7) {
+        getMenuInflater().inflate(i7, getMenu());
     }
 
     public final void o() {
-        Iterator it = this.f17950H.iterator();
+        Iterator it = this.f18490H.iterator();
         while (it.hasNext()) {
             getMenu().removeItem(((MenuItem) it.next()).getItemId());
         }
         Menu menu = getMenu();
         ArrayList<MenuItem> currentMenuItems = getCurrentMenuItems();
         MenuInflater menuInflater = getMenuInflater();
-        Iterator it2 = ((CopyOnWriteArrayList) this.f17949G.f13273c).iterator();
+        Iterator it2 = ((CopyOnWriteArrayList) this.f18489G.f13761c).iterator();
         while (it2.hasNext()) {
-            ((androidx.fragment.app.S) it2.next()).f19000a.k(menu, menuInflater);
+            ((androidx.fragment.app.S) it2.next()).f19540a.k(menu, menuInflater);
         }
         ArrayList<MenuItem> currentMenuItems2 = getCurrentMenuItems();
         currentMenuItems2.removeAll(currentMenuItems);
-        this.f17950H = currentMenuItems2;
+        this.f18490H = currentMenuItems2;
     }
 
     @Override // android.view.ViewGroup, android.view.View
@@ -632,7 +634,7 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     @Override // android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        removeCallbacks(this.f17960T);
+        removeCallbacks(this.f18501T);
         y();
     }
 
@@ -640,18 +642,18 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     public final boolean onHoverEvent(MotionEvent motionEvent) {
         int actionMasked = motionEvent.getActionMasked();
         if (actionMasked == 9) {
-            this.f17945C = false;
+            this.f18485C = false;
         }
-        if (!this.f17945C) {
+        if (!this.f18485C) {
             boolean zOnHoverEvent = super.onHoverEvent(motionEvent);
             if (actionMasked == 9 && !zOnHoverEvent) {
-                this.f17945C = true;
+                this.f18485C = true;
             }
         }
         if (actionMasked != 10 && actionMasked != 3) {
             return true;
         }
-        this.f17945C = false;
+        this.f18485C = false;
         return true;
     }
 
@@ -709,7 +711,7 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     /* JADX WARN: Code duplicated, block: B:97:0x0258  */
     /* JADX WARN: Code duplicated, block: B:98:0x027a  */
     @Override // android.view.ViewGroup, android.view.View
-    public void onLayout(boolean z, int i10, int i11, int i12, int i13) {
+    public void onLayout(boolean z, int i7, int i10, int i11, int i12) {
         int iR;
         int iS;
         int iMax;
@@ -721,36 +723,36 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
         AppCompatTextView appCompatTextView2;
         T0 t1;
         T0 t10;
-        int i14;
+        int i13;
         boolean z2;
+        int i14;
         int i15;
-        int i16;
         int paddingTop;
+        int i16;
         int i17;
         int i18;
         int i19;
         int i20;
         int i21;
-        int i22;
         int iMax2;
+        int i22;
         int i23;
         int i24;
         int i25;
-        int i26;
         ArrayList arrayList;
         int size;
         int iR2;
-        int i27;
+        int i26;
         int size2;
+        int i27;
         int i28;
-        int i29;
         int size3;
+        int i29;
         int i30;
-        int i31;
         int measuredWidth;
+        int i31;
         int i32;
         int i33;
-        int i34;
         int size4;
         boolean z10 = getLayoutDirection() == 1;
         int width = getWidth();
@@ -759,522 +761,522 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
         int paddingRight = getPaddingRight();
         int paddingTop2 = getPaddingTop();
         int paddingBottom = getPaddingBottom();
-        int i35 = width - paddingRight;
-        int[] iArr = this.f17948F;
+        int i34 = width - paddingRight;
+        int[] iArr = this.f18488F;
         iArr[1] = 0;
         iArr[0] = 0;
-        WeakHashMap weakHashMap = p306v2.Q.f47586a;
+        WeakHashMap weakHashMap = p305v2.O.f47660a;
         int minimumHeight = getMinimumHeight();
-        int iMin2 = minimumHeight >= 0 ? Math.min(minimumHeight, i13 - i11) : 0;
-        if (w(this.f17964d)) {
+        int iMin2 = minimumHeight >= 0 ? Math.min(minimumHeight, i12 - i10) : 0;
+        if (w(this.f18505d)) {
             if (z10) {
-                iS = s(this.f17964d, i35, iMin2, iArr);
+                iS = s(this.f18505d, i34, iMin2, iArr);
                 iR = paddingLeft;
             } else {
-                iR = r(this.f17964d, paddingLeft, iMin2, iArr);
+                iR = r(this.f18505d, paddingLeft, iMin2, iArr);
             }
-            if (w(this.f17968h)) {
+            if (w(this.f18509h)) {
                 if (z10) {
-                    iS = s(this.f17968h, iS, iMin2, iArr);
+                    iS = s(this.f18509h, iS, iMin2, iArr);
                 } else {
-                    iR = r(this.f17968h, iR, iMin2, iArr);
+                    iR = r(this.f18509h, iR, iMin2, iArr);
                 }
             }
-            if (w(this.f17961a)) {
+            if (w(this.f18502a)) {
                 if (z10) {
-                    iR = r(this.f17961a, iR, iMin2, iArr);
+                    iR = r(this.f18502a, iR, iMin2, iArr);
                 } else {
-                    iS = s(this.f17961a, iS, iMin2, iArr);
+                    iS = s(this.f18502a, iS, iMin2, iArr);
                 }
             }
             int currentContentInsetLeft = getCurrentContentInsetLeft();
             int currentContentInsetRight = getCurrentContentInsetRight();
             iArr[0] = Math.max(0, currentContentInsetLeft - iR);
-            iArr[1] = Math.max(0, currentContentInsetRight - (i35 - iS));
+            iArr[1] = Math.max(0, currentContentInsetRight - (i34 - iS));
             iMax = Math.max(iR, currentContentInsetLeft);
-            iMin = Math.min(iS, i35 - currentContentInsetRight);
-            if (w(this.f17969i)) {
+            iMin = Math.min(iS, i34 - currentContentInsetRight);
+            if (w(this.f18510i)) {
                 if (z10) {
-                    iMin = s(this.f17969i, iMin, iMin2, iArr);
+                    iMin = s(this.f18510i, iMin, iMin2, iArr);
                 } else {
-                    iMax = r(this.f17969i, iMax, iMin2, iArr);
+                    iMax = r(this.f18510i, iMax, iMin2, iArr);
                 }
             }
-            if (w(this.f17965e)) {
+            if (w(this.f18506e)) {
                 if (z10) {
-                    iMin = s(this.f17965e, iMin, iMin2, iArr);
+                    iMin = s(this.f18506e, iMin, iMin2, iArr);
                 } else {
-                    iMax = r(this.f17965e, iMax, iMin2, iArr);
+                    iMax = r(this.f18506e, iMax, iMin2, iArr);
                 }
             }
-            zW = w(this.f17962b);
-            zW2 = w(this.f17963c);
+            zW = w(this.f18503b);
+            zW2 = w(this.f18504c);
             if (zW) {
-                T0 t11 = (T0) this.f17962b.getLayoutParams();
-                measuredHeight = this.f17962b.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) t11).topMargin + ((ViewGroup.MarginLayoutParams) t11).bottomMargin;
+                T0 t11 = (T0) this.f18503b.getLayoutParams();
+                measuredHeight = this.f18503b.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) t11).topMargin + ((ViewGroup.MarginLayoutParams) t11).bottomMargin;
             } else {
                 measuredHeight = 0;
             }
             if (zW2) {
-                T0 t12 = (T0) this.f17963c.getLayoutParams();
-                measuredHeight = this.f17963c.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) t12).topMargin + ((ViewGroup.MarginLayoutParams) t12).bottomMargin + measuredHeight;
+                T0 t12 = (T0) this.f18504c.getLayoutParams();
+                measuredHeight = this.f18504c.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) t12).topMargin + ((ViewGroup.MarginLayoutParams) t12).bottomMargin + measuredHeight;
             }
             if (zW || zW2) {
                 if (zW) {
-                    appCompatTextView = this.f17962b;
+                    appCompatTextView = this.f18503b;
                 } else {
-                    appCompatTextView = this.f17963c;
+                    appCompatTextView = this.f18504c;
                 }
                 if (zW2) {
-                    appCompatTextView2 = this.f17963c;
+                    appCompatTextView2 = this.f18504c;
                 } else {
-                    appCompatTextView2 = this.f17962b;
+                    appCompatTextView2 = this.f18503b;
                 }
                 t1 = (T0) appCompatTextView.getLayoutParams();
                 t10 = (T0) appCompatTextView2.getLayoutParams();
-                i14 = measuredHeight;
-                z2 = (!zW && this.f17962b.getMeasuredWidth() > 0) || (zW2 && this.f17963c.getMeasuredWidth() > 0);
-                i15 = this.f17981w & 112;
-                i16 = iMax;
-                if (i15 == 48) {
-                    paddingTop = getPaddingTop() + ((ViewGroup.MarginLayoutParams) t1).topMargin + this.f17976r;
-                } else if (i15 != 80) {
-                    iMax2 = (((height - paddingTop2) - paddingBottom) - i14) / 2;
-                    i23 = ((ViewGroup.MarginLayoutParams) t1).topMargin + this.f17976r;
-                    if (iMax2 < i23) {
-                        iMax2 = i23;
+                i13 = measuredHeight;
+                z2 = (!zW && this.f18503b.getMeasuredWidth() > 0) || (zW2 && this.f18504c.getMeasuredWidth() > 0);
+                i14 = this.f18522w & 112;
+                i15 = iMax;
+                if (i14 == 48) {
+                    paddingTop = getPaddingTop() + ((ViewGroup.MarginLayoutParams) t1).topMargin + this.f18517r;
+                } else if (i14 != 80) {
+                    iMax2 = (((height - paddingTop2) - paddingBottom) - i13) / 2;
+                    i22 = ((ViewGroup.MarginLayoutParams) t1).topMargin + this.f18517r;
+                    if (iMax2 < i22) {
+                        iMax2 = i22;
                     } else {
-                        i24 = (((height - paddingBottom) - i14) - iMax2) - paddingTop2;
-                        i25 = ((ViewGroup.MarginLayoutParams) t1).bottomMargin;
-                        i26 = this.f17977s;
-                        if (i24 < i25 + i26) {
-                            iMax2 = Math.max(0, iMax2 - ((((ViewGroup.MarginLayoutParams) t10).bottomMargin + i26) - i24));
+                        i23 = (((height - paddingBottom) - i13) - iMax2) - paddingTop2;
+                        i24 = ((ViewGroup.MarginLayoutParams) t1).bottomMargin;
+                        i25 = this.f18518s;
+                        if (i23 < i24 + i25) {
+                            iMax2 = Math.max(0, iMax2 - ((((ViewGroup.MarginLayoutParams) t10).bottomMargin + i25) - i23));
                         }
                     }
                     paddingTop = paddingTop2 + iMax2;
                 } else {
-                    paddingTop = (((height - paddingBottom) - ((ViewGroup.MarginLayoutParams) t10).bottomMargin) - this.f17977s) - i14;
+                    paddingTop = (((height - paddingBottom) - ((ViewGroup.MarginLayoutParams) t10).bottomMargin) - this.f18518s) - i13;
                 }
                 if (z10) {
                     if (z2) {
-                        i20 = this.f17974p;
+                        i19 = this.f18515p;
                     } else {
-                        i20 = 0;
+                        i19 = 0;
                     }
-                    int i36 = i20 - iArr[1];
-                    iMin -= Math.max(0, i36);
-                    iArr[1] = Math.max(0, -i36);
+                    int i35 = i19 - iArr[1];
+                    iMin -= Math.max(0, i35);
+                    iArr[1] = Math.max(0, -i35);
                     if (zW) {
-                        T0 t13 = (T0) this.f17962b.getLayoutParams();
-                        int measuredWidth2 = iMin - this.f17962b.getMeasuredWidth();
-                        int measuredHeight2 = this.f17962b.getMeasuredHeight() + paddingTop;
-                        this.f17962b.layout(measuredWidth2, paddingTop, iMin, measuredHeight2);
-                        i21 = measuredWidth2 - this.f17975q;
+                        T0 t13 = (T0) this.f18503b.getLayoutParams();
+                        int measuredWidth2 = iMin - this.f18503b.getMeasuredWidth();
+                        int measuredHeight2 = this.f18503b.getMeasuredHeight() + paddingTop;
+                        this.f18503b.layout(measuredWidth2, paddingTop, iMin, measuredHeight2);
+                        i20 = measuredWidth2 - this.f18516q;
                         paddingTop = measuredHeight2 + ((ViewGroup.MarginLayoutParams) t13).bottomMargin;
+                    } else {
+                        i20 = iMin;
+                    }
+                    if (zW2) {
+                        int i36 = paddingTop + ((ViewGroup.MarginLayoutParams) ((T0) this.f18504c.getLayoutParams())).topMargin;
+                        this.f18504c.layout(iMin - this.f18504c.getMeasuredWidth(), i36, iMin, this.f18504c.getMeasuredHeight() + i36);
+                        i21 = iMin - this.f18516q;
                     } else {
                         i21 = iMin;
                     }
-                    if (zW2) {
-                        int i37 = paddingTop + ((ViewGroup.MarginLayoutParams) ((T0) this.f17963c.getLayoutParams())).topMargin;
-                        this.f17963c.layout(iMin - this.f17963c.getMeasuredWidth(), i37, iMin, this.f17963c.getMeasuredHeight() + i37);
-                        i22 = iMin - this.f17975q;
-                    } else {
-                        i22 = iMin;
-                    }
                     if (z2) {
-                        iMin = Math.min(i21, i22);
+                        iMin = Math.min(i20, i21);
                     }
-                    iMax = i16;
+                    iMax = i15;
                 } else {
                     if (z2) {
-                        i17 = this.f17974p;
+                        i16 = this.f18515p;
                     } else {
-                        i17 = 0;
+                        i16 = 0;
                     }
-                    int i38 = i17 - iArr[0];
-                    iMax = Math.max(0, i38) + i16;
-                    iArr[0] = Math.max(0, -i38);
+                    int i37 = i16 - iArr[0];
+                    iMax = Math.max(0, i37) + i15;
+                    iArr[0] = Math.max(0, -i37);
                     if (zW) {
-                        T0 t14 = (T0) this.f17962b.getLayoutParams();
-                        int measuredWidth3 = this.f17962b.getMeasuredWidth() + iMax;
-                        int measuredHeight3 = this.f17962b.getMeasuredHeight() + paddingTop;
-                        this.f17962b.layout(iMax, paddingTop, measuredWidth3, measuredHeight3);
-                        i18 = measuredWidth3 + this.f17975q;
+                        T0 t14 = (T0) this.f18503b.getLayoutParams();
+                        int measuredWidth3 = this.f18503b.getMeasuredWidth() + iMax;
+                        int measuredHeight3 = this.f18503b.getMeasuredHeight() + paddingTop;
+                        this.f18503b.layout(iMax, paddingTop, measuredWidth3, measuredHeight3);
+                        i17 = measuredWidth3 + this.f18516q;
                         paddingTop = measuredHeight3 + ((ViewGroup.MarginLayoutParams) t14).bottomMargin;
+                    } else {
+                        i17 = iMax;
+                    }
+                    if (zW2) {
+                        int i38 = paddingTop + ((ViewGroup.MarginLayoutParams) ((T0) this.f18504c.getLayoutParams())).topMargin;
+                        int measuredWidth4 = this.f18504c.getMeasuredWidth() + iMax;
+                        this.f18504c.layout(iMax, i38, measuredWidth4, this.f18504c.getMeasuredHeight() + i38);
+                        i18 = measuredWidth4 + this.f18516q;
                     } else {
                         i18 = iMax;
                     }
-                    if (zW2) {
-                        int i39 = paddingTop + ((ViewGroup.MarginLayoutParams) ((T0) this.f17963c.getLayoutParams())).topMargin;
-                        int measuredWidth4 = this.f17963c.getMeasuredWidth() + iMax;
-                        this.f17963c.layout(iMax, i39, measuredWidth4, this.f17963c.getMeasuredHeight() + i39);
-                        i19 = measuredWidth4 + this.f17975q;
-                    } else {
-                        i19 = iMax;
-                    }
                     if (z2) {
-                        iMax = Math.max(i18, i19);
+                        iMax = Math.max(i17, i18);
                     }
                 }
             }
-            arrayList = this.f17946D;
+            arrayList = this.f18486D;
             a(3, arrayList);
             size = arrayList.size();
             iR2 = iMax;
-            for (i27 = 0; i27 < size; i27++) {
-                iR2 = r((View) arrayList.get(i27), iR2, iMin2, iArr);
+            for (i26 = 0; i26 < size; i26++) {
+                iR2 = r((View) arrayList.get(i26), iR2, iMin2, iArr);
             }
             a(5, arrayList);
             size2 = arrayList.size();
-            for (i28 = 0; i28 < size2; i28++) {
-                iMin = s((View) arrayList.get(i28), iMin, iMin2, iArr);
+            for (i27 = 0; i27 < size2; i27++) {
+                iMin = s((View) arrayList.get(i27), iMin, iMin2, iArr);
             }
             a(1, arrayList);
-            int i40 = iArr[0];
-            i29 = iArr[1];
+            int i39 = iArr[0];
+            i28 = iArr[1];
             size3 = arrayList.size();
-            i30 = i40;
-            i31 = 0;
+            i29 = i39;
+            i30 = 0;
             measuredWidth = 0;
-            while (i31 < size3) {
-                View view = (View) arrayList.get(i31);
+            while (i30 < size3) {
+                View view = (View) arrayList.get(i30);
                 T0 t15 = (T0) view.getLayoutParams();
-                int i41 = i29;
-                int i42 = ((ViewGroup.MarginLayoutParams) t15).leftMargin - i30;
-                int i43 = ((ViewGroup.MarginLayoutParams) t15).rightMargin - i41;
-                int iMax3 = Math.max(0, i42);
-                int iMax4 = Math.max(0, i43);
-                int iMax5 = Math.max(0, -i42);
-                int iMax6 = Math.max(0, -i43);
+                int i40 = i28;
+                int i41 = ((ViewGroup.MarginLayoutParams) t15).leftMargin - i29;
+                int i42 = ((ViewGroup.MarginLayoutParams) t15).rightMargin - i40;
+                int iMax3 = Math.max(0, i41);
+                int iMax4 = Math.max(0, i42);
+                int iMax5 = Math.max(0, -i41);
+                int iMax6 = Math.max(0, -i42);
                 measuredWidth += view.getMeasuredWidth() + iMax3 + iMax4;
-                i31++;
-                i30 = iMax5;
-                i29 = iMax6;
+                i30++;
+                i29 = iMax5;
+                i28 = iMax6;
             }
-            i33 = ((((width - paddingLeft) - paddingRight) / 2) + paddingLeft) - (measuredWidth / 2);
-            i34 = measuredWidth + i33;
-            if (i33 >= iR2) {
-                if (i34 > iMin) {
-                    iR2 = i33 - (i34 - iMin);
+            i32 = ((((width - paddingLeft) - paddingRight) / 2) + paddingLeft) - (measuredWidth / 2);
+            i33 = measuredWidth + i32;
+            if (i32 >= iR2) {
+                if (i33 > iMin) {
+                    iR2 = i32 - (i33 - iMin);
                 } else {
-                    iR2 = i33;
+                    iR2 = i32;
                 }
             }
             size4 = arrayList.size();
-            for (i32 = 0; i32 < size4; i32++) {
-                iR2 = r((View) arrayList.get(i32), iR2, iMin2, iArr);
+            for (i31 = 0; i31 < size4; i31++) {
+                iR2 = r((View) arrayList.get(i31), iR2, iMin2, iArr);
             }
             arrayList.clear();
         }
         iR = paddingLeft;
-        iS = i35;
-        if (w(this.f17968h)) {
+        iS = i34;
+        if (w(this.f18509h)) {
             if (z10) {
-                iS = s(this.f17968h, iS, iMin2, iArr);
+                iS = s(this.f18509h, iS, iMin2, iArr);
             } else {
-                iR = r(this.f17968h, iR, iMin2, iArr);
+                iR = r(this.f18509h, iR, iMin2, iArr);
             }
         }
-        if (w(this.f17961a)) {
+        if (w(this.f18502a)) {
             if (z10) {
-                iR = r(this.f17961a, iR, iMin2, iArr);
+                iR = r(this.f18502a, iR, iMin2, iArr);
             } else {
-                iS = s(this.f17961a, iS, iMin2, iArr);
+                iS = s(this.f18502a, iS, iMin2, iArr);
             }
         }
         int currentContentInsetLeft2 = getCurrentContentInsetLeft();
         int currentContentInsetRight2 = getCurrentContentInsetRight();
         iArr[0] = Math.max(0, currentContentInsetLeft2 - iR);
-        iArr[1] = Math.max(0, currentContentInsetRight2 - (i35 - iS));
+        iArr[1] = Math.max(0, currentContentInsetRight2 - (i34 - iS));
         iMax = Math.max(iR, currentContentInsetLeft2);
-        iMin = Math.min(iS, i35 - currentContentInsetRight2);
-        if (w(this.f17969i)) {
+        iMin = Math.min(iS, i34 - currentContentInsetRight2);
+        if (w(this.f18510i)) {
             if (z10) {
-                iMin = s(this.f17969i, iMin, iMin2, iArr);
+                iMin = s(this.f18510i, iMin, iMin2, iArr);
             } else {
-                iMax = r(this.f17969i, iMax, iMin2, iArr);
+                iMax = r(this.f18510i, iMax, iMin2, iArr);
             }
         }
-        if (w(this.f17965e)) {
+        if (w(this.f18506e)) {
             if (z10) {
-                iMin = s(this.f17965e, iMin, iMin2, iArr);
+                iMin = s(this.f18506e, iMin, iMin2, iArr);
             } else {
-                iMax = r(this.f17965e, iMax, iMin2, iArr);
+                iMax = r(this.f18506e, iMax, iMin2, iArr);
             }
         }
-        zW = w(this.f17962b);
-        zW2 = w(this.f17963c);
+        zW = w(this.f18503b);
+        zW2 = w(this.f18504c);
         if (zW) {
-            T0 t16 = (T0) this.f17962b.getLayoutParams();
-            measuredHeight = this.f17962b.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) t16).topMargin + ((ViewGroup.MarginLayoutParams) t16).bottomMargin;
+            T0 t16 = (T0) this.f18503b.getLayoutParams();
+            measuredHeight = this.f18503b.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) t16).topMargin + ((ViewGroup.MarginLayoutParams) t16).bottomMargin;
         } else {
             measuredHeight = 0;
         }
         if (zW2) {
-            T0 t17 = (T0) this.f17963c.getLayoutParams();
-            measuredHeight = this.f17963c.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) t17).topMargin + ((ViewGroup.MarginLayoutParams) t17).bottomMargin + measuredHeight;
+            T0 t17 = (T0) this.f18504c.getLayoutParams();
+            measuredHeight = this.f18504c.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) t17).topMargin + ((ViewGroup.MarginLayoutParams) t17).bottomMargin + measuredHeight;
         }
         if (zW) {
             if (zW) {
-                appCompatTextView = this.f17962b;
+                appCompatTextView = this.f18503b;
             } else {
-                appCompatTextView = this.f17963c;
+                appCompatTextView = this.f18504c;
             }
             if (zW2) {
-                appCompatTextView2 = this.f17963c;
+                appCompatTextView2 = this.f18504c;
             } else {
-                appCompatTextView2 = this.f17962b;
+                appCompatTextView2 = this.f18503b;
             }
             t1 = (T0) appCompatTextView.getLayoutParams();
             t10 = (T0) appCompatTextView2.getLayoutParams();
-            i14 = measuredHeight;
+            i13 = measuredHeight;
             if (zW) {
             }
-            i15 = this.f17981w & 112;
-            i16 = iMax;
-            if (i15 == 48) {
-                paddingTop = getPaddingTop() + ((ViewGroup.MarginLayoutParams) t1).topMargin + this.f17976r;
-            } else if (i15 != 80) {
-                iMax2 = (((height - paddingTop2) - paddingBottom) - i14) / 2;
-                i23 = ((ViewGroup.MarginLayoutParams) t1).topMargin + this.f17976r;
-                if (iMax2 < i23) {
-                    iMax2 = i23;
+            i14 = this.f18522w & 112;
+            i15 = iMax;
+            if (i14 == 48) {
+                paddingTop = getPaddingTop() + ((ViewGroup.MarginLayoutParams) t1).topMargin + this.f18517r;
+            } else if (i14 != 80) {
+                iMax2 = (((height - paddingTop2) - paddingBottom) - i13) / 2;
+                i22 = ((ViewGroup.MarginLayoutParams) t1).topMargin + this.f18517r;
+                if (iMax2 < i22) {
+                    iMax2 = i22;
                 } else {
-                    i24 = (((height - paddingBottom) - i14) - iMax2) - paddingTop2;
-                    i25 = ((ViewGroup.MarginLayoutParams) t1).bottomMargin;
-                    i26 = this.f17977s;
-                    if (i24 < i25 + i26) {
-                        iMax2 = Math.max(0, iMax2 - ((((ViewGroup.MarginLayoutParams) t10).bottomMargin + i26) - i24));
+                    i23 = (((height - paddingBottom) - i13) - iMax2) - paddingTop2;
+                    i24 = ((ViewGroup.MarginLayoutParams) t1).bottomMargin;
+                    i25 = this.f18518s;
+                    if (i23 < i24 + i25) {
+                        iMax2 = Math.max(0, iMax2 - ((((ViewGroup.MarginLayoutParams) t10).bottomMargin + i25) - i23));
                     }
                 }
                 paddingTop = paddingTop2 + iMax2;
             } else {
-                paddingTop = (((height - paddingBottom) - ((ViewGroup.MarginLayoutParams) t10).bottomMargin) - this.f17977s) - i14;
+                paddingTop = (((height - paddingBottom) - ((ViewGroup.MarginLayoutParams) t10).bottomMargin) - this.f18518s) - i13;
             }
             if (z10) {
                 if (z2) {
-                    i20 = this.f17974p;
+                    i19 = this.f18515p;
                 } else {
-                    i20 = 0;
+                    i19 = 0;
                 }
-                int i310 = i20 - iArr[1];
+                int i310 = i19 - iArr[1];
                 iMin -= Math.max(0, i310);
                 iArr[1] = Math.max(0, -i310);
                 if (zW) {
-                    T0 t18 = (T0) this.f17962b.getLayoutParams();
-                    int measuredWidth5 = iMin - this.f17962b.getMeasuredWidth();
-                    int measuredHeight4 = this.f17962b.getMeasuredHeight() + paddingTop;
-                    this.f17962b.layout(measuredWidth5, paddingTop, iMin, measuredHeight4);
-                    i21 = measuredWidth5 - this.f17975q;
+                    T0 t18 = (T0) this.f18503b.getLayoutParams();
+                    int measuredWidth5 = iMin - this.f18503b.getMeasuredWidth();
+                    int measuredHeight4 = this.f18503b.getMeasuredHeight() + paddingTop;
+                    this.f18503b.layout(measuredWidth5, paddingTop, iMin, measuredHeight4);
+                    i20 = measuredWidth5 - this.f18516q;
                     paddingTop = measuredHeight4 + ((ViewGroup.MarginLayoutParams) t18).bottomMargin;
+                } else {
+                    i20 = iMin;
+                }
+                if (zW2) {
+                    int i311 = paddingTop + ((ViewGroup.MarginLayoutParams) ((T0) this.f18504c.getLayoutParams())).topMargin;
+                    this.f18504c.layout(iMin - this.f18504c.getMeasuredWidth(), i311, iMin, this.f18504c.getMeasuredHeight() + i311);
+                    i21 = iMin - this.f18516q;
                 } else {
                     i21 = iMin;
                 }
-                if (zW2) {
-                    int i311 = paddingTop + ((ViewGroup.MarginLayoutParams) ((T0) this.f17963c.getLayoutParams())).topMargin;
-                    this.f17963c.layout(iMin - this.f17963c.getMeasuredWidth(), i311, iMin, this.f17963c.getMeasuredHeight() + i311);
-                    i22 = iMin - this.f17975q;
-                } else {
-                    i22 = iMin;
-                }
                 if (z2) {
-                    iMin = Math.min(i21, i22);
+                    iMin = Math.min(i20, i21);
                 }
-                iMax = i16;
+                iMax = i15;
             } else {
                 if (z2) {
-                    i17 = this.f17974p;
+                    i16 = this.f18515p;
                 } else {
-                    i17 = 0;
+                    i16 = 0;
                 }
-                int i312 = i17 - iArr[0];
-                iMax = Math.max(0, i312) + i16;
+                int i312 = i16 - iArr[0];
+                iMax = Math.max(0, i312) + i15;
                 iArr[0] = Math.max(0, -i312);
                 if (zW) {
-                    T0 t19 = (T0) this.f17962b.getLayoutParams();
-                    int measuredWidth6 = this.f17962b.getMeasuredWidth() + iMax;
-                    int measuredHeight5 = this.f17962b.getMeasuredHeight() + paddingTop;
-                    this.f17962b.layout(iMax, paddingTop, measuredWidth6, measuredHeight5);
-                    i18 = measuredWidth6 + this.f17975q;
+                    T0 t19 = (T0) this.f18503b.getLayoutParams();
+                    int measuredWidth6 = this.f18503b.getMeasuredWidth() + iMax;
+                    int measuredHeight5 = this.f18503b.getMeasuredHeight() + paddingTop;
+                    this.f18503b.layout(iMax, paddingTop, measuredWidth6, measuredHeight5);
+                    i17 = measuredWidth6 + this.f18516q;
                     paddingTop = measuredHeight5 + ((ViewGroup.MarginLayoutParams) t19).bottomMargin;
+                } else {
+                    i17 = iMax;
+                }
+                if (zW2) {
+                    int i313 = paddingTop + ((ViewGroup.MarginLayoutParams) ((T0) this.f18504c.getLayoutParams())).topMargin;
+                    int measuredWidth7 = this.f18504c.getMeasuredWidth() + iMax;
+                    this.f18504c.layout(iMax, i313, measuredWidth7, this.f18504c.getMeasuredHeight() + i313);
+                    i18 = measuredWidth7 + this.f18516q;
                 } else {
                     i18 = iMax;
                 }
-                if (zW2) {
-                    int i313 = paddingTop + ((ViewGroup.MarginLayoutParams) ((T0) this.f17963c.getLayoutParams())).topMargin;
-                    int measuredWidth7 = this.f17963c.getMeasuredWidth() + iMax;
-                    this.f17963c.layout(iMax, i313, measuredWidth7, this.f17963c.getMeasuredHeight() + i313);
-                    i19 = measuredWidth7 + this.f17975q;
-                } else {
-                    i19 = iMax;
-                }
                 if (z2) {
-                    iMax = Math.max(i18, i19);
+                    iMax = Math.max(i17, i18);
                 }
             }
         } else {
             if (zW) {
-                appCompatTextView = this.f17962b;
+                appCompatTextView = this.f18503b;
             } else {
-                appCompatTextView = this.f17963c;
+                appCompatTextView = this.f18504c;
             }
             if (zW2) {
-                appCompatTextView2 = this.f17963c;
+                appCompatTextView2 = this.f18504c;
             } else {
-                appCompatTextView2 = this.f17962b;
+                appCompatTextView2 = this.f18503b;
             }
             t1 = (T0) appCompatTextView.getLayoutParams();
             t10 = (T0) appCompatTextView2.getLayoutParams();
-            i14 = measuredHeight;
+            i13 = measuredHeight;
             if (zW) {
             }
-            i15 = this.f17981w & 112;
-            i16 = iMax;
-            if (i15 == 48) {
-                paddingTop = getPaddingTop() + ((ViewGroup.MarginLayoutParams) t1).topMargin + this.f17976r;
-            } else if (i15 != 80) {
-                iMax2 = (((height - paddingTop2) - paddingBottom) - i14) / 2;
-                i23 = ((ViewGroup.MarginLayoutParams) t1).topMargin + this.f17976r;
-                if (iMax2 < i23) {
-                    iMax2 = i23;
+            i14 = this.f18522w & 112;
+            i15 = iMax;
+            if (i14 == 48) {
+                paddingTop = getPaddingTop() + ((ViewGroup.MarginLayoutParams) t1).topMargin + this.f18517r;
+            } else if (i14 != 80) {
+                iMax2 = (((height - paddingTop2) - paddingBottom) - i13) / 2;
+                i22 = ((ViewGroup.MarginLayoutParams) t1).topMargin + this.f18517r;
+                if (iMax2 < i22) {
+                    iMax2 = i22;
                 } else {
-                    i24 = (((height - paddingBottom) - i14) - iMax2) - paddingTop2;
-                    i25 = ((ViewGroup.MarginLayoutParams) t1).bottomMargin;
-                    i26 = this.f17977s;
-                    if (i24 < i25 + i26) {
-                        iMax2 = Math.max(0, iMax2 - ((((ViewGroup.MarginLayoutParams) t10).bottomMargin + i26) - i24));
+                    i23 = (((height - paddingBottom) - i13) - iMax2) - paddingTop2;
+                    i24 = ((ViewGroup.MarginLayoutParams) t1).bottomMargin;
+                    i25 = this.f18518s;
+                    if (i23 < i24 + i25) {
+                        iMax2 = Math.max(0, iMax2 - ((((ViewGroup.MarginLayoutParams) t10).bottomMargin + i25) - i23));
                     }
                 }
                 paddingTop = paddingTop2 + iMax2;
             } else {
-                paddingTop = (((height - paddingBottom) - ((ViewGroup.MarginLayoutParams) t10).bottomMargin) - this.f17977s) - i14;
+                paddingTop = (((height - paddingBottom) - ((ViewGroup.MarginLayoutParams) t10).bottomMargin) - this.f18518s) - i13;
             }
             if (z10) {
                 if (z2) {
-                    i20 = this.f17974p;
+                    i19 = this.f18515p;
                 } else {
-                    i20 = 0;
+                    i19 = 0;
                 }
-                int i314 = i20 - iArr[1];
+                int i314 = i19 - iArr[1];
                 iMin -= Math.max(0, i314);
                 iArr[1] = Math.max(0, -i314);
                 if (zW) {
-                    T0 t110 = (T0) this.f17962b.getLayoutParams();
-                    int measuredWidth8 = iMin - this.f17962b.getMeasuredWidth();
-                    int measuredHeight6 = this.f17962b.getMeasuredHeight() + paddingTop;
-                    this.f17962b.layout(measuredWidth8, paddingTop, iMin, measuredHeight6);
-                    i21 = measuredWidth8 - this.f17975q;
+                    T0 t110 = (T0) this.f18503b.getLayoutParams();
+                    int measuredWidth8 = iMin - this.f18503b.getMeasuredWidth();
+                    int measuredHeight6 = this.f18503b.getMeasuredHeight() + paddingTop;
+                    this.f18503b.layout(measuredWidth8, paddingTop, iMin, measuredHeight6);
+                    i20 = measuredWidth8 - this.f18516q;
                     paddingTop = measuredHeight6 + ((ViewGroup.MarginLayoutParams) t110).bottomMargin;
+                } else {
+                    i20 = iMin;
+                }
+                if (zW2) {
+                    int i315 = paddingTop + ((ViewGroup.MarginLayoutParams) ((T0) this.f18504c.getLayoutParams())).topMargin;
+                    this.f18504c.layout(iMin - this.f18504c.getMeasuredWidth(), i315, iMin, this.f18504c.getMeasuredHeight() + i315);
+                    i21 = iMin - this.f18516q;
                 } else {
                     i21 = iMin;
                 }
-                if (zW2) {
-                    int i315 = paddingTop + ((ViewGroup.MarginLayoutParams) ((T0) this.f17963c.getLayoutParams())).topMargin;
-                    this.f17963c.layout(iMin - this.f17963c.getMeasuredWidth(), i315, iMin, this.f17963c.getMeasuredHeight() + i315);
-                    i22 = iMin - this.f17975q;
-                } else {
-                    i22 = iMin;
-                }
                 if (z2) {
-                    iMin = Math.min(i21, i22);
+                    iMin = Math.min(i20, i21);
                 }
-                iMax = i16;
+                iMax = i15;
             } else {
                 if (z2) {
-                    i17 = this.f17974p;
+                    i16 = this.f18515p;
                 } else {
-                    i17 = 0;
+                    i16 = 0;
                 }
-                int i316 = i17 - iArr[0];
-                iMax = Math.max(0, i316) + i16;
+                int i316 = i16 - iArr[0];
+                iMax = Math.max(0, i316) + i15;
                 iArr[0] = Math.max(0, -i316);
                 if (zW) {
-                    T0 t111 = (T0) this.f17962b.getLayoutParams();
-                    int measuredWidth9 = this.f17962b.getMeasuredWidth() + iMax;
-                    int measuredHeight7 = this.f17962b.getMeasuredHeight() + paddingTop;
-                    this.f17962b.layout(iMax, paddingTop, measuredWidth9, measuredHeight7);
-                    i18 = measuredWidth9 + this.f17975q;
+                    T0 t111 = (T0) this.f18503b.getLayoutParams();
+                    int measuredWidth9 = this.f18503b.getMeasuredWidth() + iMax;
+                    int measuredHeight7 = this.f18503b.getMeasuredHeight() + paddingTop;
+                    this.f18503b.layout(iMax, paddingTop, measuredWidth9, measuredHeight7);
+                    i17 = measuredWidth9 + this.f18516q;
                     paddingTop = measuredHeight7 + ((ViewGroup.MarginLayoutParams) t111).bottomMargin;
+                } else {
+                    i17 = iMax;
+                }
+                if (zW2) {
+                    int i317 = paddingTop + ((ViewGroup.MarginLayoutParams) ((T0) this.f18504c.getLayoutParams())).topMargin;
+                    int measuredWidth10 = this.f18504c.getMeasuredWidth() + iMax;
+                    this.f18504c.layout(iMax, i317, measuredWidth10, this.f18504c.getMeasuredHeight() + i317);
+                    i18 = measuredWidth10 + this.f18516q;
                 } else {
                     i18 = iMax;
                 }
-                if (zW2) {
-                    int i317 = paddingTop + ((ViewGroup.MarginLayoutParams) ((T0) this.f17963c.getLayoutParams())).topMargin;
-                    int measuredWidth10 = this.f17963c.getMeasuredWidth() + iMax;
-                    this.f17963c.layout(iMax, i317, measuredWidth10, this.f17963c.getMeasuredHeight() + i317);
-                    i19 = measuredWidth10 + this.f17975q;
-                } else {
-                    i19 = iMax;
-                }
                 if (z2) {
-                    iMax = Math.max(i18, i19);
+                    iMax = Math.max(i17, i18);
                 }
             }
         }
-        arrayList = this.f17946D;
+        arrayList = this.f18486D;
         a(3, arrayList);
         size = arrayList.size();
         iR2 = iMax;
-        while (i27 < size) {
-            iR2 = r((View) arrayList.get(i27), iR2, iMin2, iArr);
+        while (i26 < size) {
+            iR2 = r((View) arrayList.get(i26), iR2, iMin2, iArr);
         }
         a(5, arrayList);
         size2 = arrayList.size();
-        while (i28 < size2) {
-            iMin = s((View) arrayList.get(i28), iMin, iMin2, iArr);
+        while (i27 < size2) {
+            iMin = s((View) arrayList.get(i27), iMin, iMin2, iArr);
         }
         a(1, arrayList);
-        int i44 = iArr[0];
-        i29 = iArr[1];
+        int i318 = iArr[0];
+        i28 = iArr[1];
         size3 = arrayList.size();
-        i30 = i44;
-        i31 = 0;
+        i29 = i318;
+        i30 = 0;
         measuredWidth = 0;
-        while (i31 < size3) {
-            View view2 = (View) arrayList.get(i31);
+        while (i30 < size3) {
+            View view2 = (View) arrayList.get(i30);
             T0 t112 = (T0) view2.getLayoutParams();
-            int i45 = i29;
-            int i46 = ((ViewGroup.MarginLayoutParams) t112).leftMargin - i30;
-            int i47 = ((ViewGroup.MarginLayoutParams) t112).rightMargin - i45;
-            int iMax7 = Math.max(0, i46);
-            int iMax8 = Math.max(0, i47);
-            int iMax9 = Math.max(0, -i46);
-            int iMax10 = Math.max(0, -i47);
+            int i43 = i28;
+            int i44 = ((ViewGroup.MarginLayoutParams) t112).leftMargin - i29;
+            int i45 = ((ViewGroup.MarginLayoutParams) t112).rightMargin - i43;
+            int iMax7 = Math.max(0, i44);
+            int iMax8 = Math.max(0, i45);
+            int iMax9 = Math.max(0, -i44);
+            int iMax10 = Math.max(0, -i45);
             measuredWidth += view2.getMeasuredWidth() + iMax7 + iMax8;
-            i31++;
-            i30 = iMax9;
-            i29 = iMax10;
+            i30++;
+            i29 = iMax9;
+            i28 = iMax10;
         }
-        i33 = ((((width - paddingLeft) - paddingRight) / 2) + paddingLeft) - (measuredWidth / 2);
-        i34 = measuredWidth + i33;
-        if (i33 >= iR2) {
-            if (i34 > iMin) {
-                iR2 = i33 - (i34 - iMin);
+        i32 = ((((width - paddingLeft) - paddingRight) / 2) + paddingLeft) - (measuredWidth / 2);
+        i33 = measuredWidth + i32;
+        if (i32 >= iR2) {
+            if (i33 > iMin) {
+                iR2 = i32 - (i33 - iMin);
             } else {
-                iR2 = i33;
+                iR2 = i32;
             }
         }
         size4 = arrayList.size();
-        while (i32 < size4) {
-            iR2 = r((View) arrayList.get(i32), iR2, iMin2, iArr);
+        while (i31 < size4) {
+            iR2 = r((View) arrayList.get(i31), iR2, iMin2, iArr);
         }
         arrayList.clear();
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     @Override // android.view.View
-    public void onMeasure(int i10, int i11) {
+    public void onMeasure(int i7, int i10) {
         char c10;
         Object[] objArr;
-        int iK;
+        int iL;
         int iMax;
         int iCombineMeasuredStates;
-        int iK2;
+        int iL2;
         int iM;
         int iCombineMeasuredStates2;
         int iMax2;
-        boolean z = d1.f18046a;
-        int i12 = 0;
+        boolean z = d1.f18585a;
+        int i11 = 0;
         if (getLayoutDirection() == 1) {
             objArr = true;
             c10 = 0;
@@ -1282,54 +1284,54 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
             c10 = 1;
             objArr = false;
         }
-        if (w(this.f17964d)) {
-            v(this.f17964d, i10, 0, i11, this.f17973o);
-            iK = k(this.f17964d) + this.f17964d.getMeasuredWidth();
-            iMax = Math.max(0, m(this.f17964d) + this.f17964d.getMeasuredHeight());
-            iCombineMeasuredStates = View.combineMeasuredStates(0, this.f17964d.getMeasuredState());
+        if (w(this.f18505d)) {
+            v(this.f18505d, i7, 0, i10, this.f18514o);
+            iL = l(this.f18505d) + this.f18505d.getMeasuredWidth();
+            iMax = Math.max(0, m(this.f18505d) + this.f18505d.getMeasuredHeight());
+            iCombineMeasuredStates = View.combineMeasuredStates(0, this.f18505d.getMeasuredState());
         } else {
-            iK = 0;
+            iL = 0;
             iMax = 0;
             iCombineMeasuredStates = 0;
         }
-        if (w(this.f17968h)) {
-            v(this.f17968h, i10, 0, i11, this.f17973o);
-            iK = k(this.f17968h) + this.f17968h.getMeasuredWidth();
-            iMax = Math.max(iMax, m(this.f17968h) + this.f17968h.getMeasuredHeight());
-            iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, this.f17968h.getMeasuredState());
+        if (w(this.f18509h)) {
+            v(this.f18509h, i7, 0, i10, this.f18514o);
+            iL = l(this.f18509h) + this.f18509h.getMeasuredWidth();
+            iMax = Math.max(iMax, m(this.f18509h) + this.f18509h.getMeasuredHeight());
+            iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, this.f18509h.getMeasuredState());
         }
         int currentContentInsetStart = getCurrentContentInsetStart();
-        int iMax3 = Math.max(currentContentInsetStart, iK);
-        int iMax4 = Math.max(0, currentContentInsetStart - iK);
+        int iMax3 = Math.max(currentContentInsetStart, iL);
+        int iMax4 = Math.max(0, currentContentInsetStart - iL);
         Object[] objArr2 = objArr;
-        int[] iArr = this.f17948F;
+        int[] iArr = this.f18488F;
         iArr[objArr2 == true ? 1 : 0] = iMax4;
-        if (w(this.f17961a)) {
-            v(this.f17961a, i10, iMax3, i11, this.f17973o);
-            iK2 = k(this.f17961a) + this.f17961a.getMeasuredWidth();
-            iMax = Math.max(iMax, m(this.f17961a) + this.f17961a.getMeasuredHeight());
-            iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, this.f17961a.getMeasuredState());
+        if (w(this.f18502a)) {
+            v(this.f18502a, i7, iMax3, i10, this.f18514o);
+            iL2 = l(this.f18502a) + this.f18502a.getMeasuredWidth();
+            iMax = Math.max(iMax, m(this.f18502a) + this.f18502a.getMeasuredHeight());
+            iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, this.f18502a.getMeasuredState());
         } else {
-            iK2 = 0;
+            iL2 = 0;
         }
         int currentContentInsetEnd = getCurrentContentInsetEnd();
-        int iMax5 = iMax3 + Math.max(currentContentInsetEnd, iK2);
-        iArr[c10] = Math.max(0, currentContentInsetEnd - iK2);
-        if (w(this.f17969i)) {
-            iMax5 += t(this.f17969i, i10, iMax5, i11, 0, iArr);
-            iMax = Math.max(iMax, m(this.f17969i) + this.f17969i.getMeasuredHeight());
-            iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, this.f17969i.getMeasuredState());
+        int iMax5 = iMax3 + Math.max(currentContentInsetEnd, iL2);
+        iArr[c10] = Math.max(0, currentContentInsetEnd - iL2);
+        if (w(this.f18510i)) {
+            iMax5 += u(this.f18510i, i7, iMax5, i10, 0, iArr);
+            iMax = Math.max(iMax, m(this.f18510i) + this.f18510i.getMeasuredHeight());
+            iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, this.f18510i.getMeasuredState());
         }
-        if (w(this.f17965e)) {
-            iMax5 += t(this.f17965e, i10, iMax5, i11, 0, iArr);
-            iMax = Math.max(iMax, m(this.f17965e) + this.f17965e.getMeasuredHeight());
-            iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, this.f17965e.getMeasuredState());
+        if (w(this.f18506e)) {
+            iMax5 += u(this.f18506e, i7, iMax5, i10, 0, iArr);
+            iMax = Math.max(iMax, m(this.f18506e) + this.f18506e.getMeasuredHeight());
+            iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, this.f18506e.getMeasuredState());
         }
         int childCount = getChildCount();
-        for (int i13 = 0; i13 < childCount; i13++) {
-            View childAt = getChildAt(i13);
-            if (((T0) childAt.getLayoutParams()).f17942b == 0 && w(childAt)) {
-                iMax5 += t(childAt, i10, iMax5, i11, 0, iArr);
+        for (int i12 = 0; i12 < childCount; i12++) {
+            View childAt = getChildAt(i12);
+            if (((T0) childAt.getLayoutParams()).f18482b == 0 && w(childAt)) {
+                iMax5 += u(childAt, i7, iMax5, i10, 0, iArr);
                 int iMax6 = Math.max(iMax, m(childAt) + childAt.getMeasuredHeight());
                 iCombineMeasuredStates = View.combineMeasuredStates(iCombineMeasuredStates, childAt.getMeasuredState());
                 iMax = iMax6;
@@ -1337,43 +1339,43 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
                 iMax5 = iMax5;
             }
         }
-        int i14 = iMax5;
-        int i15 = this.f17976r + this.f17977s;
-        int i16 = this.f17974p + this.f17975q;
-        if (w(this.f17962b)) {
-            t(this.f17962b, i10, i14 + i16, i11, i15, iArr);
-            int iK3 = k(this.f17962b) + this.f17962b.getMeasuredWidth();
-            iM = m(this.f17962b) + this.f17962b.getMeasuredHeight();
-            iCombineMeasuredStates2 = View.combineMeasuredStates(iCombineMeasuredStates, this.f17962b.getMeasuredState());
-            iMax2 = iK3;
+        int i13 = iMax5;
+        int i14 = this.f18517r + this.f18518s;
+        int i15 = this.f18515p + this.f18516q;
+        if (w(this.f18503b)) {
+            u(this.f18503b, i7, i13 + i15, i10, i14, iArr);
+            int iL3 = l(this.f18503b) + this.f18503b.getMeasuredWidth();
+            iM = m(this.f18503b) + this.f18503b.getMeasuredHeight();
+            iCombineMeasuredStates2 = View.combineMeasuredStates(iCombineMeasuredStates, this.f18503b.getMeasuredState());
+            iMax2 = iL3;
         } else {
             iM = 0;
             iCombineMeasuredStates2 = iCombineMeasuredStates;
             iMax2 = 0;
         }
-        if (w(this.f17963c)) {
-            iMax2 = Math.max(iMax2, t(this.f17963c, i10, i14 + i16, i11, i15 + iM, iArr));
-            iM += m(this.f17963c) + this.f17963c.getMeasuredHeight();
-            iCombineMeasuredStates2 = View.combineMeasuredStates(iCombineMeasuredStates2, this.f17963c.getMeasuredState());
+        if (w(this.f18504c)) {
+            iMax2 = Math.max(iMax2, u(this.f18504c, i7, i13 + i15, i10, i14 + iM, iArr));
+            iM += m(this.f18504c) + this.f18504c.getMeasuredHeight();
+            iCombineMeasuredStates2 = View.combineMeasuredStates(iCombineMeasuredStates2, this.f18504c.getMeasuredState());
         }
         int iMax7 = Math.max(iMax, iM);
-        int paddingRight = getPaddingRight() + getPaddingLeft() + i14 + iMax2;
+        int paddingRight = getPaddingRight() + getPaddingLeft() + i13 + iMax2;
         int paddingBottom = getPaddingBottom() + getPaddingTop() + iMax7;
-        int iResolveSizeAndState = View.resolveSizeAndState(Math.max(paddingRight, getSuggestedMinimumWidth()), i10, (-16777216) & iCombineMeasuredStates2);
-        int iResolveSizeAndState2 = View.resolveSizeAndState(Math.max(paddingBottom, getSuggestedMinimumHeight()), i11, iCombineMeasuredStates2 << 16);
-        if (!this.f17957P) {
-            i12 = iResolveSizeAndState2;
+        int iResolveSizeAndState = View.resolveSizeAndState(Math.max(paddingRight, getSuggestedMinimumWidth()), i7, (-16777216) & iCombineMeasuredStates2);
+        int iResolveSizeAndState2 = View.resolveSizeAndState(Math.max(paddingBottom, getSuggestedMinimumHeight()), i10, iCombineMeasuredStates2 << 16);
+        if (!this.f18497P) {
+            i11 = iResolveSizeAndState2;
             break;
         }
         int childCount2 = getChildCount();
-        for (int i17 = 0; i17 < childCount2; i17++) {
-            View childAt2 = getChildAt(i17);
+        for (int i16 = 0; i16 < childCount2; i16++) {
+            View childAt2 = getChildAt(i16);
             if (w(childAt2) && childAt2.getMeasuredWidth() > 0 && childAt2.getMeasuredHeight() > 0) {
-                i12 = iResolveSizeAndState2;
+                i11 = iResolveSizeAndState2;
                 break;
             }
         }
-        setMeasuredDimension(iResolveSizeAndState, i12);
+        setMeasuredDimension(iResolveSizeAndState, i11);
     }
 
     @Override // android.view.View
@@ -1384,69 +1386,69 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
             return;
         }
         SavedState savedState = (SavedState) parcelable;
-        super.onRestoreInstanceState(savedState.f18857a);
-        ActionMenuView actionMenuView = this.f17961a;
-        p188n.l lVar = actionMenuView != null ? actionMenuView.f17762p : null;
-        int i10 = savedState.f17984c;
-        if (i10 != 0 && this.f17954M != null && lVar != null && (menuItemFindItem = lVar.findItem(i10)) != null) {
+        super.onRestoreInstanceState(savedState.f19397a);
+        ActionMenuView actionMenuView = this.f18502a;
+        p190n.l lVar = actionMenuView != null ? actionMenuView.f18302p : null;
+        int i7 = savedState.f18525c;
+        if (i7 != 0 && this.f18494M != null && lVar != null && (menuItemFindItem = lVar.findItem(i7)) != null) {
             menuItemFindItem.expandActionView();
         }
-        if (savedState.f17985d) {
-            RunnableC1094h0 runnableC1094h0 = this.f17960T;
-            removeCallbacks(runnableC1094h0);
-            post(runnableC1094h0);
+        if (savedState.f18526d) {
+            RunnableC1126h0 runnableC1126h0 = this.f18501T;
+            removeCallbacks(runnableC1126h0);
+            post(runnableC1126h0);
         }
     }
 
     @Override // android.view.View
-    public final void onRtlPropertiesChanged(int i10) {
-        super.onRtlPropertiesChanged(i10);
+    public final void onRtlPropertiesChanged(int i7) {
+        super.onRtlPropertiesChanged(i7);
         d();
-        B0 b4 = this.f17978t;
-        boolean z = i10 == 1;
-        if (z == b4.f17838g) {
+        B0 b4 = this.f18519t;
+        boolean z = i7 == 1;
+        if (z == b4.f18378g) {
             return;
         }
-        b4.f17838g = z;
-        if (!b4.f17839h) {
-            b4.f17832a = b4.f17836e;
-            b4.f17833b = b4.f17837f;
+        b4.f18378g = z;
+        if (!b4.f18379h) {
+            b4.f18372a = b4.f18376e;
+            b4.f18373b = b4.f18377f;
             return;
         }
         if (z) {
-            int i11 = b4.f17835d;
+            int i10 = b4.f18375d;
+            if (i10 == Integer.MIN_VALUE) {
+                i10 = b4.f18376e;
+            }
+            b4.f18372a = i10;
+            int i11 = b4.f18374c;
             if (i11 == Integer.MIN_VALUE) {
-                i11 = b4.f17836e;
+                i11 = b4.f18377f;
             }
-            b4.f17832a = i11;
-            int i12 = b4.f17834c;
-            if (i12 == Integer.MIN_VALUE) {
-                i12 = b4.f17837f;
-            }
-            b4.f17833b = i12;
+            b4.f18373b = i11;
             return;
         }
-        int i13 = b4.f17834c;
+        int i12 = b4.f18374c;
+        if (i12 == Integer.MIN_VALUE) {
+            i12 = b4.f18376e;
+        }
+        b4.f18372a = i12;
+        int i13 = b4.f18375d;
         if (i13 == Integer.MIN_VALUE) {
-            i13 = b4.f17836e;
+            i13 = b4.f18377f;
         }
-        b4.f17832a = i13;
-        int i14 = b4.f17835d;
-        if (i14 == Integer.MIN_VALUE) {
-            i14 = b4.f17837f;
-        }
-        b4.f17833b = i14;
+        b4.f18373b = i13;
     }
 
     @Override // android.view.View
     public Parcelable onSaveInstanceState() {
-        p188n.n nVar;
+        p190n.n nVar;
         SavedState savedState = new SavedState(super.onSaveInstanceState());
-        S0 s1 = this.f17954M;
-        if (s1 != null && (nVar = s1.f17917b) != null) {
-            savedState.f17984c = nVar.f42020a;
+        S0 s1 = this.f18494M;
+        if (s1 != null && (nVar = s1.f18457b) != null) {
+            savedState.f18525c = nVar.f42242a;
         }
-        savedState.f17985d = q();
+        savedState.f18526d = q();
         return savedState;
     }
 
@@ -1454,205 +1456,205 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     public final boolean onTouchEvent(MotionEvent motionEvent) {
         int actionMasked = motionEvent.getActionMasked();
         if (actionMasked == 0) {
-            this.f17944B = false;
+            this.f18484B = false;
         }
-        if (!this.f17944B) {
+        if (!this.f18484B) {
             boolean zOnTouchEvent = super.onTouchEvent(motionEvent);
             if (actionMasked == 0 && !zOnTouchEvent) {
-                this.f17944B = true;
+                this.f18484B = true;
             }
         }
         if (actionMasked != 1 && actionMasked != 3) {
             return true;
         }
-        this.f17944B = false;
+        this.f18484B = false;
         return true;
     }
 
     public final boolean p(View view) {
-        return view.getParent() == this || this.f17947E.contains(view);
+        return view.getParent() == this || this.f18487E.contains(view);
     }
 
     public final boolean q() {
-        C1101l c1101l;
-        ActionMenuView actionMenuView = this.f17961a;
-        return (actionMenuView == null || (c1101l = actionMenuView.f17766t) == null || !c1101l.i()) ? false : true;
+        C1133l c1133l;
+        ActionMenuView actionMenuView = this.f18502a;
+        return (actionMenuView == null || (c1133l = actionMenuView.f18306t) == null || !c1133l.i()) ? false : true;
     }
 
-    public final int r(View view, int i10, int i11, int[] iArr) {
+    public final int r(View view, int i7, int i10, int[] iArr) {
         T0 t1 = (T0) view.getLayoutParams();
-        int i12 = ((ViewGroup.MarginLayoutParams) t1).leftMargin - iArr[0];
-        int iMax = Math.max(0, i12) + i10;
-        iArr[0] = Math.max(0, -i12);
-        int iJ = j(view, i11);
+        int i11 = ((ViewGroup.MarginLayoutParams) t1).leftMargin - iArr[0];
+        int iMax = Math.max(0, i11) + i7;
+        iArr[0] = Math.max(0, -i11);
+        int iJ = j(view, i10);
         int measuredWidth = view.getMeasuredWidth();
         view.layout(iMax, iJ, iMax + measuredWidth, view.getMeasuredHeight() + iJ);
         return measuredWidth + ((ViewGroup.MarginLayoutParams) t1).rightMargin + iMax;
     }
 
-    public final int s(View view, int i10, int i11, int[] iArr) {
+    public final int s(View view, int i7, int i10, int[] iArr) {
         T0 t1 = (T0) view.getLayoutParams();
-        int i12 = ((ViewGroup.MarginLayoutParams) t1).rightMargin - iArr[1];
-        int iMax = i10 - Math.max(0, i12);
-        iArr[1] = Math.max(0, -i12);
-        int iJ = j(view, i11);
+        int i11 = ((ViewGroup.MarginLayoutParams) t1).rightMargin - iArr[1];
+        int iMax = i7 - Math.max(0, i11);
+        iArr[1] = Math.max(0, -i11);
+        int iJ = j(view, i10);
         int measuredWidth = view.getMeasuredWidth();
         view.layout(iMax - measuredWidth, iJ, iMax, view.getMeasuredHeight() + iJ);
         return iMax - (measuredWidth + ((ViewGroup.MarginLayoutParams) t1).leftMargin);
     }
 
     public void setBackInvokedCallbackEnabled(boolean z) {
-        if (this.S != z) {
-            this.S = z;
+        if (this.f18500S != z) {
+            this.f18500S = z;
             y();
         }
     }
 
-    public void setCollapseContentDescription(int i10) {
-        setCollapseContentDescription(i10 != 0 ? getContext().getText(i10) : null);
+    public void setCollapseContentDescription(int i7) {
+        setCollapseContentDescription(i7 != 0 ? getContext().getText(i7) : null);
     }
 
-    public void setCollapseIcon(int i10) {
-        setCollapseIcon(p020b5.b.w(getContext(), i10));
+    public void setCollapseIcon(int i7) {
+        setCollapseIcon(p179m5.a.o(getContext(), i7));
     }
 
     public void setCollapsible(boolean z) {
-        this.f17957P = z;
+        this.f18497P = z;
         requestLayout();
     }
 
-    public void setContentInsetEndWithActions(int i10) {
-        if (i10 < 0) {
-            i10 = Integer.MIN_VALUE;
+    public void setContentInsetEndWithActions(int i7) {
+        if (i7 < 0) {
+            i7 = Integer.MIN_VALUE;
         }
-        if (i10 != this.f17980v) {
-            this.f17980v = i10;
+        if (i7 != this.f18521v) {
+            this.f18521v = i7;
             if (getNavigationIcon() != null) {
                 requestLayout();
             }
         }
     }
 
-    public void setContentInsetStartWithNavigation(int i10) {
-        if (i10 < 0) {
-            i10 = Integer.MIN_VALUE;
+    public void setContentInsetStartWithNavigation(int i7) {
+        if (i7 < 0) {
+            i7 = Integer.MIN_VALUE;
         }
-        if (i10 != this.f17979u) {
-            this.f17979u = i10;
+        if (i7 != this.f18520u) {
+            this.f18520u = i7;
             if (getNavigationIcon() != null) {
                 requestLayout();
             }
         }
     }
 
-    public void setLogo(int i10) {
-        setLogo(p020b5.b.w(getContext(), i10));
+    public void setLogo(int i7) {
+        setLogo(p179m5.a.o(getContext(), i7));
     }
 
-    public void setLogoDescription(int i10) {
-        setLogoDescription(getContext().getText(i10));
+    public void setLogoDescription(int i7) {
+        setLogoDescription(getContext().getText(i7));
     }
 
-    public void setNavigationContentDescription(int i10) {
-        setNavigationContentDescription(i10 != 0 ? getContext().getText(i10) : null);
+    public void setNavigationContentDescription(int i7) {
+        setNavigationContentDescription(i7 != 0 ? getContext().getText(i7) : null);
     }
 
-    public void setNavigationIcon(int i10) {
-        setNavigationIcon(p020b5.b.w(getContext(), i10));
+    public void setNavigationIcon(int i7) {
+        setNavigationIcon(p179m5.a.o(getContext(), i7));
     }
 
     public void setNavigationOnClickListener(View.OnClickListener onClickListener) {
         g();
-        this.f17964d.setOnClickListener(onClickListener);
+        this.f18505d.setOnClickListener(onClickListener);
     }
 
     public void setOnMenuItemClickListener(U0 u10) {
-        this.f17951I = u10;
+        this.f18491I = u10;
     }
 
     public void setOverflowIcon(Drawable drawable) {
         e();
-        this.f17961a.setOverflowIcon(drawable);
+        this.f18502a.setOverflowIcon(drawable);
     }
 
-    public void setPopupTheme(int i10) {
-        if (this.k != i10) {
-            this.k = i10;
-            if (i10 == 0) {
+    public void setPopupTheme(int i7) {
+        if (this.k != i7) {
+            this.k = i7;
+            if (i7 == 0) {
                 this.j = getContext();
             } else {
-                this.j = new ContextThemeWrapper(getContext(), i10);
+                this.j = new ContextThemeWrapper(getContext(), i7);
             }
         }
     }
 
-    public void setSubtitle(int i10) {
-        setSubtitle(getContext().getText(i10));
+    public void setSubtitle(int i7) {
+        setSubtitle(getContext().getText(i7));
     }
 
-    public void setSubtitleTextColor(int i10) {
-        setSubtitleTextColor(ColorStateList.valueOf(i10));
+    public void setSubtitleTextColor(int i7) {
+        setSubtitleTextColor(ColorStateList.valueOf(i7));
     }
 
-    public void setTitle(int i10) {
-        setTitle(getContext().getText(i10));
+    public void setTitle(int i7) {
+        setTitle(getContext().getText(i7));
     }
 
-    public void setTitleMarginBottom(int i10) {
-        this.f17977s = i10;
+    public void setTitleMarginBottom(int i7) {
+        this.f18518s = i7;
         requestLayout();
     }
 
-    public void setTitleMarginEnd(int i10) {
-        this.f17975q = i10;
+    public void setTitleMarginEnd(int i7) {
+        this.f18516q = i7;
         requestLayout();
     }
 
-    public void setTitleMarginStart(int i10) {
-        this.f17974p = i10;
+    public void setTitleMarginStart(int i7) {
+        this.f18515p = i7;
         requestLayout();
     }
 
-    public void setTitleMarginTop(int i10) {
-        this.f17976r = i10;
+    public void setTitleMarginTop(int i7) {
+        this.f18517r = i7;
         requestLayout();
     }
 
-    public void setTitleTextColor(int i10) {
-        setTitleTextColor(ColorStateList.valueOf(i10));
+    public void setTitleTextColor(int i7) {
+        setTitleTextColor(ColorStateList.valueOf(i7));
     }
 
-    public final int t(View view, int i10, int i11, int i12, int i13, int[] iArr) {
+    @Override // p305v2.InterfaceC2638l
+    public final void t(androidx.fragment.app.S s10) {
+        U3.m mVar = this.f18489G;
+        ((CopyOnWriteArrayList) mVar.f13761c).remove(s10);
+        if (((HashMap) mVar.f13762d).remove(s10) != null) {
+            throw new ClassCastException();
+        }
+        ((Runnable) mVar.f13760b).run();
+    }
+
+    public final int u(View view, int i7, int i10, int i11, int i12, int[] iArr) {
         ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
-        int i14 = marginLayoutParams.leftMargin - iArr[0];
-        int i15 = marginLayoutParams.rightMargin - iArr[1];
-        int iMax = Math.max(0, i15) + Math.max(0, i14);
-        iArr[0] = Math.max(0, -i14);
-        iArr[1] = Math.max(0, -i15);
-        view.measure(ViewGroup.getChildMeasureSpec(i10, getPaddingRight() + getPaddingLeft() + iMax + i11, marginLayoutParams.width), ViewGroup.getChildMeasureSpec(i12, getPaddingBottom() + getPaddingTop() + marginLayoutParams.topMargin + marginLayoutParams.bottomMargin + i13, marginLayoutParams.height));
+        int i13 = marginLayoutParams.leftMargin - iArr[0];
+        int i14 = marginLayoutParams.rightMargin - iArr[1];
+        int iMax = Math.max(0, i14) + Math.max(0, i13);
+        iArr[0] = Math.max(0, -i13);
+        iArr[1] = Math.max(0, -i14);
+        view.measure(ViewGroup.getChildMeasureSpec(i7, getPaddingRight() + getPaddingLeft() + iMax + i10, marginLayoutParams.width), ViewGroup.getChildMeasureSpec(i11, getPaddingBottom() + getPaddingTop() + marginLayoutParams.topMargin + marginLayoutParams.bottomMargin + i12, marginLayoutParams.height));
         return view.getMeasuredWidth() + iMax;
     }
 
-    @Override // p306v2.InterfaceC2666m
-    public final void u(androidx.fragment.app.S s10) {
-        U3.m mVar = this.f17949G;
-        ((CopyOnWriteArrayList) mVar.f13273c).remove(s10);
-        if (((HashMap) mVar.f13274d).remove(s10) != null) {
-            throw new ClassCastException();
-        }
-        ((Runnable) mVar.f13272b).run();
-    }
-
-    public final void v(View view, int i10, int i11, int i12, int i13) {
+    public final void v(View view, int i7, int i10, int i11, int i12) {
         ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
-        int childMeasureSpec = ViewGroup.getChildMeasureSpec(i10, getPaddingRight() + getPaddingLeft() + marginLayoutParams.leftMargin + marginLayoutParams.rightMargin + i11, marginLayoutParams.width);
-        int childMeasureSpec2 = ViewGroup.getChildMeasureSpec(i12, getPaddingBottom() + getPaddingTop() + marginLayoutParams.topMargin + marginLayoutParams.bottomMargin, marginLayoutParams.height);
+        int childMeasureSpec = ViewGroup.getChildMeasureSpec(i7, getPaddingRight() + getPaddingLeft() + marginLayoutParams.leftMargin + marginLayoutParams.rightMargin + i10, marginLayoutParams.width);
+        int childMeasureSpec2 = ViewGroup.getChildMeasureSpec(i11, getPaddingBottom() + getPaddingTop() + marginLayoutParams.topMargin + marginLayoutParams.bottomMargin, marginLayoutParams.height);
         int mode = View.MeasureSpec.getMode(childMeasureSpec2);
-        if (mode != 1073741824 && i13 >= 0) {
+        if (mode != 1073741824 && i12 >= 0) {
             if (mode != 0) {
-                i13 = Math.min(View.MeasureSpec.getSize(childMeasureSpec2), i13);
+                i12 = Math.min(View.MeasureSpec.getSize(childMeasureSpec2), i12);
             }
-            childMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(i13, WXVideoFileObject.FILE_SIZE_LIMIT);
+            childMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(i12, WXVideoFileObject.FILE_SIZE_LIMIT);
         }
         view.measure(childMeasureSpec, childMeasureSpec2);
     }
@@ -1662,97 +1664,97 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     }
 
     public final boolean x() {
-        C1101l c1101l;
-        ActionMenuView actionMenuView = this.f17961a;
-        return (actionMenuView == null || (c1101l = actionMenuView.f17766t) == null || !c1101l.l()) ? false : true;
+        C1133l c1133l;
+        ActionMenuView actionMenuView = this.f18502a;
+        return (actionMenuView == null || (c1133l = actionMenuView.f18306t) == null || !c1133l.l()) ? false : true;
     }
 
     public final void y() {
         OnBackInvokedDispatcher onBackInvokedDispatcher;
         if (Build.VERSION.SDK_INT >= 33) {
             OnBackInvokedDispatcher onBackInvokedDispatcherA = R0.a(this);
-            S0 s1 = this.f17954M;
-            boolean z = (s1 == null || s1.f17917b == null || onBackInvokedDispatcherA == null || !isAttachedToWindow() || !this.S) ? false : true;
-            if (z && this.f17959R == null) {
-                if (this.f17958Q == null) {
-                    this.f17958Q = R0.b(new P0(this, 0));
+            S0 s1 = this.f18494M;
+            boolean z = (s1 == null || s1.f18457b == null || onBackInvokedDispatcherA == null || !isAttachedToWindow() || !this.f18500S) ? false : true;
+            if (z && this.f18499R == null) {
+                if (this.f18498Q == null) {
+                    this.f18498Q = R0.b(new P0(this, 0));
                 }
-                R0.c(onBackInvokedDispatcherA, this.f17958Q);
-                this.f17959R = onBackInvokedDispatcherA;
+                R0.c(onBackInvokedDispatcherA, this.f18498Q);
+                this.f18499R = onBackInvokedDispatcherA;
                 return;
             }
-            if (z || (onBackInvokedDispatcher = this.f17959R) == null) {
+            if (z || (onBackInvokedDispatcher = this.f18499R) == null) {
                 return;
             }
-            R0.d(onBackInvokedDispatcher, this.f17958Q);
-            this.f17959R = null;
+            R0.d(onBackInvokedDispatcher, this.f18498Q);
+            this.f18499R = null;
         }
     }
 
-    public Toolbar(Context context, AttributeSet attributeSet, int i10) {
+    public Toolbar(Context context, AttributeSet attributeSet, int i7) {
         super(context, attributeSet, R.attr.toolbarStyle);
-        this.f17981w = 8388627;
-        this.f17946D = new ArrayList();
-        this.f17947E = new ArrayList();
-        this.f17948F = new int[2];
-        this.f17949G = new U3.m(new P0(this, 1));
-        this.f17950H = new ArrayList();
+        this.f18522w = 8388627;
+        this.f18486D = new ArrayList();
+        this.f18487E = new ArrayList();
+        this.f18488F = new int[2];
+        this.f18489G = new U3.m(new P0(this, 1));
+        this.f18490H = new ArrayList();
         this.J = new Q0(this);
-        this.f17960T = new RunnableC1094h0(this, 1);
+        this.f18501T = new RunnableC1126h0(this, 1);
         Context context2 = getContext();
-        int[] iArr = p116i.a.f37233x;
-        p239q5.d dVarR = p239q5.d.r(context2, attributeSet, iArr, R.attr.toolbarStyle);
-        p306v2.Q.m(this, context, iArr, attributeSet, (TypedArray) dVarR.f43497c, R.attr.toolbarStyle);
-        TypedArray typedArray = (TypedArray) dVarR.f43497c;
-        this.f17970l = typedArray.getResourceId(28, 0);
-        this.f17971m = typedArray.getResourceId(19, 0);
-        this.f17981w = typedArray.getInteger(0, 8388627);
-        this.f17972n = typedArray.getInteger(2, 48);
+        int[] iArr = p119i.a.f37514x;
+        p237q5.d dVarQ = p237q5.d.q(context2, attributeSet, iArr, R.attr.toolbarStyle);
+        p305v2.O.m(this, context, iArr, attributeSet, (TypedArray) dVarQ.f43969b, R.attr.toolbarStyle);
+        TypedArray typedArray = (TypedArray) dVarQ.f43969b;
+        this.f18511l = typedArray.getResourceId(28, 0);
+        this.f18512m = typedArray.getResourceId(19, 0);
+        this.f18522w = typedArray.getInteger(0, 8388627);
+        this.f18513n = typedArray.getInteger(2, 48);
         int dimensionPixelOffset = typedArray.getDimensionPixelOffset(22, 0);
         dimensionPixelOffset = typedArray.hasValue(27) ? typedArray.getDimensionPixelOffset(27, dimensionPixelOffset) : dimensionPixelOffset;
-        this.f17977s = dimensionPixelOffset;
-        this.f17976r = dimensionPixelOffset;
-        this.f17975q = dimensionPixelOffset;
-        this.f17974p = dimensionPixelOffset;
+        this.f18518s = dimensionPixelOffset;
+        this.f18517r = dimensionPixelOffset;
+        this.f18516q = dimensionPixelOffset;
+        this.f18515p = dimensionPixelOffset;
         int dimensionPixelOffset2 = typedArray.getDimensionPixelOffset(25, -1);
         if (dimensionPixelOffset2 >= 0) {
-            this.f17974p = dimensionPixelOffset2;
+            this.f18515p = dimensionPixelOffset2;
         }
         int dimensionPixelOffset3 = typedArray.getDimensionPixelOffset(24, -1);
         if (dimensionPixelOffset3 >= 0) {
-            this.f17975q = dimensionPixelOffset3;
+            this.f18516q = dimensionPixelOffset3;
         }
         int dimensionPixelOffset4 = typedArray.getDimensionPixelOffset(26, -1);
         if (dimensionPixelOffset4 >= 0) {
-            this.f17976r = dimensionPixelOffset4;
+            this.f18517r = dimensionPixelOffset4;
         }
         int dimensionPixelOffset5 = typedArray.getDimensionPixelOffset(23, -1);
         if (dimensionPixelOffset5 >= 0) {
-            this.f17977s = dimensionPixelOffset5;
+            this.f18518s = dimensionPixelOffset5;
         }
-        this.f17973o = typedArray.getDimensionPixelSize(13, -1);
+        this.f18514o = typedArray.getDimensionPixelSize(13, -1);
         int dimensionPixelOffset6 = typedArray.getDimensionPixelOffset(9, Integer.MIN_VALUE);
         int dimensionPixelOffset7 = typedArray.getDimensionPixelOffset(5, Integer.MIN_VALUE);
         int dimensionPixelSize = typedArray.getDimensionPixelSize(7, 0);
         int dimensionPixelSize2 = typedArray.getDimensionPixelSize(8, 0);
         d();
-        B0 b4 = this.f17978t;
-        b4.f17839h = false;
+        B0 b4 = this.f18519t;
+        b4.f18379h = false;
         if (dimensionPixelSize != Integer.MIN_VALUE) {
-            b4.f17836e = dimensionPixelSize;
-            b4.f17832a = dimensionPixelSize;
+            b4.f18376e = dimensionPixelSize;
+            b4.f18372a = dimensionPixelSize;
         }
         if (dimensionPixelSize2 != Integer.MIN_VALUE) {
-            b4.f17837f = dimensionPixelSize2;
-            b4.f17833b = dimensionPixelSize2;
+            b4.f18377f = dimensionPixelSize2;
+            b4.f18373b = dimensionPixelSize2;
         }
         if (dimensionPixelOffset6 != Integer.MIN_VALUE || dimensionPixelOffset7 != Integer.MIN_VALUE) {
             b4.a(dimensionPixelOffset6, dimensionPixelOffset7);
         }
-        this.f17979u = typedArray.getDimensionPixelOffset(10, Integer.MIN_VALUE);
-        this.f17980v = typedArray.getDimensionPixelOffset(6, Integer.MIN_VALUE);
-        this.f17966f = dVarR.m(4);
-        this.f17967g = typedArray.getText(3);
+        this.f18520u = typedArray.getDimensionPixelOffset(10, Integer.MIN_VALUE);
+        this.f18521v = typedArray.getDimensionPixelOffset(6, Integer.MIN_VALUE);
+        this.f18507f = dVarQ.l(4);
+        this.f18508g = typedArray.getText(3);
         CharSequence text = typedArray.getText(21);
         if (!TextUtils.isEmpty(text)) {
             setTitle(text);
@@ -1763,43 +1765,43 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
         }
         this.j = getContext();
         setPopupTheme(typedArray.getResourceId(17, 0));
-        Drawable drawableM = dVarR.m(16);
-        if (drawableM != null) {
-            setNavigationIcon(drawableM);
+        Drawable drawableL = dVarQ.l(16);
+        if (drawableL != null) {
+            setNavigationIcon(drawableL);
         }
         CharSequence text3 = typedArray.getText(15);
         if (!TextUtils.isEmpty(text3)) {
             setNavigationContentDescription(text3);
         }
-        Drawable drawableM2 = dVarR.m(11);
-        if (drawableM2 != null) {
-            setLogo(drawableM2);
+        Drawable drawableL2 = dVarQ.l(11);
+        if (drawableL2 != null) {
+            setLogo(drawableL2);
         }
         CharSequence text4 = typedArray.getText(12);
         if (!TextUtils.isEmpty(text4)) {
             setLogoDescription(text4);
         }
         if (typedArray.hasValue(29)) {
-            setTitleTextColor(dVarR.l(29));
+            setTitleTextColor(dVarQ.k(29));
         }
         if (typedArray.hasValue(20)) {
-            setSubtitleTextColor(dVarR.l(20));
+            setSubtitleTextColor(dVarQ.k(20));
         }
         if (typedArray.hasValue(14)) {
             n(typedArray.getResourceId(14, 0));
         }
-        dVarR.u();
+        dVarQ.s();
     }
 
     @Override // android.view.ViewGroup
     public final ViewGroup.LayoutParams generateLayoutParams(AttributeSet attributeSet) {
         Context context = getContext();
         T0 t1 = new T0(context, attributeSet);
-        t1.f17583a = 0;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p116i.a.f37213b);
-        t1.f17583a = typedArrayObtainStyledAttributes.getInt(0, 0);
+        t1.f18123a = 0;
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p119i.a.f37494b);
+        t1.f18123a = typedArrayObtainStyledAttributes.getInt(0, 0);
         typedArrayObtainStyledAttributes.recycle();
-        t1.f17942b = 0;
+        t1.f18482b = 0;
         return t1;
     }
 
@@ -1807,7 +1809,7 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
         if (!TextUtils.isEmpty(charSequence)) {
             c();
         }
-        AppCompatImageButton appCompatImageButton = this.f17968h;
+        AppCompatImageButton appCompatImageButton = this.f18509h;
         if (appCompatImageButton != null) {
             appCompatImageButton.setContentDescription(charSequence);
         }
@@ -1816,41 +1818,41 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
     public void setCollapseIcon(Drawable drawable) {
         if (drawable != null) {
             c();
-            this.f17968h.setImageDrawable(drawable);
+            this.f18509h.setImageDrawable(drawable);
         } else {
-            AppCompatImageButton appCompatImageButton = this.f17968h;
+            AppCompatImageButton appCompatImageButton = this.f18509h;
             if (appCompatImageButton != null) {
-                appCompatImageButton.setImageDrawable(this.f17966f);
+                appCompatImageButton.setImageDrawable(this.f18507f);
             }
         }
     }
 
     public void setLogo(Drawable drawable) {
         if (drawable != null) {
-            if (this.f17965e == null) {
-                this.f17965e = new AppCompatImageView(getContext(), null);
+            if (this.f18506e == null) {
+                this.f18506e = new AppCompatImageView(getContext(), null);
             }
-            if (!p(this.f17965e)) {
-                b(this.f17965e, true);
+            if (!p(this.f18506e)) {
+                b(this.f18506e, true);
             }
         } else {
-            AppCompatImageView appCompatImageView = this.f17965e;
+            AppCompatImageView appCompatImageView = this.f18506e;
             if (appCompatImageView != null && p(appCompatImageView)) {
-                removeView(this.f17965e);
-                this.f17947E.remove(this.f17965e);
+                removeView(this.f18506e);
+                this.f18487E.remove(this.f18506e);
             }
         }
-        AppCompatImageView appCompatImageView2 = this.f17965e;
+        AppCompatImageView appCompatImageView2 = this.f18506e;
         if (appCompatImageView2 != null) {
             appCompatImageView2.setImageDrawable(drawable);
         }
     }
 
     public void setLogoDescription(CharSequence charSequence) {
-        if (!TextUtils.isEmpty(charSequence) && this.f17965e == null) {
-            this.f17965e = new AppCompatImageView(getContext(), null);
+        if (!TextUtils.isEmpty(charSequence) && this.f18506e == null) {
+            this.f18506e = new AppCompatImageView(getContext(), null);
         }
-        AppCompatImageView appCompatImageView = this.f17965e;
+        AppCompatImageView appCompatImageView = this.f18506e;
         if (appCompatImageView != null) {
             appCompatImageView.setContentDescription(charSequence);
         }
@@ -1860,27 +1862,27 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
         if (!TextUtils.isEmpty(charSequence)) {
             g();
         }
-        AppCompatImageButton appCompatImageButton = this.f17964d;
+        AppCompatImageButton appCompatImageButton = this.f18505d;
         if (appCompatImageButton != null) {
             appCompatImageButton.setContentDescription(charSequence);
-            Z0.a(this.f17964d, charSequence);
+            Z0.a(this.f18505d, charSequence);
         }
     }
 
     public void setNavigationIcon(Drawable drawable) {
         if (drawable != null) {
             g();
-            if (!p(this.f17964d)) {
-                b(this.f17964d, true);
+            if (!p(this.f18505d)) {
+                b(this.f18505d, true);
             }
         } else {
-            AppCompatImageButton appCompatImageButton = this.f17964d;
+            AppCompatImageButton appCompatImageButton = this.f18505d;
             if (appCompatImageButton != null && p(appCompatImageButton)) {
-                removeView(this.f17964d);
-                this.f17947E.remove(this.f17964d);
+                removeView(this.f18505d);
+                this.f18487E.remove(this.f18505d);
             }
         }
-        AppCompatImageButton appCompatImageButton2 = this.f17964d;
+        AppCompatImageButton appCompatImageButton2 = this.f18505d;
         if (appCompatImageButton2 != null) {
             appCompatImageButton2.setImageDrawable(drawable);
         }
@@ -1888,41 +1890,41 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
 
     public void setSubtitle(CharSequence charSequence) {
         if (TextUtils.isEmpty(charSequence)) {
-            AppCompatTextView appCompatTextView = this.f17963c;
+            AppCompatTextView appCompatTextView = this.f18504c;
             if (appCompatTextView != null && p(appCompatTextView)) {
-                removeView(this.f17963c);
-                this.f17947E.remove(this.f17963c);
+                removeView(this.f18504c);
+                this.f18487E.remove(this.f18504c);
             }
         } else {
-            if (this.f17963c == null) {
+            if (this.f18504c == null) {
                 Context context = getContext();
                 AppCompatTextView appCompatTextView2 = new AppCompatTextView(context, null);
-                this.f17963c = appCompatTextView2;
+                this.f18504c = appCompatTextView2;
                 appCompatTextView2.setSingleLine();
-                this.f17963c.setEllipsize(TextUtils.TruncateAt.END);
-                int i10 = this.f17971m;
-                if (i10 != 0) {
-                    this.f17963c.setTextAppearance(context, i10);
+                this.f18504c.setEllipsize(TextUtils.TruncateAt.END);
+                int i7 = this.f18512m;
+                if (i7 != 0) {
+                    this.f18504c.setTextAppearance(context, i7);
                 }
-                ColorStateList colorStateList = this.f17943A;
+                ColorStateList colorStateList = this.f18483A;
                 if (colorStateList != null) {
-                    this.f17963c.setTextColor(colorStateList);
+                    this.f18504c.setTextColor(colorStateList);
                 }
             }
-            if (!p(this.f17963c)) {
-                b(this.f17963c, true);
+            if (!p(this.f18504c)) {
+                b(this.f18504c, true);
             }
         }
-        AppCompatTextView appCompatTextView3 = this.f17963c;
+        AppCompatTextView appCompatTextView3 = this.f18504c;
         if (appCompatTextView3 != null) {
             appCompatTextView3.setText(charSequence);
         }
-        this.f17983y = charSequence;
+        this.f18524y = charSequence;
     }
 
     public void setSubtitleTextColor(ColorStateList colorStateList) {
-        this.f17943A = colorStateList;
-        AppCompatTextView appCompatTextView = this.f17963c;
+        this.f18483A = colorStateList;
+        AppCompatTextView appCompatTextView = this.f18504c;
         if (appCompatTextView != null) {
             appCompatTextView.setTextColor(colorStateList);
         }
@@ -1930,41 +1932,41 @@ public class Toolbar extends ViewGroup implements InterfaceC2666m {
 
     public void setTitle(CharSequence charSequence) {
         if (TextUtils.isEmpty(charSequence)) {
-            AppCompatTextView appCompatTextView = this.f17962b;
+            AppCompatTextView appCompatTextView = this.f18503b;
             if (appCompatTextView != null && p(appCompatTextView)) {
-                removeView(this.f17962b);
-                this.f17947E.remove(this.f17962b);
+                removeView(this.f18503b);
+                this.f18487E.remove(this.f18503b);
             }
         } else {
-            if (this.f17962b == null) {
+            if (this.f18503b == null) {
                 Context context = getContext();
                 AppCompatTextView appCompatTextView2 = new AppCompatTextView(context, null);
-                this.f17962b = appCompatTextView2;
+                this.f18503b = appCompatTextView2;
                 appCompatTextView2.setSingleLine();
-                this.f17962b.setEllipsize(TextUtils.TruncateAt.END);
-                int i10 = this.f17970l;
-                if (i10 != 0) {
-                    this.f17962b.setTextAppearance(context, i10);
+                this.f18503b.setEllipsize(TextUtils.TruncateAt.END);
+                int i7 = this.f18511l;
+                if (i7 != 0) {
+                    this.f18503b.setTextAppearance(context, i7);
                 }
                 ColorStateList colorStateList = this.z;
                 if (colorStateList != null) {
-                    this.f17962b.setTextColor(colorStateList);
+                    this.f18503b.setTextColor(colorStateList);
                 }
             }
-            if (!p(this.f17962b)) {
-                b(this.f17962b, true);
+            if (!p(this.f18503b)) {
+                b(this.f18503b, true);
             }
         }
-        AppCompatTextView appCompatTextView3 = this.f17962b;
+        AppCompatTextView appCompatTextView3 = this.f18503b;
         if (appCompatTextView3 != null) {
             appCompatTextView3.setText(charSequence);
         }
-        this.f17982x = charSequence;
+        this.f18523x = charSequence;
     }
 
     public void setTitleTextColor(ColorStateList colorStateList) {
         this.z = colorStateList;
-        AppCompatTextView appCompatTextView = this.f17962b;
+        AppCompatTextView appCompatTextView = this.f18503b;
         if (appCompatTextView != null) {
             appCompatTextView.setTextColor(colorStateList);
         }

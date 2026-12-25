@@ -1,62 +1,62 @@
 package androidx.lifecycle;
 
-import ef.C1872m;
-import ef.InterfaceC1863h0;
+import p104gf.C1955m;
+import p104gf.InterfaceC1946h0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class K implements InterfaceC1216t {
+public final class K implements InterfaceC1248t {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ EnumC1211n f19861a;
+    public final /* synthetic */ EnumC1243n f20411a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Oe.v f19862b;
+    public final /* synthetic */ Qe.v f20412b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ ef.B f19863c;
+    public final /* synthetic */ p104gf.B f20413c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ EnumC1211n f19864d;
+    public final /* synthetic */ EnumC1243n f20414d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ C1872m f19865e;
+    public final /* synthetic */ C1955m f20415e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final /* synthetic */ p217of.c f19866f;
+    public final /* synthetic */ p246qf.c f20416f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final /* synthetic */ Ee.i f19867g;
+    public final /* synthetic */ Ge.j f20417g;
 
     /* JADX WARN: Multi-variable type inference failed */
-    public K(EnumC1211n enumC1211n, Oe.v vVar, ef.B b4, EnumC1211n enumC1211n2, C1872m c1872m, p217of.c cVar, Ne.f fVar) {
-        this.f19861a = enumC1211n;
-        this.f19862b = vVar;
-        this.f19863c = b4;
-        this.f19864d = enumC1211n2;
-        this.f19865e = c1872m;
-        this.f19866f = cVar;
-        this.f19867g = (Ee.i) fVar;
+    public K(EnumC1243n enumC1243n, Qe.v vVar, p104gf.B b4, EnumC1243n enumC1243n2, C1955m c1955m, p246qf.c cVar, Pe.f fVar) {
+        this.f20411a = enumC1243n;
+        this.f20412b = vVar;
+        this.f20413c = b4;
+        this.f20414d = enumC1243n2;
+        this.f20415e = c1955m;
+        this.f20416f = cVar;
+        this.f20417g = (Ge.j) fVar;
     }
 
-    /* JADX WARN: Type inference failed for: r2v0, types: [Ee.i, Ne.f] */
-    @Override // androidx.lifecycle.InterfaceC1216t
-    public final void c(InterfaceC1218v interfaceC1218v, EnumC1211n enumC1211n) {
-        EnumC1211n enumC1211n2 = this.f19861a;
-        Oe.v vVar = this.f19862b;
-        if (enumC1211n == enumC1211n2) {
-            vVar.f11156a = ef.D.F(this.f19863c, null, null, new A0.g(this.f19866f, (Ne.f) this.f19867g, (Ce.d) null), 3);
+    /* JADX WARN: Type inference failed for: r2v0, types: [Ge.j, Pe.f] */
+    @Override // androidx.lifecycle.InterfaceC1248t
+    public final void c(InterfaceC1250v interfaceC1250v, EnumC1243n enumC1243n) {
+        EnumC1243n enumC1243n2 = this.f20411a;
+        Qe.v vVar = this.f20412b;
+        if (enumC1243n == enumC1243n2) {
+            vVar.f12326a = p104gf.D.F(this.f20413c, null, null, new A0.g(this.f20416f, (Pe.f) this.f20417g, (Ee.e) null), 3);
             return;
         }
-        if (enumC1211n == this.f19864d) {
-            InterfaceC1863h0 interfaceC1863h0 = (InterfaceC1863h0) vVar.f11156a;
-            if (interfaceC1863h0 != null) {
-                interfaceC1863h0.d(null);
+        if (enumC1243n == this.f20414d) {
+            InterfaceC1946h0 interfaceC1946h0 = (InterfaceC1946h0) vVar.f12326a;
+            if (interfaceC1946h0 != null) {
+                interfaceC1946h0.d(null);
             }
-            vVar.f11156a = null;
+            vVar.f12326a = null;
         }
-        if (enumC1211n == EnumC1211n.ON_DESTROY) {
-            this.f19865e.resumeWith(p357ye.A.f48718a);
+        if (enumC1243n == EnumC1243n.ON_DESTROY) {
+            this.f20415e.resumeWith(Ae.C.f1672a);
         }
     }
 }

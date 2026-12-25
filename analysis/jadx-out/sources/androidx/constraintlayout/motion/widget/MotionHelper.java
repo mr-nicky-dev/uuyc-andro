@@ -6,20 +6,20 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.constraintlayout.widget.ConstraintHelper;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import p063e2.c;
-import p076f2.q;
+import p064e2.c;
+import p078f2.q;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MotionHelper extends ConstraintHelper implements c {
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public boolean f18689i;
+    public boolean f19229i;
     public boolean j;
     public float k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public View[] f18690l;
+    public View[] f19230l;
 
     public float getProgress() {
         return this.k;
@@ -29,12 +29,12 @@ public class MotionHelper extends ConstraintHelper implements c {
     public final void i(AttributeSet attributeSet) {
         super.i(attributeSet);
         if (attributeSet != null) {
-            TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, q.f35222h);
+            TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, q.f34278h);
             int indexCount = typedArrayObtainStyledAttributes.getIndexCount();
-            for (int i10 = 0; i10 < indexCount; i10++) {
-                int index = typedArrayObtainStyledAttributes.getIndex(i10);
+            for (int i7 = 0; i7 < indexCount; i7++) {
+                int index = typedArrayObtainStyledAttributes.getIndex(i7);
                 if (index == 1) {
-                    this.f18689i = typedArrayObtainStyledAttributes.getBoolean(index, this.f18689i);
+                    this.f19229i = typedArrayObtainStyledAttributes.getBoolean(index, this.f19229i);
                 } else if (index == 0) {
                     this.j = typedArrayObtainStyledAttributes.getBoolean(index, this.j);
                 }
@@ -45,20 +45,20 @@ public class MotionHelper extends ConstraintHelper implements c {
 
     public void setProgress(float f10) {
         this.k = f10;
-        int i10 = 0;
-        if (this.f18740b > 0) {
-            this.f18690l = h((ConstraintLayout) getParent());
-            while (i10 < this.f18740b) {
-                View view = this.f18690l[i10];
-                i10++;
+        int i7 = 0;
+        if (this.f19280b > 0) {
+            this.f19230l = h((ConstraintLayout) getParent());
+            while (i7 < this.f19280b) {
+                View view = this.f19230l[i7];
+                i7++;
             }
             return;
         }
         ViewGroup viewGroup = (ViewGroup) getParent();
         int childCount = viewGroup.getChildCount();
-        while (i10 < childCount) {
-            viewGroup.getChildAt(i10);
-            i10++;
+        while (i7 < childCount) {
+            viewGroup.getChildAt(i7);
+            i7++;
         }
     }
 }

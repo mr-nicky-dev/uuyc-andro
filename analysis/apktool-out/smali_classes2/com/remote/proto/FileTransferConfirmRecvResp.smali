@@ -1,6 +1,6 @@
 .class public final Lcom/remote/proto/FileTransferConfirmRecvResp;
 .super Lcom/remote/proto/FileTransferFtpRecvResp;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -25,7 +25,7 @@
 
 
 # virtual methods
-.method public final c(Lbc/q3;)V
+.method public final c(Ldc/q3;)V
     .locals 2
 
     .line 1
@@ -33,12 +33,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object p1, p1, Lbc/q3;->f:Lbc/k3;
+    iget-object p1, p1, Ldc/q3;->f:Ldc/k3;
 
     .line 7
     .line 8
@@ -46,7 +46,7 @@
 
     .line 9
     .line 10
-    iget-wide v0, p1, Lbc/k3;->g:J
+    iget-wide v0, p1, Ldc/k3;->g:J
 
     .line 11
     .line 12
@@ -54,11 +54,11 @@
 
     .line 13
     .line 14
-    iget-object p1, p1, Lbc/k3;->f:Lbc/m3;
+    iget-object p1, p1, Ldc/k3;->f:Ldc/m3;
 
     .line 15
     .line 16
-    invoke-virtual {p0, p1}, Lcom/remote/proto/FileTransferFtpRecvResp;->d(Lbc/m3;)V
+    invoke-virtual {p0, p1}, Lcom/remote/proto/FileTransferFtpRecvResp;->d(Ldc/m3;)V
 
     .line 17
     .line 18

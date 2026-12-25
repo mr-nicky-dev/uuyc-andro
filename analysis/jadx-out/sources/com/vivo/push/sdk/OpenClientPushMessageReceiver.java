@@ -7,7 +7,7 @@ import com.vivo.push.model.UnvarnishedMessage;
 import com.vivo.push.util.t;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class OpenClientPushMessageReceiver extends BasePushMessageReceiver {
     @Override // com.vivo.push.sdk.BasePushMessageReceiver, com.vivo.push.sdk.PushMessageCallback
@@ -21,8 +21,8 @@ public abstract class OpenClientPushMessageReceiver extends BasePushMessageRecei
     }
 
     @Override // com.vivo.push.sdk.BasePushMessageReceiver, com.vivo.push.sdk.PushMessageCallback
-    public final void onBind(Context context, int i10, String str) {
-        super.onBind(context, i10, str);
+    public final void onBind(Context context, int i7, String str) {
+        super.onBind(context, i7, str);
     }
 
     @Override // com.vivo.push.sdk.BasePushMessageReceiver, com.vivo.push.sdk.PushMessageCallback
@@ -31,13 +31,13 @@ public abstract class OpenClientPushMessageReceiver extends BasePushMessageRecei
     }
 
     @Override // com.vivo.push.sdk.BasePushMessageReceiver, com.vivo.push.sdk.PushMessageCallback
-    public final void onListTags(Context context, int i10, List<String> list, String str) {
-        super.onListTags(context, i10, list, str);
+    public final void onListTags(Context context, int i7, List<String> list, String str) {
+        super.onListTags(context, i7, list, str);
     }
 
     @Override // com.vivo.push.sdk.BasePushMessageReceiver, com.vivo.push.sdk.PushMessageCallback
-    public final void onLog(Context context, String str, int i10, boolean z) {
-        super.onLog(context, str, i10, z);
+    public final void onLog(Context context, String str, int i7, boolean z) {
+        super.onLog(context, str, i7, z);
     }
 
     @Override // com.vivo.push.sdk.PushMessageCallback
@@ -46,13 +46,13 @@ public abstract class OpenClientPushMessageReceiver extends BasePushMessageRecei
     }
 
     @Override // com.vivo.push.sdk.BasePushMessageReceiver, com.vivo.push.sdk.PushMessageCallback
-    public final void onPublish(Context context, int i10, String str) {
-        super.onPublish(context, i10, str);
+    public final void onPublish(Context context, int i7, String str) {
+        super.onPublish(context, i7, str);
     }
 
     @Override // com.vivo.push.sdk.BasePushMessageReceiver, com.vivo.push.sdk.PushMessageCallback
-    public final void onUnBind(Context context, int i10, String str) {
-        super.onUnBind(context, i10, str);
+    public final void onUnBind(Context context, int i7, String str) {
+        super.onUnBind(context, i7, str);
     }
 
     @Override // com.vivo.push.sdk.BasePushMessageReceiver, com.vivo.push.sdk.PushMessageCallback
@@ -71,18 +71,18 @@ public abstract class OpenClientPushMessageReceiver extends BasePushMessageRecei
     }
 
     @Override // com.vivo.push.sdk.BasePushMessageReceiver, com.vivo.push.sdk.PushMessageCallback
-    public final void onDelAlias(Context context, int i10, List<String> list, List<String> list2, String str) {
+    public final void onDelAlias(Context context, int i7, List<String> list, List<String> list2, String str) {
     }
 
     @Override // com.vivo.push.sdk.BasePushMessageReceiver, com.vivo.push.sdk.PushMessageCallback
-    public final void onDelTags(Context context, int i10, List<String> list, List<String> list2, String str) {
+    public final void onDelTags(Context context, int i7, List<String> list, List<String> list2, String str) {
     }
 
     @Override // com.vivo.push.sdk.BasePushMessageReceiver, com.vivo.push.sdk.PushMessageCallback
-    public final void onSetAlias(Context context, int i10, List<String> list, List<String> list2, String str) {
+    public final void onSetAlias(Context context, int i7, List<String> list, List<String> list2, String str) {
     }
 
     @Override // com.vivo.push.sdk.BasePushMessageReceiver, com.vivo.push.sdk.PushMessageCallback
-    public final void onSetTags(Context context, int i10, List<String> list, List<String> list2, String str) {
+    public final void onSetTags(Context context, int i7, List<String> list, List<String> list2, String str) {
     }
 }

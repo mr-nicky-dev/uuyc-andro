@@ -1,38 +1,71 @@
-.class public interface abstract LX9/b;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final LX9/b;
+.super LGe/c;
+
+
+# instance fields
+.field public synthetic a:Ljava/lang/Object;
+
+.field public b:I
+
+.field public final synthetic c:LC0/U;
+
+
+# direct methods
+.method public constructor <init>(LC0/U;LEe/e;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, LX9/b;->c:LC0/U;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract b()Lhf/J;
-.end method
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
-.method public abstract d(Landroid/graphics/PointF;)V
-.end method
+    .line 1
+    iput-object p1, p0, LX9/b;->a:Ljava/lang/Object;
 
-.method public abstract f()V
-.end method
+    .line 2
+    .line 3
+    iget p1, p0, LX9/b;->b:I
 
-.method public abstract g()V
-.end method
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
 
-.method public abstract j()V
-.end method
+    .line 6
+    .line 7
+    or-int/2addr p1, v0
 
-.method public abstract k()Lhf/J;
-.end method
+    .line 8
+    iput p1, p0, LX9/b;->b:I
 
-.method public abstract l(Landroid/graphics/PointF;)V
-.end method
+    .line 9
+    .line 10
+    iget-object p1, p0, LX9/b;->c:LC0/U;
 
-.method public abstract m()Lhf/X;
-.end method
+    .line 11
+    .line 12
+    const/4 v0, 0x0
 
-.method public abstract n()Z
-.end method
+    .line 13
+    invoke-virtual {p1, v0, p0}, LC0/U;->b(Ljava/lang/Object;LEe/e;)Ljava/lang/Object;
 
-.method public abstract o()V
-.end method
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
 
-.method public abstract p()V
+    .line 17
+    return-object p1
 .end method

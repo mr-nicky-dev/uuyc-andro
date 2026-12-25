@@ -11,30 +11,30 @@ import org.json.JSONObject;
 public class h {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static volatile h f30448b;
+    private static volatile h f29665b;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public Context f30449a;
+    public Context f29666a;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private ExecutorService f30450c = Executors.newSingleThreadExecutor();
+    private ExecutorService f29667c = Executors.newSingleThreadExecutor();
 
     private h() {
     }
 
     public static h a() {
-        if (f30448b == null) {
+        if (f29665b == null) {
             synchronized (h.class) {
                 try {
-                    if (f30448b == null) {
-                        f30448b = new h();
+                    if (f29665b == null) {
+                        f29665b = new h();
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f30448b;
+        return f29665b;
     }
 
     public static String b() {
@@ -61,11 +61,11 @@ public class h {
     }
 
     public static String g() {
-        String str = z.f30515f;
+        String str = z.f29732f;
         if (((str == null || str.length() == 0 || str.trim().length() == 0 || "null".equals(str)) ? Boolean.TRUE : Boolean.FALSE).booleanValue()) {
-            z.f30515f = "msv6.wosms.cn";
+            z.f29732f = "msv6.wosms.cn";
         }
-        return z.f30515f;
+        return z.f29732f;
     }
 
     public static String h() {
@@ -73,8 +73,8 @@ public class h {
     }
 
     public static void i() {
-        x.f30505a = false;
-        x.f30506b = false;
+        x.f29722a = false;
+        x.f29723b = false;
     }
 
     public static void j() {
@@ -103,7 +103,7 @@ public class h {
     }
 
     public static boolean b(String str) {
-        z.f30515f = str;
+        z.f29732f = str;
         return true;
     }
 
@@ -125,8 +125,8 @@ public class h {
         throw new UnsupportedOperationException("Method not decompiled: com.unicom.online.account.kernel.h.a(java.lang.String):java.lang.String");
     }
 
-    private static void a(int i10, g gVar, String str) {
-        af.d("type:" + i10 + "\nmsg:" + str);
+    private static void a(int i7, g gVar, String str) {
+        af.d("type:" + i7 + "\nmsg:" + str);
         try {
             JSONObject jSONObject = new JSONObject();
             jSONObject.put("resultCode", 1);
@@ -153,15 +153,15 @@ public class h {
         return i.a(context, str, str2, str3);
     }
 
-    public final boolean a(String str, int i10, int i11, g gVar) {
-        if (this.f30449a == null || TextUtils.isEmpty(ag.b()) || TextUtils.isEmpty(ag.c())) {
-            a(i11, gVar, "sdk未初始化");
+    public final boolean a(String str, int i7, int i10, g gVar) {
+        if (this.f29666a == null || TextUtils.isEmpty(ag.b()) || TextUtils.isEmpty(ag.c())) {
+            a(i10, gVar, "sdk未初始化");
             return false;
         }
         ah.b();
         ah.e(str);
         ah.c();
-        ag.c(i10);
+        ag.c(i7);
         return true;
     }
 }

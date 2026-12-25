@@ -1,6 +1,6 @@
 .class public abstract Lcom/remote/proto/FileTransferFtpRecvReq;
 .super Lcom/remote/proto/RecvRpcRequest;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -26,7 +26,7 @@
 
 
 # virtual methods
-.method public final b(Lbc/i6;)V
+.method public final b(Ldc/i6;)V
     .locals 1
 
     .line 1
@@ -34,12 +34,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object p1, p1, Lbc/i6;->k:Lbc/o3;
+    iget-object p1, p1, Ldc/i6;->k:Ldc/o3;
 
     .line 7
     .line 8
@@ -47,7 +47,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {p0, p1}, Lcom/remote/proto/FileTransferFtpRecvReq;->c(Lbc/o3;)V
+    invoke-virtual {p0, p1}, Lcom/remote/proto/FileTransferFtpRecvReq;->c(Ldc/o3;)V
 
     .line 11
     .line 12
@@ -56,5 +56,5 @@
     return-void
 .end method
 
-.method public abstract c(Lbc/o3;)V
+.method public abstract c(Ldc/o3;)V
 .end method

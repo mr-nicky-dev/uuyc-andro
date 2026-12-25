@@ -1,37 +1,71 @@
 .class public final LY9/a;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
 
 
 # instance fields
-.field public final a:Z
+.field public synthetic a:Ljava/lang/Object;
 
-.field public final b:Z
+.field public b:I
 
-.field public final c:Ljava/lang/String;
+.field public final synthetic c:LC0/U;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;ZZ)V
+.method public constructor <init>(LC0/U;LEe/e;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LY9/a;->c:LC0/U;
 
     .line 2
     .line 3
-    .line 4
-    iput-boolean p2, p0, LY9/a;->a:Z
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
+    .line 4
     .line 5
     .line 6
-    iput-boolean p3, p0, LY9/a;->b:Z
+    return-void
+.end method
 
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, LY9/a;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    iget p1, p0, LY9/a;->b:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
+
+    .line 6
     .line 7
+    or-int/2addr p1, v0
+
     .line 8
-    iput-object p1, p0, LY9/a;->c:Ljava/lang/String;
+    iput p1, p0, LY9/a;->b:I
 
     .line 9
     .line 10
-    return-void
+    iget-object p1, p0, LY9/a;->c:LC0/U;
+
+    .line 11
+    .line 12
+    const/4 v0, 0x0
+
+    .line 13
+    invoke-virtual {p1, v0, p0}, LC0/U;->b(Ljava/lang/Object;LEe/e;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    return-object p1
 .end method

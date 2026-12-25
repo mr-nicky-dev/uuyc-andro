@@ -1,59 +1,119 @@
 .class public final Lw/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:Landroid/hardware/camera2/params/OutputConfiguration;
-
-.field public b:Ljava/lang/String;
-
-.field public c:J
+.field public final a:Lw/k;
 
 
 # direct methods
-.method public constructor <init>(Landroid/hardware/camera2/params/OutputConfiguration;)V
-    .locals 2
+.method public constructor <init>(ILandroid/view/Surface;)V
+    .locals 3
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    const/16 v1, 0x21
+
+    if-lt v0, v1, :cond_0
+
     .line 3
+    new-instance v0, Lw/n;
+
     .line 4
-    const-wide/16 v0, 0x1
+    new-instance v1, Landroid/hardware/camera2/params/OutputConfiguration;
+
+    invoke-direct {v1, p1, p2}, Landroid/hardware/camera2/params/OutputConfiguration;-><init>(ILandroid/view/Surface;)V
 
     .line 5
+    invoke-direct {v0, v1}, Lw/k;-><init>(Ljava/lang/Object;)V
+
     .line 6
-    iput-wide v0, p0, Lw/i;->c:J
+    iput-object v0, p0, Lw/i;->a:Lw/k;
+
+    return-void
+
+    :cond_0
+    const/16 v1, 0x1c
+
+    if-lt v0, v1, :cond_1
 
     .line 7
+    new-instance v0, Lw/m;
+
     .line 8
-    iput-object p1, p0, Lw/i;->a:Landroid/hardware/camera2/params/OutputConfiguration;
+    new-instance v1, Lw/l;
+
+    new-instance v2, Landroid/hardware/camera2/params/OutputConfiguration;
+
+    invoke-direct {v2, p1, p2}, Landroid/hardware/camera2/params/OutputConfiguration;-><init>(ILandroid/view/Surface;)V
+
+    invoke-direct {v1, v2}, Lw/l;-><init>(Landroid/hardware/camera2/params/OutputConfiguration;)V
 
     .line 9
+    invoke-direct {v0, v1}, Lw/k;-><init>(Ljava/lang/Object;)V
+
     .line 10
+    iput-object v0, p0, Lw/i;->a:Lw/k;
+
+    return-void
+
+    .line 11
+    :cond_1
+    new-instance v0, Lw/k;
+
+    .line 12
+    new-instance v1, Lw/j;
+
+    new-instance v2, Landroid/hardware/camera2/params/OutputConfiguration;
+
+    invoke-direct {v2, p1, p2}, Landroid/hardware/camera2/params/OutputConfiguration;-><init>(ILandroid/view/Surface;)V
+
+    invoke-direct {v1, v2}, Lw/j;-><init>(Landroid/hardware/camera2/params/OutputConfiguration;)V
+
+    .line 13
+    invoke-direct {v0, v1}, Lw/k;-><init>(Ljava/lang/Object;)V
+
+    .line 14
+    iput-object v0, p0, Lw/i;->a:Lw/k;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lw/k;)V
+    .locals 0
+
+    .line 15
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 16
+    iput-object p1, p0, Lw/i;->a:Lw/k;
+
     return-void
 .end method
 
 
 # virtual methods
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 6
+    .locals 1
 
     .line 1
     instance-of v0, p1, Lw/i;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
-    .line 4
     if-nez v0, :cond_0
 
+    .line 4
     .line 5
+    const/4 p1, 0x0
+
     .line 6
-    return v1
+    return p1
 
     .line 7
     :cond_0
@@ -61,150 +121,44 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lw/i;->a:Landroid/hardware/camera2/params/OutputConfiguration;
+    iget-object p1, p1, Lw/i;->a:Lw/k;
 
     .line 10
     .line 11
-    iget-object v2, p1, Lw/i;->a:Landroid/hardware/camera2/params/OutputConfiguration;
+    iget-object v0, p0, Lw/i;->a:Lw/k;
 
     .line 12
     .line 13
-    invoke-static {v0, v2}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {v0, p1}, Lw/k;->equals(Ljava/lang/Object;)Z
 
     .line 14
     .line 15
     .line 16
-    move-result v0
-
-    .line 17
-    if-eqz v0, :cond_1
-
-    .line 18
-    .line 19
-    iget-wide v2, p0, Lw/i;->c:J
-
-    .line 20
-    .line 21
-    iget-wide v4, p1, Lw/i;->c:J
-
-    .line 22
-    .line 23
-    cmp-long v0, v2, v4
-
-    .line 24
-    .line 25
-    if-nez v0, :cond_1
-
-    .line 26
-    .line 27
-    iget-object v0, p0, Lw/i;->b:Ljava/lang/String;
-
-    .line 28
-    .line 29
-    iget-object p1, p1, Lw/i;->b:Ljava/lang/String;
-
-    .line 30
-    .line 31
-    invoke-static {v0, p1}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 32
-    .line 33
-    .line 34
     move-result p1
 
-    .line 35
-    if-eqz p1, :cond_1
-
-    .line 36
-    .line 37
-    const/4 p1, 0x1
-
-    .line 38
+    .line 17
     return p1
-
-    .line 39
-    :cond_1
-    return v1
 .end method
 
 .method public final hashCode()I
-    .locals 4
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lw/i;->a:Landroid/hardware/camera2/params/OutputConfiguration;
+    iget-object v0, p0, Lw/i;->a:Lw/k;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/hardware/camera2/params/OutputConfiguration;->hashCode()I
+    iget-object v0, v0, Lw/k;->a:Ljava/lang/Object;
 
     .line 4
     .line 5
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
     .line 6
-    move-result v0
-
     .line 7
-    const/16 v1, 0x1f
-
     .line 8
+    move-result v0
+
     .line 9
-    xor-int/2addr v0, v1
-
-    .line 10
-    shl-int/lit8 v1, v0, 0x5
-
-    .line 11
-    .line 12
-    sub-int/2addr v1, v0
-
-    .line 13
-    iget-object v0, p0, Lw/i;->b:Ljava/lang/String;
-
-    .line 14
-    .line 15
-    if-nez v0, :cond_0
-
-    .line 16
-    .line 17
-    const/4 v0, 0x0
-
-    .line 18
-    goto :goto_0
-
-    .line 19
-    :cond_0
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
-
-    .line 20
-    .line 21
-    .line 22
-    move-result v0
-
-    .line 23
-    :goto_0
-    xor-int/2addr v0, v1
-
-    .line 24
-    shl-int/lit8 v1, v0, 0x5
-
-    .line 25
-    .line 26
-    sub-int/2addr v1, v0
-
-    .line 27
-    iget-wide v2, p0, Lw/i;->c:J
-
-    .line 28
-    .line 29
-    invoke-static {v2, v3}, Ljava/lang/Long;->hashCode(J)I
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v0
-
-    .line 33
-    xor-int/2addr v0, v1
-
-    .line 34
     return v0
 .end method

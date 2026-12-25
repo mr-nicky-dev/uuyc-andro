@@ -1,13 +1,7 @@
 package R1;
 
-import android.graphics.Rect;
-import androidx.compose.ui.window.PopupLayout;
-
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class v extends w {
-    @Override // R1.w
-    public final void a(PopupLayout popupLayout, int i10, int i11) {
-        popupLayout.setSystemGestureExclusionRects(D5.a.P(new Rect(0, 0, i10, i11)));
-    }
+public interface v {
+    long a(N1.k kVar, long j, N1.m mVar, long j10);
 }

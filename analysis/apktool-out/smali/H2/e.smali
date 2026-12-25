@@ -1,10 +1,10 @@
 .class public final LH2/e;
-.super Lm5/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lt5/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic c:LH2/f;
+.field public final synthetic d:LH2/f;
 
 
 # direct methods
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LH2/e;->c:LH2/f;
+    iput-object p1, p0, LH2/e;->d:LH2/f;
 
     .line 5
     .line 6
@@ -26,11 +26,11 @@
 
 
 # virtual methods
-.method public final n0(Ljava/lang/Throwable;)V
+.method public final C(Ljava/lang/Throwable;)V
     .locals 1
 
     .line 1
-    iget-object v0, p0, LH2/e;->c:LH2/f;
+    iget-object v0, p0, LH2/e;->d:LH2/f;
 
     .line 2
     .line 3
@@ -46,23 +46,23 @@
     return-void
 .end method
 
-.method public final o0(LU3/i;)V
-    .locals 6
+.method public final D(Lld/d;)V
+    .locals 8
 
     .line 1
-    iget-object v0, p0, LH2/e;->c:LH2/f;
+    iget-object v0, p0, LH2/e;->d:LH2/f;
 
     .line 2
     .line 3
-    iput-object p1, v0, LH2/f;->c:LU3/i;
+    iput-object p1, v0, LH2/f;->c:Lld/d;
 
     .line 4
     .line 5
-    new-instance p1, Lq5/d;
+    new-instance v1, Lq5/d;
 
     .line 6
     .line 7
-    iget-object v1, v0, LH2/f;->c:LU3/i;
+    iget-object p1, v0, LH2/f;->c:Lld/d;
 
     .line 8
     .line 9
@@ -90,7 +90,7 @@
 
     .line 20
     .line 21
-    invoke-static {}, LH2/p;->a()Ljava/util/Set;
+    invoke-static {}, LH2/o;->a()Ljava/util/Set;
 
     .line 22
     .line 23
@@ -102,7 +102,7 @@
 
     .line 26
     :cond_0
-    invoke-static {}, LXe/p;->v()Ljava/util/Set;
+    invoke-static {}, Lw7/c;->y()Ljava/util/Set;
 
     .line 27
     .line 28
@@ -111,143 +111,258 @@
 
     .line 30
     :goto_0
-    invoke-direct {p1, v1, v3, v2, v4}, Lq5/d;-><init>(LU3/i;Lio/sentry/hints/i;LH2/d;Ljava/util/Set;)V
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     .line 31
     .line 32
     .line 33
-    iput-object p1, v0, LH2/f;->b:Lq5/d;
+    iput-object v3, v1, Lq5/d;->a:Ljava/lang/Object;
 
     .line 34
     .line 35
-    iget-object p1, v0, LH2/f;->a:LH2/k;
+    iput-object p1, v1, Lq5/d;->b:Ljava/lang/Object;
 
     .line 36
     .line 37
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iput-object v2, v1, Lq5/d;->c:Ljava/lang/Object;
 
     .line 38
     .line 39
-    .line 40
-    new-instance v0, Ljava/util/ArrayList;
+    invoke-interface {v4}, Ljava/util/Set;->isEmpty()Z
 
+    .line 40
     .line 41
     .line 42
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    move-result p1
 
     .line 43
+    if-eqz p1, :cond_1
+
     .line 44
     .line 45
-    iget-object v1, p1, LH2/k;->a:Ljava/util/concurrent/locks/ReentrantReadWriteLock;
+    goto :goto_2
 
     .line 46
-    .line 47
-    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantReadWriteLock;->writeLock()Ljava/util/concurrent/locks/Lock;
+    :cond_1
+    invoke-interface {v4}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
 
+    .line 47
     .line 48
     .line 49
+    move-result-object p1
+
     .line 50
-    move-result-object v1
+    :goto_1
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     .line 51
-    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->lock()V
-
     .line 52
     .line 53
+    move-result v2
+
     .line 54
-    const/4 v1, 0x1
+    if-eqz v2, :cond_2
 
     .line 55
-    :try_start_0
-    iput v1, p1, LH2/k;->c:I
-
     .line 56
-    .line 57
-    iget-object v1, p1, LH2/k;->b:LX/g;
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
+    .line 57
     .line 58
     .line 59
-    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+    move-result-object v2
 
     .line 60
+    check-cast v2, [I
+
     .line 61
     .line 62
-    iget-object v1, p1, LH2/k;->b:LX/g;
+    move-object v3, v2
 
     .line 63
-    .line 64
-    invoke-virtual {v1}, LX/g;->clear()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    new-instance v2, Ljava/lang/String;
 
+    .line 64
     .line 65
+    const/4 v4, 0x0
+
     .line 66
+    array-length v5, v3
+
     .line 67
-    iget-object v1, p1, LH2/k;->a:Ljava/util/concurrent/locks/ReentrantReadWriteLock;
+    invoke-direct {v2, v3, v4, v5}, Ljava/lang/String;-><init>([III)V
 
     .line 68
     .line 69
-    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantReadWriteLock;->writeLock()Ljava/util/concurrent/locks/Lock;
-
     .line 70
+    new-instance v7, LH2/r;
+
     .line 71
     .line 72
-    move-result-object v1
+    const/4 v3, 0x0
 
     .line 73
-    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->unlock()V
+    invoke-direct {v7, v2, v3}, LH2/r;-><init>(Ljava/lang/String;I)V
 
     .line 74
     .line 75
     .line 76
-    iget-object v1, p1, LH2/k;->d:Landroid/os/Handler;
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
 
     .line 77
     .line 78
-    new-instance v2, LA3/o;
-
     .line 79
+    move-result v4
+
     .line 80
-    iget p1, p1, LH2/k;->c:I
+    const/4 v5, 0x1
 
     .line 81
+    const/4 v6, 0x1
+
     .line 82
-    const/4 v3, 0x0
+    invoke-virtual/range {v1 .. v7}, Lq5/d;->r(Ljava/lang/CharSequence;IIIZLH2/p;)Ljava/lang/Object;
 
     .line 83
-    invoke-direct {v2, v0, p1, v3}, LA3/o;-><init>(Ljava/util/List;ILjava/lang/Throwable;)V
-
     .line 84
     .line 85
+    goto :goto_1
+
     .line 86
-    invoke-virtual {v1, v2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+    :cond_2
+    :goto_2
+    iput-object v1, v0, LH2/f;->b:Lq5/d;
 
     .line 87
     .line 88
-    .line 89
-    return-void
+    iget-object p1, v0, LH2/f;->a:LH2/k;
 
+    .line 89
     .line 90
-    :catchall_0
-    move-exception v0
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 91
-    iget-object p1, p1, LH2/k;->a:Ljava/util/concurrent/locks/ReentrantReadWriteLock;
-
     .line 92
     .line 93
-    invoke-virtual {p1}, Ljava/util/concurrent/locks/ReentrantReadWriteLock;->writeLock()Ljava/util/concurrent/locks/Lock;
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 94
     .line 95
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
     .line 96
-    move-result-object p1
-
     .line 97
-    invoke-interface {p1}, Ljava/util/concurrent/locks/Lock;->unlock()V
-
     .line 98
+    iget-object v1, p1, LH2/k;->a:Ljava/util/concurrent/locks/ReentrantReadWriteLock;
+
     .line 99
     .line 100
+    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantReadWriteLock;->writeLock()Ljava/util/concurrent/locks/Lock;
+
+    .line 101
+    .line 102
+    .line 103
+    move-result-object v1
+
+    .line 104
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->lock()V
+
+    .line 105
+    .line 106
+    .line 107
+    const/4 v1, 0x1
+
+    .line 108
+    :try_start_0
+    iput v1, p1, LH2/k;->c:I
+
+    .line 109
+    .line 110
+    iget-object v1, p1, LH2/k;->b:LX/g;
+
+    .line 111
+    .line 112
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
+
+    .line 113
+    .line 114
+    .line 115
+    iget-object v1, p1, LH2/k;->b:LX/g;
+
+    .line 116
+    .line 117
+    invoke-virtual {v1}, LX/g;->clear()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 118
+    .line 119
+    .line 120
+    iget-object v1, p1, LH2/k;->a:Ljava/util/concurrent/locks/ReentrantReadWriteLock;
+
+    .line 121
+    .line 122
+    invoke-virtual {v1}, Ljava/util/concurrent/locks/ReentrantReadWriteLock;->writeLock()Ljava/util/concurrent/locks/Lock;
+
+    .line 123
+    .line 124
+    .line 125
+    move-result-object v1
+
+    .line 126
+    invoke-interface {v1}, Ljava/util/concurrent/locks/Lock;->unlock()V
+
+    .line 127
+    .line 128
+    .line 129
+    iget-object v1, p1, LH2/k;->d:Landroid/os/Handler;
+
+    .line 130
+    .line 131
+    new-instance v2, LA3/o;
+
+    .line 132
+    .line 133
+    iget p1, p1, LH2/k;->c:I
+
+    .line 134
+    .line 135
+    const/4 v3, 0x0
+
+    .line 136
+    invoke-direct {v2, v0, p1, v3}, LA3/o;-><init>(Ljava/util/List;ILjava/lang/Throwable;)V
+
+    .line 137
+    .line 138
+    .line 139
+    invoke-virtual {v1, v2}, Landroid/os/Handler;->post(Ljava/lang/Runnable;)Z
+
+    .line 140
+    .line 141
+    .line 142
+    return-void
+
+    .line 143
+    :catchall_0
+    move-exception v0
+
+    .line 144
+    iget-object p1, p1, LH2/k;->a:Ljava/util/concurrent/locks/ReentrantReadWriteLock;
+
+    .line 145
+    .line 146
+    invoke-virtual {p1}, Ljava/util/concurrent/locks/ReentrantReadWriteLock;->writeLock()Ljava/util/concurrent/locks/Lock;
+
+    .line 147
+    .line 148
+    .line 149
+    move-result-object p1
+
+    .line 150
+    invoke-interface {p1}, Ljava/util/concurrent/locks/Lock;->unlock()V
+
+    .line 151
+    .line 152
+    .line 153
     throw v0
 .end method

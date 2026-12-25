@@ -1,6 +1,6 @@
 .class public final Lcom/remote/widget/view/CustomViewPager;
 .super Landroidx/viewpager/widget/ViewPager;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
@@ -73,7 +73,7 @@
 
     .line 26
     .line 27
-    invoke-static {v3, v4}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 28
     .line 29
@@ -106,7 +106,7 @@
 
     .line 43
     .line 44
-    invoke-static {v4, v5}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v5}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 45
     .line 46

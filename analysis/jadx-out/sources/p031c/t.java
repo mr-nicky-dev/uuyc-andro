@@ -1,23 +1,23 @@
 package p031c;
 
-import Ne.d;
-import Oe.l;
+import Pe.d;
+import Qe.l;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class t extends l implements d {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f21943b;
+    public final /* synthetic */ int f21236b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ y f21944c;
+    public final /* synthetic */ y f21237c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ t(y yVar, int i10) {
+    public /* synthetic */ t(y yVar, int i7) {
         super(1);
-        this.f21943b = i10;
-        this.f21944c = yVar;
+        this.f21236b = i7;
+        this.f21237c = yVar;
     }
 
     /* JADX WARN: Code duplicated, block: B:27:0x0065  */
@@ -38,23 +38,23 @@ public final class t extends l implements d {
         	at jadx.core.dex.visitors.regions.IfRegionVisitor.process(IfRegionVisitor.java:44)
         	at jadx.core.dex.visitors.regions.IfRegionVisitor.visit(IfRegionVisitor.java:30)
         */
-    @Override // Ne.d
-    public final java.lang.Object e(java.lang.Object r5) {
+    @Override // Pe.d
+    public final java.lang.Object f(java.lang.Object r5) {
         /*
             r4 = this;
-            int r0 = r4.f21943b
+            int r0 = r4.f21236b
             switch(r0) {
                 case 0: goto L39;
                 default: goto L5;
             }
         L5:
-            c.a r5 = (p031c.C1455a) r5
+            c.a r5 = (p031c.C1255a) r5
             java.lang.String r0 = "backEvent"
-            Oe.k.e(r5, r0)
-            c.y r0 = r4.f21944c
-            c.s r1 = r0.f21959c
+            Qe.k.e(r5, r0)
+            c.y r0 = r4.f21237c
+            c.s r1 = r0.f21252c
             if (r1 != 0) goto L31
-            ze.j r0 = r0.f21958b
+            Be.j r0 = r0.f21251b
             int r1 = r0.a()
             java.util.ListIterator r0 = r0.listIterator(r1)
         L1c:
@@ -63,7 +63,7 @@ public final class t extends l implements d {
             java.lang.Object r1 = r0.previous()
             r2 = r1
             c.s r2 = (p031c.s) r2
-            boolean r2 = r2.f21940a
+            boolean r2 = r2.f21233a
             if (r2 == 0) goto L1c
             goto L2f
         L2e:
@@ -74,14 +74,14 @@ public final class t extends l implements d {
             if (r1 == 0) goto L36
             r1.c(r5)
         L36:
-            ye.A r5 = p357ye.A.f48718a
+            Ae.C r5 = Ae.C.f1672a
             return r5
         L39:
-            c.a r5 = (p031c.C1455a) r5
+            c.a r5 = (p031c.C1255a) r5
             java.lang.String r0 = "backEvent"
-            Oe.k.e(r5, r0)
-            c.y r0 = r4.f21944c
-            ze.j r1 = r0.f21958b
+            Qe.k.e(r5, r0)
+            c.y r0 = r4.f21237c
+            Be.j r1 = r0.f21251b
             int r2 = r1.a()
             java.util.ListIterator r1 = r1.listIterator(r2)
         L4c:
@@ -90,24 +90,24 @@ public final class t extends l implements d {
             java.lang.Object r2 = r1.previous()
             r3 = r2
             c.s r3 = (p031c.s) r3
-            boolean r3 = r3.f21940a
+            boolean r3 = r3.f21233a
             if (r3 == 0) goto L4c
             goto L5f
         L5e:
             r2 = 0
         L5f:
             c.s r2 = (p031c.s) r2
-            c.s r1 = r0.f21959c
+            c.s r1 = r0.f21252c
             if (r1 == 0) goto L68
             r0.c()
         L68:
-            r0.f21959c = r2
+            r0.f21252c = r2
             if (r2 == 0) goto L6f
             r2.d(r5)
         L6f:
-            ye.A r5 = p357ye.A.f48718a
+            Ae.C r5 = Ae.C.f1672a
             return r5
         */
-        throw new UnsupportedOperationException("Method not decompiled: p031c.t.e(java.lang.Object):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: p031c.t.f(java.lang.Object):java.lang.Object");
     }
 }

@@ -1,6 +1,6 @@
 .class public final La1/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -373,7 +373,7 @@
 
     .line 189
     .line 190
-    new-instance v6, LB1/T;
+    new-instance v6, LB1/S;
 
     .line 191
     .line 192
@@ -381,12 +381,12 @@
 
     .line 193
     .line 194
-    invoke-direct {v6, v13}, LB1/T;-><init>(I)V
+    invoke-direct {v6, v13}, LB1/S;-><init>(I)V
 
     .line 195
     .line 196
     .line 197
-    new-instance v7, LB1/T;
+    new-instance v7, LB1/S;
 
     .line 198
     .line 199
@@ -394,7 +394,7 @@
 
     .line 200
     .line 201
-    invoke-direct {v7, v14}, LB1/T;-><init>(I)V
+    invoke-direct {v7, v14}, LB1/S;-><init>(I)V
 
     .line 202
     .line 203
@@ -1224,7 +1224,7 @@
 
     .line 658
     .line 659
-    new-instance v3, LB1/T;
+    new-instance v3, LB1/S;
 
     .line 660
     .line 661
@@ -1232,12 +1232,12 @@
 
     .line 662
     .line 663
-    invoke-direct {v3, v5}, LB1/T;-><init>(I)V
+    invoke-direct {v3, v5}, LB1/S;-><init>(I)V
 
     .line 664
     .line 665
     .line 666
-    new-instance v5, LB1/T;
+    new-instance v5, LB1/S;
 
     .line 667
     .line 668
@@ -1245,7 +1245,7 @@
 
     .line 669
     .line 670
-    invoke-direct {v5, v6}, LB1/T;-><init>(I)V
+    invoke-direct {v5, v6}, LB1/S;-><init>(I)V
 
     .line 671
     .line 672
@@ -1310,7 +1310,7 @@
 
     .line 702
     .line 703
-    new-instance v5, LB1/T;
+    new-instance v5, LB1/S;
 
     .line 704
     .line 705
@@ -1318,12 +1318,12 @@
 
     .line 706
     .line 707
-    invoke-direct {v5, v14}, LB1/T;-><init>(I)V
+    invoke-direct {v5, v14}, LB1/S;-><init>(I)V
 
     .line 708
     .line 709
     .line 710
-    new-instance v14, LB1/T;
+    new-instance v14, LB1/S;
 
     .line 711
     .line 712
@@ -1335,7 +1335,7 @@
 
     .line 715
     .line 716
-    invoke-direct {v14, v0}, LB1/T;-><init>(I)V
+    invoke-direct {v14, v0}, LB1/S;-><init>(I)V
 
     .line 717
     .line 718

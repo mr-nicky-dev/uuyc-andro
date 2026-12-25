@@ -14,7 +14,7 @@ import com.netease.ntunisdk.modules.permission.common.PermissionConstant;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PermissionUtils {
     private static final String CLASS_NAME = "uikit_sdk_config";
@@ -104,23 +104,23 @@ public class PermissionUtils {
 
     public static int[] getGrantResults(Context context, String... strArr) {
         int[] iArr = new int[strArr.length];
-        for (int i10 = 0; i10 < strArr.length; i10++) {
-            if (checkPermissionExists(strArr[i10]) && hasPermission(context, strArr[i10])) {
-                iArr[i10] = 0;
+        for (int i7 = 0; i7 < strArr.length; i7++) {
+            if (checkPermissionExists(strArr[i7]) && hasPermission(context, strArr[i7])) {
+                iArr[i7] = 0;
             } else {
-                iArr[i10] = -1;
+                iArr[i7] = -1;
             }
         }
         return iArr;
     }
 
-    public static void goSetting(int i10, String str, Activity activity, Fragment fragment) {
+    public static void goSetting(int i7, String str, Activity activity, Fragment fragment) {
         try {
             Intent intent = new Intent();
             intent.putExtra("permission", str);
             intent.setAction("android.settings.APPLICATION_DETAILS_SETTINGS");
             intent.setData(Uri.fromParts("package", activity.getPackageName(), null));
-            fragment.startActivityForResult(intent, i10);
+            fragment.startActivityForResult(intent, i7);
         } catch (Exception e5) {
             LogModule.d(TAG, "goSetting Exception: " + e5);
         }
@@ -128,18 +128,18 @@ public class PermissionUtils {
 
     public static boolean grantOrNotAskAgain(Context context, String[] strArr) {
         int length = strArr.length;
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
-            if (i10 >= length) {
+            if (i7 >= length) {
                 return true;
             }
-            String str = strArr[i10];
+            String str = strArr[i7];
             boolean z = getBoolean(context, PermissionConstant.PERMISSION_NEVER_AGAIN + str, false);
             boolean z2 = checkPermissionExists(str) && hasPermission(context, str);
             if (!z && !z2) {
                 return false;
             }
-            i10++;
+            i7++;
         }
     }
 
@@ -175,18 +175,18 @@ public class PermissionUtils {
 
     public static String joinString(int[] iArr) {
         StringBuilder sb2 = new StringBuilder();
-        for (int i10 : iArr) {
-            sb2.append(i10);
+        for (int i7 : iArr) {
+            sb2.append(i7);
             sb2.append(",");
         }
         return sb2.substring(0, sb2.length() - 1);
     }
 
     public static void putAllAskAgain(Activity activity, int[] iArr, String... strArr) {
-        for (int i10 = 0; i10 < strArr.length; i10++) {
-            if (!activity.shouldShowRequestPermissionRationale(strArr[i10]) && iArr[i10] == -1) {
-                iArr[i10] = -2;
-                putBoolean(activity, PermissionConstant.PERMISSION_NEVER_AGAIN + strArr[i10], true);
+        for (int i7 = 0; i7 < strArr.length; i7++) {
+            if (!activity.shouldShowRequestPermissionRationale(strArr[i7]) && iArr[i7] == -1) {
+                iArr[i7] = -2;
+                putBoolean(activity, PermissionConstant.PERMISSION_NEVER_AGAIN + strArr[i7], true);
             }
         }
     }
@@ -218,8 +218,8 @@ public class PermissionUtils {
         if (iArr.length == 0) {
             return false;
         }
-        for (int i10 : iArr) {
-            if (i10 != 0) {
+        for (int i7 : iArr) {
+            if (i7 != 0) {
                 return false;
             }
         }

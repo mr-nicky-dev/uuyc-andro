@@ -1,14 +1,14 @@
 .class public final LV2/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:LOe/e;
+.field public final a:LQe/e;
 
 
 # direct methods
-.method public constructor <init>(LOe/e;)V
+.method public constructor <init>(LQe/e;)V
     .locals 0
 
     .line 1
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LV2/e;->a:LOe/e;
+    iput-object p1, p0, LV2/e;->a:LQe/e;
 
     .line 5
     .line 6

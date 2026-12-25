@@ -1,63 +1,106 @@
-.class public abstract LM3/p;
+.class public final synthetic LM3/p;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements Ln3/c;
 
 
-# static fields
-.field public static final a:Ljava/lang/String;
-
-.field public static final b:J
+# instance fields
+.field public final synthetic a:Landroid/content/Context;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public synthetic constructor <init>(Landroid/content/Context;)V
+    .locals 0
 
     .line 1
-    const-string v0, "UnfinishedWorkListener"
+    iput-object p1, p0, LM3/p;->a:Landroid/content/Context;
 
     .line 2
     .line 3
-    invoke-static {v0}, LL3/q;->f(Ljava/lang/String;)Ljava/lang/String;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    move-result-object v0
+    return-void
+.end method
 
+
+# virtual methods
+.method public a(Ln3/b;)Ln3/d;
+    .locals 6
+
+    .line 1
+    iget-object v2, p1, Ln3/b;->b:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    iget-object v3, p1, Ln3/b;->c:LE9/J;
+
+    .line 4
+    .line 5
+    const-string p1, "callback"
+
+    .line 6
     .line 7
-    const-string v1, "tagWithPrefix(\"UnfinishedWorkListener\")"
+    invoke-static {v3, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 8
     .line 9
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 10
+    if-eqz v2, :cond_0
+
     .line 11
     .line 12
-    sput-object v0, LM3/p;->a:Ljava/lang/String;
+    invoke-virtual {v2}, Ljava/lang/String;->length()I
 
     .line 13
     .line 14
-    sget-object v0, Ljava/util/concurrent/TimeUnit;->HOURS:Ljava/util/concurrent/TimeUnit;
-
     .line 15
+    move-result p1
+
     .line 16
-    const-wide/16 v1, 0x1
+    if-eqz p1, :cond_0
 
     .line 17
     .line 18
-    invoke-virtual {v0, v1, v2}, Ljava/util/concurrent/TimeUnit;->toMillis(J)J
+    new-instance v0, Lo3/h;
 
     .line 19
     .line 20
-    .line 21
-    move-result-wide v0
+    iget-object v1, p0, LM3/p;->a:Landroid/content/Context;
 
+    .line 21
     .line 22
-    sput-wide v0, LM3/p;->b:J
+    const/4 v4, 0x1
 
     .line 23
+    move v5, v4
+
     .line 24
-    return-void
+    invoke-direct/range {v0 .. v5}, Lo3/h;-><init>(Landroid/content/Context;Ljava/lang/String;LE9/J;ZZ)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-object v0
+
+    .line 28
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    .line 29
+    .line 30
+    const-string v0, "Must set a non-null database name to a configuration that uses the no backup directory."
+
+    .line 31
+    .line 32
+    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 33
+    .line 34
+    .line 35
+    throw p1
 .end method

@@ -1,82 +1,103 @@
 package E8;
 
-import p115hf.Z;
+import Ae.C;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class r extends Ee.i implements Ne.f {
+public final class r extends Ge.j implements Pe.f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f5199a;
+    public final /* synthetic */ int f5147a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ s f5200b;
+    public int f5148b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final /* synthetic */ u f5149c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ r(s sVar, Ce.d dVar, int i10) {
-        super(2, dVar);
-        this.f5199a = i10;
-        this.f5200b = sVar;
+    public /* synthetic */ r(u uVar, Ee.e eVar, int i7) {
+        super(2, eVar);
+        this.f5147a = i7;
+        this.f5149c = uVar;
     }
 
-    @Override // Ee.a
-    public final Ce.d create(Object obj, Ce.d dVar) {
-        switch (this.f5199a) {
+    @Override // Ge.a
+    public final Ee.e create(Object obj, Ee.e eVar) {
+        switch (this.f5147a) {
             case 0:
-                return new r(this.f5200b, dVar, 0);
+                return new r(this.f5149c, eVar, 0);
+            case 1:
+                return new r(this.f5149c, eVar, 1);
             default:
-                return new r(this.f5200b, dVar, 1);
+                return new r(this.f5149c, eVar, 2);
         }
     }
 
-    @Override // Ne.f
+    @Override // Pe.f
     public final Object invoke(Object obj, Object obj2) {
-        ef.B b4 = (ef.B) obj;
-        Ce.d dVar = (Ce.d) obj2;
-        switch (this.f5199a) {
+        p104gf.B b4 = (p104gf.B) obj;
+        Ee.e eVar = (Ee.e) obj2;
+        switch (this.f5147a) {
             case 0:
-                r rVar = (r) create(b4, dVar);
-                p357ye.A a10 = p357ye.A.f48718a;
-                rVar.invokeSuspend(a10);
-                return a10;
-            default:
-                r rVar2 = (r) create(b4, dVar);
-                p357ye.A a11 = p357ye.A.f48718a;
-                rVar2.invokeSuspend(a11);
-                return a11;
+                break;
+            case 1:
+                break;
         }
+        return ((r) create(b4, eVar)).invokeSuspend(C.f1672a);
     }
 
-    @Override // Ee.a
+    @Override // Ge.a
     public final Object invokeSuspend(Object obj) {
-        int i10 = this.f5199a;
-        p357ye.A a10 = p357ye.A.f48718a;
-        s sVar = this.f5200b;
-        switch (i10) {
+        switch (this.f5147a) {
             case 0:
-                De.a aVar = De.a.f4909a;
-                p179m5.b.R(obj);
-                i iVar = sVar.f5201d;
-                iVar.getClass();
-                p131ie.a aVar2 = C8.a.f3456a;
-                aVar2.getClass();
-                aVar2.f37703a.putInt("key_login_way_tab", 0);
-                Z z = iVar.f5159i;
-                j jVar = j.f5172d;
-                z.getClass();
-                z.m(null, jVar);
-                Y4.b.F("login_scan");
-                p179m5.b.L(sVar.f16613c, new p(sVar, null, 3));
-                break;
+                Fe.a aVar = Fe.a.f6699a;
+                int i7 = this.f5148b;
+                u uVar = this.f5149c;
+                if (i7 == 0) {
+                    Y4.b.P(obj);
+                    this.f5148b = 1;
+                    if (u.m(uVar, false, this) == aVar) {
+                        return aVar;
+                    }
+                } else {
+                    if (i7 != 1) {
+                        throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+                    }
+                    Y4.b.P(obj);
+                }
+                K8.a.h(uVar.n());
+                return C.f1672a;
+            case 1:
+                Fe.a aVar2 = Fe.a.f6699a;
+                int i10 = this.f5148b;
+                if (i10 != 0) {
+                    if (i10 != 1) {
+                        throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+                    }
+                    Y4.b.P(obj);
+                    return obj;
+                }
+                Y4.b.P(obj);
+                this.f5148b = 1;
+                Object objM = u.m(this.f5149c, true, this);
+                return objM == aVar2 ? aVar2 : objM;
             default:
-                De.a aVar3 = De.a.f4909a;
-                p179m5.b.R(obj);
-                i iVar2 = sVar.f5201d;
-                iVar2.f5158h.k();
-                iVar2.s(((Boolean) iVar2.f5168t.getValue()).booleanValue(), true);
-                Y4.b.F("login");
-                break;
+                Fe.a aVar3 = Fe.a.f6699a;
+                int i11 = this.f5148b;
+                if (i11 == 0) {
+                    Y4.b.P(obj);
+                    this.f5148b = 1;
+                    if (u.l(this.f5149c, this) == aVar3) {
+                        return aVar3;
+                    }
+                } else {
+                    if (i11 != 1) {
+                        throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+                    }
+                    Y4.b.P(obj);
+                }
+                return C.f1672a;
         }
-        return a10;
     }
 }

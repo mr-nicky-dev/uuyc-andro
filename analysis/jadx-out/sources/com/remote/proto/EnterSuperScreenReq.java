@@ -1,60 +1,60 @@
 package com.remote.proto;
 
-import Oe.k;
-import Uf.m;
-import p027bc.C1226a2;
-import p027bc.C1262e2;
-import p027bc.C1302i6;
-import p027bc.C1374q6;
-import p027bc.EnumC1253d2;
-import p129ic.f;
-import p179m5.a;
+import Qe.k;
+import Wf.m;
+import p057dc.C1416a2;
+import p057dc.C1452e2;
+import p057dc.C1492i6;
+import p057dc.C1564q6;
+import p057dc.EnumC1443d2;
+import p155kc.a;
+import p155kc.f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class EnterSuperScreenReq extends SendRpcRequest {
 
-    /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final EnumC1253d2 f29567n;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final EnumC1443d2 f28782d;
 
-    /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final C1374q6 f29568o;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final C1564q6 f28783e;
 
-    /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public final Integer f29569p;
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final Integer f28784f;
 
-    /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public final boolean f29570q;
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public final boolean f28785g;
 
-    public EnterSuperScreenReq(EnumC1253d2 enumC1253d2, C1374q6 c1374q6, Integer num) {
+    public EnterSuperScreenReq(EnumC1443d2 enumC1443d2, C1564q6 c1564q6, Integer num) {
         super(0);
-        this.f29567n = enumC1253d2;
-        this.f29568o = c1374q6;
-        this.f29569p = num;
-        this.f29570q = true;
+        this.f28782d = enumC1443d2;
+        this.f28783e = c1564q6;
+        this.f28784f = num;
+        this.f28785g = true;
     }
 
     @Override // com.remote.proto.SendRpcRequest
-    public final C1302i6 Q() {
-        Integer num = this.f29569p;
-        return new C1302i6(null, null, null, null, null, null, null, null, null, null, null, null, null, null, new C1262e2(this.f29567n, this.f29568o, 0, num != null ? new C1226a2(num.intValue(), m.f14340d) : null, m.f14340d), null, null, null, null, null, null, null, -33554433, 3);
+    public final C1492i6 K0() {
+        Integer num = this.f28784f;
+        return new C1492i6(null, null, null, null, null, null, null, null, null, null, null, null, null, null, new C1452e2(this.f28782d, this.f28783e, 0, num != null ? new C1416a2(num.intValue(), m.f15221d) : null, m.f15221d), null, null, null, null, null, null, null, -33554433, 3);
     }
 
     @Override // com.remote.proto.SendRpcRequest
-    public final boolean S(f fVar) {
+    public final boolean M0(f fVar) {
         k.e(fVar, "deviceAttr");
-        int iOrdinal = this.f29567n.ordinal();
+        int iOrdinal = this.f28782d.ordinal();
         if (iOrdinal == 1) {
-            return a.H(fVar, p129ic.a.f37662W);
+            return U3.f.G(fVar, a.f40348W);
         }
         if (iOrdinal != 2) {
             return false;
         }
-        return a.H(fVar, p129ic.a.f37663X);
+        return U3.f.G(fVar, a.f40349X);
     }
 
     @Override // com.remote.proto.SendRpcRequest
-    public final boolean T() {
-        return this.f29570q;
+    public final boolean N0() {
+        return this.f28785g;
     }
 }

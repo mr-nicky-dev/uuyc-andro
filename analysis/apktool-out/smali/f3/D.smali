@@ -1,6 +1,6 @@
 .class public abstract Lf3/D;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -56,10 +56,10 @@
 
 
 # virtual methods
-.method public abstract c()I
+.method public abstract a()I
 .end method
 
-.method public d(I)J
+.method public c(I)J
     .locals 2
 
     .line 1
@@ -96,7 +96,7 @@
     return-void
 .end method
 
-.method public final h(I)V
+.method public final i(I)V
     .locals 3
 
     .line 1
@@ -118,7 +118,7 @@
     return-void
 .end method
 
-.method public final i(ILjava/lang/Object;)V
+.method public final j(ILjava/lang/Object;)V
     .locals 2
 
     .line 1
@@ -137,21 +137,21 @@
     return-void
 .end method
 
-.method public j(Landroidx/recyclerview/widget/RecyclerView;)V
+.method public k(Landroidx/recyclerview/widget/RecyclerView;)V
     .locals 0
 
     .line 1
     return-void
 .end method
 
-.method public abstract k(Lf3/b0;I)V
+.method public abstract l(Lf3/b0;I)V
 .end method
 
 .method public m(Lf3/b0;ILjava/util/List;)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Lf3/D;->k(Lf3/b0;I)V
+    invoke-virtual {p0, p1, p2}, Lf3/D;->l(Lf3/b0;I)V
 
     .line 2
     .line 3

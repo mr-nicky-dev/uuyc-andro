@@ -1,6 +1,6 @@
 .class public final LU5/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Le6/i;
@@ -9,13 +9,13 @@
 # instance fields
 .field public final a:Ljava/lang/String;
 
-.field public final b:LNe/a;
+.field public final b:LPe/a;
 
 .field public final c:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;LNe/a;)V
+.method public constructor <init>(Ljava/lang/String;LPe/a;)V
     .locals 1
 
     .line 1
@@ -23,7 +23,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -37,7 +37,7 @@
 
     .line 10
     .line 11
-    iput-object p2, p0, LU5/c;->b:LNe/a;
+    iput-object p2, p0, LU5/c;->b:LPe/a;
 
     .line 12
     .line 13
@@ -50,15 +50,15 @@
 
 
 # virtual methods
-.method public final a()LUf/G;
+.method public final a()LWf/G;
     .locals 1
 
     .line 1
-    iget-object v0, p0, LU5/c;->b:LNe/a;
+    iget-object v0, p0, LU5/c;->b:LPe/a;
 
     .line 2
     .line 3
-    invoke-interface {v0}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v0}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -66,7 +66,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LUf/G;
+    check-cast v0, LWf/G;
 
     .line 8
     .line 9
@@ -124,7 +124,7 @@
 
     .line 21
     .line 22
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 23
     .line 24

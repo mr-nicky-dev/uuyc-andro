@@ -1,9 +1,9 @@
 .class public final La1/p;
-.super LOe/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # instance fields
@@ -28,7 +28,7 @@
     const/4 p1, 0x1
 
     .line 6
-    invoke-direct {p0, p1}, LOe/l;-><init>(I)V
+    invoke-direct {p0, p1}, LQe/l;-><init>(I)V
 
     .line 7
     .line 8
@@ -38,7 +38,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 9
 
     .line 1
@@ -71,7 +71,7 @@
 
     .line 15
     .line 16
-    invoke-interface {v2, v0, v1}, La1/i;->h(D)D
+    invoke-interface {v2, v0, v1}, La1/i;->i(D)D
 
     .line 17
     .line 18
@@ -93,7 +93,7 @@
     float-to-double v7, p1
 
     .line 26
-    invoke-static/range {v3 .. v8}, Lt5/a;->t(DDD)D
+    invoke-static/range {v3 .. v8}, Lw7/c;->l(DDD)D
 
     .line 27
     .line 28
@@ -147,7 +147,7 @@
     float-to-double v4, p1
 
     .line 51
-    invoke-static/range {v0 .. v5}, Lt5/a;->t(DDD)D
+    invoke-static/range {v0 .. v5}, Lw7/c;->l(DDD)D
 
     .line 52
     .line 53
@@ -155,7 +155,7 @@
     move-result-wide v0
 
     .line 55
-    invoke-interface {v6, v0, v1}, La1/i;->h(D)D
+    invoke-interface {v6, v0, v1}, La1/i;->i(D)D
 
     .line 56
     .line 57

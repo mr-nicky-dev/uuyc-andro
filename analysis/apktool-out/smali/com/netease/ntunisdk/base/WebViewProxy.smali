@@ -1,6 +1,6 @@
 .class public Lcom/netease/ntunisdk/base/WebViewProxy;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -197,7 +197,7 @@
     .line 10
     iget-object v0, p0, Lcom/netease/ntunisdk/base/WebViewProxy;->g:Landroid/webkit/WebView;
 
-    invoke-static {v0}, Lcom/huawei/hms/framework/common/a;->u(Landroid/webkit/WebView;)V
+    invoke-static {v0}, Lc1/f;->r(Landroid/webkit/WebView;)V
 
     .line 11
     :cond_0
@@ -685,7 +685,7 @@
     const-string v2, "WebViewProxy [init] isSupportBackKey:"
 
     .line 69
-    invoke-static {p1, v2, v0}, Lc0/c0;->r(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v2, v0}, Lcom/meizu/cloud/pushsdk/handler/e;->r(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 70
     iget-object v0, p0, Lcom/netease/ntunisdk/base/WebViewProxy;->h:Landroid/app/Dialog;

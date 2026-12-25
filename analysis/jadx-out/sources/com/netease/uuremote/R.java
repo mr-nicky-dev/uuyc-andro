@@ -4,234 +4,112 @@ package com.netease.uuremote;
 public final class R {
 
     public static final class anim {
-
-        /* JADX INFO: renamed from: i, reason: collision with root package name */
-        public static final int f28021i = 0x7f010000;
-
-        /* JADX INFO: renamed from: g, reason: collision with root package name */
-        public static final int f28022g = 0x7f010002;
+        public static final int i = 0x7f010000;
+        public static final int g = 0x7f010002;
         public static final int ai = 0x7f010003;
         public static final int ay = 0x7f010004;
-
-        /* JADX INFO: renamed from: w, reason: collision with root package name */
-        public static final int f28023w = 0x7f010005;
-
-        /* JADX INFO: renamed from: y, reason: collision with root package name */
-        public static final int f28024y = 0x7f01000a;
+        public static final int w = 0x7f010005;
+        public static final int y = 0x7f01000a;
         public static final int ag = 0x7f01000b;
         public static final int ak = 0x7f01000c;
-
-        /* JADX INFO: renamed from: v, reason: collision with root package name */
-        public static final int f28025v = 0x7f01000d;
+        public static final int v = 0x7f01000d;
         public static final int ao = 0x7f01000e;
-
-        /* JADX INFO: renamed from: m, reason: collision with root package name */
-        public static final int f28026m = 0x7f01000f;
-
-        /* JADX INFO: renamed from: o, reason: collision with root package name */
-        public static final int f28027o = 0x7f010010;
+        public static final int m = 0x7f01000f;
+        public static final int o = 0x7f010010;
         public static final int ad = 0x7f010011;
         public static final int ax = 0x7f010012;
-
-        /* JADX INFO: renamed from: l, reason: collision with root package name */
-        public static final int f28028l = 0x7f010013;
-
-        /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public static final int f28029e = 0x7f010014;
-
-        /* JADX INFO: renamed from: t, reason: collision with root package name */
-        public static final int f28030t = 0x7f010015;
-
-        /* JADX INFO: renamed from: f, reason: collision with root package name */
-        public static final int f28031f = 0x7f010016;
+        public static final int l = 0x7f010013;
+        public static final int e = 0x7f010014;
+        public static final int t = 0x7f010015;
+        public static final int f = 0x7f010016;
         public static final int az = 0x7f010017;
-
-        /* JADX INFO: renamed from: n, reason: collision with root package name */
-        public static final int f28032n = 0x7f010018;
+        public static final int n = 0x7f010018;
         public static final int ah = 0x7f010019;
         public static final int aj = 0x7f01001c;
-
-        /* JADX INFO: renamed from: a1, reason: collision with root package name */
-        public static final int f28033a1 = 0x7f01001d;
-
-        /* JADX INFO: renamed from: s, reason: collision with root package name */
-        public static final int f28034s = 0x7f01001e;
-
-        /* JADX INFO: renamed from: a0, reason: collision with root package name */
-        public static final int f28035a0 = 0x7f01001f;
+        public static final int a1 = 0x7f01001d;
+        public static final int s = 0x7f01001e;
+        public static final int a0 = 0x7f01001f;
         public static final int as = 0x7f010025;
-
-        /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public static final int f28036d = 0x7f010026;
+        public static final int d = 0x7f010026;
         public static final int k = 0x7f010027;
-
-        /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public static final int f28037c = 0x7f010028;
+        public static final int c = 0x7f010028;
         public static final int am = 0x7f010029;
-
-        /* JADX INFO: renamed from: ae, reason: collision with root package name */
-        public static final int f28038ae = 0x7f01002a;
+        public static final int ae = 0x7f01002a;
         public static final int an = 0x7f01002b;
-
-        /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final int f28039b = 0x7f01002c;
-
-        /* JADX INFO: renamed from: h, reason: collision with root package name */
-        public static final int f28040h = 0x7f01002d;
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28041a = 0x7f01002e;
+        public static final int b = 0x7f01002c;
+        public static final int h = 0x7f01002d;
+        public static final int a = 0x7f01002e;
         public static final int ap = 0x7f01002f;
-
-        /* JADX INFO: renamed from: ac, reason: collision with root package name */
-        public static final int f28042ac = 0x7f010030;
+        public static final int ac = 0x7f010030;
         public static final int aq = 0x7f010031;
-
-        /* JADX INFO: renamed from: u, reason: collision with root package name */
-        public static final int f28043u = 0x7f010032;
-
-        /* JADX INFO: renamed from: ab, reason: collision with root package name */
-        public static final int f28044ab = 0x7f010033;
-
-        /* JADX INFO: renamed from: p, reason: collision with root package name */
-        public static final int f28045p = 0x7f010034;
-
-        /* JADX INFO: renamed from: af, reason: collision with root package name */
-        public static final int f28046af = 0x7f010035;
-
-        /* JADX INFO: renamed from: x, reason: collision with root package name */
-        public static final int f28047x = 0x7f010036;
-
-        /* JADX INFO: renamed from: r, reason: collision with root package name */
-        public static final int f28048r = 0x7f010037;
+        public static final int u = 0x7f010032;
+        public static final int ab = 0x7f010033;
+        public static final int p = 0x7f010034;
+        public static final int af = 0x7f010035;
+        public static final int x = 0x7f010036;
+        public static final int r = 0x7f010037;
         public static final int ar = 0x7f01003a;
         public static final int al = 0x7f01003b;
         public static final int j = 0x7f01003c;
-
-        /* JADX INFO: renamed from: a2, reason: collision with root package name */
-        public static final int f28049a2 = 0x7f010041;
+        public static final int a2 = 0x7f010041;
         public static final int au = 0x7f010042;
         public static final int av = 0x7f010043;
         public static final int aw = 0x7f010044;
-
-        /* JADX INFO: renamed from: aa, reason: collision with root package name */
-        public static final int f28050aa = 0x7f010045;
+        public static final int aa = 0x7f010045;
         public static final int at = 0x7f010046;
-
-        /* JADX INFO: renamed from: q, reason: collision with root package name */
-        public static final int f28051q = 0x7f010048;
+        public static final int q = 0x7f010048;
         public static final int z = 0x7f010049;
     }
 
     public static final class animator {
         public static final int ag = 0x7f020000;
-
-        /* JADX INFO: renamed from: l, reason: collision with root package name */
-        public static final int f28052l = 0x7f020001;
+        public static final int l = 0x7f020001;
         public static final int am = 0x7f020002;
-
-        /* JADX INFO: renamed from: p, reason: collision with root package name */
-        public static final int f28053p = 0x7f020003;
-
-        /* JADX INFO: renamed from: n, reason: collision with root package name */
-        public static final int f28054n = 0x7f020004;
-
-        /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public static final int f28055e = 0x7f020005;
+        public static final int p = 0x7f020003;
+        public static final int n = 0x7f020004;
+        public static final int e = 0x7f020005;
         public static final int j = 0x7f020006;
-
-        /* JADX INFO: renamed from: g, reason: collision with root package name */
-        public static final int f28056g = 0x7f020007;
-
-        /* JADX INFO: renamed from: ab, reason: collision with root package name */
-        public static final int f28057ab = 0x7f020008;
-
-        /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public static final int f28058c = 0x7f020009;
-
-        /* JADX INFO: renamed from: f, reason: collision with root package name */
-        public static final int f28059f = 0x7f02000a;
-
-        /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public static final int f28060d = 0x7f02000b;
-
-        /* JADX INFO: renamed from: s, reason: collision with root package name */
-        public static final int f28061s = 0x7f02000c;
-
-        /* JADX INFO: renamed from: r, reason: collision with root package name */
-        public static final int f28062r = 0x7f02000d;
-
-        /* JADX INFO: renamed from: h, reason: collision with root package name */
-        public static final int f28063h = 0x7f020010;
-
-        /* JADX INFO: renamed from: u, reason: collision with root package name */
-        public static final int f28064u = 0x7f020011;
-
-        /* JADX INFO: renamed from: y, reason: collision with root package name */
-        public static final int f28065y = 0x7f020012;
-
-        /* JADX INFO: renamed from: aa, reason: collision with root package name */
-        public static final int f28066aa = 0x7f020013;
-
-        /* JADX INFO: renamed from: i, reason: collision with root package name */
-        public static final int f28067i = 0x7f020014;
+        public static final int g = 0x7f020007;
+        public static final int ab = 0x7f020008;
+        public static final int c = 0x7f020009;
+        public static final int f = 0x7f02000a;
+        public static final int d = 0x7f02000b;
+        public static final int s = 0x7f02000c;
+        public static final int r = 0x7f02000d;
+        public static final int h = 0x7f020010;
+        public static final int u = 0x7f020011;
+        public static final int y = 0x7f020012;
+        public static final int aa = 0x7f020013;
+        public static final int i = 0x7f020014;
         public static final int aq = 0x7f020015;
-
-        /* JADX INFO: renamed from: w, reason: collision with root package name */
-        public static final int f28068w = 0x7f020016;
-
-        /* JADX INFO: renamed from: af, reason: collision with root package name */
-        public static final int f28069af = 0x7f020017;
-
-        /* JADX INFO: renamed from: v, reason: collision with root package name */
-        public static final int f28070v = 0x7f020018;
+        public static final int w = 0x7f020016;
+        public static final int af = 0x7f020017;
+        public static final int v = 0x7f020018;
         public static final int aj = 0x7f020019;
         public static final int ao = 0x7f02001e;
         public static final int k = 0x7f02001f;
         public static final int ak = 0x7f020020;
-
-        /* JADX INFO: renamed from: ac, reason: collision with root package name */
-        public static final int f28071ac = 0x7f020021;
-
-        /* JADX INFO: renamed from: q, reason: collision with root package name */
-        public static final int f28072q = 0x7f020022;
+        public static final int ac = 0x7f020021;
+        public static final int q = 0x7f020022;
         public static final int ad = 0x7f020023;
-
-        /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final int f28073b = 0x7f020024;
+        public static final int b = 0x7f020024;
         public static final int ai = 0x7f020025;
-
-        /* JADX INFO: renamed from: m, reason: collision with root package name */
-        public static final int f28074m = 0x7f020026;
-
-        /* JADX INFO: renamed from: t, reason: collision with root package name */
-        public static final int f28075t = 0x7f020027;
+        public static final int m = 0x7f020026;
+        public static final int t = 0x7f020027;
         public static final int z = 0x7f020028;
         public static final int ap = 0x7f020029;
-
-        /* JADX INFO: renamed from: ae, reason: collision with root package name */
-        public static final int f28076ae = 0x7f02002a;
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28077a = 0x7f02002b;
+        public static final int ae = 0x7f02002a;
+        public static final int a = 0x7f02002b;
         public static final int al = 0x7f02002c;
         public static final int ah = 0x7f02002d;
         public static final int an = 0x7f020032;
-
-        /* JADX INFO: renamed from: o, reason: collision with root package name */
-        public static final int f28078o = 0x7f020033;
-
-        /* JADX INFO: renamed from: x, reason: collision with root package name */
-        public static final int f28079x = 0x7f020034;
+        public static final int o = 0x7f020033;
+        public static final int x = 0x7f020034;
     }
 
     public static final class array {
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28080a = 0x7f030000;
-
-        /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final int f28081b = 0x7f030003;
+        public static final int a = 0x7f030000;
+        public static final int b = 0x7f030003;
     }
 
     public static final class attr {
@@ -2920,442 +2798,224 @@ public final class R {
         public static final int v5 = 0x7f070004;
         public static final int ds = 0x7f070005;
         public static final int ri = 0x7f070007;
-
-        /* JADX INFO: renamed from: jd, reason: collision with root package name */
-        public static final int f28082jd = 0x7f070008;
-
-        /* JADX INFO: renamed from: va, reason: collision with root package name */
-        public static final int f28083va = 0x7f070009;
-
-        /* JADX INFO: renamed from: u2, reason: collision with root package name */
-        public static final int f28084u2 = 0x7f07000a;
+        public static final int jd = 0x7f070008;
+        public static final int va = 0x7f070009;
+        public static final int u2 = 0x7f07000a;
         public static final int pt = 0x7f07000c;
-
-        /* JADX INFO: renamed from: h1, reason: collision with root package name */
-        public static final int f28085h1 = 0x7f070010;
-
-        /* JADX INFO: renamed from: tc, reason: collision with root package name */
-        public static final int f28086tc = 0x7f070011;
-
-        /* JADX INFO: renamed from: g3, reason: collision with root package name */
-        public static final int f28087g3 = 0x7f070012;
-
-        /* JADX INFO: renamed from: he, reason: collision with root package name */
-        public static final int f28088he = 0x7f070013;
-
-        /* JADX INFO: renamed from: bc, reason: collision with root package name */
-        public static final int f28089bc = 0x7f070014;
+        public static final int h1 = 0x7f070010;
+        public static final int tc = 0x7f070011;
+        public static final int g3 = 0x7f070012;
+        public static final int he = 0x7f070013;
+        public static final int bc = 0x7f070014;
         public static final int ei = 0x7f070015;
-
-        /* JADX INFO: renamed from: m7, reason: collision with root package name */
-        public static final int f28090m7 = 0x7f070016;
+        public static final int m7 = 0x7f070016;
         public static final int jh = 0x7f070017;
-
-        /* JADX INFO: renamed from: gc, reason: collision with root package name */
-        public static final int f28091gc = 0x7f070018;
+        public static final int gc = 0x7f070018;
         public static final int ik = 0x7f070019;
         public static final int rk = 0x7f07001a;
-
-        /* JADX INFO: renamed from: te, reason: collision with root package name */
-        public static final int f28092te = 0x7f07001b;
-
-        /* JADX INFO: renamed from: ga, reason: collision with root package name */
-        public static final int f28093ga = 0x7f07001c;
-
-        /* JADX INFO: renamed from: x, reason: collision with root package name */
-        public static final int f28094x = 0x7f07001d;
-
-        /* JADX INFO: renamed from: jc, reason: collision with root package name */
-        public static final int f28095jc = 0x7f07001e;
-
-        /* JADX INFO: renamed from: de, reason: collision with root package name */
-        public static final int f28096de = 0x7f07001f;
-
-        /* JADX INFO: renamed from: a0, reason: collision with root package name */
-        public static final int f28097a0 = 0x7f070020;
-
-        /* JADX INFO: renamed from: b1, reason: collision with root package name */
-        public static final int f28098b1 = 0x7f070021;
-
-        /* JADX INFO: renamed from: n6, reason: collision with root package name */
-        public static final int f28099n6 = 0x7f070022;
+        public static final int te = 0x7f07001b;
+        public static final int ga = 0x7f07001c;
+        public static final int x = 0x7f07001d;
+        public static final int jc = 0x7f07001e;
+        public static final int de = 0x7f07001f;
+        public static final int a0 = 0x7f070020;
+        public static final int b1 = 0x7f070021;
+        public static final int n6 = 0x7f070022;
         public static final int iq = 0x7f070023;
         public static final int ht = 0x7f070024;
         public static final int lz = 0x7f070025;
         public static final int tx = 0x7f070026;
-
-        /* JADX INFO: renamed from: qc, reason: collision with root package name */
-        public static final int f28100qc = 0x7f070029;
-
-        /* JADX INFO: renamed from: ia, reason: collision with root package name */
-        public static final int f28101ia = 0x7f07002a;
-
-        /* JADX INFO: renamed from: fd, reason: collision with root package name */
-        public static final int f28102fd = 0x7f07002b;
+        public static final int qc = 0x7f070029;
+        public static final int ia = 0x7f07002a;
+        public static final int fd = 0x7f07002b;
         public static final int pz = 0x7f07002c;
         public static final int sx = 0x7f07002d;
-
-        /* JADX INFO: renamed from: cn, reason: collision with root package name */
-        public static final int f28103cn = 0x7f07002e;
+        public static final int cn = 0x7f07002e;
         public static final int fh = 0x7f07002f;
         public static final int h5 = 0x7f070030;
-
-        /* JADX INFO: renamed from: mb, reason: collision with root package name */
-        public static final int f28104mb = 0x7f070031;
+        public static final int mb = 0x7f070031;
         public static final int rn = 0x7f070032;
         public static final int fx = 0x7f070033;
-
-        /* JADX INFO: renamed from: i3, reason: collision with root package name */
-        public static final int f28105i3 = 0x7f070034;
+        public static final int i3 = 0x7f070034;
         public static final int mx = 0x7f070035;
-
-        /* JADX INFO: renamed from: g1, reason: collision with root package name */
-        public static final int f28106g1 = 0x7f070036;
-
-        /* JADX INFO: renamed from: ff, reason: collision with root package name */
-        public static final int f28107ff = 0x7f070037;
-
-        /* JADX INFO: renamed from: qd, reason: collision with root package name */
-        public static final int f28108qd = 0x7f07003a;
+        public static final int g1 = 0x7f070036;
+        public static final int ff = 0x7f070037;
+        public static final int qd = 0x7f07003a;
         public static final int on = 0x7f07003b;
-
-        /* JADX INFO: renamed from: c2, reason: collision with root package name */
-        public static final int f28109c2 = 0x7f07003c;
+        public static final int c2 = 0x7f07003c;
         public static final int pk = 0x7f07003d;
-
-        /* JADX INFO: renamed from: k7, reason: collision with root package name */
-        public static final int f28110k7 = 0x7f07003e;
+        public static final int k7 = 0x7f07003e;
         public static final int dt = 0x7f07004a;
         public static final int ol = 0x7f070051;
-
-        /* JADX INFO: renamed from: u7, reason: collision with root package name */
-        public static final int f28111u7 = 0x7f070053;
-
-        /* JADX INFO: renamed from: ba, reason: collision with root package name */
-        public static final int f28112ba = 0x7f070054;
-
-        /* JADX INFO: renamed from: wb, reason: collision with root package name */
-        public static final int f28113wb = 0x7f070055;
-
-        /* JADX INFO: renamed from: md, reason: collision with root package name */
-        public static final int f28114md = 0x7f070056;
+        public static final int u7 = 0x7f070053;
+        public static final int ba = 0x7f070054;
+        public static final int wb = 0x7f070055;
+        public static final int md = 0x7f070056;
         public static final int my = 0x7f070057;
-
-        /* JADX INFO: renamed from: u0, reason: collision with root package name */
-        public static final int f28115u0 = 0x7f070058;
-
-        /* JADX INFO: renamed from: l8, reason: collision with root package name */
-        public static final int f28116l8 = 0x7f070059;
-
-        /* JADX INFO: renamed from: kf, reason: collision with root package name */
-        public static final int f28117kf = 0x7f07005a;
+        public static final int u0 = 0x7f070058;
+        public static final int l8 = 0x7f070059;
+        public static final int kf = 0x7f07005a;
         public static final int no = 0x7f07005b;
         public static final int oo = 0x7f07005c;
         public static final int dk = 0x7f07005e;
-
-        /* JADX INFO: renamed from: h2, reason: collision with root package name */
-        public static final int f28118h2 = 0x7f070061;
-
-        /* JADX INFO: renamed from: l0, reason: collision with root package name */
-        public static final int f28119l0 = 0x7f070062;
+        public static final int h2 = 0x7f070061;
+        public static final int l0 = 0x7f070062;
         public static final int ti = 0x7f070063;
         public static final int up = 0x7f070064;
         public static final int mu = 0x7f070067;
-
-        /* JADX INFO: renamed from: h6, reason: collision with root package name */
-        public static final int f28120h6 = 0x7f070068;
+        public static final int h6 = 0x7f070068;
         public static final int jj = 0x7f07006a;
-
-        /* JADX INFO: renamed from: c0, reason: collision with root package name */
-        public static final int f28121c0 = 0x7f07006b;
-
-        /* JADX INFO: renamed from: v2, reason: collision with root package name */
-        public static final int f28122v2 = 0x7f07006c;
-
-        /* JADX INFO: renamed from: p8, reason: collision with root package name */
-        public static final int f28123p8 = 0x7f07006d;
+        public static final int c0 = 0x7f07006b;
+        public static final int v2 = 0x7f07006c;
+        public static final int p8 = 0x7f07006d;
         public static final int hy = 0x7f07006e;
         public static final int gw = 0x7f07006f;
         public static final int o5 = 0x7f070070;
-
-        /* JADX INFO: renamed from: u4, reason: collision with root package name */
-        public static final int f28124u4 = 0x7f070071;
-
-        /* JADX INFO: renamed from: m3, reason: collision with root package name */
-        public static final int f28125m3 = 0x7f070072;
+        public static final int u4 = 0x7f070071;
+        public static final int m3 = 0x7f070072;
         public static final int tq = 0x7f070073;
-
-        /* JADX INFO: renamed from: rb, reason: collision with root package name */
-        public static final int f28126rb = 0x7f070074;
-
-        /* JADX INFO: renamed from: ud, reason: collision with root package name */
-        public static final int f28127ud = 0x7f070075;
+        public static final int rb = 0x7f070074;
+        public static final int ud = 0x7f070075;
         public static final int ao = 0x7f070076;
         public static final int ak = 0x7f070077;
         public static final int qo = 0x7f070078;
-
-        /* JADX INFO: renamed from: r2, reason: collision with root package name */
-        public static final int f28128r2 = 0x7f070079;
+        public static final int r2 = 0x7f070079;
         public static final int vu = 0x7f07007b;
         public static final int ij = 0x7f07007e;
-
-        /* JADX INFO: renamed from: y, reason: collision with root package name */
-        public static final int f28129y = 0x7f07007f;
-
-        /* JADX INFO: renamed from: e4, reason: collision with root package name */
-        public static final int f28130e4 = 0x7f070080;
-
-        /* JADX INFO: renamed from: p7, reason: collision with root package name */
-        public static final int f28131p7 = 0x7f070081;
-
-        /* JADX INFO: renamed from: a1, reason: collision with root package name */
-        public static final int f28132a1 = 0x7f070083;
+        public static final int y = 0x7f07007f;
+        public static final int e4 = 0x7f070080;
+        public static final int p7 = 0x7f070081;
+        public static final int a1 = 0x7f070083;
         public static final int e8 = 0x7f070084;
         public static final int rq = 0x7f070085;
         public static final int ss = 0x7f070086;
-
-        /* JADX INFO: renamed from: p2, reason: collision with root package name */
-        public static final int f28133p2 = 0x7f070087;
+        public static final int p2 = 0x7f070087;
         public static final int pu = 0x7f070088;
-
-        /* JADX INFO: renamed from: v9, reason: collision with root package name */
-        public static final int f28134v9 = 0x7f070089;
+        public static final int v9 = 0x7f070089;
         public static final int am = 0x7f07008a;
         public static final int ji = 0x7f07008b;
         public static final int sp = 0x7f07008c;
         public static final int gp = 0x7f07008d;
-
-        /* JADX INFO: renamed from: pc, reason: collision with root package name */
-        public static final int f28135pc = 0x7f070090;
+        public static final int pc = 0x7f070090;
         public static final int ct = 0x7f070091;
         public static final int hs = 0x7f070092;
         public static final int dl = 0x7f070093;
         public static final int lk = 0x7f070094;
-
-        /* JADX INFO: renamed from: og, reason: collision with root package name */
-        public static final int f28136og = 0x7f070097;
-
-        /* JADX INFO: renamed from: ae, reason: collision with root package name */
-        public static final int f28137ae = 0x7f070098;
+        public static final int og = 0x7f070097;
+        public static final int ae = 0x7f070098;
         public static final int ro = 0x7f070099;
         public static final int dj = 0x7f07009a;
         public static final int bm = 0x7f07009b;
-
-        /* JADX INFO: renamed from: s7, reason: collision with root package name */
-        public static final int f28138s7 = 0x7f0700a1;
+        public static final int s7 = 0x7f0700a1;
         public static final int q7 = 0x7f0700a2;
-
-        /* JADX INFO: renamed from: r0, reason: collision with root package name */
-        public static final int f28139r0 = 0x7f0700a3;
+        public static final int r0 = 0x7f0700a3;
         public static final int vt = 0x7f0700a4;
-
-        /* JADX INFO: renamed from: f0, reason: collision with root package name */
-        public static final int f28140f0 = 0x7f0700a7;
-
-        /* JADX INFO: renamed from: j9, reason: collision with root package name */
-        public static final int f28141j9 = 0x7f0700a9;
+        public static final int f0 = 0x7f0700a7;
+        public static final int j9 = 0x7f0700a9;
         public static final int al = 0x7f0700ac;
-
-        /* JADX INFO: renamed from: f, reason: collision with root package name */
-        public static final int f28142f = 0x7f0700ad;
-
-        /* JADX INFO: renamed from: gf, reason: collision with root package name */
-        public static final int f28143gf = 0x7f0700ae;
+        public static final int f = 0x7f0700ad;
+        public static final int gf = 0x7f0700ae;
         public static final int qy = 0x7f0700af;
-
-        /* JADX INFO: renamed from: f8, reason: collision with root package name */
-        public static final int f28144f8 = 0x7f0700b2;
-
-        /* JADX INFO: renamed from: cd, reason: collision with root package name */
-        public static final int f28145cd = 0x7f0700b5;
+        public static final int f8 = 0x7f0700b2;
+        public static final int cd = 0x7f0700b5;
         public static final int aq = 0x7f0700b6;
         public static final int t1 = 0x7f0700b7;
         public static final int qp = 0x7f0700b8;
         public static final int vl = 0x7f0700b9;
         public static final int hm = 0x7f0700ba;
-
-        /* JADX INFO: renamed from: k5, reason: collision with root package name */
-        public static final int f28146k5 = 0x7f0700bb;
+        public static final int k5 = 0x7f0700bb;
         public static final int ai = 0x7f0700bc;
-
-        /* JADX INFO: renamed from: h4, reason: collision with root package name */
-        public static final int f28147h4 = 0x7f0700bd;
+        public static final int h4 = 0x7f0700bd;
         public static final int gu = 0x7f0700be;
         public static final int mt = 0x7f0700bf;
-
-        /* JADX INFO: renamed from: pa, reason: collision with root package name */
-        public static final int f28148pa = 0x7f0700c0;
+        public static final int pa = 0x7f0700c0;
         public static final int gt = 0x7f0700c1;
         public static final int ny = 0x7f0700c2;
-
-        /* JADX INFO: renamed from: o3, reason: collision with root package name */
-        public static final int f28149o3 = 0x7f0700c3;
+        public static final int o3 = 0x7f0700c3;
         public static final int mn = 0x7f0700c4;
-
-        /* JADX INFO: renamed from: g6, reason: collision with root package name */
-        public static final int f28150g6 = 0x7f0700c5;
+        public static final int g6 = 0x7f0700c5;
         public static final int vk = 0x7f0700c6;
         public static final int ii = 0x7f0700c7;
         public static final int is = 0x7f0700c8;
-
-        /* JADX INFO: renamed from: d5, reason: collision with root package name */
-        public static final int f28151d5 = 0x7f0700c9;
+        public static final int d5 = 0x7f0700c9;
         public static final int cx = 0x7f0700ca;
         public static final int ix = 0x7f0700cb;
-
-        /* JADX INFO: renamed from: u9, reason: collision with root package name */
-        public static final int f28152u9 = 0x7f0700cd;
+        public static final int u9 = 0x7f0700cd;
         public static final int ms = 0x7f0700ce;
         public static final int gk = 0x7f0700cf;
-
-        /* JADX INFO: renamed from: l2, reason: collision with root package name */
-        public static final int f28153l2 = 0x7f0700d0;
+        public static final int l2 = 0x7f0700d0;
         public static final int ho = 0x7f0700d5;
         public static final int lp = 0x7f0700da;
-
-        /* JADX INFO: renamed from: sc, reason: collision with root package name */
-        public static final int f28154sc = 0x7f0700db;
-
-        /* JADX INFO: renamed from: c1, reason: collision with root package name */
-        public static final int f28155c1 = 0x7f0700de;
+        public static final int sc = 0x7f0700db;
+        public static final int c1 = 0x7f0700de;
         public static final int vx = 0x7f0700df;
-
-        /* JADX INFO: renamed from: s4, reason: collision with root package name */
-        public static final int f28156s4 = 0x7f0700e0;
-
-        /* JADX INFO: renamed from: k0, reason: collision with root package name */
-        public static final int f28157k0 = 0x7f0700e1;
+        public static final int s4 = 0x7f0700e0;
+        public static final int k0 = 0x7f0700e1;
         public static final int j = 0x7f0700f6;
-
-        /* JADX INFO: renamed from: eg, reason: collision with root package name */
-        public static final int f28158eg = 0x7f070103;
+        public static final int eg = 0x7f070103;
         public static final int mm = 0x7f070104;
-
-        /* JADX INFO: renamed from: la, reason: collision with root package name */
-        public static final int f28159la = 0x7f070105;
-
-        /* JADX INFO: renamed from: v0, reason: collision with root package name */
-        public static final int f28160v0 = 0x7f070106;
+        public static final int la = 0x7f070105;
+        public static final int v0 = 0x7f070106;
         public static final int jv = 0x7f070107;
         public static final int mc = 0x7f070108;
         public static final int rt = 0x7f070109;
         public static final int if_res_0x7f07010a = 0x7f07010a;
         public static final int kn = 0x7f07010b;
-
-        /* JADX INFO: renamed from: o, reason: collision with root package name */
-        public static final int f28161o = 0x7f07010c;
-
-        /* JADX INFO: renamed from: u6, reason: collision with root package name */
-        public static final int f28162u6 = 0x7f07010d;
-
-        /* JADX INFO: renamed from: q6, reason: collision with root package name */
-        public static final int f28163q6 = 0x7f07010e;
-
-        /* JADX INFO: renamed from: t4, reason: collision with root package name */
-        public static final int f28164t4 = 0x7f07010f;
-
-        /* JADX INFO: renamed from: a8, reason: collision with root package name */
-        public static final int f28165a8 = 0x7f070110;
-
-        /* JADX INFO: renamed from: g8, reason: collision with root package name */
-        public static final int f28166g8 = 0x7f070111;
-
-        /* JADX INFO: renamed from: k3, reason: collision with root package name */
-        public static final int f28167k3 = 0x7f070112;
-
-        /* JADX INFO: renamed from: a4, reason: collision with root package name */
-        public static final int f28168a4 = 0x7f070113;
-
-        /* JADX INFO: renamed from: n1, reason: collision with root package name */
-        public static final int f28169n1 = 0x7f070114;
+        public static final int o = 0x7f07010c;
+        public static final int u6 = 0x7f07010d;
+        public static final int q6 = 0x7f07010e;
+        public static final int t4 = 0x7f07010f;
+        public static final int a8 = 0x7f070110;
+        public static final int g8 = 0x7f070111;
+        public static final int k3 = 0x7f070112;
+        public static final int a4 = 0x7f070113;
+        public static final int n1 = 0x7f070114;
         public static final int jk = 0x7f070115;
         public static final int uq = 0x7f070118;
         public static final int py = 0x7f070119;
-
-        /* JADX INFO: renamed from: id, reason: collision with root package name */
-        public static final int f28170id = 0x7f07011a;
-
-        /* JADX INFO: renamed from: fa, reason: collision with root package name */
-        public static final int f28171fa = 0x7f07011b;
+        public static final int id = 0x7f07011a;
+        public static final int fa = 0x7f07011b;
         public static final int me = 0x7f07011c;
-
-        /* JADX INFO: renamed from: ld, reason: collision with root package name */
-        public static final int f28172ld = 0x7f07011d;
+        public static final int ld = 0x7f07011d;
         public static final int ex = 0x7f07011e;
         public static final int mk = 0x7f07011f;
-
-        /* JADX INFO: renamed from: c4, reason: collision with root package name */
-        public static final int f28173c4 = 0x7f070120;
+        public static final int c4 = 0x7f070120;
         public static final int cj = 0x7f070121;
-
-        /* JADX INFO: renamed from: o4, reason: collision with root package name */
-        public static final int f28174o4 = 0x7f070122;
-
-        /* JADX INFO: renamed from: eb, reason: collision with root package name */
-        public static final int f28175eb = 0x7f070123;
+        public static final int o4 = 0x7f070122;
+        public static final int eb = 0x7f070123;
         public static final int nt = 0x7f070124;
-
-        /* JADX INFO: renamed from: fc, reason: collision with root package name */
-        public static final int f28176fc = 0x7f070125;
-
-        /* JADX INFO: renamed from: c3, reason: collision with root package name */
-        public static final int f28177c3 = 0x7f070126;
-
-        /* JADX INFO: renamed from: oe, reason: collision with root package name */
-        public static final int f28178oe = 0x7f070127;
-
-        /* JADX INFO: renamed from: m8, reason: collision with root package name */
-        public static final int f28179m8 = 0x7f070128;
+        public static final int fc = 0x7f070125;
+        public static final int c3 = 0x7f070126;
+        public static final int oe = 0x7f070127;
+        public static final int m8 = 0x7f070128;
         public static final int ql = 0x7f070129;
         public static final int pj = 0x7f07012a;
         public static final int rh = 0x7f07012c;
-
-        /* JADX INFO: renamed from: p9, reason: collision with root package name */
-        public static final int f28180p9 = 0x7f07012d;
-
-        /* JADX INFO: renamed from: l4, reason: collision with root package name */
-        public static final int f28181l4 = 0x7f070131;
+        public static final int p9 = 0x7f07012d;
+        public static final int l4 = 0x7f070131;
         public static final int fp = 0x7f070132;
         public static final int it = 0x7f070133;
         public static final int lm = 0x7f070134;
-
-        /* JADX INFO: renamed from: ec, reason: collision with root package name */
-        public static final int f28182ec = 0x7f070137;
+        public static final int ec = 0x7f070137;
         public static final int pw = 0x7f070138;
         public static final int nv = 0x7f070139;
         public static final int hw = 0x7f07013a;
         public static final int qv = 0x7f07013b;
         public static final int uh = 0x7f07013c;
         public static final int ov = 0x7f07013d;
-
-        /* JADX INFO: renamed from: p6, reason: collision with root package name */
-        public static final int f28183p6 = 0x7f070143;
-
-        /* JADX INFO: renamed from: da, reason: collision with root package name */
-        public static final int f28184da = 0x7f070144;
+        public static final int p6 = 0x7f070143;
+        public static final int da = 0x7f070144;
         public static final int vj = 0x7f070145;
         public static final int ur = 0x7f070146;
-
-        /* JADX INFO: renamed from: c8, reason: collision with root package name */
-        public static final int f28185c8 = 0x7f07014c;
+        public static final int c8 = 0x7f07014c;
         public static final int jq = 0x7f070150;
         public static final int bu = 0x7f070153;
-
-        /* JADX INFO: renamed from: e1, reason: collision with root package name */
-        public static final int f28186e1 = 0x7f070154;
+        public static final int e1 = 0x7f070154;
         public static final int bn = 0x7f070155;
-
-        /* JADX INFO: renamed from: vg, reason: collision with root package name */
-        public static final int f28187vg = 0x7f070157;
-
-        /* JADX INFO: renamed from: u, reason: collision with root package name */
-        public static final int f28188u = 0x7f070158;
-
-        /* JADX INFO: renamed from: b3, reason: collision with root package name */
-        public static final int f28189b3 = 0x7f070159;
-
-        /* JADX INFO: renamed from: k1, reason: collision with root package name */
-        public static final int f28190k1 = 0x7f07015a;
+        public static final int vg = 0x7f070157;
+        public static final int u = 0x7f070158;
+        public static final int b3 = 0x7f070159;
+        public static final int k1 = 0x7f07015a;
         public static final int ll = 0x7f07015b;
         public static final int iz = 0x7f07015c;
         public static final int pn = 0x7f070162;
@@ -3368,298 +3028,160 @@ public final class R {
         public static final int ey = 0x7f07016d;
         public static final int nr = 0x7f070171;
         public static final int um = 0x7f070172;
-
-        /* JADX INFO: renamed from: hb, reason: collision with root package name */
-        public static final int f28191hb = 0x7f070174;
+        public static final int hb = 0x7f070174;
         public static final int ul = 0x7f070175;
         public static final int fr = 0x7f070176;
-
-        /* JADX INFO: renamed from: q1, reason: collision with root package name */
-        public static final int f28192q1 = 0x7f070177;
-
-        /* JADX INFO: renamed from: g, reason: collision with root package name */
-        public static final int f28193g = 0x7f070178;
+        public static final int q1 = 0x7f070177;
+        public static final int g = 0x7f070178;
         public static final int rl = 0x7f070179;
         public static final int hp = 0x7f07017b;
         public static final int ru = 0x7f07017c;
         public static final int au = 0x7f07017e;
-
-        /* JADX INFO: renamed from: i1, reason: collision with root package name */
-        public static final int f28194i1 = 0x7f07017f;
+        public static final int i1 = 0x7f07017f;
         public static final int ou = 0x7f070180;
-
-        /* JADX INFO: renamed from: f9, reason: collision with root package name */
-        public static final int f28195f9 = 0x7f070181;
+        public static final int f9 = 0x7f070181;
         public static final int qh = 0x7f070184;
-
-        /* JADX INFO: renamed from: qf, reason: collision with root package name */
-        public static final int f28196qf = 0x7f070185;
-
-        /* JADX INFO: renamed from: wc, reason: collision with root package name */
-        public static final int f28197wc = 0x7f07018a;
+        public static final int qf = 0x7f070185;
+        public static final int wc = 0x7f07018a;
         public static final int rz = 0x7f07018b;
-
-        /* JADX INFO: renamed from: dg, reason: collision with root package name */
-        public static final int f28198dg = 0x7f07018c;
-
-        /* JADX INFO: renamed from: u5, reason: collision with root package name */
-        public static final int f28199u5 = 0x7f07018d;
+        public static final int dg = 0x7f07018c;
+        public static final int u5 = 0x7f07018d;
         public static final int fj = 0x7f07018e;
         public static final int dz = 0x7f07018f;
-
-        /* JADX INFO: renamed from: s3, reason: collision with root package name */
-        public static final int f28200s3 = 0x7f070190;
-
-        /* JADX INFO: renamed from: pd, reason: collision with root package name */
-        public static final int f28201pd = 0x7f070191;
+        public static final int s3 = 0x7f070190;
+        public static final int pd = 0x7f070191;
         public static final int bv = 0x7f070192;
-
-        /* JADX INFO: renamed from: db, reason: collision with root package name */
-        public static final int f28202db = 0x7f070193;
+        public static final int db = 0x7f070193;
         public static final int k = 0x7f070194;
         public static final int pr = 0x7f070195;
-
-        /* JADX INFO: renamed from: j7, reason: collision with root package name */
-        public static final int f28203j7 = 0x7f070196;
+        public static final int j7 = 0x7f070196;
         public static final int ln = 0x7f070197;
-
-        /* JADX INFO: renamed from: d4, reason: collision with root package name */
-        public static final int f28204d4 = 0x7f070198;
+        public static final int d4 = 0x7f070198;
         public static final int km = 0x7f070199;
         public static final int ls = 0x7f07019a;
         public static final int ej = 0x7f07019b;
-
-        /* JADX INFO: renamed from: n0, reason: collision with root package name */
-        public static final int f28205n0 = 0x7f07019c;
+        public static final int n0 = 0x7f07019c;
         public static final int gh = 0x7f07019d;
         public static final int kp = 0x7f0701a0;
         public static final int uy = 0x7f0701a1;
-
-        /* JADX INFO: renamed from: g2, reason: collision with root package name */
-        public static final int f28206g2 = 0x7f0701a2;
+        public static final int g2 = 0x7f0701a2;
         public static final int uj = 0x7f0701a4;
         public static final int co = 0x7f0701a5;
         public static final int js = 0x7f0701a8;
         public static final int mh = 0x7f0701a9;
         public static final int pp = 0x7f0701ab;
         public static final int uo = 0x7f0701ac;
-
-        /* JADX INFO: renamed from: lg, reason: collision with root package name */
-        public static final int f28207lg = 0x7f0701ad;
+        public static final int lg = 0x7f0701ad;
         public static final int qa = 0x7f0701ae;
         public static final int oq = 0x7f0701af;
         public static final int em = 0x7f0701b0;
         public static final int jp = 0x7f0701b1;
-
-        /* JADX INFO: renamed from: b0, reason: collision with root package name */
-        public static final int f28208b0 = 0x7f0701b2;
-
-        /* JADX INFO: renamed from: q9, reason: collision with root package name */
-        public static final int f28209q9 = 0x7f0701b3;
+        public static final int b0 = 0x7f0701b2;
+        public static final int q9 = 0x7f0701b3;
         public static final int np = 0x7f0701b4;
         public static final int cp = 0x7f0701b5;
-
-        /* JADX INFO: renamed from: l6, reason: collision with root package name */
-        public static final int f28210l6 = 0x7f0701b6;
-
-        /* JADX INFO: renamed from: e6, reason: collision with root package name */
-        public static final int f28211e6 = 0x7f0701b7;
-
-        /* JADX INFO: renamed from: s0, reason: collision with root package name */
-        public static final int f28212s0 = 0x7f0701b8;
+        public static final int l6 = 0x7f0701b6;
+        public static final int e6 = 0x7f0701b7;
+        public static final int s0 = 0x7f0701b8;
         public static final int iy = 0x7f0701b9;
         public static final int fv = 0x7f0701ba;
-
-        /* JADX INFO: renamed from: h, reason: collision with root package name */
-        public static final int f28213h = 0x7f0701bb;
-
-        /* JADX INFO: renamed from: io, reason: collision with root package name */
-        public static final int f28214io = 0x7f0701bc;
-
-        /* JADX INFO: renamed from: m0, reason: collision with root package name */
-        public static final int f28215m0 = 0x7f0701bd;
-
-        /* JADX INFO: renamed from: pb, reason: collision with root package name */
-        public static final int f28216pb = 0x7f0701be;
-
-        /* JADX INFO: renamed from: d7, reason: collision with root package name */
-        public static final int f28217d7 = 0x7f0701bf;
+        public static final int h = 0x7f0701bb;
+        public static final int io = 0x7f0701bc;
+        public static final int m0 = 0x7f0701bd;
+        public static final int pb = 0x7f0701be;
+        public static final int d7 = 0x7f0701bf;
         public static final int uu = 0x7f0701c0;
         public static final int eo = 0x7f0701c1;
-
-        /* JADX INFO: renamed from: q4, reason: collision with root package name */
-        public static final int f28218q4 = 0x7f0701c2;
-
-        /* JADX INFO: renamed from: f6, reason: collision with root package name */
-        public static final int f28219f6 = 0x7f0701c3;
-
-        /* JADX INFO: renamed from: s6, reason: collision with root package name */
-        public static final int f28220s6 = 0x7f0701c4;
-
-        /* JADX INFO: renamed from: i5, reason: collision with root package name */
-        public static final int f28221i5 = 0x7f0701c5;
+        public static final int q4 = 0x7f0701c2;
+        public static final int f6 = 0x7f0701c3;
+        public static final int s6 = 0x7f0701c4;
+        public static final int i5 = 0x7f0701c5;
         public static final int ku = 0x7f0701c6;
         public static final int vp = 0x7f0701c7;
-
-        /* JADX INFO: renamed from: ue, reason: collision with root package name */
-        public static final int f28222ue = 0x7f0701c8;
+        public static final int ue = 0x7f0701c8;
         public static final int hk = 0x7f0701c9;
         public static final int lh = 0x7f0701ca;
         public static final int qs = 0x7f0701cb;
-
-        /* JADX INFO: renamed from: qe, reason: collision with root package name */
-        public static final int f28223qe = 0x7f0701cc;
+        public static final int qe = 0x7f0701cc;
         public static final int ox = 0x7f0701ce;
         public static final int s1 = 0x7f0701cf;
-
-        /* JADX INFO: renamed from: t5, reason: collision with root package name */
-        public static final int f28224t5 = 0x7f0701d0;
+        public static final int t5 = 0x7f0701d0;
         public static final int gq = 0x7f0701d1;
         public static final int ad = 0x7f0701d2;
         public static final int ek = 0x7f0701d3;
         public static final int ow = 0x7f0701d5;
         public static final int hr = 0x7f0701d7;
         public static final int tt = 0x7f0701d8;
-
-        /* JADX INFO: renamed from: dc, reason: collision with root package name */
-        public static final int f28225dc = 0x7f0701d9;
-
-        /* JADX INFO: renamed from: nc, reason: collision with root package name */
-        public static final int f28226nc = 0x7f0701da;
+        public static final int dc = 0x7f0701d9;
+        public static final int nc = 0x7f0701da;
         public static final int ok = 0x7f0701db;
         public static final int qi = 0x7f0701dc;
-
-        /* JADX INFO: renamed from: d6, reason: collision with root package name */
-        public static final int f28227d6 = 0x7f0701dd;
-
-        /* JADX INFO: renamed from: sb, reason: collision with root package name */
-        public static final int f28228sb = 0x7f0701df;
-
-        /* JADX INFO: renamed from: r9, reason: collision with root package name */
-        public static final int f28229r9 = 0x7f0701e1;
-
-        /* JADX INFO: renamed from: u1, reason: collision with root package name */
-        public static final int f28230u1 = 0x7f0701e2;
+        public static final int d6 = 0x7f0701dd;
+        public static final int sb = 0x7f0701df;
+        public static final int r9 = 0x7f0701e1;
+        public static final int u1 = 0x7f0701e2;
         public static final int sj = 0x7f0701e3;
-
-        /* JADX INFO: renamed from: d8, reason: collision with root package name */
-        public static final int f28231d8 = 0x7f0701e5;
-
-        /* JADX INFO: renamed from: g5, reason: collision with root package name */
-        public static final int f28232g5 = 0x7f0701e7;
-
-        /* JADX INFO: renamed from: rg, reason: collision with root package name */
-        public static final int f28233rg = 0x7f0701e8;
+        public static final int d8 = 0x7f0701e5;
+        public static final int g5 = 0x7f0701e7;
+        public static final int rg = 0x7f0701e8;
         public static final int ni = 0x7f0701e9;
         public static final int ap = 0x7f0701ea;
         public static final int fn = 0x7f0701eb;
-
-        /* JADX INFO: renamed from: kg, reason: collision with root package name */
-        public static final int f28234kg = 0x7f0701ec;
-
-        /* JADX INFO: renamed from: b5, reason: collision with root package name */
-        public static final int f28235b5 = 0x7f0701ed;
+        public static final int kg = 0x7f0701ec;
+        public static final int b5 = 0x7f0701ed;
         public static final int oi = 0x7f0701ee;
-
-        /* JADX INFO: renamed from: bg, reason: collision with root package name */
-        public static final int f28236bg = 0x7f0701ef;
+        public static final int bg = 0x7f0701ef;
         public static final int sy = 0x7f0701f0;
         public static final int iv = 0x7f0701f1;
-
-        /* JADX INFO: renamed from: sg, reason: collision with root package name */
-        public static final int f28237sg = 0x7f0701f2;
-
-        /* JADX INFO: renamed from: nb, reason: collision with root package name */
-        public static final int f28238nb = 0x7f0701f3;
+        public static final int sg = 0x7f0701f2;
+        public static final int nb = 0x7f0701f3;
         public static final int ck = 0x7f0701f4;
-
-        /* JADX INFO: renamed from: n3, reason: collision with root package name */
-        public static final int f28239n3 = 0x7f0701f5;
+        public static final int n3 = 0x7f0701f5;
         public static final int kv = 0x7f0701f6;
         public static final int gl = 0x7f0701f7;
         public static final int ip = 0x7f0701f8;
-
-        /* JADX INFO: renamed from: ob, reason: collision with root package name */
-        public static final int f28240ob = 0x7f0701f9;
+        public static final int ob = 0x7f0701f9;
         public static final int qn = 0x7f0701fb;
         public static final int fi = 0x7f0701fc;
         public static final int mi = 0x7f0701fd;
         public static final int lo = 0x7f0701fe;
-
-        /* JADX INFO: renamed from: bf, reason: collision with root package name */
-        public static final int f28241bf = 0x7f0701ff;
-
-        /* JADX INFO: renamed from: o1, reason: collision with root package name */
-        public static final int f28242o1 = 0x7f070200;
-
-        /* JADX INFO: renamed from: hd, reason: collision with root package name */
-        public static final int f28243hd = 0x7f070201;
-
-        /* JADX INFO: renamed from: m, reason: collision with root package name */
-        public static final int f28244m = 0x7f070202;
-
-        /* JADX INFO: renamed from: qg, reason: collision with root package name */
-        public static final int f28245qg = 0x7f070203;
-
-        /* JADX INFO: renamed from: a2, reason: collision with root package name */
-        public static final int f28246a2 = 0x7f070204;
-
-        /* JADX INFO: renamed from: i8, reason: collision with root package name */
-        public static final int f28247i8 = 0x7f070205;
+        public static final int bf = 0x7f0701ff;
+        public static final int o1 = 0x7f070200;
+        public static final int hd = 0x7f070201;
+        public static final int m = 0x7f070202;
+        public static final int qg = 0x7f070203;
+        public static final int a2 = 0x7f070204;
+        public static final int i8 = 0x7f070205;
         public static final int nj = 0x7f070206;
-
-        /* JADX INFO: renamed from: q, reason: collision with root package name */
-        public static final int f28248q = 0x7f070207;
+        public static final int q = 0x7f070207;
         public static final int ko = 0x7f070208;
-
-        /* JADX INFO: renamed from: p0, reason: collision with root package name */
-        public static final int f28249p0 = 0x7f070209;
-
-        /* JADX INFO: renamed from: g0, reason: collision with root package name */
-        public static final int f28250g0 = 0x7f07020a;
+        public static final int p0 = 0x7f070209;
+        public static final int g0 = 0x7f07020a;
         public static final int rx = 0x7f07020b;
         public static final int dh = 0x7f07020c;
-
-        /* JADX INFO: renamed from: ub, reason: collision with root package name */
-        public static final int f28251ub = 0x7f07020d;
+        public static final int ub = 0x7f07020d;
         public static final int ig = 0x7f07020e;
-
-        /* JADX INFO: renamed from: nd, reason: collision with root package name */
-        public static final int f28252nd = 0x7f07020f;
+        public static final int nd = 0x7f07020f;
         public static final int cm = 0x7f070210;
         public static final int vq = 0x7f070211;
-
-        /* JADX INFO: renamed from: m6, reason: collision with root package name */
-        public static final int f28253m6 = 0x7f070212;
+        public static final int m6 = 0x7f070212;
         public static final int so = 0x7f070213;
         public static final int om = 0x7f070214;
         public static final int fm = 0x7f070215;
-
-        /* JADX INFO: renamed from: i0, reason: collision with root package name */
-        public static final int f28254i0 = 0x7f070216;
+        public static final int i0 = 0x7f070216;
         public static final int lw = 0x7f070217;
         public static final int ir = 0x7f070218;
         public static final int qu = 0x7f070219;
-
-        /* JADX INFO: renamed from: be, reason: collision with root package name */
-        public static final int f28255be = 0x7f07021a;
-
-        /* JADX INFO: renamed from: k8, reason: collision with root package name */
-        public static final int f28256k8 = 0x7f07021b;
-
-        /* JADX INFO: renamed from: e9, reason: collision with root package name */
-        public static final int f28257e9 = 0x7f07021c;
+        public static final int be = 0x7f07021a;
+        public static final int k8 = 0x7f07021b;
+        public static final int e9 = 0x7f07021c;
         public static final int lx = 0x7f07021d;
         public static final int ps = 0x7f07021e;
-
-        /* JADX INFO: renamed from: mf, reason: collision with root package name */
-        public static final int f28258mf = 0x7f07021f;
+        public static final int mf = 0x7f07021f;
         public static final int uk = 0x7f070220;
         public static final int lt = 0x7f070221;
         public static final int sz = 0x7f070222;
-
-        /* JADX INFO: renamed from: j3, reason: collision with root package name */
-        public static final int f28259j3 = 0x7f070223;
+        public static final int j3 = 0x7f070223;
         public static final int ta = 0x7f070224;
         public static final int er = 0x7f070225;
         public static final int gb = 0x7f070226;
@@ -3667,312 +3189,158 @@ public final class R {
         public static final int pq = 0x7f070228;
         public static final int ly = 0x7f070229;
         public static final int gz = 0x7f07022a;
-
-        /* JADX INFO: renamed from: fe, reason: collision with root package name */
-        public static final int f28260fe = 0x7f07022b;
+        public static final int fe = 0x7f07022b;
         public static final int kt = 0x7f07022c;
         public static final int fo = 0x7f07022d;
         public static final int hv = 0x7f07022e;
         public static final int jt = 0x7f07022f;
         public static final int eq = 0x7f070230;
-
-        /* JADX INFO: renamed from: q5, reason: collision with root package name */
-        public static final int f28261q5 = 0x7f070231;
+        public static final int q5 = 0x7f070231;
         public static final int bj = 0x7f070232;
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28262a = 0x7f070233;
-
-        /* JADX INFO: renamed from: v1, reason: collision with root package name */
-        public static final int f28263v1 = 0x7f070234;
-
-        /* JADX INFO: renamed from: p1, reason: collision with root package name */
-        public static final int f28264p1 = 0x7f070235;
+        public static final int a = 0x7f070233;
+        public static final int v1 = 0x7f070234;
+        public static final int p1 = 0x7f070235;
         public static final int vs = 0x7f070236;
         public static final int vh = 0x7f070237;
         public static final int ax = 0x7f070238;
         public static final int sr = 0x7f070239;
-
-        /* JADX INFO: renamed from: r6, reason: collision with root package name */
-        public static final int f28265r6 = 0x7f07023a;
-
-        /* JADX INFO: renamed from: c6, reason: collision with root package name */
-        public static final int f28266c6 = 0x7f07023b;
-
-        /* JADX INFO: renamed from: l1, reason: collision with root package name */
-        public static final int f28267l1 = 0x7f07023c;
+        public static final int r6 = 0x7f07023a;
+        public static final int c6 = 0x7f07023b;
+        public static final int l1 = 0x7f07023c;
         public static final int ki = 0x7f07023d;
-
-        /* JADX INFO: renamed from: ac, reason: collision with root package name */
-        public static final int f28268ac = 0x7f07023e;
-
-        /* JADX INFO: renamed from: sf, reason: collision with root package name */
-        public static final int f28269sf = 0x7f07023f;
-
-        /* JADX INFO: renamed from: w, reason: collision with root package name */
-        public static final int f28270w = 0x7f070241;
+        public static final int ac = 0x7f07023e;
+        public static final int sf = 0x7f07023f;
+        public static final int w = 0x7f070241;
         public static final int cg = 0x7f070242;
-
-        /* JADX INFO: renamed from: l9, reason: collision with root package name */
-        public static final int f28271l9 = 0x7f070243;
+        public static final int l9 = 0x7f070243;
         public static final int dr = 0x7f070244;
-
-        /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public static final int f28272c = 0x7f070245;
+        public static final int c = 0x7f070245;
         public static final int di = 0x7f070246;
         public static final int gj = 0x7f070247;
         public static final int br = 0x7f070248;
         public static final int kq = 0x7f070249;
         public static final int tr = 0x7f07024a;
         public static final int nh = 0x7f07024b;
-
-        /* JADX INFO: renamed from: ge, reason: collision with root package name */
-        public static final int f28273ge = 0x7f07024c;
-
-        /* JADX INFO: renamed from: od, reason: collision with root package name */
-        public static final int f28274od = 0x7f07024d;
+        public static final int ge = 0x7f07024c;
+        public static final int od = 0x7f07024d;
         public static final int b4 = 0x7f07024e;
-
-        /* JADX INFO: renamed from: uc, reason: collision with root package name */
-        public static final int f28275uc = 0x7f07024f;
+        public static final int uc = 0x7f07024f;
         public static final int fl = 0x7f070250;
-
-        /* JADX INFO: renamed from: kd, reason: collision with root package name */
-        public static final int f28276kd = 0x7f070251;
-
-        /* JADX INFO: renamed from: j6, reason: collision with root package name */
-        public static final int f28277j6 = 0x7f070252;
+        public static final int kd = 0x7f070251;
+        public static final int j6 = 0x7f070252;
         public static final int cu = 0x7f070253;
-
-        /* JADX INFO: renamed from: vd, reason: collision with root package name */
-        public static final int f28278vd = 0x7f070254;
-
-        /* JADX INFO: renamed from: oc, reason: collision with root package name */
-        public static final int f28279oc = 0x7f070255;
-
-        /* JADX INFO: renamed from: n8, reason: collision with root package name */
-        public static final int f28280n8 = 0x7f070256;
+        public static final int vd = 0x7f070254;
+        public static final int oc = 0x7f070255;
+        public static final int n8 = 0x7f070256;
         public static final int rv = 0x7f070257;
-
-        /* JADX INFO: renamed from: jf, reason: collision with root package name */
-        public static final int f28281jf = 0x7f070258;
+        public static final int jf = 0x7f070258;
         public static final int gv = 0x7f070259;
-
-        /* JADX INFO: renamed from: n5, reason: collision with root package name */
-        public static final int f28282n5 = 0x7f07025a;
+        public static final int n5 = 0x7f07025a;
         public static final int ux = 0x7f07025b;
         public static final int il = 0x7f07025d;
         public static final int kj = 0x7f07025e;
-
-        /* JADX INFO: renamed from: s5, reason: collision with root package name */
-        public static final int f28283s5 = 0x7f070261;
+        public static final int s5 = 0x7f070261;
         public static final int oy = 0x7f070263;
-
-        /* JADX INFO: renamed from: pg, reason: collision with root package name */
-        public static final int f28284pg = 0x7f070264;
-
-        /* JADX INFO: renamed from: t3, reason: collision with root package name */
-        public static final int f28285t3 = 0x7f070265;
-
-        /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public static final int f28286d = 0x7f070266;
+        public static final int pg = 0x7f070264;
+        public static final int t3 = 0x7f070265;
+        public static final int d = 0x7f070266;
         public static final int kx = 0x7f070267;
-
-        /* JADX INFO: renamed from: l, reason: collision with root package name */
-        public static final int f28287l = 0x7f070268;
-
-        /* JADX INFO: renamed from: j1, reason: collision with root package name */
-        public static final int f28288j1 = 0x7f070269;
-
-        /* JADX INFO: renamed from: q8, reason: collision with root package name */
-        public static final int f28289q8 = 0x7f07026c;
+        public static final int l = 0x7f070268;
+        public static final int j1 = 0x7f070269;
+        public static final int q8 = 0x7f07026c;
         public static final int bw = 0x7f07026d;
         public static final int ch = 0x7f07026e;
         public static final int uw = 0x7f07026f;
         public static final int tg = 0x7f070270;
-
-        /* JADX INFO: renamed from: e3, reason: collision with root package name */
-        public static final int f28290e3 = 0x7f070271;
-
-        /* JADX INFO: renamed from: af, reason: collision with root package name */
-        public static final int f28291af = 0x7f070272;
+        public static final int e3 = 0x7f070271;
+        public static final int af = 0x7f070272;
         public static final int hz = 0x7f070273;
         public static final int kz = 0x7f070274;
         public static final int jn = 0x7f070275;
         public static final int fu = 0x7f070276;
         public static final int bh = 0x7f070277;
-
-        /* JADX INFO: renamed from: a7, reason: collision with root package name */
-        public static final int f28292a7 = 0x7f070278;
-
-        /* JADX INFO: renamed from: rc, reason: collision with root package name */
-        public static final int f28293rc = 0x7f070279;
-
-        /* JADX INFO: renamed from: tf, reason: collision with root package name */
-        public static final int f28294tf = 0x7f07027a;
-
-        /* JADX INFO: renamed from: g7, reason: collision with root package name */
-        public static final int f28295g7 = 0x7f07027b;
+        public static final int a7 = 0x7f070278;
+        public static final int rc = 0x7f070279;
+        public static final int tf = 0x7f07027a;
+        public static final int g7 = 0x7f07027b;
         public static final int bk = 0x7f07027c;
-
-        /* JADX INFO: renamed from: cb, reason: collision with root package name */
-        public static final int f28296cb = 0x7f07027d;
+        public static final int cb = 0x7f07027d;
         public static final int aj = 0x7f070281;
         public static final int z = 0x7f070282;
         public static final int tv = 0x7f070286;
         public static final int lu = 0x7f070287;
         public static final int do_res_0x7f070288 = 0x7f070288;
-
-        /* JADX INFO: renamed from: lc, reason: collision with root package name */
-        public static final int f28297lc = 0x7f070289;
-
-        /* JADX INFO: renamed from: ib, reason: collision with root package name */
-        public static final int f28298ib = 0x7f07028a;
-
-        /* JADX INFO: renamed from: t2, reason: collision with root package name */
-        public static final int f28299t2 = 0x7f07028b;
-
-        /* JADX INFO: renamed from: bd, reason: collision with root package name */
-        public static final int f28300bd = 0x7f07028c;
-
-        /* JADX INFO: renamed from: l3, reason: collision with root package name */
-        public static final int f28301l3 = 0x7f07028d;
-
-        /* JADX INFO: renamed from: ha, reason: collision with root package name */
-        public static final int f28302ha = 0x7f07028e;
-
-        /* JADX INFO: renamed from: ie, reason: collision with root package name */
-        public static final int f28303ie = 0x7f07028f;
-
-        /* JADX INFO: renamed from: l7, reason: collision with root package name */
-        public static final int f28304l7 = 0x7f070290;
-
-        /* JADX INFO: renamed from: n7, reason: collision with root package name */
-        public static final int f28305n7 = 0x7f070291;
-
-        /* JADX INFO: renamed from: h9, reason: collision with root package name */
-        public static final int f28306h9 = 0x7f070292;
+        public static final int lc = 0x7f070289;
+        public static final int ib = 0x7f07028a;
+        public static final int t2 = 0x7f07028b;
+        public static final int bd = 0x7f07028c;
+        public static final int l3 = 0x7f07028d;
+        public static final int ha = 0x7f07028e;
+        public static final int ie = 0x7f07028f;
+        public static final int l7 = 0x7f070290;
+        public static final int n7 = 0x7f070291;
+        public static final int h9 = 0x7f070292;
         public static final int bi = 0x7f070293;
         public static final int cv = 0x7f070294;
-
-        /* JADX INFO: renamed from: o7, reason: collision with root package name */
-        public static final int f28307o7 = 0x7f070295;
+        public static final int o7 = 0x7f070295;
         public static final int ar = 0x7f070296;
-
-        /* JADX INFO: renamed from: h8, reason: collision with root package name */
-        public static final int f28308h8 = 0x7f070297;
+        public static final int h8 = 0x7f070297;
         public static final int in = 0x7f070298;
         public static final int lq = 0x7f070299;
-
-        /* JADX INFO: renamed from: ve, reason: collision with root package name */
-        public static final int f28309ve = 0x7f07029a;
-
-        /* JADX INFO: renamed from: t, reason: collision with root package name */
-        public static final int f28310t = 0x7f07029b;
+        public static final int ve = 0x7f07029a;
+        public static final int t = 0x7f07029b;
         public static final int ts = 0x7f07029d;
         public static final int bq = 0x7f07029e;
-
-        /* JADX INFO: renamed from: d3, reason: collision with root package name */
-        public static final int f28311d3 = 0x7f07029f;
+        public static final int d3 = 0x7f07029f;
         public static final int q2 = 0x7f0702a0;
-
-        /* JADX INFO: renamed from: dd, reason: collision with root package name */
-        public static final int f28312dd = 0x7f0702a5;
+        public static final int dd = 0x7f0702a5;
         public static final int dy = 0x7f0702a6;
         public static final int ah = 0x7f0702a7;
-
-        /* JADX INFO: renamed from: i2, reason: collision with root package name */
-        public static final int f28313i2 = 0x7f0702a8;
+        public static final int i2 = 0x7f0702a8;
         public static final int dw = 0x7f0702a9;
-
-        /* JADX INFO: renamed from: t6, reason: collision with root package name */
-        public static final int f28314t6 = 0x7f0702aa;
+        public static final int t6 = 0x7f0702aa;
         public static final int dp = 0x7f0702ab;
         public static final int rp = 0x7f0702ac;
-
-        /* JADX INFO: renamed from: s9, reason: collision with root package name */
-        public static final int f28315s9 = 0x7f0702ad;
+        public static final int s9 = 0x7f0702ad;
         public static final int vy = 0x7f0702ae;
-
-        /* JADX INFO: renamed from: h0, reason: collision with root package name */
-        public static final int f28316h0 = 0x7f0702af;
-
-        /* JADX INFO: renamed from: n9, reason: collision with root package name */
-        public static final int f28317n9 = 0x7f0702b0;
+        public static final int h0 = 0x7f0702af;
+        public static final int n9 = 0x7f0702b0;
         public static final int kr = 0x7f0702b1;
-
-        /* JADX INFO: renamed from: o2, reason: collision with root package name */
-        public static final int f28318o2 = 0x7f0702b2;
+        public static final int o2 = 0x7f0702b2;
         public static final int by = 0x7f0702b3;
-
-        /* JADX INFO: renamed from: of, reason: collision with root package name */
-        public static final int f28319of = 0x7f0702b5;
-
-        /* JADX INFO: renamed from: a3, reason: collision with root package name */
-        public static final int f28320a3 = 0x7f0702b6;
+        public static final int of = 0x7f0702b5;
+        public static final int a3 = 0x7f0702b6;
         public static final int cy = 0x7f0702b7;
         public static final int ci = 0x7f0702b8;
         public static final int oh = 0x7f0702b9;
-
-        /* JADX INFO: renamed from: ca, reason: collision with root package name */
-        public static final int f28321ca = 0x7f0702bb;
-
-        /* JADX INFO: renamed from: vc, reason: collision with root package name */
-        public static final int f28322vc = 0x7f0702bd;
+        public static final int ca = 0x7f0702bb;
+        public static final int vc = 0x7f0702bd;
         public static final int uv = 0x7f0702be;
         public static final int du = 0x7f0702bf;
         public static final int po = 0x7f0702c0;
-
-        /* JADX INFO: renamed from: ug, reason: collision with root package name */
-        public static final int f28323ug = 0x7f0702c1;
-
-        /* JADX INFO: renamed from: ma, reason: collision with root package name */
-        public static final int f28324ma = 0x7f0702c2;
+        public static final int ug = 0x7f0702c1;
+        public static final int ma = 0x7f0702c2;
         public static final int m4 = 0x7f0702c3;
-
-        /* JADX INFO: renamed from: rf, reason: collision with root package name */
-        public static final int f28325rf = 0x7f0702c5;
+        public static final int rf = 0x7f0702c5;
         public static final int at = 0x7f0702c6;
         public static final int bl = 0x7f0702c7;
-
-        /* JADX INFO: renamed from: t7, reason: collision with root package name */
-        public static final int f28326t7 = 0x7f0702c9;
+        public static final int t7 = 0x7f0702c9;
         public static final int ky = 0x7f0702cb;
-
-        /* JADX INFO: renamed from: kc, reason: collision with root package name */
-        public static final int f28327kc = 0x7f0702cc;
+        public static final int kc = 0x7f0702cc;
         public static final int el = 0x7f0702cd;
         public static final int pv = 0x7f0702ce;
         public static final int pl = 0x7f0702cf;
         public static final int jr = 0x7f0702d1;
-
-        /* JADX INFO: renamed from: b7, reason: collision with root package name */
-        public static final int f28328b7 = 0x7f0702d2;
-
-        /* JADX INFO: renamed from: e2, reason: collision with root package name */
-        public static final int f28329e2 = 0x7f0702d3;
+        public static final int b7 = 0x7f0702d2;
+        public static final int e2 = 0x7f0702d3;
         public static final int im = 0x7f0702d4;
-
-        /* JADX INFO: renamed from: jg, reason: collision with root package name */
-        public static final int f28330jg = 0x7f0702d7;
-
-        /* JADX INFO: renamed from: ef, reason: collision with root package name */
-        public static final int f28331ef = 0x7f0702d8;
-
-        /* JADX INFO: renamed from: i6, reason: collision with root package name */
-        public static final int f28332i6 = 0x7f0702d9;
-
-        /* JADX INFO: renamed from: i7, reason: collision with root package name */
-        public static final int f28333i7 = 0x7f0702da;
-
-        /* JADX INFO: renamed from: i9, reason: collision with root package name */
-        public static final int f28334i9 = 0x7f0702db;
-
-        /* JADX INFO: renamed from: ja, reason: collision with root package name */
-        public static final int f28335ja = 0x7f0702dc;
-
-        /* JADX INFO: renamed from: jb, reason: collision with root package name */
-        public static final int f28336jb = 0x7f0702dd;
+        public static final int jg = 0x7f0702d7;
+        public static final int ef = 0x7f0702d8;
+        public static final int i6 = 0x7f0702d9;
+        public static final int i7 = 0x7f0702da;
+        public static final int i9 = 0x7f0702db;
+        public static final int ja = 0x7f0702dc;
+        public static final int jb = 0x7f0702dd;
         public static final int tp = 0x7f0702df;
         public static final int tn = 0x7f0702e0;
         public static final int nm = 0x7f0702e1;
@@ -3985,277 +3353,145 @@ public final class R {
         public static final int mw = 0x7f0702f4;
         public static final int n4 = 0x7f0702f5;
         public static final int nz = 0x7f0702f6;
-
-        /* JADX INFO: renamed from: v6, reason: collision with root package name */
-        public static final int f28337v6 = 0x7f0702f7;
-
-        /* JADX INFO: renamed from: v4, reason: collision with root package name */
-        public static final int f28338v4 = 0x7f0702f8;
-
-        /* JADX INFO: renamed from: vf, reason: collision with root package name */
-        public static final int f28339vf = 0x7f0702f9;
+        public static final int v6 = 0x7f0702f7;
+        public static final int v4 = 0x7f0702f8;
+        public static final int vf = 0x7f0702f9;
         public static final int vo = 0x7f0702fa;
-
-        /* JADX INFO: renamed from: v7, reason: collision with root package name */
-        public static final int f28340v7 = 0x7f0702fb;
-
-        /* JADX INFO: renamed from: v8, reason: collision with root package name */
-        public static final int f28341v8 = 0x7f0702fc;
-
-        /* JADX INFO: renamed from: wa, reason: collision with root package name */
-        public static final int f28342wa = 0x7f0702fd;
+        public static final int v7 = 0x7f0702fb;
+        public static final int v8 = 0x7f0702fc;
+        public static final int wa = 0x7f0702fd;
         public static final int qm = 0x7f0702fe;
         public static final int dn = 0x7f0702ff;
         public static final int dm = 0x7f070300;
-
-        /* JADX INFO: renamed from: d2, reason: collision with root package name */
-        public static final int f28343d2 = 0x7f070301;
-
-        /* JADX INFO: renamed from: d1, reason: collision with root package name */
-        public static final int f28344d1 = 0x7f070302;
+        public static final int d2 = 0x7f070301;
+        public static final int d1 = 0x7f070302;
         public static final int kw = 0x7f070303;
-
-        /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public static final int f28345e = 0x7f070304;
-
-        /* JADX INFO: renamed from: o6, reason: collision with root package name */
-        public static final int f28346o6 = 0x7f070305;
+        public static final int e = 0x7f070304;
+        public static final int o6 = 0x7f070305;
         public static final int gi = 0x7f070306;
-
-        /* JADX INFO: renamed from: u8, reason: collision with root package name */
-        public static final int f28347u8 = 0x7f070308;
-
-        /* JADX INFO: renamed from: lb, reason: collision with root package name */
-        public static final int f28348lb = 0x7f07030a;
-
-        /* JADX INFO: renamed from: j5, reason: collision with root package name */
-        public static final int f28349j5 = 0x7f07030b;
+        public static final int u8 = 0x7f070308;
+        public static final int lb = 0x7f07030a;
+        public static final int j5 = 0x7f07030b;
         public static final int cz = 0x7f07030c;
         public static final int nq = 0x7f07030d;
         public static final int rw = 0x7f07030e;
         public static final int go = 0x7f07030f;
         public static final int qt = 0x7f070310;
-
-        /* JADX INFO: renamed from: p5, reason: collision with root package name */
-        public static final int f28350p5 = 0x7f070311;
-
-        /* JADX INFO: renamed from: k9, reason: collision with root package name */
-        public static final int f28351k9 = 0x7f070312;
-
-        /* JADX INFO: renamed from: r1, reason: collision with root package name */
-        public static final int f28352r1 = 0x7f070313;
+        public static final int p5 = 0x7f070311;
+        public static final int k9 = 0x7f070312;
+        public static final int r1 = 0x7f070313;
         public static final int hu = 0x7f070314;
         public static final int hl = 0x7f070315;
-
-        /* JADX INFO: renamed from: o0, reason: collision with root package name */
-        public static final int f28353o0 = 0x7f070316;
-
-        /* JADX INFO: renamed from: o8, reason: collision with root package name */
-        public static final int f28354o8 = 0x7f070317;
+        public static final int o0 = 0x7f070316;
+        public static final int o8 = 0x7f070317;
         public static final int cs = 0x7f070318;
         public static final int to = 0x7f070319;
         public static final int en = 0x7f07031a;
-
-        /* JADX INFO: renamed from: m2, reason: collision with root package name */
-        public static final int f28355m2 = 0x7f07031b;
-
-        /* JADX INFO: renamed from: ab, reason: collision with root package name */
-        public static final int f28356ab = 0x7f07031c;
-
-        /* JADX INFO: renamed from: r8, reason: collision with root package name */
-        public static final int f28357r8 = 0x7f07031d;
-
-        /* JADX INFO: renamed from: f3, reason: collision with root package name */
-        public static final int f28358f3 = 0x7f07031e;
+        public static final int m2 = 0x7f07031b;
+        public static final int ab = 0x7f07031c;
+        public static final int r8 = 0x7f07031d;
+        public static final int f3 = 0x7f07031e;
         public static final int fq = 0x7f07031f;
         public static final int mj = 0x7f070320;
         public static final int hi = 0x7f070321;
-
-        /* JADX INFO: renamed from: le, reason: collision with root package name */
-        public static final int f28359le = 0x7f070322;
+        public static final int le = 0x7f070322;
         public static final int lj = 0x7f070323;
         public static final int df = 0x7f070324;
-
-        /* JADX INFO: renamed from: f2, reason: collision with root package name */
-        public static final int f28360f2 = 0x7f070325;
-
-        /* JADX INFO: renamed from: f5, reason: collision with root package name */
-        public static final int f28361f5 = 0x7f070326;
-
-        /* JADX INFO: renamed from: ke, reason: collision with root package name */
-        public static final int f28362ke = 0x7f070327;
-
-        /* JADX INFO: renamed from: pe, reason: collision with root package name */
-        public static final int f28363pe = 0x7f070328;
+        public static final int f2 = 0x7f070325;
+        public static final int f5 = 0x7f070326;
+        public static final int ke = 0x7f070327;
+        public static final int pe = 0x7f070328;
         public static final int tm = 0x7f07032a;
         public static final int op = 0x7f07032b;
-
-        /* JADX INFO: renamed from: t0, reason: collision with root package name */
-        public static final int f28364t0 = 0x7f07032c;
+        public static final int t0 = 0x7f07032c;
         public static final int dq = 0x7f07032d;
-
-        /* JADX INFO: renamed from: cf, reason: collision with root package name */
-        public static final int f28365cf = 0x7f07032e;
+        public static final int cf = 0x7f07032e;
         public static final int qw = 0x7f07032f;
-
-        /* JADX INFO: renamed from: p3, reason: collision with root package name */
-        public static final int f28366p3 = 0x7f070330;
+        public static final int p3 = 0x7f070330;
         public static final int sn = 0x7f070331;
-
-        /* JADX INFO: renamed from: rd, reason: collision with root package name */
-        public static final int f28367rd = 0x7f070332;
-
-        /* JADX INFO: renamed from: oa, reason: collision with root package name */
-        public static final int f28368oa = 0x7f070333;
-
-        /* JADX INFO: renamed from: p, reason: collision with root package name */
-        public static final int f28369p = 0x7f070334;
-
-        /* JADX INFO: renamed from: p4, reason: collision with root package name */
-        public static final int f28370p4 = 0x7f070335;
+        public static final int rd = 0x7f070332;
+        public static final int oa = 0x7f070333;
+        public static final int p = 0x7f070334;
+        public static final int p4 = 0x7f070335;
         public static final int av = 0x7f070336;
-
-        /* JADX INFO: renamed from: m1, reason: collision with root package name */
-        public static final int f28371m1 = 0x7f070337;
+        public static final int m1 = 0x7f070337;
         public static final int or = 0x7f070338;
         public static final int th = 0x7f07033b;
-
-        /* JADX INFO: renamed from: s8, reason: collision with root package name */
-        public static final int f28372s8 = 0x7f07033d;
+        public static final int s8 = 0x7f07033d;
         public static final int jl = 0x7f07033e;
         public static final int ry = 0x7f07033f;
-
-        /* JADX INFO: renamed from: tb, reason: collision with root package name */
-        public static final int f28373tb = 0x7f070340;
+        public static final int tb = 0x7f070340;
         public static final int ks = 0x7f070341;
-
-        /* JADX INFO: renamed from: gg, reason: collision with root package name */
-        public static final int f28374gg = 0x7f070343;
+        public static final int gg = 0x7f070343;
         public static final int iw = 0x7f070344;
-
-        /* JADX INFO: renamed from: je, reason: collision with root package name */
-        public static final int f28375je = 0x7f070345;
+        public static final int je = 0x7f070345;
         public static final int li = 0x7f070346;
         public static final int qk = 0x7f070347;
         public static final int rr = 0x7f070348;
         public static final int ft = 0x7f070349;
-
-        /* JADX INFO: renamed from: hc, reason: collision with root package name */
-        public static final int f28376hc = 0x7f07034a;
+        public static final int hc = 0x7f07034a;
         public static final int vv = 0x7f07034b;
         public static final int rj = 0x7f07034d;
         public static final int jz = 0x7f07034e;
         public static final int sq = 0x7f07034f;
         public static final int nn = 0x7f070350;
         public static final int bz = 0x7f070351;
-
-        /* JADX INFO: renamed from: i4, reason: collision with root package name */
-        public static final int f28377i4 = 0x7f070352;
-
-        /* JADX INFO: renamed from: m9, reason: collision with root package name */
-        public static final int f28378m9 = 0x7f070354;
+        public static final int i4 = 0x7f070352;
+        public static final int m9 = 0x7f070354;
         public static final int bt = 0x7f070355;
         public static final int ag = 0x7f070356;
         public static final int bo = 0x7f070357;
         public static final int uz = 0x7f070359;
-
-        /* JADX INFO: renamed from: b8, reason: collision with root package name */
-        public static final int f28379b8 = 0x7f07035a;
+        public static final int b8 = 0x7f07035a;
         public static final int eh = 0x7f07035b;
-
-        /* JADX INFO: renamed from: g9, reason: collision with root package name */
-        public static final int f28380g9 = 0x7f07035c;
-
-        /* JADX INFO: renamed from: aa, reason: collision with root package name */
-        public static final int f28381aa = 0x7f07035d;
-
-        /* JADX INFO: renamed from: pf, reason: collision with root package name */
-        public static final int f28382pf = 0x7f07035e;
+        public static final int g9 = 0x7f07035c;
+        public static final int aa = 0x7f07035d;
+        public static final int pf = 0x7f07035e;
         public static final int gr = 0x7f07035f;
-
-        /* JADX INFO: renamed from: a6, reason: collision with root package name */
-        public static final int f28383a6 = 0x7f070360;
+        public static final int a6 = 0x7f070360;
         public static final int nl = 0x7f070361;
         public static final int gn = 0x7f070362;
-
-        /* JADX INFO: renamed from: se, reason: collision with root package name */
-        public static final int f28384se = 0x7f070363;
+        public static final int se = 0x7f070363;
         public static final int az = 0x7f070364;
-
-        /* JADX INFO: renamed from: sd, reason: collision with root package name */
-        public static final int f28385sd = 0x7f070365;
-
-        /* JADX INFO: renamed from: cc, reason: collision with root package name */
-        public static final int f28386cc = 0x7f070366;
-
-        /* JADX INFO: renamed from: c5, reason: collision with root package name */
-        public static final int f28387c5 = 0x7f070367;
-
-        /* JADX INFO: renamed from: j0, reason: collision with root package name */
-        public static final int f28388j0 = 0x7f070368;
+        public static final int sd = 0x7f070365;
+        public static final int cc = 0x7f070366;
+        public static final int c5 = 0x7f070367;
+        public static final int j0 = 0x7f070368;
         public static final int ph = 0x7f070369;
         public static final int iu = 0x7f07036a;
         public static final int aw = 0x7f07036b;
         public static final int oz = 0x7f07036c;
         public static final int kl = 0x7f07036d;
         public static final int fz = 0x7f07036e;
-
-        /* JADX INFO: renamed from: q3, reason: collision with root package name */
-        public static final int f28389q3 = 0x7f07036f;
+        public static final int q3 = 0x7f07036f;
         public static final int vz = 0x7f070370;
-
-        /* JADX INFO: renamed from: ce, reason: collision with root package name */
-        public static final int f28390ce = 0x7f070372;
-
-        /* JADX INFO: renamed from: ng, reason: collision with root package name */
-        public static final int f28391ng = 0x7f070373;
-
-        /* JADX INFO: renamed from: v3, reason: collision with root package name */
-        public static final int f28392v3 = 0x7f070374;
+        public static final int ce = 0x7f070372;
+        public static final int ng = 0x7f070373;
+        public static final int v3 = 0x7f070374;
         public static final int tk = 0x7f070375;
-
-        /* JADX INFO: renamed from: h3, reason: collision with root package name */
-        public static final int f28393h3 = 0x7f070376;
-
-        /* JADX INFO: renamed from: o9, reason: collision with root package name */
-        public static final int f28394o9 = 0x7f070377;
-
-        /* JADX INFO: renamed from: b9, reason: collision with root package name */
-        public static final int f28395b9 = 0x7f070378;
+        public static final int h3 = 0x7f070376;
+        public static final int o9 = 0x7f070377;
+        public static final int b9 = 0x7f070378;
         public static final int bs = 0x7f07037b;
         public static final int jo = 0x7f07037d;
-
-        /* JADX INFO: renamed from: t9, reason: collision with root package name */
-        public static final int f28396t9 = 0x7f07037e;
+        public static final int t9 = 0x7f07037e;
         public static final int ut = 0x7f07037f;
         public static final int nw = 0x7f070380;
         public static final int dx = 0x7f070381;
         public static final int cq = 0x7f070382;
-
-        /* JADX INFO: renamed from: n, reason: collision with root package name */
-        public static final int f28397n = 0x7f070383;
-
-        /* JADX INFO: renamed from: e0, reason: collision with root package name */
-        public static final int f28398e0 = 0x7f070384;
-
-        /* JADX INFO: renamed from: r, reason: collision with root package name */
-        public static final int f28399r = 0x7f070385;
+        public static final int n = 0x7f070383;
+        public static final int e0 = 0x7f070384;
+        public static final int r = 0x7f070385;
         public static final int vn = 0x7f070387;
         public static final int hj = 0x7f070388;
-
-        /* JADX INFO: renamed from: v, reason: collision with root package name */
-        public static final int f28400v = 0x7f07038a;
-
-        /* JADX INFO: renamed from: uf, reason: collision with root package name */
-        public static final int f28401uf = 0x7f07038b;
+        public static final int v = 0x7f07038a;
+        public static final int uf = 0x7f07038b;
         public static final int ed = 0x7f07038c;
         public static final int px = 0x7f07038d;
         public static final int mo = 0x7f07038e;
         public static final int pm = 0x7f07038f;
         public static final int sa = 0x7f070390;
-
-        /* JADX INFO: renamed from: q0, reason: collision with root package name */
-        public static final int f28402q0 = 0x7f070391;
+        public static final int q0 = 0x7f070391;
         public static final int lr = 0x7f070392;
         public static final int d9 = 0x7f070393;
         public static final int r5 = 0x7f070394;
@@ -4263,128 +3499,62 @@ public final class R {
         public static final int hx = 0x7f070396;
         public static final int rm = 0x7f070397;
         public static final int h7 = 0x7f070398;
-
-        /* JADX INFO: renamed from: i, reason: collision with root package name */
-        public static final int f28403i = 0x7f070399;
-
-        /* JADX INFO: renamed from: s2, reason: collision with root package name */
-        public static final int f28404s2 = 0x7f07039a;
-
-        /* JADX INFO: renamed from: f4, reason: collision with root package name */
-        public static final int f28405f4 = 0x7f07039b;
-
-        /* JADX INFO: renamed from: ra, reason: collision with root package name */
-        public static final int f28406ra = 0x7f07039c;
+        public static final int i = 0x7f070399;
+        public static final int s2 = 0x7f07039a;
+        public static final int f4 = 0x7f07039b;
+        public static final int ra = 0x7f07039c;
         public static final int tl = 0x7f07039d;
         public static final int kh = 0x7f07039e;
         public static final int qx = 0x7f07039f;
-
-        /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final int f28407b = 0x7f0703a1;
-
-        /* JADX INFO: renamed from: qb, reason: collision with root package name */
-        public static final int f28408qb = 0x7f0703a2;
-
-        /* JADX INFO: renamed from: f7, reason: collision with root package name */
-        public static final int f28409f7 = 0x7f0703a3;
-
-        /* JADX INFO: renamed from: mg, reason: collision with root package name */
-        public static final int f28410mg = 0x7f0703a4;
-
-        /* JADX INFO: renamed from: k4, reason: collision with root package name */
-        public static final int f28411k4 = 0x7f0703a5;
+        public static final int b = 0x7f0703a1;
+        public static final int qb = 0x7f0703a2;
+        public static final int f7 = 0x7f0703a3;
+        public static final int mg = 0x7f0703a4;
+        public static final int k4 = 0x7f0703a5;
         public static final int tj = 0x7f0703a6;
         public static final int sk = 0x7f0703a7;
-
-        /* JADX INFO: renamed from: m5, reason: collision with root package name */
-        public static final int f28412m5 = 0x7f0703a8;
-
-        /* JADX INFO: renamed from: u3, reason: collision with root package name */
-        public static final int f28413u3 = 0x7f0703a9;
-
-        /* JADX INFO: renamed from: a9, reason: collision with root package name */
-        public static final int f28414a9 = 0x7f0703aa;
+        public static final int m5 = 0x7f0703a8;
+        public static final int u3 = 0x7f0703a9;
+        public static final int a9 = 0x7f0703aa;
         public static final int hn = 0x7f0703ab;
-
-        /* JADX INFO: renamed from: l5, reason: collision with root package name */
-        public static final int f28415l5 = 0x7f0703ad;
-
-        /* JADX INFO: renamed from: ka, reason: collision with root package name */
-        public static final int f28416ka = 0x7f0703af;
-
-        /* JADX INFO: renamed from: bb, reason: collision with root package name */
-        public static final int f28417bb = 0x7f0703b0;
+        public static final int l5 = 0x7f0703ad;
+        public static final int ka = 0x7f0703af;
+        public static final int bb = 0x7f0703b0;
         public static final int et = 0x7f0703b1;
-
-        /* JADX INFO: renamed from: r7, reason: collision with root package name */
-        public static final int f28418r7 = 0x7f0703b2;
-
-        /* JADX INFO: renamed from: na, reason: collision with root package name */
-        public static final int f28419na = 0x7f0703b3;
-
-        /* JADX INFO: renamed from: j8, reason: collision with root package name */
-        public static final int f28420j8 = 0x7f0703b5;
+        public static final int r7 = 0x7f0703b2;
+        public static final int na = 0x7f0703b3;
+        public static final int j8 = 0x7f0703b5;
         public static final int kk = 0x7f0703b6;
         public static final int vr = 0x7f0703b7;
         public static final int qz = 0x7f0703b8;
-
-        /* JADX INFO: renamed from: b6, reason: collision with root package name */
-        public static final int f28421b6 = 0x7f0703b9;
+        public static final int b6 = 0x7f0703b9;
         public static final int us = 0x7f0703bb;
-
-        /* JADX INFO: renamed from: j2, reason: collision with root package name */
-        public static final int f28422j2 = 0x7f0703be;
+        public static final int j2 = 0x7f0703be;
         public static final int jx = 0x7f0703bf;
-
-        /* JADX INFO: renamed from: hf, reason: collision with root package name */
-        public static final int f28423hf = 0x7f0703c0;
-
-        /* JADX INFO: renamed from: td, reason: collision with root package name */
-        public static final int f28424td = 0x7f0703c3;
-
-        /* JADX INFO: renamed from: b2, reason: collision with root package name */
-        public static final int f28425b2 = 0x7f0703c4;
+        public static final int hf = 0x7f0703c0;
+        public static final int td = 0x7f0703c3;
+        public static final int b2 = 0x7f0703c4;
         public static final int ml = 0x7f0703c5;
         public static final int an = 0x7f0703c6;
         public static final int cl = 0x7f0703c7;
-
-        /* JADX INFO: renamed from: ne, reason: collision with root package name */
-        public static final int f28426ne = 0x7f0703c8;
+        public static final int ne = 0x7f0703c8;
         public static final int qq = 0x7f0703ca;
-
-        /* JADX INFO: renamed from: kb, reason: collision with root package name */
-        public static final int f28427kb = 0x7f0703cb;
+        public static final int kb = 0x7f0703cb;
         public static final int oj = 0x7f0703cc;
-
-        /* JADX INFO: renamed from: ic, reason: collision with root package name */
-        public static final int f28428ic = 0x7f0703cd;
-
-        /* JADX INFO: renamed from: d0, reason: collision with root package name */
-        public static final int f28429d0 = 0x7f0703ce;
-
-        /* JADX INFO: renamed from: j4, reason: collision with root package name */
-        public static final int f28430j4 = 0x7f0703d2;
-
-        /* JADX INFO: renamed from: r3, reason: collision with root package name */
-        public static final int f28431r3 = 0x7f0703d3;
-
-        /* JADX INFO: renamed from: k2, reason: collision with root package name */
-        public static final int f28432k2 = 0x7f0703d4;
+        public static final int ic = 0x7f0703cd;
+        public static final int d0 = 0x7f0703ce;
+        public static final int j4 = 0x7f0703d2;
+        public static final int r3 = 0x7f0703d3;
+        public static final int k2 = 0x7f0703d4;
         public static final int bp = 0x7f0703d5;
-
-        /* JADX INFO: renamed from: fg, reason: collision with root package name */
-        public static final int f28433fg = 0x7f0703d8;
+        public static final int fg = 0x7f0703d8;
         public static final int as = 0x7f0703d9;
         public static final int hq = 0x7f0703da;
         public static final int r4 = 0x7f0703db;
         public static final int vi = 0x7f0703dc;
-
-        /* JADX INFO: renamed from: re, reason: collision with root package name */
-        public static final int f28434re = 0x7f0703dd;
+        public static final int re = 0x7f0703dd;
         public static final int dv = 0x7f0703de;
-
-        /* JADX INFO: renamed from: e7, reason: collision with root package name */
-        public static final int f28435e7 = 0x7f0703df;
+        public static final int e7 = 0x7f0703df;
         public static final int su = 0x7f0703e0;
         public static final int un = 0x7f0703e1;
         public static final int ih = 0x7f0703e2;
@@ -4393,70 +3563,42 @@ public final class R {
         public static final int os = 0x7f0703e6;
         public static final int bx = 0x7f0703e7;
         public static final int sh = 0x7f0703e8;
-
-        /* JADX INFO: renamed from: a5, reason: collision with root package name */
-        public static final int f28436a5 = 0x7f0703e9;
-
-        /* JADX INFO: renamed from: n2, reason: collision with root package name */
-        public static final int f28437n2 = 0x7f0703ea;
+        public static final int a5 = 0x7f0703e9;
+        public static final int n2 = 0x7f0703ea;
         public static final int st = 0x7f0703ec;
         public static final int jy = 0x7f0703ed;
         public static final int fw = 0x7f0703f0;
         public static final int fb = 0x7f0703f1;
         public static final int ew = 0x7f0703f2;
-
-        /* JADX INFO: renamed from: hg, reason: collision with root package name */
-        public static final int f28438hg = 0x7f0703f4;
+        public static final int hg = 0x7f0703f4;
         public static final int jw = 0x7f0703f5;
         public static final int tw = 0x7f0703f6;
-
-        /* JADX INFO: renamed from: ua, reason: collision with root package name */
-        public static final int f28439ua = 0x7f0703f7;
+        public static final int ua = 0x7f0703f7;
         public static final int eu = 0x7f0703f8;
         public static final int ev = 0x7f0703f9;
         public static final int ju = 0x7f0703fa;
         public static final int fk = 0x7f0703fb;
-
-        /* JADX INFO: renamed from: f1, reason: collision with root package name */
-        public static final int f28440f1 = 0x7f0703fc;
-
-        /* JADX INFO: renamed from: t8, reason: collision with root package name */
-        public static final int f28441t8 = 0x7f0703fd;
+        public static final int f1 = 0x7f0703fc;
+        public static final int t8 = 0x7f0703fd;
         public static final int qr = 0x7f0703fe;
-
-        /* JADX INFO: renamed from: k6, reason: collision with root package name */
-        public static final int f28442k6 = 0x7f070400;
+        public static final int k6 = 0x7f070400;
         public static final int ez = 0x7f07040e;
         public static final int lv = 0x7f07040f;
         public static final int fs = 0x7f070410;
         public static final int qj = 0x7f070411;
         public static final int jm = 0x7f070412;
         public static final int hh = 0x7f070413;
-
-        /* JADX INFO: renamed from: ee, reason: collision with root package name */
-        public static final int f28443ee = 0x7f070418;
+        public static final int ee = 0x7f070418;
         public static final int gm = 0x7f070419;
-
-        /* JADX INFO: renamed from: nf, reason: collision with root package name */
-        public static final int f28444nf = 0x7f07041a;
+        public static final int nf = 0x7f07041a;
         public static final int ep = 0x7f07041b;
-
-        /* JADX INFO: renamed from: c7, reason: collision with root package name */
-        public static final int f28445c7 = 0x7f070424;
-
-        /* JADX INFO: renamed from: c9, reason: collision with root package name */
-        public static final int f28446c9 = 0x7f070425;
-
-        /* JADX INFO: renamed from: g4, reason: collision with root package name */
-        public static final int f28447g4 = 0x7f070429;
+        public static final int c7 = 0x7f070424;
+        public static final int c9 = 0x7f070425;
+        public static final int g4 = 0x7f070429;
         public static final int gs = 0x7f07042a;
-
-        /* JADX INFO: renamed from: ea, reason: collision with root package name */
-        public static final int f28448ea = 0x7f07042b;
+        public static final int ea = 0x7f07042b;
         public static final int si = 0x7f070433;
-
-        /* JADX INFO: renamed from: s, reason: collision with root package name */
-        public static final int f28449s = 0x7f070434;
+        public static final int s = 0x7f070434;
         public static final int sl = 0x7f070435;
         public static final int gx = 0x7f070436;
         public static final int ay = 0x7f070437;
@@ -4572,196 +3714,104 @@ public final class R {
         public static final int _vk_wheel_out_ring__1_res_0x7f080060 = 0x7f080060;
         public static final int ny = 0x7f080061;
         public static final int et = 0x7f080062;
-
-        /* JADX INFO: renamed from: k8, reason: collision with root package name */
-        public static final int f28450k8 = 0x7f080063;
-
-        /* JADX INFO: renamed from: a7, reason: collision with root package name */
-        public static final int f28451a7 = 0x7f080064;
-
-        /* JADX INFO: renamed from: r0, reason: collision with root package name */
-        public static final int f28452r0 = 0x7f080065;
-
-        /* JADX INFO: renamed from: b0, reason: collision with root package name */
-        public static final int f28453b0 = 0x7f080066;
-
-        /* JADX INFO: renamed from: o, reason: collision with root package name */
-        public static final int f28454o = 0x7f080067;
+        public static final int k8 = 0x7f080063;
+        public static final int a7 = 0x7f080064;
+        public static final int r0 = 0x7f080065;
+        public static final int b0 = 0x7f080066;
+        public static final int o = 0x7f080067;
         public static final int pk = 0x7f080068;
-
-        /* JADX INFO: renamed from: gc, reason: collision with root package name */
-        public static final int f28455gc = 0x7f080069;
+        public static final int gc = 0x7f080069;
         public static final int hw = 0x7f08006a;
         public static final int kh = 0x7f08006b;
         public static final int ai = 0x7f08006c;
         public static final int di = 0x7f08006d;
         public static final int pz = 0x7f08006e;
         public static final int rx = 0x7f08006f;
-
-        /* JADX INFO: renamed from: b1, reason: collision with root package name */
-        public static final int f28456b1 = 0x7f080070;
+        public static final int b1 = 0x7f080070;
         public static final int pl = 0x7f080071;
         public static final int mk = 0x7f080072;
         public static final int kr = 0x7f080073;
         public static final int fv = 0x7f080074;
         public static final int nh = 0x7f080075;
-
-        /* JADX INFO: renamed from: oe, reason: collision with root package name */
-        public static final int f28457oe = 0x7f080076;
-
-        /* JADX INFO: renamed from: q0, reason: collision with root package name */
-        public static final int f28458q0 = 0x7f080077;
+        public static final int oe = 0x7f080076;
+        public static final int q0 = 0x7f080077;
         public static final int h7 = 0x7f080078;
         public static final int nk = 0x7f080079;
-
-        /* JADX INFO: renamed from: bc, reason: collision with root package name */
-        public static final int f28459bc = 0x7f08007a;
-
-        /* JADX INFO: renamed from: g8, reason: collision with root package name */
-        public static final int f28460g8 = 0x7f08007b;
+        public static final int bc = 0x7f08007a;
+        public static final int g8 = 0x7f08007b;
         public static final int iy = 0x7f08007c;
-
-        /* JADX INFO: renamed from: c2, reason: collision with root package name */
-        public static final int f28461c2 = 0x7f08007e;
+        public static final int c2 = 0x7f08007e;
         public static final int me = 0x7f08007f;
         public static final int ek = 0x7f080080;
         public static final int dq = 0x7f080081;
-
-        /* JADX INFO: renamed from: pe, reason: collision with root package name */
-        public static final int f28462pe = 0x7f080082;
-
-        /* JADX INFO: renamed from: ia, reason: collision with root package name */
-        public static final int f28463ia = 0x7f080083;
+        public static final int pe = 0x7f080082;
+        public static final int ia = 0x7f080083;
         public static final int bw = 0x7f080084;
         public static final int cj = 0x7f080085;
         public static final int dz = 0x7f080086;
-
-        /* JADX INFO: renamed from: n5, reason: collision with root package name */
-        public static final int f28464n5 = 0x7f080087;
+        public static final int n5 = 0x7f080087;
         public static final int dj = 0x7f080088;
         public static final int pn = 0x7f080089;
         public static final int ru = 0x7f08008a;
         public static final int dx = 0x7f08008b;
-
-        /* JADX INFO: renamed from: ic, reason: collision with root package name */
-        public static final int f28465ic = 0x7f08008c;
+        public static final int ic = 0x7f08008c;
         public static final int mo = 0x7f08008d;
-
-        /* JADX INFO: renamed from: i7, reason: collision with root package name */
-        public static final int f28466i7 = 0x7f08008e;
-
-        /* JADX INFO: renamed from: gf, reason: collision with root package name */
-        public static final int f28467gf = 0x7f08008f;
+        public static final int i7 = 0x7f08008e;
+        public static final int gf = 0x7f08008f;
         public static final int no = 0x7f080090;
-
-        /* JADX INFO: renamed from: i9, reason: collision with root package name */
-        public static final int f28468i9 = 0x7f080091;
+        public static final int i9 = 0x7f080091;
         public static final int lo = 0x7f080092;
         public static final int fx = 0x7f080093;
-
-        /* JADX INFO: renamed from: a4, reason: collision with root package name */
-        public static final int f28469a4 = 0x7f080094;
+        public static final int a4 = 0x7f080094;
         public static final int rs = 0x7f080095;
         public static final int jo = 0x7f080096;
         public static final int ij = 0x7f080097;
-
-        /* JADX INFO: renamed from: id, reason: collision with root package name */
-        public static final int f28470id = 0x7f080098;
+        public static final int id = 0x7f080098;
         public static final int gd = 0x7f080099;
-
-        /* JADX INFO: renamed from: o2, reason: collision with root package name */
-        public static final int f28471o2 = 0x7f08009a;
+        public static final int o2 = 0x7f08009a;
         public static final int qq = 0x7f08009b;
-
-        /* JADX INFO: renamed from: ca, reason: collision with root package name */
-        public static final int f28472ca = 0x7f08009c;
+        public static final int ca = 0x7f08009c;
         public static final int lk = 0x7f08009d;
         public static final int ik = 0x7f08009e;
-
-        /* JADX INFO: renamed from: p4, reason: collision with root package name */
-        public static final int f28473p4 = 0x7f08009f;
-
-        /* JADX INFO: renamed from: g2, reason: collision with root package name */
-        public static final int f28474g2 = 0x7f0800a0;
-
-        /* JADX INFO: renamed from: dg, reason: collision with root package name */
-        public static final int f28475dg = 0x7f0800a1;
-
-        /* JADX INFO: renamed from: hb, reason: collision with root package name */
-        public static final int f28476hb = 0x7f0800a2;
-
-        /* JADX INFO: renamed from: g3, reason: collision with root package name */
-        public static final int f28477g3 = 0x7f0800a3;
+        public static final int p4 = 0x7f08009f;
+        public static final int g2 = 0x7f0800a0;
+        public static final int dg = 0x7f0800a1;
+        public static final int hb = 0x7f0800a2;
+        public static final int g3 = 0x7f0800a3;
         public static final int ot = 0x7f0800a4;
         public static final int op = 0x7f0800a5;
         public static final int rr = 0x7f0800a6;
-
-        /* JADX INFO: renamed from: md, reason: collision with root package name */
-        public static final int f28478md = 0x7f0800a7;
-
-        /* JADX INFO: renamed from: q, reason: collision with root package name */
-        public static final int f28479q = 0x7f0800a8;
+        public static final int md = 0x7f0800a7;
+        public static final int q = 0x7f0800a8;
         public static final int kw = 0x7f0800a9;
-
-        /* JADX INFO: renamed from: j9, reason: collision with root package name */
-        public static final int f28480j9 = 0x7f0800aa;
+        public static final int j9 = 0x7f0800aa;
         public static final int gi = 0x7f0800ab;
         public static final int qx = 0x7f0800ac;
-
-        /* JADX INFO: renamed from: mb, reason: collision with root package name */
-        public static final int f28481mb = 0x7f0800ad;
+        public static final int mb = 0x7f0800ad;
         public static final int lj = 0x7f0800ae;
-
-        /* JADX INFO: renamed from: j0, reason: collision with root package name */
-        public static final int f28482j0 = 0x7f0800af;
-
-        /* JADX INFO: renamed from: j6, reason: collision with root package name */
-        public static final int f28483j6 = 0x7f0800b1;
+        public static final int j0 = 0x7f0800af;
+        public static final int j6 = 0x7f0800b1;
         public static final int rn = 0x7f0800b2;
         public static final int dr = 0x7f0800b3;
         public static final int qy = 0x7f0800b4;
-
-        /* JADX INFO: renamed from: d1, reason: collision with root package name */
-        public static final int f28484d1 = 0x7f0800b5;
+        public static final int d1 = 0x7f0800b5;
         public static final int hy = 0x7f0800b6;
         public static final int eq = 0x7f0800b7;
-
-        /* JADX INFO: renamed from: la, reason: collision with root package name */
-        public static final int f28485la = 0x7f0800b8;
+        public static final int la = 0x7f0800b8;
         public static final int s1 = 0x7f0800bb;
-
-        /* JADX INFO: renamed from: jd, reason: collision with root package name */
-        public static final int f28486jd = 0x7f0800bd;
-
-        /* JADX INFO: renamed from: l9, reason: collision with root package name */
-        public static final int f28487l9 = 0x7f0800be;
-
-        /* JADX INFO: renamed from: pf, reason: collision with root package name */
-        public static final int f28488pf = 0x7f0800bf;
+        public static final int jd = 0x7f0800bd;
+        public static final int l9 = 0x7f0800be;
+        public static final int pf = 0x7f0800bf;
         public static final int bi = 0x7f0800c0;
-
-        /* JADX INFO: renamed from: l, reason: collision with root package name */
-        public static final int f28489l = 0x7f0800c2;
-
-        /* JADX INFO: renamed from: c6, reason: collision with root package name */
-        public static final int f28490c6 = 0x7f0800c3;
-
-        /* JADX INFO: renamed from: nb, reason: collision with root package name */
-        public static final int f28491nb = 0x7f0800c4;
+        public static final int l = 0x7f0800c2;
+        public static final int c6 = 0x7f0800c3;
+        public static final int nb = 0x7f0800c4;
         public static final int qa = 0x7f0800c5;
-
-        /* JADX INFO: renamed from: kg, reason: collision with root package name */
-        public static final int f28492kg = 0x7f0800c7;
-
-        /* JADX INFO: renamed from: qe, reason: collision with root package name */
-        public static final int f28493qe = 0x7f0800cc;
-
-        /* JADX INFO: renamed from: r2, reason: collision with root package name */
-        public static final int f28494r2 = 0x7f0800cd;
+        public static final int kg = 0x7f0800c7;
+        public static final int qe = 0x7f0800cc;
+        public static final int r2 = 0x7f0800cd;
         public static final int pw = 0x7f0800ce;
-
-        /* JADX INFO: renamed from: r7, reason: collision with root package name */
-        public static final int f28495r7 = 0x7f0800cf;
+        public static final int r7 = 0x7f0800cf;
         public static final int oy = 0x7f0800d6;
         public static final int r5 = 0x7f0800d7;
         public static final int mj = 0x7f0800d8;
@@ -4772,110 +3822,52 @@ public final class R {
         public static final int qj = 0x7f0800e0;
         public static final int fw = 0x7f0800e1;
         public static final int sk = 0x7f0800e2;
-
-        /* JADX INFO: renamed from: hf, reason: collision with root package name */
-        public static final int f28496hf = 0x7f0800e3;
+        public static final int hf = 0x7f0800e3;
         public static final int sq = 0x7f0800e4;
-
-        /* JADX INFO: renamed from: y, reason: collision with root package name */
-        public static final int f28497y = 0x7f0800e6;
-
-        /* JADX INFO: renamed from: h2, reason: collision with root package name */
-        public static final int f28498h2 = 0x7f0800e7;
-
-        /* JADX INFO: renamed from: re, reason: collision with root package name */
-        public static final int f28499re = 0x7f0800e8;
-
-        /* JADX INFO: renamed from: nd, reason: collision with root package name */
-        public static final int f28500nd = 0x7f0800e9;
+        public static final int y = 0x7f0800e6;
+        public static final int h2 = 0x7f0800e7;
+        public static final int re = 0x7f0800e8;
+        public static final int nd = 0x7f0800e9;
         public static final int gl = 0x7f0800ea;
-
-        /* JADX INFO: renamed from: p5, reason: collision with root package name */
-        public static final int f28501p5 = 0x7f0800eb;
-
-        /* JADX INFO: renamed from: x, reason: collision with root package name */
-        public static final int f28502x = 0x7f0800ec;
-
-        /* JADX INFO: renamed from: b3, reason: collision with root package name */
-        public static final int f28503b3 = 0x7f0800ef;
+        public static final int p5 = 0x7f0800eb;
+        public static final int x = 0x7f0800ec;
+        public static final int b3 = 0x7f0800ef;
         public static final int qk = 0x7f0800f0;
-
-        /* JADX INFO: renamed from: o1, reason: collision with root package name */
-        public static final int f28504o1 = 0x7f0800f1;
+        public static final int o1 = 0x7f0800f1;
         public static final int kq = 0x7f0800f2;
         public static final int ml = 0x7f0800f4;
-
-        /* JADX INFO: renamed from: s8, reason: collision with root package name */
-        public static final int f28505s8 = 0x7f0800f5;
+        public static final int s8 = 0x7f0800f5;
         public static final int ft = 0x7f0800f6;
-
-        /* JADX INFO: renamed from: l3, reason: collision with root package name */
-        public static final int f28506l3 = 0x7f0800f7;
-
-        /* JADX INFO: renamed from: n1, reason: collision with root package name */
-        public static final int f28507n1 = 0x7f0800f8;
+        public static final int l3 = 0x7f0800f7;
+        public static final int n1 = 0x7f0800f8;
         public static final int fb = 0x7f0800f9;
-
-        /* JADX INFO: renamed from: cf, reason: collision with root package name */
-        public static final int f28508cf = 0x7f0800fa;
-
-        /* JADX INFO: renamed from: b2, reason: collision with root package name */
-        public static final int f28509b2 = 0x7f0800fb;
-
-        /* JADX INFO: renamed from: d8, reason: collision with root package name */
-        public static final int f28510d8 = 0x7f0800fc;
-
-        /* JADX INFO: renamed from: j8, reason: collision with root package name */
-        public static final int f28511j8 = 0x7f0800fd;
-
-        /* JADX INFO: renamed from: a0, reason: collision with root package name */
-        public static final int f28512a0 = 0x7f0800fe;
+        public static final int cf = 0x7f0800fa;
+        public static final int b2 = 0x7f0800fb;
+        public static final int d8 = 0x7f0800fc;
+        public static final int j8 = 0x7f0800fd;
+        public static final int a0 = 0x7f0800fe;
         public static final int ch = 0x7f0800ff;
         public static final int om = 0x7f080101;
-
-        /* JADX INFO: renamed from: b8, reason: collision with root package name */
-        public static final int f28513b8 = 0x7f080103;
-
-        /* JADX INFO: renamed from: h6, reason: collision with root package name */
-        public static final int f28514h6 = 0x7f080106;
+        public static final int b8 = 0x7f080103;
+        public static final int h6 = 0x7f080106;
         public static final int kk = 0x7f080107;
         public static final int si = 0x7f080108;
         public static final int rp = 0x7f080109;
-
-        /* JADX INFO: renamed from: ba, reason: collision with root package name */
-        public static final int f28515ba = 0x7f08010a;
-
-        /* JADX INFO: renamed from: tc, reason: collision with root package name */
-        public static final int f28516tc = 0x7f08010b;
+        public static final int ba = 0x7f08010a;
+        public static final int tc = 0x7f08010b;
         public static final int cy = 0x7f08010d;
-
-        /* JADX INFO: renamed from: qb, reason: collision with root package name */
-        public static final int f28517qb = 0x7f08010f;
+        public static final int qb = 0x7f08010f;
         public static final int lz = 0x7f080110;
-
-        /* JADX INFO: renamed from: f2, reason: collision with root package name */
-        public static final int f28518f2 = 0x7f080112;
+        public static final int f2 = 0x7f080112;
         public static final int gt = 0x7f080113;
         public static final int fh = 0x7f080114;
-
-        /* JADX INFO: renamed from: m0, reason: collision with root package name */
-        public static final int f28519m0 = 0x7f080115;
-
-        /* JADX INFO: renamed from: d7, reason: collision with root package name */
-        public static final int f28520d7 = 0x7f080116;
-
-        /* JADX INFO: renamed from: qc, reason: collision with root package name */
-        public static final int f28521qc = 0x7f080117;
+        public static final int m0 = 0x7f080115;
+        public static final int d7 = 0x7f080116;
+        public static final int qc = 0x7f080117;
         public static final int gm = 0x7f080118;
-
-        /* JADX INFO: renamed from: cc, reason: collision with root package name */
-        public static final int f28522cc = 0x7f080119;
-
-        /* JADX INFO: renamed from: lg, reason: collision with root package name */
-        public static final int f28523lg = 0x7f08011a;
-
-        /* JADX INFO: renamed from: a5, reason: collision with root package name */
-        public static final int f28524a5 = 0x7f08011b;
+        public static final int cc = 0x7f080119;
+        public static final int lg = 0x7f08011a;
+        public static final int a5 = 0x7f08011b;
         public static final int bm = 0x7f08011c;
         public static final int sr = 0x7f08011d;
         public static final int nj = 0x7f08011e;
@@ -4883,33 +3875,21 @@ public final class R {
         public static final int so = 0x7f080121;
         public static final int qp = 0x7f080122;
         public static final int hi = 0x7f080123;
-
-        /* JADX INFO: renamed from: ff, reason: collision with root package name */
-        public static final int f28525ff = 0x7f080124;
+        public static final int ff = 0x7f080124;
         public static final int nx = 0x7f080125;
         public static final int is = 0x7f080126;
         public static final int rq = 0x7f080127;
-
-        /* JADX INFO: renamed from: q4, reason: collision with root package name */
-        public static final int f28526q4 = 0x7f080128;
+        public static final int q4 = 0x7f080128;
         public static final int ta = 0x7f080129;
-
-        /* JADX INFO: renamed from: b5, reason: collision with root package name */
-        public static final int f28527b5 = 0x7f08012a;
-
-        /* JADX INFO: renamed from: a2, reason: collision with root package name */
-        public static final int f28528a2 = 0x7f08012b;
-
-        /* JADX INFO: renamed from: i6, reason: collision with root package name */
-        public static final int f28529i6 = 0x7f08012f;
+        public static final int b5 = 0x7f08012a;
+        public static final int a2 = 0x7f08012b;
+        public static final int i6 = 0x7f08012f;
         public static final int lu = 0x7f080130;
         public static final int nu = 0x7f080131;
         public static final int mr = 0x7f080132;
         public static final int gw = 0x7f080133;
         public static final int aq = 0x7f080134;
-
-        /* JADX INFO: renamed from: k9, reason: collision with root package name */
-        public static final int f28530k9 = 0x7f080135;
+        public static final int k9 = 0x7f080135;
         public static final int oi = 0x7f080136;
         public static final int ji = 0x7f080138;
         public static final int gk = 0x7f080139;
@@ -4919,488 +3899,250 @@ public final class R {
         public static final int hk = 0x7f08013d;
         public static final int em = 0x7f08013e;
         public static final int dw = 0x7f08013f;
-
-        /* JADX INFO: renamed from: pa, reason: collision with root package name */
-        public static final int f28531pa = 0x7f080140;
-
-        /* JADX INFO: renamed from: od, reason: collision with root package name */
-        public static final int f28532od = 0x7f080145;
-
-        /* JADX INFO: renamed from: n7, reason: collision with root package name */
-        public static final int f28533n7 = 0x7f080146;
+        public static final int pa = 0x7f080140;
+        public static final int od = 0x7f080145;
+        public static final int n7 = 0x7f080146;
         public static final int im = 0x7f080147;
         public static final int dt = 0x7f080148;
         public static final int ss = 0x7f080149;
-
-        /* JADX INFO: renamed from: i4, reason: collision with root package name */
-        public static final int f28534i4 = 0x7f08014d;
+        public static final int i4 = 0x7f08014d;
         public static final int gr = 0x7f08014e;
-
-        /* JADX INFO: renamed from: hg, reason: collision with root package name */
-        public static final int f28535hg = 0x7f08014f;
+        public static final int hg = 0x7f08014f;
         public static final int fl = 0x7f080150;
         public static final int ap = 0x7f080151;
         public static final int ku = 0x7f080152;
         public static final int ew = 0x7f080153;
         public static final int ol = 0x7f080154;
-
-        /* JADX INFO: renamed from: g5, reason: collision with root package name */
-        public static final int f28536g5 = 0x7f080155;
+        public static final int g5 = 0x7f080155;
         public static final int lm = 0x7f080156;
         public static final int ki = 0x7f080157;
-
-        /* JADX INFO: renamed from: w, reason: collision with root package name */
-        public static final int f28537w = 0x7f080158;
+        public static final int w = 0x7f080158;
         public static final int kz = 0x7f080159;
-
-        /* JADX INFO: renamed from: kf, reason: collision with root package name */
-        public static final int f28538kf = 0x7f08015a;
+        public static final int kf = 0x7f08015a;
         public static final int fs = 0x7f08015c;
-
-        /* JADX INFO: renamed from: ke, reason: collision with root package name */
-        public static final int f28539ke = 0x7f08015d;
-
-        /* JADX INFO: renamed from: l7, reason: collision with root package name */
-        public static final int f28540l7 = 0x7f08015e;
-
-        /* JADX INFO: renamed from: c3, reason: collision with root package name */
-        public static final int f28541c3 = 0x7f08015f;
+        public static final int ke = 0x7f08015d;
+        public static final int l7 = 0x7f08015e;
+        public static final int c3 = 0x7f08015f;
         public static final int qs = 0x7f080160;
         public static final int ow = 0x7f080161;
-
-        /* JADX INFO: renamed from: p7, reason: collision with root package name */
-        public static final int f28542p7 = 0x7f080163;
+        public static final int p7 = 0x7f080163;
         public static final int al = 0x7f080165;
-
-        /* JADX INFO: renamed from: d6, reason: collision with root package name */
-        public static final int f28543d6 = 0x7f080166;
-
-        /* JADX INFO: renamed from: r1, reason: collision with root package name */
-        public static final int f28544r1 = 0x7f080167;
+        public static final int d6 = 0x7f080166;
+        public static final int r1 = 0x7f080167;
         public static final int qh = 0x7f080168;
-
-        /* JADX INFO: renamed from: aa, reason: collision with root package name */
-        public static final int f28545aa = 0x7f080169;
+        public static final int aa = 0x7f080169;
         public static final int r4 = 0x7f08016a;
-
-        /* JADX INFO: renamed from: m, reason: collision with root package name */
-        public static final int f28546m = 0x7f08016b;
+        public static final int m = 0x7f08016b;
         public static final int gx = 0x7f08016c;
         public static final int nz = 0x7f08016f;
-
-        /* JADX INFO: renamed from: e9, reason: collision with root package name */
-        public static final int f28547e9 = 0x7f080172;
-
-        /* JADX INFO: renamed from: te, reason: collision with root package name */
-        public static final int f28548te = 0x7f080174;
-
-        /* JADX INFO: renamed from: h4, reason: collision with root package name */
-        public static final int f28549h4 = 0x7f080178;
-
-        /* JADX INFO: renamed from: r9, reason: collision with root package name */
-        public static final int f28550r9 = 0x7f080184;
-
-        /* JADX INFO: renamed from: n0, reason: collision with root package name */
-        public static final int f28551n0 = 0x7f080189;
-
-        /* JADX INFO: renamed from: r3, reason: collision with root package name */
-        public static final int f28552r3 = 0x7f08018a;
-
-        /* JADX INFO: renamed from: q6, reason: collision with root package name */
-        public static final int f28553q6 = 0x7f08018b;
+        public static final int e9 = 0x7f080172;
+        public static final int te = 0x7f080174;
+        public static final int h4 = 0x7f080178;
+        public static final int r9 = 0x7f080184;
+        public static final int n0 = 0x7f080189;
+        public static final int r3 = 0x7f08018a;
+        public static final int q6 = 0x7f08018b;
         public static final int cg = 0x7f08018c;
         public static final int eo = 0x7f08018d;
         public static final int ej = 0x7f08018e;
-
-        /* JADX INFO: renamed from: s9, reason: collision with root package name */
-        public static final int f28554s9 = 0x7f08018f;
-
-        /* JADX INFO: renamed from: nf, reason: collision with root package name */
-        public static final int f28555nf = 0x7f080190;
+        public static final int s9 = 0x7f08018f;
+        public static final int nf = 0x7f080190;
         public static final int jr = 0x7f080191;
-
-        /* JADX INFO: renamed from: mf, reason: collision with root package name */
-        public static final int f28556mf = 0x7f080194;
+        public static final int mf = 0x7f080194;
         public static final int rl = 0x7f080195;
         public static final int sl = 0x7f080196;
-
-        /* JADX INFO: renamed from: s7, reason: collision with root package name */
-        public static final int f28557s7 = 0x7f080198;
-
-        /* JADX INFO: renamed from: ob, reason: collision with root package name */
-        public static final int f28558ob = 0x7f080199;
+        public static final int s7 = 0x7f080198;
+        public static final int ob = 0x7f080199;
         public static final int kn = 0x7f08019b;
-
-        /* JADX INFO: renamed from: j7, reason: collision with root package name */
-        public static final int f28559j7 = 0x7f0801a0;
+        public static final int j7 = 0x7f0801a0;
         public static final int ey = 0x7f0801a3;
-
-        /* JADX INFO: renamed from: i0, reason: collision with root package name */
-        public static final int f28560i0 = 0x7f0801a4;
+        public static final int i0 = 0x7f0801a4;
         public static final int iw = 0x7f0801a5;
-
-        /* JADX INFO: renamed from: r, reason: collision with root package name */
-        public static final int f28561r = 0x7f0801a6;
-
-        /* JADX INFO: renamed from: p1, reason: collision with root package name */
-        public static final int f28562p1 = 0x7f0801a7;
-
-        /* JADX INFO: renamed from: rb, reason: collision with root package name */
-        public static final int f28563rb = 0x7f0801a9;
+        public static final int r = 0x7f0801a6;
+        public static final int p1 = 0x7f0801a7;
+        public static final int rb = 0x7f0801a9;
         public static final int fn = 0x7f0801aa;
-
-        /* JADX INFO: renamed from: k0, reason: collision with root package name */
-        public static final int f28564k0 = 0x7f0801ab;
-
-        /* JADX INFO: renamed from: qg, reason: collision with root package name */
-        public static final int f28565qg = 0x7f0801ac;
-
-        /* JADX INFO: renamed from: q8, reason: collision with root package name */
-        public static final int f28566q8 = 0x7f0801ad;
+        public static final int k0 = 0x7f0801ab;
+        public static final int qg = 0x7f0801ac;
+        public static final int q8 = 0x7f0801ad;
         public static final int ip = 0x7f0801ae;
-
-        /* JADX INFO: renamed from: i3, reason: collision with root package name */
-        public static final int f28567i3 = 0x7f0801b0;
+        public static final int i3 = 0x7f0801b0;
         public static final int ht = 0x7f0801b1;
-
-        /* JADX INFO: renamed from: e0, reason: collision with root package name */
-        public static final int f28568e0 = 0x7f0801b2;
-
-        /* JADX INFO: renamed from: tb, reason: collision with root package name */
-        public static final int f28569tb = 0x7f0801b3;
+        public static final int e0 = 0x7f0801b2;
+        public static final int tb = 0x7f0801b3;
         public static final int su = 0x7f0801b6;
         public static final int b4 = 0x7f0801b7;
-
-        /* JADX INFO: renamed from: f7, reason: collision with root package name */
-        public static final int f28570f7 = 0x7f0801b9;
+        public static final int f7 = 0x7f0801b9;
         public static final int br = 0x7f0801ba;
         public static final int hs = 0x7f0801bb;
         public static final int qi = 0x7f0801bc;
-
-        /* JADX INFO: renamed from: s2, reason: collision with root package name */
-        public static final int f28571s2 = 0x7f0801bd;
-
-        /* JADX INFO: renamed from: kb, reason: collision with root package name */
-        public static final int f28572kb = 0x7f0801be;
-
-        /* JADX INFO: renamed from: m5, reason: collision with root package name */
-        public static final int f28573m5 = 0x7f0801bf;
+        public static final int s2 = 0x7f0801bd;
+        public static final int kb = 0x7f0801be;
+        public static final int m5 = 0x7f0801bf;
         public static final int ix = 0x7f0801c0;
         public static final int hl = 0x7f0801c2;
         public static final int hz = 0x7f0801c3;
         public static final int gb = 0x7f0801c4;
-
-        /* JADX INFO: renamed from: na, reason: collision with root package name */
-        public static final int f28574na = 0x7f0801ca;
+        public static final int na = 0x7f0801ca;
         public static final int qt = 0x7f0801cb;
         public static final int sn = 0x7f0801cc;
-
-        /* JADX INFO: renamed from: l2, reason: collision with root package name */
-        public static final int f28575l2 = 0x7f0801ce;
-
-        /* JADX INFO: renamed from: jf, reason: collision with root package name */
-        public static final int f28576jf = 0x7f0801d0;
-
-        /* JADX INFO: renamed from: pb, reason: collision with root package name */
-        public static final int f28577pb = 0x7f0801d2;
+        public static final int l2 = 0x7f0801ce;
+        public static final int jf = 0x7f0801d0;
+        public static final int pb = 0x7f0801d2;
         public static final int lt = 0x7f0801d4;
-
-        /* JADX INFO: renamed from: hd, reason: collision with root package name */
-        public static final int f28578hd = 0x7f0801d6;
-
-        /* JADX INFO: renamed from: jg, reason: collision with root package name */
-        public static final int f28579jg = 0x7f0801d8;
-
-        /* JADX INFO: renamed from: rc, reason: collision with root package name */
-        public static final int f28580rc = 0x7f0801da;
-
-        /* JADX INFO: renamed from: f5, reason: collision with root package name */
-        public static final int f28581f5 = 0x7f0801de;
+        public static final int hd = 0x7f0801d6;
+        public static final int jg = 0x7f0801d8;
+        public static final int rc = 0x7f0801da;
+        public static final int f5 = 0x7f0801de;
         public static final int ln = 0x7f0801df;
         public static final int hh = 0x7f0801e0;
         public static final int ih = 0x7f0801e1;
-
-        /* JADX INFO: renamed from: dd, reason: collision with root package name */
-        public static final int f28582dd = 0x7f0801e2;
+        public static final int dd = 0x7f0801e2;
         public static final int hx = 0x7f0801e3;
-
-        /* JADX INFO: renamed from: dc, reason: collision with root package name */
-        public static final int f28583dc = 0x7f0801e5;
+        public static final int dc = 0x7f0801e5;
         public static final int lv = 0x7f0801e6;
         public static final int do_res_0x7f0801e7 = 0x7f0801e7;
         public static final int j = 0x7f0801ec;
-
-        /* JADX INFO: renamed from: le, reason: collision with root package name */
-        public static final int f28584le = 0x7f0801ed;
+        public static final int le = 0x7f0801ed;
         public static final int lq = 0x7f0801ee;
-
-        /* JADX INFO: renamed from: qd, reason: collision with root package name */
-        public static final int f28585qd = 0x7f0801f0;
-
-        /* JADX INFO: renamed from: ac, reason: collision with root package name */
-        public static final int f28586ac = 0x7f0801f1;
+        public static final int qd = 0x7f0801f0;
+        public static final int ac = 0x7f0801f1;
         public static final int dp = 0x7f0801f2;
-
-        /* JADX INFO: renamed from: io, reason: collision with root package name */
-        public static final int f28587io = 0x7f0801f3;
-
-        /* JADX INFO: renamed from: c7, reason: collision with root package name */
-        public static final int f28588c7 = 0x7f0801f8;
+        public static final int io = 0x7f0801f3;
+        public static final int c7 = 0x7f0801f8;
         public static final int nl = 0x7f0801f9;
-
-        /* JADX INFO: renamed from: oa, reason: collision with root package name */
-        public static final int f28589oa = 0x7f0801fa;
-
-        /* JADX INFO: renamed from: v, reason: collision with root package name */
-        public static final int f28590v = 0x7f0801fb;
-
-        /* JADX INFO: renamed from: j3, reason: collision with root package name */
-        public static final int f28591j3 = 0x7f0801fc;
+        public static final int oa = 0x7f0801fa;
+        public static final int v = 0x7f0801fb;
+        public static final int j3 = 0x7f0801fc;
         public static final int iq = 0x7f0801fd;
-
-        /* JADX INFO: renamed from: ef, reason: collision with root package name */
-        public static final int f28592ef = 0x7f0801fe;
+        public static final int ef = 0x7f0801fe;
         public static final int nq = 0x7f0801ff;
         public static final int qo = 0x7f080200;
-
-        /* JADX INFO: renamed from: e6, reason: collision with root package name */
-        public static final int f28593e6 = 0x7f080201;
-
-        /* JADX INFO: renamed from: c0, reason: collision with root package name */
-        public static final int f28594c0 = 0x7f080202;
+        public static final int e6 = 0x7f080201;
+        public static final int c0 = 0x7f080202;
         public static final int jw = 0x7f080203;
-
-        /* JADX INFO: renamed from: m9, reason: collision with root package name */
-        public static final int f28595m9 = 0x7f080204;
+        public static final int m9 = 0x7f080204;
         public static final int ci = 0x7f080205;
         public static final int ds = 0x7f080215;
-
-        /* JADX INFO: renamed from: bd, reason: collision with root package name */
-        public static final int f28596bd = 0x7f080217;
+        public static final int bd = 0x7f080217;
         public static final int ti = 0x7f080218;
-
-        /* JADX INFO: renamed from: pd, reason: collision with root package name */
-        public static final int f28597pd = 0x7f080219;
-
-        /* JADX INFO: renamed from: g9, reason: collision with root package name */
-        public static final int f28598g9 = 0x7f08021a;
-
-        /* JADX INFO: renamed from: s3, reason: collision with root package name */
-        public static final int f28599s3 = 0x7f08021c;
+        public static final int pd = 0x7f080219;
+        public static final int g9 = 0x7f08021a;
+        public static final int s3 = 0x7f08021c;
         public static final int bt = 0x7f08021e;
         public static final int bl = 0x7f08021f;
-
-        /* JADX INFO: renamed from: c9, reason: collision with root package name */
-        public static final int f28600c9 = 0x7f080220;
-
-        /* JADX INFO: renamed from: f8, reason: collision with root package name */
-        public static final int f28601f8 = 0x7f080222;
-
-        /* JADX INFO: renamed from: ha, reason: collision with root package name */
-        public static final int f28602ha = 0x7f080223;
-
-        /* JADX INFO: renamed from: n9, reason: collision with root package name */
-        public static final int f28603n9 = 0x7f080224;
+        public static final int c9 = 0x7f080220;
+        public static final int f8 = 0x7f080222;
+        public static final int ha = 0x7f080223;
+        public static final int n9 = 0x7f080224;
         public static final int ph = 0x7f080226;
         public static final int qz = 0x7f080227;
         public static final int lx = 0x7f080228;
-
-        /* JADX INFO: renamed from: o9, reason: collision with root package name */
-        public static final int f28604o9 = 0x7f080229;
+        public static final int o9 = 0x7f080229;
         public static final int px = 0x7f08022a;
-
-        /* JADX INFO: renamed from: p9, reason: collision with root package name */
-        public static final int f28605p9 = 0x7f08022b;
+        public static final int p9 = 0x7f08022b;
         public static final int bk = 0x7f08022c;
         public static final int ll = 0x7f08022d;
-
-        /* JADX INFO: renamed from: h3, reason: collision with root package name */
-        public static final int f28606h3 = 0x7f08022e;
+        public static final int h3 = 0x7f08022e;
         public static final int qu = 0x7f08022f;
         public static final int gq = 0x7f080230;
         public static final int ns = 0x7f080231;
-
-        /* JADX INFO: renamed from: eg, reason: collision with root package name */
-        public static final int f28607eg = 0x7f080232;
-
-        /* JADX INFO: renamed from: gg, reason: collision with root package name */
-        public static final int f28608gg = 0x7f080235;
-
-        /* JADX INFO: renamed from: rf, reason: collision with root package name */
-        public static final int f28609rf = 0x7f080237;
+        public static final int eg = 0x7f080232;
+        public static final int gg = 0x7f080235;
+        public static final int rf = 0x7f080237;
         public static final int by = 0x7f080238;
-
-        /* JADX INFO: renamed from: c4, reason: collision with root package name */
-        public static final int f28610c4 = 0x7f080239;
+        public static final int c4 = 0x7f080239;
         public static final int rj = 0x7f08023a;
-
-        /* JADX INFO: renamed from: f6, reason: collision with root package name */
-        public static final int f28611f6 = 0x7f08023b;
-
-        /* JADX INFO: renamed from: f3, reason: collision with root package name */
-        public static final int f28612f3 = 0x7f08023c;
+        public static final int f6 = 0x7f08023b;
+        public static final int f3 = 0x7f08023c;
         public static final int hn = 0x7f08023d;
         public static final int mq = 0x7f08023e;
-
-        /* JADX INFO: renamed from: ab, reason: collision with root package name */
-        public static final int f28613ab = 0x7f08023f;
+        public static final int ab = 0x7f08023f;
         public static final int oh = 0x7f080240;
         public static final int co = 0x7f080241;
         public static final int el = 0x7f080242;
         public static final int kt = 0x7f080243;
-
-        /* JADX INFO: renamed from: d5, reason: collision with root package name */
-        public static final int f28614d5 = 0x7f080244;
+        public static final int d5 = 0x7f080244;
         public static final int rk = 0x7f080245;
         public static final int bp = 0x7f080246;
         public static final int pi = 0x7f080247;
         public static final int ig = 0x7f080248;
         public static final int on = 0x7f080249;
-
-        /* JADX INFO: renamed from: m6, reason: collision with root package name */
-        public static final int f28615m6 = 0x7f08024a;
-
-        /* JADX INFO: renamed from: ja, reason: collision with root package name */
-        public static final int f28616ja = 0x7f08024b;
+        public static final int m6 = 0x7f08024a;
+        public static final int ja = 0x7f08024b;
         public static final int fp = 0x7f08024c;
         public static final int mt = 0x7f08024d;
         public static final int gn = 0x7f08024e;
         public static final int am = 0x7f08024f;
         public static final int sz = 0x7f080251;
         public static final int iu = 0x7f080252;
-
-        /* JADX INFO: renamed from: b7, reason: collision with root package name */
-        public static final int f28617b7 = 0x7f080253;
-
-        /* JADX INFO: renamed from: s0, reason: collision with root package name */
-        public static final int f28618s0 = 0x7f080254;
-
-        /* JADX INFO: renamed from: ae, reason: collision with root package name */
-        public static final int f28619ae = 0x7f080255;
-
-        /* JADX INFO: renamed from: o3, reason: collision with root package name */
-        public static final int f28620o3 = 0x7f080256;
-
-        /* JADX INFO: renamed from: o8, reason: collision with root package name */
-        public static final int f28621o8 = 0x7f080257;
+        public static final int b7 = 0x7f080253;
+        public static final int s0 = 0x7f080254;
+        public static final int ae = 0x7f080255;
+        public static final int o3 = 0x7f080256;
+        public static final int o8 = 0x7f080257;
         public static final int ax = 0x7f080258;
-
-        /* JADX INFO: renamed from: b9, reason: collision with root package name */
-        public static final int f28622b9 = 0x7f080259;
+        public static final int b9 = 0x7f080259;
         public static final int cl = 0x7f08025a;
-
-        /* JADX INFO: renamed from: a6, reason: collision with root package name */
-        public static final int f28623a6 = 0x7f08025d;
-
-        /* JADX INFO: renamed from: p6, reason: collision with root package name */
-        public static final int f28624p6 = 0x7f080262;
-
-        /* JADX INFO: renamed from: n8, reason: collision with root package name */
-        public static final int f28625n8 = 0x7f080263;
+        public static final int a6 = 0x7f08025d;
+        public static final int p6 = 0x7f080262;
+        public static final int n8 = 0x7f080263;
         public static final int z = 0x7f080265;
         public static final int fz = 0x7f080266;
         public static final int ak = 0x7f08026d;
-
-        /* JADX INFO: renamed from: tf, reason: collision with root package name */
-        public static final int f28626tf = 0x7f08026e;
+        public static final int tf = 0x7f08026e;
         public static final int po = 0x7f080273;
         public static final int sa = 0x7f080274;
         public static final int oo = 0x7f080275;
         public static final int rz = 0x7f080276;
-
-        /* JADX INFO: renamed from: k1, reason: collision with root package name */
-        public static final int f28627k1 = 0x7f080277;
+        public static final int k1 = 0x7f080277;
         public static final int ep = 0x7f080278;
         public static final int k = 0x7f080279;
-
-        /* JADX INFO: renamed from: ce, reason: collision with root package name */
-        public static final int f28628ce = 0x7f08027a;
+        public static final int ce = 0x7f08027a;
         public static final int if_res_0x7f08027b = 0x7f08027b;
         public static final int bx = 0x7f08027c;
         public static final int ry = 0x7f08027d;
-
-        /* JADX INFO: renamed from: f9, reason: collision with root package name */
-        public static final int f28629f9 = 0x7f08027e;
+        public static final int f9 = 0x7f08027e;
         public static final int d9 = 0x7f080280;
-
-        /* JADX INFO: renamed from: g6, reason: collision with root package name */
-        public static final int f28630g6 = 0x7f080281;
-
-        /* JADX INFO: renamed from: oc, reason: collision with root package name */
-        public static final int f28631oc = 0x7f080282;
-
-        /* JADX INFO: renamed from: e3, reason: collision with root package name */
-        public static final int f28632e3 = 0x7f080283;
+        public static final int g6 = 0x7f080281;
+        public static final int oc = 0x7f080282;
+        public static final int e3 = 0x7f080283;
         public static final int rv = 0x7f080284;
-
-        /* JADX INFO: renamed from: fc, reason: collision with root package name */
-        public static final int f28633fc = 0x7f080285;
+        public static final int fc = 0x7f080285;
         public static final int bu = 0x7f080286;
         public static final int m4 = 0x7f080288;
-
-        /* JADX INFO: renamed from: sg, reason: collision with root package name */
-        public static final int f28634sg = 0x7f080289;
-
-        /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final int f28635b = 0x7f08028a;
-
-        /* JADX INFO: renamed from: s4, reason: collision with root package name */
-        public static final int f28636s4 = 0x7f08028b;
+        public static final int sg = 0x7f080289;
+        public static final int b = 0x7f08028a;
+        public static final int s4 = 0x7f08028b;
         public static final int cz = 0x7f08028f;
-
-        /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public static final int f28637c = 0x7f080290;
+        public static final int c = 0x7f080290;
         public static final int aj = 0x7f080293;
         public static final int fk = 0x7f080294;
-
-        /* JADX INFO: renamed from: g, reason: collision with root package name */
-        public static final int f28638g = 0x7f080295;
+        public static final int g = 0x7f080295;
         public static final int mp = 0x7f080296;
         public static final int pq = 0x7f080298;
         public static final int jh = 0x7f080299;
-
-        /* JADX INFO: renamed from: bg, reason: collision with root package name */
-        public static final int f28639bg = 0x7f08029b;
-
-        /* JADX INFO: renamed from: sc, reason: collision with root package name */
-        public static final int f28640sc = 0x7f08029c;
+        public static final int bg = 0x7f08029b;
+        public static final int sc = 0x7f08029c;
         public static final int pr = 0x7f08029e;
         public static final int ko = 0x7f08029f;
         public static final int bo = 0x7f0802a1;
-
-        /* JADX INFO: renamed from: ka, reason: collision with root package name */
-        public static final int f28641ka = 0x7f0802a2;
-
-        /* JADX INFO: renamed from: qf, reason: collision with root package name */
-        public static final int f28642qf = 0x7f0802a3;
+        public static final int ka = 0x7f0802a2;
+        public static final int qf = 0x7f0802a3;
         public static final int qw = 0x7f0802a4;
-
-        /* JADX INFO: renamed from: b6, reason: collision with root package name */
-        public static final int f28643b6 = 0x7f0802a5;
-
-        /* JADX INFO: renamed from: k5, reason: collision with root package name */
-        public static final int f28644k5 = 0x7f0802a7;
-
-        /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public static final int f28645d = 0x7f0802a8;
-
-        /* JADX INFO: renamed from: kc, reason: collision with root package name */
-        public static final int f28646kc = 0x7f0802aa;
+        public static final int b6 = 0x7f0802a5;
+        public static final int k5 = 0x7f0802a7;
+        public static final int d = 0x7f0802a8;
+        public static final int kc = 0x7f0802aa;
         public static final int rw = 0x7f0802ac;
-
-        /* JADX INFO: renamed from: pg, reason: collision with root package name */
-        public static final int f28647pg = 0x7f0802ad;
+        public static final int pg = 0x7f0802ad;
         public static final int lh = 0x7f0802ae;
         public static final int km = 0x7f0802af;
         public static final int qm = 0x7f0802b0;
-
-        /* JADX INFO: renamed from: k4, reason: collision with root package name */
-        public static final int f28648k4 = 0x7f0802b1;
+        public static final int k4 = 0x7f0802b1;
         public static final int or = 0x7f0802b2;
         public static final int mh = 0x7f0802b3;
-
-        /* JADX INFO: renamed from: db, reason: collision with root package name */
-        public static final int f28649db = 0x7f0802b4;
+        public static final int db = 0x7f0802b4;
         public static final int go = 0x7f0802b5;
         public static final int mx = 0x7f0802b6;
         public static final int bz = 0x7f0802b7;
@@ -5408,178 +4150,94 @@ public final class R {
         public static final int nr = 0x7f0802b9;
         public static final int fj = 0x7f0802ba;
         public static final int kv = 0x7f0802bb;
-
-        /* JADX INFO: renamed from: c8, reason: collision with root package name */
-        public static final int f28650c8 = 0x7f0802bc;
+        public static final int c8 = 0x7f0802bc;
         public static final int sm = 0x7f0802bd;
         public static final int cv = 0x7f0802bf;
         public static final int ly = 0x7f0802c0;
         public static final int rh = 0x7f0802c1;
-
-        /* JADX INFO: renamed from: g1, reason: collision with root package name */
-        public static final int f28651g1 = 0x7f0802c2;
+        public static final int g1 = 0x7f0802c2;
         public static final int st = 0x7f0802c3;
         public static final int lf = 0x7f0802c4;
-
-        /* JADX INFO: renamed from: cd, reason: collision with root package name */
-        public static final int f28652cd = 0x7f0802c5;
+        public static final int cd = 0x7f0802c5;
         public static final int py = 0x7f0802c6;
         public static final int er = 0x7f0802c7;
         public static final int ho = 0x7f0802c8;
-
-        /* JADX INFO: renamed from: af, reason: collision with root package name */
-        public static final int f28653af = 0x7f0802c9;
+        public static final int af = 0x7f0802c9;
         public static final int cq = 0x7f0802ca;
-
-        /* JADX INFO: renamed from: j5, reason: collision with root package name */
-        public static final int f28654j5 = 0x7f0802cb;
+        public static final int j5 = 0x7f0802cb;
         public static final int rm = 0x7f0802cc;
-
-        /* JADX INFO: renamed from: ea, reason: collision with root package name */
-        public static final int f28655ea = 0x7f0802cd;
+        public static final int ea = 0x7f0802cd;
         public static final int sp = 0x7f0802ce;
-
-        /* JADX INFO: renamed from: j4, reason: collision with root package name */
-        public static final int f28656j4 = 0x7f0802cf;
+        public static final int j4 = 0x7f0802cf;
         public static final int gp = 0x7f0802d0;
         public static final int es = 0x7f0802d1;
-
-        /* JADX INFO: renamed from: j1, reason: collision with root package name */
-        public static final int f28657j1 = 0x7f0802d2;
+        public static final int j1 = 0x7f0802d2;
         public static final int ed = 0x7f0802d3;
-
-        /* JADX INFO: renamed from: he, reason: collision with root package name */
-        public static final int f28658he = 0x7f0802d4;
+        public static final int he = 0x7f0802d4;
         public static final int fr = 0x7f0802d6;
         public static final int eu = 0x7f0802d7;
-
-        /* JADX INFO: renamed from: fa, reason: collision with root package name */
-        public static final int f28659fa = 0x7f0802d8;
-
-        /* JADX INFO: renamed from: rg, reason: collision with root package name */
-        public static final int f28660rg = 0x7f0802d9;
-
-        /* JADX INFO: renamed from: pc, reason: collision with root package name */
-        public static final int f28661pc = 0x7f0802da;
-
-        /* JADX INFO: renamed from: j2, reason: collision with root package name */
-        public static final int f28662j2 = 0x7f0802db;
-
-        /* JADX INFO: renamed from: be, reason: collision with root package name */
-        public static final int f28663be = 0x7f0802dc;
+        public static final int fa = 0x7f0802d8;
+        public static final int rg = 0x7f0802d9;
+        public static final int pc = 0x7f0802da;
+        public static final int j2 = 0x7f0802db;
+        public static final int be = 0x7f0802dc;
         public static final int sh = 0x7f0802de;
-
-        /* JADX INFO: renamed from: k6, reason: collision with root package name */
-        public static final int f28664k6 = 0x7f0802df;
+        public static final int k6 = 0x7f0802df;
         public static final int df = 0x7f0802e0;
         public static final int bh = 0x7f0802e1;
         public static final int eh = 0x7f0802e2;
         public static final int du = 0x7f0802e3;
-
-        /* JADX INFO: renamed from: a3, reason: collision with root package name */
-        public static final int f28665a3 = 0x7f0802e4;
+        public static final int a3 = 0x7f0802e4;
         public static final int an = 0x7f0802e5;
         public static final int ah = 0x7f0802e6;
         public static final int qv = 0x7f0802e7;
         public static final int hp = 0x7f0802e8;
-
-        /* JADX INFO: renamed from: ne, reason: collision with root package name */
-        public static final int f28666ne = 0x7f0802e9;
+        public static final int ne = 0x7f0802e9;
         public static final int aw = 0x7f0802ea;
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28667a = 0x7f0802eb;
-
-        /* JADX INFO: renamed from: d2, reason: collision with root package name */
-        public static final int f28668d2 = 0x7f0802ec;
+        public static final int a = 0x7f0802eb;
+        public static final int d2 = 0x7f0802ec;
         public static final int it = 0x7f0802ed;
         public static final int ao = 0x7f0802ee;
-
-        /* JADX INFO: renamed from: ma, reason: collision with root package name */
-        public static final int f28669ma = 0x7f0802ef;
+        public static final int ma = 0x7f0802ef;
         public static final int ar = 0x7f0802f0;
-
-        /* JADX INFO: renamed from: de, reason: collision with root package name */
-        public static final int f28670de = 0x7f0802f1;
-
-        /* JADX INFO: renamed from: f1, reason: collision with root package name */
-        public static final int f28671f1 = 0x7f0802f2;
-
-        /* JADX INFO: renamed from: fd, reason: collision with root package name */
-        public static final int f28672fd = 0x7f0802f3;
+        public static final int de = 0x7f0802f1;
+        public static final int f1 = 0x7f0802f2;
+        public static final int fd = 0x7f0802f3;
         public static final int ps = 0x7f0802f4;
         public static final int qn = 0x7f0802f5;
         public static final int mv = 0x7f0802f6;
         public static final int dl = 0x7f0802f7;
         public static final int jt = 0x7f0802f8;
-
-        /* JADX INFO: renamed from: h9, reason: collision with root package name */
-        public static final int f28673h9 = 0x7f0802f9;
-
-        /* JADX INFO: renamed from: og, reason: collision with root package name */
-        public static final int f28674og = 0x7f0802fb;
+        public static final int h9 = 0x7f0802f9;
+        public static final int og = 0x7f0802fb;
         public static final int ev = 0x7f0802fc;
         public static final int az = 0x7f0802fd;
-
-        /* JADX INFO: renamed from: lb, reason: collision with root package name */
-        public static final int f28675lb = 0x7f0802fe;
-
-        /* JADX INFO: renamed from: rd, reason: collision with root package name */
-        public static final int f28676rd = 0x7f0802ff;
+        public static final int lb = 0x7f0802fe;
+        public static final int rd = 0x7f0802ff;
         public static final int pv = 0x7f080300;
-
-        /* JADX INFO: renamed from: a8, reason: collision with root package name */
-        public static final int f28677a8 = 0x7f080301;
+        public static final int a8 = 0x7f080301;
         public static final int nm = 0x7f080303;
-
-        /* JADX INFO: renamed from: i, reason: collision with root package name */
-        public static final int f28678i = 0x7f080304;
-
-        /* JADX INFO: renamed from: i1, reason: collision with root package name */
-        public static final int f28679i1 = 0x7f080305;
-
-        /* JADX INFO: renamed from: jb, reason: collision with root package name */
-        public static final int f28680jb = 0x7f080306;
-
-        /* JADX INFO: renamed from: p8, reason: collision with root package name */
-        public static final int f28681p8 = 0x7f080307;
-
-        /* JADX INFO: renamed from: g0, reason: collision with root package name */
-        public static final int f28682g0 = 0x7f080308;
-
-        /* JADX INFO: renamed from: i5, reason: collision with root package name */
-        public static final int f28683i5 = 0x7f080309;
-
-        /* JADX INFO: renamed from: ng, reason: collision with root package name */
-        public static final int f28684ng = 0x7f08030a;
+        public static final int i = 0x7f080304;
+        public static final int i1 = 0x7f080305;
+        public static final int jb = 0x7f080306;
+        public static final int p8 = 0x7f080307;
+        public static final int g0 = 0x7f080308;
+        public static final int i5 = 0x7f080309;
+        public static final int ng = 0x7f08030a;
         public static final int pt = 0x7f08030b;
-
-        /* JADX INFO: renamed from: ec, reason: collision with root package name */
-        public static final int f28685ec = 0x7f08030c;
-
-        /* JADX INFO: renamed from: l1, reason: collision with root package name */
-        public static final int f28686l1 = 0x7f08030e;
-
-        /* JADX INFO: renamed from: n3, reason: collision with root package name */
-        public static final int f28687n3 = 0x7f08030f;
-
-        /* JADX INFO: renamed from: s, reason: collision with root package name */
-        public static final int f28688s = 0x7f080310;
+        public static final int ec = 0x7f08030c;
+        public static final int l1 = 0x7f08030e;
+        public static final int n3 = 0x7f08030f;
+        public static final int s = 0x7f080310;
         public static final int fm = 0x7f080315;
         public static final int gz = 0x7f08031a;
         public static final int cw = 0x7f080320;
         public static final int gj = 0x7f080322;
         public static final int mi = 0x7f080323;
-
-        /* JADX INFO: renamed from: l6, reason: collision with root package name */
-        public static final int f28689l6 = 0x7f080324;
+        public static final int l6 = 0x7f080324;
         public static final int nt = 0x7f080325;
-
-        /* JADX INFO: renamed from: h8, reason: collision with root package name */
-        public static final int f28690h8 = 0x7f080326;
-
-        /* JADX INFO: renamed from: n2, reason: collision with root package name */
-        public static final int f28691n2 = 0x7f080327;
+        public static final int h8 = 0x7f080326;
+        public static final int n2 = 0x7f080327;
         public static final int mc = 0x7f080328;
         public static final int dh = 0x7f080329;
         public static final int dk = 0x7f08032a;
@@ -5588,382 +4246,204 @@ public final class R {
         public static final int gv = 0x7f08032d;
         public static final int ou = 0x7f08032e;
         public static final int iz = 0x7f08032f;
-
-        /* JADX INFO: renamed from: m7, reason: collision with root package name */
-        public static final int f28692m7 = 0x7f080330;
-
-        /* JADX INFO: renamed from: ie, reason: collision with root package name */
-        public static final int f28693ie = 0x7f080331;
+        public static final int m7 = 0x7f080330;
+        public static final int ie = 0x7f080331;
         public static final int ri = 0x7f080332;
-
-        /* JADX INFO: renamed from: kd, reason: collision with root package name */
-        public static final int f28694kd = 0x7f080333;
+        public static final int kd = 0x7f080333;
         public static final int bv = 0x7f080334;
-
-        /* JADX INFO: renamed from: e7, reason: collision with root package name */
-        public static final int f28695e7 = 0x7f080335;
+        public static final int e7 = 0x7f080335;
         public static final int pm = 0x7f080336;
         public static final int hj = 0x7f080337;
         public static final int ov = 0x7f080338;
-
-        /* JADX INFO: renamed from: o7, reason: collision with root package name */
-        public static final int f28696o7 = 0x7f080339;
+        public static final int o7 = 0x7f080339;
         public static final int gy = 0x7f08033a;
         public static final int kl = 0x7f08033c;
         public static final int il = 0x7f08033d;
         public static final int cx = 0x7f080341;
-
-        /* JADX INFO: renamed from: q5, reason: collision with root package name */
-        public static final int f28697q5 = 0x7f080343;
+        public static final int q5 = 0x7f080343;
         public static final int ii = 0x7f080344;
         public static final int ay = 0x7f080347;
-
-        /* JADX INFO: renamed from: k2, reason: collision with root package name */
-        public static final int f28698k2 = 0x7f080348;
+        public static final int k2 = 0x7f080348;
         public static final int kj = 0x7f080351;
         public static final int dv = 0x7f080352;
         public static final int sw = 0x7f080358;
-
-        /* JADX INFO: renamed from: p, reason: collision with root package name */
-        public static final int f28699p = 0x7f080359;
+        public static final int p = 0x7f080359;
         public static final int cr = 0x7f08035a;
         public static final int ks = 0x7f08035d;
         public static final int sv = 0x7f08035e;
         public static final int oz = 0x7f08035f;
         public static final int fo = 0x7f080360;
-
-        /* JADX INFO: renamed from: k3, reason: collision with root package name */
-        public static final int f28700k3 = 0x7f080361;
+        public static final int k3 = 0x7f080361;
         public static final int jp = 0x7f080362;
         public static final int ls = 0x7f080363;
         public static final int jn = 0x7f080364;
-
-        /* JADX INFO: renamed from: m2, reason: collision with root package name */
-        public static final int f28701m2 = 0x7f080365;
+        public static final int m2 = 0x7f080365;
         public static final int hv = 0x7f080366;
         public static final int pp = 0x7f080367;
-
-        /* JADX INFO: renamed from: of, reason: collision with root package name */
-        public static final int f28702of = 0x7f080368;
-
-        /* JADX INFO: renamed from: sb, reason: collision with root package name */
-        public static final int f28703sb = 0x7f080369;
-
-        /* JADX INFO: renamed from: u, reason: collision with root package name */
-        public static final int f28704u = 0x7f08036a;
-
-        /* JADX INFO: renamed from: d3, reason: collision with root package name */
-        public static final int f28705d3 = 0x7f08036b;
-
-        /* JADX INFO: renamed from: f, reason: collision with root package name */
-        public static final int f28706f = 0x7f08036c;
-
-        /* JADX INFO: renamed from: ge, reason: collision with root package name */
-        public static final int f28707ge = 0x7f08036e;
-
-        /* JADX INFO: renamed from: m3, reason: collision with root package name */
-        public static final int f28708m3 = 0x7f080371;
+        public static final int of = 0x7f080368;
+        public static final int sb = 0x7f080369;
+        public static final int u = 0x7f08036a;
+        public static final int d3 = 0x7f08036b;
+        public static final int f = 0x7f08036c;
+        public static final int ge = 0x7f08036e;
+        public static final int m3 = 0x7f080371;
         public static final int bj = 0x7f080376;
         public static final int mw = 0x7f080378;
-
-        /* JADX INFO: renamed from: q1, reason: collision with root package name */
-        public static final int f28709q1 = 0x7f080379;
-
-        /* JADX INFO: renamed from: l0, reason: collision with root package name */
-        public static final int f28710l0 = 0x7f08037a;
+        public static final int q1 = 0x7f080379;
+        public static final int l0 = 0x7f08037a;
         public static final int av = 0x7f08037b;
         public static final int jq = 0x7f08037c;
-
-        /* JADX INFO: renamed from: ee, reason: collision with root package name */
-        public static final int f28711ee = 0x7f08037d;
-
-        /* JADX INFO: renamed from: f4, reason: collision with root package name */
-        public static final int f28712f4 = 0x7f08037e;
-
-        /* JADX INFO: renamed from: l8, reason: collision with root package name */
-        public static final int f28713l8 = 0x7f08037f;
-
-        /* JADX INFO: renamed from: ib, reason: collision with root package name */
-        public static final int f28714ib = 0x7f080381;
-
-        /* JADX INFO: renamed from: i8, reason: collision with root package name */
-        public static final int f28715i8 = 0x7f080382;
+        public static final int ee = 0x7f08037d;
+        public static final int f4 = 0x7f08037e;
+        public static final int l8 = 0x7f08037f;
+        public static final int ib = 0x7f080381;
+        public static final int i8 = 0x7f080382;
         public static final int ct = 0x7f080383;
-
-        /* JADX INFO: renamed from: d4, reason: collision with root package name */
-        public static final int f28716d4 = 0x7f080384;
-
-        /* JADX INFO: renamed from: k7, reason: collision with root package name */
-        public static final int f28717k7 = 0x7f080385;
+        public static final int d4 = 0x7f080384;
+        public static final int k7 = 0x7f080385;
         public static final int ez = 0x7f080389;
         public static final int fu = 0x7f08038a;
-
-        /* JADX INFO: renamed from: f0, reason: collision with root package name */
-        public static final int f28718f0 = 0x7f08038b;
-
-        /* JADX INFO: renamed from: bf, reason: collision with root package name */
-        public static final int f28719bf = 0x7f08038c;
+        public static final int f0 = 0x7f08038b;
+        public static final int bf = 0x7f08038c;
         public static final int e8 = 0x7f08038d;
         public static final int ql = 0x7f08038f;
-
-        /* JADX INFO: renamed from: n6, reason: collision with root package name */
-        public static final int f28720n6 = 0x7f080390;
+        public static final int n6 = 0x7f080390;
         public static final int jz = 0x7f080391;
-
-        /* JADX INFO: renamed from: o4, reason: collision with root package name */
-        public static final int f28721o4 = 0x7f080392;
+        public static final int o4 = 0x7f080392;
         public static final int jl = 0x7f080393;
         public static final int qr = 0x7f080396;
         public static final int jj = 0x7f080397;
         public static final int mz = 0x7f080399;
-
-        /* JADX INFO: renamed from: s5, reason: collision with root package name */
-        public static final int f28722s5 = 0x7f08039a;
+        public static final int s5 = 0x7f08039a;
         public static final int jx = 0x7f08039b;
         public static final int hq = 0x7f08039c;
-
-        /* JADX INFO: renamed from: je, reason: collision with root package name */
-        public static final int f28723je = 0x7f08039e;
-
-        /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public static final int f28724e = 0x7f0803a0;
-
-        /* JADX INFO: renamed from: m8, reason: collision with root package name */
-        public static final int f28725m8 = 0x7f0803a2;
+        public static final int je = 0x7f08039e;
+        public static final int e = 0x7f0803a0;
+        public static final int m8 = 0x7f0803a2;
         public static final int pu = 0x7f0803a3;
-
-        /* JADX INFO: renamed from: sf, reason: collision with root package name */
-        public static final int f28726sf = 0x7f0803a4;
+        public static final int sf = 0x7f0803a4;
         public static final int ad = 0x7f0803a5;
-
-        /* JADX INFO: renamed from: c5, reason: collision with root package name */
-        public static final int f28727c5 = 0x7f0803a6;
-
-        /* JADX INFO: renamed from: mg, reason: collision with root package name */
-        public static final int f28728mg = 0x7f0803a7;
+        public static final int c5 = 0x7f0803a6;
+        public static final int mg = 0x7f0803a7;
         public static final int th = 0x7f0803a8;
         public static final int mm = 0x7f0803a9;
         public static final int tg = 0x7f0803aa;
-
-        /* JADX INFO: renamed from: h1, reason: collision with root package name */
-        public static final int f28729h1 = 0x7f0803ab;
+        public static final int h1 = 0x7f0803ab;
         public static final int bn = 0x7f0803ac;
         public static final int os = 0x7f0803ad;
-
-        /* JADX INFO: renamed from: g4, reason: collision with root package name */
-        public static final int f28730g4 = 0x7f0803af;
-
-        /* JADX INFO: renamed from: h, reason: collision with root package name */
-        public static final int f28731h = 0x7f0803b0;
-
-        /* JADX INFO: renamed from: m1, reason: collision with root package name */
-        public static final int f28732m1 = 0x7f0803b1;
+        public static final int g4 = 0x7f0803af;
+        public static final int h = 0x7f0803b0;
+        public static final int m1 = 0x7f0803b1;
         public static final int ox = 0x7f0803b2;
         public static final int n4 = 0x7f0803b3;
         public static final int fy = 0x7f0803b4;
         public static final int mn = 0x7f0803b5;
-
-        /* JADX INFO: renamed from: l5, reason: collision with root package name */
-        public static final int f28733l5 = 0x7f0803b6;
+        public static final int l5 = 0x7f0803b6;
         public static final int dm = 0x7f0803b7;
         public static final int au = 0x7f0803b8;
-
-        /* JADX INFO: renamed from: i2, reason: collision with root package name */
-        public static final int f28734i2 = 0x7f0803bb;
+        public static final int i2 = 0x7f0803bb;
         public static final int at = 0x7f0803bc;
         public static final int hm = 0x7f0803bd;
-
-        /* JADX INFO: renamed from: r6, reason: collision with root package name */
-        public static final int f28735r6 = 0x7f0803be;
+        public static final int r6 = 0x7f0803be;
         public static final int pj = 0x7f0803bf;
-
-        /* JADX INFO: renamed from: c1, reason: collision with root package name */
-        public static final int f28736c1 = 0x7f0803c0;
+        public static final int c1 = 0x7f0803c0;
         public static final int ag = 0x7f0803c1;
-
-        /* JADX INFO: renamed from: l4, reason: collision with root package name */
-        public static final int f28737l4 = 0x7f0803c2;
+        public static final int l4 = 0x7f0803c2;
         public static final int o5 = 0x7f0803c3;
         public static final int jk = 0x7f0803c4;
-
-        /* JADX INFO: renamed from: p3, reason: collision with root package name */
-        public static final int f28738p3 = 0x7f0803c5;
-
-        /* JADX INFO: renamed from: cn, reason: collision with root package name */
-        public static final int f28739cn = 0x7f0803c6;
-
-        /* JADX INFO: renamed from: da, reason: collision with root package name */
-        public static final int f28740da = 0x7f0803c7;
+        public static final int p3 = 0x7f0803c5;
+        public static final int cn = 0x7f0803c6;
+        public static final int da = 0x7f0803c7;
         public static final int h5 = 0x7f0803c8;
         public static final int sj = 0x7f0803c9;
-
-        /* JADX INFO: renamed from: n, reason: collision with root package name */
-        public static final int f28741n = 0x7f0803ca;
+        public static final int n = 0x7f0803ca;
         public static final int gh = 0x7f0803cb;
         public static final int ei = 0x7f0803cc;
         public static final int mu = 0x7f0803cd;
         public static final int lr = 0x7f0803ce;
         public static final int ok = 0x7f0803cf;
         public static final int ir = 0x7f0803d0;
-
-        /* JADX INFO: renamed from: s6, reason: collision with root package name */
-        public static final int f28742s6 = 0x7f0803d1;
+        public static final int s6 = 0x7f0803d1;
         public static final int lp = 0x7f0803d2;
-
-        /* JADX INFO: renamed from: a9, reason: collision with root package name */
-        public static final int f28743a9 = 0x7f0803d3;
-
-        /* JADX INFO: renamed from: ld, reason: collision with root package name */
-        public static final int f28744ld = 0x7f0803d4;
-
-        /* JADX INFO: renamed from: h0, reason: collision with root package name */
-        public static final int f28745h0 = 0x7f0803d5;
-
-        /* JADX INFO: renamed from: cb, reason: collision with root package name */
-        public static final int f28746cb = 0x7f0803d6;
+        public static final int a9 = 0x7f0803d3;
+        public static final int ld = 0x7f0803d4;
+        public static final int h0 = 0x7f0803d5;
+        public static final int cb = 0x7f0803d6;
         public static final int my = 0x7f0803d7;
-
-        /* JADX INFO: renamed from: a1, reason: collision with root package name */
-        public static final int f28747a1 = 0x7f0803d8;
-
-        /* JADX INFO: renamed from: e4, reason: collision with root package name */
-        public static final int f28748e4 = 0x7f0803d9;
-
-        /* JADX INFO: renamed from: eb, reason: collision with root package name */
-        public static final int f28749eb = 0x7f0803da;
-
-        /* JADX INFO: renamed from: bb, reason: collision with root package name */
-        public static final int f28750bb = 0x7f0803db;
+        public static final int a1 = 0x7f0803d8;
+        public static final int e4 = 0x7f0803d9;
+        public static final int eb = 0x7f0803da;
+        public static final int bb = 0x7f0803db;
         public static final int in = 0x7f0803dc;
-
-        /* JADX INFO: renamed from: p2, reason: collision with root package name */
-        public static final int f28751p2 = 0x7f0803dd;
+        public static final int p2 = 0x7f0803dd;
         public static final int bq = 0x7f0803de;
         public static final int ck = 0x7f0803df;
         public static final int np = 0x7f0803e0;
-
-        /* JADX INFO: renamed from: q9, reason: collision with root package name */
-        public static final int f28752q9 = 0x7f0803e1;
-
-        /* JADX INFO: renamed from: e1, reason: collision with root package name */
-        public static final int f28753e1 = 0x7f0803e2;
+        public static final int q9 = 0x7f0803e1;
+        public static final int e1 = 0x7f0803e2;
         public static final int q2 = 0x7f0803e3;
         public static final int jv = 0x7f0803e4;
         public static final int kp = 0x7f0803e5;
         public static final int cs = 0x7f0803e6;
-
-        /* JADX INFO: renamed from: fe, reason: collision with root package name */
-        public static final int f28754fe = 0x7f0803e7;
-
-        /* JADX INFO: renamed from: se, reason: collision with root package name */
-        public static final int f28755se = 0x7f0803e8;
+        public static final int fe = 0x7f0803e7;
+        public static final int se = 0x7f0803e8;
         public static final int jm = 0x7f0803ea;
         public static final int lw = 0x7f0803f7;
-
-        /* JADX INFO: renamed from: r8, reason: collision with root package name */
-        public static final int f28756r8 = 0x7f080403;
-
-        /* JADX INFO: renamed from: g7, reason: collision with root package name */
-        public static final int f28757g7 = 0x7f080404;
+        public static final int r8 = 0x7f080403;
+        public static final int g7 = 0x7f080404;
         public static final int kx = 0x7f080405;
         public static final int sx = 0x7f080408;
         public static final int as = 0x7f080409;
-
-        /* JADX INFO: renamed from: p0, reason: collision with root package name */
-        public static final int f28758p0 = 0x7f08040a;
-
-        /* JADX INFO: renamed from: q3, reason: collision with root package name */
-        public static final int f28759q3 = 0x7f08040b;
+        public static final int p0 = 0x7f08040a;
+        public static final int q3 = 0x7f08040b;
         public static final int ju = 0x7f08040e;
         public static final int hr = 0x7f080411;
-
-        /* JADX INFO: renamed from: t, reason: collision with root package name */
-        public static final int f28760t = 0x7f080412;
-
-        /* JADX INFO: renamed from: nc, reason: collision with root package name */
-        public static final int f28761nc = 0x7f080413;
+        public static final int t = 0x7f080412;
+        public static final int nc = 0x7f080413;
         public static final int rt = 0x7f080414;
-
-        /* JADX INFO: renamed from: td, reason: collision with root package name */
-        public static final int f28762td = 0x7f080415;
-
-        /* JADX INFO: renamed from: o0, reason: collision with root package name */
-        public static final int f28763o0 = 0x7f080424;
-
-        /* JADX INFO: renamed from: sd, reason: collision with root package name */
-        public static final int f28764sd = 0x7f08042c;
+        public static final int td = 0x7f080415;
+        public static final int o0 = 0x7f080424;
+        public static final int sd = 0x7f08042c;
         public static final int gs = 0x7f08042d;
         public static final int en = 0x7f08042e;
-
-        /* JADX INFO: renamed from: d0, reason: collision with root package name */
-        public static final int f28765d0 = 0x7f08042f;
+        public static final int d0 = 0x7f08042f;
         public static final int cu = 0x7f080430;
         public static final int e5 = 0x7f080431;
         public static final int bs = 0x7f080432;
-
-        /* JADX INFO: renamed from: hc, reason: collision with root package name */
-        public static final int f28766hc = 0x7f080433;
+        public static final int hc = 0x7f080433;
         public static final int fi = 0x7f080434;
-
-        /* JADX INFO: renamed from: e2, reason: collision with root package name */
-        public static final int f28767e2 = 0x7f080435;
+        public static final int e2 = 0x7f080435;
         public static final int fq = 0x7f080436;
-
-        /* JADX INFO: renamed from: ra, reason: collision with root package name */
-        public static final int f28768ra = 0x7f080437;
+        public static final int ra = 0x7f080437;
         public static final int cp = 0x7f080438;
         public static final int oq = 0x7f080439;
         public static final int nw = 0x7f08043a;
         public static final int ms = 0x7f08043b;
         public static final int ex = 0x7f08043c;
         public static final int js = 0x7f08043d;
-
-        /* JADX INFO: renamed from: ga, reason: collision with root package name */
-        public static final int f28769ga = 0x7f08043e;
+        public static final int ga = 0x7f08043e;
         public static final int ky = 0x7f08043f;
         public static final int q7 = 0x7f080440;
         public static final int dn = 0x7f080441;
-
-        /* JADX INFO: renamed from: fg, reason: collision with root package name */
-        public static final int f28770fg = 0x7f080442;
-
-        /* JADX INFO: renamed from: o6, reason: collision with root package name */
-        public static final int f28771o6 = 0x7f080443;
-
-        /* JADX INFO: renamed from: lc, reason: collision with root package name */
-        public static final int f28772lc = 0x7f080449;
+        public static final int fg = 0x7f080442;
+        public static final int o6 = 0x7f080443;
+        public static final int lc = 0x7f080449;
         public static final int nv = 0x7f08044a;
         public static final int hu = 0x7f08044b;
-
-        /* JADX INFO: renamed from: jc, reason: collision with root package name */
-        public static final int f28773jc = 0x7f08044c;
+        public static final int jc = 0x7f08044c;
     }
 
     public static final class font {
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28774a = 0x7f090000;
+        public static final int a = 0x7f090000;
     }
 
     public static final class fraction {
-
-        /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public static final int f28775d = 0x7f0a0000;
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28776a = 0x7f0a0001;
-
-        /* JADX INFO: renamed from: f, reason: collision with root package name */
-        public static final int f28777f = 0x7f0a0006;
-
-        /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final int f28778b = 0x7f0a0007;
-
-        /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public static final int f28779e = 0x7f0a0008;
-
-        /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public static final int f28780c = 0x7f0a0009;
+        public static final int d = 0x7f0a0000;
+        public static final int a = 0x7f0a0001;
+        public static final int f = 0x7f0a0006;
+        public static final int b = 0x7f0a0007;
+        public static final int e = 0x7f0a0008;
+        public static final int c = 0x7f0a0009;
     }
 
     public static final class id {
@@ -7650,267 +6130,127 @@ public final class R {
     }
 
     public static final class integer {
-
-        /* JADX INFO: renamed from: f, reason: collision with root package name */
-        public static final int f28781f = 0x7f0c0000;
+        public static final int f = 0x7f0c0000;
         public static final int bh = 0x7f0c0001;
-
-        /* JADX INFO: renamed from: y, reason: collision with root package name */
-        public static final int f28782y = 0x7f0c0002;
+        public static final int y = 0x7f0c0002;
         public static final int au = 0x7f0c0003;
-
-        /* JADX INFO: renamed from: a1, reason: collision with root package name */
-        public static final int f28783a1 = 0x7f0c0005;
-
-        /* JADX INFO: renamed from: n, reason: collision with root package name */
-        public static final int f28784n = 0x7f0c0006;
-
-        /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public static final int f28785e = 0x7f0c0007;
+        public static final int a1 = 0x7f0c0005;
+        public static final int n = 0x7f0c0006;
+        public static final int e = 0x7f0c0007;
         public static final int bj = 0x7f0c0008;
-
-        /* JADX INFO: renamed from: s, reason: collision with root package name */
-        public static final int f28786s = 0x7f0c0009;
-
-        /* JADX INFO: renamed from: p, reason: collision with root package name */
-        public static final int f28787p = 0x7f0c0012;
-
-        /* JADX INFO: renamed from: bb, reason: collision with root package name */
-        public static final int f28788bb = 0x7f0c0013;
-
-        /* JADX INFO: renamed from: h, reason: collision with root package name */
-        public static final int f28789h = 0x7f0c0014;
-
-        /* JADX INFO: renamed from: l, reason: collision with root package name */
-        public static final int f28790l = 0x7f0c0015;
+        public static final int s = 0x7f0c0009;
+        public static final int p = 0x7f0c0012;
+        public static final int bb = 0x7f0c0013;
+        public static final int h = 0x7f0c0014;
+        public static final int l = 0x7f0c0015;
         public static final int bi = 0x7f0c0016;
         public static final int an = 0x7f0c0017;
         public static final int ax = 0x7f0c0018;
         public static final int bl = 0x7f0c0019;
         public static final int k = 0x7f0c001a;
         public static final int bk = 0x7f0c001b;
-
-        /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public static final int f28791d = 0x7f0c001c;
+        public static final int d = 0x7f0c001c;
         public static final int as = 0x7f0c001d;
-
-        /* JADX INFO: renamed from: a4, reason: collision with root package name */
-        public static final int f28792a4 = 0x7f0c001e;
+        public static final int a4 = 0x7f0c001e;
         public static final int av = 0x7f0c001f;
-
-        /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public static final int f28793c = 0x7f0c0020;
-
-        /* JADX INFO: renamed from: w, reason: collision with root package name */
-        public static final int f28794w = 0x7f0c0021;
-
-        /* JADX INFO: renamed from: ae, reason: collision with root package name */
-        public static final int f28795ae = 0x7f0c0027;
+        public static final int c = 0x7f0c0020;
+        public static final int w = 0x7f0c0021;
+        public static final int ae = 0x7f0c0027;
         public static final int ai = 0x7f0c0028;
-
-        /* JADX INFO: renamed from: x, reason: collision with root package name */
-        public static final int f28796x = 0x7f0c0029;
-
-        /* JADX INFO: renamed from: o, reason: collision with root package name */
-        public static final int f28797o = 0x7f0c002a;
-
-        /* JADX INFO: renamed from: af, reason: collision with root package name */
-        public static final int f28798af = 0x7f0c002b;
+        public static final int x = 0x7f0c0029;
+        public static final int o = 0x7f0c002a;
+        public static final int af = 0x7f0c002b;
         public static final int ah = 0x7f0c002c;
-
-        /* JADX INFO: renamed from: v, reason: collision with root package name */
-        public static final int f28799v = 0x7f0c002d;
-
-        /* JADX INFO: renamed from: a2, reason: collision with root package name */
-        public static final int f28800a2 = 0x7f0c0030;
+        public static final int v = 0x7f0c002d;
+        public static final int a2 = 0x7f0c0030;
         public static final int am = 0x7f0c0031;
         public static final int ap = 0x7f0c0032;
         public static final int ao = 0x7f0c0033;
         public static final int aq = 0x7f0c0034;
-
-        /* JADX INFO: renamed from: bg, reason: collision with root package name */
-        public static final int f28801bg = 0x7f0c0035;
-
-        /* JADX INFO: renamed from: be, reason: collision with root package name */
-        public static final int f28802be = 0x7f0c0036;
-
-        /* JADX INFO: renamed from: bd, reason: collision with root package name */
-        public static final int f28803bd = 0x7f0c0037;
-
-        /* JADX INFO: renamed from: bc, reason: collision with root package name */
-        public static final int f28804bc = 0x7f0c0038;
-
-        /* JADX INFO: renamed from: a3, reason: collision with root package name */
-        public static final int f28805a3 = 0x7f0c0039;
-
-        /* JADX INFO: renamed from: a7, reason: collision with root package name */
-        public static final int f28806a7 = 0x7f0c003a;
-
-        /* JADX INFO: renamed from: a5, reason: collision with root package name */
-        public static final int f28807a5 = 0x7f0c003b;
-
-        /* JADX INFO: renamed from: a9, reason: collision with root package name */
-        public static final int f28808a9 = 0x7f0c003c;
-
-        /* JADX INFO: renamed from: q, reason: collision with root package name */
-        public static final int f28809q = 0x7f0c003d;
-
-        /* JADX INFO: renamed from: r, reason: collision with root package name */
-        public static final int f28810r = 0x7f0c003e;
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28811a = 0x7f0c003f;
-
-        /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final int f28812b = 0x7f0c0040;
-
-        /* JADX INFO: renamed from: ba, reason: collision with root package name */
-        public static final int f28813ba = 0x7f0c0041;
+        public static final int bg = 0x7f0c0035;
+        public static final int be = 0x7f0c0036;
+        public static final int bd = 0x7f0c0037;
+        public static final int bc = 0x7f0c0038;
+        public static final int a3 = 0x7f0c0039;
+        public static final int a7 = 0x7f0c003a;
+        public static final int a5 = 0x7f0c003b;
+        public static final int a9 = 0x7f0c003c;
+        public static final int q = 0x7f0c003d;
+        public static final int r = 0x7f0c003e;
+        public static final int a = 0x7f0c003f;
+        public static final int b = 0x7f0c0040;
+        public static final int ba = 0x7f0c0041;
         public static final int aj = 0x7f0c0044;
-
-        /* JADX INFO: renamed from: a8, reason: collision with root package name */
-        public static final int f28814a8 = 0x7f0c0048;
-
-        /* JADX INFO: renamed from: a6, reason: collision with root package name */
-        public static final int f28815a6 = 0x7f0c0049;
+        public static final int a8 = 0x7f0c0048;
+        public static final int a6 = 0x7f0c0049;
         public static final int bn = 0x7f0c004a;
         public static final int bp = 0x7f0c004b;
-
-        /* JADX INFO: renamed from: a0, reason: collision with root package name */
-        public static final int f28816a0 = 0x7f0c004c;
+        public static final int a0 = 0x7f0c004c;
         public static final int az = 0x7f0c004d;
-
-        /* JADX INFO: renamed from: t, reason: collision with root package name */
-        public static final int f28817t = 0x7f0c004e;
-
-        /* JADX INFO: renamed from: i, reason: collision with root package name */
-        public static final int f28818i = 0x7f0c0050;
+        public static final int t = 0x7f0c004e;
+        public static final int i = 0x7f0c0050;
         public static final int ay = 0x7f0c0051;
         public static final int aw = 0x7f0c0052;
-
-        /* JADX INFO: renamed from: aa, reason: collision with root package name */
-        public static final int f28819aa = 0x7f0c0053;
+        public static final int aa = 0x7f0c0053;
         public static final int bo = 0x7f0c0054;
         public static final int z = 0x7f0c0055;
-
-        /* JADX INFO: renamed from: m, reason: collision with root package name */
-        public static final int f28820m = 0x7f0c0056;
+        public static final int m = 0x7f0c0056;
         public static final int at = 0x7f0c0057;
-
-        /* JADX INFO: renamed from: g, reason: collision with root package name */
-        public static final int f28821g = 0x7f0c0059;
-
-        /* JADX INFO: renamed from: bf, reason: collision with root package name */
-        public static final int f28822bf = 0x7f0c005a;
+        public static final int g = 0x7f0c0059;
+        public static final int bf = 0x7f0c005a;
         public static final int al = 0x7f0c005b;
         public static final int ad = 0x7f0c005c;
         public static final int ak = 0x7f0c005d;
         public static final int j = 0x7f0c005e;
         public static final int ar = 0x7f0c005f;
         public static final int bm = 0x7f0c0060;
-
-        /* JADX INFO: renamed from: u, reason: collision with root package name */
-        public static final int f28823u = 0x7f0c0062;
-
-        /* JADX INFO: renamed from: ab, reason: collision with root package name */
-        public static final int f28824ab = 0x7f0c0064;
+        public static final int u = 0x7f0c0062;
+        public static final int ab = 0x7f0c0064;
         public static final int ag = 0x7f0c0065;
-
-        /* JADX INFO: renamed from: ac, reason: collision with root package name */
-        public static final int f28825ac = 0x7f0c0066;
+        public static final int ac = 0x7f0c0066;
     }
 
     public static final class interpolator {
-
-        /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final int f28826b = 0x7f0d0000;
-
-        /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public static final int f28827d = 0x7f0d0001;
-
-        /* JADX INFO: renamed from: m, reason: collision with root package name */
-        public static final int f28828m = 0x7f0d0002;
-
-        /* JADX INFO: renamed from: l, reason: collision with root package name */
-        public static final int f28829l = 0x7f0d0003;
-
-        /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public static final int f28830e = 0x7f0d0004;
-
-        /* JADX INFO: renamed from: h, reason: collision with root package name */
-        public static final int f28831h = 0x7f0d0005;
-
-        /* JADX INFO: renamed from: f, reason: collision with root package name */
-        public static final int f28832f = 0x7f0d0006;
+        public static final int b = 0x7f0d0000;
+        public static final int d = 0x7f0d0001;
+        public static final int m = 0x7f0d0002;
+        public static final int l = 0x7f0d0003;
+        public static final int e = 0x7f0d0004;
+        public static final int h = 0x7f0d0005;
+        public static final int f = 0x7f0d0006;
         public static final int j = 0x7f0d0007;
-
-        /* JADX INFO: renamed from: r, reason: collision with root package name */
-        public static final int f28833r = 0x7f0d0008;
-
-        /* JADX INFO: renamed from: o, reason: collision with root package name */
-        public static final int f28834o = 0x7f0d0009;
+        public static final int r = 0x7f0d0008;
+        public static final int o = 0x7f0d0009;
         public static final int k = 0x7f0d000a;
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28835a = 0x7f0d000b;
-
-        /* JADX INFO: renamed from: g, reason: collision with root package name */
-        public static final int f28836g = 0x7f0d000c;
-
-        /* JADX INFO: renamed from: q, reason: collision with root package name */
-        public static final int f28837q = 0x7f0d000d;
-
-        /* JADX INFO: renamed from: i, reason: collision with root package name */
-        public static final int f28838i = 0x7f0d000e;
-
-        /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public static final int f28839c = 0x7f0d000f;
-
-        /* JADX INFO: renamed from: n, reason: collision with root package name */
-        public static final int f28840n = 0x7f0d0010;
-
-        /* JADX INFO: renamed from: p, reason: collision with root package name */
-        public static final int f28841p = 0x7f0d0011;
+        public static final int a = 0x7f0d000b;
+        public static final int g = 0x7f0d000c;
+        public static final int q = 0x7f0d000d;
+        public static final int i = 0x7f0d000e;
+        public static final int c = 0x7f0d000f;
+        public static final int n = 0x7f0d0010;
+        public static final int p = 0x7f0d0011;
     }
 
     public static final class layout {
-
-        /* JADX INFO: renamed from: ab, reason: collision with root package name */
-        public static final int f28842ab = 0x7f0e0000;
-
-        /* JADX INFO: renamed from: f7, reason: collision with root package name */
-        public static final int f28843f7 = 0x7f0e0002;
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28844a = 0x7f0e0003;
-
-        /* JADX INFO: renamed from: c5, reason: collision with root package name */
-        public static final int f28845c5 = 0x7f0e0004;
-
-        /* JADX INFO: renamed from: ae, reason: collision with root package name */
-        public static final int f28846ae = 0x7f0e0005;
+        public static final int ab = 0x7f0e0000;
+        public static final int f7 = 0x7f0e0002;
+        public static final int a = 0x7f0e0003;
+        public static final int c5 = 0x7f0e0004;
+        public static final int ae = 0x7f0e0005;
         public static final int bl = 0x7f0e0008;
         public static final int cj = 0x7f0e0009;
         public static final int ds = 0x7f0e000a;
         public static final int cu = 0x7f0e000b;
         public static final int ax = 0x7f0e000c;
-
-        /* JADX INFO: renamed from: c0, reason: collision with root package name */
-        public static final int f28847c0 = 0x7f0e000d;
+        public static final int c0 = 0x7f0e000d;
         public static final int am = 0x7f0e000e;
         public static final int do_res_0x7f0e000f = 0x7f0e000f;
         public static final int fv = 0x7f0e0010;
         public static final int fm = 0x7f0e0011;
-
-        /* JADX INFO: renamed from: f2, reason: collision with root package name */
-        public static final int f28848f2 = 0x7f0e0012;
-
-        /* JADX INFO: renamed from: g, reason: collision with root package name */
-        public static final int f28849g = 0x7f0e0013;
+        public static final int f2 = 0x7f0e0012;
+        public static final int g = 0x7f0e0013;
         public static final int dl = 0x7f0e0014;
-
-        /* JADX INFO: renamed from: f9, reason: collision with root package name */
-        public static final int f28850f9 = 0x7f0e0015;
+        public static final int f9 = 0x7f0e0015;
         public static final int aj = 0x7f0e0016;
         public static final int fs = 0x7f0e0017;
         public static final int fr = 0x7f0e0018;
@@ -7918,494 +6258,250 @@ public final class R {
         public static final int bt = 0x7f0e001a;
         public static final int ei = 0x7f0e001c;
         public static final int au = 0x7f0e001e;
-
-        /* JADX INFO: renamed from: a6, reason: collision with root package name */
-        public static final int f28851a6 = 0x7f0e001f;
+        public static final int a6 = 0x7f0e001f;
         public static final int at = 0x7f0e0020;
         public static final int e5 = 0x7f0e0025;
-
-        /* JADX INFO: renamed from: e1, reason: collision with root package name */
-        public static final int f28852e1 = 0x7f0e0029;
-
-        /* JADX INFO: renamed from: d7, reason: collision with root package name */
-        public static final int f28853d7 = 0x7f0e002a;
-
-        /* JADX INFO: renamed from: dd, reason: collision with root package name */
-        public static final int f28854dd = 0x7f0e002d;
+        public static final int e1 = 0x7f0e0029;
+        public static final int d7 = 0x7f0e002a;
+        public static final int dd = 0x7f0e002d;
         public static final int ao = 0x7f0e002e;
         public static final int ag = 0x7f0e002f;
-
-        /* JADX INFO: renamed from: a9, reason: collision with root package name */
-        public static final int f28855a9 = 0x7f0e0035;
+        public static final int a9 = 0x7f0e0035;
         public static final int bs = 0x7f0e0036;
         public static final int ap = 0x7f0e0037;
         public static final int fn = 0x7f0e0038;
-
-        /* JADX INFO: renamed from: c3, reason: collision with root package name */
-        public static final int f28856c3 = 0x7f0e0039;
+        public static final int c3 = 0x7f0e0039;
         public static final int ct = 0x7f0e003a;
-
-        /* JADX INFO: renamed from: a5, reason: collision with root package name */
-        public static final int f28857a5 = 0x7f0e003b;
-
-        /* JADX INFO: renamed from: e9, reason: collision with root package name */
-        public static final int f28858e9 = 0x7f0e003c;
-
-        /* JADX INFO: renamed from: cc, reason: collision with root package name */
-        public static final int f28859cc = 0x7f0e003d;
-
-        /* JADX INFO: renamed from: gf, reason: collision with root package name */
-        public static final int f28860gf = 0x7f0e003e;
+        public static final int a5 = 0x7f0e003b;
+        public static final int e9 = 0x7f0e003c;
+        public static final int cc = 0x7f0e003d;
+        public static final int gf = 0x7f0e003e;
         public static final int dz = 0x7f0e003f;
-
-        /* JADX INFO: renamed from: e7, reason: collision with root package name */
-        public static final int f28861e7 = 0x7f0e0040;
+        public static final int e7 = 0x7f0e0040;
         public static final int fo = 0x7f0e0041;
         public static final int ck = 0x7f0e0042;
-
-        /* JADX INFO: renamed from: i, reason: collision with root package name */
-        public static final int f28862i = 0x7f0e0043;
-
-        /* JADX INFO: renamed from: b1, reason: collision with root package name */
-        public static final int f28863b1 = 0x7f0e0046;
+        public static final int i = 0x7f0e0043;
+        public static final int b1 = 0x7f0e0046;
         public static final int dt = 0x7f0e0047;
         public static final int eo = 0x7f0e004a;
         public static final int fx = 0x7f0e004b;
-
-        /* JADX INFO: renamed from: a4, reason: collision with root package name */
-        public static final int f28864a4 = 0x7f0e004f;
-
-        /* JADX INFO: renamed from: a0, reason: collision with root package name */
-        public static final int f28865a0 = 0x7f0e0050;
-
-        /* JADX INFO: renamed from: b2, reason: collision with root package name */
-        public static final int f28866b2 = 0x7f0e0051;
-
-        /* JADX INFO: renamed from: b8, reason: collision with root package name */
-        public static final int f28867b8 = 0x7f0e0052;
-
-        /* JADX INFO: renamed from: ea, reason: collision with root package name */
-        public static final int f28868ea = 0x7f0e0053;
+        public static final int a4 = 0x7f0e004f;
+        public static final int a0 = 0x7f0e0050;
+        public static final int b2 = 0x7f0e0051;
+        public static final int b8 = 0x7f0e0052;
+        public static final int ea = 0x7f0e0053;
         public static final int e8 = 0x7f0e0054;
-
-        /* JADX INFO: renamed from: cd, reason: collision with root package name */
-        public static final int f28869cd = 0x7f0e0055;
+        public static final int cd = 0x7f0e0055;
         public static final int bn = 0x7f0e0056;
         public static final int es = 0x7f0e0057;
-
-        /* JADX INFO: renamed from: c1, reason: collision with root package name */
-        public static final int f28870c1 = 0x7f0e0058;
+        public static final int c1 = 0x7f0e0058;
         public static final int fh = 0x7f0e0059;
         public static final int dq = 0x7f0e005a;
         public static final int d9 = 0x7f0e005b;
-
-        /* JADX INFO: renamed from: cf, reason: collision with root package name */
-        public static final int f28871cf = 0x7f0e005c;
+        public static final int cf = 0x7f0e005c;
         public static final int ep = 0x7f0e005d;
         public static final int en = 0x7f0e005e;
-
-        /* JADX INFO: renamed from: f3, reason: collision with root package name */
-        public static final int f28872f3 = 0x7f0e005f;
+        public static final int f3 = 0x7f0e005f;
         public static final int dn = 0x7f0e0060;
         public static final int fz = 0x7f0e0061;
         public static final int eq = 0x7f0e0062;
         public static final int gb = 0x7f0e0063;
         public static final int bw = 0x7f0e0064;
-
-        /* JADX INFO: renamed from: eg, reason: collision with root package name */
-        public static final int f28873eg = 0x7f0e0065;
+        public static final int eg = 0x7f0e0065;
         public static final int et = 0x7f0e0066;
-
-        /* JADX INFO: renamed from: ac, reason: collision with root package name */
-        public static final int f28874ac = 0x7f0e0067;
+        public static final int ac = 0x7f0e0067;
         public static final int fq = 0x7f0e0069;
-
-        /* JADX INFO: renamed from: d8, reason: collision with root package name */
-        public static final int f28875d8 = 0x7f0e006a;
+        public static final int d8 = 0x7f0e006a;
         public static final int cz = 0x7f0e006b;
-
-        /* JADX INFO: renamed from: r, reason: collision with root package name */
-        public static final int f28876r = 0x7f0e006c;
-
-        /* JADX INFO: renamed from: b6, reason: collision with root package name */
-        public static final int f28877b6 = 0x7f0e006d;
+        public static final int r = 0x7f0e006c;
+        public static final int b6 = 0x7f0e006d;
         public static final int dr = 0x7f0e006e;
-
-        /* JADX INFO: renamed from: p, reason: collision with root package name */
-        public static final int f28878p = 0x7f0e006f;
+        public static final int p = 0x7f0e006f;
         public static final int cv = 0x7f0e0070;
-
-        /* JADX INFO: renamed from: dg, reason: collision with root package name */
-        public static final int f28879dg = 0x7f0e0071;
+        public static final int dg = 0x7f0e0071;
         public static final int ej = 0x7f0e0072;
         public static final int al = 0x7f0e0073;
         public static final int ev = 0x7f0e0074;
         public static final int cg = 0x7f0e0075;
         public static final int aw = 0x7f0e0076;
-
-        /* JADX INFO: renamed from: w, reason: collision with root package name */
-        public static final int f28880w = 0x7f0e0077;
+        public static final int w = 0x7f0e0077;
         public static final int em = 0x7f0e0078;
         public static final int er = 0x7f0e007b;
         public static final int bh = 0x7f0e0080;
-
-        /* JADX INFO: renamed from: a8, reason: collision with root package name */
-        public static final int f28881a8 = 0x7f0e0081;
+        public static final int a8 = 0x7f0e0081;
         public static final int ed = 0x7f0e0082;
-
-        /* JADX INFO: renamed from: eb, reason: collision with root package name */
-        public static final int f28882eb = 0x7f0e0083;
+        public static final int eb = 0x7f0e0083;
         public static final int dy = 0x7f0e0084;
-
-        /* JADX INFO: renamed from: e4, reason: collision with root package name */
-        public static final int f28883e4 = 0x7f0e0085;
+        public static final int e4 = 0x7f0e0085;
         public static final int cl = 0x7f0e008b;
         public static final int ar = 0x7f0e008c;
         public static final int cr = 0x7f0e008d;
-
-        /* JADX INFO: renamed from: bb, reason: collision with root package name */
-        public static final int f28884bb = 0x7f0e008e;
-
-        /* JADX INFO: renamed from: f, reason: collision with root package name */
-        public static final int f28885f = 0x7f0e008f;
+        public static final int bb = 0x7f0e008e;
+        public static final int f = 0x7f0e008f;
         public static final int bm = 0x7f0e0090;
-
-        /* JADX INFO: renamed from: gc, reason: collision with root package name */
-        public static final int f28886gc = 0x7f0e0091;
-
-        /* JADX INFO: renamed from: d1, reason: collision with root package name */
-        public static final int f28887d1 = 0x7f0e0094;
+        public static final int gc = 0x7f0e0091;
+        public static final int d1 = 0x7f0e0094;
         public static final int fl = 0x7f0e0095;
         public static final int cq = 0x7f0e0097;
-
-        /* JADX INFO: renamed from: bc, reason: collision with root package name */
-        public static final int f28888bc = 0x7f0e0098;
+        public static final int bc = 0x7f0e0098;
         public static final int cx = 0x7f0e0099;
         public static final int bx = 0x7f0e009b;
         public static final int dj = 0x7f0e009c;
         public static final int dv = 0x7f0e009e;
         public static final int bj = 0x7f0e00a2;
-
-        /* JADX INFO: renamed from: fg, reason: collision with root package name */
-        public static final int f28889fg = 0x7f0e00a3;
+        public static final int fg = 0x7f0e00a3;
         public static final int by = 0x7f0e00a8;
         public static final int as = 0x7f0e00aa;
-
-        /* JADX INFO: renamed from: a7, reason: collision with root package name */
-        public static final int f28890a7 = 0x7f0e00ab;
+        public static final int a7 = 0x7f0e00ab;
         public static final int fb = 0x7f0e00ae;
         public static final int cm = 0x7f0e00af;
-
-        /* JADX INFO: renamed from: a1, reason: collision with root package name */
-        public static final int f28891a1 = 0x7f0e00b0;
+        public static final int a1 = 0x7f0e00b0;
         public static final int fk = 0x7f0e00b1;
-
-        /* JADX INFO: renamed from: af, reason: collision with root package name */
-        public static final int f28892af = 0x7f0e00b2;
+        public static final int af = 0x7f0e00b2;
         public static final int fj = 0x7f0e00b3;
         public static final int ai = 0x7f0e00b4;
         public static final int ex = 0x7f0e00b5;
         public static final int ch = 0x7f0e00b6;
         public static final int dx = 0x7f0e00be;
-
-        /* JADX INFO: renamed from: x, reason: collision with root package name */
-        public static final int f28893x = 0x7f0e00c0;
-
-        /* JADX INFO: renamed from: f6, reason: collision with root package name */
-        public static final int f28894f6 = 0x7f0e00c1;
+        public static final int x = 0x7f0e00c0;
+        public static final int f6 = 0x7f0e00c1;
         public static final int bq = 0x7f0e00c2;
         public static final int av = 0x7f0e00c3;
-
-        /* JADX INFO: renamed from: fe, reason: collision with root package name */
-        public static final int f28895fe = 0x7f0e00c4;
-
-        /* JADX INFO: renamed from: bd, reason: collision with root package name */
-        public static final int f28896bd = 0x7f0e00c5;
-
-        /* JADX INFO: renamed from: dc, reason: collision with root package name */
-        public static final int f28897dc = 0x7f0e00c8;
+        public static final int fe = 0x7f0e00c4;
+        public static final int bd = 0x7f0e00c5;
+        public static final int dc = 0x7f0e00c8;
         public static final int gh = 0x7f0e00c9;
         public static final int ak = 0x7f0e00d0;
         public static final int z = 0x7f0e00d1;
         public static final int gi = 0x7f0e00d2;
-
-        /* JADX INFO: renamed from: c6, reason: collision with root package name */
-        public static final int f28898c6 = 0x7f0e00d3;
-
-        /* JADX INFO: renamed from: c2, reason: collision with root package name */
-        public static final int f28899c2 = 0x7f0e00d4;
-
-        /* JADX INFO: renamed from: ba, reason: collision with root package name */
-        public static final int f28900ba = 0x7f0e00d6;
-
-        /* JADX INFO: renamed from: b3, reason: collision with root package name */
-        public static final int f28901b3 = 0x7f0e00d7;
-
-        /* JADX INFO: renamed from: cb, reason: collision with root package name */
-        public static final int f28902cb = 0x7f0e00d9;
-
-        /* JADX INFO: renamed from: ge, reason: collision with root package name */
-        public static final int f28903ge = 0x7f0e00da;
+        public static final int c6 = 0x7f0e00d3;
+        public static final int c2 = 0x7f0e00d4;
+        public static final int ba = 0x7f0e00d6;
+        public static final int b3 = 0x7f0e00d7;
+        public static final int cb = 0x7f0e00d9;
+        public static final int ge = 0x7f0e00da;
         public static final int ay = 0x7f0e00db;
-
-        /* JADX INFO: renamed from: bf, reason: collision with root package name */
-        public static final int f28904bf = 0x7f0e00dc;
+        public static final int bf = 0x7f0e00dc;
         public static final int cs = 0x7f0e00dd;
         public static final int ad = 0x7f0e00de;
-
-        /* JADX INFO: renamed from: l, reason: collision with root package name */
-        public static final int f28905l = 0x7f0e00df;
-
-        /* JADX INFO: renamed from: ga, reason: collision with root package name */
-        public static final int f28906ga = 0x7f0e00e1;
-
-        /* JADX INFO: renamed from: b9, reason: collision with root package name */
-        public static final int f28907b9 = 0x7f0e00e2;
+        public static final int l = 0x7f0e00df;
+        public static final int ga = 0x7f0e00e1;
+        public static final int b9 = 0x7f0e00e2;
         public static final int dw = 0x7f0e00e3;
         public static final int ey = 0x7f0e00e4;
         public static final int cp = 0x7f0e00e5;
-
-        /* JADX INFO: renamed from: f1, reason: collision with root package name */
-        public static final int f28908f1 = 0x7f0e00e6;
+        public static final int f1 = 0x7f0e00e6;
         public static final int df = 0x7f0e00e7;
         public static final int bu = 0x7f0e00e8;
-
-        /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public static final int f28909c = 0x7f0e00e9;
-
-        /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public static final int f28910e = 0x7f0e00ea;
+        public static final int c = 0x7f0e00e9;
+        public static final int e = 0x7f0e00ea;
         public static final int fi = 0x7f0e00eb;
-
-        /* JADX INFO: renamed from: ca, reason: collision with root package name */
-        public static final int f28911ca = 0x7f0e00ec;
+        public static final int ca = 0x7f0e00ec;
         public static final int b4 = 0x7f0e00ed;
-
-        /* JADX INFO: renamed from: e0, reason: collision with root package name */
-        public static final int f28912e0 = 0x7f0e00ee;
+        public static final int e0 = 0x7f0e00ee;
         public static final int cw = 0x7f0e00ef;
-
-        /* JADX INFO: renamed from: c4, reason: collision with root package name */
-        public static final int f28913c4 = 0x7f0e00f0;
-
-        /* JADX INFO: renamed from: fd, reason: collision with root package name */
-        public static final int f28914fd = 0x7f0e00f1;
-
-        /* JADX INFO: renamed from: be, reason: collision with root package name */
-        public static final int f28915be = 0x7f0e00f2;
+        public static final int c4 = 0x7f0e00f0;
+        public static final int fd = 0x7f0e00f1;
+        public static final int be = 0x7f0e00f2;
         public static final int eh = 0x7f0e00f3;
-
-        /* JADX INFO: renamed from: s, reason: collision with root package name */
-        public static final int f28916s = 0x7f0e00f4;
+        public static final int s = 0x7f0e00f4;
         public static final int ez = 0x7f0e00f5;
         public static final int fp = 0x7f0e00f6;
-
-        /* JADX INFO: renamed from: t, reason: collision with root package name */
-        public static final int f28917t = 0x7f0e00f7;
-
-        /* JADX INFO: renamed from: e2, reason: collision with root package name */
-        public static final int f28918e2 = 0x7f0e00f8;
-
-        /* JADX INFO: renamed from: d3, reason: collision with root package name */
-        public static final int f28919d3 = 0x7f0e00f9;
+        public static final int t = 0x7f0e00f7;
+        public static final int e2 = 0x7f0e00f8;
+        public static final int d3 = 0x7f0e00f9;
         public static final int bp = 0x7f0e00fa;
-
-        /* JADX INFO: renamed from: gg, reason: collision with root package name */
-        public static final int f28920gg = 0x7f0e00fb;
-
-        /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public static final int f28921d = 0x7f0e00fc;
+        public static final int gg = 0x7f0e00fb;
+        public static final int d = 0x7f0e00fc;
         public static final int bk = 0x7f0e00fd;
-
-        /* JADX INFO: renamed from: ee, reason: collision with root package name */
-        public static final int f28922ee = 0x7f0e00fe;
+        public static final int ee = 0x7f0e00fe;
         public static final int dm = 0x7f0e00ff;
-
-        /* JADX INFO: renamed from: fa, reason: collision with root package name */
-        public static final int f28923fa = 0x7f0e0100;
+        public static final int fa = 0x7f0e0100;
         public static final int fy = 0x7f0e0104;
         public static final int gd = 0x7f0e0105;
-
-        /* JADX INFO: renamed from: f8, reason: collision with root package name */
-        public static final int f28924f8 = 0x7f0e0106;
-
-        /* JADX INFO: renamed from: b0, reason: collision with root package name */
-        public static final int f28925b0 = 0x7f0e0107;
-
-        /* JADX INFO: renamed from: f4, reason: collision with root package name */
-        public static final int f28926f4 = 0x7f0e0108;
+        public static final int f8 = 0x7f0e0106;
+        public static final int b0 = 0x7f0e0107;
+        public static final int f4 = 0x7f0e0108;
         public static final int bi = 0x7f0e0109;
         public static final int dk = 0x7f0e010a;
         public static final int ci = 0x7f0e010b;
-
-        /* JADX INFO: renamed from: h, reason: collision with root package name */
-        public static final int f28927h = 0x7f0e0110;
-
-        /* JADX INFO: renamed from: ff, reason: collision with root package name */
-        public static final int f28928ff = 0x7f0e0111;
-
-        /* JADX INFO: renamed from: d0, reason: collision with root package name */
-        public static final int f28929d0 = 0x7f0e0112;
-
-        /* JADX INFO: renamed from: a3, reason: collision with root package name */
-        public static final int f28930a3 = 0x7f0e0113;
+        public static final int h = 0x7f0e0110;
+        public static final int ff = 0x7f0e0111;
+        public static final int d0 = 0x7f0e0112;
+        public static final int a3 = 0x7f0e0113;
         public static final int cy = 0x7f0e0116;
-
-        /* JADX INFO: renamed from: ce, reason: collision with root package name */
-        public static final int f28931ce = 0x7f0e0126;
+        public static final int ce = 0x7f0e0126;
         public static final int dp = 0x7f0e0134;
         public static final int j = 0x7f0e0136;
-
-        /* JADX INFO: renamed from: bg, reason: collision with root package name */
-        public static final int f28932bg = 0x7f0e0137;
-
-        /* JADX INFO: renamed from: c9, reason: collision with root package name */
-        public static final int f28933c9 = 0x7f0e0138;
-
-        /* JADX INFO: renamed from: d5, reason: collision with root package name */
-        public static final int f28934d5 = 0x7f0e0139;
-
-        /* JADX INFO: renamed from: e6, reason: collision with root package name */
-        public static final int f28935e6 = 0x7f0e013a;
-
-        /* JADX INFO: renamed from: b7, reason: collision with root package name */
-        public static final int f28936b7 = 0x7f0e013b;
-
-        /* JADX INFO: renamed from: da, reason: collision with root package name */
-        public static final int f28937da = 0x7f0e013c;
-
-        /* JADX INFO: renamed from: v, reason: collision with root package name */
-        public static final int f28938v = 0x7f0e013d;
-
-        /* JADX INFO: renamed from: f5, reason: collision with root package name */
-        public static final int f28939f5 = 0x7f0e013e;
-
-        /* JADX INFO: renamed from: d2, reason: collision with root package name */
-        public static final int f28940d2 = 0x7f0e013f;
-
-        /* JADX INFO: renamed from: fc, reason: collision with root package name */
-        public static final int f28941fc = 0x7f0e0140;
-
-        /* JADX INFO: renamed from: n, reason: collision with root package name */
-        public static final int f28942n = 0x7f0e0141;
-
-        /* JADX INFO: renamed from: ef, reason: collision with root package name */
-        public static final int f28943ef = 0x7f0e0142;
+        public static final int bg = 0x7f0e0137;
+        public static final int c9 = 0x7f0e0138;
+        public static final int d5 = 0x7f0e0139;
+        public static final int e6 = 0x7f0e013a;
+        public static final int b7 = 0x7f0e013b;
+        public static final int da = 0x7f0e013c;
+        public static final int v = 0x7f0e013d;
+        public static final int f5 = 0x7f0e013e;
+        public static final int d2 = 0x7f0e013f;
+        public static final int fc = 0x7f0e0140;
+        public static final int n = 0x7f0e0141;
+        public static final int ef = 0x7f0e0142;
         public static final int k = 0x7f0e0143;
         public static final int br = 0x7f0e0144;
-
-        /* JADX INFO: renamed from: y, reason: collision with root package name */
-        public static final int f28944y = 0x7f0e0150;
-
-        /* JADX INFO: renamed from: a2, reason: collision with root package name */
-        public static final int f28945a2 = 0x7f0e0151;
+        public static final int y = 0x7f0e0150;
+        public static final int a2 = 0x7f0e0151;
         public static final int aq = 0x7f0e0152;
         public static final int di = 0x7f0e0153;
-
-        /* JADX INFO: renamed from: q, reason: collision with root package name */
-        public static final int f28946q = 0x7f0e0154;
+        public static final int q = 0x7f0e0154;
         public static final int az = 0x7f0e0155;
         public static final int du = 0x7f0e0156;
         public static final int ek = 0x7f0e0157;
         public static final int ew = 0x7f0e0158;
-
-        /* JADX INFO: renamed from: c8, reason: collision with root package name */
-        public static final int f28947c8 = 0x7f0e0159;
+        public static final int c8 = 0x7f0e0159;
         public static final int ah = 0x7f0e015a;
-
-        /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final int f28948b = 0x7f0e015b;
+        public static final int b = 0x7f0e015b;
         public static final int eu = 0x7f0e015c;
         public static final int bv = 0x7f0e015d;
-
-        /* JADX INFO: renamed from: aa, reason: collision with root package name */
-        public static final int f28949aa = 0x7f0e015e;
-
-        /* JADX INFO: renamed from: de, reason: collision with root package name */
-        public static final int f28950de = 0x7f0e015f;
+        public static final int aa = 0x7f0e015e;
+        public static final int de = 0x7f0e015f;
         public static final int fw = 0x7f0e0160;
-
-        /* JADX INFO: renamed from: d6, reason: collision with root package name */
-        public static final int f28951d6 = 0x7f0e0162;
-
-        /* JADX INFO: renamed from: b5, reason: collision with root package name */
-        public static final int f28952b5 = 0x7f0e0163;
+        public static final int d6 = 0x7f0e0162;
+        public static final int b5 = 0x7f0e0163;
         public static final int el = 0x7f0e0164;
         public static final int co = 0x7f0e0165;
-
-        /* JADX INFO: renamed from: f0, reason: collision with root package name */
-        public static final int f28953f0 = 0x7f0e0166;
-
-        /* JADX INFO: renamed from: ec, reason: collision with root package name */
-        public static final int f28954ec = 0x7f0e0167;
-
-        /* JADX INFO: renamed from: c7, reason: collision with root package name */
-        public static final int f28955c7 = 0x7f0e0168;
-
-        /* JADX INFO: renamed from: u, reason: collision with root package name */
-        public static final int f28956u = 0x7f0e0169;
+        public static final int f0 = 0x7f0e0166;
+        public static final int ec = 0x7f0e0167;
+        public static final int c7 = 0x7f0e0168;
+        public static final int u = 0x7f0e0169;
         public static final int fu = 0x7f0e016a;
-
-        /* JADX INFO: renamed from: e3, reason: collision with root package name */
-        public static final int f28957e3 = 0x7f0e016b;
+        public static final int e3 = 0x7f0e016b;
         public static final int bo = 0x7f0e016c;
-
-        /* JADX INFO: renamed from: d4, reason: collision with root package name */
-        public static final int f28958d4 = 0x7f0e016d;
-
-        /* JADX INFO: renamed from: db, reason: collision with root package name */
-        public static final int f28959db = 0x7f0e016e;
+        public static final int d4 = 0x7f0e016d;
+        public static final int db = 0x7f0e016e;
         public static final int ft = 0x7f0e016f;
         public static final int bz = 0x7f0e0170;
-
-        /* JADX INFO: renamed from: cn, reason: collision with root package name */
-        public static final int f28960cn = 0x7f0e0171;
-
-        /* JADX INFO: renamed from: o, reason: collision with root package name */
-        public static final int f28961o = 0x7f0e0172;
+        public static final int cn = 0x7f0e0171;
+        public static final int o = 0x7f0e0172;
         public static final int dh = 0x7f0e0173;
-
-        /* JADX INFO: renamed from: m, reason: collision with root package name */
-        public static final int f28962m = 0x7f0e0174;
+        public static final int m = 0x7f0e0174;
     }
 
     public static final class mipmap {
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28963a = 0x7f100000;
+        public static final int a = 0x7f100000;
     }
 
     public static final class navigation {
-
-        /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public static final int f28964c = 0x7f110000;
-
-        /* JADX INFO: renamed from: g, reason: collision with root package name */
-        public static final int f28965g = 0x7f110001;
-
-        /* JADX INFO: renamed from: h, reason: collision with root package name */
-        public static final int f28966h = 0x7f110002;
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28967a = 0x7f110003;
-
-        /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public static final int f28968e = 0x7f110004;
-
-        /* JADX INFO: renamed from: f, reason: collision with root package name */
-        public static final int f28969f = 0x7f110005;
-
-        /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final int f28970b = 0x7f110006;
-
-        /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public static final int f28971d = 0x7f110007;
+        public static final int c = 0x7f110000;
+        public static final int g = 0x7f110001;
+        public static final int h = 0x7f110002;
+        public static final int a = 0x7f110003;
+        public static final int e = 0x7f110004;
+        public static final int f = 0x7f110005;
+        public static final int b = 0x7f110006;
+        public static final int d = 0x7f110007;
     }
 
     public static final class plurals {
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28972a = 0x7f120000;
+        public static final int a = 0x7f120000;
     }
 
     public static final class raw {
@@ -8662,9 +6758,7 @@ public final class R {
         public static final int auto_unlock_remote_action = 0x7f1400f3;
         public static final int auto_unlock_remote_hint = 0x7f1400f4;
         public static final int autofill = 0x7f1400f5;
-
-        /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final int f28973b = 0x7f1400f6;
+        public static final int b = 0x7f1400f6;
         public static final int back = 0x7f1400f7;
         public static final int batch_management = 0x7f1400f8;
         public static final int beginner_guide_1_desc = 0x7f1400f9;
@@ -9400,9 +7494,7 @@ public final class R {
         public static final int is_force_disconnected = 0x7f1403d3;
         public static final int is_unlocking_no_further_action = 0x7f1403d4;
         public static final int item_view_role_description = 0x7f1403d5;
-
-        /* JADX INFO: renamed from: kb, reason: collision with root package name */
-        public static final int f28974kb = 0x7f1403d6;
+        public static final int kb = 0x7f1403d6;
         public static final int key_alpha_title = 0x7f1403d7;
         public static final int key_edit = 0x7f1403d8;
         public static final int key_selected_mode_title = 0x7f1403d9;
@@ -9530,9 +7622,7 @@ public final class R {
         public static final int material_timepicker_pm = 0x7f140453;
         public static final int material_timepicker_select_time = 0x7f140454;
         public static final int material_timepicker_text_input_mode_description = 0x7f140455;
-
-        /* JADX INFO: renamed from: mb, reason: collision with root package name */
-        public static final int f28975mb = 0x7f140456;
+        public static final int mb = 0x7f140456;
         public static final int mc2_snackbar_pane_title = 0x7f140457;
         public static final int member_global_vip = 0x7f140458;
         public static final int member_open = 0x7f140459;
@@ -9695,9 +7785,7 @@ public final class R {
         public static final int path_password_eye_mask_visible = 0x7f1404f6;
         public static final int path_password_strike_through = 0x7f1404f7;
         public static final int pause_all = 0x7f1404f8;
-
-        /* JADX INFO: renamed from: pb, reason: collision with root package name */
-        public static final int f28976pb = 0x7f1404f9;
+        public static final int pb = 0x7f1404f9;
         public static final int pc_keyboard = 0x7f1404fa;
         public static final int pending_transfer = 0x7f1404fb;
         public static final int permission_tips = 0x7f1404fc;
@@ -10053,9 +8141,7 @@ public final class R {
         public static final int tab_item_qr_code_login = 0x7f14065a;
         public static final int tab_item_sms_login = 0x7f14065b;
         public static final int tag_recommend = 0x7f14065c;
-
-        /* JADX INFO: renamed from: tb, reason: collision with root package name */
-        public static final int f28977tb = 0x7f14065d;
+        public static final int tb = 0x7f14065d;
         public static final int template_percent = 0x7f14065e;
         public static final int terminal = 0x7f14065f;
         public static final int terminal_auto_unlock_failed = 0x7f140660;
@@ -11755,67 +9841,29 @@ public final class R {
     }
 
     public static final class transition {
-
-        /* JADX INFO: renamed from: n, reason: collision with root package name */
-        public static final int f28978n = 0x7f170000;
-
-        /* JADX INFO: renamed from: g, reason: collision with root package name */
-        public static final int f28979g = 0x7f170001;
+        public static final int n = 0x7f170000;
+        public static final int g = 0x7f170001;
         public static final int j = 0x7f170004;
-
-        /* JADX INFO: renamed from: p, reason: collision with root package name */
-        public static final int f28980p = 0x7f170005;
+        public static final int p = 0x7f170005;
         public static final int k = 0x7f170006;
-
-        /* JADX INFO: renamed from: h, reason: collision with root package name */
-        public static final int f28981h = 0x7f170007;
-
-        /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public static final int f28982e = 0x7f170008;
-
-        /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public static final int f28983c = 0x7f170009;
-
-        /* JADX INFO: renamed from: i, reason: collision with root package name */
-        public static final int f28984i = 0x7f17000a;
-
-        /* JADX INFO: renamed from: m, reason: collision with root package name */
-        public static final int f28985m = 0x7f17000b;
-
-        /* JADX INFO: renamed from: f, reason: collision with root package name */
-        public static final int f28986f = 0x7f17000c;
-
-        /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public static final int f28987d = 0x7f17000d;
-
-        /* JADX INFO: renamed from: o, reason: collision with root package name */
-        public static final int f28988o = 0x7f17000e;
-
-        /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final int f28989b = 0x7f17000f;
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28990a = 0x7f170010;
-
-        /* JADX INFO: renamed from: l, reason: collision with root package name */
-        public static final int f28991l = 0x7f170011;
+        public static final int h = 0x7f170007;
+        public static final int e = 0x7f170008;
+        public static final int c = 0x7f170009;
+        public static final int i = 0x7f17000a;
+        public static final int m = 0x7f17000b;
+        public static final int f = 0x7f17000c;
+        public static final int d = 0x7f17000d;
+        public static final int o = 0x7f17000e;
+        public static final int b = 0x7f17000f;
+        public static final int a = 0x7f170010;
+        public static final int l = 0x7f170011;
     }
 
     public static final class xml {
-
-        /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final int f28992b = 0x7f180000;
-
-        /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public static final int f28993c = 0x7f180001;
-
-        /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public static final int f28994e = 0x7f180002;
-
-        /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final int f28995a = 0x7f180003;
-
-        /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public static final int f28996d = 0x7f180005;
+        public static final int b = 0x7f180000;
+        public static final int c = 0x7f180001;
+        public static final int e = 0x7f180002;
+        public static final int a = 0x7f180003;
+        public static final int d = 0x7f180005;
     }
 }

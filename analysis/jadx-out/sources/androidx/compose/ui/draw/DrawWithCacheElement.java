@@ -1,25 +1,25 @@
 package androidx.compose.ui.draw;
 
-import Ne.d;
+import Pe.d;
 import S0.o;
 import W0.b;
 import W0.c;
-import p236q1.AbstractC2278a0;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class DrawWithCacheElement extends AbstractC2278a0 {
+final class DrawWithCacheElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final d f18434b;
+    public final d f18973b;
 
     public DrawWithCacheElement(d dVar) {
-        this.f18434b = dVar;
+        this.f18973b = dVar;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        return new b(new c(), this.f18434b);
+        return new b(new c(), this.f18973b);
     }
 
     public final boolean equals(Object obj) {
@@ -27,19 +27,19 @@ final class DrawWithCacheElement extends AbstractC2278a0 {
             return true;
         }
         if (obj instanceof DrawWithCacheElement) {
-            return this.f18434b == ((DrawWithCacheElement) obj).f18434b;
+            return this.f18973b == ((DrawWithCacheElement) obj).f18973b;
         }
         return false;
     }
 
     public final int hashCode() {
-        return this.f18434b.hashCode();
+        return this.f18973b.hashCode();
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
         b bVar = (b) oVar;
-        bVar.f14808q = this.f18434b;
+        bVar.f14207q = this.f18973b;
         bVar.S0();
     }
 }

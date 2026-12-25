@@ -1,12 +1,12 @@
 .class public final LF6/g;
-.super Ldb/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Li1/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic d:I
 
-.field public final synthetic b:Ljava/lang/Object;
+.field public final synthetic e:Ljava/lang/Object;
 
 
 # direct methods
@@ -14,11 +14,11 @@
     .locals 0
 
     .line 1
-    iput p1, p0, LF6/g;->a:I
+    iput p1, p0, LF6/g;->d:I
 
     .line 2
     .line 3
-    iput-object p2, p0, LF6/g;->b:Ljava/lang/Object;
+    iput-object p2, p0, LF6/g;->e:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -30,7 +30,7 @@
     return-void
 .end method
 
-.method private final P(I)V
+.method private final U(I)V
     .locals 0
 
     .line 1
@@ -39,11 +39,11 @@
 
 
 # virtual methods
-.method public final G(I)V
+.method public final N(I)V
     .locals 1
 
     .line 1
-    iget p1, p0, LF6/g;->a:I
+    iget p1, p0, LF6/g;->d:I
 
     .line 2
     .line 3
@@ -56,7 +56,7 @@
 
     .line 7
     :pswitch_0
-    iget-object p1, p0, LF6/g;->b:Ljava/lang/Object;
+    iget-object p1, p0, LF6/g;->e:Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -109,11 +109,11 @@
     .end packed-switch
 .end method
 
-.method public final H(Landroid/graphics/Typeface;Z)V
+.method public final O(Landroid/graphics/Typeface;Z)V
     .locals 1
 
     .line 1
-    iget p1, p0, LF6/g;->a:I
+    iget p1, p0, LF6/g;->d:I
 
     .line 2
     .line 3
@@ -122,7 +122,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object p1, p0, LF6/g;->b:Ljava/lang/Object;
+    iget-object p1, p0, LF6/g;->e:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -186,7 +186,7 @@
 
     .line 36
     :cond_1
-    iget-object p1, p0, LF6/g;->b:Ljava/lang/Object;
+    iget-object p1, p0, LF6/g;->e:Ljava/lang/Object;
 
     .line 37
     .line 38

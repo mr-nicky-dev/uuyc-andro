@@ -1,6 +1,6 @@
 .class public final synthetic LH/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lu2/a;
@@ -132,7 +132,7 @@
     .line 44
     .line 45
     .line 46
-    invoke-virtual {v0, p1, v2}, LL/e;->s(Landroid/view/Surface;Z)V
+    invoke-virtual {v0, p1, v2}, LL/e;->q(Landroid/view/Surface;Z)V
 
     .line 47
     .line 48
@@ -220,7 +220,7 @@
     .line 88
     .line 89
     .line 90
-    invoke-virtual {v0, p1, v2}, LL/e;->s(Landroid/view/Surface;Z)V
+    invoke-virtual {v0, p1, v2}, LL/e;->q(Landroid/view/Surface;Z)V
 
     .line 91
     .line 92
@@ -254,7 +254,7 @@
 
     .line 105
     .line 106
-    invoke-static {v0, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 107
     .line 108
@@ -263,12 +263,12 @@
 
     .line 110
     .line 111
-    invoke-static {v1, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 112
     .line 113
     .line 114
-    iget-object p1, v0, LI3/j;->e:Lq5/d;
+    iget-object p1, v0, LI3/j;->e:LU3/m;
 
     .line 115
     .line 116
@@ -276,7 +276,7 @@
 
     .line 117
     .line 118
-    invoke-virtual {v0, v1}, LI3/j;->a(Landroid/app/Activity;)LF3/k;
+    invoke-virtual {v0, v1}, LI3/j;->a(Landroid/app/Activity;)LF3/j;
 
     .line 119
     .line 120
@@ -284,7 +284,7 @@
     move-result-object v0
 
     .line 122
-    invoke-virtual {p1, v1, v0}, Lq5/d;->s(Landroid/app/Activity;LF3/k;)V
+    invoke-virtual {p1, v1, v0}, LU3/m;->n(Landroid/app/Activity;LF3/j;)V
 
     .line 123
     .line 124

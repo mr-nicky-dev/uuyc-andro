@@ -1,39 +1,37 @@
-.class public final synthetic Lqf/k;
-.super LOe/m;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final Lqf/k;
+.super Lmf/r;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# static fields
-.field public static final synthetic h:I
+# instance fields
+.field public final synthetic e:Ljava/util/concurrent/atomic/AtomicReferenceArray;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public constructor <init>(JLqf/k;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lqf/k;
+    invoke-direct {p0, p1, p2, p3, p4}, Lmf/r;-><init>(JLmf/r;I)V
 
     .line 2
     .line 3
-    const-string v1, "getDayOfYear()Ljava/lang/Integer;"
-
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    new-instance p1, Ljava/util/concurrent/atomic/AtomicReferenceArray;
 
+    .line 5
     .line 6
-    const-class v3, Lqf/i;
+    sget p2, Lqf/j;->f:I
 
     .line 7
     .line 8
-    const-string v4, "dayOfYear"
+    invoke-direct {p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceArray;-><init>(I)V
 
     .line 9
     .line 10
-    invoke-direct {v0, v3, v4, v1, v2}, LOe/m;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
     .line 11
+    iput-object p1, p0, Lqf/k;->e:Ljava/util/concurrent/atomic/AtomicReferenceArray;
+
     .line 12
     .line 13
     return-void
@@ -41,41 +39,106 @@
 
 
 # virtual methods
-.method public final get(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
+.method public final g()I
+    .locals 1
 
     .line 1
-    check-cast p1, Lqf/i;
+    sget v0, Lqf/j;->f:I
 
     .line 2
     .line 3
-    invoke-interface {p1}, Lqf/i;->t()Ljava/lang/Integer;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    return-object p1
+    return v0
 .end method
 
-.method public final l(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
+.method public final h(ILEe/j;)V
+    .locals 1
 
     .line 1
-    check-cast p1, Lqf/i;
+    sget-object p2, Lqf/j;->e:LEf/F;
 
     .line 2
     .line 3
-    check-cast p2, Ljava/lang/Integer;
+    iget-object v0, p0, Lqf/k;->e:Ljava/util/concurrent/atomic/AtomicReferenceArray;
 
     .line 4
     .line 5
-    invoke-interface {p1, p2}, Lqf/i;->E(Ljava/lang/Integer;)V
+    invoke-virtual {v0, p1, p2}, Ljava/util/concurrent/atomic/AtomicReferenceArray;->set(ILjava/lang/Object;)V
 
     .line 6
     .line 7
     .line 8
+    invoke-virtual {p0}, Lmf/r;->i()V
+
+    .line 9
+    .line 10
+    .line 11
     return-void
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "SemaphoreSegment[id="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-wide v1, p0, Lmf/r;->c:J
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", hashCode="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {p0}, Ljava/lang/Object;->hashCode()I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v1
+
+    .line 22
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 23
+    .line 24
+    .line 25
+    const/16 v1, 0x5d
+
+    .line 26
+    .line 27
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 28
+    .line 29
+    .line 30
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-object v0
+
+    .line 34
+    return-object v0
 .end method

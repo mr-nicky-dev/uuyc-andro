@@ -1,6 +1,6 @@
 .class public final Lcom/remote/proto/ActiveWindowChange;
-.super Lac/k;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lcc/k;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -12,7 +12,7 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Lac/k;-><init>()V
+    invoke-direct {p0}, Lcc/k;-><init>()V
 
     .line 2
     .line 3
@@ -30,16 +30,16 @@
 
 
 # virtual methods
-.method public final a(Lbc/U3;)V
+.method public final a(Ldc/U3;)V
     .locals 0
 
     .line 1
-    invoke-super {p0, p1}, Lac/k;->a(Lbc/U3;)V
+    invoke-super {p0, p1}, Lcc/k;->a(Ldc/U3;)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p1, Lbc/U3;->z:Lbc/h;
+    iget-object p1, p1, Ldc/U3;->z:Ldc/h;
 
     .line 5
     .line 6
@@ -47,7 +47,7 @@
 
     .line 7
     .line 8
-    iget-object p1, p1, Lbc/h;->d:Ljava/lang/String;
+    iget-object p1, p1, Ldc/h;->d:Ljava/lang/String;
 
     .line 9
     .line 10

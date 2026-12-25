@@ -25,81 +25,81 @@ public final class PublicSuffixDatabase {
     private final AtomicBoolean listRead = new AtomicBoolean(false);
     private final CountDownLatch readCompleteLatch = new CountDownLatch(1);
 
-    private static String binarySearchBytes(byte[] bArr, byte[][] bArr2, int i10) {
-        int i11;
+    private static String binarySearchBytes(byte[] bArr, byte[][] bArr2, int i7) {
+        int i10;
         boolean z;
+        int i11;
         int i12;
-        int i13;
         int length = bArr.length;
-        int i14 = 0;
-        while (i14 < length) {
-            int i15 = (i14 + length) / 2;
-            while (i15 > -1 && bArr[i15] != 10) {
-                i15--;
+        int i13 = 0;
+        while (i13 < length) {
+            int i14 = (i13 + length) / 2;
+            while (i14 > -1 && bArr[i14] != 10) {
+                i14--;
             }
-            int i16 = i15 + 1;
-            int i17 = 1;
+            int i15 = i14 + 1;
+            int i16 = 1;
             while (true) {
-                i11 = i16 + i17;
-                if (bArr[i11] == 10) {
+                i10 = i15 + i16;
+                if (bArr[i10] == 10) {
                     break;
                 }
-                i17++;
+                i16++;
             }
-            int i18 = i11 - i16;
-            int i19 = i10;
+            int i17 = i10 - i15;
+            int i18 = i7;
             boolean z2 = false;
+            int i19 = 0;
             int i20 = 0;
-            int i21 = 0;
             while (true) {
                 if (z2) {
-                    i12 = 46;
+                    i11 = 46;
                     z = false;
                 } else {
                     z = z2;
-                    i12 = bArr2[i19][i20] & 255;
+                    i11 = bArr2[i18][i19] & 255;
                 }
-                i13 = i12 - (bArr[i16 + i21] & 255);
-                if (i13 == 0) {
-                    i21++;
+                i12 = i11 - (bArr[i15 + i20] & 255);
+                if (i12 == 0) {
                     i20++;
-                    if (i21 == i18) {
+                    i19++;
+                    if (i20 == i17) {
                         break;
                     }
-                    if (bArr2[i19].length != i20) {
+                    if (bArr2[i18].length != i19) {
                         z2 = z;
                     } else {
-                        if (i19 == bArr2.length - 1) {
+                        if (i18 == bArr2.length - 1) {
                             break;
                         }
-                        i19++;
-                        i20 = -1;
+                        i18++;
+                        i19 = -1;
                         z2 = true;
                     }
                 } else {
                     break;
                 }
             }
-            if (i13 >= 0) {
-                if (i13 <= 0) {
-                    int i22 = i18 - i21;
-                    int length2 = bArr2[i19].length - i20;
+            if (i12 >= 0) {
+                if (i12 <= 0) {
+                    int i21 = i17 - i20;
+                    int length2 = bArr2[i18].length - i19;
                     while (true) {
-                        i19++;
-                        if (i19 >= bArr2.length) {
+                        i18++;
+                        if (i18 >= bArr2.length) {
                             break;
                         }
-                        length2 += bArr2[i19].length;
+                        length2 += bArr2[i18].length;
                     }
-                    if (length2 >= i22) {
-                        if (length2 <= i22) {
-                            return new String(bArr, i16, i18, Util.UTF_8);
+                    if (length2 >= i21) {
+                        if (length2 <= i21) {
+                            return new String(bArr, i15, i17, Util.UTF_8);
                         }
                     }
                 }
-                i14 = i11 + 1;
+                i13 = i10 + 1;
             }
-            length = i15;
+            length = i14;
         }
         return null;
     }
@@ -124,43 +124,43 @@ public final class PublicSuffixDatabase {
         }
         int length = strArr.length;
         byte[][] bArr = new byte[length][];
-        for (int i10 = 0; i10 < strArr.length; i10++) {
-            bArr[i10] = strArr[i10].getBytes(Util.UTF_8);
+        for (int i7 = 0; i7 < strArr.length; i7++) {
+            bArr[i7] = strArr[i7].getBytes(Util.UTF_8);
         }
-        int i11 = 0;
+        int i10 = 0;
         while (true) {
             str = null;
-            if (i11 >= length) {
+            if (i10 >= length) {
                 strBinarySearchBytes = null;
                 break;
             }
-            strBinarySearchBytes = binarySearchBytes(this.publicSuffixListBytes, bArr, i11);
+            strBinarySearchBytes = binarySearchBytes(this.publicSuffixListBytes, bArr, i10);
             if (strBinarySearchBytes != null) {
                 break;
             }
-            i11++;
+            i10++;
         }
         if (length <= 1) {
             strBinarySearchBytes2 = null;
             break;
         }
         byte[][] bArr2 = (byte[][]) bArr.clone();
-        int i12 = 0;
+        int i11 = 0;
         while (true) {
-            if (i12 >= bArr2.length - 1) {
+            if (i11 >= bArr2.length - 1) {
                 strBinarySearchBytes2 = null;
                 break;
             }
-            bArr2[i12] = WILDCARD_LABEL;
-            strBinarySearchBytes2 = binarySearchBytes(this.publicSuffixListBytes, bArr2, i12);
+            bArr2[i11] = WILDCARD_LABEL;
+            strBinarySearchBytes2 = binarySearchBytes(this.publicSuffixListBytes, bArr2, i11);
             if (strBinarySearchBytes2 != null) {
                 break;
             }
-            i12++;
+            i11++;
         }
         if (strBinarySearchBytes2 != null) {
-            for (int i13 = 0; i13 < length - 1; i13++) {
-                String strBinarySearchBytes3 = binarySearchBytes(this.publicSuffixExceptionListBytes, bArr, i13);
+            for (int i12 = 0; i12 < length - 1; i12++) {
+                String strBinarySearchBytes3 = binarySearchBytes(this.publicSuffixExceptionListBytes, bArr, i12);
                 if (strBinarySearchBytes3 != null) {
                     str = strBinarySearchBytes3;
                     break;
@@ -251,8 +251,8 @@ public final class PublicSuffixDatabase {
         }
         StringBuilder sb2 = new StringBuilder();
         String[] strArrSplit2 = str.split("\\.");
-        for (int i10 = length - length2; i10 < strArrSplit2.length; i10++) {
-            sb2.append(strArrSplit2[i10]);
+        for (int i7 = length - length2; i7 < strArrSplit2.length; i7++) {
+            sb2.append(strArrSplit2[i7]);
             sb2.append('.');
         }
         sb2.deleteCharAt(sb2.length() - 1);

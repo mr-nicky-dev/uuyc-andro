@@ -4,12 +4,12 @@ import java.io.OutputStream;
 import java.util.Collection;
 import java.util.concurrent.Executor;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface TracingControllerBoundaryInterface {
     boolean isTracing();
 
-    void start(int i10, Collection<String> collection, int i11) throws IllegalStateException, IllegalArgumentException;
+    void start(int i7, Collection<String> collection, int i10) throws IllegalStateException, IllegalArgumentException;
 
     boolean stop(OutputStream outputStream, Executor executor);
 }

@@ -1,19 +1,19 @@
 .class public final synthetic Le0/z;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/f;
+.implements LPe/f;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:LOe/s;
+.field public final synthetic b:LQe/s;
 
 
 # direct methods
-.method public synthetic constructor <init>(LOe/s;I)V
+.method public synthetic constructor <init>(LQe/s;I)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Le0/z;->b:LOe/s;
+    iput-object p1, p0, Le0/z;->b:LQe/s;
 
     .line 4
     .line 5
@@ -69,16 +69,16 @@
     .line 15
     .line 16
     .line 17
-    iget-object p1, p0, Le0/z;->b:LOe/s;
+    iget-object p1, p0, Le0/z;->b:LQe/s;
 
     .line 18
     .line 19
-    iput p2, p1, LOe/s;->a:F
+    iput p2, p1, LQe/s;->a:F
 
     .line 20
     .line 21
     :goto_0
-    sget-object p1, Lye/A;->a:Lye/A;
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 22
     .line 23
@@ -91,11 +91,11 @@
     .line 25
     .line 26
     .line 27
-    iget-object p1, p0, Le0/z;->b:LOe/s;
+    iget-object p1, p0, Le0/z;->b:LQe/s;
 
     .line 28
     .line 29
-    iput p2, p1, LOe/s;->a:F
+    iput p2, p1, LQe/s;->a:F
 
     .line 30
     .line 31

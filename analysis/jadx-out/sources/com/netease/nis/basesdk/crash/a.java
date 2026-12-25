@@ -5,25 +5,25 @@ import com.netease.nis.basesdk.Logger;
 import java.io.File;
 import java.io.IOException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class a {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final a f27206b = new a();
+    public static final a f26435b = new a();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public String f27207a;
+    public String f26436a;
 
     public static a b() {
-        return f27206b;
+        return f26435b;
     }
 
     public File a(String str) {
-        if (TextUtils.isEmpty(this.f27207a)) {
+        if (TextUtils.isEmpty(this.f26436a)) {
             return null;
         }
-        File file = new File(this.f27207a);
+        File file = new File(this.f26436a);
         boolean zIsDirectory = false;
         try {
             if (file.exists()) {
@@ -53,7 +53,7 @@ public class a {
     }
 
     public void b(String str) {
-        this.f27207a = str;
+        this.f26436a = str;
     }
 
     public boolean a(File file) {

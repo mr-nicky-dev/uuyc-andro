@@ -1,6 +1,6 @@
 .class public final Landroidx/compose/foundation/MagnifierElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -12,15 +12,15 @@
 
 
 # instance fields
-.field public final b:LC0/o0;
+.field public final b:LC0/u0;
 
-.field public final c:LC0/n0;
+.field public final c:LC0/t0;
 
-.field public final d:Lc0/i0;
+.field public final d:Lc0/f0;
 
 
 # direct methods
-.method public constructor <init>(LC0/o0;LC0/n0;Lc0/i0;)V
+.method public constructor <init>(LC0/u0;LC0/t0;Lc0/f0;)V
     .locals 0
 
     .line 1
@@ -29,15 +29,15 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/compose/foundation/MagnifierElement;->b:LC0/o0;
+    iput-object p1, p0, Landroidx/compose/foundation/MagnifierElement;->b:LC0/u0;
 
     .line 5
     .line 6
-    iput-object p2, p0, Landroidx/compose/foundation/MagnifierElement;->c:LC0/n0;
+    iput-object p2, p0, Landroidx/compose/foundation/MagnifierElement;->c:LC0/t0;
 
     .line 7
     .line 8
-    iput-object p3, p0, Landroidx/compose/foundation/MagnifierElement;->d:Lc0/i0;
+    iput-object p3, p0, Landroidx/compose/foundation/MagnifierElement;->d:Lc0/f0;
 
     .line 9
     .line 10
@@ -54,19 +54,19 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Landroidx/compose/foundation/MagnifierElement;->b:LC0/o0;
+    iget-object v1, p0, Landroidx/compose/foundation/MagnifierElement;->b:LC0/u0;
 
     .line 4
     .line 5
-    iget-object v2, p0, Landroidx/compose/foundation/MagnifierElement;->c:LC0/n0;
+    iget-object v2, p0, Landroidx/compose/foundation/MagnifierElement;->c:LC0/t0;
 
     .line 6
     .line 7
-    iget-object v3, p0, Landroidx/compose/foundation/MagnifierElement;->d:Lc0/i0;
+    iget-object v3, p0, Landroidx/compose/foundation/MagnifierElement;->d:Lc0/f0;
 
     .line 8
     .line 9
-    invoke-direct {v0, v1, v2, v3}, Lc0/U;-><init>(LC0/o0;LC0/n0;Lc0/i0;)V
+    invoke-direct {v0, v1, v2, v3}, Lc0/U;-><init>(LC0/u0;LC0/t0;Lc0/f0;)V
 
     .line 10
     .line 11
@@ -99,7 +99,7 @@
     .locals 6
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/foundation/MagnifierElement;->b:LC0/o0;
+    iget-object v0, p0, Landroidx/compose/foundation/MagnifierElement;->b:LC0/u0;
 
     .line 2
     .line 3
@@ -123,7 +123,7 @@
 
     .line 12
     .line 13
-    invoke-static {v0, v1, v2}, LZ/a;->c(IFI)I
+    invoke-static {v0, v1, v2}, LZ/a;->d(IFI)I
 
     .line 14
     .line 15
@@ -157,7 +157,7 @@
     move-result v0
 
     .line 31
-    invoke-static {v0, v1, v2}, LZ/a;->c(IFI)I
+    invoke-static {v0, v1, v2}, LZ/a;->d(IFI)I
 
     .line 32
     .line 33
@@ -165,7 +165,7 @@
     move-result v0
 
     .line 35
-    invoke-static {v0, v1, v2}, LZ/a;->c(IFI)I
+    invoke-static {v0, v1, v2}, LZ/a;->d(IFI)I
 
     .line 36
     .line 37
@@ -181,7 +181,7 @@
     move-result v0
 
     .line 43
-    iget-object v1, p0, Landroidx/compose/foundation/MagnifierElement;->c:LC0/n0;
+    iget-object v1, p0, Landroidx/compose/foundation/MagnifierElement;->c:LC0/t0;
 
     .line 44
     .line 45
@@ -199,7 +199,7 @@
     mul-int/2addr v1, v2
 
     .line 51
-    iget-object v0, p0, Landroidx/compose/foundation/MagnifierElement;->d:Lc0/i0;
+    iget-object v0, p0, Landroidx/compose/foundation/MagnifierElement;->d:Lc0/f0;
 
     .line 52
     .line 53
@@ -230,7 +230,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p1, Lc0/U;->q:Lc0/i0;
+    iget-object v0, p1, Lc0/U;->q:Lc0/f0;
 
     .line 7
     .line 8
@@ -242,27 +242,27 @@
 
     .line 11
     .line 12
-    iget-object v3, p0, Landroidx/compose/foundation/MagnifierElement;->b:LC0/o0;
+    iget-object v3, p0, Landroidx/compose/foundation/MagnifierElement;->b:LC0/u0;
 
     .line 13
     .line 14
-    iput-object v3, p1, Lc0/U;->o:LC0/o0;
+    iput-object v3, p1, Lc0/U;->o:LC0/u0;
 
     .line 15
     .line 16
-    iget-object v3, p0, Landroidx/compose/foundation/MagnifierElement;->c:LC0/n0;
+    iget-object v3, p0, Landroidx/compose/foundation/MagnifierElement;->c:LC0/t0;
 
     .line 17
     .line 18
-    iput-object v3, p1, Lc0/U;->p:LC0/n0;
+    iput-object v3, p1, Lc0/U;->p:LC0/t0;
 
     .line 19
     .line 20
-    iget-object v3, p0, Landroidx/compose/foundation/MagnifierElement;->d:Lc0/i0;
+    iget-object v3, p0, Landroidx/compose/foundation/MagnifierElement;->d:Lc0/f0;
 
     .line 21
     .line 22
-    iput-object v3, p1, Lc0/U;->q:Lc0/i0;
+    iput-object v3, p1, Lc0/U;->q:Lc0/f0;
 
     .line 23
     .line 24
@@ -286,7 +286,7 @@
 
     .line 33
     .line 34
-    iget-object v6, p1, Lc0/U;->t:Lc0/h0;
+    iget-object v6, p1, Lc0/U;->t:Lc0/e0;
 
     .line 35
     .line 36
@@ -330,7 +330,7 @@
 
     .line 55
     :cond_0
-    invoke-interface {v3}, Lc0/i0;->a()Z
+    invoke-interface {v3}, Lc0/f0;->a()Z
 
     .line 56
     .line 57
@@ -391,7 +391,7 @@
 
     .line 84
     .line 85
-    invoke-static {v5, v2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v5, v2}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 86
     .line 87

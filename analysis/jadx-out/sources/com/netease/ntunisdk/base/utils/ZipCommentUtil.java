@@ -9,7 +9,7 @@ import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ZipCommentUtil {
     private static final String CHARSET_NAME = "UTF-8";
@@ -54,11 +54,11 @@ public class ZipCommentUtil {
         randomAccessFile.readFully(bArr);
     }
 
-    private static short stream2Short(byte[] bArr, int i10) {
+    private static short stream2Short(byte[] bArr, int i7) {
         ByteBuffer byteBufferAllocate = ByteBuffer.allocate(2);
         byteBufferAllocate.order(ByteOrder.LITTLE_ENDIAN);
-        byteBufferAllocate.put(bArr[i10]);
-        byteBufferAllocate.put(bArr[i10 + 1]);
+        byteBufferAllocate.put(bArr[i7]);
+        byteBufferAllocate.put(bArr[i7 + 1]);
         return byteBufferAllocate.getShort(0);
     }
 }

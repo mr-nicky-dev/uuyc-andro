@@ -1,6 +1,6 @@
 .class Lcom/netease/ntunisdk/base/utils/DeviceDataCenter$3;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/netease/ntunisdk/base/utils/WgetDoneCallback;
@@ -870,7 +870,7 @@
     .line 384
     .line 385
     .line 386
-    invoke-static {p1, v0, v3}, Lc0/c0;->w(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p1, v0, v3}, Lcom/meizu/cloud/pushsdk/handler/e;->o(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     .line 387
     .line 388

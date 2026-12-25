@@ -1,6 +1,6 @@
 .class public final LG4/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LG4/b;
@@ -79,7 +79,7 @@
 
 
 # virtual methods
-.method public final a(Lz4/s;Lz4/g;LH4/b;)LB4/d;
+.method public final a(Lz4/s;Lz4/g;LH4/b;)LB4/c;
     .locals 0
 
     .line 1
@@ -92,11 +92,11 @@
     .line 4
     .line 5
     .line 6
-    new-instance p2, LB4/q;
+    new-instance p2, LB4/p;
 
     .line 7
     .line 8
-    invoke-direct {p2, p1, p3, p0}, LB4/q;-><init>(Lz4/s;LH4/b;LG4/i;)V
+    invoke-direct {p2, p1, p3, p0}, LB4/p;-><init>(Lz4/s;LH4/b;LG4/i;)V
 
     .line 9
     .line 10
@@ -105,11 +105,11 @@
 
     .line 12
     :pswitch_0
-    new-instance p2, LB4/p;
+    new-instance p2, LB4/o;
 
     .line 13
     .line 14
-    invoke-direct {p2, p1, p3, p0}, LB4/p;-><init>(Lz4/s;LH4/b;LG4/i;)V
+    invoke-direct {p2, p1, p3, p0}, LB4/o;-><init>(Lz4/s;LH4/b;LG4/i;)V
 
     .line 15
     .line 16

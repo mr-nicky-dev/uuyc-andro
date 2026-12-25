@@ -1,16 +1,16 @@
 .class public final LZ/X;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public final a:J
 
-.field public final b:La0/m0;
+.field public final b:La0/l0;
 
 
 # direct methods
-.method public constructor <init>(JLa0/m0;)V
+.method public constructor <init>(JLa0/l0;)V
     .locals 0
 
     .line 1
@@ -23,7 +23,7 @@
 
     .line 5
     .line 6
-    iput-object p3, p0, LZ/X;->b:La0/m0;
+    iput-object p3, p0, LZ/X;->b:La0/l0;
 
     .line 7
     .line 8
@@ -105,15 +105,15 @@
 
     .line 32
     :cond_3
-    iget-object v0, p0, LZ/X;->b:La0/m0;
+    iget-object v0, p0, LZ/X;->b:La0/l0;
 
     .line 33
     .line 34
-    iget-object p1, p1, LZ/X;->b:La0/m0;
+    iget-object p1, p1, LZ/X;->b:La0/l0;
 
     .line 35
     .line 36
-    invoke-virtual {v0, p1}, La0/m0;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v0, p1}, La0/l0;->equals(Ljava/lang/Object;)Z
 
     .line 37
     .line 38
@@ -180,11 +180,11 @@
     move-result v0
 
     .line 19
-    iget-object v1, p0, LZ/X;->b:La0/m0;
+    iget-object v1, p0, LZ/X;->b:La0/l0;
 
     .line 20
     .line 21
-    invoke-virtual {v1}, La0/m0;->hashCode()I
+    invoke-virtual {v1}, La0/l0;->hashCode()I
 
     .line 22
     .line 23
@@ -241,7 +241,7 @@
     .line 20
     .line 21
     .line 22
-    iget-object v1, p0, LZ/X;->b:La0/m0;
+    iget-object v1, p0, LZ/X;->b:La0/l0;
 
     .line 23
     .line 24

@@ -5,9 +5,9 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.text.TextUtils;
 import com.meizu.cloud.pushinternal.DebugLogger;
+import com.meizu.cloud.pushsdk.handler.e;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class NotifyType implements Parcelable {
@@ -20,8 +20,8 @@ public class NotifyType implements Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public NotifyType[] newArray(int i10) {
-            return new NotifyType[i10];
+        public NotifyType[] newArray(int i7) {
+            return new NotifyType[i7];
         }
     };
     public static final String LIGHTS = "l";
@@ -44,7 +44,7 @@ public class NotifyType implements Parcelable {
             try {
                 jSONObject = new JSONObject(str);
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse json string error "), "notify_type");
+                e.v(e5, new StringBuilder("parse json string error "), "notify_type");
                 jSONObject = null;
             }
         }
@@ -90,7 +90,7 @@ public class NotifyType implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         parcel.writeByte(this.vibrate ? (byte) 1 : (byte) 0);
         parcel.writeByte(this.lights ? (byte) 1 : (byte) 0);
         parcel.writeByte(this.sound ? (byte) 1 : (byte) 0);
@@ -117,7 +117,7 @@ public class NotifyType implements Parcelable {
                 }
                 return notifyType;
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse json obj error "), "notify_type");
+                e.v(e5, new StringBuilder("parse json obj error "), "notify_type");
                 return notifyType;
             }
         }

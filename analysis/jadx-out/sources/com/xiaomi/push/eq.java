@@ -3,24 +3,24 @@ package com.xiaomi.push;
 import android.content.Context;
 import android.os.Build;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class eq {
     public static byte[] a(String str, byte[] bArr) {
-        byte[] bArrM290a = bl.m290a(str);
+        byte[] bArrM289a = bl.m289a(str);
         try {
-            a(bArrM290a);
-            return h.a(bArrM290a, bArr);
+            a(bArrM289a);
+            return h.a(bArrM289a, bArr);
         } catch (Exception unused) {
             return null;
         }
     }
 
     public static byte[] b(String str, byte[] bArr) {
-        byte[] bArrM290a = bl.m290a(str);
+        byte[] bArrM289a = bl.m289a(str);
         try {
-            a(bArrM290a);
-            return h.b(bArrM290a, bArr);
+            a(bArrM289a);
+            return h.b(bArrM289a, bArr);
         } catch (Exception unused) {
             return null;
         }

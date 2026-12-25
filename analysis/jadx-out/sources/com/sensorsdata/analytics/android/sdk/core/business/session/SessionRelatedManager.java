@@ -9,7 +9,7 @@ import java.util.UUID;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SessionRelatedManager {
     private static volatile SessionRelatedManager mSessionRelatedManager;
@@ -22,7 +22,7 @@ public class SessionRelatedManager {
     private final String KEY_START_TIME = "startTime";
     private final String KEY_LAST_EVENT_TIME = "lastEventTime";
     private long SESSION_LAST_INTERVAL_TIME = 300000;
-    private final long SESSION_START_INTERVAL_TIME = a.f25241g;
+    private final long SESSION_START_INTERVAL_TIME = a.f24474g;
 
     private SessionRelatedManager() {
         try {
@@ -90,7 +90,7 @@ public class SessionRelatedManager {
             return;
         }
         try {
-            if (TextUtils.isEmpty(this.mSessionID) || j - this.mLastEventTime > this.SESSION_LAST_INTERVAL_TIME || j - this.mStartTime > a.f25241g) {
+            if (TextUtils.isEmpty(this.mSessionID) || j - this.mLastEventTime > this.SESSION_LAST_INTERVAL_TIME || j - this.mStartTime > a.f24474g) {
                 createSessionData(j, true);
             } else {
                 updateSessionLastTime(j);
@@ -121,9 +121,9 @@ public class SessionRelatedManager {
         }
     }
 
-    private void setSessionLastIntervalTime(int i10) {
-        if (i10 > 0) {
-            this.SESSION_LAST_INTERVAL_TIME = ((long) i10) * 1000;
+    private void setSessionLastIntervalTime(int i7) {
+        if (i7 > 0) {
+            this.SESSION_LAST_INTERVAL_TIME = ((long) i7) * 1000;
         }
     }
 

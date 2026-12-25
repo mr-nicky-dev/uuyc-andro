@@ -4,7 +4,7 @@ import android.graphics.Rect;
 import android.view.View;
 import android.widget.FrameLayout;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ShadowOverlayContainer extends FrameLayout {
     static {
@@ -25,11 +25,11 @@ public class ShadowOverlayContainer extends FrameLayout {
     }
 
     @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
-        super.onLayout(z, i10, i11, i12, i13);
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
+        super.onLayout(z, i7, i10, i11, i12);
     }
 
-    public void setOverlayColor(int i10) {
+    public void setOverlayColor(int i7) {
     }
 
     public void setShadowFocusLevel(float f10) {

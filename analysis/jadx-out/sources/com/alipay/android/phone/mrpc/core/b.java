@@ -44,36 +44,36 @@ import org.apache.http.params.HttpParams;
 import org.apache.http.params.HttpProtocolParams;
 import org.apache.http.protocol.HttpContext;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b implements HttpClient {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static long f22899a = 160;
+    public static long f22129a = 160;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static String[] f22900b = {"text/", "application/xml", "application/json"};
+    private static String[] f22130b = {"text/", "application/xml", "application/json"};
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final HttpRequestInterceptor f22901c = new c();
+    private static final HttpRequestInterceptor f22131c = new c();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final HttpClient f22902d;
+    private final HttpClient f22132d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private RuntimeException f22903e = new IllegalStateException("AndroidHttpClient created and never closed");
+    private RuntimeException f22133e = new IllegalStateException("AndroidHttpClient created and never closed");
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private volatile C0000b f22904f;
+    private volatile C0000b f22134f;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements HttpRequestInterceptor {
         private a() {
         }
 
         @Override // org.apache.http.HttpRequestInterceptor
         public final void process(HttpRequest httpRequest, HttpContext httpContext) {
-            C0000b c0000b = b.this.f22904f;
+            C0000b c0000b = b.this.f22134f;
             if (c0000b != null && C0000b.a(c0000b) && (httpRequest instanceof HttpUriRequest)) {
                 C0000b.a(c0000b, b.a((HttpUriRequest) httpRequest));
             }
@@ -85,26 +85,26 @@ public final class b implements HttpClient {
     }
 
     /* JADX INFO: renamed from: com.alipay.android.phone.mrpc.core.b$b, reason: collision with other inner class name */
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class C0000b {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private final String f22906a;
+        private final String f22136a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final int f22907b;
+        private final int f22137b;
 
         public static /* synthetic */ void a(C0000b c0000b, String str) {
-            Log.println(c0000b.f22907b, c0000b.f22906a, str);
+            Log.println(c0000b.f22137b, c0000b.f22136a, str);
         }
 
         public static /* synthetic */ boolean a(C0000b c0000b) {
-            return Log.isLoggable(c0000b.f22906a, c0000b.f22907b);
+            return Log.isLoggable(c0000b.f22136a, c0000b.f22137b);
         }
     }
 
     private b(ClientConnectionManager clientConnectionManager, HttpParams httpParams) {
-        this.f22902d = new d(this, clientConnectionManager, httpParams);
+        this.f22132d = new d(this, clientConnectionManager, httpParams);
     }
 
     public static long b(String str) {
@@ -113,17 +113,17 @@ public final class b implements HttpClient {
 
     @Override // org.apache.http.client.HttpClient
     public final <T> T execute(HttpHost httpHost, HttpRequest httpRequest, ResponseHandler<? extends T> responseHandler) {
-        return (T) this.f22902d.execute(httpHost, httpRequest, responseHandler);
+        return (T) this.f22132d.execute(httpHost, httpRequest, responseHandler);
     }
 
     @Override // org.apache.http.client.HttpClient
     public final ClientConnectionManager getConnectionManager() {
-        return this.f22902d.getConnectionManager();
+        return this.f22132d.getConnectionManager();
     }
 
     @Override // org.apache.http.client.HttpClient
     public final HttpParams getParams() {
-        return this.f22902d.getParams();
+        return this.f22132d.getParams();
     }
 
     public static b a(String str) {
@@ -141,7 +141,7 @@ public final class b implements HttpClient {
         schemeRegistry.register(new Scheme("http", PlainSocketFactory.getSocketFactory(), 80));
         schemeRegistry.register(new Scheme("https", SSLCertificateSocketFactory.getHttpSocketFactory(30000, null), 443));
         ThreadSafeClientConnManager threadSafeClientConnManager = new ThreadSafeClientConnManager(basicHttpParams, schemeRegistry);
-        ConnManagerParams.setTimeout(basicHttpParams, com.heytap.mcssdk.constant.a.f25238d);
+        ConnManagerParams.setTimeout(basicHttpParams, com.heytap.mcssdk.constant.a.f24471d);
         ConnManagerParams.setMaxConnectionsPerRoute(basicHttpParams, new ConnPerRouteBean(10));
         ConnManagerParams.setMaxTotalConnections(basicHttpParams, 50);
         Security.setProperty("networkaddress.cache.ttl", "-1");
@@ -155,7 +155,7 @@ public final class b implements HttpClient {
 
     @Override // org.apache.http.client.HttpClient
     public final <T> T execute(HttpHost httpHost, HttpRequest httpRequest, ResponseHandler<? extends T> responseHandler, HttpContext httpContext) {
-        return (T) this.f22902d.execute(httpHost, httpRequest, responseHandler, httpContext);
+        return (T) this.f22132d.execute(httpHost, httpRequest, responseHandler, httpContext);
     }
 
     public static InputStream a(HttpEntity httpEntity) throws IOException {
@@ -177,7 +177,7 @@ public final class b implements HttpClient {
         Header[] headers2 = httpUriRequest.getHeaders("content-type");
         if (headers2 != null) {
             for (Header header2 : headers2) {
-                for (String str : f22900b) {
+                for (String str : f22130b) {
                     if (header2.getValue().startsWith(str)) {
                         return false;
                     }
@@ -189,7 +189,7 @@ public final class b implements HttpClient {
 
     @Override // org.apache.http.client.HttpClient
     public final <T> T execute(HttpUriRequest httpUriRequest, ResponseHandler<? extends T> responseHandler) {
-        return (T) this.f22902d.execute(httpUriRequest, responseHandler);
+        return (T) this.f22132d.execute(httpUriRequest, responseHandler);
     }
 
     public static /* synthetic */ String a(HttpUriRequest httpUriRequest) throws IOException {
@@ -236,31 +236,31 @@ public final class b implements HttpClient {
 
     @Override // org.apache.http.client.HttpClient
     public final <T> T execute(HttpUriRequest httpUriRequest, ResponseHandler<? extends T> responseHandler, HttpContext httpContext) {
-        return (T) this.f22902d.execute(httpUriRequest, responseHandler, httpContext);
+        return (T) this.f22132d.execute(httpUriRequest, responseHandler, httpContext);
     }
 
     @Override // org.apache.http.client.HttpClient
     public final HttpResponse execute(HttpHost httpHost, HttpRequest httpRequest) {
-        return this.f22902d.execute(httpHost, httpRequest);
+        return this.f22132d.execute(httpHost, httpRequest);
     }
 
     @Override // org.apache.http.client.HttpClient
     public final HttpResponse execute(HttpHost httpHost, HttpRequest httpRequest, HttpContext httpContext) {
-        return this.f22902d.execute(httpHost, httpRequest, httpContext);
+        return this.f22132d.execute(httpHost, httpRequest, httpContext);
     }
 
     @Override // org.apache.http.client.HttpClient
     public final HttpResponse execute(HttpUriRequest httpUriRequest) {
-        return this.f22902d.execute(httpUriRequest);
+        return this.f22132d.execute(httpUriRequest);
     }
 
     @Override // org.apache.http.client.HttpClient
     public final HttpResponse execute(HttpUriRequest httpUriRequest, HttpContext httpContext) {
-        return this.f22902d.execute(httpUriRequest, httpContext);
+        return this.f22132d.execute(httpUriRequest, httpContext);
     }
 
     public static AbstractHttpEntity a(byte[] bArr) throws IOException {
-        if (bArr.length < f22899a) {
+        if (bArr.length < f22129a) {
             return new ByteArrayEntity(bArr);
         }
         ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
@@ -278,6 +278,6 @@ public final class b implements HttpClient {
     }
 
     public final void a(HttpRequestRetryHandler httpRequestRetryHandler) {
-        ((DefaultHttpClient) this.f22902d).setHttpRequestRetryHandler(httpRequestRetryHandler);
+        ((DefaultHttpClient) this.f22132d).setHttpRequestRetryHandler(httpRequestRetryHandler);
     }
 }

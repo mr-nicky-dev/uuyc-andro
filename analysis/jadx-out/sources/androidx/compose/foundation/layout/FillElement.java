@@ -1,32 +1,32 @@
 package androidx.compose.foundation.layout;
 
 import S0.o;
-import p117i0.C2013x;
-import p117i0.EnumC2011v;
-import p236q1.AbstractC2278a0;
+import p120i0.C2016x;
+import p120i0.EnumC2014v;
+import p234q1.AbstractC2287a0;
 
 /* JADX INFO: Access modifiers changed from: package-private */
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class FillElement extends AbstractC2278a0 {
+public final class FillElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final EnumC2011v f18280b;
+    public final EnumC2014v f18819b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final float f18281c;
+    public final float f18820c;
 
-    public FillElement(EnumC2011v enumC2011v, float f10) {
-        this.f18280b = enumC2011v;
-        this.f18281c = f10;
+    public FillElement(EnumC2014v enumC2014v, float f10) {
+        this.f18819b = enumC2014v;
+        this.f18820c = f10;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        C2013x c2013x = new C2013x();
-        c2013x.f37366o = this.f18280b;
-        c2013x.f37367p = this.f18281c;
-        return c2013x;
+        C2016x c2016x = new C2016x();
+        c2016x.f37650o = this.f18819b;
+        c2016x.f37651p = this.f18820c;
+        return c2016x;
     }
 
     public final boolean equals(Object obj) {
@@ -37,17 +37,17 @@ public final class FillElement extends AbstractC2278a0 {
             return false;
         }
         FillElement fillElement = (FillElement) obj;
-        return this.f18280b == fillElement.f18280b && this.f18281c == fillElement.f18281c;
+        return this.f18819b == fillElement.f18819b && this.f18820c == fillElement.f18820c;
     }
 
     public final int hashCode() {
-        return Float.hashCode(this.f18281c) + (this.f18280b.hashCode() * 31);
+        return Float.hashCode(this.f18820c) + (this.f18819b.hashCode() * 31);
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        C2013x c2013x = (C2013x) oVar;
-        c2013x.f37366o = this.f18280b;
-        c2013x.f37367p = this.f18281c;
+        C2016x c2016x = (C2016x) oVar;
+        c2016x.f37650o = this.f18819b;
+        c2016x.f37651p = this.f18820c;
     }
 }

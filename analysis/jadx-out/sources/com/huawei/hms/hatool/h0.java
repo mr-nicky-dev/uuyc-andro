@@ -14,7 +14,7 @@ import javax.crypto.Cipher;
 import javax.crypto.IllegalBlockSizeException;
 import javax.crypto.NoSuchPaddingException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class h0 {
     public static String a(String str, String str2) {
@@ -33,7 +33,7 @@ public class h0 {
             return "";
         }
         try {
-            return Qe.b.k(a(bArr, a(Base64.decode(str, 0))));
+            return p179m5.b.o(a(bArr, a(Base64.decode(str, 0))));
         } catch (NoSuchAlgorithmException unused) {
             str2 = "encrypt(): getInstance - No such algorithm,transformation";
             v.f("hmsSdk", str2);

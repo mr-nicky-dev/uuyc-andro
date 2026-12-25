@@ -1,22 +1,22 @@
 package com.remote.proto;
 
-import p027bc.C1391s6;
-import p027bc.U3;
-import p277t5.a;
+import android.support.v4.media.session.f;
+import p057dc.C1581s6;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class SendScreenSource extends a {
+public final class SendScreenSource extends f {
 
-    /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final C1391s6 f29701l;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final C1581s6 f28915b;
 
-    public SendScreenSource(C1391s6 c1391s6) {
-        this.f29701l = c1391s6;
+    public SendScreenSource(C1581s6 c1581s6) {
+        this.f28915b = c1581s6;
     }
 
-    @Override // p277t5.a
-    public final U3 q() {
-        return U3.c(super.q(), null, null, null, this.f29701l, null, null, null, null, null, null, null, null, null, 536870847);
+    @Override // android.support.v4.media.session.f
+    public final U3 u() {
+        return U3.c(super.u(), null, null, null, this.f28915b, null, null, null, null, null, null, null, null, null, 536870847);
     }
 }

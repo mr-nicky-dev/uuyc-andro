@@ -1,8 +1,9 @@
 package com.game.platform.code.models;
 
-import Fe.a;
+import F.h;
+import He.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public enum ImageFormat {
     None(0),
@@ -15,11 +16,11 @@ public enum ImageFormat {
     BGRA(67240192),
     ABGR(67305985);
 
-    private static final /* synthetic */ a $ENTRIES = D5.a.A(values());
+    private static final /* synthetic */ a $ENTRIES = h.t(values());
     private final int cppValue;
 
-    ImageFormat(int i10) {
-        this.cppValue = i10;
+    ImageFormat(int i7) {
+        this.cppValue = i7;
     }
 
     public static a getEntries() {

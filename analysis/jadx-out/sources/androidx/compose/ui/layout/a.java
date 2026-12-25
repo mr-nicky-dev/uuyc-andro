@@ -1,19 +1,19 @@
 package androidx.compose.ui.layout;
 
-import Ne.d;
-import Ne.g;
+import Pe.d;
+import Pe.g;
 import S0.p;
 import p204o1.A;
 import p204o1.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class a {
     public static final Object a(O o5) {
-        Object objH = o5.H();
-        A a10 = objH instanceof A ? (A) objH : null;
+        Object objD = o5.D();
+        A a10 = objD instanceof A ? (A) objD : null;
         if (a10 != null) {
-            return a10.p();
+            return a10.q();
         }
         return null;
     }

@@ -1,51 +1,75 @@
-.class public final synthetic LB/p0;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Ljava/lang/Runnable;
+.class public final LB/p0;
+.super LD/L;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic o:I
 
-.field public final synthetic b:Lu2/a;
-
-.field public final synthetic c:Landroid/view/Surface;
+.field public final p:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lu2/a;Landroid/view/Surface;I)V
-    .locals 0
+.method public constructor <init>(LB/s0;Landroid/util/Size;)V
+    .locals 1
 
-    .line 1
-    iput p3, p0, LB/p0;->a:I
+    const/4 v0, 0x0
 
-    .line 2
+    iput v0, p0, LB/p0;->o:I
+
+    .line 5
+    iput-object p1, p0, LB/p0;->p:Ljava/lang/Object;
+
+    const/16 p1, 0x22
+
+    invoke-direct {p0, p2, p1}, LD/L;-><init>(Landroid/util/Size;I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/view/Surface;)V
+    .locals 2
+
+    const/4 v0, 0x1
+
+    iput v0, p0, LB/p0;->o:I
+
     .line 3
-    iput-object p1, p0, LB/p0;->b:Lu2/a;
+    sget-object v0, LD/L;->k:Landroid/util/Size;
+
+    const/4 v1, 0x0
+
+    invoke-direct {p0, v0, v1}, LD/L;-><init>(Landroid/util/Size;I)V
 
     .line 4
-    .line 5
-    iput-object p2, p0, LB/p0;->c:Landroid/view/Surface;
+    iput-object p1, p0, LB/p0;->p:Ljava/lang/Object;
 
-    .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    return-void
+.end method
 
-    .line 8
-    .line 9
-    .line 10
+.method public constructor <init>(Landroid/view/Surface;Landroid/util/Size;I)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    iput v0, p0, LB/p0;->o:I
+
+    .line 1
+    invoke-direct {p0, p2, p3}, LD/L;-><init>(Landroid/util/Size;I)V
+
+    .line 2
+    iput-object p1, p0, LB/p0;->p:Ljava/lang/Object;
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 3
+.method public final f()LV6/a;
+    .locals 1
 
     .line 1
-    iget v0, p0, LB/p0;->a:I
+    iget v0, p0, LB/p0;->o:I
 
     .line 2
     .line 3
@@ -54,66 +78,43 @@
     .line 4
     .line 5
     .line 6
-    new-instance v0, LB/k;
+    iget-object v0, p0, LB/p0;->p:Ljava/lang/Object;
 
     .line 7
     .line 8
-    const/4 v1, 0x4
+    check-cast v0, Landroid/view/Surface;
 
     .line 9
-    iget-object v2, p0, LB/p0;->c:Landroid/view/Surface;
-
     .line 10
-    .line 11
-    invoke-direct {v0, v1, v2}, LB/k;-><init>(ILandroid/view/Surface;)V
+    invoke-static {v0}, LG/i;->c(Ljava/lang/Object;)LG/k;
 
+    .line 11
     .line 12
     .line 13
+    move-result-object v0
+
     .line 14
-    iget-object v1, p0, LB/p0;->b:Lu2/a;
+    return-object v0
 
     .line 15
-    .line 16
-    invoke-interface {v1, v0}, Lu2/a;->accept(Ljava/lang/Object;)V
+    :pswitch_0
+    iget-object v0, p0, LB/p0;->p:Ljava/lang/Object;
 
+    .line 16
     .line 17
+    check-cast v0, LB/s0;
+
     .line 18
     .line 19
-    return-void
+    iget-object v0, v0, LB/s0;->f:LS1/l;
 
     .line 20
-    :pswitch_0
-    new-instance v0, LB/k;
-
     .line 21
+    return-object v0
+
     .line 22
-    const/4 v1, 0x3
-
-    .line 23
-    iget-object v2, p0, LB/p0;->c:Landroid/view/Surface;
-
-    .line 24
-    .line 25
-    invoke-direct {v0, v1, v2}, LB/k;-><init>(ILandroid/view/Surface;)V
-
-    .line 26
-    .line 27
-    .line 28
-    iget-object v1, p0, LB/p0;->b:Lu2/a;
-
-    .line 29
-    .line 30
-    invoke-interface {v1, v0}, Lu2/a;->accept(Ljava/lang/Object;)V
-
-    .line 31
-    .line 32
-    .line 33
-    return-void
-
-    .line 34
     nop
 
-    .line 35
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

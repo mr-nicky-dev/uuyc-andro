@@ -190,14 +190,14 @@ public final class Cache implements Closeable, Flushable {
         }
 
         private List<Certificate> readCertificateList(BufferedSource bufferedSource) throws IOException {
-            int i10 = Cache.readInt(bufferedSource);
-            if (i10 == -1) {
+            int i7 = Cache.readInt(bufferedSource);
+            if (i7 == -1) {
                 return Collections.EMPTY_LIST;
             }
             try {
                 CertificateFactory certificateFactory = CertificateFactory.getInstance("X.509");
-                ArrayList arrayList = new ArrayList(i10);
-                for (int i11 = 0; i11 < i10; i11++) {
+                ArrayList arrayList = new ArrayList(i7);
+                for (int i10 = 0; i10 < i7; i10++) {
                     String utf8LineStrict = bufferedSource.readUtf8LineStrict();
                     Buffer buffer = new Buffer();
                     buffer.write(ByteString.decodeBase64(utf8LineStrict));
@@ -213,8 +213,8 @@ public final class Cache implements Closeable, Flushable {
             try {
                 bufferedSink.writeDecimalLong(list.size()).writeByte(10);
                 int size = list.size();
-                for (int i10 = 0; i10 < size; i10++) {
-                    bufferedSink.writeUtf8(ByteString.of(list.get(i10).getEncoded()).base64()).writeByte(10);
+                for (int i7 = 0; i7 < size; i7++) {
+                    bufferedSink.writeUtf8(ByteString.of(list.get(i7).getEncoded()).base64()).writeByte(10);
                 }
             } catch (CertificateEncodingException e5) {
                 throw new IOException(e5.getMessage());
@@ -237,14 +237,14 @@ public final class Cache implements Closeable, Flushable {
             bufferedSinkBuffer.writeUtf8(this.requestMethod).writeByte(10);
             bufferedSinkBuffer.writeDecimalLong(this.varyHeaders.size()).writeByte(10);
             int size = this.varyHeaders.size();
-            for (int i10 = 0; i10 < size; i10++) {
-                bufferedSinkBuffer.writeUtf8(this.varyHeaders.name(i10)).writeUtf8(": ").writeUtf8(this.varyHeaders.value(i10)).writeByte(10);
+            for (int i7 = 0; i7 < size; i7++) {
+                bufferedSinkBuffer.writeUtf8(this.varyHeaders.name(i7)).writeUtf8(": ").writeUtf8(this.varyHeaders.value(i7)).writeByte(10);
             }
             bufferedSinkBuffer.writeUtf8(new StatusLine(this.protocol, this.code, this.message).toString()).writeByte(10);
             bufferedSinkBuffer.writeDecimalLong(this.responseHeaders.size() + 2).writeByte(10);
             int size2 = this.responseHeaders.size();
-            for (int i11 = 0; i11 < size2; i11++) {
-                bufferedSinkBuffer.writeUtf8(this.responseHeaders.name(i11)).writeUtf8(": ").writeUtf8(this.responseHeaders.value(i11)).writeByte(10);
+            for (int i10 = 0; i10 < size2; i10++) {
+                bufferedSinkBuffer.writeUtf8(this.responseHeaders.name(i10)).writeUtf8(": ").writeUtf8(this.responseHeaders.value(i10)).writeByte(10);
             }
             bufferedSinkBuffer.writeUtf8(SENT_MILLIS).writeUtf8(": ").writeDecimalLong(this.sentRequestMillis).writeByte(10);
             bufferedSinkBuffer.writeUtf8(RECEIVED_MILLIS).writeUtf8(": ").writeDecimalLong(this.receivedResponseMillis).writeByte(10);
@@ -264,8 +264,8 @@ public final class Cache implements Closeable, Flushable {
                 this.url = bufferedSourceBuffer.readUtf8LineStrict();
                 this.requestMethod = bufferedSourceBuffer.readUtf8LineStrict();
                 Headers.Builder builder = new Headers.Builder();
-                int i10 = Cache.readInt(bufferedSourceBuffer);
-                for (int i11 = 0; i11 < i10; i11++) {
+                int i7 = Cache.readInt(bufferedSourceBuffer);
+                for (int i10 = 0; i10 < i7; i10++) {
                     builder.addLenient(bufferedSourceBuffer.readUtf8LineStrict());
                 }
                 this.varyHeaders = builder.build();
@@ -274,8 +274,8 @@ public final class Cache implements Closeable, Flushable {
                 this.code = statusLine.code;
                 this.message = statusLine.message;
                 Headers.Builder builder2 = new Headers.Builder();
-                int i12 = Cache.readInt(bufferedSourceBuffer);
-                for (int i13 = 0; i13 < i12; i13++) {
+                int i11 = Cache.readInt(bufferedSourceBuffer);
+                for (int i12 = 0; i12 < i11; i12++) {
                     builder2.addLenient(bufferedSourceBuffer.readUtf8LineStrict());
                 }
                 String str = SENT_MILLIS;

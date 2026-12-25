@@ -1,5 +1,6 @@
 package com.huawei.hms.activity;
 
+import Z.AbstractC0945a;
 import android.R;
 import android.app.Activity;
 import android.content.Context;
@@ -22,9 +23,8 @@ import com.huawei.hms.utils.ResourceLoaderUtil;
 import com.huawei.hms.utils.UIUtil;
 import com.tencent.mm.opensdk.modelmsg.WXMediaMessage;
 import java.lang.reflect.InvocationTargetException;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BridgeActivity extends Activity {
     public static final String EXTRA_DELEGATE_CLASS_NAME = "intent.extra.DELEGATE_CLASS_OBJECT";
@@ -34,19 +34,19 @@ public class BridgeActivity extends Activity {
     public static final String EXTRA_RESULT = "intent.extra.RESULT";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final int f25537b = a("ro.build.hw_emui_api_level", 0);
+    private static final int f24769b = a("ro.build.hw_emui_api_level", 0);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private IBridgeActivityDelegate f25538a;
+    private IBridgeActivityDelegate f24770a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements View.OnApplyWindowInsetsListener {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ ViewGroup f25539a;
+        final /* synthetic */ ViewGroup f24771a;
 
         public a(ViewGroup viewGroup) {
-            this.f25539a = viewGroup;
+            this.f24771a = viewGroup;
         }
 
         @Override // android.view.View.OnApplyWindowInsetsListener
@@ -57,7 +57,7 @@ public class BridgeActivity extends Activity {
                     HMSLog.i("BridgeActivity", "sideRegion is null");
                 } else {
                     Rect rect = (Rect) Class.forName("com.huawei.android.view.DisplaySideRegionEx").getMethod("getSafeInsets", null).invoke(objInvoke, null);
-                    ViewGroup viewGroup = this.f25539a;
+                    ViewGroup viewGroup = this.f24771a;
                     if (viewGroup != null) {
                         viewGroup.setPadding(rect.left, 0, rect.right, 0);
                     }
@@ -83,7 +83,7 @@ public class BridgeActivity extends Activity {
         try {
             window.getClass().getMethod("setHwFloating", Boolean.TYPE).invoke(window, Boolean.valueOf(z));
         } catch (IllegalAccessException | IllegalArgumentException | NoSuchMethodException | InvocationTargetException e5) {
-            c0.q(e5, new StringBuilder("In setHwFloating, Failed to call Window.setHwFloating()."), "BridgeActivity");
+            AbstractC0945a.u(e5, new StringBuilder("In setHwFloating, Failed to call Window.setHwFloating()."), "BridgeActivity");
         }
     }
 
@@ -103,7 +103,7 @@ public class BridgeActivity extends Activity {
                 return false;
             }
             IBridgeActivityDelegate iBridgeActivityDelegate = (IBridgeActivityDelegate) Class.forName(stringExtra).asSubclass(IBridgeActivityDelegate.class).newInstance();
-            this.f25538a = iBridgeActivityDelegate;
+            this.f24770a = iBridgeActivityDelegate;
             try {
                 iBridgeActivityDelegate.onBridgeActivityCreate(this);
                 return true;
@@ -113,23 +113,23 @@ public class BridgeActivity extends Activity {
             }
         } catch (ClassCastException e5) {
             e = e5;
-            c0.q(e, new StringBuilder("In initialize, Failed to create 'IUpdateWizard' instance."), "BridgeActivity");
+            AbstractC0945a.u(e, new StringBuilder("In initialize, Failed to create 'IUpdateWizard' instance."), "BridgeActivity");
             return false;
         } catch (ClassNotFoundException e8) {
             e = e8;
-            c0.q(e, new StringBuilder("In initialize, Failed to create 'IUpdateWizard' instance."), "BridgeActivity");
+            AbstractC0945a.u(e, new StringBuilder("In initialize, Failed to create 'IUpdateWizard' instance."), "BridgeActivity");
             return false;
         } catch (IllegalAccessException e10) {
             e = e10;
-            c0.q(e, new StringBuilder("In initialize, Failed to create 'IUpdateWizard' instance."), "BridgeActivity");
+            AbstractC0945a.u(e, new StringBuilder("In initialize, Failed to create 'IUpdateWizard' instance."), "BridgeActivity");
             return false;
         } catch (IllegalStateException e11) {
             e = e11;
-            c0.q(e, new StringBuilder("In initialize, Failed to create 'IUpdateWizard' instance."), "BridgeActivity");
+            AbstractC0945a.u(e, new StringBuilder("In initialize, Failed to create 'IUpdateWizard' instance."), "BridgeActivity");
             return false;
         } catch (InstantiationException e12) {
             e = e12;
-            c0.q(e, new StringBuilder("In initialize, Failed to create 'IUpdateWizard' instance."), "BridgeActivity");
+            AbstractC0945a.u(e, new StringBuilder("In initialize, Failed to create 'IUpdateWizard' instance."), "BridgeActivity");
             return false;
         } catch (Throwable unused) {
             HMSLog.e("BridgeActivity", "In initialize, Failed to create 'IUpdateWizard' instance, throwable occur.");
@@ -144,7 +144,7 @@ public class BridgeActivity extends Activity {
             HMSLog.w("BridgeActivity", "requestWindowFeature " + e5.getMessage());
         }
         Window window = getWindow();
-        if (f25537b >= 9) {
+        if (f24769b >= 9) {
             window.addFlags(67108864);
             a(window, true);
         }
@@ -194,14 +194,14 @@ public class BridgeActivity extends Activity {
     }
 
     @Override // android.app.Activity
-    public void onActivityResult(int i10, int i11, Intent intent) {
+    public void onActivityResult(int i7, int i10, Intent intent) {
         boolean zOnBridgeActivityResult;
         SafeIntent safeIntent = new SafeIntent(intent);
-        super.onActivityResult(i10, i11, safeIntent);
-        IBridgeActivityDelegate iBridgeActivityDelegate = this.f25538a;
+        super.onActivityResult(i7, i10, safeIntent);
+        IBridgeActivityDelegate iBridgeActivityDelegate = this.f24770a;
         if (iBridgeActivityDelegate != null) {
             try {
-                zOnBridgeActivityResult = iBridgeActivityDelegate.onBridgeActivityResult(i10, i11, safeIntent);
+                zOnBridgeActivityResult = iBridgeActivityDelegate.onBridgeActivityResult(i7, i10, safeIntent);
             } catch (Throwable unused) {
                 HMSLog.w("BridgeActivity", "onBridgeActivityResult failed, throwable occur.");
                 zOnBridgeActivityResult = false;
@@ -209,7 +209,7 @@ public class BridgeActivity extends Activity {
             if (zOnBridgeActivityResult || isFinishing()) {
                 return;
             }
-            setResult(i11, UIUtil.modifyIntentBehaviorsSafe(safeIntent));
+            setResult(i10, UIUtil.modifyIntentBehaviorsSafe(safeIntent));
             finish();
         }
     }
@@ -217,7 +217,7 @@ public class BridgeActivity extends Activity {
     @Override // android.app.Activity, android.content.ComponentCallbacks
     public void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
-        IBridgeActivityDelegate iBridgeActivityDelegate = this.f25538a;
+        IBridgeActivityDelegate iBridgeActivityDelegate = this.f24770a;
         if (iBridgeActivityDelegate != null) {
             iBridgeActivityDelegate.onBridgeConfigurationChanged();
         }
@@ -255,7 +255,7 @@ public class BridgeActivity extends Activity {
         } catch (Throwable th) {
             HMSLog.w("BridgeActivity", "get transaction_id from intent fail: ".concat(th.getClass().getSimpleName()));
         }
-        IBridgeActivityDelegate iBridgeActivityDelegate = this.f25538a;
+        IBridgeActivityDelegate iBridgeActivityDelegate = this.f24770a;
         if (iBridgeActivityDelegate != null) {
             iBridgeActivityDelegate.onBridgeActivityDestroy();
         }
@@ -263,12 +263,12 @@ public class BridgeActivity extends Activity {
     }
 
     @Override // android.app.Activity, android.view.KeyEvent.Callback
-    public boolean onKeyUp(int i10, KeyEvent keyEvent) {
-        IBridgeActivityDelegate iBridgeActivityDelegate = this.f25538a;
+    public boolean onKeyUp(int i7, KeyEvent keyEvent) {
+        IBridgeActivityDelegate iBridgeActivityDelegate = this.f24770a;
         if (iBridgeActivityDelegate != null) {
-            iBridgeActivityDelegate.onKeyUp(i10, keyEvent);
+            iBridgeActivityDelegate.onKeyUp(i7, keyEvent);
         }
-        return super.onKeyUp(i10, keyEvent);
+        return super.onKeyUp(i7, keyEvent);
     }
 
     public static Intent getIntentStartBridgeActivity(Context context, String str) {
@@ -287,7 +287,7 @@ public class BridgeActivity extends Activity {
                 Class<?> cls = Class.forName("com.huawei.android.view.WindowManagerEx$LayoutParamsEx");
                 cls.getMethod("setDisplaySideMode", Integer.TYPE).invoke(cls.getDeclaredConstructor(WindowManager.LayoutParams.class).newInstance(attributes), 1);
             } catch (ClassCastException | ClassNotFoundException | IllegalAccessException | InstantiationException | NoSuchMethodException | InvocationTargetException e5) {
-                c0.q(e5, new StringBuilder("An exception occurred while reading: setDisplaySideMode"), "BridgeActivity");
+                AbstractC0945a.u(e5, new StringBuilder("An exception occurred while reading: setDisplaySideMode"), "BridgeActivity");
             }
             getWindow().getDecorView().setOnApplyWindowInsetsListener(new a(viewGroup));
             return;
@@ -295,13 +295,13 @@ public class BridgeActivity extends Activity {
         HMSLog.e("BridgeActivity", "rootView is null or not ViewGroup");
     }
 
-    private static int a(String str, int i10) {
+    private static int a(String str, int i7) {
         try {
             Class<?> cls = Class.forName("android.os.SystemProperties");
-            return ((Integer) cls.getDeclaredMethod("getInt", String.class, Integer.TYPE).invoke(cls, str, Integer.valueOf(i10))).intValue();
+            return ((Integer) cls.getDeclaredMethod("getInt", String.class, Integer.TYPE).invoke(cls, str, Integer.valueOf(i7))).intValue();
         } catch (ClassCastException | ClassNotFoundException | IllegalAccessException | IllegalArgumentException | NoSuchMethodException | InvocationTargetException unused) {
             HMSLog.e("BridgeActivity", "An exception occurred while reading: EMUI_SDK_INT");
-            return i10;
+            return i7;
         }
     }
 }

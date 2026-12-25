@@ -1,189 +1,173 @@
-.class public final synthetic Lu9/e;
-.super LOe/i;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final Lu9/e;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/g;
+.implements LPe/a;
 
 
-# static fields
-.field public static final i:Lu9/e;
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lcom/remote/app/ui/activity/AiChatActivity;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public synthetic constructor <init>(Lcom/remote/app/ui/activity/AiChatActivity;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lu9/e;
+    iput p2, p0, Lu9/e;->a:I
 
     .line 2
     .line 3
-    const-string v4, "inflate(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Z)Lcom/remote/app/databinding/ItemEmulatorFooterBinding;"
+    iput-object p1, p0, Lu9/e;->b:Lcom/remote/app/ui/activity/AiChatActivity;
 
     .line 4
     .line 5
-    const/4 v5, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    const/4 v1, 0x3
-
     .line 7
-    const-class v2, LO8/I;
-
     .line 8
-    .line 9
-    const-string v3, "inflate"
-
-    .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, LOe/i;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    sput-object v0, Lu9/e;->i:Lu9/e;
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public final invoke()Ljava/lang/Object;
+    .locals 7
 
     .line 1
-    check-cast p1, Landroid/view/LayoutInflater;
+    iget v0, p0, Lu9/e;->a:I
 
     .line 2
     .line 3
-    check-cast p2, Landroid/view/ViewGroup;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    check-cast p3, Ljava/lang/Boolean;
-
     .line 6
-    .line 7
-    invoke-virtual {p3}, Ljava/lang/Boolean;->booleanValue()Z
+    iget-object v0, p0, Lu9/e;->b:Lcom/remote/app/ui/activity/AiChatActivity;
 
+    .line 7
     .line 8
+    invoke-virtual {v0}, Lc/k;->getViewModelStore()Landroidx/lifecycle/d0;
+
     .line 9
     .line 10
-    move-result p3
-
     .line 11
-    const-string v0, "p0"
+    move-result-object v2
 
     .line 12
-    .line 13
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v0}, Lc/k;->getDefaultViewModelCreationExtras()LV2/b;
 
+    .line 13
     .line 14
     .line 15
+    move-result-object v3
+
     .line 16
-    const v0, 0x7f0e0085
+    invoke-static {v0}, Landroidx/leanback/widget/f0;->t(Landroid/content/ComponentCallbacks;)Lwg/a;
 
     .line 17
     .line 18
     .line 19
-    const/4 v1, 0x0
+    move-result-object v5
 
     .line 20
-    invoke-virtual {p1, v0, p2, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+    const-class v0, LY9/r;
 
     .line 21
     .line 22
+    invoke-static {v0}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
     .line 23
-    move-result-object p1
-
     .line 24
-    if-eqz p3, :cond_0
-
     .line 25
+    move-result-object v1
+
     .line 26
-    invoke-virtual {p2, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    const/4 v4, 0x0
 
     .line 27
-    .line 28
-    .line 29
-    :cond_0
-    const p2, 0x7f0b05dd
+    const/4 v6, 0x0
 
+    .line 28
+    invoke-static/range {v1 .. v6}, LM3/u;->F(LQe/e;Landroidx/lifecycle/d0;LV2/b;Ltg/a;Lwg/a;LPe/a;)Landroidx/lifecycle/Y;
+
+    .line 29
     .line 30
     .line 31
+    move-result-object v0
+
     .line 32
-    invoke-static {p1, p2}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    return-object v0
 
     .line 33
+    :pswitch_0
+    iget-object v0, p0, Lu9/e;->b:Lcom/remote/app/ui/activity/AiChatActivity;
+
     .line 34
     .line 35
-    move-result-object p3
+    invoke-virtual {v0}, Lc/k;->getViewModelStore()Landroidx/lifecycle/d0;
 
     .line 36
-    check-cast p3, Landroidx/appcompat/widget/AppCompatTextView;
-
     .line 37
     .line 38
-    if-eqz p3, :cond_1
+    move-result-object v2
 
     .line 39
-    .line 40
-    new-instance p2, LO8/I;
+    invoke-virtual {v0}, Lc/k;->getDefaultViewModelCreationExtras()LV2/b;
 
+    .line 40
     .line 41
     .line 42
-    check-cast p1, Landroidx/constraintlayout/widget/ConstraintLayout;
+    move-result-object v3
 
     .line 43
-    .line 44
-    invoke-direct {p2, p1}, LO8/I;-><init>(Landroidx/constraintlayout/widget/ConstraintLayout;)V
+    invoke-static {v0}, Landroidx/leanback/widget/f0;->t(Landroid/content/ComponentCallbacks;)Lwg/a;
 
+    .line 44
     .line 45
     .line 46
+    move-result-object v5
+
     .line 47
-    return-object p2
+    const-class v0, LX9/d;
 
     .line 48
-    :cond_1
-    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
-
     .line 49
+    invoke-static {v0}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
     .line 50
     .line 51
-    move-result-object p1
-
     .line 52
-    invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getResourceName(I)Ljava/lang/String;
+    move-result-object v1
 
     .line 53
+    const/4 v4, 0x0
+
     .line 54
+    const/4 v6, 0x0
+
     .line 55
-    move-result-object p1
+    invoke-static/range {v1 .. v6}, LM3/u;->F(LQe/e;Landroidx/lifecycle/d0;LV2/b;Ltg/a;Lwg/a;LPe/a;)Landroidx/lifecycle/Y;
 
     .line 56
-    new-instance p2, Ljava/lang/NullPointerException;
-
     .line 57
     .line 58
-    const-string p3, "Missing required view with ID: "
+    move-result-object v0
 
     .line 59
+    return-object v0
+
     .line 60
-    invoke-virtual {p3, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
+    nop
 
     .line 61
-    .line 62
-    .line 63
-    move-result-object p1
-
-    .line 64
-    invoke-direct {p2, p1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
-
-    .line 65
-    .line 66
-    .line 67
-    throw p2
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

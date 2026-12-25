@@ -6,7 +6,7 @@ import java.nio.channels.ReadableByteChannel;
 import java.nio.charset.Charset;
 import javax.annotation.Nullable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface BufferedSource extends Source, ReadableByteChannel {
     Buffer buffer();
@@ -31,11 +31,11 @@ public interface BufferedSource extends Source, ReadableByteChannel {
 
     boolean rangeEquals(long j, ByteString byteString) throws IOException;
 
-    boolean rangeEquals(long j, ByteString byteString, int i10, int i11) throws IOException;
+    boolean rangeEquals(long j, ByteString byteString, int i7, int i10) throws IOException;
 
     int read(byte[] bArr) throws IOException;
 
-    int read(byte[] bArr, int i10, int i11) throws IOException;
+    int read(byte[] bArr, int i7, int i10) throws IOException;
 
     long readAll(Sink sink) throws IOException;
 

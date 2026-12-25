@@ -1,6 +1,6 @@
 .class public final Lio/sentry/C1;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/H1;
@@ -77,7 +77,7 @@
 
 
 # virtual methods
-.method public final c()Lio/sentry/G1;
+.method public final b()Lio/sentry/G1;
     .locals 1
 
     .line 1
@@ -85,7 +85,7 @@
 
     .line 2
     .line 3
-    invoke-interface {v0}, Lio/sentry/H1;->c()Lio/sentry/G1;
+    invoke-interface {v0}, Lio/sentry/H1;->b()Lio/sentry/G1;
 
     .line 4
     .line 5

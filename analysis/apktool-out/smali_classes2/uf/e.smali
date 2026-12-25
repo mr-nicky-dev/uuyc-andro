@@ -1,76 +1,67 @@
 .class public final Luf/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Luf/g;
+.implements Luf/q;
 
 
 # instance fields
 .field public final a:Ljava/lang/Object;
 
+.field public final b:Lt9/y2;
+
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/lang/Object;)V
+.method public constructor <init>(Ljava/lang/Object;Lt9/y2;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Luf/e;->a:Ljava/lang/Object;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, Luf/e;->a:Ljava/lang/Object;
+
     .line 5
     .line 6
+    iput-object p2, p0, Luf/e;->b:Lt9/y2;
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public a()Ljava/lang/String;
-    .locals 2
+.method public final test(Ljava/lang/Object;)Z
+    .locals 1
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-object v0, p0, Luf/e;->b:Lt9/y2;
 
     .line 2
     .line 3
-    const-string v1, "attempted to overwrite the existing value \'"
+    invoke-virtual {v0, p1}, Lt9/y2;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
     .line 6
+    move-result-object p1
+
     .line 7
+    iget-object v0, p0, Luf/e;->a:Ljava/lang/Object;
+
     .line 8
-    iget-object v1, p0, Luf/e;->a:Ljava/lang/Object;
-
     .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-static {p1, v0}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
+    .line 10
     .line 11
     .line 12
+    move-result p1
+
     .line 13
-    const/16 v1, 0x27
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v0
-
-    .line 22
-    return-object v0
+    return p1
 .end method

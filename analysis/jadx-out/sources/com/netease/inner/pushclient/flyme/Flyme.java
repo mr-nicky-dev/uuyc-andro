@@ -2,11 +2,11 @@ package com.netease.inner.pushclient.flyme;
 
 import android.content.Context;
 import android.text.TextUtils;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.inner.pushclient.PushManager;
 import com.netease.push.utils.PushLog;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Flyme {
     private static final String TAG = "NGPush_Flyme";
@@ -41,7 +41,7 @@ public class Flyme {
         try {
             PushClient.class.getMethod("registerPush", Context.class, String.class, String.class).invoke(null, this.m_ctx, this.m_appid, this.m_appkey);
         } catch (Exception e5) {
-            c0.z(e5, new StringBuilder("Flyme_SDK_Client jars not found:"), TAG);
+            e.A(e5, new StringBuilder("Flyme_SDK_Client jars not found:"), TAG);
         }
     }
 }

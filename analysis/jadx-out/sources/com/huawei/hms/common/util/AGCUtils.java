@@ -14,10 +14,10 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.HashMap;
-import p167l7.b;
-import p194n7.c;
+import p166l7.b;
+import p196n7.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AGCUtils {
     private static String a(Context context, String str) {
@@ -92,15 +92,15 @@ public class AGCUtils {
             string = null;
         }
         try {
-            String str = c.f42257d;
+            String str = c.f42479d;
             if (str == null) {
                 str = "DEFAULT_INSTANCE";
             }
-            p139j7.c cVarB = c.b(str);
-            if (((c) cVarB).f42258a.getContext() != context) {
+            p138j7.c cVarB = c.b(str);
+            if (((c) cVarB).f42480a.getContext() != context) {
                 cVarB = c.a(new b(context, null, new HashMap(), new ArrayList()), false);
             }
-            string = ((c) cVarB).f42258a.getString("client/app_id");
+            string = ((c) cVarB).f42480a.getString("client/app_id");
         } catch (NullPointerException unused) {
             HMSLog.e("AGCUtils", "Get appId with AGConnectServicesConfig failed");
         }
@@ -121,15 +121,15 @@ public class AGCUtils {
         }
         String string = null;
         try {
-            String str = c.f42257d;
+            String str = c.f42479d;
             if (str == null) {
                 str = "DEFAULT_INSTANCE";
             }
-            p139j7.c cVarB = c.b(str);
-            if (((c) cVarB).f42258a.getContext() != context) {
+            p138j7.c cVarB = c.b(str);
+            if (((c) cVarB).f42480a.getContext() != context) {
                 cVarB = c.a(new b(context, null, new HashMap(), new ArrayList()), false);
             }
-            string = ((c) cVarB).f42258a.getString("client/cp_id");
+            string = ((c) cVarB).f42480a.getString("client/cp_id");
         } catch (NullPointerException unused) {
             HMSLog.e("AGCUtils", "Get cpid with AGConnectServicesConfig failed");
         }

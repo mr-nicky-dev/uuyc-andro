@@ -1,6 +1,6 @@
 .class public final Lk0/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lm0/l;
@@ -84,7 +84,7 @@
 
     .line 14
     .line 15
-    invoke-static {v1}, Lze/l;->v0(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {v1}, LBe/m;->E0(Ljava/util/List;)Ljava/lang/Object;
 
     .line 16
     .line 17
@@ -158,7 +158,7 @@
     move-result-object v1
 
     .line 21
-    invoke-static {v1}, LZ4/b;->n(Lk0/o;)I
+    invoke-static {v1}, Li1/c;->I(Lk0/o;)I
 
     .line 22
     .line 23

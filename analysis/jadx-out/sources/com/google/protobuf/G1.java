@@ -8,51 +8,51 @@ import java.util.List;
 import java.util.Map;
 import java.util.logging.Logger;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class G1 {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final G1 f24425d;
+    public static final G1 f23657d;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final C1528h3 f24426a;
+    public final C1320h3 f23658a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f24427b;
+    public boolean f23659b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f24428c;
+    public boolean f23660c;
 
     static {
-        G1 g10 = new G1(new C1528h3(0));
+        G1 g10 = new G1(new C1320h3(0));
         g10.n();
-        f24425d = g10;
+        f23657d = g10;
     }
 
     public G1() {
-        this.f24426a = new C1528h3(16);
+        this.f23658a = new C1320h3(16);
     }
 
-    public static C1528h3 a(C1528h3 c1528h3, boolean z) {
-        C1528h3 c1528h4 = new C1528h3(16);
-        for (int i10 = 0; i10 < c1528h3.f24835b.size(); i10++) {
-            b(c1528h4, c1528h3.c(i10), z);
+    public static C1320h3 a(C1320h3 c1320h3, boolean z) {
+        C1320h3 c1320h4 = new C1320h3(16);
+        for (int i7 = 0; i7 < c1320h3.f24068b.size(); i7++) {
+            b(c1320h4, c1320h3.c(i7), z);
         }
-        Iterator it = c1528h3.d().iterator();
+        Iterator it = c1320h3.d().iterator();
         while (it.hasNext()) {
-            b(c1528h4, (Map.Entry) it.next(), z);
+            b(c1320h4, (Map.Entry) it.next(), z);
         }
-        return c1528h4;
+        return c1320h4;
     }
 
-    public static void b(C1528h3 c1528h3, Map.Entry entry, boolean z) {
+    public static void b(C1320h3 c1320h3, Map.Entry entry, boolean z) {
         F1 f10 = (F1) entry.getKey();
         Object value = entry.getValue();
         if (z && (value instanceof List)) {
-            c1528h3.put(f10, new ArrayList((List) value));
+            c1320h3.put(f10, new ArrayList((List) value));
         } else {
-            c1528h3.put(f10, value);
+            c1320h3.put(f10, value);
         }
     }
 
@@ -72,76 +72,76 @@ public final class G1 {
         switch (s10.ordinal()) {
             case 0:
                 ((Double) obj).getClass();
-                Logger logger = AbstractC1596w.f25112c;
+                Logger logger = AbstractC1388w.f24345c;
                 return 8;
             case 1:
                 ((Float) obj).getClass();
-                Logger logger2 = AbstractC1596w.f25112c;
+                Logger logger2 = AbstractC1388w.f24345c;
                 return 4;
             case 2:
-                return AbstractC1596w.H(((Long) obj).longValue());
+                return AbstractC1388w.H(((Long) obj).longValue());
             case 3:
-                return AbstractC1596w.H(((Long) obj).longValue());
+                return AbstractC1388w.H(((Long) obj).longValue());
             case 4:
-                return AbstractC1596w.z(((Integer) obj).intValue());
+                return AbstractC1388w.z(((Integer) obj).intValue());
             case 5:
                 ((Long) obj).getClass();
-                Logger logger3 = AbstractC1596w.f25112c;
+                Logger logger3 = AbstractC1388w.f24345c;
                 return 8;
             case 6:
                 ((Integer) obj).getClass();
-                Logger logger4 = AbstractC1596w.f25112c;
+                Logger logger4 = AbstractC1388w.f24345c;
                 return 4;
             case 7:
                 ((Boolean) obj).getClass();
-                Logger logger5 = AbstractC1596w.f25112c;
+                Logger logger5 = AbstractC1388w.f24345c;
                 return 1;
             case 8:
-                if (!(obj instanceof AbstractC1559o)) {
-                    return AbstractC1596w.C((String) obj);
+                if (!(obj instanceof AbstractC1351o)) {
+                    return AbstractC1388w.C((String) obj);
                 }
-                Logger logger6 = AbstractC1596w.f25112c;
-                size = ((AbstractC1559o) obj).size();
-                iF = AbstractC1596w.F(size);
+                Logger logger6 = AbstractC1388w.f24345c;
+                size = ((AbstractC1351o) obj).size();
+                iF = AbstractC1388w.F(size);
                 break;
                 break;
             case 9:
-                Logger logger7 = AbstractC1596w.f25112c;
+                Logger logger7 = AbstractC1388w.f24345c;
                 return ((O2) obj).getSerializedSize();
             case 10:
-                Logger logger8 = AbstractC1596w.f25112c;
+                Logger logger8 = AbstractC1388w.f24345c;
                 size = ((O2) obj).getSerializedSize();
-                iF = AbstractC1596w.F(size);
+                iF = AbstractC1388w.F(size);
                 break;
             case 11:
-                if (!(obj instanceof AbstractC1559o)) {
-                    Logger logger9 = AbstractC1596w.f25112c;
+                if (!(obj instanceof AbstractC1351o)) {
+                    Logger logger9 = AbstractC1388w.f24345c;
                     size = ((byte[]) obj).length;
-                    iF = AbstractC1596w.F(size);
+                    iF = AbstractC1388w.F(size);
                 } else {
-                    Logger logger10 = AbstractC1596w.f25112c;
-                    size = ((AbstractC1559o) obj).size();
-                    iF = AbstractC1596w.F(size);
+                    Logger logger10 = AbstractC1388w.f24345c;
+                    size = ((AbstractC1351o) obj).size();
+                    iF = AbstractC1388w.F(size);
                 }
                 break;
             case 12:
-                return AbstractC1596w.F(((Integer) obj).intValue());
+                return AbstractC1388w.F(((Integer) obj).intValue());
             case 13:
-                return obj instanceof InterfaceC1512e2 ? AbstractC1596w.z(((InterfaceC1512e2) obj).a()) : AbstractC1596w.z(((Integer) obj).intValue());
+                return obj instanceof InterfaceC1304e2 ? AbstractC1388w.z(((InterfaceC1304e2) obj).a()) : AbstractC1388w.z(((Integer) obj).intValue());
             case 14:
                 ((Integer) obj).getClass();
-                Logger logger11 = AbstractC1596w.f25112c;
+                Logger logger11 = AbstractC1388w.f24345c;
                 return 4;
             case 15:
                 ((Long) obj).getClass();
-                Logger logger12 = AbstractC1596w.f25112c;
+                Logger logger12 = AbstractC1388w.f24345c;
                 return 8;
             case 16:
                 int iIntValue = ((Integer) obj).intValue();
-                return AbstractC1596w.F((iIntValue >> 31) ^ (iIntValue << 1));
+                return AbstractC1388w.F((iIntValue >> 31) ^ (iIntValue << 1));
             case 17:
                 long jLongValue = ((Long) obj).longValue();
-                return AbstractC1596w.H((jLongValue >> 63) ^ (jLongValue << 1));
+                return AbstractC1388w.H((jLongValue >> 63) ^ (jLongValue << 1));
             default:
                 throw new RuntimeException("There is no way to get here, but the compiler thinks otherwise.");
         }
@@ -151,15 +151,15 @@ public final class G1 {
     public static int e(F1 f10, Object obj) {
         int iD;
         int iD2;
-        C1536j1 c1536j1 = (C1536j1) f10;
-        S3 s3I = c1536j1.i();
-        int i10 = c1536j1.f24869b.f24781c;
-        if (c1536j1.o()) {
+        C1328j1 c1328j1 = (C1328j1) f10;
+        S3 s3I = c1328j1.i();
+        int i7 = c1328j1.f24102b.f24014c;
+        if (c1328j1.o()) {
             int iD3 = 0;
-            if (!c1536j1.n()) {
+            if (!c1328j1.n()) {
                 for (Object obj2 : (List) obj) {
-                    int iD4 = AbstractC1596w.D(i10);
-                    if (s3I == S3.f24570c) {
+                    int iD4 = AbstractC1388w.D(i7);
+                    if (s3I == S3.f23802c) {
                         iD4 *= 2;
                     }
                     iD3 += d(s3I, obj2) + iD4;
@@ -170,11 +170,11 @@ public final class G1 {
             while (it.hasNext()) {
                 iD3 += d(s3I, it.next());
             }
-            iD = AbstractC1596w.D(i10) + iD3;
-            iD2 = AbstractC1596w.F(iD3);
+            iD = AbstractC1388w.D(i7) + iD3;
+            iD2 = AbstractC1388w.F(iD3);
         } else {
-            iD = AbstractC1596w.D(i10);
-            if (s3I == S3.f24570c) {
+            iD = AbstractC1388w.D(i7);
+            if (s3I == S3.f23802c) {
                 iD *= 2;
             }
             iD2 = d(s3I, obj);
@@ -183,22 +183,22 @@ public final class G1 {
     }
 
     public static int h(Map.Entry entry) {
-        int iD = AbstractC1596w.D(1);
+        int iD = AbstractC1388w.D(1);
         F1 f10 = (F1) entry.getKey();
         Object value = entry.getValue();
-        C1536j1 c1536j1 = (C1536j1) f10;
-        if (c1536j1.i().f24573a != T3.MESSAGE || c1536j1.o() || c1536j1.n()) {
+        C1328j1 c1328j1 = (C1328j1) f10;
+        if (c1328j1.i().f23805a != T3.MESSAGE || c1328j1.o() || c1328j1.n()) {
             return e(f10, value);
         }
-        return AbstractC1596w.B(3, (O2) value) + AbstractC1596w.E(2, ((C1536j1) ((F1) entry.getKey())).f24869b.f24781c) + (iD * 2);
+        return AbstractC1388w.B(3, (O2) value) + AbstractC1388w.E(2, ((C1328j1) ((F1) entry.getKey())).f24102b.f24014c) + (iD * 2);
     }
 
     public static boolean l(Map.Entry entry) {
-        C1536j1 c1536j1 = (C1536j1) ((F1) entry.getKey());
-        if (c1536j1.i().f24573a != T3.MESSAGE) {
+        C1328j1 c1328j1 = (C1328j1) ((F1) entry.getKey());
+        if (c1328j1.i().f23805a != T3.MESSAGE) {
             return true;
         }
-        if (!c1536j1.o()) {
+        if (!c1328j1.o()) {
             Object value = entry.getValue();
             if (value instanceof P2) {
                 return ((P2) value).isInitialized();
@@ -217,9 +217,9 @@ public final class G1 {
     }
 
     public static boolean m(S3 s10, Object obj) {
-        Charset charset = AbstractC1542k2.f24888a;
+        Charset charset = AbstractC1334k2.f24121a;
         obj.getClass();
-        switch (s10.f24573a.ordinal()) {
+        switch (s10.f23805a.ordinal()) {
             case 0:
                 return obj instanceof Integer;
             case 1:
@@ -233,170 +233,170 @@ public final class G1 {
             case 5:
                 return obj instanceof String;
             case 6:
-                return (obj instanceof AbstractC1559o) || (obj instanceof byte[]);
+                return (obj instanceof AbstractC1351o) || (obj instanceof byte[]);
             case 7:
-                return (obj instanceof Integer) || (obj instanceof InterfaceC1512e2);
+                return (obj instanceof Integer) || (obj instanceof InterfaceC1304e2);
             case 8:
-                return (obj instanceof O2) || (obj instanceof AbstractC1572q2);
+                return (obj instanceof O2) || (obj instanceof AbstractC1364q2);
             default:
                 return false;
         }
     }
 
     public static void p(F1 f10, Object obj) {
-        C1536j1 c1536j1 = (C1536j1) f10;
-        if (!m(c1536j1.i(), obj)) {
-            throw new IllegalArgumentException(String.format("Wrong object type used with protocol message reflection.\nField number: %d, field java type: %s, value type: %s\n", Integer.valueOf(c1536j1.f24869b.f24781c), c1536j1.i().f24573a, obj.getClass().getName()));
+        C1328j1 c1328j1 = (C1328j1) f10;
+        if (!m(c1328j1.i(), obj)) {
+            throw new IllegalArgumentException(String.format("Wrong object type used with protocol message reflection.\nField number: %d, field java type: %s, value type: %s\n", Integer.valueOf(c1328j1.f24102b.f24014c), c1328j1.i().f23805a, obj.getClass().getName()));
         }
     }
 
-    public static void q(AbstractC1596w abstractC1596w, S3 s10, int i10, Object obj) {
-        if (s10 == S3.f24570c) {
-            abstractC1596w.S(i10, (O2) obj);
+    public static void q(AbstractC1388w abstractC1388w, S3 s10, int i7, Object obj) {
+        if (s10 == S3.f23802c) {
+            abstractC1388w.S(i7, (O2) obj);
         } else {
-            abstractC1596w.b0(i10, s10.f24574b);
-            r(abstractC1596w, s10, obj);
+            abstractC1388w.b0(i7, s10.f23806b);
+            r(abstractC1388w, s10, obj);
         }
     }
 
-    public static void r(AbstractC1596w abstractC1596w, S3 s10, Object obj) {
+    public static void r(AbstractC1388w abstractC1388w, S3 s10, Object obj) {
         switch (s10.ordinal()) {
             case 0:
                 double dDoubleValue = ((Double) obj).doubleValue();
-                abstractC1596w.getClass();
-                abstractC1596w.R(Double.doubleToRawLongBits(dDoubleValue));
+                abstractC1388w.getClass();
+                abstractC1388w.R(Double.doubleToRawLongBits(dDoubleValue));
                 break;
             case 1:
                 float fFloatValue = ((Float) obj).floatValue();
-                abstractC1596w.getClass();
-                abstractC1596w.P(Float.floatToRawIntBits(fFloatValue));
+                abstractC1388w.getClass();
+                abstractC1388w.P(Float.floatToRawIntBits(fFloatValue));
                 break;
             case 2:
-                abstractC1596w.e0(((Long) obj).longValue());
+                abstractC1388w.e0(((Long) obj).longValue());
                 break;
             case 3:
-                abstractC1596w.e0(((Long) obj).longValue());
+                abstractC1388w.e0(((Long) obj).longValue());
                 break;
             case 4:
-                abstractC1596w.U(((Integer) obj).intValue());
+                abstractC1388w.U(((Integer) obj).intValue());
                 break;
             case 5:
-                abstractC1596w.R(((Long) obj).longValue());
+                abstractC1388w.R(((Long) obj).longValue());
                 break;
             case 6:
-                abstractC1596w.P(((Integer) obj).intValue());
+                abstractC1388w.P(((Integer) obj).intValue());
                 break;
             case 7:
-                abstractC1596w.J(((Boolean) obj).booleanValue() ? (byte) 1 : (byte) 0);
+                abstractC1388w.J(((Boolean) obj).booleanValue() ? (byte) 1 : (byte) 0);
                 break;
             case 8:
-                if (!(obj instanceof AbstractC1559o)) {
-                    abstractC1596w.a0((String) obj);
+                if (!(obj instanceof AbstractC1351o)) {
+                    abstractC1388w.a0((String) obj);
                 } else {
-                    abstractC1596w.N((AbstractC1559o) obj);
+                    abstractC1388w.N((AbstractC1351o) obj);
                 }
                 break;
             case 9:
-                abstractC1596w.getClass();
-                ((O2) obj).writeTo(abstractC1596w);
+                abstractC1388w.getClass();
+                ((O2) obj).writeTo(abstractC1388w);
                 break;
             case 10:
-                abstractC1596w.W((O2) obj);
+                abstractC1388w.W((O2) obj);
                 break;
             case 11:
-                if (!(obj instanceof AbstractC1559o)) {
+                if (!(obj instanceof AbstractC1351o)) {
                     byte[] bArr = (byte[]) obj;
-                    abstractC1596w.getClass();
-                    abstractC1596w.L(bArr.length, bArr);
+                    abstractC1388w.getClass();
+                    abstractC1388w.L(bArr.length, bArr);
                 } else {
-                    abstractC1596w.N((AbstractC1559o) obj);
+                    abstractC1388w.N((AbstractC1351o) obj);
                 }
                 break;
             case 12:
-                abstractC1596w.c0(((Integer) obj).intValue());
+                abstractC1388w.c0(((Integer) obj).intValue());
                 break;
             case 13:
-                if (!(obj instanceof InterfaceC1512e2)) {
-                    abstractC1596w.U(((Integer) obj).intValue());
+                if (!(obj instanceof InterfaceC1304e2)) {
+                    abstractC1388w.U(((Integer) obj).intValue());
                 } else {
-                    abstractC1596w.U(((InterfaceC1512e2) obj).a());
+                    abstractC1388w.U(((InterfaceC1304e2) obj).a());
                 }
                 break;
             case 14:
-                abstractC1596w.P(((Integer) obj).intValue());
+                abstractC1388w.P(((Integer) obj).intValue());
                 break;
             case 15:
-                abstractC1596w.R(((Long) obj).longValue());
+                abstractC1388w.R(((Long) obj).longValue());
                 break;
             case 16:
                 int iIntValue = ((Integer) obj).intValue();
-                Logger logger = AbstractC1596w.f25112c;
-                abstractC1596w.c0((iIntValue >> 31) ^ (iIntValue << 1));
+                Logger logger = AbstractC1388w.f24345c;
+                abstractC1388w.c0((iIntValue >> 31) ^ (iIntValue << 1));
                 break;
             case 17:
                 long jLongValue = ((Long) obj).longValue();
-                Logger logger2 = AbstractC1596w.f25112c;
-                abstractC1596w.e0((jLongValue >> 63) ^ (jLongValue << 1));
+                Logger logger2 = AbstractC1388w.f24345c;
+                abstractC1388w.e0((jLongValue >> 63) ^ (jLongValue << 1));
                 break;
         }
     }
 
-    public static void s(F1 f10, Object obj, AbstractC1596w abstractC1596w) {
-        C1536j1 c1536j1 = (C1536j1) f10;
-        S3 s3I = c1536j1.i();
-        int i10 = c1536j1.f24869b.f24781c;
-        if (!c1536j1.o()) {
-            q(abstractC1596w, s3I, i10, obj);
+    public static void s(F1 f10, Object obj, AbstractC1388w abstractC1388w) {
+        C1328j1 c1328j1 = (C1328j1) f10;
+        S3 s3I = c1328j1.i();
+        int i7 = c1328j1.f24102b.f24014c;
+        if (!c1328j1.o()) {
+            q(abstractC1388w, s3I, i7, obj);
             return;
         }
         List list = (List) obj;
-        if (!c1536j1.n()) {
+        if (!c1328j1.n()) {
             Iterator it = list.iterator();
             while (it.hasNext()) {
-                q(abstractC1596w, s3I, i10, it.next());
+                q(abstractC1388w, s3I, i7, it.next());
             }
             return;
         }
-        abstractC1596w.b0(i10, 2);
+        abstractC1388w.b0(i7, 2);
         Iterator it2 = list.iterator();
         int iD = 0;
         while (it2.hasNext()) {
             iD += d(s3I, it2.next());
         }
-        abstractC1596w.c0(iD);
+        abstractC1388w.c0(iD);
         Iterator it3 = list.iterator();
         while (it3.hasNext()) {
-            r(abstractC1596w, s3I, it3.next());
+            r(abstractC1388w, s3I, it3.next());
         }
     }
 
-    public static void t(Map.Entry entry, AbstractC1596w abstractC1596w) {
+    public static void t(Map.Entry entry, AbstractC1388w abstractC1388w) {
         F1 f10 = (F1) entry.getKey();
-        C1536j1 c1536j1 = (C1536j1) f10;
-        if (c1536j1.i().f24573a != T3.MESSAGE || c1536j1.o() || c1536j1.n()) {
-            s(f10, entry.getValue(), abstractC1596w);
+        C1328j1 c1328j1 = (C1328j1) f10;
+        if (c1328j1.i().f23805a != T3.MESSAGE || c1328j1.o() || c1328j1.n()) {
+            s(f10, entry.getValue(), abstractC1388w);
         } else {
-            abstractC1596w.X(((C1536j1) ((F1) entry.getKey())).f24869b.f24781c, (O2) entry.getValue());
+            abstractC1388w.X(((C1328j1) ((F1) entry.getKey())).f24102b.f24014c, (O2) entry.getValue());
         }
     }
 
     public final Object clone() {
-        C1528h3 c1528h3;
+        C1320h3 c1320h3;
         G1 g10 = new G1();
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
-            c1528h3 = this.f24426a;
-            if (i10 >= c1528h3.f24835b.size()) {
+            c1320h3 = this.f23658a;
+            if (i7 >= c1320h3.f24068b.size()) {
                 break;
             }
-            Map.Entry entryC = c1528h3.c(i10);
+            Map.Entry entryC = c1320h3.c(i7);
             g10.o((F1) entryC.getKey(), entryC.getValue());
-            i10++;
+            i7++;
         }
-        for (Map.Entry entry : c1528h3.d()) {
+        for (Map.Entry entry : c1320h3.d()) {
             g10.o((F1) entry.getKey(), entry.getValue());
         }
-        g10.f24428c = this.f24428c;
+        g10.f23660c = this.f23660c;
         return g10;
     }
 
@@ -405,65 +405,65 @@ public final class G1 {
             return true;
         }
         if (obj instanceof G1) {
-            return this.f24426a.equals(((G1) obj).f24426a);
+            return this.f23658a.equals(((G1) obj).f23658a);
         }
         return false;
     }
 
     public final Map f() {
-        boolean z = this.f24428c;
-        C1528h3 c1528h3 = this.f24426a;
+        boolean z = this.f23660c;
+        C1320h3 c1320h3 = this.f23658a;
         if (!z) {
-            return c1528h3.f24837d ? c1528h3 : Collections.unmodifiableMap(c1528h3);
+            return c1320h3.f24070d ? c1320h3 : Collections.unmodifiableMap(c1320h3);
         }
-        C1528h3 c1528h3A = a(c1528h3, false);
-        if (c1528h3.f24837d) {
-            c1528h3A.f();
+        C1320h3 c1320h3A = a(c1320h3, false);
+        if (c1320h3.f24070d) {
+            c1320h3A.f();
         }
-        return c1528h3A;
+        return c1320h3A;
     }
 
     public final Object g(F1 f10) {
-        Object obj = this.f24426a.get(f10);
-        return obj instanceof AbstractC1572q2 ? ((AbstractC1572q2) obj).a() : obj;
+        Object obj = this.f23658a.get(f10);
+        return obj instanceof AbstractC1364q2 ? ((AbstractC1364q2) obj).a() : obj;
     }
 
     public final int hashCode() {
-        return this.f24426a.hashCode();
+        return this.f23658a.hashCode();
     }
 
     public final int i() {
-        C1528h3 c1528h3;
-        int i10 = 0;
+        C1320h3 c1320h3;
+        int i7 = 0;
         int iE = 0;
         while (true) {
-            c1528h3 = this.f24426a;
-            if (i10 >= c1528h3.f24835b.size()) {
+            c1320h3 = this.f23658a;
+            if (i7 >= c1320h3.f24068b.size()) {
                 break;
             }
-            Map.Entry entryC = c1528h3.c(i10);
+            Map.Entry entryC = c1320h3.c(i7);
             iE += e((F1) entryC.getKey(), entryC.getValue());
-            i10++;
+            i7++;
         }
-        for (Map.Entry entry : c1528h3.d()) {
+        for (Map.Entry entry : c1320h3.d()) {
             iE += e((F1) entry.getKey(), entry.getValue());
         }
         return iE;
     }
 
-    public final boolean j(C1536j1 c1536j1) {
-        if (c1536j1.o()) {
+    public final boolean j(C1328j1 c1328j1) {
+        if (c1328j1.o()) {
             throw new IllegalArgumentException("hasField() can only be called on non-repeated fields.");
         }
-        return this.f24426a.get(c1536j1) != null;
+        return this.f23658a.get(c1328j1) != null;
     }
 
     public final boolean k() {
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
-            C1528h3 c1528h3 = this.f24426a;
-            if (i10 >= c1528h3.f24835b.size()) {
-                Iterator it = c1528h3.d().iterator();
+            C1320h3 c1320h3 = this.f23658a;
+            if (i7 >= c1320h3.f24068b.size()) {
+                Iterator it = c1320h3.d().iterator();
                 while (it.hasNext()) {
                     if (!l((Map.Entry) it.next())) {
                         return false;
@@ -471,35 +471,35 @@ public final class G1 {
                 }
                 return true;
             }
-            if (!l(c1528h3.c(i10))) {
+            if (!l(c1320h3.c(i7))) {
                 return false;
             }
-            i10++;
+            i7++;
         }
     }
 
     public final void n() {
-        if (this.f24427b) {
+        if (this.f23659b) {
             return;
         }
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
-            C1528h3 c1528h3 = this.f24426a;
-            if (i10 >= c1528h3.f24835b.size()) {
-                c1528h3.f();
-                this.f24427b = true;
+            C1320h3 c1320h3 = this.f23658a;
+            if (i7 >= c1320h3.f24068b.size()) {
+                c1320h3.f();
+                this.f23659b = true;
                 return;
             } else {
-                c1528h3.c(i10).getValue();
-                i10++;
+                c1320h3.c(i7).getValue();
+                i7++;
             }
         }
     }
 
     public final void o(F1 f10, Object obj) {
-        C1536j1 c1536j1 = (C1536j1) f10;
-        if (!c1536j1.o()) {
-            p(c1536j1, obj);
+        C1328j1 c1328j1 = (C1328j1) f10;
+        if (!c1328j1.o()) {
+            p(c1328j1, obj);
         } else {
             if (!(obj instanceof List)) {
                 throw new IllegalArgumentException("Wrong object type used with protocol message reflection.");
@@ -508,15 +508,15 @@ public final class G1 {
             arrayList.addAll((List) obj);
             Iterator it = arrayList.iterator();
             while (it.hasNext()) {
-                p(c1536j1, it.next());
+                p(c1328j1, it.next());
             }
             obj = arrayList;
         }
-        this.f24426a.put(c1536j1, obj);
+        this.f23658a.put(c1328j1, obj);
     }
 
-    public G1(C1528h3 c1528h3) {
-        this.f24426a = c1528h3;
+    public G1(C1320h3 c1320h3) {
+        this.f23658a = c1320h3;
         n();
     }
 }

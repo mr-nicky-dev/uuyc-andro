@@ -1,13 +1,13 @@
 .class public final Lw0/m;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LR1/x;
+.implements LR1/v;
 
 
 # instance fields
-.field public final a:Lm8/b;
+.field public final a:Lbg/i;
 
 .field public b:LN1/l;
 
@@ -19,7 +19,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lm8/b;)V
+.method public constructor <init>(Lbg/i;)V
     .locals 0
 
     .line 1
@@ -28,7 +28,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lw0/m;->a:Lm8/b;
+    iput-object p1, p0, Lw0/m;->a:Lbg/i;
 
     .line 5
     .line 6
@@ -37,7 +37,7 @@
 
 
 # virtual methods
-.method public final b(LN1/k;JLN1/m;J)J
+.method public final a(LN1/k;JLN1/m;J)J
     .locals 7
 
     .line 1
@@ -129,7 +129,7 @@
 
     .line 40
     :cond_2
-    iget-object v0, p0, Lw0/m;->a:Lm8/b;
+    iget-object v0, p0, Lw0/m;->a:Lbg/i;
 
     .line 41
     .line 42
@@ -145,7 +145,7 @@
     move-wide v5, p5
 
     .line 46
-    invoke-virtual/range {v0 .. v6}, Lm8/b;->b(LN1/k;JLN1/m;J)J
+    invoke-virtual/range {v0 .. v6}, Lbg/i;->a(LN1/k;JLN1/m;J)J
 
     .line 47
     .line 48

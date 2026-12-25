@@ -5,14 +5,14 @@ import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import com.netease.uuremote.R;
 import java.util.List;
-import p280t9.RunnableC2573u;
+import p287u.F;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ProtectionLayout extends FrameLayout {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final Object f18819a = new Object();
+    public static final Object f19359a = new Object();
 
     private a getOrInstallSystemBarStateMonitor() {
         ViewGroup viewGroup = (ViewGroup) getRootView();
@@ -26,12 +26,12 @@ public class ProtectionLayout extends FrameLayout {
     }
 
     @Override // android.view.ViewGroup
-    public final void addView(View view, int i10, ViewGroup.LayoutParams layoutParams) {
+    public final void addView(View view, int i7, ViewGroup.LayoutParams layoutParams) {
         int childCount;
-        if (view != null && view.getTag() != f18819a && (i10 > (childCount = getChildCount()) || i10 < 0)) {
-            i10 = childCount;
+        if (view != null && view.getTag() != f19359a && (i7 > (childCount = getChildCount()) || i7 < 0)) {
+            i7 = childCount;
         }
-        super.addView(view, i10, layoutParams);
+        super.addView(view, i7, layoutParams);
     }
 
     @Override // android.view.ViewGroup, android.view.View
@@ -47,8 +47,8 @@ public class ProtectionLayout extends FrameLayout {
         Object tag = viewGroup.getTag(R.id.tag_system_bar_state_monitor);
         if (tag instanceof a) {
             a aVar = (a) tag;
-            if (aVar.f18823b.isEmpty()) {
-                aVar.f18822a.post(new RunnableC2573u(7, aVar));
+            if (aVar.f19363b.isEmpty()) {
+                aVar.f19362a.post(new F(7, aVar));
                 viewGroup.setTag(R.id.tag_system_bar_state_monitor, null);
             }
         }

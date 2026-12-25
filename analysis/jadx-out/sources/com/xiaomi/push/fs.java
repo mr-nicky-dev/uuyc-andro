@@ -3,7 +3,7 @@ package com.xiaomi.push;
 import com.huawei.hms.support.api.entity.core.JosStatusCodes;
 import com.netease.ntunisdk.modules.base.Constant;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum fs {
     TCP_CONN_FAIL(1),
@@ -68,22 +68,22 @@ public enum fs {
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final int f358a;
 
-    fs(int i10) {
-        this.f358a = i10;
+    fs(int i7) {
+        this.f358a = i7;
     }
 
     public int a() {
         return this.f358a;
     }
 
-    public static fs a(int i10) {
-        if (i10 == 30501) {
+    public static fs a(int i7) {
+        if (i7 == 30501) {
             return BIND_TIMEOUT;
         }
-        if (i10 == 30502) {
+        if (i7 == 30502) {
             return BIND_INVALID_SIG;
         }
-        switch (i10) {
+        switch (i7) {
             case 1:
                 return TCP_CONN_FAIL;
             case 2:
@@ -101,7 +101,7 @@ public enum fs {
             case 8:
                 return CHANNEL_ONLINE_RATE;
             default:
-                switch (i10) {
+                switch (i7) {
                     case JosStatusCodes.RTN_CODE_COMMON_ERROR /* 8000 */:
                         return CHANNEL_STATS_COUNTER;
                     case 10000:
@@ -141,7 +141,7 @@ public enum fs {
                     case 50001:
                         return CHANNEL_TIMER_DELAYED;
                     default:
-                        switch (i10) {
+                        switch (i7) {
                             case 10101:
                                 return GSLB_TCP_NOACCESS;
                             case 10102:
@@ -157,7 +157,7 @@ public enum fs {
                             case 10107:
                                 return GSLB_TCP_UKNOWNHOST;
                             default:
-                                switch (i10) {
+                                switch (i7) {
                                     case 20101:
                                         return CONN_TCP_NOACCESS;
                                     case 20102:
@@ -173,7 +173,7 @@ public enum fs {
                                     case 20107:
                                         return CONN_TCP_UKNOWNHOST;
                                     default:
-                                        switch (i10) {
+                                        switch (i7) {
                                             case 30101:
                                                 return BIND_TCP_READ_TIMEOUT_DEPRECTED;
                                             case 30102:
@@ -181,7 +181,7 @@ public enum fs {
                                             case 30103:
                                                 return BIND_TCP_BROKEN_PIPE_DEPRECTED;
                                             default:
-                                                switch (i10) {
+                                                switch (i7) {
                                                     case 30108:
                                                         return BIND_TCP_READ_TIMEOUT;
                                                     case 30109:
@@ -189,7 +189,7 @@ public enum fs {
                                                     case 30110:
                                                         return BIND_TCP_BROKEN_PIPE;
                                                     default:
-                                                        switch (i10) {
+                                                        switch (i7) {
                                                             case 40101:
                                                                 return CHANNEL_TCP_READTIMEOUT_DEPRECTED;
                                                             case 40102:
@@ -197,7 +197,7 @@ public enum fs {
                                                             case 40103:
                                                                 return CHANNEL_TCP_BROKEN_PIPE_DEPRECTED;
                                                             default:
-                                                                switch (i10) {
+                                                                switch (i7) {
                                                                     case 40108:
                                                                         return CHANNEL_TCP_READTIMEOUT;
                                                                     case 40109:

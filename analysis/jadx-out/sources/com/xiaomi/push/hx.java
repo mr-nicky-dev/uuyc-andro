@@ -11,30 +11,30 @@ import java.io.RandomAccessFile;
 import java.nio.channels.FileLock;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class hx {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static boolean f31547a = false;
+    private static boolean f30765a = false;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private Context f31548a;
+        private Context f30766a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private ia f487a;
 
         public a(Context context, ia iaVar) {
             this.f487a = iaVar;
-            this.f31548a = context;
+            this.f30766a = context;
         }
 
         @Override // java.lang.Runnable
         public void run() throws Throwable {
-            hx.c(this.f31548a, this.f487a);
+            hx.c(this.f30766a, this.f487a);
         }
     }
 
@@ -48,14 +48,14 @@ public class hx {
     public static void c(Context context, ia iaVar) throws Throwable {
         RandomAccessFile randomAccessFile;
         File file;
-        if (f31547a) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("TinyData extractTinyData is running");
+        if (f30765a) {
+            com.xiaomi.channel.commonutils.logger.b.m164a("TinyData extractTinyData is running");
             return;
         }
-        f31547a = true;
+        f30765a = true;
         File file2 = new File(context.getFilesDir(), "tiny_data.data");
         if (!file2.exists()) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("TinyData no ready file to get data.");
+            com.xiaomi.channel.commonutils.logger.b.m164a("TinyData no ready file to get data.");
             return;
         }
         a(context);
@@ -64,7 +64,7 @@ public class hx {
         try {
             try {
                 File file3 = new File(context.getFilesDir(), "tiny_data.lock");
-                x.m879a(file3);
+                x.m878a(file3);
                 randomAccessFile = new RandomAccessFile(file3, "rw");
                 try {
                     fileLockLock = randomAccessFile.getChannel().lock();
@@ -84,13 +84,13 @@ public class hx {
                     x.a(randomAccessFile);
                     file = new File(context.getFilesDir() + "/tdReadTemp/tiny_data.data");
                     if (!file.exists()) {
-                        com.xiaomi.channel.commonutils.logger.b.m165a("TinyData no ready file to get data.");
+                        com.xiaomi.channel.commonutils.logger.b.m164a("TinyData no ready file to get data.");
                         return;
                     }
                     a(context, iaVar, file, bArrA);
                     hw.a(false);
                     b(context);
-                    f31547a = false;
+                    f30765a = false;
                 }
             } catch (Throwable th) {
                 th = th;
@@ -119,13 +119,13 @@ public class hx {
         x.a(randomAccessFile);
         file = new File(context.getFilesDir() + "/tdReadTemp/tiny_data.data");
         if (!file.exists()) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("TinyData no ready file to get data.");
+            com.xiaomi.channel.commonutils.logger.b.m164a("TinyData no ready file to get data.");
             return;
         }
         a(context, iaVar, file, bArrA);
         hw.a(false);
         b(context);
-        f31547a = false;
+        f30765a = false;
     }
 
     private static void a(Context context, ia iaVar, File file, byte[] bArr) throws Throwable {
@@ -136,16 +136,16 @@ public class hx {
             try {
                 BufferedInputStream bufferedInputStream2 = new BufferedInputStream(new FileInputStream(file));
                 loop0: while (true) {
-                    int i10 = 0;
+                    int i7 = 0;
                     int length = 0;
                     while (true) {
                         try {
-                            int i11 = bufferedInputStream2.read(bArr2);
-                            if (i11 == -1) {
+                            int i10 = bufferedInputStream2.read(bArr2);
+                            if (i10 == -1) {
                                 break loop0;
                             }
-                            if (i11 != 4) {
-                                com.xiaomi.channel.commonutils.logger.b.d("TinyData read from cache file failed cause lengthBuffer error. size:" + i11);
+                            if (i10 != 4) {
+                                com.xiaomi.channel.commonutils.logger.b.d("TinyData read from cache file failed cause lengthBuffer error. size:" + i10);
                                 break loop0;
                             }
                             int iA = aa.a(bArr2);
@@ -154,9 +154,9 @@ public class hx {
                                 break loop0;
                             }
                             byte[] bArr3 = new byte[iA];
-                            int i12 = bufferedInputStream2.read(bArr3);
-                            if (i12 != iA) {
-                                com.xiaomi.channel.commonutils.logger.b.d("TinyData read from cache file failed cause buffer size not equal length. size:" + i12 + "__length:" + iA);
+                            int i11 = bufferedInputStream2.read(bArr3);
+                            if (i11 != iA) {
+                                com.xiaomi.channel.commonutils.logger.b.d("TinyData read from cache file failed cause buffer size not equal length. size:" + i11 + "__length:" + iA);
                                 break loop0;
                             }
                             byte[] bArrA = h.a(bArr, bArr3);
@@ -167,9 +167,9 @@ public class hx {
                                 jl.a(cif, bArrA);
                                 cif.a("item_size", String.valueOf(bArrA.length));
                                 arrayList.add(cif);
-                                i10++;
+                                i7++;
                                 length += bArrA.length;
-                                if (i10 >= 8 || length >= 30720) {
+                                if (i7 >= 8 || length >= 30720) {
                                     hy.a(context, iaVar, arrayList);
                                     arrayList.clear();
                                 }
@@ -190,7 +190,7 @@ public class hx {
                 }
                 hy.a(context, iaVar, arrayList);
                 if (file != null && file.exists() && !file.delete()) {
-                    com.xiaomi.channel.commonutils.logger.b.m165a("TinyData delete reading temp file failed");
+                    com.xiaomi.channel.commonutils.logger.b.m164a("TinyData delete reading temp file failed");
                 }
                 x.a((Closeable) bufferedInputStream2);
             } catch (Throwable th2) {

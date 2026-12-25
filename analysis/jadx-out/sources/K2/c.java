@@ -9,34 +9,34 @@ import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 import org.chromium.support_lib_boundary.WebViewProviderFactoryBoundaryInterface;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f8131a;
+    public final int f8635a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f8132b;
+    public final int f8636b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final long f8133c;
+    public final long f8637c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final byte[] f8134d;
+    public final byte[] f8638d;
 
-    public c(byte[] bArr, int i10, int i11) {
-        this(-1L, bArr, i10, i11);
+    public c(byte[] bArr, int i7, int i10) {
+        this(-1L, bArr, i7, i10);
     }
 
     public static c a(String str) {
-        byte[] bytes = str.concat(WebViewProviderFactoryBoundaryInterface.MULTI_COOKIE_VALUE_SEPARATOR).getBytes(g.f8154O);
+        byte[] bytes = str.concat(WebViewProviderFactoryBoundaryInterface.MULTI_COOKIE_VALUE_SEPARATOR).getBytes(g.f8658O);
         return new c(bytes, 2, bytes.length);
     }
 
     public static c b(long j, ByteOrder byteOrder) {
         long[] jArr = {j};
-        ByteBuffer byteBufferWrap = ByteBuffer.wrap(new byte[g.f8146F[4] * jArr.length]);
+        ByteBuffer byteBufferWrap = ByteBuffer.wrap(new byte[g.f8650F[4] * jArr.length]);
         byteBufferWrap.order(byteOrder);
         for (long j10 : jArr) {
             byteBufferWrap.putInt((int) j10);
@@ -45,21 +45,21 @@ public final class c {
     }
 
     public static c c(e[] eVarArr, ByteOrder byteOrder) {
-        ByteBuffer byteBufferWrap = ByteBuffer.wrap(new byte[g.f8146F[5] * eVarArr.length]);
+        ByteBuffer byteBufferWrap = ByteBuffer.wrap(new byte[g.f8650F[5] * eVarArr.length]);
         byteBufferWrap.order(byteOrder);
         for (e eVar : eVarArr) {
-            byteBufferWrap.putInt((int) eVar.f8139a);
-            byteBufferWrap.putInt((int) eVar.f8140b);
+            byteBufferWrap.putInt((int) eVar.f8643a);
+            byteBufferWrap.putInt((int) eVar.f8644b);
         }
         return new c(byteBufferWrap.array(), 5, eVarArr.length);
     }
 
-    public static c d(int i10, ByteOrder byteOrder) {
-        int[] iArr = {i10};
-        ByteBuffer byteBufferWrap = ByteBuffer.wrap(new byte[g.f8146F[3] * iArr.length]);
+    public static c d(int i7, ByteOrder byteOrder) {
+        int[] iArr = {i7};
+        ByteBuffer byteBufferWrap = ByteBuffer.wrap(new byte[g.f8650F[3] * iArr.length]);
         byteBufferWrap.order(byteOrder);
-        for (int i11 : iArr) {
-            byteBufferWrap.putShort((short) i11);
+        for (int i10 : iArr) {
+            byteBufferWrap.putShort((short) i10);
         }
         return new c(byteBufferWrap.array(), 3, iArr.length);
     }
@@ -101,7 +101,7 @@ public final class c {
             throw new NumberFormatException("There are more than one component");
         }
         e eVar = eVarArr[0];
-        return eVar.f8139a / eVar.f8140b;
+        return eVar.f8643a / eVar.f8644b;
     }
 
     public final int f(ByteOrder byteOrder) throws Throwable {
@@ -138,13 +138,13 @@ public final class c {
             return (String) objH;
         }
         StringBuilder sb2 = new StringBuilder();
-        int i10 = 0;
+        int i7 = 0;
         if (objH instanceof long[]) {
             long[] jArr = (long[]) objH;
-            while (i10 < jArr.length) {
-                sb2.append(jArr[i10]);
-                i10++;
-                if (i10 != jArr.length) {
+            while (i7 < jArr.length) {
+                sb2.append(jArr[i7]);
+                i7++;
+                if (i7 != jArr.length) {
                     sb2.append(",");
                 }
             }
@@ -152,10 +152,10 @@ public final class c {
         }
         if (objH instanceof int[]) {
             int[] iArr = (int[]) objH;
-            while (i10 < iArr.length) {
-                sb2.append(iArr[i10]);
-                i10++;
-                if (i10 != iArr.length) {
+            while (i7 < iArr.length) {
+                sb2.append(iArr[i7]);
+                i7++;
+                if (i7 != iArr.length) {
                     sb2.append(",");
                 }
             }
@@ -163,10 +163,10 @@ public final class c {
         }
         if (objH instanceof double[]) {
             double[] dArr = (double[]) objH;
-            while (i10 < dArr.length) {
-                sb2.append(dArr[i10]);
-                i10++;
-                if (i10 != dArr.length) {
+            while (i7 < dArr.length) {
+                sb2.append(dArr[i7]);
+                i7++;
+                if (i7 != dArr.length) {
                     sb2.append(",");
                 }
             }
@@ -176,12 +176,12 @@ public final class c {
             return null;
         }
         e[] eVarArr = (e[]) objH;
-        while (i10 < eVarArr.length) {
-            sb2.append(eVarArr[i10].f8139a);
+        while (i7 < eVarArr.length) {
+            sb2.append(eVarArr[i7].f8643a);
             sb2.append('/');
-            sb2.append(eVarArr[i10].f8140b);
-            i10++;
-            if (i10 != eVarArr.length) {
+            sb2.append(eVarArr[i7].f8644b);
+            i7++;
+            if (i7 != eVarArr.length) {
                 sb2.append(",");
             }
         }
@@ -207,17 +207,17 @@ public final class c {
         InputStream inputStream;
         ?? str;
         byte b4;
-        byte[] bArr = this.f8134d;
+        byte[] bArr = this.f8638d;
         InputStream inputStream2 = null;
         try {
             try {
                 bVar = new b(bArr);
                 try {
-                    bVar.f8128c = byteOrder;
-                    int i10 = this.f8131a;
+                    bVar.f8632c = byteOrder;
+                    int i7 = this.f8635a;
                     int length = 0;
-                    int i11 = this.f8132b;
-                    switch (i10) {
+                    int i10 = this.f8636b;
+                    switch (i7) {
                         case 1:
                         case 6:
                             if (bArr.length == 1 && (b4 = bArr[0]) >= 0 && b4 <= 1) {
@@ -230,24 +230,24 @@ public final class c {
                                     return str2;
                                 }
                             }
-                            str = new String(bArr, g.f8154O);
+                            str = new String(bArr, g.f8658O);
                             break;
                             break;
                         case 2:
                         case 7:
-                            if (i11 >= g.f8147G.length) {
-                                int i12 = 0;
+                            if (i10 >= g.f8651G.length) {
+                                int i11 = 0;
                                 while (true) {
-                                    byte[] bArr2 = g.f8147G;
-                                    if (i12 >= bArr2.length) {
+                                    byte[] bArr2 = g.f8651G;
+                                    if (i11 >= bArr2.length) {
                                         length = bArr2.length;
-                                    } else if (bArr[i12] == bArr2[i12]) {
-                                        i12++;
+                                    } else if (bArr[i11] == bArr2[i11]) {
+                                        i11++;
                                     }
                                 }
                             }
                             StringBuilder sb2 = new StringBuilder();
-                            while (length < i11) {
+                            while (length < i10) {
                                 byte b10 = bArr[length];
                                 if (b10 == 0) {
                                     str = sb2.toString();
@@ -264,57 +264,57 @@ public final class c {
                             str = sb2.toString();
                             break;
                         case 3:
-                            str = new int[i11];
-                            while (length < i11) {
+                            str = new int[i10];
+                            while (length < i10) {
                                 str[length] = bVar.readUnsignedShort();
                                 length++;
                             }
                             break;
                         case 4:
-                            str = new long[i11];
-                            while (length < i11) {
+                            str = new long[i10];
+                            while (length < i10) {
                                 str[length] = ((long) bVar.readInt()) & 4294967295L;
                                 length++;
                             }
                             break;
                         case 5:
-                            str = new e[i11];
-                            while (length < i11) {
+                            str = new e[i10];
+                            while (length < i10) {
                                 str[length] = new e(((long) bVar.readInt()) & 4294967295L, ((long) bVar.readInt()) & 4294967295L);
                                 length++;
                             }
                             break;
                         case 8:
-                            str = new int[i11];
-                            while (length < i11) {
+                            str = new int[i10];
+                            while (length < i10) {
                                 str[length] = bVar.readShort();
                                 length++;
                             }
                             break;
                         case 9:
-                            str = new int[i11];
-                            while (length < i11) {
+                            str = new int[i10];
+                            while (length < i10) {
                                 str[length] = bVar.readInt();
                                 length++;
                             }
                             break;
                         case 10:
-                            str = new e[i11];
-                            while (length < i11) {
+                            str = new e[i10];
+                            while (length < i10) {
                                 str[length] = new e(bVar.readInt(), bVar.readInt());
                                 length++;
                             }
                             break;
                         case 11:
-                            str = new double[i11];
-                            while (length < i11) {
+                            str = new double[i10];
+                            while (length < i10) {
                                 str[length] = bVar.readFloat();
                                 length++;
                             }
                             break;
                         case 12:
-                            str = new double[i11];
-                            while (length < i11) {
+                            str = new double[i10];
+                            while (length < i10) {
                                 str[length] = bVar.readDouble();
                                 length++;
                             }
@@ -373,15 +373,15 @@ public final class c {
 
     public final String toString() {
         StringBuilder sb2 = new StringBuilder("(");
-        sb2.append(g.f8145E[this.f8131a]);
+        sb2.append(g.f8649E[this.f8635a]);
         sb2.append(", data length:");
-        return AbstractC0055b.n(sb2, ")", this.f8134d.length);
+        return AbstractC0055b.n(sb2, ")", this.f8638d.length);
     }
 
-    public c(long j, byte[] bArr, int i10, int i11) {
-        this.f8131a = i10;
-        this.f8132b = i11;
-        this.f8133c = j;
-        this.f8134d = bArr;
+    public c(long j, byte[] bArr, int i7, int i10) {
+        this.f8635a = i7;
+        this.f8636b = i10;
+        this.f8637c = j;
+        this.f8638d = bArr;
     }
 }

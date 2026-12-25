@@ -1,6 +1,6 @@
 .class public Landroidx/leanback/app/VideoSupportFragment;
 .super Landroidx/leanback/app/PlaybackSupportFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -124,7 +124,7 @@
 
     .line 50
     .line 51
-    invoke-virtual {p0}, Landroidx/leanback/app/PlaybackSupportFragment;->r()V
+    invoke-virtual {p0}, Landroidx/leanback/app/PlaybackSupportFragment;->p()V
 
     .line 52
     .line 53

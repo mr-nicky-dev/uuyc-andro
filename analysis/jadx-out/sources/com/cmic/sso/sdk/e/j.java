@@ -6,23 +6,23 @@ import android.telephony.TelephonyManager;
 import android.text.TextUtils;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class j {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     @SuppressLint({"StaticFieldLeak"})
-    private static j f23407b;
+    private static j f22637b;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final Context f23408a;
+    private final Context f22638a;
 
     private j(Context context) {
-        this.f23408a = context;
+        this.f22638a = context;
     }
 
     public static void a(Context context) {
-        f23407b = new j(context);
+        f22637b = new j(context);
     }
 
     public String b() {
@@ -36,7 +36,7 @@ public class j {
     }
 
     public static j a() {
-        return f23407b;
+        return f22637b;
     }
 
     private String a(String str) {
@@ -72,7 +72,7 @@ public class j {
 
     public String a(boolean z) {
         TelephonyManager telephonyManager;
-        if (!z || (telephonyManager = (TelephonyManager) this.f23408a.getSystemService("phone")) == null) {
+        if (!z || (telephonyManager = (TelephonyManager) this.f22638a.getSystemService("phone")) == null) {
             return "";
         }
         String simOperator = telephonyManager.getSimOperator();
@@ -81,7 +81,7 @@ public class j {
     }
 
     public void a(com.cmic.sso.sdk.a aVar) {
-        TelephonyManager telephonyManager = (TelephonyManager) this.f23408a.getSystemService("phone");
+        TelephonyManager telephonyManager = (TelephonyManager) this.f22638a.getSystemService("phone");
         if (telephonyManager != null) {
             String networkOperator = telephonyManager.getNetworkOperator();
             c.b("SIMUtils", "NetworkOperator= " + networkOperator);

@@ -1,6 +1,6 @@
 .class public final LJ4/y;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LJ4/E;
@@ -9,7 +9,7 @@
 # static fields
 .field public static final a:LJ4/y;
 
-.field public static final b:Lt8/a;
+.field public static final b:Lio/sentry/internal/debugmeta/c;
 
 
 # direct methods
@@ -54,7 +54,7 @@
     move-result-object v0
 
     .line 20
-    invoke-static {v0}, Lt8/a;->A([Ljava/lang/String;)Lt8/a;
+    invoke-static {v0}, Lio/sentry/internal/debugmeta/c;->x([Ljava/lang/String;)Lio/sentry/internal/debugmeta/c;
 
     .line 21
     .line 22
@@ -62,7 +62,7 @@
     move-result-object v0
 
     .line 24
-    sput-object v0, LJ4/y;->b:Lt8/a;
+    sput-object v0, LJ4/y;->b:Lio/sentry/internal/debugmeta/c;
 
     .line 25
     .line 26
@@ -71,11 +71,11 @@
 
 
 # virtual methods
-.method public final b(LK4/c;F)Ljava/lang/Object;
+.method public final a(LK4/b;F)Ljava/lang/Object;
     .locals 12
 
     .line 1
-    invoke-virtual {p1}, LK4/c;->C()I
+    invoke-virtual {p1}, LK4/b;->L()I
 
     .line 2
     .line 3
@@ -90,13 +90,13 @@
 
     .line 7
     .line 8
-    invoke-virtual {p1}, LK4/c;->c()V
+    invoke-virtual {p1}, LK4/b;->c()V
 
     .line 9
     .line 10
     .line 11
     :cond_0
-    invoke-virtual {p1}, LK4/c;->e()V
+    invoke-virtual {p1}, LK4/b;->e()V
 
     .line 12
     .line 13
@@ -117,7 +117,7 @@
 
     .line 19
     :goto_0
-    invoke-virtual {p1}, LK4/c;->k()Z
+    invoke-virtual {p1}, LK4/b;->x()Z
 
     .line 20
     .line 21
@@ -132,11 +132,11 @@
 
     .line 25
     .line 26
-    sget-object v6, LJ4/y;->b:Lt8/a;
+    sget-object v6, LJ4/y;->b:Lio/sentry/internal/debugmeta/c;
 
     .line 27
     .line 28
-    invoke-virtual {p1, v6}, LK4/c;->H(Lt8/a;)I
+    invoke-virtual {p1, v6}, LK4/b;->Y(Lio/sentry/internal/debugmeta/c;)I
 
     .line 29
     .line 30
@@ -163,12 +163,12 @@
 
     .line 40
     .line 41
-    invoke-virtual {p1}, LK4/c;->L()V
+    invoke-virtual {p1}, LK4/b;->Z()V
 
     .line 42
     .line 43
     .line 44
-    invoke-virtual {p1}, LK4/c;->O()V
+    invoke-virtual {p1}, LK4/b;->a0()V
 
     .line 45
     .line 46
@@ -177,7 +177,7 @@
 
     .line 48
     :cond_1
-    invoke-static {p1, p2}, LJ4/o;->c(LK4/c;F)Ljava/util/ArrayList;
+    invoke-static {p1, p2}, LJ4/o;->c(LK4/b;F)Ljava/util/ArrayList;
 
     .line 49
     .line 50
@@ -189,7 +189,7 @@
 
     .line 53
     :cond_2
-    invoke-static {p1, p2}, LJ4/o;->c(LK4/c;F)Ljava/util/ArrayList;
+    invoke-static {p1, p2}, LJ4/o;->c(LK4/b;F)Ljava/util/ArrayList;
 
     .line 54
     .line 55
@@ -201,7 +201,7 @@
 
     .line 58
     :cond_3
-    invoke-static {p1, p2}, LJ4/o;->c(LK4/c;F)Ljava/util/ArrayList;
+    invoke-static {p1, p2}, LJ4/o;->c(LK4/b;F)Ljava/util/ArrayList;
 
     .line 59
     .line 60
@@ -213,7 +213,7 @@
 
     .line 63
     :cond_4
-    invoke-virtual {p1}, LK4/c;->v()Z
+    invoke-virtual {p1}, LK4/b;->y()Z
 
     .line 64
     .line 65
@@ -225,12 +225,12 @@
 
     .line 68
     :cond_5
-    invoke-virtual {p1}, LK4/c;->j()V
+    invoke-virtual {p1}, LK4/b;->j()V
 
     .line 69
     .line 70
     .line 71
-    invoke-virtual {p1}, LK4/c;->C()I
+    invoke-virtual {p1}, LK4/b;->L()I
 
     .line 72
     .line 73
@@ -242,7 +242,7 @@
 
     .line 76
     .line 77
-    invoke-virtual {p1}, LK4/c;->g()V
+    invoke-virtual {p1}, LK4/b;->g()V
 
     .line 78
     .line 79

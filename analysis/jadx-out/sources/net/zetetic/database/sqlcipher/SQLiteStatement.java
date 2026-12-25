@@ -2,30 +2,30 @@ package net.zetetic.database.sqlcipher;
 
 import android.database.sqlite.SQLiteDatabaseCorruptException;
 import android.util.EventLog;
-import p192n3.g;
+import p194n3.g;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class SQLiteStatement extends SQLiteProgram implements g {
-    @Override // p192n3.g
-    public final long i0() {
+    @Override // p194n3.g
+    public final long h0() {
         c();
         try {
             try {
-                SQLiteSession sQLiteSessionC = this.f42470b.C();
-                String str = this.f42471c;
-                Object[] objArr = this.f42475g;
-                SQLiteDatabase sQLiteDatabase = this.f42470b;
-                boolean z = this.f42472d;
+                SQLiteSession sQLiteSessionK = this.f42905b.K();
+                String str = this.f42906c;
+                Object[] objArr = this.f42910g;
+                SQLiteDatabase sQLiteDatabase = this.f42905b;
+                boolean z = this.f42907d;
                 sQLiteDatabase.getClass();
-                long jF = sQLiteSessionC.f(str, SQLiteDatabase.y(z), objArr);
+                long jF = sQLiteSessionK.f(str, SQLiteDatabase.J(z), objArr);
                 g();
                 return jF;
             } catch (SQLiteDatabaseCorruptException e5) {
-                SQLiteDatabase sQLiteDatabase2 = this.f42470b;
-                synchronized (sQLiteDatabase2.f42436e) {
-                    EventLog.writeEvent(75004, sQLiteDatabase2.f42438g.f42445b);
-                    sQLiteDatabase2.f42435d.a(sQLiteDatabase2);
+                SQLiteDatabase sQLiteDatabase2 = this.f42905b;
+                synchronized (sQLiteDatabase2.f42871e) {
+                    EventLog.writeEvent(75004, sQLiteDatabase2.f42873g.f42880b);
+                    sQLiteDatabase2.f42870d.a(sQLiteDatabase2);
                     throw e5;
                 }
             }
@@ -35,25 +35,25 @@ public final class SQLiteStatement extends SQLiteProgram implements g {
         }
     }
 
-    @Override // p192n3.g
+    @Override // p194n3.g
     public final int t() {
         c();
         try {
             try {
-                SQLiteSession sQLiteSessionC = this.f42470b.C();
-                String str = this.f42471c;
-                Object[] objArr = this.f42475g;
-                SQLiteDatabase sQLiteDatabase = this.f42470b;
-                boolean z = this.f42472d;
+                SQLiteSession sQLiteSessionK = this.f42905b.K();
+                String str = this.f42906c;
+                Object[] objArr = this.f42910g;
+                SQLiteDatabase sQLiteDatabase = this.f42905b;
+                boolean z = this.f42907d;
                 sQLiteDatabase.getClass();
-                int iD = sQLiteSessionC.d(str, SQLiteDatabase.y(z), objArr);
+                int iD = sQLiteSessionK.d(str, SQLiteDatabase.J(z), objArr);
                 g();
                 return iD;
             } catch (SQLiteDatabaseCorruptException e5) {
-                SQLiteDatabase sQLiteDatabase2 = this.f42470b;
-                synchronized (sQLiteDatabase2.f42436e) {
-                    EventLog.writeEvent(75004, sQLiteDatabase2.f42438g.f42445b);
-                    sQLiteDatabase2.f42435d.a(sQLiteDatabase2);
+                SQLiteDatabase sQLiteDatabase2 = this.f42905b;
+                synchronized (sQLiteDatabase2.f42871e) {
+                    EventLog.writeEvent(75004, sQLiteDatabase2.f42873g.f42880b);
+                    sQLiteDatabase2.f42870d.a(sQLiteDatabase2);
                     throw e5;
                 }
             }
@@ -64,6 +64,6 @@ public final class SQLiteStatement extends SQLiteProgram implements g {
     }
 
     public final String toString() {
-        return "SQLiteProgram: " + this.f42471c;
+        return "SQLiteProgram: " + this.f42906c;
     }
 }

@@ -1,6 +1,6 @@
 .class public final Lcom/google/protobuf/t2;
 .super Lcom/google/protobuf/v2;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -350,7 +350,7 @@
 
     .line 14
     .line 15
-    invoke-interface {v0}, Lcom/google/protobuf/s2;->k()Lcom/google/protobuf/s2;
+    invoke-interface {v0}, Lcom/google/protobuf/s2;->j()Lcom/google/protobuf/s2;
 
     .line 16
     .line 17

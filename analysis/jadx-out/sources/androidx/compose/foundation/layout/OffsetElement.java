@@ -2,33 +2,33 @@ package androidx.compose.foundation.layout;
 
 import N1.f;
 import S0.o;
-import Z.AbstractC0978a;
-import p117i0.I;
-import p236q1.AbstractC2278a0;
-import p236q1.AbstractC2284f;
+import Z.AbstractC0945a;
+import p120i0.I;
+import p234q1.AbstractC2287a0;
+import p234q1.AbstractC2293f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class OffsetElement extends AbstractC2278a0 {
+final class OffsetElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final float f18285b;
+    public final float f18824b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final float f18286c;
+    public final float f18825c;
 
     public OffsetElement(float f10, float f11) {
-        this.f18285b = f10;
-        this.f18286c = f11;
+        this.f18824b = f10;
+        this.f18825c = f11;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        I i10 = new I();
-        i10.f37259o = this.f18285b;
-        i10.f37260p = this.f18286c;
-        i10.f37261q = true;
-        return i10;
+        I i7 = new I();
+        i7.f37540o = this.f18824b;
+        i7.f37541p = this.f18825c;
+        i7.f37542q = true;
+        return i7;
     }
 
     public final boolean equals(Object obj) {
@@ -36,29 +36,29 @@ final class OffsetElement extends AbstractC2278a0 {
             return true;
         }
         OffsetElement offsetElement = obj instanceof OffsetElement ? (OffsetElement) obj : null;
-        return offsetElement != null && f.a(this.f18285b, offsetElement.f18285b) && f.a(this.f18286c, offsetElement.f18286c);
+        return offsetElement != null && f.a(this.f18824b, offsetElement.f18824b) && f.a(this.f18825c, offsetElement.f18825c);
     }
 
     public final int hashCode() {
-        return Boolean.hashCode(true) + AbstractC0978a.c(Float.hashCode(this.f18285b) * 31, this.f18286c, 31);
+        return Boolean.hashCode(true) + AbstractC0945a.d(Float.hashCode(this.f18824b) * 31, this.f18825c, 31);
     }
 
     public final String toString() {
-        return "OffsetModifierElement(x=" + ((Object) f.b(this.f18285b)) + ", y=" + ((Object) f.b(this.f18286c)) + ", rtlAware=true)";
+        return "OffsetModifierElement(x=" + ((Object) f.b(this.f18824b)) + ", y=" + ((Object) f.b(this.f18825c)) + ", rtlAware=true)";
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        I i10 = (I) oVar;
-        float f10 = i10.f37259o;
-        float f11 = this.f18285b;
+        I i7 = (I) oVar;
+        float f10 = i7.f37540o;
+        float f11 = this.f18824b;
         boolean zA = f.a(f10, f11);
-        float f12 = this.f18286c;
-        if (!zA || !f.a(i10.f37260p, f12) || !i10.f37261q) {
-            AbstractC2284f.v(i10).s0(false);
+        float f12 = this.f18825c;
+        if (!zA || !f.a(i7.f37541p, f12) || !i7.f37542q) {
+            AbstractC2293f.v(i7).s0(false);
         }
-        i10.f37259o = f11;
-        i10.f37260p = f12;
-        i10.f37261q = true;
+        i7.f37540o = f11;
+        i7.f37541p = f12;
+        i7.f37542q = true;
     }
 }

@@ -1,9 +1,15 @@
 package com.remote.app.ui.fragment.cloudpc;
 
+import A9.a;
+import A9.b;
+import A9.c;
+import A9.d;
+import Ae.j;
+import Ae.q;
 import N0.e;
-import Oc.h;
-import Oe.k;
-import X9.U;
+import Qc.h;
+import Qe.k;
+import U3.f;
 import android.content.Context;
 import android.content.DialogInterface;
 import android.view.LayoutInflater;
@@ -11,30 +17,25 @@ import android.view.View;
 import androidx.compose.ui.platform.ComposeView;
 import com.netease.uuremote.R;
 import com.remote.widget.dialog.BaseBottomDialog;
-import p179m5.a;
-import p267s9.B1;
-import p269sd.C2528k;
-import p357ye.i;
-import p357ye.p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class CloudDiskBootSelectionDialog extends BaseBottomDialog {
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public final Object f29208w = a.J(i.f48730c, new C2528k(this, new U(5, this), 18));
+    public final Object f28424w = f.I(j.f1684c, new d(this, new c(0, this), 0));
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public final p f29209x = a.K(new p367z9.a(this, 0));
+    public final q f28425x = f.J(new a(this, 0));
 
     @Override // com.remote.widget.dialog.BaseBottomDialog
     public final View A(LayoutInflater layoutInflater) {
-        new h(12, false).a();
+        new h(13, false).a();
         Context contextRequireContext = requireContext();
         k.d(contextRequireContext, "requireContext(...)");
         ComposeView composeView = new ComposeView(contextRequireContext, null, 6);
-        composeView.setBackgroundResource(R.drawable.f28513b8);
-        composeView.setContent(new e(1553233, new B1(18, this), true));
+        composeView.setBackgroundResource(R.drawable.b8);
+        composeView.setContent(new e(1553233, new b(0, this), true));
         return composeView;
     }
 
@@ -45,6 +46,6 @@ public final class CloudDiskBootSelectionDialog extends BaseBottomDialog {
     }
 
     @Override // androidx.fragment.app.DialogFragment
-    public final void m() {
+    public final void l() {
     }
 }

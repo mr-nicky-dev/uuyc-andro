@@ -1,74 +1,76 @@
-.class public final synthetic LHf/a;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Ljava/util/concurrent/ThreadFactory;
-
-
-# instance fields
-.field public final synthetic a:Ljava/lang/String;
-
-.field public final synthetic b:Z
-
-
-# direct methods
-.method public synthetic constructor <init>(Ljava/lang/String;Z)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, LHf/a;->a:Ljava/lang/String;
-
-    .line 5
-    .line 6
-    iput-boolean p2, p0, LHf/a;->b:Z
-
-    .line 7
-    .line 8
-    return-void
-.end method
+.class public final LHf/a;
+.super LHf/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public final newThread(Ljava/lang/Runnable;)Ljava/lang/Thread;
-    .locals 2
+.method public final a(Ljava/util/List;)Lyf/b;
+    .locals 0
 
     .line 1
-    const-string v0, "$name"
+    sget-object p1, Lfa/b;->a:Lfa/b;
 
     .line 2
     .line 3
-    iget-object v1, p0, LHf/a;->a:Ljava/lang/String;
+    return-object p1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 0
+
+    .line 1
+    instance-of p1, p1, LHf/a;
+
+    .line 2
+    .line 3
+    if-eqz p1, :cond_0
 
     .line 4
     .line 5
-    invoke-static {v1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    sget-object p1, Lfa/b;->a:Lfa/b;
 
     .line 6
     .line 7
-    .line 8
-    new-instance v0, Ljava/lang/Thread;
+    invoke-virtual {p1, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
+    .line 8
     .line 9
     .line 10
-    invoke-direct {v0, p1, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;Ljava/lang/String;)V
+    move-result p1
 
     .line 11
+    if-eqz p1, :cond_0
+
     .line 12
     .line 13
-    iget-boolean p1, p0, LHf/a;->b:Z
+    const/4 p1, 0x1
 
     .line 14
+    return p1
+
     .line 15
-    invoke-virtual {v0, p1}, Ljava/lang/Thread;->setDaemon(Z)V
+    :cond_0
+    const/4 p1, 0x0
 
     .line 16
-    .line 17
-    .line 18
-    return-object v0
+    return p1
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    .line 1
+    sget-object v0, Lfa/b;->a:Lfa/b;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
 .end method

@@ -1,6 +1,6 @@
 .class public final LN0/h;
 .super LK0/e;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -138,7 +138,7 @@
     .locals 1
 
     .line 1
-    instance-of v0, p1, LF0/V0;
+    instance-of v0, p1, LF0/U0;
 
     .line 2
     .line 3
@@ -153,7 +153,7 @@
 
     .line 7
     :cond_0
-    check-cast p1, LF0/V0;
+    check-cast p1, LF0/U0;
 
     .line 8
     .line 9
@@ -199,7 +199,7 @@
     move-result-object p1
 
     .line 13
-    check-cast p1, LF0/V0;
+    check-cast p1, LF0/U0;
 
     .line 14
     .line 15
@@ -226,7 +226,7 @@
 
     .line 7
     .line 8
-    check-cast p2, LF0/V0;
+    check-cast p2, LF0/U0;
 
     .line 9
     .line 10
@@ -238,7 +238,7 @@
     move-result-object p1
 
     .line 14
-    check-cast p1, LF0/V0;
+    check-cast p1, LF0/U0;
 
     .line 15
     .line 16
@@ -276,7 +276,7 @@
     move-result-object p1
 
     .line 13
-    check-cast p1, LF0/V0;
+    check-cast p1, LF0/U0;
 
     .line 14
     .line 15

@@ -1,44 +1,94 @@
 package C0;
 
-import F0.InterfaceC0428b0;
-import android.os.Build;
-import androidx.compose.foundation.MagnifierElement;
+import E9.AbstractC0447z;
+import F0.C0465b;
+import F0.C0495q;
+import P9.AbstractC0678i0;
+import java.io.Serializable;
+import p057dc.C1528m6;
+import p085f9.C1781i2;
+import p282t9.B0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class n0 implements Ne.d {
+public final /* synthetic */ class n0 implements Pe.f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f3294a;
+    public final /* synthetic */ int f3018a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ N1.c f3295b;
+    public final /* synthetic */ int f3019b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ InterfaceC0428b0 f3296c;
+    public final /* synthetic */ boolean f3020c;
 
-    public /* synthetic */ n0(N1.c cVar, InterfaceC0428b0 interfaceC0428b0, int i10) {
-        this.f3294a = i10;
-        this.f3295b = cVar;
-        this.f3296c = interfaceC0428b0;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ Object f3021d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ Object f3022e;
+
+    public /* synthetic */ n0(int i7, Pe.d dVar, boolean z, Pe.d dVar2, int i10) {
+        this.f3018a = 1;
+        this.f3019b = i7;
+        this.f3021d = dVar;
+        this.f3020c = z;
+        this.f3022e = dVar2;
     }
 
-    @Override // Ne.d
-    public final Object e(Object obj) {
-        switch (this.f3294a) {
+    @Override // Pe.f
+    public final Object invoke(Object obj, Object obj2) {
+        switch (this.f3018a) {
             case 0:
-                o0 o0Var = new o0(0, (Ne.a) obj);
-                n0 n0Var = new n0(this.f3295b, this.f3296c, 1);
-                if (p032c0.V.a()) {
-                    return p032c0.V.a() ? new MagnifierElement(o0Var, n0Var, Build.VERSION.SDK_INT == 28 ? p032c0.k0.f22114b : p032c0.k0.f22115c) : S0.m.f12599b;
-                }
-                throw new UnsupportedOperationException("Magnifier is only supported on API level 28 and higher.");
+                ((Integer) obj2).getClass();
+                int iT = C0465b.t(this.f3019b | 1);
+                M3.u.n(this.f3020c, (M1.j) this.f3021d, (m0) this.f3022e, (C0495q) obj, iT);
+                break;
+            case 1:
+                ((Integer) obj2).getClass();
+                int iT2 = C0465b.t(1);
+                AbstractC0447z.x(this.f3019b, (Pe.d) this.f3021d, this.f3020c, (Pe.d) this.f3022e, (C0495q) obj, iT2);
+                break;
+            case 2:
+                ((Integer) obj2).getClass();
+                int iT3 = C0465b.t(this.f3019b | 1);
+                P9.F.g((p254r9.m) this.f3021d, (C1528m6) this.f3022e, this.f3020c, (C0495q) obj, iT3);
+                break;
+            case 3:
+                ((Integer) obj2).intValue();
+                int iT4 = C0465b.t(this.f3019b | 1);
+                AbstractC0678i0.a((String) this.f3021d, (String) this.f3022e, this.f3020c, (C0495q) obj, iT4);
+                break;
             default:
-                N1.h hVar = (N1.h) obj;
-                float fB = N1.h.b(hVar.f9454a);
-                N1.c cVar = this.f3295b;
-                this.f3296c.setValue(new N1.l((((long) cVar.r0(fB)) << 32) | (((long) cVar.r0(N1.h.a(hVar.f9454a))) & 4294967295L)));
-                return p357ye.A.f48718a;
+                ((Integer) obj2).intValue();
+                int iT5 = C0465b.t(this.f3019b | 1);
+                B0.u1((C1781i2) this.f3021d, this.f3020c, (Pe.a) this.f3022e, (C0495q) obj, iT5);
+                break;
         }
+        return Ae.C.f1672a;
+    }
+
+    public /* synthetic */ n0(C1781i2 c1781i2, boolean z, Pe.a aVar, int i7) {
+        this.f3018a = 4;
+        this.f3021d = c1781i2;
+        this.f3020c = z;
+        this.f3022e = aVar;
+        this.f3019b = i7;
+    }
+
+    public /* synthetic */ n0(Object obj, Serializable serializable, boolean z, int i7, int i10) {
+        this.f3018a = i10;
+        this.f3021d = obj;
+        this.f3022e = serializable;
+        this.f3020c = z;
+        this.f3019b = i7;
+    }
+
+    public /* synthetic */ n0(boolean z, M1.j jVar, m0 m0Var, int i7) {
+        this.f3018a = 0;
+        this.f3020c = z;
+        this.f3021d = jVar;
+        this.f3022e = m0Var;
+        this.f3019b = i7;
     }
 }

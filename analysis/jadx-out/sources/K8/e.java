@@ -1,15 +1,6 @@
 package K8;
 
-import android.content.Context;
-import p051d4.s;
-import p051d4.v;
-
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class e implements v {
-    @Override // p051d4.v
-    public final s a(Context context) {
-        Oe.k.e(context, "<unused var>");
-        return X8.b.f15301a;
-    }
+public final class e {
 }

@@ -1,16 +1,37 @@
 package Pf;
 
-import java.util.List;
-import javax.net.ssl.SSLSocket;
+import java.io.IOException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public interface m {
-    boolean a(SSLSocket sSLSocket);
+public final class m extends Lf.a {
 
-    String b(SSLSocket sSLSocket);
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ n f11324e;
 
-    void c(SSLSocket sSLSocket, String str, List list);
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final /* synthetic */ int f11325f;
 
-    boolean isSupported();
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public final /* synthetic */ long f11326g;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public m(String str, n nVar, int i7, long j) {
+        super(str, true);
+        this.f11324e = nVar;
+        this.f11325f = i7;
+        this.f11326g = j;
+    }
+
+    @Override // Lf.a
+    public final long a() {
+        n nVar = this.f11324e;
+        try {
+            nVar.f11347w.x(this.f11325f, this.f11326g);
+            return -1L;
+        } catch (IOException e5) {
+            nVar.c(2, 2, e5);
+            return -1L;
+        }
+    }
 }

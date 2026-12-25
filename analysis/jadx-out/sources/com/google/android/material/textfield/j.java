@@ -5,25 +5,25 @@ import android.view.View;
 import android.widget.EditText;
 import com.netease.uuremote.R;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class j extends i {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final int f24194e;
+    public final int f23426e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public EditText f24195f;
+    public EditText f23427f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final T6.a f24196g;
+    public final T6.a f23428g;
 
-    public j(EndCompoundLayout endCompoundLayout, int i10) {
+    public j(EndCompoundLayout endCompoundLayout, int i7) {
         super(endCompoundLayout);
-        this.f24194e = R.drawable.dt;
-        this.f24196g = new T6.a(2, this);
-        if (i10 != 0) {
-            this.f24194e = i10;
+        this.f23426e = R.drawable.dt;
+        this.f23428g = new T6.a(2, this);
+        if (i7 != 0) {
+            this.f23426e = i7;
         }
     }
 
@@ -39,12 +39,12 @@ public final class j extends i {
 
     @Override // com.google.android.material.textfield.i
     public final int d() {
-        return this.f24194e;
+        return this.f23426e;
     }
 
     @Override // com.google.android.material.textfield.i
     public final View.OnClickListener f() {
-        return this.f24196g;
+        return this.f23428g;
     }
 
     @Override // com.google.android.material.textfield.i
@@ -54,29 +54,29 @@ public final class j extends i {
 
     @Override // com.google.android.material.textfield.i
     public final boolean k() {
-        EditText editText = this.f24195f;
+        EditText editText = this.f23427f;
         return !(editText != null && (editText.getTransformationMethod() instanceof PasswordTransformationMethod));
     }
 
     @Override // com.google.android.material.textfield.i
     public final void l(EditText editText) {
-        this.f24195f = editText;
+        this.f23427f = editText;
         p();
     }
 
     @Override // com.google.android.material.textfield.i
     public final void q() {
-        EditText editText = this.f24195f;
+        EditText editText = this.f23427f;
         if (editText != null) {
             if (editText.getInputType() == 16 || editText.getInputType() == 128 || editText.getInputType() == 144 || editText.getInputType() == 224) {
-                this.f24195f.setTransformationMethod(PasswordTransformationMethod.getInstance());
+                this.f23427f.setTransformationMethod(PasswordTransformationMethod.getInstance());
             }
         }
     }
 
     @Override // com.google.android.material.textfield.i
     public final void r() {
-        EditText editText = this.f24195f;
+        EditText editText = this.f23427f;
         if (editText != null) {
             editText.setTransformationMethod(PasswordTransformationMethod.getInstance());
         }

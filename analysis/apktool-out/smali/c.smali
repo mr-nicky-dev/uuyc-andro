@@ -1,22 +1,10 @@
 .class public abstract synthetic Lc;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method public static bridge synthetic A(Landroid/graphics/ImageDecoder;I)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/graphics/ImageDecoder;->setMemorySizePolicy(I)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic B(Landroid/view/View;I)V
+.method public static bridge synthetic A(Landroid/view/View;I)V
     .locals 0
 
     .line 1
@@ -28,7 +16,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic C(Landroid/view/WindowManager$LayoutParams;)V
+.method public static bridge synthetic B(Landroid/view/WindowManager$LayoutParams;)V
     .locals 1
 
     .line 1
@@ -42,7 +30,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic D(Landroid/net/NetworkRequest;I)Z
+.method public static bridge synthetic C(Landroid/net/NetworkRequest;I)Z
     .locals 0
 
     .line 1
@@ -55,6 +43,21 @@
 
     .line 5
     return p0
+.end method
+
+.method public static bridge synthetic D(Landroid/content/pm/SigningInfo;)[Landroid/content/pm/Signature;
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0}, Landroid/content/pm/SigningInfo;->getSigningCertificateHistory()[Landroid/content/pm/Signature;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
 .end method
 
 .method public static bridge synthetic a(Landroid/app/usage/UsageStatsManager;)I
@@ -173,7 +176,22 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic i(Landroid/media/Image;)Landroid/hardware/HardwareBuffer;
+.method public static bridge synthetic i(Landroid/graphics/ImageDecoder$Source;Landroid/graphics/ImageDecoder$OnHeaderDecodedListener;)Landroid/graphics/drawable/Drawable;
+    .locals 0
+
+    .line 1
+    invoke-static {p0, p1}, Landroid/graphics/ImageDecoder;->decodeDrawable(Landroid/graphics/ImageDecoder$Source;Landroid/graphics/ImageDecoder$OnHeaderDecodedListener;)Landroid/graphics/drawable/Drawable;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method
+
+.method public static bridge synthetic j(Landroid/media/Image;)Landroid/hardware/HardwareBuffer;
     .locals 0
 
     .line 1
@@ -188,7 +206,7 @@
     return-object p0
 .end method
 
-.method public static synthetic j(IILjava/lang/String;)Landroid/media/session/MediaSessionManager$RemoteUserInfo;
+.method public static synthetic k(IILjava/lang/String;)Landroid/media/session/MediaSessionManager$RemoteUserInfo;
     .locals 1
 
     .line 1
@@ -204,7 +222,7 @@
     return-object v0
 .end method
 
-.method public static bridge synthetic k(Landroid/telephony/TelephonyManager;)Landroid/telephony/SignalStrength;
+.method public static bridge synthetic l(Landroid/telephony/TelephonyManager;)Landroid/telephony/SignalStrength;
     .locals 0
 
     .line 1
@@ -219,7 +237,7 @@
     return-object p0
 .end method
 
-.method public static bridge synthetic l(Landroid/graphics/ImageDecoder$ImageInfo;)Landroid/util/Size;
+.method public static bridge synthetic m(Landroid/graphics/ImageDecoder$ImageInfo;)Landroid/util/Size;
     .locals 0
 
     .line 1
@@ -232,21 +250,6 @@
 
     .line 5
     return-object p0
-.end method
-
-.method public static bridge synthetic m()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    invoke-static {}, Landroid/app/Application;->getProcessName()Ljava/lang/String;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    return-object v0
 .end method
 
 .method public static bridge synthetic n(Landroid/graphics/ImageDecoder;I)V
@@ -359,18 +362,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic w(Landroid/view/WindowManager$LayoutParams;I)V
-    .locals 0
-
-    .line 1
-    iput p1, p0, Landroid/view/WindowManager$LayoutParams;->layoutInDisplayCutoutMode:I
-
-    .line 2
-    .line 3
-    return-void
-.end method
-
-.method public static bridge synthetic x(Landroid/content/pm/SigningInfo;)Z
+.method public static bridge synthetic w(Landroid/content/pm/SigningInfo;)Z
     .locals 0
 
     .line 1
@@ -385,7 +377,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic y(Landroid/net/NetworkRequest;I)Z
+.method public static bridge synthetic x(Landroid/net/NetworkRequest;I)Z
     .locals 0
 
     .line 1
@@ -400,7 +392,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic z(Landroid/content/pm/SigningInfo;)[Landroid/content/pm/Signature;
+.method public static bridge synthetic y(Landroid/content/pm/SigningInfo;)[Landroid/content/pm/Signature;
     .locals 0
 
     .line 1
@@ -413,4 +405,16 @@
 
     .line 5
     return-object p0
+.end method
+
+.method public static bridge synthetic z(Landroid/graphics/ImageDecoder;I)V
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1}, Landroid/graphics/ImageDecoder;->setMemorySizePolicy(I)V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
 .end method

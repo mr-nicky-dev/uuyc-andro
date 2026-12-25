@@ -3,69 +3,69 @@ package com.google.protobuf;
 import com.huawei.hms.framework.common.NetworkUtil;
 import java.nio.ByteBuffer;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class r extends AbstractC1578s {
+public final class r extends AbstractC1370s {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final ByteBuffer f25054c;
+    public final ByteBuffer f24287c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final long f25055d;
+    public final long f24288d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public long f25056e;
+    public long f24289e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public long f25057f;
+    public long f24290f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final long f25058g;
+    public final long f24291g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public int f25059h;
+    public int f24292h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public int f25060i;
+    public int f24293i;
     public int j = NetworkUtil.UNAVAILABLE;
 
     public r(ByteBuffer byteBuffer, boolean z) {
-        this.f25054c = byteBuffer;
-        long j = K3.f24473c.j(K3.f24477g, byteBuffer);
-        this.f25055d = j;
-        this.f25056e = ((long) byteBuffer.limit()) + j;
+        this.f24287c = byteBuffer;
+        long j = K3.f23705c.j(K3.f23709g, byteBuffer);
+        this.f24288d = j;
+        this.f24289e = ((long) byteBuffer.limit()) + j;
         long jPosition = j + ((long) byteBuffer.position());
-        this.f25057f = jPosition;
-        this.f25058g = jPosition;
+        this.f24290f = jPosition;
+        this.f24291g = jPosition;
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final long A() {
         return K();
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final int B() {
-        return AbstractC1578s.c(x());
+        return AbstractC1370s.c(x());
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final long C() {
-        return AbstractC1578s.d(L());
+        return AbstractC1370s.d(L());
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
-    public final String D() throws C1552m2 {
+    @Override // com.google.protobuf.AbstractC1370s
+    public final String D() throws C1344m2 {
         int iX = x();
         if (iX > 0) {
-            long j = this.f25056e;
-            long j10 = this.f25057f;
+            long j = this.f24289e;
+            long j10 = this.f24290f;
             if (iX <= ((int) (j - j10))) {
                 byte[] bArr = new byte[iX];
                 long j11 = iX;
-                K3.f24473c.c(j10, bArr, j11);
-                String str = new String(bArr, AbstractC1542k2.f24888a);
-                this.f25057f += j11;
+                K3.f23705c.c(j10, bArr, j11);
+                String str = new String(bArr, AbstractC1334k2.f24121a);
+                this.f24290f += j11;
                 return str;
             }
         }
@@ -73,29 +73,29 @@ public final class r extends AbstractC1578s {
             return "";
         }
         if (iX < 0) {
-            throw C1552m2.d();
+            throw C1344m2.d();
         }
-        throw C1552m2.f();
+        throw C1344m2.f();
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
-    public final String E() throws C1552m2 {
+    @Override // com.google.protobuf.AbstractC1370s
+    public final String E() throws C1344m2 {
         String strF;
         int iX = x();
         if (iX > 0) {
-            long j = this.f25056e;
-            long j10 = this.f25057f;
+            long j = this.f24289e;
+            long j10 = this.f24290f;
             if (iX <= ((int) (j - j10))) {
-                int i10 = (int) (j10 - this.f25055d);
-                AbstractC1543k3 abstractC1543k3 = N3.f24508a;
-                abstractC1543k3.getClass();
-                ByteBuffer byteBuffer = this.f25054c;
+                int i7 = (int) (j10 - this.f24288d);
+                AbstractC1335k3 abstractC1335k3 = N3.f23740a;
+                abstractC1335k3.getClass();
+                ByteBuffer byteBuffer = this.f24287c;
                 if (byteBuffer.hasArray()) {
-                    strF = abstractC1543k3.d(byteBuffer.array(), byteBuffer.arrayOffset() + i10, iX);
+                    strF = abstractC1335k3.d(byteBuffer.array(), byteBuffer.arrayOffset() + i7, iX);
                 } else {
-                    strF = byteBuffer.isDirect() ? abstractC1543k3.f(byteBuffer, i10, iX) : AbstractC1543k3.e(byteBuffer, i10, iX);
+                    strF = byteBuffer.isDirect() ? abstractC1335k3.f(byteBuffer, i7, iX) : AbstractC1335k3.e(byteBuffer, i7, iX);
                 }
-                this.f25057f += (long) iX;
+                this.f24290f += (long) iX;
                 return strF;
             }
         }
@@ -103,78 +103,78 @@ public final class r extends AbstractC1578s {
             return "";
         }
         if (iX <= 0) {
-            throw C1552m2.d();
+            throw C1344m2.d();
         }
-        throw C1552m2.f();
+        throw C1344m2.f();
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
-    public final int F() throws C1552m2 {
+    @Override // com.google.protobuf.AbstractC1370s
+    public final int F() throws C1344m2 {
         if (g()) {
-            this.f25060i = 0;
+            this.f24293i = 0;
             return 0;
         }
         int iX = x();
-        this.f25060i = iX;
+        this.f24293i = iX;
         if ((iX >>> 3) != 0) {
             return iX;
         }
-        throw new C1552m2("Protocol message contained an invalid tag (zero).");
+        throw new C1344m2("Protocol message contained an invalid tag (zero).");
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final int G() {
         return x();
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final long H() {
         return L();
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
-    public final boolean I(int i10) throws C1552m2 {
+    @Override // com.google.protobuf.AbstractC1370s
+    public final boolean I(int i7) throws C1344m2 {
         int iF;
-        int i11 = i10 & 7;
-        int i12 = 0;
-        if (i11 == 0) {
-            if (((int) (this.f25056e - this.f25057f)) >= 10) {
-                while (i12 < 10) {
-                    long j = this.f25057f;
-                    this.f25057f = j + 1;
-                    if (K3.f24473c.e(j) < 0) {
-                        i12++;
+        int i10 = i7 & 7;
+        int i11 = 0;
+        if (i10 == 0) {
+            if (((int) (this.f24289e - this.f24290f)) >= 10) {
+                while (i11 < 10) {
+                    long j = this.f24290f;
+                    this.f24290f = j + 1;
+                    if (K3.f23705c.e(j) < 0) {
+                        i11++;
                     }
                 }
-                throw C1552m2.c();
+                throw C1344m2.c();
             }
-            while (i12 < 10) {
-                long j10 = this.f25057f;
-                if (j10 == this.f25056e) {
-                    throw C1552m2.f();
+            while (i11 < 10) {
+                long j10 = this.f24290f;
+                if (j10 == this.f24289e) {
+                    throw C1344m2.f();
                 }
-                this.f25057f = j10 + 1;
-                if (K3.f24473c.e(j10) < 0) {
-                    i12++;
+                this.f24290f = j10 + 1;
+                if (K3.f23705c.e(j10) < 0) {
+                    i11++;
                 }
             }
-            throw C1552m2.c();
+            throw C1344m2.c();
             return true;
         }
-        if (i11 == 1) {
+        if (i10 == 1) {
             O(8);
             return true;
         }
-        if (i11 == 2) {
+        if (i10 == 2) {
             O(x());
             return true;
         }
-        if (i11 != 3) {
-            if (i11 == 4) {
+        if (i10 != 3) {
+            if (i10 == 4) {
                 return false;
             }
-            if (i11 != 5) {
-                throw C1552m2.b();
+            if (i10 != 5) {
+                throw C1344m2.b();
             }
             O(4);
             return true;
@@ -185,27 +185,27 @@ public final class r extends AbstractC1578s {
                 break;
             }
         } while (I(iF));
-        a(((i10 >>> 3) << 3) | 4);
+        a(((i7 >>> 3) << 3) | 4);
         return true;
     }
 
-    public final int J() throws C1552m2 {
-        long j = this.f25057f;
-        if (this.f25056e - j < 4) {
-            throw C1552m2.f();
+    public final int J() throws C1344m2 {
+        long j = this.f24290f;
+        if (this.f24289e - j < 4) {
+            throw C1344m2.f();
         }
-        this.f25057f = 4 + j;
-        J3 j10 = K3.f24473c;
+        this.f24290f = 4 + j;
+        J3 j10 = K3.f23705c;
         return ((j10.e(j + 3) & 255) << 24) | (j10.e(j) & 255) | ((j10.e(1 + j) & 255) << 8) | ((j10.e(2 + j) & 255) << 16);
     }
 
-    public final long K() throws C1552m2 {
-        long j = this.f25057f;
-        if (this.f25056e - j < 8) {
-            throw C1552m2.f();
+    public final long K() throws C1344m2 {
+        long j = this.f24290f;
+        if (this.f24289e - j < 8) {
+            throw C1344m2.f();
         }
-        this.f25057f = 8 + j;
-        J3 j10 = K3.f24473c;
+        this.f24290f = 8 + j;
+        J3 j10 = K3.f23705c;
         return ((((long) j10.e(j + 7)) & 255) << 56) | (((long) j10.e(j)) & 255) | ((((long) j10.e(1 + j)) & 255) << 8) | ((((long) j10.e(2 + j)) & 255) << 16) | ((((long) j10.e(3 + j)) & 255) << 24) | ((((long) j10.e(4 + j)) & 255) << 32) | ((((long) j10.e(5 + j)) & 255) << 40) | ((((long) j10.e(6 + j)) & 255) << 48);
     }
 
@@ -213,17 +213,17 @@ public final class r extends AbstractC1578s {
         long j;
         long j10;
         long j11;
-        int i10;
-        long j12 = this.f25057f;
-        if (this.f25056e != j12) {
+        int i7;
+        long j12 = this.f24290f;
+        if (this.f24289e != j12) {
             long j13 = 1 + j12;
-            J3 j14 = K3.f24473c;
+            J3 j14 = K3.f23705c;
             byte bE = j14.e(j12);
             if (bE >= 0) {
-                this.f25057f = j13;
+                this.f24290f = j13;
                 return bE;
             }
-            if (this.f25056e - j13 >= 9) {
+            if (this.f24289e - j13 >= 9) {
                 long j15 = 2 + j12;
                 int iE = (j14.e(j13) << 7) ^ bE;
                 if (iE >= 0) {
@@ -233,7 +233,7 @@ public final class r extends AbstractC1578s {
                         j15 = j12 + 4;
                         int iE3 = iE2 ^ (j14.e(j16) << 21);
                         if (iE3 < 0) {
-                            i10 = (-2080896) ^ iE3;
+                            i7 = (-2080896) ^ iE3;
                         } else {
                             j16 = 5 + j12;
                             long jE = ((long) iE3) ^ (((long) j14.e(j15)) << 28);
@@ -275,216 +275,216 @@ public final class r extends AbstractC1578s {
                             }
                             j = j11 ^ jE;
                         }
-                        this.f25057f = j15;
+                        this.f24290f = j15;
                         return j;
                     }
                     j = iE2 ^ 16256;
                     j15 = j16;
-                    this.f25057f = j15;
+                    this.f24290f = j15;
                     return j;
                 }
-                i10 = iE ^ (-128);
-                j = i10;
-                this.f25057f = j15;
+                i7 = iE ^ (-128);
+                j = i7;
+                this.f24290f = j15;
                 return j;
             }
         }
         return M();
     }
 
-    public final long M() throws C1552m2 {
+    public final long M() throws C1344m2 {
         long j = 0;
-        for (int i10 = 0; i10 < 64; i10 += 7) {
-            long j10 = this.f25057f;
-            if (j10 == this.f25056e) {
-                throw C1552m2.f();
+        for (int i7 = 0; i7 < 64; i7 += 7) {
+            long j10 = this.f24290f;
+            if (j10 == this.f24289e) {
+                throw C1344m2.f();
             }
-            this.f25057f = 1 + j10;
-            byte bE = K3.f24473c.e(j10);
-            j |= ((long) (bE & 127)) << i10;
+            this.f24290f = 1 + j10;
+            byte bE = K3.f23705c.e(j10);
+            j |= ((long) (bE & 127)) << i7;
             if ((bE & 128) == 0) {
                 return j;
             }
         }
-        throw C1552m2.c();
+        throw C1344m2.c();
     }
 
     public final void N() {
-        long j = this.f25056e + ((long) this.f25059h);
-        this.f25056e = j;
-        int i10 = (int) (j - this.f25058g);
-        int i11 = this.j;
-        if (i10 <= i11) {
-            this.f25059h = 0;
+        long j = this.f24289e + ((long) this.f24292h);
+        this.f24289e = j;
+        int i7 = (int) (j - this.f24291g);
+        int i10 = this.j;
+        if (i7 <= i10) {
+            this.f24292h = 0;
             return;
         }
-        int i12 = i10 - i11;
-        this.f25059h = i12;
-        this.f25056e = j - ((long) i12);
+        int i11 = i7 - i10;
+        this.f24292h = i11;
+        this.f24289e = j - ((long) i11);
     }
 
-    public final void O(int i10) throws C1552m2 {
-        if (i10 >= 0) {
-            long j = this.f25056e;
-            long j10 = this.f25057f;
-            if (i10 <= ((int) (j - j10))) {
-                this.f25057f = j10 + ((long) i10);
+    public final void O(int i7) throws C1344m2 {
+        if (i7 >= 0) {
+            long j = this.f24289e;
+            long j10 = this.f24290f;
+            if (i7 <= ((int) (j - j10))) {
+                this.f24290f = j10 + ((long) i7);
                 return;
             }
         }
-        if (i10 >= 0) {
-            throw C1552m2.f();
+        if (i7 >= 0) {
+            throw C1344m2.f();
         }
-        throw C1552m2.d();
+        throw C1344m2.d();
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
-    public final void a(int i10) throws C1552m2 {
-        if (this.f25060i != i10) {
-            throw new C1552m2("Protocol message end-group tag did not match expected tag.");
+    @Override // com.google.protobuf.AbstractC1370s
+    public final void a(int i7) throws C1344m2 {
+        if (this.f24293i != i7) {
+            throw new C1344m2("Protocol message end-group tag did not match expected tag.");
         }
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final int e() {
-        int i10 = this.j;
-        if (i10 == Integer.MAX_VALUE) {
+        int i7 = this.j;
+        if (i7 == Integer.MAX_VALUE) {
             return -1;
         }
-        return i10 - f();
+        return i7 - f();
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final int f() {
-        return (int) (this.f25057f - this.f25058g);
+        return (int) (this.f24290f - this.f24291g);
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final boolean g() {
-        return this.f25057f == this.f25056e;
+        return this.f24290f == this.f24289e;
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
-    public final void j(int i10) {
-        this.j = i10;
+    @Override // com.google.protobuf.AbstractC1370s
+    public final void j(int i7) {
+        this.j = i7;
         N();
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
-    public final int k(int i10) throws C1552m2 {
-        if (i10 < 0) {
-            throw C1552m2.d();
+    @Override // com.google.protobuf.AbstractC1370s
+    public final int k(int i7) throws C1344m2 {
+        if (i7 < 0) {
+            throw C1344m2.d();
         }
-        int iF = f() + i10;
-        int i11 = this.j;
-        if (iF > i11) {
-            throw C1552m2.f();
+        int iF = f() + i7;
+        int i10 = this.j;
+        if (iF > i10) {
+            throw C1344m2.f();
         }
         this.j = iF;
         N();
-        return i11;
+        return i10;
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final boolean l() {
         return L() != 0;
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
-    public final C1554n m() throws C1552m2 {
+    @Override // com.google.protobuf.AbstractC1370s
+    public final C1346n m() throws C1344m2 {
         int iX = x();
         if (iX > 0) {
-            long j = this.f25056e;
-            long j10 = this.f25057f;
+            long j = this.f24289e;
+            long j10 = this.f24290f;
             if (iX <= ((int) (j - j10))) {
                 byte[] bArr = new byte[iX];
                 long j11 = iX;
-                K3.f24473c.c(j10, bArr, j11);
-                this.f25057f += j11;
-                C1554n c1554n = AbstractC1559o.f24969b;
-                return new C1554n(bArr);
+                K3.f23705c.c(j10, bArr, j11);
+                this.f24290f += j11;
+                C1346n c1346n = AbstractC1351o.f24202b;
+                return new C1346n(bArr);
             }
         }
         if (iX == 0) {
-            return AbstractC1559o.f24969b;
+            return AbstractC1351o.f24202b;
         }
         if (iX < 0) {
-            throw C1552m2.d();
+            throw C1344m2.d();
         }
-        throw C1552m2.f();
+        throw C1344m2.f();
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final double n() {
         return Double.longBitsToDouble(K());
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final int o() {
         return x();
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final int p() {
         return J();
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final long q() {
         return K();
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final float r() {
         return Float.intBitsToFloat(J());
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
-    public final void s(int i10, N2 n4, C1610z1 c1610z1) throws C1552m2 {
+    @Override // com.google.protobuf.AbstractC1370s
+    public final void s(int i7, N2 n4, C1402z1 c1402z1) throws C1344m2 {
         b();
-        this.f25068a++;
-        n4.mergeFrom(this, c1610z1);
-        a((i10 << 3) | 4);
-        this.f25068a--;
+        this.f24301a++;
+        n4.mergeFrom(this, c1402z1);
+        a((i7 << 3) | 4);
+        this.f24301a--;
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final int t() {
         return x();
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final long u() {
         return L();
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
-    public final O2 v(Y2 y6, C1610z1 c1610z1) throws C1552m2 {
+    @Override // com.google.protobuf.AbstractC1370s
+    public final O2 v(Y2 y6, C1402z1 c1402z1) throws C1344m2 {
         int iX = x();
         b();
         int iK = k(iX);
-        this.f25068a++;
-        O2 o5 = (O2) y6.parsePartialFrom(this, c1610z1);
+        this.f24301a++;
+        O2 o5 = (O2) y6.parsePartialFrom(this, c1402z1);
         a(0);
-        this.f25068a--;
+        this.f24301a--;
         if (e() != 0) {
-            throw C1552m2.f();
+            throw C1344m2.f();
         }
         j(iK);
         return o5;
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
-    public final void w(N2 n4, C1610z1 c1610z1) throws C1552m2 {
+    @Override // com.google.protobuf.AbstractC1370s
+    public final void w(N2 n4, C1402z1 c1402z1) throws C1344m2 {
         int iX = x();
         b();
         int iK = k(iX);
-        this.f25068a++;
-        n4.mergeFrom(this, c1610z1);
+        this.f24301a++;
+        n4.mergeFrom(this, c1402z1);
         a(0);
-        this.f25068a--;
+        this.f24301a--;
         if (e() != 0) {
-            throw C1552m2.f();
+            throw C1344m2.f();
         }
         j(iK);
     }
@@ -495,7 +495,7 @@ public final class r extends AbstractC1578s {
     
         if (r4.e(r8) < 0) goto L34;
      */
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
@@ -503,21 +503,21 @@ public final class r extends AbstractC1578s {
     public final int x() {
         /*
             r12 = this;
-            long r0 = r12.f25057f
-            long r2 = r12.f25056e
+            long r0 = r12.f24290f
+            long r2 = r12.f24289e
             int r2 = (r2 > r0 ? 1 : (r2 == r0 ? 0 : -1))
             if (r2 != 0) goto La
             goto L93
         La:
             r2 = 1
             long r2 = r2 + r0
-            com.google.protobuf.J3 r4 = com.google.protobuf.K3.f24473c
+            com.google.protobuf.J3 r4 = com.google.protobuf.K3.f23705c
             byte r5 = r4.e(r0)
             if (r5 < 0) goto L18
-            r12.f25057f = r2
+            r12.f24290f = r2
             return r5
         L18:
-            long r6 = r12.f25056e
+            long r6 = r12.f24289e
             long r6 = r6 - r2
             r8 = 9
             int r6 = (r6 > r8 ? 1 : (r6 == r8 ? 0 : -1))
@@ -596,13 +596,13 @@ public final class r extends AbstractC1578s {
             r0 = r2
             goto L41
         La0:
-            r12.f25057f = r6
+            r12.f24290f = r6
             return r0
         */
         throw new UnsupportedOperationException("Method not decompiled: com.google.protobuf.r.x():int");
     }
 
-    @Override // com.google.protobuf.AbstractC1578s
+    @Override // com.google.protobuf.AbstractC1370s
     public final int z() {
         return J();
     }

@@ -1,78 +1,47 @@
 package M3;
 
-import android.util.Log;
-import java.util.Iterator;
-import java.util.LinkedHashMap;
-import java.util.List;
-import java.util.Map;
-import java.util.TreeMap;
-
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class m {
+public final class m extends Ge.j implements Pe.h {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final LinkedHashMap f9140a;
+    public int f9395a;
 
-    public m(int i10) {
-        switch (i10) {
-            case 1:
-                this.f9140a = new LinkedHashMap();
-                break;
-            default:
-                this.f9140a = new LinkedHashMap();
-                break;
-        }
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public /* synthetic */ Throwable f9396b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public /* synthetic */ long f9397c;
+
+    @Override // Pe.h
+    public final Object h(Object obj, Object obj2, Object obj3, Object obj4) {
+        long jLongValue = ((Number) obj3).longValue();
+        m mVar = new m(4, (Ee.e) obj4);
+        mVar.f9396b = (Throwable) obj2;
+        mVar.f9397c = jLongValue;
+        return mVar.invokeSuspend(Ae.C.f1672a);
     }
 
-    public void a(p106h3.a... aVarArr) {
-        Oe.k.e(aVarArr, "migrations");
-        for (p106h3.a aVar : aVarArr) {
-            int i10 = aVar.f36834a;
-            int i11 = aVar.f36835b;
-            Integer numValueOf = Integer.valueOf(i10);
-            LinkedHashMap linkedHashMap = this.f9140a;
-            Object treeMap = linkedHashMap.get(numValueOf);
-            if (treeMap == null) {
-                treeMap = new TreeMap();
-                linkedHashMap.put(numValueOf, treeMap);
+    @Override // Ge.a
+    public final Object invokeSuspend(Object obj) {
+        Fe.a aVar = Fe.a.f6699a;
+        int i7 = this.f9395a;
+        if (i7 == 0) {
+            Y4.b.P(obj);
+            Throwable th = this.f9396b;
+            long j = this.f9397c;
+            L3.q.d().c(n.f9398a, "Cannot check for unfinished work", th);
+            long jMin = Math.min(j * ((long) 30000), n.f9399b);
+            this.f9395a = 1;
+            if (p104gf.D.p(jMin, this) == aVar) {
+                return aVar;
             }
-            TreeMap treeMap2 = (TreeMap) treeMap;
-            if (treeMap2.containsKey(Integer.valueOf(i11))) {
-                Log.w("ROOM", "Overriding migration " + treeMap2.get(Integer.valueOf(i11)) + " with " + aVar);
+        } else {
+            if (i7 != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
             }
-            treeMap2.put(Integer.valueOf(i11), aVar);
+            Y4.b.P(obj);
         }
-    }
-
-    public l b(U3.j jVar) {
-        Oe.k.e(jVar, "id");
-        return (l) this.f9140a.remove(jVar);
-    }
-
-    public List c(String str) {
-        Oe.k.e(str, "workSpecId");
-        LinkedHashMap linkedHashMap = new LinkedHashMap();
-        LinkedHashMap linkedHashMap2 = this.f9140a;
-        for (Map.Entry entry : linkedHashMap2.entrySet()) {
-            if (Oe.k.a(((U3.j) entry.getKey()).f13263a, str)) {
-                linkedHashMap.put(entry.getKey(), entry.getValue());
-            }
-        }
-        Iterator it = linkedHashMap.keySet().iterator();
-        while (it.hasNext()) {
-            linkedHashMap2.remove((U3.j) it.next());
-        }
-        return p370ze.l.O0(linkedHashMap.values());
-    }
-
-    public l d(U3.j jVar) {
-        LinkedHashMap linkedHashMap = this.f9140a;
-        Object lVar = linkedHashMap.get(jVar);
-        if (lVar == null) {
-            lVar = new l(jVar);
-            linkedHashMap.put(jVar, lVar);
-        }
-        return (l) lVar;
+        return Boolean.TRUE;
     }
 }

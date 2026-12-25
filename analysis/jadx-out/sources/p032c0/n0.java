@@ -1,174 +1,188 @@
 package p032c0;
 
-import F0.C0454o0;
-import Ne.a;
-import Ne.d;
-import Q0.g;
-import Qe.b;
+import N1.m;
+import Qe.k;
 import S0.o;
-import Ve.e;
-import androidx.compose.ui.semantics.SemanticsConfiguration;
-import com.huawei.hms.framework.common.NetworkUtil;
-import p061e0.EnumC1624b0;
-import p204o1.O;
-import p204o1.Q;
-import p204o1.S;
-import p204o1.c0;
-import p236q1.InterfaceC2301x;
-import p236q1.P;
-import p236q1.u0;
-import p347y1.h;
-import p347y1.q;
-import p347y1.s;
-import p347y1.t;
+import W9.r;
+import p062e0.EnumC1646a0;
+import p062e0.InterfaceC1649c;
+import p062e0.M;
+import p062e0.q0;
+import p062e0.r0;
+import p091g0.i;
+import p234q1.AbstractC2293f;
+import p234q1.AbstractC2300m;
+import p234q1.InterfaceC2298k;
+import p234q1.InterfaceC2299l;
+import p234q1.i0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class n0 extends o implements InterfaceC2301x, u0 {
+public final class n0 extends AbstractC2300m implements InterfaceC2298k, i0 {
 
-    /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public p0 f22136o;
+    /* JADX INFO: renamed from: A, reason: collision with root package name */
+    public C1265j f21432A;
 
-    /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public boolean f22137p;
+    /* JADX INFO: renamed from: B, reason: collision with root package name */
+    public C1264i f21433B;
 
-    @Override // p236q1.u0
-    public final void F0(SemanticsConfiguration semanticsConfiguration) {
-        e[] eVarArr = s.f48368a;
-        t tVar = q.f48353m;
-        e[] eVarArr2 = s.f48368a;
-        e eVar = eVarArr2[6];
-        tVar.a(semanticsConfiguration, Boolean.TRUE);
-        final int i10 = 0;
-        final int i11 = 1;
-        h hVar = new h(new a(this) { // from class: c0.m0
+    /* JADX INFO: renamed from: C, reason: collision with root package name */
+    public boolean f21434C;
 
-            /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ n0 f22131b;
+    /* JADX INFO: renamed from: q, reason: collision with root package name */
+    public r0 f21435q;
 
-            {
-                this.f22131b = this;
+    /* JADX INFO: renamed from: r, reason: collision with root package name */
+    public EnumC1646a0 f21436r;
+
+    /* JADX INFO: renamed from: s, reason: collision with root package name */
+    public boolean f21437s;
+
+    /* JADX INFO: renamed from: t, reason: collision with root package name */
+    public M f21438t;
+
+    /* JADX INFO: renamed from: u, reason: collision with root package name */
+    public i f21439u;
+
+    /* JADX INFO: renamed from: v, reason: collision with root package name */
+    public InterfaceC1649c f21440v;
+
+    /* JADX INFO: renamed from: w, reason: collision with root package name */
+    public boolean f21441w;
+
+    /* JADX INFO: renamed from: x, reason: collision with root package name */
+    public C1264i f21442x;
+
+    /* JADX INFO: renamed from: y, reason: collision with root package name */
+    public q0 f21443y;
+    public InterfaceC2299l z;
+
+    @Override // S0.o
+    public final boolean H0() {
+        return false;
+    }
+
+    @Override // S0.o
+    public final void K0() {
+        this.f21434C = W0();
+        V0();
+        if (this.f21443y == null) {
+            r0 r0Var = this.f21435q;
+            C1264i c1264i = this.f21441w ? this.f21433B : this.f21442x;
+            q0 q0Var = new q0(c1264i, this.f21440v, this.f21438t, this.f21436r, r0Var, this.f21439u, this.f21437s, this.f21434C);
+            S0(q0Var);
+            this.f21443y = q0Var;
+        }
+    }
+
+    @Override // S0.o
+    public final void L0() {
+        InterfaceC2299l interfaceC2299l = this.z;
+        if (interfaceC2299l != null) {
+            T0(interfaceC2299l);
+        }
+    }
+
+    public final void V0() {
+        InterfaceC2299l interfaceC2299l = this.z;
+        if (interfaceC2299l != null) {
+            if (((o) interfaceC2299l).f12647a.f12658n) {
+                return;
             }
-
-            @Override // Ne.a
-            public final Object invoke() {
-                int iH;
-                switch (i10) {
-                    case 0:
-                        iH = this.f22131b.f22136o.h();
-                        break;
-                    default:
-                        iH = this.f22131b.f22136o.g();
-                        break;
-                }
-                return Float.valueOf(iH);
+            S0(interfaceC2299l);
+            return;
+        }
+        if (this.f21441w) {
+            AbstractC2293f.r(this, new r(13, this));
+        }
+        C1264i c1264i = this.f21441w ? this.f21433B : this.f21442x;
+        if (c1264i != null) {
+            AbstractC2300m abstractC2300m = c1264i.f21394i;
+            if (abstractC2300m.f12647a.f12658n) {
+                return;
             }
-        }, new a(this) { // from class: c0.m0
+            S0(abstractC2300m);
+            this.z = abstractC2300m;
+        }
+    }
 
-            /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ n0 f22131b;
+    public final boolean W0() {
+        m mVar = m.f9962a;
+        if (this.f12658n) {
+            mVar = AbstractC2293f.v(this).f43678y;
+        }
+        return mVar != m.f9963b || this.f21436r == EnumC1646a0.f33257a;
+    }
 
-            {
-                this.f22131b = this;
-            }
+    @Override // p234q1.InterfaceC2299l
+    public final void X() {
+        boolean zW0 = W0();
+        if (this.f21434C != zW0) {
+            this.f21434C = zW0;
+            r0 r0Var = this.f21435q;
+            EnumC1646a0 enumC1646a0 = this.f21436r;
+            boolean z = this.f21441w;
+            C1264i c1264i = z ? this.f21433B : this.f21442x;
+            X0(c1264i, this.f21440v, this.f21438t, enumC1646a0, r0Var, this.f21439u, z, this.f21437s);
+        }
+    }
 
-            @Override // Ne.a
-            public final Object invoke() {
-                int iH;
-                switch (i11) {
-                    case 0:
-                        iH = this.f22131b.f22136o.h();
-                        break;
-                    default:
-                        iH = this.f22131b.f22136o.g();
-                        break;
-                }
-                return Float.valueOf(iH);
-            }
-        });
-        if (this.f22137p) {
-            t tVar2 = q.f48361u;
-            e eVar2 = eVarArr2[12];
-            tVar2.a(semanticsConfiguration, hVar);
+    public final void X0(C1264i c1264i, InterfaceC1649c interfaceC1649c, M m4, EnumC1646a0 enumC1646a0, r0 r0Var, i iVar, boolean z, boolean z2) {
+        boolean z10;
+        this.f21435q = r0Var;
+        this.f21436r = enumC1646a0;
+        boolean z11 = true;
+        if (this.f21441w != z) {
+            this.f21441w = z;
+            z10 = true;
         } else {
-            t tVar3 = q.f48360t;
-            e eVar3 = eVarArr2[11];
-            tVar3.a(semanticsConfiguration, hVar);
+            z10 = false;
         }
-    }
-
-    @Override // p236q1.InterfaceC2301x
-    public final Q b(S s10, O o5, long j) {
-        b.l(j, this.f22137p ? EnumC1624b0.f32777a : EnumC1624b0.f32778b);
-        boolean z = this.f22137p;
-        int iH = NetworkUtil.UNAVAILABLE;
-        int iG = z ? Integer.MAX_VALUE : N1.a.g(j);
-        if (this.f22137p) {
-            iH = N1.a.h(j);
+        if (k.a(this.f21442x, c1264i)) {
+            z11 = false;
+        } else {
+            this.f21442x = c1264i;
         }
-        c0 c0VarB = o5.B(N1.a.a(0, iH, 0, iG, 5, j));
-        int i10 = c0VarB.f42617a;
-        int iH2 = N1.a.h(j);
-        if (i10 > iH2) {
-            i10 = iH2;
-        }
-        int i11 = c0VarB.f42618b;
-        int iG2 = N1.a.g(j);
-        if (i11 > iG2) {
-            i11 = iG2;
-        }
-        int i12 = c0VarB.f42618b - i11;
-        int i13 = c0VarB.f42617a - i10;
-        if (!this.f22137p) {
-            i12 = i13;
-        }
-        p0 p0Var = this.f22136o;
-        p0Var.f22157d.i(i12);
-        g gVarT = Q4.a.t();
-        d dVarE = gVarT != null ? gVarT.e() : null;
-        g gVarV = Q4.a.v(gVarT);
-        try {
-            if (p0Var.h() > i12) {
-                p0Var.f22154a.i(i12);
+        if (z10 || (z11 && !z)) {
+            InterfaceC2299l interfaceC2299l = this.z;
+            if (interfaceC2299l != null) {
+                T0(interfaceC2299l);
             }
-            Q4.a.D(gVarT, gVarV, dVarE);
-            this.f22136o.f22155b.i(this.f22137p ? i11 : i10);
-            return s10.F(i10, i11, p370ze.t.f49142a, new C0454o0(this, i12, c0VarB, 3));
-        } catch (Throwable th) {
-            Q4.a.D(gVarT, gVarV, dVarE);
-            throw th;
+            this.z = null;
+            V0();
+        }
+        this.f21437s = z2;
+        this.f21438t = m4;
+        this.f21439u = iVar;
+        this.f21440v = interfaceC1649c;
+        boolean zW0 = W0();
+        this.f21434C = zW0;
+        q0 q0Var = this.f21443y;
+        if (q0Var != null) {
+            q0Var.Z0(this.f21441w ? this.f21433B : this.f21442x, interfaceC1649c, m4, enumC1646a0, r0Var, iVar, z2, zW0);
         }
     }
 
-    @Override // p236q1.InterfaceC2301x
-    public final int b0(P p10, O o5, int i10) {
-        if (this.f22137p) {
-            i10 = NetworkUtil.UNAVAILABLE;
+    @Override // p234q1.i0
+    public final void o0() {
+        C1265j c1265j = (C1265j) AbstractC2293f.i(this, d0.f21353a);
+        if (k.a(c1265j, this.f21432A)) {
+            return;
         }
-        return o5.u(i10);
-    }
-
-    @Override // p236q1.InterfaceC2301x
-    public final int g(P p10, O o5, int i10) {
-        if (!this.f22137p) {
-            i10 = NetworkUtil.UNAVAILABLE;
+        this.f21432A = c1265j;
+        this.f21433B = null;
+        InterfaceC2299l interfaceC2299l = this.z;
+        if (interfaceC2299l != null) {
+            T0(interfaceC2299l);
         }
-        return o5.b(i10);
-    }
-
-    @Override // p236q1.InterfaceC2301x
-    public final int k0(P p10, O o5, int i10) {
-        if (this.f22137p) {
-            i10 = NetworkUtil.UNAVAILABLE;
+        this.z = null;
+        V0();
+        q0 q0Var = this.f21443y;
+        if (q0Var != null) {
+            r0 r0Var = this.f21435q;
+            EnumC1646a0 enumC1646a0 = this.f21436r;
+            C1264i c1264i = this.f21441w ? this.f21433B : this.f21442x;
+            q0Var.Z0(c1264i, this.f21440v, this.f21438t, enumC1646a0, r0Var, this.f21439u, this.f21437s, this.f21434C);
         }
-        return o5.s(i10);
-    }
-
-    @Override // p236q1.InterfaceC2301x
-    public final int w(P p10, O o5, int i10) {
-        if (!this.f22137p) {
-            i10 = NetworkUtil.UNAVAILABLE;
-        }
-        return o5.U(i10);
     }
 }

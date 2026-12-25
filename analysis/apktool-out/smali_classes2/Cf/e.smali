@@ -1,118 +1,236 @@
-.class public abstract LCf/e;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final LCf/e;
+.super LCf/Z;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final a:I
+.field public static final d:LCf/e;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 2
+
+    .line 1
+    new-instance v0, LCf/e;
+
+    .line 2
+    .line 3
+    sget-object v1, LCf/f;->a:LCf/f;
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, LCf/Z;-><init>(Lyf/b;)V
+
+    .line 6
+    .line 7
+    .line 8
+    sput-object v0, LCf/e;->d:LCf/e;
+
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final d(Ljava/lang/Object;)I
+    .locals 1
+
+    .line 1
+    check-cast p1, [Z
+
+    .line 2
+    .line 3
+    const-string v0, "<this>"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    array-length p1, p1
+
+    .line 9
+    return p1
+.end method
+
+.method public final g(LBf/a;ILjava/lang/Object;)V
+    .locals 2
+
+    .line 1
+    check-cast p3, LCf/d;
+
+    .line 2
+    .line 3
+    const-string v0, "builder"
+
+    .line 4
+    .line 5
+    invoke-static {p3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v0, p0, LCf/Z;->c:LCf/Y;
+
+    .line 9
+    .line 10
+    invoke-interface {p1, v0, p2}, LBf/a;->q(LAf/g;I)Z
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    invoke-static {p3}, LCf/X;->c(LCf/X;)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object p2, p3, LCf/d;->a:[Z
+
+    .line 18
+    .line 19
+    iget v0, p3, LCf/d;->b:I
+
+    .line 20
+    .line 21
+    add-int/lit8 v1, v0, 0x1
+
+    .line 22
+    .line 23
+    iput v1, p3, LCf/d;->b:I
+
+    .line 24
+    .line 25
+    aput-boolean p1, p2, v0
+
+    .line 26
+    .line 27
+    return-void
+.end method
+
+.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    check-cast p1, [Z
+
+    .line 2
+    .line 3
+    const-string v0, "<this>"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    new-instance v0, LCf/d;
+
+    .line 9
+    .line 10
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 11
+    .line 12
+    .line 13
+    iput-object p1, v0, LCf/d;->a:[Z
+
+    .line 14
+    .line 15
+    array-length p1, p1
+
+    .line 16
+    iput p1, v0, LCf/d;->b:I
+
+    .line 17
+    .line 18
+    const/16 p1, 0xa
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, p1}, LCf/d;->b(I)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-object v0
+.end method
+
+.method public final j()Ljava/lang/Object;
+    .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    :try_start_0
-    const-string v1, "kotlinx.serialization.json.pool.size"
+    new-array v0, v0, [Z
 
     .line 3
     .line 4
-    invoke-static {v1}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
+    return-object v0
+.end method
 
+.method public final k(LBf/b;Ljava/lang/Object;I)V
+    .locals 3
+
+    .line 1
+    check-cast p2, [Z
+
+    .line 2
+    .line 3
+    const-string v0, "encoder"
+
+    .line 4
     .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 6
     .line 7
-    move-result-object v1
-
     .line 8
-    if-eqz v1, :cond_0
+    const-string v0, "content"
 
     .line 9
     .line 10
-    invoke-static {v1}, LXe/v;->i0(Ljava/lang/String;)Ljava/lang/Integer;
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 11
     .line 12
     .line 13
-    move-result-object v1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    const/4 v0, 0x0
 
     .line 14
-    goto :goto_1
+    :goto_0
+    if-ge v0, p3, :cond_0
 
     .line 15
-    :catchall_0
-    move-exception v1
-
     .line 16
-    goto :goto_0
+    iget-object v1, p0, LCf/Z;->c:LCf/Y;
 
     .line 17
-    :cond_0
-    move-object v1, v0
-
     .line 18
-    goto :goto_1
+    aget-boolean v2, p2, v0
 
     .line 19
-    :goto_0
-    invoke-static {v1}, Lm5/b;->p(Ljava/lang/Throwable;)Lye/m;
-
     .line 20
+    invoke-interface {p1, v1, v0, v2}, LBf/b;->w(LAf/g;IZ)V
+
     .line 21
     .line 22
-    move-result-object v1
-
     .line 23
-    :goto_1
-    instance-of v2, v1, Lye/m;
+    add-int/lit8 v0, v0, 0x1
 
     .line 24
     .line 25
-    if-eqz v2, :cond_1
+    goto :goto_0
 
     .line 26
-    .line 27
-    goto :goto_2
-
-    .line 28
-    :cond_1
-    move-object v0, v1
-
-    .line 29
-    :goto_2
-    check-cast v0, Ljava/lang/Integer;
-
-    .line 30
-    .line 31
-    if-eqz v0, :cond_2
-
-    .line 32
-    .line 33
-    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v0
-
-    .line 37
-    goto :goto_3
-
-    .line 38
-    :cond_2
-    const/high16 v0, 0x200000
-
-    .line 39
-    .line 40
-    :goto_3
-    sput v0, LCf/e;->a:I
-
-    .line 41
-    .line 42
+    :cond_0
     return-void
 .end method

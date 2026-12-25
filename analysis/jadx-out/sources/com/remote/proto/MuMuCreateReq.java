@@ -1,13 +1,13 @@
 package com.remote.proto;
 
-import D5.a;
 import com.netease.ntunisdk.base.ConstProp;
-import p027bc.C1228a4;
-import p027bc.C1318k4;
-import p027bc.U3;
-import p027bc.Z3;
+import p057dc.C1418a4;
+import p057dc.C1508k4;
+import p057dc.U3;
+import p057dc.Z3;
+import p143je.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class MuMuCreateReq extends MuMuOperateReq {
     public MuMuCreateReq() {
@@ -15,8 +15,8 @@ public final class MuMuCreateReq extends MuMuOperateReq {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    @Override // p277t5.a
-    public final U3 q() {
-        return U3.c(super.q(), null, null, new C1318k4(null, new C1228a4(a.M(1), Z3.kMumuControlCreate), null == true ? 1 : 0, ConstProp.NT_SHARE_TYPE_GODLIKE_FRIEND), null, null, null, null, null, null, null, null, null, null, 536870879);
+    @Override // android.support.v4.media.session.f
+    public final U3 u() {
+        return U3.c(super.u(), null, null, new C1508k4(null, new C1418a4(c.M(1), Z3.kMumuControlCreate), null == true ? 1 : 0, ConstProp.NT_SHARE_TYPE_GODLIKE_FRIEND), null, null, null, null, null, null, null, null, null, null, 536870879);
     }
 }

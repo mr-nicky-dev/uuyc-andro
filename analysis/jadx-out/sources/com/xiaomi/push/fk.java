@@ -8,13 +8,13 @@ import android.content.Context;
 import android.os.SystemClock;
 import com.xiaomi.push.service.XMJobService;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @TargetApi(21)
 public class fk implements fi.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    JobScheduler f31317a;
+    JobScheduler f30534a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     Context f352a;
@@ -24,7 +24,7 @@ public class fk implements fi.a {
 
     public fk(Context context) {
         this.f352a = context;
-        this.f31317a = (JobScheduler) context.getSystemService("jobscheduler");
+        this.f30534a = (JobScheduler) context.getSystemService("jobscheduler");
     }
 
     public void a(long j) {
@@ -33,7 +33,7 @@ public class fk implements fi.a {
         builder.setOverrideDeadline(j);
         builder.setRequiredNetworkType(1);
         com.xiaomi.channel.commonutils.logger.b.c("schedule Job = " + builder.build().getId() + " in " + j);
-        this.f31317a.schedule(builder.build());
+        this.f30534a.schedule(builder.build());
     }
 
     @Override // com.xiaomi.push.fi.a
@@ -52,12 +52,12 @@ public class fk implements fi.a {
     @Override // com.xiaomi.push.fi.a
     public void a() {
         this.f353a = false;
-        this.f31317a.cancel(1);
+        this.f30534a.cancel(1);
     }
 
     @Override // com.xiaomi.push.fi.a
     /* JADX INFO: renamed from: a */
-    public boolean mo489a() {
+    public boolean mo488a() {
         return this.f353a;
     }
 }

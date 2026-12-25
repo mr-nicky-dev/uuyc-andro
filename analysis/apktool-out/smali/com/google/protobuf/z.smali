@@ -1,6 +1,6 @@
 .class public final Lcom/google/protobuf/z;
 .super Lcom/google/protobuf/N1;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/google/protobuf/Q2;
@@ -793,7 +793,7 @@
 
     .line 265
     .line 266
-    invoke-interface {v1}, Lcom/google/protobuf/s2;->k()Lcom/google/protobuf/s2;
+    invoke-interface {v1}, Lcom/google/protobuf/s2;->j()Lcom/google/protobuf/s2;
 
     .line 267
     .line 268

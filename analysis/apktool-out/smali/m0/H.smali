@@ -1,10 +1,10 @@
 .class public final Lm0/H;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/List;
-.implements LPe/a;
+.implements LRe/a;
 
 
 # instance fields
@@ -366,9 +366,9 @@
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 2
-    new-instance v1, LAe/a;
+    new-instance v1, LCe/a;
 
-    invoke-direct {v1, v0, p1}, LAe/a;-><init>(Landroidx/compose/runtime/snapshots/SnapshotStateList;I)V
+    invoke-direct {v1, v0, p1}, LCe/a;-><init>(Landroidx/compose/runtime/snapshots/SnapshotStateList;I)V
 
     return-object v1
 .end method
@@ -581,7 +581,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p0}, LOe/j;->a(Ljava/util/Collection;)[Ljava/lang/Object;
+    invoke-static {p0}, LQe/j;->a(Ljava/util/Collection;)[Ljava/lang/Object;
 
     move-result-object v0
 
@@ -592,7 +592,7 @@
     .locals 0
 
     .line 2
-    invoke-static {p0, p1}, LOe/j;->b(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-static {p0, p1}, LQe/j;->b(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
 
     move-result-object p1
 

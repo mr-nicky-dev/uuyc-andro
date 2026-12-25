@@ -1,70 +1,66 @@
 package R2;
 
-import H2.s;
-import Z.AbstractC0978a;
-import androidx.leanback.app.C1161d;
+import A0.AbstractC0055b;
+import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class b {
+public class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final a f12472a;
+    public final String f12485a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final a f12473b;
+    public final boolean f12486b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final s f12474c;
+    public final boolean f12487c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final C1161d f12475d;
+    public int f12488d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f12476e;
+    public int f12489e;
 
-    public b(a aVar, a aVar2, s sVar) {
-        this.f12476e = 0;
-        if (sVar == null) {
-            throw new IllegalArgumentException();
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public ArrayList f12490f;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public ArrayList f12491g;
+
+    public b(String str) {
+        this(str, false, true);
+    }
+
+    public final void a(c cVar) {
+        if (this.f12490f == null) {
+            this.f12490f = new ArrayList();
         }
-        this.f12472a = aVar;
-        this.f12473b = aVar2;
-        this.f12474c = sVar;
-        this.f12475d = null;
+        this.f12490f.add(cVar);
+    }
+
+    public final void b(c cVar) {
+        if (this.f12491g == null) {
+            this.f12491g = new ArrayList();
+        }
+        this.f12491g.add(cVar);
     }
 
     public final String toString() {
-        String str;
-        s sVar = this.f12474c;
-        if (sVar != null) {
-            str = sVar.f6947a;
-        } else {
-            str = this.f12475d != null ? "EntranceTransitionNotSupport" : "auto";
-        }
         StringBuilder sb2 = new StringBuilder("[");
-        sb2.append(this.f12472a.f12465a);
-        sb2.append(" -> ");
-        return AbstractC0978a.o(sb2, this.f12473b.f12465a, " <", str, ">]");
+        sb2.append(this.f12485a);
+        sb2.append(" ");
+        return AbstractC0055b.n(sb2, "]", this.f12488d);
     }
 
-    public b(a aVar, a aVar2) {
-        this.f12476e = 0;
-        this.f12472a = aVar;
-        this.f12473b = aVar2;
-        this.f12474c = null;
-        this.f12475d = null;
+    public b(String str, boolean z, boolean z2) {
+        this.f12488d = 0;
+        this.f12489e = 0;
+        this.f12485a = str;
+        this.f12486b = z;
+        this.f12487c = z2;
     }
 
-    public b(a aVar, a aVar2, C1161d c1161d) {
-        this.f12476e = 0;
-        if (c1161d != null) {
-            this.f12472a = aVar;
-            this.f12473b = aVar2;
-            this.f12474c = null;
-            this.f12475d = c1161d;
-            return;
-        }
-        throw new IllegalArgumentException();
+    public void c() {
     }
 }

@@ -1,48 +1,35 @@
 package Na;
 
-import A0.AbstractC0055b;
-import Oe.k;
-import p286u.AbstractC2594p;
-
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f9984a;
+    public static final a f10141a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final long f9985b;
+    public static final a f10142b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final String f9986c;
+    public static final /* synthetic */ a[] f10143c;
 
-    public a(long j, String str, String str2) {
-        this.f9984a = str;
-        this.f9985b = j;
-        this.f9986c = str2;
+    static {
+        a aVar = new a("RENAME", 0);
+        f10141a = aVar;
+        a aVar2 = new a("SKIP", 1);
+        f10142b = aVar2;
+        a[] aVarArr = {aVar, aVar2, new a("OVERRIDE", 2)};
+        f10143c = aVarArr;
+        F.h.t(aVarArr);
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof a)) {
-            return false;
-        }
-        a aVar = (a) obj;
-        return k.a(this.f9984a, aVar.f9984a) && this.f9985b == aVar.f9985b && k.a(this.f9986c, aVar.f9986c);
+    public static a valueOf(String str) {
+        return (a) Enum.valueOf(a.class, str);
     }
 
-    public final int hashCode() {
-        return this.f9986c.hashCode() + AbstractC0055b.c(this.f9984a.hashCode() * 31, 31, this.f9985b);
-    }
-
-    public final String toString() {
-        StringBuilder sb2 = new StringBuilder("FileInfo(displayName=");
-        sb2.append(this.f9984a);
-        sb2.append(", size=");
-        sb2.append(this.f9985b);
-        return AbstractC2594p.g(sb2, ", mineType=", this.f9986c, ")");
+    public static a[] values() {
+        return (a[]) f10143c.clone();
     }
 }

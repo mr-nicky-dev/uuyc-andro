@@ -1,24 +1,24 @@
 package M1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final float f9031a;
+    public final float f9288a;
 
     public final boolean equals(Object obj) {
         if (obj instanceof a) {
-            return Float.compare(this.f9031a, ((a) obj).f9031a) == 0;
+            return Float.compare(this.f9288a, ((a) obj).f9288a) == 0;
         }
         return false;
     }
 
     public final int hashCode() {
-        return Float.hashCode(this.f9031a);
+        return Float.hashCode(this.f9288a);
     }
 
     public final String toString() {
-        return "BaselineShift(multiplier=" + this.f9031a + ')';
+        return "BaselineShift(multiplier=" + this.f9288a + ')';
     }
 }

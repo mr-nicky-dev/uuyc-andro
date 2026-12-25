@@ -1,6 +1,6 @@
 .class public final LS0/m;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LS0/p;
@@ -33,7 +33,14 @@
 
 
 # virtual methods
-.method public final a(LNe/d;)Z
+.method public final b(LPe/f;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    return-object p2
+.end method
+
+.method public final c(LPe/d;)Z
     .locals 0
 
     .line 1
@@ -41,13 +48,6 @@
 
     .line 2
     return p1
-.end method
-
-.method public final c(LNe/f;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    return-object p2
 .end method
 
 .method public final f(LS0/p;)LS0/p;

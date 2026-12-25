@@ -1,5 +1,6 @@
 package com.meizu.cloud.pushsdk.platform.b;
 
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.content.Intent;
 import android.content.pm.ResolveInfo;
@@ -10,48 +11,47 @@ import com.meizu.cloud.pushsdk.constants.PushConstants;
 import com.meizu.cloud.pushsdk.platform.message.BasicPushStatus;
 import java.util.List;
 import java.util.concurrent.ScheduledExecutorService;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public abstract class c<T extends BasicPushStatus> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    protected final Context f27101a;
+    protected final Context f26330a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    protected String f27102b;
+    protected String f26331b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    protected String f27103c;
+    protected String f26332c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    protected String f27104d;
+    protected String f26333d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    protected final com.meizu.cloud.pushsdk.platform.a.a f27105e;
+    protected final com.meizu.cloud.pushsdk.platform.a.a f26334e;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private ScheduledExecutorService f27108h;
+    private ScheduledExecutorService f26337h;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    protected boolean f27106f = true;
+    protected boolean f26335f = true;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    protected boolean f27107g = true;
+    protected boolean f26336g = true;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private String f27109i = null;
+    private String f26338i = null;
 
     public c(Context context, String str, String str2, com.meizu.cloud.pushsdk.platform.a.a aVar, ScheduledExecutorService scheduledExecutorService) {
-        this.f27108h = scheduledExecutorService;
-        this.f27101a = context;
-        this.f27102b = str;
-        this.f27103c = str2;
-        this.f27105e = aVar;
+        this.f26337h = scheduledExecutorService;
+        this.f26330a = context;
+        this.f26331b = str;
+        this.f26332c = str2;
+        this.f26334e = aVar;
     }
 
     private boolean h() {
-        return this.f27107g && !this.f27101a.getPackageName().equals(this.f27109i);
+        return this.f26336g && !this.f26330a.getPackageName().equals(this.f26338i);
     }
 
     public String a(Context context, String str) {
@@ -62,18 +62,18 @@ public abstract class c<T extends BasicPushStatus> {
                 for (ResolveInfo resolveInfo : listQueryIntentServices) {
                     if (PushConstants.PUSH_PACKAGE_NAME.equals(resolveInfo.serviceInfo.packageName)) {
                         ServiceInfo serviceInfo = resolveInfo.serviceInfo;
-                        this.f27109i = serviceInfo.packageName;
+                        this.f26338i = serviceInfo.packageName;
                         str2 = serviceInfo.name;
                         break;
                     }
                 }
                 if (TextUtils.isEmpty(str2) && listQueryIntentServices.size() > 0) {
-                    this.f27109i = listQueryIntentServices.get(0).serviceInfo.packageName;
+                    this.f26338i = listQueryIntentServices.get(0).serviceInfo.packageName;
                     str2 = listQueryIntentServices.get(0).serviceInfo.name;
                 }
             }
         }
-        DebugLogger.i("Strategy", "current process packageName " + this.f27109i);
+        DebugLogger.i("Strategy", "current process packageName " + this.f26338i);
         return str2;
     }
 
@@ -84,17 +84,17 @@ public abstract class c<T extends BasicPushStatus> {
     public abstract T b();
 
     public void b(String str) {
-        this.f27102b = str;
+        this.f26331b = str;
     }
 
     public abstract Intent c();
 
     public void c(String str) {
-        this.f27103c = str;
+        this.f26332c = str;
     }
 
     public void d(String str) {
-        this.f27104d = str;
+        this.f26333d = str;
     }
 
     public abstract T e();
@@ -104,7 +104,7 @@ public abstract class c<T extends BasicPushStatus> {
     public abstract int g();
 
     public boolean k() {
-        return this.f27107g && this.f27106f && !TextUtils.isEmpty(a(this.f27101a, PushConstants.MZ_PUSH_MANAGER_SERVICE_ACTION));
+        return this.f26336g && this.f26335f && !TextUtils.isEmpty(a(this.f26330a, PushConstants.MZ_PUSH_MANAGER_SERVICE_ACTION));
     }
 
     public boolean l() {
@@ -112,7 +112,7 @@ public abstract class c<T extends BasicPushStatus> {
     }
 
     public boolean m() {
-        ScheduledExecutorService scheduledExecutorService = this.f27108h;
+        ScheduledExecutorService scheduledExecutorService = this.f26337h;
         if (scheduledExecutorService == null) {
             return n();
         }
@@ -153,7 +153,7 @@ public abstract class c<T extends BasicPushStatus> {
                         a(intent);
                     }
                 }
-                com.meizu.cloud.pushsdk.a.a(this.f27101a);
+                com.meizu.cloud.pushsdk.a.a(this.f26330a);
             } else {
                 basicPushStatusF = e();
                 DebugLogger.i("Strategy", "real response status " + basicPushStatusF);
@@ -207,11 +207,11 @@ public abstract class c<T extends BasicPushStatus> {
 
     public void a(Intent intent) {
         try {
-            intent.setPackage(this.f27109i);
+            intent.setPackage(this.f26338i);
             intent.setAction(PushConstants.MZ_PUSH_MANAGER_SERVICE_ACTION);
-            this.f27101a.startService(intent);
+            this.f26330a.startService(intent);
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("start RemoteService error "), "Strategy");
+            AbstractC0945a.y(e5, new StringBuilder("start RemoteService error "), "Strategy");
         }
     }
 
@@ -220,10 +220,10 @@ public abstract class c<T extends BasicPushStatus> {
     }
 
     public void a(boolean z) {
-        this.f27106f = z;
+        this.f26335f = z;
     }
 
-    private boolean a(int i10) {
-        return i10 >= 110000 && i10 <= 200000;
+    private boolean a(int i7) {
+        return i7 >= 110000 && i7 <= 200000;
     }
 }

@@ -1,6 +1,6 @@
 .class public final Lcom/termux/view/TerminalView;
 .super Landroid/view/View;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,15 +8,15 @@
 
 
 # instance fields
-.field public a:Lje/g;
+.field public a:Lle/g;
 
-.field public b:Lje/e;
+.field public b:Lle/e;
 
-.field public c:Lke/b;
+.field public c:Lme/b;
 
-.field public d:Lke/d;
+.field public d:Lme/d;
 
-.field public e:Lle/c;
+.field public e:Lne/c;
 
 .field public f:Landroid/os/Handler;
 
@@ -114,7 +114,7 @@
 
     .line 28
     .line 29
-    const/4 v0, 0x6
+    const/4 v0, 0x7
 
     .line 30
     invoke-direct {p2, v0, p0}, Lio/sentry/android/replay/capture/d;-><init>(ILjava/lang/Object;)V
@@ -130,7 +130,7 @@
 
     .line 36
     .line 37
-    new-instance v0, Lr8/c;
+    new-instance v0, Lr8/b;
 
     .line 38
     .line 39
@@ -139,7 +139,7 @@
     .line 40
     .line 41
     .line 42
-    iput-object p0, v0, Lr8/c;->b:Ljava/lang/Object;
+    iput-object p0, v0, Lr8/b;->b:Ljava/lang/Object;
 
     .line 43
     .line 44
@@ -156,14 +156,14 @@
 
     .line 50
     .line 51
-    new-instance v1, LQ9/E;
+    new-instance v1, LS/a;
 
     .line 52
     .line 53
     const/4 v2, 0x5
 
     .line 54
-    invoke-direct {v1, v2, p2}, LQ9/E;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p2}, LS/a;-><init>(ILjava/lang/Object;)V
 
     .line 55
     .line 56
@@ -183,11 +183,11 @@
 
     .line 63
     .line 64
-    new-instance v1, Lke/a;
+    new-instance v1, Lme/a;
 
     .line 65
     .line 66
-    invoke-direct {v1, p2}, Lke/a;-><init>(LF0/T;)V
+    invoke-direct {v1, p2}, Lme/a;-><init>(LF0/T;)V
 
     .line 67
     .line 68
@@ -201,14 +201,14 @@
 
     .line 73
     .line 74
-    new-instance v1, LYd/l;
+    new-instance v1, Lae/k;
 
     .line 75
     .line 76
     const/4 v2, 0x1
 
     .line 77
-    invoke-direct {v1, v2, p2}, LYd/l;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p2}, Lae/k;-><init>(ILjava/lang/Object;)V
 
     .line 78
     .line 79
@@ -297,11 +297,11 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lje/e;->l:Lje/b;
+    iget-object v1, v0, Lle/e;->l:Lle/b;
 
     .line 4
     .line 5
@@ -309,11 +309,11 @@
 
     .line 6
     .line 7
-    iget v3, v0, Lje/e;->f:I
+    iget v3, v0, Lle/e;->f:I
 
     .line 8
     .line 9
-    iget v0, v0, Lje/e;->e:I
+    iget v0, v0, Lle/e;->e:I
 
     .line 10
     .line 11
@@ -323,7 +323,7 @@
     const/4 v4, 0x0
 
     .line 13
-    invoke-virtual {v1, v4, v2, v3, v0}, Lje/b;->g(IIII)Ljava/lang/String;
+    invoke-virtual {v1, v4, v2, v3, v0}, Lle/b;->g(IIII)Ljava/lang/String;
 
     .line 14
     .line 15
@@ -338,7 +338,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 2
     .line 3
@@ -346,7 +346,7 @@
 
     .line 4
     .line 5
-    iget-object v0, v0, Lle/c;->l:Landroid/view/ActionMode;
+    iget-object v0, v0, Lne/c;->l:Landroid/view/ActionMode;
 
     .line 6
     .line 7
@@ -378,7 +378,7 @@
 
     .line 6
     .line 7
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->a:Lje/g;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->a:Lle/g;
 
     .line 8
     .line 9
@@ -398,7 +398,7 @@
     move-result-object p1
 
     .line 17
-    invoke-virtual {v0, p1}, Lje/g;->e(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lle/g;->e(Ljava/lang/String;)V
 
     .line 18
     .line 19
@@ -488,11 +488,11 @@
 
     .line 14
     .line 15
-    iget-object v4, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v4, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 16
     .line 17
-    invoke-virtual {v4}, Lje/e;->m()Z
+    invoke-virtual {v4}, Lle/e;->m()Z
 
     .line 18
     .line 19
@@ -530,15 +530,15 @@
 
     .line 34
     :cond_2
-    iget-object v4, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v4, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 35
     .line 36
-    iget-object v5, v4, Lje/e;->l:Lje/b;
+    iget-object v5, v4, Lle/e;->l:Lle/b;
 
     .line 37
     .line 38
-    iget-object v4, v4, Lje/e;->k:Lje/b;
+    iget-object v4, v4, Lle/e;->k:Lle/b;
 
     .line 39
     .line 40
@@ -572,7 +572,7 @@
 
     .line 53
     :cond_4
-    iget v4, v5, Lje/b;->e:I
+    iget v4, v5, Lle/b;->e:I
 
     .line 54
     .line 55
@@ -663,11 +663,11 @@
     move-result v0
 
     .line 5
-    iget-object v1, p0, Lcom/termux/view/TerminalView;->c:Lke/b;
+    iget-object v1, p0, Lcom/termux/view/TerminalView;->c:Lme/b;
 
     .line 6
     .line 7
-    iget v1, v1, Lke/b;->d:F
+    iget v1, v1, Lme/b;->d:F
 
     .line 8
     .line 9
@@ -685,11 +685,11 @@
     move-result p1
 
     .line 15
-    iget-object v1, p0, Lcom/termux/view/TerminalView;->c:Lke/b;
+    iget-object v1, p0, Lcom/termux/view/TerminalView;->c:Lme/b;
 
     .line 16
     .line 17
-    iget v2, v1, Lke/b;->g:I
+    iget v2, v1, Lme/b;->g:I
 
     .line 18
     .line 19
@@ -699,7 +699,7 @@
     sub-float/2addr p1, v2
 
     .line 21
-    iget v1, v1, Lke/b;->e:I
+    iget v1, v1, Lme/b;->e:I
 
     .line 22
     .line 23
@@ -739,7 +739,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 2
     .line 3
@@ -754,7 +754,7 @@
 
     .line 7
     :cond_0
-    iget v0, v0, Lje/e;->e:I
+    iget v0, v0, Lle/e;->e:I
 
     .line 8
     .line 9
@@ -765,7 +765,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 2
     .line 3
@@ -780,15 +780,15 @@
 
     .line 7
     :cond_0
-    iget-object v1, v0, Lje/e;->l:Lje/b;
+    iget-object v1, v0, Lle/e;->l:Lle/b;
 
     .line 8
     .line 9
-    iget v2, v1, Lje/b;->e:I
+    iget v2, v1, Lle/b;->e:I
 
     .line 10
     .line 11
-    iget v1, v1, Lje/b;->c:I
+    iget v1, v1, Lle/b;->c:I
 
     .line 12
     .line 13
@@ -802,7 +802,7 @@
     add-int/2addr v2, v1
 
     .line 17
-    iget v0, v0, Lje/e;->e:I
+    iget v0, v0, Lle/e;->e:I
 
     .line 18
     .line 19
@@ -816,7 +816,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 2
     .line 3
@@ -831,15 +831,15 @@
 
     .line 7
     :cond_0
-    iget-object v0, v0, Lje/e;->l:Lje/b;
+    iget-object v0, v0, Lle/e;->l:Lle/b;
 
     .line 8
     .line 9
-    iget v1, v0, Lje/b;->e:I
+    iget v1, v0, Lle/b;->e:I
 
     .line 10
     .line 11
-    iget v0, v0, Lje/b;->c:I
+    iget v0, v0, Lle/b;->c:I
 
     .line 12
     .line 13
@@ -853,7 +853,7 @@
     .locals 13
 
     .line 1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 2
     .line 3
@@ -864,7 +864,7 @@
 
     .line 5
     .line 6
-    iput-boolean v1, v0, Lje/e;->J:Z
+    iput-boolean v1, v0, Lle/e;->J:Z
 
     .line 7
     .line 8
@@ -953,11 +953,11 @@
 
     .line 42
     .line 43
-    iget-object p1, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object p1, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 44
     .line 45
-    iget p1, p1, Lje/e;->e:I
+    iget p1, p1, Lle/e;->e:I
 
     .line 46
     .line 47
@@ -968,11 +968,11 @@
 
     .line 49
     :cond_3
-    iget-object p1, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object p1, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 50
     .line 51
-    iget p1, p1, Lje/e;->e:I
+    iget p1, p1, Lle/e;->e:I
 
     .line 52
     .line 53
@@ -992,15 +992,15 @@
     .line 60
     :cond_4
     :goto_2
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->a:Lje/g;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->a:Lle/g;
 
     .line 61
     .line 62
-    iget-object v0, v0, Lje/g;->a:Lje/e;
+    iget-object v0, v0, Lle/g;->a:Lle/e;
 
     .line 63
     .line 64
-    invoke-virtual {v0, v1}, Lje/e;->l(I)Z
+    invoke-virtual {v0, v1}, Lle/e;->l(I)Z
 
     .line 65
     .line 66
@@ -1012,7 +1012,7 @@
 
     .line 69
     .line 70
-    invoke-virtual {v0, v4}, Lje/e;->l(I)Z
+    invoke-virtual {v0, v4}, Lle/e;->l(I)Z
 
     .line 71
     .line 72
@@ -1020,7 +1020,7 @@
     move-result v0
 
     .line 74
-    invoke-static {p1, p2, v3, v0}, Lje/a;->a(IIZZ)Ljava/lang/String;
+    invoke-static {p1, p2, v3, v0}, Lle/a;->a(IIZZ)Ljava/lang/String;
 
     .line 75
     .line 76
@@ -1036,11 +1036,11 @@
 
     .line 81
     :cond_5
-    iget-object p2, p0, Lcom/termux/view/TerminalView;->a:Lje/g;
+    iget-object p2, p0, Lcom/termux/view/TerminalView;->a:Lle/g;
 
     .line 82
     .line 83
-    invoke-virtual {p2, p1}, Lje/g;->e(Ljava/lang/String;)V
+    invoke-virtual {p2, p1}, Lle/g;->e(Ljava/lang/String;)V
 
     .line 84
     .line 85
@@ -1060,7 +1060,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 6
     .line 7
@@ -1117,17 +1117,17 @@
     move-result-object v1
 
     .line 36
-    check-cast v0, LU7/e;
+    check-cast v0, LI4/c;
 
     .line 37
     .line 38
-    invoke-virtual {v0, v1}, LU7/e;->R(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, LI4/c;->t(Ljava/lang/String;)V
 
     .line 39
     .line 40
     .line 41
     :cond_0
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->a:Lje/g;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->a:Lle/g;
 
     .line 42
     .line 43
@@ -1140,7 +1140,7 @@
     .line 46
     .line 47
     :cond_1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 48
     .line 49
@@ -1151,7 +1151,7 @@
 
     .line 51
     .line 52
-    iput-boolean v1, v0, Lje/e;->J:Z
+    iput-boolean v1, v0, Lle/e;->J:Z
 
     .line 53
     .line 54
@@ -1163,23 +1163,23 @@
 
     .line 56
     .line 57
-    iget-object p2, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object p2, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 58
     .line 59
-    check-cast p2, LU7/e;
+    check-cast p2, LI4/c;
 
     .line 60
     .line 61
-    iget-object p2, p2, LU7/e;->a:Ljava/lang/Object;
+    iget-object p2, p2, LI4/c;->b:Ljava/lang/Object;
 
     .line 62
     .line 63
-    check-cast p2, Lbd/c;
+    check-cast p2, Ldd/b;
 
     .line 64
     .line 65
-    iget-boolean v2, p2, Lbd/c;->n:Z
+    iget-boolean v2, p2, Ldd/b;->n:Z
 
     .line 66
     .line 67
@@ -1187,7 +1187,7 @@
 
     .line 68
     .line 69
-    iput-boolean v0, p2, Lbd/c;->n:Z
+    iput-boolean v0, p2, Ldd/b;->n:Z
 
     .line 70
     .line 71
@@ -1216,23 +1216,23 @@
 
     .line 78
     .line 79
-    iget-object p3, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object p3, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 80
     .line 81
-    check-cast p3, LU7/e;
+    check-cast p3, LI4/c;
 
     .line 82
     .line 83
-    iget-object p3, p3, LU7/e;->a:Ljava/lang/Object;
+    iget-object p3, p3, LI4/c;->b:Ljava/lang/Object;
 
     .line 84
     .line 85
-    check-cast p3, Lbd/c;
+    check-cast p3, Ldd/b;
 
     .line 86
     .line 87
-    iget-boolean v2, p3, Lbd/c;->o:Z
+    iget-boolean v2, p3, Ldd/b;->o:Z
 
     .line 88
     .line 89
@@ -1240,7 +1240,7 @@
 
     .line 90
     .line 91
-    iput-boolean v0, p3, Lbd/c;->o:Z
+    iput-boolean v0, p3, Ldd/b;->o:Z
 
     .line 92
     .line 93
@@ -1265,7 +1265,7 @@
 
     .line 99
     :goto_3
-    iget-object v2, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v2, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 100
     .line 101
@@ -1580,11 +1580,11 @@
     .line 234
     :cond_1a
     :goto_b
-    iget-object p1, p0, Lcom/termux/view/TerminalView;->a:Lje/g;
+    iget-object p1, p0, Lcom/termux/view/TerminalView;->a:Lle/g;
 
     .line 235
     .line 236
-    iget-object p2, p1, Lje/g;->b:[B
+    iget-object p2, p1, Lle/g;->b:[B
 
     .line 237
     .line 238
@@ -1867,7 +1867,7 @@
 
     .line 367
     :goto_e
-    invoke-virtual {p1, p3, p2}, Lje/g;->d(I[B)V
+    invoke-virtual {p1, p3, p2}, Lle/g;->d(I[B)V
 
     .line 368
     .line 369
@@ -1909,7 +1909,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 2
     .line 3
@@ -1917,7 +1917,7 @@
 
     .line 4
     .line 5
-    iget-boolean v0, v0, Lle/c;->e:Z
+    iget-boolean v0, v0, Lne/c;->e:Z
 
     .line 6
     .line 7
@@ -1935,7 +1935,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 2
     .line 3
@@ -1947,11 +1947,11 @@
 
     .line 6
     :cond_0
-    iget-object v0, v0, Lje/e;->l:Lje/b;
+    iget-object v0, v0, Lle/e;->l:Lle/b;
 
     .line 7
     .line 8
-    iget v0, v0, Lje/b;->e:I
+    iget v0, v0, Lle/b;->e:I
 
     .line 9
     .line 10
@@ -1986,11 +1986,11 @@
 
     .line 23
     .line 24
-    iget-object v1, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v1, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 25
     .line 26
-    iget v1, v1, Lje/e;->N:I
+    iget v1, v1, Lle/e;->N:I
 
     .line 27
     .line 28
@@ -2024,7 +2024,7 @@
 
     .line 40
     .line 41
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 42
     .line 43
@@ -2032,25 +2032,25 @@
 
     .line 44
     .line 45
-    iget v3, v0, Lle/c;->j:I
+    iget v3, v0, Lne/c;->j:I
 
     .line 46
     .line 47
     sub-int/2addr v3, v1
 
     .line 48
-    iput v3, v0, Lle/c;->j:I
+    iput v3, v0, Lne/c;->j:I
 
     .line 49
     .line 50
-    iget v3, v0, Lle/c;->k:I
+    iget v3, v0, Lne/c;->k:I
 
     .line 51
     .line 52
     sub-int/2addr v3, v1
 
     .line 53
-    iput v3, v0, Lle/c;->k:I
+    iput v3, v0, Lne/c;->k:I
 
     .line 54
     .line 55
@@ -2086,11 +2086,11 @@
     .line 68
     :cond_5
     :goto_1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 69
     .line 70
-    iput v2, v0, Lje/e;->N:I
+    iput v2, v0, Lle/e;->N:I
 
     .line 71
     .line 72
@@ -2174,11 +2174,11 @@
     move-exception v1
 
     .line 19
-    iget-object v2, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v2, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 20
     .line 21
-    check-cast v2, LU7/e;
+    check-cast v2, LI4/c;
 
     .line 22
     .line 23
@@ -2195,7 +2195,7 @@
 
     .line 29
     .line 30
-    invoke-static {v3, v2, v1}, Lrb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v3, v2, v1}, Ltb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 31
     .line 32
@@ -2243,11 +2243,11 @@
     return-object v0
 .end method
 
-.method public getCurrentSession()Lje/g;
+.method public getCurrentSession()Lle/g;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->a:Lje/g;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->a:Lle/g;
 
     .line 2
     .line 3
@@ -2281,7 +2281,7 @@
 
     .line 6
     .line 7
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 8
     .line 9
@@ -2289,7 +2289,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {v0}, Lle/c;->a()Ljava/lang/String;
+    invoke-virtual {v0}, Lne/c;->a()Ljava/lang/String;
 
     .line 12
     .line 13
@@ -2311,7 +2311,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 2
     .line 3
@@ -2319,7 +2319,7 @@
 
     .line 4
     .line 5
-    iget-object v0, v0, Lle/c;->d:Ljava/lang/String;
+    iget-object v0, v0, Lne/c;->d:Ljava/lang/String;
 
     .line 6
     .line 7
@@ -2333,11 +2333,11 @@
     return-object v0
 .end method
 
-.method public getTextSelectionCursorController()Lle/c;
+.method public getTextSelectionCursorController()Lne/c;
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 2
     .line 3
@@ -2345,16 +2345,16 @@
 
     .line 4
     .line 5
-    new-instance v0, Lle/c;
+    new-instance v0, Lne/c;
 
     .line 6
     .line 7
-    invoke-direct {v0, p0}, Lle/c;-><init>(Lcom/termux/view/TerminalView;)V
+    invoke-direct {v0, p0}, Lne/c;-><init>(Lcom/termux/view/TerminalView;)V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iput-object v0, p0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 11
     .line 12
@@ -2370,7 +2370,7 @@
 
     .line 17
     .line 18
-    iget-object v1, p0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v1, p0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 19
     .line 20
@@ -2380,7 +2380,7 @@
     .line 22
     .line 23
     :cond_0
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 24
     .line 25
@@ -2505,11 +2505,11 @@
     .line 48
     :cond_2
     :goto_0
-    iget-object p1, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object p1, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 49
     .line 50
-    iget-object v4, p1, Lje/e;->m:Lje/g;
+    iget-object v4, p1, Lle/e;->m:Lle/g;
 
     .line 51
     .line 52
@@ -2521,7 +2521,7 @@
 
     .line 55
     :cond_3
-    iget v5, p1, Lje/e;->f:I
+    iget v5, p1, Lle/e;->f:I
 
     .line 56
     .line 57
@@ -2541,7 +2541,7 @@
 
     .line 63
     :cond_5
-    iget v5, p1, Lje/e;->e:I
+    iget v5, p1, Lle/e;->e:I
 
     .line 64
     .line 65
@@ -2565,7 +2565,7 @@
 
     .line 73
     .line 74
-    invoke-virtual {p1, v6}, Lje/e;->l(I)Z
+    invoke-virtual {p1, v6}, Lle/e;->l(I)Z
 
     .line 75
     .line 76
@@ -2585,7 +2585,7 @@
 
     .line 82
     .line 83
-    invoke-virtual {p1, v6}, Lje/e;->l(I)Z
+    invoke-virtual {p1, v6}, Lle/e;->l(I)Z
 
     .line 84
     .line 85
@@ -2680,7 +2680,7 @@
     move-result-object p1
 
     .line 130
-    invoke-virtual {v4, p1}, Lje/g;->e(Ljava/lang/String;)V
+    invoke-virtual {v4, p1}, Lle/g;->e(Ljava/lang/String;)V
 
     .line 131
     .line 132
@@ -2786,7 +2786,7 @@
 
     .line 173
     .line 174
-    invoke-virtual {v4, v2, v5}, Lje/g;->d(I[B)V
+    invoke-virtual {v4, v2, v5}, Lle/g;->d(I[B)V
 
     .line 175
     .line 176
@@ -2809,7 +2809,7 @@
     .line 3
     .line 4
     .line 5
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -2830,7 +2830,7 @@
 
     .line 12
     :try_start_1
-    iput-boolean v1, v0, Lje/e;->I:Z
+    iput-boolean v1, v0, Lle/e;->I:Z
 
     .line 13
     .line 14
@@ -2870,7 +2870,7 @@
 
     .line 30
     .line 31
-    invoke-virtual {v0, p1}, Lje/e;->l(I)Z
+    invoke-virtual {v0, p1}, Lle/e;->l(I)Z
 
     .line 32
     .line 33
@@ -2890,11 +2890,11 @@
 
     .line 40
     .line 41
-    iget-object p1, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object p1, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 42
     .line 43
-    check-cast p1, LU7/e;
+    check-cast p1, LI4/c;
 
     .line 44
     .line 45
@@ -2933,11 +2933,11 @@
 
     .line 56
     .line 57
-    iget-object p1, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object p1, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 58
     .line 59
-    check-cast p1, LU7/e;
+    check-cast p1, LI4/c;
 
     .line 60
     .line 61
@@ -2981,7 +2981,7 @@
 
     .line 80
     .line 81
-    iget-object p2, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object p2, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 82
     .line 83
@@ -2989,7 +2989,7 @@
 
     .line 84
     .line 85
-    invoke-direct {p1, p0, p2, v0}, LV3/i;-><init>(Lcom/termux/view/TerminalView;Lje/e;I)V
+    invoke-direct {p1, p0, p2, v0}, LV3/i;-><init>(Lcom/termux/view/TerminalView;Lle/e;I)V
 
     .line 86
     .line 87
@@ -3001,7 +3001,7 @@
     const/4 v0, 0x1
 
     .line 91
-    iput-boolean v0, p2, Lje/e;->I:Z
+    iput-boolean v0, p2, Lle/e;->I:Z
 
     .line 92
     .line 93
@@ -3079,11 +3079,11 @@
 
     .line 12
     .line 13
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 14
     .line 15
-    check-cast v0, LU7/e;
+    check-cast v0, LI4/c;
 
     .line 16
     .line 17
@@ -3114,7 +3114,7 @@
     .locals 5
 
     .line 1
-    invoke-virtual {p0}, Lcom/termux/view/TerminalView;->getTextSelectionCursorController()Lle/c;
+    invoke-virtual {p0}, Lcom/termux/view/TerminalView;->getTextSelectionCursorController()Lne/c;
 
     .line 2
     .line 3
@@ -3122,7 +3122,7 @@
     move-result-object v0
 
     .line 5
-    iget-boolean v1, v0, Lle/c;->e:Z
+    iget-boolean v1, v0, Lne/c;->e:Z
 
     .line 6
     .line 7
@@ -3142,7 +3142,7 @@
     move-result-wide v1
 
     .line 14
-    iget-wide v3, v0, Lle/c;->f:J
+    iget-wide v3, v0, Lne/c;->f:J
 
     .line 15
     .line 16
@@ -3166,7 +3166,7 @@
 
     .line 24
     :cond_1
-    iget-object v1, v0, Lle/c;->b:Lcom/termux/view/textselection/TextSelectionHandleView;
+    iget-object v1, v0, Lne/c;->b:Lcom/termux/view/textselection/TextSelectionHandleView;
 
     .line 25
     .line 26
@@ -3175,7 +3175,7 @@
     .line 27
     .line 28
     .line 29
-    iget-object v1, v0, Lle/c;->c:Lcom/termux/view/textselection/TextSelectionHandleView;
+    iget-object v1, v0, Lne/c;->c:Lcom/termux/view/textselection/TextSelectionHandleView;
 
     .line 30
     .line 31
@@ -3184,7 +3184,7 @@
     .line 32
     .line 33
     .line 34
-    iget-object v1, v0, Lle/c;->l:Landroid/view/ActionMode;
+    iget-object v1, v0, Lne/c;->l:Landroid/view/ActionMode;
 
     .line 35
     .line 36
@@ -3201,30 +3201,30 @@
     const/4 v1, -0x1
 
     .line 42
-    iput v1, v0, Lle/c;->k:I
+    iput v1, v0, Lne/c;->k:I
 
     .line 43
     .line 44
-    iput v1, v0, Lle/c;->i:I
+    iput v1, v0, Lne/c;->i:I
 
     .line 45
     .line 46
-    iput v1, v0, Lle/c;->j:I
+    iput v1, v0, Lne/c;->j:I
 
     .line 47
     .line 48
-    iput v1, v0, Lle/c;->h:I
+    iput v1, v0, Lne/c;->h:I
 
     .line 49
     .line 50
     const/4 v1, 0x0
 
     .line 51
-    iput-boolean v1, v0, Lle/c;->e:Z
+    iput-boolean v1, v0, Lne/c;->e:Z
 
     .line 52
     .line 53
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 54
     .line 55
@@ -3393,7 +3393,7 @@
 
     .line 12
     .line 13
-    iget-object v2, p0, Lcom/termux/view/TerminalView;->a:Lje/g;
+    iget-object v2, p0, Lcom/termux/view/TerminalView;->a:Lle/g;
 
     .line 14
     .line 15
@@ -3409,11 +3409,11 @@
     int-to-float v0, v0
 
     .line 20
-    iget-object v2, p0, Lcom/termux/view/TerminalView;->c:Lke/b;
+    iget-object v2, p0, Lcom/termux/view/TerminalView;->c:Lme/b;
 
     .line 21
     .line 22
-    iget v2, v2, Lke/b;->d:F
+    iget v2, v2, Lme/b;->d:F
 
     .line 23
     .line 24
@@ -3434,18 +3434,18 @@
     move-result v0
 
     .line 31
-    iget-object v3, p0, Lcom/termux/view/TerminalView;->c:Lke/b;
+    iget-object v3, p0, Lcom/termux/view/TerminalView;->c:Lme/b;
 
     .line 32
     .line 33
-    iget v4, v3, Lke/b;->g:I
+    iget v4, v3, Lme/b;->g:I
 
     .line 34
     .line 35
     sub-int/2addr v1, v4
 
     .line 36
-    iget v3, v3, Lke/b;->e:I
+    iget v3, v3, Lme/b;->e:I
 
     .line 37
     .line 38
@@ -3460,7 +3460,7 @@
     move-result v1
 
     .line 43
-    iget-object v2, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v2, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 44
     .line 45
@@ -3468,7 +3468,7 @@
 
     .line 46
     .line 47
-    iget v3, v2, Lje/e;->f:I
+    iget v3, v2, Lle/e;->f:I
 
     .line 48
     .line 49
@@ -3476,7 +3476,7 @@
 
     .line 50
     .line 51
-    iget v2, v2, Lje/e;->e:I
+    iget v2, v2, Lle/e;->e:I
 
     .line 52
     .line 53
@@ -3485,59 +3485,59 @@
     .line 54
     .line 55
     :cond_1
-    iget-object v2, p0, Lcom/termux/view/TerminalView;->a:Lje/g;
+    iget-object v2, p0, Lcom/termux/view/TerminalView;->a:Lle/g;
 
     .line 56
     .line 57
-    iget-object v3, p0, Lcom/termux/view/TerminalView;->c:Lke/b;
+    iget-object v3, p0, Lcom/termux/view/TerminalView;->c:Lme/b;
 
     .line 58
     .line 59
-    iget v4, v3, Lke/b;->d:F
+    iget v4, v3, Lme/b;->d:F
 
     .line 60
     .line 61
     float-to-int v4, v4
 
     .line 62
-    iget v3, v3, Lke/b;->e:I
+    iget v3, v3, Lme/b;->e:I
 
     .line 63
     .line 64
-    invoke-virtual {v2, v0, v1, v4, v3}, Lje/g;->c(IIII)V
+    invoke-virtual {v2, v0, v1, v4, v3}, Lle/g;->c(IIII)V
 
     .line 65
     .line 66
     .line 67
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->a:Lje/g;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->a:Lle/g;
 
     .line 68
     .line 69
-    iget-object v0, v0, Lje/g;->a:Lje/e;
+    iget-object v0, v0, Lle/g;->a:Lle/e;
 
     .line 70
     .line 71
-    iput-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iput-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 72
     .line 73
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 74
     .line 75
-    check-cast v0, LU7/e;
+    check-cast v0, LI4/c;
 
     .line 76
     .line 77
-    iget-object v0, v0, LU7/e;->a:Ljava/lang/Object;
+    iget-object v0, v0, LI4/c;->b:Ljava/lang/Object;
 
     .line 78
     .line 79
-    check-cast v0, Lbd/c;
+    check-cast v0, Ldd/b;
 
     .line 80
     .line 81
-    iget-object v1, v0, Lbd/c;->i:Lje/g;
+    iget-object v1, v0, Ldd/b;->i:Lle/g;
 
     .line 82
     .line 83
@@ -3548,7 +3548,7 @@
 
     .line 85
     .line 86
-    iget-object v1, v1, Lje/g;->a:Lje/e;
+    iget-object v1, v1, Lle/g;->a:Lle/e;
 
     .line 87
     .line 88
@@ -3561,11 +3561,11 @@
     .line 91
     .line 92
     :cond_2
-    iget-object v3, v1, Lje/e;->l:Lje/b;
+    iget-object v3, v1, Lle/e;->l:Lle/b;
 
     .line 93
     .line 94
-    iget-object v4, v1, Lje/e;->k:Lje/b;
+    iget-object v4, v1, Lle/e;->k:Lle/b;
 
     .line 95
     .line 96
@@ -3577,7 +3577,7 @@
 
     .line 99
     :cond_3
-    invoke-virtual {v1}, Lje/e;->m()Z
+    invoke-virtual {v1}, Lle/e;->m()Z
 
     .line 100
     .line 101
@@ -3601,11 +3601,11 @@
 
     .line 108
     :goto_1
-    iget v4, v1, Lje/e;->f:I
+    iget v4, v1, Lle/e;->f:I
 
     .line 109
     .line 110
-    iget v5, v1, Lje/e;->e:I
+    iget v5, v1, Lle/e;->e:I
 
     .line 111
     .line 112
@@ -3667,12 +3667,12 @@
 
     .line 143
     .line 144
-    invoke-static {v4, v5}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v5}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 145
     .line 146
     .line 147
-    sget-object v5, Lrb/a;->b:Ljava/lang/String;
+    sget-object v5, Ltb/a;->b:Ljava/lang/String;
 
     .line 148
     .line 149
@@ -3697,33 +3697,33 @@
 
     .line 159
     :cond_5
-    iget v3, v1, Lje/e;->f:I
+    iget v3, v1, Lle/e;->f:I
 
     .line 160
     .line 161
-    iget v1, v1, Lje/e;->e:I
+    iget v1, v1, Lle/e;->e:I
 
     .line 162
     .line 163
-    sget-object v4, Lcd/g;->f:Lcd/g;
+    sget-object v4, Led/g;->f:Led/g;
 
     .line 164
     .line 165
-    iget v5, v0, Lbd/c;->e:I
+    iget v5, v0, Ldd/b;->e:I
 
     .line 166
     .line 167
-    new-instance v6, Lcd/v;
+    new-instance v6, Led/v;
 
     .line 168
     .line 169
-    invoke-direct {v6, v3, v1}, Lcd/v;-><init>(II)V
+    invoke-direct {v6, v3, v1}, Led/v;-><init>(II)V
 
     .line 170
     .line 171
     .line 172
     :try_start_0
-    sget-object v1, Lda/h;->a:LBf/s;
+    sget-object v1, Lfa/h;->a:LDf/s;
 
     .line 173
     .line 174
@@ -3732,11 +3732,11 @@
     .line 175
     .line 176
     .line 177
-    sget-object v3, Lcd/v;->Companion:Lcd/u;
+    sget-object v3, Led/v;->Companion:Led/u;
 
     .line 178
     .line 179
-    invoke-virtual {v3}, Lcd/u;->serializer()Lwf/b;
+    invoke-virtual {v3}, Led/u;->serializer()Lyf/b;
 
     .line 180
     .line 181
@@ -3744,11 +3744,11 @@
     move-result-object v3
 
     .line 183
-    check-cast v3, Lwf/b;
+    check-cast v3, Lyf/b;
 
     .line 184
     .line 185
-    invoke-virtual {v1, v3, v6}, LBf/c;->d(Lwf/b;Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v1, v3, v6}, LDf/c;->d(Lyf/b;Ljava/lang/Object;)Ljava/lang/String;
 
     .line 186
     .line 187
@@ -3766,11 +3766,11 @@
     move-exception v1
 
     .line 191
-    const-class v3, Lcd/v;
+    const-class v3, Led/v;
 
     .line 192
     .line 193
-    invoke-static {v3}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v3}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 194
     .line 195
@@ -3778,7 +3778,7 @@
     move-result-object v3
 
     .line 197
-    invoke-virtual {v3}, LOe/e;->b()Ljava/lang/String;
+    invoke-virtual {v3}, LQe/e;->b()Ljava/lang/String;
 
     .line 198
     .line 199
@@ -3802,12 +3802,12 @@
 
     .line 207
     .line 208
-    invoke-static {v7, v3, v1}, Lrb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v7, v3, v1}, Ltb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 209
     .line 210
     .line 211
-    sget-object v1, Laa/b;->a:Lye/p;
+    sget-object v1, Lca/c;->a:LAe/q;
 
     .line 212
     .line 213
@@ -3818,7 +3818,7 @@
 
     .line 215
     :catch_1
-    invoke-static {v6}, Lm5/a;->d0(Ljava/lang/Object;)LBf/m;
+    invoke-static {v6}, Log/c;->T(Ljava/lang/Object;)LDf/m;
 
     .line 216
     .line 217
@@ -3835,7 +3835,7 @@
 
     .line 223
     :goto_2
-    sget-object v3, LXe/a;->a:Ljava/nio/charset/Charset;
+    sget-object v3, LZe/a;->a:Ljava/nio/charset/Charset;
 
     .line 224
     .line 225
@@ -3851,21 +3851,21 @@
 
     .line 230
     .line 231
-    invoke-static {v1, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 232
     .line 233
     .line 234
-    new-instance v3, Lcd/z;
+    new-instance v3, Led/z;
 
     .line 235
     .line 236
-    invoke-direct {v3, v4, v5, v1}, Lcd/z;-><init>(Lcd/g;I[B)V
+    invoke-direct {v3, v4, v5, v1}, Led/z;-><init>(Led/g;I[B)V
 
     .line 237
     .line 238
     .line 239
-    invoke-virtual {v0, v3}, Lbd/c;->o(Lcd/z;)V
+    invoke-virtual {v0, v3}, Ldd/b;->n(Led/z;)V
 
     .line 240
     .line 241
@@ -3880,7 +3880,7 @@
 
     .line 245
     .line 246
-    iget-object v1, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v1, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 247
     .line 248
@@ -3917,7 +3917,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 5
     .line 6
@@ -3933,7 +3933,7 @@
     move-result-object v0
 
     .line 12
-    iget-object v1, p0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v1, p0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 13
     .line 14
@@ -3960,7 +3960,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 2
     .line 3
@@ -3969,7 +3969,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 7
     .line 8
@@ -3995,11 +3995,11 @@
 
     .line 19
     .line 20
-    new-instance p1, Lke/c;
+    new-instance p1, Lme/c;
 
     .line 21
     .line 22
-    invoke-direct {p1, p0, p0}, Lke/c;-><init>(Lcom/termux/view/TerminalView;Lcom/termux/view/TerminalView;)V
+    invoke-direct {p1, p0, p0}, Lme/c;-><init>(Lcom/termux/view/TerminalView;Lcom/termux/view/TerminalView;)V
 
     .line 23
     .line 24
@@ -4021,7 +4021,7 @@
     .line 5
     .line 6
     .line 7
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 8
     .line 9
@@ -4042,7 +4042,7 @@
     move-result-object v0
 
     .line 18
-    iget-object v1, p0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v1, p0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 19
     .line 20
@@ -4051,7 +4051,7 @@
     .line 21
     .line 22
     .line 23
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 24
     .line 25
@@ -4076,7 +4076,7 @@
 
     .line 4
     .line 5
-    iget-object v1, v0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v1, v0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 6
     .line 7
@@ -4097,7 +4097,7 @@
 
     .line 15
     :cond_0
-    iget-object v3, v0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v3, v0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 16
     .line 17
@@ -4140,7 +4140,7 @@
 
     .line 33
     :cond_1
-    iget v8, v3, Lle/c;->j:I
+    iget v8, v3, Lne/c;->j:I
 
     .line 34
     .line 35
@@ -4148,7 +4148,7 @@
 
     .line 36
     .line 37
-    iget v8, v3, Lle/c;->k:I
+    iget v8, v3, Lne/c;->k:I
 
     .line 38
     .line 39
@@ -4156,7 +4156,7 @@
 
     .line 40
     .line 41
-    iget v8, v3, Lle/c;->h:I
+    iget v8, v3, Lne/c;->h:I
 
     .line 42
     .line 43
@@ -4164,7 +4164,7 @@
 
     .line 44
     .line 45
-    iget v3, v3, Lle/c;->i:I
+    iget v3, v3, Lne/c;->i:I
 
     .line 46
     .line 47
@@ -4174,7 +4174,7 @@
     .line 49
     :cond_2
     :goto_0
-    iget-object v3, v0, Lcom/termux/view/TerminalView;->c:Lke/b;
+    iget-object v3, v0, Lcom/termux/view/TerminalView;->c:Lme/b;
 
     .line 50
     .line 51
@@ -4203,7 +4203,7 @@
     .line 62
     .line 63
     .line 64
-    invoke-virtual {v1, v5}, Lje/e;->l(I)Z
+    invoke-virtual {v1, v5}, Lle/e;->l(I)Z
 
     .line 65
     .line 66
@@ -4211,26 +4211,26 @@
     move-result v19
 
     .line 68
-    iget-object v4, v1, Lje/e;->S:Lje/d;
+    iget-object v4, v1, Lle/e;->S:Lle/d;
 
     .line 69
     .line 70
-    iget v7, v1, Lje/e;->e:I
+    iget v7, v1, Lle/e;->e:I
 
     .line 71
     .line 72
     add-int/2addr v7, v8
 
     .line 73
-    iget v11, v1, Lje/e;->f:I
+    iget v11, v1, Lle/e;->f:I
 
     .line 74
     .line 75
-    iget v12, v1, Lje/e;->d:I
+    iget v12, v1, Lle/e;->d:I
 
     .line 76
     .line 77
-    iget v13, v1, Lje/e;->c:I
+    iget v13, v1, Lle/e;->c:I
 
     .line 78
     .line 79
@@ -4238,7 +4238,7 @@
 
     .line 80
     .line 81
-    invoke-virtual {v1, v14}, Lje/e;->l(I)Z
+    invoke-virtual {v1, v14}, Lle/e;->l(I)Z
 
     .line 82
     .line 83
@@ -4258,7 +4258,7 @@
 
     .line 90
     :cond_3
-    iget-boolean v14, v1, Lje/e;->I:Z
+    iget-boolean v14, v1, Lle/e;->I:Z
 
     .line 91
     .line 92
@@ -4266,7 +4266,7 @@
 
     .line 93
     .line 94
-    iget-boolean v14, v1, Lje/e;->J:Z
+    iget-boolean v14, v1, Lle/e;->J:Z
 
     .line 95
     .line 96
@@ -4283,18 +4283,18 @@
     .line 100
     .line 101
     :goto_1
-    iget-object v14, v1, Lje/e;->l:Lje/b;
+    iget-object v14, v1, Lle/e;->l:Lle/b;
 
     .line 102
     .line 103
-    iget-object v4, v4, Lje/d;->a:[I
+    iget-object v4, v4, Lle/d;->a:[I
 
     .line 104
     .line 105
     move v15, v12
 
     .line 106
-    iget v12, v1, Lje/e;->i:I
+    iget v12, v1, Lle/e;->i:I
 
     .line 107
     .line 108
@@ -4320,7 +4320,7 @@
     .line 118
     .line 119
     :cond_5
-    iget v5, v3, Lke/b;->g:I
+    iget v5, v3, Lme/b;->g:I
 
     .line 120
     .line 121
@@ -4335,7 +4335,7 @@
 
     .line 124
     .line 125
-    iget v8, v3, Lke/b;->e:I
+    iget v8, v3, Lme/b;->e:I
 
     .line 126
     .line 127
@@ -4401,7 +4401,7 @@
 
     .line 152
     :cond_8
-    iget v8, v1, Lje/e;->f:I
+    iget v8, v1, Lle/e;->f:I
 
     .line 153
     .line 154
@@ -4433,7 +4433,7 @@
 
     .line 165
     :goto_6
-    invoke-virtual {v14, v6}, Lje/b;->f(I)I
+    invoke-virtual {v14, v6}, Lle/b;->f(I)I
 
     .line 166
     .line 167
@@ -4441,7 +4441,7 @@
     move-result v2
 
     .line 169
-    invoke-virtual {v14, v2}, Lje/b;->a(I)Lje/f;
+    invoke-virtual {v14, v2}, Lle/b;->a(I)Lle/f;
 
     .line 170
     .line 171
@@ -4453,7 +4453,7 @@
 
     .line 174
     .line 175
-    iget-object v4, v2, Lje/f;->b:[C
+    iget-object v4, v2, Lle/f;->b:[C
 
     .line 176
     .line 177
@@ -4461,7 +4461,7 @@
 
     .line 178
     .line 179
-    iget-short v5, v2, Lje/f;->c:S
+    iget-short v5, v2, Lle/f;->c:S
 
     .line 180
     .line 181
@@ -4599,7 +4599,7 @@
     .line 241
     .line 242
     :goto_9
-    invoke-static {v10}, Lje/i;->e(I)I
+    invoke-static {v10}, Lle/i;->e(I)I
 
     .line 243
     .line 244
@@ -4683,7 +4683,7 @@
 
     .line 277
     :goto_d
-    iget-object v1, v2, Lje/f;->e:[J
+    iget-object v1, v2, Lle/f;->e:[J
 
     .line 278
     .line 279
@@ -4691,7 +4691,7 @@
 
     .line 280
     .line 281
-    iget-object v1, v3, Lke/b;->h:[F
+    iget-object v1, v3, Lme/b;->h:[F
 
     .line 282
     .line 283
@@ -4719,7 +4719,7 @@
 
     .line 293
     :cond_f
-    iget-object v1, v3, Lke/b;->c:Landroid/graphics/Paint;
+    iget-object v1, v3, Lme/b;->c:Landroid/graphics/Paint;
 
     .line 294
     .line 295
@@ -4735,7 +4735,7 @@
 
     .line 300
     :goto_f
-    iget v1, v3, Lke/b;->d:F
+    iget v1, v3, Lme/b;->d:F
 
     .line 301
     .line 302
@@ -5149,7 +5149,7 @@
 
     .line 491
     :goto_16
-    invoke-virtual/range {v1 .. v15}, Lke/b;->a(Landroid/graphics/Canvas;[C[IFIIIIFIIJZ)V
+    invoke-virtual/range {v1 .. v15}, Lme/b;->a(Landroid/graphics/Canvas;[C[IFIIIIFIIJZ)V
 
     .line 492
     .line 493
@@ -5232,7 +5232,7 @@
 
     .line 530
     :cond_18
-    invoke-static {v13}, Lje/i;->e(I)I
+    invoke-static {v13}, Lle/i;->e(I)I
 
     .line 531
     .line 532
@@ -5526,7 +5526,7 @@
 
     .line 657
     :goto_1f
-    invoke-virtual/range {v1 .. v15}, Lke/b;->a(Landroid/graphics/Canvas;[C[IFIIIIFIIJZ)V
+    invoke-virtual/range {v1 .. v15}, Lme/b;->a(Landroid/graphics/Canvas;[C[IFIIIIFIIJZ)V
 
     .line 658
     .line 659
@@ -5583,7 +5583,7 @@
     .line 684
     .line 685
     :cond_20
-    iget-object v1, v0, Lcom/termux/view/TerminalView;->e:Lle/c;
+    iget-object v1, v0, Lcom/termux/view/TerminalView;->e:Lne/c;
 
     .line 686
     .line 687
@@ -5591,7 +5591,7 @@
 
     .line 688
     .line 689
-    iget-boolean v2, v1, Lle/c;->e:Z
+    iget-boolean v2, v1, Lne/c;->e:Z
 
     .line 690
     .line 691
@@ -5603,15 +5603,15 @@
 
     .line 694
     :cond_21
-    iget-object v2, v1, Lle/c;->b:Lcom/termux/view/textselection/TextSelectionHandleView;
+    iget-object v2, v1, Lne/c;->b:Lcom/termux/view/textselection/TextSelectionHandleView;
 
     .line 695
     .line 696
-    iget v3, v1, Lle/c;->h:I
+    iget v3, v1, Lne/c;->h:I
 
     .line 697
     .line 698
-    iget v4, v1, Lle/c;->j:I
+    iget v4, v1, Lne/c;->j:I
 
     .line 699
     .line 700
@@ -5623,11 +5623,11 @@
     .line 702
     .line 703
     .line 704
-    iget-object v2, v1, Lle/c;->c:Lcom/termux/view/textselection/TextSelectionHandleView;
+    iget-object v2, v1, Lne/c;->c:Lcom/termux/view/textselection/TextSelectionHandleView;
 
     .line 705
     .line 706
-    iget v3, v1, Lle/c;->i:I
+    iget v3, v1, Lne/c;->i:I
 
     .line 707
     .line 708
@@ -5635,7 +5635,7 @@
 
     .line 709
     .line 710
-    iget v4, v1, Lle/c;->k:I
+    iget v4, v1, Lne/c;->k:I
 
     .line 711
     .line 712
@@ -5644,7 +5644,7 @@
     .line 713
     .line 714
     .line 715
-    iget-object v1, v1, Lle/c;->l:Landroid/view/ActionMode;
+    iget-object v1, v1, Lne/c;->l:Landroid/view/ActionMode;
 
     .line 716
     .line 717
@@ -5666,7 +5666,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 2
     .line 3
@@ -5770,7 +5770,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 6
     .line 7
@@ -5834,17 +5834,17 @@
     move-result-object v1
 
     .line 39
-    check-cast v0, LU7/e;
+    check-cast v0, LI4/c;
 
     .line 40
     .line 41
-    invoke-virtual {v0, v1}, LU7/e;->R(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, LI4/c;->t(Ljava/lang/String;)V
 
     .line 42
     .line 43
     .line 44
     :cond_0
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 45
     .line 46
@@ -5878,7 +5878,7 @@
     .line 59
     .line 60
     :cond_2
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 61
     .line 62
@@ -5899,7 +5899,7 @@
 
     .line 70
     .line 71
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 72
     .line 73
@@ -5939,7 +5939,7 @@
 
     .line 89
     .line 90
-    iget-object p1, p0, Lcom/termux/view/TerminalView;->a:Lje/g;
+    iget-object p1, p0, Lcom/termux/view/TerminalView;->a:Lle/g;
 
     .line 91
     .line 92
@@ -5951,7 +5951,7 @@
     move-result-object p2
 
     .line 96
-    invoke-virtual {p1, p2}, Lje/g;->e(Ljava/lang/String;)V
+    invoke-virtual {p1, p2}, Lle/g;->e(Ljava/lang/String;)V
 
     .line 97
     .line 98
@@ -5983,23 +5983,23 @@
 
     .line 110
     .line 111
-    iget-object v2, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v2, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 112
     .line 113
-    check-cast v2, LU7/e;
+    check-cast v2, LI4/c;
 
     .line 114
     .line 115
-    iget-object v2, v2, LU7/e;->a:Ljava/lang/Object;
+    iget-object v2, v2, LI4/c;->b:Ljava/lang/Object;
 
     .line 116
     .line 117
-    check-cast v2, Lbd/c;
+    check-cast v2, Ldd/b;
 
     .line 118
     .line 119
-    iget-boolean v4, v2, Lbd/c;->n:Z
+    iget-boolean v4, v2, Ldd/b;->n:Z
 
     .line 120
     .line 121
@@ -6007,7 +6007,7 @@
 
     .line 122
     .line 123
-    iput-boolean v3, v2, Lbd/c;->n:Z
+    iput-boolean v3, v2, Ldd/b;->n:Z
 
     .line 124
     .line 125
@@ -6040,23 +6040,23 @@
 
     .line 134
     .line 135
-    iget-object v4, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v4, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 136
     .line 137
-    check-cast v4, LU7/e;
+    check-cast v4, LI4/c;
 
     .line 138
     .line 139
-    iget-object v4, v4, LU7/e;->a:Ljava/lang/Object;
+    iget-object v4, v4, LI4/c;->b:Ljava/lang/Object;
 
     .line 140
     .line 141
-    check-cast v4, Lbd/c;
+    check-cast v4, Ldd/b;
 
     .line 142
     .line 143
-    iget-boolean v5, v4, Lbd/c;->o:Z
+    iget-boolean v5, v4, Ldd/b;->o:Z
 
     .line 144
     .line 145
@@ -6064,7 +6064,7 @@
 
     .line 146
     .line 147
-    iput-boolean v3, v4, Lbd/c;->o:Z
+    iput-boolean v3, v4, Ldd/b;->o:Z
 
     .line 148
     .line 149
@@ -6101,23 +6101,23 @@
 
     .line 160
     .line 161
-    iget-object v5, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v5, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 162
     .line 163
-    check-cast v5, LU7/e;
+    check-cast v5, LI4/c;
 
     .line 164
     .line 165
-    iget-object v5, v5, LU7/e;->a:Ljava/lang/Object;
+    iget-object v5, v5, LI4/c;->b:Ljava/lang/Object;
 
     .line 166
     .line 167
-    check-cast v5, Lbd/c;
+    check-cast v5, Ldd/b;
 
     .line 168
     .line 169
-    iget-boolean v6, v5, Lbd/c;->p:Z
+    iget-boolean v6, v5, Ldd/b;->p:Z
 
     .line 170
     .line 171
@@ -6125,7 +6125,7 @@
 
     .line 172
     .line 173
-    iput-boolean v3, v5, Lbd/c;->p:Z
+    iput-boolean v3, v5, Ldd/b;->p:Z
 
     .line 174
     .line 175
@@ -6274,7 +6274,7 @@
 
     .line 234
     .line 235
-    iget-object p1, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object p1, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 236
     .line 237
@@ -6282,11 +6282,11 @@
 
     .line 238
     .line 239
-    check-cast p1, LU7/e;
+    check-cast p1, LI4/c;
 
     .line 240
     .line 241
-    invoke-virtual {p1, p2}, LU7/e;->R(Ljava/lang/String;)V
+    invoke-virtual {p1, p2}, LI4/c;->t(Ljava/lang/String;)V
 
     .line 242
     .line 243
@@ -6335,7 +6335,7 @@
     .line 261
     .line 262
     :cond_16
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 263
     .line 264
@@ -6360,7 +6360,7 @@
 
     .line 274
     .line 275
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 276
     .line 277
@@ -6380,11 +6380,11 @@
     move-result-object p1
 
     .line 285
-    check-cast v0, LU7/e;
+    check-cast v0, LI4/c;
 
     .line 286
     .line 287
-    invoke-virtual {v0, p1}, LU7/e;->R(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, LI4/c;->t(Ljava/lang/String;)V
 
     .line 288
     .line 289
@@ -6497,7 +6497,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 6
     .line 7
@@ -6550,11 +6550,11 @@
     move-result-object v1
 
     .line 34
-    check-cast v0, LU7/e;
+    check-cast v0, LI4/c;
 
     .line 35
     .line 36
-    invoke-virtual {v0, v1}, LU7/e;->R(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, LI4/c;->t(Ljava/lang/String;)V
 
     .line 37
     .line 38
@@ -6597,7 +6597,7 @@
 
     .line 55
     :cond_1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 56
     .line 57
@@ -6610,7 +6610,7 @@
 
     .line 61
     :cond_2
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 62
     .line 63
@@ -6643,7 +6643,7 @@
 
     .line 4
     .line 5
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 6
     .line 7
@@ -6696,17 +6696,17 @@
     move-result-object v1
 
     .line 34
-    check-cast v0, LU7/e;
+    check-cast v0, LI4/c;
 
     .line 35
     .line 36
-    invoke-virtual {v0, v1}, LU7/e;->R(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, LI4/c;->t(Ljava/lang/String;)V
 
     .line 37
     .line 38
     .line 39
     :cond_0
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 40
     .line 41
@@ -6725,7 +6725,7 @@
 
     .line 47
     :cond_1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 48
     .line 49
@@ -6781,7 +6781,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 2
     .line 3
@@ -6974,7 +6974,7 @@
 
     .line 92
     .line 93
-    iget-object v2, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v2, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 94
     .line 95
@@ -6986,7 +6986,7 @@
     move-result-object v0
 
     .line 99
-    invoke-virtual {v2, v0}, Lje/e;->q(Ljava/lang/String;)V
+    invoke-virtual {v2, v0}, Lle/e;->q(Ljava/lang/String;)V
 
     .line 100
     .line 101
@@ -6995,11 +6995,11 @@
 
     .line 103
     :cond_4
-    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lje/e;
+    iget-object v0, p0, Lcom/termux/view/TerminalView;->b:Lle/e;
 
     .line 104
     .line 105
-    invoke-virtual {v0}, Lje/e;->m()Z
+    invoke-virtual {v0}, Lle/e;->m()Z
 
     .line 106
     .line 107
@@ -7097,11 +7097,11 @@
     return-void
 .end method
 
-.method public setTerminalViewClient(Lke/d;)V
+.method public setTerminalViewClient(Lme/d;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/termux/view/TerminalView;->d:Lke/d;
+    iput-object p1, p0, Lcom/termux/view/TerminalView;->d:Lme/d;
 
     .line 2
     .line 3
@@ -7112,11 +7112,11 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lke/b;
+    new-instance v0, Lme/b;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lcom/termux/view/TerminalView;->c:Lke/b;
+    iget-object v1, p0, Lcom/termux/view/TerminalView;->c:Lme/b;
 
     .line 4
     .line 5
@@ -7132,17 +7132,17 @@
 
     .line 10
     :cond_0
-    iget-object v1, v1, Lke/b;->b:Landroid/graphics/Typeface;
+    iget-object v1, v1, Lme/b;->b:Landroid/graphics/Typeface;
 
     .line 11
     .line 12
     :goto_0
-    invoke-direct {v0, v1, p1}, Lke/b;-><init>(Landroid/graphics/Typeface;I)V
+    invoke-direct {v0, v1, p1}, Lme/b;-><init>(Landroid/graphics/Typeface;I)V
 
     .line 13
     .line 14
     .line 15
-    iput-object v0, p0, Lcom/termux/view/TerminalView;->c:Lke/b;
+    iput-object v0, p0, Lcom/termux/view/TerminalView;->c:Lme/b;
 
     .line 16
     .line 17
@@ -7169,24 +7169,24 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lke/b;
+    new-instance v0, Lme/b;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lcom/termux/view/TerminalView;->c:Lke/b;
+    iget-object v1, p0, Lcom/termux/view/TerminalView;->c:Lme/b;
 
     .line 4
     .line 5
-    iget v1, v1, Lke/b;->a:I
+    iget v1, v1, Lme/b;->a:I
 
     .line 6
     .line 7
-    invoke-direct {v0, p1, v1}, Lke/b;-><init>(Landroid/graphics/Typeface;I)V
+    invoke-direct {v0, p1, v1}, Lme/b;-><init>(Landroid/graphics/Typeface;I)V
 
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Lcom/termux/view/TerminalView;->c:Lke/b;
+    iput-object v0, p0, Lcom/termux/view/TerminalView;->c:Lme/b;
 
     .line 11
     .line 12

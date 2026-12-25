@@ -1,6 +1,6 @@
 .class public final LO1/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LO1/a;
@@ -88,7 +88,7 @@
 
     .line 4
     .line 5
-    invoke-static {p1, v0, v1}, Lp8/d;->e(F[F[F)F
+    invoke-static {p1, v0, v1}, Lio/sentry/hints/i;->e(F[F[F)F
 
     .line 6
     .line 7
@@ -111,7 +111,7 @@
 
     .line 4
     .line 5
-    invoke-static {p1, v0, v1}, Lp8/d;->e(F[F[F)F
+    invoke-static {p1, v0, v1}, Lio/sentry/hints/i;->e(F[F[F)F
 
     .line 6
     .line 7
@@ -282,7 +282,7 @@
 
     .line 15
     .line 16
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 17
     .line 18
@@ -313,7 +313,7 @@
     move-result-object v1
 
     .line 33
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 34
     .line 35

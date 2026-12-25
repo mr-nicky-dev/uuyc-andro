@@ -1,6 +1,6 @@
 .class public final Lcom/google/protobuf/W1;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -28,7 +28,7 @@
     .line 1
     const-string v0, "options"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -40,18 +40,18 @@
     iput-object p2, p0, Lcom/google/protobuf/W1;->b:Ljava/lang/Object;
 
     .line 5
-    sget-object p1, Lye/i;->c:Lye/i;
+    sget-object p1, LAe/j;->c:LAe/j;
 
     sget-object v0, Lio/sentry/android/replay/video/c;->b:Lio/sentry/android/replay/video/c;
 
-    invoke-static {p1, v0}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {p1, v0}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     move-result-object v0
 
     iput-object v0, p0, Lcom/google/protobuf/W1;->c:Ljava/lang/Object;
 
     .line 6
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     move-result-object v0
 
@@ -85,19 +85,19 @@
     :goto_0
     const-string v1, "if (hasExynosCodec) {\n  \u2026rConfig.mimeType)\n      }"
 
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 11
     iput-object v0, p0, Lcom/google/protobuf/W1;->d:Ljava/lang/Object;
 
     .line 12
-    new-instance v0, LD3/a;
+    new-instance v0, LBg/t;
 
-    const/16 v1, 0xf
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1, p0}, LD3/a;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LBg/t;-><init>(ILjava/lang/Object;)V
 
-    invoke-static {p1, v0}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {p1, v0}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     move-result-object p1
 
@@ -123,7 +123,7 @@
 
     const-string v1, "muxerConfig.file.absolutePath"
 
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 17
     iget p2, p2, Lio/sentry/android/replay/video/a;->d:I
@@ -421,7 +421,7 @@
 
     .line 52
     .line 53
-    invoke-interface {v4, v6, v7, v8}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v4, v6, v7, v8}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 54
     .line 55
@@ -467,7 +467,7 @@
 
     .line 75
     .line 76
-    invoke-interface {v4, v6, v7, v8}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v4, v6, v7, v8}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 77
     .line 78
@@ -554,7 +554,7 @@
 
     .line 117
     .line 118
-    invoke-interface {v6, v7, v8, v9}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v6, v7, v8, v9}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 119
     .line 120
@@ -609,7 +609,7 @@
 
     .line 142
     .line 143
-    invoke-static {v6, v7}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, v7}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 144
     .line 145
@@ -672,7 +672,7 @@
 
     .line 175
     .line 176
-    invoke-interface {v7, v8, v9, v10}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v7, v8, v9, v10}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 177
     .line 178
@@ -775,7 +775,7 @@
 
     .line 225
     .line 226
-    invoke-interface {v7, v8, v6, v9}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v7, v8, v6, v9}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 227
     .line 228
@@ -845,7 +845,7 @@
 
     .line 260
     .line 261
-    invoke-interface {v8, v9, v10, v11}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v8, v9, v10, v11}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 262
     .line 263
@@ -976,7 +976,7 @@
 
     .line 325
     .line 326
-    invoke-interface {v7, v8, v9, v10}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v7, v8, v9, v10}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 327
     .line 328
@@ -1060,7 +1060,7 @@
 
     .line 366
     .line 367
-    invoke-interface {p1, v0, v1, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v1, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 368
     .line 369
@@ -1089,7 +1089,7 @@
 
     .line 380
     .line 381
-    invoke-interface {p1, v0, v1, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v1, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 382
     .line 383
@@ -1140,7 +1140,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -1152,7 +1152,7 @@
     const/4 v2, 0x1
 
     .line 11
-    invoke-static {v0, v1, v2}, LXe/o;->k0(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
+    invoke-static {v0, v1, v2}, LZe/n;->B0(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
 
     .line 12
     .line 13
@@ -1171,7 +1171,7 @@
 
     .line 19
     .line 20
-    invoke-static {v0, v1, v2}, LXe/o;->k0(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
+    invoke-static {v0, v1, v2}, LZe/n;->B0(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
 
     .line 21
     .line 22
@@ -1446,7 +1446,7 @@
 
     .line 51
     .line 52
-    invoke-interface {v1, v2, v3, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v1, v2, v3, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 53
     .line 54

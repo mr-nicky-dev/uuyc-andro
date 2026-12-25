@@ -1,84 +1,61 @@
 package Pc;
 
-import Af.InterfaceC0106z;
-import Af.V;
-import Af.i0;
-import Cf.q;
-import Oe.k;
+import Ae.C;
+import Df.m;
+import Qe.k;
+import com.meizu.cloud.pushsdk.notification.model.AdvanceSetting;
 import java.util.Map;
-import p357ye.h;
-import p358yf.g;
-import p370ze.t;
+import p005a4.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class b implements InterfaceC0106z {
+public final /* synthetic */ class b implements Pe.d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final b f11352a;
-    private static final g descriptor;
+    public final /* synthetic */ int f11254a;
 
-    static {
-        b bVar = new b();
-        f11352a = bVar;
-        V v5 = new V("com.remote.sensors.strategy.TrackLimitRecord", bVar, 2);
-        v5.l("date", false);
-        v5.l("records", true);
-        descriptor = v5;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final /* synthetic */ String f11255b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final /* synthetic */ String f11256c;
+
+    public /* synthetic */ b(int i7, String str, String str2) {
+        this.f11254a = i7;
+        this.f11255b = str;
+        this.f11256c = str2;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    @Override // Af.InterfaceC0106z
-    public final p330wf.b[] childSerializers() {
-        return new p330wf.b[]{i0.f1636a, d.f11353c[1].getValue()};
-    }
-
-    @Override // p330wf.a
-    public final Object deserialize(p371zf.c cVar) {
-        g gVar = descriptor;
-        p371zf.a aVarB = cVar.b(gVar);
-        h[] hVarArr = d.f11353c;
-        String strU = null;
-        boolean z = true;
-        int i10 = 0;
-        Map map = null;
-        while (z) {
-            int iK = aVarB.k(gVar);
-            if (iK == -1) {
-                z = false;
-            } else if (iK == 0) {
-                strU = aVarB.u(gVar, 0);
-                i10 |= 1;
-            } else {
-                if (iK != 1) {
-                    throw new q(iK);
+    @Override // Pe.d
+    public final Object f(Object obj) {
+        switch (this.f11254a) {
+            case 0:
+                Map map = (Map) obj;
+                k.e(map, AdvanceSetting.NETWORK_TYPE);
+                m mVar = (m) map.remove(this.f11255b);
+                if (mVar != null) {
+                    map.put(this.f11256c, mVar);
                 }
-                map = (Map) aVarB.i(gVar, 1, (p330wf.a) hVarArr[1].getValue(), map);
-                i10 |= 2;
-            }
+                return C.f1672a;
+            case 1:
+                h hVar = (h) obj;
+                k.e(hVar, "$this$execute");
+                hVar.b(0, this.f11255b);
+                hVar.b(1, this.f11256c);
+                break;
+            case 2:
+                h hVar2 = (h) obj;
+                k.e(hVar2, "$this$execute");
+                hVar2.b(0, this.f11255b);
+                hVar2.b(1, this.f11256c);
+                break;
+            default:
+                h hVar3 = (h) obj;
+                k.e(hVar3, "$this$execute");
+                hVar3.b(0, this.f11255b);
+                hVar3.b(1, this.f11256c);
+                break;
         }
-        aVarB.c(gVar);
-        return new d(i10, map, strU);
-    }
-
-    @Override // p330wf.a
-    public final g getDescriptor() {
-        return descriptor;
-    }
-
-    @Override // p330wf.b
-    public final void serialize(p371zf.d dVar, Object obj) {
-        d dVar2 = (d) obj;
-        k.e(dVar2, "value");
-        g gVar = descriptor;
-        p371zf.b bVarB = dVar.b(gVar);
-        h[] hVarArr = d.f11353c;
-        String str = dVar2.f11354a;
-        Map map = dVar2.f11355b;
-        bVarB.m(gVar, 0, str);
-        if (bVarB.g(gVar) || !k.a(map, t.f49142a)) {
-            bVarB.D(gVar, 1, (p330wf.b) hVarArr[1].getValue(), map);
-        }
-        bVarB.c(gVar);
+        return C.f1672a;
     }
 }

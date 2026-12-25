@@ -1,6 +1,6 @@
 .class public final Lcom/game/platform/code/models/BarcodePosition$Point;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -44,7 +44,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/game/platform/code/models/BarcodePosition$Point$Companion;-><init>(LOe/f;)V
+    invoke-direct {v0, v1}, Lcom/game/platform/code/models/BarcodePosition$Point$Companion;-><init>(LQe/f;)V
 
     .line 5
     .line 6

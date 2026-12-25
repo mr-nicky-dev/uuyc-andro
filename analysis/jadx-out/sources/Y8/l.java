@@ -1,26 +1,25 @@
 package Y8;
 
-import A0.C0059f;
-import S8.C0774o;
+import S8.C0747o;
+import S8.p;
 import com.remote.streamer.controller.StreamerControllerCallback;
 import com.tencent.mars.xlog.Log;
-import p027bc.C1374q6;
-import p027bc.EnumC1253d2;
-import p111ha.s;
-import p299uc.p;
+import p057dc.C1564q6;
+import p057dc.EnumC1443d2;
+import p140ja.q;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class l {
-    public static void a(W2.a aVar, p pVar, EnumC1253d2 enumC1253d2, Integer num, Ne.d dVar) {
-        Oe.k.e(pVar, "controllerRoom");
-        String str = "enter super screen, reason=" + enumC1253d2 + " fps=" + num;
-        Oe.k.e(str, "message");
-        Log.i("[" + p257rb.a.f44651b + "][SuperScreenUseCase]", str);
-        p010aa.h hVarF = s.f(false);
-        p114he.c.I(aVar, new C0059f((StreamerControllerCallback) pVar, enumC1253d2, new C1374q6(hVarF.f17344a, hVarF.f17345b), num, dVar, (Ce.d) null, 10));
-        Zf.d dVar2 = p099gc.a.f36689a;
-        dVar2.d(new C0774o(true));
-        dVar2.d(new S8.p());
+    public static void a(W2.a aVar, p326wc.n nVar, EnumC1443d2 enumC1443d2, Integer num, Pe.d dVar) {
+        Qe.k.e(nVar, "controllerRoom");
+        String str = "enter super screen, reason=" + enumC1443d2 + " fps=" + num;
+        Qe.k.e(str, "message");
+        Log.i("[" + p284tb.a.f46656b + "][SuperScreenUseCase]", str);
+        p042ca.h hVarF = q.f(false);
+        p179m5.d.X(aVar, new A0.f((StreamerControllerCallback) nVar, enumC1443d2, new C1564q6(hVarF.f21804a, hVarF.f21805b), num, dVar, (Ee.e) null, 14));
+        p030bg.d dVar2 = p129ic.a.f37939a;
+        dVar2.d(new C0747o(true));
+        dVar2.d(new p());
     }
 }

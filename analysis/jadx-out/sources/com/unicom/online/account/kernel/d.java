@@ -4,40 +4,40 @@ package com.unicom.online.account.kernel;
 public final class d {
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public static c f30433i;
+    public static c f29650i;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f30434a;
+    public int f29651a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f30435b;
+    public int f29652b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public String f30436c;
+    public String f29653c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public String f30437d;
+    public String f29654d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public String f30438e;
+    public String f29655e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public int f30439f;
+    public int f29656f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public e f30440g;
+    public e f29657g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public String f30441h;
+    public String f29658h;
 
     public static c a() {
-        if (f30433i == null) {
-            f30433i = new c();
+        if (f29650i == null) {
+            f29650i = new c();
         }
-        return f30433i;
+        return f29650i;
     }
 
     public final String toString() {
-        return "{result=" + this.f30434a + ", type=" + this.f30435b + ", ret_code='" + this.f30436c + "', apikey='" + this.f30437d + "', seq='" + this.f30438e + "', setTime=" + this.f30439f + ", err_info=" + this.f30440g + ", sdk_v='" + this.f30441h + "', access_process=" + f30433i + '}';
+        return "{result=" + this.f29651a + ", type=" + this.f29652b + ", ret_code='" + this.f29653c + "', apikey='" + this.f29654d + "', seq='" + this.f29655e + "', setTime=" + this.f29656f + ", err_info=" + this.f29657g + ", sdk_v='" + this.f29658h + "', access_process=" + f29650i + '}';
     }
 }

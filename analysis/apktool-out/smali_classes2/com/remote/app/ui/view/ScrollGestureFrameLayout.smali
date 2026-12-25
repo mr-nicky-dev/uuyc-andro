@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/view/ScrollGestureFrameLayout;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field public final a:Lye/p;
+.field public final a:LAe/q;
 
 .field public final b:I
 
@@ -22,9 +22,9 @@
 
 .field public g:Landroid/view/View;
 
-.field public h:LQ9/C;
+.field public h:LS9/C;
 
-.field public final i:LQ9/E;
+.field public final i:LS/a;
 
 
 # direct methods
@@ -36,7 +36,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -46,74 +46,75 @@
     .line 7
     .line 8
     .line 9
-    new-instance p2, LJ9/e;
+    new-instance p2, LL9/e;
 
     .line 10
     .line 11
-    const/4 v0, 0x7
+    const/16 v0, 0x8
 
     .line 12
-    invoke-direct {p2, v0, p1, p0}, LJ9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
     .line 13
+    invoke-direct {p2, v0, p1, p0}, LL9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
     .line 14
     .line 15
-    invoke-static {p2}, Lm5/a;->K(LNe/a;)Lye/p;
-
     .line 16
+    invoke-static {p2}, LU3/f;->J(LPe/a;)LAe/q;
+
     .line 17
     .line 18
+    .line 19
     move-result-object p2
 
-    .line 19
-    iput-object p2, p0, Lcom/remote/app/ui/view/ScrollGestureFrameLayout;->a:Lye/p;
-
     .line 20
+    iput-object p2, p0, Lcom/remote/app/ui/view/ScrollGestureFrameLayout;->a:LAe/q;
+
     .line 21
+    .line 22
     const/16 p2, 0xbb8
 
-    .line 22
     .line 23
+    .line 24
     iput p2, p0, Lcom/remote/app/ui/view/ScrollGestureFrameLayout;->b:I
 
-    .line 24
     .line 25
+    .line 26
     invoke-static {p1}, Landroid/view/ViewConfiguration;->get(Landroid/content/Context;)Landroid/view/ViewConfiguration;
 
-    .line 26
     .line 27
     .line 28
+    .line 29
     move-result-object p1
 
-    .line 29
+    .line 30
     invoke-virtual {p1}, Landroid/view/ViewConfiguration;->getScaledTouchSlop()I
 
-    .line 30
     .line 31
     .line 32
+    .line 33
     move-result p1
 
-    .line 33
+    .line 34
     iput p1, p0, Lcom/remote/app/ui/view/ScrollGestureFrameLayout;->c:I
 
-    .line 34
     .line 35
-    new-instance p1, LQ9/E;
-
     .line 36
-    .line 37
-    const/4 p2, 0x0
+    new-instance p1, LS/a;
 
+    .line 37
     .line 38
-    invoke-direct {p1, p2, p0}, LQ9/E;-><init>(ILjava/lang/Object;)V
+    const/4 p2, 0x1
 
     .line 39
+    invoke-direct {p1, p2, p0}, LS/a;-><init>(ILjava/lang/Object;)V
+
     .line 40
     .line 41
-    iput-object p1, p0, Lcom/remote/app/ui/view/ScrollGestureFrameLayout;->i:LQ9/E;
-
     .line 42
+    iput-object p1, p0, Lcom/remote/app/ui/view/ScrollGestureFrameLayout;->i:LS/a;
+
     .line 43
+    .line 44
     return-void
 .end method
 
@@ -121,11 +122,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/ScrollGestureFrameLayout;->a:Lye/p;
+    iget-object v0, p0, Lcom/remote/app/ui/view/ScrollGestureFrameLayout;->a:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -153,11 +154,11 @@
     return-object v0
 .end method
 
-.method public final getListener()LQ9/C;
+.method public final getListener()LS9/C;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/ScrollGestureFrameLayout;->h:LQ9/C;
+    iget-object v0, p0, Lcom/remote/app/ui/view/ScrollGestureFrameLayout;->h:LS9/C;
 
     .line 2
     .line 3
@@ -172,7 +173,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -211,7 +212,7 @@
 
     .line 23
     .line 24
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 25
     .line 26
@@ -244,7 +245,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -287,7 +288,7 @@
 
     .line 25
     .line 26
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 27
     .line 28
@@ -346,7 +347,7 @@
 
     .line 53
     .line 54
-    iget-object v0, p0, Lcom/remote/app/ui/view/ScrollGestureFrameLayout;->h:LQ9/C;
+    iget-object v0, p0, Lcom/remote/app/ui/view/ScrollGestureFrameLayout;->h:LS9/C;
 
     .line 55
     .line 56
@@ -369,17 +370,17 @@
     sub-float/2addr v1, v2
 
     .line 65
-    check-cast v0, Lt8/b;
+    check-cast v0, LU7/e;
 
     .line 66
     .line 67
-    invoke-virtual {v0, v1}, Lt8/b;->x(F)V
+    invoke-virtual {v0, v1}, LU7/e;->O(F)V
 
     .line 68
     .line 69
     .line 70
     :cond_1
-    invoke-static {p1}, Lba/n;->p(Landroid/view/View;)V
+    invoke-static {p1}, Lda/o;->p(Landroid/view/View;)V
 
     .line 71
     .line 72
@@ -411,11 +412,11 @@
     return-void
 .end method
 
-.method public final setListener(LQ9/C;)V
+.method public final setListener(LS9/C;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/view/ScrollGestureFrameLayout;->h:LQ9/C;
+    iput-object p1, p0, Lcom/remote/app/ui/view/ScrollGestureFrameLayout;->h:LS9/C;
 
     .line 2
     .line 3

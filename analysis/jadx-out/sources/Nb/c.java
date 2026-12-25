@@ -1,49 +1,45 @@
 package Nb;
 
-import Oe.k;
-import android.os.Bundle;
+import Qe.k;
+import android.app.Activity;
+import com.meizu.cloud.pushsdk.constants.PushConstants;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class c extends e {
+public final class c implements p140ja.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Bundle f9993a;
+    public final /* synthetic */ d f10194a;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final String f9994b;
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final b f9995c;
-
-    public c(Bundle bundle, String str, b bVar) {
-        this.f9993a = bundle;
-        this.f9994b = str;
-        this.f9995c = bVar;
+    public c(d dVar) {
+        this.f10194a = dVar;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // p140ja.a, android.app.Application.ActivityLifecycleCallbacks
+    public final void onActivityDestroyed(Activity activity) {
+        k.e(activity, PushConstants.INTENT_ACTIVITY_NAME);
+        d dVar = this.f10194a;
+        Ob.a aVar = dVar.f10196b;
+        if (aVar != null) {
+            aVar.a();
         }
-        if (!(obj instanceof c)) {
-            return false;
+        dVar.f10196b = null;
+    }
+
+    @Override // p140ja.a, android.app.Application.ActivityLifecycleCallbacks
+    public final void onActivityResumed(Activity activity) {
+        k.e(activity, PushConstants.INTENT_ACTIVITY_NAME);
+        d dVar = this.f10194a;
+        Kb.a aVar = dVar.f10197c;
+        if (aVar != null) {
+            dVar.f10197c = null;
+            Ob.a aVar2 = dVar.f10196b;
+            if (aVar2 != null) {
+                aVar2.a();
+            }
+            Ob.a aVar3 = new Ob.a(activity, aVar);
+            dVar.f10196b = aVar3;
+            aVar3.c();
         }
-        c cVar = (c) obj;
-        return k.a(this.f9993a, cVar.f9993a) && k.a(this.f9994b, cVar.f9994b) && this.f9995c == cVar.f9995c;
-    }
-
-    public final int hashCode() {
-        int iHashCode = this.f9993a.hashCode() * 31;
-        String str = this.f9994b;
-        return this.f9995c.hashCode() + ((iHashCode + (str == null ? 0 : str.hashCode())) * 31);
-    }
-
-    public final String toString() {
-        return "Failed(srcData=" + this.f9993a + ", msg=" + this.f9994b + ", type=" + this.f9995c + ')';
-    }
-
-    public /* synthetic */ c(Bundle bundle, String str) {
-        this(bundle, str, b.f9990a);
     }
 }

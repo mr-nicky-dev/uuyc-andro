@@ -1,6 +1,6 @@
 .class public abstract Lcom/google/protobuf/N1;
 .super Lcom/google/protobuf/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -325,7 +325,7 @@
     move-result-object p1
 
     .line 9
-    invoke-interface {p1, p0}, Lcom/google/protobuf/R1;->g(Lcom/google/protobuf/N1;)V
+    invoke-interface {p1, p0}, Lcom/google/protobuf/R1;->h(Lcom/google/protobuf/N1;)V
 
     .line 10
     .line 11
@@ -1300,7 +1300,7 @@
     move-result-object p1
 
     .line 9
-    invoke-interface {p1}, Lcom/google/protobuf/R1;->b()Lcom/google/protobuf/K2;
+    invoke-interface {p1}, Lcom/google/protobuf/R1;->c()Lcom/google/protobuf/K2;
 
     .line 10
     .line 11

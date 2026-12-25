@@ -1,10 +1,10 @@
 .class public interface abstract Lh6/q;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final J0:Lh6/a;
+.field public static final I0:Lh6/a;
 
 
 # direct methods
@@ -16,7 +16,7 @@
 
     .line 2
     .line 3
-    sput-object v0, Lh6/q;->J0:Lh6/a;
+    sput-object v0, Lh6/q;->I0:Lh6/a;
 
     .line 4
     .line 5
@@ -25,5 +25,5 @@
 
 
 # virtual methods
-.method public abstract d(JJJLh6/e;FF)Lh6/p;
+.method public abstract a(JJJLh6/e;FF)Lh6/p;
 .end method

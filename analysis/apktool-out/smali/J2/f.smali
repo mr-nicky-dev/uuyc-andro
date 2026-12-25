@@ -1,6 +1,6 @@
 .class public final LJ2/f;
-.super La/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Landroidx/leanback/widget/f0;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -50,7 +50,55 @@
 
 
 # virtual methods
-.method public final A(Z)V
+.method public final J()Z
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, LJ2/f;->d:Z
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public final O(Z)V
+    .locals 1
+
+    .line 1
+    if-eqz p1, :cond_0
+
+    .line 2
+    .line 3
+    iget-object p1, p0, LJ2/f;->b:Landroid/widget/TextView;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Landroid/widget/TextView;->getTransformationMethod()Landroid/text/method/TransformationMethod;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    invoke-virtual {p0, v0}, LJ2/f;->V(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setTransformationMethod(Landroid/text/method/TransformationMethod;)V
+
+    .line 14
+    .line 15
+    .line 16
+    :cond_0
+    return-void
+.end method
+
+.method public final P(Z)V
     .locals 1
 
     .line 1
@@ -70,7 +118,7 @@
     move-result-object v0
 
     .line 9
-    invoke-virtual {p0, v0}, LJ2/f;->D(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
+    invoke-virtual {p0, v0}, LJ2/f;->V(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
 
     .line 10
     .line 11
@@ -91,7 +139,7 @@
     move-result-object v0
 
     .line 20
-    invoke-virtual {p0, v0}, LJ2/f;->q([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
+    invoke-virtual {p0, v0}, LJ2/f;->s([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
 
     .line 21
     .line 22
@@ -107,7 +155,7 @@
     return-void
 .end method
 
-.method public final D(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
+.method public final V(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
     .locals 1
 
     .line 1
@@ -176,7 +224,7 @@
     return-object p1
 .end method
 
-.method public final q([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
+.method public final s([Landroid/text/InputFilter;)[Landroid/text/InputFilter;
     .locals 6
 
     .line 1
@@ -377,52 +425,4 @@
     .line 85
     .line 86
     return-object v2
-.end method
-
-.method public final t()Z
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, LJ2/f;->d:Z
-
-    .line 2
-    .line 3
-    return v0
-.end method
-
-.method public final z(Z)V
-    .locals 1
-
-    .line 1
-    if-eqz p1, :cond_0
-
-    .line 2
-    .line 3
-    iget-object p1, p0, LJ2/f;->b:Landroid/widget/TextView;
-
-    .line 4
-    .line 5
-    invoke-virtual {p1}, Landroid/widget/TextView;->getTransformationMethod()Landroid/text/method/TransformationMethod;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v0
-
-    .line 9
-    invoke-virtual {p0, v0}, LJ2/f;->D(Landroid/text/method/TransformationMethod;)Landroid/text/method/TransformationMethod;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v0
-
-    .line 13
-    invoke-virtual {p1, v0}, Landroid/widget/TextView;->setTransformationMethod(Landroid/text/method/TransformationMethod;)V
-
-    .line 14
-    .line 15
-    .line 16
-    :cond_0
-    return-void
 .end method

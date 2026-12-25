@@ -1,14 +1,17 @@
 package com.remote.virtual_key.ui.fragment;
 
-import B.C;
-import B9.C0194n0;
-import I7.g;
-import Oe.k;
-import Oe.p;
-import Oe.w;
-import Uc.m;
-import Vb.b;
-import Ve.e;
+import Ae.C;
+import Ae.j;
+import Ae.q;
+import C9.C0211i0;
+import Pe.d;
+import Qc.i;
+import Qe.k;
+import Qe.p;
+import Qe.w;
+import U3.f;
+import Wc.n;
+import Xe.e;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -18,7 +21,7 @@ import androidx.appcompat.widget.AppCompatTextView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.G;
-import androidx.lifecycle.InterfaceC1218v;
+import androidx.lifecycle.InterfaceC1250v;
 import androidx.lifecycle.S;
 import androidx.viewpager2.widget.ViewPager2;
 import com.google.android.material.tabs.TabLayout;
@@ -27,43 +30,42 @@ import com.netease.uuremote.R;
 import com.remote.provider.BlinkFragment;
 import com.remote.virtual_key.ui.dialog.VKPlanImportDialog;
 import com.remote.virtual_key.ui.fragment.VKPlanFragment;
-import gg.d;
+import io.sentry.internal.debugmeta.c;
 import java.util.List;
-import p009a9.y;
-import p025ba.n;
+import p009a9.A;
 import p031c.s;
-import p076f2.c;
-import p115hf.Z;
-import p173ld.j;
-import p179m5.a;
-import p267s9.B1;
-import p269sd.C2517e0;
-import p269sd.C2519f0;
-import p269sd.C2521g0;
-import p269sd.C2527j0;
-import p269sd.C2528k;
-import p269sd.C2529k0;
-import p357ye.A;
-import p357ye.i;
+import p055da.o;
+import p158kf.Z;
+import p229pd.a;
+import p282t9.C2536z1;
+import p282t9.D2;
+import p287u.F;
+import p287u.a0;
+import p297u9.C2573l;
+import p299ud.C2594d0;
+import p299ud.C2596e0;
+import p299ud.C2600g0;
+import p299ud.C2602h0;
+import p299ud.C2607k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class VKPlanFragment extends BlinkFragment {
     public static final /* synthetic */ e[] k;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final String f29900g = "key_scheme";
+    public final String f29114g = "key_scheme";
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final g f29901h = p223p4.g.i(this, C2521g0.f46007i);
+    public final c f29115h = E.e.m(this, C2596e0.f47464i);
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final Object f29902i = a.J(i.f48730c, new C2528k(this, new d(27, this), 10));
-    public final List j = D5.a.N(new C2519f0(R.string.cloud_plan, m.Official, new C2517e0(1)), new C2519f0(R.string.my_plan, m.User, new C2517e0(2)));
+    public final Object f29116i = f.I(j.f1684c, new C2607k(this, new C2573l(4, this), 11));
+    public final List j = p143je.c.N(new C2594d0(R.string.cloud_plan, n.Official, new D2(20)), new C2594d0(R.string.my_plan, n.User, new D2(21)));
 
     static {
         p pVar = new p(VKPlanFragment.class, "binding", "getBinding()Lcom/remote/virtual_key/databinding/FragmentVkPlanBinding;", 0);
-        w.f11157a.getClass();
+        w.f12327a.getClass();
         k = new e[]{pVar};
     }
 
@@ -82,15 +84,15 @@ public final class VKPlanFragment extends BlinkFragment {
         	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
         	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
         */
-    public static final java.lang.Object m(com.remote.virtual_key.ui.fragment.VKPlanFragment r18, java.lang.String r19, java.lang.String r20, boolean r21, Ee.c r22) {
+    public static final java.lang.Object l(com.remote.virtual_key.ui.fragment.VKPlanFragment r18, java.lang.String r19, java.lang.String r20, boolean r21, Ge.c r22) {
         /*
             Method dump skipped, instruction units count: 573
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: com.remote.virtual_key.ui.fragment.VKPlanFragment.m(com.remote.virtual_key.ui.fragment.VKPlanFragment, java.lang.String, java.lang.String, boolean, Ee.c):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: com.remote.virtual_key.ui.fragment.VKPlanFragment.l(com.remote.virtual_key.ui.fragment.VKPlanFragment, java.lang.String, java.lang.String, boolean, Ge.c):java.lang.Object");
     }
 
-    public static final TextView q(VKPlanFragment vKPlanFragment, TabLayout.Tab tab) {
+    public static final TextView n(VKPlanFragment vKPlanFragment, TabLayout.Tab tab) {
         View customView = tab.getCustomView();
         TextView textView = customView instanceof TextView ? (TextView) customView : null;
         if (textView != null) {
@@ -106,30 +108,30 @@ public final class VKPlanFragment extends BlinkFragment {
     }
 
     @Override // com.remote.provider.BlinkFragment
-    public final String i() {
-        return this.f29900g;
+    public final String h() {
+        return this.f29114g;
     }
 
     @Override // com.remote.provider.BlinkFragment
-    public final void l() {
-        super.l();
-        int width = (int) (r().f41225a.getWidth() * 0.1f);
-        TabLayout tabLayout = r().f41232h;
+    public final void k() {
+        super.k();
+        int width = (int) (p().f42721a.getWidth() * 0.1f);
+        TabLayout tabLayout = p().f42728h;
         k.d(tabLayout, "planTl");
         ViewGroup.LayoutParams layoutParams = tabLayout.getLayoutParams();
         if (layoutParams == null) {
             throw new NullPointerException("null cannot be cast to non-null type androidx.constraintlayout.widget.ConstraintLayout.LayoutParams");
         }
-        c cVar = (c) layoutParams;
+        p078f2.c cVar = (p078f2.c) layoutParams;
         cVar.setMarginStart(width);
         tabLayout.setLayoutParams(cVar);
-        AppCompatTextView appCompatTextView = r().f41230f;
+        AppCompatTextView appCompatTextView = p().f42726f;
         k.d(appCompatTextView, "newPlanTv");
         ViewGroup.LayoutParams layoutParams2 = appCompatTextView.getLayoutParams();
         if (layoutParams2 == null) {
             throw new NullPointerException("null cannot be cast to non-null type androidx.constraintlayout.widget.ConstraintLayout.LayoutParams");
         }
-        c cVar2 = (c) layoutParams2;
+        p078f2.c cVar2 = (p078f2.c) layoutParams2;
         cVar2.setMarginEnd(width);
         appCompatTextView.setLayoutParams(cVar2);
     }
@@ -137,7 +139,7 @@ public final class VKPlanFragment extends BlinkFragment {
     @Override // androidx.fragment.app.Fragment
     public final View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
         k.e(layoutInflater, "inflater");
-        ConstraintLayout constraintLayout = r().f41225a;
+        ConstraintLayout constraintLayout = p().f42721a;
         k.d(constraintLayout, "getRoot(...)");
         return constraintLayout;
     }
@@ -145,366 +147,366 @@ public final class VKPlanFragment extends BlinkFragment {
     @Override // com.remote.provider.BlinkFragment, com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public void onResume() {
         super.onResume();
-        r().f41225a.post(new b(29, this));
+        p().f42721a.post(new F(5, this));
     }
 
     @Override // com.remote.provider.BlinkFragment, com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public void onViewCreated(View view, Bundle bundle) {
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        j jVarR = r();
-        n.d(jVarR.f41231g);
-        final int i10 = 1;
-        n.r(jVarR.f41226b, new Ne.d(this) { // from class: sd.d0
+        p202nd.j jVarP = p();
+        o.d(jVarP.f42727g);
+        final int i7 = 1;
+        o.r(jVarP.f42722b, new d(this) { // from class: ud.c0
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ VKPlanFragment f45997b;
+            public final /* synthetic */ VKPlanFragment f47456b;
 
             {
-                this.f45997b = this;
+                this.f47456b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
+                int i10 = i7;
+                C c10 = C.f1672a;
+                VKPlanFragment vKPlanFragment = this.f47456b;
+                switch (i10) {
+                    case 0:
+                        e[] eVarArr = VKPlanFragment.k;
+                        k.e((s) obj, "$this$addCallback");
+                        Qf.d.m(vKPlanFragment).q();
+                        return c10;
+                    case 1:
+                        e[] eVarArr2 = VKPlanFragment.k;
+                        k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        if (((Z) vKPlanFragment.q().D()).getValue() != null) {
+                            Qf.d.m(vKPlanFragment).s(R.id.vkControlFragment, false);
+                        } else {
+                            vKPlanFragment.q().f49309d.k(Boolean.TRUE);
+                        }
+                        return c10;
+                    case 2:
+                        e[] eVarArr3 = VKPlanFragment.k;
+                        k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        if (a.f43555a.a("key_vk_edit_guide_shown", false)) {
+                            vKPlanFragment.q().f49310e.k(null);
+                            p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_edit, null, null, 14);
+                        } else {
+                            p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_guide, null, null, 14);
+                        }
+                        new Qc.e(i.click_key_scheme_new).a();
+                        return c10;
+                    case 3:
+                        e[] eVarArr4 = VKPlanFragment.k;
+                        k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        p296u8.a aVar = lg.a.f41117b;
+                        if (aVar == null) {
+                            throw new IllegalStateException("KoinApplication has not been started");
+                        }
+                        A a10 = (A) ((ug.a) aVar.f47156d).f47605d.c(w.a(A.class), null, null);
+                        G gRequireActivity = vKPlanFragment.requireActivity();
+                        k.d(gRequireActivity, "requireActivity(...)");
+                        if (a10.a(gRequireActivity, vKPlanFragment.q().f49307b.b())) {
+                            new VKPlanImportDialog(null, "", new C2536z1(12, vKPlanFragment), new D2(19)).t(vKPlanFragment.getChildFragmentManager(), "VKPlanImportDialog");
+                        }
+                        return c10;
+                    default:
+                        e[] eVarArr5 = VKPlanFragment.k;
+                        k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_search, null, null, 14);
+                        new Qc.e(i.click_key_search).a();
+                        return c10;
+                }
+            }
+        });
+        AppCompatTextView appCompatTextView = jVarP.f42726f;
+        o.d(appCompatTextView);
+        final int i10 = 2;
+        o.r(appCompatTextView, new d(this) { // from class: ud.c0
+
+            /* JADX INFO: renamed from: b, reason: collision with root package name */
+            public final /* synthetic */ VKPlanFragment f47456b;
+
+            {
+                this.f47456b = this;
+            }
+
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i11 = i10;
-                A a10 = A.f48718a;
-                VKPlanFragment vKPlanFragment = this.f45997b;
+                C c10 = C.f1672a;
+                VKPlanFragment vKPlanFragment = this.f47456b;
                 switch (i11) {
                     case 0:
                         e[] eVarArr = VKPlanFragment.k;
                         k.e((s) obj, "$this$addCallback");
-                        Z4.b.j(vKPlanFragment).q();
-                        return a10;
+                        Qf.d.m(vKPlanFragment).q();
+                        return c10;
                     case 1:
                         e[] eVarArr2 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        if (((Z) vKPlanFragment.t().D()).getValue() != null) {
-                            Z4.b.j(vKPlanFragment).s(R.id.vkControlFragment, false);
+                        if (((Z) vKPlanFragment.q().D()).getValue() != null) {
+                            Qf.d.m(vKPlanFragment).s(R.id.vkControlFragment, false);
                         } else {
-                            vKPlanFragment.t().f48208d.k(Boolean.TRUE);
+                            vKPlanFragment.q().f49309d.k(Boolean.TRUE);
                         }
-                        return a10;
+                        return c10;
                     case 2:
                         e[] eVarArr3 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        if (p200nd.a.f42338a.a("key_vk_edit_guide_shown", false)) {
-                            vKPlanFragment.t().f48209e.k(null);
-                            io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_edit, null, null, 14);
+                        if (a.f43555a.a("key_vk_edit_guide_shown", false)) {
+                            vKPlanFragment.q().f49310e.k(null);
+                            p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_edit, null, null, 14);
                         } else {
-                            io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_guide, null, null, 14);
+                            p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_guide, null, null, 14);
                         }
-                        new Oc.e(Oc.i.click_key_scheme_new).a();
-                        return a10;
+                        new Qc.e(i.click_key_scheme_new).a();
+                        return c10;
                     case 3:
                         e[] eVarArr4 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        p295u8.a aVar = jg.a.f39813b;
+                        p296u8.a aVar = lg.a.f41117b;
                         if (aVar == null) {
                             throw new IllegalStateException("KoinApplication has not been started");
                         }
-                        y yVar = (y) ((sg.a) aVar.f46998d).f46145d.c(w.a(y.class), null, null);
+                        A a10 = (A) ((ug.a) aVar.f47156d).f47605d.c(w.a(A.class), null, null);
                         G gRequireActivity = vKPlanFragment.requireActivity();
                         k.d(gRequireActivity, "requireActivity(...)");
-                        if (yVar.a(gRequireActivity, vKPlanFragment.t().f48206b.b())) {
-                            new VKPlanImportDialog(null, "", new B1(10, vKPlanFragment), new C2517e0(0)).v(vKPlanFragment.getChildFragmentManager(), "VKPlanImportDialog");
+                        if (a10.a(gRequireActivity, vKPlanFragment.q().f49307b.b())) {
+                            new VKPlanImportDialog(null, "", new C2536z1(12, vKPlanFragment), new D2(19)).t(vKPlanFragment.getChildFragmentManager(), "VKPlanImportDialog");
                         }
-                        return a10;
+                        return c10;
                     default:
                         e[] eVarArr5 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_search, null, null, 14);
-                        new Oc.e(Oc.i.click_key_search).a();
-                        return a10;
+                        p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_search, null, null, 14);
+                        new Qc.e(i.click_key_search).a();
+                        return c10;
                 }
             }
         });
-        AppCompatTextView appCompatTextView = jVarR.f41230f;
-        n.d(appCompatTextView);
-        final int i11 = 2;
-        n.r(appCompatTextView, new Ne.d(this) { // from class: sd.d0
+        o.d(jVarP.f42725e);
+        Qf.d.h(jVarP.f42723c, q().f49307b.b());
+        final int i11 = 3;
+        o.r(jVarP.f42724d, new d(this) { // from class: ud.c0
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ VKPlanFragment f45997b;
+            public final /* synthetic */ VKPlanFragment f47456b;
 
             {
-                this.f45997b = this;
+                this.f47456b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i12 = i11;
-                A a10 = A.f48718a;
-                VKPlanFragment vKPlanFragment = this.f45997b;
+                C c10 = C.f1672a;
+                VKPlanFragment vKPlanFragment = this.f47456b;
                 switch (i12) {
                     case 0:
                         e[] eVarArr = VKPlanFragment.k;
                         k.e((s) obj, "$this$addCallback");
-                        Z4.b.j(vKPlanFragment).q();
-                        return a10;
+                        Qf.d.m(vKPlanFragment).q();
+                        return c10;
                     case 1:
                         e[] eVarArr2 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        if (((Z) vKPlanFragment.t().D()).getValue() != null) {
-                            Z4.b.j(vKPlanFragment).s(R.id.vkControlFragment, false);
+                        if (((Z) vKPlanFragment.q().D()).getValue() != null) {
+                            Qf.d.m(vKPlanFragment).s(R.id.vkControlFragment, false);
                         } else {
-                            vKPlanFragment.t().f48208d.k(Boolean.TRUE);
+                            vKPlanFragment.q().f49309d.k(Boolean.TRUE);
                         }
-                        return a10;
+                        return c10;
                     case 2:
                         e[] eVarArr3 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        if (p200nd.a.f42338a.a("key_vk_edit_guide_shown", false)) {
-                            vKPlanFragment.t().f48209e.k(null);
-                            io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_edit, null, null, 14);
+                        if (a.f43555a.a("key_vk_edit_guide_shown", false)) {
+                            vKPlanFragment.q().f49310e.k(null);
+                            p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_edit, null, null, 14);
                         } else {
-                            io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_guide, null, null, 14);
+                            p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_guide, null, null, 14);
                         }
-                        new Oc.e(Oc.i.click_key_scheme_new).a();
-                        return a10;
+                        new Qc.e(i.click_key_scheme_new).a();
+                        return c10;
                     case 3:
                         e[] eVarArr4 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        p295u8.a aVar = jg.a.f39813b;
+                        p296u8.a aVar = lg.a.f41117b;
                         if (aVar == null) {
                             throw new IllegalStateException("KoinApplication has not been started");
                         }
-                        y yVar = (y) ((sg.a) aVar.f46998d).f46145d.c(w.a(y.class), null, null);
+                        A a10 = (A) ((ug.a) aVar.f47156d).f47605d.c(w.a(A.class), null, null);
                         G gRequireActivity = vKPlanFragment.requireActivity();
                         k.d(gRequireActivity, "requireActivity(...)");
-                        if (yVar.a(gRequireActivity, vKPlanFragment.t().f48206b.b())) {
-                            new VKPlanImportDialog(null, "", new B1(10, vKPlanFragment), new C2517e0(0)).v(vKPlanFragment.getChildFragmentManager(), "VKPlanImportDialog");
+                        if (a10.a(gRequireActivity, vKPlanFragment.q().f49307b.b())) {
+                            new VKPlanImportDialog(null, "", new C2536z1(12, vKPlanFragment), new D2(19)).t(vKPlanFragment.getChildFragmentManager(), "VKPlanImportDialog");
                         }
-                        return a10;
+                        return c10;
                     default:
                         e[] eVarArr5 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_search, null, null, 14);
-                        new Oc.e(Oc.i.click_key_search).a();
-                        return a10;
+                        p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_search, null, null, 14);
+                        new Qc.e(i.click_key_search).a();
+                        return c10;
                 }
             }
         });
-        n.d(jVarR.f41229e);
-        Z4.a.q(jVarR.f41227c, t().f48206b.b());
-        final int i12 = 3;
-        n.r(jVarR.f41228d, new Ne.d(this) { // from class: sd.d0
+        AppCompatTextView appCompatTextView2 = jVarP.j;
+        o.d(appCompatTextView2);
+        final int i12 = 4;
+        o.r(appCompatTextView2, new d(this) { // from class: ud.c0
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ VKPlanFragment f45997b;
+            public final /* synthetic */ VKPlanFragment f47456b;
 
             {
-                this.f45997b = this;
+                this.f47456b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i13 = i12;
-                A a10 = A.f48718a;
-                VKPlanFragment vKPlanFragment = this.f45997b;
+                C c10 = C.f1672a;
+                VKPlanFragment vKPlanFragment = this.f47456b;
                 switch (i13) {
                     case 0:
                         e[] eVarArr = VKPlanFragment.k;
                         k.e((s) obj, "$this$addCallback");
-                        Z4.b.j(vKPlanFragment).q();
-                        return a10;
+                        Qf.d.m(vKPlanFragment).q();
+                        return c10;
                     case 1:
                         e[] eVarArr2 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        if (((Z) vKPlanFragment.t().D()).getValue() != null) {
-                            Z4.b.j(vKPlanFragment).s(R.id.vkControlFragment, false);
+                        if (((Z) vKPlanFragment.q().D()).getValue() != null) {
+                            Qf.d.m(vKPlanFragment).s(R.id.vkControlFragment, false);
                         } else {
-                            vKPlanFragment.t().f48208d.k(Boolean.TRUE);
+                            vKPlanFragment.q().f49309d.k(Boolean.TRUE);
                         }
-                        return a10;
+                        return c10;
                     case 2:
                         e[] eVarArr3 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        if (p200nd.a.f42338a.a("key_vk_edit_guide_shown", false)) {
-                            vKPlanFragment.t().f48209e.k(null);
-                            io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_edit, null, null, 14);
+                        if (a.f43555a.a("key_vk_edit_guide_shown", false)) {
+                            vKPlanFragment.q().f49310e.k(null);
+                            p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_edit, null, null, 14);
                         } else {
-                            io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_guide, null, null, 14);
+                            p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_guide, null, null, 14);
                         }
-                        new Oc.e(Oc.i.click_key_scheme_new).a();
-                        return a10;
+                        new Qc.e(i.click_key_scheme_new).a();
+                        return c10;
                     case 3:
                         e[] eVarArr4 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        p295u8.a aVar = jg.a.f39813b;
+                        p296u8.a aVar = lg.a.f41117b;
                         if (aVar == null) {
                             throw new IllegalStateException("KoinApplication has not been started");
                         }
-                        y yVar = (y) ((sg.a) aVar.f46998d).f46145d.c(w.a(y.class), null, null);
+                        A a10 = (A) ((ug.a) aVar.f47156d).f47605d.c(w.a(A.class), null, null);
                         G gRequireActivity = vKPlanFragment.requireActivity();
                         k.d(gRequireActivity, "requireActivity(...)");
-                        if (yVar.a(gRequireActivity, vKPlanFragment.t().f48206b.b())) {
-                            new VKPlanImportDialog(null, "", new B1(10, vKPlanFragment), new C2517e0(0)).v(vKPlanFragment.getChildFragmentManager(), "VKPlanImportDialog");
+                        if (a10.a(gRequireActivity, vKPlanFragment.q().f49307b.b())) {
+                            new VKPlanImportDialog(null, "", new C2536z1(12, vKPlanFragment), new D2(19)).t(vKPlanFragment.getChildFragmentManager(), "VKPlanImportDialog");
                         }
-                        return a10;
+                        return c10;
                     default:
                         e[] eVarArr5 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_search, null, null, 14);
-                        new Oc.e(Oc.i.click_key_search).a();
-                        return a10;
+                        p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_search, null, null, 14);
+                        new Qc.e(i.click_key_search).a();
+                        return c10;
                 }
             }
         });
-        AppCompatTextView appCompatTextView2 = jVarR.j;
-        n.d(appCompatTextView2);
-        final int i13 = 4;
-        n.r(appCompatTextView2, new Ne.d(this) { // from class: sd.d0
+        q qVar = p140ja.c.f39812a;
+        TabLayout tabLayout = jVarP.f42728h;
+        tabLayout.a(new C2600g0(this));
+        ViewPager2 viewPager2 = jVarP.f42729i;
+        viewPager2.setOffscreenPageLimit(this.j.size());
+        final int i13 = 0;
+        if (viewPager2.getChildCount() > 0) {
+            viewPager2.getChildAt(0).setOverScrollMode(2);
+        }
+        viewPager2.setAdapter(new C0211i0(this, i7));
+        new com.google.android.material.tabs.k(tabLayout, viewPager2, true, new a0(this)).a();
+        p321w7.c.f(requireActivity().getOnBackPressedDispatcher(), this, new d(this) { // from class: ud.c0
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ VKPlanFragment f45997b;
+            public final /* synthetic */ VKPlanFragment f47456b;
 
             {
-                this.f45997b = this;
+                this.f47456b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i14 = i13;
-                A a10 = A.f48718a;
-                VKPlanFragment vKPlanFragment = this.f45997b;
+                C c10 = C.f1672a;
+                VKPlanFragment vKPlanFragment = this.f47456b;
                 switch (i14) {
                     case 0:
                         e[] eVarArr = VKPlanFragment.k;
                         k.e((s) obj, "$this$addCallback");
-                        Z4.b.j(vKPlanFragment).q();
-                        return a10;
+                        Qf.d.m(vKPlanFragment).q();
+                        return c10;
                     case 1:
                         e[] eVarArr2 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        if (((Z) vKPlanFragment.t().D()).getValue() != null) {
-                            Z4.b.j(vKPlanFragment).s(R.id.vkControlFragment, false);
+                        if (((Z) vKPlanFragment.q().D()).getValue() != null) {
+                            Qf.d.m(vKPlanFragment).s(R.id.vkControlFragment, false);
                         } else {
-                            vKPlanFragment.t().f48208d.k(Boolean.TRUE);
+                            vKPlanFragment.q().f49309d.k(Boolean.TRUE);
                         }
-                        return a10;
+                        return c10;
                     case 2:
                         e[] eVarArr3 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        if (p200nd.a.f42338a.a("key_vk_edit_guide_shown", false)) {
-                            vKPlanFragment.t().f48209e.k(null);
-                            io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_edit, null, null, 14);
+                        if (a.f43555a.a("key_vk_edit_guide_shown", false)) {
+                            vKPlanFragment.q().f49310e.k(null);
+                            p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_edit, null, null, 14);
                         } else {
-                            io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_guide, null, null, 14);
+                            p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_guide, null, null, 14);
                         }
-                        new Oc.e(Oc.i.click_key_scheme_new).a();
-                        return a10;
+                        new Qc.e(i.click_key_scheme_new).a();
+                        return c10;
                     case 3:
                         e[] eVarArr4 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        p295u8.a aVar = jg.a.f39813b;
+                        p296u8.a aVar = lg.a.f41117b;
                         if (aVar == null) {
                             throw new IllegalStateException("KoinApplication has not been started");
                         }
-                        y yVar = (y) ((sg.a) aVar.f46998d).f46145d.c(w.a(y.class), null, null);
+                        A a10 = (A) ((ug.a) aVar.f47156d).f47605d.c(w.a(A.class), null, null);
                         G gRequireActivity = vKPlanFragment.requireActivity();
                         k.d(gRequireActivity, "requireActivity(...)");
-                        if (yVar.a(gRequireActivity, vKPlanFragment.t().f48206b.b())) {
-                            new VKPlanImportDialog(null, "", new B1(10, vKPlanFragment), new C2517e0(0)).v(vKPlanFragment.getChildFragmentManager(), "VKPlanImportDialog");
+                        if (a10.a(gRequireActivity, vKPlanFragment.q().f49307b.b())) {
+                            new VKPlanImportDialog(null, "", new C2536z1(12, vKPlanFragment), new D2(19)).t(vKPlanFragment.getChildFragmentManager(), "VKPlanImportDialog");
                         }
-                        return a10;
+                        return c10;
                     default:
                         e[] eVarArr5 = VKPlanFragment.k;
                         k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_search, null, null, 14);
-                        new Oc.e(Oc.i.click_key_search).a();
-                        return a10;
+                        p179m5.a.t(Qf.d.m(vKPlanFragment), R.id.action_vk_plan_search, null, null, 14);
+                        new Qc.e(i.click_key_search).a();
+                        return c10;
                 }
             }
         });
-        p357ye.p pVar = p111ha.c.f36988a;
-        TabLayout tabLayout = jVarR.f41232h;
-        tabLayout.a(new C2527j0(this));
-        ViewPager2 viewPager2 = jVarR.f41233i;
-        viewPager2.setOffscreenPageLimit(this.j.size());
-        final int i14 = 0;
-        if (viewPager2.getChildCount() > 0) {
-            viewPager2.getChildAt(0).setOverScrollMode(2);
-        }
-        viewPager2.setAdapter(new C0194n0(this, i10));
-        new com.google.android.material.tabs.k(tabLayout, viewPager2, true, new C(28, this)).a();
-        O4.c.R(requireActivity().getOnBackPressedDispatcher(), this, new Ne.d(this) { // from class: sd.d0
-
-            /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ VKPlanFragment f45997b;
-
-            {
-                this.f45997b = this;
-            }
-
-            @Override // Ne.d
-            public final Object e(Object obj) {
-                int i15 = i14;
-                A a10 = A.f48718a;
-                VKPlanFragment vKPlanFragment = this.f45997b;
-                switch (i15) {
-                    case 0:
-                        e[] eVarArr = VKPlanFragment.k;
-                        k.e((s) obj, "$this$addCallback");
-                        Z4.b.j(vKPlanFragment).q();
-                        return a10;
-                    case 1:
-                        e[] eVarArr2 = VKPlanFragment.k;
-                        k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        if (((Z) vKPlanFragment.t().D()).getValue() != null) {
-                            Z4.b.j(vKPlanFragment).s(R.id.vkControlFragment, false);
-                        } else {
-                            vKPlanFragment.t().f48208d.k(Boolean.TRUE);
-                        }
-                        return a10;
-                    case 2:
-                        e[] eVarArr3 = VKPlanFragment.k;
-                        k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        if (p200nd.a.f42338a.a("key_vk_edit_guide_shown", false)) {
-                            vKPlanFragment.t().f48209e.k(null);
-                            io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_edit, null, null, 14);
-                        } else {
-                            io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_guide, null, null, 14);
-                        }
-                        new Oc.e(Oc.i.click_key_scheme_new).a();
-                        return a10;
-                    case 3:
-                        e[] eVarArr4 = VKPlanFragment.k;
-                        k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        p295u8.a aVar = jg.a.f39813b;
-                        if (aVar == null) {
-                            throw new IllegalStateException("KoinApplication has not been started");
-                        }
-                        y yVar = (y) ((sg.a) aVar.f46998d).f46145d.c(w.a(y.class), null, null);
-                        G gRequireActivity = vKPlanFragment.requireActivity();
-                        k.d(gRequireActivity, "requireActivity(...)");
-                        if (yVar.a(gRequireActivity, vKPlanFragment.t().f48206b.b())) {
-                            new VKPlanImportDialog(null, "", new B1(10, vKPlanFragment), new C2517e0(0)).v(vKPlanFragment.getChildFragmentManager(), "VKPlanImportDialog");
-                        }
-                        return a10;
-                    default:
-                        e[] eVarArr5 = VKPlanFragment.k;
-                        k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        io.sentry.config.a.q(Z4.b.j(vKPlanFragment), R.id.action_vk_plan_search, null, null, 14);
-                        new Oc.e(Oc.i.click_key_search).a();
-                        return a10;
-                }
-            }
-        });
-        InterfaceC1218v viewLifecycleOwner = getViewLifecycleOwner();
+        InterfaceC1250v viewLifecycleOwner = getViewLifecycleOwner();
         k.d(viewLifecycleOwner, "getViewLifecycleOwner(...)");
-        p114he.c.I(S.j(viewLifecycleOwner), new C2529k0(this, null, i10));
+        p179m5.d.X(S.j(viewLifecycleOwner), new C2602h0(this, null, i7));
     }
 
-    public final j r() {
-        return (j) this.f29901h.z(this, k[0]);
+    public final p202nd.j p() {
+        return (p202nd.j) this.f29115h.v(this, k[0]);
     }
 
-    /* JADX WARN: Type inference failed for: r0v0, types: [java.lang.Object, ye.h] */
-    public final p343xd.d t() {
-        return (p343xd.d) this.f29902i.getValue();
+    /* JADX WARN: Type inference failed for: r0v0, types: [Ae.i, java.lang.Object] */
+    public final p372zd.e q() {
+        return (p372zd.e) this.f29116i.getValue();
     }
 
-    public final VKPlanImportDialog u() {
+    public final VKPlanImportDialog s() {
         Fragment fragmentE = getChildFragmentManager().E("VKPlanImportDialog");
         if (fragmentE instanceof VKPlanImportDialog) {
             return (VKPlanImportDialog) fragmentE;

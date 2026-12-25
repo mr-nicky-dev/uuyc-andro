@@ -2,15 +2,15 @@ package com.tencent.mm.opensdk.utils;
 
 import android.net.Uri;
 import android.provider.BaseColumns;
-import p032c0.c0;
+import com.meizu.cloud.pushsdk.handler.e;
 
 /* JADX INFO: loaded from: classes2.dex */
 public final class c {
 
     public static final class a {
-        public static Object a(int i10, String str) {
+        public static Object a(int i7, String str) {
             try {
-                switch (i10) {
+                switch (i7) {
                     case 1:
                         return Integer.valueOf(str);
                     case 2:
@@ -28,7 +28,7 @@ public final class c {
                         return null;
                 }
             } catch (Exception e5) {
-                c0.y(e5, new StringBuilder("resolveObj exception:"), "MicroMsg.SDK.PluginProvider.Resolver");
+                e.y(e5, new StringBuilder("resolveObj exception:"), "MicroMsg.SDK.PluginProvider.Resolver");
                 return null;
             }
         }

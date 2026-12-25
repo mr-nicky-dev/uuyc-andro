@@ -1,6 +1,6 @@
 .class public abstract LD0/B;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -119,7 +119,7 @@
 .end method
 
 .method public static final a(FLS0/p;JJLF0/q;I)V
-    .locals 17
+    .locals 16
 
     .line 1
     move/from16 v1, p0
@@ -407,7 +407,7 @@
     .line 127
     .line 128
     .line 129
-    invoke-static {v2, v8}, Landroidx/compose/ui/layout/a;->b(LS0/p;LNe/g;)LS0/p;
+    invoke-static {v2, v8}, Landroidx/compose/ui/layout/a;->b(LS0/p;LPe/g;)LS0/p;
 
     .line 130
     .line 131
@@ -415,348 +415,352 @@
     move-result-object v8
 
     .line 133
-    new-instance v10, LC0/O;
+    new-instance v10, LC0/Q;
 
     .line 134
     .line 135
-    invoke-direct {v10, v11}, LC0/O;-><init>(I)V
+    const/16 v6, 0x1a
 
     .line 136
     .line 137
-    .line 138
-    sget-object v16, Ly1/j;->a:Ljava/util/concurrent/atomic/AtomicInteger;
+    invoke-direct {v10, v6}, LC0/Q;-><init>(I)V
 
+    .line 138
     .line 139
     .line 140
-    new-instance v6, Landroidx/compose/ui/semantics/AppendedSemanticsElement;
+    sget-object v6, Ly1/j;->a:Ljava/util/concurrent/atomic/AtomicInteger;
 
     .line 141
     .line 142
-    invoke-direct {v6, v11, v10}, Landroidx/compose/ui/semantics/AppendedSemanticsElement;-><init>(ZLNe/d;)V
+    new-instance v6, Landroidx/compose/ui/semantics/AppendedSemanticsElement;
 
     .line 143
     .line 144
-    .line 145
-    invoke-interface {v8, v6}, LS0/p;->f(LS0/p;)LS0/p;
+    invoke-direct {v6, v11, v10}, Landroidx/compose/ui/semantics/AppendedSemanticsElement;-><init>(ZLPe/d;)V
 
+    .line 145
     .line 146
     .line 147
+    invoke-interface {v8, v6}, LS0/p;->f(LS0/p;)LS0/p;
+
     .line 148
+    .line 149
+    .line 150
     move-result-object v6
 
-    .line 149
+    .line 151
     invoke-static {v6, v7, v15, v11}, Landroidx/compose/foundation/layout/a;->n(LS0/p;FFI)LS0/p;
 
-    .line 150
-    .line 151
     .line 152
+    .line 153
+    .line 154
     move-result-object v6
 
-    .line 153
+    .line 155
     invoke-static {v9}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
-    .line 154
-    .line 155
     .line 156
+    .line 157
+    .line 158
     move-result-object v8
 
-    .line 157
+    .line 159
     invoke-static {v9}, Ljava/lang/Float;->isNaN(F)Z
 
-    .line 158
-    .line 159
     .line 160
+    .line 161
+    .line 162
     move-result v10
 
-    .line 161
+    .line 163
     if-nez v10, :cond_8
 
-    .line 162
-    .line 163
+    .line 164
+    .line 165
     goto :goto_7
 
-    .line 164
+    .line 166
     :cond_8
     const/4 v8, 0x0
 
-    .line 165
+    .line 167
     :goto_7
     if-eqz v8, :cond_9
 
-    .line 166
-    .line 167
-    invoke-virtual {v8}, Ljava/lang/Float;->floatValue()F
-
     .line 168
     .line 169
+    invoke-virtual {v8}, Ljava/lang/Float;->floatValue()F
+
     .line 170
+    .line 171
+    .line 172
     move-result v8
 
-    .line 171
+    .line 173
     goto :goto_8
 
-    .line 172
+    .line 174
     :cond_9
     move v8, v7
 
-    .line 173
-    :goto_8
-    new-instance v10, LUe/d;
-
-    .line 174
     .line 175
-    invoke-direct {v10, v7, v14}, LUe/d;-><init>(FF)V
+    :goto_8
+    new-instance v10, LWe/d;
 
     .line 176
     .line 177
-    .line 178
-    new-instance v7, LBc/t;
+    invoke-direct {v10, v7, v14}, LWe/d;-><init>(FF)V
 
+    .line 178
     .line 179
     .line 180
-    const/4 v14, 0x4
+    new-instance v7, LDc/r;
 
     .line 181
-    invoke-direct {v7, v8, v10, v14}, LBc/t;-><init>(FLjava/lang/Object;I)V
-
     .line 182
-    .line 183
-    .line 184
-    new-instance v8, Landroidx/compose/ui/semantics/AppendedSemanticsElement;
+    const/4 v14, 0x4
 
+    .line 183
+    invoke-direct {v7, v8, v10, v14}, LDc/r;-><init>(FLjava/lang/Object;I)V
+
+    .line 184
     .line 185
     .line 186
-    invoke-direct {v8, v11, v7}, Landroidx/compose/ui/semantics/AppendedSemanticsElement;-><init>(ZLNe/d;)V
+    new-instance v8, Landroidx/compose/ui/semantics/AppendedSemanticsElement;
 
     .line 187
     .line 188
-    .line 189
-    invoke-interface {v6, v8}, LS0/p;->f(LS0/p;)LS0/p;
+    invoke-direct {v8, v11, v7}, Landroidx/compose/ui/semantics/AppendedSemanticsElement;-><init>(ZLPe/d;)V
 
+    .line 189
     .line 190
     .line 191
+    invoke-interface {v6, v8}, LS0/p;->f(LS0/p;)LS0/p;
+
     .line 192
+    .line 193
+    .line 194
     move-result-object v6
 
-    .line 193
-    sget v7, LD0/B;->b:F
-
-    .line 194
     .line 195
-    sget v8, LD0/B;->a:F
+    sget v7, LD0/B;->b:F
 
     .line 196
     .line 197
-    invoke-static {v6, v7, v8}, Landroidx/compose/foundation/layout/d;->k(LS0/p;FF)LS0/p;
+    sget v8, LD0/B;->a:F
 
     .line 198
     .line 199
+    invoke-static {v6, v7, v8}, Landroidx/compose/foundation/layout/d;->k(LS0/p;FF)LS0/p;
+
     .line 200
+    .line 201
+    .line 202
     move-result-object v10
 
-    .line 201
+    .line 203
     invoke-virtual {v0, v12, v13}, LF0/q;->e(J)Z
 
-    .line 202
-    .line 203
     .line 204
+    .line 205
+    .line 206
     move-result v6
 
-    .line 205
+    .line 207
     const/4 v7, 0x0
 
-    .line 206
+    .line 208
     invoke-virtual {v0, v7}, LF0/q;->d(I)Z
 
-    .line 207
-    .line 208
     .line 209
+    .line 210
+    .line 211
     move-result v8
 
-    .line 210
+    .line 212
     or-int/2addr v6, v8
 
-    .line 211
+    .line 213
     invoke-virtual {v0, v9}, LF0/q;->c(F)Z
 
-    .line 212
-    .line 213
     .line 214
+    .line 215
+    .line 216
     move-result v7
 
-    .line 215
+    .line 217
     or-int/2addr v6, v7
 
-    .line 216
-    and-int/lit16 v7, v5, 0x380
-
-    .line 217
     .line 218
-    xor-int/lit16 v7, v7, 0x180
+    and-int/lit16 v7, v5, 0x380
 
     .line 219
     .line 220
-    const/16 v8, 0x100
+    xor-int/lit16 v7, v7, 0x180
 
     .line 221
     .line 222
-    if-le v7, v8, :cond_a
+    const/16 v8, 0x100
 
     .line 223
     .line 224
-    invoke-virtual {v0, v3, v4}, LF0/q;->e(J)Z
+    if-le v7, v8, :cond_a
 
     .line 225
     .line 226
+    invoke-virtual {v0, v3, v4}, LF0/q;->e(J)Z
+
     .line 227
+    .line 228
+    .line 229
     move-result v7
 
-    .line 228
-    if-nez v7, :cond_c
-
-    .line 229
     .line 230
-    :cond_a
-    and-int/lit16 v5, v5, 0x180
+    if-nez v7, :cond_c
 
     .line 231
     .line 232
-    if-ne v5, v8, :cond_b
+    :cond_a
+    and-int/lit16 v5, v5, 0x180
 
     .line 233
     .line 234
-    goto :goto_9
+    if-ne v5, v8, :cond_b
 
     .line 235
+    .line 236
+    goto :goto_9
+
+    .line 237
     :cond_b
     const/4 v11, 0x0
 
-    .line 236
+    .line 238
     :cond_c
     :goto_9
     or-int v5, v6, v11
 
-    .line 237
-    .line 238
-    invoke-virtual {v0}, LF0/q;->M()Ljava/lang/Object;
-
     .line 239
     .line 240
+    invoke-virtual {v0}, LF0/q;->M()Ljava/lang/Object;
+
     .line 241
+    .line 242
+    .line 243
     move-result-object v6
 
-    .line 242
-    if-nez v5, :cond_e
-
-    .line 243
     .line 244
-    sget-object v5, LF0/m;->a:LF0/W;
+    if-nez v5, :cond_e
 
     .line 245
     .line 246
-    if-ne v6, v5, :cond_d
+    sget-object v5, LF0/m;->a:LF0/W;
 
     .line 247
     .line 248
-    goto :goto_a
+    if-ne v6, v5, :cond_d
 
     .line 249
+    .line 250
+    goto :goto_a
+
+    .line 251
     :cond_d
     move-object v3, v6
 
-    .line 250
+    .line 252
     move-wide v5, v12
 
-    .line 251
+    .line 253
     goto :goto_b
 
-    .line 252
+    .line 254
     :cond_e
     :goto_a
     new-instance v3, LD0/x;
 
-    .line 253
-    .line 254
-    move-wide/from16 v7, p2
-
     .line 255
     .line 256
-    move v4, v9
+    move-wide/from16 v7, p2
 
     .line 257
-    move-wide v5, v12
-
     .line 258
-    invoke-direct/range {v3 .. v8}, LD0/x;-><init>(FJJ)V
+    move v4, v9
 
     .line 259
-    .line 260
-    .line 261
-    invoke-virtual {v0, v3}, LF0/q;->i0(Ljava/lang/Object;)V
+    move-wide v5, v12
 
+    .line 260
+    invoke-direct/range {v3 .. v8}, LD0/x;-><init>(FJJ)V
+
+    .line 261
     .line 262
     .line 263
-    .line 264
-    :goto_b
-    check-cast v3, LNe/d;
+    invoke-virtual {v0, v3}, LF0/q;->i0(Ljava/lang/Object;)V
 
+    .line 264
     .line 265
     .line 266
-    const/4 v7, 0x0
+    :goto_b
+    check-cast v3, LPe/d;
 
     .line 267
-    invoke-static {v10, v3, v0, v7}, LOf/l;->d(LS0/p;LNe/d;LF0/q;I)V
-
     .line 268
+    const/4 v7, 0x0
+
     .line 269
+    invoke-static {v10, v3, v0, v7}, LD5/a;->c(LS0/p;LPe/d;LF0/q;I)V
+
     .line 270
+    .line 271
+    .line 272
     goto :goto_c
 
-    .line 271
+    .line 273
     :cond_f
     invoke-virtual {v0}, LF0/q;->S()V
 
-    .line 272
-    .line 273
     .line 274
-    move-wide/from16 v5, p4
-
     .line 275
     .line 276
-    :goto_c
-    invoke-virtual {v0}, LF0/q;->r()LF0/p0;
+    move-wide/from16 v5, p4
 
     .line 277
     .line 278
+    :goto_c
+    invoke-virtual {v0}, LF0/q;->r()LF0/p0;
+
     .line 279
+    .line 280
+    .line 281
     move-result-object v8
 
-    .line 280
-    if-eqz v8, :cond_10
-
-    .line 281
     .line 282
-    new-instance v0, LD0/y;
+    if-eqz v8, :cond_10
 
     .line 283
     .line 284
-    move-wide/from16 v3, p2
+    new-instance v0, LD0/y;
 
     .line 285
     .line 286
-    move/from16 v7, p7
+    move-wide/from16 v3, p2
 
     .line 287
     .line 288
-    invoke-direct/range {v0 .. v7}, LD0/y;-><init>(FLS0/p;JJI)V
+    move/from16 v7, p7
 
     .line 289
     .line 290
-    .line 291
-    iput-object v0, v8, LF0/p0;->d:LNe/f;
+    invoke-direct/range {v0 .. v7}, LD0/y;-><init>(FLS0/p;JJI)V
 
+    .line 291
     .line 292
     .line 293
+    iput-object v0, v8, LF0/p0;->d:LPe/f;
+
+    .line 294
+    .line 295
     :cond_10
     return-void
 .end method
@@ -976,7 +980,7 @@
 
     .line 94
     .line 95
-    invoke-static/range {v11 .. v20}, Lb1/d;->v(Lb1/d;JJJFII)V
+    invoke-static/range {v11 .. v20}, Lb1/d;->x(Lb1/d;JJJFII)V
 
     .line 96
     .line 97

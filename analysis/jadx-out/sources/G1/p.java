@@ -1,22 +1,22 @@
 package G1;
 
-import B1.W;
-import p004a3.E;
-import p249r0.C2351h;
-import p249r0.C2362t;
+import B1.V;
+import p004a3.D;
+import p248r0.C2328h;
+import p248r0.C2339t;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface p {
-    void a(u uVar, k kVar, C2351h c2351h, C2362t c2362t);
+    void a(u uVar, k kVar, C2328h c2328h, C2339t c2339t);
 
     void b();
 
     void c();
 
-    void d();
+    void d(u uVar, D d9, V v5, Dc.h hVar, Y0.c cVar, Y0.c cVar2);
 
-    void e(u uVar, E e5, W w4, Bc.h hVar, Y0.c cVar, Y0.c cVar2);
+    void e();
 
     void f(Y0.c cVar);
 

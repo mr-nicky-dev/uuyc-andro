@@ -9,7 +9,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import com.tencent.mm.opensdk.modelmsg.WXVideoFileObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Snackbar$SnackbarLayout extends BaseTransientBottomBar$SnackbarBaseLayout {
     public Snackbar$SnackbarLayout(Context context, AttributeSet attributeSet) {
@@ -17,12 +17,12 @@ public final class Snackbar$SnackbarLayout extends BaseTransientBottomBar$Snackb
     }
 
     @Override // com.google.android.material.snackbar.BaseTransientBottomBar$SnackbarBaseLayout, android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i10, int i11) {
-        super.onMeasure(i10, i11);
+    public final void onMeasure(int i7, int i10) {
+        super.onMeasure(i7, i10);
         int childCount = getChildCount();
         int measuredWidth = (getMeasuredWidth() - getPaddingLeft()) - getPaddingRight();
-        for (int i12 = 0; i12 < childCount; i12++) {
-            View childAt = getChildAt(i12);
+        for (int i11 = 0; i11 < childCount; i11++) {
+            View childAt = getChildAt(i11);
             if (childAt.getLayoutParams().width == -1) {
                 childAt.measure(View.MeasureSpec.makeMeasureSpec(measuredWidth, WXVideoFileObject.FILE_SIZE_LIMIT), View.MeasureSpec.makeMeasureSpec(childAt.getMeasuredHeight(), WXVideoFileObject.FILE_SIZE_LIMIT));
             }

@@ -3,7 +3,7 @@ package com.vivo.push.util;
 import android.content.Context;
 import java.lang.reflect.Method;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ContextDelegate {
     private static final String TAG = "ContextDelegate";
@@ -14,11 +14,11 @@ public class ContextDelegate {
     private static volatile Boolean mIsFbeProject;
     private static volatile Boolean mIsFdeProject;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private static ContextDelegate f30813a = new ContextDelegate();
+        private static ContextDelegate f30030a = new ContextDelegate();
     }
 
     private static synchronized Context createCredentialProtectedStorageContext(Context context) {
@@ -66,7 +66,7 @@ public class ContextDelegate {
     }
 
     public static ContextDelegate getInstance() {
-        return a.f30813a;
+        return a.f30030a;
     }
 
     /* JADX WARN: Code duplicated, block: B:14:0x0053 A[DONT_GENERATE] */

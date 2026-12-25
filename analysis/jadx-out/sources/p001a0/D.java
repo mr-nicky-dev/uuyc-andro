@@ -1,49 +1,49 @@
 package p001a0;
 
-import F0.InterfaceC0428b0;
+import F0.InterfaceC0466b0;
 import F0.L0;
-import F0.S0;
+import F0.R0;
 import androidx.compose.runtime.d;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class D implements S0 {
+public final class D implements R0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public Float f16680a;
+    public Float f17180a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Float f16681b;
+    public Float f17181b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final InterfaceC0428b0 f16682c;
+    public final InterfaceC0466b0 f17182c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public a0 f16683d;
+    public Z f17183d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public boolean f16684e;
+    public boolean f17184e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f16685f;
+    public boolean f17185f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public long f16686g;
+    public long f17186g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final /* synthetic */ F f16687h;
+    public final /* synthetic */ F f17187h;
 
     public D(F f10, Float f11, Float f12, C c10) {
-        n0 n0Var = AbstractC1021c.j;
-        this.f16687h = f10;
-        this.f16680a = f11;
-        this.f16681b = f12;
-        this.f16682c = d.j(f11);
-        this.f16683d = new a0(c10, n0Var, this.f16680a, this.f16681b, null);
+        m0 m0Var = AbstractC1038c.j;
+        this.f17187h = f10;
+        this.f17180a = f11;
+        this.f17181b = f12;
+        this.f17182c = d.j(f11);
+        this.f17183d = new Z(c10, m0Var, this.f17180a, this.f17181b, null);
     }
 
-    @Override // F0.S0
+    @Override // F0.R0
     public final Object getValue() {
-        return ((L0) this.f16682c).getValue();
+        return ((L0) this.f17182c).getValue();
     }
 }

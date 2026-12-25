@@ -5,34 +5,34 @@ import android.os.Build;
 import android.widget.TextView;
 import java.lang.ref.WeakReference;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class I extends p177m2.b {
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final /* synthetic */ int f17871h;
+    public final /* synthetic */ int f18411h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final /* synthetic */ int f17872i;
+    public final /* synthetic */ int f18412i;
     public final /* synthetic */ WeakReference j;
     public final /* synthetic */ M k;
 
-    public I(M m4, int i10, int i11, WeakReference weakReference) {
+    public I(M m4, int i7, int i10, WeakReference weakReference) {
         this.k = m4;
-        this.f17871h = i10;
-        this.f17872i = i11;
+        this.f18411h = i7;
+        this.f18412i = i10;
         this.j = weakReference;
     }
 
     @Override // p177m2.b
     public final void i(Typeface typeface) {
-        int i10;
-        if (Build.VERSION.SDK_INT >= 28 && (i10 = this.f17871h) != -1) {
-            typeface = L.a(typeface, i10, (this.f17872i & 2) != 0);
+        int i7;
+        if (Build.VERSION.SDK_INT >= 28 && (i7 = this.f18411h) != -1) {
+            typeface = L.a(typeface, i7, (this.f18412i & 2) != 0);
         }
         M m4 = this.k;
-        if (m4.f17898m) {
-            m4.f17897l = typeface;
+        if (m4.f18438m) {
+            m4.f18437l = typeface;
             TextView textView = (TextView) this.j.get();
             if (textView != null) {
                 if (textView.isAttachedToWindow()) {
@@ -45,6 +45,6 @@ public final class I extends p177m2.b {
     }
 
     @Override // p177m2.b
-    public final void h(int i10) {
+    public final void h(int i7) {
     }
 }

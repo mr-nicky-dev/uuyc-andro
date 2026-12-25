@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;
 .super Lcom/remote/widget/floatwindow/FloatingEdgeView;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -10,39 +10,39 @@
 # instance fields
 .field public final G:Ljava/lang/String;
 
-.field public final H:Lbc/W0;
+.field public final H:Ldc/W0;
 
-.field public final I:Ly9/n;
+.field public final I:Lz9/l;
 
-.field public final J:Ly9/i;
+.field public final J:Lz9/i;
 
-.field public final K:Lye/p;
+.field public final K:LAe/q;
 
-.field public final L:Lye/p;
+.field public final L:LAe/q;
 
-.field public final M:Lye/p;
+.field public final M:LAe/q;
 
-.field public final N:Lye/p;
+.field public final N:LAe/q;
 
-.field public final O:Lye/p;
+.field public final O:LAe/q;
 
-.field public final P:Lye/p;
+.field public final P:LAe/q;
 
-.field public final Q:Ly9/f;
+.field public final Q:Lz9/f;
 
-.field public final R:Lye/p;
+.field public final R:LAe/q;
 
-.field public final S:Lye/p;
+.field public final S:LAe/q;
 
-.field public T:Lef/z0;
+.field public T:Lgf/z0;
 
-.field public final U:Lye/p;
+.field public final U:LAe/q;
 
 .field public V:Z
 
 
 # direct methods
-.method public constructor <init>(Landroid/app/Application;Ljava/lang/String;Lbc/W0;Ly9/n;Ly9/i;)V
+.method public constructor <init>(Landroid/app/Application;Ljava/lang/String;Ldc/W0;Lz9/l;Lz9/i;)V
     .locals 1
 
     .line 1
@@ -50,7 +50,7 @@
 
     .line 2
     .line 3
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -59,7 +59,7 @@
 
     .line 7
     .line 8
-    invoke-static {p5, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p5, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -73,31 +73,31 @@
 
     .line 15
     .line 16
-    iput-object p3, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->H:Lbc/W0;
+    iput-object p3, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->H:Ldc/W0;
 
     .line 17
     .line 18
-    iput-object p4, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->I:Ly9/n;
+    iput-object p4, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->I:Lz9/l;
 
     .line 19
     .line 20
-    iput-object p5, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->J:Ly9/i;
+    iput-object p5, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->J:Lz9/i;
 
     .line 21
     .line 22
-    new-instance p2, Ly9/h;
+    new-instance p2, Lz9/h;
 
     .line 23
     .line 24
     const/4 p3, 0x0
 
     .line 25
-    invoke-direct {p2, p1, p3}, Ly9/h;-><init>(Landroid/app/Application;I)V
+    invoke-direct {p2, p1, p3}, Lz9/h;-><init>(Landroid/app/Application;I)V
 
     .line 26
     .line 27
     .line 28
-    invoke-static {p2}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {p2}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 29
     .line 30
@@ -105,217 +105,209 @@
     move-result-object p2
 
     .line 32
-    iput-object p2, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->K:Lye/p;
+    iput-object p2, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->K:LAe/q;
 
     .line 33
     .line 34
-    new-instance p2, Lvf/i;
+    new-instance p2, Lyd/b;
 
     .line 35
     .line 36
-    const/16 p3, 0x11
-
-    .line 37
-    .line 38
-    invoke-direct {p2, p3}, Lvf/i;-><init>(I)V
-
-    .line 39
-    .line 40
-    .line 41
-    invoke-static {p2}, Lm5/a;->K(LNe/a;)Lye/p;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object p2
-
-    .line 45
-    iput-object p2, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->L:Lye/p;
-
-    .line 46
-    .line 47
-    new-instance p2, Ly9/g;
-
-    .line 48
-    .line 49
     const/4 p3, 0x3
 
-    .line 50
-    invoke-direct {p2, p0, p3}, Ly9/g;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
+    .line 37
+    invoke-direct {p2, p3}, Lyd/b;-><init>(I)V
 
-    .line 51
-    .line 52
-    .line 53
-    invoke-static {p2}, Lm5/a;->K(LNe/a;)Lye/p;
+    .line 38
+    .line 39
+    .line 40
+    invoke-static {p2}, LU3/f;->J(LPe/a;)LAe/q;
 
-    .line 54
-    .line 55
-    .line 56
+    .line 41
+    .line 42
+    .line 43
     move-result-object p2
 
+    .line 44
+    iput-object p2, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->L:LAe/q;
+
+    .line 45
+    .line 46
+    new-instance p2, Lz9/g;
+
+    .line 47
+    .line 48
+    invoke-direct {p2, p0, p3}, Lz9/g;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-static {p2}, LU3/f;->J(LPe/a;)LAe/q;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p2
+
+    .line 55
+    iput-object p2, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->M:LAe/q;
+
+    .line 56
     .line 57
-    iput-object p2, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->M:Lye/p;
+    new-instance p2, Lyd/b;
 
     .line 58
     .line 59
-    new-instance p2, Lvf/i;
+    const/4 p3, 0x4
 
     .line 60
-    .line 61
-    const/16 p3, 0x12
+    invoke-direct {p2, p3}, Lyd/b;-><init>(I)V
 
+    .line 61
     .line 62
     .line 63
-    invoke-direct {p2, p3}, Lvf/i;-><init>(I)V
+    invoke-static {p2}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 64
     .line 65
     .line 66
-    invoke-static {p2}, Lm5/a;->K(LNe/a;)Lye/p;
-
-    .line 67
-    .line 68
-    .line 69
     move-result-object p2
 
+    .line 67
+    iput-object p2, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->N:LAe/q;
+
+    .line 68
+    .line 69
+    new-instance p2, Lz9/g;
+
     .line 70
-    iput-object p2, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->N:Lye/p;
-
     .line 71
-    .line 72
-    new-instance p2, Ly9/g;
+    invoke-direct {p2, p0, p3}, Lz9/g;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
 
+    .line 72
     .line 73
     .line 74
-    const/4 p3, 0x4
+    invoke-static {p2}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 75
-    invoke-direct {p2, p0, p3}, Ly9/g;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
-
     .line 76
     .line 77
+    move-result-object p2
+
     .line 78
-    invoke-static {p2}, Lm5/a;->K(LNe/a;)Lye/p;
+    iput-object p2, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->O:LAe/q;
 
     .line 79
     .line 80
+    new-instance p2, Lz9/h;
+
     .line 81
-    move-result-object p2
-
     .line 82
-    iput-object p2, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->O:Lye/p;
-
-    .line 83
-    .line 84
-    new-instance p2, Ly9/h;
-
-    .line 85
-    .line 86
     const/4 p3, 0x1
 
-    .line 87
-    invoke-direct {p2, p1, p3}, Ly9/h;-><init>(Landroid/app/Application;I)V
+    .line 83
+    invoke-direct {p2, p1, p3}, Lz9/h;-><init>(Landroid/app/Application;I)V
 
+    .line 84
+    .line 85
+    .line 86
+    invoke-static {p2}, LU3/f;->J(LPe/a;)LAe/q;
+
+    .line 87
     .line 88
     .line 89
+    move-result-object p1
+
     .line 90
-    invoke-static {p2}, Lm5/a;->K(LNe/a;)Lye/p;
+    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->P:LAe/q;
 
     .line 91
     .line 92
+    new-instance p1, Lz9/f;
+
     .line 93
-    move-result-object p1
-
     .line 94
-    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->P:Lye/p;
-
-    .line 95
-    .line 96
-    new-instance p1, Ly9/f;
-
-    .line 97
-    .line 98
     const/4 p2, 0x0
 
-    .line 99
-    invoke-direct {p1, p0, p2}, Ly9/f;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
+    .line 95
+    invoke-direct {p1, p0, p2}, Lz9/f;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
 
+    .line 96
+    .line 97
+    .line 98
+    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->Q:Lz9/f;
+
+    .line 99
     .line 100
+    new-instance p1, Lz9/g;
+
     .line 101
     .line 102
-    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->Q:Ly9/f;
+    invoke-direct {p1, p0, p2}, Lz9/g;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
 
     .line 103
     .line 104
-    new-instance p1, Ly9/g;
-
     .line 105
-    .line 106
-    invoke-direct {p1, p0, p2}, Ly9/g;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
 
+    .line 106
     .line 107
     .line 108
+    move-result-object p1
+
     .line 109
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->R:LAe/q;
 
     .line 110
     .line 111
+    new-instance p1, Lz9/g;
+
     .line 112
-    move-result-object p1
-
     .line 113
-    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->R:Lye/p;
-
-    .line 114
-    .line 115
-    new-instance p1, Ly9/g;
-
-    .line 116
-    .line 117
     const/4 p2, 0x1
 
-    .line 118
-    invoke-direct {p1, p0, p2}, Ly9/g;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
+    .line 114
+    invoke-direct {p1, p0, p2}, Lz9/g;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
 
+    .line 115
+    .line 116
+    .line 117
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
+
+    .line 118
     .line 119
     .line 120
+    move-result-object p1
+
     .line 121
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->S:LAe/q;
 
     .line 122
     .line 123
+    new-instance p1, Lz9/g;
+
     .line 124
-    move-result-object p1
-
     .line 125
-    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->S:Lye/p;
-
-    .line 126
-    .line 127
-    new-instance p1, Ly9/g;
-
-    .line 128
-    .line 129
     const/4 p2, 0x2
 
-    .line 130
-    invoke-direct {p1, p0, p2}, Ly9/g;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
+    .line 126
+    invoke-direct {p1, p0, p2}, Lz9/g;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
 
+    .line 127
+    .line 128
+    .line 129
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
+
+    .line 130
     .line 131
     .line 132
+    move-result-object p1
+
     .line 133
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->U:LAe/q;
 
     .line 134
     .line 135
-    .line 136
-    move-result-object p1
-
-    .line 137
-    iput-object p1, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->U:Lye/p;
-
-    .line 138
-    .line 139
     return-void
 .end method
 
@@ -323,11 +315,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->N:Lye/p;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->N:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -342,15 +334,15 @@
     return-object v0
 .end method
 
-.method private final getConnectCallback()Ly9/l;
+.method private final getConnectCallback()Lz9/k;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->R:Lye/p;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->R:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -358,22 +350,22 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Ly9/l;
+    check-cast v0, Lz9/k;
 
     .line 8
     .line 9
     return-object v0
 .end method
 
-.method private final getConnectPresenter()Le9/q1;
+.method private final getConnectPresenter()Lf9/q1;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->S:Lye/p;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->S:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -381,7 +373,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Le9/q1;
+    check-cast v0, Lf9/q1;
 
     .line 8
     .line 9
@@ -392,11 +384,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->M:Lye/p;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->M:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -411,15 +403,15 @@
     return-object v0
 .end method
 
-.method private final getDeviceRepository()Lva/a;
+.method private final getDeviceRepository()Lxa/a;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->L:Lye/p;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->L:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -427,7 +419,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Lva/a;
+    check-cast v0, Lxa/a;
 
     .line 8
     .line 9
@@ -438,11 +430,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->P:Lye/p;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->P:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -457,15 +449,15 @@
     return-object v0
 .end method
 
-.method private final getSizeSpec()Ly9/j;
+.method private final getSizeSpec()Lz9/j;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->U:Lye/p;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->U:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -473,7 +465,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Ly9/j;
+    check-cast v0, Lz9/j;
 
     .line 8
     .line 9
@@ -484,11 +476,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->K:Lye/p;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->K:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -503,15 +495,15 @@
     return-object v0
 .end method
 
-.method private final getSurfacePresenter()Le9/e5;
+.method private final getSurfacePresenter()Lf9/g5;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->O:Lye/p;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->O:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -519,7 +511,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Le9/e5;
+    check-cast v0, Lf9/g5;
 
     .line 8
     .line 9
@@ -534,7 +526,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -547,7 +539,7 @@
     move-result-object p1
 
     .line 10
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->Q:Ly9/f;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->Q:Lz9/f;
 
     .line 11
     .line 12
@@ -617,7 +609,7 @@
 
     .line 44
     .line 45
-    invoke-static {p1}, Lba/n;->p(Landroid/view/View;)V
+    invoke-static {p1}, Lda/o;->p(Landroid/view/View;)V
 
     .line 46
     .line 47
@@ -638,7 +630,7 @@
 
     .line 54
     .line 55
-    invoke-static {p1}, Lba/n;->A(Landroid/view/View;)V
+    invoke-static {p1}, Lda/o;->A(Landroid/view/View;)V
 
     .line 56
     .line 57
@@ -669,7 +661,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -716,7 +708,7 @@
 
     .line 25
     .line 26
-    sget-object v3, LF8/q;->P0:[LVe/e;
+    sget-object v3, LF8/q;->P0:[LXe/e;
 
     .line 27
     .line 28
@@ -732,12 +724,12 @@
     move-result-object v0
 
     .line 34
-    invoke-virtual {v2, p1, v1, v0}, LA8/c;->e(LF8/q;LVe/e;Ljava/lang/Object;)V
+    invoke-virtual {v2, p1, v1, v0}, LA8/c;->e(LF8/q;LXe/e;Ljava/lang/Object;)V
 
     .line 35
     .line 36
     .line 37
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSurfacePresenter()Le9/e5;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSurfacePresenter()Lf9/g5;
 
     .line 38
     .line 39
@@ -765,7 +757,7 @@
     move-result v0
 
     .line 51
-    invoke-virtual {p1, v0}, Le9/e5;->n(Z)V
+    invoke-virtual {p1, v0}, Lf9/g5;->m(Z)V
 
     .line 52
     .line 53
@@ -814,7 +806,7 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getDeviceRepository()Lva/a;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getDeviceRepository()Lxa/a;
 
     .line 2
     .line 3
@@ -826,11 +818,11 @@
 
     .line 6
     .line 7
-    check-cast v0, Lza/C;
+    check-cast v0, LBa/C;
 
     .line 8
     .line 9
-    invoke-virtual {v0, p0}, Lza/C;->c(Ljava/lang/String;)Lua/b0;
+    invoke-virtual {v0, p0}, LBa/C;->c(Ljava/lang/String;)Lwa/c0;
 
     .line 10
     .line 11
@@ -842,7 +834,7 @@
 
     .line 14
     .line 15
-    iget-object p0, p0, Lua/b0;->c:Ljava/lang/String;
+    iget-object p0, p0, Lwa/c0;->c:Ljava/lang/String;
 
     .line 16
     .line 17
@@ -882,7 +874,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0}, Lba/n;->p(Landroid/view/View;)V
+    invoke-static {v0}, Lda/o;->p(Landroid/view/View;)V
 
     .line 8
     .line 9
@@ -895,11 +887,11 @@
     return-void
 .end method
 
-.method public static r(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;)Le9/q1;
+.method public static r(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;)Lf9/q1;
     .locals 3
 
     .line 1
-    new-instance v0, Le9/q1;
+    new-instance v0, Lf9/q1;
 
     .line 2
     .line 3
@@ -923,12 +915,12 @@
 
     .line 12
     .line 13
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 14
     .line 15
     .line 16
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getConnectCallback()Ly9/l;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getConnectCallback()Lz9/k;
 
     .line 17
     .line 18
@@ -940,7 +932,7 @@
 
     .line 21
     .line 22
-    invoke-direct {v0, v1, v2, p0}, Le9/q1;-><init>(Ljava/lang/String;Le9/g1;Ljava/lang/String;)V
+    invoke-direct {v0, v1, v2, p0}, Lf9/q1;-><init>(Ljava/lang/String;Lf9/g1;Ljava/lang/String;)V
 
     .line 23
     .line 24
@@ -948,11 +940,11 @@
     return-object v0
 .end method
 
-.method public static s(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;)Le9/e5;
+.method public static s(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;)Lf9/g5;
     .locals 2
 
     .line 1
-    new-instance v0, Le9/e5;
+    new-instance v0, Lf9/g5;
 
     .line 2
     .line 3
@@ -968,7 +960,7 @@
     move-result-object p0
 
     .line 9
-    invoke-direct {v0, v1, p0}, Le9/e5;-><init>(Ljava/lang/String;Lcom/remote/streamer/StreamerSurfaceView;)V
+    invoke-direct {v0, v1, p0}, Lf9/g5;-><init>(Ljava/lang/String;Lcom/remote/streamer/StreamerSurfaceView;)V
 
     .line 10
     .line 11
@@ -976,11 +968,11 @@
     return-object v0
 .end method
 
-.method public static final synthetic t(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;)Le9/q1;
+.method public static final synthetic t(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;)Lf9/q1;
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getConnectPresenter()Le9/q1;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getConnectPresenter()Lf9/q1;
 
     .line 2
     .line 3
@@ -1094,7 +1086,7 @@
 
     .line 33
     .line 34
-    invoke-static {v1, v0}, Lba/n;->u(Landroid/view/View;F)V
+    invoke-static {v1, v0}, Lda/o;->u(Landroid/view/View;F)V
 
     .line 35
     .line 36
@@ -1168,7 +1160,7 @@
 
     .line 71
     .line 72
-    invoke-static {v1, v0}, Lba/n;->u(Landroid/view/View;F)V
+    invoke-static {v1, v0}, Lda/o;->u(Landroid/view/View;F)V
 
     .line 73
     .line 74
@@ -1242,7 +1234,7 @@
 
     .line 109
     .line 110
-    invoke-static {v1, v0}, Lba/n;->u(Landroid/view/View;F)V
+    invoke-static {v1, v0}, Lda/o;->u(Landroid/view/View;F)V
 
     .line 111
     .line 112
@@ -1259,7 +1251,7 @@
 
     .line 118
     .line 119
-    invoke-static {v0, p1}, Lba/n;->u(Landroid/view/View;F)V
+    invoke-static {v0, p1}, Lda/o;->u(Landroid/view/View;F)V
 
     .line 120
     .line 121
@@ -1276,7 +1268,7 @@
 
     .line 127
     .line 128
-    invoke-static {p0, p1}, Lba/n;->u(Landroid/view/View;F)V
+    invoke-static {p0, p1}, Lda/o;->u(Landroid/view/View;F)V
 
     .line 129
     .line 130
@@ -1288,7 +1280,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->Q:Ly9/f;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->Q:Lz9/f;
 
     .line 2
     .line 3
@@ -1309,7 +1301,7 @@
 
     .line 11
     .line 12
-    invoke-static {v1}, Lba/n;->A(Landroid/view/View;)V
+    invoke-static {v1}, Lda/o;->A(Landroid/view/View;)V
 
     .line 13
     .line 14
@@ -1353,7 +1345,7 @@
 
     .line 8
     .line 9
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -1393,7 +1385,7 @@
 
     .line 27
     .line 28
-    invoke-static {v0, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 29
     .line 30
@@ -1430,7 +1422,7 @@
 
     .line 45
     .line 46
-    invoke-static {v0, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 47
     .line 48
@@ -1475,7 +1467,7 @@
 
     .line 65
     .line 66
-    invoke-static {v2, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 67
     .line 68
@@ -1501,22 +1493,22 @@
     return-void
 .end method
 
-.method public final getActionCallback()Ly9/i;
+.method public final getActionCallback()Lz9/i;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->J:Ly9/i;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->J:Lz9/i;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final getConnectOptions()Lbc/W0;
+.method public final getConnectOptions()Ldc/W0;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->H:Lbc/W0;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->H:Ldc/W0;
 
     .line 2
     .line 3
@@ -1545,11 +1537,11 @@
     return-object v0
 .end method
 
-.method public final getUiConfig()Ly9/n;
+.method public final getUiConfig()Lz9/l;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->I:Ly9/n;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->I:Lz9/l;
 
     .line 2
     .line 3
@@ -1565,7 +1557,7 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 5
     .line 6
@@ -1586,7 +1578,7 @@
     .line 13
     .line 14
     .line 15
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getConnectPresenter()Le9/q1;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getConnectPresenter()Lf9/q1;
 
     .line 16
     .line 17
@@ -1594,12 +1586,12 @@
     move-result-object v0
 
     .line 19
-    invoke-virtual {v0}, Le9/q1;->e()V
+    invoke-virtual {v0}, Lf9/q1;->e()V
 
     .line 20
     .line 21
     .line 22
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSurfacePresenter()Le9/e5;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSurfacePresenter()Lf9/g5;
 
     .line 23
     .line 24
@@ -1607,7 +1599,7 @@
     move-result-object v0
 
     .line 26
-    invoke-virtual {v0}, Le9/e5;->e()V
+    invoke-virtual {v0}, Lf9/g5;->e()V
 
     .line 27
     .line 28
@@ -1628,7 +1620,7 @@
     move-result-object v0
 
     .line 37
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSizeSpec()Ly9/j;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSizeSpec()Lz9/j;
 
     .line 38
     .line 39
@@ -1636,11 +1628,11 @@
     move-result-object v1
 
     .line 41
-    iget v1, v1, Ly9/j;->a:I
+    iget v1, v1, Lz9/j;->a:I
 
     .line 42
     .line 43
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSizeSpec()Ly9/j;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSizeSpec()Lz9/j;
 
     .line 44
     .line 45
@@ -1648,7 +1640,7 @@
     move-result-object v2
 
     .line 47
-    iget v2, v2, Ly9/j;->b:I
+    iget v2, v2, Lz9/j;->b:I
 
     .line 48
     .line 49
@@ -1720,15 +1712,15 @@
 
     .line 84
     .line 85
-    iget-object v1, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->I:Ly9/n;
+    iget-object v1, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->I:Lz9/l;
 
     .line 86
     .line 87
-    iget-boolean v2, v1, Ly9/n;->a:Z
+    iget-boolean v2, v1, Lz9/l;->a:Z
 
     .line 88
     .line 89
-    iget-boolean v3, v1, Ly9/n;->b:Z
+    iget-boolean v3, v1, Lz9/l;->b:Z
 
     .line 90
     .line 91
@@ -1759,7 +1751,7 @@
     .line 100
     .line 101
     .line 102
-    iget-boolean v0, v1, Ly9/n;->a:Z
+    iget-boolean v0, v1, Lz9/l;->a:Z
 
     .line 103
     .line 104
@@ -1779,16 +1771,16 @@
 
     .line 111
     .line 112
-    new-instance v2, Ly9/e;
+    new-instance v2, Lz9/e;
 
     .line 113
     .line 114
-    invoke-direct {v2, p0, v5}, Ly9/e;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
+    invoke-direct {v2, p0, v5}, Lz9/e;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
 
     .line 115
     .line 116
     .line 117
-    invoke-static {v0, v2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {v0, v2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 118
     .line 119
@@ -1806,19 +1798,19 @@
 
     .line 125
     .line 126
-    new-instance v2, Ly9/e;
+    new-instance v2, Lz9/e;
 
     .line 127
     .line 128
     const/4 v6, 0x1
 
     .line 129
-    invoke-direct {v2, p0, v6}, Ly9/e;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
+    invoke-direct {v2, p0, v6}, Lz9/e;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
 
     .line 130
     .line 131
     .line 132
-    invoke-static {v0, v2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {v0, v2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 133
     .line 134
@@ -1835,7 +1827,7 @@
 
     .line 140
     .line 141
-    iget-boolean v2, v1, Ly9/n;->d:Z
+    iget-boolean v2, v1, Lz9/l;->d:Z
 
     .line 142
     .line 143
@@ -1913,7 +1905,7 @@
 
     .line 177
     .line 178
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSurfacePresenter()Le9/e5;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSurfacePresenter()Lf9/g5;
 
     .line 179
     .line 180
@@ -1941,7 +1933,7 @@
     move-result v1
 
     .line 192
-    invoke-virtual {v0, v1}, Le9/e5;->n(Z)V
+    invoke-virtual {v0, v1}, Lf9/g5;->m(Z)V
 
     .line 193
     .line 194
@@ -1995,19 +1987,19 @@
 
     .line 219
     .line 220
-    new-instance v1, Ly9/e;
+    new-instance v1, Lz9/e;
 
     .line 221
     .line 222
     const/4 v2, 0x2
 
     .line 223
-    invoke-direct {v1, p0, v2}, Ly9/e;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
+    invoke-direct {v1, p0, v2}, Lz9/e;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
 
     .line 224
     .line 225
     .line 226
-    invoke-static {v0, v1}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {v0, v1}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 227
     .line 228
@@ -2016,7 +2008,7 @@
 
     .line 230
     :cond_4
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSurfacePresenter()Le9/e5;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSurfacePresenter()Lf9/g5;
 
     .line 231
     .line 232
@@ -2024,237 +2016,240 @@
     move-result-object v0
 
     .line 234
-    iget-boolean v1, v1, Ly9/n;->c:Z
+    iget-boolean v1, v1, Lz9/l;->c:Z
 
     .line 235
     .line 236
-    invoke-virtual {v0, v1}, Le9/e5;->n(Z)V
+    invoke-virtual {v0, v1}, Lf9/g5;->m(Z)V
 
     .line 237
     .line 238
     .line 239
     :goto_2
-    new-instance v0, Ly9/m;
+    new-instance v0, Lu/G;
 
     .line 240
     .line 241
-    invoke-direct {v0, p0}, Ly9/m;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;)V
+    const/4 v1, 0x6
 
     .line 242
+    invoke-direct {v0, v1, p0}, Lu/G;-><init>(ILjava/lang/Object;)V
+
     .line 243
     .line 244
-    invoke-virtual {p0, v0}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->setCallback(LYd/e;)V
-
     .line 245
+    invoke-virtual {p0, v0}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->setCallback(Lae/d;)V
+
     .line 246
     .line 247
+    .line 248
     invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getLayer()LO8/P;
 
-    .line 248
     .line 249
     .line 250
+    .line 251
     move-result-object v0
 
-    .line 251
+    .line 252
     iget-object v0, v0, LO8/P;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
 
-    .line 252
     .line 253
+    .line 254
     const-string v1, "getRoot(...)"
 
-    .line 254
     .line 255
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 256
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 257
     .line 258
-    new-instance v1, Ly9/e;
-
     .line 259
+    new-instance v1, Lz9/e;
+
     .line 260
+    .line 261
     const/4 v2, 0x3
 
-    .line 261
-    invoke-direct {v1, p0, v2}, Ly9/e;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
-
     .line 262
+    invoke-direct {v1, p0, v2}, Lz9/e;-><init>(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;I)V
+
     .line 263
     .line 264
-    invoke-static {v0, v1}, Lba/n;->r(Landroid/view/View;LNe/d;)V
-
     .line 265
+    invoke-static {v0, v1}, Lda/o;->r(Landroid/view/View;LPe/d;)V
+
     .line 266
     .line 267
-    sget-object v0, Lb9/a;->a:Lie/a;
-
     .line 268
+    sget-object v0, Lb9/a;->a:Lke/a;
+
     .line 269
+    .line 270
     const-string v1, "key_float_window_guide_shown"
 
-    .line 270
     .line 271
-    invoke-virtual {v0, v1, v5}, Lie/a;->a(Ljava/lang/String;Z)Z
-
     .line 272
+    invoke-virtual {v0, v1, v5}, Lke/a;->a(Ljava/lang/String;Z)Z
+
     .line 273
     .line 274
+    .line 275
     move-result v0
 
-    .line 275
+    .line 276
     if-eqz v0, :cond_5
 
-    .line 276
     .line 277
+    .line 278
     goto :goto_3
 
-    .line 278
+    .line 279
     :cond_5
     invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getLayer()LO8/P;
 
-    .line 279
     .line 280
     .line 281
+    .line 282
     move-result-object v0
 
-    .line 282
+    .line 283
     iget-object v0, v0, LO8/P;->g:Landroidx/constraintlayout/widget/Group;
 
-    .line 283
     .line 284
-    invoke-static {v0}, Lba/n;->A(Landroid/view/View;)V
-
     .line 285
+    invoke-static {v0}, Lda/o;->A(Landroid/view/View;)V
+
     .line 286
     .line 287
+    .line 288
     invoke-virtual {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->A()V
 
-    .line 288
     .line 289
     .line 290
+    .line 291
     :goto_3
     invoke-virtual {p0}, Landroid/view/View;->isLaidOut()Z
 
-    .line 291
     .line 292
     .line 293
-    move-result v0
-
     .line 294
-    if-eqz v0, :cond_6
+    move-result v0
 
     .line 295
+    if-eqz v0, :cond_6
+
     .line 296
+    .line 297
     invoke-virtual {p0}, Landroid/view/View;->isLayoutRequested()Z
 
-    .line 297
     .line 298
     .line 299
-    move-result v0
-
     .line 300
-    if-nez v0, :cond_6
+    move-result v0
 
     .line 301
+    if-nez v0, :cond_6
+
     .line 302
+    .line 303
     invoke-virtual {p0}, Lcom/remote/widget/floatwindow/FloatingEdgeView;->getCurrentScale()F
 
-    .line 303
     .line 304
     .line 305
+    .line 306
     move-result v0
 
-    .line 306
+    .line 307
     invoke-static {p0, v0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->w(Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;F)V
 
-    .line 307
     .line 308
     .line 309
+    .line 310
     goto :goto_4
 
-    .line 310
-    :cond_6
-    new-instance v0, LB9/S0;
-
     .line 311
+    :cond_6
+    new-instance v0, LC9/K0;
+
     .line 312
+    .line 313
     const/16 v1, 0xd
 
-    .line 313
     .line 314
-    invoke-direct {v0, v1, p0}, LB9/S0;-><init>(ILjava/lang/Object;)V
-
     .line 315
+    invoke-direct {v0, v1, p0}, LC9/K0;-><init>(ILjava/lang/Object;)V
+
     .line 316
     .line 317
+    .line 318
     invoke-virtual {p0, v0}, Landroid/view/View;->addOnLayoutChangeListener(Landroid/view/View$OnLayoutChangeListener;)V
 
-    .line 318
     .line 319
     .line 320
-    :goto_4
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getConnectPresenter()Le9/q1;
-
     .line 321
+    :goto_4
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getConnectPresenter()Lf9/q1;
+
     .line 322
     .line 323
-    move-result-object v0
-
     .line 324
-    invoke-virtual {v0}, LZd/a;->k()V
+    move-result-object v0
 
     .line 325
+    invoke-virtual {v0}, Lbe/a;->j()V
+
     .line 326
     .line 327
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSurfacePresenter()Le9/e5;
-
     .line 328
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSurfacePresenter()Lf9/g5;
+
     .line 329
     .line 330
-    move-result-object v0
-
     .line 331
-    invoke-virtual {v0}, Le9/e5;->k()V
+    move-result-object v0
 
     .line 332
+    invoke-virtual {v0}, Lf9/g5;->j()V
+
     .line 333
     .line 334
-    sget-object v0, Lha/f;->a:Lcom/remote/app/BlinkApplication;
-
     .line 335
-    .line 336
-    new-instance v0, Lma/p;
+    sget-object v0, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
+    .line 336
     .line 337
+    new-instance v0, Lta/b;
+
     .line 338
+    .line 339
     const/4 v1, 0x0
 
-    .line 339
-    const/16 v2, 0x17
-
     .line 340
-    .line 341
-    invoke-direct {v0, p0, v1, v2}, Lma/p;-><init>(Ljava/lang/Object;LCe/d;I)V
+    const/16 v2, 0xb
 
+    .line 341
     .line 342
+    invoke-direct {v0, p0, v1, v2}, Lta/b;-><init>(Ljava/lang/Object;LEe/e;I)V
+
     .line 343
     .line 344
-    sget-object v1, Lef/c0;->a:Lef/c0;
-
     .line 345
-    .line 346
-    invoke-static {v1, v0}, Lhe/c;->I(Lef/B;LNe/f;)Lef/z0;
+    sget-object v1, Lgf/c0;->a:Lgf/c0;
 
+    .line 346
     .line 347
+    invoke-static {v1, v0}, Lm5/d;->X(Lgf/B;LPe/f;)Lgf/z0;
+
     .line 348
     .line 349
+    .line 350
     move-result-object v0
 
-    .line 350
-    iput-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->T:Lef/z0;
-
     .line 351
+    iput-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->T:Lgf/z0;
+
     .line 352
+    .line 353
     return-void
 .end method
 
@@ -2301,12 +2296,12 @@
 
     .line 21
     .line 22
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 23
     .line 24
     .line 25
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 26
     .line 27
@@ -2323,7 +2318,7 @@
     .line 32
     .line 33
     .line 34
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->T:Lef/z0;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->T:Lgf/z0;
 
     .line 35
     .line 36
@@ -2334,17 +2329,17 @@
 
     .line 38
     .line 39
-    invoke-virtual {v0, v1}, Lef/r0;->d(Ljava/util/concurrent/CancellationException;)V
+    invoke-virtual {v0, v1}, Lgf/r0;->d(Ljava/util/concurrent/CancellationException;)V
 
     .line 40
     .line 41
     .line 42
     :cond_0
-    iput-object v1, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->T:Lef/z0;
+    iput-object v1, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->T:Lgf/z0;
 
     .line 43
     .line 44
-    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->Q:Ly9/f;
+    iget-object v0, p0, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->Q:Lz9/f;
 
     .line 45
     .line 46
@@ -2353,7 +2348,7 @@
     .line 47
     .line 48
     .line 49
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSurfacePresenter()Le9/e5;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSurfacePresenter()Lf9/g5;
 
     .line 50
     .line 51
@@ -2361,12 +2356,12 @@
     move-result-object v0
 
     .line 53
-    invoke-virtual {v0}, Le9/e5;->h()V
+    invoke-virtual {v0}, Lf9/g5;->g()V
 
     .line 54
     .line 55
     .line 56
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getConnectPresenter()Le9/q1;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getConnectPresenter()Lf9/q1;
 
     .line 57
     .line 58
@@ -2374,7 +2369,7 @@
     move-result-object v0
 
     .line 60
-    invoke-virtual {v0}, Le9/q1;->h()V
+    invoke-virtual {v0}, Lf9/q1;->g()V
 
     .line 61
     .line 62
@@ -2394,7 +2389,7 @@
 
     .line 69
     .line 70
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getConnectPresenter()Le9/q1;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getConnectPresenter()Lf9/q1;
 
     .line 71
     .line 72
@@ -2402,7 +2397,7 @@
     move-result-object v0
 
     .line 74
-    iget-object v0, v0, Le9/q1;->h:Luc/p;
+    iget-object v0, v0, Lf9/q1;->h:Lwc/n;
 
     .line 75
     .line 76
@@ -2410,7 +2405,7 @@
 
     .line 77
     .line 78
-    iget-object v3, v0, Luc/p;->x:Lef/z0;
+    iget-object v3, v0, Lwc/n;->x:Lgf/z0;
 
     .line 79
     .line 80
@@ -2418,33 +2413,33 @@
 
     .line 81
     .line 82
-    invoke-virtual {v3, v1}, Lef/r0;->d(Ljava/util/concurrent/CancellationException;)V
+    invoke-virtual {v3, v1}, Lgf/r0;->d(Ljava/util/concurrent/CancellationException;)V
 
     .line 83
     .line 84
     .line 85
     :cond_1
-    sget-object v3, Lha/f;->a:Lcom/remote/app/BlinkApplication;
+    sget-object v3, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 86
     .line 87
-    new-instance v3, Le9/p2;
+    new-instance v3, Lf9/p2;
 
     .line 88
     .line 89
     const/4 v4, 0x3
 
     .line 90
-    invoke-direct {v3, v0, v1, v4}, Le9/p2;-><init>(Luc/p;LCe/d;I)V
+    invoke-direct {v3, v0, v1, v4}, Lf9/p2;-><init>(Lwc/n;LEe/e;I)V
 
     .line 91
     .line 92
     .line 93
-    sget-object v1, Lef/c0;->a:Lef/c0;
+    sget-object v1, Lgf/c0;->a:Lgf/c0;
 
     .line 94
     .line 95
-    invoke-static {v1, v3}, Lhe/c;->I(Lef/B;LNe/f;)Lef/z0;
+    invoke-static {v1, v3}, Lm5/d;->X(Lgf/B;LPe/f;)Lgf/z0;
 
     .line 96
     .line 97
@@ -2452,7 +2447,7 @@
     move-result-object v1
 
     .line 99
-    iput-object v1, v0, Luc/p;->x:Lef/z0;
+    iput-object v1, v0, Lwc/n;->x:Lgf/z0;
 
     .line 100
     .line 101
@@ -2460,7 +2455,7 @@
 
     .line 102
     :cond_2
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getConnectPresenter()Le9/q1;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getConnectPresenter()Lf9/q1;
 
     .line 103
     .line 104
@@ -2468,7 +2463,7 @@
     move-result-object v0
 
     .line 106
-    iget-object v0, v0, Le9/q1;->h:Luc/p;
+    iget-object v0, v0, Lf9/q1;->h:Lwc/n;
 
     .line 107
     .line 108
@@ -2476,14 +2471,14 @@
 
     .line 109
     .line 110
-    invoke-virtual {v0}, Luc/p;->C()V
+    invoke-virtual {v0}, Lwc/n;->C()V
 
     .line 111
     .line 112
     .line 113
     :cond_3
     :goto_0
-    sget-object v0, Ly9/o;->a:Ljava/util/LinkedHashMap;
+    sget-object v0, Lz9/m;->a:Ljava/util/LinkedHashMap;
 
     .line 114
     .line 115
@@ -2491,7 +2486,7 @@
 
     .line 116
     .line 117
-    invoke-static {v0, v2}, Ly9/o;->c(Ljava/lang/String;Z)V
+    invoke-static {v0, v2}, Lz9/m;->c(Ljava/lang/String;Z)V
 
     .line 118
     .line 119
@@ -2523,7 +2518,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSizeSpec()Ly9/j;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSizeSpec()Lz9/j;
 
     .line 7
     .line 8
@@ -2531,7 +2526,7 @@
     move-result-object v1
 
     .line 10
-    iget v1, v1, Ly9/j;->a:I
+    iget v1, v1, Lz9/j;->a:I
 
     .line 11
     .line 12
@@ -2539,7 +2534,7 @@
 
     .line 13
     .line 14
-    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSizeSpec()Ly9/j;
+    invoke-direct {p0}, Lcom/remote/app/ui/floatwindow/ScreenSurfaceFloatView;->getSizeSpec()Lz9/j;
 
     .line 15
     .line 16
@@ -2547,7 +2542,7 @@
     move-result-object v1
 
     .line 18
-    iget v1, v1, Ly9/j;->b:I
+    iget v1, v1, Lz9/j;->b:I
 
     .line 19
     .line 20
@@ -2587,7 +2582,7 @@
 
     .line 37
     .line 38
-    sget-object v1, Lb9/a;->a:Lie/a;
+    sget-object v1, Lb9/a;->a:Lke/a;
 
     .line 39
     .line 40
@@ -2598,7 +2593,7 @@
     const/4 v3, 0x0
 
     .line 43
-    invoke-virtual {v1, v2, v3}, Lie/a;->a(Ljava/lang/String;Z)Z
+    invoke-virtual {v1, v2, v3}, Lke/a;->a(Ljava/lang/String;Z)Z
 
     .line 44
     .line 45
@@ -2643,12 +2638,12 @@
 
     .line 6
     .line 7
-    invoke-static {v0}, Lba/n;->n(Landroid/view/View;)V
+    invoke-static {v0}, Lda/o;->n(Landroid/view/View;)V
 
     .line 8
     .line 9
     .line 10
-    sget-object v0, Lb9/a;->a:Lie/a;
+    sget-object v0, Lb9/a;->a:Lke/a;
 
     .line 11
     .line 12
@@ -2659,7 +2654,7 @@
     const/4 v2, 0x1
 
     .line 15
-    invoke-virtual {v0, v1, v2}, Lie/a;->c(Ljava/lang/String;Z)V
+    invoke-virtual {v0, v1, v2}, Lke/a;->c(Ljava/lang/String;Z)V
 
     .line 16
     .line 17

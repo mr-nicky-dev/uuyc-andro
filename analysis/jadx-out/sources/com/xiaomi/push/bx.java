@@ -2,20 +2,20 @@ package com.xiaomi.push;
 
 import android.content.Context;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class bx extends ag.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f31093a;
+    private Context f30310a;
 
     public bx(Context context) {
-        this.f31093a = context;
+        this.f30310a = context;
     }
 
     @Override // com.xiaomi.push.ag.a
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public String mo298a() {
+    public String mo297a() {
         return "100886";
     }
 
@@ -23,8 +23,8 @@ public class bx extends ag.a {
     public void run() {
         try {
             if (a()) {
-                com.xiaomi.channel.commonutils.logger.b.c(this.f31093a.getPackageName() + " begin upload event");
-                com.xiaomi.clientreport.manager.a.a(this.f31093a).m176b();
+                com.xiaomi.channel.commonutils.logger.b.c(this.f30310a.getPackageName() + " begin upload event");
+                com.xiaomi.clientreport.manager.a.a(this.f30310a).m175b();
             }
         } catch (Exception e5) {
             com.xiaomi.channel.commonutils.logger.b.a(e5);
@@ -32,6 +32,6 @@ public class bx extends ag.a {
     }
 
     private boolean a() {
-        return com.xiaomi.clientreport.manager.a.a(this.f31093a).m174a().isEventUploadSwitchOpen();
+        return com.xiaomi.clientreport.manager.a.a(this.f30310a).m173a().isEventUploadSwitchOpen();
     }
 }

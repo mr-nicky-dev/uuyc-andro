@@ -1,6 +1,6 @@
 .class public final Landroidx/compose/ui/graphics/painter/BitmapPainter;
 .super Ld1/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -206,7 +206,7 @@
 
     .line 14
     .line 15
-    invoke-static {v1, v0}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v0}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 16
     .line 17
@@ -301,7 +301,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0, v1}, Lt5/a;->N(J)J
+    invoke-static {v0, v1}, LSe/b;->v(J)J
 
     .line 4
     .line 5

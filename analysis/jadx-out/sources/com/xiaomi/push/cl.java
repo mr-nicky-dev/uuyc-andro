@@ -5,19 +5,19 @@ import android.database.Cursor;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class cl extends cq.b<Long> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private long f31110a;
+    private long f30327a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private String f160a;
 
-    public cl(String str, List<String> list, String str2, String[] strArr, String str3, String str4, String str5, int i10, String str6) {
-        super(str, list, str2, strArr, str3, str4, str5, i10);
-        this.f31110a = 0L;
+    public cl(String str, List<String> list, String str2, String[] strArr, String str3, String str4, String str5, int i7, String str6) {
+        super(str, list, str2, strArr, str3, str4, str5, i7);
+        this.f30327a = 0L;
         this.f160a = str6;
     }
 
@@ -38,12 +38,12 @@ public class cl extends cq.b<Long> {
         if (context == null || list == null || list.size() <= 0) {
             return;
         }
-        this.f31110a = list.get(0).longValue();
+        this.f30327a = list.get(0).longValue();
     }
 
     @Override // com.xiaomi.push.cq.a
     /* JADX INFO: renamed from: a */
-    public Object mo329a() {
-        return Long.valueOf(this.f31110a);
+    public Object mo328a() {
+        return Long.valueOf(this.f30327a);
     }
 }

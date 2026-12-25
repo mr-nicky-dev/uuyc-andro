@@ -1,6 +1,6 @@
 .class public final LA2/f;
 .super Lv2/b;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -192,7 +192,7 @@
     const/4 p1, 0x0
 
     .line 14
-    invoke-virtual {p2, p1}, Lw2/f;->k(LQ6/e;)V
+    invoke-virtual {p2, p1}, Lw2/f;->k(Lt8/b;)V
 
     .line 15
     .line 16
@@ -242,7 +242,7 @@
     const/4 p1, 0x0
 
     .line 38
-    invoke-virtual {p2, p1}, Lw2/f;->k(LQ6/e;)V
+    invoke-virtual {p2, p1}, Lw2/f;->k(Lt8/b;)V
 
     .line 39
     .line 40

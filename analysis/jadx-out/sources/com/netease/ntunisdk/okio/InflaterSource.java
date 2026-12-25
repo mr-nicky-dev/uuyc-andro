@@ -6,7 +6,7 @@ import java.io.IOException;
 import java.util.zip.DataFormatException;
 import java.util.zip.Inflater;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class InflaterSource implements Source {
     private int bufferBytesHeldByInflater;
@@ -19,11 +19,11 @@ public final class InflaterSource implements Source {
     }
 
     private void releaseInflatedBytes() throws IOException {
-        int i10 = this.bufferBytesHeldByInflater;
-        if (i10 == 0) {
+        int i7 = this.bufferBytesHeldByInflater;
+        if (i7 == 0) {
             return;
         }
-        int remaining = i10 - this.inflater.getRemaining();
+        int remaining = i7 - this.inflater.getRemaining();
         this.bufferBytesHeldByInflater -= remaining;
         this.source.skip(remaining);
     }
@@ -89,11 +89,11 @@ public final class InflaterSource implements Source {
             return true;
         }
         Segment segment = this.source.buffer().head;
-        int i10 = segment.limit;
-        int i11 = segment.pos;
-        int i12 = i10 - i11;
-        this.bufferBytesHeldByInflater = i12;
-        this.inflater.setInput(segment.data, i11, i12);
+        int i7 = segment.limit;
+        int i10 = segment.pos;
+        int i11 = i7 - i10;
+        this.bufferBytesHeldByInflater = i11;
+        this.inflater.setInput(segment.data, i10, i11);
         return false;
     }
 

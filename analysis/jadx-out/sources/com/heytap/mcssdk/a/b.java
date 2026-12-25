@@ -1,105 +1,105 @@
 package com.heytap.mcssdk.a;
 
-import p179m5.e;
+import og.c;
 
 /* JADX INFO: loaded from: classes.dex */
 public abstract class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final int f25201a = 2;
+    private static final int f24434a = 2;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final int f25202b = 76;
+    public static final int f24435b = 76;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final int f25203c = 64;
+    public static final int f24436c = 64;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    protected static final int f25204d = 255;
+    protected static final int f24437d = 255;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    protected static final byte f25205e = 61;
+    protected static final byte f24438e = 61;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private static final int f25206m = 8192;
+    private static final int f24439m = 8192;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    protected final byte f25207f = f25205e;
+    protected final byte f24440f = f24438e;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    protected final int f25208g;
+    protected final int f24441g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    protected byte[] f25209h;
+    protected byte[] f24442h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    protected int f25210i;
+    protected int f24443i;
     protected boolean j;
     protected int k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    protected int f25211l;
+    protected int f24444l;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private final int f25212n;
+    private final int f24445n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    private final int f25213o;
+    private final int f24446o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private final int f25214p;
+    private final int f24447p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    private int f25215q;
+    private int f24448q;
 
-    public b(int i10, int i11, int i12, int i13) {
-        this.f25212n = i10;
-        this.f25213o = i11;
-        this.f25208g = (i12 <= 0 || i13 <= 0) ? 0 : (i12 / i11) * i11;
-        this.f25214p = i13;
+    public b(int i7, int i10, int i11, int i12) {
+        this.f24445n = i7;
+        this.f24446o = i10;
+        this.f24441g = (i11 <= 0 || i12 <= 0) ? 0 : (i11 / i10) * i10;
+        this.f24447p = i12;
     }
 
     private void a() {
-        byte[] bArr = this.f25209h;
+        byte[] bArr = this.f24442h;
         if (bArr == null) {
-            this.f25209h = new byte[d()];
-            this.f25210i = 0;
-            this.f25215q = 0;
+            this.f24442h = new byte[d()];
+            this.f24443i = 0;
+            this.f24448q = 0;
         } else {
             byte[] bArr2 = new byte[bArr.length * 2];
             System.arraycopy(bArr, 0, bArr2, 0, bArr.length);
-            this.f25209h = bArr2;
+            this.f24442h = bArr2;
         }
     }
 
     private void e() {
-        this.f25209h = null;
-        this.f25210i = 0;
-        this.f25215q = 0;
+        this.f24442h = null;
+        this.f24443i = 0;
+        this.f24448q = 0;
         this.k = 0;
-        this.f25211l = 0;
+        this.f24444l = 0;
         this.j = false;
     }
 
-    public abstract void a(byte[] bArr, int i10, int i11);
+    public abstract void a(byte[] bArr, int i7, int i10);
 
-    public abstract void b(byte[] bArr, int i10, int i11);
+    public abstract void b(byte[] bArr, int i7, int i10);
 
     public boolean b() {
-        return this.f25209h != null;
+        return this.f24442h != null;
     }
 
     public abstract boolean b(byte b4);
 
     public int c() {
-        if (this.f25209h != null) {
-            return this.f25210i - this.f25215q;
+        if (this.f24442h != null) {
+            return this.f24443i - this.f24448q;
         }
         return 0;
     }
 
     public int d() {
-        return f25206m;
+        return f24439m;
     }
 
     public byte[] decode(byte[] bArr) {
@@ -109,9 +109,9 @@ public abstract class b {
         }
         b(bArr, 0, bArr.length);
         b(bArr, 0, -1);
-        int i10 = this.f25210i;
-        byte[] bArr2 = new byte[i10];
-        c(bArr2, 0, i10);
+        int i7 = this.f24443i;
+        byte[] bArr2 = new byte[i7];
+        c(bArr2, 0, i7);
         return bArr2;
     }
 
@@ -122,18 +122,18 @@ public abstract class b {
         }
         a(bArr, 0, bArr.length);
         a(bArr, 0, -1);
-        int i10 = this.f25210i - this.f25215q;
-        byte[] bArr2 = new byte[i10];
-        c(bArr2, 0, i10);
+        int i7 = this.f24443i - this.f24448q;
+        byte[] bArr2 = new byte[i7];
+        c(bArr2, 0, i7);
         return bArr2;
     }
 
     public String j(byte[] bArr) {
-        return e.L(encode(bArr));
+        return c.E(encode(bArr));
     }
 
     public String k(byte[] bArr) {
-        return e.L(encode(bArr));
+        return c.E(encode(bArr));
     }
 
     public boolean l(byte[] bArr) {
@@ -150,62 +150,62 @@ public abstract class b {
 
     public long m(byte[] bArr) {
         int length = bArr.length;
-        int i10 = this.f25212n;
-        long j = ((long) (((length + i10) - 1) / i10)) * ((long) this.f25213o);
-        int i11 = this.f25208g;
-        return i11 > 0 ? ((((((long) i11) + j) - 1) / ((long) i11)) * ((long) this.f25214p)) + j : j;
+        int i7 = this.f24445n;
+        long j = ((long) (((length + i7) - 1) / i7)) * ((long) this.f24446o);
+        int i10 = this.f24441g;
+        return i10 > 0 ? ((((((long) i10) + j) - 1) / ((long) i10)) * ((long) this.f24447p)) + j : j;
     }
 
-    public void a(int i10) {
-        byte[] bArr = this.f25209h;
-        if (bArr == null || bArr.length < this.f25210i + i10) {
+    public void a(int i7) {
+        byte[] bArr = this.f24442h;
+        if (bArr == null || bArr.length < this.f24443i + i7) {
             a();
         }
     }
 
     public boolean b(byte[] bArr, boolean z) {
         byte b4;
-        for (int i10 = 0; i10 < bArr.length; i10++) {
-            if (!b(bArr[i10]) && (!z || ((b4 = bArr[i10]) != 61 && !c(b4)))) {
+        for (int i7 = 0; i7 < bArr.length; i7++) {
+            if (!b(bArr[i7]) && (!z || ((b4 = bArr[i7]) != 61 && !c(b4)))) {
                 return false;
             }
         }
         return true;
     }
 
-    public int c(byte[] bArr, int i10, int i11) {
-        if (this.f25209h == null) {
+    public int c(byte[] bArr, int i7, int i10) {
+        if (this.f24442h == null) {
             return this.j ? -1 : 0;
         }
-        int iMin = Math.min(c(), i11);
-        System.arraycopy(this.f25209h, this.f25215q, bArr, i10, iMin);
-        int i12 = this.f25215q + iMin;
-        this.f25215q = i12;
-        if (i12 >= this.f25210i) {
-            this.f25209h = null;
+        int iMin = Math.min(c(), i10);
+        System.arraycopy(this.f24442h, this.f24448q, bArr, i7, iMin);
+        int i11 = this.f24448q + iMin;
+        this.f24448q = i11;
+        if (i11 >= this.f24443i) {
+            this.f24442h = null;
         }
         return iMin;
     }
 
     public boolean d(String str) {
-        return b(e.H(str), true);
+        return b(c.A(str), true);
     }
 
-    public Object decode(Object obj) throws Wf.a {
+    public Object decode(Object obj) throws Yf.a {
         if (obj instanceof byte[]) {
             return decode((byte[]) obj);
         }
         if (obj instanceof String) {
             return c((String) obj);
         }
-        throw new Wf.a("Parameter supplied to Base-N decode is not a byte[] or a String");
+        throw new Yf.a("Parameter supplied to Base-N decode is not a byte[] or a String");
     }
 
-    public Object encode(Object obj) throws Wf.b {
+    public Object encode(Object obj) throws Yf.b {
         if (obj instanceof byte[]) {
             return encode((byte[]) obj);
         }
-        throw new Wf.b("Parameter supplied to Base-N encode is not a byte[]");
+        throw new Yf.b("Parameter supplied to Base-N encode is not a byte[]");
     }
 
     public static boolean c(byte b4) {
@@ -213,6 +213,6 @@ public abstract class b {
     }
 
     public byte[] c(String str) {
-        return decode(e.H(str));
+        return decode(c.A(str));
     }
 }

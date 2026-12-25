@@ -19,58 +19,58 @@ import androidx.core.content.ContextCompat;
 import com.netease.uuremote.R;
 import java.util.WeakHashMap;
 import p180m6.i;
-import p306v2.Q;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class CollapsingToolbarLayout extends FrameLayout {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public View f23472a;
+    public View f22702a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f23473b;
+    public int f22703b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f23474c;
+    public int f22704c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f23475d;
+    public int f22705d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f23476e;
+    public int f22706e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f23477f;
+    public boolean f22707f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public boolean f23478g;
+    public boolean f22708g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public Drawable f23479h;
+    public Drawable f22709h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public Drawable f23480i;
+    public Drawable f22710i;
     public int j;
     public boolean k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public long f23481l;
+    public long f22711l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public int f23482m;
+    public int f22712m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public int f23483n;
+    public int f22713n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public int f23484o;
+    public int f22714o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public boolean f23485p;
+    public boolean f22715p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public boolean f23486q;
+    public boolean f22716q;
 
     public static i a(View view) {
         i iVar = (i) view.getTag(R.id.view_offset_helper);
@@ -83,10 +83,10 @@ public class CollapsingToolbarLayout extends FrameLayout {
     }
 
     public final void b() {
-        if (this.f23479h == null && this.f23480i == null) {
+        if (this.f22709h == null && this.f22710i == null) {
             return;
         }
-        setScrimsShown(getHeight() + this.f23483n < getScrimVisibleHeightTrigger());
+        setScrimsShown(getHeight() + this.f22713n < getScrimVisibleHeightTrigger());
     }
 
     @Override // android.widget.FrameLayout, android.view.ViewGroup
@@ -97,12 +97,12 @@ public class CollapsingToolbarLayout extends FrameLayout {
     @Override // android.view.View
     public final void draw(Canvas canvas) {
         super.draw(canvas);
-        Drawable drawable = this.f23479h;
+        Drawable drawable = this.f22709h;
         if (drawable != null && this.j > 0) {
             drawable.mutate().setAlpha(this.j);
-            this.f23479h.draw(canvas);
+            this.f22709h.draw(canvas);
         }
-        if (this.f23477f && this.f23478g) {
+        if (this.f22707f && this.f22708g) {
             throw null;
         }
     }
@@ -110,18 +110,18 @@ public class CollapsingToolbarLayout extends FrameLayout {
     @Override // android.view.ViewGroup
     public final boolean drawChild(Canvas canvas, View view, long j) {
         boolean z;
-        Drawable drawable = this.f23479h;
+        Drawable drawable = this.f22709h;
         if (drawable == null || this.j <= 0 || view != null) {
             z = false;
         } else {
             int width = getWidth();
             int height = getHeight();
-            if (this.f23484o == 1 && view != null && this.f23477f) {
+            if (this.f22714o == 1 && view != null && this.f22707f) {
                 height = view.getBottom();
             }
             drawable.setBounds(0, 0, width, height);
-            this.f23479h.mutate().setAlpha(this.j);
-            this.f23479h.draw(canvas);
+            this.f22709h.mutate().setAlpha(this.j);
+            this.f22709h.draw(canvas);
             z = true;
         }
         return super.drawChild(canvas, view, j) || z;
@@ -131,9 +131,9 @@ public class CollapsingToolbarLayout extends FrameLayout {
     public final void drawableStateChanged() {
         super.drawableStateChanged();
         int[] drawableState = getDrawableState();
-        Drawable drawable = this.f23480i;
+        Drawable drawable = this.f22710i;
         boolean state = (drawable == null || !drawable.isStateful()) ? false : drawable.setState(drawableState);
-        Drawable drawable2 = this.f23479h;
+        Drawable drawable2 = this.f22709h;
         if (drawable2 != null && drawable2.isStateful()) {
             state |= drawable2.setState(drawableState);
         }
@@ -145,8 +145,8 @@ public class CollapsingToolbarLayout extends FrameLayout {
     @Override // android.widget.FrameLayout, android.view.ViewGroup
     public final ViewGroup.LayoutParams generateDefaultLayoutParams() {
         p180m6.c cVar = new p180m6.c(-1, -1);
-        cVar.f41577a = 0;
-        cVar.f41578b = 0.5f;
+        cVar.f41394a = 0;
+        cVar.f41395b = 0.5f;
         return cVar;
     }
 
@@ -163,7 +163,7 @@ public class CollapsingToolbarLayout extends FrameLayout {
     }
 
     public Drawable getContentScrim() {
-        return this.f23479h;
+        return this.f22709h;
     }
 
     public int getExpandedTitleGravity() {
@@ -171,19 +171,19 @@ public class CollapsingToolbarLayout extends FrameLayout {
     }
 
     public int getExpandedTitleMarginBottom() {
-        return this.f23476e;
+        return this.f22706e;
     }
 
     public int getExpandedTitleMarginEnd() {
-        return this.f23475d;
+        return this.f22705d;
     }
 
     public int getExpandedTitleMarginStart() {
-        return this.f23473b;
+        return this.f22703b;
     }
 
     public int getExpandedTitleMarginTop() {
-        return this.f23474c;
+        return this.f22704c;
     }
 
     public float getExpandedTitleTextSize() {
@@ -219,32 +219,32 @@ public class CollapsingToolbarLayout extends FrameLayout {
     }
 
     public long getScrimAnimationDuration() {
-        return this.f23481l;
+        return this.f22711l;
     }
 
     public int getScrimVisibleHeightTrigger() {
-        int i10 = this.f23482m;
-        if (i10 >= 0) {
-            return i10;
+        int i7 = this.f22712m;
+        if (i7 >= 0) {
+            return i7;
         }
-        WeakHashMap weakHashMap = Q.f47586a;
+        WeakHashMap weakHashMap = O.f47660a;
         int minimumHeight = getMinimumHeight();
         return minimumHeight > 0 ? Math.min(minimumHeight * 2, getHeight()) : getHeight() / 3;
     }
 
     public Drawable getStatusBarScrim() {
-        return this.f23480i;
+        return this.f22710i;
     }
 
     public CharSequence getTitle() {
-        if (this.f23477f) {
+        if (this.f22707f) {
             throw null;
         }
         return null;
     }
 
     public int getTitleCollapseMode() {
-        return this.f23484o;
+        return this.f22714o;
     }
 
     public TimeInterpolator getTitlePositionInterpolator() {
@@ -261,10 +261,10 @@ public class CollapsingToolbarLayout extends FrameLayout {
         ViewParent parent = getParent();
         if (parent instanceof AppBarLayout) {
             AppBarLayout appBarLayout = (AppBarLayout) parent;
-            if (this.f23484o == 1) {
+            if (this.f22714o == 1) {
                 appBarLayout.setLiftOnScroll(false);
             }
-            WeakHashMap weakHashMap = Q.f47586a;
+            WeakHashMap weakHashMap = O.f47660a;
             setFitsSystemWindows(appBarLayout.getFitsSystemWindows());
             throw null;
         }
@@ -285,20 +285,20 @@ public class CollapsingToolbarLayout extends FrameLayout {
     }
 
     @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
-        super.onLayout(z, i10, i11, i12, i13);
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
+        super.onLayout(z, i7, i10, i11, i12);
         int childCount = getChildCount();
-        for (int i14 = 0; i14 < childCount; i14++) {
-            i iVarA = a(getChildAt(i14));
-            View view = iVarA.f41592a;
-            iVarA.f41593b = view.getTop();
-            iVarA.f41594c = view.getLeft();
+        for (int i13 = 0; i13 < childCount; i13++) {
+            i iVarA = a(getChildAt(i13));
+            View view = iVarA.f41409a;
+            iVarA.f41410b = view.getTop();
+            iVarA.f41411c = view.getLeft();
         }
-        if (this.f23477f) {
-            View view2 = this.f23472a;
-            WeakHashMap weakHashMap = Q.f47586a;
-            boolean z2 = view2.isAttachedToWindow() && this.f23472a.getVisibility() == 0;
-            this.f23478g = z2;
+        if (this.f22707f) {
+            View view2 = this.f22702a;
+            WeakHashMap weakHashMap = O.f47660a;
+            boolean z2 = view2.isAttachedToWindow() && this.f22702a.getVisibility() == 0;
+            this.f22708g = z2;
             if (z2) {
                 getLayoutDirection();
                 a(null);
@@ -307,41 +307,41 @@ public class CollapsingToolbarLayout extends FrameLayout {
         }
         b();
         int childCount2 = getChildCount();
-        for (int i15 = 0; i15 < childCount2; i15++) {
-            a(getChildAt(i15)).a();
+        for (int i14 = 0; i14 < childCount2; i14++) {
+            a(getChildAt(i14)).a();
         }
     }
 
     @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i10, int i11) {
-        super.onMeasure(i10, i11);
-        if (View.MeasureSpec.getMode(i11) != 0) {
-            boolean z = this.f23485p;
+    public final void onMeasure(int i7, int i10) {
+        super.onMeasure(i7, i10);
+        if (View.MeasureSpec.getMode(i10) != 0) {
+            boolean z = this.f22715p;
         }
-        if (this.f23486q) {
+        if (this.f22716q) {
             throw null;
         }
     }
 
     @Override // android.view.View
-    public final void onSizeChanged(int i10, int i11, int i12, int i13) {
-        super.onSizeChanged(i10, i11, i12, i13);
-        Drawable drawable = this.f23479h;
+    public final void onSizeChanged(int i7, int i10, int i11, int i12) {
+        super.onSizeChanged(i7, i10, i11, i12);
+        Drawable drawable = this.f22709h;
         if (drawable != null) {
-            drawable.setBounds(0, 0, i10, i11);
+            drawable.setBounds(0, 0, i7, i10);
         }
     }
 
-    public void setCollapsedTitleGravity(int i10) {
+    public void setCollapsedTitleGravity(int i7) {
         throw null;
     }
 
-    public void setCollapsedTitleTextAppearance(int i10) {
+    public void setCollapsedTitleTextAppearance(int i7) {
         throw null;
     }
 
-    public void setCollapsedTitleTextColor(int i10) {
-        setCollapsedTitleTextColor(ColorStateList.valueOf(i10));
+    public void setCollapsedTitleTextColor(int i7) {
+        setCollapsedTitleTextColor(ColorStateList.valueOf(i7));
     }
 
     public void setCollapsedTitleTextSize(float f10) {
@@ -353,60 +353,60 @@ public class CollapsingToolbarLayout extends FrameLayout {
     }
 
     public void setContentScrim(Drawable drawable) {
-        Drawable drawable2 = this.f23479h;
+        Drawable drawable2 = this.f22709h;
         if (drawable2 != drawable) {
             if (drawable2 != null) {
                 drawable2.setCallback(null);
             }
             Drawable drawableMutate = drawable != null ? drawable.mutate() : null;
-            this.f23479h = drawableMutate;
+            this.f22709h = drawableMutate;
             if (drawableMutate != null) {
                 drawableMutate.setBounds(0, 0, getWidth(), getHeight());
-                this.f23479h.setCallback(this);
-                this.f23479h.setAlpha(this.j);
+                this.f22709h.setCallback(this);
+                this.f22709h.setAlpha(this.j);
             }
-            WeakHashMap weakHashMap = Q.f47586a;
+            WeakHashMap weakHashMap = O.f47660a;
             postInvalidateOnAnimation();
         }
     }
 
-    public void setContentScrimColor(int i10) {
-        setContentScrim(new ColorDrawable(i10));
+    public void setContentScrimColor(int i7) {
+        setContentScrim(new ColorDrawable(i7));
     }
 
-    public void setContentScrimResource(int i10) {
-        setContentScrim(ContextCompat.getDrawable(getContext(), i10));
+    public void setContentScrimResource(int i7) {
+        setContentScrim(ContextCompat.getDrawable(getContext(), i7));
     }
 
-    public void setExpandedTitleColor(int i10) {
-        setExpandedTitleTextColor(ColorStateList.valueOf(i10));
+    public void setExpandedTitleColor(int i7) {
+        setExpandedTitleTextColor(ColorStateList.valueOf(i7));
     }
 
-    public void setExpandedTitleGravity(int i10) {
+    public void setExpandedTitleGravity(int i7) {
         throw null;
     }
 
-    public void setExpandedTitleMarginBottom(int i10) {
-        this.f23476e = i10;
+    public void setExpandedTitleMarginBottom(int i7) {
+        this.f22706e = i7;
         requestLayout();
     }
 
-    public void setExpandedTitleMarginEnd(int i10) {
-        this.f23475d = i10;
+    public void setExpandedTitleMarginEnd(int i7) {
+        this.f22705d = i7;
         requestLayout();
     }
 
-    public void setExpandedTitleMarginStart(int i10) {
-        this.f23473b = i10;
+    public void setExpandedTitleMarginStart(int i7) {
+        this.f22703b = i7;
         requestLayout();
     }
 
-    public void setExpandedTitleMarginTop(int i10) {
-        this.f23474c = i10;
+    public void setExpandedTitleMarginTop(int i7) {
+        this.f22704c = i7;
         requestLayout();
     }
 
-    public void setExpandedTitleTextAppearance(int i10) {
+    public void setExpandedTitleTextAppearance(int i7) {
         throw null;
     }
 
@@ -423,14 +423,14 @@ public class CollapsingToolbarLayout extends FrameLayout {
     }
 
     public void setExtraMultilineHeightEnabled(boolean z) {
-        this.f23486q = z;
+        this.f22716q = z;
     }
 
     public void setForceApplySystemWindowInsetTop(boolean z) {
-        this.f23485p = z;
+        this.f22715p = z;
     }
 
-    public void setHyphenationFrequency(int i10) {
+    public void setHyphenationFrequency(int i7) {
         throw null;
     }
 
@@ -442,7 +442,7 @@ public class CollapsingToolbarLayout extends FrameLayout {
         throw null;
     }
 
-    public void setMaxLines(int i10) {
+    public void setMaxLines(int i7) {
         throw null;
     }
 
@@ -450,27 +450,27 @@ public class CollapsingToolbarLayout extends FrameLayout {
         throw null;
     }
 
-    public void setScrimAlpha(int i10) {
-        if (i10 != this.j) {
-            this.j = i10;
-            WeakHashMap weakHashMap = Q.f47586a;
+    public void setScrimAlpha(int i7) {
+        if (i7 != this.j) {
+            this.j = i7;
+            WeakHashMap weakHashMap = O.f47660a;
             postInvalidateOnAnimation();
         }
     }
 
     public void setScrimAnimationDuration(long j) {
-        this.f23481l = j;
+        this.f22711l = j;
     }
 
-    public void setScrimVisibleHeightTrigger(int i10) {
-        if (this.f23482m != i10) {
-            this.f23482m = i10;
+    public void setScrimVisibleHeightTrigger(int i7) {
+        if (this.f22712m != i7) {
+            this.f22712m = i7;
             b();
         }
     }
 
     public void setScrimsShown(boolean z) {
-        WeakHashMap weakHashMap = Q.f47586a;
+        WeakHashMap weakHashMap = O.f47660a;
         boolean z2 = isLaidOut() && !isInEditMode();
         if (this.k != z) {
             if (z2) {
@@ -486,43 +486,43 @@ public class CollapsingToolbarLayout extends FrameLayout {
     }
 
     public void setStatusBarScrim(Drawable drawable) {
-        Drawable drawable2 = this.f23480i;
+        Drawable drawable2 = this.f22710i;
         if (drawable2 != drawable) {
             if (drawable2 != null) {
                 drawable2.setCallback(null);
             }
             Drawable drawableMutate = drawable != null ? drawable.mutate() : null;
-            this.f23480i = drawableMutate;
+            this.f22710i = drawableMutate;
             if (drawableMutate != null) {
                 if (drawableMutate.isStateful()) {
-                    this.f23480i.setState(getDrawableState());
+                    this.f22710i.setState(getDrawableState());
                 }
-                Drawable drawable3 = this.f23480i;
-                WeakHashMap weakHashMap = Q.f47586a;
+                Drawable drawable3 = this.f22710i;
+                WeakHashMap weakHashMap = O.f47660a;
                 drawable3.setLayoutDirection(getLayoutDirection());
-                this.f23480i.setVisible(getVisibility() == 0, false);
-                this.f23480i.setCallback(this);
-                this.f23480i.setAlpha(this.j);
+                this.f22710i.setVisible(getVisibility() == 0, false);
+                this.f22710i.setCallback(this);
+                this.f22710i.setAlpha(this.j);
             }
-            WeakHashMap weakHashMap2 = Q.f47586a;
+            WeakHashMap weakHashMap2 = O.f47660a;
             postInvalidateOnAnimation();
         }
     }
 
-    public void setStatusBarScrimColor(int i10) {
-        setStatusBarScrim(new ColorDrawable(i10));
+    public void setStatusBarScrimColor(int i7) {
+        setStatusBarScrim(new ColorDrawable(i7));
     }
 
-    public void setStatusBarScrimResource(int i10) {
-        setStatusBarScrim(ContextCompat.getDrawable(getContext(), i10));
+    public void setStatusBarScrimResource(int i7) {
+        setStatusBarScrim(ContextCompat.getDrawable(getContext(), i7));
     }
 
     public void setTitle(CharSequence charSequence) {
         throw null;
     }
 
-    public void setTitleCollapseMode(int i10) {
-        this.f23484o = i10;
+    public void setTitleCollapseMode(int i7) {
+        this.f22714o = i7;
         throw null;
     }
 
@@ -531,13 +531,13 @@ public class CollapsingToolbarLayout extends FrameLayout {
     }
 
     public void setTitleEnabled(boolean z) {
-        if (z != this.f23477f) {
-            this.f23477f = z;
+        if (z != this.f22707f) {
+            this.f22707f = z;
             setContentDescription(getTitle());
-            if (!this.f23477f) {
-                ViewParent parent = this.f23472a.getParent();
+            if (!this.f22707f) {
+                ViewParent parent = this.f22702a.getParent();
                 if (parent instanceof ViewGroup) {
-                    ((ViewGroup) parent).removeView(this.f23472a);
+                    ((ViewGroup) parent).removeView(this.f22702a);
                 }
             }
             requestLayout();
@@ -549,34 +549,34 @@ public class CollapsingToolbarLayout extends FrameLayout {
     }
 
     @Override // android.view.View
-    public void setVisibility(int i10) {
-        super.setVisibility(i10);
-        boolean z = i10 == 0;
-        Drawable drawable = this.f23480i;
+    public void setVisibility(int i7) {
+        super.setVisibility(i7);
+        boolean z = i7 == 0;
+        Drawable drawable = this.f22710i;
         if (drawable != null && drawable.isVisible() != z) {
-            this.f23480i.setVisible(z, false);
+            this.f22710i.setVisible(z, false);
         }
-        Drawable drawable2 = this.f23479h;
+        Drawable drawable2 = this.f22709h;
         if (drawable2 == null || drawable2.isVisible() == z) {
             return;
         }
-        this.f23479h.setVisible(z, false);
+        this.f22709h.setVisible(z, false);
     }
 
     @Override // android.view.View
     public final boolean verifyDrawable(Drawable drawable) {
-        return super.verifyDrawable(drawable) || drawable == this.f23479h || drawable == this.f23480i;
+        return super.verifyDrawable(drawable) || drawable == this.f22709h || drawable == this.f22710i;
     }
 
     @Override // android.widget.FrameLayout, android.view.ViewGroup
     public final FrameLayout.LayoutParams generateLayoutParams(AttributeSet attributeSet) {
         Context context = getContext();
         p180m6.c cVar = new p180m6.c(context, attributeSet);
-        cVar.f41577a = 0;
-        cVar.f41578b = 0.5f;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p150k6.a.f40082h);
-        cVar.f41577a = typedArrayObtainStyledAttributes.getInt(0, 0);
-        cVar.f41578b = typedArrayObtainStyledAttributes.getFloat(1, 0.5f);
+        cVar.f41394a = 0;
+        cVar.f41395b = 0.5f;
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p149k6.a.f40199h);
+        cVar.f41394a = typedArrayObtainStyledAttributes.getInt(0, 0);
+        cVar.f41395b = typedArrayObtainStyledAttributes.getFloat(1, 0.5f);
         typedArrayObtainStyledAttributes.recycle();
         return cVar;
     }
@@ -588,16 +588,16 @@ public class CollapsingToolbarLayout extends FrameLayout {
     @Override // android.widget.FrameLayout, android.view.ViewGroup
     public final FrameLayout.LayoutParams generateDefaultLayoutParams() {
         p180m6.c cVar = new p180m6.c(-1, -1);
-        cVar.f41577a = 0;
-        cVar.f41578b = 0.5f;
+        cVar.f41394a = 0;
+        cVar.f41395b = 0.5f;
         return cVar;
     }
 
     @Override // android.widget.FrameLayout, android.view.ViewGroup
     public final ViewGroup.LayoutParams generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
         p180m6.c cVar = new p180m6.c(layoutParams);
-        cVar.f41577a = 0;
-        cVar.f41578b = 0.5f;
+        cVar.f41394a = 0;
+        cVar.f41395b = 0.5f;
         return cVar;
     }
 }

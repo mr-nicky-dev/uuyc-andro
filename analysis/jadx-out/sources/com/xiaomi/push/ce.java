@@ -4,12 +4,12 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.text.TextUtils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ce {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile ce f31099a;
+    private static volatile ce f30316a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Context f150a;
@@ -21,10 +21,10 @@ public class ce {
     private cu f153a;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private String f31103e;
+    private String f30320e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private String f31104f;
+    private String f30321f;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final String f154a = "push_stat_sp";
@@ -36,16 +36,16 @@ public class ce {
     private final String f156c = "delete_time";
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final String f31102d = "check_time";
+    private final String f30319d = "check_time";
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private ag.a f151a = new cf(this);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private ag.a f31100b = new cg(this);
+    private ag.a f30317b = new cg(this);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private ag.a f31101c = new ch(this);
+    private ag.a f30318c = new ch(this);
 
     private ce(Context context) {
         this.f150a = context;
@@ -64,22 +64,22 @@ public class ce {
     }
 
     public static ce a(Context context) {
-        if (f31099a == null) {
+        if (f30316a == null) {
             synchronized (ce.class) {
                 try {
-                    if (f31099a == null) {
-                        f31099a = new ce(context);
+                    if (f30316a == null) {
+                        f30316a = new ce(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f31099a;
+        return f30316a;
     }
 
     public String b() {
-        return this.f31104f;
+        return this.f30321f;
     }
 
     private boolean a() {
@@ -101,8 +101,8 @@ public class ce {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public String m327a() {
-        return this.f31103e;
+    public String m326a() {
+        return this.f30320e;
     }
 
     public void a(String str) {

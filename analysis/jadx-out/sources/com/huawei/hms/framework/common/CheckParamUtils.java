@@ -3,7 +3,7 @@ package com.huawei.hms.framework.common;
 import com.netease.push.utils.PushConstantsImpl;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class CheckParamUtils {
     private static final String TAG = "CheckParamUtils";
@@ -17,12 +17,12 @@ public class CheckParamUtils {
         throw new NullPointerException(str);
     }
 
-    public static int checkNumParam(int i10, int i11, int i12, int i13, String str) {
-        if (i10 > i12 || i10 < i11) {
-            return i13;
+    public static int checkNumParam(int i7, int i10, int i11, int i12, String str) {
+        if (i7 > i11 || i7 < i10) {
+            return i12;
         }
         Logger.d(TAG, str);
-        return i10;
+        return i7;
     }
 
     public static void checkOffsetAndCount(long j, long j10, long j11) {

@@ -1,10 +1,10 @@
 .class public final enum Ly8/h;
 .super Ljava/lang/Enum;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final a:Lqe/a;
+.field public static final a:Lr/e;
 
 .field public static final enum b:Ly8/h;
 
@@ -92,12 +92,12 @@
 
     .line 36
     .line 37
-    invoke-static {v0}, LD5/a;->A([Ljava/lang/Enum;)LFe/b;
+    invoke-static {v0}, LF/h;->t([Ljava/lang/Enum;)LHe/b;
 
     .line 38
     .line 39
     .line 40
-    new-instance v0, Lqe/a;
+    new-instance v0, Lr/e;
 
     .line 41
     .line 42
@@ -106,7 +106,7 @@
     .line 43
     .line 44
     .line 45
-    sput-object v0, Ly8/h;->a:Lqe/a;
+    sput-object v0, Ly8/h;->a:Lr/e;
 
     .line 46
     .line 47

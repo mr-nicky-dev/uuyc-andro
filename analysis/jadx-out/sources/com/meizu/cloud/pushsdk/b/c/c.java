@@ -9,24 +9,24 @@ import java.util.concurrent.TimeUnit;
 public class c implements Executor {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final ThreadPoolExecutor f26552a;
+    private final ThreadPoolExecutor f25781a;
 
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private static c f26553a = new c();
+        private static c f25782a = new c();
     }
 
     private c() {
-        this.f26552a = new ThreadPoolExecutor(1, 1, 0L, TimeUnit.MILLISECONDS, new LinkedBlockingQueue(), new d().a("single-pool-%d").a());
+        this.f25781a = new ThreadPoolExecutor(1, 1, 0L, TimeUnit.MILLISECONDS, new LinkedBlockingQueue(), new d().a("single-pool-%d").a());
     }
 
     public static c a() {
-        return a.f26553a;
+        return a.f25782a;
     }
 
     @Override // java.util.concurrent.Executor
     public void execute(Runnable runnable) {
-        this.f26552a.execute(runnable);
+        this.f25781a.execute(runnable);
     }
 }

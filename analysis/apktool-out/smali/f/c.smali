@@ -1,6 +1,6 @@
 .class public final synthetic Lf/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroidx/lifecycle/t;
@@ -136,7 +136,7 @@
 
     .line 44
     .line 45
-    invoke-static {p2, v1, p1}, Lio/sentry/config/a;->i(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {p2, v1, p1}, LD5/h;->E(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     .line 46
     .line 47

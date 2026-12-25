@@ -1,29 +1,31 @@
 package p001a0;
 
-import Ne.d;
+import F0.G;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class j0 implements d {
+public final class j0 implements G {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f16834a;
+    public final /* synthetic */ int f17335a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ i0 f16835b;
+    public final /* synthetic */ h0 f17336b;
 
-    public /* synthetic */ j0(i0 i0Var, int i10) {
-        this.f16834a = i10;
-        this.f16835b = i0Var;
+    public /* synthetic */ j0(h0 h0Var, int i7) {
+        this.f17335a = i7;
+        this.f17336b = h0Var;
     }
 
-    @Override // Ne.d
-    public final Object e(Object obj) {
-        switch (this.f16834a) {
+    @Override // F0.G
+    public final void a() {
+        switch (this.f17335a) {
             case 0:
-                return new k0(this.f16835b, 1);
+                this.f17336b.i();
+                break;
             default:
-                return new k0(this.f16835b, 0);
+                this.f17336b.i();
+                break;
         }
     }
 }

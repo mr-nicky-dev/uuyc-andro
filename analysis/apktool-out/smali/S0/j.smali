@@ -1,6 +1,6 @@
 .class public final LS0/j;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LS0/p;
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final a(LNe/d;)Z
+.method public final b(LPe/f;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
     .line 1
@@ -43,7 +43,38 @@
 
     .line 2
     .line 3
-    invoke-interface {v0, p1}, LS0/p;->a(LNe/d;)Z
+    invoke-interface {v0, p1, p2}, LS0/p;->b(LPe/f;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p2
+
+    .line 7
+    iget-object v0, p0, LS0/j;->c:LS0/p;
+
+    .line 8
+    .line 9
+    invoke-interface {v0, p1, p2}, LS0/p;->b(LPe/f;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p1
+
+    .line 13
+    return-object p1
+.end method
+
+.method public final c(LPe/d;)Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, LS0/j;->b:LS0/p;
+
+    .line 2
+    .line 3
+    invoke-interface {v0, p1}, LS0/p;->c(LPe/d;)Z
 
     .line 4
     .line 5
@@ -59,7 +90,7 @@
 
     .line 10
     .line 11
-    invoke-interface {v0, p1}, LS0/p;->a(LNe/d;)Z
+    invoke-interface {v0, p1}, LS0/p;->c(LPe/d;)Z
 
     .line 12
     .line 13
@@ -82,37 +113,6 @@
 
     .line 20
     return p1
-.end method
-
-.method public final c(LNe/f;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, LS0/j;->b:LS0/p;
-
-    .line 2
-    .line 3
-    invoke-interface {v0, p1, p2}, LS0/p;->c(LNe/f;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p2
-
-    .line 7
-    iget-object v0, p0, LS0/j;->c:LS0/p;
-
-    .line 8
-    .line 9
-    invoke-interface {v0, p1, p2}, LS0/p;->c(LNe/f;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p1
-
-    .line 13
-    return-object p1
 .end method
 
 .method public final equals(Ljava/lang/Object;)Z
@@ -139,7 +139,7 @@
 
     .line 10
     .line 11
-    invoke-static {v1, v0}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v0}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 12
     .line 13
@@ -159,7 +159,7 @@
 
     .line 20
     .line 21
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 22
     .line 23
@@ -247,7 +247,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {p0, v2, v1}, LS0/j;->c(LNe/f;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p0, v2, v1}, LS0/j;->b(LPe/f;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 13
     .line 14

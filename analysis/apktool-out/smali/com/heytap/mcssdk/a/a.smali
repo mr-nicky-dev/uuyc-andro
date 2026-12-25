@@ -508,7 +508,7 @@
     goto :goto_1
 
     :cond_2
-    invoke-static {p2}, Lm5/e;->L([B)Ljava/lang/String;
+    invoke-static {p2}, Log/c;->E([B)Ljava/lang/String;
 
     move-result-object p1
 
@@ -608,7 +608,7 @@
     .locals 0
 
     .line 4
-    invoke-static {p0}, Lm5/e;->H(Ljava/lang/String;)[B
+    invoke-static {p0}, Log/c;->A(Ljava/lang/String;)[B
 
     move-result-object p0
 
@@ -923,7 +923,7 @@
     move-result-object p0
 
     .line 6
-    invoke-static {p0}, Lm5/e;->L([B)Ljava/lang/String;
+    invoke-static {p0}, Log/c;->E([B)Ljava/lang/String;
 
     .line 7
     .line 8
@@ -973,7 +973,7 @@
     move-result-object p0
 
     .line 7
-    invoke-static {p0}, Lm5/e;->L([B)Ljava/lang/String;
+    invoke-static {p0}, Log/c;->E([B)Ljava/lang/String;
 
     .line 8
     .line 9

@@ -1,95 +1,95 @@
 package K0;
 
-import Oe.y;
+import Qe.y;
 import java.util.ConcurrentModificationException;
 import java.util.NoSuchElementException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class f extends d {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final e f8103d;
+    public final e f8607d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public Object f8104e;
+    public Object f8608e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f8105f;
+    public boolean f8609f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public int f8106g;
+    public int f8610g;
 
     public f(e eVar, n[] nVarArr) {
-        super(eVar.f8099c, nVarArr);
-        this.f8103d = eVar;
-        this.f8106g = eVar.f8101e;
+        super(eVar.f8603c, nVarArr);
+        this.f8607d = eVar;
+        this.f8610g = eVar.f8605e;
     }
 
-    public final void c(int i10, m mVar, Object obj, int i11) {
-        int i12 = i11 * 5;
-        n[] nVarArr = this.f8094a;
-        if (i12 <= 30) {
-            int iX = 1 << Xe.p.x(i10, i12);
-            if (mVar.h(iX)) {
-                nVarArr[i11].a(Integer.bitCount(mVar.f8115a) * 2, mVar.f(iX), mVar.f8118d);
-                this.f8095b = i11;
+    public final void c(int i7, m mVar, Object obj, int i10) {
+        int i11 = i10 * 5;
+        n[] nVarArr = this.f8598a;
+        if (i11 <= 30) {
+            int iW = 1 << p179m5.c.w(i7, i11);
+            if (mVar.h(iW)) {
+                nVarArr[i10].a(Integer.bitCount(mVar.f8619a) * 2, mVar.f(iW), mVar.f8622d);
+                this.f8599b = i10;
                 return;
             }
-            int iT = mVar.t(iX);
+            int iT = mVar.t(iW);
             m mVarS = mVar.s(iT);
-            nVarArr[i11].a(Integer.bitCount(mVar.f8115a) * 2, iT, mVar.f8118d);
-            c(i10, mVarS, obj, i11 + 1);
+            nVarArr[i10].a(Integer.bitCount(mVar.f8619a) * 2, iT, mVar.f8622d);
+            c(i7, mVarS, obj, i10 + 1);
             return;
         }
-        n nVar = nVarArr[i11];
-        Object[] objArr = mVar.f8118d;
+        n nVar = nVarArr[i10];
+        Object[] objArr = mVar.f8622d;
         nVar.a(objArr.length, 0, objArr);
         while (true) {
-            n nVar2 = nVarArr[i11];
-            if (Oe.k.a(nVar2.f8119a[nVar2.f8121c], obj)) {
-                this.f8095b = i11;
+            n nVar2 = nVarArr[i10];
+            if (Qe.k.a(nVar2.f8623a[nVar2.f8625c], obj)) {
+                this.f8599b = i10;
                 return;
             } else {
-                nVarArr[i11].f8121c += 2;
+                nVarArr[i10].f8625c += 2;
             }
         }
     }
 
     @Override // K0.d, java.util.Iterator
     public final Object next() {
-        if (this.f8103d.f8101e != this.f8106g) {
+        if (this.f8607d.f8605e != this.f8610g) {
             throw new ConcurrentModificationException();
         }
-        if (!this.f8096c) {
+        if (!this.f8600c) {
             throw new NoSuchElementException();
         }
-        n nVar = this.f8094a[this.f8095b];
-        this.f8104e = nVar.f8119a[nVar.f8121c];
-        this.f8105f = true;
+        n nVar = this.f8598a[this.f8599b];
+        this.f8608e = nVar.f8623a[nVar.f8625c];
+        this.f8609f = true;
         return super.next();
     }
 
     @Override // K0.d, java.util.Iterator
     public final void remove() {
-        if (!this.f8105f) {
+        if (!this.f8609f) {
             throw new IllegalStateException();
         }
-        boolean z = this.f8096c;
-        e eVar = this.f8103d;
+        boolean z = this.f8600c;
+        e eVar = this.f8607d;
         if (!z) {
-            y.b(eVar).remove(this.f8104e);
+            y.b(eVar).remove(this.f8608e);
         } else {
             if (!z) {
                 throw new NoSuchElementException();
             }
-            n nVar = this.f8094a[this.f8095b];
-            Object obj = nVar.f8119a[nVar.f8121c];
-            y.b(eVar).remove(this.f8104e);
-            c(obj != null ? obj.hashCode() : 0, eVar.f8099c, obj, 0);
+            n nVar = this.f8598a[this.f8599b];
+            Object obj = nVar.f8623a[nVar.f8625c];
+            y.b(eVar).remove(this.f8608e);
+            c(obj != null ? obj.hashCode() : 0, eVar.f8603c, obj, 0);
         }
-        this.f8104e = null;
-        this.f8105f = false;
-        this.f8106g = eVar.f8101e;
+        this.f8608e = null;
+        this.f8609f = false;
+        this.f8610g = eVar.f8605e;
     }
 }

@@ -17,24 +17,24 @@ import com.huawei.hms.support.api.push.TransActivity;
 import com.huawei.hms.support.log.HMSLog;
 import com.huawei.hms.utils.ResourceLoaderUtil;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class n {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static int f26239a;
+    private static int f25471a;
 
     public static synchronized void a(Context context, o oVar) {
         int iHashCode;
         int iHashCode2;
-        int i10;
+        int i7;
         int iHashCode3;
         if (context != null) {
             try {
                 if (!a(oVar)) {
                     HMSLog.d("PushSelfShowLog", "showNotification, the msg id = " + oVar.o());
-                    if (f26239a == 0) {
-                        f26239a = (context.getPackageName() + System.currentTimeMillis()).hashCode();
+                    if (f25471a == 0) {
+                        f25471a = (context.getPackageName() + System.currentTimeMillis()).hashCode();
                     }
                     if (TextUtils.isEmpty(oVar.k())) {
                         String strP = oVar.p();
@@ -46,35 +46,35 @@ public class n {
                         if (oVar.r() != -1) {
                             iHashCode = oVar.r();
                             iHashCode3 = (oVar.j() + System.currentTimeMillis()).hashCode();
-                            i10 = iHashCode3 + 1;
+                            i7 = iHashCode3 + 1;
                             iHashCode2 = (oVar.r() + oVar.j() + context.getPackageName()).hashCode();
                         } else {
-                            int i11 = f26239a;
-                            int i12 = i11 + 1;
-                            int i13 = i11 + 2;
-                            int i14 = i11 + 3;
-                            int i15 = i11 + 4;
-                            f26239a = i15;
-                            iHashCode2 = i15;
-                            iHashCode = i12;
-                            iHashCode3 = i13;
-                            i10 = i14;
+                            int i10 = f25471a;
+                            int i11 = i10 + 1;
+                            int i12 = i10 + 2;
+                            int i13 = i10 + 3;
+                            int i14 = i10 + 4;
+                            f25471a = i14;
+                            iHashCode2 = i14;
+                            iHashCode = i11;
+                            iHashCode3 = i12;
+                            i7 = i13;
                         }
                     } else {
                         iHashCode = (oVar.k() + oVar.j()).hashCode();
-                        int i16 = f26239a;
-                        int i17 = i16 + 1;
-                        int i18 = i16 + 2;
-                        f26239a = i18;
+                        int i15 = f25471a;
+                        int i16 = i15 + 1;
+                        int i17 = i15 + 2;
+                        f25471a = i17;
                         iHashCode2 = (oVar.k() + oVar.j() + context.getPackageName()).hashCode();
-                        i10 = i18;
-                        iHashCode3 = i17;
+                        i7 = i17;
+                        iHashCode3 = i16;
                     }
-                    HMSLog.d("PushSelfShowLog", "notifyId:" + iHashCode + ",openNotifyId:" + iHashCode3 + ",delNotifyId:" + i10 + ",alarmNotifyId:" + iHashCode2);
+                    HMSLog.d("PushSelfShowLog", "notifyId:" + iHashCode + ",openNotifyId:" + iHashCode3 + ",delNotifyId:" + i7 + ",alarmNotifyId:" + iHashCode2);
                     if (oVar.e() <= 0) {
                         iHashCode2 = 0;
                     }
-                    Notification notificationA = e.d() ? a(context, oVar, new int[]{iHashCode, iHashCode3, i10, iHashCode2}) : null;
+                    Notification notificationA = e.d() ? a(context, oVar, new int[]{iHashCode, iHashCode3, i7, iHashCode2}) : null;
                     NotificationManager notificationManager = (NotificationManager) context.getSystemService(RemoteMessageConst.NOTIFICATION);
                     if (notificationManager != null && notificationA != null) {
                         notificationManager.createNotificationChannel(new NotificationChannel("HwPushChannelID", context.getString(ResourceLoaderUtil.getStringId("hms_push_channel")), 3));
@@ -145,9 +145,9 @@ public class n {
         return Build.VERSION.SDK_INT >= 30;
     }
 
-    private static Intent a(Context context, o oVar, int[] iArr, String str, int i10) {
+    private static Intent a(Context context, o oVar, int[] iArr, String str, int i7) {
         Intent intent = new Intent("com.huawei.intent.action.PUSH_DELAY_NOTIFY");
-        intent.putExtra("selfshow_info", oVar.n()).putExtra("selfshow_token", oVar.x()).putExtra("selfshow_event_id", str).putExtra("selfshow_notify_id", iArr[0]).putExtra("selfshow_auto_clear_id", iArr[3]).setPackage(context.getPackageName()).setFlags(i10);
+        intent.putExtra("selfshow_info", oVar.n()).putExtra("selfshow_token", oVar.x()).putExtra("selfshow_event_id", str).putExtra("selfshow_notify_id", iArr[0]).putExtra("selfshow_auto_clear_id", iArr[3]).setPackage(context.getPackageName()).setFlags(i7);
         return intent;
     }
 

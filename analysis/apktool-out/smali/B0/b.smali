@@ -1,6 +1,6 @@
 .class public final LB0/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -24,7 +24,7 @@
 
 
 # direct methods
-.method public constructor <init>(LN1/m;LB1/a0;LN1/d;LF1/h;)V
+.method public constructor <init>(LN1/m;LB1/Z;LN1/d;LF1/i;)V
     .locals 0
 
     .line 1
@@ -43,7 +43,7 @@
     iput-object p4, p0, LB0/b;->g:Ljava/lang/Object;
 
     .line 6
-    invoke-static {p2, p1}, LB1/s;->j(LB1/a0;LN1/m;)LB1/a0;
+    invoke-static {p2, p1}, LB1/s;->j(LB1/Z;LN1/m;)LB1/Z;
 
     move-result-object p1
 
@@ -523,7 +523,7 @@
     move-object v2, v0
 
     .line 28
-    check-cast v2, LB1/a0;
+    check-cast v2, LB1/Z;
 
     .line 29
     .line 30
@@ -543,7 +543,7 @@
 
     .line 37
     .line 38
-    check-cast v6, LF1/h;
+    check-cast v6, LF1/i;
 
     .line 39
     .line 40
@@ -554,7 +554,7 @@
 
     .line 42
     .line 43
-    invoke-static/range {v1 .. v8}, LB1/s;->a(Ljava/lang/String;LB1/a0;JLN1/c;LF1/h;II)LB1/a;
+    invoke-static/range {v1 .. v8}, LB1/s;->a(Ljava/lang/String;LB1/Z;JLN1/c;LF1/i;II)LB1/a;
 
     .line 44
     .line 45
@@ -578,7 +578,7 @@
 
     .line 54
     .line 55
-    check-cast v2, LB1/a0;
+    check-cast v2, LB1/Z;
 
     .line 56
     .line 57
@@ -597,14 +597,14 @@
     move-object v6, v0
 
     .line 64
-    check-cast v6, LF1/h;
+    check-cast v6, LF1/i;
 
     .line 65
     .line 66
     const/4 v7, 0x2
 
     .line 67
-    invoke-static/range {v1 .. v8}, LB1/s;->a(Ljava/lang/String;LB1/a0;JLN1/c;LF1/h;II)LB1/a;
+    invoke-static/range {v1 .. v8}, LB1/s;->a(Ljava/lang/String;LB1/Z;JLN1/c;LF1/i;II)LB1/a;
 
     .line 68
     .line 69

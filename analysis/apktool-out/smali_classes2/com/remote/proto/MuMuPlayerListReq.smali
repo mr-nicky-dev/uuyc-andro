@@ -1,12 +1,12 @@
 .class public final Lcom/remote/proto/MuMuPlayerListReq;
 .super Lcom/remote/proto/MuMuOperateReq;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public l:Z
+.field public b:Z
 
-.field public final m:Ljava/util/ArrayList;
+.field public final c:Ljava/util/ArrayList;
 
 
 # direct methods
@@ -31,7 +31,7 @@
     .line 8
     .line 9
     .line 10
-    iput-object v0, p0, Lcom/remote/proto/MuMuPlayerListReq;->m:Ljava/util/ArrayList;
+    iput-object v0, p0, Lcom/remote/proto/MuMuPlayerListReq;->c:Ljava/util/ArrayList;
 
     .line 11
     .line 12
@@ -40,11 +40,11 @@
 
 
 # virtual methods
-.method public final q()Lbc/U3;
+.method public final u()Ldc/U3;
     .locals 15
 
     .line 1
-    invoke-super {p0}, Lt5/a;->q()Lbc/U3;
+    invoke-super {p0}, Landroid/support/v4/media/session/f;->u()Ldc/U3;
 
     .line 2
     .line 3
@@ -52,19 +52,19 @@
     move-result-object v0
 
     .line 5
-    new-instance v3, Lbc/k4;
+    new-instance v3, Ldc/k4;
 
     .line 6
     .line 7
-    new-instance v1, Lbc/m4;
+    new-instance v1, Ldc/m4;
 
     .line 8
     .line 9
-    iget-boolean v2, p0, Lcom/remote/proto/MuMuPlayerListReq;->l:Z
+    iget-boolean v2, p0, Lcom/remote/proto/MuMuPlayerListReq;->b:Z
 
     .line 10
     .line 11
-    sget-object v4, Lze/s;->a:Lze/s;
+    sget-object v4, LBe/t;->a:LBe/t;
 
     .line 12
     .line 13
@@ -72,11 +72,11 @@
 
     .line 14
     .line 15
-    iget-object v5, p0, Lcom/remote/proto/MuMuPlayerListReq;->m:Ljava/util/ArrayList;
+    iget-object v5, p0, Lcom/remote/proto/MuMuPlayerListReq;->c:Ljava/util/ArrayList;
 
     .line 16
     .line 17
-    invoke-static {v5}, Lze/l;->O0(Ljava/lang/Iterable;)Ljava/util/List;
+    invoke-static {v5}, LBe/m;->X0(Ljava/lang/Iterable;)Ljava/util/List;
 
     .line 18
     .line 19
@@ -92,11 +92,11 @@
 
     .line 23
     :goto_0
-    sget-object v6, LUf/m;->d:LUf/m;
+    sget-object v6, LWf/m;->d:LWf/m;
 
     .line 24
     .line 25
-    invoke-direct {v1, v2, v4, v5, v6}, Lbc/m4;-><init>(ZLjava/util/List;Ljava/util/List;LUf/m;)V
+    invoke-direct {v1, v2, v4, v5, v6}, Ldc/m4;-><init>(ZLjava/util/List;Ljava/util/List;LWf/m;)V
 
     .line 26
     .line 27
@@ -108,7 +108,7 @@
     const/4 v4, 0x0
 
     .line 31
-    invoke-direct {v3, v1, v4, v4, v2}, Lbc/k4;-><init>(Lbc/m4;Lbc/a4;Lbc/q4;I)V
+    invoke-direct {v3, v1, v4, v4, v2}, Ldc/k4;-><init>(Ldc/m4;Ldc/a4;Ldc/q4;I)V
 
     .line 32
     .line 33
@@ -151,7 +151,7 @@
     const/4 v12, 0x0
 
     .line 48
-    invoke-static/range {v0 .. v14}, Lbc/U3;->c(Lbc/U3;Lbc/U6;Lbc/M3;Lbc/k4;Lbc/s6;Lbc/g6;Lbc/E6;Lbc/c7;Lbc/g7;Lbc/c5;Lbc/I3;Lbc/i6;Lbc/k6;Lbc/O3;I)Lbc/U3;
+    invoke-static/range {v0 .. v14}, Ldc/U3;->c(Ldc/U3;Ldc/U6;Ldc/M3;Ldc/k4;Ldc/s6;Ldc/g6;Ldc/E6;Ldc/c7;Ldc/g7;Ldc/c5;Ldc/I3;Ldc/i6;Ldc/k6;Ldc/O3;I)Ldc/U3;
 
     .line 49
     .line 50

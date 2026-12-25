@@ -1,12 +1,12 @@
 .class public final LO6/d;
-.super Lhe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LE/e;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic f:I
+.field public final synthetic b:I
 
-.field public final synthetic g:Ljava/lang/Object;
+.field public final synthetic c:Ljava/lang/Object;
 
 
 # direct methods
@@ -14,11 +14,11 @@
     .locals 0
 
     .line 1
-    iput p1, p0, LO6/d;->f:I
+    iput p1, p0, LO6/d;->b:I
 
     .line 2
     .line 3
-    iput-object p2, p0, LO6/d;->g:Ljava/lang/Object;
+    iput-object p2, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -32,11 +32,74 @@
 
 
 # virtual methods
+.method public A()I
+    .locals 2
+
+    .line 1
+    iget v0, p0, LO6/d;->b:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-super {p0}, LE/e;->A()I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result v0
+
+    .line 10
+    return v0
+
+    .line 11
+    :pswitch_0
+    iget-object v0, p0, LO6/d;->c:Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    check-cast v0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
+
+    .line 14
+    .line 15
+    iget-boolean v1, v0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->I:Z
+
+    .line 16
+    .line 17
+    if-eqz v1, :cond_0
+
+    .line 18
+    .line 19
+    iget v0, v0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->T:I
+
+    .line 20
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :cond_0
+    iget v0, v0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->G:I
+
+    .line 23
+    .line 24
+    :goto_0
+    return v0
+
+    .line 25
+    :pswitch_data_0
+    .packed-switch 0x2
+        :pswitch_0
+    .end packed-switch
+.end method
+
 .method public J(I)V
     .locals 2
 
     .line 1
-    iget v0, p0, LO6/d;->f:I
+    iget v0, p0, LO6/d;->b:I
 
     .line 2
     .line 3
@@ -49,7 +112,7 @@
 
     .line 7
     :pswitch_0
-    invoke-virtual {p0}, LO6/d;->a0()Z
+    invoke-virtual {p0}, LO6/d;->X()Z
 
     .line 8
     .line 9
@@ -65,7 +128,7 @@
 
     .line 14
     :cond_0
-    iget-object v0, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object v0, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -103,7 +166,7 @@
     .locals 2
 
     .line 1
-    iget v0, p0, LO6/d;->f:I
+    iget v0, p0, LO6/d;->b:I
 
     .line 2
     .line 3
@@ -116,7 +179,7 @@
 
     .line 7
     :pswitch_0
-    invoke-virtual {p0}, LO6/d;->a0()Z
+    invoke-virtual {p0}, LO6/d;->X()Z
 
     .line 8
     .line 9
@@ -132,7 +195,7 @@
 
     .line 14
     :cond_0
-    iget-object v0, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object v0, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -170,7 +233,7 @@
     .locals 5
 
     .line 1
-    iget p1, p0, LO6/d;->f:I
+    iget p1, p0, LO6/d;->b:I
 
     .line 2
     .line 3
@@ -183,7 +246,7 @@
 
     .line 7
     :pswitch_0
-    iget-object p1, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object p1, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -260,7 +323,7 @@
     .locals 6
 
     .line 1
-    iget v0, p0, LO6/d;->f:I
+    iget v0, p0, LO6/d;->b:I
 
     .line 2
     .line 3
@@ -276,7 +339,7 @@
 
     .line 8
     .line 9
-    iget-object p1, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object p1, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 10
     .line 11
@@ -302,7 +365,7 @@
 
     .line 21
     :pswitch_0
-    iget-object p1, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object p1, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 22
     .line 23
@@ -408,7 +471,7 @@
     .line 72
     .line 73
     .line 74
-    invoke-static {v1, v3}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 75
     .line 76
@@ -484,7 +547,7 @@
     .line 109
     .line 110
     .line 111
-    invoke-static {v1, v3}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 112
     .line 113
@@ -520,7 +583,7 @@
 
     .line 126
     .line 127
-    iget-object p1, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object p1, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 128
     .line 129
@@ -556,7 +619,7 @@
     .locals 4
 
     .line 1
-    iget v0, p0, LO6/d;->f:I
+    iget v0, p0, LO6/d;->b:I
 
     .line 2
     .line 3
@@ -565,7 +628,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object p1, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object p1, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -582,7 +645,7 @@
 
     .line 14
     :pswitch_0
-    iget-object p1, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object p1, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -798,7 +861,7 @@
 
     .line 113
     .line 114
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 115
     .line 116
@@ -817,7 +880,7 @@
 
     .line 122
     :pswitch_1
-    iget-object p3, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object p3, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 123
     .line 124
@@ -873,7 +936,7 @@
 
     .line 147
     .line 148
-    iget-object v2, p3, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v2, p3, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 149
     .line 150
@@ -893,7 +956,7 @@
     move-result p1
 
     .line 158
-    invoke-virtual {v2, v1, v3, p1}, LOf/l;->d0(Landroid/view/ViewGroup$MarginLayoutParams;II)V
+    invoke-virtual {v2, v1, v3, p1}, Lm5/b;->W(Landroid/view/ViewGroup$MarginLayoutParams;II)V
 
     .line 159
     .line 160
@@ -920,11 +983,11 @@
 
     .line 171
     .line 172
-    iget-object p3, p3, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object p3, p3, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 173
     .line 174
-    invoke-virtual {p3, p2}, LOf/l;->A(I)F
+    invoke-virtual {p3, p2}, Lm5/b;->r(I)F
 
     .line 175
     .line 176
@@ -983,7 +1046,7 @@
     .locals 5
 
     .line 1
-    iget v0, p0, LO6/d;->f:I
+    iget v0, p0, LO6/d;->b:I
 
     .line 2
     .line 3
@@ -992,7 +1055,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object v0, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -1509,7 +1572,7 @@
 
     .line 246
     .line 247
-    iget-object v0, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object v0, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 248
     .line 249
@@ -1693,7 +1756,7 @@
 
     .line 332
     :pswitch_1
-    iget-object v0, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object v0, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 333
     .line 334
@@ -1701,11 +1764,11 @@
 
     .line 335
     .line 336
-    iget-object v1, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v1, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 337
     .line 338
-    invoke-virtual {v1, p2}, LOf/l;->R(F)Z
+    invoke-virtual {v1, p2}, Lm5/b;->I(F)Z
 
     .line 339
     .line 340
@@ -1721,11 +1784,11 @@
 
     .line 345
     :cond_15
-    iget-object v1, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v1, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 346
     .line 347
-    invoke-virtual {v1, p1, p2}, LOf/l;->X(Landroid/view/View;F)Z
+    invoke-virtual {v1, p1, p2}, Lm5/b;->R(Landroid/view/View;F)Z
 
     .line 348
     .line 349
@@ -1737,11 +1800,11 @@
 
     .line 352
     .line 353
-    iget-object v1, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v1, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 354
     .line 355
-    invoke-virtual {v1, p2, p3}, LOf/l;->T(FF)Z
+    invoke-virtual {v1, p2, p3}, Lm5/b;->L(FF)Z
 
     .line 356
     .line 357
@@ -1753,11 +1816,11 @@
 
     .line 360
     .line 361
-    iget-object p2, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object p2, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 362
     .line 363
-    invoke-virtual {p2, p1}, LOf/l;->S(Landroid/view/View;)Z
+    invoke-virtual {p2, p1}, Lm5/b;->K(Landroid/view/View;)Z
 
     .line 364
     .line 365
@@ -1820,11 +1883,11 @@
     move-result p2
 
     .line 392
-    iget-object p3, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object p3, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 393
     .line 394
-    invoke-virtual {p3}, LOf/l;->F()I
+    invoke-virtual {p3}, Lm5/b;->y()I
 
     .line 395
     .line 396
@@ -1844,11 +1907,11 @@
     move-result p3
 
     .line 404
-    iget-object v1, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v1, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 405
     .line 406
-    invoke-virtual {v1}, LOf/l;->H()I
+    invoke-virtual {v1}, Lm5/b;->z()I
 
     .line 407
     .line 408
@@ -1903,11 +1966,11 @@
     .end packed-switch
 .end method
 
-.method public final T(Landroid/view/View;I)Z
+.method public final V(Landroid/view/View;I)Z
     .locals 4
 
     .line 1
-    iget v0, p0, LO6/d;->f:I
+    iget v0, p0, LO6/d;->b:I
 
     .line 2
     .line 3
@@ -1916,7 +1979,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object v0, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -2055,7 +2118,7 @@
 
     .line 66
     :pswitch_0
-    invoke-virtual {p0}, LO6/d;->a0()Z
+    invoke-virtual {p0}, LO6/d;->X()Z
 
     .line 67
     .line 68
@@ -2095,7 +2158,7 @@
 
     .line 83
     :pswitch_1
-    iget-object p2, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object p2, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 84
     .line 85
@@ -2159,11 +2222,11 @@
     .end packed-switch
 .end method
 
-.method public a0()Z
+.method public X()Z
     .locals 3
 
     .line 1
-    iget-object v0, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object v0, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -2271,11 +2334,11 @@
     return v2
 .end method
 
-.method public final n(Landroid/view/View;I)I
+.method public final q(Landroid/view/View;I)I
     .locals 3
 
     .line 1
-    iget v0, p0, LO6/d;->f:I
+    iget v0, p0, LO6/d;->b:I
 
     .line 2
     .line 3
@@ -2296,7 +2359,7 @@
 
     .line 11
     :pswitch_0
-    iget-object p1, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object p1, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -2444,7 +2507,7 @@
 
     .line 80
     :pswitch_1
-    iget-object p1, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object p1, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 81
     .line 82
@@ -2452,11 +2515,11 @@
 
     .line 83
     .line 84
-    iget-object v0, p1, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v0, p1, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 85
     .line 86
-    invoke-virtual {v0}, LOf/l;->J()I
+    invoke-virtual {v0}, Lm5/b;->C()I
 
     .line 87
     .line 88
@@ -2464,11 +2527,11 @@
     move-result v0
 
     .line 90
-    iget-object p1, p1, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object p1, p1, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 91
     .line 92
-    invoke-virtual {p1}, LOf/l;->I()I
+    invoke-virtual {p1}, Lm5/b;->B()I
 
     .line 93
     .line 94
@@ -2476,7 +2539,7 @@
     move-result p1
 
     .line 96
-    invoke-static {p2, v0, p1}, Landroid/support/v4/media/session/f;->o(III)I
+    invoke-static {p2, v0, p1}, Log/c;->u(III)I
 
     .line 97
     .line 98
@@ -2494,11 +2557,11 @@
     .end packed-switch
 .end method
 
-.method public final o(Landroid/view/View;I)I
+.method public final r(Landroid/view/View;I)I
     .locals 1
 
     .line 1
-    iget v0, p0, LO6/d;->f:I
+    iget v0, p0, LO6/d;->b:I
 
     .line 2
     .line 3
@@ -2507,7 +2570,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object p1, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object p1, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -2523,7 +2586,7 @@
     move-result p1
 
     .line 14
-    invoke-virtual {p0}, LO6/d;->t()I
+    invoke-virtual {p0}, LO6/d;->A()I
 
     .line 15
     .line 16
@@ -2531,7 +2594,7 @@
     move-result v0
 
     .line 18
-    invoke-static {p2, p1, v0}, Landroid/support/v4/media/session/f;->o(III)I
+    invoke-static {p2, p1, v0}, Log/c;->u(III)I
 
     .line 19
     .line 20
@@ -2573,11 +2636,11 @@
     .end packed-switch
 .end method
 
-.method public s(Landroid/view/View;)I
+.method public z(Landroid/view/View;)I
     .locals 1
 
     .line 1
-    iget v0, p0, LO6/d;->f:I
+    iget v0, p0, LO6/d;->b:I
 
     .line 2
     .line 3
@@ -2586,7 +2649,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-super {p0, p1}, Lhe/c;->s(Landroid/view/View;)I
+    invoke-super {p0, p1}, LE/e;->z(Landroid/view/View;)I
 
     .line 7
     .line 8
@@ -2598,7 +2661,7 @@
 
     .line 11
     :pswitch_0
-    iget-object p1, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object p1, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -2614,7 +2677,7 @@
 
     .line 18
     :pswitch_1
-    iget-object p1, p0, LO6/d;->g:Ljava/lang/Object;
+    iget-object p1, p0, LO6/d;->c:Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -2642,69 +2705,6 @@
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public t()I
-    .locals 2
-
-    .line 1
-    iget v0, p0, LO6/d;->f:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-super {p0}, Lhe/c;->t()I
-
-    .line 7
-    .line 8
-    .line 9
-    move-result v0
-
-    .line 10
-    return v0
-
-    .line 11
-    :pswitch_0
-    iget-object v0, p0, LO6/d;->g:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    check-cast v0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
-
-    .line 14
-    .line 15
-    iget-boolean v1, v0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->I:Z
-
-    .line 16
-    .line 17
-    if-eqz v1, :cond_0
-
-    .line 18
-    .line 19
-    iget v0, v0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->T:I
-
-    .line 20
-    .line 21
-    goto :goto_0
-
-    .line 22
-    :cond_0
-    iget v0, v0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->G:I
-
-    .line 23
-    .line 24
-    :goto_0
-    return v0
-
-    .line 25
-    :pswitch_data_0
-    .packed-switch 0x2
         :pswitch_0
     .end packed-switch
 .end method

@@ -1,0 +1,31 @@
+package p273sf;
+
+import D.l0;
+import p301uf.k;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class s0 implements InterfaceC2411b, InterfaceC2417e {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final l0 f45364a;
+
+    public s0(l0 l0Var) {
+        this.f45364a = l0Var;
+    }
+
+    @Override // p273sf.InterfaceC2411b
+    public final l0 f() {
+        return this.f45364a;
+    }
+
+    @Override // p273sf.InterfaceC2417e
+    public final void p(k kVar) {
+        this.f45364a.a(kVar);
+    }
+
+    @Override // p273sf.InterfaceC2411b
+    public final InterfaceC2411b r() {
+        return new s0(new l0());
+    }
+}

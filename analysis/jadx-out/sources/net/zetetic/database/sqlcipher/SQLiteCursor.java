@@ -7,54 +7,54 @@ import android.util.Log;
 import com.tencent.mm.opensdk.modelmsg.WXMediaMessage;
 import java.lang.reflect.Field;
 import java.util.HashMap;
-import p124i7.a;
+import p135j4.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SQLiteCursor extends AbstractWindowedCursor {
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public static final int f42425g = (int) (Math.pow(1024.0d, 2.0d) * 8.0d);
+    public static final int f42860g = (int) (Math.pow(1024.0d, 2.0d) * 8.0d);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String[] f42426a;
+    public final String[] f42861a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final SQLiteQuery f42427b;
+    public final SQLiteQuery f42862b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final SQLiteCursorDriver f42428c;
+    public final SQLiteCursorDriver f42863c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f42429d;
+    public int f42864d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f42430e;
+    public int f42865e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public HashMap f42431f;
+    public HashMap f42866f;
 
     @Deprecated
     public SQLiteCursor(SQLiteDatabase sQLiteDatabase, SQLiteCursorDriver sQLiteCursorDriver, String str, SQLiteQuery sQLiteQuery) {
         this(sQLiteCursorDriver, str, sQLiteQuery);
     }
 
-    public final void c(int i10) {
+    public final void c(int i7) {
         CursorWindow cursorWindow;
-        SQLiteQuery sQLiteQuery = this.f42427b;
-        String path = sQLiteQuery.f42470b.getPath();
-        int i11 = f42425g + WXMediaMessage.TITLE_LENGTH_LIMIT;
+        SQLiteQuery sQLiteQuery = this.f42862b;
+        String path = sQLiteQuery.f42905b.getPath();
+        int i10 = f42860g + WXMediaMessage.TITLE_LENGTH_LIMIT;
         CursorWindow window = getWindow();
         if (window == null) {
             if (Build.VERSION.SDK_INT >= 28) {
-                cursorWindow = a.c(i11, path);
+                cursorWindow = a.c(i10, path);
             } else {
                 try {
                     Field declaredField = CursorWindow.class.getDeclaredField("sCursorWindowSize");
                     if (declaredField != null) {
                         declaredField.setAccessible(true);
-                        declaredField.set(null, Integer.valueOf(i11));
-                        Log.i("SQLiteCursor", "Set CursorWindow allocation size to " + i11);
+                        declaredField.set(null, Integer.valueOf(i10));
+                        Log.i("SQLiteCursor", "Set CursorWindow allocation size to " + i10);
                     }
                 } catch (Exception e5) {
                     Log.e("SQLiteCursor", "Failed to override CursorWindow allocation size", e5);
@@ -66,14 +66,14 @@ public class SQLiteCursor extends AbstractWindowedCursor {
             window.clear();
         }
         try {
-            if (this.f42429d != -1) {
-                sQLiteQuery.j(((AbstractWindowedCursor) this).mWindow, Math.max(i10 - (this.f42430e / 3), 0), i10, false);
+            if (this.f42864d != -1) {
+                sQLiteQuery.i(((AbstractWindowedCursor) this).mWindow, Math.max(i7 - (this.f42865e / 3), 0), i7, false);
                 return;
             }
-            this.f42429d = sQLiteQuery.j(((AbstractWindowedCursor) this).mWindow, Math.max(i10, 0), i10, true);
-            this.f42430e = ((AbstractWindowedCursor) this).mWindow.getNumRows();
+            this.f42864d = sQLiteQuery.i(((AbstractWindowedCursor) this).mWindow, Math.max(i7, 0), i7, true);
+            this.f42865e = ((AbstractWindowedCursor) this).mWindow.getNumRows();
             if (Log.isLoggable("SQLiteCursor", 3)) {
-                Log.d("SQLiteCursor", "received count(*) from native_fill_window: " + this.f42429d);
+                Log.d("SQLiteCursor", "received count(*) from native_fill_window: " + this.f42864d);
             }
         } catch (RuntimeException e8) {
             setWindow(null);
@@ -85,15 +85,15 @@ public class SQLiteCursor extends AbstractWindowedCursor {
     public final void close() {
         super.close();
         synchronized (this) {
-            this.f42427b.g();
-            this.f42428c.getClass();
+            this.f42862b.g();
+            this.f42863c.getClass();
         }
     }
 
     @Override // android.database.AbstractCursor, android.database.Cursor
     public final void deactivate() {
         super.deactivate();
-        this.f42428c.getClass();
+        this.f42863c.getClass();
     }
 
     @Override // android.database.AbstractCursor
@@ -109,21 +109,21 @@ public class SQLiteCursor extends AbstractWindowedCursor {
 
     @Override // android.database.AbstractCursor, android.database.Cursor
     public final int getColumnIndex(String str) {
-        if (this.f42431f == null) {
-            String[] strArr = this.f42426a;
+        if (this.f42866f == null) {
+            String[] strArr = this.f42861a;
             int length = strArr.length;
             HashMap map = new HashMap(length, 1.0f);
-            for (int i10 = 0; i10 < length; i10++) {
-                map.put(strArr[i10], Integer.valueOf(i10));
+            for (int i7 = 0; i7 < length; i7++) {
+                map.put(strArr[i7], Integer.valueOf(i7));
             }
-            this.f42431f = map;
+            this.f42866f = map;
         }
         int iLastIndexOf = str.lastIndexOf(46);
         if (iLastIndexOf != -1) {
             Log.e("SQLiteCursor", "requesting column name with table name -- ".concat(str), new Exception());
             str = str.substring(iLastIndexOf + 1);
         }
-        Integer num = (Integer) this.f42431f.get(str);
+        Integer num = (Integer) this.f42866f.get(str);
         if (num != null) {
             return num.intValue();
         }
@@ -132,26 +132,26 @@ public class SQLiteCursor extends AbstractWindowedCursor {
 
     @Override // android.database.AbstractCursor, android.database.Cursor
     public final String[] getColumnNames() {
-        return this.f42426a;
+        return this.f42861a;
     }
 
     @Override // android.database.AbstractCursor, android.database.Cursor
     public final int getCount() {
-        if (this.f42429d == -1) {
+        if (this.f42864d == -1) {
             c(0);
         }
-        return this.f42429d;
+        return this.f42864d;
     }
 
     @Override // android.database.AbstractCursor, android.database.CrossProcessCursor
-    public final boolean onMove(int i10, int i11) {
+    public final boolean onMove(int i7, int i10) {
         CursorWindow cursorWindow = ((AbstractWindowedCursor) this).mWindow;
-        if (cursorWindow != null && i11 >= cursorWindow.getStartPosition()) {
-            if (i11 < ((AbstractWindowedCursor) this).mWindow.getNumRows() + ((AbstractWindowedCursor) this).mWindow.getStartPosition()) {
+        if (cursorWindow != null && i10 >= cursorWindow.getStartPosition()) {
+            if (i10 < ((AbstractWindowedCursor) this).mWindow.getNumRows() + ((AbstractWindowedCursor) this).mWindow.getStartPosition()) {
                 return true;
             }
         }
-        c(i11);
+        c(i10);
         return true;
     }
 
@@ -162,7 +162,7 @@ public class SQLiteCursor extends AbstractWindowedCursor {
         }
         synchronized (this) {
             try {
-                if (!this.f42427b.f42470b.isOpen()) {
+                if (!this.f42862b.f42905b.isOpen()) {
                     return false;
                 }
                 CursorWindow cursorWindow = ((AbstractWindowedCursor) this).mWindow;
@@ -170,8 +170,8 @@ public class SQLiteCursor extends AbstractWindowedCursor {
                     cursorWindow.clear();
                 }
                 ((AbstractWindowedCursor) this).mPos = -1;
-                this.f42429d = -1;
-                this.f42428c.getClass();
+                this.f42864d = -1;
+                this.f42863c.getClass();
                 try {
                     return super.requery();
                 } catch (IllegalStateException e5) {
@@ -187,17 +187,17 @@ public class SQLiteCursor extends AbstractWindowedCursor {
     @Override // android.database.AbstractWindowedCursor
     public final void setWindow(CursorWindow cursorWindow) {
         super.setWindow(cursorWindow);
-        this.f42429d = -1;
+        this.f42864d = -1;
     }
 
     public SQLiteCursor(SQLiteCursorDriver sQLiteCursorDriver, String str, SQLiteQuery sQLiteQuery) {
-        this.f42429d = -1;
+        this.f42864d = -1;
         if (sQLiteQuery == null) {
             throw new IllegalArgumentException("query object cannot be null");
         }
-        this.f42428c = sQLiteCursorDriver;
-        this.f42431f = null;
-        this.f42427b = sQLiteQuery;
-        this.f42426a = sQLiteQuery.f42473e;
+        this.f42863c = sQLiteCursorDriver;
+        this.f42866f = null;
+        this.f42862b = sQLiteQuery;
+        this.f42861a = sQLiteQuery.f42908e;
     }
 }

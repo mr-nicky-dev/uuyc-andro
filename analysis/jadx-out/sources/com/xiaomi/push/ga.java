@@ -6,12 +6,12 @@ import java.util.ArrayList;
 import java.util.LinkedList;
 import java.util.NoSuchElementException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ga {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f31408a;
+    private int f30626a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private long f388a;
@@ -28,26 +28,26 @@ public class ga {
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private bk f389a = bk.a();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        static final ga f31409a = new ga();
+        static final ga f30627a = new ga();
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static ga m506a() {
-        return a.f31409a;
+    public static ga m505a() {
+        return a.f30627a;
     }
 
     public boolean b() {
-        m507a();
-        return this.f392a && this.f389a.m288a() > 0;
+        m506a();
+        return this.f392a && this.f389a.m287a() > 0;
     }
 
     public static fz a() {
         fz fzVar;
-        ga gaVar = a.f31409a;
+        ga gaVar = a.f30627a;
         synchronized (gaVar) {
             fzVar = gaVar.f390a;
         }
@@ -61,32 +61,32 @@ public class ga {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m511a() {
+    public boolean m510a() {
         return this.f392a;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m510a(int i10) {
-        if (i10 > 0) {
-            int i11 = i10 * 1000;
-            if (i11 > 604800000) {
-                i11 = 604800000;
+    public void m509a(int i7) {
+        if (i7 > 0) {
+            int i10 = i7 * 1000;
+            if (i10 > 604800000) {
+                i10 = 604800000;
             }
-            if (this.f31408a == i11 && this.f392a) {
+            if (this.f30626a == i10 && this.f392a) {
                 return;
             }
             this.f392a = true;
             this.f388a = System.currentTimeMillis();
-            this.f31408a = i11;
-            StringBuilder sbL = H.b.l(i11, "enable dot duration = ", " start = ");
+            this.f30626a = i10;
+            StringBuilder sbL = H.b.l(i10, "enable dot duration = ", " start = ");
             sbL.append(this.f388a);
             com.xiaomi.channel.commonutils.logger.b.c(sbL.toString());
         }
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private void m507a() {
-        if (!this.f392a || System.currentTimeMillis() - this.f388a <= this.f31408a) {
+    private void m506a() {
+        if (!this.f392a || System.currentTimeMillis() - this.f388a <= this.f30626a) {
             return;
         }
         this.f392a = false;
@@ -94,7 +94,7 @@ public class ga {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public synchronized fu m509a() {
+    public synchronized fu m508a() {
         fu fuVarA;
         if (b()) {
             fuVarA = a(!bf.d(this.f390a.f383a) ? 375 : 750);
@@ -104,32 +104,32 @@ public class ga {
         return fuVarA;
     }
 
-    private fu a(int i10) {
+    private fu a(int i7) {
         ArrayList arrayList = new ArrayList();
         fu fuVar = new fu(this.f391a, arrayList);
         if (!bf.d(this.f390a.f383a)) {
             fuVar.a(i.i(this.f390a.f383a));
         }
-        kf kfVar = new kf(i10);
+        kf kfVar = new kf(i7);
         jx jxVarA = new kd.a().a(kfVar);
         try {
             fuVar.b(jxVarA);
         } catch (jr unused) {
         }
-        LinkedList<bk.a> linkedListM289a = this.f389a.m289a();
-        while (linkedListM289a.size() > 0) {
+        LinkedList<bk.a> linkedListM288a = this.f389a.m288a();
+        while (linkedListM288a.size() > 0) {
             try {
-                ft ftVarA = a(linkedListM289a.getLast());
+                ft ftVarA = a(linkedListM288a.getLast());
                 if (ftVarA != null) {
                     ftVarA.b(jxVarA);
                 }
-                if (kfVar.a_() > i10) {
+                if (kfVar.a_() > i7) {
                     break;
                 }
                 if (ftVarA != null) {
                     arrayList.add(ftVarA);
                 }
-                linkedListM289a.removeLast();
+                linkedListM288a.removeLast();
             } catch (jr | NoSuchElementException unused2) {
             }
         }
@@ -137,10 +137,10 @@ public class ga {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public synchronized ft m508a() {
+    public synchronized ft m507a() {
         ft ftVar;
         ftVar = new ft();
-        ftVar.a(bf.m276a((Context) this.f390a.f383a));
+        ftVar.a(bf.m275a((Context) this.f390a.f383a));
         ftVar.f360a = (byte) 0;
         ftVar.f364b = 1;
         ftVar.d((int) (System.currentTimeMillis() / 1000));
@@ -155,11 +155,11 @@ public class ga {
             }
             return null;
         }
-        ft ftVarM508a = m508a();
-        ftVarM508a.a(fs.CHANNEL_STATS_COUNTER.a());
-        ftVarM508a.c(aVar.f134a);
-        ftVarM508a.c(aVar.f136a);
-        return ftVarM508a;
+        ft ftVarM507a = m507a();
+        ftVarM507a.a(fs.CHANNEL_STATS_COUNTER.a());
+        ftVarM507a.c(aVar.f134a);
+        ftVarM507a.c(aVar.f136a);
+        return ftVarM507a;
     }
 
     public synchronized void a(ft ftVar) {

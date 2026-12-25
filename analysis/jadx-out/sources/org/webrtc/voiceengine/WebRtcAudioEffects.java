@@ -8,7 +8,7 @@ import java.util.List;
 import java.util.UUID;
 import org.webrtc.Logging;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class WebRtcAudioEffects {
     private static final UUID AOSP_ACOUSTIC_ECHO_CANCELER = UUID.fromString("bb392ec0-8d4d-11e0-a896-0002a5d5c51b");
@@ -131,13 +131,13 @@ public class WebRtcAudioEffects {
         return isNoiseSuppressorEffectAvailable();
     }
 
-    public void enable(int i10) {
-        Logging.d(TAG, "enable(audioSession=" + i10 + ")");
+    public void enable(int i7) {
+        Logging.d(TAG, "enable(audioSession=" + i7 + ")");
         boolean z = false;
         assertTrue(this.aec == null);
         assertTrue(this.ns == null);
         if (isAcousticEchoCancelerSupported()) {
-            AcousticEchoCanceler acousticEchoCancelerCreate = AcousticEchoCanceler.create(i10);
+            AcousticEchoCanceler acousticEchoCancelerCreate = AcousticEchoCanceler.create(i7);
             this.aec = acousticEchoCancelerCreate;
             if (acousticEchoCancelerCreate != null) {
                 boolean enabled = acousticEchoCancelerCreate.getEnabled();
@@ -157,7 +157,7 @@ public class WebRtcAudioEffects {
             }
         }
         if (isNoiseSuppressorSupported()) {
-            NoiseSuppressor noiseSuppressorCreate = NoiseSuppressor.create(i10);
+            NoiseSuppressor noiseSuppressorCreate = NoiseSuppressor.create(i7);
             this.ns = noiseSuppressorCreate;
             if (noiseSuppressorCreate == null) {
                 Logging.e(TAG, "Failed to create the NoiseSuppressor instance");

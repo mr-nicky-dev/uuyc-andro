@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/push/PushMsg$Companion;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -24,7 +24,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(LOe/f;)V
+.method public synthetic constructor <init>(LQe/f;)V
     .locals 0
 
     .line 1
@@ -33,11 +33,11 @@
     return-void
 .end method
 
-.method private final synthetic get$cachedSerializer()Lwf/b;
+.method private final synthetic get$cachedSerializer()Lyf/b;
     .locals 1
 
     .line 1
-    invoke-static {}, Lcom/remote/streamer/push/PushMsg;->access$get$cachedSerializer$delegate$cp()Lye/h;
+    invoke-static {}, Lcom/remote/streamer/push/PushMsg;->access$get$cachedSerializer$delegate$cp()LAe/i;
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     move-result-object v0
 
     .line 5
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -53,7 +53,7 @@
     move-result-object v0
 
     .line 9
-    check-cast v0, Lwf/b;
+    check-cast v0, Lyf/b;
 
     .line 10
     .line 11
@@ -62,17 +62,17 @@
 
 
 # virtual methods
-.method public final serializer()Lwf/b;
+.method public final serializer()Lyf/b;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "Lwf/b;"
+            "Lyf/b;"
         }
     .end annotation
 
     .line 1
-    invoke-direct {p0}, Lcom/remote/streamer/push/PushMsg$Companion;->get$cachedSerializer()Lwf/b;
+    invoke-direct {p0}, Lcom/remote/streamer/push/PushMsg$Companion;->get$cachedSerializer()Lyf/b;
 
     .line 2
     .line 3

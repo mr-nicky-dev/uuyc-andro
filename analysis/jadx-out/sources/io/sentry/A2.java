@@ -6,65 +6,65 @@ import java.util.Arrays;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class A2 implements A0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final io.sentry.protocol.t f37723a;
+    public final io.sentry.protocol.t f38015a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final D2 f37724b;
+    public final D2 f38016b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final D2 f37725c;
+    public final D2 f38017c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public transient p295u8.a f37726d;
+    public transient p296u8.a f38018d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final String f37727e;
+    public final String f38019e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public String f37728f;
+    public String f38020f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public E2 f37729g;
+    public E2 f38021g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public ConcurrentHashMap f37730h;
+    public ConcurrentHashMap f38022h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public String f37731i;
+    public String f38023i;
     public Map j;
     public ConcurrentHashMap k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public EnumC2094n0 f37732l;
+    public EnumC2097n0 f38024l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public C2049c f37733m;
+    public C2052c f38025m;
 
     public A2(io.sentry.protocol.t tVar, D2 d9, String str, D2 d10) {
         this(tVar, d9, d10, str, null, null, null, "manual");
     }
 
-    public final void a(p295u8.a aVar) {
-        this.f37726d = aVar;
-        C2049c c2049c = this.f37733m;
-        if (c2049c == null || aVar == null) {
+    public final void a(p296u8.a aVar) {
+        this.f38018d = aVar;
+        C2052c c2052c = this.f38025m;
+        if (c2052c == null || aVar == null) {
             return;
         }
-        Boolean bool = (Boolean) aVar.f46996b;
-        Charset charset = io.sentry.util.j.f39246a;
-        c2049c.b("sentry-sampled", bool == null ? null : bool.toString());
-        Double d9 = (Double) aVar.f46998d;
-        if (d9 != null && c2049c.f38630e) {
-            c2049c.f38629d = d9;
+        Boolean bool = (Boolean) aVar.f47154b;
+        Charset charset = io.sentry.util.j.f39537a;
+        c2052c.b("sentry-sampled", bool == null ? null : bool.toString());
+        Double d9 = (Double) aVar.f47156d;
+        if (d9 != null && c2052c.f38922e) {
+            c2052c.f38921d = d9;
         }
-        Double d10 = (Double) aVar.f46997c;
+        Double d10 = (Double) aVar.f47155c;
         if (d10 != null) {
-            c2049c.f38628c = d10;
+            c2052c.f38920c = d10;
         }
     }
 
@@ -76,72 +76,72 @@ public class A2 implements A0 {
             return false;
         }
         A2 a10 = (A2) obj;
-        return this.f37723a.equals(a10.f37723a) && this.f37724b.equals(a10.f37724b) && p000a.a.l(this.f37725c, a10.f37725c) && this.f37727e.equals(a10.f37727e) && p000a.a.l(this.f37728f, a10.f37728f) && this.f37729g == a10.f37729g;
+        return this.f38015a.equals(a10.f38015a) && this.f38016b.equals(a10.f38016b) && p121i1.c.z(this.f38017c, a10.f38017c) && this.f38019e.equals(a10.f38019e) && p121i1.c.z(this.f38020f, a10.f38020f) && this.f38021g == a10.f38021g;
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f37723a, this.f37724b, this.f37725c, this.f37727e, this.f37728f, this.f37729g});
+        return Arrays.hashCode(new Object[]{this.f38015a, this.f38016b, this.f38017c, this.f38019e, this.f38020f, this.f38021g});
     }
 
     @Override // io.sentry.A0
     public final void serialize(Y0 y6, S s10) throws IOException {
-        A0.w wVar = (A0.w) y6;
-        wVar.b();
-        wVar.f("trace_id");
-        this.f37723a.serialize(wVar, s10);
-        wVar.f("span_id");
-        this.f37724b.serialize(wVar, s10);
-        D2 d9 = this.f37725c;
+        p281t8.a aVar = (p281t8.a) y6;
+        aVar.h();
+        aVar.q("trace_id");
+        this.f38015a.serialize(aVar, s10);
+        aVar.q("span_id");
+        this.f38016b.serialize(aVar, s10);
+        D2 d9 = this.f38017c;
         if (d9 != null) {
-            wVar.f("parent_span_id");
-            d9.serialize(wVar, s10);
+            aVar.q("parent_span_id");
+            d9.serialize(aVar, s10);
         }
-        wVar.f("op");
-        wVar.q(this.f37727e);
-        if (this.f37728f != null) {
-            wVar.f(com.heytap.mcssdk.constant.b.f25281i);
-            wVar.q(this.f37728f);
+        aVar.q("op");
+        aVar.z(this.f38019e);
+        if (this.f38020f != null) {
+            aVar.q(com.heytap.mcssdk.constant.b.f24514i);
+            aVar.z(this.f38020f);
         }
-        if (this.f37729g != null) {
-            wVar.f("status");
-            wVar.m(s10, this.f37729g);
+        if (this.f38021g != null) {
+            aVar.q("status");
+            aVar.w(s10, this.f38021g);
         }
-        if (this.f37731i != null) {
-            wVar.f("origin");
-            wVar.m(s10, this.f37731i);
+        if (this.f38023i != null) {
+            aVar.q("origin");
+            aVar.w(s10, this.f38023i);
         }
-        if (!this.f37730h.isEmpty()) {
-            wVar.f("tags");
-            wVar.m(s10, this.f37730h);
+        if (!this.f38022h.isEmpty()) {
+            aVar.q("tags");
+            aVar.w(s10, this.f38022h);
         }
         if (!this.j.isEmpty()) {
-            wVar.f("data");
-            wVar.m(s10, this.j);
+            aVar.q("data");
+            aVar.w(s10, this.j);
         }
         ConcurrentHashMap concurrentHashMap = this.k;
         if (concurrentHashMap != null) {
             for (String str : concurrentHashMap.keySet()) {
-                p109h8.e.n(this.k, str, wVar, str, s10);
+                p112h8.e.n(this.k, str, aVar, str, s10);
             }
         }
-        wVar.c();
+        aVar.k();
     }
 
-    public A2(io.sentry.protocol.t tVar, D2 d9, D2 d10, String str, String str2, p295u8.a aVar, E2 e5, String str3) {
-        this.f37730h = new ConcurrentHashMap();
-        this.f37731i = "manual";
+    public A2(io.sentry.protocol.t tVar, D2 d9, D2 d10, String str, String str2, p296u8.a aVar, E2 e5, String str3) {
+        this.f38022h = new ConcurrentHashMap();
+        this.f38023i = "manual";
         this.j = new ConcurrentHashMap();
-        this.f37732l = EnumC2094n0.SENTRY;
-        p000a.a.y(tVar, "traceId is required");
-        this.f37723a = tVar;
-        p000a.a.y(d9, "spanId is required");
-        this.f37724b = d9;
-        p000a.a.y(str, "operation is required");
-        this.f37727e = str;
-        this.f37725c = d10;
-        this.f37728f = str2;
-        this.f37729g = e5;
-        this.f37731i = str3;
+        this.f38024l = EnumC2097n0.SENTRY;
+        p121i1.c.R(tVar, "traceId is required");
+        this.f38015a = tVar;
+        p121i1.c.R(d9, "spanId is required");
+        this.f38016b = d9;
+        p121i1.c.R(str, "operation is required");
+        this.f38019e = str;
+        this.f38017c = d10;
+        this.f38020f = str2;
+        this.f38021g = e5;
+        this.f38023i = str3;
         a(aVar);
         io.sentry.util.thread.a threadChecker = A1.e().h().getThreadChecker();
         this.j.put("thread.id", String.valueOf(threadChecker.b()));
@@ -149,29 +149,29 @@ public class A2 implements A0 {
     }
 
     public A2(A2 a10) {
-        this.f37730h = new ConcurrentHashMap();
-        this.f37731i = "manual";
+        this.f38022h = new ConcurrentHashMap();
+        this.f38023i = "manual";
         this.j = new ConcurrentHashMap();
-        this.f37732l = EnumC2094n0.SENTRY;
-        this.f37723a = a10.f37723a;
-        this.f37724b = a10.f37724b;
-        this.f37725c = a10.f37725c;
-        a(a10.f37726d);
-        this.f37727e = a10.f37727e;
-        this.f37728f = a10.f37728f;
-        this.f37729g = a10.f37729g;
-        ConcurrentHashMap concurrentHashMapU = Of.l.U(a10.f37730h);
-        if (concurrentHashMapU != null) {
-            this.f37730h = concurrentHashMapU;
+        this.f38024l = EnumC2097n0.SENTRY;
+        this.f38015a = a10.f38015a;
+        this.f38016b = a10.f38016b;
+        this.f38017c = a10.f38017c;
+        a(a10.f38018d);
+        this.f38019e = a10.f38019e;
+        this.f38020f = a10.f38020f;
+        this.f38021g = a10.f38021g;
+        ConcurrentHashMap concurrentHashMapG = p000a.a.G(a10.f38022h);
+        if (concurrentHashMapG != null) {
+            this.f38022h = concurrentHashMapG;
         }
-        ConcurrentHashMap concurrentHashMapU2 = Of.l.U(a10.k);
-        if (concurrentHashMapU2 != null) {
-            this.k = concurrentHashMapU2;
+        ConcurrentHashMap concurrentHashMapG2 = p000a.a.G(a10.k);
+        if (concurrentHashMapG2 != null) {
+            this.k = concurrentHashMapG2;
         }
-        this.f37733m = a10.f37733m;
-        ConcurrentHashMap concurrentHashMapU3 = Of.l.U(a10.j);
-        if (concurrentHashMapU3 != null) {
-            this.j = concurrentHashMapU3;
+        this.f38025m = a10.f38025m;
+        ConcurrentHashMap concurrentHashMapG3 = p000a.a.G(a10.j);
+        if (concurrentHashMapG3 != null) {
+            this.j = concurrentHashMapG3;
         }
     }
 }

@@ -2,10 +2,10 @@ package com.tencent.mm.opensdk.modelmsg;
 
 import android.graphics.Bitmap;
 import android.os.Bundle;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.tencent.mm.opensdk.utils.Log;
 import com.tencent.mm.opensdk.utils.d;
 import java.io.ByteArrayOutputStream;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes2.dex */
 public final class WXMediaMessage {
@@ -52,7 +52,7 @@ public final class WXMediaMessage {
                     iMediaObject.unserialize(bundle);
                     return wXMediaMessage;
                 } catch (Exception e5) {
-                    c0.y(e5, c0.k("get media object from bundle failed: unknown ident ", strPathOldToNew, ", ex = "), WXMediaMessage.TAG);
+                    e.y(e5, e.j("get media object from bundle failed: unknown ident ", strPathOldToNew, ", ex = "), WXMediaMessage.TAG);
                 }
             }
             return wXMediaMessage;
@@ -215,7 +215,7 @@ public final class WXMediaMessage {
             this.thumbData = byteArrayOutputStream.toByteArray();
             byteArrayOutputStream.close();
         } catch (Exception e5) {
-            c0.y(e5, new StringBuilder("setThumbImage exception:"), TAG);
+            e.y(e5, new StringBuilder("setThumbImage exception:"), TAG);
         }
     }
 

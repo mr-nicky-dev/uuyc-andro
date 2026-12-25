@@ -1,34 +1,34 @@
 package k1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class y implements S0.n {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Q1.d f40045b;
+    public Q1.d f40162b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Bc.h f40046c;
+    public Dc.h f40163c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public boolean f40047d;
+    public boolean f40164d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final U3.i f40048e;
+    public final p171ld.d f40165e;
 
     public y() {
-        U3.i iVar = new U3.i();
-        iVar.f13262d = this;
-        iVar.f13260b = x.f40041a;
-        this.f40048e = iVar;
+        p171ld.d dVar = new p171ld.d();
+        dVar.f40989d = this;
+        dVar.f40987b = x.f40158a;
+        this.f40165e = dVar;
     }
 
-    public final Ne.d d() {
-        Q1.d dVar = this.f40045b;
+    public final Pe.d d() {
+        Q1.d dVar = this.f40162b;
         if (dVar != null) {
             return dVar;
         }
-        Oe.k.k("onTouchEvent");
+        Qe.k.k("onTouchEvent");
         throw null;
     }
 }

@@ -1,6 +1,6 @@
 .class public Landroidx/biometric/BiometricFragment;
 .super Landroidx/fragment/app/Fragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -45,7 +45,7 @@
 
 
 # virtual methods
-.method public final h(I)V
+.method public final g(I)V
     .locals 1
 
     .line 1
@@ -66,7 +66,7 @@
     .line 8
     .line 9
     :cond_0
-    invoke-virtual {p0}, Landroidx/biometric/BiometricFragment;->k()Z
+    invoke-virtual {p0}, Landroidx/biometric/BiometricFragment;->j()Z
 
     .line 10
     .line 11
@@ -132,7 +132,7 @@
 
     .line 40
     .line 41
-    invoke-virtual {p0, v0, p1}, Landroidx/biometric/BiometricFragment;->l(ILjava/lang/CharSequence;)V
+    invoke-virtual {p0, v0, p1}, Landroidx/biometric/BiometricFragment;->k(ILjava/lang/CharSequence;)V
 
     .line 42
     .line 43
@@ -142,7 +142,7 @@
 
     .line 45
     .line 46
-    iget-object v0, p1, Lr/d;->b:Ln8/d;
+    iget-object v0, p1, Lr/d;->b:Lr/e;
 
     .line 47
     .line 48
@@ -150,7 +150,7 @@
 
     .line 49
     .line 50
-    new-instance v0, Ln8/d;
+    new-instance v0, Lr/e;
 
     .line 51
     .line 52
@@ -159,12 +159,12 @@
     .line 53
     .line 54
     .line 55
-    iput-object v0, p1, Lr/d;->b:Ln8/d;
+    iput-object v0, p1, Lr/d;->b:Lr/e;
 
     .line 56
     .line 57
     :cond_3
-    iget-object p1, p1, Lr/d;->b:Ln8/d;
+    iget-object p1, p1, Lr/d;->b:Lr/e;
 
     .line 58
     .line 59
@@ -176,7 +176,7 @@
     return-void
 .end method
 
-.method public final i()V
+.method public final h()V
     .locals 5
 
     .line 1
@@ -250,7 +250,7 @@
 
     .line 36
     .line 37
-    invoke-virtual {v1}, Landroidx/fragment/app/DialogFragment;->k()V
+    invoke-virtual {v1}, Landroidx/fragment/app/DialogFragment;->j()V
 
     .line 38
     .line 39
@@ -482,7 +482,7 @@
     return-void
 .end method
 
-.method public final k()Z
+.method public final j()Z
     .locals 3
 
     .line 1
@@ -556,7 +556,7 @@
     move-result-object v0
 
     .line 36
-    invoke-static {v0}, Lr/h;->a(Landroid/content/pm/PackageManager;)Z
+    invoke-static {v0}, Lr/i;->a(Landroid/content/pm/PackageManager;)Z
 
     .line 37
     .line 38
@@ -582,7 +582,7 @@
     return v0
 .end method
 
-.method public final l(ILjava/lang/CharSequence;)V
+.method public final k(ILjava/lang/CharSequence;)V
     .locals 0
 
     .line 1
@@ -683,7 +683,7 @@
     .line 25
     .line 26
     .line 27
-    invoke-virtual {p0}, Landroidx/biometric/BiometricFragment;->i()V
+    invoke-virtual {p0}, Landroidx/biometric/BiometricFragment;->h()V
 
     .line 28
     .line 29
@@ -709,12 +709,12 @@
 
     .line 39
     .line 40
-    invoke-virtual {p0, p2, p1}, Landroidx/biometric/BiometricFragment;->l(ILjava/lang/CharSequence;)V
+    invoke-virtual {p0, p2, p1}, Landroidx/biometric/BiometricFragment;->k(ILjava/lang/CharSequence;)V
 
     .line 41
     .line 42
     .line 43
-    invoke-virtual {p0}, Landroidx/biometric/BiometricFragment;->i()V
+    invoke-virtual {p0}, Landroidx/biometric/BiometricFragment;->h()V
 
     .line 44
     .line 45
@@ -760,7 +760,7 @@
 
     .line 16
     .line 17
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
     .line 19
@@ -793,16 +793,16 @@
 
     .line 33
     .line 34
-    invoke-static {v1, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 35
     .line 36
     .line 37
-    new-instance v2, Lr8/a;
+    new-instance v2, LU3/i;
 
     .line 38
     .line 39
-    invoke-direct {v2, v0, v1, p1}, Lr8/a;-><init>(Landroidx/lifecycle/d0;Landroidx/lifecycle/a0;LV2/b;)V
+    invoke-direct {v2, v0, v1, p1}, LU3/i;-><init>(Landroidx/lifecycle/d0;Landroidx/lifecycle/a0;LV2/b;)V
 
     .line 40
     .line 41
@@ -811,7 +811,7 @@
 
     .line 43
     .line 44
-    invoke-static {p1}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {p1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 45
     .line 46
@@ -819,7 +819,7 @@
     move-result-object p1
 
     .line 48
-    invoke-virtual {p1}, LOe/e;->b()Ljava/lang/String;
+    invoke-virtual {p1}, LQe/e;->b()Ljava/lang/String;
 
     .line 49
     .line 50
@@ -843,7 +843,7 @@
     move-result-object v0
 
     .line 60
-    invoke-virtual {v2, p1, v0}, Lr8/a;->g(LOe/e;Ljava/lang/String;)Landroidx/lifecycle/Y;
+    invoke-virtual {v2, p1, v0}, LU3/i;->f(LQe/e;Ljava/lang/String;)Landroidx/lifecycle/Y;
 
     .line 61
     .line 62
@@ -1252,7 +1252,7 @@
     const/4 v0, 0x0
 
     .line 30
-    invoke-virtual {p0, v0}, Landroidx/biometric/BiometricFragment;->h(I)V
+    invoke-virtual {p0, v0}, Landroidx/biometric/BiometricFragment;->g(I)V
 
     .line 31
     .line 32

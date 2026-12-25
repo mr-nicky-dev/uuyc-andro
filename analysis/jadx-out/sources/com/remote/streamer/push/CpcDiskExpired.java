@@ -1,16 +1,16 @@
 package com.remote.streamer.push;
 
 import A0.AbstractC0055b;
-import Af.T;
-import Af.e0;
-import Oe.f;
-import Oe.k;
-import p286u.AbstractC2594p;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.T;
+import Cf.e0;
+import Qe.f;
+import Qe.k;
+import p287u.AbstractC2552p;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class CpcDiskExpired extends PushMsg {
@@ -18,7 +18,7 @@ public final class CpcDiskExpired extends PushMsg {
     public static final Companion Companion = new Companion(null);
     private final Data data;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -32,7 +32,7 @@ public final class CpcDiskExpired extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class Data {
         public static final int $stable = 0;
@@ -42,7 +42,7 @@ public final class CpcDiskExpired extends PushMsg {
         private final String msg;
         private final String name;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -56,9 +56,9 @@ public final class CpcDiskExpired extends PushMsg {
             }
         }
 
-        public /* synthetic */ Data(int i10, String str, String str2, long j, String str3, e0 e0Var) {
-            if (15 != (i10 & 15)) {
-                T.g(i10, 15, CpcDiskExpired$Data$$serializer.INSTANCE.getDescriptor());
+        public /* synthetic */ Data(int i7, String str, String str2, long j, String str3, e0 e0Var) {
+            if (15 != (i7 & 15)) {
+                T.g(i7, 15, CpcDiskExpired$Data$$serializer.INSTANCE.getDescriptor());
                 throw null;
             }
             this.diskId = str;
@@ -67,28 +67,28 @@ public final class CpcDiskExpired extends PushMsg {
             this.msg = str3;
         }
 
-        public static /* synthetic */ Data copy$default(Data data, String str, String str2, long j, String str3, int i10, Object obj) {
-            if ((i10 & 1) != 0) {
+        public static /* synthetic */ Data copy$default(Data data, String str, String str2, long j, String str3, int i7, Object obj) {
+            if ((i7 & 1) != 0) {
                 str = data.diskId;
             }
-            if ((i10 & 2) != 0) {
+            if ((i7 & 2) != 0) {
                 str2 = data.name;
             }
-            if ((i10 & 4) != 0) {
+            if ((i7 & 4) != 0) {
                 j = data.expiredAt;
             }
-            if ((i10 & 8) != 0) {
+            if ((i7 & 8) != 0) {
                 str3 = data.msg;
             }
             String str4 = str3;
             return data.copy(str, str2, j, str4);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, p371zf.b bVar, g gVar) {
-            bVar.m(gVar, 0, data.diskId);
-            bVar.m(gVar, 1, data.name);
-            bVar.f(gVar, 2, data.expiredAt);
-            bVar.m(gVar, 3, data.msg);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, Bf.b bVar, g gVar) {
+            bVar.k(gVar, 0, data.diskId);
+            bVar.k(gVar, 1, data.name);
+            bVar.s(gVar, 2, data.expiredAt);
+            bVar.k(gVar, 3, data.msg);
         }
 
         public final String component1() {
@@ -150,7 +150,7 @@ public final class CpcDiskExpired extends PushMsg {
             String str2 = this.name;
             long j = this.expiredAt;
             String str3 = this.msg;
-            StringBuilder sbI = AbstractC2594p.i("Data(diskId=", str, ", name=", str2, ", expiredAt=");
+            StringBuilder sbI = AbstractC2552p.i("Data(diskId=", str, ", name=", str2, ", expiredAt=");
             sbI.append(j);
             sbI.append(", msg=");
             sbI.append(str3);
@@ -182,25 +182,25 @@ public final class CpcDiskExpired extends PushMsg {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ CpcDiskExpired(int i10, Data data, e0 e0Var) {
-        super(i10, e0Var);
-        if (1 != (i10 & 1)) {
-            T.g(i10, 1, CpcDiskExpired$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ CpcDiskExpired(int i7, Data data, e0 e0Var) {
+        super(i7, e0Var);
+        if (1 != (i7 & 1)) {
+            T.g(i7, 1, CpcDiskExpired$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
         this.data = data;
     }
 
-    public static /* synthetic */ CpcDiskExpired copy$default(CpcDiskExpired cpcDiskExpired, Data data, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ CpcDiskExpired copy$default(CpcDiskExpired cpcDiskExpired, Data data, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             data = cpcDiskExpired.data;
         }
         return cpcDiskExpired.copy(data);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(CpcDiskExpired cpcDiskExpired, p371zf.b bVar, g gVar) {
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(CpcDiskExpired cpcDiskExpired, Bf.b bVar, g gVar) {
         PushMsg.write$Self(cpcDiskExpired, bVar, gVar);
-        bVar.D(gVar, 0, CpcDiskExpired$Data$$serializer.INSTANCE, cpcDiskExpired.data);
+        bVar.r(gVar, 0, CpcDiskExpired$Data$$serializer.INSTANCE, cpcDiskExpired.data);
     }
 
     public final Data component1() {

@@ -7,27 +7,27 @@ import java.io.IOException;
 import java.io.RandomAccessFile;
 import java.nio.channels.FileLock;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile c f32188a;
+    private static volatile c f31408a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Context f974a;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private volatile String f32192e;
+    private volatile String f31412e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private volatile String f32193f;
+    private volatile String f31413f;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final Object f975a = new Object();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final Object f32189b = new Object();
+    private final Object f31409b = new Object();
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final String f976a = "mipush_region";
@@ -36,40 +36,40 @@ public class c {
     private final String f977b = "mipush_country_code";
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final String f32190c = "mipush_region.lock";
+    private final String f31410c = "mipush_region.lock";
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final String f32191d = "mipush_country_code.lock";
+    private final String f31411d = "mipush_country_code.lock";
 
     public c(Context context) {
         this.f974a = context;
     }
 
     public static c a(Context context) {
-        if (f32188a == null) {
+        if (f31408a == null) {
             synchronized (c.class) {
                 try {
-                    if (f32188a == null) {
-                        f32188a = new c(context);
+                    if (f31408a == null) {
+                        f31408a = new c(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f32188a;
+        return f31408a;
     }
 
     public String b() {
-        if (TextUtils.isEmpty(this.f32193f)) {
-            this.f32193f = a(this.f974a, "mipush_country_code", "mipush_country_code.lock", this.f32189b);
+        if (TextUtils.isEmpty(this.f31413f)) {
+            this.f31413f = a(this.f974a, "mipush_country_code", "mipush_country_code.lock", this.f31409b);
         }
-        return this.f32193f;
+        return this.f31413f;
     }
 
     public void b(String str, boolean z) {
-        if (!TextUtils.equals(str, this.f32193f)) {
-            this.f32193f = str;
+        if (!TextUtils.equals(str, this.f31413f)) {
+            this.f31413f = str;
         }
         if (z) {
             a(this.f974a, str, "mipush_country_code", "mipush_region.lock", this.f975a);
@@ -77,15 +77,15 @@ public class c {
     }
 
     public String a() {
-        if (TextUtils.isEmpty(this.f32192e)) {
-            this.f32192e = a(this.f974a, "mipush_region", "mipush_region.lock", this.f975a);
+        if (TextUtils.isEmpty(this.f31412e)) {
+            this.f31412e = a(this.f974a, "mipush_region", "mipush_region.lock", this.f975a);
         }
-        return this.f32192e;
+        return this.f31412e;
     }
 
     public void a(String str, boolean z) {
-        if (!TextUtils.equals(str, this.f32192e)) {
-            this.f32192e = str;
+        if (!TextUtils.equals(str, this.f31412e)) {
+            this.f31412e = str;
         }
         if (z) {
             a(this.f974a, str, "mipush_region", "mipush_region.lock", this.f975a);
@@ -98,7 +98,7 @@ public class c {
             FileLock fileLockLock = null;
             try {
                 File file = new File(context.getFilesDir(), str3);
-                com.xiaomi.push.x.m879a(file);
+                com.xiaomi.push.x.m878a(file);
                 randomAccessFile = new RandomAccessFile(file, "rw");
                 try {
                     try {
@@ -152,13 +152,13 @@ public class c {
         File file = new File(context.getFilesDir(), str);
         FileLock fileLock = null;
         if (!file.exists()) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("No ready file to get data from " + str);
+            com.xiaomi.channel.commonutils.logger.b.m164a("No ready file to get data from " + str);
             return null;
         }
         synchronized (obj) {
             try {
                 File file2 = new File(context.getFilesDir(), str2);
-                com.xiaomi.push.x.m879a(file2);
+                com.xiaomi.push.x.m878a(file2);
                 randomAccessFile = new RandomAccessFile(file2, "rw");
                 try {
                     fileLockLock = randomAccessFile.getChannel().lock();

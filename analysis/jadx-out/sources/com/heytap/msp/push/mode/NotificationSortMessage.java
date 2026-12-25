@@ -11,9 +11,9 @@ public class NotificationSortMessage implements Comparable<NotificationSortMessa
     private long postTime;
     private String statisticData;
 
-    public NotificationSortMessage(String str, int i10, int i11, boolean z, long j, int i12, String str2) {
-        this(str, i10, i11, z, j, str2);
-        this.notifyId = i12;
+    public NotificationSortMessage(String str, int i7, int i10, boolean z, long j, int i11, String str2) {
+        this(str, i7, i10, z, j, str2);
+        this.notifyId = i11;
     }
 
     @Override // java.lang.Comparable
@@ -60,10 +60,10 @@ public class NotificationSortMessage implements Comparable<NotificationSortMessa
         this.group = str;
     }
 
-    public NotificationSortMessage(String str, int i10, int i11, boolean z, long j, String str2) {
+    public NotificationSortMessage(String str, int i7, int i10, boolean z, long j, String str2) {
         this.messageId = str;
-        this.importantLevel = i10;
-        this.autoDelete = i11;
+        this.importantLevel = i7;
+        this.autoDelete = i10;
         this.isMcs = z;
         this.postTime = j;
         this.statisticData = str2;

@@ -1,6 +1,7 @@
 package com.huawei.hms.support.api;
 
 import A0.AbstractC0055b;
+import Z.AbstractC0945a;
 import android.os.Handler;
 import android.os.Looper;
 import android.os.Message;
@@ -31,86 +32,85 @@ import java.util.HashMap;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicBoolean;
-import p032c0.c0;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class PendingResultImpl<R extends Result, T extends IMessageEntity> extends InnerPendingResult<R> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private CountDownLatch f26312a;
+    private CountDownLatch f25544a;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private WeakReference<ApiClient> f26314c;
+    private WeakReference<ApiClient> f25546c;
     protected DatagramTransport transport = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private R f26313b = null;
+    private R f25545b = null;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private String f26315d = null;
+    private String f25547d = null;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private String f26316e = null;
+    private String f25548e = null;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private boolean f26317f = true;
+    private boolean f25549f = true;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements DatagramTransport.a {
         public a() {
         }
 
         @Override // com.huawei.hms.support.api.transport.DatagramTransport.a
-        public void a(int i10, IMessageEntity iMessageEntity) {
-            PendingResultImpl.this.a(i10, iMessageEntity);
-            PendingResultImpl.this.f26312a.countDown();
+        public void a(int i7, IMessageEntity iMessageEntity) {
+            PendingResultImpl.this.a(i7, iMessageEntity);
+            PendingResultImpl.this.f25544a.countDown();
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class b implements DatagramTransport.a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ AtomicBoolean f26319a;
+        final /* synthetic */ AtomicBoolean f25551a;
 
         public b(AtomicBoolean atomicBoolean) {
-            this.f26319a = atomicBoolean;
+            this.f25551a = atomicBoolean;
         }
 
         @Override // com.huawei.hms.support.api.transport.DatagramTransport.a
-        public void a(int i10, IMessageEntity iMessageEntity) {
-            if (!this.f26319a.get()) {
-                PendingResultImpl.this.a(i10, iMessageEntity);
+        public void a(int i7, IMessageEntity iMessageEntity) {
+            if (!this.f25551a.get()) {
+                PendingResultImpl.this.a(i7, iMessageEntity);
             }
-            PendingResultImpl.this.f26312a.countDown();
+            PendingResultImpl.this.f25544a.countDown();
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class c implements DatagramTransport.a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ d f26321a;
+        final /* synthetic */ d f25553a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final /* synthetic */ ResultCallback f26322b;
+        final /* synthetic */ ResultCallback f25554b;
 
         public c(d dVar, ResultCallback resultCallback) {
-            this.f26321a = dVar;
-            this.f26322b = resultCallback;
+            this.f25553a = dVar;
+            this.f25554b = resultCallback;
         }
 
         /* JADX WARN: Multi-variable type inference failed */
         @Override // com.huawei.hms.support.api.transport.DatagramTransport.a
-        public void a(int i10, IMessageEntity iMessageEntity) {
-            PendingResultImpl.this.a(i10, iMessageEntity);
-            this.f26321a.a(this.f26322b, PendingResultImpl.this.f26313b);
+        public void a(int i7, IMessageEntity iMessageEntity) {
+            PendingResultImpl.this.a(i7, iMessageEntity);
+            this.f25553a.a(this.f25554b, PendingResultImpl.this.f25545b);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class d<R extends Result> extends Handler {
         public d(Looper looper) {
             super(looper);
@@ -140,19 +140,19 @@ public abstract class PendingResultImpl<R extends Result, T extends IMessageEnti
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void a(int i10, IMessageEntity iMessageEntity) {
+    public void a(int i7, IMessageEntity iMessageEntity) {
         Status status;
-        c0.n(i10, "setResult:", "PendingResultImpl");
+        AbstractC0945a.s(i7, "setResult:", "PendingResultImpl");
         Status commonStatus = iMessageEntity instanceof AbstractMessageEntity ? ((AbstractMessageEntity) iMessageEntity).getCommonStatus() : null;
-        if (i10 == 0) {
-            this.f26313b = (R) onComplete(iMessageEntity);
+        if (i7 == 0) {
+            this.f25545b = (R) onComplete(iMessageEntity);
         } else {
-            this.f26313b = (R) onError(i10);
+            this.f25545b = (R) onError(i7);
         }
-        if (this.f26317f) {
-            a(i10, 2);
+        if (this.f25549f) {
+            a(i7, 2);
         }
-        R r4 = this.f26313b;
+        R r4 = this.f25545b;
         if (r4 == null || (status = r4.getStatus()) == null || commonStatus == null) {
             return;
         }
@@ -164,8 +164,8 @@ public abstract class PendingResultImpl<R extends Result, T extends IMessageEnti
             if (!TextUtils.isEmpty(statusMessage) || TextUtils.isEmpty(statusMessage2)) {
                 return;
             }
-            HMSLog.i("PendingResultImpl", AbstractC2594p.f("rstStatus msg (", statusMessage, ") is not equal commonStatus msg (", statusMessage2, ")"));
-            this.f26313b.setStatus(new Status(statusCode, statusMessage2, status.getResolution()));
+            HMSLog.i("PendingResultImpl", AbstractC2552p.f("rstStatus msg (", statusMessage, ") is not equal commonStatus msg (", statusMessage2, ")"));
+            this.f25545b.setStatus(new Status(statusCode, statusMessage2, status.getResolution()));
             return;
         }
         HMSLog.e("PendingResultImpl", AbstractC0055b.j(statusCode, statusCode2, "rstStatus code (", ") is not equal commonStatus code (", ")"));
@@ -185,29 +185,29 @@ public abstract class PendingResultImpl<R extends Result, T extends IMessageEnti
     @Override // com.huawei.hms.support.api.client.InnerPendingResult
     public final R awaitOnAnyThread() {
         HMSLog.i("PendingResultImpl", "awaitOnAnyThread");
-        WeakReference<ApiClient> weakReference = this.f26314c;
+        WeakReference<ApiClient> weakReference = this.f25546c;
         if (weakReference == null) {
             HMSLog.e("PendingResultImpl", "api is null");
             a(CommonCode.ErrorCode.CLIENT_API_INVALID, (IMessageEntity) null);
-            return this.f26313b;
+            return this.f25545b;
         }
         ApiClient apiClient = weakReference.get();
         if (!checkApiClient(apiClient)) {
             HMSLog.e("PendingResultImpl", "client invalid");
             a(CommonCode.ErrorCode.CLIENT_API_INVALID, (IMessageEntity) null);
-            return this.f26313b;
+            return this.f25545b;
         }
-        if (this.f26317f) {
+        if (this.f25549f) {
             a(0, 1);
         }
         this.transport.send(apiClient, new a());
         try {
-            this.f26312a.await();
+            this.f25544a.await();
         } catch (InterruptedException unused) {
             HMSLog.e("PendingResultImpl", "await in anythread InterruptedException");
             a(CommonCode.ErrorCode.INTERNAL_ERROR, (IMessageEntity) null);
         }
-        return this.f26313b;
+        return this.f25545b;
     }
 
     public boolean checkApiClient(ApiClient apiClient) {
@@ -231,26 +231,26 @@ public abstract class PendingResultImpl<R extends Result, T extends IMessageEnti
 
     public abstract R onComplete(T t10);
 
-    public R onError(int i10) {
+    public R onError(int i7) {
         Type genericSuperclass = getClass().getGenericSuperclass();
         Type type = genericSuperclass != null ? ((ParameterizedType) genericSuperclass).getActualTypeArguments()[0] : null;
         Class<?> type2 = type != null ? GenericTypeReflector.getType(type) : null;
         if (type2 != null) {
             try {
                 R r4 = (R) type2.newInstance();
-                this.f26313b = r4;
-                r4.setStatus(new Status(i10));
+                this.f25545b = r4;
+                r4.setStatus(new Status(i7));
             } catch (Exception e5) {
-                c0.q(e5, new StringBuilder("on Error:"), "PendingResultImpl");
+                AbstractC0945a.u(e5, new StringBuilder("on Error:"), "PendingResultImpl");
                 return null;
             }
         }
-        return this.f26313b;
+        return this.f25545b;
     }
 
     @Override // com.huawei.hms.support.api.client.PendingResult
     public void setResultCallback(ResultCallback<R> resultCallback) {
-        this.f26317f = !(resultCallback instanceof BaseAdapter.BaseRequestResultCallback);
+        this.f25549f = !(resultCallback instanceof BaseAdapter.BaseRequestResultCallback);
         setResultCallback(Looper.getMainLooper(), resultCallback);
     }
 
@@ -261,7 +261,7 @@ public abstract class PendingResultImpl<R extends Result, T extends IMessageEnti
             looper = Looper.myLooper();
         }
         d dVar = new d(looper);
-        WeakReference<ApiClient> weakReference = this.f26314c;
+        WeakReference<ApiClient> weakReference = this.f25546c;
         if (weakReference == null) {
             HMSLog.e("PendingResultImpl", "api is null");
             a(CommonCode.ErrorCode.CLIENT_API_INVALID, (IMessageEntity) null);
@@ -271,9 +271,9 @@ public abstract class PendingResultImpl<R extends Result, T extends IMessageEnti
         if (!checkApiClient(apiClient)) {
             HMSLog.e("PendingResultImpl", "client is invalid");
             a(CommonCode.ErrorCode.CLIENT_API_INVALID, (IMessageEntity) null);
-            dVar.a(resultCallback, this.f26313b);
+            dVar.a(resultCallback, this.f25545b);
         } else {
-            if (this.f26317f) {
+            if (this.f25549f) {
                 a(0, 1);
             }
             this.transport.post(apiClient, new c(dVar, resultCallback));
@@ -296,8 +296,8 @@ public abstract class PendingResultImpl<R extends Result, T extends IMessageEnti
         a(apiClient, str, iMessageEntity, cls, 0);
     }
 
-    public PendingResultImpl(ApiClient apiClient, String str, IMessageEntity iMessageEntity, int i10) {
-        a(apiClient, str, iMessageEntity, getResponseType(), i10);
+    public PendingResultImpl(ApiClient apiClient, String str, IMessageEntity iMessageEntity, int i7) {
+        a(apiClient, str, iMessageEntity, getResponseType(), i7);
     }
 
     @Override // com.huawei.hms.support.api.client.PendingResult
@@ -311,25 +311,25 @@ public abstract class PendingResultImpl<R extends Result, T extends IMessageEnti
         StringBuilder sbN = H.b.n(j, "awaitOnAnyThread timeout:", " unit:");
         sbN.append(timeUnit.toString());
         HMSLog.i("PendingResultImpl", sbN.toString());
-        WeakReference<ApiClient> weakReference = this.f26314c;
+        WeakReference<ApiClient> weakReference = this.f25546c;
         if (weakReference == null) {
             HMSLog.e("PendingResultImpl", "api is null");
             a(CommonCode.ErrorCode.CLIENT_API_INVALID, (IMessageEntity) null);
-            return this.f26313b;
+            return this.f25545b;
         }
         ApiClient apiClient = weakReference.get();
         if (!checkApiClient(apiClient)) {
             HMSLog.e("PendingResultImpl", "client invalid");
             a(CommonCode.ErrorCode.CLIENT_API_INVALID, (IMessageEntity) null);
-            return this.f26313b;
+            return this.f25545b;
         }
         AtomicBoolean atomicBoolean = new AtomicBoolean();
-        if (this.f26317f) {
+        if (this.f25549f) {
             a(0, 1);
         }
         this.transport.post(apiClient, new b(atomicBoolean));
         try {
-            if (!this.f26312a.await(j, timeUnit)) {
+            if (!this.f25544a.await(j, timeUnit)) {
                 atomicBoolean.set(true);
                 a(CommonCode.ErrorCode.EXECUTE_TIMEOUT, (IMessageEntity) null);
             }
@@ -337,7 +337,7 @@ public abstract class PendingResultImpl<R extends Result, T extends IMessageEnti
             HMSLog.e("PendingResultImpl", "awaitOnAnyThread InterruptedException");
             a(CommonCode.ErrorCode.INTERNAL_ERROR, (IMessageEntity) null);
         }
-        return this.f26313b;
+        return this.f25545b;
     }
 
     @Override // com.huawei.hms.support.api.client.PendingResult
@@ -345,39 +345,39 @@ public abstract class PendingResultImpl<R extends Result, T extends IMessageEnti
     public void cancel() {
     }
 
-    private void a(ApiClient apiClient, String str, IMessageEntity iMessageEntity, Class<T> cls, int i10) {
+    private void a(ApiClient apiClient, String str, IMessageEntity iMessageEntity, Class<T> cls, int i7) {
         HMSLog.i("PendingResultImpl", "init uri:" + str);
-        this.f26315d = str;
+        this.f25547d = str;
         if (apiClient == null) {
             HMSLog.e("PendingResultImpl", "client is null");
             return;
         }
-        this.f26314c = new WeakReference<>(apiClient);
-        this.f26312a = new CountDownLatch(1);
+        this.f25546c = new WeakReference<>(apiClient);
+        this.f25544a = new CountDownLatch(1);
         try {
-            this.transport = (DatagramTransport) Class.forName(apiClient.getTransportName()).getConstructor(String.class, IMessageEntity.class, Class.class, Integer.TYPE).newInstance(str, iMessageEntity, cls, Integer.valueOf(i10));
+            this.transport = (DatagramTransport) Class.forName(apiClient.getTransportName()).getConstructor(String.class, IMessageEntity.class, Class.class, Integer.TYPE).newInstance(str, iMessageEntity, cls, Integer.valueOf(i7));
         } catch (ClassNotFoundException | IllegalAccessException | IllegalArgumentException | InstantiationException | NoSuchMethodException | InvocationTargetException e5) {
             HMSLog.e("PendingResultImpl", "gen transport error:" + e5.getMessage());
             throw new IllegalStateException("Instancing transport exception, " + e5.getMessage(), e5);
         }
     }
 
-    private void a(int i10, int i11) {
+    private void a(int i7, int i10) {
         SubAppInfo subAppInfo;
         HMSLog.i("PendingResultImpl", "biReportEvent ====== ");
-        ApiClient apiClient = this.f26314c.get();
-        if (apiClient != null && this.f26315d != null && !HiAnalyticsUtil.getInstance().hasError(apiClient.getContext())) {
+        ApiClient apiClient = this.f25546c.get();
+        if (apiClient != null && this.f25547d != null && !HiAnalyticsUtil.getInstance().hasError(apiClient.getContext())) {
             HashMap map = new HashMap();
             map.put("package", apiClient.getPackageName());
             map.put(HiAnalyticsConstant.HaKey.BI_KEY_BASE_VERSION, "6.11.0.302");
-            if (i11 == 1) {
+            if (i10 == 1) {
                 map.put(HiAnalyticsConstant.HaKey.BI_KEY_DIRECTION, HiAnalyticsConstant.Direction.REQUEST);
             } else {
                 map.put(HiAnalyticsConstant.HaKey.BI_KEY_DIRECTION, HiAnalyticsConstant.Direction.RESPONSE);
-                map.put("result", String.valueOf(i10));
-                R r4 = this.f26313b;
+                map.put("result", String.valueOf(i7));
+                R r4 = this.f25545b;
                 if (r4 != null && r4.getStatus() != null) {
-                    map.put(HiAnalyticsConstant.HaKey.BI_KEY_RESULT, String.valueOf(this.f26313b.getStatus().getStatusCode()));
+                    map.put(HiAnalyticsConstant.HaKey.BI_KEY_RESULT, String.valueOf(this.f25545b.getStatus().getStatusCode()));
                 }
             }
             map.put("version", "0");
@@ -386,15 +386,15 @@ public abstract class PendingResultImpl<R extends Result, T extends IMessageEnti
                 appId = subAppInfo.getSubAppID();
             }
             map.put(HiAnalyticsConstant.HaKey.BI_KEY_APPID, appId);
-            if (TextUtils.isEmpty(this.f26316e)) {
-                String id2 = TransactionIdCreater.getId(appId, this.f26315d);
-                this.f26316e = id2;
-                map.put(HiAnalyticsConstant.HaKey.BI_KEY_TRANSID, id2);
+            if (TextUtils.isEmpty(this.f25548e)) {
+                String id = TransactionIdCreater.getId(appId, this.f25547d);
+                this.f25548e = id;
+                map.put(HiAnalyticsConstant.HaKey.BI_KEY_TRANSID, id);
             } else {
-                map.put(HiAnalyticsConstant.HaKey.BI_KEY_TRANSID, this.f26316e);
-                this.f26316e = null;
+                map.put(HiAnalyticsConstant.HaKey.BI_KEY_TRANSID, this.f25548e);
+                this.f25548e = null;
             }
-            String[] strArrSplit = this.f26315d.split("\\.");
+            String[] strArrSplit = this.f25547d.split("\\.");
             if (strArrSplit.length >= 2) {
                 map.put("service", strArrSplit[0]);
                 map.put("apiName", strArrSplit[1]);

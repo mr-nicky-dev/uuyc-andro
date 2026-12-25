@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/replay/p;
 .super Ljava/util/concurrent/CopyOnWriteArrayList;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -117,7 +117,7 @@
     const/4 v0, 0x0
 
     .line 39
-    invoke-static {v1, v0}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, v0}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 40
     .line 41
@@ -144,7 +144,7 @@
     move-exception v0
 
     .line 49
-    invoke-static {v1, p1}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v1, p1}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 50
     .line 51

@@ -2,33 +2,33 @@ package com.hihonor.push.sdk;
 
 import java.lang.ref.WeakReference;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class e implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ v f25419a;
+    public final /* synthetic */ v f24652a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ l f25420b;
+    public final /* synthetic */ l f24653b;
 
     public e(l lVar, v vVar) {
-        this.f25420b = lVar;
-        this.f25419a = vVar;
+        this.f24653b = lVar;
+        this.f24652a = vVar;
     }
 
     @Override // java.lang.Runnable
     public void run() {
-        if (this.f25420b.f25455b) {
+        if (this.f24653b.f24688b) {
             return;
         }
-        this.f25420b.f25455b = true;
-        this.f25420b.getClass();
-        this.f25420b.f25454a = new WeakReference<>(this.f25419a.f25495a);
-        this.f25420b.f25456c = this.f25419a.f25496b;
-        this.f25420b.f25457d = new s(this.f25419a.f25495a);
-        if (this.f25420b.f25456c) {
-            l lVar = this.f25420b;
+        this.f24653b.f24688b = true;
+        this.f24653b.getClass();
+        this.f24653b.f24687a = new WeakReference<>(this.f24652a.f24728a);
+        this.f24653b.f24689c = this.f24652a.f24729b;
+        this.f24653b.f24690d = new s(this.f24652a.f24728a);
+        if (this.f24653b.f24689c) {
+            l lVar = this.f24653b;
             lVar.a(new f(lVar, null, true), (HonorPushCallback<?>) null);
         }
     }

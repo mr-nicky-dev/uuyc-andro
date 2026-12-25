@@ -23,7 +23,7 @@ import java.util.Locale;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class H5TrackAssemble extends BaseEventAssemble {
     private static final String TAG = "SA.H5TrackAssemble";
@@ -154,7 +154,7 @@ class H5TrackAssemble extends BaseEventAssemble {
                 jSONObjectOptJSONObject = new JSONObject();
             }
             trackEvent.setProperties(jSONObjectOptJSONObject);
-            EventType eventTypeValueOf = EventType.valueOf(trackEvent.getExtras().getString(b.f25274b).toUpperCase(Locale.getDefault()));
+            EventType eventTypeValueOf = EventType.valueOf(trackEvent.getExtras().getString(b.f24507b).toUpperCase(Locale.getDefault()));
             SensorsDataAPI sensorsDataAPISharedInstance = SensorsDataAPI.sharedInstance();
             SAContextManager sAContextManager = sensorsDataAPISharedInstance.getSAContextManager();
             appendDefaultProperty(trackEvent);

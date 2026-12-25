@@ -19,7 +19,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SADataHelper {
     private static final Pattern KEY_PATTERN = Pattern.compile("^((?!^distinct_id$|^original_id$|^time$|^properties$|^id$|^first_id$|^second_id$|^users$|^events$|^event$|^user_id$|^date$|^datetime$|^user_tag.*|^user_group.*)[a-zA-Z_$][a-zA-Z\\d_$]*)$", 2);
@@ -111,14 +111,14 @@ public class SADataHelper {
                         SALog.i(TAG, "Property value is empty or null");
                         itKeys.remove();
                     } else {
-                        int i10 = 0;
+                        int i7 = 0;
                         if (obj instanceof List) {
                             List list = (List) obj;
                             int size = list.size();
                             JSONArray jSONArray = new JSONArray();
-                            while (i10 < size) {
-                                jSONArray.put(formatString(list.get(i10)));
-                                i10++;
+                            while (i7 < size) {
+                                jSONArray.put(formatString(list.get(i7)));
+                                i7++;
                             }
                             jSONObject.put(next, jSONArray);
                         } else if (!(obj instanceof CharSequence) && !(obj instanceof Number) && !(obj instanceof JSONArray) && !(obj instanceof Boolean) && !(obj instanceof Date)) {
@@ -126,9 +126,9 @@ public class SADataHelper {
                             itKeys.remove();
                         } else if (obj instanceof JSONArray) {
                             JSONArray jSONArray2 = (JSONArray) obj;
-                            while (i10 < jSONArray2.length()) {
-                                jSONArray2.put(i10, formatString(jSONArray2.opt(i10)));
-                                i10++;
+                            while (i7 < jSONArray2.length()) {
+                                jSONArray2.put(i7, formatString(jSONArray2.opt(i7)));
+                                i7++;
                             }
                         } else if ("app_crashed_reason".equals(next) && (obj instanceof String) && ((String) obj).length() > 16382) {
                             SALog.d(TAG, "The property value is too long. [key='" + next + "', value='" + obj + "']");
@@ -245,12 +245,12 @@ public class SADataHelper {
         ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
         byte[] bArr = new byte[8192];
         while (true) {
-            int i10 = inputStream.read(bArr, 0, 8192);
-            if (i10 == -1) {
+            int i7 = inputStream.read(bArr, 0, 8192);
+            if (i7 == -1) {
                 byteArrayOutputStream.flush();
                 return byteArrayOutputStream.toByteArray();
             }
-            byteArrayOutputStream.write(bArr, 0, i10);
+            byteArrayOutputStream.write(bArr, 0, i7);
         }
     }
 }

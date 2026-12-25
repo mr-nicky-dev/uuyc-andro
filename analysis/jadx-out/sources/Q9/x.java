@@ -1,38 +1,51 @@
 package Q9;
 
-import com.netease.uuremote.R;
+import com.remote.widget.view.TextTabLayout;
+import java.util.List;
+import p158kf.InterfaceC2155h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class x {
+public final class x implements InterfaceC2155h {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f11793a;
+    public final /* synthetic */ int f11890a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f11794b;
+    public final /* synthetic */ y f11891b;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f11795c;
+    public /* synthetic */ x(y yVar, int i7) {
+        this.f11890a = i7;
+        this.f11891b = yVar;
+    }
 
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final int f11796d;
-
-    /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final int f11797e;
-
-    /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final Integer f11798f;
-
-    public x(int i10, int i11, int i12, Integer num) {
-        int iO = p179m5.e.O(R.color.white_alpha_70);
-        int iO2 = p179m5.e.O(R.color.grey3);
-        num = (i12 & 64) != 0 ? null : num;
-        this.f11793a = i10;
-        this.f11794b = i11;
-        this.f11795c = true;
-        this.f11796d = iO;
-        this.f11797e = iO2;
-        this.f11798f = num;
+    @Override // p158kf.InterfaceC2155h
+    public final Object b(Object obj, Ee.e eVar) {
+        switch (this.f11890a) {
+            case 0:
+                int i7 = 0;
+                for (Object obj2 : (List) obj) {
+                    int i10 = i7 + 1;
+                    if (i7 < 0) {
+                        p143je.c.Z();
+                        throw null;
+                    }
+                    ((TextTabLayout) this.f11891b.f11892a.f10488e).d(i7, (Integer) obj2);
+                    i7 = i10;
+                }
+                return Ae.C.f1672a;
+            default:
+                int i11 = 0;
+                for (Object obj3 : (List) obj) {
+                    int i12 = i11 + 1;
+                    if (i11 < 0) {
+                        p143je.c.Z();
+                        throw null;
+                    }
+                    ((TextTabLayout) this.f11891b.f11892a.f10490g).d(i11, (Integer) obj3);
+                    i11 = i12;
+                }
+                return Ae.C.f1672a;
+        }
     }
 }

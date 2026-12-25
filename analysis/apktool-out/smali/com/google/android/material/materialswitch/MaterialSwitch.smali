@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/materialswitch/MaterialSwitch;
 .super Landroidx/appcompat/widget/SwitchCompat;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -170,7 +170,7 @@
     invoke-direct {p2, v0, p3}, Lq5/d;-><init>(Landroid/content/Context;Landroid/content/res/TypedArray;)V
 
     .line 17
-    invoke-virtual {p2, v6}, Lq5/d;->m(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {p2, v6}, Lq5/d;->l(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object v0
 
@@ -189,7 +189,7 @@
     const/4 v0, 0x2
 
     .line 20
-    invoke-virtual {p2, v0}, Lq5/d;->l(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {p2, v0}, Lq5/d;->k(I)Landroid/content/res/ColorStateList;
 
     move-result-object v0
 
@@ -215,7 +215,7 @@
     const/4 v0, 0x4
 
     .line 24
-    invoke-virtual {p2, v0}, Lq5/d;->m(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {p2, v0}, Lq5/d;->l(I)Landroid/graphics/drawable/Drawable;
 
     move-result-object v0
 
@@ -224,7 +224,7 @@
     const/4 v0, 0x5
 
     .line 25
-    invoke-virtual {p2, v0}, Lq5/d;->l(I)Landroid/content/res/ColorStateList;
+    invoke-virtual {p2, v0}, Lq5/d;->k(I)Landroid/content/res/ColorStateList;
 
     move-result-object v0
 
@@ -245,7 +245,7 @@
     iput-object p1, p0, Lcom/google/android/material/materialswitch/MaterialSwitch;->trackDecorationTintMode:Landroid/graphics/PorterDuff$Mode;
 
     .line 28
-    invoke-virtual {p2}, Lq5/d;->u()V
+    invoke-virtual {p2}, Lq5/d;->s()V
 
     .line 29
     invoke-virtual {p0, v6}, Landroidx/appcompat/widget/SwitchCompat;->setEnforceSwitchWidth(Z)V
@@ -279,7 +279,7 @@
     move-result-object v2
 
     .line 9
-    invoke-static {v0, v1, v2}, LO4/c;->X(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, v1, v2}, LO4/c;->v(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;)Landroid/graphics/drawable/Drawable;
 
     .line 10
     .line 11
@@ -303,7 +303,7 @@
 
     .line 20
     .line 21
-    invoke-static {v0, v1, v2}, LO4/c;->X(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, v1, v2}, LO4/c;->v(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;)Landroid/graphics/drawable/Drawable;
 
     .line 22
     .line 23
@@ -332,7 +332,7 @@
 
     .line 35
     .line 36
-    invoke-static {v0, v1, v2, v2}, LO4/c;->W(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;II)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, v1, v2, v2}, LO4/c;->u(Landroid/graphics/drawable/Drawable;Landroid/graphics/drawable/Drawable;II)Landroid/graphics/drawable/Drawable;
 
     .line 37
     .line 38
@@ -373,7 +373,7 @@
     move-result-object v2
 
     .line 9
-    invoke-static {v0, v1, v2}, LO4/c;->X(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, v1, v2}, LO4/c;->v(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;)Landroid/graphics/drawable/Drawable;
 
     .line 10
     .line 11
@@ -397,7 +397,7 @@
 
     .line 20
     .line 21
-    invoke-static {v0, v1, v2}, LO4/c;->X(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, v1, v2}, LO4/c;->v(Landroid/graphics/drawable/Drawable;Landroid/content/res/ColorStateList;Landroid/graphics/PorterDuff$Mode;)Landroid/graphics/drawable/Drawable;
 
     .line 22
     .line 23
@@ -939,7 +939,7 @@
 
     .line 40
     .line 41
-    invoke-static {p1}, LO4/c;->a0([I)[I
+    invoke-static {p1}, LO4/c;->z([I)[I
 
     .line 42
     .line 43
@@ -998,7 +998,7 @@
     move-result-object v0
 
     .line 5
-    invoke-static {v0, p1}, Lb5/b;->w(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p1}, Lm5/a;->o(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 6
     .line 7
@@ -1132,7 +1132,7 @@
     move-result-object v0
 
     .line 5
-    invoke-static {v0, p1}, Lb5/b;->w(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0, p1}, Lm5/a;->o(Landroid/content/Context;I)Landroid/graphics/drawable/Drawable;
 
     .line 6
     .line 7

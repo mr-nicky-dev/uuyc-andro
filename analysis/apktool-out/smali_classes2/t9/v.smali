@@ -1,671 +1,859 @@
 .class public final synthetic Lt9/v;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements LPe/h;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Lf9/M;
 
-.field public final synthetic b:Lcom/remote/app/ui/activity/ScreenActivity;
+.field public final synthetic b:Lf9/J;
+
+.field public final synthetic c:Ljava/lang/String;
+
+.field public final synthetic d:Z
+
+.field public final synthetic e:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/remote/app/ui/activity/ScreenActivity;I)V
+.method public synthetic constructor <init>(Lf9/M;Lf9/J;Ljava/lang/String;ZZ)V
     .locals 0
 
     .line 1
-    iput p2, p0, Lt9/v;->a:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lt9/v;->b:Lcom/remote/app/ui/activity/ScreenActivity;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lt9/v;->a:Lf9/M;
 
+    .line 5
     .line 6
+    iput-object p2, p0, Lt9/v;->b:Lf9/J;
+
     .line 7
     .line 8
+    iput-object p3, p0, Lt9/v;->c:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    iput-boolean p4, p0, Lt9/v;->d:Z
+
+    .line 11
+    .line 12
+    iput-boolean p5, p0, Lt9/v;->e:Z
+
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 6
+.method public final h(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 25
 
     .line 1
-    iget v0, p0, Lt9/v;->a:I
+    move-object/from16 v0, p0
 
     .line 2
     .line 3
-    const-string v1, ""
+    move-object/from16 v1, p1
 
     .line 4
     .line 5
-    const-string v2, "device_id"
+    check-cast v1, Li0/s;
 
     .line 6
     .line 7
-    sget-object v3, Lye/A;->a:Lye/A;
+    move-object/from16 v2, p2
 
     .line 8
     .line 9
-    iget-object v4, p0, Lt9/v;->b:Lcom/remote/app/ui/activity/ScreenActivity;
+    check-cast v2, LPe/a;
 
     .line 10
     .line 11
-    packed-switch v0, :pswitch_data_0
+    move-object/from16 v13, p3
 
     .line 12
     .line 13
+    check-cast v13, LF0/q;
+
     .line 14
-    sget v0, Lcom/remote/app/ui/activity/ScreenActivity;->p1:I
-
     .line 15
-    .line 16
-    invoke-virtual {v4}, Lcom/remote/app/ui/activity/ScreenActivity;->j0()LX9/Z;
+    move-object/from16 v3, p4
 
+    .line 16
     .line 17
+    check-cast v3, Ljava/lang/Integer;
+
     .line 18
     .line 19
-    move-result-object v0
+    invoke-virtual {v3}, Ljava/lang/Integer;->intValue()I
 
     .line 20
-    invoke-virtual {v0}, LX9/Z;->u0()Z
-
     .line 21
     .line 22
+    move-result v3
+
     .line 23
-    move-result v0
+    const-string v4, "$this$AssistActionSheet"
 
     .line 24
-    if-eqz v0, :cond_1
-
     .line 25
-    .line 26
-    invoke-virtual {v4}, Lcom/remote/app/ui/activity/ScreenActivity;->j0()LX9/Z;
+    invoke-static {v1, v4}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 26
     .line 27
     .line 28
-    .line 29
-    move-result-object v0
+    const-string v1, "it"
 
+    .line 29
     .line 30
-    iget-object v0, v0, LX9/Z;->q:Lye/p;
+    invoke-static {v2, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 31
     .line 32
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
-
     .line 33
+    and-int/lit16 v1, v3, 0x81
+
     .line 34
     .line 35
-    move-result-object v0
+    const/16 v2, 0x80
 
     .line 36
-    check-cast v0, Ljava/lang/String;
-
     .line 37
+    const/4 v4, 0x0
+
     .line 38
-    const-string v1, "rpc"
+    const/4 v5, 0x1
 
     .line 39
-    .line 40
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    if-eq v1, v2, :cond_0
 
+    .line 40
     .line 41
+    move v1, v5
+
     .line 42
+    goto :goto_0
+
     .line 43
-    move-result v0
+    :cond_0
+    move v1, v4
 
     .line 44
-    if-eqz v0, :cond_1
+    :goto_0
+    and-int/lit8 v2, v3, 0x1
 
     .line 45
     .line 46
-    sget-object v0, Ljg/a;->b:Lu8/a;
+    invoke-virtual {v13, v2, v1}, LF0/q;->P(IZ)Z
 
     .line 47
     .line 48
-    if-eqz v0, :cond_0
-
     .line 49
+    move-result v1
+
     .line 50
-    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+    if-eqz v1, :cond_a
 
     .line 51
     .line 52
-    check-cast v0, Lsg/a;
+    iget-object v1, v0, Lt9/v;->a:Lf9/M;
 
     .line 53
     .line 54
-    iget-object v0, v0, Lsg/a;->d:Lug/a;
+    iget-object v2, v1, Lf9/M;->c:Ljava/lang/String;
 
     .line 55
     .line 56
-    const-class v1, LT9/h;
+    iget-boolean v8, v1, Lf9/M;->d:Z
 
     .line 57
     .line 58
-    invoke-static {v1}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    new-instance v9, Lr0/O;
 
     .line 59
     .line 60
+    const/4 v3, 0x3
+
     .line 61
-    move-result-object v1
+    const/16 v5, 0x7b
 
     .line 62
-    const/4 v2, 0x0
-
     .line 63
-    invoke-virtual {v0, v1, v2, v2}, Lug/a;->c(LOe/e;Lqg/a;Lrg/a;)Ljava/lang/Object;
+    invoke-direct {v9, v3, v4, v5}, Lr0/O;-><init>(III)V
 
     .line 64
     .line 65
     .line 66
-    move-result-object v0
+    iget-object v3, v0, Lt9/v;->b:Lf9/J;
 
     .line 67
-    check-cast v0, LT9/h;
-
     .line 68
-    .line 69
-    invoke-virtual {v4}, Lcom/remote/app/ui/activity/ScreenActivity;->c0()Ljava/lang/String;
+    invoke-virtual {v13, v3}, LF0/q;->h(Ljava/lang/Object;)Z
 
+    .line 69
     .line 70
     .line 71
+    move-result v6
+
     .line 72
-    move-result-object v1
+    invoke-virtual {v13}, LF0/q;->M()Ljava/lang/Object;
 
     .line 73
-    const/16 v2, 0x3eb
-
     .line 74
     .line 75
-    const-string v5, "user force quit"
+    move-result-object v7
 
     .line 76
-    .line 77
-    invoke-virtual {v0, v2, v1, v5}, LT9/h;->a(ILjava/lang/String;Ljava/lang/String;)V
+    sget-object v10, LF0/m;->a:LF0/W;
 
+    .line 77
     .line 78
+    if-nez v6, :cond_2
+
     .line 79
     .line 80
-    goto :goto_0
+    if-ne v7, v10, :cond_1
 
     .line 81
-    :cond_0
-    new-instance v0, Ljava/lang/IllegalStateException;
-
     .line 82
+    goto :goto_1
+
     .line 83
-    const-string v1, "KoinApplication has not been started"
+    :cond_1
+    move-object/from16 v16, v3
 
     .line 84
     .line 85
-    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    goto :goto_2
 
     .line 86
+    :cond_2
+    :goto_1
+    new-instance v14, LP9/E;
+
     .line 87
     .line 88
-    throw v0
+    const/16 v21, 0x0
 
     .line 89
-    :cond_1
-    :goto_0
-    invoke-virtual {v4}, Lcom/remote/app/ui/activity/ScreenActivity;->finish()V
-
     .line 90
+    const/16 v22, 0x11
+
     .line 91
     .line 92
-    return-object v3
+    const/4 v15, 0x1
 
     .line 93
-    :pswitch_0
-    sget v0, Lcom/remote/app/ui/activity/ScreenActivity;->p1:I
+    const-class v17, Lf9/J;
 
     .line 94
     .line 95
-    invoke-virtual {v4}, Lcom/remote/app/ui/activity/ScreenActivity;->j0()LX9/Z;
+    const-string v18, "updateDialogConnectId"
 
     .line 96
     .line 97
-    .line 98
-    move-result-object v0
+    const-string v19, "updateDialogConnectId(Ljava/lang/String;)V"
 
+    .line 98
     .line 99
-    invoke-virtual {v0}, LX9/Z;->u0()Z
+    const/16 v20, 0x0
 
     .line 100
     .line 101
-    .line 102
-    move-result v0
+    move-object/from16 v16, v3
 
+    .line 102
     .line 103
-    if-eqz v0, :cond_2
+    invoke-direct/range {v14 .. v22}, LP9/E;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;III)V
 
     .line 104
     .line 105
-    new-instance v0, LOc/b;
-
     .line 106
-    .line 107
-    const-string v1, "controller_disconnect"
+    invoke-virtual {v13, v14}, LF0/q;->i0(Ljava/lang/Object;)V
 
+    .line 107
     .line 108
     .line 109
-    const/16 v2, 0xc
+    move-object v7, v14
 
     .line 110
+    :goto_2
+    check-cast v7, LQe/i;
+
     .line 111
-    invoke-direct {v0, v1, v2}, LOc/b;-><init>(Ljava/lang/String;I)V
-
     .line 112
-    .line 113
-    .line 114
-    invoke-virtual {v0}, LOc/l;->a()V
+    move-object v6, v7
 
+    .line 113
+    check-cast v6, LPe/d;
+
+    .line 114
     .line 115
+    const/high16 v14, 0x180000
+
     .line 116
     .line 117
-    goto :goto_1
+    const/16 v15, 0x310
 
     .line 118
-    :cond_2
-    new-instance v0, LOc/d;
-
     .line 119
-    .line 120
-    const/4 v1, 0x5
+    const-string v3, "\u4f19\u4f34\u7684\u8bbe\u5907 ID"
 
+    .line 120
     .line 121
-    invoke-direct {v0, v1}, LOc/d;-><init>(I)V
+    move v7, v5
 
     .line 122
+    const-string v5, "\u8bf7\u8f93\u5165\u8bbe\u5907ID"
+
     .line 123
     .line 124
-    invoke-virtual {v0}, LOc/l;->a()V
+    move v11, v7
 
     .line 125
+    const/4 v7, 0x0
+
     .line 126
+    move-object v12, v10
+
     .line 127
-    :goto_1
-    invoke-virtual {v4}, Lcom/remote/app/ui/activity/ScreenActivity;->finish()V
+    iget-object v10, v0, Lt9/v;->c:Ljava/lang/String;
 
     .line 128
     .line 129
-    .line 130
-    return-object v3
+    move/from16 v17, v11
 
+    .line 130
     .line 131
-    :pswitch_1
-    sget v0, Lcom/remote/app/ui/activity/ScreenActivity;->p1:I
+    const/4 v11, 0x0
 
     .line 132
-    .line 133
-    invoke-virtual {v4}, Lcom/remote/app/ui/activity/ScreenActivity;->finish()V
+    move-object/from16 v18, v12
 
+    .line 133
     .line 134
+    const/4 v12, 0x0
+
     .line 135
+    move v0, v4
+
     .line 136
-    return-object v3
+    move-object/from16 v23, v16
 
     .line 137
-    :pswitch_2
-    sget v0, Lcom/remote/app/ui/activity/ScreenActivity;->p1:I
-
     .line 138
+    move-object/from16 v24, v18
+
     .line 139
-    invoke-virtual {v4}, Lcom/remote/app/ui/activity/ScreenActivity;->finish()V
-
     .line 140
-    .line 141
-    .line 142
-    return-object v3
+    move-object v4, v2
 
+    .line 141
+    move/from16 v2, v17
+
+    .line 142
     .line 143
-    :pswitch_3
-    sget v0, Lcom/remote/app/ui/activity/ScreenActivity;->p1:I
+    invoke-static/range {v3 .. v15}, Lt9/r0;->r(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LPe/d;LS0/p;ZLr0/O;Ljava/lang/String;ZILF0/q;II)V
 
     .line 144
     .line 145
-    sget-object v0, Laa/a;->a:Laa/a;
-
     .line 146
+    iget-object v4, v1, Lf9/M;->f:Ljava/lang/String;
+
     .line 147
-    const-class v0, Lcom/remote/app/ui/activity/AiChatActivity;
-
     .line 148
+    new-instance v9, Lr0/O;
+
     .line 149
-    invoke-static {v0}, Laa/a;->a(Ljava/lang/Class;)Landroid/app/Activity;
-
     .line 150
+    const/4 v3, 0x2
+
     .line 151
+    invoke-direct {v9, v3, v0, v2}, Lr0/O;-><init>(III)V
+
     .line 152
-    move-result-object v0
-
     .line 153
-    if-eqz v0, :cond_3
-
     .line 154
-    .line 155
-    invoke-virtual {v4}, Lcom/remote/app/ui/activity/ScreenActivity;->finish()V
+    move-object/from16 v0, v23
 
+    .line 155
     .line 156
+    invoke-virtual {v13, v0}, LF0/q;->h(Ljava/lang/Object;)Z
+
     .line 157
     .line 158
-    goto :goto_2
-
     .line 159
-    :cond_3
-    invoke-static {}, LQ4/a;->u()LQ4/a;
+    move-result v2
 
     .line 160
+    invoke-virtual {v13}, LF0/q;->M()Ljava/lang/Object;
+
     .line 161
     .line 162
-    move-result-object v0
-
     .line 163
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-result-object v3
 
     .line 164
+    if-nez v2, :cond_3
+
     .line 165
     .line 166
-    const-string v0, "/app/AiChatActivity"
+    move-object/from16 v2, v24
 
     .line 167
     .line 168
-    invoke-static {v0}, LQ4/a;->n(Ljava/lang/String;)Lcom/alibaba/android/arouter/facade/Postcard;
+    if-ne v3, v2, :cond_4
 
     .line 169
     .line 170
+    goto :goto_3
+
     .line 171
-    move-result-object v0
+    :cond_3
+    move-object/from16 v2, v24
 
     .line 172
-    invoke-virtual {v4}, Lcom/remote/app/ui/activity/ScreenActivity;->c0()Ljava/lang/String;
-
     .line 173
+    :goto_3
+    new-instance v14, LP9/E;
+
     .line 174
     .line 175
-    move-result-object v1
+    const/16 v21, 0x0
 
     .line 176
-    invoke-virtual {v0, v2, v1}, Lcom/alibaba/android/arouter/facade/Postcard;->withString(Ljava/lang/String;Ljava/lang/String;)Lcom/alibaba/android/arouter/facade/Postcard;
-
     .line 177
+    const/16 v22, 0x12
+
     .line 178
     .line 179
-    move-result-object v0
+    const/4 v15, 0x1
 
     .line 180
-    invoke-virtual {v0, v4}, Lcom/alibaba/android/arouter/facade/Postcard;->navigation(Landroid/content/Context;)Ljava/lang/Object;
+    const-class v17, Lf9/J;
 
     .line 181
     .line 182
-    .line 183
-    :goto_2
-    return-object v3
+    const-string v18, "updateDialogCode"
 
+    .line 183
     .line 184
-    :pswitch_4
-    sget v0, Lcom/remote/app/ui/activity/ScreenActivity;->p1:I
+    const-string v19, "updateDialogCode(Ljava/lang/String;)V"
 
     .line 185
     .line 186
-    new-instance v0, LM5/c;
+    const/16 v20, 0x0
 
     .line 187
     .line 188
-    invoke-direct {v0, v4}, LM5/c;-><init>(Landroid/content/Context;)V
+    move-object/from16 v16, v0
 
     .line 189
     .line 190
+    invoke-direct/range {v14 .. v22}, LP9/E;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;III)V
+
     .line 191
-    return-object v0
-
     .line 192
-    :pswitch_5
-    sget v0, Lcom/remote/app/ui/activity/ScreenActivity;->p1:I
-
     .line 193
-    .line 194
-    new-instance v0, LM5/d;
+    invoke-virtual {v13, v14}, LF0/q;->i0(Ljava/lang/Object;)V
 
+    .line 194
     .line 195
     .line 196
-    invoke-direct {v0, v4}, LM5/d;-><init>(Landroid/content/Context;)V
+    move-object v3, v14
 
     .line 197
+    :cond_4
+    check-cast v3, LQe/i;
+
     .line 198
     .line 199
-    return-object v0
+    move-object v6, v3
 
     .line 200
-    :pswitch_6
-    iget-object v0, v4, Lcom/remote/app/ui/activity/ScreenActivity;->R0:Le9/q1;
+    check-cast v6, LPe/d;
 
     .line 201
     .line 202
-    if-eqz v0, :cond_4
+    const/high16 v14, 0x180000
 
     .line 203
     .line 204
-    invoke-virtual {v0}, Le9/q1;->o()V
+    const/16 v15, 0x3b0
 
     .line 205
     .line 206
+    const-string v3, "\u8bbe\u5907\u9a8c\u8bc1\u7801\uff08\u53ef\u9009\uff09"
+
     .line 207
-    :cond_4
-    iget-object v0, v4, Lcom/remote/app/ui/activity/ScreenActivity;->R0:Le9/q1;
-
     .line 208
-    .line 209
-    if-eqz v0, :cond_5
+    const-string v5, "\u8bf7\u8f93\u5165\u8bbe\u5907\u9a8c\u8bc1\u7801"
 
+    .line 209
     .line 210
+    const/4 v7, 0x0
+
     .line 211
-    invoke-virtual {v0}, Le9/q1;->h()V
+    const/4 v8, 0x0
 
     .line 212
+    const/4 v10, 0x0
+
     .line 213
+    const/4 v11, 0x0
+
     .line 214
-    :cond_5
-    invoke-virtual {v4}, Lcom/remote/app/ui/activity/ScreenActivity;->i0()Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;
+    const/4 v12, 0x0
 
     .line 215
+    invoke-static/range {v3 .. v15}, Lt9/r0;->r(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LPe/d;LS0/p;ZLr0/O;Ljava/lang/String;ZILF0/q;II)V
+
     .line 216
     .line 217
-    move-result-object v0
-
     .line 218
-    if-eqz v0, :cond_6
+    iget-object v4, v1, Lf9/M;->e:Ljava/lang/String;
 
     .line 219
     .line 220
-    const/4 v1, 0x0
+    invoke-virtual {v13, v0}, LF0/q;->h(Ljava/lang/Object;)Z
 
     .line 221
-    iput-boolean v1, v0, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->o:Z
-
     .line 222
     .line 223
-    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->u()Le9/e5;
+    move-result v3
 
     .line 224
+    invoke-virtual {v13}, LF0/q;->M()Ljava/lang/Object;
+
     .line 225
     .line 226
-    move-result-object v0
-
     .line 227
-    invoke-virtual {v0}, Le9/e5;->l()V
+    move-result-object v5
 
     .line 228
+    if-nez v3, :cond_5
+
     .line 229
     .line 230
-    :cond_6
-    return-object v3
+    if-ne v5, v2, :cond_6
 
     .line 231
-    :pswitch_7
-    sget v0, Lcom/remote/app/ui/activity/ScreenActivity;->p1:I
-
     .line 232
+    :cond_5
+    new-instance v14, LP9/E;
+
     .line 233
-    new-instance v0, LM5/b;
-
     .line 234
-    .line 235
-    invoke-direct {v0, v4}, LM5/b;-><init>(Landroid/content/Context;)V
+    const/16 v21, 0x0
 
+    .line 235
     .line 236
+    const/16 v22, 0x13
+
     .line 237
     .line 238
-    return-object v0
+    const/4 v15, 0x1
 
     .line 239
-    :pswitch_8
-    sget v0, Lcom/remote/app/ui/activity/ScreenActivity;->p1:I
+    const-class v17, Lf9/J;
 
     .line 240
     .line 241
-    new-instance v0, Lcom/remote/streamer/StreamerSurfaceView;
+    const-string v18, "updateDialogRemark"
 
     .line 242
     .line 243
-    invoke-direct {v0, v4}, Lcom/remote/streamer/StreamerSurfaceView;-><init>(Landroid/content/Context;)V
+    const-string v19, "updateDialogRemark(Ljava/lang/String;)V"
 
     .line 244
     .line 245
-    .line 246
-    return-object v0
+    const/16 v20, 0x0
 
+    .line 246
     .line 247
-    :pswitch_9
-    iget-object v0, v4, Lcom/remote/app/ui/activity/ScreenActivity;->R:Ljava/lang/Object;
+    move-object/from16 v16, v0
 
     .line 248
     .line 249
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-direct/range {v14 .. v22}, LP9/E;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;III)V
 
     .line 250
     .line 251
     .line 252
-    move-result-object v0
+    invoke-virtual {v13, v14}, LF0/q;->i0(Ljava/lang/Object;)V
 
     .line 253
-    check-cast v0, Lra/c;
-
     .line 254
     .line 255
-    invoke-virtual {v0}, Lra/c;->j()Lva/a;
+    move-object v5, v14
 
     .line 256
+    :cond_6
+    check-cast v5, LQe/i;
+
     .line 257
     .line 258
-    move-result-object v0
+    move-object v6, v5
 
     .line 259
-    return-object v0
+    check-cast v6, LPe/d;
 
     .line 260
-    :pswitch_a
-    sget v0, Lcom/remote/app/ui/activity/ScreenActivity;->p1:I
-
     .line 261
-    .line 262
-    invoke-virtual {v4}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+    const/high16 v14, 0x6000000
 
+    .line 262
     .line 263
+    const/16 v15, 0x2f0
+
     .line 264
     .line 265
-    move-result-object v0
+    const-string v3, "\u5907\u6ce8\u540d\u79f0\uff08\u53ef\u9009\uff09"
 
     .line 266
-    const-string v2, "launch_source"
-
     .line 267
-    .line 268
-    invoke-virtual {v0, v2}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
+    const-string v5, "\u8bf7\u8f93\u5165\u540d\u79f0"
 
+    .line 268
     .line 269
+    const/4 v7, 0x0
+
     .line 270
+    const/4 v8, 0x0
+
     .line 271
-    move-result-object v0
+    const/4 v9, 0x0
 
     .line 272
-    if-nez v0, :cond_7
+    const/4 v10, 0x0
 
     .line 273
+    const/4 v11, 0x1
+
     .line 274
-    goto :goto_3
+    const/4 v12, 0x0
 
     .line 275
-    :cond_7
-    move-object v1, v0
+    invoke-static/range {v3 .. v15}, Lt9/r0;->r(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LPe/d;LS0/p;ZLr0/O;Ljava/lang/String;ZILF0/q;II)V
 
     .line 276
-    :goto_3
-    return-object v1
-
     .line 277
-    :pswitch_b
-    sget v0, Lcom/remote/app/ui/activity/ScreenActivity;->p1:I
-
     .line 278
-    .line 279
-    invoke-virtual {v4}, Landroid/app/Activity;->getIntent()Landroid/content/Intent;
+    move-object/from16 v3, p0
 
+    .line 279
     .line 280
+    iget-boolean v4, v3, Lt9/v;->d:Z
+
     .line 281
     .line 282
-    move-result-object v0
+    if-eqz v4, :cond_7
 
     .line 283
-    invoke-virtual {v0, v2}, Landroid/content/Intent;->getStringExtra(Ljava/lang/String;)Ljava/lang/String;
-
     .line 284
+    const-string v4, "\u6dfb\u52a0"
+
     .line 285
     .line 286
-    move-result-object v0
+    goto :goto_4
 
     .line 287
-    if-nez v0, :cond_8
+    :cond_7
+    const-string v4, "\u4fdd\u5b58\u4fee\u6539"
 
     .line 288
     .line 289
-    goto :goto_4
+    :goto_4
+    sget-object v5, LS0/m;->b:LS0/m;
 
     .line 290
-    :cond_8
-    move-object v1, v0
-
     .line 291
-    :goto_4
-    return-object v1
+    const/high16 v6, 0x3f800000    # 1.0f
 
     .line 292
-    nop
-
     .line 293
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_b
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    invoke-static {v5, v6}, Landroidx/compose/foundation/layout/d;->c(LS0/p;F)LS0/p;
+
+    .line 294
+    .line 295
+    .line 296
+    move-result-object v5
+
+    .line 297
+    const/16 v6, 0x2c
+
+    .line 298
+    .line 299
+    int-to-float v6, v6
+
+    .line 300
+    invoke-static {v5, v6}, Landroidx/compose/foundation/layout/d;->d(LS0/p;F)LS0/p;
+
+    .line 301
+    .line 302
+    .line 303
+    move-result-object v5
+
+    .line 304
+    const-string v6, "assistFavorite.dialog.submit"
+
+    .line 305
+    .line 306
+    invoke-static {v5, v6}, Landroidx/compose/ui/platform/a;->a(LS0/p;Ljava/lang/String;)LS0/p;
+
+    .line 307
+    .line 308
+    .line 309
+    move-result-object v5
+
+    .line 310
+    iget-boolean v6, v1, Lf9/M;->i:Z
+
+    .line 311
+    .line 312
+    invoke-virtual {v13, v0}, LF0/q;->h(Ljava/lang/Object;)Z
+
+    .line 313
+    .line 314
+    .line 315
+    move-result v1
+
+    .line 316
+    invoke-virtual {v13}, LF0/q;->M()Ljava/lang/Object;
+
+    .line 317
+    .line 318
+    .line 319
+    move-result-object v7
+
+    .line 320
+    if-nez v1, :cond_8
+
+    .line 321
+    .line 322
+    if-ne v7, v2, :cond_9
+
+    .line 323
+    .line 324
+    :cond_8
+    new-instance v14, LYd/b;
+
+    .line 325
+    .line 326
+    const/16 v21, 0x0
+
+    .line 327
+    .line 328
+    const/16 v22, 0x1a
+
+    .line 329
+    .line 330
+    const/4 v15, 0x0
+
+    .line 331
+    const-class v17, Lf9/J;
+
+    .line 332
+    .line 333
+    const-string v18, "submitDialog"
+
+    .line 334
+    .line 335
+    const-string v19, "submitDialog()V"
+
+    .line 336
+    .line 337
+    const/16 v20, 0x0
+
+    .line 338
+    .line 339
+    move-object/from16 v16, v0
+
+    .line 340
+    .line 341
+    invoke-direct/range {v14 .. v22}, LYd/b;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;III)V
+
+    .line 342
+    .line 343
+    .line 344
+    invoke-virtual {v13, v14}, LF0/q;->i0(Ljava/lang/Object;)V
+
+    .line 345
+    .line 346
+    .line 347
+    move-object v7, v14
+
+    .line 348
+    :cond_9
+    check-cast v7, LQe/i;
+
+    .line 349
+    .line 350
+    move-object v11, v7
+
+    .line 351
+    check-cast v11, LPe/a;
+
+    .line 352
+    .line 353
+    move-object v12, v13
+
+    .line 354
+    const/16 v13, 0x30
+
+    .line 355
+    .line 356
+    const/16 v14, 0x30
+
+    .line 357
+    .line 358
+    move-object v0, v4
+
+    .line 359
+    move-object v4, v5
+
+    .line 360
+    iget-boolean v5, v3, Lt9/v;->e:Z
+
+    .line 361
+    .line 362
+    const-wide/16 v7, 0x0
+
+    .line 363
+    .line 364
+    const-wide/16 v9, 0x0
+
+    .line 365
+    .line 366
+    move-object v3, v0
+
+    .line 367
+    invoke-static/range {v3 .. v14}, LWd/z;->z(Ljava/lang/String;LS0/p;ZZJJLPe/a;LF0/q;II)V
+
+    .line 368
+    .line 369
+    .line 370
+    goto :goto_5
+
+    .line 371
+    :cond_a
+    invoke-virtual {v13}, LF0/q;->S()V
+
+    .line 372
+    .line 373
+    .line 374
+    :goto_5
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 375
+    .line 376
+    return-object v0
 .end method

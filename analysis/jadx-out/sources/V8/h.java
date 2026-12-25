@@ -1,33 +1,33 @@
 package V8;
 
-import Oe.k;
-import Ra.i;
-import Z.AbstractC0978a;
-import androidx.lifecycle.C1214q;
-import ef.D;
-import ef.z0;
+import Qe.k;
+import Ta.i;
+import Z.AbstractC0945a;
+import androidx.lifecycle.C1246q;
+import p104gf.D;
+import p104gf.z0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class h {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final c f14487a;
+    public final c f14111a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final C1214q f14488b;
+    public final C1246q f14112b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final p183m9.c f14489c;
+    public final p198n9.c f14113c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public z0 f14490d;
+    public z0 f14114d;
 
-    public h(c cVar, C1214q c1214q, p183m9.c cVar2) {
+    public h(c cVar, C1246q c1246q, p198n9.c cVar2) {
         k.e(cVar, "geometry");
-        this.f14487a = cVar;
-        this.f14488b = c1214q;
-        this.f14489c = cVar2;
+        this.f14111a = cVar;
+        this.f14112b = c1246q;
+        this.f14113c = cVar2;
     }
 
     public static boolean c(float f10) {
@@ -42,15 +42,15 @@ public final class h {
         float f10;
         float f11;
         float f12;
-        c cVar = this.f14487a;
-        float f13 = cVar.f14459a;
-        float f14 = cVar.f14460b;
-        float f15 = cVar.f14463e;
-        float f16 = cVar.f14461c;
+        c cVar = this.f14111a;
+        float f13 = cVar.f14083a;
+        float f14 = cVar.f14084b;
+        float f15 = cVar.f14087e;
+        float f16 = cVar.f14085c;
         if (f16 > f13) {
             f16 = f13;
         }
-        float f17 = cVar.f14462d;
+        float f17 = cVar.f14086d;
         if (f17 > f14) {
             f17 = f14;
         }
@@ -60,55 +60,55 @@ public final class h {
         if (f15 < 1.0f && !c(f15)) {
             float f18 = f13 / 2.0f;
             float f19 = f14 / 2.0f;
-            float f20 = cVar.f14463e;
+            float f20 = cVar.f14087e;
             float f21 = 1.0f / f20;
-            float f22 = cVar.f14459a;
-            float f23 = cVar.f14460b;
+            float f22 = cVar.f14083a;
+            float f23 = cVar.f14084b;
             float f24 = f22 / 2.0f;
             float f25 = 1.0f - f20;
-            float f26 = (((((f24 * f25) + cVar.f14464f) - f18) * f21) + f18) - (f24 * 0.0f);
+            float f26 = (((((f24 * f25) + cVar.f14088f) - f18) * f21) + f18) - (f24 * 0.0f);
             float f27 = f23 / 2.0f;
-            float f28 = (((((f25 * f27) + cVar.f14465g) - f19) * f21) + f19) - (f27 * 0.0f);
-            cVar.f14463e = 1.0f;
-            cVar.f14464f = f26;
-            cVar.f14465g = f28;
+            float f28 = (((((f25 * f27) + cVar.f14089g) - f19) * f21) + f19) - (f27 * 0.0f);
+            cVar.f14087e = 1.0f;
+            cVar.f14088f = f26;
+            cVar.f14089g = f28;
             e();
-            f(-cVar.f14464f, -cVar.f14465g, z);
+            f(-cVar.f14088f, -cVar.f14089g, z);
             return;
         }
-        if (cVar.f14466h > 0) {
+        if (cVar.f14090h > 0) {
             return;
         }
         if (f15 <= 1.0f || c(f15)) {
-            b bVar = cVar.f14467i;
-            boolean z2 = cVar.b() > ((float) bVar.f14455a) || cVar.c() < ((float) cVar.f14459a) - ((float) bVar.f14457c);
-            boolean z10 = cVar.d() > ((float) bVar.f14456b) || cVar.a() < ((float) cVar.f14460b) - ((float) bVar.f14458d);
+            b bVar = cVar.f14091i;
+            boolean z2 = cVar.b() > ((float) bVar.f14079a) || cVar.c() < ((float) cVar.f14083a) - ((float) bVar.f14081c);
+            boolean z10 = cVar.d() > ((float) bVar.f14080b) || cVar.a() < ((float) cVar.f14084b) - ((float) bVar.f14082d);
             if (z2 || z10) {
                 float f29 = f13 / 2.0f;
                 float f30 = f14 / 2.0f;
-                float f31 = cVar.f14463e;
+                float f31 = cVar.f14087e;
                 float f32 = 1.0f / f31;
-                float f33 = cVar.f14459a;
-                float f34 = cVar.f14460b;
+                float f33 = cVar.f14083a;
+                float f34 = cVar.f14084b;
                 float f35 = f33 / 2.0f;
                 float f36 = 1.0f - f31;
-                float f37 = (((((f35 * f36) + cVar.f14464f) - f29) * f32) + f29) - (f35 * 0.0f);
+                float f37 = (((((f35 * f36) + cVar.f14088f) - f29) * f32) + f29) - (f35 * 0.0f);
                 float f38 = f34 / 2.0f;
-                float f39 = (((((f36 * f38) + cVar.f14465g) - f30) * f32) + f30) - (f38 * 0.0f);
-                cVar.f14463e = 1.0f;
-                cVar.f14464f = f37;
-                cVar.f14465g = f39;
+                float f39 = (((((f36 * f38) + cVar.f14089g) - f30) * f32) + f30) - (f38 * 0.0f);
+                cVar.f14087e = 1.0f;
+                cVar.f14088f = f37;
+                cVar.f14089g = f39;
                 e();
-                f(-cVar.f14464f, -cVar.f14465g, z);
+                f(-cVar.f14088f, -cVar.f14089g, z);
                 return;
             }
             return;
         }
         float fB = cVar.b();
         float fC = cVar.c();
-        b bVar2 = c(cVar.f14463e) ? new b(0, 0, 0, 15, 0) : cVar.f14467i;
-        float f40 = bVar2.f14455a;
-        float f41 = cVar.f14459a - bVar2.f14457c;
+        b bVar2 = c(cVar.f14087e) ? new b(0, 0, 0, 15, 0) : cVar.f14091i;
+        float f40 = bVar2.f14079a;
+        float f41 = cVar.f14083a - bVar2.f14081c;
         if (fB > f40 && fC < f41) {
             f10 = 0.0f;
         } else if (fB > f40 && fC > f41) {
@@ -128,9 +128,9 @@ public final class h {
         }
         float fD = cVar.d();
         float fA = cVar.a();
-        b bVar3 = c(cVar.f14463e) ? new b(0, 0, 0, 15, 0) : cVar.f14467i;
-        float f44 = bVar3.f14456b;
-        float f45 = cVar.f14460b - bVar3.f14458d;
+        b bVar3 = c(cVar.f14087e) ? new b(0, 0, 0, 15, 0) : cVar.f14091i;
+        float f44 = bVar3.f14080b;
+        float f45 = cVar.f14084b - bVar3.f14082d;
         if (fD > f44 && fA < f45) {
             f12 = 0.0f;
         } else if (fD > f44 && fA > f45) {
@@ -155,55 +155,55 @@ public final class h {
     }
 
     public final void b() {
-        c cVar = this.f14487a;
-        cVar.f14463e = 1.0f;
-        cVar.f14464f = 0.0f;
-        cVar.f14465g = 0.0f;
+        c cVar = this.f14111a;
+        cVar.f14087e = 1.0f;
+        cVar.f14088f = 0.0f;
+        cVar.f14089g = 0.0f;
         e();
     }
 
     public final void d(float f10, i iVar) {
         k.e(iVar, "focus");
-        c cVar = this.f14487a;
-        float f11 = cVar.f14463e;
+        c cVar = this.f14111a;
+        float f11 = cVar.f14087e;
         float f12 = f10 * f11;
         if (0.8f > f12 || f12 > 6.0f) {
             return;
         }
         float f13 = f12 / f11;
-        float f14 = cVar.f14459a;
-        float f15 = cVar.f14460b;
-        float f16 = iVar.f12542a;
+        float f14 = cVar.f14083a;
+        float f15 = cVar.f14084b;
+        float f16 = iVar.f13628a;
         float f17 = f14 / 2.0f;
         float f18 = 1.0f - f11;
         float f19 = 1.0f - f12;
-        float f20 = (((((f17 * f18) + cVar.f14464f) - f16) * f13) + f16) - (f17 * f19);
-        float f21 = iVar.f12543b;
+        float f20 = (((((f17 * f18) + cVar.f14088f) - f16) * f13) + f16) - (f17 * f19);
+        float f21 = iVar.f13629b;
         float f22 = f15 / 2.0f;
-        float f23 = (((((f18 * f22) + cVar.f14465g) - f21) * f13) + f21) - (f22 * f19);
-        cVar.f14463e = f12;
-        cVar.f14464f = f20;
-        cVar.f14465g = f23;
+        float f23 = (((((f18 * f22) + cVar.f14089g) - f21) * f13) + f21) - (f22 * f19);
+        cVar.f14087e = f12;
+        cVar.f14088f = f20;
+        cVar.f14089g = f23;
         e();
     }
 
     public final void e() {
         Float fValueOf = Float.valueOf(0.0f);
-        c cVar = this.f14487a;
-        float f10 = cVar.f14463e;
-        float f11 = cVar.f14464f;
-        float f12 = cVar.f14465g;
-        StringBuilder sbP = AbstractC0978a.p("render scale:", f10, ", transX:", f11, ", transY:");
+        c cVar = this.f14111a;
+        float f10 = cVar.f14087e;
+        float f11 = cVar.f14088f;
+        float f12 = cVar.f14089g;
+        StringBuilder sbP = AbstractC0945a.p("render scale:", f10, ", transX:", f11, ", transY:");
         sbP.append(f12);
         k.e(sbP.toString(), "message");
-        this.f14489c.j(Float.valueOf(f10), Float.valueOf(f10), Float.valueOf(f11), Float.valueOf(f12), fValueOf, fValueOf);
+        this.f14113c.i(Float.valueOf(f10), Float.valueOf(f10), Float.valueOf(f11), Float.valueOf(f12), fValueOf, fValueOf);
     }
 
     public final void f(float f10, float f11, boolean z) {
         if (f10 == 0.0f && f11 == 0.0f) {
             return;
         }
-        z0 z0Var = this.f14490d;
+        z0 z0Var = this.f14114d;
         if (z0Var != null) {
             z0Var.d(null);
         }
@@ -211,12 +211,12 @@ public final class h {
             h(f10, f11);
             return;
         }
-        c cVar = this.f14487a;
-        this.f14490d = D.F(this.f14488b, null, null, new g(this, cVar.f14464f, f10, cVar.f14465g, f11, null), 3);
+        c cVar = this.f14111a;
+        this.f14114d = D.F(this.f14112b, null, null, new g(this, cVar.f14088f, f10, cVar.f14089g, f11, null), 3);
     }
 
     public final void g(float f10, float f11) {
-        z0 z0Var = this.f14490d;
+        z0 z0Var = this.f14114d;
         if (z0Var != null) {
             z0Var.d(null);
         }
@@ -224,9 +224,9 @@ public final class h {
     }
 
     public final void h(float f10, float f11) {
-        c cVar = this.f14487a;
-        cVar.f14464f += f10;
-        cVar.f14465g += f11;
+        c cVar = this.f14111a;
+        cVar.f14088f += f10;
+        cVar.f14089g += f11;
         e();
     }
 }

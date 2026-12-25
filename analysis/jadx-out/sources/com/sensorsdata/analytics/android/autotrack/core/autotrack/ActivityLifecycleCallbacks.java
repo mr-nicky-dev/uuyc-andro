@@ -41,7 +41,7 @@ import java.util.HashSet;
 import java.util.Set;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ActivityLifecycleCallbacks implements SensorsDataActivityLifecycleCallbacks.SAActivityLifecycleCallbacks, SensorsDataExceptionHandler.SAExceptionListener {
     private static final String EVENT_DURATION = "event_duration";
@@ -128,9 +128,9 @@ public class ActivityLifecycleCallbacks implements SensorsDataActivityLifecycleC
         try {
             int activityCount = this.mDbAdapter.getActivityCount();
             DbAdapter dbAdapter = this.mDbAdapter;
-            int i10 = activityCount + 1;
-            this.mStartActivityCount = i10;
-            dbAdapter.commitActivityCount(i10);
+            int i7 = activityCount + 1;
+            this.mStartActivityCount = i7;
+            dbAdapter.commitActivityCount(i7);
             if (this.mStartActivityCount == 1) {
                 if (SensorsDataAPI.getConfigOptions().isSaveDeepLinkInfo()) {
                     JSONUtils.mergeJSONObject((JSONObject) SAModuleManager.getInstance().invokeModuleFunction(Modules.Advert.MODULE_NAME, Modules.Advert.METHOD_GET_LATEST_UTM_PROPERTIES, new Object[0]), this.endDataProperty);
@@ -189,18 +189,18 @@ public class ActivityLifecycleCallbacks implements SensorsDataActivityLifecycleC
 
     /* JADX INFO: Access modifiers changed from: private */
     public void handleStoppedMessage(Message message) {
-        int i10;
+        int i7;
         try {
             int activityCount = this.mDbAdapter.getActivityCount();
             this.mStartActivityCount = activityCount;
             if (activityCount > 0) {
-                i10 = activityCount - 1;
-                this.mStartActivityCount = i10;
+                i7 = activityCount - 1;
+                this.mStartActivityCount = i7;
             } else {
-                i10 = 0;
+                i7 = 0;
             }
-            this.mStartActivityCount = i10;
-            this.mDbAdapter.commitActivityCount(i10);
+            this.mStartActivityCount = i7;
+            this.mDbAdapter.commitActivityCount(i7);
             if (this.mStartActivityCount <= 0) {
                 this.mSensorsDataInstance.flush();
                 Bundle data = message.getData();
@@ -219,13 +219,13 @@ public class ActivityLifecycleCallbacks implements SensorsDataActivityLifecycleC
             this.mHandler = new Handler(handlerThread.getLooper()) { // from class: com.sensorsdata.analytics.android.autotrack.core.autotrack.ActivityLifecycleCallbacks.2
                 @Override // android.os.Handler
                 public void handleMessage(Message message) {
-                    int i10 = message.what;
-                    if (i10 != 0) {
-                        if (i10 == 200) {
+                    int i7 = message.what;
+                    if (i7 != 0) {
+                        if (i7 == 200) {
                             ActivityLifecycleCallbacks.this.handleStoppedMessage(message);
                             return;
                         } else {
-                            if (i10 == 100 || i10 == 101) {
+                            if (i7 == 100 || i7 == 101) {
                                 ActivityLifecycleCallbacks.this.handleStartedMessage(message);
                                 return;
                             }
@@ -309,12 +309,12 @@ public class ActivityLifecycleCallbacks implements SensorsDataActivityLifecycleC
         }
     }
 
-    private void sendActivityHandleMessage(int i10) {
+    private void sendActivityHandleMessage(int i7) {
         Message messageObtainMessage = this.mHandler.obtainMessage();
         Bundle bundle = new Bundle();
         bundle.putLong(CrashHianalyticsData.TIME, System.currentTimeMillis());
         bundle.putLong("elapse_time", SystemClock.elapsedRealtime());
-        messageObtainMessage.what = i10;
+        messageObtainMessage.what = i7;
         messageObtainMessage.setData(bundle);
         this.mHandler.sendMessage(messageObtainMessage);
     }

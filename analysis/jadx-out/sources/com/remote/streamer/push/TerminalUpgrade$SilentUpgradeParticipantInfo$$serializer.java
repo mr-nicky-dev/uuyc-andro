@@ -1,24 +1,24 @@
 package com.remote.streamer.push;
 
-import Af.H;
-import Af.InterfaceC0106z;
-import Af.T;
-import Af.V;
-import Af.e0;
-import Af.i0;
-import Cf.q;
-import Oe.k;
-import Of.l;
-import p330wf.b;
-import p357ye.c;
-import p358yf.g;
-import p371zf.a;
-import p371zf.d;
+import Ae.InterfaceC0074c;
+import Af.g;
+import Bf.a;
+import Bf.c;
+import Bf.d;
+import Cf.H;
+import Cf.InterfaceC0282z;
+import Cf.T;
+import Cf.V;
+import Cf.e0;
+import Cf.i0;
+import Ef.q;
+import Qe.k;
+import p361yf.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@c
-public final /* synthetic */ class TerminalUpgrade$SilentUpgradeParticipantInfo$$serializer implements InterfaceC0106z {
+@InterfaceC0074c
+public final /* synthetic */ class TerminalUpgrade$SilentUpgradeParticipantInfo$$serializer implements InterfaceC0282z {
     public static final int $stable;
     public static final TerminalUpgrade$SilentUpgradeParticipantInfo$$serializer INSTANCE;
     private static final g descriptor;
@@ -36,56 +36,56 @@ public final /* synthetic */ class TerminalUpgrade$SilentUpgradeParticipantInfo$
     private TerminalUpgrade$SilentUpgradeParticipantInfo$$serializer() {
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public final b[] childSerializers() {
-        return new b[]{l.K(i0.f1636a), H.f1573a};
+        return new b[]{Y4.b.A(i0.f3915a), H.f3852a};
     }
 
-    @Override // p330wf.a
-    public final TerminalUpgrade.SilentUpgradeParticipantInfo deserialize(p371zf.c cVar) {
+    @Override // p361yf.a
+    public final TerminalUpgrade.SilentUpgradeParticipantInfo deserialize(c cVar) {
         k.e(cVar, "decoder");
         g gVar = descriptor;
         a aVarB = cVar.b(gVar);
         boolean z = true;
-        int i10 = 0;
-        int iD = 0;
+        int i7 = 0;
+        int iG = 0;
         String str = null;
         while (z) {
-            int iK = aVarB.k(gVar);
-            if (iK == -1) {
+            int iU = aVarB.u(gVar);
+            if (iU == -1) {
                 z = false;
-            } else if (iK == 0) {
-                str = (String) aVarB.g(gVar, 0, i0.f1636a, str);
-                i10 |= 1;
+            } else if (iU == 0) {
+                str = (String) aVarB.z(gVar, 0, i0.f3915a, str);
+                i7 |= 1;
             } else {
-                if (iK != 1) {
-                    throw new q(iK);
+                if (iU != 1) {
+                    throw new q(iU);
                 }
-                iD = aVarB.d(gVar, 1);
-                i10 |= 2;
+                iG = aVarB.g(gVar, 1);
+                i7 |= 2;
             }
         }
         aVarB.c(gVar);
-        return new TerminalUpgrade.SilentUpgradeParticipantInfo(i10, str, iD, (e0) null);
+        return new TerminalUpgrade.SilentUpgradeParticipantInfo(i7, str, iG, (e0) null);
     }
 
-    @Override // p330wf.a
+    @Override // p361yf.a
     public final g getDescriptor() {
         return descriptor;
     }
 
-    @Override // p330wf.b
+    @Override // p361yf.b
     public final void serialize(d dVar, TerminalUpgrade.SilentUpgradeParticipantInfo silentUpgradeParticipantInfo) {
         k.e(dVar, "encoder");
         k.e(silentUpgradeParticipantInfo, "value");
         g gVar = descriptor;
-        p371zf.b bVarB = dVar.b(gVar);
+        Bf.b bVarB = dVar.b(gVar);
         TerminalUpgrade.SilentUpgradeParticipantInfo.write$Self$api_streamer_phoneProductionRelease(silentUpgradeParticipantInfo, bVarB, gVar);
         bVarB.c(gVar);
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public /* bridge */ b[] typeParametersSerializers() {
-        return T.f1593b;
+        return T.f3872b;
     }
 }

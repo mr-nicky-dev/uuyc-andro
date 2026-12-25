@@ -1,6 +1,6 @@
 .class public abstract Lo1/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -22,7 +22,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lo1/o;-><init>(LNe/f;)V
+    invoke-direct {v0, v1}, Lo1/o;-><init>(LPe/f;)V
 
     .line 6
     .line 7
@@ -39,7 +39,7 @@
 
     .line 13
     .line 14
-    invoke-direct {v0, v1}, Lo1/o;-><init>(LNe/f;)V
+    invoke-direct {v0, v1}, Lo1/o;-><init>(LPe/f;)V
 
     .line 15
     .line 16

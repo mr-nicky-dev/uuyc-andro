@@ -1,6 +1,6 @@
 .class public final Ld6/b;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -8,21 +8,21 @@
 
 .field public synthetic b:Ljava/lang/Object;
 
-.field public final synthetic c:Lio/sentry/internal/debugmeta/c;
+.field public final synthetic c:Lc5/a;
 
 .field public d:I
 
 
 # direct methods
-.method public constructor <init>(Lio/sentry/internal/debugmeta/c;LEe/c;)V
+.method public constructor <init>(Lc5/a;LGe/c;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Ld6/b;->c:Lio/sentry/internal/debugmeta/c;
+    iput-object p1, p0, Ld6/b;->c:Lc5/a;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
     .line 4
     .line 5
@@ -55,11 +55,11 @@
 
     .line 9
     .line 10
-    iget-object p1, p0, Ld6/b;->c:Lio/sentry/internal/debugmeta/c;
+    iget-object p1, p0, Ld6/b;->c:Lc5/a;
 
     .line 11
     .line 12
-    invoke-virtual {p1, p0}, Lio/sentry/internal/debugmeta/c;->r(LEe/c;)Ljava/lang/Object;
+    invoke-virtual {p1, p0}, Lc5/a;->o(LGe/c;)Ljava/lang/Object;
 
     .line 13
     .line 14

@@ -2,20 +2,20 @@ package com.remote.virtual_key.ui.layout;
 
 import android.view.View;
 import androidx.recyclerview.widget.LinearLayoutManager;
-import p077f3.L;
+import p079f3.L;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class CenterVerticalLayoutManager extends LinearLayoutManager {
-    @Override // p077f3.L
-    public final void V(View view, int i10, int i11, int i12, int i13) {
-        int iL = (this.f35258o - L()) - I();
+    @Override // p079f3.L
+    public final void V(View view, int i7, int i10, int i11, int i12) {
+        int iL = (this.f34314o - L()) - I();
         int iD = L.D(view);
         if (iL <= iD) {
-            super.V(view, i10, i11, i12, i13);
+            super.V(view, i7, i10, i11, i12);
             return;
         }
-        int iL2 = (L() + ((iL - iD) / 2)) - i11;
-        super.V(view, i10, i11 + iL2, i12, i13 + iL2);
+        int iL2 = (L() + ((iL - iD) / 2)) - i10;
+        super.V(view, i7, i10 + iL2, i11, i12 + iL2);
     }
 }

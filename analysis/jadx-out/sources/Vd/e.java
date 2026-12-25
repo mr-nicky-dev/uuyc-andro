@@ -1,31 +1,40 @@
 package Vd;
 
-import android.view.View;
-import android.widget.ImageView;
-import android.widget.TextView;
-import androidx.constraintlayout.widget.ConstraintLayout;
+import Qe.k;
+import android.content.ContextWrapper;
+import android.view.LayoutInflater;
+import android.view.WindowManager;
+import java.lang.reflect.Proxy;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class e implements p320w3.a {
+public final class e extends ContextWrapper {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final ConstraintLayout f14740a;
+    public LayoutInflater f14190a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final ImageView f14741b;
+    public WindowManager f14191b;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final TextView f14742c;
-
-    public e(ImageView imageView, TextView textView, ConstraintLayout constraintLayout) {
-        this.f14740a = constraintLayout;
-        this.f14741b = imageView;
-        this.f14742c = textView;
-    }
-
-    @Override // p320w3.a
-    public final View getRoot() {
-        return this.f14740a;
+    @Override // android.content.ContextWrapper, android.content.Context
+    public final Object getSystemService(String str) {
+        k.e(str, "name");
+        if (str.equals("layout_inflater")) {
+            if (this.f14190a == null) {
+                this.f14190a = LayoutInflater.from(getBaseContext()).cloneInContext(this);
+            }
+            return this.f14190a;
+        }
+        if (!str.equals("window")) {
+            return super.getSystemService(str);
+        }
+        if (this.f14191b == null) {
+            Object systemService = super.getSystemService("window");
+            k.c(systemService, "null cannot be cast to non-null type android.view.WindowManager");
+            Object objNewProxyInstance = Proxy.newProxyInstance(getClassLoader(), new Class[]{WindowManager.class}, new d((WindowManager) systemService));
+            k.c(objNewProxyInstance, "null cannot be cast to non-null type android.view.WindowManager");
+            this.f14191b = (WindowManager) objNewProxyInstance;
+        }
+        return this.f14191b;
     }
 }

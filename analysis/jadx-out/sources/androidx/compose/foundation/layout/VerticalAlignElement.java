@@ -2,18 +2,18 @@ package androidx.compose.foundation.layout;
 
 import S0.g;
 import S0.o;
-import p117i0.X;
-import p236q1.AbstractC2278a0;
+import p120i0.Y;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class VerticalAlignElement extends AbstractC2278a0 {
-    @Override // p236q1.AbstractC2278a0
+public final class VerticalAlignElement extends AbstractC2287a0 {
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
         g gVar = S0.c.k;
-        X x10 = new X();
-        x10.f37292o = gVar;
-        return x10;
+        Y y6 = new Y();
+        y6.f37576o = gVar;
+        return y6;
     }
 
     /* JADX WARN: Type inference fix 'apply assigned field type' failed
@@ -41,8 +41,8 @@ public final class VerticalAlignElement extends AbstractC2278a0 {
         return Float.hashCode(0.0f);
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        ((X) oVar).f37292o = S0.c.k;
+        ((Y) oVar).f37576o = S0.c.k;
     }
 }

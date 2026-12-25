@@ -1,6 +1,6 @@
 .class public final Lg4/b;
-.super LUf/q;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LWf/q;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -8,12 +8,12 @@
 
 
 # virtual methods
-.method public final h(LUf/j;J)J
+.method public final f0(LWf/j;J)J
     .locals 0
 
     .line 1
     :try_start_0
-    invoke-super {p0, p1, p2, p3}, LUf/q;->h(LUf/j;J)J
+    invoke-super {p0, p1, p2, p3}, LWf/q;->f0(LWf/j;J)J
 
     .line 2
     .line 3

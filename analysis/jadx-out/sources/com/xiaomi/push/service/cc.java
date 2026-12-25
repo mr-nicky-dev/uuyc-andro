@@ -7,18 +7,18 @@ import java.io.IOException;
 import java.io.RandomAccessFile;
 import java.nio.channels.FileLock;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class cc implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ Context f32196a;
+    final /* synthetic */ Context f31416a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     final /* synthetic */ Cif f980a;
 
     public cc(Context context, Cif cif) {
-        this.f32196a = context;
+        this.f31416a = context;
         this.f980a = cif;
     }
 
@@ -38,19 +38,19 @@ final class cc implements Runnable {
     public void run() {
         RandomAccessFile randomAccessFile;
         FileLock fileLock;
-        synchronized (cb.f32195a) {
+        synchronized (cb.f31415a) {
             ?? r4 = 0;
             fileLockLock = null;
             FileLock fileLockLock = null;
             r4 = 0;
             try {
                 try {
-                    File file = new File(this.f32196a.getFilesDir(), "tiny_data.lock");
-                    com.xiaomi.push.x.m879a(file);
+                    File file = new File(this.f31416a.getFilesDir(), "tiny_data.lock");
+                    com.xiaomi.push.x.m878a(file);
                     randomAccessFile = new RandomAccessFile(file, "rw");
                     try {
                         fileLockLock = randomAccessFile.getChannel().lock();
-                        cb.c(this.f32196a, this.f980a);
+                        cb.c(this.f31416a, this.f980a);
                         r4 = fileLockLock;
                         if (fileLockLock != null) {
                             boolean zIsValid = fileLockLock.isValid();

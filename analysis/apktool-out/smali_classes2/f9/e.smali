@@ -1,217 +1,262 @@
 .class public final Lf9/e;
-.super LZd/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final d:Lg9/b0;
+.field public final a:Ljava/lang/String;
 
-.field public final e:Lf9/b;
+.field public final b:Ljava/lang/String;
 
-.field public f:Ljava/lang/Long;
-
-.field public g:Lcom/remote/proto/CaptureChangeNotify;
-
-.field public final h:Lhf/Z;
-
-.field public final i:Lhf/I;
+.field public final c:I
 
 
 # direct methods
-.method public constructor <init>(Lg9/b0;Lf9/b;)V
+.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;)V
     .locals 1
 
     .line 1
-    const-string v0, "session"
+    const-string v0, "deviceId"
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    const-string v0, "queue"
+    const-string v0, "name"
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    invoke-direct {p0}, LZd/a;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 12
     .line 13
     .line 14
-    iput-object p1, p0, Lf9/e;->d:Lg9/b0;
+    iput-object p2, p0, Lf9/e;->a:Ljava/lang/String;
 
     .line 15
     .line 16
-    iput-object p2, p0, Lf9/e;->e:Lf9/b;
+    iput-object p3, p0, Lf9/e;->b:Ljava/lang/String;
 
     .line 17
     .line 18
-    const/4 p1, 0x0
+    iput p1, p0, Lf9/e;->c:I
 
     .line 19
-    invoke-static {p1}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
-
     .line 20
-    .line 21
-    .line 22
-    move-result-object p1
-
-    .line 23
-    iput-object p1, p0, Lf9/e;->h:Lhf/Z;
-
-    .line 24
-    .line 25
-    new-instance p2, Lhf/I;
-
-    .line 26
-    .line 27
-    invoke-direct {p2, p1}, Lhf/I;-><init>(Lhf/G;)V
-
-    .line 28
-    .line 29
-    .line 30
-    iput-object p2, p0, Lf9/e;->i:Lhf/I;
-
-    .line 31
-    .line 32
     return-void
 .end method
 
 
 # virtual methods
-.method public final e()V
-    .locals 8
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
 
     .line 1
-    invoke-super {p0}, LZd/a;->e()V
+    const/4 v0, 0x1
 
     .line 2
+    if-ne p0, p1, :cond_0
+
     .line 3
     .line 4
-    iget-object v0, p0, Lf9/e;->d:Lg9/b0;
+    return v0
 
     .line 5
-    .line 6
-    iget-object v1, v0, Lg9/b0;->J:Lhf/I;
+    :cond_0
+    instance-of v1, p1, Lf9/e;
 
+    .line 6
     .line 7
+    const/4 v2, 0x0
+
     .line 8
-    iget-object v2, v0, Lg9/b0;->P:Lhf/I;
+    if-nez v1, :cond_1
 
     .line 9
     .line 10
-    iget-object v3, v0, Lg9/b0;->N:Lhf/I;
+    return v2
 
     .line 11
+    :cond_1
+    check-cast p1, Lf9/e;
+
     .line 12
-    new-instance v4, LX9/Y;
-
     .line 13
-    .line 14
-    const/4 v5, 0x4
+    iget-object v1, p0, Lf9/e;->a:Ljava/lang/String;
 
+    .line 14
     .line 15
-    const/4 v6, 0x1
+    iget-object v3, p1, Lf9/e;->a:Ljava/lang/String;
 
     .line 16
-    const/4 v7, 0x0
-
     .line 17
-    invoke-direct {v4, v5, v7, v6}, LX9/Y;-><init>(ILCe/d;I)V
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
     .line 20
-    invoke-static {v1, v2, v3, v4}, Lhf/N;->k(Lhf/X;Lhf/g;Lhf/g;LNe/h;)Lhf/D;
+    move-result v1
 
     .line 21
+    if-nez v1, :cond_2
+
     .line 22
     .line 23
-    move-result-object v1
+    return v2
 
     .line 24
-    new-instance v2, Lf9/d;
+    :cond_2
+    iget-object v1, p0, Lf9/e;->b:Ljava/lang/String;
 
     .line 25
     .line 26
-    const/4 v3, 0x0
+    iget-object v3, p1, Lf9/e;->b:Ljava/lang/String;
 
     .line 27
-    invoke-direct {v2, p0, v7, v3}, Lf9/d;-><init>(Lf9/e;LCe/d;I)V
-
     .line 28
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+
     .line 29
     .line 30
-    new-instance v3, LO9/j;
-
     .line 31
+    move-result v1
+
     .line 32
-    invoke-direct {v3, v1, v2}, LO9/j;-><init>(Lhf/g;LNe/f;)V
+    if-nez v1, :cond_3
 
     .line 33
     .line 34
+    return v2
+
     .line 35
-    iget-object v1, p0, LZd/a;->c:Landroidx/lifecycle/x;
+    :cond_3
+    iget v1, p0, Lf9/e;->c:I
 
     .line 36
     .line 37
-    invoke-static {v1}, Landroidx/lifecycle/S;->i(Landroidx/lifecycle/p;)Landroidx/lifecycle/q;
+    iget p1, p1, Lf9/e;->c:I
 
     .line 38
     .line 39
-    .line 40
-    move-result-object v2
+    if-eq v1, p1, :cond_4
 
+    .line 40
     .line 41
-    invoke-static {v3, v2}, Lhf/N;->u(LO9/j;Lef/B;)V
+    return v2
 
     .line 42
-    .line 43
-    .line 44
-    iget-object v0, v0, Lg9/b0;->g1:Lhf/H;
+    :cond_4
+    return v0
+.end method
 
-    .line 45
-    .line 46
-    new-instance v2, Lf9/d;
+.method public final hashCode()I
+    .locals 3
 
-    .line 47
-    .line 48
-    const/4 v3, 0x1
+    .line 1
+    iget-object v0, p0, Lf9/e;->a:Ljava/lang/String;
 
-    .line 49
-    invoke-direct {v2, p0, v7, v3}, Lf9/d;-><init>(Lf9/e;LCe/d;I)V
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
 
-    .line 50
-    .line 51
-    .line 52
-    new-instance v3, LO9/j;
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
 
-    .line 53
-    .line 54
-    invoke-direct {v3, v0, v2}, LO9/j;-><init>(Lhf/g;LNe/f;)V
+    .line 7
+    const/16 v1, 0x1f
 
-    .line 55
-    .line 56
-    .line 57
-    invoke-static {v1}, Landroidx/lifecycle/S;->i(Landroidx/lifecycle/p;)Landroidx/lifecycle/q;
+    .line 8
+    .line 9
+    mul-int/2addr v0, v1
 
-    .line 58
-    .line 59
-    .line 60
+    .line 10
+    iget-object v2, p0, Lf9/e;->b:Ljava/lang/String;
+
+    .line 11
+    .line 12
+    invoke-static {v0, v1, v2}, LA0/b;->d(IILjava/lang/String;)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iget v1, p0, Lf9/e;->c:I
+
+    .line 17
+    .line 18
+    invoke-static {v1}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v1
+
+    .line 22
+    add-int/2addr v1, v0
+
+    .line 23
+    return v1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 5
+
+    .line 1
+    const-string v0, ", name="
+
+    .line 2
+    .line 3
+    const-string v1, ", pcType="
+
+    .line 4
+    .line 5
+    const-string v2, "AddDeviceConfirmDialogState(deviceId="
+
+    .line 6
+    .line 7
+    iget-object v3, p0, Lf9/e;->a:Ljava/lang/String;
+
+    .line 8
+    .line 9
+    iget-object v4, p0, Lf9/e;->b:Ljava/lang/String;
+
+    .line 10
+    .line 11
+    invoke-static {v2, v3, v0, v4, v1}, Lu/p;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 12
+    .line 13
+    .line 14
     move-result-object v0
 
-    .line 61
-    invoke-static {v3, v0}, Lhf/N;->u(LO9/j;Lef/B;)V
+    .line 15
+    const-string v1, ")"
 
-    .line 62
-    .line 63
-    .line 64
-    return-void
+    .line 16
+    .line 17
+    iget v2, p0, Lf9/e;->c:I
+
+    .line 18
+    .line 19
+    invoke-static {v0, v1, v2}, LA0/b;->n(Ljava/lang/StringBuilder;Ljava/lang/String;I)Ljava/lang/String;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    return-object v0
 .end method

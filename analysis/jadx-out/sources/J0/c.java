@@ -1,21 +1,22 @@
 package J0;
 
+import Be.AbstractC0144d;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;
 import java.util.ListIterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class c extends p370ze.d implements List, Collection, Pe.a {
-    public abstract c b(int i10, Object obj);
+public abstract class c extends AbstractC0144d implements List, Collection, Re.a {
+    public abstract c b(int i7, Object obj);
 
-    @Override // p370ze.AbstractC2702a, java.util.Collection, java.util.List
+    @Override // Be.AbstractC0141a, java.util.Collection, java.util.List
     public final boolean contains(Object obj) {
         return indexOf(obj) != -1;
     }
 
-    @Override // p370ze.AbstractC2702a, java.util.Collection, java.util.List
+    @Override // Be.AbstractC0141a, java.util.Collection
     public final boolean containsAll(Collection collection) {
         Collection collection2 = collection;
         if ((collection2 instanceof Collection) && collection2.isEmpty()) {
@@ -33,31 +34,31 @@ public abstract class c extends p370ze.d implements List, Collection, Pe.a {
     public abstract c f(Object obj);
 
     public c h(Collection collection) {
-        f fVarL = l();
-        fVarL.addAll(collection);
-        return fVarL.f();
+        g gVarK = k();
+        gVarK.addAll(collection);
+        return gVarK.f();
     }
 
-    @Override // p370ze.d, java.util.Collection, java.lang.Iterable, java.util.List
+    @Override // Be.AbstractC0144d, java.util.Collection, java.lang.Iterable, java.util.List
     public final Iterator iterator() {
         return listIterator(0);
     }
 
-    public abstract f l();
+    public abstract g k();
 
-    @Override // p370ze.d, java.util.List
+    public abstract c l(b bVar);
+
+    @Override // Be.AbstractC0144d, java.util.List
     public final ListIterator listIterator() {
         return listIterator(0);
     }
 
-    public abstract c m(b bVar);
+    public abstract c m(int i7);
 
-    public abstract c n(int i10);
+    public abstract c n(int i7, Object obj);
 
-    public abstract c o(int i10, Object obj);
-
-    @Override // p370ze.d, java.util.List
-    public final List subList(int i10, int i11) {
-        return new I0.a(this, i10, i11);
+    @Override // Be.AbstractC0144d, java.util.List
+    public final List subList(int i7, int i10) {
+        return new I0.a(this, i7, i10);
     }
 }

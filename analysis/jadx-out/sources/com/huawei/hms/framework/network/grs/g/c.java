@@ -18,47 +18,47 @@ import java.util.concurrent.TimeUnit;
 import java.util.concurrent.TimeoutException;
 import org.json.JSONArray;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class c {
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private static final String f25882l = "c";
+    private static final String f25114l = "c";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final GrsBaseInfo f25883a;
+    private final GrsBaseInfo f25115a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final Context f25884b;
+    private final Context f25116b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final com.huawei.hms.framework.network.grs.e.a f25885c;
+    private final com.huawei.hms.framework.network.grs.e.a f25117c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private d f25886d;
+    private d f25118d;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private final com.huawei.hms.framework.network.grs.g.j.c f25891i;
+    private final com.huawei.hms.framework.network.grs.g.j.c f25123i;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private final Map<String, Future<d>> f25887e = new ConcurrentHashMap(16);
+    private final Map<String, Future<d>> f25119e = new ConcurrentHashMap(16);
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private final List<d> f25888f = new CopyOnWriteArrayList();
+    private final List<d> f25120f = new CopyOnWriteArrayList();
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private final JSONArray f25889g = new JSONArray();
+    private final JSONArray f25121g = new JSONArray();
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private final List<String> f25890h = new CopyOnWriteArrayList();
+    private final List<String> f25122h = new CopyOnWriteArrayList();
     private String j = "";
     private long k = 1;
 
     public c(com.huawei.hms.framework.network.grs.g.j.c cVar, com.huawei.hms.framework.network.grs.e.a aVar) {
-        this.f25891i = cVar;
-        this.f25883a = cVar.b();
-        this.f25884b = cVar.a();
-        this.f25885c = aVar;
+        this.f25123i = cVar;
+        this.f25115a = cVar.b();
+        this.f25116b = cVar.a();
+        this.f25117c = aVar;
         b();
         c();
     }
@@ -66,7 +66,7 @@ public class c {
     private d b(d dVar) throws ExecutionException, InterruptedException, TimeoutException {
         String str;
         String str2;
-        for (Map.Entry<String, Future<d>> entry : this.f25887e.entrySet()) {
+        for (Map.Entry<String, Future<d>> entry : this.f25119e.entrySet()) {
             if (dVar != null && (dVar.o() || dVar.m())) {
                 break;
             }
@@ -74,18 +74,18 @@ public class c {
                 dVar = entry.getValue().get(40000L, TimeUnit.MILLISECONDS);
             } catch (InterruptedException e5) {
                 e = e5;
-                str = f25882l;
+                str = f25114l;
                 str2 = "{checkResponse} when check result, find InterruptedException, check others";
                 Logger.w(str, str2, e);
             } catch (CancellationException unused) {
-                Logger.i(f25882l, "{checkResponse} when check result, find CancellationException, check others");
+                Logger.i(f25114l, "{checkResponse} when check result, find CancellationException, check others");
             } catch (ExecutionException e8) {
                 e = e8;
-                str = f25882l;
+                str = f25114l;
                 str2 = "{checkResponse} when check result, find ExecutionException, check others";
                 Logger.w(str, str2, e);
             } catch (TimeoutException unused2) {
-                Logger.w(f25882l, "{checkResponse} when check result, find TimeoutException, cancel current request task");
+                Logger.w(f25114l, "{checkResponse} when check result, find TimeoutException, cancel current request task");
                 if (!entry.getValue().isCancelled()) {
                     entry.getValue().cancel(true);
                 }
@@ -95,30 +95,30 @@ public class c {
     }
 
     private void c() {
-        String grsParasKey = this.f25883a.getGrsParasKey(true, true, this.f25884b);
-        this.j = this.f25885c.a().a(grsParasKey + "ETag", "");
+        String grsParasKey = this.f25115a.getGrsParasKey(true, true, this.f25116b);
+        this.j = this.f25117c.a().a(grsParasKey + "ETag", "");
     }
 
     private String d() {
-        com.huawei.hms.framework.network.grs.f.b bVarA = com.huawei.hms.framework.network.grs.f.b.a(this.f25884b.getPackageName());
+        com.huawei.hms.framework.network.grs.f.b bVarA = com.huawei.hms.framework.network.grs.f.b.a(this.f25116b.getPackageName());
         com.huawei.hms.framework.network.grs.local.model.a aVarA = bVarA != null ? bVarA.a() : null;
         if (aVarA == null) {
             return "";
         }
         String strA = aVarA.a();
-        Logger.v(f25882l, "get appName from local assets is{%s}", strA);
+        Logger.v(f25114l, "get appName from local assets is{%s}", strA);
         return strA;
     }
 
     public d a(ExecutorService executorService, String str, com.huawei.hms.framework.network.grs.e.c cVar) {
-        if (this.f25890h.isEmpty()) {
+        if (this.f25122h.isEmpty()) {
             return null;
         }
         long jElapsedRealtime = SystemClock.elapsedRealtime();
-        d dVarA = a(executorService, this.f25890h, str, cVar);
-        Logger.i(f25882l, "use 2.0 interface return http's code is：{%d}", Integer.valueOf(dVarA == null ? 0 : dVarA.b()));
-        e.a(new ArrayList(this.f25888f), SystemClock.elapsedRealtime() - jElapsedRealtime, this.f25889g, this.f25884b);
-        this.f25888f.clear();
+        d dVarA = a(executorService, this.f25122h, str, cVar);
+        Logger.i(f25114l, "use 2.0 interface return http's code is：{%d}", Integer.valueOf(dVarA == null ? 0 : dVarA.b()));
+        e.a(new ArrayList(this.f25120f), SystemClock.elapsedRealtime() - jElapsedRealtime, this.f25121g, this.f25116b);
+        this.f25120f.clear();
         return dVarA;
     }
 
@@ -130,46 +130,46 @@ public class c {
         boolean z;
         ExecutionException executionException;
         d dVar = null;
-        int i10 = 0;
-        while (i10 < list.size()) {
-            String str3 = list.get(i10);
+        int i7 = 0;
+        while (i7 < list.size()) {
+            String str3 = list.get(i7);
             if (TextUtils.isEmpty(str3)) {
                 str2 = str;
                 cVar2 = cVar;
             } else {
                 str2 = str;
                 cVar2 = cVar;
-                Future<d> futureSubmit = executorService.submit(new a(str3, i10, this, this.f25884b, str2, this.f25883a, cVar2).g());
-                this.f25887e.put(str3, futureSubmit);
+                Future<d> futureSubmit = executorService.submit(new a(str3, i7, this, this.f25116b, str2, this.f25115a, cVar2).g());
+                this.f25119e.put(str3, futureSubmit);
                 z = true;
                 try {
                     d dVar2 = futureSubmit.get(this.k, TimeUnit.SECONDS);
                     if (dVar2 != null) {
                         try {
                             if (dVar2.o() || dVar2.m()) {
-                                Logger.i(f25882l, "grs request return body is not null and is OK.");
+                                Logger.i(f25114l, "grs request return body is not null and is OK.");
                                 dVar = dVar2;
                             }
                         } catch (InterruptedException e5) {
                             e = e5;
                             dVar = dVar2;
-                            Logger.w(f25882l, "the current thread was interrupted while waiting", e);
+                            Logger.w(f25114l, "the current thread was interrupted while waiting", e);
                         } catch (CancellationException unused) {
                             dVar = dVar2;
-                            Logger.i(f25882l, "{requestServer} the computation was cancelled");
+                            Logger.i(f25114l, "{requestServer} the computation was cancelled");
                         } catch (ExecutionException e8) {
                             executionException = e8;
                             dVar = dVar2;
-                            Logger.w(f25882l, "the computation threw an ExecutionException", executionException);
+                            Logger.w(f25114l, "the computation threw an ExecutionException", executionException);
                         } catch (TimeoutException unused2) {
                             dVar = dVar2;
-                            Logger.w(f25882l, "the wait timed out");
+                            Logger.w(f25114l, "the wait timed out");
                         }
                         if (z) {
-                            Logger.v(f25882l, "needBreak is true so need break current circulation");
+                            Logger.v(f25114l, "needBreak is true so need break current circulation");
                             break;
                         }
-                        i10++;
+                        i7++;
                         str = str2;
                         cVar = cVar2;
                     }
@@ -184,10 +184,10 @@ public class c {
             }
             z = false;
             if (z) {
-                Logger.v(f25882l, "needBreak is true so need break current circulation");
+                Logger.v(f25114l, "needBreak is true so need break current circulation");
                 break;
             }
-            i10++;
+            i7++;
             str = str2;
             cVar = cVar2;
         }
@@ -195,15 +195,15 @@ public class c {
     }
 
     private void b() {
-        com.huawei.hms.framework.network.grs.g.j.d dVarA = com.huawei.hms.framework.network.grs.g.i.a.a(this.f25884b);
+        com.huawei.hms.framework.network.grs.g.j.d dVarA = com.huawei.hms.framework.network.grs.g.i.a.a(this.f25116b);
         if (dVarA == null) {
-            Logger.w(f25882l, "g*s***_se****er_conf*** maybe has a big error");
+            Logger.w(f25114l, "g*s***_se****er_conf*** maybe has a big error");
             return;
         }
         a(dVarA);
         List<String> listA = dVarA.a();
         if (listA == null || listA.size() <= 0) {
-            Logger.v(f25882l, "maybe grs_base_url config with [],please check.");
+            Logger.v(f25114l, "maybe grs_base_url config with [],please check.");
             return;
         }
         if (listA.size() > 10) {
@@ -215,11 +215,11 @@ public class c {
                 if (str.startsWith("https://")) {
                     a(strB, str);
                 } else {
-                    Logger.w(f25882l, "grs server just support https scheme url,please check.");
+                    Logger.w(f25114l, "grs server just support https scheme url,please check.");
                 }
             }
         }
-        Logger.v(f25882l, "request to GRS server url is {%s}", this.f25890h);
+        Logger.v(f25114l, "request to GRS server url is {%s}", this.f25122h);
     }
 
     public String a() {
@@ -228,32 +228,32 @@ public class c {
 
     public synchronized void a(d dVar) {
         try {
-            this.f25888f.add(dVar);
-            d dVar2 = this.f25886d;
-            if (dVar2 == null || (!dVar2.o() && !this.f25886d.m())) {
+            this.f25120f.add(dVar);
+            d dVar2 = this.f25118d;
+            if (dVar2 == null || (!dVar2.o() && !this.f25118d.m())) {
                 if (dVar.n()) {
-                    Logger.i(f25882l, "GRS server open 503 limiting strategy.");
-                    com.huawei.hms.framework.network.grs.h.d.a(this.f25883a.getGrsParasKey(true, true, this.f25884b), new com.huawei.hms.framework.network.grs.h.d.a(dVar.k(), SystemClock.elapsedRealtime()));
+                    Logger.i(f25114l, "GRS server open 503 limiting strategy.");
+                    com.huawei.hms.framework.network.grs.h.d.a(this.f25115a.getGrsParasKey(true, true, this.f25116b), new com.huawei.hms.framework.network.grs.h.d.a(dVar.k(), SystemClock.elapsedRealtime()));
                     return;
                 }
                 if (dVar.m()) {
-                    Logger.i(f25882l, "GRS server open 304 Not Modified.");
+                    Logger.i(f25114l, "GRS server open 304 Not Modified.");
                 }
                 if (!dVar.o() && !dVar.m()) {
-                    Logger.v(f25882l, "grsResponseResult has exception so need return");
+                    Logger.v(f25114l, "grsResponseResult has exception so need return");
                     return;
                 }
-                this.f25886d = dVar;
-                this.f25885c.a(this.f25883a, dVar, this.f25884b, this.f25891i);
-                for (Map.Entry<String, Future<d>> entry : this.f25887e.entrySet()) {
+                this.f25118d = dVar;
+                this.f25117c.a(this.f25115a, dVar, this.f25116b, this.f25123i);
+                for (Map.Entry<String, Future<d>> entry : this.f25119e.entrySet()) {
                     if (!entry.getKey().equals(dVar.l()) && !entry.getValue().isCancelled()) {
-                        Logger.i(f25882l, "future cancel");
+                        Logger.i(f25114l, "future cancel");
                         entry.getValue().cancel(true);
                     }
                 }
                 return;
             }
-            Logger.v(f25882l, "grsResponseResult is ok");
+            Logger.v(f25114l, "grsResponseResult is ok");
         } catch (Throwable th) {
             throw th;
         }
@@ -264,11 +264,11 @@ public class c {
 
     private void a(String str, String str2) {
         StringBuilder sbP = H.b.p(str2, str);
-        String grsReqParamJoint = this.f25883a.getGrsReqParamJoint(false, false, d(), this.f25884b);
+        String grsReqParamJoint = this.f25115a.getGrsReqParamJoint(false, false, d(), this.f25116b);
         if (!TextUtils.isEmpty(grsReqParamJoint)) {
             sbP.append("?");
             sbP.append(grsReqParamJoint);
         }
-        this.f25890h.add(sbP.toString());
+        this.f25122h.add(sbP.toString());
     }
 }

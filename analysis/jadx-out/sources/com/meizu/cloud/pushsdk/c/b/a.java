@@ -6,52 +6,52 @@ import com.meizu.cloud.pushsdk.c.c.k;
 public class a extends Exception {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f26691a;
+    private String f25920a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private int f26692b;
+    private int f25921b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f26693c;
+    private String f25922c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private k f26694d;
+    private k f25923d;
 
     public a() {
-        this.f26692b = 0;
+        this.f25921b = 0;
     }
 
     public k a() {
-        return this.f26694d;
+        return this.f25923d;
     }
 
     public int b() {
-        return this.f26692b;
+        return this.f25921b;
     }
 
     public String c() {
-        return this.f26691a;
+        return this.f25920a;
     }
 
     public a(k kVar) {
-        this.f26692b = 0;
-        this.f26694d = kVar;
+        this.f25921b = 0;
+        this.f25923d = kVar;
     }
 
-    public void a(int i10) {
-        this.f26692b = i10;
+    public void a(int i7) {
+        this.f25921b = i7;
     }
 
     public void b(String str) {
-        this.f26691a = str;
+        this.f25920a = str;
     }
 
     public a(Throwable th) {
         super(th);
-        this.f26692b = 0;
+        this.f25921b = 0;
     }
 
     public void a(String str) {
-        this.f26693c = str;
+        this.f25922c = str;
     }
 }

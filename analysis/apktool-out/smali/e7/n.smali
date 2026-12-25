@@ -1,110 +1,81 @@
-.class public final synthetic Le7/n;
+.class public abstract synthetic Le7/n;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Lf/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final synthetic a:LQ/d;
-
-.field public final synthetic b:Le7/r;
+# static fields
+.field public static final synthetic a:[I
 
 
 # direct methods
-.method public synthetic constructor <init>(LQ/d;Le7/r;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {}, Landroidx/lifecycle/n;->values()[Landroidx/lifecycle/n;
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Le7/n;->a:LQ/d;
+    move-result-object v0
 
     .line 5
+    array-length v0, v0
+
     .line 6
-    iput-object p2, p0, Le7/n;->b:Le7/r;
+    new-array v0, v0, [I
 
     .line 7
     .line 8
-    return-void
-.end method
+    :try_start_0
+    sget-object v1, Landroidx/lifecycle/n;->ON_CREATE:Landroidx/lifecycle/n;
 
-
-# virtual methods
-.method public final b(Ljava/lang/Object;)V
-    .locals 1
-
-    .line 1
-    check-cast p1, Landroid/net/Uri;
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Le7/n;->a:LQ/d;
-
-    .line 4
-    .line 5
-    if-eqz p1, :cond_0
-
-    .line 6
-    .line 7
-    invoke-static {p1}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
-
-    .line 8
     .line 9
     .line 10
-    move-result-object p1
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
     .line 11
-    invoke-virtual {v0, p1}, LQ/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 12
     .line 13
+    move-result v1
+
     .line 14
-    sget-object p1, Lye/A;->a:Lye/A;
+    const/4 v2, 0x1
 
     .line 15
-    .line 16
-    goto :goto_0
+    aput v2, v0, v1
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 16
     .line 17
-    :cond_0
-    const/4 p1, 0x0
+    :catch_0
+    :try_start_1
+    sget-object v1, Landroidx/lifecycle/n;->ON_DESTROY:Landroidx/lifecycle/n;
 
     .line 18
-    :goto_0
-    if-nez p1, :cond_1
-
     .line 19
-    .line 20
-    iget-object p1, p0, Le7/n;->b:Le7/r;
+    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
+    .line 20
     .line 21
     .line 22
-    iget-object p1, p1, Le7/r;->g:Lye/p;
+    move-result v1
 
     .line 23
+    const/4 v2, 0x2
+
     .line 24
-    invoke-virtual {p1}, Lye/p;->getValue()Ljava/lang/Object;
+    aput v2, v0, v1
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
 
     .line 25
     .line 26
+    :catch_1
+    sput-object v0, Le7/n;->a:[I
+
     .line 27
-    move-result-object p1
-
     .line 28
-    check-cast p1, Ljava/util/List;
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, p1}, LQ/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 31
-    .line 32
-    .line 33
-    :cond_1
     return-void
 .end method

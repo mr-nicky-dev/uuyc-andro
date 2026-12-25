@@ -1,223 +1,134 @@
 package R8;
 
-import Ce.g;
-import Ce.i;
-import F0.C0427b;
-import F0.C0457q;
-import M3.w;
-import N1.m;
-import Ne.f;
-import Oe.k;
-import T9.e;
-import Ud.AbstractC0874z;
-import Xe.v;
-import android.content.Intent;
-import android.net.Uri;
-import android.view.WindowManager;
-import android.webkit.WebView;
+import K8.c;
+import Pe.f;
+import Qe.k;
+import Qe.w;
+import Y8.d;
+import Y8.g;
+import Y8.h;
+import Y8.i;
+import Y8.j;
+import Y8.l;
+import Y9.r;
+import Z9.B;
+import Z9.C1009y;
+import Z9.InterfaceC0987b;
+import Z9.Z;
+import Z9.e0;
+import androidx.lifecycle.O;
 import com.meizu.cloud.pushsdk.notification.model.AdvanceSetting;
-import com.remote.app.BlinkApplication;
-import com.remote.app.model.mumu.MuMuResolutionItem;
-import com.remote.widget.floatwindow.FloatingEdgeView;
-import com.tencent.mars.xlog.Log;
-import ef.C0;
-import p032c0.p0;
-import p068e9.N3;
-import p068e9.O3;
-import p068e9.P3;
-import p146k0.u;
-import p357ye.A;
+import p009a9.A;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class b implements f {
+public final class b implements f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f12496a;
+    public final /* synthetic */ int f12516a;
 
-    public /* synthetic */ b(int i10) {
-        this.f12496a = i10;
+    public /* synthetic */ b(int i7) {
+        this.f12516a = i7;
     }
 
-    /* JADX WARN: Code duplicated, block: B:87:0x01a1  */
-    @Override // Ne.f
-    public final Object invoke(Object obj, Object obj2) {
-        int i10;
-        int i11;
-        int i12 = this.f12496a;
-        int i13 = -1;
-        boolean z = false;
-        A a10 = A.f48718a;
-        switch (i12) {
+    @Override // Pe.f
+    public final Object invoke(Object obj, Object obj2) throws ng.a {
+        switch (this.f12516a) {
             case 0:
-                k.e((ug.a) obj, "$this$single");
-                k.e((qg.a) obj2, AdvanceSetting.NETWORK_TYPE);
-                return e.f13092a;
+                k.e((wg.a) obj, "$this$factory");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new j();
             case 1:
-                Uri uri = (Uri) obj2;
-                k.e((WebView) obj, "web");
-                k.e(uri, "uri");
-                String str = "override url loading, " + uri;
-                k.e(str, "message");
-                Log.i("[" + p257rb.a.f44651b + "][WebViewUtil]", str);
-                String string = uri.toString();
-                k.d(string, "toString(...)");
-                if (v.g0(string, "https://api.nrd.nie.163.com/api/v1/release/dl/", false)) {
-                    if (!k.a(uri.getLastPathSegment(), "2") || !Y4.b.C()) {
-                        BlinkApplication blinkApplication = p111ha.f.f36994a;
-                        Intent intent = new Intent("android.intent.action.VIEW", uri);
-                        intent.setFlags(268435456);
-                        p111ha.f.d(intent, p111ha.f.a());
-                    }
-                    z = true;
-                }
-                return Boolean.valueOf(z);
+                k.e((wg.a) obj, "$this$factory");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new Y8.f();
             case 2:
-                ((Integer) obj2).getClass();
-                AbstractC0874z.r(C0427b.t(1), (C0457q) obj);
-                return a10;
+                wg.a aVar = (wg.a) obj;
+                k.e(aVar, "$this$factory");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new g((j) aVar.c(w.a(j.class), null, null));
             case 3:
-                WindowManager.LayoutParams layoutParams = (WindowManager.LayoutParams) obj;
-                int iIntValue = ((Integer) obj2).intValue();
-                int i14 = FloatingEdgeView.f30130F;
-                k.e(layoutParams, "p");
-                layoutParams.width = iIntValue;
-                return a10;
+                k.e((wg.a) obj, "$this$factory");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new Y8.k();
             case 4:
-                WindowManager.LayoutParams layoutParams2 = (WindowManager.LayoutParams) obj;
-                int iIntValue2 = ((Integer) obj2).intValue();
-                int i15 = FloatingEdgeView.f30130F;
-                k.e(layoutParams2, "p");
-                layoutParams2.x = iIntValue2;
-                return a10;
+                k.e((wg.a) obj, "$this$single");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new A();
             case 5:
-                WindowManager.LayoutParams layoutParams3 = (WindowManager.LayoutParams) obj;
-                int iIntValue3 = ((Integer) obj2).intValue();
-                int i16 = FloatingEdgeView.f30130F;
-                k.e(layoutParams3, "p");
-                layoutParams3.y = iIntValue3;
-                return a10;
+                k.e((wg.a) obj, "$this$single");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new K8.a();
             case 6:
-                WindowManager.LayoutParams layoutParams4 = (WindowManager.LayoutParams) obj;
-                int iIntValue4 = ((Integer) obj2).intValue();
-                int i17 = FloatingEdgeView.f30130F;
-                k.e(layoutParams4, "p");
-                layoutParams4.height = iIntValue4;
-                return a10;
+                k.e((wg.a) obj, "$this$single");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new p170lb.a();
             case 7:
-                return Integer.valueOf(((p0) obj2).h());
+                k.e((wg.a) obj, "$this$single");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new Hb.a();
             case 8:
-                k.e((p053d6.k) obj, "<this>");
-                return a10;
+                k.e((wg.a) obj, "$this$single");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new c();
             case 9:
-                MuMuResolutionItem muMuResolutionItem = (MuMuResolutionItem) obj;
-                MuMuResolutionItem muMuResolutionItem2 = (MuMuResolutionItem) obj2;
-                if (muMuResolutionItem.b()) {
-                    i13 = 1;
-                } else if (!muMuResolutionItem2.b() && (i10 = muMuResolutionItem.f29020b) >= (i11 = muMuResolutionItem2.f29020b)) {
-                    if (i10 <= i11) {
-                        int i18 = muMuResolutionItem.f29021c;
-                        int i19 = muMuResolutionItem2.f29021c;
-                        if (i18 >= i19) {
-                            if (i18 <= i19) {
-                                int i20 = muMuResolutionItem.f29022d;
-                                int i21 = muMuResolutionItem2.f29022d;
-                                if (i20 >= i21) {
-                                    if (i20 > i21) {
-                                        i13 = 1;
-                                    } else {
-                                        i13 = 0;
-                                    }
-                                }
-                            } else {
-                                i13 = 1;
-                            }
-                        }
-                    } else {
-                        i13 = 1;
-                    }
-                }
-                return Integer.valueOf(i13);
+                k.e((wg.a) obj, "$this$single");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new V9.a();
             case 10:
-                Q5.b bVar = (Q5.b) obj;
-                boolean zBooleanValue = ((Boolean) obj2).booleanValue();
-                k.e(bVar, "d");
-                return new N3(bVar, zBooleanValue);
+                k.e((wg.a) obj, "$this$viewModel");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new p372zd.c();
             case 11:
-                Q5.b bVar2 = (Q5.b) obj;
-                boolean zBooleanValue2 = ((Boolean) obj2).booleanValue();
-                k.e(bVar2, "d");
-                return new O3(bVar2, zBooleanValue2);
+                wg.a aVar2 = (wg.a) obj;
+                k.e(aVar2, "$this$viewModel");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                Object objC = aVar2.c(w.a(O.class), null, null);
+                Object objC2 = aVar2.c(w.a(d.class), null, null);
+                Object objC3 = aVar2.c(w.a(Y8.a.class), null, null);
+                Object objC4 = aVar2.c(w.a(Y8.b.class), null, null);
+                Object objC5 = aVar2.c(w.a(h.class), null, null);
+                Object objC6 = aVar2.c(w.a(Y8.c.class), null, null);
+                Object objC7 = aVar2.c(w.a(Y8.f.class), null, null);
+                Object objC8 = aVar2.c(w.a(g.class), null, null);
+                Object objC9 = aVar2.c(w.a(j.class), null, null);
+                Object objC10 = aVar2.c(w.a(Y8.k.class), null, null);
+                Object objC11 = aVar2.c(w.a(i.class), null, null);
+                Object objC12 = aVar2.c(w.a(l.class), null, null);
+                return new Z((O) objC, (d) objC2, (Y8.a) objC3, (Y8.b) objC4, (h) objC5, (Y8.c) objC6, (Y8.f) objC7, (g) objC8, (j) objC9, (Y8.k) objC10, (i) objC11, (l) objC12, (e0) aVar2.c(w.a(e0.class), null, null), (InterfaceC0987b) aVar2.c(w.a(InterfaceC0987b.class), null, null));
             case 12:
-                Q5.b bVar3 = (Q5.b) obj;
-                boolean zBooleanValue3 = ((Boolean) obj2).booleanValue();
-                k.e(bVar3, "d");
-                return new P3(bVar3, zBooleanValue3);
+                k.e((wg.a) obj, "$this$viewModel");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new r();
             case 13:
-                Boolean bool = (Boolean) obj;
-                bool.booleanValue();
-                return bool;
+                k.e((wg.a) obj, "$this$viewModel");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new B();
             case 14:
-                return ((i) obj).x((g) obj2);
+                k.e((wg.a) obj, "$this$viewModel");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new p026ba.a();
             case 15:
-                return ((i) obj).x((g) obj2);
+                k.e((wg.a) obj, "$this$viewModel");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new Y9.i();
             case 16:
-                return Integer.valueOf((((p066e6.k) obj).f33211a - ((p066e6.k) obj2).f33211a) * (-1));
+                k.e((wg.a) obj, "$this$viewModel");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new C1009y();
             case 17:
-                return Integer.valueOf(Math.round((1 + (((m) obj2) != m.f9462a ? (-1.0f) * (-1) : -1.0f)) * (((Integer) obj).intValue() / 2.0f)));
+                k.e((wg.a) obj, "$this$viewModel");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new Ka.b();
             case 18:
-                return Integer.valueOf(Math.round((1 + (((m) obj2) != m.f9462a ? 0.0f * (-1) : 0.0f)) * ((((Integer) obj).intValue() - 0) / 2.0f)));
-            case 19:
-                return Integer.valueOf(Math.round((1 + 0.0f) * ((((Integer) obj).intValue() - 0) / 2.0f)));
-            case 20:
-                return Integer.valueOf(((Integer) obj).intValue() + 1);
-            case 21:
-                u uVar = (u) obj2;
-                return D5.a.N(Integer.valueOf(uVar.f39923e.a()), Integer.valueOf(uVar.f39923e.b()));
-            case 22:
-                ((Integer) obj).intValue();
-                Uc.c cVar = (Uc.c) obj2;
-                k.e(cVar, "item");
-                return cVar.f13599a;
-            case 23:
-                ((Integer) obj2).getClass();
-                w.j0(C0427b.t(1), (C0457q) obj);
-                return a10;
-            case 24:
-                ((Integer) obj2).getClass();
-                O4.c.v0(C0427b.t(1), (C0457q) obj);
-                return a10;
-            case 25:
-                ((Integer) obj2).getClass();
-                O4.c.v0(C0427b.t(1), (C0457q) obj);
-                return a10;
-            case 26:
-                g gVar = (g) obj2;
-                if (!(gVar instanceof C0)) {
-                    return obj;
-                }
-                Integer num = obj instanceof Integer ? (Integer) obj : null;
-                int iIntValue5 = num != null ? num.intValue() : 1;
-                return iIntValue5 == 0 ? gVar : Integer.valueOf(iIntValue5 + 1);
-            case 27:
-                C0 c10 = (C0) obj;
-                g gVar2 = (g) obj2;
-                if (c10 != null) {
-                    return c10;
-                }
-                if (gVar2 instanceof C0) {
-                    return (C0) gVar2;
-                }
-                return null;
-            case 28:
-                return (p159kf.v) obj;
+                wg.a aVar3 = (wg.a) obj;
+                k.e(aVar3, "$this$viewModel");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new X9.d((O) aVar3.c(w.a(O.class), null, null));
             default:
-                ((Integer) obj2).intValue();
-                return new p161l0.b(U3.f.a(1));
+                k.e((wg.a) obj, "$this$viewModel");
+                k.e((sg.a) obj2, AdvanceSetting.NETWORK_TYPE);
+                return new p372zd.a();
         }
-    }
-
-    public /* synthetic */ b(int i10, int i11) {
-        this.f12496a = i11;
     }
 }

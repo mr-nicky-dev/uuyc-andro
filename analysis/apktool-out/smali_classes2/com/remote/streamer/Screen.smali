@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/Screen;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -11,7 +11,7 @@
     }
 .end annotation
 
-.annotation runtime Lwf/h;
+.annotation runtime Lyf/h;
 .end annotation
 
 
@@ -41,7 +41,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/remote/streamer/Screen$Companion;-><init>(LOe/f;)V
+    invoke-direct {v0, v1}, Lcom/remote/streamer/Screen$Companion;-><init>(LQe/f;)V
 
     .line 5
     .line 6
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(IIILcom/remote/streamer/ScreenResolution;LAf/e0;)V
+.method public synthetic constructor <init>(IIILcom/remote/streamer/ScreenResolution;LCf/e0;)V
     .locals 1
 
     and-int/lit8 p5, p1, 0x7
@@ -76,11 +76,11 @@
     :cond_0
     sget-object p2, Lcom/remote/streamer/Screen$$serializer;->INSTANCE:Lcom/remote/streamer/Screen$$serializer;
 
-    invoke-virtual {p2}, Lcom/remote/streamer/Screen$$serializer;->getDescriptor()Lyf/g;
+    invoke-virtual {p2}, Lcom/remote/streamer/Screen$$serializer;->getDescriptor()LAf/g;
 
     move-result-object p2
 
-    invoke-static {p1, v0, p2}, LAf/T;->g(IILyf/g;)V
+    invoke-static {p1, v0, p2}, LCf/T;->g(IILAf/g;)V
 
     const/4 p1, 0x0
 
@@ -92,7 +92,7 @@
 
     const-string v0, "currentResolution"
 
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -184,7 +184,7 @@
     return-void
 .end method
 
-.method public static final synthetic write$Self$plugin_streamer_phoneProductionRelease(Lcom/remote/streamer/Screen;Lzf/b;Lyf/g;)V
+.method public static final synthetic write$Self$plugin_streamer_phoneProductionRelease(Lcom/remote/streamer/Screen;LBf/b;LAf/g;)V
     .locals 2
 
     .line 1
@@ -195,7 +195,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p1, v0, v1, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v0, v1, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 5
     .line 6
@@ -207,7 +207,7 @@
 
     .line 9
     .line 10
-    invoke-interface {p1, v0, v1, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v0, v1, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 11
     .line 12
@@ -223,7 +223,7 @@
     const/4 v1, 0x2
 
     .line 18
-    invoke-interface {p1, p2, v1, v0, p0}, Lzf/b;->D(Lyf/g;ILwf/b;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, v1, v0, p0}, LBf/b;->r(LAf/g;ILyf/b;Ljava/lang/Object;)V
 
     .line 19
     .line 20
@@ -274,7 +274,7 @@
 
     .line 2
     .line 3
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -365,7 +365,7 @@
 
     .line 30
     .line 31
-    invoke-static {v1, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 32
     .line 33

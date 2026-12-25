@@ -6,12 +6,12 @@ import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
 import com.xiaomi.channel.commonutils.logger.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class a extends SQLiteOpenHelper {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static int f32020a = 1;
+    private static int f31240a = 1;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     public static final Object f848a = new Object();
@@ -20,26 +20,26 @@ public class a extends SQLiteOpenHelper {
     private static final String[] f849a = {"package_name", "TEXT", "message_ts", " LONG DEFAULT 0 ", "bytes", " LONG DEFAULT 0 ", "network_type", " INT DEFAULT -1 ", "rcv", " INT DEFAULT -1 ", "imsi", "TEXT"};
 
     public a(Context context) {
-        super(context, "traffic.db", (SQLiteDatabase.CursorFactory) null, f32020a);
+        super(context, "traffic.db", (SQLiteDatabase.CursorFactory) null, f31240a);
     }
 
     private void a(SQLiteDatabase sQLiteDatabase) {
         StringBuilder sb2 = new StringBuilder("CREATE TABLE traffic(_id INTEGER  PRIMARY KEY ,");
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
             String[] strArr = f849a;
-            if (i10 >= strArr.length - 1) {
+            if (i7 >= strArr.length - 1) {
                 sb2.append(");");
                 sQLiteDatabase.execSQL(sb2.toString());
                 return;
             }
-            if (i10 != 0) {
+            if (i7 != 0) {
                 sb2.append(",");
             }
-            sb2.append(strArr[i10]);
+            sb2.append(strArr[i7]);
             sb2.append(" ");
-            sb2.append(strArr[i10 + 1]);
-            i10 += 2;
+            sb2.append(strArr[i7 + 1]);
+            i7 += 2;
         }
     }
 
@@ -55,6 +55,6 @@ public class a extends SQLiteOpenHelper {
     }
 
     @Override // android.database.sqlite.SQLiteOpenHelper
-    public void onUpgrade(SQLiteDatabase sQLiteDatabase, int i10, int i11) {
+    public void onUpgrade(SQLiteDatabase sQLiteDatabase, int i7, int i10) {
     }
 }

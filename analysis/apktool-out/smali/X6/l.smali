@@ -1,6 +1,6 @@
 .class public final LX6/l;
 .super Ljava/util/AbstractMap;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/io/Serializable;
@@ -37,7 +37,7 @@
 
     .line 2
     .line 3
-    const/4 v1, 0x7
+    const/4 v1, 0x6
 
     .line 4
     invoke-direct {v0, v1}, LA3/a;-><init>(I)V

@@ -3,34 +3,34 @@ package androidx.compose.ui.graphics.painter;
 import A0.AbstractC0055b;
 import N1.j;
 import N1.l;
-import Oe.k;
-import Z0.C1008f;
-import Z0.C1014l;
-import p017b1.b;
-import p017b1.d;
+import Qe.k;
+import Se.b;
+import Z0.C0975f;
+import Z0.C0981l;
+import p018b1.d;
 import p049d1.a;
-import p236q1.J;
+import p234q1.J;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class BitmapPainter extends a {
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final C1008f f18471f;
+    public final C0975f f19010f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final long f18472g;
+    public final long f19011g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public int f18473h;
+    public int f19012h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final long f18474i;
+    public final long f19013i;
     public float j;
-    public C1014l k;
+    public C0981l k;
 
-    public BitmapPainter(C1008f c1008f) {
-        this(c1008f, (((long) c1008f.f16485a.getHeight()) & 4294967295L) | (((long) c1008f.f16485a.getWidth()) << 32));
+    public BitmapPainter(C0975f c0975f) {
+        this(c0975f, (((long) c0975f.f16494a.getHeight()) & 4294967295L) | (((long) c0975f.f16494a.getWidth()) << 32));
     }
 
     @Override // p049d1.a
@@ -40,8 +40,8 @@ public final class BitmapPainter extends a {
     }
 
     @Override // p049d1.a
-    public final boolean d(C1014l c1014l) {
-        this.k = c1014l;
+    public final boolean d(C0981l c0981l) {
+        this.k = c0981l;
         return true;
     }
 
@@ -53,57 +53,57 @@ public final class BitmapPainter extends a {
             return false;
         }
         BitmapPainter bitmapPainter = (BitmapPainter) obj;
-        return k.a(this.f18471f, bitmapPainter.f18471f) && j.b(0L, 0L) && l.a(this.f18472g, bitmapPainter.f18472g) && this.f18473h == bitmapPainter.f18473h;
+        return k.a(this.f19010f, bitmapPainter.f19010f) && j.b(0L, 0L) && l.a(this.f19011g, bitmapPainter.f19011g) && this.f19012h == bitmapPainter.f19012h;
     }
 
     @Override // p049d1.a
     public final long h() {
-        return p277t5.a.N(this.f18474i);
+        return b.v(this.f19013i);
     }
 
     public final int hashCode() {
-        return Integer.hashCode(this.f18473h) + AbstractC0055b.c(AbstractC0055b.c(this.f18471f.hashCode() * 31, 31, 0L), 31, this.f18472g);
+        return Integer.hashCode(this.f19012h) + AbstractC0055b.c(AbstractC0055b.c(this.f19010f.hashCode() * 31, 31, 0L), 31, this.f19011g);
     }
 
     @Override // p049d1.a
     public final void i(J j) {
-        b bVar = j.f43215a;
+        p018b1.b bVar = j.f43688a;
         int iRound = Math.round(Float.intBitsToFloat((int) (bVar.d() >> 32)));
-        d.s0(j, this.f18471f, this.f18472g, (((long) Math.round(Float.intBitsToFloat((int) (bVar.d() & 4294967295L)))) & 4294967295L) | (((long) iRound) << 32), this.j, this.k, this.f18473h, 328);
+        d.s0(j, this.f19010f, this.f19011g, (((long) Math.round(Float.intBitsToFloat((int) (bVar.d() & 4294967295L)))) & 4294967295L) | (((long) iRound) << 32), this.j, this.k, this.f19012h, 328);
     }
 
     public final String toString() {
         String str;
         StringBuilder sb2 = new StringBuilder("BitmapPainter(image=");
-        sb2.append(this.f18471f);
+        sb2.append(this.f19010f);
         sb2.append(", srcOffset=");
         sb2.append((Object) j.e(0L));
         sb2.append(", srcSize=");
-        sb2.append((Object) l.b(this.f18472g));
+        sb2.append((Object) l.b(this.f19011g));
         sb2.append(", filterQuality=");
-        int i10 = this.f18473h;
-        if (i10 == 0) {
+        int i7 = this.f19012h;
+        if (i7 == 0) {
             str = "None";
-        } else if (i10 == 1) {
+        } else if (i7 == 1) {
             str = "Low";
-        } else if (i10 == 2) {
+        } else if (i7 == 2) {
             str = "Medium";
         } else {
-            str = i10 == 3 ? "High" : "Unknown";
+            str = i7 == 3 ? "High" : "Unknown";
         }
         sb2.append((Object) str);
         sb2.append(')');
         return sb2.toString();
     }
 
-    public BitmapPainter(C1008f c1008f, long j) {
+    public BitmapPainter(C0975f c0975f, long j) {
+        int i7;
         int i10;
-        int i11;
-        this.f18471f = c1008f;
-        this.f18472g = j;
-        this.f18473h = 1;
-        if (((int) 0) >= 0 && ((int) 0) >= 0 && (i10 = (int) (j >> 32)) >= 0 && (i11 = (int) (4294967295L & j)) >= 0 && i10 <= c1008f.f16485a.getWidth() && i11 <= c1008f.f16485a.getHeight()) {
-            this.f18474i = j;
+        this.f19010f = c0975f;
+        this.f19011g = j;
+        this.f19012h = 1;
+        if (((int) 0) >= 0 && ((int) 0) >= 0 && (i7 = (int) (j >> 32)) >= 0 && (i10 = (int) (4294967295L & j)) >= 0 && i7 <= c0975f.f16494a.getWidth() && i10 <= c0975f.f16494a.getHeight()) {
+            this.f19013i = j;
             this.j = 1.0f;
             return;
         }

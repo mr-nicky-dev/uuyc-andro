@@ -7,7 +7,7 @@ import android.os.Parcel;
 import android.os.RemoteException;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface IAlixPay extends IInterface {
     String Pay(String str) throws RemoteException;
@@ -32,7 +32,7 @@ public interface IAlixPay extends IInterface {
 
     void unregisterCallback(IRemoteServiceCallback iRemoteServiceCallback) throws RemoteException;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class Stub extends Binder implements IAlixPay {
         private static final String DESCRIPTOR = "com.alipay.android.app.IAlixPay";
         public static final int TRANSACTION_Pay = 1;
@@ -60,17 +60,17 @@ public interface IAlixPay extends IInterface {
                 return (IAlixPay) iInterfaceQueryLocalInterface;
             }
             a aVar = new a();
-            aVar.f22881a = iBinder;
+            aVar.f22111a = iBinder;
             return aVar;
         }
 
         @Override // android.os.Binder
-        public boolean onTransact(int i10, Parcel parcel, Parcel parcel2, int i11) throws RemoteException {
-            if (i10 == 1598968902) {
+        public boolean onTransact(int i7, Parcel parcel, Parcel parcel2, int i10) throws RemoteException {
+            if (i7 == 1598968902) {
                 parcel2.writeString(DESCRIPTOR);
                 return true;
             }
-            switch (i10) {
+            switch (i7) {
                 case 1:
                     parcel.enforceInterface(DESCRIPTOR);
                     String strPay = Pay(parcel.readString());
@@ -132,7 +132,7 @@ public interface IAlixPay extends IInterface {
                     parcel2.writeNoException();
                     return true;
                 default:
-                    return super.onTransact(i10, parcel, parcel2, i11);
+                    return super.onTransact(i7, parcel, parcel2, i10);
             }
         }
 

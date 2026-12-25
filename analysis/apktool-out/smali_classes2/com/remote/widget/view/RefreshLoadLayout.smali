@@ -1,10 +1,10 @@
 .class public final Lcom/remote/widget/view/RefreshLoadLayout;
 .super Landroid/widget/LinearLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lv2/q;
-.implements Lv2/n;
+.implements Lv2/p;
+.implements Lv2/m;
 .implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
 .implements Landroid/animation/Animator$AnimatorListener;
 
@@ -36,15 +36,15 @@
 
 .field public k:Z
 
-.field public l:Lde/q;
+.field public l:Lfe/q;
 
-.field public m:Lde/p;
+.field public m:Lfe/p;
 
 .field public final n:Landroid/animation/ValueAnimator;
 
-.field public final o:La3/E;
+.field public final o:La3/D;
 
-.field public final p:Lv2/o;
+.field public final p:Lv2/n;
 
 .field public q:Z
 
@@ -58,7 +58,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -115,7 +115,7 @@
 
     .line 31
     .line 32
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 33
     .line 34
@@ -124,7 +124,7 @@
 
     .line 36
     .line 37
-    new-instance v1, La3/E;
+    new-instance v1, La3/D;
 
     .line 38
     .line 39
@@ -133,20 +133,20 @@
     .line 40
     .line 41
     .line 42
-    iput-object v1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->o:La3/E;
+    iput-object v1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->o:La3/D;
 
     .line 43
     .line 44
-    new-instance v1, Lv2/o;
+    new-instance v1, Lv2/n;
 
     .line 45
     .line 46
-    invoke-direct {v1, p0}, Lv2/o;-><init>(Landroid/view/ViewGroup;)V
+    invoke-direct {v1, p0}, Lv2/n;-><init>(Landroid/view/ViewGroup;)V
 
     .line 47
     .line 48
     .line 49
-    iput-object v1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iput-object v1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 50
     .line 51
@@ -158,7 +158,7 @@
     .line 53
     .line 54
     .line 55
-    sget-object v2, LTd/c;->f:[I
+    sget-object v2, LVd/c;->f:[I
 
     .line 56
     .line 57
@@ -174,7 +174,7 @@
 
     .line 62
     .line 63
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 64
     .line 65
@@ -268,16 +268,16 @@
     .line 106
     .line 107
     .line 108
-    sget-object p1, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object p1, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 109
     .line 110
-    invoke-static {p0, v1}, Lv2/H;->l(Landroid/view/View;Z)V
+    invoke-static {p0, v1}, Lv2/F;->l(Landroid/view/View;Z)V
 
     .line 111
     .line 112
     .line 113
-    iget-object p1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object p1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 114
     .line 115
@@ -289,7 +289,7 @@
     move-result p2
 
     .line 119
-    iget-boolean v0, p1, Lv2/o;->d:Z
+    iget-boolean v0, p1, Lv2/n;->d:Z
 
     .line 120
     .line 121
@@ -297,17 +297,17 @@
 
     .line 122
     .line 123
-    iget-object v0, p1, Lv2/o;->c:Landroid/view/ViewGroup;
+    iget-object v0, p1, Lv2/n;->c:Landroid/view/ViewGroup;
 
     .line 124
     .line 125
-    invoke-static {v0}, Lv2/H;->p(Landroid/view/View;)V
+    invoke-static {v0}, Lv2/F;->p(Landroid/view/View;)V
 
     .line 126
     .line 127
     .line 128
     :cond_3
-    iput-boolean p2, p1, Lv2/o;->d:Z
+    iput-boolean p2, p1, Lv2/n;->d:Z
 
     .line 129
     .line 130
@@ -447,7 +447,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 6
     .line 7
@@ -485,7 +485,7 @@
     .locals 8
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 2
     .line 3
@@ -510,7 +510,7 @@
     move-object v6, p7
 
     .line 10
-    invoke-virtual/range {v0 .. v7}, Lv2/o;->d([IIIII[II)Z
+    invoke-virtual/range {v0 .. v7}, Lv2/n;->d([IIIII[II)Z
 
     .line 11
     .line 12
@@ -576,7 +576,7 @@
     .locals 8
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 2
     .line 3
@@ -601,7 +601,7 @@
     move v7, p6
 
     .line 10
-    invoke-virtual/range {v0 .. v7}, Lv2/o;->d([IIIII[II)Z
+    invoke-virtual/range {v0 .. v7}, Lv2/n;->d([IIIII[II)Z
 
     .line 11
     .line 12
@@ -613,11 +613,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1, p2, p3}, Lv2/o;->a(FFZ)Z
+    invoke-virtual {v0, p1, p2, p3}, Lv2/n;->a(FFZ)Z
 
     .line 4
     .line 5
@@ -632,11 +632,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1, p2}, Lv2/o;->b(FF)Z
+    invoke-virtual {v0, p1, p2}, Lv2/n;->b(FF)Z
 
     .line 4
     .line 5
@@ -654,7 +654,7 @@
     const/4 v5, 0x0
 
     .line 2
-    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 3
     .line 4
@@ -670,7 +670,7 @@
     move-object v4, p4
 
     .line 8
-    invoke-virtual/range {v0 .. v5}, Lv2/o;->c([III[II)Z
+    invoke-virtual/range {v0 .. v5}, Lv2/n;->c([III[II)Z
 
     .line 9
     .line 10
@@ -685,7 +685,7 @@
     .locals 8
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 2
     .line 3
@@ -710,7 +710,7 @@
     move-object v1, p5
 
     .line 10
-    invoke-virtual/range {v0 .. v7}, Lv2/o;->d([IIIII[II)Z
+    invoke-virtual/range {v0 .. v7}, Lv2/n;->d([IIIII[II)Z
 
     .line 11
     .line 12
@@ -729,7 +729,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -768,7 +768,7 @@
 
     .line 23
     .line 24
-    invoke-static {v0, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 25
     .line 26
@@ -777,16 +777,16 @@
 
     .line 28
     .line 29
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 30
     .line 31
     .line 32
-    iget-object p1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object p1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 33
     .line 34
-    invoke-virtual {p1, p3, p4}, Lv2/o;->g(II)Z
+    invoke-virtual {p1, p3, p4}, Lv2/n;->g(II)Z
 
     .line 35
     .line 36
@@ -820,7 +820,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -828,7 +828,7 @@
     const/4 p1, 0x1
 
     .line 7
-    iget-object p2, p0, Lcom/remote/widget/view/RefreshLoadLayout;->o:La3/E;
+    iget-object p2, p0, Lcom/remote/widget/view/RefreshLoadLayout;->o:La3/D;
 
     .line 8
     .line 9
@@ -836,7 +836,7 @@
 
     .line 10
     .line 11
-    iput p3, p2, La3/E;->b:I
+    iput p3, p2, La3/D;->b:I
 
     .line 12
     .line 13
@@ -844,7 +844,7 @@
 
     .line 14
     :cond_0
-    iput p3, p2, La3/E;->a:I
+    iput p3, p2, La3/D;->a:I
 
     .line 15
     .line 16
@@ -855,11 +855,11 @@
     .locals 8
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p2}, Lv2/o;->h(I)V
+    invoke-virtual {v0, p2}, Lv2/n;->h(I)V
 
     .line 4
     .line 5
@@ -867,7 +867,7 @@
     const/4 v0, 0x0
 
     .line 7
-    iget-object v1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->o:La3/E;
+    iget-object v1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->o:La3/D;
 
     .line 8
     .line 9
@@ -878,7 +878,7 @@
 
     .line 11
     .line 12
-    iput v0, v1, La3/E;->b:I
+    iput v0, v1, La3/D;->b:I
 
     .line 13
     .line 14
@@ -886,7 +886,7 @@
 
     .line 15
     :cond_0
-    iput v0, v1, La3/E;->a:I
+    iput v0, v1, La3/D;->a:I
 
     .line 16
     .line 17
@@ -957,7 +957,7 @@
 
     .line 50
     .line 51
-    invoke-static {v1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 52
     .line 53
@@ -966,7 +966,7 @@
 
     .line 55
     .line 56
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 57
     .line 58
@@ -1062,7 +1062,7 @@
 
     .line 103
     .line 104
-    iget-object p2, p0, Lcom/remote/widget/view/RefreshLoadLayout;->m:Lde/p;
+    iget-object p2, p0, Lcom/remote/widget/view/RefreshLoadLayout;->m:Lfe/p;
 
     .line 105
     .line 106
@@ -1070,7 +1070,7 @@
 
     .line 107
     .line 108
-    invoke-interface {p2}, Lde/p;->c()V
+    invoke-interface {p2}, Lfe/p;->d()V
 
     .line 109
     .line 110
@@ -1082,7 +1082,7 @@
 
     .line 113
     :cond_1
-    iget-object p2, p0, Lcom/remote/widget/view/RefreshLoadLayout;->l:Lde/q;
+    iget-object p2, p0, Lcom/remote/widget/view/RefreshLoadLayout;->l:Lfe/q;
 
     .line 114
     .line 115
@@ -1090,7 +1090,7 @@
 
     .line 116
     .line 117
-    invoke-interface {p2}, Lde/q;->w()V
+    invoke-interface {p2}, Lfe/q;->j()V
 
     .line 118
     .line 119
@@ -1178,7 +1178,7 @@
 
     .line 159
     .line 160
-    iget-object p2, p0, Lcom/remote/widget/view/RefreshLoadLayout;->m:Lde/p;
+    iget-object p2, p0, Lcom/remote/widget/view/RefreshLoadLayout;->m:Lfe/p;
 
     .line 161
     .line 162
@@ -1285,7 +1285,7 @@
 
     .line 212
     .line 213
-    iget-object p2, p0, Lcom/remote/widget/view/RefreshLoadLayout;->l:Lde/q;
+    iget-object p2, p0, Lcom/remote/widget/view/RefreshLoadLayout;->l:Lfe/q;
 
     .line 214
     .line 215
@@ -1293,7 +1293,7 @@
 
     .line 216
     .line 217
-    invoke-interface {p2}, Lde/q;->w()V
+    invoke-interface {p2}, Lfe/q;->j()V
 
     .line 218
     .line 219
@@ -1362,7 +1362,7 @@
     const/4 v4, 0x0
 
     .line 2
-    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object v0, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 3
     .line 4
@@ -1381,7 +1381,7 @@
 
     .line 10
     .line 11
-    invoke-virtual/range {v0 .. v5}, Lv2/o;->c([III[II)Z
+    invoke-virtual/range {v0 .. v5}, Lv2/n;->c([III[II)Z
 
     .line 12
     .line 13
@@ -1439,7 +1439,7 @@
 
     .line 38
     .line 39
-    iget-object v5, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object v5, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 40
     .line 41
@@ -1459,7 +1459,7 @@
 
     .line 46
     .line 47
-    invoke-virtual/range {v5 .. v12}, Lv2/o;->d([IIIII[II)Z
+    invoke-virtual/range {v5 .. v12}, Lv2/n;->d([IIIII[II)Z
 
     .line 48
     .line 49
@@ -1520,7 +1520,7 @@
 
     .line 75
     .line 76
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 77
     .line 78
@@ -1541,7 +1541,7 @@
 
     .line 86
     .line 87
-    iget-object v5, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object v5, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 88
     .line 89
@@ -1561,7 +1561,7 @@
 
     .line 94
     .line 95
-    invoke-virtual/range {v5 .. v12}, Lv2/o;->d([IIIII[II)Z
+    invoke-virtual/range {v5 .. v12}, Lv2/n;->d([IIIII[II)Z
 
     .line 96
     .line 97
@@ -1694,11 +1694,11 @@
     const/4 v0, 0x0
 
     .line 2
-    iget-object v1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object v1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 3
     .line 4
-    invoke-virtual {v1, v0}, Lv2/o;->f(I)Z
+    invoke-virtual {v1, v0}, Lv2/n;->f(I)Z
 
     .line 5
     .line 6
@@ -1721,7 +1721,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 6
     .line 7
@@ -1793,7 +1793,7 @@
 
     .line 18
     .line 19
-    invoke-static {v2, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 20
     .line 21
@@ -1802,7 +1802,7 @@
 
     .line 23
     .line 24
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 25
     .line 26
@@ -1904,7 +1904,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1920,7 +1920,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1933,7 +1933,7 @@
 
     .line 9
     .line 10
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 11
     .line 12
@@ -2004,7 +2004,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -2020,7 +2020,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -2065,7 +2065,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -2098,7 +2098,7 @@
 
     .line 19
     .line 20
-    invoke-static {p1, v0}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 21
     .line 22
@@ -2221,7 +2221,7 @@
 
     .line 20
     .line 21
-    invoke-static {p3}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {p3}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 22
     .line 23
@@ -2234,7 +2234,7 @@
     move-result-object p3
 
     .line 28
-    invoke-static {p3, p2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, p2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 29
     .line 30
@@ -2262,7 +2262,7 @@
 
     .line 41
     .line 42
-    invoke-static {p4}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {p4}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 43
     .line 44
@@ -2309,7 +2309,7 @@
 
     .line 65
     .line 66
-    invoke-static {p3}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {p3}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 67
     .line 68
@@ -2352,12 +2352,12 @@
     move-result-object p3
 
     .line 89
-    invoke-static {v0, p5}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, p5}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 90
     .line 91
     .line 92
-    invoke-static {p3, p4}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, p4}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 93
     .line 94
@@ -2366,7 +2366,7 @@
 
     .line 96
     .line 97
-    invoke-static {p3}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {p3}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 98
     .line 99
@@ -2445,7 +2445,7 @@
 
     .line 134
     .line 135
-    invoke-static {p3}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {p3}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 136
     .line 137
@@ -2488,12 +2488,12 @@
     move-result-object p3
 
     .line 158
-    invoke-static {v0, p5}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, p5}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 159
     .line 160
     .line 161
-    invoke-static {p3, p4}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, p4}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 162
     .line 163
@@ -2502,7 +2502,7 @@
 
     .line 165
     .line 166
-    invoke-static {p3}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {p3}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 167
     .line 168
@@ -2567,16 +2567,16 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object p1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object p1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 7
     .line 8
-    invoke-virtual {p1, p2, p3, p4}, Lv2/o;->a(FFZ)Z
+    invoke-virtual {p1, p2, p3, p4}, Lv2/n;->a(FFZ)Z
 
     .line 9
     .line 10
@@ -2595,16 +2595,16 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object p1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object p1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 7
     .line 8
-    invoke-virtual {p1, p2, p3}, Lv2/o;->b(FF)Z
+    invoke-virtual {p1, p2, p3}, Lv2/n;->b(FF)Z
 
     .line 9
     .line 10
@@ -2623,7 +2623,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -2632,7 +2632,7 @@
 
     .line 7
     .line 8
-    invoke-static {p4, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p4, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -2671,7 +2671,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -2713,7 +2713,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -2722,7 +2722,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -2746,7 +2746,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -2755,7 +2755,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -2782,7 +2782,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -2874,7 +2874,7 @@
     return-void
 .end method
 
-.method public final setRefreshLoadFullyListener(Lde/p;)V
+.method public final setRefreshLoadFullyListener(Lfe/p;)V
     .locals 1
 
     .line 1
@@ -2882,19 +2882,19 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iput-object p1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->m:Lde/p;
+    iput-object p1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->m:Lfe/p;
 
     .line 7
     .line 8
     return-void
 .end method
 
-.method public final setRefreshLoadListener(Lde/q;)V
+.method public final setRefreshLoadListener(Lfe/q;)V
     .locals 1
 
     .line 1
@@ -2902,12 +2902,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iput-object p1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->l:Lde/q;
+    iput-object p1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->l:Lfe/q;
 
     .line 7
     .line 8
@@ -2986,11 +2986,11 @@
     const/4 v0, 0x0
 
     .line 2
-    iget-object v1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object v1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 3
     .line 4
-    invoke-virtual {v1, p1, v0}, Lv2/o;->g(II)Z
+    invoke-virtual {v1, p1, v0}, Lv2/n;->g(II)Z
 
     .line 5
     .line 6
@@ -3008,11 +3008,11 @@
     const/4 v0, 0x0
 
     .line 2
-    iget-object v1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/o;
+    iget-object v1, p0, Lcom/remote/widget/view/RefreshLoadLayout;->p:Lv2/n;
 
     .line 3
     .line 4
-    invoke-virtual {v1, v0}, Lv2/o;->h(I)V
+    invoke-virtual {v1, v0}, Lv2/n;->h(I)V
 
     .line 5
     .line 6

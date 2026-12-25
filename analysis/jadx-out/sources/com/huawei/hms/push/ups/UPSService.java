@@ -16,9 +16,9 @@ import com.huawei.hms.support.log.HMSLog;
 import p209o7.b;
 import p209o7.e;
 import p209o7.g;
-import p225p7.c;
+import p223p7.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class UPSService {
     private UPSService() {
@@ -59,7 +59,7 @@ public final class UPSService {
         };
         c cVar = (c) eVarTurnOffPush;
         cVar.getClass();
-        cVar.d(new p225p7.b(g.f42773c.f42775b, bVar));
+        cVar.d(new p223p7.b(g.f43172c.f43174b, bVar));
     }
 
     public static void turnOnPush(Context context, final UPSTurnCallBack uPSTurnCallBack) {
@@ -83,7 +83,7 @@ public final class UPSService {
         };
         c cVar = (c) eVarTurnOnPush;
         cVar.getClass();
-        cVar.d(new p225p7.b(g.f42773c.f42775b, bVar));
+        cVar.d(new p223p7.b(g.f43172c.f43174b, bVar));
     }
 
     public static void unRegisterToken(Context context, UPSUnRegisterCallBack uPSUnRegisterCallBack) {

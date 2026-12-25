@@ -31,7 +31,7 @@ import java.util.regex.Pattern;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipFile;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ReadApkFileUtil {
     public static final String EMUI10_PK = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAx4nUogUyMCmzHhaEb420yvpw9zBs+ETzE9Qm77bGxl1Iml9JEkBkNTsUWOstLgUBajNhV+BAMVBHKMEdzoQbL5kIHkTgUVM65yewd+5+BhrcB9OQ3LHp+0BN6aLKZh71T4WvsvHFhfhQpShuGWkRkSaVGLFTHxX70kpWLzeZ3RtqiEUNIufPR2SFCH6EmecJ+HdkmBOh603IblCpGxwSWse0fDI98wZBEmV88RFaiYEgyiezLlWvXzqIj6I/xuyd5nGAegjH2y3cmoDE6CubecoB1jf4KdgACXgdiQ4Oc63MfLGTor3l6RCqeUk4APAMtyhK83jc72W1sdXMd/sj2wIDAQAB";
@@ -41,25 +41,25 @@ public class ReadApkFileUtil {
     public static final String KEY_SIGNATURE3 = "Signature3:";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f26454a = "ReadApkFileUtil";
+    private static final String f25683a = "ReadApkFileUtil";
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static String f26456c;
+    private static String f25685c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static String f26457d;
+    private static String f25686d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static String f26458e;
+    private static String f25687e;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final Pattern f26455b = Pattern.compile("\\s*|\t|\r|\n");
+    private static final Pattern f25684b = Pattern.compile("\\s*|\t|\r|\n");
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static String f26459f = null;
+    private static String f25688f = null;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private static String f26460g = null;
+    private static String f25689g = null;
 
     private static byte[] a(ZipFile zipFile) {
         return a(zipFile, "META-INF/MANIFEST.MF");
@@ -71,7 +71,7 @@ public class ReadApkFileUtil {
         BufferedReader bufferedReader;
         ByteArrayInputStream byteArrayInputStream;
         if (bArr == null) {
-            HMSLog.e(f26454a, "manifest is null！");
+            HMSLog.e(f25683a, "manifest is null！");
             return;
         }
         StringBuffer stringBuffer = new StringBuffer();
@@ -79,9 +79,9 @@ public class ReadApkFileUtil {
         bufferedReader = null;
         BufferedReader bufferedReader2 = null;
         BufferedReader bufferedReader3 = null;
-        f26456c = null;
-        f26457d = null;
-        f26458e = null;
+        f25685c = null;
+        f25686d = null;
+        f25687e = null;
         try {
             byteArrayInputStream = new ByteArrayInputStream(bArr);
             try {
@@ -91,16 +91,16 @@ public class ReadApkFileUtil {
                     while (strA != null) {
                         if (strA.length() != 0) {
                             if (strA.startsWith("ApkHash:")) {
-                                f26459f = a(strA.substring(strA.indexOf(Constants.COLON_SEPARATOR) + 1));
+                                f25688f = a(strA.substring(strA.indexOf(Constants.COLON_SEPARATOR) + 1));
                             }
                             if (strA.startsWith(KEY_SIGNATURE)) {
-                                f26456c = a(strA.substring(strA.indexOf(Constants.COLON_SEPARATOR) + 1));
+                                f25685c = a(strA.substring(strA.indexOf(Constants.COLON_SEPARATOR) + 1));
                                 strA = a(bufferedReader);
                             } else if (strA.startsWith(KEY_SIGNATURE2)) {
-                                f26457d = a(strA.substring(strA.indexOf(Constants.COLON_SEPARATOR) + 1));
+                                f25686d = a(strA.substring(strA.indexOf(Constants.COLON_SEPARATOR) + 1));
                                 strA = a(bufferedReader);
                             } else if (strA.startsWith(KEY_SIGNATURE3)) {
-                                f26458e = a(strA.substring(strA.indexOf(Constants.COLON_SEPARATOR) + 1));
+                                f25687e = a(strA.substring(strA.indexOf(Constants.COLON_SEPARATOR) + 1));
                                 strA = a(bufferedReader);
                             } else {
                                 stringBuffer.append(strA);
@@ -109,11 +109,11 @@ public class ReadApkFileUtil {
                         }
                         strA = a(bufferedReader);
                     }
-                    f26460g = stringBuffer.toString();
+                    f25689g = stringBuffer.toString();
                 } catch (Exception unused) {
                     bufferedReader3 = bufferedReader;
                     try {
-                        HMSLog.e(f26454a, "loadApkCert Exception!");
+                        HMSLog.e(f25683a, "loadApkCert Exception!");
                         bufferedReader = bufferedReader3;
                     } catch (Throwable th2) {
                         th = th2;
@@ -160,36 +160,36 @@ public class ReadApkFileUtil {
         }
         char[] cArr = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'};
         char[] cArr2 = new char[bArr.length * 2];
-        for (int i10 = 0; i10 < bArr.length; i10++) {
-            byte b4 = bArr[i10];
-            int i11 = i10 * 2;
-            cArr2[i11] = cArr[(b4 & 255) >>> 4];
-            cArr2[i11 + 1] = cArr[b4 & 15];
+        for (int i7 = 0; i7 < bArr.length; i7++) {
+            byte b4 = bArr[i7];
+            int i10 = i7 * 2;
+            cArr2[i10] = cArr[(b4 & 255) >>> 4];
+            cArr2[i10 + 1] = cArr[b4 & 15];
         }
         return String.valueOf(cArr2);
     }
 
     private static boolean c() {
         try {
-            if (a(Base64.decode(EMUI11_PK, 0), a(f26460g, "SHA-384"), b(f26458e), "SHA384withRSA")) {
-                HMSLog.i(f26454a, "verifyMDMSignatureV3 verify successful!");
+            if (a(Base64.decode(EMUI11_PK, 0), a(f25689g, "SHA-384"), b(f25687e), "SHA384withRSA")) {
+                HMSLog.i(f25683a, "verifyMDMSignatureV3 verify successful!");
                 return true;
             }
-            HMSLog.i(f26454a, "verifyMDMSignatureV3 verify failure!");
+            HMSLog.i(f25683a, "verifyMDMSignatureV3 verify failure!");
             return false;
         } catch (Exception e5) {
-            HMSLog.i(f26454a, "verifyMDMSignatureV3 MDM verify Exception!:" + e5.getMessage());
+            HMSLog.i(f25683a, "verifyMDMSignatureV3 MDM verify Exception!:" + e5.getMessage());
         }
     }
 
     public static boolean checkSignature() {
-        if (f26458e != null) {
+        if (f25687e != null) {
             return c();
         }
-        if (f26457d != null) {
+        if (f25686d != null) {
             return b();
         }
-        if (f26456c != null) {
+        if (f25685c != null) {
             return a();
         }
         return false;
@@ -199,7 +199,7 @@ public class ReadApkFileUtil {
         try {
             return context.getPackageManager().getApplicationInfo("com.huawei.hwid", 128).sourceDir;
         } catch (AndroidException | RuntimeException unused) {
-            HMSLog.e(f26454a, "HMS is not found!");
+            HMSLog.e(f25683a, "HMS is not found!");
             return null;
         }
     }
@@ -220,18 +220,18 @@ public class ReadApkFileUtil {
                     try {
                         zipFile.close();
                     } catch (IOException e5) {
-                        HMSLog.e(f26454a, "zipFile.close Exception!" + e5.getMessage());
+                        HMSLog.e(f25683a, "zipFile.close Exception!" + e5.getMessage());
                     }
                     z = z2;
                 } catch (Exception e8) {
                     e = e8;
                     zipFile2 = zipFile;
-                    HMSLog.e(f26454a, "isCertFound Exception!" + e.getMessage());
+                    HMSLog.e(f25683a, "isCertFound Exception!" + e.getMessage());
                     if (zipFile2 != null) {
                         try {
                             zipFile2.close();
                         } catch (IOException e10) {
-                            HMSLog.e(f26454a, "zipFile.close Exception!" + e10.getMessage());
+                            HMSLog.e(f25683a, "zipFile.close Exception!" + e10.getMessage());
                         }
                     }
                 } catch (Throwable th) {
@@ -240,7 +240,7 @@ public class ReadApkFileUtil {
                         try {
                             zipFile.close();
                         } catch (IOException e11) {
-                            HMSLog.e(f26454a, "zipFile.close Exception!" + e11.getMessage());
+                            HMSLog.e(f25683a, "zipFile.close Exception!" + e11.getMessage());
                         }
                     }
                     throw th;
@@ -276,13 +276,13 @@ public class ReadApkFileUtil {
                     MessageDigest messageDigest = MessageDigest.getInstance("SHA-256");
                     messageDigest.update(bArrA);
                     String strBytesToString = bytesToString(messageDigest.digest());
-                    String str2 = f26459f;
+                    String str2 = f25688f;
                     if (str2 == null || !str2.equals(strBytesToString)) {
                         try {
                             zipFile2.close();
                             return false;
                         } catch (Exception e5) {
-                            HMSLog.i(f26454a, "close stream Exception!" + e5.getMessage());
+                            HMSLog.i(f25683a, "close stream Exception!" + e5.getMessage());
                             return false;
                         }
                     }
@@ -290,13 +290,13 @@ public class ReadApkFileUtil {
                         zipFile2.close();
                         return true;
                     } catch (Exception e8) {
-                        HMSLog.i(f26454a, "close stream Exception!" + e8.getMessage());
+                        HMSLog.i(f25683a, "close stream Exception!" + e8.getMessage());
                         return true;
                     }
                 } catch (Exception e10) {
                     e = e10;
                     zipFile = zipFile2;
-                    HMSLog.i(f26454a, "verifyApkHash Exception!" + e.getMessage());
+                    HMSLog.i(f25683a, "verifyApkHash Exception!" + e.getMessage());
                     if (zipFile == null) {
                         return false;
                     }
@@ -304,7 +304,7 @@ public class ReadApkFileUtil {
                         zipFile.close();
                         return false;
                     } catch (Exception e11) {
-                        String str3 = f26454a;
+                        String str3 = f25683a;
                         sb2 = new StringBuilder("close stream Exception!");
                         sb2.append(e11.getMessage());
                         HMSLog.i(str3, sb2.toString());
@@ -314,7 +314,7 @@ public class ReadApkFileUtil {
                         try {
                             r4.close();
                         } catch (Exception e12) {
-                            HMSLog.i(f26454a, "close stream Exception!" + e12.getMessage());
+                            HMSLog.i(f25683a, "close stream Exception!" + e12.getMessage());
                         }
                     }
                     throw th;
@@ -368,8 +368,8 @@ public class ReadApkFileUtil {
                     try {
                         BufferedOutputStream bufferedOutputStream = new BufferedOutputStream(byteArrayOutputStream);
                         try {
-                            for (int i10 = bufferedInputStream.read(bArr, 0, 4096); i10 > 0; i10 = bufferedInputStream.read(bArr, 0, 4096)) {
-                                bufferedOutputStream.write(bArr, 0, i10);
+                            for (int i7 = bufferedInputStream.read(bArr, 0, 4096); i7 > 0; i7 = bufferedInputStream.read(bArr, 0, 4096)) {
+                                bufferedOutputStream.write(bArr, 0, i7);
                             }
                             bufferedOutputStream.flush();
                             byte[] byteArray = byteArrayOutputStream.toByteArray();
@@ -382,7 +382,7 @@ public class ReadApkFileUtil {
                             e5 = e8;
                             outputStream = bufferedOutputStream;
                             try {
-                                HMSLog.i(f26454a, "getManifestBytes Exception!" + e5.getMessage());
+                                HMSLog.i(f25683a, "getManifestBytes Exception!" + e5.getMessage());
                                 IOUtils.closeQuietly(inputStream);
                                 IOUtils.closeQuietly((InputStream) bufferedInputStream);
                                 IOUtils.closeQuietly((OutputStream) byteArrayOutputStream);
@@ -425,7 +425,7 @@ public class ReadApkFileUtil {
                     e5 = e11;
                     byteArrayOutputStream = null;
                     outputStream = byteArrayOutputStream;
-                    HMSLog.i(f26454a, "getManifestBytes Exception!" + e5.getMessage());
+                    HMSLog.i(f25683a, "getManifestBytes Exception!" + e5.getMessage());
                     IOUtils.closeQuietly(inputStream);
                     IOUtils.closeQuietly((InputStream) bufferedInputStream);
                     IOUtils.closeQuietly((OutputStream) byteArrayOutputStream);
@@ -449,7 +449,7 @@ public class ReadApkFileUtil {
                 bufferedInputStream = null;
                 byteArrayOutputStream = null;
                 outputStream = byteArrayOutputStream;
-                HMSLog.i(f26454a, "getManifestBytes Exception!" + e5.getMessage());
+                HMSLog.i(f25683a, "getManifestBytes Exception!" + e5.getMessage());
                 IOUtils.closeQuietly(inputStream);
                 IOUtils.closeQuietly((InputStream) bufferedInputStream);
                 IOUtils.closeQuietly((OutputStream) byteArrayOutputStream);
@@ -478,7 +478,7 @@ public class ReadApkFileUtil {
     @TargetApi(19)
     private static ArrayList<String> a(byte[] bArr) {
         if (bArr == null) {
-            HMSLog.e(f26454a, "manifest is null！");
+            HMSLog.e(f25683a, "manifest is null！");
             return null;
         }
         ArrayList<String> arrayList = new ArrayList<>();
@@ -512,42 +512,42 @@ public class ReadApkFileUtil {
                 throw th3;
             }
         } catch (IOException unused) {
-            HMSLog.e(f26454a, "getManifestLinesArrary IOException!");
+            HMSLog.e(f25683a, "getManifestLinesArrary IOException!");
             return null;
         }
     }
 
     private static boolean b() {
         try {
-            if (a(Base64.decode(EMUI10_PK, 0), a(f26460g, "SHA-256"), b(f26457d), "SHA256withRSA")) {
-                HMSLog.i(f26454a, "verifyMDMSignatureV2 verify successful!");
+            if (a(Base64.decode(EMUI10_PK, 0), a(f25689g, "SHA-256"), b(f25686d), "SHA256withRSA")) {
+                HMSLog.i(f25683a, "verifyMDMSignatureV2 verify successful!");
                 return true;
             }
-            HMSLog.i(f26454a, "verifyMDMSignatureV2 verify failure!");
+            HMSLog.i(f25683a, "verifyMDMSignatureV2 verify failure!");
             return false;
         } catch (Exception e5) {
-            HMSLog.i(f26454a, "verifyMDMSignatureV2 MDM verify Exception!:" + e5.getMessage());
+            HMSLog.i(f25683a, "verifyMDMSignatureV2 MDM verify Exception!:" + e5.getMessage());
         }
     }
 
     private static byte[] b(String str) {
-        int i10;
+        int i7;
         if (TextUtils.isEmpty(str)) {
             return new byte[0];
         }
         int length = str.length();
         if (length % 2 == 0) {
-            i10 = length / 2;
+            i7 = length / 2;
         } else {
-            i10 = (length / 2) + 1;
+            i7 = (length / 2) + 1;
         }
-        byte[] bArr = new byte[i10];
-        for (int i11 = 0; i11 < length; i11 += 2) {
-            int i12 = i11 + 1;
-            if (i12 < length) {
-                bArr[i11 / 2] = (byte) (Character.digit(str.charAt(i12), 16) + (Character.digit(str.charAt(i11), 16) << 4));
+        byte[] bArr = new byte[i7];
+        for (int i10 = 0; i10 < length; i10 += 2) {
+            int i11 = i10 + 1;
+            if (i11 < length) {
+                bArr[i10 / 2] = (byte) (Character.digit(str.charAt(i11), 16) + (Character.digit(str.charAt(i10), 16) << 4));
             } else {
-                bArr[i11 / 2] = (byte) (Character.digit(str.charAt(i11), 16) << 4);
+                bArr[i10 / 2] = (byte) (Character.digit(str.charAt(i10), 16) << 4);
             }
         }
         return bArr;
@@ -561,14 +561,14 @@ public class ReadApkFileUtil {
             try {
                 Collections.sort(arrayList);
                 int size = arrayList.size();
-                for (int i10 = 0; i10 < size; i10++) {
-                    String str = arrayList.get(i10);
+                for (int i7 = 0; i7 < size; i7++) {
+                    String str = arrayList.get(i7);
                     bufferedWriter.write(str, 0, str.length());
                     bufferedWriter.write("\r\n", 0, 2);
                 }
                 bufferedWriter.flush();
             } catch (Exception e5) {
-                HMSLog.i(f26454a, "getManifestBytesbySorted Exception!" + e5.getMessage());
+                HMSLog.i(f25683a, "getManifestBytesbySorted Exception!" + e5.getMessage());
             }
             return byteArrayOutputStream.toByteArray();
         } finally {
@@ -601,19 +601,19 @@ public class ReadApkFileUtil {
     }
 
     private static String a(BufferedReader bufferedReader) throws IOException {
-        int i10;
-        if (bufferedReader == null || (i10 = bufferedReader.read()) == -1) {
+        int i7;
+        if (bufferedReader == null || (i7 = bufferedReader.read()) == -1) {
             return null;
         }
         StringBuilder sb2 = new StringBuilder(10);
-        while (i10 != -1) {
-            char c10 = (char) i10;
+        while (i7 != -1) {
+            char c10 = (char) i7;
             if (c10 == '\n') {
                 break;
             }
             if (sb2.length() < 4096) {
                 sb2.append(c10);
-                i10 = bufferedReader.read();
+                i7 = bufferedReader.read();
             } else {
                 throw new IOException("cert line is too long!");
             }
@@ -624,14 +624,14 @@ public class ReadApkFileUtil {
 
     private static boolean a() {
         try {
-            if (a(b("30820122300d06092a864886f70d01010105000382010f003082010a0282010100a3d269348ac59923f65e8111c337605e29a1d1bc54fa96c1445050dd14d8d63b10f9f0230bb87ef348183660bedcabfdec045e235ed96935799fcdb4af5c97717ff3b0954eaf1b723225b3a00f81cbd67ce6dc5a4c07f7741ad3bf1913a480c6e267ab1740f409edd2dc33c8b718a8e30e56d9a93f321723c1d0c9ea62115f996812ceef186954595e39a19b74245542c407f7dddb1d12e6eedcfc0bd7cd945ef7255ad0fc9e796258e0fb5e52a23013d15033a32b4071b65f3f924ae5c5761e22327b4d2ae60f4158a5eb15565ba079de29b81540f5fbb3be101a95357f367fc661d797074ff3826950029c52223e4594673a24a334cae62d63b838ba3df9770203010001"), a(f26460g, "SHA-256"), b(f26456c), "SHA256withRSA")) {
-                HMSLog.i(f26454a, "verifyMDMSignatureV1 verify successful!");
+            if (a(b("30820122300d06092a864886f70d01010105000382010f003082010a0282010100a3d269348ac59923f65e8111c337605e29a1d1bc54fa96c1445050dd14d8d63b10f9f0230bb87ef348183660bedcabfdec045e235ed96935799fcdb4af5c97717ff3b0954eaf1b723225b3a00f81cbd67ce6dc5a4c07f7741ad3bf1913a480c6e267ab1740f409edd2dc33c8b718a8e30e56d9a93f321723c1d0c9ea62115f996812ceef186954595e39a19b74245542c407f7dddb1d12e6eedcfc0bd7cd945ef7255ad0fc9e796258e0fb5e52a23013d15033a32b4071b65f3f924ae5c5761e22327b4d2ae60f4158a5eb15565ba079de29b81540f5fbb3be101a95357f367fc661d797074ff3826950029c52223e4594673a24a334cae62d63b838ba3df9770203010001"), a(f25689g, "SHA-256"), b(f25685c), "SHA256withRSA")) {
+                HMSLog.i(f25683a, "verifyMDMSignatureV1 verify successful!");
                 return true;
             }
-            HMSLog.i(f26454a, "verifyMDMSignatureV1 verify failure!");
+            HMSLog.i(f25683a, "verifyMDMSignatureV1 verify failure!");
             return false;
         } catch (Exception e5) {
-            HMSLog.i(f26454a, "verifyMDMSignatureV1 MDM verify Exception!:" + e5.getMessage());
+            HMSLog.i(f25683a, "verifyMDMSignatureV1 MDM verify Exception!:" + e5.getMessage());
             return false;
         }
     }
@@ -654,6 +654,6 @@ public class ReadApkFileUtil {
         if (str == null) {
             return "";
         }
-        return f26455b.matcher(str).replaceAll("");
+        return f25684b.matcher(str).replaceAll("");
     }
 }

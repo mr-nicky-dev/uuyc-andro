@@ -1,13 +1,13 @@
 .class public interface abstract LS0/p;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public abstract a(LNe/d;)Z
+.method public abstract b(LPe/f;Ljava/lang/Object;)Ljava/lang/Object;
 .end method
 
-.method public abstract c(LNe/f;Ljava/lang/Object;)Ljava/lang/Object;
+.method public abstract c(LPe/d;)Z
 .end method
 
 .method public f(LS0/p;)LS0/p;

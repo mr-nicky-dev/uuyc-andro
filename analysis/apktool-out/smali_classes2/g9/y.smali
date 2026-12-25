@@ -1,71 +1,145 @@
-.class public final Lg9/y;
-.super LEe/c;
+.class public final enum Lg9/y;
+.super Ljava/lang/Enum;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public synthetic a:Ljava/lang/Object;
+# static fields
+.field public static final enum a:Lg9/y;
 
-.field public b:I
+.field public static final enum b:Lg9/y;
 
-.field public final synthetic c:Le9/B0;
+.field public static final enum c:Lg9/y;
+
+.field public static final synthetic d:[Lg9/y;
 
 
 # direct methods
-.method public constructor <init>(Le9/B0;LCe/d;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    iput-object p1, p0, Lg9/y;->c:Le9/B0;
+    new-instance v0, Lg9/y;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
+    const-string v1, "COMMON"
 
     .line 4
     .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iput-object p1, p0, Lg9/y;->a:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    iget p1, p0, Lg9/y;->b:I
-
-    .line 4
-    .line 5
-    const/high16 v0, -0x80000000
+    const/4 v2, 0x0
 
     .line 6
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 7
-    or-int/2addr p1, v0
-
     .line 8
-    iput p1, p0, Lg9/y;->b:I
-
     .line 9
+    sput-object v0, Lg9/y;->a:Lg9/y;
+
     .line 10
-    iget-object p1, p0, Lg9/y;->c:Le9/B0;
-
     .line 11
-    .line 12
-    const/4 v0, 0x0
+    new-instance v1, Lg9/y;
 
+    .line 12
     .line 13
-    invoke-virtual {p1, v0, p0}, Le9/B0;->b(Ljava/lang/Object;LCe/d;)Ljava/lang/Object;
+    const-string v2, "WARNING"
 
     .line 14
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    move-result-object p1
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
-    return-object p1
+    .line 18
+    .line 19
+    sput-object v1, Lg9/y;->b:Lg9/y;
+
+    .line 20
+    .line 21
+    new-instance v2, Lg9/y;
+
+    .line 22
+    .line 23
+    const-string v3, "ERROR"
+
+    .line 24
+    .line 25
+    const/4 v4, 0x2
+
+    .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, Lg9/y;->c:Lg9/y;
+
+    .line 30
+    .line 31
+    filled-new-array {v0, v1, v2}, [Lg9/y;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v0
+
+    .line 35
+    sput-object v0, Lg9/y;->d:[Lg9/y;
+
+    .line 36
+    .line 37
+    invoke-static {v0}, LF/h;->t([Ljava/lang/Enum;)LHe/b;
+
+    .line 38
+    .line 39
+    .line 40
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)Lg9/y;
+    .locals 1
+
+    .line 1
+    const-class v0, Lg9/y;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lg9/y;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lg9/y;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lg9/y;->d:[Lg9/y;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lg9/y;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

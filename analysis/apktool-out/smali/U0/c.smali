@@ -1,6 +1,6 @@
 .class public final LU0/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroidx/lifecycle/DefaultLifecycleObserver;
@@ -10,9 +10,9 @@
 # instance fields
 .field public final a:Landroidx/compose/ui/platform/AndroidComposeView;
 
-.field public final b:LX9/L;
+.field public final b:LYd/b;
 
-.field public c:Lio/sentry/internal/debugmeta/c;
+.field public c:LU3/e;
 
 .field public final d:Ljava/util/ArrayList;
 
@@ -22,7 +22,7 @@
 
 .field public g:Z
 
-.field public final h:Lgf/h;
+.field public final h:Ljf/h;
 
 .field public final i:Landroid/os/Handler;
 
@@ -40,7 +40,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroidx/compose/ui/platform/AndroidComposeView;LX9/L;)V
+.method public constructor <init>(Landroidx/compose/ui/platform/AndroidComposeView;LYd/b;)V
     .locals 2
 
     .line 1
@@ -53,7 +53,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, LU0/c;->b:LX9/L;
+    iput-object p2, p0, LU0/c;->b:LYd/b;
 
     .line 7
     .line 8
@@ -99,7 +99,7 @@
     const/4 v1, 0x6
 
     .line 28
-    invoke-static {p2, v1, v0}, LE/e;->f(IILgf/a;)Lgf/h;
+    invoke-static {p2, v1, v0}, LD5/a;->d(IILjf/a;)Ljf/h;
 
     .line 29
     .line 30
@@ -107,7 +107,7 @@
     move-result-object p2
 
     .line 32
-    iput-object p2, p0, LU0/c;->h:Lgf/h;
+    iput-object p2, p0, LU0/c;->h:Ljf/h;
 
     .line 33
     .line 34
@@ -140,7 +140,7 @@
 
     .line 48
     .line 49
-    invoke-static {p2, v0}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 50
     .line 51
@@ -182,7 +182,7 @@
     move-result-object p1
 
     .line 71
-    invoke-static {p2, v0}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 72
     .line 73
@@ -218,7 +218,7 @@
 
 
 # virtual methods
-.method public final a(LEe/c;)Ljava/lang/Object;
+.method public final a(LGe/c;)Ljava/lang/Object;
     .locals 7
 
     .line 1
@@ -268,7 +268,7 @@
 
     .line 21
     .line 22
-    invoke-direct {v0, p0, p1}, LU0/b;-><init>(LU0/c;LEe/c;)V
+    invoke-direct {v0, p0, p1}, LU0/b;-><init>(LU0/c;LGe/c;)V
 
     .line 23
     .line 24
@@ -278,7 +278,7 @@
 
     .line 26
     .line 27
-    sget-object v1, LDe/a;->a:LDe/a;
+    sget-object v1, LFe/a;->a:LFe/a;
 
     .line 28
     .line 29
@@ -304,11 +304,11 @@
 
     .line 38
     .line 39
-    iget-object v2, v0, LU0/b;->a:Lgf/c;
+    iget-object v2, v0, LU0/b;->a:Ljf/c;
 
     .line 40
     .line 41
-    invoke-static {p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 42
     .line 43
@@ -334,11 +334,11 @@
 
     .line 53
     :cond_2
-    iget-object v2, v0, LU0/b;->a:Lgf/c;
+    iget-object v2, v0, LU0/b;->a:Ljf/c;
 
     .line 54
     .line 55
-    invoke-static {p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 56
     .line 57
@@ -347,12 +347,12 @@
 
     .line 59
     :cond_3
-    invoke-static {p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 60
     .line 61
     .line 62
-    iget-object p1, p0, LU0/c;->h:Lgf/h;
+    iget-object p1, p0, LU0/c;->h:Ljf/h;
 
     .line 63
     .line 64
@@ -361,18 +361,18 @@
     .line 65
     .line 66
     .line 67
-    new-instance v2, Lgf/c;
+    new-instance v2, Ljf/c;
 
     .line 68
     .line 69
-    invoke-direct {v2, p1}, Lgf/c;-><init>(Lgf/h;)V
+    invoke-direct {v2, p1}, Ljf/c;-><init>(Ljf/h;)V
 
     .line 70
     .line 71
     .line 72
     :cond_4
     :goto_1
-    iput-object v2, v0, LU0/b;->a:Lgf/c;
+    iput-object v2, v0, LU0/b;->a:Ljf/c;
 
     .line 73
     .line 74
@@ -380,7 +380,7 @@
 
     .line 75
     .line 76
-    invoke-virtual {v2, v0}, Lgf/c;->b(LEe/c;)Ljava/lang/Object;
+    invoke-virtual {v2, v0}, Ljf/c;->a(LGe/c;)Ljava/lang/Object;
 
     .line 77
     .line 78
@@ -413,7 +413,7 @@
 
     .line 90
     .line 91
-    invoke-virtual {v2}, Lgf/c;->c()Ljava/lang/Object;
+    invoke-virtual {v2}, Ljf/c;->c()Ljava/lang/Object;
 
     .line 92
     .line 93
@@ -462,7 +462,7 @@
     .line 115
     .line 116
     :cond_7
-    iput-object v2, v0, LU0/b;->a:Lgf/c;
+    iput-object v2, v0, LU0/b;->a:Ljf/c;
 
     .line 117
     .line 118
@@ -474,7 +474,7 @@
 
     .line 121
     .line 122
-    invoke-static {v5, v6, v0}, Lef/D;->p(JLCe/d;)Ljava/lang/Object;
+    invoke-static {v5, v6, v0}, Lgf/D;->p(JLEe/e;)Ljava/lang/Object;
 
     .line 123
     .line 124
@@ -491,7 +491,7 @@
 
     .line 129
     :cond_8
-    sget-object p1, Lye/A;->a:Lye/A;
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 130
     .line 131
@@ -835,7 +835,7 @@
 
     .line 157
     .line 158
-    invoke-static {v1, v2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v2}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 159
     .line 160
@@ -863,7 +863,7 @@
 
     .line 171
     .line 172
-    invoke-static {v1}, Lze/l;->q0(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {v1}, LBe/m;->z0(Ljava/util/List;)Ljava/lang/Object;
 
     .line 173
     .line 174
@@ -1114,7 +1114,7 @@
 
     .line 284
     .line 285
-    invoke-static {v1, v2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v2}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 286
     .line 287
@@ -1146,7 +1146,7 @@
 
     .line 300
     .line 301
-    invoke-static {v1}, Lze/l;->q0(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {v1}, LBe/m;->z0(Ljava/util/List;)Ljava/lang/Object;
 
     .line 302
     .line 303
@@ -1183,7 +1183,7 @@
 
     .line 317
     .line 318
-    invoke-static {v2}, Lze/l;->q0(Ljava/util/List;)Ljava/lang/Object;
+    invoke-static {v2}, LBe/m;->z0(Ljava/util/List;)Ljava/lang/Object;
 
     .line 319
     .line 320
@@ -1204,7 +1204,7 @@
     .line 326
     .line 327
     :goto_a
-    invoke-static {v1, v2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v2}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 328
     .line 329
@@ -1325,7 +1325,7 @@
 
     .line 379
     .line 380
-    invoke-static {v1}, LH/b;->b(Ljava/lang/String;)LK4/a;
+    invoke-static {v1}, LH/b;->b(Ljava/lang/String;)LAe/g;
 
     .line 381
     .line 382
@@ -1519,7 +1519,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, LU0/c;->c:Lio/sentry/internal/debugmeta/c;
+    iget-object v0, p0, LU0/c;->c:LU3/e;
 
     .line 2
     .line 3
@@ -1544,7 +1544,7 @@
     .locals 10
 
     .line 1
-    iget-object v0, p0, LU0/c;->c:Lio/sentry/internal/debugmeta/c;
+    iget-object v0, p0, LU0/c;->c:LU3/e;
 
     .line 2
     .line 3
@@ -1557,7 +1557,7 @@
     .line 6
     .line 7
     :cond_0
-    iget-object v1, v0, Lio/sentry/internal/debugmeta/c;->a:Ljava/lang/Object;
+    iget-object v1, v0, LU3/e;->a:Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -1655,7 +1655,7 @@
     int-to-long v7, v7
 
     .line 53
-    invoke-virtual {v0, v7, v8}, Lio/sentry/internal/debugmeta/c;->m(J)Landroid/view/autofill/AutofillId;
+    invoke-virtual {v0, v7, v8}, LU3/e;->k(J)Landroid/view/autofill/AutofillId;
 
     .line 54
     .line 55
@@ -1692,7 +1692,7 @@
 
     .line 71
     :cond_2
-    new-instance v0, LK4/a;
+    new-instance v0, LAe/g;
 
     .line 72
     .line 73
@@ -1705,7 +1705,7 @@
 
     .line 77
     :cond_3
-    iget-object v7, v8, LU0/d;->d:LI4/c;
+    iget-object v7, v8, LU0/d;->d:Lm8/b;
 
     .line 78
     .line 79
@@ -1713,7 +1713,7 @@
 
     .line 80
     .line 81
-    iget-object v7, v7, LI4/c;->b:Ljava/lang/Object;
+    iget-object v7, v7, Lm8/b;->b:Ljava/lang/Object;
 
     .line 82
     .line 83
@@ -1768,7 +1768,7 @@
     move-result-object v1
 
     .line 107
-    iget-object v0, v0, Lio/sentry/internal/debugmeta/c;->b:Ljava/lang/Object;
+    iget-object v0, v0, LU3/e;->b:Ljava/lang/Object;
 
     .line 108
     .line 109
@@ -1816,14 +1816,14 @@
     .locals 7
 
     .line 1
-    new-instance v0, LR1/k;
+    new-instance v0, LR1/j;
 
     .line 2
     .line 3
     const/4 v1, 0x1
 
     .line 4
-    invoke-direct {v0, v1, p2, p0}, LR1/k;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p2, p0}, LR1/j;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 5
     .line 6
@@ -1917,7 +1917,7 @@
     move-result-object v5
 
     .line 49
-    invoke-interface {v0, v5, v4}, LNe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v5, v4}, LPe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 50
     .line 51
@@ -2050,7 +2050,7 @@
 
     .line 111
     .line 112
-    invoke-static {p1}, LH/b;->b(Ljava/lang/String;)LK4/a;
+    invoke-static {p1}, LH/b;->b(Ljava/lang/String;)LAe/g;
 
     .line 113
     .line 114
@@ -2094,7 +2094,7 @@
 
     .line 8
     :cond_0
-    iget-object v2, p0, LU0/c;->c:Lio/sentry/internal/debugmeta/c;
+    iget-object v2, p0, LU0/c;->c:LU3/e;
 
     .line 9
     .line 10
@@ -2109,7 +2109,7 @@
     int-to-long v3, p1
 
     .line 14
-    invoke-virtual {v2, v3, v4}, Lio/sentry/internal/debugmeta/c;->m(J)Landroid/view/autofill/AutofillId;
+    invoke-virtual {v2, v3, v4}, LU3/e;->k(J)Landroid/view/autofill/AutofillId;
 
     .line 15
     .line 16
@@ -2125,7 +2125,7 @@
 
     .line 21
     .line 22
-    iget-object v0, v2, Lio/sentry/internal/debugmeta/c;->a:Ljava/lang/Object;
+    iget-object v0, v2, LU3/e;->a:Ljava/lang/Object;
 
     .line 23
     .line 24
@@ -2152,7 +2152,7 @@
 
     .line 33
     .line 34
-    invoke-static {p1}, LH/b;->b(Ljava/lang/String;)LK4/a;
+    invoke-static {p1}, LH/b;->b(Ljava/lang/String;)LAe/g;
 
     .line 35
     .line 36
@@ -2242,7 +2242,7 @@
 
     .line 35
     .line 36
-    invoke-static {v3, v5}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v3, v5}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 37
     .line 38
@@ -2282,11 +2282,11 @@
 
     .line 54
     .line 55
-    iget-object v2, v2, Ly1/a;->b:Lye/e;
+    iget-object v2, v2, Ly1/a;->b:LAe/e;
 
     .line 56
     .line 57
-    check-cast v2, LNe/d;
+    check-cast v2, LPe/d;
 
     .line 58
     .line 59
@@ -2298,7 +2298,7 @@
 
     .line 62
     .line 63
-    invoke-interface {v2, v3}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v2, v3}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 64
     .line 65
@@ -2330,7 +2330,7 @@
 
     .line 77
     .line 78
-    invoke-static {v3, v5}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v3, v5}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 79
     .line 80
@@ -2370,11 +2370,11 @@
 
     .line 96
     .line 97
-    iget-object v2, v2, Ly1/a;->b:Lye/e;
+    iget-object v2, v2, Ly1/a;->b:LAe/e;
 
     .line 98
     .line 99
-    check-cast v2, LNe/d;
+    check-cast v2, LPe/d;
 
     .line 100
     .line 101
@@ -2386,7 +2386,7 @@
 
     .line 104
     .line 105
-    invoke-interface {v2, v3}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v2, v3}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 106
     .line 107
@@ -2404,7 +2404,7 @@
 
     .line 112
     .line 113
-    iget-object v2, v0, LU0/c;->c:Lio/sentry/internal/debugmeta/c;
+    iget-object v2, v0, LU0/c;->c:LU3/e;
 
     .line 114
     .line 115
@@ -2475,7 +2475,7 @@
     int-to-long v8, v8
 
     .line 145
-    invoke-virtual {v2, v8, v9}, Lio/sentry/internal/debugmeta/c;->m(J)Landroid/view/autofill/AutofillId;
+    invoke-virtual {v2, v8, v9}, LU3/e;->k(J)Landroid/view/autofill/AutofillId;
 
     .line 146
     .line 147
@@ -2498,7 +2498,7 @@
 
     .line 154
     .line 155
-    iget-object v2, v2, Lio/sentry/internal/debugmeta/c;->a:Ljava/lang/Object;
+    iget-object v2, v2, LU3/e;->a:Ljava/lang/Object;
 
     .line 156
     .line 157
@@ -2518,15 +2518,15 @@
     move-result-object v2
 
     .line 165
-    new-instance v5, LI4/c;
+    new-instance v5, Lm8/b;
 
     .line 166
     .line 167
-    const/16 v7, 0x1c
+    const/16 v7, 0x1b
 
     .line 168
     .line 169
-    invoke-direct {v5, v7, v2}, LI4/c;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v5, v7, v2}, Lm8/b;-><init>(ILjava/lang/Object;)V
 
     .line 170
     .line 171
@@ -2547,7 +2547,7 @@
 
     .line 177
     :cond_a
-    iget-object v2, v5, LI4/c;->b:Ljava/lang/Object;
+    iget-object v2, v5, Lm8/b;->b:Ljava/lang/Object;
 
     .line 178
     .line 179
@@ -2742,7 +2742,7 @@
     .line 269
     .line 270
     .line 271
-    invoke-static {v7, v10, v4, v9}, LP1/a;->a(Ljava/util/List;Ljava/lang/String;LNe/d;I)Ljava/lang/String;
+    invoke-static {v7, v10, v4, v9}, LP1/a;->a(Ljava/util/List;Ljava/lang/String;LPe/d;I)Ljava/lang/String;
 
     .line 272
     .line 273
@@ -2827,7 +2827,7 @@
 
     .line 311
     .line 312
-    invoke-static {v7, v10, v4, v9}, LP1/a;->a(Ljava/util/List;Ljava/lang/String;LNe/d;I)Ljava/lang/String;
+    invoke-static {v7, v10, v4, v9}, LP1/a;->a(Ljava/util/List;Ljava/lang/String;LPe/d;I)Ljava/lang/String;
 
     .line 313
     .line 314
@@ -2891,7 +2891,7 @@
     .line 342
     .line 343
     :cond_18
-    invoke-static {v2}, Lr1/F;->u(Landroidx/compose/ui/semantics/SemanticsConfiguration;)LB1/W;
+    invoke-static {v2}, Lr1/F;->u(Landroidx/compose/ui/semantics/SemanticsConfiguration;)LB1/V;
 
     .line 344
     .line 345
@@ -2903,23 +2903,23 @@
 
     .line 348
     .line 349
-    iget-object v2, v2, LB1/W;->a:LB1/V;
+    iget-object v2, v2, LB1/V;->a:LB1/U;
 
     .line 350
     .line 351
-    iget-object v7, v2, LB1/V;->b:LB1/a0;
+    iget-object v7, v2, LB1/U;->b:LB1/Z;
 
     .line 352
     .line 353
-    iget-object v2, v2, LB1/V;->g:LN1/c;
+    iget-object v2, v2, LB1/U;->g:LN1/c;
 
     .line 354
     .line 355
-    iget-object v7, v7, LB1/a0;->a:LB1/P;
+    iget-object v7, v7, LB1/Z;->a:LB1/O;
 
     .line 356
     .line 357
-    iget-wide v7, v7, LB1/P;->b:J
+    iget-wide v7, v7, LB1/O;->b:J
 
     .line 358
     .line 359
@@ -3089,7 +3089,7 @@
 
     .line 432
     .line 433
-    invoke-direct/range {v5 .. v10}, LU0/d;-><init>(IJLU0/e;LI4/c;)V
+    invoke-direct/range {v5 .. v10}, LU0/d;-><init>(IJLU0/e;Lm8/b;)V
 
     .line 434
     .line 435
@@ -3241,7 +3241,7 @@
     const/4 v6, 0x0
 
     .line 17
-    invoke-direct/range {v1 .. v6}, LU0/d;-><init>(IJLU0/e;LI4/c;)V
+    invoke-direct/range {v1 .. v6}, LU0/d;-><init>(IJLU0/e;Lm8/b;)V
 
     .line 18
     .line 19
@@ -3572,11 +3572,11 @@
     .locals 1
 
     .line 1
-    iget-object p1, p0, LU0/c;->b:LX9/L;
+    iget-object p1, p0, LU0/c;->b:LYd/b;
 
     .line 2
     .line 3
-    invoke-virtual {p1}, LX9/L;->invoke()Ljava/lang/Object;
+    invoke-virtual {p1}, LYd/b;->invoke()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -3584,11 +3584,11 @@
     move-result-object p1
 
     .line 7
-    check-cast p1, Lio/sentry/internal/debugmeta/c;
+    check-cast p1, LU3/e;
 
     .line 8
     .line 9
-    iput-object p1, p0, LU0/c;->c:Lio/sentry/internal/debugmeta/c;
+    iput-object p1, p0, LU0/c;->c:LU3/e;
 
     .line 10
     .line 11
@@ -3665,7 +3665,7 @@
     const/4 p1, 0x0
 
     .line 18
-    iput-object p1, p0, LU0/c;->c:Lio/sentry/internal/debugmeta/c;
+    iput-object p1, p0, LU0/c;->c:LU3/e;
 
     .line 19
     .line 20
@@ -3699,7 +3699,7 @@
     const/4 p1, 0x0
 
     .line 9
-    iput-object p1, p0, LU0/c;->c:Lio/sentry/internal/debugmeta/c;
+    iput-object p1, p0, LU0/c;->c:LU3/e;
 
     .line 10
     .line 11

@@ -1,17 +1,17 @@
 .class public final Lp4/r;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/AutoCloseable;
 
 
 # instance fields
-.field public final a:LUf/l;
+.field public final a:LWf/l;
 
 
 # direct methods
-.method public synthetic constructor <init>(LUf/l;)V
+.method public synthetic constructor <init>(LWf/l;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lp4/r;->a:LUf/l;
+    iput-object p1, p0, Lp4/r;->a:LWf/l;
 
     .line 5
     .line 6
@@ -33,7 +33,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lp4/r;->a:LUf/l;
+    iget-object v0, p0, Lp4/r;->a:LWf/l;
 
     .line 2
     .line 3
@@ -65,15 +65,15 @@
 
     .line 7
     .line 8
-    iget-object p1, p1, Lp4/r;->a:LUf/l;
+    iget-object p1, p1, Lp4/r;->a:LWf/l;
 
     .line 9
     .line 10
-    iget-object v0, p0, Lp4/r;->a:LUf/l;
+    iget-object v0, p0, Lp4/r;->a:LWf/l;
 
     .line 11
     .line 12
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 13
     .line 14
@@ -103,7 +103,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lp4/r;->a:LUf/l;
+    iget-object v0, p0, Lp4/r;->a:LWf/l;
 
     .line 2
     .line 3
@@ -135,7 +135,7 @@
     .line 6
     .line 7
     .line 8
-    iget-object v1, p0, Lp4/r;->a:LUf/l;
+    iget-object v1, p0, Lp4/r;->a:LWf/l;
 
     .line 9
     .line 10

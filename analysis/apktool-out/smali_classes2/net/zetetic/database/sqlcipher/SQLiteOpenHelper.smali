@@ -1,6 +1,6 @@
 .class public abstract Lnet/zetetic/database/sqlcipher/SQLiteOpenHelper;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ln3/d;
@@ -250,7 +250,7 @@
 
 
 # virtual methods
-.method public final P()Ln3/a;
+.method public final H()Ln3/a;
     .locals 1
 
     .line 1
@@ -354,7 +354,7 @@
 
     .line 30
     .line 31
-    invoke-virtual {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->H()Z
+    invoke-virtual {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->P()Z
 
     .line 32
     .line 33
@@ -418,7 +418,7 @@
     .line 57
     .line 58
     :try_start_1
-    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->H()Z
+    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->P()Z
 
     .line 59
     .line 60
@@ -430,7 +430,7 @@
 
     .line 63
     .line 64
-    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->d0()V
+    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->b0()V
 
     .line 65
     .line 66
@@ -478,7 +478,7 @@
 
     .line 85
     .line 86
-    invoke-static/range {v12 .. v17}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->L(ILjava/lang/String;Lnet/zetetic/database/DatabaseErrorHandler;Lnet/zetetic/database/sqlcipher/SQLiteDatabase$CursorFactory;Lnet/zetetic/database/sqlcipher/SQLiteDatabaseHook;[B)Lnet/zetetic/database/sqlcipher/SQLiteDatabase;
+    invoke-static/range {v12 .. v17}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->Y(ILjava/lang/String;Lnet/zetetic/database/DatabaseErrorHandler;Lnet/zetetic/database/sqlcipher/SQLiteDatabase$CursorFactory;Lnet/zetetic/database/sqlcipher/SQLiteDatabaseHook;[B)Lnet/zetetic/database/sqlcipher/SQLiteDatabase;
 
     .line 87
     .line 88
@@ -640,7 +640,7 @@
 
     .line 158
     .line 159
-    invoke-static/range {v12 .. v17}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->L(ILjava/lang/String;Lnet/zetetic/database/DatabaseErrorHandler;Lnet/zetetic/database/sqlcipher/SQLiteDatabase$CursorFactory;Lnet/zetetic/database/sqlcipher/SQLiteDatabaseHook;[B)Lnet/zetetic/database/sqlcipher/SQLiteDatabase;
+    invoke-static/range {v12 .. v17}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->Y(ILjava/lang/String;Lnet/zetetic/database/DatabaseErrorHandler;Lnet/zetetic/database/sqlcipher/SQLiteDatabase$CursorFactory;Lnet/zetetic/database/sqlcipher/SQLiteDatabaseHook;[B)Lnet/zetetic/database/sqlcipher/SQLiteDatabase;
 
     .line 160
     .line 161
@@ -739,7 +739,7 @@
 
     .line 206
     .line 207
-    invoke-static/range {v12 .. v17}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->L(ILjava/lang/String;Lnet/zetetic/database/DatabaseErrorHandler;Lnet/zetetic/database/sqlcipher/SQLiteDatabase$CursorFactory;Lnet/zetetic/database/sqlcipher/SQLiteDatabaseHook;[B)Lnet/zetetic/database/sqlcipher/SQLiteDatabase;
+    invoke-static/range {v12 .. v17}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->Y(ILjava/lang/String;Lnet/zetetic/database/DatabaseErrorHandler;Lnet/zetetic/database/sqlcipher/SQLiteDatabase$CursorFactory;Lnet/zetetic/database/sqlcipher/SQLiteDatabaseHook;[B)Lnet/zetetic/database/sqlcipher/SQLiteDatabase;
 
     .line 208
     .line 209
@@ -754,7 +754,7 @@
     .line 212
     .line 213
     .line 214
-    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->D()I
+    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->L()I
 
     .line 215
     .line 216
@@ -773,7 +773,7 @@
     .line 221
     .line 222
     :try_start_4
-    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->H()Z
+    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->P()Z
 
     .line 223
     .line 224
@@ -819,7 +819,7 @@
     .line 244
     .line 245
     .line 246
-    invoke-static {v2}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->j(Ljava/io/File;)Z
+    invoke-static {v2}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->i(Ljava/io/File;)Z
 
     .line 247
     .line 248
@@ -920,7 +920,7 @@
     const/4 v4, 0x1
 
     .line 295
-    invoke-virtual {v7, v4}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->i(Z)V
+    invoke-virtual {v7, v4}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->h(Z)V
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_0
 
@@ -961,7 +961,7 @@
 
     .line 312
     :cond_d
-    invoke-virtual {v1, v7, v0, v2}, Lnet/zetetic/database/sqlcipher/SQLiteOpenHelper;->j(Lnet/zetetic/database/sqlcipher/SQLiteDatabase;II)V
+    invoke-virtual {v1, v7, v0, v2}, Lnet/zetetic/database/sqlcipher/SQLiteOpenHelper;->i(Lnet/zetetic/database/sqlcipher/SQLiteDatabase;II)V
 
     .line 313
     .line 314
@@ -1001,12 +1001,12 @@
     const/4 v2, 0x0
 
     .line 333
-    invoke-virtual {v7, v0, v2}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->x(Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v7, v0, v2}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->D(Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 334
     .line 335
     .line 336
-    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->G()V
+    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->B()V
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_1
 
@@ -1014,7 +1014,7 @@
     .line 338
     .line 339
     :try_start_7
-    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->R()V
+    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->M()V
 
     .line 340
     .line 341
@@ -1023,7 +1023,7 @@
 
     .line 343
     :goto_7
-    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->R()V
+    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->M()V
 
     .line 344
     .line 345
@@ -1045,7 +1045,7 @@
     .line 352
     .line 353
     .line 354
-    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->D()I
+    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->L()I
 
     .line 355
     .line 356
@@ -1104,12 +1104,12 @@
     .line 385
     :cond_f
     :goto_8
-    invoke-virtual {v1, v7}, Lnet/zetetic/database/sqlcipher/SQLiteOpenHelper;->i(Lnet/zetetic/database/sqlcipher/SQLiteDatabase;)V
+    invoke-virtual {v1, v7}, Lnet/zetetic/database/sqlcipher/SQLiteOpenHelper;->h(Lnet/zetetic/database/sqlcipher/SQLiteDatabase;)V
 
     .line 386
     .line 387
     .line 388
-    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->H()Z
+    invoke-virtual {v7}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->P()Z
 
     .line 389
     .line 390
@@ -1362,14 +1362,14 @@
     throw p1
 .end method
 
-.method public i(Lnet/zetetic/database/sqlcipher/SQLiteDatabase;)V
+.method public h(Lnet/zetetic/database/sqlcipher/SQLiteDatabase;)V
     .locals 0
 
     .line 1
     return-void
 .end method
 
-.method public abstract j(Lnet/zetetic/database/sqlcipher/SQLiteDatabase;II)V
+.method public abstract i(Lnet/zetetic/database/sqlcipher/SQLiteDatabase;II)V
 .end method
 
 .method public final setWriteAheadLoggingEnabled(Z)V
@@ -1412,7 +1412,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->H()Z
+    invoke-virtual {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->P()Z
 
     .line 19
     .line 20
@@ -1432,7 +1432,7 @@
 
     .line 27
     .line 28
-    invoke-virtual {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->w()V
+    invoke-virtual {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->y()V
 
     .line 29
     .line 30
@@ -1452,7 +1452,7 @@
 
     .line 35
     .line 36
-    invoke-virtual {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->k()V
+    invoke-virtual {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->j()V
 
     .line 37
     .line 38

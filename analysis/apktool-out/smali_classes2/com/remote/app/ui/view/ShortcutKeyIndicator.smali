@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/view/ShortcutKeyIndicator;
 .super Landroid/view/View;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -43,7 +43,7 @@
 
     .line 10
     .line 11
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 12
     .line 13
@@ -52,7 +52,7 @@
 
     .line 15
     .line 16
-    invoke-static {v0, v1}, Lm5/e;->F(Landroid/content/res/Resources;F)F
+    invoke-static {v0, v1}, LD5/a;->E(Landroid/content/res/Resources;F)F
 
     .line 17
     .line 18
@@ -73,7 +73,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5

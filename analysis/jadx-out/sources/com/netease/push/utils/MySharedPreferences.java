@@ -4,9 +4,9 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import java.util.Map;
 import java.util.Set;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MySharedPreferences implements SharedPreferences, SharedPreferences.Editor {
     public static final String TAG = "NGPush_MySharedPreferences";
@@ -40,7 +40,7 @@ public class MySharedPreferences implements SharedPreferences, SharedPreferences
     @Override // android.content.SharedPreferences
     public boolean getBoolean(String str, boolean z) {
         try {
-            z = Boolean.parseBoolean(FileUtils.read(this.context, AbstractC2594p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), z + ""));
+            z = Boolean.parseBoolean(FileUtils.read(this.context, AbstractC2552p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), z + ""));
         } catch (Exception e5) {
             PushLog.e(TAG, e5.toString());
         }
@@ -51,7 +51,7 @@ public class MySharedPreferences implements SharedPreferences, SharedPreferences
     @Override // android.content.SharedPreferences
     public float getFloat(String str, float f10) {
         try {
-            f10 = Float.parseFloat(FileUtils.read(this.context, AbstractC2594p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), f10 + ""));
+            f10 = Float.parseFloat(FileUtils.read(this.context, AbstractC2552p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), f10 + ""));
         } catch (Exception e5) {
             PushLog.e(TAG, e5.toString());
         }
@@ -60,20 +60,20 @@ public class MySharedPreferences implements SharedPreferences, SharedPreferences
     }
 
     @Override // android.content.SharedPreferences
-    public int getInt(String str, int i10) {
+    public int getInt(String str, int i7) {
         try {
-            i10 = Integer.parseInt(FileUtils.read(this.context, AbstractC2594p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), i10 + ""));
+            i7 = Integer.parseInt(FileUtils.read(this.context, AbstractC2552p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), i7 + ""));
         } catch (Exception e5) {
             PushLog.e(TAG, e5.toString());
         }
-        PushLog.d(TAG, "getInt, key:" + str + ", value:" + i10);
-        return i10;
+        PushLog.d(TAG, "getInt, key:" + str + ", value:" + i7);
+        return i7;
     }
 
     @Override // android.content.SharedPreferences
     public long getLong(String str, long j) {
         try {
-            j = Long.parseLong(FileUtils.read(this.context, AbstractC2594p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), j + ""));
+            j = Long.parseLong(FileUtils.read(this.context, AbstractC2552p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), j + ""));
         } catch (Exception e5) {
             PushLog.e(TAG, e5.toString());
         }
@@ -83,7 +83,7 @@ public class MySharedPreferences implements SharedPreferences, SharedPreferences
 
     @Override // android.content.SharedPreferences
     public String getString(String str, String str2) {
-        String str3 = FileUtils.read(this.context, AbstractC2594p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), str2 + "");
+        String str3 = FileUtils.read(this.context, AbstractC2552p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), str2 + "");
         if (str3 != null) {
             str2 = str3;
         }
@@ -98,35 +98,35 @@ public class MySharedPreferences implements SharedPreferences, SharedPreferences
 
     @Override // android.content.SharedPreferences.Editor
     public SharedPreferences.Editor putBoolean(String str, boolean z) {
-        FileUtils.write(this.context, AbstractC2594p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), z + "");
+        FileUtils.write(this.context, AbstractC2552p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), z + "");
         PushLog.d(TAG, "putBoolean, key:" + str + ", value:" + z);
         return this;
     }
 
     @Override // android.content.SharedPreferences.Editor
     public SharedPreferences.Editor putFloat(String str, float f10) {
-        FileUtils.write(this.context, AbstractC2594p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), f10 + "");
+        FileUtils.write(this.context, AbstractC2552p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), f10 + "");
         PushLog.d(TAG, "putFloat, key:" + str + ", value:" + f10);
         return this;
     }
 
     @Override // android.content.SharedPreferences.Editor
-    public SharedPreferences.Editor putInt(String str, int i10) {
-        FileUtils.write(this.context, AbstractC2594p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), i10 + "");
-        PushLog.d(TAG, "putInt, key:" + str + ", value:" + i10);
+    public SharedPreferences.Editor putInt(String str, int i7) {
+        FileUtils.write(this.context, AbstractC2552p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), i7 + "");
+        PushLog.d(TAG, "putInt, key:" + str + ", value:" + i7);
         return this;
     }
 
     @Override // android.content.SharedPreferences.Editor
     public SharedPreferences.Editor putLong(String str, long j) {
-        FileUtils.write(this.context, AbstractC2594p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), j + "");
+        FileUtils.write(this.context, AbstractC2552p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), j + "");
         PushLog.d(TAG, "putLong, key:" + str + ", value:" + j);
         return this;
     }
 
     @Override // android.content.SharedPreferences.Editor
     public SharedPreferences.Editor putString(String str, String str2) {
-        FileUtils.write(this.context, AbstractC2594p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), str2 + "");
+        FileUtils.write(this.context, AbstractC2552p.g(new StringBuilder(), this.m_packagename, PushConstantsImpl.KEY_SEPARATOR, str), str2 + "");
         PushLog.d(TAG, "putString, key:" + str + ", value:" + str2);
         return this;
     }

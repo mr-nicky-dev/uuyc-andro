@@ -3,6 +3,7 @@ package com.meizu.cloud.pushsdk.handler.a.b;
 import A0.AbstractC0055b;
 import android.os.Environment;
 import com.meizu.cloud.pushinternal.DebugLogger;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.tencent.mm.opensdk.constants.ConstantsAPI;
 import java.io.BufferedInputStream;
 import java.io.BufferedOutputStream;
@@ -15,16 +16,15 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipOutputStream;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final File f26995a;
+    private final File f26224a;
 
     public b(String str) {
-        this.f26995a = new File(str);
+        this.f26224a = new File(str);
     }
 
     private void a(File file, ZipOutputStream zipOutputStream, String str) throws Exception {
@@ -40,12 +40,12 @@ public class b {
             }
             return;
         }
-        StringBuilder sbK = c0.k("current file ", string, "/");
-        sbK.append(file.getName());
-        sbK.append(" size is ");
-        sbK.append(file.length() / ConstantsAPI.AppSupportContentFlag.MMAPP_SUPPORT_XLS);
-        sbK.append("KB");
-        DebugLogger.i("ZipTask", sbK.toString());
+        StringBuilder sbJ = e.j("current file ", string, "/");
+        sbJ.append(file.getName());
+        sbJ.append(" size is ");
+        sbJ.append(file.length() / ConstantsAPI.AppSupportContentFlag.MMAPP_SUPPORT_XLS);
+        sbJ.append("KB");
+        DebugLogger.i("ZipTask", sbJ.toString());
         if (file.length() >= 10485760) {
             return;
         }
@@ -53,14 +53,14 @@ public class b {
         BufferedInputStream bufferedInputStream = new BufferedInputStream(new FileInputStream(file), 1048576);
         zipOutputStream.putNextEntry(new ZipEntry(string));
         while (true) {
-            int i10 = bufferedInputStream.read(bArr);
-            if (i10 == -1) {
+            int i7 = bufferedInputStream.read(bArr);
+            if (i7 == -1) {
                 bufferedInputStream.close();
                 zipOutputStream.flush();
                 zipOutputStream.closeEntry();
                 return;
             }
-            zipOutputStream.write(bArr, 0, i10);
+            zipOutputStream.write(bArr, 0, i7);
         }
     }
 
@@ -74,8 +74,8 @@ public class b {
     }
 
     public void a(List<String> list) throws Exception {
-        if (!this.f26995a.exists()) {
-            this.f26995a.getParentFile().mkdirs();
+        if (!this.f26224a.exists()) {
+            this.f26224a.getParentFile().mkdirs();
         }
         ArrayList arrayList = new ArrayList();
         String absolutePath = Environment.getExternalStorageDirectory().getAbsolutePath();
@@ -86,6 +86,6 @@ public class b {
                 arrayList.add(file);
             }
         }
-        a(arrayList, this.f26995a);
+        a(arrayList, this.f26224a);
     }
 }

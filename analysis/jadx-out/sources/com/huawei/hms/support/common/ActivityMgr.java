@@ -6,13 +6,13 @@ import android.os.Bundle;
 import com.huawei.hms.support.log.HMSLog;
 import java.lang.ref.WeakReference;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ActivityMgr implements Application.ActivityLifecycleCallbacks {
     public static final ActivityMgr INST = new ActivityMgr();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private WeakReference<Activity> f26339a;
+    private WeakReference<Activity> f25568a;
 
     private ActivityMgr() {
     }
@@ -25,12 +25,12 @@ public final class ActivityMgr implements Application.ActivityLifecycleCallbacks
     }
 
     public Activity getCurrentActivity() {
-        if (this.f26339a == null) {
-            HMSLog.i("ActivityMgr", "mCurrentActivity is " + this.f26339a);
+        if (this.f25568a == null) {
+            HMSLog.i("ActivityMgr", "mCurrentActivity is " + this.f25568a);
             return null;
         }
-        HMSLog.i("ActivityMgr", "mCurrentActivity.get() is " + this.f26339a.get());
-        return this.f26339a.get();
+        HMSLog.i("ActivityMgr", "mCurrentActivity.get() is " + this.f25568a.get());
+        return this.f25568a.get();
     }
 
     public void init(Application application) {
@@ -47,19 +47,19 @@ public final class ActivityMgr implements Application.ActivityLifecycleCallbacks
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public void onActivityCreated(Activity activity, Bundle bundle) {
         HMSLog.d("ActivityMgr", "onCreated:" + a(activity));
-        this.f26339a = new WeakReference<>(activity);
+        this.f25568a = new WeakReference<>(activity);
     }
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public void onActivityResumed(Activity activity) {
         HMSLog.d("ActivityMgr", "onResumed:" + a(activity));
-        this.f26339a = new WeakReference<>(activity);
+        this.f25568a = new WeakReference<>(activity);
     }
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public void onActivityStarted(Activity activity) {
         HMSLog.d("ActivityMgr", "onStarted:" + a(activity));
-        this.f26339a = new WeakReference<>(activity);
+        this.f25568a = new WeakReference<>(activity);
     }
 
     @Override // android.app.Application.ActivityLifecycleCallbacks

@@ -1,6 +1,6 @@
 .class public Landroidx/lifecycle/F;
 .super Landroidx/lifecycle/C;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
@@ -96,7 +96,7 @@
 
     .line 19
     :cond_1
-    invoke-static {}, Lo/a;->X()Lo/a;
+    invoke-static {}, Lo/a;->K0()Lo/a;
 
     .line 20
     .line 21
@@ -144,7 +144,7 @@
     move-result-object v2
 
     .line 42
-    invoke-static {v2}, Lo/b;->X(Landroid/os/Looper;)Landroid/os/Handler;
+    invoke-static {v2}, Lo/b;->K0(Landroid/os/Looper;)Landroid/os/Handler;
 
     .line 43
     .line 44

@@ -1,6 +1,6 @@
 .class public final Lio/sentry/UncaughtExceptionHandlerIntegration;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/o0;
@@ -96,7 +96,7 @@
 
     .line 26
     .line 27
-    invoke-interface {v0, v1, v3, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, v3, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 28
     .line 29
@@ -105,7 +105,7 @@
     return-void
 .end method
 
-.method public final j(Lio/sentry/o2;)V
+.method public final i(Lio/sentry/o2;)V
     .locals 5
 
     .line 1
@@ -140,7 +140,7 @@
 
     .line 15
     .line 16
-    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 17
     .line 18
@@ -212,7 +212,7 @@
 
     .line 50
     .line 51
-    invoke-interface {p1, v0, v3, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v3, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 52
     .line 53
@@ -312,7 +312,7 @@
 
     .line 102
     .line 103
-    invoke-interface {v2, v0, v3, v4}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v2, v0, v3, v4}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 104
     .line 105
@@ -372,7 +372,7 @@
 
     .line 131
     .line 132
-    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 133
     .line 134
@@ -381,7 +381,7 @@
 
     .line 136
     .line 137
-    invoke-static {p1}, LZ4/a;->p(Ljava/lang/String;)V
+    invoke-static {p1}, Lfb/a;->e(Ljava/lang/String;)V
 
     .line 138
     .line 139
@@ -433,7 +433,7 @@
 
     .line 19
     .line 20
-    invoke-interface {v0, v1, v2, v4}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, v2, v4}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 21
     .line 22
@@ -564,7 +564,7 @@
     .line 85
     :cond_0
     :goto_0
-    invoke-static {v0}, LY4/b;->m(Ljava/lang/Object;)Lio/sentry/G;
+    invoke-static {v0}, Landroidx/leanback/widget/f0;->m(Ljava/lang/Object;)Lio/sentry/G;
 
     .line 86
     .line 87
@@ -681,7 +681,7 @@
     move-result-object v1
 
     .line 143
-    invoke-interface {v0, v2, v4, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v2, v4, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -712,7 +712,7 @@
 
     .line 156
     .line 157
-    invoke-interface {v1, v2, v4, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v1, v2, v4, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 158
     .line 159
@@ -751,7 +751,7 @@
 
     .line 175
     .line 176
-    invoke-interface {v0, v1, v2, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, v2, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 177
     .line 178

@@ -21,12 +21,12 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ek implements LoggerInterface {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile ek f31225a;
+    private static volatile ek f30442a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Context f252a;
@@ -35,7 +35,7 @@ public class ek implements LoggerInterface {
     private Handler f253a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f31226b;
+    private String f30443b;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static final SimpleDateFormat f250a = new SimpleDateFormat("yyyy-MM-dd HH:mm:ss aaa");
@@ -51,7 +51,7 @@ public class ek implements LoggerInterface {
         if (context.getApplicationContext() != null) {
             this.f252a = context.getApplicationContext();
         }
-        this.f31226b = this.f252a.getPackageName() + Constants.ACCEPT_TIME_SEPARATOR_SERVER + Process.myPid();
+        this.f30443b = this.f252a.getPackageName() + Constants.ACCEPT_TIME_SEPARATOR_SERVER + Process.myPid();
         HandlerThread handlerThread = new HandlerThread("Log2FileHandlerThread");
         handlerThread.start();
         this.f253a = new Handler(handlerThread.getLooper());
@@ -64,7 +64,7 @@ public class ek implements LoggerInterface {
 
     @Override // com.xiaomi.channel.commonutils.logger.LoggerInterface
     public final void setTag(String str) {
-        this.f31226b = str;
+        this.f30443b = str;
     }
 
     @Override // com.xiaomi.channel.commonutils.logger.LoggerInterface
@@ -73,34 +73,34 @@ public class ek implements LoggerInterface {
     }
 
     public static ek a(Context context) {
-        if (f31225a == null) {
+        if (f30442a == null) {
             synchronized (ek.class) {
                 try {
-                    if (f31225a == null) {
-                        f31225a = new ek(context);
+                    if (f30442a == null) {
+                        f30442a = new ek(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f31225a;
+        return f30442a;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m384a() throws Throwable {
+    public void m383a() throws Throwable {
         FileLock fileLockLock;
         RandomAccessFile randomAccessFile;
         BufferedWriter bufferedWriter = null;
         try {
             File file = new File(this.f252a.getFilesDir(), f249a);
-            if (!w.m878a(file)) {
-                Log.w(this.f31226b, "Cannot wirte internal file: " + file);
+            if (!w.m877a(file)) {
+                Log.w(this.f30443b, "Cannot wirte internal file: " + file);
                 return;
             }
             if ((!file.exists() || !file.isDirectory()) && !file.mkdirs()) {
-                Log.w(this.f31226b, "Create mipushlog directory fail.");
+                Log.w(this.f30443b, "Create mipushlog directory fail.");
                 return;
             }
             File file2 = new File(file, "log.lock");
@@ -124,19 +124,19 @@ public class ek implements LoggerInterface {
                             } catch (Exception e5) {
                                 e = e5;
                                 bufferedWriter = bufferedWriter2;
-                                Log.e(this.f31226b, "", e);
+                                Log.e(this.f30443b, "", e);
                                 if (bufferedWriter != null) {
                                     try {
                                         bufferedWriter.close();
                                     } catch (IOException e8) {
-                                        Log.e(this.f31226b, "", e8);
+                                        Log.e(this.f30443b, "", e8);
                                     }
                                 }
                                 if (fileLockLock != null && fileLockLock.isValid()) {
                                     try {
                                         fileLockLock.release();
                                     } catch (IOException e10) {
-                                        Log.e(this.f31226b, "", e10);
+                                        Log.e(this.f30443b, "", e10);
                                     }
                                 }
                                 if (randomAccessFile == null) {
@@ -149,14 +149,14 @@ public class ek implements LoggerInterface {
                                     try {
                                         bufferedWriter.close();
                                     } catch (IOException e11) {
-                                        Log.e(this.f31226b, "", e11);
+                                        Log.e(this.f30443b, "", e11);
                                     }
                                 }
                                 if (fileLockLock != null && fileLockLock.isValid()) {
                                     try {
                                         fileLockLock.release();
                                     } catch (IOException e12) {
-                                        Log.e(this.f31226b, "", e12);
+                                        Log.e(this.f30443b, "", e12);
                                     }
                                 }
                                 if (randomAccessFile != null) {
@@ -164,7 +164,7 @@ public class ek implements LoggerInterface {
                                         randomAccessFile.close();
                                         throw th;
                                     } catch (IOException e13) {
-                                        Log.e(this.f31226b, "", e13);
+                                        Log.e(this.f30443b, "", e13);
                                         throw th;
                                     }
                                 }
@@ -185,7 +185,7 @@ public class ek implements LoggerInterface {
                             try {
                                 fileLockLock.release();
                             } catch (IOException e14) {
-                                Log.e(this.f31226b, "", e14);
+                                Log.e(this.f30443b, "", e14);
                             }
                         }
                     } catch (Exception e15) {
@@ -204,7 +204,7 @@ public class ek implements LoggerInterface {
             try {
                 randomAccessFile.close();
             } catch (IOException e17) {
-                Log.e(this.f31226b, "", e17);
+                Log.e(this.f30443b, "", e17);
             }
         } catch (Exception e18) {
             e = e18;

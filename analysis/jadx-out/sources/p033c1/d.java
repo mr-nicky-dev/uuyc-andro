@@ -1,34 +1,35 @@
 package p033c1;
 
+import Bg.D;
 import N1.c;
 import N1.m;
-import Z0.C1014l;
-import Z0.InterfaceC1018p;
+import Z0.C0981l;
+import Z0.InterfaceC0985p;
 import android.graphics.Matrix;
 import android.graphics.Outline;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final c f22219a = c.f22218a;
+    public static final c f21502a = c.f21501a;
 
-    float A();
+    void A(boolean z);
 
-    void B(boolean z);
+    float B();
 
-    float C();
+    void C(int i7);
 
-    void D(int i10);
+    void D(float f10);
 
-    void E(float f10);
+    void E(long j);
 
-    void F(long j);
+    void F(c cVar, m mVar, b bVar, D d9);
 
     Matrix G();
 
-    void H(InterfaceC1018p interfaceC1018p);
+    void H(InterfaceC0985p interfaceC0985p);
 
     void I(float f10);
 
@@ -54,43 +55,43 @@ public interface d {
 
     void g(Outline outline, long j);
 
-    void h(int i10);
+    void h(int i7);
 
-    void i(c cVar, m mVar, b bVar, Q.d dVar);
+    void i();
 
-    void j();
+    int j();
 
-    int k();
+    C0981l k();
 
-    C1014l l();
+    void l(float f10);
 
-    void m(float f10);
+    void m(int i7, int i10, long j);
 
-    void n(int i10, int i11, long j);
+    float n();
 
-    float o();
-
-    default boolean p() {
+    default boolean o() {
         return true;
     }
 
-    float q();
+    float p();
 
-    void r(long j);
+    void q(long j);
 
-    long s();
+    long r();
 
-    void t(float f10);
+    void s(float f10);
 
-    float u();
+    float t();
 
-    long v();
+    long u();
 
-    void w(long j);
+    void v(long j);
 
-    void x();
+    void w();
 
-    void y(float f10);
+    void x(float f10);
+
+    float y();
 
     float z();
 }

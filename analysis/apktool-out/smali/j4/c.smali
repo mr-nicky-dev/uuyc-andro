@@ -1,28 +1,28 @@
 .class public final Lj4/c;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public a:Landroid/graphics/drawable/Drawable;
+.field public a:LQe/r;
 
 .field public synthetic b:Ljava/lang/Object;
 
-.field public final synthetic c:Lj4/d;
+.field public final synthetic c:Lj4/e;
 
 .field public d:I
 
 
 # direct methods
-.method public constructor <init>(Lj4/d;LEe/c;)V
+.method public constructor <init>(Lj4/e;LGe/c;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lj4/c;->c:Lj4/d;
+    iput-object p1, p0, Lj4/c;->c:Lj4/e;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
     .line 4
     .line 5
@@ -55,20 +55,17 @@
 
     .line 9
     .line 10
-    iget-object p1, p0, Lj4/c;->c:Lj4/d;
+    iget-object p1, p0, Lj4/c;->c:Lj4/e;
 
     .line 11
     .line 12
-    const/4 v0, 0x0
+    invoke-virtual {p1, p0}, Lj4/e;->a(LEe/e;)Ljava/lang/Object;
 
     .line 13
-    invoke-virtual {p1, v0, p0}, Lj4/d;->b(Landroid/graphics/drawable/Drawable;LEe/c;)Ljava/lang/Object;
-
     .line 14
     .line 15
-    .line 16
     move-result-object p1
 
-    .line 17
+    .line 16
     return-object p1
 .end method

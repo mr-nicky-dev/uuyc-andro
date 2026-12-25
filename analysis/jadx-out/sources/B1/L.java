@@ -1,18 +1,18 @@
 package B1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class L implements Ne.d {
+public final class L implements Pe.d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final L f2045a = new L();
+    public static final L f2091a = new L();
 
-    @Override // Ne.d
-    public final Object e(Object obj) {
-        if (Oe.k.a(obj, Boolean.FALSE)) {
-            return new Z0.r(Z0.r.f16505g);
+    @Override // Pe.d
+    public final Object f(Object obj) {
+        if (Qe.k.a(obj, Boolean.FALSE)) {
+            return new Z0.r(Z0.r.f16514g);
         }
-        Oe.k.c(obj, "null cannot be cast to non-null type kotlin.Int");
+        Qe.k.c(obj, "null cannot be cast to non-null type kotlin.Int");
         return new Z0.r(Z0.I.c(((Integer) obj).intValue()));
     }
 }

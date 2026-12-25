@@ -1,49 +1,49 @@
 package L;
 
-import B.C0115i;
+import B.C0084i;
 import D.K;
 import android.view.Surface;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class j implements G.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ l f8665a;
+    public final /* synthetic */ l f8937a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ k f8666b;
+    public final /* synthetic */ k f8938b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ int f8667c;
+    public final /* synthetic */ int f8939c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ C0115i f8668d;
+    public final /* synthetic */ C0084i f8940d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ C0115i f8669e;
+    public final /* synthetic */ C0084i f8941e;
 
-    public /* synthetic */ j(l lVar, k kVar, int i10, C0115i c0115i, C0115i c0115i2) {
-        this.f8665a = lVar;
-        this.f8666b = kVar;
-        this.f8667c = i10;
-        this.f8668d = c0115i;
-        this.f8669e = c0115i2;
+    public /* synthetic */ j(l lVar, k kVar, int i7, C0084i c0084i, C0084i c0084i2) {
+        this.f8937a = lVar;
+        this.f8938b = kVar;
+        this.f8939c = i7;
+        this.f8940d = c0084i;
+        this.f8941e = c0084i2;
     }
 
     @Override // G.a
     public final V6.a apply(Object obj) {
-        k kVar = this.f8666b;
+        k kVar = this.f8938b;
         Surface surface = (Surface) obj;
-        l lVar = this.f8665a;
+        l lVar = this.f8937a;
         lVar.getClass();
         surface.getClass();
         try {
             kVar.d();
-            m mVar = new m(surface, this.f8667c, lVar.f8680g.f3752a, this.f8668d, this.f8669e);
-            mVar.j.f12645b.a(new g(kVar, 1), p179m5.b.u());
-            p059de.e.k("Consumer can only be linked once.", kVar.f8673r == null);
-            kVar.f8673r = mVar;
+            m mVar = new m(surface, this.f8939c, lVar.f8952g.f4115a, this.f8940d, this.f8941e);
+            mVar.j.f12692b.a(new g(kVar, 1), Qf.l.j());
+            D5.h.x("Consumer can only be linked once.", kVar.f8945r == null);
+            kVar.f8945r = mVar;
             return G.i.c(mVar);
         } catch (K e5) {
             return new G.k(1, e5);

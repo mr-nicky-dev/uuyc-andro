@@ -2,7 +2,7 @@ package com.netease.push.utils;
 
 import com.huawei.hms.framework.common.NetworkUtil;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PushConstants {
     static final /* synthetic */ boolean $assertionsDisabled = false;
@@ -39,11 +39,11 @@ public class PushConstants {
     public static final int WEEKEND = 96;
     public static final int WORKDAY = 31;
 
-    public static int MONTH_DAY(int i10) {
-        return 1 << (i10 - 1);
+    public static int MONTH_DAY(int i7) {
+        return 1 << (i7 - 1);
     }
 
-    public static int MONTH_DAY_RANGE(int i10, int i11) {
-        return (i11 == 31 ? NetworkUtil.UNAVAILABLE : (1 << i11) - 1) - ((1 << (i10 - 1)) - 1);
+    public static int MONTH_DAY_RANGE(int i7, int i10) {
+        return (i10 == 31 ? NetworkUtil.UNAVAILABLE : (1 << i10) - 1) - ((1 << (i7 - 1)) - 1);
     }
 }

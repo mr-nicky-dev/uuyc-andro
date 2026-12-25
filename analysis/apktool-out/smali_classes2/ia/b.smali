@@ -1,10 +1,18 @@
 .class public final enum Lia/b;
 .super Ljava/lang/Enum;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final synthetic a:[Lia/b;
+.field public static final enum a:Lia/b;
+
+.field public static final enum b:Lia/b;
+
+.field public static final enum c:Lia/b;
+
+.field public static final enum d:Lia/b;
+
+.field public static final synthetic e:[Lia/b;
 
 
 # direct methods
@@ -16,7 +24,7 @@
 
     .line 2
     .line 3
-    const-string v1, "CheckDeviceFailed"
+    const-string v1, "Idle"
 
     .line 4
     .line 5
@@ -28,71 +36,87 @@
     .line 7
     .line 8
     .line 9
-    new-instance v1, Lia/b;
+    sput-object v0, Lia/b;->a:Lia/b;
 
     .line 10
     .line 11
-    const-string v2, "SpeedTestFailed"
+    new-instance v1, Lia/b;
 
     .line 12
     .line 13
-    const/4 v3, 0x1
+    const-string v2, "Running"
 
     .line 14
+    .line 15
+    const/4 v3, 0x1
+
+    .line 16
     invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
-    .line 15
-    .line 16
     .line 17
-    new-instance v2, Lia/b;
-
     .line 18
     .line 19
-    const-string v3, "BootSuccess"
+    sput-object v1, Lia/b;->b:Lia/b;
 
     .line 20
     .line 21
-    const/4 v4, 0x2
+    new-instance v2, Lia/b;
 
     .line 22
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 23
+    const-string v3, "Stopped"
+
     .line 24
     .line 25
-    new-instance v3, Lia/b;
+    const/4 v4, 0x2
 
     .line 26
-    .line 27
-    const-string v4, "BootFailed"
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 27
     .line 28
     .line 29
-    const/4 v5, 0x3
+    sput-object v2, Lia/b;->c:Lia/b;
 
     .line 30
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 31
+    new-instance v3, Lia/b;
+
     .line 32
     .line 33
-    filled-new-array {v0, v1, v2, v3}, [Lia/b;
+    const-string v4, "Destroyed"
 
     .line 34
     .line 35
+    const/4 v5, 0x3
+
     .line 36
-    move-result-object v0
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 37
-    sput-object v0, Lia/b;->a:[Lia/b;
-
     .line 38
     .line 39
-    invoke-static {v0}, LD5/a;->A([Ljava/lang/Enum;)LFe/b;
+    sput-object v3, Lia/b;->d:Lia/b;
 
     .line 40
     .line 41
+    filled-new-array {v0, v1, v2, v3}, [Lia/b;
+
     .line 42
+    .line 43
+    .line 44
+    move-result-object v0
+
+    .line 45
+    sput-object v0, Lia/b;->e:[Lia/b;
+
+    .line 46
+    .line 47
+    invoke-static {v0}, LF/h;->t([Ljava/lang/Enum;)LHe/b;
+
+    .line 48
+    .line 49
+    .line 50
     return-void
 .end method
 
@@ -123,7 +147,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lia/b;->a:[Lia/b;
+    sget-object v0, Lia/b;->e:[Lia/b;
 
     .line 2
     .line 3

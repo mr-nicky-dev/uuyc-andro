@@ -8,7 +8,7 @@ import com.netease.ntunisdk.base.constant.a;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SdkOrder extends SdkState {
     public double amount;
@@ -106,11 +106,11 @@ public class SdkOrder extends SdkState {
             int orderStatus = orderInfo.getOrderStatus();
             if (orderStatus == 1) {
                 a aVar = a.Checking;
-                this.message = aVar.f27916d;
+                this.message = aVar.f27145d;
                 this.code = aVar.ordinal();
             } else if (orderStatus == 2) {
                 a aVar2 = a.Suc;
-                this.message = aVar2.f27916d;
+                this.message = aVar2.f27145d;
                 this.code = aVar2.ordinal();
             } else if (orderStatus != 11) {
                 this.message = orderInfo.getOrderErrReason();
@@ -119,7 +119,7 @@ public class SdkOrder extends SdkState {
                 String orderErrReason = orderInfo.getOrderErrReason();
                 this.message = orderErrReason;
                 if (TextUtils.isEmpty(orderErrReason)) {
-                    this.message = a.Cancel.f27916d;
+                    this.message = a.Cancel.f27145d;
                 }
                 this.code = a.Cancel.ordinal();
             }

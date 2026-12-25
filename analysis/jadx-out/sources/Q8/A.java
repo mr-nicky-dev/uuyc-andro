@@ -1,117 +1,102 @@
 package Q8;
 
-import Xb.b0;
-import Xb.c0;
-import android.content.Intent;
-import android.net.Uri;
-import com.meizu.cloud.pushsdk.constants.PushConstants;
-import com.remote.app.BlinkApplication;
-import java.util.List;
+import Cf.C0263f;
+import Cf.InterfaceC0282z;
+import Cf.V;
+import Cf.i0;
+import com.huawei.hms.push.constant.RemoteMessageConst;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class A implements p228pa.a {
+public final /* synthetic */ class A implements InterfaceC0282z {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f11654a;
+    public static final A f11672a;
+    private static final Af.g descriptor;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ AbstractC0694a f11655b;
-
-    public /* synthetic */ A(AbstractC0694a abstractC0694a, int i10) {
-        this.f11654a = i10;
-        this.f11655b = abstractC0694a;
+    static {
+        A a10 = new A();
+        f11672a = a10;
+        V v5 = new V("com.remote.app.deeplink.StarterParam", a10, 5);
+        v5.l("deviceId", false);
+        v5.l("source", false);
+        v5.l(RemoteMessageConst.FROM, true);
+        v5.l("floatWindow", true);
+        v5.l("externalDeeplinkCallback", true);
+        descriptor = v5;
     }
 
-    @Override // p228pa.a
-    public final p228pa.e a(p111ha.p pVar) {
-        Object objP;
-        String str;
-        String str2;
-        String string;
-        List list;
-        String str3;
-        Object objP2;
-        int i10 = this.f11654a;
-        p228pa.e cVar = p228pa.d.f43097a;
-        AbstractC0694a abstractC0694a = this.f11655b;
-        switch (i10) {
-            case 0:
-                B b4 = (B) abstractC0694a;
-                try {
-                    List list2 = (List) pVar.f37020g.get("url");
-                    objP = list2 != null ? (String) p370ze.l.q0(list2) : null;
-                    break;
-                } catch (Throwable th) {
-                    objP = p179m5.b.p(th);
+    @Override // Cf.InterfaceC0282z
+    public final p361yf.b[] childSerializers() {
+        i0 i0Var = i0.f3915a;
+        return new p361yf.b[]{i0Var, i0Var, Y4.b.A(i0Var), C0263f.f3903a, Y4.b.A(i0Var)};
+    }
+
+    @Override // p361yf.a
+    public final Object deserialize(Bf.c cVar) {
+        Af.g gVar = descriptor;
+        Bf.a aVarB = cVar.b(gVar);
+        int i7 = 0;
+        boolean zQ = false;
+        String strK = null;
+        String strK2 = null;
+        String str = null;
+        String str2 = null;
+        boolean z = true;
+        while (z) {
+            int iU = aVarB.u(gVar);
+            if (iU == -1) {
+                z = false;
+            } else if (iU == 0) {
+                strK = aVarB.k(gVar, 0);
+                i7 |= 1;
+            } else if (iU == 1) {
+                strK2 = aVarB.k(gVar, 1);
+                i7 |= 2;
+            } else if (iU == 2) {
+                str = (String) aVarB.z(gVar, 2, i0.f3915a, str);
+                i7 |= 4;
+            } else if (iU == 3) {
+                zQ = aVarB.q(gVar, 3);
+                i7 |= 8;
+            } else {
+                if (iU != 4) {
+                    throw new Ef.q(iU);
                 }
-                Throwable thA = p357ye.n.a(objP);
-                if (thA != null) {
-                    p257rb.a.c(b4.f11656c, "openBrowser url invalid: " + pVar, thA);
-                }
-                String str4 = (String) (objP instanceof p357ye.m ? null : objP);
-                if (str4 == null) {
-                    return new p228pa.c("openBrowser url invalid");
-                }
-                b4.c().getClass();
-                BlinkApplication blinkApplication = p111ha.f.f36994a;
-                Uri uri = Uri.parse(str4);
-                Oe.k.e(uri, "url");
-                Intent intent = new Intent("android.intent.action.VIEW", uri);
-                intent.setFlags(268435456);
-                if (!p111ha.f.d(intent, p111ha.f.a())) {
-                    cVar = new p228pa.c("jumpExternalBrowser fail");
-                }
-                return cVar;
-            case 1:
-                B b10 = (B) abstractC0694a;
-                List list3 = (List) pVar.f37020g.get("path");
-                if (list3 == null || (str = (String) p370ze.l.q0(list3)) == null) {
-                    str = "main";
-                }
-                Ae.g gVar = new Ae.g();
-                for (String str5 : pVar.f37020g.keySet()) {
-                    if (!Oe.k.a(str5, "path") && (list = (List) pVar.f37020g.get(str5)) != null && (str3 = (String) p370ze.l.q0(list)) != null) {
-                        gVar.put(str5, str3);
-                    }
-                }
-                Ae.g gVarB = gVar.b();
-                Bf.s sVar = da.h.f32575a;
-                z zVar = new z(str, gVarB);
-                try {
-                    Bf.s sVar2 = da.h.f32575a;
-                    sVar2.getClass();
-                    string = sVar2.d(z.Companion.serializer(), zVar);
-                    break;
-                } catch (IllegalArgumentException unused) {
-                    string = p179m5.a.d0(zVar).toString();
-                } catch (Exception e5) {
-                    String strB = Oe.w.a(z.class).b();
-                    if (strB == null) {
-                        strB = "";
-                    }
-                    p257rb.a.c("JsonIO", strB, e5);
-                    p357ye.p pVar2 = p010aa.b.f17322a;
-                    str2 = "";
-                }
-                str2 = string;
-                K8.b.j(b10.c(), b0.Feedback, str2, c0.f15769a, c0.f15771c, 16);
-                return cVar;
-            default:
-                if (!abstractC0694a.c().g()) {
-                    try {
-                        List list4 = (List) pVar.f37020g.get(PushConstants.PUSH_TYPE);
-                        objP2 = list4 != null ? (String) p370ze.l.q0(list4) : null;
-                    } catch (Throwable th2) {
-                        objP2 = p179m5.b.p(th2);
-                    }
-                    String str6 = (String) (objP2 instanceof p357ye.m ? null : objP2);
-                    if (str6 != null) {
-                        new Oc.h(str6, 13).a();
-                    }
-                    break;
-                }
-                return cVar;
+                str2 = (String) aVarB.z(gVar, 4, i0.f3915a, str2);
+                i7 |= 16;
+            }
         }
+        aVarB.c(gVar);
+        return new C(strK, strK2, str, str2, i7, zQ);
+    }
+
+    @Override // p361yf.a
+    public final Af.g getDescriptor() {
+        return descriptor;
+    }
+
+    @Override // p361yf.b
+    public final void serialize(Bf.d dVar, Object obj) {
+        C c10 = (C) obj;
+        Qe.k.e(c10, "value");
+        Af.g gVar = descriptor;
+        Bf.b bVarB = dVar.b(gVar);
+        String str = c10.f11673a;
+        String str2 = c10.f11677e;
+        boolean z = c10.f11676d;
+        String str3 = c10.f11675c;
+        bVarB.k(gVar, 0, str);
+        bVarB.k(gVar, 1, c10.f11674b);
+        if (bVarB.p(gVar) || str3 != null) {
+            bVarB.A(gVar, 2, i0.f3915a, str3);
+        }
+        if (bVarB.p(gVar) || z) {
+            bVarB.w(gVar, 3, z);
+        }
+        if (bVarB.p(gVar) || str2 != null) {
+            bVarB.A(gVar, 4, i0.f3915a, str2);
+        }
+        bVarB.c(gVar);
     }
 }

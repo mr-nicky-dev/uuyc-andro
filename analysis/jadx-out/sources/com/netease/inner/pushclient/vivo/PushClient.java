@@ -10,7 +10,7 @@ import com.vivo.push.IPushActionListener;
 import com.vivo.push.PushConfig;
 import com.vivo.push.listener.IPushQueryActionListener;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PushClient {
     private static final String TAG = "NGPush_VivoPushClient";
@@ -50,9 +50,9 @@ public class PushClient {
             PushLog.d(TAG, "turnOnPush");
             com.vivo.push.PushClient.getInstance(context).turnOnPush(new IPushActionListener() { // from class: com.netease.inner.pushclient.vivo.PushClient.1
                 @Override // com.vivo.push.IPushActionListener
-                public void onStateChanged(int i10) {
-                    PushLog.d(PushClient.TAG, "vivo push register result: " + i10);
-                    if (i10 == 0) {
+                public void onStateChanged(int i7) {
+                    PushLog.d(PushClient.TAG, "vivo push register result: " + i7);
+                    if (i7 == 0) {
                         com.vivo.push.PushClient.getInstance(PushClient.myCtx).getRegId(new IPushQueryActionListener() { // from class: com.netease.inner.pushclient.vivo.PushClient.1.1
                             @Override // com.vivo.push.listener.IPushRequestListener
                             public void onFail(Integer num) {
@@ -79,8 +79,8 @@ public class PushClient {
             PushLog.i(TAG, "unregisterPush -> ctx:" + context);
             com.vivo.push.PushClient.getInstance(context).deleteRegid(new IPushActionListener() { // from class: com.netease.inner.pushclient.vivo.PushClient.2
                 @Override // com.vivo.push.IPushActionListener
-                public void onStateChanged(int i10) {
-                    PushLog.i(PushClient.TAG, "unregisterPush -> state:" + i10);
+                public void onStateChanged(int i7) {
+                    PushLog.i(PushClient.TAG, "unregisterPush -> state:" + i7);
                 }
             });
         } catch (Exception e5) {

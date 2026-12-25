@@ -12,14 +12,14 @@ import com.xiaomi.mipush.sdk.Constants;
 public class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static String f26547a = "";
+    private static String f25776a = "";
 
     public static String a(Context context) {
-        if (!TextUtils.isEmpty(f26547a)) {
-            return f26547a;
+        if (!TextUtils.isEmpty(f25776a)) {
+            return f25776a;
         }
-        f26547a = !a() ? d(context) : b(context);
-        return f26547a;
+        f25776a = !a() ? d(context) : b(context);
+        return f25776a;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -27,8 +27,8 @@ public class c {
     public static String b(Context context) {
         try {
             com.meizu.cloud.pushsdk.b.b.d dVarA = com.meizu.cloud.pushsdk.b.b.a.a("android.telephony.MzTelephonyManager").a("getDeviceId", new Class[0]).a(new Object[0]);
-            if (dVarA.f26545a && !TextUtils.isEmpty((CharSequence) dVarA.f26546b)) {
-                return (String) dVarA.f26546b;
+            if (dVarA.f25774a && !TextUtils.isEmpty((CharSequence) dVarA.f25775b)) {
+                return (String) dVarA.f25775b;
             }
             TelephonyManager telephonyManager = (TelephonyManager) context.getSystemService("phone");
             if (telephonyManager != null) {

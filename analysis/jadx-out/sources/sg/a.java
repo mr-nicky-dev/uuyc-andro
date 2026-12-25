@@ -1,60 +1,75 @@
 package sg;
 
-import A0.AbstractC0055b;
-import Oe.k;
-import U3.m;
+import Be.m;
+import Qe.e;
+import Qe.k;
 import java.util.ArrayList;
-import java.util.Collections;
-import java.util.Iterator;
-import java.util.Set;
-import java.util.concurrent.ConcurrentHashMap;
-import rg.b;
+import java.util.List;
+import p143je.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class a {
-
-    /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final b f46141e = new b("_root_");
+public class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final p295u8.a f46142a;
+    public final List f45380a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Set f46143b;
+    public int f45381b;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final ConcurrentHashMap f46144c;
-
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final ug.a f46145d;
-
-    public a(p295u8.a aVar) {
-        this.f46142a = aVar;
-        Set setNewSetFromMap = Collections.newSetFromMap(new ConcurrentHashMap());
-        k.d(setNewSetFromMap, "newSetFromMap(...)");
-        this.f46143b = setNewSetFromMap;
-        ConcurrentHashMap concurrentHashMap = new ConcurrentHashMap();
-        this.f46144c = concurrentHashMap;
-        b bVar = f46141e;
-        ug.a aVar2 = new ug.a(bVar, "_root_", null, aVar, 8);
-        this.f46145d = aVar2;
-        setNewSetFromMap.add(bVar);
-        concurrentHashMap.put("_root_", aVar2);
+    public a(int i7, ArrayList arrayList) {
+        this.f45380a = (i7 & 1) != 0 ? new ArrayList() : arrayList;
     }
 
-    public final void a(ug.a aVar) {
-        k.e(aVar, "scope");
-        m mVar = (m) this.f46142a.f46999e;
-        mVar.getClass();
-        mg.b[] bVarArr = (mg.b[]) ((ConcurrentHashMap) mVar.f13273c).values().toArray(new mg.b[0]);
-        ArrayList arrayList = new ArrayList();
-        for (mg.b bVar : bVarArr) {
+    /* JADX WARN: Code duplicated, block: B:27:0x004f  */
+    /* JADX WARN: Code duplicated, block: B:33:? A[RETURN, SYNTHETIC] */
+    public Object a(e eVar) {
+        if (this.f45380a.isEmpty()) {
+            return null;
         }
-        Iterator it = arrayList.iterator();
-        if (it.hasNext()) {
-            throw AbstractC0055b.h(it);
+        int i7 = this.f45381b;
+        List list = this.f45380a;
+        Object obj = list.get(i7);
+        if (!eVar.d(obj)) {
+            obj = null;
         }
-        this.f46144c.remove(aVar.f47519b);
+        Object obj2 = obj != null ? obj : null;
+        if (obj2 != null && this.f45381b < c.y(list)) {
+            this.f45381b++;
+        }
+        if (obj2 != null) {
+            return obj2;
+        }
+        for (Object obj3 : this.f45380a) {
+            if (eVar.d(obj3)) {
+                if (obj3 == null) {
+                    return null;
+                }
+                return obj3;
+            }
+        }
+        obj3 = null;
+        if (obj3 == null) {
+            return null;
+        }
+        return obj3;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof a) {
+            return k.a(this.f45380a, ((a) obj).f45380a);
+        }
+        return false;
+    }
+
+    public final int hashCode() {
+        return this.f45380a.hashCode() * 31;
+    }
+
+    public final String toString() {
+        return "DefinitionParameters" + m.X0(this.f45380a);
     }
 }

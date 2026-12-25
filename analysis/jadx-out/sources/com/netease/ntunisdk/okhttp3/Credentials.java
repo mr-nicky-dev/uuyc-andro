@@ -4,7 +4,7 @@ import com.netease.ntunisdk.okhttp3.internal.Util;
 import com.netease.ntunisdk.okio.ByteString;
 import com.xiaomi.mipush.sdk.Constants;
 import java.nio.charset.Charset;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes.dex */
 public final class Credentials {
@@ -16,6 +16,6 @@ public final class Credentials {
     }
 
     public static String basic(String str, String str2, Charset charset) {
-        return AbstractC2594p.d("Basic ", ByteString.encodeString(str + Constants.COLON_SEPARATOR + str2, charset).base64());
+        return AbstractC2552p.d("Basic ", ByteString.encodeString(str + Constants.COLON_SEPARATOR + str2, charset).base64());
     }
 }

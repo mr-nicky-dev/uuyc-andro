@@ -87,54 +87,54 @@ public class PushService implements b {
     public static final class PermissionCallbackProxy extends e {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private static final long f25176a = 2000;
+        private static final long f24409a = 2000;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private INotificationPermissionCallback f25177b;
+        private INotificationPermissionCallback f24410b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private long f25178c;
+        private long f24411c;
 
         public PermissionCallbackProxy() {
             attachInterface(this, "com.mcs.aidl.INotifiPermissionCallback");
-            this.f25178c = 0L;
+            this.f24411c = 0L;
         }
 
         private boolean b() {
-            return SystemClock.elapsedRealtime() - this.f25178c <= f25176a;
+            return SystemClock.elapsedRealtime() - this.f24411c <= f24409a;
         }
 
         private void c() {
-            this.f25178c = SystemClock.elapsedRealtime();
+            this.f24411c = SystemClock.elapsedRealtime();
         }
 
         private void d() {
-            this.f25178c = 0L;
+            this.f24411c = 0L;
         }
 
         public void a() {
             d();
-            this.f25177b = null;
+            this.f24410b = null;
         }
 
         @Override // com.mcs.aidl.f
-        public void onFail(int i10, String str) {
+        public void onFail(int i7, String str) {
             d();
-            INotificationPermissionCallback iNotificationPermissionCallback = this.f25177b;
+            INotificationPermissionCallback iNotificationPermissionCallback = this.f24410b;
             if (iNotificationPermissionCallback != null) {
-                iNotificationPermissionCallback.onFail(i10, str);
+                iNotificationPermissionCallback.onFail(i7, str);
             }
-            this.f25177b = null;
+            this.f24410b = null;
         }
 
         @Override // com.mcs.aidl.f
         public void onSuccess() {
             d();
-            INotificationPermissionCallback iNotificationPermissionCallback = this.f25177b;
+            INotificationPermissionCallback iNotificationPermissionCallback = this.f24410b;
             if (iNotificationPermissionCallback != null) {
                 iNotificationPermissionCallback.onSuccess();
             }
-            this.f25177b = null;
+            this.f24410b = null;
         }
 
         public boolean a(INotificationPermissionCallback iNotificationPermissionCallback) {
@@ -142,7 +142,7 @@ public class PushService implements b {
                 return false;
             }
             c();
-            this.f25177b = iNotificationPermissionCallback;
+            this.f24410b = iNotificationPermissionCallback;
             return true;
         }
     }
@@ -150,7 +150,7 @@ public class PushService implements b {
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private static final PushService f25179a = new PushService();
+        private static final PushService f24412a = new PushService();
 
         private a() {
         }
@@ -163,11 +163,11 @@ public class PushService implements b {
         this.needStaticRegister = true;
         this.mPermissionCallback = new PermissionCallbackProxy();
         synchronized (PushService.class) {
-            int i10 = sCount;
-            if (i10 > 0) {
+            int i7 = sCount;
+            if (i7 > 0) {
                 throw new RuntimeException("PushService can't create again!");
             }
-            sCount = i10 + 1;
+            sCount = i7 + 1;
         }
         addParser(new com.heytap.mcssdk.e.b());
         addParser(new com.heytap.mcssdk.e.a());
@@ -176,15 +176,15 @@ public class PushService implements b {
         this.mAppLimitMap = new ConcurrentHashMap<>();
     }
 
-    private com.heytap.mcssdk.c.a addCommandToMap(int i10) {
+    private com.heytap.mcssdk.c.a addCommandToMap(int i7) {
         String str;
-        if (!this.mAppLimitMap.containsKey(Integer.valueOf(i10))) {
+        if (!this.mAppLimitMap.containsKey(Integer.valueOf(i7))) {
             com.heytap.mcssdk.c.a aVar = new com.heytap.mcssdk.c.a(System.currentTimeMillis(), 1);
-            this.mAppLimitMap.put(Integer.valueOf(i10), aVar);
+            this.mAppLimitMap.put(Integer.valueOf(i7), aVar);
             com.heytap.mcssdk.utils.d.b("addCommandToMap :appBean is null");
             return aVar;
         }
-        com.heytap.mcssdk.c.a aVar2 = this.mAppLimitMap.get(Integer.valueOf(i10));
+        com.heytap.mcssdk.c.a aVar2 = this.mAppLimitMap.get(Integer.valueOf(i7));
         if (checkTimeNeedUpdate(aVar2)) {
             aVar2.a(1);
             aVar2.a(System.currentTimeMillis());
@@ -260,14 +260,14 @@ public class PushService implements b {
     }
 
     public static PushService getInstance() {
-        return a.f25179a;
+        return a.f24412a;
     }
 
-    private Intent getIntent(int i10, String str, JSONObject jSONObject) {
+    private Intent getIntent(int i7, String str, JSONObject jSONObject) {
         Intent intent = new Intent();
         intent.setAction(getReceiveSdkAction(this.mContext));
         intent.setPackage(getMcsPackageName(this.mContext));
-        intent.putExtra("type", i10);
+        intent.putExtra("type", i7);
         JSONObject jSONObject2 = new JSONObject();
         try {
             Context context = this.mContext;
@@ -287,13 +287,13 @@ public class PushService implements b {
             throw th;
         }
         intent.putExtra("extra", jSONObject2.toString());
-        intent.putExtra(com.heytap.mcssdk.constant.b.f25271D, str);
+        intent.putExtra(com.heytap.mcssdk.constant.b.f24504D, str);
         intent.putExtra("appPackage", this.mContext.getPackageName());
         intent.putExtra(com.heytap.mcssdk.constant.b.z, this.mAuthCode);
-        intent.putExtra(com.heytap.mcssdk.constant.b.f25268A, this.mVerifyCode);
-        intent.putExtra(com.heytap.mcssdk.constant.b.f25269B, this.mRegisterID);
-        intent.putExtra(com.heytap.mcssdk.constant.b.f25270C, getSDKVersionName());
-        intent.putExtra(com.heytap.mcssdk.constant.b.f25272E, getUserId(this.mContext));
+        intent.putExtra(com.heytap.mcssdk.constant.b.f24501A, this.mVerifyCode);
+        intent.putExtra(com.heytap.mcssdk.constant.b.f24502B, this.mRegisterID);
+        intent.putExtra(com.heytap.mcssdk.constant.b.f24503C, getSDKVersionName());
+        intent.putExtra(com.heytap.mcssdk.constant.b.f24505E, getUserId(this.mContext));
         return intent;
     }
 
@@ -312,10 +312,10 @@ public class PushService implements b {
                     }
                     boolean z = (applicationInfo.flags & 1) == 1;
                     int packageUid = packageManager.getPackageUid("android", 0);
-                    int i10 = applicationInfo.uid;
+                    int i7 = applicationInfo.uid;
                     int iA = g.a();
-                    str2 = (z || (g.a(i10, iA) == packageUid)) ? string : null;
-                    com.heytap.mcssdk.utils.d.b(str, "getMcsPackageNameInner packageUid = " + i10 + ", systemUid = " + packageUid + ", userId = " + iA);
+                    str2 = (z || (g.a(i7, iA) == packageUid)) ? string : null;
+                    com.heytap.mcssdk.utils.d.b(str, "getMcsPackageNameInner packageUid = " + i7 + ", systemUid = " + packageUid + ", userId = " + iA);
                     return str2;
                 } catch (Exception e5) {
                     com.heytap.mcssdk.utils.d.e(TAG, "Error in get mcs package name:" + e5.getMessage());
@@ -331,11 +331,11 @@ public class PushService implements b {
     }
 
     public static int getSDKVersionCode() {
-        return com.heytap.mcssdk.a.f25185f;
+        return com.heytap.mcssdk.a.f24418f;
     }
 
     public static String getSDKVersionName() {
-        return com.heytap.mcssdk.a.f25186g;
+        return com.heytap.mcssdk.a.f24419g;
     }
 
     private int getUserId(Context context) {
@@ -361,24 +361,24 @@ public class PushService implements b {
         StatUtil.statisticMessage(context, new MessageStat(context.getPackageName(), "app_start", null));
     }
 
-    private void startMcsService(int i10, String str, JSONObject jSONObject) {
-        if (checkCommandLimit(i10)) {
+    private void startMcsService(int i7, String str, JSONObject jSONObject) {
+        if (checkCommandLimit(i7)) {
             if (this.mICallBackResultService != null) {
-                this.mICallBackResultService.onError(getErrorCode(i10), "api_call_too_frequently", this.mContext.getPackageName(), getMiniProgramPkgFromJSON(jSONObject));
+                this.mICallBackResultService.onError(getErrorCode(i7), "api_call_too_frequently", this.mContext.getPackageName(), getMiniProgramPkgFromJSON(jSONObject));
                 return;
             }
             return;
         }
         try {
-            this.mContext.startService(getIntent(i10, str, jSONObject));
+            this.mContext.startService(getIntent(i7, str, jSONObject));
         } catch (Exception e5) {
             com.heytap.mcssdk.utils.d.e("startMcsService--Exception" + e5.getMessage());
         }
     }
 
-    public void bindMcsService(int i10) {
-        if (!checkCommandLimit(i10)) {
-            final Intent intent = getIntent(i10, "", null);
+    public void bindMcsService(int i7) {
+        if (!checkCommandLimit(i7)) {
+            final Intent intent = getIntent(i7, "", null);
             this.mContext.bindService(intent, new ServiceConnection() { // from class: com.heytap.mcssdk.PushService.1
                 @Override // android.content.ServiceConnection
                 public void onServiceConnected(ComponentName componentName, IBinder iBinder) {
@@ -386,14 +386,14 @@ public class PushService implements b {
                     Bundle bundle = new Bundle();
                     bundle.putAll(intent.getExtras());
                     try {
-                        int i11 = com.mcs.aidl.b.f26476a;
+                        int i10 = com.mcs.aidl.b.f25705a;
                         if (iBinder == null) {
                             cVar = null;
                         } else {
                             IInterface iInterfaceQueryLocalInterface = iBinder.queryLocalInterface("com.mcs.aidl.IMcsSdkService");
                             if (iInterfaceQueryLocalInterface == null || !(iInterfaceQueryLocalInterface instanceof com.mcs.aidl.c)) {
                                 com.mcs.aidl.a aVar = new com.mcs.aidl.a();
-                                aVar.f26475a = iBinder;
+                                aVar.f25704a = iBinder;
                                 cVar = aVar;
                             } else {
                                 cVar = (com.mcs.aidl.c) iInterfaceQueryLocalInterface;
@@ -413,7 +413,7 @@ public class PushService implements b {
         } else {
             ICallBackResultService iCallBackResultService = this.mICallBackResultService;
             if (iCallBackResultService != null) {
-                iCallBackResultService.onError(getErrorCode(i10), "api_call_too_frequently", this.mContext.getPackageName(), "");
+                iCallBackResultService.onError(getErrorCode(i7), "api_call_too_frequently", this.mContext.getPackageName(), "");
             }
         }
     }
@@ -423,12 +423,12 @@ public class PushService implements b {
         if (checkAll()) {
             startMcsService(MessageConstant.CommandId.COMMAND_CANCEL_NOTIFICATION, jSONObject);
         } else {
-            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f25334a, "please call the register first!");
+            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f24567a, "please call the register first!");
         }
     }
 
-    public boolean checkCommandLimit(int i10) {
-        return (i10 == 12291 || i10 == 12312 || addCommandToMap(i10).b() <= 2) ? false : true;
+    public boolean checkCommandLimit(int i7) {
+        return (i7 == 12291 || i7 == 12312 || addCommandToMap(i7).b() <= 2) ? false : true;
     }
 
     @Override // com.heytap.mcssdk.b
@@ -490,8 +490,8 @@ public class PushService implements b {
         return this.mContext;
     }
 
-    public int getErrorCode(int i10) {
-        switch (i10) {
+    public int getErrorCode(int i7) {
+        switch (i7) {
             case MessageConstant.CommandId.COMMAND_REGISTER /* 12289 */:
                 return -1;
             case MessageConstant.CommandId.COMMAND_UNREGISTER /* 12290 */:
@@ -499,7 +499,7 @@ public class PushService implements b {
             case MessageConstant.CommandId.COMMAND_STATISTIC /* 12291 */:
                 return -14;
             default:
-                switch (i10) {
+                switch (i7) {
                     case MessageConstant.CommandId.COMMAND_SET_PUSH_TIME /* 12298 */:
                         return -11;
                     case MessageConstant.CommandId.COMMAND_PAUSE_PUSH /* 12299 */:
@@ -507,7 +507,7 @@ public class PushService implements b {
                     case MessageConstant.CommandId.COMMAND_RESUME_PUSH /* 12300 */:
                         return -4;
                     default:
-                        switch (i10) {
+                        switch (i7) {
                             case MessageConstant.CommandId.COMMAND_GET_PUSH_STATUS /* 12306 */:
                                 return -10;
                             case MessageConstant.CommandId.COMMAND_SET_NOTIFICATION_TYPE /* 12307 */:
@@ -525,7 +525,7 @@ public class PushService implements b {
                             case MessageConstant.CommandId.COMMAND_NOTIFICATION_ALLOWANCE /* 12313 */:
                                 return -12;
                             default:
-                                switch (i10) {
+                                switch (i7) {
                                     case MessageConstant.CommandId.COMMAND_APP_NOTIFICATION_OPEN /* 12316 */:
                                         return -15;
                                     case MessageConstant.CommandId.COMMAND_APP_NOTIFICATION_CLOSE /* 12317 */:
@@ -690,26 +690,26 @@ public class PushService implements b {
     }
 
     @Override // com.heytap.mcssdk.b
-    public void requestNotificationAdvance(Activity activity, INotificationPermissionCallback iNotificationPermissionCallback, int i10) {
-        int i11;
+    public void requestNotificationAdvance(Activity activity, INotificationPermissionCallback iNotificationPermissionCallback, int i7) {
+        int i10;
         if (activity == null) {
             if (iNotificationPermissionCallback == null) {
                 return;
             } else {
-                i11 = 2000;
+                i10 = 2000;
             }
         } else if (checkCommandLimit(MessageConstant.CommandId.COMMAND_NOTIFICATION_ADVANCE)) {
             if (iNotificationPermissionCallback == null) {
                 return;
             } else {
-                i11 = 2004;
+                i10 = 2004;
             }
         } else if (checkTop(activity)) {
             if (activity.checkPermission("android.permission.POST_NOTIFICATIONS", Process.myPid(), Process.myUid()) == 0) {
                 if (iNotificationPermissionCallback == null) {
                     return;
                 } else {
-                    i11 = INotificationPermissionCallback.CODE_HAD_PERMISSION;
+                    i10 = INotificationPermissionCallback.CODE_HAD_PERMISSION;
                 }
             } else {
                 if (this.mPermissionCallback.a(iNotificationPermissionCallback)) {
@@ -719,9 +719,9 @@ public class PushService implements b {
                     Bundle bundle = new Bundle();
                     bundle.putBinder(KEY_CALLBACK, this.mPermissionCallback);
                     intent.putExtras(bundle);
-                    intent.putExtra(com.heytap.mcssdk.constant.b.f25272E, getUserId(this.mContext));
+                    intent.putExtra(com.heytap.mcssdk.constant.b.f24505E, getUserId(this.mContext));
                     try {
-                        activity.startActivityForResult(intent, i10);
+                        activity.startActivityForResult(intent, i7);
                         return;
                     } catch (ActivityNotFoundException unused) {
                         if (iNotificationPermissionCallback != null) {
@@ -734,28 +734,28 @@ public class PushService implements b {
                 if (iNotificationPermissionCallback == null) {
                     return;
                 } else {
-                    i11 = 2003;
+                    i10 = 2003;
                 }
             }
         } else if (iNotificationPermissionCallback == null) {
             return;
         } else {
-            i11 = INotificationPermissionCallback.CODE_NOT_TOP;
+            i10 = INotificationPermissionCallback.CODE_NOT_TOP;
         }
-        iNotificationPermissionCallback.onFail(i11, null);
+        iNotificationPermissionCallback.onFail(i10, null);
     }
 
     @Override // com.heytap.mcssdk.b
     public void requestNotificationPermission() {
-        int i10 = Build.VERSION.SDK_INT;
-        if (i10 >= 32) {
-            com.heytap.mcssdk.utils.d.b(TAG, "requestNotificationPermission() will return due to Android T device , current device Android SDK version code is :" + i10);
+        int i7 = Build.VERSION.SDK_INT;
+        if (i7 >= 32) {
+            com.heytap.mcssdk.utils.d.b(TAG, "requestNotificationPermission() will return due to Android T device , current device Android SDK version code is :" + i7);
             return;
         }
         if (checkContext()) {
             bindMcsService(MessageConstant.CommandId.COMMAND_NOTIFICATION_ALLOWANCE);
         } else {
-            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f25334a, "please call the register first!");
+            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f24567a, "please call the register first!");
         }
     }
 
@@ -770,8 +770,8 @@ public class PushService implements b {
     }
 
     @Override // com.heytap.mcssdk.b
-    public void setNotificationType(int i10) {
-        setNotificationType(i10, null);
+    public void setNotificationType(int i7) {
+        setNotificationType(i7, null);
     }
 
     public void setPushCallback(ICallBackResultService iCallBackResultService) {
@@ -779,8 +779,8 @@ public class PushService implements b {
     }
 
     @Override // com.heytap.mcssdk.b
-    public void setPushTime(List<Integer> list, int i10, int i11, int i12, int i13) {
-        setPushTime(list, i10, i11, i12, i13, null);
+    public void setPushTime(List<Integer> list, int i7, int i10, int i11, int i12) {
+        setPushTime(list, i7, i10, i11, i12, null);
     }
 
     @Override // com.heytap.mcssdk.b
@@ -793,8 +793,8 @@ public class PushService implements b {
         unRegister(null);
     }
 
-    private void startMcsService(int i10, JSONObject jSONObject) {
-        startMcsService(i10, "", jSONObject);
+    private void startMcsService(int i7, JSONObject jSONObject) {
+        startMcsService(i7, "", jSONObject);
     }
 
     @Override // com.heytap.mcssdk.b
@@ -802,7 +802,7 @@ public class PushService implements b {
         if (checkAll()) {
             startMcsService(MessageConstant.CommandId.COMMAND_CLEAR_NOTIFICATION_TYPE, jSONObject);
         } else {
-            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f25334a, "please call the register first!");
+            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f24567a, "please call the register first!");
         }
     }
 
@@ -811,7 +811,7 @@ public class PushService implements b {
         if (checkContext()) {
             startMcsService(MessageConstant.CommandId.COMMAND_CLEAR_PKG_NOTIFICATION, jSONObject);
         } else {
-            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f25334a, "please call the register first!");
+            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f24567a, "please call the register first!");
         }
     }
 
@@ -838,7 +838,7 @@ public class PushService implements b {
         if (checkAll()) {
             startMcsService(MessageConstant.CommandId.COMMAND_SET_NOTIFICATION_SETTINGS, jSONObject);
         } else {
-            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f25334a, "please call the register first!");
+            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f24567a, "please call the register first!");
         }
     }
 
@@ -847,7 +847,7 @@ public class PushService implements b {
         if (checkAll()) {
             startMcsService(MessageConstant.CommandId.COMMAND_PAUSE_PUSH, jSONObject);
         } else {
-            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f25334a, "please call the register first!");
+            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f24567a, "please call the register first!");
         }
     }
 
@@ -895,21 +895,21 @@ public class PushService implements b {
         if (checkAll()) {
             startMcsService(MessageConstant.CommandId.COMMAND_RESUME_PUSH, jSONObject);
         } else {
-            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f25334a, "please call the register first!");
+            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f24567a, "please call the register first!");
         }
     }
 
     @Override // com.heytap.mcssdk.b
-    public void setNotificationType(int i10, JSONObject jSONObject) {
+    public void setNotificationType(int i7, JSONObject jSONObject) {
         if (checkAll()) {
-            startMcsService(MessageConstant.CommandId.COMMAND_SET_NOTIFICATION_TYPE, H.b.e(i10, ""), jSONObject);
+            startMcsService(MessageConstant.CommandId.COMMAND_SET_NOTIFICATION_TYPE, H.b.e(i7, ""), jSONObject);
         } else {
-            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f25334a, "please call the register first!");
+            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f24567a, "please call the register first!");
         }
     }
 
     @Override // com.heytap.mcssdk.b
-    public void setPushTime(List<Integer> list, int i10, int i11, int i12, int i13, JSONObject jSONObject) {
+    public void setPushTime(List<Integer> list, int i7, int i10, int i11, int i12, JSONObject jSONObject) {
         if (!checkAll()) {
             if (getPushCallback() != null) {
                 getPushCallback().onSetPushTime(-2, "please call the register first!");
@@ -917,19 +917,19 @@ public class PushService implements b {
             }
             return;
         }
-        if (list == null || list.size() <= 0 || i10 < 0 || i11 < 0 || i12 < i10 || i12 > 23 || i13 < i11 || i13 > MAX_MIN_IN_HOUR) {
+        if (list == null || list.size() <= 0 || i7 < 0 || i10 < 0 || i11 < i7 || i11 > 23 || i12 < i10 || i12 > MAX_MIN_IN_HOUR) {
             throw new IllegalArgumentException("params are not all right,please check params");
         }
         try {
             JSONObject jSONObject2 = new JSONObject();
             jSONObject2.put("weekDays", com.heytap.mcssdk.c.b.a(list));
-            jSONObject2.put("startHour", i10);
-            jSONObject2.put("startMin", i11);
-            jSONObject2.put("endHour", i12);
-            jSONObject2.put("endMin", i13);
+            jSONObject2.put("startHour", i7);
+            jSONObject2.put("startMin", i10);
+            jSONObject2.put("endHour", i11);
+            jSONObject2.put("endMin", i12);
             startMcsService(MessageConstant.CommandId.COMMAND_SET_PUSH_TIME, jSONObject2.toString(), jSONObject);
         } catch (JSONException e5) {
-            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f25334a, e5.getLocalizedMessage());
+            com.heytap.mcssdk.utils.d.e(com.heytap.mcssdk.utils.d.f24567a, e5.getLocalizedMessage());
         }
     }
 

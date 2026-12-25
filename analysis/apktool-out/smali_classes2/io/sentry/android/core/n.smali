@@ -1,10 +1,10 @@
 .class public abstract Lio/sentry/android/core/n;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method public static a(Lio/sentry/android/core/SentryAndroidOptions;Landroid/content/Context;Lio/sentry/android/core/F;Lk8/c;Lu/M;)V
+.method public static a(Lio/sentry/android/core/SentryAndroidOptions;Landroid/content/Context;Lio/sentry/android/core/F;Lk8/c;Lu/N;)V
     .locals 12
 
     .line 1
@@ -167,7 +167,7 @@
 
     .line 84
     .line 85
-    invoke-direct {v1, p0, v4}, Lio/sentry/android/core/V;-><init>(Lio/sentry/android/core/SentryAndroidOptions;Lu/M;)V
+    invoke-direct {v1, p0, v4}, Lio/sentry/android/core/V;-><init>(Lio/sentry/android/core/SentryAndroidOptions;Lu/N;)V
 
     .line 86
     .line 87
@@ -380,7 +380,7 @@
     move-result-object v5
 
     .line 193
-    invoke-static {v5, v11}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v11}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 194
     .line 195
@@ -479,7 +479,7 @@
     move-result-object v4
 
     .line 242
-    invoke-static {v4, v11}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v11}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 243
     .line 244
@@ -596,7 +596,7 @@
 
     .line 300
     .line 301
-    new-instance v1, LA0/w;
+    new-instance v1, Lt8/a;
 
     .line 302
     .line 303
@@ -608,7 +608,7 @@
     move-result-object v3
 
     .line 307
-    invoke-direct {v1, p1, v3}, LA0/w;-><init>(Landroid/content/Context;Lio/sentry/S;)V
+    invoke-direct {v1, p1, v3}, Lt8/a;-><init>(Landroid/content/Context;Lio/sentry/S;)V
 
     .line 308
     .line 309
@@ -654,7 +654,7 @@
 
     .line 330
     .line 331
-    invoke-static {p0, v1}, Lk8/c;->p(Lio/sentry/o2;Ljava/lang/String;)Z
+    invoke-static {p0, v1}, Lk8/c;->m(Lio/sentry/o2;Ljava/lang/String;)Z
 
     .line 332
     .line 333
@@ -666,7 +666,7 @@
 
     .line 336
     .line 337
-    invoke-static {p0, v2}, Lk8/c;->p(Lio/sentry/o2;Ljava/lang/String;)Z
+    invoke-static {p0, v2}, Lk8/c;->m(Lio/sentry/o2;Ljava/lang/String;)Z
 
     .line 338
     .line 339
@@ -728,7 +728,7 @@
 
     .line 368
     .line 369
-    invoke-static {p0, v1}, Lk8/c;->p(Lio/sentry/o2;Ljava/lang/String;)Z
+    invoke-static {p0, v1}, Lk8/c;->m(Lio/sentry/o2;Ljava/lang/String;)Z
 
     .line 370
     .line 371
@@ -797,7 +797,7 @@
 
     .line 403
     .line 404
-    invoke-static {p0, v1}, Lk8/c;->p(Lio/sentry/o2;Ljava/lang/String;)Z
+    invoke-static {p0, v1}, Lk8/c;->m(Lio/sentry/o2;Ljava/lang/String;)Z
 
     .line 405
     .line 406
@@ -978,7 +978,7 @@
     move-result-object v2
 
     .line 498
-    invoke-static {v2, v11}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v11}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 499
     .line 500
@@ -1059,8 +1059,8 @@
     throw v1
 .end method
 
-.method public static b(Landroid/content/Context;Lio/sentry/android/core/SentryAndroidOptions;Lio/sentry/android/core/F;Lk8/c;Lu/M;ZZZ)V
-    .locals 5
+.method public static b(Landroid/content/Context;Lio/sentry/android/core/SentryAndroidOptions;Lio/sentry/android/core/F;Lk8/c;Lu/N;ZZZ)V
+    .locals 6
 
     .line 1
     new-instance v0, Lio/sentry/util/d;
@@ -1085,7 +1085,7 @@
 
     .line 12
     .line 13
-    new-instance v2, LA0/C;
+    new-instance v2, Lm8/b;
 
     .line 14
     .line 15
@@ -1098,11 +1098,11 @@
     .line 18
     .line 19
     .line 20
-    const/16 v4, 0xd
+    const/16 v4, 0x13
 
     .line 21
     .line 22
-    invoke-direct {v2, v4, v3}, LA0/C;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v4, v3}, Lm8/b;-><init>(ILjava/lang/Object;)V
 
     .line 23
     .line 24
@@ -1129,7 +1129,7 @@
     move-result-object v2
 
     .line 37
-    invoke-static {v2, v1}, Lk8/c;->r(Lio/sentry/S;Ljava/lang/String;)Ljava/lang/Class;
+    invoke-static {v2, v1}, Lk8/c;->n(Lio/sentry/S;Ljava/lang/String;)Ljava/lang/Class;
 
     .line 38
     .line 39
@@ -1172,7 +1172,7 @@
 
     .line 59
     .line 60
-    new-instance v3, Lj8/c;
+    new-instance v3, Lt8/b;
 
     .line 61
     .line 62
@@ -1185,289 +1185,293 @@
     .line 65
     .line 66
     .line 67
-    invoke-direct {v3, v4}, Lj8/c;-><init>(Ljava/lang/Object;)V
+    const/16 v5, 0x13
 
     .line 68
     .line 69
-    .line 70
-    invoke-direct {v1, v3, v0}, Lio/sentry/android/core/SendCachedEnvelopeIntegration;-><init>(Lio/sentry/x1;Lio/sentry/util/d;)V
+    invoke-direct {v3, v5, v4}, Lt8/b;-><init>(ILjava/lang/Object;)V
 
+    .line 70
     .line 71
     .line 72
-    .line 73
-    invoke-virtual {p1, v1}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
+    invoke-direct {v1, v3, v0}, Lio/sentry/android/core/SendCachedEnvelopeIntegration;-><init>(Lio/sentry/x1;Lio/sentry/util/d;)V
 
+    .line 73
     .line 74
     .line 75
-    .line 76
-    new-instance v0, Lio/sentry/android/core/AppLifecycleIntegration;
+    invoke-virtual {p1, v1}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
 
+    .line 76
     .line 77
     .line 78
-    invoke-direct {v0}, Lio/sentry/android/core/AppLifecycleIntegration;-><init>()V
+    new-instance v0, Lio/sentry/android/core/AppLifecycleIntegration;
 
     .line 79
     .line 80
-    .line 81
-    invoke-virtual {p1, v0}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
+    invoke-direct {v0}, Lio/sentry/android/core/AppLifecycleIntegration;-><init>()V
 
+    .line 81
     .line 82
     .line 83
-    .line 84
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    invoke-virtual {p1, v0}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
 
+    .line 84
     .line 85
     .line 86
-    const/16 v1, 0x1e
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 87
     .line 88
-    if-lt v0, v1, :cond_0
+    const/16 v1, 0x1e
 
     .line 89
     .line 90
-    new-instance v0, Lio/sentry/android/core/AnrV2Integration;
+    if-lt v0, v1, :cond_0
 
     .line 91
     .line 92
-    invoke-direct {v0, p0}, Lio/sentry/android/core/AnrV2Integration;-><init>(Landroid/content/Context;)V
+    new-instance v0, Lio/sentry/android/core/AnrV2Integration;
 
     .line 93
     .line 94
+    invoke-direct {v0, p0}, Lio/sentry/android/core/AnrV2Integration;-><init>(Landroid/content/Context;)V
+
     .line 95
+    .line 96
+    .line 97
     goto :goto_0
 
-    .line 96
+    .line 98
     :cond_0
     new-instance v0, Lio/sentry/android/core/AnrIntegration;
 
-    .line 97
-    .line 98
-    invoke-direct {v0, p0}, Lio/sentry/android/core/AnrIntegration;-><init>(Landroid/content/Context;)V
-
     .line 99
     .line 100
+    invoke-direct {v0, p0}, Lio/sentry/android/core/AnrIntegration;-><init>(Landroid/content/Context;)V
+
     .line 101
+    .line 102
+    .line 103
     :goto_0
     invoke-virtual {p1, v0}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
 
-    .line 102
-    .line 103
     .line 104
-    instance-of v0, p0, Landroid/app/Application;
-
     .line 105
     .line 106
-    if-eqz v0, :cond_1
+    instance-of v0, p0, Landroid/app/Application;
 
     .line 107
     .line 108
-    new-instance v0, Lio/sentry/android/core/ActivityLifecycleIntegration;
+    if-eqz v0, :cond_1
 
     .line 109
     .line 110
-    move-object v1, p0
+    new-instance v0, Lio/sentry/android/core/ActivityLifecycleIntegration;
 
     .line 111
-    check-cast v1, Landroid/app/Application;
-
     .line 112
+    move-object v1, p0
+
     .line 113
-    invoke-direct {v0, v1, p2, p4}, Lio/sentry/android/core/ActivityLifecycleIntegration;-><init>(Landroid/app/Application;Lio/sentry/android/core/F;Lu/M;)V
+    check-cast v1, Landroid/app/Application;
 
     .line 114
     .line 115
-    .line 116
-    invoke-virtual {p1, v0}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
+    invoke-direct {v0, v1, p2, p4}, Lio/sentry/android/core/ActivityLifecycleIntegration;-><init>(Landroid/app/Application;Lio/sentry/android/core/F;Lu/N;)V
 
+    .line 116
     .line 117
     .line 118
-    .line 119
-    new-instance p4, Lio/sentry/android/core/ActivityBreadcrumbsIntegration;
+    invoke-virtual {p1, v0}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
 
+    .line 119
     .line 120
     .line 121
-    invoke-direct {p4, v1}, Lio/sentry/android/core/ActivityBreadcrumbsIntegration;-><init>(Landroid/app/Application;)V
+    new-instance p4, Lio/sentry/android/core/ActivityBreadcrumbsIntegration;
 
     .line 122
     .line 123
-    .line 124
-    invoke-virtual {p1, p4}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
+    invoke-direct {p4, v1}, Lio/sentry/android/core/ActivityBreadcrumbsIntegration;-><init>(Landroid/app/Application;)V
 
+    .line 124
     .line 125
     .line 126
-    .line 127
-    new-instance p4, Lio/sentry/android/core/UserInteractionIntegration;
+    invoke-virtual {p1, p4}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
 
+    .line 127
     .line 128
     .line 129
-    invoke-direct {p4, v1, p3}, Lio/sentry/android/core/UserInteractionIntegration;-><init>(Landroid/app/Application;Lk8/c;)V
+    new-instance p4, Lio/sentry/android/core/UserInteractionIntegration;
 
     .line 130
     .line 131
-    .line 132
-    invoke-virtual {p1, p4}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
+    invoke-direct {p4, v1, p3}, Lio/sentry/android/core/UserInteractionIntegration;-><init>(Landroid/app/Application;Lk8/c;)V
 
+    .line 132
     .line 133
     .line 134
-    .line 135
-    if-eqz p5, :cond_2
+    invoke-virtual {p1, p4}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
 
+    .line 135
     .line 136
     .line 137
-    new-instance p3, Lio/sentry/android/fragment/FragmentLifecycleIntegration;
+    if-eqz p5, :cond_2
 
     .line 138
     .line 139
-    const/4 p4, 0x1
+    new-instance p3, Lio/sentry/android/fragment/FragmentLifecycleIntegration;
 
     .line 140
+    .line 141
+    const/4 p4, 0x1
+
+    .line 142
     invoke-direct {p3, v1, p4, p4}, Lio/sentry/android/fragment/FragmentLifecycleIntegration;-><init>(Landroid/app/Application;ZZ)V
 
-    .line 141
-    .line 142
     .line 143
-    invoke-virtual {p1, p3}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
-
     .line 144
     .line 145
+    invoke-virtual {p1, p3}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
+
     .line 146
+    .line 147
+    .line 148
     goto :goto_1
 
-    .line 147
+    .line 149
     :cond_1
     invoke-virtual {p1}, Lio/sentry/o2;->getLogger()Lio/sentry/S;
 
-    .line 148
-    .line 149
     .line 150
+    .line 151
+    .line 152
     move-result-object p3
 
-    .line 151
-    sget-object p4, Lio/sentry/U1;->WARNING:Lio/sentry/U1;
-
-    .line 152
     .line 153
-    const-string p5, "ActivityLifecycle, FragmentLifecycle and UserInteraction Integrations need an Application class to be installed."
+    sget-object p4, Lio/sentry/U1;->WARNING:Lio/sentry/U1;
 
     .line 154
     .line 155
-    new-array v0, v2, [Ljava/lang/Object;
+    const-string p5, "ActivityLifecycle, FragmentLifecycle and UserInteraction Integrations need an Application class to be installed."
 
     .line 156
     .line 157
-    invoke-interface {p3, p4, p5, v0}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    new-array v0, v2, [Ljava/lang/Object;
 
     .line 158
     .line 159
+    invoke-interface {p3, p4, p5, v0}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+
     .line 160
+    .line 161
+    .line 162
     :cond_2
     :goto_1
     if-eqz p6, :cond_3
 
-    .line 161
-    .line 162
-    new-instance p3, Lio/sentry/android/timber/SentryTimberIntegration;
-
     .line 163
     .line 164
-    invoke-direct {p3}, Lio/sentry/android/timber/SentryTimberIntegration;-><init>()V
+    new-instance p3, Lio/sentry/android/timber/SentryTimberIntegration;
 
     .line 165
     .line 166
-    .line 167
-    invoke-virtual {p1, p3}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
+    invoke-direct {p3}, Lio/sentry/android/timber/SentryTimberIntegration;-><init>()V
 
+    .line 167
     .line 168
     .line 169
+    invoke-virtual {p1, p3}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
+
     .line 170
+    .line 171
+    .line 172
     :cond_3
     new-instance p3, Lio/sentry/android/core/AppComponentsBreadcrumbsIntegration;
 
-    .line 171
-    .line 172
-    invoke-direct {p3, p0}, Lio/sentry/android/core/AppComponentsBreadcrumbsIntegration;-><init>(Landroid/content/Context;)V
-
     .line 173
     .line 174
-    .line 175
-    invoke-virtual {p1, p3}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
+    invoke-direct {p3, p0}, Lio/sentry/android/core/AppComponentsBreadcrumbsIntegration;-><init>(Landroid/content/Context;)V
 
+    .line 175
     .line 176
     .line 177
-    .line 178
-    new-instance p3, Lio/sentry/android/core/SystemEventsBreadcrumbsIntegration;
+    invoke-virtual {p1, p3}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
 
+    .line 178
     .line 179
     .line 180
-    invoke-direct {p3, p0}, Lio/sentry/android/core/SystemEventsBreadcrumbsIntegration;-><init>(Landroid/content/Context;)V
+    new-instance p3, Lio/sentry/android/core/SystemEventsBreadcrumbsIntegration;
 
     .line 181
     .line 182
-    .line 183
-    invoke-virtual {p1, p3}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
+    invoke-direct {p3, p0}, Lio/sentry/android/core/SystemEventsBreadcrumbsIntegration;-><init>(Landroid/content/Context;)V
 
+    .line 183
     .line 184
     .line 185
-    .line 186
-    new-instance p3, Lio/sentry/android/core/NetworkBreadcrumbsIntegration;
+    invoke-virtual {p1, p3}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
 
+    .line 186
     .line 187
     .line 188
-    invoke-virtual {p1}, Lio/sentry/o2;->getLogger()Lio/sentry/S;
+    new-instance p3, Lio/sentry/android/core/NetworkBreadcrumbsIntegration;
 
     .line 189
     .line 190
+    invoke-virtual {p1}, Lio/sentry/o2;->getLogger()Lio/sentry/S;
+
     .line 191
+    .line 192
+    .line 193
     move-result-object p4
 
-    .line 192
+    .line 194
     invoke-direct {p3, p0, p4, p2}, Lio/sentry/android/core/NetworkBreadcrumbsIntegration;-><init>(Landroid/content/Context;Lio/sentry/S;Lio/sentry/android/core/F;)V
 
-    .line 193
-    .line 194
     .line 195
-    invoke-virtual {p1, p3}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
-
     .line 196
     .line 197
-    .line 198
-    if-eqz p7, :cond_4
+    invoke-virtual {p1, p3}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
 
+    .line 198
     .line 199
     .line 200
-    new-instance p2, Lio/sentry/android/replay/ReplayIntegration;
+    if-eqz p7, :cond_4
 
     .line 201
     .line 202
-    invoke-direct {p2, p0}, Lio/sentry/android/replay/ReplayIntegration;-><init>(Landroid/content/Context;)V
+    new-instance p2, Lio/sentry/android/replay/ReplayIntegration;
 
     .line 203
     .line 204
-    .line 205
-    new-instance p0, Lio/sentry/android/replay/c;
+    invoke-direct {p2, p0}, Lio/sentry/android/replay/ReplayIntegration;-><init>(Landroid/content/Context;)V
 
+    .line 205
     .line 206
     .line 207
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance p0, Lio/sentry/android/replay/c;
 
     .line 208
     .line 209
-    .line 210
-    iput-object p0, p2, Lio/sentry/android/replay/ReplayIntegration;->m:Lio/sentry/i1;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 210
     .line 211
     .line 212
-    invoke-virtual {p1, p2}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
+    iput-object p0, p2, Lio/sentry/android/replay/ReplayIntegration;->m:Lio/sentry/i1;
 
     .line 213
     .line 214
-    .line 215
-    invoke-virtual {p1, p2}, Lio/sentry/o2;->setReplayController(Lio/sentry/j1;)V
+    invoke-virtual {p1, p2}, Lio/sentry/o2;->addIntegration(Lio/sentry/o0;)V
 
+    .line 215
     .line 216
     .line 217
+    invoke-virtual {p1, p2}, Lio/sentry/o2;->setReplayController(Lio/sentry/j1;)V
+
     .line 218
+    .line 219
+    .line 220
     :cond_4
     return-void
 .end method

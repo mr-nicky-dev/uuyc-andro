@@ -1,19 +1,19 @@
 package com.netease.inner.pushclient;
 
 import H.b;
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.text.TextUtils;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.push.utils.NotifyMessageImpl;
 import com.netease.push.utils.PushLog;
 import com.netease.push.utils.PushSetting;
 import java.util.HashMap;
 import java.util.Iterator;
 import java.util.Set;
-import p032c0.c0;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NativePushManager {
     private static final String TAG = "NGPush_NativePushManager_inner";
@@ -47,10 +47,10 @@ public class NativePushManager {
         PushLog.i(TAG, "getAllAlarms, nativePushNameSet=" + nativePushNames);
         String[] strArr = new String[nativePushNames.size()];
         Iterator<String> it = nativePushNames.iterator();
-        int i10 = 0;
+        int i7 = 0;
         while (it.hasNext()) {
-            strArr[i10] = it.next().substring(3);
-            i10++;
+            strArr[i7] = it.next().substring(3);
+            i7++;
         }
         return strArr;
     }
@@ -70,7 +70,7 @@ public class NativePushManager {
         String str2 = TAG;
         PushLog.i(str2, "removeAlarm alarmID:" + str);
         stopPush(str);
-        String strD = AbstractC2594p.d("nn_", str);
+        String strD = AbstractC2552p.d("nn_", str);
         PushLog.d(str2, "pushName:" + strD);
         this.mNativePushHashMap.remove(strD);
         PushSetting.rmNativePushName(this.mContext, strD);
@@ -91,52 +91,52 @@ public class NativePushManager {
         return true;
     }
 
-    public boolean setAlarmTime(String str, int i10, int i11) {
-        return setAlarmTime(str, i10, i11, 0, "");
+    public boolean setAlarmTime(String str, int i7, int i10) {
+        return setAlarmTime(str, i7, i10, 0, "");
     }
 
-    public boolean setMonthRepeat(String str, int i10) {
-        String strD = AbstractC2594p.d("nn_", str);
+    public boolean setMonthRepeat(String str, int i7) {
+        String strD = AbstractC2552p.d("nn_", str);
         String str2 = TAG;
-        StringBuilder sbI = c0.i(i10, "setMonthRepeat alarmID:", str, ", monthMode:", ", pushName:");
+        StringBuilder sbI = e.i(i7, "setMonthRepeat alarmID:", str, ", monthMode:", ", pushName:");
         sbI.append(strD);
         PushLog.i(str2, sbI.toString());
-        if (i10 == 0 || !this.mNativePushHashMap.containsKey(strD)) {
+        if (i7 == 0 || !this.mNativePushHashMap.containsKey(strD)) {
             return false;
         }
-        this.mNativePushHashMap.get(strD).setMonthRepeat(i10);
+        this.mNativePushHashMap.get(strD).setMonthRepeat(i7);
         return true;
     }
 
-    public boolean setMonthRepeatBackwards(String str, int i10) {
-        String strD = AbstractC2594p.d("nn_", str);
+    public boolean setMonthRepeatBackwards(String str, int i7) {
+        String strD = AbstractC2552p.d("nn_", str);
         String str2 = TAG;
-        StringBuilder sbI = c0.i(i10, "setMonthRepeatBackwards alarmID:", str, ", monthMode:", ", pushName:");
+        StringBuilder sbI = e.i(i7, "setMonthRepeatBackwards alarmID:", str, ", monthMode:", ", pushName:");
         sbI.append(strD);
         PushLog.i(str2, sbI.toString());
-        if (i10 == 0 || !this.mNativePushHashMap.containsKey(strD)) {
+        if (i7 == 0 || !this.mNativePushHashMap.containsKey(strD)) {
             return false;
         }
-        this.mNativePushHashMap.get(strD).setMonthRepeatBackwards(i10);
+        this.mNativePushHashMap.get(strD).setMonthRepeatBackwards(i7);
         return true;
     }
 
-    public boolean setOnce(String str, int i10, int i11, int i12) {
-        String strD = AbstractC2594p.d("nn_", str);
+    public boolean setOnce(String str, int i7, int i10, int i11) {
+        String strD = AbstractC2552p.d("nn_", str);
         String str2 = TAG;
-        StringBuilder sbI = c0.i(i10, "setOnce alarmID:", str, ", year:", ", month:");
-        b.w(sbI, i11, ", day:", i12, ", pushName:");
+        StringBuilder sbI = e.i(i7, "setOnce alarmID:", str, ", year:", ", month:");
+        b.w(sbI, i10, ", day:", i11, ", pushName:");
         sbI.append(strD);
         PushLog.i(str2, sbI.toString());
         if (!this.mNativePushHashMap.containsKey(strD)) {
             return false;
         }
-        this.mNativePushHashMap.get(strD).setOnce(i10, i11, i12);
+        this.mNativePushHashMap.get(strD).setOnce(i7, i10, i11);
         return true;
     }
 
     public boolean setOnceUnixtime(String str, long j) {
-        String strD = AbstractC2594p.d("nn_", str);
+        String strD = AbstractC2552p.d("nn_", str);
         PushLog.i(TAG, "setOnceUnixtime alarmID:" + str + ", ut:" + j + ", pushName:" + strD);
         if (!this.mNativePushHashMap.containsKey(strD)) {
             return false;
@@ -145,21 +145,21 @@ public class NativePushManager {
         return true;
     }
 
-    public boolean setWeekRepeat(String str, int i10) {
-        String strD = AbstractC2594p.d("nn_", str);
+    public boolean setWeekRepeat(String str, int i7) {
+        String strD = AbstractC2552p.d("nn_", str);
         String str2 = TAG;
-        StringBuilder sbI = c0.i(i10, "setWeekRepeat alarmID:", str, ", weekMode:", ", pushName:");
+        StringBuilder sbI = e.i(i7, "setWeekRepeat alarmID:", str, ", weekMode:", ", pushName:");
         sbI.append(strD);
         PushLog.i(str2, sbI.toString());
-        if (i10 > 127 || i10 <= 0 || !this.mNativePushHashMap.containsKey(strD)) {
+        if (i7 > 127 || i7 <= 0 || !this.mNativePushHashMap.containsKey(strD)) {
             return false;
         }
-        this.mNativePushHashMap.get(strD).setWeekRepeat(i10);
+        this.mNativePushHashMap.get(strD).setWeekRepeat(i7);
         return true;
     }
 
     public boolean startAlarm(String str) {
-        String strD = AbstractC2594p.d("nn_", str);
+        String strD = AbstractC2552p.d("nn_", str);
         String str2 = TAG;
         PushLog.i(str2, "startAlarm alarmID:" + str + ", pushName:" + strD);
         if (!this.mNativePushHashMap.containsKey(strD)) {
@@ -200,7 +200,7 @@ public class NativePushManager {
     }
 
     public boolean stopPush(String str) {
-        String strD = AbstractC2594p.d("nn_", str);
+        String strD = AbstractC2552p.d("nn_", str);
         PushLog.i(TAG, "stopPush alarmID:" + str + ", pushName:" + strD);
         NativePushData nativeNotification = this.mNativePushHashMap.containsKey(strD) ? this.mNativePushHashMap.get(strD) : PushSetting.getNativeNotification(this.mContext, strD);
         if (nativeNotification == null) {
@@ -214,15 +214,15 @@ public class NativePushManager {
         return newAlarm(str, str2, str3, str4, str5, "", "", "", "");
     }
 
-    public boolean setAlarmTime(String str, int i10, int i11, String str2) {
-        return setAlarmTime(str, i10, i11, 0, str2);
+    public boolean setAlarmTime(String str, int i7, int i10, String str2) {
+        return setAlarmTime(str, i7, i10, 0, str2);
     }
 
     public boolean newAlarm(String str, String str2, String str3, String str4, String str5, String str6, String str7, String str8, String str9) {
-        String strD = AbstractC2594p.d("nn_", str);
+        String strD = AbstractC2552p.d("nn_", str);
         String str10 = TAG;
-        StringBuilder sbI = AbstractC2594p.i("newAlarm alarmID:", str, ", title:", str2, ", msg:");
-        AbstractC0978a.w(sbI, str3, ", ext:", str4, ", pushName:");
+        StringBuilder sbI = AbstractC2552p.i("newAlarm alarmID:", str, ", title:", str2, ", msg:");
+        AbstractC0945a.v(sbI, str3, ", ext:", str4, ", pushName:");
         sbI.append(strD);
         PushLog.i(str10, sbI.toString());
         Set<String> nativePushNames = PushSetting.getNativePushNames(this.mContext);
@@ -253,20 +253,20 @@ public class NativePushManager {
         return true;
     }
 
-    public boolean setAlarmTime(String str, int i10, int i11, int i12, String str2) {
-        String strD = AbstractC2594p.d("nn_", str);
+    public boolean setAlarmTime(String str, int i7, int i10, int i11, String str2) {
+        String strD = AbstractC2552p.d("nn_", str);
         String str3 = TAG;
         PushLog.i(str3, "setAlarmTime");
         PushLog.d(str3, "pushName:" + strD);
         PushLog.d(str3, "alarmID:" + str);
-        PushLog.d(str3, "hour:" + i10);
-        PushLog.d(str3, "minute:" + i11);
-        PushLog.d(str3, "second:" + i12);
+        PushLog.d(str3, "hour:" + i7);
+        PushLog.d(str3, "minute:" + i10);
+        PushLog.d(str3, "second:" + i11);
         PushLog.d(str3, "tz:" + str2);
         if (!this.mNativePushHashMap.containsKey(strD)) {
             return false;
         }
-        this.mNativePushHashMap.get(strD).setTime(i10, i11, i12, str2);
+        this.mNativePushHashMap.get(strD).setTime(i7, i10, i11, str2);
         return true;
     }
 

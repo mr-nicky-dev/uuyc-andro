@@ -1,24 +1,24 @@
 package coil3.compose;
 
-import Oe.k;
+import Qe.k;
 import p049d1.a;
-import p065e4.d;
-import p276t4.r;
+import p066e4.d;
+import p278t4.q;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class AsyncImagePainter$State$Success implements d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final r f22836a;
+    public final q f22067a;
     private final a painter;
 
-    public AsyncImagePainter$State$Success(a aVar, r rVar) {
+    public AsyncImagePainter$State$Success(a aVar, q qVar) {
         this.painter = aVar;
-        this.f22836a = rVar;
+        this.f22067a = qVar;
     }
 
-    @Override // p065e4.d
+    @Override // p066e4.d
     public final a a() {
         return this.painter;
     }
@@ -31,14 +31,14 @@ public final class AsyncImagePainter$State$Success implements d {
             return false;
         }
         AsyncImagePainter$State$Success asyncImagePainter$State$Success = (AsyncImagePainter$State$Success) obj;
-        return k.a(this.painter, asyncImagePainter$State$Success.painter) && k.a(this.f22836a, asyncImagePainter$State$Success.f22836a);
+        return k.a(this.painter, asyncImagePainter$State$Success.painter) && k.a(this.f22067a, asyncImagePainter$State$Success.f22067a);
     }
 
     public final int hashCode() {
-        return this.f22836a.hashCode() + (this.painter.hashCode() * 31);
+        return this.f22067a.hashCode() + (this.painter.hashCode() * 31);
     }
 
     public final String toString() {
-        return "Success(painter=" + this.painter + ", result=" + this.f22836a + ")";
+        return "Success(painter=" + this.painter + ", result=" + this.f22067a + ")";
     }
 }

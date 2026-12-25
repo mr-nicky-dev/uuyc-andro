@@ -1,28 +1,26 @@
 package F1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+import p104gf.B0;
+import p104gf.C1967y;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class o {
 
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public static final n f6391c = new n(C1967y.f36908a, 0);
+
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f5708a;
+    public final U3.r f6392a;
 
-    public final boolean equals(Object obj) {
-        if (obj instanceof o) {
-            return this.f5708a == ((o) obj).f5708a;
-        }
-        return false;
-    }
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final p189mf.d f6393b;
 
-    public final int hashCode() {
-        return Integer.hashCode(this.f5708a);
-    }
-
-    public final String toString() {
-        int i10 = this.f5708a;
-        if (i10 == 0) {
-            return "Normal";
-        }
-        return i10 == 1 ? "Italic" : "Invalid";
+    public o(U3.r rVar) {
+        this.f6392a = rVar;
+        p118hf.d dVar = J1.i.f8148a;
+        n nVar = f6391c;
+        nVar.getClass();
+        this.f6393b = p104gf.D.c(Qf.d.x(nVar, dVar).Z(Ee.k.f5871a).Z(new B0(null)));
     }
 }

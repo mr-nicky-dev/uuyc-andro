@@ -2,7 +2,7 @@ package com.remote.streamer;
 
 import android.media.projection.MediaProjection;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class StreamerMediaProjectionCallback extends MediaProjection.Callback {
     private long nativeListener;
@@ -11,7 +11,7 @@ public final class StreamerMediaProjectionCallback extends MediaProjection.Callb
         this.nativeListener = j;
     }
 
-    private final native void nativeOnCapturedContentResize(long j, int i10, int i11);
+    private final native void nativeOnCapturedContentResize(long j, int i7, int i10);
 
     private final native void nativeOnStop(long j);
 
@@ -20,10 +20,10 @@ public final class StreamerMediaProjectionCallback extends MediaProjection.Callb
     }
 
     @Override // android.media.projection.MediaProjection.Callback
-    public synchronized void onCapturedContentResize(int i10, int i11) {
+    public synchronized void onCapturedContentResize(int i7, int i10) {
         long j = this.nativeListener;
         if (j != 0) {
-            nativeOnCapturedContentResize(j, i10, i11);
+            nativeOnCapturedContentResize(j, i7, i10);
         }
     }
 

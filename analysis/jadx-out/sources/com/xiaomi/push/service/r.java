@@ -3,18 +3,18 @@ package com.xiaomi.push.service;
 import android.os.SystemClock;
 import java.util.concurrent.RejectedExecutionException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class r {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static long f32230a;
+    private static long f31450a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static long f32231b;
+    private static long f31451b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static long f32232c;
+    private static long f31452c;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final a f1008a;
@@ -22,21 +22,21 @@ public class r {
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final c f1009a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private final c f32233a;
+        private final c f31453a;
 
         public a(c cVar) {
-            this.f32233a = cVar;
+            this.f31453a = cVar;
         }
 
         public void finalize() throws Throwable {
             try {
-                synchronized (this.f32233a) {
-                    this.f32233a.f32237c = true;
-                    this.f32233a.notify();
+                synchronized (this.f31453a) {
+                    this.f31453a.f31457c = true;
+                    this.f31453a.notify();
                 }
                 super.finalize();
             } catch (Throwable th) {
@@ -46,90 +46,90 @@ public class r {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class b implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        protected int f32234a;
+        protected int f31454a;
 
-        public b(int i10) {
-            this.f32234a = i10;
+        public b(int i7) {
+            this.f31454a = i7;
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class c extends Thread {
 
         /* JADX INFO: renamed from: b, reason: collision with other field name */
         private boolean f1012b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private boolean f32237c;
+        private boolean f31457c;
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private volatile long f32235a = 0;
+        private volatile long f31455a = 0;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private volatile boolean f1011a = false;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private long f32236b = 50;
+        private long f31456b = 50;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private a f1010a = new a();
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class a {
 
             /* JADX INFO: renamed from: a, reason: collision with root package name */
-            private int f32238a;
+            private int f31458a;
 
             /* JADX INFO: renamed from: a, reason: collision with other field name */
             private d[] f1013a;
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            private int f32239b;
+            private int f31459b;
 
             /* JADX INFO: renamed from: c, reason: collision with root package name */
-            private int f32240c;
+            private int f31460c;
 
             private a() {
-                this.f32238a = 256;
+                this.f31458a = 256;
                 this.f1013a = new d[256];
-                this.f32239b = 0;
-                this.f32240c = 0;
+                this.f31459b = 0;
+                this.f31460c = 0;
             }
 
             private void c() {
-                int i10 = this.f32239b;
-                int i11 = i10 - 1;
-                int i12 = (i10 - 2) / 2;
+                int i7 = this.f31459b;
+                int i10 = i7 - 1;
+                int i11 = (i7 - 2) / 2;
                 while (true) {
                     d[] dVarArr = this.f1013a;
-                    d dVar = dVarArr[i11];
+                    d dVar = dVarArr[i10];
                     long j = dVar.f1014a;
-                    d dVar2 = dVarArr[i12];
+                    d dVar2 = dVarArr[i11];
                     if (j >= dVar2.f1014a) {
                         return;
                     }
-                    dVarArr[i11] = dVar2;
-                    dVarArr[i12] = dVar;
-                    i11 = i12;
-                    i12 = (i12 - 1) / 2;
+                    dVarArr[i10] = dVar2;
+                    dVarArr[i11] = dVar;
+                    i10 = i11;
+                    i11 = (i11 - 1) / 2;
                 }
             }
 
-            public void b(int i10) {
-                int i11;
-                if (i10 < 0 || i10 >= (i11 = this.f32239b)) {
+            public void b(int i7) {
+                int i10;
+                if (i7 < 0 || i7 >= (i10 = this.f31459b)) {
                     return;
                 }
                 d[] dVarArr = this.f1013a;
-                int i12 = i11 - 1;
-                this.f32239b = i12;
-                dVarArr[i10] = dVarArr[i12];
-                dVarArr[i12] = null;
-                c(i10);
+                int i11 = i10 - 1;
+                this.f31459b = i11;
+                dVarArr[i7] = dVarArr[i11];
+                dVarArr[i11] = null;
+                c(i7);
             }
 
             public d a() {
@@ -137,91 +137,91 @@ public class r {
             }
 
             /* JADX INFO: renamed from: a, reason: collision with other method in class */
-            public boolean m868a() {
-                return this.f32239b == 0;
+            public boolean m867a() {
+                return this.f31459b == 0;
             }
 
             /* JADX INFO: renamed from: a, reason: collision with other method in class */
-            public void m867a(d dVar) {
+            public void m866a(d dVar) {
                 d[] dVarArr = this.f1013a;
                 int length = dVarArr.length;
-                int i10 = this.f32239b;
-                if (length == i10) {
-                    d[] dVarArr2 = new d[i10 * 2];
-                    System.arraycopy(dVarArr, 0, dVarArr2, 0, i10);
+                int i7 = this.f31459b;
+                if (length == i7) {
+                    d[] dVarArr2 = new d[i7 * 2];
+                    System.arraycopy(dVarArr, 0, dVarArr2, 0, i7);
                     this.f1013a = dVarArr2;
                 }
                 d[] dVarArr3 = this.f1013a;
-                int i11 = this.f32239b;
-                this.f32239b = i11 + 1;
-                dVarArr3[i11] = dVar;
+                int i10 = this.f31459b;
+                this.f31459b = i10 + 1;
+                dVarArr3[i10] = dVar;
                 c();
             }
 
             public void b() {
-                int i10 = 0;
-                while (i10 < this.f32239b) {
-                    if (this.f1013a[i10].f1017a) {
-                        this.f32240c++;
-                        b(i10);
-                        i10--;
+                int i7 = 0;
+                while (i7 < this.f31459b) {
+                    if (this.f1013a[i7].f1017a) {
+                        this.f31460c++;
+                        b(i7);
+                        i7--;
                     }
-                    i10++;
+                    i7++;
                 }
             }
 
-            private void c(int i10) {
-                int i11 = (i10 * 2) + 1;
+            private void c(int i7) {
+                int i10 = (i7 * 2) + 1;
                 while (true) {
-                    int i12 = this.f32239b;
-                    if (i11 >= i12 || i12 <= 0) {
+                    int i11 = this.f31459b;
+                    if (i10 >= i11 || i11 <= 0) {
                         return;
                     }
-                    int i13 = i11 + 1;
-                    if (i13 < i12) {
+                    int i12 = i10 + 1;
+                    if (i12 < i11) {
                         d[] dVarArr = this.f1013a;
-                        if (dVarArr[i13].f1014a < dVarArr[i11].f1014a) {
-                            i11 = i13;
+                        if (dVarArr[i12].f1014a < dVarArr[i10].f1014a) {
+                            i10 = i12;
                         }
                     }
                     d[] dVarArr2 = this.f1013a;
-                    d dVar = dVarArr2[i10];
+                    d dVar = dVarArr2[i7];
                     long j = dVar.f1014a;
-                    d dVar2 = dVarArr2[i11];
+                    d dVar2 = dVarArr2[i10];
                     if (j < dVar2.f1014a) {
                         return;
                     }
-                    dVarArr2[i10] = dVar2;
-                    dVarArr2[i11] = dVar;
-                    int i14 = i11;
-                    i11 = (i11 * 2) + 1;
-                    i10 = i14;
+                    dVarArr2[i7] = dVar2;
+                    dVarArr2[i10] = dVar;
+                    int i13 = i10;
+                    i10 = (i10 * 2) + 1;
+                    i7 = i13;
                 }
             }
 
             /* JADX INFO: renamed from: a, reason: collision with other method in class */
-            public boolean m869a(int i10) {
-                for (int i11 = 0; i11 < this.f32239b; i11++) {
-                    if (this.f1013a[i11].f32241a == i10) {
+            public boolean m868a(int i7) {
+                for (int i10 = 0; i10 < this.f31459b; i10++) {
+                    if (this.f1013a[i10].f31461a == i7) {
                         return true;
                     }
                 }
                 return false;
             }
 
-            public void a(int i10) {
-                for (int i11 = 0; i11 < this.f32239b; i11++) {
-                    d dVar = this.f1013a[i11];
-                    if (dVar.f32241a == i10) {
+            public void a(int i7) {
+                for (int i10 = 0; i10 < this.f31459b; i10++) {
+                    d dVar = this.f1013a[i10];
+                    if (dVar.f31461a == i7) {
                         dVar.a();
                     }
                 }
                 b();
             }
 
-            public void a(int i10, b bVar) {
-                for (int i11 = 0; i11 < this.f32239b; i11++) {
-                    d dVar = this.f1013a[i11];
+            public void a(int i7, b bVar) {
+                for (int i10 = 0; i10 < this.f31459b; i10++) {
+                    d dVar = this.f1013a[i10];
                     if (dVar.f1015a == bVar) {
                         dVar.a();
                     }
@@ -230,23 +230,23 @@ public class r {
             }
 
             /* JADX INFO: renamed from: a, reason: collision with other method in class */
-            public void m866a() {
-                this.f1013a = new d[this.f32238a];
-                this.f32239b = 0;
+            public void m865a() {
+                this.f1013a = new d[this.f31458a];
+                this.f31459b = 0;
             }
 
             /* JADX INFO: Access modifiers changed from: private */
             public int a(d dVar) {
-                int i10 = 0;
+                int i7 = 0;
                 while (true) {
                     d[] dVarArr = this.f1013a;
-                    if (i10 >= dVarArr.length) {
+                    if (i7 >= dVarArr.length) {
                         return -1;
                     }
-                    if (dVarArr[i10] == dVar) {
-                        return i10;
+                    if (dVarArr[i7] == dVar) {
+                        return i7;
                     }
-                    i10++;
+                    i7++;
                 }
             }
         }
@@ -259,7 +259,7 @@ public class r {
 
         /* JADX WARN: Code restructure failed: missing block: B:59:0x009a, code lost:
         
-            r10.f32235a = android.os.SystemClock.uptimeMillis();
+            r10.f31455a = android.os.SystemClock.uptimeMillis();
             r10.f1011a = true;
             r2.f1015a.run();
             r10.f1011a = false;
@@ -299,9 +299,9 @@ public class r {
                 goto Lb8
             La:
                 com.xiaomi.push.service.r$c$a r0 = r10.f1010a     // Catch: java.lang.Throwable -> L7
-                boolean r0 = r0.m868a()     // Catch: java.lang.Throwable -> L7
+                boolean r0 = r0.m867a()     // Catch: java.lang.Throwable -> L7
                 if (r0 == 0) goto L1d
-                boolean r0 = r10.f32237c     // Catch: java.lang.Throwable -> L7
+                boolean r0 = r10.f31457c     // Catch: java.lang.Throwable -> L7
                 if (r0 == 0) goto L18
                 monitor-exit(r10)     // Catch: java.lang.Throwable -> L7
             L17:
@@ -336,24 +336,24 @@ public class r {
                 int r3 = (r6 > r0 ? 1 : (r6 == r0 ? 0 : -1))
                 r8 = 50
                 if (r3 <= 0) goto L5d
-                long r0 = r10.f32236b     // Catch: java.lang.Throwable -> L7
+                long r0 = r10.f31456b     // Catch: java.lang.Throwable -> L7
                 int r2 = (r6 > r0 ? 1 : (r6 == r0 ? 0 : -1))
                 if (r2 <= 0) goto L4d
                 r6 = r0
             L4d:
                 long r0 = r0 + r8
-                r10.f32236b = r0     // Catch: java.lang.Throwable -> L7
+                r10.f31456b = r0     // Catch: java.lang.Throwable -> L7
                 r2 = 500(0x1f4, double:2.47E-321)
                 int r0 = (r0 > r2 ? 1 : (r0 == r2 ? 0 : -1))
                 if (r0 <= 0) goto L58
-                r10.f32236b = r2     // Catch: java.lang.Throwable -> L7
+                r10.f31456b = r2     // Catch: java.lang.Throwable -> L7
             L58:
                 r10.wait(r6)     // Catch: java.lang.Throwable -> L7 java.lang.InterruptedException -> L5b
             L5b:
                 monitor-exit(r10)     // Catch: java.lang.Throwable -> L7
                 goto L0
             L5d:
-                r10.f32236b = r8     // Catch: java.lang.Throwable -> L7
+                r10.f31456b = r8     // Catch: java.lang.Throwable -> L7
                 java.lang.Object r3 = r2.f1016a     // Catch: java.lang.Throwable -> L7
                 monitor-enter(r3)     // Catch: java.lang.Throwable -> L7
                 com.xiaomi.push.service.r$c$a r4 = r10.f1010a     // Catch: java.lang.Throwable -> L77
@@ -389,7 +389,7 @@ public class r {
                 monitor-exit(r10)     // Catch: java.lang.Throwable -> L7
                 r0 = 1
                 long r3 = android.os.SystemClock.uptimeMillis()     // Catch: java.lang.Throwable -> Lab
-                r10.f32235a = r3     // Catch: java.lang.Throwable -> Lab
+                r10.f31455a = r3     // Catch: java.lang.Throwable -> Lab
                 r10.f1011a = r0     // Catch: java.lang.Throwable -> Lab
                 com.xiaomi.push.service.r$b r1 = r2.f1015a     // Catch: java.lang.Throwable -> Lab
                 r1.run()     // Catch: java.lang.Throwable -> Lab
@@ -420,26 +420,26 @@ public class r {
 
         /* JADX INFO: Access modifiers changed from: private */
         public void a(d dVar) {
-            this.f1010a.m867a(dVar);
+            this.f1010a.m866a(dVar);
             notify();
         }
 
         public synchronized void a() {
             this.f1012b = true;
-            this.f1010a.m866a();
+            this.f1010a.m865a();
             notify();
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m865a() {
-            return this.f1011a && SystemClock.uptimeMillis() - this.f32235a > 600000;
+        public boolean m864a() {
+            return this.f1011a && SystemClock.uptimeMillis() - this.f31455a > 600000;
         }
     }
 
     static {
         long jElapsedRealtime = SystemClock.elapsedRealtime() > 0 ? SystemClock.elapsedRealtime() : 0L;
-        f32230a = jElapsedRealtime;
-        f32231b = jElapsedRealtime;
+        f31450a = jElapsedRealtime;
+        f31451b = jElapsedRealtime;
     }
 
     public r(String str, boolean z) {
@@ -454,36 +454,36 @@ public class r {
     public static synchronized long a() {
         try {
             long jElapsedRealtime = SystemClock.elapsedRealtime();
-            long j = f32231b;
+            long j = f31451b;
             if (jElapsedRealtime > j) {
-                f32230a = (jElapsedRealtime - j) + f32230a;
+                f31450a = (jElapsedRealtime - j) + f31450a;
             }
-            f32231b = jElapsedRealtime;
+            f31451b = jElapsedRealtime;
         } catch (Throwable th) {
             throw th;
         }
-        return f32230a;
+        return f31450a;
     }
 
     private static synchronized long b() {
         long j;
-        j = f32232c;
-        f32232c = 1 + j;
+        j = f31452c;
+        f31452c = 1 + j;
         return j;
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public void m863b() {
+    public void m862b() {
         synchronized (this.f1009a) {
-            this.f1009a.f1010a.m866a();
+            this.f1009a.f1010a.m865a();
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class d {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        int f32241a;
+        int f31461a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         long f1014a;
@@ -498,11 +498,11 @@ public class r {
         boolean f1017a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private long f32242b;
+        private long f31462b;
 
         public void a(long j) {
             synchronized (this.f1016a) {
-                this.f32242b = j;
+                this.f31462b = j;
             }
         }
 
@@ -533,7 +533,7 @@ public class r {
                         throw new IllegalArgumentException("Illegal delay to start the TimerTask: " + jA);
                     }
                     d dVar = new d();
-                    dVar.f32241a = bVar.f32234a;
+                    dVar.f31461a = bVar.f31454a;
                     dVar.f1015a = bVar;
                     dVar.f1014a = jA;
                     this.f1009a.a(dVar);
@@ -551,8 +551,8 @@ public class r {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m860a() {
-        com.xiaomi.channel.commonutils.logger.b.m165a("quit. finalizer:" + this.f1008a);
+    public void m859a() {
+        com.xiaomi.channel.commonutils.logger.b.m164a("quit. finalizer:" + this.f1008a);
         this.f1009a.a();
     }
 
@@ -561,29 +561,29 @@ public class r {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m862a(int i10) {
-        boolean zM869a;
+    public boolean m861a(int i7) {
+        boolean zM868a;
         synchronized (this.f1009a) {
-            zM869a = this.f1009a.f1010a.m869a(i10);
+            zM868a = this.f1009a.f1010a.m868a(i7);
         }
-        return zM869a;
+        return zM868a;
     }
 
-    public void a(int i10) {
+    public void a(int i7) {
         synchronized (this.f1009a) {
-            this.f1009a.f1010a.a(i10);
+            this.f1009a.f1010a.a(i7);
         }
     }
 
-    public void a(int i10, b bVar) {
+    public void a(int i7, b bVar) {
         synchronized (this.f1009a) {
-            this.f1009a.f1010a.a(i10, bVar);
+            this.f1009a.f1010a.a(i7, bVar);
         }
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m861a() {
-        return this.f1009a.m865a();
+    public boolean m860a() {
+        return this.f1009a.m864a();
     }
 
     public void a(b bVar) {

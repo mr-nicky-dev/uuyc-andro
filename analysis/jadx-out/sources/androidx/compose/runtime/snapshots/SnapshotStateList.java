@@ -1,22 +1,21 @@
 package androidx.compose.runtime.snapshots;
 
-import Ae.a;
-import F0.AbstractC0448l0;
+import Ce.a;
+import D0.A;
+import F0.AbstractC0486l0;
 import J0.b;
-import J0.f;
-import J0.i;
-import Oe.j;
-import Oe.k;
-import Pe.c;
-import Q0.A;
+import J0.j;
+import Q0.B;
 import Q0.C;
-import Q0.C0689a;
+import Q0.C0710a;
 import Q0.g;
-import Q0.m;
-import Q0.p;
+import Q0.n;
 import Q0.q;
-import Q0.v;
-import Q0.y;
+import Q0.r;
+import Q0.w;
+import Q0.z;
+import Qe.k;
+import Re.c;
 import android.annotation.SuppressLint;
 import android.os.Parcel;
 import android.os.Parcelable;
@@ -26,119 +25,119 @@ import java.util.List;
 import java.util.ListIterator;
 import java.util.RandomAccess;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @SuppressLint({"BanParcelableUsage"})
-public final class SnapshotStateList<T> implements Parcelable, y, List<T>, RandomAccess, c {
-    public static final Parcelable.Creator<SnapshotStateList<Object>> CREATOR = new p(0);
+public final class SnapshotStateList<T> implements Parcelable, z, List<T>, RandomAccess, c {
+    public static final Parcelable.Creator<SnapshotStateList<Object>> CREATOR = new q(0);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public v f18430a;
+    public w f18969a;
 
     public SnapshotStateList(J0.c cVar) {
-        g gVarK = m.k();
-        v vVar = new v(gVarK.g(), cVar);
-        if (!(gVarK instanceof C0689a)) {
-            vVar.f11396b = new v(1, cVar);
+        g gVarK = n.k();
+        w wVar = new w(gVarK.g(), cVar);
+        if (!(gVarK instanceof C0710a)) {
+            wVar.f11420b = new w(1, cVar);
         }
-        this.f18430a = vVar;
+        this.f18969a = wVar;
     }
 
-    @Override // Q0.y
-    public final A a() {
-        return this.f18430a;
+    @Override // Q0.z
+    public final B a() {
+        return this.f18969a;
     }
 
     @Override // java.util.List, java.util.Collection
     public final boolean add(Object obj) {
-        int i10;
+        int i7;
         J0.c cVar;
         g gVarK;
         boolean zB;
         do {
-            synchronized (q.f11462a) {
-                v vVar = this.f18430a;
-                k.c(vVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
-                v vVar2 = (v) m.i(vVar);
-                i10 = vVar2.f11490d;
-                cVar = vVar2.f11489c;
+            synchronized (r.f11484a) {
+                w wVar = this.f18969a;
+                k.c(wVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
+                w wVar2 = (w) n.i(wVar);
+                i7 = wVar2.f11512d;
+                cVar = wVar2.f11511c;
             }
             k.b(cVar);
             J0.c cVarF = cVar.f(obj);
             if (cVarF.equals(cVar)) {
                 return false;
             }
-            v vVar3 = this.f18430a;
-            k.c(vVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
-            synchronized (m.f11452c) {
-                gVarK = m.k();
-                zB = q.b((v) m.w(vVar3, this, gVarK), i10, cVarF, true);
+            w wVar3 = this.f18969a;
+            k.c(wVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
+            synchronized (n.f11474c) {
+                gVarK = n.k();
+                zB = r.b((w) n.w(wVar3, this, gVarK), i7, cVarF, true);
             }
-            m.n(gVarK, this);
+            n.n(gVarK, this);
         } while (!zB);
         return true;
     }
 
     @Override // java.util.List
-    public final boolean addAll(int i10, Collection collection) {
-        return q.g(new D0.A(i10, collection, 2), this);
+    public final boolean addAll(int i7, Collection collection) {
+        return r.g(new A(i7, collection, 2), this);
     }
 
-    public final void b(int i10, int i11) {
-        int i12;
+    public final void b(int i7, int i10) {
+        int i11;
         J0.c cVar;
         g gVarK;
         boolean zB;
         do {
-            synchronized (q.f11462a) {
-                v vVar = this.f18430a;
-                k.c(vVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
-                v vVar2 = (v) m.i(vVar);
-                i12 = vVar2.f11490d;
-                cVar = vVar2.f11489c;
+            synchronized (r.f11484a) {
+                w wVar = this.f18969a;
+                k.c(wVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
+                w wVar2 = (w) n.i(wVar);
+                i11 = wVar2.f11512d;
+                cVar = wVar2.f11511c;
             }
             k.b(cVar);
-            f fVarL = cVar.l();
-            fVarL.subList(i10, i11).clear();
-            J0.c cVarF = fVarL.f();
+            J0.g gVarK2 = cVar.k();
+            gVarK2.subList(i7, i10).clear();
+            J0.c cVarF = gVarK2.f();
             if (k.a(cVarF, cVar)) {
                 return;
             }
-            v vVar3 = this.f18430a;
-            k.c(vVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
-            synchronized (m.f11452c) {
-                gVarK = m.k();
-                zB = q.b((v) m.w(vVar3, this, gVarK), i12, cVarF, true);
+            w wVar3 = this.f18969a;
+            k.c(wVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
+            synchronized (n.f11474c) {
+                gVarK = n.k();
+                zB = r.b((w) n.w(wVar3, this, gVarK), i11, cVarF, true);
             }
-            m.n(gVarK, this);
+            n.n(gVarK, this);
         } while (!zB);
     }
 
     @Override // java.util.List, java.util.Collection
     public final void clear() {
         g gVarK;
-        v vVar = this.f18430a;
-        k.c(vVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
-        synchronized (m.f11452c) {
-            gVarK = m.k();
-            v vVar2 = (v) m.w(vVar, this, gVarK);
-            synchronized (q.f11462a) {
-                vVar2.f11489c = i.f7820b;
-                vVar2.f11490d++;
-                vVar2.f11491e++;
+        w wVar = this.f18969a;
+        k.c(wVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
+        synchronized (n.f11474c) {
+            gVarK = n.k();
+            w wVar2 = (w) n.w(wVar, this, gVarK);
+            synchronized (r.f11484a) {
+                wVar2.f11511c = j.f8116b;
+                wVar2.f11512d++;
+                wVar2.f11513e++;
             }
         }
-        m.n(gVarK, this);
+        n.n(gVarK, this);
     }
 
     @Override // java.util.List, java.util.Collection
     public final boolean contains(Object obj) {
-        return q.e(this).f11489c.contains(obj);
+        return r.e(this).f11511c.contains(obj);
     }
 
     @Override // java.util.List, java.util.Collection
     public final boolean containsAll(Collection collection) {
-        return q.e(this).f11489c.containsAll(collection);
+        return r.e(this).f11511c.containsAll(collection);
     }
 
     @Override // android.os.Parcelable
@@ -147,24 +146,24 @@ public final class SnapshotStateList<T> implements Parcelable, y, List<T>, Rando
     }
 
     @Override // java.util.List
-    public final Object get(int i10) {
-        return q.e(this).f11489c.get(i10);
+    public final Object get(int i7) {
+        return r.e(this).f11511c.get(i7);
     }
 
-    @Override // Q0.y
-    public final void h(A a10) {
-        a10.f11396b = this.f18430a;
-        this.f18430a = (v) a10;
+    @Override // Q0.z
+    public final void h(B b4) {
+        b4.f11420b = this.f18969a;
+        this.f18969a = (w) b4;
     }
 
     @Override // java.util.List
     public final int indexOf(Object obj) {
-        return q.e(this).f11489c.indexOf(obj);
+        return r.e(this).f11511c.indexOf(obj);
     }
 
     @Override // java.util.List, java.util.Collection
     public final boolean isEmpty() {
-        return q.e(this).f11489c.isEmpty();
+        return r.e(this).f11511c.isEmpty();
     }
 
     @Override // java.util.List, java.util.Collection, java.lang.Iterable
@@ -174,7 +173,7 @@ public final class SnapshotStateList<T> implements Parcelable, y, List<T>, Rando
 
     @Override // java.util.List
     public final int lastIndexOf(Object obj) {
-        return q.e(this).f11489c.lastIndexOf(obj);
+        return r.e(this).f11511c.lastIndexOf(obj);
     }
 
     @Override // java.util.List
@@ -183,236 +182,236 @@ public final class SnapshotStateList<T> implements Parcelable, y, List<T>, Rando
     }
 
     @Override // java.util.List
-    public final Object remove(int i10) {
-        int i11;
+    public final Object remove(int i7) {
+        int i10;
         J0.c cVar;
         g gVarK;
         boolean zB;
-        Object obj = get(i10);
+        Object obj = get(i7);
         do {
-            synchronized (q.f11462a) {
-                v vVar = this.f18430a;
-                k.c(vVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
-                v vVar2 = (v) m.i(vVar);
-                i11 = vVar2.f11490d;
-                cVar = vVar2.f11489c;
+            synchronized (r.f11484a) {
+                w wVar = this.f18969a;
+                k.c(wVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
+                w wVar2 = (w) n.i(wVar);
+                i10 = wVar2.f11512d;
+                cVar = wVar2.f11511c;
             }
             k.b(cVar);
-            J0.c cVarN = cVar.n(i10);
-            if (cVarN.equals(cVar)) {
+            J0.c cVarM = cVar.m(i7);
+            if (cVarM.equals(cVar)) {
                 break;
             }
-            v vVar3 = this.f18430a;
-            k.c(vVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
-            synchronized (m.f11452c) {
-                gVarK = m.k();
-                zB = q.b((v) m.w(vVar3, this, gVarK), i11, cVarN, true);
+            w wVar3 = this.f18969a;
+            k.c(wVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
+            synchronized (n.f11474c) {
+                gVarK = n.k();
+                zB = r.b((w) n.w(wVar3, this, gVarK), i10, cVarM, true);
             }
-            m.n(gVarK, this);
+            n.n(gVarK, this);
         } while (!zB);
         return obj;
     }
 
     @Override // java.util.List, java.util.Collection
     public final boolean removeAll(Collection collection) {
-        int i10;
+        int i7;
         J0.c cVar;
         g gVarK;
         boolean zB;
         do {
-            synchronized (q.f11462a) {
-                v vVar = this.f18430a;
-                k.c(vVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
-                v vVar2 = (v) m.i(vVar);
-                i10 = vVar2.f11490d;
-                cVar = vVar2.f11489c;
+            synchronized (r.f11484a) {
+                w wVar = this.f18969a;
+                k.c(wVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
+                w wVar2 = (w) n.i(wVar);
+                i7 = wVar2.f11512d;
+                cVar = wVar2.f11511c;
             }
             k.b(cVar);
-            J0.c cVarM = cVar.m(new b(0, collection));
-            if (k.a(cVarM, cVar)) {
+            J0.c cVarL = cVar.l(new b(0, collection));
+            if (k.a(cVarL, cVar)) {
                 return false;
             }
-            v vVar3 = this.f18430a;
-            k.c(vVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
-            synchronized (m.f11452c) {
-                gVarK = m.k();
-                zB = q.b((v) m.w(vVar3, this, gVarK), i10, cVarM, true);
+            w wVar3 = this.f18969a;
+            k.c(wVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
+            synchronized (n.f11474c) {
+                gVarK = n.k();
+                zB = r.b((w) n.w(wVar3, this, gVarK), i7, cVarL, true);
             }
-            m.n(gVarK, this);
+            n.n(gVarK, this);
         } while (!zB);
         return true;
     }
 
     @Override // java.util.List, java.util.Collection
     public final boolean retainAll(Collection collection) {
-        return q.g(new b(2, collection), this);
+        return r.g(new b(2, collection), this);
     }
 
     @Override // java.util.List
-    public final Object set(int i10, Object obj) {
-        int i11;
+    public final Object set(int i7, Object obj) {
+        int i10;
         J0.c cVar;
         g gVarK;
         boolean zB;
-        Object obj2 = get(i10);
+        Object obj2 = get(i7);
         do {
-            synchronized (q.f11462a) {
-                v vVar = this.f18430a;
-                k.c(vVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
-                v vVar2 = (v) m.i(vVar);
-                i11 = vVar2.f11490d;
-                cVar = vVar2.f11489c;
+            synchronized (r.f11484a) {
+                w wVar = this.f18969a;
+                k.c(wVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
+                w wVar2 = (w) n.i(wVar);
+                i10 = wVar2.f11512d;
+                cVar = wVar2.f11511c;
             }
             k.b(cVar);
-            J0.c cVarO = cVar.o(i10, obj);
-            if (cVarO.equals(cVar)) {
+            J0.c cVarN = cVar.n(i7, obj);
+            if (cVarN.equals(cVar)) {
                 break;
             }
-            v vVar3 = this.f18430a;
-            k.c(vVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
-            synchronized (m.f11452c) {
-                gVarK = m.k();
-                zB = q.b((v) m.w(vVar3, this, gVarK), i11, cVarO, false);
+            w wVar3 = this.f18969a;
+            k.c(wVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
+            synchronized (n.f11474c) {
+                gVarK = n.k();
+                zB = r.b((w) n.w(wVar3, this, gVarK), i10, cVarN, false);
             }
-            m.n(gVarK, this);
+            n.n(gVarK, this);
         } while (!zB);
         return obj2;
     }
 
     @Override // java.util.List, java.util.Collection
     public final int size() {
-        return q.e(this).f11489c.size();
+        return r.e(this).f11511c.size();
     }
 
     @Override // java.util.List
-    public final List subList(int i10, int i11) {
-        if (!(i10 >= 0 && i10 <= i11 && i11 <= size())) {
-            AbstractC0448l0.a("fromIndex or toIndex are out of bounds");
+    public final List subList(int i7, int i10) {
+        if (!(i7 >= 0 && i7 <= i10 && i10 <= size())) {
+            AbstractC0486l0.a("fromIndex or toIndex are out of bounds");
         }
-        return new C(this, i10, i11);
+        return new C(this, i7, i10);
     }
 
     @Override // java.util.List, java.util.Collection
     public final Object[] toArray() {
-        return j.a(this);
+        return Qe.j.a(this);
     }
 
     public final String toString() {
-        v vVar = this.f18430a;
-        k.c(vVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateList>");
-        return "SnapshotStateList(value=" + ((v) m.i(vVar)).f11489c + ")@" + hashCode();
+        w wVar = this.f18969a;
+        k.c(wVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateList>");
+        return "SnapshotStateList(value=" + ((w) n.i(wVar)).f11511c + ")@" + hashCode();
     }
 
     @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i10) {
-        J0.c cVar = q.e(this).f11489c;
+    public final void writeToParcel(Parcel parcel, int i7) {
+        J0.c cVar = r.e(this).f11511c;
         int size = cVar.size();
         parcel.writeInt(size);
-        for (int i11 = 0; i11 < size; i11++) {
-            parcel.writeValue(cVar.get(i11));
+        for (int i10 = 0; i10 < size; i10++) {
+            parcel.writeValue(cVar.get(i10));
         }
     }
 
     @Override // java.util.List, java.util.Collection
     public final boolean addAll(Collection collection) {
-        int i10;
+        int i7;
         J0.c cVar;
         g gVarK;
         boolean zB;
         do {
-            synchronized (q.f11462a) {
-                v vVar = this.f18430a;
-                k.c(vVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
-                v vVar2 = (v) m.i(vVar);
-                i10 = vVar2.f11490d;
-                cVar = vVar2.f11489c;
+            synchronized (r.f11484a) {
+                w wVar = this.f18969a;
+                k.c(wVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
+                w wVar2 = (w) n.i(wVar);
+                i7 = wVar2.f11512d;
+                cVar = wVar2.f11511c;
             }
             k.b(cVar);
             J0.c cVarH = cVar.h(collection);
             if (k.a(cVarH, cVar)) {
                 return false;
             }
-            v vVar3 = this.f18430a;
-            k.c(vVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
-            synchronized (m.f11452c) {
-                gVarK = m.k();
-                zB = q.b((v) m.w(vVar3, this, gVarK), i10, cVarH, true);
+            w wVar3 = this.f18969a;
+            k.c(wVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
+            synchronized (n.f11474c) {
+                gVarK = n.k();
+                zB = r.b((w) n.w(wVar3, this, gVarK), i7, cVarH, true);
             }
-            m.n(gVarK, this);
+            n.n(gVarK, this);
         } while (!zB);
         return true;
     }
 
     @Override // java.util.List
-    public final ListIterator listIterator(int i10) {
-        return new a(this, i10);
+    public final ListIterator listIterator(int i7) {
+        return new a(this, i7);
     }
 
     @Override // java.util.List, java.util.Collection
     public final Object[] toArray(Object[] objArr) {
-        return j.b(this, objArr);
+        return Qe.j.b(this, objArr);
     }
 
     public SnapshotStateList() {
-        this(i.f7820b);
+        this(j.f8116b);
     }
 
     @Override // java.util.List
-    public final void add(int i10, Object obj) {
-        int i11;
-        J0.c cVar;
-        g gVarK;
-        boolean zB;
-        do {
-            synchronized (q.f11462a) {
-                v vVar = this.f18430a;
-                k.c(vVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
-                v vVar2 = (v) m.i(vVar);
-                i11 = vVar2.f11490d;
-                cVar = vVar2.f11489c;
-            }
-            k.b(cVar);
-            J0.c cVarB = cVar.b(i10, obj);
-            if (cVarB.equals(cVar)) {
-                return;
-            }
-            v vVar3 = this.f18430a;
-            k.c(vVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
-            synchronized (m.f11452c) {
-                gVarK = m.k();
-                zB = q.b((v) m.w(vVar3, this, gVarK), i11, cVarB, true);
-            }
-            m.n(gVarK, this);
-        } while (!zB);
-    }
-
-    @Override // java.util.List, java.util.Collection
-    public final boolean remove(Object obj) {
+    public final void add(int i7, Object obj) {
         int i10;
         J0.c cVar;
         g gVarK;
         boolean zB;
         do {
-            synchronized (q.f11462a) {
-                v vVar = this.f18430a;
-                k.c(vVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
-                v vVar2 = (v) m.i(vVar);
-                i10 = vVar2.f11490d;
-                cVar = vVar2.f11489c;
+            synchronized (r.f11484a) {
+                w wVar = this.f18969a;
+                k.c(wVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
+                w wVar2 = (w) n.i(wVar);
+                i10 = wVar2.f11512d;
+                cVar = wVar2.f11511c;
+            }
+            k.b(cVar);
+            J0.c cVarB = cVar.b(i7, obj);
+            if (cVarB.equals(cVar)) {
+                return;
+            }
+            w wVar3 = this.f18969a;
+            k.c(wVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
+            synchronized (n.f11474c) {
+                gVarK = n.k();
+                zB = r.b((w) n.w(wVar3, this, gVarK), i10, cVarB, true);
+            }
+            n.n(gVarK, this);
+        } while (!zB);
+    }
+
+    @Override // java.util.List, java.util.Collection
+    public final boolean remove(Object obj) {
+        int i7;
+        J0.c cVar;
+        g gVarK;
+        boolean zB;
+        do {
+            synchronized (r.f11484a) {
+                w wVar = this.f18969a;
+                k.c(wVar, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>");
+                w wVar2 = (w) n.i(wVar);
+                i7 = wVar2.f11512d;
+                cVar = wVar2.f11511c;
             }
             k.b(cVar);
             int iIndexOf = cVar.indexOf(obj);
-            J0.c cVarN = iIndexOf != -1 ? cVar.n(iIndexOf) : cVar;
-            if (cVarN.equals(cVar)) {
+            J0.c cVarM = iIndexOf != -1 ? cVar.m(iIndexOf) : cVar;
+            if (cVarM.equals(cVar)) {
                 return false;
             }
-            v vVar3 = this.f18430a;
-            k.c(vVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
-            synchronized (m.f11452c) {
-                gVarK = m.k();
-                zB = q.b((v) m.w(vVar3, this, gVarK), i10, cVarN, true);
+            w wVar3 = this.f18969a;
+            k.c(wVar3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>");
+            synchronized (n.f11474c) {
+                gVarK = n.k();
+                zB = r.b((w) n.w(wVar3, this, gVarK), i7, cVarM, true);
             }
-            m.n(gVarK, this);
+            n.n(gVarK, this);
         } while (!zB);
         return true;
     }

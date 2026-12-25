@@ -1,21 +1,11 @@
 package V9;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+import java.util.LinkedHashSet;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class f extends j {
+public abstract class f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final f f14510a = new f();
-
-    public final boolean equals(Object obj) {
-        return this == obj || (obj instanceof f);
-    }
-
-    public final int hashCode() {
-        return 1861582423;
-    }
-
-    public final String toString() {
-        return "Booting";
-    }
+    public static final LinkedHashSet f14127a = new LinkedHashSet();
 }

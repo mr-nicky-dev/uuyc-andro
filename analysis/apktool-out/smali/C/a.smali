@@ -1,12 +1,12 @@
 .class public final LC/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public a:LB/q0;
+.field public a:LB/p0;
 
-.field public final b:LB/q0;
+.field public final b:LB/p0;
 
 .field public final c:Landroid/util/Size;
 
@@ -34,7 +34,7 @@
     const/4 v0, 0x0
 
     .line 5
-    iput-object v0, p0, LC/a;->b:LB/q0;
+    iput-object v0, p0, LC/a;->b:LB/p0;
 
     .line 6
     .line 7

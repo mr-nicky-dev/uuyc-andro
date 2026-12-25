@@ -1,280 +1,116 @@
 .class public final Ll0/j;
-.super LF4/f;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final c:Ll0/h;
-
-.field public final d:Lm0/C;
-
-.field public final e:I
-
-.field public final synthetic f:Lm0/C;
-
-.field public final synthetic g:Ll0/v;
-
-.field public final synthetic h:I
-
-.field public final synthetic i:I
-
-.field public final synthetic j:J
+# static fields
+.field public static final a:Ll0/j;
 
 
 # direct methods
-.method public constructor <init>(Ll0/h;Lm0/C;ILl0/v;IIJ)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    iput-object p2, p0, Ll0/j;->f:Lm0/C;
+    new-instance v0, Ll0/j;
 
     .line 2
     .line 3
-    iput-object p4, p0, Ll0/j;->g:Ll0/v;
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    iput p5, p0, Ll0/j;->h:I
-
     .line 6
+    sput-object v0, Ll0/j;->a:Ll0/j;
+
     .line 7
-    iput p6, p0, Ll0/j;->i:I
-
     .line 8
-    .line 9
-    iput-wide p7, p0, Ll0/j;->j:J
-
-    .line 10
-    .line 11
-    const/4 p4, 0x7
-
-    .line 12
-    invoke-direct {p0, p4}, LF4/f;-><init>(I)V
-
-    .line 13
-    .line 14
-    .line 15
-    iput-object p1, p0, Ll0/j;->c:Ll0/h;
-
-    .line 16
-    .line 17
-    iput-object p2, p0, Ll0/j;->d:Lm0/C;
-
-    .line 18
-    .line 19
-    iput p3, p0, Ll0/j;->e:I
-
-    .line 20
-    .line 21
     return-void
 .end method
 
-
-# virtual methods
-.method public final m(JIII)Lm0/D;
-    .locals 7
+.method public static a(Ll0/j;)LS0/p;
+    .locals 10
 
     .line 1
-    iget v6, p0, Ll0/j;->e:I
+    const/4 v0, 0x5
 
     .line 2
+    const/4 v1, 0x0
+
     .line 3
-    move-object v0, p0
-
-    .line 4
-    move-wide v1, p1
-
-    .line 5
-    move v3, p3
-
-    .line 6
-    move v4, p4
-
-    .line 7
-    move v5, p5
-
-    .line 8
-    invoke-virtual/range {v0 .. v6}, Ll0/j;->u(JIIII)Ll0/m;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p1
-
-    .line 12
-    return-object p1
-.end method
-
-.method public final u(JIIII)Ll0/m;
-    .locals 18
-
-    .line 1
-    move-object/from16 v0, p0
-
-    .line 2
-    .line 3
-    move/from16 v2, p3
+    invoke-static {v0, v1}, La0/c;->p(ILjava/lang/Object;)La0/S;
 
     .line 4
     .line 5
-    iget-object v1, v0, Ll0/j;->c:Ll0/h;
-
     .line 6
+    move-result-object v2
+
     .line 7
-    invoke-virtual {v1, v2}, Ll0/h;->b(I)Ljava/lang/Object;
+    const/4 v3, 0x1
 
     .line 8
-    .line 9
-    .line 10
-    move-result-object v3
+    int-to-long v4, v3
 
+    .line 9
+    const/16 v6, 0x20
+
+    .line 10
     .line 11
-    iget-object v1, v1, Ll0/h;->b:Ll0/g;
+    shl-long v6, v4, v6
 
     .line 12
     .line 13
-    invoke-virtual {v1, v2}, Landroidx/compose/foundation/lazy/layout/b;->a(I)Ljava/lang/Object;
+    const-wide v8, 0xffffffffL
 
     .line 14
     .line 15
     .line 16
-    move-result-object v12
-
     .line 17
-    iget-object v1, v0, Ll0/j;->d:Lm0/C;
-
     .line 18
+    and-long/2addr v4, v8
+
     .line 19
-    move-wide/from16 v14, p1
+    or-long/2addr v4, v6
 
     .line 20
-    .line 21
-    invoke-virtual {v0, v1, v2, v14, v15}, LF4/f;->n(Lm0/C;IJ)Ljava/util/List;
+    new-instance v6, LN1/j;
 
+    .line 21
     .line 22
+    invoke-direct {v6, v4, v5}, LN1/j;-><init>(J)V
+
     .line 23
     .line 24
-    move-result-object v9
-
     .line 25
-    invoke-static {v14, v15}, LN1/a;->f(J)Z
+    invoke-static {v3, v6}, La0/c;->p(ILjava/lang/Object;)La0/S;
 
     .line 26
     .line 27
     .line 28
-    move-result v1
+    move-result-object v3
 
     .line 29
-    if-eqz v1, :cond_0
+    invoke-static {v0, v1}, La0/c;->p(ILjava/lang/Object;)La0/S;
 
     .line 30
     .line 31
-    invoke-static {v14, v15}, LN1/a;->j(J)I
-
     .line 32
+    move-result-object v0
+
     .line 33
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 34
-    move-result v1
-
     .line 35
-    :goto_0
-    move v4, v1
-
     .line 36
-    goto :goto_1
+    new-instance p0, Landroidx/compose/foundation/lazy/layout/LazyLayoutAnimateItemElement;
 
     .line 37
-    :cond_0
-    invoke-static {v14, v15}, LN1/a;->e(J)Z
-
     .line 38
+    invoke-direct {p0, v2, v3, v0}, Landroidx/compose/foundation/lazy/layout/LazyLayoutAnimateItemElement;-><init>(La0/S;La0/S;La0/S;)V
+
     .line 39
     .line 40
-    move-result v1
-
     .line 41
-    if-nez v1, :cond_1
-
-    .line 42
-    .line 43
-    const-string v1, "does not have fixed height"
-
-    .line 44
-    .line 45
-    invoke-static {v1}, Lh0/a;->a(Ljava/lang/String;)V
-
-    .line 46
-    .line 47
-    .line 48
-    :cond_1
-    invoke-static {v14, v15}, LN1/a;->i(J)I
-
-    .line 49
-    .line 50
-    .line 51
-    move-result v1
-
-    .line 52
-    goto :goto_0
-
-    .line 53
-    :goto_1
-    iget-object v1, v0, Ll0/j;->f:Lm0/C;
-
-    .line 54
-    .line 55
-    iget-object v1, v1, Lm0/C;->b:Lo1/p0;
-
-    .line 56
-    .line 57
-    invoke-interface {v1}, Lo1/t;->getLayoutDirection()LN1/m;
-
-    .line 58
-    .line 59
-    .line 60
-    move-result-object v6
-
-    .line 61
-    iget-object v1, v0, Ll0/j;->g:Ll0/v;
-
-    .line 62
-    .line 63
-    iget-object v13, v1, Ll0/v;->m:Landroidx/compose/foundation/lazy/layout/c;
-
-    .line 64
-    .line 65
-    new-instance v1, Ll0/m;
-
-    .line 66
-    .line 67
-    iget v8, v0, Ll0/j;->i:I
-
-    .line 68
-    .line 69
-    iget-wide v10, v0, Ll0/j;->j:J
-
-    .line 70
-    .line 71
-    iget v7, v0, Ll0/j;->h:I
-
-    .line 72
-    .line 73
-    move/from16 v16, p4
-
-    .line 74
-    .line 75
-    move/from16 v17, p5
-
-    .line 76
-    .line 77
-    move/from16 v5, p6
-
-    .line 78
-    .line 79
-    invoke-direct/range {v1 .. v17}, Ll0/m;-><init>(ILjava/lang/Object;IILN1/m;IILjava/util/List;JLjava/lang/Object;Landroidx/compose/foundation/lazy/layout/c;JII)V
-
-    .line 80
-    .line 81
-    .line 82
-    return-object v1
+    return-object p0
 .end method

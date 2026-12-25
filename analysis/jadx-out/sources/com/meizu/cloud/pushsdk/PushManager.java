@@ -1,12 +1,12 @@
 package com.meizu.cloud.pushsdk;
 
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.content.Intent;
 import android.text.TextUtils;
 import com.meizu.cloud.pushinternal.DebugLogger;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 import com.meizu.cloud.pushsdk.util.MzSystemUtils;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class PushManager {
@@ -27,7 +27,7 @@ public class PushManager {
         try {
             context.startService(intent);
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("start check notification message service error "), TAG);
+            AbstractC0945a.y(e5, new StringBuilder("start check notification message service error "), TAG);
         }
     }
 
@@ -101,7 +101,7 @@ public class PushManager {
         try {
             context.startService(intent);
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("start register service error "), TAG);
+            AbstractC0945a.y(e5, new StringBuilder("start register service error "), TAG);
         }
     }
 
@@ -121,9 +121,9 @@ public class PushManager {
         }
     }
 
-    public static void switchPush(Context context, String str, String str2, String str3, int i10, boolean z) {
+    public static void switchPush(Context context, String str, String str2, String str3, int i7, boolean z) {
         if (MzSystemUtils.isBrandMeizu(context)) {
-            com.meizu.cloud.pushsdk.platform.a.b.a(context).a(str, str2, context.getPackageName(), str3, i10, z);
+            com.meizu.cloud.pushsdk.platform.a.b.a(context).a(str, str2, context.getPackageName(), str3, i7, z);
         } else {
             DebugLogger.e(TAG, "please invoke switchPush on meizu device Build-in FlymeOS");
         }
@@ -157,7 +157,7 @@ public class PushManager {
         try {
             context.startService(intent);
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("start unRegister service error "), TAG);
+            AbstractC0945a.y(e5, new StringBuilder("start unRegister service error "), TAG);
         }
     }
 

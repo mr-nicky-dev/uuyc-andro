@@ -1,6 +1,6 @@
 .class public final Lio/sentry/compose/gestures/ComposeGestureTargetLocator;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/internal/gestures/a;
@@ -23,7 +23,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -96,7 +96,7 @@
 
     .line 8
     .line 9
-    invoke-static {v2, v3}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -184,7 +184,7 @@
     .line 48
     :cond_1
     :goto_0
-    invoke-static {v3, v4}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v3, v4}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 49
     .line 50
@@ -203,7 +203,7 @@
     move-exception v0
 
     .line 54
-    invoke-static {v3, v2}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {v3, v2}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 55
     .line 56
@@ -290,11 +290,11 @@
 
     .line 94
     .line 95
-    iget-object v8, v7, Lq1/H;->E:Lga/f;
+    iget-object v8, v7, Lq1/H;->E:Lia/f;
 
     .line 96
     .line 97
-    iget-object v8, v8, Lga/f;->d:Ljava/lang/Object;
+    iget-object v8, v8, Lia/f;->d:Ljava/lang/Object;
 
     .line 98
     .line 99
@@ -302,11 +302,11 @@
 
     .line 100
     .line 101
-    iget-object v9, v0, Lq1/H;->E:Lga/f;
+    iget-object v9, v0, Lq1/H;->E:Lia/f;
 
     .line 102
     .line 103
-    iget-object v9, v9, Lga/f;->d:Ljava/lang/Object;
+    iget-object v9, v9, Lia/f;->d:Ljava/lang/Object;
 
     .line 104
     .line 105
@@ -318,7 +318,7 @@
 
     .line 108
     .line 109
-    invoke-static {v8, v10}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v8, v10}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 110
     .line 111
@@ -336,7 +336,7 @@
 
     .line 118
     :cond_4
-    invoke-interface {v9}, Lo1/y;->l()J
+    invoke-interface {v9}, Lo1/y;->k()J
 
     .line 119
     .line 120
@@ -357,7 +357,7 @@
     int-to-float v10, v10
 
     .line 127
-    invoke-interface {v9}, Lo1/y;->l()J
+    invoke-interface {v9}, Lo1/y;->k()J
 
     .line 128
     .line 129
@@ -565,7 +565,7 @@
 
     .line 216
     .line 217
-    invoke-static {v13, v15}, Lt5/a;->h(FF)J
+    invoke-static {v13, v15}, LF/h;->h(FF)J
 
     .line 218
     .line 219
@@ -581,7 +581,7 @@
     move-result-wide v4
 
     .line 225
-    invoke-static {v10, v15}, Lt5/a;->h(FF)J
+    invoke-static {v10, v15}, LF/h;->h(FF)J
 
     .line 226
     .line 227
@@ -601,7 +601,7 @@
 
     .line 234
     .line 235
-    invoke-static {v10, v11}, Lt5/a;->h(FF)J
+    invoke-static {v10, v11}, LF/h;->h(FF)J
 
     .line 236
     .line 237
@@ -617,7 +617,7 @@
     move-result-wide v4
 
     .line 243
-    invoke-static {v13, v11}, Lt5/a;->h(FF)J
+    invoke-static {v13, v11}, LF/h;->h(FF)J
 
     .line 244
     .line 245
@@ -810,7 +810,7 @@
 
     .line 339
     :goto_8
-    invoke-static/range {p2 .. p3}, Lt5/a;->h(FF)J
+    invoke-static/range {p2 .. p3}, LF/h;->h(FF)J
 
     .line 340
     .line 341
@@ -879,7 +879,7 @@
 
     .line 370
     .line 371
-    invoke-static {v11}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v11}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 372
     .line 373
@@ -937,11 +937,11 @@
 
     .line 399
     .line 400
-    iget-object v10, v10, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LNe/d;
+    iget-object v10, v10, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LPe/d;
 
     .line 401
     .line 402
-    invoke-interface {v10, v11}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v10, v11}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 403
     .line 404

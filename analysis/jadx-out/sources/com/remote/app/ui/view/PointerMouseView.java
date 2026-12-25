@@ -1,11 +1,11 @@
 package com.remote.app.ui.view;
 
 import A0.AbstractC0055b;
-import B9.S0;
-import Oe.k;
+import Ae.l;
+import C9.K0;
+import Qe.k;
 import S8.C;
 import S8.K;
-import U3.l;
 import android.content.Context;
 import android.graphics.PointF;
 import android.graphics.Rect;
@@ -16,101 +16,100 @@ import androidx.appcompat.widget.AppCompatImageView;
 import androidx.fragment.app.Fragment;
 import com.remote.app.ui.activity.ScreenActivity;
 import com.remote.app.ui.fragment.screen.ScreenKeyboardFragment;
-import p059de.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class PointerMouseView extends AppCompatImageView {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final int f29398d;
+    public final int f28614d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final int f29399e;
+    public final int f28615e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public float f29400f;
+    public float f28616f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public float f29401g;
+    public float f28617g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public Ne.a f29402h;
+    public Pe.a f28618h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public Wa.a f29403i;
+    public Ya.a f28619i;
     public final PointF j;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public PointerMouseView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
         k.e(context, "context");
-        this.f29398d = 20;
-        this.f29399e = 32;
+        this.f28614d = 20;
+        this.f28615e = 32;
         this.j = new PointF(0.5f, 0.5f);
-        setImageResource(e.C(32512L));
+        setImageResource(p121i1.c.G(32512L));
     }
 
     private final float getFrameBottom() {
-        float fL;
-        Wa.a aVar = this.f29403i;
+        float fQ;
+        Ya.a aVar = this.f28619i;
         if (aVar == null) {
             return getParentBottom();
         }
-        l lVar = (l) aVar;
-        if (lVar.n() <= 0) {
-            return lVar.i();
+        io.sentry.internal.debugmeta.c cVar = (io.sentry.internal.debugmeta.c) aVar;
+        if (cVar.s() <= 0) {
+            return cVar.m();
         }
-        l lVar2 = (l) aVar;
-        if (lVar2.n() <= 0) {
-            fL = 0.0f;
+        io.sentry.internal.debugmeta.c cVar2 = (io.sentry.internal.debugmeta.c) aVar;
+        if (cVar2.s() <= 0) {
+            fQ = 0.0f;
         } else {
-            fL = lVar2.l() + ((lVar2.i() - lVar2.n()) / 2.0f);
+            fQ = cVar2.q() + ((cVar2.m() - cVar2.s()) / 2.0f);
         }
-        return fL + lVar.n();
+        return fQ + cVar.s();
     }
 
     private final float getFrameLeft() {
-        Wa.a aVar = this.f29403i;
+        Ya.a aVar = this.f28619i;
         if (aVar == null) {
             return 0.0f;
         }
-        l lVar = (l) aVar;
-        if (lVar.o() <= 0) {
+        io.sentry.internal.debugmeta.c cVar = (io.sentry.internal.debugmeta.c) aVar;
+        if (cVar.t() <= 0) {
             return 0.0f;
         }
-        return ((lVar.m() - lVar.o()) / 2.0f) + lVar.k();
+        return ((cVar.r() - cVar.t()) / 2.0f) + cVar.p();
     }
 
     private final float getFrameRight() {
-        float fK;
-        Wa.a aVar = this.f29403i;
+        float fP;
+        Ya.a aVar = this.f28619i;
         if (aVar == null) {
             return getParentRight();
         }
-        l lVar = (l) aVar;
-        if (lVar.o() <= 0) {
-            return lVar.m();
+        io.sentry.internal.debugmeta.c cVar = (io.sentry.internal.debugmeta.c) aVar;
+        if (cVar.t() <= 0) {
+            return cVar.r();
         }
-        l lVar2 = (l) aVar;
-        if (lVar2.o() <= 0) {
-            fK = 0.0f;
+        io.sentry.internal.debugmeta.c cVar2 = (io.sentry.internal.debugmeta.c) aVar;
+        if (cVar2.t() <= 0) {
+            fP = 0.0f;
         } else {
-            fK = lVar2.k() + ((lVar2.m() - lVar2.o()) / 2.0f);
+            fP = cVar2.p() + ((cVar2.r() - cVar2.t()) / 2.0f);
         }
-        return fK + lVar.o();
+        return fP + cVar.t();
     }
 
     private final float getFrameTop() {
-        Wa.a aVar = this.f29403i;
+        Ya.a aVar = this.f28619i;
         if (aVar == null) {
             return 0.0f;
         }
-        l lVar = (l) aVar;
-        if (lVar.n() <= 0) {
+        io.sentry.internal.debugmeta.c cVar = (io.sentry.internal.debugmeta.c) aVar;
+        if (cVar.s() <= 0) {
             return 0.0f;
         }
-        return ((lVar.i() - lVar.n()) / 2.0f) + lVar.l();
+        return ((cVar.m() - cVar.s()) / 2.0f) + cVar.q();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -153,45 +152,45 @@ public final class PointerMouseView extends AppCompatImageView {
         return 0.0f;
     }
 
-    public static p357ye.k l(float f10, float f11) {
+    public static l l(float f10, float f11) {
         if (f10 <= f11) {
-            return new p357ye.k(Float.valueOf(f10), Float.valueOf(f11));
+            return new l(Float.valueOf(f10), Float.valueOf(f11));
         }
         float f12 = (f10 + f11) / 2.0f;
-        return new p357ye.k(Float.valueOf(f12), Float.valueOf(f12));
+        return new l(Float.valueOf(f12), Float.valueOf(f12));
     }
 
     public final void g(float f10, float f11) {
         float width = getWidth() * f10;
         float height = getHeight() * f11;
-        setX((getX() + this.f29400f) - width);
-        setY((getY() + this.f29401g) - height);
-        this.f29400f = width;
-        this.f29401g = height;
+        setX((getX() + this.f28616f) - width);
+        setY((getY() + this.f28617g) - height);
+        this.f28616f = width;
+        this.f28617g = height;
         PointF pointF = this.j;
         pointF.x = f10;
         pointF.y = f11;
     }
 
     public final PointF getMousePosition() {
-        return new PointF(getX() + this.f29400f, getY() + this.f29401g);
+        return new PointF(getX() + this.f28616f, getY() + this.f28617g);
     }
 
     public final PointF getMouseRadius() {
-        return new PointF(this.f29400f, this.f29401g);
+        return new PointF(this.f28616f, this.f28617g);
     }
 
-    public final Ne.a getMoveInsetProvider() {
-        return this.f29402h;
+    public final Pe.a getMoveInsetProvider() {
+        return this.f28618h;
     }
 
     public final void h(long j) {
-        setImageResource(e.C(j));
+        setImageResource(p121i1.c.G(j));
         ViewGroup.LayoutParams layoutParams = getLayoutParams();
         if (layoutParams != null) {
-            int i10 = this.f29398d;
-            layoutParams.width = p179m5.e.E(i10);
-            layoutParams.height = p179m5.e.E(i10);
+            int i7 = this.f28614d;
+            layoutParams.width = D5.a.D(i7);
+            layoutParams.height = D5.a.D(i7);
         }
         g(0.5f, 0.5f);
     }
@@ -201,7 +200,7 @@ public final class PointerMouseView extends AppCompatImageView {
             return;
         }
         PointF mousePosition = getMousePosition();
-        j(p277t5.a.u(mousePosition.x + f10, getFrameLeft(), getFrameRight()), p277t5.a.u(mousePosition.y + f11, getFrameTop(), getFrameBottom()));
+        j(p321w7.c.m(mousePosition.x + f10, getFrameLeft(), getFrameRight()), p321w7.c.m(mousePosition.y + f11, getFrameTop(), getFrameBottom()));
     }
 
     /* JADX WARN: Code duplicated, block: B:108:0x01b5  */
@@ -210,18 +209,18 @@ public final class PointerMouseView extends AppCompatImageView {
         Float fValueOf;
         float frameLeft;
         float frameTop;
-        Wa.a aVar = this.f29403i;
+        Ya.a aVar = this.f28619i;
         if (aVar != null) {
-            ScreenActivity screenActivity = (ScreenActivity) ((l) aVar).f13270c;
-            int i10 = ScreenActivity.f29063p1;
+            ScreenActivity screenActivity = (ScreenActivity) ((io.sentry.internal.debugmeta.c) aVar).f39097c;
+            int i7 = ScreenActivity.f28275p1;
             Fragment fragmentE = screenActivity.F().E("tag_keyboard");
             ScreenKeyboardFragment screenKeyboardFragment = fragmentE instanceof ScreenKeyboardFragment ? (ScreenKeyboardFragment) fragmentE : null;
-            fValueOf = Float.valueOf(screenKeyboardFragment != null ? screenKeyboardFragment.q() : 0);
+            fValueOf = Float.valueOf(screenKeyboardFragment != null ? screenKeyboardFragment.n() : 0);
         } else {
             fValueOf = null;
         }
         float parentBottom = (fValueOf == null || fValueOf.floatValue() <= 0.0f) ? getParentBottom() : fValueOf.floatValue();
-        Ne.a aVar2 = this.f29402h;
+        Pe.a aVar2 = this.f28618h;
         Rect rect = aVar2 != null ? (Rect) aVar2.invoke() : null;
         float parentLeft = getParentLeft() + (rect != null ? rect.left : 0.0f);
         float parentRight = getParentRight() - (rect != null ? rect.right : 0.0f);
@@ -230,13 +229,13 @@ public final class PointerMouseView extends AppCompatImageView {
         if (parentBottom <= parentBottom2) {
             parentBottom2 = parentBottom;
         }
-        float fE = p179m5.e.E(8);
-        p357ye.k kVarL = l(parentLeft + fE, parentRight - fE);
-        float fFloatValue = ((Number) kVarL.f48732a).floatValue();
-        float fFloatValue2 = ((Number) kVarL.f48733b).floatValue();
-        p357ye.k kVarL2 = l(parentTop + fE, parentBottom2 - fE);
-        float fFloatValue3 = ((Number) kVarL2.f48732a).floatValue();
-        float fFloatValue4 = ((Number) kVarL2.f48733b).floatValue();
+        float fD = D5.a.D(8);
+        l lVarL = l(parentLeft + fD, parentRight - fD);
+        float fFloatValue = ((Number) lVarL.f1686a).floatValue();
+        float fFloatValue2 = ((Number) lVarL.f1687b).floatValue();
+        l lVarL2 = l(parentTop + fD, parentBottom2 - fD);
+        float fFloatValue3 = ((Number) lVarL2.f1686a).floatValue();
+        float fFloatValue4 = ((Number) lVarL2.f1687b).floatValue();
         PointF mousePosition = getMousePosition();
         if (getFrameLeft() >= parentLeft - 0.5f || mousePosition.x < fFloatValue) {
             fFloatValue = parentLeft;
@@ -266,22 +265,22 @@ public final class PointerMouseView extends AppCompatImageView {
         if (fFloatValue4 > frameBottom) {
             fFloatValue4 = frameBottom;
         }
-        p357ye.k kVarL3 = l(fFloatValue, fFloatValue2);
-        float fFloatValue5 = ((Number) kVarL3.f48732a).floatValue();
-        float fFloatValue6 = ((Number) kVarL3.f48733b).floatValue();
-        p357ye.k kVarL4 = l(fFloatValue3, fFloatValue4);
-        float fFloatValue7 = ((Number) kVarL4.f48732a).floatValue();
-        float fFloatValue8 = ((Number) kVarL4.f48733b).floatValue();
-        float fU = p277t5.a.u(f10, fFloatValue5, fFloatValue6);
+        l lVarL3 = l(fFloatValue, fFloatValue2);
+        float fFloatValue5 = ((Number) lVarL3.f1686a).floatValue();
+        float fFloatValue6 = ((Number) lVarL3.f1687b).floatValue();
+        l lVarL4 = l(fFloatValue3, fFloatValue4);
+        float fFloatValue7 = ((Number) lVarL4.f1686a).floatValue();
+        float fFloatValue8 = ((Number) lVarL4.f1687b).floatValue();
+        float fM = p321w7.c.m(f10, fFloatValue5, fFloatValue6);
         if (fFloatValue8 <= parentBottom) {
             parentBottom = fFloatValue8;
         }
         if (parentBottom < fFloatValue7) {
             parentBottom = fFloatValue7;
         }
-        float fU2 = p277t5.a.u(f11, fFloatValue7, parentBottom);
-        setX(fU - this.f29400f);
-        setY(fU2 - this.f29401g);
+        float fM2 = p321w7.c.m(f11, fFloatValue7, parentBottom);
+        setX(fM - this.f28616f);
+        setY(fM2 - this.f28617g);
         if (f10 <= fFloatValue) {
             frameLeft = parentLeft - getFrameLeft();
             if (frameLeft <= 0.0f) {
@@ -325,23 +324,23 @@ public final class PointerMouseView extends AppCompatImageView {
             frameTop = 0.0f;
         }
         if (frameLeft != 0.0f || frameTop != 0.0f) {
-            p099gc.a.f36689a.d(new K(frameLeft, frameTop, C.f12700a));
+            p129ic.a.f37939a.d(new K(frameLeft, frameTop, C.f12747a));
         }
         requestLayout();
     }
 
     public final void k(float f10, float f11) {
-        j(p277t5.a.u(f10, getFrameLeft(), getFrameRight()), p277t5.a.u(f11, getFrameTop(), getFrameBottom()));
+        j(p321w7.c.m(f10, getFrameLeft(), getFrameRight()), p321w7.c.m(f11, getFrameTop(), getFrameBottom()));
     }
 
     public final void m() {
         if (!isLaidOut() || isLayoutRequested()) {
-            addOnLayoutChangeListener(new S0(2, this));
+            addOnLayoutChangeListener(new K0(2, this));
             return;
         }
         float f10 = 2;
-        setX(((getParentRight() - getParentLeft()) / f10) - this.f29400f);
-        setY(((getParentBottom() - getParentTop()) / f10) - this.f29401g);
+        setX(((getParentRight() - getParentLeft()) / f10) - this.f28616f);
+        setY(((getParentBottom() - getParentTop()) / f10) - this.f28617g);
         requestLayout();
     }
 
@@ -349,24 +348,24 @@ public final class PointerMouseView extends AppCompatImageView {
         if (f10 == 0.0f && f11 == 0.0f) {
             return;
         }
-        setX(p277t5.a.u(getX() + f10, getParentLeft() - this.f29400f, getParentRight() - this.f29400f));
-        setY(p277t5.a.u(getY() + f11, getParentTop() - this.f29401g, getParentBottom() - this.f29401g));
+        setX(p321w7.c.m(getX() + f10, getParentLeft() - this.f28616f, getParentRight() - this.f28616f));
+        setY(p321w7.c.m(getY() + f11, getParentTop() - this.f28617g, getParentBottom() - this.f28617g));
         requestLayout();
     }
 
     @Override // android.view.View
-    public final void onSizeChanged(int i10, int i11, int i12, int i13) {
-        super.onSizeChanged(i10, i11, i12, i13);
-        k.e(AbstractC0055b.j(i10, i11, "onSizeChanged, size(", ",", ")"), "message");
+    public final void onSizeChanged(int i7, int i10, int i11, int i12) {
+        super.onSizeChanged(i7, i10, i11, i12);
+        k.e(AbstractC0055b.j(i7, i10, "onSizeChanged, size(", ",", ")"), "message");
         PointF pointF = this.j;
         g(pointF.x, pointF.y);
     }
 
-    public final void setGestureHelper(Wa.a aVar) {
-        this.f29403i = aVar;
+    public final void setGestureHelper(Ya.a aVar) {
+        this.f28619i = aVar;
     }
 
-    public final void setMoveInsetProvider(Ne.a aVar) {
-        this.f29402h = aVar;
+    public final void setMoveInsetProvider(Pe.a aVar) {
+        this.f28618h = aVar;
     }
 }

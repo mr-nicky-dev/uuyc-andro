@@ -1,0 +1,17 @@
+package p248r0;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+/* JADX INFO: loaded from: classes.dex */
+public interface X {
+    void a(long j);
+
+    void b();
+
+    void c();
+
+    void d();
+
+    void e(long j);
+
+    void onCancel();
+}

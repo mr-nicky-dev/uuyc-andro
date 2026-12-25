@@ -9,39 +9,39 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class u0 {
     public static void d(List list, View view) {
         int size = list.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            if (list.get(i10) == view) {
+        for (int i7 = 0; i7 < size; i7++) {
+            if (list.get(i7) == view) {
                 return;
             }
         }
-        WeakHashMap weakHashMap = p306v2.Q.f47586a;
-        if (p306v2.H.f(view) != null) {
+        WeakHashMap weakHashMap = p305v2.O.f47660a;
+        if (p305v2.F.f(view) != null) {
             list.add(view);
         }
-        for (int i11 = size; i11 < list.size(); i11++) {
-            View view2 = (View) list.get(i11);
+        for (int i10 = size; i10 < list.size(); i10++) {
+            View view2 = (View) list.get(i10);
             if (view2 instanceof ViewGroup) {
                 ViewGroup viewGroup = (ViewGroup) view2;
                 int childCount = viewGroup.getChildCount();
-                for (int i12 = 0; i12 < childCount; i12++) {
-                    View childAt = viewGroup.getChildAt(i12);
-                    int i13 = 0;
+                for (int i11 = 0; i11 < childCount; i11++) {
+                    View childAt = viewGroup.getChildAt(i11);
+                    int i12 = 0;
                     while (true) {
-                        if (i13 >= size) {
-                            if (p306v2.H.f(childAt) == null) {
+                        if (i12 >= size) {
+                            if (p305v2.F.f(childAt) == null) {
                                 break;
                             }
                             list.add(childAt);
                             break;
-                        } else if (list.get(i13) == childAt) {
+                        } else if (list.get(i12) == childAt) {
                             break;
                         } else {
-                            i13++;
+                            i12++;
                         }
                     }
                 }
@@ -102,7 +102,7 @@ public abstract class u0 {
 
     public abstract void o(Object obj, Rect rect);
 
-    public abstract void p(Object obj, p251r2.a aVar, Runnable runnable);
+    public abstract void p(Object obj, p250r2.a aVar, Runnable runnable);
 
     public abstract void q(Object obj, View view, ArrayList arrayList);
 

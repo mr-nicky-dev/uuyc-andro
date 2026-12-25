@@ -1,6 +1,6 @@
 package D0;
 
-import F0.InterfaceC0428b0;
+import F0.InterfaceC0466b0;
 import android.graphics.Bitmap;
 import android.graphics.BitmapFactory;
 import android.graphics.BitmapRegionDecoder;
@@ -14,132 +14,131 @@ import com.remote.proto.CaptureSettingResp;
 import com.remote.proto.EnterSuperScreenResp;
 import java.util.Collection;
 import java.util.List;
-import p098g9.C1939b0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class A implements Ne.d {
+public final /* synthetic */ class A implements Pe.d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f3864a;
+    public final /* synthetic */ int f4227a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f3865b;
+    public final /* synthetic */ int f4228b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ Object f3866c;
+    public final /* synthetic */ Object f4229c;
 
-    public /* synthetic */ A(int i10, Object obj, int i11) {
-        this.f3864a = i11;
-        this.f3865b = i10;
-        this.f3866c = obj;
+    public /* synthetic */ A(int i7, Object obj, int i10) {
+        this.f4227a = i10;
+        this.f4228b = i7;
+        this.f4229c = obj;
     }
 
-    @Override // Ne.d
-    public final Object e(Object obj) throws Exception {
+    @Override // Pe.d
+    public final Object f(Object obj) throws Exception {
         boolean z;
-        int i10 = this.f3864a;
-        p357ye.A a10 = p357ye.A.f48718a;
-        int i11 = this.f3865b;
-        Object obj2 = this.f3866c;
-        switch (i10) {
+        int i7 = this.f4227a;
+        Ae.C c10 = Ae.C.f1672a;
+        int i10 = this.f4228b;
+        Object obj2 = this.f4229c;
+        switch (i7) {
             case 0:
-                ((p204o1.b0) obj).f((p204o1.c0) obj2, 0, -i11, 0.0f);
-                return a10;
+                ((p204o1.b0) obj).f((p204o1.c0) obj2, 0, -i10, 0.0f);
+                return c10;
             case 1:
-                InterfaceC0428b0 interfaceC0428b0 = (InterfaceC0428b0) obj2;
-                interfaceC0428b0.setValue(Boolean.valueOf(((Boolean) interfaceC0428b0.getValue()).booleanValue() && ((int) (((N1.l) obj).f9461a & 4294967295L)) > i11));
-                return a10;
+                InterfaceC0466b0 interfaceC0466b0 = (InterfaceC0466b0) obj2;
+                interfaceC0466b0.setValue(Boolean.valueOf(((Boolean) interfaceC0466b0.getValue()).booleanValue() && ((int) (((N1.l) obj).f9961a & 4294967295L)) > i10));
+                return c10;
             case 2:
-                return Boolean.valueOf(((List) obj).addAll(i11, (Collection) obj2));
+                return Boolean.valueOf(((List) obj).addAll(i10, (Collection) obj2));
             case 3:
-                X9.Z z2 = (X9.Z) obj2;
-                Oe.k.e((CaptureSettingResp) obj, AdvanceSetting.NETWORK_TYPE);
-                Integer num = (Integer) z2.f15497g1.d();
-                if (num != null && num.intValue() == i11) {
-                    z2.N0(((Boolean) z2.f15565y2.getValue()).booleanValue());
+                Z9.Z z2 = (Z9.Z) obj2;
+                Qe.k.e((CaptureSettingResp) obj, AdvanceSetting.NETWORK_TYPE);
+                Integer num = (Integer) z2.f16792g1.d();
+                if (num != null && num.intValue() == i10) {
+                    z2.N0(((Boolean) z2.f16860y2.getValue()).booleanValue());
                 }
-                return a10;
+                return c10;
             case 4:
                 String str = (String) obj2;
-                p192n3.e eVar = (p192n3.e) obj;
-                Oe.k.e(eVar, AdvanceSetting.NETWORK_TYPE);
-                int i12 = i11 + 1;
+                p194n3.e eVar = (p194n3.e) obj;
+                Qe.k.e(eVar, AdvanceSetting.NETWORK_TYPE);
+                int i11 = i10 + 1;
                 if (str == null) {
-                    eVar.W(i12);
+                    eVar.R(i11);
                 } else {
-                    eVar.b(i12, str);
+                    eVar.b(i11, str);
                 }
-                return a10;
+                return c10;
             case 5:
-                p192n3.e eVar2 = (p192n3.e) obj;
-                Oe.k.e(eVar2, AdvanceSetting.NETWORK_TYPE);
-                eVar2.E(i11 + 1, ((Long) obj2).longValue());
-                return a10;
+                p194n3.e eVar2 = (p194n3.e) obj;
+                Qe.k.e(eVar2, AdvanceSetting.NETWORK_TYPE);
+                eVar2.z(i10 + 1, ((Long) obj2).longValue());
+                return c10;
             case 6:
-                p095g6.c cVar = (p095g6.c) obj2;
-                p080f6.b bVar = (p080f6.b) obj;
-                Oe.k.e(bVar, "decoder");
+                p096g6.c cVar = (p096g6.c) obj2;
+                p082f6.b bVar = (p082f6.b) obj;
+                Qe.k.e(bVar, "decoder");
                 bVar.c();
                 BitmapFactory.Options options = new BitmapFactory.Options();
-                options.inSampleSize = i11;
-                p357ye.p pVar = bVar.f35532c;
-                p080f6.c cVar2 = (p080f6.c) pVar.getValue();
-                long j = ((p066e6.f) bVar.f35535f.getValue()).f33202a;
-                boolean z10 = cVar2.f35537b;
-                int i13 = cVar2.f35538c;
-                boolean z11 = Math.abs(i13 % 360) != 0;
-                int i14 = -i13;
-                long jH = p179m5.d.H(i14, j);
+                options.inSampleSize = i10;
+                Ae.q qVar = bVar.f34588c;
+                p082f6.c cVar2 = (p082f6.c) qVar.getValue();
+                long j = ((p067e6.f) bVar.f34591f.getValue()).f33687a;
+                boolean z10 = cVar2.f34593b;
+                int i12 = cVar2.f34594c;
+                boolean z11 = Math.abs(i12 % 360) != 0;
+                int i13 = -i12;
+                long jA = Ye.k.A(i13, j);
                 if (z11) {
-                    int i15 = cVar.f36187a;
-                    int i16 = cVar.f36190d;
-                    int i17 = cVar.f36189c;
+                    int i14 = cVar.f36408a;
+                    int i15 = cVar.f36411d;
+                    int i16 = cVar.f36410c;
                     z = true;
-                    int i18 = cVar.f36188b;
-                    if (i14 % 90 != 0) {
-                        throw new IllegalArgumentException(p109h8.e.i(i14, "rotation must be a multiple of 90, rotation: ").toString());
+                    int i17 = cVar.f36409b;
+                    if (i13 % 90 != 0) {
+                        throw new IllegalArgumentException(p112h8.e.i(i13, "rotation must be a multiple of 90, rotation: ").toString());
                     }
-                    int i19 = i14 % 360;
-                    if (i19 < 0) {
-                        i19 += 360;
+                    int i18 = i13 % 360;
+                    if (i18 < 0) {
+                        i18 += 360;
                     }
-                    if (i19 == 90) {
-                        int i20 = p095g6.d.f36192c;
-                        int i21 = (int) (j & 4294967295L);
-                        cVar = new p095g6.c(i21 - i16, i15, i21 - i18, i17);
-                    } else if (i19 == 180) {
-                        int i22 = p095g6.d.f36192c;
-                        int i23 = (int) (j >> 32);
-                        int i24 = (int) (j & 4294967295L);
-                        cVar = new p095g6.c(i23 - i17, i24 - i16, i23 - i15, i24 - i18);
-                    } else if (i19 == 270) {
-                        int i25 = p095g6.d.f36192c;
-                        int i26 = (int) (j >> 32);
-                        cVar = new p095g6.c(i18, i26 - i17, i16, i26 - i15);
+                    if (i18 == 90) {
+                        int i19 = p096g6.d.f36413c;
+                        int i20 = (int) (j & 4294967295L);
+                        cVar = new p096g6.c(i20 - i15, i14, i20 - i17, i16);
+                    } else if (i18 == 180) {
+                        int i21 = p096g6.d.f36413c;
+                        int i22 = (int) (j >> 32);
+                        int i23 = (int) (j & 4294967295L);
+                        cVar = new p096g6.c(i22 - i16, i23 - i15, i22 - i14, i23 - i17);
+                    } else if (i18 == 270) {
+                        int i24 = p096g6.d.f36413c;
+                        int i25 = (int) (j >> 32);
+                        cVar = new p096g6.c(i17, i25 - i16, i15, i25 - i14);
                     }
                 } else {
                     z = true;
                 }
                 if (z10) {
-                    int i27 = cVar.f36190d;
-                    int i28 = cVar.f36187a;
-                    int i29 = cVar.f36188b;
-                    int i30 = cVar.f36189c;
-                    int i31 = p095g6.d.f36192c;
-                    int i32 = (int) (jH >> 32);
-                    cVar = new p095g6.c(i32 - i30, i29, i32 - i28, i27);
+                    int i26 = cVar.f36411d;
+                    int i27 = cVar.f36408a;
+                    int i28 = cVar.f36409b;
+                    int i29 = cVar.f36410c;
+                    int i30 = p096g6.d.f36413c;
+                    int i31 = (int) (jA >> 32);
+                    cVar = new p096g6.c(i31 - i29, i28, i31 - i27, i26);
                 }
-                BitmapRegionDecoder bitmapRegionDecoder = bVar.f35534e;
-                Oe.k.b(bitmapRegionDecoder);
-                Bitmap bitmapDecodeRegion = bitmapRegionDecoder.decodeRegion(new Rect(cVar.f36187a, cVar.f36188b, cVar.f36189c, cVar.f36190d), options);
+                BitmapRegionDecoder bitmapRegionDecoder = bVar.f34590e;
+                Qe.k.b(bitmapRegionDecoder);
+                Bitmap bitmapDecodeRegion = bitmapRegionDecoder.decodeRegion(new Rect(cVar.f36408a, cVar.f36409b, cVar.f36410c, cVar.f36411d), options);
                 if (bitmapDecodeRegion == null) {
                     throw new Exception("Invalid image. region decode return null");
                 }
-                p080f6.c cVar3 = (p080f6.c) pVar.getValue();
-                boolean z12 = cVar3.f35537b;
-                int i33 = cVar3.f35538c;
-                boolean z13 = Math.abs(i33 % 360) != 0 ? z : false;
+                p082f6.c cVar3 = (p082f6.c) qVar.getValue();
+                boolean z12 = cVar3.f34593b;
+                int i32 = cVar3.f34594c;
+                boolean z13 = Math.abs(i32 % 360) != 0 ? z : false;
                 if (!z12 && !z13) {
                     return bitmapDecodeRegion;
                 }
@@ -148,7 +147,7 @@ public final /* synthetic */ class A implements Ne.d {
                     matrix.postScale(-1.0f, 1.0f);
                 }
                 if (z13) {
-                    matrix.postRotate(i33);
+                    matrix.postRotate(i32);
                 }
                 RectF rectF = new RectF(0.0f, 0.0f, bitmapDecodeRegion.getWidth(), bitmapDecodeRegion.getHeight());
                 matrix.mapRect(rectF);
@@ -158,43 +157,43 @@ public final /* synthetic */ class A implements Ne.d {
                     config = Bitmap.Config.ARGB_8888;
                 }
                 Bitmap bitmapCreateBitmap = Bitmap.createBitmap((int) rectF.width(), (int) rectF.height(), config);
-                Oe.k.d(bitmapCreateBitmap, "createBitmap(...)");
+                Qe.k.d(bitmapCreateBitmap, "createBitmap(...)");
                 new Canvas(bitmapCreateBitmap).drawBitmap(bitmapDecodeRegion, matrix, new Paint(6));
                 return bitmapCreateBitmap;
             case 7:
-                p098g9.e0 e0Var = (p098g9.e0) obj2;
-                Oe.k.e((CaptureSettingResp) obj, AdvanceSetting.NETWORK_TYPE);
-                if (((Number) e0Var.k.getValue()).intValue() == i11) {
-                    C1939b0 c1939b0 = e0Var.f36535e;
-                    c1939b0.Z(((Boolean) c1939b0.k.f36319n.f37071a.getValue()).booleanValue());
+                p113h9.b0 b0Var = (p113h9.b0) obj2;
+                Qe.k.e((CaptureSettingResp) obj, AdvanceSetting.NETWORK_TYPE);
+                if (((Number) b0Var.k.getValue()).intValue() == i10) {
+                    p113h9.Y y6 = b0Var.f37293e;
+                    y6.Z(((Boolean) y6.k.f37085n.f40419a.getValue()).booleanValue());
                 }
-                return a10;
+                return c10;
             case 8:
-                p175m0.I i34 = (p175m0.I) obj;
-                p146k0.a aVar = ((p161l0.v) obj2).f40938a;
-                Q0.g gVarT = Q4.a.t();
-                Q4.a.D(gVarT, Q4.a.v(gVarT), gVarT != null ? gVarT.e() : null);
+                p175m0.I i33 = (p175m0.I) obj;
+                p145k0.a aVar = ((p160l0.v) obj2).f40664a;
+                Q0.g gVarC = N6.f.c();
+                N6.f.f(gVarC, N6.f.d(gVarC), gVarC != null ? gVarC.e() : null);
                 aVar.getClass();
-                int i35 = i34.f41376a;
-                if (i35 == -1) {
-                    i35 = 2;
+                int i34 = i33.f41193a;
+                if (i34 == -1) {
+                    i34 = 2;
                 }
-                for (int i36 = 0; i36 < i35; i36++) {
-                    i34.a(i11 + i36);
+                for (int i35 = 0; i35 < i34; i35++) {
+                    i33.a(i10 + i35);
                 }
-                return a10;
+                return c10;
             default:
-                p242q9.m mVar = (p242q9.m) obj2;
+                p254r9.m mVar = (p254r9.m) obj2;
                 EnterSuperScreenResp enterSuperScreenResp = (EnterSuperScreenResp) obj;
-                Oe.k.e(enterSuperScreenResp, "resp");
-                ef.D.F(androidx.lifecycle.S.i(mVar.f16613c), null, null, new p197na.e(enterSuperScreenResp, mVar, this.f3865b, null, 4), 3);
-                return a10;
+                Qe.k.e(enterSuperScreenResp, "resp");
+                p104gf.D.F(androidx.lifecycle.S.i(mVar.f21129c), null, null, new p254r9.k(enterSuperScreenResp, mVar, i10, (Ee.e) null), 3);
+                return c10;
         }
     }
 
-    public /* synthetic */ A(Object obj, int i10, int i11) {
-        this.f3864a = i11;
-        this.f3866c = obj;
-        this.f3865b = i10;
+    public /* synthetic */ A(Object obj, int i7, int i10) {
+        this.f4227a = i10;
+        this.f4229c = obj;
+        this.f4228b = i7;
     }
 }

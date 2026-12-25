@@ -1,129 +1,188 @@
 .class public final synthetic Lt9/s;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/f;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Ljava/lang/String;
 
-.field public final synthetic b:Lcom/remote/app/ui/activity/LaunchActivity;
+.field public final synthetic b:Ljava/lang/String;
+
+.field public final synthetic c:Ljava/lang/String;
+
+.field public final synthetic d:LPe/d;
+
+.field public final synthetic e:LS0/p;
+
+.field public final synthetic f:Z
+
+.field public final synthetic g:Lr0/O;
+
+.field public final synthetic h:Ljava/lang/String;
+
+.field public final synthetic i:Z
+
+.field public final synthetic j:I
+
+.field public final synthetic k:I
+
+.field public final synthetic l:I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/remote/app/ui/activity/LaunchActivity;I)V
+.method public synthetic constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LPe/d;LS0/p;ZLr0/O;Ljava/lang/String;ZIII)V
     .locals 0
 
     .line 1
-    iput p2, p0, Lt9/s;->a:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lt9/s;->b:Lcom/remote/app/ui/activity/LaunchActivity;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lt9/s;->a:Ljava/lang/String;
 
+    .line 5
     .line 6
+    iput-object p2, p0, Lt9/s;->b:Ljava/lang/String;
+
     .line 7
     .line 8
+    iput-object p3, p0, Lt9/s;->c:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lt9/s;->d:LPe/d;
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Lt9/s;->e:LS0/p;
+
+    .line 13
+    .line 14
+    iput-boolean p6, p0, Lt9/s;->f:Z
+
+    .line 15
+    .line 16
+    iput-object p7, p0, Lt9/s;->g:Lr0/O;
+
+    .line 17
+    .line 18
+    iput-object p8, p0, Lt9/s;->h:Ljava/lang/String;
+
+    .line 19
+    .line 20
+    iput-boolean p9, p0, Lt9/s;->i:Z
+
+    .line 21
+    .line 22
+    iput p10, p0, Lt9/s;->j:I
+
+    .line 23
+    .line 24
+    iput p11, p0, Lt9/s;->k:I
+
+    .line 25
+    .line 26
+    iput p12, p0, Lt9/s;->l:I
+
+    .line 27
+    .line 28
     return-void
 .end method
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 13
 
     .line 1
-    iget v0, p0, Lt9/s;->a:I
+    move-object v10, p1
 
     .line 2
+    check-cast v10, LF0/q;
+
     .line 3
-    sget-object v1, Lye/A;->a:Lye/A;
-
     .line 4
+    check-cast p2, Ljava/lang/Integer;
+
     .line 5
-    iget-object v2, p0, Lt9/s;->b:Lcom/remote/app/ui/activity/LaunchActivity;
-
     .line 6
-    .line 7
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 7
     .line 8
     .line 9
+    iget p1, p0, Lt9/s;->k:I
+
     .line 10
-    check-cast p1, Ljava/lang/Boolean;
-
     .line 11
-    .line 12
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+    or-int/lit8 p1, p1, 0x1
 
+    .line 12
     .line 13
+    invoke-static {p1}, LF0/b;->t(I)I
+
     .line 14
     .line 15
-    move-result p1
-
     .line 16
-    sget v0, Lcom/remote/app/ui/activity/LaunchActivity;->B:I
+    move-result v11
 
     .line 17
-    .line 18
-    invoke-virtual {v2, p1}, Lcom/remote/app/ui/activity/LaunchActivity;->I(Z)V
+    iget-object v0, p0, Lt9/s;->a:Ljava/lang/String;
 
+    .line 18
     .line 19
+    iget-object v1, p0, Lt9/s;->b:Ljava/lang/String;
+
     .line 20
     .line 21
-    return-object v1
+    iget-object v2, p0, Lt9/s;->c:Ljava/lang/String;
 
     .line 22
-    :pswitch_0
-    check-cast p1, Lcom/remote/widget/dialog/MessageConfirmDialog;
-
     .line 23
+    iget-object v3, p0, Lt9/s;->d:LPe/d;
+
     .line 24
-    sget v0, Lcom/remote/app/ui/activity/LaunchActivity;->B:I
-
     .line 25
+    iget-object v4, p0, Lt9/s;->e:LS0/p;
+
     .line 26
-    const-string v0, "it"
-
     .line 27
-    .line 28
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iget-boolean v5, p0, Lt9/s;->f:Z
 
+    .line 28
     .line 29
+    iget-object v6, p0, Lt9/s;->g:Lr0/O;
+
     .line 30
     .line 31
-    invoke-virtual {v2}, Landroid/app/Activity;->finish()V
+    iget-object v7, p0, Lt9/s;->h:Ljava/lang/String;
 
     .line 32
     .line 33
-    .line 34
-    invoke-static {}, Landroid/os/Process;->myPid()I
+    iget-boolean v8, p0, Lt9/s;->i:Z
 
+    .line 34
     .line 35
+    iget v9, p0, Lt9/s;->j:I
+
     .line 36
     .line 37
-    move-result p1
+    iget v12, p0, Lt9/s;->l:I
 
     .line 38
-    invoke-static {p1}, Landroid/os/Process;->killProcess(I)V
-
     .line 39
+    invoke-static/range {v0 .. v12}, Lt9/r0;->r(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LPe/d;LS0/p;ZLr0/O;Ljava/lang/String;ZILF0/q;II)V
+
     .line 40
     .line 41
-    return-object v1
-
     .line 42
-    nop
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 43
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 44
+    return-object p1
 .end method

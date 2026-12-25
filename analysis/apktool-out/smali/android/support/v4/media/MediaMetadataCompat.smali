@@ -1,6 +1,6 @@
 .class public final Landroid/support/v4/media/MediaMetadataCompat;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/os/Parcelable;
@@ -359,14 +359,14 @@
     .line 179
     .line 180
     .line 181
-    new-instance v0, LGd/a;
+    new-instance v0, LId/a;
 
     .line 182
     .line 183
     const/4 v1, 0x4
 
     .line 184
-    invoke-direct {v0, v1}, LGd/a;-><init>(I)V
+    invoke-direct {v0, v1}, LId/a;-><init>(I)V
 
     .line 185
     .line 186

@@ -24,10 +24,10 @@ import org.json.JSONObject;
 public final class x {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static boolean f30505a = false;
+    public static boolean f29722a = false;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static boolean f30506b = false;
+    public static boolean f29723b = false;
 
     public class a implements HostnameVerifier {
         public a() {
@@ -60,14 +60,14 @@ public final class x {
             e5.printStackTrace();
             host = strReplaceFirst;
         }
-        if (host.contains(h.g()) && f30506b && f30505a) {
-            if (!TextUtils.isEmpty(ag.f30406a)) {
-                strReplaceFirst = strReplaceFirst.replaceFirst(h.g(), a(ag.f30406a));
+        if (host.contains(h.g()) && f29723b && f29722a) {
+            if (!TextUtils.isEmpty(ag.f29623a)) {
+                strReplaceFirst = strReplaceFirst.replaceFirst(h.g(), a(ag.f29623a));
             }
-            f30506b = false;
+            f29723b = false;
         }
         if (strReplaceFirst.contains("nisportal")) {
-            d.a().f30425a = 1;
+            d.a().f29642a = 1;
         }
         af.b("\n■★■★■★■★■★■★■★■★■★■\n requestGetHttp() requestUrl - >" + strReplaceFirst.substring(0, 30) + "...\n ...\n ■★■★■★■★■★■★■★■★■★■\n");
         try {
@@ -93,11 +93,11 @@ public final class x {
                     httpURLConnection.addRequestProperty("Connection", "close");
                     af.b("TAG\thttpsURLConnection.connect();\n");
                     f fVar = new f();
-                    fVar.f30444a = strReplaceFirst.substring(0, strReplaceFirst.indexOf("?"));
-                    fVar.f30445b = System.currentTimeMillis();
+                    fVar.f29661a = strReplaceFirst.substring(0, strReplaceFirst.indexOf("?"));
+                    fVar.f29662b = System.currentTimeMillis();
                     httpURLConnection.connect();
-                    fVar.f30446c = System.currentTimeMillis();
-                    fVar.f30447d = 1L;
+                    fVar.f29663c = System.currentTimeMillis();
+                    fVar.f29664d = 1L;
                     d.a().a(fVar);
                     af.b("connect cost:" + (System.currentTimeMillis() - jCurrentTimeMillis));
                     long jCurrentTimeMillis2 = System.currentTimeMillis();
@@ -211,13 +211,13 @@ public final class x {
             host = "";
         }
         String str3 = host;
-        if (str3.contains(h.g()) && f30506b && f30505a) {
-            String strReplaceFirst2 = !TextUtils.isEmpty(ag.f30406a) ? strReplaceFirst.replaceFirst(h.g(), a(ag.f30406a)) : strReplaceFirst;
-            f30506b = false;
+        if (str3.contains(h.g()) && f29723b && f29722a) {
+            String strReplaceFirst2 = !TextUtils.isEmpty(ag.f29623a) ? strReplaceFirst.replaceFirst(h.g(), a(ag.f29623a)) : strReplaceFirst;
+            f29723b = false;
             strReplaceFirst = strReplaceFirst2;
         }
         if (strReplaceFirst.contains("nisportal")) {
-            d.a().f30425a = 1;
+            d.a().f29642a = 1;
         }
         af.b("\n■★■★■★■★■★■★■★■★■★■\n requestGetHttps() requestUrl - >" + strReplaceFirst.substring(0, 30) + "...\n ...\n ■★■★■★■★■★■★■★■★■★■\n");
         try {
@@ -247,11 +247,11 @@ public final class x {
                         httpsURLConnection.addRequestProperty("Connection", "close");
                         af.b("TAG\thttpsURLConnection.connect();\n");
                         f fVar = new f();
-                        fVar.f30444a = strReplaceFirst.substring(0, strReplaceFirst.indexOf("?"));
-                        fVar.f30445b = System.currentTimeMillis();
+                        fVar.f29661a = strReplaceFirst.substring(0, strReplaceFirst.indexOf("?"));
+                        fVar.f29662b = System.currentTimeMillis();
                         httpsURLConnection.connect();
-                        fVar.f30446c = System.currentTimeMillis();
-                        fVar.f30447d = 1L;
+                        fVar.f29663c = System.currentTimeMillis();
+                        fVar.f29664d = 1L;
                         d.a().a(fVar);
                         af.b("connect cost:" + (System.currentTimeMillis() - jCurrentTimeMillis));
                         long jCurrentTimeMillis2 = System.currentTimeMillis();
@@ -341,8 +341,8 @@ public final class x {
                                 return a(context, strReplaceFirst, map, obj);
                             }
                             af.b("resolve host error: retry->" + iF + " times \ne_getMessage=" + message);
-                            if (f30506b && f30505a && !TextUtils.isEmpty(ag.f30406a)) {
-                                strReplaceFirst = strReplaceFirst.replaceFirst(h.g(), a(ag.f30406a));
+                            if (f29723b && f29722a && !TextUtils.isEmpty(ag.f29623a)) {
+                                strReplaceFirst = strReplaceFirst.replaceFirst(h.g(), a(ag.f29623a));
                             }
                             return a(context, strReplaceFirst, map, obj);
                         }
@@ -393,11 +393,11 @@ public final class x {
                 try {
                     byte[] bArr = new byte[1024];
                     while (true) {
-                        int i10 = inputStream.read(bArr);
-                        if (i10 == -1) {
+                        int i7 = inputStream.read(bArr);
+                        if (i7 == -1) {
                             break;
                         }
-                        byteArrayOutputStream.write(bArr, 0, i10);
+                        byteArrayOutputStream.write(bArr, 0, i7);
                     }
                     String str = new String(byteArrayOutputStream.toByteArray());
                     try {

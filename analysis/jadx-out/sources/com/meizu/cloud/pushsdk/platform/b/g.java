@@ -18,9 +18,9 @@ public class g extends c<UnRegisterStatus> {
     @Override // com.meizu.cloud.pushsdk.platform.b.c
     public Intent c() {
         Intent intent = new Intent();
-        intent.putExtra("app_id", this.f27102b);
-        intent.putExtra("app_key", this.f27103c);
-        intent.putExtra("strategy_package_name", this.f27101a.getPackageName());
+        intent.putExtra("app_id", this.f26331b);
+        intent.putExtra("app_key", this.f26332c);
+        intent.putExtra("strategy_package_name", this.f26330a.getPackageName());
         intent.putExtra("strategy_type", g());
         return intent;
     }
@@ -36,10 +36,10 @@ public class g extends c<UnRegisterStatus> {
         String str;
         UnRegisterStatus unRegisterStatus = new UnRegisterStatus();
         unRegisterStatus.setCode("20001");
-        if (TextUtils.isEmpty(this.f27102b)) {
+        if (TextUtils.isEmpty(this.f26331b)) {
             str = "appId not empty";
         } else {
-            if (!TextUtils.isEmpty(this.f27103c)) {
+            if (!TextUtils.isEmpty(this.f26332c)) {
                 return unRegisterStatus;
             }
             str = "appKey not empty";
@@ -52,18 +52,18 @@ public class g extends c<UnRegisterStatus> {
     /* JADX INFO: renamed from: i, reason: merged with bridge method [inline-methods] */
     public UnRegisterStatus e() {
         UnRegisterStatus unRegisterStatus = new UnRegisterStatus();
-        if (TextUtils.isEmpty(com.meizu.cloud.pushsdk.util.b.a(this.f27101a, this.f27104d))) {
+        if (TextUtils.isEmpty(com.meizu.cloud.pushsdk.util.b.a(this.f26330a, this.f26333d))) {
             unRegisterStatus.setCode(BasicPushStatus.SUCCESS_CODE);
             unRegisterStatus.setMessage("already unRegister PushId,don't unRegister frequently");
             unRegisterStatus.setIsUnRegisterSuccess(true);
             return unRegisterStatus;
         }
-        com.meizu.cloud.pushsdk.c.a.c cVarB = this.f27105e.b(this.f27102b, this.f27103c, com.meizu.cloud.pushsdk.b.c.a(this.f27101a));
+        com.meizu.cloud.pushsdk.c.a.c cVarB = this.f26334e.b(this.f26331b, this.f26332c, com.meizu.cloud.pushsdk.b.c.a(this.f26330a));
         if (cVarB.b()) {
             UnRegisterStatus unRegisterStatus2 = new UnRegisterStatus((String) cVarB.a());
             DebugLogger.e("Strategy", "network unRegisterStatus " + unRegisterStatus2);
             if (BasicPushStatus.SUCCESS_CODE.equals(unRegisterStatus2.getCode())) {
-                com.meizu.cloud.pushsdk.util.b.g(this.f27101a, "", this.f27104d);
+                com.meizu.cloud.pushsdk.util.b.g(this.f26330a, "", this.f26333d);
             }
             return unRegisterStatus2;
         }
@@ -85,12 +85,12 @@ public class g extends c<UnRegisterStatus> {
 
     public g(Context context, com.meizu.cloud.pushsdk.platform.a.a aVar, ScheduledExecutorService scheduledExecutorService, boolean z) {
         this(context, aVar, scheduledExecutorService);
-        this.f27107g = z;
+        this.f26336g = z;
     }
 
     @Override // com.meizu.cloud.pushsdk.platform.b.c
     public void a(UnRegisterStatus unRegisterStatus) {
-        PlatformMessageSender.a(this.f27101a, !TextUtils.isEmpty(this.f27104d) ? this.f27104d : this.f27101a.getPackageName(), unRegisterStatus);
+        PlatformMessageSender.a(this.f26330a, !TextUtils.isEmpty(this.f26333d) ? this.f26333d : this.f26330a.getPackageName(), unRegisterStatus);
     }
 
     public g(Context context, String str, String str2, com.meizu.cloud.pushsdk.platform.a.a aVar, ScheduledExecutorService scheduledExecutorService) {
@@ -99,6 +99,6 @@ public class g extends c<UnRegisterStatus> {
 
     @Override // com.meizu.cloud.pushsdk.platform.b.c
     public boolean a() {
-        return (TextUtils.isEmpty(this.f27102b) || TextUtils.isEmpty(this.f27103c)) ? false : true;
+        return (TextUtils.isEmpty(this.f26331b) || TextUtils.isEmpty(this.f26332c)) ? false : true;
     }
 }

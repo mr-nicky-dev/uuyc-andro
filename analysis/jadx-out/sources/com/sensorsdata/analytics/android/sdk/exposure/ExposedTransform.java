@@ -12,7 +12,7 @@ import com.sensorsdata.analytics.android.sdk.util.visual.ViewUtil;
 import java.lang.ref.WeakReference;
 import java.util.Collection;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ExposedTransform implements SensorsDataActivityLifecycleCallbacks.SAActivityLifecycleCallbacks {
     private boolean isResumedLayoutChanged;
@@ -23,7 +23,7 @@ public class ExposedTransform implements SensorsDataActivityLifecycleCallbacks.S
     private volatile boolean isMonitor = false;
     private volatile int windowCount = -1;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface LayoutCallBack {
         void viewLayoutChange();
     }
@@ -156,10 +156,10 @@ public class ExposedTransform implements SensorsDataActivityLifecycleCallbacks.S
     }
 
     public synchronized void observerWindow(Activity activity) {
-        int i10 = this.windowCount;
+        int i7 = this.windowCount;
         View[] viewArrProcessViews = processViews();
-        SALog.i("SA.ExposedTransform", "originWindowCount:" + i10 + ",windowCount:" + this.windowCount);
-        if (i10 != this.windowCount) {
+        SALog.i("SA.ExposedTransform", "originWindowCount:" + i7 + ",windowCount:" + this.windowCount);
+        if (i7 != this.windowCount) {
             viewsRemoveTreeObserver(activity, viewArrProcessViews);
             onActivityResumed(activity);
         } else {

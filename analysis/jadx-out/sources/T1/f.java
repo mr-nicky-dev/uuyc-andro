@@ -2,23 +2,23 @@ package T1;
 
 import p204o1.A;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class f implements A {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final c f12941a;
+    public final c f13441a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Ne.d f12942b;
+    public final Pe.d f13442b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Object f12943c;
+    public final Object f13443c;
 
-    public f(c cVar, Ne.d dVar) {
-        this.f12941a = cVar;
-        this.f12942b = dVar;
-        this.f12943c = cVar.f12930b;
+    public f(c cVar, Pe.d dVar) {
+        this.f13441a = cVar;
+        this.f13442b = dVar;
+        this.f13443c = cVar.f13430b;
     }
 
     public final boolean equals(Object obj) {
@@ -26,15 +26,15 @@ public final class f implements A {
             return false;
         }
         f fVar = (f) obj;
-        return Oe.k.a(this.f12941a.f12930b, fVar.f12941a.f12930b) && this.f12942b == fVar.f12942b;
+        return Qe.k.a(this.f13441a.f13430b, fVar.f13441a.f13430b) && this.f13442b == fVar.f13442b;
     }
 
     public final int hashCode() {
-        return this.f12942b.hashCode() + (this.f12941a.f12930b.hashCode() * 31);
+        return this.f13442b.hashCode() + (this.f13441a.f13430b.hashCode() * 31);
     }
 
     @Override // p204o1.A
-    public final Object p() {
-        return this.f12943c;
+    public final Object q() {
+        return this.f13443c;
     }
 }

@@ -5,31 +5,31 @@ import android.graphics.drawable.Drawable;
 import com.netease.uuremote.R;
 import com.sensorsdata.analytics.android.autotrack.aop.SensorsDataAutoTrackHelper;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-class ActionMenuPresenter$OverflowMenuButton extends AppCompatImageView implements InterfaceC1103m {
+class ActionMenuPresenter$OverflowMenuButton extends AppCompatImageView implements InterfaceC1135m {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ C1101l f17760d;
+    public final /* synthetic */ C1133l f18300d;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ActionMenuPresenter$OverflowMenuButton(C1101l c1101l, Context context) {
+    public ActionMenuPresenter$OverflowMenuButton(C1133l c1133l, Context context) {
         super(context, null, R.attr.actionOverflowButtonStyle);
-        this.f17760d = c1101l;
+        this.f18300d = c1133l;
         setClickable(true);
         setFocusable(true);
         setVisibility(0);
         setEnabled(true);
         Z0.a(this, getContentDescription());
-        setOnTouchListener(new C1097j(this, this));
+        setOnTouchListener(new C1129j(this, this));
     }
 
-    @Override // androidx.appcompat.widget.InterfaceC1103m
+    @Override // androidx.appcompat.widget.InterfaceC1135m
     public final boolean b() {
         return false;
     }
 
-    @Override // androidx.appcompat.widget.InterfaceC1103m
+    @Override // androidx.appcompat.widget.InterfaceC1135m
     public final boolean c() {
         return false;
     }
@@ -41,14 +41,14 @@ class ActionMenuPresenter$OverflowMenuButton extends AppCompatImageView implemen
             return true;
         }
         playSoundEffect(0);
-        this.f17760d.l();
+        this.f18300d.l();
         SensorsDataAutoTrackHelper.trackViewOnClick(this);
         return true;
     }
 
     @Override // android.widget.ImageView
-    public final boolean setFrame(int i10, int i11, int i12, int i13) {
-        boolean frame = super.setFrame(i10, i11, i12, i13);
+    public final boolean setFrame(int i7, int i10, int i11, int i12) {
+        boolean frame = super.setFrame(i7, i10, i11, i12);
         Drawable drawable = getDrawable();
         Drawable background = getBackground();
         if (drawable != null && background != null) {

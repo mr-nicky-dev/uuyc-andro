@@ -1,28 +1,28 @@
 package io.sentry.android.core;
 
-import io.sentry.C2109q;
+import io.sentry.C2112q;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class D {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final D f38034c = new D();
+    public static final D f38326c = new D();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final io.sentry.util.a f38035a = new io.sentry.util.a();
+    public final io.sentry.util.a f38327a = new io.sentry.util.a();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Boolean f38036b = null;
+    public Boolean f38328b = null;
 
     public final void a(boolean z) {
-        C2109q c2109qA = this.f38035a.a();
+        C2112q c2112qA = this.f38327a.a();
         try {
-            this.f38036b = Boolean.valueOf(z);
-            c2109qA.close();
+            this.f38328b = Boolean.valueOf(z);
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }

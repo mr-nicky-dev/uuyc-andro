@@ -1,6 +1,6 @@
 .class public interface abstract Landroidx/compose/ui/node/Owner;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
@@ -16,13 +16,13 @@
 .method public abstract getAutofillTree()LT0/j;
 .end method
 
-.method public abstract getClipboard()Lr1/d0;
+.method public abstract getClipboard()Lr1/c0;
 .end method
 
-.method public abstract getClipboardManager()Lr1/e0;
+.method public abstract getClipboardManager()Lr1/d0;
 .end method
 
-.method public abstract getCoroutineContext()LCe/i;
+.method public abstract getCoroutineContext()LEe/j;
 .end method
 
 .method public abstract getDensity()LN1/c;
@@ -34,10 +34,10 @@
 .method public abstract getFocusOwner()LX0/i;
 .end method
 
-.method public abstract getFontFamilyResolver()LF1/h;
+.method public abstract getFontFamilyResolver()LF1/i;
 .end method
 
-.method public abstract getFontLoader()LF1/g;
+.method public abstract getFontLoader()LF1/h;
 .end method
 
 .method public abstract getGraphicsContext()LZ0/v;

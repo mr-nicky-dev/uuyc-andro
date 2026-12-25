@@ -5,7 +5,7 @@ import android.text.TextUtils;
 import java.util.Arrays;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class di {
 
@@ -13,30 +13,30 @@ public class di {
     private static final List<String> f200a = Arrays.asList("001", "002", "003", "004", "005");
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static Boolean f31150a = null;
+    private static Boolean f30367a = null;
 
     public static void a(String str, String str2) {
     }
 
     public static boolean a(Context context) {
-        if (f31150a == null) {
+        if (f30367a == null) {
             try {
-                if (!j.m671a(context)) {
-                    f31150a = Boolean.FALSE;
+                if (!j.m670a(context)) {
+                    f30367a = Boolean.FALSE;
                 }
-                String strM872a = com.xiaomi.push.service.w.m872a(context);
-                if (TextUtils.isEmpty(strM872a) || strM872a.length() < 3) {
-                    f31150a = Boolean.FALSE;
+                String strM871a = com.xiaomi.push.service.w.m871a(context);
+                if (TextUtils.isEmpty(strM871a) || strM871a.length() < 3) {
+                    f30367a = Boolean.FALSE;
                 } else {
-                    f31150a = Boolean.valueOf(f200a.contains(strM872a.substring(strM872a.length() - 3)));
+                    f30367a = Boolean.valueOf(f200a.contains(strM871a.substring(strM871a.length() - 3)));
                 }
-                a("Sampling statistical connection quality: " + f31150a);
+                a("Sampling statistical connection quality: " + f30367a);
             } catch (Throwable th) {
-                f31150a = Boolean.FALSE;
+                f30367a = Boolean.FALSE;
                 com.xiaomi.channel.commonutils.logger.b.c("Push-ConnectionQualityStatsHelper", "Determine sampling switch error: " + th);
             }
         }
-        return f31150a.booleanValue();
+        return f30367a.booleanValue();
     }
 
     public static void a(String str) {

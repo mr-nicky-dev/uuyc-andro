@@ -1,6 +1,6 @@
 .class final Lcom/remote/image/UpdatedPainter;
 .super Ld1/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -74,7 +74,7 @@
 
     .line 2
     .line 3
-    invoke-interface {v0}, LF0/S0;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LF0/R0;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -105,7 +105,7 @@
 
     .line 2
     .line 3
-    invoke-interface {v0}, LF0/S0;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LF0/R0;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5

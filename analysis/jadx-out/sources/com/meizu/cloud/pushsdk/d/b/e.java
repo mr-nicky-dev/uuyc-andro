@@ -7,29 +7,29 @@ import java.util.LinkedList;
 public class e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final boolean f26890a;
+    private final boolean f26119a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final i f26891b;
+    private final i f26120b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final LinkedList<Long> f26892c;
+    private final LinkedList<Long> f26121c;
 
     public e(boolean z, i iVar, LinkedList<Long> linkedList) {
-        this.f26890a = z;
-        this.f26891b = iVar;
-        this.f26892c = linkedList;
+        this.f26119a = z;
+        this.f26120b = iVar;
+        this.f26121c = linkedList;
     }
 
     public i a() {
-        return this.f26891b;
+        return this.f26120b;
     }
 
     public LinkedList<Long> b() {
-        return this.f26892c;
+        return this.f26121c;
     }
 
     public boolean c() {
-        return this.f26890a;
+        return this.f26119a;
     }
 }

@@ -1,6 +1,6 @@
 .class public final LH4/c;
 .super LH4/b;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -99,7 +99,7 @@
 
     .line 39
     .line 40
-    invoke-virtual {p2}, LF4/b;->a()LC4/e;
+    invoke-virtual {p2}, LF4/b;->b()LC4/e;
 
     .line 41
     .line 42

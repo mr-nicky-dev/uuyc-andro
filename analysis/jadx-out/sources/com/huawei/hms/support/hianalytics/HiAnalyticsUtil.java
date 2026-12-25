@@ -8,40 +8,40 @@ import com.huawei.hms.common.internal.ResponseHeader;
 import com.huawei.hms.common.internal.TransactionIdCreater;
 import com.huawei.hms.support.log.HMSLog;
 import com.huawei.hms.utils.Util;
+import com.meizu.cloud.pushsdk.handler.e;
 import java.util.HashMap;
 import java.util.Map;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class HiAnalyticsUtil {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final Object f26340a = new Object();
+    private static final Object f25569a = new Object();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static HiAnalyticsUtil f26341b;
+    private static HiAnalyticsUtil f25570b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static HiAnalyticsUtils f26342c;
+    private static HiAnalyticsUtils f25571c;
 
     private String a(Context context, String str) {
-        StringBuilder sbK = c0.k("01||", context.getPackageName(), "|");
-        sbK.append(Util.getAppId(context));
-        sbK.append("|61100302|");
-        sbK.append(str);
-        return sbK.toString();
+        StringBuilder sbJ = e.j("01||", context.getPackageName(), "|");
+        sbJ.append(Util.getAppId(context));
+        sbJ.append("|61100302|");
+        sbJ.append(str);
+        return sbJ.toString();
     }
 
     public static HiAnalyticsUtil getInstance() {
         HiAnalyticsUtil hiAnalyticsUtil;
-        synchronized (f26340a) {
+        synchronized (f25569a) {
             try {
-                if (f26341b == null) {
-                    f26341b = new HiAnalyticsUtil();
-                    f26342c = HiAnalyticsUtils.getInstance();
+                if (f25570b == null) {
+                    f25570b = new HiAnalyticsUtil();
+                    f25571c = HiAnalyticsUtils.getInstance();
                 }
-                hiAnalyticsUtil = f26341b;
+                hiAnalyticsUtil = f25570b;
             } catch (Throwable th) {
                 throw th;
             }
@@ -141,19 +141,19 @@ public class HiAnalyticsUtil {
     }
 
     public void onBuoyEvent(Context context, String str, String str2) {
-        f26342c.onBuoyEvent(context, str, str2);
+        f25571c.onBuoyEvent(context, str, str2);
     }
 
     public void onEvent(Context context, String str, Map<String, String> map) {
-        f26342c.onEvent(context, str, map);
+        f25571c.onEvent(context, str, map);
     }
 
     public void onEvent2(Context context, String str, String str2) {
-        f26342c.onEvent2(context, str, str2);
+        f25571c.onEvent2(context, str, str2);
     }
 
     public void onNewEvent(Context context, String str, Map map) {
-        f26342c.onNewEvent(context, str, map);
+        f25571c.onNewEvent(context, str, map);
     }
 
     public void onEvent(Context context, String str, String str2) {
@@ -163,7 +163,7 @@ public class HiAnalyticsUtil {
     }
 
     public boolean hasError(Context context) {
-        return f26342c.hasError(context);
+        return f25571c.hasError(context);
     }
 
     public Map<String, String> getMapFromRequestHeader(RequestHeader requestHeader) {

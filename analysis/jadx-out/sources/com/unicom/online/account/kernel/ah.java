@@ -32,13 +32,13 @@ import org.json.JSONObject;
 public final class ah {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final char[] f30415a = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'};
+    private static final char[] f29632a = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'};
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static int f30416b = 1;
+    private static int f29633b = 1;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static int f30417c;
+    private static int f29634c;
 
     public static String a() {
         return ag.c();
@@ -51,27 +51,27 @@ public final class ah {
     }
 
     public static int c() {
-        f30417c = 0;
-        f30416b = 0;
+        f29634c = 0;
+        f29633b = 0;
         return 0;
     }
 
     public static int d() {
-        return f30416b;
+        return f29633b;
     }
 
     public static int e() {
-        return f30417c;
+        return f29634c;
     }
 
     public static int f() {
-        int i10 = f30417c;
-        if (i10 < 0 || i10 > f30416b) {
-            return f30416b;
+        int i7 = f29634c;
+        if (i7 < 0 || i7 > f29633b) {
+            return f29633b;
         }
-        int i11 = i10 + 1;
-        f30417c = i11;
-        return i11;
+        int i10 = i7 + 1;
+        f29634c = i10;
+        return i10;
     }
 
     public static String g() {
@@ -107,8 +107,8 @@ public final class ah {
         }
     }
 
-    public static String a(int i10) {
-        return af.a(i10);
+    public static String a(int i7) {
+        return af.a(i7);
     }
 
     public static String b(String str) {
@@ -117,15 +117,15 @@ public final class ah {
             messageDigest.update(str.getBytes());
             byte[] bArrDigest = messageDigest.digest();
             StringBuffer stringBuffer = new StringBuffer("");
-            for (int i10 = 0; i10 < bArrDigest.length; i10++) {
-                int i11 = bArrDigest[i10];
-                if (i11 < 0) {
-                    i11 += 256;
+            for (int i7 = 0; i7 < bArrDigest.length; i7++) {
+                int i10 = bArrDigest[i7];
+                if (i10 < 0) {
+                    i10 += 256;
                 }
-                if (i11 < 16) {
+                if (i10 < 16) {
                     stringBuffer.append("0");
                 }
-                stringBuffer.append(Integer.toHexString(i11));
+                stringBuffer.append(Integer.toHexString(i10));
             }
             return stringBuffer.toString();
         } catch (NoSuchAlgorithmException e5) {
@@ -245,15 +245,15 @@ public final class ah {
             messageDigest.update(str.getBytes());
             byte[] bArrDigest = messageDigest.digest();
             StringBuffer stringBuffer = new StringBuffer("");
-            for (int i10 = 0; i10 < bArrDigest.length; i10++) {
-                int i11 = bArrDigest[i10];
-                if (i11 < 0) {
-                    i11 += 256;
+            for (int i7 = 0; i7 < bArrDigest.length; i7++) {
+                int i10 = bArrDigest[i7];
+                if (i10 < 0) {
+                    i10 += 256;
                 }
-                if (i11 < 16) {
+                if (i10 < 16) {
                     stringBuffer.append("0");
                 }
-                stringBuffer.append(Integer.toHexString(i11));
+                stringBuffer.append(Integer.toHexString(i10));
             }
             return stringBuffer.toString();
         } catch (NoSuchAlgorithmException e5) {
@@ -287,8 +287,8 @@ public final class ah {
         if (list.size() == 0) {
             return "{\"privateIp\":\"0.0.0.0\"}";
         }
-        for (int i10 = 0; i10 < list.size(); i10++) {
-            String str = list.get(i10);
+        for (int i7 = 0; i7 < list.size(); i7++) {
+            String str = list.get(i7);
             String strSubstring = str.substring(0, 3);
             try {
                 byte[] address = InetAddress.getByName(str).getAddress();
@@ -312,14 +312,14 @@ public final class ah {
         if (stringBuffer2.length() != 0 && '-' == stringBuffer2.charAt(stringBuffer2.length() - 1)) {
             StringBuffer stringBufferDeleteCharAt = stringBuffer2.deleteCharAt(stringBuffer2.length() - 1);
             int iMin = Math.min(stringBuffer3.length(), 5);
-            for (int i11 = 0; i11 < iMin; i11++) {
+            for (int i10 = 0; i10 < iMin; i10++) {
                 jSONObject.put("privateIp", stringBufferDeleteCharAt);
             }
         }
         if (stringBuffer3.length() != 0 && '-' == stringBuffer3.charAt(stringBuffer3.length() - 1)) {
             StringBuffer stringBufferDeleteCharAt2 = stringBuffer3.deleteCharAt(stringBuffer3.length() - 1);
             int iMin2 = Math.min(stringBuffer3.length(), 5);
-            for (int i12 = 0; i12 < iMin2; i12++) {
+            for (int i11 = 0; i11 < iMin2; i11++) {
                 jSONObject.put("privateIp_v6", stringBufferDeleteCharAt2);
             }
         }
@@ -328,11 +328,11 @@ public final class ah {
 
     private static String a(byte[] bArr) {
         String strK = "";
-        for (int i10 = 0; i10 < bArr.length; i10++) {
-            if (i10 != 0) {
+        for (int i7 = 0; i7 < bArr.length; i7++) {
+            if (i7 != 0) {
                 strK = AbstractC0055b.k(strK, Constants.COLON_SEPARATOR);
             }
-            String hexString = Integer.toHexString(bArr[i10] & 255);
+            String hexString = Integer.toHexString(bArr[i7] & 255);
             if (hexString.length() == 1) {
                 strK = AbstractC0055b.k(strK, "0");
             }

@@ -1,14 +1,14 @@
 .class public final Lk4/a;
-.super LUf/q;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LWf/q;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final c:LUf/m;
+.field public static final c:LWf/m;
 
 
 # instance fields
-.field public final b:LUf/j;
+.field public final b:LWf/j;
 
 
 # direct methods
@@ -16,7 +16,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, LUf/m;->d:LUf/m;
+    sget-object v0, LWf/m;->d:LWf/m;
 
     .line 2
     .line 3
@@ -24,7 +24,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0}, LQ4/a;->q(Ljava/lang/String;)LUf/m;
+    invoke-static {v0}, Lk8/c;->d(Ljava/lang/String;)LWf/m;
 
     .line 6
     .line 7
@@ -32,23 +32,23 @@
     move-result-object v0
 
     .line 9
-    sput-object v0, Lk4/a;->c:LUf/m;
+    sput-object v0, Lk4/a;->c:LWf/m;
 
     .line 10
     .line 11
     return-void
 .end method
 
-.method public constructor <init>(LUf/l;)V
+.method public constructor <init>(LWf/l;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, LUf/q;-><init>(LUf/G;)V
+    invoke-direct {p0, p1}, LWf/q;-><init>(LWf/G;)V
 
     .line 2
     .line 3
     .line 4
-    new-instance p1, LUf/j;
+    new-instance p1, LWf/j;
 
     .line 5
     .line 6
@@ -57,7 +57,7 @@
     .line 7
     .line 8
     .line 9
-    iput-object p1, p0, Lk4/a;->b:LUf/j;
+    iput-object p1, p0, Lk4/a;->b:LWf/j;
 
     .line 10
     .line 11
@@ -70,11 +70,11 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lk4/a;->b:LUf/j;
+    iget-object v0, p0, Lk4/a;->b:LWf/j;
 
     .line 2
     .line 3
-    iget-wide v1, v0, LUf/j;->b:J
+    iget-wide v1, v0, LWf/j;->b:J
 
     .line 4
     .line 5
@@ -96,7 +96,7 @@
     sub-long/2addr p1, v1
 
     .line 12
-    invoke-super {p0, v0, p1, p2}, LUf/q;->h(LUf/j;J)J
+    invoke-super {p0, v0, p1, p2}, LWf/q;->f0(LWf/j;J)J
 
     .line 13
     .line 14
@@ -122,7 +122,7 @@
     return p1
 .end method
 
-.method public final h(LUf/j;J)J
+.method public final f0(LWf/j;J)J
     .locals 24
 
     .line 1
@@ -143,11 +143,11 @@
     .line 8
     .line 9
     .line 10
-    iget-object v4, v0, Lk4/a;->b:LUf/j;
+    iget-object v4, v0, Lk4/a;->b:LWf/j;
 
     .line 11
     .line 12
-    iget-wide v5, v4, LUf/j;->b:J
+    iget-wide v5, v4, LWf/j;->b:J
 
     .line 13
     .line 14
@@ -193,11 +193,11 @@
     .line 31
     .line 32
     :goto_1
-    sget-object v13, Lk4/a;->c:LUf/m;
+    sget-object v13, Lk4/a;->c:LWf/m;
 
     .line 33
     .line 34
-    iget-object v14, v13, LUf/m;->a:[B
+    iget-object v14, v13, LWf/m;->a:[B
 
     .line 35
     .line 36
@@ -227,7 +227,7 @@
     .line 48
     .line 49
     .line 50
-    iget-object v11, v0, Lk4/a;->b:LUf/j;
+    iget-object v11, v0, Lk4/a;->b:LWf/j;
 
     .line 51
     .line 52
@@ -235,7 +235,7 @@
 
     .line 53
     .line 54
-    invoke-virtual/range {v16 .. v21}, LUf/j;->indexOf(BJJ)J
+    invoke-virtual/range {v16 .. v21}, LWf/j;->indexOf(BJJ)J
 
     .line 55
     .line 56
@@ -251,7 +251,7 @@
 
     .line 61
     .line 62
-    iget-object v15, v13, LUf/m;->a:[B
+    iget-object v15, v13, LWf/m;->a:[B
 
     .line 63
     .line 64
@@ -277,7 +277,7 @@
 
     .line 73
     .line 74
-    invoke-virtual {v4, v11, v12, v13}, LUf/j;->K(JLUf/m;)Z
+    invoke-virtual {v4, v11, v12, v13}, LWf/j;->S(JLWf/m;)Z
 
     .line 75
     .line 76
@@ -319,7 +319,7 @@
     add-long/2addr v11, v7
 
     .line 91
-    invoke-virtual {v4, v1, v11, v12}, LUf/j;->h(LUf/j;J)J
+    invoke-virtual {v4, v1, v11, v12}, LWf/j;->f0(LWf/j;J)J
 
     .line 92
     .line 93
@@ -363,7 +363,7 @@
 
     .line 111
     .line 112
-    invoke-virtual {v4, v7, v8}, LUf/j;->j(J)B
+    invoke-virtual {v4, v7, v8}, LWf/j;->i(J)B
 
     .line 113
     .line 114
@@ -383,7 +383,7 @@
 
     .line 120
     .line 121
-    invoke-virtual {v4, v7, v8}, LUf/j;->j(J)B
+    invoke-virtual {v4, v7, v8}, LWf/j;->i(J)B
 
     .line 122
     .line 123
@@ -399,7 +399,7 @@
 
     .line 128
     .line 129
-    invoke-virtual {v4, v9, v10}, LUf/j;->j(J)B
+    invoke-virtual {v4, v9, v10}, LWf/j;->i(J)B
 
     .line 130
     .line 131
@@ -425,7 +425,7 @@
 
     .line 140
     .line 141
-    invoke-virtual {v4, v7, v8}, LUf/j;->j(J)B
+    invoke-virtual {v4, v7, v8}, LWf/j;->i(J)B
 
     .line 142
     .line 143
@@ -433,7 +433,7 @@
     move-result v9
 
     .line 145
-    invoke-virtual {v1, v9}, LUf/j;->D(I)V
+    invoke-virtual {v1, v9}, LWf/j;->L(I)V
 
     .line 146
     .line 147
@@ -442,7 +442,7 @@
 
     .line 149
     .line 150
-    invoke-virtual {v1, v7}, LUf/j;->D(I)V
+    invoke-virtual {v1, v7}, LWf/j;->L(I)V
 
     .line 151
     .line 152
@@ -450,7 +450,7 @@
     const/4 v7, 0x0
 
     .line 154
-    invoke-virtual {v1, v7}, LUf/j;->D(I)V
+    invoke-virtual {v1, v7}, LWf/j;->L(I)V
 
     .line 155
     .line 156
@@ -459,7 +459,7 @@
 
     .line 158
     .line 159
-    invoke-virtual {v4, v7, v8}, LUf/j;->skip(J)V
+    invoke-virtual {v4, v7, v8}, LWf/j;->skip(J)V
 
     .line 160
     .line 161
@@ -486,7 +486,7 @@
     sub-long/2addr v2, v5
 
     .line 171
-    invoke-virtual {v4, v1, v2, v3}, LUf/j;->h(LUf/j;J)J
+    invoke-virtual {v4, v1, v2, v3}, LWf/j;->f0(LWf/j;J)J
 
     .line 172
     .line 173

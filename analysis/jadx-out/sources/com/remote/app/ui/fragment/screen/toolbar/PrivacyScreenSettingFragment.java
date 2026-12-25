@@ -1,18 +1,22 @@
 package com.remote.app.ui.fragment.screen.toolbar;
 
 import A0.s;
-import Ce.d;
-import D9.C0345a1;
-import D9.C0348b1;
-import D9.C0374k0;
-import D9.P;
-import D9.U0;
-import Oe.k;
-import X9.C0937y;
-import X9.Z;
-import X9.d0;
-import Xd.h;
-import Xe.p;
+import Ae.C;
+import Ae.j;
+import Ae.o;
+import E9.C0380c0;
+import E9.N;
+import E9.S0;
+import E9.Y0;
+import E9.Z0;
+import Qe.k;
+import Qf.d;
+import Qf.l;
+import U3.f;
+import Z9.C1009y;
+import Z9.Z;
+import Z9.d0;
+import Zd.h;
 import android.content.Context;
 import android.os.Bundle;
 import android.view.LayoutInflater;
@@ -21,129 +25,126 @@ import android.view.ViewGroup;
 import androidx.compose.ui.platform.ComposeView;
 import androidx.fragment.app.X;
 import androidx.fragment.app.e0;
-import androidx.lifecycle.InterfaceC1218v;
+import androidx.lifecycle.InterfaceC1250v;
 import androidx.lifecycle.S;
 import com.netease.uuremote.R;
 import com.remote.provider.BaseFragment;
 import com.remote.widget.dialog.LoadingDialog;
 import com.remote.widget.dialog.MessageDialog;
-import ef.D;
+import io.sentry.hints.i;
 import java.util.WeakHashMap;
-import p009a9.l;
-import p027bc.U4;
-import p073f.b;
-import p089g.e;
-import p152k8.c;
-import p179m5.a;
-import p298ub.F;
-import p357ye.A;
-import p357ye.i;
-import p357ye.n;
+import p009a9.n;
+import p057dc.U4;
+import p075f.b;
+import p086fb.a;
+import p090g.e;
+import p104gf.D;
+import p325wb.F;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class PrivacyScreenSettingFragment extends BaseFragment {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final Object f29355d;
+    public final Object f28571d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final Object f29356e;
+    public final Object f28572e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public LoadingDialog f29357f;
+    public LoadingDialog f28573f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final b f29358g;
+    public final b f28574g;
 
     public PrivacyScreenSettingFragment() {
-        C0348b1 c0348b1 = new C0348b1(this, 0);
-        i iVar = i.f48730c;
-        this.f29355d = a.J(iVar, new C0374k0(10, this, c0348b1));
-        this.f29356e = a.J(iVar, new C0374k0(11, this, new C0348b1(this, 1)));
-        b bVarRegisterForActivityResult = registerForActivityResult(new X(3), new U0(0, this));
+        Z0 z2 = new Z0(this, 0);
+        j jVar = j.f1684c;
+        this.f28571d = f.I(jVar, new C0380c0(11, this, z2));
+        this.f28572e = f.I(jVar, new C0380c0(12, this, new Z0(this, 1)));
+        b bVarRegisterForActivityResult = registerForActivityResult(new X(3), new S0(0, this));
         k.d(bVarRegisterForActivityResult, "registerForActivityResult(...)");
-        this.f29358g = bVarRegisterForActivityResult;
+        this.f28574g = bVarRegisterForActivityResult;
     }
 
-    /* JADX WARN: Type inference failed for: r0v0, types: [java.lang.Object, ye.h] */
-    public final Z i() {
-        return (Z) this.f29355d.getValue();
+    /* JADX WARN: Type inference failed for: r0v0, types: [Ae.i, java.lang.Object] */
+    public final Z h() {
+        return (Z) this.f28571d.getValue();
     }
 
-    /* JADX WARN: Type inference failed for: r0v0, types: [java.lang.Object, ye.h] */
-    public final C0937y k() {
-        return (C0937y) this.f29356e.getValue();
+    /* JADX WARN: Type inference failed for: r0v0, types: [Ae.i, java.lang.Object] */
+    public final C1009y j() {
+        return (C1009y) this.f28572e.getValue();
     }
 
-    public final void l() {
-        Object objP;
+    public final void k() {
+        Object objS;
         try {
-            this.f29358g.a(Yf.a.d(e.f36063a));
-            objP = A.f48718a;
+            this.f28574g.a(a.b(e.f36278a));
+            objS = C.f1672a;
         } catch (Throwable th) {
-            objP = p179m5.b.p(th);
+            objS = Y4.b.s(th);
         }
-        Throwable thA = n.a(objP);
+        Throwable thA = o.a(objS);
         if (thA != null) {
-            p257rb.a.c("PrivacyScreenSettingFra", "Failed to launch image picker", thA);
-            h.j(p179m5.e.R(R.string.operation_fail), null, 30);
+            p284tb.a.c("PrivacyScreenSettingFra", "Failed to launch image picker", thA);
+            h.j(D5.a.Y(R.string.operation_fail), null, 30);
         }
     }
 
-    public final void m(d0 d0Var, boolean z) {
-        d dVar = null;
-        if (!k().D(d0Var)) {
-            WeakHashMap weakHashMap = l.f17288a;
+    public final void l(d0 d0Var, boolean z) {
+        Ee.e eVar = null;
+        if (!j().D(d0Var)) {
+            WeakHashMap weakHashMap = n.f17788a;
             Context contextRequireContext = requireContext();
             k.d(contextRequireContext, "requireContext(...)");
-            p179m5.d dVarE = c.e(contextRequireContext, F.j, null, 12);
-            p.H(dVarE);
+            l lVarH = i.h(contextRequireContext, F.j, null, 12);
+            d.z(lVarH);
             Context contextRequireContext2 = requireContext();
             k.d(contextRequireContext2, "requireContext(...)");
-            c.m(contextRequireContext2, dVarE, new p009a9.h(false, "开启后支持自定义隐私防护，一键隐藏桌面画面，守护远程隐私。", "支持自定义隐私防护，一键隐藏桌面画面，守护远程操作隐私。", null, 43));
+            i.o(contextRequireContext2, lVarH, new p009a9.i(false, "开启后支持自定义隐私防护，一键隐藏桌面画面，守护远程隐私。", "支持自定义隐私防护，一键隐藏桌面画面，守护远程操作隐私。", null, 43));
             return;
         }
-        if (((U4) i().f15490e2.getValue()) == U4.PS_NORMAL_PRIVACY) {
-            k().B(d0Var);
+        if (((U4) h().f16785e2.getValue()) == U4.PS_NORMAL_PRIVACY) {
+            j().B(d0Var);
             return;
         }
         if (!z) {
-            InterfaceC1218v viewLifecycleOwner = getViewLifecycleOwner();
+            InterfaceC1250v viewLifecycleOwner = getViewLifecycleOwner();
             k.d(viewLifecycleOwner, "getViewLifecycleOwner(...)");
-            p114he.c.I(S.j(viewLifecycleOwner), new P(this, d0Var, dVar, 1));
+            p179m5.d.X(S.j(viewLifecycleOwner), new N(this, d0Var, eVar, 2));
         } else {
-            Q4.a aVar = MessageDialog.f30107I;
+            p224p8.d dVar = MessageDialog.J;
             e0 childFragmentManager = getChildFragmentManager();
             k.d(childFragmentManager, "getChildFragmentManager(...)");
             s sVar = new s(9, this, d0Var);
-            aVar.getClass();
-            Q4.a.o(childFragmentManager, sVar);
+            dVar.getClass();
+            p224p8.d.o(childFragmentManager, sVar);
         }
     }
 
     @Override // com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public final void onCreate(Bundle bundle) {
         super.onCreate(bundle);
-        k().E(i().a0());
+        j().E(h().a0());
     }
 
     @Override // androidx.fragment.app.Fragment
     public final View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
         k.e(layoutInflater, "inflater");
-        d dVar = null;
-        D.F(S.j(this), null, null, new C0345a1(this, dVar, 1), 3);
-        D.F(S.j(this), null, null, new C0345a1(this, dVar, 3), 3);
+        Ee.e eVar = null;
+        D.F(S.j(this), null, null, new Y0(this, eVar, 1), 3);
+        D.F(S.j(this), null, null, new Y0(this, eVar, 3), 3);
         Context contextRequireContext = requireContext();
         k.d(contextRequireContext, "requireContext(...)");
         ComposeView composeView = new ComposeView(contextRequireContext, null, 6);
-        composeView.setContent(new N0.e(249283223, new A9.a(10, this), true));
+        composeView.setContent(new N0.e(249283223, new A9.b(11, this), true));
         return composeView;
     }
 
     @Override // com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public void onResume() {
         super.onResume();
-        k().G();
+        j().G();
     }
 }

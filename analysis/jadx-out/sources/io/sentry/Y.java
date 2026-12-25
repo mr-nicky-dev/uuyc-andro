@@ -1,18 +1,18 @@
 package io.sentry;
 
-import io.sentry.protocol.C2104c;
+import io.sentry.protocol.C2107c;
 import java.util.concurrent.ConcurrentHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface Y {
     void a(String str);
 
     void b(ConcurrentHashMap concurrentHashMap);
 
-    void c(A2 a10, C2101p1 c2101p1);
+    void c(A2 a10, C2104p1 c2104p1);
 
-    void d(C2104c c2104c);
+    void d(C2107c c2107c);
 
     void e(ConcurrentHashMap concurrentHashMap);
 
@@ -28,7 +28,7 @@ public interface Y {
 
     void k(String str, String str2);
 
-    void l(C2057e c2057e);
+    void l(C2060e c2060e);
 
     void m(G2 g10);
 }

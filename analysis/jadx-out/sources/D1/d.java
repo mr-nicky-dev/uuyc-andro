@@ -1,13 +1,13 @@
 package D1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface d {
-    int b(int i10);
+    int a(int i7);
 
-    int e(int i10);
+    int b(int i7);
 
-    int j(int i10);
+    int d(int i7);
 
-    int k(int i10);
+    int f(int i7);
 }

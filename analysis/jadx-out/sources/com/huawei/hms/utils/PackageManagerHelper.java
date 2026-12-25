@@ -1,5 +1,6 @@
 package com.huawei.hms.utils;
 
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.content.pm.PackageInfo;
 import android.content.pm.PackageManager;
@@ -14,16 +15,15 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.security.cert.CertificateException;
 import java.security.cert.CertificateFactory;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PackageManagerHelper {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final PackageManager f26452a;
+    private final PackageManager f25681a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum PackageStates {
         ENABLED,
         DISABLED,
@@ -32,13 +32,13 @@ public class PackageManagerHelper {
     }
 
     public PackageManagerHelper(Context context) {
-        this.f26452a = context.getPackageManager();
+        this.f25681a = context.getPackageManager();
     }
 
     private byte[] a(String str) {
         Signature[] signatureArr;
         try {
-            PackageInfo packageInfo = this.f26452a.getPackageInfo(str, 64);
+            PackageInfo packageInfo = this.f25681a.getPackageInfo(str, 64);
             if (packageInfo != null && (signatureArr = packageInfo.signatures) != null && signatureArr.length > 0) {
                 return signatureArr[0].toByteArray();
             }
@@ -53,7 +53,7 @@ public class PackageManagerHelper {
 
     public String getApplicationName(String str) {
         try {
-            return this.f26452a.getApplicationLabel(this.f26452a.getApplicationInfo(str, 128)).toString();
+            return this.f25681a.getApplicationLabel(this.f25681a.getApplicationInfo(str, 128)).toString();
         } catch (AndroidException | RuntimeException unused) {
             HMSLog.e("PackageManagerHelper", "Failed to get application name for " + str);
             return null;
@@ -62,7 +62,7 @@ public class PackageManagerHelper {
 
     public long getPackageFirstInstallTime(String str) {
         try {
-            PackageInfo packageInfo = this.f26452a.getPackageInfo(str, 128);
+            PackageInfo packageInfo = this.f25681a.getPackageInfo(str, 128);
             if (packageInfo != null) {
                 return packageInfo.firstInstallTime;
             }
@@ -85,7 +85,7 @@ public class PackageManagerHelper {
             return getPackageSignature(str);
         }
         try {
-            PackageInfo packageInfo = this.f26452a.getPackageInfo(str, 134217728);
+            PackageInfo packageInfo = this.f25681a.getPackageInfo(str, 134217728);
             if (Objects.isNull(packageInfo, packageInfo.signingInfo)) {
                 HMSLog.e("PackageManagerHelper", "packageInfo or packageInfo.signingInfo is null");
                 return null;
@@ -108,7 +108,7 @@ public class PackageManagerHelper {
             return PackageStates.NOT_INSTALLED;
         }
         try {
-            return this.f26452a.getApplicationInfo(str, 128).enabled ? PackageStates.ENABLED : PackageStates.DISABLED;
+            return this.f25681a.getApplicationInfo(str, 128).enabled ? PackageStates.ENABLED : PackageStates.DISABLED;
         } catch (AndroidException | RuntimeException unused) {
             HMSLog.e("PackageManagerHelper", "in getPackageStates, getApplicationInfo threw an exception");
             return PackageStates.NOT_INSTALLED;
@@ -117,7 +117,7 @@ public class PackageManagerHelper {
 
     public int getPackageVersionCode(String str) {
         try {
-            PackageInfo packageInfo = this.f26452a.getPackageInfo(str, 16);
+            PackageInfo packageInfo = this.f25681a.getPackageInfo(str, 16);
             if (packageInfo != null) {
                 return packageInfo.versionCode;
             }
@@ -134,7 +134,7 @@ public class PackageManagerHelper {
     public String getPackageVersionName(String str) {
         String str2;
         try {
-            PackageInfo packageInfo = this.f26452a.getPackageInfo(str, 16);
+            PackageInfo packageInfo = this.f25681a.getPackageInfo(str, 16);
             return (packageInfo == null || (str2 = packageInfo.versionName) == null) ? "" : str2;
         } catch (AndroidException unused) {
             return "";
@@ -147,7 +147,7 @@ public class PackageManagerHelper {
     public boolean hasProvider(String str, String str2) {
         ProviderInfo[] providerInfoArr;
         try {
-            PackageInfo packageInfo = this.f26452a.getPackageInfo(str, 8);
+            PackageInfo packageInfo = this.f25681a.getPackageInfo(str, 8);
             if (packageInfo != null && (providerInfoArr = packageInfo.providers) != null) {
                 for (ProviderInfo providerInfo : providerInfoArr) {
                     if (str2.equals(providerInfo.authority)) {
@@ -162,7 +162,7 @@ public class PackageManagerHelper {
 
     public boolean isPackageFreshInstall(String str) {
         try {
-            PackageInfo packageInfo = this.f26452a.getPackageInfo(str, 128);
+            PackageInfo packageInfo = this.f25681a.getPackageInfo(str, 128);
             return packageInfo != null && packageInfo.firstInstallTime == packageInfo.lastUpdateTime;
         } catch (AndroidException | RuntimeException unused) {
         }
@@ -172,9 +172,9 @@ public class PackageManagerHelper {
         PackageInfo packageArchiveInfo;
         InputStream inputStream = null;
         try {
-            packageArchiveInfo = this.f26452a.getPackageArchiveInfo(str, 64);
+            packageArchiveInfo = this.f25681a.getPackageArchiveInfo(str, 64);
         } catch (Exception e5) {
-            c0.q(e5, new StringBuilder("getPackageArchiveInfo Exception. "), "PackageManagerHelper");
+            AbstractC0945a.u(e5, new StringBuilder("getPackageArchiveInfo Exception. "), "PackageManagerHelper");
             packageArchiveInfo = null;
         }
         if (packageArchiveInfo != null && packageArchiveInfo.signatures.length > 0) {

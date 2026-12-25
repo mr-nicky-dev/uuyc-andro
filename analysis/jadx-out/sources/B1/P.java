@@ -1,179 +1,371 @@
 package B1;
 
-import A0.AbstractC0055b;
-import Z0.AbstractC1016n;
-import com.tencent.mm.opensdk.modelmsg.WXMediaMessage;
+import Z0.AbstractC0983n;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class P implements InterfaceC0133b {
+public abstract class P {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final M1.o f2068a;
+    public static final long f2126a = U3.f.t(14);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final long f2069b;
+    public static final long f2127b = U3.f.t(0);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final F1.s f2070c;
+    public static final long f2128c = Z0.r.f16513f;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final F1.o f2071d;
+    public static final M1.o f2129d;
 
-    /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final F1.p f2072e;
-
-    /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final F1.i f2073f;
-
-    /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final String f2074g;
-
-    /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final long f2075h;
-
-    /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final M1.a f2076i;
-    public final M1.p j;
-    public final I1.b k;
-
-    /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final long f2077l;
-
-    /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final M1.l f2078m;
-
-    /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final Z0.L f2079n;
-
-    /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final p017b1.c f2080o;
-
-    public P(long j, long j10, F1.s sVar, F1.o oVar, F1.p pVar, F1.i iVar, String str, long j11, M1.a aVar, M1.p pVar2, I1.b bVar, long j12, M1.l lVar, Z0.L l10) {
-        this(j != 16 ? new M1.c(j) : M1.n.f9055a, j10, sVar, oVar, pVar, iVar, str, j11, aVar, pVar2, bVar, j12, lVar, l10, (p017b1.c) null);
+    static {
+        long j = Z0.r.f16509b;
+        f2129d = j != 16 ? new M1.c(j) : M1.n.f9312a;
     }
 
-    public final boolean a(P p10) {
-        if (this == p10) {
-            return true;
+    /* JADX WARN: Code duplicated, block: B:102:0x016c A[ADDED_TO_REGION] */
+    /* JADX WARN: Code duplicated, block: B:109:0x017c  */
+    /* JADX WARN: Code duplicated, block: B:111:0x0181  */
+    /* JADX WARN: Code duplicated, block: B:112:0x0184  */
+    /* JADX WARN: Code duplicated, block: B:114:0x0188  */
+    /* JADX WARN: Code duplicated, block: B:115:0x018b  */
+    /* JADX WARN: Code duplicated, block: B:117:0x018f  */
+    /* JADX WARN: Code duplicated, block: B:119:0x0193  */
+    /* JADX WARN: Code duplicated, block: B:121:0x0197  */
+    /* JADX WARN: Code duplicated, block: B:124:0x019f  */
+    /* JADX WARN: Code duplicated, block: B:126:0x01a3  */
+    /* JADX WARN: Code duplicated, block: B:129:0x01a9  */
+    /* JADX WARN: Code duplicated, block: B:130:0x01ac  */
+    /* JADX WARN: Code duplicated, block: B:132:0x01b0  */
+    /* JADX WARN: Code duplicated, block: B:133:0x01b3  */
+    /* JADX WARN: Code duplicated, block: B:137:0x01ba  */
+    /* JADX WARN: Code duplicated, block: B:140:0x01c0  */
+    /* JADX WARN: Code duplicated, block: B:141:0x01c3  */
+    /* JADX WARN: Code duplicated, block: B:143:0x01c7  */
+    /* JADX WARN: Code duplicated, block: B:145:0x01cb  */
+    /* JADX WARN: Code duplicated, block: B:146:0x01ce  */
+    /* JADX WARN: Code duplicated, block: B:76:0x0106  */
+    /* JADX WARN: Code duplicated, block: B:78:0x010a  */
+    /* JADX WARN: Code duplicated, block: B:80:0x0119  */
+    /* JADX WARN: Code duplicated, block: B:81:0x011f  */
+    /* JADX WARN: Code duplicated, block: B:82:0x0121  */
+    /* JADX WARN: Code duplicated, block: B:84:0x0127  */
+    /* JADX WARN: Code duplicated, block: B:85:0x0130  */
+    /* JADX WARN: Code duplicated, block: B:87:0x0136  */
+    /* JADX WARN: Code duplicated, block: B:89:0x013a  */
+    /* JADX WARN: Code duplicated, block: B:92:0x014a  */
+    /* JADX WARN: Code duplicated, block: B:98:0x0165 A[DONT_INVERT] */
+    /* JADX WARN: Code duplicated, block: B:99:0x0167  */
+    public static final O a(O o5, long j, AbstractC0983n abstractC0983n, float f10, long j10, F1.t tVar, F1.p pVar, F1.q qVar, F1.j jVar, String str, long j11, M1.a aVar, M1.p pVar2, I1.b bVar, long j12, M1.l lVar, Z0.L l10, p018b1.c cVar) {
+        M1.a aVar2;
+        long j13;
+        Z0.L l11;
+        p018b1.c cVar2;
+        M1.n nVar;
+        M1.o cVar3;
+        M1.o oVar;
+        boolean z;
+        long j14;
+        F1.t tVar2;
+        M1.p pVar3;
+        I1.b bVar2;
+        M1.l lVar2;
+        p018b1.c cVar4;
+        long jY;
+        F1.p pVar4 = pVar;
+        F1.q qVar2 = qVar;
+        F1.j jVar2 = jVar;
+        String str2 = str;
+        long j15 = j11;
+        N1.p[] pVarArr = N1.o.f9966b;
+        long j16 = j10 & 1095216660480L;
+        if ((j16 == 0 || N1.o.a(j10, o5.f2114b)) && ((abstractC0983n != null || j == 16 || Z0.r.c(j, o5.f2113a.b())) && ((pVar4 == null || pVar4.equals(o5.f2116d)) && ((tVar == null || tVar.equals(o5.f2115c)) && ((jVar2 == null || jVar2 == o5.f2118f) && (((j15 & 1095216660480L) == 0 || N1.o.a(j15, o5.f2120h)) && ((lVar == null || lVar.equals(o5.f2123m)) && Qe.k.a(abstractC0983n, o5.f2113a.c()) && ((abstractC0983n == null || f10 == o5.f2113a.a()) && ((qVar2 == null || qVar2.equals(o5.f2117e)) && (str2 == null || str2.equals(o5.f2119g))))))))))) {
+            if (aVar != null) {
+                aVar2 = aVar;
+                if (aVar2.equals(o5.f2121i)) {
+                }
+                nVar = M1.n.f9312a;
+                if (abstractC0983n != null) {
+                    if (abstractC0983n instanceof Z0.O) {
+                        jY = p179m5.d.Y(f10, ((Z0.O) abstractC0983n).f16478a);
+                        if (jY != 16) {
+                            cVar3 = new M1.c(jY);
+                        } else {
+                            cVar3 = nVar;
+                        }
+                    } else {
+                        if (!(abstractC0983n instanceof Z0.K)) {
+                            throw new Ae.g();
+                        }
+                        cVar3 = new M1.b((Z0.K) abstractC0983n, f10);
+                    }
+                } else if (j != 16) {
+                    cVar3 = new M1.c(j);
+                } else {
+                    cVar3 = nVar;
+                }
+                oVar = o5.f2113a;
+                oVar.getClass();
+                z = cVar3 instanceof M1.b;
+                if (!z && (oVar instanceof M1.b)) {
+                    M1.b bVar3 = (M1.b) cVar3;
+                    Z0.K k = bVar3.f9289a;
+                    float f11 = bVar3.f9290b;
+                    if (Float.isNaN(f11)) {
+                        f11 = ((M1.b) oVar).f9290b;
+                    }
+                    cVar3 = new M1.b(k, f11);
+                } else if ((z || (oVar instanceof M1.b)) && ((!z && (oVar instanceof M1.b)) || cVar3.equals(nVar))) {
+                }
+                if (jVar2 == null) {
+                    jVar2 = o5.f2118f;
+                }
+                if (j16 == 0) {
+                    j14 = o5.f2114b;
+                } else {
+                    j14 = j10;
+                }
+                if (tVar == null) {
+                    tVar2 = o5.f2115c;
+                } else {
+                    tVar2 = tVar;
+                }
+                if (pVar4 == null) {
+                    pVar4 = o5.f2116d;
+                }
+                if (qVar2 == null) {
+                    qVar2 = o5.f2117e;
+                }
+                if (str2 == null) {
+                    str2 = o5.f2119g;
+                }
+                if ((j15 & 1095216660480L) == 0) {
+                    j15 = o5.f2120h;
+                }
+                if (aVar2 == null) {
+                    aVar2 = o5.f2121i;
+                }
+                long j17 = j14;
+                if (pVar2 == null) {
+                    pVar3 = o5.j;
+                } else {
+                    pVar3 = pVar2;
+                }
+                if (bVar == null) {
+                    bVar2 = o5.k;
+                } else {
+                    bVar2 = bVar;
+                }
+                if (j13 == 16) {
+                    j13 = o5.f2122l;
+                }
+                M1.p pVar5 = pVar3;
+                if (lVar == null) {
+                    lVar2 = o5.f2123m;
+                } else {
+                    lVar2 = lVar;
+                }
+                if (l11 == null) {
+                    l11 = o5.f2124n;
+                }
+                if (cVar2 == null) {
+                    cVar4 = o5.f2125o;
+                } else {
+                    cVar4 = cVar2;
+                }
+                return new O(cVar3, j17, tVar2, pVar4, qVar2, jVar2, str2, j15, aVar2, pVar5, bVar2, j13, lVar2, l11, cVar4);
+            }
+            aVar2 = aVar;
+            if (pVar2 == null || pVar2.equals(o5.j)) {
+                if (bVar == null || bVar.equals(o5.k)) {
+                    j13 = j12;
+                    if (j13 == 16 || Z0.r.c(j13, o5.f2122l)) {
+                        l11 = l10;
+                        if (l11 == null || l11.equals(o5.f2124n)) {
+                            cVar2 = cVar;
+                            if (cVar2 == null || cVar2.equals(o5.f2125o)) {
+                                return o5;
+                            }
+                        }
+                    }
+                    cVar2 = cVar;
+                }
+                l11 = l10;
+                cVar2 = cVar;
+            }
+            nVar = M1.n.f9312a;
+            if (abstractC0983n != null) {
+                if (abstractC0983n instanceof Z0.O) {
+                    jY = p179m5.d.Y(f10, ((Z0.O) abstractC0983n).f16478a);
+                    if (jY != 16) {
+                        cVar3 = new M1.c(jY);
+                    } else {
+                        cVar3 = nVar;
+                    }
+                } else {
+                    if (!(abstractC0983n instanceof Z0.K)) {
+                        throw new Ae.g();
+                    }
+                    cVar3 = new M1.b((Z0.K) abstractC0983n, f10);
+                }
+            } else if (j != 16) {
+                cVar3 = new M1.c(j);
+            } else {
+                cVar3 = nVar;
+            }
+            oVar = o5.f2113a;
+            oVar.getClass();
+            z = cVar3 instanceof M1.b;
+            if (!z) {
+                cVar3 = z ? oVar : oVar;
+            } else if (z) {
+            }
+            if (jVar2 == null) {
+                jVar2 = o5.f2118f;
+            }
+            if (j16 == 0) {
+                j14 = o5.f2114b;
+            } else {
+                j14 = j10;
+            }
+            if (tVar == null) {
+                tVar2 = o5.f2115c;
+            } else {
+                tVar2 = tVar;
+            }
+            if (pVar4 == null) {
+                pVar4 = o5.f2116d;
+            }
+            if (qVar2 == null) {
+                qVar2 = o5.f2117e;
+            }
+            if (str2 == null) {
+                str2 = o5.f2119g;
+            }
+            if ((j15 & 1095216660480L) == 0) {
+                j15 = o5.f2120h;
+            }
+            if (aVar2 == null) {
+                aVar2 = o5.f2121i;
+            }
+            long j18 = j14;
+            if (pVar2 == null) {
+                pVar3 = o5.j;
+            } else {
+                pVar3 = pVar2;
+            }
+            if (bVar == null) {
+                bVar2 = o5.k;
+            } else {
+                bVar2 = bVar;
+            }
+            if (j13 == 16) {
+                j13 = o5.f2122l;
+            }
+            M1.p pVar6 = pVar3;
+            if (lVar == null) {
+                lVar2 = o5.f2123m;
+            } else {
+                lVar2 = lVar;
+            }
+            if (l11 == null) {
+                l11 = o5.f2124n;
+            }
+            if (cVar2 == null) {
+                cVar4 = o5.f2125o;
+            } else {
+                cVar4 = cVar2;
+            }
+            return new O(cVar3, j18, tVar2, pVar4, qVar2, jVar2, str2, j15, aVar2, pVar6, bVar2, j13, lVar2, l11, cVar4);
         }
-        return N1.o.a(this.f2069b, p10.f2069b) && Oe.k.a(this.f2070c, p10.f2070c) && Oe.k.a(this.f2071d, p10.f2071d) && Oe.k.a(this.f2072e, p10.f2072e) && Oe.k.a(this.f2073f, p10.f2073f) && Oe.k.a(this.f2074g, p10.f2074g) && N1.o.a(this.f2075h, p10.f2075h) && Oe.k.a(this.f2076i, p10.f2076i) && Oe.k.a(this.j, p10.j) && Oe.k.a(this.k, p10.k) && Z0.r.c(this.f2077l, p10.f2077l);
-    }
-
-    public final boolean b(P p10) {
-        return Oe.k.a(this.f2068a, p10.f2068a) && Oe.k.a(this.f2078m, p10.f2078m) && Oe.k.a(this.f2079n, p10.f2079n) && Oe.k.a(this.f2080o, p10.f2080o);
-    }
-
-    public final P c(P p10) {
-        if (p10 == null) {
-            return this;
+        aVar2 = aVar;
+        j13 = j12;
+        l11 = l10;
+        cVar2 = cVar;
+        nVar = M1.n.f9312a;
+        if (abstractC0983n != null) {
+            if (abstractC0983n instanceof Z0.O) {
+                jY = p179m5.d.Y(f10, ((Z0.O) abstractC0983n).f16478a);
+                if (jY != 16) {
+                    cVar3 = new M1.c(jY);
+                } else {
+                    cVar3 = nVar;
+                }
+            } else {
+                if (!(abstractC0983n instanceof Z0.K)) {
+                    throw new Ae.g();
+                }
+                cVar3 = new M1.b((Z0.K) abstractC0983n, f10);
+            }
+        } else if (j != 16) {
+            cVar3 = new M1.c(j);
+        } else {
+            cVar3 = nVar;
         }
-        M1.o oVar = p10.f2068a;
-        return Q.a(this, oVar.b(), oVar.c(), oVar.a(), p10.f2069b, p10.f2070c, p10.f2071d, p10.f2072e, p10.f2073f, p10.f2074g, p10.f2075h, p10.f2076i, p10.j, p10.k, p10.f2077l, p10.f2078m, p10.f2079n, p10.f2080o);
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        oVar = o5.f2113a;
+        oVar.getClass();
+        z = cVar3 instanceof M1.b;
+        if (!z) {
+            if (z) {
+            }
+        } else if (z) {
         }
-        if (!(obj instanceof P)) {
-            return false;
+        if (jVar2 == null) {
+            jVar2 = o5.f2118f;
         }
-        P p10 = (P) obj;
-        return a(p10) && b(p10);
-    }
-
-    public final int hashCode() {
-        M1.o oVar = this.f2068a;
-        long jB = oVar.b();
-        int i10 = Z0.r.f16506h;
-        int iHashCode = Long.hashCode(jB) * 31;
-        AbstractC1016n abstractC1016nC = oVar.c();
-        int iHashCode2 = (Float.hashCode(oVar.a()) + ((iHashCode + (abstractC1016nC != null ? abstractC1016nC.hashCode() : 0)) * 31)) * 31;
-        N1.p[] pVarArr = N1.o.f9466b;
-        int iC = AbstractC0055b.c(iHashCode2, 31, this.f2069b);
-        F1.s sVar = this.f2070c;
-        int i11 = (iC + (sVar != null ? sVar.f5719a : 0)) * 31;
-        F1.o oVar2 = this.f2071d;
-        int iHashCode3 = (i11 + (oVar2 != null ? Integer.hashCode(oVar2.f5708a) : 0)) * 31;
-        F1.p pVar = this.f2072e;
-        int iHashCode4 = (iHashCode3 + (pVar != null ? Integer.hashCode(pVar.f5709a) : 0)) * 31;
-        F1.i iVar = this.f2073f;
-        int iHashCode5 = (iHashCode4 + (iVar != null ? iVar.hashCode() : 0)) * 31;
-        String str = this.f2074g;
-        int iC2 = AbstractC0055b.c((iHashCode5 + (str != null ? str.hashCode() : 0)) * 31, 31, this.f2075h);
-        M1.a aVar = this.f2076i;
-        int iHashCode6 = (iC2 + (aVar != null ? Float.hashCode(aVar.f9031a) : 0)) * 31;
-        M1.p pVar2 = this.j;
-        int iHashCode7 = (iHashCode6 + (pVar2 != null ? pVar2.hashCode() : 0)) * 31;
-        I1.b bVar = this.k;
-        int iC3 = AbstractC0055b.c((iHashCode7 + (bVar != null ? bVar.f7407a.hashCode() : 0)) * 31, 31, this.f2077l);
-        M1.l lVar = this.f2078m;
-        int i12 = (iC3 + (lVar != null ? lVar.f9053a : 0)) * 31;
-        Z0.L l10 = this.f2079n;
-        int iHashCode8 = (i12 + (l10 != null ? l10.hashCode() : 0)) * 961;
-        p017b1.c cVar = this.f2080o;
-        return iHashCode8 + (cVar != null ? cVar.hashCode() : 0);
-    }
-
-    public final String toString() {
-        StringBuilder sb2 = new StringBuilder("SpanStyle(color=");
-        M1.o oVar = this.f2068a;
-        sb2.append((Object) Z0.r.i(oVar.b()));
-        sb2.append(", brush=");
-        sb2.append(oVar.c());
-        sb2.append(", alpha=");
-        sb2.append(oVar.a());
-        sb2.append(", fontSize=");
-        sb2.append((Object) N1.o.e(this.f2069b));
-        sb2.append(", fontWeight=");
-        sb2.append(this.f2070c);
-        sb2.append(", fontStyle=");
-        sb2.append(this.f2071d);
-        sb2.append(", fontSynthesis=");
-        sb2.append(this.f2072e);
-        sb2.append(", fontFamily=");
-        sb2.append(this.f2073f);
-        sb2.append(", fontFeatureSettings=");
-        sb2.append(this.f2074g);
-        sb2.append(", letterSpacing=");
-        sb2.append((Object) N1.o.e(this.f2075h));
-        sb2.append(", baselineShift=");
-        sb2.append(this.f2076i);
-        sb2.append(", textGeometricTransform=");
-        sb2.append(this.j);
-        sb2.append(", localeList=");
-        sb2.append(this.k);
-        sb2.append(", background=");
-        p032c0.c0.o(this.f2077l, ", textDecoration=", sb2);
-        sb2.append(this.f2078m);
-        sb2.append(", shadow=");
-        sb2.append(this.f2079n);
-        sb2.append(", platformStyle=null, drawStyle=");
-        sb2.append(this.f2080o);
-        sb2.append(')');
-        return sb2.toString();
-    }
-
-    public P(M1.o oVar, long j, F1.s sVar, F1.o oVar2, F1.p pVar, F1.i iVar, String str, long j10, M1.a aVar, M1.p pVar2, I1.b bVar, long j11, M1.l lVar, Z0.L l10, p017b1.c cVar) {
-        this.f2068a = oVar;
-        this.f2069b = j;
-        this.f2070c = sVar;
-        this.f2071d = oVar2;
-        this.f2072e = pVar;
-        this.f2073f = iVar;
-        this.f2074g = str;
-        this.f2075h = j10;
-        this.f2076i = aVar;
-        this.j = pVar2;
-        this.k = bVar;
-        this.f2077l = j11;
-        this.f2078m = lVar;
-        this.f2079n = l10;
-        this.f2080o = cVar;
-    }
-
-    public P(long j, long j10, F1.s sVar, F1.o oVar, F1.p pVar, F1.i iVar, String str, long j11, M1.a aVar, M1.p pVar2, I1.b bVar, long j12, M1.l lVar, Z0.L l10, int i10) {
-        this((i10 & 1) != 0 ? Z0.r.f16505g : j, (i10 & 2) != 0 ? N1.o.f9467c : j10, (i10 & 4) != 0 ? null : sVar, (i10 & 8) != 0 ? null : oVar, (i10 & 16) != 0 ? null : pVar, (i10 & 32) != 0 ? null : iVar, (i10 & 64) != 0 ? null : str, (i10 & 128) != 0 ? N1.o.f9467c : j11, (i10 & 256) != 0 ? null : aVar, (i10 & WXMediaMessage.TITLE_LENGTH_LIMIT) != 0 ? null : pVar2, (i10 & 1024) != 0 ? null : bVar, (i10 & 2048) != 0 ? Z0.r.f16505g : j12, (i10 & 4096) != 0 ? null : lVar, (i10 & 8192) != 0 ? null : l10);
+        if (j16 == 0) {
+            j14 = o5.f2114b;
+        } else {
+            j14 = j10;
+        }
+        if (tVar == null) {
+            tVar2 = o5.f2115c;
+        } else {
+            tVar2 = tVar;
+        }
+        if (pVar4 == null) {
+            pVar4 = o5.f2116d;
+        }
+        if (qVar2 == null) {
+            qVar2 = o5.f2117e;
+        }
+        if (str2 == null) {
+            str2 = o5.f2119g;
+        }
+        if ((j15 & 1095216660480L) == 0) {
+            j15 = o5.f2120h;
+        }
+        if (aVar2 == null) {
+            aVar2 = o5.f2121i;
+        }
+        long j19 = j14;
+        if (pVar2 == null) {
+            pVar3 = o5.j;
+        } else {
+            pVar3 = pVar2;
+        }
+        if (bVar == null) {
+            bVar2 = o5.k;
+        } else {
+            bVar2 = bVar;
+        }
+        if (j13 == 16) {
+            j13 = o5.f2122l;
+        }
+        M1.p pVar7 = pVar3;
+        if (lVar == null) {
+            lVar2 = o5.f2123m;
+        } else {
+            lVar2 = lVar;
+        }
+        if (l11 == null) {
+            l11 = o5.f2124n;
+        }
+        if (cVar2 == null) {
+            cVar4 = o5.f2125o;
+        } else {
+            cVar4 = cVar2;
+        }
+        return new O(cVar3, j19, tVar2, pVar4, qVar2, jVar2, str2, j15, aVar2, pVar7, bVar2, j13, lVar2, l11, cVar4);
     }
 }

@@ -637,7 +637,7 @@
 
     .line 32
     .line 33
-    invoke-static {p1, v0, v1}, Lc0/c0;->y(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p1, v0, v1}, Lcom/meizu/cloud/pushsdk/handler/e;->y(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     .line 34
     .line 35

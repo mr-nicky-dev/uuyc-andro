@@ -6,33 +6,33 @@ import java.lang.reflect.Method;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class m {
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static Method f30875f;
+    private static Method f30092f;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final boolean f30870a = ag.b("ro.vivo.product.overseas", "no").equals("yes");
+    public static final boolean f30087a = ag.b("ro.vivo.product.overseas", "no").equals("yes");
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final boolean f30871b = b("rom_1.0");
+    public static final boolean f30088b = b("rom_1.0");
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final boolean f30872c = b("rom_2.0");
+    public static final boolean f30089c = b("rom_2.0");
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final boolean f30873d = b("rom_2.5");
+    public static final boolean f30090d = b("rom_2.5");
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final boolean f30874e = b("rom_3.0");
+    public static final boolean f30091e = b("rom_3.0");
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private static String f30876g = null;
+    private static String f30093g = null;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private static String f30877h = null;
+    private static String f30094h = null;
 
     public static String a(String str, String str2) {
         String str3;
@@ -65,33 +65,33 @@ public final class m {
     public static synchronized String a() {
         String strA;
         String strA2;
-        if (f30876g == null && f30877h == null) {
+        if (f30093g == null && f30094h == null) {
             try {
                 Method declaredMethod = Class.forName("android.os.SystemProperties").getDeclaredMethod("get", String.class, String.class);
-                f30875f = declaredMethod;
+                f30092f = declaredMethod;
                 declaredMethod.setAccessible(true);
-                f30876g = (String) f30875f.invoke(null, "ro.vivo.rom", "@><@");
-                f30877h = (String) f30875f.invoke(null, "ro.vivo.rom.version", "@><@");
+                f30093g = (String) f30092f.invoke(null, "ro.vivo.rom", "@><@");
+                f30094h = (String) f30092f.invoke(null, "ro.vivo.rom.version", "@><@");
             } catch (Exception unused) {
                 t.b("Device", "getRomCode error");
             }
-            t.d("Device", "sRomProperty1 : " + f30876g + " ; sRomProperty2 : " + f30877h);
-            strA = a(f30876g);
+            t.d("Device", "sRomProperty1 : " + f30093g + " ; sRomProperty2 : " + f30094h);
+            strA = a(f30093g);
             if (!TextUtils.isEmpty(strA)) {
                 return strA;
             }
-            strA2 = a(f30877h);
+            strA2 = a(f30094h);
             if (TextUtils.isEmpty(strA2)) {
                 return null;
             }
             return strA2;
         }
-        t.d("Device", "sRomProperty1 : " + f30876g + " ; sRomProperty2 : " + f30877h);
-        strA = a(f30876g);
+        t.d("Device", "sRomProperty1 : " + f30093g + " ; sRomProperty2 : " + f30094h);
+        strA = a(f30093g);
         if (!TextUtils.isEmpty(strA)) {
             return strA;
         }
-        strA2 = a(f30877h);
+        strA2 = a(f30094h);
         if (TextUtils.isEmpty(strA2)) {
             return strA2;
         }

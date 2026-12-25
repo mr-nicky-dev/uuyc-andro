@@ -1,64 +1,50 @@
 package Od;
 
-import F0.C0427b;
-import F0.C0457q;
-import Ne.f;
-import S0.p;
-import p267s9.F0;
-import p357ye.A;
+import Ae.C;
+import Qe.l;
+import java.util.LinkedHashMap;
+import java.util.List;
+import p204o1.b0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class d implements f {
-
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f11124a = 1;
+public final class d extends l implements Pe.d {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f11125b;
+    public final /* synthetic */ int f10738b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ Ne.a f11126c;
+    public final /* synthetic */ T1.l f10739c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ p f11127d;
+    public final /* synthetic */ List f10740d;
 
-    public /* synthetic */ d(int i10, Ne.a aVar, p pVar, int i11) {
-        this.f11125b = i10;
-        this.f11126c = aVar;
-        this.f11127d = pVar;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ LinkedHashMap f10741e;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ d(T1.l lVar, List list, LinkedHashMap linkedHashMap, int i7) {
+        super(1);
+        this.f10738b = i7;
+        this.f10739c = lVar;
+        this.f10740d = list;
+        this.f10741e = linkedHashMap;
     }
 
-    @Override // Ne.f
-    public final Object invoke(Object obj, Object obj2) {
-        C0457q c0457q = (C0457q) obj;
-        Integer num = (Integer) obj2;
-        switch (this.f11124a) {
+    @Override // Pe.d
+    public final Object f(Object obj) {
+        switch (this.f10738b) {
             case 0:
-                num.getClass();
-                p000a.a.c(this.f11125b, C0427b.t(49), c0457q, this.f11126c, this.f11127d);
-                break;
-            case 1:
-                num.getClass();
-                F0.z0(this.f11125b, C0427b.t(385), c0457q, this.f11126c, this.f11127d);
+                List list = this.f10740d;
+                LinkedHashMap linkedHashMap = this.f10741e;
+                this.f10739c.e((b0) obj, list, linkedHashMap);
                 break;
             default:
-                num.intValue();
-                F0.k(C0427b.t(this.f11125b | 1), c0457q, this.f11126c, this.f11127d);
+                List list2 = this.f10740d;
+                LinkedHashMap linkedHashMap2 = this.f10741e;
+                this.f10739c.e((b0) obj, list2, linkedHashMap2);
                 break;
         }
-        return A.f48718a;
-    }
-
-    public /* synthetic */ d(int i10, p pVar, Ne.a aVar, int i11) {
-        this.f11125b = i10;
-        this.f11127d = pVar;
-        this.f11126c = aVar;
-    }
-
-    public /* synthetic */ d(p pVar, Ne.a aVar, int i10) {
-        this.f11127d = pVar;
-        this.f11126c = aVar;
-        this.f11125b = i10;
+        return C.f1672a;
     }
 }

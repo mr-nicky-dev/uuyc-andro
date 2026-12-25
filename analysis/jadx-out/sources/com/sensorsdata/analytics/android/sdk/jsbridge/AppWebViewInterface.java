@@ -15,7 +15,7 @@ import java.lang.ref.WeakReference;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class AppWebViewInterface {
     private static final String TAG = "SA.AppWebViewInterface";
@@ -46,7 +46,7 @@ public class AppWebViewInterface {
             if (this.properties == null) {
                 this.properties = new JSONObject();
             }
-            this.properties.put(b.f25274b, "Android");
+            this.properties.put(b.f24507b, "Android");
             String loginId = SensorsDataAPI.sharedInstance(this.mContext).getLoginId();
             if (TextUtils.isEmpty(loginId)) {
                 this.properties.put("distinct_id", SensorsDataAPI.sharedInstance(this.mContext).getAnonymousId());

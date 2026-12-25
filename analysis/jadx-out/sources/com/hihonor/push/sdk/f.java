@@ -1,27 +1,27 @@
 package com.hihonor.push.sdk;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class f implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ HonorPushCallback f25422a;
+    public final /* synthetic */ HonorPushCallback f24655a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ boolean f25423b;
+    public final /* synthetic */ boolean f24656b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ l f25424c;
+    public final /* synthetic */ l f24657c;
 
     public f(l lVar, HonorPushCallback honorPushCallback, boolean z) {
-        this.f25424c = lVar;
-        this.f25422a = honorPushCallback;
-        this.f25423b = z;
+        this.f24657c = lVar;
+        this.f24655a = honorPushCallback;
+        this.f24656b = z;
     }
 
     @Override // java.lang.Runnable
     public void run() {
-        s sVar = this.f25424c.f25457d;
-        sVar.a(new m(sVar, this.f25423b), this.f25422a);
+        s sVar = this.f24657c.f24690d;
+        sVar.a(new m(sVar, this.f24656b), this.f24655a);
     }
 }

@@ -5,19 +5,19 @@ import com.vivo.push.restructure.request.IPushRequestCallback;
 import com.vivo.push.util.t;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class h implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ IPushRequestCallback f30599a;
+    final /* synthetic */ IPushRequestCallback f29816a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    final /* synthetic */ d f30600b;
+    final /* synthetic */ d f29817b;
 
     public h(d dVar, IPushRequestCallback iPushRequestCallback) {
-        this.f30600b = dVar;
-        this.f30599a = iPushRequestCallback;
+        this.f29817b = dVar;
+        this.f29816a = iPushRequestCallback;
     }
 
     @Override // java.lang.Runnable
@@ -25,7 +25,7 @@ final class h implements Runnable {
         t.b("query all profileIds");
         if (com.vivo.push.restructure.a.a().g().b() != 0) {
             t.b("core not support sync profileInfo");
-            IPushRequestCallback iPushRequestCallback = this.f30599a;
+            IPushRequestCallback iPushRequestCallback = this.f29816a;
             if (iPushRequestCallback != null) {
                 iPushRequestCallback.onError(8102);
                 return;

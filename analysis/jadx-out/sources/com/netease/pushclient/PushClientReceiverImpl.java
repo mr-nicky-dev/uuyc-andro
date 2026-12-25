@@ -13,6 +13,7 @@ import android.util.Log;
 import com.heytap.mcssdk.constant.b;
 import com.huawei.hms.push.constant.RemoteMessageConst;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.inner.pushclient.NativePushData;
 import com.netease.inner.pushclient.firebase.Firebase;
 import com.netease.inner.pushclient.flyme.Flyme;
@@ -35,9 +36,8 @@ import java.util.LinkedList;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PushClientReceiverImpl {
     public static final int DEFAULT_NO_REPEAT_INTERVAL = 300;
@@ -56,7 +56,7 @@ public class PushClientReceiverImpl {
     public static void _onFunctionCallBack(String str) {
         PushLog.i(TAG, "_onFunctionCallBack:" + str);
         try {
-            int i10 = PushClientReceiver.f28020a;
+            int i7 = PushClientReceiver.f27236a;
             PushClientReceiver.class.getMethod("onFunctionCallBack", String.class).invoke(m_callbackObj, str);
         } catch (Exception e5) {
             PushLog.e(TAG, e5.toString());
@@ -69,7 +69,7 @@ public class PushClientReceiverImpl {
         notifyMessageImpl.mTime = jCurrentTimeMillis;
         long j = jCurrentTimeMillis - ((long) 300);
         Iterator<NotifyMessageImpl> it = s_messageList.iterator();
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
             if (!it.hasNext()) {
                 z = false;
@@ -86,22 +86,22 @@ public class PushClientReceiverImpl {
                     break;
                 }
             } else {
-                i10++;
+                i7++;
             }
         }
         if (!z) {
             s_messageList.add(notifyMessageImpl);
         }
-        for (int i11 = 0; i11 < i10; i11++) {
+        for (int i10 = 0; i10 < i7; i10++) {
             s_messageList.removeFirst();
         }
         return z;
     }
 
-    private static void onLoginRequestFailed(String str, int i10, String str2) {
+    private static void onLoginRequestFailed(String str, int i7, String str2) {
         PushLog.i(TAG, "onLoginRequestSuccess");
         try {
-            PushManager.class.getMethod("onCallbackFailed", String.class, Integer.TYPE, String.class).invoke(null, str, Integer.valueOf(i10), str2);
+            PushManager.class.getMethod("onCallbackFailed", String.class, Integer.TYPE, String.class).invoke(null, str, Integer.valueOf(i7), str2);
         } catch (Exception e5) {
             PushLog.e(TAG, e5.toString());
         }
@@ -125,7 +125,7 @@ public class PushClientReceiverImpl {
         try {
             Object objNewInstance = NotifyMessage.class.newInstance();
             NotifyMessage.class.getMethod("setImpl", Object.class).invoke(objNewInstance, notifyMessageImpl);
-            int i10 = PushClientReceiver.f28020a;
+            int i7 = PushClientReceiver.f27236a;
             PushClientReceiver.class.getMethod("onChannelNotiClickMessage", Context.class, NotifyMessage.class).invoke(m_callbackObj, context, objNewInstance);
         } catch (Exception e5) {
             PushLog.e(TAG, e5.toString());
@@ -135,7 +135,7 @@ public class PushClientReceiverImpl {
     public void _onGetNewDevId(Context context, String str) {
         PushLog.i(TAG, "_onGetNewDevId:" + context + ", devid:" + str);
         try {
-            int i10 = PushClientReceiver.f28020a;
+            int i7 = PushClientReceiver.f27236a;
             PushClientReceiver.class.getMethod("onGetNewDevId", Context.class, String.class).invoke(m_callbackObj, context, str);
         } catch (Exception e5) {
             PushLog.e(TAG, e5.toString());
@@ -145,7 +145,7 @@ public class PushClientReceiverImpl {
     public void _onGetNewToken(Context context, String str) {
         PushLog.i(TAG, "_onGetNewToken:" + context + ", token:" + str);
         try {
-            int i10 = PushClientReceiver.f28020a;
+            int i7 = PushClientReceiver.f27236a;
             PushClientReceiver.class.getMethod("onGetNewToken", Context.class, String.class).invoke(m_callbackObj, context, str);
         } catch (Exception e5) {
             PushLog.e(TAG, e5.toString());
@@ -160,7 +160,7 @@ public class PushClientReceiverImpl {
         try {
             Object objNewInstance = NotifyMessage.class.newInstance();
             NotifyMessage.class.getMethod("setImpl", Object.class).invoke(objNewInstance, notifyMessageImpl);
-            int i10 = PushClientReceiver.f28020a;
+            int i7 = PushClientReceiver.f27236a;
             PushClientReceiver.class.getMethod("onReceiveNotifyMessage", Context.class, NotifyMessage.class).invoke(m_callbackObj, context, objNewInstance);
         } catch (Exception e5) {
             PushLog.e(TAG, e5.toString());
@@ -175,7 +175,7 @@ public class PushClientReceiverImpl {
         try {
             Object objNewInstance = NotifyMessage.class.newInstance();
             NotifyMessage.class.getMethod("setImpl", Object.class).invoke(objNewInstance, notifyMessageImpl);
-            int i10 = PushClientReceiver.f28020a;
+            int i7 = PushClientReceiver.f27236a;
             PushClientReceiver.class.getMethod("onShowNotifyMessage", Context.class, NotifyMessage.class).invoke(m_callbackObj, context, objNewInstance);
         } catch (Exception e5) {
             PushLog.e(TAG, e5.toString());
@@ -196,7 +196,7 @@ public class PushClientReceiverImpl {
             } catch (Exception e5) {
                 e = e5;
                 e.printStackTrace();
-                c0.z(e, new StringBuilder("init exception:"), TAG);
+                e.A(e, new StringBuilder("init exception:"), TAG);
             }
         } catch (Exception e8) {
             e = e8;
@@ -253,7 +253,7 @@ public class PushClientReceiverImpl {
                 }
                 return;
             } catch (Exception e5) {
-                c0.z(e5, new StringBuilder("Exception:"), TAG);
+                e.A(e5, new StringBuilder("Exception:"), TAG);
                 return;
             }
         }
@@ -264,7 +264,7 @@ public class PushClientReceiverImpl {
                 Object objInvoke = Class.forName("com.google.android.gms.gcm.GoogleCloudMessaging").getMethod("getInstance", Context.class).invoke(null, context);
                 str = (String) objInvoke.getClass().getMethod("getMessageType", Intent.class).invoke(objInvoke, intent);
             } catch (Exception e8) {
-                c0.z(e8, new StringBuilder("onReceive, GCM reflect error:"), TAG);
+                e.A(e8, new StringBuilder("onReceive, GCM reflect error:"), TAG);
                 str = MESSAGE_TYPE_SEND_ERROR;
             }
             String str3 = TAG;
@@ -309,7 +309,7 @@ public class PushClientReceiverImpl {
             String registrationID = com.netease.inner.pushclient.PushManager.getInstance().getRegistrationID(context, serviceType);
             PushLog.d(str2, "PushManagerImpl.setRegid:" + registrationID);
             PushLog.d(str2, "type:" + serviceType);
-            PushSetting.setKeyVaule(context, b.f25274b, serviceType);
+            PushSetting.setKeyVaule(context, b.f24507b, serviceType);
             PushManagerImpl.setRegid(registrationID, serviceType);
             PushSetting.setFirstStart(context, context.getPackageName(), false);
             return;
@@ -321,7 +321,7 @@ public class PushClientReceiverImpl {
                 _onChannelNotiClickMessage(context, NotifyMessageImpl.readFromJsonString(stringExtra2));
                 return;
             } catch (Exception e11) {
-                c0.z(e11, new StringBuilder("_onChannelNotiClickMessage Exception:"), TAG);
+                e.A(e11, new StringBuilder("_onChannelNotiClickMessage Exception:"), TAG);
                 return;
             }
         }
@@ -353,20 +353,20 @@ public class PushClientReceiverImpl {
             PushLog.d(str2, "CLIENT_ACTION_SAVE_TOKEN");
             String stringExtra5 = intent.getStringExtra("token");
             String stringExtra6 = intent.getStringExtra("access_key");
-            String stringExtra7 = intent.getStringExtra(b.f25274b);
+            String stringExtra7 = intent.getStringExtra(b.f24507b);
             PushLog.d(str2, "token:" + stringExtra5);
             PushLog.d(str2, "access_key:" + stringExtra6);
             PushLog.d(str2, "type:" + stringExtra7);
             PushSetting.setKeyVaule(context, "token", stringExtra5);
             PushSetting.setKeyVaule(context, "access_key", stringExtra6);
-            PushSetting.setKeyVaule(context, b.f25274b, stringExtra7);
+            PushSetting.setKeyVaule(context, b.f24507b, stringExtra7);
             _onGetNewToken(context, stringExtra5);
             PushLog.d(str2, "sendBroadcast Token to Mpay");
             try {
                 a aVarA = a.a(context);
                 Intent intent2 = new Intent(PushConstantsImpl.CLIENT_ACTION_MPAY_MESSAGE);
                 intent2.setPackage(context.getPackageName());
-                intent2.putExtra(b.f25274b, "token");
+                intent2.putExtra(b.f24507b, "token");
                 intent2.putExtra("token", stringExtra5);
                 aVarA.b(intent2);
                 return;
@@ -454,8 +454,8 @@ public class PushClientReceiverImpl {
             }
             UploadUtil.SendRequest(jSONObject, context);
             _onShowNotifyMessage(context, notifyMessageImpl);
-            for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                JSONObject jSONObjectOptJSONObject = jSONArray.optJSONObject(i10);
+            for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                JSONObject jSONObjectOptJSONObject = jSONArray.optJSONObject(i7);
                 if (jSONObjectOptJSONObject.optInt("code") == 1002) {
                     PushLog.d(TAG, "remove Notification!!!");
                     ((NotificationManager) context.getSystemService(RemoteMessageConst.NOTIFICATION)).cancelAll();
@@ -470,7 +470,7 @@ public class PushClientReceiverImpl {
                     a aVarA = a.a(context);
                     Intent intent = new Intent(PushConstantsImpl.CLIENT_ACTION_MPAY_MESSAGE);
                     intent.setPackage(packageName);
-                    intent.putExtra(b.f25274b, "content");
+                    intent.putExtra(b.f24507b, "content");
                     intent.putExtra("customContent", notifyMessageImpl.getPassJsonString());
                     aVarA.b(intent);
                 } catch (Exception e8) {

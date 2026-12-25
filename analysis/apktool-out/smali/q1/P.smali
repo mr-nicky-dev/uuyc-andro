@@ -1,6 +1,6 @@
 .class public abstract Lq1/P;
 .super Lo1/c0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lo1/S;
@@ -10,7 +10,7 @@
 # instance fields
 .field public f:Lq1/M;
 
-.field public g:LNe/d;
+.field public g:LPe/d;
 
 .field public h:Lq1/q0;
 
@@ -22,7 +22,7 @@
 
 .field public final l:Lo1/M;
 
-.field public m:LKf/o;
+.field public m:LMf/n;
 
 .field public n:LX/K;
 
@@ -84,7 +84,7 @@
 
     .line 11
     :goto_0
-    invoke-static {v0, p0}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, p0}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 12
     .line 13
@@ -168,6 +168,118 @@
 
 
 # virtual methods
+.method public final A(IILjava/util/Map;LPe/d;LPe/d;)Lo1/Q;
+    .locals 8
+
+    .line 1
+    const/high16 v0, -0x1000000
+
+    .line 2
+    .line 3
+    and-int v1, p1, v0
+
+    .line 4
+    .line 5
+    if-nez v1, :cond_0
+
+    .line 6
+    .line 7
+    and-int/2addr v0, p2
+
+    .line 8
+    if-nez v0, :cond_0
+
+    .line 9
+    .line 10
+    goto :goto_0
+
+    .line 11
+    :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 12
+    .line 13
+    const-string v1, "Size("
+
+    .line 14
+    .line 15
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 19
+    .line 20
+    .line 21
+    const-string v1, " x "
+
+    .line 22
+    .line 23
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 24
+    .line 25
+    .line 26
+    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 27
+    .line 28
+    .line 29
+    const-string v1, ") is out of range. Each dimension must be between 0 and 16777215."
+
+    .line 30
+    .line 31
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 32
+    .line 33
+    .line 34
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v0
+
+    .line 38
+    invoke-static {v0}, Ln1/a;->b(Ljava/lang/String;)V
+
+    .line 39
+    .line 40
+    .line 41
+    :goto_0
+    new-instance v1, Lq1/O;
+
+    .line 42
+    .line 43
+    move-object v7, p0
+
+    .line 44
+    move v2, p1
+
+    .line 45
+    move v3, p2
+
+    .line 46
+    move-object v4, p3
+
+    .line 47
+    move-object v5, p4
+
+    .line 48
+    move-object v6, p5
+
+    .line 49
+    invoke-direct/range {v1 .. v7}, Lq1/O;-><init>(IILjava/util/Map;LPe/d;LPe/d;Lq1/P;)V
+
+    .line 50
+    .line 51
+    .line 52
+    return-object v1
+.end method
+
 .method public final A0(Lo1/Q;)V
     .locals 14
 
@@ -193,7 +305,7 @@
     .line 9
     .line 10
     :cond_1
-    invoke-interface {p1}, Lo1/Q;->c()LNe/d;
+    invoke-interface {p1}, Lo1/Q;->c()LPe/d;
 
     .line 11
     .line 12
@@ -373,7 +485,7 @@
 
     .line 91
     :cond_6
-    iget-object v0, p0, Lq1/P;->g:LNe/d;
+    iget-object v0, p0, Lq1/P;->g:LPe/d;
 
     .line 92
     .line 93
@@ -427,7 +539,7 @@
     move-result-object v0
 
     .line 115
-    invoke-interface {v0, v4, v5}, Lo1/y;->A(J)J
+    invoke-interface {v0, v4, v5}, Lo1/y;->u(J)J
 
     .line 116
     .line 117
@@ -435,7 +547,7 @@
     move-result-wide v4
 
     .line 119
-    invoke-static {v4, v5}, Lmg/c;->B(J)J
+    invoke-static {v4, v5}, LQf/d;->B(J)J
 
     .line 120
     .line 121
@@ -443,7 +555,7 @@
     move-result-wide v4
 
     .line 123
-    invoke-interface {v0}, Lo1/y;->l()J
+    invoke-interface {v0}, Lo1/y;->k()J
 
     .line 124
     .line 125
@@ -580,7 +692,7 @@
     .line 183
     .line 184
     .line 185
-    invoke-interface {p1}, Lo1/Q;->c()LNe/d;
+    invoke-interface {p1}, Lo1/Q;->c()LPe/d;
 
     .line 186
     .line 187
@@ -588,7 +700,7 @@
     move-result-object p1
 
     .line 189
-    iput-object p1, v1, Lq1/P;->g:LNe/d;
+    iput-object p1, v1, Lq1/P;->g:LPe/d;
 
     .line 190
     .line 191
@@ -614,10 +726,7 @@
 .method public abstract I0()Lq1/P;
 .end method
 
-.method public abstract J0()J
-.end method
-
-.method public final K(Z)V
+.method public final J(Z)V
     .locals 4
 
     .line 1
@@ -660,7 +769,7 @@
     move-result-object v2
 
     .line 18
-    invoke-static {v0, v2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v2}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 19
     .line 20
@@ -743,6 +852,9 @@
     .line 52
     .line 53
     return-void
+.end method
+
+.method public abstract J0()J
 .end method
 
 .method public final K0()Lq1/M;
@@ -977,7 +1089,7 @@
 .method public abstract N0()V
 .end method
 
-.method public final V(Lo1/o;)I
+.method public final W(Lo1/o;)I
     .locals 4
 
     .line 1
@@ -1039,118 +1151,6 @@
 
     .line 27
     return p1
-.end method
-
-.method public final Y(IILjava/util/Map;LNe/d;LNe/d;)Lo1/Q;
-    .locals 8
-
-    .line 1
-    const/high16 v0, -0x1000000
-
-    .line 2
-    .line 3
-    and-int v1, p1, v0
-
-    .line 4
-    .line 5
-    if-nez v1, :cond_0
-
-    .line 6
-    .line 7
-    and-int/2addr v0, p2
-
-    .line 8
-    if-nez v0, :cond_0
-
-    .line 9
-    .line 10
-    goto :goto_0
-
-    .line 11
-    :cond_0
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 12
-    .line 13
-    const-string v1, "Size("
-
-    .line 14
-    .line 15
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 19
-    .line 20
-    .line 21
-    const-string v1, " x "
-
-    .line 22
-    .line 23
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 24
-    .line 25
-    .line 26
-    invoke-virtual {v0, p2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
-
-    .line 27
-    .line 28
-    .line 29
-    const-string v1, ") is out of range. Each dimension must be between 0 and 16777215."
-
-    .line 30
-    .line 31
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 32
-    .line 33
-    .line 34
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v0
-
-    .line 38
-    invoke-static {v0}, Ln1/a;->b(Ljava/lang/String;)V
-
-    .line 39
-    .line 40
-    .line 41
-    :goto_0
-    new-instance v1, Lq1/O;
-
-    .line 42
-    .line 43
-    move-object v7, p0
-
-    .line 44
-    move v2, p1
-
-    .line 45
-    move v3, p2
-
-    .line 46
-    move-object v4, p3
-
-    .line 47
-    move-object v5, p4
-
-    .line 48
-    move-object v6, p5
-
-    .line 49
-    invoke-direct/range {v1 .. v7}, Lq1/O;-><init>(IILjava/util/Map;LNe/d;LNe/d;Lq1/P;)V
-
-    .line 50
-    .line 51
-    .line 52
-    return-object v1
 .end method
 
 .method public f0()Z
@@ -2032,7 +2032,7 @@
 
     .line 4
     .line 5
-    iget-object v0, v1, Lq1/P;->m:LKf/o;
+    iget-object v0, v1, Lq1/P;->m:LMf/n;
 
     .line 6
     .line 7
@@ -2040,16 +2040,16 @@
 
     .line 8
     .line 9
-    new-instance v0, LKf/o;
+    new-instance v0, LMf/n;
 
     .line 10
     .line 11
-    invoke-direct {v0}, LKf/o;-><init>()V
+    invoke-direct {v0}, LMf/n;-><init>()V
 
     .line 12
     .line 13
     .line 14
-    iput-object v0, v1, Lq1/P;->m:LKf/o;
+    iput-object v0, v1, Lq1/P;->m:LMf/n;
 
     .line 15
     .line 16
@@ -2110,7 +2110,7 @@
     .line 42
     .line 43
     .line 44
-    invoke-virtual {v9, v6, v10, v0}, Lq1/o0;->a(Lq1/n0;LNe/d;LNe/a;)V
+    invoke-virtual {v9, v6, v10, v0}, Lq1/o0;->a(Lq1/n0;LPe/d;LPe/a;)V
 
     .line 45
     .line 46
@@ -2124,7 +2124,7 @@
     move-result v0
 
     .line 51
-    iget-object v1, v8, LKf/o;->e:Ljava/lang/Object;
+    iget-object v1, v8, LMf/n;->e:Ljava/lang/Object;
 
     .line 52
     .line 53
@@ -2132,7 +2132,7 @@
 
     .line 54
     .line 55
-    iget-object v2, v8, LKf/o;->f:Ljava/lang/Object;
+    iget-object v2, v8, LMf/n;->f:Ljava/lang/Object;
 
     .line 56
     .line 57
@@ -2140,7 +2140,7 @@
 
     .line 58
     .line 59
-    iget v3, v8, LKf/o;->a:I
+    iget v3, v8, LMf/n;->a:I
 
     .line 60
     .line 61
@@ -2152,7 +2152,7 @@
 
     .line 63
     .line 64
-    iget-object v6, v8, LKf/o;->d:Ljava/lang/Object;
+    iget-object v6, v8, LMf/n;->d:Ljava/lang/Object;
 
     .line 65
     .line 66
@@ -2171,7 +2171,7 @@
 
     .line 72
     .line 73
-    iget-object v6, v8, LKf/o;->b:Ljava/lang/Object;
+    iget-object v6, v8, LMf/n;->b:Ljava/lang/Object;
 
     .line 74
     .line 75
@@ -2183,7 +2183,7 @@
 
     .line 78
     .line 79
-    invoke-static {v6}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v6}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 80
     .line 81
@@ -2205,7 +2205,7 @@
 
     .line 89
     .line 90
-    iget-object v6, v8, LKf/o;->b:Ljava/lang/Object;
+    iget-object v6, v8, LMf/n;->b:Ljava/lang/Object;
 
     .line 91
     .line 92
@@ -2217,7 +2217,7 @@
 
     .line 95
     .line 96
-    invoke-static {v6}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v6}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 97
     .line 98
@@ -2253,7 +2253,7 @@
 
     .line 113
     :cond_4
-    iget v3, v8, LKf/o;->a:I
+    iget v3, v8, LMf/n;->a:I
 
     .line 114
     .line 115
@@ -2271,7 +2271,7 @@
 
     .line 119
     .line 120
-    iget-object v9, v8, LKf/o;->d:Ljava/lang/Object;
+    iget-object v9, v8, LMf/n;->d:Ljava/lang/Object;
 
     .line 121
     .line 122
@@ -2303,7 +2303,7 @@
 
     .line 134
     .line 135
-    iget-object v11, v8, LKf/o;->b:Ljava/lang/Object;
+    iget-object v11, v8, LMf/n;->b:Ljava/lang/Object;
 
     .line 136
     .line 137
@@ -2333,7 +2333,7 @@
 
     .line 148
     :cond_7
-    iget v3, v8, LKf/o;->a:I
+    iget v3, v8, LMf/n;->a:I
 
     .line 149
     .line 150
@@ -2349,7 +2349,7 @@
 
     .line 154
     .line 155
-    iget-object v10, v8, LKf/o;->b:Ljava/lang/Object;
+    iget-object v10, v8, LMf/n;->b:Ljava/lang/Object;
 
     .line 156
     .line 157
@@ -2369,14 +2369,14 @@
 
     .line 164
     :cond_8
-    iget v3, v8, LKf/o;->a:I
+    iget v3, v8, LMf/n;->a:I
 
     .line 165
     .line 166
     sub-int/2addr v3, v6
 
     .line 167
-    iput v3, v8, LKf/o;->a:I
+    iput v3, v8, LMf/n;->a:I
 
     .line 168
     .line 169
@@ -2547,7 +2547,7 @@
 
     .line 245
     :goto_8
-    iget-object v7, v4, Lq1/P;->m:LKf/o;
+    iget-object v7, v4, Lq1/P;->m:LMf/n;
 
     .line 246
     .line 247
@@ -2555,7 +2555,7 @@
 
     .line 248
     .line 249
-    iget-object v7, v7, LKf/o;->b:Ljava/lang/Object;
+    iget-object v7, v7, LMf/n;->b:Ljava/lang/Object;
 
     .line 250
     .line 251
@@ -2563,7 +2563,7 @@
 
     .line 252
     .line 253
-    invoke-static {v14, v7}, Lze/k;->H(Ljava/lang/Object;[Ljava/lang/Object;)Z
+    invoke-static {v14, v7}, LBe/k;->S(Ljava/lang/Object;[Ljava/lang/Object;)Z
 
     .line 254
     .line 255

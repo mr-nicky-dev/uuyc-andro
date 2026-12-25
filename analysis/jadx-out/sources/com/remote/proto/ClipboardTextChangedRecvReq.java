@@ -1,27 +1,27 @@
 package com.remote.proto;
 
-import Oe.k;
-import p027bc.C1302i6;
-import p027bc.M0;
+import Qe.k;
+import p057dc.C1492i6;
+import p057dc.M0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ClipboardTextChangedRecvReq extends RecvRpcRequest {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public String f29542d;
+    public String f28757d;
 
     public ClipboardTextChangedRecvReq() {
         super(0);
-        this.f29542d = "";
+        this.f28757d = "";
     }
 
     @Override // com.remote.proto.RecvRpcRequest
-    public final void b(C1302i6 c1302i6) {
-        k.e(c1302i6, "rpcRequest");
-        M0 m4 = c1302i6.f21434m;
+    public final void b(C1492i6 c1492i6) {
+        k.e(c1492i6, "rpcRequest");
+        M0 m4 = c1492i6.f32658m;
         if (m4 != null) {
-            this.f29542d = m4.f20875e;
+            this.f28757d = m4.f32099e;
         }
     }
 }

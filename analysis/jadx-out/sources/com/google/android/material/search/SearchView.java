@@ -1,8 +1,8 @@
 package com.google.android.material.search;
 
 import A0.AbstractC0055b;
-import D5.h;
 import G6.i;
+import Ye.k;
 import android.annotation.SuppressLint;
 import android.app.Activity;
 import android.content.Context;
@@ -28,30 +28,30 @@ import java.util.Collection;
 import java.util.HashMap;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
-import p031c.C1455a;
+import p031c.C1255a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class SearchView extends FrameLayout implements p105h2.a, G6.b {
+public class SearchView extends FrameLayout implements p108h2.a, G6.b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public SearchBar f23895a;
+    public SearchBar f23126a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f23896b;
+    public int f23127b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public L6.a f23897c;
+    public L6.a f23128c;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
-    public static class Behavior extends p105h2.b {
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+    public static class Behavior extends p108h2.b {
         public Behavior() {
         }
 
-        @Override // p105h2.b
+        @Override // p108h2.b
         public final boolean h(CoordinatorLayout coordinatorLayout, View view, View view2) {
             SearchView searchView = (SearchView) view;
-            if (searchView.f23895a != null || !(view2 instanceof SearchBar)) {
+            if (searchView.f23126a != null || !(view2 instanceof SearchBar)) {
                 return false;
             }
             searchView.setupWithSearchBar((SearchBar) view2);
@@ -62,27 +62,27 @@ public class SearchView extends FrameLayout implements p105h2.a, G6.b {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new b();
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public String f23898c;
+        public String f23129c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public final int f23899d;
+        public final int f23130d;
 
         public SavedState(Parcel parcel, ClassLoader classLoader) {
             super(parcel, classLoader);
-            this.f23898c = parcel.readString();
-            this.f23899d = parcel.readInt();
+            this.f23129c = parcel.readString();
+            this.f23130d = parcel.readInt();
         }
 
         @Override // androidx.customview.view.AbsSavedState, android.os.Parcelable
-        public final void writeToParcel(Parcel parcel, int i10) {
-            super.writeToParcel(parcel, i10);
-            parcel.writeString(this.f23898c);
-            parcel.writeInt(this.f23899d);
+        public final void writeToParcel(Parcel parcel, int i7) {
+            super.writeToParcel(parcel, i7);
+            parcel.writeString(this.f23129c);
+            parcel.writeInt(this.f23130d);
         }
     }
 
@@ -107,7 +107,7 @@ public class SearchView extends FrameLayout implements p105h2.a, G6.b {
     }
 
     private float getOverlayElevation() {
-        SearchBar searchBar = this.f23895a;
+        SearchBar searchBar = this.f23126a;
         return searchBar != null ? searchBar.getCompatElevation() : getResources().getDimension(R.dimen.ky);
     }
 
@@ -123,21 +123,21 @@ public class SearchView extends FrameLayout implements p105h2.a, G6.b {
         throw null;
     }
 
-    private void setUpHeaderLayout(int i10) {
-        if (i10 == -1) {
+    private void setUpHeaderLayout(int i7) {
+        if (i7 == -1) {
             return;
         }
-        LayoutInflater.from(getContext()).inflate(i10, (ViewGroup) null, false);
+        LayoutInflater.from(getContext()).inflate(i7, (ViewGroup) null, false);
         throw null;
     }
 
-    private void setUpStatusBarSpacer(int i10) {
+    private void setUpStatusBarSpacer(int i7) {
         throw null;
     }
 
     @Override // G6.b
-    public final void a(C1455a c1455a) {
-        if (!e() && this.f23895a != null) {
+    public final void a(C1255a c1255a) {
+        if (!e() && this.f23126a != null) {
             throw null;
         }
     }
@@ -150,34 +150,34 @@ public class SearchView extends FrameLayout implements p105h2.a, G6.b {
     }
 
     @Override // G6.b
-    public final void c(C1455a c1455a) {
-        if (!e() && this.f23895a != null && Build.VERSION.SDK_INT >= 34) {
+    public final void c(C1255a c1255a) {
+        if (!e() && this.f23126a != null && Build.VERSION.SDK_INT >= 34) {
             throw null;
         }
     }
 
     @Override // G6.b
     public final void d() {
-        if (!e() && this.f23895a != null && Build.VERSION.SDK_INT >= 34) {
+        if (!e() && this.f23126a != null && Build.VERSION.SDK_INT >= 34) {
             throw null;
         }
     }
 
     public final boolean e() {
-        return this.f23897c.equals(L6.a.f8817b) || this.f23897c.equals(L6.a.f8816a);
+        return this.f23128c.equals(L6.a.f9089b) || this.f23128c.equals(L6.a.f9088a);
     }
 
     public i getBackHelper() {
         throw null;
     }
 
-    @Override // p105h2.a
-    public p105h2.b getBehavior() {
+    @Override // p108h2.a
+    public p108h2.b getBehavior() {
         return new Behavior();
     }
 
     public L6.a getCurrentTransitionState() {
-        return this.f23897c;
+        return this.f23128c;
     }
 
     public int getDefaultNavigationIconResource() {
@@ -202,7 +202,7 @@ public class SearchView extends FrameLayout implements p105h2.a, G6.b {
 
     @SuppressLint({"KotlinPropertyAccess"})
     public int getSoftInputMode() {
-        return this.f23896b;
+        return this.f23127b;
     }
 
     @SuppressLint({"KotlinPropertyAccess"})
@@ -217,7 +217,7 @@ public class SearchView extends FrameLayout implements p105h2.a, G6.b {
     @Override // android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        h.L(this);
+        k.D(this);
     }
 
     @Override // android.view.View
@@ -225,7 +225,7 @@ public class SearchView extends FrameLayout implements p105h2.a, G6.b {
         super.onFinishInflate();
         Window activityWindow = getActivityWindow();
         if (activityWindow != null) {
-            this.f23896b = activityWindow.getAttributes().softInputMode;
+            this.f23127b = activityWindow.getAttributes().softInputMode;
         }
     }
 
@@ -236,16 +236,16 @@ public class SearchView extends FrameLayout implements p105h2.a, G6.b {
             return;
         }
         SavedState savedState = (SavedState) parcelable;
-        super.onRestoreInstanceState(savedState.f18857a);
-        setText(savedState.f23898c);
-        setVisible(savedState.f23899d == 0);
+        super.onRestoreInstanceState(savedState.f19397a);
+        setText(savedState.f23129c);
+        setVisible(savedState.f23130d == 0);
     }
 
     @Override // android.view.View
     public final Parcelable onSaveInstanceState() {
         SavedState savedState = new SavedState(super.onSaveInstanceState());
         Editable text = getText();
-        savedState.f23898c = text == null ? null : text.toString();
+        savedState.f23129c = text == null ? null : text.toString();
         throw null;
     }
 
@@ -264,8 +264,8 @@ public class SearchView extends FrameLayout implements p105h2.a, G6.b {
         if (z) {
             new HashMap(viewGroup.getChildCount());
         }
-        for (int i10 = 0; i10 < viewGroup.getChildCount(); i10++) {
-            if (viewGroup.getChildAt(i10) != this) {
+        for (int i7 = 0; i7 < viewGroup.getChildCount(); i7++) {
+            if (viewGroup.getChildAt(i7) != this) {
                 throw null;
             }
         }
@@ -293,15 +293,15 @@ public class SearchView extends FrameLayout implements p105h2.a, G6.b {
     }
 
     public void setTransitionState(L6.a aVar) {
-        if (this.f23897c.equals(aVar)) {
+        if (this.f23128c.equals(aVar)) {
             return;
         }
-        if (aVar == L6.a.f8818c) {
+        if (aVar == L6.a.f9090c) {
             setModalForAccessibility(true);
-        } else if (aVar == L6.a.f8817b) {
+        } else if (aVar == L6.a.f9089b) {
             setModalForAccessibility(false);
         }
-        this.f23897c = aVar;
+        this.f23128c = aVar;
         Iterator it = new LinkedHashSet((Collection) null).iterator();
         if (it.hasNext()) {
             throw AbstractC0055b.h(it);
@@ -313,15 +313,15 @@ public class SearchView extends FrameLayout implements p105h2.a, G6.b {
     }
 
     public void setupWithSearchBar(SearchBar searchBar) {
-        this.f23895a = searchBar;
+        this.f23126a = searchBar;
         throw null;
     }
 
-    public void setHint(int i10) {
+    public void setHint(int i7) {
         throw null;
     }
 
-    public void setText(int i10) {
+    public void setText(int i7) {
         throw null;
     }
 

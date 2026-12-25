@@ -2,7 +2,7 @@ package androidx.compose.material.ripple;
 
 import A.d;
 import E0.l;
-import Ne.a;
+import Pe.a;
 import Y0.b;
 import Y0.e;
 import Z0.I;
@@ -15,78 +15,78 @@ import android.graphics.drawable.Drawable;
 import android.os.Build;
 import android.view.View;
 import android.view.animation.AnimationUtils;
-import p090g0.k;
+import p091g0.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RippleHostView extends View {
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static final int[] f18405f = {R.attr.state_pressed, R.attr.state_enabled};
+    public static final int[] f18944f = {R.attr.state_pressed, R.attr.state_enabled};
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public static final int[] f18406g = new int[0];
+    public static final int[] f18945g = new int[0];
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public l f18407a;
+    public l f18946a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Boolean f18408b;
+    public Boolean f18947b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Long f18409c;
+    public Long f18948c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public d f18410d;
+    public d f18949d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public a f18411e;
+    public a f18950e;
 
     private final void setRippleState(boolean z) {
         long jCurrentAnimationTimeMillis = AnimationUtils.currentAnimationTimeMillis();
-        Runnable runnable = this.f18410d;
+        Runnable runnable = this.f18949d;
         if (runnable != null) {
             removeCallbacks(runnable);
             runnable.run();
         }
-        Long l10 = this.f18409c;
+        Long l10 = this.f18948c;
         long jLongValue = jCurrentAnimationTimeMillis - (l10 != null ? l10.longValue() : 0L);
         if (z || jLongValue >= 5) {
-            int[] iArr = z ? f18405f : f18406g;
-            l lVar = this.f18407a;
+            int[] iArr = z ? f18944f : f18945g;
+            l lVar = this.f18946a;
             if (lVar != null) {
                 lVar.setState(iArr);
             }
         } else {
             d dVar = new d(9, this);
-            this.f18410d = dVar;
+            this.f18949d = dVar;
             postDelayed(dVar, 50L);
         }
-        this.f18409c = Long.valueOf(jCurrentAnimationTimeMillis);
+        this.f18948c = Long.valueOf(jCurrentAnimationTimeMillis);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final void setRippleState$lambda$2(RippleHostView rippleHostView) {
-        l lVar = rippleHostView.f18407a;
+        l lVar = rippleHostView.f18946a;
         if (lVar != null) {
-            lVar.setState(f18406g);
+            lVar.setState(f18945g);
         }
-        rippleHostView.f18410d = null;
+        rippleHostView.f18949d = null;
     }
 
-    public final void b(k kVar, boolean z, long j, int i10, long j10, float f10, a aVar) {
-        if (this.f18407a == null || !Boolean.valueOf(z).equals(this.f18408b)) {
+    public final void b(k kVar, boolean z, long j, int i7, long j10, float f10, a aVar) {
+        if (this.f18946a == null || !Boolean.valueOf(z).equals(this.f18947b)) {
             l lVar = new l(z);
             setBackground(lVar);
-            this.f18407a = lVar;
-            this.f18408b = Boolean.valueOf(z);
+            this.f18946a = lVar;
+            this.f18947b = Boolean.valueOf(z);
         }
-        l lVar2 = this.f18407a;
-        Oe.k.b(lVar2);
-        this.f18411e = aVar;
-        e(f10, i10, j, j10);
+        l lVar2 = this.f18946a;
+        Qe.k.b(lVar2);
+        this.f18950e = aVar;
+        e(f10, i7, j, j10);
         if (z) {
-            lVar2.setHotspot(b.e(kVar.f36070a), b.f(kVar.f36070a));
+            lVar2.setHotspot(b.e(kVar.f36285a), b.f(kVar.f36285a));
         } else {
             lVar2.setHotspot(lVar2.getBounds().centerX(), lVar2.getBounds().centerY());
         }
@@ -94,20 +94,20 @@ public final class RippleHostView extends View {
     }
 
     public final void c() {
-        this.f18411e = null;
-        d dVar = this.f18410d;
+        this.f18950e = null;
+        d dVar = this.f18949d;
         if (dVar != null) {
             removeCallbacks(dVar);
-            d dVar2 = this.f18410d;
-            Oe.k.b(dVar2);
+            d dVar2 = this.f18949d;
+            Qe.k.b(dVar2);
             dVar2.run();
         } else {
-            l lVar = this.f18407a;
+            l lVar = this.f18946a;
             if (lVar != null) {
-                lVar.setState(f18406g);
+                lVar.setState(f18945g);
             }
         }
-        l lVar2 = this.f18407a;
+        l lVar2 = this.f18946a;
         if (lVar2 == null) {
             return;
         }
@@ -128,15 +128,15 @@ public final class RippleHostView extends View {
         }
     }
 
-    public final void e(float f10, int i10, long j, long j10) {
-        l lVar = this.f18407a;
+    public final void e(float f10, int i7, long j, long j10) {
+        l lVar = this.f18946a;
         if (lVar == null) {
             return;
         }
-        Integer num = lVar.f4964c;
-        if (num == null || num.intValue() != i10) {
-            lVar.f4964c = Integer.valueOf(i10);
-            lVar.setRadius(i10);
+        Integer num = lVar.f4907c;
+        if (num == null || num.intValue() != i7) {
+            lVar.f4907c = Integer.valueOf(i7);
+            lVar.setRadius(i7);
         }
         if (Build.VERSION.SDK_INT < 28) {
             f10 *= 2;
@@ -145,12 +145,12 @@ public final class RippleHostView extends View {
             f10 = 1.0f;
         }
         long jB = r.b(f10, j10);
-        r rVar = lVar.f4963b;
-        if (!(rVar == null ? false : r.c(rVar.f16507a, jB))) {
-            lVar.f4963b = new r(jB);
+        r rVar = lVar.f4906b;
+        if (!(rVar == null ? false : r.c(rVar.f16516a, jB))) {
+            lVar.f4906b = new r(jB);
             lVar.setColor(ColorStateList.valueOf(I.t(jB)));
         }
-        Rect rect = new Rect(0, 0, Qe.b.y(e.d(j)), Qe.b.y(e.b(j)));
+        Rect rect = new Rect(0, 0, Se.b.r(e.d(j)), Se.b.r(e.b(j)));
         setLeft(rect.left);
         setTop(rect.top);
         setRight(rect.right);
@@ -160,14 +160,14 @@ public final class RippleHostView extends View {
 
     @Override // android.view.View, android.graphics.drawable.Drawable.Callback
     public final void invalidateDrawable(Drawable drawable) {
-        a aVar = this.f18411e;
+        a aVar = this.f18950e;
         if (aVar != null) {
             aVar.invoke();
         }
     }
 
     @Override // android.view.View
-    public final void onMeasure(int i10, int i11) {
+    public final void onMeasure(int i7, int i10) {
         setMeasuredDimension(0, 0);
     }
 
@@ -176,6 +176,6 @@ public final class RippleHostView extends View {
     }
 
     @Override // android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
     }
 }

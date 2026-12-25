@@ -1,9 +1,9 @@
 .class public final LC0/n;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LR1/x;
+.implements LR1/v;
 
 
 # instance fields
@@ -45,7 +45,7 @@
 
 
 # virtual methods
-.method public final b(LN1/k;JLN1/m;J)J
+.method public final a(LN1/k;JLN1/m;J)J
     .locals 6
 
     .line 1
@@ -129,7 +129,7 @@
     move-result-wide v0
 
     .line 41
-    invoke-static {p2, p3}, Lmg/c;->B(J)J
+    invoke-static {p2, p3}, LQf/d;->B(J)J
 
     .line 42
     .line 43

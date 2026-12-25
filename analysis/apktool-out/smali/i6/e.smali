@@ -1,6 +1,6 @@
 .class public final Li6/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -36,7 +36,7 @@
 
 .field public final p:Z
 
-.field public final q:Lye/p;
+.field public final q:LAe/q;
 
 
 # direct methods
@@ -530,19 +530,19 @@
 
     .line 197
     :cond_1b
-    new-instance p1, Lgg/d;
+    new-instance p1, Lg9/J;
 
     .line 198
     .line 199
-    const/4 v0, 0x1
+    const/4 v0, 0x4
 
     .line 200
-    invoke-direct {p1, v0, p0}, Lgg/d;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v0, p0}, Lg9/J;-><init>(ILjava/lang/Object;)V
 
     .line 201
     .line 202
     .line 203
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 204
     .line 205
@@ -550,7 +550,7 @@
     move-result-object p1
 
     .line 207
-    iput-object p1, p0, Li6/e;->q:Lye/p;
+    iput-object p1, p0, Li6/e;->q:LAe/q;
 
     .line 208
     .line 209
@@ -640,11 +640,11 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Li6/e;->q:Lye/p;
+    iget-object v0, p0, Li6/e;->q:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5

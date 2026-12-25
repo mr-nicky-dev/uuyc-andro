@@ -19,60 +19,60 @@ import com.meizu.cloud.pushsdk.constants.PushConstants;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AuthnHelper {
     public static final String SDK_VERSION = "quick_login_android_9.5.5.4";
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
     @SuppressLint({"StaticFieldLeak"})
-    private static AuthnHelper f23208c;
+    private static AuthnHelper f22438c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final com.cmic.sso.sdk.auth.a f23209a;
+    private final com.cmic.sso.sdk.auth.a f22439a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final Context f23210b;
+    private final Context f22440b;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private long f23211d;
+    private long f22441d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private final Handler f23212e;
+    private final Handler f22442e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private String f23213f;
+    private String f22443f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private final com.cmic.sso.sdk.c f23214g;
+    private final com.cmic.sso.sdk.c f22444g;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Runnable {
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final com.cmic.sso.sdk.a f23245b;
+        private final com.cmic.sso.sdk.a f22475b;
 
         public a(com.cmic.sso.sdk.a aVar) {
-            this.f23245b = aVar;
+            this.f22475b = aVar;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            JSONObject jSONObjectA = (r.a(AuthnHelper.this.f23210b).a() || !this.f23245b.b("doNetworkSwitch", false)) ? c.a("200023", "登录超时") : c.a("102508", "数据网络切换失败");
-            AuthnHelper.this.callBackResult(jSONObjectA.optString("resultCode", "200023"), jSONObjectA.optString("desc", "登录超时"), this.f23245b, jSONObjectA);
+            JSONObject jSONObjectA = (r.a(AuthnHelper.this.f22440b).a() || !this.f22475b.b("doNetworkSwitch", false)) ? c.a("200023", "登录超时") : c.a("102508", "数据网络切换失败");
+            AuthnHelper.this.callBackResult(jSONObjectA.optString("resultCode", "200023"), jSONObjectA.optString("desc", "登录超时"), this.f22475b, jSONObjectA);
         }
     }
 
     private AuthnHelper(Context context) {
-        this.f23211d = 8000L;
+        this.f22441d = 8000L;
         Context applicationContext = context.getApplicationContext();
-        this.f23210b = applicationContext;
-        this.f23212e = new Handler(applicationContext.getMainLooper());
-        this.f23209a = com.cmic.sso.sdk.auth.a.a(applicationContext);
+        this.f22440b = applicationContext;
+        this.f22442e = new Handler(applicationContext.getMainLooper());
+        this.f22439a = com.cmic.sso.sdk.auth.a.a(applicationContext);
         r.a(applicationContext);
         k.a(applicationContext);
         j.a(applicationContext);
-        this.f23214g = new com.cmic.sso.sdk.c();
+        this.f22444g = new com.cmic.sso.sdk.c();
         n.a(new n.a() { // from class: com.cmic.sso.sdk.auth.AuthnHelper.1
             @Override // com.cmic.sso.sdk.e.n.a
             public void a() {
@@ -81,7 +81,7 @@ public class AuthnHelper {
                 if (TextUtils.isEmpty(strB)) {
                     AuthnHelper.this.a();
                 }
-                if (com.cmic.sso.sdk.e.b.a(AuthnHelper.this.f23210b, true)) {
+                if (com.cmic.sso.sdk.e.b.a(AuthnHelper.this.f22440b, true)) {
                     com.cmic.sso.sdk.e.c.b("AuthnHelper", "生成androidkeystore成功");
                 } else {
                     com.cmic.sso.sdk.e.c.b("AuthnHelper", "生成androidkeystore失败");
@@ -91,18 +91,18 @@ public class AuthnHelper {
     }
 
     public static AuthnHelper getInstance(Context context) {
-        if (f23208c == null) {
+        if (f22438c == null) {
             synchronized (AuthnHelper.class) {
                 try {
-                    if (f23208c == null) {
-                        f23208c = new AuthnHelper(context);
+                    if (f22438c == null) {
+                        f22438c = new AuthnHelper(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f23208c;
+        return f22438c;
     }
 
     public static void setDebugMode(boolean z) {
@@ -131,28 +131,28 @@ public class AuthnHelper {
                     }
                     if (iC == 3) {
                         jSONObjectA = c.a(str, aVar, jSONObject);
-                        this.f23214g.a();
+                        this.f22444g.a();
                     } else {
                         jSONObjectA = c.a(str, str2, aVar, jSONObject);
                     }
                     jSONObjectA.put("scripExpiresIn", String.valueOf(h.a()));
-                    this.f23212e.post(new Runnable() { // from class: com.cmic.sso.sdk.auth.AuthnHelper.6
+                    this.f22442e.post(new Runnable() { // from class: com.cmic.sso.sdk.auth.AuthnHelper.6
                         @Override // java.lang.Runnable
                         public void run() {
                             tokenListenerC.onGetTokenComplete(jSONObjectA);
                         }
                     });
-                    com.cmic.sso.sdk.a.c.a(this.f23210b).a(aVar);
+                    com.cmic.sso.sdk.a.c.a(this.f22440b).a(aVar);
                     if (!aVar.b().j() && !q.a(aVar.b())) {
-                        a(this.f23210b, str, aVar);
+                        a(this.f22440b, str, aVar);
                     }
                     if (e.a()) {
                         n.a(new n.a() { // from class: com.cmic.sso.sdk.auth.AuthnHelper.7
                             @Override // com.cmic.sso.sdk.e.n.a
                             public void a() {
-                                SystemClock.sleep(com.heytap.mcssdk.constant.a.f25249q);
+                                SystemClock.sleep(com.heytap.mcssdk.constant.a.f24482q);
                                 if (e.a()) {
-                                    r.a(AuthnHelper.this.f23210b).b();
+                                    r.a(AuthnHelper.this.f22440b).b();
                                 }
                             }
                         });
@@ -179,7 +179,7 @@ public class AuthnHelper {
         JSONObject jSONObject = new JSONObject();
         try {
             try {
-                boolean zA = m.a(this.f23210b);
+                boolean zA = m.a(this.f22440b);
                 com.cmic.sso.sdk.b.a.a().a(context, zA);
                 String strA = j.a().a(null, zA);
                 int iA = m.a(context, zA, new com.cmic.sso.sdk.a(1));
@@ -203,12 +203,12 @@ public class AuthnHelper {
     public void getPhoneInfo(final String str, final String str2, final TokenListener tokenListener) {
         final com.cmic.sso.sdk.a aVarA = a(tokenListener);
         final a aVar = new a(aVarA);
-        this.f23212e.postDelayed(aVar, this.f23211d);
-        n.a(new n.a(this.f23210b, aVarA) { // from class: com.cmic.sso.sdk.auth.AuthnHelper.4
+        this.f22442e.postDelayed(aVar, this.f22441d);
+        n.a(new n.a(this.f22440b, aVarA) { // from class: com.cmic.sso.sdk.auth.AuthnHelper.4
             @Override // com.cmic.sso.sdk.e.n.a
             public void a() {
                 if (AuthnHelper.this.a(aVarA, str, str2, "preGetMobile", 3, tokenListener)) {
-                    AuthnHelper.this.f23214g.a(AuthnHelper.this.f23211d);
+                    AuthnHelper.this.f22444g.a(AuthnHelper.this.f22441d);
                     AuthnHelper.this.a(aVarA, aVar);
                 }
             }
@@ -218,8 +218,8 @@ public class AuthnHelper {
     public void loginAuth(final String str, final String str2, final TokenListener tokenListener) {
         final com.cmic.sso.sdk.a aVarA = a(tokenListener);
         final a aVar = new a(aVarA);
-        this.f23212e.postDelayed(aVar, this.f23211d);
-        n.a(new n.a(this.f23210b, aVarA) { // from class: com.cmic.sso.sdk.auth.AuthnHelper.2
+        this.f22442e.postDelayed(aVar, this.f22441d);
+        n.a(new n.a(this.f22440b, aVarA) { // from class: com.cmic.sso.sdk.auth.AuthnHelper.2
             @Override // com.cmic.sso.sdk.e.n.a
             public void a() {
                 if (AuthnHelper.this.a(aVarA, str, str2, "loginAuth", 1, tokenListener)) {
@@ -232,8 +232,8 @@ public class AuthnHelper {
     public void mobileAuth(final String str, final String str2, final TokenListener tokenListener) {
         final com.cmic.sso.sdk.a aVarA = a(tokenListener);
         final a aVar = new a(aVarA);
-        this.f23212e.postDelayed(aVar, this.f23211d);
-        n.a(new n.a(this.f23210b, aVarA) { // from class: com.cmic.sso.sdk.auth.AuthnHelper.3
+        this.f22442e.postDelayed(aVar, this.f22441d);
+        n.a(new n.a(this.f22440b, aVarA) { // from class: com.cmic.sso.sdk.auth.AuthnHelper.3
             @Override // com.cmic.sso.sdk.e.n.a
             public void a() {
                 if (AuthnHelper.this.a(aVarA, str, str2, "mobileAuth", 0, tokenListener)) {
@@ -244,7 +244,7 @@ public class AuthnHelper {
     }
 
     public void setOverTime(long j) {
-        this.f23211d = j;
+        this.f22441d = j;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -267,58 +267,58 @@ public class AuthnHelper {
     }
 
     public static AuthnHelper getInstance(Context context, String str) {
-        if (f23208c == null) {
+        if (f22438c == null) {
             synchronized (AuthnHelper.class) {
                 try {
-                    if (f23208c == null) {
-                        f23208c = new AuthnHelper(context, str);
+                    if (f22438c == null) {
+                        f22438c = new AuthnHelper(context, str);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f23208c;
+        return f22438c;
     }
 
     private AuthnHelper(Context context, String str) {
         this(context);
-        this.f23213f = str;
+        this.f22443f = str;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void a(com.cmic.sso.sdk.a aVar, final a aVar2) {
-        this.f23209a.a(aVar, new b() { // from class: com.cmic.sso.sdk.auth.AuthnHelper.5
+        this.f22439a.a(aVar, new b() { // from class: com.cmic.sso.sdk.auth.AuthnHelper.5
             @Override // com.cmic.sso.sdk.auth.b
             public void a(String str, String str2, com.cmic.sso.sdk.a aVar3, JSONObject jSONObject) {
-                AuthnHelper.this.f23212e.removeCallbacks(aVar2);
+                AuthnHelper.this.f22442e.removeCallbacks(aVar2);
                 AuthnHelper.this.callBackResult(str, str2, aVar3, jSONObject);
             }
         });
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public synchronized boolean a(com.cmic.sso.sdk.a aVar, String str, String str2, String str3, int i10, TokenListener tokenListener) {
+    public synchronized boolean a(com.cmic.sso.sdk.a aVar, String str, String str2, String str3, int i7, TokenListener tokenListener) {
         try {
-            com.cmic.sso.sdk.a.a aVarA = com.cmic.sso.sdk.a.c.a(this.f23210b).a();
+            com.cmic.sso.sdk.a.a aVarA = com.cmic.sso.sdk.a.c.a(this.f22440b).a();
             com.cmic.sso.sdk.e.c.b("AuthnHelper", "umcConfigBean = " + aVarA.toString());
             aVar.a(aVarA);
-            aVar.a("use2048PublicKey", "rsa2048".equals(this.f23213f));
+            aVar.a("use2048PublicKey", "rsa2048".equals(this.f22443f));
             aVar.a("systemStartTime", SystemClock.elapsedRealtime());
             aVar.a("starttime", o.a());
             aVar.a("loginMethod", str3);
             aVar.a("appkey", str2);
             aVar.a(HiAnalyticsConstant.HaKey.BI_KEY_APPID, str);
-            aVar.a("timeOut", String.valueOf(this.f23211d));
-            boolean zA = m.a(this.f23210b);
-            com.cmic.sso.sdk.b.a.a().a(this.f23210b, zA);
+            aVar.a("timeOut", String.valueOf(this.f22441d));
+            boolean zA = m.a(this.f22440b);
+            com.cmic.sso.sdk.b.a.a().a(this.f22440b, zA);
             String strB = j.a().b();
             String strA = j.a().a(zA);
             String strA2 = j.a().a(strA, zA);
             j.a().a(aVar);
             aVar.a("operator", strA);
             aVar.a("operatortype", strA2);
-            aVar.a("logintype", i10);
+            aVar.a("logintype", i7);
             com.cmic.sso.sdk.e.c.b("AuthnHelper", "subId = " + strB);
             if (!TextUtils.isEmpty(strB)) {
                 com.cmic.sso.sdk.e.c.a("AuthnHelper", "使用subId作为缓存key = " + strB);
@@ -329,7 +329,7 @@ public class AuthnHelper {
                 aVar.a("scripType", "operator");
                 aVar.a("scripKey", strA);
             }
-            int iA = m.a(this.f23210b, zA, aVar);
+            int iA = m.a(this.f22440b, zA, aVar);
             aVar.a("networktype", iA);
             if (!zA) {
                 aVar.a("authType", String.valueOf(0));
@@ -375,7 +375,7 @@ public class AuthnHelper {
             @Override // com.cmic.sso.sdk.e.n.a
             public void a() {
                 if ("200023".equals(str)) {
-                    SystemClock.sleep(com.heytap.mcssdk.constant.a.f25249q);
+                    SystemClock.sleep(com.heytap.mcssdk.constant.a.f24482q);
                 }
                 new com.cmic.sso.sdk.d.b().a(context, str, aVar);
             }

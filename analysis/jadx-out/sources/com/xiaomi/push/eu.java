@@ -10,41 +10,41 @@ import java.io.IOException;
 import java.io.RandomAccessFile;
 import java.nio.channels.FileLock;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class eu extends ag.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    protected int f31235a;
+    protected int f30452a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     protected Context f261a;
 
-    public eu(Context context, int i10) {
-        this.f31235a = i10;
+    public eu(Context context, int i7) {
+        this.f30452a = i7;
         this.f261a = context;
     }
 
     private String d() {
-        return "dc_job_result_" + mo298a();
+        return "dc_job_result_" + mo297a();
     }
 
     public abstract id a();
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m388a() {
-        return eq.a(this.f261a, String.valueOf(mo298a()), this.f31235a);
+    public boolean m387a() {
+        return eq.a(this.f261a, String.valueOf(mo297a()), this.f30452a);
     }
 
     public abstract String b();
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public boolean m389b() {
+    public boolean m388b() {
         return true;
     }
 
     /* JADX INFO: renamed from: c, reason: collision with other method in class */
-    public boolean m390c() {
+    public boolean m389c() {
         return false;
     }
 
@@ -54,19 +54,19 @@ public abstract class eu extends ag.a {
         if (TextUtils.isEmpty(strB)) {
             return;
         }
-        if (m388a()) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("DC run job mutual: " + mo298a());
+        if (m387a()) {
+            com.xiaomi.channel.commonutils.logger.b.m164a("DC run job mutual: " + mo297a());
             return;
         }
-        en enVarM386a = eo.a().m386a();
-        String strA = enVarM386a == null ? "" : enVarM386a.a();
-        if (!TextUtils.isEmpty(strA) && m389b()) {
-            if (m390c()) {
+        en enVarM385a = eo.a().m385a();
+        String strA = enVarM385a == null ? "" : enVarM385a.a();
+        if (!TextUtils.isEmpty(strA) && m388b()) {
+            if (m389c()) {
                 SharedPreferences sharedPreferences = this.f261a.getSharedPreferences("mipush_extra", 0);
                 if (bo.a(strB).equals(sharedPreferences.getString(d(), null))) {
                     long j = sharedPreferences.getLong(c(), 0L);
                     int iA = com.xiaomi.push.service.ba.a(this.f261a).a(ig.DCJobUploadRepeatedInterval.a(), 604800);
-                    if ((System.currentTimeMillis() - j) / 1000 < this.f31235a) {
+                    if ((System.currentTimeMillis() - j) / 1000 < this.f30452a) {
                         return;
                     }
                     if ((System.currentTimeMillis() - j) / 1000 < iA) {
@@ -83,12 +83,12 @@ public abstract class eu extends ag.a {
     }
 
     private String c() {
-        return "dc_job_result_time_" + mo298a();
+        return "dc_job_result_time_" + mo297a();
     }
 
     public static void a(Context context, ij ijVar) {
-        en enVarM386a = eo.a().m386a();
-        String strA = enVarM386a == null ? "" : enVarM386a.a();
+        en enVarM385a = eo.a().m385a();
+        String strA = enVarM385a == null ? "" : enVarM385a.a();
         if (TextUtils.isEmpty(strA) || TextUtils.isEmpty(ijVar.a())) {
             return;
         }
@@ -102,7 +102,7 @@ public abstract class eu extends ag.a {
         if (bArrB == null || bArrB.length == 0) {
             return;
         }
-        synchronized (er.f31231a) {
+        synchronized (er.f30448a) {
             FileLock fileLock = null;
             BufferedOutputStream bufferedOutputStream2 = null;
             fileLock = null;
@@ -111,13 +111,13 @@ public abstract class eu extends ag.a {
             try {
                 try {
                     File file = new File(context.getFilesDir(), "push_cdata.lock");
-                    x.m879a(file);
+                    x.m878a(file);
                     randomAccessFile = new RandomAccessFile(file, "rw");
                     try {
                         FileLock fileLockLock = randomAccessFile.getChannel().lock();
                         try {
                             File file2 = new File(context.getFilesDir(), "push_cdata.data");
-                            if (w.m878a(file2)) {
+                            if (w.m877a(file2)) {
                                 bufferedOutputStream = new BufferedOutputStream(new FileOutputStream(file2, true));
                                 try {
                                     bufferedOutputStream.write(aa.a(bArrB.length));

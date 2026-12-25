@@ -1,36 +1,27 @@
 .class public final LF1/b;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LF1/y;
 
 
 # instance fields
-.field public a:Ljava/util/List;
-
-.field public b:LF1/z;
-
-.field public c:I
-
-.field public d:I
-
-.field public synthetic e:Ljava/lang/Object;
-
-.field public final synthetic f:LF1/c;
-
-.field public g:I
+.field public final a:I
 
 
 # direct methods
-.method public constructor <init>(LF1/c;LEe/c;)V
+.method public constructor <init>(I)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, LF1/b;->f:LF1/c;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
-
     .line 4
+    iput p1, p0, LF1/b;->a:I
+
     .line 5
     .line 6
     return-void
@@ -38,40 +29,110 @@
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 3
 
     .line 1
-    iput-object p1, p0, LF1/b;->e:Ljava/lang/Object;
+    const/4 v0, 0x1
 
     .line 2
-    .line 3
-    iget p1, p0, LF1/b;->g:I
+    if-ne p0, p1, :cond_0
 
+    .line 3
     .line 4
+    return v0
+
     .line 5
-    const/high16 v0, -0x80000000
+    :cond_0
+    instance-of v1, p1, LF1/b;
 
     .line 6
     .line 7
-    or-int/2addr p1, v0
+    const/4 v2, 0x0
 
     .line 8
-    iput p1, p0, LF1/b;->g:I
+    if-nez v1, :cond_1
 
     .line 9
     .line 10
-    iget-object p1, p0, LF1/b;->f:LF1/c;
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, LF1/b;
+
+    .line 12
+    .line 13
+    iget v1, p0, LF1/b;->a:I
+
+    .line 14
+    .line 15
+    iget p1, p1, LF1/b;->a:I
+
+    .line 16
+    .line 17
+    if-eq v1, p1, :cond_2
+
+    .line 18
+    .line 19
+    return v2
+
+    .line 20
+    :cond_2
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, LF1/b;->a:I
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Integer;->hashCode(I)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "AndroidFontResolveInterceptor(fontWeightAdjustment="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, LF1/b;->a:I
+
+    .line 9
+    .line 10
+    const/16 v2, 0x29
 
     .line 11
     .line 12
-    invoke-virtual {p1, p0}, LF1/c;->a(LEe/c;)Ljava/lang/Object;
+    invoke-static {v0, v1, v2}, LZ/a;->n(Ljava/lang/StringBuilder;IC)Ljava/lang/String;
 
     .line 13
     .line 14
     .line 15
-    move-result-object p1
+    move-result-object v0
 
     .line 16
-    return-object p1
+    return-object v0
 .end method

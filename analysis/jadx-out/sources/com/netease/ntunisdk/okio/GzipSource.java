@@ -6,7 +6,7 @@ import java.io.IOException;
 import java.util.zip.CRC32;
 import java.util.zip.Inflater;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class GzipSource implements Source {
     private static final byte FCOMMENT = 4;
@@ -34,9 +34,9 @@ public final class GzipSource implements Source {
         this.inflaterSource = new InflaterSource(bufferedSourceBuffer, inflater);
     }
 
-    private void checkEqual(String str, int i10, int i11) throws IOException {
-        if (i11 != i10) {
-            throw new IOException(String.format("%s: actual 0x%08x != expected 0x%08x", str, Integer.valueOf(i11), Integer.valueOf(i10)));
+    private void checkEqual(String str, int i7, int i10) throws IOException {
+        if (i10 != i7) {
+            throw new IOException(String.format("%s: actual 0x%08x != expected 0x%08x", str, Integer.valueOf(i10), Integer.valueOf(i7)));
         }
     }
 
@@ -95,18 +95,18 @@ public final class GzipSource implements Source {
     private void updateCrc(Buffer buffer, long j, long j10) {
         Segment segment = buffer.head;
         while (true) {
-            int i10 = segment.limit;
-            int i11 = segment.pos;
-            if (j < i10 - i11) {
+            int i7 = segment.limit;
+            int i10 = segment.pos;
+            if (j < i7 - i10) {
                 break;
             }
-            j -= (long) (i10 - i11);
+            j -= (long) (i7 - i10);
             segment = segment.next;
         }
         while (j10 > 0) {
-            int i12 = (int) (((long) segment.pos) + j);
-            int iMin = (int) Math.min(segment.limit - i12, j10);
-            this.crc.update(segment.data, i12, iMin);
+            int i11 = (int) (((long) segment.pos) + j);
+            int iMin = (int) Math.min(segment.limit - i11, j10);
+            this.crc.update(segment.data, i11, iMin);
             j10 -= (long) iMin;
             segment = segment.next;
             j = 0;

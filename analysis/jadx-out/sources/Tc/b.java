@@ -1,29 +1,20 @@
 package Tc;
 
-import Bf.m;
-import Bf.n;
-import Bf.z;
+import Yc.c;
+import p005a4.g;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class b extends a {
+public final class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public long f13137a;
+    public final g f13653a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f13138b;
+    public final c f13654b;
 
-    public final void a(z zVar) {
-        Boolean boolE;
-        Long lJ;
-        m mVar = (m) zVar.get("action");
-        if (mVar != null) {
-            n.i(mVar);
-        }
-        m mVar2 = (m) zVar.get("cursor_type");
-        this.f13137a = (mVar2 == null || (lJ = n.j(n.i(mVar2))) == null) ? 32512L : lJ.longValue();
-        m mVar3 = (m) zVar.get("obsoleted");
-        this.f13138b = (mVar3 == null || (boolE = n.e(n.i(mVar3))) == null) ? false : boolE.booleanValue();
+    public b(c cVar, g gVar) {
+        this.f13653a = gVar;
+        this.f13654b = cVar;
     }
 }

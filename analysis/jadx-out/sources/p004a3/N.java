@@ -1,75 +1,98 @@
 package p004a3;
 
-import Oe.k;
-import Z.AbstractC0978a;
 import android.os.Bundle;
-import java.io.Serializable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class N extends O {
+public abstract class N {
 
-    /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public final Class f17058r;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public static final H f17556b;
 
-    public N(Class cls) {
-        super(true);
-        if (!Serializable.class.isAssignableFrom(cls)) {
-            throw new IllegalArgumentException((cls + " does not implement Serializable.").toString());
-        }
-        if (!cls.isEnum()) {
-            this.f17058r = cls;
-            return;
-        }
-        throw new IllegalArgumentException((cls + " is an Enum. You should use EnumType instead.").toString());
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public static final H f17557c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public static final G f17558d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public static final G f17559e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public static final H f17560f;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public static final G f17561g;
+
+    /* JADX INFO: renamed from: h, reason: collision with root package name */
+    public static final G f17562h;
+
+    /* JADX INFO: renamed from: i, reason: collision with root package name */
+    public static final H f17563i;
+    public static final G j;
+    public static final G k;
+
+    /* JADX INFO: renamed from: l, reason: collision with root package name */
+    public static final H f17564l;
+
+    /* JADX INFO: renamed from: m, reason: collision with root package name */
+    public static final G f17565m;
+
+    /* JADX INFO: renamed from: n, reason: collision with root package name */
+    public static final G f17566n;
+
+    /* JADX INFO: renamed from: o, reason: collision with root package name */
+    public static final H f17567o;
+
+    /* JADX INFO: renamed from: p, reason: collision with root package name */
+    public static final G f17568p;
+
+    /* JADX INFO: renamed from: q, reason: collision with root package name */
+    public static final G f17569q;
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final boolean f17570a;
+
+    static {
+        boolean z = false;
+        f17556b = new H(z, 2);
+        int i7 = 4;
+        f17557c = new H(z, i7);
+        boolean z2 = true;
+        f17558d = new G(z2, i7);
+        f17559e = new G(z2, 5);
+        f17560f = new H(z, 3);
+        f17561g = new G(z2, 6);
+        f17562h = new G(z2, 7);
+        f17563i = new H(z, 1);
+        j = new G(z2, 2);
+        k = new G(z2, 3);
+        int i10 = 0;
+        f17564l = new H(z, i10);
+        f17565m = new G(z2, i10);
+        f17566n = new G(z2, 1);
+        f17567o = new H(z2, 5);
+        f17568p = new G(z2, 8);
+        f17569q = new G(z2, 9);
     }
 
-    @Override // p004a3.O
-    public final Object a(Bundle bundle, String str) {
-        return (Serializable) AbstractC0978a.j(bundle, "bundle", str, "key", str);
+    public N(boolean z) {
+        this.f17570a = z;
     }
 
-    @Override // p004a3.O
-    public String b() {
-        return this.f17058r.getName();
+    public abstract Object a(Bundle bundle, String str);
+
+    public abstract String b();
+
+    public Object c(Object obj, String str) {
+        return d(str);
     }
 
-    @Override // p004a3.O
-    public final void e(String str, Bundle bundle, Object obj) {
-        Serializable serializable = (Serializable) obj;
-        k.e(str, "key");
-        k.e(serializable, "value");
-        this.f17058r.cast(serializable);
-        bundle.putSerializable(str, serializable);
-    }
+    public abstract Object d(String str);
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof N)) {
-            return false;
-        }
-        return k.a(this.f17058r, ((N) obj).f17058r);
-    }
+    public abstract void e(String str, Bundle bundle, Object obj);
 
-    @Override // p004a3.O
-    /* JADX INFO: renamed from: f, reason: merged with bridge method [inline-methods] */
-    public Serializable d(String str) {
-        k.e(str, "value");
-        throw new UnsupportedOperationException("Serializables don't support default values.");
-    }
-
-    public final int hashCode() {
-        return this.f17058r.hashCode();
-    }
-
-    public N(int i10, Class cls) {
-        super(false);
-        if (Serializable.class.isAssignableFrom(cls)) {
-            this.f17058r = cls;
-            return;
-        }
-        throw new IllegalArgumentException((cls + " does not implement Serializable.").toString());
+    public final String toString() {
+        return b();
     }
 }

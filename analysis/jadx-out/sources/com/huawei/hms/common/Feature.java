@@ -6,7 +6,7 @@ import com.huawei.hms.common.internal.Objects;
 import com.huawei.hms.common.internal.safeparcel.AbstractSafeParcelable;
 import com.huawei.hms.common.internal.safeparcel.SafeParcelWriter;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Deprecated
 public class Feature extends AbstractSafeParcelable {
@@ -51,7 +51,7 @@ public class Feature extends AbstractSafeParcelable {
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         if (parcel == null) {
             return;
         }
@@ -62,9 +62,9 @@ public class Feature extends AbstractSafeParcelable {
         SafeParcelWriter.finishObjectHeader(parcel, iBeginObjectHeader);
     }
 
-    public Feature(String str, int i10, long j) {
+    public Feature(String str, int i7, long j) {
         this.name = str;
-        this.serviceVersion = i10;
+        this.serviceVersion = i7;
         this.apiVersion = j;
     }
 }

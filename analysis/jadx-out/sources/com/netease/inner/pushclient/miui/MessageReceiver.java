@@ -4,6 +4,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.text.TextUtils;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.inner.pushclient.PushClientReceiver;
 import com.netease.inner.pushclient.PushManager;
 import com.netease.push.utils.NotifyMessageImpl;
@@ -22,9 +23,8 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import org.json.JSONObject;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MessageReceiver extends PushMessageReceiver {
     private static final String TAG = "NGPush_MIUI_MessageReceiver";
@@ -213,9 +213,9 @@ public class MessageReceiver extends PushMessageReceiver {
         }
         this.mStartTime = str3;
         this.mEndTime = str2;
-        StringBuilder sbL = c0.l(new StringBuilder("mStartTime="), this.mStartTime, str, "mEndTime=");
-        sbL.append(this.mEndTime);
-        PushLog.d(str, sbL.toString());
+        StringBuilder sbK = e.k(new StringBuilder("mStartTime="), this.mStartTime, str, "mEndTime=");
+        sbK.append(this.mEndTime);
+        PushLog.d(str, sbK.toString());
     }
 
     /* JADX WARN: Code duplicated, block: B:7:0x0046  */
@@ -287,9 +287,9 @@ public class MessageReceiver extends PushMessageReceiver {
             String next2 = it2.next();
             Iterator<String> it3 = it2;
             String str8 = TAG;
-            StringBuilder sbK = c0.k("MiPushMessage key=", next2, "MiPushMessage value=");
-            sbK.append(extra2.get(next2));
-            PushLog.d(str8, sbK.toString());
+            StringBuilder sbJ = e.j("MiPushMessage key=", next2, "MiPushMessage value=");
+            sbJ.append(extra2.get(next2));
+            PushLog.d(str8, sbJ.toString());
             it2 = it3;
         }
         String str9 = TAG;

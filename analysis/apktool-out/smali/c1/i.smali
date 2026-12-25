@@ -1,6 +1,6 @@
 .class public final Lc1/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lc1/d;
@@ -231,18 +231,7 @@
 
 
 # virtual methods
-.method public final A()F
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lc1/i;->t:F
-
-    .line 2
-    .line 3
-    return v0
-.end method
-
-.method public final B(Z)V
+.method public final A(Z)V
     .locals 3
 
     .line 1
@@ -311,7 +300,7 @@
     return-void
 .end method
 
-.method public final C()F
+.method public final B()F
     .locals 1
 
     .line 1
@@ -322,7 +311,7 @@
     return v0
 .end method
 
-.method public final D(I)V
+.method public final C(I)V
     .locals 0
 
     .line 1
@@ -338,7 +327,7 @@
     return-void
 .end method
 
-.method public final E(F)V
+.method public final D(F)V
     .locals 1
 
     .line 1
@@ -358,7 +347,7 @@
     return-void
 .end method
 
-.method public final F(J)V
+.method public final E(J)V
     .locals 2
 
     .line 1
@@ -396,6 +385,129 @@
     .line 17
     .line 18
     :cond_0
+    return-void
+.end method
+
+.method public final F(LN1/c;LN1/m;Lc1/b;LBg/D;)V
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lc1/i;->d:Landroidx/compose/ui/graphics/layer/ViewLayer;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v1
+
+    .line 7
+    iget-object v2, p0, Lc1/i;->b:Landroidx/compose/ui/graphics/layer/view/DrawChildContainer;
+
+    .line 8
+    .line 9
+    if-nez v1, :cond_0
+
+    .line 10
+    .line 11
+    invoke-virtual {v2, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+
+    .line 12
+    .line 13
+    .line 14
+    :cond_0
+    iput-object p1, v0, Landroidx/compose/ui/graphics/layer/ViewLayer;->g:LN1/c;
+
+    .line 15
+    .line 16
+    iput-object p2, v0, Landroidx/compose/ui/graphics/layer/ViewLayer;->h:LN1/m;
+
+    .line 17
+    .line 18
+    iput-object p4, v0, Landroidx/compose/ui/graphics/layer/ViewLayer;->i:LPe/d;
+
+    .line 19
+    .line 20
+    iput-object p3, v0, Landroidx/compose/ui/graphics/layer/ViewLayer;->j:Lc1/b;
+
+    .line 21
+    .line 22
+    invoke-virtual {v0}, Landroid/view/View;->isAttachedToWindow()Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result p1
+
+    .line 26
+    if-eqz p1, :cond_1
+
+    .line 27
+    .line 28
+    const/4 p1, 0x4
+
+    .line 29
+    invoke-virtual {v0, p1}, Landroid/view/View;->setVisibility(I)V
+
+    .line 30
+    .line 31
+    .line 32
+    const/4 p1, 0x0
+
+    .line 33
+    invoke-virtual {v0, p1}, Landroid/view/View;->setVisibility(I)V
+
+    .line 34
+    .line 35
+    .line 36
+    :try_start_0
+    iget-object p1, p0, Lc1/i;->c:LZ0/q;
+
+    .line 37
+    .line 38
+    sget-object p2, Lc1/i;->B:Lc1/h;
+
+    .line 39
+    .line 40
+    iget-object p3, p1, LZ0/q;->a:LZ0/b;
+
+    .line 41
+    .line 42
+    iget-object p4, p3, LZ0/b;->a:Landroid/graphics/Canvas;
+
+    .line 43
+    .line 44
+    iput-object p2, p3, LZ0/b;->a:Landroid/graphics/Canvas;
+
+    .line 45
+    .line 46
+    invoke-virtual {v0}, Landroid/view/View;->getDrawingTime()J
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-wide v3
+
+    .line 50
+    invoke-virtual {v2, p3, v0, v3, v4}, Landroidx/compose/ui/graphics/layer/view/DrawChildContainer;->a(LZ0/p;Landroid/view/View;J)V
+
+    .line 51
+    .line 52
+    .line 53
+    iget-object p1, p1, LZ0/q;->a:LZ0/b;
+
+    .line 54
+    .line 55
+    iput-object p4, p1, LZ0/b;->a:Landroid/graphics/Canvas;
+    :try_end_0
+    .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 56
+    .line 57
+    :catch_0
+    :cond_1
     return-void
 .end method
 
@@ -1015,130 +1127,7 @@
     return-void
 .end method
 
-.method public final i(LN1/c;LN1/m;Lc1/b;LQ/d;)V
-    .locals 5
-
-    .line 1
-    iget-object v0, p0, Lc1/i;->d:Landroidx/compose/ui/graphics/layer/ViewLayer;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroid/view/View;->getParent()Landroid/view/ViewParent;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v1
-
-    .line 7
-    iget-object v2, p0, Lc1/i;->b:Landroidx/compose/ui/graphics/layer/view/DrawChildContainer;
-
-    .line 8
-    .line 9
-    if-nez v1, :cond_0
-
-    .line 10
-    .line 11
-    invoke-virtual {v2, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
-
-    .line 12
-    .line 13
-    .line 14
-    :cond_0
-    iput-object p1, v0, Landroidx/compose/ui/graphics/layer/ViewLayer;->g:LN1/c;
-
-    .line 15
-    .line 16
-    iput-object p2, v0, Landroidx/compose/ui/graphics/layer/ViewLayer;->h:LN1/m;
-
-    .line 17
-    .line 18
-    iput-object p4, v0, Landroidx/compose/ui/graphics/layer/ViewLayer;->i:LNe/d;
-
-    .line 19
-    .line 20
-    iput-object p3, v0, Landroidx/compose/ui/graphics/layer/ViewLayer;->j:Lc1/b;
-
-    .line 21
-    .line 22
-    invoke-virtual {v0}, Landroid/view/View;->isAttachedToWindow()Z
-
-    .line 23
-    .line 24
-    .line 25
-    move-result p1
-
-    .line 26
-    if-eqz p1, :cond_1
-
-    .line 27
-    .line 28
-    const/4 p1, 0x4
-
-    .line 29
-    invoke-virtual {v0, p1}, Landroid/view/View;->setVisibility(I)V
-
-    .line 30
-    .line 31
-    .line 32
-    const/4 p1, 0x0
-
-    .line 33
-    invoke-virtual {v0, p1}, Landroid/view/View;->setVisibility(I)V
-
-    .line 34
-    .line 35
-    .line 36
-    :try_start_0
-    iget-object p1, p0, Lc1/i;->c:LZ0/q;
-
-    .line 37
-    .line 38
-    sget-object p2, Lc1/i;->B:Lc1/h;
-
-    .line 39
-    .line 40
-    iget-object p3, p1, LZ0/q;->a:LZ0/b;
-
-    .line 41
-    .line 42
-    iget-object p4, p3, LZ0/b;->a:Landroid/graphics/Canvas;
-
-    .line 43
-    .line 44
-    iput-object p2, p3, LZ0/b;->a:Landroid/graphics/Canvas;
-
-    .line 45
-    .line 46
-    invoke-virtual {v0}, Landroid/view/View;->getDrawingTime()J
-
-    .line 47
-    .line 48
-    .line 49
-    move-result-wide v3
-
-    .line 50
-    invoke-virtual {v2, p3, v0, v3, v4}, Landroidx/compose/ui/graphics/layer/view/DrawChildContainer;->a(LZ0/p;Landroid/view/View;J)V
-
-    .line 51
-    .line 52
-    .line 53
-    iget-object p1, p1, LZ0/q;->a:LZ0/b;
-
-    .line 54
-    .line 55
-    iput-object p4, p1, LZ0/b;->a:Landroid/graphics/Canvas;
-    :try_end_0
-    .catch Ljava/lang/ClassCastException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 56
-    .line 57
-    :catch_0
-    :cond_1
-    return-void
-.end method
-
-.method public final j()V
+.method public final i()V
     .locals 2
 
     .line 1
@@ -1158,7 +1147,7 @@
     return-void
 .end method
 
-.method public final k()I
+.method public final j()I
     .locals 1
 
     .line 1
@@ -1169,7 +1158,7 @@
     return v0
 .end method
 
-.method public final l()LZ0/l;
+.method public final k()LZ0/l;
     .locals 1
 
     .line 1
@@ -1179,7 +1168,7 @@
     return-object v0
 .end method
 
-.method public final m(F)V
+.method public final l(F)V
     .locals 1
 
     .line 1
@@ -1199,7 +1188,7 @@
     return-void
 .end method
 
-.method public final n(IIJ)V
+.method public final m(IIJ)V
     .locals 5
 
     .line 1
@@ -1379,7 +1368,7 @@
     return-void
 .end method
 
-.method public final o()F
+.method public final n()F
     .locals 1
 
     .line 1
@@ -1390,7 +1379,7 @@
     return v0
 .end method
 
-.method public final q()F
+.method public final p()F
     .locals 1
 
     .line 1
@@ -1401,7 +1390,7 @@
     return v0
 .end method
 
-.method public final r(J)V
+.method public final q(J)V
     .locals 7
 
     .line 1
@@ -1573,7 +1562,7 @@
     return-void
 .end method
 
-.method public final s()J
+.method public final r()J
     .locals 2
 
     .line 1
@@ -1584,7 +1573,7 @@
     return-wide v0
 .end method
 
-.method public final t(F)V
+.method public final s(F)V
     .locals 1
 
     .line 1
@@ -1604,7 +1593,7 @@
     return-void
 .end method
 
-.method public final u()F
+.method public final t()F
     .locals 1
 
     .line 1
@@ -1615,7 +1604,7 @@
     return v0
 .end method
 
-.method public final v()J
+.method public final u()J
     .locals 2
 
     .line 1
@@ -1626,7 +1615,7 @@
     return-wide v0
 .end method
 
-.method public final w(J)V
+.method public final v(J)V
     .locals 2
 
     .line 1
@@ -1658,7 +1647,7 @@
     move-result p1
 
     .line 15
-    invoke-static {v0, p1}, Lc;->B(Landroid/view/View;I)V
+    invoke-static {v0, p1}, Lc;->A(Landroid/view/View;I)V
 
     .line 16
     .line 17
@@ -1667,7 +1656,7 @@
     return-void
 .end method
 
-.method public final x()V
+.method public final w()V
     .locals 2
 
     .line 1
@@ -1709,7 +1698,7 @@
     return-void
 .end method
 
-.method public final y(F)V
+.method public final x(F)V
     .locals 1
 
     .line 1
@@ -1729,7 +1718,7 @@
     return-void
 .end method
 
-.method public final z()F
+.method public final y()F
     .locals 2
 
     .line 1
@@ -1767,5 +1756,16 @@
     div-float/2addr v0, v1
 
     .line 17
+    return v0
+.end method
+
+.method public final z()F
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lc1/i;->t:F
+
+    .line 2
+    .line 3
     return v0
 .end method

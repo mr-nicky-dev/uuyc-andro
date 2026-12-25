@@ -16,40 +16,40 @@ public class c implements Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public c[] newArray(int i10) {
-            return new c[i10];
+        public c[] newArray(int i7) {
+            return new c[i7];
         }
     };
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private MessageV3 f27002a;
+    private MessageV3 f26231a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f27003b;
+    private String f26232b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private int f27004c;
+    private int f26233c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private int f27005d;
+    private int f26234d;
 
     public c(Parcel parcel) {
-        this.f27002a = (MessageV3) parcel.readParcelable(MessageV3.class.getClassLoader());
-        this.f27003b = parcel.readString();
-        this.f27004c = parcel.readInt();
-        this.f27005d = parcel.readInt();
+        this.f26231a = (MessageV3) parcel.readParcelable(MessageV3.class.getClassLoader());
+        this.f26232b = parcel.readString();
+        this.f26233c = parcel.readInt();
+        this.f26234d = parcel.readInt();
     }
 
     public MessageV3 a() {
-        return this.f27002a;
+        return this.f26231a;
     }
 
     public int b() {
-        return this.f27004c;
+        return this.f26233c;
     }
 
     public int c() {
-        return this.f27005d;
+        return this.f26234d;
     }
 
     @Override // android.os.Parcelable
@@ -59,36 +59,36 @@ public class c implements Parcelable {
 
     public String toString() {
         StringBuilder sb2 = new StringBuilder("NotificationState{messageV3=");
-        sb2.append(this.f27002a);
+        sb2.append(this.f26231a);
         sb2.append(", notificationPkg='");
-        sb2.append(this.f27003b);
+        sb2.append(this.f26232b);
         sb2.append("', notificationId='");
-        sb2.append(this.f27004c);
+        sb2.append(this.f26233c);
         sb2.append("', state='");
-        return AbstractC0055b.n(sb2, "'}", this.f27005d);
+        return AbstractC0055b.n(sb2, "'}", this.f26234d);
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
-        parcel.writeParcelable(this.f27002a, i10);
-        parcel.writeString(this.f27003b);
-        parcel.writeInt(this.f27004c);
-        parcel.writeInt(this.f27005d);
+    public void writeToParcel(Parcel parcel, int i7) {
+        parcel.writeParcelable(this.f26231a, i7);
+        parcel.writeString(this.f26232b);
+        parcel.writeInt(this.f26233c);
+        parcel.writeInt(this.f26234d);
     }
 
     public c(MessageV3 messageV3) {
-        this.f27002a = messageV3;
+        this.f26231a = messageV3;
     }
 
-    public void a(int i10) {
-        this.f27004c = i10;
+    public void a(int i7) {
+        this.f26233c = i7;
     }
 
-    public void b(int i10) {
-        this.f27005d = i10;
+    public void b(int i7) {
+        this.f26234d = i7;
     }
 
     public void a(String str) {
-        this.f27003b = str;
+        this.f26232b = str;
     }
 }

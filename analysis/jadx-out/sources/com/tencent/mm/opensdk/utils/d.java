@@ -14,16 +14,16 @@ import java.util.concurrent.TimeUnit;
 public final class d {
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    public static Context f30336D;
+    public static Context f29553D;
 
     public static class a {
 
         /* JADX INFO: renamed from: E, reason: collision with root package name */
-        public static ThreadPoolExecutor f30337E;
+        public static ThreadPoolExecutor f29554E;
 
         static {
             ThreadPoolExecutor threadPoolExecutor = new ThreadPoolExecutor(5, 9, 30L, TimeUnit.SECONDS, new LinkedBlockingDeque());
-            f30337E = threadPoolExecutor;
+            f29554E = threadPoolExecutor;
             threadPoolExecutor.allowCoreThreadTimeOut(true);
         }
     }
@@ -85,7 +85,7 @@ public final class d {
     }
 
     public static ThreadPoolExecutor b() {
-        return a.f30337E;
+        return a.f29554E;
     }
 
     public static int c(String str) {
@@ -108,21 +108,21 @@ public final class d {
         if (file.exists()) {
             return (int) file.length();
         }
-        if (f30336D != null && str.startsWith("content")) {
+        if (f29553D != null && str.startsWith("content")) {
             try {
-                return a(f30336D.getContentResolver(), Uri.parse(str));
+                return a(f29553D.getContentResolver(), Uri.parse(str));
             } catch (Exception unused) {
             }
         }
         return 0;
     }
 
-    public static boolean a(int i10) {
-        return i10 == 36 || i10 == 46;
+    public static boolean a(int i7) {
+        return i7 == 36 || i7 == 46;
     }
 
-    public static boolean b(int i10) {
-        return i10 == 101;
+    public static boolean b(int i7) {
+        return i7 == 101;
     }
 
     public static boolean b(String str) {

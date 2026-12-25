@@ -15,11 +15,11 @@ public class b {
             byte[] bArrDigest = MessageDigest.getInstance(HashUtil.Algorithm.MD5).digest(str.getBytes());
             StringBuilder sb2 = new StringBuilder();
             for (byte b4 : bArrDigest) {
-                int i10 = b4 & 255;
-                if (i10 < 16) {
+                int i7 = b4 & 255;
+                if (i7 < 16) {
                     sb2.append(0);
                 }
-                sb2.append(Integer.toHexString(i10));
+                sb2.append(Integer.toHexString(i7));
             }
             return sb2.toString();
         } catch (NoSuchAlgorithmException e5) {

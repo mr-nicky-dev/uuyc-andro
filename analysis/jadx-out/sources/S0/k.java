@@ -1,15 +1,15 @@
 package S0;
 
-import p250r1.F;
+import p249r1.F;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class k extends F implements n {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Ne.g f12597c;
+    public final Pe.g f12644c;
 
-    public k(Ne.g gVar) {
-        this.f12597c = gVar;
+    public k(Pe.g gVar) {
+        this.f12644c = gVar;
     }
 }

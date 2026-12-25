@@ -1,17 +1,19 @@
 .class public final Lr1/i0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lr1/B0;
+.implements LP0/f;
 
 
 # instance fields
-.field public final a:LG1/v;
+.field public final synthetic a:LP0/g;
+
+.field public final b:Lr1/j0;
 
 
 # direct methods
-.method public constructor <init>(LG1/v;)V
+.method public constructor <init>(LP0/g;Lr1/j0;)V
     .locals 0
 
     .line 1
@@ -20,72 +22,91 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lr1/i0;->a:LG1/v;
+    iput-object p1, p0, Lr1/i0;->a:LP0/g;
 
     .line 5
     .line 6
+    iput-object p2, p0, Lr1/i0;->b:Lr1/j0;
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
+.method public final b(Ljava/lang/Object;)Z
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lr1/i0;->a:LG1/v;
+    iget-object v0, p0, Lr1/i0;->a:LP0/g;
 
     .line 2
     .line 3
-    iget-object v0, v0, LG1/v;->a:LG1/p;
+    invoke-virtual {v0, p1}, LP0/g;->b(Ljava/lang/Object;)Z
 
     .line 4
     .line 5
-    invoke-interface {v0}, LG1/p;->h()V
-
     .line 6
+    move-result p1
+
     .line 7
-    .line 8
-    return-void
+    return p1
 .end method
 
-.method public final b()V
-    .locals 2
+.method public final c()Ljava/util/Map;
+    .locals 1
 
     .line 1
-    iget-object v0, p0, Lr1/i0;->a:LG1/v;
+    iget-object v0, p0, Lr1/i0;->a:LP0/g;
 
     .line 2
     .line 3
-    iget-object v1, v0, LG1/v;->b:Ljava/util/concurrent/atomic/AtomicReference;
+    invoke-virtual {v0}, LP0/g;->c()Ljava/util/Map;
 
     .line 4
     .line 5
-    invoke-virtual {v1}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
-
     .line 6
+    move-result-object v0
+
     .line 7
-    .line 8
-    move-result-object v1
+    return-object v0
+.end method
 
-    .line 9
-    check-cast v1, LG1/A;
+.method public final d(Ljava/lang/String;)Ljava/lang/Object;
+    .locals 1
 
-    .line 10
-    .line 11
-    if-eqz v1, :cond_0
+    .line 1
+    iget-object v0, p0, Lr1/i0;->a:LP0/g;
 
-    .line 12
-    .line 13
-    iget-object v0, v0, LG1/v;->a:LG1/p;
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, LP0/g;->d(Ljava/lang/String;)Ljava/lang/Object;
 
-    .line 14
-    .line 15
-    invoke-interface {v0}, LG1/p;->c()V
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
 
-    .line 16
-    .line 17
-    .line 18
-    :cond_0
-    return-void
+    .line 7
+    return-object p1
+.end method
+
+.method public final e(Ljava/lang/String;LPe/a;)LP0/e;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lr1/i0;->a:LP0/g;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1, p2}, LP0/g;->e(Ljava/lang/String;LPe/a;)LP0/e;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    return-object p1
 .end method

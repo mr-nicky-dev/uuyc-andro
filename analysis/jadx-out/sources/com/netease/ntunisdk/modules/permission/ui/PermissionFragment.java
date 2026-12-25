@@ -17,7 +17,7 @@ import com.netease.ntunisdk.modules.permission.utils.PermissionUtils;
 import java.util.Arrays;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PermissionFragment extends Fragment {
     private static final String TAG = "PermissionFragment";
@@ -107,14 +107,14 @@ public class PermissionFragment extends Fragment {
     }
 
     @Override // android.app.Fragment
-    public void onActivityResult(int i10, int i11, Intent intent) {
-        super.onActivityResult(i10, i11, intent);
+    public void onActivityResult(int i7, int i10, Intent intent) {
+        super.onActivityResult(i7, i10, intent);
         LogModule.d(TAG, "Handle onActivityResult");
         if (TextUtils.isEmpty(this.permissionString)) {
             return;
         }
         String[] strArrSplit = this.permissionString.split(",");
-        if (i10 == 1336) {
+        if (i7 == 1336) {
             PermissionHandler permissionHandler = this.permissionHandlerMap.get(this.permissionString);
             int[] grantResults = PermissionUtils.getGrantResults(this.context, strArrSplit);
             if (permissionHandler != null) {
@@ -147,9 +147,9 @@ public class PermissionFragment extends Fragment {
     }
 
     @Override // android.app.Fragment
-    public void onRequestPermissionsResult(int i10, String[] strArr, int[] iArr) {
+    public void onRequestPermissionsResult(int i7, String[] strArr, int[] iArr) {
         PermissionHandler permissionHandler;
-        super.onRequestPermissionsResult(i10, strArr, iArr);
+        super.onRequestPermissionsResult(i7, strArr, iArr);
         LogModule.d(TAG, "Handle onRequestPermissionsResult");
         String[] permissionArray = new String[0];
         PermissionRequest permissionRequestProxy = null;
@@ -167,7 +167,7 @@ public class PermissionFragment extends Fragment {
             permissionArray = permissionHandler.getPermissionArray();
             permissionRequestProxy = permissionHandler.getPermissionRequestProxy();
         }
-        if (permissionRequestProxy == null || i10 != 1336) {
+        if (permissionRequestProxy == null || i7 != 1336) {
             return;
         }
         if (PermissionUtils.verifyPermissions(iArr)) {

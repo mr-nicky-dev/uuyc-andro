@@ -2,30 +2,30 @@ package com.cmic.sso.sdk.c.a;
 
 import android.text.TextUtils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class c implements b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private b f23267a;
+    private b f22497a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private com.cmic.sso.sdk.c.d.c f23268b;
+    private com.cmic.sso.sdk.c.d.c f22498b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final com.cmic.sso.sdk.c.b f23269c = new com.cmic.sso.sdk.c.b();
+    private final com.cmic.sso.sdk.c.b f22499c = new com.cmic.sso.sdk.c.b();
 
     public void b(final com.cmic.sso.sdk.c.c.c cVar, final com.cmic.sso.sdk.c.d.c cVar2, final com.cmic.sso.sdk.a aVar) {
-        if (this.f23267a != null) {
+        if (this.f22497a != null) {
             com.cmic.sso.sdk.c.d.c cVar3 = new com.cmic.sso.sdk.c.d.c() { // from class: com.cmic.sso.sdk.c.a.c.1
                 @Override // com.cmic.sso.sdk.c.d.c
                 public void a(com.cmic.sso.sdk.c.d.b bVar) {
                     if (bVar.d()) {
-                        c.this.b(c.this.f23269c.a(cVar, bVar, aVar), cVar2, aVar);
-                    } else if (TextUtils.isEmpty(c.this.f23269c.a())) {
+                        c.this.b(c.this.f22499c.a(cVar, bVar, aVar), cVar2, aVar);
+                    } else if (TextUtils.isEmpty(c.this.f22499c.a())) {
                         cVar2.a(bVar);
                     } else {
-                        c.this.b(c.this.f23269c.b(cVar, bVar, aVar), cVar2, aVar);
+                        c.this.b(c.this.f22499c.b(cVar, bVar, aVar), cVar2, aVar);
                     }
                 }
 
@@ -39,8 +39,8 @@ public class c implements b {
                     cVar2.a(aVar2);
                 }
             };
-            this.f23268b = cVar3;
-            this.f23267a.a(cVar, cVar3, aVar);
+            this.f22498b = cVar3;
+            this.f22497a.a(cVar, cVar3, aVar);
         }
     }
 
@@ -50,6 +50,6 @@ public class c implements b {
     }
 
     public void a(b bVar) {
-        this.f23267a = bVar;
+        this.f22497a = bVar;
     }
 }

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:state_pressed="true"
+        android:color="?attr/colorOnPrimary"
+        android:alpha="@dimen/po"/>
+    <item
+        android:state_focused="true"
+        android:color="?attr/colorOnPrimary"
+        android:alpha="@dimen/uv"/>
+    <item
+        android:color="?attr/colorOnPrimary"
+        android:alpha="@dimen/du"
+        android:state_hovered="true"/>
+    <item
+        android:color="?attr/colorOnPrimary"
+        android:alpha="@dimen/vc"/>
+</selector>

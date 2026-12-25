@@ -1,27 +1,28 @@
 .class public final Lr1/J;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Landroid/content/ComponentCallbacks2;
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic a:Lw1/d;
+.field public synthetic a:Ljava/lang/Object;
+
+.field public final synthetic b:Lr1/K;
+
+.field public c:I
 
 
 # direct methods
-.method public constructor <init>(Lw1/d;)V
+.method public constructor <init>(Lr1/K;LGe/c;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lr1/J;->b:Lr1/K;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lr1/J;->a:Lw1/d;
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
+    .line 4
     .line 5
     .line 6
     return-void
@@ -29,119 +30,44 @@
 
 
 # virtual methods
-.method public final onConfigurationChanged(Landroid/content/res/Configuration;)V
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
     .line 1
-    iget-object p1, p0, Lr1/J;->a:Lw1/d;
+    iput-object p1, p0, Lr1/J;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
-    monitor-enter p1
+    iget p1, p0, Lr1/J;->c:I
 
     .line 4
-    :try_start_0
-    iget-object v0, p1, Lw1/d;->a:LX/y;
-
     .line 5
+    const/high16 v0, -0x80000000
+
     .line 6
-    invoke-virtual {v0}, LX/y;->c()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
     .line 7
-    .line 8
-    .line 9
-    monitor-exit p1
+    or-int/2addr p1, v0
 
+    .line 8
+    iput p1, p0, Lr1/J;->c:I
+
+    .line 9
     .line 10
-    return-void
+    iget-object p1, p0, Lr1/J;->b:Lr1/K;
 
     .line 11
-    :catchall_0
-    move-exception v0
-
     .line 12
-    monitor-exit p1
+    const/4 v0, 0x0
 
     .line 13
-    throw v0
-.end method
+    invoke-virtual {p1, v0, p0}, Lr1/K;->a(LA0/C;LGe/c;)V
 
-.method public final onLowMemory()V
-    .locals 2
+    .line 14
+    .line 15
+    .line 16
+    sget-object p1, LFe/a;->a:LFe/a;
 
-    .line 1
-    iget-object v0, p0, Lr1/J;->a:Lw1/d;
-
-    .line 2
-    .line 3
-    monitor-enter v0
-
-    .line 4
-    :try_start_0
-    iget-object v1, v0, Lw1/d;->a:LX/y;
-
-    .line 5
-    .line 6
-    invoke-virtual {v1}, LX/y;->c()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 7
-    .line 8
-    .line 9
-    monitor-exit v0
-
-    .line 10
-    return-void
-
-    .line 11
-    :catchall_0
-    move-exception v1
-
-    .line 12
-    monitor-exit v0
-
-    .line 13
-    throw v1
-.end method
-
-.method public final onTrimMemory(I)V
-    .locals 1
-
-    .line 1
-    iget-object p1, p0, Lr1/J;->a:Lw1/d;
-
-    .line 2
-    .line 3
-    monitor-enter p1
-
-    .line 4
-    :try_start_0
-    iget-object v0, p1, Lw1/d;->a:LX/y;
-
-    .line 5
-    .line 6
-    invoke-virtual {v0}, LX/y;->c()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 7
-    .line 8
-    .line 9
-    monitor-exit p1
-
-    .line 10
-    return-void
-
-    .line 11
-    :catchall_0
-    move-exception v0
-
-    .line 12
-    monitor-exit p1
-
-    .line 13
-    throw v0
+    .line 17
+    .line 18
+    return-object p1
 .end method

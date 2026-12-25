@@ -1,151 +1,149 @@
 package V8;
 
-import B.AbstractC0111e;
-import N9.F;
-import Oc.p;
-import Oe.k;
-import Ua.AbstractC0814o;
-import Ua.C0800a;
-import Ua.C0801b;
-import Ua.C0802c;
-import Ua.C0803d;
-import Ua.C0823y;
-import Ua.C0824z;
-import Ua.D;
-import Ua.M;
-import Ua.O;
-import Ua.P;
-import Ua.Q;
-import Ua.S;
-import Ua.T;
-import X9.L;
-import p370ze.s;
+import Be.t;
+import P9.E;
+import Qc.q;
+import Qe.k;
+import Wa.AbstractC0847o;
+import Wa.C0833a;
+import Wa.C0834b;
+import Wa.C0835c;
+import Wa.C0836d;
+import Wa.C0856y;
+import Wa.C0857z;
+import Wa.D;
+import Wa.M;
+import Wa.O;
+import Wa.P;
+import Wa.Q;
+import Wa.S;
+import Wa.T;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class e implements Ra.c {
+public final class e implements Ta.c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final F f14469a;
+    public final E f14093a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final L f14470b;
+    public final Yd.b f14094b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final L f14471c;
+    public final Yd.b f14095c;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public a f14473e;
+    public a f14097e;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public float f14476h;
+    public float f14100h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public float f14477i;
+    public float f14101i;
     public float j;
     public float k;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final Ra.b f14472d = new Ra.b();
+    public final Ta.b f14096d = new Ta.b();
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public Object f14474f = s.f49141a;
+    public Object f14098f = t.f2604a;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final d f14475g = new d(this);
+    public final d f14099g = new d(this);
 
-    public e(F f10, L l10, L l11) {
-        this.f14469a = f10;
-        this.f14470b = l10;
-        this.f14471c = l11;
+    public e(E e5, Yd.b bVar, Yd.b bVar2) {
+        this.f14093a = e5;
+        this.f14094b = bVar;
+        this.f14095c = bVar2;
     }
 
     /* JADX WARN: Code duplicated, block: B:11:0x004e  */
     /* JADX WARN: Code duplicated, block: B:13:0x0052  */
     /* JADX WARN: Code duplicated, block: B:15:0x0059  */
     /* JADX WARN: Code duplicated, block: B:49:0x00f1  */
-    @Override // Ra.c
-    public final void a(AbstractC0814o abstractC0814o) {
-        C0802c c0802c;
-        Ra.b bVar = this.f14472d;
-        boolean z = bVar.f12523d;
-        boolean z2 = bVar.f12522c;
-        AbstractC0111e abstractC0111eA = bVar.a(abstractC0814o);
-        if (abstractC0111eA instanceof Ra.h) {
-            k.e("gesture detected: " + abstractC0814o + ", why: " + ((Ra.h) abstractC0111eA).f12541a + ", state=" + bVar, "message");
+    @Override // Ta.c
+    public final void c(AbstractC0847o abstractC0847o) {
+        C0835c c0835c;
+        Ta.b bVar = this.f14096d;
+        boolean z = bVar.f13609d;
+        boolean z2 = bVar.f13608c;
+        p321w7.c cVarA = bVar.a(abstractC0847o);
+        if (cVarA instanceof Ta.h) {
+            k.e("gesture detected: " + abstractC0847o + ", why: " + ((Ta.h) cVarA).f13627e + ", state=" + bVar, "message");
             return;
         }
-        boolean z10 = abstractC0814o instanceof C0824z;
+        boolean z10 = abstractC0847o instanceof C0857z;
         if (z10) {
-            C0824z c0824z = (C0824z) abstractC0814o;
-            if (c0824z.f13589a) {
-                this.f14476h = c0824z.f13590b;
-                this.f14477i = c0824z.f13591c;
-            } else if (abstractC0814o instanceof C0802c) {
-                c0802c = (C0802c) abstractC0814o;
-                if (c0802c.f13538a) {
-                    this.j = c0802c.f13539b;
-                    this.k = c0802c.f13540c;
+            C0857z c0857z = (C0857z) abstractC0847o;
+            if (c0857z.f14469a) {
+                this.f14100h = c0857z.f14470b;
+                this.f14101i = c0857z.f14471c;
+            } else if (abstractC0847o instanceof C0835c) {
+                c0835c = (C0835c) abstractC0847o;
+                if (c0835c.f14418a) {
+                    this.j = c0835c.f14419b;
+                    this.k = c0835c.f14420c;
                 }
             }
-        } else if (abstractC0814o instanceof C0802c) {
-            c0802c = (C0802c) abstractC0814o;
-            if (c0802c.f13538a) {
-                this.j = c0802c.f13539b;
-                this.k = c0802c.f13540c;
+        } else if (abstractC0847o instanceof C0835c) {
+            c0835c = (C0835c) abstractC0847o;
+            if (c0835c.f14418a) {
+                this.j = c0835c.f14419b;
+                this.k = c0835c.f14420c;
             }
         }
-        boolean z11 = abstractC0814o instanceof S;
-        F f10 = this.f14469a;
+        boolean z11 = abstractC0847o instanceof S;
+        E e5 = this.f14093a;
         if (z11) {
-            if (!z2 && !z && ((S) abstractC0814o).f13522a) {
-                new p("滚动").a();
+            if (!z2 && !z && ((S) abstractC0847o).f14402a) {
+                new q("滚动").a();
             }
-            k.e("gesture detected: " + abstractC0814o, "message");
-            f10.e(abstractC0814o);
+            k.e("gesture detected: " + abstractC0847o, "message");
+            e5.f(abstractC0847o);
             return;
         }
-        if (!(abstractC0814o instanceof C0801b)) {
-            if ((abstractC0814o instanceof C0823y) || (abstractC0814o instanceof C0800a) || (abstractC0814o instanceof C0802c) || z10 || (abstractC0814o instanceof M) || (abstractC0814o instanceof T) || (abstractC0814o instanceof Q) || (abstractC0814o instanceof P) || (abstractC0814o instanceof O) || (abstractC0814o instanceof D) || (abstractC0814o instanceof C0803d)) {
-                k.e("gesture detected: " + abstractC0814o, "message");
-                f10.e(abstractC0814o);
+        if (!(abstractC0847o instanceof C0834b)) {
+            if ((abstractC0847o instanceof C0856y) || (abstractC0847o instanceof C0833a) || (abstractC0847o instanceof C0835c) || z10 || (abstractC0847o instanceof M) || (abstractC0847o instanceof T) || (abstractC0847o instanceof Q) || (abstractC0847o instanceof P) || (abstractC0847o instanceof O) || (abstractC0847o instanceof D) || (abstractC0847o instanceof C0836d)) {
+                k.e("gesture detected: " + abstractC0847o, "message");
+                e5.f(abstractC0847o);
                 return;
             }
             return;
         }
-        C0801b c0801b = (C0801b) abstractC0814o;
-        if (bVar.f12520a) {
-            a(new C0824z(false, this.f14476h, this.f14477i, c0801b.f13535a, c0801b.f13536b, 0.0f, 0.0f));
+        C0834b c0834b = (C0834b) abstractC0847o;
+        if (bVar.f13606a) {
+            c(new C0857z(false, this.f14100h, this.f14101i, c0834b.f14415a, c0834b.f14416b, 0.0f, 0.0f));
         }
-        if (bVar.f12521b) {
-            a(new C0802c(false, this.j, this.k, c0801b.f13535a, c0801b.f13536b, 0.0f, 0.0f));
+        if (bVar.f13607b) {
+            c(new C0835c(false, this.j, this.k, c0834b.f14415a, c0834b.f14416b, 0.0f, 0.0f));
         }
-        int iOrdinal = c0801b.f13537c.ordinal();
+        int iOrdinal = c0834b.f14417c.ordinal();
         if (iOrdinal != 0) {
             if (iOrdinal == 1) {
-                for (Ra.d dVar : (Iterable) this.f14474f) {
-                    if (!(dVar instanceof Sa.f) || (dVar instanceof Sa.c)) {
+                for (Ta.d dVar : (Iterable) this.f14098f) {
+                    if (!(dVar instanceof Ua.f) || (dVar instanceof Ua.c)) {
                         dVar.d();
                     }
                 }
             } else if (iOrdinal != 2) {
                 if (iOrdinal != 3 && iOrdinal != 4) {
-                    throw new K4.a();
+                    throw new Ae.g();
                 }
                 while (r2.hasNext()) {
-                    if (!(dVar instanceof Sa.f)) {
+                    if (!(dVar instanceof Ua.f)) {
                     }
                     dVar.d();
                 }
             }
         }
-        k.e("gesture detected: " + abstractC0814o, "message");
-        f10.e(abstractC0814o);
+        k.e("gesture detected: " + abstractC0847o, "message");
+        e5.f(abstractC0847o);
     }
 
-    @Override // Ra.c
-    public final Ra.a f() {
-        Ra.b bVar = this.f14472d;
-        return new Ra.a(bVar.f12520a, bVar.f12521b, bVar.f12523d || bVar.f12522c);
+    @Override // Ta.c
+    public final Ta.a x() {
+        Ta.b bVar = this.f14096d;
+        return new Ta.a(bVar.f13606a, bVar.f13607b, bVar.f13609d || bVar.f13608c);
     }
 }

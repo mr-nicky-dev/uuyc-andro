@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/internal/util/n;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/app/Application$ActivityLifecycleCallbacks;
@@ -177,7 +177,7 @@
 
     .line 42
     .line 43
-    invoke-static {p2, v1}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v1}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 44
     .line 45
@@ -190,7 +190,7 @@
 
     .line 49
     .line 50
-    invoke-static {p3, v1}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v1}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 51
     .line 52
@@ -361,7 +361,7 @@
 
     .line 135
     .line 136
-    invoke-virtual {p2, v0, v1, p1}, Lio/sentry/android/core/r;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {p2, v0, v1, p1}, Lio/sentry/android/core/r;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 137
     .line 138
@@ -538,7 +538,7 @@
 
     .line 31
     .line 32
-    invoke-interface {v4, v2, v3, v1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v4, v2, v3, v1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 33
     .line 34

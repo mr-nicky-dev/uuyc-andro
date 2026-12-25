@@ -1,32 +1,20 @@
 .class public final Lgf/f;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public synthetic a:Ljava/lang/Object;
+.field public a:[Ljava/lang/Object;
 
-.field public final synthetic b:Lgf/h;
+.field public b:I
 
 .field public c:I
 
+.field public d:I
 
-# direct methods
-.method public constructor <init>(Lgf/h;LEe/c;)V
-    .locals 0
+.field public synthetic e:Ljava/lang/Object;
 
-    .line 1
-    iput-object p1, p0, Lgf/f;->b:Lgf/h;
-
-    .line 2
-    .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.field public f:I
 
 
 # virtual methods
@@ -34,11 +22,11 @@
     .locals 1
 
     .line 1
-    iput-object p1, p0, Lgf/f;->a:Ljava/lang/Object;
+    iput-object p1, p0, Lgf/f;->e:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget p1, p0, Lgf/f;->c:I
+    iget p1, p0, Lgf/f;->f:I
 
     .line 4
     .line 5
@@ -49,42 +37,20 @@
     or-int/2addr p1, v0
 
     .line 8
-    iput p1, p0, Lgf/f;->c:I
+    iput p1, p0, Lgf/f;->f:I
 
     .line 9
     .line 10
-    iget-object p1, p0, Lgf/f;->b:Lgf/h;
+    const/4 p1, 0x0
 
     .line 11
-    .line 12
-    invoke-static {p1, p0}, Lgf/h;->D(Lgf/h;LEe/c;)Ljava/lang/Object;
+    invoke-static {p1, p0}, Lgf/D;->D([Lgf/h0;LGe/c;)Ljava/lang/Object;
 
+    .line 12
     .line 13
     .line 14
-    .line 15
     move-result-object p1
 
-    .line 16
-    sget-object v0, LDe/a;->a:LDe/a;
-
-    .line 17
-    .line 18
-    if-ne p1, v0, :cond_0
-
-    .line 19
-    .line 20
+    .line 15
     return-object p1
-
-    .line 21
-    :cond_0
-    new-instance v0, Lgf/o;
-
-    .line 22
-    .line 23
-    invoke-direct {v0, p1}, Lgf/o;-><init>(Ljava/lang/Object;)V
-
-    .line 24
-    .line 25
-    .line 26
-    return-object v0
 .end method

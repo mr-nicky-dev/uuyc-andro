@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus$Serializer;
-.super Lda/g;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lfa/g;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -15,7 +15,7 @@
 
 .annotation system Ldalvik/annotation/Signature;
     value = {
-        "Lda/g;"
+        "Lfa/g;"
     }
 .end annotation
 
@@ -29,7 +29,7 @@
     .locals 1
 
     .line 1
-    sget v0, Lda/g;->$stable:I
+    sget v0, Lfa/g;->$stable:I
 
     .line 2
     .line 3
@@ -44,7 +44,7 @@
     .locals 2
 
     .line 1
-    invoke-static {}, Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;->getEntries()LFe/a;
+    invoke-static {}, Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;->getEntries()LHe/a;
 
     .line 2
     .line 3
@@ -56,7 +56,7 @@
 
     .line 6
     .line 7
-    invoke-direct {p0, v0, v1}, Lda/g;-><init>(LFe/a;Ljava/lang/Enum;)V
+    invoke-direct {p0, v0, v1}, Lfa/g;-><init>(LHe/a;Ljava/lang/Enum;)V
 
     .line 8
     .line 9

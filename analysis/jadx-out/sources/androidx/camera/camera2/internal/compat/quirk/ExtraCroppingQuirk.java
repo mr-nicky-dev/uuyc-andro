@@ -6,18 +6,18 @@ import android.util.Range;
 import android.util.Size;
 import java.util.HashMap;
 import java.util.Locale;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ExtraCroppingQuirk implements i0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final HashMap f18169a;
+    public static final HashMap f18708a;
 
     static {
         HashMap map = new HashMap();
-        f18169a = map;
+        f18708a = map;
         map.put("SM-T580", null);
         map.put("SM-J710MN", new Range(21, 26));
         map.put("SM-A320FL", null);
@@ -26,11 +26,11 @@ public class ExtraCroppingQuirk implements i0 {
         map.put("SM-G610M", new Range(21, 26));
     }
 
-    public static Size b(int i10) {
+    public static Size b(int i7) {
         if (!c()) {
             return null;
         }
-        int iL = AbstractC2594p.l(i10);
+        int iL = AbstractC2552p.l(i7);
         if (iL == 0) {
             return new Size(1920, 1080);
         }
@@ -50,7 +50,7 @@ public class ExtraCroppingQuirk implements i0 {
         String str = Build.MODEL;
         Locale locale = Locale.US;
         String upperCase = str.toUpperCase(locale);
-        HashMap map = f18169a;
+        HashMap map = f18708a;
         if (!map.containsKey(upperCase)) {
             return false;
         }

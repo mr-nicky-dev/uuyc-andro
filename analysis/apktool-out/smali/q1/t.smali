@@ -1,10 +1,10 @@
 .class public final Lq1/t;
 .super Lq1/e0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final R:LGf/l;
+.field public static final R:LIf/l;
 
 
 # instance fields
@@ -18,7 +18,7 @@
     .locals 3
 
     .line 1
-    invoke-static {}, LZ0/I;->f()LGf/l;
+    invoke-static {}, LZ0/I;->f()LIf/l;
 
     .line 2
     .line 3
@@ -34,7 +34,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {v0, v1, v2}, LGf/l;->s(J)V
+    invoke-virtual {v0, v1, v2}, LIf/l;->s(J)V
 
     .line 10
     .line 11
@@ -43,7 +43,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {v0, v1}, LGf/l;->z(F)V
+    invoke-virtual {v0, v1}, LIf/l;->z(F)V
 
     .line 15
     .line 16
@@ -51,12 +51,12 @@
     const/4 v1, 0x1
 
     .line 18
-    invoke-virtual {v0, v1}, LGf/l;->A(I)V
+    invoke-virtual {v0, v1}, LIf/l;->A(I)V
 
     .line 19
     .line 20
     .line 21
-    sput-object v0, Lq1/t;->R:LGf/l;
+    sput-object v0, Lq1/t;->R:LIf/l;
 
     .line 22
     .line 23
@@ -130,108 +130,6 @@
 
 
 # virtual methods
-.method public final B(J)Lo1/c0;
-    .locals 6
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Lo1/c0;->o0(J)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Lq1/e0;->o:Lq1/H;
-
-    .line 5
-    .line 6
-    invoke-virtual {v0}, Lq1/H;->L()LH0/e;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v1
-
-    .line 10
-    iget-object v2, v1, LH0/e;->a:[Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    iget v1, v1, LH0/e;->c:I
-
-    .line 13
-    .line 14
-    const/4 v3, 0x0
-
-    .line 15
-    :goto_0
-    if-ge v3, v1, :cond_0
-
-    .line 16
-    .line 17
-    aget-object v4, v2, v3
-
-    .line 18
-    .line 19
-    check-cast v4, Lq1/H;
-
-    .line 20
-    .line 21
-    invoke-virtual {v4}, Lq1/H;->z()Lq1/Z;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v4
-
-    .line 25
-    sget-object v5, Lq1/F;->c:Lq1/F;
-
-    .line 26
-    .line 27
-    iput-object v5, v4, Lq1/Z;->l:Lq1/F;
-
-    .line 28
-    .line 29
-    add-int/lit8 v3, v3, 0x1
-
-    .line 30
-    .line 31
-    goto :goto_0
-
-    .line 32
-    :cond_0
-    iget-object v1, v0, Lq1/H;->v:Lo1/P;
-
-    .line 33
-    .line 34
-    invoke-virtual {v0}, Lq1/H;->o()Ljava/util/List;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v0
-
-    .line 38
-    invoke-interface {v1, p0, v0, p1, p2}, Lo1/P;->d(Lo1/S;Ljava/util/List;J)Lo1/Q;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object p1
-
-    .line 42
-    invoke-virtual {p0, p1}, Lq1/e0;->s1(Lo1/Q;)V
-
-    .line 43
-    .line 44
-    .line 45
-    invoke-virtual {p0}, Lq1/e0;->k1()V
-
-    .line 46
-    .line 47
-    .line 48
-    return-object p0
-.end method
-
 .method public final U(I)I
     .locals 3
 
@@ -248,7 +146,7 @@
     move-result-object v0
 
     .line 7
-    invoke-virtual {v0}, LU3/c;->k()Lo1/P;
+    invoke-virtual {v0}, LU3/c;->x()Lo1/P;
 
     .line 8
     .line 9
@@ -264,11 +162,11 @@
 
     .line 14
     .line 15
-    iget-object v2, v0, Lq1/H;->E:Lga/f;
+    iget-object v2, v0, Lq1/H;->E:Lia/f;
 
     .line 16
     .line 17
-    iget-object v2, v2, Lga/f;->e:Ljava/lang/Object;
+    iget-object v2, v2, Lia/f;->e:Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -362,7 +260,7 @@
     move-result-object v0
 
     .line 7
-    invoke-virtual {v0}, LU3/c;->k()Lo1/P;
+    invoke-virtual {v0}, LU3/c;->x()Lo1/P;
 
     .line 8
     .line 9
@@ -378,11 +276,11 @@
 
     .line 14
     .line 15
-    iget-object v2, v0, Lq1/H;->E:Lga/f;
+    iget-object v2, v0, Lq1/H;->E:Lia/f;
 
     .line 16
     .line 17
-    iget-object v2, v2, Lga/f;->e:Ljava/lang/Object;
+    iget-object v2, v2, Lia/f;->e:Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -409,7 +307,7 @@
     return p1
 .end method
 
-.method public final e0(JFLNe/d;)V
+.method public final e0(JFLPe/d;)V
     .locals 6
 
     .line 1
@@ -428,7 +326,7 @@
     move-object v4, p4
 
     .line 6
-    invoke-virtual/range {v0 .. v5}, Lq1/e0;->p1(JFLNe/d;Lc1/b;)V
+    invoke-virtual/range {v0 .. v5}, Lq1/e0;->p1(JFLPe/d;Lc1/b;)V
 
     .line 7
     .line 8
@@ -713,11 +611,11 @@
     .line 110
     .line 111
     .line 112
-    iget-object v6, v5, Lq1/H;->E:Lga/f;
+    iget-object v6, v5, Lq1/H;->E:Lia/f;
 
     .line 113
     .line 114
-    iget-object v7, v6, Lga/f;->e:Ljava/lang/Object;
+    iget-object v7, v6, Lia/f;->e:Ljava/lang/Object;
 
     .line 115
     .line 116
@@ -733,7 +631,7 @@
     move-result-wide v7
 
     .line 122
-    iget-object v6, v6, Lga/f;->e:Ljava/lang/Object;
+    iget-object v6, v6, Lia/f;->e:Ljava/lang/Object;
 
     .line 123
     .line 124
@@ -847,11 +745,11 @@
 
     .line 173
     .line 174
-    iget-object v2, v10, Lq1/H;->E:Lga/f;
+    iget-object v2, v10, Lq1/H;->E:Lia/f;
 
     .line 175
     .line 176
-    iget-object v2, v2, Lga/f;->e:Ljava/lang/Object;
+    iget-object v2, v2, Lia/f;->e:Ljava/lang/Object;
 
     .line 177
     .line 178
@@ -1215,7 +1113,7 @@
     move-object v5, p4
 
     .line 6
-    invoke-virtual/range {v0 .. v5}, Lq1/e0;->p1(JFLNe/d;Lc1/b;)V
+    invoke-virtual/range {v0 .. v5}, Lq1/e0;->p1(JFLPe/d;Lc1/b;)V
 
     .line 7
     .line 8
@@ -1250,6 +1148,69 @@
     .line 22
     .line 23
     return-void
+.end method
+
+.method public final n(I)I
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lq1/e0;->o:Lq1/H;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Lq1/H;->E()LU3/c;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    invoke-virtual {v0}, LU3/c;->x()Lo1/P;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v1
+
+    .line 11
+    iget-object v0, v0, LU3/c;->b:Ljava/lang/Object;
+
+    .line 12
+    .line 13
+    check-cast v0, Lq1/H;
+
+    .line 14
+    .line 15
+    iget-object v2, v0, Lq1/H;->E:Lia/f;
+
+    .line 16
+    .line 17
+    iget-object v2, v2, Lia/f;->e:Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    check-cast v2, Lq1/e0;
+
+    .line 20
+    .line 21
+    invoke-virtual {v0}, Lq1/H;->o()Ljava/util/List;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
+
+    .line 25
+    invoke-interface {v1, v2, v0, p1}, Lo1/P;->h(Lo1/t;Ljava/util/List;I)I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result p1
+
+    .line 29
+    return p1
 .end method
 
 .method public final o1(LZ0/p;Lc1/b;)V
@@ -1392,14 +1353,14 @@
 
     .line 65
     .line 66
-    sget-object v8, Lq1/t;->R:LGf/l;
+    sget-object v8, Lq1/t;->R:LIf/l;
 
     .line 67
     .line 68
     move-object v3, p1
 
     .line 69
-    invoke-interface/range {v3 .. v8}, LZ0/p;->l(FFFFLGf/l;)V
+    invoke-interface/range {v3 .. v8}, LZ0/p;->j(FFFFLIf/l;)V
 
     .line 70
     .line 71
@@ -1408,7 +1369,7 @@
     return-void
 .end method
 
-.method public final s(I)I
+.method public final q(I)I
     .locals 3
 
     .line 1
@@ -1424,7 +1385,7 @@
     move-result-object v0
 
     .line 7
-    invoke-virtual {v0}, LU3/c;->k()Lo1/P;
+    invoke-virtual {v0}, LU3/c;->x()Lo1/P;
 
     .line 8
     .line 9
@@ -1440,74 +1401,11 @@
 
     .line 14
     .line 15
-    iget-object v2, v0, Lq1/H;->E:Lga/f;
+    iget-object v2, v0, Lq1/H;->E:Lia/f;
 
     .line 16
     .line 17
-    iget-object v2, v2, Lga/f;->e:Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    check-cast v2, Lq1/e0;
-
-    .line 20
-    .line 21
-    invoke-virtual {v0}, Lq1/H;->o()Ljava/util/List;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v0
-
-    .line 25
-    invoke-interface {v1, v2, v0, p1}, Lo1/P;->h(Lo1/t;Ljava/util/List;I)I
-
-    .line 26
-    .line 27
-    .line 28
-    move-result p1
-
-    .line 29
-    return p1
-.end method
-
-.method public final u(I)I
-    .locals 3
-
-    .line 1
-    iget-object v0, p0, Lq1/e0;->o:Lq1/H;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Lq1/H;->E()LU3/c;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    invoke-virtual {v0}, LU3/c;->k()Lo1/P;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v1
-
-    .line 11
-    iget-object v0, v0, LU3/c;->b:Ljava/lang/Object;
-
-    .line 12
-    .line 13
-    check-cast v0, Lq1/H;
-
-    .line 14
-    .line 15
-    iget-object v2, v0, Lq1/H;->E:Lga/f;
-
-    .line 16
-    .line 17
-    iget-object v2, v2, Lga/f;->e:Ljava/lang/Object;
+    iget-object v2, v2, Lia/f;->e:Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -1647,7 +1545,7 @@
 
     .line 51
     .line 52
-    invoke-virtual {v0}, Lq1/Z;->M()V
+    invoke-virtual {v0}, Lq1/Z;->L()V
 
     .line 53
     .line 54
@@ -1704,4 +1602,106 @@
     .line 78
     .line 79
     return p1
+.end method
+
+.method public final w(J)Lo1/c0;
+    .locals 6
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Lo1/c0;->o0(J)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Lq1/e0;->o:Lq1/H;
+
+    .line 5
+    .line 6
+    invoke-virtual {v0}, Lq1/H;->L()LH0/e;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v1
+
+    .line 10
+    iget-object v2, v1, LH0/e;->a:[Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    iget v1, v1, LH0/e;->c:I
+
+    .line 13
+    .line 14
+    const/4 v3, 0x0
+
+    .line 15
+    :goto_0
+    if-ge v3, v1, :cond_0
+
+    .line 16
+    .line 17
+    aget-object v4, v2, v3
+
+    .line 18
+    .line 19
+    check-cast v4, Lq1/H;
+
+    .line 20
+    .line 21
+    invoke-virtual {v4}, Lq1/H;->z()Lq1/Z;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v4
+
+    .line 25
+    sget-object v5, Lq1/F;->c:Lq1/F;
+
+    .line 26
+    .line 27
+    iput-object v5, v4, Lq1/Z;->l:Lq1/F;
+
+    .line 28
+    .line 29
+    add-int/lit8 v3, v3, 0x1
+
+    .line 30
+    .line 31
+    goto :goto_0
+
+    .line 32
+    :cond_0
+    iget-object v1, v0, Lq1/H;->v:Lo1/P;
+
+    .line 33
+    .line 34
+    invoke-virtual {v0}, Lq1/H;->o()Ljava/util/List;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v0
+
+    .line 38
+    invoke-interface {v1, p0, v0, p1, p2}, Lo1/P;->d(Lo1/S;Ljava/util/List;J)Lo1/Q;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object p1
+
+    .line 42
+    invoke-virtual {p0, p1}, Lq1/e0;->s1(Lo1/Q;)V
+
+    .line 43
+    .line 44
+    .line 45
+    invoke-virtual {p0}, Lq1/e0;->k1()V
+
+    .line 46
+    .line 47
+    .line 48
+    return-object p0
 .end method

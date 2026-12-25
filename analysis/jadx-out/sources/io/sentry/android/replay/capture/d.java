@@ -1,7 +1,6 @@
 package io.sentry.android.replay.capture;
 
-import A0.C;
-import M3.w;
+import M3.x;
 import android.content.Context;
 import android.text.TextUtils;
 import android.util.Log;
@@ -11,7 +10,7 @@ import androidx.compose.ui.platform.AndroidComposeView;
 import com.google.android.material.bottomsheet.BottomSheetBehavior;
 import com.netease.uuremote.R;
 import com.termux.view.TerminalView;
-import io.sentry.C2109q;
+import io.sentry.C2112q;
 import java.io.BufferedReader;
 import java.io.File;
 import java.io.FileOutputStream;
@@ -33,19 +32,19 @@ import java.util.concurrent.atomic.AtomicInteger;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class d implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f38457a;
+    public final /* synthetic */ int f38749a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Object f38458b;
+    public final Object f38750b;
 
-    public /* synthetic */ d(int i10, Object obj) {
-        this.f38457a = i10;
-        this.f38458b = obj;
+    public /* synthetic */ d(int i7, Object obj) {
+        this.f38749a = i7;
+        this.f38750b = obj;
     }
 
     /* JADX WARN: Code duplicated, block: B:308:0x00da A[EXC_TOP_SPLITTER, PHI: r13
@@ -57,41 +56,41 @@ public final class d implements Runnable {
     @Override // java.lang.Runnable
     public final void run() {
         JSONObject jSONObject;
-        p254r8.a aVar;
+        U3.i iVar;
         Selector selector;
         ArrayBlockingQueue arrayBlockingQueue;
-        switch (this.f38457a) {
+        switch (this.f38749a) {
             case 0:
-                ((Kf.k) this.f38458b).invoke();
+                ((x) this.f38750b).invoke();
                 return;
             case 1:
-                ((Kf.k) this.f38458b).invoke();
+                ((x) this.f38750b).invoke();
                 return;
             case 2:
-                ((Kf.k) this.f38458b).invoke();
+                ((x) this.f38750b).invoke();
                 return;
             case 3:
-                ((b) this.f38458b).invoke();
+                ((b) this.f38750b).invoke();
                 return;
             case 4:
-                ((b) this.f38458b).invoke();
+                ((b) this.f38750b).invoke();
                 return;
             case 5:
-                io.sentry.logger.b bVar = (io.sentry.logger.b) this.f38458b;
+                io.sentry.logger.b bVar = (io.sentry.logger.b) this.f38750b;
                 do {
                     bVar.b();
-                } while (bVar.f38842c.size() >= 100);
-                C2109q c2109qA = io.sentry.logger.b.f38839f.a();
+                } while (bVar.f39131c.size() >= 100);
+                C2112q c2112qA = io.sentry.logger.b.f39128f.a();
                 try {
-                    if (!bVar.f38842c.isEmpty()) {
+                    if (!bVar.f39131c.isEmpty()) {
                         bVar.c(false);
                         break;
                     }
-                    c2109qA.close();
+                    c2112qA.close();
                     return;
                 } catch (Throwable th) {
                     try {
-                        c2109qA.close();
+                        c2112qA.close();
                         throw th;
                     } catch (Throwable th2) {
                         th.addSuppressed(th2);
@@ -99,129 +98,129 @@ public final class d implements Runnable {
                     }
                 }
             case 6:
-                TerminalView terminalView = (TerminalView) this.f38458b;
+                p167l8.a aVar = (p167l8.a) this.f38750b;
+                aVar.f40815b = true;
+                F.h.z("LinkCheckProxy [start] 发起一次探测周期");
+                int iA = p167l8.a.a();
+                F.h.z("LinkCheckProxy [start] 下载配置文件结果=" + iA);
+                if (iA == 0) {
+                    io.sentry.android.core.internal.util.a aVarG = io.sentry.android.core.internal.util.a.g();
+                    p030bg.i iVar2 = aVar.f40820g;
+                    j8.c cVar = aVar.f40821h;
+                    aVarG.f38571c = iVar2;
+                    aVarG.f38572d = cVar;
+                    io.sentry.android.core.internal.util.a.g().i();
+                }
+                aVar.f40815b = false;
+                return;
+            case 7:
+                TerminalView terminalView = (TerminalView) this.f38750b;
                 if (terminalView.getTextSelectionActionMode() != null) {
                     terminalView.getTextSelectionActionMode().hide(0L);
                     return;
                 }
                 return;
-            case 7:
-                p168l8.a aVar2 = (p168l8.a) this.f38458b;
-                aVar2.f41088b = true;
-                p118i1.c.B("LinkCheckProxy [start] 发起一次探测周期");
-                int iA = p168l8.a.a();
-                p118i1.c.B("LinkCheckProxy [start] 下载配置文件结果=" + iA);
-                if (iA == 0) {
-                    io.sentry.android.core.internal.util.a aVarG = io.sentry.android.core.internal.util.a.g();
-                    U7.e eVar = aVar2.f41093g;
-                    C c10 = aVar2.f41094h;
-                    aVarG.f38279c = eVar;
-                    aVarG.f38280d = c10;
-                    io.sentry.android.core.internal.util.a.g().i();
-                }
-                aVar2.f41088b = false;
-                return;
             case 8:
-                io.sentry.internal.debugmeta.c cVar = (io.sentry.internal.debugmeta.c) this.f38458b;
+                io.sentry.internal.debugmeta.c cVar2 = (io.sentry.internal.debugmeta.c) this.f38750b;
                 boolean z = true;
-                ((AtomicBoolean) cVar.f38808b).set(true);
+                ((AtomicBoolean) cVar2.f39097c).set(true);
                 Log.i("pharos", "LogUpload [init] LogThread  start success!");
                 StringBuffer stringBuffer = null;
                 boolean z2 = false;
-                int i10 = 0;
+                int i7 = 0;
                 int iMin = 0;
                 while (true) {
                     try {
-                        ArrayBlockingQueue arrayBlockingQueue2 = (ArrayBlockingQueue) cVar.f38807a;
+                        ArrayBlockingQueue arrayBlockingQueue2 = (ArrayBlockingQueue) cVar2.f39096b;
                         if (arrayBlockingQueue2 != null && (jSONObject = (JSONObject) arrayBlockingQueue2.take()) != null && !jSONObject.optBoolean("finish", false)) {
                             if (!z2) {
-                                iMin = Math.min(20, ((ArrayBlockingQueue) cVar.f38807a).size());
+                                iMin = Math.min(20, ((ArrayBlockingQueue) cVar2.f39096b).size());
                                 stringBuffer = new StringBuffer();
                                 z2 = z;
-                                i10 = 0;
+                                i7 = 0;
                             }
                             stringBuffer.append(jSONObject);
-                            if (i10 < iMin) {
-                                i10++;
+                            if (i7 < iMin) {
+                                i7++;
                             } else {
                                 Log.i("pharos", "LogUpload [upload]--> cache size:" + iMin);
                                 try {
                                     try {
                                         HashMap map = new HashMap();
                                         map.put("post_content", jSONObject);
-                                        String str = Integer.parseInt(((p195n8.c) p195n8.f.a().f42282c).f42276i) != 0 ? "https://sigma-netlag-impression.proxima.nie.easebar.com/lag" : "https://sigma-netlag-impression.proxima.nie.netease.com/lag";
-                                        Integer num = (Integer) p322w7.c.x(str, map, "POST", new HashMap(), null);
+                                        String str = Integer.parseInt(((p197n8.c) p197n8.f.a().f42505c).f42498i) != 0 ? "https://sigma-netlag-impression.proxima.nie.easebar.com/lag" : "https://sigma-netlag-impression.proxima.nie.netease.com/lag";
+                                        Integer num = (Integer) p086fb.b.l(str, map, "POST", new HashMap(), null);
                                         Log.i("pharos", "LogUpload [upload]url:" + str);
                                         Log.i("pharos", "LogUpload [upload]result:" + num + ",data-->" + jSONObject);
-                                        if (((ArrayBlockingQueue) cVar.f38807a).size() < 256) {
+                                        if (((ArrayBlockingQueue) cVar2.f39096b).size() < 256) {
                                             try {
                                                 Thread.sleep(20L);
                                                 break;
                                             } catch (Exception unused) {
                                             }
                                         }
-                                    } catch (IOException e5) {
-                                        Log.w("pharos", "LogUpload [Thread] IOException =" + e5);
-                                        if (((ArrayBlockingQueue) cVar.f38807a).size() < 256) {
-                                            Thread.sleep(20L);
+                                    } catch (Throwable th3) {
+                                        if (((ArrayBlockingQueue) cVar2.f39096b).size() < 256) {
+                                            try {
+                                                Thread.sleep(20L);
+                                                break;
+                                            } catch (Exception unused2) {
+                                            }
                                         }
-                                        break;
+                                        throw th3;
                                     }
-                                    z2 = false;
-                                    z = true;
-                                } catch (Throwable th3) {
-                                    if (((ArrayBlockingQueue) cVar.f38807a).size() < 256) {
-                                        try {
-                                            Thread.sleep(20L);
-                                            break;
-                                        } catch (Exception unused2) {
-                                        }
+                                } catch (IOException e5) {
+                                    Log.w("pharos", "LogUpload [Thread] IOException =" + e5);
+                                    if (((ArrayBlockingQueue) cVar2.f39096b).size() < 256) {
+                                        Thread.sleep(20L);
                                     }
-                                    throw th3;
+                                    break;
                                 }
+                                z2 = false;
+                                z = true;
                             }
                         }
                     } catch (Exception e8) {
                         Log.w("pharos", "LogUpload [Thread] InterruptedException =" + e8);
                     }
                 }
-                cVar.f38807a = null;
-                ((AtomicBoolean) cVar.f38808b).set(false);
+                cVar2.f39096b = null;
+                ((AtomicBoolean) cVar2.f39097c).set(false);
                 Log.i("pharos", "LogUpload [init] LogThread  stopped");
                 return;
             case 9:
-                p254r8.a aVar3 = (p254r8.a) this.f38458b;
+                U3.i iVar3 = (U3.i) this.f38750b;
                 HashMap map2 = new HashMap();
                 boolean z10 = false;
-                aVar3.f44603d = new AtomicInteger(0);
+                iVar3.f13750d = new AtomicInteger(0);
                 long jCurrentTimeMillis = System.currentTimeMillis();
                 try {
                     Selector selectorOpen = Selector.open();
                     int length = 0;
-                    for (p195n8.b bVar2 : ((p195n8.c) aVar3.f44602c).f42268a) {
+                    for (p197n8.b bVar2 : ((p197n8.c) iVar3.f13749c).f42490a) {
                         try {
                             DatagramChannel datagramChannelOpen = DatagramChannel.open();
                             datagramChannelOpen.configureBlocking(z10);
-                            InetSocketAddress inetSocketAddress = new InetSocketAddress(bVar2.f42266b, Integer.parseInt(bVar2.f42267c));
+                            InetSocketAddress inetSocketAddress = new InetSocketAddress(bVar2.f42488b, Integer.parseInt(bVar2.f42489c));
                             datagramChannelOpen.connect(inetSocketAddress);
                             datagramChannelOpen.register(selectorOpen, 1);
                             ArrayList arrayList = new ArrayList();
-                            int i11 = ((p195n8.c) aVar3.f44602c).f42271d;
-                            for (?? r14 = z10; r14 < i11; r14++) {
+                            int i10 = ((p197n8.c) iVar3.f13749c).f42493d;
+                            for (?? r14 = z10; r14 < i10; r14++) {
                                 try {
-                                    if (map2.containsKey(bVar2.f42266b)) {
-                                        aVar = aVar3;
+                                    if (map2.containsKey(bVar2.f42488b)) {
+                                        iVar = iVar3;
                                         selector = selectorOpen;
                                     } else {
-                                        aVar = aVar3;
+                                        iVar = iVar3;
                                         try {
                                             long jCurrentTimeMillis2 = System.currentTimeMillis();
                                             selector = selectorOpen;
                                             try {
                                                 StringBuilder sb2 = new StringBuilder();
-                                                int i12 = length;
+                                                int i11 = length;
                                                 try {
-                                                    sb2.append(((p195n8.c) aVar.f44602c).f42273f);
+                                                    sb2.append(((p197n8.c) iVar.f13749c).f42495f);
                                                     sb2.append(jCurrentTimeMillis2);
                                                     byte[] bytes = sb2.toString().getBytes(StandardCharsets.UTF_8);
                                                     length = bytes.length;
@@ -232,15 +231,15 @@ public final class d implements Runnable {
                                                         e = e10;
                                                         try {
                                                             e.printStackTrace();
-                                                            aVar3 = aVar;
+                                                            iVar3 = iVar;
                                                             selectorOpen = selector;
                                                             z10 = false;
                                                         } catch (IOException e11) {
                                                             e = e11;
                                                             e.printStackTrace();
-                                                            C c11 = (C) aVar.f44601b;
-                                                            if (c11 != null) {
-                                                                c11.u(p279t8.a.r());
+                                                            j8.c cVar3 = (j8.c) iVar.f13748b;
+                                                            if (cVar3 != null) {
+                                                                cVar3.t(p281t8.a.l());
                                                                 return;
                                                             }
                                                             return;
@@ -248,12 +247,12 @@ public final class d implements Runnable {
                                                     }
                                                 } catch (Exception e12) {
                                                     e = e12;
-                                                    length = i12;
+                                                    length = i11;
                                                 }
                                             } catch (Exception e13) {
                                                 e = e13;
                                                 e.printStackTrace();
-                                                aVar3 = aVar;
+                                                iVar3 = iVar;
                                                 selectorOpen = selector;
                                                 z10 = false;
                                             }
@@ -261,49 +260,49 @@ public final class d implements Runnable {
                                             e = e14;
                                             selector = selectorOpen;
                                             e.printStackTrace();
-                                            aVar3 = aVar;
+                                            iVar3 = iVar;
                                             selectorOpen = selector;
                                             z10 = false;
                                         }
                                     }
-                                    aVar3 = aVar;
+                                    iVar3 = iVar;
                                     selectorOpen = selector;
                                 } catch (Exception e15) {
                                     e = e15;
-                                    aVar = aVar3;
+                                    iVar = iVar3;
                                 }
                             }
-                            aVar = aVar3;
+                            iVar = iVar3;
                             selector = selectorOpen;
-                            int i13 = length;
-                            if (arrayList.size() == i11) {
-                                map2.put(bVar2.f42266b, arrayList);
+                            int i12 = length;
+                            if (arrayList.size() == i10) {
+                                map2.put(bVar2.f42488b, arrayList);
                             }
-                            length = i13;
+                            length = i12;
                         } catch (Exception e16) {
                             e = e16;
-                            aVar = aVar3;
+                            iVar = iVar3;
                             selector = selectorOpen;
                         }
-                        aVar3 = aVar;
+                        iVar3 = iVar;
                         selectorOpen = selector;
                         z10 = false;
                     }
-                    p254r8.a aVar4 = aVar3;
+                    U3.i iVar4 = iVar3;
                     Selector selector2 = selectorOpen;
-                    p118i1.c.B("send cost:" + (System.currentTimeMillis() - jCurrentTimeMillis) + ", timeOut:" + ((p195n8.c) aVar4.f44602c).f42272e);
-                    aVar3 = aVar4;
-                    p195n8.a aVar5 = new p195n8.a(aVar3, selector2, length, map2, ((p195n8.c) aVar4.f44602c).f42271d * 2, jCurrentTimeMillis);
-                    aVar = aVar3;
-                    new Thread(aVar5).start();
+                    F.h.z("send cost:" + (System.currentTimeMillis() - jCurrentTimeMillis) + ", timeOut:" + ((p197n8.c) iVar4.f13749c).f42494e);
+                    iVar3 = iVar4;
+                    p197n8.a aVar2 = new p197n8.a(iVar3, selector2, length, map2, ((p197n8.c) iVar4.f13749c).f42493d * 2, jCurrentTimeMillis);
+                    iVar = iVar3;
+                    new Thread(aVar2).start();
                     return;
                 } catch (IOException e17) {
                     e = e17;
-                    aVar = aVar3;
+                    iVar = iVar3;
                 }
                 break;
             case 10:
-                InputStream inputStream = (InputStream) this.f38458b;
+                InputStream inputStream = (InputStream) this.f38750b;
                 BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(inputStream));
                 while (true) {
                     try {
@@ -311,7 +310,7 @@ public final class d implements Runnable {
                             String line = bufferedReader.readLine();
                             if (line != null) {
                                 System.out.println(line);
-                                p118i1.c.B(line);
+                                F.h.z(line);
                             }
                         } catch (Exception e18) {
                             e18.printStackTrace();
@@ -334,27 +333,27 @@ public final class d implements Runnable {
                     }
                 }
             case 11:
-                WeakReference weakReference = (WeakReference) this.f38458b;
+                WeakReference weakReference = (WeakReference) this.f38750b;
                 if (weakReference.get() != null) {
-                    ((p248r.d) weakReference.get()).getClass();
+                    ((p247r.d) weakReference.get()).getClass();
                     return;
                 }
                 return;
             case 12:
-                FingerprintDialogFragment fingerprintDialogFragment = (FingerprintDialogFragment) this.f38458b;
+                FingerprintDialogFragment fingerprintDialogFragment = (FingerprintDialogFragment) this.f38750b;
                 Context context = fingerprintDialogFragment.getContext();
                 if (context == null) {
                     Log.w("FingerprintFragment", "Not resetting the dialog. Context is null.");
                     return;
                 } else {
-                    fingerprintDialogFragment.f18161t.z(1);
-                    fingerprintDialogFragment.f18161t.y(context.getString(R.string.fingerprint_dialog_touch_sensor));
+                    fingerprintDialogFragment.f18700t.z(1);
+                    fingerprintDialogFragment.f18700t.y(context.getString(R.string.fingerprint_dialog_touch_sensor));
                     return;
                 }
             case 13:
-                AndroidComposeView androidComposeView = (AndroidComposeView) this.f38458b;
+                AndroidComposeView androidComposeView = (AndroidComposeView) this.f38750b;
                 androidComposeView.removeCallbacks(this);
-                MotionEvent motionEvent = androidComposeView.f18557d1;
+                MotionEvent motionEvent = androidComposeView.f19097d1;
                 if (motionEvent != null) {
                     boolean z11 = motionEvent.getToolType(0) == 3;
                     int actionMasked = motionEvent.getActionMasked();
@@ -365,74 +364,74 @@ public final class d implements Runnable {
                     } else if (actionMasked == 1) {
                         return;
                     }
-                    int i14 = 7;
+                    int i13 = 7;
                     if (actionMasked != 7 && actionMasked != 9) {
-                        i14 = 2;
+                        i13 = 2;
                     }
-                    AndroidComposeView androidComposeView2 = (AndroidComposeView) this.f38458b;
-                    androidComposeView2.F(motionEvent, i14, androidComposeView2.f18559e1, false);
+                    AndroidComposeView androidComposeView2 = (AndroidComposeView) this.f38750b;
+                    androidComposeView2.F(motionEvent, i13, androidComposeView2.f19099e1, false);
                     return;
                 }
                 return;
             case 14:
-                O6.e eVar2 = (O6.e) this.f38458b;
-                eVar2.f10247c = false;
-                BottomSheetBehavior bottomSheetBehavior = (BottomSheetBehavior) eVar2.f10249e;
-                E2.e eVar3 = bottomSheetBehavior.f23575M;
-                if (eVar3 != null && eVar3.h()) {
-                    eVar2.a(eVar2.f10246b);
+                O6.e eVar = (O6.e) this.f38750b;
+                eVar.f10325c = false;
+                BottomSheetBehavior bottomSheetBehavior = (BottomSheetBehavior) eVar.f10327e;
+                E2.e eVar2 = bottomSheetBehavior.f22805M;
+                if (eVar2 != null && eVar2.h()) {
+                    eVar.a(eVar.f10324b);
                     return;
                 } else {
-                    if (bottomSheetBehavior.f23573L == 2) {
-                        bottomSheetBehavior.M(eVar2.f10246b);
+                    if (bottomSheetBehavior.f22803L == 2) {
+                        bottomSheetBehavior.M(eVar.f10324b);
                         return;
                     }
                     return;
                 }
             case 15:
-                p198nb.a.c((JSONArray) this.f38458b);
+                p253r8.e.a((JSONArray) this.f38750b);
                 return;
             case 16:
-                String string = p109h8.g.c().e() ? "https://netlink-sigma.proxima.nie.easebar.com" : "https://netlink-sigma.proxima.nie.netease.com";
-                U3.c cVar2 = new U3.c(13);
-                cVar2.f13243b = string;
-                String str2 = (String) this.f38458b;
-                int iR = cVar2.r(str2, string, null);
-                p118i1.c.B("普通上传结果=" + iR);
-                if (iR != 0) {
-                    String strD = p295u8.c.d((String) cVar2.f13243b);
+                String string = p112h8.g.c().e() ? "https://netlink-sigma.proxima.nie.easebar.com" : "https://netlink-sigma.proxima.nie.netease.com";
+                U3.c cVar4 = new U3.c();
+                cVar4.f13737b = string;
+                String str2 = (String) this.f38750b;
+                int iB = cVar4.B(str2, string, null);
+                F.h.z("普通上传结果=" + iB);
+                if (iB != 0) {
+                    String strD = p296u8.c.d((String) cVar4.f13737b);
                     if (TextUtils.isEmpty(strD)) {
-                        p118i1.c.B("domain为空");
+                        F.h.z("domain为空");
                         return;
                     }
-                    p118i1.c.B("走Httpdns");
+                    F.h.z("走Httpdns");
                     String[] strArr = {strD};
-                    synchronized (p152k8.c.k()) {
+                    synchronized (p151k8.c.g()) {
                         try {
-                            p152k8.c.k().getClass();
-                            if ((((HashMap) j8.c.q().f39509a).containsKey("Pharos") ? (p152k8.e) ((HashMap) j8.c.q().f39509a).get("Pharos") : null) == null) {
-                                p118i1.c.L("Httpdns环节--开始httpdns流程");
-                                p152k8.c.k().getClass();
-                                p152k8.c.u(strArr);
-                                p118i1.c.L("Httpdns环节--结束httpdns流程");
+                            p151k8.c.g().getClass();
+                            if ((((HashMap) p281t8.b.D().f45647b).containsKey("Pharos") ? (p151k8.e) ((HashMap) p281t8.b.D().f45647b).get("Pharos") : null) == null) {
+                                F.h.H("Httpdns环节--开始httpdns流程");
+                                p151k8.c.g().getClass();
+                                p151k8.c.q(strArr);
+                                F.h.H("Httpdns环节--结束httpdns流程");
                             } else {
-                                p118i1.c.B("Httpdns环节--Pharos 已经请求过httpdns");
+                                F.h.z("Httpdns环节--Pharos 已经请求过httpdns");
                             }
                         } catch (Throwable th5) {
                             throw th5;
                         }
                     }
-                    p152k8.c.k().getClass();
-                    p152k8.e eVar4 = ((HashMap) j8.c.q().f39509a).containsKey("Pharos_sigma") ? (p152k8.e) ((HashMap) j8.c.q().f39509a).get("Pharos_sigma") : null;
-                    if (eVar4 == null) {
-                        p118i1.c.B("httpdns结果为空");
+                    p151k8.c.g().getClass();
+                    p151k8.e eVar3 = ((HashMap) p281t8.b.D().f45647b).containsKey("Pharos_sigma") ? (p151k8.e) ((HashMap) p281t8.b.D().f45647b).get("Pharos_sigma") : null;
+                    if (eVar3 == null) {
+                        F.h.z("httpdns结果为空");
                         return;
                     }
-                    p118i1.c.B("httpdns结果=" + eVar4);
-                    for (p152k8.d dVar : eVar4.f40109a) {
-                        String str3 = dVar.f40108b;
-                        String str4 = dVar.f40107a;
-                        p118i1.c.B("原url=" + string);
+                    F.h.z("httpdns结果=" + eVar3);
+                    for (p151k8.d dVar : eVar3.f40228a) {
+                        String str3 = dVar.f40227b;
+                        String str4 = dVar.f40226a;
+                        F.h.z("原url=" + string);
                         if (TextUtils.isEmpty(string)) {
                             string = "";
                         } else {
@@ -448,10 +447,10 @@ public final class d implements Runnable {
                             sb3.replace(iIndexOf + 2, iIndexOf2, str3);
                             string = sb3.toString();
                         }
-                        p118i1.c.B("新url=" + string);
-                        int iR2 = cVar2.r(str2, string, str4);
-                        p118i1.c.B("Httpdns 上传，返回码=" + iR2 + ", ip=" + str3);
-                        if (iR2 == 0) {
+                        F.h.z("新url=" + string);
+                        int iB2 = cVar4.B(str2, string, str4);
+                        F.h.z("Httpdns 上传，返回码=" + iB2 + ", ip=" + str3);
+                        if (iB2 == 0) {
                             return;
                         }
                     }
@@ -459,54 +458,54 @@ public final class d implements Runnable {
                 }
                 return;
             case 17:
-                p295u8.a aVar6 = (p295u8.a) this.f38458b;
-                AtomicBoolean atomicBoolean = (AtomicBoolean) aVar6.f46997c;
-                AtomicBoolean atomicBoolean2 = (AtomicBoolean) aVar6.f46998d;
+                p296u8.a aVar3 = (p296u8.a) this.f38750b;
+                AtomicBoolean atomicBoolean = (AtomicBoolean) aVar3.f47155c;
+                AtomicBoolean atomicBoolean2 = (AtomicBoolean) aVar3.f47156d;
                 boolean z12 = true;
                 atomicBoolean2.set(true);
                 Log.i("pharos", "LogFileProxy [init] LogThread  start success!");
                 StringBuffer stringBuffer2 = null;
-                FileOutputStream fileOutputStreamU = null;
+                FileOutputStream fileOutputStreamP = null;
                 boolean z13 = false;
-                int i15 = 0;
+                int i14 = 0;
                 int iMin2 = 0;
-                while (((AtomicBoolean) aVar6.f46996b).get() && (arrayBlockingQueue = (ArrayBlockingQueue) aVar6.f46999e) != null) {
+                while (((AtomicBoolean) aVar3.f47154b).get() && (arrayBlockingQueue = (ArrayBlockingQueue) aVar3.f47157e) != null) {
                     try {
                         String str5 = (String) arrayBlockingQueue.take();
                         if (str5.equals("finish")) {
-                            aVar6.f46999e = null;
+                            aVar3.f47157e = null;
                             atomicBoolean.set(false);
                             atomicBoolean2.set(false);
                             Log.i("pharos", "LogFileProxy [init] LogThread  stopped");
                             return;
                         }
                         if (!z13) {
-                            iMin2 = Math.min(50, ((ArrayBlockingQueue) aVar6.f46999e).size());
+                            iMin2 = Math.min(50, ((ArrayBlockingQueue) aVar3.f47157e).size());
                             stringBuffer2 = new StringBuffer();
                             z13 = z12;
-                            i15 = 0;
+                            i14 = 0;
                         }
                         stringBuffer2.append(str5);
-                        if (i15 < iMin2) {
-                            i15++;
+                        if (i14 < iMin2) {
+                            i14++;
                         } else {
                             Log.i("pharos", "LogFileProxy [write]--> cache size:" + iMin2);
                             try {
                                 try {
-                                    File file = (File) aVar6.f47000f;
-                                    fileOutputStreamU = w.U(file, new FileOutputStream(file, z12), z12);
-                                    FileChannel channel = fileOutputStreamU.getChannel();
+                                    File file = (File) aVar3.f47158f;
+                                    fileOutputStreamP = Y4.b.p(file, new FileOutputStream(file, z12), z12);
+                                    FileChannel channel = fileOutputStreamP.getChannel();
                                     ByteBuffer byteBufferWrap = ByteBuffer.wrap(stringBuffer2.toString().getBytes(StandardCharsets.UTF_8));
                                     channel.write(byteBufferWrap);
                                     byteBufferWrap.flip();
-                                    fileOutputStreamU.flush();
+                                    fileOutputStreamP.flush();
                                     channel.close();
                                     try {
-                                        fileOutputStreamU.close();
+                                        fileOutputStreamP.close();
                                     } catch (IOException e21) {
                                         Log.w("pharos", "LogFileProxy [Thread] finally IOException =" + e21);
                                     }
-                                    if (((ArrayBlockingQueue) aVar6.f46999e).size() < 5120) {
+                                    if (((ArrayBlockingQueue) aVar3.f47157e).size() < 5120) {
                                         try {
                                             Thread.sleep(20L);
                                             break;
@@ -515,14 +514,14 @@ public final class d implements Runnable {
                                     }
                                 } catch (IOException e22) {
                                     Log.w("pharos", "LogFileProxy [Thread] IOException =" + e22);
-                                    if (fileOutputStreamU != null) {
+                                    if (fileOutputStreamP != null) {
                                         try {
-                                            fileOutputStreamU.close();
+                                            fileOutputStreamP.close();
                                         } catch (IOException e23) {
                                             Log.w("pharos", "LogFileProxy [Thread] finally IOException =" + e23);
                                         }
                                     }
-                                    if (((ArrayBlockingQueue) aVar6.f46999e).size() < 5120) {
+                                    if (((ArrayBlockingQueue) aVar3.f47157e).size() < 5120) {
                                         Thread.sleep(20L);
                                     }
                                     break;
@@ -530,15 +529,15 @@ public final class d implements Runnable {
                                 z13 = false;
                                 z12 = true;
                             } catch (Throwable th6) {
-                                if (fileOutputStreamU != null) {
+                                if (fileOutputStreamP != null) {
                                     try {
-                                        fileOutputStreamU.close();
+                                        fileOutputStreamP.close();
                                     } catch (IOException e24) {
                                         Log.w("pharos", "LogFileProxy [Thread] finally IOException =" + e24);
                                     }
                                     break;
                                 }
-                                if (((ArrayBlockingQueue) aVar6.f46999e).size() >= 5120) {
+                                if (((ArrayBlockingQueue) aVar3.f47157e).size() >= 5120) {
                                     throw th6;
                                 }
                                 try {
@@ -547,7 +546,7 @@ public final class d implements Runnable {
                                 } catch (Exception unused4) {
                                     throw th6;
                                 }
-                                aVar6.f46999e = null;
+                                aVar3.f47157e = null;
                                 atomicBoolean.set(false);
                                 atomicBoolean2.set(false);
                                 Log.i("pharos", "LogFileProxy [init] LogThread  stopped");
@@ -560,26 +559,26 @@ public final class d implements Runnable {
                     }
                     break;
                 }
-                aVar6.f46999e = null;
+                aVar3.f47157e = null;
                 atomicBoolean.set(false);
                 atomicBoolean2.set(false);
                 Log.i("pharos", "LogFileProxy [init] LogThread  stopped");
                 return;
             default:
-                p361z3.b bVar3 = (p361z3.b) this.f38458b;
+                p364z3.b bVar3 = (p364z3.b) this.f38750b;
                 bVar3.k = false;
                 bVar3.y();
                 return;
         }
     }
 
-    public d(p248r.d dVar) {
-        this.f38457a = 11;
-        this.f38458b = new WeakReference(dVar);
+    public d(p247r.d dVar) {
+        this.f38749a = 11;
+        this.f38750b = new WeakReference(dVar);
     }
 
-    public d(p198nb.a aVar, JSONArray jSONArray) {
-        this.f38457a = 15;
-        this.f38458b = jSONArray;
+    public d(p253r8.e eVar, JSONArray jSONArray) {
+        this.f38749a = 15;
+        this.f38750b = jSONArray;
     }
 }

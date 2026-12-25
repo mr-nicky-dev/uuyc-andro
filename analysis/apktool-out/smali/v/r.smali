@@ -1,310 +1,276 @@
-.class public Lv/r;
-.super LU3/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final Lv/r;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+
+# instance fields
+.field public final a:LI7/g;
+
+.field public final b:Landroid/util/ArrayMap;
 
 
 # direct methods
-.method public static v(Ljava/lang/RuntimeException;)Z
-    .locals 3
+.method public constructor <init>(LI7/g;)V
+    .locals 2
 
     .line 1
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/16 v1, 0x1c
-
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    new-instance v0, Landroid/util/ArrayMap;
 
+    .line 5
     .line 6
-    if-ne v0, v1, :cond_2
+    const/4 v1, 0x4
 
     .line 7
-    .line 8
-    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {v0, v1}, Landroid/util/ArrayMap;-><init>(I)V
 
+    .line 8
     .line 9
     .line 10
-    .line 11
-    move-result-object v0
+    iput-object v0, p0, Lv/r;->b:Landroid/util/ArrayMap;
 
+    .line 11
     .line 12
-    const-class v1, Ljava/lang/RuntimeException;
+    iput-object p1, p0, Lv/r;->a:LI7/g;
 
     .line 13
     .line 14
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+    return-void
+.end method
 
+.method public static a(Landroid/content/Context;Landroid/os/Handler;)Lv/r;
+    .locals 4
+
+    .line 1
+    new-instance v0, Lv/r;
+
+    .line 2
+    .line 3
+    sget v1, Landroid/os/Build$VERSION;->SDK_INT:I
+
+    .line 4
+    .line 5
+    const/16 v2, 0x1e
+
+    .line 6
+    .line 7
+    const/4 v3, 0x0
+
+    .line 8
+    if-lt v1, v2, :cond_0
+
+    .line 9
+    .line 10
+    new-instance p1, Lv/u;
+
+    .line 11
+    .line 12
+    invoke-direct {p1, p0, v3}, LI7/g;-><init>(Landroid/content/Context;Lv/v;)V
+
+    .line 13
+    .line 14
     .line 15
-    .line 16
-    .line 17
-    move-result v0
+    goto :goto_0
 
+    .line 16
+    :cond_0
+    const/16 v2, 0x1d
+
+    .line 17
     .line 18
-    if-eqz v0, :cond_1
+    if-lt v1, v2, :cond_1
 
     .line 19
     .line 20
-    invoke-virtual {p0}, Ljava/lang/Throwable;->getStackTrace()[Ljava/lang/StackTraceElement;
+    new-instance p1, Lv/t;
 
     .line 21
     .line 22
+    invoke-direct {p1, p0, v3}, LI7/g;-><init>(Landroid/content/Context;Lv/v;)V
+
     .line 23
-    move-result-object p0
-
     .line 24
-    if-eqz p0, :cond_1
-
     .line 25
-    .line 26
-    array-length v0, p0
-
-    .line 27
-    if-gez v0, :cond_0
-
-    .line 28
-    .line 29
     goto :goto_0
 
+    .line 26
+    :cond_1
+    const/16 v2, 0x1c
+
+    .line 27
+    .line 28
+    if-lt v1, v2, :cond_2
+
+    .line 29
     .line 30
-    :cond_0
-    aget-object p0, p0, v2
+    new-instance p1, Lv/s;
 
     .line 31
     .line 32
-    invoke-virtual {p0}, Ljava/lang/StackTraceElement;->getMethodName()Ljava/lang/String;
+    invoke-direct {p1, p0, v3}, LI7/g;-><init>(Landroid/content/Context;Lv/v;)V
 
     .line 33
     .line 34
     .line 35
-    move-result-object p0
+    goto :goto_0
 
     .line 36
-    const-string v0, "_enableShutterSound"
+    :cond_2
+    new-instance v1, LI7/g;
 
     .line 37
     .line 38
-    invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    new-instance v2, Lv/v;
 
     .line 39
     .line 40
+    invoke-direct {v2, p1}, Lv/v;-><init>(Landroid/os/Handler;)V
+
     .line 41
-    move-result p0
-
     .line 42
-    goto :goto_1
-
     .line 43
-    :cond_1
-    :goto_0
-    move p0, v2
+    invoke-direct {v1, p0, v2}, LI7/g;-><init>(Landroid/content/Context;Lv/v;)V
 
     .line 44
-    :goto_1
-    if-eqz p0, :cond_2
-
     .line 45
     .line 46
-    const/4 p0, 0x1
+    move-object p1, v1
 
     .line 47
-    return p0
+    :goto_0
+    invoke-direct {v0, p1}, Lv/r;-><init>(LI7/g;)V
 
     .line 48
-    :cond_2
-    return v2
+    .line 49
+    .line 50
+    return-object v0
 .end method
 
 
 # virtual methods
-.method public h(Ljava/lang/String;)Landroid/hardware/camera2/CameraCharacteristics;
-    .locals 1
+.method public final b(Ljava/lang/String;)Lv/k;
+    .locals 3
 
     .line 1
-    :try_start_0
-    invoke-super {p0, p1}, LU3/c;->h(Ljava/lang/String;)Landroid/hardware/camera2/CameraCharacteristics;
+    iget-object v0, p0, Lv/r;->b:Landroid/util/ArrayMap;
 
     .line 2
     .line 3
+    monitor-enter v0
+
     .line 4
-    move-result-object p1
-    :try_end_0
-    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 5
-    return-object p1
-
-    .line 6
-    :catch_0
-    move-exception p1
-
-    .line 7
-    invoke-static {p1}, Lv/r;->v(Ljava/lang/RuntimeException;)Z
-
-    .line 8
-    .line 9
-    .line 10
-    move-result v0
-
-    .line 11
-    if-eqz v0, :cond_0
-
-    .line 12
-    .line 13
-    new-instance v0, Lv/a;
-
-    .line 14
-    .line 15
-    invoke-direct {v0, p1}, Lv/a;-><init>(Ljava/lang/RuntimeException;)V
-
-    .line 16
-    .line 17
-    .line 18
-    throw v0
-
-    .line 19
-    :cond_0
-    throw p1
-.end method
-
-.method public m(Ljava/lang/String;Ljava/util/concurrent/Executor;Landroid/hardware/camera2/CameraDevice$StateCallback;)V
-    .locals 1
-
-    .line 1
     :try_start_0
-    iget-object v0, p0, LU3/c;->b:Ljava/lang/Object;
+    iget-object v1, p0, Lv/r;->b:Landroid/util/ArrayMap;
 
-    .line 2
-    .line 3
-    check-cast v0, Landroid/hardware/camera2/CameraManager;
-
-    .line 4
     .line 5
-    invoke-virtual {v0, p1, p2, p3}, Landroid/hardware/camera2/CameraManager;->openCamera(Ljava/lang/String;Ljava/util/concurrent/Executor;Landroid/hardware/camera2/CameraDevice$StateCallback;)V
-    :try_end_0
-    .catch Landroid/hardware/camera2/CameraAccessException; {:try_start_0 .. :try_end_0} :catch_3
-    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_2
-    .catch Ljava/lang/SecurityException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/RuntimeException; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 6
+    invoke-virtual {v1, p1}, Landroid/util/ArrayMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 7
     .line 8
-    return-void
-
     .line 9
-    :catch_0
-    move-exception p1
+    move-result-object v1
 
     .line 10
-    goto :goto_0
+    check-cast v1, Lv/k;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 11
-    :catch_1
-    move-exception p1
-
     .line 12
-    goto :goto_1
+    if-nez v1, :cond_0
 
     .line 13
-    :catch_2
-    move-exception p1
-
     .line 14
-    goto :goto_1
+    :try_start_1
+    iget-object v1, p0, Lv/r;->a:LI7/g;
 
     .line 15
-    :catch_3
-    move-exception p1
-
     .line 16
-    goto :goto_2
+    invoke-virtual {v1, p1}, LI7/g;->l(Ljava/lang/String;)Landroid/hardware/camera2/CameraCharacteristics;
 
     .line 17
-    :goto_0
-    invoke-static {p1}, Lv/r;->v(Ljava/lang/RuntimeException;)Z
-
     .line 18
     .line 19
+    move-result-object v1
+
     .line 20
-    move-result p2
+    new-instance v2, Lv/k;
 
     .line 21
-    if-eqz p2, :cond_0
-
     .line 22
-    .line 23
-    new-instance p2, Lv/a;
+    invoke-direct {v2, v1, p1}, Lv/k;-><init>(Landroid/hardware/camera2/CameraCharacteristics;Ljava/lang/String;)V
 
+    .line 23
     .line 24
     .line 25
-    invoke-direct {p2, p1}, Lv/a;-><init>(Ljava/lang/RuntimeException;)V
+    iget-object v1, p0, Lv/r;->b:Landroid/util/ArrayMap;
 
     .line 26
     .line 27
+    invoke-virtual {v1, p1, v2}, Landroid/util/ArrayMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_1
+    .catch Ljava/lang/AssertionError; {:try_start_1 .. :try_end_1} :catch_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
     .line 28
-    throw p2
-
     .line 29
-    :cond_0
-    throw p1
-
     .line 30
-    :goto_1
-    throw p1
+    move-object v1, v2
 
     .line 31
-    :goto_2
-    new-instance p2, Lv/a;
+    goto :goto_0
 
     .line 32
+    :catchall_0
+    move-exception p1
+
     .line 33
-    invoke-direct {p2, p1}, Lv/a;-><init>(Landroid/hardware/camera2/CameraAccessException;)V
+    goto :goto_1
 
     .line 34
+    :catch_0
+    move-exception p1
+
     .line 35
+    :try_start_2
+    new-instance v1, Lv/a;
+
     .line 36
-    throw p2
-.end method
+    .line 37
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
-.method public final n(LF/i;Lu/n;)V
-    .locals 1
+    .line 38
+    .line 39
+    .line 40
+    move-result-object v2
 
-    .line 1
-    iget-object v0, p0, LU3/c;->b:Ljava/lang/Object;
+    .line 41
+    invoke-direct {v1, v2, p1}, Lv/a;-><init>(Ljava/lang/String;Ljava/lang/AssertionError;)V
 
-    .line 2
-    .line 3
-    check-cast v0, Landroid/hardware/camera2/CameraManager;
+    .line 42
+    .line 43
+    .line 44
+    throw v1
 
-    .line 4
-    .line 5
-    invoke-virtual {v0, p1, p2}, Landroid/hardware/camera2/CameraManager;->registerAvailabilityCallback(Ljava/util/concurrent/Executor;Landroid/hardware/camera2/CameraManager$AvailabilityCallback;)V
+    .line 45
+    :cond_0
+    :goto_0
+    monitor-exit v0
 
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
+    .line 46
+    return-object v1
 
-.method public final t(Landroid/hardware/camera2/CameraManager$AvailabilityCallback;)V
-    .locals 1
+    .line 47
+    :goto_1
+    monitor-exit v0
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
-    .line 1
-    iget-object v0, p0, LU3/c;->b:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, Landroid/hardware/camera2/CameraManager;
-
-    .line 4
-    .line 5
-    invoke-virtual {v0, p1}, Landroid/hardware/camera2/CameraManager;->unregisterAvailabilityCallback(Landroid/hardware/camera2/CameraManager$AvailabilityCallback;)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
+    .line 48
+    throw p1
 .end method

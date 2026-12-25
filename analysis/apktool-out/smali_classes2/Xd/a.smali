@@ -1,21 +1,27 @@
-.class public final synthetic LXd/a;
+.class public final LXd/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements Lw3/a;
 
 
 # instance fields
-.field public final synthetic a:LOe/s;
+.field public final a:Landroidx/constraintlayout/widget/ConstraintLayout;
 
-.field public final synthetic b:F
+.field public final b:Landroid/widget/TextView;
 
-.field public final synthetic c:LNe/d;
+.field public final c:Landroid/widget/ImageView;
+
+.field public final d:Landroidx/constraintlayout/widget/Group;
+
+.field public final e:Landroid/widget/TextView;
+
+.field public final f:Landroid/widget/TextView;
 
 
 # direct methods
-.method public synthetic constructor <init>(LOe/s;FLNe/d;)V
+.method public constructor <init>(Landroidx/constraintlayout/widget/ConstraintLayout;Landroid/widget/TextView;Landroid/widget/ImageView;Landroidx/constraintlayout/widget/Group;Landroid/widget/TextView;Landroid/widget/TextView;)V
     .locals 0
 
     .line 1
@@ -24,78 +30,42 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LXd/a;->a:LOe/s;
+    iput-object p1, p0, LXd/a;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
 
     .line 5
     .line 6
-    iput p2, p0, LXd/a;->b:F
+    iput-object p2, p0, LXd/a;->b:Landroid/widget/TextView;
 
     .line 7
     .line 8
-    iput-object p3, p0, LXd/a;->c:LNe/d;
+    iput-object p3, p0, LXd/a;->c:Landroid/widget/ImageView;
 
     .line 9
     .line 10
+    iput-object p4, p0, LXd/a;->d:Landroidx/constraintlayout/widget/Group;
+
+    .line 11
+    .line 12
+    iput-object p5, p0, LXd/a;->e:Landroid/widget/TextView;
+
+    .line 13
+    .line 14
+    iput-object p6, p0, LXd/a;->f:Landroid/widget/TextView;
+
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 2
+.method public final getRoot()Landroid/view/View;
+    .locals 1
 
     .line 1
-    iget-object v0, p0, LXd/a;->a:LOe/s;
+    iget-object v0, p0, LXd/a;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
 
     .line 2
     .line 3
-    iget v0, v0, LOe/s;->a:F
-
-    .line 4
-    .line 5
-    iget v1, p0, LXd/a;->b:F
-
-    .line 6
-    .line 7
-    cmpl-float v0, v0, v1
-
-    .line 8
-    .line 9
-    if-lez v0, :cond_0
-
-    .line 10
-    .line 11
-    const/4 v0, 0x1
-
-    .line 12
-    goto :goto_0
-
-    .line 13
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 14
-    :goto_0
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object v0
-
-    .line 18
-    iget-object v1, p0, LXd/a;->c:LNe/d;
-
-    .line 19
-    .line 20
-    invoke-interface {v1, v0}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 21
-    .line 22
-    .line 23
-    sget-object v0, Lye/A;->a:Lye/A;
-
-    .line 24
-    .line 25
     return-object v0
 .end method

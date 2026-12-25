@@ -30,6 +30,7 @@ import android.widget.Button;
 import android.widget.RelativeLayout;
 import android.widget.Toast;
 import com.huawei.hms.push.constant.RemoteMessageConst;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.ntunisdk.CommonTips;
 import com.netease.ntunisdk.base.utils.CachedThreadPoolUtil;
 import com.netease.ntunisdk.base.utils.NetConnectivity;
@@ -45,95 +46,94 @@ import java.net.URLEncoder;
 import java.util.Set;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class WebViewProxy {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static String f27869b = "UniSDK WebViewProxy";
+    private static String f27098b = "UniSDK WebViewProxy";
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static volatile WebViewProxy f27870c = null;
+    private static volatile WebViewProxy f27099c = null;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static boolean f27871d = false;
+    private static boolean f27100d = false;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static OnWebViewListener f27872e;
+    private static OnWebViewListener f27101e;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    private int f27883q;
+    private int f27112q;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private Context f27874f = null;
+    private Context f27103f = null;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private WebView f27875g = null;
+    private WebView f27104g = null;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private Dialog f27876h = null;
+    private Dialog f27105h = null;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private ProgressDialog f27877i = null;
+    private ProgressDialog f27106i = null;
     private int j = 0;
     private Button k = null;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private String f27878l = null;
+    private String f27107l = null;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private RelativeLayout f27879m = null;
+    private RelativeLayout f27108m = null;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private int f27880n = 0;
+    private int f27109n = 0;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    private int f27881o = 0;
+    private int f27110o = 0;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private int f27882p = 0;
+    private int f27111p = 0;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    private int f27884r = 1;
+    private int f27113r = 1;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    Handler f27873a = new Handler() { // from class: com.netease.ntunisdk.base.WebViewProxy.1
+    Handler f27102a = new Handler() { // from class: com.netease.ntunisdk.base.WebViewProxy.1
         @Override // android.os.Handler
         public final void handleMessage(Message message) {
             if (message.what != 1) {
                 return;
             }
             try {
-                int i10 = message.arg1;
-                if (WebViewProxy.this.f27875g != null && WebViewProxy.this.k != null && WebViewProxy.this.f27877i != null && WebViewProxy.this.f27875g.getProgress() < 100 && i10 == WebViewProxy.this.f27884r) {
-                    UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [Handler] [MSG_PAGE_TIMEOUT] timeout, show close button");
+                int i7 = message.arg1;
+                if (WebViewProxy.this.f27104g != null && WebViewProxy.this.k != null && WebViewProxy.this.f27106i != null && WebViewProxy.this.f27104g.getProgress() < 100 && i7 == WebViewProxy.this.f27113r) {
+                    UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [Handler] [MSG_PAGE_TIMEOUT] timeout, show close button");
                     WebViewProxy.this.k.setVisibility(0);
                 }
-                if (WebViewProxy.this.f27877i == null || !WebViewProxy.this.f27877i.isShowing()) {
+                if (WebViewProxy.this.f27106i == null || !WebViewProxy.this.f27106i.isShowing()) {
                     return;
                 }
-                WebViewProxy.this.f27877i.dismiss();
+                WebViewProxy.this.f27106i.dismiss();
             } catch (Exception e5) {
-                UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [Handler] [MSG_PAGE_TIMEOUT] Exception=".concat(String.valueOf(e5)));
-                if (WebViewProxy.this.f27877i == null || !WebViewProxy.this.f27877i.isShowing()) {
+                UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [Handler] [MSG_PAGE_TIMEOUT] Exception=".concat(String.valueOf(e5)));
+                if (WebViewProxy.this.f27106i == null || !WebViewProxy.this.f27106i.isShowing()) {
                     return;
                 }
-                WebViewProxy.this.f27877i.dismiss();
+                WebViewProxy.this.f27106i.dismiss();
             }
         }
     };
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class CallbackInterface {
         public CallbackInterface() {
         }
 
         @JavascriptInterface
         public void nativeCall(final String str, final String str2) {
-            UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [CallbackInterface] $CallbackInterface.nativeCall, action:" + str + ", data:" + str2);
+            UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [CallbackInterface] $CallbackInterface.nativeCall, action:" + str + ", data:" + str2);
             if (str.equals("close")) {
                 WebViewProxy.this.closeWebView();
             } else if (str.equals("log")) {
@@ -145,42 +145,42 @@ public class WebViewProxy {
                 }
             } else if (str.equals("toast")) {
                 try {
-                    Toast.makeText(WebViewProxy.this.f27874f, new JSONObject(str2).getString("message"), 0).show();
+                    Toast.makeText(WebViewProxy.this.f27103f, new JSONObject(str2).getString("message"), 0).show();
                 } catch (JSONException e8) {
                     e8.printStackTrace();
                 }
             } else if (str.equals("echoes")) {
                 try {
-                    UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [CallbackInterface] echoes callback");
+                    UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [CallbackInterface] echoes callback");
                     JSONObject jSONObject2 = new JSONObject();
                     jSONObject2.put("methodId", "ntOpenEchoes");
                     jSONObject2.put("result", "0");
                     ((SdkBase) SdkMgr.getInst()).extendFuncCall(jSONObject2.toString());
                     String string = new JSONObject(str2).getString("message");
-                    UniSdkUtils.d(WebViewProxy.f27869b, "WebViewProxy [CallbackInterface]  echoes message=".concat(String.valueOf(string)));
+                    UniSdkUtils.d(WebViewProxy.f27098b, "WebViewProxy [CallbackInterface]  echoes message=".concat(String.valueOf(string)));
                     SDKEchoes.getInstance().setmFeedbackMsg(string);
                     SDKEchoes.getInstance().echo2SA();
                 } catch (JSONException e10) {
-                    UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [CallbackInterface]  echoes JSONException=".concat(String.valueOf(e10)));
+                    UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [CallbackInterface]  echoes JSONException=".concat(String.valueOf(e10)));
                     e10.printStackTrace();
                 }
             }
-            if (WebViewProxy.f27872e != null) {
+            if (WebViewProxy.f27101e != null) {
                 SdkBase sdkBase = (SdkBase) SdkMgr.getInst();
                 if (sdkBase.getPropInt(ConstProp.WEBVIEW_CALLER_THREAD, 1) == 2) {
                     sdkBase.runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.WebViewProxy.CallbackInterface.1
                         @Override // java.lang.Runnable
                         public final void run() {
-                            UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [CallbackInterface]  OnWebViewListener.OnAction, current thread=" + Thread.currentThread().getId());
-                            WebViewProxy.f27872e.OnWebViewNativeCall(str, str2);
+                            UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [CallbackInterface]  OnWebViewListener.OnAction, current thread=" + Thread.currentThread().getId());
+                            WebViewProxy.f27101e.OnWebViewNativeCall(str, str2);
                         }
                     });
                 } else {
-                    ((Activity) WebViewProxy.this.f27874f).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.WebViewProxy.CallbackInterface.2
+                    ((Activity) WebViewProxy.this.f27103f).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.WebViewProxy.CallbackInterface.2
                         @Override // java.lang.Runnable
                         public final void run() {
-                            UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [CallbackInterface] OnWebViewListener.OnAction, current thread=" + Thread.currentThread().getId());
-                            WebViewProxy.f27872e.OnWebViewNativeCall(str, str2);
+                            UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [CallbackInterface] OnWebViewListener.OnAction, current thread=" + Thread.currentThread().getId());
+                            WebViewProxy.f27101e.OnWebViewNativeCall(str, str2);
                         }
                     });
                 }
@@ -188,32 +188,32 @@ public class WebViewProxy {
         }
     }
 
-    public static /* synthetic */ boolean a(int i10) {
-        return i10 == 200 || i10 == 301 || i10 == 302;
+    public static /* synthetic */ boolean a(int i7) {
+        return i7 == 200 || i7 == 301 || i7 == 302;
     }
 
     public static /* synthetic */ Dialog g(WebViewProxy webViewProxy) {
-        webViewProxy.f27876h = null;
+        webViewProxy.f27105h = null;
         return null;
     }
 
     public static WebViewProxy getInstance() {
-        if (f27870c == null) {
+        if (f27099c == null) {
             synchronized (WebViewProxy.class) {
                 try {
-                    if (f27870c == null) {
-                        f27870c = new WebViewProxy();
+                    if (f27099c == null) {
+                        f27099c = new WebViewProxy();
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f27870c;
+        return f27099c;
     }
 
     public static /* synthetic */ WebView h(WebViewProxy webViewProxy) {
-        webViewProxy.f27875g = null;
+        webViewProxy.f27104g = null;
         return null;
     }
 
@@ -223,20 +223,20 @@ public class WebViewProxy {
     }
 
     public synchronized void closeWebView() {
-        Context context = this.f27874f;
+        Context context = this.f27103f;
         if (context != null) {
             ((Activity) context).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.WebViewProxy.8
                 @Override // java.lang.Runnable
                 public final void run() {
                     synchronized (WebViewProxy.class) {
                         try {
-                            if (WebViewProxy.f27871d && WebViewProxy.this.e()) {
-                                WebView webView = WebViewProxy.this.f27875g;
+                            if (WebViewProxy.f27100d && WebViewProxy.this.e()) {
+                                WebView webView = WebViewProxy.this.f27104g;
                                 JSHookAop.loadUrl(webView, "about:blank");
                                 webView.loadUrl("about:blank");
-                                WebViewProxy.this.f27875g.destroy();
+                                WebViewProxy.this.f27104g.destroy();
                                 WebViewProxy.h(WebViewProxy.this);
-                                WebViewProxy.this.f27876h.cancel();
+                                WebViewProxy.this.f27105h.cancel();
                             }
                         } catch (Throwable th) {
                             throw th;
@@ -248,14 +248,14 @@ public class WebViewProxy {
     }
 
     public synchronized void disposeWebView() {
-        ((Activity) this.f27874f).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.WebViewProxy.9
+        ((Activity) this.f27103f).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.WebViewProxy.9
             @Override // java.lang.Runnable
             public final void run() {
                 synchronized (WebViewProxy.class) {
                     try {
                         if (WebViewProxy.this.e()) {
-                            WebViewProxy.this.f27875g.destroy();
-                            WebViewProxy.this.f27876h.cancel();
+                            WebViewProxy.this.f27104g.destroy();
+                            WebViewProxy.this.f27105h.cancel();
                             WebViewProxy.h(WebViewProxy.this);
                             WebViewProxy.g(WebViewProxy.this);
                         }
@@ -268,14 +268,14 @@ public class WebViewProxy {
     }
 
     public synchronized void doOpenWebView(final Context context, final String str) {
-        this.f27884r++;
+        this.f27113r++;
         ((Activity) context).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.WebViewProxy.7
             @Override // java.lang.Runnable
             public final void run() {
                 synchronized (WebViewProxy.class) {
                     try {
-                        if (WebViewProxy.f27871d) {
-                            UniSdkUtils.e(WebViewProxy.f27869b, "WebViewProxy [doOpenWebView] cannot call openWebView twice at the same time");
+                        if (WebViewProxy.f27100d) {
+                            UniSdkUtils.e(WebViewProxy.f27098b, "WebViewProxy [doOpenWebView] cannot call openWebView twice at the same time");
                             return;
                         }
                         if (!WebViewProxy.this.e()) {
@@ -286,25 +286,25 @@ public class WebViewProxy {
                         if (!TextUtils.isEmpty(str) && (str.contains("survey.163.com") || str.contains("survey.netease.com") || str.contains("survey.easebar.com") || str.contains("research.163.com") || str.contains("research.easebar.com"))) {
                             strD = WebViewProxy.d(str);
                         }
-                        boolean unused = WebViewProxy.f27871d = true;
+                        boolean unused = WebViewProxy.f27100d = true;
                         int propInt = sdkBase.getPropInt("webview_post", 0);
-                        UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [doOpenWebView] final url=".concat(String.valueOf(strD)));
+                        UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [doOpenWebView] final url=".concat(String.valueOf(strD)));
                         if (propInt == 1) {
                             sdkBase.setPropInt("webview_post", 0);
-                            UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [doOpenWebView] postUrl");
+                            UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [doOpenWebView] postUrl");
                             String propStr = sdkBase.getPropStr("webview_body");
-                            UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [doOpenWebView] postUrl postBody=".concat(String.valueOf(propStr)));
-                            WebView webView = WebViewProxy.this.f27875g;
+                            UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [doOpenWebView] postUrl postBody=".concat(String.valueOf(propStr)));
+                            WebView webView = WebViewProxy.this.f27104g;
                             byte[] bytes = propStr.getBytes();
                             JSHookAop.postUrl(webView, strD, bytes);
                             webView.postUrl(strD, bytes);
                         } else {
-                            UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [doOpenWebView] loadUrl");
-                            WebView webView2 = WebViewProxy.this.f27875g;
+                            UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [doOpenWebView] loadUrl");
+                            WebView webView2 = WebViewProxy.this.f27104g;
                             JSHookAop.loadUrl(webView2, strD);
                             webView2.loadUrl(strD);
                         }
-                        WebViewProxy.this.f27876h.show();
+                        WebViewProxy.this.f27105h.show();
                     } catch (Throwable th) {
                         throw th;
                     }
@@ -319,31 +319,31 @@ public class WebViewProxy {
 
     public synchronized void onConfigChange(Configuration configuration) {
         try {
-            UniSdkUtils.d(f27869b, "WebViewProxy [onConfigChange] start");
+            UniSdkUtils.d(f27098b, "WebViewProxy [onConfigChange] start");
             if (e()) {
-                UniSdkUtils.d(f27869b, "WebViewProxy [onConfigChange] has isInitialized");
-                int i10 = configuration.orientation;
-                if (i10 == 2) {
-                    UniSdkUtils.d(f27869b, "WebViewProxy [onConfigChange] Configuration.ORIENTATION_LANDSCAPE...");
-                    if (this.f27876h.isShowing()) {
+                UniSdkUtils.d(f27098b, "WebViewProxy [onConfigChange] has isInitialized");
+                int i7 = configuration.orientation;
+                if (i7 == 2) {
+                    UniSdkUtils.d(f27098b, "WebViewProxy [onConfigChange] Configuration.ORIENTATION_LANDSCAPE...");
+                    if (this.f27105h.isShowing()) {
                         d();
                     }
-                } else if (i10 == 1) {
-                    UniSdkUtils.d(f27869b, "WebViewProxy [onConfigChange] Configuration.ORIENTATION_PORTRAIT...");
-                    UniSdkUtils.d(f27869b, "WebViewProxy [onConfigChange] mScreenWidthDp=" + this.f27881o + ", config.screenHeightDp=" + configuration.screenHeightDp);
-                    UniSdkUtils.d(f27869b, "WebViewProxy [onConfigChange] mScreenHeightDp=" + this.f27880n + ", config.screenHeightDp=" + configuration.screenHeightDp);
-                    int i11 = this.f27881o;
-                    int i12 = configuration.screenHeightDp;
-                    if (i11 != i12 || this.f27880n != i12) {
-                        UniSdkUtils.d(f27869b, "WebViewProxy [onConfigChange] call adjustSize");
-                        this.f27882p = 1;
+                } else if (i7 == 1) {
+                    UniSdkUtils.d(f27098b, "WebViewProxy [onConfigChange] Configuration.ORIENTATION_PORTRAIT...");
+                    UniSdkUtils.d(f27098b, "WebViewProxy [onConfigChange] mScreenWidthDp=" + this.f27110o + ", config.screenHeightDp=" + configuration.screenHeightDp);
+                    UniSdkUtils.d(f27098b, "WebViewProxy [onConfigChange] mScreenHeightDp=" + this.f27109n + ", config.screenHeightDp=" + configuration.screenHeightDp);
+                    int i10 = this.f27110o;
+                    int i11 = configuration.screenHeightDp;
+                    if (i10 != i11 || this.f27109n != i11) {
+                        UniSdkUtils.d(f27098b, "WebViewProxy [onConfigChange] call adjustSize");
+                        this.f27111p = 1;
                         d();
                     }
                 }
             }
-            this.f27881o = configuration.screenWidthDp;
-            this.f27880n = configuration.screenHeightDp;
-            UniSdkUtils.d(f27869b, "WebViewProxy [onConfigChange] reset size, mScreenWidthDp=" + this.f27881o + ", mScreenHeightDp=" + this.f27880n);
+            this.f27110o = configuration.screenWidthDp;
+            this.f27109n = configuration.screenHeightDp;
+            UniSdkUtils.d(f27098b, "WebViewProxy [onConfigChange] reset size, mScreenWidthDp=" + this.f27110o + ", mScreenHeightDp=" + this.f27109n);
         } catch (Throwable th) {
             throw th;
         }
@@ -351,19 +351,19 @@ public class WebViewProxy {
 
     public synchronized void onPause() {
         if (e()) {
-            UniSdkUtils.d(f27869b, "WebViewProxy [onPause]");
-            this.f27875g.onPause();
+            UniSdkUtils.d(f27098b, "WebViewProxy [onPause]");
+            this.f27104g.onPause();
         }
     }
 
     public synchronized void onResume() {
         try {
             if (e()) {
-                UniSdkUtils.d(f27869b, "WebViewProxy [onResume]");
-                if (this.f27876h.isShowing()) {
+                UniSdkUtils.d(f27098b, "WebViewProxy [onResume]");
+                if (this.f27105h.isShowing()) {
                     d();
                 }
-                this.f27875g.onResume();
+                this.f27104g.onResume();
             }
         } catch (Throwable th) {
             throw th;
@@ -371,9 +371,9 @@ public class WebViewProxy {
     }
 
     public void openWebView(final Context context, final String str) {
-        this.f27874f = context;
+        this.f27103f = context;
         int propInt = SdkMgr.getInst().getPropInt("WEBVIEW_MODE", 0);
-        this.f27883q = propInt;
+        this.f27112q = propInt;
         if (propInt != 1) {
             CachedThreadPoolUtil.getInstance().exec(new Runnable() { // from class: com.netease.ntunisdk.base.WebViewProxy.6
                 @Override // java.lang.Runnable
@@ -383,7 +383,7 @@ public class WebViewProxy {
             });
             return;
         }
-        this.f27878l = SdkMgr.getInst().getPropStr(ConstProp.WEBVIEW_FULLFIT, "0");
+        this.f27107l = SdkMgr.getInst().getPropStr(ConstProp.WEBVIEW_FULLFIT, "0");
         String propStr = SdkMgr.getInst().getPropStr(ConstProp.WEBVIEW_CLBTN, "0");
         String propStr2 = SdkMgr.getInst().getPropStr(ConstProp.WEBVIEW_SUPPORT_BACK_KEY, "0");
         JSONObject jSONObject = new JSONObject();
@@ -391,23 +391,23 @@ public class WebViewProxy {
             jSONObject.put("methodId", "NGWebViewOpenURL");
             jSONObject.put("URLString", str);
             jSONObject.put("intercept_schemes", "unisdk-jsbridge");
-            jSONObject.put("additionalUserAgent", " Unisdk/2.0 NetType/" + NetConnectivity.getNetworkType(this.f27874f));
+            jSONObject.put("additionalUserAgent", " Unisdk/2.0 NetType/" + NetConnectivity.getNetworkType(this.f27103f));
             if ("1".equals(propStr)) {
                 jSONObject.put("qstn_close_btn", "1");
             }
             if ("1".equals(propStr2)) {
                 jSONObject.put("supportBackKey", "1");
             }
-            if ("1".equals(this.f27878l)) {
+            if ("1".equals(this.f27107l)) {
                 jSONObject.put("isFullScreen", "1");
             } else {
-                DisplayMetrics displayMetrics = this.f27874f.getResources().getDisplayMetrics();
-                int i10 = displayMetrics.widthPixels;
-                int i11 = displayMetrics.heightPixels;
-                jSONObject.put("origin_x", i10 / 10);
-                jSONObject.put("origin_y", i11 / 10);
-                jSONObject.put("width", (i10 * 8) / 10);
-                jSONObject.put("height", (i11 * 8) / 10);
+                DisplayMetrics displayMetrics = this.f27103f.getResources().getDisplayMetrics();
+                int i7 = displayMetrics.widthPixels;
+                int i10 = displayMetrics.heightPixels;
+                jSONObject.put("origin_x", i7 / 10);
+                jSONObject.put("origin_y", i10 / 10);
+                jSONObject.put("width", (i7 * 8) / 10);
+                jSONObject.put("height", (i10 * 8) / 10);
             }
             SdkMgr.getInst().ntExtendFunc(jSONObject.toString());
         } catch (JSONException e5) {
@@ -416,72 +416,72 @@ public class WebViewProxy {
     }
 
     public void setWebViewListener(OnWebViewListener onWebViewListener) {
-        f27872e = onWebViewListener;
+        f27101e = onWebViewListener;
     }
 
     private void d() {
-        UniSdkUtils.d(f27869b, "WebViewProxy [adjustSize]");
-        Context context = this.f27874f;
+        UniSdkUtils.d(f27098b, "WebViewProxy [adjustSize]");
+        Context context = this.f27103f;
         Activity activity = (Activity) context;
-        int i10 = context.getResources().getConfiguration().orientation;
-        String str = f27869b;
-        StringBuilder sbL = b.l(i10, "WebViewProxy [adjustSize] tOrientation=", ", mOrientation=");
+        int i7 = context.getResources().getConfiguration().orientation;
+        String str = f27098b;
+        StringBuilder sbL = b.l(i7, "WebViewProxy [adjustSize] tOrientation=", ", mOrientation=");
         sbL.append(this.j);
         UniSdkUtils.d(str, sbL.toString());
-        if (i10 != this.j) {
-            UniSdkUtils.d(f27869b, "WebViewProxy [adjustSize] need refresh");
-            this.f27882p = 1;
+        if (i7 != this.j) {
+            UniSdkUtils.d(f27098b, "WebViewProxy [adjustSize] need refresh");
+            this.f27111p = 1;
         }
-        UniSdkUtils.d(f27869b, "WebViewProxy [adjustSize] mNeedRefreshSizeStuts=" + this.f27882p);
-        if (1 != this.f27882p) {
-            UniSdkUtils.d(f27869b, "WebViewProxy [adjustSize] is always the same, stop adjustSize");
+        UniSdkUtils.d(f27098b, "WebViewProxy [adjustSize] mNeedRefreshSizeStuts=" + this.f27111p);
+        if (1 != this.f27111p) {
+            UniSdkUtils.d(f27098b, "WebViewProxy [adjustSize] is always the same, stop adjustSize");
             return;
         }
-        this.f27882p = 2;
-        this.j = i10;
+        this.f27111p = 2;
+        this.j = i7;
         DisplayMetrics displayMetrics = new DisplayMetrics();
         activity.getWindowManager().getDefaultDisplay().getMetrics(displayMetrics);
-        int i11 = displayMetrics.widthPixels;
-        int i12 = displayMetrics.heightPixels;
-        UniSdkUtils.d(f27869b, "WebViewProxy [adjustSize] width:" + i11 + "height:" + i12);
-        String str2 = f27869b;
+        int i10 = displayMetrics.widthPixels;
+        int i11 = displayMetrics.heightPixels;
+        UniSdkUtils.d(f27098b, "WebViewProxy [adjustSize] width:" + i10 + "height:" + i11);
+        String str2 = f27098b;
         StringBuilder sb2 = new StringBuilder("WebViewProxy [adjustSize] isFullFit:");
-        sb2.append(this.f27878l);
+        sb2.append(this.f27107l);
         UniSdkUtils.d(str2, sb2.toString());
         WindowManager.LayoutParams layoutParams = new WindowManager.LayoutParams();
-        layoutParams.copyFrom(this.f27876h.getWindow().getAttributes());
-        if ("0".equals(this.f27878l)) {
-            if (UniSdkUtils.isTablet(this.f27874f)) {
-                UniSdkUtils.d(f27869b, "WebViewProxy [adjustSize] UniSdkUtils.isTablet true");
-                if (this.f27874f.getResources().getConfiguration().orientation == 2) {
-                    layoutParams.width = (int) (((double) i11) * 0.55d);
-                    layoutParams.height = (int) (((double) i12) * 0.5d);
-                } else if (this.f27874f.getResources().getConfiguration().orientation == 1) {
-                    layoutParams.width = (int) (((double) i11) * 0.7d);
-                    layoutParams.height = (int) (((double) i12) * 0.4d);
+        layoutParams.copyFrom(this.f27105h.getWindow().getAttributes());
+        if ("0".equals(this.f27107l)) {
+            if (UniSdkUtils.isTablet(this.f27103f)) {
+                UniSdkUtils.d(f27098b, "WebViewProxy [adjustSize] UniSdkUtils.isTablet true");
+                if (this.f27103f.getResources().getConfiguration().orientation == 2) {
+                    layoutParams.width = (int) (((double) i10) * 0.55d);
+                    layoutParams.height = (int) (((double) i11) * 0.5d);
+                } else if (this.f27103f.getResources().getConfiguration().orientation == 1) {
+                    layoutParams.width = (int) (((double) i10) * 0.7d);
+                    layoutParams.height = (int) (((double) i11) * 0.4d);
                 }
             } else {
-                UniSdkUtils.d(f27869b, "WebViewProxy [adjustSize] UniSdkUtils.isTablet false");
-                layoutParams.width = (int) (((double) i11) * 0.8d);
-                layoutParams.height = (int) (((double) i12) * 0.8d);
+                UniSdkUtils.d(f27098b, "WebViewProxy [adjustSize] UniSdkUtils.isTablet false");
+                layoutParams.width = (int) (((double) i10) * 0.8d);
+                layoutParams.height = (int) (((double) i11) * 0.8d);
             }
         }
         try {
             layoutParams.getClass().getField("layoutInDisplayCutoutMode").setInt(layoutParams, 1);
         } catch (Exception unused) {
         }
-        this.f27876h.getWindow().setAttributes(layoutParams);
-        UniSdkUtils.d(f27869b, "WebViewProxy [adjustSize] m_webView.requestFocus():".concat(String.valueOf(this.f27875g.requestFocus(OnLoginDoneListener.UNISDK_BIND_OK))));
-        ProgressDialog progressDialog = this.f27877i;
+        this.f27105h.getWindow().setAttributes(layoutParams);
+        UniSdkUtils.d(f27098b, "WebViewProxy [adjustSize] m_webView.requestFocus():".concat(String.valueOf(this.f27104g.requestFocus(OnLoginDoneListener.UNISDK_BIND_OK))));
+        ProgressDialog progressDialog = this.f27106i;
         if (progressDialog == null || !progressDialog.isShowing()) {
             return;
         }
-        this.f27877i.dismiss();
+        this.f27106i.dismiss();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public boolean e() {
-        return (this.f27876h == null || this.f27875g == null) ? false : true;
+        return (this.f27105h == null || this.f27104g == null) ? false : true;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -535,17 +535,17 @@ public class WebViewProxy {
     }
 
     public static /* synthetic */ void a(WebViewProxy webViewProxy, Context context) {
-        webViewProxy.f27879m = new RelativeLayout(context);
-        webViewProxy.f27875g = new WebView(context);
+        webViewProxy.f27108m = new RelativeLayout(context);
+        webViewProxy.f27104g = new WebView(context);
         if (Build.VERSION.SDK_INT >= 29) {
-            UniSdkUtils.i(f27869b, "WebViewProxy [setForceDarkAllowed]");
-            webViewProxy.f27875g.setForceDarkAllowed(false);
+            UniSdkUtils.i(f27098b, "WebViewProxy [setForceDarkAllowed]");
+            webViewProxy.f27104g.setForceDarkAllowed(false);
         }
-        webViewProxy.f27878l = SdkMgr.getInst().getPropStr(ConstProp.WEBVIEW_FULLFIT, "0");
+        webViewProxy.f27107l = SdkMgr.getInst().getPropStr(ConstProp.WEBVIEW_FULLFIT, "0");
         if ("1".equals(SdkMgr.getInst().getPropStr(ConstProp.WEBVIEW_BKCOLOR))) {
-            webViewProxy.f27875g.setBackgroundColor(0);
+            webViewProxy.f27104g.setBackgroundColor(0);
         }
-        WebSettings settings = webViewProxy.f27875g.getSettings();
+        WebSettings settings = webViewProxy.f27104g.getSettings();
         settings.setDomStorageEnabled(true);
         settings.setCacheMode(2);
         settings.setLoadWithOverviewMode(true);
@@ -557,50 +557,50 @@ public class WebViewProxy {
         settings.setAllowUniversalAccessFromFileURLs(false);
         settings.setJavaScriptEnabled(true);
         settings.setLightTouchEnabled(true);
-        settings.setUserAgentString(settings.getUserAgentString() + (" Unisdk/1.1 NetType/" + NetConnectivity.getNetworkType(webViewProxy.f27874f)));
-        UniSdkUtils.i(f27869b, "WebViewProxy [init] User Agent:" + settings.getUserAgentString());
-        if (webViewProxy.f27877i == null) {
+        settings.setUserAgentString(settings.getUserAgentString() + (" Unisdk/1.1 NetType/" + NetConnectivity.getNetworkType(webViewProxy.f27103f)));
+        UniSdkUtils.i(f27098b, "WebViewProxy [init] User Agent:" + settings.getUserAgentString());
+        if (webViewProxy.f27106i == null) {
             int identifier = context.getResources().getIdentifier("unisdk_webview_progressdialog", "layout", context.getPackageName());
             ProgressDialog progressDialog = new ProgressDialog(context);
             progressDialog.show();
             String propStr = SdkMgr.getInst().getPropStr(ConstProp.WEBVIEW_SUPPORT_BACK_KEY, "0");
-            UniSdkUtils.d(f27869b, "WebViewProxy [checkStatus] isSupportBackKey:".concat(String.valueOf(propStr)));
+            UniSdkUtils.d(f27098b, "WebViewProxy [checkStatus] isSupportBackKey:".concat(String.valueOf(propStr)));
             progressDialog.setCancelable(false);
             if ("1".equals(propStr)) {
                 progressDialog.setCancelable(true);
             }
             progressDialog.getWindow().setBackgroundDrawable(new ColorDrawable(0));
             progressDialog.setContentView(identifier);
-            webViewProxy.f27877i = progressDialog;
+            webViewProxy.f27106i = progressDialog;
         }
-        webViewProxy.f27875g.setWebViewClient(new WebViewClient() { // from class: com.netease.ntunisdk.base.WebViewProxy.2
+        webViewProxy.f27104g.setWebViewClient(new WebViewClient() { // from class: com.netease.ntunisdk.base.WebViewProxy.2
             @Override // android.webkit.WebViewClient
             public final void onPageFinished(WebView webView, String str) {
-                if (WebViewProxy.this.f27877i == null || !WebViewProxy.this.f27877i.isShowing()) {
+                if (WebViewProxy.this.f27106i == null || !WebViewProxy.this.f27106i.isShowing()) {
                     return;
                 }
-                WebViewProxy.this.f27877i.dismiss();
+                WebViewProxy.this.f27106i.dismiss();
             }
 
             @Override // android.webkit.WebViewClient
             public final void onPageStarted(WebView webView, String str, Bitmap bitmap) {
-                UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [init] [onPageStarted]");
-                WebViewProxy.this.f27877i.show();
+                UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [init] [onPageStarted]");
+                WebViewProxy.this.f27106i.show();
                 CachedThreadPoolUtil.getInstance().exec(new Runnable() { // from class: com.netease.ntunisdk.base.WebViewProxy.2.3
                     @Override // java.lang.Runnable
                     public final void run() {
                         Message message = new Message();
-                        message.arg1 = WebViewProxy.this.f27884r;
+                        message.arg1 = WebViewProxy.this.f27113r;
                         message.what = 1;
-                        WebViewProxy.this.f27873a.sendMessageDelayed(message, 6000L);
+                        WebViewProxy.this.f27102a.sendMessageDelayed(message, 6000L);
                     }
                 });
             }
 
             @Override // android.webkit.WebViewClient
-            public final void onReceivedError(WebView webView, int i10, String str, String str2) {
-                String str3 = WebViewProxy.f27869b;
-                StringBuilder sbI = AbstractC2594p.i("WebViewProxy [init] [onReceivedError], errorCode: ", str2, ", description: ", str, ", failingUrl: ");
+            public final void onReceivedError(WebView webView, int i7, String str, String str2) {
+                String str3 = WebViewProxy.f27098b;
+                StringBuilder sbI = AbstractC2552p.i("WebViewProxy [init] [onReceivedError], errorCode: ", str2, ", description: ", str, ", failingUrl: ");
                 sbI.append(str2);
                 UniSdkUtils.e(str3, sbI.toString());
                 WebViewProxy.this.new CallbackInterface().nativeCall("close", "error");
@@ -608,22 +608,22 @@ public class WebViewProxy {
 
             @Override // android.webkit.WebViewClient
             public final boolean shouldOverrideUrlLoading(WebView webView, final String str) {
-                UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [init] [shouldOverrideUrlLoading] url=".concat(String.valueOf(str)));
+                UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [init] [shouldOverrideUrlLoading] url=".concat(String.valueOf(str)));
                 if (str.startsWith("weixin://")) {
                     Intent intent = new Intent();
                     intent.setAction("android.intent.action.VIEW");
                     intent.setData(Uri.parse(str));
                     try {
-                        WebViewProxy.this.f27874f.startActivity(intent);
+                        WebViewProxy.this.f27103f.startActivity(intent);
                     } catch (Exception unused) {
-                        ((Activity) WebViewProxy.this.f27874f).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.WebViewProxy.2.1
+                        ((Activity) WebViewProxy.this.f27103f).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.WebViewProxy.2.1
                             @Override // java.lang.Runnable
                             public final void run() {
-                                new AlertDialog.Builder(WebViewProxy.this.f27874f).setMessage("未检测到客户端，请安装后重试。").setPositiveButton(CommonTips.OK_BTN, new DialogInterface.OnClickListener() { // from class: com.netease.ntunisdk.base.WebViewProxy.2.1.1
+                                new AlertDialog.Builder(WebViewProxy.this.f27103f).setMessage("未检测到客户端，请安装后重试。").setPositiveButton(CommonTips.OK_BTN, new DialogInterface.OnClickListener() { // from class: com.netease.ntunisdk.base.WebViewProxy.2.1.1
                                     @Override // android.content.DialogInterface.OnClickListener
                                     @SensorsDataInstrumented
-                                    public final void onClick(DialogInterface dialogInterface, int i10) {
-                                        SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i10);
+                                    public final void onClick(DialogInterface dialogInterface, int i7) {
+                                        SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i7);
                                     }
                                 }).setNegativeButton("取消", (DialogInterface.OnClickListener) null).show();
                             }
@@ -636,46 +636,46 @@ public class WebViewProxy {
                     intent2.setAction("android.intent.action.VIEW");
                     intent2.setData(Uri.parse(str));
                     try {
-                        WebViewProxy.this.f27874f.startActivity(intent2);
+                        WebViewProxy.this.f27103f.startActivity(intent2);
                     } catch (Exception e5) {
                         e5.printStackTrace();
-                        UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [init] [shouldOverrideUrlLoading] Exception=" + e5.toString());
-                        if (WebViewProxy.this.f27877i != null && WebViewProxy.this.f27877i.isShowing()) {
-                            WebViewProxy.this.f27877i.dismiss();
+                        UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [init] [shouldOverrideUrlLoading] Exception=" + e5.toString());
+                        if (WebViewProxy.this.f27106i != null && WebViewProxy.this.f27106i.isShowing()) {
+                            WebViewProxy.this.f27106i.dismiss();
                         }
                     }
                     return true;
                 }
                 if (str.contains("http://") || str.contains("https://") || !str.contains("://")) {
-                    UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [init] [shouldOverrideUrlLoading] 属于http/https协议");
+                    UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [init] [shouldOverrideUrlLoading] 属于http/https协议");
                     CachedThreadPoolUtil.getInstance().exec(new Runnable() { // from class: com.netease.ntunisdk.base.WebViewProxy.2.2
                         @Override // java.lang.Runnable
                         public final void run() throws Throwable {
                             int iB = WebViewProxy.b(str);
-                            UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [init] [shouldOverrideUrlLoading] status=".concat(String.valueOf(iB)));
+                            UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [init] [shouldOverrideUrlLoading] status=".concat(String.valueOf(iB)));
                             if (WebViewProxy.a(iB)) {
                                 return;
                             }
-                            UniSdkUtils.e(WebViewProxy.f27869b, "WebViewProxy [init] [shouldOverrideUrlLoading] fail to open url:" + str + ", status:" + iB);
+                            UniSdkUtils.e(WebViewProxy.f27098b, "WebViewProxy [init] [shouldOverrideUrlLoading] fail to open url:" + str + ", status:" + iB);
                             WebViewProxy.this.new CallbackInterface().nativeCall("close", "error");
                         }
                     });
                     return false;
                 }
-                UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [init] [shouldOverrideUrlLoading] 属于自定义协议");
+                UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [init] [shouldOverrideUrlLoading] 属于自定义协议");
                 String propStr2 = SdkMgr.getInst().getPropStr(ConstProp.WEBVIEW_UNKNOWN_PROTOCOL_HANDLE_MODE, "1");
-                UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [init] [shouldOverrideUrlLoading] unknownProtocolHandleMode=".concat(String.valueOf(propStr2)));
+                UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [init] [shouldOverrideUrlLoading] unknownProtocolHandleMode=".concat(String.valueOf(propStr2)));
                 if (propStr2.equals("1")) {
                     Intent intent3 = new Intent();
                     intent3.setAction("android.intent.action.VIEW");
                     intent3.setData(Uri.parse(str));
                     try {
-                        WebViewProxy.this.f27874f.startActivity(intent3);
+                        WebViewProxy.this.f27103f.startActivity(intent3);
                     } catch (Exception e8) {
                         e8.printStackTrace();
-                        UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [init] [shouldOverrideUrlLoading] Exception=" + e8.toString());
-                        if (WebViewProxy.this.f27877i != null && WebViewProxy.this.f27877i.isShowing()) {
-                            WebViewProxy.this.f27877i.dismiss();
+                        UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [init] [shouldOverrideUrlLoading] Exception=" + e8.toString());
+                        if (WebViewProxy.this.f27106i != null && WebViewProxy.this.f27106i.isShowing()) {
+                            WebViewProxy.this.f27106i.dismiss();
                         }
                     }
                 } else if (propStr2.equals("0")) {
@@ -684,16 +684,16 @@ public class WebViewProxy {
                 return true;
             }
         });
-        webViewProxy.f27875g.setWebChromeClient(new WebChromeClient() { // from class: com.netease.ntunisdk.base.WebViewProxy.3
+        webViewProxy.f27104g.setWebChromeClient(new WebChromeClient() { // from class: com.netease.ntunisdk.base.WebViewProxy.3
             @Override // android.webkit.WebChromeClient
             public final boolean onJsAlert(WebView webView, String str, String str2, JsResult jsResult) {
                 return super.onJsAlert(webView, str, str2, jsResult);
             }
         });
-        webViewProxy.f27875g.addJavascriptInterface(webViewProxy.new CallbackInterface(), "$CallbackInterface");
-        webViewProxy.f27879m.addView(webViewProxy.f27875g, new RelativeLayout.LayoutParams(-1, -1));
+        webViewProxy.f27104g.addJavascriptInterface(webViewProxy.new CallbackInterface(), "$CallbackInterface");
+        webViewProxy.f27108m.addView(webViewProxy.f27104g, new RelativeLayout.LayoutParams(-1, -1));
         String propStr2 = SdkMgr.getInst().getPropStr(ConstProp.WEBVIEW_CLBTN, "0");
-        UniSdkUtils.d(f27869b, "WebViewProxy [init] isShowClostBtn=".concat(String.valueOf(propStr2)));
+        UniSdkUtils.d(f27098b, "WebViewProxy [init] isShowClostBtn=".concat(String.valueOf(propStr2)));
         if ("1".equals(propStr2)) {
             Button button = new Button(context);
             webViewProxy.k = button;
@@ -701,7 +701,7 @@ public class WebViewProxy {
                 @Override // android.view.View.OnClickListener
                 @SensorsDataInstrumented
                 public final void onClick(View view) {
-                    if (WebViewProxy.this.f27876h != null && WebViewProxy.this.f27876h.isShowing()) {
+                    if (WebViewProxy.this.f27105h != null && WebViewProxy.this.f27105h.isShowing()) {
                         SdkMgr.getInst().setPropStr(ConstProp.WEBVIEW_FULLFIT, "0");
                         SdkMgr.getInst().setPropStr(ConstProp.WEBVIEW_CLBTN, "0");
                         WebViewProxy.this.closeWebView();
@@ -709,44 +709,44 @@ public class WebViewProxy {
                     SensorsDataAutoTrackHelper.trackViewOnClick(view);
                 }
             });
-            int i10 = (int) ((context.getResources().getDisplayMetrics().density * 34.0f) + 0.5f);
-            RelativeLayout.LayoutParams layoutParams = new RelativeLayout.LayoutParams(i10, i10);
+            int i7 = (int) ((context.getResources().getDisplayMetrics().density * 34.0f) + 0.5f);
+            RelativeLayout.LayoutParams layoutParams = new RelativeLayout.LayoutParams(i7, i7);
             layoutParams.addRule(11);
             webViewProxy.k.setLayoutParams(layoutParams);
             webViewProxy.k.setBackgroundResource(context.getResources().getIdentifier("unisdk_webview_close", "drawable", context.getPackageName()));
-            webViewProxy.f27879m.addView(webViewProxy.k);
+            webViewProxy.f27108m.addView(webViewProxy.k);
         }
-        UniSdkUtils.d(f27869b, "WebViewProxy [init] isFullFit:" + webViewProxy.f27878l);
-        if ("0".equals(webViewProxy.f27878l)) {
-            webViewProxy.f27876h = new Dialog(context, context.getResources().getIdentifier("unisdk_webview_dialog", "style", context.getPackageName()));
+        UniSdkUtils.d(f27098b, "WebViewProxy [init] isFullFit:" + webViewProxy.f27107l);
+        if ("0".equals(webViewProxy.f27107l)) {
+            webViewProxy.f27105h = new Dialog(context, context.getResources().getIdentifier("unisdk_webview_dialog", "style", context.getPackageName()));
         } else {
-            webViewProxy.f27876h = new Dialog(context, android.R.style.Theme.Black.NoTitleBar.Fullscreen);
+            webViewProxy.f27105h = new Dialog(context, android.R.style.Theme.Black.NoTitleBar.Fullscreen);
         }
-        webViewProxy.f27879m.setSystemUiVisibility(1536);
-        webViewProxy.f27876h.setContentView(webViewProxy.f27879m);
+        webViewProxy.f27108m.setSystemUiVisibility(1536);
+        webViewProxy.f27105h.setContentView(webViewProxy.f27108m);
         String propStr3 = SdkMgr.getInst().getPropStr(ConstProp.WEBVIEW_SUPPORT_BACK_KEY, "0");
-        c0.r(propStr3, "WebViewProxy [init] isSupportBackKey:", f27869b);
-        webViewProxy.f27876h.setCancelable(false);
+        e.r(propStr3, "WebViewProxy [init] isSupportBackKey:", f27098b);
+        webViewProxy.f27105h.setCancelable(false);
         if ("1".equals(propStr3)) {
-            webViewProxy.f27876h.setCancelable(true);
+            webViewProxy.f27105h.setCancelable(true);
         }
-        webViewProxy.f27876h.setCanceledOnTouchOutside(false);
+        webViewProxy.f27105h.setCanceledOnTouchOutside(false);
         webViewProxy.d();
-        webViewProxy.f27876h.setOnCancelListener(new DialogInterface.OnCancelListener() { // from class: com.netease.ntunisdk.base.WebViewProxy.5
+        webViewProxy.f27105h.setOnCancelListener(new DialogInterface.OnCancelListener() { // from class: com.netease.ntunisdk.base.WebViewProxy.5
             @Override // android.content.DialogInterface.OnCancelListener
             public final void onCancel(DialogInterface dialogInterface) {
-                boolean unused = WebViewProxy.f27871d = false;
+                boolean unused = WebViewProxy.f27100d = false;
                 WebViewProxy.g(WebViewProxy.this);
                 WebViewProxy.h(WebViewProxy.this);
                 WebViewProxy.i(WebViewProxy.this);
                 try {
-                    UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [init] [onCancel] [closeWebView] callback start");
+                    UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [init] [onCancel] [closeWebView] callback start");
                     JSONObject jSONObject = new JSONObject();
                     jSONObject.put("methodId", "NtCloseWebView");
                     jSONObject.put("result", "0");
                     ((SdkBase) SdkMgr.getInst()).extendFuncCall(jSONObject.toString());
                 } catch (Exception e5) {
-                    UniSdkUtils.i(WebViewProxy.f27869b, "WebViewProxy [init] [onCancel] [closeWebView] callback Exception=" + e5.toString());
+                    UniSdkUtils.i(WebViewProxy.f27098b, "WebViewProxy [init] [onCancel] [closeWebView] callback Exception=" + e5.toString());
                     e5.printStackTrace();
                 }
             }

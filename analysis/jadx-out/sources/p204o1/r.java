@@ -1,109 +1,109 @@
 package p204o1;
 
+import Be.k;
 import java.io.Serializable;
-import p109h8.e;
-import p370ze.k;
+import p112h8.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class r {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f42674a;
+    public final /* synthetic */ int f43072a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final C2251q f42675b;
+    public final C2277q f43073b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final C2251q f42676c;
+    public final C2277q f43074c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final C2251q f42677d;
+    public final C2277q f43075d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final C2251q f42678e;
+    public final C2277q f43076e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final Serializable f42679f;
+    public final Serializable f43077f;
 
     public r(String str) {
-        this.f42674a = 1;
-        this.f42679f = str;
-        this.f42675b = new C2251q(1, null);
-        this.f42676c = new C2251q(0, null);
-        this.f42677d = new C2251q(1, null);
-        this.f42678e = new C2251q(0, null);
+        this.f43072a = 1;
+        this.f43077f = str;
+        this.f43073b = new C2277q(1, null);
+        this.f43074c = new C2277q(0, null);
+        this.f43075d = new C2277q(1, null);
+        this.f43076e = new C2277q(0, null);
     }
 
-    public final C2251q a() {
-        switch (this.f42674a) {
+    public final C2277q a() {
+        switch (this.f43072a) {
             case 0:
                 break;
         }
-        return this.f42678e;
+        return this.f43076e;
     }
 
-    public final C2251q b() {
-        switch (this.f42674a) {
+    public final C2277q b() {
+        switch (this.f43072a) {
             case 0:
                 break;
         }
-        return this.f42675b;
+        return this.f43073b;
     }
 
-    public final C2251q c() {
-        switch (this.f42674a) {
+    public final C2277q c() {
+        switch (this.f43072a) {
             case 0:
                 break;
         }
-        return this.f42677d;
+        return this.f43075d;
     }
 
-    public final C2251q d() {
-        switch (this.f42674a) {
+    public final C2277q d() {
+        switch (this.f43072a) {
             case 0:
                 break;
         }
-        return this.f42676c;
+        return this.f43074c;
     }
 
     public final String toString() {
-        switch (this.f42674a) {
+        switch (this.f43072a) {
             case 0:
-                return k.e0((r[]) this.f42679f, null, null, 57);
+                return k.p0((r[]) this.f43077f, null, null, 57);
             default:
-                String str = (String) this.f42679f;
+                String str = (String) this.f43077f;
                 return str != null ? e.h(')', "RectRulers(", str) : super.toString();
         }
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     public r(r[] rVarArr) {
-        this.f42674a = 0;
-        this.f42679f = rVarArr;
+        this.f43072a = 0;
+        this.f43077f = rVarArr;
         int length = rVarArr.length;
-        C2251q[] c2251qArr = new C2251q[length];
-        for (int i10 = 0; i10 < length; i10++) {
-            c2251qArr[i10] = ((r[]) this.f42679f)[i10].b();
+        C2277q[] c2277qArr = new C2277q[length];
+        for (int i7 = 0; i7 < length; i7++) {
+            c2277qArr[i7] = ((r[]) this.f43077f)[i7].b();
         }
-        this.f42675b = new C2251q(1, new r0(c2251qArr, 0));
-        int length2 = ((r[]) this.f42679f).length;
-        C2251q[] c2251qArr2 = new C2251q[length2];
-        for (int i11 = 0; i11 < length2; i11++) {
-            c2251qArr2[i11] = ((r[]) this.f42679f)[i11].d();
+        this.f43073b = new C2277q(1, new r0(c2277qArr, 0));
+        int length2 = ((r[]) this.f43077f).length;
+        C2277q[] c2277qArr2 = new C2277q[length2];
+        for (int i10 = 0; i10 < length2; i10++) {
+            c2277qArr2[i10] = ((r[]) this.f43077f)[i10].d();
         }
-        this.f42676c = new C2251q(0, new C2250p(c2251qArr2, 0));
-        int length3 = ((r[]) this.f42679f).length;
-        C2251q[] c2251qArr3 = new C2251q[length3];
-        for (int i12 = 0; i12 < length3; i12++) {
-            c2251qArr3[i12] = ((r[]) this.f42679f)[i12].c();
+        this.f43074c = new C2277q(0, new C2276p(c2277qArr2, 0));
+        int length3 = ((r[]) this.f43077f).length;
+        C2277q[] c2277qArr3 = new C2277q[length3];
+        for (int i11 = 0; i11 < length3; i11++) {
+            c2277qArr3[i11] = ((r[]) this.f43077f)[i11].c();
         }
-        this.f42677d = new C2251q(1, new r0(c2251qArr3, 1));
-        int length4 = ((r[]) this.f42679f).length;
-        C2251q[] c2251qArr4 = new C2251q[length4];
-        for (int i13 = 0; i13 < length4; i13++) {
-            c2251qArr4[i13] = ((r[]) this.f42679f)[i13].a();
+        this.f43075d = new C2277q(1, new r0(c2277qArr3, 1));
+        int length4 = ((r[]) this.f43077f).length;
+        C2277q[] c2277qArr4 = new C2277q[length4];
+        for (int i12 = 0; i12 < length4; i12++) {
+            c2277qArr4[i12] = ((r[]) this.f43077f)[i12].a();
         }
-        this.f42678e = new C2251q(0, new C2250p(c2251qArr4, 1));
+        this.f43076e = new C2277q(0, new C2276p(c2277qArr4, 1));
     }
 }

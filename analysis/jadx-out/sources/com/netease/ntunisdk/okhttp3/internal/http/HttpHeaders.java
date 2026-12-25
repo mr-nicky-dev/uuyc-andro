@@ -136,15 +136,15 @@ public final class HttpHeaders {
 
     public static List<Challenge> parseChallenges(Headers headers, String str) {
         ArrayList arrayList = new ArrayList();
-        for (int i10 = 0; i10 < headers.size(); i10++) {
-            if (str.equalsIgnoreCase(headers.name(i10))) {
-                parseChallengeHeader(arrayList, new Buffer().writeUtf8(headers.value(i10)));
+        for (int i7 = 0; i7 < headers.size(); i7++) {
+            if (str.equalsIgnoreCase(headers.name(i7))) {
+                parseChallengeHeader(arrayList, new Buffer().writeUtf8(headers.value(i7)));
             }
         }
         return arrayList;
     }
 
-    public static int parseSeconds(String str, int i10) {
+    public static int parseSeconds(String str, int i7) {
         try {
             long j = Long.parseLong(str);
             if (j > 2147483647L) {
@@ -155,7 +155,7 @@ public final class HttpHeaders {
             }
             return (int) j;
         } catch (NumberFormatException unused) {
-            return i10;
+            return i7;
         }
     }
 
@@ -209,34 +209,34 @@ public final class HttpHeaders {
         cookieJar.saveFromResponse(httpUrl, all);
     }
 
-    private static String repeat(char c10, int i10) {
-        char[] cArr = new char[i10];
+    private static String repeat(char c10, int i7) {
+        char[] cArr = new char[i7];
         Arrays.fill(cArr, c10);
         return new String(cArr);
     }
 
     private static int skipAll(Buffer buffer, byte b4) {
-        int i10 = 0;
+        int i7 = 0;
         while (!buffer.exhausted() && buffer.getByte(0L) == b4) {
-            i10++;
+            i7++;
             buffer.readByte();
         }
-        return i10;
+        return i7;
     }
 
-    public static int skipUntil(String str, int i10, String str2) {
-        while (i10 < str.length() && str2.indexOf(str.charAt(i10)) == -1) {
-            i10++;
+    public static int skipUntil(String str, int i7, String str2) {
+        while (i7 < str.length() && str2.indexOf(str.charAt(i7)) == -1) {
+            i7++;
         }
-        return i10;
+        return i7;
     }
 
-    public static int skipWhitespace(String str, int i10) {
+    public static int skipWhitespace(String str, int i7) {
         char cCharAt;
-        while (i10 < str.length() && ((cCharAt = str.charAt(i10)) == ' ' || cCharAt == '\t')) {
-            i10++;
+        while (i7 < str.length() && ((cCharAt = str.charAt(i7)) == ' ' || cCharAt == '\t')) {
+            i7++;
         }
-        return i10;
+        return i7;
     }
 
     private static boolean skipWhitespaceAndCommas(Buffer buffer) {
@@ -270,9 +270,9 @@ public final class HttpHeaders {
     public static Set<String> varyFields(Headers headers) {
         Set<String> treeSet = Collections.EMPTY_SET;
         int size = headers.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            if ("Vary".equalsIgnoreCase(headers.name(i10))) {
-                String strValue = headers.value(i10);
+        for (int i7 = 0; i7 < size; i7++) {
+            if ("Vary".equalsIgnoreCase(headers.name(i7))) {
+                String strValue = headers.value(i7);
                 if (treeSet.isEmpty()) {
                     treeSet = new TreeSet<>((Comparator<? super String>) String.CASE_INSENSITIVE_ORDER);
                 }
@@ -291,10 +291,10 @@ public final class HttpHeaders {
         }
         Headers.Builder builder = new Headers.Builder();
         int size = headers.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            String strName = headers.name(i10);
+        for (int i7 = 0; i7 < size; i7++) {
+            String strName = headers.name(i7);
             if (setVaryFields.contains(strName)) {
-                builder.add(strName, headers.value(i10));
+                builder.add(strName, headers.value(i7));
             }
         }
         return builder.build();

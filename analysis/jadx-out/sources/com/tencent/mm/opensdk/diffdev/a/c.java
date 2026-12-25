@@ -8,16 +8,16 @@ import java.util.Iterator;
 final class c implements Runnable {
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    final /* synthetic */ b f30314g;
+    final /* synthetic */ b f29531g;
 
     public c(b bVar) {
-        this.f30314g = bVar;
+        this.f29531g = bVar;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
         ArrayList arrayList = new ArrayList();
-        arrayList.addAll(this.f30314g.f30313f.f30310c);
+        arrayList.addAll(this.f29531g.f29530f.f29527c);
         Iterator it = arrayList.iterator();
         while (it.hasNext()) {
             ((OAuthListener) it.next()).onQrcodeScanned();

@@ -4,11 +4,11 @@ import android.app.Activity;
 import android.app.Dialog;
 import android.content.Context;
 import android.text.TextUtils;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.inner.pushclient.PushManager;
 import com.netease.push.utils.PushLog;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class GCM {
     private static final int GCM_SUCCESS = 0;
@@ -37,7 +37,7 @@ public class GCM {
         try {
             Class.forName("com.netease.inner.pushclient.gcm.PushClient").getMethod("registerPush", Context.class, String.class).invoke(null, this.m_ctx, senderID);
         } catch (Exception e5) {
-            c0.z(e5, new StringBuilder("GCM_SDK_Client jars not found:"), TAG);
+            e.A(e5, new StringBuilder("GCM_SDK_Client jars not found:"), TAG);
         }
     }
 

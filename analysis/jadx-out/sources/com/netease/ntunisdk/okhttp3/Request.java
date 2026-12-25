@@ -158,22 +158,22 @@ public final class Request {
         public Builder url(String str) {
             String string;
             StringBuilder sb2;
-            int i10;
+            int i7;
             if (str == null) {
                 throw new NullPointerException("url == null");
             }
             if (!str.regionMatches(true, 0, "ws:", 0, 3)) {
                 if (str.regionMatches(true, 0, "wss:", 0, 4)) {
                     sb2 = new StringBuilder("https:");
-                    i10 = 4;
+                    i7 = 4;
                 } else {
                     string = str;
                 }
                 return url(HttpUrl.get(string));
             }
             sb2 = new StringBuilder("http:");
-            i10 = 3;
-            sb2.append(str.substring(i10));
+            i7 = 3;
+            sb2.append(str.substring(i7));
             string = sb2.toString();
             return url(HttpUrl.get(string));
         }

@@ -12,36 +12,36 @@ import android.os.IBinder;
 import android.os.Message;
 import com.xiaomi.push.fi;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class XMJobService extends Service {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    static Service f32026a;
+    static Service f31246a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private IBinder f860a = null;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @TargetApi(21)
     public static class a extends JobService {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        Binder f32027a;
+        Binder f31247a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private Handler f861a;
 
         /* JADX INFO: renamed from: com.xiaomi.push.service.XMJobService$a$a, reason: collision with other inner class name */
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static class HandlerC0052a extends Handler {
 
             /* JADX INFO: renamed from: a, reason: collision with root package name */
-            JobService f32028a;
+            JobService f31248a;
 
             public HandlerC0052a(JobService jobService) {
                 super(jobService.getMainLooper());
-                this.f32028a = jobService;
+                this.f31248a = jobService;
             }
 
             @Override // android.os.Handler
@@ -50,8 +50,8 @@ public class XMJobService extends Service {
                     return;
                 }
                 JobParameters jobParameters = (JobParameters) message.obj;
-                com.xiaomi.channel.commonutils.logger.b.m165a("Job finished " + jobParameters.getJobId());
-                this.f32028a.jobFinished(jobParameters, false);
+                com.xiaomi.channel.commonutils.logger.b.m164a("Job finished " + jobParameters.getJobId());
+                this.f31248a.jobFinished(jobParameters, false);
                 if (jobParameters.getJobId() == 1) {
                     fi.a(false);
                 }
@@ -59,14 +59,14 @@ public class XMJobService extends Service {
         }
 
         public a(Service service) {
-            this.f32027a = null;
-            this.f32027a = (Binder) com.xiaomi.push.bj.a((Object) this, "onBind", new Intent());
+            this.f31247a = null;
+            this.f31247a = (Binder) com.xiaomi.push.bj.a((Object) this, "onBind", new Intent());
             com.xiaomi.push.bj.a((Object) this, "attachBaseContext", service);
         }
 
         @Override // android.app.job.JobService
         public boolean onStartJob(JobParameters jobParameters) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("Job started " + jobParameters.getJobId());
+            com.xiaomi.channel.commonutils.logger.b.m164a("Job started " + jobParameters.getJobId());
             Intent intent = new Intent(this, (Class<?>) XMPushService.class);
             intent.setAction("com.xiaomi.push.timer");
             intent.setPackage(getPackageName());
@@ -81,7 +81,7 @@ public class XMJobService extends Service {
 
         @Override // android.app.job.JobService
         public boolean onStopJob(JobParameters jobParameters) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("Job stop " + jobParameters.getJobId());
+            com.xiaomi.channel.commonutils.logger.b.m164a("Job stop " + jobParameters.getJobId());
             return false;
         }
     }
@@ -95,20 +95,20 @@ public class XMJobService extends Service {
     @Override // android.app.Service
     public void onCreate() {
         super.onCreate();
-        this.f860a = new a(this).f32027a;
-        f32026a = this;
+        this.f860a = new a(this).f31247a;
+        f31246a = this;
     }
 
     @Override // android.app.Service
     public void onDestroy() {
         super.onDestroy();
-        f32026a = null;
+        f31246a = null;
     }
 
     @Override // android.app.Service
-    public int onStartCommand(Intent intent, int i10, int i11) {
-        int iOnStartCommand = super.onStartCommand(intent, i10, i11);
-        if (com.xiaomi.push.j.m671a((Context) this)) {
+    public int onStartCommand(Intent intent, int i7, int i10) {
+        int iOnStartCommand = super.onStartCommand(intent, i7, i10);
+        if (com.xiaomi.push.j.m670a((Context) this)) {
             return iOnStartCommand;
         }
         return 2;

@@ -3,56 +3,56 @@ package com.xiaomi.push;
 import com.xiaomi.mipush.sdk.Constants;
 import java.net.InetSocketAddress;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class da {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f31140a;
+    private int f30357a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private String f184a;
 
-    public da(String str, int i10) {
+    public da(String str, int i7) {
         this.f184a = str;
-        this.f31140a = i10;
+        this.f30357a = i7;
     }
 
     public int a() {
-        return this.f31140a;
+        return this.f30357a;
     }
 
     public String toString() {
-        if (this.f31140a <= 0) {
+        if (this.f30357a <= 0) {
             return this.f184a;
         }
-        return this.f184a + Constants.COLON_SEPARATOR + this.f31140a;
+        return this.f184a + Constants.COLON_SEPARATOR + this.f30357a;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public String m341a() {
+    public String m340a() {
         return this.f184a;
     }
 
-    public static da a(String str, int i10) {
+    public static da a(String str, int i7) {
         int iLastIndexOf = str.lastIndexOf(Constants.COLON_SEPARATOR);
         if (iLastIndexOf != -1) {
             String strSubstring = str.substring(0, iLastIndexOf);
             try {
-                int i11 = Integer.parseInt(str.substring(iLastIndexOf + 1));
-                if (i11 > 0) {
-                    i10 = i11;
+                int i10 = Integer.parseInt(str.substring(iLastIndexOf + 1));
+                if (i10 > 0) {
+                    i7 = i10;
                 }
             } catch (NumberFormatException unused) {
             }
             str = strSubstring;
         }
-        return new da(str, i10);
+        return new da(str, i7);
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static InetSocketAddress m340a(String str, int i10) {
-        da daVarA = a(str, i10);
-        return new InetSocketAddress(daVarA.m341a(), daVarA.a());
+    public static InetSocketAddress m339a(String str, int i7) {
+        da daVarA = a(str, i7);
+        return new InetSocketAddress(daVarA.m340a(), daVarA.a());
     }
 }

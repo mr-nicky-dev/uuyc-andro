@@ -1,17 +1,17 @@
 package com.remote.streamer.push;
 
 import A0.AbstractC0055b;
-import Af.T;
-import Af.e0;
-import Af.i0;
-import Oe.f;
-import Oe.k;
-import p286u.AbstractC2594p;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.T;
+import Cf.e0;
+import Cf.i0;
+import Qe.f;
+import Qe.k;
+import p287u.AbstractC2552p;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class TriggerUploadLog extends PushMsg {
@@ -19,7 +19,7 @@ public final class TriggerUploadLog extends PushMsg {
     public static final Companion Companion = new Companion(null);
     private final TriggerUploadLogData data;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -33,7 +33,7 @@ public final class TriggerUploadLog extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class TriggerUploadLogData {
         public static final int $stable = 0;
@@ -42,7 +42,7 @@ public final class TriggerUploadLog extends PushMsg {
         private final String deviceId;
         private final String userDeviceId;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -60,30 +60,30 @@ public final class TriggerUploadLog extends PushMsg {
             this((String) null, (String) null, (String) null, 7, (f) null);
         }
 
-        public static /* synthetic */ TriggerUploadLogData copy$default(TriggerUploadLogData triggerUploadLogData, String str, String str2, String str3, int i10, Object obj) {
-            if ((i10 & 1) != 0) {
+        public static /* synthetic */ TriggerUploadLogData copy$default(TriggerUploadLogData triggerUploadLogData, String str, String str2, String str3, int i7, Object obj) {
+            if ((i7 & 1) != 0) {
                 str = triggerUploadLogData.collectId;
             }
-            if ((i10 & 2) != 0) {
+            if ((i7 & 2) != 0) {
                 str2 = triggerUploadLogData.userDeviceId;
             }
-            if ((i10 & 4) != 0) {
+            if ((i7 & 4) != 0) {
                 str3 = triggerUploadLogData.deviceId;
             }
             return triggerUploadLogData.copy(str, str2, str3);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(TriggerUploadLogData triggerUploadLogData, p371zf.b bVar, g gVar) {
-            if (bVar.g(gVar) || triggerUploadLogData.collectId != null) {
-                bVar.p(gVar, 0, i0.f1636a, triggerUploadLogData.collectId);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(TriggerUploadLogData triggerUploadLogData, Bf.b bVar, g gVar) {
+            if (bVar.p(gVar) || triggerUploadLogData.collectId != null) {
+                bVar.A(gVar, 0, i0.f3915a, triggerUploadLogData.collectId);
             }
-            if (bVar.g(gVar) || triggerUploadLogData.userDeviceId != null) {
-                bVar.p(gVar, 1, i0.f1636a, triggerUploadLogData.userDeviceId);
+            if (bVar.p(gVar) || triggerUploadLogData.userDeviceId != null) {
+                bVar.A(gVar, 1, i0.f3915a, triggerUploadLogData.userDeviceId);
             }
-            if (!bVar.g(gVar) && triggerUploadLogData.deviceId == null) {
+            if (!bVar.p(gVar) && triggerUploadLogData.deviceId == null) {
                 return;
             }
-            bVar.p(gVar, 2, i0.f1636a, triggerUploadLogData.deviceId);
+            bVar.A(gVar, 2, i0.f3915a, triggerUploadLogData.deviceId);
         }
 
         public final String component1() {
@@ -137,21 +137,21 @@ public final class TriggerUploadLog extends PushMsg {
         public String toString() {
             String str = this.collectId;
             String str2 = this.userDeviceId;
-            return AbstractC0055b.o(AbstractC2594p.i("TriggerUploadLogData(collectId=", str, ", userDeviceId=", str2, ", deviceId="), this.deviceId, ")");
+            return AbstractC0055b.o(AbstractC2552p.i("TriggerUploadLogData(collectId=", str, ", userDeviceId=", str2, ", deviceId="), this.deviceId, ")");
         }
 
-        public /* synthetic */ TriggerUploadLogData(int i10, String str, String str2, String str3, e0 e0Var) {
-            if ((i10 & 1) == 0) {
+        public /* synthetic */ TriggerUploadLogData(int i7, String str, String str2, String str3, e0 e0Var) {
+            if ((i7 & 1) == 0) {
                 this.collectId = null;
             } else {
                 this.collectId = str;
             }
-            if ((i10 & 2) == 0) {
+            if ((i7 & 2) == 0) {
                 this.userDeviceId = null;
             } else {
                 this.userDeviceId = str2;
             }
-            if ((i10 & 4) == 0) {
+            if ((i7 & 4) == 0) {
                 this.deviceId = null;
             } else {
                 this.deviceId = str3;
@@ -164,8 +164,8 @@ public final class TriggerUploadLog extends PushMsg {
             this.deviceId = str3;
         }
 
-        public /* synthetic */ TriggerUploadLogData(String str, String str2, String str3, int i10, f fVar) {
-            this((i10 & 1) != 0 ? null : str, (i10 & 2) != 0 ? null : str2, (i10 & 4) != 0 ? null : str3);
+        public /* synthetic */ TriggerUploadLogData(String str, String str2, String str3, int i7, f fVar) {
+            this((i7 & 1) != 0 ? null : str, (i7 & 2) != 0 ? null : str2, (i7 & 4) != 0 ? null : str3);
         }
 
         public static /* synthetic */ void getCollectId$annotations() {
@@ -179,25 +179,25 @@ public final class TriggerUploadLog extends PushMsg {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ TriggerUploadLog(int i10, TriggerUploadLogData triggerUploadLogData, e0 e0Var) {
-        super(i10, e0Var);
-        if (1 != (i10 & 1)) {
-            T.g(i10, 1, TriggerUploadLog$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ TriggerUploadLog(int i7, TriggerUploadLogData triggerUploadLogData, e0 e0Var) {
+        super(i7, e0Var);
+        if (1 != (i7 & 1)) {
+            T.g(i7, 1, TriggerUploadLog$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
         this.data = triggerUploadLogData;
     }
 
-    public static /* synthetic */ TriggerUploadLog copy$default(TriggerUploadLog triggerUploadLog, TriggerUploadLogData triggerUploadLogData, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ TriggerUploadLog copy$default(TriggerUploadLog triggerUploadLog, TriggerUploadLogData triggerUploadLogData, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             triggerUploadLogData = triggerUploadLog.data;
         }
         return triggerUploadLog.copy(triggerUploadLogData);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(TriggerUploadLog triggerUploadLog, p371zf.b bVar, g gVar) {
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(TriggerUploadLog triggerUploadLog, Bf.b bVar, g gVar) {
         PushMsg.write$Self(triggerUploadLog, bVar, gVar);
-        bVar.D(gVar, 0, TriggerUploadLog$TriggerUploadLogData$$serializer.INSTANCE, triggerUploadLog.data);
+        bVar.r(gVar, 0, TriggerUploadLog$TriggerUploadLogData$$serializer.INSTANCE, triggerUploadLog.data);
     }
 
     public final TriggerUploadLogData component1() {

@@ -2,7 +2,7 @@ package com.sensorsdata.analytics.android.sdk.data.adapter;
 
 import android.net.Uri;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DbParams {
     public static final String APP_EXIT_DATA = "app_exit_data";
@@ -48,7 +48,7 @@ public class DbParams {
     private final Uri mUri;
     private final Uri mUserIdentities;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface PersistentName {
         public static final String APP_END_DATA = "app_end_data";
         public static final String DISTINCT_ID = "events_distinct_id";

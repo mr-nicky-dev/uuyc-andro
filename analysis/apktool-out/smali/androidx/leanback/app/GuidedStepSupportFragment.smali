@@ -1,6 +1,6 @@
 .class public Landroidx/leanback/app/GuidedStepSupportFragment;
 .super Landroidx/fragment/app/Fragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -26,7 +26,7 @@
 
 .field public h:Landroidx/leanback/widget/F;
 
-.field public i:Lt8/a;
+.field public i:Lio/sentry/internal/debugmeta/c;
 
 .field public j:Ljava/util/ArrayList;
 
@@ -69,7 +69,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {p0}, Landroidx/leanback/app/GuidedStepSupportFragment;->i()V
+    invoke-virtual {p0}, Landroidx/leanback/app/GuidedStepSupportFragment;->h()V
 
     .line 19
     .line 20
@@ -77,7 +77,7 @@
     return-void
 .end method
 
-.method public static h(Landroid/content/Context;)Z
+.method public static g(Landroid/content/Context;)Z
     .locals 3
 
     .line 1
@@ -150,7 +150,7 @@
 
 
 # virtual methods
-.method public final i()V
+.method public final h()V
     .locals 8
 
     .line 1
@@ -513,7 +513,7 @@
 
     .line 34
     .line 35
-    invoke-virtual {p0}, Landroidx/leanback/app/GuidedStepSupportFragment;->i()V
+    invoke-virtual {p0}, Landroidx/leanback/app/GuidedStepSupportFragment;->h()V
 
     .line 36
     .line 37
@@ -701,7 +701,7 @@
     move-result-object v0
 
     .line 5
-    invoke-static {v0}, Landroidx/leanback/app/GuidedStepSupportFragment;->h(Landroid/content/Context;)Z
+    invoke-static {v0}, Landroidx/leanback/app/GuidedStepSupportFragment;->g(Landroid/content/Context;)Z
 
     .line 6
     .line 7
@@ -769,7 +769,7 @@
     .line 37
     .line 38
     .line 39
-    invoke-static {v4}, Landroidx/leanback/app/GuidedStepSupportFragment;->h(Landroid/content/Context;)Z
+    invoke-static {v4}, Landroidx/leanback/app/GuidedStepSupportFragment;->g(Landroid/content/Context;)Z
 
     .line 40
     .line 41
@@ -1389,368 +1389,365 @@
 
     .line 350
     .line 351
-    new-instance v0, Lt8/a;
+    new-instance v0, Lio/sentry/internal/debugmeta/c;
 
     .line 352
     .line 353
     const/4 v1, 0x6
 
     .line 354
-    const/4 v2, 0x0
+    invoke-direct {v0, v1}, Lio/sentry/internal/debugmeta/c;-><init>(I)V
 
     .line 355
-    invoke-direct {v0, v2, v1}, Lt8/a;-><init>(BI)V
-
     .line 356
     .line 357
-    .line 358
     new-instance v1, Ljava/util/ArrayList;
 
+    .line 358
     .line 359
-    .line 360
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
+    .line 360
     .line 361
     .line 362
+    iput-object v1, v0, Lio/sentry/internal/debugmeta/c;->b:Ljava/lang/Object;
+
     .line 363
-    iput-object v1, v0, Lt8/a;->b:Ljava/lang/Object;
-
     .line 364
-    .line 365
-    iput-object v0, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->i:Lt8/a;
+    iput-object v0, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->i:Lio/sentry/internal/debugmeta/c;
 
+    .line 365
     .line 366
-    .line 367
     iget-object v2, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->f:Landroidx/leanback/widget/F;
 
+    .line 367
     .line 368
-    .line 369
     iget-object v4, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->h:Landroidx/leanback/widget/F;
 
+    .line 369
     .line 370
-    .line 371
     new-instance v5, Landroid/util/Pair;
 
+    .line 371
     .line 372
-    .line 373
     invoke-direct {v5, v2, v4}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
+    .line 373
     .line 374
     .line 375
-    .line 376
     invoke-virtual {v1, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 376
     .line 377
     .line 378
-    .line 379
     if-eqz v2, :cond_c
 
+    .line 379
     .line 380
-    .line 381
-    iput-object v0, v2, Landroidx/leanback/widget/F;->m:Lt8/a;
+    iput-object v0, v2, Landroidx/leanback/widget/F;->m:Lio/sentry/internal/debugmeta/c;
 
+    .line 381
     .line 382
-    .line 383
     :cond_c
     if-eqz v4, :cond_d
 
+    .line 383
     .line 384
+    iput-object v0, v4, Landroidx/leanback/widget/F;->m:Lio/sentry/internal/debugmeta/c;
+
     .line 385
-    iput-object v0, v4, Landroidx/leanback/widget/F;->m:Lt8/a;
-
     .line 386
-    .line 387
     :cond_d
-    iget-object v0, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->i:Lt8/a;
+    iget-object v0, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->i:Lio/sentry/internal/debugmeta/c;
 
+    .line 387
     .line 388
-    .line 389
     iget-object v1, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->g:Landroidx/leanback/widget/F;
 
+    .line 389
     .line 390
-    .line 391
-    iget-object v2, v0, Lt8/a;->b:Ljava/lang/Object;
+    iget-object v2, v0, Lio/sentry/internal/debugmeta/c;->b:Ljava/lang/Object;
 
+    .line 391
     .line 392
-    .line 393
     check-cast v2, Ljava/util/ArrayList;
 
+    .line 393
     .line 394
-    .line 395
     new-instance v4, Landroid/util/Pair;
 
+    .line 395
     .line 396
-    .line 397
     invoke-direct {v4, v1, v6}, Landroid/util/Pair;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
+    .line 397
     .line 398
     .line 399
-    .line 400
     invoke-virtual {v2, v4}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 400
     .line 401
     .line 402
-    .line 403
     if-eqz v1, :cond_e
 
+    .line 403
     .line 404
+    iput-object v0, v1, Landroidx/leanback/widget/F;->m:Lio/sentry/internal/debugmeta/c;
+
     .line 405
-    iput-object v0, v1, Landroidx/leanback/widget/F;->m:Lt8/a;
-
     .line 406
-    .line 407
     :cond_e
-    iget-object v0, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->i:Lt8/a;
+    iget-object v0, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->i:Lio/sentry/internal/debugmeta/c;
 
+    .line 407
     .line 408
-    .line 409
-    iput-object v12, v0, Lt8/a;->c:Ljava/lang/Object;
+    iput-object v12, v0, Lio/sentry/internal/debugmeta/c;->c:Ljava/lang/Object;
 
+    .line 409
     .line 410
-    .line 411
     iget-object v0, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->d:Landroidx/leanback/widget/L;
 
+    .line 411
     .line 412
-    .line 413
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 413
     .line 414
     .line 415
-    .line 416
     iget-object v0, v0, Landroidx/leanback/widget/L;->b:Landroidx/leanback/widget/VerticalGridView;
 
+    .line 416
     .line 417
-    .line 418
     iget-object v1, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->f:Landroidx/leanback/widget/F;
 
+    .line 418
     .line 419
-    .line 420
     invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Lf3/D;)V
 
+    .line 420
     .line 421
     .line 422
-    .line 423
     iget-object v0, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->d:Landroidx/leanback/widget/L;
 
+    .line 423
     .line 424
-    .line 425
     iget-object v0, v0, Landroidx/leanback/widget/L;->c:Landroidx/leanback/widget/VerticalGridView;
 
+    .line 425
     .line 426
-    .line 427
     if-eqz v0, :cond_f
 
+    .line 427
     .line 428
-    .line 429
     iget-object v1, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->g:Landroidx/leanback/widget/F;
 
+    .line 429
     .line 430
-    .line 431
     invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Lf3/D;)V
 
+    .line 431
     .line 432
     .line 433
-    .line 434
     :cond_f
     iget-object v0, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->e:Landroidx/leanback/widget/L;
 
+    .line 434
     .line 435
-    .line 436
     iget-object v0, v0, Landroidx/leanback/widget/L;->b:Landroidx/leanback/widget/VerticalGridView;
 
+    .line 436
     .line 437
-    .line 438
     iget-object v1, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->h:Landroidx/leanback/widget/F;
 
+    .line 438
     .line 439
-    .line 440
     invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Lf3/D;)V
 
+    .line 440
     .line 441
     .line 442
-    .line 443
     iget-object v0, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->k:Ljava/util/ArrayList;
 
+    .line 443
     .line 444
-    .line 445
     invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
 
+    .line 445
     .line 446
     .line 447
-    .line 448
     move-result v0
 
-    .line 449
+    .line 448
     if-nez v0, :cond_10
 
+    .line 449
     .line 450
-    .line 451
     invoke-virtual {v11}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
+    .line 451
     .line 452
     .line 453
-    .line 454
     move-result-object v0
 
-    .line 455
+    .line 454
     check-cast v0, Landroid/widget/LinearLayout$LayoutParams;
 
+    .line 455
     .line 456
-    .line 457
     const/4 v1, 0x0
 
-    .line 458
+    .line 457
     iput v1, v0, Landroid/widget/LinearLayout$LayoutParams;->weight:F
 
+    .line 458
     .line 459
-    .line 460
     invoke-virtual {v11, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
+    .line 460
     .line 461
     .line 462
-    .line 463
     goto :goto_3
 
-    .line 464
+    .line 463
     :cond_10
     iget-object v0, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->b:Landroid/view/ContextThemeWrapper;
 
+    .line 464
     .line 465
-    .line 466
     if-eqz v0, :cond_11
 
+    .line 466
     .line 467
-    .line 468
     goto :goto_2
 
-    .line 469
+    .line 468
     :cond_11
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getContext()Landroid/content/Context;
 
+    .line 469
     .line 470
     .line 471
-    .line 472
     move-result-object v0
 
-    .line 473
+    .line 472
     :goto_2
     new-instance v1, Landroid/util/TypedValue;
 
+    .line 473
     .line 474
-    .line 475
     invoke-direct {v1}, Landroid/util/TypedValue;-><init>()V
 
+    .line 475
     .line 476
     .line 477
-    .line 478
     invoke-virtual {v0}, Landroid/content/Context;->getTheme()Landroid/content/res/Resources$Theme;
 
+    .line 478
     .line 479
     .line 480
-    .line 481
     move-result-object v0
 
-    .line 482
+    .line 481
     const v2, 0x7f040279
 
+    .line 482
     .line 483
     .line 484
-    .line 485
     invoke-virtual {v0, v2, v1, v7}, Landroid/content/res/Resources$Theme;->resolveAttribute(ILandroid/util/TypedValue;Z)Z
 
+    .line 485
     .line 486
     .line 487
-    .line 488
     move-result v0
 
-    .line 489
+    .line 488
     if-eqz v0, :cond_12
 
+    .line 489
     .line 490
-    .line 491
     const v0, 0x7f0b0052
 
+    .line 491
     .line 492
     .line 493
-    .line 494
     invoke-virtual {v10, v0}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
+    .line 494
     .line 495
     .line 496
-    .line 497
     move-result-object v0
 
-    .line 498
+    .line 497
     invoke-virtual {v1}, Landroid/util/TypedValue;->getFloat()F
 
+    .line 498
     .line 499
     .line 500
-    .line 501
     move-result v1
 
-    .line 502
+    .line 501
     invoke-virtual {v0}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
 
+    .line 502
     .line 503
     .line 504
-    .line 505
     move-result-object v2
 
-    .line 506
+    .line 505
     check-cast v2, Landroid/widget/LinearLayout$LayoutParams;
 
+    .line 506
     .line 507
-    .line 508
     iput v1, v2, Landroid/widget/LinearLayout$LayoutParams;->weight:F
 
+    .line 508
     .line 509
-    .line 510
     invoke-virtual {v0, v2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
+    .line 510
     .line 511
     .line 512
-    .line 513
     :cond_12
     :goto_3
     const v0, 0x7f0e00b3
 
+    .line 513
     .line 514
     .line 515
-    .line 516
     invoke-virtual {v9, v0, v10, v8}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
 
+    .line 516
     .line 517
     .line 518
-    .line 519
     move-result-object v0
 
-    .line 520
+    .line 519
     if-eqz v0, :cond_13
 
+    .line 520
     .line 521
-    .line 522
     const v1, 0x7f0b02b4
 
+    .line 522
     .line 523
     .line 524
-    .line 525
     invoke-virtual {v10, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
 
+    .line 525
     .line 526
     .line 527
-    .line 528
     move-result-object v1
 
-    .line 529
+    .line 528
     check-cast v1, Landroid/widget/FrameLayout;
 
+    .line 529
     .line 530
-    .line 531
     invoke-virtual {v1, v0, v8}, Landroid/view/ViewGroup;->addView(Landroid/view/View;I)V
 
+    .line 531
     .line 532
     .line 533
-    .line 534
     :cond_13
     return-object v10
 .end method
@@ -1838,7 +1835,7 @@
 
     .line 39
     .line 40
-    iput-object v1, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->i:Lt8/a;
+    iput-object v1, p0, Landroidx/leanback/app/GuidedStepSupportFragment;->i:Lio/sentry/internal/debugmeta/c;
 
     .line 41
     .line 42

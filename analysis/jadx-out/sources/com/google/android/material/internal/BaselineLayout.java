@@ -5,53 +5,53 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewGroup;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BaselineLayout extends ViewGroup {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f23820a;
+    public int f23051a;
 
     public BaselineLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
-        this.f23820a = -1;
+        this.f23051a = -1;
     }
 
     @Override // android.view.View
     public int getBaseline() {
-        return this.f23820a;
+        return this.f23051a;
     }
 
     @Override // android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
         int childCount = getChildCount();
         int paddingLeft = getPaddingLeft();
-        int paddingRight = ((i12 - i10) - getPaddingRight()) - paddingLeft;
+        int paddingRight = ((i11 - i7) - getPaddingRight()) - paddingLeft;
         int paddingTop = getPaddingTop();
-        for (int i14 = 0; i14 < childCount; i14++) {
-            View childAt = getChildAt(i14);
+        for (int i13 = 0; i13 < childCount; i13++) {
+            View childAt = getChildAt(i13);
             if (childAt.getVisibility() != 8) {
                 int measuredWidth = childAt.getMeasuredWidth();
                 int measuredHeight = childAt.getMeasuredHeight();
-                int i15 = ((paddingRight - measuredWidth) / 2) + paddingLeft;
-                int baseline = (this.f23820a == -1 || childAt.getBaseline() == -1) ? paddingTop : (this.f23820a + paddingTop) - childAt.getBaseline();
-                childAt.layout(i15, baseline, measuredWidth + i15, measuredHeight + baseline);
+                int i14 = ((paddingRight - measuredWidth) / 2) + paddingLeft;
+                int baseline = (this.f23051a == -1 || childAt.getBaseline() == -1) ? paddingTop : (this.f23051a + paddingTop) - childAt.getBaseline();
+                childAt.layout(i14, baseline, measuredWidth + i14, measuredHeight + baseline);
             }
         }
     }
 
     @Override // android.view.View
-    public final void onMeasure(int i10, int i11) {
+    public final void onMeasure(int i7, int i10) {
         int childCount = getChildCount();
         int iMax = 0;
         int iMax2 = 0;
         int iCombineMeasuredStates = 0;
         int iMax3 = -1;
         int iMax4 = -1;
-        for (int i12 = 0; i12 < childCount; i12++) {
-            View childAt = getChildAt(i12);
+        for (int i11 = 0; i11 < childCount; i11++) {
+            View childAt = getChildAt(i11);
             if (childAt.getVisibility() != 8) {
-                measureChild(childAt, i10, i11);
+                measureChild(childAt, i7, i10);
                 int baseline = childAt.getBaseline();
                 if (baseline != -1) {
                     iMax3 = Math.max(iMax3, baseline);
@@ -64,8 +64,8 @@ public class BaselineLayout extends ViewGroup {
         }
         if (iMax3 != -1) {
             iMax = Math.max(iMax, Math.max(iMax4, getPaddingBottom()) + iMax3);
-            this.f23820a = iMax3;
+            this.f23051a = iMax3;
         }
-        setMeasuredDimension(View.resolveSizeAndState(Math.max(iMax2, getSuggestedMinimumWidth()), i10, iCombineMeasuredStates), View.resolveSizeAndState(Math.max(iMax, getSuggestedMinimumHeight()), i11, iCombineMeasuredStates << 16));
+        setMeasuredDimension(View.resolveSizeAndState(Math.max(iMax2, getSuggestedMinimumWidth()), i7, iCombineMeasuredStates), View.resolveSizeAndState(Math.max(iMax, getSuggestedMinimumHeight()), i10, iCombineMeasuredStates << 16));
     }
 }

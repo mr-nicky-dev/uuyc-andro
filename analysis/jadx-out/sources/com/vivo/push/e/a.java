@@ -6,19 +6,19 @@ import android.content.pm.ServiceInfo;
 import com.vivo.push.util.t;
 import com.vivo.push.util.z;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private volatile Boolean f30611a = null;
+    private volatile Boolean f29828a = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private volatile Boolean f30612b = null;
+    private volatile Boolean f29829b = null;
 
     private synchronized boolean c(Context context) {
-        if (this.f30612b != null) {
-            return this.f30612b.booleanValue();
+        if (this.f29829b != null) {
+            return this.f29829b.booleanValue();
         }
         boolean z = true;
         if (context == null) {
@@ -28,13 +28,13 @@ public final class a {
         if (!z.c(context, context.getPackageName()) && !zD) {
             z = false;
         }
-        this.f30612b = Boolean.valueOf(z);
-        return this.f30612b.booleanValue();
+        this.f29829b = Boolean.valueOf(z);
+        return this.f29829b.booleanValue();
     }
 
     private synchronized boolean d(Context context) {
-        if (this.f30611a != null) {
-            return this.f30611a.booleanValue();
+        if (this.f29828a != null) {
+            return this.f29828a.booleanValue();
         }
         if (context == null) {
             t.c("ConfigSecureUtil", "checkHasService paramContext is empty ");
@@ -45,20 +45,20 @@ public final class a {
             ServiceInfo[] serviceInfoArr = context.getPackageManager().getPackageInfo(context.getPackageName(), 4).services;
             if (serviceInfoArr == null) {
                 t.c("ConfigSecureUtil", "checkHasService serviceInfos is empty ");
-                this.f30611a = Boolean.TRUE;
+                this.f29828a = Boolean.TRUE;
             }
             for (ServiceInfo serviceInfo : serviceInfoArr) {
                 if (str.equals(((ComponentInfo) serviceInfo).name)) {
-                    this.f30611a = Boolean.TRUE;
-                    return this.f30611a.booleanValue();
+                    this.f29828a = Boolean.TRUE;
+                    return this.f29828a.booleanValue();
                 }
             }
-            this.f30611a = Boolean.FALSE;
+            this.f29828a = Boolean.FALSE;
         } catch (Exception e5) {
             t.a("ConfigSecureUtil", "checkHasService error " + e5.getMessage());
-            this.f30611a = Boolean.TRUE;
+            this.f29828a = Boolean.TRUE;
         }
-        return this.f30611a.booleanValue();
+        return this.f29828a.booleanValue();
     }
 
     public final synchronized byte[] a(Context context) {

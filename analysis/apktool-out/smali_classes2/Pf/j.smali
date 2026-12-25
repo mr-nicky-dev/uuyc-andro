@@ -1,171 +1,257 @@
 .class public final LPf/j;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements LPf/m;
+.super LLf/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# static fields
-.field public static final a:LPf/i;
+# instance fields
+.field public final synthetic e:I
+
+.field public final synthetic f:LPf/n;
+
+.field public final synthetic g:I
+
+.field public final synthetic h:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public synthetic constructor <init>(Ljava/lang/String;LPf/n;III)V
+    .locals 0
 
     .line 1
-    new-instance v0, LPf/i;
+    iput p5, p0, LPf/j;->e:I
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, LPf/j;->f:LPf/n;
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, LPf/j;->a:LPf/i;
+    iput p3, p0, LPf/j;->g:I
 
+    .line 6
     .line 7
+    iput p4, p0, LPf/j;->h:I
+
     .line 8
+    .line 9
+    const/4 p2, 0x1
+
+    .line 10
+    invoke-direct {p0, p1, p2}, LLf/a;-><init>(Ljava/lang/String;Z)V
+
+    .line 11
+    .line 12
+    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljavax/net/ssl/SSLSocket;)Z
-    .locals 0
+.method public final a()J
+    .locals 5
 
     .line 1
-    invoke-static {p1}, Lorg/conscrypt/Conscrypt;->isConscrypt(Ljavax/net/ssl/SSLSocket;)Z
+    iget v0, p0, LPf/j;->e:I
 
     .line 2
     .line 3
-    .line 4
-    move-result p1
-
-    .line 5
-    return p1
-.end method
-
-.method public final b(Ljavax/net/ssl/SSLSocket;)Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0, p1}, LPf/j;->a(Ljavax/net/ssl/SSLSocket;)Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    if-eqz v0, :cond_0
-
-    .line 6
-    .line 7
-    invoke-static {p1}, Lorg/conscrypt/Conscrypt;->getApplicationProtocol(Ljavax/net/ssl/SSLSocket;)Ljava/lang/String;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object p1
-
-    .line 11
-    return-object p1
-
-    .line 12
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 13
-    return-object p1
-.end method
-
-.method public final c(Ljavax/net/ssl/SSLSocket;Ljava/lang/String;Ljava/util/List;)V
-    .locals 0
-
-    .line 1
-    const-string p2, "protocols"
-
-    .line 2
-    .line 3
-    invoke-static {p3, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0, p1}, LPf/j;->a(Ljavax/net/ssl/SSLSocket;)Z
+    iget-object v0, p0, LPf/j;->f:LPf/n;
 
     .line 7
     .line 8
-    .line 9
-    move-result p2
+    :try_start_0
+    iget v1, p0, LPf/j;->g:I
 
+    .line 9
     .line 10
-    if-eqz p2, :cond_0
+    iget v2, p0, LPf/j;->h:I
 
     .line 11
     .line 12
-    const/4 p2, 0x1
+    const-string v3, "statusCode"
 
     .line 13
-    invoke-static {p1, p2}, Lorg/conscrypt/Conscrypt;->setUseSessionTickets(Ljavax/net/ssl/SSLSocket;Z)V
-
     .line 14
+    invoke-static {v2, v3}, LH/b;->s(ILjava/lang/String;)V
+
     .line 15
     .line 16
-    sget-object p2, LOf/n;->a:LOf/n;
-
     .line 17
-    .line 18
-    invoke-static {p3}, Lw5/a;->h(Ljava/util/List;)Ljava/util/ArrayList;
+    iget-object v3, v0, LPf/n;->w:LPf/w;
 
+    .line 18
     .line 19
+    invoke-virtual {v3, v1, v2}, LPf/w;->j(II)V
+    :try_end_0
+    .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
+
     .line 20
     .line 21
-    move-result-object p2
-
     .line 22
-    const/4 p3, 0x0
+    goto :goto_0
 
     .line 23
-    new-array p3, p3, [Ljava/lang/String;
+    :catch_0
+    move-exception v1
 
     .line 24
+    const/4 v2, 0x2
+
     .line 25
-    invoke-virtual {p2, p3}, Ljava/util/ArrayList;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-virtual {v0, v2, v2, v1}, LPf/n;->c(IILjava/io/IOException;)V
 
     .line 26
     .line 27
     .line 28
-    move-result-object p2
+    :goto_0
+    const-wide/16 v0, -0x1
 
     .line 29
-    check-cast p2, [Ljava/lang/String;
-
     .line 30
+    return-wide v0
+
     .line 31
-    invoke-static {p1, p2}, Lorg/conscrypt/Conscrypt;->setApplicationProtocols(Ljavax/net/ssl/SSLSocket;[Ljava/lang/String;)V
+    :pswitch_0
+    iget-object v0, p0, LPf/j;->f:LPf/n;
 
     .line 32
     .line 33
+    iget-object v0, v0, LPf/n;->k:LPf/y;
+
     .line 34
-    :cond_0
-    return-void
-.end method
+    .line 35
+    iget v1, p0, LPf/j;->h:I
 
-.method public final isSupported()Z
-    .locals 1
+    .line 36
+    .line 37
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    .line 1
-    sget-boolean v0, LOf/h;->d:Z
+    .line 38
+    .line 39
+    .line 40
+    const-string v0, "errorCode"
 
-    .line 2
-    .line 3
-    sget-boolean v0, LOf/h;->d:Z
+    .line 41
+    .line 42
+    invoke-static {v1, v0}, LH/b;->s(ILjava/lang/String;)V
 
-    .line 4
-    .line 5
-    return v0
+    .line 43
+    .line 44
+    .line 45
+    iget-object v0, p0, LPf/j;->f:LPf/n;
+
+    .line 46
+    .line 47
+    monitor-enter v0
+
+    .line 48
+    :try_start_1
+    iget-object v1, p0, LPf/j;->f:LPf/n;
+
+    .line 49
+    .line 50
+    iget-object v1, v1, LPf/n;->y:Ljava/util/LinkedHashSet;
+
+    .line 51
+    .line 52
+    iget v2, p0, LPf/j;->g:I
+
+    .line 53
+    .line 54
+    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object v2
+
+    .line 58
+    invoke-interface {v1, v2}, Ljava/util/Set;->remove(Ljava/lang/Object;)Z
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 59
+    .line 60
+    .line 61
+    monitor-exit v0
+
+    .line 62
+    const-wide/16 v0, -0x1
+
+    .line 63
+    .line 64
+    return-wide v0
+
+    .line 65
+    :catchall_0
+    move-exception v1
+
+    .line 66
+    monitor-exit v0
+
+    .line 67
+    throw v1
+
+    .line 68
+    :pswitch_1
+    iget-object v0, p0, LPf/j;->f:LPf/n;
+
+    .line 69
+    .line 70
+    iget v1, p0, LPf/j;->g:I
+
+    .line 71
+    .line 72
+    iget v2, p0, LPf/j;->h:I
+
+    .line 73
+    .line 74
+    :try_start_2
+    iget-object v3, v0, LPf/n;->w:LPf/w;
+
+    .line 75
+    .line 76
+    const/4 v4, 0x1
+
+    .line 77
+    invoke-virtual {v3, v4, v1, v2}, LPf/w;->i(ZII)V
+    :try_end_2
+    .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_1
+
+    .line 78
+    .line 79
+    .line 80
+    goto :goto_1
+
+    .line 81
+    :catch_1
+    move-exception v1
+
+    .line 82
+    const/4 v2, 0x2
+
+    .line 83
+    invoke-virtual {v0, v2, v2, v1}, LPf/n;->c(IILjava/io/IOException;)V
+
+    .line 84
+    .line 85
+    .line 86
+    :goto_1
+    const-wide/16 v0, -0x1
+
+    .line 87
+    .line 88
+    return-wide v0
+
+    .line 89
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

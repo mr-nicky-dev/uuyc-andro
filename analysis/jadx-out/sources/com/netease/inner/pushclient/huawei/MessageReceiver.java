@@ -18,7 +18,7 @@ import com.netease.pushclient.UnisdkDeviceUtil;
 import com.netease.pushclient.UploadUtil;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MessageReceiver extends HmsMessageService {
     private static final String TAG = "NGPush_Huawei_MessageReceiver";
@@ -39,7 +39,7 @@ public class MessageReceiver extends HmsMessageService {
         JSONObject jSONObjectOptJSONObject;
         String strOptString4;
         String strOptString5;
-        int i10;
+        int i7;
         String strOptString6;
         String string;
         String str = TAG;
@@ -59,7 +59,7 @@ public class MessageReceiver extends HmsMessageService {
                 jSONObject.optString("custom_content");
                 strOptString4 = jSONObjectOptJSONObject3.optString("plan_id");
                 strOptString5 = jSONObjectOptJSONObject3.optString(PushConstants.REGISTER_STATUS_PUSH_ID);
-                i10 = "".equals(jSONObject.optString("notify_id")) ? 0 : Integer.parseInt(jSONObject.optString("notify_id"));
+                i7 = "".equals(jSONObject.optString("notify_id")) ? 0 : Integer.parseInt(jSONObject.optString("notify_id"));
                 strOptString6 = jSONObject.optString("reqid", "");
                 string = jSONObject.toString();
                 strOptString = strOptString7;
@@ -74,17 +74,17 @@ public class MessageReceiver extends HmsMessageService {
                 jSONObject2.optString("custom_content");
                 strOptString4 = jSONObjectOptJSONObject4.optString("plan_id");
                 strOptString5 = jSONObjectOptJSONObject4.optString(PushConstants.REGISTER_STATUS_PUSH_ID);
-                i10 = "".equals(jSONObject2.optString("notify_id")) ? 0 : Integer.parseInt(jSONObject2.optString("notify_id"));
+                i7 = "".equals(jSONObject2.optString("notify_id")) ? 0 : Integer.parseInt(jSONObject2.optString("notify_id"));
                 strOptString6 = jSONObject2.optString("reqid", "");
                 string = jSONObject2.toString();
             }
             JSONObject jSONObject3 = jSONObjectOptJSONObject;
-            int i11 = i10;
+            int i10 = i7;
             String str2 = strOptString6;
             Log.d(str, "title=" + strOptString);
             Log.d(str, "msg=" + strOptString2);
             Log.d(str, "ext=" + strOptString3);
-            Log.d(str, "notifyid=" + i11);
+            Log.d(str, "notifyid=" + i10);
             Log.d(str, "reqid=" + str2);
             JSONObject jSONObject4 = new JSONObject();
             try {
@@ -99,7 +99,7 @@ public class MessageReceiver extends HmsMessageService {
             }
             UploadUtil.SendRequest(jSONObject4, context);
             try {
-                String strWriteToJsonString = (jSONObject3 != null ? new NotifyMessageImpl(strOptString, strOptString2, strOptString3, i11, str2, "", "hms", string, jSONObject3) : new NotifyMessageImpl(strOptString, strOptString2, strOptString3, i11, str2, "", "hms", string)).writeToJsonString();
+                String strWriteToJsonString = (jSONObject3 != null ? new NotifyMessageImpl(strOptString, strOptString2, strOptString3, i10, str2, "", "hms", string, jSONObject3) : new NotifyMessageImpl(strOptString, strOptString2, strOptString3, i10, str2, "", "hms", string)).writeToJsonString();
                 Intent intentCreateMessageIntent = PushClientReceiver.createMessageIntent();
                 intentCreateMessageIntent.putExtra("message", strWriteToJsonString);
                 intentCreateMessageIntent.putExtra(PushConstantsImpl.INTENT_LASTTIME_NAME, System.currentTimeMillis() / 1000);
@@ -119,7 +119,7 @@ public class MessageReceiver extends HmsMessageService {
     private void handleMessageV1(Context context, RemoteMessage remoteMessage) {
         String strOptString;
         String strOptString2;
-        int i10;
+        int i7;
         String strOptString3;
         String string;
         String str;
@@ -135,7 +135,7 @@ public class MessageReceiver extends HmsMessageService {
                 String strOptString4 = jSONObject.optString("title");
                 strOptString = jSONObject.optString("msg");
                 strOptString2 = jSONObject.optString("ext");
-                i10 = !"".equals(jSONObjectOptJSONObject.optString("notify_id")) ? Integer.parseInt(jSONObject.optString("notify_id")) : 0;
+                i7 = !"".equals(jSONObjectOptJSONObject.optString("notify_id")) ? Integer.parseInt(jSONObject.optString("notify_id")) : 0;
                 strOptString3 = jSONObject.optString("reqid", "");
                 str = strOptString4;
                 string = jSONObject.toString();
@@ -145,18 +145,18 @@ public class MessageReceiver extends HmsMessageService {
                 String strOptString5 = jSONObject2.optString("title");
                 strOptString = jSONObject2.optString("msg");
                 strOptString2 = jSONObject2.optString("ext");
-                i10 = !"".equals(jSONObject2.optString("notify_id")) ? Integer.parseInt(jSONObject2.optString("notify_id")) : 0;
+                i7 = !"".equals(jSONObject2.optString("notify_id")) ? Integer.parseInt(jSONObject2.optString("notify_id")) : 0;
                 strOptString3 = jSONObject2.optString("reqid", "");
                 string = jSONObject2.toString();
                 str = strOptString5;
             }
-            int i11 = i10;
+            int i10 = i7;
             String str3 = strOptString2;
             String str4 = strOptString;
             Log.d(str2, "title=" + str);
             Log.d(str2, "msg=" + str4);
             Log.d(str2, "ext=" + str3);
-            Log.d(str2, "notifyid=" + i11);
+            Log.d(str2, "notifyid=" + i10);
             Log.d(str2, "reqid=" + strOptString3);
             JSONObject jSONObject3 = new JSONObject();
             try {
@@ -178,7 +178,7 @@ public class MessageReceiver extends HmsMessageService {
             }
             UploadUtil.SendRequest(jSONObject3);
             try {
-                String strWriteToJsonString = new NotifyMessageImpl(str, str4, str3, i11, strOptString3, "", "huawei", string).writeToJsonString();
+                String strWriteToJsonString = new NotifyMessageImpl(str, str4, str3, i10, strOptString3, "", "huawei", string).writeToJsonString();
                 Intent intentCreateMessageIntent = PushClientReceiver.createMessageIntent();
                 intentCreateMessageIntent.putExtra("message", strWriteToJsonString);
                 intentCreateMessageIntent.putExtra(PushConstantsImpl.INTENT_LASTTIME_NAME, System.currentTimeMillis() / 1000);

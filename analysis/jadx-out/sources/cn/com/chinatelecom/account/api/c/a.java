@@ -9,12 +9,12 @@ import java.util.concurrent.Executors;
 public class a {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static Executor f22715b = Executors.newSingleThreadExecutor();
+    private static Executor f21946b = Executors.newSingleThreadExecutor();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public Handler f22716a = new Handler(Looper.getMainLooper());
+    public Handler f21947a = new Handler(Looper.getMainLooper());
 
     public static void a(Runnable runnable) {
-        f22715b.execute(runnable);
+        f21946b.execute(runnable);
     }
 }

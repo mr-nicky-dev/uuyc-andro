@@ -1,14 +1,14 @@
 .class public final Lcom/remote/app/ui/dialog/DuplicatedFileDialog;
 .super Lcom/remote/widget/dialog/AnimationDialog;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final synthetic w:[LVe/e;
+.field public static final synthetic x:[LXe/e;
 
 
 # instance fields
-.field public final v:LI7/g;
+.field public final w:Lio/sentry/internal/debugmeta/c;
 
 
 # direct methods
@@ -16,7 +16,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, LOe/p;
+    new-instance v0, LQe/p;
 
     .line 2
     .line 3
@@ -35,12 +35,12 @@
     const/4 v4, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LOe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2, v3, v4}, LQe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v1, LOe/w;->a:LOe/x;
+    sget-object v1, LQe/w;->a:LQe/x;
 
     .line 14
     .line 15
@@ -52,7 +52,7 @@
     const/4 v1, 0x1
 
     .line 19
-    new-array v1, v1, [LVe/e;
+    new-array v1, v1, [LXe/e;
 
     .line 20
     .line 21
@@ -60,7 +60,7 @@
 
     .line 22
     .line 23
-    sput-object v1, Lcom/remote/app/ui/dialog/DuplicatedFileDialog;->w:[LVe/e;
+    sput-object v1, Lcom/remote/app/ui/dialog/DuplicatedFileDialog;->x:[LXe/e;
 
     .line 24
     .line 25
@@ -76,11 +76,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lw9/g;->i:Lw9/g;
+    sget-object v0, Lx9/f;->i:Lx9/f;
 
     .line 5
     .line 6
-    invoke-static {p0, v0}, Lp4/g;->i(Landroidx/fragment/app/Fragment;LNe/d;)LI7/g;
+    invoke-static {p0, v0}, LE/e;->m(Landroidx/fragment/app/Fragment;LPe/d;)Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
@@ -88,7 +88,7 @@
     move-result-object v0
 
     .line 10
-    iput-object v0, p0, Lcom/remote/app/ui/dialog/DuplicatedFileDialog;->v:LI7/g;
+    iput-object v0, p0, Lcom/remote/app/ui/dialog/DuplicatedFileDialog;->w:Lio/sentry/internal/debugmeta/c;
 
     .line 11
     .line 12
@@ -101,7 +101,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lcom/remote/app/ui/dialog/DuplicatedFileDialog;->w:[LVe/e;
+    sget-object v0, Lcom/remote/app/ui/dialog/DuplicatedFileDialog;->x:[LXe/e;
 
     .line 2
     .line 3
@@ -112,11 +112,11 @@
 
     .line 5
     .line 6
-    iget-object v1, p0, Lcom/remote/app/ui/dialog/DuplicatedFileDialog;->v:LI7/g;
+    iget-object v1, p0, Lcom/remote/app/ui/dialog/DuplicatedFileDialog;->w:Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v1, p0, v0}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
+    invoke-virtual {v1, p0, v0}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
 
     .line 9
     .line 10
@@ -148,7 +148,7 @@
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p0, p1, v0}, Landroidx/fragment/app/DialogFragment;->t(II)V
+    invoke-virtual {p0, p1, v0}, Landroidx/fragment/app/DialogFragment;->q(II)V
 
     .line 9
     .line 10
@@ -164,7 +164,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -185,7 +185,7 @@
 
     .line 13
     .line 14
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -201,7 +201,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -211,7 +211,7 @@
     .line 7
     .line 8
     .line 9
-    sget-object p1, Lha/s;->a:Lye/p;
+    sget-object p1, Lja/q;->a:LAe/q;
 
     .line 10
     .line 11
@@ -227,12 +227,12 @@
 
     .line 16
     .line 17
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
     .line 19
     .line 20
-    invoke-static {p1}, Lha/s;->h(Landroid/content/Context;)I
+    invoke-static {p1}, Lja/q;->h(Landroid/content/Context;)I
 
     .line 21
     .line 22
@@ -248,7 +248,7 @@
     move-result-object v0
 
     .line 28
-    invoke-static {v0, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 29
     .line 30
@@ -293,7 +293,7 @@
 
     .line 50
     .line 51
-    invoke-static {p2, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 52
     .line 53
@@ -302,7 +302,7 @@
 
     .line 55
     .line 56
-    invoke-static {p2, v0}, Lm5/e;->C(Landroid/content/res/Resources;I)I
+    invoke-static {p2, v0}, LD5/a;->B(Landroid/content/res/Resources;I)I
 
     .line 57
     .line 58
@@ -339,7 +339,7 @@
 
     .line 72
     .line 73
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->w()Z
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->v()Z
 
     .line 74
     .line 75
@@ -355,7 +355,7 @@
 
     .line 80
     .line 81
-    invoke-static {p1}, Lm5/e;->E(I)I
+    invoke-static {p1}, LD5/a;->D(I)I
 
     .line 82
     .line 83
@@ -385,14 +385,14 @@
 
     .line 94
     .line 95
-    new-instance p2, Lw9/f;
+    new-instance p2, Lx9/e;
 
     .line 96
     .line 97
     const/4 v1, 0x0
 
     .line 98
-    invoke-direct {p2, p0, v1}, Lw9/f;-><init>(Lcom/remote/app/ui/dialog/DuplicatedFileDialog;I)V
+    invoke-direct {p2, p0, v1}, Lx9/e;-><init>(Lcom/remote/app/ui/dialog/DuplicatedFileDialog;I)V
 
     .line 99
     .line 100
@@ -414,14 +414,14 @@
 
     .line 109
     .line 110
-    new-instance p2, Lw9/f;
+    new-instance p2, Lx9/e;
 
     .line 111
     .line 112
     const/4 v1, 0x1
 
     .line 113
-    invoke-direct {p2, p0, v1}, Lw9/f;-><init>(Lcom/remote/app/ui/dialog/DuplicatedFileDialog;I)V
+    invoke-direct {p2, p0, v1}, Lx9/e;-><init>(Lcom/remote/app/ui/dialog/DuplicatedFileDialog;I)V
 
     .line 114
     .line 115
@@ -443,11 +443,11 @@
 
     .line 124
     .line 125
-    new-instance p2, Lw9/f;
+    new-instance p2, Lx9/e;
 
     .line 126
     .line 127
-    invoke-direct {p2, p0, v0}, Lw9/f;-><init>(Lcom/remote/app/ui/dialog/DuplicatedFileDialog;I)V
+    invoke-direct {p2, p0, v0}, Lx9/e;-><init>(Lcom/remote/app/ui/dialog/DuplicatedFileDialog;I)V
 
     .line 128
     .line 129

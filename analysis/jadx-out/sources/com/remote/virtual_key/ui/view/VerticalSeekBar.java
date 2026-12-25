@@ -1,12 +1,12 @@
 package com.remote.virtual_key.ui.view;
 
-import Oe.k;
-import Qe.b;
+import Qe.k;
+import Se.b;
 import android.graphics.Canvas;
 import android.view.MotionEvent;
 import androidx.appcompat.widget.AppCompatSeekBar;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class VerticalSeekBar extends AppCompatSeekBar {
     @Override // androidx.appcompat.widget.AppCompatSeekBar, android.widget.AbsSeekBar, android.widget.ProgressBar, android.view.View
@@ -18,8 +18,8 @@ public final class VerticalSeekBar extends AppCompatSeekBar {
     }
 
     @Override // android.widget.AbsSeekBar, android.widget.ProgressBar, android.view.View
-    public final void onMeasure(int i10, int i11) {
-        super.onMeasure(i10, i11);
+    public final void onMeasure(int i7, int i10) {
+        super.onMeasure(i7, i10);
         setMeasuredDimension(getMeasuredHeight(), getMeasuredWidth());
     }
 
@@ -33,9 +33,9 @@ public final class VerticalSeekBar extends AppCompatSeekBar {
         }
         float y6 = motionEvent.getY();
         int min = getMin();
-        int iY = b.y(getMax() - (((getMax() - min) * y6) / getHeight()));
-        if (iY >= min) {
-            min = iY;
+        int iR = b.r(getMax() - (((getMax() - min) * y6) / getHeight()));
+        if (iR >= min) {
+            min = iR;
         }
         int max = getMax();
         if (min > max) {

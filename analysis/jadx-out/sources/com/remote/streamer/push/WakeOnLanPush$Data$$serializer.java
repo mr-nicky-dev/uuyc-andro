@@ -1,20 +1,21 @@
 package com.remote.streamer.push;
 
-import Af.InterfaceC0106z;
-import Af.T;
-import Af.V;
-import Cf.q;
-import Oe.k;
-import p330wf.b;
-import p357ye.c;
-import p358yf.g;
-import p371zf.a;
-import p371zf.d;
+import Ae.InterfaceC0074c;
+import Af.g;
+import Bf.a;
+import Bf.c;
+import Bf.d;
+import Cf.InterfaceC0282z;
+import Cf.T;
+import Cf.V;
+import Ef.q;
+import Qe.k;
+import p361yf.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@c
-public final /* synthetic */ class WakeOnLanPush$Data$$serializer implements InterfaceC0106z {
+@InterfaceC0074c
+public final /* synthetic */ class WakeOnLanPush$Data$$serializer implements InterfaceC0282z {
     public static final int $stable;
     public static final WakeOnLanPush$Data$$serializer INSTANCE;
     private static final g descriptor;
@@ -31,52 +32,52 @@ public final /* synthetic */ class WakeOnLanPush$Data$$serializer implements Int
     private WakeOnLanPush$Data$$serializer() {
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public final b[] childSerializers() {
         return new b[]{WakeOnLanPush$TargetDevice$$serializer.INSTANCE};
     }
 
-    @Override // p330wf.a
-    public final WakeOnLanPush.Data deserialize(p371zf.c cVar) {
+    @Override // p361yf.a
+    public final WakeOnLanPush.Data deserialize(c cVar) {
         k.e(cVar, "decoder");
         g gVar = descriptor;
         a aVarB = cVar.b(gVar);
         boolean z = true;
-        int i10 = 0;
+        int i7 = 0;
         WakeOnLanPush.TargetDevice targetDevice = null;
         while (z) {
-            int iK = aVarB.k(gVar);
-            if (iK == -1) {
+            int iU = aVarB.u(gVar);
+            if (iU == -1) {
                 z = false;
             } else {
-                if (iK != 0) {
-                    throw new q(iK);
+                if (iU != 0) {
+                    throw new q(iU);
                 }
-                targetDevice = (WakeOnLanPush.TargetDevice) aVarB.i(gVar, 0, WakeOnLanPush$TargetDevice$$serializer.INSTANCE, targetDevice);
-                i10 = 1;
+                targetDevice = (WakeOnLanPush.TargetDevice) aVarB.A(gVar, 0, WakeOnLanPush$TargetDevice$$serializer.INSTANCE, targetDevice);
+                i7 = 1;
             }
         }
         aVarB.c(gVar);
-        return new WakeOnLanPush.Data(i10, targetDevice, null);
+        return new WakeOnLanPush.Data(i7, targetDevice, null);
     }
 
-    @Override // p330wf.a
+    @Override // p361yf.a
     public final g getDescriptor() {
         return descriptor;
     }
 
-    @Override // p330wf.b
+    @Override // p361yf.b
     public final void serialize(d dVar, WakeOnLanPush.Data data) {
         k.e(dVar, "encoder");
         k.e(data, "value");
         g gVar = descriptor;
-        p371zf.b bVarB = dVar.b(gVar);
-        bVarB.D(gVar, 0, WakeOnLanPush$TargetDevice$$serializer.INSTANCE, data.targetDevice);
+        Bf.b bVarB = dVar.b(gVar);
+        bVarB.r(gVar, 0, WakeOnLanPush$TargetDevice$$serializer.INSTANCE, data.targetDevice);
         bVarB.c(gVar);
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public /* bridge */ b[] typeParametersSerializers() {
-        return T.f1593b;
+        return T.f3872b;
     }
 }

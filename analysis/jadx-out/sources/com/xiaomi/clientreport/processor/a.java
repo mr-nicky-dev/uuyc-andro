@@ -29,14 +29,14 @@ import java.util.List;
 import javax.crypto.BadPaddingException;
 import javax.crypto.IllegalBlockSizeException;
 import javax.crypto.NoSuchPaddingException;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class a implements IEventProcessor {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    protected Context f30924a;
+    protected Context f30141a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private HashMap<String, ArrayList<com.xiaomi.clientreport.data.a>> f20a;
@@ -46,7 +46,7 @@ public class a implements IEventProcessor {
     }
 
     public void a(Context context) {
-        this.f30924a = context;
+        this.f30141a = context;
     }
 
     @Override // com.xiaomi.clientreport.processor.d
@@ -62,7 +62,7 @@ public class a implements IEventProcessor {
                 if (arrayList != null && arrayList.size() > 0) {
                     com.xiaomi.clientreport.data.a[] aVarArr = new com.xiaomi.clientreport.data.a[arrayList.size()];
                     arrayList.toArray(aVarArr);
-                    m178a(aVarArr);
+                    m177a(aVarArr);
                 }
             }
         }
@@ -73,10 +73,10 @@ public class a implements IEventProcessor {
     public String bytesToString(byte[] bArr) {
         byte[] bArrA;
         if (bArr != null && bArr.length >= 1) {
-            if (!com.xiaomi.clientreport.manager.a.a(this.f30924a).m174a().isEventEncrypted()) {
+            if (!com.xiaomi.clientreport.manager.a.a(this.f30141a).m173a().isEventEncrypted()) {
                 return bo.b(bArr);
             }
-            String strA = ca.a(this.f30924a);
+            String strA = ca.a(this.f30141a);
             if (!TextUtils.isEmpty(strA) && (bArrA = ca.a(strA)) != null && bArrA.length > 0) {
                 try {
                     return bo.b(Base64.decode(h.a(bArrA, bArr), 2));
@@ -109,15 +109,15 @@ public class a implements IEventProcessor {
         if (TextUtils.isEmpty(str)) {
             return null;
         }
-        if (!com.xiaomi.clientreport.manager.a.a(this.f30924a).m174a().isEventEncrypted()) {
-            return bo.m293a(str);
+        if (!com.xiaomi.clientreport.manager.a.a(this.f30141a).m173a().isEventEncrypted()) {
+            return bo.m292a(str);
         }
-        String strA = ca.a(this.f30924a);
-        byte[] bArrM293a = bo.m293a(str);
-        if (!TextUtils.isEmpty(strA) && bArrM293a != null && bArrM293a.length > 1 && (bArrA = ca.a(strA)) != null) {
+        String strA = ca.a(this.f30141a);
+        byte[] bArrM292a = bo.m292a(str);
+        if (!TextUtils.isEmpty(strA) && bArrM292a != null && bArrM292a.length > 1 && (bArrA = ca.a(strA)) != null) {
             try {
                 if (bArrA.length > 1) {
-                    return h.b(bArrA, Base64.encode(bArrM293a, 2));
+                    return h.b(bArrA, Base64.encode(bArrM292a, 2));
                 }
             } catch (Exception e5) {
                 com.xiaomi.channel.commonutils.logger.b.a(e5);
@@ -131,7 +131,7 @@ public class a implements IEventProcessor {
     }
 
     public void a(List<String> list) {
-        ca.a(this.f30924a, list);
+        ca.a(this.f30141a, list);
     }
 
     /* JADX WARN: Code duplicated, block: B:20:0x0037 A[PHI: r2 r3 r4
@@ -140,15 +140,15 @@ public class a implements IEventProcessor {
       0x0037: PHI (r4v9 java.io.File) = (r4v3 java.io.File), (r4v1 java.io.File), (r4v1 java.io.File) binds: [B:68:0x010b, B:32:0x0092, B:19:0x0035] A[DONT_GENERATE, DONT_INLINE]] */
     @Override // com.xiaomi.clientreport.processor.c
     public void a() throws Throwable {
-        ca.a(this.f30924a, "event", "eventUploading");
-        File[] fileArrM322a = ca.m322a(this.f30924a, "eventUploading");
-        if (fileArrM322a == null || fileArrM322a.length <= 0) {
+        ca.a(this.f30141a, "event", "eventUploading");
+        File[] fileArrM321a = ca.m321a(this.f30141a, "eventUploading");
+        if (fileArrM321a == null || fileArrM321a.length <= 0) {
             return;
         }
         FileLock fileLockLock = null;
         File file = null;
         RandomAccessFile randomAccessFile = null;
-        for (File file2 : fileArrM322a) {
+        for (File file2 : fileArrM321a) {
             if (file2 == null) {
                 if (fileLockLock != null && fileLockLock.isValid()) {
                     try {
@@ -166,7 +166,7 @@ public class a implements IEventProcessor {
                     try {
                         if (file2.length() > 5242880) {
                             com.xiaomi.channel.commonutils.logger.b.d("eventData read from cache file failed because " + file2.getName() + " is too big, length " + file2.length());
-                            a(file2.getName(), Formatter.formatFileSize(this.f30924a, file2.length()));
+                            a(file2.getName(), Formatter.formatFileSize(this.f30141a, file2.length()));
                             file2.delete();
                             if (fileLockLock != null && fileLockLock.isValid()) {
                                 try {
@@ -183,7 +183,7 @@ public class a implements IEventProcessor {
                             String absolutePath = file2.getAbsolutePath();
                             File file3 = new File(absolutePath + ".lock");
                             try {
-                                x.m879a(file3);
+                                x.m878a(file3);
                                 RandomAccessFile randomAccessFile2 = new RandomAccessFile(file3, "rw");
                                 try {
                                     fileLockLock = randomAccessFile2.getChannel().lock();
@@ -251,14 +251,14 @@ public class a implements IEventProcessor {
     }
 
     private String b(com.xiaomi.clientreport.data.a aVar) {
-        File file = new File(this.f30924a.getFilesDir(), "event");
+        File file = new File(this.f30141a.getFilesDir(), "event");
         String strA = a(aVar);
         StringBuilder sb2 = new StringBuilder();
         sb2.append(file.getAbsolutePath());
         String strO = AbstractC0055b.o(sb2, File.separator, strA);
-        for (int i10 = 0; i10 < 100; i10++) {
-            String str = strO + i10;
-            if (ca.m321a(this.f30924a, str)) {
+        for (int i7 = 0; i7 < 100; i7++) {
+            String str = strO + i7;
+            if (ca.m320a(this.f30141a, str)) {
                 return str;
             }
         }
@@ -266,7 +266,7 @@ public class a implements IEventProcessor {
     }
 
     private void a(String str, String str2) {
-        EventClientReport eventClientReportA = com.xiaomi.clientreport.manager.a.a(this.f30924a).a(5001, AbstractC2594p.e("24:", str, ",", str2));
+        EventClientReport eventClientReportA = com.xiaomi.clientreport.manager.a.a(this.f30141a).a(5001, AbstractC2552p.e("24:", str, ",", str2));
         ArrayList arrayList = new ArrayList();
         arrayList.add(eventClientReportA.toJsonString());
         a(arrayList);
@@ -282,11 +282,11 @@ public class a implements IEventProcessor {
                 FileInputStream fileInputStream2 = new FileInputStream(new File(str));
                 while (true) {
                     try {
-                        int i10 = fileInputStream2.read(bArr);
-                        if (i10 == -1) {
+                        int i7 = fileInputStream2.read(bArr);
+                        if (i7 == -1) {
                             break;
                         }
-                        if (i10 != 4) {
+                        if (i7 != 4) {
                             com.xiaomi.channel.commonutils.logger.b.d("eventData read from cache file failed because magicNumber error");
                             break;
                         }
@@ -294,11 +294,11 @@ public class a implements IEventProcessor {
                             com.xiaomi.channel.commonutils.logger.b.d("eventData read from cache file failed because magicNumber error");
                             break;
                         }
-                        int i11 = fileInputStream2.read(bArr2);
-                        if (i11 == -1) {
+                        int i10 = fileInputStream2.read(bArr2);
+                        if (i10 == -1) {
                             break;
                         }
-                        if (i11 != 4) {
+                        if (i10 != 4) {
                             com.xiaomi.channel.commonutils.logger.b.d("eventData read from cache file failed cause lengthBuffer error");
                             break;
                         }
@@ -341,9 +341,9 @@ public class a implements IEventProcessor {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m178a(com.xiaomi.clientreport.data.a[] aVarArr) throws Throwable {
+    public void m177a(com.xiaomi.clientreport.data.a[] aVarArr) throws Throwable {
         if (aVarArr == null || aVarArr.length == 0 || aVarArr[0] == null) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("event data write to cache file failed because data null");
+            com.xiaomi.channel.commonutils.logger.b.m164a("event data write to cache file failed because data null");
             return;
         }
         do {
@@ -365,7 +365,7 @@ public class a implements IEventProcessor {
         }
         try {
             File file = new File(strB + ".lock");
-            x.m879a(file);
+            x.m878a(file);
             randomAccessFile = new RandomAccessFile(file, "rw");
             try {
                 fileLockLock = randomAccessFile.getChannel().lock();
@@ -373,15 +373,15 @@ public class a implements IEventProcessor {
                     bufferedOutputStream = new BufferedOutputStream(new FileOutputStream(new File(strB), true));
                     try {
                         try {
-                            int i10 = 0;
+                            int i7 = 0;
                             for (com.xiaomi.clientreport.data.a aVar : aVarArr) {
                                 if (aVar != null) {
                                     byte[] bArrStringToBytes = stringToBytes(aVar.toJsonString());
                                     if (bArrStringToBytes != null && bArrStringToBytes.length >= 1 && bArrStringToBytes.length <= 4096) {
-                                        if (!ca.m321a(this.f30924a, strB)) {
-                                            int length = aVarArr.length - i10;
+                                        if (!ca.m320a(this.f30141a, strB)) {
+                                            int length = aVarArr.length - i7;
                                             com.xiaomi.clientreport.data.a[] aVarArr2 = new com.xiaomi.clientreport.data.a[length];
-                                            System.arraycopy(aVarArr, i10, aVarArr2, 0, length);
+                                            System.arraycopy(aVarArr, i7, aVarArr2, 0, length);
                                             x.a(bufferedOutputStream);
                                             a(randomAccessFile, fileLockLock);
                                             return aVarArr2;
@@ -390,7 +390,7 @@ public class a implements IEventProcessor {
                                         bufferedOutputStream.write(aa.a(bArrStringToBytes.length));
                                         bufferedOutputStream.write(bArrStringToBytes);
                                         bufferedOutputStream.flush();
-                                        i10++;
+                                        i7++;
                                     } else {
                                         com.xiaomi.channel.commonutils.logger.b.d("event data throw a invalid item ");
                                     }
@@ -452,7 +452,7 @@ public class a implements IEventProcessor {
 
     @Override // com.xiaomi.clientreport.processor.d
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void mo177a(com.xiaomi.clientreport.data.a aVar) {
+    public void mo176a(com.xiaomi.clientreport.data.a aVar) {
         if ((aVar instanceof EventClientReport) && this.f20a != null) {
             EventClientReport eventClientReport = (EventClientReport) aVar;
             String strA = a((com.xiaomi.clientreport.data.a) eventClientReport);

@@ -6,22 +6,22 @@ import org.json.JSONObject;
 public final class v {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public g f30504a = null;
+    public g f29721a = null;
 
-    public final void a(int i10, int i11, String str, String str2, String str3) {
-        af.b("typeTokenUaid=".concat(String.valueOf(i10)));
+    public final void a(int i7, int i10, String str, String str2, String str3) {
+        af.b("typeTokenUaid=".concat(String.valueOf(i7)));
         try {
-            if (this.f30504a == null) {
+            if (this.f29721a == null) {
                 return;
             }
             JSONObject jSONObject = new JSONObject();
-            jSONObject.put("resultCode", i11);
+            jSONObject.put("resultCode", i10);
             jSONObject.put("resultMsg", str);
             jSONObject.put("resultData", str2);
             jSONObject.put("seq", str3);
-            this.f30504a.onResult(jSONObject.toString());
-            this.f30504a = null;
-            if (i11 < 0) {
+            this.f29721a.onResult(jSONObject.toString());
+            this.f29721a = null;
+            if (i10 < 0) {
                 ae.c();
             }
         } catch (Exception e5) {

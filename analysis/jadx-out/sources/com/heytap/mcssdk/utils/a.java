@@ -4,10 +4,10 @@ package com.heytap.mcssdk.utils;
 public class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f25329a = "file";
+    private static final String f24562a = "file";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final String f25330b = "ro.crypto.type";
+    private static final String f24563b = "ro.crypto.type";
 
     private static String a(String str) {
         try {
@@ -18,6 +18,6 @@ public class a {
     }
 
     public static boolean a() {
-        return f25329a.equals(a(f25330b));
+        return f24562a.equals(a(f24563b));
     }
 }

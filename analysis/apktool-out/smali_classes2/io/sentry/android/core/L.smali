@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/L;
 .super Landroid/os/FileObserver;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -35,7 +35,7 @@
 
     .line 9
     .line 10
-    invoke-static {p3, p1}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, p1}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 11
     .line 12
@@ -105,7 +105,7 @@
 
     .line 23
     .line 24
-    invoke-interface {v2, v0, v3, p1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v2, v0, v3, p1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 25
     .line 26
@@ -123,7 +123,7 @@
     .line 32
     .line 33
     .line 34
-    invoke-static {p1}, LY4/b;->m(Ljava/lang/Object;)Lio/sentry/G;
+    invoke-static {p1}, Landroidx/leanback/widget/f0;->m(Ljava/lang/Object;)Lio/sentry/G;
 
     .line 35
     .line 36
@@ -174,7 +174,7 @@
 
     .line 60
     .line 61
-    invoke-static {p2, v1}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v1}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 62
     .line 63

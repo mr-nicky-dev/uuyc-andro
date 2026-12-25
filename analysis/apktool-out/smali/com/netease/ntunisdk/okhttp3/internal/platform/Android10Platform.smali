@@ -138,7 +138,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p1}, Lcom/huawei/hms/framework/common/a;->z(Ljavax/net/ssl/SSLSocket;)Z
+    invoke-static {p1}, Lc1/f;->u(Ljavax/net/ssl/SSLSocket;)Z
 
     .line 2
     .line 3
@@ -150,7 +150,7 @@
 
     .line 6
     .line 7
-    invoke-static {p1}, Lcom/huawei/hms/framework/common/a;->x(Ljavax/net/ssl/SSLSocket;)V
+    invoke-static {p1}, Lc1/f;->t(Ljavax/net/ssl/SSLSocket;)V
 
     .line 8
     .line 9
@@ -471,7 +471,7 @@
 
     .line 142
     .line 143
-    invoke-static {v1, p2}, Lcom/huawei/hms/framework/common/a;->w(Ljavax/net/ssl/SSLParameters;[Ljava/lang/String;)V
+    invoke-static {v1, p2}, Lc1/f;->s(Ljavax/net/ssl/SSLParameters;[Ljava/lang/String;)V
 
     .line 144
     .line 145
@@ -525,7 +525,7 @@
     .line 6
     .line 7
     .line 8
-    invoke-static {p1}, Lcom/huawei/hms/framework/common/a;->m(Ljavax/net/ssl/SSLSocket;)Ljava/lang/String;
+    invoke-static {p1}, Lc1/f;->k(Ljavax/net/ssl/SSLSocket;)Ljava/lang/String;
 
     .line 9
     .line 10

@@ -1,6 +1,6 @@
 .class public LD/g0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LD/I;
@@ -78,7 +78,7 @@
     return-void
 .end method
 
-.method public static k(LD/I;)LD/g0;
+.method public static j(LD/I;)LD/g0;
     .locals 7
 
     .line 1
@@ -798,7 +798,7 @@
 
     .line 59
     .line 60
-    check-cast v3, LI4/d;
+    check-cast v3, LA/g;
 
     .line 61
     .line 62
@@ -810,38 +810,34 @@
 
     .line 65
     .line 66
-    iget-object v3, v3, LI4/d;->b:Ljava/lang/Object;
+    iget-object v3, v3, LA/g;->a:LD/b0;
 
     .line 67
     .line 68
-    check-cast v3, LD/b0;
+    invoke-interface {v4, v2}, LD/I;->f(LD/c;)LD/H;
 
     .line 69
     .line 70
-    invoke-interface {v4, v2}, LD/I;->f(LD/c;)LD/H;
-
     .line 71
-    .line 72
-    .line 73
     move-result-object v5
 
-    .line 74
+    .line 72
     invoke-interface {v4, v2}, LD/I;->d(LD/c;)Ljava/lang/Object;
 
+    .line 73
+    .line 74
     .line 75
-    .line 76
-    .line 77
     move-result-object v4
 
-    .line 78
+    .line 76
     invoke-virtual {v3, v2, v5, v4}, LD/b0;->o(LD/c;LD/H;Ljava/lang/Object;)V
 
+    .line 77
+    .line 78
     .line 79
-    .line 80
-    .line 81
     goto :goto_0
 
-    .line 82
+    .line 80
     :cond_1
     :goto_1
     return-void

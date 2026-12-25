@@ -1,31 +1,31 @@
 package com.remote.app.ui.fragment.screen;
 
 import A0.C0057d;
-import A0.E;
-import A9.m;
-import Aa.C0077s;
-import B.AbstractC0111e;
-import B9.C0158a0;
-import B9.C0173f0;
-import B9.C0179h0;
-import B9.C0185j0;
-import B9.C0194n0;
-import B9.C0200q0;
-import B9.C0205t0;
-import B9.C0209v0;
-import B9.C0211w0;
-import B9.RunnableC0161b0;
-import Ce.d;
-import I7.g;
-import Oe.k;
-import Oe.r;
-import Oe.w;
-import S8.C;
-import S8.C0770k;
+import A9.d;
+import Ac.C0061c;
+import Ae.C;
+import Ae.g;
+import Ae.j;
+import Ae.q;
+import C9.C0191a0;
+import C9.C0197c0;
+import C9.C0203e0;
+import C9.C0211i0;
+import C9.C0213j0;
+import C9.C0219m0;
+import C9.C0223o0;
+import C9.C0225p0;
+import C9.V;
+import C9.W;
+import Qe.k;
+import Qe.p;
+import Qe.r;
+import Qe.w;
+import S8.C0743k;
 import S8.K;
-import U3.l;
-import Ve.e;
-import Xe.o;
+import U3.f;
+import Xe.e;
+import Y4.b;
 import android.content.Context;
 import android.content.pm.ApplicationInfo;
 import android.content.res.Resources;
@@ -43,7 +43,7 @@ import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.G;
 import androidx.fragment.app.H;
-import androidx.lifecycle.InterfaceC1218v;
+import androidx.lifecycle.InterfaceC1250v;
 import androidx.lifecycle.S;
 import androidx.viewpager2.widget.ViewPager2;
 import com.google.android.material.tabs.TabLayout;
@@ -55,145 +55,141 @@ import com.remote.app.ui.fragment.screen.ScreenKeyboardFragment;
 import com.remote.provider.BlinkFragment;
 import com.remote.screen_keyboard.ui.view.InvisibleEditText;
 import com.remote.widget.dialog.MsgBtnDivideDialog;
-import ef.D;
+import io.sentry.internal.debugmeta.c;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.List;
 import java.util.WeakHashMap;
 import java.util.concurrent.CopyOnWriteArrayList;
-import p025ba.n;
-import p111ha.s;
-import p115hf.M;
-import p115hf.N;
-import p115hf.Z;
-import p171lb.c;
-import p171lb.f;
-import p179m5.a;
-import p179m5.b;
-import p306v2.Q;
-import p357ye.A;
-import p357ye.i;
-import p357ye.p;
+import p055da.o;
+import p104gf.D;
+import p140ja.n;
+import p144jf.a;
+import p158kf.M;
+import p158kf.N;
+import p158kf.Z;
+import p305v2.F;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ScreenKeyboardFragment extends BlinkFragment {
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public static final /* synthetic */ e[] f29262s;
+    public static final /* synthetic */ e[] f28478s;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final String f29263g = "keyboard";
+    public final String f28479g = "keyboard";
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final g f29264h = p223p4.g.i(this, C0173f0.f2590i);
+    public final c f28480h = E.e.m(this, C0191a0.f3353i);
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final Object f29265i;
+    public final Object f28481i;
     public final Object j;
-    public final p k;
+    public final q k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public PointF f29266l;
+    public PointF f28482l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final C0200q0 f29267m;
+    public final C0213j0 f28483m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final p f29268n;
+    public final q f28484n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public volatile boolean f29269o;
+    public volatile boolean f28485o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public int f29270p;
+    public int f28486p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public final Z f29271q;
+    public final Z f28487q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public final M f29272r;
+    public final M f28488r;
 
     static {
-        Oe.p pVar = new Oe.p(ScreenKeyboardFragment.class, "binding", "getBinding()Lcom/remote/screen_keyboard/databinding/FragmentScreenKeyboardBinding;", 0);
-        w.f11157a.getClass();
-        f29262s = new e[]{pVar};
+        p pVar = new p(ScreenKeyboardFragment.class, "binding", "getBinding()Lcom/remote/screen_keyboard/databinding/FragmentScreenKeyboardBinding;", 0);
+        w.f12327a.getClass();
+        f28478s = new e[]{pVar};
     }
 
     public ScreenKeyboardFragment() {
-        C0158a0 c0158a0 = new C0158a0(this, 1);
-        C0209v0 c0209v0 = new C0209v0(this, 1);
-        i iVar = i.f48730c;
-        this.f29265i = a.J(iVar, new C0211w0(this, c0209v0, c0158a0, 0));
-        this.j = a.J(iVar, new m(this, new C0209v0(this, 0), 10));
-        this.k = a.K(new C0158a0(this, 2));
-        this.f29267m = new C0200q0(this);
-        this.f29268n = a.K(new C0158a0(this, 3));
-        this.f29271q = N.c(0);
-        this.f29272r = N.b(0, 5, p101gf.a.f36753b, 1);
+        V v5 = new V(this, 1);
+        C0223o0 c0223o0 = new C0223o0(this, 1);
+        j jVar = j.f1684c;
+        this.f28481i = f.I(jVar, new C0225p0(this, c0223o0, v5, 0));
+        this.j = f.I(jVar, new d(this, new C0223o0(this, 0), 11));
+        this.k = f.J(new V(this, 2));
+        this.f28483m = new C0213j0(this);
+        this.f28484n = f.J(new V(this, 3));
+        this.f28487q = N.c(0);
+        this.f28488r = N.b(0, 5, a.f39874b, 1);
     }
 
-    public static final Object w(ScreenKeyboardFragment screenKeyboardFragment, f fVar, d dVar) {
-        Object objG = D.F(S.j(screenKeyboardFragment), null, null, new C0077s(screenKeyboardFragment, fVar, (d) null, 3), 3).g(dVar);
-        return objG == De.a.f4909a ? objG : A.f48718a;
+    public static final Object v(ScreenKeyboardFragment screenKeyboardFragment, p200nb.f fVar, Ee.e eVar) {
+        Object objJ = D.F(S.j(screenKeyboardFragment), null, null, new C0061c(screenKeyboardFragment, fVar, (Ee.e) null, 6), 3).J(eVar);
+        return objJ == Fe.a.f6699a ? objJ : C.f1672a;
     }
 
     /* JADX WARN: Code duplicated, block: B:7:0x0013  */
-    public static final Object x(ScreenKeyboardFragment screenKeyboardFragment, f fVar, d dVar) {
-        C0205t0 c0205t0;
-        if (dVar instanceof C0205t0) {
-            c0205t0 = (C0205t0) dVar;
-            int i10 = c0205t0.f2729c;
-            if ((i10 & Integer.MIN_VALUE) != 0) {
-                c0205t0.f2729c = i10 - Integer.MIN_VALUE;
+    public static final Object x(ScreenKeyboardFragment screenKeyboardFragment, p200nb.f fVar, Ee.e eVar) {
+        C0219m0 c0219m0;
+        if (eVar instanceof C0219m0) {
+            c0219m0 = (C0219m0) eVar;
+            int i7 = c0219m0.f3466c;
+            if ((i7 & Integer.MIN_VALUE) != 0) {
+                c0219m0.f3466c = i7 - Integer.MIN_VALUE;
             } else {
-                c0205t0 = new C0205t0(dVar);
+                c0219m0 = new C0219m0(eVar);
             }
         } else {
-            c0205t0 = new C0205t0(dVar);
+            c0219m0 = new C0219m0(eVar);
         }
-        Object obj = c0205t0.f2728b;
-        De.a aVar = De.a.f4909a;
-        int i11 = c0205t0.f2729c;
-        A a10 = A.f48718a;
-        if (i11 == 0) {
-            b.R(obj);
-            Z z = screenKeyboardFragment.r().J;
-            c0205t0.f2727a = screenKeyboardFragment;
-            c0205t0.f2729c = 1;
-            z.b(fVar, c0205t0);
-            if (a10 != aVar) {
+        Object obj = c0219m0.f3465b;
+        Fe.a aVar = Fe.a.f6699a;
+        int i10 = c0219m0.f3466c;
+        C c10 = C.f1672a;
+        if (i10 == 0) {
+            b.P(obj);
+            Z z = screenKeyboardFragment.p().J;
+            c0219m0.f3464a = screenKeyboardFragment;
+            c0219m0.f3466c = 1;
+            z.b(fVar, c0219m0);
+            if (c10 != aVar) {
             }
         }
-        if (i11 != 1) {
-            if (i11 != 2) {
+        if (i10 != 1) {
+            if (i10 != 2) {
                 throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
             }
-            b.R(obj);
-            return a10;
+            b.P(obj);
+            return c10;
         }
-        screenKeyboardFragment = c0205t0.f2727a;
-        b.R(obj);
-        Z z2 = screenKeyboardFragment.t().f15337h;
+        screenKeyboardFragment = c0219m0.f3464a;
+        b.P(obj);
+        Z z2 = screenKeyboardFragment.q().f16628h;
         Boolean bool = Boolean.FALSE;
-        c0205t0.f2727a = null;
-        c0205t0.f2729c = 2;
-        z2.b(bool, c0205t0);
-        return a10 == aVar ? aVar : a10;
+        c0219m0.f3464a = null;
+        c0219m0.f3466c = 2;
+        z2.b(bool, c0219m0);
+        return c10 == aVar ? aVar : c10;
     }
 
     public final void A(float f10) {
-        float f11 = f10 - t().f15332c;
-        p257rb.a.b("ScreenKeyboardFragment", "try transBy " + f11);
+        float f11 = f10 - q().f16623c;
+        p284tb.a.b("ScreenKeyboardFragment", "try transBy " + f11);
         if (f11 == 0.0f) {
             return;
         }
         if (f11 > 0.0f && f10 != 0.0f) {
             G gRequireActivity = requireActivity();
             k.c(gRequireActivity, "null cannot be cast to non-null type com.remote.app.ui.activity.ScreenActivity");
-            float fL = ((l) ((ScreenActivity) gRequireActivity).d0()).l();
-            p257rb.a.b("ScreenKeyboardFragment", "transY " + fL);
-            float fAbs = Math.abs(fL);
+            float fQ = ((c) ((ScreenActivity) gRequireActivity).d0()).q();
+            p284tb.a.b("ScreenKeyboardFragment", "transY " + fQ);
+            float fAbs = Math.abs(fQ);
             if (f11 > fAbs) {
                 f11 = fAbs;
             }
@@ -201,121 +197,128 @@ public final class ScreenKeyboardFragment extends BlinkFragment {
         if (f11 == 0.0f) {
             return;
         }
-        p099gc.a.f36689a.d(new K(0.0f, f11, C.f12702c));
-        t().f15332c += f11;
-        p257rb.a.e("ScreenKeyboardFragment", "translate surface by keyboard, transBy " + f11);
+        p129ic.a.f37939a.d(new K(0.0f, f11, S8.C.f12749c));
+        q().f16623c += f11;
+        p284tb.a.e("ScreenKeyboardFragment", "translate surface by keyboard, transBy " + f11);
     }
 
     public final void B() {
-        int iE;
-        int i10;
-        int iE2;
-        int iV;
+        int iD;
+        int i7;
+        int iD2;
+        int iN;
         int iMax;
-        f fVar = (f) r().J.getValue();
-        if (k.a(fVar, p171lb.a.f41168a)) {
-            iV = 0;
-        } else if (k.a(fVar, c.f41170a)) {
-            Collection collection = (Collection) r().f15422I.d();
+        p200nb.f fVar = (p200nb.f) p().J.getValue();
+        if (k.a(fVar, p200nb.a.f42664a)) {
+            iN = 0;
+        } else if (k.a(fVar, p200nb.c.f42666a)) {
+            Collection collection = (Collection) p().f16716I.d();
             if (collection == null || collection.isEmpty()) {
-                iV = this.f29270p;
+                iN = this.f28486p;
             } else {
-                p pVar = s.f37025a;
+                q qVar = p140ja.q.f39844a;
                 Context contextRequireContext = requireContext();
                 k.d(contextRequireContext, "requireContext(...)");
-                boolean zB = s.b(contextRequireContext);
+                boolean zB = p140ja.q.b(contextRequireContext);
                 G gRequireActivity = requireActivity();
                 k.d(gRequireActivity, "requireActivity(...)");
-                int height = s.j(gRequireActivity).getHeight();
+                int height = p140ja.q.j(gRequireActivity).getHeight();
                 if (getResources().getConfiguration().orientation != 1) {
-                    int height2 = m().f3497f.f3499b.getHeight();
+                    int height2 = l().f5854f.f5856b.getHeight();
                     if (zB) {
                         iMax = (height / 4) - height2;
                     } else {
                         Resources resources = requireContext().getResources();
                         k.d(resources, "getResources(...)");
-                        iMax = Math.max(((height * 2) / 5) - height2, p179m5.e.C(resources, PadEvent.KEYCODE_LEFT_STICK));
+                        iMax = Math.max(((height * 2) / 5) - height2, D5.a.B(resources, PadEvent.KEYCODE_LEFT_STICK));
                     }
                 } else {
                     iMax = (height * 300) / 812;
                 }
-                iV = Math.max(this.f29270p, iMax);
+                iN = Math.max(this.f28486p, iMax);
             }
         } else {
-            if (!k.a(fVar, p171lb.d.f41171a) && !k.a(fVar, p171lb.b.f41169a)) {
-                throw new K4.a();
+            if (!k.a(fVar, p200nb.d.f42667a) && !k.a(fVar, p200nb.b.f42665a)) {
+                throw new g();
             }
-            p pVar2 = s.f37025a;
+            q qVar2 = p140ja.q.f39844a;
             Context contextRequireContext2 = requireContext();
             k.d(contextRequireContext2, "requireContext(...)");
-            boolean zB2 = s.b(contextRequireContext2);
+            boolean zB2 = p140ja.q.b(contextRequireContext2);
             G gRequireActivity2 = requireActivity();
             k.d(gRequireActivity2, "requireActivity(...)");
-            int height3 = s.j(gRequireActivity2).getHeight();
-            int height4 = m().f3497f.f3499b.getHeight();
+            int height3 = p140ja.q.j(gRequireActivity2).getHeight();
+            int height4 = l().f5854f.f5856b.getHeight();
             if (getResources().getConfiguration().orientation != 1) {
                 if (zB2) {
-                    iE = (height3 / 3) - height4;
-                    iE2 = (height3 * 3) / 5;
-                    i10 = iE2 - height4;
+                    iD = (height3 / 3) - height4;
+                    iD2 = (height3 * 3) / 5;
+                    i7 = iD2 - height4;
                 } else {
-                    int i11 = ((height3 * 4) / 5) - height4;
+                    int i10 = ((height3 * 4) / 5) - height4;
                     Resources resources2 = requireContext().getResources();
                     k.d(resources2, "getResources(...)");
-                    int iMax2 = Math.max(((height3 * 2) / 5) - height4, Math.min(p179m5.e.C(resources2, PadEvent.KEYCODE_LEFT_STICK), i11));
-                    i10 = i11;
-                    iE = iMax2;
+                    int iMax2 = Math.max(((height3 * 2) / 5) - height4, Math.min(D5.a.B(resources2, PadEvent.KEYCODE_LEFT_STICK), i10));
+                    i7 = i10;
+                    iD = iMax2;
                 }
             } else if (zB2) {
-                iE = p179m5.e.E(300) - height4;
-                iE2 = p179m5.e.E(500);
-                i10 = iE2 - height4;
+                iD = D5.a.D(300) - height4;
+                iD2 = D5.a.D(500);
+                i7 = iD2 - height4;
             } else {
-                iE = (height3 * 300) / 812;
-                int i12 = this.f29270p;
-                if (i12 >= iE - 50 && i12 <= iE + 50) {
-                    iE = i12;
+                iD = (height3 * 300) / 812;
+                int i11 = this.f28486p;
+                if (i11 >= iD - 50 && i11 <= iD + 50) {
+                    iD = i11;
                 }
-                i10 = (height3 * 500) / 812;
+                i7 = (height3 * 500) / 812;
             }
-            iV = p277t5.a.v(this.f29270p, iE, i10);
+            iN = p321w7.c.n(this.f28486p, iD, i7);
         }
-        ViewPager2 viewPager2 = m().f3496e;
+        ViewPager2 viewPager2 = l().f5853e;
         ViewGroup.LayoutParams layoutParams = viewPager2.getLayoutParams();
         if (layoutParams == null) {
             throw new NullPointerException("null cannot be cast to non-null type android.view.ViewGroup.LayoutParams");
         }
-        layoutParams.height = iV;
-        Integer numValueOf = Integer.valueOf(iV);
-        Z z = this.f29271q;
+        layoutParams.height = iN;
+        Integer numValueOf = Integer.valueOf(iN);
+        Z z = this.f28487q;
         z.getClass();
         z.m(null, numValueOf);
         viewPager2.setLayoutParams(layoutParams);
     }
 
     @Override // com.remote.provider.BlinkFragment
-    public final String i() {
-        return this.f29263g;
+    public final String h() {
+        return this.f28479g;
     }
 
-    public final Cc.c m() {
-        return (Cc.c) this.f29264h.z(this, f29262s[0]);
+    public final Ec.c l() {
+        return (Ec.c) this.f28480h.v(this, f28478s[0]);
+    }
+
+    public final int n() {
+        if (!isAdded() || ((p200nb.f) p().J.getValue()).equals(p200nb.a.f42664a)) {
+            return 0;
+        }
+        return l().f5849a.getHeight() - (((Number) this.f28487q.getValue()).intValue() + l().f5854f.f5856b.getHeight());
     }
 
     @Override // com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public final void onCreate(Bundle bundle) {
         super.onCreate(bundle);
-        H h5 = getChildFragmentManager().f19077p;
+        H h5 = getChildFragmentManager().f19617p;
         h5.getClass();
-        C0200q0 c0200q0 = this.f29267m;
-        k.e(c0200q0, "cb");
-        ((CopyOnWriteArrayList) h5.f18972b).add(new androidx.fragment.app.N(c0200q0, true));
+        C0213j0 c0213j0 = this.f28483m;
+        k.e(c0213j0, "cb");
+        ((CopyOnWriteArrayList) h5.f19512b).add(new androidx.fragment.app.N(c0213j0, true));
     }
 
     @Override // androidx.fragment.app.Fragment
     public final View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
         k.e(layoutInflater, "inflater");
-        ConstraintLayout constraintLayout = m().f3492a;
+        ConstraintLayout constraintLayout = l().f5849a;
         k.d(constraintLayout, "getRoot(...)");
         return constraintLayout;
     }
@@ -323,50 +326,50 @@ public final class ScreenKeyboardFragment extends BlinkFragment {
     @Override // com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public final void onDestroy() {
         super.onDestroy();
-        getChildFragmentManager().j0(this.f29267m);
+        getChildFragmentManager().j0(this.f28483m);
     }
 
     @Override // com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public final void onDestroyView() {
         super.onDestroyView();
-        p099gc.a.f36689a.l(this);
-        Z z = r().J;
+        p129ic.a.f37939a.l(this);
+        Z z = p().J;
         z.getClass();
-        z.m(null, p171lb.a.f41168a);
+        z.m(null, p200nb.a.f42664a);
     }
 
-    @Zf.k
-    public final void onLastClickSurface(C0770k c0770k) {
-        k.e(c0770k, "clickSurfaceEvent");
-        this.f29266l = c0770k.f12737a;
+    @p030bg.k
+    public final void onLastClickSurface(C0743k c0743k) {
+        k.e(c0743k, "clickSurfaceEvent");
+        this.f28482l = c0743k.f12784a;
     }
 
-    @Zf.k
-    public final void onSoftKeyboardControl(p085fc.b bVar) {
+    @p030bg.k
+    public final void onSoftKeyboardControl(p115hc.b bVar) {
         k.e(bVar, "event");
-        if (!bVar.f36015a) {
-            y(p171lb.a.f41168a);
+        if (!bVar.f37446a) {
+            y(p200nb.a.f42664a);
             return;
         }
-        String str = bVar.f36016b;
+        String str = bVar.f37447b;
         String str2 = getResources().getConfiguration().orientation != 1 ? "landscape" : "portrait";
         if (str == null) {
             str = "";
         }
-        new Oc.p(str2, str).a();
-        y(c.f41170a);
+        new Qc.q(str2, str).a();
+        y(p200nb.c.f42666a);
     }
 
-    @Zf.k
-    public final void onSoftKeyboardToggle(p085fc.c cVar) {
+    @p030bg.k
+    public final void onSoftKeyboardToggle(p115hc.c cVar) {
         k.e(cVar, "event");
-        Object value = r().J.getValue();
-        p171lb.a aVar = p171lb.a.f41168a;
+        Object value = p().J.getValue();
+        p200nb.a aVar = p200nb.a.f42664a;
         if (!k.a(value, aVar)) {
             y(aVar);
         } else {
-            new Oc.p(getResources().getConfiguration().orientation != 1 ? "landscape" : "portrait", "keymap").a();
-            y(c.f41170a);
+            new Qc.q(getResources().getConfiguration().orientation != 1 ? "landscape" : "portrait", "keymap").a();
+            y(p200nb.c.f42666a);
         }
     }
 
@@ -382,7 +385,7 @@ public final class ScreenKeyboardFragment extends BlinkFragment {
         Object[] objArr6;
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        List listF = getChildFragmentManager().f19066c.f();
+        List listF = getChildFragmentManager().f19606c.f();
         k.d(listF, "getFragments(...)");
         Iterator it = listF.iterator();
         while (true) {
@@ -398,360 +401,353 @@ public final class ScreenKeyboardFragment extends BlinkFragment {
             Fragment fragment = (Fragment) it.next();
             DialogFragment dialogFragment = fragment instanceof DialogFragment ? (DialogFragment) fragment : null;
             if (dialogFragment != null) {
-                dialogFragment.i();
+                dialogFragment.h();
             }
         }
-        Cc.c cVarM = m();
-        InvisibleEditText invisibleEditText = cVarM.f3494c;
-        ViewPager2 viewPager2 = cVarM.f3496e;
-        Cc.d dVar = cVarM.f3497f;
-        TabLayout tabLayout = (TabLayout) dVar.f3503f;
+        Ec.c cVarL = l();
+        InvisibleEditText invisibleEditText = cVarL.f5851c;
+        ViewPager2 viewPager2 = cVarL.f5853e;
+        Ec.d dVar = cVarL.f5854f;
+        TabLayout tabLayout = (TabLayout) dVar.f5860f;
         invisibleEditText.clearFocus();
-        InvisibleEditText invisibleEditText2 = cVarM.f3494c;
+        InvisibleEditText invisibleEditText2 = cVarL.f5851c;
         ViewGroup.LayoutParams layoutParams = invisibleEditText2.getLayoutParams();
         if (layoutParams == null) {
             throw new NullPointerException("null cannot be cast to non-null type androidx.constraintlayout.widget.ConstraintLayout.LayoutParams");
         }
-        p076f2.c cVar = (p076f2.c) layoutParams;
-        p pVar = s.f37025a;
+        p078f2.c cVar = (p078f2.c) layoutParams;
+        q qVar = p140ja.q.f39844a;
         Context contextRequireContext = requireContext();
         k.d(contextRequireContext, "requireContext(...)");
-        ((ViewGroup.MarginLayoutParams) cVar).topMargin = s.i(contextRequireContext);
+        ((ViewGroup.MarginLayoutParams) cVar).topMargin = p140ja.q.i(contextRequireContext);
         invisibleEditText2.setLayoutParams(cVar);
-        invisibleEditText2.setOnCommitTextListener(new A9.a(5, this));
-        tabLayout.a(new C0185j0(this));
+        invisibleEditText2.setOnCommitTextListener(new A9.b(6, this));
+        tabLayout.a(new C0203e0(this));
         int tabCount = tabLayout.getTabCount();
-        final int i10 = 0;
-        for (int i11 = 0; i11 < tabCount; i11++) {
-            TabLayout.Tab tabH = tabLayout.h(i11);
+        final int i7 = 0;
+        for (int i10 = 0; i10 < tabCount; i10++) {
+            TabLayout.Tab tabH = tabLayout.h(i10);
             if (tabH != null && (tabView = tabH.view) != null) {
                 tabView.setTooltipText("");
             }
         }
-        final int i12 = 1;
-        n.r((ImageView) dVar.f3500c, new Ne.d(this) { // from class: B9.d0
+        final int i11 = 1;
+        o.r((ImageView) dVar.f5857c, new Pe.d(this) { // from class: C9.Y
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenKeyboardFragment f2573b;
+            public final /* synthetic */ ScreenKeyboardFragment f3336b;
 
             {
-                this.f2573b = this;
+                this.f3336b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
+                int i12 = 0;
+                switch (i11) {
+                    case 0:
+                        ScreenKeyboardFragment screenKeyboardFragment = this.f3336b;
+                        int iIntValue = ((Integer) obj).intValue();
+                        Xe.e[] eVarArr = ScreenKeyboardFragment.f28478s;
+                        if (Qe.k.a(screenKeyboardFragment.p().J.getValue(), p200nb.c.f42666a) && screenKeyboardFragment.f28485o) {
+                            screenKeyboardFragment.f28486p = iIntValue;
+                            screenKeyboardFragment.B();
+                        }
+                        return Ae.C.f1672a;
+                    case 1:
+                        ScreenKeyboardFragment screenKeyboardFragment2 = this.f3336b;
+                        Xe.e[] eVarArr2 = ScreenKeyboardFragment.f28478s;
+                        Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        screenKeyboardFragment2.y(p200nb.a.f42664a);
+                        break;
+                    case 2:
+                        ScreenKeyboardFragment screenKeyboardFragment3 = this.f3336b;
+                        Xe.e[] eVarArr3 = ScreenKeyboardFragment.f28478s;
+                        Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        androidx.fragment.app.e0 childFragmentManager = screenKeyboardFragment3.getChildFragmentManager();
+                        Qe.k.d(childFragmentManager, "getChildFragmentManager(...)");
+                        MsgBtnDivideDialog msgBtnDivideDialog = new MsgBtnDivideDialog();
+                        msgBtnDivideDialog.E(R.string.reverse_sk_confirm_title);
+                        msgBtnDivideDialog.D(R.string.reverse_sk_confirm_msg);
+                        X x10 = new X(msgBtnDivideDialog, i12);
+                        msgBtnDivideDialog.f29342E = Integer.valueOf(R.string.widget_dialog_negative);
+                        msgBtnDivideDialog.f29344G = x10;
+                        B9.k kVar = new B9.k(4, msgBtnDivideDialog, screenKeyboardFragment3);
+                        msgBtnDivideDialog.f29341D = Integer.valueOf(R.string.widget_dialog_positive);
+                        msgBtnDivideDialog.f29343F = kVar;
+                        p179m5.f.G(msgBtnDivideDialog, childFragmentManager, "MsgBtnDivideDialog");
+                        break;
+                    default:
+                        ScreenKeyboardFragment screenKeyboardFragment4 = this.f3336b;
+                        Xe.e[] eVarArr4 = ScreenKeyboardFragment.f28478s;
+                        Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        Z9.D dQ = screenKeyboardFragment4.q();
+                        V v5 = new V(screenKeyboardFragment4, i12);
+                        dQ.getClass();
+                        W2.a aVarL = androidx.lifecycle.S.l(dQ);
+                        p215of.e eVar = p104gf.O.f36813a;
+                        p104gf.D.F(aVarL, p189mf.n.f42119a.f37490f, null, new E8.s(dQ, v5, null), 2);
+                        break;
+                }
+                return Ae.C.f1672a;
+            }
+        });
+        final int i12 = 2;
+        o.r((FrameLayout) dVar.f5859e, new Pe.d(this) { // from class: C9.Y
+
+            /* JADX INFO: renamed from: b, reason: collision with root package name */
+            public final /* synthetic */ ScreenKeyboardFragment f3336b;
+
+            {
+                this.f3336b = this;
+            }
+
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i13 = 0;
                 switch (i12) {
                     case 0:
-                        ScreenKeyboardFragment screenKeyboardFragment = this.f2573b;
+                        ScreenKeyboardFragment screenKeyboardFragment = this.f3336b;
                         int iIntValue = ((Integer) obj).intValue();
-                        Ve.e[] eVarArr = ScreenKeyboardFragment.f29262s;
-                        if (Oe.k.a(screenKeyboardFragment.r().J.getValue(), p171lb.c.f41170a) && screenKeyboardFragment.f29269o) {
-                            screenKeyboardFragment.f29270p = iIntValue;
+                        Xe.e[] eVarArr = ScreenKeyboardFragment.f28478s;
+                        if (Qe.k.a(screenKeyboardFragment.p().J.getValue(), p200nb.c.f42666a) && screenKeyboardFragment.f28485o) {
+                            screenKeyboardFragment.f28486p = iIntValue;
                             screenKeyboardFragment.B();
                         }
-                        return p357ye.A.f48718a;
+                        return Ae.C.f1672a;
                     case 1:
-                        ScreenKeyboardFragment screenKeyboardFragment2 = this.f2573b;
-                        Ve.e[] eVarArr2 = ScreenKeyboardFragment.f29262s;
-                        Oe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        screenKeyboardFragment2.y(p171lb.a.f41168a);
+                        ScreenKeyboardFragment screenKeyboardFragment2 = this.f3336b;
+                        Xe.e[] eVarArr2 = ScreenKeyboardFragment.f28478s;
+                        Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        screenKeyboardFragment2.y(p200nb.a.f42664a);
                         break;
                     case 2:
-                        ScreenKeyboardFragment screenKeyboardFragment3 = this.f2573b;
-                        Ve.e[] eVarArr3 = ScreenKeyboardFragment.f29262s;
-                        Oe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        ScreenKeyboardFragment screenKeyboardFragment3 = this.f3336b;
+                        Xe.e[] eVarArr3 = ScreenKeyboardFragment.f28478s;
+                        Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
                         androidx.fragment.app.e0 childFragmentManager = screenKeyboardFragment3.getChildFragmentManager();
-                        Oe.k.d(childFragmentManager, "getChildFragmentManager(...)");
+                        Qe.k.d(childFragmentManager, "getChildFragmentManager(...)");
                         MsgBtnDivideDialog msgBtnDivideDialog = new MsgBtnDivideDialog();
                         msgBtnDivideDialog.E(R.string.reverse_sk_confirm_title);
                         msgBtnDivideDialog.D(R.string.reverse_sk_confirm_msg);
-                        C0164c0 c0164c0 = new C0164c0(msgBtnDivideDialog, i13);
-                        msgBtnDivideDialog.f30123D = Integer.valueOf(R.string.widget_dialog_negative);
-                        msgBtnDivideDialog.f30125F = c0164c0;
-                        A9.n nVar = new A9.n(5, msgBtnDivideDialog, screenKeyboardFragment3);
-                        msgBtnDivideDialog.f30122C = Integer.valueOf(R.string.widget_dialog_positive);
-                        msgBtnDivideDialog.f30124E = nVar;
-                        io.sentry.config.a.r(msgBtnDivideDialog, childFragmentManager, "MsgBtnDivideDialog");
+                        X x10 = new X(msgBtnDivideDialog, i13);
+                        msgBtnDivideDialog.f29342E = Integer.valueOf(R.string.widget_dialog_negative);
+                        msgBtnDivideDialog.f29344G = x10;
+                        B9.k kVar = new B9.k(4, msgBtnDivideDialog, screenKeyboardFragment3);
+                        msgBtnDivideDialog.f29341D = Integer.valueOf(R.string.widget_dialog_positive);
+                        msgBtnDivideDialog.f29343F = kVar;
+                        p179m5.f.G(msgBtnDivideDialog, childFragmentManager, "MsgBtnDivideDialog");
                         break;
                     default:
-                        ScreenKeyboardFragment screenKeyboardFragment4 = this.f2573b;
-                        Ve.e[] eVarArr4 = ScreenKeyboardFragment.f29262s;
-                        Oe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        X9.D dT = screenKeyboardFragment4.t();
-                        C0158a0 c0158a0 = new C0158a0(screenKeyboardFragment4, i13);
-                        dT.getClass();
-                        W2.a aVarL = androidx.lifecycle.S.l(dT);
-                        p187mf.e eVar = ef.O.f34832a;
-                        ef.D.F(aVarL, p159kf.n.f40813a.f36058f, null, new E8.u(dT, c0158a0, null), 2);
+                        ScreenKeyboardFragment screenKeyboardFragment4 = this.f3336b;
+                        Xe.e[] eVarArr4 = ScreenKeyboardFragment.f28478s;
+                        Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        Z9.D dQ = screenKeyboardFragment4.q();
+                        V v5 = new V(screenKeyboardFragment4, i13);
+                        dQ.getClass();
+                        W2.a aVarL = androidx.lifecycle.S.l(dQ);
+                        p215of.e eVar = p104gf.O.f36813a;
+                        p104gf.D.F(aVarL, p189mf.n.f42119a.f37490f, null, new E8.s(dQ, v5, null), 2);
                         break;
                 }
-                return p357ye.A.f48718a;
+                return Ae.C.f1672a;
             }
         });
-        final int i13 = 2;
-        n.r((FrameLayout) dVar.f3502e, new Ne.d(this) { // from class: B9.d0
+        final int i13 = 3;
+        o.r((FrameLayout) dVar.f5858d, new Pe.d(this) { // from class: C9.Y
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenKeyboardFragment f2573b;
+            public final /* synthetic */ ScreenKeyboardFragment f3336b;
 
             {
-                this.f2573b = this;
+                this.f3336b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i14 = 0;
                 switch (i13) {
                     case 0:
-                        ScreenKeyboardFragment screenKeyboardFragment = this.f2573b;
+                        ScreenKeyboardFragment screenKeyboardFragment = this.f3336b;
                         int iIntValue = ((Integer) obj).intValue();
-                        Ve.e[] eVarArr = ScreenKeyboardFragment.f29262s;
-                        if (Oe.k.a(screenKeyboardFragment.r().J.getValue(), p171lb.c.f41170a) && screenKeyboardFragment.f29269o) {
-                            screenKeyboardFragment.f29270p = iIntValue;
+                        Xe.e[] eVarArr = ScreenKeyboardFragment.f28478s;
+                        if (Qe.k.a(screenKeyboardFragment.p().J.getValue(), p200nb.c.f42666a) && screenKeyboardFragment.f28485o) {
+                            screenKeyboardFragment.f28486p = iIntValue;
                             screenKeyboardFragment.B();
                         }
-                        return p357ye.A.f48718a;
+                        return Ae.C.f1672a;
                     case 1:
-                        ScreenKeyboardFragment screenKeyboardFragment2 = this.f2573b;
-                        Ve.e[] eVarArr2 = ScreenKeyboardFragment.f29262s;
-                        Oe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        screenKeyboardFragment2.y(p171lb.a.f41168a);
+                        ScreenKeyboardFragment screenKeyboardFragment2 = this.f3336b;
+                        Xe.e[] eVarArr2 = ScreenKeyboardFragment.f28478s;
+                        Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        screenKeyboardFragment2.y(p200nb.a.f42664a);
                         break;
                     case 2:
-                        ScreenKeyboardFragment screenKeyboardFragment3 = this.f2573b;
-                        Ve.e[] eVarArr3 = ScreenKeyboardFragment.f29262s;
-                        Oe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        ScreenKeyboardFragment screenKeyboardFragment3 = this.f3336b;
+                        Xe.e[] eVarArr3 = ScreenKeyboardFragment.f28478s;
+                        Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
                         androidx.fragment.app.e0 childFragmentManager = screenKeyboardFragment3.getChildFragmentManager();
-                        Oe.k.d(childFragmentManager, "getChildFragmentManager(...)");
+                        Qe.k.d(childFragmentManager, "getChildFragmentManager(...)");
                         MsgBtnDivideDialog msgBtnDivideDialog = new MsgBtnDivideDialog();
                         msgBtnDivideDialog.E(R.string.reverse_sk_confirm_title);
                         msgBtnDivideDialog.D(R.string.reverse_sk_confirm_msg);
-                        C0164c0 c0164c0 = new C0164c0(msgBtnDivideDialog, i14);
-                        msgBtnDivideDialog.f30123D = Integer.valueOf(R.string.widget_dialog_negative);
-                        msgBtnDivideDialog.f30125F = c0164c0;
-                        A9.n nVar = new A9.n(5, msgBtnDivideDialog, screenKeyboardFragment3);
-                        msgBtnDivideDialog.f30122C = Integer.valueOf(R.string.widget_dialog_positive);
-                        msgBtnDivideDialog.f30124E = nVar;
-                        io.sentry.config.a.r(msgBtnDivideDialog, childFragmentManager, "MsgBtnDivideDialog");
+                        X x10 = new X(msgBtnDivideDialog, i14);
+                        msgBtnDivideDialog.f29342E = Integer.valueOf(R.string.widget_dialog_negative);
+                        msgBtnDivideDialog.f29344G = x10;
+                        B9.k kVar = new B9.k(4, msgBtnDivideDialog, screenKeyboardFragment3);
+                        msgBtnDivideDialog.f29341D = Integer.valueOf(R.string.widget_dialog_positive);
+                        msgBtnDivideDialog.f29343F = kVar;
+                        p179m5.f.G(msgBtnDivideDialog, childFragmentManager, "MsgBtnDivideDialog");
                         break;
                     default:
-                        ScreenKeyboardFragment screenKeyboardFragment4 = this.f2573b;
-                        Ve.e[] eVarArr4 = ScreenKeyboardFragment.f29262s;
-                        Oe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        X9.D dT = screenKeyboardFragment4.t();
-                        C0158a0 c0158a0 = new C0158a0(screenKeyboardFragment4, i14);
-                        dT.getClass();
-                        W2.a aVarL = androidx.lifecycle.S.l(dT);
-                        p187mf.e eVar = ef.O.f34832a;
-                        ef.D.F(aVarL, p159kf.n.f40813a.f36058f, null, new E8.u(dT, c0158a0, null), 2);
+                        ScreenKeyboardFragment screenKeyboardFragment4 = this.f3336b;
+                        Xe.e[] eVarArr4 = ScreenKeyboardFragment.f28478s;
+                        Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        Z9.D dQ = screenKeyboardFragment4.q();
+                        V v5 = new V(screenKeyboardFragment4, i14);
+                        dQ.getClass();
+                        W2.a aVarL = androidx.lifecycle.S.l(dQ);
+                        p215of.e eVar = p104gf.O.f36813a;
+                        p104gf.D.F(aVarL, p189mf.n.f42119a.f37490f, null, new E8.s(dQ, v5, null), 2);
                         break;
                 }
-                return p357ye.A.f48718a;
-            }
-        });
-        final int i14 = 3;
-        n.r((FrameLayout) dVar.f3501d, new Ne.d(this) { // from class: B9.d0
-
-            /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenKeyboardFragment f2573b;
-
-            {
-                this.f2573b = this;
-            }
-
-            @Override // Ne.d
-            public final Object e(Object obj) {
-                int i15 = 0;
-                switch (i14) {
-                    case 0:
-                        ScreenKeyboardFragment screenKeyboardFragment = this.f2573b;
-                        int iIntValue = ((Integer) obj).intValue();
-                        Ve.e[] eVarArr = ScreenKeyboardFragment.f29262s;
-                        if (Oe.k.a(screenKeyboardFragment.r().J.getValue(), p171lb.c.f41170a) && screenKeyboardFragment.f29269o) {
-                            screenKeyboardFragment.f29270p = iIntValue;
-                            screenKeyboardFragment.B();
-                        }
-                        return p357ye.A.f48718a;
-                    case 1:
-                        ScreenKeyboardFragment screenKeyboardFragment2 = this.f2573b;
-                        Ve.e[] eVarArr2 = ScreenKeyboardFragment.f29262s;
-                        Oe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        screenKeyboardFragment2.y(p171lb.a.f41168a);
-                        break;
-                    case 2:
-                        ScreenKeyboardFragment screenKeyboardFragment3 = this.f2573b;
-                        Ve.e[] eVarArr3 = ScreenKeyboardFragment.f29262s;
-                        Oe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        androidx.fragment.app.e0 childFragmentManager = screenKeyboardFragment3.getChildFragmentManager();
-                        Oe.k.d(childFragmentManager, "getChildFragmentManager(...)");
-                        MsgBtnDivideDialog msgBtnDivideDialog = new MsgBtnDivideDialog();
-                        msgBtnDivideDialog.E(R.string.reverse_sk_confirm_title);
-                        msgBtnDivideDialog.D(R.string.reverse_sk_confirm_msg);
-                        C0164c0 c0164c0 = new C0164c0(msgBtnDivideDialog, i15);
-                        msgBtnDivideDialog.f30123D = Integer.valueOf(R.string.widget_dialog_negative);
-                        msgBtnDivideDialog.f30125F = c0164c0;
-                        A9.n nVar = new A9.n(5, msgBtnDivideDialog, screenKeyboardFragment3);
-                        msgBtnDivideDialog.f30122C = Integer.valueOf(R.string.widget_dialog_positive);
-                        msgBtnDivideDialog.f30124E = nVar;
-                        io.sentry.config.a.r(msgBtnDivideDialog, childFragmentManager, "MsgBtnDivideDialog");
-                        break;
-                    default:
-                        ScreenKeyboardFragment screenKeyboardFragment4 = this.f2573b;
-                        Ve.e[] eVarArr4 = ScreenKeyboardFragment.f29262s;
-                        Oe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        X9.D dT = screenKeyboardFragment4.t();
-                        C0158a0 c0158a0 = new C0158a0(screenKeyboardFragment4, i15);
-                        dT.getClass();
-                        W2.a aVarL = androidx.lifecycle.S.l(dT);
-                        p187mf.e eVar = ef.O.f34832a;
-                        ef.D.F(aVarL, p159kf.n.f40813a.f36058f, null, new E8.u(dT, c0158a0, null), 2);
-                        break;
-                }
-                return p357ye.A.f48718a;
+                return Ae.C.f1672a;
             }
         });
         viewPager2.setUserInputEnabled(false);
         viewPager2.setOffscreenPageLimit(1);
-        viewPager2.setAdapter(new C0194n0(this, i10));
+        viewPager2.setAdapter(new C0211i0(this, i7));
         ApplicationInfo applicationInfo = viewPager2.getContext().getApplicationInfo();
         if (Build.VERSION.SDK_INT < 30 || applicationInfo.targetSdkVersion < 30) {
-            N6.f fVar = new N6.f();
-            WeakHashMap weakHashMap = Q.f47586a;
-            p306v2.H.m(viewPager2, fVar);
+            N6.f fVar = new N6.f(1);
+            WeakHashMap weakHashMap = O.f47660a;
+            F.m(viewPager2, fVar);
         }
         new com.google.android.material.tabs.k(tabLayout, viewPager2, false, new B.C(i13, this)).a();
-        n.r((ImageView) cVarM.f3495d.f3507d, new E(6, cVarM));
-        p111ha.n nVar = (p111ha.n) this.f29268n.getValue();
-        nVar.f37010e = new Ne.d(this) { // from class: B9.d0
+        o.r((ImageView) cVarL.f5852d.f5864d, new A0.D(7, cVarL));
+        n nVar = (n) this.f28484n.getValue();
+        nVar.f39834e = new Pe.d(this) { // from class: C9.Y
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenKeyboardFragment f2573b;
+            public final /* synthetic */ ScreenKeyboardFragment f3336b;
 
             {
-                this.f2573b = this;
+                this.f3336b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
-                int i15 = 0;
-                switch (i10) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
+                int i14 = 0;
+                switch (i7) {
                     case 0:
-                        ScreenKeyboardFragment screenKeyboardFragment = this.f2573b;
+                        ScreenKeyboardFragment screenKeyboardFragment = this.f3336b;
                         int iIntValue = ((Integer) obj).intValue();
-                        Ve.e[] eVarArr = ScreenKeyboardFragment.f29262s;
-                        if (Oe.k.a(screenKeyboardFragment.r().J.getValue(), p171lb.c.f41170a) && screenKeyboardFragment.f29269o) {
-                            screenKeyboardFragment.f29270p = iIntValue;
+                        Xe.e[] eVarArr = ScreenKeyboardFragment.f28478s;
+                        if (Qe.k.a(screenKeyboardFragment.p().J.getValue(), p200nb.c.f42666a) && screenKeyboardFragment.f28485o) {
+                            screenKeyboardFragment.f28486p = iIntValue;
                             screenKeyboardFragment.B();
                         }
-                        return p357ye.A.f48718a;
+                        return Ae.C.f1672a;
                     case 1:
-                        ScreenKeyboardFragment screenKeyboardFragment2 = this.f2573b;
-                        Ve.e[] eVarArr2 = ScreenKeyboardFragment.f29262s;
-                        Oe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        screenKeyboardFragment2.y(p171lb.a.f41168a);
+                        ScreenKeyboardFragment screenKeyboardFragment2 = this.f3336b;
+                        Xe.e[] eVarArr2 = ScreenKeyboardFragment.f28478s;
+                        Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        screenKeyboardFragment2.y(p200nb.a.f42664a);
                         break;
                     case 2:
-                        ScreenKeyboardFragment screenKeyboardFragment3 = this.f2573b;
-                        Ve.e[] eVarArr3 = ScreenKeyboardFragment.f29262s;
-                        Oe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        ScreenKeyboardFragment screenKeyboardFragment3 = this.f3336b;
+                        Xe.e[] eVarArr3 = ScreenKeyboardFragment.f28478s;
+                        Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
                         androidx.fragment.app.e0 childFragmentManager = screenKeyboardFragment3.getChildFragmentManager();
-                        Oe.k.d(childFragmentManager, "getChildFragmentManager(...)");
+                        Qe.k.d(childFragmentManager, "getChildFragmentManager(...)");
                         MsgBtnDivideDialog msgBtnDivideDialog = new MsgBtnDivideDialog();
                         msgBtnDivideDialog.E(R.string.reverse_sk_confirm_title);
                         msgBtnDivideDialog.D(R.string.reverse_sk_confirm_msg);
-                        C0164c0 c0164c0 = new C0164c0(msgBtnDivideDialog, i15);
-                        msgBtnDivideDialog.f30123D = Integer.valueOf(R.string.widget_dialog_negative);
-                        msgBtnDivideDialog.f30125F = c0164c0;
-                        A9.n nVar2 = new A9.n(5, msgBtnDivideDialog, screenKeyboardFragment3);
-                        msgBtnDivideDialog.f30122C = Integer.valueOf(R.string.widget_dialog_positive);
-                        msgBtnDivideDialog.f30124E = nVar2;
-                        io.sentry.config.a.r(msgBtnDivideDialog, childFragmentManager, "MsgBtnDivideDialog");
+                        X x10 = new X(msgBtnDivideDialog, i14);
+                        msgBtnDivideDialog.f29342E = Integer.valueOf(R.string.widget_dialog_negative);
+                        msgBtnDivideDialog.f29344G = x10;
+                        B9.k kVar = new B9.k(4, msgBtnDivideDialog, screenKeyboardFragment3);
+                        msgBtnDivideDialog.f29341D = Integer.valueOf(R.string.widget_dialog_positive);
+                        msgBtnDivideDialog.f29343F = kVar;
+                        p179m5.f.G(msgBtnDivideDialog, childFragmentManager, "MsgBtnDivideDialog");
                         break;
                     default:
-                        ScreenKeyboardFragment screenKeyboardFragment4 = this.f2573b;
-                        Ve.e[] eVarArr4 = ScreenKeyboardFragment.f29262s;
-                        Oe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
-                        X9.D dT = screenKeyboardFragment4.t();
-                        C0158a0 c0158a0 = new C0158a0(screenKeyboardFragment4, i15);
-                        dT.getClass();
-                        W2.a aVarL = androidx.lifecycle.S.l(dT);
-                        p187mf.e eVar = ef.O.f34832a;
-                        ef.D.F(aVarL, p159kf.n.f40813a.f36058f, null, new E8.u(dT, c0158a0, null), 2);
+                        ScreenKeyboardFragment screenKeyboardFragment4 = this.f3336b;
+                        Xe.e[] eVarArr4 = ScreenKeyboardFragment.f28478s;
+                        Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                        Z9.D dQ = screenKeyboardFragment4.q();
+                        V v5 = new V(screenKeyboardFragment4, i14);
+                        dQ.getClass();
+                        W2.a aVarL = androidx.lifecycle.S.l(dQ);
+                        p215of.e eVar = p104gf.O.f36813a;
+                        p104gf.D.F(aVarL, p189mf.n.f42119a.f37490f, null, new E8.s(dQ, v5, null), 2);
                         break;
                 }
-                return p357ye.A.f48718a;
+                return Ae.C.f1672a;
             }
         };
-        p114he.c.I(S.j(this), new C0057d(nVar, this, objArr == true ? 1 : 0, 20));
-        b.P(this, new C0057d(this, nVar.f37008c, objArr2 == true ? 1 : 0, 19));
-        b.P(this, new C0179h0(this, objArr3 == true ? 1 : 0, i14));
-        Zf.d dVar2 = p099gc.a.f36689a;
+        p179m5.d.X(S.j(this), new C0057d(nVar, this, objArr == true ? 1 : 0, 27));
+        p221p4.g.H(this, new C0057d(this, nVar.f39832c, objArr2 == true ? 1 : 0, 26));
+        p221p4.g.H(this, new C0197c0(this, objArr3 == true ? 1 : 0, i13));
+        p030bg.d dVar2 = p129ic.a.f37939a;
         k.d(dVar2, "<get-DEFAULT>(...)");
-        AbstractC0111e.D(dVar2, this);
-        b.P(this, new C0179h0(this, objArr4 == true ? 1 : 0, i12));
-        b.P(this, new C0179h0(this, objArr5 == true ? 1 : 0, i13));
-        InterfaceC1218v viewLifecycleOwner = getViewLifecycleOwner();
+        p221p4.g.D(dVar2, this);
+        p221p4.g.H(this, new C0197c0(this, objArr4 == true ? 1 : 0, i11));
+        p221p4.g.H(this, new C0197c0(this, objArr5 == true ? 1 : 0, i12));
+        InterfaceC1250v viewLifecycleOwner = getViewLifecycleOwner();
         k.d(viewLifecycleOwner, "getViewLifecycleOwner(...)");
-        p114he.c.I(S.j(viewLifecycleOwner), new C0179h0(this, objArr6 == true ? 1 : 0, i10));
+        p179m5.d.X(S.j(viewLifecycleOwner), new C0197c0(this, objArr6 == true ? 1 : 0, i7));
     }
 
-    public final int q() {
-        if (!isAdded() || ((f) r().J.getValue()).equals(p171lb.a.f41168a)) {
-            return 0;
-        }
-        return m().f3492a.getHeight() - (((Number) this.f29271q.getValue()).intValue() + m().f3497f.f3499b.getHeight());
+    /* JADX WARN: Type inference failed for: r0v0, types: [Ae.i, java.lang.Object] */
+    public final Z9.Z p() {
+        return (Z9.Z) this.j.getValue();
     }
 
-    /* JADX WARN: Type inference failed for: r0v0, types: [java.lang.Object, ye.h] */
-    public final X9.Z r() {
-        return (X9.Z) this.j.getValue();
+    /* JADX WARN: Type inference failed for: r0v0, types: [Ae.i, java.lang.Object] */
+    public final Z9.D q() {
+        return (Z9.D) this.f28481i.getValue();
     }
 
-    /* JADX WARN: Type inference failed for: r0v0, types: [java.lang.Object, ye.h] */
-    public final X9.D t() {
-        return (X9.D) this.f29265i.getValue();
-    }
-
-    public final void u(List list) {
+    public final void s(List list) {
         if (isAdded()) {
             Iterator it = list.iterator();
             while (it.hasNext()) {
                 String str = (String) it.next();
                 k.e(str, "event");
                 if (isAdded()) {
-                    r().O0(str);
+                    p().O0(str);
                 }
             }
         }
     }
 
-    public final void v(String str, boolean z) {
+    public final void t(String str, boolean z) {
         k.e(str, "toast");
         if (isAdded()) {
             z(str, z);
         }
     }
 
-    public final void y(f fVar) {
-        InterfaceC1218v viewLifecycleOwner = getViewLifecycleOwner();
+    public final void y(p200nb.f fVar) {
+        InterfaceC1250v viewLifecycleOwner = getViewLifecycleOwner();
         k.d(viewLifecycleOwner, "getViewLifecycleOwner(...)");
-        p114he.c.I(S.j(viewLifecycleOwner), new C0057d(this, fVar, null, 21));
+        p179m5.d.X(S.j(viewLifecycleOwner), new C0057d(this, fVar, null, 28));
     }
 
     public final void z(String str, boolean z) {
-        if (o.v0(str)) {
+        if (Ze.n.M0(str)) {
             return;
         }
         r rVar = new r();
-        ((TextView) m().f3495d.f3505b).setText(str);
-        ((ImageView) m().f3495d.f3507d).setVisibility(z ? 0 : 8);
-        ConstraintLayout constraintLayout = (ConstraintLayout) m().f3495d.f3506c;
-        rVar.f11152a = true;
-        n.A(constraintLayout);
+        ((TextView) l().f5852d.f5862b).setText(str);
+        ((ImageView) l().f5852d.f5864d).setVisibility(z ? 0 : 8);
+        ConstraintLayout constraintLayout = (ConstraintLayout) l().f5852d.f5863c;
+        rVar.f12322a = true;
+        o.A(constraintLayout);
         constraintLayout.setAlpha(0.0f);
         constraintLayout.setScaleX(1.05f);
         constraintLayout.setScaleY(1.05f);
-        constraintLayout.post(new RunnableC0161b0(0, constraintLayout, this, rVar, z));
+        constraintLayout.post(new W(0, constraintLayout, this, rVar, z));
     }
 }

@@ -1,6 +1,6 @@
 .class public final Lq1/c;
 .super LS0/o;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lq1/x;
@@ -28,7 +28,7 @@
 
 
 # virtual methods
-.method public final A(Lq1/e0;)V
+.method public final D(Lq1/e0;)V
     .locals 4
 
     .line 1
@@ -40,7 +40,7 @@
 
     .line 4
     .line 5
-    invoke-static {p1, v0}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -92,15 +92,15 @@
     move-result-object v2
 
     .line 30
-    check-cast v2, LCe/d;
+    check-cast v2, LEe/e;
 
     .line 31
     .line 32
-    sget-object v3, Lye/A;->a:Lye/A;
+    sget-object v3, LAe/C;->a:LAe/C;
 
     .line 33
     .line 34
-    invoke-interface {v2, v3}, LCe/d;->resumeWith(Ljava/lang/Object;)V
+    invoke-interface {v2, v3}, LEe/e;->resumeWith(Ljava/lang/Object;)V
 
     .line 35
     .line 36
@@ -142,7 +142,7 @@
 
     .line 8
     .line 9
-    invoke-static {v2, v3}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -168,11 +168,11 @@
 
     .line 22
     .line 23
-    iget-object v2, v2, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LNe/d;
+    iget-object v2, v2, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LPe/d;
 
     .line 24
     .line 25
-    invoke-interface {v2, v3}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v2, v3}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 26
     .line 27
@@ -181,7 +181,7 @@
 
     .line 29
     .line 30
-    invoke-static {v1, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 31
     .line 32
@@ -390,7 +390,7 @@
 
     .line 127
     .line 128
-    invoke-static {v15, v6}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v15, v6}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 129
     .line 130
@@ -427,7 +427,7 @@
     .line 145
     .line 146
     :cond_3
-    iget-object v15, v15, Ly1/a;->b:Lye/e;
+    iget-object v15, v15, Ly1/a;->b:LAe/e;
 
     .line 147
     .line 148
@@ -439,12 +439,12 @@
 
     .line 151
     .line 152
-    iget-object v15, v13, Ly1/a;->b:Lye/e;
+    iget-object v15, v13, Ly1/a;->b:LAe/e;
 
     .line 153
     .line 154
     :cond_4
-    invoke-direct {v6, v11, v15}, Ly1/a;-><init>(Ljava/lang/String;Lye/e;)V
+    invoke-direct {v6, v11, v15}, Ly1/a;-><init>(Ljava/lang/String;LAe/e;)V
 
     .line 155
     .line 156
@@ -503,7 +503,22 @@
     return-void
 .end method
 
-.method public final J()V
+.method public final K0()V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    invoke-virtual {p0, v0}, Lq1/c;->S0(Z)V
+
+    .line 3
+    .line 4
+    .line 5
+    return-void
+.end method
+
+.method public final L()V
     .locals 12
 
     .line 1
@@ -515,7 +530,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -524,11 +539,11 @@
 
     .line 9
     .line 10
-    iget-object v0, v0, Lk1/y;->e:LU3/i;
+    iget-object v0, v0, Lk1/y;->e:Lld/d;
 
     .line 11
     .line 12
-    iget-object v1, v0, LU3/i;->b:Ljava/lang/Object;
+    iget-object v1, v0, Lld/d;->b:Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -536,7 +551,7 @@
 
     .line 15
     .line 16
-    iget-object v2, v0, LU3/i;->d:Ljava/lang/Object;
+    iget-object v2, v0, Lld/d;->d:Ljava/lang/Object;
 
     .line 17
     .line 18
@@ -591,7 +606,7 @@
     .line 39
     .line 40
     .line 41
-    invoke-virtual {v2}, Lk1/y;->d()LNe/d;
+    invoke-virtual {v2}, Lk1/y;->d()LPe/d;
 
     .line 42
     .line 43
@@ -603,7 +618,7 @@
 
     .line 46
     .line 47
-    invoke-virtual {v4, v1}, LQ1/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v4, v1}, LQ1/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 48
     .line 49
@@ -617,7 +632,7 @@
 
     .line 54
     .line 55
-    iput-object v1, v0, LU3/i;->b:Ljava/lang/Object;
+    iput-object v1, v0, Lld/d;->b:Ljava/lang/Object;
 
     .line 56
     .line 57
@@ -628,26 +643,11 @@
     const/4 v1, 0x0
 
     .line 60
-    iput-object v1, v0, LU3/i;->c:Ljava/lang/Object;
+    iput-object v1, v0, Lld/d;->c:Ljava/lang/Object;
 
     .line 61
     .line 62
     :cond_0
-    return-void
-.end method
-
-.method public final K0()V
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    invoke-virtual {p0, v0}, Lq1/c;->S0(Z)V
-
-    .line 3
-    .line 4
-    .line 5
     return-void
 .end method
 
@@ -663,7 +663,7 @@
     return-void
 .end method
 
-.method public final P()V
+.method public final R()V
     .locals 0
 
     .line 1
@@ -672,39 +672,6 @@
     .line 2
     .line 3
     .line 4
-    return-void
-.end method
-
-.method public final S()V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lq1/c;->o:LS0/n;
-
-    .line 2
-    .line 3
-    const-string v1, "null cannot be cast to non-null type androidx.compose.ui.input.pointer.PointerInputModifier"
-
-    .line 4
-    .line 5
-    invoke-static {v0, v1}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    check-cast v0, Lk1/y;
-
-    .line 9
-    .line 10
-    iget-object v0, v0, Lk1/y;->e:LU3/i;
-
-    .line 11
-    .line 12
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 13
-    .line 14
-    .line 15
     return-void
 .end method
 
@@ -832,7 +799,7 @@
 
     .line 58
     .line 59
-    invoke-virtual {v3, v0}, Lp1/a;->B(Lp1/f;)Z
+    invoke-virtual {v3, v0}, Lp1/a;->s(Lp1/f;)Z
 
     .line 60
     .line 61
@@ -844,7 +811,7 @@
 
     .line 64
     .line 65
-    iput-object v2, v3, Lp1/a;->b:Li0/C;
+    iput-object v2, v3, Lp1/a;->d:Li0/C;
 
     .line 66
     .line 67
@@ -900,7 +867,7 @@
     .line 92
     .line 93
     .line 94
-    iput-object v2, v3, Lp1/a;->b:Li0/C;
+    iput-object v2, v3, Lp1/a;->d:Li0/C;
 
     .line 95
     .line 96
@@ -1021,7 +988,7 @@
 
     .line 153
     .line 154
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 155
     .line 156
@@ -1115,7 +1082,7 @@
     .line 200
     .line 201
     .line 202
-    iget-object p1, p1, Lk0/s;->c:Le0/s0;
+    iget-object p1, p1, Lk0/s;->c:Le0/r0;
 
     .line 203
     .line 204
@@ -1140,7 +1107,7 @@
 
     .line 214
     :pswitch_0
-    iget-object p1, p1, Lk0/s;->c:Le0/s0;
+    iget-object p1, p1, Lk0/s;->c:Le0/r0;
 
     .line 215
     .line 216
@@ -1156,7 +1123,7 @@
 
     .line 221
     :pswitch_1
-    iget-object p1, p1, Lk0/s;->c:Le0/s0;
+    iget-object p1, p1, Lk0/s;->c:Le0/r0;
 
     .line 222
     .line 223
@@ -1240,7 +1207,7 @@
 
     .line 261
     .line 262
-    iget-object v0, v1, Lk1/y;->e:LU3/i;
+    iget-object v0, v1, Lk1/y;->e:Lld/d;
 
     .line 263
     .line 264
@@ -1248,7 +1215,7 @@
 
     .line 265
     .line 266
-    iput-object v1, v0, LU3/i;->a:Ljava/lang/Object;
+    iput-object v1, v0, Lld/d;->a:Ljava/lang/Object;
 
     .line 267
     .line 268
@@ -1402,11 +1369,11 @@
 
     .line 54
     .line 55
-    iget-object v0, v0, Lp1/f;->a:LNe/a;
+    iget-object v0, v0, Lp1/f;->a:LPe/a;
 
     .line 56
     .line 57
-    invoke-interface {v0}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v0}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 58
     .line 59
@@ -1414,11 +1381,11 @@
     move-result-object v0
 
     .line 61
-    check-cast v0, Li0/Y;
+    check-cast v0, Li0/Z;
 
     .line 62
     .line 63
-    iget-object v2, v1, Li0/C;->b:Li0/Y;
+    iget-object v2, v1, Li0/C;->b:Li0/Z;
 
     .line 64
     .line 65
@@ -1426,7 +1393,7 @@
 
     .line 66
     .line 67
-    invoke-direct {v3, v2, v0}, Li0/w;-><init>(Li0/Y;Li0/Y;)V
+    invoke-direct {v3, v2, v0}, Li0/w;-><init>(Li0/Z;Li0/Z;)V
 
     .line 68
     .line 69
@@ -1444,11 +1411,11 @@
     .line 75
     .line 76
     .line 77
-    new-instance v3, Li0/U;
+    new-instance v3, Li0/V;
 
     .line 78
     .line 79
-    invoke-direct {v3, v0, v2}, Li0/U;-><init>(Li0/Y;Li0/Y;)V
+    invoke-direct {v3, v0, v2}, Li0/V;-><init>(Li0/Z;Li0/Z;)V
 
     .line 80
     .line 81
@@ -1497,6 +1464,39 @@
     .line 103
     .line 104
     :cond_3
+    return-void
+.end method
+
+.method public final U()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lq1/c;->o:LS0/n;
+
+    .line 2
+    .line 3
+    const-string v1, "null cannot be cast to non-null type androidx.compose.ui.input.pointer.PointerInputModifier"
+
+    .line 4
+    .line 5
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    check-cast v0, Lk1/y;
+
+    .line 9
+    .line 10
+    iget-object v0, v0, Lk1/y;->e:Lld/d;
+
+    .line 11
+    .line 12
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 13
+    .line 14
+    .line 15
     return-void
 .end method
 
@@ -1553,7 +1553,7 @@
     .line 24
     .line 25
     .line 26
-    invoke-virtual {v0, p0, v1, v2}, Lq1/o0;->a(Lq1/n0;LNe/d;LNe/a;)V
+    invoke-virtual {v0, p0, v1, v2}, Lq1/o0;->a(Lq1/n0;LPe/d;LPe/a;)V
 
     .line 27
     .line 28
@@ -1562,32 +1562,39 @@
     return-void
 .end method
 
-.method public final a()V
-    .locals 1
+.method public final a(Lo1/S;Lo1/O;J)Lo1/Q;
+    .locals 2
 
     .line 1
     iget-object v0, p0, Lq1/c;->o:LS0/n;
 
     .line 2
     .line 3
-    instance-of v0, v0, Lk1/y;
+    const-string v1, "null cannot be cast to non-null type androidx.compose.ui.layout.LayoutModifier"
 
     .line 4
     .line 5
-    if-eqz v0, :cond_0
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
-    invoke-virtual {p0}, Lq1/c;->J()V
-
     .line 8
+    check-cast v0, Lo1/B;
+
     .line 9
     .line 10
-    :cond_0
-    return-void
+    invoke-interface {v0, p1, p2, p3, p4}, Lo1/B;->a(Lo1/S;Lo1/O;J)Lo1/Q;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    return-object p1
 .end method
 
-.method public final a0()LE/e;
+.method public final a0()Li1/c;
     .locals 1
 
     .line 1
@@ -1603,43 +1610,36 @@
 
     .line 6
     :cond_0
-    sget-object v0, Lp1/b;->b:Lp1/b;
+    sget-object v0, Lp1/b;->d:Lp1/b;
 
     .line 7
     .line 8
     return-object v0
 .end method
 
-.method public final b(Lo1/S;Lo1/O;J)Lo1/Q;
-    .locals 2
+.method public final b()V
+    .locals 1
 
     .line 1
     iget-object v0, p0, Lq1/c;->o:LS0/n;
 
     .line 2
     .line 3
-    const-string v1, "null cannot be cast to non-null type androidx.compose.ui.layout.LayoutModifier"
+    instance-of v0, v0, Lk1/y;
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    if-eqz v0, :cond_0
 
     .line 6
     .line 7
-    .line 8
-    check-cast v0, Lo1/B;
+    invoke-virtual {p0}, Lq1/c;->L()V
 
+    .line 8
     .line 9
     .line 10
-    invoke-interface {v0, p1, p2, p3, p4}, Lo1/B;->b(Lo1/S;Lo1/O;J)Lo1/Q;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p1
-
-    .line 14
-    return-object p1
+    :cond_0
+    return-void
 .end method
 
 .method public final b0(Lq1/P;Lo1/O;I)I
@@ -1654,7 +1654,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -1714,7 +1714,7 @@
     .line 33
     .line 34
     .line 35
-    invoke-interface {v0, v2, v1, p2, p3}, Lo1/B;->b(Lo1/S;Lo1/O;J)Lo1/Q;
+    invoke-interface {v0, v2, v1, p2, p3}, Lo1/B;->a(Lo1/S;Lo1/O;J)Lo1/Q;
 
     .line 36
     .line 37
@@ -1789,11 +1789,11 @@
 
     .line 26
     .line 27
-    iget-object v2, v1, Lq1/H;->E:Lga/f;
+    iget-object v2, v1, Lq1/H;->E:Lia/f;
 
     .line 28
     .line 29
-    iget-object v2, v2, Lga/f;->g:Ljava/lang/Object;
+    iget-object v2, v2, Lia/f;->g:Ljava/lang/Object;
 
     .line 30
     .line 31
@@ -1856,7 +1856,7 @@
 
     .line 57
     .line 58
-    invoke-interface {v2}, Lp1/d;->a0()LE/e;
+    invoke-interface {v2}, Lp1/d;->a0()Li1/c;
 
     .line 59
     .line 60
@@ -1864,7 +1864,7 @@
     move-result-object v5
 
     .line 62
-    invoke-virtual {v5, p1}, LE/e;->B(Lp1/f;)Z
+    invoke-virtual {v5, p1}, Li1/c;->s(Lp1/f;)Z
 
     .line 63
     .line 64
@@ -1876,7 +1876,7 @@
 
     .line 67
     .line 68
-    invoke-interface {v2}, Lp1/d;->a0()LE/e;
+    invoke-interface {v2}, Lp1/d;->a0()Li1/c;
 
     .line 69
     .line 70
@@ -1884,7 +1884,7 @@
     move-result-object v0
 
     .line 72
-    invoke-virtual {v0, p1}, LE/e;->E(Lp1/f;)Ljava/lang/Object;
+    invoke-virtual {v0, p1}, Li1/c;->D(Lp1/f;)Ljava/lang/Object;
 
     .line 73
     .line 74
@@ -2055,7 +2055,7 @@
 
     .line 147
     .line 148
-    iget-object v0, v1, Lq1/H;->E:Lga/f;
+    iget-object v0, v1, Lq1/H;->E:Lia/f;
 
     .line 149
     .line 150
@@ -2063,7 +2063,7 @@
 
     .line 151
     .line 152
-    iget-object v0, v0, Lga/f;->f:Ljava/lang/Object;
+    iget-object v0, v0, Lia/f;->f:Ljava/lang/Object;
 
     .line 153
     .line 154
@@ -2084,11 +2084,11 @@
     .line 160
     .line 161
     :cond_b
-    iget-object p1, p1, Lp1/f;->a:LNe/a;
+    iget-object p1, p1, Lp1/f;->a:LPe/a;
 
     .line 162
     .line 163
-    invoke-interface {p1}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 164
     .line 165
@@ -2119,7 +2119,7 @@
 
     .line 8
     .line 9
-    invoke-static {v0, v1}, Lt5/a;->N(J)J
+    invoke-static {v0, v1}, LSe/b;->v(J)J
 
     .line 10
     .line 11
@@ -2164,7 +2164,45 @@
     throw p1
 .end method
 
-.method public final g(Lq1/P;Lo1/O;I)I
+.method public final getDensity()LN1/c;
+    .locals 1
+
+    .line 1
+    invoke-static {p0}, Lq1/f;->v(Lq1/l;)Lq1/H;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-object v0, v0, Lq1/H;->x:LN1/c;
+
+    .line 6
+    .line 7
+    return-object v0
+.end method
+
+.method public final getLayoutDirection()LN1/m;
+    .locals 1
+
+    .line 1
+    invoke-static {p0}, Lq1/f;->v(Lq1/l;)Lq1/H;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-object v0, v0, Lq1/H;->y:LN1/m;
+
+    .line 6
+    .line 7
+    return-object v0
+.end method
+
+.method public final h(Lq1/P;Lo1/O;I)I
     .locals 5
 
     .line 1
@@ -2176,7 +2214,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -2237,7 +2275,7 @@
     .line 34
     .line 35
     .line 36
-    invoke-interface {v0, v2, v1, p2, p3}, Lo1/B;->b(Lo1/S;Lo1/O;J)Lo1/Q;
+    invoke-interface {v0, v2, v1, p2, p3}, Lo1/B;->a(Lo1/S;Lo1/O;J)Lo1/Q;
 
     .line 37
     .line 38
@@ -2256,51 +2294,6 @@
     return p1
 .end method
 
-.method public final getDensity()LN1/c;
-    .locals 1
-
-    .line 1
-    invoke-static {p0}, Lq1/f;->v(Lq1/l;)Lq1/H;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    iget-object v0, v0, Lq1/H;->x:LN1/c;
-
-    .line 6
-    .line 7
-    return-object v0
-.end method
-
-.method public final getLayoutDirection()LN1/m;
-    .locals 1
-
-    .line 1
-    invoke-static {p0}, Lq1/f;->v(Lq1/l;)Lq1/H;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    iget-object v0, v0, Lq1/H;->y:LN1/m;
-
-    .line 6
-    .line 7
-    return-object v0
-.end method
-
-.method public final k(J)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
 .method public final k0(Lq1/P;Lo1/O;I)I
     .locals 5
 
@@ -2313,7 +2306,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -2373,7 +2366,7 @@
     .line 33
     .line 34
     .line 35
-    invoke-interface {v0, v2, v1, p2, p3}, Lo1/B;->b(Lo1/S;Lo1/O;J)Lo1/Q;
+    invoke-interface {v0, v2, v1, p2, p3}, Lo1/B;->a(Lo1/S;Lo1/O;J)Lo1/Q;
 
     .line 36
     .line 37
@@ -2392,7 +2385,14 @@
     return p1
 .end method
 
-.method public final l(Lo1/y;)V
+.method public final m(J)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public final n(Lo1/y;)V
     .locals 0
 
     .line 1
@@ -2433,7 +2433,7 @@
     throw p1
 .end method
 
-.method public final q()Z
+.method public final r()Z
     .locals 1
 
     .line 1
@@ -2442,39 +2442,6 @@
     .line 2
     .line 3
     return v0
-.end method
-
-.method public final s(Lq1/J;)V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lq1/c;->o:LS0/n;
-
-    .line 2
-    .line 3
-    const-string v1, "null cannot be cast to non-null type androidx.compose.ui.draw.DrawModifier"
-
-    .line 4
-    .line 5
-    invoke-static {v0, v1}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    check-cast v0, Lc0/P;
-
-    .line 9
-    .line 10
-    iget-object v0, v0, Lc0/P;->b:Lc0/O;
-
-    .line 11
-    .line 12
-    invoke-interface {v0, p1}, Lc0/O;->c(Lq1/J;)V
-
-    .line 13
-    .line 14
-    .line 15
-    return-void
 .end method
 
 .method public final t0(LN1/c;Ljava/lang/Object;)Ljava/lang/Object;
@@ -2489,7 +2456,7 @@
 
     .line 4
     .line 5
-    invoke-static {p1, p2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -2528,7 +2495,76 @@
     return-object v0
 .end method
 
-.method public final u(Lk1/k;Lk1/l;J)V
+.method public final u(Lq1/J;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lq1/c;->o:LS0/n;
+
+    .line 2
+    .line 3
+    const-string v1, "null cannot be cast to non-null type androidx.compose.ui.draw.DrawModifier"
+
+    .line 4
+    .line 5
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    check-cast v0, Lc0/P;
+
+    .line 9
+    .line 10
+    iget-object v0, v0, Lc0/P;->b:Lc0/O;
+
+    .line 11
+    .line 12
+    invoke-interface {v0, p1}, Lc0/O;->c(Lq1/J;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public final v0()Z
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lq1/c;->o:LS0/n;
+
+    .line 2
+    .line 3
+    const-string v1, "null cannot be cast to non-null type androidx.compose.ui.input.pointer.PointerInputModifier"
+
+    .line 4
+    .line 5
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    check-cast v0, Lk1/y;
+
+    .line 9
+    .line 10
+    iget-object v0, v0, Lk1/y;->e:Lld/d;
+
+    .line 11
+    .line 12
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 v0, 0x1
+
+    .line 16
+    return v0
+.end method
+
+.method public final w(Lk1/k;Lk1/l;J)V
     .locals 10
 
     .line 1
@@ -2540,7 +2576,7 @@
 
     .line 4
     .line 5
-    invoke-static {p3, p4}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, p4}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -2549,11 +2585,11 @@
 
     .line 9
     .line 10
-    iget-object p3, p3, Lk1/y;->e:LU3/i;
+    iget-object p3, p3, Lk1/y;->e:Lld/d;
 
     .line 11
     .line 12
-    iget-object p4, p3, LU3/i;->d:Ljava/lang/Object;
+    iget-object p4, p3, Lld/d;->d:Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -2809,7 +2845,7 @@
 
     .line 121
     :goto_7
-    iget-object v6, p3, LU3/i;->b:Ljava/lang/Object;
+    iget-object v6, p3, Lld/d;->b:Ljava/lang/Object;
 
     .line 122
     .line 123
@@ -2837,7 +2873,7 @@
 
     .line 134
     .line 135
-    iput-object p1, p3, LU3/i;->c:Ljava/lang/Object;
+    iput-object p1, p3, Lld/d;->c:Ljava/lang/Object;
 
     .line 136
     .line 137
@@ -2869,7 +2905,7 @@
 
     .line 147
     :goto_9
-    invoke-virtual {p3, p1, v6}, LU3/i;->i(Lk1/k;Z)V
+    invoke-virtual {p3, p1, v6}, Lld/d;->i(Lk1/k;Z)V
 
     .line 148
     .line 149
@@ -2887,7 +2923,7 @@
 
     .line 155
     .line 156
-    iget-object v6, p3, LU3/i;->c:Ljava/lang/Object;
+    iget-object v6, p3, Lld/d;->c:Ljava/lang/Object;
 
     .line 157
     .line 158
@@ -2968,7 +3004,7 @@
 
     .line 194
     .line 195
-    iget-object v4, p3, LU3/i;->c:Ljava/lang/Object;
+    iget-object v4, p3, Lld/d;->c:Ljava/lang/Object;
 
     .line 196
     .line 197
@@ -2988,7 +3024,7 @@
 
     .line 204
     .line 205
-    invoke-virtual {p3, p1, v5}, LU3/i;->i(Lk1/k;Z)V
+    invoke-virtual {p3, p1, v5}, Lld/d;->i(Lk1/k;Z)V
 
     .line 206
     .line 207
@@ -3058,11 +3094,11 @@
 
     .line 236
     .line 237
-    iput-object p2, p3, LU3/i;->b:Ljava/lang/Object;
+    iput-object p2, p3, Lld/d;->b:Ljava/lang/Object;
 
     .line 238
     .line 239
-    iget-object p2, p3, LU3/i;->d:Ljava/lang/Object;
+    iget-object p2, p3, Lld/d;->d:Ljava/lang/Object;
 
     .line 240
     .line 241
@@ -3077,12 +3113,12 @@
     const/4 p2, 0x0
 
     .line 246
-    iput-object p2, p3, LU3/i;->c:Ljava/lang/Object;
+    iput-object p2, p3, Lld/d;->c:Ljava/lang/Object;
 
     .line 247
     .line 248
     :goto_c
-    iget-object p2, p3, LU3/i;->c:Ljava/lang/Object;
+    iget-object p2, p3, Lld/d;->c:Ljava/lang/Object;
 
     .line 249
     .line 250
@@ -3154,7 +3190,7 @@
 
     .line 282
     .line 283
-    invoke-virtual {p3, p1}, LU3/i;->o(Lk1/k;)V
+    invoke-virtual {p3, p1}, Lld/d;->k(Lk1/k;)V
 
     .line 284
     .line 285
@@ -3212,43 +3248,7 @@
     return-void
 .end method
 
-.method public final v0()Z
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lq1/c;->o:LS0/n;
-
-    .line 2
-    .line 3
-    const-string v1, "null cannot be cast to non-null type androidx.compose.ui.input.pointer.PointerInputModifier"
-
-    .line 4
-    .line 5
-    invoke-static {v0, v1}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    check-cast v0, Lk1/y;
-
-    .line 9
-    .line 10
-    iget-object v0, v0, Lk1/y;->e:LU3/i;
-
-    .line 11
-    .line 12
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 13
-    .line 14
-    .line 15
-    const/4 v0, 0x1
-
-    .line 16
-    return v0
-.end method
-
-.method public final w(Lq1/P;Lo1/O;I)I
+.method public final y(Lq1/P;Lo1/O;I)I
     .locals 5
 
     .line 1
@@ -3260,7 +3260,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -3321,7 +3321,7 @@
     .line 34
     .line 35
     .line 36
-    invoke-interface {v0, v2, v1, p2, p3}, Lo1/B;->b(Lo1/S;Lo1/O;J)Lo1/Q;
+    invoke-interface {v0, v2, v1, p2, p3}, Lo1/B;->a(Lo1/S;Lo1/O;J)Lo1/Q;
 
     .line 37
     .line 38

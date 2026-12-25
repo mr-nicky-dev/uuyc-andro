@@ -1,31 +1,31 @@
 package androidx.compose.ui.semantics;
 
-import Ne.d;
+import Pe.d;
 import S0.n;
 import S0.o;
-import p236q1.AbstractC2278a0;
-import p347y1.c;
+import p234q1.AbstractC2287a0;
+import p348y1.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class AppendedSemanticsElement extends AbstractC2278a0 implements n {
+public final class AppendedSemanticsElement extends AbstractC2287a0 implements n {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final boolean f18611b;
+    public final boolean f19151b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final d f18612c;
+    public final d f19152c;
 
     public AppendedSemanticsElement(boolean z, d dVar) {
-        this.f18611b = z;
-        this.f18612c = dVar;
+        this.f19151b = z;
+        this.f19152c = dVar;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
         c cVar = new c();
-        cVar.f48260o = this.f18611b;
-        cVar.f48261p = this.f18612c;
+        cVar.f48780o = this.f19151b;
+        cVar.f48781p = this.f19152c;
         return cVar;
     }
 
@@ -37,17 +37,17 @@ public final class AppendedSemanticsElement extends AbstractC2278a0 implements n
             return false;
         }
         AppendedSemanticsElement appendedSemanticsElement = (AppendedSemanticsElement) obj;
-        return this.f18611b == appendedSemanticsElement.f18611b && this.f18612c == appendedSemanticsElement.f18612c;
+        return this.f19151b == appendedSemanticsElement.f19151b && this.f19152c == appendedSemanticsElement.f19152c;
     }
 
     public final int hashCode() {
-        return this.f18612c.hashCode() + (Boolean.hashCode(this.f18611b) * 31);
+        return this.f19152c.hashCode() + (Boolean.hashCode(this.f19151b) * 31);
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
         c cVar = (c) oVar;
-        cVar.f48260o = this.f18611b;
-        cVar.f48261p = this.f18612c;
+        cVar.f48780o = this.f19151b;
+        cVar.f48781p = this.f19152c;
     }
 }

@@ -1,6 +1,6 @@
 .class public final Lnet/zetetic/database/sqlcipher/SQLiteSession;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -128,7 +128,7 @@
 
     .line 27
     :try_start_0
-    invoke-virtual {v4}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->D()V
+    invoke-virtual {v4}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->L()V
 
     .line 28
     .line 29
@@ -162,7 +162,7 @@
 
     .line 41
     .line 42
-    invoke-virtual {v4, v2, v0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->H(ILjava/lang/String;)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
+    invoke-virtual {v4, v2, v0}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->P(ILjava/lang/String;)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
 
     .line 43
     .line 44
@@ -182,7 +182,7 @@
 
     .line 49
     .line 50
-    invoke-virtual {v4, v2}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->L(I)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
+    invoke-virtual {v4, v2}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->Y(I)Lnet/zetetic/database/sqlcipher/SQLiteConnection;
 
     .line 51
     .line 52
@@ -434,7 +434,7 @@
 
     .line 160
     :try_start_2
-    invoke-virtual {v4}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->O()V
+    invoke-virtual {v4}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->Z()V
 
     .line 161
     .line 162
@@ -499,7 +499,7 @@
 
     .line 185
     :try_start_4
-    invoke-virtual {v4}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->D()V
+    invoke-virtual {v4}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->L()V
 
     .line 186
     .line 187
@@ -555,7 +555,7 @@
 
     .line 210
     .line 211
-    invoke-virtual {v4, v2, v10, v11}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->i(IJ)V
+    invoke-virtual {v4, v2, v10, v11}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->h(IJ)V
 
     .line 212
     .line 213
@@ -1692,7 +1692,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {v1, v2}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->y(Lnet/zetetic/database/sqlcipher/SQLiteConnection;)V
+    invoke-virtual {v1, v2}, Lnet/zetetic/database/sqlcipher/SQLiteConnectionPool;->J(Lnet/zetetic/database/sqlcipher/SQLiteConnection;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

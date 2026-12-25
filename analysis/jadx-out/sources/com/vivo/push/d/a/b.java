@@ -6,39 +6,39 @@ import java.util.Iterator;
 import java.util.List;
 import org.json.JSONException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class b implements com.vivo.push.restructure.request.a.a.b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final com.vivo.push.restructure.request.a.a.b.a<b> f30585a = new c();
+    public static final com.vivo.push.restructure.request.a.a.b.a<b> f29802a = new c();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f30586b;
+    private String f29803b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private List<com.vivo.push.d.b> f30587c;
+    private List<com.vivo.push.d.b> f29804c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private int f30588d;
+    private int f29805d;
 
-    public b(String str, List<com.vivo.push.d.b> list, int i10) {
+    public b(String str, List<com.vivo.push.d.b> list, int i7) {
         new ArrayList();
-        this.f30586b = str;
-        this.f30588d = i10;
-        this.f30587c = list;
+        this.f29803b = str;
+        this.f29805d = i7;
+        this.f29804c = list;
     }
 
     @Override // com.vivo.push.restructure.request.a.a.b
     public final void a(com.vivo.push.restructure.request.a.a.a aVar) {
-        aVar.a(this.f30586b);
-        aVar.a(this.f30588d);
-        aVar.a(this.f30587c);
+        aVar.a(this.f29803b);
+        aVar.a(this.f29805d);
+        aVar.a(this.f29804c);
     }
 
     public final List<String> a() {
         ArrayList arrayList = new ArrayList();
-        Iterator<com.vivo.push.d.b> it = this.f30587c.iterator();
+        Iterator<com.vivo.push.d.b> it = this.f29804c.iterator();
         while (it.hasNext()) {
             String strB = it.next().b();
             if (!TextUtils.isEmpty(strB)) {
@@ -49,9 +49,9 @@ public final class b implements com.vivo.push.restructure.request.a.a.b {
     }
 
     public b(com.vivo.push.restructure.request.a.a.a aVar) throws JSONException {
-        this.f30587c = new ArrayList();
-        this.f30586b = aVar.c();
-        this.f30588d = aVar.a();
-        aVar.a(com.vivo.push.d.b.f30589a, this.f30587c);
+        this.f29804c = new ArrayList();
+        this.f29803b = aVar.c();
+        this.f29805d = aVar.a();
+        aVar.a(com.vivo.push.d.b.f29806a, this.f29804c);
     }
 }

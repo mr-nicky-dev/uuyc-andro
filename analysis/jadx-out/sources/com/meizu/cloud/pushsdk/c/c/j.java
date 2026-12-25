@@ -43,7 +43,7 @@ public abstract class j {
     }
 
     public static j a(g gVar, String str) {
-        Charset charset = m.f26784c;
+        Charset charset = m.f26013c;
         if (gVar != null) {
             Charset charsetB = gVar.b();
             if (charsetB == null) {
@@ -59,11 +59,11 @@ public abstract class j {
         return a(gVar, bArr, 0, bArr.length);
     }
 
-    public static j a(final g gVar, final byte[] bArr, final int i10, final int i11) {
+    public static j a(final g gVar, final byte[] bArr, final int i7, final int i10) {
         if (bArr == null) {
             throw new NullPointerException("content == null");
         }
-        m.a(bArr.length, i10, i11);
+        m.a(bArr.length, i7, i10);
         return new j() { // from class: com.meizu.cloud.pushsdk.c.c.j.1
             @Override // com.meizu.cloud.pushsdk.c.c.j
             public g a() {
@@ -72,12 +72,12 @@ public abstract class j {
 
             @Override // com.meizu.cloud.pushsdk.c.c.j
             public long b() {
-                return i11;
+                return i10;
             }
 
             @Override // com.meizu.cloud.pushsdk.c.c.j
             public void a(com.meizu.cloud.pushsdk.c.g.c cVar) throws IOException {
-                cVar.c(bArr, i10, i11);
+                cVar.c(bArr, i7, i10);
             }
         };
     }

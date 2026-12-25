@@ -1,6 +1,6 @@
 .class public final LQ7/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -116,7 +116,7 @@
     .line 9
     .line 10
     .line 11
-    invoke-static {}, LJ4/l;->c()LJ4/l;
+    invoke-static {}, LJ4/l;->b()LJ4/l;
 
     .line 12
     .line 13
@@ -425,7 +425,7 @@
 
     .line 168
     .line 169
-    invoke-static {}, LI4/d;->M()LI4/d;
+    invoke-static {}, Lbg/i;->p()Lbg/i;
 
     .line 170
     .line 171
@@ -433,7 +433,7 @@
     move-result-object v5
 
     .line 173
-    invoke-virtual {v5}, LI4/d;->L()Ljava/util/concurrent/ExecutorService;
+    invoke-virtual {v5}, Lbg/i;->m()Ljava/util/concurrent/ExecutorService;
 
     .line 174
     .line 175
@@ -786,7 +786,7 @@
 
     .line 341
     .line 342
-    invoke-static {}, LI4/d;->M()LI4/d;
+    invoke-static {}, Lbg/i;->p()Lbg/i;
 
     .line 343
     .line 344
@@ -794,7 +794,7 @@
     move-result-object v9
 
     .line 346
-    invoke-virtual {v9}, LI4/d;->L()Ljava/util/concurrent/ExecutorService;
+    invoke-virtual {v9}, Lbg/i;->m()Ljava/util/concurrent/ExecutorService;
 
     .line 347
     .line 348
@@ -1582,7 +1582,7 @@
 
     .line 750
     .line 751
-    invoke-static {}, LI4/d;->M()LI4/d;
+    invoke-static {}, Lbg/i;->p()Lbg/i;
 
     .line 752
     .line 753
@@ -1590,7 +1590,7 @@
     move-result-object v3
 
     .line 755
-    invoke-virtual {v3}, LI4/d;->L()Ljava/util/concurrent/ExecutorService;
+    invoke-virtual {v3}, Lbg/i;->m()Ljava/util/concurrent/ExecutorService;
 
     .line 756
     .line 757
@@ -1679,7 +1679,7 @@
     .line 798
     .line 799
     .line 800
-    invoke-static {}, LI7/g;->I()V
+    invoke-static {}, LI7/g;->z()V
 
     .line 801
     .line 802

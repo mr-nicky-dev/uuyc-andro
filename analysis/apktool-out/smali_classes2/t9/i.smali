@@ -1,86 +1,120 @@
-.class public abstract synthetic Lt9/i;
+.class public final synthetic Lt9/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/a;
 
 
-# static fields
-.field public static final synthetic a:[I
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Lf9/f;
+
+.field public final synthetic c:Lwa/c0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
+.method public synthetic constructor <init>(Lf9/f;Lwa/c0;I)V
+    .locals 0
 
     .line 1
-    invoke-static {}, LXb/c0;->values()[LXb/c0;
+    iput p3, p0, Lt9/i;->a:I
 
     .line 2
     .line 3
-    .line 4
-    move-result-object v0
+    iput-object p1, p0, Lt9/i;->b:Lf9/f;
 
+    .line 4
     .line 5
-    array-length v0, v0
+    iput-object p2, p0, Lt9/i;->c:Lwa/c0;
 
     .line 6
-    new-array v0, v0, [I
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lt9/i;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lt9/i;->b:Lf9/f;
 
     .line 7
     .line 8
-    const/4 v1, 0x1
+    iget-object v1, p0, Lt9/i;->c:Lwa/c0;
 
     .line 9
-    :try_start_0
-    sget-object v2, LXb/c0;->a:LXb/c0;
-
     .line 10
+    invoke-virtual {v0, v1}, Lf9/f;->l(Lwa/c0;)V
+
     .line 11
-    const/4 v2, 0x0
-
     .line 12
-    aput v1, v0, v2
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 13
-    .line 14
-    :catch_0
-    :try_start_1
-    sget-object v2, LXb/c0;->a:LXb/c0;
+    :goto_0
+    sget-object v0, LAe/C;->a:LAe/C;
 
+    .line 14
     .line 15
+    return-object v0
+
     .line 16
-    const/4 v2, 0x2
+    :pswitch_0
+    iget-object v0, p0, Lt9/i;->b:Lf9/f;
 
     .line 17
-    aput v2, v0, v1
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
-
     .line 18
+    iget-object v1, p0, Lt9/i;->c:Lwa/c0;
+
     .line 19
-    :catch_1
-    :try_start_2
-    sget-object v1, LXb/c0;->a:LXb/c0;
-
     .line 20
+    invoke-virtual {v0, v1}, Lf9/f;->l(Lwa/c0;)V
+
     .line 21
-    const/4 v1, 0x4
-
     .line 22
-    const/4 v2, 0x3
-
     .line 23
-    aput v2, v0, v1
-    :try_end_2
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
+    goto :goto_0
 
     .line 24
-    .line 25
-    :catch_2
-    sput-object v0, Lt9/i;->a:[I
+    :pswitch_1
+    iget-object v0, p0, Lt9/i;->b:Lf9/f;
 
+    .line 25
     .line 26
+    iget-object v1, p0, Lt9/i;->c:Lwa/c0;
+
     .line 27
-    return-void
+    .line 28
+    invoke-virtual {v0, v1}, Lf9/f;->l(Lwa/c0;)V
+
+    .line 29
+    .line 30
+    .line 31
+    goto :goto_0
+
+    .line 32
+    nop
+
+    .line 33
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

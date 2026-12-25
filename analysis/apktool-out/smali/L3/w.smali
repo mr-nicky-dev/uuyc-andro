@@ -1,6 +1,6 @@
 .class public final synthetic LL3/w;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -21,7 +21,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(LB1/a0;LN1/m;Ljava/lang/String;LN1/c;LF1/h;)V
+.method public synthetic constructor <init>(LB1/Z;LN1/m;Ljava/lang/String;LN1/c;LF1/i;)V
     .locals 1
 
     .line 1
@@ -84,7 +84,7 @@
 
     .line 7
     .line 8
-    check-cast v0, LB1/a0;
+    check-cast v0, LB1/Z;
 
     .line 9
     .line 10
@@ -125,7 +125,7 @@
     move-object v8, v2
 
     .line 27
-    check-cast v8, LF1/h;
+    check-cast v8, LF1/i;
 
     .line 28
     .line 29
@@ -139,7 +139,7 @@
     .line 33
     .line 34
     :try_start_0
-    invoke-static {}, LQ0/m;->k()LQ0/g;
+    invoke-static {}, LQ0/n;->k()LQ0/g;
 
     .line 35
     .line 36
@@ -174,7 +174,7 @@
 
     .line 48
     .line 49
-    invoke-virtual {v2, v5, v5}, LQ0/b;->C(LNe/d;LNe/d;)LQ0/b;
+    invoke-virtual {v2, v5, v5}, LQ0/b;->C(LPe/d;LPe/d;)LQ0/b;
 
     .line 50
     .line 51
@@ -200,7 +200,7 @@
 
     .line 59
     :try_start_2
-    invoke-static {v0, v1}, LB1/s;->j(LB1/a0;LN1/m;)LB1/a0;
+    invoke-static {v0, v1}, LB1/s;->j(LB1/Z;LN1/m;)LB1/Z;
 
     .line 60
     .line 61
@@ -208,23 +208,23 @@
     move-result-object v5
 
     .line 63
-    sget-object v6, Lze/s;->a:Lze/s;
+    sget-object v6, LBe/t;->a:LBe/t;
 
     .line 64
     .line 65
-    new-instance v3, LJ1/c;
+    new-instance v3, LJ1/d;
 
     .line 66
     .line 67
     move-object v7, v6
 
     .line 68
-    invoke-direct/range {v3 .. v9}, LJ1/c;-><init>(Ljava/lang/String;LB1/a0;Ljava/util/List;Ljava/util/List;LF1/h;LN1/c;)V
+    invoke-direct/range {v3 .. v9}, LJ1/d;-><init>(Ljava/lang/String;LB1/Z;Ljava/util/List;Ljava/util/List;LF1/i;LN1/c;)V
 
     .line 69
     .line 70
     .line 71
-    invoke-virtual {v3}, LJ1/c;->h()F
+    invoke-virtual {v3}, LJ1/d;->g()F
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
@@ -240,7 +240,7 @@
     .line 76
     .line 77
     :try_start_4
-    invoke-virtual {v2}, LQ0/b;->w()LQ0/q;
+    invoke-virtual {v2}, LQ0/b;->w()LQ0/r;
 
     .line 78
     .line 79
@@ -248,7 +248,7 @@
     move-result-object v0
 
     .line 81
-    invoke-virtual {v0}, LQ0/q;->d()V
+    invoke-virtual {v0}, LQ0/r;->d()V
 
     .line 82
     .line 83
@@ -457,7 +457,7 @@
 
     .line 172
     .line 173
-    invoke-interface {v4, v1, v2, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v4, v1, v2, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 174
     .line 175
@@ -487,7 +487,7 @@
 
     .line 186
     .line 187
-    check-cast v2, LNe/a;
+    check-cast v2, LPe/a;
 
     .line 188
     .line 189
@@ -512,7 +512,7 @@
     .line 198
     .line 199
     .line 200
-    invoke-static {}, Lt5/a;->D()Z
+    invoke-static {}, LY4/b;->D()Z
 
     .line 201
     .line 202
@@ -529,12 +529,12 @@
 
     .line 207
     .line 208
-    invoke-static {v1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 209
     .line 210
     .line 211
-    invoke-static {v1}, Lt5/a;->O(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, LY4/b;->S(Ljava/lang/String;)Ljava/lang/String;
 
     .line 212
     .line 213
@@ -551,7 +551,7 @@
     .line 218
     :cond_2
     :try_start_a
-    invoke-interface {v2}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 219
     .line 220

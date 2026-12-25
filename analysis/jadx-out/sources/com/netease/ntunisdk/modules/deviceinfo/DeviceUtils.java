@@ -32,7 +32,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class DeviceUtils {
     private static final String DEFAULT = "default";
@@ -60,12 +60,12 @@ public class DeviceUtils {
     private static String timeZone = "default";
     private static String wifiListJson = "default";
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface GaidCallback extends GaidUtils.Callback {
     }
 
-    private static String formatIpAddress(int i10) {
-        return (i10 & 255) + PushConstantsImpl.KEY_SEPARATOR + ((i10 >> 8) & 255) + PushConstantsImpl.KEY_SEPARATOR + ((i10 >> 16) & 255) + PushConstantsImpl.KEY_SEPARATOR + ((i10 >> 24) & 255);
+    private static String formatIpAddress(int i7) {
+        return (i7 & 255) + PushConstantsImpl.KEY_SEPARATOR + ((i7 >> 8) & 255) + PushConstantsImpl.KEY_SEPARATOR + ((i7 >> 16) & 255) + PushConstantsImpl.KEY_SEPARATOR + ((i7 >> 24) & 255);
     }
 
     @SuppressLint({"HardwareIds"})
@@ -143,19 +143,19 @@ public class DeviceUtils {
         if (!DEFAULT.equalsIgnoreCase(timeArea)) {
             return timeArea;
         }
-        String id2 = "";
+        String id = "";
         try {
-            id2 = TimeZone.getDefault().getID();
-            timeArea = id2;
+            id = TimeZone.getDefault().getID();
+            timeArea = id;
         } catch (Exception e5) {
             LogModule.d(TAG, "getAreaZone: " + e5.getMessage());
         }
-        if (id2 == null) {
-            id2 = "";
+        if (id == null) {
+            id = "";
             timeArea = "";
         }
-        LogModule.d(TAG, "getAreaZone, TimeArea=" + id2);
-        return id2;
+        LogModule.d(TAG, "getAreaZone, TimeArea=" + id);
+        return id;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -244,19 +244,23 @@ public class DeviceUtils {
     }
 
     public static synchronized String getGateWay(Context context) {
-        LogModule.d(TAG, "getGateWay start");
-        String strIntToIp = null;
         try {
-            if (context == null) {
-                LogModule.d(TAG, "getGateWay param error");
-                return null;
+            LogModule.d(TAG, "getGateWay start");
+            String strIntToIp = null;
+            try {
+                if (context == null) {
+                    LogModule.d(TAG, "getGateWay param error");
+                    return null;
+                }
+                WifiManager wifiManager = (WifiManager) context.getApplicationContext().getSystemService("wifi");
+                strIntToIp = wifiManager != null ? Utils.intToIp(wifiManager.getDhcpInfo().gateway) : null;
+                LogModule.d(TAG, "getGateWay gateWayIp=" + strIntToIp);
+                return strIntToIp;
+            } catch (Exception e5) {
+                LogModule.d(TAG, "getGateWay e=" + e5.getMessage());
             }
-            WifiManager wifiManager = (WifiManager) context.getApplicationContext().getSystemService("wifi");
-            strIntToIp = wifiManager != null ? Utils.intToIp(wifiManager.getDhcpInfo().gateway) : null;
-            LogModule.d(TAG, "getGateWay gateWayIp=" + strIntToIp);
-            return strIntToIp;
-        } catch (Exception e5) {
-            LogModule.d(TAG, "getGateWay e=" + e5.getMessage());
+        } catch (Throwable th) {
+            throw th;
         }
     }
 
@@ -855,8 +859,8 @@ public class DeviceUtils {
             return true;
         }
         char cCharAt = str.charAt(0);
-        for (int i10 = 0; i10 != str.length(); i10++) {
-            if (str.charAt(i10) != cCharAt) {
+        for (int i7 = 0; i7 != str.length(); i7++) {
+            if (str.charAt(i7) != cCharAt) {
                 return false;
             }
         }

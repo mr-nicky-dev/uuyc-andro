@@ -1,13 +1,13 @@
 package com.remote.streamer.api.service;
 
-import Ce.d;
+import Ee.e;
 import com.remote.streamer.controller.StreamerControllerCallback;
 import com.remote.streamer.model.IceNetworkConfig;
 import com.remote.streamer.model.StreamerRoomConfig;
-import p027bc.U3;
-import p027bc.W0;
+import p057dc.U3;
+import p057dc.W0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface IControllerService {
     void createConnection(long j, W0 w4, String str);
@@ -32,7 +32,7 @@ public interface IControllerService {
 
     void sendControlEvent(long j, String str);
 
-    Object sendFileData(long j, U3 u10, d dVar);
+    Object sendFileData(long j, U3 u10, e eVar);
 
     void sendText(long j, String str);
 

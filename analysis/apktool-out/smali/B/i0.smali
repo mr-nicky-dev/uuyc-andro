@@ -1,136 +1,56 @@
-.class public final LB/i0;
+.class public interface abstract LB/i0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final d:LB/i0;
-
-.field public static final e:LB/i0;
-
-.field public static final f:LB/i0;
-
-
-# instance fields
-.field public final a:J
-
-.field public final b:Z
-
-.field public final c:Z
+.field public static final a:LD/B;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 7
+    .locals 4
 
     .line 1
-    new-instance v0, LB/i0;
+    new-instance v0, LD/B;
 
     .line 2
     .line 3
-    const-wide/16 v1, 0x0
+    const/4 v1, 0x0
 
     .line 4
-    .line 5
-    const/4 v3, 0x0
+    const-wide/16 v2, 0x1770
 
+    .line 5
     .line 6
-    invoke-direct {v0, v1, v2, v3, v3}, LB/i0;-><init>(JZZ)V
+    invoke-direct {v0, v2, v3, v1}, LD/B;-><init>(JI)V
 
     .line 7
     .line 8
     .line 9
-    sput-object v0, LB/i0;->d:LB/i0;
+    sput-object v0, LB/i0;->a:LD/B;
 
     .line 10
     .line 11
-    new-instance v0, LB/i0;
+    new-instance v0, LD/B;
 
     .line 12
     .line 13
-    const-wide/16 v4, 0x1f4
+    const/4 v1, 0x1
 
     .line 14
+    invoke-direct {v0, v2, v3, v1}, LD/B;-><init>(JI)V
+
     .line 15
-    const/4 v6, 0x1
-
     .line 16
-    invoke-direct {v0, v4, v5, v6, v3}, LB/i0;-><init>(JZZ)V
-
     .line 17
-    .line 18
-    .line 19
-    sput-object v0, LB/i0;->e:LB/i0;
-
-    .line 20
-    .line 21
-    new-instance v0, LB/i0;
-
-    .line 22
-    .line 23
-    const-wide/16 v4, 0x64
-
-    .line 24
-    .line 25
-    invoke-direct {v0, v4, v5, v6, v3}, LB/i0;-><init>(JZZ)V
-
-    .line 26
-    .line 27
-    .line 28
-    new-instance v0, LB/i0;
-
-    .line 29
-    .line 30
-    invoke-direct {v0, v1, v2, v3, v6}, LB/i0;-><init>(JZZ)V
-
-    .line 31
-    .line 32
-    .line 33
-    sput-object v0, LB/i0;->f:LB/i0;
-
-    .line 34
-    .line 35
     return-void
 .end method
 
-.method public constructor <init>(JZZ)V
-    .locals 0
 
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+# virtual methods
+.method public abstract a()J
+.end method
 
-    .line 2
-    .line 3
-    .line 4
-    iput-boolean p3, p0, LB/i0;->b:Z
-
-    .line 5
-    .line 6
-    iput-wide p1, p0, LB/i0;->a:J
-
-    .line 7
-    .line 8
-    if-eqz p4, :cond_0
-
-    .line 9
-    .line 10
-    xor-int/lit8 p1, p3, 0x1
-
-    .line 11
-    .line 12
-    const-string p2, "shouldRetry must be false when completeWithoutFailure is set to true"
-
-    .line 13
-    .line 14
-    invoke-static {p2, p1}, Lde/e;->f(Ljava/lang/String;Z)V
-
-    .line 15
-    .line 16
-    .line 17
-    :cond_0
-    iput-boolean p4, p0, LB/i0;->c:Z
-
-    .line 18
-    .line 19
-    return-void
+.method public abstract b(LD/z;)LB/h0;
 .end method

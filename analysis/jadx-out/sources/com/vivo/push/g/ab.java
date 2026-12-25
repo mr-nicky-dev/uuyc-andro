@@ -3,7 +3,7 @@ package com.vivo.push.g;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class ab extends aa {
     public ab(com.vivo.push.v vVar) {
@@ -19,8 +19,8 @@ final class ab extends aa {
         ArrayList arrayList2 = new ArrayList();
         ArrayList arrayList3 = new ArrayList();
         ArrayList arrayList4 = new ArrayList();
-        int i10 = tVar.i();
-        com.vivo.push.util.t.c("OnSetTagsTask", "doTask,删除成功的标签 = " + arrayListD + " 删除失败的= " + listE + " 错误码= " + i10);
+        int i7 = tVar.i();
+        com.vivo.push.util.t.c("OnSetTagsTask", "doTask,删除成功的标签 = " + arrayListD + " 删除失败的= " + listE + " 错误码= " + i7);
         String strH = tVar.h();
         if (arrayListD != null) {
             for (String str : arrayListD) {
@@ -41,21 +41,21 @@ final class ab extends aa {
             }
         }
         if (arrayList.size() > 0 || arrayList3.size() > 0) {
-            com.vivo.push.util.t.c("OnSetTagsTask", "doTask1,订阅成功的标签 = " + arrayList + " 订阅失败的标签= " + arrayList3 + " 错误码= " + i10);
+            com.vivo.push.util.t.c("OnSetTagsTask", "doTask1,订阅成功的标签 = " + arrayList + " 订阅失败的标签= " + arrayList3 + " 错误码= " + i7);
             if (arrayList.size() > 0) {
                 com.vivo.push.m.a();
                 com.vivo.push.m.a(arrayList);
             }
-            com.vivo.push.m.a().a(tVar.h(), i10);
-            com.vivo.push.t.b(new ac(this, i10, arrayList, arrayList3, strH));
+            com.vivo.push.m.a().a(tVar.h(), i7);
+            com.vivo.push.t.b(new ac(this, i7, arrayList, arrayList3, strH));
         }
         if (arrayList2.size() > 0 || arrayList4.size() > 0) {
-            com.vivo.push.util.t.c("OnSetTagsTask", "doTask1,订阅成功的别名 = " + arrayList + " 订阅失败的别名= " + arrayList3 + " 错误码= " + i10);
+            com.vivo.push.util.t.c("OnSetTagsTask", "doTask1,订阅成功的别名 = " + arrayList + " 订阅失败的别名= " + arrayList3 + " 错误码= " + i7);
             if (arrayList2.size() > 0) {
                 com.vivo.push.m.a().a((String) arrayList2.get(0));
             }
-            com.vivo.push.m.a().a(tVar.h(), i10);
-            com.vivo.push.t.b(new ad(this, i10, arrayList2, arrayList4, strH));
+            com.vivo.push.m.a().a(tVar.h(), i7);
+            com.vivo.push.t.b(new ad(this, i7, arrayList2, arrayList4, strH));
         }
     }
 }

@@ -1,17 +1,17 @@
 .class public final LG2/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/view/Choreographer$FrameCallback;
 
 
 # instance fields
-.field public final synthetic a:LU3/m;
+.field public final synthetic a:Lr8/c;
 
 
 # direct methods
-.method public constructor <init>(LU3/m;)V
+.method public constructor <init>(Lr8/c;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LG2/a;->a:LU3/m;
+    iput-object p1, p0, LG2/a;->a:Lr8/c;
 
     .line 5
     .line 6
@@ -33,19 +33,19 @@
     .locals 11
 
     .line 1
-    iget-object p1, p0, LG2/a;->a:LU3/m;
+    iget-object p1, p0, LG2/a;->a:Lr8/c;
 
     .line 2
     .line 3
-    iget-object p1, p1, LU3/m;->b:Ljava/lang/Object;
+    iget-object p1, p1, Lr8/c;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
-    check-cast p1, LA0/C;
+    check-cast p1, Lj8/c;
 
     .line 6
     .line 7
-    iget-object p1, p1, LA0/C;->b:Ljava/lang/Object;
+    iget-object p1, p1, Lj8/c;->b:Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -335,7 +335,7 @@
 
     .line 144
     .line 145
-    iget-object p2, p1, LG2/b;->d:LU3/m;
+    iget-object p2, p1, LG2/b;->d:Lr8/c;
 
     .line 146
     .line 147
@@ -343,29 +343,29 @@
 
     .line 148
     .line 149
-    new-instance p2, LU3/m;
+    new-instance p2, Lr8/c;
 
     .line 150
     .line 151
-    iget-object v0, p1, LG2/b;->c:LA0/C;
+    iget-object v0, p1, LG2/b;->c:Lj8/c;
 
     .line 152
     .line 153
-    invoke-direct {p2, v0}, LU3/m;-><init>(LA0/C;)V
+    invoke-direct {p2, v0}, Lr8/c;-><init>(Lj8/c;)V
 
     .line 154
     .line 155
     .line 156
-    iput-object p2, p1, LG2/b;->d:LU3/m;
+    iput-object p2, p1, LG2/b;->d:Lr8/c;
 
     .line 157
     .line 158
     :cond_8
-    iget-object p1, p1, LG2/b;->d:LU3/m;
+    iget-object p1, p1, LG2/b;->d:Lr8/c;
 
     .line 159
     .line 160
-    iget-object p2, p1, LU3/m;->c:Ljava/lang/Object;
+    iget-object p2, p1, Lr8/c;->c:Ljava/lang/Object;
 
     .line 161
     .line 162
@@ -373,7 +373,7 @@
 
     .line 163
     .line 164
-    iget-object p1, p1, LU3/m;->d:Ljava/lang/Object;
+    iget-object p1, p1, Lr8/c;->d:Ljava/lang/Object;
 
     .line 165
     .line 166

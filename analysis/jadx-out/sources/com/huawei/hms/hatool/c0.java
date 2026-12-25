@@ -4,13 +4,13 @@ import android.annotation.SuppressLint;
 import android.content.Context;
 import android.text.TextUtils;
 import java.io.File;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class c0 {
     public static boolean a(Context context) {
-        return System.currentTimeMillis() - d.a(context, "Privacy_MY", "flashKeyTime", -1L) > com.heytap.mcssdk.constant.a.f25241g;
+        return System.currentTimeMillis() - d.a(context, "Privacy_MY", "flashKeyTime", -1L) > com.heytap.mcssdk.constant.a.f24474g;
     }
 
     public static boolean a(Context context, String str) {
@@ -25,17 +25,17 @@ public class c0 {
     }
 
     @SuppressLint({"DefaultLocale"})
-    public static boolean a(Context context, String str, int i10) {
+    public static boolean a(Context context, String str, int i7) {
         String str2 = d.c(context, str) + ".xml";
-        File file = new File(context.getFilesDir(), AbstractC2594p.d("../shared_prefs/", str2));
+        File file = new File(context.getFilesDir(), AbstractC2552p.d("../shared_prefs/", str2));
         if (!file.exists()) {
-            file = new File(context.getFilesDir(), AbstractC2594p.d("../../shared_prefs/", context.getPackageName() + "_" + str2));
+            file = new File(context.getFilesDir(), AbstractC2552p.d("../../shared_prefs/", context.getPackageName() + "_" + str2));
         }
         long length = file.length();
-        if (length <= i10) {
+        if (length <= i7) {
             return false;
         }
-        v.c("hmsSdk", String.format("reach local file limited size - file len: %d limitedSize: %d", Long.valueOf(length), Integer.valueOf(i10)));
+        v.c("hmsSdk", String.format("reach local file limited size - file len: %d limitedSize: %d", Long.valueOf(length), Integer.valueOf(i7)));
         return true;
     }
 

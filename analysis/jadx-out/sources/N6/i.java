@@ -6,70 +6,70 @@ import android.graphics.PorterDuff;
 import android.graphics.Rect;
 import android.graphics.drawable.Drawable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class i extends Drawable.ConstantState {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public n f9509a;
+    public n f10011a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public B6.a f9510b;
+    public B6.a f10012b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public ColorStateList f9511c;
+    public ColorStateList f10013c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public ColorStateList f9512d;
+    public ColorStateList f10014d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public ColorStateList f9513e;
+    public ColorStateList f10015e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public PorterDuff.Mode f9514f;
+    public PorterDuff.Mode f10016f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public Rect f9515g;
+    public Rect f10017g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final float f9516h;
+    public final float f10018h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public float f9517i;
+    public float f10019i;
     public float j;
     public int k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public float f9518l;
+    public float f10020l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public float f9519m;
+    public float f10021m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public int f9520n;
+    public int f10022n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public int f9521o;
+    public int f10023o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public final Paint.Style f9522p;
+    public final Paint.Style f10024p;
 
     public i(n nVar) {
-        this.f9511c = null;
-        this.f9512d = null;
-        this.f9513e = null;
-        this.f9514f = PorterDuff.Mode.SRC_IN;
-        this.f9515g = null;
-        this.f9516h = 1.0f;
-        this.f9517i = 1.0f;
+        this.f10013c = null;
+        this.f10014d = null;
+        this.f10015e = null;
+        this.f10016f = PorterDuff.Mode.SRC_IN;
+        this.f10017g = null;
+        this.f10018h = 1.0f;
+        this.f10019i = 1.0f;
         this.k = 255;
-        this.f9518l = 0.0f;
-        this.f9519m = 0.0f;
-        this.f9520n = 0;
-        this.f9521o = 0;
-        this.f9522p = Paint.Style.FILL_AND_STROKE;
-        this.f9509a = nVar;
-        this.f9510b = null;
+        this.f10020l = 0.0f;
+        this.f10021m = 0.0f;
+        this.f10022n = 0;
+        this.f10023o = 0;
+        this.f10024p = Paint.Style.FILL_AND_STROKE;
+        this.f10011a = nVar;
+        this.f10012b = null;
     }
 
     @Override // android.graphics.drawable.Drawable.ConstantState
@@ -80,41 +80,41 @@ public class i extends Drawable.ConstantState {
     @Override // android.graphics.drawable.Drawable.ConstantState
     public Drawable newDrawable() {
         j jVar = new j(this);
-        jVar.f9528e = true;
+        jVar.f10030e = true;
         return jVar;
     }
 
     public i(i iVar) {
-        this.f9511c = null;
-        this.f9512d = null;
-        this.f9513e = null;
-        this.f9514f = PorterDuff.Mode.SRC_IN;
-        this.f9515g = null;
-        this.f9516h = 1.0f;
-        this.f9517i = 1.0f;
+        this.f10013c = null;
+        this.f10014d = null;
+        this.f10015e = null;
+        this.f10016f = PorterDuff.Mode.SRC_IN;
+        this.f10017g = null;
+        this.f10018h = 1.0f;
+        this.f10019i = 1.0f;
         this.k = 255;
-        this.f9518l = 0.0f;
-        this.f9519m = 0.0f;
-        this.f9520n = 0;
-        this.f9521o = 0;
-        this.f9522p = Paint.Style.FILL_AND_STROKE;
-        this.f9509a = iVar.f9509a;
-        this.f9510b = iVar.f9510b;
+        this.f10020l = 0.0f;
+        this.f10021m = 0.0f;
+        this.f10022n = 0;
+        this.f10023o = 0;
+        this.f10024p = Paint.Style.FILL_AND_STROKE;
+        this.f10011a = iVar.f10011a;
+        this.f10012b = iVar.f10012b;
         this.j = iVar.j;
-        this.f9511c = iVar.f9511c;
-        this.f9512d = iVar.f9512d;
-        this.f9514f = iVar.f9514f;
-        this.f9513e = iVar.f9513e;
+        this.f10013c = iVar.f10013c;
+        this.f10014d = iVar.f10014d;
+        this.f10016f = iVar.f10016f;
+        this.f10015e = iVar.f10015e;
         this.k = iVar.k;
-        this.f9516h = iVar.f9516h;
-        this.f9521o = iVar.f9521o;
-        this.f9517i = iVar.f9517i;
-        this.f9518l = iVar.f9518l;
-        this.f9519m = iVar.f9519m;
-        this.f9520n = iVar.f9520n;
-        this.f9522p = iVar.f9522p;
-        if (iVar.f9515g != null) {
-            this.f9515g = new Rect(iVar.f9515g);
+        this.f10018h = iVar.f10018h;
+        this.f10023o = iVar.f10023o;
+        this.f10019i = iVar.f10019i;
+        this.f10020l = iVar.f10020l;
+        this.f10021m = iVar.f10021m;
+        this.f10022n = iVar.f10022n;
+        this.f10024p = iVar.f10024p;
+        if (iVar.f10017g != null) {
+            this.f10017g = new Rect(iVar.f10017g);
         }
     }
 }

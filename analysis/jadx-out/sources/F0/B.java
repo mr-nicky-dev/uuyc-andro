@@ -1,33 +1,33 @@
 package F0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class B implements V0 {
+public final class B implements U0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Ne.d f5318a;
+    public final Pe.d f6009a;
 
-    public B(Ne.d dVar) {
-        this.f5318a = dVar;
+    public B(Pe.d dVar) {
+        this.f6009a = dVar;
     }
 
-    @Override // F0.V0
-    public final Object a(InterfaceC0446k0 interfaceC0446k0) {
-        return this.f5318a.e(interfaceC0446k0);
+    @Override // F0.U0
+    public final Object a(InterfaceC0484k0 interfaceC0484k0) {
+        return this.f6009a.f(interfaceC0484k0);
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof B) && Oe.k.a(this.f5318a, ((B) obj).f5318a);
+        return (obj instanceof B) && Qe.k.a(this.f6009a, ((B) obj).f6009a);
     }
 
     public final int hashCode() {
-        return this.f5318a.hashCode();
+        return this.f6009a.hashCode();
     }
 
     public final String toString() {
-        return "ComputedValueHolder(compute=" + this.f5318a + ')';
+        return "ComputedValueHolder(compute=" + this.f6009a + ')';
     }
 }

@@ -1,6 +1,6 @@
 .class public final LQ6/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -42,7 +42,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Landroid/view/accessibility/AccessibilityNodeInfo$CollectionInfo;)V
+.method public constructor <init>(Landroid/view/accessibility/AccessibilityNodeInfo$CollectionItemInfo;)V
     .locals 0
 
     .line 5
@@ -54,29 +54,44 @@
     return-void
 .end method
 
-.method public static a(III)LQ6/e;
-    .locals 2
+.method public static a(IIIIZ)LQ6/e;
+    .locals 7
 
     .line 1
     new-instance v0, LQ6/e;
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    const/4 v5, 0x0
 
     .line 4
-    invoke-static {p0, p1, v1, p2}, Landroid/view/accessibility/AccessibilityNodeInfo$CollectionInfo;->obtain(IIZI)Landroid/view/accessibility/AccessibilityNodeInfo$CollectionInfo;
+    move v1, p0
 
     .line 5
+    move v2, p1
+
     .line 6
+    move v3, p2
+
     .line 7
-    move-result-object p0
+    move v4, p3
 
     .line 8
-    invoke-direct {v0, p0}, LQ6/e;-><init>(Landroid/view/accessibility/AccessibilityNodeInfo$CollectionInfo;)V
+    move v6, p4
 
     .line 9
+    invoke-static/range {v1 .. v6}, Landroid/view/accessibility/AccessibilityNodeInfo$CollectionItemInfo;->obtain(IIIIZZ)Landroid/view/accessibility/AccessibilityNodeInfo$CollectionItemInfo;
+
     .line 10
     .line 11
+    .line 12
+    move-result-object p0
+
+    .line 13
+    invoke-direct {v0, p0}, LQ6/e;-><init>(Landroid/view/accessibility/AccessibilityNodeInfo$CollectionItemInfo;)V
+
+    .line 14
+    .line 15
+    .line 16
     return-object v0
 .end method

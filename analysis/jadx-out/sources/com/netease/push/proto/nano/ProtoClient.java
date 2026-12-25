@@ -13,16 +13,14 @@ import com.netease.ntunisdk.base.OnLoginDoneListener;
 import java.io.IOException;
 import java.nio.ByteBuffer;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface ProtoClient {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class PbDevInfo extends f {
         private static volatile PbDevInfo[] _emptyArray;
-
-        /* JADX INFO: renamed from: id, reason: collision with root package name */
-        public String f28015id;
+        public String id;
         public String mac;
         public String model;
         public String os;
@@ -35,7 +33,7 @@ public interface ProtoClient {
 
         public static PbDevInfo[] emptyArray() {
             if (_emptyArray == null) {
-                synchronized (d.f24966b) {
+                synchronized (d.f24199b) {
                     try {
                         if (_emptyArray == null) {
                             _emptyArray = new PbDevInfo[0];
@@ -58,7 +56,7 @@ public interface ProtoClient {
             this.os = "";
             this.osver = "";
             this.mac = "";
-            this.f28015id = "";
+            this.id = "";
             this.cachedSize = -1;
             return this;
         }
@@ -78,7 +76,7 @@ public interface ProtoClient {
             if (!this.mac.equals("")) {
                 iC += c.c(5, this.mac);
             }
-            return !this.f28015id.equals("") ? c.c(6, this.f28015id) + iC : iC;
+            return !this.id.equals("") ? c.c(6, this.id) + iC : iC;
         }
 
         @Override // com.google.protobuf.nano.f
@@ -98,10 +96,10 @@ public interface ProtoClient {
             if (!this.mac.equals("")) {
                 cVar.j(5, this.mac);
             }
-            if (this.f28015id.equals("")) {
+            if (this.id.equals("")) {
                 return;
             }
-            cVar.j(6, this.f28015id);
+            cVar.j(6, this.id);
         }
 
         public static PbDevInfo parseFrom(a aVar) throws IOException {
@@ -126,7 +124,7 @@ public interface ProtoClient {
                 } else if (iH == 42) {
                     this.mac = aVar.g();
                 } else if (iH == 50) {
-                    this.f28015id = aVar.g();
+                    this.id = aVar.g();
                 } else if (!aVar.i(iH)) {
                     break;
                 }
@@ -135,12 +133,10 @@ public interface ProtoClient {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class PbDevServiceInfo extends f {
         private static volatile PbDevServiceInfo[] _emptyArray;
-
-        /* JADX INFO: renamed from: id, reason: collision with root package name */
-        public String f28016id;
+        public String id;
         public String service;
         public long time;
 
@@ -150,7 +146,7 @@ public interface ProtoClient {
 
         public static PbDevServiceInfo[] emptyArray() {
             if (_emptyArray == null) {
-                synchronized (d.f24966b) {
+                synchronized (d.f24199b) {
                     try {
                         if (_emptyArray == null) {
                             _emptyArray = new PbDevServiceInfo[0];
@@ -168,7 +164,7 @@ public interface ProtoClient {
         }
 
         public PbDevServiceInfo clear() {
-            this.f28016id = "";
+            this.id = "";
             this.service = "";
             this.time = 0L;
             this.cachedSize = -1;
@@ -177,7 +173,7 @@ public interface ProtoClient {
 
         @Override // com.google.protobuf.nano.f
         public int computeSerializedSize() {
-            int iC = !this.f28016id.equals("") ? c.c(1, this.f28016id) : 0;
+            int iC = !this.id.equals("") ? c.c(1, this.id) : 0;
             if (!this.service.equals("")) {
                 iC += c.c(2, this.service);
             }
@@ -187,8 +183,8 @@ public interface ProtoClient {
 
         @Override // com.google.protobuf.nano.f
         public void writeTo(c cVar) throws IOException {
-            if (!this.f28016id.equals("")) {
-                cVar.j(1, this.f28016id);
+            if (!this.id.equals("")) {
+                cVar.j(1, this.id);
             }
             if (!this.service.equals("")) {
                 cVar.j(2, this.service);
@@ -212,7 +208,7 @@ public interface ProtoClient {
                     break;
                 }
                 if (iH == 10) {
-                    this.f28016id = aVar.g();
+                    this.id = aVar.g();
                 } else if (iH == 18) {
                     this.service = aVar.g();
                 } else if (iH == 24) {
@@ -225,12 +221,10 @@ public interface ProtoClient {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class PbLoginInfo extends f {
         private static volatile PbLoginInfo[] _emptyArray;
-
-        /* JADX INFO: renamed from: id, reason: collision with root package name */
-        public String f28017id;
+        public String id;
         public String key;
         public PbServiceInfo[] serviceinfos;
         public String ver;
@@ -241,7 +235,7 @@ public interface ProtoClient {
 
         public static PbLoginInfo[] emptyArray() {
             if (_emptyArray == null) {
-                synchronized (d.f24966b) {
+                synchronized (d.f24199b) {
                     try {
                         if (_emptyArray == null) {
                             _emptyArray = new PbLoginInfo[0];
@@ -259,7 +253,7 @@ public interface ProtoClient {
         }
 
         public PbLoginInfo clear() {
-            this.f28017id = "";
+            this.id = "";
             this.serviceinfos = PbServiceInfo.emptyArray();
             this.ver = "";
             this.key = "";
@@ -269,22 +263,22 @@ public interface ProtoClient {
 
         @Override // com.google.protobuf.nano.f
         public int computeSerializedSize() {
-            int i10 = 0;
-            int iC = !this.f28017id.equals("") ? c.c(1, this.f28017id) : 0;
+            int i7 = 0;
+            int iC = !this.id.equals("") ? c.c(1, this.id) : 0;
             PbServiceInfo[] pbServiceInfoArr = this.serviceinfos;
             if (pbServiceInfoArr != null && pbServiceInfoArr.length > 0) {
                 while (true) {
                     PbServiceInfo[] pbServiceInfoArr2 = this.serviceinfos;
-                    if (i10 >= pbServiceInfoArr2.length) {
+                    if (i7 >= pbServiceInfoArr2.length) {
                         break;
                     }
-                    PbServiceInfo pbServiceInfo = pbServiceInfoArr2[i10];
+                    PbServiceInfo pbServiceInfo = pbServiceInfoArr2[i7];
                     if (pbServiceInfo != null) {
                         int iB = c.b(16);
                         int serializedSize = pbServiceInfo.getSerializedSize();
                         iC = c.b(serializedSize) + serializedSize + iB + iC;
                     }
-                    i10++;
+                    i7++;
                 }
             }
             if (!this.ver.equals("")) {
@@ -295,24 +289,24 @@ public interface ProtoClient {
 
         @Override // com.google.protobuf.nano.f
         public void writeTo(c cVar) throws IOException {
-            if (!this.f28017id.equals("")) {
-                cVar.j(1, this.f28017id);
+            if (!this.id.equals("")) {
+                cVar.j(1, this.id);
             }
             PbServiceInfo[] pbServiceInfoArr = this.serviceinfos;
             if (pbServiceInfoArr != null && pbServiceInfoArr.length > 0) {
-                int i10 = 0;
+                int i7 = 0;
                 while (true) {
                     PbServiceInfo[] pbServiceInfoArr2 = this.serviceinfos;
-                    if (i10 >= pbServiceInfoArr2.length) {
+                    if (i7 >= pbServiceInfoArr2.length) {
                         break;
                     }
-                    PbServiceInfo pbServiceInfo = pbServiceInfoArr2[i10];
+                    PbServiceInfo pbServiceInfo = pbServiceInfoArr2[i7];
                     if (pbServiceInfo != null) {
                         cVar.h(18);
                         cVar.h(pbServiceInfo.getCachedSize());
                         pbServiceInfo.writeTo(cVar);
                     }
-                    i10++;
+                    i7++;
                 }
             }
             if (!this.ver.equals("")) {
@@ -336,17 +330,17 @@ public interface ProtoClient {
                     break;
                 }
                 if (iH == 10) {
-                    this.f28017id = aVar.g();
+                    this.id = aVar.g();
                 } else if (iH == 18) {
                     int iB = g.b(aVar);
                     PbServiceInfo[] pbServiceInfoArr = this.serviceinfos;
                     int length = pbServiceInfoArr == null ? 0 : pbServiceInfoArr.length;
-                    int i10 = iB + length;
-                    PbServiceInfo[] pbServiceInfoArr2 = new PbServiceInfo[i10];
+                    int i7 = iB + length;
+                    PbServiceInfo[] pbServiceInfoArr2 = new PbServiceInfo[i7];
                     if (length != 0) {
                         System.arraycopy(pbServiceInfoArr, 0, pbServiceInfoArr2, 0, length);
                     }
-                    while (length < i10 - 1) {
+                    while (length < i7 - 1) {
                         PbServiceInfo pbServiceInfo = new PbServiceInfo();
                         pbServiceInfoArr2[length] = pbServiceInfo;
                         aVar.c(pbServiceInfo);
@@ -369,7 +363,7 @@ public interface ProtoClient {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class PbMessage extends f {
         private static volatile PbMessage[] _emptyArray;
         public String channelId;
@@ -396,7 +390,7 @@ public interface ProtoClient {
 
         public static PbMessage[] emptyArray() {
             if (_emptyArray == null) {
-                synchronized (d.f24966b) {
+                synchronized (d.f24199b) {
                     try {
                         if (_emptyArray == null) {
                             _emptyArray = new PbMessage[0];
@@ -448,9 +442,9 @@ public interface ProtoClient {
             if (!this.packagename.equals("")) {
                 iC += c.c(4, this.packagename);
             }
-            int i10 = this.mode;
-            if (i10 != 0) {
-                iC += c.b(40) + (i10 >= 0 ? c.b(i10) : 10);
+            int i7 = this.mode;
+            if (i7 != 0) {
+                iC += c.b(40) + (i7 >= 0 ? c.b(i7) : 10);
             }
             if (!this.ext.equals("")) {
                 iC += c.c(6, this.ext);
@@ -465,9 +459,9 @@ public interface ProtoClient {
             if (!this.msggroup.equals("")) {
                 iC += c.c(9, this.msggroup);
             }
-            int i11 = this.notifyid;
-            if (i11 != 0) {
-                iC += c.b(80) + (i11 >= 0 ? c.b(i11) : 10);
+            int i10 = this.notifyid;
+            if (i10 != 0) {
+                iC += c.b(80) + (i10 >= 0 ? c.b(i10) : 10);
             }
             if (!this.reqid.equals("")) {
                 iC += c.c(11, this.reqid);
@@ -506,13 +500,13 @@ public interface ProtoClient {
             if (!this.packagename.equals("")) {
                 cVar.j(4, this.packagename);
             }
-            int i10 = this.mode;
-            if (i10 != 0) {
+            int i7 = this.mode;
+            if (i7 != 0) {
                 cVar.h(40);
-                if (i10 >= 0) {
-                    cVar.h(i10);
+                if (i7 >= 0) {
+                    cVar.h(i7);
                 } else {
-                    cVar.i(i10);
+                    cVar.i(i7);
                 }
             }
             if (!this.ext.equals("")) {
@@ -529,13 +523,13 @@ public interface ProtoClient {
             if (!this.msggroup.equals("")) {
                 cVar.j(9, this.msggroup);
             }
-            int i11 = this.notifyid;
-            if (i11 != 0) {
+            int i10 = this.notifyid;
+            if (i10 != 0) {
                 cVar.h(80);
-                if (i11 >= 0) {
-                    cVar.h(i11);
+                if (i10 >= 0) {
+                    cVar.h(i10);
                 } else {
-                    cVar.i(i11);
+                    cVar.i(i10);
                 }
             }
             if (!this.reqid.equals("")) {
@@ -634,12 +628,10 @@ public interface ProtoClient {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class PbMessageInfo extends f {
         private static volatile PbMessageInfo[] _emptyArray;
-
-        /* JADX INFO: renamed from: id, reason: collision with root package name */
-        public String f28018id;
+        public String id;
         public byte[][] messages;
 
         public PbMessageInfo() {
@@ -648,7 +640,7 @@ public interface ProtoClient {
 
         public static PbMessageInfo[] emptyArray() {
             if (_emptyArray == null) {
-                synchronized (d.f24966b) {
+                synchronized (d.f24199b) {
                     try {
                         if (_emptyArray == null) {
                             _emptyArray = new PbMessageInfo[0];
@@ -666,63 +658,63 @@ public interface ProtoClient {
         }
 
         public PbMessageInfo clear() {
-            this.f28018id = "";
-            this.messages = g.f24967a;
+            this.id = "";
+            this.messages = g.f24200a;
             this.cachedSize = -1;
             return this;
         }
 
         @Override // com.google.protobuf.nano.f
         public int computeSerializedSize() {
-            int i10 = 0;
-            int iC = !this.f28018id.equals("") ? c.c(1, this.f28018id) : 0;
+            int i7 = 0;
+            int iC = !this.id.equals("") ? c.c(1, this.id) : 0;
             byte[][] bArr = this.messages;
             if (bArr == null || bArr.length <= 0) {
                 return iC;
             }
             int iB = 0;
-            int i11 = 0;
+            int i10 = 0;
             while (true) {
                 byte[][] bArr2 = this.messages;
-                if (i10 >= bArr2.length) {
-                    return iC + iB + i11;
+                if (i7 >= bArr2.length) {
+                    return iC + iB + i10;
                 }
-                byte[] bArr3 = bArr2[i10];
+                byte[] bArr3 = bArr2[i7];
                 if (bArr3 != null) {
-                    i11++;
+                    i10++;
                     iB = c.b(bArr3.length) + bArr3.length + iB;
                 }
-                i10++;
+                i7++;
             }
         }
 
         @Override // com.google.protobuf.nano.f
         public void writeTo(c cVar) throws IOException {
-            if (!this.f28018id.equals("")) {
-                cVar.j(1, this.f28018id);
+            if (!this.id.equals("")) {
+                cVar.j(1, this.id);
             }
             byte[][] bArr = this.messages;
             if (bArr == null || bArr.length <= 0) {
                 return;
             }
-            int i10 = 0;
+            int i7 = 0;
             while (true) {
                 byte[][] bArr2 = this.messages;
-                if (i10 >= bArr2.length) {
+                if (i7 >= bArr2.length) {
                     return;
                 }
-                byte[] bArr3 = bArr2[i10];
+                byte[] bArr3 = bArr2[i7];
                 if (bArr3 != null) {
                     cVar.h(18);
                     cVar.h(bArr3.length);
                     int length = bArr3.length;
-                    ByteBuffer byteBuffer = cVar.f24964a;
+                    ByteBuffer byteBuffer = cVar.f24197a;
                     if (byteBuffer.remaining() < length) {
                         throw new b(byteBuffer.position(), byteBuffer.limit());
                     }
                     byteBuffer.put(bArr3, 0, length);
                 }
-                i10++;
+                i7++;
             }
         }
 
@@ -738,17 +730,17 @@ public interface ProtoClient {
                     break;
                 }
                 if (iH == 10) {
-                    this.f28018id = aVar.g();
+                    this.id = aVar.g();
                 } else if (iH == 18) {
                     int iB = g.b(aVar);
                     byte[][] bArr = this.messages;
                     int length = bArr == null ? 0 : bArr.length;
-                    int i10 = iB + length;
-                    byte[][] bArr2 = new byte[i10][];
+                    int i7 = iB + length;
+                    byte[][] bArr2 = new byte[i7][];
                     if (length != 0) {
                         System.arraycopy(bArr, 0, bArr2, 0, length);
                     }
-                    while (length < i10 - 1) {
+                    while (length < i7 - 1) {
                         bArr2[length] = aVar.a();
                         aVar.h();
                         length++;
@@ -763,12 +755,10 @@ public interface ProtoClient {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class PbNewIdInfo extends f {
         private static volatile PbNewIdInfo[] _emptyArray;
-
-        /* JADX INFO: renamed from: id, reason: collision with root package name */
-        public String f28019id;
+        public String id;
 
         public PbNewIdInfo() {
             clear();
@@ -776,7 +766,7 @@ public interface ProtoClient {
 
         public static PbNewIdInfo[] emptyArray() {
             if (_emptyArray == null) {
-                synchronized (d.f24966b) {
+                synchronized (d.f24199b) {
                     try {
                         if (_emptyArray == null) {
                             _emptyArray = new PbNewIdInfo[0];
@@ -794,25 +784,25 @@ public interface ProtoClient {
         }
 
         public PbNewIdInfo clear() {
-            this.f28019id = "";
+            this.id = "";
             this.cachedSize = -1;
             return this;
         }
 
         @Override // com.google.protobuf.nano.f
         public int computeSerializedSize() {
-            if (this.f28019id.equals("")) {
+            if (this.id.equals("")) {
                 return 0;
             }
-            return c.c(1, this.f28019id);
+            return c.c(1, this.id);
         }
 
         @Override // com.google.protobuf.nano.f
         public void writeTo(c cVar) throws IOException {
-            if (this.f28019id.equals("")) {
+            if (this.id.equals("")) {
                 return;
             }
-            cVar.j(1, this.f28019id);
+            cVar.j(1, this.id);
         }
 
         public static PbNewIdInfo parseFrom(a aVar) throws IOException {
@@ -827,7 +817,7 @@ public interface ProtoClient {
                     break;
                 }
                 if (iH == 10) {
-                    this.f28019id = aVar.g();
+                    this.id = aVar.g();
                 } else if (!aVar.i(iH)) {
                     break;
                 }
@@ -836,7 +826,7 @@ public interface ProtoClient {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class PbServiceInfo extends f {
         private static volatile PbServiceInfo[] _emptyArray;
         public String service;
@@ -848,7 +838,7 @@ public interface ProtoClient {
 
         public static PbServiceInfo[] emptyArray() {
             if (_emptyArray == null) {
-                synchronized (d.f24966b) {
+                synchronized (d.f24199b) {
                     try {
                         if (_emptyArray == null) {
                             _emptyArray = new PbServiceInfo[0];

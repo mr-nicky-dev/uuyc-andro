@@ -1,24 +1,28 @@
 .class public final Lkf/o;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:Lkf/j;
+.field public synthetic a:Ljava/lang/Object;
+
+.field public final synthetic b:LC0/U;
+
+.field public c:I
 
 
 # direct methods
-.method public constructor <init>(Lkf/j;)V
+.method public constructor <init>(LC0/U;LEe/e;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lkf/o;->b:LC0/U;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lkf/o;->a:Lkf/j;
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
+    .line 4
     .line 5
     .line 6
     return-void
@@ -26,48 +30,43 @@
 
 
 # virtual methods
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iput-object p1, p0, Lkf/o;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
-    const-string v1, "Removed["
+    iget p1, p0, Lkf/o;->c:I
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    const/high16 v0, -0x80000000
 
     .line 6
     .line 7
+    or-int/2addr p1, v0
+
     .line 8
-    iget-object v1, p0, Lkf/o;->a:Lkf/j;
+    iput p1, p0, Lkf/o;->c:I
 
     .line 9
     .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iget-object p1, p0, Lkf/o;->b:LC0/U;
 
     .line 11
     .line 12
+    const/4 v0, 0x0
+
     .line 13
-    const/16 v1, 0x5d
+    invoke-virtual {p1, v0, p0}, LC0/U;->b(Ljava/lang/Object;LEe/e;)Ljava/lang/Object;
 
     .line 14
     .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
     .line 16
+    move-result-object p1
+
     .line 17
-    .line 18
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v0
-
-    .line 22
-    return-object v0
+    return-object p1
 .end method

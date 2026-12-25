@@ -1,13 +1,13 @@
 package com.remote.provider.event;
 
 import L3.o;
-import Oe.k;
-import Y4.b;
+import Qe.k;
 import android.content.Context;
 import androidx.work.Worker;
 import androidx.work.WorkerParameters;
+import p086fb.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ClientHearBeatWorker extends Worker {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
@@ -19,7 +19,7 @@ public final class ClientHearBeatWorker extends Worker {
 
     @Override // androidx.work.Worker
     public final o a() {
-        b.E();
+        a.u();
         return new o();
     }
 }

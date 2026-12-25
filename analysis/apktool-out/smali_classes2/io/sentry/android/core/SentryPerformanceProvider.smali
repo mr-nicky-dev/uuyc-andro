@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/SentryPerformanceProvider;
 .super Lio/sentry/android/core/J;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -118,7 +118,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {v5, p1, p2, p3}, Lio/sentry/android/core/r;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v5, p1, p2, p3}, Lio/sentry/android/core/r;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 15
     .line 16
@@ -160,7 +160,7 @@
 
     .line 34
     .line 35
-    new-instance v8, Lio/sentry/internal/debugmeta/c;
+    new-instance v8, Lc5/a;
 
     .line 36
     .line 37
@@ -168,7 +168,7 @@
 
     .line 38
     .line 39
-    invoke-direct {v8, p1}, Lio/sentry/internal/debugmeta/c;-><init>(I)V
+    invoke-direct {v8, p1}, Lc5/a;-><init>(I)V
 
     .line 40
     .line 41
@@ -205,7 +205,7 @@
 
     .line 57
     .line 58
-    invoke-virtual {v5, p1, p3, v0}, Lio/sentry/android/core/r;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v5, p1, p3, v0}, Lio/sentry/android/core/r;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 59
     .line 60
@@ -265,7 +265,7 @@
     .line 86
     .line 87
     .line 88
-    invoke-virtual {v2, p2, p3}, Lio/sentry/android/core/h;->k(Lio/sentry/f1;Lio/sentry/I2;)V
+    invoke-virtual {v2, p2, p3}, Lio/sentry/android/core/h;->l(Lio/sentry/f1;Lio/sentry/I2;)V
 
     .line 89
     .line 90
@@ -462,7 +462,7 @@
 
     .line 63
     .line 64
-    new-instance v5, Lio/sentry/internal/debugmeta/c;
+    new-instance v5, Lc5/a;
 
     .line 65
     .line 66
@@ -470,7 +470,7 @@
 
     .line 67
     .line 68
-    invoke-direct {v5, v6}, Lio/sentry/internal/debugmeta/c;-><init>(I)V
+    invoke-direct {v5, v6}, Lc5/a;-><init>(I)V
 
     .line 69
     .line 70
@@ -519,7 +519,7 @@
 
     .line 92
     .line 93
-    invoke-virtual {v14, v1, v2, v3}, Lio/sentry/android/core/r;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v14, v1, v2, v3}, Lio/sentry/android/core/r;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 94
     .line 95
@@ -546,7 +546,7 @@
 
     .line 105
     .line 106
-    invoke-virtual {v14, v1, v2, v3}, Lio/sentry/android/core/r;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v14, v1, v2, v3}, Lio/sentry/android/core/r;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 107
     .line 108
@@ -694,7 +694,7 @@
 
     .line 63
     .line 64
-    invoke-virtual {v3, v0, v1, v2}, Lio/sentry/android/core/r;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v3, v0, v1, v2}, Lio/sentry/android/core/r;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 65
     .line 66
@@ -848,7 +848,7 @@
 
     .line 140
     .line 141
-    invoke-virtual {v3, v0, v1, v2}, Lio/sentry/android/core/r;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v3, v0, v1, v2}, Lio/sentry/android/core/r;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -937,7 +937,7 @@
 
     .line 175
     .line 176
-    invoke-virtual {v3, v0, v1, v2}, Lio/sentry/android/core/r;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v3, v0, v1, v2}, Lio/sentry/android/core/r;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 177
     .line 178
@@ -1002,7 +1002,7 @@
 
     .line 200
     .line 201
-    invoke-virtual {v3, v1, v2, v0}, Lio/sentry/android/core/r;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v3, v1, v2, v0}, Lio/sentry/android/core/r;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 202
     .line 203
@@ -1019,7 +1019,7 @@
 
     .line 208
     .line 209
-    invoke-virtual {v3, v1, v2, v0}, Lio/sentry/android/core/r;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v3, v1, v2, v0}, Lio/sentry/android/core/r;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 210
     .line 211

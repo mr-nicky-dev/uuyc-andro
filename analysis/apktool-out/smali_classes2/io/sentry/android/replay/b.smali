@@ -1,9 +1,9 @@
 .class public final Lio/sentry/android/replay/b;
-.super LOe/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # static fields
@@ -67,7 +67,7 @@
 
     .line 2
     .line 3
-    invoke-direct {p0, p1}, LOe/l;-><init>(I)V
+    invoke-direct {p0, p1}, LQe/l;-><init>(I)V
 
     .line 4
     .line 5
@@ -77,7 +77,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 2
 
     .line 1
@@ -98,7 +98,7 @@
 
     .line 9
     .line 10
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 11
     .line 12
@@ -167,7 +167,7 @@
 
     .line 46
     :pswitch_0
-    check-cast p1, LXe/j;
+    check-cast p1, LZe/i;
 
     .line 47
     .line 48
@@ -175,12 +175,12 @@
 
     .line 49
     .line 50
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 51
     .line 52
     .line 53
-    iget-object p1, p1, LXe/j;->a:Ljava/util/regex/Matcher;
+    iget-object p1, p1, LZe/i;->a:Ljava/util/regex/Matcher;
 
     .line 54
     .line 55
@@ -196,12 +196,12 @@
 
     .line 60
     .line 61
-    invoke-static {p1, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 62
     .line 63
     .line 64
-    invoke-static {p1}, LXe/o;->w0(Ljava/lang/CharSequence;)C
+    invoke-static {p1}, LZe/n;->N0(Ljava/lang/CharSequence;)C
 
     .line 65
     .line 66
@@ -233,7 +233,7 @@
 
     .line 79
     .line 80
-    invoke-static {p1, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 81
     .line 82

@@ -1,19 +1,19 @@
-.class public final synthetic La0/j0;
+.class public final La0/j0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LF0/G;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:La0/i0;
+.field public final synthetic b:La0/h0;
 
 
 # direct methods
-.method public synthetic constructor <init>(La0/i0;I)V
+.method public synthetic constructor <init>(La0/h0;I)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, La0/j0;->b:La0/i0;
+    iput-object p1, p0, La0/j0;->b:La0/h0;
 
     .line 4
     .line 5
@@ -35,65 +35,47 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public final a()V
+    .locals 1
 
     .line 1
     iget v0, p0, La0/j0;->a:I
 
     .line 2
     .line 3
-    check-cast p1, LF0/H;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
-
     .line 6
+    iget-object v0, p0, La0/j0;->b:La0/h0;
+
     .line 7
     .line 8
-    new-instance p1, La0/k0;
+    invoke-virtual {v0}, La0/h0;->i()V
 
     .line 9
     .line 10
-    const/4 v0, 0x0
-
     .line 11
-    iget-object v1, p0, La0/j0;->b:La0/i0;
+    return-void
 
     .line 12
-    .line 13
-    invoke-direct {p1, v1, v0}, La0/k0;-><init>(La0/i0;I)V
+    :pswitch_0
+    iget-object v0, p0, La0/j0;->b:La0/h0;
 
+    .line 13
     .line 14
+    invoke-virtual {v0}, La0/h0;->i()V
+
     .line 15
     .line 16
-    return-object p1
-
     .line 17
-    :pswitch_0
-    new-instance p1, La0/k0;
+    return-void
 
     .line 18
-    .line 19
-    const/4 v0, 0x1
-
-    .line 20
-    iget-object v1, p0, La0/j0;->b:La0/i0;
-
-    .line 21
-    .line 22
-    invoke-direct {p1, v1, v0}, La0/k0;-><init>(La0/i0;I)V
-
-    .line 23
-    .line 24
-    .line 25
-    return-object p1
-
-    .line 26
     nop
 
-    .line 27
+    .line 19
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

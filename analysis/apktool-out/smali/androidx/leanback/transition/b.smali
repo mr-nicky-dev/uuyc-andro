@@ -1,10 +1,10 @@
 .class public final Landroidx/leanback/transition/b;
-.super LO4/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Landroid/support/v4/media/session/f;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic j:I
+.field public final synthetic b:I
 
 
 # direct methods
@@ -12,7 +12,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, Landroidx/leanback/transition/b;->j:I
+    iput p1, p0, Landroidx/leanback/transition/b;->b:I
 
     .line 2
     .line 3
@@ -26,11 +26,11 @@
 
 
 # virtual methods
-.method public b0(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
+.method public A(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
     .locals 3
 
     .line 1
-    iget v0, p0, Landroidx/leanback/transition/b;->j:I
+    iget v0, p0, Landroidx/leanback/transition/b;->b:I
 
     .line 2
     .line 3
@@ -39,7 +39,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-super {p0, p1, p2, p3, p4}, LO4/c;->b0(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/support/v4/media/session/f;->A(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
 
     .line 7
     .line 8
@@ -305,11 +305,11 @@
     .end packed-switch
 .end method
 
-.method public c0(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
+.method public B(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
     .locals 1
 
     .line 1
-    iget v0, p0, Landroidx/leanback/transition/b;->j:I
+    iget v0, p0, Landroidx/leanback/transition/b;->b:I
 
     .line 2
     .line 3
@@ -318,7 +318,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-super {p0, p1, p2, p3, p4}, LO4/c;->c0(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
+    invoke-super {p0, p1, p2, p3, p4}, Landroid/support/v4/media/session/f;->B(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
 
     .line 7
     .line 8

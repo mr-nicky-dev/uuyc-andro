@@ -23,13 +23,13 @@ import org.json.JSONObject;
 public class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f26494a = "b";
+    private static final String f25723a = "b";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final Object f26495b = new Object();
+    private static final Object f25724b = new Object();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static b f26496c;
+    private static b f25725c;
 
     private b(Context context) {
         try {
@@ -41,18 +41,18 @@ public class b {
     }
 
     public static b a(Context context) {
-        if (f26496c == null) {
-            synchronized (f26495b) {
+        if (f25725c == null) {
+            synchronized (f25724b) {
                 try {
-                    if (f26496c == null) {
-                        f26496c = new b(context);
+                    if (f25725c == null) {
+                        f25725c = new b(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f26496c;
+        return f25725c;
     }
 
     /* JADX WARN: Code duplicated, block: B:27:0x00c5 A[Catch: all -> 0x00e9, Exception -> 0x00ec, TRY_LEAVE, TryCatch #1 {Exception -> 0x00ec, blocks: (B:25:0x00bf, B:27:0x00c5, B:28:0x00de, B:35:0x00ef, B:38:0x00f6, B:40:0x0102), top: B:57:0x00bf }] */
@@ -104,7 +104,7 @@ public class b {
                         try {
                             a(httpURLConnection, str4.getBytes());
                             responseCode = httpURLConnection.getResponseCode();
-                            str3 = f26494a;
+                            str3 = f25723a;
                             DebugLogger.d(str3, "code = " + responseCode);
                             a(httpURLConnection);
                             b(httpURLConnection);
@@ -123,7 +123,7 @@ public class b {
                                     }
                                 } catch (Exception e8) {
                                     e = e8;
-                                    DebugLogger.e(f26494a, "realStringPartRequest error " + e.getMessage());
+                                    DebugLogger.e(f25723a, "realStringPartRequest error " + e.getMessage());
                                     if (inputStream != null) {
                                         try {
                                             inputStream.close();
@@ -146,7 +146,7 @@ public class b {
                         } catch (Exception e10) {
                             e = e10;
                             inputStream = null;
-                            DebugLogger.e(f26494a, "realStringPartRequest error " + e.getMessage());
+                            DebugLogger.e(f25723a, "realStringPartRequest error " + e.getMessage());
                             if (inputStream != null) {
                                 inputStream.close();
                             }
@@ -165,7 +165,7 @@ public class b {
                         }
                     } else {
                         responseCode = httpURLConnection.getResponseCode();
-                        str3 = f26494a;
+                        str3 = f25723a;
                         DebugLogger.d(str3, "code = " + responseCode);
                         a(httpURLConnection);
                         b(httpURLConnection);
@@ -205,7 +205,7 @@ public class b {
     private void b(URLConnection uRLConnection) {
         try {
             String headerField = uRLConnection.getHeaderField("Key-Timeout");
-            DebugLogger.d(f26494a, "get keyTimeout = " + headerField);
+            DebugLogger.d(f25723a, "get keyTimeout = " + headerField);
         } catch (NullPointerException unused) {
         }
     }
@@ -226,14 +226,14 @@ public class b {
         byte[] bArrC = a.a().c();
         if (bArrC != null && bArrC.length > 0) {
             String str = new String(bArrC);
-            DebugLogger.d(f26494a, "attach x_s_key: ".concat(str));
+            DebugLogger.d(f25723a, "attach x_s_key: ".concat(str));
             map.put("X-S-Key", str);
             return map;
         }
         byte[] bArrB = a.a().b();
         if (bArrB != null && bArrB.length > 0) {
             String str2 = new String(a.a().b());
-            DebugLogger.d(f26494a, "attach x_a_key: ".concat(str2));
+            DebugLogger.d(f25723a, "attach x_a_key: ".concat(str2));
             map.put("X-A-Key", str2);
         }
         return map;
@@ -269,7 +269,7 @@ public class b {
     private void a(URLConnection uRLConnection) {
         try {
             String headerField = uRLConnection.getHeaderField("X-S-Key");
-            DebugLogger.d(f26494a, "get x_s_key = " + headerField);
+            DebugLogger.d(f25723a, "get x_s_key = " + headerField);
             if (TextUtils.isEmpty(headerField)) {
                 return;
             }
@@ -282,11 +282,11 @@ public class b {
         ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
         while (true) {
             try {
-                int i10 = inputStream.read();
-                if (i10 == -1) {
+                int i7 = inputStream.read();
+                if (i7 == -1) {
                     break;
                 }
-                byteArrayOutputStream.write(i10);
+                byteArrayOutputStream.write(i7);
             } catch (Throwable th) {
                 try {
                     byteArrayOutputStream.close();

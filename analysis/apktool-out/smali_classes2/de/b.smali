@@ -1,127 +1,168 @@
-.class public final enum Lde/b;
-.super Ljava/lang/Enum;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final Lde/b;
+.super Landroid/animation/AnimatorListenerAdapter;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# static fields
-.field public static final synthetic a:[Lde/b;
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:LQe/r;
+
+.field public final synthetic c:Landroid/view/ViewGroup;
+
+.field public final synthetic d:Lt3/C;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 5
+.method public synthetic constructor <init>(LQe/r;Landroid/view/ViewGroup;Lt3/C;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lde/b;
+    iput p4, p0, Lde/b;->a:I
 
     .line 2
     .line 3
-    const-string v1, "CENTER_CROP"
+    iput-object p1, p0, Lde/b;->b:LQe/r;
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    iput-object p2, p0, Lde/b;->c:Landroid/view/ViewGroup;
 
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 7
+    iput-object p3, p0, Lde/b;->d:Lt3/C;
+
     .line 8
     .line 9
-    new-instance v1, Lde/b;
+    invoke-direct {p0}, Landroid/animation/AnimatorListenerAdapter;-><init>()V
 
     .line 10
     .line 11
-    const-string v2, "TOP_CROP"
-
     .line 12
-    .line 13
-    const/4 v3, 0x1
-
-    .line 14
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 15
-    .line 16
-    .line 17
-    new-instance v2, Lde/b;
-
-    .line 18
-    .line 19
-    const-string v3, "BOTTOM_CROP"
-
-    .line 20
-    .line 21
-    const/4 v4, 0x2
-
-    .line 22
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 23
-    .line 24
-    .line 25
-    filled-new-array {v0, v1, v2}, [Lde/b;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    sput-object v0, Lde/b;->a:[Lde/b;
-
-    .line 30
-    .line 31
-    invoke-static {v0}, LD5/a;->A([Ljava/lang/Enum;)LFe/b;
-
-    .line 32
-    .line 33
-    .line 34
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)Lde/b;
+
+# virtual methods
+.method public final onAnimationEnd(Landroid/animation/Animator;)V
     .locals 1
 
     .line 1
-    const-class v0, Lde/b;
+    iget v0, p0, Lde/b;->a:I
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    move-result-object p0
+    const-string v0, "animation"
 
     .line 7
-    check-cast p0, Lde/b;
-
     .line 8
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 9
-    return-object p0
-.end method
+    .line 10
+    .line 11
+    iget-object p1, p0, Lde/b;->b:LQe/r;
 
-.method public static values()[Lde/b;
-    .locals 1
+    .line 12
+    .line 13
+    iget-boolean p1, p1, LQe/r;->a:Z
 
-    .line 1
-    sget-object v0, Lde/b;->a:[Lde/b;
+    .line 14
+    .line 15
+    if-eqz p1, :cond_0
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+    .line 16
+    .line 17
+    iget-object p1, p0, Lde/b;->c:Landroid/view/ViewGroup;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
+    .line 18
+    .line 19
+    if-eqz p1, :cond_0
 
-    .line 7
-    check-cast v0, [Lde/b;
+    .line 20
+    .line 21
+    iget-object v0, p0, Lde/b;->d:Lt3/C;
 
-    .line 8
-    .line 9
-    return-object v0
+    .line 22
+    .line 23
+    check-cast v0, Lde/e;
+
+    .line 24
+    .line 25
+    iget-object v0, v0, Lde/e;->z:Landroid/view/View;
+
+    .line 26
+    .line 27
+    invoke-virtual {p1, v0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    .line 28
+    .line 29
+    .line 30
+    :cond_0
+    return-void
+
+    .line 31
+    :pswitch_0
+    const-string v0, "animation"
+
+    .line 32
+    .line 33
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 34
+    .line 35
+    .line 36
+    iget-object p1, p0, Lde/b;->b:LQe/r;
+
+    .line 37
+    .line 38
+    iget-boolean p1, p1, LQe/r;->a:Z
+
+    .line 39
+    .line 40
+    if-eqz p1, :cond_1
+
+    .line 41
+    .line 42
+    iget-object p1, p0, Lde/b;->c:Landroid/view/ViewGroup;
+
+    .line 43
+    .line 44
+    if-eqz p1, :cond_1
+
+    .line 45
+    .line 46
+    iget-object v0, p0, Lde/b;->d:Lt3/C;
+
+    .line 47
+    .line 48
+    check-cast v0, Lde/c;
+
+    .line 49
+    .line 50
+    iget-object v0, v0, Lde/c;->z:Landroid/view/View;
+
+    .line 51
+    .line 52
+    invoke-virtual {p1, v0}, Landroid/view/ViewGroup;->removeView(Landroid/view/View;)V
+
+    .line 53
+    .line 54
+    .line 55
+    :cond_1
+    return-void
+
+    .line 56
+    nop
+
+    .line 57
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

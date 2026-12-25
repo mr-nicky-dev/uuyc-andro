@@ -1,6 +1,6 @@
 .class public final Lv2/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lv2/d;
@@ -63,7 +63,7 @@
 
     const/4 v3, 0x0
 
-    invoke-static {v0, v3, v1, v2}, Lde/e;->h(IIILjava/lang/String;)V
+    invoke-static {v0, v3, v1, v2}, LD5/h;->q(IIILjava/lang/String;)V
 
     iput v0, p0, Lv2/e;->c:I
 
@@ -201,7 +201,7 @@
     return v0
 .end method
 
-.method public g(Landroid/net/Uri;)V
+.method public i(Landroid/net/Uri;)V
     .locals 0
 
     .line 1
@@ -212,7 +212,7 @@
     return-void
 .end method
 
-.method public k(I)V
+.method public n(I)V
     .locals 0
 
     .line 1

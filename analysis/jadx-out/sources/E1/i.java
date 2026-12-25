@@ -4,53 +4,53 @@ import android.graphics.Canvas;
 import android.graphics.Paint;
 import android.text.style.ReplacementSpan;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class i extends ReplacementSpan {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final float f4984a;
+    public final float f4927a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f4985b;
+    public final int f4928b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final float f4986c;
+    public final float f4929c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final int f4987d;
+    public final int f4930d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final float f4988e;
+    public final float f4931e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final int f4989f;
+    public final int f4932f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public Paint.FontMetricsInt f4990g;
+    public Paint.FontMetricsInt f4933g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public int f4991h;
+    public int f4934h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public int f4992i;
+    public int f4935i;
     public boolean j;
 
-    public i(float f10, int i10, float f11, int i11, float f12, int i12) {
-        this.f4984a = f10;
-        this.f4985b = i10;
-        this.f4986c = f11;
-        this.f4987d = i11;
-        this.f4988e = f12;
-        this.f4989f = i12;
+    public i(float f10, int i7, float f11, int i10, float f12, int i11) {
+        this.f4927a = f10;
+        this.f4928b = i7;
+        this.f4929c = f11;
+        this.f4930d = i10;
+        this.f4931e = f12;
+        this.f4932f = i11;
     }
 
     public final Paint.FontMetricsInt a() {
-        Paint.FontMetricsInt fontMetricsInt = this.f4990g;
+        Paint.FontMetricsInt fontMetricsInt = this.f4933g;
         if (fontMetricsInt != null) {
             return fontMetricsInt;
         }
-        Oe.k.k("fontMetrics");
+        Qe.k.k("fontMetrics");
         throw null;
     }
 
@@ -58,49 +58,49 @@ public final class i extends ReplacementSpan {
         if (!this.j) {
             H1.a.c("PlaceholderSpan is not laid out yet.");
         }
-        return this.f4992i;
+        return this.f4935i;
     }
 
     @Override // android.text.style.ReplacementSpan
-    public final int getSize(Paint paint, CharSequence charSequence, int i10, int i11, Paint.FontMetricsInt fontMetricsInt) {
+    public final int getSize(Paint paint, CharSequence charSequence, int i7, int i10, Paint.FontMetricsInt fontMetricsInt) {
         float f10;
         double dCeil;
         this.j = true;
         float textSize = paint.getTextSize();
-        this.f4990g = paint.getFontMetricsInt();
+        this.f4933g = paint.getFontMetricsInt();
         if (a().descent <= a().ascent) {
             H1.a.a("Invalid fontMetrics: line height can not be negative.");
         }
-        float f11 = this.f4988e;
-        float f12 = this.f4984a;
-        int i12 = this.f4985b;
-        if (i12 == 0) {
+        float f11 = this.f4931e;
+        float f12 = this.f4927a;
+        int i11 = this.f4928b;
+        if (i11 == 0) {
             f10 = f12 * f11;
         } else {
-            if (i12 != 1) {
+            if (i11 != 1) {
                 H1.a.b("Unsupported unit.");
-                throw new K4.a();
+                throw new Ae.g();
             }
             f10 = f12 * textSize;
         }
-        this.f4991h = (int) Math.ceil(f10);
-        float f13 = this.f4986c;
-        int i13 = this.f4987d;
-        if (i13 == 0) {
+        this.f4934h = (int) Math.ceil(f10);
+        float f13 = this.f4929c;
+        int i12 = this.f4930d;
+        if (i12 == 0) {
             dCeil = Math.ceil(f13 * f11);
         } else {
-            if (i13 != 1) {
+            if (i12 != 1) {
                 H1.a.b("Unsupported unit.");
-                throw new K4.a();
+                throw new Ae.g();
             }
             dCeil = Math.ceil(f13 * textSize);
         }
-        this.f4992i = (int) dCeil;
+        this.f4935i = (int) dCeil;
         if (fontMetricsInt != null) {
             fontMetricsInt.ascent = a().ascent;
             fontMetricsInt.descent = a().descent;
             fontMetricsInt.leading = a().leading;
-            switch (this.f4989f) {
+            switch (this.f4932f) {
                 case 0:
                     if (fontMetricsInt.ascent > (-b())) {
                         fontMetricsInt.ascent = -b();
@@ -136,10 +136,10 @@ public final class i extends ReplacementSpan {
         if (!this.j) {
             H1.a.c("PlaceholderSpan is not laid out yet.");
         }
-        return this.f4991h;
+        return this.f4934h;
     }
 
     @Override // android.text.style.ReplacementSpan
-    public final void draw(Canvas canvas, CharSequence charSequence, int i10, int i11, float f10, int i12, int i13, int i14, Paint paint) {
+    public final void draw(Canvas canvas, CharSequence charSequence, int i7, int i10, float f10, int i11, int i12, int i13, Paint paint) {
     }
 }

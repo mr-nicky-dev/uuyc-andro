@@ -1,211 +1,220 @@
 .class public final synthetic LG9/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Landroid/widget/TextView$OnEditorActionListener;
+.implements LPe/f;
 
 
 # instance fields
-.field public final synthetic a:LNe/d;
+.field public final synthetic a:I
 
-.field public final synthetic b:LCc/e;
+.field public final synthetic b:LS0/p;
 
-.field public final synthetic c:LG9/d;
+.field public final synthetic c:Ljava/lang/String;
+
+.field public final synthetic d:I
+
+.field public final synthetic e:Z
+
+.field public final synthetic f:LPe/a;
+
+.field public final synthetic g:I
 
 
 # direct methods
-.method public synthetic constructor <init>(LNe/d;LCc/e;LG9/d;)V
-    .locals 0
+.method public synthetic constructor <init>(IILPe/a;LS0/p;Ljava/lang/String;Z)V
+    .locals 1
 
     .line 1
+    const/4 v0, 0x0
+
+    iput v0, p0, LG9/a;->a:I
+
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    iput-object p5, p0, LG9/a;->c:Ljava/lang/String;
+
+    iput-object p4, p0, LG9/a;->b:LS0/p;
+
+    iput-boolean p6, p0, LG9/a;->e:Z
+
+    iput-object p3, p0, LG9/a;->f:LPe/a;
+
+    iput p1, p0, LG9/a;->d:I
+
+    iput p2, p0, LG9/a;->g:I
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(LS0/p;Ljava/lang/String;IZLPe/a;II)V
+    .locals 0
+
     .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, LG9/a;->a:LNe/d;
+    const/4 p6, 0x1
 
-    .line 5
-    .line 6
-    iput-object p2, p0, LG9/a;->b:LCc/e;
+    iput p6, p0, LG9/a;->a:I
 
-    .line 7
-    .line 8
-    iput-object p3, p0, LG9/a;->c:LG9/d;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 9
-    .line 10
+    iput-object p1, p0, LG9/a;->b:LS0/p;
+
+    iput-object p2, p0, LG9/a;->c:Ljava/lang/String;
+
+    iput p3, p0, LG9/a;->d:I
+
+    iput-boolean p4, p0, LG9/a;->e:Z
+
+    iput-object p5, p0, LG9/a;->f:LPe/a;
+
+    iput p7, p0, LG9/a;->g:I
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final onEditorAction(Landroid/widget/TextView;ILandroid/view/KeyEvent;)Z
-    .locals 3
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 9
 
     .line 1
-    const/4 p1, 0x0
+    iget v0, p0, LG9/a;->a:I
 
     .line 2
-    const/4 v0, 0x1
-
     .line 3
-    if-eqz p3, :cond_1
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    invoke-virtual {p3}, Landroid/view/KeyEvent;->getAction()I
-
     .line 6
-    .line 7
-    .line 8
-    move-result v1
+    move-object v6, p1
 
+    .line 7
+    check-cast v6, LF0/q;
+
+    .line 8
     .line 9
-    if-nez v1, :cond_1
+    check-cast p2, Ljava/lang/Integer;
 
     .line 10
     .line 11
-    invoke-virtual {p3}, Landroid/view/KeyEvent;->getKeyCode()I
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 12
     .line 13
     .line 14
-    move-result v1
+    const/4 p1, 0x1
 
     .line 15
-    const/16 v2, 0x42
+    invoke-static {p1}, LF0/b;->t(I)I
 
     .line 16
     .line 17
-    if-eq v1, v2, :cond_0
-
     .line 18
+    move-result v7
+
     .line 19
-    invoke-virtual {p3}, Landroid/view/KeyEvent;->getKeyCode()I
+    iget-object v1, p0, LG9/a;->b:LS0/p;
 
     .line 20
     .line 21
-    .line 22
-    move-result p3
+    iget-object v2, p0, LG9/a;->c:Ljava/lang/String;
 
+    .line 22
     .line 23
-    const/16 v1, 0xa0
+    iget v3, p0, LG9/a;->d:I
 
     .line 24
     .line 25
-    if-ne p3, v1, :cond_1
+    iget-boolean v4, p0, LG9/a;->e:Z
 
     .line 26
     .line 27
-    :cond_0
-    move p3, v0
+    iget-object v5, p0, LG9/a;->f:LPe/a;
 
     .line 28
-    goto :goto_0
-
     .line 29
-    :cond_1
-    move p3, p1
+    iget v8, p0, LG9/a;->g:I
 
     .line 30
-    :goto_0
-    const/4 v1, 0x6
-
     .line 31
-    if-eq p2, v1, :cond_3
+    invoke-static/range {v1 .. v8}, Lt9/B0;->Y(LS0/p;Ljava/lang/String;IZLPe/a;LF0/q;II)V
 
     .line 32
     .line 33
-    if-eqz p3, :cond_2
-
     .line 34
-    .line 35
-    goto :goto_1
+    :goto_0
+    sget-object p1, LAe/C;->a:LAe/C;
 
+    .line 35
     .line 36
-    :cond_2
-    return p1
+    return-object p1
 
     .line 37
-    :cond_3
-    :goto_1
-    iget-object p1, p0, LG9/a;->b:LCc/e;
+    :pswitch_0
+    move-object v2, p1
 
     .line 38
+    check-cast v2, LF0/q;
+
     .line 39
-    iget-object p1, p1, LCc/e;->d:Landroid/view/View;
-
     .line 40
+    check-cast p2, Ljava/lang/Integer;
+
     .line 41
-    check-cast p1, Landroidx/appcompat/widget/AppCompatEditText;
-
     .line 42
-    .line 43
-    invoke-virtual {p1}, Landroidx/appcompat/widget/AppCompatEditText;->getText()Landroid/text/Editable;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 43
     .line 44
     .line 45
-    .line 46
-    move-result-object p1
+    iget p1, p0, LG9/a;->d:I
 
+    .line 46
     .line 47
-    if-eqz p1, :cond_4
+    or-int/lit8 p1, p1, 0x1
 
     .line 48
     .line 49
-    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    invoke-static {p1}, LF0/b;->t(I)I
 
     .line 50
     .line 51
     .line 52
-    move-result-object p1
+    move-result v0
 
     .line 53
-    goto :goto_2
+    iget v1, p0, LG9/a;->g:I
 
     .line 54
-    :cond_4
-    const/4 p1, 0x0
-
     .line 55
-    :goto_2
-    if-nez p1, :cond_5
+    iget-object v3, p0, LG9/a;->f:LPe/a;
 
     .line 56
     .line 57
-    const-string p1, ""
+    iget-object v4, p0, LG9/a;->b:LS0/p;
 
     .line 58
     .line 59
-    :cond_5
-    iget-object p2, p0, LG9/a;->a:LNe/d;
+    iget-object v5, p0, LG9/a;->c:Ljava/lang/String;
 
     .line 60
     .line 61
-    invoke-interface {p2, p1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    iget-boolean v6, p0, LG9/a;->e:Z
 
     .line 62
     .line 63
-    .line 64
-    iget-object p1, p0, LG9/a;->c:LG9/d;
+    invoke-static/range {v0 .. v6}, Lm5/c;->c(IILF0/q;LPe/a;LS0/p;Ljava/lang/String;Z)V
 
+    .line 64
     .line 65
     .line 66
-    iget-object p1, p1, LG9/d;->a:Landroidx/appcompat/app/AlertDialog;
+    goto :goto_0
 
     .line 67
-    .line 68
-    if-eqz p1, :cond_6
-
-    .line 69
-    .line 70
-    invoke-virtual {p1}, Landroidx/appcompat/app/E;->dismiss()V
-
-    .line 71
-    .line 72
-    .line 73
-    :cond_6
-    return v0
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

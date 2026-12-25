@@ -4,23 +4,23 @@ import android.view.View;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.fragment.app.FragmentContainerView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class v implements p320w3.a {
+public final class v implements p319w3.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final ConstraintLayout f10558a;
+    public final ConstraintLayout f10636a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final FragmentContainerView f10559b;
+    public final FragmentContainerView f10637b;
 
     public v(ConstraintLayout constraintLayout, FragmentContainerView fragmentContainerView) {
-        this.f10558a = constraintLayout;
-        this.f10559b = fragmentContainerView;
+        this.f10636a = constraintLayout;
+        this.f10637b = fragmentContainerView;
     }
 
-    @Override // p320w3.a
+    @Override // p319w3.a
     public final View getRoot() {
-        return this.f10558a;
+        return this.f10636a;
     }
 }

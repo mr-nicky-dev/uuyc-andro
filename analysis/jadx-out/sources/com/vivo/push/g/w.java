@@ -3,15 +3,15 @@ package com.vivo.push.g;
 import android.text.TextUtils;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class w implements u.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ v f30664a;
+    final /* synthetic */ v f29881a;
 
     public w(v vVar) {
-        this.f30664a = vVar;
+        this.f29881a = vVar;
     }
 
     @Override // com.vivo.push.g.u.a
@@ -23,12 +23,12 @@ final class w implements u.a {
         }
         HashMap map = new HashMap();
         map.put("srt", "1");
-        map.put("message_id", String.valueOf(this.f30664a.f30661b.g()));
+        map.put("message_id", String.valueOf(this.f29881a.f29878b.g()));
         String strA = com.vivo.push.restructure.a.a().e().a();
         if (!TextUtils.isEmpty(strA)) {
             map.put("app_id", strA);
         }
-        map.put(com.heytap.mcssdk.constant.b.f25274b, "1");
+        map.put(com.heytap.mcssdk.constant.b.f24507b, "1");
         map.put("dtp", "1");
         com.vivo.push.util.f.a(6L, (HashMap<String, String>) map);
     }
@@ -36,7 +36,7 @@ final class w implements u.a {
     @Override // com.vivo.push.g.u.a
     public final void b() {
         HashMap map = new HashMap();
-        map.put(com.heytap.mcssdk.constant.b.f25275c, String.valueOf(this.f30664a.f30661b.g()));
+        map.put(com.heytap.mcssdk.constant.b.f24508c, String.valueOf(this.f29881a.f29878b.g()));
         String strA = com.vivo.push.restructure.a.a().e().a();
         if (!TextUtils.isEmpty(strA)) {
             map.put("remoteAppId", strA);

@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/push/TriggerDeviceAppListUpload;
 .super Lcom/remote/streamer/push/PushMsg;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -11,7 +11,7 @@
     }
 .end annotation
 
-.annotation runtime Lwf/h;
+.annotation runtime Lyf/h;
 .end annotation
 
 
@@ -33,7 +33,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/remote/streamer/push/TriggerDeviceAppListUpload$Companion;-><init>(LOe/f;)V
+    invoke-direct {v0, v1}, Lcom/remote/streamer/push/TriggerDeviceAppListUpload$Companion;-><init>(LQe/f;)V
 
     .line 5
     .line 6
@@ -51,25 +51,25 @@
     const/4 v0, 0x0
 
     .line 1
-    invoke-direct {p0, v0}, Lcom/remote/streamer/push/PushMsg;-><init>(LOe/f;)V
+    invoke-direct {p0, v0}, Lcom/remote/streamer/push/PushMsg;-><init>(LQe/f;)V
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(ILAf/e0;)V
+.method public synthetic constructor <init>(ILCf/e0;)V
     .locals 0
 
     .line 2
-    invoke-direct {p0, p1, p2}, Lcom/remote/streamer/push/PushMsg;-><init>(ILAf/e0;)V
+    invoke-direct {p0, p1, p2}, Lcom/remote/streamer/push/PushMsg;-><init>(ILCf/e0;)V
 
     return-void
 .end method
 
-.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/TriggerDeviceAppListUpload;Lzf/b;Lyf/g;)V
+.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/TriggerDeviceAppListUpload;LBf/b;LAf/g;)V
     .locals 0
 
     .line 1
-    invoke-static {p0, p1, p2}, Lcom/remote/streamer/push/PushMsg;->write$Self(Lcom/remote/streamer/push/PushMsg;Lzf/b;Lyf/g;)V
+    invoke-static {p0, p1, p2}, Lcom/remote/streamer/push/PushMsg;->write$Self(Lcom/remote/streamer/push/PushMsg;LBf/b;LAf/g;)V
 
     .line 2
     .line 3

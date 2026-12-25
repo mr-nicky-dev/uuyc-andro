@@ -3,29 +3,29 @@ package com.huawei.hms.utils;
 import com.huawei.hms.framework.common.ExceptionCode;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class StringUtil {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final Pattern f26466a = Pattern.compile("(^([0-9]{1,2}\\.){2}[0-9]{1,2}$)|(^([0-9]{1,2}\\.){3}[0-9]{1,3}$)");
+    private static final Pattern f25695a = Pattern.compile("(^([0-9]{1,2}\\.){2}[0-9]{1,2}$)|(^([0-9]{1,2}\\.){3}[0-9]{1,3}$)");
 
     private StringUtil() {
     }
 
-    public static String addByteForNum(String str, int i10, char c10) {
+    public static String addByteForNum(String str, int i7, char c10) {
         if (str == null) {
             str = "";
         }
         int length = str.length();
-        if (length == i10) {
+        if (length == i7) {
             return str;
         }
-        if (length > i10) {
-            return str.substring(length - i10);
+        if (length > i7) {
+            return str.substring(length - i7);
         }
         StringBuffer stringBuffer = new StringBuffer();
-        while (length < i10) {
+        while (length < i7) {
             stringBuffer.append(c10);
             length++;
         }
@@ -34,7 +34,7 @@ public class StringUtil {
     }
 
     public static boolean checkVersion(String str) {
-        return f26466a.matcher(str).find();
+        return f25695a.matcher(str).find();
     }
 
     public static int convertVersion2Integer(String str) {
@@ -45,8 +45,8 @@ public class StringUtil {
         if (strArrSplit.length < 3) {
             return 0;
         }
-        int i10 = (Integer.parseInt(strArrSplit[2]) * 1000) + (Integer.parseInt(strArrSplit[1]) * 100000) + (Integer.parseInt(strArrSplit[0]) * ExceptionCode.CRASH_EXCEPTION);
-        return strArrSplit.length == 4 ? Integer.parseInt(strArrSplit[3]) + i10 : i10;
+        int i7 = (Integer.parseInt(strArrSplit[2]) * 1000) + (Integer.parseInt(strArrSplit[1]) * 100000) + (Integer.parseInt(strArrSplit[0]) * ExceptionCode.CRASH_EXCEPTION);
+        return strArrSplit.length == 4 ? Integer.parseInt(strArrSplit[3]) + i7 : i7;
     }
 
     public static String objDesc(Object obj) {

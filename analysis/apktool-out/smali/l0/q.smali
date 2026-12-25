@@ -1,27 +1,29 @@
 .class public final Ll0/q;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# static fields
-.field public static final a:Ll0/q;
+# instance fields
+.field public final a:I
+
+.field public final b:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(II)V
+    .locals 0
 
     .line 1
-    new-instance v0, Ll0/q;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput p1, p0, Ll0/q;->a:I
+
     .line 5
     .line 6
-    sput-object v0, Ll0/q;->a:Ll0/q;
+    iput p2, p0, Ll0/q;->b:I
 
     .line 7
     .line 8

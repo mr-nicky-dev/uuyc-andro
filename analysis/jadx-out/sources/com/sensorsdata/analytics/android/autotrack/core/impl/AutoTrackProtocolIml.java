@@ -38,7 +38,7 @@ import java.util.ArrayList;
 import java.util.List;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class AutoTrackProtocolIml implements AutoTrackProtocol {
     private static final String TAG = "SA.AutoTrackProtocolIml";
@@ -419,19 +419,19 @@ public class AutoTrackProtocolIml implements AutoTrackProtocol {
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.core.mediator.autotrack.AutoTrackProtocol
-    public boolean isAutoTrackEventTypeIgnored(int i10) {
+    public boolean isAutoTrackEventTypeIgnored(int i7) {
         Boolean boolIsAutoTrackEventTypeIgnored;
         try {
-            if (this.mContextManager.getRemoteManager() != null && (boolIsAutoTrackEventTypeIgnored = this.mContextManager.getRemoteManager().isAutoTrackEventTypeIgnored(i10)) != null) {
+            if (this.mContextManager.getRemoteManager() != null && (boolIsAutoTrackEventTypeIgnored = this.mContextManager.getRemoteManager().isAutoTrackEventTypeIgnored(i7)) != null) {
                 if (boolIsAutoTrackEventTypeIgnored.booleanValue()) {
-                    SALog.i(TAG, "remote config: " + SensorsDataAPI.AutoTrackEventType.autoTrackEventName(i10) + " is ignored by remote config");
+                    SALog.i(TAG, "remote config: " + SensorsDataAPI.AutoTrackEventType.autoTrackEventName(i7) + " is ignored by remote config");
                 }
                 return boolIsAutoTrackEventTypeIgnored.booleanValue();
             }
         } catch (Exception e5) {
             SALog.printStackTrace(e5);
         }
-        return (i10 | this.mSAConfigOptions.getAutoTrackEventType()) != this.mSAConfigOptions.getAutoTrackEventType();
+        return (i7 | this.mSAConfigOptions.getAutoTrackEventType()) != this.mSAConfigOptions.getAutoTrackEventType();
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.core.mediator.autotrack.AutoTrackProtocol
@@ -486,14 +486,14 @@ public class AutoTrackProtocolIml implements AutoTrackProtocol {
         }
     }
 
-    private void enableAutoTrack(int i10) {
-        if (i10 <= 0 || i10 > 15) {
+    private void enableAutoTrack(int i7) {
+        if (i7 <= 0 || i7 > 15) {
             return;
         }
         try {
             this.mAutoTrack = true;
             SAConfigOptions sAConfigOptions = this.mSAConfigOptions;
-            sAConfigOptions.setAutoTrackEventType(i10 | sAConfigOptions.getAutoTrackEventType());
+            sAConfigOptions.setAutoTrackEventType(i7 | sAConfigOptions.getAutoTrackEventType());
         } catch (Exception e5) {
             SALog.printStackTrace(e5);
         }
@@ -509,13 +509,13 @@ public class AutoTrackProtocolIml implements AutoTrackProtocol {
             return;
         }
         try {
-            int i10 = AlertDialog.f17487a;
+            int i7 = AlertDialog.f18026a;
             cls = cls2;
         } catch (Exception unused) {
             cls = null;
         }
         try {
-            int i11 = AlertDialog.f17487a;
+            int i10 = AlertDialog.f18026a;
         } catch (Exception unused2) {
             cls2 = null;
         }
@@ -592,12 +592,12 @@ public class AutoTrackProtocolIml implements AutoTrackProtocol {
                 return;
             }
             int autoTrackEventType2 = this.mSAConfigOptions.getAutoTrackEventType();
-            int i10 = autoTrackEventType.eventValue;
-            int i11 = autoTrackEventType2 | i10;
-            if (i11 == i10) {
+            int i7 = autoTrackEventType.eventValue;
+            int i10 = autoTrackEventType2 | i7;
+            if (i10 == i7) {
                 this.mSAConfigOptions.setAutoTrackEventType(0);
             } else {
-                this.mSAConfigOptions.setAutoTrackEventType(i10 ^ i11);
+                this.mSAConfigOptions.setAutoTrackEventType(i7 ^ i10);
             }
             if (this.mSAConfigOptions.getAutoTrackEventType() == 0) {
                 this.mAutoTrack = false;

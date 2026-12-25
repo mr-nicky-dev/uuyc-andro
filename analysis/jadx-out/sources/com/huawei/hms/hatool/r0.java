@@ -10,20 +10,20 @@ import java.util.Arrays;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class r0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final int[] f26098a = {1, 6, 7, 9};
+    private static final int[] f25330a = {1, 6, 7, 9};
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final int[] f26099b = {0, 2, 3, 4, 5};
+    private static final int[] f25331b = {0, 2, 3, 4, 5};
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final Map<Integer, String> f26100c = new a();
+    private static final Map<Integer, String> f25332c = new a();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a extends HashMap<Integer, String> {
         public a() {
             put(1, "2G");
@@ -82,17 +82,17 @@ public class r0 {
     }
 
     private static boolean c(NetworkInfo networkInfo) {
-        return (networkInfo == null || Arrays.binarySearch(f26098a, networkInfo.getType()) == -1) ? false : true;
+        return (networkInfo == null || Arrays.binarySearch(f25330a, networkInfo.getType()) == -1) ? false : true;
     }
 
-    private static String a(int i10) {
-        Map<Integer, String> map = f26100c;
-        String str = map.containsKey(Integer.valueOf(i10)) ? map.get(Integer.valueOf(i10)) : "unknown";
+    private static String a(int i7) {
+        Map<Integer, String> map = f25332c;
+        String str = map.containsKey(Integer.valueOf(i7)) ? map.get(Integer.valueOf(i7)) : "unknown";
         if (!"unknown".equals(str)) {
             return str;
         }
-        if (i10 != 16) {
-            return i10 != 17 ? "unknown" : "3G";
+        if (i7 != 16) {
+            return i7 != 17 ? "unknown" : "3G";
         }
         return "2G";
     }
@@ -102,6 +102,6 @@ public class r0 {
     }
 
     private static boolean a(NetworkInfo networkInfo) {
-        return (networkInfo == null || Arrays.binarySearch(f26099b, networkInfo.getType()) == -1) ? false : true;
+        return (networkInfo == null || Arrays.binarySearch(f25331b, networkInfo.getType()) == -1) ? false : true;
     }
 }

@@ -1,10 +1,10 @@
 .class public final Lcom/remote/proto/SendEchoResponse;
 .super Lcom/remote/proto/SendSimpleAction;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final l:J
+.field public final b:J
 
 
 # direct methods
@@ -20,7 +20,7 @@
     .line 3
     .line 4
     .line 5
-    iput-wide p1, p0, Lcom/remote/proto/SendEchoResponse;->l:J
+    iput-wide p1, p0, Lcom/remote/proto/SendEchoResponse;->b:J
 
     .line 6
     .line 7
@@ -29,11 +29,11 @@
 
 
 # virtual methods
-.method public final q()Lbc/U3;
+.method public final u()Ldc/U3;
     .locals 16
 
     .line 1
-    invoke-super/range {p0 .. p0}, Lt5/a;->q()Lbc/U3;
+    invoke-super/range {p0 .. p0}, Landroid/support/v4/media/session/f;->u()Ldc/U3;
 
     .line 2
     .line 3
@@ -41,7 +41,7 @@
     move-result-object v1
 
     .line 5
-    sget-object v0, Lda/h;->a:LBf/s;
+    sget-object v0, Lfa/h;->a:LDf/s;
 
     .line 6
     .line 7
@@ -49,7 +49,7 @@
 
     .line 8
     .line 9
-    iget-wide v3, v2, Lcom/remote/proto/SendEchoResponse;->l:J
+    iget-wide v3, v2, Lcom/remote/proto/SendEchoResponse;->b:J
 
     .line 10
     .line 11
@@ -61,7 +61,7 @@
     move-result-object v0
 
     .line 15
-    new-instance v3, Lye/k;
+    new-instance v3, LAe/l;
 
     .line 16
     .line 17
@@ -69,12 +69,12 @@
 
     .line 18
     .line 19
-    invoke-direct {v3, v4, v0}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v3, v4, v0}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 20
     .line 21
     .line 22
-    invoke-static {v3}, Lze/x;->S(Lye/k;)Ljava/util/Map;
+    invoke-static {v3}, LBe/z;->E(LAe/l;)Ljava/util/Map;
 
     .line 23
     .line 24
@@ -83,7 +83,7 @@
 
     .line 26
     :try_start_0
-    sget-object v0, Lda/h;->a:LBf/s;
+    sget-object v0, Lfa/h;->a:LDf/s;
 
     .line 27
     .line 28
@@ -92,27 +92,27 @@
     .line 29
     .line 30
     .line 31
-    new-instance v4, LAf/B;
+    new-instance v4, LCf/B;
 
     .line 32
     .line 33
-    sget-object v5, LAf/i0;->a:LAf/i0;
+    sget-object v5, LCf/i0;->a:LCf/i0;
 
     .line 34
     .line 35
-    sget-object v5, LAf/L;->a:LAf/L;
+    sget-object v5, LCf/L;->a:LCf/L;
 
     .line 36
     .line 37
     const/4 v6, 0x1
 
     .line 38
-    invoke-direct {v4, v5, v6}, LAf/B;-><init>(Lwf/b;I)V
+    invoke-direct {v4, v5, v6}, LCf/B;-><init>(Lyf/b;I)V
 
     .line 39
     .line 40
     .line 41
-    invoke-virtual {v0, v4, v3}, LBf/c;->d(Lwf/b;Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v0, v4, v3}, LDf/c;->d(Lyf/b;Ljava/lang/Object;)Ljava/lang/String;
 
     .line 42
     .line 43
@@ -158,12 +158,12 @@
 
     .line 58
     .line 59
-    invoke-static {v5, v3, v0}, Lrb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v5, v3, v0}, Ltb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 60
     .line 61
     .line 62
-    sget-object v0, Laa/b;->a:Lye/p;
+    sget-object v0, Lca/c;->a:LAe/q;
 
     .line 63
     .line 64
@@ -174,7 +174,7 @@
 
     .line 66
     :catch_1
-    invoke-static {v3}, Lm5/a;->d0(Ljava/lang/Object;)LBf/m;
+    invoke-static {v3}, Log/c;->T(Ljava/lang/Object;)LDf/m;
 
     .line 67
     .line 68
@@ -194,15 +194,15 @@
 
     .line 75
     :goto_1
-    sget-object v4, Lbc/S6;->e:Lbc/S6;
+    sget-object v4, Ldc/S6;->e:Ldc/S6;
 
     .line 76
     .line 77
-    sget-object v7, Lac/d;->a:Lbc/A2;
+    sget-object v7, Lcc/d;->a:Ldc/A2;
 
     .line 78
     .line 79
-    new-instance v3, Lbc/U6;
+    new-instance v3, Ldc/U6;
 
     .line 80
     .line 81
@@ -216,7 +216,7 @@
     const/4 v6, 0x0
 
     .line 85
-    invoke-direct/range {v3 .. v9}, Lbc/U6;-><init>(Lbc/S6;Ljava/lang/String;Lbc/f;Lbc/A2;Ljava/lang/Integer;I)V
+    invoke-direct/range {v3 .. v9}, Ldc/U6;-><init>(Ldc/S6;Ljava/lang/String;Ldc/f;Ldc/A2;Ljava/lang/Integer;I)V
 
     .line 86
     .line 87
@@ -259,7 +259,7 @@
     const/4 v13, 0x0
 
     .line 102
-    invoke-static/range {v1 .. v15}, Lbc/U3;->c(Lbc/U3;Lbc/U6;Lbc/M3;Lbc/k4;Lbc/s6;Lbc/g6;Lbc/E6;Lbc/c7;Lbc/g7;Lbc/c5;Lbc/I3;Lbc/i6;Lbc/k6;Lbc/O3;I)Lbc/U3;
+    invoke-static/range {v1 .. v15}, Ldc/U3;->c(Ldc/U3;Ldc/U6;Ldc/M3;Ldc/k4;Ldc/s6;Ldc/g6;Ldc/E6;Ldc/c7;Ldc/g7;Ldc/c5;Ldc/I3;Ldc/i6;Ldc/k6;Ldc/O3;I)Ldc/U3;
 
     .line 103
     .line 104

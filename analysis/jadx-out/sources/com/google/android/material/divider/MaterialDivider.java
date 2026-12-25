@@ -5,44 +5,44 @@ import android.graphics.Canvas;
 import android.view.View;
 import androidx.core.content.ContextCompat;
 import java.util.WeakHashMap;
-import p306v2.Q;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MaterialDivider extends View {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f23787a;
+    public int f23018a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f23788b;
+    public int f23019b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f23789c;
+    public int f23020c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f23790d;
+    public int f23021d;
 
     public int getDividerColor() {
-        return this.f23788b;
+        return this.f23019b;
     }
 
     public int getDividerInsetEnd() {
-        return this.f23790d;
+        return this.f23021d;
     }
 
     public int getDividerInsetStart() {
-        return this.f23789c;
+        return this.f23020c;
     }
 
     public int getDividerThickness() {
-        return this.f23787a;
+        return this.f23018a;
     }
 
     @Override // android.view.View
     public final void onDraw(Canvas canvas) {
         super.onDraw(canvas);
-        WeakHashMap weakHashMap = Q.f47586a;
+        WeakHashMap weakHashMap = O.f47660a;
         if (getLayoutDirection() != 1) {
         }
         getWidth();
@@ -52,56 +52,56 @@ public class MaterialDivider extends View {
     }
 
     @Override // android.view.View
-    public final void onMeasure(int i10, int i11) {
-        super.onMeasure(i10, i11);
-        int mode = View.MeasureSpec.getMode(i11);
+    public final void onMeasure(int i7, int i10) {
+        super.onMeasure(i7, i10);
+        int mode = View.MeasureSpec.getMode(i10);
         int measuredHeight = getMeasuredHeight();
         if (mode == Integer.MIN_VALUE || mode == 0) {
-            int i12 = this.f23787a;
-            if (i12 > 0 && measuredHeight != i12) {
-                measuredHeight = i12;
+            int i11 = this.f23018a;
+            if (i11 > 0 && measuredHeight != i11) {
+                measuredHeight = i11;
             }
             setMeasuredDimension(getMeasuredWidth(), measuredHeight);
         }
     }
 
-    public void setDividerColor(int i10) {
-        if (this.f23788b == i10) {
+    public void setDividerColor(int i7) {
+        if (this.f23019b == i7) {
             return;
         }
-        this.f23788b = i10;
-        ColorStateList.valueOf(i10);
+        this.f23019b = i7;
+        ColorStateList.valueOf(i7);
         throw null;
     }
 
-    public void setDividerColorResource(int i10) {
-        setDividerColor(ContextCompat.getColor(getContext(), i10));
+    public void setDividerColorResource(int i7) {
+        setDividerColor(ContextCompat.getColor(getContext(), i7));
     }
 
-    public void setDividerInsetEnd(int i10) {
-        this.f23790d = i10;
+    public void setDividerInsetEnd(int i7) {
+        this.f23021d = i7;
     }
 
-    public void setDividerInsetEndResource(int i10) {
-        setDividerInsetEnd(getContext().getResources().getDimensionPixelOffset(i10));
+    public void setDividerInsetEndResource(int i7) {
+        setDividerInsetEnd(getContext().getResources().getDimensionPixelOffset(i7));
     }
 
-    public void setDividerInsetStart(int i10) {
-        this.f23789c = i10;
+    public void setDividerInsetStart(int i7) {
+        this.f23020c = i7;
     }
 
-    public void setDividerInsetStartResource(int i10) {
-        setDividerInsetStart(getContext().getResources().getDimensionPixelOffset(i10));
+    public void setDividerInsetStartResource(int i7) {
+        setDividerInsetStart(getContext().getResources().getDimensionPixelOffset(i7));
     }
 
-    public void setDividerThickness(int i10) {
-        if (this.f23787a != i10) {
-            this.f23787a = i10;
+    public void setDividerThickness(int i7) {
+        if (this.f23018a != i7) {
+            this.f23018a = i7;
             requestLayout();
         }
     }
 
-    public void setDividerThicknessResource(int i10) {
-        setDividerThickness(getContext().getResources().getDimensionPixelSize(i10));
+    public void setDividerThicknessResource(int i7) {
+        setDividerThickness(getContext().getResources().getDimensionPixelSize(i7));
     }
 }

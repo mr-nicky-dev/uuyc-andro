@@ -1,11 +1,11 @@
 .class public final LF0/d0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LF0/c;
 .implements La0/q0;
-.implements Lv2/r;
+.implements Lv2/q;
 
 
 # instance fields
@@ -54,20 +54,20 @@
     iput p2, p0, LF0/d0;->b:I
 
     .line 9
-    new-instance v0, LU3/i;
+    new-instance v0, Lld/d;
 
     new-instance v1, La0/B;
 
     invoke-direct {v1, p1, p2, p3}, La0/B;-><init>(IILa0/v;)V
 
-    invoke-direct {v0, v1}, LU3/i;-><init>(La0/y;)V
+    invoke-direct {v0, v1}, Lld/d;-><init>(La0/y;)V
 
     iput-object v0, p0, LF0/d0;->c:Ljava/lang/Object;
 
     return-void
 .end method
 
-.method public constructor <init>(ILNe/a;I)V
+.method public constructor <init>(ILPe/a;I)V
     .locals 0
 
     .line 5
@@ -170,7 +170,7 @@
     move-object v1, v0
 
     .line 4
-    check-cast v1, LU3/i;
+    check-cast v1, Lld/d;
 
     .line 5
     .line 6
@@ -186,7 +186,7 @@
     move-object v6, p5
 
     .line 10
-    invoke-virtual/range {v1 .. v6}, LU3/i;->e(JLa0/o;La0/o;La0/o;)La0/o;
+    invoke-virtual/range {v1 .. v6}, Lld/d;->e(JLa0/o;La0/o;La0/o;)La0/o;
 
     .line 11
     .line 12
@@ -371,7 +371,27 @@
     return-void
 .end method
 
-.method public j(ILjava/lang/Object;)V
+.method public j(LPe/f;Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, LF0/d0;->c:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, LF0/c;
+
+    .line 4
+    .line 5
+    invoke-interface {v0, p1, p2}, LF0/c;->j(LPe/f;Ljava/lang/Object;)V
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public k(ILjava/lang/Object;)V
     .locals 2
 
     .line 1
@@ -406,7 +426,7 @@
     add-int/2addr p1, v1
 
     .line 14
-    invoke-interface {v0, p1, p2}, LF0/c;->j(ILjava/lang/Object;)V
+    invoke-interface {v0, p1, p2}, LF0/c;->k(ILjava/lang/Object;)V
 
     .line 15
     .line 16
@@ -414,153 +434,7 @@
     return-void
 .end method
 
-.method public m(JLa0/o;La0/o;La0/o;)La0/o;
-    .locals 7
-
-    .line 1
-    iget-object v0, p0, LF0/d0;->c:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    move-object v1, v0
-
-    .line 4
-    check-cast v1, LU3/i;
-
-    .line 5
-    .line 6
-    move-wide v2, p1
-
-    .line 7
-    move-object v4, p3
-
-    .line 8
-    move-object v5, p4
-
-    .line 9
-    move-object v6, p5
-
-    .line 10
-    invoke-virtual/range {v1 .. v6}, LU3/i;->m(JLa0/o;La0/o;La0/o;)La0/o;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p1
-
-    .line 14
-    return-object p1
-.end method
-
-.method public n(Landroid/view/View;Lv2/t0;)Lv2/t0;
-    .locals 4
-
-    .line 1
-    iget-object p1, p0, LF0/d0;->c:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast p1, Landroid/view/View;
-
-    .line 4
-    .line 5
-    const/16 v0, 0x207
-
-    .line 6
-    .line 7
-    iget-object v1, p2, Lv2/t0;->a:Lv2/q0;
-
-    .line 8
-    .line 9
-    invoke-virtual {v1, v0}, Lv2/q0;->g(I)Ln2/b;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v0
-
-    .line 13
-    iget v0, v0, Ln2/b;->b:I
-
-    .line 14
-    .line 15
-    iget v1, p0, LF0/d0;->a:I
-
-    .line 16
-    .line 17
-    if-ltz v1, :cond_0
-
-    .line 18
-    .line 19
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v2
-
-    .line 23
-    add-int/2addr v1, v0
-
-    .line 24
-    iput v1, v2, Landroid/view/ViewGroup$LayoutParams;->height:I
-
-    .line 25
-    .line 26
-    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object v1
-
-    .line 30
-    invoke-virtual {p1, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
-
-    .line 31
-    .line 32
-    .line 33
-    :cond_0
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingLeft()I
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v1
-
-    .line 37
-    iget v2, p0, LF0/d0;->b:I
-
-    .line 38
-    .line 39
-    add-int/2addr v2, v0
-
-    .line 40
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingRight()I
-
-    .line 41
-    .line 42
-    .line 43
-    move-result v0
-
-    .line 44
-    invoke-virtual {p1}, Landroid/view/View;->getPaddingBottom()I
-
-    .line 45
-    .line 46
-    .line 47
-    move-result v3
-
-    .line 48
-    invoke-virtual {p1, v1, v2, v0, v3}, Landroid/view/View;->setPadding(IIII)V
-
-    .line 49
-    .line 50
-    .line 51
-    return-object p2
-.end method
-
-.method public o()Ljava/lang/Object;
+.method public m()Ljava/lang/Object;
     .locals 1
 
     .line 1
@@ -572,7 +446,7 @@
 
     .line 4
     .line 5
-    invoke-interface {v0}, LF0/c;->o()Ljava/lang/Object;
+    invoke-interface {v0}, LF0/c;->m()Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -583,49 +457,7 @@
     return-object v0
 .end method
 
-.method public p(LNe/f;Ljava/lang/Object;)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, LF0/d0;->c:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, LF0/c;
-
-    .line 4
-    .line 5
-    invoke-interface {v0, p1, p2}, LF0/c;->p(LNe/f;Ljava/lang/Object;)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-.method public q()I
-    .locals 1
-
-    .line 1
-    iget v0, p0, LF0/d0;->b:I
-
-    .line 2
-    .line 3
-    return v0
-.end method
-
-.method public r()I
-    .locals 1
-
-    .line 1
-    iget v0, p0, LF0/d0;->a:I
-
-    .line 2
-    .line 3
-    return v0
-.end method
-
-.method public s()V
+.method public o()V
     .locals 3
 
     .line 1
@@ -660,7 +492,7 @@
 
     .line 15
     .line 16
-    iget-object v1, v0, LX/s;->c:Lp8/d;
+    iget-object v1, v0, LX/s;->c:Lk8/c;
 
     .line 17
     .line 18
@@ -781,7 +613,7 @@
 
     .line 65
     .line 66
-    iget-object v2, v0, LX/s;->c:Lp8/d;
+    iget-object v2, v0, LX/s;->c:Lk8/c;
 
     .line 67
     .line 68
@@ -837,7 +669,45 @@
     return-void
 .end method
 
-.method public t()Lio/sentry/android/core/internal/threaddump/a;
+.method public p(JLa0/o;La0/o;La0/o;)La0/o;
+    .locals 7
+
+    .line 1
+    iget-object v0, p0, LF0/d0;->c:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    move-object v1, v0
+
+    .line 4
+    check-cast v1, Lld/d;
+
+    .line 5
+    .line 6
+    move-wide v2, p1
+
+    .line 7
+    move-object v4, p3
+
+    .line 8
+    move-object v5, p4
+
+    .line 9
+    move-object v6, p5
+
+    .line 10
+    invoke-virtual/range {v1 .. v6}, Lld/d;->p(JLa0/o;La0/o;La0/o;)La0/o;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
+    return-object p1
+.end method
+
+.method public q()Lio/sentry/android/core/internal/threaddump/a;
     .locals 3
 
     .line 1
@@ -893,4 +763,134 @@
 
     .line 25
     return-object v0
+.end method
+
+.method public r()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, LF0/d0;->b:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public s()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, LF0/d0;->a:I
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public u(Landroid/view/View;Lv2/r0;)Lv2/r0;
+    .locals 4
+
+    .line 1
+    iget-object p1, p0, LF0/d0;->c:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast p1, Landroid/view/View;
+
+    .line 4
+    .line 5
+    const/16 v0, 0x207
+
+    .line 6
+    .line 7
+    iget-object v1, p2, Lv2/r0;->a:Lv2/o0;
+
+    .line 8
+    .line 9
+    invoke-virtual {v1, v0}, Lv2/o0;->g(I)Ln2/b;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v0
+
+    .line 13
+    iget v0, v0, Ln2/b;->b:I
+
+    .line 14
+    .line 15
+    iget v1, p0, LF0/d0;->a:I
+
+    .line 16
+    .line 17
+    if-ltz v1, :cond_0
+
+    .line 18
+    .line 19
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v2
+
+    .line 23
+    add-int/2addr v1, v0
+
+    .line 24
+    iput v1, v2, Landroid/view/ViewGroup$LayoutParams;->height:I
+
+    .line 25
+    .line 26
+    invoke-virtual {p1}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v1
+
+    .line 30
+    invoke-virtual {p1, v1}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
+    .line 31
+    .line 32
+    .line 33
+    :cond_0
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingLeft()I
+
+    .line 34
+    .line 35
+    .line 36
+    move-result v1
+
+    .line 37
+    iget v2, p0, LF0/d0;->b:I
+
+    .line 38
+    .line 39
+    add-int/2addr v2, v0
+
+    .line 40
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingRight()I
+
+    .line 41
+    .line 42
+    .line 43
+    move-result v0
+
+    .line 44
+    invoke-virtual {p1}, Landroid/view/View;->getPaddingBottom()I
+
+    .line 45
+    .line 46
+    .line 47
+    move-result v3
+
+    .line 48
+    invoke-virtual {p1, v1, v2, v0, v3}, Landroid/view/View;->setPadding(IIII)V
+
+    .line 49
+    .line 50
+    .line 51
+    return-object p2
 .end method

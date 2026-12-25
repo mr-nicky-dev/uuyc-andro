@@ -1,23 +1,23 @@
 package com.vivo.push.g;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class s implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ com.vivo.push.b.n f30658a;
+    final /* synthetic */ com.vivo.push.b.n f29875a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    final /* synthetic */ r f30659b;
+    final /* synthetic */ r f29876b;
 
     public s(r rVar, com.vivo.push.b.n nVar) {
-        this.f30659b = rVar;
-        this.f30658a = nVar;
+        this.f29876b = rVar;
+        this.f29875a = nVar;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        r rVar = this.f30659b;
-        ((aa) rVar).f30624b.onLog(((com.vivo.push.s) rVar).f30794a, this.f30658a.d(), this.f30658a.e(), this.f30658a.f());
+        r rVar = this.f29876b;
+        ((aa) rVar).f29841b.onLog(((com.vivo.push.s) rVar).f30011a, this.f29875a.d(), this.f29875a.e(), this.f29875a.f());
     }
 }

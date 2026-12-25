@@ -112,24 +112,24 @@ public class b {
         a(context, "mz_push_preference", str + ".encryption_public_key", str2);
     }
 
-    public static void a(Context context, int i10, String str) {
-        a(context, PushConstants.PUSH_ID_PREFERENCE_NAME, str + "_pushId_expire_time", i10);
+    public static void a(Context context, int i7, String str) {
+        a(context, PushConstants.PUSH_ID_PREFERENCE_NAME, str + "_pushId_expire_time", i7);
     }
 
-    public static void b(Context context, String str, int i10) {
-        a(context, "mz_push_preference", str + ".notification_push_task_id", i10);
+    public static void b(Context context, String str, int i7) {
+        a(context, "mz_push_preference", str + ".notification_push_task_id", i7);
     }
 
-    public static void c(Context context, String str, int i10) {
-        a(context, "mz_push_preference", str + ".message_seq", i10);
+    public static void c(Context context, String str, int i7) {
+        a(context, "mz_push_preference", str + ".message_seq", i7);
     }
 
-    public static void a(Context context, String str, int i10) {
-        a(context, "mz_push_preference", str + ".notification_id", i10);
+    public static void a(Context context, String str, int i7) {
+        a(context, "mz_push_preference", str + ".notification_id", i7);
     }
 
-    public static void b(Context context, String str, String str2, int i10) {
-        a(context, "mz_push_preference", AbstractC0055b.w(str, PushConstantsImpl.KEY_SEPARATOR, str2), i10);
+    public static void b(Context context, String str, String str2, int i7) {
+        a(context, "mz_push_preference", AbstractC0055b.w(str, PushConstantsImpl.KEY_SEPARATOR, str2), i7);
     }
 
     public static void c(Context context, String str, boolean z) {
@@ -140,8 +140,8 @@ public class b {
         a(context, "mz_push_preference_new", AbstractC0055b.k(str, ".ad_last_close_time"), j);
     }
 
-    public static void a(Context context, String str, String str2, int i10) {
-        n(context, str).edit().putInt(str2, i10).apply();
+    public static void a(Context context, String str, String str2, int i7) {
+        n(context, str).edit().putInt(str2, i7).apply();
     }
 
     public static void b(Context context, String str, boolean z) {

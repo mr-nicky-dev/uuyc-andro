@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/model/emulator/MuMuEmulator;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/os/Parcelable;
@@ -59,12 +59,12 @@
     return-void
 .end method
 
-.method public constructor <init>(Lbc/e4;)V
+.method public constructor <init>(Ldc/e4;)V
     .locals 7
 
     const-string v0, "mumu"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 7
     sget-object v4, Lcom/remote/app/model/emulator/MuMuEmulator$MuMuRunStatus;->a:Lcom/remote/app/model/emulator/MuMuEmulator$MuMuRunStatus;
@@ -83,19 +83,19 @@
     invoke-direct/range {v1 .. v6}, Lcom/remote/app/model/emulator/MuMuEmulator;-><init>(Ljava/lang/String;ILcom/remote/app/model/emulator/MuMuEmulator$MuMuRunStatus;II)V
 
     .line 9
-    iget-object v0, p1, Lbc/e4;->e:Ljava/lang/String;
+    iget-object v0, p1, Ldc/e4;->e:Ljava/lang/String;
 
     .line 10
     iput-object v0, v1, Lcom/remote/app/model/emulator/MuMuEmulator;->a:Ljava/lang/String;
 
     .line 11
-    iget v0, p1, Lbc/e4;->d:I
+    iget v0, p1, Ldc/e4;->d:I
 
     .line 12
     iput v0, v1, Lcom/remote/app/model/emulator/MuMuEmulator;->b:I
 
     .line 13
-    iget-object p1, p1, Lbc/e4;->f:Lbc/d4;
+    iget-object p1, p1, Ldc/e4;->f:Ldc/d4;
 
     .line 14
     invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
@@ -178,11 +178,11 @@
 
     const-string v0, "name"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "runStatus"
 
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -447,7 +447,7 @@
 
     .line 16
     .line 17
-    invoke-static {v6, v7, v0, v4, v5}, Lc0/c0;->i(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v6, v7, v0, v4, v5}, Lcom/meizu/cloud/pushsdk/handler/e;->i(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 18
     .line 19
@@ -506,7 +506,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5

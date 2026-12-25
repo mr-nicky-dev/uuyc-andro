@@ -1,25 +1,32 @@
 .class public final LW9/j;
-.super LEe/c;
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public synthetic a:Ljava/lang/Object;
+.field public a:Lwa/c0;
 
-.field public b:I
+.field public b:Ljava/lang/String;
 
-.field public final synthetic c:LPb/b;
+.field public c:Ljava/lang/String;
+
+.field public synthetic d:Ljava/lang/Object;
+
+.field public final synthetic e:LW9/l;
+
+.field public f:I
 
 
 # direct methods
-.method public constructor <init>(LPb/b;LCe/d;)V
+.method public constructor <init>(LW9/l;LGe/c;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, LW9/j;->c:LPb/b;
+    iput-object p1, p0, LW9/j;->e:LW9/l;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
     .line 4
     .line 5
@@ -33,11 +40,11 @@
     .locals 1
 
     .line 1
-    iput-object p1, p0, LW9/j;->a:Ljava/lang/Object;
+    iput-object p1, p0, LW9/j;->d:Ljava/lang/Object;
 
     .line 2
     .line 3
-    iget p1, p0, LW9/j;->b:I
+    iget p1, p0, LW9/j;->f:I
 
     .line 4
     .line 5
@@ -48,18 +55,18 @@
     or-int/2addr p1, v0
 
     .line 8
-    iput p1, p0, LW9/j;->b:I
+    iput p1, p0, LW9/j;->f:I
 
     .line 9
     .line 10
-    iget-object p1, p0, LW9/j;->c:LPb/b;
+    iget-object p1, p0, LW9/j;->e:LW9/l;
 
     .line 11
     .line 12
     const/4 v0, 0x0
 
     .line 13
-    invoke-virtual {p1, v0, p0}, LPb/b;->b(Ljava/lang/Object;LCe/d;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, v0, v0, p0}, LW9/l;->w(Lwa/c0;Ljava/lang/String;Ljava/lang/String;LGe/c;)Ljava/lang/Object;
 
     .line 14
     .line 15

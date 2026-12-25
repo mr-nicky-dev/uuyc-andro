@@ -174,7 +174,7 @@
     .line 3
     const-string p3, "ControlMessage"
 
-    invoke-static {p1, p2, p3}, Lc0/c0;->t(Lorg/json/JSONException;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p1, p2, p3}, Lcom/meizu/cloud/pushsdk/handler/e;->v(Lorg/json/JSONException;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     return-void
 

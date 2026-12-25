@@ -1,6 +1,6 @@
 .class public final Landroidx/compose/ui/graphics/vector/VectorPainter;
 .super Ld1/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -79,20 +79,20 @@
     .line 28
     .line 29
     .line 30
-    new-instance p1, LD3/a;
+    new-instance p1, LBg/t;
 
     .line 31
     .line 32
-    const/16 v1, 0xd
+    const/16 v1, 0xf
 
     .line 33
     .line 34
-    invoke-direct {p1, v1, p0}, LD3/a;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v1, p0}, LBg/t;-><init>(ILjava/lang/Object;)V
 
     .line 35
     .line 36
     .line 37
-    iput-object p1, v0, Le1/D;->f:LOe/l;
+    iput-object p1, v0, Le1/D;->f:LQe/l;
 
     .line 38
     .line 39
@@ -295,7 +295,7 @@
 
     .line 48
     .line 49
-    invoke-virtual {v0}, Lq5/d;->p()J
+    invoke-virtual {v0}, Lq5/d;->o()J
 
     .line 50
     .line 51
@@ -303,7 +303,7 @@
     move-result-wide v5
 
     .line 53
-    invoke-virtual {v0}, Lq5/d;->k()LZ0/p;
+    invoke-virtual {v0}, Lq5/d;->j()LZ0/p;
 
     .line 54
     .line 55
@@ -311,17 +311,17 @@
     move-result-object v7
 
     .line 57
-    invoke-interface {v7}, LZ0/p;->d()V
+    invoke-interface {v7}, LZ0/p;->b()V
 
     .line 58
     .line 59
     .line 60
     :try_start_0
-    iget-object v7, v0, Lq5/d;->b:Ljava/lang/Object;
+    iget-object v7, v0, Lq5/d;->a:Ljava/lang/Object;
 
     .line 61
     .line 62
-    check-cast v7, LI4/c;
+    check-cast v7, LU7/e;
 
     .line 63
     .line 64
@@ -333,7 +333,7 @@
 
     .line 67
     .line 68
-    invoke-virtual {v7, v8, v9, v3, v4}, LI4/c;->E(FFJ)V
+    invoke-virtual {v7, v8, v9, v3, v4}, LU7/e;->R(FFJ)V
 
     .line 69
     .line 70
@@ -349,7 +349,7 @@
     .line 74
     .line 75
     .line 76
-    invoke-static {v0, v5, v6}, LZ/a;->x(Lq5/d;J)V
+    invoke-static {v0, v5, v6}, LZ/a;->w(Lq5/d;J)V
 
     .line 77
     .line 78
@@ -361,7 +361,7 @@
     move-exception p1
 
     .line 81
-    invoke-static {v0, v5, v6}, LZ/a;->x(Lq5/d;J)V
+    invoke-static {v0, v5, v6}, LZ/a;->w(Lq5/d;J)V
 
     .line 82
     .line 83

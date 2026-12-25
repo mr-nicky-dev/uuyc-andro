@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/internal/gestures/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/view/GestureDetector$OnGestureListener;
@@ -481,7 +481,7 @@
 
     .line 30
     .line 31
-    invoke-interface {v0, v4, p1, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v4, p1, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 32
     .line 33
@@ -530,7 +530,7 @@
 
     .line 54
     .line 55
-    invoke-interface {v0, v4, p1, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v4, p1, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 56
     .line 57
@@ -579,7 +579,7 @@
 
     .line 78
     .line 79
-    invoke-interface {v0, v4, p1, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v4, p1, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 80
     .line 81
@@ -741,7 +741,7 @@
 
     .line 65
     .line 66
-    invoke-interface {p1, p2, v0, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, p2, v0, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 67
     .line 68
@@ -770,7 +770,7 @@
 
     .line 78
     .line 79
-    invoke-static {v6, v7}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, v7}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 80
     .line 81
@@ -832,7 +832,7 @@
 
     .line 109
     .line 110
-    invoke-interface {p1, p2, v0, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, p2, v0, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 111
     .line 112
@@ -1236,7 +1236,7 @@
 
     .line 23
     .line 24
-    const/16 v0, 0x13
+    const/16 v0, 0x12
 
     .line 25
     .line 26
@@ -1493,7 +1493,7 @@
 
     .line 50
     .line 51
-    invoke-interface {p1, p2, p4, v0}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, p2, p4, v0}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 52
     .line 53
@@ -1534,7 +1534,7 @@
 
     .line 69
     .line 70
-    invoke-static {v1, v2}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 71
     .line 72
@@ -1556,7 +1556,7 @@
 
     .line 80
     .line 81
-    invoke-interface {p2, v0, v1, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p2, v0, v1, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 82
     .line 83
@@ -1672,7 +1672,7 @@
 
     .line 40
     .line 41
-    invoke-interface {p1, v0, v2, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 42
     .line 43

@@ -4,47 +4,47 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class O {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final LinkedHashMap f19871a;
+    public final LinkedHashMap f20421a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final p295u8.a f19872b;
+    public final p296u8.a f20422b;
 
-    public O(Ae.g gVar) {
-        this.f19871a = new LinkedHashMap();
-        this.f19872b = new p295u8.a(gVar);
+    public O(Ce.g gVar) {
+        this.f20421a = new LinkedHashMap();
+        this.f20422b = new p296u8.a(gVar);
     }
 
     public final Object a(String str) {
         Object value;
-        p295u8.a aVar = this.f19872b;
+        p296u8.a aVar = this.f20422b;
         aVar.getClass();
-        LinkedHashMap linkedHashMap = (LinkedHashMap) aVar.f46996b;
-        LinkedHashMap linkedHashMap2 = (LinkedHashMap) aVar.f46999e;
+        LinkedHashMap linkedHashMap = (LinkedHashMap) aVar.f47154b;
+        LinkedHashMap linkedHashMap2 = (LinkedHashMap) aVar.f47157e;
         try {
-            p115hf.G g10 = (p115hf.G) linkedHashMap2.get(str);
-            if (g10 != null && (value = ((p115hf.Z) g10).getValue()) != null) {
+            p158kf.G g10 = (p158kf.G) linkedHashMap2.get(str);
+            if (g10 != null && (value = ((p158kf.Z) g10).getValue()) != null) {
                 return value;
             }
             return linkedHashMap.get(str);
         } catch (ClassCastException unused) {
             linkedHashMap.remove(str);
-            ((LinkedHashMap) aVar.f46998d).remove(str);
+            ((LinkedHashMap) aVar.f47156d).remove(str);
             linkedHashMap2.remove(str);
             return null;
         }
     }
 
     public final Object b(String str) {
-        p295u8.a aVar = this.f19872b;
-        Object objRemove = ((LinkedHashMap) aVar.f46996b).remove(str);
-        ((LinkedHashMap) aVar.f46998d).remove(str);
-        ((LinkedHashMap) aVar.f46999e).remove(str);
-        if (this.f19871a.remove(str) == null) {
+        p296u8.a aVar = this.f20422b;
+        Object objRemove = ((LinkedHashMap) aVar.f47154b).remove(str);
+        ((LinkedHashMap) aVar.f47156d).remove(str);
+        ((LinkedHashMap) aVar.f47157e).remove(str);
+        if (this.f20421a.remove(str) == null) {
             return objRemove;
         }
         throw new ClassCastException();
@@ -52,7 +52,7 @@ public final class O {
 
     public final void c(Object obj, String str) {
         if (obj != null) {
-            ArrayList arrayList = U2.b.f13238a;
+            ArrayList arrayList = U2.b.f13732a;
             if (arrayList == null || !arrayList.isEmpty()) {
                 Iterator it = arrayList.iterator();
                 do {
@@ -62,17 +62,17 @@ public final class O {
             }
             throw new IllegalArgumentException(("Can't put value with type " + obj.getClass() + " into saved state").toString());
         }
-        ArrayList arrayList2 = U2.b.f13238a;
-        Object obj2 = this.f19871a.get(str);
+        ArrayList arrayList2 = U2.b.f13732a;
+        Object obj2 = this.f20421a.get(str);
         F f10 = obj2 instanceof F ? (F) obj2 : null;
         if (f10 != null) {
             f10.j(obj);
         }
-        this.f19872b.a0(obj, str);
+        this.f20422b.a0(obj, str);
     }
 
     public O() {
-        this.f19871a = new LinkedHashMap();
-        this.f19872b = new p295u8.a(p370ze.t.f49142a);
+        this.f20421a = new LinkedHashMap();
+        this.f20422b = new p296u8.a(Be.u.f2605a);
     }
 }

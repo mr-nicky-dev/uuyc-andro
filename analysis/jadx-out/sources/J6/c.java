@@ -4,37 +4,37 @@ import android.content.Context;
 import android.graphics.Typeface;
 import android.text.TextPaint;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class c extends p056db.a {
-
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ Context f7942a;
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ TextPaint f7943b;
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ p056db.a f7944c;
+public final class c extends p121i1.c {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ d f7945d;
+    public final /* synthetic */ Context f8240d;
 
-    public c(d dVar, Context context, TextPaint textPaint, p056db.a aVar) {
-        this.f7945d = dVar;
-        this.f7942a = context;
-        this.f7943b = textPaint;
-        this.f7944c = aVar;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ TextPaint f8241e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final /* synthetic */ p121i1.c f8242f;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public final /* synthetic */ d f8243g;
+
+    public c(d dVar, Context context, TextPaint textPaint, p121i1.c cVar) {
+        this.f8243g = dVar;
+        this.f8240d = context;
+        this.f8241e = textPaint;
+        this.f8242f = cVar;
     }
 
-    @Override // p056db.a
-    public final void G(int i10) {
-        this.f7944c.G(i10);
+    @Override // p121i1.c
+    public final void N(int i7) {
+        this.f8242f.N(i7);
     }
 
-    @Override // p056db.a
-    public final void H(Typeface typeface, boolean z) {
-        this.f7945d.g(this.f7942a, this.f7943b, typeface);
-        this.f7944c.H(typeface, z);
+    @Override // p121i1.c
+    public final void O(Typeface typeface, boolean z) {
+        this.f8243g.g(this.f8240d, this.f8241e, typeface);
+        this.f8242f.O(typeface, z);
     }
 }

@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/r;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/f0;
@@ -105,7 +105,7 @@
     return-void
 .end method
 
-.method public varargs f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+.method public varargs d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
     .locals 1
 
     .line 1
@@ -125,7 +125,7 @@
 
     .line 8
     .line 9
-    invoke-virtual {p0, p1, p3, p2}, Lio/sentry/android/core/r;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {p0, p1, p3, p2}, Lio/sentry/android/core/r;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 10
     .line 11
@@ -142,7 +142,7 @@
     move-result-object p3
 
     .line 17
-    invoke-virtual {p0, p1, p3, p2}, Lio/sentry/android/core/r;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {p0, p1, p3, p2}, Lio/sentry/android/core/r;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 18
     .line 19
@@ -159,7 +159,7 @@
 
     .line 23
     .line 24
-    invoke-virtual {p0, p1, p3, p2}, Lio/sentry/android/core/r;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {p0, p1, p3, p2}, Lio/sentry/android/core/r;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 25
     .line 26
@@ -176,7 +176,7 @@
     move-result-object p3
 
     .line 32
-    invoke-virtual {p0, p1, p3, p2}, Lio/sentry/android/core/r;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {p0, p1, p3, p2}, Lio/sentry/android/core/r;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 33
     .line 34
@@ -194,7 +194,7 @@
     .end packed-switch
 .end method
 
-.method public h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+.method public f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
     .locals 2
 
     .line 1
@@ -322,7 +322,7 @@
     .end packed-switch
 .end method
 
-.method public varargs l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+.method public varargs k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
     .locals 8
 
     .line 1
@@ -531,7 +531,7 @@
     .end packed-switch
 .end method
 
-.method public m(Lio/sentry/U1;)Z
+.method public n(Lio/sentry/U1;)Z
     .locals 0
 
     .line 1

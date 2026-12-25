@@ -3,16 +3,16 @@ package X;
 import java.util.Collection;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class N implements Collection, Pe.b {
+public final class N implements Collection, Re.b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final K f15066a;
+    public final K f15325a;
 
     public N(K k) {
-        Oe.k.e(k, "parent");
-        this.f15066a = k;
+        Qe.k.e(k, "parent");
+        this.f15325a = k;
     }
 
     @Override // java.util.Collection
@@ -22,30 +22,30 @@ public final class N implements Collection, Pe.b {
 
     @Override // java.util.Collection
     public final boolean addAll(Collection collection) {
-        Oe.k.e(collection, "elements");
+        Qe.k.e(collection, "elements");
         throw new UnsupportedOperationException();
     }
 
     @Override // java.util.Collection
     public final void clear() {
-        this.f15066a.a();
+        this.f15325a.a();
     }
 
     @Override // java.util.Collection
     public final boolean contains(Object obj) {
-        return this.f15066a.d(obj);
+        return this.f15325a.d(obj);
     }
 
     @Override // java.util.Collection
     public final boolean containsAll(Collection collection) {
-        Oe.k.e(collection, "elements");
+        Qe.k.e(collection, "elements");
         Collection collection2 = collection;
         if (collection2.isEmpty()) {
             return true;
         }
         Iterator it = collection2.iterator();
         while (it.hasNext()) {
-            if (!this.f15066a.d(it.next())) {
+            if (!this.f15325a.d(it.next())) {
                 return false;
             }
         }
@@ -54,7 +54,7 @@ public final class N implements Collection, Pe.b {
 
     @Override // java.util.Collection
     public final boolean isEmpty() {
-        return this.f15066a.i();
+        return this.f15325a.i();
     }
 
     @Override // java.util.Collection, java.lang.Iterable
@@ -67,32 +67,32 @@ public final class N implements Collection, Pe.b {
     /* JADX WARN: Code duplicated, block: B:21:0x004d A[SYNTHETIC] */
     @Override // java.util.Collection
     public final boolean remove(Object obj) {
-        K k = this.f15066a;
-        long[] jArr = k.f15053a;
+        K k = this.f15325a;
+        long[] jArr = k.f15312a;
         int length = jArr.length - 2;
         if (length >= 0) {
-            int i10 = 0;
+            int i7 = 0;
             while (true) {
-                long j = jArr[i10];
+                long j = jArr[i7];
                 if ((((~j) << 7) & j & (-9187201950435737472L)) != -9187201950435737472L) {
-                    int i11 = 8 - ((~(i10 - length)) >>> 31);
-                    for (int i12 = 0; i12 < i11; i12++) {
+                    int i10 = 8 - ((~(i7 - length)) >>> 31);
+                    for (int i11 = 0; i11 < i10; i11++) {
                         if ((255 & j) < 128) {
-                            int i13 = (i10 << 3) + i12;
-                            if (Oe.k.a(k.f15055c[i13], obj)) {
-                                k.l(i13);
+                            int i12 = (i7 << 3) + i11;
+                            if (Qe.k.a(k.f15314c[i12], obj)) {
+                                k.l(i12);
                                 return true;
                             }
                         }
                         j >>= 8;
                     }
-                    if (i11 == 8) {
-                        if (i10 != length) {
-                            i10++;
+                    if (i10 == 8) {
+                        if (i7 != length) {
+                            i7++;
                         }
                     }
-                } else if (i10 != length) {
-                    i10++;
+                } else if (i7 != length) {
+                    i7++;
                 }
             }
         }
@@ -101,89 +101,89 @@ public final class N implements Collection, Pe.b {
 
     @Override // java.util.Collection
     public final boolean removeAll(Collection collection) {
-        Oe.k.e(collection, "elements");
-        K k = this.f15066a;
-        long[] jArr = k.f15053a;
+        Qe.k.e(collection, "elements");
+        K k = this.f15325a;
+        long[] jArr = k.f15312a;
         int length = jArr.length - 2;
         if (length < 0) {
             return false;
         }
-        int i10 = 0;
+        int i7 = 0;
         boolean z = false;
         while (true) {
-            long j = jArr[i10];
+            long j = jArr[i7];
             if ((((~j) << 7) & j & (-9187201950435737472L)) != -9187201950435737472L) {
-                int i11 = 8 - ((~(i10 - length)) >>> 31);
-                for (int i12 = 0; i12 < i11; i12++) {
+                int i10 = 8 - ((~(i7 - length)) >>> 31);
+                for (int i11 = 0; i11 < i10; i11++) {
                     if ((255 & j) < 128) {
-                        int i13 = (i10 << 3) + i12;
-                        if (p370ze.l.k0(collection, k.f15055c[i13])) {
-                            k.l(i13);
+                        int i12 = (i7 << 3) + i11;
+                        if (Be.m.t0(collection, k.f15314c[i12])) {
+                            k.l(i12);
                             z = true;
                         }
                     }
                     j >>= 8;
                 }
-                if (i11 != 8) {
+                if (i10 != 8) {
                     return z;
                 }
             }
-            if (i10 == length) {
+            if (i7 == length) {
                 return z;
             }
-            i10++;
+            i7++;
         }
     }
 
     @Override // java.util.Collection
     public final boolean retainAll(Collection collection) {
-        Oe.k.e(collection, "elements");
-        K k = this.f15066a;
-        long[] jArr = k.f15053a;
+        Qe.k.e(collection, "elements");
+        K k = this.f15325a;
+        long[] jArr = k.f15312a;
         int length = jArr.length - 2;
         if (length < 0) {
             return false;
         }
-        int i10 = 0;
+        int i7 = 0;
         boolean z = false;
         while (true) {
-            long j = jArr[i10];
+            long j = jArr[i7];
             if ((((~j) << 7) & j & (-9187201950435737472L)) != -9187201950435737472L) {
-                int i11 = 8 - ((~(i10 - length)) >>> 31);
-                for (int i12 = 0; i12 < i11; i12++) {
+                int i10 = 8 - ((~(i7 - length)) >>> 31);
+                for (int i11 = 0; i11 < i10; i11++) {
                     if ((255 & j) < 128) {
-                        int i13 = (i10 << 3) + i12;
-                        if (!p370ze.l.k0(collection, k.f15055c[i13])) {
-                            k.l(i13);
+                        int i12 = (i7 << 3) + i11;
+                        if (!Be.m.t0(collection, k.f15314c[i12])) {
+                            k.l(i12);
                             z = true;
                         }
                     }
                     j >>= 8;
                 }
-                if (i11 != 8) {
+                if (i10 != 8) {
                     return z;
                 }
             }
-            if (i10 == length) {
+            if (i7 == length) {
                 return z;
             }
-            i10++;
+            i7++;
         }
     }
 
     @Override // java.util.Collection
     public final int size() {
-        return this.f15066a.f15057e;
+        return this.f15325a.f15316e;
     }
 
     @Override // java.util.Collection
     public final Object[] toArray() {
-        return Oe.j.a(this);
+        return Qe.j.a(this);
     }
 
     @Override // java.util.Collection
     public final Object[] toArray(Object[] objArr) {
-        Oe.k.e(objArr, "array");
-        return Oe.j.b(this, objArr);
+        Qe.k.e(objArr, "array");
+        return Qe.j.b(this, objArr);
     }
 }

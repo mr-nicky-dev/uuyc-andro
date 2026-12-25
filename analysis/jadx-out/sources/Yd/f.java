@@ -1,52 +1,34 @@
 package Yd;
 
-import A0.AbstractC0055b;
-import p286u.AbstractC2594p;
+import android.view.View;
+import com.remote.widget.dialog.BaseBottomDialog;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class f {
+public final class f implements View.OnLayoutChangeListener {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f16191a;
+    public final /* synthetic */ int f16206a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f16192b;
+    public final /* synthetic */ BaseBottomDialog f16207b;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final int f16193c;
-
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final int f16194d;
-
-    public f(int i10, int i11, int i12, int i13) {
-        this.f16191a = i10;
-        this.f16192b = i11;
-        this.f16193c = i12;
-        this.f16194d = i13;
+    public /* synthetic */ f(BaseBottomDialog baseBottomDialog, int i7) {
+        this.f16206a = i7;
+        this.f16207b = baseBottomDialog;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // android.view.View.OnLayoutChangeListener
+    public final void onLayoutChange(View view, int i7, int i10, int i11, int i12, int i13, int i14, int i15, int i16) {
+        switch (this.f16206a) {
+            case 0:
+                view.removeOnLayoutChangeListener(this);
+                this.f16207b.B();
+                break;
+            default:
+                view.removeOnLayoutChangeListener(this);
+                this.f16207b.B();
+                break;
         }
-        if (!(obj instanceof f)) {
-            return false;
-        }
-        f fVar = (f) obj;
-        return this.f16191a == fVar.f16191a && this.f16192b == fVar.f16192b && this.f16193c == fVar.f16193c && this.f16194d == fVar.f16194d;
-    }
-
-    public final int hashCode() {
-        return Integer.hashCode(this.f16194d) + AbstractC0055b.b(this.f16193c, AbstractC0055b.b(this.f16192b, Integer.hashCode(this.f16191a) * 31, 31), 31);
-    }
-
-    public final String toString() {
-        StringBuilder sbH = AbstractC2594p.h(this.f16191a, this.f16192b, "ScaledBounds(w=", ", h=", ", x=");
-        sbH.append(this.f16193c);
-        sbH.append(", y=");
-        sbH.append(this.f16194d);
-        sbH.append(")");
-        return sbH.toString();
     }
 }

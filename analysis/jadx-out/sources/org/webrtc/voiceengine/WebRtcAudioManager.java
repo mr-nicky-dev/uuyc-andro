@@ -12,7 +12,7 @@ import java.util.TimerTask;
 import org.webrtc.ContextUtils;
 import org.webrtc.Logging;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class WebRtcAudioManager {
     private static final int BITS_PER_SAMPLE = 16;
@@ -43,21 +43,21 @@ public class WebRtcAudioManager {
     private int sampleRate;
     private final VolumeLogger volumeLogger;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class VolumeLogger {
         private static final String THREAD_NAME = "WebRtcVolumeLevelLoggerThread";
         private static final int TIMER_PERIOD_IN_SECONDS = 30;
         private final AudioManager audioManager;
         private Timer timer;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public class LogVolumeTask extends TimerTask {
             private final int maxRingVolume;
             private final int maxVoiceCallVolume;
 
-            public LogVolumeTask(int i10, int i11) {
-                this.maxRingVolume = i10;
-                this.maxVoiceCallVolume = i11;
+            public LogVolumeTask(int i7, int i10) {
+                this.maxRingVolume = i7;
+                this.maxVoiceCallVolume = i10;
             }
 
             @Override // java.util.TimerTask, java.lang.Runnable
@@ -128,12 +128,12 @@ public class WebRtcAudioManager {
         return property == null ? DEFAULT_FRAME_PER_BUFFER : Integer.parseInt(property);
     }
 
-    private static int getMinInputFrameSize(int i10, int i11) {
-        return AudioRecord.getMinBufferSize(i10, i11 == 1 ? 16 : 12, 2) / (i11 * 2);
+    private static int getMinInputFrameSize(int i7, int i10) {
+        return AudioRecord.getMinBufferSize(i7, i10 == 1 ? 16 : 12, 2) / (i10 * 2);
     }
 
-    private static int getMinOutputFrameSize(int i10, int i11) {
-        return AudioTrack.getMinBufferSize(i10, i11 == 1 ? 4 : 12, 2) / (i11 * 2);
+    private static int getMinOutputFrameSize(int i7, int i10) {
+        return AudioTrack.getMinBufferSize(i7, i10 == 1 ? 4 : 12, 2) / (i10 * 2);
     }
 
     private int getNativeOutputSampleRate() {
@@ -222,8 +222,8 @@ public class WebRtcAudioManager {
                 if (channelMasks == null || channelMasks.length == 0) {
                     return true;
                 }
-                for (int i10 : channelMasks) {
-                    if (i10 == 12) {
+                for (int i7 : channelMasks) {
+                    if (i7 == 12) {
                         return true;
                     }
                 }
@@ -232,7 +232,7 @@ public class WebRtcAudioManager {
         return false;
     }
 
-    private native void nativeCacheAudioParameters(int i10, int i11, int i12, boolean z, boolean z2, boolean z10, boolean z11, boolean z12, boolean z13, boolean z14, int i13, int i14, long j);
+    private native void nativeCacheAudioParameters(int i7, int i10, int i11, boolean z, boolean z2, boolean z10, boolean z11, boolean z12, boolean z13, boolean z14, int i12, int i13, long j);
 
     public static synchronized void setBlacklistDeviceForOpenSLESUsage(boolean z) {
         blacklistDeviceForOpenSLESUsageIsOverridden = true;

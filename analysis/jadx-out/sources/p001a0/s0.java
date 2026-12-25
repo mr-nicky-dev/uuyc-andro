@@ -1,53 +1,53 @@
 package p001a0;
 
-import Oe.k;
+import Qe.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class s0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final InterfaceC1043z f16885a;
+    public final InterfaceC1060z f17385a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public AbstractC1033o f16886b;
+    public AbstractC1050o f17386b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public AbstractC1033o f16887c;
+    public AbstractC1050o f17387c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public AbstractC1033o f16888d;
+    public AbstractC1050o f17388d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final float f16889e;
+    public final float f17389e;
 
-    public s0(InterfaceC1043z interfaceC1043z) {
-        this.f16885a = interfaceC1043z;
-        this.f16889e = interfaceC1043z.c();
+    public s0(InterfaceC1060z interfaceC1060z) {
+        this.f17385a = interfaceC1060z;
+        this.f17389e = interfaceC1060z.h();
     }
 
-    public final AbstractC1033o a(long j, AbstractC1033o abstractC1033o, AbstractC1033o abstractC1033o2) {
-        if (this.f16887c == null) {
-            this.f16887c = abstractC1033o.c();
+    public final AbstractC1050o a(long j, AbstractC1050o abstractC1050o, AbstractC1050o abstractC1050o2) {
+        if (this.f17387c == null) {
+            this.f17387c = abstractC1050o.c();
         }
-        AbstractC1033o abstractC1033o3 = this.f16887c;
-        if (abstractC1033o3 == null) {
+        AbstractC1050o abstractC1050o3 = this.f17387c;
+        if (abstractC1050o3 == null) {
             k.k("velocityVector");
             throw null;
         }
-        int iB = abstractC1033o3.b();
-        for (int i10 = 0; i10 < iB; i10++) {
-            AbstractC1033o abstractC1033o4 = this.f16887c;
-            if (abstractC1033o4 == null) {
+        int iB = abstractC1050o3.b();
+        for (int i7 = 0; i7 < iB; i7++) {
+            AbstractC1050o abstractC1050o4 = this.f17387c;
+            if (abstractC1050o4 == null) {
                 k.k("velocityVector");
                 throw null;
             }
-            abstractC1033o.getClass();
-            abstractC1033o4.e(i10, this.f16885a.h(abstractC1033o2.a(i10), j));
+            abstractC1050o.getClass();
+            abstractC1050o4.e(i7, this.f17385a.l(abstractC1050o2.a(i7), j));
         }
-        AbstractC1033o abstractC1033o5 = this.f16887c;
-        if (abstractC1033o5 != null) {
-            return abstractC1033o5;
+        AbstractC1050o abstractC1050o5 = this.f17387c;
+        if (abstractC1050o5 != null) {
+            return abstractC1050o5;
         }
         k.k("velocityVector");
         throw null;

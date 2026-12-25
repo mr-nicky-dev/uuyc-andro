@@ -1,28 +1,31 @@
 package Pb;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+import Qe.k;
+import android.os.Bundle;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class d extends Ee.c {
+public final class d extends e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public /* synthetic */ Object f11342a;
+    public final Bundle f11245a;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ f f11343b;
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f11344c;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public d(f fVar, Ee.c cVar) {
-        super(cVar);
-        this.f11343b = fVar;
+    public d(Bundle bundle) {
+        this.f11245a = bundle;
     }
 
-    @Override // Ee.a
-    public final Object invokeSuspend(Object obj) {
-        this.f11342a = obj;
-        this.f11344c |= Integer.MIN_VALUE;
-        return this.f11343b.a(null, null, null, null, null, null, null, this);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof d) && k.a(this.f11245a, ((d) obj).f11245a);
+    }
+
+    public final int hashCode() {
+        return this.f11245a.hashCode();
+    }
+
+    public final String toString() {
+        return "Success(srcData=" + this.f11245a + ')';
     }
 }

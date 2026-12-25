@@ -14,7 +14,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 abstract class DataOperation {
     String TAG = "EventDataOperation";
@@ -37,8 +37,8 @@ abstract class DataOperation {
     private String buildIds(JSONArray jSONArray) throws JSONException {
         StringBuilder sbO = b.o("(");
         if (jSONArray != null && jSONArray.length() > 0) {
-            for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                sbO.append(jSONArray.get(i10));
+            for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                sbO.append(jSONArray.get(i7));
                 sbO.append(",");
             }
             sbO.replace(sbO.length() - 1, sbO.length(), "");
@@ -136,14 +136,14 @@ abstract class DataOperation {
         }
     }
 
-    public abstract String[] queryData(Uri uri, int i10);
+    public abstract String[] queryData(Uri uri, int i7);
 
-    public abstract String[] queryData(Uri uri, boolean z, int i10);
+    public abstract String[] queryData(Uri uri, boolean z, int i7);
 
-    public int queryDataCount(Uri uri, int i10) {
+    public int queryDataCount(Uri uri, int i7) {
         String[] strArr;
-        if (i10 != 0) {
-            strArr = i10 != 1 ? null : new String[]{"1"};
+        if (i7 != 0) {
+            strArr = i7 != 1 ? null : new String[]{"1"};
         } else {
             strArr = new String[]{"0"};
         }

@@ -7,7 +7,7 @@ import com.huawei.hms.support.api.client.Status;
 import com.huawei.hms.support.api.entity.auth.AuthCode;
 import com.huawei.hms.support.api.entity.core.CommonCode;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public enum ErrorEnum {
     SUCCESS(0, 0, "success"),
@@ -114,14 +114,14 @@ public enum ErrorEnum {
         }
     }
 
-    ErrorEnum(int i10, int i11, String str) {
-        this.internalCode = i10;
-        this.externalCode = i11;
+    ErrorEnum(int i7, int i10, String str) {
+        this.internalCode = i7;
+        this.externalCode = i10;
         this.message = str;
     }
 
-    public static ErrorEnum fromCode(int i10) {
-        return ENUM_MAPPER.get(i10, ERROR_UNKNOWN);
+    public static ErrorEnum fromCode(int i7) {
+        return ENUM_MAPPER.get(i7, ERROR_UNKNOWN);
     }
 
     public int getExternalCode() {

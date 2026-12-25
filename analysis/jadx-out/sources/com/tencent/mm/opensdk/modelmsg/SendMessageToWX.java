@@ -1,10 +1,10 @@
 package com.tencent.mm.opensdk.modelmsg;
 
 import android.os.Bundle;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.tencent.mm.opensdk.modelbase.BaseReq;
 import com.tencent.mm.opensdk.modelbase.BaseResp;
 import com.tencent.mm.opensdk.utils.Log;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes2.dex */
 public class SendMessageToWX {
@@ -54,13 +54,13 @@ public class SendMessageToWX {
                 if (wXMediaMessage.mediaObject.type() == 6 && this.scene == 2) {
                     ((WXFileObject) this.message.mediaObject).setContentLengthLimit(FAV_CONTENT_LENGTH_LIMIT);
                 }
-                int i10 = this.scene;
-                if (i10 == 3 && this.userOpenId == null) {
+                int i7 = this.scene;
+                if (i7 == 3 && this.userOpenId == null) {
                     str = "Send specifiedContact userOpenId can not be null.";
-                } else if (i10 == 3 && this.openId == null) {
+                } else if (i7 == 3 && this.openId == null) {
                     str = "Send specifiedContact openid can not be null.";
                 } else {
-                    if (i10 != 4) {
+                    if (i7 != 4) {
                         return this.message.checkArgs();
                     }
                     if (this.sceneDataObject != null) {
@@ -89,7 +89,7 @@ public class SendMessageToWX {
                     this.sceneDataObject = iWXSceneDataObject;
                     iWXSceneDataObject.unserialize(bundle);
                 } catch (Exception e5) {
-                    c0.y(e5, c0.k("get WXSceneDataObject from bundle failed: unknown ident ", string, ", ex = "), TAG);
+                    e.y(e5, e.j("get WXSceneDataObject from bundle failed: unknown ident ", string, ", ex = "), TAG);
                 }
             }
         }

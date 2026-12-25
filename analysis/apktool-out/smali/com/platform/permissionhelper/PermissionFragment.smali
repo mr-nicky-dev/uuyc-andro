@@ -1,10 +1,10 @@
 .class public final Lcom/platform/permissionhelper/PermissionFragment;
 .super Landroidx/fragment/app/Fragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public b:LM3/J;
+.field public b:LBg/l;
 
 .field public final c:Lf/b;
 
@@ -31,14 +31,14 @@
     .line 8
     .line 9
     .line 10
-    new-instance v1, LD9/U0;
+    new-instance v1, LE9/S0;
 
     .line 11
     .line 12
     const/4 v2, 0x3
 
     .line 13
-    invoke-direct {v1, v2, p0}, LD9/U0;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p0}, LE9/S0;-><init>(ILjava/lang/Object;)V
 
     .line 14
     .line 15
@@ -55,7 +55,7 @@
 
     .line 21
     .line 22
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 23
     .line 24

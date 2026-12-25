@@ -1,109 +1,32 @@
 .class public final LAf/k;
-.super LAf/X;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lag/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public a:[C
-
-.field public b:I
+# static fields
+.field public static final b:LAf/k;
 
 
-# virtual methods
-.method public final a()Ljava/lang/Object;
+# direct methods
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    iget-object v0, p0, LAf/k;->a:[C
+    new-instance v0, LAf/k;
 
     .line 2
     .line 3
-    iget v1, p0, LAf/k;->b:I
+    const/4 v1, 0x1
 
     .line 4
-    .line 5
-    invoke-static {v0, v1}, Ljava/util/Arrays;->copyOf([CI)[C
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v0
-
-    .line 9
-    const-string v1, "copyOf(...)"
-
-    .line 10
-    .line 11
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-object v0
-.end method
-
-.method public final b(I)V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, LAf/k;->a:[C
-
-    .line 2
-    .line 3
-    array-length v1, v0
-
-    .line 4
-    if-ge v1, p1, :cond_1
+    invoke-direct {v0, v1}, Lag/a;-><init>(I)V
 
     .line 5
     .line 6
-    array-length v1, v0
-
     .line 7
-    mul-int/lit8 v1, v1, 0x2
+    sput-object v0, LAf/k;->b:LAf/k;
 
     .line 8
     .line 9
-    if-ge p1, v1, :cond_0
-
-    .line 10
-    .line 11
-    move p1, v1
-
-    .line 12
-    :cond_0
-    invoke-static {v0, p1}, Ljava/util/Arrays;->copyOf([CI)[C
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object p1
-
-    .line 16
-    const-string v0, "copyOf(...)"
-
-    .line 17
-    .line 18
-    invoke-static {p1, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 19
-    .line 20
-    .line 21
-    iput-object p1, p0, LAf/k;->a:[C
-
-    .line 22
-    .line 23
-    :cond_1
     return-void
-.end method
-
-.method public final d()I
-    .locals 1
-
-    .line 1
-    iget v0, p0, LAf/k;->b:I
-
-    .line 2
-    .line 3
-    return v0
 .end method

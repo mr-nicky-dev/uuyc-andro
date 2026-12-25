@@ -1,390 +1,233 @@
-.class public final Lg9/x;
-.super LEe/i;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements LNe/g;
+.class public final enum Lg9/x;
+.super Ljava/lang/Enum;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final synthetic a:I
+# static fields
+.field public static final enum a:Lg9/x;
 
-.field public synthetic b:Ljava/util/List;
+.field public static final enum b:Lg9/x;
 
-.field public synthetic c:Ljava/util/List;
+.field public static final enum c:Lg9/x;
+
+.field public static final enum d:Lg9/x;
+
+.field public static final enum e:Lg9/x;
+
+.field public static final enum f:Lg9/x;
+
+.field public static final enum g:Lg9/x;
+
+.field public static final synthetic h:[Lg9/x;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILCe/d;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 9
 
     .line 1
-    iput p3, p0, Lg9/x;->a:I
+    new-instance v0, Lg9/x;
 
     .line 2
     .line 3
-    invoke-direct {p0, p1, p2}, LEe/i;-><init>(ILCe/d;)V
+    const-string v1, "NO_LAGGING"
 
     .line 4
     .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lg9/x;->a:I
-
-    .line 2
-    .line 3
-    check-cast p1, Ljava/util/List;
-
-    .line 4
-    .line 5
-    check-cast p2, Ljava/util/List;
-
-    .line 6
-    .line 7
-    check-cast p3, LCe/d;
-
-    .line 8
-    .line 9
-    packed-switch v0, :pswitch_data_0
-
-    .line 10
-    .line 11
-    .line 12
-    new-instance v0, Lg9/x;
-
-    .line 13
-    .line 14
-    const/4 v1, 0x3
-
-    .line 15
-    const/4 v2, 0x2
-
-    .line 16
-    invoke-direct {v0, v1, p3, v2}, Lg9/x;-><init>(ILCe/d;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    check-cast p1, Ljava/util/List;
-
-    .line 20
-    .line 21
-    iput-object p1, v0, Lg9/x;->b:Ljava/util/List;
-
-    .line 22
-    .line 23
-    check-cast p2, Ljava/util/List;
-
-    .line 24
-    .line 25
-    iput-object p2, v0, Lg9/x;->c:Ljava/util/List;
-
-    .line 26
-    .line 27
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 28
-    .line 29
-    invoke-virtual {v0, p1}, Lg9/x;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object p1
-
-    .line 33
-    return-object p1
-
-    .line 34
-    :pswitch_0
-    new-instance v0, Lg9/x;
-
-    .line 35
-    .line 36
-    const/4 v1, 0x3
-
-    .line 37
-    const/4 v2, 0x1
-
-    .line 38
-    invoke-direct {v0, v1, p3, v2}, Lg9/x;-><init>(ILCe/d;I)V
-
-    .line 39
-    .line 40
-    .line 41
-    check-cast p1, Ljava/util/List;
-
-    .line 42
-    .line 43
-    iput-object p1, v0, Lg9/x;->b:Ljava/util/List;
-
-    .line 44
-    .line 45
-    check-cast p2, Ljava/util/List;
-
-    .line 46
-    .line 47
-    iput-object p2, v0, Lg9/x;->c:Ljava/util/List;
-
-    .line 48
-    .line 49
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 50
-    .line 51
-    invoke-virtual {v0, p1}, Lg9/x;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 52
-    .line 53
-    .line 54
-    move-result-object p1
-
-    .line 55
-    return-object p1
-
-    .line 56
-    :pswitch_1
-    new-instance v0, Lg9/x;
-
-    .line 57
-    .line 58
-    const/4 v1, 0x3
-
-    .line 59
     const/4 v2, 0x0
 
-    .line 60
-    invoke-direct {v0, v1, p3, v2}, Lg9/x;-><init>(ILCe/d;I)V
-
-    .line 61
-    .line 62
-    .line 63
-    check-cast p1, Ljava/util/List;
-
-    .line 64
-    .line 65
-    iput-object p1, v0, Lg9/x;->b:Ljava/util/List;
-
-    .line 66
-    .line 67
-    check-cast p2, Ljava/util/List;
-
-    .line 68
-    .line 69
-    iput-object p2, v0, Lg9/x;->c:Ljava/util/List;
-
-    .line 70
-    .line 71
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 72
-    .line 73
-    invoke-virtual {v0, p1}, Lg9/x;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 74
-    .line 75
-    .line 76
-    move-result-object p1
-
-    .line 77
-    return-object p1
-
-    .line 78
-    nop
-
-    .line 79
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lg9/x;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
     .line 6
-    iget-object v0, p0, Lg9/x;->b:Ljava/util/List;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
-    check-cast v0, Ljava/util/List;
-
     .line 9
+    sput-object v0, Lg9/x;->a:Lg9/x;
+
     .line 10
-    iget-object v1, p0, Lg9/x;->c:Ljava/util/List;
-
     .line 11
+    new-instance v1, Lg9/x;
+
     .line 12
-    check-cast v1, Ljava/util/List;
-
     .line 13
-    .line 14
-    sget-object v2, LDe/a;->a:LDe/a;
+    const-string v2, "NETWORK_LAGGING_HIGH_SETTING"
 
+    .line 14
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    invoke-static {p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
     .line 19
-    check-cast v0, Ljava/util/Collection;
+    sput-object v1, Lg9/x;->b:Lg9/x;
 
     .line 20
     .line 21
-    check-cast v1, Ljava/lang/Iterable;
+    new-instance v2, Lg9/x;
 
     .line 22
     .line 23
-    invoke-static {v1, v0}, Lze/l;->C0(Ljava/lang/Iterable;Ljava/util/Collection;)Ljava/util/ArrayList;
+    const-string v3, "NETWORK_LAGGING"
 
     .line 24
     .line 25
+    const/4 v4, 0x2
+
     .line 26
-    move-result-object p1
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 27
-    return-object p1
-
     .line 28
-    :pswitch_0
-    iget-object v0, p0, Lg9/x;->b:Ljava/util/List;
-
     .line 29
+    sput-object v2, Lg9/x;->c:Lg9/x;
+
     .line 30
-    check-cast v0, Ljava/util/List;
-
     .line 31
+    new-instance v3, Lg9/x;
+
     .line 32
-    iget-object v1, p0, Lg9/x;->c:Ljava/util/List;
-
     .line 33
-    .line 34
-    check-cast v1, Ljava/util/List;
+    const-string v4, "PERFORMANCE_LAGGING_HIGH_SETTING"
 
+    .line 34
     .line 35
+    const/4 v5, 0x3
+
     .line 36
-    sget-object v2, LDe/a;->a:LDe/a;
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 37
     .line 38
-    invoke-static {p1}, Lm5/b;->R(Ljava/lang/Object;)V
-
     .line 39
+    sput-object v3, Lg9/x;->d:Lg9/x;
+
     .line 40
     .line 41
-    sget-object p1, Lze/s;->a:Lze/s;
+    new-instance v4, Lg9/x;
 
     .line 42
     .line 43
-    if-nez v0, :cond_0
+    const-string v5, "PERFORMANCE_LAGGING_SOFTWARE_ENCODER"
 
     .line 44
     .line 45
-    move-object v0, p1
+    const/4 v6, 0x4
 
     .line 46
-    :cond_0
-    check-cast v0, Ljava/util/Collection;
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 47
     .line 48
-    if-nez v1, :cond_1
-
     .line 49
-    .line 50
-    move-object v1, p1
+    sput-object v4, Lg9/x;->e:Lg9/x;
 
+    .line 50
     .line 51
-    :cond_1
-    check-cast v1, Ljava/lang/Iterable;
+    new-instance v5, Lg9/x;
 
     .line 52
     .line 53
-    invoke-static {v1, v0}, Lze/l;->C0(Ljava/lang/Iterable;Ljava/util/Collection;)Ljava/util/ArrayList;
+    const-string v6, "PERFORMANCE_LAGGING_CONTROLLER_DECODING"
 
     .line 54
     .line 55
+    const/4 v7, 0x5
+
     .line 56
-    move-result-object p1
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 57
-    return-object p1
-
     .line 58
-    :pswitch_1
-    iget-object v0, p0, Lg9/x;->b:Ljava/util/List;
-
     .line 59
+    sput-object v5, Lg9/x;->f:Lg9/x;
+
     .line 60
-    check-cast v0, Ljava/util/List;
-
     .line 61
+    new-instance v6, Lg9/x;
+
     .line 62
-    iget-object v1, p0, Lg9/x;->c:Ljava/util/List;
-
     .line 63
-    .line 64
-    check-cast v1, Ljava/util/List;
+    const-string v7, "PERFORMANCE_LAGGING_CONTROLLED"
 
+    .line 64
     .line 65
+    const/4 v8, 0x6
+
     .line 66
-    sget-object v2, LDe/a;->a:LDe/a;
+    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 67
     .line 68
-    invoke-static {p1}, Lm5/b;->R(Ljava/lang/Object;)V
-
     .line 69
+    sput-object v6, Lg9/x;->g:Lg9/x;
+
     .line 70
     .line 71
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    filled-new-array/range {v0 .. v6}, [Lg9/x;
 
     .line 72
     .line 73
     .line 74
-    move-result p1
+    move-result-object v0
 
     .line 75
-    xor-int/lit8 p1, p1, 0x1
+    sput-object v0, Lg9/x;->h:[Lg9/x;
 
     .line 76
     .line 77
-    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+    invoke-static {v0}, LF/h;->t([Ljava/lang/Enum;)LHe/b;
 
     .line 78
     .line 79
     .line 80
-    move-result-object p1
+    return-void
+.end method
 
-    .line 81
-    return-object p1
+.method public static valueOf(Ljava/lang/String;)Lg9/x;
+    .locals 1
 
-    .line 82
-    nop
+    .line 1
+    const-class v0, Lg9/x;
 
-    .line 83
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Lg9/x;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[Lg9/x;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lg9/x;->h:[Lg9/x;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [Lg9/x;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/view/ScrollBallRollerView;
 .super Landroidx/constraintlayout/widget/ConstraintLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field public final s:LCc/e;
+.field public final s:LEc/e;
 
 .field public final t:I
 
@@ -18,7 +18,7 @@
 
 .field public w:Landroid/graphics/PointF;
 
-.field public x:LQ9/B;
+.field public x:LS9/B;
 
 
 # direct methods
@@ -30,7 +30,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -40,7 +40,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-static {p0}, Lba/n;->l(Landroid/view/ViewGroup;)Landroid/view/LayoutInflater;
+    invoke-static {p0}, Lda/o;->l(Landroid/view/ViewGroup;)Landroid/view/LayoutInflater;
 
     .line 10
     .line 11
@@ -63,7 +63,7 @@
     .line 20
     .line 21
     .line 22
-    invoke-static {p0, p1}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p0, p1}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 23
     .line 24
@@ -84,7 +84,7 @@
     .line 31
     .line 32
     .line 33
-    invoke-static {p0, p1}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p0, p1}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 34
     .line 35
@@ -100,19 +100,19 @@
 
     .line 40
     .line 41
-    new-instance p1, LCc/e;
+    new-instance p1, LEc/e;
 
     .line 42
     .line 43
     const/4 v1, 0x3
 
     .line 44
-    invoke-direct {p1, p0, p2, v0, v1}, LCc/e;-><init>(Landroid/view/View;Landroid/view/View;Landroid/view/View;I)V
+    invoke-direct {p1, p0, p2, v0, v1}, LEc/e;-><init>(Landroid/view/View;Landroid/view/View;Landroid/view/View;I)V
 
     .line 45
     .line 46
     .line 47
-    iput-object p1, p0, Lcom/remote/app/ui/view/ScrollBallRollerView;->s:LCc/e;
+    iput-object p1, p0, Lcom/remote/app/ui/view/ScrollBallRollerView;->s:LEc/e;
 
     .line 48
     .line 49
@@ -120,7 +120,7 @@
 
     .line 50
     .line 51
-    invoke-static {p1}, Lm5/e;->E(I)I
+    invoke-static {p1}, LD5/a;->D(I)I
 
     .line 52
     .line 53
@@ -132,7 +132,7 @@
 
     .line 56
     .line 57
-    invoke-static {p1}, Lm5/e;->E(I)I
+    invoke-static {p1}, LD5/a;->D(I)I
 
     .line 58
     .line 59
@@ -153,14 +153,14 @@
 
     .line 67
     .line 68
-    new-instance p1, LQ9/f;
+    new-instance p1, LS9/f;
 
     .line 69
     .line 70
     const/4 p2, 0x1
 
     .line 71
-    invoke-direct {p1, p2, p0}, LQ9/f;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, p2, p0}, LS9/f;-><init>(ILjava/lang/Object;)V
 
     .line 72
     .line 73
@@ -220,11 +220,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/ScrollBallRollerView;->s:LCc/e;
+    iget-object v0, p0, Lcom/remote/app/ui/view/ScrollBallRollerView;->s:LEc/e;
 
     .line 2
     .line 3
-    iget-object v0, v0, LCc/e;->b:Landroid/view/View;
+    iget-object v0, v0, LEc/e;->b:Landroid/view/View;
 
     .line 4
     .line 5
@@ -236,7 +236,7 @@
 
     .line 8
     .line 9
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -244,22 +244,22 @@
     return-object v0
 .end method
 
-.method public final getScrollRollerCallback()LQ9/B;
+.method public final getScrollRollerCallback()LS9/B;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/ScrollBallRollerView;->x:LQ9/B;
+    iget-object v0, p0, Lcom/remote/app/ui/view/ScrollBallRollerView;->x:LS9/B;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final setScrollRollerCallback(LQ9/B;)V
+.method public final setScrollRollerCallback(LS9/B;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/view/ScrollBallRollerView;->x:LQ9/B;
+    iput-object p1, p0, Lcom/remote/app/ui/view/ScrollBallRollerView;->x:LS9/B;
 
     .line 2
     .line 3

@@ -1,35 +1,35 @@
 package io.sentry.android.core.internal.util;
 
-import io.sentry.C2109q;
+import io.sentry.C2112q;
 import java.io.File;
 import java.io.IOException;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class e {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final e f38287c = new e();
+    public static final e f38579c = new e();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final io.sentry.util.a f38288a = new io.sentry.util.a();
+    public final io.sentry.util.a f38580a = new io.sentry.util.a();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final ArrayList f38289b = new ArrayList();
+    public final ArrayList f38581b = new ArrayList();
 
     public final ArrayList a() {
-        ArrayList arrayList = this.f38289b;
-        C2109q c2109qA = this.f38288a.a();
+        ArrayList arrayList = this.f38581b;
+        C2112q c2112qA = this.f38580a.a();
         try {
             if (!arrayList.isEmpty()) {
-                c2109qA.close();
+                c2112qA.close();
                 return arrayList;
             }
             File[] fileArrListFiles = new File("/sys/devices/system/cpu").listFiles();
             if (fileArrListFiles == null) {
                 ArrayList arrayList2 = new ArrayList();
-                c2109qA.close();
+                c2112qA.close();
                 return arrayList2;
             }
             for (File file : fileArrListFiles) {
@@ -37,20 +37,20 @@ public final class e {
                     File file2 = new File(file, "cpufreq/cpuinfo_max_freq");
                     if (file2.exists() && file2.canRead()) {
                         try {
-                            String strB0 = U3.f.b0(file2);
-                            if (strB0 != null) {
-                                arrayList.add(Integer.valueOf((int) (Long.parseLong(strB0.trim()) / 1000)));
+                            String strZ0 = android.support.v4.media.session.f.z0(file2);
+                            if (strZ0 != null) {
+                                arrayList.add(Integer.valueOf((int) (Long.parseLong(strZ0.trim()) / 1000)));
                             }
                         } catch (IOException | NumberFormatException unused) {
                         }
                     }
                 }
             }
-            c2109qA.close();
+            c2112qA.close();
             return arrayList;
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }

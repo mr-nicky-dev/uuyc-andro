@@ -2,38 +2,38 @@ package T1;
 
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class h {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final X1.g f12946a;
+    public final X1.g f13446a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public p182m8.b f12947b;
+    public I4.c f13447b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f12948c;
+    public int f13448c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final ArrayList f12949d;
+    public final ArrayList f13449d;
 
     public h() {
         new ArrayList();
-        this.f12946a = new X1.g(new char[0]);
-        this.f12948c = 0;
-        this.f12949d = new ArrayList();
+        this.f13446a = new X1.g(new char[0]);
+        this.f13448c = 0;
+        this.f13449d = new ArrayList();
     }
 
     public final c a() {
-        int i10 = this.f12948c;
-        this.f12948c = i10 + 1;
-        ArrayList arrayList = this.f12949d;
-        c cVar = (c) p370ze.l.r0(i10, arrayList);
+        int i7 = this.f13448c;
+        this.f13448c = i7 + 1;
+        ArrayList arrayList = this.f13449d;
+        c cVar = (c) Be.m.A0(i7, arrayList);
         if (cVar != null) {
             return cVar;
         }
-        c cVar2 = new c(Integer.valueOf(this.f12948c));
+        c cVar2 = new c(Integer.valueOf(this.f13448c));
         arrayList.add(cVar2);
         return cVar2;
     }
@@ -45,10 +45,10 @@ public final class h {
         if (!(obj instanceof h)) {
             return false;
         }
-        return Oe.k.a(this.f12946a, ((h) obj).f12946a);
+        return Qe.k.a(this.f13446a, ((h) obj).f13446a);
     }
 
     public final int hashCode() {
-        return this.f12946a.hashCode();
+        return this.f13446a.hashCode();
     }
 }

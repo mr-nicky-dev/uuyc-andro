@@ -15,7 +15,7 @@ import javax.crypto.NoSuchPaddingException;
 public class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static String f22660a = "RSA/ECB/PKCS1Padding";
+    private static String f21891a = "RSA/ECB/PKCS1Padding";
 
     public static String a(String str, RSAPublicKey rSAPublicKey) {
         try {
@@ -35,7 +35,7 @@ public class b {
             throw new Exception(d.a(new byte[]{-17, -128, -86, -17, -91, -116, -17, -113, -90, -29, -104, -81, -18, -78, -80, -19, -93, -80, 38, 42, -30, -91, -67, -30, -92, -76, -19, -73, -92}));
         }
         try {
-            Cipher cipher = Cipher.getInstance(f22660a);
+            Cipher cipher = Cipher.getInstance(f21891a);
             cipher.init(1, rSAPublicKey);
             return cipher.doFinal(bArr);
         } catch (InvalidKeyException unused) {

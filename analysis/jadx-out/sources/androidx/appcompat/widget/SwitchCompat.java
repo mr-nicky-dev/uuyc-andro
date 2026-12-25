@@ -29,9 +29,10 @@ import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.CompoundButton;
 import androidx.core.content.ContextCompat;
+import androidx.leanback.widget.AbstractC1210f0;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SwitchCompat extends CompoundButton {
     private static final String ACCESSIBILITY_EVENT_CLASS_NAME = "android.widget.Switch";
@@ -42,7 +43,7 @@ public class SwitchCompat extends CompoundButton {
     private static final int TOUCH_MODE_DOWN = 1;
     private static final int TOUCH_MODE_DRAGGING = 2;
     private static final int TOUCH_MODE_IDLE = 0;
-    private C1114s mAppCompatEmojiTextHelper;
+    private C1146s mAppCompatEmojiTextHelper;
     private L0 mEmojiCompatInitCallback;
     private boolean mEnforceSwitchWidth;
     private boolean mHasThumbTint;
@@ -161,13 +162,13 @@ public class SwitchCompat extends CompoundButton {
     }
 
     private CharSequence doTransformForOnOffText(CharSequence charSequence) {
-        TransformationMethod transformationMethodD = ((p000a.a) getEmojiTextViewHelper().f18109b.f13346a).D(this.mSwitchTransformationMethod);
-        return transformationMethodD != null ? transformationMethodD.getTransformation(charSequence, this) : charSequence;
+        TransformationMethod transformationMethodV = ((AbstractC1210f0) getEmojiTextViewHelper().f18648b.f41418b).V(this.mSwitchTransformationMethod);
+        return transformationMethodV != null ? transformationMethodV.getTransformation(charSequence, this) : charSequence;
     }
 
-    private C1114s getEmojiTextViewHelper() {
+    private C1146s getEmojiTextViewHelper() {
         if (this.mAppCompatEmojiTextHelper == null) {
-            this.mAppCompatEmojiTextHelper = new C1114s(this);
+            this.mAppCompatEmojiTextHelper = new C1146s(this);
         }
         return this.mAppCompatEmojiTextHelper;
     }
@@ -177,7 +178,7 @@ public class SwitchCompat extends CompoundButton {
     }
 
     private int getThumbOffset() {
-        boolean z = d1.f18046a;
+        boolean z = d1.f18585a;
         return (int) (((getLayoutDirection() == 1 ? 1.0f - this.mThumbPosition : this.mThumbPosition) * getThumbScrollRange()) + 0.5f);
     }
 
@@ -189,7 +190,7 @@ public class SwitchCompat extends CompoundButton {
         Rect rect = this.mTempRect;
         drawable.getPadding(rect);
         Drawable drawable2 = this.mThumbDrawable;
-        Rect rectB = drawable2 != null ? AbstractC1082b0.b(drawable2) : AbstractC1082b0.f18037c;
+        Rect rectB = drawable2 != null ? AbstractC1114b0.b(drawable2) : AbstractC1114b0.f18576c;
         return ((((this.mSwitchWidth - this.mThumbWidth) - rect.left) - rect.right) - rectB.left) - rectB.right;
     }
 
@@ -199,13 +200,13 @@ public class SwitchCompat extends CompoundButton {
         }
         int thumbOffset = getThumbOffset();
         this.mThumbDrawable.getPadding(this.mTempRect);
-        int i10 = this.mSwitchTop;
-        int i11 = this.mTouchSlop;
-        int i12 = i10 - i11;
-        int i13 = (this.mSwitchLeft + thumbOffset) - i11;
-        int i14 = this.mThumbWidth + i13;
+        int i7 = this.mSwitchTop;
+        int i10 = this.mTouchSlop;
+        int i11 = i7 - i10;
+        int i12 = (this.mSwitchLeft + thumbOffset) - i10;
+        int i13 = this.mThumbWidth + i12;
         Rect rect = this.mTempRect;
-        return f10 > ((float) i13) && f10 < ((float) (((i14 + rect.left) + rect.right) + i11)) && f11 > ((float) i12) && f11 < ((float) (this.mSwitchBottom + i11));
+        return f10 > ((float) i12) && f10 < ((float) (((i13 + rect.left) + rect.right) + i10)) && f11 > ((float) i11) && f11 < ((float) (this.mSwitchBottom + i10));
     }
 
     private Layout makeLayout(CharSequence charSequence) {
@@ -219,8 +220,8 @@ public class SwitchCompat extends CompoundButton {
             if (string == null) {
                 string = getResources().getString(com.netease.uuremote.R.string.abc_capital_off);
             }
-            WeakHashMap weakHashMap = p306v2.Q.f47586a;
-            new p306v2.D(com.netease.uuremote.R.id.tag_state_description, CharSequence.class, 64, 30, 2).f(this, string);
+            WeakHashMap weakHashMap = p305v2.O.f47660a;
+            new p305v2.B(com.netease.uuremote.R.id.tag_state_description, CharSequence.class, 64, 30, 2).f(this, string);
         }
     }
 
@@ -230,21 +231,21 @@ public class SwitchCompat extends CompoundButton {
             if (string == null) {
                 string = getResources().getString(com.netease.uuremote.R.string.abc_capital_on);
             }
-            WeakHashMap weakHashMap = p306v2.Q.f47586a;
-            new p306v2.D(com.netease.uuremote.R.id.tag_state_description, CharSequence.class, 64, 30, 2).f(this, string);
+            WeakHashMap weakHashMap = p305v2.O.f47660a;
+            new p305v2.B(com.netease.uuremote.R.id.tag_state_description, CharSequence.class, 64, 30, 2).f(this, string);
         }
     }
 
-    private void setSwitchTypefaceByIndex(int i10, int i11) {
+    private void setSwitchTypefaceByIndex(int i7, int i10) {
         Typeface typeface;
-        if (i10 == 1) {
+        if (i7 == 1) {
             typeface = Typeface.SANS_SERIF;
-        } else if (i10 != 2) {
-            typeface = i10 != 3 ? null : Typeface.MONOSPACE;
+        } else if (i7 != 2) {
+            typeface = i7 != 3 ? null : Typeface.MONOSPACE;
         } else {
             typeface = Typeface.SERIF;
         }
-        setSwitchTypeface(typeface, i11);
+        setSwitchTypeface(typeface, i10);
     }
 
     private void setTextOffInternal(CharSequence charSequence) {
@@ -266,7 +267,7 @@ public class SwitchCompat extends CompoundButton {
     }
 
     private void setupEmojiCompatLoadCallback() {
-        if (this.mEmojiCompatInitCallback == null && ((p000a.a) this.mAppCompatEmojiTextHelper.f18109b.f13346a).t() && H2.k.d()) {
+        if (this.mEmojiCompatInitCallback == null && ((AbstractC1210f0) this.mAppCompatEmojiTextHelper.f18648b.f41418b).J() && H2.k.d()) {
             H2.k kVarA = H2.k.a();
             int iC = kVarA.c();
             if (iC == 3 || iC == 0) {
@@ -286,7 +287,7 @@ public class SwitchCompat extends CompoundButton {
             this.mVelocityTracker.computeCurrentVelocity(1000);
             float xVelocity = this.mVelocityTracker.getXVelocity();
             if (Math.abs(xVelocity) > this.mMinFlingVelocity) {
-                boolean z2 = d1.f18046a;
+                boolean z2 = d1.f18585a;
                 if (getLayoutDirection() != 1 ? xVelocity <= 0.0f : xVelocity >= 0.0f) {
                     targetCheckedState = false;
                 }
@@ -305,55 +306,55 @@ public class SwitchCompat extends CompoundButton {
 
     @Override // android.view.View
     public void draw(Canvas canvas) {
+        int i7;
         int i10;
-        int i11;
         Rect rect = this.mTempRect;
-        int i12 = this.mSwitchLeft;
-        int i13 = this.mSwitchTop;
-        int i14 = this.mSwitchRight;
-        int i15 = this.mSwitchBottom;
-        int thumbOffset = getThumbOffset() + i12;
+        int i11 = this.mSwitchLeft;
+        int i12 = this.mSwitchTop;
+        int i13 = this.mSwitchRight;
+        int i14 = this.mSwitchBottom;
+        int thumbOffset = getThumbOffset() + i11;
         Drawable drawable = this.mThumbDrawable;
-        Rect rectB = drawable != null ? AbstractC1082b0.b(drawable) : AbstractC1082b0.f18037c;
+        Rect rectB = drawable != null ? AbstractC1114b0.b(drawable) : AbstractC1114b0.f18576c;
         Drawable drawable2 = this.mTrackDrawable;
         if (drawable2 != null) {
             drawable2.getPadding(rect);
-            int i16 = rect.left;
-            thumbOffset += i16;
+            int i15 = rect.left;
+            thumbOffset += i15;
             if (rectB != null) {
-                int i17 = rectB.left;
-                if (i17 > i16) {
-                    i12 += i17 - i16;
+                int i16 = rectB.left;
+                if (i16 > i15) {
+                    i11 += i16 - i15;
                 }
-                int i18 = rectB.top;
-                int i19 = rect.top;
-                i10 = i18 > i19 ? (i18 - i19) + i13 : i13;
-                int i20 = rectB.right;
-                int i21 = rect.right;
-                if (i20 > i21) {
-                    i14 -= i20 - i21;
+                int i17 = rectB.top;
+                int i18 = rect.top;
+                i7 = i17 > i18 ? (i17 - i18) + i12 : i12;
+                int i19 = rectB.right;
+                int i20 = rect.right;
+                if (i19 > i20) {
+                    i13 -= i19 - i20;
                 }
-                int i22 = rectB.bottom;
-                int i23 = rect.bottom;
-                if (i22 > i23) {
-                    i11 = i15 - (i22 - i23);
+                int i21 = rectB.bottom;
+                int i22 = rect.bottom;
+                if (i21 > i22) {
+                    i10 = i14 - (i21 - i22);
                 }
-                this.mTrackDrawable.setBounds(i12, i10, i14, i11);
+                this.mTrackDrawable.setBounds(i11, i7, i13, i10);
             } else {
-                i10 = i13;
+                i7 = i12;
             }
-            i11 = i15;
-            this.mTrackDrawable.setBounds(i12, i10, i14, i11);
+            i10 = i14;
+            this.mTrackDrawable.setBounds(i11, i7, i13, i10);
         }
         Drawable drawable3 = this.mThumbDrawable;
         if (drawable3 != null) {
             drawable3.getPadding(rect);
-            int i24 = thumbOffset - rect.left;
-            int i25 = thumbOffset + this.mThumbWidth + rect.right;
-            this.mThumbDrawable.setBounds(i24, i13, i25, i15);
+            int i23 = thumbOffset - rect.left;
+            int i24 = thumbOffset + this.mThumbWidth + rect.right;
+            this.mThumbDrawable.setBounds(i23, i12, i24, i14);
             Drawable background = getBackground();
             if (background != null) {
-                background.setHotspotBounds(i24, i13, i25, i15);
+                background.setHotspotBounds(i23, i12, i24, i14);
             }
         }
         super.draw(canvas);
@@ -389,7 +390,7 @@ public class SwitchCompat extends CompoundButton {
 
     @Override // android.widget.CompoundButton, android.widget.TextView
     public int getCompoundPaddingLeft() {
-        boolean z = d1.f18046a;
+        boolean z = d1.f18585a;
         if (getLayoutDirection() != 1) {
             return super.getCompoundPaddingLeft();
         }
@@ -399,7 +400,7 @@ public class SwitchCompat extends CompoundButton {
 
     @Override // android.widget.CompoundButton, android.widget.TextView
     public int getCompoundPaddingRight() {
-        boolean z = d1.f18046a;
+        boolean z = d1.f18585a;
         if (getLayoutDirection() == 1) {
             return super.getCompoundPaddingRight();
         }
@@ -409,7 +410,7 @@ public class SwitchCompat extends CompoundButton {
 
     @Override // android.widget.TextView
     public ActionMode.Callback getCustomSelectionActionModeCallback() {
-        return M3.w.z0(super.getCustomSelectionActionModeCallback());
+        return M3.u.M(super.getCustomSelectionActionModeCallback());
     }
 
     public boolean getShowText() {
@@ -469,7 +470,7 @@ public class SwitchCompat extends CompoundButton {
     }
 
     public boolean isEmojiCompatEnabled() {
-        return ((p000a.a) getEmojiTextViewHelper().f18109b.f13346a).t();
+        return ((AbstractC1210f0) getEmojiTextViewHelper().f18648b.f41418b).J();
     }
 
     @Override // android.widget.CompoundButton, android.widget.TextView, android.view.View
@@ -492,8 +493,8 @@ public class SwitchCompat extends CompoundButton {
     }
 
     @Override // android.widget.CompoundButton, android.widget.TextView, android.view.View
-    public int[] onCreateDrawableState(int i10) {
-        int[] iArrOnCreateDrawableState = super.onCreateDrawableState(i10 + 1);
+    public int[] onCreateDrawableState(int i7) {
+        int[] iArrOnCreateDrawableState = super.onCreateDrawableState(i7 + 1);
         if (isChecked()) {
             View.mergeDrawableStates(iArrOnCreateDrawableState, CHECKED_STATE_SET);
         }
@@ -511,16 +512,16 @@ public class SwitchCompat extends CompoundButton {
         } else {
             rect.setEmpty();
         }
-        int i10 = this.mSwitchTop;
-        int i11 = this.mSwitchBottom;
-        int i12 = i10 + rect.top;
-        int i13 = i11 - rect.bottom;
+        int i7 = this.mSwitchTop;
+        int i10 = this.mSwitchBottom;
+        int i11 = i7 + rect.top;
+        int i12 = i10 - rect.bottom;
         Drawable drawable2 = this.mThumbDrawable;
         if (drawable != null) {
             if (!this.mSplitTrack || drawable2 == null) {
                 drawable.draw(canvas);
             } else {
-                Rect rectB = AbstractC1082b0.b(drawable2);
+                Rect rectB = AbstractC1114b0.b(drawable2);
                 drawable2.copyBounds(rect);
                 rect.left += rectB.left;
                 rect.right -= rectB.right;
@@ -548,7 +549,7 @@ public class SwitchCompat extends CompoundButton {
             } else {
                 width = getWidth();
             }
-            canvas.translate((width / 2) - (layout.getWidth() / 2), ((i12 + i13) / 2) - (layout.getHeight() / 2));
+            canvas.translate((width / 2) - (layout.getWidth() / 2), ((i11 + i12) / 2) - (layout.getHeight() / 2));
             layout.draw(canvas);
         }
         canvas.restoreToCount(iSave2);
@@ -589,13 +590,13 @@ public class SwitchCompat extends CompoundButton {
     }
 
     @Override // android.widget.TextView, android.view.View
-    public void onLayout(boolean z, int i10, int i11, int i12, int i13) {
+    public void onLayout(boolean z, int i7, int i10, int i11, int i12) {
         int iMax;
         int width;
         int paddingLeft;
         int height;
         int paddingTop;
-        super.onLayout(z, i10, i11, i12, i13);
+        super.onLayout(z, i7, i10, i11, i12);
         int iMax2 = 0;
         if (this.mThumbDrawable != null) {
             Rect rect = this.mTempRect;
@@ -605,13 +606,13 @@ public class SwitchCompat extends CompoundButton {
             } else {
                 rect.setEmpty();
             }
-            Rect rectB = AbstractC1082b0.b(this.mThumbDrawable);
+            Rect rectB = AbstractC1114b0.b(this.mThumbDrawable);
             iMax = Math.max(0, rectB.left - rect.left);
             iMax2 = Math.max(0, rectB.right - rect.right);
         } else {
             iMax = 0;
         }
-        boolean z2 = d1.f18046a;
+        boolean z2 = d1.f18585a;
         if (getLayoutDirection() == 1) {
             paddingLeft = getPaddingLeft() + iMax;
             width = ((this.mSwitchWidth + paddingLeft) - iMax) - iMax2;
@@ -622,10 +623,10 @@ public class SwitchCompat extends CompoundButton {
         int gravity = getGravity() & 112;
         if (gravity == 16) {
             int height2 = ((getHeight() + getPaddingTop()) - getPaddingBottom()) / 2;
-            int i14 = this.mSwitchHeight;
-            int i15 = height2 - (i14 / 2);
-            height = i14 + i15;
-            paddingTop = i15;
+            int i13 = this.mSwitchHeight;
+            int i14 = height2 - (i13 / 2);
+            height = i13 + i14;
+            paddingTop = i14;
         } else if (gravity != 80) {
             paddingTop = getPaddingTop();
             height = this.mSwitchHeight + paddingTop;
@@ -640,7 +641,7 @@ public class SwitchCompat extends CompoundButton {
     }
 
     @Override // android.widget.TextView, android.view.View
-    public void onMeasure(int i10, int i11) {
+    public void onMeasure(int i7, int i10) {
         int intrinsicWidth;
         int intrinsicHeight;
         int iMax;
@@ -680,7 +681,7 @@ public class SwitchCompat extends CompoundButton {
         int iMax3 = rect.right;
         Drawable drawable3 = this.mThumbDrawable;
         if (drawable3 != null) {
-            Rect rectB = AbstractC1082b0.b(drawable3);
+            Rect rectB = AbstractC1114b0.b(drawable3);
             iMax2 = Math.max(iMax2, rectB.left);
             iMax3 = Math.max(iMax3, rectB.right);
         }
@@ -688,7 +689,7 @@ public class SwitchCompat extends CompoundButton {
         int iMax5 = Math.max(intrinsicHeight2, intrinsicHeight);
         this.mSwitchWidth = iMax4;
         this.mSwitchHeight = iMax5;
-        super.onMeasure(i10, i11);
+        super.onMeasure(i7, i10);
         if (getMeasuredHeight() < iMax5) {
             setMeasuredDimension(getMeasuredWidthAndState(), iMax5);
         }
@@ -728,8 +729,8 @@ public class SwitchCompat extends CompoundButton {
             this.mTouchMode = 0;
             this.mVelocityTracker.clear();
         } else if (actionMasked == 2) {
-            int i10 = this.mTouchMode;
-            if (i10 == 1) {
+            int i7 = this.mTouchMode;
+            if (i7 == 1) {
                 float x11 = motionEvent.getX();
                 float y10 = motionEvent.getY();
                 if (Math.abs(x11 - this.mTouchX) > this.mTouchSlop || Math.abs(y10 - this.mTouchY) > this.mTouchSlop) {
@@ -739,7 +740,7 @@ public class SwitchCompat extends CompoundButton {
                     this.mTouchY = y10;
                     return true;
                 }
-            } else if (i10 == 2) {
+            } else if (i7 == 2) {
                 float x12 = motionEvent.getX();
                 int thumbScrollRange = getThumbScrollRange();
                 float f11 = x12 - this.mTouchX;
@@ -748,7 +749,7 @@ public class SwitchCompat extends CompoundButton {
                 } else {
                     f10 = f11 > 0.0f ? 1.0f : -1.0f;
                 }
-                boolean z = d1.f18046a;
+                boolean z = d1.f18585a;
                 if (getLayoutDirection() == 1) {
                     f10 = -f10;
                 }
@@ -796,7 +797,7 @@ public class SwitchCompat extends CompoundButton {
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(M3.w.B0(callback, this));
+        super.setCustomSelectionActionModeCallback(M3.u.N(callback, this));
     }
 
     public void setEmojiCompatEnabled(boolean z) {
@@ -831,20 +832,20 @@ public class SwitchCompat extends CompoundButton {
         invalidate();
     }
 
-    public void setSwitchMinWidth(int i10) {
-        this.mSwitchMinWidth = i10;
+    public void setSwitchMinWidth(int i7) {
+        this.mSwitchMinWidth = i7;
         requestLayout();
     }
 
-    public void setSwitchPadding(int i10) {
-        this.mSwitchPadding = i10;
+    public void setSwitchPadding(int i7) {
+        this.mSwitchPadding = i7;
         requestLayout();
     }
 
-    public void setSwitchTextAppearance(Context context, int i10) {
+    public void setSwitchTextAppearance(Context context, int i7) {
         ColorStateList colorStateList;
         int resourceId;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(i10, p116i.a.f37232w);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(i7, p119i.a.f37513w);
         if (!typedArrayObtainStyledAttributes.hasValue(3) || (resourceId = typedArrayObtainStyledAttributes.getResourceId(3, 0)) == 0 || (colorStateList = ContextCompat.getColorStateList(context, resourceId)) == null) {
             colorStateList = typedArrayObtainStyledAttributes.getColorStateList(3);
         }
@@ -864,8 +865,8 @@ public class SwitchCompat extends CompoundButton {
         setSwitchTypefaceByIndex(typedArrayObtainStyledAttributes.getInt(1, -1), typedArrayObtainStyledAttributes.getInt(2, -1));
         if (typedArrayObtainStyledAttributes.getBoolean(14, false)) {
             Context context2 = getContext();
-            p160l.a aVar = new p160l.a();
-            aVar.f40833a = context2.getResources().getConfiguration().locale;
+            p159l.a aVar = new p159l.a();
+            aVar.f40557a = context2.getResources().getConfiguration().locale;
             this.mSwitchTransformationMethod = aVar;
         } else {
             this.mSwitchTransformationMethod = null;
@@ -875,17 +876,17 @@ public class SwitchCompat extends CompoundButton {
         typedArrayObtainStyledAttributes.recycle();
     }
 
-    public void setSwitchTypeface(Typeface typeface, int i10) {
-        if (i10 <= 0) {
+    public void setSwitchTypeface(Typeface typeface, int i7) {
+        if (i7 <= 0) {
             this.mTextPaint.setFakeBoldText(false);
             this.mTextPaint.setTextSkewX(0.0f);
             setSwitchTypeface(typeface);
         } else {
-            Typeface typefaceDefaultFromStyle = typeface == null ? Typeface.defaultFromStyle(i10) : Typeface.create(typeface, i10);
+            Typeface typefaceDefaultFromStyle = typeface == null ? Typeface.defaultFromStyle(i7) : Typeface.create(typeface, i7);
             setSwitchTypeface(typefaceDefaultFromStyle);
-            int i11 = (~(typefaceDefaultFromStyle != null ? typefaceDefaultFromStyle.getStyle() : 0)) & i10;
-            this.mTextPaint.setFakeBoldText((i11 & 1) != 0);
-            this.mTextPaint.setTextSkewX((i11 & 2) != 0 ? -0.25f : 0.0f);
+            int i10 = (~(typefaceDefaultFromStyle != null ? typefaceDefaultFromStyle.getStyle() : 0)) & i7;
+            this.mTextPaint.setFakeBoldText((i10 & 1) != 0);
+            this.mTextPaint.setTextSkewX((i10 & 2) != 0 ? -0.25f : 0.0f);
         }
     }
 
@@ -923,12 +924,12 @@ public class SwitchCompat extends CompoundButton {
         invalidate();
     }
 
-    public void setThumbResource(int i10) {
-        setThumbDrawable(p020b5.b.w(getContext(), i10));
+    public void setThumbResource(int i7) {
+        setThumbDrawable(p179m5.a.o(getContext(), i7));
     }
 
-    public void setThumbTextPadding(int i10) {
-        this.mThumbTextPadding = i10;
+    public void setThumbTextPadding(int i7) {
+        this.mThumbTextPadding = i7;
         requestLayout();
     }
 
@@ -956,8 +957,8 @@ public class SwitchCompat extends CompoundButton {
         requestLayout();
     }
 
-    public void setTrackResource(int i10) {
-        setTrackDrawable(p020b5.b.w(getContext(), i10));
+    public void setTrackResource(int i7) {
+        setTrackDrawable(p179m5.a.o(getContext(), i7));
     }
 
     public void setTrackTintList(ColorStateList colorStateList) {
@@ -986,8 +987,8 @@ public class SwitchCompat extends CompoundButton {
         this(context, attributeSet, com.netease.uuremote.R.attr.switchStyle);
     }
 
-    public SwitchCompat(Context context, AttributeSet attributeSet, int i10) {
-        super(context, attributeSet, i10);
+    public SwitchCompat(Context context, AttributeSet attributeSet, int i7) {
+        super(context, attributeSet, i7);
         this.mThumbTintList = null;
         this.mThumbTintMode = null;
         this.mHasThumbTint = false;
@@ -1003,19 +1004,19 @@ public class SwitchCompat extends CompoundButton {
         TextPaint textPaint = new TextPaint(1);
         this.mTextPaint = textPaint;
         textPaint.density = getResources().getDisplayMetrics().density;
-        int[] iArr = p116i.a.f37231v;
-        p239q5.d dVarR = p239q5.d.r(context, attributeSet, iArr, i10);
-        TypedArray typedArray = (TypedArray) dVarR.f43497c;
-        p306v2.Q.m(this, context, iArr, attributeSet, typedArray, i10);
-        Drawable drawableM = dVarR.m(2);
-        this.mThumbDrawable = drawableM;
-        if (drawableM != null) {
-            drawableM.setCallback(this);
+        int[] iArr = p119i.a.f37512v;
+        p237q5.d dVarQ = p237q5.d.q(context, attributeSet, iArr, i7);
+        TypedArray typedArray = (TypedArray) dVarQ.f43969b;
+        p305v2.O.m(this, context, iArr, attributeSet, typedArray, i7);
+        Drawable drawableL = dVarQ.l(2);
+        this.mThumbDrawable = drawableL;
+        if (drawableL != null) {
+            drawableL.setCallback(this);
         }
-        Drawable drawableM2 = dVarR.m(11);
-        this.mTrackDrawable = drawableM2;
-        if (drawableM2 != null) {
-            drawableM2.setCallback(this);
+        Drawable drawableL2 = dVarQ.l(11);
+        this.mTrackDrawable = drawableL2;
+        if (drawableL2 != null) {
+            drawableL2.setCallback(this);
         }
         setTextOnInternal(typedArray.getText(0));
         setTextOffInternal(typedArray.getText(1));
@@ -1024,12 +1025,12 @@ public class SwitchCompat extends CompoundButton {
         this.mSwitchMinWidth = typedArray.getDimensionPixelSize(5, 0);
         this.mSwitchPadding = typedArray.getDimensionPixelSize(6, 0);
         this.mSplitTrack = typedArray.getBoolean(4, false);
-        ColorStateList colorStateListL = dVarR.l(9);
-        if (colorStateListL != null) {
-            this.mThumbTintList = colorStateListL;
+        ColorStateList colorStateListK = dVarQ.k(9);
+        if (colorStateListK != null) {
+            this.mThumbTintList = colorStateListK;
             this.mHasThumbTint = true;
         }
-        PorterDuff.Mode modeC = AbstractC1082b0.c(typedArray.getInt(10, -1), null);
+        PorterDuff.Mode modeC = AbstractC1114b0.c(typedArray.getInt(10, -1), null);
         if (this.mThumbTintMode != modeC) {
             this.mThumbTintMode = modeC;
             this.mHasThumbTintMode = true;
@@ -1037,12 +1038,12 @@ public class SwitchCompat extends CompoundButton {
         if (this.mHasThumbTint || this.mHasThumbTintMode) {
             applyThumbTint();
         }
-        ColorStateList colorStateListL2 = dVarR.l(12);
-        if (colorStateListL2 != null) {
-            this.mTrackTintList = colorStateListL2;
+        ColorStateList colorStateListK2 = dVarQ.k(12);
+        if (colorStateListK2 != null) {
+            this.mTrackTintList = colorStateListK2;
             this.mHasTrackTint = true;
         }
-        PorterDuff.Mode modeC2 = AbstractC1082b0.c(typedArray.getInt(13, -1), null);
+        PorterDuff.Mode modeC2 = AbstractC1114b0.c(typedArray.getInt(13, -1), null);
         if (this.mTrackTintMode != modeC2) {
             this.mTrackTintMode = modeC2;
             this.mHasTrackTintMode = true;
@@ -1056,12 +1057,12 @@ public class SwitchCompat extends CompoundButton {
         }
         M m4 = new M(this);
         this.mTextHelper = m4;
-        m4.f(attributeSet, i10);
-        dVarR.u();
+        m4.f(attributeSet, i7);
+        dVarQ.s();
         ViewConfiguration viewConfiguration = ViewConfiguration.get(context);
         this.mTouchSlop = viewConfiguration.getScaledTouchSlop();
         this.mMinFlingVelocity = viewConfiguration.getScaledMinimumFlingVelocity();
-        getEmojiTextViewHelper().b(attributeSet, i10);
+        getEmojiTextViewHelper().b(attributeSet, i7);
         refreshDrawableState();
         setChecked(isChecked());
     }

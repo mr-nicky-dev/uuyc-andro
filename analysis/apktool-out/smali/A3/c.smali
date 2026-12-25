@@ -1,6 +1,6 @@
 .class public final LA3/c;
 .super LA3/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -328,7 +328,7 @@
 
     .line 22
     .line 23
-    invoke-static {p1, v1, v2}, Lc0/c0;->d(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, Lcom/meizu/cloud/pushsdk/handler/e;->e(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 24
     .line 25
@@ -336,7 +336,7 @@
     move-result-object v1
 
     .line 27
-    sget-object v3, Lrb/a;->b:Ljava/lang/String;
+    sget-object v3, Ltb/a;->b:Ljava/lang/String;
 
     .line 28
     .line 29
@@ -353,7 +353,7 @@
     .line 34
     .line 35
     .line 36
-    sget-object v1, Lgc/a;->a:LZf/d;
+    sget-object v1, Lic/a;->a:Lbg/d;
 
     .line 37
     .line 38
@@ -369,12 +369,12 @@
     .line 42
     .line 43
     .line 44
-    invoke-virtual {v1, v3}, LZf/d;->d(Ljava/lang/Object;)V
+    invoke-virtual {v1, v3}, Lbg/d;->d(Ljava/lang/Object;)V
 
     .line 45
     .line 46
     .line 47
-    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->v()Lcom/remote/streamer/StreamerSurfaceView;
+    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->t()Lcom/remote/streamer/StreamerSurfaceView;
 
     .line 48
     .line 49
@@ -390,7 +390,7 @@
     .line 53
     .line 54
     .line 55
-    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->v()Lcom/remote/streamer/StreamerSurfaceView;
+    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->t()Lcom/remote/streamer/StreamerSurfaceView;
 
     .line 56
     .line 57
@@ -398,12 +398,12 @@
     move-result-object v1
 
     .line 59
-    invoke-static {v1}, Lba/n;->t(Landroid/view/View;)V
+    invoke-static {v1}, Lda/o;->t(Landroid/view/View;)V
 
     .line 60
     .line 61
     .line 62
-    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->r()LO8/y;
+    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->p()LO8/y;
 
     .line 63
     .line 64
@@ -415,7 +415,7 @@
 
     .line 67
     .line 68
-    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->v()Lcom/remote/streamer/StreamerSurfaceView;
+    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->t()Lcom/remote/streamer/StreamerSurfaceView;
 
     .line 69
     .line 70
@@ -431,7 +431,7 @@
     .line 74
     .line 75
     .line 76
-    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->w()LX9/Z;
+    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->v()LZ9/Z;
 
     .line 77
     .line 78
@@ -439,7 +439,7 @@
     move-result-object v1
 
     .line 80
-    invoke-virtual {v1}, LX9/Z;->Q()Ljava/lang/String;
+    invoke-virtual {v1}, LZ9/Z;->Q()Ljava/lang/String;
 
     .line 81
     .line 82
@@ -463,7 +463,7 @@
 
     .line 91
     .line 92
-    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->t()Lu9/o;
+    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->q()Lv9/n;
 
     .line 93
     .line 94
@@ -471,7 +471,7 @@
     move-result-object v1
 
     .line 96
-    iget-object v1, v1, Lde/n;->e:Ljava/util/LinkedList;
+    iget-object v1, v1, Lfe/n;->e:Ljava/util/LinkedList;
 
     .line 97
     .line 98
@@ -483,11 +483,11 @@
     move-result-object p1
 
     .line 102
-    check-cast p1, Lu9/p;
+    check-cast p1, Lv9/o;
 
     .line 103
     .line 104
-    iget p1, p1, Lu9/p;->a:I
+    iget p1, p1, Lv9/o;->a:I
 
     .line 105
     .line 106
@@ -495,7 +495,7 @@
 
     .line 107
     .line 108
-    invoke-static {p1, v1, v2}, Lc0/c0;->d(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v1, v2}, Lcom/meizu/cloud/pushsdk/handler/e;->e(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 109
     .line 110
@@ -503,7 +503,7 @@
     move-result-object v1
 
     .line 112
-    sget-object v2, Lrb/a;->b:Ljava/lang/String;
+    sget-object v2, Ltb/a;->b:Ljava/lang/String;
 
     .line 113
     .line 114
@@ -539,7 +539,7 @@
     .line 130
     .line 131
     .line 132
-    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->w()LX9/Z;
+    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->v()LZ9/Z;
 
     .line 133
     .line 134
@@ -547,7 +547,7 @@
     move-result-object v1
 
     .line 136
-    invoke-virtual {v1}, LX9/Z;->S()Luc/p;
+    invoke-virtual {v1}, LZ9/Z;->S()Lwc/n;
 
     .line 137
     .line 138
@@ -559,7 +559,7 @@
 
     .line 141
     .line 142
-    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->w()LX9/Z;
+    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->v()LZ9/Z;
 
     .line 143
     .line 144
@@ -567,7 +567,7 @@
     move-result-object v3
 
     .line 146
-    iget-object v3, v3, LX9/Z;->u1:Landroidx/lifecycle/F;
+    iget-object v3, v3, LZ9/Z;->u1:Landroidx/lifecycle/F;
 
     .line 147
     .line 148
@@ -579,7 +579,7 @@
     move-result-object v3
 
     .line 152
-    invoke-static {v3}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v3}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 153
     .line 154
@@ -601,12 +601,12 @@
     .line 162
     .line 163
     .line 164
-    invoke-virtual {v1, v2}, Luc/p;->y(Lt5/a;)V
+    invoke-virtual {v1, v2}, Lwc/n;->y(Landroid/support/v4/media/session/f;)V
 
     .line 165
     .line 166
     .line 167
-    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->w()LX9/Z;
+    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->v()LZ9/Z;
 
     .line 168
     .line 169
@@ -614,7 +614,7 @@
     move-result-object v0
 
     .line 171
-    invoke-virtual {v0}, LX9/Z;->S()Luc/p;
+    invoke-virtual {v0}, LZ9/Z;->S()Lwc/n;
 
     .line 172
     .line 173
@@ -631,7 +631,7 @@
     .line 178
     .line 179
     .line 180
-    invoke-virtual {v0, v1}, Luc/p;->B(Lt5/a;)V
+    invoke-virtual {v0, v1}, Lwc/n;->B(Landroid/support/v4/media/session/f;)V
 
     .line 181
     .line 182
@@ -640,7 +640,7 @@
 
     .line 184
     :cond_0
-    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->r()LO8/y;
+    invoke-virtual {v0}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->p()LO8/y;
 
     .line 185
     .line 186

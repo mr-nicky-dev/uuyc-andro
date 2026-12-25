@@ -2,44 +2,44 @@ package androidx.media;
 
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 class AudioAttributesImplBase implements AudioAttributesImpl {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f19959a = 0;
+    public int f20509a = 0;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f19960b = 0;
+    public int f20510b = 0;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f19961c = 0;
+    public int f20511c = 0;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f19962d = -1;
+    public int f20512d = -1;
 
     public final boolean equals(Object obj) {
-        int i10;
+        int i7;
         if (!(obj instanceof AudioAttributesImplBase)) {
             return false;
         }
         AudioAttributesImplBase audioAttributesImplBase = (AudioAttributesImplBase) obj;
-        if (this.f19960b == audioAttributesImplBase.f19960b) {
-            int i11 = this.f19961c;
-            int i12 = audioAttributesImplBase.f19961c;
-            int i13 = audioAttributesImplBase.f19962d;
-            if (i13 == -1) {
-                int i14 = audioAttributesImplBase.f19959a;
-                int i15 = AudioAttributesCompat.f19955b;
-                if ((i12 & 1) != 1) {
-                    i10 = 4;
-                    if ((i12 & 4) != 4) {
-                        switch (i14) {
+        if (this.f20510b == audioAttributesImplBase.f20510b) {
+            int i10 = this.f20511c;
+            int i11 = audioAttributesImplBase.f20511c;
+            int i12 = audioAttributesImplBase.f20512d;
+            if (i12 == -1) {
+                int i13 = audioAttributesImplBase.f20509a;
+                int i14 = AudioAttributesCompat.f20505b;
+                if ((i11 & 1) != 1) {
+                    i7 = 4;
+                    if ((i11 & 4) != 4) {
+                        switch (i13) {
                             case 2:
-                                i10 = 0;
+                                i7 = 0;
                                 break;
                             case 3:
-                                i10 = 8;
+                                i7 = 8;
                                 break;
                             case 4:
                                 break;
@@ -48,37 +48,37 @@ class AudioAttributesImplBase implements AudioAttributesImpl {
                             case 8:
                             case 9:
                             case 10:
-                                i10 = 5;
+                                i7 = 5;
                                 break;
                             case 6:
-                                i10 = 2;
+                                i7 = 2;
                                 break;
                             case 11:
-                                i10 = 10;
+                                i7 = 10;
                                 break;
                             case 12:
                             default:
-                                i10 = 3;
+                                i7 = 3;
                                 break;
                             case 13:
-                                i10 = 1;
+                                i7 = 1;
                                 break;
                         }
                     } else {
-                        i10 = 6;
+                        i7 = 6;
                     }
                 } else {
-                    i10 = 7;
+                    i7 = 7;
                 }
             } else {
-                i10 = i13;
+                i7 = i12;
             }
-            if (i10 == 6) {
-                i12 |= 4;
-            } else if (i10 == 7) {
-                i12 |= 1;
+            if (i7 == 6) {
+                i11 |= 4;
+            } else if (i7 == 7) {
+                i11 |= 1;
             }
-            if (i11 == (i12 & 273) && this.f19959a == audioAttributesImplBase.f19959a && this.f19962d == i13) {
+            if (i10 == (i11 & 273) && this.f20509a == audioAttributesImplBase.f20509a && this.f20512d == i12) {
                 return true;
             }
         }
@@ -86,21 +86,21 @@ class AudioAttributesImplBase implements AudioAttributesImpl {
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(new Object[]{Integer.valueOf(this.f19960b), Integer.valueOf(this.f19961c), Integer.valueOf(this.f19959a), Integer.valueOf(this.f19962d)});
+        return Arrays.hashCode(new Object[]{Integer.valueOf(this.f20510b), Integer.valueOf(this.f20511c), Integer.valueOf(this.f20509a), Integer.valueOf(this.f20512d)});
     }
 
     public final String toString() {
         String strI;
         StringBuilder sb2 = new StringBuilder("AudioAttributesCompat:");
-        if (this.f19962d != -1) {
+        if (this.f20512d != -1) {
             sb2.append(" stream=");
-            sb2.append(this.f19962d);
+            sb2.append(this.f20512d);
             sb2.append(" derived");
         }
         sb2.append(" usage=");
-        int i10 = this.f19959a;
-        int i11 = AudioAttributesCompat.f19955b;
-        switch (i10) {
+        int i7 = this.f20509a;
+        int i10 = AudioAttributesCompat.f20505b;
+        switch (i7) {
             case 0:
                 strI = "USAGE_UNKNOWN";
                 break;
@@ -148,7 +148,7 @@ class AudioAttributesImplBase implements AudioAttributesImpl {
                 break;
             case 15:
             default:
-                strI = p109h8.e.i(i10, "unknown usage ");
+                strI = p112h8.e.i(i7, "unknown usage ");
                 break;
             case 16:
                 strI = "USAGE_ASSISTANT";
@@ -156,9 +156,9 @@ class AudioAttributesImplBase implements AudioAttributesImpl {
         }
         sb2.append(strI);
         sb2.append(" content=");
-        sb2.append(this.f19960b);
+        sb2.append(this.f20510b);
         sb2.append(" flags=0x");
-        sb2.append(Integer.toHexString(this.f19961c).toUpperCase());
+        sb2.append(Integer.toHexString(this.f20511c).toUpperCase());
         return sb2.toString();
     }
 }

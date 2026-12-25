@@ -1,6 +1,6 @@
 .class public final LF5/m;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -22,7 +22,7 @@
     const-class p2, Landroidx/camera/camera2/internal/compat/quirk/ImageCaptureFailWithAutoFlashQuirk;
 
     .line 6
-    invoke-virtual {p1, p2}, LD/l0;->c(Ljava/lang/Class;)Z
+    invoke-virtual {p1, p2}, LD/l0;->b(Ljava/lang/Class;)Z
 
     move-result p1
 
@@ -34,7 +34,7 @@
     .line 8
     sget-object p2, Lx/a;->a:LD/l0;
 
-    invoke-virtual {p2, p1}, LD/l0;->d(Ljava/lang/Class;)LD/i0;
+    invoke-virtual {p2, p1}, LD/l0;->c(Ljava/lang/Class;)LD/i0;
 
     move-result-object p1
 
@@ -144,7 +144,7 @@
     .line 19
     const-class p2, Landroidx/camera/camera2/internal/compat/quirk/ImageCaptureFailedForVideoSnapshotQuirk;
 
-    invoke-virtual {p1, p2}, LD/l0;->c(Ljava/lang/Class;)Z
+    invoke-virtual {p1, p2}, LD/l0;->b(Ljava/lang/Class;)Z
 
     move-result p1
 

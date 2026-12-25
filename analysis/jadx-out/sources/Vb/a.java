@@ -1,56 +1,64 @@
 package Vb;
 
-import Oe.k;
-import Q8.w;
-import android.app.Activity;
-import android.os.Bundle;
-import android.os.Looper;
-import com.meizu.cloud.pushsdk.constants.PushConstants;
-import p111ha.InterfaceC1964a;
-import p357ye.p;
+import A0.AbstractC0055b;
+import Z.AbstractC0945a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class a implements InterfaceC1964a {
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f14592c;
+public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final p f14590a = p179m5.a.K(new w(27));
+    public final float f14162a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final long f14591b = 1500;
+    public final float f14163b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final float f14164c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final F5.b f14593d = new F5.b(this, Looper.getMainLooper(), 4);
+    public final int f14165d;
 
-    public final void a(int i10) {
-        if (this.f14592c < i10) {
-            this.f14592c = i10;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final int f14166e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final long f14167f;
+
+    public a(float f10, float f11, float f12, int i7, int i10, long j) {
+        this.f14162a = f10;
+        this.f14163b = f11;
+        this.f14164c = f12;
+        this.f14165d = i7;
+        this.f14166e = i10;
+        this.f14167f = j;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        F5.b bVar = this.f14593d;
-        if (bVar.hasMessages(0)) {
-            return;
+        if (!(obj instanceof a)) {
+            return false;
         }
-        bVar.sendEmptyMessage(0);
+        a aVar = (a) obj;
+        return Float.compare(this.f14162a, aVar.f14162a) == 0 && Float.compare(this.f14163b, aVar.f14163b) == 0 && Float.compare(this.f14164c, aVar.f14164c) == 0 && this.f14165d == aVar.f14165d && this.f14166e == aVar.f14166e && this.f14167f == aVar.f14167f;
     }
 
-    @Override // p111ha.InterfaceC1964a, android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityCreated(Activity activity, Bundle bundle) {
-        k.e(activity, PushConstants.INTENT_ACTIVITY_NAME);
-        a(3);
+    public final int hashCode() {
+        return Long.hashCode(this.f14167f) + AbstractC0055b.b(this.f14166e, AbstractC0055b.b(this.f14165d, AbstractC0945a.d(AbstractC0945a.d(Float.hashCode(this.f14162a) * 31, this.f14163b, 31), this.f14164c, 31), 31), 31);
     }
 
-    @Override // p111ha.InterfaceC1964a, android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityDestroyed(Activity activity) {
-        k.e(activity, PushConstants.INTENT_ACTIVITY_NAME);
-        a(3);
-    }
-
-    @Override // p111ha.InterfaceC1964a, android.app.Application.ActivityLifecycleCallbacks
-    public final void onActivityResumed(Activity activity) {
-        k.e(activity, PushConstants.INTENT_ACTIVITY_NAME);
-        a(1);
+    public final String toString() {
+        StringBuilder sbP = AbstractC0945a.p("PerfSnapshot(rssMemoryMB=", this.f14162a, ", rssPeakMB=", this.f14163b, ", cpuUsage=");
+        sbP.append(this.f14164c);
+        sbP.append(", threadCount=");
+        sbP.append(this.f14165d);
+        sbP.append(", fdCount=");
+        sbP.append(this.f14166e);
+        sbP.append(", timestamp=");
+        sbP.append(this.f14167f);
+        sbP.append(")");
+        return sbP.toString();
     }
 }

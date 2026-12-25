@@ -1,131 +1,227 @@
 package Q9;
 
-import O8.N;
+import E9.C0440w1;
+import K9.C0593h;
+import S9.AbstractC0748a;
+import Z9.Z;
+import android.view.LayoutInflater;
+import android.view.View;
 import android.view.ViewGroup;
+import android.widget.ImageView;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import androidx.appcompat.widget.AppCompatTextView;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import com.remote.app.ui.view.ScreenMenuToolbar;
+import androidx.lifecycle.InterfaceC1250v;
+import com.meizu.cloud.pushsdk.notification.model.AdvanceSetting;
+import com.netease.uuremote.R;
+import java.util.ArrayList;
 import java.util.Iterator;
-import java.util.LinkedHashMap;
-import java.util.Map;
+import java.util.List;
+import p057dc.C1528m6;
+import p057dc.EnumC1599u6;
+import p104gf.InterfaceC1946h0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class z extends Ee.i implements Ne.f {
+public final /* synthetic */ class z implements Pe.d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f11806a;
+    public final /* synthetic */ int f11901a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public /* synthetic */ boolean f11807b;
+    public final /* synthetic */ I7.a f11902b;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ ScreenMenuToolbar f11808c;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ z(ScreenMenuToolbar screenMenuToolbar, Ce.d dVar, int i10) {
-        super(2, dVar);
-        this.f11806a = i10;
-        this.f11808c = screenMenuToolbar;
+    public /* synthetic */ z(I7.a aVar, int i7) {
+        this.f11901a = i7;
+        this.f11902b = aVar;
     }
 
-    @Override // Ee.a
-    public final Ce.d create(Object obj, Ce.d dVar) {
-        switch (this.f11806a) {
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Type inference failed for: r0v5, types: [android.view.View, androidx.appcompat.widget.AppCompatTextView] */
+    /* JADX WARN: Type inference failed for: r17v0, types: [java.lang.Throwable] */
+    /* JADX WARN: Type inference failed for: r8v3 */
+    /* JADX WARN: Type inference failed for: r8v4, types: [int] */
+    /* JADX WARN: Type inference failed for: r8v5 */
+    @Override // Pe.d
+    public final Object f(Object obj) {
+        boolean z;
+        switch (this.f11901a) {
             case 0:
-                z zVar = new z(this.f11808c, dVar, 0);
-                zVar.f11807b = ((Boolean) obj).booleanValue();
-                return zVar;
+                Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                C0440w1 c0440w1 = (C0440w1) this.f11902b.f7690i;
+                if (c0440w1 != null) {
+                    c0440w1.invoke();
+                }
+                return Ae.C.f1672a;
             case 1:
-                z zVar2 = new z(this.f11808c, dVar, 1);
-                zVar2.f11807b = ((Boolean) obj).booleanValue();
-                return zVar2;
-            default:
-                z zVar3 = new z(this.f11808c, dVar, 2);
-                zVar3.f11807b = ((Boolean) obj).booleanValue();
-                return zVar3;
-        }
-    }
-
-    @Override // Ne.f
-    public final Object invoke(Object obj, Object obj2) {
-        int i10 = this.f11806a;
-        Boolean bool = (Boolean) obj;
-        bool.booleanValue();
-        Ce.d dVar = (Ce.d) obj2;
-        switch (i10) {
-            case 0:
-                z zVar = (z) create(bool, dVar);
-                p357ye.A a10 = p357ye.A.f48718a;
-                zVar.invokeSuspend(a10);
-                return a10;
-            case 1:
-                z zVar2 = (z) create(bool, dVar);
-                p357ye.A a11 = p357ye.A.f48718a;
-                zVar2.invokeSuspend(a11);
-                return a11;
-            default:
-                z zVar3 = (z) create(bool, dVar);
-                p357ye.A a12 = p357ye.A.f48718a;
-                zVar3.invokeSuspend(a12);
-                return a12;
-        }
-    }
-
-    @Override // Ee.a
-    public final Object invokeSuspend(Object obj) {
-        N n4;
-        ConstraintLayout constraintLayout;
-        int i10 = this.f11806a;
-        p357ye.A a10 = p357ye.A.f48718a;
-        ScreenMenuToolbar screenMenuToolbar = this.f11808c;
-        switch (i10) {
-            case 0:
-                LinkedHashMap linkedHashMap = screenMenuToolbar.f29418q;
-                boolean z = this.f11807b;
-                De.a aVar = De.a.f4909a;
-                p179m5.b.R(obj);
-                if (z) {
-                    int i11 = ScreenMenuToolbar.f29416u;
-                    screenMenuToolbar.setOrientation(1);
-                    screenMenuToolbar.setLayoutDirection(0);
-                    Iterator it = linkedHashMap.entrySet().iterator();
-                    while (it.hasNext()) {
-                        ViewGroup.LayoutParams layoutParams = ((N) ((Map.Entry) it.next()).getValue()).f10331a.getLayoutParams();
-                        layoutParams.width = -1;
-                        layoutParams.height = 0;
+                List list = (List) obj;
+                I7.a aVar = this.f11902b;
+                ArrayList arrayList = (ArrayList) aVar.j;
+                arrayList.clear();
+                Qe.k.b(list);
+                arrayList.addAll(list);
+                O8.F f10 = (O8.F) aVar.f7682a;
+                LinearLayout linearLayout = (LinearLayout) f10.f10377e;
+                Z z2 = (Z) aVar.f7684c;
+                ArrayList arrayList2 = (ArrayList) aVar.f7691l;
+                Iterator it = arrayList2.iterator();
+                while (true) {
+                    ViewGroup viewGroup = null;
+                    if (!it.hasNext()) {
+                        arrayList2.clear();
+                        linearLayout.removeAllViews();
+                        Iterator it2 = arrayList.iterator();
+                        boolean z10 = false;
+                        int i7 = 0;
+                        while (it2.hasNext()) {
+                            Object next = it2.next();
+                            int i10 = i7 + 1;
+                            if (i7 < 0) {
+                                ?? r17 = viewGroup;
+                                p143je.c.Z();
+                                throw r17;
+                            }
+                            C1528m6 c1528m6 = (C1528m6) next;
+                            View viewInflate = LayoutInflater.from(((ConstraintLayout) f10.f10374b).getContext()).inflate(R.layout.cq, viewGroup, z10);
+                            int i11 = R.id.orientationDescTv;
+                            if (((AppCompatTextView) p179m5.c.t(viewInflate, R.id.orientationDescTv)) != null) {
+                                i11 = R.id.orientationLayout;
+                                ViewGroup viewGroup2 = viewGroup;
+                                ConstraintLayout constraintLayout = (ConstraintLayout) p179m5.c.t(viewInflate, R.id.orientationLayout);
+                                if (constraintLayout != null) {
+                                    i11 = R.id.orientationNameTv;
+                                    if (((TextView) p179m5.c.t(viewInflate, R.id.orientationNameTv)) != null) {
+                                        ImageView imageView = (ImageView) p179m5.c.t(viewInflate, R.id.privilegeBadge);
+                                        if (imageView != null) {
+                                            ConstraintLayout constraintLayout2 = (ConstraintLayout) p179m5.c.t(viewInflate, R.id.quitLayout);
+                                            if (constraintLayout2 == null) {
+                                                i11 = R.id.quitLayout;
+                                            } else if (((AppCompatTextView) p179m5.c.t(viewInflate, R.id.resolutionDescTv)) != null) {
+                                                LinearLayout linearLayout2 = (LinearLayout) p179m5.c.t(viewInflate, R.id.resolutionLayout);
+                                                if (linearLayout2 != null) {
+                                                    ArrayList arrayList3 = arrayList;
+                                                    if (((AppCompatTextView) p179m5.c.t(viewInflate, R.id.scaleDescTv)) != null) {
+                                                        ConstraintLayout constraintLayout3 = (ConstraintLayout) p179m5.c.t(viewInflate, R.id.scaleLayout);
+                                                        if (constraintLayout3 != null) {
+                                                            Iterator it3 = it2;
+                                                            if (((TextView) p179m5.c.t(viewInflate, R.id.scaleNameTv)) != null) {
+                                                                AppCompatTextView appCompatTextView = (AppCompatTextView) p179m5.c.t(viewInflate, R.id.screenTv);
+                                                                if (appCompatTextView != null) {
+                                                                    ConstraintLayout constraintLayout4 = (ConstraintLayout) p179m5.c.t(viewInflate, R.id.subMenuLayout);
+                                                                    if (constraintLayout4 != null) {
+                                                                        ConstraintLayout constraintLayout5 = (ConstraintLayout) p179m5.c.t(viewInflate, R.id.switchToSuperLayout);
+                                                                        if (constraintLayout5 != null) {
+                                                                            O8.F f11 = f10;
+                                                                            if (((TextView) p179m5.c.t(viewInflate, R.id.switchToSuperTv)) != null) {
+                                                                                LinearLayout linearLayout3 = (LinearLayout) viewInflate;
+                                                                                linearLayout3.setTag(Integer.valueOf(c1528m6.f32786d));
+                                                                                p055da.o.v(linearLayout3, D5.a.F(8));
+                                                                                List list2 = (List) z2.f16842u0.d();
+                                                                                if (list2 == null) {
+                                                                                    list2 = Be.t.f2604a;
+                                                                                }
+                                                                                LinearLayout linearLayout4 = linearLayout;
+                                                                                z2.f16782e.getClass();
+                                                                                appCompatTextView.setText(Y8.h.a(i7, list2));
+                                                                                p055da.o.r(appCompatTextView, new A(aVar, c1528m6));
+                                                                                constraintLayout4.setVisibility(appCompatTextView.isSelected() ? 0 : 8);
+                                                                                p055da.o.r(linearLayout2, new z(aVar, 4));
+                                                                                constraintLayout3.setVisibility(U3.f.G(z2.Y(), p155kc.a.f40362m) ? 0 : 8);
+                                                                                p055da.o.r(constraintLayout3, new z(aVar, 5));
+                                                                                p155kc.a aVarM0 = z2.m0();
+                                                                                constraintLayout.setVisibility(aVarM0 != null ? 0 : 8);
+                                                                                p055da.o.r(constraintLayout, new C0593h(7, aVarM0, aVar));
+                                                                                constraintLayout2.setVisibility(c1528m6.f32789g == EnumC1599u6.ScreenType_Super ? 0 : 8);
+                                                                                p055da.o.r(constraintLayout2, new A(c1528m6, aVar));
+                                                                                constraintLayout5.setVisibility((p279t5.a.B(c1528m6) && (z2.S().f48427a instanceof p243qc.f) && U3.f.H(z2.Y(), p155kc.a.f40348W)) ? 0 : 8);
+                                                                                arrayList2.add(AbstractC0748a.e(imageView, ((InterfaceC1250v) aVar.f7683b).getLifecycle(), p015ag.a.q((Bb.i) ((Ae.q) aVar.k).getValue(), p325wb.F.f48241d, z2.Y().b())));
+                                                                                p055da.o.r(constraintLayout5, new z(aVar, 0));
+                                                                                LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(-1, -2);
+                                                                                layoutParams.topMargin = D5.a.D(6);
+                                                                                layoutParams.bottomMargin = D5.a.D(6);
+                                                                                if (i7 == 0) {
+                                                                                    z = false;
+                                                                                    layoutParams.topMargin = 0;
+                                                                                } else {
+                                                                                    z = false;
+                                                                                    if (i7 == arrayList3.size() - 1) {
+                                                                                        layoutParams.bottomMargin = 0;
+                                                                                    }
+                                                                                }
+                                                                                linearLayout = linearLayout4;
+                                                                                linearLayout.addView(linearLayout3, layoutParams);
+                                                                                z10 = z;
+                                                                                viewGroup = viewGroup2;
+                                                                                arrayList = arrayList3;
+                                                                                it2 = it3;
+                                                                                i7 = i10;
+                                                                                f10 = f11;
+                                                                            } else {
+                                                                                i11 = R.id.switchToSuperTv;
+                                                                            }
+                                                                        } else {
+                                                                            i11 = R.id.switchToSuperLayout;
+                                                                        }
+                                                                    } else {
+                                                                        i11 = R.id.subMenuLayout;
+                                                                    }
+                                                                } else {
+                                                                    i11 = R.id.screenTv;
+                                                                }
+                                                            } else {
+                                                                i11 = R.id.scaleNameTv;
+                                                            }
+                                                        } else {
+                                                            i11 = R.id.scaleLayout;
+                                                        }
+                                                    } else {
+                                                        i11 = R.id.scaleDescTv;
+                                                    }
+                                                } else {
+                                                    i11 = R.id.resolutionLayout;
+                                                }
+                                            } else {
+                                                i11 = R.id.resolutionDescTv;
+                                            }
+                                        } else {
+                                            i11 = R.id.privilegeBadge;
+                                        }
+                                    }
+                                }
+                            }
+                            throw new NullPointerException("Missing required view with ID: ".concat(viewInflate.getResources().getResourceName(i11)));
+                        }
+                        ArrayList arrayList4 = arrayList;
+                        boolean z11 = z10;
+                        aVar.p();
+                        ((AppCompatTextView) f10.f10376d).setVisibility(arrayList4.size() > 1 ? z11 : 8);
+                        return Ae.C.f1672a;
                     }
-                } else {
-                    int i12 = ScreenMenuToolbar.f29416u;
-                    screenMenuToolbar.setOrientation(0);
-                    screenMenuToolbar.setLayoutDirection(1);
-                    Iterator it2 = linkedHashMap.entrySet().iterator();
-                    while (it2.hasNext()) {
-                        N n10 = (N) ((Map.Entry) it2.next()).getValue();
-                        ViewGroup.LayoutParams layoutParams2 = n10.f10331a.getLayoutParams();
-                        layoutParams2.height = -1;
-                        layoutParams2.width = 0;
-                        p025ba.n.G(n10.f10331a, null, null, 0, null, 11);
-                    }
+                    ((InterfaceC1946h0) it.next()).d(null);
                 }
                 break;
-            case 1:
-                boolean z2 = this.f11807b;
-                De.a aVar2 = De.a.f4909a;
-                p179m5.b.R(obj);
-                for (Map.Entry entry : screenMenuToolbar.f29417p.entrySet()) {
-                    int iIntValue = ((Number) entry.getKey()).intValue();
-                    if ((((x) entry.getValue()) instanceof o) && (n4 = (N) screenMenuToolbar.f29418q.get(Integer.valueOf(iIntValue))) != null && (constraintLayout = n4.f10331a) != null) {
-                        constraintLayout.setSelected(z2);
-                    }
+            case 2:
+                this.f11902b.p();
+                break;
+            case 3:
+                this.f11902b.p();
+                break;
+            case 4:
+                Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                C0440w1 c0440w2 = (C0440w1) this.f11902b.f7686e;
+                if (c0440w2 != null) {
+                    c0440w2.invoke();
                 }
-                break;
+                return Ae.C.f1672a;
             default:
-                boolean z10 = this.f11807b;
-                De.a aVar3 = De.a.f4909a;
-                p179m5.b.R(obj);
-                screenMenuToolbar.setAnnotationSelected(z10);
-                break;
+                Qe.k.e((View) obj, AdvanceSetting.NETWORK_TYPE);
+                C0440w1 c0440w3 = (C0440w1) this.f11902b.f7687f;
+                if (c0440w3 != null) {
+                    c0440w3.invoke();
+                }
+                return Ae.C.f1672a;
         }
-        return a10;
+        return Ae.C.f1672a;
     }
 }

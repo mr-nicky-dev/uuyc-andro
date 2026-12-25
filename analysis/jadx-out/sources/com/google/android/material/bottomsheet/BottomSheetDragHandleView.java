@@ -6,58 +6,58 @@ import android.view.ViewGroup;
 import android.view.accessibility.AccessibilityManager;
 import androidx.appcompat.widget.AppCompatImageView;
 import java.util.WeakHashMap;
-import p105h2.b;
-import p306v2.Q;
-import p319w2.e;
+import p108h2.b;
+import p305v2.O;
+import p318w2.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BottomSheetDragHandleView extends AppCompatImageView implements AccessibilityManager.AccessibilityStateChangeListener {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public BottomSheetBehavior f23620d;
+    public BottomSheetBehavior f22851d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public boolean f23621e;
+    public boolean f22852e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f23622f;
+    public boolean f22853f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public boolean f23623g;
+    public boolean f22854g;
 
     private void setBottomSheetBehavior(BottomSheetBehavior<?> bottomSheetBehavior) {
-        BottomSheetBehavior bottomSheetBehavior2 = this.f23620d;
+        BottomSheetBehavior bottomSheetBehavior2 = this.f22851d;
         if (bottomSheetBehavior2 != null) {
-            bottomSheetBehavior2.f23589X.remove((Object) null);
-            this.f23620d.I(null);
+            bottomSheetBehavior2.f22820X.remove((Object) null);
+            this.f22851d.I(null);
         }
-        this.f23620d = bottomSheetBehavior;
+        this.f22851d = bottomSheetBehavior;
         if (bottomSheetBehavior != null) {
             bottomSheetBehavior.I(this);
-            int i10 = this.f23620d.f23573L;
-            if (i10 == 4) {
-                this.f23623g = true;
-            } else if (i10 == 3) {
-                this.f23623g = false;
+            int i7 = this.f22851d.f22803L;
+            if (i7 == 4) {
+                this.f22854g = true;
+            } else if (i7 == 3) {
+                this.f22854g = false;
             }
-            Q.l(this, e.f47866e, new C(27, this));
-            this.f23620d.w(null);
+            O.l(this, e.f47980e, new C(27, this));
+            this.f22851d.w(null);
         }
         a();
     }
 
     public final void a() {
-        this.f23622f = this.f23621e && this.f23620d != null;
-        int i10 = this.f23620d == null ? 2 : 1;
-        WeakHashMap weakHashMap = Q.f47586a;
-        setImportantForAccessibility(i10);
-        setClickable(this.f23622f);
+        this.f22853f = this.f22852e && this.f22851d != null;
+        int i7 = this.f22851d == null ? 2 : 1;
+        WeakHashMap weakHashMap = O.f47660a;
+        setImportantForAccessibility(i7);
+        setClickable(this.f22853f);
     }
 
     @Override // android.view.accessibility.AccessibilityManager.AccessibilityStateChangeListener
     public final void onAccessibilityStateChanged(boolean z) {
-        this.f23621e = z;
+        this.f22852e = z;
         a();
     }
 
@@ -74,8 +74,8 @@ public class BottomSheetDragHandleView extends AppCompatImageView implements Acc
                 break;
             }
             ViewGroup.LayoutParams layoutParams = view.getLayoutParams();
-            if (layoutParams instanceof p105h2.e) {
-                b bVar = ((p105h2.e) layoutParams).f36817a;
+            if (layoutParams instanceof p108h2.e) {
+                b bVar = ((p108h2.e) layoutParams).f36915a;
                 if (bVar instanceof BottomSheetBehavior) {
                     bottomSheetBehavior = (BottomSheetBehavior) bVar;
                     break;

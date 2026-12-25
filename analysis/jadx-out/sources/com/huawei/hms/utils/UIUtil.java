@@ -12,7 +12,7 @@ import com.huawei.hms.support.log.HMSLog;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class UIUtil {
     private static int a(Context context) {
@@ -45,12 +45,12 @@ public class UIUtil {
         return (activity != null && (activity.getResources().getConfiguration().uiMode & 48) == 32) ? 2 : 3;
     }
 
-    public static String getProcessName(Context context, int i10) {
+    public static String getProcessName(Context context, int i7) {
         ActivityManager activityManager;
         List<ActivityManager.RunningAppProcessInfo> runningAppProcesses;
         if (context != null && (activityManager = (ActivityManager) context.getSystemService(PushConstants.INTENT_ACTIVITY_NAME)) != null && (runningAppProcesses = activityManager.getRunningAppProcesses()) != null) {
             for (ActivityManager.RunningAppProcessInfo runningAppProcessInfo : runningAppProcesses) {
-                if (runningAppProcessInfo.pid == i10) {
+                if (runningAppProcessInfo.pid == i7) {
                     return runningAppProcessInfo.processName;
                 }
             }

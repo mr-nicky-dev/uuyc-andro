@@ -1,6 +1,6 @@
 .class public final Lio/sentry/instrumentation/file/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -1024,7 +1024,7 @@
 
     .line 4
     .line 5
-    iget-object v1, v0, Lz3/b;->j:Lr8/b;
+    iget-object v1, v0, Lz3/b;->j:Lx0/h;
 
     .line 6
     .line 7
@@ -1090,7 +1090,7 @@
 
     .line 36
     .line 37
-    invoke-virtual {v0}, Lf3/D;->c()I
+    invoke-virtual {v0}, Lf3/D;->a()I
 
     .line 38
     .line 39
@@ -1123,7 +1123,7 @@
     move-result v4
 
     .line 53
-    invoke-virtual {v0}, Lf3/D;->c()I
+    invoke-virtual {v0}, Lf3/D;->a()I
 
     .line 54
     .line 55
@@ -1317,7 +1317,7 @@
     .line 146
     .line 147
     .line 148
-    iget-object v10, v1, Lr8/b;->a:Ljava/lang/Object;
+    iget-object v10, v1, Lx0/h;->a:Ljava/lang/Object;
 
     .line 149
     .line 150
@@ -1434,7 +1434,7 @@
     .line 200
     .line 201
     .line 202
-    iget-object v3, v1, Lr8/b;->a:Ljava/lang/Object;
+    iget-object v3, v1, Lx0/h;->a:Ljava/lang/Object;
 
     .line 203
     .line 204
@@ -1548,7 +1548,7 @@
     .line 256
     .line 257
     .line 258
-    invoke-static {v0}, Lr8/b;->b(Ljava/util/List;)V
+    invoke-static {v0}, Lx0/h;->a(Ljava/util/List;)V
 
     .line 259
     .line 260

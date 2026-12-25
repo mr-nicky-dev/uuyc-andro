@@ -1,6 +1,6 @@
 .class public final Lr1/z0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lq1/n0;
@@ -62,7 +62,7 @@
 
 
 # virtual methods
-.method public final q()Z
+.method public final r()Z
     .locals 1
 
     .line 1

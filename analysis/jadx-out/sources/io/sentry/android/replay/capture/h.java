@@ -1,46 +1,46 @@
 package io.sentry.android.replay.capture;
 
-import p357ye.A;
+import Ae.C;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class h extends Oe.l implements Ne.d {
+public final class h extends Qe.l implements Pe.d {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f38484b;
+    public final /* synthetic */ int f38776b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ i f38485c;
+    public final /* synthetic */ i f38777c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ h(i iVar, int i10) {
+    public /* synthetic */ h(i iVar, int i7) {
         super(1);
-        this.f38484b = i10;
-        this.f38485c = iVar;
+        this.f38776b = i7;
+        this.f38777c = iVar;
     }
 
-    @Override // Ne.d
-    public final Object e(Object obj) {
-        switch (this.f38484b) {
+    @Override // Pe.d
+    public final Object f(Object obj) {
+        switch (this.f38776b) {
             case 0:
                 n nVar = (n) obj;
-                Oe.k.e(nVar, "segment");
+                Qe.k.e(nVar, "segment");
                 if (nVar instanceof l) {
-                    i iVar = this.f38485c;
-                    iVar.f38490v.add(nVar);
+                    i iVar = this.f38777c;
+                    iVar.f38782v.add(nVar);
                     iVar.l(iVar.j() + 1);
                 }
                 break;
             default:
                 n nVar2 = (n) obj;
-                Oe.k.e(nVar2, "segment");
+                Qe.k.e(nVar2, "segment");
                 if (nVar2 instanceof l) {
-                    i iVar2 = this.f38485c;
-                    iVar2.f38490v.add(nVar2);
+                    i iVar2 = this.f38777c;
+                    iVar2.f38782v.add(nVar2);
                     iVar2.l(iVar2.j() + 1);
                 }
                 break;
         }
-        return A.f48718a;
+        return C.f1672a;
     }
 }

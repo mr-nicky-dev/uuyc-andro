@@ -1,29 +1,29 @@
 package P0;
 
+import Be.u;
 import X.K;
 import X.S;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
-import p370ze.t;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class g implements f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Ne.d f11252a;
+    public final Pe.d f10861a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final K f11253b;
+    public final K f10862b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public K f11254c;
+    public K f10863c;
 
-    public g(Map map, Ne.d dVar) {
+    public g(Map map, Pe.d dVar) {
         K k;
-        this.f11252a = dVar;
+        this.f10861a = dVar;
         if (map == null || map.isEmpty()) {
             k = null;
         } else {
@@ -32,12 +32,12 @@ public final class g implements f {
                 k.m(entry.getKey(), entry.getValue());
             }
         }
-        this.f11253b = k;
+        this.f10862b = k;
     }
 
     @Override // P0.f
     public final boolean b(Object obj) {
-        return ((Boolean) this.f11252a.e(obj)).booleanValue();
+        return ((Boolean) this.f10861a.f(obj)).booleanValue();
     }
 
     /* JADX WARN: Code duplicated, block: B:36:0x008e  */
@@ -48,57 +48,57 @@ public final class g implements f {
         long j10;
         long j11;
         long[] jArr;
-        int i10;
+        int i7;
         long[] jArr2;
-        int i11;
-        K k = this.f11253b;
-        if (k == null && this.f11254c == null) {
-            return t.f49142a;
+        int i10;
+        K k = this.f10862b;
+        if (k == null && this.f10863c == null) {
+            return u.f2605a;
         }
-        int i12 = 0;
-        int i13 = k != null ? k.f15057e : 0;
-        K k10 = this.f11254c;
-        HashMap map = new HashMap(i13 + (k10 != null ? k10.f15057e : 0));
+        int i11 = 0;
+        int i12 = k != null ? k.f15316e : 0;
+        K k10 = this.f10863c;
+        HashMap map = new HashMap(i12 + (k10 != null ? k10.f15316e : 0));
         char c11 = 7;
         long j12 = -9187201950435737472L;
-        int i14 = 8;
+        int i13 = 8;
         if (k != null) {
-            Object[] objArr = k.f15054b;
-            Object[] objArr2 = k.f15055c;
-            long[] jArr3 = k.f15053a;
+            Object[] objArr = k.f15313b;
+            Object[] objArr2 = k.f15314c;
+            long[] jArr3 = k.f15312a;
             int length = jArr3.length - 2;
             if (length >= 0) {
-                int i15 = 0;
+                int i14 = 0;
                 j10 = 128;
                 while (true) {
-                    long j13 = jArr3[i15];
+                    long j13 = jArr3[i14];
                     j11 = 255;
                     if ((((~j13) << c11) & j13 & j12) != j12) {
-                        int i16 = 8 - ((~(i15 - length)) >>> 31);
-                        int i17 = 0;
-                        while (i17 < i16) {
+                        int i15 = 8 - ((~(i14 - length)) >>> 31);
+                        int i16 = 0;
+                        while (i16 < i15) {
                             if ((j13 & 255) < 128) {
-                                int i18 = (i15 << 3) + i17;
-                                map.put((String) objArr[i18], (List) objArr2[i18]);
+                                int i17 = (i14 << 3) + i16;
+                                map.put((String) objArr[i17], (List) objArr2[i17]);
                             }
                             j13 >>= 8;
-                            i17++;
+                            i16++;
                             c11 = c11;
                             j12 = j12;
                         }
                         c10 = c11;
                         j = j12;
-                        if (i16 != 8) {
+                        if (i15 != 8) {
                             break;
                         }
                     } else {
                         c10 = c11;
                         j = j12;
                     }
-                    if (i15 == length) {
+                    if (i14 == length) {
                         break;
                     }
-                    i15++;
+                    i14++;
                     c11 = c10;
                     j12 = j;
                 }
@@ -114,46 +114,46 @@ public final class g implements f {
             j10 = 128;
             j11 = 255;
         }
-        K k11 = this.f11254c;
+        K k11 = this.f10863c;
         if (k11 != null) {
-            Object[] objArr3 = k11.f15054b;
-            Object[] objArr4 = k11.f15055c;
-            long[] jArr4 = k11.f15053a;
+            Object[] objArr3 = k11.f15313b;
+            Object[] objArr4 = k11.f15314c;
+            long[] jArr4 = k11.f15312a;
             int length2 = jArr4.length - 2;
             if (length2 >= 0) {
-                int i19 = 0;
+                int i18 = 0;
                 while (true) {
-                    long j14 = jArr4[i19];
+                    long j14 = jArr4[i18];
                     if ((((~j14) << c10) & j14 & j) != j) {
-                        int i20 = 8 - ((~(i19 - length2)) >>> 31);
-                        int i21 = i12;
-                        while (i21 < i20) {
+                        int i19 = 8 - ((~(i18 - length2)) >>> 31);
+                        int i20 = i11;
+                        while (i20 < i19) {
                             if ((j14 & j11) < j10) {
-                                int i22 = (i19 << 3) + i21;
-                                Object obj = objArr3[i22];
-                                List list = (List) objArr4[i22];
+                                int i21 = (i18 << 3) + i20;
+                                Object obj = objArr3[i21];
+                                List list = (List) objArr4[i21];
                                 String str = (String) obj;
-                                i11 = i14;
+                                i10 = i13;
                                 if (list.size() == 1) {
-                                    Object objInvoke = ((Ne.a) list.get(i12)).invoke();
+                                    Object objInvoke = ((Pe.a) list.get(i11)).invoke();
                                     if (objInvoke != null) {
                                         if (!b(objInvoke)) {
-                                            throw new IllegalStateException(l.a(objInvoke).toString());
+                                            throw new IllegalStateException(k.a(objInvoke).toString());
                                         }
-                                        map.put(str, D5.a.p(objInvoke));
+                                        map.put(str, p143je.c.k(objInvoke));
                                     }
                                     jArr2 = jArr4;
                                 } else {
                                     int size = list.size();
                                     ArrayList arrayList = new ArrayList(size);
-                                    while (i12 < size) {
+                                    while (i11 < size) {
                                         long[] jArr5 = jArr4;
-                                        Object objInvoke2 = ((Ne.a) list.get(i12)).invoke();
+                                        Object objInvoke2 = ((Pe.a) list.get(i11)).invoke();
                                         if (objInvoke2 != null && !b(objInvoke2)) {
-                                            throw new IllegalStateException(l.a(objInvoke2).toString());
+                                            throw new IllegalStateException(k.a(objInvoke2).toString());
                                         }
                                         arrayList.add(objInvoke2);
-                                        i12++;
+                                        i11++;
                                         jArr4 = jArr5;
                                     }
                                     jArr2 = jArr4;
@@ -161,30 +161,30 @@ public final class g implements f {
                                 }
                             } else {
                                 jArr2 = jArr4;
-                                i11 = i14;
+                                i10 = i13;
                             }
-                            j14 >>= i11;
-                            i21++;
-                            i14 = i11;
+                            j14 >>= i10;
+                            i20++;
+                            i13 = i10;
                             jArr4 = jArr2;
-                            i12 = 0;
+                            i11 = 0;
                         }
                         jArr = jArr4;
-                        i10 = i14;
-                        if (i20 != i10) {
+                        i7 = i13;
+                        if (i19 != i7) {
                             break;
                         }
                     } else {
                         jArr = jArr4;
-                        i10 = i14;
+                        i7 = i13;
                     }
-                    if (i19 == length2) {
+                    if (i18 == length2) {
                         break;
                     }
-                    i19++;
-                    i14 = i10;
+                    i18++;
+                    i13 = i7;
                     jArr4 = jArr;
-                    i12 = 0;
+                    i11 = 0;
                 }
             }
         }
@@ -193,7 +193,7 @@ public final class g implements f {
 
     @Override // P0.f
     public final Object d(String str) {
-        K k = this.f11253b;
+        K k = this.f10862b;
         List list = k != null ? (List) k.k(str) : null;
         List list2 = list;
         if (list2 == null || list2.isEmpty()) {
@@ -205,24 +205,24 @@ public final class g implements f {
             if (iF < 0) {
                 iF = ~iF;
             }
-            Object[] objArr = k.f15055c;
+            Object[] objArr = k.f15314c;
             Object obj = objArr[iF];
-            k.f15054b[iF] = str;
+            k.f15313b[iF] = str;
             objArr[iF] = listSubList;
         }
         return list.get(0);
     }
 
     @Override // P0.f
-    public final e e(String str, Ne.a aVar) {
+    public final e e(String str, Pe.a aVar) {
         int length = str.length();
-        for (int i10 = 0; i10 < length; i10++) {
-            if (!p179m5.b.J(str.charAt(i10))) {
-                K k = this.f11254c;
+        for (int i7 = 0; i7 < length; i7++) {
+            if (!p179m5.c.y(str.charAt(i7))) {
+                K k = this.f10863c;
                 if (k == null) {
-                    long[] jArr = S.f15071a;
+                    long[] jArr = S.f15330a;
                     k = new K();
-                    this.f11254c = k;
+                    this.f10863c = k;
                 }
                 Object objG = k.g(str);
                 if (objG == null) {
@@ -230,7 +230,11 @@ public final class g implements f {
                     k.m(str, objG);
                 }
                 ((List) objG).add(aVar);
-                return new p239q5.d(k, str, aVar);
+                p237q5.d dVar = new p237q5.d();
+                dVar.f43969b = k;
+                dVar.f43968a = str;
+                dVar.f43970c = aVar;
+                return dVar;
             }
         }
         throw new IllegalArgumentException("Registered key is empty or blank");

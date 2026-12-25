@@ -4,13 +4,13 @@ import android.app.Activity;
 import android.os.Bundle;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class r extends AbstractC1204g {
-    @Override // androidx.lifecycle.AbstractC1204g, android.app.Application.ActivityLifecycleCallbacks
+public final class r extends AbstractC1236g {
+    @Override // androidx.lifecycle.AbstractC1236g, android.app.Application.ActivityLifecycleCallbacks
     public void onActivityCreated(Activity activity, Bundle bundle) {
-        Oe.k.e(activity, PushConstants.INTENT_ACTIVITY_NAME);
-        int i10 = N.f19869b;
+        Qe.k.e(activity, PushConstants.INTENT_ACTIVITY_NAME);
+        int i7 = N.f20419b;
         L.b(activity);
     }
 }

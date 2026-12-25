@@ -12,7 +12,7 @@ import java.util.Iterator;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class cy {
 
@@ -26,35 +26,35 @@ public class cy {
     public String f182b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public String f31132c;
+    public String f30349c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public String f31133d;
+    public String f30350d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public String f31134e;
+    public String f30351e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public String f31135f;
+    public String f30352f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public String f31136g;
+    public String f30353g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    protected String f31137h;
+    protected String f30354h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private String f31138i;
+    private String f30355i;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private ArrayList<dh> f181a = new ArrayList<>();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private double f31130a = 0.1d;
+    private double f30347a = 0.1d;
     private String j = "s.mi1.cc";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private long f31131b = com.heytap.mcssdk.constant.a.f25240f;
+    private long f30348b = com.heytap.mcssdk.constant.a.f24473f;
 
     public cy(String str) {
         this.f180a = "";
@@ -63,28 +63,28 @@ public class cy {
         }
         this.f179a = System.currentTimeMillis();
         this.f181a.add(new dh(str, -1));
-        this.f180a = dc.m342a();
+        this.f180a = dc.m341a();
         this.f182b = str;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m336a() {
-        return TextUtils.equals(this.f180a, dc.m342a());
+    public boolean m335a() {
+        return TextUtils.equals(this.f180a, dc.m341a());
     }
 
     public boolean b() {
-        return System.currentTimeMillis() - this.f179a < this.f31131b;
+        return System.currentTimeMillis() - this.f179a < this.f30348b;
     }
 
     public boolean c() {
-        long j = this.f31131b;
+        long j = this.f30348b;
         if (864000000 >= j) {
             j = 864000000;
         }
         long jCurrentTimeMillis = System.currentTimeMillis();
         long j10 = this.f179a;
         if (jCurrentTimeMillis - j10 <= j) {
-            return jCurrentTimeMillis - j10 > this.f31131b && this.f180a.startsWith("WIFI-");
+            return jCurrentTimeMillis - j10 > this.f30348b && this.f180a.startsWith("WIFI-");
         }
         return true;
     }
@@ -112,7 +112,7 @@ public class cy {
 
     public void a(long j) {
         if (j > 0) {
-            this.f31131b = j;
+            this.f30348b = j;
             return;
         }
         throw new IllegalArgumentException(H.b.f(j, "the duration is invalid "));
@@ -143,7 +143,7 @@ public class cy {
                 Iterator<String> it = a(true).iterator();
                 while (it.hasNext()) {
                     da daVarA = da.a(it.next(), url.getPort());
-                    arrayList.add(new URL(url.getProtocol(), daVarA.m341a(), daVarA.a(), url.getFile()).toString());
+                    arrayList.add(new URL(url.getProtocol(), daVarA.m340a(), daVarA.a(), url.getFile()).toString());
                 }
                 return arrayList;
             }
@@ -166,8 +166,8 @@ public class cy {
         }
     }
 
-    public void a(String str, int i10, long j, long j10, Exception exc) {
-        a(str, new cx(i10, j, j10, exc));
+    public void a(String str, int i7, long j, long j10, Exception exc) {
+        a(str, new cx(i7, j, j10, exc));
     }
 
     public synchronized void a(String str, cx cxVar) {
@@ -180,7 +180,7 @@ public class cy {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public synchronized ArrayList<String> m333a() {
+    public synchronized ArrayList<String> m332a() {
         return a(false);
     }
 
@@ -192,8 +192,8 @@ public class cy {
             this.f181a.toArray(dhVarArr);
             Arrays.sort(dhVarArr);
             arrayList = new ArrayList<>();
-            for (int i10 = 0; i10 < size; i10++) {
-                dh dhVar = dhVarArr[i10];
+            for (int i7 = 0; i7 < size; i7++) {
+                dh dhVar = dhVarArr[i7];
                 if (z) {
                     arrayList.add(dhVar.f198a);
                 } else {
@@ -212,7 +212,7 @@ public class cy {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public synchronized void m335a(String str) {
+    public synchronized void m334a(String str) {
         a(new dh(str));
     }
 
@@ -222,35 +222,35 @@ public class cy {
     }
 
     public synchronized void a(String[] strArr) {
-        int i10;
+        int i7;
         try {
             int size = this.f181a.size() - 1;
             while (true) {
-                i10 = 0;
+                i7 = 0;
                 if (size < 0) {
                     break;
                 }
                 int length = strArr.length;
-                while (i10 < length) {
-                    if (TextUtils.equals(this.f181a.get(size).f198a, strArr[i10])) {
+                while (i7 < length) {
+                    if (TextUtils.equals(this.f181a.get(size).f198a, strArr[i7])) {
                         this.f181a.remove(size);
                         break;
                     }
-                    i10++;
+                    i7++;
                 }
                 size--;
             }
             Iterator<dh> it = this.f181a.iterator();
-            int i11 = 0;
+            int i10 = 0;
             while (it.hasNext()) {
-                int i12 = it.next().f31149a;
-                if (i12 > i11) {
-                    i11 = i12;
+                int i11 = it.next().f30366a;
+                if (i11 > i10) {
+                    i10 = i11;
                 }
             }
-            while (i10 < strArr.length) {
-                a(new dh(strArr[i10], (strArr.length + i11) - i10));
-                i10++;
+            while (i7 < strArr.length) {
+                a(new dh(strArr[i7], (strArr.length + i10) - i7));
+                i7++;
             }
         } catch (Throwable th) {
             throw th;
@@ -258,37 +258,37 @@ public class cy {
     }
 
     public synchronized String a() {
-        if (!TextUtils.isEmpty(this.f31138i)) {
-            return this.f31138i;
+        if (!TextUtils.isEmpty(this.f30355i)) {
+            return this.f30355i;
         }
-        if (TextUtils.isEmpty(this.f31134e)) {
+        if (TextUtils.isEmpty(this.f30351e)) {
             return "hardcode_isp";
         }
-        String strA = bo.a(new String[]{this.f31134e, this.f31132c, this.f31133d, this.f31136g, this.f31135f}, "_");
-        this.f31138i = strA;
+        String strA = bo.a(new String[]{this.f30351e, this.f30349c, this.f30350d, this.f30353g, this.f30352f}, "_");
+        this.f30355i = strA;
         return strA;
     }
 
     public void a(double d9) {
-        this.f31130a = d9;
+        this.f30347a = d9;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public synchronized JSONObject m334a() {
+    public synchronized JSONObject m333a() {
         JSONObject jSONObject;
         try {
             jSONObject = new JSONObject();
             jSONObject.put("net", this.f180a);
-            jSONObject.put(RemoteMessageConst.TTL, this.f31131b);
-            jSONObject.put("pct", this.f31130a);
+            jSONObject.put(RemoteMessageConst.TTL, this.f30348b);
+            jSONObject.put("pct", this.f30347a);
             jSONObject.put(TimeDisplaySetting.TIME_DISPLAY_SETTING, this.f179a);
-            jSONObject.put("city", this.f31133d);
-            jSONObject.put("prv", this.f31132c);
-            jSONObject.put("cty", this.f31136g);
-            jSONObject.put("isp", this.f31134e);
-            jSONObject.put("ip", this.f31135f);
+            jSONObject.put("city", this.f30350d);
+            jSONObject.put("prv", this.f30349c);
+            jSONObject.put("cty", this.f30353g);
+            jSONObject.put("isp", this.f30351e);
+            jSONObject.put("ip", this.f30352f);
             jSONObject.put("host", this.f182b);
-            jSONObject.put("xf", this.f31137h);
+            jSONObject.put("xf", this.f30354h);
             JSONArray jSONArray = new JSONArray();
             Iterator<dh> it = this.f181a.iterator();
             while (it.hasNext()) {
@@ -303,19 +303,19 @@ public class cy {
 
     public synchronized cy a(JSONObject jSONObject) {
         this.f180a = jSONObject.optString("net");
-        this.f31131b = jSONObject.getLong(RemoteMessageConst.TTL);
-        this.f31130a = jSONObject.getDouble("pct");
+        this.f30348b = jSONObject.getLong(RemoteMessageConst.TTL);
+        this.f30347a = jSONObject.getDouble("pct");
         this.f179a = jSONObject.getLong(TimeDisplaySetting.TIME_DISPLAY_SETTING);
-        this.f31133d = jSONObject.optString("city");
-        this.f31132c = jSONObject.optString("prv");
-        this.f31136g = jSONObject.optString("cty");
-        this.f31134e = jSONObject.optString("isp");
-        this.f31135f = jSONObject.optString("ip");
+        this.f30350d = jSONObject.optString("city");
+        this.f30349c = jSONObject.optString("prv");
+        this.f30353g = jSONObject.optString("cty");
+        this.f30351e = jSONObject.optString("isp");
+        this.f30352f = jSONObject.optString("ip");
         this.f182b = jSONObject.optString("host");
-        this.f31137h = jSONObject.optString("xf");
+        this.f30354h = jSONObject.optString("xf");
         JSONArray jSONArray = jSONObject.getJSONArray("fbs");
-        for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-            a(new dh().a(jSONArray.getJSONObject(i10)));
+        for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+            a(new dh().a(jSONArray.getJSONObject(i7)));
         }
         return this;
     }

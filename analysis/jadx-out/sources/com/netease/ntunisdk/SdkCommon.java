@@ -38,9 +38,9 @@ import java.util.LinkedList;
 import java.util.Locale;
 import java.util.UUID;
 import org.json.JSONObject;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SdkCommon extends SdkBase {
     private static final int CODE = Math.abs(-492869247) & 65535;
@@ -84,25 +84,25 @@ public class SdkCommon extends SdkBase {
         new AlertDialog.Builder(this.myCtx).setTitle("难以自动触发，主动检查是否调用以下接口").setMultiChoiceItems(new String[]{"SdkMgr.getInst().handleOnActivityResult(requestCode, resultCode, data)", "SdkMgr.getInst().handleOnNewIntent(intent)", "SdkMgr.getInst().handleOnSaveInstanceState(outState);", "SdkMgr.getInst().handleOnStop()", "SdkMgr.getInst().exit()"}, zArr, new DialogInterface.OnMultiChoiceClickListener() { // from class: com.netease.ntunisdk.SdkCommon.4
             @Override // android.content.DialogInterface.OnMultiChoiceClickListener
             @SensorsDataInstrumented
-            public void onClick(DialogInterface dialogInterface, int i10, boolean z) {
-                zArr[i10] = z;
-                SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i10);
+            public void onClick(DialogInterface dialogInterface, int i7, boolean z) {
+                zArr[i7] = z;
+                SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i7);
             }
         }).setPositiveButton(CommonTips.OK_BTN, new DialogInterface.OnClickListener() { // from class: com.netease.ntunisdk.SdkCommon.3
             @Override // android.content.DialogInterface.OnClickListener
             @SensorsDataInstrumented
-            public void onClick(DialogInterface dialogInterface, int i10) {
-                int i11 = 0;
+            public void onClick(DialogInterface dialogInterface, int i7) {
+                int i10 = 0;
                 while (true) {
                     boolean[] zArr2 = zArr;
-                    if (i11 >= zArr2.length) {
-                        SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i10);
+                    if (i10 >= zArr2.length) {
+                        SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i7);
                         return;
                     } else {
-                        if (zArr2[i11]) {
-                            SdkCommon.this.sendCheckApiData(strArr[i11], 1);
+                        if (zArr2[i10]) {
+                            SdkCommon.this.sendCheckApiData(strArr[i10], 1);
                         }
-                        i11++;
+                        i10++;
                     }
                 }
             }
@@ -186,8 +186,8 @@ public class SdkCommon extends SdkBase {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void sendCheckApiData(final String str, int i10) {
-        final String str2 = this.commonUrl + "&action=" + str + "&actionValue=" + i10;
+    public void sendCheckApiData(final String str, int i7) {
+        final String str2 = this.commonUrl + "&action=" + str + "&actionValue=" + i7;
         UniSdkUtils.d(TAG, "sendCheckApiData url:".concat(str2));
         NetUtil.wget(str2, new WgetDoneCallback() { // from class: com.netease.ntunisdk.SdkCommon.11
             @Override // com.netease.ntunisdk.base.utils.WgetDoneCallback
@@ -266,11 +266,11 @@ public class SdkCommon extends SdkBase {
                         strOptString = null;
                     }
                     SdkCommon.this.setPropStr(ConstProp.UNISDK_LOGIN_ERR_MSG, strOptString2);
-                    final int i10 = (iOptInt != 0 || TextUtils.isEmpty(strOptString3) || TextUtils.isEmpty(strOptString)) ? 10 : 0;
+                    final int i7 = (iOptInt != 0 || TextUtils.isEmpty(strOptString3) || TextUtils.isEmpty(strOptString)) ? 10 : 0;
                     SdkCommon.this.runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.SdkCommon.13.2
                         @Override // java.lang.Runnable
                         public void run() throws Throwable {
-                            SdkCommon.this.loginDone(i10);
+                            SdkCommon.this.loginDone(i7);
                         }
                     });
                 } catch (Exception e5) {
@@ -420,7 +420,7 @@ public class SdkCommon extends SdkBase {
                     JSONObject jSONObject3 = new JSONObject(str);
                     int iOptInt = jSONObject3.optInt("code");
                     String strOptString = jSONObject3.optString("status");
-                    final int i10 = iOptInt != 0 ? 3 : 2;
+                    final int i7 = iOptInt != 0 ? 3 : 2;
                     if (iOptInt != 0) {
                         orderInfo.setOrderErrReason(strOptString);
                     } else {
@@ -434,7 +434,7 @@ public class SdkCommon extends SdkBase {
                     SdkCommon.this.runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.SdkCommon.14.2
                         @Override // java.lang.Runnable
                         public void run() throws Throwable {
-                            orderInfo.setOrderStatus(i10);
+                            orderInfo.setOrderStatus(i7);
                             AnonymousClass14 anonymousClass14 = AnonymousClass14.this;
                             SdkCommon.this.checkOrderDone(orderInfo);
                         }
@@ -461,8 +461,8 @@ public class SdkCommon extends SdkBase {
             new AlertDialog.Builder(this.myCtx).setTitle("已完成支付订单").setItems(strArr, new DialogInterface.OnClickListener() { // from class: com.netease.ntunisdk.SdkCommon.12
                 @Override // android.content.DialogInterface.OnClickListener
                 @SensorsDataInstrumented
-                public void onClick(DialogInterface dialogInterface, int i10) {
-                    String str = strArr[i10];
+                public void onClick(DialogInterface dialogInterface, int i7) {
+                    String str = strArr[i7];
                     String string = SdkCommon.this.sp.getString(str, null);
                     if (string != null) {
                         CommonSdkProxyActivity.orderinfo((Activity) ((SdkBase) SdkCommon.this).myCtx, SdkCommon.UNI_REQ_CODE_ORDERINFO, string);
@@ -471,7 +471,7 @@ public class SdkCommon extends SdkBase {
                     } else {
                         UniSdkUtils.e(SdkCommon.TAG, "not login yet");
                     }
-                    SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i10);
+                    SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i7);
                 }
             }).create().show();
         }
@@ -481,8 +481,8 @@ public class SdkCommon extends SdkBase {
         new AlertDialog.Builder(this.myCtx).setTitle("提示").setMessage(str).setPositiveButton(CommonTips.OK_BTN, new DialogInterface.OnClickListener() { // from class: com.netease.ntunisdk.SdkCommon.5
             @Override // android.content.DialogInterface.OnClickListener
             @SensorsDataInstrumented
-            public void onClick(DialogInterface dialogInterface, int i10) {
-                SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i10);
+            public void onClick(DialogInterface dialogInterface, int i7) {
+                SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i7);
             }
         }).show();
     }
@@ -515,14 +515,14 @@ public class SdkCommon extends SdkBase {
         if (!this.isCanTest) {
             this.commonUI.show("支付", CommonTips.checkOrderTips, new CommonUI.UICallback() { // from class: com.netease.ntunisdk.SdkCommon.6
                 @Override // com.netease.ntunisdk.CommonUI.UICallback
-                public void fail(int i10, String str) throws Throwable {
+                public void fail(int i7, String str) throws Throwable {
                     UniSdkUtils.d(SdkCommon.TAG, "调用sdk支付失败...");
                     orderInfo.setOrderStatus(3);
                     SdkCommon.this.checkOrderDone(orderInfo);
                 }
 
                 @Override // com.netease.ntunisdk.CommonUI.UICallback
-                public void success(int i10, String str) throws Throwable {
+                public void success(int i7, String str) throws Throwable {
                     UniSdkUtils.d(SdkCommon.TAG, "调用sdk支付成功...");
                     orderInfo.setOrderStatus(2);
                     SdkCommon.this.checkOrderDone(orderInfo);
@@ -625,7 +625,7 @@ public class SdkCommon extends SdkBase {
         String propStr2 = getPropStr(ConstProp.JF_GAMEID);
         String appPackageName = UniSdkUtils.getAppPackageName(this.myCtx);
         String sDKVersion = getSDKVersion();
-        StringBuilder sbI = AbstractC2594p.i("http://apkqctest.x.netease.com/api_apkcheck.php?appid=", propStr, "&gameid=", propStr2, "&packagename=");
+        StringBuilder sbI = AbstractC2552p.i("http://apkqctest.x.netease.com/api_apkcheck.php?appid=", propStr, "&gameid=", propStr2, "&packagename=");
         sbI.append(appPackageName);
         sbI.append("&versioncode=");
         sbI.append(appVersionCode);
@@ -639,14 +639,14 @@ public class SdkCommon extends SdkBase {
         if (!this.isCanTest) {
             this.commonUI.show("初始化", CommonTips.OK_BTN, CommonTips.FAIL_BTN, "", "", new CommonUI.UICallback() { // from class: com.netease.ntunisdk.SdkCommon.1
                 @Override // com.netease.ntunisdk.CommonUI.UICallback
-                public void fail(int i10, String str) {
+                public void fail(int i7, String str) {
                     UniSdkUtils.d(SdkCommon.TAG, "sdk初始化失败...");
                     onFinishInitListener.finishInit(1);
                     ((SdkBase) SdkCommon.this).hasInit = false;
                 }
 
                 @Override // com.netease.ntunisdk.CommonUI.UICallback
-                public void success(int i10, String str) {
+                public void success(int i7, String str) {
                     UniSdkUtils.d(SdkCommon.TAG, "sdk初始化成功...");
                     onFinishInitListener.finishInit(0);
                 }
@@ -656,10 +656,10 @@ public class SdkCommon extends SdkBase {
         ApiRecorder.init(this.sp);
         ApiRecorder.append(ApiRecorder.Type.init);
         this.isInitSuccess = true;
-        int i10 = this.sp.getInt("suc_order_cnt", 0);
-        if (i10 > 0) {
-            for (int i11 = i10 - 1; i11 >= 0; i11 += -1) {
-                this.cachedOrderId.add(this.sp.getString("order_index_" + i11, "ERROR"));
+        int i7 = this.sp.getInt("suc_order_cnt", 0);
+        if (i7 > 0) {
+            for (int i10 = i7 - 1; i10 >= 0; i10 += -1) {
+                this.cachedOrderId.add(this.sp.getString("order_index_" + i10, "ERROR"));
             }
         }
         if (onFinishInitListener != null) {
@@ -688,14 +688,14 @@ public class SdkCommon extends SdkBase {
         } else {
             this.commonUI.show("登录", CommonTips.loginTips, new CommonUI.UICallback() { // from class: com.netease.ntunisdk.SdkCommon.2
                 @Override // com.netease.ntunisdk.CommonUI.UICallback
-                public void fail(int i10, String str) throws Throwable {
+                public void fail(int i7, String str) throws Throwable {
                     UniSdkUtils.d(SdkCommon.TAG, "调用sdk登录失败...");
                     SdkCommon.this.resetCommonProp();
                     SdkCommon.this.loginDone(10);
                 }
 
                 @Override // com.netease.ntunisdk.CommonUI.UICallback
-                public void success(int i10, String str) throws Throwable {
+                public void success(int i7, String str) throws Throwable {
                     UniSdkUtils.d(SdkCommon.TAG, "调用sdk登录成功...");
                     SdkCommon sdkCommon = SdkCommon.this;
                     String spString = sdkCommon.getSpString(sdkCommon.UID);
@@ -731,13 +731,13 @@ public class SdkCommon extends SdkBase {
         } else {
             this.commonUI.show("退出", CommonTips.logoutTips, new CommonUI.UICallback() { // from class: com.netease.ntunisdk.SdkCommon.7
                 @Override // com.netease.ntunisdk.CommonUI.UICallback
-                public void fail(int i10, String str) {
+                public void fail(int i7, String str) {
                     UniSdkUtils.d(SdkCommon.TAG, "调用sdk退出失败...");
                     SdkCommon.this.logoutDone(1);
                 }
 
                 @Override // com.netease.ntunisdk.CommonUI.UICallback
-                public void success(int i10, String str) {
+                public void success(int i7, String str) {
                     UniSdkUtils.d(SdkCommon.TAG, "调用sdk退出成功...");
                     SdkCommon.this.resetCommonProp();
                     SdkCommon.this.logoutDone(0);
@@ -765,26 +765,26 @@ public class SdkCommon extends SdkBase {
         } else {
             this.commonUI.show("退出页", "渠道有退出页", "渠道无退出页", "", CommonTips.openExitViewTips, new CommonUI.UICallback() { // from class: com.netease.ntunisdk.SdkCommon.8
                 @Override // com.netease.ntunisdk.CommonUI.UICallback
-                public void fail(int i10, String str) {
+                public void fail(int i7, String str) {
                     Toast.makeText(((SdkBase) SdkCommon.this).myCtx, "由游戏提供的界面退出", 0).show();
                     SdkCommon.this.openExitViewFailed();
                 }
 
                 @Override // com.netease.ntunisdk.CommonUI.UICallback
-                public void success(int i10, String str) {
+                public void success(int i7, String str) {
                     Toast.makeText(((SdkBase) SdkCommon.this).myCtx, "由渠道提供的界面退出", 0).show();
                     new AlertDialog.Builder(((SdkBase) SdkCommon.this).myCtx).setTitle("渠道提供的退出界面").setMessage("确定退出游戏么？").setPositiveButton(CommonTips.OK_BTN, new DialogInterface.OnClickListener() { // from class: com.netease.ntunisdk.SdkCommon.8.2
                         @Override // android.content.DialogInterface.OnClickListener
                         @SensorsDataInstrumented
-                        public void onClick(DialogInterface dialogInterface, int i11) {
+                        public void onClick(DialogInterface dialogInterface, int i10) {
                             SdkCommon.this.exitDone();
-                            SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i11);
+                            SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i10);
                         }
                     }).setNegativeButton("取消", new DialogInterface.OnClickListener() { // from class: com.netease.ntunisdk.SdkCommon.8.1
                         @Override // android.content.DialogInterface.OnClickListener
                         @SensorsDataInstrumented
-                        public void onClick(DialogInterface dialogInterface, int i11) {
-                            SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i11);
+                        public void onClick(DialogInterface dialogInterface, int i10) {
+                            SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i10);
                         }
                     }).create().show();
                 }
@@ -859,12 +859,12 @@ public class SdkCommon extends SdkBase {
     }
 
     @Override // com.netease.ntunisdk.base.SdkBase
-    public void sdkOnActivityResult(int i10, int i11, Intent intent) throws Throwable {
+    public void sdkOnActivityResult(int i7, int i10, Intent intent) throws Throwable {
         sendCheckApiData("handleOnActivityResult", 1);
         if (this.isCanTest) {
             ApiRecorder.append(ApiRecorder.Type.onActivityResult);
             String stringExtra = intent != null ? intent.getStringExtra("extras") : "";
-            switch (i10) {
+            switch (i7) {
                 case UNI_REQ_CODE_LOGIN /* 13141 */:
                     if (TextUtils.equals(stringExtra, "login_cancel")) {
                         resetCommonProp();
@@ -959,10 +959,10 @@ public class SdkCommon extends SdkBase {
     }
 
     @Override // com.netease.ntunisdk.base.SdkBase
-    public void sdkOnRequestPermissionsResult(int i10, String[] strArr, int[] iArr) {
+    public void sdkOnRequestPermissionsResult(int i7, String[] strArr, int[] iArr) {
         if (this.isCanTest) {
             ApiRecorder.append(ApiRecorder.Type.onRequestPermissionsResult);
-            if (CODE == i10) {
+            if (CODE == i7) {
                 Toast.makeText(this.myCtx, "onRequestPermissionsResult 测试成功", 1).show();
             }
         }
@@ -1030,12 +1030,12 @@ public class SdkCommon extends SdkBase {
     public void share(ShareInfo shareInfo) {
         this.commonUI.show("分享", CommonTips.shareTips, new CommonUI.UICallback() { // from class: com.netease.ntunisdk.SdkCommon.9
             @Override // com.netease.ntunisdk.CommonUI.UICallback
-            public void fail(int i10, String str) {
+            public void fail(int i7, String str) {
                 SdkCommon.this.shareFinished(false);
             }
 
             @Override // com.netease.ntunisdk.CommonUI.UICallback
-            public void success(int i10, String str) {
+            public void success(int i7, String str) {
                 SdkCommon.this.shareFinished(true);
             }
         });

@@ -7,13 +7,13 @@ import java.util.concurrent.ScheduledThreadPoolExecutor;
 import java.util.concurrent.ThreadFactory;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ScheduledThreadPoolExecutorEnhance extends ScheduledThreadPoolExecutor implements AutoCloseable {
     private static final String TAG = "ScheduledThreadPoolExec";
 
-    public ScheduledThreadPoolExecutorEnhance(int i10, ThreadFactory threadFactory) {
-        super(i10, threadFactory);
+    public ScheduledThreadPoolExecutorEnhance(int i7, ThreadFactory threadFactory) {
+        super(i7, threadFactory);
     }
 
     @Override // java.util.concurrent.ThreadPoolExecutor

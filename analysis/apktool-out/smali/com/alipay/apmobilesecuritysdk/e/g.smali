@@ -1,6 +1,6 @@
 .class public final Lcom/alipay/apmobilesecuritysdk/e/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -40,7 +40,7 @@
     move-result-object p0
 
     .line 2
-    invoke-static {p0}, LU3/f;->r(Ljava/lang/String;)Z
+    invoke-static {p0}, Lje/c;->f(Ljava/lang/String;)Z
 
     move-result p1
 
@@ -61,15 +61,15 @@
 
     :cond_0
     :try_start_1
-    invoke-static {}, LO4/c;->M()Ljava/lang/String;
+    invoke-static {}, Landroid/support/v4/media/session/f;->d()Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-static {p1, p0}, LO4/c;->T(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, p0}, Landroid/support/v4/media/session/f;->q(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {p0}, LU3/f;->r(Ljava/lang/String;)Z
+    invoke-static {p0}, Lje/c;->f(Ljava/lang/String;)Z
 
     move-result p1
 
@@ -196,11 +196,11 @@
 
     move-result-object p1
 
-    invoke-static {}, LO4/c;->M()Ljava/lang/String;
+    invoke-static {}, Landroid/support/v4/media/session/f;->d()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-static {v1, p2}, LO4/c;->N(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, p2}, Landroid/support/v4/media/session/f;->h(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p2
 

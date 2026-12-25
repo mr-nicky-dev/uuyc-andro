@@ -8,7 +8,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PLSharedPreferences {
     private static final String MOVE_TO_DE_RECORDS = "grs_move2DE_records";
@@ -71,12 +71,12 @@ public class PLSharedPreferences {
         if (sharedPreferences != null) {
             try {
                 JSONArray jSONArray = new JSONArray(sharedPreferences.getString(str, ""));
-                for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                    JSONObject jSONObject = jSONArray.getJSONObject(i10);
+                for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                    JSONObject jSONObject = jSONArray.getJSONObject(i7);
                     JSONArray jSONArrayNames = jSONObject.names();
                     if (jSONArrayNames != null) {
-                        for (int i11 = 0; i11 < jSONArrayNames.length(); i11++) {
-                            String string = jSONArrayNames.getString(i11);
+                        for (int i10 = 0; i10 < jSONArrayNames.length(); i10++) {
+                            String string = jSONArrayNames.getString(i10);
                             map.put(string, jSONObject.getString(string));
                         }
                     }

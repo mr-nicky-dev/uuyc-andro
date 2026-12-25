@@ -1,6 +1,6 @@
 .class public abstract Lio/sentry/A1;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -469,7 +469,7 @@
 
     .line 26
     .line 27
-    invoke-interface {v1, v2, v3, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v1, v2, v3, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 28
     .line 29
@@ -671,7 +671,7 @@
     move-result-object v6
 
     .line 120
-    invoke-interface {v3, v4, v5, v6}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v3, v4, v5, v6}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 121
     .line 122
@@ -727,7 +727,7 @@
     move-result v3
 
     .line 149
-    invoke-static {p1, p0, v3}, LYf/a;->D(Lio/sentry/o2;Lio/sentry/o2;Z)Z
+    invoke-static {p1, p0, v3}, Landroidx/leanback/transition/e;->L(Lio/sentry/o2;Lio/sentry/o2;Z)Z
 
     .line 150
     .line 151
@@ -774,7 +774,7 @@
 
     .line 171
     .line 172
-    invoke-interface {p1, v4, v5, v6}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v4, v5, v6}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
@@ -832,7 +832,7 @@
 
     .line 196
     .line 197
-    invoke-interface {v3, v4, v5, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v3, v4, v5, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 198
     .line 199
@@ -1055,7 +1055,7 @@
 
     .line 311
     .line 312
-    new-instance p1, Lio/sentry/internal/debugmeta/c;
+    new-instance p1, Lc5/a;
 
     .line 313
     .line 314
@@ -1063,7 +1063,7 @@
 
     .line 315
     .line 316
-    invoke-direct {p1, v0}, Lio/sentry/internal/debugmeta/c;-><init>(I)V
+    invoke-direct {p1, v0}, Lc5/a;-><init>(I)V
 
     .line 317
     .line 318
@@ -1118,7 +1118,7 @@
     .line 341
     .line 342
     :try_start_5
-    invoke-interface {v0, p0}, Lio/sentry/o0;->j(Lio/sentry/o2;)V
+    invoke-interface {v0, p0}, Lio/sentry/o0;->i(Lio/sentry/o2;)V
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_2
 
@@ -1192,7 +1192,7 @@
     move-result-object v0
 
     .line 378
-    invoke-interface {v4, v5, v0, v3}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v4, v5, v0, v3}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_1
 
@@ -1255,7 +1255,7 @@
 
     .line 404
     .line 405
-    invoke-interface {v0, v3, v4, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v0, v3, v4, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
     :try_end_8
     .catchall {:try_start_8 .. :try_end_8} :catchall_1
 
@@ -1312,7 +1312,7 @@
 
     .line 429
     .line 430
-    invoke-interface {v0, v3, v4, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v0, v3, v4, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 431
     .line 432
@@ -1369,7 +1369,7 @@
 
     .line 454
     .line 455
-    invoke-interface {v0, v2, v3, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v0, v2, v3, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 456
     .line 457
@@ -1407,7 +1407,7 @@
     move-result-object v3
 
     .line 474
-    invoke-interface {p1, v0, v2, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 475
     .line 476
@@ -1456,7 +1456,7 @@
     move-result-object v3
 
     .line 499
-    invoke-interface {p1, v0, v2, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 500
     .line 501
@@ -1501,7 +1501,7 @@
     move-result-object v2
 
     .line 522
-    invoke-interface {p0, v0, p1, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p0, v0, p1, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 523
     .line 524
@@ -1531,7 +1531,7 @@
 
     .line 536
     .line 537
-    invoke-interface {p0, p1, v0, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p0, p1, v0, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_c
     .catchall {:try_start_c .. :try_end_c} :catchall_1
 
@@ -1607,7 +1607,7 @@
 
     .line 16
     .line 17
-    invoke-interface {v0, v1, v3, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, v3, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 18
     .line 19
@@ -1653,7 +1653,7 @@
 
     .line 39
     .line 40
-    invoke-interface {v0, v1, v2, v4}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, v2, v4}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 41
     .line 42
@@ -1745,7 +1745,7 @@
 
     .line 86
     .line 87
-    invoke-interface {v0, v1, v2, v4}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, v2, v4}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 88
     .line 89
@@ -1837,7 +1837,7 @@
     move-result-object v0
 
     .line 132
-    new-instance v2, LVb/b;
+    new-instance v2, LXb/b;
 
     .line 133
     .line 134
@@ -1845,7 +1845,7 @@
 
     .line 135
     .line 136
-    invoke-direct {v2, v4, v1}, LVb/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v4, v1}, LXb/b;-><init>(ILjava/lang/Object;)V
 
     .line 137
     .line 138
@@ -1880,7 +1880,7 @@
 
     .line 151
     .line 152
-    invoke-interface {v1, v2, v4, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v1, v2, v4, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 153
     .line 154
@@ -2040,337 +2040,336 @@
     move-result-object v1
 
     .line 231
-    const-class v2, Lio/sentry/internal/debugmeta/c;
+    invoke-direct {v0, v1}, Lio/sentry/internal/debugmeta/c;-><init>(Lio/sentry/S;)V
 
     .line 232
     .line 233
-    invoke-virtual {v2}, Ljava/lang/Class;->getClassLoader()Ljava/lang/ClassLoader;
-
     .line 234
+    invoke-virtual {p0, v0}, Lio/sentry/o2;->setDebugMetaLoader(Lio/sentry/internal/debugmeta/a;)V
+
     .line 235
     .line 236
-    move-result-object v2
-
     .line 237
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    :cond_7
+    invoke-virtual {p0}, Lio/sentry/o2;->getDebugMetaLoader()Lio/sentry/internal/debugmeta/a;
 
     .line 238
     .line 239
     .line 240
-    iput-object v1, v0, Lio/sentry/internal/debugmeta/c;->a:Ljava/lang/Object;
+    move-result-object v0
 
     .line 241
-    .line 242
-    invoke-static {v2}, LOf/d;->p(Ljava/lang/ClassLoader;)Ljava/lang/ClassLoader;
+    invoke-interface {v0}, Lio/sentry/internal/debugmeta/a;->e()Ljava/util/List;
 
+    .line 242
     .line 243
     .line 244
+    move-result-object v0
+
     .line 245
-    move-result-object v1
+    if-eqz v0, :cond_b
 
     .line 246
-    iput-object v1, v0, Lio/sentry/internal/debugmeta/c;->b:Ljava/lang/Object;
-
     .line 247
-    .line 248
-    invoke-virtual {p0, v0}, Lio/sentry/o2;->setDebugMetaLoader(Lio/sentry/internal/debugmeta/a;)V
+    invoke-virtual {p0}, Lio/sentry/o2;->getBundleIds()Ljava/util/Set;
 
+    .line 248
     .line 249
     .line 250
+    move-result-object v1
+
     .line 251
-    :cond_7
-    invoke-virtual {p0}, Lio/sentry/o2;->getDebugMetaLoader()Lio/sentry/internal/debugmeta/a;
+    invoke-interface {v1}, Ljava/util/Set;->isEmpty()Z
 
     .line 252
     .line 253
     .line 254
-    move-result-object v0
+    move-result v1
 
     .line 255
-    invoke-interface {v0}, Lio/sentry/internal/debugmeta/a;->e()Ljava/util/List;
+    if-eqz v1, :cond_9
 
     .line 256
     .line 257
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
     .line 258
-    move-result-object v0
-
     .line 259
-    if-eqz v0, :cond_b
-
     .line 260
+    move-result-object v1
+
     .line 261
-    invoke-virtual {p0}, Lio/sentry/o2;->getBundleIds()Ljava/util/Set;
+    :cond_8
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
     .line 262
     .line 263
     .line 264
-    move-result-object v1
+    move-result v2
 
     .line 265
-    invoke-interface {v1}, Ljava/util/Set;->isEmpty()Z
+    if-eqz v2, :cond_9
 
     .line 266
     .line 267
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
     .line 268
-    move-result v1
-
     .line 269
-    if-eqz v1, :cond_9
-
     .line 270
+    move-result-object v2
+
     .line 271
-    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+    check-cast v2, Ljava/util/Properties;
 
     .line 272
     .line 273
-    .line 274
-    move-result-object v1
+    const-string v4, "io.sentry.bundle-ids"
 
+    .line 274
     .line 275
-    :cond_8
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+    invoke-virtual {v2, v4}, Ljava/util/Properties;->getProperty(Ljava/lang/String;)Ljava/lang/String;
 
     .line 276
     .line 277
     .line 278
-    move-result v2
+    move-result-object v2
 
     .line 279
-    if-eqz v2, :cond_9
+    invoke-virtual {p0}, Lio/sentry/o2;->getLogger()Lio/sentry/S;
 
     .line 280
     .line 281
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
     .line 282
-    .line 283
-    .line 284
-    move-result-object v2
+    move-result-object v4
 
+    .line 283
+    sget-object v5, Lio/sentry/U1;->DEBUG:Lio/sentry/U1;
+
+    .line 284
     .line 285
-    check-cast v2, Ljava/util/Properties;
+    const-string v6, "Bundle IDs found: %s"
 
     .line 286
     .line 287
-    const-string v4, "io.sentry.bundle-ids"
+    filled-new-array {v2}, [Ljava/lang/Object;
 
     .line 288
     .line 289
-    invoke-virtual {v2, v4}, Ljava/util/Properties;->getProperty(Ljava/lang/String;)Ljava/lang/String;
-
     .line 290
+    move-result-object v7
+
     .line 291
+    invoke-interface {v4, v5, v6, v7}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+
     .line 292
-    move-result-object v2
-
     .line 293
-    invoke-virtual {p0}, Lio/sentry/o2;->getLogger()Lio/sentry/S;
-
     .line 294
+    if-eqz v2, :cond_8
+
     .line 295
     .line 296
-    move-result-object v4
+    const-string v4, ","
 
     .line 297
-    sget-object v5, Lio/sentry/U1;->DEBUG:Lio/sentry/U1;
-
     .line 298
+    const/4 v5, -0x1
+
     .line 299
-    const-string v6, "Bundle IDs found: %s"
+    invoke-virtual {v2, v4, v5}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
 
     .line 300
     .line 301
-    filled-new-array {v2}, [Ljava/lang/Object;
-
     .line 302
-    .line 303
-    .line 304
-    move-result-object v7
-
-    .line 305
-    invoke-interface {v4, v5, v6, v7}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 306
-    .line 307
-    .line 308
-    if-eqz v2, :cond_8
-
-    .line 309
-    .line 310
-    const-string v4, ","
-
-    .line 311
-    .line 312
-    const/4 v5, -0x1
-
-    .line 313
-    invoke-virtual {v2, v4, v5}, Ljava/lang/String;->split(Ljava/lang/String;I)[Ljava/lang/String;
-
-    .line 314
-    .line 315
-    .line 316
     move-result-object v2
 
-    .line 317
+    .line 303
     array-length v4, v2
 
-    .line 318
+    .line 304
     move v5, v3
 
-    .line 319
+    .line 305
     :goto_4
     if-ge v5, v4, :cond_8
 
-    .line 320
-    .line 321
+    .line 306
+    .line 307
     aget-object v6, v2, v5
 
-    .line 322
-    .line 323
+    .line 308
+    .line 309
     invoke-virtual {p0, v6}, Lio/sentry/o2;->addBundleId(Ljava/lang/String;)V
 
-    .line 324
-    .line 325
-    .line 326
+    .line 310
+    .line 311
+    .line 312
     add-int/lit8 v5, v5, 0x1
 
-    .line 327
-    .line 328
+    .line 313
+    .line 314
     goto :goto_4
 
-    .line 329
+    .line 315
     :cond_9
     invoke-virtual {p0}, Lio/sentry/o2;->getProguardUuid()Ljava/lang/String;
 
-    .line 330
-    .line 331
-    .line 332
+    .line 316
+    .line 317
+    .line 318
     move-result-object v1
 
-    .line 333
+    .line 319
     if-nez v1, :cond_b
 
-    .line 334
-    .line 335
+    .line 320
+    .line 321
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+
+    .line 322
+    .line 323
+    .line 324
+    move-result-object v0
+
+    .line 325
+    :cond_a
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 326
+    .line 327
+    .line 328
+    move-result v1
+
+    .line 329
+    if-eqz v1, :cond_b
+
+    .line 330
+    .line 331
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 332
+    .line 333
+    .line 334
+    move-result-object v1
+
+    .line 335
+    check-cast v1, Ljava/util/Properties;
 
     .line 336
     .line 337
-    .line 338
-    move-result-object v0
+    const-string v2, "io.sentry.ProguardUuids"
 
+    .line 338
     .line 339
-    :cond_a
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+    invoke-virtual {v1, v2}, Ljava/util/Properties;->getProperty(Ljava/lang/String;)Ljava/lang/String;
 
     .line 340
     .line 341
     .line 342
-    move-result v1
+    move-result-object v1
 
     .line 343
-    if-eqz v1, :cond_b
+    if-eqz v1, :cond_a
 
     .line 344
     .line 345
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/o2;->getLogger()Lio/sentry/S;
 
     .line 346
     .line 347
     .line 348
-    move-result-object v1
+    move-result-object v0
 
     .line 349
-    check-cast v1, Ljava/util/Properties;
+    sget-object v2, Lio/sentry/U1;->DEBUG:Lio/sentry/U1;
 
     .line 350
     .line 351
-    const-string v2, "io.sentry.ProguardUuids"
+    const-string v3, "Proguard UUID found: %s"
 
     .line 352
     .line 353
-    invoke-virtual {v1, v2}, Ljava/util/Properties;->getProperty(Ljava/lang/String;)Ljava/lang/String;
+    filled-new-array {v1}, [Ljava/lang/Object;
 
     .line 354
     .line 355
     .line 356
-    move-result-object v1
+    move-result-object v4
 
     .line 357
-    if-eqz v1, :cond_a
+    invoke-interface {v0, v2, v3, v4}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 358
     .line 359
-    invoke-virtual {p0}, Lio/sentry/o2;->getLogger()Lio/sentry/S;
-
     .line 360
-    .line 361
-    .line 362
-    move-result-object v0
-
-    .line 363
-    sget-object v2, Lio/sentry/U1;->DEBUG:Lio/sentry/U1;
-
-    .line 364
-    .line 365
-    const-string v3, "Proguard UUID found: %s"
-
-    .line 366
-    .line 367
-    filled-new-array {v1}, [Ljava/lang/Object;
-
-    .line 368
-    .line 369
-    .line 370
-    move-result-object v4
-
-    .line 371
-    invoke-interface {v0, v2, v3, v4}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
-
-    .line 372
-    .line 373
-    .line 374
     invoke-virtual {p0, v1}, Lio/sentry/o2;->setProguardUuid(Ljava/lang/String;)V
 
-    .line 375
-    .line 376
-    .line 377
+    .line 361
+    .line 362
+    .line 363
     :cond_b
     invoke-virtual {p0}, Lio/sentry/o2;->getThreadChecker()Lio/sentry/util/thread/a;
 
-    .line 378
-    .line 379
-    .line 380
+    .line 364
+    .line 365
+    .line 366
     move-result-object v0
 
-    .line 381
+    .line 367
     instance-of v0, v0, Lio/sentry/util/thread/b;
 
-    .line 382
-    .line 383
+    .line 368
+    .line 369
     if-eqz v0, :cond_c
 
-    .line 384
-    .line 385
+    .line 370
+    .line 371
     sget-object v0, Lio/sentry/util/thread/c;->b:Lio/sentry/util/thread/c;
 
-    .line 386
-    .line 387
+    .line 372
+    .line 373
     invoke-virtual {p0, v0}, Lio/sentry/o2;->setThreadChecker(Lio/sentry/util/thread/a;)V
 
-    .line 388
-    .line 389
-    .line 390
+    .line 374
+    .line 375
+    .line 376
     :cond_c
     invoke-virtual {p0}, Lio/sentry/o2;->getPerformanceCollectors()Ljava/util/List;
 
-    .line 391
-    .line 392
-    .line 393
+    .line 377
+    .line 378
+    .line 379
     move-result-object v0
 
-    .line 394
+    .line 380
     invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    .line 381
+    .line 382
+    .line 383
+    move-result v0
+
+    .line 384
+    if-eqz v0, :cond_d
+
+    .line 385
+    .line 386
+    new-instance v0, Lio/sentry/p0;
+
+    .line 387
+    .line 388
+    invoke-direct {v0}, Lio/sentry/p0;-><init>()V
+
+    .line 389
+    .line 390
+    .line 391
+    invoke-virtual {p0, v0}, Lio/sentry/o2;->addPerformanceCollector(Lio/sentry/U;)V
+
+    .line 392
+    .line 393
+    .line 394
+    :cond_d
+    invoke-virtual {p0}, Lio/sentry/o2;->isEnableBackpressureHandling()Z
 
     .line 395
     .line 396
@@ -2378,89 +2377,62 @@
     move-result v0
 
     .line 398
-    if-eqz v0, :cond_d
+    if-eqz v0, :cond_f
 
     .line 399
     .line 400
-    new-instance v0, Lio/sentry/p0;
+    sget-boolean v0, Lio/sentry/util/f;->a:Z
 
     .line 401
     .line 402
-    invoke-direct {v0}, Lio/sentry/p0;-><init>()V
+    if-nez v0, :cond_f
 
     .line 403
     .line 404
-    .line 405
-    invoke-virtual {p0, v0}, Lio/sentry/o2;->addPerformanceCollector(Lio/sentry/U;)V
+    invoke-virtual {p0}, Lio/sentry/o2;->getBackpressureMonitor()Lio/sentry/backpressure/b;
 
+    .line 405
     .line 406
     .line 407
+    move-result-object v0
+
     .line 408
-    :cond_d
-    invoke-virtual {p0}, Lio/sentry/o2;->isEnableBackpressureHandling()Z
+    instance-of v0, v0, Lio/sentry/backpressure/c;
 
     .line 409
     .line 410
-    .line 411
-    move-result v0
+    if-eqz v0, :cond_e
 
+    .line 411
     .line 412
-    if-eqz v0, :cond_f
+    new-instance v0, Lio/sentry/backpressure/a;
 
     .line 413
     .line 414
-    sget-boolean v0, Lio/sentry/util/f;->a:Z
+    invoke-direct {v0, p0}, Lio/sentry/backpressure/a;-><init>(Lio/sentry/o2;)V
 
     .line 415
     .line 416
-    if-nez v0, :cond_f
-
     .line 417
-    .line 418
-    invoke-virtual {p0}, Lio/sentry/o2;->getBackpressureMonitor()Lio/sentry/backpressure/b;
-
-    .line 419
-    .line 420
-    .line 421
-    move-result-object v0
-
-    .line 422
-    instance-of v0, v0, Lio/sentry/backpressure/c;
-
-    .line 423
-    .line 424
-    if-eqz v0, :cond_e
-
-    .line 425
-    .line 426
-    new-instance v0, Lio/sentry/backpressure/a;
-
-    .line 427
-    .line 428
-    invoke-direct {v0, p0}, Lio/sentry/backpressure/a;-><init>(Lio/sentry/o2;)V
-
-    .line 429
-    .line 430
-    .line 431
     invoke-virtual {p0, v0}, Lio/sentry/o2;->setBackpressureMonitor(Lio/sentry/backpressure/b;)V
 
-    .line 432
-    .line 433
-    .line 434
+    .line 418
+    .line 419
+    .line 420
     :cond_e
     invoke-virtual {p0}, Lio/sentry/o2;->getBackpressureMonitor()Lio/sentry/backpressure/b;
 
-    .line 435
-    .line 436
-    .line 437
+    .line 421
+    .line 422
+    .line 423
     move-result-object p0
 
-    .line 438
+    .line 424
     invoke-interface {p0}, Lio/sentry/backpressure/b;->start()V
 
-    .line 439
-    .line 440
-    .line 441
+    .line 425
+    .line 426
+    .line 427
     :cond_f
     return-void
 .end method
@@ -2513,7 +2485,7 @@
 
     .line 21
     .line 22
-    invoke-static {v0, v2}, Lk8/c;->o(Lio/sentry/S;Ljava/lang/String;)Z
+    invoke-static {v0, v2}, Lk8/c;->h(Lio/sentry/S;Ljava/lang/String;)Z
 
     .line 23
     .line 24
@@ -2548,7 +2520,7 @@
 
     .line 38
     .line 39
-    invoke-interface {v2, v4, v5, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v2, v4, v5, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 40
     .line 41
@@ -2570,7 +2542,7 @@
 
     .line 49
     .line 50
-    invoke-static {v0, v2}, Lk8/c;->o(Lio/sentry/S;Ljava/lang/String;)Z
+    invoke-static {v0, v2}, Lk8/c;->h(Lio/sentry/S;Ljava/lang/String;)Z
 
     .line 51
     .line 52
@@ -2602,7 +2574,7 @@
 
     .line 65
     .line 66
-    invoke-interface {v2, v4, v5, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v2, v4, v5, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 67
     .line 68
@@ -2624,7 +2596,7 @@
 
     .line 76
     .line 77
-    invoke-static {v0, v2}, Lk8/c;->o(Lio/sentry/S;Ljava/lang/String;)Z
+    invoke-static {v0, v2}, Lk8/c;->h(Lio/sentry/S;Ljava/lang/String;)Z
 
     .line 78
     .line 79
@@ -2656,7 +2628,7 @@
 
     .line 92
     .line 93
-    invoke-interface {v2, v4, v5, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v2, v4, v5, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 94
     .line 95
@@ -2752,7 +2724,7 @@
 
     .line 140
     .line 141
-    invoke-static {v0, v1}, Lk8/c;->o(Lio/sentry/S;Ljava/lang/String;)Z
+    invoke-static {v0, v1}, Lk8/c;->h(Lio/sentry/S;Ljava/lang/String;)Z
 
     .line 142
     .line 143
@@ -2764,7 +2736,7 @@
 
     .line 146
     .line 147
-    invoke-static {v0, v1}, Lk8/c;->r(Lio/sentry/S;Ljava/lang/String;)Ljava/lang/Class;
+    invoke-static {v0, v1}, Lk8/c;->n(Lio/sentry/S;Ljava/lang/String;)Ljava/lang/Class;
 
     .line 148
     .line 149
@@ -3228,7 +3200,7 @@
 
     .line 48
     .line 49
-    new-instance v4, LU3/c;
+    new-instance v4, LI7/g;
 
     .line 50
     .line 51
@@ -3236,12 +3208,12 @@
 
     .line 52
     .line 53
-    invoke-direct {v4, v5, v3, v1}, LU3/c;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v4, v5, v3, v1}, LI7/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 54
     .line 55
     .line 56
-    invoke-virtual {v4}, LU3/c;->l()Ljava/util/Properties;
+    invoke-virtual {v4}, LI7/g;->s()Ljava/util/Properties;
 
     .line 57
     .line 58
@@ -3284,7 +3256,7 @@
 
     .line 77
     .line 78
-    new-instance v4, LU3/c;
+    new-instance v4, LI7/g;
 
     .line 79
     .line 80
@@ -3292,12 +3264,12 @@
 
     .line 81
     .line 82
-    invoke-direct {v4, v5, v3, v1}, LU3/c;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v4, v5, v3, v1}, LI7/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 83
     .line 84
     .line 85
-    invoke-virtual {v4}, LU3/c;->l()Ljava/util/Properties;
+    invoke-virtual {v4}, LI7/g;->s()Ljava/util/Properties;
 
     .line 86
     .line 87
@@ -3336,7 +3308,7 @@
     move-result-object v3
 
     .line 105
-    invoke-static {v3}, LOf/d;->p(Ljava/lang/ClassLoader;)Ljava/lang/ClassLoader;
+    invoke-static {v3}, LYe/k;->i(Ljava/lang/ClassLoader;)Ljava/lang/ClassLoader;
 
     .line 106
     .line 107
@@ -3518,7 +3490,7 @@
     move-result-object v7
 
     .line 174
-    invoke-virtual {v1, v5, v3, v6, v7}, Lio/sentry/I0;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v1, v5, v3, v6, v7}, Lio/sentry/I0;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 175
     .line 176
@@ -3546,7 +3518,7 @@
     .line 187
     .line 188
     :cond_4
-    new-instance v3, LU3/c;
+    new-instance v3, LI7/g;
 
     .line 189
     .line 190
@@ -3554,12 +3526,12 @@
 
     .line 191
     .line 192
-    invoke-direct {v3, v5, v0, v1}, LU3/c;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v3, v5, v0, v1}, LI7/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 193
     .line 194
     .line 195
-    invoke-virtual {v3}, LU3/c;->l()Ljava/util/Properties;
+    invoke-virtual {v3}, LI7/g;->s()Ljava/util/Properties;
 
     .line 196
     .line 197
@@ -4860,7 +4832,7 @@
     move-result-object v7
 
     .line 822
-    invoke-interface {v1, v5, v6, v7}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v5, v6, v7}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_b
     .catch Ljava/lang/ClassNotFoundException; {:try_start_b .. :try_end_b} :catch_3
 
@@ -4887,7 +4859,7 @@
     move-result-object v4
 
     .line 834
-    invoke-interface {v1, v5, v6, v4}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v5, v6, v4}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 835
     .line 836

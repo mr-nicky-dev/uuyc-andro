@@ -1,6 +1,6 @@
 .class public final Lcom/remote/file/service/TransferForegroundService;
 .super Landroid/app/Service;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field public final a:Lye/p;
+.field public final a:LAe/q;
 
 .field public b:I
 
@@ -23,20 +23,20 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, LI9/g;
+    new-instance v0, LJ9/K;
 
     .line 5
     .line 6
-    const/16 v1, 0x16
+    const/16 v1, 0x1c
 
     .line 7
     .line 8
-    invoke-direct {v0, v1, p0}, LI9/g;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LJ9/K;-><init>(ILjava/lang/Object;)V
 
     .line 9
     .line 10
     .line 11
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 12
     .line 13
@@ -44,7 +44,7 @@
     move-result-object v0
 
     .line 15
-    iput-object v0, p0, Lcom/remote/file/service/TransferForegroundService;->a:Lye/p;
+    iput-object v0, p0, Lcom/remote/file/service/TransferForegroundService;->a:LAe/q;
 
     .line 16
     .line 17
@@ -75,7 +75,7 @@
     .line 9
     .line 10
     .line 11
-    invoke-static {v1}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {v1}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 12
     .line 13
@@ -120,7 +120,7 @@
     .line 32
     .line 33
     .line 34
-    invoke-static {v2, v1}, Lm5/e;->S(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v2, v1}, LD5/a;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 35
     .line 36
@@ -298,7 +298,7 @@
 
     .line 121
     .line 122
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 123
     .line 124
@@ -325,7 +325,7 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 5
     .line 6
@@ -382,7 +382,7 @@
     .line 33
     .line 34
     .line 35
-    invoke-static {v1}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {v1}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 36
     .line 37
@@ -407,7 +407,7 @@
     .line 46
     .line 47
     .line 48
-    invoke-static {v1}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {v1}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 49
     .line 50
@@ -420,11 +420,11 @@
     .line 53
     .line 54
     .line 55
-    iget-object v1, p0, Lcom/remote/file/service/TransferForegroundService;->a:Lye/p;
+    iget-object v1, p0, Lcom/remote/file/service/TransferForegroundService;->a:LAe/q;
 
     .line 56
     .line 57
-    invoke-virtual {v1}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v1}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 58
     .line 59
@@ -453,7 +453,7 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 5
     .line 6
@@ -474,11 +474,11 @@
     .line 13
     .line 14
     .line 15
-    iget-object v0, p0, Lcom/remote/file/service/TransferForegroundService;->a:Lye/p;
+    iget-object v0, p0, Lcom/remote/file/service/TransferForegroundService;->a:LAe/q;
 
     .line 16
     .line 17
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -579,7 +579,7 @@
     .line 32
     .line 33
     .line 34
-    sget-object p2, Lye/A;->a:Lye/A;
+    sget-object p2, LAe/C;->a:LAe/C;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -592,7 +592,7 @@
     move-exception p2
 
     .line 38
-    invoke-static {p2}, Lm5/b;->p(Ljava/lang/Throwable;)Lye/m;
+    invoke-static {p2}, LY4/b;->s(Ljava/lang/Throwable;)LAe/n;
 
     .line 39
     .line 40
@@ -601,7 +601,7 @@
 
     .line 42
     :goto_1
-    invoke-static {p2}, Lye/n;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
+    invoke-static {p2}, LAe/o;->a(Ljava/lang/Object;)Ljava/lang/Throwable;
 
     .line 43
     .line 44
@@ -621,7 +621,7 @@
 
     .line 51
     .line 52
-    invoke-static {v1, v2, v0}, Lrb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v1, v2, v0}, Ltb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 53
     .line 54
@@ -637,7 +637,7 @@
     .line 60
     .line 61
     :cond_2
-    instance-of p1, p2, Lye/m;
+    instance-of p1, p2, LAe/n;
 
     .line 62
     .line 63
@@ -652,11 +652,11 @@
 
     .line 67
     :cond_3
-    iget-object p1, p0, Lcom/remote/file/service/TransferForegroundService;->a:Lye/p;
+    iget-object p1, p0, Lcom/remote/file/service/TransferForegroundService;->a:LAe/q;
 
     .line 68
     .line 69
-    invoke-virtual {p1}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {p1}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 70
     .line 71
@@ -706,7 +706,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, p1, v0}, Lc0/c0;->d(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, p1, v0}, Lcom/meizu/cloud/pushsdk/handler/e;->e(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 9
     .line 10
@@ -714,7 +714,7 @@
     move-result-object p1
 
     .line 12
-    sget-object p2, Lrb/a;->b:Ljava/lang/String;
+    sget-object p2, Ltb/a;->b:Ljava/lang/String;
 
     .line 13
     .line 14

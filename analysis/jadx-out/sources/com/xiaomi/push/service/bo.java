@@ -3,76 +3,76 @@ package com.xiaomi.push.service;
 import com.huawei.hms.framework.common.ContainerUtils;
 import com.xiaomi.mipush.sdk.Constants;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class bo {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static int f32166a = 8;
+    private static int f31386a = 8;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private int f32169d = -666;
+    private int f31389d = -666;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private byte[] f958a = new byte[256];
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private int f32168c = 0;
+    private int f31388c = 0;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private int f32167b = 0;
+    private int f31387b = 0;
 
     public static int a(byte b4) {
         return b4 >= 0 ? b4 : b4 + 256;
     }
 
-    private void a(int i10, byte[] bArr, boolean z) {
+    private void a(int i7, byte[] bArr, boolean z) {
         int length = bArr.length;
-        for (int i11 = 0; i11 < 256; i11++) {
-            this.f958a[i11] = (byte) i11;
+        for (int i10 = 0; i10 < 256; i10++) {
+            this.f958a[i10] = (byte) i10;
         }
-        this.f32168c = 0;
-        this.f32167b = 0;
+        this.f31388c = 0;
+        this.f31387b = 0;
         while (true) {
-            int i12 = this.f32167b;
-            if (i12 >= i10) {
+            int i11 = this.f31387b;
+            if (i11 >= i7) {
                 break;
             }
-            int iA = (a(bArr[this.f32167b % length]) + (a(this.f958a[i12]) + this.f32168c)) % 256;
-            this.f32168c = iA;
-            a(this.f958a, this.f32167b, iA);
-            this.f32167b++;
+            int iA = (a(bArr[this.f31387b % length]) + (a(this.f958a[i11]) + this.f31388c)) % 256;
+            this.f31388c = iA;
+            a(this.f958a, this.f31387b, iA);
+            this.f31387b++;
         }
-        if (i10 != 256) {
-            this.f32169d = (a(bArr[i10 % length]) + (a(this.f958a[i10]) + this.f32168c)) % 256;
+        if (i7 != 256) {
+            this.f31389d = (a(bArr[i7 % length]) + (a(this.f958a[i7]) + this.f31388c)) % 256;
         }
         if (z) {
             StringBuilder sb2 = new StringBuilder("S_");
-            int i13 = i10 - 1;
-            sb2.append(i13);
+            int i12 = i7 - 1;
+            sb2.append(i12);
             sb2.append(Constants.COLON_SEPARATOR);
-            for (int i14 = 0; i14 <= i10; i14++) {
+            for (int i13 = 0; i13 <= i7; i13++) {
                 sb2.append(" ");
-                sb2.append(a(this.f958a[i14]));
+                sb2.append(a(this.f958a[i13]));
             }
             sb2.append("   j_");
-            sb2.append(i13);
+            sb2.append(i12);
             sb2.append(ContainerUtils.KEY_VALUE_DELIMITER);
-            H.b.w(sb2, this.f32168c, "   j_", i10, ContainerUtils.KEY_VALUE_DELIMITER);
-            H.b.w(sb2, this.f32169d, "   S_", i13, "[j_");
-            sb2.append(i13);
+            H.b.w(sb2, this.f31388c, "   j_", i7, ContainerUtils.KEY_VALUE_DELIMITER);
+            H.b.w(sb2, this.f31389d, "   S_", i12, "[j_");
+            sb2.append(i12);
             sb2.append("]=");
-            sb2.append(a(this.f958a[this.f32168c]));
+            sb2.append(a(this.f958a[this.f31388c]));
             sb2.append("   S_");
-            sb2.append(i13);
+            sb2.append(i12);
             sb2.append("[j_");
-            sb2.append(i10);
+            sb2.append(i7);
             sb2.append("]=");
-            sb2.append(a(this.f958a[this.f32169d]));
+            sb2.append(a(this.f958a[this.f31389d]));
             if (this.f958a[1] != 0) {
                 sb2.append("   S[1]!=0");
             }
-            com.xiaomi.channel.commonutils.logger.b.m165a(sb2.toString());
+            com.xiaomi.channel.commonutils.logger.b.m164a(sb2.toString());
         }
     }
 
@@ -81,25 +81,25 @@ public class bo {
     }
 
     private void a() {
-        this.f32168c = 0;
-        this.f32167b = 0;
+        this.f31388c = 0;
+        this.f31387b = 0;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public byte m832a() {
-        int i10 = (this.f32167b + 1) % 256;
-        this.f32167b = i10;
-        int iA = (a(this.f958a[i10]) + this.f32168c) % 256;
-        this.f32168c = iA;
-        a(this.f958a, this.f32167b, iA);
+    public byte m831a() {
+        int i7 = (this.f31387b + 1) % 256;
+        this.f31387b = i7;
+        int iA = (a(this.f958a[i7]) + this.f31388c) % 256;
+        this.f31388c = iA;
+        a(this.f958a, this.f31387b, iA);
         byte[] bArr = this.f958a;
-        return bArr[(a(this.f958a[this.f32168c]) + a(bArr[this.f32167b])) % 256];
+        return bArr[(a(this.f958a[this.f31388c]) + a(bArr[this.f31387b])) % 256];
     }
 
-    private static void a(byte[] bArr, int i10, int i11) {
-        byte b4 = bArr[i10];
-        bArr[i10] = bArr[i11];
-        bArr[i11] = b4;
+    private static void a(byte[] bArr, int i7, int i10) {
+        byte b4 = bArr[i7];
+        bArr[i7] = bArr[i10];
+        bArr[i10] = b4;
     }
 
     public static byte[] a(byte[] bArr, byte[] bArr2) {
@@ -107,48 +107,48 @@ public class bo {
         bo boVar = new bo();
         boVar.a(bArr);
         boVar.a();
-        for (int i10 = 0; i10 < bArr2.length; i10++) {
-            bArr3[i10] = (byte) (bArr2[i10] ^ boVar.m832a());
+        for (int i7 = 0; i7 < bArr2.length; i7++) {
+            bArr3[i7] = (byte) (bArr2[i7] ^ boVar.m831a());
         }
         return bArr3;
     }
 
-    public static byte[] a(byte[] bArr, byte[] bArr2, boolean z, int i10, int i11) {
+    public static byte[] a(byte[] bArr, byte[] bArr2, boolean z, int i7, int i10) {
         byte[] bArr3;
-        int i12;
-        if (i10 >= 0 && i10 <= bArr2.length && i10 + i11 <= bArr2.length) {
+        int i11;
+        if (i7 >= 0 && i7 <= bArr2.length && i7 + i10 <= bArr2.length) {
             if (z) {
                 bArr3 = bArr2;
-                i12 = i10;
+                i11 = i7;
             } else {
-                bArr3 = new byte[i11];
-                i12 = 0;
+                bArr3 = new byte[i10];
+                i11 = 0;
             }
             bo boVar = new bo();
             boVar.a(bArr);
             boVar.a();
-            for (int i13 = 0; i13 < i11; i13++) {
-                bArr3[i12 + i13] = (byte) (bArr2[i10 + i13] ^ boVar.m832a());
+            for (int i12 = 0; i12 < i10; i12++) {
+                bArr3[i11 + i12] = (byte) (bArr2[i7 + i12] ^ boVar.m831a());
             }
             return bArr3;
         }
-        throw new IllegalArgumentException(H.b.c(i10, i11, "start = ", " len = "));
+        throw new IllegalArgumentException(H.b.c(i7, i10, "start = ", " len = "));
     }
 
     public static byte[] a(byte[] bArr, String str) {
-        return a(bArr, com.xiaomi.push.bl.m290a(str));
+        return a(bArr, com.xiaomi.push.bl.m289a(str));
     }
 
     public static byte[] a(String str, String str2) {
-        byte[] bArrM290a = com.xiaomi.push.bl.m290a(str);
+        byte[] bArrM289a = com.xiaomi.push.bl.m289a(str);
         byte[] bytes = str2.getBytes();
-        byte[] bArr = new byte[bArrM290a.length + 1 + bytes.length];
-        for (int i10 = 0; i10 < bArrM290a.length; i10++) {
-            bArr[i10] = bArrM290a[i10];
+        byte[] bArr = new byte[bArrM289a.length + 1 + bytes.length];
+        for (int i7 = 0; i7 < bArrM289a.length; i7++) {
+            bArr[i7] = bArrM289a[i7];
         }
-        bArr[bArrM290a.length] = 95;
-        for (int i11 = 0; i11 < bytes.length; i11++) {
-            bArr[bArrM290a.length + 1 + i11] = bytes[i11];
+        bArr[bArrM289a.length] = 95;
+        for (int i10 = 0; i10 < bytes.length; i10++) {
+            bArr[bArrM289a.length + 1 + i10] = bytes[i10];
         }
         return bArr;
     }

@@ -1,26 +1,26 @@
 package S1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class f extends D5.h {
-    @Override // D5.h
-    public final void F(g gVar, g gVar2) {
-        gVar.f12631b = gVar2;
+public final class f extends p000a.a {
+    @Override // p000a.a
+    public final void K(g gVar, g gVar2) {
+        gVar.f12678b = gVar2;
     }
 
-    @Override // D5.h
-    public final void G(g gVar, Thread thread) {
-        gVar.f12630a = thread;
+    @Override // p000a.a
+    public final void L(g gVar, Thread thread) {
+        gVar.f12677a = thread;
     }
 
-    @Override // D5.h
-    public final boolean n(h hVar, d dVar, d dVar2) {
+    @Override // p000a.a
+    public final boolean u(h hVar, d dVar, d dVar2) {
         synchronized (hVar) {
             try {
-                if (hVar.f12637b != dVar) {
+                if (hVar.f12684b != dVar) {
                     return false;
                 }
-                hVar.f12637b = dVar2;
+                hVar.f12684b = dVar2;
                 return true;
             } catch (Throwable th) {
                 throw th;
@@ -28,14 +28,14 @@ public final class f extends D5.h {
         }
     }
 
-    @Override // D5.h
-    public final boolean o(h hVar, Object obj, Object obj2) {
+    @Override // p000a.a
+    public final boolean v(h hVar, Object obj, Object obj2) {
         synchronized (hVar) {
             try {
-                if (hVar.f12636a != obj) {
+                if (hVar.f12683a != obj) {
                     return false;
                 }
-                hVar.f12636a = obj2;
+                hVar.f12683a = obj2;
                 return true;
             } catch (Throwable th) {
                 throw th;
@@ -43,14 +43,14 @@ public final class f extends D5.h {
         }
     }
 
-    @Override // D5.h
-    public final boolean p(h hVar, g gVar, g gVar2) {
+    @Override // p000a.a
+    public final boolean w(h hVar, g gVar, g gVar2) {
         synchronized (hVar) {
             try {
-                if (hVar.f12638c != gVar) {
+                if (hVar.f12685c != gVar) {
                     return false;
                 }
-                hVar.f12638c = gVar2;
+                hVar.f12685c = gVar2;
                 return true;
             } catch (Throwable th) {
                 throw th;

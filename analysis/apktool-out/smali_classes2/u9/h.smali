@@ -1,148 +1,133 @@
 .class public final synthetic Lu9/h;
-.super LOe/i;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/g;
+.implements LPe/a;
 
 
-# static fields
-.field public static final i:Lu9/h;
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Luc/i;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 6
+.method public synthetic constructor <init>(Luc/i;I)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lu9/h;
+    iput p2, p0, Lu9/h;->a:I
 
     .line 2
     .line 3
-    const-string v4, "inflate(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Z)Lcom/remote/app/databinding/ItemPopupBinding;"
+    iput-object p1, p0, Lu9/h;->b:Luc/i;
 
     .line 4
     .line 5
-    const/4 v5, 0x0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    const/4 v1, 0x3
-
     .line 7
-    const-class v2, LO8/J;
-
     .line 8
-    .line 9
-    const-string v3, "inflate"
-
-    .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, LOe/i;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    sput-object v0, Lu9/h;->i:Lu9/h;
-
-    .line 15
-    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public final invoke()Ljava/lang/Object;
+    .locals 5
 
     .line 1
-    check-cast p1, Landroid/view/LayoutInflater;
+    iget v0, p0, Lu9/h;->a:I
 
     .line 2
     .line 3
-    check-cast p2, Landroid/view/ViewGroup;
+    const/4 v1, 0x0
 
     .line 4
+    sget-object v2, LAe/C;->a:LAe/C;
+
     .line 5
-    check-cast p3, Ljava/lang/Boolean;
-
     .line 6
-    .line 7
-    invoke-virtual {p3}, Ljava/lang/Boolean;->booleanValue()Z
+    iget-object v3, p0, Lu9/h;->b:Luc/i;
 
+    .line 7
     .line 8
+    packed-switch v0, :pswitch_data_0
+
     .line 9
     .line 10
-    move-result p3
-
     .line 11
-    const-string v0, "p0"
+    sget v0, Lcom/remote/app/ui/activity/AndroidControlRequestActivity;->I:I
 
     .line 12
     .line 13
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    check-cast v3, LAc/j;
 
     .line 14
     .line 15
-    .line 16
-    const v0, 0x7f0e0090
+    invoke-virtual {v3, v1}, LAc/j;->c(Z)V
 
+    .line 16
     .line 17
     .line 18
+    return-object v2
+
     .line 19
-    const/4 v1, 0x0
+    :pswitch_0
+    sget v0, Lcom/remote/app/ui/activity/AndroidControlRequestActivity;->I:I
 
     .line 20
-    invoke-virtual {p1, v0, p2, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
-
     .line 21
+    check-cast v3, LAc/j;
+
     .line 22
     .line 23
-    move-result-object p1
+    invoke-virtual {v3, v1}, LAc/j;->c(Z)V
 
     .line 24
-    if-eqz p3, :cond_0
-
     .line 25
     .line 26
-    invoke-virtual {p2, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
+    return-object v2
 
     .line 27
+    :pswitch_1
+    sget v0, Lcom/remote/app/ui/activity/AndroidControlRequestActivity;->I:I
+
     .line 28
     .line 29
-    :cond_0
-    if-eqz p1, :cond_1
+    sget-object v0, Lb9/a;->a:Lke/a;
 
     .line 30
     .line 31
-    check-cast p1, Landroidx/appcompat/widget/AppCompatTextView;
+    const-string v1, "key_adr_controlled_safety_confirmed"
 
     .line 32
     .line 33
-    new-instance p2, LO8/J;
+    const/4 v4, 0x1
 
     .line 34
-    .line 35
-    invoke-direct {p2, p1, p1}, LO8/J;-><init>(Landroidx/appcompat/widget/AppCompatTextView;Landroidx/appcompat/widget/AppCompatTextView;)V
+    invoke-virtual {v0, v1, v4}, Lke/a;->c(Ljava/lang/String;Z)V
 
+    .line 35
     .line 36
     .line 37
-    .line 38
-    return-object p2
+    check-cast v3, LAc/j;
 
+    .line 38
     .line 39
-    :cond_1
-    new-instance p1, Ljava/lang/NullPointerException;
+    invoke-virtual {v3, v4}, LAc/j;->c(Z)V
 
     .line 40
     .line 41
-    const-string p2, "rootView"
-
     .line 42
-    .line 43
-    invoke-direct {p1, p2}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+    return-object v2
 
-    .line 44
-    .line 45
-    .line 46
-    throw p1
+    .line 43
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

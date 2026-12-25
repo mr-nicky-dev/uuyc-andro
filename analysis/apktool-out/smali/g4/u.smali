@@ -1,17 +1,17 @@
 .class public final Lg4/u;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lg4/j;
 
 
 # instance fields
-.field public final a:Lof/i;
+.field public final a:Lqf/i;
 
 
 # direct methods
-.method public constructor <init>(Lof/i;)V
+.method public constructor <init>(Lqf/i;)V
     .locals 0
 
     .line 1
@@ -20,7 +20,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lg4/u;->a:Lof/i;
+    iput-object p1, p0, Lg4/u;->a:Lqf/i;
 
     .line 5
     .line 6
@@ -29,11 +29,11 @@
 
 
 # virtual methods
-.method public final a(Li4/f;Lt4/p;)Lg4/k;
+.method public final a(Li4/f;Lt4/o;)Lg4/k;
     .locals 3
 
     .line 1
-    invoke-static {p2}, Lt4/k;->a(Lt4/p;)Landroid/graphics/Bitmap$Config;
+    invoke-static {p2}, Lt4/j;->a(Lt4/o;)Landroid/graphics/Bitmap$Config;
 
     .line 2
     .line 3
@@ -65,7 +65,7 @@
     const/4 v1, 0x0
 
     .line 16
-    invoke-static {v0, p2, v1}, Lio/sentry/config/a;->t(Lg4/q;Lt4/p;Z)Landroid/graphics/ImageDecoder$Source;
+    invoke-static {v0, p2, v1}, LQf/l;->B(Lg4/q;Lt4/o;Z)Landroid/graphics/ImageDecoder$Source;
 
     .line 17
     .line 18
@@ -93,11 +93,11 @@
 
     .line 27
     .line 28
-    iget-object v2, p0, Lg4/u;->a:Lof/i;
+    iget-object v2, p0, Lg4/u;->a:Lqf/i;
 
     .line 29
     .line 30
-    invoke-direct {v1, v0, p1, p2, v2}, Lg4/e;-><init>(Landroid/graphics/ImageDecoder$Source;Ljava/lang/AutoCloseable;Lt4/p;Lof/i;)V
+    invoke-direct {v1, v0, p1, p2, v2}, Lg4/e;-><init>(Landroid/graphics/ImageDecoder$Source;Ljava/lang/AutoCloseable;Lt4/o;Lqf/i;)V
 
     .line 31
     .line 32

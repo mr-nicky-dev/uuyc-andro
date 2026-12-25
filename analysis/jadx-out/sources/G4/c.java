@@ -2,57 +2,57 @@ package G4;
 
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final float[] f6331a;
+    public final float[] f6930a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int[] f6332b;
+    public final int[] f6931b;
 
     public c(float[] fArr, int[] iArr) {
-        this.f6331a = fArr;
-        this.f6332b = iArr;
+        this.f6930a = fArr;
+        this.f6931b = iArr;
     }
 
     public final void a(c cVar) {
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
-            int[] iArr = cVar.f6332b;
-            if (i10 >= iArr.length) {
+            int[] iArr = cVar.f6931b;
+            if (i7 >= iArr.length) {
                 return;
             }
-            this.f6331a[i10] = cVar.f6331a[i10];
-            this.f6332b[i10] = iArr[i10];
-            i10++;
+            this.f6930a[i7] = cVar.f6930a[i7];
+            this.f6931b[i7] = iArr[i7];
+            i7++;
         }
     }
 
     public final c b(float[] fArr) {
-        int iW;
+        int iN;
         int[] iArr = new int[fArr.length];
-        for (int i10 = 0; i10 < fArr.length; i10++) {
-            float f10 = fArr[i10];
-            float[] fArr2 = this.f6331a;
+        for (int i7 = 0; i7 < fArr.length; i7++) {
+            float f10 = fArr[i7];
+            float[] fArr2 = this.f6930a;
             int iBinarySearch = Arrays.binarySearch(fArr2, f10);
-            int[] iArr2 = this.f6332b;
+            int[] iArr2 = this.f6931b;
             if (iBinarySearch >= 0) {
-                iW = iArr2[iBinarySearch];
+                iN = iArr2[iBinarySearch];
             } else {
-                int i11 = -(iBinarySearch + 1);
-                if (i11 == 0) {
-                    iW = iArr2[0];
-                } else if (i11 == iArr2.length - 1) {
-                    iW = iArr2[iArr2.length - 1];
+                int i10 = -(iBinarySearch + 1);
+                if (i10 == 0) {
+                    iN = iArr2[0];
+                } else if (i10 == iArr2.length - 1) {
+                    iN = iArr2[iArr2.length - 1];
                 } else {
-                    int i12 = i11 - 1;
-                    float f11 = fArr2[i12];
-                    iW = Z4.a.w(iArr2[i12], (f10 - f11) / (fArr2[i11] - f11), iArr2[i11]);
+                    int i11 = i10 - 1;
+                    float f11 = fArr2[i11];
+                    iN = p086fb.b.n(iArr2[i11], (f10 - f11) / (fArr2[i10] - f11), iArr2[i10]);
                 }
             }
-            iArr[i10] = iW;
+            iArr[i7] = iN;
         }
         return new c(fArr, iArr);
     }
@@ -63,7 +63,7 @@ public final class c {
         }
         if (obj != null && c.class == obj.getClass()) {
             c cVar = (c) obj;
-            if (Arrays.equals(this.f6331a, cVar.f6331a) && Arrays.equals(this.f6332b, cVar.f6332b)) {
+            if (Arrays.equals(this.f6930a, cVar.f6930a) && Arrays.equals(this.f6931b, cVar.f6931b)) {
                 return true;
             }
         }
@@ -71,6 +71,6 @@ public final class c {
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(this.f6332b) + (Arrays.hashCode(this.f6331a) * 31);
+        return Arrays.hashCode(this.f6931b) + (Arrays.hashCode(this.f6930a) * 31);
     }
 }

@@ -1,6 +1,6 @@
 .class public final LG2/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -12,9 +12,9 @@
 
 .field public final b:Ljava/util/ArrayList;
 
-.field public final c:LA0/C;
+.field public final c:Lj8/c;
 
-.field public d:LU3/m;
+.field public d:Lr8/c;
 
 .field public e:Z
 
@@ -78,19 +78,19 @@
 
     .line 18
     .line 19
-    new-instance v0, LA0/C;
+    new-instance v0, Lj8/c;
 
     .line 20
     .line 21
-    const/4 v2, 0x3
+    const/4 v2, 0x7
 
     .line 22
-    invoke-direct {v0, v2, p0}, LA0/C;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v2, p0}, Lj8/c;-><init>(ILjava/lang/Object;)V
 
     .line 23
     .line 24
     .line 25
-    iput-object v0, p0, LG2/b;->c:LA0/C;
+    iput-object v0, p0, LG2/b;->c:Lj8/c;
 
     .line 26
     .line 27

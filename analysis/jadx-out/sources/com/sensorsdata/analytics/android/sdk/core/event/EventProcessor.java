@@ -6,24 +6,24 @@ import com.sensorsdata.analytics.android.sdk.core.event.imp.AssembleDataImpl;
 import com.sensorsdata.analytics.android.sdk.core.event.imp.SendDataImpl;
 import com.sensorsdata.analytics.android.sdk.core.event.imp.StoreDataImpl;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class EventProcessor {
     IAssembleData mAssembleData;
     ISendData mSendData;
     IStoreData mStoreData = new StoreDataImpl();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface IAssembleData {
         Event assembleData(InputData inputData);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface ISendData {
-        void sendData(InputData inputData, int i10);
+        void sendData(InputData inputData, int i7);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface IStoreData {
         int storeData(Event event);
     }
@@ -45,8 +45,8 @@ public abstract class EventProcessor {
         }
     }
 
-    public void sendData(InputData inputData, int i10) {
-        this.mSendData.sendData(inputData, i10);
+    public void sendData(InputData inputData, int i7) {
+        this.mSendData.sendData(inputData, i7);
     }
 
     public int storeData(Event event) {

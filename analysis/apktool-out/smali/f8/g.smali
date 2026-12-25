@@ -1,6 +1,6 @@
 .class public final Lf8/g;
 .super Lf8/b;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -141,21 +141,33 @@
 
     .line 26
     .line 27
-    invoke-direct {v0, p0, p4, p3}, Lq5/d;-><init>(Lf8/g;Lcom/netease/nis/quicklogin/listener/QuickLoginTokenListener;Ljava/lang/String;)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 28
     .line 29
     .line 30
-    invoke-virtual {p1, p2, v0}, Lcom/unicom/online/account/shield/UniAccountHelper;->cuMobileAuth(ILcom/unicom/online/account/shield/ResultListener;)V
+    iput-object p0, v0, Lq5/d;->c:Ljava/lang/Object;
 
     .line 31
     .line 32
+    iput-object p4, v0, Lq5/d;->b:Ljava/lang/Object;
+
     .line 33
+    .line 34
+    iput-object p3, v0, Lq5/d;->a:Ljava/lang/Object;
+
+    .line 35
+    .line 36
+    invoke-virtual {p1, p2, v0}, Lcom/unicom/online/account/shield/UniAccountHelper;->cuMobileAuth(ILcom/unicom/online/account/shield/ResultListener;)V
+
+    .line 37
+    .line 38
+    .line 39
     return-void
 .end method
 
 .method public final c(Ljava/lang/String;Lcom/netease/nis/quicklogin/listener/QuickLoginPreMobileListener;)V
-    .locals 8
+    .locals 3
 
     .line 1
     invoke-static {}, Lcom/unicom/online/account/shield/UniAccountHelper;->getInstance()Lcom/unicom/online/account/shield/UniAccountHelper;
@@ -178,35 +190,19 @@
 
     .line 10
     .line 11
-    const/16 v3, 0xa
+    invoke-direct {v2, p0, p2, p1}, LU3/r;-><init>(Lf8/g;Lcom/netease/nis/quicklogin/listener/QuickLoginPreMobileListener;Ljava/lang/String;)V
 
     .line 12
     .line 13
-    const/4 v7, 0x0
-
     .line 14
-    move-object v4, p0
-
-    .line 15
-    move-object v6, p1
-
-    .line 16
-    move-object v5, p2
-
-    .line 17
-    invoke-direct/range {v2 .. v7}, LU3/r;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Z)V
-
-    .line 18
-    .line 19
-    .line 20
     const/4 p1, 0x3
 
-    .line 21
+    .line 15
     invoke-virtual {v0, p1, v1, v2}, Lcom/unicom/online/account/shield/UniAccountHelper;->cuGetTokenLoop(IILcom/unicom/online/account/shield/ResultListener;)V
 
-    .line 22
-    .line 23
-    .line 24
+    .line 16
+    .line 17
+    .line 18
     return-void
 .end method
 

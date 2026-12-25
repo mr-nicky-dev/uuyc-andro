@@ -1,10 +1,10 @@
 .class public final Lcom/remote/proto/QueryPluginSettingReq;
 .super Lcom/remote/proto/SendRpcRequest;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final n:Ljava/lang/String;
+.field public final d:Ljava/lang/String;
 
 
 # direct methods
@@ -24,7 +24,7 @@
 
     .line 6
     .line 7
-    iput-object v0, p0, Lcom/remote/proto/QueryPluginSettingReq;->n:Ljava/lang/String;
+    iput-object v0, p0, Lcom/remote/proto/QueryPluginSettingReq;->d:Ljava/lang/String;
 
     .line 8
     .line 9
@@ -33,15 +33,15 @@
 
 
 # virtual methods
-.method public final Q()Lbc/i6;
+.method public final K0()Ldc/i6;
     .locals 25
 
     .line 1
-    new-instance v0, Lbc/i6;
+    new-instance v0, Ldc/i6;
 
     .line 2
     .line 3
-    new-instance v7, Lbc/W4;
+    new-instance v7, Ldc/W4;
 
     .line 4
     .line 5
@@ -49,15 +49,15 @@
 
     .line 6
     .line 7
-    iget-object v2, v1, Lcom/remote/proto/QueryPluginSettingReq;->n:Ljava/lang/String;
+    iget-object v2, v1, Lcom/remote/proto/QueryPluginSettingReq;->d:Ljava/lang/String;
 
     .line 8
     .line 9
-    sget-object v3, LUf/m;->d:LUf/m;
+    sget-object v3, LWf/m;->d:LWf/m;
 
     .line 10
     .line 11
-    invoke-direct {v7, v3, v2}, Lbc/W4;-><init>(LUf/m;Ljava/lang/String;)V
+    invoke-direct {v7, v3, v2}, Ldc/W4;-><init>(LWf/m;Ljava/lang/String;)V
 
     .line 12
     .line 13
@@ -141,7 +141,7 @@
 
     .line 46
     .line 47
-    invoke-direct/range {v0 .. v24}, Lbc/i6;-><init>(Lbc/D;Lbc/O4;Lbc/o3;Lbc/M0;Lbc/Q7;Lbc/y5;Lbc/W4;Lbc/s7;Lbc/W6;Lbc/I7;Lbc/y6;Lbc/s5;Lbc/e5;Lbc/w7;Lbc/e2;Lbc/M1;Lbc/J;Lbc/M5;Lbc/A7;Lbc/o5;Lbc/q1;Lbc/Q3;II)V
+    invoke-direct/range {v0 .. v24}, Ldc/i6;-><init>(Ldc/D;Ldc/O4;Ldc/o3;Ldc/M0;Ldc/Q7;Ldc/y5;Ldc/W4;Ldc/s7;Ldc/W6;Ldc/I7;Ldc/y6;Ldc/s5;Ldc/e5;Ldc/w7;Ldc/e2;Ldc/M1;Ldc/J;Ldc/M5;Ldc/A7;Ldc/o5;Ldc/q1;Ldc/Q3;II)V
 
     .line 48
     .line 49
@@ -149,7 +149,7 @@
     return-object v0
 .end method
 
-.method public final S(Lic/f;)Z
+.method public final M0(Lkc/f;)Z
     .locals 1
 
     .line 1
@@ -157,16 +157,16 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    sget-object v0, Lic/a;->Q:Lic/a;
+    sget-object v0, Lkc/a;->Q:Lkc/a;
 
     .line 7
     .line 8
-    invoke-static {p1, v0}, Lm5/a;->H(Lic/f;Lic/a;)Z
+    invoke-static {p1, v0}, LU3/f;->G(Lkc/f;Lkc/a;)Z
 
     .line 9
     .line 10

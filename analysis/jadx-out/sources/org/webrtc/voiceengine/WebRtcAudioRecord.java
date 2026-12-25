@@ -8,9 +8,9 @@ import java.nio.ByteBuffer;
 import java.util.Arrays;
 import org.webrtc.Logging;
 import org.webrtc.ThreadUtils;
-import p109h8.e;
+import p112h8.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class WebRtcAudioRecord {
     private static final long AUDIO_RECORD_THREAD_JOIN_TIMEOUT_MS = 2000;
@@ -32,13 +32,13 @@ public class WebRtcAudioRecord {
     private byte[] emptyBytes;
     private final long nativeAudioRecord;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum AudioRecordStartErrorCode {
         AUDIO_RECORD_START_EXCEPTION,
         AUDIO_RECORD_START_STATE_MISMATCH
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class AudioRecordThread extends Thread {
         private volatile boolean keepAlive;
 
@@ -51,27 +51,27 @@ public class WebRtcAudioRecord {
         public void run() {
             Process.setThreadPriority(-19);
             Logging.d(WebRtcAudioRecord.TAG, "AudioRecordThread" + WebRtcAudioUtils.getThreadInfo());
-            int i10 = 0;
+            int i7 = 0;
             WebRtcAudioRecord.assertTrue(WebRtcAudioRecord.this.audioRecord.getRecordingState() == 3);
             System.nanoTime();
             while (this.keepAlive) {
-                int i11 = WebRtcAudioRecord.this.audioRecord.read(WebRtcAudioRecord.this.byteBuffer, WebRtcAudioRecord.this.byteBuffer.capacity());
-                if (i11 == WebRtcAudioRecord.this.byteBuffer.capacity()) {
+                int i10 = WebRtcAudioRecord.this.audioRecord.read(WebRtcAudioRecord.this.byteBuffer, WebRtcAudioRecord.this.byteBuffer.capacity());
+                if (i10 == WebRtcAudioRecord.this.byteBuffer.capacity()) {
                     if (WebRtcAudioRecord.microphoneMute) {
                         WebRtcAudioRecord.this.byteBuffer.clear();
                         WebRtcAudioRecord.this.byteBuffer.put(WebRtcAudioRecord.this.emptyBytes);
                     }
                     if (this.keepAlive) {
                         WebRtcAudioRecord webRtcAudioRecord = WebRtcAudioRecord.this;
-                        webRtcAudioRecord.nativeDataIsRecorded(i11, webRtcAudioRecord.nativeAudioRecord);
+                        webRtcAudioRecord.nativeDataIsRecorded(i10, webRtcAudioRecord.nativeAudioRecord);
                     }
                     if (WebRtcAudioRecord.audioSamplesReadyCallback != null) {
-                        WebRtcAudioRecord.audioSamplesReadyCallback.onWebRtcAudioRecordSamplesReady(new AudioSamples(WebRtcAudioRecord.this.audioRecord, Arrays.copyOf(WebRtcAudioRecord.this.byteBuffer.array(), WebRtcAudioRecord.this.byteBuffer.capacity()), i10));
+                        WebRtcAudioRecord.audioSamplesReadyCallback.onWebRtcAudioRecordSamplesReady(new AudioSamples(WebRtcAudioRecord.this.audioRecord, Arrays.copyOf(WebRtcAudioRecord.this.byteBuffer.array(), WebRtcAudioRecord.this.byteBuffer.capacity()), i7));
                     }
                 } else {
-                    String str = "AudioRecord.read failed: " + i11;
+                    String str = "AudioRecord.read failed: " + i10;
                     Logging.e(WebRtcAudioRecord.TAG, str);
-                    if (i11 == -3) {
+                    if (i10 == -3) {
                         this.keepAlive = false;
                         WebRtcAudioRecord.this.reportWebRtcAudioRecordError(str);
                     }
@@ -92,14 +92,14 @@ public class WebRtcAudioRecord {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class AudioSamples {
         private final int audioFormat;
         private final int channelCount;
         private final byte[] data;
         private final int sampleRate;
 
-        public /* synthetic */ AudioSamples(AudioRecord audioRecord, byte[] bArr, int i10) {
+        public /* synthetic */ AudioSamples(AudioRecord audioRecord, byte[] bArr, int i7) {
             this(audioRecord, bArr);
         }
 
@@ -127,7 +127,7 @@ public class WebRtcAudioRecord {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface WebRtcAudioRecordErrorCallback {
         void onWebRtcAudioRecordError(String str);
 
@@ -136,7 +136,7 @@ public class WebRtcAudioRecord {
         void onWebRtcAudioRecordStartError(AudioRecordStartErrorCode audioRecordStartErrorCode, String str);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface WebRtcAudioRecordSamplesReadyCallback {
         void onWebRtcAudioRecordSamplesReady(AudioSamples audioSamples);
     }
@@ -160,8 +160,8 @@ public class WebRtcAudioRecord {
         }
     }
 
-    private int channelCountToConfiguration(int i10) {
-        return i10 == 1 ? 16 : 12;
+    private int channelCountToConfiguration(int i7) {
+        return i7 == 1 ? 16 : 12;
     }
 
     private boolean enableBuiltInAEC(boolean z) {
@@ -189,19 +189,19 @@ public class WebRtcAudioRecord {
     }
 
     @SuppressLint({"MissingPermission"})
-    private int initRecording(int i10, int i11) {
-        Logging.d(TAG, AbstractC0055b.j(i10, i11, "initRecording(sampleRate=", ", channels=", ")"));
+    private int initRecording(int i7, int i10) {
+        Logging.d(TAG, AbstractC0055b.j(i7, i10, "initRecording(sampleRate=", ", channels=", ")"));
         if (this.audioRecord != null) {
             reportWebRtcAudioRecordInitError("InitRecording called twice without StopRecording.");
             return -1;
         }
-        int i12 = i10 / 100;
-        this.byteBuffer = ByteBuffer.allocateDirect(i11 * 2 * i12);
+        int i11 = i7 / 100;
+        this.byteBuffer = ByteBuffer.allocateDirect(i10 * 2 * i11);
         Logging.d(TAG, "byteBuffer.capacity: " + this.byteBuffer.capacity());
         this.emptyBytes = new byte[this.byteBuffer.capacity()];
         nativeCacheDirectBufferAddress(this.byteBuffer, this.nativeAudioRecord);
-        int iChannelCountToConfiguration = channelCountToConfiguration(i11);
-        int minBufferSize = AudioRecord.getMinBufferSize(i10, iChannelCountToConfiguration, 2);
+        int iChannelCountToConfiguration = channelCountToConfiguration(i10);
+        int minBufferSize = AudioRecord.getMinBufferSize(i7, iChannelCountToConfiguration, 2);
         if (minBufferSize == -1 || minBufferSize == -2) {
             reportWebRtcAudioRecordInitError(e.i(minBufferSize, "AudioRecord.getMinBufferSize failed: "));
             return -1;
@@ -210,7 +210,7 @@ public class WebRtcAudioRecord {
         int iMax = Math.max(minBufferSize * 2, this.byteBuffer.capacity());
         Logging.d(TAG, "bufferSizeInBytes: " + iMax);
         try {
-            AudioRecord audioRecord = new AudioRecord(audioSource, i10, iChannelCountToConfiguration, 2, iMax);
+            AudioRecord audioRecord = new AudioRecord(audioSource, i7, iChannelCountToConfiguration, 2, iMax);
             this.audioRecord = audioRecord;
             if (audioRecord.getState() != 1) {
                 reportWebRtcAudioRecordInitError("Failed to create a new AudioRecord instance");
@@ -223,7 +223,7 @@ public class WebRtcAudioRecord {
             }
             logMainParameters();
             logMainParametersExtended();
-            return i12;
+            return i11;
         } catch (IllegalArgumentException e5) {
             reportWebRtcAudioRecordInitError("AudioRecord ctor error: " + e5.getMessage());
             releaseAudioResources();
@@ -242,7 +242,7 @@ public class WebRtcAudioRecord {
     private native void nativeCacheDirectBufferAddress(ByteBuffer byteBuffer, long j);
 
     /* JADX INFO: Access modifiers changed from: private */
-    public native void nativeDataIsRecorded(int i10, long j);
+    public native void nativeDataIsRecorded(int i7, long j);
 
     private void releaseAudioResources() {
         Logging.d(TAG, "releaseAudioResources");
@@ -281,9 +281,9 @@ public class WebRtcAudioRecord {
         }
     }
 
-    public static synchronized void setAudioSource(int i10) {
-        Logging.w(TAG, "Audio source is changed from: " + audioSource + " to " + i10);
-        audioSource = i10;
+    public static synchronized void setAudioSource(int i7) {
+        Logging.w(TAG, "Audio source is changed from: " + audioSource + " to " + i7);
+        audioSource = i7;
     }
 
     public static void setErrorCallback(WebRtcAudioRecordErrorCallback webRtcAudioRecordErrorCallback) {

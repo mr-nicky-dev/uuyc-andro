@@ -1,67 +1,50 @@
 package Ce;
 
-import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
+import java.io.Externalizable;
+import java.io.IOException;
+import java.io.InvalidObjectException;
+import java.io.ObjectInput;
+import java.io.ObjectOutput;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class k implements d, Ee.d {
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final AtomicReferenceFieldUpdater f3514b = AtomicReferenceFieldUpdater.newUpdater(k.class, Object.class, "result");
+public final class k implements Externalizable {
+    private static final long serialVersionUID = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final d f3515a;
-    private volatile Object result;
+    public g f3837a;
 
-    public k(d dVar) {
-        De.a aVar = De.a.f4909a;
-        this.f3515a = dVar;
-        this.result = aVar;
+    private final Object readResolve() {
+        return this.f3837a;
     }
 
-    @Override // Ee.d
-    public final Ee.d getCallerFrame() {
-        d dVar = this.f3515a;
-        if (dVar instanceof Ee.d) {
-            return (Ee.d) dVar;
+    @Override // java.io.Externalizable
+    public final void readExternal(ObjectInput objectInput) throws IOException {
+        Qe.k.e(objectInput, "input");
+        byte b4 = objectInput.readByte();
+        if (b4 != 0) {
+            throw new InvalidObjectException(p112h8.e.i(b4, "Unsupported flags value: "));
         }
-        return null;
-    }
-
-    @Override // Ce.d
-    public final i getContext() {
-        return this.f3515a.getContext();
-    }
-
-    @Override // Ce.d
-    public final void resumeWith(Object obj) {
-        while (true) {
-            Object obj2 = this.result;
-            De.a aVar = De.a.f4910b;
-            if (obj2 == aVar) {
-                AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = f3514b;
-                while (!atomicReferenceFieldUpdater.compareAndSet(this, aVar, obj)) {
-                    if (atomicReferenceFieldUpdater.get(this) != aVar) {
-                    }
-                }
-                return;
-            }
-            De.a aVar2 = De.a.f4909a;
-            if (obj2 != aVar2) {
-                throw new IllegalStateException("Already resumed");
-            }
-            AtomicReferenceFieldUpdater atomicReferenceFieldUpdater2 = f3514b;
-            De.a aVar3 = De.a.f4911c;
-            do {
-                if (atomicReferenceFieldUpdater2.compareAndSet(this, aVar2, aVar3)) {
-                    this.f3515a.resumeWith(obj);
-                    return;
-                }
-            } while (atomicReferenceFieldUpdater2.get(this) == aVar2);
+        int i7 = objectInput.readInt();
+        if (i7 < 0) {
+            throw new InvalidObjectException("Illegal size value: " + i7 + '.');
         }
+        g gVar = new g(i7);
+        for (int i10 = 0; i10 < i7; i10++) {
+            gVar.put(objectInput.readObject(), objectInput.readObject());
+        }
+        this.f3837a = gVar.b();
     }
 
-    public final String toString() {
-        return "SafeContinuation for " + this.f3515a;
+    @Override // java.io.Externalizable
+    public final void writeExternal(ObjectOutput objectOutput) throws IOException {
+        Qe.k.e(objectOutput, "output");
+        objectOutput.writeByte(0);
+        objectOutput.writeInt(this.f3837a.f3828i);
+        for (Map.Entry entry : (h) this.f3837a.entrySet()) {
+            objectOutput.writeObject(entry.getKey());
+            objectOutput.writeObject(entry.getValue());
+        }
     }
 }

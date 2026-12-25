@@ -1,10 +1,19 @@
 .class public final Lg9/p0;
-.super Lg9/B0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+
+# annotations
+.annotation runtime Lyf/h;
+.end annotation
 
 
 # static fields
-.field public static final a:Lg9/p0;
+.field public static final Companion:Lg9/o0;
+
+
+# instance fields
+.field public final a:J
 
 
 # direct methods
@@ -12,7 +21,7 @@
     .locals 1
 
     .line 1
-    new-instance v0, Lg9/p0;
+    new-instance v0, Lg9/o0;
 
     .line 2
     .line 3
@@ -21,17 +30,53 @@
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lg9/p0;->a:Lg9/p0;
+    sput-object v0, Lg9/p0;->Companion:Lg9/o0;
 
     .line 7
     .line 8
     return-void
 .end method
 
+.method public synthetic constructor <init>(IJ)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    and-int/lit8 p1, p1, 0x1
+
+    .line 5
+    .line 6
+    if-nez p1, :cond_0
+
+    .line 7
+    .line 8
+    const-wide/16 p1, 0x78
+
+    .line 9
+    .line 10
+    iput-wide p1, p0, Lg9/p0;->a:J
+
+    .line 11
+    .line 12
+    return-void
+
+    .line 13
+    :cond_0
+    iput-wide p2, p0, Lg9/p0;->a:J
+
+    .line 14
+    .line 15
+    return-void
+.end method
+
 
 # virtual methods
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 1
+    .locals 7
 
     .line 1
     const/4 v0, 0x1
@@ -45,43 +90,109 @@
 
     .line 5
     :cond_0
-    instance-of p1, p1, Lg9/p0;
+    instance-of v1, p1, Lg9/p0;
 
     .line 6
     .line 7
-    if-nez p1, :cond_1
+    const/4 v2, 0x0
 
     .line 8
-    .line 9
-    const/4 p1, 0x0
+    if-nez v1, :cond_1
 
+    .line 9
     .line 10
-    return p1
+    return v2
 
     .line 11
     :cond_1
+    check-cast p1, Lg9/p0;
+
+    .line 12
+    .line 13
+    iget-wide v3, p0, Lg9/p0;->a:J
+
+    .line 14
+    .line 15
+    iget-wide v5, p1, Lg9/p0;->a:J
+
+    .line 16
+    .line 17
+    cmp-long p1, v3, v5
+
+    .line 18
+    .line 19
+    if-eqz p1, :cond_2
+
+    .line 20
+    .line 21
+    return v2
+
+    .line 22
+    :cond_2
     return v0
 .end method
 
 .method public final hashCode()I
-    .locals 1
+    .locals 2
 
     .line 1
-    const v0, -0x1aa1e437
+    iget-wide v0, p0, Lg9/p0;->a:J
 
     .line 2
     .line 3
+    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
+
     .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
     return v0
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 1
+    .locals 3
 
     .line 1
-    const-string v0, "FloatWindowSettings"
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
+    const-string v1, "CtrlUpdateDelayConfig(delaySec="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-wide v1, p0, Lg9/p0;->a:J
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ")"
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
     return-object v0
 .end method

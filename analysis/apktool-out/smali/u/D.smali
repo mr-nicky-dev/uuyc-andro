@@ -1,33 +1,46 @@
 .class public final Lu/D;
-.super Landroid/hardware/camera2/CameraDevice$StateCallback;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LD/j;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# virtual methods
-.method public final onClosed(Landroid/hardware/camera2/CameraDevice;)V
-    .locals 0
+# instance fields
+.field public final a:Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;
 
-    .line 1
-    return-void
-.end method
 
-.method public final onDisconnected(Landroid/hardware/camera2/CameraDevice;)V
-    .locals 0
+# direct methods
+.method public constructor <init>(Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;)V
+    .locals 1
 
     .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    if-eqz p1, :cond_0
+
+    .line 5
+    .line 6
+    iput-object p1, p0, Lu/D;->a:Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;
+
+    .line 7
+    .line 8
     return-void
-.end method
 
-.method public final onError(Landroid/hardware/camera2/CameraDevice;I)V
-    .locals 0
+    .line 9
+    :cond_0
+    new-instance p1, Ljava/lang/NullPointerException;
 
-    .line 1
-    return-void
-.end method
+    .line 10
+    .line 11
+    const-string v0, "captureCallback is null"
 
-.method public final onOpened(Landroid/hardware/camera2/CameraDevice;)V
-    .locals 0
+    .line 12
+    .line 13
+    invoke-direct {p1, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
 
-    .line 1
-    return-void
+    .line 14
+    .line 15
+    .line 16
+    throw p1
 .end method

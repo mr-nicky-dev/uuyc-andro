@@ -1,6 +1,6 @@
 .class public final LF0/A;
 .super Landroidx/compose/runtime/e;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -10,7 +10,7 @@
 
 
 # direct methods
-.method public constructor <init>(LNe/a;)V
+.method public constructor <init>(LPe/a;)V
     .locals 1
 
     const/4 v0, 0x1
@@ -20,7 +20,7 @@
     sget-object v0, LF0/W;->f:LF0/W;
 
     .line 1
-    invoke-direct {p0, p1}, Landroidx/compose/runtime/e;-><init>(LNe/a;)V
+    invoke-direct {p0, p1}, Landroidx/compose/runtime/e;-><init>(LPe/a;)V
 
     .line 2
     iput-object v0, p0, LF0/A;->c:Ljava/lang/Object;
@@ -28,7 +28,7 @@
     return-void
 .end method
 
-.method public constructor <init>(LNe/d;)V
+.method public constructor <init>(LPe/d;)V
     .locals 2
 
     const/4 v0, 0x0
@@ -36,19 +36,19 @@
     iput v0, p0, LF0/A;->b:I
 
     .line 3
-    new-instance v0, LE8/C;
+    new-instance v0, LE8/q;
 
-    const/4 v1, 0x6
+    const/16 v1, 0x11
 
-    invoke-direct {v0, v1}, LE8/C;-><init>(I)V
+    invoke-direct {v0, v1}, LE8/q;-><init>(I)V
 
     .line 4
-    invoke-direct {p0, v0}, Landroidx/compose/runtime/e;-><init>(LNe/a;)V
+    invoke-direct {p0, v0}, Landroidx/compose/runtime/e;-><init>(LPe/a;)V
 
     .line 5
     new-instance v0, LF0/B;
 
-    invoke-direct {v0, p1}, LF0/B;-><init>(LNe/d;)V
+    invoke-direct {v0, p1}, LF0/B;-><init>(LPe/d;)V
 
     iput-object v0, p0, LF0/A;->c:Ljava/lang/Object;
 
@@ -180,7 +180,7 @@
     .end packed-switch
 .end method
 
-.method public b()LF0/V0;
+.method public b()LF0/U0;
     .locals 1
 
     .line 1
@@ -193,7 +193,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-super {p0}, Landroidx/compose/runtime/e;->b()LF0/V0;
+    invoke-super {p0}, Landroidx/compose/runtime/e;->b()LF0/U0;
 
     .line 7
     .line 8

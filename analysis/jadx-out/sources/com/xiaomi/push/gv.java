@@ -12,28 +12,28 @@ import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserException;
 import org.xmlpull.v1.XmlPullParserFactory;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class gv {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static int f31441a = 5000;
+    private static int f30659a = 5000;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static Vector<String> f446a = new Vector<>();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static int f31442b = 330000;
+    private static int f30660b = 330000;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static int f31443c = 600000;
+    private static int f30661c = 600000;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static int f31444d = 330000;
+    private static int f30662d = 330000;
 
     static {
         try {
-            for (ClassLoader classLoader : m548a()) {
+            for (ClassLoader classLoader : m547a()) {
                 Enumeration<URL> resources = classLoader.getResources("META-INF/smack-config.xml");
                 while (resources.hasMoreElements()) {
                     InputStream inputStreamOpenStream = null;
@@ -49,9 +49,9 @@ public final class gv {
                                     if (xmlPullParserNewPullParser.getName().equals(PushClientConstants.TAG_CLASS_NAME)) {
                                         a(xmlPullParserNewPullParser);
                                     } else if (xmlPullParserNewPullParser.getName().equals("packetReplyTimeout")) {
-                                        f31441a = a(xmlPullParserNewPullParser, f31441a);
+                                        f30659a = a(xmlPullParserNewPullParser, f30659a);
                                     } else if (xmlPullParserNewPullParser.getName().equals("keepAliveInterval")) {
-                                        f31442b = a(xmlPullParserNewPullParser, f31442b);
+                                        f30660b = a(xmlPullParserNewPullParser, f30660b);
                                     } else if (xmlPullParserNewPullParser.getName().equals("mechName")) {
                                         f446a.add(xmlPullParserNewPullParser.nextText());
                                     }
@@ -83,16 +83,16 @@ public final class gv {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static String m547a() {
+    public static String m546a() {
         return "3.1.0";
     }
 
     public static int b() {
-        return f31443c;
+        return f30661c;
     }
 
     public static int a() {
-        return f31442b;
+        return f30660b;
     }
 
     private static void a(XmlPullParser xmlPullParser) throws XmlPullParserException, IOException {
@@ -104,21 +104,21 @@ public final class gv {
         }
     }
 
-    private static int a(XmlPullParser xmlPullParser, int i10) {
+    private static int a(XmlPullParser xmlPullParser, int i7) {
         try {
             return Integer.parseInt(xmlPullParser.nextText());
         } catch (NumberFormatException e5) {
             e5.printStackTrace();
-            return i10;
+            return i7;
         }
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private static ClassLoader[] m548a() {
+    private static ClassLoader[] m547a() {
         ClassLoader[] classLoaderArr = {gv.class.getClassLoader(), Thread.currentThread().getContextClassLoader()};
         ArrayList arrayList = new ArrayList();
-        for (int i10 = 0; i10 < 2; i10++) {
-            ClassLoader classLoader = classLoaderArr[i10];
+        for (int i7 = 0; i7 < 2; i7++) {
+            ClassLoader classLoader = classLoaderArr[i7];
             if (classLoader != null) {
                 arrayList.add(classLoader);
             }

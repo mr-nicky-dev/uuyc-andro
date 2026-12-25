@@ -1,102 +1,167 @@
-.class public final synthetic LS9/e;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements LNe/a;
+.class public final enum LS9/e;
+.super Ljava/lang/Enum;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final synthetic a:I
+# static fields
+.field public static final enum a:LS9/e;
 
-.field public final synthetic b:LNe/d;
+.field public static final enum b:LS9/e;
 
-.field public final synthetic c:Lod/i;
+.field public static final enum c:LS9/e;
+
+.field public static final enum d:LS9/e;
+
+.field public static final synthetic e:[LS9/e;
 
 
 # direct methods
-.method public synthetic constructor <init>(LNe/d;Lod/i;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    iput p3, p0, LS9/e;->a:I
+    new-instance v0, LS9/e;
 
     .line 2
     .line 3
-    iput-object p1, p0, LS9/e;->b:LNe/d;
+    const-string v1, "IDLE"
 
     .line 4
     .line 5
-    iput-object p2, p0, LS9/e;->c:Lod/i;
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 2
-
-    .line 1
-    iget v0, p0, LS9/e;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, LS9/e;->b:LNe/d;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
-    iget-object v1, p0, LS9/e;->c:Lod/i;
-
     .line 9
-    .line 10
-    invoke-interface {v0, v1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    sput-object v0, LS9/e;->a:LS9/e;
 
+    .line 10
     .line 11
+    new-instance v1, LS9/e;
+
     .line 12
     .line 13
-    :goto_0
-    sget-object v0, Lye/A;->a:Lye/A;
+    const-string v2, "PENDING"
 
     .line 14
     .line 15
-    return-object v0
+    const/4 v3, 0x1
 
     .line 16
-    :pswitch_0
-    iget-object v0, p0, LS9/e;->b:LNe/d;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
-    iget-object v1, p0, LS9/e;->c:Lod/i;
-
     .line 19
-    .line 20
-    invoke-interface {v0, v1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    sput-object v1, LS9/e;->b:LS9/e;
 
+    .line 20
     .line 21
+    new-instance v2, LS9/e;
+
     .line 22
     .line 23
-    goto :goto_0
+    const-string v3, "DRAWING"
 
     .line 24
-    nop
-
     .line 25
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    const/4 v4, 0x2
+
+    .line 26
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 27
+    .line 28
+    .line 29
+    sput-object v2, LS9/e;->c:LS9/e;
+
+    .line 30
+    .line 31
+    new-instance v3, LS9/e;
+
+    .line 32
+    .line 33
+    const-string v4, "REDIRECT"
+
+    .line 34
+    .line 35
+    const/4 v5, 0x3
+
+    .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v3, LS9/e;->d:LS9/e;
+
+    .line 40
+    .line 41
+    filled-new-array {v0, v1, v2, v3}, [LS9/e;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v0
+
+    .line 45
+    sput-object v0, LS9/e;->e:[LS9/e;
+
+    .line 46
+    .line 47
+    invoke-static {v0}, LF/h;->t([Ljava/lang/Enum;)LHe/b;
+
+    .line 48
+    .line 49
+    .line 50
+    return-void
+.end method
+
+.method public static valueOf(Ljava/lang/String;)LS9/e;
+    .locals 1
+
+    .line 1
+    const-class v0, LS9/e;
+
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, LS9/e;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static values()[LS9/e;
+    .locals 1
+
+    .line 1
+    sget-object v0, LS9/e;->e:[LS9/e;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    check-cast v0, [LS9/e;
+
+    .line 8
+    .line 9
+    return-object v0
 .end method

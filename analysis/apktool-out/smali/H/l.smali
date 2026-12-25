@@ -1,6 +1,6 @@
 .class public final LH/l;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -100,7 +100,7 @@
     .locals 3
 
     .line 1
-    invoke-interface {p1}, LD/U;->p()I
+    invoke-interface {p1}, LD/U;->r()I
 
     .line 2
     .line 3
@@ -131,7 +131,7 @@
 
     .line 15
     .line 16
-    invoke-static {v0}, LZ4/b;->x(I)I
+    invoke-static {v0}, Log/c;->S(I)I
 
     .line 17
     .line 18
@@ -162,7 +162,7 @@
 
     .line 28
     .line 29
-    invoke-static {v0, v1, v2}, LZ4/b;->m(IIZ)I
+    invoke-static {v0, v1, v2}, Log/c;->C(IIZ)I
 
     .line 30
     .line 31

@@ -20,14 +20,14 @@ import com.sensorsdata.analytics.android.sdk.util.NetworkUtils;
 import com.sensorsdata.analytics.android.sdk.util.SADisplayUtil;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SensorsDataRemoteManagerDebug extends BaseSensorsDataSDKRemoteManager {
     private static final String TAG = "SA.SensorsDataRemoteManagerDebug";
     private String errorMsg;
 
     /* JADX INFO: renamed from: com.sensorsdata.analytics.android.sdk.remote.SensorsDataRemoteManagerDebug$2, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class AnonymousClass2 implements DialogInterface.OnClickListener {
         final /* synthetic */ Activity val$activity;
         final /* synthetic */ Uri val$uri;
@@ -38,16 +38,16 @@ public class SensorsDataRemoteManagerDebug extends BaseSensorsDataSDKRemoteManag
         }
 
         @Override // android.content.DialogInterface.OnClickListener
-        public void onClick(DialogInterface dialogInterface, int i10) {
+        public void onClick(DialogInterface dialogInterface, int i7) {
             final SensorsDataLoadingDialog sensorsDataLoadingDialog = new SensorsDataLoadingDialog(this.val$activity);
             SensorsDataDialogUtils.dialogShowDismissOld(sensorsDataLoadingDialog);
             SensorsDataRemoteManagerDebug.this.requestRemoteConfig(false, new HttpCallback.StringCallback() { // from class: com.sensorsdata.analytics.android.sdk.remote.SensorsDataRemoteManagerDebug.2.1
                 @Override // com.sensorsdata.analytics.android.sdk.network.HttpCallback
-                public void onFailure(int i11, String str) {
+                public void onFailure(int i10, String str) {
                     sensorsDataLoadingDialog.dismiss();
                     Activity activity = AnonymousClass2.this.val$activity;
                     SensorsDataDialogUtils.showDialog(activity, SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_remote_fail));
-                    SALog.i(SensorsDataRemoteManagerDebug.TAG, "remote config: Remote request was failed,code is " + i11 + ",errorMessage is" + str);
+                    SALog.i(SensorsDataRemoteManagerDebug.TAG, "remote config: Remote request was failed,code is " + i10 + ",errorMessage is" + str);
                 }
 
                 @Override // com.sensorsdata.analytics.android.sdk.network.HttpCallback
@@ -67,7 +67,7 @@ public class SensorsDataRemoteManagerDebug extends BaseSensorsDataSDKRemoteManag
                             Activity activity3 = AnonymousClass2.this.val$activity;
                             SensorsDataDialogUtils.showDialog(activity3, SADisplayUtil.getStringResource(activity3, R.string.sensors_analytics_remote_version_error), String.format(SADisplayUtil.getStringResource(AnonymousClass2.this.val$activity, R.string.sensors_analytics_remote_version_tip), sDKRemoteConfig.getNewVersion(), queryParameter), SADisplayUtil.getStringResource(AnonymousClass2.this.val$activity, R.string.sensors_analytics_common_ok), new DialogInterface.OnClickListener() { // from class: com.sensorsdata.analytics.android.sdk.remote.SensorsDataRemoteManagerDebug.2.1.1
                                 @Override // android.content.DialogInterface.OnClickListener
-                                public void onClick(DialogInterface dialogInterface2, int i11) {
+                                public void onClick(DialogInterface dialogInterface2, int i10) {
                                     SensorsDataDialogUtils.startLaunchActivity(AnonymousClass2.this.val$activity);
                                 }
                             }, null, null);
@@ -141,7 +141,7 @@ public class SensorsDataRemoteManagerDebug extends BaseSensorsDataSDKRemoteManag
         if (verifyRemoteRequestParameter(uri, activity)) {
             SensorsDataDialogUtils.showDialog(activity, SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_common_title), SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_remote_config), SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_common_continue), new AnonymousClass2(activity, uri), SADisplayUtil.getStringResource(activity, R.string.sensors_analytics_common_cancel), new DialogInterface.OnClickListener() { // from class: com.sensorsdata.analytics.android.sdk.remote.SensorsDataRemoteManagerDebug.3
                 @Override // android.content.DialogInterface.OnClickListener
-                public void onClick(DialogInterface dialogInterface, int i10) {
+                public void onClick(DialogInterface dialogInterface, int i7) {
                     SensorsDataDialogUtils.startLaunchActivity(activity);
                 }
             });

@@ -1,14 +1,29 @@
-.class public final Lmd/d;
+.class public final synthetic Lmd/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/f;
 
 
 # instance fields
-.field public final a:F
+.field public final synthetic a:Ljava/lang/String;
+
+.field public final synthetic b:J
+
+.field public final synthetic c:J
+
+.field public final synthetic d:J
+
+.field public final synthetic e:LS0/p;
+
+.field public final synthetic f:LPe/a;
+
+.field public final synthetic g:I
 
 
 # direct methods
-.method public constructor <init>(F)V
+.method public synthetic constructor <init>(Ljava/lang/String;JJJLS0/p;LPe/a;I)V
     .locals 0
 
     .line 1
@@ -17,127 +32,107 @@
     .line 2
     .line 3
     .line 4
-    iput p1, p0, Lmd/d;->a:F
+    iput-object p1, p0, Lmd/d;->a:Ljava/lang/String;
 
     .line 5
     .line 6
+    iput-wide p2, p0, Lmd/d;->b:J
+
+    .line 7
+    .line 8
+    iput-wide p4, p0, Lmd/d;->c:J
+
+    .line 9
+    .line 10
+    iput-wide p6, p0, Lmd/d;->d:J
+
+    .line 11
+    .line 12
+    iput-object p8, p0, Lmd/d;->e:LS0/p;
+
+    .line 13
+    .line 14
+    iput-object p9, p0, Lmd/d;->f:LPe/a;
+
+    .line 15
+    .line 16
+    iput p10, p0, Lmd/d;->g:I
+
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 3
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 11
 
     .line 1
-    const/4 v0, 0x1
+    move-object v9, p1
 
     .line 2
-    if-ne p0, p1, :cond_0
+    check-cast v9, LF0/q;
 
     .line 3
     .line 4
-    return v0
+    check-cast p2, Ljava/lang/Integer;
 
     .line 5
-    :cond_0
-    instance-of v1, p1, Lmd/d;
-
     .line 6
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 7
-    const/4 v2, 0x0
-
     .line 8
-    if-nez v1, :cond_1
-
     .line 9
-    .line 10
-    return v2
+    iget p1, p0, Lmd/d;->g:I
 
+    .line 10
     .line 11
-    :cond_1
-    check-cast p1, Lmd/d;
+    or-int/lit8 p1, p1, 0x1
 
     .line 12
     .line 13
-    iget v1, p0, Lmd/d;->a:F
+    invoke-static {p1}, LF0/b;->t(I)I
 
     .line 14
     .line 15
-    iget p1, p1, Lmd/d;->a:F
-
     .line 16
+    move-result v10
+
     .line 17
-    invoke-static {v1, p1}, Ljava/lang/Float;->compare(FF)I
+    iget-object v0, p0, Lmd/d;->a:Ljava/lang/String;
 
     .line 18
     .line 19
-    .line 20
-    move-result p1
+    iget-wide v1, p0, Lmd/d;->b:J
 
+    .line 20
     .line 21
-    if-eqz p1, :cond_2
+    iget-wide v3, p0, Lmd/d;->c:J
 
     .line 22
     .line 23
-    return v2
+    iget-wide v5, p0, Lmd/d;->d:J
 
     .line 24
-    :cond_2
-    return v0
-.end method
+    .line 25
+    iget-object v7, p0, Lmd/d;->e:LS0/p;
 
-.method public final hashCode()I
-    .locals 1
+    .line 26
+    .line 27
+    iget-object v8, p0, Lmd/d;->f:LPe/a;
 
-    .line 1
-    iget v0, p0, Lmd/d;->a:F
+    .line 28
+    .line 29
+    invoke-static/range {v0 .. v10}, LF/h;->c(Ljava/lang/String;JJJLS0/p;LPe/a;LF0/q;I)V
 
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
+    .line 30
+    .line 31
+    .line 32
+    sget-object p1, LAe/C;->a:LAe/C;
 
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "KeyViewZoomChange(zoom="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget v1, p0, Lmd/d;->a:F
-
-    .line 9
-    .line 10
-    const/16 v2, 0x29
-
-    .line 11
-    .line 12
-    invoke-static {v0, v1, v2}, LZ/a;->m(Ljava/lang/StringBuilder;FC)Ljava/lang/String;
-
-    .line 13
-    .line 14
-    .line 15
-    move-result-object v0
-
-    .line 16
-    return-object v0
+    .line 33
+    .line 34
+    return-object p1
 .end method

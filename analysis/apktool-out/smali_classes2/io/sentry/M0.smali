@@ -1,6 +1,6 @@
 .class public final Lio/sentry/M0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/X;
@@ -61,13 +61,6 @@
 
 
 # virtual methods
-.method public final A(Lq5/d;)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
 .method public final B(Lio/sentry/O1;)V
     .locals 0
 
@@ -91,11 +84,11 @@
     return-object v0
 .end method
 
-.method public final D(Lio/sentry/m1;)Lq5/d;
+.method public final D(Lio/sentry/m1;)LU3/m;
     .locals 1
 
     .line 1
-    new-instance p1, Lq5/d;
+    new-instance p1, LU3/m;
 
     .line 2
     .line 3
@@ -103,7 +96,7 @@
 
     .line 4
     .line 5
-    invoke-direct {p1, v0}, Lq5/d;-><init>(I)V
+    invoke-direct {p1, v0}, LU3/m;-><init>(I)V
 
     .line 6
     .line 7
@@ -329,7 +322,7 @@
     return-object v0
 .end method
 
-.method public final m()LU3/e;
+.method public final m()LU3/c;
     .locals 1
 
     .line 1
@@ -347,6 +340,13 @@
 
     .line 2
     return-object v0
+.end method
+
+.method public final o(LU3/m;)V
+    .locals 0
+
+    .line 1
+    return-void
 .end method
 
 .method public final p()V
@@ -392,11 +392,11 @@
     return-object v0
 .end method
 
-.method public final t()Lq5/d;
+.method public final t()LU3/m;
     .locals 2
 
     .line 1
-    new-instance v0, Lq5/d;
+    new-instance v0, LU3/m;
 
     .line 2
     .line 3
@@ -404,7 +404,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lq5/d;-><init>(I)V
+    invoke-direct {v0, v1}, LU3/m;-><init>(I)V
 
     .line 6
     .line 7

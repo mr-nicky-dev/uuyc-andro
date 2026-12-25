@@ -1,5 +1,6 @@
 package com.meizu.cloud.pushsdk.util;
 
+import Z.AbstractC0945a;
 import android.app.ActivityManager;
 import android.content.Context;
 import android.content.Intent;
@@ -19,7 +20,6 @@ import java.io.File;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Locale;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class MzSystemUtils {
@@ -33,9 +33,9 @@ public class MzSystemUtils {
         String[] strArrSplit2 = str2.split("\\.");
         int iMin = Math.min(strArrSplit.length, strArrSplit2.length);
         int length = 0;
-        for (int i10 = 0; i10 < iMin; i10++) {
-            length = strArrSplit[i10].length() - strArrSplit2[i10].length();
-            if (length != 0 || (length = strArrSplit[i10].compareTo(strArrSplit2[i10])) != 0) {
+        for (int i7 = 0; i7 < iMin; i7++) {
+            length = strArrSplit[i7].length() - strArrSplit2[i7].length();
+            if (length != 0 || (length = strArrSplit[i7].compareTo(strArrSplit2[i7])) != 0) {
                 break;
             }
         }
@@ -81,7 +81,7 @@ public class MzSystemUtils {
         try {
             return Locale.getDefault().getLanguage();
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("getCurrentLanguage error "), TAG);
+            AbstractC0945a.y(e5, new StringBuilder("getCurrentLanguage error "), TAG);
             return null;
         }
     }
@@ -95,15 +95,15 @@ public class MzSystemUtils {
     }
 
     public static int getFlymeVersion() {
-        int i10 = flymeVersion;
-        if (i10 > 0) {
-            return i10;
+        int i7 = flymeVersion;
+        if (i7 > 0) {
+            return i7;
         }
         try {
             try {
-                int i11 = Integer.parseInt(i.a("ro.build.flyme.version"));
-                flymeVersion = i11;
-                return i11;
+                int i10 = Integer.parseInt(i.a("ro.build.flyme.version"));
+                flymeVersion = i10;
+                return i10;
             } catch (Exception unused) {
                 String strA = i.a("ro.flyme.version.id");
                 if (TextUtils.isEmpty(strA)) {
@@ -114,7 +114,7 @@ public class MzSystemUtils {
                 return iIntValue;
             }
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("getFlymeVersion error "), TAG);
+            AbstractC0945a.y(e5, new StringBuilder("getFlymeVersion error "), TAG);
             return -1;
         }
     }
@@ -181,7 +181,7 @@ public class MzSystemUtils {
                     return "MOBILE_XG";
             }
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("Security exception checking connection: "), TAG);
+            AbstractC0945a.y(e5, new StringBuilder("Security exception checking connection: "), TAG);
             return "";
         }
     }
@@ -201,7 +201,7 @@ public class MzSystemUtils {
             }
             return "";
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("getProcessName error "), TAG);
+            AbstractC0945a.y(e5, new StringBuilder("getProcessName error "), TAG);
             return null;
         }
     }
@@ -273,14 +273,14 @@ public class MzSystemUtils {
         try {
             return powerManager.isInteractive();
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("isScreenOn error "), TAG);
+            AbstractC0945a.y(e5, new StringBuilder("isScreenOn error "), TAG);
             return true;
         }
     }
 
     public static boolean isInternational() {
-        if (com.meizu.cloud.pushsdk.b.a.a().f26545a) {
-            return com.meizu.cloud.pushsdk.b.a.a().f26546b.booleanValue();
+        if (com.meizu.cloud.pushsdk.b.a.a().f25774a) {
+            return com.meizu.cloud.pushsdk.b.a.a().f25775b.booleanValue();
         }
         return false;
     }
@@ -291,8 +291,8 @@ public class MzSystemUtils {
 
     public static boolean isMeizuAndFlyme() {
         com.meizu.cloud.pushsdk.b.b.d<Boolean> dVarB = com.meizu.cloud.pushsdk.b.a.b();
-        if (dVarB.f26545a) {
-            return !dVarB.f26546b.booleanValue();
+        if (dVarB.f25774a) {
+            return !dVarB.f25775b.booleanValue();
         }
         return false;
     }
@@ -362,7 +362,7 @@ public class MzSystemUtils {
             String str2 = context.getPackageManager().getPackageInfo(str, 0).versionName;
             return (str2 == null || str2.length() <= 0) ? "" : str2;
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("Exception message "), TAG);
+            AbstractC0945a.y(e5, new StringBuilder("Exception message "), TAG);
             return "";
         }
     }

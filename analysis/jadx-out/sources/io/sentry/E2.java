@@ -5,7 +5,7 @@ import com.vivo.push.BuildConfig;
 import java.io.IOException;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum E2 implements A0 {
     OK(0, 399),
@@ -30,9 +30,9 @@ public enum E2 implements A0 {
     private final int maxHttpStatusCode;
     private final int minHttpStatusCode;
 
-    E2(int i10) {
-        this.minHttpStatusCode = i10;
-        this.maxHttpStatusCode = i10;
+    E2(int i7) {
+        this.minHttpStatusCode = i7;
+        this.maxHttpStatusCode = i7;
     }
 
     public static E2 fromApiNameSafely(String str) {
@@ -46,17 +46,17 @@ public enum E2 implements A0 {
         }
     }
 
-    public static E2 fromHttpStatusCode(int i10) {
+    public static E2 fromHttpStatusCode(int i7) {
         for (E2 e5 : values()) {
-            if (e5.matches(i10)) {
+            if (e5.matches(i7)) {
                 return e5;
             }
         }
         return null;
     }
 
-    private boolean matches(int i10) {
-        return i10 >= this.minHttpStatusCode && i10 <= this.maxHttpStatusCode;
+    private boolean matches(int i7) {
+        return i7 >= this.minHttpStatusCode && i7 <= this.maxHttpStatusCode;
     }
 
     public String apiName() {
@@ -65,7 +65,7 @@ public enum E2 implements A0 {
 
     @Override // io.sentry.A0
     public void serialize(Y0 y6, S s10) throws IOException {
-        ((A0.w) y6).q(apiName());
+        ((p281t8.a) y6).z(apiName());
     }
 
     public static E2 fromHttpStatusCode(Integer num, E2 e5) {
@@ -73,8 +73,8 @@ public enum E2 implements A0 {
         return e2FromHttpStatusCode != null ? e2FromHttpStatusCode : e5;
     }
 
-    E2(int i10, int i11) {
-        this.minHttpStatusCode = i10;
-        this.maxHttpStatusCode = i11;
+    E2(int i7, int i10) {
+        this.minHttpStatusCode = i7;
+        this.maxHttpStatusCode = i10;
     }
 }

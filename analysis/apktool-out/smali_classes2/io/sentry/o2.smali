@@ -1,6 +1,6 @@
 .class public Lio/sentry/o2;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -931,11 +931,11 @@
 
     .line 239
     .line 240
-    new-instance v6, LI7/g;
+    new-instance v6, LA0/w;
 
     .line 241
     .line 242
-    invoke-direct {v6, p0}, LI7/g;-><init>(Lio/sentry/o2;)V
+    invoke-direct {v6, p0}, LA0/w;-><init>(Lio/sentry/o2;)V
 
     .line 243
     .line 244
@@ -1018,7 +1018,7 @@
 
     .line 284
     .line 285
-    new-instance v7, LB1/T;
+    new-instance v7, LB1/S;
 
     .line 286
     .line 287
@@ -1026,7 +1026,7 @@
 
     .line 288
     .line 289
-    invoke-direct {v7, v8}, LB1/T;-><init>(I)V
+    invoke-direct {v7, v8}, LB1/S;-><init>(I)V
 
     .line 290
     .line 291
@@ -1509,7 +1509,7 @@
 
     .line 540
     .line 541
-    invoke-static {v1, p1}, Lk8/c;->o(Lio/sentry/S;Ljava/lang/String;)Z
+    invoke-static {v1, p1}, Lk8/c;->h(Lio/sentry/S;Ljava/lang/String;)Z
 
     .line 542
     .line 543
@@ -1521,7 +1521,7 @@
 
     .line 546
     .line 547
-    invoke-static {v1, p1}, Lk8/c;->r(Lio/sentry/S;Ljava/lang/String;)Ljava/lang/Class;
+    invoke-static {v1, p1}, Lk8/c;->n(Lio/sentry/S;Ljava/lang/String;)Ljava/lang/Class;
 
     .line 548
     .line 549
@@ -1594,7 +1594,7 @@
     .line 577
     .line 578
     .line 579
-    new-instance p1, Lio/sentry/internal/debugmeta/c;
+    new-instance p1, Lc5/a;
 
     .line 580
     .line 581
@@ -1602,7 +1602,7 @@
 
     .line 582
     .line 583
-    invoke-direct {p1, v0}, Lio/sentry/internal/debugmeta/c;-><init>(I)V
+    invoke-direct {p1, v0}, Lc5/a;-><init>(I)V
 
     .line 584
     .line 585
@@ -6032,7 +6032,7 @@
     move-result-object p1
 
     .line 82
-    invoke-interface {v0, v3, v4, p1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v3, v4, p1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 83
     .line 84
@@ -6049,7 +6049,7 @@
 
     .line 89
     .line 90
-    invoke-interface {v0, v2, v3, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v0, v2, v3, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 91
     .line 92
@@ -6920,7 +6920,7 @@
 .end method
 
 .method public setLogger(Lio/sentry/S;)V
-    .locals 2
+    .locals 3
 
     .line 1
     if-nez p1, :cond_0
@@ -6935,7 +6935,7 @@
 
     .line 6
     :cond_0
-    new-instance v0, Lt8/a;
+    new-instance v0, Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
@@ -6943,19 +6943,22 @@
 
     .line 9
     .line 10
-    invoke-direct {v0, v1, p0, p1}, Lt8/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    const/4 v2, 0x0
 
     .line 11
+    invoke-direct {v0, p0, p1, v2, v1}, Lio/sentry/internal/debugmeta/c;-><init>(Ljava/lang/Object;Ljava/lang/Object;ZI)V
+
     .line 12
     .line 13
+    .line 14
     move-object p1, v0
 
-    .line 14
+    .line 15
     :goto_0
     iput-object p1, p0, Lio/sentry/o2;->logger:Lio/sentry/S;
 
-    .line 15
     .line 16
+    .line 17
     return-void
 .end method
 
@@ -7156,7 +7159,7 @@
 
     .line 21
     .line 22
-    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 23
     .line 24
@@ -7172,7 +7175,7 @@
     const/4 v0, 0x1
 
     .line 2
-    invoke-static {p1, v0}, Landroid/support/v4/media/session/f;->D(Ljava/lang/Double;Z)Z
+    invoke-static {p1, v0}, Lio/sentry/config/a;->w(Ljava/lang/Double;Z)Z
 
     .line 3
     .line 4
@@ -7246,7 +7249,7 @@
     const/4 v0, 0x1
 
     .line 2
-    invoke-static {p1, v0}, Landroid/support/v4/media/session/f;->D(Ljava/lang/Double;Z)Z
+    invoke-static {p1, v0}, Lio/sentry/config/a;->w(Ljava/lang/Double;Z)Z
 
     .line 3
     .line 4
@@ -7406,7 +7409,7 @@
     const/4 v0, 0x1
 
     .line 2
-    invoke-static {p1, v0}, Landroid/support/v4/media/session/f;->D(Ljava/lang/Double;Z)Z
+    invoke-static {p1, v0}, Lio/sentry/config/a;->w(Ljava/lang/Double;Z)Z
 
     .line 3
     .line 4
@@ -7545,11 +7548,11 @@
 
     .line 4
     .line 5
-    new-instance p1, LI7/g;
+    new-instance p1, LA0/w;
 
     .line 6
     .line 7
-    invoke-direct {p1, p0}, LI7/g;-><init>(Lio/sentry/o2;)V
+    invoke-direct {p1, p0}, LA0/w;-><init>(Lio/sentry/o2;)V
 
     .line 8
     .line 9
@@ -7944,7 +7947,7 @@
     const/4 v0, 0x1
 
     .line 2
-    invoke-static {p1, v0}, Landroid/support/v4/media/session/f;->D(Ljava/lang/Double;Z)Z
+    invoke-static {p1, v0}, Lio/sentry/config/a;->w(Ljava/lang/Double;Z)Z
 
     .line 3
     .line 4

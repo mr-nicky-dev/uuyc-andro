@@ -1,7 +1,8 @@
 package com.remote.virtual_key.ui.view;
 
-import Ad.b;
-import Oe.k;
+import Be.m;
+import Cd.b;
+import Qe.k;
 import android.content.Context;
 import android.graphics.PointF;
 import android.view.MotionEvent;
@@ -14,75 +15,73 @@ import com.netease.uuremote.R;
 import com.remote.widget.view.AutoResizeMaxLinesTextView;
 import java.util.ArrayList;
 import java.util.Iterator;
-import p025ba.n;
-import p129ic.f;
-import p179m5.e;
-import p313vd.p;
-import p370ze.l;
+import p055da.o;
+import p155kc.f;
+import p343xd.q;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class WheelVKView extends VKWidget {
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    public final f f30063E;
+    public final f f29280E;
 
     /* JADX INFO: renamed from: F, reason: collision with root package name */
-    public p f30064F;
+    public q f29281F;
 
     /* JADX INFO: renamed from: G, reason: collision with root package name */
-    public final WheelOutRingView f30065G;
+    public final WheelOutRingView f29282G;
 
     /* JADX INFO: renamed from: H, reason: collision with root package name */
-    public ImageView f30066H;
+    public ImageView f29283H;
 
     /* JADX INFO: renamed from: I, reason: collision with root package name */
-    public final ArrayList f30067I;
+    public final ArrayList f29284I;
     public float J;
 
     /* JADX INFO: renamed from: K, reason: collision with root package name */
-    public boolean f30068K;
+    public boolean f29285K;
 
     /* JADX INFO: renamed from: L, reason: collision with root package name */
-    public final ImageView f30069L;
+    public final ImageView f29286L;
 
     /* JADX INFO: renamed from: M, reason: collision with root package name */
-    public int f30070M;
+    public int f29287M;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public WheelVKView(Context context, f fVar, VKControlLayout vKControlLayout, int i10) {
+    public WheelVKView(Context context, f fVar, VKControlLayout vKControlLayout, int i7) {
         super(context, null, 0);
-        vKControlLayout = (i10 & 16) != 0 ? null : vKControlLayout;
-        boolean z = (i10 & 32) == 0;
+        vKControlLayout = (i7 & 16) != 0 ? null : vKControlLayout;
+        boolean z = (i7 & 32) == 0;
         k.e(fVar, "deviceAttr");
-        this.f30063E = fVar;
-        this.f30067I = new ArrayList();
+        this.f29280E = fVar;
+        this.f29284I = new ArrayList();
         setLayoutParams(new ViewGroup.LayoutParams(getCurrentSize(), getCurrentSize()));
-        setBackgroundResource(R.drawable.f28517qb);
+        setBackgroundResource(R.drawable.qb);
         if (z) {
             Context context2 = getContext();
             k.d(context2, "getContext(...)");
             WheelOutRingView wheelOutRingView = new WheelOutRingView(context2, null, 0);
-            wheelOutRingView.setImageResource(R.drawable.f28771o6);
-            this.f30065G = wheelOutRingView;
+            wheelOutRingView.setImageResource(R.drawable.o6);
+            this.f29282G = wheelOutRingView;
             if (vKControlLayout != null) {
                 vKControlLayout.addView(wheelOutRingView, -2, -2);
             }
-            WheelOutRingView wheelOutRingView2 = this.f30065G;
+            WheelOutRingView wheelOutRingView2 = this.f29282G;
             if (wheelOutRingView2 != null) {
-                n.n(wheelOutRingView2);
+                o.n(wheelOutRingView2);
             }
         }
         ImageView imageView = new ImageView(getContext());
         imageView.setScaleType(ImageView.ScaleType.FIT_XY);
         imageView.setImageResource(R.drawable.dn);
-        this.f30069L = imageView;
+        this.f29286L = imageView;
         addView(imageView, getInnerRingRadius() * 2, getInnerRingRadius() * 2);
-        this.f30070M = -1;
+        this.f29287M = -1;
     }
 
     private final int getCurrentTextViewMargin() {
-        return (getCurrentTextViewSize() / 2) + getInnerRingRadius() + ((int) (getCappedViewScale() * e.E(9)));
+        return (getCurrentTextViewSize() / 2) + getInnerRingRadius() + ((int) (getCappedViewScale() * D5.a.D(9)));
     }
 
     private final int getCurrentTextViewSize() {
@@ -90,7 +89,7 @@ public final class WheelVKView extends VKWidget {
     }
 
     private final int getCurrentWheelViewSize() {
-        return n(getCurrentRate(), getMinSize() - e.E(8), getMaxSize() - e.E(8));
+        return n(getCurrentRate(), getMinSize() - D5.a.D(8), getMaxSize() - D5.a.D(8));
     }
 
     private final int getInnerRingDiameter() {
@@ -122,7 +121,7 @@ public final class WheelVKView extends VKWidget {
     /* JADX WARN: Code duplicated, block: B:36:0x006b  */
     @Override // com.remote.virtual_key.ui.view.VKWidget, android.view.ViewGroup, android.view.View
     public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
-        int i10;
+        int i7;
         if (motionEvent == null) {
             return super.dispatchTouchEvent(motionEvent);
         }
@@ -130,21 +129,21 @@ public final class WheelVKView extends VKWidget {
         if (actionMasked == 0) {
             int actionIndex = motionEvent.getActionIndex();
             boolean zR = (motionEvent.getEdgeFlags() & 268435456) == 0 ? super.r(motionEvent.getX(actionIndex), motionEvent.getY(actionIndex)) : true;
-            if (this.f30070M == -1 && zR) {
-                this.f30070M = motionEvent.getPointerId(motionEvent.getActionIndex());
+            if (this.f29287M == -1 && zR) {
+                this.f29287M = motionEvent.getPointerId(motionEvent.getActionIndex());
                 motionEvent.setAction(0);
                 return super.dispatchTouchEvent(motionEvent);
             }
         } else if (actionMasked == 1) {
-            i10 = this.f30070M;
-            if (i10 != -1 && i10 == motionEvent.getPointerId(motionEvent.getActionIndex())) {
-                this.f30070M = -1;
+            i7 = this.f29287M;
+            if (i7 != -1 && i7 == motionEvent.getPointerId(motionEvent.getActionIndex())) {
+                this.f29287M = -1;
                 motionEvent.setAction(1);
                 return super.dispatchTouchEvent(motionEvent);
             }
         } else if (actionMasked == 2) {
-            int i11 = this.f30070M;
-            if (i11 != -1 && i11 == motionEvent.getPointerId(motionEvent.getActionIndex())) {
+            int i10 = this.f29287M;
+            if (i10 != -1 && i10 == motionEvent.getPointerId(motionEvent.getActionIndex())) {
                 return super.dispatchTouchEvent(motionEvent);
             }
         } else if (actionMasked != 3) {
@@ -152,21 +151,21 @@ public final class WheelVKView extends VKWidget {
                 int actionIndex2 = motionEvent.getActionIndex();
                 if ((motionEvent.getEdgeFlags() & 268435456) == 0) {
                 }
-                if (this.f30070M == -1) {
-                    this.f30070M = motionEvent.getPointerId(motionEvent.getActionIndex());
+                if (this.f29287M == -1) {
+                    this.f29287M = motionEvent.getPointerId(motionEvent.getActionIndex());
                     motionEvent.setAction(0);
                     return super.dispatchTouchEvent(motionEvent);
                 }
             } else if (actionMasked == 6) {
-                i10 = this.f30070M;
-                if (i10 != -1) {
-                    this.f30070M = -1;
+                i7 = this.f29287M;
+                if (i7 != -1) {
+                    this.f29287M = -1;
                     motionEvent.setAction(1);
                     return super.dispatchTouchEvent(motionEvent);
                 }
             }
-        } else if (this.f30070M != -1) {
-            this.f30070M = -1;
+        } else if (this.f29287M != -1) {
+            this.f29287M = -1;
             return super.dispatchTouchEvent(motionEvent);
         }
         return false;
@@ -198,7 +197,7 @@ public final class WheelVKView extends VKWidget {
         int actionMasked = motionEvent.getActionMasked();
         if (actionMasked == 0) {
             int actionIndex = motionEvent.getActionIndex();
-            if (!this.f30068K) {
+            if (!this.f29285K) {
                 setVKDirection(q(motionEvent.getX(actionIndex), motionEvent.getY(actionIndex)));
                 return true;
             }
@@ -210,9 +209,9 @@ public final class WheelVKView extends VKWidget {
         if (actionMasked == 1) {
             t();
             setVKDirection(new PointF(0.0f, 0.0f));
-            wheelOutRingView = this.f30065G;
+            wheelOutRingView = this.f29282G;
             if (wheelOutRingView != null) {
-                n.n(wheelOutRingView);
+                o.n(wheelOutRingView);
             }
         } else if (actionMasked == 2) {
             int actionIndex2 = motionEvent.getActionIndex();
@@ -220,9 +219,9 @@ public final class WheelVKView extends VKWidget {
         } else if (actionMasked == 3) {
             t();
             setVKDirection(new PointF(0.0f, 0.0f));
-            wheelOutRingView = this.f30065G;
+            wheelOutRingView = this.f29282G;
             if (wheelOutRingView != null) {
-                n.n(wheelOutRingView);
+                o.n(wheelOutRingView);
             }
         }
         return super.onTouchEvent(motionEvent);
@@ -230,7 +229,7 @@ public final class WheelVKView extends VKWidget {
 
     @Override // com.remote.virtual_key.ui.view.VKWidget
     public final boolean r(float f10, float f11) {
-        if (this.f30068K) {
+        if (this.f29285K) {
             return true;
         }
         return super.r(f10, f11);
@@ -239,15 +238,15 @@ public final class WheelVKView extends VKWidget {
     @Override // com.remote.virtual_key.ui.view.VKWidget
     public final b s(String str) {
         if (str.equals("click")) {
-            return b.f1513b;
+            return b.f3792b;
         }
-        return str.equals("movable") ? b.f1514c : b.f1512a;
+        return str.equals("movable") ? b.f3793c : b.f3791a;
     }
 
     @Override // android.view.View
     public void setAlpha(float f10) {
         super.setAlpha(f10);
-        WheelOutRingView wheelOutRingView = this.f30065G;
+        WheelOutRingView wheelOutRingView = this.f29282G;
         if (wheelOutRingView != null) {
             wheelOutRingView.setAlpha(f10);
         }
@@ -258,18 +257,18 @@ public final class WheelVKView extends VKWidget {
     }
 
     @Override // android.view.View
-    public void setVisibility(int i10) {
-        super.setVisibility(i10);
+    public void setVisibility(int i7) {
+        super.setVisibility(i7);
         if (getVisibility() == 0) {
             return;
         }
-        WheelOutRingView wheelOutRingView = this.f30065G;
+        WheelOutRingView wheelOutRingView = this.f29282G;
         if (wheelOutRingView != null) {
-            n.n(wheelOutRingView);
+            o.n(wheelOutRingView);
         }
-        p pVar = this.f30064F;
-        if (pVar != null) {
-            pVar.a(new PointF(0.0f, 0.0f));
+        q qVar = this.f29281F;
+        if (qVar != null) {
+            qVar.a(new PointF(0.0f, 0.0f));
         }
     }
 
@@ -284,7 +283,7 @@ public final class WheelVKView extends VKWidget {
     /* JADX WARN: Code restructure failed: missing block: B:38:0x011d, code lost:
     
         x();
-        r7 = r6.f30066H;
+        r7 = r6.f29283H;
      */
     /* JADX WARN: Code restructure failed: missing block: B:39:0x0122, code lost:
     
@@ -292,7 +291,7 @@ public final class WheelVKView extends VKWidget {
      */
     /* JADX WARN: Code restructure failed: missing block: B:40:0x0124, code lost:
     
-        r7.setImageResource(com.netease.uuremote.R.drawable.f28770fg);
+        r7.setImageResource(com.netease.uuremote.R.drawable.fg);
      */
     /* JADX WARN: Code restructure failed: missing block: B:41:0x012a, code lost:
     
@@ -317,7 +316,7 @@ public final class WheelVKView extends VKWidget {
     @Override // android.view.View
     public void setX(float f10) {
         super.setX(f10);
-        WheelOutRingView wheelOutRingView = this.f30065G;
+        WheelOutRingView wheelOutRingView = this.f29282G;
         if (wheelOutRingView != null) {
             wheelOutRingView.a(f10, getY(), getViewRadius());
         }
@@ -326,7 +325,7 @@ public final class WheelVKView extends VKWidget {
     @Override // android.view.View
     public void setY(float f10) {
         super.setY(f10);
-        WheelOutRingView wheelOutRingView = this.f30065G;
+        WheelOutRingView wheelOutRingView = this.f29282G;
         if (wheelOutRingView != null) {
             wheelOutRingView.a(getX(), f10, getViewRadius());
         }
@@ -335,24 +334,24 @@ public final class WheelVKView extends VKWidget {
     @Override // com.remote.virtual_key.ui.view.VKWidget
     public final void t() {
         super.t();
-        WheelOutRingView wheelOutRingView = this.f30065G;
+        WheelOutRingView wheelOutRingView = this.f29282G;
         if (wheelOutRingView != null) {
             wheelOutRingView.a(getX(), getY(), getViewRadius());
         }
-        ImageView imageView = this.f30069L;
+        ImageView imageView = this.f29286L;
         if (imageView == null) {
             k.k("innerRing");
             throw null;
         }
         imageView.setX((getCurrentSize() / 2.0f) - getInnerRingRadius());
-        ImageView imageView2 = this.f30069L;
+        ImageView imageView2 = this.f29286L;
         if (imageView2 == null) {
             k.k("innerRing");
             throw null;
         }
         imageView2.setY((getCurrentSize() / 2.0f) - getInnerRingRadius());
-        ArrayList arrayList = this.f30067I;
-        TextView textView = (TextView) l.r0(0, arrayList);
+        ArrayList arrayList = this.f29284I;
+        TextView textView = (TextView) m.A0(0, arrayList);
         if (textView != null) {
             ViewGroup.LayoutParams layoutParams = textView.getLayoutParams();
             if (layoutParams == null) {
@@ -363,7 +362,7 @@ public final class WheelVKView extends VKWidget {
             layoutParams2.gravity = 17;
             textView.setLayoutParams(layoutParams2);
         }
-        TextView textView2 = (TextView) l.r0(1, arrayList);
+        TextView textView2 = (TextView) m.A0(1, arrayList);
         if (textView2 != null) {
             ViewGroup.LayoutParams layoutParams3 = textView2.getLayoutParams();
             if (layoutParams3 == null) {
@@ -374,7 +373,7 @@ public final class WheelVKView extends VKWidget {
             layoutParams4.gravity = 17;
             textView2.setLayoutParams(layoutParams4);
         }
-        TextView textView3 = (TextView) l.r0(2, arrayList);
+        TextView textView3 = (TextView) m.A0(2, arrayList);
         if (textView3 != null) {
             ViewGroup.LayoutParams layoutParams5 = textView3.getLayoutParams();
             if (layoutParams5 == null) {
@@ -385,7 +384,7 @@ public final class WheelVKView extends VKWidget {
             layoutParams6.gravity = 17;
             textView3.setLayoutParams(layoutParams6);
         }
-        TextView textView4 = (TextView) l.r0(3, arrayList);
+        TextView textView4 = (TextView) m.A0(3, arrayList);
         if (textView4 != null) {
             ViewGroup.LayoutParams layoutParams7 = textView4.getLayoutParams();
             if (layoutParams7 == null) {
@@ -400,7 +399,7 @@ public final class WheelVKView extends VKWidget {
 
     @Override // com.remote.virtual_key.ui.view.VKWidget
     public final void u() {
-        ImageView imageView = this.f30069L;
+        ImageView imageView = this.f29286L;
         if (imageView == null) {
             k.k("innerRing");
             throw null;
@@ -413,7 +412,7 @@ public final class WheelVKView extends VKWidget {
         layoutParams2.width = getInnerRingDiameter();
         layoutParams2.height = getInnerRingDiameter();
         imageView.setLayoutParams(layoutParams2);
-        for (TextView textView : this.f30067I) {
+        for (TextView textView : this.f29284I) {
             textView.setTextSize(getCurrentTitleTextSize() * 2);
             ViewGroup.LayoutParams layoutParams3 = textView.getLayoutParams();
             if (layoutParams3 == null) {
@@ -424,7 +423,7 @@ public final class WheelVKView extends VKWidget {
             layoutParams4.height = getCurrentTextViewSize();
             textView.setLayoutParams(layoutParams4);
         }
-        ImageView imageView2 = this.f30066H;
+        ImageView imageView2 = this.f29283H;
         if (imageView2 != null) {
             ViewGroup.LayoutParams layoutParams5 = imageView2.getLayoutParams();
             layoutParams5.width = getCurrentWheelViewSize();
@@ -448,22 +447,22 @@ public final class WheelVKView extends VKWidget {
         autoResizeMaxLinesTextView.setGravity(17);
         autoResizeMaxLinesTextView.setMaxLines(1);
         autoResizeMaxLinesTextView.setTextSize(getCurrentTitleTextSize() * 2);
-        autoResizeMaxLinesTextView.setTextColor(e.O(R.color.white_alpha_88));
+        autoResizeMaxLinesTextView.setTextColor(D5.a.V(R.color.white_alpha_88));
         return autoResizeMaxLinesTextView;
     }
 
     public final void x() {
-        Iterator it = this.f30067I.iterator();
+        Iterator it = this.f29284I.iterator();
         while (it.hasNext()) {
             removeView((TextView) it.next());
         }
-        if (this.f30066H == null) {
+        if (this.f29283H == null) {
             ImageView imageView = new ImageView(getContext());
             imageView.setScaleType(ImageView.ScaleType.FIT_XY);
             FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(getCurrentWheelViewSize(), getCurrentWheelViewSize());
             layoutParams.gravity = 17;
             imageView.setLayoutParams(layoutParams);
-            this.f30066H = imageView;
+            this.f29283H = imageView;
             addView(imageView);
         }
     }

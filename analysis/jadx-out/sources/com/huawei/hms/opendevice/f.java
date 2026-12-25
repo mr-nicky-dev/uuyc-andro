@@ -12,16 +12,16 @@ import com.huawei.hms.support.api.client.Status;
 import com.huawei.hms.support.log.HMSLog;
 import com.huawei.hms.utils.JsonUtil;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class f extends TaskApiCall<PushClient, Void> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private DeleteTokenReq f26150a;
+    private DeleteTokenReq f25382a;
 
     public f(String str, DeleteTokenReq deleteTokenReq, String str2) {
         super(str, JsonUtil.createJsonString(deleteTokenReq), str2);
-        this.f26150a = deleteTokenReq;
+        this.f25382a = deleteTokenReq;
     }
 
     @Override // com.huawei.hms.common.internal.TaskApiCall
@@ -49,6 +49,6 @@ public class f extends TaskApiCall<PushClient, Void> {
 
     @Override // com.huawei.hms.common.internal.TaskApiCall
     public int getMinApkVersion() {
-        return this.f26150a.isMultiSender() ? 50004300 : 30000000;
+        return this.f25382a.isMultiSender() ? 50004300 : 30000000;
     }
 }

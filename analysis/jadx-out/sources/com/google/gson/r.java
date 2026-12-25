@@ -4,20 +4,20 @@ import java.io.Serializable;
 import java.math.BigInteger;
 import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class r extends m {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Serializable f24335a;
+    public final Serializable f23567a;
 
     public r(Boolean bool) {
         Objects.requireNonNull(bool);
-        this.f24335a = bool;
+        this.f23567a = bool;
     }
 
     public static boolean f(r rVar) {
-        Serializable serializable = rVar.f24335a;
+        Serializable serializable = rVar.f23567a;
         if (!(serializable instanceof Number)) {
             return false;
         }
@@ -26,7 +26,7 @@ public final class r extends m {
     }
 
     public final Number a() {
-        Serializable serializable = this.f24335a;
+        Serializable serializable = this.f23567a;
         if (serializable instanceof Number) {
             return (Number) serializable;
         }
@@ -37,7 +37,7 @@ public final class r extends m {
     }
 
     public final String b() {
-        Serializable serializable = this.f24335a;
+        Serializable serializable = this.f23567a;
         if (serializable instanceof String) {
             return (String) serializable;
         }
@@ -58,8 +58,8 @@ public final class r extends m {
             return false;
         }
         r rVar = (r) obj;
-        Serializable serializable = rVar.f24335a;
-        Serializable serializable2 = this.f24335a;
+        Serializable serializable = rVar.f23567a;
+        Serializable serializable2 = this.f23567a;
         if (serializable2 == null) {
             return serializable == null;
         }
@@ -79,7 +79,7 @@ public final class r extends m {
 
     public final int hashCode() {
         long jDoubleToLongBits;
-        Serializable serializable = this.f24335a;
+        Serializable serializable = this.f23567a;
         if (serializable == null) {
             return 31;
         }
@@ -96,11 +96,11 @@ public final class r extends m {
 
     public r(Number number) {
         Objects.requireNonNull(number);
-        this.f24335a = number;
+        this.f23567a = number;
     }
 
     public r(String str) {
         Objects.requireNonNull(str);
-        this.f24335a = str;
+        this.f23567a = str;
     }
 }

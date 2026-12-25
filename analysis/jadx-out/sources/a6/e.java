@@ -1,29 +1,29 @@
 package a6;
 
-import Bc.m;
+import Ad.C0071f;
 
 /* JADX INFO: loaded from: classes.dex */
-public final class e extends Ee.c {
+public final class e extends Ge.c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public /* synthetic */ Object f17219a;
+    public /* synthetic */ Object f17714a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f17220b;
+    public int f17715b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ m f17221c;
+    public final /* synthetic */ C0071f f17716c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public e(m mVar, Ce.d dVar) {
-        super(dVar);
-        this.f17221c = mVar;
+    public e(C0071f c0071f, Ee.e eVar) {
+        super(eVar);
+        this.f17716c = c0071f;
     }
 
-    @Override // Ee.a
+    @Override // Ge.a
     public final Object invokeSuspend(Object obj) {
-        this.f17219a = obj;
-        this.f17220b |= Integer.MIN_VALUE;
-        return this.f17221c.b(null, this);
+        this.f17714a = obj;
+        this.f17715b |= Integer.MIN_VALUE;
+        return this.f17716c.b(null, this);
     }
 }

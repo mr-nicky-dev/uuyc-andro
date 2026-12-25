@@ -1,58 +1,64 @@
 package p004a3;
 
-import Oe.k;
-import Xe.v;
-import p032c0.c0;
+import Qe.k;
+import Z.AbstractC0945a;
+import android.os.Bundle;
+import android.os.Parcelable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class J extends N {
 
-    /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public final Class f17054s;
+    /* JADX INFO: renamed from: r, reason: collision with root package name */
+    public final Class f17552r;
 
     public J(Class cls) {
-        super(0, cls);
-        if (cls.isEnum()) {
-            this.f17054s = cls;
-            return;
+        super(true);
+        if (!Parcelable.class.isAssignableFrom(cls)) {
+            throw new IllegalArgumentException((cls + " does not implement Parcelable.").toString());
         }
-        throw new IllegalArgumentException((cls + " is not an Enum type.").toString());
-    }
-
-    @Override // p004a3.N, p004a3.O
-    public final String b() {
-        return this.f17054s.getName();
+        try {
+            this.f17552r = Class.forName("[L" + cls.getName() + ';');
+        } catch (ClassNotFoundException e5) {
+            throw new RuntimeException(e5);
+        }
     }
 
     @Override // p004a3.N
-    /* JADX INFO: renamed from: g, reason: merged with bridge method [inline-methods] */
-    public final Enum d(String str) {
-        Object obj;
+    public final Object a(Bundle bundle, String str) {
+        return (Parcelable[]) AbstractC0945a.i(bundle, "bundle", str, "key", str);
+    }
+
+    @Override // p004a3.N
+    public final String b() {
+        return this.f17552r.getName();
+    }
+
+    @Override // p004a3.N
+    public final Object d(String str) {
         k.e(str, "value");
-        Class cls = this.f17054s;
-        Object[] enumConstants = cls.getEnumConstants();
-        k.d(enumConstants, "type.enumConstants");
-        int length = enumConstants.length;
-        int i10 = 0;
-        while (true) {
-            if (i10 >= length) {
-                obj = null;
-                break;
-            }
-            obj = enumConstants[i10];
-            if (v.Z(((Enum) obj).name(), str, true)) {
-                break;
-            }
-            i10++;
+        throw new UnsupportedOperationException("Arrays don't support default values.");
+    }
+
+    @Override // p004a3.N
+    public final void e(String str, Bundle bundle, Object obj) {
+        Parcelable[] parcelableArr = (Parcelable[]) obj;
+        k.e(str, "key");
+        this.f17552r.cast(parcelableArr);
+        bundle.putParcelableArray(str, parcelableArr);
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        Enum r4 = (Enum) obj;
-        if (r4 != null) {
-            return r4;
+        if (obj == null || !J.class.equals(obj.getClass())) {
+            return false;
         }
-        StringBuilder sbK = c0.k("Enum value ", str, " not found for type ");
-        sbK.append(cls.getName());
-        sbK.append('.');
-        throw new IllegalArgumentException(sbK.toString());
+        return k.a(this.f17552r, ((J) obj).f17552r);
+    }
+
+    public final int hashCode() {
+        return this.f17552r.hashCode();
     }
 }

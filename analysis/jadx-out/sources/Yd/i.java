@@ -1,41 +1,34 @@
 package Yd;
 
-import android.view.WindowManager;
-import com.remote.widget.floatwindow.FloatingEdgeView;
-import p357ye.p;
+import android.view.View;
+import com.remote.widget.dialog.BaseDialog;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class i extends Qe.b {
+public final class i implements View.OnLayoutChangeListener {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ Ne.d f16199a;
+    public final /* synthetic */ int f16212a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Ne.f f16200b;
+    public final /* synthetic */ BaseDialog f16213b;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ FloatingEdgeView f16201c;
-
-    public i(Ne.d dVar, Ne.f fVar, FloatingEdgeView floatingEdgeView) {
-        this.f16199a = dVar;
-        this.f16200b = fVar;
-        this.f16201c = floatingEdgeView;
+    public /* synthetic */ i(BaseDialog baseDialog, int i7) {
+        this.f16212a = i7;
+        this.f16213b = baseDialog;
     }
 
-    @Override // Qe.b
-    public final void A(Object obj, float f10) {
-        WindowManager.LayoutParams layoutParams = (WindowManager.LayoutParams) obj;
-        Oe.k.e(layoutParams, "obj");
-        this.f16200b.invoke(layoutParams, Integer.valueOf((int) f10));
-        p pVar = c.f16186a;
-        c.e(this.f16201c, layoutParams);
-    }
-
-    @Override // Qe.b
-    public final float r(Object obj) {
-        WindowManager.LayoutParams layoutParams = (WindowManager.LayoutParams) obj;
-        Oe.k.e(layoutParams, "obj");
-        return ((Number) this.f16199a.e(layoutParams)).intValue();
+    @Override // android.view.View.OnLayoutChangeListener
+    public final void onLayoutChange(View view, int i7, int i10, int i11, int i12, int i13, int i14, int i15, int i16) {
+        switch (this.f16212a) {
+            case 0:
+                view.removeOnLayoutChangeListener(this);
+                this.f16213b.getClass();
+                break;
+            default:
+                view.removeOnLayoutChangeListener(this);
+                this.f16213b.getClass();
+                break;
+        }
     }
 }

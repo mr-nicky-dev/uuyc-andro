@@ -1,37 +1,96 @@
 package X8;
 
-import Oe.w;
-import com.remote.app.BlinkApplication;
-import java.util.ArrayList;
-import p051d4.s;
-import p350y4.g;
-import p357ye.p;
+import Qe.k;
+import android.graphics.Bitmap;
+import android.graphics.drawable.Drawable;
+import java.nio.ByteBuffer;
+import p050d4.m;
+import p050d4.n;
+import p050d4.z;
+import p056db.f;
+import p278t4.o;
+import p351y4.l;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class b {
+public final class b implements p124i4.c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final s f15301a;
+    public final /* synthetic */ int f15564a;
 
-    static {
-        BlinkApplication blinkApplication = p111ha.f.f36994a;
-        p137j5.a aVar = new p137j5.a(p111ha.f.a());
-        U7.e eVar = new U7.e();
-        p pVar = p010aa.b.f17322a;
-        eVar.f13346a = g.f48393d;
-        aVar.f39468e = eVar;
-        int i10 = 0;
-        aVar.f39466c = p179m5.a.K(new a(i10));
-        p295u8.a aVar2 = new p295u8.a(17);
-        aVar2.q(new c(1), w.a(bg.b.class));
-        aVar2.p(new p043cb.a(2), w.a(p059de.e.class));
-        aVar2.p(new p043cb.a(1), w.a(p056db.a.class));
-        ((ArrayList) aVar2.f46996b).add(new p043cb.c());
-        aVar2.p(new p043cb.a(0), w.a(String.class));
-        aVar2.q(new c(i10), w.a(p342xa.a.class));
-        aVar2.o(new d(0), w.a(p342xa.a.class));
-        aVar.f39467d = aVar2.y();
-        f15301a = aVar.f();
+    public /* synthetic */ b(int i7) {
+        this.f15564a = i7;
+    }
+
+    @Override // p124i4.c
+    public final p124i4.d a(Object obj, o oVar, m mVar) {
+        int i7 = 1;
+        int i10 = 2;
+        int i11 = 3;
+        int i12 = 4;
+        switch (this.f15564a) {
+            case 0:
+                p371za.a aVar = (p371za.a) obj;
+                k.e(aVar, "data");
+                k.e(oVar, "options");
+                k.e(mVar, "imageLoader");
+                return new e(aVar, oVar);
+            case 1:
+                dg.b bVar = (dg.b) obj;
+                k.e(bVar, "data");
+                k.e(oVar, "options");
+                k.e(mVar, "imageLoader");
+                return new f(bVar, oVar);
+            case 2:
+                z zVar = (z) obj;
+                Bitmap.Config[] configArr = l.f48921a;
+                if (k.a(zVar.f31703c, "file") && k.a(Be.m.z0(n.h(zVar)), "android_asset")) {
+                    return new p124i4.a(zVar, oVar, 0);
+                }
+                return null;
+            case 3:
+                return new f((Bitmap) obj, oVar, i7);
+            case 4:
+                return new f((byte[]) obj, oVar, i10);
+            case 5:
+                return new f((ByteBuffer) obj, oVar, i11);
+            case 6:
+                z zVar2 = (z) obj;
+                if (k.a(zVar2.f31703c, "content")) {
+                    return new p124i4.a(zVar2, oVar, i7);
+                }
+                return null;
+            case 7:
+                z zVar3 = (z) obj;
+                if (k.a(zVar3.f31703c, "data")) {
+                    return new p124i4.a(zVar3, oVar, i10);
+                }
+                return null;
+            case 8:
+                return new f((Drawable) obj, oVar, i12);
+            case 9:
+                z zVar4 = (z) obj;
+                String str = zVar4.f31703c;
+                if ((str != null && !str.equals("file")) || zVar4.f31705e == null) {
+                    return null;
+                }
+                Bitmap.Config[] configArr2 = l.f48921a;
+                if (k.a(zVar4.f31703c, "file") && k.a(Be.m.z0(n.h(zVar4)), "android_asset")) {
+                    return null;
+                }
+                return new p124i4.a(zVar4, oVar, i11);
+            case 10:
+                z zVar5 = (z) obj;
+                if (k.a(zVar5.f31703c, "jar:file")) {
+                    return new p124i4.a(zVar5, oVar, i12);
+                }
+                return null;
+            default:
+                z zVar6 = (z) obj;
+                if (k.a(zVar6.f31703c, "android.resource")) {
+                    return new p124i4.a(zVar6, oVar, 5);
+                }
+                return null;
+        }
     }
 }

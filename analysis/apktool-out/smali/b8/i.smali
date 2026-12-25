@@ -1,15 +1,15 @@
 .class public final Lb8/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lef/B;
+.implements Lgf/B;
 
 
 # static fields
 .field public static final a:Lb8/i;
 
-.field public static final b:LF1/m;
+.field public static final b:LF1/n;
 
 
 # direct methods
@@ -30,23 +30,23 @@
 
     .line 7
     .line 8
-    sget-object v0, Lef/y;->a:Lef/y;
+    sget-object v0, Lgf/y;->a:Lgf/y;
 
     .line 9
     .line 10
-    new-instance v1, LF1/m;
+    new-instance v1, LF1/n;
 
     .line 11
     .line 12
     const/4 v2, 0x1
 
     .line 13
-    invoke-direct {v1, v0, v2}, LF1/m;-><init>(LCe/h;I)V
+    invoke-direct {v1, v0, v2}, LF1/n;-><init>(LEe/i;I)V
 
     .line 14
     .line 15
     .line 16
-    sput-object v1, Lb8/i;->b:LF1/m;
+    sput-object v1, Lb8/i;->b:LF1/n;
 
     .line 17
     .line 18
@@ -55,7 +55,7 @@
 
 
 # virtual methods
-.method public final getCoroutineContext()LCe/i;
+.method public final getCoroutineContext()LEe/j;
     .locals 2
 
     .line 1
@@ -63,11 +63,11 @@
 
     .line 2
     .line 3
-    sget-object v1, Lb8/i;->b:LF1/m;
+    sget-object v1, Lb8/i;->b:LF1/n;
 
     .line 4
     .line 5
-    invoke-static {v1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7

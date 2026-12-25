@@ -18,7 +18,7 @@ import com.sensorsdata.analytics.android.sdk.data.persistent.PersistentLoader;
 import com.sensorsdata.analytics.android.sdk.plugin.encrypt.SAStoreManager;
 import com.sensorsdata.analytics.android.sdk.util.AppInfoUtils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SAProviderHelper {
     private static SAProviderHelper INSTANCE = null;
@@ -32,12 +32,12 @@ public class SAProviderHelper {
     private long mAppStartTime = 0;
     private int mSessionTime = 30000;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface QueryEventsListener {
         void insert(String str, String str2);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface URI_CODE {
         public static final int ACTIVITY_START_COUNT = 2;
         public static final int APP_EXIT_DATA = 4;
@@ -184,9 +184,9 @@ public class SAProviderHelper {
         }
     }
 
-    public void insertPersistent(int i10, Uri uri, ContentValues contentValues) {
+    public void insertPersistent(int i7, Uri uri, ContentValues contentValues) {
         try {
-            switch (i10) {
+            switch (i7) {
                 case 2:
                     this.startActivityCount = contentValues.getAsInteger(DbParams.TABLE_ACTIVITY_START_COUNT).intValue();
                     break;
@@ -284,11 +284,11 @@ public class SAProviderHelper {
         }
     }
 
-    public Cursor queryPersistent(int i10, Uri uri) {
+    public Cursor queryPersistent(int i7, Uri uri) {
         Object string;
         String str = DbParams.PUSH_ID_KEY;
         try {
-            switch (i10) {
+            switch (i7) {
                 case 2:
                     Integer numValueOf = Integer.valueOf(this.startActivityCount);
                     str = DbParams.TABLE_ACTIVITY_START_COUNT;

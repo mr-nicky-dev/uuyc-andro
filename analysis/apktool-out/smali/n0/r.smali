@@ -1,9 +1,9 @@
 .class public final synthetic Ln0/r;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # instance fields
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 13
 
     .line 1
@@ -56,7 +56,7 @@
 
     .line 9
     .line 10
-    invoke-static {}, LQ4/a;->t()LQ0/g;
+    invoke-static {}, LN6/f;->c()LQ0/g;
 
     .line 11
     .line 12
@@ -68,7 +68,7 @@
 
     .line 15
     .line 16
-    invoke-virtual {v1}, LQ0/g;->e()LNe/d;
+    invoke-virtual {v1}, LQ0/g;->e()LPe/d;
 
     .line 17
     .line 18
@@ -84,7 +84,7 @@
 
     .line 22
     :goto_0
-    invoke-static {v1}, LQ4/a;->v(LQ0/g;)LQ0/g;
+    invoke-static {v1}, LN6/f;->d(LQ0/g;)LQ0/g;
 
     .line 23
     .line 24
@@ -104,12 +104,12 @@
     .line 29
     .line 30
     .line 31
-    invoke-static {v1, v3, v2}, LQ4/a;->D(LQ0/g;LQ0/g;LNe/d;)V
+    invoke-static {v1, v3, v2}, LN6/f;->f(LQ0/g;LQ0/g;LPe/d;)V
 
     .line 32
     .line 33
     .line 34
-    sget-object p1, Lye/A;->a:Lye/A;
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 35
     .line 36
@@ -123,7 +123,7 @@
     move-object p1, v0
 
     .line 39
-    invoke-static {v1, v3, v2}, LQ4/a;->D(LQ0/g;LQ0/g;LNe/d;)V
+    invoke-static {v1, v3, v2}, LN6/f;->f(LQ0/g;LQ0/g;LPe/d;)V
 
     .line 40
     .line 41
@@ -148,7 +148,7 @@
 
     .line 50
     .line 51
-    invoke-static {v1}, Lio/sentry/config/a;->d(Ln0/v;)J
+    invoke-static {v1}, LSe/b;->e(Ln0/v;)J
 
     .line 52
     .line 53
@@ -166,7 +166,7 @@
     float-to-double v5, v4
 
     .line 59
-    invoke-static {v5, v6}, LQe/b;->z(D)J
+    invoke-static {v5, v6}, LSe/b;->s(D)J
 
     .line 60
     .line 61
@@ -222,7 +222,7 @@
 
     .line 85
     .line 86
-    invoke-static/range {v7 .. v12}, Lt5/a;->x(JJJ)J
+    invoke-static/range {v7 .. v12}, Lw7/c;->p(JJJ)J
 
     .line 87
     .line 88
@@ -450,7 +450,7 @@
 
     .line 188
     .line 189
-    sget-object v2, Lye/A;->a:Lye/A;
+    sget-object v2, LAe/C;->a:LAe/C;
 
     .line 190
     .line 191

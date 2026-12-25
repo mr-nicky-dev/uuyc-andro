@@ -1,24 +1,25 @@
 package com.remote.streamer.push;
 
-import Af.InterfaceC0106z;
-import Af.T;
-import Af.V;
-import Af.i0;
-import Cf.q;
-import Oe.k;
+import Ae.InterfaceC0074c;
+import Ae.i;
+import Af.g;
+import Bf.a;
+import Bf.c;
+import Bf.d;
+import Cf.InterfaceC0282z;
+import Cf.T;
+import Cf.V;
+import Cf.i0;
+import Ef.q;
+import Qe.k;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 import java.util.List;
-import p330wf.b;
-import p357ye.c;
-import p357ye.h;
-import p358yf.g;
-import p371zf.a;
-import p371zf.d;
+import p361yf.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@c
-public final /* synthetic */ class DeviceAppListChangedData$$serializer implements InterfaceC0106z {
+@InterfaceC0074c
+public final /* synthetic */ class DeviceAppListChangedData$$serializer implements InterfaceC0282z {
     public static final int $stable;
     public static final DeviceAppListChangedData$$serializer INSTANCE;
     private static final g descriptor;
@@ -38,62 +39,62 @@ public final /* synthetic */ class DeviceAppListChangedData$$serializer implemen
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public final b[] childSerializers() {
-        h[] hVarArr = DeviceAppListChangedData.$childSerializers;
-        return new b[]{i0.f1636a, hVarArr[1].getValue(), hVarArr[2].getValue()};
+        i[] iVarArr = DeviceAppListChangedData.$childSerializers;
+        return new b[]{i0.f3915a, iVarArr[1].getValue(), iVarArr[2].getValue()};
     }
 
-    @Override // p330wf.a
-    public final DeviceAppListChangedData deserialize(p371zf.c cVar) {
+    @Override // p361yf.a
+    public final DeviceAppListChangedData deserialize(c cVar) {
         k.e(cVar, "decoder");
         g gVar = descriptor;
         a aVarB = cVar.b(gVar);
-        h[] hVarArr = DeviceAppListChangedData.$childSerializers;
-        int i10 = 0;
-        String strU = null;
+        i[] iVarArr = DeviceAppListChangedData.$childSerializers;
+        int i7 = 0;
+        String strK = null;
         List list = null;
         List list2 = null;
         boolean z = true;
         while (z) {
-            int iK = aVarB.k(gVar);
-            if (iK == -1) {
+            int iU = aVarB.u(gVar);
+            if (iU == -1) {
                 z = false;
-            } else if (iK == 0) {
-                strU = aVarB.u(gVar, 0);
-                i10 |= 1;
-            } else if (iK == 1) {
-                list = (List) aVarB.i(gVar, 1, (p330wf.a) hVarArr[1].getValue(), list);
-                i10 |= 2;
+            } else if (iU == 0) {
+                strK = aVarB.k(gVar, 0);
+                i7 |= 1;
+            } else if (iU == 1) {
+                list = (List) aVarB.A(gVar, 1, (p361yf.a) iVarArr[1].getValue(), list);
+                i7 |= 2;
             } else {
-                if (iK != 2) {
-                    throw new q(iK);
+                if (iU != 2) {
+                    throw new q(iU);
                 }
-                list2 = (List) aVarB.i(gVar, 2, (p330wf.a) hVarArr[2].getValue(), list2);
-                i10 |= 4;
+                list2 = (List) aVarB.A(gVar, 2, (p361yf.a) iVarArr[2].getValue(), list2);
+                i7 |= 4;
             }
         }
         aVarB.c(gVar);
-        return new DeviceAppListChangedData(i10, strU, list, list2, null);
+        return new DeviceAppListChangedData(i7, strK, list, list2, null);
     }
 
-    @Override // p330wf.a
+    @Override // p361yf.a
     public final g getDescriptor() {
         return descriptor;
     }
 
-    @Override // p330wf.b
+    @Override // p361yf.b
     public final void serialize(d dVar, DeviceAppListChangedData deviceAppListChangedData) {
         k.e(dVar, "encoder");
         k.e(deviceAppListChangedData, "value");
         g gVar = descriptor;
-        p371zf.b bVarB = dVar.b(gVar);
+        Bf.b bVarB = dVar.b(gVar);
         DeviceAppListChangedData.write$Self$api_streamer_phoneProductionRelease(deviceAppListChangedData, bVarB, gVar);
         bVarB.c(gVar);
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public /* bridge */ b[] typeParametersSerializers() {
-        return T.f1593b;
+        return T.f3872b;
     }
 }

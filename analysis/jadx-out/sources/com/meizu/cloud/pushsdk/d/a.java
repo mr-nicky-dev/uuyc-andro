@@ -16,18 +16,18 @@ import com.meizu.cloud.pushsdk.util.MzSystemUtils;
 public class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static com.meizu.cloud.pushsdk.d.e.a f26834a;
+    private static com.meizu.cloud.pushsdk.d.e.a f26063a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static BroadcastReceiver f26835b;
+    private static BroadcastReceiver f26064b;
 
     public static com.meizu.cloud.pushsdk.d.e.a a(Context context, com.meizu.cloud.pushsdk.c.c.a aVar, f fVar) {
-        if (f26834a == null) {
+        if (f26063a == null) {
             synchronized (a.class) {
                 try {
-                    if (f26834a == null) {
+                    if (f26063a == null) {
                         com.meizu.cloud.pushsdk.d.e.a aVarA = a(b(context, aVar, fVar), (c) null, context);
-                        f26834a = aVarA;
+                        f26063a = aVarA;
                         a(context, aVarA);
                     }
                 } catch (Throwable th) {
@@ -35,7 +35,7 @@ public class a {
                 }
             }
         }
-        return f26834a;
+        return f26063a;
     }
 
     private static com.meizu.cloud.pushsdk.d.b.a b(Context context, com.meizu.cloud.pushsdk.c.c.a aVar, f fVar) {
@@ -45,11 +45,11 @@ public class a {
     }
 
     public static com.meizu.cloud.pushsdk.d.e.a a(Context context, boolean z) {
-        if (f26834a == null) {
+        if (f26063a == null) {
             synchronized (a.class) {
                 try {
-                    if (f26834a == null) {
-                        f26834a = a(b(context, null, null), (c) null, context);
+                    if (f26063a == null) {
+                        f26063a = a(b(context, null, null), (c) null, context);
                     }
                 } catch (Throwable th) {
                     throw th;
@@ -58,9 +58,9 @@ public class a {
         }
         DebugLogger.i("PushAndroidTracker", "can upload subject " + z);
         if (z) {
-            f26834a.a(a(context));
+            f26063a.a(a(context));
         }
-        return f26834a;
+        return f26063a;
     }
 
     private static com.meizu.cloud.pushsdk.d.e.a a(com.meizu.cloud.pushsdk.d.b.a aVar, c cVar, Context context) {
@@ -78,10 +78,10 @@ public class a {
     }
 
     private static void a(Context context, final com.meizu.cloud.pushsdk.d.e.a aVar) {
-        if (f26835b != null) {
+        if (f26064b != null) {
             return;
         }
-        f26835b = new BroadcastReceiver() { // from class: com.meizu.cloud.pushsdk.d.a.1
+        f26064b = new BroadcastReceiver() { // from class: com.meizu.cloud.pushsdk.d.a.1
             @Override // android.content.BroadcastReceiver
             public void onReceive(Context context2, Intent intent) {
                 if (e.a(context2)) {
@@ -90,6 +90,6 @@ public class a {
                 }
             }
         };
-        context.registerReceiver(f26835b, new IntentFilter("android.net.conn.CONNECTIVITY_CHANGE"));
+        context.registerReceiver(f26064b, new IntentFilter("android.net.conn.CONNECTIVITY_CHANGE"));
     }
 }

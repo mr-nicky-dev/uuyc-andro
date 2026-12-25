@@ -216,7 +216,7 @@
     .line 2
     const-string v1, "UploadLogMessage"
 
-    invoke-static {p1, v0, v1}, Lc0/c0;->t(Lorg/json/JSONException;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p1, v0, v1}, Lcom/meizu/cloud/pushsdk/handler/e;->v(Lorg/json/JSONException;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     .line 3
     :cond_2

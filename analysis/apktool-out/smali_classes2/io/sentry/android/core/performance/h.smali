@@ -1,14 +1,14 @@
 .class public final Lio/sentry/android/core/performance/h;
 .super Lio/sentry/android/core/internal/gestures/i;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final b:LM3/j;
+.field public final b:LM3/i;
 
 
 # direct methods
-.method public constructor <init>(Landroid/view/Window$Callback;LM3/j;)V
+.method public constructor <init>(Landroid/view/Window$Callback;LM3/i;)V
     .locals 0
 
     .line 1
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p2, p0, Lio/sentry/android/core/performance/h;->b:LM3/j;
+    iput-object p2, p0, Lio/sentry/android/core/performance/h;->b:LM3/i;
 
     .line 5
     .line 6
@@ -35,11 +35,11 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lio/sentry/android/core/performance/h;->b:LM3/j;
+    iget-object v0, p0, Lio/sentry/android/core/performance/h;->b:LM3/i;
 
     .line 5
     .line 6
-    invoke-virtual {v0}, LM3/j;->run()V
+    invoke-virtual {v0}, LM3/i;->run()V
 
     .line 7
     .line 8

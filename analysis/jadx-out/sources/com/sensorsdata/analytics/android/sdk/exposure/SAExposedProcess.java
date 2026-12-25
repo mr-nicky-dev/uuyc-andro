@@ -17,7 +17,7 @@ import java.util.Iterator;
 import java.util.WeakHashMap;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SAExposedProcess {
     private static final long DELAY_TIME = 500;
@@ -32,7 +32,7 @@ public class SAExposedProcess {
     private String mLastActivityUrl = "";
     private WeakHashMap<ExposureView, StayDurationRunnable> mStayDurationRunnableWeakHashMap;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface CallBack {
         int getExposureViewSize(Activity activity);
 
@@ -45,7 +45,7 @@ public class SAExposedProcess {
         void viewLayoutChange(Activity activity);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class ExposureRunnable implements Runnable {
         private final ExposedPage mExposedPage;
         private final View mView;
@@ -121,7 +121,7 @@ public class SAExposedProcess {
                 exposureView3.setLastVisible(false);
             }
             if (exposureView2 != null) {
-                exposureView = exposureView2.m162clone();
+                exposureView = exposureView2.m161clone();
                 exposureView.setView(view);
                 if (z) {
                     exposureView.setExposureData(sAExposureData);

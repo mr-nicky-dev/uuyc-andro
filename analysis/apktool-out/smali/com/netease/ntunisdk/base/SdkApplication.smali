@@ -1,6 +1,6 @@
 .class public abstract Lcom/netease/ntunisdk/base/SdkApplication;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -756,7 +756,7 @@
 
     .line 16
     .line 17
-    invoke-static {p2, p1, v0}, Lc0/c0;->r(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, p1, v0}, Lcom/meizu/cloud/pushsdk/handler/e;->r(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 18
     .line 19

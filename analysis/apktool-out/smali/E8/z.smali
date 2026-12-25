@@ -1,87 +1,52 @@
 .class public final LE8/z;
-.super LE8/A;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lbe/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# static fields
-.field public static final a:LE8/z;
+# instance fields
+.field public final d:Lkf/Z;
+
+.field public final e:Lkf/I;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
-    new-instance v0, LE8/z;
+    invoke-direct {p0}, Lbe/a;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    sget-object v0, LE8/w;->a:LE8/w;
+
     .line 5
     .line 6
-    sput-object v0, LE8/z;->a:LE8/z;
+    invoke-static {v0}, Lkf/N;->c(Ljava/lang/Object;)Lkf/Z;
 
     .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x1
-
-    .line 2
-    if-ne p0, p1, :cond_0
-
-    .line 3
-    .line 4
-    return v0
-
-    .line 5
-    :cond_0
-    instance-of p1, p1, LE8/z;
-
-    .line 6
-    .line 7
-    if-nez p1, :cond_1
-
     .line 8
     .line 9
-    const/4 p1, 0x0
+    move-result-object v0
 
     .line 10
-    return p1
+    iput-object v0, p0, LE8/z;->d:Lkf/Z;
 
     .line 11
-    :cond_1
-    return v0
-.end method
+    .line 12
+    new-instance v1, Lkf/I;
 
-.method public final hashCode()I
-    .locals 1
+    .line 13
+    .line 14
+    invoke-direct {v1, v0}, Lkf/I;-><init>(Lkf/G;)V
 
-    .line 1
-    const v0, -0x4b6e49e4
+    .line 15
+    .line 16
+    .line 17
+    iput-object v1, p0, LE8/z;->e:Lkf/I;
 
-    .line 2
-    .line 3
-    .line 4
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    const-string v0, "Success"
-
-    .line 2
-    .line 3
-    return-object v0
+    .line 18
+    .line 19
+    return-void
 .end method

@@ -1,6 +1,6 @@
 .class public final Lio/sentry/C0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/B;
@@ -10,9 +10,9 @@
 # instance fields
 .field public final a:Lio/sentry/o2;
 
-.field public final b:Lt8/a;
+.field public final b:Lio/sentry/internal/debugmeta/c;
 
-.field public final c:Lm8/b;
+.field public final c:LI4/c;
 
 .field public volatile d:Lio/sentry/J;
 
@@ -47,24 +47,24 @@
     .line 12
     .line 13
     .line 14
-    new-instance v1, Lm8/b;
+    new-instance v1, LI4/c;
 
     .line 15
     .line 16
-    const/16 v2, 0x18
+    const/16 v2, 0x16
 
     .line 17
     .line 18
-    invoke-direct {v1, v2, v0}, Lm8/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, v0}, LI4/c;-><init>(ILjava/lang/Object;)V
 
     .line 19
     .line 20
     .line 21
-    iput-object v1, p0, Lio/sentry/C0;->c:Lm8/b;
+    iput-object v1, p0, Lio/sentry/C0;->c:LI4/c;
 
     .line 22
     .line 23
-    new-instance v1, Lt8/a;
+    new-instance v1, Lio/sentry/internal/debugmeta/c;
 
     .line 24
     .line 25
@@ -72,12 +72,12 @@
 
     .line 26
     .line 27
-    invoke-direct {v1, v2, v0, p1}, Lt8/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, v0, p1}, Lio/sentry/internal/debugmeta/c;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 28
     .line 29
     .line 30
-    iput-object v1, p0, Lio/sentry/C0;->b:Lt8/a;
+    iput-object v1, p0, Lio/sentry/C0;->b:Lio/sentry/internal/debugmeta/c;
 
     .line 31
     .line 32
@@ -107,7 +107,7 @@
     .line 8
     .line 9
     :cond_0
-    invoke-virtual {p0, p1, p2}, Lio/sentry/C0;->i(Lio/sentry/D1;Lio/sentry/G;)Z
+    invoke-virtual {p0, p1, p2}, Lio/sentry/C0;->h(Lio/sentry/D1;Lio/sentry/G;)Z
 
     .line 10
     .line 11
@@ -210,7 +210,7 @@
 
     .line 12
     .line 13
-    iget-object v1, p0, Lio/sentry/C0;->c:Lm8/b;
+    iget-object v1, p0, Lio/sentry/C0;->c:LI4/c;
 
     .line 14
     .line 15
@@ -252,7 +252,7 @@
     const/4 v6, 0x0
 
     .line 35
-    invoke-virtual/range {v1 .. v6}, Lm8/b;->s(Ljava/lang/Throwable;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/HashSet;Ljava/util/ArrayDeque;Ljava/lang/String;)V
+    invoke-virtual/range {v1 .. v6}, LI4/c;->h(Ljava/lang/Throwable;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/HashSet;Ljava/util/ArrayDeque;Ljava/lang/String;)V
 
     .line 36
     .line 37
@@ -266,497 +266,488 @@
     .line 41
     .line 42
     .line 43
-    new-instance v1, LD/l0;
+    new-instance v1, LL7/f;
 
     .line 44
     .line 45
-    const/4 v2, 0x3
+    invoke-direct {v1, v0}, LL7/f;-><init>(Ljava/util/List;)V
 
     .line 46
-    invoke-direct {v1, v2, v0}, LD/l0;-><init>(ILjava/util/List;)V
-
     .line 47
     .line 48
-    .line 49
-    iput-object v1, p1, Lio/sentry/O1;->t:LD/l0;
+    iput-object v1, p1, Lio/sentry/O1;->t:LL7/f;
 
+    .line 49
     .line 50
-    .line 51
     :cond_1
     iget-object v0, p1, Lio/sentry/D1;->n:Lio/sentry/protocol/d;
 
+    .line 51
     .line 52
-    .line 53
     iget-object v1, p0, Lio/sentry/C0;->a:Lio/sentry/o2;
 
+    .line 53
     .line 54
-    .line 55
     invoke-static {v0, v1}, Lio/sentry/protocol/d;->a(Lio/sentry/protocol/d;Lio/sentry/o2;)Lio/sentry/protocol/d;
 
+    .line 55
     .line 56
     .line 57
-    .line 58
     move-result-object v0
 
-    .line 59
+    .line 58
     if-eqz v0, :cond_2
 
+    .line 59
     .line 60
-    .line 61
     iput-object v0, p1, Lio/sentry/D1;->n:Lio/sentry/protocol/d;
 
+    .line 61
     .line 62
-    .line 63
     :cond_2
     invoke-virtual {v1}, Lio/sentry/o2;->getModulesLoader()Lio/sentry/internal/modules/a;
 
+    .line 63
     .line 64
     .line 65
-    .line 66
     move-result-object v0
 
-    .line 67
+    .line 66
     invoke-interface {v0}, Lio/sentry/internal/modules/a;->a()Ljava/util/Map;
 
+    .line 67
     .line 68
     .line 69
-    .line 70
     move-result-object v0
 
-    .line 71
+    .line 70
     if-nez v0, :cond_3
 
+    .line 71
     .line 72
-    .line 73
     goto :goto_0
 
-    .line 74
+    .line 73
     :cond_3
     iget-object v2, p1, Lio/sentry/O1;->y:Ljava/util/AbstractMap;
 
+    .line 74
     .line 75
-    .line 76
     if-nez v2, :cond_4
 
+    .line 76
     .line 77
-    .line 78
     new-instance v2, Ljava/util/HashMap;
 
+    .line 78
     .line 79
-    .line 80
     invoke-direct {v2, v0}, Ljava/util/HashMap;-><init>(Ljava/util/Map;)V
 
+    .line 80
     .line 81
     .line 82
-    .line 83
     iput-object v2, p1, Lio/sentry/O1;->y:Ljava/util/AbstractMap;
 
+    .line 83
     .line 84
-    .line 85
     goto :goto_0
 
-    .line 86
+    .line 85
     :cond_4
     invoke-interface {v2, v0}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
 
+    .line 86
     .line 87
     .line 88
-    .line 89
     :goto_0
-    invoke-virtual {p0, p1, p2}, Lio/sentry/C0;->i(Lio/sentry/D1;Lio/sentry/G;)Z
+    invoke-virtual {p0, p1, p2}, Lio/sentry/C0;->h(Lio/sentry/D1;Lio/sentry/G;)Z
 
+    .line 89
     .line 90
     .line 91
-    .line 92
     move-result v0
 
-    .line 93
+    .line 92
     if-eqz v0, :cond_f
 
+    .line 93
     .line 94
-    .line 95
     invoke-virtual {p0, p1}, Lio/sentry/C0;->g(Lio/sentry/D1;)V
 
+    .line 95
     .line 96
     .line 97
-    .line 98
-    iget-object v0, p1, Lio/sentry/O1;->s:LD/l0;
+    iget-object v0, p1, Lio/sentry/O1;->s:LL7/f;
 
+    .line 98
     .line 99
-    .line 100
     const/4 v2, 0x0
 
-    .line 101
+    .line 100
     if-eqz v0, :cond_5
 
+    .line 101
     .line 102
-    .line 103
-    iget-object v0, v0, LD/l0;->a:Ljava/util/ArrayList;
+    iget-object v0, v0, LL7/f;->a:Ljava/util/ArrayList;
 
+    .line 103
     .line 104
-    .line 105
     goto :goto_1
 
-    .line 106
+    .line 105
     :cond_5
     move-object v0, v2
 
-    .line 107
+    .line 106
     :goto_1
     if-nez v0, :cond_f
 
+    .line 107
     .line 108
-    .line 109
-    iget-object v0, p1, Lio/sentry/O1;->t:LD/l0;
+    iget-object v0, p1, Lio/sentry/O1;->t:LL7/f;
 
+    .line 109
     .line 110
-    .line 111
     if-nez v0, :cond_6
 
+    .line 111
     .line 112
-    .line 113
     move-object v0, v2
 
-    .line 114
+    .line 113
     goto :goto_2
 
-    .line 115
+    .line 114
     :cond_6
-    iget-object v0, v0, LD/l0;->a:Ljava/util/ArrayList;
+    iget-object v0, v0, LL7/f;->a:Ljava/util/ArrayList;
 
+    .line 115
     .line 116
-    .line 117
     :goto_2
     if-eqz v0, :cond_9
 
+    .line 117
     .line 118
-    .line 119
     invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
 
+    .line 119
     .line 120
     .line 121
-    .line 122
     move-result v3
 
-    .line 123
+    .line 122
     if-nez v3, :cond_9
 
+    .line 123
     .line 124
-    .line 125
     invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
+    .line 125
     .line 126
     .line 127
-    .line 128
     move-result-object v3
 
-    .line 129
+    .line 128
     move-object v4, v2
 
-    .line 130
+    .line 129
     :cond_7
     :goto_3
     invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
 
+    .line 130
     .line 131
     .line 132
-    .line 133
     move-result v5
 
-    .line 134
+    .line 133
     if-eqz v5, :cond_a
 
+    .line 134
     .line 135
-    .line 136
     invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
+    .line 136
     .line 137
     .line 138
-    .line 139
     move-result-object v5
 
-    .line 140
+    .line 139
     check-cast v5, Lio/sentry/protocol/s;
 
+    .line 140
     .line 141
-    .line 142
     iget-object v6, v5, Lio/sentry/protocol/s;->f:Lio/sentry/protocol/k;
 
+    .line 142
     .line 143
-    .line 144
     if-eqz v6, :cond_7
 
+    .line 144
     .line 145
-    .line 146
     iget-object v6, v5, Lio/sentry/protocol/s;->d:Ljava/lang/Long;
 
+    .line 146
     .line 147
-    .line 148
     if-eqz v6, :cond_7
 
+    .line 148
     .line 149
-    .line 150
     if-nez v4, :cond_8
 
+    .line 150
     .line 151
-    .line 152
     new-instance v4, Ljava/util/ArrayList;
 
+    .line 152
     .line 153
-    .line 154
     invoke-direct {v4}, Ljava/util/ArrayList;-><init>()V
 
+    .line 154
     .line 155
     .line 156
-    .line 157
     :cond_8
     iget-object v5, v5, Lio/sentry/protocol/s;->d:Ljava/lang/Long;
 
+    .line 157
     .line 158
-    .line 159
     invoke-interface {v4, v5}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
+    .line 159
     .line 160
     .line 161
-    .line 162
     goto :goto_3
 
-    .line 163
+    .line 162
     :cond_9
     move-object v4, v2
 
-    .line 164
+    .line 163
     :cond_a
     invoke-virtual {v1}, Lio/sentry/o2;->isAttachThreads()Z
 
+    .line 164
     .line 165
     .line 166
-    .line 167
     move-result v3
 
-    .line 168
+    .line 167
     const/4 v5, 0x0
 
-    .line 169
-    iget-object v6, p0, Lio/sentry/C0;->b:Lt8/a;
+    .line 168
+    iget-object v6, p0, Lio/sentry/C0;->b:Lio/sentry/internal/debugmeta/c;
 
+    .line 169
     .line 170
-    .line 171
     if-nez v3, :cond_d
 
+    .line 171
     .line 172
-    .line 173
     const-class v3, Lio/sentry/hints/a;
 
+    .line 173
     .line 174
-    .line 175
-    invoke-static {p2}, LY4/b;->t(Lio/sentry/G;)Ljava/lang/Object;
+    invoke-static {p2}, Landroidx/leanback/widget/f0;->u(Lio/sentry/G;)Ljava/lang/Object;
 
+    .line 175
     .line 176
     .line 177
-    .line 178
     move-result-object v7
 
-    .line 179
+    .line 178
     invoke-virtual {v3, v7}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
 
+    .line 179
     .line 180
     .line 181
-    .line 182
     move-result v3
 
-    .line 183
+    .line 182
     if-eqz v3, :cond_b
 
+    .line 183
     .line 184
-    .line 185
     goto :goto_4
 
-    .line 186
+    .line 185
     :cond_b
     invoke-virtual {v1}, Lio/sentry/o2;->isAttachStacktrace()Z
 
+    .line 186
     .line 187
     .line 188
-    .line 189
     move-result v1
 
-    .line 190
+    .line 189
     if-eqz v1, :cond_f
 
+    .line 190
     .line 191
-    .line 192
     if-eqz v0, :cond_c
 
+    .line 192
     .line 193
-    .line 194
     invoke-virtual {v0}, Ljava/util/ArrayList;->isEmpty()Z
 
+    .line 194
     .line 195
     .line 196
-    .line 197
     move-result v0
 
-    .line 198
+    .line 197
     if-eqz v0, :cond_f
 
+    .line 198
     .line 199
-    .line 200
     :cond_c
     const-class v0, Lio/sentry/hints/d;
 
+    .line 200
     .line 201
-    .line 202
-    invoke-static {p2}, LY4/b;->t(Lio/sentry/G;)Ljava/lang/Object;
+    invoke-static {p2}, Landroidx/leanback/widget/f0;->u(Lio/sentry/G;)Ljava/lang/Object;
 
+    .line 202
     .line 203
     .line 204
-    .line 205
     move-result-object p2
 
-    .line 206
+    .line 205
     invoke-virtual {v0, p2}, Ljava/lang/Class;->isInstance(Ljava/lang/Object;)Z
 
+    .line 206
     .line 207
     .line 208
-    .line 209
     move-result p2
 
-    .line 210
+    .line 209
     if-nez p2, :cond_f
 
+    .line 210
     .line 211
-    .line 212
     invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 212
     .line 213
     .line 214
-    .line 215
     new-instance p2, Ljava/util/HashMap;
 
+    .line 215
     .line 216
-    .line 217
     invoke-direct {p2}, Ljava/util/HashMap;-><init>()V
 
+    .line 217
     .line 218
     .line 219
-    .line 220
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
+    .line 220
     .line 221
     .line 222
-    .line 223
     move-result-object v0
 
-    .line 224
+    .line 223
     invoke-virtual {v0}, Ljava/lang/Thread;->getStackTrace()[Ljava/lang/StackTraceElement;
 
+    .line 224
     .line 225
     .line 226
-    .line 227
     move-result-object v1
 
-    .line 228
+    .line 227
     invoke-virtual {p2, v0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 228
     .line 229
     .line 230
-    .line 231
-    invoke-virtual {v6, p2, v2, v5}, Lt8/a;->u(Ljava/util/Map;Ljava/util/ArrayList;Z)Ljava/util/ArrayList;
+    invoke-virtual {v6, p2, v2, v5}, Lio/sentry/internal/debugmeta/c;->j(Ljava/util/Map;Ljava/util/ArrayList;Z)Ljava/util/ArrayList;
 
+    .line 231
     .line 232
     .line 233
-    .line 234
     move-result-object p2
+
+    .line 234
+    new-instance v0, LL7/f;
 
     .line 235
-    new-instance v0, LD/l0;
-
     .line 236
+    invoke-direct {v0, p2}, LL7/f;-><init>(Ljava/util/List;)V
+
     .line 237
-    const/4 v1, 0x3
-
     .line 238
-    invoke-direct {v0, v1, p2}, LD/l0;-><init>(ILjava/util/List;)V
-
     .line 239
+    iput-object v0, p1, Lio/sentry/O1;->s:LL7/f;
+
     .line 240
     .line 241
-    iput-object v0, p1, Lio/sentry/O1;->s:LD/l0;
-
-    .line 242
-    .line 243
     return-object p1
 
-    .line 244
+    .line 242
     :cond_d
     :goto_4
-    invoke-static {p2}, LY4/b;->t(Lio/sentry/G;)Ljava/lang/Object;
+    invoke-static {p2}, Landroidx/leanback/widget/f0;->u(Lio/sentry/G;)Ljava/lang/Object;
 
+    .line 243
+    .line 244
     .line 245
-    .line 246
-    .line 247
     move-result-object p2
 
-    .line 248
+    .line 246
     instance-of v0, p2, Lio/sentry/hints/a;
+
+    .line 247
+    .line 248
+    if-eqz v0, :cond_e
 
     .line 249
     .line 250
-    if-eqz v0, :cond_e
+    check-cast p2, Lio/sentry/hints/a;
 
     .line 251
     .line 252
-    check-cast p2, Lio/sentry/hints/a;
+    invoke-interface {p2}, Lio/sentry/hints/a;->c()Z
 
     .line 253
     .line 254
-    invoke-interface {p2}, Lio/sentry/hints/a;->c()Z
-
     .line 255
-    .line 256
-    .line 257
     move-result v5
 
-    .line 258
+    .line 256
     :cond_e
     invoke-virtual {v6}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 257
+    .line 258
     .line 259
-    .line 260
-    .line 261
     invoke-static {}, Ljava/lang/Thread;->getAllStackTraces()Ljava/util/Map;
 
+    .line 260
+    .line 261
     .line 262
+    move-result-object p2
+
     .line 263
+    invoke-virtual {v6, p2, v4, v5}, Lio/sentry/internal/debugmeta/c;->j(Ljava/util/Map;Ljava/util/ArrayList;Z)Ljava/util/ArrayList;
+
     .line 264
-    move-result-object p2
-
     .line 265
-    invoke-virtual {v6, p2, v4, v5}, Lt8/a;->u(Ljava/util/Map;Ljava/util/ArrayList;Z)Ljava/util/ArrayList;
-
     .line 266
-    .line 267
-    .line 268
     move-result-object p2
 
+    .line 267
+    new-instance v0, LL7/f;
+
+    .line 268
     .line 269
-    new-instance v0, LD/l0;
+    invoke-direct {v0, p2}, LL7/f;-><init>(Ljava/util/List;)V
 
     .line 270
     .line 271
-    const/4 v1, 0x3
-
     .line 272
-    invoke-direct {v0, v1, p2}, LD/l0;-><init>(ILjava/util/List;)V
+    iput-object v0, p1, Lio/sentry/O1;->s:LL7/f;
 
     .line 273
     .line 274
-    .line 275
-    iput-object v0, p1, Lio/sentry/O1;->s:LD/l0;
-
-    .line 276
-    .line 277
     :cond_f
     return-object p1
 .end method
@@ -807,7 +798,7 @@
     .line 20
     .line 21
     :cond_1
-    invoke-virtual {p0, p1, p2}, Lio/sentry/C0;->i(Lio/sentry/D1;Lio/sentry/G;)Z
+    invoke-virtual {p0, p1, p2}, Lio/sentry/C0;->h(Lio/sentry/D1;Lio/sentry/G;)Z
 
     .line 22
     .line 23
@@ -1362,11 +1353,11 @@
     return-void
 .end method
 
-.method public final i(Lio/sentry/D1;Lio/sentry/G;)Z
+.method public final h(Lio/sentry/D1;Lio/sentry/G;)Z
     .locals 2
 
     .line 1
-    invoke-static {p2}, LY4/b;->K(Lio/sentry/G;)Z
+    invoke-static {p2}, Landroidx/leanback/widget/f0;->R(Lio/sentry/G;)Z
 
     .line 2
     .line 3
@@ -1417,7 +1408,7 @@
 
     .line 24
     .line 25
-    invoke-interface {p2, v0, v1, p1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p2, v0, v1, p1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 26
     .line 27

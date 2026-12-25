@@ -1,32 +1,32 @@
 package p204o1;
 
-import Ne.f;
-import Oe.l;
+import Pe.f;
+import Qe.l;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class r0 extends l implements f {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f42680b;
+    public final /* synthetic */ int f43078b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ C2251q[] f42681c;
+    public final /* synthetic */ C2277q[] f43079c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ r0(C2251q[] c2251qArr, int i10) {
+    public /* synthetic */ r0(C2277q[] c2277qArr, int i7) {
         super(2);
-        this.f42680b = i10;
-        this.f42681c = c2251qArr;
+        this.f43078b = i7;
+        this.f43079c = c2277qArr;
     }
 
-    @Override // Ne.f
+    @Override // Pe.f
     public final Object invoke(Object obj, Object obj2) {
-        switch (this.f42680b) {
+        switch (this.f43078b) {
             case 0:
-                return Float.valueOf(k0.e((b0) obj, true, this.f42681c, ((Number) obj2).floatValue()));
+                return Float.valueOf(k0.e((b0) obj, true, this.f43079c, ((Number) obj2).floatValue()));
             default:
-                return Float.valueOf(k0.e((b0) obj, false, this.f42681c, ((Number) obj2).floatValue()));
+                return Float.valueOf(k0.e((b0) obj, false, this.f43079c, ((Number) obj2).floatValue()));
         }
     }
 }

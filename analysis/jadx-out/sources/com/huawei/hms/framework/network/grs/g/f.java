@@ -15,15 +15,15 @@ import java.util.Map;
 import java.util.concurrent.Callable;
 import javax.net.ssl.HttpsURLConnection;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class f extends a implements Callable<d> {
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private static final String f25908i = "f";
+    private static final String f25140i = "f";
 
-    public f(String str, int i10, c cVar, Context context, String str2, GrsBaseInfo grsBaseInfo, com.huawei.hms.framework.network.grs.e.c cVar2) {
-        super(str, i10, cVar, context, str2, grsBaseInfo, cVar2);
+    public f(String str, int i7, c cVar, Context context, String str2, GrsBaseInfo grsBaseInfo, com.huawei.hms.framework.network.grs.e.c cVar2) {
+        super(str, i7, cVar, context, str2, grsBaseInfo, cVar2);
     }
 
     /* JADX WARN: Can't rename method to resolve collision */
@@ -35,7 +35,7 @@ public class f extends a implements Callable<d> {
         long j;
         HttpURLConnection httpURLConnection;
         long jCurrentTimeMillis;
-        String str = f25908i;
+        String str = f25140i;
         Logger.i(str, "Post call execute");
         long jCurrentTimeMillis2 = 0;
         HttpURLConnection httpURLConnection2 = null;
@@ -56,9 +56,9 @@ public class f extends a implements Callable<d> {
                                         httpsURLConnectionA.disconnect();
                                         return null;
                                     } catch (RuntimeException unused) {
-                                        Logger.w(f25908i, "RequestCallableV2 disconnect HttpsURLConnection catch RuntimeException");
+                                        Logger.w(f25140i, "RequestCallableV2 disconnect HttpsURLConnection catch RuntimeException");
                                     } catch (Throwable unused2) {
-                                        Logger.w(f25908i, "RequestCallableV2 disconnect HttpsURLConnection catch Throwable");
+                                        Logger.w(f25140i, "RequestCallableV2 disconnect HttpsURLConnection catch Throwable");
                                     }
                                 }
                                 return null;
@@ -95,40 +95,40 @@ public class f extends a implements Callable<d> {
                             if (bArr == null) {
                                 bArr = new byte[0];
                             }
-                            this.f25871a = new d(responseCode, headerFields, bArr, jElapsedRealtime2 - jElapsedRealtime);
+                            this.f25103a = new d(responseCode, headerFields, bArr, jElapsedRealtime2 - jElapsedRealtime);
                             try {
                                 httpsURLConnectionA.disconnect();
                             } catch (RuntimeException unused3) {
-                                Logger.w(f25908i, "RequestCallableV2 disconnect HttpsURLConnection catch RuntimeException");
+                                Logger.w(f25140i, "RequestCallableV2 disconnect HttpsURLConnection catch RuntimeException");
                             } catch (Throwable unused4) {
-                                Logger.w(f25908i, "RequestCallableV2 disconnect HttpsURLConnection catch Throwable");
+                                Logger.w(f25140i, "RequestCallableV2 disconnect HttpsURLConnection catch Throwable");
                             }
                             long j10 = jCurrentTimeMillis;
-                            this.f25871a.b(c());
-                            this.f25871a.a(d());
-                            this.f25871a.b(jCurrentTimeMillis2);
-                            this.f25871a.a(j10);
+                            this.f25103a.b(c());
+                            this.f25103a.a(d());
+                            this.f25103a.b(jCurrentTimeMillis2);
+                            this.f25103a.a(j10);
                             if (b() != null) {
-                                b().a(this.f25871a);
+                                b().a(this.f25103a);
                             }
-                            return this.f25871a;
+                            return this.f25103a;
                         } catch (IOException e5) {
                             e = e5;
                             j = jCurrentTimeMillis2;
                             jCurrentTimeMillis2 = jElapsedRealtime;
                             long jElapsedRealtime3 = SystemClock.elapsedRealtime();
                             jCurrentTimeMillis = System.currentTimeMillis();
-                            Logger.w(f25908i, "RequestCallableV2 run task catch IOException", e);
-                            this.f25871a = new d(e, jElapsedRealtime3 - jCurrentTimeMillis2);
+                            Logger.w(f25140i, "RequestCallableV2 run task catch IOException", e);
+                            this.f25103a = new d(e, jElapsedRealtime3 - jCurrentTimeMillis2);
                             if (httpsURLConnectionA != null) {
                                 try {
                                     httpsURLConnectionA.disconnect();
                                 } catch (RuntimeException unused5) {
                                     jCurrentTimeMillis2 = j;
-                                    Logger.w(f25908i, "RequestCallableV2 disconnect HttpsURLConnection catch RuntimeException");
+                                    Logger.w(f25140i, "RequestCallableV2 disconnect HttpsURLConnection catch RuntimeException");
                                 } catch (Throwable unused6) {
                                     jCurrentTimeMillis2 = j;
-                                    Logger.w(f25908i, "RequestCallableV2 disconnect HttpsURLConnection catch Throwable");
+                                    Logger.w(f25140i, "RequestCallableV2 disconnect HttpsURLConnection catch Throwable");
                                 }
                             }
                             jCurrentTimeMillis2 = j;
@@ -144,9 +144,9 @@ public class f extends a implements Callable<d> {
                         try {
                             httpURLConnection2.disconnect();
                         } catch (RuntimeException unused7) {
-                            Logger.w(f25908i, "RequestCallableV2 disconnect HttpsURLConnection catch RuntimeException");
+                            Logger.w(f25140i, "RequestCallableV2 disconnect HttpsURLConnection catch RuntimeException");
                         } catch (Throwable unused8) {
-                            Logger.w(f25908i, "RequestCallableV2 disconnect HttpsURLConnection catch Throwable");
+                            Logger.w(f25140i, "RequestCallableV2 disconnect HttpsURLConnection catch Throwable");
                         }
                     }
                     throw th;

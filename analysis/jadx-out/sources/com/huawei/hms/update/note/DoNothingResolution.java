@@ -6,7 +6,7 @@ import android.view.KeyEvent;
 import com.huawei.hms.activity.IBridgeActivityDelegate;
 import com.huawei.hms.support.log.HMSLog;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class DoNothingResolution implements IBridgeActivityDelegate {
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
@@ -32,7 +32,7 @@ public class DoNothingResolution implements IBridgeActivityDelegate {
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public boolean onBridgeActivityResult(int i10, int i11, Intent intent) {
+    public boolean onBridgeActivityResult(int i7, int i10, Intent intent) {
         HMSLog.i("DoNothingResolution", "<DoNothingResolution onBridgeActivityResult>");
         return false;
     }
@@ -43,7 +43,7 @@ public class DoNothingResolution implements IBridgeActivityDelegate {
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public void onKeyUp(int i10, KeyEvent keyEvent) {
+    public void onKeyUp(int i7, KeyEvent keyEvent) {
         HMSLog.i("DoNothingResolution", "<DoNothingResolution onKeyUp>");
     }
 }

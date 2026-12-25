@@ -14,7 +14,7 @@ import io.sentry.S1;
 import io.sentry.U1;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class SentryInitProvider extends J {
     @Override // android.content.ContentProvider
@@ -38,20 +38,20 @@ public final class SentryInitProvider extends J {
         Context context = getContext();
         boolean z = false;
         if (context == null) {
-            rVar.l(U1.FATAL, "App. Context from ContentProvider is null", new Object[0]);
+            rVar.k(U1.FATAL, "App. Context from ContentProvider is null", new Object[0]);
             io.sentry.android.core.performance.f.f(this);
             return false;
         }
         try {
-            io.sentry.util.d dVar = E.f38037a;
-            ApplicationInfo applicationInfo = Build.VERSION.SDK_INT >= 33 ? (ApplicationInfo) E.f38041e.a(context) : (ApplicationInfo) E.f38042f.a(context);
+            io.sentry.util.d dVar = E.f38329a;
+            ApplicationInfo applicationInfo = Build.VERSION.SDK_INT >= 33 ? (ApplicationInfo) E.f38333e.a(context) : (ApplicationInfo) E.f38334f.a(context);
             Bundle bundle = applicationInfo != null ? applicationInfo.metaData : null;
             zA = bundle != null ? Q.a(bundle, rVar, "io.sentry.auto-init", true) : true;
         } catch (Throwable th) {
-            rVar.h(U1.ERROR, "Failed to read auto-init from android manifest metadata.", th);
+            rVar.f(U1.ERROR, "Failed to read auto-init from android manifest metadata.", th);
         }
         if (zA) {
-            io.sentry.util.d dVar2 = E.f38037a;
+            io.sentry.util.d dVar2 = E.f38329a;
             if (context.getPackageName().endsWith(".test")) {
                 try {
                     Iterator<ActivityManager.AppTask> it = ((ActivityManager) context.getSystemService(PushConstants.INTENT_ACTIVITY_NAME)).getAppTasks().iterator();
@@ -66,7 +66,7 @@ public final class SentryInitProvider extends J {
                 }
             }
             if (!z) {
-                X.b(context, rVar, new C2020a(8));
+                X.b(context, rVar, new C2023a(8));
                 S1.d().a("AutoInit");
             }
         }

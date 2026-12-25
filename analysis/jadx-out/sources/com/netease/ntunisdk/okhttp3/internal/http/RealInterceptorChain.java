@@ -28,18 +28,18 @@ public final class RealInterceptorChain implements Interceptor.Chain {
     private final StreamAllocation streamAllocation;
     private final int writeTimeout;
 
-    public RealInterceptorChain(List<Interceptor> list, StreamAllocation streamAllocation, HttpCodec httpCodec, RealConnection realConnection, int i10, Request request, Call call, EventListener eventListener, int i11, int i12, int i13) {
+    public RealInterceptorChain(List<Interceptor> list, StreamAllocation streamAllocation, HttpCodec httpCodec, RealConnection realConnection, int i7, Request request, Call call, EventListener eventListener, int i10, int i11, int i12) {
         this.interceptors = list;
         this.connection = realConnection;
         this.streamAllocation = streamAllocation;
         this.httpCodec = httpCodec;
-        this.index = i10;
+        this.index = i7;
         this.request = request;
         this.call = call;
         this.eventListener = eventListener;
-        this.connectTimeout = i11;
-        this.readTimeout = i12;
-        this.writeTimeout = i13;
+        this.connectTimeout = i10;
+        this.readTimeout = i11;
+        this.writeTimeout = i12;
     }
 
     @Override // com.netease.ntunisdk.okhttp3.Interceptor.Chain
@@ -85,18 +85,18 @@ public final class RealInterceptorChain implements Interceptor.Chain {
     }
 
     @Override // com.netease.ntunisdk.okhttp3.Interceptor.Chain
-    public Interceptor.Chain withConnectTimeout(int i10, TimeUnit timeUnit) {
-        return new RealInterceptorChain(this.interceptors, this.streamAllocation, this.httpCodec, this.connection, this.index, this.request, this.call, this.eventListener, Util.checkDuration("timeout", i10, timeUnit), this.readTimeout, this.writeTimeout);
+    public Interceptor.Chain withConnectTimeout(int i7, TimeUnit timeUnit) {
+        return new RealInterceptorChain(this.interceptors, this.streamAllocation, this.httpCodec, this.connection, this.index, this.request, this.call, this.eventListener, Util.checkDuration("timeout", i7, timeUnit), this.readTimeout, this.writeTimeout);
     }
 
     @Override // com.netease.ntunisdk.okhttp3.Interceptor.Chain
-    public Interceptor.Chain withReadTimeout(int i10, TimeUnit timeUnit) {
-        return new RealInterceptorChain(this.interceptors, this.streamAllocation, this.httpCodec, this.connection, this.index, this.request, this.call, this.eventListener, this.connectTimeout, Util.checkDuration("timeout", i10, timeUnit), this.writeTimeout);
+    public Interceptor.Chain withReadTimeout(int i7, TimeUnit timeUnit) {
+        return new RealInterceptorChain(this.interceptors, this.streamAllocation, this.httpCodec, this.connection, this.index, this.request, this.call, this.eventListener, this.connectTimeout, Util.checkDuration("timeout", i7, timeUnit), this.writeTimeout);
     }
 
     @Override // com.netease.ntunisdk.okhttp3.Interceptor.Chain
-    public Interceptor.Chain withWriteTimeout(int i10, TimeUnit timeUnit) {
-        return new RealInterceptorChain(this.interceptors, this.streamAllocation, this.httpCodec, this.connection, this.index, this.request, this.call, this.eventListener, this.connectTimeout, this.readTimeout, Util.checkDuration("timeout", i10, timeUnit));
+    public Interceptor.Chain withWriteTimeout(int i7, TimeUnit timeUnit) {
+        return new RealInterceptorChain(this.interceptors, this.streamAllocation, this.httpCodec, this.connection, this.index, this.request, this.call, this.eventListener, this.connectTimeout, this.readTimeout, Util.checkDuration("timeout", i7, timeUnit));
     }
 
     @Override // com.netease.ntunisdk.okhttp3.Interceptor.Chain

@@ -1,6 +1,6 @@
 .class public final LF6/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -503,7 +503,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
@@ -1410,7 +1410,7 @@
 
     .line 10
     .line 11
-    invoke-static {p1, v0}, Lde/e;->W(Landroid/content/res/Configuration;Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+    invoke-static {p1, v0}, Lio/sentry/config/a;->x(Landroid/content/res/Configuration;Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
 
     .line 12
     .line 13
@@ -1431,7 +1431,7 @@
 
     .line 20
     .line 21
-    invoke-static {p1, v0}, Lde/e;->W(Landroid/content/res/Configuration;Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+    invoke-static {p1, v0}, Lio/sentry/config/a;->x(Landroid/content/res/Configuration;Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
 
     .line 22
     .line 23
@@ -2368,7 +2368,7 @@
 
     .line 398
     .line 399
-    sget-object v4, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v4, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 400
     .line 401
@@ -2657,7 +2657,7 @@
 
     .line 5
     .line 6
-    iput-boolean v1, v0, LJ6/a;->c:Z
+    iput-boolean v1, v0, LJ6/a;->f:Z
 
     .line 7
     .line 8
@@ -2702,7 +2702,7 @@
     move-result-object v0
 
     .line 28
-    invoke-static {v0, p1}, Lde/e;->W(Landroid/content/res/Configuration;Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+    invoke-static {v0, p1}, Lio/sentry/config/a;->x(Landroid/content/res/Configuration;Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
 
     .line 29
     .line 30
@@ -2781,7 +2781,7 @@
     move-result-object v0
 
     .line 21
-    invoke-static {v0, p1}, Lde/e;->W(Landroid/content/res/Configuration;Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
+    invoke-static {v0, p1}, Lio/sentry/config/a;->x(Landroid/content/res/Configuration;Landroid/graphics/Typeface;)Landroid/graphics/Typeface;
 
     .line 22
     .line 23
@@ -2830,7 +2830,7 @@
 
     .line 3
     .line 4
-    invoke-static {p1, v0, v1}, Landroid/support/v4/media/session/f;->n(FFF)F
+    invoke-static {p1, v0, v1}, Log/c;->t(FFF)F
 
     .line 5
     .line 6
@@ -3057,7 +3057,7 @@
 
     .line 114
     .line 115
-    sget-object v2, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v2, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 116
     .line 117
@@ -3306,7 +3306,7 @@
     .line 3
     .line 4
     .line 5
-    sget-object p1, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object p1, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 6
     .line 7

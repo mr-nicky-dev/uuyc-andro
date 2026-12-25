@@ -23,9 +23,9 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.LinkedList;
 import java.util.Map;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class MiPushClient4Hybrid {
     private static MiPushCallback sCallback;
@@ -34,7 +34,7 @@ public class MiPushClient4Hybrid {
 
     private static void addPullNotificationTime(Context context, String str) {
         SharedPreferences sharedPreferences = context.getSharedPreferences("mipush_extra", 0);
-        sharedPreferences.edit().putLong(AbstractC2594p.d("last_pull_notification_", str), System.currentTimeMillis()).commit();
+        sharedPreferences.edit().putLong(AbstractC2552p.d("last_pull_notification_", str), System.currentTimeMillis()).commit();
     }
 
     private static short getDeviceStatus(MiPushMessage miPushMessage, boolean z) {
@@ -47,7 +47,7 @@ public class MiPushClient4Hybrid {
     }
 
     public static boolean isRegistered(Context context, String str) {
-        return b.m213a(context).a(str) != null;
+        return b.m212a(context).a(str) != null;
     }
 
     public static void onReceiveRegisterResult(Context context, jc jcVar) {
@@ -56,7 +56,7 @@ public class MiPushClient4Hybrid {
         String strC = jcVar.c();
         if (jcVar.a() == 0 && (aVar = dataMap.get(strC)) != null) {
             aVar.a(jcVar.f727e, jcVar.f728f);
-            b.m213a(context).a(strC, aVar);
+            b.m212a(context).a(strC, aVar);
         }
         if (TextUtils.isEmpty(jcVar.f727e)) {
             arrayList = null;
@@ -81,11 +81,11 @@ public class MiPushClient4Hybrid {
     }
 
     public static void registerPush(Context context, String str, String str2, String str3) {
-        if (b.m213a(context).m218a(str2, str3, str)) {
+        if (b.m212a(context).m217a(str2, str3, str)) {
             ArrayList arrayList = new ArrayList();
-            b.a aVarA = b.m213a(context).a(str);
+            b.a aVarA = b.m212a(context).a(str);
             if (aVarA != null) {
-                arrayList.add(aVarA.f30970c);
+                arrayList.add(aVarA.f30187c);
                 MiPushCommandMessage miPushCommandMessageGenerateCommandMessage = PushMessageHelper.generateCommandMessage(fm.COMMAND_REGISTER.f355a, arrayList, 0L, null, null, null);
                 MiPushCallback miPushCallback = sCallback;
                 if (miPushCallback != null) {
@@ -106,8 +106,8 @@ public class MiPushClient4Hybrid {
             return;
         }
         long jCurrentTimeMillis = System.currentTimeMillis();
-        if (Math.abs(jCurrentTimeMillis - (sRegisterTimeMap.get(str) != null ? sRegisterTimeMap.get(str).longValue() : 0L)) < com.heytap.mcssdk.constant.a.f25250r) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("MiPushClient4Hybrid  Could not send register message within 5s repeatedly.");
+        if (Math.abs(jCurrentTimeMillis - (sRegisterTimeMap.get(str) != null ? sRegisterTimeMap.get(str).longValue() : 0L)) < com.heytap.mcssdk.constant.a.f24483r) {
+            com.xiaomi.channel.commonutils.logger.b.m164a("MiPushClient4Hybrid  Could not send register message within 5s repeatedly.");
             return;
         }
         sRegisterTimeMap.put(str, Long.valueOf(jCurrentTimeMillis));
@@ -121,12 +121,12 @@ public class MiPushClient4Hybrid {
         jbVar.e(str3);
         jbVar.d(str);
         jbVar.f(strA);
-        jbVar.c(com.xiaomi.push.g.m499a(context, context.getPackageName()));
+        jbVar.c(com.xiaomi.push.g.m498a(context, context.getPackageName()));
         jbVar.b(com.xiaomi.push.g.a(context, context.getPackageName()));
         jbVar.h(BuildConfig.VERSION_NAME);
         jbVar.a(BuildConfig.VERSION_CODE);
         jbVar.a(ip.Init);
-        if (!com.xiaomi.push.j.m676d()) {
+        if (!com.xiaomi.push.j.m675d()) {
             String strD = com.xiaomi.push.i.d(context);
             if (!TextUtils.isEmpty(strD)) {
                 jbVar.i(bo.a(strD));
@@ -138,7 +138,7 @@ public class MiPushClient4Hybrid {
         }
         ja jaVar2 = new ja();
         jaVar2.c(il.HybridRegister.f531a);
-        jaVar2.b(b.m213a(context).m214a());
+        jaVar2.b(b.m212a(context).m213a());
         jaVar2.d(context.getPackageName());
         jaVar2.a(jl.a(jbVar));
         jaVar2.a(bd.a());
@@ -155,12 +155,12 @@ public class MiPushClient4Hybrid {
 
     public static void reportMessageArrived(Context context, MiPushMessage miPushMessage, boolean z) {
         if (miPushMessage == null || miPushMessage.getExtra() == null) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("do not ack message, message is null");
+            com.xiaomi.channel.commonutils.logger.b.m164a("do not ack message, message is null");
             return;
         }
         try {
             ir irVar = new ir();
-            irVar.b(b.m213a(context).m214a());
+            irVar.b(b.m212a(context).m213a());
             irVar.a(miPushMessage.getMessageId());
             irVar.a(Long.valueOf(miPushMessage.getExtra().get(Constants.EXTRA_KEY_HYBRID_MESSAGE_TS)).longValue());
             irVar.a(getDeviceStatus(miPushMessage, z));
@@ -198,7 +198,7 @@ public class MiPushClient4Hybrid {
 
     public static void unregisterPush(Context context, String str) {
         sRegisterTimeMap.remove(str);
-        b.a aVarA = b.m213a(context).a(str);
+        b.a aVarA = b.m212a(context).a(str);
         if (aVarA == null) {
             return;
         }
@@ -206,23 +206,23 @@ public class MiPushClient4Hybrid {
         jhVar.a(bd.a());
         jhVar.d(str);
         jhVar.b(aVarA.f65a);
-        jhVar.c(aVarA.f30970c);
-        jhVar.e(aVarA.f30969b);
+        jhVar.c(aVarA.f30187c);
+        jhVar.e(aVarA.f30186b);
         ja jaVar = new ja();
         jaVar.c(il.HybridUnregister.f531a);
-        jaVar.b(b.m213a(context).m214a());
+        jaVar.b(b.m212a(context).m213a());
         jaVar.d(context.getPackageName());
         jaVar.a(jl.a(jhVar));
         jaVar.a(bd.a());
         ak.a(context).a(jaVar, ib.Notification, (io) null);
-        b.m213a(context).b(str);
+        b.m212a(context).b(str);
     }
 
     public static void uploadClearMessageData(Context context, LinkedList<? extends Object> linkedList) {
         com.xiaomi.push.service.am.a(context, linkedList);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class MiPushCallback {
         public void onCommandResult(String str, MiPushCommandMessage miPushCommandMessage) {
         }

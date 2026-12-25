@@ -4,14 +4,14 @@ import android.content.Context;
 import android.content.Intent;
 import android.os.Bundle;
 import com.hihonor.push.sdk.HonorPushClient;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.push.utils.NotifyMessageImpl;
 import com.netease.push.utils.PushConstantsImpl;
 import com.netease.push.utils.PushLog;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PushClient {
     private static final String TAG = "NGPush_Honor_PushClient";
@@ -37,9 +37,9 @@ public class PushClient {
         String string = "";
         for (String str : extras.keySet()) {
             String str2 = TAG;
-            StringBuilder sbK = c0.k("extras key=", str, "extras value=");
-            sbK.append(extras.get(str));
-            PushLog.d(str2, sbK.toString());
+            StringBuilder sbJ = e.j("extras key=", str, "extras value=");
+            sbJ.append(extras.get(str));
+            PushLog.d(str2, sbJ.toString());
             try {
                 jSONObject.put(str, extras.get(str));
                 if ("reqid".equals(str)) {

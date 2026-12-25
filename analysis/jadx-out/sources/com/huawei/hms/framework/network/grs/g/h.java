@@ -7,7 +7,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class h {
     public static String a(String str, String str2) {
@@ -18,14 +18,14 @@ public class h {
         HashSet hashSet = new HashSet();
         if (!TextUtils.isEmpty(str)) {
             JSONArray jSONArray = new JSONObject(str).getJSONArray("services");
-            for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                hashSet.add(jSONArray.getString(i10));
+            for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                hashSet.add(jSONArray.getString(i7));
             }
         }
         if (!TextUtils.isEmpty(str2)) {
             JSONArray jSONArray2 = new JSONObject(str2).getJSONArray("services");
-            for (int i11 = 0; i11 < jSONArray2.length(); i11++) {
-                hashSet.add(jSONArray2.getString(i11));
+            for (int i10 = 0; i10 < jSONArray2.length(); i10++) {
+                hashSet.add(jSONArray2.getString(i10));
             }
         }
         if (hashSet.isEmpty()) {

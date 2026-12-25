@@ -20,8 +20,8 @@ public class WXAPIFactory {
         return createWXAPI(context, str, z, 2);
     }
 
-    public static IWXAPI createWXAPI(Context context, String str, boolean z, int i10) {
-        Log.d(TAG, "createWXAPI, appId = " + str + ", checkSignature = " + z + ", launchMode = " + i10);
-        return new WXApiImplV10(context, str, z, i10);
+    public static IWXAPI createWXAPI(Context context, String str, boolean z, int i7) {
+        Log.d(TAG, "createWXAPI, appId = " + str + ", checkSignature = " + z + ", launchMode = " + i7);
+        return new WXApiImplV10(context, str, z, i7);
     }
 }

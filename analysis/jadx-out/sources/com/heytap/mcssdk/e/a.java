@@ -8,12 +8,12 @@ import com.heytap.msp.push.mode.BaseMode;
 public class a extends c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f25321a = "a";
+    private static final String f24554a = "a";
 
     @Override // com.heytap.mcssdk.e.d
-    public BaseMode a(Context context, int i10, Intent intent) {
-        if (4105 == i10) {
-            return a(intent, i10);
+    public BaseMode a(Context context, int i7, Intent intent) {
+        if (4105 == i7) {
+            return a(intent, i7);
         }
         return null;
     }
@@ -21,7 +21,7 @@ public class a extends c {
     /* JADX WARN: Code duplicated, block: B:32:0x0102 A[EXC_TOP_SPLITTER, SYNTHETIC] */
     /* JADX WARN: Not initialized variable reg: 6, insn: 0x00a3: MOVE (r5 I:??[OBJECT, ARRAY]) = (r6 I:??[OBJECT, ARRAY]), block:B:11:0x00a3 */
     @Override // com.heytap.mcssdk.e.c
-    public BaseMode a(Intent intent, int i10) {
+    public BaseMode a(Intent intent, int i7) {
         com.heytap.mcssdk.c.b bVar;
         Exception e5;
         String str;
@@ -31,13 +31,13 @@ public class a extends c {
             try {
                 bVar = new com.heytap.mcssdk.c.b();
                 try {
-                    bVar.a(Integer.parseInt(com.heytap.mcssdk.utils.b.d(intent.getStringExtra(com.heytap.mcssdk.constant.b.f25295y))));
+                    bVar.a(Integer.parseInt(com.heytap.mcssdk.utils.b.d(intent.getStringExtra(com.heytap.mcssdk.constant.b.f24528y))));
                     bVar.b(Integer.parseInt(com.heytap.mcssdk.utils.b.d(intent.getStringExtra("code"))));
                     bVar.e(com.heytap.mcssdk.utils.b.d(intent.getStringExtra("content")));
                     bVar.a(com.heytap.mcssdk.utils.b.d(intent.getStringExtra(com.heytap.mcssdk.constant.b.z)));
-                    bVar.b(com.heytap.mcssdk.utils.b.d(intent.getStringExtra(com.heytap.mcssdk.constant.b.f25268A)));
-                    bVar.g(com.heytap.mcssdk.utils.b.d(intent.getStringExtra(com.heytap.mcssdk.constant.b.f25277e)));
-                    String str2 = f25321a;
+                    bVar.b(com.heytap.mcssdk.utils.b.d(intent.getStringExtra(com.heytap.mcssdk.constant.b.f24501A)));
+                    bVar.g(com.heytap.mcssdk.utils.b.d(intent.getStringExtra(com.heytap.mcssdk.constant.b.f24510e)));
+                    String str2 = f24554a;
                     com.heytap.mcssdk.utils.d.b(str2, "parseMessageByIntent() finally will get miniProgramPkg");
                     try {
                         com.heytap.mcssdk.utils.d.b(str2, "parseMessageByIntent() miniProgramPkg : message is not null and will get miniProgramPkg from intent .");
@@ -51,7 +51,7 @@ public class a extends c {
                 } catch (Exception e10) {
                     e5 = e10;
                     com.heytap.mcssdk.utils.d.b("OnHandleIntent--" + e5.getMessage());
-                    String str3 = f25321a;
+                    String str3 = f24554a;
                     com.heytap.mcssdk.utils.d.b(str3, "parseMessageByIntent() finally will get miniProgramPkg");
                     if (bVar != null) {
                         try {
@@ -66,7 +66,7 @@ public class a extends c {
                 }
             } catch (Throwable unused) {
                 bVar3 = bVar2;
-                str = f25321a;
+                str = f24554a;
                 com.heytap.mcssdk.utils.d.b(str, "parseMessageByIntent() finally will get miniProgramPkg");
                 if (bVar3 != null) {
                     try {
@@ -83,7 +83,7 @@ public class a extends c {
             bVar = null;
             e5 = e13;
         } catch (Throwable unused2) {
-            str = f25321a;
+            str = f24554a;
             com.heytap.mcssdk.utils.d.b(str, "parseMessageByIntent() finally will get miniProgramPkg");
             if (bVar3 != null) {
                 com.heytap.mcssdk.utils.d.b(str, "parseMessageByIntent() miniProgramPkg : message is not null and will get miniProgramPkg from intent .");

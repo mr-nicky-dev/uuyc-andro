@@ -6,56 +6,56 @@ import android.os.Build;
 import android.text.TextUtils;
 import com.vivo.push.model.InsideNotificationItem;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class k implements BaseNotifyDataAdapter {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static int f30862e;
+    private static int f30079e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static int f30863f;
+    private static int f30080f;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Resources f30864a;
+    private Resources f30081a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f30865b;
+    private String f30082b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f30866c;
+    private String f30083c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private String f30867d;
+    private String f30084d;
 
-    private static boolean a(int i10) {
-        return (i10 == -1 || i10 == 0) ? false : true;
+    private static boolean a(int i7) {
+        return (i7 == -1 || i7 == 0) ? false : true;
     }
 
     @Override // com.vivo.push.util.BaseNotifyDataAdapter
     public final int getDefaultNotifyIcon() {
         int iA;
-        if (a(f30862e)) {
-            return f30862e;
+        if (a(f30079e)) {
+            return f30079e;
         }
-        String str = this.f30867d;
+        String str = this.f30084d;
         if (a(str)) {
             iA = a(str, "_notifyicon");
         } else {
             t.d("DefaultNotifyDataAdapter", "getNotifyIconByArdVersion isSystemCodeUsable is false ");
             iA = -1;
         }
-        f30862e = iA;
+        f30079e = iA;
         if (a(iA)) {
-            return f30862e;
+            return f30079e;
         }
-        String strSubstring = this.f30866c;
+        String strSubstring = this.f30083c;
         while (true) {
             t.d("DefaultNotifyDataAdapter", "getNotifyIconByRomVersion codeReg = ".concat(String.valueOf(strSubstring)));
             if (TextUtils.isEmpty(strSubstring)) {
-                return this.f30864a.getIdentifier("vivo_push_notifyicon", "drawable", this.f30865b);
+                return this.f30081a.getIdentifier("vivo_push_notifyicon", "drawable", this.f30082b);
             }
-            int identifier = this.f30864a.getIdentifier(H.b.h("vivo_push_rom", strSubstring, "_notifyicon"), "drawable", this.f30865b);
+            int identifier = this.f30081a.getIdentifier(H.b.h("vivo_push_rom", strSubstring, "_notifyicon"), "drawable", this.f30082b);
             if (identifier > 0) {
                 t.d("DefaultNotifyDataAdapter", "getNotifyIconByRomVersion find notifyicon = vivo_push_rom" + strSubstring + "_notifyicon");
                 return identifier;
@@ -67,27 +67,27 @@ public final class k implements BaseNotifyDataAdapter {
     @Override // com.vivo.push.util.BaseNotifyDataAdapter
     public final int getDefaultSmallIconId() {
         int iA;
-        if (a(f30863f)) {
-            return f30863f;
+        if (a(f30080f)) {
+            return f30080f;
         }
-        String str = this.f30867d;
+        String str = this.f30084d;
         if (a(str)) {
             iA = a(str, "_icon");
         } else {
             t.d("DefaultNotifyDataAdapter", "getSmallIconByArdVersion isSystemCodeUsable is false ");
             iA = -1;
         }
-        f30863f = iA;
+        f30080f = iA;
         if (a(iA)) {
-            return f30863f;
+            return f30080f;
         }
-        String strSubstring = this.f30866c;
+        String strSubstring = this.f30083c;
         while (true) {
             t.d("DefaultNotifyDataAdapter", "getSmallIconByRomVersion codeReg = ".concat(String.valueOf(strSubstring)));
             if (TextUtils.isEmpty(strSubstring)) {
-                return this.f30864a.getIdentifier("vivo_push_icon", "drawable", this.f30865b);
+                return this.f30081a.getIdentifier("vivo_push_icon", "drawable", this.f30082b);
             }
-            int identifier = this.f30864a.getIdentifier(H.b.h("vivo_push_rom", strSubstring, "_icon"), "drawable", this.f30865b);
+            int identifier = this.f30081a.getIdentifier(H.b.h("vivo_push_rom", strSubstring, "_icon"), "drawable", this.f30082b);
             if (identifier > 0) {
                 t.d("DefaultNotifyDataAdapter", "getSmallIconByRomVersion find smallIcon = vivo_push_rom" + strSubstring + "_icon");
                 return identifier;
@@ -103,10 +103,10 @@ public final class k implements BaseNotifyDataAdapter {
 
     @Override // com.vivo.push.util.BaseNotifyDataAdapter
     public final void init(Context context) {
-        this.f30865b = context.getPackageName();
-        this.f30864a = context.getResources();
-        this.f30866c = m.a();
-        this.f30867d = Build.VERSION.RELEASE;
+        this.f30082b = context.getPackageName();
+        this.f30081a = context.getResources();
+        this.f30083c = m.a();
+        this.f30084d = Build.VERSION.RELEASE;
     }
 
     private static boolean a(String str) {
@@ -125,10 +125,10 @@ public final class k implements BaseNotifyDataAdapter {
                 str = strArrSplit[0];
             }
             try {
-                for (int i10 = Integer.parseInt(str); i10 > 0; i10--) {
-                    String str3 = "vivo_push_ard" + i10 + str2;
+                for (int i7 = Integer.parseInt(str); i7 > 0; i7--) {
+                    String str3 = "vivo_push_ard" + i7 + str2;
                     t.c("DefaultNotifyDataAdapter", "get notify icon : ".concat(String.valueOf(str3)));
-                    int identifier = this.f30864a.getIdentifier(str3, "drawable", this.f30865b);
+                    int identifier = this.f30081a.getIdentifier(str3, "drawable", this.f30082b);
                     if (identifier > 0) {
                         t.c("DefaultNotifyDataAdapter", "find notify icon : ".concat(String.valueOf(str3)));
                         return identifier;

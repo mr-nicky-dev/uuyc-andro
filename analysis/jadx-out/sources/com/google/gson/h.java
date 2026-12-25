@@ -5,20 +5,20 @@ import java.util.Locale;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class h {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final a f24317a;
+    public static final a f23549a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final /* synthetic */ h[] f24318b;
+    public static final /* synthetic */ h[] f23550b;
 
     static {
         a aVar = new a();
-        f24317a = aVar;
-        f24318b = new h[]{aVar, new h() { // from class: com.google.gson.b
+        f23549a = aVar;
+        f23550b = new h[]{aVar, new h() { // from class: com.google.gson.b
             @Override // com.google.gson.h
             public final String b(Field field) {
                 return h.c(field.getName());
@@ -54,8 +54,8 @@ public abstract class h {
     public static String a(String str, char c10) {
         StringBuilder sb2 = new StringBuilder();
         int length = str.length();
-        for (int i10 = 0; i10 < length; i10++) {
-            char cCharAt = str.charAt(i10);
+        for (int i7 = 0; i7 < length; i7++) {
+            char cCharAt = str.charAt(i7);
             if (Character.isUpperCase(cCharAt) && sb2.length() != 0) {
                 sb2.append(c10);
             }
@@ -66,17 +66,17 @@ public abstract class h {
 
     public static String c(String str) {
         int length = str.length();
-        for (int i10 = 0; i10 < length; i10++) {
-            char cCharAt = str.charAt(i10);
+        for (int i7 = 0; i7 < length; i7++) {
+            char cCharAt = str.charAt(i7);
             if (Character.isLetter(cCharAt)) {
                 if (Character.isUpperCase(cCharAt)) {
                     break;
                 }
                 char upperCase = Character.toUpperCase(cCharAt);
-                if (i10 == 0) {
+                if (i7 == 0) {
                     return upperCase + str.substring(1);
                 }
-                return str.substring(0, i10) + upperCase + str.substring(i10 + 1);
+                return str.substring(0, i7) + upperCase + str.substring(i7 + 1);
             }
         }
         return str;
@@ -87,7 +87,7 @@ public abstract class h {
     }
 
     public static h[] values() {
-        return (h[]) f24318b.clone();
+        return (h[]) f23550b.clone();
     }
 
     public abstract String b(Field field);

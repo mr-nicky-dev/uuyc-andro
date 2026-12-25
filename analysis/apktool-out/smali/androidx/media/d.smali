@@ -1,6 +1,6 @@
 .class public final Landroidx/media/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -9,7 +9,7 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lm8/b;
+.field public final synthetic b:LI4/c;
 
 .field public final synthetic c:Ljava/lang/String;
 
@@ -17,11 +17,11 @@
 
 .field public final synthetic e:I
 
-.field public final synthetic f:Lj8/c;
+.field public final synthetic f:Lt8/b;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lj8/c;Lm8/b;Ljava/lang/String;IILandroid/os/Bundle;I)V
+.method public synthetic constructor <init>(Lt8/b;LI4/c;Ljava/lang/String;IILandroid/os/Bundle;I)V
     .locals 0
 
     .line 1
@@ -29,11 +29,11 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Landroidx/media/d;->f:Lj8/c;
+    iput-object p1, p0, Landroidx/media/d;->f:Lt8/b;
 
     .line 4
     .line 5
-    iput-object p2, p0, Landroidx/media/d;->b:Lm8/b;
+    iput-object p2, p0, Landroidx/media/d;->b:LI4/c;
 
     .line 6
     .line 7
@@ -72,11 +72,11 @@
     .line 4
     .line 5
     .line 6
-    iget-object v6, p0, Landroidx/media/d;->b:Lm8/b;
+    iget-object v6, p0, Landroidx/media/d;->b:LI4/c;
 
     .line 7
     .line 8
-    iget-object v0, v6, Lm8/b;->b:Ljava/lang/Object;
+    iget-object v0, v6, LI4/c;->b:Ljava/lang/Object;
 
     .line 9
     .line 10
@@ -92,11 +92,11 @@
     move-result-object v0
 
     .line 16
-    iget-object v1, p0, Landroidx/media/d;->f:Lj8/c;
+    iget-object v1, p0, Landroidx/media/d;->f:Lt8/b;
 
     .line 17
     .line 18
-    iget-object v2, v1, Lj8/c;->a:Ljava/lang/Object;
+    iget-object v2, v1, Lt8/b;->b:Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -120,7 +120,7 @@
 
     .line 29
     .line 30
-    iget-object v2, v2, Lj8/c;->a:Ljava/lang/Object;
+    iget-object v2, v2, Lt8/b;->b:Ljava/lang/Object;
 
     .line 31
     .line 32
@@ -140,7 +140,7 @@
 
     .line 39
     .line 40
-    invoke-direct/range {v1 .. v6}, Landroidx/media/a;-><init>(Landroidx/media/MediaBrowserServiceCompat;Ljava/lang/String;IILm8/b;)V
+    invoke-direct/range {v1 .. v6}, Landroidx/media/a;-><init>(Landroidx/media/MediaBrowserServiceCompat;Ljava/lang/String;IILI4/c;)V
 
     .line 41
     .line 42
@@ -187,11 +187,11 @@
 
     .line 61
     :pswitch_0
-    iget-object v0, p0, Landroidx/media/d;->b:Lm8/b;
+    iget-object v0, p0, Landroidx/media/d;->b:LI4/c;
 
     .line 62
     .line 63
-    iget-object v0, v0, Lm8/b;->b:Ljava/lang/Object;
+    iget-object v0, v0, LI4/c;->b:Ljava/lang/Object;
 
     .line 64
     .line 65
@@ -207,11 +207,11 @@
     move-result-object v1
 
     .line 71
-    iget-object v2, p0, Landroidx/media/d;->f:Lj8/c;
+    iget-object v2, p0, Landroidx/media/d;->f:Lt8/b;
 
     .line 72
     .line 73
-    iget-object v3, v2, Lj8/c;->a:Ljava/lang/Object;
+    iget-object v3, v2, Lt8/b;->b:Ljava/lang/Object;
 
     .line 74
     .line 75
@@ -261,13 +261,13 @@
 
     .line 98
     .line 99
-    invoke-static {v1, v3, v4}, Lc;->j(IILjava/lang/String;)Landroid/media/session/MediaSessionManager$RemoteUserInfo;
+    invoke-static {v1, v3, v4}, Lc;->k(IILjava/lang/String;)Landroid/media/session/MediaSessionManager$RemoteUserInfo;
 
     .line 100
     .line 101
     .line 102
     :cond_0
-    iget-object v1, v2, Lj8/c;->a:Ljava/lang/Object;
+    iget-object v1, v2, Lt8/b;->b:Ljava/lang/Object;
 
     .line 103
     .line 104
@@ -275,7 +275,7 @@
 
     .line 105
     .line 106
-    invoke-virtual {v1}, Landroidx/media/MediaBrowserServiceCompat;->a()La/a;
+    invoke-virtual {v1}, Landroidx/media/MediaBrowserServiceCompat;->a()Lm5/b;
 
     .line 107
     .line 108

@@ -9,12 +9,12 @@ import android.os.IBinder;
 import android.os.Looper;
 import android.os.Parcel;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class an implements aq {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static boolean f31014a;
+    private static boolean f30231a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Context f97a;
@@ -32,7 +32,7 @@ class an implements aq {
     private volatile boolean f101b = false;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private volatile String f31015b = null;
+    private volatile String f30232b = null;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final Object f99a = new Object();
@@ -55,13 +55,13 @@ class an implements aq {
 
     @Override // com.xiaomi.push.aq
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean mo252a() {
-        return f31014a;
+    public boolean mo251a() {
+        return f30231a;
     }
 
     @Override // com.xiaomi.push.aq
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public String mo251a() {
+    public String mo250a() {
         a("getOAID");
         return this.f100a;
     }
@@ -79,7 +79,7 @@ class an implements aq {
         this.f96a = zBindService ? 1 : 2;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class b {
         public static String a(IBinder iBinder) {
             Parcel parcelObtain = Parcel.obtain();
@@ -96,7 +96,7 @@ class an implements aq {
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public static boolean m253a(IBinder iBinder) {
+        public static boolean m252a(IBinder iBinder) {
             Parcel parcelObtain = Parcel.obtain();
             Parcel parcelObtain2 = Parcel.obtain();
             try {
@@ -117,7 +117,7 @@ class an implements aq {
         }
         synchronized (this.f99a) {
             try {
-                com.xiaomi.channel.commonutils.logger.b.m165a("huawei's " + str + " wait...");
+                com.xiaomi.channel.commonutils.logger.b.m164a("huawei's " + str + " wait...");
                 this.f99a.wait(3000L);
             } catch (Exception unused) {
             }
@@ -128,13 +128,13 @@ class an implements aq {
         try {
             PackageInfo packageInfo = context.getPackageManager().getPackageInfo("com.huawei.hwid", 128);
             boolean z = (packageInfo.applicationInfo.flags & 1) != 0;
-            f31014a = packageInfo.versionCode >= 20602000;
+            f30231a = packageInfo.versionCode >= 20602000;
             return z;
         } catch (Exception unused) {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements ServiceConnection {
         private a() {
         }

@@ -9,7 +9,7 @@ import com.xiaomi.push.jc;
 import com.xiaomi.push.jl;
 import com.xiaomi.push.jr;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class p {
     public static void a(Context context, Intent intent) {
@@ -24,9 +24,9 @@ public class p {
         try {
             byte[] bArrB = b(Base64.decode(stringExtra, 2), context.getSharedPreferences("mipush_apps_scrt", 0).getString(stringExtra2, null));
             if (bArrB != null) {
-                am.m791a(context, aa.a(bArrB), bArrB);
+                am.m790a(context, aa.a(bArrB), bArrB);
             } else {
-                com.xiaomi.channel.commonutils.logger.b.m165a("notify fcm notification error ：dencrypt failed");
+                com.xiaomi.channel.commonutils.logger.b.m164a("notify fcm notification error ：dencrypt failed");
             }
         } catch (Throwable th) {
             com.xiaomi.channel.commonutils.logger.b.a("notify fcm notification error ", th);
@@ -35,11 +35,11 @@ public class p {
 
     public static byte[] b(byte[] bArr, String str) {
         if (TextUtils.isEmpty(str)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("secret is empty, return null");
+            com.xiaomi.channel.commonutils.logger.b.m164a("secret is empty, return null");
             return null;
         }
         try {
-            return com.xiaomi.push.h.a(com.xiaomi.push.bl.m290a(str), bArr);
+            return com.xiaomi.push.h.a(com.xiaomi.push.bl.m289a(str), bArr);
         } catch (Exception e5) {
             com.xiaomi.channel.commonutils.logger.b.a("dencryption error. ", e5);
             return null;
@@ -48,11 +48,11 @@ public class p {
 
     public static byte[] a(byte[] bArr, String str) {
         if (TextUtils.isEmpty(str)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("secret is empty, return null");
+            com.xiaomi.channel.commonutils.logger.b.m164a("secret is empty, return null");
             return null;
         }
         try {
-            return com.xiaomi.push.h.b(com.xiaomi.push.bl.m290a(str), bArr);
+            return com.xiaomi.push.h.b(com.xiaomi.push.bl.m289a(str), bArr);
         } catch (Exception e5) {
             com.xiaomi.channel.commonutils.logger.b.a("encryption error. ", e5);
             return null;
@@ -60,10 +60,10 @@ public class p {
     }
 
     public static jc a(ix ixVar) {
-        byte[] bArrM658a = ixVar.m658a();
+        byte[] bArrM657a = ixVar.m657a();
         jc jcVar = new jc();
         try {
-            jl.a(jcVar, bArrM658a);
+            jl.a(jcVar, bArrM657a);
             return jcVar;
         } catch (jr unused) {
             return null;

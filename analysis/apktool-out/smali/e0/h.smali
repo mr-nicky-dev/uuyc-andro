@@ -1,15 +1,15 @@
 .class public final Le0/h;
-.super LEe/i;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/j;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/f;
+.implements LPe/f;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public b:LOe/s;
+.field public b:LQe/s;
 
 .field public c:I
 
@@ -19,11 +19,11 @@
 
 .field public final synthetic f:Ljava/lang/Object;
 
-.field public final synthetic g:Le0/i0;
+.field public final synthetic g:Le0/h0;
 
 
 # direct methods
-.method public constructor <init>(FLe0/i;Le0/u0;LCe/d;)V
+.method public constructor <init>(FLe0/i;Le0/t0;LEe/e;)V
     .locals 1
 
     const/4 v0, 0x0
@@ -35,16 +35,16 @@
 
     iput-object p2, p0, Le0/h;->f:Ljava/lang/Object;
 
-    iput-object p3, p0, Le0/h;->g:Le0/i0;
+    iput-object p3, p0, Le0/h;->g:Le0/h0;
 
     const/4 p1, 0x2
 
-    invoke-direct {p0, p1, p4}, LEe/i;-><init>(ILCe/d;)V
+    invoke-direct {p0, p1, p4}, LGe/j;-><init>(ILEe/e;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lf0/h;FLNe/d;Le0/i0;LCe/d;)V
+.method public constructor <init>(Lf0/h;FLPe/d;Le0/h0;LEe/e;)V
     .locals 1
 
     const/4 v0, 0x1
@@ -58,18 +58,18 @@
 
     iput-object p3, p0, Le0/h;->f:Ljava/lang/Object;
 
-    iput-object p4, p0, Le0/h;->g:Le0/i0;
+    iput-object p4, p0, Le0/h;->g:Le0/h0;
 
     const/4 p1, 0x2
 
-    invoke-direct {p0, p1, p5}, LEe/i;-><init>(ILCe/d;)V
+    invoke-direct {p0, p1, p5}, LGe/j;-><init>(ILEe/e;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final create(Ljava/lang/Object;LCe/d;)LCe/d;
+.method public final create(Ljava/lang/Object;LEe/e;)LEe/e;
     .locals 6
 
     .line 1
@@ -104,11 +104,11 @@
     move-object v3, p1
 
     .line 16
-    check-cast v3, LNe/d;
+    check-cast v3, LPe/d;
 
     .line 17
     .line 18
-    iget-object v4, p0, Le0/h;->g:Le0/i0;
+    iget-object v4, p0, Le0/h;->g:Le0/h0;
 
     .line 19
     .line 20
@@ -119,7 +119,7 @@
     move-object v5, p2
 
     .line 23
-    invoke-direct/range {v0 .. v5}, Le0/h;-><init>(Lf0/h;FLNe/d;Le0/i0;LCe/d;)V
+    invoke-direct/range {v0 .. v5}, Le0/h;-><init>(Lf0/h;FLPe/d;Le0/h0;LEe/e;)V
 
     .line 24
     .line 25
@@ -143,11 +143,11 @@
 
     .line 33
     .line 34
-    iget-object v0, p0, Le0/h;->g:Le0/i0;
+    iget-object v0, p0, Le0/h;->g:Le0/h0;
 
     .line 35
     .line 36
-    check-cast v0, Le0/u0;
+    check-cast v0, Le0/t0;
 
     .line 37
     .line 38
@@ -155,7 +155,7 @@
 
     .line 39
     .line 40
-    invoke-direct {p1, v1, p2, v0, v5}, Le0/h;-><init>(FLe0/i;Le0/u0;LCe/d;)V
+    invoke-direct {p1, v1, p2, v0, v5}, Le0/h;-><init>(FLe0/i;Le0/t0;LEe/e;)V
 
     .line 41
     .line 42
@@ -180,11 +180,11 @@
 
     .line 2
     .line 3
-    check-cast p1, Lef/B;
+    check-cast p1, Lgf/B;
 
     .line 4
     .line 5
-    check-cast p2, LCe/d;
+    check-cast p2, LEe/e;
 
     .line 6
     .line 7
@@ -193,7 +193,7 @@
     .line 8
     .line 9
     .line 10
-    invoke-virtual {p0, p1, p2}, Le0/h;->create(Ljava/lang/Object;LCe/d;)LCe/d;
+    invoke-virtual {p0, p1, p2}, Le0/h;->create(Ljava/lang/Object;LEe/e;)LEe/e;
 
     .line 11
     .line 12
@@ -205,7 +205,7 @@
 
     .line 15
     .line 16
-    sget-object p2, Lye/A;->a:Lye/A;
+    sget-object p2, LAe/C;->a:LAe/C;
 
     .line 17
     .line 18
@@ -221,7 +221,7 @@
 
     .line 23
     :pswitch_0
-    invoke-virtual {p0, p1, p2}, Le0/h;->create(Ljava/lang/Object;LCe/d;)LCe/d;
+    invoke-virtual {p0, p1, p2}, Le0/h;->create(Ljava/lang/Object;LEe/e;)LEe/e;
 
     .line 24
     .line 25
@@ -233,7 +233,7 @@
 
     .line 28
     .line 29
-    sget-object p2, Lye/A;->a:Lye/A;
+    sget-object p2, LAe/C;->a:LAe/C;
 
     .line 30
     .line 31
@@ -281,7 +281,7 @@
     move-object v6, v0
 
     .line 11
-    check-cast v6, LNe/d;
+    check-cast v6, LPe/d;
 
     .line 12
     .line 13
@@ -297,7 +297,7 @@
 
     .line 18
     .line 19
-    sget-object v8, LDe/a;->a:LDe/a;
+    sget-object v8, LFe/a;->a:LFe/a;
 
     .line 20
     .line 21
@@ -326,7 +326,7 @@
 
     .line 31
     .line 32
-    invoke-static/range {p1 .. p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static/range {p1 .. p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 33
     .line 34
@@ -357,11 +357,11 @@
 
     .line 47
     :cond_1
-    iget-object v1, v5, Le0/h;->b:LOe/s;
+    iget-object v1, v5, Le0/h;->b:LQe/s;
 
     .line 48
     .line 49
-    invoke-static/range {p1 .. p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static/range {p1 .. p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 50
     .line 51
@@ -378,7 +378,7 @@
     .line 56
     .line 57
     :cond_2
-    invoke-static/range {p1 .. p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static/range {p1 .. p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 58
     .line 59
@@ -408,7 +408,7 @@
     .line 71
     .line 72
     .line 73
-    iget-object v4, v7, Lf0/c;->b:Le0/s0;
+    iget-object v4, v7, Lf0/c;->b:Le0/r0;
 
     .line 74
     .line 75
@@ -519,7 +519,7 @@
     const/4 v10, 0x0
 
     .line 121
-    invoke-static {v1, v10, v15}, Lt5/a;->v(III)I
+    invoke-static {v1, v10, v15}, Lw7/c;->n(III)I
 
     .line 122
     .line 123
@@ -620,7 +620,7 @@
     long-to-int v2, v2
 
     .line 167
-    invoke-static {v1, v9, v2}, Lt5/a;->v(III)I
+    invoke-static {v1, v9, v2}, Lw7/c;->n(III)I
 
     .line 168
     .line 169
@@ -639,7 +639,7 @@
     const/4 v3, 0x0
 
     .line 176
-    invoke-static {v1, v3, v2}, Lt5/a;->v(III)I
+    invoke-static {v1, v3, v2}, Lw7/c;->n(III)I
 
     .line 177
     .line 178
@@ -722,7 +722,7 @@
     move-result v2
 
     .line 211
-    iget-object v3, v7, Lf0/c;->b:Le0/s0;
+    iget-object v3, v7, Lf0/c;->b:Le0/r0;
 
     .line 212
     .line 213
@@ -881,7 +881,7 @@
     .line 282
     .line 283
     :cond_c
-    new-instance v9, LOe/s;
+    new-instance v9, LQe/s;
 
     .line 284
     .line 285
@@ -909,7 +909,7 @@
     mul-float/2addr v2, v1
 
     .line 297
-    iput v2, v9, LOe/s;->a:F
+    iput v2, v9, LQe/s;->a:F
 
     .line 298
     .line 299
@@ -922,12 +922,12 @@
     .line 302
     .line 303
     .line 304
-    invoke-interface {v6, v1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v6, v1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 305
     .line 306
     .line 307
-    iget v2, v9, LOe/s;->a:F
+    iget v2, v9, LQe/s;->a:F
 
     .line 308
     .line 309
@@ -938,12 +938,12 @@
     const/4 v1, 0x0
 
     .line 312
-    invoke-direct {v4, v9, v6, v1}, Lf0/e;-><init>(LOe/s;LNe/d;I)V
+    invoke-direct {v4, v9, v6, v1}, Lf0/e;-><init>(LQe/s;LPe/d;I)V
 
     .line 313
     .line 314
     .line 315
-    iput-object v9, v5, Le0/h;->b:LOe/s;
+    iput-object v9, v5, Le0/h;->b:LQe/s;
 
     .line 316
     .line 317
@@ -954,7 +954,7 @@
 
     .line 319
     .line 320
-    iget-object v1, v5, Le0/h;->g:Le0/i0;
+    iget-object v1, v5, Le0/h;->g:Le0/h0;
 
     .line 321
     .line 322
@@ -962,7 +962,7 @@
 
     .line 323
     .line 324
-    invoke-static/range {v0 .. v5}, Lf0/h;->b(Lf0/h;Le0/i0;FFLf0/e;LEe/c;)Ljava/lang/Object;
+    invoke-static/range {v0 .. v5}, Lf0/h;->b(Lf0/h;Le0/h0;FFLf0/e;LGe/c;)Ljava/lang/Object;
 
     .line 325
     .line 326
@@ -1013,7 +1013,7 @@
     .line 347
     .line 348
     .line 349
-    iget-object v3, v7, Lf0/c;->b:Le0/s0;
+    iget-object v3, v7, Lf0/c;->b:Le0/r0;
 
     .line 350
     .line 351
@@ -1112,7 +1112,7 @@
 
     .line 396
     .line 397
-    invoke-static/range {v19 .. v19}, Lhe/c;->r(Ln0/o;)I
+    invoke-static/range {v19 .. v19}, LQf/d;->r(Ln0/o;)I
 
     .line 398
     .line 399
@@ -1285,7 +1285,7 @@
     .line 478
     .line 479
     :cond_12
-    invoke-virtual {v3}, Ln0/v;->c()Z
+    invoke-virtual {v3}, Ln0/v;->d()Z
 
     .line 480
     .line 481
@@ -1297,7 +1297,7 @@
 
     .line 484
     .line 485
-    invoke-static {v3, v2}, La/a;->v(Ln0/v;F)Z
+    invoke-static {v3, v2}, Lio/sentry/config/a;->v(Ln0/v;F)Z
 
     .line 486
     .line 487
@@ -1327,7 +1327,7 @@
     .line 498
     :cond_14
     :goto_8
-    invoke-virtual {v3}, Ln0/v;->b()Z
+    invoke-virtual {v3}, Ln0/v;->c()Z
 
     .line 499
     .line 500
@@ -1339,7 +1339,7 @@
 
     .line 503
     .line 504
-    invoke-static {v3, v2}, La/a;->v(Ln0/v;F)Z
+    invoke-static {v3, v2}, Lio/sentry/config/a;->v(Ln0/v;F)Z
 
     .line 505
     .line 506
@@ -1396,7 +1396,7 @@
 
     .line 531
     .line 532
-    check-cast v7, LD9/j2;
+    check-cast v7, LE9/g2;
 
     .line 533
     .line 534
@@ -1424,7 +1424,7 @@
     move-result-object v11
 
     .line 546
-    invoke-virtual {v7, v2, v10, v11}, LD9/j2;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v7, v2, v10, v11}, LE9/g2;->c(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 547
     .line 548
@@ -1573,7 +1573,7 @@
     .line 616
     .line 617
     :pswitch_1
-    iget-object v3, v7, Lf0/c;->b:Le0/s0;
+    iget-object v3, v7, Lf0/c;->b:Le0/r0;
 
     .line 618
     .line 619
@@ -1726,7 +1726,7 @@
     move-result-object v11
 
     .line 688
-    invoke-static {v11}, LZ4/b;->n(Lk0/o;)I
+    invoke-static {v11}, Li1/c;->I(Lk0/o;)I
 
     .line 689
     .line 690
@@ -2081,7 +2081,7 @@
     .line 848
     .line 849
     :cond_28
-    iput v2, v9, LOe/s;->a:F
+    iput v2, v9, LQe/s;->a:F
 
     .line 850
     .line 851
@@ -2111,7 +2111,7 @@
     const/4 v1, 0x1
 
     .line 863
-    invoke-direct {v0, v9, v6, v1}, Lf0/e;-><init>(LOe/s;LNe/d;I)V
+    invoke-direct {v0, v9, v6, v1}, Lf0/e;-><init>(LQe/s;LPe/d;I)V
 
     .line 864
     .line 865
@@ -2119,7 +2119,7 @@
     const/4 v1, 0x0
 
     .line 867
-    iput-object v1, v5, Le0/h;->b:LOe/s;
+    iput-object v1, v5, Le0/h;->b:LQe/s;
 
     .line 868
     .line 869
@@ -2133,7 +2133,7 @@
     move-object v1, v0
 
     .line 873
-    iget-object v0, v5, Le0/h;->g:Le0/i0;
+    iget-object v0, v5, Le0/h;->g:Le0/h0;
 
     .line 874
     .line 875
@@ -2147,7 +2147,7 @@
 
     .line 878
     .line 879
-    invoke-static/range {v0 .. v6}, Lf0/l;->b(Le0/i0;FFLa0/j;La0/S;LNe/d;LEe/c;)Ljava/lang/Object;
+    invoke-static/range {v0 .. v6}, Lf0/l;->b(Le0/h0;FFLa0/j;La0/S;LPe/d;LGe/c;)Ljava/lang/Object;
 
     .line 880
     .line 881
@@ -2172,7 +2172,7 @@
 
     .line 888
     :pswitch_2
-    sget-object v0, LDe/a;->a:LDe/a;
+    sget-object v0, LFe/a;->a:LFe/a;
 
     .line 889
     .line 890
@@ -2199,12 +2199,12 @@
 
     .line 900
     .line 901
-    iget-object v1, v5, Le0/h;->b:LOe/s;
+    iget-object v1, v5, Le0/h;->b:LQe/s;
 
     .line 902
     .line 903
     :try_start_0
-    invoke-static/range {p1 .. p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static/range {p1 .. p1}, LY4/b;->P(Ljava/lang/Object;)V
     :try_end_0
     .catch Ljava/util/concurrent/CancellationException; {:try_start_0 .. :try_end_0} :catch_1
 
@@ -2232,7 +2232,7 @@
 
     .line 915
     :cond_2b
-    invoke-static/range {p1 .. p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static/range {p1 .. p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 916
     .line 917
@@ -2261,7 +2261,7 @@
 
     .line 929
     .line 930
-    new-instance v3, LOe/s;
+    new-instance v3, LQe/s;
 
     .line 931
     .line 932
@@ -2270,11 +2270,11 @@
     .line 933
     .line 934
     .line 935
-    iput v1, v3, LOe/s;->a:F
+    iput v1, v3, LQe/s;->a:F
 
     .line 936
     .line 937
-    new-instance v4, LOe/s;
+    new-instance v4, LQe/s;
 
     .line 938
     .line 939
@@ -2311,24 +2311,24 @@
 
     .line 954
     .line 955
-    iget-object v8, v5, Le0/h;->g:Le0/i0;
+    iget-object v8, v5, Le0/h;->g:Le0/h0;
 
     .line 956
     .line 957
-    check-cast v8, Le0/u0;
+    check-cast v8, Le0/t0;
 
     .line 958
     .line 959
-    new-instance v9, LC0/D;
+    new-instance v9, LC0/F;
 
     .line 960
     .line 961
-    invoke-direct {v9, v4, v8, v3, v6}, LC0/D;-><init>(LOe/s;Le0/u0;LOe/s;Le0/i;)V
+    invoke-direct {v9, v4, v8, v3, v6}, LC0/F;-><init>(LQe/s;Le0/t0;LQe/s;Le0/i;)V
 
     .line 962
     .line 963
     .line 964
-    iput-object v3, v5, Le0/h;->b:LOe/s;
+    iput-object v3, v5, Le0/h;->b:LQe/s;
 
     .line 965
     .line 966
@@ -2343,7 +2343,7 @@
     const/4 v2, 0x0
 
     .line 971
-    invoke-static {v1, v7, v2, v9, v5}, La0/c;->e(La0/j;La0/t;ZLNe/d;LEe/c;)Ljava/lang/Object;
+    invoke-static {v1, v7, v2, v9, v5}, La0/c;->e(La0/j;La0/t;ZLPe/d;LGe/c;)Ljava/lang/Object;
 
     .line 972
     .line 973
@@ -2395,12 +2395,12 @@
     move-result v0
 
     .line 992
-    iput v0, v1, LOe/s;->a:F
+    iput v0, v1, LQe/s;->a:F
 
     .line 993
     .line 994
     :goto_15
-    iget v1, v1, LOe/s;->a:F
+    iget v1, v1, LQe/s;->a:F
 
     .line 995
     .line 996

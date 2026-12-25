@@ -1,6 +1,6 @@
 .class public final LI3/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/view/View$OnAttachStateChangeListener;
@@ -39,7 +39,7 @@
 
     const-string v0, "sidecarCompat"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -90,7 +90,7 @@
 
     .line 7
     .line 8
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -124,7 +124,7 @@
 
     .line 23
     .line 24
-    check-cast v1, LOe/v;
+    check-cast v1, LQe/v;
 
     .line 25
     .line 26
@@ -136,7 +136,7 @@
     move-result-object v0
 
     .line 30
-    invoke-static {p1, v0}, Lr1/F;->h(Landroidx/compose/ui/platform/AbstractComposeView;Landroidx/lifecycle/p;)LF3/i;
+    invoke-static {p1, v0}, Lr1/F;->h(Landroidx/compose/ui/platform/AbstractComposeView;Landroidx/lifecycle/p;)LBg/n;
 
     .line 31
     .line 32
@@ -144,7 +144,7 @@
     move-result-object v0
 
     .line 34
-    iput-object v0, v1, LOe/v;->a:Ljava/lang/Object;
+    iput-object v0, v1, LQe/v;->a:Ljava/lang/Object;
 
     .line 35
     .line 36
@@ -197,7 +197,7 @@
     .line 60
     .line 61
     .line 62
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 63
     .line 64
@@ -214,7 +214,7 @@
 
     .line 69
     .line 70
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 71
     .line 72
@@ -345,7 +345,7 @@
 
     .line 7
     .line 8
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -441,7 +441,7 @@
 
     .line 55
     .line 56
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 57
     .line 58

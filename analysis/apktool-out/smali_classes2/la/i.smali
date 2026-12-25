@@ -1,9 +1,22 @@
 .class public final Lla/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public a:Lhf/Z;
+# virtual methods
+.method public final serializer()Lyf/b;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lyf/b;"
+        }
+    .end annotation
 
-.field public b:J
+    .line 1
+    sget-object v0, Lla/h;->a:Lla/h;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method

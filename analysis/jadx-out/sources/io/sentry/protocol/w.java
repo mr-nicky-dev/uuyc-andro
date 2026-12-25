@@ -14,139 +14,139 @@ import java.math.RoundingMode;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class w implements A0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Double f39056a;
+    public final Double f39345a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Double f39057b;
+    public final Double f39346b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final t f39058c;
+    public final t f39347c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final D2 f39059d;
+    public final D2 f39348d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final D2 f39060e;
+    public final D2 f39349e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final String f39061f;
+    public final String f39350f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final String f39062g;
+    public final String f39351g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final E2 f39063h;
+    public final E2 f39352h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final String f39064i;
+    public final String f39353i;
     public final Map j;
     public Map k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final Map f39065l;
+    public final Map f39354l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public ConcurrentHashMap f39066m;
+    public ConcurrentHashMap f39355m;
 
     public w(Double d9, Double d10, t tVar, D2 d11, D2 d12, String str, String str2, E2 e5, String str3, Map map, Map map2, Map map3) {
-        this.f39056a = d9;
-        this.f39057b = d10;
-        this.f39058c = tVar;
-        this.f39059d = d11;
-        this.f39060e = d12;
-        this.f39061f = str;
-        this.f39062g = str2;
-        this.f39063h = e5;
-        this.f39064i = str3;
+        this.f39345a = d9;
+        this.f39346b = d10;
+        this.f39347c = tVar;
+        this.f39348d = d11;
+        this.f39349e = d12;
+        this.f39350f = str;
+        this.f39351g = str2;
+        this.f39352h = e5;
+        this.f39353i = str3;
         this.j = map;
-        this.f39065l = map2;
+        this.f39354l = map2;
         this.k = map3;
     }
 
     @Override // io.sentry.A0
     public final void serialize(Y0 y6, S s10) throws IOException {
-        A0.w wVar = (A0.w) y6;
-        wVar.b();
-        wVar.f("start_timestamp");
-        BigDecimal bigDecimalValueOf = BigDecimal.valueOf(this.f39056a.doubleValue());
+        p281t8.a aVar = (p281t8.a) y6;
+        aVar.h();
+        aVar.q("start_timestamp");
+        BigDecimal bigDecimalValueOf = BigDecimal.valueOf(this.f39345a.doubleValue());
         RoundingMode roundingMode = RoundingMode.DOWN;
-        wVar.m(s10, bigDecimalValueOf.setScale(6, roundingMode));
-        Double d9 = this.f39057b;
+        aVar.w(s10, bigDecimalValueOf.setScale(6, roundingMode));
+        Double d9 = this.f39346b;
         if (d9 != null) {
-            wVar.f("timestamp");
-            wVar.m(s10, BigDecimal.valueOf(d9.doubleValue()).setScale(6, roundingMode));
+            aVar.q("timestamp");
+            aVar.w(s10, BigDecimal.valueOf(d9.doubleValue()).setScale(6, roundingMode));
         }
-        wVar.f("trace_id");
-        wVar.m(s10, this.f39058c);
-        wVar.f("span_id");
-        wVar.m(s10, this.f39059d);
-        D2 d10 = this.f39060e;
+        aVar.q("trace_id");
+        aVar.w(s10, this.f39347c);
+        aVar.q("span_id");
+        aVar.w(s10, this.f39348d);
+        D2 d10 = this.f39349e;
         if (d10 != null) {
-            wVar.f("parent_span_id");
-            wVar.m(s10, d10);
+            aVar.q("parent_span_id");
+            aVar.w(s10, d10);
         }
-        wVar.f("op");
-        wVar.q(this.f39061f);
-        String str = this.f39062g;
+        aVar.q("op");
+        aVar.z(this.f39350f);
+        String str = this.f39351g;
         if (str != null) {
-            wVar.f(com.heytap.mcssdk.constant.b.f25281i);
-            wVar.q(str);
+            aVar.q(com.heytap.mcssdk.constant.b.f24514i);
+            aVar.z(str);
         }
-        E2 e5 = this.f39063h;
+        E2 e5 = this.f39352h;
         if (e5 != null) {
-            wVar.f("status");
-            wVar.m(s10, e5);
+            aVar.q("status");
+            aVar.w(s10, e5);
         }
-        String str2 = this.f39064i;
+        String str2 = this.f39353i;
         if (str2 != null) {
-            wVar.f("origin");
-            wVar.m(s10, str2);
+            aVar.q("origin");
+            aVar.w(s10, str2);
         }
         Map map = this.j;
         if (!map.isEmpty()) {
-            wVar.f("tags");
-            wVar.m(s10, map);
+            aVar.q("tags");
+            aVar.w(s10, map);
         }
         if (this.k != null) {
-            wVar.f("data");
-            wVar.m(s10, this.k);
+            aVar.q("data");
+            aVar.w(s10, this.k);
         }
-        Map map2 = this.f39065l;
+        Map map2 = this.f39354l;
         if (!map2.isEmpty()) {
-            wVar.f("measurements");
-            wVar.m(s10, map2);
+            aVar.q("measurements");
+            aVar.w(s10, map2);
         }
-        ConcurrentHashMap concurrentHashMap = this.f39066m;
+        ConcurrentHashMap concurrentHashMap = this.f39355m;
         if (concurrentHashMap != null) {
             for (String str3 : concurrentHashMap.keySet()) {
-                p109h8.e.n(this.f39066m, str3, wVar, str3, s10);
+                p112h8.e.n(this.f39355m, str3, aVar, str3, s10);
             }
         }
-        wVar.c();
+        aVar.k();
     }
 
     public w(z2 z2Var) {
         ConcurrentHashMap concurrentHashMap = z2Var.k;
-        A2 a10 = z2Var.f39333c;
-        this.f39062g = a10.f37728f;
-        this.f39061f = a10.f37727e;
-        this.f39059d = a10.f37724b;
-        this.f39060e = a10.f37725c;
-        this.f39058c = a10.f37723a;
-        this.f39063h = a10.f37729g;
-        this.f39064i = a10.f37731i;
-        ConcurrentHashMap concurrentHashMapU = Of.l.U(a10.f37730h);
-        this.j = concurrentHashMapU == null ? new ConcurrentHashMap() : concurrentHashMapU;
-        ConcurrentHashMap concurrentHashMapU2 = Of.l.U(z2Var.f39340l);
-        this.f39065l = concurrentHashMapU2 == null ? new ConcurrentHashMap() : concurrentHashMapU2;
-        G1 g10 = z2Var.f39332b;
-        this.f39057b = g10 == null ? null : Double.valueOf(z2Var.f39331a.c(g10) / 1.0E9d);
-        this.f39056a = Double.valueOf(z2Var.f39331a.d() / 1.0E9d);
+        A2 a10 = z2Var.f39624c;
+        this.f39351g = a10.f38020f;
+        this.f39350f = a10.f38019e;
+        this.f39348d = a10.f38016b;
+        this.f39349e = a10.f38017c;
+        this.f39347c = a10.f38015a;
+        this.f39352h = a10.f38021g;
+        this.f39353i = a10.f38023i;
+        ConcurrentHashMap concurrentHashMapG = p000a.a.G(a10.f38022h);
+        this.j = concurrentHashMapG == null ? new ConcurrentHashMap() : concurrentHashMapG;
+        ConcurrentHashMap concurrentHashMapG2 = p000a.a.G(z2Var.f39631l);
+        this.f39354l = concurrentHashMapG2 == null ? new ConcurrentHashMap() : concurrentHashMapG2;
+        G1 g10 = z2Var.f39623b;
+        this.f39346b = g10 == null ? null : Double.valueOf(z2Var.f39622a.c(g10) / 1.0E9d);
+        this.f39345a = Double.valueOf(z2Var.f39622a.d() / 1.0E9d);
         this.k = concurrentHashMap;
     }
 }

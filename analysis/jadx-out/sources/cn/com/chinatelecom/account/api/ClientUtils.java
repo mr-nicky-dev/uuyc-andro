@@ -33,9 +33,9 @@ public final class ClientUtils {
 
     public static String getAppName(Context context) {
         try {
-            int i10 = context.getPackageManager().getPackageInfo(context.getPackageName(), 0).applicationInfo.labelRes;
+            int i7 = context.getPackageManager().getPackageInfo(context.getPackageName(), 0).applicationInfo.labelRes;
             Log.d("getAppName", "------------------->");
-            return context.getResources().getString(i10);
+            return context.getResources().getString(i7);
         } catch (Exception e5) {
             e5.printStackTrace();
             return "";
@@ -108,11 +108,11 @@ public final class ClientUtils {
     }
 
     public static String getSdkVersion() {
-        int i10 = sdkType;
-        if (i10 == 1) {
+        int i7 = sdkType;
+        if (i7 == 1) {
             return "SDK-HY-v4.5.9";
         }
-        return i10 == 2 ? "SDK-BIOM-v4.5.9" : "SDK-API-v4.5.9";
+        return i7 == 2 ? "SDK-BIOM-v4.5.9" : "SDK-API-v4.5.9";
     }
 
     public static boolean getTimePass(Context context) {
@@ -141,8 +141,8 @@ public final class ClientUtils {
         }
     }
 
-    public static void setSdkType(int i10) {
-        sdkType = i10;
+    public static void setSdkType(int i7) {
+        sdkType = i7;
     }
 
     public static String strBuf() {

@@ -20,90 +20,90 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
 import org.xmlpull.v1.XmlPullParserException;
-import p018b2.e;
-import p018b2.h;
-import p018b2.i;
-import p076f2.c;
-import p076f2.d;
-import p076f2.f;
-import p076f2.m;
-import p076f2.o;
-import p076f2.q;
-import p076f2.s;
+import p019b2.e;
+import p019b2.h;
+import p019b2.i;
+import p078f2.c;
+import p078f2.d;
+import p078f2.f;
+import p078f2.m;
+import p078f2.o;
+import p078f2.q;
+import p078f2.s;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ConstraintLayout extends ViewGroup {
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public static s f18747r;
+    public static s f19287r;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final SparseArray f18748a;
+    public final SparseArray f19288a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final ArrayList f18749b;
+    public final ArrayList f19289b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final e f18750c;
+    public final e f19290c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f18751d;
+    public int f19291d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f18752e;
+    public int f19292e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public int f18753f;
+    public int f19293f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public int f18754g;
+    public int f19294g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public boolean f18755h;
+    public boolean f19295h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public int f18756i;
+    public int f19296i;
     public m j;
     public k k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public int f18757l;
+    public int f19297l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public HashMap f18758m;
+    public HashMap f19298m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final SparseArray f18759n;
+    public final SparseArray f19299n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final d f18760o;
+    public final d f19300o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public int f18761p;
+    public int f19301p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public int f18762q;
+    public int f19302q;
 
     public ConstraintLayout(Context context) {
         super(context);
-        this.f18748a = new SparseArray();
-        this.f18749b = new ArrayList(4);
-        this.f18750c = new e();
-        this.f18751d = 0;
-        this.f18752e = 0;
-        this.f18753f = NetworkUtil.UNAVAILABLE;
-        this.f18754g = NetworkUtil.UNAVAILABLE;
-        this.f18755h = true;
-        this.f18756i = 257;
+        this.f19288a = new SparseArray();
+        this.f19289b = new ArrayList(4);
+        this.f19290c = new e();
+        this.f19291d = 0;
+        this.f19292e = 0;
+        this.f19293f = NetworkUtil.UNAVAILABLE;
+        this.f19294g = NetworkUtil.UNAVAILABLE;
+        this.f19295h = true;
+        this.f19296i = 257;
         this.j = null;
         this.k = null;
-        this.f18757l = -1;
-        this.f18758m = new HashMap();
-        this.f18759n = new SparseArray();
-        this.f18760o = new d(this, this);
-        this.f18761p = 0;
-        this.f18762q = 0;
+        this.f19297l = -1;
+        this.f19298m = new HashMap();
+        this.f19299n = new SparseArray();
+        this.f19300o = new d(this, this);
+        this.f19301p = 0;
+        this.f19302q = 0;
         j(null, 0);
     }
 
@@ -114,17 +114,17 @@ public class ConstraintLayout extends ViewGroup {
     }
 
     public static s getSharedValues() {
-        if (f18747r == null) {
+        if (f19287r == null) {
             s sVar = new s();
             new SparseIntArray();
-            sVar.f35225a = new HashMap();
-            f18747r = sVar;
+            sVar.f34281a = new HashMap();
+            f19287r = sVar;
         }
-        return f18747r;
+        return f19287r;
     }
 
-    public final View b(int i10) {
-        return (View) this.f18748a.get(i10);
+    public final View b(int i7) {
+        return (View) this.f19288a.get(i7);
     }
 
     @Override // android.view.ViewGroup
@@ -136,10 +136,10 @@ public class ConstraintLayout extends ViewGroup {
     public void dispatchDraw(Canvas canvas) {
         Object tag;
         int size;
-        ArrayList arrayList = this.f18749b;
+        ArrayList arrayList = this.f19289b;
         if (arrayList != null && (size = arrayList.size()) > 0) {
-            for (int i10 = 0; i10 < size; i10++) {
-                ((ConstraintHelper) arrayList.get(i10)).l(this);
+            for (int i7 = 0; i7 < size; i7++) {
+                ((ConstraintHelper) arrayList.get(i7)).l(this);
             }
         }
         super.dispatchDraw(canvas);
@@ -147,24 +147,24 @@ public class ConstraintLayout extends ViewGroup {
             float width = getWidth();
             float height = getHeight();
             int childCount = getChildCount();
-            for (int i11 = 0; i11 < childCount; i11++) {
-                View childAt = getChildAt(i11);
+            for (int i10 = 0; i10 < childCount; i10++) {
+                View childAt = getChildAt(i10);
                 if (childAt.getVisibility() != 8 && (tag = childAt.getTag()) != null && (tag instanceof String)) {
                     String[] strArrSplit = ((String) tag).split(",");
                     if (strArrSplit.length == 4) {
-                        int i12 = Integer.parseInt(strArrSplit[0]);
-                        int i13 = Integer.parseInt(strArrSplit[1]);
-                        int i14 = Integer.parseInt(strArrSplit[2]);
-                        int i15 = (int) ((i12 / 1080.0f) * width);
-                        int i16 = (int) ((i13 / 1920.0f) * height);
-                        int i17 = (int) ((Integer.parseInt(strArrSplit[3]) / 1920.0f) * height);
+                        int i11 = Integer.parseInt(strArrSplit[0]);
+                        int i12 = Integer.parseInt(strArrSplit[1]);
+                        int i13 = Integer.parseInt(strArrSplit[2]);
+                        int i14 = (int) ((i11 / 1080.0f) * width);
+                        int i15 = (int) ((i12 / 1920.0f) * height);
+                        int i16 = (int) ((Integer.parseInt(strArrSplit[3]) / 1920.0f) * height);
                         Paint paint = new Paint();
                         paint.setColor(-65536);
-                        float f10 = i15;
-                        float f11 = i16;
-                        float f12 = i15 + ((int) ((i14 / 1080.0f) * width));
+                        float f10 = i14;
+                        float f11 = i15;
+                        float f12 = i14 + ((int) ((i13 / 1080.0f) * width));
                         canvas.drawLine(f10, f11, f12, f11, paint);
-                        float f13 = i16 + i17;
+                        float f13 = i15 + i16;
                         canvas.drawLine(f12, f11, f12, f13, paint);
                         canvas.drawLine(f12, f13, f10, f13, paint);
                         canvas.drawLine(f10, f13, f10, f11, paint);
@@ -179,7 +179,7 @@ public class ConstraintLayout extends ViewGroup {
 
     @Override // android.view.View
     public final void forceLayout() {
-        this.f18755h = true;
+        this.f19295h = true;
         super.forceLayout();
     }
 
@@ -194,50 +194,50 @@ public class ConstraintLayout extends ViewGroup {
     }
 
     public int getMaxHeight() {
-        return this.f18754g;
+        return this.f19294g;
     }
 
     public int getMaxWidth() {
-        return this.f18753f;
+        return this.f19293f;
     }
 
     public int getMinHeight() {
-        return this.f18752e;
+        return this.f19292e;
     }
 
     public int getMinWidth() {
-        return this.f18751d;
+        return this.f19291d;
     }
 
     public int getOptimizationLevel() {
-        return this.f18750c.f20416F0;
+        return this.f19290c.f20968F0;
     }
 
     public String getSceneString() {
-        int id2;
+        int id;
         StringBuilder sb2 = new StringBuilder();
-        e eVar = this.f18750c;
+        e eVar = this.f19290c;
         if (eVar.k == null) {
-            int id3 = getId();
-            if (id3 != -1) {
-                eVar.k = getContext().getResources().getResourceEntryName(id3);
+            int id2 = getId();
+            if (id2 != -1) {
+                eVar.k = getContext().getResources().getResourceEntryName(id2);
             } else {
                 eVar.k = "parent";
             }
         }
-        if (eVar.f20388j0 == null) {
-            eVar.f20388j0 = eVar.k;
-            Log.v("ConstraintLayout", " setDebugName " + eVar.f20388j0);
+        if (eVar.f20940j0 == null) {
+            eVar.f20940j0 = eVar.k;
+            Log.v("ConstraintLayout", " setDebugName " + eVar.f20940j0);
         }
-        for (p018b2.d dVar : eVar.f20425s0) {
-            View view = (View) dVar.f20385h0;
+        for (p019b2.d dVar : eVar.f20977s0) {
+            View view = (View) dVar.f20937h0;
             if (view != null) {
-                if (dVar.k == null && (id2 = view.getId()) != -1) {
-                    dVar.k = getContext().getResources().getResourceEntryName(id2);
+                if (dVar.k == null && (id = view.getId()) != -1) {
+                    dVar.k = getContext().getResources().getResourceEntryName(id);
                 }
-                if (dVar.f20388j0 == null) {
-                    dVar.f20388j0 = dVar.k;
-                    Log.v("ConstraintLayout", " setDebugName " + dVar.f20388j0);
+                if (dVar.f20940j0 == null) {
+                    dVar.f20940j0 = dVar.k;
+                    Log.v("ConstraintLayout", " setDebugName " + dVar.f20940j0);
                 }
             }
         }
@@ -245,46 +245,46 @@ public class ConstraintLayout extends ViewGroup {
         return sb2.toString();
     }
 
-    public final p018b2.d i(View view) {
+    public final p019b2.d i(View view) {
         if (view == this) {
-            return this.f18750c;
+            return this.f19290c;
         }
         if (view == null) {
             return null;
         }
         if (view.getLayoutParams() instanceof c) {
-            return ((c) view.getLayoutParams()).f35065q0;
+            return ((c) view.getLayoutParams()).f34120q0;
         }
         view.setLayoutParams(new c(view.getLayoutParams()));
         if (view.getLayoutParams() instanceof c) {
-            return ((c) view.getLayoutParams()).f35065q0;
+            return ((c) view.getLayoutParams()).f34120q0;
         }
         return null;
     }
 
-    public final void j(AttributeSet attributeSet, int i10) {
-        e eVar = this.f18750c;
-        eVar.f20385h0 = this;
-        d dVar = this.f18760o;
-        eVar.f20429w0 = dVar;
-        eVar.f20427u0.f14353g = dVar;
-        this.f18748a.put(getId(), this);
+    public final void j(AttributeSet attributeSet, int i7) {
+        e eVar = this.f19290c;
+        eVar.f20937h0 = this;
+        d dVar = this.f19300o;
+        eVar.f20981w0 = dVar;
+        eVar.f20979u0.f15234g = dVar;
+        this.f19288a.put(getId(), this);
         this.j = null;
         if (attributeSet != null) {
-            TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, q.f35216b, i10, 0);
+            TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, q.f34272b, i7, 0);
             int indexCount = typedArrayObtainStyledAttributes.getIndexCount();
-            for (int i11 = 0; i11 < indexCount; i11++) {
-                int index = typedArrayObtainStyledAttributes.getIndex(i11);
+            for (int i10 = 0; i10 < indexCount; i10++) {
+                int index = typedArrayObtainStyledAttributes.getIndex(i10);
                 if (index == 16) {
-                    this.f18751d = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f18751d);
+                    this.f19291d = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f19291d);
                 } else if (index == 17) {
-                    this.f18752e = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f18752e);
+                    this.f19292e = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f19292e);
                 } else if (index == 14) {
-                    this.f18753f = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f18753f);
+                    this.f19293f = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f19293f);
                 } else if (index == 15) {
-                    this.f18754g = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f18754g);
+                    this.f19294g = typedArrayObtainStyledAttributes.getDimensionPixelOffset(index, this.f19294g);
                 } else if (index == 113) {
-                    this.f18756i = typedArrayObtainStyledAttributes.getInt(index, this.f18756i);
+                    this.f19296i = typedArrayObtainStyledAttributes.getInt(index, this.f19296i);
                 } else if (index == 56) {
                     int resourceId = typedArrayObtainStyledAttributes.getResourceId(index, 0);
                     if (resourceId != 0) {
@@ -303,31 +303,31 @@ public class ConstraintLayout extends ViewGroup {
                     } catch (Resources.NotFoundException unused2) {
                         this.j = null;
                     }
-                    this.f18757l = resourceId2;
+                    this.f19297l = resourceId2;
                 }
             }
             typedArrayObtainStyledAttributes.recycle();
         }
-        eVar.f20416F0 = this.f18756i;
-        U1.c.f13205q = eVar.c0(WXMediaMessage.TITLE_LENGTH_LIMIT);
+        eVar.f20968F0 = this.f19296i;
+        U1.c.f13699q = eVar.c0(WXMediaMessage.TITLE_LENGTH_LIMIT);
     }
 
     public final boolean k() {
         return (getContext().getApplicationInfo().flags & 4194304) != 0 && 1 == getLayoutDirection();
     }
 
-    public void l(int i10) {
+    public void l(int i7) {
         String str;
         Context context = getContext();
         k kVar = new k();
-        kVar.f6876a = -1;
-        kVar.f6877b = -1;
-        kVar.f6879d = new SparseArray();
-        kVar.f6880e = new SparseArray();
-        kVar.f6878c = this;
-        XmlResourceParser xml = context.getResources().getXml(i10);
+        kVar.f7351a = -1;
+        kVar.f7352b = -1;
+        kVar.f7354d = new SparseArray();
+        kVar.f7355e = new SparseArray();
+        kVar.f7353c = this;
+        XmlResourceParser xml = context.getResources().getXml(i7);
         try {
-            p076f2.e eVar = null;
+            p078f2.e eVar = null;
             for (int eventType = xml.getEventType(); eventType != 1; eventType = xml.next()) {
                 if (eventType == 0) {
                     xml.getName();
@@ -341,8 +341,8 @@ public class ConstraintLayout extends ViewGroup {
                             break;
                         case 80204913:
                             if (name.equals("State")) {
-                                eVar = new p076f2.e(context, xml);
-                                ((SparseArray) kVar.f6879d).put(eVar.f35082a, eVar);
+                                eVar = new p078f2.e(context, xml);
+                                ((SparseArray) kVar.f7354d).put(eVar.f34137a, eVar);
                             }
                             break;
                         case 1382829617:
@@ -357,7 +357,7 @@ public class ConstraintLayout extends ViewGroup {
                             if (name.equals("Variant")) {
                                 f fVar = new f(context, xml);
                                 if (eVar != null) {
-                                    eVar.f35083b.add(fVar);
+                                    eVar.f34138b.add(fVar);
                                 }
                             }
                             break;
@@ -372,34 +372,34 @@ public class ConstraintLayout extends ViewGroup {
         this.k = kVar;
     }
 
-    public final void m(p018b2.d dVar, c cVar, SparseArray sparseArray, int i10, int i11) {
-        View view = (View) this.f18748a.get(i10);
-        p018b2.d dVar2 = (p018b2.d) sparseArray.get(i10);
+    public final void m(p019b2.d dVar, c cVar, SparseArray sparseArray, int i7, int i10) {
+        View view = (View) this.f19288a.get(i7);
+        p019b2.d dVar2 = (p019b2.d) sparseArray.get(i7);
         if (dVar2 == null || view == null || !(view.getLayoutParams() instanceof c)) {
             return;
         }
-        cVar.f35039c0 = true;
-        if (i11 == 6) {
+        cVar.f34094c0 = true;
+        if (i10 == 6) {
             c cVar2 = (c) view.getLayoutParams();
-            cVar2.f35039c0 = true;
-            cVar2.f35065q0.f20351F = true;
+            cVar2.f34094c0 = true;
+            cVar2.f34120q0.f20902F = true;
         }
-        dVar.j(6).b(dVar2.j(i11), cVar.f35013D, cVar.f35012C, true);
-        dVar.f20351F = true;
+        dVar.j(6).b(dVar2.j(i10), cVar.f34067D, cVar.f34066C, true);
+        dVar.f20902F = true;
         dVar.j(3).j();
         dVar.j(5).j();
     }
 
     @Override // android.view.ViewGroup, android.view.View
-    public void onLayout(boolean z, int i10, int i11, int i12, int i13) {
+    public void onLayout(boolean z, int i7, int i10, int i11, int i12) {
         View content;
         int childCount = getChildCount();
         boolean zIsInEditMode = isInEditMode();
-        for (int i14 = 0; i14 < childCount; i14++) {
-            View childAt = getChildAt(i14);
+        for (int i13 = 0; i13 < childCount; i13++) {
+            View childAt = getChildAt(i13);
             c cVar = (c) childAt.getLayoutParams();
-            p018b2.d dVar = cVar.f35065q0;
-            if ((childAt.getVisibility() != 8 || cVar.f35041d0 || cVar.f35043e0 || zIsInEditMode) && !cVar.f35045f0) {
+            p019b2.d dVar = cVar.f34120q0;
+            if ((childAt.getVisibility() != 8 || cVar.f34096d0 || cVar.f34098e0 || zIsInEditMode) && !cVar.f34100f0) {
                 int iS = dVar.s();
                 int iT = dVar.t();
                 int iR = dVar.r() + iS;
@@ -411,11 +411,11 @@ public class ConstraintLayout extends ViewGroup {
                 }
             }
         }
-        ArrayList arrayList = this.f18749b;
+        ArrayList arrayList = this.f19289b;
         int size = arrayList.size();
         if (size > 0) {
-            for (int i15 = 0; i15 < size; i15++) {
-                ((ConstraintHelper) arrayList.get(i15)).k();
+            for (int i14 = 0; i14 < size; i14++) {
+                ((ConstraintHelper) arrayList.get(i14)).k();
             }
         }
     }
@@ -443,129 +443,129 @@ public class ConstraintLayout extends ViewGroup {
     /* JADX WARN: Code duplicated, block: B:217:0x040e  */
     /* JADX WARN: Multi-variable type inference failed */
     @Override // android.view.View
-    public void onMeasure(int i10, int i11) {
-        int i12;
+    public void onMeasure(int i7, int i10) {
+        int i11;
         int iMax;
+        int i12;
         int i13;
-        int i14;
         int iMax2;
+        int i14;
         int i15;
-        int i16;
         boolean z;
         Object[] objArr;
-        p018b2.d dVar;
+        p019b2.d dVar;
+        int i16;
+        p019b2.d dVar2;
         int i17;
-        p018b2.d dVar2;
         int i18;
         int i19;
+        p019b2.d dVar3;
         int i20;
-        p018b2.d dVar3;
         int i21;
         int i22;
         int i23;
         int i24;
         int i25;
+        p019b2.d dVar4;
         int i26;
-        p018b2.d dVar4;
         int i27;
-        int i28;
-        p018b2.d dVar5;
+        p019b2.d dVar5;
         c cVar;
+        int i28;
         int i29;
         int i30;
-        int i31;
-        p018b2.d dVar6;
+        p019b2.d dVar6;
         float f10;
-        p018b2.d dVar7;
-        p018b2.d dVar8;
+        p019b2.d dVar7;
+        p019b2.d dVar8;
+        int i31;
+        p019b2.d dVar9;
         int i32;
-        p018b2.d dVar9;
         int i33;
-        int i34;
-        p018b2.d dVar10;
+        p019b2.d dVar10;
         byte b4;
         String str;
         int iG;
-        p018b2.d dVar11;
+        p019b2.d dVar11;
         ConstraintLayout constraintLayout = this;
-        if (constraintLayout.f18761p == i10) {
-            int i35 = constraintLayout.f18762q;
+        if (constraintLayout.f19301p == i7) {
+            int i34 = constraintLayout.f19302q;
         }
-        int i36 = 0;
-        if (!constraintLayout.f18755h) {
+        int i35 = 0;
+        if (!constraintLayout.f19295h) {
             int childCount = constraintLayout.getChildCount();
-            for (int i37 = 0; i37 < childCount; i37++) {
-                if (constraintLayout.getChildAt(i37).isLayoutRequested()) {
-                    constraintLayout.f18755h = true;
+            for (int i36 = 0; i36 < childCount; i36++) {
+                if (constraintLayout.getChildAt(i36).isLayoutRequested()) {
+                    constraintLayout.f19295h = true;
                     break;
                 }
             }
         }
-        constraintLayout.f18761p = i10;
-        constraintLayout.f18762q = i11;
+        constraintLayout.f19301p = i7;
+        constraintLayout.f19302q = i10;
         boolean zK = constraintLayout.k();
-        e eVar = constraintLayout.f18750c;
-        eVar.f20430x0 = zK;
-        if (constraintLayout.f18755h) {
-            constraintLayout.f18755h = false;
+        e eVar = constraintLayout.f19290c;
+        eVar.f20982x0 = zK;
+        if (constraintLayout.f19295h) {
+            constraintLayout.f19295h = false;
             int childCount2 = constraintLayout.getChildCount();
-            int i38 = 0;
+            int i37 = 0;
             while (true) {
-                if (i38 >= childCount2) {
+                if (i37 >= childCount2) {
                     objArr = false;
                     break;
                 } else {
-                    if (constraintLayout.getChildAt(i38).isLayoutRequested()) {
+                    if (constraintLayout.getChildAt(i37).isLayoutRequested()) {
                         objArr = true;
                         break;
                     }
-                    i38++;
+                    i37++;
                 }
             }
             if (objArr != false) {
                 boolean zIsInEditMode = constraintLayout.isInEditMode();
                 int childCount3 = constraintLayout.getChildCount();
-                for (int i39 = 0; i39 < childCount3; i39++) {
-                    p018b2.d dVarI = constraintLayout.i(constraintLayout.getChildAt(i39));
+                for (int i38 = 0; i38 < childCount3; i38++) {
+                    p019b2.d dVarI = constraintLayout.i(constraintLayout.getChildAt(i38));
                     if (dVarI != null) {
                         dVarI.D();
                     }
                 }
                 Object obj = null;
                 if (zIsInEditMode) {
-                    for (int i40 = 0; i40 < childCount3; i40++) {
-                        View childAt = constraintLayout.getChildAt(i40);
+                    for (int i39 = 0; i39 < childCount3; i39++) {
+                        View childAt = constraintLayout.getChildAt(i39);
                         try {
                             String resourceName = constraintLayout.getResources().getResourceName(childAt.getId());
                             Integer numValueOf = Integer.valueOf(childAt.getId());
                             if (resourceName != null) {
-                                if (constraintLayout.f18758m == null) {
-                                    constraintLayout.f18758m = new HashMap();
+                                if (constraintLayout.f19298m == null) {
+                                    constraintLayout.f19298m = new HashMap();
                                 }
                                 int iIndexOf = resourceName.indexOf("/");
-                                constraintLayout.f18758m.put(iIndexOf != -1 ? resourceName.substring(iIndexOf + 1) : resourceName, numValueOf);
+                                constraintLayout.f19298m.put(iIndexOf != -1 ? resourceName.substring(iIndexOf + 1) : resourceName, numValueOf);
                             }
                             int iIndexOf2 = resourceName.indexOf(47);
                             if (iIndexOf2 != -1) {
                                 resourceName = resourceName.substring(iIndexOf2 + 1);
                             }
-                            int id2 = childAt.getId();
-                            if (id2 != 0) {
-                                View viewFindViewById = (View) constraintLayout.f18748a.get(id2);
-                                if (viewFindViewById == null && (viewFindViewById = constraintLayout.findViewById(id2)) != null && viewFindViewById != constraintLayout && viewFindViewById.getParent() == constraintLayout) {
+                            int id = childAt.getId();
+                            if (id != 0) {
+                                View viewFindViewById = (View) constraintLayout.f19288a.get(id);
+                                if (viewFindViewById == null && (viewFindViewById = constraintLayout.findViewById(id)) != null && viewFindViewById != constraintLayout && viewFindViewById.getParent() == constraintLayout) {
                                     constraintLayout.onViewAdded(viewFindViewById);
                                 }
-                                dVar11 = viewFindViewById == constraintLayout ? eVar : viewFindViewById == null ? null : ((c) viewFindViewById.getLayoutParams()).f35065q0;
+                                dVar11 = viewFindViewById == constraintLayout ? eVar : viewFindViewById == null ? null : ((c) viewFindViewById.getLayoutParams()).f34120q0;
                             }
-                            dVar11.f20388j0 = resourceName;
+                            dVar11.f20940j0 = resourceName;
                         } catch (Resources.NotFoundException unused) {
                         }
                     }
                 }
-                if (constraintLayout.f18757l != -1) {
-                    for (int i41 = 0; i41 < childCount3; i41++) {
-                        View childAt2 = constraintLayout.getChildAt(i41);
-                        if (childAt2.getId() == constraintLayout.f18757l && (childAt2 instanceof Constraints)) {
+                if (constraintLayout.f19297l != -1) {
+                    for (int i40 = 0; i40 < childCount3; i40++) {
+                        View childAt2 = constraintLayout.getChildAt(i40);
+                        if (childAt2.getId() == constraintLayout.f19297l && (childAt2 instanceof Constraints)) {
                             constraintLayout.j = ((Constraints) childAt2).getConstraintSet();
                         }
                     }
@@ -574,418 +574,418 @@ public class ConstraintLayout extends ViewGroup {
                 if (mVar != null) {
                     mVar.a(constraintLayout);
                 }
-                eVar.f20425s0.clear();
-                ArrayList arrayList = constraintLayout.f18749b;
+                eVar.f20977s0.clear();
+                ArrayList arrayList = constraintLayout.f19289b;
                 int size = arrayList.size();
                 if (size > 0) {
-                    int i42 = 0;
-                    while (i42 < size) {
-                        ConstraintHelper constraintHelper = (ConstraintHelper) arrayList.get(i42);
-                        HashMap map = constraintHelper.f18746h;
+                    int i41 = 0;
+                    while (i41 < size) {
+                        ConstraintHelper constraintHelper = (ConstraintHelper) arrayList.get(i41);
+                        HashMap map = constraintHelper.f19286h;
                         if (constraintHelper.isInEditMode()) {
-                            constraintHelper.setIds(constraintHelper.f18743e);
+                            constraintHelper.setIds(constraintHelper.f19283e);
                         }
-                        i iVar = constraintHelper.f18742d;
+                        i iVar = constraintHelper.f19282d;
                         if (iVar != null) {
-                            iVar.f20480t0 = i36;
-                            Arrays.fill(iVar.f20479s0, obj);
-                            for (int i43 = i36; i43 < constraintHelper.f18740b; i43++) {
-                                int i44 = constraintHelper.f18739a[i43];
-                                View viewB = constraintLayout.b(i44);
-                                if (viewB == null && (iG = constraintHelper.g(constraintLayout, (str = (String) map.get(Integer.valueOf(i44))))) != 0) {
-                                    constraintHelper.f18739a[i43] = iG;
+                            iVar.f21032t0 = i35;
+                            Arrays.fill(iVar.f21031s0, obj);
+                            for (int i42 = i35; i42 < constraintHelper.f19280b; i42++) {
+                                int i43 = constraintHelper.f19279a[i42];
+                                View viewB = constraintLayout.b(i43);
+                                if (viewB == null && (iG = constraintHelper.g(constraintLayout, (str = (String) map.get(Integer.valueOf(i43))))) != 0) {
+                                    constraintHelper.f19279a[i42] = iG;
                                     map.put(Integer.valueOf(iG), str);
                                     viewB = constraintLayout.b(iG);
                                 }
                                 View view = viewB;
                                 if (view != null) {
-                                    constraintHelper.f18742d.V(constraintLayout.i(view));
+                                    constraintHelper.f19282d.V(constraintLayout.i(view));
                                 }
                             }
-                            constraintHelper.f18742d.X();
+                            constraintHelper.f19282d.X();
                         }
-                        i42++;
+                        i41++;
                         obj = null;
-                        i36 = 0;
+                        i35 = 0;
                     }
                 }
-                for (int i45 = 0; i45 < childCount3; i45++) {
-                    View childAt3 = constraintLayout.getChildAt(i45);
+                for (int i44 = 0; i44 < childCount3; i44++) {
+                    View childAt3 = constraintLayout.getChildAt(i44);
                     if (childAt3 instanceof Placeholder) {
                         Placeholder placeholder = (Placeholder) childAt3;
-                        if (placeholder.f18764a == -1 && !placeholder.isInEditMode()) {
-                            placeholder.setVisibility(placeholder.f18766c);
+                        if (placeholder.f19304a == -1 && !placeholder.isInEditMode()) {
+                            placeholder.setVisibility(placeholder.f19306c);
                         }
-                        View viewFindViewById2 = constraintLayout.findViewById(placeholder.f18764a);
-                        placeholder.f18765b = viewFindViewById2;
+                        View viewFindViewById2 = constraintLayout.findViewById(placeholder.f19304a);
+                        placeholder.f19305b = viewFindViewById2;
                         if (viewFindViewById2 != null) {
-                            ((c) viewFindViewById2.getLayoutParams()).f35045f0 = true;
-                            placeholder.f18765b.setVisibility(0);
+                            ((c) viewFindViewById2.getLayoutParams()).f34100f0 = true;
+                            placeholder.f19305b.setVisibility(0);
                             placeholder.setVisibility(0);
                         }
                     }
                 }
-                SparseArray sparseArray = constraintLayout.f18759n;
+                SparseArray sparseArray = constraintLayout.f19299n;
                 sparseArray.clear();
                 sparseArray.put(0, eVar);
                 sparseArray.put(constraintLayout.getId(), eVar);
-                for (int i46 = 0; i46 < childCount3; i46++) {
-                    View childAt4 = constraintLayout.getChildAt(i46);
+                for (int i45 = 0; i45 < childCount3; i45++) {
+                    View childAt4 = constraintLayout.getChildAt(i45);
                     sparseArray.put(childAt4.getId(), constraintLayout.i(childAt4));
                 }
-                for (int i47 = 0; i47 < childCount3; i47++) {
-                    View childAt5 = constraintLayout.getChildAt(i47);
-                    p018b2.d dVarI2 = constraintLayout.i(childAt5);
+                for (int i46 = 0; i46 < childCount3; i46++) {
+                    View childAt5 = constraintLayout.getChildAt(i46);
+                    p019b2.d dVarI2 = constraintLayout.i(childAt5);
                     if (dVarI2 != null) {
                         c cVar2 = (c) childAt5.getLayoutParams();
                         eVar.V(dVarI2);
                         cVar2.a();
-                        dVarI2.f20387i0 = childAt5.getVisibility();
-                        if (cVar2.f35045f0) {
-                            dVarI2.f20352G = true;
-                            dVarI2.f20387i0 = 8;
+                        dVarI2.f20939i0 = childAt5.getVisibility();
+                        if (cVar2.f34100f0) {
+                            dVarI2.f20903G = true;
+                            dVarI2.f20939i0 = 8;
                         }
-                        dVarI2.f20385h0 = childAt5;
+                        dVarI2.f20937h0 = childAt5;
                         if (childAt5 instanceof ConstraintHelper) {
-                            ((ConstraintHelper) childAt5).j(dVarI2, eVar.f20430x0);
+                            ((ConstraintHelper) childAt5).j(dVarI2, eVar.f20982x0);
                         }
-                        if (cVar2.f35041d0) {
+                        if (cVar2.f34096d0) {
                             h hVar = (h) dVarI2;
-                            int i48 = cVar2.f35059n0;
-                            int i49 = cVar2.f35061o0;
-                            float f11 = cVar2.f35063p0;
+                            int i47 = cVar2.f34114n0;
+                            int i48 = cVar2.f34116o0;
+                            float f11 = cVar2.f34118p0;
                             if (f11 == -1.0f) {
                                 b4 = -1;
-                                if (i48 != -1) {
-                                    if (i48 > -1) {
-                                        hVar.f20473s0 = -1.0f;
-                                        hVar.f20474t0 = i48;
-                                        hVar.f20475u0 = -1;
+                                if (i47 != -1) {
+                                    if (i47 > -1) {
+                                        hVar.f21025s0 = -1.0f;
+                                        hVar.f21026t0 = i47;
+                                        hVar.f21027u0 = -1;
                                     }
-                                } else if (i49 != -1) {
-                                    if (i49 > -1) {
-                                        hVar.f20473s0 = -1.0f;
-                                        hVar.f20474t0 = -1;
-                                        hVar.f20475u0 = i49;
+                                } else if (i48 != -1) {
+                                    if (i48 > -1) {
+                                        hVar.f21025s0 = -1.0f;
+                                        hVar.f21026t0 = -1;
+                                        hVar.f21027u0 = i48;
                                     }
                                 }
                             } else if (f11 > -1.0f) {
-                                hVar.f20473s0 = f11;
+                                hVar.f21025s0 = f11;
                                 b4 = -1;
-                                hVar.f20474t0 = -1;
-                                hVar.f20475u0 = -1;
+                                hVar.f21026t0 = -1;
+                                hVar.f21027u0 = -1;
                             } else {
                                 b4 = -1;
                             }
                         } else {
-                            int i50 = cVar2.f35047g0;
-                            int i51 = cVar2.f35049h0;
-                            int i52 = cVar2.f35051i0;
-                            int i53 = cVar2.f35052j0;
-                            int i54 = cVar2.f35053k0;
-                            int i55 = cVar2.f35055l0;
-                            float f12 = cVar2.f35057m0;
-                            int i56 = cVar2.f35062p;
-                            if (i56 != -1) {
-                                p018b2.d dVar12 = (p018b2.d) sparseArray.get(i56);
+                            int i49 = cVar2.f34102g0;
+                            int i50 = cVar2.f34104h0;
+                            int i51 = cVar2.f34106i0;
+                            int i52 = cVar2.f34107j0;
+                            int i53 = cVar2.f34108k0;
+                            int i54 = cVar2.f34110l0;
+                            float f12 = cVar2.f34112m0;
+                            int i55 = cVar2.f34117p;
+                            if (i55 != -1) {
+                                p019b2.d dVar12 = (p019b2.d) sparseArray.get(i55);
                                 if (dVar12 != null) {
-                                    float f13 = cVar2.f35066r;
-                                    dVarI2.w(7, 7, cVar2.f35064q, 0, dVar12);
+                                    float f13 = cVar2.f34121r;
+                                    dVarI2.w(7, 7, cVar2.f34119q, 0, dVar12);
                                     dVar10 = dVarI2;
-                                    dVar10.f20350E = f13;
+                                    dVar10.f20901E = f13;
                                 } else {
                                     dVar10 = dVarI2;
                                 }
                                 constraintLayout = this;
                                 dVar6 = dVar10;
                                 cVar = cVar2;
-                                i21 = 4;
-                                i20 = 2;
+                                i20 = 4;
+                                i19 = 2;
                             } else {
-                                if (i50 != -1) {
-                                    p018b2.d dVar13 = (p018b2.d) sparseArray.get(i50);
+                                if (i49 != -1) {
+                                    p019b2.d dVar13 = (p019b2.d) sparseArray.get(i49);
                                     if (dVar13 != null) {
                                         dVar = dVarI2;
-                                        i17 = 2;
-                                        dVar.w(2, 2, ((ViewGroup.MarginLayoutParams) cVar2).leftMargin, i54, dVar13);
+                                        i16 = 2;
+                                        dVar.w(2, 2, ((ViewGroup.MarginLayoutParams) cVar2).leftMargin, i53, dVar13);
                                     } else {
                                         dVar = dVarI2;
-                                        i17 = 2;
+                                        i16 = 2;
                                     }
                                 } else {
                                     dVar = dVarI2;
-                                    i17 = 2;
-                                    if (i51 != -1 && (dVar2 = (p018b2.d) sparseArray.get(i51)) != null) {
-                                        dVar.w(2, 4, ((ViewGroup.MarginLayoutParams) cVar2).leftMargin, i54, dVar2);
-                                        i18 = 2;
-                                        i19 = 4;
+                                    i16 = 2;
+                                    if (i50 != -1 && (dVar2 = (p019b2.d) sparseArray.get(i50)) != null) {
+                                        dVar.w(2, 4, ((ViewGroup.MarginLayoutParams) cVar2).leftMargin, i53, dVar2);
+                                        i17 = 2;
+                                        i18 = 4;
                                     }
-                                    if (i52 != -1) {
-                                        dVar9 = (p018b2.d) sparseArray.get(i52);
+                                    if (i51 != -1) {
+                                        dVar9 = (p019b2.d) sparseArray.get(i51);
                                         if (dVar9 != null) {
-                                            dVar.w(i19, i18, ((ViewGroup.MarginLayoutParams) cVar2).rightMargin, i55, dVar9);
+                                            dVar.w(i18, i17, ((ViewGroup.MarginLayoutParams) cVar2).rightMargin, i54, dVar9);
                                         }
-                                        i20 = i18;
+                                        i19 = i17;
                                     } else {
-                                        i20 = i18;
-                                        if (i53 != -1 && (dVar3 = (p018b2.d) sparseArray.get(i53)) != null) {
-                                            dVar.w(i19, i19, ((ViewGroup.MarginLayoutParams) cVar2).rightMargin, i55, dVar3);
+                                        i19 = i17;
+                                        if (i52 != -1 && (dVar3 = (p019b2.d) sparseArray.get(i52)) != null) {
+                                            dVar.w(i18, i18, ((ViewGroup.MarginLayoutParams) cVar2).rightMargin, i54, dVar3);
                                         }
                                     }
-                                    i21 = i19;
-                                    i22 = cVar2.f35050i;
-                                    if (i22 != -1) {
-                                        dVar8 = (p018b2.d) sparseArray.get(i22);
+                                    i20 = i18;
+                                    i21 = cVar2.f34105i;
+                                    if (i21 != -1) {
+                                        dVar8 = (p019b2.d) sparseArray.get(i21);
                                         if (dVar8 != null) {
-                                            i32 = 3;
-                                            dVar.w(3, 3, ((ViewGroup.MarginLayoutParams) cVar2).topMargin, cVar2.f35072x, dVar8);
+                                            i31 = 3;
+                                            dVar.w(3, 3, ((ViewGroup.MarginLayoutParams) cVar2).topMargin, cVar2.f34127x, dVar8);
                                         } else {
-                                            i32 = 3;
+                                            i31 = 3;
                                         }
-                                        i25 = i32;
-                                        i26 = 5;
-                                        i24 = -1;
+                                        i24 = i31;
+                                        i25 = 5;
+                                        i23 = -1;
                                     } else {
-                                        i23 = cVar2.j;
-                                        i24 = -1;
-                                        if (i23 != -1 || (dVar4 = (p018b2.d) sparseArray.get(i23)) == null) {
-                                            i25 = 3;
-                                            i26 = 5;
+                                        i22 = cVar2.j;
+                                        i23 = -1;
+                                        if (i22 != -1 || (dVar4 = (p019b2.d) sparseArray.get(i22)) == null) {
+                                            i24 = 3;
+                                            i25 = 5;
                                         } else {
-                                            dVar.w(3, 5, ((ViewGroup.MarginLayoutParams) cVar2).topMargin, cVar2.f35072x, dVar4);
-                                            i25 = 3;
-                                            i26 = 5;
+                                            dVar.w(3, 5, ((ViewGroup.MarginLayoutParams) cVar2).topMargin, cVar2.f34127x, dVar4);
+                                            i24 = 3;
+                                            i25 = 5;
                                         }
                                     }
-                                    i27 = cVar2.k;
-                                    if (i27 != i24) {
-                                        dVar7 = (p018b2.d) sparseArray.get(i27);
+                                    i26 = cVar2.k;
+                                    if (i26 != i23) {
+                                        dVar7 = (p019b2.d) sparseArray.get(i26);
                                         if (dVar7 != null) {
-                                            dVar.w(i26, i25, ((ViewGroup.MarginLayoutParams) cVar2).bottomMargin, cVar2.z, dVar7);
+                                            dVar.w(i25, i24, ((ViewGroup.MarginLayoutParams) cVar2).bottomMargin, cVar2.z, dVar7);
                                         }
                                     } else {
-                                        i28 = cVar2.f35054l;
-                                        if (i28 != i24 && (dVar5 = (p018b2.d) sparseArray.get(i28)) != null) {
-                                            dVar.w(i26, i26, ((ViewGroup.MarginLayoutParams) cVar2).bottomMargin, cVar2.z, dVar5);
+                                        i27 = cVar2.f34109l;
+                                        if (i27 != i23 && (dVar5 = (p019b2.d) sparseArray.get(i27)) != null) {
+                                            dVar.w(i25, i25, ((ViewGroup.MarginLayoutParams) cVar2).bottomMargin, cVar2.z, dVar5);
                                         }
                                     }
                                     cVar = cVar2;
-                                    i29 = cVar.f35056m;
-                                    if (i29 != -1) {
+                                    i28 = cVar.f34111m;
+                                    if (i28 != -1) {
                                         dVar6 = dVar;
                                         constraintLayout = this;
-                                        constraintLayout.m(dVar6, cVar, sparseArray, i29, 6);
+                                        constraintLayout.m(dVar6, cVar, sparseArray, i28, 6);
                                     } else {
-                                        i30 = cVar.f35058n;
-                                        if (i30 != -1) {
+                                        i29 = cVar.f34113n;
+                                        if (i29 != -1) {
                                             constraintLayout = this;
                                             dVar6 = dVar;
-                                            constraintLayout.m(dVar6, cVar, sparseArray, i30, 3);
+                                            constraintLayout.m(dVar6, cVar, sparseArray, i29, 3);
                                         } else {
-                                            i31 = cVar.f35060o;
+                                            i30 = cVar.f34115o;
                                             constraintLayout = this;
-                                            if (i31 != -1) {
+                                            if (i30 != -1) {
                                                 dVar6 = dVar;
-                                                constraintLayout.m(dVar6, cVar, sparseArray, i31, i26);
+                                                constraintLayout.m(dVar6, cVar, sparseArray, i30, i25);
                                             } else {
                                                 dVar6 = dVar;
                                             }
                                             if (f12 >= 0.0f) {
-                                                dVar6.f20381f0 = f12;
+                                                dVar6.f20933f0 = f12;
                                             }
-                                            f10 = cVar.f35015F;
+                                            f10 = cVar.f34069F;
                                             if (f10 >= 0.0f) {
-                                                dVar6.f20383g0 = f10;
+                                                dVar6.f20935g0 = f10;
                                             }
                                         }
                                     }
                                     if (f12 >= 0.0f) {
-                                        dVar6.f20381f0 = f12;
+                                        dVar6.f20933f0 = f12;
                                     }
-                                    f10 = cVar.f35015F;
+                                    f10 = cVar.f34069F;
                                     if (f10 >= 0.0f) {
-                                        dVar6.f20383g0 = f10;
+                                        dVar6.f20935g0 = f10;
                                     }
                                 }
-                                i18 = i17;
-                                i19 = 4;
-                                if (i52 != -1) {
-                                    dVar9 = (p018b2.d) sparseArray.get(i52);
+                                i17 = i16;
+                                i18 = 4;
+                                if (i51 != -1) {
+                                    dVar9 = (p019b2.d) sparseArray.get(i51);
                                     if (dVar9 != null) {
-                                        dVar.w(i19, i18, ((ViewGroup.MarginLayoutParams) cVar2).rightMargin, i55, dVar9);
+                                        dVar.w(i18, i17, ((ViewGroup.MarginLayoutParams) cVar2).rightMargin, i54, dVar9);
                                     }
-                                    i20 = i18;
+                                    i19 = i17;
                                 } else {
-                                    i20 = i18;
-                                    if (i53 != -1) {
-                                        dVar.w(i19, i19, ((ViewGroup.MarginLayoutParams) cVar2).rightMargin, i55, dVar3);
+                                    i19 = i17;
+                                    if (i52 != -1) {
+                                        dVar.w(i18, i18, ((ViewGroup.MarginLayoutParams) cVar2).rightMargin, i54, dVar3);
                                     }
                                 }
-                                i21 = i19;
-                                i22 = cVar2.f35050i;
-                                if (i22 != -1) {
-                                    dVar8 = (p018b2.d) sparseArray.get(i22);
+                                i20 = i18;
+                                i21 = cVar2.f34105i;
+                                if (i21 != -1) {
+                                    dVar8 = (p019b2.d) sparseArray.get(i21);
                                     if (dVar8 != null) {
-                                        i32 = 3;
-                                        dVar.w(3, 3, ((ViewGroup.MarginLayoutParams) cVar2).topMargin, cVar2.f35072x, dVar8);
+                                        i31 = 3;
+                                        dVar.w(3, 3, ((ViewGroup.MarginLayoutParams) cVar2).topMargin, cVar2.f34127x, dVar8);
                                     } else {
-                                        i32 = 3;
+                                        i31 = 3;
                                     }
-                                    i25 = i32;
-                                    i26 = 5;
-                                    i24 = -1;
+                                    i24 = i31;
+                                    i25 = 5;
+                                    i23 = -1;
                                 } else {
-                                    i23 = cVar2.j;
-                                    i24 = -1;
-                                    if (i23 != -1) {
-                                        i25 = 3;
-                                        i26 = 5;
+                                    i22 = cVar2.j;
+                                    i23 = -1;
+                                    if (i22 != -1) {
+                                        i24 = 3;
+                                        i25 = 5;
                                     } else {
-                                        i25 = 3;
-                                        i26 = 5;
+                                        i24 = 3;
+                                        i25 = 5;
                                     }
                                 }
-                                i27 = cVar2.k;
-                                if (i27 != i24) {
-                                    dVar7 = (p018b2.d) sparseArray.get(i27);
+                                i26 = cVar2.k;
+                                if (i26 != i23) {
+                                    dVar7 = (p019b2.d) sparseArray.get(i26);
                                     if (dVar7 != null) {
-                                        dVar.w(i26, i25, ((ViewGroup.MarginLayoutParams) cVar2).bottomMargin, cVar2.z, dVar7);
+                                        dVar.w(i25, i24, ((ViewGroup.MarginLayoutParams) cVar2).bottomMargin, cVar2.z, dVar7);
                                     }
                                 } else {
-                                    i28 = cVar2.f35054l;
-                                    if (i28 != i24) {
-                                        dVar.w(i26, i26, ((ViewGroup.MarginLayoutParams) cVar2).bottomMargin, cVar2.z, dVar5);
+                                    i27 = cVar2.f34109l;
+                                    if (i27 != i23) {
+                                        dVar.w(i25, i25, ((ViewGroup.MarginLayoutParams) cVar2).bottomMargin, cVar2.z, dVar5);
                                     }
                                 }
                                 cVar = cVar2;
-                                i29 = cVar.f35056m;
-                                if (i29 != -1) {
+                                i28 = cVar.f34111m;
+                                if (i28 != -1) {
                                     dVar6 = dVar;
                                     constraintLayout = this;
-                                    constraintLayout.m(dVar6, cVar, sparseArray, i29, 6);
+                                    constraintLayout.m(dVar6, cVar, sparseArray, i28, 6);
                                 } else {
-                                    i30 = cVar.f35058n;
-                                    if (i30 != -1) {
+                                    i29 = cVar.f34113n;
+                                    if (i29 != -1) {
                                         constraintLayout = this;
                                         dVar6 = dVar;
-                                        constraintLayout.m(dVar6, cVar, sparseArray, i30, 3);
+                                        constraintLayout.m(dVar6, cVar, sparseArray, i29, 3);
                                     } else {
-                                        i31 = cVar.f35060o;
+                                        i30 = cVar.f34115o;
                                         constraintLayout = this;
-                                        if (i31 != -1) {
+                                        if (i30 != -1) {
                                             dVar6 = dVar;
-                                            constraintLayout.m(dVar6, cVar, sparseArray, i31, i26);
+                                            constraintLayout.m(dVar6, cVar, sparseArray, i30, i25);
                                         } else {
                                             dVar6 = dVar;
                                         }
                                         if (f12 >= 0.0f) {
-                                            dVar6.f20381f0 = f12;
+                                            dVar6.f20933f0 = f12;
                                         }
-                                        f10 = cVar.f35015F;
+                                        f10 = cVar.f34069F;
                                         if (f10 >= 0.0f) {
-                                            dVar6.f20383g0 = f10;
+                                            dVar6.f20935g0 = f10;
                                         }
                                     }
                                 }
                                 if (f12 >= 0.0f) {
-                                    dVar6.f20381f0 = f12;
+                                    dVar6.f20933f0 = f12;
                                 }
-                                f10 = cVar.f35015F;
+                                f10 = cVar.f34069F;
                                 if (f10 >= 0.0f) {
-                                    dVar6.f20383g0 = f10;
+                                    dVar6.f20935g0 = f10;
                                 }
                             }
-                            if (zIsInEditMode && ((i34 = cVar.f35027T) != -1 || cVar.f35028U != -1)) {
-                                int i57 = cVar.f35028U;
-                                dVar6.f20371a0 = i34;
-                                dVar6.f20373b0 = i57;
+                            if (zIsInEditMode && ((i33 = cVar.f34082T) != -1 || cVar.f34083U != -1)) {
+                                int i56 = cVar.f34083U;
+                                dVar6.f20923a0 = i33;
+                                dVar6.f20925b0 = i56;
                             }
-                            if (cVar.f35035a0) {
+                            if (cVar.f34090a0) {
                                 dVar6.O(1);
                                 dVar6.S(((ViewGroup.MarginLayoutParams) cVar).width);
                                 if (((ViewGroup.MarginLayoutParams) cVar).width == -2) {
                                     dVar6.O(2);
                                 }
                             } else if (((ViewGroup.MarginLayoutParams) cVar).width == -1) {
-                                if (cVar.f35030W) {
+                                if (cVar.f34085W) {
                                     dVar6.O(3);
                                 } else {
                                     dVar6.O(4);
                                 }
-                                dVar6.j(i20).f20343g = ((ViewGroup.MarginLayoutParams) cVar).leftMargin;
-                                dVar6.j(i21).f20343g = ((ViewGroup.MarginLayoutParams) cVar).rightMargin;
+                                dVar6.j(i19).f20894g = ((ViewGroup.MarginLayoutParams) cVar).leftMargin;
+                                dVar6.j(i20).f20894g = ((ViewGroup.MarginLayoutParams) cVar).rightMargin;
                             } else {
                                 dVar6.O(3);
                                 dVar6.S(0);
                             }
-                            if (cVar.f35037b0) {
+                            if (cVar.f34092b0) {
                                 dVar6.Q(1);
                                 dVar6.N(((ViewGroup.MarginLayoutParams) cVar).height);
                                 if (((ViewGroup.MarginLayoutParams) cVar).height == -2) {
                                     dVar6.Q(2);
                                 }
-                                dVar6.K(cVar.f35016G);
-                                float f14 = cVar.f35017H;
-                                float[] fArr = dVar6.f20393m0;
+                                dVar6.K(cVar.f34070G);
+                                float f14 = cVar.f34071H;
+                                float[] fArr = dVar6.f20945m0;
                                 fArr[0] = f14;
-                                fArr[1] = cVar.f35018I;
-                                dVar6.f20389k0 = cVar.J;
-                                dVar6.f20391l0 = cVar.f35019K;
-                                i33 = cVar.f35033Z;
-                                if (i33 >= 0 && i33 <= 3) {
-                                    dVar6.f20402r = i33;
+                                fArr[1] = cVar.f34072I;
+                                dVar6.f20941k0 = cVar.J;
+                                dVar6.f20943l0 = cVar.f34073K;
+                                i32 = cVar.f34088Z;
+                                if (i32 >= 0 && i32 <= 3) {
+                                    dVar6.f20954r = i32;
                                 }
-                                dVar6.P(cVar.f35020L, cVar.f35022N, cVar.f35024P, cVar.f35026R);
-                                dVar6.R(cVar.f35021M, cVar.f35023O, cVar.f35025Q, cVar.S);
+                                dVar6.P(cVar.f34074L, cVar.f34076N, cVar.f34078P, cVar.f34080R);
+                                dVar6.R(cVar.f34075M, cVar.f34077O, cVar.f34079Q, cVar.f34081S);
                             } else if (((ViewGroup.MarginLayoutParams) cVar).height == -1) {
-                                if (cVar.f35031X) {
+                                if (cVar.f34086X) {
                                     dVar6.Q(3);
                                 } else {
                                     dVar6.Q(4);
                                 }
-                                dVar6.j(3).f20343g = ((ViewGroup.MarginLayoutParams) cVar).topMargin;
-                                dVar6.j(5).f20343g = ((ViewGroup.MarginLayoutParams) cVar).bottomMargin;
+                                dVar6.j(3).f20894g = ((ViewGroup.MarginLayoutParams) cVar).topMargin;
+                                dVar6.j(5).f20894g = ((ViewGroup.MarginLayoutParams) cVar).bottomMargin;
                             } else {
                                 dVar6.Q(3);
                                 dVar6.N(0);
                             }
-                            dVar6.K(cVar.f35016G);
-                            float f15 = cVar.f35017H;
-                            float[] fArr2 = dVar6.f20393m0;
+                            dVar6.K(cVar.f34070G);
+                            float f15 = cVar.f34071H;
+                            float[] fArr2 = dVar6.f20945m0;
                             fArr2[0] = f15;
-                            fArr2[1] = cVar.f35018I;
-                            dVar6.f20389k0 = cVar.J;
-                            dVar6.f20391l0 = cVar.f35019K;
-                            i33 = cVar.f35033Z;
-                            if (i33 >= 0) {
-                                dVar6.f20402r = i33;
+                            fArr2[1] = cVar.f34072I;
+                            dVar6.f20941k0 = cVar.J;
+                            dVar6.f20943l0 = cVar.f34073K;
+                            i32 = cVar.f34088Z;
+                            if (i32 >= 0) {
+                                dVar6.f20954r = i32;
                             }
-                            dVar6.P(cVar.f35020L, cVar.f35022N, cVar.f35024P, cVar.f35026R);
-                            dVar6.R(cVar.f35021M, cVar.f35023O, cVar.f35025Q, cVar.S);
+                            dVar6.P(cVar.f34074L, cVar.f34076N, cVar.f34078P, cVar.f34080R);
+                            dVar6.R(cVar.f34075M, cVar.f34077O, cVar.f34079Q, cVar.f34081S);
                         }
                     }
                 }
             }
             if (objArr != false) {
-                eVar.f20426t0.q(eVar);
+                eVar.f20978t0.c0(eVar);
             }
         }
-        int i58 = constraintLayout.f18756i;
-        int mode = View.MeasureSpec.getMode(i10);
-        int size2 = View.MeasureSpec.getSize(i10);
-        int mode2 = View.MeasureSpec.getMode(i11);
-        int size3 = View.MeasureSpec.getSize(i11);
+        int i57 = constraintLayout.f19296i;
+        int mode = View.MeasureSpec.getMode(i7);
+        int size2 = View.MeasureSpec.getSize(i7);
+        int mode2 = View.MeasureSpec.getMode(i10);
+        int size3 = View.MeasureSpec.getSize(i10);
         int iMax3 = Math.max(0, constraintLayout.getPaddingTop());
         int iMax4 = Math.max(0, constraintLayout.getPaddingBottom());
-        int i59 = iMax3 + iMax4;
+        int i58 = iMax3 + iMax4;
         int paddingWidth = constraintLayout.getPaddingWidth();
-        d dVar14 = constraintLayout.f18760o;
-        dVar14.f35075b = iMax3;
-        dVar14.f35076c = iMax4;
-        dVar14.f35077d = paddingWidth;
-        dVar14.f35078e = i59;
-        dVar14.f35079f = i10;
-        dVar14.f35080g = i11;
+        d dVar14 = constraintLayout.f19300o;
+        dVar14.f34130b = iMax3;
+        dVar14.f34131c = iMax4;
+        dVar14.f34132d = paddingWidth;
+        dVar14.f34133e = i58;
+        dVar14.f34134f = i7;
+        dVar14.f34135g = i10;
         int iMax5 = Math.max(0, constraintLayout.getPaddingStart());
         int iMax6 = Math.max(0, constraintLayout.getPaddingEnd());
         if (iMax5 <= 0 && iMax6 <= 0) {
@@ -993,111 +993,111 @@ public class ConstraintLayout extends ViewGroup {
         } else if (constraintLayout.k()) {
             iMax5 = iMax6;
         }
-        int i60 = size2 - paddingWidth;
-        int i61 = size3 - i59;
-        int i62 = dVar14.f35078e;
-        int i63 = dVar14.f35077d;
+        int i59 = size2 - paddingWidth;
+        int i60 = size3 - i58;
+        int i61 = dVar14.f34133e;
+        int i62 = dVar14.f34132d;
         int childCount4 = constraintLayout.getChildCount();
         if (mode == Integer.MIN_VALUE) {
-            i12 = i62;
+            i11 = i61;
             if (childCount4 == 0) {
-                iMax = Math.max(0, constraintLayout.f18751d);
+                iMax = Math.max(0, constraintLayout.f19291d);
             } else {
-                iMax = i60;
+                iMax = i59;
             }
-            i13 = 2;
-            i14 = Integer.MIN_VALUE;
+            i12 = 2;
+            i13 = Integer.MIN_VALUE;
         } else if (mode == 0) {
             if (childCount4 == 0) {
-                i12 = i62;
-                iMax = Math.max(0, constraintLayout.f18751d);
+                i11 = i61;
+                iMax = Math.max(0, constraintLayout.f19291d);
             } else {
-                i12 = i62;
+                i11 = i61;
                 iMax = 0;
             }
-            i13 = 2;
-            i14 = Integer.MIN_VALUE;
+            i12 = 2;
+            i13 = Integer.MIN_VALUE;
         } else if (mode != 1073741824) {
-            i12 = i62;
+            i11 = i61;
             iMax3 = iMax3;
-            i13 = 1;
-            i14 = Integer.MIN_VALUE;
+            i12 = 1;
+            i13 = Integer.MIN_VALUE;
             iMax = 0;
         } else {
-            iMax = Math.min(constraintLayout.f18753f - i63, i60);
-            i12 = i62;
+            iMax = Math.min(constraintLayout.f19293f - i62, i59);
+            i11 = i61;
             iMax3 = iMax3;
-            i13 = 1;
-            i14 = Integer.MIN_VALUE;
+            i12 = 1;
+            i13 = Integer.MIN_VALUE;
         }
-        if (mode2 == i14) {
+        if (mode2 == i13) {
             if (childCount4 == 0) {
-                iMax2 = Math.max(0, constraintLayout.f18752e);
-                i15 = i61;
+                iMax2 = Math.max(0, constraintLayout.f19292e);
+                i14 = i60;
             } else {
-                iMax2 = i61;
-                i15 = iMax2;
+                iMax2 = i60;
+                i14 = iMax2;
             }
-            i16 = 2;
+            i15 = 2;
         } else if (mode2 == 0) {
             if (childCount4 == 0) {
-                i15 = i61;
-                iMax2 = Math.max(0, constraintLayout.f18752e);
+                i14 = i60;
+                iMax2 = Math.max(0, constraintLayout.f19292e);
             } else {
                 iMax2 = 0;
-                i15 = i61;
+                i14 = i60;
             }
-            i16 = 2;
+            i15 = 2;
         } else if (mode2 != 1073741824) {
-            i15 = i61;
-            i16 = 1;
+            i14 = i60;
+            i15 = 1;
             iMax2 = 0;
         } else {
-            i15 = i61;
-            iMax2 = Math.min(constraintLayout.f18754g - i12, i61);
-            i16 = 1;
+            i14 = i60;
+            iMax2 = Math.min(constraintLayout.f19294g - i11, i60);
+            i15 = 1;
         }
         if (iMax == eVar.r() && iMax2 == eVar.l()) {
             z = true;
         } else {
             z = true;
-            eVar.f20427u0.f14349c = true;
+            eVar.f20979u0.f15230c = true;
         }
-        eVar.f20371a0 = 0;
-        eVar.f20373b0 = 0;
+        eVar.f20923a0 = 0;
+        eVar.f20925b0 = 0;
         boolean z2 = z;
-        int i64 = constraintLayout.f18753f - i63;
-        int[] iArr = eVar.f20349D;
-        iArr[0] = i64;
-        iArr[z2 ? 1 : 0] = constraintLayout.f18754g - i12;
-        eVar.f20377d0 = 0;
-        eVar.f20379e0 = 0;
-        eVar.O(i13);
+        int i63 = constraintLayout.f19293f - i62;
+        int[] iArr = eVar.f20900D;
+        iArr[0] = i63;
+        iArr[z2 ? 1 : 0] = constraintLayout.f19294g - i11;
+        eVar.f20929d0 = 0;
+        eVar.f20931e0 = 0;
+        eVar.O(i12);
         eVar.S(iMax);
-        eVar.Q(i16);
+        eVar.Q(i15);
         eVar.N(iMax2);
-        int i65 = constraintLayout.f18751d - i63;
+        int i64 = constraintLayout.f19291d - i62;
+        if (i64 < 0) {
+            eVar.f20929d0 = 0;
+        } else {
+            eVar.f20929d0 = i64;
+        }
+        int i65 = constraintLayout.f19292e - i11;
         if (i65 < 0) {
-            eVar.f20377d0 = 0;
+            eVar.f20931e0 = 0;
         } else {
-            eVar.f20377d0 = i65;
+            eVar.f20931e0 = i65;
         }
-        int i66 = constraintLayout.f18752e - i12;
-        if (i66 < 0) {
-            eVar.f20379e0 = 0;
-        } else {
-            eVar.f20379e0 = i66;
-        }
-        eVar.a0(i58, mode, i60, mode2, i15, iMax5, iMax3);
+        eVar.a0(i57, mode, i59, mode2, i14, iMax5, iMax3);
         int iR = eVar.r();
         int iL = eVar.l();
-        boolean z10 = eVar.f20417G0;
-        boolean z11 = eVar.f20418H0;
-        int i67 = dVar14.f35078e;
-        int iResolveSizeAndState = View.resolveSizeAndState(iR + dVar14.f35077d, i10, 0);
-        int iResolveSizeAndState2 = View.resolveSizeAndState(iL + i67, i11, 0) & 16777215;
-        int iMin = Math.min(constraintLayout.f18753f, iResolveSizeAndState & 16777215);
-        int iMin2 = Math.min(constraintLayout.f18754g, iResolveSizeAndState2);
+        boolean z10 = eVar.f20969G0;
+        boolean z11 = eVar.f20970H0;
+        int i66 = dVar14.f34133e;
+        int iResolveSizeAndState = View.resolveSizeAndState(iR + dVar14.f34132d, i7, 0);
+        int iResolveSizeAndState2 = View.resolveSizeAndState(iL + i66, i10, 0) & 16777215;
+        int iMin = Math.min(constraintLayout.f19293f, iResolveSizeAndState & 16777215);
+        int iMin2 = Math.min(constraintLayout.f19294g, iResolveSizeAndState2);
         if (z10) {
             iMin |= 16777216;
         }
@@ -1110,41 +1110,41 @@ public class ConstraintLayout extends ViewGroup {
     @Override // android.view.ViewGroup
     public void onViewAdded(View view) {
         super.onViewAdded(view);
-        p018b2.d dVarI = i(view);
+        p019b2.d dVarI = i(view);
         if ((view instanceof Guideline) && !(dVarI instanceof h)) {
             c cVar = (c) view.getLayoutParams();
             h hVar = new h();
-            cVar.f35065q0 = hVar;
-            cVar.f35041d0 = true;
-            hVar.W(cVar.f35029V);
+            cVar.f34120q0 = hVar;
+            cVar.f34096d0 = true;
+            hVar.W(cVar.f34084V);
         }
         if (view instanceof ConstraintHelper) {
             ConstraintHelper constraintHelper = (ConstraintHelper) view;
             constraintHelper.m();
-            ((c) view.getLayoutParams()).f35043e0 = true;
-            ArrayList arrayList = this.f18749b;
+            ((c) view.getLayoutParams()).f34098e0 = true;
+            ArrayList arrayList = this.f19289b;
             if (!arrayList.contains(constraintHelper)) {
                 arrayList.add(constraintHelper);
             }
         }
-        this.f18748a.put(view.getId(), view);
-        this.f18755h = true;
+        this.f19288a.put(view.getId(), view);
+        this.f19295h = true;
     }
 
     @Override // android.view.ViewGroup
     public void onViewRemoved(View view) {
         super.onViewRemoved(view);
-        this.f18748a.remove(view.getId());
-        p018b2.d dVarI = i(view);
-        this.f18750c.f20425s0.remove(dVarI);
+        this.f19288a.remove(view.getId());
+        p019b2.d dVarI = i(view);
+        this.f19290c.f20977s0.remove(dVarI);
         dVarI.D();
-        this.f18749b.remove(view);
-        this.f18755h = true;
+        this.f19289b.remove(view);
+        this.f19295h = true;
     }
 
     @Override // android.view.View, android.view.ViewParent
     public void requestLayout() {
-        this.f18755h = true;
+        this.f19295h = true;
         super.requestLayout();
     }
 
@@ -1153,43 +1153,43 @@ public class ConstraintLayout extends ViewGroup {
     }
 
     @Override // android.view.View
-    public void setId(int i10) {
-        int id2 = getId();
-        SparseArray sparseArray = this.f18748a;
-        sparseArray.remove(id2);
-        super.setId(i10);
+    public void setId(int i7) {
+        int id = getId();
+        SparseArray sparseArray = this.f19288a;
+        sparseArray.remove(id);
+        super.setId(i7);
         sparseArray.put(getId(), this);
     }
 
-    public void setMaxHeight(int i10) {
-        if (i10 == this.f18754g) {
+    public void setMaxHeight(int i7) {
+        if (i7 == this.f19294g) {
             return;
         }
-        this.f18754g = i10;
+        this.f19294g = i7;
         requestLayout();
     }
 
-    public void setMaxWidth(int i10) {
-        if (i10 == this.f18753f) {
+    public void setMaxWidth(int i7) {
+        if (i7 == this.f19293f) {
             return;
         }
-        this.f18753f = i10;
+        this.f19293f = i7;
         requestLayout();
     }
 
-    public void setMinHeight(int i10) {
-        if (i10 == this.f18752e) {
+    public void setMinHeight(int i7) {
+        if (i7 == this.f19292e) {
             return;
         }
-        this.f18752e = i10;
+        this.f19292e = i7;
         requestLayout();
     }
 
-    public void setMinWidth(int i10) {
-        if (i10 == this.f18751d) {
+    public void setMinWidth(int i7) {
+        if (i7 == this.f19291d) {
             return;
         }
-        this.f18751d = i10;
+        this.f19291d = i7;
         requestLayout();
     }
 
@@ -1200,11 +1200,11 @@ public class ConstraintLayout extends ViewGroup {
         }
     }
 
-    public void setOptimizationLevel(int i10) {
-        this.f18756i = i10;
-        e eVar = this.f18750c;
-        eVar.f20416F0 = i10;
-        U1.c.f13205q = eVar.c0(WXMediaMessage.TITLE_LENGTH_LIMIT);
+    public void setOptimizationLevel(int i7) {
+        this.f19296i = i7;
+        e eVar = this.f19290c;
+        eVar.f20968F0 = i7;
+        U1.c.f13699q = eVar.c0(WXMediaMessage.TITLE_LENGTH_LIMIT);
     }
 
     @Override // android.view.ViewGroup
@@ -1219,45 +1219,45 @@ public class ConstraintLayout extends ViewGroup {
 
     public ConstraintLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        this.f18748a = new SparseArray();
-        this.f18749b = new ArrayList(4);
-        this.f18750c = new e();
-        this.f18751d = 0;
-        this.f18752e = 0;
-        this.f18753f = NetworkUtil.UNAVAILABLE;
-        this.f18754g = NetworkUtil.UNAVAILABLE;
-        this.f18755h = true;
-        this.f18756i = 257;
+        this.f19288a = new SparseArray();
+        this.f19289b = new ArrayList(4);
+        this.f19290c = new e();
+        this.f19291d = 0;
+        this.f19292e = 0;
+        this.f19293f = NetworkUtil.UNAVAILABLE;
+        this.f19294g = NetworkUtil.UNAVAILABLE;
+        this.f19295h = true;
+        this.f19296i = 257;
         this.j = null;
         this.k = null;
-        this.f18757l = -1;
-        this.f18758m = new HashMap();
-        this.f18759n = new SparseArray();
-        this.f18760o = new d(this, this);
-        this.f18761p = 0;
-        this.f18762q = 0;
+        this.f19297l = -1;
+        this.f19298m = new HashMap();
+        this.f19299n = new SparseArray();
+        this.f19300o = new d(this, this);
+        this.f19301p = 0;
+        this.f19302q = 0;
         j(attributeSet, 0);
     }
 
-    public ConstraintLayout(Context context, AttributeSet attributeSet, int i10) {
-        super(context, attributeSet, i10);
-        this.f18748a = new SparseArray();
-        this.f18749b = new ArrayList(4);
-        this.f18750c = new e();
-        this.f18751d = 0;
-        this.f18752e = 0;
-        this.f18753f = NetworkUtil.UNAVAILABLE;
-        this.f18754g = NetworkUtil.UNAVAILABLE;
-        this.f18755h = true;
-        this.f18756i = 257;
+    public ConstraintLayout(Context context, AttributeSet attributeSet, int i7) {
+        super(context, attributeSet, i7);
+        this.f19288a = new SparseArray();
+        this.f19289b = new ArrayList(4);
+        this.f19290c = new e();
+        this.f19291d = 0;
+        this.f19292e = 0;
+        this.f19293f = NetworkUtil.UNAVAILABLE;
+        this.f19294g = NetworkUtil.UNAVAILABLE;
+        this.f19295h = true;
+        this.f19296i = 257;
         this.j = null;
         this.k = null;
-        this.f18757l = -1;
-        this.f18758m = new HashMap();
-        this.f18759n = new SparseArray();
-        this.f18760o = new d(this, this);
-        this.f18761p = 0;
-        this.f18762q = 0;
-        j(attributeSet, i10);
+        this.f19297l = -1;
+        this.f19298m = new HashMap();
+        this.f19299n = new SparseArray();
+        this.f19300o = new d(this, this);
+        this.f19301p = 0;
+        this.f19302q = 0;
+        j(attributeSet, i7);
     }
 }

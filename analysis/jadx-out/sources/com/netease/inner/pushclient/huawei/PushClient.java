@@ -16,15 +16,14 @@ import com.netease.push.utils.PushLog;
 import java.io.InputStream;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
-import p151k7.a;
+import p150k7.a;
 import p209o7.d;
 import p209o7.e;
 import p209o7.g;
-import p225p7.b;
-import p225p7.c;
+import p223p7.b;
+import p223p7.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PushClient {
     private static final String TAG = "NGPush_HuaweiPushClient";
@@ -55,15 +54,15 @@ public class PushClient {
         d dVar = new d() { // from class: com.netease.inner.pushclient.huawei.PushClient.3
             @Override // p209o7.d
             public void onSuccess(AAIDResult aAIDResult) {
-                String id2 = aAIDResult.getId();
-                PushLog.d(PushClient.TAG, "aaId:" + id2);
+                String id = aAIDResult.getId();
+                PushLog.d(PushClient.TAG, "aaId:" + id);
             }
         };
         c cVar = (c) aaid;
         cVar.getClass();
-        g gVar = g.f42773c;
-        cVar.d(new b(gVar.f42775b, dVar));
-        ((c) aaid).d(new b(gVar.f42775b, new p209o7.c() { // from class: com.netease.inner.pushclient.huawei.PushClient.2
+        g gVar = g.f43172c;
+        cVar.d(new b(gVar.f43174b, dVar));
+        ((c) aaid).d(new b(gVar.f43174b, new p209o7.c() { // from class: com.netease.inner.pushclient.huawei.PushClient.2
             @Override // p209o7.c
             public void onFailure(Exception exc) {
                 PushLog.d(PushClient.TAG, "getAAID failed");
@@ -80,9 +79,9 @@ public class PushClient {
         String string = "";
         for (String str : extras.keySet()) {
             String str2 = TAG;
-            StringBuilder sbK = c0.k("extras key=", str, "extras value=");
-            sbK.append(extras.get(str));
-            PushLog.d(str2, sbK.toString());
+            StringBuilder sbJ = com.meizu.cloud.pushsdk.handler.e.j("extras key=", str, "extras value=");
+            sbJ.append(extras.get(str));
+            PushLog.d(str2, sbJ.toString());
             try {
                 jSONObject.put(str, extras.get(str));
                 if ("reqid".equals(str)) {
@@ -108,8 +107,8 @@ public class PushClient {
             public void run() {
                 try {
                     PushLog.d(PushClient.TAG, "HUAWE init");
-                    ((p167l7.c) a.c(context)).f41074e = new p151k7.d(context) { // from class: com.netease.inner.pushclient.huawei.PushClient.1.1
-                        @Override // p151k7.d
+                    ((p166l7.c) a.c(context)).f40801e = new p150k7.d(context) { // from class: com.netease.inner.pushclient.huawei.PushClient.1.1
+                        @Override // p150k7.d
                         public InputStream get(Context context2) {
                             return null;
                         }

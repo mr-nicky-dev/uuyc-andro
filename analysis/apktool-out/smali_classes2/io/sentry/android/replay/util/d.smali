@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/replay/util/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -19,7 +19,7 @@
 
     .line 2
     .line 3
-    invoke-static {p0, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -78,7 +78,7 @@
 
     .line 31
     :cond_0
-    new-instance p0, LK4/a;
+    new-instance p0, LAe/g;
 
     .line 32
     .line 33
@@ -91,7 +91,7 @@
 
     .line 37
     :cond_1
-    invoke-static {}, LC0/r;->p()Ljava/lang/String;
+    invoke-static {}, LC0/s;->p()Ljava/lang/String;
 
     .line 38
     .line 39
@@ -104,7 +104,7 @@
 
     .line 42
     .line 43
-    invoke-static {p0, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 44
     .line 45

@@ -3,85 +3,85 @@ package io.sentry.android.core;
 import android.app.Activity;
 import android.app.Application;
 import android.os.Bundle;
-import io.sentry.C2057e;
-import io.sentry.C2109q;
-import io.sentry.C2125v1;
-import io.sentry.InterfaceC2097o0;
+import io.sentry.C2060e;
+import io.sentry.C2112q;
+import io.sentry.C2128v1;
+import io.sentry.InterfaceC2100o0;
 import io.sentry.U1;
 import io.sentry.o2;
 import java.io.Closeable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class ActivityBreadcrumbsIntegration implements InterfaceC2097o0, Closeable, Application.ActivityLifecycleCallbacks {
+public final class ActivityBreadcrumbsIntegration implements InterfaceC2100o0, Closeable, Application.ActivityLifecycleCallbacks {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Application f37989a;
+    public final Application f38281a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public C2125v1 f37990b;
+    public C2128v1 f38282b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f37991c;
+    public boolean f38283c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final io.sentry.util.a f37992d = new io.sentry.util.a();
+    public final io.sentry.util.a f38284d = new io.sentry.util.a();
 
     public ActivityBreadcrumbsIntegration(Application application) {
-        this.f37989a = application;
+        this.f38281a = application;
     }
 
     public final void c(Activity activity, String str) {
-        if (this.f37990b == null) {
+        if (this.f38282b == null) {
             return;
         }
-        C2057e c2057e = new C2057e();
-        c2057e.f38714e = "navigation";
-        c2057e.b(str, "state");
-        c2057e.b(activity.getClass().getSimpleName(), "screen");
-        c2057e.f38716g = "ui.lifecycle";
-        c2057e.f38718i = U1.INFO;
+        C2060e c2060e = new C2060e();
+        c2060e.f39005e = "navigation";
+        c2060e.b(str, "state");
+        c2060e.b(activity.getClass().getSimpleName(), "screen");
+        c2060e.f39007g = "ui.lifecycle";
+        c2060e.f39009i = U1.INFO;
         io.sentry.G g10 = new io.sentry.G();
         g10.c(activity, "android:activity");
-        this.f37990b.d(c2057e, g10);
+        this.f38282b.d(c2060e, g10);
     }
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
     public final void close() {
-        if (this.f37991c) {
-            this.f37989a.unregisterActivityLifecycleCallbacks(this);
-            C2125v1 c2125v1 = this.f37990b;
-            if (c2125v1 != null) {
-                c2125v1.h().getLogger().l(U1.DEBUG, "ActivityBreadcrumbsIntegration removed.", new Object[0]);
+        if (this.f38283c) {
+            this.f38281a.unregisterActivityLifecycleCallbacks(this);
+            C2128v1 c2128v1 = this.f38282b;
+            if (c2128v1 != null) {
+                c2128v1.h().getLogger().k(U1.DEBUG, "ActivityBreadcrumbsIntegration removed.", new Object[0]);
             }
         }
     }
 
-    @Override // io.sentry.InterfaceC2097o0
-    public final void j(o2 o2Var) {
+    @Override // io.sentry.InterfaceC2100o0
+    public final void i(o2 o2Var) {
         SentryAndroidOptions sentryAndroidOptions = o2Var instanceof SentryAndroidOptions ? (SentryAndroidOptions) o2Var : null;
-        p000a.a.y(sentryAndroidOptions, "SentryAndroidOptions is required");
-        this.f37990b = C2125v1.f39257a;
-        this.f37991c = sentryAndroidOptions.isEnableActivityLifecycleBreadcrumbs();
+        p121i1.c.R(sentryAndroidOptions, "SentryAndroidOptions is required");
+        this.f38282b = C2128v1.f39548a;
+        this.f38283c = sentryAndroidOptions.isEnableActivityLifecycleBreadcrumbs();
         io.sentry.S logger = o2Var.getLogger();
         U1 u10 = U1.DEBUG;
-        logger.l(u10, "ActivityBreadcrumbsIntegration enabled: %s", Boolean.valueOf(this.f37991c));
-        if (this.f37991c) {
-            this.f37989a.registerActivityLifecycleCallbacks(this);
-            o2Var.getLogger().l(u10, "ActivityBreadcrumbIntegration installed.", new Object[0]);
-            Z4.a.p("ActivityBreadcrumbs");
+        logger.k(u10, "ActivityBreadcrumbsIntegration enabled: %s", Boolean.valueOf(this.f38283c));
+        if (this.f38283c) {
+            this.f38281a.registerActivityLifecycleCallbacks(this);
+            o2Var.getLogger().k(u10, "ActivityBreadcrumbIntegration installed.", new Object[0]);
+            p086fb.a.e("ActivityBreadcrumbs");
         }
     }
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityCreated(Activity activity, Bundle bundle) {
-        C2109q c2109qA = this.f37992d.a();
+        C2112q c2112qA = this.f38284d.a();
         try {
             c(activity, "created");
-            c2109qA.close();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -91,13 +91,13 @@ public final class ActivityBreadcrumbsIntegration implements InterfaceC2097o0, C
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityDestroyed(Activity activity) {
-        C2109q c2109qA = this.f37992d.a();
+        C2112q c2112qA = this.f38284d.a();
         try {
             c(activity, "destroyed");
-            c2109qA.close();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -107,13 +107,13 @@ public final class ActivityBreadcrumbsIntegration implements InterfaceC2097o0, C
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityPaused(Activity activity) {
-        C2109q c2109qA = this.f37992d.a();
+        C2112q c2112qA = this.f38284d.a();
         try {
             c(activity, "paused");
-            c2109qA.close();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -123,13 +123,13 @@ public final class ActivityBreadcrumbsIntegration implements InterfaceC2097o0, C
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityResumed(Activity activity) {
-        C2109q c2109qA = this.f37992d.a();
+        C2112q c2112qA = this.f38284d.a();
         try {
             c(activity, "resumed");
-            c2109qA.close();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -139,13 +139,13 @@ public final class ActivityBreadcrumbsIntegration implements InterfaceC2097o0, C
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivitySaveInstanceState(Activity activity, Bundle bundle) {
-        C2109q c2109qA = this.f37992d.a();
+        C2112q c2112qA = this.f38284d.a();
         try {
             c(activity, "saveInstanceState");
-            c2109qA.close();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -155,13 +155,13 @@ public final class ActivityBreadcrumbsIntegration implements InterfaceC2097o0, C
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityStarted(Activity activity) {
-        C2109q c2109qA = this.f37992d.a();
+        C2112q c2112qA = this.f38284d.a();
         try {
             c(activity, "started");
-            c2109qA.close();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -171,13 +171,13 @@ public final class ActivityBreadcrumbsIntegration implements InterfaceC2097o0, C
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityStopped(Activity activity) {
-        C2109q c2109qA = this.f37992d.a();
+        C2112q c2112qA = this.f38284d.a();
         try {
             c(activity, "stopped");
-            c2109qA.close();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }

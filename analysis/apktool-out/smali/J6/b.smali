@@ -1,16 +1,16 @@
 .class public final LJ6/b;
 .super Lm2/b;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic h:Ldb/a;
+.field public final synthetic h:Li1/c;
 
 .field public final synthetic i:LJ6/d;
 
 
 # direct methods
-.method public constructor <init>(LJ6/d;Ldb/a;)V
+.method public constructor <init>(LJ6/d;Li1/c;)V
     .locals 0
 
     .line 1
@@ -23,7 +23,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, LJ6/b;->h:Ldb/a;
+    iput-object p2, p0, LJ6/b;->h:Li1/c;
 
     .line 7
     .line 8
@@ -47,11 +47,11 @@
 
     .line 5
     .line 6
-    iget-object v0, p0, LJ6/b;->h:Ldb/a;
+    iget-object v0, p0, LJ6/b;->h:Li1/c;
 
     .line 7
     .line 8
-    invoke-virtual {v0, p1}, Ldb/a;->G(I)V
+    invoke-virtual {v0, p1}, Li1/c;->N(I)V
 
     .line 9
     .line 10
@@ -97,11 +97,11 @@
     const/4 v0, 0x0
 
     .line 17
-    iget-object v1, p0, LJ6/b;->h:Ldb/a;
+    iget-object v1, p0, LJ6/b;->h:Li1/c;
 
     .line 18
     .line 19
-    invoke-virtual {v1, p1, v0}, Ldb/a;->H(Landroid/graphics/Typeface;Z)V
+    invoke-virtual {v1, p1, v0}, Li1/c;->O(Landroid/graphics/Typeface;Z)V
 
     .line 20
     .line 21

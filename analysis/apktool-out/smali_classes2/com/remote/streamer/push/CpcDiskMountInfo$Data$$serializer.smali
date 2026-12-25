@@ -1,12 +1,15 @@
 .class public final synthetic Lcom/remote/streamer/push/CpcDiskMountInfo$Data$$serializer;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LAf/z;
+.implements LCf/z;
 
 
 # annotations
+.annotation runtime LAe/c;
+.end annotation
+
 .annotation system Ldalvik/annotation/EnclosingClass;
     value = Lcom/remote/streamer/push/CpcDiskMountInfo$Data;
 .end annotation
@@ -19,11 +22,8 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "LAf/z;"
+        "LCf/z;"
     }
-.end annotation
-
-.annotation runtime Lye/c;
 .end annotation
 
 
@@ -32,7 +32,7 @@
 
 .field public static final INSTANCE:Lcom/remote/streamer/push/CpcDiskMountInfo$Data$$serializer;
 
-.field private static final descriptor:Lyf/g;
+.field private static final descriptor:LAf/g;
 
 
 # direct methods
@@ -61,7 +61,7 @@
 
     .line 11
     .line 12
-    new-instance v1, LAf/V;
+    new-instance v1, LCf/V;
 
     .line 13
     .line 14
@@ -72,7 +72,7 @@
     const/4 v3, 0x6
 
     .line 17
-    invoke-direct {v1, v2, v0, v3}, LAf/V;-><init>(Ljava/lang/String;LAf/z;I)V
+    invoke-direct {v1, v2, v0, v3}, LCf/V;-><init>(Ljava/lang/String;LCf/z;I)V
 
     .line 18
     .line 19
@@ -84,7 +84,7 @@
     const/4 v2, 0x1
 
     .line 23
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 24
     .line 25
@@ -93,7 +93,7 @@
 
     .line 27
     .line 28
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 29
     .line 30
@@ -102,7 +102,7 @@
 
     .line 32
     .line 33
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 34
     .line 35
@@ -111,7 +111,7 @@
 
     .line 37
     .line 38
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 39
     .line 40
@@ -120,7 +120,7 @@
 
     .line 42
     .line 43
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 44
     .line 45
@@ -129,12 +129,12 @@
 
     .line 47
     .line 48
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 49
     .line 50
     .line 51
-    sput-object v1, Lcom/remote/streamer/push/CpcDiskMountInfo$Data$$serializer;->descriptor:Lyf/g;
+    sput-object v1, Lcom/remote/streamer/push/CpcDiskMountInfo$Data$$serializer;->descriptor:LAf/g;
 
     .line 52
     .line 53
@@ -155,12 +155,12 @@
 
 
 # virtual methods
-.method public final childSerializers()[Lwf/b;
+.method public final childSerializers()[Lyf/b;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()[",
-            "Lwf/b;"
+            "Lyf/b;"
         }
     .end annotation
 
@@ -168,11 +168,11 @@
     const/4 v0, 0x6
 
     .line 2
-    new-array v0, v0, [Lwf/b;
+    new-array v0, v0, [Lyf/b;
 
     .line 3
     .line 4
-    sget-object v1, LAf/i0;->a:LAf/i0;
+    sget-object v1, LCf/i0;->a:LCf/i0;
 
     .line 5
     .line 6
@@ -190,7 +190,7 @@
 
     .line 11
     .line 12
-    sget-object v2, LAf/H;->a:LAf/H;
+    sget-object v2, LCf/H;->a:LCf/H;
 
     .line 13
     .line 14
@@ -225,17 +225,17 @@
     return-object v0
 .end method
 
-.method public final deserialize(Lzf/c;)Lcom/remote/streamer/push/CpcDiskMountInfo$Data;
+.method public final deserialize(LBf/c;)Lcom/remote/streamer/push/CpcDiskMountInfo$Data;
     .locals 13
 
     const-string v0, "decoder"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    sget-object v0, Lcom/remote/streamer/push/CpcDiskMountInfo$Data$$serializer;->descriptor:Lyf/g;
+    sget-object v0, Lcom/remote/streamer/push/CpcDiskMountInfo$Data$$serializer;->descriptor:LAf/g;
 
-    invoke-interface {p1, v0}, Lzf/c;->b(Lyf/g;)Lzf/a;
+    invoke-interface {p1, v0}, LBf/c;->b(LAf/g;)LBf/a;
 
     move-result-object p1
 
@@ -264,22 +264,22 @@
     :goto_0
     if-eqz v3, :cond_0
 
-    invoke-interface {p1, v0}, Lzf/a;->k(Lyf/g;)I
+    invoke-interface {p1, v0}, LBf/a;->u(LAf/g;)I
 
     move-result v4
 
     packed-switch v4, :pswitch_data_0
 
-    new-instance p1, LCf/q;
+    new-instance p1, LEf/q;
 
-    invoke-direct {p1, v4}, LCf/q;-><init>(I)V
+    invoke-direct {p1, v4}, LEf/q;-><init>(I)V
 
     throw p1
 
     :pswitch_0
     const/4 v4, 0x5
 
-    invoke-interface {p1, v0, v4}, Lzf/a;->u(Lyf/g;I)Ljava/lang/String;
+    invoke-interface {p1, v0, v4}, LBf/a;->k(LAf/g;I)Ljava/lang/String;
 
     move-result-object v11
 
@@ -290,7 +290,7 @@
     :pswitch_1
     const/4 v4, 0x4
 
-    invoke-interface {p1, v0, v4}, Lzf/a;->u(Lyf/g;I)Ljava/lang/String;
+    invoke-interface {p1, v0, v4}, LBf/a;->k(LAf/g;I)Ljava/lang/String;
 
     move-result-object v10
 
@@ -301,7 +301,7 @@
     :pswitch_2
     const/4 v4, 0x3
 
-    invoke-interface {p1, v0, v4}, Lzf/a;->d(Lyf/g;I)I
+    invoke-interface {p1, v0, v4}, LBf/a;->g(LAf/g;I)I
 
     move-result v9
 
@@ -312,7 +312,7 @@
     :pswitch_3
     const/4 v4, 0x2
 
-    invoke-interface {p1, v0, v4}, Lzf/a;->d(Lyf/g;I)I
+    invoke-interface {p1, v0, v4}, LBf/a;->g(LAf/g;I)I
 
     move-result v8
 
@@ -321,7 +321,7 @@
     goto :goto_0
 
     :pswitch_4
-    invoke-interface {p1, v0, v1}, Lzf/a;->u(Lyf/g;I)Ljava/lang/String;
+    invoke-interface {p1, v0, v1}, LBf/a;->k(LAf/g;I)Ljava/lang/String;
 
     move-result-object v7
 
@@ -330,7 +330,7 @@
     goto :goto_0
 
     :pswitch_5
-    invoke-interface {p1, v0, v2}, Lzf/a;->u(Lyf/g;I)Ljava/lang/String;
+    invoke-interface {p1, v0, v2}, LBf/a;->k(LAf/g;I)Ljava/lang/String;
 
     move-result-object v6
 
@@ -344,13 +344,13 @@
     goto :goto_0
 
     :cond_0
-    invoke-interface {p1, v0}, Lzf/a;->c(Lyf/g;)V
+    invoke-interface {p1, v0}, LBf/a;->c(LAf/g;)V
 
     new-instance v4, Lcom/remote/streamer/push/CpcDiskMountInfo$Data;
 
     const/4 v12, 0x0
 
-    invoke-direct/range {v4 .. v12}, Lcom/remote/streamer/push/CpcDiskMountInfo$Data;-><init>(ILjava/lang/String;Ljava/lang/String;IILjava/lang/String;Ljava/lang/String;LAf/e0;)V
+    invoke-direct/range {v4 .. v12}, Lcom/remote/streamer/push/CpcDiskMountInfo$Data;-><init>(ILjava/lang/String;Ljava/lang/String;IILjava/lang/String;Ljava/lang/String;LCf/e0;)V
 
     return-object v4
 
@@ -368,75 +368,75 @@
     .end packed-switch
 .end method
 
-.method public bridge synthetic deserialize(Lzf/c;)Ljava/lang/Object;
+.method public bridge synthetic deserialize(LBf/c;)Ljava/lang/Object;
     .locals 0
 
     .line 2
-    invoke-virtual {p0, p1}, Lcom/remote/streamer/push/CpcDiskMountInfo$Data$$serializer;->deserialize(Lzf/c;)Lcom/remote/streamer/push/CpcDiskMountInfo$Data;
+    invoke-virtual {p0, p1}, Lcom/remote/streamer/push/CpcDiskMountInfo$Data$$serializer;->deserialize(LBf/c;)Lcom/remote/streamer/push/CpcDiskMountInfo$Data;
 
     move-result-object p1
 
     return-object p1
 .end method
 
-.method public final getDescriptor()Lyf/g;
+.method public final getDescriptor()LAf/g;
     .locals 1
 
     .line 1
-    sget-object v0, Lcom/remote/streamer/push/CpcDiskMountInfo$Data$$serializer;->descriptor:Lyf/g;
+    sget-object v0, Lcom/remote/streamer/push/CpcDiskMountInfo$Data$$serializer;->descriptor:LAf/g;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final serialize(Lzf/d;Lcom/remote/streamer/push/CpcDiskMountInfo$Data;)V
+.method public final serialize(LBf/d;Lcom/remote/streamer/push/CpcDiskMountInfo$Data;)V
     .locals 1
 
     const-string v0, "encoder"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "value"
 
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    sget-object v0, Lcom/remote/streamer/push/CpcDiskMountInfo$Data$$serializer;->descriptor:Lyf/g;
+    sget-object v0, Lcom/remote/streamer/push/CpcDiskMountInfo$Data$$serializer;->descriptor:LAf/g;
 
-    invoke-interface {p1, v0}, Lzf/d;->b(Lyf/g;)Lzf/b;
+    invoke-interface {p1, v0}, LBf/d;->b(LAf/g;)LBf/b;
 
     move-result-object p1
 
-    invoke-static {p2, p1, v0}, Lcom/remote/streamer/push/CpcDiskMountInfo$Data;->write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/CpcDiskMountInfo$Data;Lzf/b;Lyf/g;)V
+    invoke-static {p2, p1, v0}, Lcom/remote/streamer/push/CpcDiskMountInfo$Data;->write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/CpcDiskMountInfo$Data;LBf/b;LAf/g;)V
 
-    invoke-interface {p1, v0}, Lzf/b;->c(Lyf/g;)V
+    invoke-interface {p1, v0}, LBf/b;->c(LAf/g;)V
 
     return-void
 .end method
 
-.method public bridge synthetic serialize(Lzf/d;Ljava/lang/Object;)V
+.method public bridge synthetic serialize(LBf/d;Ljava/lang/Object;)V
     .locals 0
 
     .line 2
     check-cast p2, Lcom/remote/streamer/push/CpcDiskMountInfo$Data;
 
-    invoke-virtual {p0, p1, p2}, Lcom/remote/streamer/push/CpcDiskMountInfo$Data$$serializer;->serialize(Lzf/d;Lcom/remote/streamer/push/CpcDiskMountInfo$Data;)V
+    invoke-virtual {p0, p1, p2}, Lcom/remote/streamer/push/CpcDiskMountInfo$Data$$serializer;->serialize(LBf/d;Lcom/remote/streamer/push/CpcDiskMountInfo$Data;)V
 
     return-void
 .end method
 
-.method public bridge typeParametersSerializers()[Lwf/b;
+.method public bridge typeParametersSerializers()[Lyf/b;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()[",
-            "Lwf/b;"
+            "Lyf/b;"
         }
     .end annotation
 
     .line 1
-    sget-object v0, LAf/T;->b:[Lwf/b;
+    sget-object v0, LCf/T;->b:[Lyf/b;
 
     .line 2
     .line 3

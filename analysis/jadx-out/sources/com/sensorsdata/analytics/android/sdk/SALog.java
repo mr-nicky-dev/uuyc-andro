@@ -2,7 +2,7 @@ package com.sensorsdata.analytics.android.sdk;
 
 import android.util.Log;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SALog {
     private static final int CHUNK_SIZE = 4000;
@@ -36,18 +36,18 @@ public class SALog {
                 Log.i(str, str2, th);
                 return;
             }
-            int i10 = 0;
-            while (i10 < length - 4000) {
-                int iLastIndexOfLF = lastIndexOfLF(bytes, i10);
-                int i11 = iLastIndexOfLF - i10;
-                Log.i(str, new String(bytes, i10, i11), null);
-                if (i11 < CHUNK_SIZE) {
+            int i7 = 0;
+            while (i7 < length - 4000) {
+                int iLastIndexOfLF = lastIndexOfLF(bytes, i7);
+                int i10 = iLastIndexOfLF - i7;
+                Log.i(str, new String(bytes, i7, i10), null);
+                if (i10 < CHUNK_SIZE) {
                     iLastIndexOfLF++;
                 }
-                i10 = iLastIndexOfLF;
+                i7 = iLastIndexOfLF;
             }
-            if (length > i10) {
-                Log.i(str, new String(bytes, i10, length - i10), th);
+            if (length > i7) {
+                Log.i(str, new String(bytes, i7, length - i7), th);
             }
         } catch (Exception e5) {
             printStackTrace(e5);
@@ -62,11 +62,11 @@ public class SALog {
         return enableLog;
     }
 
-    private static int lastIndexOfLF(byte[] bArr, int i10) {
-        int iMin = Math.min(i10 + CHUNK_SIZE, bArr.length - 1);
-        for (int i11 = iMin; i11 > iMin - 4000; i11--) {
-            if (bArr[i11] == 10) {
-                return i11;
+    private static int lastIndexOfLF(byte[] bArr, int i7) {
+        int iMin = Math.min(i7 + CHUNK_SIZE, bArr.length - 1);
+        for (int i10 = iMin; i10 > iMin - 4000; i10--) {
+            if (bArr[i10] == 10) {
+                return i10;
             }
         }
         return iMin;

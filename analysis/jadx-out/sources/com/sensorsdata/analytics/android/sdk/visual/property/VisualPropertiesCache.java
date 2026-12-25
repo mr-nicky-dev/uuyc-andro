@@ -17,7 +17,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class VisualPropertiesCache {
     private static final String TAG = "SA.VP.VisualPropertiesCache";
@@ -47,15 +47,15 @@ public class VisualPropertiesCache {
             JSONArray jSONArray = new JSONArray();
             JSONArray jSONArrayOptJSONArray2 = jSONObject.optJSONArray(DbParams.TABLE_EVENTS);
             if (jSONArrayOptJSONArray2 != null && jSONArrayOptJSONArray2.length() > 0) {
-                for (int i10 = 0; i10 < jSONArrayOptJSONArray2.length(); i10++) {
-                    JSONObject jSONObjectOptJSONObject = jSONArrayOptJSONArray2.optJSONObject(i10);
+                for (int i7 = 0; i7 < jSONArrayOptJSONArray2.length(); i7++) {
+                    JSONObject jSONObjectOptJSONObject = jSONArrayOptJSONArray2.optJSONObject(i7);
                     if (jSONObjectOptJSONObject != null) {
                         VisualConfig.VisualPropertiesConfig visualPropertiesConfig = new VisualConfig.VisualPropertiesConfig();
                         String strOptString = jSONObjectOptJSONObject.optString(DbParams.KEY_CHANNEL_EVENT_NAME);
                         visualPropertiesConfig.eventName = strOptString;
                         if (TextUtils.equals(strOptString, str) && (jSONArrayOptJSONArray = jSONObjectOptJSONObject.optJSONArray(SAPropertyFilter.PROPERTIES)) != null && jSONArrayOptJSONArray.length() > 0) {
-                            for (int i11 = 0; i11 < jSONArrayOptJSONArray.length(); i11++) {
-                                JSONObject jSONObjectOptJSONObject2 = jSONArrayOptJSONArray.optJSONObject(i11);
+                            for (int i10 = 0; i10 < jSONArrayOptJSONArray.length(); i10++) {
+                                JSONObject jSONObjectOptJSONObject2 = jSONArrayOptJSONArray.optJSONObject(i10);
                                 VisualConfig.VisualProperty visualProperty = new VisualConfig.VisualProperty();
                                 String strOptString2 = jSONObjectOptJSONObject2.optString("webview_element_path");
                                 visualProperty.webViewElementPath = strOptString2;
@@ -98,9 +98,9 @@ public class VisualPropertiesCache {
             JSONArray jSONArrayOptJSONArray = jSONObject.optJSONArray(DbParams.TABLE_EVENTS);
             if (jSONArrayOptJSONArray != null && jSONArrayOptJSONArray.length() > 0) {
                 ArrayList arrayList = new ArrayList();
-                int i10 = 0;
-                while (i10 < jSONArrayOptJSONArray.length()) {
-                    JSONObject jSONObjectOptJSONObject = jSONArrayOptJSONArray.optJSONObject(i10);
+                int i7 = 0;
+                while (i7 < jSONArrayOptJSONArray.length()) {
+                    JSONObject jSONObjectOptJSONObject = jSONArrayOptJSONArray.optJSONObject(i7);
                     if (jSONObjectOptJSONObject == null) {
                         visualConfig = visualConfig2;
                     } else {
@@ -124,9 +124,9 @@ public class VisualPropertiesCache {
                         if (jSONArrayOptJSONArray2 == null || jSONArrayOptJSONArray2.length() <= 0) {
                             visualConfig = visualConfig2;
                         } else {
-                            int i11 = 0;
-                            while (i11 < jSONArrayOptJSONArray2.length()) {
-                                JSONObject jSONObjectOptJSONObject3 = jSONArrayOptJSONArray2.optJSONObject(i11);
+                            int i10 = 0;
+                            while (i10 < jSONArrayOptJSONArray2.length()) {
+                                JSONObject jSONObjectOptJSONObject3 = jSONArrayOptJSONArray2.optJSONObject(i10);
                                 VisualConfig.VisualProperty visualProperty = new VisualConfig.VisualProperty();
                                 VisualConfig visualConfig4 = visualConfig2;
                                 visualProperty.elementPath = jSONObjectOptJSONObject3.optString("element_path");
@@ -135,10 +135,10 @@ public class VisualPropertiesCache {
                                 visualProperty.name = jSONObjectOptJSONObject3.optString("name");
                                 visualProperty.regular = jSONObjectOptJSONObject3.optString("regular");
                                 visualProperty.isH5 = jSONObjectOptJSONObject3.optBoolean("h5");
-                                visualProperty.type = jSONObjectOptJSONObject3.optString(b.f25274b);
+                                visualProperty.type = jSONObjectOptJSONObject3.optString(b.f24507b);
                                 visualProperty.webViewElementPath = jSONObjectOptJSONObject3.optString("webview_element_path");
                                 arrayList2.add(visualProperty);
-                                i11++;
+                                i10++;
                                 visualConfig2 = visualConfig4;
                             }
                             visualConfig = visualConfig2;
@@ -147,7 +147,7 @@ public class VisualPropertiesCache {
                         arrayList.add(visualPropertiesConfig);
                     }
                     try {
-                        i10++;
+                        i7++;
                         visualConfig2 = visualConfig;
                     } catch (JSONException e5) {
                         e = e5;

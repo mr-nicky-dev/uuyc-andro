@@ -1,63 +1,64 @@
 package io.sentry;
 
+import B.AbstractC0080e;
 import java.io.IOException;
 import java.util.Date;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class I1 implements A0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final io.sentry.protocol.t f37843a;
+    public final io.sentry.protocol.t f38135a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final io.sentry.protocol.r f37844b;
+    public final io.sentry.protocol.r f38136b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final H2 f37845c;
+    public final H2 f38137c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public Date f37846d;
+    public Date f38138d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public HashMap f37847e;
+    public HashMap f38139e;
 
     public I1(io.sentry.protocol.t tVar, io.sentry.protocol.r rVar, H2 h5) {
-        this.f37843a = tVar;
-        this.f37844b = rVar;
-        this.f37845c = h5;
+        this.f38135a = tVar;
+        this.f38136b = rVar;
+        this.f38137c = h5;
     }
 
     @Override // io.sentry.A0
     public final void serialize(Y0 y6, S s10) throws IOException {
-        A0.w wVar = (A0.w) y6;
-        wVar.b();
-        io.sentry.protocol.t tVar = this.f37843a;
+        p281t8.a aVar = (p281t8.a) y6;
+        aVar.h();
+        io.sentry.protocol.t tVar = this.f38135a;
         if (tVar != null) {
-            wVar.f("event_id");
-            wVar.m(s10, tVar);
+            aVar.q("event_id");
+            aVar.w(s10, tVar);
         }
-        io.sentry.protocol.r rVar = this.f37844b;
+        io.sentry.protocol.r rVar = this.f38136b;
         if (rVar != null) {
-            wVar.f("sdk");
-            wVar.m(s10, rVar);
+            aVar.q("sdk");
+            aVar.w(s10, rVar);
         }
-        H2 h5 = this.f37845c;
+        H2 h5 = this.f38137c;
         if (h5 != null) {
-            wVar.f("trace");
-            wVar.m(s10, h5);
+            aVar.q("trace");
+            aVar.w(s10, h5);
         }
-        if (this.f37846d != null) {
-            wVar.f("sent_at");
-            wVar.m(s10, p179m5.d.v(this.f37846d));
+        if (this.f38138d != null) {
+            aVar.q("sent_at");
+            aVar.w(s10, AbstractC0080e.O(this.f38138d));
         }
-        HashMap map = this.f37847e;
+        HashMap map = this.f38139e;
         if (map != null) {
             for (String str : map.keySet()) {
-                p109h8.e.m(this.f37847e, str, wVar, str, s10);
+                p112h8.e.m(this.f38139e, str, aVar, str, s10);
             }
         }
-        wVar.c();
+        aVar.k();
     }
 }

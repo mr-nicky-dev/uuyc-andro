@@ -1,6 +1,6 @@
 .class public final Lm0/j;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lo1/d;
@@ -9,13 +9,13 @@
 # instance fields
 .field public final synthetic a:Lm0/k;
 
-.field public final synthetic b:LOe/v;
+.field public final synthetic b:LQe/v;
 
 .field public final synthetic c:I
 
 
 # direct methods
-.method public constructor <init>(Lm0/k;LOe/v;I)V
+.method public constructor <init>(Lm0/k;LQe/v;I)V
     .locals 0
 
     .line 1
@@ -28,7 +28,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Lm0/j;->b:LOe/v;
+    iput-object p2, p0, Lm0/j;->b:LQe/v;
 
     .line 7
     .line 8
@@ -45,11 +45,11 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lm0/j;->b:LOe/v;
+    iget-object v0, p0, Lm0/j;->b:LQe/v;
 
     .line 2
     .line 3
-    iget-object v0, v0, LOe/v;->a:Ljava/lang/Object;
+    iget-object v0, v0, LQe/v;->a:Ljava/lang/Object;
 
     .line 4
     .line 5

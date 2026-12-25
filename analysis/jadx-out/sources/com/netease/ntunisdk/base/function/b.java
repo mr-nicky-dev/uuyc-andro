@@ -7,15 +7,15 @@ import com.netease.ntunisdk.base.SdkMgr;
 import com.netease.ntunisdk.base.UniSdkUtils;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b {
-    public static void a(SdkBase sdkBase, int i10) {
+    public static void a(SdkBase sdkBase, int i7) {
         boolean zHasFeature = sdkBase.hasFeature(ConstProp.ENABLE_CLIENT_CHECK_REALNAME);
         boolean zHasFeature2 = sdkBase.hasFeature(ConstProp.REQUIRE_AI_DETECT);
         UniSdkUtils.i("ClientEnter", "isNoah:" + zHasFeature + ", shouldAiDetect: " + zHasFeature2);
         if (!zHasFeature2 || zHasFeature) {
-            b(sdkBase, i10);
+            b(sdkBase, i7);
             return;
         }
         try {
@@ -28,16 +28,16 @@ public final class b {
             jSONObject.putOpt("token", SdkMgr.getInst().getPropStr(ConstProp.AI_GLDT_TOKEN));
             jSONObject.putOpt("timestamp", Long.valueOf(Long.parseLong(propStr)));
             jSONObject.putOpt("all", new JSONObject(SdkMgr.getInst().getPropStr(ConstProp.AI_GLDT_ALL)));
-            jSONObject.putOpt("loginDoneCode", Integer.valueOf(i10));
+            jSONObject.putOpt("loginDoneCode", Integer.valueOf(i7));
             SdkMgr.getInst().ntExtendFunc(jSONObject.toString());
         } catch (Exception e5) {
             e5.printStackTrace();
         }
     }
 
-    public static void b(SdkBase sdkBase, int i10) {
+    public static void b(SdkBase sdkBase, int i7) {
         if (!sdkBase.hasFeature("checkRealname")) {
-            sdkBase.jfCheckRealNameDone(i10);
+            sdkBase.jfCheckRealNameDone(i7);
             return;
         }
         try {

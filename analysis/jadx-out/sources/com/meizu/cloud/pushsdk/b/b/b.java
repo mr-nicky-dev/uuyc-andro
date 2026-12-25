@@ -7,23 +7,23 @@ import java.lang.reflect.Constructor;
 public class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final a f26539a;
+    private final a f25768a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final Class<?>[] f26540b;
+    private final Class<?>[] f25769b;
 
     public b(a aVar, Class<?>... clsArr) {
-        this.f26539a = aVar;
-        this.f26540b = clsArr;
+        this.f25768a = aVar;
+        this.f25769b = clsArr;
     }
 
     public <T> d<T> a(Object... objArr) {
         d<T> dVar = new d<>();
         try {
-            Constructor<?> declaredConstructor = this.f26539a.a().getDeclaredConstructor(this.f26540b);
+            Constructor<?> declaredConstructor = this.f25768a.a().getDeclaredConstructor(this.f25769b);
             declaredConstructor.setAccessible(true);
-            dVar.f26546b = (T) declaredConstructor.newInstance(objArr);
-            dVar.f26545a = true;
+            dVar.f25775b = (T) declaredConstructor.newInstance(objArr);
+            dVar.f25774a = true;
             return dVar;
         } catch (Exception e5) {
             DebugLogger.e("ReflectConstructor", "newInstance", e5);

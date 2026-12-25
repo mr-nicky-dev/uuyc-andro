@@ -8,11 +8,11 @@ import java.util.concurrent.ThreadFactory;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ThreadPoolExcutorEnhance extends ThreadPoolExecutor implements AutoCloseable {
-    public ThreadPoolExcutorEnhance(int i10, int i11, long j, TimeUnit timeUnit, BlockingQueue<Runnable> blockingQueue, ThreadFactory threadFactory) {
-        super(i10, i11, j, timeUnit, blockingQueue, threadFactory);
+    public ThreadPoolExcutorEnhance(int i7, int i10, long j, TimeUnit timeUnit, BlockingQueue<Runnable> blockingQueue, ThreadFactory threadFactory) {
+        super(i7, i10, j, timeUnit, blockingQueue, threadFactory);
     }
 
     @Override // java.util.concurrent.ThreadPoolExecutor
@@ -61,7 +61,7 @@ public class ThreadPoolExcutorEnhance extends ThreadPoolExecutor implements Auto
         super.execute(new RunnableEnhance(runnable));
     }
 
-    public ThreadPoolExcutorEnhance(int i10, int i11, int i12, TimeUnit timeUnit, LinkedBlockingQueue<Runnable> linkedBlockingQueue, ThreadFactory threadFactory, RejectedExecutionHandler rejectedExecutionHandler) {
-        super(i10, i11, i12, timeUnit, linkedBlockingQueue, threadFactory, rejectedExecutionHandler);
+    public ThreadPoolExcutorEnhance(int i7, int i10, int i11, TimeUnit timeUnit, LinkedBlockingQueue<Runnable> linkedBlockingQueue, ThreadFactory threadFactory, RejectedExecutionHandler rejectedExecutionHandler) {
+        super(i7, i10, i11, timeUnit, linkedBlockingQueue, threadFactory, rejectedExecutionHandler);
     }
 }

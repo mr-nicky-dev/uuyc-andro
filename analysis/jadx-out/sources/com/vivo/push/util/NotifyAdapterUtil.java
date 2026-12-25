@@ -24,7 +24,7 @@ import java.util.Date;
 import java.util.List;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class NotifyAdapterUtil {
     private static final String EXTRA_VPUSH_TYPE = "extra_vpush_type";
@@ -40,13 +40,13 @@ public class NotifyAdapterUtil {
     private static NotificationManager sNotificationManager = null;
     private static int sNotifyId = 20000000;
 
-    private static boolean cancelNotify(Context context, int i10) {
+    private static boolean cancelNotify(Context context, int i7) {
         initAdapter(context);
         NotificationManager notificationManager = sNotificationManager;
         if (notificationManager == null) {
             return false;
         }
-        notificationManager.cancel(i10);
+        notificationManager.cancel(i7);
         return true;
     }
 
@@ -84,7 +84,7 @@ public class NotifyAdapterUtil {
     }
 
     private static boolean isPullService() {
-        if (m.f30870a) {
+        if (m.f30087a) {
             return Build.VERSION.SDK_INT < 31;
         }
         return Build.VERSION.SDK_INT < 28;
@@ -94,7 +94,7 @@ public class NotifyAdapterUtil {
         return context.getResources().getConfiguration().locale.getLanguage().endsWith("zh");
     }
 
-    public static void pushNotification(Context context, List<Bitmap> list, InsideNotificationItem insideNotificationItem, long j, int i10, NotifyArriveCallbackByUser notifyArriveCallbackByUser, com.vivo.push.g.u.a aVar) {
+    public static void pushNotification(Context context, List<Bitmap> list, InsideNotificationItem insideNotificationItem, long j, int i7, NotifyArriveCallbackByUser notifyArriveCallbackByUser, com.vivo.push.g.u.a aVar) {
         t.d(TAG, "pushNotification");
         initAdapter(context);
         int notifyMode = NotifyUtil.getNotifyDataAdapter(context).getNotifyMode(insideNotificationItem);
@@ -102,7 +102,7 @@ public class NotifyAdapterUtil {
             notifyMode = 1;
         }
         if (notifyMode == 2) {
-            pushNotificationBySystem(context, list, insideNotificationItem, j, i10, notifyArriveCallbackByUser, aVar);
+            pushNotificationBySystem(context, list, insideNotificationItem, j, i7, notifyArriveCallbackByUser, aVar);
         } else if (notifyMode == 1) {
             pushNotificationByCustom(context, list, insideNotificationItem, j, notifyArriveCallbackByUser, aVar);
         }
@@ -115,7 +115,7 @@ public class NotifyAdapterUtil {
         String packageName = context.getPackageName();
         String title = insideNotificationItem.getTitle();
         int defaultNotifyIcon = NotifyUtil.getNotifyDataAdapter(context).getDefaultNotifyIcon();
-        int i10 = context.getApplicationInfo().icon;
+        int i7 = context.getApplicationInfo().icon;
         Bundle bundle = new Bundle();
         bundle.putLong("pushId", j);
         if (com.vivo.push.restructure.a.a().e().l().isOpenMultiUser()) {
@@ -133,7 +133,7 @@ public class NotifyAdapterUtil {
         notificationBuild.tickerText = title;
         int defaultSmallIconId = NotifyUtil.getNotifyDataAdapter(context).getDefaultSmallIconId();
         if (defaultSmallIconId <= 0) {
-            defaultSmallIconId = i10;
+            defaultSmallIconId = i7;
         }
         notificationBuild.icon = defaultSmallIconId;
         RemoteViews remoteViews = new RemoteViews(packageName, NotifyUtil.getNotifyLayoutAdapter(context).getNotificationLayout());
@@ -150,7 +150,7 @@ public class NotifyAdapterUtil {
         remoteViews.setViewVisibility(suitIconId, 0);
         if (list == null || list.isEmpty() || (bitmap = list.get(0)) == null) {
             if (defaultNotifyIcon <= 0) {
-                defaultNotifyIcon = i10;
+                defaultNotifyIcon = i7;
             }
             remoteViews.setImageViewResource(suitIconId, defaultNotifyIcon);
         } else {
@@ -254,9 +254,9 @@ public class NotifyAdapterUtil {
     /* JADX WARN: Code duplicated, block: B:88:? A[RETURN, SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:89:? A[RETURN, SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:90:? A[RETURN, SYNTHETIC] */
-    private static void pushNotificationBySystem(Context context, List<Bitmap> list, InsideNotificationItem insideNotificationItem, long j, int i10, NotifyArriveCallbackByUser notifyArriveCallbackByUser, com.vivo.push.g.u.a aVar) {
+    private static void pushNotificationBySystem(Context context, List<Bitmap> list, InsideNotificationItem insideNotificationItem, long j, int i7, NotifyArriveCallbackByUser notifyArriveCallbackByUser, com.vivo.push.g.u.a aVar) {
         Bitmap bitmapA;
-        int i11;
+        int i10;
         Bitmap bitmap;
         i iVar;
         Intent intentA;
@@ -268,7 +268,7 @@ public class NotifyAdapterUtil {
         String packageName = context.getPackageName();
         String title = insideNotificationItem.getTitle();
         String content = insideNotificationItem.getContent();
-        int i12 = context.getApplicationInfo().icon;
+        int i11 = context.getApplicationInfo().icon;
         boolean zIsShowTime = insideNotificationItem.isShowTime();
         AudioManager audioManager = (AudioManager) context.getSystemService(Streamer.MEDIA_TYPE_AUDIO);
         int defaultNotifyIcon = NotifyUtil.getNotifyDataAdapter(context).getDefaultNotifyIcon();
@@ -299,9 +299,9 @@ public class NotifyAdapterUtil {
         builder.setExtras(bundle);
         int defaultSmallIconId = NotifyUtil.getNotifyDataAdapter(context).getDefaultSmallIconId();
         if (defaultSmallIconId > 0) {
-            i12 = defaultSmallIconId;
+            i11 = defaultSmallIconId;
         }
-        builder.setSmallIcon(i12);
+        builder.setSmallIcon(i11);
         if (insideNotificationItem.getCompatibleType() != 1) {
             builder.setContentTitle(title);
         }
@@ -314,15 +314,15 @@ public class NotifyAdapterUtil {
         int notifyType = insideNotificationItem.getNotifyType();
         if (notifyType == 2) {
             if (ringerMode == 2) {
-                i11 = 1;
+                i10 = 1;
                 builder.setDefaults(1);
             }
-            if (list != null || list.size() <= i11) {
+            if (list != null || list.size() <= i10) {
                 bitmap = null;
             } else {
-                bitmap = list.get(i11);
+                bitmap = list.get(i10);
             }
-            if (i10 != i11) {
+            if (i7 != i10) {
                 Notification.BigTextStyle bigTextStyle = new Notification.BigTextStyle();
                 bigTextStyle.setBigContentTitle(title);
                 bigTextStyle.bigText(content);
@@ -395,13 +395,13 @@ public class NotifyAdapterUtil {
             builder.setDefaults(2);
             builder.setVibrate(new long[]{0, 100, 200, 300});
         }
-        i11 = 1;
+        i10 = 1;
         if (list != null) {
             bitmap = null;
         } else {
             bitmap = null;
         }
-        if (i10 != i11) {
+        if (i7 != i10) {
             Notification.BigTextStyle bigTextStyle2 = new Notification.BigTextStyle();
             bigTextStyle2.setBigContentTitle(title);
             bigTextStyle2.bigText(content);
@@ -474,8 +474,8 @@ public class NotifyAdapterUtil {
         return false;
     }
 
-    public static void setNotifyId(int i10) {
-        sNotifyId = i10;
+    public static void setNotifyId(int i7) {
+        sNotifyId = i7;
     }
 
     public static void cancelNotify(Context context) {

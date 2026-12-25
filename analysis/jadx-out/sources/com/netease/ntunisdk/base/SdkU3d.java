@@ -4,6 +4,7 @@ import N7.a;
 import android.content.Context;
 import android.text.TextUtils;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.ntunisdk.base.callback.U3dDlCallback;
 import com.netease.ntunisdk.base.model.SdkDlBytes;
 import java.lang.reflect.InvocationTargetException;
@@ -12,9 +13,8 @@ import java.util.List;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnControllerListener, OnExitListener, OnExtendFuncListener, OnFinishInitListener, OnLeaveSdkListener, OnLoginDoneListener, OnLogoutDoneListener, OnOrderCheckListener, OnProtocolFinishListener, OnPushListener, OnQRCodeListener, OnQuerySkuDetailsListener, OnQuestListener, OnReceiveMsgListener, OnShareListener, OnShowViewListener, OnVerifyListener, OnWebViewListener, QueryFriendListener, QueryRankListener {
     public static final String CALLBACKTYPE_DL_OnFinish = "DL_OnFinish";
@@ -58,28 +58,28 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
     public static final String CALLBACKTYPE_OnWebViewNativeCall = "OnWebViewNativeCall";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static Class<?> f27791a = null;
+    private static Class<?> f27020a = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static String f27792b = "Main Camera";
+    private static String f27021b = "Main Camera";
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static U3dDlCallback f27793c;
+    private static U3dDlCallback f27022c;
     public static GamerInterface inst;
     public static SdkU3d instU3d;
 
     private static Class<?> a() throws ClassNotFoundException {
-        if (f27791a == null) {
-            f27791a = Class.forName("com.unity3d.player.UnityPlayer");
+        if (f27020a == null) {
+            f27020a = Class.forName("com.unity3d.player.UnityPlayer");
         }
-        return f27791a;
+        return f27020a;
     }
 
-    public static void callback(String str, int i10, Object obj) {
+    public static void callback(String str, int i7, Object obj) {
         try {
             JSONObject jSONObject = new JSONObject();
             jSONObject.put("callbackType", str);
-            jSONObject.put("code", i10);
+            jSONObject.put("code", i7);
             jSONObject.put("data", obj);
             unity3dSendMessage(jSONObject.toString());
         } catch (Throwable th) {
@@ -163,19 +163,19 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
             @Override // N7.a
             public final void onFinish(JSONObject jSONObject) {
                 UniSdkUtils.i("UniSDK SdkU3d", "onFinish");
-                if (SdkU3d.f27793c == null) {
+                if (SdkU3d.f27022c == null) {
                     SdkU3d.callback(SdkU3d.CALLBACKTYPE_DL_OnFinish, 1, jSONObject.toString());
                 } else {
                     Object objOpt = jSONObject.opt("filebytes");
-                    SdkU3d.f27793c.onFinish(jSONObject.toString(), new SdkDlBytes(!(objOpt instanceof byte[]) ? null : (byte[]) objOpt));
+                    SdkU3d.f27022c.onFinish(jSONObject.toString(), new SdkDlBytes(!(objOpt instanceof byte[]) ? null : (byte[]) objOpt));
                 }
             }
 
             @Override // N7.a
             public final void onProgress(JSONObject jSONObject) {
                 UniSdkUtils.i("UniSDK SdkU3d", "onProgress");
-                if (SdkU3d.f27793c != null) {
-                    SdkU3d.f27793c.onProgress(jSONObject.toString());
+                if (SdkU3d.f27022c != null) {
+                    SdkU3d.f27022c.onProgress(jSONObject.toString());
                 } else {
                     SdkU3d.callback(SdkU3d.CALLBACKTYPE_DL_OnProgress, 1, jSONObject.toString());
                 }
@@ -226,8 +226,8 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
         try {
             JSONArray jSONArray = new JSONArray(str2);
             ArrayList arrayList = new ArrayList();
-            for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                arrayList.add(jSONArray.get(i10).toString());
+            for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                arrayList.add(jSONArray.get(i7).toString());
             }
             SdkMgr.getInst().ntQuerySkuDetails(str, arrayList);
         } catch (JSONException e5) {
@@ -245,17 +245,17 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
     }
 
     public static void setCallbackModule(String str) {
-        f27792b = str;
-        c0.r(str, "SdkU3d setCallbackModule:", "NtUniSdk");
+        f27021b = str;
+        e.r(str, "SdkU3d setCallbackModule:", "NtUniSdk");
     }
 
     public static void setU3dDlCallback(U3dDlCallback u3dDlCallback) {
-        f27793c = u3dDlCallback;
+        f27022c = u3dDlCallback;
     }
 
     public static void unity3dSendMessage(String str) {
         try {
-            a().getMethod("UnitySendMessage", String.class, String.class, String.class).invoke(a(), f27792b, "OnSdkMsgCallback", str);
+            a().getMethod("UnitySendMessage", String.class, String.class, String.class).invoke(a(), f27021b, "OnSdkMsgCallback", str);
         } catch (ClassNotFoundException e5) {
             e5.printStackTrace();
         } catch (IllegalAccessException e8) {
@@ -282,11 +282,11 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
     }
 
     @Override // com.netease.ntunisdk.base.OnCodeScannerListener
-    public void codeScannerFinish(int i10, String str) {
+    public void codeScannerFinish(int i7, String str) {
         UniSdkUtils.i("UniSDK SdkU3d", "codeScannerFinish");
         try {
             JSONObject jSONObject = new JSONObject();
-            jSONObject.put("code", i10);
+            jSONObject.put("code", i7);
             jSONObject.put(PushConstants.EXTRA, str);
             callback(CALLBACKTYPE_OnCodeScannerFinish, 1, jSONObject.toString());
         } catch (JSONException e5) {
@@ -313,26 +313,26 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
     }
 
     @Override // com.netease.ntunisdk.base.OnFinishInitListener
-    public void finishInit(int i10) {
-        UniSdkUtils.i("UniSDK SdkU3d", "finishInit,code=".concat(String.valueOf(i10)));
-        callback(CALLBACKTYPE_OnFinishInit, i10, "");
+    public void finishInit(int i7) {
+        UniSdkUtils.i("UniSDK SdkU3d", "finishInit,code=".concat(String.valueOf(i7)));
+        callback(CALLBACKTYPE_OnFinishInit, i7, "");
     }
 
     @Override // com.netease.ntunisdk.base.OnLeaveSdkListener
-    public void leaveSdk(int i10) {
-        callback(CALLBACKTYPE_OnLeaveSdk, i10, "");
+    public void leaveSdk(int i7) {
+        callback(CALLBACKTYPE_OnLeaveSdk, i7, "");
     }
 
     @Override // com.netease.ntunisdk.base.OnLoginDoneListener
-    public void loginDone(int i10) {
-        UniSdkUtils.i("UniSDK SdkU3d", "loginDone,code=".concat(String.valueOf(i10)));
-        callback(CALLBACKTYPE_OnLoginDone, i10, "");
+    public void loginDone(int i7) {
+        UniSdkUtils.i("UniSDK SdkU3d", "loginDone,code=".concat(String.valueOf(i7)));
+        callback(CALLBACKTYPE_OnLoginDone, i7, "");
     }
 
     @Override // com.netease.ntunisdk.base.OnLogoutDoneListener
-    public void logoutDone(int i10) {
-        UniSdkUtils.i("UniSDK SdkU3d", "logoutDone,code=".concat(String.valueOf(i10)));
-        callback(CALLBACKTYPE_OnLogoutDone, i10, "");
+    public void logoutDone(int i7) {
+        UniSdkUtils.i("UniSDK SdkU3d", "logoutDone,code=".concat(String.valueOf(i7)));
+        callback(CALLBACKTYPE_OnLogoutDone, i7, "");
     }
 
     @Override // com.netease.ntunisdk.base.QueryFriendListener
@@ -381,11 +381,11 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
     }
 
     @Override // com.netease.ntunisdk.base.OnVerifyListener
-    public void onFailure(int i10, String str) {
+    public void onFailure(int i7, String str) {
         UniSdkUtils.i("UniSDK SdkU3d", "onFailure");
         try {
             JSONObject jSONObject = new JSONObject();
-            jSONObject.put("code", i10);
+            jSONObject.put("code", i7);
             jSONObject.put("message", str);
             callback(CALLBACKTYPE_OnFailure, 1, jSONObject.toString());
         } catch (JSONException e5) {
@@ -418,9 +418,9 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
     }
 
     @Override // com.netease.ntunisdk.base.OnProtocolFinishListener
-    public void onProtocolFinish(int i10) {
+    public void onProtocolFinish(int i7) {
         UniSdkUtils.i("UniSDK SdkU3d", "onProtocolFinish");
-        callback(CALLBACKTYPE_OnProtocolFinish, 1, Integer.valueOf(i10));
+        callback(CALLBACKTYPE_OnProtocolFinish, 1, Integer.valueOf(i7));
     }
 
     @Override // com.netease.ntunisdk.base.QueryFriendListener
@@ -428,11 +428,11 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
         UniSdkUtils.i("UniSDK SdkU3d", "on query availables invitees finished");
         JSONArray jSONArray = new JSONArray();
         if (list != null && list.size() > 0) {
-            for (int i10 = 0; i10 < list.size(); i10++) {
-                JSONObject jSONObjectObj2Json = AccountInfo.obj2Json(list.get(i10));
+            for (int i7 = 0; i7 < list.size(); i7++) {
+                JSONObject jSONObjectObj2Json = AccountInfo.obj2Json(list.get(i7));
                 if (jSONObjectObj2Json != null) {
                     try {
-                        jSONArray.put(i10, jSONObjectObj2Json);
+                        jSONArray.put(i7, jSONObjectObj2Json);
                     } catch (JSONException e5) {
                         e5.printStackTrace();
                     }
@@ -448,11 +448,11 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
         UniSdkUtils.i("UniSDK SdkU3d", "on query friends finished");
         JSONArray jSONArray = new JSONArray();
         if (list != null && list.size() > 0) {
-            for (int i10 = 0; i10 < list.size(); i10++) {
-                JSONObject jSONObjectObj2Json = AccountInfo.obj2Json(list.get(i10));
+            for (int i7 = 0; i7 < list.size(); i7++) {
+                JSONObject jSONObjectObj2Json = AccountInfo.obj2Json(list.get(i7));
                 if (jSONObjectObj2Json != null) {
                     try {
-                        jSONArray.put(i10, jSONObjectObj2Json);
+                        jSONArray.put(i7, jSONObjectObj2Json);
                     } catch (JSONException e5) {
                         e5.printStackTrace();
                     }
@@ -468,11 +468,11 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
         UniSdkUtils.i("UniSDK SdkU3d", "on query friends inGame finished");
         JSONArray jSONArray = new JSONArray();
         if (list != null && list.size() > 0) {
-            for (int i10 = 0; i10 < list.size(); i10++) {
-                JSONObject jSONObjectObj2Json = AccountInfo.obj2Json(list.get(i10));
+            for (int i7 = 0; i7 < list.size(); i7++) {
+                JSONObject jSONObjectObj2Json = AccountInfo.obj2Json(list.get(i7));
                 if (jSONObjectObj2Json != null) {
                     try {
-                        jSONArray.put(i10, jSONObjectObj2Json);
+                        jSONArray.put(i7, jSONObjectObj2Json);
                     } catch (JSONException e5) {
                         e5.printStackTrace();
                     }
@@ -496,11 +496,11 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
         UniSdkUtils.i("UniSDK SdkU3d", "on query rank finished");
         JSONArray jSONArray = new JSONArray();
         if (list != null && list.size() > 0) {
-            for (int i10 = 0; i10 < list.size(); i10++) {
-                JSONObject jSONObjectObj2Json = AccountInfo.obj2Json(list.get(i10));
+            for (int i7 = 0; i7 < list.size(); i7++) {
+                JSONObject jSONObjectObj2Json = AccountInfo.obj2Json(list.get(i7));
                 if (jSONObjectObj2Json != null) {
                     try {
-                        jSONArray.put(i10, jSONObjectObj2Json);
+                        jSONArray.put(i7, jSONObjectObj2Json);
                     } catch (JSONException e5) {
                         e5.printStackTrace();
                     }
@@ -530,9 +530,9 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
     }
 
     @Override // com.netease.ntunisdk.base.OnPushListener
-    public void onSendLocalNotificationFinished(int i10) {
+    public void onSendLocalNotificationFinished(int i7) {
         UniSdkUtils.i("UniSDK SdkU3d", "onSendLocalNotificationFinished");
-        callback(CALLBACKTYPE_OnSendLocalNotificationFinished, 1, Integer.valueOf(i10));
+        callback(CALLBACKTYPE_OnSendLocalNotificationFinished, 1, Integer.valueOf(i7));
     }
 
     @Override // com.netease.ntunisdk.base.OnPushListener
@@ -554,11 +554,11 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
     }
 
     @Override // com.netease.ntunisdk.base.OnVerifyListener
-    public void onSuccess(int i10, String str) {
+    public void onSuccess(int i7, String str) {
         UniSdkUtils.i("UniSDK SdkU3d", "onSuccess");
         try {
             JSONObject jSONObject = new JSONObject();
-            jSONObject.put("code", i10);
+            jSONObject.put("code", i7);
             jSONObject.put("message", str);
             callback(CALLBACKTYPE_OnSuccess, 1, jSONObject.toString());
         } catch (JSONException e5) {
@@ -587,11 +587,11 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
         UniSdkUtils.i("UniSDK SdkU3d", "querySkuDetailsFinished");
         JSONArray jSONArray = new JSONArray();
         if (list != null && list.size() > 0) {
-            for (int i10 = 0; i10 < list.size(); i10++) {
-                JSONObject jSONObjectObj2Json = SkuDetailsInfo.obj2Json(list.get(i10));
+            for (int i7 = 0; i7 < list.size(); i7++) {
+                JSONObject jSONObjectObj2Json = SkuDetailsInfo.obj2Json(list.get(i7));
                 if (jSONObjectObj2Json != null) {
                     try {
-                        jSONArray.put(i10, jSONObjectObj2Json);
+                        jSONArray.put(i7, jSONObjectObj2Json);
                     } catch (JSONException e5) {
                         e5.printStackTrace();
                     }
@@ -631,15 +631,15 @@ public class SdkU3d implements OnCodeScannerListener, OnContinueListener, OnCont
     }
 
     @Override // com.netease.ntunisdk.base.OnControllerListener
-    public void onKeyDown(int i10, PadEvent padEvent) {
+    public void onKeyDown(int i7, PadEvent padEvent) {
     }
 
     @Override // com.netease.ntunisdk.base.OnControllerListener
-    public void onKeyUp(int i10, PadEvent padEvent) {
+    public void onKeyUp(int i7, PadEvent padEvent) {
     }
 
     @Override // com.netease.ntunisdk.base.OnControllerListener
-    public void onKeyPressure(int i10, float f10, PadEvent padEvent) {
+    public void onKeyPressure(int i7, float f10, PadEvent padEvent) {
     }
 
     @Override // com.netease.ntunisdk.base.OnControllerListener

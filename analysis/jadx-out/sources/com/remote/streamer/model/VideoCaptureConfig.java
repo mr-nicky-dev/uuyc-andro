@@ -1,10 +1,10 @@
 package com.remote.streamer.model;
 
-import Oe.f;
+import Qe.f;
 import android.media.projection.MediaProjection;
 import com.tencent.mm.opensdk.modelmsg.WXMediaMessage;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class VideoCaptureConfig {
     private final int captureTarget;
@@ -87,25 +87,25 @@ public final class VideoCaptureConfig {
         return this.videoTrackIndex;
     }
 
-    public VideoCaptureConfig(int i10, int i11, boolean z, int i12, int i13, int i14, int i15, int i16, int i17, boolean z2, MediaProjection mediaProjection, int i18, int i19, int i20, int i21) {
-        this.fps = i10;
-        this.frameQuality = i11;
+    public VideoCaptureConfig(int i7, int i10, boolean z, int i11, int i12, int i13, int i14, int i15, int i16, boolean z2, MediaProjection mediaProjection, int i17, int i18, int i19, int i20) {
+        this.fps = i7;
+        this.frameQuality = i10;
         this.cursorCapture = z;
-        this.videoTrackIndex = i12;
-        this.captureTarget = i13;
-        this.chromaSampling = i14;
-        this.codecType = i15;
-        this.maxScaleWidth = i16;
-        this.maxScaleHeight = i17;
+        this.videoTrackIndex = i11;
+        this.captureTarget = i12;
+        this.chromaSampling = i13;
+        this.codecType = i14;
+        this.maxScaleWidth = i15;
+        this.maxScaleHeight = i16;
         this.hdr = z2;
         this.mediaProjection = mediaProjection;
-        this.resolutionWidth = i18;
-        this.resolutionHeight = i19;
-        this.screenId = i20;
-        this.screenSourceType = i21;
+        this.resolutionWidth = i17;
+        this.resolutionHeight = i18;
+        this.screenId = i19;
+        this.screenSourceType = i20;
     }
 
-    public /* synthetic */ VideoCaptureConfig(int i10, int i11, boolean z, int i12, int i13, int i14, int i15, int i16, int i17, boolean z2, MediaProjection mediaProjection, int i18, int i19, int i20, int i21, int i22, f fVar) {
-        this((i22 & 1) != 0 ? 0 : i10, (i22 & 2) != 0 ? 0 : i11, (i22 & 4) != 0 ? false : z, (i22 & 8) != 0 ? 0 : i12, (i22 & 16) != 0 ? 0 : i13, (i22 & 32) != 0 ? 1 : i14, (i22 & 64) != 0 ? 2 : i15, (i22 & 128) != 0 ? 0 : i16, (i22 & 256) != 0 ? 0 : i17, (i22 & WXMediaMessage.TITLE_LENGTH_LIMIT) != 0 ? false : z2, (i22 & 1024) != 0 ? null : mediaProjection, (i22 & 2048) != 0 ? 0 : i18, (i22 & 4096) != 0 ? 0 : i19, (i22 & 8192) != 0 ? 0 : i20, (i22 & 16384) != 0 ? 0 : i21);
+    public /* synthetic */ VideoCaptureConfig(int i7, int i10, boolean z, int i11, int i12, int i13, int i14, int i15, int i16, boolean z2, MediaProjection mediaProjection, int i17, int i18, int i19, int i20, int i21, f fVar) {
+        this((i21 & 1) != 0 ? 0 : i7, (i21 & 2) != 0 ? 0 : i10, (i21 & 4) != 0 ? false : z, (i21 & 8) != 0 ? 0 : i11, (i21 & 16) != 0 ? 0 : i12, (i21 & 32) != 0 ? 1 : i13, (i21 & 64) != 0 ? 2 : i14, (i21 & 128) != 0 ? 0 : i15, (i21 & 256) != 0 ? 0 : i16, (i21 & WXMediaMessage.TITLE_LENGTH_LIMIT) != 0 ? false : z2, (i21 & 1024) != 0 ? null : mediaProjection, (i21 & 2048) != 0 ? 0 : i17, (i21 & 4096) != 0 ? 0 : i18, (i21 & 8192) != 0 ? 0 : i19, (i21 & 16384) != 0 ? 0 : i20);
     }
 }

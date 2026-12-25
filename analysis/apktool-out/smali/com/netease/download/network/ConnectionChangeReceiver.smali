@@ -1,6 +1,6 @@
 .class public Lcom/netease/download/network/ConnectionChangeReceiver;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -68,7 +68,7 @@
     .line 23
     .line 24
     :try_start_0
-    invoke-static {p1}, Lb5/b;->z(Landroid/content/Context;)Landroid/net/NetworkInfo;
+    invoke-static {p1}, Log/c;->B(Landroid/content/Context;)Landroid/net/NetworkInfo;
 
     .line 25
     .line 26
@@ -262,7 +262,7 @@
     .line 117
     :cond_1
     :goto_1
-    invoke-static {p1}, Lb5/b;->z(Landroid/content/Context;)Landroid/net/NetworkInfo;
+    invoke-static {p1}, Log/c;->B(Landroid/content/Context;)Landroid/net/NetworkInfo;
 
     .line 118
     .line 119
@@ -329,7 +329,7 @@
 
     .line 147
     :cond_3
-    invoke-static {p1}, Lb5/b;->z(Landroid/content/Context;)Landroid/net/NetworkInfo;
+    invoke-static {p1}, Log/c;->B(Landroid/content/Context;)Landroid/net/NetworkInfo;
 
     .line 148
     .line 149
@@ -409,7 +409,7 @@
     .line 181
     .line 182
     .line 183
-    sget v0, Lb5/b;->d:I
+    sget v0, Log/c;->a:I
 
     .line 184
     .line 185
@@ -445,7 +445,7 @@
     .line 201
     .line 202
     .line 203
-    sget v0, Lb5/b;->d:I
+    sget v0, Log/c;->a:I
 
     .line 204
     .line 205
@@ -466,7 +466,7 @@
     .line 212
     .line 213
     .line 214
-    invoke-static {}, LJ4/l;->c()LJ4/l;
+    invoke-static {}, LJ4/l;->b()LJ4/l;
 
     .line 215
     .line 216
@@ -503,13 +503,13 @@
     .line 231
     .line 232
     .line 233
-    invoke-static {}, LI7/g;->H()V
+    invoke-static {}, LI7/g;->x()V
 
     .line 234
     .line 235
     .line 236
     :cond_6
-    sget v0, Lb5/b;->d:I
+    sget v0, Log/c;->a:I
 
     .line 237
     .line 238
@@ -530,7 +530,7 @@
     .line 245
     .line 246
     .line 247
-    invoke-static {}, LJ4/l;->c()LJ4/l;
+    invoke-static {}, LJ4/l;->b()LJ4/l;
 
     .line 248
     .line 249
@@ -543,7 +543,7 @@
     .line 252
     .line 253
     :cond_7
-    sget v0, Lb5/b;->d:I
+    sget v0, Log/c;->a:I
 
     .line 254
     .line 255
@@ -564,7 +564,7 @@
     .line 262
     .line 263
     .line 264
-    sget p2, Lb5/b;->d:I
+    sget p2, Log/c;->a:I
 
     .line 265
     .line 266
@@ -638,7 +638,7 @@
     .line 302
     .line 303
     :cond_8
-    sput p1, Lb5/b;->d:I
+    sput p1, Log/c;->a:I
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

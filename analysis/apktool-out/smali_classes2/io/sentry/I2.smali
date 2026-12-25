@@ -1,6 +1,6 @@
 .class public final Lio/sentry/I2;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -26,11 +26,11 @@
 
 
 # virtual methods
-.method public final a(LU3/c;)Lu8/a;
+.method public final a(LI7/g;)Lu8/a;
     .locals 11
 
     .line 1
-    iget-object v0, p1, LU3/c;->c:Ljava/lang/Object;
+    iget-object v0, p1, LI7/g;->c:Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -41,7 +41,7 @@
 
     .line 5
     .line 6
-    iget-object p1, p1, LU3/c;->b:Ljava/lang/Object;
+    iget-object p1, p1, LI7/g;->b:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -57,7 +57,7 @@
 
     .line 13
     .line 14
-    invoke-static {v0}, Landroid/support/v4/media/session/f;->i(Lu8/a;)Lu8/a;
+    invoke-static {v0}, Lio/sentry/config/a;->c(Lu8/a;)Lu8/a;
 
     .line 15
     .line 16
@@ -152,7 +152,7 @@
 
     .line 57
     .line 58
-    invoke-static {p1}, Landroid/support/v4/media/session/f;->i(Lu8/a;)Lu8/a;
+    invoke-static {p1}, Lio/sentry/config/a;->c(Lu8/a;)Lu8/a;
 
     .line 59
     .line 60

@@ -18,7 +18,7 @@ public class CompatibleDataMessageCallbackService extends Service implements IDa
     }
 
     @Override // android.app.Service
-    public final int onStartCommand(Intent intent, int i10, int i11) {
+    public final int onStartCommand(Intent intent, int i7, int i10) {
         PushService.getInstance().innerInit(getApplicationContext());
         c.a(getApplicationContext(), intent, this);
         return 2;

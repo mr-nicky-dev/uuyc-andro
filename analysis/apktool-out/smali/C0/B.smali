@@ -1,349 +1,236 @@
-.class public final synthetic LC0/B;
+.class public final LC0/B;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements LC0/k;
+
+
+# static fields
+.field public static final b:LC0/B;
+
+.field public static final c:LC0/B;
+
+.field public static final d:LB1/S;
+
+.field public static final e:LB1/S;
+
+.field public static final f:LB1/S;
+
+.field public static final g:LB1/S;
 
 
 # instance fields
-.field public final synthetic a:LC0/v;
-
-.field public final synthetic b:I
-
-.field public final synthetic c:I
-
-.field public final synthetic d:LB/d;
-
-.field public final synthetic e:Ljava/lang/Object;
+.field public final synthetic a:I
 
 
 # direct methods
-.method public synthetic constructor <init>(LC0/v;IILB/d;Lye/h;)V
-    .locals 0
+.method static synthetic constructor <clinit>()V
+    .locals 2
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, LC0/B;
 
     .line 2
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    iput-object p1, p0, LC0/B;->a:LC0/v;
+    invoke-direct {v0, v1}, LC0/B;-><init>(I)V
 
     .line 5
     .line 6
-    iput p2, p0, LC0/B;->b:I
-
     .line 7
+    sput-object v0, LC0/B;->b:LC0/B;
+
     .line 8
-    iput p3, p0, LC0/B;->c:I
-
     .line 9
-    .line 10
-    iput-object p4, p0, LC0/B;->d:LB/d;
+    new-instance v0, LC0/B;
 
+    .line 10
     .line 11
+    const/4 v1, 0x1
+
     .line 12
-    iput-object p5, p0, LC0/B;->e:Ljava/lang/Object;
+    invoke-direct {v0, v1}, LC0/B;-><init>(I)V
 
     .line 13
     .line 14
+    .line 15
+    sput-object v0, LC0/B;->c:LC0/B;
+
+    .line 16
+    .line 17
+    new-instance v0, LB1/S;
+
+    .line 18
+    .line 19
+    const/4 v1, 0x2
+
+    .line 20
+    invoke-direct {v0, v1}, LB1/S;-><init>(I)V
+
+    .line 21
+    .line 22
+    .line 23
+    sput-object v0, LC0/B;->d:LB1/S;
+
+    .line 24
+    .line 25
+    new-instance v0, LB1/S;
+
+    .line 26
+    .line 27
+    const/4 v1, 0x3
+
+    .line 28
+    invoke-direct {v0, v1}, LB1/S;-><init>(I)V
+
+    .line 29
+    .line 30
+    .line 31
+    sput-object v0, LC0/B;->e:LB1/S;
+
+    .line 32
+    .line 33
+    new-instance v0, LB1/S;
+
+    .line 34
+    .line 35
+    const/4 v1, 0x4
+
+    .line 36
+    invoke-direct {v0, v1}, LB1/S;-><init>(I)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v0, LC0/B;->f:LB1/S;
+
+    .line 40
+    .line 41
+    new-instance v0, LB1/S;
+
+    .line 42
+    .line 43
+    const/4 v1, 0x5
+
+    .line 44
+    invoke-direct {v0, v1}, LB1/S;-><init>(I)V
+
+    .line 45
+    .line 46
+    .line 47
+    sput-object v0, LC0/B;->g:LB1/S;
+
+    .line 48
+    .line 49
+    return-void
+.end method
+
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, LC0/B;->a:I
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 17
+.method public a(ILC0/x;)J
+    .locals 1
 
     .line 1
-    move-object/from16 v0, p0
+    iget v0, p0, LC0/B;->a:I
 
     .line 2
     .line 3
-    iget-object v1, v0, LC0/B;->a:LC0/v;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    iget-object v2, v1, LC0/v;->e:Ljava/lang/Object;
-
     .line 6
+    iget-object p2, p2, LC0/x;->e:Ljava/lang/Object;
+
     .line 7
-    check-cast v2, LB1/W;
-
     .line 8
+    check-cast p2, LB1/V;
+
     .line 9
-    iget-object v3, v0, LC0/B;->e:Ljava/lang/Object;
-
     .line 10
-    .line 11
-    invoke-interface {v3}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-virtual {p2, p1}, LB1/V;->k(I)J
 
+    .line 11
     .line 12
     .line 13
+    move-result-wide p1
+
     .line 14
-    move-result-object v3
+    return-wide p1
 
     .line 15
-    check-cast v3, Ljava/lang/Number;
+    :pswitch_0
+    iget-object p2, p2, LC0/x;->e:Ljava/lang/Object;
 
     .line 16
     .line 17
-    invoke-virtual {v3}, Ljava/lang/Number;->intValue()I
+    check-cast p2, LB1/V;
 
     .line 18
     .line 19
-    .line 20
-    move-result v3
+    iget-object p2, p2, LB1/V;->a:LB1/U;
 
+    .line 20
     .line 21
-    iget-object v4, v0, LC0/B;->d:LB/d;
+    iget-object p2, p2, LB1/U;->a:LB1/g;
 
     .line 22
     .line 23
-    iget-boolean v5, v4, LB/d;->b:Z
+    iget-object p2, p2, LB1/g;->b:Ljava/lang/String;
 
     .line 24
     .line 25
-    invoke-virtual {v4}, LB/d;->K()LC0/m;
+    invoke-static {p1, p2}, Lr0/M;->q(ILjava/lang/CharSequence;)I
 
     .line 26
     .line 27
     .line 28
-    move-result-object v4
+    move-result v0
 
     .line 29
-    sget-object v6, LC0/m;->a:LC0/m;
+    invoke-static {p1, p2}, Lr0/M;->p(ILjava/lang/CharSequence;)I
 
     .line 30
     .line 31
-    const/4 v7, 0x0
-
     .line 32
-    const/4 v8, 0x1
+    move-result p1
 
     .line 33
-    if-ne v4, v6, :cond_0
+    invoke-static {v0, p1}, LB1/s;->b(II)J
 
     .line 34
     .line 35
-    move v4, v8
-
     .line 36
-    goto :goto_0
+    move-result-wide p1
 
     .line 37
-    :cond_0
-    move v4, v7
+    return-wide p1
 
     .line 38
-    :goto_0
-    iget v6, v0, LC0/B;->b:I
+    nop
 
     .line 39
-    .line 40
-    invoke-virtual {v2, v6}, LB1/W;->k(I)J
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-wide v9
-
-    .line 44
-    iget-object v11, v2, LB1/W;->b:LB1/z;
-
-    .line 45
-    .line 46
-    sget v12, LB1/Z;->c:I
-
-    .line 47
-    .line 48
-    const/16 v12, 0x20
-
-    .line 49
-    .line 50
-    shr-long v12, v9, v12
-
-    .line 51
-    .line 52
-    long-to-int v12, v12
-
-    .line 53
-    invoke-virtual {v11, v12}, LB1/z;->d(I)I
-
-    .line 54
-    .line 55
-    .line 56
-    move-result v13
-
-    .line 57
-    iget v14, v11, LB1/z;->f:I
-
-    .line 58
-    .line 59
-    if-ne v13, v3, :cond_1
-
-    .line 60
-    .line 61
-    goto :goto_1
-
-    .line 62
-    :cond_1
-    if-lt v3, v14, :cond_2
-
-    .line 63
-    .line 64
-    add-int/lit8 v12, v14, -0x1
-
-    .line 65
-    .line 66
-    invoke-virtual {v2, v12}, LB1/W;->h(I)I
-
-    .line 67
-    .line 68
-    .line 69
-    move-result v12
-
-    .line 70
-    goto :goto_1
-
-    .line 71
-    :cond_2
-    invoke-virtual {v2, v3}, LB1/W;->h(I)I
-
-    .line 72
-    .line 73
-    .line 74
-    move-result v12
-
-    .line 75
-    :goto_1
-    const-wide v15, 0xffffffffL
-
-    .line 76
-    .line 77
-    .line 78
-    .line 79
-    .line 80
-    and-long/2addr v9, v15
-
-    .line 81
-    long-to-int v2, v9
-
-    .line 82
-    invoke-virtual {v11, v2}, LB1/z;->d(I)I
-
-    .line 83
-    .line 84
-    .line 85
-    move-result v9
-
-    .line 86
-    if-ne v9, v3, :cond_3
-
-    .line 87
-    .line 88
-    goto :goto_2
-
-    .line 89
-    :cond_3
-    if-lt v3, v14, :cond_4
-
-    .line 90
-    .line 91
-    sub-int/2addr v14, v8
-
-    .line 92
-    invoke-virtual {v11, v14, v7}, LB1/z;->c(IZ)I
-
-    .line 93
-    .line 94
-    .line 95
-    move-result v2
-
-    .line 96
-    goto :goto_2
-
-    .line 97
-    :cond_4
-    invoke-virtual {v11, v3, v7}, LB1/z;->c(IZ)I
-
-    .line 98
-    .line 99
-    .line 100
-    move-result v2
-
-    .line 101
-    :goto_2
-    iget v3, v0, LC0/B;->c:I
-
-    .line 102
-    .line 103
-    if-ne v12, v3, :cond_5
-
-    .line 104
-    .line 105
-    invoke-virtual {v1, v2}, LC0/v;->b(I)LC0/x;
-
-    .line 106
-    .line 107
-    .line 108
-    move-result-object v1
-
-    .line 109
-    return-object v1
-
-    .line 110
-    :cond_5
-    if-ne v2, v3, :cond_6
-
-    .line 111
-    .line 112
-    invoke-virtual {v1, v12}, LC0/v;->b(I)LC0/x;
-
-    .line 113
-    .line 114
-    .line 115
-    move-result-object v1
-
-    .line 116
-    return-object v1
-
-    .line 117
-    :cond_6
-    xor-int v3, v5, v4
-
-    .line 118
-    .line 119
-    if-eqz v3, :cond_7
-
-    .line 120
-    .line 121
-    if-gt v6, v2, :cond_8
-
-    .line 122
-    .line 123
-    goto :goto_3
-
-    .line 124
-    :cond_7
-    if-lt v6, v12, :cond_9
-
-    .line 125
-    .line 126
-    :cond_8
-    move v12, v2
-
-    .line 127
-    :cond_9
-    :goto_3
-    invoke-virtual {v1, v12}, LC0/v;->b(I)LC0/x;
-
-    .line 128
-    .line 129
-    .line 130
-    move-result-object v1
-
-    .line 131
-    return-object v1
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

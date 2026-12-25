@@ -1,36 +1,36 @@
 package com.remote.proto;
 
-import Bf.s;
-import Of.l;
-import p012ac.h;
-import p012ac.k;
-import p027bc.C1249c7;
-import p027bc.G3;
-import p027bc.K6;
-import p027bc.U3;
-import p257rb.a;
+import Df.s;
+import Y4.b;
+import p044cc.h;
+import p044cc.k;
+import p057dc.C1439c7;
+import p057dc.G3;
+import p057dc.K6;
+import p057dc.U3;
+import p284tb.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class RecvSystemMetricsResponse extends k {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public G3 f29678c;
+    public G3 f28892c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public K6 f29679d;
+    public K6 f28893d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public h f29680e;
+    public h f28894e;
 
-    @Override // p012ac.k
+    @Override // p044cc.k
     public final void a(U3 u10) {
         super.a(u10);
-        C1249c7 c1249c7 = u10.f21094p;
-        if (c1249c7 != null) {
-            this.f29678c = c1249c7.f21290e;
-            this.f29679d = c1249c7.f21291f;
-            String str = c1249c7.f21289d;
+        C1439c7 c1439c7 = u10.f32318p;
+        if (c1439c7 != null) {
+            this.f28892c = c1439c7.f32514e;
+            this.f28893d = c1439c7.f32515f;
+            String str = c1439c7.f32513d;
             h hVar = null;
             objB = null;
             Object objB = null;
@@ -38,19 +38,19 @@ public final class RecvSystemMetricsResponse extends k {
                 str = null;
             }
             if (str != null) {
-                s sVar = da.h.f32575a;
+                s sVar = fa.h.f36221a;
                 try {
                     if (str.length() != 0) {
-                        s sVar2 = da.h.f32575a;
+                        s sVar2 = fa.h.f36221a;
                         sVar2.getClass();
-                        objB = sVar2.b(l.K(h.Companion.serializer()), str);
+                        objB = sVar2.b(b.A(h.Companion.serializer()), str);
                     }
                 } catch (Exception e5) {
                     a.c("JsonIO", str, e5);
                 }
                 hVar = (h) objB;
             }
-            this.f29680e = hVar;
+            this.f28894e = hVar;
         }
     }
 }

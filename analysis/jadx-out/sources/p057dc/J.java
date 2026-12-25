@@ -1,0 +1,38 @@
+package p057dc;
+
+import Qe.k;
+import Qe.w;
+import Wf.m;
+import p130ie.f;
+import p130ie.j;
+import p130ie.q;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class J extends j {
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public static final I f32055d = new I(f.LENGTH_DELIMITED, w.a(J.class), q.PROTO_3, null);
+    private static final long serialVersionUID = 0;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public J(m mVar) {
+        super(f32055d, mVar);
+        k.e(mVar, "unknownFields");
+    }
+
+    public final boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        return (obj instanceof J) && k.a(b(), ((J) obj).b());
+    }
+
+    public final int hashCode() {
+        return b().hashCode();
+    }
+
+    public final String toString() {
+        return "CheckEnvReq{}";
+    }
+}

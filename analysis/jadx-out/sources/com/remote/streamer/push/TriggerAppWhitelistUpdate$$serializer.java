@@ -1,20 +1,21 @@
 package com.remote.streamer.push;
 
-import Af.InterfaceC0106z;
-import Af.T;
-import Af.V;
-import Cf.q;
-import Oe.k;
-import p330wf.b;
-import p357ye.c;
-import p358yf.g;
-import p371zf.a;
-import p371zf.d;
+import Ae.InterfaceC0074c;
+import Af.g;
+import Bf.a;
+import Bf.c;
+import Bf.d;
+import Cf.InterfaceC0282z;
+import Cf.T;
+import Cf.V;
+import Ef.q;
+import Qe.k;
+import p361yf.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@c
-public final /* synthetic */ class TriggerAppWhitelistUpdate$$serializer implements InterfaceC0106z {
+@InterfaceC0074c
+public final /* synthetic */ class TriggerAppWhitelistUpdate$$serializer implements InterfaceC0282z {
     public static final int $stable;
     public static final TriggerAppWhitelistUpdate$$serializer INSTANCE;
     private static final g descriptor;
@@ -29,41 +30,41 @@ public final /* synthetic */ class TriggerAppWhitelistUpdate$$serializer impleme
     private TriggerAppWhitelistUpdate$$serializer() {
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public final b[] childSerializers() {
         return new b[0];
     }
 
-    @Override // p330wf.a
-    public final TriggerAppWhitelistUpdate deserialize(p371zf.c cVar) {
+    @Override // p361yf.a
+    public final TriggerAppWhitelistUpdate deserialize(c cVar) {
         k.e(cVar, "decoder");
         g gVar = descriptor;
         a aVarB = cVar.b(gVar);
-        int iK = aVarB.k(gVar);
-        if (iK != -1) {
-            throw new q(iK);
+        int iU = aVarB.u(gVar);
+        if (iU != -1) {
+            throw new q(iU);
         }
         aVarB.c(gVar);
         return new TriggerAppWhitelistUpdate(0, null);
     }
 
-    @Override // p330wf.a
+    @Override // p361yf.a
     public final g getDescriptor() {
         return descriptor;
     }
 
-    @Override // p330wf.b
+    @Override // p361yf.b
     public final void serialize(d dVar, TriggerAppWhitelistUpdate triggerAppWhitelistUpdate) {
         k.e(dVar, "encoder");
         k.e(triggerAppWhitelistUpdate, "value");
         g gVar = descriptor;
-        p371zf.b bVarB = dVar.b(gVar);
+        Bf.b bVarB = dVar.b(gVar);
         PushMsg.write$Self(triggerAppWhitelistUpdate, bVarB, gVar);
         bVarB.c(gVar);
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public /* bridge */ b[] typeParametersSerializers() {
-        return T.f1593b;
+        return T.f3872b;
     }
 }

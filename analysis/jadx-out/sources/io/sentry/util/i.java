@@ -6,22 +6,22 @@ import java.util.List;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class i {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final ConcurrentHashMap f39245a = new ConcurrentHashMap();
+    public static final ConcurrentHashMap f39536a = new ConcurrentHashMap();
 
     public static boolean a(String str, List list) {
         if (str != null && list != null && !list.isEmpty()) {
-            ConcurrentHashMap concurrentHashMap = f39245a;
+            ConcurrentHashMap concurrentHashMap = f39536a;
             if (concurrentHashMap.containsKey(str)) {
                 return ((Boolean) concurrentHashMap.get(str)).booleanValue();
             }
             Iterator it = list.iterator();
             while (it.hasNext()) {
-                if (((E) it.next()).f37804a.equalsIgnoreCase(str)) {
+                if (((E) it.next()).f38096a.equalsIgnoreCase(str)) {
                     concurrentHashMap.put(str, Boolean.TRUE);
                     return true;
                 }
@@ -29,7 +29,7 @@ public abstract class i {
             Iterator it2 = list.iterator();
             while (it2.hasNext()) {
                 try {
-                    Pattern pattern = ((E) it2.next()).f37805b;
+                    Pattern pattern = ((E) it2.next()).f38097b;
                     if (pattern == null ? false : pattern.matcher(str).matches()) {
                         concurrentHashMap.put(str, Boolean.TRUE);
                         return true;

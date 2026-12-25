@@ -1,63 +1,63 @@
 package T1;
 
-import Oe.w;
+import Qe.w;
 import com.huawei.hms.push.constant.RemoteMessageConst;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b {
-    public static final /* synthetic */ Ve.e[] k;
+    public static final /* synthetic */ Xe.e[] k;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Object f12920a;
+    public final Object f13420a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final X1.g f12921b;
+    public final X1.g f13421b;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final p037c5.a f12923d;
+    public final p037c5.a f13423d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final U3.l f12924e;
+    public final U3.l f13424e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final p037c5.a f12925f;
+    public final p037c5.a f13425f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final U3.l f12926g;
+    public final U3.l f13426g;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final c f12922c = new c("parent");
+    public final c f13422c = new c("parent");
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final a f12927h = new a(this, new k("wrap"));
+    public final a f13427h = new a(this, new k("wrap"));
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final a f12928i = new a(this, new k("wrap"));
+    public final a f13428i = new a(this, new k("wrap"));
     public final a j = new a(this);
 
     static {
-        Oe.m mVar = new Oe.m(b.class, "width", "getWidth()Landroidx/constraintlayout/compose/Dimension;", 0);
-        w.f11157a.getClass();
-        k = new Ve.e[]{mVar, new Oe.m(b.class, "height", "getHeight()Landroidx/constraintlayout/compose/Dimension;", 0), new Oe.m(b.class, RemoteMessageConst.Notification.VISIBILITY, "getVisibility()Landroidx/constraintlayout/compose/Visibility;", 0), new Oe.m(b.class, "scaleX", "getScaleX()F", 0), new Oe.m(b.class, "scaleY", "getScaleY()F", 0), new Oe.m(b.class, "rotationX", "getRotationX()F", 0), new Oe.m(b.class, "rotationY", "getRotationY()F", 0), new Oe.m(b.class, "rotationZ", "getRotationZ()F", 0), new Oe.m(b.class, "translationX", "getTranslationX-D9Ej5fM()F", 0), new Oe.m(b.class, "translationY", "getTranslationY-D9Ej5fM()F", 0), new Oe.m(b.class, "translationZ", "getTranslationZ-D9Ej5fM()F", 0), new Oe.m(b.class, "pivotX", "getPivotX()F", 0), new Oe.m(b.class, "pivotY", "getPivotY()F", 0), new Oe.m(b.class, "horizontalChainWeight", "getHorizontalChainWeight()F", 0), new Oe.m(b.class, "verticalChainWeight", "getVerticalChainWeight()F", 0)};
+        Qe.m mVar = new Qe.m(b.class, "width", "getWidth()Landroidx/constraintlayout/compose/Dimension;", 0);
+        w.f12327a.getClass();
+        k = new Xe.e[]{mVar, new Qe.m(b.class, "height", "getHeight()Landroidx/constraintlayout/compose/Dimension;", 0), new Qe.m(b.class, RemoteMessageConst.Notification.VISIBILITY, "getVisibility()Landroidx/constraintlayout/compose/Visibility;", 0), new Qe.m(b.class, "scaleX", "getScaleX()F", 0), new Qe.m(b.class, "scaleY", "getScaleY()F", 0), new Qe.m(b.class, "rotationX", "getRotationX()F", 0), new Qe.m(b.class, "rotationY", "getRotationY()F", 0), new Qe.m(b.class, "rotationZ", "getRotationZ()F", 0), new Qe.m(b.class, "translationX", "getTranslationX-D9Ej5fM()F", 0), new Qe.m(b.class, "translationY", "getTranslationY-D9Ej5fM()F", 0), new Qe.m(b.class, "translationZ", "getTranslationZ-D9Ej5fM()F", 0), new Qe.m(b.class, "pivotX", "getPivotX()F", 0), new Qe.m(b.class, "pivotY", "getPivotY()F", 0), new Qe.m(b.class, "horizontalChainWeight", "getHorizontalChainWeight()F", 0), new Qe.m(b.class, "verticalChainWeight", "getVerticalChainWeight()F", 0)};
     }
 
     public b(Object obj, X1.g gVar) {
-        this.f12920a = obj;
-        this.f12921b = gVar;
-        this.f12923d = new p037c5.a(-2, gVar);
-        this.f12924e = new U3.l(0, gVar);
-        this.f12925f = new p037c5.a(-1, gVar);
-        this.f12926g = new U3.l(1, gVar);
+        this.f13420a = obj;
+        this.f13421b = gVar;
+        this.f13423d = new p037c5.a(-2, gVar);
+        this.f13424e = new U3.l(0, gVar);
+        this.f13425f = new p037c5.a(-1, gVar);
+        this.f13426g = new U3.l(1, gVar);
     }
 
     public final void a(k kVar) {
-        Ve.e eVar = k[0];
-        a aVar = this.f12927h;
+        Xe.e eVar = k[0];
+        a aVar = this.f13427h;
         aVar.getClass();
-        Oe.k.e(eVar, "property");
-        Object obj = aVar.f5773b;
-        aVar.f5773b = kVar;
+        Qe.k.e(eVar, "property");
+        Object obj = aVar.f6454b;
+        aVar.f6454b = kVar;
         aVar.u(eVar, obj, kVar);
     }
 }

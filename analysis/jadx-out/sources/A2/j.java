@@ -10,19 +10,19 @@ import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.TextView;
 import android.window.BackEvent;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class j {
-    public static Context a(Context context, int i10) {
-        return context.createDeviceContext(i10);
+    public static Context a(Context context, int i7) {
+        return context.createDeviceContext(i7);
     }
 
     public static AccessibilityNodeInfo.AccessibilityAction b() {
         return AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_IN_DIRECTION;
     }
 
-    public static float c(VelocityTracker velocityTracker, int i10) {
-        return velocityTracker.getAxisVelocity(i10);
+    public static float c(VelocityTracker velocityTracker, int i7) {
+        return velocityTracker.getAxisVelocity(i7);
     }
 
     public static void d(AccessibilityNodeInfo accessibilityNodeInfo, Rect rect) {
@@ -41,12 +41,12 @@ public abstract class j {
         return context.getDeviceId();
     }
 
-    public static int h(ViewConfiguration viewConfiguration, int i10, int i11, int i12) {
-        return viewConfiguration.getScaledMaximumFlingVelocity(i10, i11, i12);
+    public static int h(ViewConfiguration viewConfiguration, int i7, int i10, int i11) {
+        return viewConfiguration.getScaledMaximumFlingVelocity(i7, i10, i11);
     }
 
-    public static int i(ViewConfiguration viewConfiguration, int i10, int i11, int i12) {
-        return viewConfiguration.getScaledMinimumFlingVelocity(i10, i11, i12);
+    public static int i(ViewConfiguration viewConfiguration, int i7, int i10, int i11) {
+        return viewConfiguration.getScaledMinimumFlingVelocity(i7, i10, i11);
     }
 
     public static boolean j(AccessibilityNodeInfo accessibilityNodeInfo) {
@@ -58,7 +58,7 @@ public abstract class j {
     }
 
     public static float l(BackEvent backEvent) {
-        Oe.k.e(backEvent, "backEvent");
+        Qe.k.e(backEvent, "backEvent");
         return backEvent.getProgress();
     }
 
@@ -70,22 +70,22 @@ public abstract class j {
         accessibilityNodeInfo.setAccessibilityDataSensitive(z);
     }
 
-    public static void o(TextView textView, int i10, float f10) {
-        textView.setLineHeight(i10, f10);
+    public static void o(TextView textView, int i7, float f10) {
+        textView.setLineHeight(i7, f10);
     }
 
     public static int p(BackEvent backEvent) {
-        Oe.k.e(backEvent, "backEvent");
+        Qe.k.e(backEvent, "backEvent");
         return backEvent.getSwipeEdge();
     }
 
     public static float q(BackEvent backEvent) {
-        Oe.k.e(backEvent, "backEvent");
+        Qe.k.e(backEvent, "backEvent");
         return backEvent.getTouchX();
     }
 
     public static float r(BackEvent backEvent) {
-        Oe.k.e(backEvent, "backEvent");
+        Qe.k.e(backEvent, "backEvent");
         return backEvent.getTouchY();
     }
 }

@@ -1,0 +1,348 @@
+.class public final Ldc/N0;
+.super Lie/n;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+
+# virtual methods
+.method public final d(Lt8/b;)Ljava/lang/Object;
+    .locals 6
+
+    .line 1
+    const-string v0, "reader"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object v0, Ldc/e0;->d:Ldc/e0;
+
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Lt8/b;->w()J
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-wide v1
+
+    .line 12
+    :goto_0
+    iget-object v3, p1, Lt8/b;->b:Ljava/lang/Object;
+
+    .line 13
+    .line 14
+    check-cast v3, Lie/b;
+
+    .line 15
+    .line 16
+    invoke-virtual {v3}, Lie/b;->g()I
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v3
+
+    .line 20
+    const/4 v4, -0x1
+
+    .line 21
+    if-eq v3, v4, :cond_1
+
+    .line 22
+    .line 23
+    const/4 v4, 0x1
+
+    .line 24
+    if-ne v3, v4, :cond_0
+
+    .line 25
+    .line 26
+    :try_start_0
+    sget-object v4, Ldc/e0;->c:Ldc/d0;
+
+    .line 27
+    .line 28
+    invoke-virtual {v4, p1}, Lie/e;->d(Lt8/b;)Ljava/lang/Object;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+    :try_end_0
+    .catch Lie/m; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 32
+    goto :goto_0
+
+    .line 33
+    :catch_0
+    move-exception v4
+
+    .line 34
+    sget-object v5, Lie/f;->b:Lie/f;
+
+    .line 35
+    .line 36
+    iget v4, v4, Lie/m;->a:I
+
+    .line 37
+    .line 38
+    int-to-long v4, v4
+
+    .line 39
+    invoke-static {v4, v5}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v4
+
+    .line 43
+    invoke-virtual {p1, v3, v4}, Lt8/b;->u(ILjava/lang/Long;)V
+
+    .line 44
+    .line 45
+    .line 46
+    goto :goto_0
+
+    .line 47
+    :cond_0
+    invoke-virtual {p1, v3}, Lt8/b;->L(I)V
+
+    .line 48
+    .line 49
+    .line 50
+    goto :goto_0
+
+    .line 51
+    :cond_1
+    invoke-virtual {p1, v1, v2}, Lt8/b;->A(J)LWf/m;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p1
+
+    .line 55
+    new-instance v1, Ldc/O0;
+
+    .line 56
+    .line 57
+    check-cast v0, Ldc/e0;
+
+    .line 58
+    .line 59
+    invoke-direct {v1, v0, p1}, Ldc/O0;-><init>(Ldc/e0;LWf/m;)V
+
+    .line 60
+    .line 61
+    .line 62
+    return-object v1
+.end method
+
+.method public final f(LGf/a;Ljava/lang/Object;)V
+    .locals 3
+
+    .line 1
+    check-cast p2, Ldc/O0;
+
+    .line 2
+    .line 3
+    const-string v0, "writer"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    const-string v0, "value"
+
+    .line 9
+    .line 10
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    iget-object v0, p2, Ldc/O0;->d:Ldc/e0;
+
+    .line 14
+    .line 15
+    sget-object v1, Ldc/e0;->d:Ldc/e0;
+
+    .line 16
+    .line 17
+    if-eq v0, v1, :cond_0
+
+    .line 18
+    .line 19
+    sget-object v1, Ldc/e0;->c:Ldc/d0;
+
+    .line 20
+    .line 21
+    const/4 v2, 0x1
+
+    .line 22
+    invoke-virtual {v1, p1, v2, v0}, Lie/n;->h(LGf/a;ILjava/lang/Object;)V
+
+    .line 23
+    .line 24
+    .line 25
+    :cond_0
+    invoke-virtual {p2}, Lie/j;->b()LWf/m;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p2
+
+    .line 29
+    invoke-virtual {p1, p2}, LGf/a;->d(LWf/m;)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-void
+.end method
+
+.method public final g(Lie/p;Ljava/lang/Object;)V
+    .locals 2
+
+    .line 1
+    check-cast p2, Ldc/O0;
+
+    .line 2
+    .line 3
+    const-string v0, "writer"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    const-string v0, "value"
+
+    .line 9
+    .line 10
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {p2}, Lie/j;->b()LWf/m;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v0
+
+    .line 17
+    invoke-virtual {p1, v0}, Lie/p;->d(LWf/m;)V
+
+    .line 18
+    .line 19
+    .line 20
+    iget-object p2, p2, Ldc/O0;->d:Ldc/e0;
+
+    .line 21
+    .line 22
+    sget-object v0, Ldc/e0;->d:Ldc/e0;
+
+    .line 23
+    .line 24
+    if-eq p2, v0, :cond_0
+
+    .line 25
+    .line 26
+    sget-object v0, Ldc/e0;->c:Ldc/d0;
+
+    .line 27
+    .line 28
+    const/4 v1, 0x1
+
+    .line 29
+    invoke-virtual {v0, p1, v1, p2}, Lie/n;->i(Lie/p;ILjava/lang/Object;)V
+
+    .line 30
+    .line 31
+    .line 32
+    :cond_0
+    return-void
+.end method
+
+.method public final j(Ljava/lang/Object;)I
+    .locals 3
+
+    .line 1
+    check-cast p1, Ldc/O0;
+
+    .line 2
+    .line 3
+    const-string v0, "value"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Lie/j;->b()LWf/m;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    invoke-virtual {v0}, LWf/m;->d()I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iget-object p1, p1, Ldc/O0;->d:Ldc/e0;
+
+    .line 17
+    .line 18
+    sget-object v1, Ldc/e0;->d:Ldc/e0;
+
+    .line 19
+    .line 20
+    if-eq p1, v1, :cond_0
+
+    .line 21
+    .line 22
+    sget-object v1, Ldc/e0;->c:Ldc/d0;
+
+    .line 23
+    .line 24
+    const/4 v2, 0x1
+
+    .line 25
+    invoke-virtual {v1, v2, p1}, Lie/n;->k(ILjava/lang/Object;)I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result p1
+
+    .line 29
+    add-int/2addr p1, v0
+
+    .line 30
+    return p1
+
+    .line 31
+    :cond_0
+    return v0
+.end method

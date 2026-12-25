@@ -1,6 +1,6 @@
 .class public final Lcom/netease/nis/quicklogin/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/netease/nis/basesdk/HttpUtil$ResponseCallBack;
@@ -567,7 +567,7 @@
 
     .line 189
     .line 190
-    invoke-interface {v0, p1}, Lcom/netease/nis/quicklogin/b;->a(Lcom/netease/nis/quicklogin/d;)V
+    invoke-interface {v0, p1}, Lcom/netease/nis/quicklogin/b;->b(Lcom/netease/nis/quicklogin/d;)V
 
     .line 191
     .line 192

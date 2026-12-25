@@ -4,20 +4,20 @@ package com.unicom.online.account.kernel;
 public final class t extends Exception {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final int f30486a;
+    private final int f29703a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final String f30487b;
+    private final String f29704b;
 
     public t(o oVar) {
-        super(oVar.f30482A);
-        this.f30486a = Integer.parseInt(oVar.z);
-        this.f30487b = oVar.f30482A;
+        super(oVar.f29699A);
+        this.f29703a = Integer.parseInt(oVar.z);
+        this.f29704b = oVar.f29699A;
     }
 
     public t(o oVar, Exception exc) {
-        super(oVar.f30482A);
-        this.f30486a = Integer.parseInt(oVar.z);
-        this.f30487b = oVar.f30482A + " case by : " + exc.getMessage();
+        super(oVar.f29699A);
+        this.f29703a = Integer.parseInt(oVar.z);
+        this.f29704b = oVar.f29699A + " case by : " + exc.getMessage();
     }
 }

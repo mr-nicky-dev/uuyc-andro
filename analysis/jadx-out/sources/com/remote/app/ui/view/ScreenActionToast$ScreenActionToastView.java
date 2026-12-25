@@ -1,44 +1,45 @@
 package com.remote.app.ui.view;
 
-import Cc.e;
-import H9.C0514d;
+import Ec.e;
+import J9.C0558d;
+import S9.n;
 import android.graphics.Rect;
 import android.view.TouchDelegate;
 import android.view.View;
 import androidx.appcompat.widget.AppCompatImageView;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import p025ba.n;
+import p055da.o;
 
 /* JADX INFO: Access modifiers changed from: package-private */
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ScreenActionToast$ScreenActionToastView extends ConstraintLayout {
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public static final /* synthetic */ int f29412v = 0;
+    public static final /* synthetic */ int f28628v = 0;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public e f29413s;
+    public e f28629s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public C0514d f29414t;
+    public C0558d f28630t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public C0514d f29415u;
+    public C0558d f28631u;
 
     @Override // androidx.constraintlayout.widget.ConstraintLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
-        super.onLayout(z, i10, i11, i12, i13);
-        e eVar = this.f29413s;
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
+        super.onLayout(z, i7, i10, i11, i12);
+        e eVar = this.f28629s;
         if (eVar != null) {
-            AppCompatImageView appCompatImageView = (AppCompatImageView) eVar.f3507d;
+            AppCompatImageView appCompatImageView = (AppCompatImageView) eVar.f5864d;
             if (appCompatImageView.getVisibility() != 0) {
                 setTouchDelegate(null);
             } else {
                 int top = appCompatImageView.getTop();
                 int width = getWidth() - appCompatImageView.getRight();
                 int height = getHeight() - appCompatImageView.getBottom();
-                int i14 = n.f20592a;
+                int i13 = o.f31816a;
                 Rect rect = new Rect();
                 appCompatImageView.getHitRect(rect);
                 Object parent = appCompatImageView.getParent();
@@ -48,6 +49,6 @@ public final class ScreenActionToast$ScreenActionToastView extends ConstraintLay
                 }
             }
         }
-        Q9.n.a(false);
+        n.a(false);
     }
 }

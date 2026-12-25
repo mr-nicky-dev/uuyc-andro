@@ -1,32 +1,32 @@
 package io.sentry;
 
-import io.sentry.android.core.C2025f;
+import io.sentry.android.core.C2028f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class K2 extends F0.T {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public boolean f37873e;
+    public boolean f38165e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f37874f;
+    public boolean f38166f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public Long f37875g;
+    public Long f38167g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public Long f37876h;
+    public Long f38168h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public C2025f f37877i;
+    public C2028f f38169i;
 
     public K2() {
         super(4, false);
-        this.f37873e = false;
-        this.f37874f = false;
-        this.f37875g = null;
-        this.f37876h = null;
-        this.f37877i = null;
+        this.f38165e = false;
+        this.f38166f = false;
+        this.f38167g = null;
+        this.f38168h = null;
+        this.f38169i = null;
     }
 }

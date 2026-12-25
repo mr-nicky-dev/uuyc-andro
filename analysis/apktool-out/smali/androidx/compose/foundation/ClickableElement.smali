@@ -1,6 +1,6 @@
 .class final Landroidx/compose/foundation/ClickableElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -22,11 +22,11 @@
 
 .field public final f:Ljava/lang/String;
 
-.field public final g:LNe/a;
+.field public final g:LPe/a;
 
 
 # direct methods
-.method public constructor <init>(Lg0/i;Lc0/S;ZZLjava/lang/String;LNe/a;)V
+.method public constructor <init>(Lg0/i;Lc0/S;ZZLjava/lang/String;LPe/a;)V
     .locals 0
 
     .line 1
@@ -55,7 +55,7 @@
 
     .line 13
     .line 14
-    iput-object p6, p0, Landroidx/compose/foundation/ClickableElement;->g:LNe/a;
+    iput-object p6, p0, Landroidx/compose/foundation/ClickableElement;->g:LPe/a;
 
     .line 15
     .line 16
@@ -75,7 +75,7 @@
     const/4 v6, 0x0
 
     .line 4
-    iget-object v7, p0, Landroidx/compose/foundation/ClickableElement;->g:LNe/a;
+    iget-object v7, p0, Landroidx/compose/foundation/ClickableElement;->g:LPe/a;
 
     .line 5
     .line 6
@@ -99,7 +99,7 @@
 
     .line 15
     .line 16
-    invoke-direct/range {v0 .. v7}, Lc0/f;-><init>(Lg0/i;Lc0/S;ZZLjava/lang/String;Ly1/g;LNe/a;)V
+    invoke-direct/range {v0 .. v7}, Lc0/f;-><init>(Lg0/i;Lc0/S;ZZLjava/lang/String;Ly1/g;LPe/a;)V
 
     .line 17
     .line 18
@@ -159,7 +159,7 @@
 
     .line 21
     .line 22
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 23
     .line 24
@@ -183,7 +183,7 @@
 
     .line 32
     .line 33
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 34
     .line 35
@@ -239,7 +239,7 @@
 
     .line 57
     .line 58
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 59
     .line 60
@@ -255,11 +255,11 @@
 
     .line 65
     :cond_7
-    iget-object v0, p0, Landroidx/compose/foundation/ClickableElement;->g:LNe/a;
+    iget-object v0, p0, Landroidx/compose/foundation/ClickableElement;->g:LPe/a;
 
     .line 66
     .line 67
-    iget-object p1, p1, Landroidx/compose/foundation/ClickableElement;->g:LNe/a;
+    iget-object p1, p1, Landroidx/compose/foundation/ClickableElement;->g:LPe/a;
 
     .line 68
     .line 69
@@ -398,7 +398,7 @@
 
     .line 49
     .line 50
-    iget-object v0, p0, Landroidx/compose/foundation/ClickableElement;->g:LNe/a;
+    iget-object v0, p0, Landroidx/compose/foundation/ClickableElement;->g:LPe/a;
 
     .line 51
     .line 52
@@ -430,7 +430,7 @@
     const/4 v6, 0x0
 
     .line 5
-    iget-object v7, p0, Landroidx/compose/foundation/ClickableElement;->g:LNe/a;
+    iget-object v7, p0, Landroidx/compose/foundation/ClickableElement;->g:LPe/a;
 
     .line 6
     .line 7
@@ -454,7 +454,7 @@
 
     .line 16
     .line 17
-    invoke-virtual/range {v0 .. v7}, Lc0/f;->e1(Lg0/i;Lc0/S;ZZLjava/lang/String;Ly1/g;LNe/a;)V
+    invoke-virtual/range {v0 .. v7}, Lc0/f;->e1(Lg0/i;Lc0/S;ZZLjava/lang/String;Ly1/g;LPe/a;)V
 
     .line 18
     .line 19

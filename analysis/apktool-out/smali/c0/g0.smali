@@ -1,165 +1,175 @@
-.class public abstract Lc0/g0;
+.class public Lc0/g0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements Lc0/e0;
 
 
-# static fields
-.field public static final a:LF0/A;
+# instance fields
+.field public final a:Landroid/widget/Magnifier;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>(Landroid/widget/Magnifier;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lc0/f0;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const/4 v1, 0x0
-
     .line 4
-    invoke-direct {v0, v1}, Lc0/f0;-><init>(I)V
+    iput-object p1, p0, Lc0/g0;->a:Landroid/widget/Magnifier;
 
     .line 5
     .line 6
-    .line 7
-    new-instance v1, LF0/A;
-
-    .line 8
-    .line 9
-    invoke-direct {v1, v0}, LF0/A;-><init>(LNe/d;)V
-
-    .line 10
-    .line 11
-    .line 12
-    sput-object v1, Lc0/g0;->a:LF0/A;
-
-    .line 13
-    .line 14
     return-void
 .end method
 
-.method public static final a(LF0/q;)Lc0/i;
-    .locals 10
+
+# virtual methods
+.method public a(JJ)V
+    .locals 2
 
     .line 1
-    const v0, 0x10dd5ab0
+    iget-object p3, p0, Lc0/g0;->a:Landroid/widget/Magnifier;
 
     .line 2
     .line 3
-    .line 4
-    invoke-virtual {p0, v0}, LF0/q;->Y(I)V
+    const/16 p4, 0x20
 
+    .line 4
     .line 5
+    shr-long v0, p1, p4
+
     .line 6
     .line 7
-    sget-object v0, Lc0/g0;->a:LF0/A;
+    long-to-int p4, v0
 
     .line 8
-    .line 9
-    invoke-virtual {p0, v0}, LF0/q;->j(Landroidx/compose/runtime/e;)Ljava/lang/Object;
+    invoke-static {p4}, Ljava/lang/Float;->intBitsToFloat(I)F
 
+    .line 9
     .line 10
     .line 11
+    move-result p4
+
     .line 12
-    move-result-object v0
+    const-wide v0, 0xffffffffL
 
     .line 13
-    check-cast v0, Lc0/j;
-
     .line 14
     .line 15
-    const/4 v1, 0x0
-
     .line 16
-    if-nez v0, :cond_0
-
     .line 17
+    and-long/2addr p1, v0
+
     .line 18
-    invoke-virtual {p0, v1}, LF0/q;->p(Z)V
+    long-to-int p1, p1
 
     .line 19
+    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
+
     .line 20
     .line 21
-    const/4 p0, 0x0
-
     .line 22
-    return-object p0
+    move-result p1
 
     .line 23
-    :cond_0
-    invoke-virtual {p0, v0}, LF0/q;->f(Ljava/lang/Object;)Z
+    invoke-virtual {p3, p4, p1}, Landroid/widget/Magnifier;->show(FF)V
 
     .line 24
     .line 25
     .line 26
-    move-result v2
+    return-void
+.end method
 
-    .line 27
-    invoke-virtual {p0}, LF0/q;->M()Ljava/lang/Object;
+.method public final b()V
+    .locals 1
 
-    .line 28
-    .line 29
-    .line 30
-    move-result-object v3
+    .line 1
+    iget-object v0, p0, Lc0/g0;->a:Landroid/widget/Magnifier;
 
-    .line 31
-    if-nez v2, :cond_1
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/widget/Magnifier;->dismiss()V
 
-    .line 32
-    .line 33
-    sget-object v2, LF0/m;->a:LF0/W;
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
 
-    .line 34
-    .line 35
-    if-ne v3, v2, :cond_2
+.method public final c()J
+    .locals 6
 
-    .line 36
-    .line 37
-    :cond_1
-    new-instance v4, Lc0/i;
+    .line 1
+    iget-object v0, p0, Lc0/g0;->a:Landroid/widget/Magnifier;
 
-    .line 38
-    .line 39
-    iget-object v5, v0, Lc0/j;->a:Landroid/content/Context;
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/widget/Magnifier;->getWidth()I
 
-    .line 40
-    .line 41
-    iget-object v6, v0, Lc0/j;->b:LN1/c;
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
 
-    .line 42
-    .line 43
-    iget-wide v7, v0, Lc0/j;->c:J
+    .line 7
+    iget-object v1, p0, Lc0/g0;->a:Landroid/widget/Magnifier;
 
-    .line 44
-    .line 45
-    iget-object v9, v0, Lc0/j;->d:Li0/L;
+    .line 8
+    .line 9
+    invoke-virtual {v1}, Landroid/widget/Magnifier;->getHeight()I
 
-    .line 46
-    .line 47
-    invoke-direct/range {v4 .. v9}, Lc0/i;-><init>(Landroid/content/Context;LN1/c;JLi0/L;)V
+    .line 10
+    .line 11
+    .line 12
+    move-result v1
 
-    .line 48
-    .line 49
-    .line 50
-    invoke-virtual {p0, v4}, LF0/q;->i0(Ljava/lang/Object;)V
+    .line 13
+    int-to-long v2, v0
 
-    .line 51
-    .line 52
-    .line 53
-    move-object v3, v4
+    .line 14
+    const/16 v0, 0x20
 
-    .line 54
-    :cond_2
-    check-cast v3, Lc0/i;
+    .line 15
+    .line 16
+    shl-long/2addr v2, v0
 
-    .line 55
-    .line 56
-    invoke-virtual {p0, v1}, LF0/q;->p(Z)V
+    .line 17
+    int-to-long v0, v1
 
-    .line 57
-    .line 58
-    .line 59
-    return-object v3
+    .line 18
+    const-wide v4, 0xffffffffL
+
+    .line 19
+    .line 20
+    .line 21
+    .line 22
+    .line 23
+    and-long/2addr v0, v4
+
+    .line 24
+    or-long/2addr v0, v2
+
+    .line 25
+    return-wide v0
+.end method
+
+.method public final d()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lc0/g0;->a:Landroid/widget/Magnifier;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/widget/Magnifier;->update()V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
 .end method

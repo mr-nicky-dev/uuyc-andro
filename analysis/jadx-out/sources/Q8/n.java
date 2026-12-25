@@ -1,21 +1,21 @@
 package Q8;
 
-import Af.C0087f;
-import Af.InterfaceC0106z;
-import Af.V;
-import Af.i0;
+import Cf.C0263f;
+import Cf.InterfaceC0282z;
+import Cf.V;
+import Cf.i0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class n implements InterfaceC0106z {
+public final /* synthetic */ class n implements InterfaceC0282z {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final n f11692a;
-    private static final p358yf.g descriptor;
+    public static final n f11704a;
+    private static final Af.g descriptor;
 
     static {
         n nVar = new n();
-        f11692a = nVar;
+        f11704a = nVar;
         V v5 = new V("com.remote.app.deeplink.DeviceDetailParam", nVar, 3);
         v5.l("deviceId", false);
         v5.l("autoLaunch", true);
@@ -23,63 +23,63 @@ public final /* synthetic */ class n implements InterfaceC0106z {
         descriptor = v5;
     }
 
-    @Override // Af.InterfaceC0106z
-    public final p330wf.b[] childSerializers() {
-        i0 i0Var = i0.f1636a;
-        return new p330wf.b[]{i0Var, C0087f.f1624a, Of.l.K(i0Var)};
+    @Override // Cf.InterfaceC0282z
+    public final p361yf.b[] childSerializers() {
+        i0 i0Var = i0.f3915a;
+        return new p361yf.b[]{i0Var, C0263f.f3903a, Y4.b.A(i0Var)};
     }
 
-    @Override // p330wf.a
-    public final Object deserialize(p371zf.c cVar) {
-        p358yf.g gVar = descriptor;
-        p371zf.a aVarB = cVar.b(gVar);
-        String strU = null;
+    @Override // p361yf.a
+    public final Object deserialize(Bf.c cVar) {
+        Af.g gVar = descriptor;
+        Bf.a aVarB = cVar.b(gVar);
+        String strK = null;
         boolean z = true;
-        int i10 = 0;
+        int i7 = 0;
         boolean zQ = false;
         String str = null;
         while (z) {
-            int iK = aVarB.k(gVar);
-            if (iK == -1) {
+            int iU = aVarB.u(gVar);
+            if (iU == -1) {
                 z = false;
-            } else if (iK == 0) {
-                strU = aVarB.u(gVar, 0);
-                i10 |= 1;
-            } else if (iK == 1) {
+            } else if (iU == 0) {
+                strK = aVarB.k(gVar, 0);
+                i7 |= 1;
+            } else if (iU == 1) {
                 zQ = aVarB.q(gVar, 1);
-                i10 |= 2;
+                i7 |= 2;
             } else {
-                if (iK != 2) {
-                    throw new Cf.q(iK);
+                if (iU != 2) {
+                    throw new Ef.q(iU);
                 }
-                str = (String) aVarB.g(gVar, 2, i0.f1636a, str);
-                i10 |= 4;
+                str = (String) aVarB.z(gVar, 2, i0.f3915a, str);
+                i7 |= 4;
             }
         }
         aVarB.c(gVar);
-        return new p(strU, str, i10, zQ);
+        return new p(strK, str, i7, zQ);
     }
 
-    @Override // p330wf.a
-    public final p358yf.g getDescriptor() {
+    @Override // p361yf.a
+    public final Af.g getDescriptor() {
         return descriptor;
     }
 
-    @Override // p330wf.b
-    public final void serialize(p371zf.d dVar, Object obj) {
+    @Override // p361yf.b
+    public final void serialize(Bf.d dVar, Object obj) {
         p pVar = (p) obj;
-        Oe.k.e(pVar, "value");
-        p358yf.g gVar = descriptor;
-        p371zf.b bVarB = dVar.b(gVar);
-        String str = pVar.f11693a;
-        String str2 = pVar.f11695c;
-        boolean z = pVar.f11694b;
-        bVarB.m(gVar, 0, str);
-        if (bVarB.g(gVar) || z) {
-            bVarB.q(gVar, 1, z);
+        Qe.k.e(pVar, "value");
+        Af.g gVar = descriptor;
+        Bf.b bVarB = dVar.b(gVar);
+        String str = pVar.f11705a;
+        String str2 = pVar.f11707c;
+        boolean z = pVar.f11706b;
+        bVarB.k(gVar, 0, str);
+        if (bVarB.p(gVar) || z) {
+            bVarB.w(gVar, 1, z);
         }
-        if (bVarB.g(gVar) || str2 != null) {
-            bVarB.p(gVar, 2, i0.f1636a, str2);
+        if (bVarB.p(gVar) || str2 != null) {
+            bVarB.A(gVar, 2, i0.f3915a, str2);
         }
         bVarB.c(gVar);
     }

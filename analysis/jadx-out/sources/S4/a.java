@@ -8,7 +8,6 @@ import android.content.pm.ApplicationInfo;
 import android.content.pm.PackageManager;
 import android.util.Log;
 import com.alibaba.android.arouter.facade.template.ILogger;
-import io.sentry.hints.i;
 import java.io.File;
 import java.io.IOException;
 import java.util.ArrayList;
@@ -17,13 +16,14 @@ import java.util.Iterator;
 import java.util.concurrent.CountDownLatch;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
+import p112h8.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final String f12682a = AbstractC0055b.o(new StringBuilder("code_cache"), File.separator, "secondary-dexes");
+    public static final String f12729a = AbstractC0055b.o(new StringBuilder("code_cache"), File.separator, "secondary-dexes");
 
     /* JADX WARN: Code duplicated, block: B:12:0x0075 A[PHI: r7
       0x0075: PHI (r7v10 java.lang.String) = (r7v2 java.lang.String), (r7v2 java.lang.String), (r7v11 java.lang.String) binds: [B:18:0x00a1, B:20:0x00a5, B:11:0x0073] A[DONT_GENERATE, DONT_INLINE]] */
@@ -46,9 +46,9 @@ public abstract class a {
                     if (property3 != null) {
                         Matcher matcher = Pattern.compile("(\\d+)\\.(\\d+)(\\.\\d+)?").matcher(property3);
                         if (matcher.matches()) {
-                            int i10 = Integer.parseInt(matcher.group(1));
-                            int i11 = Integer.parseInt(matcher.group(2));
-                            if (i10 > 2 || (i10 == 2 && i11 >= 1)) {
+                            int i7 = Integer.parseInt(matcher.group(1));
+                            int i10 = Integer.parseInt(matcher.group(2));
+                            if (i7 > 2 || (i7 == 2 && i10 >= 1)) {
                                 z = true;
                             }
                         }
@@ -68,17 +68,17 @@ public abstract class a {
         sb2.append(z ? " has multidex support" : " does not have multidex support");
         Log.i(ILogger.defaultTag, sb2.toString());
         if (!z) {
-            int i12 = context.getSharedPreferences("multidex.version", 4).getInt("dex.number", 1);
-            File file2 = new File(applicationInfo.dataDir, f12682a);
-            for (int i13 = 2; i13 <= i12; i13++) {
-                File file3 = new File(file2, str + i13 + ".zip");
+            int i11 = context.getSharedPreferences("multidex.version", 4).getInt("dex.number", 1);
+            File file2 = new File(applicationInfo.dataDir, f12729a);
+            for (int i12 = 2; i12 <= i11; i12++) {
+                File file3 = new File(file2, str + i12 + ".zip");
                 if (!file3.isFile()) {
                     throw new IOException("Missing extracted secondary dex file '" + file3.getPath() + "'");
                 }
                 arrayList.add(file3.getAbsolutePath());
             }
         }
-        i iVar = e.f11599a;
+        h hVar = e.f11617a;
         CountDownLatch countDownLatch = new CountDownLatch(arrayList.size());
         Iterator it = arrayList.iterator();
         while (it.hasNext()) {

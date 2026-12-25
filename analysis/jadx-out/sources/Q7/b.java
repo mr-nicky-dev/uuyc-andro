@@ -1,12 +1,12 @@
 package Q7;
 
 import A0.AbstractC0055b;
-import B.C0110d;
-import H7.d;
+import B.C0079d;
 import H7.e;
+import I4.d;
 import I7.c;
 import U3.l;
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.text.TextUtils;
 import com.netease.ntunisdk.base.utils.NetUtil;
 import com.netease.ntunisdk.okhttp3.Request;
@@ -15,15 +15,15 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.concurrent.Callable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b implements Callable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public c f11652a = null;
+    public c f11670a = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final I4.c f11653b = new I4.c(10, this);
+    public final d f11671b = new d(5, this);
 
     /* JADX WARN: Code duplicated, block: B:29:0x0139  */
     /* JADX WARN: Code duplicated, block: B:31:0x016d  */
@@ -46,15 +46,15 @@ public final class b implements Callable {
     /* JADX WARN: Instruction removed from duplicated block: B:49:0x0276, please report this as an issue */
     @Override // java.util.concurrent.Callable
     public final Object call() {
-        int i10;
+        int i7;
         int iIntValue;
         String str;
-        int i11;
+        int i10;
         boolean z;
         String str2;
         File file;
         File file2;
-        String strV;
+        String strT;
         String strR;
         Integer numValueOf;
         String strH;
@@ -64,53 +64,53 @@ public final class b implements Callable {
         long j10;
         long j11;
         U7.b.l("DownloadOtherCore [call] start");
-        U7.b.l("mDownloadParams=" + this.f11652a.toString());
-        String strH2 = U7.b.h(this.f11652a.f7467e);
-        HashMap map2 = (HashMap) l.g().f13270c;
+        U7.b.l("mDownloadParams=" + this.f11670a.toString());
+        String strH2 = U7.b.h(this.f11670a.f7700e);
+        HashMap map2 = (HashMap) l.m().f13758b;
         U7.b.l("CdnIpController [hasNextIp] 参数 domain=" + strH2);
         String str3 = "";
         if (!TextUtils.isEmpty(strH2)) {
             if (map2 == null || map2.size() <= 0 || !map2.containsKey(strH2)) {
             }
-            i10 = 11;
+            i7 = 11;
             iIntValue = 11;
             while (true) {
-                if (l.g().r(strH2)) {
+                if (l.m().p(strH2)) {
                     str = str3;
                     break;
                 }
-                strV = l.g().v(strH2);
-                U7.b.l("DownloadOtherCore [start] download other ip=" + strV);
-                strR = this.f11652a.f7467e;
-                numValueOf = Integer.valueOf(i10);
+                strT = l.m().t(strH2);
+                U7.b.l("DownloadOtherCore [start] download other ip=" + strT);
+                strR = this.f11670a.f7700e;
+                numValueOf = Integer.valueOf(i7);
                 U7.b.s("DownloadOtherCore [downloadFile]  下载其他文件");
                 strH = U7.b.h(strR);
-                if (TextUtils.isEmpty(strV)) {
+                if (TextUtils.isEmpty(strT)) {
                     map = null;
                 } else {
-                    U7.b.l("DownloadOtherCore [downloadFile] ipAddr=" + strV);
-                    strR = U7.b.r(strR, strV);
+                    U7.b.l("DownloadOtherCore [downloadFile] ipAddr=" + strT);
+                    strR = U7.b.r(strR, strT);
                     map = new HashMap();
                     map.put("Host", strH);
                 }
                 U7.b.l("DownloadOtherCore [downloadFile] Url=" + strR + ", domain=" + strH);
                 builderUrl = new Request.Builder().url(strR);
                 builderUrl.addHeader("Host", strH);
-                c cVar = this.f11652a;
-                j = cVar.f7474n;
-                j10 = cVar.f7475o;
+                c cVar = this.f11670a;
+                j = cVar.f7707n;
+                j10 = cVar.f7708o;
                 str = str3;
                 j11 = j10 - 1;
                 if (0 != j10) {
                     map.put(NetUtil.HEADER_RANGE_START, j + str);
-                    map.put(NetUtil.HEADER_RANGE_END, AbstractC0978a.k(j11, str, new StringBuilder()));
+                    map.put(NetUtil.HEADER_RANGE_END, AbstractC0945a.k(j11, str, new StringBuilder()));
                     builderUrl.addHeader(NetUtil.HEADER_RANGE_START, j + str);
-                    builderUrl.addHeader(NetUtil.HEADER_RANGE_END, AbstractC0978a.k(j11, str, new StringBuilder()));
+                    builderUrl.addHeader(NetUtil.HEADER_RANGE_END, AbstractC0945a.k(j11, str, new StringBuilder()));
                 }
                 try {
-                    if (!TextUtils.isEmpty(strV)) {
+                    if (!TextUtils.isEmpty(strT)) {
                         U7.b.l("DownloadOtherCore [downloadFile] use okhttp");
-                        Integer numValueOf2 = Integer.valueOf(P7.a.b().a(builderUrl, this.f11653b));
+                        Integer numValueOf2 = Integer.valueOf(P7.a.b().a(builderUrl, this.f11671b));
                         U7.b.l("DownloadOtherCore [downloadFile] result=" + numValueOf2 + "，Url=" + strR);
                         numValueOf = numValueOf2;
                     }
@@ -122,20 +122,20 @@ public final class b implements Callable {
                 if (iIntValue == 0) {
                     break;
                 }
-                l.g().A(strH2, strV);
+                l.m().v(strH2, strT);
                 str3 = str;
-                i10 = 11;
+                i7 = 11;
             }
-            i11 = iIntValue;
-            z = this.f11652a.f7478r;
+            i10 = iIntValue;
+            z = this.f11670a.f7711r;
             U7.b.l("DownloadOtherCore [start] writeToExistFile=" + z);
             if (z) {
                 U7.b.l("DownloadOtherCore [start] 下载到已有文件，下载成功");
             } else {
-                str2 = this.f11652a.f7470h;
+                str2 = this.f11670a.f7703h;
                 file = new File(AbstractC0055b.k(str2, ".tmp"));
                 U7.b.l("DownloadOtherCore [start] 临时文件是否存在=" + file.exists() + ", mFilePath=" + file.getAbsolutePath());
-                if (i11 == 0) {
+                if (i10 == 0) {
                     file2 = new File(str2);
                     if (file.exists()) {
                         U7.b.l("DownloadOtherCore [start] 下载成功，命名为正式文件");
@@ -146,57 +146,57 @@ public final class b implements Callable {
                     file.delete();
                 }
             }
-            U7.b.l("DownloadOtherCore [call] result=" + i11);
+            U7.b.l("DownloadOtherCore [call] result=" + i10);
             N7.b.c();
             F5.b bVarA = N7.b.a();
-            long j12 = C0110d.L().M().f7570s;
+            long j12 = C0079d.L().M().f7803s;
             N7.b.c().b();
-            bVarA.e(i11, this.f11652a.c(), this.f11652a.f7470h, str.getBytes(), C0110d.L().M().f7577y, C0110d.L().M().z);
-            return Integer.valueOf(i11);
+            bVarA.e(i10, this.f11670a.c(), this.f11670a.f7703h, str.getBytes(), C0079d.L().M().f7810y, C0079d.L().M().z);
+            return Integer.valueOf(i10);
         }
         U7.b.l("CdnIpController [hasNextIp] domain is null");
         U7.b.l("DownloadOtherCore [start] dns环节 host=" + strH2);
-        d.b().c(this.f11652a.f7467e);
-        ArrayList arrayListD = d.b().d();
-        if (arrayListD.size() > 0) {
-            U7.b.l("DownloadOtherCore [start] 列表文件做DNS解析，DNS结果=" + arrayListD.toString());
+        H7.d.a().b(this.f11670a.f7700e);
+        ArrayList arrayListC = H7.d.a().c();
+        if (arrayListC.size() > 0) {
+            U7.b.l("DownloadOtherCore [start] 列表文件做DNS解析，DNS结果=" + arrayListC.toString());
             N7.b.c();
-            N7.b.a().e(0, "__DOWNLOAD_DNS_RESOLVED__", "__DOWNLOAD_DNS_RESOLVED__", "".getBytes(), C0110d.L().M().f7577y, C0110d.L().M().z);
+            N7.b.a().e(0, "__DOWNLOAD_DNS_RESOLVED__", "__DOWNLOAD_DNS_RESOLVED__", "".getBytes(), C0079d.L().M().f7810y, C0079d.L().M().z);
         } else {
             N7.b.c();
-            N7.b.a().e(11, "__DOWNLOAD_DNS_RESOLVED__", "__DOWNLOAD_DNS_RESOLVED__", "".getBytes(), C0110d.L().M().f7577y, C0110d.L().M().z);
+            N7.b.a().e(11, "__DOWNLOAD_DNS_RESOLVED__", "__DOWNLOAD_DNS_RESOLVED__", "".getBytes(), C0079d.L().M().f7810y, C0079d.L().M().z);
         }
-        l lVarG = l.g();
-        HashMap map3 = (HashMap) lVarG.f13269b;
-        if (arrayListD.size() > 0) {
-            for (int i12 = 0; i12 < arrayListD.size(); i12++) {
-                e eVar = (e) arrayListD.get(i12);
-                ArrayList arrayList = eVar.f7088b;
-                String str4 = eVar.f7087a;
-                String str5 = eVar.f7089c;
+        l lVarM = l.m();
+        HashMap map3 = (HashMap) lVarM.f13757a;
+        if (arrayListC.size() > 0) {
+            for (int i11 = 0; i11 < arrayListC.size(); i11++) {
+                e eVar = (e) arrayListC.get(i11);
+                ArrayList arrayList = eVar.f7563b;
+                String str4 = eVar.f7562a;
+                String str5 = eVar.f7564c;
                 if (!map3.containsKey(str4)) {
                     H7.a aVar = new H7.a(str4, arrayList, 0, str5);
                     map3.put(str4, aVar);
-                    ((HashMap) lVarG.f13270c).put(str4, aVar);
+                    ((HashMap) lVarM.f13758b).put(str4, aVar);
                 }
             }
         }
-        i10 = 11;
+        i7 = 11;
         iIntValue = 11;
         while (true) {
-            if (l.g().r(strH2)) {
+            if (l.m().p(strH2)) {
                 str = str3;
                 break;
             }
-            strV = l.g().v(strH2);
-            U7.b.l("DownloadOtherCore [start] download other ip=" + strV);
-            strR = this.f11652a.f7467e;
-            numValueOf = Integer.valueOf(i10);
+            strT = l.m().t(strH2);
+            U7.b.l("DownloadOtherCore [start] download other ip=" + strT);
+            strR = this.f11670a.f7700e;
+            numValueOf = Integer.valueOf(i7);
             U7.b.s("DownloadOtherCore [downloadFile]  下载其他文件");
             strH = U7.b.h(strR);
-            if (TextUtils.isEmpty(strV)) {
-                U7.b.l("DownloadOtherCore [downloadFile] ipAddr=" + strV);
-                strR = U7.b.r(strR, strV);
+            if (TextUtils.isEmpty(strT)) {
+                U7.b.l("DownloadOtherCore [downloadFile] ipAddr=" + strT);
+                strR = U7.b.r(strR, strT);
                 map = new HashMap();
                 map.put("Host", strH);
             } else {
@@ -205,20 +205,20 @@ public final class b implements Callable {
             U7.b.l("DownloadOtherCore [downloadFile] Url=" + strR + ", domain=" + strH);
             builderUrl = new Request.Builder().url(strR);
             builderUrl.addHeader("Host", strH);
-            c cVar2 = this.f11652a;
-            j = cVar2.f7474n;
-            j10 = cVar2.f7475o;
+            c cVar2 = this.f11670a;
+            j = cVar2.f7707n;
+            j10 = cVar2.f7708o;
             str = str3;
             j11 = j10 - 1;
             if (0 != j10) {
                 map.put(NetUtil.HEADER_RANGE_START, j + str);
-                map.put(NetUtil.HEADER_RANGE_END, AbstractC0978a.k(j11, str, new StringBuilder()));
+                map.put(NetUtil.HEADER_RANGE_END, AbstractC0945a.k(j11, str, new StringBuilder()));
                 builderUrl.addHeader(NetUtil.HEADER_RANGE_START, j + str);
-                builderUrl.addHeader(NetUtil.HEADER_RANGE_END, AbstractC0978a.k(j11, str, new StringBuilder()));
+                builderUrl.addHeader(NetUtil.HEADER_RANGE_END, AbstractC0945a.k(j11, str, new StringBuilder()));
             }
-            if (!TextUtils.isEmpty(strV)) {
+            if (!TextUtils.isEmpty(strT)) {
                 U7.b.l("DownloadOtherCore [downloadFile] use okhttp");
-                Integer numValueOf3 = Integer.valueOf(P7.a.b().a(builderUrl, this.f11653b));
+                Integer numValueOf3 = Integer.valueOf(P7.a.b().a(builderUrl, this.f11671b));
                 U7.b.l("DownloadOtherCore [downloadFile] result=" + numValueOf3 + "，Url=" + strR);
                 numValueOf = numValueOf3;
             }
@@ -228,18 +228,18 @@ public final class b implements Callable {
                 break;
                 break;
             }
-            l.g().A(strH2, strV);
+            l.m().v(strH2, strT);
             str3 = str;
-            i10 = 11;
+            i7 = 11;
         }
-        i11 = iIntValue;
-        z = this.f11652a.f7478r;
+        i10 = iIntValue;
+        z = this.f11670a.f7711r;
         U7.b.l("DownloadOtherCore [start] writeToExistFile=" + z);
         if (z) {
-            str2 = this.f11652a.f7470h;
+            str2 = this.f11670a.f7703h;
             file = new File(AbstractC0055b.k(str2, ".tmp"));
             U7.b.l("DownloadOtherCore [start] 临时文件是否存在=" + file.exists() + ", mFilePath=" + file.getAbsolutePath());
-            if (i11 == 0) {
+            if (i10 == 0) {
                 file2 = new File(str2);
                 if (file.exists()) {
                     U7.b.l("DownloadOtherCore [start] 下载成功，命名为正式文件");
@@ -252,12 +252,12 @@ public final class b implements Callable {
         } else {
             U7.b.l("DownloadOtherCore [start] 下载到已有文件，下载成功");
         }
-        U7.b.l("DownloadOtherCore [call] result=" + i11);
+        U7.b.l("DownloadOtherCore [call] result=" + i10);
         N7.b.c();
         F5.b bVarA2 = N7.b.a();
-        long j13 = C0110d.L().M().f7570s;
+        long j13 = C0079d.L().M().f7803s;
         N7.b.c().b();
-        bVarA2.e(i11, this.f11652a.c(), this.f11652a.f7470h, str.getBytes(), C0110d.L().M().f7577y, C0110d.L().M().z);
-        return Integer.valueOf(i11);
+        bVarA2.e(i10, this.f11670a.c(), this.f11670a.f7703h, str.getBytes(), C0079d.L().M().f7810y, C0079d.L().M().z);
+        return Integer.valueOf(i10);
     }
 }

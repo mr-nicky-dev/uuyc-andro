@@ -20,11 +20,11 @@ import com.huawei.hms.support.api.entity.core.JosGetNoticeReq;
 import com.huawei.hms.support.api.entity.core.JosGetNoticeResp;
 import com.huawei.hms.support.log.HMSLog;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ConnectService {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a extends PendingResultImpl<ResolveResult<ConnectResp>, ConnectResp> {
         public a(ApiClient apiClient, String str, IMessageEntity iMessageEntity) {
             super(apiClient, str, iMessageEntity);
@@ -45,7 +45,7 @@ public final class ConnectService {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class b extends PendingResultImpl<ResolveResult<ConnectResp>, ConnectResp> {
         public b(ApiClient apiClient, String str, IMessageEntity iMessageEntity) {
             super(apiClient, str, iMessageEntity);
@@ -66,7 +66,7 @@ public final class ConnectService {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class c extends PendingResultImpl<ResolveResult<JosGetNoticeResp>, JosGetNoticeResp> {
         public c(ApiClient apiClient, String str, IMessageEntity iMessageEntity) {
             super(apiClient, str, iMessageEntity);
@@ -105,9 +105,9 @@ public final class ConnectService {
         return new b(apiClient, CoreNaming.FORECONNECT, connectInfo);
     }
 
-    public static PendingResult<ResolveResult<JosGetNoticeResp>> getNotice(ApiClient apiClient, int i10, String str) {
+    public static PendingResult<ResolveResult<JosGetNoticeResp>> getNotice(ApiClient apiClient, int i7, String str) {
         JosGetNoticeReq josGetNoticeReq = new JosGetNoticeReq();
-        josGetNoticeReq.setNoticeType(i10);
+        josGetNoticeReq.setNoticeType(i7);
         josGetNoticeReq.setHmsSdkVersionName(str);
         if (apiClient != null && !TextUtils.isEmpty(apiClient.getCpID())) {
             josGetNoticeReq.setCpID(apiClient.getCpID());

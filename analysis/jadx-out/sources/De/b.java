@@ -1,46 +1,50 @@
 package De;
 
-import Ee.g;
-import Ne.f;
-import Oe.k;
-import Oe.y;
+import Qe.k;
+import java.util.Comparator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class b extends g {
-
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f4913a;
+public final class b implements Comparator {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ f f4914b;
+    public static final b f4811b = new b(0);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ Ce.d f4915c;
+    public static final b f4812c = new b(1);
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public b(Ce.d dVar, Ce.d dVar2, f fVar) {
-        super(dVar);
-        this.f4914b = fVar;
-        this.f4915c = dVar2;
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final /* synthetic */ int f4813a;
+
+    public /* synthetic */ b(int i7) {
+        this.f4813a = i7;
     }
 
-    @Override // Ee.a
-    public final Object invokeSuspend(Object obj) {
-        int i10 = this.f4913a;
-        if (i10 != 0) {
-            if (i10 != 1) {
-                throw new IllegalStateException("This coroutine had already completed");
-            }
-            this.f4913a = 2;
-            p179m5.b.R(obj);
-            return obj;
+    @Override // java.util.Comparator
+    public final int compare(Object obj, Object obj2) {
+        switch (this.f4813a) {
+            case 0:
+                Comparable comparable = (Comparable) obj;
+                Comparable comparable2 = (Comparable) obj2;
+                k.e(comparable, "a");
+                k.e(comparable2, "b");
+                return comparable.compareTo(comparable2);
+            default:
+                Comparable comparable3 = (Comparable) obj;
+                Comparable comparable4 = (Comparable) obj2;
+                k.e(comparable3, "a");
+                k.e(comparable4, "b");
+                return comparable4.compareTo(comparable3);
         }
-        this.f4913a = 1;
-        p179m5.b.R(obj);
-        f fVar = this.f4914b;
-        k.c(fVar, "null cannot be cast to non-null type kotlin.Function2<R of kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsJvmKt.createCoroutineUnintercepted, kotlin.coroutines.Continuation<T of kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsJvmKt.createCoroutineUnintercepted>, kotlin.Any?>");
-        y.c(2, fVar);
-        return fVar.invoke(this.f4915c, this);
+    }
+
+    @Override // java.util.Comparator
+    public final Comparator reversed() {
+        switch (this.f4813a) {
+            case 0:
+                return f4812c;
+            default:
+                return f4811b;
+        }
     }
 }

@@ -1,69 +1,108 @@
 package Mf;
 
-import Uf.C0885j;
-import Uf.F;
-import Uf.I;
-import Uf.k;
-import Uf.r;
+import Wf.C0918j;
+import Wf.F;
+import Wf.I;
+import java.io.IOException;
+import java.net.ProtocolException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class c implements F {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final r f9356a;
+    public final F f9810a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f9357b;
+    public final long f9811b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ h f9358c;
+    public boolean f9812c;
 
-    public c(h hVar) {
-        this.f9358c = hVar;
-        this.f9356a = new r(hVar.f9373d.timeout());
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public long f9813d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public boolean f9814e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final /* synthetic */ E0.k f9815f;
+
+    public c(E0.k kVar, F f10, long j) {
+        Qe.k.e(f10, "delegate");
+        this.f9815f = kVar;
+        this.f9810a = f10;
+        this.f9811b = j;
     }
 
-    @Override // Uf.F
-    public final void I(C0885j c0885j, long j) {
-        k kVar = this.f9358c.f9373d;
-        if (this.f9357b) {
+    @Override // Wf.F
+    public final void G(C0918j c0918j, long j) throws IOException {
+        if (this.f9814e) {
             throw new IllegalStateException("closed");
         }
-        if (j == 0) {
-            return;
+        long j10 = this.f9811b;
+        if (j10 != -1 && this.f9813d + j > j10) {
+            StringBuilder sbN = H.b.n(j10, "expected ", " bytes but received ");
+            sbN.append(this.f9813d + j);
+            throw new ProtocolException(sbN.toString());
         }
-        kVar.writeHexadecimalUnsignedLong(j);
-        kVar.writeUtf8("\r\n");
-        kVar.I(c0885j, j);
-        kVar.writeUtf8("\r\n");
+        try {
+            this.f9810a.G(c0918j, j);
+            this.f9813d += j;
+        } catch (IOException e5) {
+            throw d(e5);
+        }
     }
 
-    @Override // Uf.F, java.io.Closeable, java.lang.AutoCloseable
-    public final synchronized void close() {
-        if (this.f9357b) {
-            return;
-        }
-        this.f9357b = true;
-        this.f9358c.f9373d.writeUtf8("0\r\n\r\n");
-        r rVar = this.f9356a;
-        I i10 = rVar.f14359e;
-        rVar.f14359e = I.f14307d;
-        i10.a();
-        i10.b();
-        this.f9358c.f9374e = 3;
+    public final void c() {
+        this.f9810a.close();
     }
 
-    @Override // Uf.F, java.io.Flushable
-    public final synchronized void flush() {
-        if (this.f9357b) {
+    @Override // Wf.F, java.io.Closeable, java.lang.AutoCloseable
+    public final void close() throws IOException {
+        if (this.f9814e) {
             return;
         }
-        this.f9358c.f9373d.flush();
+        this.f9814e = true;
+        long j = this.f9811b;
+        if (j != -1 && this.f9813d != j) {
+            throw new ProtocolException("unexpected end of stream");
+        }
+        try {
+            c();
+            d(null);
+        } catch (IOException e5) {
+            throw d(e5);
+        }
     }
 
-    @Override // Uf.F
+    public final IOException d(IOException iOException) {
+        if (this.f9812c) {
+            return iOException;
+        }
+        this.f9812c = true;
+        return this.f9815f.k(false, true, iOException);
+    }
+
+    public final void e() {
+        this.f9810a.flush();
+    }
+
+    @Override // Wf.F, java.io.Flushable
+    public final void flush() throws IOException {
+        try {
+            e();
+        } catch (IOException e5) {
+            throw d(e5);
+        }
+    }
+
+    @Override // Wf.F
     public final I timeout() {
-        return this.f9356a;
+        return this.f9810a.timeout();
+    }
+
+    public final String toString() {
+        return c.class.getSimpleName() + '(' + this.f9810a + ')';
     }
 }

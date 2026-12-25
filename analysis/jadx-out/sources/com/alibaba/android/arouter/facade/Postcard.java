@@ -13,9 +13,9 @@ import com.alibaba.android.arouter.facade.service.SerializationService;
 import com.alibaba.android.arouter.facade.template.IProvider;
 import java.io.Serializable;
 import java.util.ArrayList;
-import p134j2.f;
+import p133j2.f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Postcard extends RouteMeta {
     private String action;
@@ -36,8 +36,8 @@ public final class Postcard extends RouteMeta {
         this(null, null);
     }
 
-    public Postcard addFlags(int i10) {
-        this.flags = i10 | this.flags;
+    public Postcard addFlags(int i7) {
+        this.flags = i7 | this.flags;
         return this;
     }
 
@@ -112,8 +112,8 @@ public final class Postcard extends RouteMeta {
         return this;
     }
 
-    public Postcard setTimeout(int i10) {
-        this.timeout = i10;
+    public Postcard setTimeout(int i7) {
+        this.timeout = i7;
         return this;
     }
 
@@ -189,8 +189,8 @@ public final class Postcard extends RouteMeta {
         return this;
     }
 
-    public Postcard withFlags(int i10) {
-        this.flags = i10;
+    public Postcard withFlags(int i7) {
+        this.flags = i7;
         return this;
     }
 
@@ -204,8 +204,8 @@ public final class Postcard extends RouteMeta {
         return this;
     }
 
-    public Postcard withInt(String str, int i10) {
-        this.mBundle.putInt(str, i10);
+    public Postcard withInt(String str, int i7) {
+        this.mBundle.putInt(str, i7);
         return this;
     }
 
@@ -220,8 +220,8 @@ public final class Postcard extends RouteMeta {
     }
 
     public Postcard withObject(String str, Object obj) {
-        a.u().getClass();
-        SerializationService serializationService = (SerializationService) a.y(SerializationService.class);
+        a.x().getClass();
+        SerializationService serializationService = (SerializationService) a.F(SerializationService.class);
         this.serializationService = serializationService;
         this.mBundle.putString(str, serializationService.object2Json(obj));
         return this;
@@ -272,9 +272,9 @@ public final class Postcard extends RouteMeta {
         return this;
     }
 
-    public Postcard withTransition(int i10, int i11) {
-        this.enterAnim = i10;
-        this.exitAnim = i11;
+    public Postcard withTransition(int i7, int i10) {
+        this.enterAnim = i7;
+        this.exitAnim = i10;
         return this;
     }
 
@@ -298,17 +298,17 @@ public final class Postcard extends RouteMeta {
     }
 
     public Object navigation(Context context, NavigationCallback navigationCallback) {
-        a.u().getClass();
-        return a.z(context, this, -1, navigationCallback);
+        a.x().getClass();
+        return a.G(context, this, -1, navigationCallback);
     }
 
-    public void navigation(Activity activity, int i10) {
-        navigation(activity, i10, null);
+    public void navigation(Activity activity, int i7) {
+        navigation(activity, i7, null);
     }
 
-    public void navigation(Activity activity, int i10, NavigationCallback navigationCallback) {
-        a.u().getClass();
-        a.z(activity, this, i10, navigationCallback);
+    public void navigation(Activity activity, int i7, NavigationCallback navigationCallback) {
+        a.x().getClass();
+        a.G(activity, this, i7, navigationCallback);
     }
 
     public Postcard withOptionsCompat(f fVar) {

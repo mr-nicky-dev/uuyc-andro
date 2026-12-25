@@ -1,188 +1,126 @@
-.class public abstract Lcf/a;
-.super Lze/d;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Lbf/b;
-.implements Ljava/util/Collection;
-.implements LPe/a;
+.class public final Lcf/a;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# virtual methods
-.method public final contains(Ljava/lang/Object;)Z
-    .locals 1
+# static fields
+.field public static final b:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
 
-    .line 1
-    invoke-virtual {p0, p1}, Lze/d;->indexOf(Ljava/lang/Object;)I
 
-    .line 2
-    .line 3
-    .line 4
-    move-result p1
+# instance fields
+.field public volatile a:I
 
-    .line 5
-    const/4 v0, -0x1
 
-    .line 6
-    if-eq p1, v0, :cond_0
-
-    .line 7
-    .line 8
-    const/4 p1, 0x1
-
-    .line 9
-    return p1
-
-    .line 10
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 11
-    return p1
-.end method
-
-.method public final containsAll(Ljava/util/Collection;)Z
+# direct methods
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    const-string v0, "elements"
+    const-class v0, Lcf/a;
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v1, "a"
 
     .line 4
     .line 5
-    .line 6
-    check-cast p1, Ljava/lang/Iterable;
+    invoke-static {v0, v1}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
 
+    .line 6
     .line 7
     .line 8
-    move-object v0, p1
+    move-result-object v0
 
     .line 9
-    check-cast v0, Ljava/util/Collection;
+    sput-object v0, Lcf/a;->b:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
 
     .line 10
     .line 11
-    invoke-interface {v0}, Ljava/util/Collection;->isEmpty()Z
+    return-void
+.end method
 
-    .line 12
-    .line 13
-    .line 14
+
+# virtual methods
+.method public final a()Z
+    .locals 3
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    sget-object v1, Lcf/a;->b:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+
+    .line 3
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    invoke-virtual {v1, p0, v2, v0}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->compareAndSet(Ljava/lang/Object;II)Z
+
+    .line 6
+    .line 7
+    .line 8
     move-result v0
 
-    .line 15
-    const/4 v1, 0x1
+    .line 9
+    return v0
+.end method
 
-    .line 16
+.method public final b()Z
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lcf/a;->a:I
+
+    .line 2
+    .line 3
     if-eqz v0, :cond_0
 
-    .line 17
-    .line 18
-    return v1
+    .line 4
+    .line 5
+    const/4 v0, 0x1
 
-    .line 19
+    .line 6
+    return v0
+
+    .line 7
     :cond_0
-    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object p1
-
-    .line 23
-    :cond_1
-    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 24
-    .line 25
-    .line 26
-    move-result v0
-
-    .line 27
-    if-eqz v0, :cond_2
-
-    .line 28
-    .line 29
-    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object v0
-
-    .line 33
-    invoke-virtual {p0, v0}, Lcf/a;->contains(Ljava/lang/Object;)Z
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v0
-
-    .line 37
-    if-nez v0, :cond_1
-
-    .line 38
-    .line 39
-    const/4 p1, 0x0
-
-    .line 40
-    return p1
-
-    .line 41
-    :cond_2
-    return v1
-.end method
-
-.method public final iterator()Ljava/util/Iterator;
-    .locals 1
-
-    .line 1
     const/4 v0, 0x0
 
-    .line 2
-    invoke-virtual {p0, v0}, Lze/d;->listIterator(I)Ljava/util/ListIterator;
-
-    .line 3
-    .line 4
-    .line 5
-    move-result-object v0
-
-    .line 6
-    return-object v0
+    .line 8
+    return v0
 .end method
 
-.method public final listIterator()Ljava/util/ListIterator;
+.method public final c(Z)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lcf/a;->a:I
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public final toString()Ljava/lang/String;
     .locals 1
 
     .line 1
-    const/4 v0, 0x0
+    invoke-virtual {p0}, Lcf/a;->b()Z
 
     .line 2
-    invoke-virtual {p0, v0}, Lze/d;->listIterator(I)Ljava/util/ListIterator;
-
     .line 3
     .line 4
+    move-result v0
+
     .line 5
+    invoke-static {v0}, Ljava/lang/String;->valueOf(Z)Ljava/lang/String;
+
+    .line 6
+    .line 7
+    .line 8
     move-result-object v0
 
-    .line 6
-    return-object v0
-.end method
-
-.method public final subList(II)Ljava/util/List;
-    .locals 1
-
-    .line 1
-    new-instance v0, Lbf/a;
-
-    .line 2
-    .line 3
-    invoke-direct {v0, p0, p1, p2}, Lbf/a;-><init>(Lcf/a;II)V
-
-    .line 4
-    .line 5
-    .line 6
+    .line 9
     return-object v0
 .end method

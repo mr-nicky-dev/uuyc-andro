@@ -1,13 +1,13 @@
 .class public final LF4/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LG4/b;
 
 
 # instance fields
-.field public final a:LB4/c;
+.field public final a:Lbg/i;
 
 .field public final b:LF4/e;
 
@@ -53,12 +53,12 @@
     move-object v0, p0
 
     .line 1
-    invoke-direct/range {v0 .. v9}, LF4/d;-><init>(LB4/c;LF4/e;LF4/a;LF4/b;LF4/a;LF4/b;LF4/b;LF4/b;LF4/b;)V
+    invoke-direct/range {v0 .. v9}, LF4/d;-><init>(Lbg/i;LF4/e;LF4/a;LF4/b;LF4/a;LF4/b;LF4/b;LF4/b;LF4/b;)V
 
     return-void
 .end method
 
-.method public constructor <init>(LB4/c;LF4/e;LF4/a;LF4/b;LF4/a;LF4/b;LF4/b;LF4/b;LF4/b;)V
+.method public constructor <init>(Lbg/i;LF4/e;LF4/a;LF4/b;LF4/a;LF4/b;LF4/b;LF4/b;LF4/b;)V
     .locals 1
 
     .line 2
@@ -70,7 +70,7 @@
     iput-boolean v0, p0, LF4/d;->j:Z
 
     .line 4
-    iput-object p1, p0, LF4/d;->a:LB4/c;
+    iput-object p1, p0, LF4/d;->a:Lbg/i;
 
     .line 5
     iput-object p2, p0, LF4/d;->b:LF4/e;
@@ -101,7 +101,7 @@
 
 
 # virtual methods
-.method public final a(Lz4/s;Lz4/g;LH4/b;)LB4/d;
+.method public final a(Lz4/s;Lz4/g;LH4/b;)LB4/c;
     .locals 0
 
     .line 1

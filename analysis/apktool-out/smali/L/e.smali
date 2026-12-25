@@ -1,6 +1,6 @@
 .class public LL/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements La0/q0;
@@ -135,7 +135,7 @@
     iput-object p1, p0, LL/e;->l:Ljava/lang/Object;
 
     .line 21
-    sget-object p1, La0/p0;->c:LU7/e;
+    sget-object p1, La0/p0;->c:LI4/d;
 
     .line 22
     iput-object p1, p0, LL/e;->m:Ljava/lang/Object;
@@ -145,7 +145,7 @@
 
 
 # virtual methods
-.method public c(LB/x;Lr8/a;)V
+.method public c(LB/x;LU3/i;)V
     .locals 34
 
     .line 1
@@ -270,7 +270,7 @@
 
     .line 61
     .line 62
-    iput-object v4, v1, Lr8/a;->c:Ljava/lang/Object;
+    iput-object v4, v1, LU3/i;->c:Ljava/lang/Object;
 
     .line 63
     .line 64
@@ -902,7 +902,7 @@
 
     .line 83
     .line 84
-    invoke-static {v1, v0, p1}, LY4/b;->M(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v1, v0, p1}, Landroidx/leanback/widget/f0;->U(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 85
     .line 86
@@ -1021,7 +1021,7 @@
 
     .line 46
     .line 47
-    invoke-static {v9}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v9}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 48
     .line 49
@@ -1030,11 +1030,11 @@
 
     .line 51
     .line 52
-    check-cast v0, LU7/e;
+    check-cast v0, LI4/d;
 
     .line 53
     .line 54
-    sget-object v1, La0/p0;->c:LU7/e;
+    sget-object v1, La0/p0;->c:LI4/d;
 
     .line 55
     .line 56
@@ -1073,11 +1073,11 @@
 
     .line 72
     .line 73
-    check-cast v2, LU7/e;
+    check-cast v2, LI4/d;
 
     .line 74
     .line 75
-    iget-object v2, v2, LU7/e;->a:Ljava/lang/Object;
+    iget-object v2, v2, LI4/d;->b:Ljava/lang/Object;
 
     .line 76
     .line 77
@@ -1337,7 +1337,7 @@
     move-object v0, p0
 
     .line 189
-    invoke-virtual/range {v0 .. v5}, LL/e;->m(JLa0/o;La0/o;La0/o;)La0/o;
+    invoke-virtual/range {v0 .. v5}, LL/e;->p(JLa0/o;La0/o;La0/o;)La0/o;
 
     .line 190
     .line 191
@@ -1361,7 +1361,7 @@
 
     .line 200
     .line 201
-    invoke-virtual/range {v0 .. v5}, LL/e;->m(JLa0/o;La0/o;La0/o;)La0/o;
+    invoke-virtual/range {v0 .. v5}, LL/e;->p(JLa0/o;La0/o;La0/o;)La0/o;
 
     .line 202
     .line 203
@@ -1784,7 +1784,7 @@
     div-float/2addr p2, p1
 
     .line 56
-    invoke-interface {v0, p2}, La0/v;->b(F)F
+    invoke-interface {v0, p2}, La0/v;->a(F)F
 
     .line 57
     .line 58
@@ -1844,7 +1844,7 @@
 
     .line 14
     :try_start_0
-    invoke-virtual {p0, p1, v2}, LL/e;->c(LB/x;Lr8/a;)V
+    invoke-virtual {p0, p1, v2}, LL/e;->c(LB/x;LU3/i;)V
 
     .line 15
     .line 16
@@ -1862,7 +1862,7 @@
 
     .line 23
     .line 24
-    invoke-virtual {p0, p1}, LL/e;->n(Landroid/opengl/EGLSurface;)V
+    invoke-virtual {p0, p1}, LL/e;->l(Landroid/opengl/EGLSurface;)V
 
     .line 25
     .line 26
@@ -1935,7 +1935,7 @@
     .line 54
     .line 55
     .line 56
-    invoke-virtual {p0}, LL/e;->p()V
+    invoke-virtual {p0}, LL/e;->o()V
 
     .line 57
     .line 58
@@ -1989,7 +1989,7 @@
     move-result-object v1
 
     .line 81
-    invoke-static {v2, v1, p1}, LY4/b;->M(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v2, v1, p1}, Landroidx/leanback/widget/f0;->U(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 82
     .line 83
@@ -2005,7 +2005,7 @@
     .line 87
     .line 88
     .line 89
-    invoke-virtual {p0}, LL/e;->p()V
+    invoke-virtual {p0}, LL/e;->o()V
 
     .line 90
     .line 91
@@ -2014,7 +2014,7 @@
 
     .line 93
     :goto_2
-    invoke-virtual {p0}, LL/e;->p()V
+    invoke-virtual {p0}, LL/e;->o()V
 
     .line 94
     .line 95
@@ -2046,458 +2046,455 @@
     .line 9
     .line 10
     .line 11
-    new-instance v1, Lr8/a;
+    new-instance v1, LU3/i;
 
     .line 12
     .line 13
-    const/4 v2, 0x2
+    const/4 v2, 0x3
 
     .line 14
-    const/4 v3, 0x0
+    invoke-direct {v1, v2}, LU3/i;-><init>(I)V
 
     .line 15
-    invoke-direct {v1, v2, v3}, Lr8/a;-><init>(IZ)V
-
     .line 16
     .line 17
-    .line 18
     const-string v2, "0.0"
 
+    .line 18
     .line 19
+    iput-object v2, v1, LU3/i;->b:Ljava/lang/Object;
+
     .line 20
-    iput-object v2, v1, Lr8/a;->b:Ljava/lang/Object;
-
     .line 21
-    .line 22
-    iput-object v2, v1, Lr8/a;->c:Ljava/lang/Object;
+    iput-object v2, v1, LU3/i;->c:Ljava/lang/Object;
 
+    .line 22
     .line 23
-    .line 24
     const-string v2, ""
 
+    .line 24
     .line 25
+    iput-object v2, v1, LU3/i;->d:Ljava/lang/Object;
+
     .line 26
-    iput-object v2, v1, Lr8/a;->d:Ljava/lang/Object;
-
     .line 27
-    .line 28
-    iput-object v2, v1, Lr8/a;->e:Ljava/lang/Object;
+    iput-object v2, v1, LU3/i;->e:Ljava/lang/Object;
 
+    .line 28
     .line 29
-    .line 30
     :try_start_0
     invoke-virtual {p1}, LB/x;->a()Z
 
+    .line 30
     .line 31
     .line 32
-    .line 33
     move-result v3
 
-    .line 34
+    .line 33
     if-eqz v3, :cond_1
 
+    .line 34
     .line 35
-    .line 36
     invoke-virtual {p0, p1}, LL/e;->i(LB/x;)Lu2/b;
 
+    .line 36
     .line 37
     .line 38
-    .line 39
     move-result-object v3
 
-    .line 40
+    .line 39
     iget-object v4, v3, Lu2/b;->a:Ljava/lang/Object;
 
+    .line 40
     .line 41
-    .line 42
     check-cast v4, Ljava/lang/String;
 
+    .line 42
     .line 43
-    .line 44
     invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 44
     .line 45
     .line 46
-    .line 47
     iget-object v3, v3, Lu2/b;->b:Ljava/lang/Object;
 
+    .line 47
     .line 48
-    .line 49
     check-cast v3, Ljava/lang/String;
 
+    .line 49
     .line 50
-    .line 51
     invoke-virtual {v3}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 51
     .line 52
     .line 53
-    .line 54
     const-string v5, "GL_EXT_YUV_target"
 
+    .line 54
     .line 55
-    .line 56
     invoke-virtual {v4, v5}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
+    .line 56
     .line 57
     .line 58
-    .line 59
     move-result v5
 
-    .line 60
+    .line 59
     if-nez v5, :cond_0
 
+    .line 60
     .line 61
-    .line 62
     const-string p1, "OpenGlRenderer"
 
+    .line 62
     .line 63
-    .line 64
     const-string v5, "Device does not support GL_EXT_YUV_target. Fallback to SDR."
 
+    .line 64
     .line 65
-    .line 66
-    invoke-static {p1, v5}, LY4/b;->L(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v5}, Landroidx/leanback/widget/f0;->T(Ljava/lang/String;Ljava/lang/String;)V
 
+    .line 66
     .line 67
     .line 68
-    .line 69
     sget-object p1, LB/x;->d:LB/x;
 
+    .line 69
     .line 70
-    .line 71
     goto :goto_0
 
-    .line 72
+    .line 71
     :catch_0
     move-exception p1
 
-    .line 73
+    .line 72
     goto/16 :goto_1
 
+    .line 73
     .line 74
-    .line 75
     :catch_1
     move-exception p1
 
-    .line 76
+    .line 75
     goto/16 :goto_1
 
+    .line 76
     .line 77
-    .line 78
     :cond_0
     :goto_0
     invoke-static {v3, p1}, LN/i;->f(Ljava/lang/String;LB/x;)[I
 
+    .line 78
     .line 79
     .line 80
-    .line 81
     move-result-object v5
 
-    .line 82
+    .line 81
     iput-object v5, p0, LL/e;->b:[I
 
+    .line 82
     .line 83
+    iput-object v4, v1, LU3/i;->d:Ljava/lang/Object;
+
     .line 84
-    iput-object v4, v1, Lr8/a;->d:Ljava/lang/Object;
-
     .line 85
+    iput-object v3, v1, LU3/i;->e:Ljava/lang/Object;
+
     .line 86
-    iput-object v3, v1, Lr8/a;->e:Ljava/lang/Object;
-
     .line 87
-    .line 88
     :cond_1
-    invoke-virtual {p0, p1, v1}, LL/e;->c(LB/x;Lr8/a;)V
+    invoke-virtual {p0, p1, v1}, LL/e;->c(LB/x;LU3/i;)V
 
+    .line 88
     .line 89
     .line 90
-    .line 91
     invoke-virtual {p0}, LL/e;->f()V
 
+    .line 91
     .line 92
     .line 93
-    .line 94
     iget-object v3, p0, LL/e;->i:Ljava/lang/Object;
 
+    .line 94
     .line 95
-    .line 96
     check-cast v3, Landroid/opengl/EGLSurface;
 
+    .line 96
     .line 97
-    .line 98
-    invoke-virtual {p0, v3}, LL/e;->n(Landroid/opengl/EGLSurface;)V
+    invoke-virtual {p0, v3}, LL/e;->l(Landroid/opengl/EGLSurface;)V
 
+    .line 98
     .line 99
     .line 100
-    .line 101
     invoke-static {}, LN/i;->j()Ljava/lang/String;
 
+    .line 101
     .line 102
     .line 103
-    .line 104
     move-result-object v3
 
-    .line 105
+    .line 104
     if-eqz v3, :cond_7
 
+    .line 105
     .line 106
-    .line 107
-    iput-object v3, v1, Lr8/a;->b:Ljava/lang/Object;
+    iput-object v3, v1, LU3/i;->b:Ljava/lang/Object;
 
+    .line 107
     .line 108
-    .line 109
     invoke-static {p1}, LN/i;->g(LB/x;)Ljava/util/HashMap;
 
+    .line 109
     .line 110
     .line 111
-    .line 112
     move-result-object p1
 
-    .line 113
+    .line 112
     iput-object p1, p0, LL/e;->k:Ljava/lang/Object;
 
+    .line 113
     .line 114
-    .line 115
     invoke-static {}, LN/i;->h()I
 
+    .line 115
     .line 116
     .line 117
-    .line 118
     move-result p1
 
-    .line 119
+    .line 118
     iput p1, p0, LL/e;->a:I
 
+    .line 119
     .line 120
-    .line 121
     invoke-virtual {p0, p1}, LL/e;->u(I)V
     :try_end_0
     .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
+    .line 121
     .line 122
     .line 123
-    .line 124
     invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
 
+    .line 124
     .line 125
     .line 126
-    .line 127
     move-result-object p1
 
-    .line 128
+    .line 127
     iput-object p1, p0, LL/e;->e:Ljava/lang/Object;
 
+    .line 128
     .line 129
-    .line 130
     const/4 p1, 0x1
 
-    .line 131
+    .line 130
     invoke-virtual {v0, p1}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
 
+    .line 131
     .line 132
     .line 133
-    .line 134
-    iget-object p1, v1, Lr8/a;->b:Ljava/lang/Object;
+    iget-object p1, v1, LU3/i;->b:Ljava/lang/Object;
 
+    .line 134
     .line 135
-    .line 136
     check-cast p1, Ljava/lang/String;
 
+    .line 136
     .line 137
-    .line 138
     if-nez p1, :cond_2
 
+    .line 138
     .line 139
-    .line 140
     const-string v2, " glVersion"
 
+    .line 140
     .line 141
-    .line 142
     :cond_2
-    iget-object p1, v1, Lr8/a;->c:Ljava/lang/Object;
+    iget-object p1, v1, LU3/i;->c:Ljava/lang/Object;
 
+    .line 142
     .line 143
-    .line 144
     check-cast p1, Ljava/lang/String;
 
+    .line 144
     .line 145
-    .line 146
     if-nez p1, :cond_3
 
+    .line 146
     .line 147
-    .line 148
     const-string p1, " eglVersion"
 
+    .line 148
     .line 149
-    .line 150
     invoke-virtual {v2, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 150
     .line 151
     .line 152
-    .line 153
     move-result-object v2
+
+    .line 153
+    :cond_3
+    iget-object p1, v1, LU3/i;->d:Ljava/lang/Object;
 
     .line 154
-    :cond_3
-    iget-object p1, v1, Lr8/a;->d:Ljava/lang/Object;
-
     .line 155
-    .line 156
     check-cast p1, Ljava/lang/String;
 
+    .line 156
     .line 157
-    .line 158
     if-nez p1, :cond_4
 
+    .line 158
     .line 159
-    .line 160
     const-string p1, " glExtensions"
 
+    .line 160
     .line 161
-    .line 162
     invoke-static {v2, p1}, LA0/b;->k(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
+    .line 162
     .line 163
     .line 164
-    .line 165
     move-result-object v2
+
+    .line 165
+    :cond_4
+    iget-object p1, v1, LU3/i;->e:Ljava/lang/Object;
 
     .line 166
-    :cond_4
-    iget-object p1, v1, Lr8/a;->e:Ljava/lang/Object;
-
     .line 167
-    .line 168
     check-cast p1, Ljava/lang/String;
 
+    .line 168
     .line 169
-    .line 170
     if-nez p1, :cond_5
 
+    .line 170
     .line 171
-    .line 172
     const-string p1, " eglExtensions"
 
+    .line 172
     .line 173
-    .line 174
     invoke-static {v2, p1}, LA0/b;->k(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
+    .line 174
     .line 175
     .line 176
-    .line 177
     move-result-object v2
 
-    .line 178
+    .line 177
     :cond_5
     invoke-virtual {v2}, Ljava/lang/String;->isEmpty()Z
 
+    .line 178
     .line 179
     .line 180
-    .line 181
     move-result p1
 
-    .line 182
+    .line 181
     if-eqz p1, :cond_6
 
+    .line 182
     .line 183
-    .line 184
     new-instance p1, LN/a;
 
+    .line 184
     .line 185
-    .line 186
-    iget-object v0, v1, Lr8/a;->b:Ljava/lang/Object;
+    iget-object v0, v1, LU3/i;->b:Ljava/lang/Object;
 
+    .line 186
     .line 187
-    .line 188
     check-cast v0, Ljava/lang/String;
 
+    .line 188
     .line 189
-    .line 190
-    iget-object v2, v1, Lr8/a;->c:Ljava/lang/Object;
+    iget-object v2, v1, LU3/i;->c:Ljava/lang/Object;
 
+    .line 190
     .line 191
-    .line 192
     check-cast v2, Ljava/lang/String;
 
+    .line 192
     .line 193
-    .line 194
-    iget-object v3, v1, Lr8/a;->d:Ljava/lang/Object;
+    iget-object v3, v1, LU3/i;->d:Ljava/lang/Object;
 
+    .line 194
     .line 195
-    .line 196
     check-cast v3, Ljava/lang/String;
 
+    .line 196
     .line 197
-    .line 198
-    iget-object v1, v1, Lr8/a;->e:Ljava/lang/Object;
+    iget-object v1, v1, LU3/i;->e:Ljava/lang/Object;
 
+    .line 198
     .line 199
-    .line 200
     check-cast v1, Ljava/lang/String;
 
+    .line 200
     .line 201
-    .line 202
     invoke-direct {p1, v0, v2, v3, v1}, LN/a;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
+    .line 202
     .line 203
     .line 204
-    .line 205
     return-object p1
 
-    .line 206
+    .line 205
     :cond_6
     new-instance p1, Ljava/lang/IllegalStateException;
 
+    .line 206
     .line 207
-    .line 208
     const-string v0, "Missing required properties:"
 
+    .line 208
     .line 209
-    .line 210
     invoke-virtual {v0, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
+    .line 210
     .line 211
     .line 212
-    .line 213
     move-result-object v0
 
-    .line 214
+    .line 213
     invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
+    .line 214
     .line 215
     .line 216
-    .line 217
     throw p1
 
-    .line 218
+    .line 217
     :cond_7
     :try_start_1
     new-instance p1, Ljava/lang/NullPointerException;
 
+    .line 218
     .line 219
-    .line 220
     const-string v0, "Null glVersion"
 
+    .line 220
     .line 221
-    .line 222
     invoke-direct {p1, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
 
+    .line 222
     .line 223
     .line 224
-    .line 225
     throw p1
     :try_end_1
     .catch Ljava/lang/IllegalStateException; {:try_start_1 .. :try_end_1} :catch_1
     .catch Ljava/lang/IllegalArgumentException; {:try_start_1 .. :try_end_1} :catch_0
 
-    .line 226
+    .line 225
     :goto_1
-    invoke-virtual {p0}, LL/e;->p()V
+    invoke-virtual {p0}, LL/e;->o()V
 
+    .line 226
     .line 227
     .line 228
-    .line 229
     throw p1
 .end method
 
@@ -2525,11 +2522,11 @@
 
     .line 10
     .line 11
-    check-cast v2, LU7/e;
+    check-cast v2, LI4/d;
 
     .line 12
     .line 13
-    sget-object v3, La0/p0;->c:LU7/e;
+    sget-object v3, La0/p0;->c:LI4/d;
 
     .line 14
     .line 15
@@ -2705,11 +2702,11 @@
 
     .line 90
     .line 91
-    check-cast p3, LU7/e;
+    check-cast p3, LI4/d;
 
     .line 92
     .line 93
-    sget-object v2, La0/p0;->c:LU7/e;
+    sget-object v2, La0/p0;->c:LI4/d;
 
     .line 94
     .line 95
@@ -2725,7 +2722,7 @@
 
     .line 100
     .line 101
-    invoke-static {p3, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p3, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 102
     .line 103
@@ -2745,7 +2742,7 @@
 
     .line 110
     .line 111
-    invoke-static {p3, p2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p3, p2}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 112
     .line 113
@@ -2934,7 +2931,7 @@
 
     .line 197
     :cond_8
-    invoke-static {v7}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v7}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 198
     .line 199
@@ -2991,7 +2988,7 @@
 
     .line 222
     :cond_b
-    new-instance p1, LU7/e;
+    new-instance p1, LI4/d;
 
     .line 223
     .line 224
@@ -3007,7 +3004,7 @@
 
     .line 229
     .line 230
-    invoke-direct {p1, p2, p3, v3}, LU7/e;-><init>([I[F[[F)V
+    invoke-direct {p1, p2, p3, v3}, LI4/d;-><init>([I[F[[F)V
 
     .line 231
     .line 232
@@ -3019,7 +3016,581 @@
     return-void
 .end method
 
-.method public m(JLa0/o;La0/o;La0/o;)La0/o;
+.method public l(Landroid/opengl/EGLSurface;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, LL/e;->f:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Landroid/opengl/EGLDisplay;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v0, p0, LL/e;->g:Ljava/lang/Object;
+
+    .line 9
+    .line 10
+    check-cast v0, Landroid/opengl/EGLContext;
+
+    .line 11
+    .line 12
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 13
+    .line 14
+    .line 15
+    iget-object v0, p0, LL/e;->f:Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    check-cast v0, Landroid/opengl/EGLDisplay;
+
+    .line 18
+    .line 19
+    iget-object v1, p0, LL/e;->g:Ljava/lang/Object;
+
+    .line 20
+    .line 21
+    check-cast v1, Landroid/opengl/EGLContext;
+
+    .line 22
+    .line 23
+    invoke-static {v0, p1, p1, v1}, Landroid/opengl/EGL14;->eglMakeCurrent(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSurface;Landroid/opengl/EGLSurface;Landroid/opengl/EGLContext;)Z
+
+    .line 24
+    .line 25
+    .line 26
+    move-result p1
+
+    .line 27
+    if-eqz p1, :cond_0
+
+    .line 28
+    .line 29
+    return-void
+
+    .line 30
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    .line 31
+    .line 32
+    const-string v0, "eglMakeCurrent failed"
+
+    .line 33
+    .line 34
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 35
+    .line 36
+    .line 37
+    throw p1
+.end method
+
+.method public m(Landroid/view/Surface;)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, LL/e;->c:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    .line 4
+    .line 5
+    const/4 v1, 0x1
+
+    .line 6
+    invoke-static {v0, v1}, LN/i;->d(Ljava/util/concurrent/atomic/AtomicBoolean;Z)V
+
+    .line 7
+    .line 8
+    .line 9
+    iget-object v0, p0, LL/e;->e:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    check-cast v0, Ljava/lang/Thread;
+
+    .line 12
+    .line 13
+    invoke-static {v0}, LN/i;->c(Ljava/lang/Thread;)V
+
+    .line 14
+    .line 15
+    .line 16
+    iget-object v0, p0, LL/e;->d:Ljava/lang/Object;
+
+    .line 17
+    .line 18
+    check-cast v0, Ljava/util/HashMap;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, p1}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
+
+    .line 21
+    .line 22
+    .line 23
+    move-result v1
+
+    .line 24
+    if-nez v1, :cond_0
+
+    .line 25
+    .line 26
+    sget-object v1, LN/i;->j:LN/c;
+
+    .line 27
+    .line 28
+    invoke-virtual {v0, p1, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 29
+    .line 30
+    .line 31
+    :cond_0
+    return-void
+.end method
+
+.method public o()V
+    .locals 6
+
+    .line 1
+    iget-object v0, p0, LL/e;->d:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Ljava/util/HashMap;
+
+    .line 4
+    .line 5
+    iget-object v1, p0, LL/e;->k:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    check-cast v1, Ljava/util/Map;
+
+    .line 8
+    .line 9
+    invoke-interface {v1}, Ljava/util/Map;->values()Ljava/util/Collection;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object v1
+
+    .line 13
+    invoke-interface {v1}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object v1
+
+    .line 17
+    :goto_0
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v2
+
+    .line 21
+    if-eqz v2, :cond_0
+
+    .line 22
+    .line 23
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v2
+
+    .line 27
+    check-cast v2, LN/g;
+
+    .line 28
+    .line 29
+    iget v2, v2, LN/g;->a:I
+
+    .line 30
+    .line 31
+    invoke-static {v2}, Landroid/opengl/GLES20;->glDeleteProgram(I)V
+
+    .line 32
+    .line 33
+    .line 34
+    goto :goto_0
+
+    .line 35
+    :cond_0
+    sget-object v1, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
+
+    .line 36
+    .line 37
+    iput-object v1, p0, LL/e;->k:Ljava/lang/Object;
+
+    .line 38
+    .line 39
+    const/4 v1, 0x0
+
+    .line 40
+    iput-object v1, p0, LL/e;->l:Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    iget-object v2, p0, LL/e;->f:Ljava/lang/Object;
+
+    .line 43
+    .line 44
+    check-cast v2, Landroid/opengl/EGLDisplay;
+
+    .line 45
+    .line 46
+    sget-object v3, Landroid/opengl/EGL14;->EGL_NO_DISPLAY:Landroid/opengl/EGLDisplay;
+
+    .line 47
+    .line 48
+    invoke-static {v2, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v2
+
+    .line 52
+    if-nez v2, :cond_5
+
+    .line 53
+    .line 54
+    iget-object v2, p0, LL/e;->f:Ljava/lang/Object;
+
+    .line 55
+    .line 56
+    check-cast v2, Landroid/opengl/EGLDisplay;
+
+    .line 57
+    .line 58
+    sget-object v3, Landroid/opengl/EGL14;->EGL_NO_SURFACE:Landroid/opengl/EGLSurface;
+
+    .line 59
+    .line 60
+    sget-object v4, Landroid/opengl/EGL14;->EGL_NO_CONTEXT:Landroid/opengl/EGLContext;
+
+    .line 61
+    .line 62
+    invoke-static {v2, v3, v3, v4}, Landroid/opengl/EGL14;->eglMakeCurrent(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSurface;Landroid/opengl/EGLSurface;Landroid/opengl/EGLContext;)Z
+
+    .line 63
+    .line 64
+    .line 65
+    invoke-virtual {v0}, Ljava/util/HashMap;->values()Ljava/util/Collection;
+
+    .line 66
+    .line 67
+    .line 68
+    move-result-object v2
+
+    .line 69
+    invoke-interface {v2}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
+
+    .line 70
+    .line 71
+    .line 72
+    move-result-object v2
+
+    .line 73
+    :cond_1
+    :goto_1
+    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 74
+    .line 75
+    .line 76
+    move-result v3
+
+    .line 77
+    if-eqz v3, :cond_2
+
+    .line 78
+    .line 79
+    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 80
+    .line 81
+    .line 82
+    move-result-object v3
+
+    .line 83
+    check-cast v3, LN/c;
+
+    .line 84
+    .line 85
+    iget-object v4, v3, LN/c;->a:Landroid/opengl/EGLSurface;
+
+    .line 86
+    .line 87
+    sget-object v5, Landroid/opengl/EGL14;->EGL_NO_SURFACE:Landroid/opengl/EGLSurface;
+
+    .line 88
+    .line 89
+    invoke-static {v4, v5}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 90
+    .line 91
+    .line 92
+    move-result v4
+
+    .line 93
+    if-nez v4, :cond_1
+
+    .line 94
+    .line 95
+    iget-object v4, p0, LL/e;->f:Ljava/lang/Object;
+
+    .line 96
+    .line 97
+    check-cast v4, Landroid/opengl/EGLDisplay;
+
+    .line 98
+    .line 99
+    iget-object v3, v3, LN/c;->a:Landroid/opengl/EGLSurface;
+
+    .line 100
+    .line 101
+    invoke-static {v4, v3}, Landroid/opengl/EGL14;->eglDestroySurface(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSurface;)Z
+
+    .line 102
+    .line 103
+    .line 104
+    move-result v3
+
+    .line 105
+    if-nez v3, :cond_1
+
+    .line 106
+    .line 107
+    const-string v3, "eglDestroySurface"
+
+    .line 108
+    .line 109
+    :try_start_0
+    invoke-static {v3}, LN/i;->a(Ljava/lang/String;)V
+    :try_end_0
+    .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 110
+    .line 111
+    .line 112
+    goto :goto_1
+
+    .line 113
+    :catch_0
+    move-exception v3
+
+    .line 114
+    const-string v4, "GLUtils"
+
+    .line 115
+    .line 116
+    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 117
+    .line 118
+    .line 119
+    move-result-object v5
+
+    .line 120
+    invoke-static {v4, v5, v3}, Landroidx/leanback/widget/f0;->q(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 121
+    .line 122
+    .line 123
+    goto :goto_1
+
+    .line 124
+    :cond_2
+    invoke-virtual {v0}, Ljava/util/HashMap;->clear()V
+
+    .line 125
+    .line 126
+    .line 127
+    iget-object v0, p0, LL/e;->i:Ljava/lang/Object;
+
+    .line 128
+    .line 129
+    check-cast v0, Landroid/opengl/EGLSurface;
+
+    .line 130
+    .line 131
+    sget-object v2, Landroid/opengl/EGL14;->EGL_NO_SURFACE:Landroid/opengl/EGLSurface;
+
+    .line 132
+    .line 133
+    invoke-static {v0, v2}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 134
+    .line 135
+    .line 136
+    move-result v0
+
+    .line 137
+    if-nez v0, :cond_3
+
+    .line 138
+    .line 139
+    iget-object v0, p0, LL/e;->f:Ljava/lang/Object;
+
+    .line 140
+    .line 141
+    check-cast v0, Landroid/opengl/EGLDisplay;
+
+    .line 142
+    .line 143
+    iget-object v2, p0, LL/e;->i:Ljava/lang/Object;
+
+    .line 144
+    .line 145
+    check-cast v2, Landroid/opengl/EGLSurface;
+
+    .line 146
+    .line 147
+    invoke-static {v0, v2}, Landroid/opengl/EGL14;->eglDestroySurface(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSurface;)Z
+
+    .line 148
+    .line 149
+    .line 150
+    sget-object v0, Landroid/opengl/EGL14;->EGL_NO_SURFACE:Landroid/opengl/EGLSurface;
+
+    .line 151
+    .line 152
+    iput-object v0, p0, LL/e;->i:Ljava/lang/Object;
+
+    .line 153
+    .line 154
+    :cond_3
+    iget-object v0, p0, LL/e;->g:Ljava/lang/Object;
+
+    .line 155
+    .line 156
+    check-cast v0, Landroid/opengl/EGLContext;
+
+    .line 157
+    .line 158
+    sget-object v2, Landroid/opengl/EGL14;->EGL_NO_CONTEXT:Landroid/opengl/EGLContext;
+
+    .line 159
+    .line 160
+    invoke-static {v0, v2}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 161
+    .line 162
+    .line 163
+    move-result v0
+
+    .line 164
+    if-nez v0, :cond_4
+
+    .line 165
+    .line 166
+    iget-object v0, p0, LL/e;->f:Ljava/lang/Object;
+
+    .line 167
+    .line 168
+    check-cast v0, Landroid/opengl/EGLDisplay;
+
+    .line 169
+    .line 170
+    iget-object v2, p0, LL/e;->g:Ljava/lang/Object;
+
+    .line 171
+    .line 172
+    check-cast v2, Landroid/opengl/EGLContext;
+
+    .line 173
+    .line 174
+    invoke-static {v0, v2}, Landroid/opengl/EGL14;->eglDestroyContext(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLContext;)Z
+
+    .line 175
+    .line 176
+    .line 177
+    sget-object v0, Landroid/opengl/EGL14;->EGL_NO_CONTEXT:Landroid/opengl/EGLContext;
+
+    .line 178
+    .line 179
+    iput-object v0, p0, LL/e;->g:Ljava/lang/Object;
+
+    .line 180
+    .line 181
+    :cond_4
+    invoke-static {}, Landroid/opengl/EGL14;->eglReleaseThread()Z
+
+    .line 182
+    .line 183
+    .line 184
+    iget-object v0, p0, LL/e;->f:Ljava/lang/Object;
+
+    .line 185
+    .line 186
+    check-cast v0, Landroid/opengl/EGLDisplay;
+
+    .line 187
+    .line 188
+    invoke-static {v0}, Landroid/opengl/EGL14;->eglTerminate(Landroid/opengl/EGLDisplay;)Z
+
+    .line 189
+    .line 190
+    .line 191
+    sget-object v0, Landroid/opengl/EGL14;->EGL_NO_DISPLAY:Landroid/opengl/EGLDisplay;
+
+    .line 192
+    .line 193
+    iput-object v0, p0, LL/e;->f:Ljava/lang/Object;
+
+    .line 194
+    .line 195
+    :cond_5
+    iput-object v1, p0, LL/e;->h:Ljava/lang/Object;
+
+    .line 196
+    .line 197
+    const/4 v0, -0x1
+
+    .line 198
+    iput v0, p0, LL/e;->a:I
+
+    .line 199
+    .line 200
+    sget-object v0, LN/f;->a:LN/f;
+
+    .line 201
+    .line 202
+    iput-object v0, p0, LL/e;->m:Ljava/lang/Object;
+
+    .line 203
+    .line 204
+    iput-object v1, p0, LL/e;->j:Ljava/lang/Object;
+
+    .line 205
+    .line 206
+    iput-object v1, p0, LL/e;->e:Ljava/lang/Object;
+
+    .line 207
+    .line 208
+    return-void
+.end method
+
+.method public p(JLa0/o;La0/o;La0/o;)La0/o;
     .locals 16
 
     .line 1
@@ -3172,7 +3743,7 @@
 
     .line 67
     .line 68
-    invoke-static {v7}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v7}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 69
     .line 70
@@ -3181,11 +3752,11 @@
 
     .line 72
     .line 73
-    check-cast v8, LU7/e;
+    check-cast v8, LI4/d;
 
     .line 74
     .line 75
-    sget-object v9, La0/p0;->c:LU7/e;
+    sget-object v9, La0/p0;->c:LI4/d;
 
     .line 76
     .line 77
@@ -3224,11 +3795,11 @@
 
     .line 93
     .line 94
-    check-cast v3, LU7/e;
+    check-cast v3, LI4/d;
 
     .line 95
     .line 96
-    iget-object v3, v3, LU7/e;->a:Ljava/lang/Object;
+    iget-object v3, v3, LI4/d;->b:Ljava/lang/Object;
 
     .line 97
     .line 98
@@ -3379,7 +3950,7 @@
 
     .line 164
     .line 165
-    invoke-static {v10, v6, v14, v6}, LZ/a;->b(FFFF)F
+    invoke-static {v10, v6, v14, v6}, LZ/a;->c(FFFF)F
 
     .line 166
     .line 167
@@ -3410,7 +3981,7 @@
 
     .line 179
     .line 180
-    invoke-static {v13, v10, v8, v10}, LZ/a;->b(FFFF)F
+    invoke-static {v13, v10, v8, v10}, LZ/a;->c(FFFF)F
 
     .line 181
     .line 182
@@ -3636,7 +4207,7 @@
 
     .line 279
     .line 280
-    invoke-static {v3, v1, v14, v1}, LZ/a;->b(FFFF)F
+    invoke-static {v3, v1, v14, v1}, LZ/a;->c(FFFF)F
 
     .line 281
     .line 282
@@ -3674,7 +4245,7 @@
 
     .line 297
     .line 298
-    invoke-static {v10, v11, v3, v11}, LZ/a;->b(FFFF)F
+    invoke-static {v10, v11, v3, v11}, LZ/a;->c(FFFF)F
 
     .line 299
     .line 300
@@ -4005,602 +4576,7 @@
     return-object v7
 .end method
 
-.method public n(Landroid/opengl/EGLSurface;)V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, LL/e;->f:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, Landroid/opengl/EGLDisplay;
-
-    .line 4
-    .line 5
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v0, p0, LL/e;->g:Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    check-cast v0, Landroid/opengl/EGLContext;
-
-    .line 11
-    .line 12
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 13
-    .line 14
-    .line 15
-    iget-object v0, p0, LL/e;->f:Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    check-cast v0, Landroid/opengl/EGLDisplay;
-
-    .line 18
-    .line 19
-    iget-object v1, p0, LL/e;->g:Ljava/lang/Object;
-
-    .line 20
-    .line 21
-    check-cast v1, Landroid/opengl/EGLContext;
-
-    .line 22
-    .line 23
-    invoke-static {v0, p1, p1, v1}, Landroid/opengl/EGL14;->eglMakeCurrent(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSurface;Landroid/opengl/EGLSurface;Landroid/opengl/EGLContext;)Z
-
-    .line 24
-    .line 25
-    .line 26
-    move-result p1
-
-    .line 27
-    if-eqz p1, :cond_0
-
-    .line 28
-    .line 29
-    return-void
-
-    .line 30
-    :cond_0
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    .line 31
-    .line 32
-    const-string v0, "eglMakeCurrent failed"
-
-    .line 33
-    .line 34
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 35
-    .line 36
-    .line 37
-    throw p1
-.end method
-
-.method public o(Landroid/view/Surface;)V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, LL/e;->c:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 4
-    .line 5
-    const/4 v1, 0x1
-
-    .line 6
-    invoke-static {v0, v1}, LN/i;->d(Ljava/util/concurrent/atomic/AtomicBoolean;Z)V
-
-    .line 7
-    .line 8
-    .line 9
-    iget-object v0, p0, LL/e;->e:Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    check-cast v0, Ljava/lang/Thread;
-
-    .line 12
-    .line 13
-    invoke-static {v0}, LN/i;->c(Ljava/lang/Thread;)V
-
-    .line 14
-    .line 15
-    .line 16
-    iget-object v0, p0, LL/e;->d:Ljava/lang/Object;
-
-    .line 17
-    .line 18
-    check-cast v0, Ljava/util/HashMap;
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, p1}, Ljava/util/HashMap;->containsKey(Ljava/lang/Object;)Z
-
-    .line 21
-    .line 22
-    .line 23
-    move-result v1
-
-    .line 24
-    if-nez v1, :cond_0
-
-    .line 25
-    .line 26
-    sget-object v1, LN/i;->j:LN/c;
-
-    .line 27
-    .line 28
-    invoke-virtual {v0, p1, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 29
-    .line 30
-    .line 31
-    :cond_0
-    return-void
-.end method
-
-.method public p()V
-    .locals 6
-
-    .line 1
-    iget-object v0, p0, LL/e;->d:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, Ljava/util/HashMap;
-
-    .line 4
-    .line 5
-    iget-object v1, p0, LL/e;->k:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    check-cast v1, Ljava/util/Map;
-
-    .line 8
-    .line 9
-    invoke-interface {v1}, Ljava/util/Map;->values()Ljava/util/Collection;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v1
-
-    .line 13
-    invoke-interface {v1}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v1
-
-    .line 17
-    :goto_0
-    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v2
-
-    .line 21
-    if-eqz v2, :cond_0
-
-    .line 22
-    .line 23
-    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 24
-    .line 25
-    .line 26
-    move-result-object v2
-
-    .line 27
-    check-cast v2, LN/g;
-
-    .line 28
-    .line 29
-    iget v2, v2, LN/g;->a:I
-
-    .line 30
-    .line 31
-    invoke-static {v2}, Landroid/opengl/GLES20;->glDeleteProgram(I)V
-
-    .line 32
-    .line 33
-    .line 34
-    goto :goto_0
-
-    .line 35
-    :cond_0
-    sget-object v1, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
-
-    .line 36
-    .line 37
-    iput-object v1, p0, LL/e;->k:Ljava/lang/Object;
-
-    .line 38
-    .line 39
-    const/4 v1, 0x0
-
-    .line 40
-    iput-object v1, p0, LL/e;->l:Ljava/lang/Object;
-
-    .line 41
-    .line 42
-    iget-object v2, p0, LL/e;->f:Ljava/lang/Object;
-
-    .line 43
-    .line 44
-    check-cast v2, Landroid/opengl/EGLDisplay;
-
-    .line 45
-    .line 46
-    sget-object v3, Landroid/opengl/EGL14;->EGL_NO_DISPLAY:Landroid/opengl/EGLDisplay;
-
-    .line 47
-    .line 48
-    invoke-static {v2, v3}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 49
-    .line 50
-    .line 51
-    move-result v2
-
-    .line 52
-    if-nez v2, :cond_5
-
-    .line 53
-    .line 54
-    iget-object v2, p0, LL/e;->f:Ljava/lang/Object;
-
-    .line 55
-    .line 56
-    check-cast v2, Landroid/opengl/EGLDisplay;
-
-    .line 57
-    .line 58
-    sget-object v3, Landroid/opengl/EGL14;->EGL_NO_SURFACE:Landroid/opengl/EGLSurface;
-
-    .line 59
-    .line 60
-    sget-object v4, Landroid/opengl/EGL14;->EGL_NO_CONTEXT:Landroid/opengl/EGLContext;
-
-    .line 61
-    .line 62
-    invoke-static {v2, v3, v3, v4}, Landroid/opengl/EGL14;->eglMakeCurrent(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSurface;Landroid/opengl/EGLSurface;Landroid/opengl/EGLContext;)Z
-
-    .line 63
-    .line 64
-    .line 65
-    invoke-virtual {v0}, Ljava/util/HashMap;->values()Ljava/util/Collection;
-
-    .line 66
-    .line 67
-    .line 68
-    move-result-object v2
-
-    .line 69
-    invoke-interface {v2}, Ljava/util/Collection;->iterator()Ljava/util/Iterator;
-
-    .line 70
-    .line 71
-    .line 72
-    move-result-object v2
-
-    .line 73
-    :cond_1
-    :goto_1
-    invoke-interface {v2}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 74
-    .line 75
-    .line 76
-    move-result v3
-
-    .line 77
-    if-eqz v3, :cond_2
-
-    .line 78
-    .line 79
-    invoke-interface {v2}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 80
-    .line 81
-    .line 82
-    move-result-object v3
-
-    .line 83
-    check-cast v3, LN/c;
-
-    .line 84
-    .line 85
-    iget-object v4, v3, LN/c;->a:Landroid/opengl/EGLSurface;
-
-    .line 86
-    .line 87
-    sget-object v5, Landroid/opengl/EGL14;->EGL_NO_SURFACE:Landroid/opengl/EGLSurface;
-
-    .line 88
-    .line 89
-    invoke-static {v4, v5}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 90
-    .line 91
-    .line 92
-    move-result v4
-
-    .line 93
-    if-nez v4, :cond_1
-
-    .line 94
-    .line 95
-    iget-object v4, p0, LL/e;->f:Ljava/lang/Object;
-
-    .line 96
-    .line 97
-    check-cast v4, Landroid/opengl/EGLDisplay;
-
-    .line 98
-    .line 99
-    iget-object v3, v3, LN/c;->a:Landroid/opengl/EGLSurface;
-
-    .line 100
-    .line 101
-    invoke-static {v4, v3}, Landroid/opengl/EGL14;->eglDestroySurface(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSurface;)Z
-
-    .line 102
-    .line 103
-    .line 104
-    move-result v3
-
-    .line 105
-    if-nez v3, :cond_1
-
-    .line 106
-    .line 107
-    const-string v3, "eglDestroySurface"
-
-    .line 108
-    .line 109
-    :try_start_0
-    invoke-static {v3}, LN/i;->a(Ljava/lang/String;)V
-    :try_end_0
-    .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 110
-    .line 111
-    .line 112
-    goto :goto_1
-
-    .line 113
-    :catch_0
-    move-exception v3
-
-    .line 114
-    const-string v4, "GLUtils"
-
-    .line 115
-    .line 116
-    invoke-virtual {v3}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 117
-    .line 118
-    .line 119
-    move-result-object v5
-
-    .line 120
-    invoke-static {v4, v5, v3}, LY4/b;->q(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 121
-    .line 122
-    .line 123
-    goto :goto_1
-
-    .line 124
-    :cond_2
-    invoke-virtual {v0}, Ljava/util/HashMap;->clear()V
-
-    .line 125
-    .line 126
-    .line 127
-    iget-object v0, p0, LL/e;->i:Ljava/lang/Object;
-
-    .line 128
-    .line 129
-    check-cast v0, Landroid/opengl/EGLSurface;
-
-    .line 130
-    .line 131
-    sget-object v2, Landroid/opengl/EGL14;->EGL_NO_SURFACE:Landroid/opengl/EGLSurface;
-
-    .line 132
-    .line 133
-    invoke-static {v0, v2}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 134
-    .line 135
-    .line 136
-    move-result v0
-
-    .line 137
-    if-nez v0, :cond_3
-
-    .line 138
-    .line 139
-    iget-object v0, p0, LL/e;->f:Ljava/lang/Object;
-
-    .line 140
-    .line 141
-    check-cast v0, Landroid/opengl/EGLDisplay;
-
-    .line 142
-    .line 143
-    iget-object v2, p0, LL/e;->i:Ljava/lang/Object;
-
-    .line 144
-    .line 145
-    check-cast v2, Landroid/opengl/EGLSurface;
-
-    .line 146
-    .line 147
-    invoke-static {v0, v2}, Landroid/opengl/EGL14;->eglDestroySurface(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLSurface;)Z
-
-    .line 148
-    .line 149
-    .line 150
-    sget-object v0, Landroid/opengl/EGL14;->EGL_NO_SURFACE:Landroid/opengl/EGLSurface;
-
-    .line 151
-    .line 152
-    iput-object v0, p0, LL/e;->i:Ljava/lang/Object;
-
-    .line 153
-    .line 154
-    :cond_3
-    iget-object v0, p0, LL/e;->g:Ljava/lang/Object;
-
-    .line 155
-    .line 156
-    check-cast v0, Landroid/opengl/EGLContext;
-
-    .line 157
-    .line 158
-    sget-object v2, Landroid/opengl/EGL14;->EGL_NO_CONTEXT:Landroid/opengl/EGLContext;
-
-    .line 159
-    .line 160
-    invoke-static {v0, v2}, Ljava/util/Objects;->equals(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 161
-    .line 162
-    .line 163
-    move-result v0
-
-    .line 164
-    if-nez v0, :cond_4
-
-    .line 165
-    .line 166
-    iget-object v0, p0, LL/e;->f:Ljava/lang/Object;
-
-    .line 167
-    .line 168
-    check-cast v0, Landroid/opengl/EGLDisplay;
-
-    .line 169
-    .line 170
-    iget-object v2, p0, LL/e;->g:Ljava/lang/Object;
-
-    .line 171
-    .line 172
-    check-cast v2, Landroid/opengl/EGLContext;
-
-    .line 173
-    .line 174
-    invoke-static {v0, v2}, Landroid/opengl/EGL14;->eglDestroyContext(Landroid/opengl/EGLDisplay;Landroid/opengl/EGLContext;)Z
-
-    .line 175
-    .line 176
-    .line 177
-    sget-object v0, Landroid/opengl/EGL14;->EGL_NO_CONTEXT:Landroid/opengl/EGLContext;
-
-    .line 178
-    .line 179
-    iput-object v0, p0, LL/e;->g:Ljava/lang/Object;
-
-    .line 180
-    .line 181
-    :cond_4
-    invoke-static {}, Landroid/opengl/EGL14;->eglReleaseThread()Z
-
-    .line 182
-    .line 183
-    .line 184
-    iget-object v0, p0, LL/e;->f:Ljava/lang/Object;
-
-    .line 185
-    .line 186
-    check-cast v0, Landroid/opengl/EGLDisplay;
-
-    .line 187
-    .line 188
-    invoke-static {v0}, Landroid/opengl/EGL14;->eglTerminate(Landroid/opengl/EGLDisplay;)Z
-
-    .line 189
-    .line 190
-    .line 191
-    sget-object v0, Landroid/opengl/EGL14;->EGL_NO_DISPLAY:Landroid/opengl/EGLDisplay;
-
-    .line 192
-    .line 193
-    iput-object v0, p0, LL/e;->f:Ljava/lang/Object;
-
-    .line 194
-    .line 195
-    :cond_5
-    iput-object v1, p0, LL/e;->h:Ljava/lang/Object;
-
-    .line 196
-    .line 197
-    const/4 v0, -0x1
-
-    .line 198
-    iput v0, p0, LL/e;->a:I
-
-    .line 199
-    .line 200
-    sget-object v0, LN/f;->a:LN/f;
-
-    .line 201
-    .line 202
-    iput-object v0, p0, LL/e;->m:Ljava/lang/Object;
-
-    .line 203
-    .line 204
-    iput-object v1, p0, LL/e;->j:Ljava/lang/Object;
-
-    .line 205
-    .line 206
-    iput-object v1, p0, LL/e;->e:Ljava/lang/Object;
-
-    .line 207
-    .line 208
-    return-void
-.end method
-
-.method public q()I
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    return v0
-.end method
-
-.method public r()I
-    .locals 1
-
-    .line 1
-    iget v0, p0, LL/e;->a:I
-
-    .line 2
-    .line 3
-    return v0
-.end method
-
-.method public s(Landroid/view/Surface;Z)V
+.method public q(Landroid/view/Surface;Z)V
     .locals 2
 
     .line 1
@@ -4639,7 +4615,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {p0, v1}, LL/e;->n(Landroid/opengl/EGLSurface;)V
+    invoke-virtual {p0, v1}, LL/e;->l(Landroid/opengl/EGLSurface;)V
 
     .line 19
     .line 20
@@ -4759,13 +4735,34 @@
 
     .line 74
     .line 75
-    invoke-static {v0, p2, p1}, LY4/b;->M(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v0, p2, p1}, Landroidx/leanback/widget/f0;->U(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 76
     .line 77
     .line 78
     :cond_2
     return-void
+.end method
+
+.method public r()I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return v0
+.end method
+
+.method public s()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, LL/e;->a:I
+
+    .line 2
+    .line 3
+    return v0
 .end method
 
 .method public t(J[FLandroid/view/Surface;)V
@@ -4821,7 +4818,7 @@
 
     .line 25
     .line 26
-    invoke-static {v3, v2}, Lde/e;->k(Ljava/lang/String;Z)V
+    invoke-static {v3, v2}, LD5/h;->x(Ljava/lang/String;Z)V
 
     .line 27
     .line 28
@@ -4900,7 +4897,7 @@
 
     .line 64
     .line 65
-    invoke-virtual {p0, v2}, LL/e;->n(Landroid/opengl/EGLSurface;)V
+    invoke-virtual {p0, v2}, LL/e;->l(Landroid/opengl/EGLSurface;)V
 
     .line 66
     .line 67
@@ -5063,12 +5060,12 @@
 
     .line 149
     .line 150
-    invoke-static {p2, p1}, LY4/b;->L(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, p1}, Landroidx/leanback/widget/f0;->T(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 151
     .line 152
     .line 153
-    invoke-virtual {p0, p4, v5}, LL/e;->s(Landroid/view/Surface;Z)V
+    invoke-virtual {p0, p4, v5}, LL/e;->q(Landroid/view/Surface;Z)V
 
     .line 154
     .line 155

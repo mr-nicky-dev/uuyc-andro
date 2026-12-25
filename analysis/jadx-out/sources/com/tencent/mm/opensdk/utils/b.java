@@ -12,12 +12,12 @@ public final class b {
             messageDigest.update(bArr);
             byte[] bArrDigest = messageDigest.digest();
             char[] cArr2 = new char[bArrDigest.length * 2];
-            int i10 = 0;
+            int i7 = 0;
             for (byte b4 : bArrDigest) {
-                int i11 = i10 + 1;
-                cArr2[i10] = cArr[(b4 >>> 4) & 15];
-                i10 += 2;
-                cArr2[i11] = cArr[b4 & 15];
+                int i10 = i7 + 1;
+                cArr2[i7] = cArr[(b4 >>> 4) & 15];
+                i7 += 2;
+                cArr2[i10] = cArr[b4 & 15];
             }
             return new String(cArr2);
         } catch (Exception unused) {

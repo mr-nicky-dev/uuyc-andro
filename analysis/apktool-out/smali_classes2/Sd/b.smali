@@ -1,71 +1,84 @@
-.class public final LSd/b;
-.super LEe/c;
+.class public final synthetic LSd/b;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/f;
 
 
 # instance fields
-.field public synthetic a:Ljava/lang/Object;
+.field public final synthetic a:Z
 
-.field public b:I
-
-.field public final synthetic c:LBc/m;
+.field public final synthetic b:Z
 
 
 # direct methods
-.method public constructor <init>(LBc/m;LCe/d;)V
+.method public synthetic constructor <init>(ZZI)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, LSd/b;->c:LBc/m;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
-
     .line 4
+    iput-boolean p1, p0, LSd/b;->a:Z
+
     .line 5
     .line 6
+    iput-boolean p2, p0, LSd/b;->b:Z
+
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    iput-object p1, p0, LSd/b;->a:Ljava/lang/Object;
+    check-cast p1, LF0/q;
 
     .line 2
     .line 3
-    iget p1, p0, LSd/b;->b:I
+    check-cast p2, Ljava/lang/Integer;
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 6
     .line 7
-    or-int/2addr p1, v0
-
     .line 8
-    iput p1, p0, LSd/b;->b:I
+    const/4 p2, 0x1
 
     .line 9
-    .line 10
-    iget-object p1, p0, LSd/b;->c:LBc/m;
+    invoke-static {p2}, LF0/b;->t(I)I
 
+    .line 10
     .line 11
     .line 12
-    const/4 v0, 0x0
+    move-result p2
 
     .line 13
-    invoke-virtual {p1, v0, p0}, LBc/m;->b(Ljava/lang/Object;LCe/d;)Ljava/lang/Object;
+    iget-boolean v0, p0, LSd/b;->a:Z
 
     .line 14
     .line 15
-    .line 16
-    move-result-object p1
+    iget-boolean v1, p0, LSd/b;->b:Z
 
+    .line 16
     .line 17
+    invoke-static {v0, v1, p1, p2}, LSd/d;->a(ZZLF0/q;I)V
+
+    .line 18
+    .line 19
+    .line 20
+    sget-object p1, LAe/C;->a:LAe/C;
+
+    .line 21
+    .line 22
     return-object p1
 .end method

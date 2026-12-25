@@ -40,18 +40,18 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ak {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static ak f30951a = null;
+    private static ak f30168a = null;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static final ArrayList<a> f45a = new ArrayList<>();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static boolean f30952b = false;
+    private static boolean f30169b = false;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private long f46a;
@@ -72,7 +72,7 @@ public class ak {
     private List<Message> f53a = new ArrayList();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private boolean f30953c = false;
+    private boolean f30170c = false;
 
     /* JADX INFO: renamed from: b, reason: collision with other field name */
     private String f55b = null;
@@ -86,11 +86,11 @@ public class ak {
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private String f52a = null;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a<T extends jm<T, ?>> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        ib f30954a;
+        ib f30171a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         T f56a;
@@ -103,10 +103,10 @@ public class ak {
         this.f54a = false;
         this.f49a = null;
         this.f47a = context.getApplicationContext();
-        this.f54a = m199c();
-        f30952b = m200d();
+        this.f54a = m198c();
+        f30169b = m199d();
         this.f49a = new al(this, Looper.getMainLooper());
-        if (com.xiaomi.push.j.m671a(context)) {
+        if (com.xiaomi.push.j.m670a(context)) {
             com.xiaomi.push.service.k.a(new am(this));
         }
         Intent intentB = b();
@@ -115,15 +115,15 @@ public class ak {
         }
     }
 
-    private synchronized void c(int i10) {
-        this.f47a.getSharedPreferences("mipush_extra", 0).edit().putInt(Constants.EXTRA_KEY_BOOT_SERVICE_MODE, i10).commit();
+    private synchronized void c(int i7) {
+        this.f47a.getSharedPreferences("mipush_extra", 0).edit().putInt(Constants.EXTRA_KEY_BOOT_SERVICE_MODE, i7).commit();
     }
 
     private Intent d() {
         Intent intent = new Intent();
         String packageName = this.f47a.getPackageName();
         intent.setPackage("com.xiaomi.xmsf");
-        intent.setClassName("com.xiaomi.xmsf", m197a());
+        intent.setClassName("com.xiaomi.xmsf", m196a());
         intent.putExtra("mipush_app_package", packageName);
         h();
         return intent;
@@ -167,18 +167,18 @@ public class ak {
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public final void m208b() {
-        Intent intentM194a = m194a();
-        intentM194a.setAction("com.xiaomi.mipush.DISABLE_PUSH");
-        c(intentM194a);
+    public final void m207b() {
+        Intent intentM193a = m193a();
+        intentM193a.setAction("com.xiaomi.mipush.DISABLE_PUSH");
+        c(intentM193a);
     }
 
     public void f() {
-        Intent intentM194a = m194a();
-        intentM194a.setAction("com.xiaomi.mipush.SET_NOTIFICATION_TYPE");
-        intentM194a.putExtra(bk.f32127F, this.f47a.getPackageName());
-        intentM194a.putExtra(bk.f32131K, bn.b(this.f47a.getPackageName()));
-        c(intentM194a);
+        Intent intentM193a = m193a();
+        intentM193a.setAction("com.xiaomi.mipush.SET_NOTIFICATION_TYPE");
+        intentM193a.putExtra(bk.f31347F, this.f47a.getPackageName());
+        intentM193a.putExtra(bk.f31351K, bn.b(this.f47a.getPackageName()));
+        c(intentM193a);
     }
 
     private Intent b() {
@@ -190,7 +190,7 @@ public class ak {
     }
 
     /* JADX INFO: renamed from: c, reason: collision with other method in class */
-    private boolean m199c() {
+    private boolean m198c() {
         try {
             PackageInfo packageInfo = this.f47a.getPackageManager().getPackageInfo("com.xiaomi.xmsf", 4);
             return packageInfo != null && packageInfo.versionCode >= 105;
@@ -200,23 +200,23 @@ public class ak {
     }
 
     /* JADX INFO: renamed from: e, reason: collision with other method in class */
-    public void m212e() {
-        Intent intentM194a = m194a();
-        intentM194a.setAction("com.xiaomi.mipush.CLEAR_HEADSUPNOTIFICATION");
+    public void m211e() {
+        Intent intentM193a = m193a();
+        intentM193a.setAction("com.xiaomi.mipush.CLEAR_HEADSUPNOTIFICATION");
         Application application = (Application) bj.a("android.app.ActivityThread", "currentApplication", new Object[0]);
         String packageName = (application == null || application.getApplicationContext() == null) ? null : application.getApplicationContext().getPackageName();
         String packageName2 = this.f47a.getPackageName();
         if (TextUtils.isEmpty(packageName) || packageName.equals(packageName2)) {
             packageName = packageName2;
         } else {
-            com.xiaomi.channel.commonutils.logger.b.m165a("application package name: " + packageName + ", not equals context package name: " + packageName2);
+            com.xiaomi.channel.commonutils.logger.b.m164a("application package name: " + packageName + ", not equals context package name: " + packageName2);
         }
-        intentM194a.putExtra(bk.f32127F, packageName);
-        c(intentM194a);
+        intentM193a.putExtra(bk.f31347F, packageName);
+        c(intentM193a);
     }
 
     private Intent c() {
-        if (m206a()) {
+        if (m205a()) {
             com.xiaomi.channel.commonutils.logger.b.c("pushChannel app start miui china channel");
             return d();
         }
@@ -225,12 +225,12 @@ public class ak {
     }
 
     /* JADX INFO: renamed from: d, reason: collision with other method in class */
-    public void m211d() {
+    public void m210d() {
         ArrayList<a> arrayList = f45a;
         synchronized (arrayList) {
             boolean z = Thread.currentThread() == Looper.getMainLooper().getThread();
             for (a aVar : arrayList) {
-                a(aVar.f56a, aVar.f30954a, aVar.f57a, false, null, true);
+                a(aVar.f56a, aVar.f30171a, aVar.f57a, false, null, true);
                 if (!z) {
                     try {
                         Thread.sleep(100L);
@@ -242,24 +242,24 @@ public class ak {
         }
     }
 
-    public void b(int i10) {
-        Intent intentM194a = m194a();
-        intentM194a.setAction("com.xiaomi.mipush.SET_NOTIFICATION_TYPE");
-        intentM194a.putExtra(bk.f32127F, this.f47a.getPackageName());
-        intentM194a.putExtra(bk.f32130I, i10);
-        intentM194a.putExtra(bk.f32131K, bn.b(this.f47a.getPackageName() + i10));
-        c(intentM194a);
+    public void b(int i7) {
+        Intent intentM193a = m193a();
+        intentM193a.setAction("com.xiaomi.mipush.SET_NOTIFICATION_TYPE");
+        intentM193a.putExtra(bk.f31347F, this.f47a.getPackageName());
+        intentM193a.putExtra(bk.f31350I, i7);
+        intentM193a.putExtra(bk.f31351K, bn.b(this.f47a.getPackageName() + i7));
+        c(intentM193a);
     }
 
     public static synchronized ak a(Context context) {
         try {
-            if (f30951a == null) {
-                f30951a = new ak(context);
+            if (f30168a == null) {
+                f30168a = new ak(context);
             }
         } catch (Throwable th) {
             throw th;
         }
-        return f30951a;
+        return f30168a;
     }
 
     private synchronized int a() {
@@ -267,7 +267,7 @@ public class ak {
     }
 
     /* JADX INFO: renamed from: c, reason: collision with other method in class */
-    public void m210c() {
+    public void m209c() {
         if (this.f48a != null) {
             g();
             c(this.f48a);
@@ -276,8 +276,8 @@ public class ak {
     }
 
     /* JADX INFO: renamed from: d, reason: collision with other method in class */
-    private boolean m200d() {
-        if (m206a()) {
+    private boolean m199d() {
+        if (m205a()) {
             try {
                 return this.f47a.getPackageManager().getPackageInfo("com.xiaomi.xmsf", 4).versionCode >= 108;
             } catch (Exception unused) {
@@ -287,22 +287,22 @@ public class ak {
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public boolean m209b() {
-        if (!m206a() || !m201e()) {
+    public boolean m208b() {
+        if (!m205a() || !m200e()) {
             return true;
         }
         if (this.f51a == null) {
             Integer numValueOf = Integer.valueOf(bm.a(this.f47a).a());
             this.f51a = numValueOf;
             if (numValueOf.intValue() == 0) {
-                this.f47a.getContentResolver().registerContentObserver(bm.a(this.f47a).m830a(), false, new an(this, new Handler(Looper.getMainLooper())));
+                this.f47a.getContentResolver().registerContentObserver(bm.a(this.f47a).m829a(), false, new an(this, new Handler(Looper.getMainLooper())));
             }
         }
         return this.f51a.intValue() != 0;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public long m202a() {
+    public long m201a() {
         return this.f46a;
     }
 
@@ -313,10 +313,10 @@ public class ak {
         int iA2 = baVarA.a(iA, icVar.a());
         int iA3 = a();
         ic icVar2 = ic.BIND;
-        boolean z = iA2 == icVar2.a() && f30952b;
+        boolean z = iA2 == icVar2.a() && f30169b;
         int iA4 = z ? icVar2.a() : icVar.a();
         if (iA4 != iA3) {
-            m207a(iA4);
+            m206a(iA4);
         }
         if (z) {
             d(intent);
@@ -326,7 +326,7 @@ public class ak {
     }
 
     /* JADX INFO: renamed from: e, reason: collision with other method in class */
-    private boolean m201e() {
+    private boolean m200e() {
         String packageName = this.f47a.getPackageName();
         return packageName.contains("miui") || packageName.contains("xiaomi") || (this.f47a.getApplicationInfo().flags & 1) != 0;
     }
@@ -334,30 +334,30 @@ public class ak {
     public final void a(jb jbVar, boolean z) {
         fc.a(this.f47a.getApplicationContext()).a(this.f47a.getPackageName(), "E100003", jbVar.a(), AuthCode.StatusCode.WAITING_CONNECT, null);
         this.f48a = null;
-        b.m213a(this.f47a).f62a = jbVar.a();
-        Intent intentM194a = m194a();
+        b.m212a(this.f47a).f62a = jbVar.a();
+        Intent intentM193a = m193a();
         byte[] bArrA = jl.a(ae.a(this.f47a, jbVar, ib.Registration));
         if (bArrA == null) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("register fail, because msgBytes is null.");
+            com.xiaomi.channel.commonutils.logger.b.m164a("register fail, because msgBytes is null.");
             return;
         }
-        intentM194a.setAction("com.xiaomi.mipush.REGISTER_APP");
-        intentM194a.putExtra("mipush_app_id", b.m213a(this.f47a).m214a());
-        intentM194a.putExtra("mipush_payload", bArrA);
-        intentM194a.putExtra("mipush_session", this.f52a);
-        intentM194a.putExtra("mipush_env_chanage", z);
-        intentM194a.putExtra("mipush_env_type", b.m213a(this.f47a).a());
-        if (bf.m280a(this.f47a) && m209b()) {
+        intentM193a.setAction("com.xiaomi.mipush.REGISTER_APP");
+        intentM193a.putExtra("mipush_app_id", b.m212a(this.f47a).m213a());
+        intentM193a.putExtra("mipush_payload", bArrA);
+        intentM193a.putExtra("mipush_session", this.f52a);
+        intentM193a.putExtra("mipush_env_chanage", z);
+        intentM193a.putExtra("mipush_env_type", b.m212a(this.f47a).a());
+        if (bf.m279a(this.f47a) && m208b()) {
             g();
-            c(intentM194a);
+            c(intentM193a);
         } else {
-            this.f48a = intentM194a;
+            this.f48a = intentM193a;
         }
     }
 
     private synchronized void d(Intent intent) {
         try {
-            if (this.f30953c) {
+            if (this.f30170c) {
                 Message messageA = a(intent);
                 if (this.f53a.size() >= 50) {
                     this.f53a.remove(0);
@@ -367,7 +367,7 @@ public class ak {
             }
             if (this.f50a == null) {
                 this.f47a.bindService(intent, new ao(this), 1);
-                this.f30953c = true;
+                this.f30170c = true;
                 this.f53a.clear();
                 this.f53a.add(a(intent));
             } else {
@@ -375,7 +375,7 @@ public class ak {
                     this.f50a.send(a(intent));
                 } catch (RemoteException unused) {
                     this.f50a = null;
-                    this.f30953c = false;
+                    this.f30170c = false;
                 }
             }
         } catch (Throwable th) {
@@ -385,7 +385,7 @@ public class ak {
 
     private void b(Intent intent) {
         try {
-            if (!com.xiaomi.push.j.m670a()) {
+            if (!com.xiaomi.push.j.m669a()) {
                 d(intent);
             } else {
                 this.f47a.startService(intent);
@@ -396,21 +396,21 @@ public class ak {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m203a() {
-        b(m194a());
+    public void m202a() {
+        b(m193a());
     }
 
     public final void a(jh jhVar) {
         byte[] bArrA = jl.a(ae.a(this.f47a, jhVar, ib.UnRegistration));
         if (bArrA == null) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("unregister fail, because msgBytes is null.");
+            com.xiaomi.channel.commonutils.logger.b.m164a("unregister fail, because msgBytes is null.");
             return;
         }
-        Intent intentM194a = m194a();
-        intentM194a.setAction("com.xiaomi.mipush.UNREGISTER_APP");
-        intentM194a.putExtra("mipush_app_id", b.m213a(this.f47a).m214a());
-        intentM194a.putExtra("mipush_payload", bArrA);
-        c(intentM194a);
+        Intent intentM193a = m193a();
+        intentM193a.setAction("com.xiaomi.mipush.UNREGISTER_APP");
+        intentM193a.putExtra("mipush_app_id", b.m212a(this.f47a).m213a());
+        intentM193a.putExtra("mipush_payload", bArrA);
+        c(intentM193a);
     }
 
     public final void a(boolean z) {
@@ -434,8 +434,8 @@ public class ak {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m204a(Context context) {
-        if (com.xiaomi.push.j.m670a()) {
+    public void m203a(Context context) {
+        if (com.xiaomi.push.j.m669a()) {
             return;
         }
         ac acVarA = m.a(context);
@@ -452,17 +452,17 @@ public class ak {
 
     public final void a(String str, aq aqVar, d dVar, String str2) {
         ab.a(this.f47a).a(aqVar, "syncing");
-        HashMap<String, String> mapM232a = h.m232a(this.f47a, dVar);
-        mapM232a.put("third_sync_reason", str2);
-        a(str, aqVar, false, mapM232a);
+        HashMap<String, String> mapM231a = h.m231a(this.f47a, dVar);
+        mapM231a.put("third_sync_reason", str2);
+        a(str, aqVar, false, mapM231a);
     }
 
-    public void a(int i10, String str) {
-        Intent intentM194a = m194a();
-        intentM194a.setAction("com.xiaomi.mipush.thirdparty");
-        intentM194a.putExtra("com.xiaomi.mipush.thirdparty_LEVEL", i10);
-        intentM194a.putExtra("com.xiaomi.mipush.thirdparty_DESC", str);
-        b(intentM194a);
+    public void a(int i7, String str) {
+        Intent intentM193a = m193a();
+        intentM193a.setAction("com.xiaomi.mipush.thirdparty");
+        intentM193a.putExtra("com.xiaomi.mipush.thirdparty_LEVEL", i7);
+        intentM193a.putExtra("com.xiaomi.mipush.thirdparty_DESC", str);
+        b(intentM193a);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -480,16 +480,16 @@ public class ak {
         ib ibVar;
         Message messageObtain;
         byte[] bArrA;
-        if (b.m213a(this.f47a).m220b() && bf.m280a(this.f47a)) {
+        if (b.m212a(this.f47a).m219b() && bf.m279a(this.f47a)) {
             ja jaVar3 = new ja();
             jaVar3.a(true);
-            Intent intentM194a = m194a();
+            Intent intentM193a = m193a();
             if (TextUtils.isEmpty(str)) {
                 str = bd.a();
                 jaVar3.a(str);
                 jaVar2 = z ? new ja(str, true) : null;
                 synchronized (ab.class) {
-                    ab.a(this.f47a).m190a(str);
+                    ab.a(this.f47a).m189a(str);
                 }
             } else {
                 jaVar3.a(str);
@@ -498,7 +498,7 @@ public class ak {
                 } else {
                     jaVar = null;
                 }
-                switch (ap.f30959a[aqVar.ordinal()]) {
+                switch (ap.f30176a[aqVar.ordinal()]) {
                     case 1:
                         il ilVar = il.DisablePushMessage;
                         jaVar3.c(ilVar.f531a);
@@ -507,7 +507,7 @@ public class ak {
                             jaVar3.a(map);
                             jaVar.a(map);
                         }
-                        intentM194a.setAction("com.xiaomi.mipush.DISABLE_PUSH_MESSAGE");
+                        intentM193a.setAction("com.xiaomi.mipush.DISABLE_PUSH_MESSAGE");
                         break;
                     case 2:
                         il ilVar2 = il.EnablePushMessage;
@@ -517,7 +517,7 @@ public class ak {
                             jaVar3.a(map);
                             jaVar.a(map);
                         }
-                        intentM194a.setAction("com.xiaomi.mipush.ENABLE_PUSH_MESSAGE");
+                        intentM193a.setAction("com.xiaomi.mipush.ENABLE_PUSH_MESSAGE");
                         break;
                     case 3:
                     case 4:
@@ -530,22 +530,22 @@ public class ak {
                         break;
                 }
                 com.xiaomi.channel.commonutils.logger.b.e("type:" + aqVar + ", " + str);
-                jaVar3.b(b.m213a(this.f47a).m214a());
+                jaVar3.b(b.m212a(this.f47a).m213a());
                 jaVar3.d(this.f47a.getPackageName());
                 ibVar = ib.Notification;
                 a(jaVar3, ibVar, false, (io) null);
                 if (z) {
-                    jaVar.b(b.m213a(this.f47a).m214a());
+                    jaVar.b(b.m212a(this.f47a).m213a());
                     jaVar.d(this.f47a.getPackageName());
                     Context context = this.f47a;
-                    bArrA = jl.a(ae.a(context, jaVar, ibVar, false, context.getPackageName(), b.m213a(this.f47a).m214a()));
+                    bArrA = jl.a(ae.a(context, jaVar, ibVar, false, context.getPackageName(), b.m212a(this.f47a).m213a()));
                     if (bArrA != null) {
                         ds.a(this.f47a.getPackageName(), this.f47a, jaVar, ibVar, bArrA.length);
-                        intentM194a.putExtra("mipush_payload", bArrA);
-                        intentM194a.putExtra("com.xiaomi.mipush.MESSAGE_CACHE", true);
-                        intentM194a.putExtra("mipush_app_id", b.m213a(this.f47a).m214a());
-                        intentM194a.putExtra("mipush_app_token", b.m213a(this.f47a).b());
-                        c(intentM194a);
+                        intentM193a.putExtra("mipush_payload", bArrA);
+                        intentM193a.putExtra("com.xiaomi.mipush.MESSAGE_CACHE", true);
+                        intentM193a.putExtra("mipush_app_id", b.m212a(this.f47a).m213a());
+                        intentM193a.putExtra("mipush_app_token", b.m212a(this.f47a).b());
+                        c(intentM193a);
                     }
                 }
                 messageObtain = Message.obtain();
@@ -558,10 +558,10 @@ public class ak {
                     bundle.putString("third_sync_reason", map.get("third_sync_reason"));
                     messageObtain.setData(bundle);
                 }
-                this.f49a.sendMessageDelayed(messageObtain, com.heytap.mcssdk.constant.a.f25250r);
+                this.f49a.sendMessageDelayed(messageObtain, com.heytap.mcssdk.constant.a.f24483r);
             }
             jaVar = jaVar2;
-            switch (ap.f30959a[aqVar.ordinal()]) {
+            switch (ap.f30176a[aqVar.ordinal()]) {
                 case 1:
                     il ilVar3 = il.DisablePushMessage;
                     jaVar3.c(ilVar3.f531a);
@@ -570,7 +570,7 @@ public class ak {
                         jaVar3.a(map);
                         jaVar.a(map);
                     }
-                    intentM194a.setAction("com.xiaomi.mipush.DISABLE_PUSH_MESSAGE");
+                    intentM193a.setAction("com.xiaomi.mipush.DISABLE_PUSH_MESSAGE");
                     break;
                 case 2:
                     il ilVar4 = il.EnablePushMessage;
@@ -580,7 +580,7 @@ public class ak {
                         jaVar3.a(map);
                         jaVar.a(map);
                     }
-                    intentM194a.setAction("com.xiaomi.mipush.ENABLE_PUSH_MESSAGE");
+                    intentM193a.setAction("com.xiaomi.mipush.ENABLE_PUSH_MESSAGE");
                     break;
                 case 3:
                 case 4:
@@ -593,22 +593,22 @@ public class ak {
                     break;
             }
             com.xiaomi.channel.commonutils.logger.b.e("type:" + aqVar + ", " + str);
-            jaVar3.b(b.m213a(this.f47a).m214a());
+            jaVar3.b(b.m212a(this.f47a).m213a());
             jaVar3.d(this.f47a.getPackageName());
             ibVar = ib.Notification;
             a(jaVar3, ibVar, false, (io) null);
             if (z) {
-                jaVar.b(b.m213a(this.f47a).m214a());
+                jaVar.b(b.m212a(this.f47a).m213a());
                 jaVar.d(this.f47a.getPackageName());
                 Context context2 = this.f47a;
-                bArrA = jl.a(ae.a(context2, jaVar, ibVar, false, context2.getPackageName(), b.m213a(this.f47a).m214a()));
+                bArrA = jl.a(ae.a(context2, jaVar, ibVar, false, context2.getPackageName(), b.m212a(this.f47a).m213a()));
                 if (bArrA != null) {
                     ds.a(this.f47a.getPackageName(), this.f47a, jaVar, ibVar, bArrA.length);
-                    intentM194a.putExtra("mipush_payload", bArrA);
-                    intentM194a.putExtra("com.xiaomi.mipush.MESSAGE_CACHE", true);
-                    intentM194a.putExtra("mipush_app_id", b.m213a(this.f47a).m214a());
-                    intentM194a.putExtra("mipush_app_token", b.m213a(this.f47a).b());
-                    c(intentM194a);
+                    intentM193a.putExtra("mipush_payload", bArrA);
+                    intentM193a.putExtra("com.xiaomi.mipush.MESSAGE_CACHE", true);
+                    intentM193a.putExtra("mipush_app_id", b.m212a(this.f47a).m213a());
+                    intentM193a.putExtra("mipush_app_token", b.m212a(this.f47a).b());
+                    c(intentM193a);
                 }
             }
             messageObtain = Message.obtain();
@@ -621,7 +621,7 @@ public class ak {
                 bundle2.putString("third_sync_reason", map.get("third_sync_reason"));
                 messageObtain.setData(bundle2);
             }
-            this.f49a.sendMessageDelayed(messageObtain, com.heytap.mcssdk.constant.a.f25250r);
+            this.f49a.sendMessageDelayed(messageObtain, com.heytap.mcssdk.constant.a.f24483r);
         }
     }
 
@@ -638,7 +638,7 @@ public class ak {
     }
 
     public final <T extends jm<T, ?>> void a(T t10, ib ibVar, boolean z, boolean z2, io ioVar, boolean z10) {
-        a(t10, ibVar, z, z2, ioVar, z10, this.f47a.getPackageName(), b.m213a(this.f47a).m214a());
+        a(t10, ibVar, z, z2, ioVar, z10, this.f47a.getPackageName(), b.m212a(this.f47a).m213a());
     }
 
     public final <T extends jm<T, ?>> void a(T t10, ib ibVar, boolean z, boolean z2, io ioVar, boolean z10, String str, String str2) {
@@ -651,12 +651,12 @@ public class ak {
 
     public final <T extends jm<T, ?>> void a(T t10, ib ibVar, boolean z, boolean z2, io ioVar, boolean z10, String str, String str2, boolean z11, boolean z12) {
         ix ixVarB;
-        if (z12 && !b.m213a(this.f47a).m222c()) {
+        if (z12 && !b.m212a(this.f47a).m221c()) {
             if (z2) {
                 a(t10, ibVar, z);
                 return;
             } else {
-                com.xiaomi.channel.commonutils.logger.b.m165a("drop the message before initialization.");
+                com.xiaomi.channel.commonutils.logger.b.m164a("drop the message before initialization.");
                 return;
             }
         }
@@ -670,39 +670,39 @@ public class ak {
         }
         byte[] bArrA = jl.a(ixVarB);
         if (bArrA == null) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("send message fail, because msgBytes is null.");
+            com.xiaomi.channel.commonutils.logger.b.m164a("send message fail, because msgBytes is null.");
             return;
         }
         ds.a(this.f47a.getPackageName(), this.f47a, t10, ibVar, bArrA.length);
-        Intent intentM194a = m194a();
-        intentM194a.setAction("com.xiaomi.mipush.SEND_MESSAGE");
-        intentM194a.putExtra("mipush_payload", bArrA);
-        intentM194a.putExtra("com.xiaomi.mipush.MESSAGE_CACHE", z10);
-        c(intentM194a);
+        Intent intentM193a = m193a();
+        intentM193a.setAction("com.xiaomi.mipush.SEND_MESSAGE");
+        intentM193a.putExtra("mipush_payload", bArrA);
+        intentM193a.putExtra("com.xiaomi.mipush.MESSAGE_CACHE", z10);
+        c(intentM193a);
     }
 
     public final void a(Cif cif) {
-        Intent intentM194a = m194a();
+        Intent intentM193a = m193a();
         byte[] bArrA = jl.a(cif);
         if (bArrA == null) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("send TinyData failed, because tinyDataBytes is null.");
+            com.xiaomi.channel.commonutils.logger.b.m164a("send TinyData failed, because tinyDataBytes is null.");
             return;
         }
-        intentM194a.setAction("com.xiaomi.mipush.SEND_TINYDATA");
-        intentM194a.putExtra("mipush_payload", bArrA);
-        b(intentM194a);
+        intentM193a.setAction("com.xiaomi.mipush.SEND_TINYDATA");
+        intentM193a.putExtra("mipush_payload", bArrA);
+        b(intentM193a);
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private Intent m194a() {
-        if (m206a() && !"com.xiaomi.xmsf".equals(this.f47a.getPackageName())) {
+    private Intent m193a() {
+        if (m205a() && !"com.xiaomi.xmsf".equals(this.f47a.getPackageName())) {
             return d();
         }
         return e();
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private String m197a() {
+    private String m196a() {
         String str = this.f55b;
         if (str != null) {
             return str;
@@ -719,14 +719,14 @@ public class ak {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m206a() {
-        return this.f54a && 1 == b.m213a(this.f47a).a();
+    public boolean m205a() {
+        return this.f54a && 1 == b.m212a(this.f47a).a();
     }
 
     public <T extends jm<T, ?>> void a(T t10, ib ibVar, boolean z) {
         a aVar = new a();
         aVar.f56a = t10;
-        aVar.f30954a = ibVar;
+        aVar.f30171a = ibVar;
         aVar.f57a = z;
         ArrayList<a> arrayList = f45a;
         synchronized (arrayList) {
@@ -741,31 +741,31 @@ public class ak {
         }
     }
 
-    public void a(int i10) {
-        a(i10, 0);
+    public void a(int i7) {
+        a(i7, 0);
     }
 
-    public void a(int i10, int i11) {
-        Intent intentM194a = m194a();
-        intentM194a.setAction("com.xiaomi.mipush.CLEAR_NOTIFICATION");
-        intentM194a.putExtra(bk.f32127F, this.f47a.getPackageName());
-        intentM194a.putExtra(bk.f32128G, i10);
-        intentM194a.putExtra(bk.f32129H, i11);
-        c(intentM194a);
+    public void a(int i7, int i10) {
+        Intent intentM193a = m193a();
+        intentM193a.setAction("com.xiaomi.mipush.CLEAR_NOTIFICATION");
+        intentM193a.putExtra(bk.f31347F, this.f47a.getPackageName());
+        intentM193a.putExtra(bk.f31348G, i7);
+        intentM193a.putExtra(bk.f31349H, i10);
+        c(intentM193a);
     }
 
     public void a(String str, String str2) {
-        Intent intentM194a = m194a();
-        intentM194a.setAction("com.xiaomi.mipush.CLEAR_NOTIFICATION");
-        intentM194a.putExtra(bk.f32127F, this.f47a.getPackageName());
-        intentM194a.putExtra(bk.f32132L, str);
-        intentM194a.putExtra(bk.f32133M, str2);
-        c(intentM194a);
+        Intent intentM193a = m193a();
+        intentM193a.setAction("com.xiaomi.mipush.CLEAR_NOTIFICATION");
+        intentM193a.putExtra(bk.f31347F, this.f47a.getPackageName());
+        intentM193a.putExtra(bk.f31352L, str);
+        intentM193a.putExtra(bk.f31353M, str2);
+        c(intentM193a);
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m205a(Intent intent) {
-        intent.fillIn(m194a(), 24);
+    public void m204a(Intent intent) {
+        intent.fillIn(m193a(), 24);
         c(intent);
     }
 
@@ -777,19 +777,19 @@ public class ak {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m207a(int i10) {
-        if (!b.m213a(this.f47a).m220b()) {
+    public boolean m206a(int i7) {
+        if (!b.m212a(this.f47a).m219b()) {
             return false;
         }
-        c(i10);
+        c(i7);
         ja jaVar = new ja();
         jaVar.a(bd.a());
-        jaVar.b(b.m213a(this.f47a).m214a());
+        jaVar.b(b.m212a(this.f47a).m213a());
         jaVar.d(this.f47a.getPackageName());
         jaVar.c(il.ClientABTest.f531a);
         HashMap map = new HashMap();
         jaVar.f671a = map;
-        map.put("boot_mode", i10 + "");
+        map.put("boot_mode", i7 + "");
         a(this.f47a).a(jaVar, ib.Notification, false, (io) null);
         return true;
     }

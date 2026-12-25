@@ -1,11 +1,11 @@
 package com.vivo.push.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class d extends com.vivo.push.v {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private boolean f30537a;
+    private boolean f29754a;
 
     @Override // com.vivo.push.v
     public final void d(com.vivo.push.d dVar) {
@@ -17,7 +17,7 @@ public final class d extends com.vivo.push.v {
     }
 
     public final boolean d() {
-        return this.f30537a;
+        return this.f29754a;
     }
 
     @Override // com.vivo.push.v

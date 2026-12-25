@@ -1,13 +1,13 @@
 package com.remote.streamer.push;
 
-import Af.T;
-import Af.e0;
-import Oe.f;
-import Oe.k;
-import p330wf.b;
-import p330wf.h;
+import Cf.T;
+import Cf.e0;
+import Qe.f;
+import Qe.k;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class RemovedDeviceApp {
@@ -15,7 +15,7 @@ public final class RemovedDeviceApp {
     public static final Companion Companion = new Companion(null);
     private final String appIdOfDevice;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -29,17 +29,17 @@ public final class RemovedDeviceApp {
         }
     }
 
-    public /* synthetic */ RemovedDeviceApp(int i10, String str, e0 e0Var) {
-        if (1 == (i10 & 1)) {
+    public /* synthetic */ RemovedDeviceApp(int i7, String str, e0 e0Var) {
+        if (1 == (i7 & 1)) {
             this.appIdOfDevice = str;
         } else {
-            T.g(i10, 1, RemovedDeviceApp$$serializer.INSTANCE.getDescriptor());
+            T.g(i7, 1, RemovedDeviceApp$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
     }
 
-    public static /* synthetic */ RemovedDeviceApp copy$default(RemovedDeviceApp removedDeviceApp, String str, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ RemovedDeviceApp copy$default(RemovedDeviceApp removedDeviceApp, String str, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             str = removedDeviceApp.appIdOfDevice;
         }
         return removedDeviceApp.copy(str);

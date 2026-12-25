@@ -7,7 +7,7 @@ import android.text.TextUtils;
 import com.sensorsdata.analytics.android.sdk.SALog;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class PersistentDataOperation extends DataOperation {
     public PersistentDataOperation(Context context) {
@@ -16,13 +16,13 @@ class PersistentDataOperation extends DataOperation {
 
     /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     private int handleInsertUri(Uri uri, JSONObject jSONObject) {
-        int i10;
+        int i7;
         if (uri == null) {
             return -1;
         }
         try {
             ContentValues contentValues = new ContentValues();
-            i10 = -1;
+            i7 = -1;
             try {
                 String path = uri.getPath();
                 if (TextUtils.isEmpty(path)) {
@@ -41,7 +41,7 @@ class PersistentDataOperation extends DataOperation {
                         } catch (Exception e5) {
                             e = e5;
                             SALog.printStackTrace(e);
-                            return i10;
+                            return i7;
                         }
                     case -1436067305:
                         if (!strSubstring.equals(DbParams.PersistentName.LOGIN_ID)) {
@@ -122,7 +122,7 @@ class PersistentDataOperation extends DataOperation {
             }
         } catch (Exception e10) {
             e = e10;
-            i10 = -1;
+            i7 = -1;
         }
     }
 
@@ -167,7 +167,7 @@ class PersistentDataOperation extends DataOperation {
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.data.adapter.DataOperation
-    public String[] queryData(Uri uri, int i10) {
+    public String[] queryData(Uri uri, int i7) {
         return handleQueryUri(uri);
     }
 
@@ -178,7 +178,7 @@ class PersistentDataOperation extends DataOperation {
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.data.adapter.DataOperation
-    public String[] queryData(Uri uri, boolean z, int i10) {
+    public String[] queryData(Uri uri, boolean z, int i7) {
         return handleQueryUri(uri);
     }
 }

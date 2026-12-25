@@ -1,9 +1,9 @@
 .class public final La0/D;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LF0/S0;
+.implements LF0/R0;
 
 
 # instance fields
@@ -13,7 +13,7 @@
 
 .field public final c:LF0/b0;
 
-.field public d:La0/a0;
+.field public d:La0/Z;
 
 .field public e:Z
 
@@ -29,7 +29,7 @@
     .locals 6
 
     .line 1
-    sget-object v2, La0/c;->j:La0/n0;
+    sget-object v2, La0/c;->j:La0/m0;
 
     .line 2
     .line 3
@@ -62,7 +62,7 @@
 
     .line 17
     .line 18
-    new-instance v0, La0/a0;
+    new-instance v0, La0/Z;
 
     .line 19
     .line 20
@@ -80,12 +80,12 @@
     move-object v1, p4
 
     .line 26
-    invoke-direct/range {v0 .. v5}, La0/a0;-><init>(La0/i;La0/n0;Ljava/lang/Object;Ljava/lang/Object;La0/o;)V
+    invoke-direct/range {v0 .. v5}, La0/Z;-><init>(La0/i;La0/m0;Ljava/lang/Object;Ljava/lang/Object;La0/o;)V
 
     .line 27
     .line 28
     .line 29
-    iput-object v0, p0, La0/D;->d:La0/a0;
+    iput-object v0, p0, La0/D;->d:La0/Z;
 
     .line 30
     .line 31

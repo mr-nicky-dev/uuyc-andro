@@ -1,22 +1,22 @@
 package androidx.compose.ui.platform;
 
-import F0.C0456p0;
-import F0.C0457q;
-import F0.InterfaceC0428b0;
+import Bg.C0161o;
+import F0.C0494p0;
+import F0.C0495q;
+import F0.InterfaceC0466b0;
 import F0.L0;
-import Ne.f;
-import R1.t;
+import Pe.f;
 import android.content.Context;
 import android.util.AttributeSet;
 import androidx.compose.runtime.d;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ComposeView extends AbstractComposeView {
     public static final /* synthetic */ int k = 0;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final InterfaceC0428b0 f18600i;
+    public final InterfaceC0466b0 f19140i;
     public boolean j;
 
     public ComposeView(Context context, AttributeSet attributeSet) {
@@ -24,24 +24,24 @@ public final class ComposeView extends AbstractComposeView {
     }
 
     @Override // androidx.compose.ui.platform.AbstractComposeView
-    public final void a(int i10, C0457q c0457q) {
-        c0457q.Z(420213850);
-        int i11 = (c0457q.h(this) ? 4 : 2) | i10;
-        if (c0457q.P(i11 & 1, (i11 & 3) != 2)) {
-            f fVar = (f) ((L0) this.f18600i).getValue();
+    public final void a(int i7, C0495q c0495q) {
+        c0495q.Z(420213850);
+        int i10 = (c0495q.h(this) ? 4 : 2) | i7;
+        if (c0495q.P(i10 & 1, (i10 & 3) != 2)) {
+            f fVar = (f) ((L0) this.f19140i).getValue();
             if (fVar == null) {
-                c0457q.Y(-1238798753);
+                c0495q.Y(-1238798753);
             } else {
-                c0457q.Y(98586082);
-                fVar.invoke(c0457q, 0);
+                c0495q.Y(98586082);
+                fVar.invoke(c0495q, 0);
             }
-            c0457q.p(false);
+            c0495q.p(false);
         } else {
-            c0457q.S();
+            c0495q.S();
         }
-        C0456p0 c0456p0R = c0457q.r();
-        if (c0456p0R != null) {
-            c0456p0R.f5516d = new t(this, i10, 4);
+        C0494p0 c0494p0R = c0495q.r();
+        if (c0494p0R != null) {
+            c0494p0R.f6198d = new C0161o(this, i7, 5);
         }
     }
 
@@ -57,18 +57,18 @@ public final class ComposeView extends AbstractComposeView {
 
     public final void setContent(f fVar) {
         this.j = true;
-        ((L0) this.f18600i).setValue(fVar);
+        ((L0) this.f19140i).setValue(fVar);
         if (isAttachedToWindow()) {
-            if (this.f18506d == null && !isAttachedToWindow()) {
+            if (this.f19045d == null && !isAttachedToWindow()) {
                 throw new IllegalStateException("createComposition requires either a parent reference or the View to be attachedto a window. Attach the View or call setParentCompositionReference.");
             }
             d();
         }
     }
 
-    public ComposeView(Context context, AttributeSet attributeSet, int i10) {
-        super(context, (i10 & 2) != 0 ? null : attributeSet);
-        this.f18600i = d.j(null);
+    public ComposeView(Context context, AttributeSet attributeSet, int i7) {
+        super(context, (i7 & 2) != 0 ? null : attributeSet);
+        this.f19140i = d.j(null);
     }
 
     public static /* synthetic */ void getShouldCreateCompositionOnAttachedToWindow$annotations() {

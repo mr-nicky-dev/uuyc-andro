@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;
 .super Lcom/remote/widget/dialog/BaseBottomDialog;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -8,9 +8,9 @@
 
 .field public final B:Ljava/lang/String;
 
-.field public w:LCc/e;
+.field public w:LEc/e;
 
-.field public final x:Lze/s;
+.field public final x:LBe/t;
 
 .field public y:Ljava/lang/Object;
 
@@ -27,11 +27,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lze/s;->a:Lze/s;
+    sget-object v0, LBe/t;->a:LBe/t;
 
     .line 5
     .line 6
-    iput-object v0, p0, Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;->x:Lze/s;
+    iput-object v0, p0, Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;->x:LBe/t;
 
     .line 7
     .line 8
@@ -93,7 +93,7 @@
     .line 11
     .line 12
     .line 13
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 14
     .line 15
@@ -114,7 +114,7 @@
     .line 22
     .line 23
     .line 24
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 25
     .line 26
@@ -131,7 +131,7 @@
     .line 31
     .line 32
     .line 33
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 34
     .line 35
@@ -152,7 +152,7 @@
     .line 42
     .line 43
     .line 44
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 45
     .line 46
@@ -168,7 +168,7 @@
 
     .line 51
     .line 52
-    new-instance v0, LCc/e;
+    new-instance v0, LEc/e;
 
     .line 53
     .line 54
@@ -179,12 +179,12 @@
     const/4 v3, 0x2
 
     .line 57
-    invoke-direct {v0, p1, v1, v2, v3}, LCc/e;-><init>(Landroid/view/ViewGroup;Landroid/widget/TextView;Landroid/view/View;I)V
+    invoke-direct {v0, p1, v1, v2, v3}, LEc/e;-><init>(Landroid/view/ViewGroup;Landroid/widget/TextView;Landroid/view/View;I)V
 
     .line 58
     .line 59
     .line 60
-    iput-object v0, p0, Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;->w:LCc/e;
+    iput-object v0, p0, Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;->w:LEc/e;
 
     .line 61
     .line 62
@@ -236,7 +236,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;->w:LCc/e;
+    iget-object v0, p0, Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;->w:LEc/e;
 
     .line 2
     .line 3
@@ -244,7 +244,7 @@
 
     .line 4
     .line 5
-    iget-object v0, v0, LCc/e;->d:Landroid/view/View;
+    iget-object v0, v0, LEc/e;->d:Landroid/view/View;
 
     .line 6
     .line 7
@@ -283,7 +283,7 @@
 
     .line 23
     .line 24
-    invoke-static {v2}, Lm5/e;->E(I)I
+    invoke-static {v2}, LD5/a;->D(I)I
 
     .line 25
     .line 26
@@ -335,7 +335,7 @@
     return-void
 .end method
 
-.method public final m()V
+.method public final l()V
     .locals 0
 
     .line 1
@@ -349,7 +349,7 @@
     const/4 v0, 0x0
 
     .line 2
-    iput-object v0, p0, Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;->w:LCc/e;
+    iput-object v0, p0, Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;->w:LEc/e;
 
     .line 3
     .line 4
@@ -369,7 +369,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -390,7 +390,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -400,7 +400,7 @@
     .line 7
     .line 8
     .line 9
-    iget-object p1, p0, Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;->w:LCc/e;
+    iget-object p1, p0, Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;->w:LEc/e;
 
     .line 10
     .line 11
@@ -408,7 +408,7 @@
 
     .line 12
     .line 13
-    iget-object p2, p1, LCc/e;->d:Landroid/view/View;
+    iget-object p2, p1, LEc/e;->d:Landroid/view/View;
 
     .line 14
     .line 15
@@ -416,7 +416,7 @@
 
     .line 16
     .line 17
-    iget-object v0, p1, LCc/e;->b:Landroid/view/View;
+    iget-object v0, p1, LEc/e;->b:Landroid/view/View;
 
     .line 18
     .line 19
@@ -481,7 +481,7 @@
     .line 50
     .line 51
     .line 52
-    new-instance v0, Lu9/l;
+    new-instance v0, Lv9/l;
 
     .line 53
     .line 54
@@ -489,28 +489,28 @@
 
     .line 55
     .line 56
-    new-instance v3, Lw9/A;
+    new-instance v3, Lx9/z;
 
     .line 57
     .line 58
     const/4 v4, 0x0
 
     .line 59
-    invoke-direct {v3, p0, v4}, Lw9/A;-><init>(Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;I)V
+    invoke-direct {v3, p0, v4}, Lx9/z;-><init>(Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;I)V
 
     .line 60
     .line 61
     .line 62
-    new-instance v4, Lw9/A;
+    new-instance v4, Lx9/z;
 
     .line 63
     .line 64
-    invoke-direct {v4, p0, v1}, Lw9/A;-><init>(Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;I)V
+    invoke-direct {v4, p0, v1}, Lx9/z;-><init>(Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;I)V
 
     .line 65
     .line 66
     .line 67
-    invoke-direct {v0, v2, v3, v4}, Lu9/l;-><init>(Ljava/util/List;Lw9/A;Lw9/A;)V
+    invoke-direct {v0, v2, v3, v4}, Lv9/l;-><init>(Ljava/util/List;Lx9/z;Lx9/z;)V
 
     .line 68
     .line 69
@@ -525,7 +525,7 @@
     .line 74
     .line 75
     .line 76
-    iget-object p1, p1, LCc/e;->c:Landroid/view/View;
+    iget-object p1, p1, LEc/e;->c:Landroid/view/View;
 
     .line 77
     .line 78
@@ -537,29 +537,32 @@
 
     .line 81
     .line 82
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 83
     .line 84
     .line 85
-    new-instance p2, Lqf/n;
+    new-instance p2, Ls8/b;
 
     .line 86
     .line 87
-    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x4
 
     .line 88
+    invoke-direct {p2, v0}, Ls8/b;-><init>(I)V
+
     .line 89
     .line 90
-    sget-object v0, Lv2/Q;->a:Ljava/util/WeakHashMap;
-
     .line 91
-    .line 92
-    invoke-static {p1, p2}, Lv2/H;->m(Landroid/view/View;Lv2/r;)V
+    sget-object v0, Lv2/O;->a:Ljava/util/WeakHashMap;
 
+    .line 92
     .line 93
+    invoke-static {p1, p2}, Lv2/F;->m(Landroid/view/View;Lv2/q;)V
+
     .line 94
     .line 95
+    .line 96
     :cond_0
     return-void
 .end method

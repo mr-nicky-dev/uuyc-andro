@@ -1,8 +1,7 @@
 package com.netease.ntunisdk.okio;
 
-import F.h;
-import H.b;
-import M3.w;
+import U3.f;
+import Y4.b;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
@@ -20,7 +19,7 @@ import java.util.logging.Logger;
 import javax.annotation.Nullable;
 import org.codehaus.mojo.animal_sniffer.IgnoreJRERequirement;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Okio {
     static final Logger logger = Logger.getLogger(Okio.class.getName());
@@ -30,7 +29,7 @@ public final class Okio {
 
     public static Sink appendingSink(File file) throws FileNotFoundException {
         if (file != null) {
-            return sink(w.U(file, new FileOutputStream(file, true), true));
+            return sink(b.p(file, new FileOutputStream(file, true), true));
         }
         throw new IllegalArgumentException("file == null");
     }
@@ -137,12 +136,12 @@ public final class Okio {
                         Segment segment = buffer.head;
                         int iMin = (int) Math.min(j, segment.limit - segment.pos);
                         outputStream.write(segment.data, segment.pos, iMin);
-                        int i10 = segment.pos + iMin;
-                        segment.pos = i10;
+                        int i7 = segment.pos + iMin;
+                        segment.pos = i7;
                         long j10 = iMin;
                         j -= j10;
                         buffer.size -= j10;
-                        if (i10 == segment.limit) {
+                        if (i7 == segment.limit) {
                             buffer.head = segment.pop();
                             SegmentPool.recycle(segment);
                         }
@@ -167,7 +166,7 @@ public final class Okio {
                 @Override // com.netease.ntunisdk.okio.Source
                 public long read(Buffer buffer, long j) throws IOException {
                     if (j < 0) {
-                        throw new IllegalArgumentException(b.f(j, "byteCount < 0: "));
+                        throw new IllegalArgumentException(H.b.f(j, "byteCount < 0: "));
                     }
                     if (j == 0) {
                         return 0L;
@@ -175,12 +174,12 @@ public final class Okio {
                     try {
                         timeout.throwIfReached();
                         Segment segmentWritableSegment = buffer.writableSegment(1);
-                        int i10 = inputStream.read(segmentWritableSegment.data, segmentWritableSegment.limit, (int) Math.min(j, 8192 - segmentWritableSegment.limit));
-                        if (i10 == -1) {
+                        int i7 = inputStream.read(segmentWritableSegment.data, segmentWritableSegment.limit, (int) Math.min(j, 8192 - segmentWritableSegment.limit));
+                        if (i7 == -1) {
                             return -1L;
                         }
-                        segmentWritableSegment.limit += i10;
-                        long j10 = i10;
+                        segmentWritableSegment.limit += i7;
+                        long j10 = i7;
                         buffer.size += j10;
                         return j10;
                     } catch (AssertionError e5) {
@@ -217,7 +216,7 @@ public final class Okio {
 
     public static Source source(File file) throws FileNotFoundException {
         if (file != null) {
-            return source(h.f(file, new FileInputStream(file)));
+            return source(f.h(file, new FileInputStream(file)));
         }
         throw new IllegalArgumentException("file == null");
     }
@@ -243,7 +242,7 @@ public final class Okio {
 
     public static Sink sink(File file) throws FileNotFoundException {
         if (file != null) {
-            return sink(w.V(new FileOutputStream(file), file));
+            return sink(b.q(new FileOutputStream(file), file));
         }
         throw new IllegalArgumentException("file == null");
     }

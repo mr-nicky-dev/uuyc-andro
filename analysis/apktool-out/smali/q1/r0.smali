@@ -1,6 +1,6 @@
 .class public interface abstract Lq1/r0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lq1/l;
@@ -11,7 +11,7 @@
     .locals 0
 
     .line 1
-    invoke-interface {p0}, Lq1/r0;->J()V
+    invoke-interface {p0}, Lq1/r0;->L()V
 
     .line 2
     .line 3
@@ -19,21 +19,21 @@
     return-void
 .end method
 
-.method public abstract J()V
+.method public abstract L()V
 .end method
 
-.method public S()V
+.method public U()V
     .locals 0
 
     .line 1
     return-void
 .end method
 
-.method public a()V
+.method public b()V
     .locals 0
 
     .line 1
-    invoke-interface {p0}, Lq1/r0;->J()V
+    invoke-interface {p0}, Lq1/r0;->L()V
 
     .line 2
     .line 3
@@ -41,7 +41,7 @@
     return-void
 .end method
 
-.method public i()J
+.method public k()J
     .locals 2
 
     .line 1
@@ -56,9 +56,6 @@
     return-wide v0
 .end method
 
-.method public abstract u(Lk1/k;Lk1/l;J)V
-.end method
-
 .method public v0()Z
     .locals 1
 
@@ -67,4 +64,7 @@
 
     .line 2
     return v0
+.end method
+
+.method public abstract w(Lk1/k;Lk1/l;J)V
 .end method

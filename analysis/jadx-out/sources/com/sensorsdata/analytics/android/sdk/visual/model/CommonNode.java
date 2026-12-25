@@ -3,7 +3,7 @@ package com.sensorsdata.analytics.android.sdk.visual.model;
 import java.io.Serializable;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class CommonNode implements Serializable {
     private static final long serialVersionUID = -5865016149609340219L;
@@ -12,9 +12,7 @@ public class CommonNode implements Serializable {
     private String $element_position;
     private boolean enable_click;
     private float height;
-
-    /* JADX INFO: renamed from: id, reason: collision with root package name */
-    private String f30306id;
+    private String id;
     private boolean isRootView;
     private boolean is_list_view;
     private float left;
@@ -47,7 +45,7 @@ public class CommonNode implements Serializable {
     }
 
     public String getId() {
-        return this.f30306id;
+        return this.id;
     }
 
     public float getLeft() {
@@ -131,7 +129,7 @@ public class CommonNode implements Serializable {
     }
 
     public void setId(String str) {
-        this.f30306id = str;
+        this.id = str;
     }
 
     public void setIs_list_view(boolean z) {
@@ -142,8 +140,8 @@ public class CommonNode implements Serializable {
         this.left = f10;
     }
 
-    public void setLevel(int i10) {
-        this.level = i10;
+    public void setLevel(int i7) {
+        this.level = i7;
     }
 
     public void setLib_version(String str) {

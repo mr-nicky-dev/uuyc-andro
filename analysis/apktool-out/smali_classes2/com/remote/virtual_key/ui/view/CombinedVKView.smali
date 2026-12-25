@@ -1,10 +1,10 @@
 .class public final Lcom/remote/virtual_key/ui/view/CombinedVKView;
 .super Lcom/remote/virtual_key/ui/view/VKWidget;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final E:LCc/e;
+.field public final E:LEc/e;
 
 
 # direct methods
@@ -54,7 +54,7 @@
     .line 21
     .line 22
     .line 23
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 24
     .line 25
@@ -71,7 +71,7 @@
     .line 30
     .line 31
     .line 32
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 33
     .line 34
@@ -92,7 +92,7 @@
     .line 41
     .line 42
     .line 43
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 44
     .line 45
@@ -108,7 +108,7 @@
 
     .line 50
     .line 51
-    new-instance v0, LCc/e;
+    new-instance v0, LEc/e;
 
     .line 52
     .line 53
@@ -120,12 +120,12 @@
 
     .line 56
     .line 57
-    invoke-direct {v0, p1, v1, v2, v3}, LCc/e;-><init>(Landroid/view/ViewGroup;Landroid/widget/TextView;Landroid/view/View;I)V
+    invoke-direct {v0, p1, v1, v2, v3}, LEc/e;-><init>(Landroid/view/ViewGroup;Landroid/widget/TextView;Landroid/view/View;I)V
 
     .line 58
     .line 59
     .line 60
-    iput-object v0, p0, Lcom/remote/virtual_key/ui/view/CombinedVKView;->E:LCc/e;
+    iput-object v0, p0, Lcom/remote/virtual_key/ui/view/CombinedVKView;->E:LEc/e;
 
     .line 61
     .line 62
@@ -370,7 +370,7 @@
 
     .line 9
     .line 10
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 11
     .line 12
@@ -382,11 +382,11 @@
 
     .line 15
     .line 16
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/CombinedVKView;->E:LCc/e;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/CombinedVKView;->E:LEc/e;
 
     .line 17
     .line 18
-    iget-object v0, v0, LCc/e;->b:Landroid/view/View;
+    iget-object v0, v0, LEc/e;->b:Landroid/view/View;
 
     .line 19
     .line 20
@@ -398,7 +398,7 @@
 
     .line 23
     .line 24
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 25
     .line 26
@@ -468,16 +468,16 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/CombinedVKView;->E:LCc/e;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/CombinedVKView;->E:LEc/e;
 
     .line 7
     .line 8
-    iget-object v0, v0, LCc/e;->d:Landroid/view/View;
+    iget-object v0, v0, LEc/e;->d:Landroid/view/View;
 
     .line 9
     .line 10
@@ -497,11 +497,11 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/CombinedVKView;->E:LCc/e;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/CombinedVKView;->E:LEc/e;
 
     .line 2
     .line 3
-    iget-object v1, v0, LCc/e;->d:Landroid/view/View;
+    iget-object v1, v0, LEc/e;->d:Landroid/view/View;
 
     .line 4
     .line 5
@@ -522,7 +522,7 @@
     .line 12
     .line 13
     .line 14
-    iget-object v1, v0, LCc/e;->b:Landroid/view/View;
+    iget-object v1, v0, LEc/e;->b:Landroid/view/View;
 
     .line 15
     .line 16
@@ -543,7 +543,7 @@
     .line 23
     .line 24
     .line 25
-    iget-object v0, v0, LCc/e;->d:Landroid/view/View;
+    iget-object v0, v0, LEc/e;->d:Landroid/view/View;
 
     .line 26
     .line 27
@@ -624,16 +624,16 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/CombinedVKView;->E:LCc/e;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/CombinedVKView;->E:LEc/e;
 
     .line 7
     .line 8
-    iget-object v1, v0, LCc/e;->b:Landroid/view/View;
+    iget-object v1, v0, LEc/e;->b:Landroid/view/View;
 
     .line 9
     .line 10
@@ -646,7 +646,7 @@
     .line 13
     .line 14
     .line 15
-    iget-object p1, v0, LCc/e;->b:Landroid/view/View;
+    iget-object p1, v0, LEc/e;->b:Landroid/view/View;
 
     .line 16
     .line 17

@@ -11,7 +11,7 @@ import java.lang.reflect.Modifier;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class ResourceReader implements ResourceIds {
     private static final String TAG = "SA.ResourceReader";
@@ -19,7 +19,7 @@ public abstract class ResourceReader implements ResourceIds {
     private final Map<String, Integer> mIdNameToId = new HashMap();
     private final SparseArray<String> mIdToIdName = new SparseArray<>();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Drawables extends ResourceReader {
         private final String mResourcePackageName;
 
@@ -40,7 +40,7 @@ public abstract class ResourceReader implements ResourceIds {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Ids extends ResourceReader {
         private final String mResourcePackageName;
 
@@ -70,11 +70,11 @@ public abstract class ResourceReader implements ResourceIds {
             for (Field field : cls.getFields()) {
                 if (Modifier.isStatic(field.getModifiers()) && field.getType() == Integer.TYPE) {
                     String name = field.getName();
-                    int i10 = field.getInt(null);
+                    int i7 = field.getInt(null);
                     if (str != null) {
                         name = str + Constants.COLON_SEPARATOR + name;
                     }
-                    map.put(name, Integer.valueOf(i10));
+                    map.put(name, Integer.valueOf(i7));
                 }
             }
         } catch (IllegalAccessException e5) {
@@ -113,7 +113,7 @@ public abstract class ResourceReader implements ResourceIds {
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.visual.snap.ResourceIds
-    public String nameForId(int i10) {
-        return this.mIdToIdName.get(i10);
+    public String nameForId(int i7) {
+        return this.mIdToIdName.get(i7);
     }
 }

@@ -9,28 +9,28 @@ import java.util.Arrays;
 import java.util.HashMap;
 import java.util.concurrent.CopyOnWriteArraySet;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class r implements A0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public String f39035a;
+    public String f39324a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public String f39036b;
+    public String f39325b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public CopyOnWriteArraySet f39037c;
+    public CopyOnWriteArraySet f39326c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public CopyOnWriteArraySet f39038d;
+    public CopyOnWriteArraySet f39327d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public HashMap f39039e;
+    public HashMap f39328e;
 
     public r(String str, String str2) {
-        this.f39035a = str;
-        this.f39036b = str2;
+        this.f39324a = str;
+        this.f39325b = str2;
     }
 
     public final boolean equals(Object obj) {
@@ -39,7 +39,7 @@ public final class r implements A0 {
         }
         if (obj != null && r.class == obj.getClass()) {
             r rVar = (r) obj;
-            if (this.f39035a.equals(rVar.f39035a) && this.f39036b.equals(rVar.f39036b)) {
+            if (this.f39324a.equals(rVar.f39324a) && this.f39325b.equals(rVar.f39325b)) {
                 return true;
             }
         }
@@ -47,39 +47,39 @@ public final class r implements A0 {
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f39035a, this.f39036b});
+        return Arrays.hashCode(new Object[]{this.f39324a, this.f39325b});
     }
 
     @Override // io.sentry.A0
     public final void serialize(Y0 y6, S s10) throws IOException {
-        A0.w wVar = (A0.w) y6;
-        wVar.b();
-        wVar.f("name");
-        wVar.q(this.f39035a);
-        wVar.f("version");
-        wVar.q(this.f39036b);
-        CopyOnWriteArraySet copyOnWriteArraySet = this.f39037c;
+        p281t8.a aVar = (p281t8.a) y6;
+        aVar.h();
+        aVar.q("name");
+        aVar.z(this.f39324a);
+        aVar.q("version");
+        aVar.z(this.f39325b);
+        CopyOnWriteArraySet copyOnWriteArraySet = this.f39326c;
         if (copyOnWriteArraySet == null) {
-            copyOnWriteArraySet = S1.d().f37936b;
+            copyOnWriteArraySet = S1.d().f38228b;
         }
-        CopyOnWriteArraySet copyOnWriteArraySet2 = this.f39038d;
+        CopyOnWriteArraySet copyOnWriteArraySet2 = this.f39327d;
         if (copyOnWriteArraySet2 == null) {
-            copyOnWriteArraySet2 = S1.d().f37935a;
+            copyOnWriteArraySet2 = S1.d().f38227a;
         }
         if (!copyOnWriteArraySet.isEmpty()) {
-            wVar.f("packages");
-            wVar.m(s10, copyOnWriteArraySet);
+            aVar.q("packages");
+            aVar.w(s10, copyOnWriteArraySet);
         }
         if (!copyOnWriteArraySet2.isEmpty()) {
-            wVar.f("integrations");
-            wVar.m(s10, copyOnWriteArraySet2);
+            aVar.q("integrations");
+            aVar.w(s10, copyOnWriteArraySet2);
         }
-        HashMap map = this.f39039e;
+        HashMap map = this.f39328e;
         if (map != null) {
             for (String str : map.keySet()) {
-                p109h8.e.m(this.f39039e, str, wVar, str, s10);
+                p112h8.e.m(this.f39328e, str, aVar, str, s10);
             }
         }
-        wVar.c();
+        aVar.k();
     }
 }

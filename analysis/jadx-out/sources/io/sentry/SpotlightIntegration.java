@@ -5,18 +5,18 @@ import java.io.IOException;
 import java.net.HttpURLConnection;
 import java.net.URI;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class SpotlightIntegration implements InterfaceC2097o0, InterfaceC2060e2, Closeable {
+public final class SpotlightIntegration implements InterfaceC2100o0, InterfaceC2063e2, Closeable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public o2 f37939a;
+    public o2 f38231a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public S f37940b = L0.f37878a;
+    public S f38232b = L0.f38170a;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public InterfaceC2050c0 f37941c = I0.f37841d;
+    public InterfaceC2053c0 f38233c = I0.f38133d;
 
     public static void c(HttpURLConnection httpURLConnection) {
         try {
@@ -43,25 +43,25 @@ public final class SpotlightIntegration implements InterfaceC2097o0, InterfaceC2
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
     public final void close() {
-        this.f37941c.b(0L);
-        o2 o2Var = this.f37939a;
+        this.f38233c.b(0L);
+        o2 o2Var = this.f38231a;
         if (o2Var == null || o2Var.getBeforeEnvelopeCallback() != this) {
             return;
         }
-        this.f37939a.setBeforeEnvelopeCallback(null);
+        this.f38231a.setBeforeEnvelopeCallback(null);
     }
 
-    @Override // io.sentry.InterfaceC2097o0
-    public final void j(o2 o2Var) {
-        this.f37939a = o2Var;
-        this.f37940b = o2Var.getLogger();
+    @Override // io.sentry.InterfaceC2100o0
+    public final void i(o2 o2Var) {
+        this.f38231a = o2Var;
+        this.f38232b = o2Var.getLogger();
         if (o2Var.getBeforeEnvelopeCallback() != null || !o2Var.isEnableSpotlight()) {
-            this.f37940b.l(U1.DEBUG, "SpotlightIntegration is not enabled. BeforeEnvelopeCallback is already set or spotlight is not enabled.", new Object[0]);
+            this.f38232b.k(U1.DEBUG, "SpotlightIntegration is not enabled. BeforeEnvelopeCallback is already set or spotlight is not enabled.", new Object[0]);
             return;
         }
-        this.f37941c = new io.sentry.internal.debugmeta.c(9);
+        this.f38233c = new p037c5.a(9);
         o2Var.setBeforeEnvelopeCallback(this);
-        this.f37940b.l(U1.DEBUG, "SpotlightIntegration enabled.", new Object[0]);
-        Z4.a.p("Spotlight");
+        this.f38232b.k(U1.DEBUG, "SpotlightIntegration enabled.", new Object[0]);
+        p086fb.a.e("Spotlight");
     }
 }

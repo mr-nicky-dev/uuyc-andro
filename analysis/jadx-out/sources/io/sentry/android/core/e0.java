@@ -1,35 +1,35 @@
 package io.sentry.android.core;
 
 import androidx.lifecycle.DefaultLifecycleObserver;
-import androidx.lifecycle.InterfaceC1218v;
-import io.sentry.C2109q;
+import androidx.lifecycle.InterfaceC1250v;
+import io.sentry.C2112q;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class e0 implements DefaultLifecycleObserver {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ SystemEventsBreadcrumbsIntegration f38196a;
+    public final /* synthetic */ SystemEventsBreadcrumbsIntegration f38488a;
 
     public e0(SystemEventsBreadcrumbsIntegration systemEventsBreadcrumbsIntegration) {
-        this.f38196a = systemEventsBreadcrumbsIntegration;
+        this.f38488a = systemEventsBreadcrumbsIntegration;
     }
 
     @Override // androidx.lifecycle.DefaultLifecycleObserver
-    public final void onStart(InterfaceC1218v interfaceC1218v) {
-        SystemEventsBreadcrumbsIntegration systemEventsBreadcrumbsIntegration = this.f38196a;
-        if (systemEventsBreadcrumbsIntegration.f38119f == null || systemEventsBreadcrumbsIntegration.f38118e == null) {
+    public final void onStart(InterfaceC1250v interfaceC1250v) {
+        SystemEventsBreadcrumbsIntegration systemEventsBreadcrumbsIntegration = this.f38488a;
+        if (systemEventsBreadcrumbsIntegration.f38411f == null || systemEventsBreadcrumbsIntegration.f38410e == null) {
             return;
         }
-        C2109q c2109qA = systemEventsBreadcrumbsIntegration.k.a();
+        C2112q c2112qA = systemEventsBreadcrumbsIntegration.k.a();
         try {
-            this.f38196a.f38122i = false;
-            c2109qA.close();
-            SystemEventsBreadcrumbsIntegration systemEventsBreadcrumbsIntegration2 = this.f38196a;
-            systemEventsBreadcrumbsIntegration2.d(systemEventsBreadcrumbsIntegration2.f38119f, systemEventsBreadcrumbsIntegration2.f38118e, false);
+            this.f38488a.f38414i = false;
+            c2112qA.close();
+            SystemEventsBreadcrumbsIntegration systemEventsBreadcrumbsIntegration2 = this.f38488a;
+            systemEventsBreadcrumbsIntegration2.d(systemEventsBreadcrumbsIntegration2.f38411f, systemEventsBreadcrumbsIntegration2.f38410e, false);
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -38,7 +38,7 @@ public final class e0 implements DefaultLifecycleObserver {
     }
 
     @Override // androidx.lifecycle.DefaultLifecycleObserver
-    public final void onStop(InterfaceC1218v interfaceC1218v) {
-        this.f38196a.e();
+    public final void onStop(InterfaceC1250v interfaceC1250v) {
+        this.f38488a.e();
     }
 }

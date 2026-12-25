@@ -2,11 +2,11 @@ package com.xiaomi.push;
 
 import android.content.Context;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ev extends eu {
-    public ev(Context context, int i10) {
-        super(context, i10);
+    public ev(Context context, int i7) {
+        super(context, i7);
     }
 
     @Override // com.xiaomi.push.eu
@@ -16,12 +16,12 @@ public class ev extends eu {
 
     @Override // com.xiaomi.push.eu
     public String b() {
-        return "ram:" + i.m575a() + ",rom:" + i.m580b() + "|ramOriginal:" + i.c() + ",romOriginal:" + i.d();
+        return "ram:" + i.m574a() + ",rom:" + i.m579b() + "|ramOriginal:" + i.c() + ",romOriginal:" + i.d();
     }
 
     @Override // com.xiaomi.push.ag.a
     /* JADX INFO: renamed from: a */
-    public String mo298a() {
+    public String mo297a() {
         return "23";
     }
 }

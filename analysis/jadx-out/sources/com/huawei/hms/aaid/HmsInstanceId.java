@@ -27,51 +27,51 @@ import com.huawei.hms.opendevice.i;
 import com.huawei.hms.opendevice.l;
 import com.huawei.hms.support.log.HMSLog;
 import p209o7.h;
-import p225p7.c;
+import p223p7.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class HmsInstanceId {
     public static final String TAG = "HmsInstanceId";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f25526a;
+    private Context f24759a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private PushPreferences f25527b;
+    private PushPreferences f24760b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private HuaweiApi<Api.ApiOptions.NoOptions> f25528c;
+    private HuaweiApi<Api.ApiOptions.NoOptions> f24761c;
 
     private HmsInstanceId(Context context) {
-        this.f25526a = context.getApplicationContext();
-        this.f25527b = new PushPreferences(context, "aaid");
+        this.f24759a = context.getApplicationContext();
+        this.f24760b = new PushPreferences(context, "aaid");
         Api api = new Api(HuaweiApiAvailability.HMS_API_NAME_PUSH);
         if (context instanceof Activity) {
-            this.f25528c = new HuaweiApi<>((Activity) context, (Api<Api.ApiOptions>) api, (Api.ApiOptions) null, (AbstractClientBuilder) new PushClientBuilder());
+            this.f24761c = new HuaweiApi<>((Activity) context, (Api<Api.ApiOptions>) api, (Api.ApiOptions) null, (AbstractClientBuilder) new PushClientBuilder());
         } else {
-            this.f25528c = new HuaweiApi<>(context, (Api<Api.ApiOptions>) api, (Api.ApiOptions) null, new PushClientBuilder());
+            this.f24761c = new HuaweiApi<>(context, (Api<Api.ApiOptions>) api, (Api.ApiOptions) null, new PushClientBuilder());
         }
-        this.f25528c.setKitSdkVersion(61200300);
+        this.f24761c.setKitSdkVersion(61200300);
     }
 
     private void a(String str) {
         if (TextUtils.isEmpty(str)) {
             return;
         }
-        if (!e.e(this.f25526a)) {
-            i.a(this.f25526a).removeKey("subjectId");
+        if (!e.e(this.f24759a)) {
+            i.a(this.f24759a).removeKey("subjectId");
             return;
         }
-        String string = i.a(this.f25526a).getString("subjectId");
+        String string = i.a(this.f24759a).getString("subjectId");
         if (TextUtils.isEmpty(string)) {
-            i.a(this.f25526a).saveString("subjectId", str);
+            i.a(this.f24759a).saveString("subjectId", str);
             return;
         }
         if (string.contains(str)) {
             return;
         }
-        i.a(this.f25526a).saveString("subjectId", string + "," + str);
+        i.a(this.f24759a).saveString("subjectId", string + "," + str);
     }
 
     private void b() throws ApiException {
@@ -89,20 +89,20 @@ public class HmsInstanceId {
     public void deleteAAID() throws ApiException {
         b();
         try {
-            if (this.f25527b.containsKey("aaid")) {
-                this.f25527b.removeKey("aaid");
-                this.f25527b.removeKey("creationTime");
-                if (b.d(this.f25526a)) {
+            if (this.f24760b.containsKey("aaid")) {
+                this.f24760b.removeKey("aaid");
+                this.f24760b.removeKey("creationTime");
+                if (b.d(this.f24759a)) {
                     if (ProxyCenter.getProxy() != null) {
                         HMSLog.i(TAG, "use proxy delete all token after delete AaId.");
-                        ProxyCenter.getProxy().deleteAllToken(this.f25526a);
+                        ProxyCenter.getProxy().deleteAllToken(this.f24759a);
                         return;
                     }
-                    DeleteTokenReq deleteTokenReqA = b.a(this.f25526a);
+                    DeleteTokenReq deleteTokenReqA = b.a(this.f24759a);
                     deleteTokenReqA.setDeleteType(1);
                     deleteTokenReqA.setMultiSender(false);
                     a(deleteTokenReqA, 1);
-                    BaseUtils.deleteAllTokenCache(this.f25526a);
+                    BaseUtils.deleteAllTokenCache(this.f24759a);
                 }
             }
         } catch (ApiException e5) {
@@ -115,23 +115,23 @@ public class HmsInstanceId {
     public void deleteToken(String str, String str2) throws ApiException {
         b();
         a();
-        DeleteTokenReq deleteTokenReqA = b.a(this.f25526a, str, str2);
+        DeleteTokenReq deleteTokenReqA = b.a(this.f24759a, str, str2);
         deleteTokenReqA.setMultiSender(false);
         a(deleteTokenReqA, 1);
     }
 
     public p209o7.e getAAID() {
         try {
-            return h.b(new a(this.f25526a.getApplicationContext()));
+            return h.b(new a(this.f24759a.getApplicationContext()));
         } catch (Exception unused) {
             c cVar = new c();
             ApiException apiException = ErrorEnum.ERROR_INTERNAL_ERROR.toApiException();
-            synchronized (cVar.f43059a) {
+            synchronized (cVar.f43488a) {
                 try {
-                    if (!cVar.f43060b) {
-                        cVar.f43060b = true;
-                        cVar.f43062d = apiException;
-                        cVar.f43059a.notifyAll();
+                    if (!cVar.f43489b) {
+                        cVar.f43489b = true;
+                        cVar.f43491d = apiException;
+                        cVar.f43488a.notifyAll();
                         cVar.e();
                     }
                     return cVar;
@@ -144,17 +144,17 @@ public class HmsInstanceId {
 
     public long getCreationTime() {
         try {
-            if (!this.f25527b.containsKey("creationTime")) {
+            if (!this.f24760b.containsKey("creationTime")) {
                 getAAID();
             }
-            return this.f25527b.getLong("creationTime");
+            return this.f24760b.getLong("creationTime");
         } catch (Exception unused) {
             return 0L;
         }
     }
 
     public String getId() {
-        return b.b(this.f25526a);
+        return b.b(this.f24759a);
     }
 
     @Deprecated
@@ -169,10 +169,10 @@ public class HmsInstanceId {
     public String getToken(String str, String str2) throws ApiException {
         b();
         a();
-        TokenReq tokenReqB = b.b(this.f25526a, null, str2);
+        TokenReq tokenReqB = b.b(this.f24759a, null, str2);
         tokenReqB.setAaid(getId());
         tokenReqB.setMultiSender(false);
-        i.a(this.f25526a).saveString(this.f25526a.getPackageName(), "1");
+        i.a(this.f24759a).saveString(this.f24759a.getPackageName(), "1");
         return a(tokenReqB, 1);
     }
 
@@ -180,13 +180,13 @@ public class HmsInstanceId {
         b();
         a();
         if (!TextUtils.isEmpty(str)) {
-            String strC = b.c(this.f25526a);
+            String strC = b.c(this.f24759a);
             if (!TextUtils.isEmpty(strC)) {
                 if (str.equals(strC)) {
                     deleteToken(null, null);
                     return;
                 }
-                DeleteTokenReq deleteTokenReqA = b.a(this.f25526a, str);
+                DeleteTokenReq deleteTokenReqA = b.a(this.f24759a, str);
                 deleteTokenReqA.setMultiSender(true);
                 a(deleteTokenReqA, 2);
                 return;
@@ -200,12 +200,12 @@ public class HmsInstanceId {
         b();
         a();
         if (!TextUtils.isEmpty(str)) {
-            String strC = b.c(this.f25526a);
+            String strC = b.c(this.f24759a);
             if (!TextUtils.isEmpty(strC)) {
                 if (str.equals(strC)) {
                     return getToken(null, null);
                 }
-                TokenReq tokenReqB = b.b(this.f25526a, str);
+                TokenReq tokenReqB = b.b(this.f24759a, str);
                 tokenReqB.setAaid(getId());
                 tokenReqB.setMultiSender(true);
                 return a(tokenReqB, 2);
@@ -215,59 +215,59 @@ public class HmsInstanceId {
         throw ErrorEnum.ERROR_ARGUMENTS_INVALID.toApiException();
     }
 
-    private String a(TokenReq tokenReq, int i10) throws ApiException {
+    private String a(TokenReq tokenReq, int i7) throws ApiException {
         if (ProxyCenter.getProxy() != null) {
             HMSLog.i(TAG, "use proxy get token, please check HmsMessageService.onNewToken receive result.");
-            ProxyCenter.getProxy().getToken(this.f25526a, tokenReq.getSubjectId(), null);
+            ProxyCenter.getProxy().getToken(this.f24759a, tokenReq.getSubjectId(), null);
             return null;
         }
         a(tokenReq.getSubjectId());
-        String strA = com.huawei.hms.opendevice.h.a(this.f25526a, "push.gettoken");
+        String strA = com.huawei.hms.opendevice.h.a(this.f24759a, "push.gettoken");
         try {
             HMSLog.d(TAG, "getToken req :" + tokenReq.toString());
-            g gVar = new g("push.gettoken", tokenReq, this.f25526a, strA);
-            gVar.setApiLevel(i10);
-            return ((TokenResult) h.a(this.f25528c.doWrite(gVar))).getToken();
+            g gVar = new g("push.gettoken", tokenReq, this.f24759a, strA);
+            gVar.setApiLevel(i7);
+            return ((TokenResult) h.a(this.f24761c.doWrite(gVar))).getToken();
         } catch (Exception e5) {
             if (e5.getCause() instanceof ApiException) {
                 ApiException apiException = (ApiException) e5.getCause();
-                com.huawei.hms.opendevice.h.a(this.f25526a, "push.gettoken", strA, apiException.getStatusCode());
+                com.huawei.hms.opendevice.h.a(this.f24759a, "push.gettoken", strA, apiException.getStatusCode());
                 throw apiException;
             }
-            Context context = this.f25526a;
+            Context context = this.f24759a;
             ErrorEnum errorEnum = ErrorEnum.ERROR_INTERNAL_ERROR;
             com.huawei.hms.opendevice.h.a(context, "push.gettoken", strA, errorEnum);
             throw errorEnum.toApiException();
         }
     }
 
-    private void a(DeleteTokenReq deleteTokenReq, int i10) throws ApiException {
+    private void a(DeleteTokenReq deleteTokenReq, int i7) throws ApiException {
         String subjectId = deleteTokenReq.getSubjectId();
         if (ProxyCenter.getProxy() != null) {
             HMSLog.i(TAG, "use proxy delete token");
-            ProxyCenter.getProxy().deleteToken(this.f25526a, subjectId, null);
+            ProxyCenter.getProxy().deleteToken(this.f24759a, subjectId, null);
             return;
         }
-        String strA = com.huawei.hms.opendevice.h.a(this.f25526a, "push.deletetoken");
+        String strA = com.huawei.hms.opendevice.h.a(this.f24759a, "push.deletetoken");
         try {
-            String strB = i.a(this.f25526a).b(subjectId);
-            if (!deleteTokenReq.isMultiSender() || (!TextUtils.isEmpty(strB) && !strB.equals(i.a(this.f25526a).b(null)))) {
+            String strB = i.a(this.f24759a).b(subjectId);
+            if (!deleteTokenReq.isMultiSender() || (!TextUtils.isEmpty(strB) && !strB.equals(i.a(this.f24759a).b(null)))) {
                 deleteTokenReq.setToken(strB);
                 f fVar = new f("push.deletetoken", deleteTokenReq, strA);
-                fVar.setApiLevel(i10);
-                h.a(this.f25528c.doWrite(fVar));
-                i.a(this.f25526a).c(subjectId);
+                fVar.setApiLevel(i7);
+                h.a(this.f24761c.doWrite(fVar));
+                i.a(this.f24759a).c(subjectId);
                 return;
             }
-            i.a(this.f25526a).removeKey(subjectId);
+            i.a(this.f24759a).removeKey(subjectId);
             HMSLog.i(TAG, "The local subject token is null");
         } catch (Exception e5) {
             if (e5.getCause() instanceof ApiException) {
                 ApiException apiException = (ApiException) e5.getCause();
-                com.huawei.hms.opendevice.h.a(this.f25526a, "push.deletetoken", strA, apiException.getStatusCode());
+                com.huawei.hms.opendevice.h.a(this.f24759a, "push.deletetoken", strA, apiException.getStatusCode());
                 throw apiException;
             }
-            Context context = this.f25526a;
+            Context context = this.f24759a;
             ErrorEnum errorEnum = ErrorEnum.ERROR_INTERNAL_ERROR;
             com.huawei.hms.opendevice.h.a(context, "push.deletetoken", strA, errorEnum);
             throw errorEnum.toApiException();
@@ -275,7 +275,7 @@ public class HmsInstanceId {
     }
 
     private void a() throws ApiException {
-        if (BaseUtils.getProxyInit(this.f25526a) && ProxyCenter.getProxy() == null && !BaseUtils.isMainProc(this.f25526a)) {
+        if (BaseUtils.getProxyInit(this.f24759a) && ProxyCenter.getProxy() == null && !BaseUtils.isMainProc(this.f24759a)) {
             HMSLog.e(TAG, "Operations in child processes are not supported.");
             throw ErrorEnum.ERROR_OPER_IN_CHILD_PROCESS.toApiException();
         }

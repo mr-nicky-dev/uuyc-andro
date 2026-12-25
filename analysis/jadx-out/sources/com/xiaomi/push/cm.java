@@ -1,15 +1,15 @@
 package com.xiaomi.push;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class cm extends cq.d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    protected String f31111a;
+    protected String f30328a;
 
     public cm(String str, String str2, String[] strArr, String str3) {
         super(str, str2, strArr);
-        this.f31111a = str3;
+        this.f30328a = str3;
     }
 
     public static cm a(String str) {

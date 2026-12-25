@@ -1,226 +1,129 @@
-.class public final Lu9/t;
-.super Lf3/D;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final synthetic Lu9/t;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/d;
 
 
 # instance fields
-.field public final d:Ljava/util/ArrayList;
+.field public final synthetic a:I
+
+.field public final synthetic b:Lcom/remote/app/ui/activity/LaunchActivity;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 1
+.method public synthetic constructor <init>(Lcom/remote/app/ui/activity/LaunchActivity;I)V
+    .locals 0
 
     .line 1
-    invoke-direct {p0}, Lf3/D;-><init>()V
+    iput p2, p0, Lu9/t;->a:I
 
     .line 2
     .line 3
+    iput-object p1, p0, Lu9/t;->b:Lcom/remote/app/ui/activity/LaunchActivity;
+
     .line 4
-    new-instance v0, Ljava/util/ArrayList;
-
     .line 5
-    .line 6
-    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    .line 9
-    iput-object v0, p0, Lu9/t;->d:Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final c()I
-    .locals 1
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    iget-object v0, p0, Lu9/t;->d:Ljava/util/ArrayList;
+    iget v0, p0, Lu9/t;->a:I
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
+    sget-object v1, LAe/C;->a:LAe/C;
 
     .line 4
     .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    return v0
-.end method
-
-.method public final k(Lf3/b0;I)V
-    .locals 4
-
-    .line 1
-    check-cast p1, Lu9/r;
-
-    .line 2
-    .line 3
-    iget-object v0, p0, Lu9/t;->d:Ljava/util/ArrayList;
-
-    .line 4
-    .line 5
-    invoke-static {p2, v0}, Lze/l;->r0(ILjava/util/List;)Ljava/lang/Object;
+    iget-object v2, p0, Lu9/t;->b:Lcom/remote/app/ui/activity/LaunchActivity;
 
     .line 6
     .line 7
+    packed-switch v0, :pswitch_data_0
+
     .line 8
-    move-result-object v0
-
     .line 9
-    check-cast v0, Landroid/view/InputDevice;
-
     .line 10
+    check-cast p1, Ljava/lang/Boolean;
+
     .line 11
-    if-eqz v0, :cond_2
-
     .line 12
-    .line 13
-    iget-object v1, p1, Lu9/r;->u:LO8/K;
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
 
+    .line 13
     .line 14
     .line 15
-    iget-object v2, v1, LO8/K;->c:Landroid/widget/TextView;
+    move-result p1
 
     .line 16
-    .line 17
-    invoke-virtual {v0}, Landroid/view/InputDevice;->getName()Ljava/lang/String;
+    sget v0, Lcom/remote/app/ui/activity/LaunchActivity;->B:I
 
+    .line 17
     .line 18
+    invoke-virtual {v2, p1}, Lcom/remote/app/ui/activity/LaunchActivity;->I(Z)V
+
     .line 19
     .line 20
-    move-result-object v3
-
     .line 21
-    invoke-virtual {v2, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
+    return-object v1
 
     .line 22
+    :pswitch_0
+    check-cast p1, Lcom/remote/widget/dialog/MessageConfirmDialog;
+
     .line 23
     .line 24
-    iget-object v2, v1, LO8/K;->b:Landroid/widget/ImageView;
+    sget v0, Lcom/remote/app/ui/activity/LaunchActivity;->B:I
 
     .line 25
     .line 26
-    invoke-static {v0}, Lp4/g;->D(Landroid/view/InputDevice;)Z
+    const-string v0, "it"
 
     .line 27
     .line 28
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 29
-    move-result v0
-
     .line 30
-    if-eqz v0, :cond_0
-
     .line 31
-    .line 32
-    const v0, 0x7f0801f9
+    invoke-virtual {v2}, Landroid/app/Activity;->finish()V
 
+    .line 32
     .line 33
     .line 34
+    invoke-static {}, Landroid/os/Process;->myPid()I
+
     .line 35
-    goto :goto_0
-
     .line 36
-    :cond_0
-    const v0, 0x7f0801fa
-
     .line 37
-    .line 38
-    .line 39
-    :goto_0
-    invoke-virtual {v2, v0}, Landroid/widget/ImageView;->setImageResource(I)V
-
-    .line 40
-    .line 41
-    .line 42
-    iget-object v0, v1, LO8/K;->d:Landroid/view/View;
-
-    .line 43
-    .line 44
-    iget-object p1, p1, Lu9/r;->v:Lu9/t;
-
-    .line 45
-    .line 46
-    iget-object p1, p1, Lu9/t;->d:Ljava/util/ArrayList;
-
-    .line 47
-    .line 48
-    invoke-virtual {p1}, Ljava/util/ArrayList;->size()I
-
-    .line 49
-    .line 50
-    .line 51
     move-result p1
 
-    .line 52
-    add-int/lit8 p1, p1, -0x1
+    .line 38
+    invoke-static {p1}, Landroid/os/Process;->killProcess(I)V
 
-    .line 53
-    .line 54
-    if-ge p2, p1, :cond_1
+    .line 39
+    .line 40
+    .line 41
+    return-object v1
 
-    .line 55
-    .line 56
-    const/4 p1, 0x0
+    .line 42
+    nop
 
-    .line 57
-    goto :goto_1
-
-    .line 58
-    :cond_1
-    const/16 p1, 0x8
-
-    .line 59
-    .line 60
-    :goto_1
-    invoke-virtual {v0, p1}, Landroid/view/View;->setVisibility(I)V
-
-    .line 61
-    .line 62
-    .line 63
-    :cond_2
-    return-void
-.end method
-
-.method public final n(Landroid/view/ViewGroup;I)Lf3/b0;
-    .locals 1
-
-    .line 1
-    new-instance p2, Lu9/r;
-
-    .line 2
-    .line 3
-    sget-object v0, Lu9/s;->i:Lu9/s;
-
-    .line 4
-    .line 5
-    invoke-static {p1, v0}, Lp4/g;->k(Landroid/view/ViewGroup;LNe/g;)Lw3/a;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p1
-
-    .line 9
-    invoke-static {p1}, LOe/k;->b(Ljava/lang/Object;)V
-
-    .line 10
-    .line 11
-    .line 12
-    check-cast p1, LO8/K;
-
-    .line 13
-    .line 14
-    invoke-direct {p2, p0, p1}, Lu9/r;-><init>(Lu9/t;LO8/K;)V
-
-    .line 15
-    .line 16
-    .line 17
-    return-object p2
+    .line 43
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -1,227 +1,123 @@
-.class public final synthetic Lu9/s;
-.super LOe/i;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements LNe/g;
+.class public final enum Lu9/s;
+.super Ljava/lang/Enum;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final i:Lu9/s;
+.field public static final enum a:Lu9/s;
+
+.field public static final enum b:Lu9/s;
+
+.field public static final synthetic c:[Lu9/s;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 6
+    .locals 4
 
     .line 1
     new-instance v0, Lu9/s;
 
     .line 2
     .line 3
-    const-string v4, "inflate(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Z)Lcom/remote/app/databinding/ItemToolbarGamepadBinding;"
+    const-string v1, "ENTER_FLOAT_WINDOW"
 
     .line 4
     .line 5
-    const/4 v5, 0x0
+    const/4 v2, 0x0
 
     .line 6
-    const/4 v1, 0x3
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
-    const-class v2, LO8/K;
-
     .line 8
     .line 9
-    const-string v3, "inflate"
+    sput-object v0, Lu9/s;->a:Lu9/s;
 
     .line 10
     .line 11
-    invoke-direct/range {v0 .. v5}, LOe/i;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    new-instance v1, Lu9/s;
 
     .line 12
     .line 13
-    .line 14
-    sput-object v0, Lu9/s;->i:Lu9/s;
-
-    .line 15
-    .line 16
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
-
-    .line 1
-    check-cast p1, Landroid/view/LayoutInflater;
-
-    .line 2
-    .line 3
-    check-cast p2, Landroid/view/ViewGroup;
-
-    .line 4
-    .line 5
-    check-cast p3, Ljava/lang/Boolean;
-
-    .line 6
-    .line 7
-    invoke-virtual {p3}, Ljava/lang/Boolean;->booleanValue()Z
-
-    .line 8
-    .line 9
-    .line 10
-    move-result p3
-
-    .line 11
-    const-string v0, "p0"
-
-    .line 12
-    .line 13
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v2, "ENABLE_AUTO_ENTER_FLOAT_WINDOW"
 
     .line 14
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    const v0, 0x7f0e0095
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
     .line 19
-    const/4 v1, 0x0
+    sput-object v1, Lu9/s;->b:Lu9/s;
 
     .line 20
-    invoke-virtual {p1, v0, p2, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
-
     .line 21
+    filled-new-array {v0, v1}, [Lu9/s;
+
     .line 22
     .line 23
-    move-result-object p1
-
     .line 24
-    if-eqz p3, :cond_0
-
-    .line 25
-    .line 26
-    invoke-virtual {p2, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
-
-    .line 27
-    .line 28
-    .line 29
-    :cond_0
-    const p2, 0x7f0b02d1
-
-    .line 30
-    .line 31
-    .line 32
-    invoke-static {p1, p2}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
-
-    .line 33
-    .line 34
-    .line 35
-    move-result-object p3
-
-    .line 36
-    check-cast p3, Landroid/widget/ImageView;
-
-    .line 37
-    .line 38
-    if-eqz p3, :cond_1
-
-    .line 39
-    .line 40
-    const p2, 0x7f0b02fa
-
-    .line 41
-    .line 42
-    .line 43
-    invoke-static {p1, p2}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
-
-    .line 44
-    .line 45
-    .line 46
     move-result-object v0
 
-    .line 47
-    check-cast v0, Landroid/widget/TextView;
+    .line 25
+    sput-object v0, Lu9/s;->c:[Lu9/s;
 
-    .line 48
-    .line 49
-    if-eqz v0, :cond_1
+    .line 26
+    .line 27
+    invoke-static {v0}, LF/h;->t([Ljava/lang/Enum;)LHe/b;
 
-    .line 50
-    .line 51
-    const p2, 0x7f0b056a
+    .line 28
+    .line 29
+    .line 30
+    return-void
+.end method
 
-    .line 52
-    .line 53
-    .line 54
-    invoke-static {p1, p2}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+.method public static valueOf(Ljava/lang/String;)Lu9/s;
+    .locals 1
 
-    .line 55
-    .line 56
-    .line 57
-    move-result-object v1
+    .line 1
+    const-class v0, Lu9/s;
 
-    .line 58
-    if-eqz v1, :cond_1
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    .line 59
-    .line 60
-    new-instance p2, LO8/K;
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
-    .line 61
-    .line 62
-    check-cast p1, Landroidx/constraintlayout/widget/ConstraintLayout;
+    .line 7
+    check-cast p0, Lu9/s;
 
-    .line 63
-    .line 64
-    invoke-direct {p2, p1, p3, v0, v1}, LO8/K;-><init>(Landroidx/constraintlayout/widget/ConstraintLayout;Landroid/widget/ImageView;Landroid/widget/TextView;Landroid/view/View;)V
+    .line 8
+    .line 9
+    return-object p0
+.end method
 
-    .line 65
-    .line 66
-    .line 67
-    return-object p2
+.method public static values()[Lu9/s;
+    .locals 1
 
-    .line 68
-    :cond_1
-    invoke-virtual {p1}, Landroid/view/View;->getResources()Landroid/content/res/Resources;
+    .line 1
+    sget-object v0, Lu9/s;->c:[Lu9/s;
 
-    .line 69
-    .line 70
-    .line 71
-    move-result-object p1
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
-    .line 72
-    invoke-virtual {p1, p2}, Landroid/content/res/Resources;->getResourceName(I)Ljava/lang/String;
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
 
-    .line 73
-    .line 74
-    .line 75
-    move-result-object p1
+    .line 7
+    check-cast v0, [Lu9/s;
 
-    .line 76
-    new-instance p2, Ljava/lang/NullPointerException;
-
-    .line 77
-    .line 78
-    const-string p3, "Missing required view with ID: "
-
-    .line 79
-    .line 80
-    invoke-virtual {p3, p1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 81
-    .line 82
-    .line 83
-    move-result-object p1
-
-    .line 84
-    invoke-direct {p2, p1}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
-
-    .line 85
-    .line 86
-    .line 87
-    throw p2
+    .line 8
+    .line 9
+    return-object v0
 .end method

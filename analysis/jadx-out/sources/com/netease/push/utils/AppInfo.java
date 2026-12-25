@@ -4,7 +4,7 @@ import com.netease.push.proto.ProtoClientWrapper;
 import java.util.Iterator;
 import java.util.LinkedList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AppInfo {
     public static final boolean DEFAULT_FIRST_START = true;
@@ -62,7 +62,7 @@ public class AppInfo {
         }
         long j = message.time - ((long) this.mNoRepeatInterval);
         Iterator<ProtoClientWrapper.Message> it = this.messageList.iterator();
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
             if (!it.hasNext()) {
                 z = false;
@@ -75,20 +75,20 @@ public class AppInfo {
                     break;
                 }
             } else {
-                i10++;
+                i7++;
             }
         }
         if (!z) {
             this.messageList.add(message);
         }
-        for (int i11 = 0; i11 < i10; i11++) {
+        for (int i10 = 0; i10 < i7; i10++) {
             this.messageList.removeFirst();
         }
         return z;
     }
 
-    public void setRepeatProtectInterval(int i10) {
-        this.mNoRepeatInterval = i10;
+    public void setRepeatProtectInterval(int i7) {
+        this.mNoRepeatInterval = i7;
     }
 
     public AppInfo(String str) {

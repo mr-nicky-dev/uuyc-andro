@@ -1,6 +1,6 @@
 .class public final synthetic LO6/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/animation/ValueAnimator$AnimatorUpdateListener;
@@ -55,7 +55,7 @@
 
     .line 2
     .line 3
-    iget-object v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 4
     .line 5
@@ -86,7 +86,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {v0, v1, p1}, LOf/l;->c0(Landroid/view/ViewGroup$MarginLayoutParams;I)V
+    invoke-virtual {v0, v1, p1}, Lm5/b;->V(Landroid/view/ViewGroup$MarginLayoutParams;I)V
 
     .line 19
     .line 20

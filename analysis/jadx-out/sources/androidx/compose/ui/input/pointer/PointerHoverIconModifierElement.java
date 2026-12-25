@@ -1,52 +1,52 @@
 package androidx.compose.ui.input.pointer;
 
-import Oe.k;
+import Qe.k;
 import S0.o;
-import k1.C2146a;
+import k1.C2141a;
 import k1.n;
-import p236q1.AbstractC2278a0;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class PointerHoverIconModifierElement extends AbstractC2278a0 {
+public final class PointerHoverIconModifierElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final C2146a f18488b;
+    public final C2141a f19027b;
 
-    public PointerHoverIconModifierElement(C2146a c2146a) {
-        this.f18488b = c2146a;
+    public PointerHoverIconModifierElement(C2141a c2141a) {
+        this.f19027b = c2141a;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        return new n(this.f18488b, null);
+        return new n(this.f19027b, null);
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof PointerHoverIconModifierElement) && this.f18488b.equals(((PointerHoverIconModifierElement) obj).f18488b);
+        return (obj instanceof PointerHoverIconModifierElement) && this.f19027b.equals(((PointerHoverIconModifierElement) obj).f19027b);
     }
 
     public final int hashCode() {
-        return Boolean.hashCode(false) + (this.f18488b.f39969b * 31);
+        return Boolean.hashCode(false) + (this.f19027b.f40086b * 31);
     }
 
     public final String toString() {
-        return "PointerHoverIconModifierElement(icon=" + this.f18488b + ", overrideDescendants=false)";
+        return "PointerHoverIconModifierElement(icon=" + this.f19027b + ", overrideDescendants=false)";
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
         n nVar = (n) oVar;
-        C2146a c2146a = nVar.f39983p;
-        C2146a c2146a2 = this.f18488b;
-        if (k.a(c2146a, c2146a2)) {
+        C2141a c2141a = nVar.f40100p;
+        C2141a c2141a2 = this.f19027b;
+        if (k.a(c2141a, c2141a2)) {
             return;
         }
-        nVar.f39983p = c2146a2;
-        if (nVar.f39984q) {
+        nVar.f40100p = c2141a2;
+        if (nVar.f40101q) {
             nVar.U0();
         }
     }

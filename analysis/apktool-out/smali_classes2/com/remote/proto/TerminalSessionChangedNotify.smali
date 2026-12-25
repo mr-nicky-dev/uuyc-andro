@@ -1,6 +1,6 @@
 .class public final Lcom/remote/proto/TerminalSessionChangedNotify;
-.super Lac/k;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lcc/k;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -8,7 +8,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lac/k;-><init>()V
+    invoke-direct {p0}, Lcc/k;-><init>()V
 
     .line 2
     .line 3

@@ -1,0 +1,1051 @@
+.class public final LXa/c;
+.super LXa/e;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+
+# instance fields
+.field public final c:LXa/d;
+
+.field public final d:LU8/c;
+
+.field public e:I
+
+.field public f:Landroid/graphics/PointF;
+
+.field public g:Landroid/graphics/PointF;
+
+.field public h:Z
+
+.field public i:Z
+
+.field public final j:LA/d;
+
+
+# direct methods
+.method public constructor <init>(LU8/e;LU8/c;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "callback"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {p0}, LXa/e;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object p1, p0, LXa/c;->c:LXa/d;
+
+    .line 10
+    .line 11
+    iput-object p2, p0, LXa/c;->d:LU8/c;
+
+    .line 12
+    .line 13
+    const/4 p1, -0x1
+
+    .line 14
+    iput p1, p0, LXa/c;->e:I
+
+    .line 15
+    .line 16
+    new-instance p1, LA/d;
+
+    .line 17
+    .line 18
+    const/16 p2, 0x1d
+
+    .line 19
+    .line 20
+    invoke-direct {p1, p2, p0}, LA/d;-><init>(ILjava/lang/Object;)V
+
+    .line 21
+    .line 22
+    .line 23
+    iput-object p1, p0, LXa/c;->j:LA/d;
+
+    .line 24
+    .line 25
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Landroid/view/MotionEvent;)V
+    .locals 14
+
+    .line 1
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionMasked()I
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const-string v1, "message"
+
+    .line 6
+    .line 7
+    const/4 v2, -0x1
+
+    .line 8
+    const-string v3, ", isDragging "
+
+    .line 9
+    .line 10
+    if-eqz v0, :cond_c
+
+    .line 11
+    .line 12
+    const/4 v4, 0x1
+
+    .line 13
+    iget-object v5, p0, LXa/c;->c:LXa/d;
+
+    .line 14
+    .line 15
+    if-eq v0, v4, :cond_a
+
+    .line 16
+    .line 17
+    const/4 v4, 0x2
+
+    .line 18
+    if-eq v0, v4, :cond_7
+
+    .line 19
+    .line 20
+    const/4 v4, 0x3
+
+    .line 21
+    if-eq v0, v4, :cond_4
+
+    .line 22
+    .line 23
+    const/4 v4, 0x5
+
+    .line 24
+    if-eq v0, v4, :cond_0
+
+    .line 25
+    .line 26
+    const/4 v2, 0x6
+
+    .line 27
+    if-eq v0, v2, :cond_a
+
+    .line 28
+    .line 29
+    goto/16 :goto_0
+
+    .line 30
+    .line 31
+    :cond_0
+    iget v0, p0, LXa/c;->e:I
+
+    .line 32
+    .line 33
+    if-ne v0, v2, :cond_1
+
+    .line 34
+    .line 35
+    goto/16 :goto_0
+
+    .line 36
+    .line 37
+    :cond_1
+    iget-boolean v0, p0, LXa/c;->i:Z
+
+    .line 38
+    .line 39
+    if-eqz v0, :cond_2
+
+    .line 40
+    .line 41
+    iget-boolean v0, p0, LXa/c;->h:Z
+
+    .line 42
+    .line 43
+    if-nez v0, :cond_d
+
+    .line 44
+    .line 45
+    :cond_2
+    iget-boolean v0, p0, LXa/c;->h:Z
+
+    .line 46
+    .line 47
+    if-eqz v0, :cond_3
+
+    .line 48
+    .line 49
+    new-instance v6, LWa/c;
+
+    .line 50
+    .line 51
+    iget-object v0, p0, LXa/c;->f:Landroid/graphics/PointF;
+
+    .line 52
+    .line 53
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 54
+    .line 55
+    .line 56
+    iget v8, v0, Landroid/graphics/PointF;->x:F
+
+    .line 57
+    .line 58
+    iget-object v0, p0, LXa/c;->f:Landroid/graphics/PointF;
+
+    .line 59
+    .line 60
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 61
+    .line 62
+    .line 63
+    iget v9, v0, Landroid/graphics/PointF;->y:F
+
+    .line 64
+    .line 65
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionIndex()I
+
+    .line 66
+    .line 67
+    .line 68
+    move-result v0
+
+    .line 69
+    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getX(I)F
+
+    .line 70
+    .line 71
+    .line 72
+    move-result v10
+
+    .line 73
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionIndex()I
+
+    .line 74
+    .line 75
+    .line 76
+    move-result v0
+
+    .line 77
+    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getY(I)F
+
+    .line 78
+    .line 79
+    .line 80
+    move-result v11
+
+    .line 81
+    const/4 v12, 0x0
+
+    .line 82
+    const/4 v13, 0x0
+
+    .line 83
+    const/4 v7, 0x0
+
+    .line 84
+    invoke-direct/range {v6 .. v13}, LWa/c;-><init>(ZFFFFFF)V
+
+    .line 85
+    .line 86
+    .line 87
+    invoke-interface {v5, v6}, LXa/d;->c(LWa/o;)V
+
+    .line 88
+    .line 89
+    .line 90
+    :cond_3
+    invoke-virtual {p0}, LXa/c;->b()V
+
+    .line 91
+    .line 92
+    .line 93
+    return-void
+
+    .line 94
+    :cond_4
+    iget-boolean p1, p0, LXa/c;->h:Z
+
+    .line 95
+    .line 96
+    if-eqz p1, :cond_6
+
+    .line 97
+    .line 98
+    iget-object p1, p0, LXa/c;->g:Landroid/graphics/PointF;
+
+    .line 99
+    .line 100
+    if-nez p1, :cond_5
+
+    .line 101
+    .line 102
+    iget-object p1, p0, LXa/c;->f:Landroid/graphics/PointF;
+
+    .line 103
+    .line 104
+    invoke-static {p1}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 105
+    .line 106
+    .line 107
+    :cond_5
+    new-instance v6, LWa/c;
+
+    .line 108
+    .line 109
+    iget-object v0, p0, LXa/c;->f:Landroid/graphics/PointF;
+
+    .line 110
+    .line 111
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 112
+    .line 113
+    .line 114
+    iget v8, v0, Landroid/graphics/PointF;->x:F
+
+    .line 115
+    .line 116
+    iget-object v0, p0, LXa/c;->f:Landroid/graphics/PointF;
+
+    .line 117
+    .line 118
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 119
+    .line 120
+    .line 121
+    iget v9, v0, Landroid/graphics/PointF;->y:F
+
+    .line 122
+    .line 123
+    iget v10, p1, Landroid/graphics/PointF;->x:F
+
+    .line 124
+    .line 125
+    iget v11, p1, Landroid/graphics/PointF;->y:F
+
+    .line 126
+    .line 127
+    const/4 v12, 0x0
+
+    .line 128
+    const/4 v13, 0x0
+
+    .line 129
+    const/4 v7, 0x0
+
+    .line 130
+    invoke-direct/range {v6 .. v13}, LWa/c;-><init>(ZFFFFFF)V
+
+    .line 131
+    .line 132
+    .line 133
+    invoke-interface {v5, v6}, LXa/d;->c(LWa/o;)V
+
+    .line 134
+    .line 135
+    .line 136
+    :cond_6
+    invoke-virtual {p0}, LXa/c;->b()V
+
+    .line 137
+    .line 138
+    .line 139
+    return-void
+
+    .line 140
+    :cond_7
+    iget v0, p0, LXa/c;->e:I
+
+    .line 141
+    .line 142
+    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->findPointerIndex(I)I
+
+    .line 143
+    .line 144
+    .line 145
+    move-result v0
+
+    .line 146
+    iget-boolean v1, p0, LXa/c;->h:Z
+
+    .line 147
+    .line 148
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 149
+    .line 150
+    const-string v4, "move, down pointer index "
+
+    .line 151
+    .line 152
+    invoke-direct {v2, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 153
+    .line 154
+    .line 155
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 156
+    .line 157
+    .line 158
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 159
+    .line 160
+    .line 161
+    invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 162
+    .line 163
+    .line 164
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 165
+    .line 166
+    .line 167
+    move-result-object v1
+
+    .line 168
+    const-string v2, "DragLeftMouseDetector"
+
+    .line 169
+    .line 170
+    invoke-static {v2, v1}, Ltb/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 171
+    .line 172
+    .line 173
+    if-ltz v0, :cond_d
+
+    .line 174
+    .line 175
+    iget-object v1, p0, LXa/c;->g:Landroid/graphics/PointF;
+
+    .line 176
+    .line 177
+    if-eqz v1, :cond_d
+
+    .line 178
+    .line 179
+    new-instance v1, Landroid/graphics/PointF;
+
+    .line 180
+    .line 181
+    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getX(I)F
+
+    .line 182
+    .line 183
+    .line 184
+    move-result v3
+
+    .line 185
+    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getY(I)F
+
+    .line 186
+    .line 187
+    .line 188
+    move-result p1
+
+    .line 189
+    invoke-direct {v1, v3, p1}, Landroid/graphics/PointF;-><init>(FF)V
+
+    .line 190
+    .line 191
+    .line 192
+    iget p1, v1, Landroid/graphics/PointF;->x:F
+
+    .line 193
+    .line 194
+    iget-object v0, p0, LXa/c;->g:Landroid/graphics/PointF;
+
+    .line 195
+    .line 196
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 197
+    .line 198
+    .line 199
+    iget v0, v0, Landroid/graphics/PointF;->x:F
+
+    .line 200
+    .line 201
+    sub-float v12, p1, v0
+
+    .line 202
+    .line 203
+    iget p1, v1, Landroid/graphics/PointF;->y:F
+
+    .line 204
+    .line 205
+    iget-object v0, p0, LXa/c;->g:Landroid/graphics/PointF;
+
+    .line 206
+    .line 207
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 208
+    .line 209
+    .line 210
+    iget v0, v0, Landroid/graphics/PointF;->y:F
+
+    .line 211
+    .line 212
+    sub-float v13, p1, v0
+
+    .line 213
+    .line 214
+    iget-boolean p1, p0, LXa/c;->h:Z
+
+    .line 215
+    .line 216
+    if-eqz p1, :cond_9
+
+    .line 217
+    .line 218
+    iput-object v1, p0, LXa/c;->g:Landroid/graphics/PointF;
+
+    .line 219
+    .line 220
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    .line 221
+    .line 222
+    const-string v0, "deltaX "
+
+    .line 223
+    .line 224
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 225
+    .line 226
+    .line 227
+    invoke-virtual {p1, v12}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 228
+    .line 229
+    .line 230
+    const-string v0, ", deltaY "
+
+    .line 231
+    .line 232
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 233
+    .line 234
+    .line 235
+    invoke-virtual {p1, v13}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 236
+    .line 237
+    .line 238
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 239
+    .line 240
+    .line 241
+    move-result-object p1
+
+    .line 242
+    invoke-static {v2, p1}, Ltb/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 243
+    .line 244
+    .line 245
+    const/4 p1, 0x0
+
+    .line 246
+    cmpg-float v0, v12, p1
+
+    .line 247
+    .line 248
+    if-nez v0, :cond_8
+
+    .line 249
+    .line 250
+    cmpg-float p1, v13, p1
+
+    .line 251
+    .line 252
+    if-nez p1, :cond_8
+
+    .line 253
+    .line 254
+    goto/16 :goto_0
+
+    .line 255
+    .line 256
+    :cond_8
+    new-instance v6, LWa/c;
+
+    .line 257
+    .line 258
+    iget-object p1, p0, LXa/c;->f:Landroid/graphics/PointF;
+
+    .line 259
+    .line 260
+    invoke-static {p1}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 261
+    .line 262
+    .line 263
+    iget v8, p1, Landroid/graphics/PointF;->x:F
+
+    .line 264
+    .line 265
+    iget-object p1, p0, LXa/c;->f:Landroid/graphics/PointF;
+
+    .line 266
+    .line 267
+    invoke-static {p1}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 268
+    .line 269
+    .line 270
+    iget v9, p1, Landroid/graphics/PointF;->y:F
+
+    .line 271
+    .line 272
+    iget v10, v1, Landroid/graphics/PointF;->x:F
+
+    .line 273
+    .line 274
+    iget v11, v1, Landroid/graphics/PointF;->y:F
+
+    .line 275
+    .line 276
+    const/4 v7, 0x1
+
+    .line 277
+    invoke-direct/range {v6 .. v13}, LWa/c;-><init>(ZFFFFFF)V
+
+    .line 278
+    .line 279
+    .line 280
+    invoke-interface {v5, v6}, LXa/d;->c(LWa/o;)V
+
+    .line 281
+    .line 282
+    .line 283
+    return-void
+
+    .line 284
+    :cond_9
+    sget p1, LZa/a;->a:I
+
+    .line 285
+    .line 286
+    iget-object p1, p0, LXa/c;->f:Landroid/graphics/PointF;
+
+    .line 287
+    .line 288
+    invoke-static {p1}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 289
+    .line 290
+    .line 291
+    invoke-static {p1, v1}, LZa/a;->c(Landroid/graphics/PointF;Landroid/graphics/PointF;)Z
+
+    .line 292
+    .line 293
+    .line 294
+    move-result p1
+
+    .line 295
+    if-nez p1, :cond_d
+
+    .line 296
+    .line 297
+    invoke-virtual {p0}, LXa/c;->b()V
+
+    .line 298
+    .line 299
+    .line 300
+    return-void
+
+    .line 301
+    :cond_a
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionIndex()I
+
+    .line 302
+    .line 303
+    .line 304
+    move-result v0
+
+    .line 305
+    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getPointerId(I)I
+
+    .line 306
+    .line 307
+    .line 308
+    move-result v0
+
+    .line 309
+    iget v2, p0, LXa/c;->e:I
+
+    .line 310
+    .line 311
+    iget-boolean v4, p0, LXa/c;->h:Z
+
+    .line 312
+    .line 313
+    const-string v6, "up pointer "
+
+    .line 314
+    .line 315
+    const-string v7, ", down pointer "
+
+    .line 316
+    .line 317
+    invoke-static {v0, v2, v6, v7, v3}, Lu/p;->h(IILjava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 318
+    .line 319
+    .line 320
+    move-result-object v2
+
+    .line 321
+    invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 322
+    .line 323
+    .line 324
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 325
+    .line 326
+    .line 327
+    move-result-object v2
+
+    .line 328
+    invoke-static {v2, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 329
+    .line 330
+    .line 331
+    iget v1, p0, LXa/c;->e:I
+
+    .line 332
+    .line 333
+    if-ne v1, v0, :cond_d
+
+    .line 334
+    .line 335
+    iget-boolean v0, p0, LXa/c;->h:Z
+
+    .line 336
+    .line 337
+    if-eqz v0, :cond_b
+
+    .line 338
+    .line 339
+    new-instance v6, LWa/c;
+
+    .line 340
+    .line 341
+    iget-object v0, p0, LXa/c;->f:Landroid/graphics/PointF;
+
+    .line 342
+    .line 343
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 344
+    .line 345
+    .line 346
+    iget v8, v0, Landroid/graphics/PointF;->x:F
+
+    .line 347
+    .line 348
+    iget-object v0, p0, LXa/c;->f:Landroid/graphics/PointF;
+
+    .line 349
+    .line 350
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 351
+    .line 352
+    .line 353
+    iget v9, v0, Landroid/graphics/PointF;->y:F
+
+    .line 354
+    .line 355
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionIndex()I
+
+    .line 356
+    .line 357
+    .line 358
+    move-result v0
+
+    .line 359
+    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getX(I)F
+
+    .line 360
+    .line 361
+    .line 362
+    move-result v10
+
+    .line 363
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionIndex()I
+
+    .line 364
+    .line 365
+    .line 366
+    move-result v0
+
+    .line 367
+    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getY(I)F
+
+    .line 368
+    .line 369
+    .line 370
+    move-result v11
+
+    .line 371
+    const/4 v12, 0x0
+
+    .line 372
+    const/4 v13, 0x0
+
+    .line 373
+    const/4 v7, 0x0
+
+    .line 374
+    invoke-direct/range {v6 .. v13}, LWa/c;-><init>(ZFFFFFF)V
+
+    .line 375
+    .line 376
+    .line 377
+    invoke-interface {v5, v6}, LXa/d;->c(LWa/o;)V
+
+    .line 378
+    .line 379
+    .line 380
+    :cond_b
+    invoke-virtual {p0}, LXa/c;->b()V
+
+    .line 381
+    .line 382
+    .line 383
+    return-void
+
+    .line 384
+    :cond_c
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionIndex()I
+
+    .line 385
+    .line 386
+    .line 387
+    move-result v0
+
+    .line 388
+    invoke-virtual {p1, v0}, Landroid/view/MotionEvent;->getPointerId(I)I
+
+    .line 389
+    .line 390
+    .line 391
+    move-result v0
+
+    .line 392
+    iget-boolean v4, p0, LXa/c;->h:Z
+
+    .line 393
+    .line 394
+    new-instance v5, Ljava/lang/StringBuilder;
+
+    .line 395
+    .line 396
+    const-string v6, "down pointer "
+
+    .line 397
+    .line 398
+    invoke-direct {v5, v6}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 399
+    .line 400
+    .line 401
+    invoke-virtual {v5, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 402
+    .line 403
+    .line 404
+    invoke-virtual {v5, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 405
+    .line 406
+    .line 407
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    .line 408
+    .line 409
+    .line 410
+    invoke-virtual {v5}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 411
+    .line 412
+    .line 413
+    move-result-object v3
+
+    .line 414
+    invoke-static {v3, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 415
+    .line 416
+    .line 417
+    iget v1, p0, LXa/c;->e:I
+
+    .line 418
+    .line 419
+    if-ne v1, v2, :cond_d
+
+    .line 420
+    .line 421
+    iput v0, p0, LXa/c;->e:I
+
+    .line 422
+    .line 423
+    new-instance v0, Landroid/graphics/PointF;
+
+    .line 424
+    .line 425
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionIndex()I
+
+    .line 426
+    .line 427
+    .line 428
+    move-result v1
+
+    .line 429
+    invoke-virtual {p1, v1}, Landroid/view/MotionEvent;->getX(I)F
+
+    .line 430
+    .line 431
+    .line 432
+    move-result v1
+
+    .line 433
+    invoke-virtual {p1}, Landroid/view/MotionEvent;->getActionIndex()I
+
+    .line 434
+    .line 435
+    .line 436
+    move-result v2
+
+    .line 437
+    invoke-virtual {p1, v2}, Landroid/view/MotionEvent;->getY(I)F
+
+    .line 438
+    .line 439
+    .line 440
+    move-result p1
+
+    .line 441
+    invoke-direct {v0, v1, p1}, Landroid/graphics/PointF;-><init>(FF)V
+
+    .line 442
+    .line 443
+    .line 444
+    iput-object v0, p0, LXa/c;->f:Landroid/graphics/PointF;
+
+    .line 445
+    .line 446
+    iput-object v0, p0, LXa/c;->g:Landroid/graphics/PointF;
+
+    .line 447
+    .line 448
+    sget-object p1, Lja/c;->a:LAe/q;
+
+    .line 449
+    .line 450
+    invoke-static {}, Lja/c;->a()Landroid/os/Handler;
+
+    .line 451
+    .line 452
+    .line 453
+    move-result-object p1
+
+    .line 454
+    iget-object v0, p0, LXa/c;->j:LA/d;
+
+    .line 455
+    .line 456
+    const-wide/16 v1, 0x12c
+
+    .line 457
+    .line 458
+    invoke-virtual {p1, v0, v1, v2}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    .line 459
+    .line 460
+    .line 461
+    :cond_d
+    :goto_0
+    return-void
+.end method
+
+.method public final b()V
+    .locals 2
+
+    .line 1
+    const/4 v0, -0x1
+
+    .line 2
+    iput v0, p0, LXa/c;->e:I
+
+    .line 3
+    .line 4
+    const/4 v0, 0x0
+
+    .line 5
+    iput-object v0, p0, LXa/c;->f:Landroid/graphics/PointF;
+
+    .line 6
+    .line 7
+    iput-object v0, p0, LXa/c;->g:Landroid/graphics/PointF;
+
+    .line 8
+    .line 9
+    const/4 v0, 0x0
+
+    .line 10
+    iput-boolean v0, p0, LXa/c;->h:Z
+
+    .line 11
+    .line 12
+    sget-object v0, Lja/c;->a:LAe/q;
+
+    .line 13
+    .line 14
+    invoke-static {}, Lja/c;->a()Landroid/os/Handler;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v0
+
+    .line 18
+    iget-object v1, p0, LXa/c;->j:LA/d;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Landroid/os/Handler;->removeCallbacks(Ljava/lang/Runnable;)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-void
+.end method

@@ -2,14 +2,14 @@ package com.netease.inner.pushclient.huawei;
 
 import android.content.Context;
 import android.text.TextUtils;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.inner.pushclient.PushManager;
 import com.netease.push.utils.PushLog;
 import com.netease.pushclient.CheckAppIdKeyUtil;
 import com.netease.pushclient.PushManagerImpl;
 import com.xiaomi.mipush.sdk.Constants;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Huawei {
     private static final String TAG = "NGPush_Huawei";
@@ -72,7 +72,7 @@ public class Huawei {
                 PushClient.class.getMethod("registerPush", Context.class).invoke(null, this.m_ctx);
             } catch (Exception e8) {
                 e8.printStackTrace();
-                c0.z(e5, new StringBuilder("registerPush, error:"), TAG);
+                e.A(e5, new StringBuilder("registerPush, error:"), TAG);
             }
             e5.printStackTrace();
         }

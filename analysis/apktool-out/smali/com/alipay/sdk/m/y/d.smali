@@ -1,6 +1,6 @@
 .class public Lcom/alipay/sdk/m/y/d;
 .super Lcom/alipay/sdk/m/y/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LF5/n;
@@ -21,12 +21,12 @@
 
 .field public i:Lcom/alipay/sdk/m/y/e;
 
-.field public final j:LA0/C;
+.field public final j:Lj8/c;
 
 
 # direct methods
 .method public constructor <init>(Lcom/alipay/sdk/app/H5PayActivity;LB5/b;Ljava/lang/String;)V
-    .locals 1
+    .locals 2
 
     .line 1
     invoke-direct {p0, p1, p3}, Lcom/alipay/sdk/m/y/c;-><init>(Lcom/alipay/sdk/app/H5PayActivity;Ljava/lang/String;)V
@@ -63,149 +63,152 @@
 
     .line 16
     .line 17
-    new-instance p3, LA0/C;
+    new-instance p3, Lj8/c;
 
     .line 18
     .line 19
-    const/4 v0, 0x2
+    const/4 v0, 0x6
 
     .line 20
-    invoke-direct {p3, v0}, LA0/C;-><init>(I)V
+    const/4 v1, 0x0
 
     .line 21
+    invoke-direct {p3, v0, v1}, Lj8/c;-><init>(IZ)V
+
     .line 22
     .line 23
+    .line 24
     new-instance v0, Ljava/util/Stack;
 
-    .line 24
     .line 25
+    .line 26
     invoke-direct {v0}, Ljava/util/Stack;-><init>()V
 
-    .line 26
     .line 27
     .line 28
-    iput-object v0, p3, LA0/C;->b:Ljava/lang/Object;
-
     .line 29
-    .line 30
-    iput-object p3, p0, Lcom/alipay/sdk/m/y/d;->j:LA0/C;
+    iput-object v0, p3, Lj8/c;->b:Ljava/lang/Object;
 
+    .line 30
     .line 31
+    iput-object p3, p0, Lcom/alipay/sdk/m/y/d;->j:Lj8/c;
+
     .line 32
+    .line 33
     iput-object p2, p0, Lcom/alipay/sdk/m/y/d;->g:LB5/b;
 
-    .line 33
     .line 34
+    .line 35
     monitor-enter p0
 
-    .line 35
+    .line 36
     :try_start_0
     new-instance p2, LF5/m;
 
-    .line 36
     .line 37
+    .line 38
     invoke-virtual {p0}, Lcom/alipay/sdk/m/y/c;->a()Z
 
-    .line 38
     .line 39
     .line 40
+    .line 41
     move-result p3
 
-    .line 41
+    .line 42
     xor-int/2addr p3, p1
 
-    .line 42
+    .line 43
     invoke-virtual {p0}, Lcom/alipay/sdk/m/y/c;->a()Z
 
-    .line 43
     .line 44
     .line 45
+    .line 46
     move-result v0
 
-    .line 46
+    .line 47
     xor-int/2addr p1, v0
 
-    .line 47
+    .line 48
     invoke-direct {p2, p3, p1}, LF5/m;-><init>(ZZ)V
 
-    .line 48
     .line 49
     .line 50
+    .line 51
     new-instance p1, Lcom/alipay/sdk/m/y/e;
 
-    .line 51
     .line 52
+    .line 53
     iget-object p3, p0, Lcom/alipay/sdk/m/y/c;->a:Lcom/alipay/sdk/app/H5PayActivity;
 
-    .line 53
     .line 54
+    .line 55
     invoke-direct {p1, p3, p2}, Lcom/alipay/sdk/m/y/e;-><init>(Lcom/alipay/sdk/app/H5PayActivity;LF5/m;)V
 
-    .line 55
     .line 56
     .line 57
+    .line 58
     iput-object p1, p0, Lcom/alipay/sdk/m/y/d;->i:Lcom/alipay/sdk/m/y/e;
 
-    .line 58
     .line 59
+    .line 60
     invoke-virtual {p1, p0}, Lcom/alipay/sdk/m/y/e;->setChromeProxy(LF5/n;)V
 
-    .line 60
     .line 61
     .line 62
+    .line 63
     iget-object p1, p0, Lcom/alipay/sdk/m/y/d;->i:Lcom/alipay/sdk/m/y/e;
 
-    .line 63
     .line 64
+    .line 65
     invoke-virtual {p1, p0}, Lcom/alipay/sdk/m/y/e;->setWebClientProxy(LF5/o;)V
 
-    .line 65
     .line 66
     .line 67
+    .line 68
     iget-object p1, p0, Lcom/alipay/sdk/m/y/d;->i:Lcom/alipay/sdk/m/y/e;
 
-    .line 68
     .line 69
+    .line 70
     invoke-virtual {p1, p0}, Lcom/alipay/sdk/m/y/e;->setWebEventProxy(LF5/p;)V
 
-    .line 70
     .line 71
     .line 72
+    .line 73
     iget-object p1, p0, Lcom/alipay/sdk/m/y/d;->i:Lcom/alipay/sdk/m/y/e;
 
-    .line 73
     .line 74
+    .line 75
     invoke-virtual {p0, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 75
     .line 76
     .line 77
+    .line 78
     monitor-exit p0
 
-    .line 78
+    .line 79
     return-void
 
-    .line 79
+    .line 80
     :catchall_0
     move-exception p1
 
-    .line 80
+    .line 81
     :try_start_1
     monitor-exit p0
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 81
+    .line 82
     throw p1
 
-    .line 82
+    .line 83
     :catch_0
     monitor-exit p0
 
-    .line 83
+    .line 84
     return-void
 .end method
 
@@ -843,7 +846,7 @@
     move-result-object p2
 
     .line 248
-    sput-object p2, Lm5/b;->b:Ljava/lang/String;
+    sput-object p2, LQf/d;->b:Ljava/lang/String;
 
     .line 249
     .line 250
@@ -923,7 +926,7 @@
 
     .line 287
     .line 288
-    invoke-static {v2, v0}, LU3/f;->p(LB5/b;Ljava/lang/String;)Z
+    invoke-static {v2, v0}, Li1/c;->k(LB5/b;Ljava/lang/String;)Z
 
     .line 289
     .line 290
@@ -947,7 +950,7 @@
 
     .line 299
     .line 300
-    invoke-static {p2, p3, v1, v0}, Lm5/e;->w(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, p3, v1, v0}, Lm5/f;->q(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 301
     .line 302
@@ -1075,283 +1078,283 @@
 
     .line 362
     .line 363
-    new-instance v4, Lt8/a;
+    new-instance v4, Lc5/a;
 
     .line 364
     .line 365
-    const/4 v5, 0x2
+    invoke-direct {v4, p3, v0}, Lc5/a;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 366
-    invoke-direct {v4, v5, p3, v0}, Lt8/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
     .line 367
     .line 368
-    .line 369
     const-string p3, "biz"
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
+    .line 369
     .line 370
-    .line 371
     :try_start_4
     const-string v0, "TbStart"
 
+    .line 371
     .line 372
-    .line 373
-    invoke-static {v3, v0}, Lm5/e;->r(LB5/b;Ljava/lang/String;)V
+    invoke-static {v3, v0}, Lm5/f;->j(LB5/b;Ljava/lang/String;)V
 
+    .line 373
     .line 374
     .line 375
-    .line 376
     new-instance v0, Landroid/content/Intent;
 
+    .line 376
     .line 377
-    .line 378
     invoke-static {v2}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
 
+    .line 378
     .line 379
     .line 380
-    .line 381
     move-result-object v2
 
-    .line 382
+    .line 381
     invoke-direct {v0, v1, v2}, Landroid/content/Intent;-><init>(Ljava/lang/String;Landroid/net/Uri;)V
 
+    .line 382
     .line 383
     .line 384
-    .line 385
     const/16 v1, 0x3f2
 
+    .line 385
     .line 386
-    .line 387
     invoke-virtual {p2, v0, v1}, Landroid/app/Activity;->startActivityForResult(Landroid/content/Intent;I)V
 
+    .line 387
     .line 388
     .line 389
-    .line 390
-    sput-object v4, Lm5/c;->b:Lt8/a;
+    sput-object v4, LQf/l;->a:Lc5/a;
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_2
 
+    .line 390
     .line 391
-    .line 392
     goto :goto_2
 
-    .line 393
+    .line 392
     :catchall_2
     move-exception p2
 
-    .line 394
+    .line 393
     :try_start_5
     const-string v0, "UNKNOWN_ERROR"
 
+    .line 394
     .line 395
-    .line 396
-    invoke-virtual {v4, v0, v6, v7}, Lt8/a;->p(Ljava/lang/String;Lorg/json/JSONObject;Z)V
+    invoke-virtual {v4, v0, v6, v7}, Lc5/a;->j(Ljava/lang/String;Lorg/json/JSONObject;Z)V
 
+    .line 396
     .line 397
     .line 398
-    .line 399
     const-string v0, "TbActFail"
 
+    .line 399
     .line 400
-    .line 401
-    invoke-static {v3, p3, v0, p2}, Lm5/e;->t(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v3, p3, v0, p2}, Lm5/f;->l(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
+    .line 401
     .line 402
     .line 403
-    .line 404
     goto :goto_2
 
-    .line 405
+    .line 404
     :sswitch_9
     const-string v1, "canUseTaoLogin"
 
+    .line 405
     .line 406
-    .line 407
     invoke-virtual {v2, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
+    .line 407
     .line 408
     .line 409
-    .line 410
     move-result v1
 
-    .line 411
+    .line 410
     if-eqz v1, :cond_7
 
+    .line 411
     .line 412
-    .line 413
     invoke-virtual {v0}, Lcom/alipay/sdk/m/y/e;->getUrl()Ljava/lang/String;
 
+    .line 413
     .line 414
     .line 415
-    .line 416
     move-result-object v0
 
-    .line 417
+    .line 416
     iget-object v1, p0, Lcom/alipay/sdk/m/y/d;->g:LB5/b;
 
+    .line 417
     .line 418
-    .line 419
-    invoke-static {v1, v0}, LU3/f;->p(LB5/b;Ljava/lang/String;)Z
+    invoke-static {v1, v0}, Li1/c;->k(LB5/b;Ljava/lang/String;)Z
 
+    .line 419
     .line 420
     .line 421
-    .line 422
     move-result v1
 
-    .line 423
+    .line 422
     if-nez v1, :cond_6
 
+    .line 423
     .line 424
-    .line 425
     iget-object p2, p0, Lcom/alipay/sdk/m/y/d;->g:LB5/b;
 
+    .line 425
     .line 426
-    .line 427
     const-string p3, "biz"
 
+    .line 427
     .line 428
-    .line 429
     const-string v1, "jsUrlErr"
 
+    .line 429
     .line 430
-    .line 431
-    invoke-static {p2, p3, v1, v0}, Lm5/e;->w(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, p3, v1, v0}, Lm5/f;->q(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
+    .line 431
     .line 432
     .line 433
-    .line 434
     goto :goto_2
 
-    .line 435
+    .line 434
     :cond_6
     new-instance v0, Lorg/json/JSONObject;
 
+    .line 435
     .line 436
-    .line 437
     invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
 
+    .line 437
     .line 438
     .line 439
-    .line 440
     iget-object v1, p0, Lcom/alipay/sdk/m/y/d;->g:LB5/b;
 
+    .line 440
     .line 441
-    .line 442
     new-instance v2, Lq5/b;
 
+    .line 442
     .line 443
-    .line 444
     const-string v3, "com.taobao.taobao"
 
+    .line 444
     .line 445
-    .line 446
     const-string v4, ""
 
+    .line 446
     .line 447
-    .line 448
     invoke-direct {v2, v3, v7, v4}, Lq5/b;-><init>(Ljava/lang/String;ILjava/lang/String;)V
 
+    .line 448
     .line 449
     .line 450
-    .line 451
     invoke-static {v2}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
 
+    .line 451
     .line 452
     .line 453
-    .line 454
     move-result-object v2
 
-    .line 455
-    invoke-static {v1, p2, v2, v7}, LU3/f;->o(LB5/b;Landroid/content/Context;Ljava/util/List;Z)Z
+    .line 454
+    invoke-static {v1, p2, v2, v7}, Li1/c;->j(LB5/b;Landroid/content/Context;Ljava/util/List;Z)Z
 
+    .line 455
     .line 456
     .line 457
-    .line 458
     move-result p2
 
-    .line 459
+    .line 458
     const-string v1, "enabled"
 
+    .line 459
     .line 460
-    .line 461
     invoke-virtual {v0, v1, p2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Z)Lorg/json/JSONObject;
 
+    .line 461
     .line 462
     .line 463
-    .line 464
     iget-object v1, p0, Lcom/alipay/sdk/m/y/d;->g:LB5/b;
 
+    .line 464
     .line 465
-    .line 466
     const-string v2, "biz"
 
+    .line 466
     .line 467
-    .line 468
     const-string v3, "TbChk"
 
+    .line 468
     .line 469
-    .line 470
     invoke-static {p2}, Ljava/lang/String;->valueOf(Z)Ljava/lang/String;
 
+    .line 470
     .line 471
     .line 472
-    .line 473
     move-result-object p2
 
-    .line 474
-    invoke-static {v1, v2, v3, p2}, Lm5/e;->s(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .line 473
+    invoke-static {v1, v2, v3, p2}, Lm5/f;->k(LB5/b;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
+    .line 474
     .line 475
     .line 476
-    .line 477
     invoke-virtual {p3, v0}, LF0/T;->a(Lorg/json/JSONObject;)V
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_1
 
+    .line 477
     .line 478
     .line 479
-    .line 480
     goto :goto_2
 
-    .line 481
+    .line 480
     :goto_1
     :try_start_6
     iget-object p3, p0, Lcom/alipay/sdk/m/y/d;->g:LB5/b;
 
+    .line 481
     .line 482
-    .line 483
     const-string v0, "jInfoErr"
 
+    .line 483
     .line 484
-    .line 485
-    invoke-static {p3, v0, p2, p1}, Lm5/e;->u(LB5/b;Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;)V
+    invoke-static {p3, v0, p2, p1}, Lm5/f;->m(LB5/b;Ljava/lang/String;Ljava/lang/Throwable;Ljava/lang/String;)V
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_3
 
+    .line 485
     .line 486
     .line 487
-    .line 488
     :cond_7
     :goto_2
     monitor-exit p0
 
-    .line 489
+    .line 488
     return-void
 
-    .line 490
+    .line 489
     :catchall_3
     move-exception p1
 
-    .line 491
+    .line 490
     :try_start_7
     monitor-exit p0
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_3
 
-    .line 492
+    .line 491
     throw p1
+
+    .line 492
+    nop
 
     .line 493
     :sswitch_data_0
@@ -1377,7 +1380,7 @@
 
     .line 2
     :try_start_0
-    sput-boolean p1, Lm5/b;->a:Z
+    sput-boolean p1, LQf/d;->a:Z
 
     .line 3
     .line 4
@@ -1533,7 +1536,7 @@
 
     .line 54
     .line 55
-    invoke-static {v2, v1, v3}, Lm5/b;->d(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2, v1, v3}, LQf/d;->f(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 56
     .line 57
@@ -1541,7 +1544,7 @@
     move-result-object v1
 
     .line 59
-    sput-object v1, Lm5/b;->b:Ljava/lang/String;
+    sput-object v1, LQf/d;->b:Ljava/lang/String;
 
     .line 60
     .line 61
@@ -1561,7 +1564,7 @@
 
     .line 67
     :cond_2
-    invoke-static {}, Lm5/b;->c()Ljava/lang/String;
+    invoke-static {}, LQf/d;->e()Ljava/lang/String;
 
     .line 68
     .line 69
@@ -1569,7 +1572,7 @@
     move-result-object v1
 
     .line 71
-    sput-object v1, Lm5/b;->b:Ljava/lang/String;
+    sput-object v1, LQf/d;->b:Ljava/lang/String;
 
     .line 72
     .line 73
@@ -1650,7 +1653,7 @@
 
     .line 3
     .line 4
-    invoke-static {v0, p1}, LU3/f;->v(LB5/b;Ljava/lang/String;)Ljava/util/HashMap;
+    invoke-static {v0, p1}, Li1/c;->n(LB5/b;Ljava/lang/String;)Ljava/util/HashMap;
 
     .line 5
     .line 6
@@ -2001,7 +2004,7 @@
 
     .line 174
     .line 175
-    sput-object p1, Lm5/b;->b:Ljava/lang/String;
+    sput-object p1, LQf/d;->b:Ljava/lang/String;
 
     .line 176
     .line 177
@@ -2217,11 +2220,11 @@
 
     .line 58
     .line 59
-    iget-object p2, p0, Lcom/alipay/sdk/m/y/d;->j:LA0/C;
+    iget-object p2, p0, Lcom/alipay/sdk/m/y/d;->j:Lj8/c;
 
     .line 60
     .line 61
-    iget-object p2, p2, LA0/C;->b:Ljava/lang/Object;
+    iget-object p2, p2, Lj8/c;->b:Ljava/lang/Object;
 
     .line 62
     .line 63
@@ -2360,11 +2363,11 @@
 
     .line 2
     :try_start_0
-    iget-object v0, p0, Lcom/alipay/sdk/m/y/d;->j:LA0/C;
+    iget-object v0, p0, Lcom/alipay/sdk/m/y/d;->j:Lj8/c;
 
     .line 3
     .line 4
-    iget-object v0, v0, LA0/C;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lj8/c;->b:Ljava/lang/Object;
 
     .line 5
     .line 6
@@ -2415,11 +2418,11 @@
 
     .line 26
     .line 27
-    iget-object v1, p0, Lcom/alipay/sdk/m/y/d;->j:LA0/C;
+    iget-object v1, p0, Lcom/alipay/sdk/m/y/d;->j:Lj8/c;
 
     .line 28
     .line 29
-    iget-object v1, v1, LA0/C;->b:Ljava/lang/Object;
+    iget-object v1, v1, Lj8/c;->b:Ljava/lang/Object;
 
     .line 30
     .line 31
@@ -2682,7 +2685,7 @@
 
     .line 20
     :cond_0
-    iget-object v0, p0, Lcom/alipay/sdk/m/y/d;->j:LA0/C;
+    iget-object v0, p0, Lcom/alipay/sdk/m/y/d;->j:Lj8/c;
 
     .line 21
     .line 22
@@ -2690,7 +2693,7 @@
 
     .line 23
     .line 24
-    iget-object v0, v0, LA0/C;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lj8/c;->b:Ljava/lang/Object;
 
     .line 25
     .line 26

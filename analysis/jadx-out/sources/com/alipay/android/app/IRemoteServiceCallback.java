@@ -8,7 +8,7 @@ import android.os.Parcel;
 import android.os.RemoteException;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface IRemoteServiceCallback extends IInterface {
     int getVersion() throws RemoteException;
@@ -19,9 +19,9 @@ public interface IRemoteServiceCallback extends IInterface {
 
     void r03(String str, String str2, Map map) throws RemoteException;
 
-    void startActivity(String str, String str2, int i10, Bundle bundle) throws RemoteException;
+    void startActivity(String str, String str2, int i7, Bundle bundle) throws RemoteException;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class Stub extends Binder implements IRemoteServiceCallback {
         private static final String DESCRIPTOR = "com.alipay.android.app.IRemoteServiceCallback";
         public static final int TRANSACTION_getVersion = 4;
@@ -43,38 +43,38 @@ public interface IRemoteServiceCallback extends IInterface {
                 return (IRemoteServiceCallback) iInterfaceQueryLocalInterface;
             }
             b bVar = new b();
-            bVar.f22882a = iBinder;
+            bVar.f22112a = iBinder;
             return bVar;
         }
 
         @Override // android.os.Binder
-        public boolean onTransact(int i10, Parcel parcel, Parcel parcel2, int i11) throws RemoteException {
-            if (i10 == 1598968902) {
+        public boolean onTransact(int i7, Parcel parcel, Parcel parcel2, int i10) throws RemoteException {
+            if (i7 == 1598968902) {
                 parcel2.writeString(DESCRIPTOR);
                 return true;
             }
-            if (i10 == 1) {
+            if (i7 == 1) {
                 parcel.enforceInterface(DESCRIPTOR);
                 startActivity(parcel.readString(), parcel.readString(), parcel.readInt(), parcel.readInt() != 0 ? (Bundle) Bundle.CREATOR.createFromParcel(parcel) : null);
                 parcel2.writeNoException();
                 return true;
             }
-            if (i10 == 2) {
+            if (i7 == 2) {
                 parcel.enforceInterface(DESCRIPTOR);
                 payEnd(parcel.readInt() != 0, parcel.readString());
                 parcel2.writeNoException();
                 return true;
             }
-            if (i10 == 3) {
+            if (i7 == 3) {
                 parcel.enforceInterface(DESCRIPTOR);
                 boolean zIsHideLoadingScreen = isHideLoadingScreen();
                 parcel2.writeNoException();
                 parcel2.writeInt(zIsHideLoadingScreen ? 1 : 0);
                 return true;
             }
-            if (i10 != 4) {
-                if (i10 != 5) {
-                    return super.onTransact(i10, parcel, parcel2, i11);
+            if (i7 != 4) {
+                if (i7 != 5) {
+                    return super.onTransact(i7, parcel, parcel2, i10);
                 }
                 parcel.enforceInterface(DESCRIPTOR);
                 r03(parcel.readString(), parcel.readString(), parcel.readHashMap(getClass().getClassLoader()));

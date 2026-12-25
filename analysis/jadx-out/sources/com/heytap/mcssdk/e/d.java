@@ -6,5 +6,5 @@ import com.heytap.msp.push.mode.BaseMode;
 
 /* JADX INFO: loaded from: classes.dex */
 public interface d<T> {
-    BaseMode a(Context context, int i10, Intent intent);
+    BaseMode a(Context context, int i7, Intent intent);
 }

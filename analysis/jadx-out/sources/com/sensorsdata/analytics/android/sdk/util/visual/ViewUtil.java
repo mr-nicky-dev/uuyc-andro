@@ -1,7 +1,7 @@
 package com.sensorsdata.analytics.android.sdk.util.visual;
 
 import H.b;
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.text.TextUtils;
 import android.util.SparseArray;
 import android.view.View;
@@ -23,7 +23,7 @@ import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ViewUtil {
     private static boolean sHaveCustomRecyclerView = false;
@@ -130,13 +130,13 @@ public class ViewUtil {
 
     public static int getMainWindowCount(View[] viewArr) {
         WindowHelper.init();
-        int i10 = 0;
+        int i7 = 0;
         for (View view : viewArr) {
             if (view != null) {
-                i10 = (WindowHelper.getWindowPrefix(view).equals(WindowHelper.getMainWindowPrefix()) ? 1 : 0) + i10;
+                i7 = (WindowHelper.getWindowPrefix(view).equals(WindowHelper.getMainWindowPrefix()) ? 1 : 0) + i7;
             }
         }
-        return i10;
+        return i7;
     }
 
     /* JADX WARN: Code duplicated, block: B:50:0x020f  */
@@ -145,11 +145,11 @@ public class ViewUtil {
     /* JADX WARN: Code duplicated, block: B:58:0x0227  */
     /* JADX WARN: Code duplicated, block: B:69:0x022a A[EXC_TOP_SPLITTER, SYNTHETIC] */
     /* JADX WARN: Multi-variable type inference failed */
-    public static ViewNode getViewNode(View view, int i10, boolean z) {
+    public static ViewNode getViewNode(View view, int i7, boolean z) {
         String str;
         boolean z2;
         SparseArray<String> sparseArray;
-        int viewPosition = getViewPosition(view, i10);
+        int viewPosition = getViewPosition(view, i7);
         ViewParent parent = view.getParent();
         String str2 = null;
         if (parent == 0) {
@@ -179,7 +179,7 @@ public class ViewUtil {
                 sb3.append("/");
                 sb3.append(canonicalAndCheckCustomView);
                 sb3.append("[-]");
-                AbstractC0978a.w(sb2, "/", canonicalAndCheckCustomView, "[", str2);
+                AbstractC0945a.v(sb2, "/", canonicalAndCheckCustomView, "[", str2);
                 sb2.append("]");
             } else {
                 if (instanceOfSupportSwipeRefreshLayout(view2)) {
@@ -325,8 +325,8 @@ public class ViewUtil {
         }
         ViewGroup viewGroup = (ViewGroup) view2;
         String viewContent = null;
-        for (int i10 = size - 2; i10 >= 0; i10--) {
-            View view3 = (View) arrayList.get(i10);
+        for (int i7 = size - 2; i7 >= 0; i7--) {
+            View view3 = (View) arrayList.get(i7);
             ViewNode viewNode = getViewNode(view3, viewGroup.indexOfChild(view3), z);
             if (viewNode != null) {
                 if (!TextUtils.isEmpty(viewNode.getViewPath()) && viewNode.getViewPath().contains(Constants.ACCEPT_TIME_SEPARATOR_SERVER) && !TextUtils.isEmpty(viewPosition) && (iIndexOf = sb3.indexOf(Constants.ACCEPT_TIME_SEPARATOR_SERVER)) != -1) {
@@ -345,7 +345,7 @@ public class ViewUtil {
         return new ViewNode(view, viewPosition, sb2.toString(), sb3.toString(), viewContent);
     }
 
-    private static int getViewPosition(View view, int i10) {
+    private static int getViewPosition(View view, int i7) {
         int childAdapterPositionInRecyclerView;
         if (view.getParent() != null && (view.getParent() instanceof ViewGroup)) {
             ViewGroup viewGroup = (ViewGroup) view.getParent();
@@ -353,25 +353,25 @@ public class ViewUtil {
                 return getCurrentItem(viewGroup);
             }
             if (viewGroup instanceof AdapterView) {
-                return ((AdapterView) viewGroup).getFirstVisiblePosition() + i10;
+                return ((AdapterView) viewGroup).getFirstVisiblePosition() + i7;
             }
             if (instanceOfRecyclerView(viewGroup) && (childAdapterPositionInRecyclerView = getChildAdapterPositionInRecyclerView(view, viewGroup)) >= 0) {
                 return childAdapterPositionInRecyclerView;
             }
         }
-        return i10;
+        return i7;
     }
 
     private static boolean haveRecyclerView() {
         try {
             try {
-                boolean z = RecyclerView.f20032o1;
+                boolean z = RecyclerView.f20582o1;
                 return true;
             } catch (ClassNotFoundException unused) {
                 return false;
             }
         } catch (ClassNotFoundException unused2) {
-            boolean z2 = RecyclerView.f20032o1;
+            boolean z2 = RecyclerView.f20582o1;
             return true;
         }
     }
@@ -438,8 +438,8 @@ public class ViewUtil {
     }
 
     private static void invalidateViewGroup(ViewGroup viewGroup) {
-        for (int i10 = 0; i10 < viewGroup.getChildCount(); i10++) {
-            View childAt = viewGroup.getChildAt(i10);
+        for (int i7 = 0; i7 < viewGroup.getChildCount(); i7++) {
+            View childAt = viewGroup.getChildAt(i7);
             if (SAViewUtils.isViewSelfVisible(childAt)) {
                 checkAndInvalidate(childAt);
                 if (childAt instanceof ViewGroup) {

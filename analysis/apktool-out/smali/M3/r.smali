@@ -1,106 +1,67 @@
-.class public final synthetic LM3/r;
+.class public abstract LM3/r;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Ln3/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final synthetic a:Landroid/content/Context;
+# static fields
+.field public static final a:Ljava/lang/String;
+
+.field public static final b:[Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Landroid/content/Context;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    iput-object p1, p0, LM3/r;->a:Landroid/content/Context;
+    const-string v0, "WrkDbPathHelper"
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {v0}, LL3/q;->f(Ljava/lang/String;)Ljava/lang/String;
 
     .line 4
     .line 5
     .line 6
-    return-void
-.end method
+    move-result-object v0
 
-
-# virtual methods
-.method public a(Ln3/b;)Ln3/d;
-    .locals 6
-
-    .line 1
-    iget-object v2, p1, Ln3/b;->b:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    iget-object v3, p1, Ln3/b;->c:LD9/L;
-
-    .line 4
-    .line 5
-    const-string p1, "callback"
-
-    .line 6
     .line 7
-    invoke-static {v3, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v1, "tagWithPrefix(\"WrkDbPathHelper\")"
 
     .line 8
     .line 9
-    .line 10
-    if-eqz v2, :cond_0
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 10
     .line 11
     .line 12
-    invoke-virtual {v2}, Ljava/lang/String;->length()I
+    sput-object v0, LM3/r;->a:Ljava/lang/String;
 
     .line 13
     .line 14
-    .line 15
-    move-result p1
+    const-string v0, "-shm"
 
+    .line 15
     .line 16
-    if-eqz p1, :cond_0
+    const-string v1, "-wal"
 
     .line 17
     .line 18
-    new-instance v0, Lo3/g;
+    const-string v2, "-journal"
 
     .line 19
     .line 20
-    iget-object v1, p0, LM3/r;->a:Landroid/content/Context;
+    filled-new-array {v2, v0, v1}, [Ljava/lang/String;
 
     .line 21
     .line 22
-    const/4 v4, 0x1
-
     .line 23
-    move v5, v4
+    move-result-object v0
 
     .line 24
-    invoke-direct/range {v0 .. v5}, Lo3/g;-><init>(Landroid/content/Context;Ljava/lang/String;LD9/L;ZZ)V
+    sput-object v0, LM3/r;->b:[Ljava/lang/String;
 
     .line 25
     .line 26
-    .line 27
-    return-object v0
-
-    .line 28
-    :cond_0
-    new-instance p1, Ljava/lang/IllegalArgumentException;
-
-    .line 29
-    .line 30
-    const-string v0, "Must set a non-null database name to a configuration that uses the no backup directory."
-
-    .line 31
-    .line 32
-    invoke-direct {p1, v0}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 33
-    .line 34
-    .line 35
-    throw p1
+    return-void
 .end method

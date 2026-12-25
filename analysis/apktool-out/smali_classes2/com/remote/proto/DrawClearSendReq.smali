@@ -1,12 +1,12 @@
 .class public final Lcom/remote/proto/DrawClearSendReq;
 .super Lcom/remote/proto/SendRpcRequest;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final n:Ljava/lang/Integer;
+.field public final d:Ljava/lang/Integer;
 
-.field public final o:Lbc/E1;
+.field public final e:Ldc/E1;
 
 
 # direct methods
@@ -14,7 +14,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lbc/E1;->e:Lbc/E1;
+    sget-object v0, Ldc/E1;->e:Ldc/E1;
 
     .line 2
     .line 3
@@ -26,11 +26,11 @@
     .line 5
     .line 6
     .line 7
-    iput-object p1, p0, Lcom/remote/proto/DrawClearSendReq;->n:Ljava/lang/Integer;
+    iput-object p1, p0, Lcom/remote/proto/DrawClearSendReq;->d:Ljava/lang/Integer;
 
     .line 8
     .line 9
-    iput-object v0, p0, Lcom/remote/proto/DrawClearSendReq;->o:Lbc/E1;
+    iput-object v0, p0, Lcom/remote/proto/DrawClearSendReq;->e:Ldc/E1;
 
     .line 10
     .line 11
@@ -39,7 +39,7 @@
 
 
 # virtual methods
-.method public final Q()Lbc/i6;
+.method public final K0()Ldc/i6;
     .locals 26
 
     .line 1
@@ -47,34 +47,34 @@
 
     .line 2
     .line 3
-    new-instance v1, Lbc/i6;
+    new-instance v1, Ldc/i6;
 
     .line 4
     .line 5
-    new-instance v2, Lbc/M1;
+    new-instance v2, Ldc/M1;
 
     .line 6
     .line 7
-    new-instance v3, Lbc/G1;
+    new-instance v3, Ldc/G1;
 
     .line 8
     .line 9
-    sget-object v4, LUf/m;->d:LUf/m;
+    sget-object v4, LWf/m;->d:LWf/m;
 
     .line 10
     .line 11
-    iget-object v5, v0, Lcom/remote/proto/DrawClearSendReq;->o:Lbc/E1;
+    iget-object v5, v0, Lcom/remote/proto/DrawClearSendReq;->e:Ldc/E1;
 
     .line 12
     .line 13
     const/4 v6, 0x0
 
     .line 14
-    iget-object v7, v0, Lcom/remote/proto/DrawClearSendReq;->n:Ljava/lang/Integer;
+    iget-object v7, v0, Lcom/remote/proto/DrawClearSendReq;->d:Ljava/lang/Integer;
 
     .line 15
     .line 16
-    invoke-direct {v3, v5, v6, v7, v4}, Lbc/G1;-><init>(Lbc/E1;ILjava/lang/Integer;LUf/m;)V
+    invoke-direct {v3, v5, v6, v7, v4}, Ldc/G1;-><init>(Ldc/E1;ILjava/lang/Integer;LWf/m;)V
 
     .line 17
     .line 18
@@ -86,7 +86,7 @@
     const/4 v5, 0x0
 
     .line 22
-    invoke-direct {v2, v5, v3, v5, v4}, Lbc/M1;-><init>(Lbc/Q1;Lbc/G1;Lbc/U1;I)V
+    invoke-direct {v2, v5, v3, v5, v4}, Ldc/M1;-><init>(Ldc/Q1;Ldc/G1;Ldc/U1;I)V
 
     .line 23
     .line 24
@@ -171,7 +171,7 @@
 
     .line 58
     .line 59
-    invoke-direct/range {v1 .. v25}, Lbc/i6;-><init>(Lbc/D;Lbc/O4;Lbc/o3;Lbc/M0;Lbc/Q7;Lbc/y5;Lbc/W4;Lbc/s7;Lbc/W6;Lbc/I7;Lbc/y6;Lbc/s5;Lbc/e5;Lbc/w7;Lbc/e2;Lbc/M1;Lbc/J;Lbc/M5;Lbc/A7;Lbc/o5;Lbc/q1;Lbc/Q3;II)V
+    invoke-direct/range {v1 .. v25}, Ldc/i6;-><init>(Ldc/D;Ldc/O4;Ldc/o3;Ldc/M0;Ldc/Q7;Ldc/y5;Ldc/W4;Ldc/s7;Ldc/W6;Ldc/I7;Ldc/y6;Ldc/s5;Ldc/e5;Ldc/w7;Ldc/e2;Ldc/M1;Ldc/J;Ldc/M5;Ldc/A7;Ldc/o5;Ldc/q1;Ldc/Q3;II)V
 
     .line 60
     .line 61
@@ -179,7 +179,7 @@
     return-object v1
 .end method
 
-.method public final S(Lic/f;)Z
+.method public final M0(Lkc/f;)Z
     .locals 1
 
     .line 1
@@ -187,7 +187,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5

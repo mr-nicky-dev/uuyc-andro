@@ -1,32 +1,33 @@
 package R;
 
-import B.S;
+import B.Q;
 import android.animation.ValueAnimator;
 import androidx.camera.view.ScreenFlashView;
+import androidx.leanback.widget.AbstractC1210f0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class m implements S {
+public final class m implements Q {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public ValueAnimator f12371a;
+    public ValueAnimator f12398a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ ScreenFlashView f12372b;
+    public final /* synthetic */ ScreenFlashView f12399b;
 
     public m(ScreenFlashView screenFlashView) {
-        this.f12372b = screenFlashView;
+        this.f12399b = screenFlashView;
     }
 
-    @Override // B.S
+    @Override // B.Q
     public final void clear() {
-        Y4.b.n("ScreenFlashView", "ScreenFlash#clearScreenFlashUi");
-        ValueAnimator valueAnimator = this.f12371a;
+        AbstractC1210f0.n("ScreenFlashView", "ScreenFlash#clearScreenFlashUi");
+        ValueAnimator valueAnimator = this.f12398a;
         if (valueAnimator != null) {
             valueAnimator.cancel();
-            this.f12371a = null;
+            this.f12398a = null;
         }
-        ScreenFlashView screenFlashView = this.f12372b;
+        ScreenFlashView screenFlashView = this.f12399b;
         screenFlashView.setAlpha(0.0f);
         screenFlashView.setBrightness(0.0f);
     }

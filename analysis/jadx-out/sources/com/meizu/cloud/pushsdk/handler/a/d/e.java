@@ -5,7 +5,7 @@ import android.content.Intent;
 import com.meizu.cloud.pushinternal.DebugLogger;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 import com.meizu.cloud.pushsdk.handler.MessageV3;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes.dex */
 public class e extends com.meizu.cloud.pushsdk.handler.a.a<com.meizu.cloud.pushsdk.handler.a.c.c> {
@@ -29,7 +29,7 @@ public class e extends com.meizu.cloud.pushsdk.handler.a.a<com.meizu.cloud.pushs
         String stringExtra6 = intent.getStringExtra(PushConstants.MZ_PUSH_NOTIFICATION_STATE_MESSAGE);
         boolean booleanExtra = intent.getBooleanExtra(PushConstants.MZ_PUSH_WHITE_LIST, false);
         long longExtra = intent.getLongExtra(PushConstants.MZ_PUSH_DELAYED_REPORT_MILLIS, 0L);
-        StringBuilder sbI = AbstractC2594p.i("current taskId ", stringExtra2, " seqId ", stringExtra3, " deviceId ");
+        StringBuilder sbI = AbstractC2552p.i("current taskId ", stringExtra2, " seqId ", stringExtra3, " deviceId ");
         sbI.append(stringExtra4);
         sbI.append(" packageName ");
         sbI.append(stringExtra);

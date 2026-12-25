@@ -11,7 +11,7 @@ import com.huawei.hms.support.log.HMSLog;
 import java.lang.ref.WeakReference;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class HmsClient extends BaseHmsClient implements AnyClient {
     public HmsClient(Context context, ClientSettings clientSettings, BaseHmsClient.OnConnectionFailedListener onConnectionFailedListener, BaseHmsClient.ConnectionCallbacks connectionCallbacks) {
@@ -56,22 +56,22 @@ public abstract class HmsClient extends BaseHmsClient implements AnyClient {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a implements BaseAdapter.BaseCallBack {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private final AnyClient.CallBack f25782a;
+        private final AnyClient.CallBack f25014a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final WeakReference<HmsClient> f25783b;
+        private final WeakReference<HmsClient> f25015b;
 
         public a(HmsClient hmsClient, AnyClient.CallBack callBack) {
-            this.f25782a = callBack;
-            this.f25783b = new WeakReference<>(hmsClient);
+            this.f25014a = callBack;
+            this.f25015b = new WeakReference<>(hmsClient);
         }
 
         private void a(String str) {
-            HmsClient hmsClient = this.f25783b.get();
+            HmsClient hmsClient = this.f25015b.get();
             if (hmsClient != null) {
                 hmsClient.updateSessionId(str);
             }
@@ -88,36 +88,36 @@ public abstract class HmsClient extends BaseHmsClient implements AnyClient {
 
         @Override // com.huawei.hms.adapter.BaseAdapter.BaseCallBack
         public void onError(String str) {
-            if (this.f25782a == null) {
+            if (this.f25014a == null) {
                 return;
             }
             ResponseWrap responseWrap = new ResponseWrap(new ResponseHeader());
             if (!responseWrap.fromJson(str)) {
-                this.f25782a.onCallback(new ResponseHeader(1, CommonCode.ErrorCode.ARGUMENTS_INVALID, "response header json error"), new JSONObject().toString());
+                this.f25014a.onCallback(new ResponseHeader(1, CommonCode.ErrorCode.ARGUMENTS_INVALID, "response header json error"), new JSONObject().toString());
                 return;
             }
             HMSLog.i("HmsClient", "receive msg " + responseWrap);
             ResponseHeader responseHeader = responseWrap.getResponseHeader();
             a(responseHeader.getSessionId());
-            this.f25782a.onCallback(responseHeader, responseWrap.getBody());
+            this.f25014a.onCallback(responseHeader, responseWrap.getBody());
         }
 
         private void a(String str, String str2) {
-            if (this.f25782a == null) {
+            if (this.f25014a == null) {
                 return;
             }
             ResponseHeader responseHeader = new ResponseHeader();
             if (responseHeader.fromJson(str)) {
                 HMSLog.i("HmsClient", "receive msg " + responseHeader);
                 a(responseHeader.getSessionId());
-                this.f25782a.onCallback(responseHeader, str2);
+                this.f25014a.onCallback(responseHeader, str2);
                 return;
             }
-            this.f25782a.onCallback(new ResponseHeader(1, CommonCode.ErrorCode.ARGUMENTS_INVALID, "response header json error"), new JSONObject().toString());
+            this.f25014a.onCallback(new ResponseHeader(1, CommonCode.ErrorCode.ARGUMENTS_INVALID, "response header json error"), new JSONObject().toString());
         }
 
         private void a(String str, String str2, Parcelable parcelable) {
-            if (this.f25782a == null) {
+            if (this.f25014a == null) {
                 return;
             }
             ResponseHeader responseHeader = new ResponseHeader();
@@ -125,10 +125,10 @@ public abstract class HmsClient extends BaseHmsClient implements AnyClient {
                 responseHeader.setParcelable(parcelable);
                 HMSLog.i("HmsClient", "receive msg " + responseHeader);
                 a(responseHeader.getSessionId());
-                this.f25782a.onCallback(responseHeader, str2);
+                this.f25014a.onCallback(responseHeader, str2);
                 return;
             }
-            this.f25782a.onCallback(new ResponseHeader(1, CommonCode.ErrorCode.ARGUMENTS_INVALID, "response header json error"), new JSONObject().toString());
+            this.f25014a.onCallback(new ResponseHeader(1, CommonCode.ErrorCode.ARGUMENTS_INVALID, "response header json error"), new JSONObject().toString());
         }
     }
 }

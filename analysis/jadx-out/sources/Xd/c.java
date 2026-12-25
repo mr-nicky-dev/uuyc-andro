@@ -1,35 +1,44 @@
 package Xd;
 
-/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+import android.view.View;
+import android.widget.ImageView;
+import android.widget.TextView;
+import androidx.constraintlayout.widget.Group;
+import com.remote.widget.view.RoundCornerConstraintLayout;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class c {
+public final class c implements p319w3.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final c f15828a;
+    public final RoundCornerConstraintLayout f15813a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final c f15829b;
+    public final TextView f15814b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final /* synthetic */ c[] f15830c;
+    public final ImageView f15815c;
 
-    static {
-        c cVar = new c("SHORT", 0);
-        f15828a = cVar;
-        c cVar2 = new c("LONG", 1);
-        f15829b = cVar2;
-        c[] cVarArr = {cVar, cVar2};
-        f15830c = cVarArr;
-        D5.a.A(cVarArr);
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final Group f15816d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final TextView f15817e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final TextView f15818f;
+
+    public c(RoundCornerConstraintLayout roundCornerConstraintLayout, TextView textView, ImageView imageView, Group group, TextView textView2, TextView textView3) {
+        this.f15813a = roundCornerConstraintLayout;
+        this.f15814b = textView;
+        this.f15815c = imageView;
+        this.f15816d = group;
+        this.f15817e = textView2;
+        this.f15818f = textView3;
     }
 
-    public static c valueOf(String str) {
-        return (c) Enum.valueOf(c.class, str);
-    }
-
-    public static c[] values() {
-        return (c[]) f15830c.clone();
+    @Override // p319w3.a
+    public final View getRoot() {
+        return this.f15813a;
     }
 }

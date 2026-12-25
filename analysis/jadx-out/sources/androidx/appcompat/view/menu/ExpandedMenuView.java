@@ -7,44 +7,44 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.widget.AdapterView;
 import android.widget.ListView;
-import p188n.k;
-import p188n.l;
-import p188n.n;
-import p188n.x;
-import p239q5.d;
+import p190n.k;
+import p190n.l;
+import p190n.n;
+import p190n.x;
+import p237q5.d;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ExpandedMenuView extends ListView implements k, x, AdapterView.OnItemClickListener {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final int[] f17681b = {R.attr.background, R.attr.divider};
+    public static final int[] f18221b = {R.attr.background, R.attr.divider};
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public l f17682a;
+    public l f18222a;
 
     public ExpandedMenuView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         setOnItemClickListener(this);
-        d dVarR = d.r(context, attributeSet, f17681b, R.attr.listViewStyle);
-        TypedArray typedArray = (TypedArray) dVarR.f43497c;
+        d dVarQ = d.q(context, attributeSet, f18221b, R.attr.listViewStyle);
+        TypedArray typedArray = (TypedArray) dVarQ.f43969b;
         if (typedArray.hasValue(0)) {
-            setBackgroundDrawable(dVarR.m(0));
+            setBackgroundDrawable(dVarQ.l(0));
         }
         if (typedArray.hasValue(1)) {
-            setDivider(dVarR.m(1));
+            setDivider(dVarQ.l(1));
         }
-        dVarR.u();
+        dVarQ.s();
     }
 
-    @Override // p188n.x
+    @Override // p190n.x
     public final void b(l lVar) {
-        this.f17682a = lVar;
+        this.f18222a = lVar;
     }
 
-    @Override // p188n.k
+    @Override // p190n.k
     public final boolean c(n nVar) {
-        return this.f17682a.q(nVar, null, 0);
+        return this.f18222a.q(nVar, null, 0);
     }
 
     public int getWindowAnimations() {
@@ -58,7 +58,7 @@ public final class ExpandedMenuView extends ListView implements k, x, AdapterVie
     }
 
     @Override // android.widget.AdapterView.OnItemClickListener
-    public final void onItemClick(AdapterView adapterView, View view, int i10, long j) {
-        c((n) getAdapter().getItem(i10));
+    public final void onItemClick(AdapterView adapterView, View view, int i7, long j) {
+        c((n) getAdapter().getItem(i7));
     }
 }

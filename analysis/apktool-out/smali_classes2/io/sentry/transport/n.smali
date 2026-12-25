@@ -1,6 +1,6 @@
 .class public final Lio/sentry/transport/n;
 .super Ljava/util/concurrent/ThreadPoolExecutor;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/AutoCloseable;
@@ -15,7 +15,7 @@
 
 .field public final d:Lio/sentry/H1;
 
-.field public final e:Lt8/b;
+.field public final e:LI4/d;
 
 
 # direct methods
@@ -67,20 +67,20 @@
 
     .line 20
     .line 21
-    new-instance p2, Lt8/b;
+    new-instance p2, LI4/d;
 
     .line 22
     .line 23
-    const/16 p3, 0x16
+    const/16 p3, 0x10
 
     .line 24
     .line 25
-    invoke-direct {p2, p3}, Lt8/b;-><init>(I)V
+    invoke-direct {p2, p3}, LI4/d;-><init>(I)V
 
     .line 26
     .line 27
     .line 28
-    iput-object p2, v0, Lio/sentry/transport/n;->e:Lt8/b;
+    iput-object p2, v0, Lio/sentry/transport/n;->e:LI4/d;
 
     .line 29
     .line 30
@@ -105,7 +105,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lio/sentry/transport/n;->e:Lt8/b;
+    iget-object v0, p0, Lio/sentry/transport/n;->e:LI4/d;
 
     .line 2
     .line 3
@@ -120,7 +120,7 @@
     .line 5
     .line 6
     .line 7
-    iget-object p1, v0, Lt8/b;->a:Ljava/lang/Object;
+    iget-object p1, v0, LI4/d;->b:Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -144,7 +144,7 @@
     move-exception p1
 
     .line 18
-    iget-object p2, v0, Lt8/b;->a:Ljava/lang/Object;
+    iget-object p2, v0, LI4/d;->b:Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -275,11 +275,11 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lio/sentry/transport/n;->e:Lt8/b;
+    iget-object v0, p0, Lio/sentry/transport/n;->e:LI4/d;
 
     .line 2
     .line 3
-    iget-object v1, v0, Lt8/b;->a:Ljava/lang/Object;
+    iget-object v1, v0, LI4/d;->b:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -303,7 +303,7 @@
 
     .line 14
     .line 15
-    iget-object v0, v0, Lt8/b;->a:Ljava/lang/Object;
+    iget-object v0, v0, LI4/d;->b:Ljava/lang/Object;
 
     .line 16
     .line 17
@@ -332,7 +332,7 @@
 
     .line 28
     .line 29
-    invoke-interface {p1}, Lio/sentry/H1;->c()Lio/sentry/G1;
+    invoke-interface {p1}, Lio/sentry/H1;->b()Lio/sentry/G1;
 
     .line 30
     .line 31
@@ -363,7 +363,7 @@
 
     .line 43
     .line 44
-    invoke-interface {v1, p1, v2, v0}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, p1, v2, v0}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 45
     .line 46

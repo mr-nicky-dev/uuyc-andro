@@ -1,5 +1,5 @@
 .class public final Lm3/a;
-.super LEe/c;
+.super LGe/c;
 
 
 # instance fields
@@ -7,19 +7,19 @@
 
 .field public b:I
 
-.field public final synthetic c:LB9/Q0;
+.field public final synthetic c:LC0/U;
 
 
 # direct methods
-.method public constructor <init>(LB9/Q0;LCe/d;)V
+.method public constructor <init>(LC0/U;LEe/e;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lm3/a;->c:LB9/Q0;
+    iput-object p1, p0, Lm3/a;->c:LC0/U;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
     .line 4
     .line 5
@@ -52,14 +52,14 @@
 
     .line 9
     .line 10
-    iget-object p1, p0, Lm3/a;->c:LB9/Q0;
+    iget-object p1, p0, Lm3/a;->c:LC0/U;
 
     .line 11
     .line 12
     const/4 v0, 0x0
 
     .line 13
-    invoke-virtual {p1, v0, p0}, LB9/Q0;->b(Ljava/lang/Object;LCe/d;)Ljava/lang/Object;
+    invoke-virtual {p1, v0, p0}, LC0/U;->b(Ljava/lang/Object;LEe/e;)Ljava/lang/Object;
 
     .line 14
     .line 15

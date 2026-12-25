@@ -1,8 +1,55 @@
-.class public interface abstract LF0/S0;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final LF0/S0;
+.super Landroidx/compose/runtime/e;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public abstract getValue()Ljava/lang/Object;
+.method public final a(Ljava/lang/Object;)LF0/n0;
+    .locals 6
+
+    .line 1
+    new-instance v0, LF0/n0;
+
+    .line 2
+    .line 3
+    if-nez p1, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v1, 0x1
+
+    .line 6
+    :goto_0
+    move v3, v1
+
+    .line 7
+    goto :goto_1
+
+    .line 8
+    :cond_0
+    const/4 v1, 0x0
+
+    .line 9
+    goto :goto_0
+
+    .line 10
+    :goto_1
+    const/4 v4, 0x0
+
+    .line 11
+    const/4 v5, 0x0
+
+    .line 12
+    move-object v1, p0
+
+    .line 13
+    move-object v2, p1
+
+    .line 14
+    invoke-direct/range {v0 .. v5}, LF0/n0;-><init>(Landroidx/compose/runtime/e;Ljava/lang/Object;ZLF0/M0;Z)V
+
+    .line 15
+    .line 16
+    .line 17
+    return-object v0
 .end method

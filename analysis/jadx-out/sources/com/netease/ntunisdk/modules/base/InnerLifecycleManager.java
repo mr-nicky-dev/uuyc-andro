@@ -8,16 +8,16 @@ import android.os.PersistableBundle;
 import java.util.HashMap;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class InnerLifecycleManager {
     protected Context context;
     protected HashMap<String, BaseModules> modulesMap = new HashMap<>();
 
-    public void onActivityResult(int i10, int i11, Intent intent) {
+    public void onActivityResult(int i7, int i10, Intent intent) {
         Iterator<String> it = this.modulesMap.keySet().iterator();
         while (it.hasNext()) {
-            this.modulesMap.get(it.next()).onActivityResult(i10, i11, intent);
+            this.modulesMap.get(it.next()).onActivityResult(i7, i10, intent);
         }
     }
 
@@ -70,10 +70,10 @@ public abstract class InnerLifecycleManager {
         }
     }
 
-    public void onRequestPermissionsResult(int i10, String[] strArr, int[] iArr) {
+    public void onRequestPermissionsResult(int i7, String[] strArr, int[] iArr) {
         Iterator<String> it = this.modulesMap.keySet().iterator();
         while (it.hasNext()) {
-            this.modulesMap.get(it.next()).onRequestPermissionsResult(i10, strArr, iArr);
+            this.modulesMap.get(it.next()).onRequestPermissionsResult(i7, strArr, iArr);
         }
     }
 

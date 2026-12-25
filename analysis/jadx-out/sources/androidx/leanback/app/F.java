@@ -1,17 +1,17 @@
 package androidx.leanback.app;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class F {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f19283a;
+    public final /* synthetic */ int f19824a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Object f19284b;
+    public final /* synthetic */ Object f19825b;
 
-    public /* synthetic */ F(int i10, Object obj) {
-        this.f19283a = i10;
-        this.f19284b = obj;
+    public /* synthetic */ F(int i7, Object obj) {
+        this.f19824a = i7;
+        this.f19825b = obj;
     }
 }

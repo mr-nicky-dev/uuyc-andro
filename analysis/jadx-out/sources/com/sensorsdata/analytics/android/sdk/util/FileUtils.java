@@ -1,7 +1,7 @@
 package com.sensorsdata.analytics.android.sdk.util;
 
-import F.h;
-import M3.w;
+import U3.f;
+import Y4.b;
 import com.sensorsdata.analytics.android.sdk.SALog;
 import java.io.BufferedInputStream;
 import java.io.ByteArrayOutputStream;
@@ -10,7 +10,7 @@ import java.io.FileInputStream;
 import java.io.FileOutputStream;
 import java.io.IOException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FileUtils {
     /* JADX WARN: Multi-variable type inference failed */
@@ -22,17 +22,17 @@ public class FileUtils {
         ByteArrayOutputStream byteArrayOutputStream;
         try {
             try {
-                BufferedInputStream bufferedInputStream = new BufferedInputStream(h.f(file, new FileInputStream(file)));
+                BufferedInputStream bufferedInputStream = new BufferedInputStream(f.h(file, new FileInputStream(file)));
                 try {
                     byteArrayOutputStream = new ByteArrayOutputStream();
                     try {
                         byte[] bArr = new byte[1024];
                         while (true) {
-                            int i10 = bufferedInputStream.read(bArr, 0, 1024);
-                            if (i10 == -1) {
+                            int i7 = bufferedInputStream.read(bArr, 0, 1024);
+                            if (i7 == -1) {
                                 break;
                             }
-                            byteArrayOutputStream.write(bArr, 0, i10);
+                            byteArrayOutputStream.write(bArr, 0, i7);
                             SALog.printStackTrace(e);
                             return null;
                         }
@@ -98,26 +98,26 @@ public class FileUtils {
     }
 
     public static void writeToFile(File file, String str) {
-        FileOutputStream fileOutputStreamV = null;
+        FileOutputStream fileOutputStreamQ = null;
         try {
             try {
                 try {
-                    fileOutputStreamV = w.V(new FileOutputStream(file), file);
-                    fileOutputStreamV.write(str.getBytes());
-                    fileOutputStreamV.close();
+                    fileOutputStreamQ = b.q(new FileOutputStream(file), file);
+                    fileOutputStreamQ.write(str.getBytes());
+                    fileOutputStreamQ.close();
                 } catch (Exception e5) {
                     SALog.printStackTrace(e5);
-                    if (fileOutputStreamV != null) {
-                        fileOutputStreamV.close();
+                    if (fileOutputStreamQ != null) {
+                        fileOutputStreamQ.close();
                     }
                 }
             } catch (IOException e8) {
                 SALog.printStackTrace(e8);
             }
         } catch (Throwable th) {
-            if (fileOutputStreamV != null) {
+            if (fileOutputStreamQ != null) {
                 try {
-                    fileOutputStreamV.close();
+                    fileOutputStreamQ.close();
                 } catch (IOException e10) {
                     SALog.printStackTrace(e10);
                 }

@@ -5,44 +5,44 @@ import io.sentry.S;
 import io.sentry.Y0;
 import java.util.concurrent.ConcurrentHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class h implements A0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public String f38977a;
+    public String f39266a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public String f38978b;
+    public String f39267b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public String f38979c;
+    public String f39268c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public ConcurrentHashMap f38980d;
+    public ConcurrentHashMap f39269d;
 
     @Override // io.sentry.A0
     public final void serialize(Y0 y6, S s10) {
-        A0.w wVar = (A0.w) y6;
-        wVar.b();
-        if (this.f38977a != null) {
-            wVar.f("city");
-            wVar.q(this.f38977a);
+        p281t8.a aVar = (p281t8.a) y6;
+        aVar.h();
+        if (this.f39266a != null) {
+            aVar.q("city");
+            aVar.z(this.f39266a);
         }
-        if (this.f38978b != null) {
-            wVar.f("country_code");
-            wVar.q(this.f38978b);
+        if (this.f39267b != null) {
+            aVar.q("country_code");
+            aVar.z(this.f39267b);
         }
-        if (this.f38979c != null) {
-            wVar.f("region");
-            wVar.q(this.f38979c);
+        if (this.f39268c != null) {
+            aVar.q("region");
+            aVar.z(this.f39268c);
         }
-        ConcurrentHashMap concurrentHashMap = this.f38980d;
+        ConcurrentHashMap concurrentHashMap = this.f39269d;
         if (concurrentHashMap != null) {
             for (String str : concurrentHashMap.keySet()) {
-                p109h8.e.n(this.f38980d, str, wVar, str, s10);
+                p112h8.e.n(this.f39269d, str, aVar, str, s10);
             }
         }
-        wVar.c();
+        aVar.k();
     }
 }

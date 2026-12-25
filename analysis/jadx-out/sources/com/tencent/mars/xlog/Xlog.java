@@ -1,6 +1,6 @@
 package com.tencent.mars.xlog;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class Xlog implements Log.LogImp {
     public static final int AppednerModeAsync = 0;
@@ -25,7 +25,7 @@ public class Xlog implements Log.LogImp {
     public static final int ZLIB_MODE = 0;
     public static final int ZSTD_MODE = 1;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class XLogConfig {
         public String cachedir;
         public String logdir;
@@ -38,7 +38,7 @@ public class Xlog implements Log.LogImp {
         public int cachedays = 0;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class XLoggerInfo {
         public String filename;
         public String funcname;
@@ -54,16 +54,16 @@ public class Xlog implements Log.LogImp {
 
     public static native void logWrite(XLoggerInfo xLoggerInfo, String str);
 
-    public static void logWrite2(int i10, String str, String str2, String str3, int i11, int i12, long j, long j10, String str4) {
-        logWrite2(0L, i10, str, str2, str3, i11, i12, j, j10, str4);
+    public static void logWrite2(int i7, String str, String str2, String str3, int i10, int i11, long j, long j10, String str4) {
+        logWrite2(0L, i7, str, str2, str3, i10, i11, j, j10, str4);
     }
 
-    public static native void logWrite2(long j, int i10, String str, String str2, String str3, int i11, int i12, long j10, long j11, String str4);
+    public static native void logWrite2(long j, int i7, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4);
 
-    public static void open(int i10, int i11, String str, String str2, String str3, String str4) {
+    public static void open(int i7, int i10, String str, String str2, String str3, String str4) {
         XLogConfig xLogConfig = new XLogConfig();
-        xLogConfig.level = i10;
-        xLogConfig.mode = i11;
+        xLogConfig.level = i7;
+        xLogConfig.mode = i10;
         xLogConfig.logdir = str2;
         xLogConfig.nameprefix = str3;
         xLogConfig.pubkey = str4;
@@ -81,16 +81,16 @@ public class Xlog implements Log.LogImp {
     public native void appenderFlush(long j, boolean z);
 
     @Override // com.tencent.mars.xlog.Log.LogImp
-    public void appenderOpen(int i10, int i11, String str, String str2, String str3, int i12) {
+    public void appenderOpen(int i7, int i10, String str, String str2, String str3, int i11) {
         XLogConfig xLogConfig = new XLogConfig();
-        xLogConfig.level = i10;
-        xLogConfig.mode = i11;
+        xLogConfig.level = i7;
+        xLogConfig.mode = i10;
         xLogConfig.logdir = str2;
         xLogConfig.nameprefix = str3;
         xLogConfig.compressmode = 0;
         xLogConfig.pubkey = "";
         xLogConfig.cachedir = str;
-        xLogConfig.cachedays = i12;
+        xLogConfig.cachedays = i11;
         appenderOpen(xLogConfig);
     }
 
@@ -101,48 +101,48 @@ public class Xlog implements Log.LogImp {
     public native long getXlogInstance(String str);
 
     @Override // com.tencent.mars.xlog.Log.LogImp
-    public void logD(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4) {
-        logWrite2(j, 1, decryptTag(str), str2, str3, i10, i11, j10, j11, str4);
+    public void logD(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4) {
+        logWrite2(j, 1, decryptTag(str), str2, str3, i7, i10, j10, j11, str4);
     }
 
     @Override // com.tencent.mars.xlog.Log.LogImp
-    public void logE(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4) {
-        logWrite2(j, 4, decryptTag(str), str2, str3, i10, i11, j10, j11, str4);
+    public void logE(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4) {
+        logWrite2(j, 4, decryptTag(str), str2, str3, i7, i10, j10, j11, str4);
     }
 
     @Override // com.tencent.mars.xlog.Log.LogImp
-    public void logF(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4) {
-        logWrite2(j, 5, decryptTag(str), str2, str3, i10, i11, j10, j11, str4);
+    public void logF(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4) {
+        logWrite2(j, 5, decryptTag(str), str2, str3, i7, i10, j10, j11, str4);
     }
 
     @Override // com.tencent.mars.xlog.Log.LogImp
-    public void logI(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4) {
-        logWrite2(j, 2, decryptTag(str), str2, str3, i10, i11, j10, j11, str4);
+    public void logI(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4) {
+        logWrite2(j, 2, decryptTag(str), str2, str3, i7, i10, j10, j11, str4);
     }
 
     @Override // com.tencent.mars.xlog.Log.LogImp
-    public void logV(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4) {
-        logWrite2(j, 0, decryptTag(str), str2, str3, i10, i11, j10, j11, str4);
+    public void logV(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4) {
+        logWrite2(j, 0, decryptTag(str), str2, str3, i7, i10, j10, j11, str4);
     }
 
     @Override // com.tencent.mars.xlog.Log.LogImp
-    public void logW(long j, String str, String str2, String str3, int i10, int i11, long j10, long j11, String str4) {
-        logWrite2(j, 3, decryptTag(str), str2, str3, i10, i11, j10, j11, str4);
+    public void logW(long j, String str, String str2, String str3, int i7, int i10, long j10, long j11, String str4) {
+        logWrite2(j, 3, decryptTag(str), str2, str3, i7, i10, j10, j11, str4);
     }
 
     public native long newXlogInstance(XLogConfig xLogConfig);
 
     @Override // com.tencent.mars.xlog.Log.LogImp
-    public long openLogInstance(int i10, int i11, String str, String str2, String str3, int i12) {
+    public long openLogInstance(int i7, int i10, String str, String str2, String str3, int i11) {
         XLogConfig xLogConfig = new XLogConfig();
-        xLogConfig.level = i10;
-        xLogConfig.mode = i11;
+        xLogConfig.level = i7;
+        xLogConfig.mode = i10;
         xLogConfig.logdir = str2;
         xLogConfig.nameprefix = str3;
         xLogConfig.compressmode = 0;
         xLogConfig.pubkey = "";
         xLogConfig.cachedir = str;
-        xLogConfig.cachedays = i12;
+        xLogConfig.cachedays = i11;
         return newXlogInstance(xLogConfig);
     }
 
@@ -150,7 +150,7 @@ public class Xlog implements Log.LogImp {
     public native void releaseXlogInstance(String str);
 
     @Override // com.tencent.mars.xlog.Log.LogImp
-    public native void setAppenderMode(long j, int i10);
+    public native void setAppenderMode(long j, int i7);
 
     @Override // com.tencent.mars.xlog.Log.LogImp
     public native void setConsoleLogOpen(long j, boolean z);

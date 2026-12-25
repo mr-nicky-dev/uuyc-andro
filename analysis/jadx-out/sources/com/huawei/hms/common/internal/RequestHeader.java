@@ -11,7 +11,7 @@ import com.huawei.hms.utils.JsonUtil;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class RequestHeader implements IMessageEntity {
     private static final String TAG = "RequestHeader";
@@ -122,8 +122,8 @@ public class RequestHeader implements IMessageEntity {
         return this.version;
     }
 
-    public void setApiLevel(int i10) {
-        this.apiLevel = i10;
+    public void setApiLevel(int i7) {
+        this.apiLevel = i7;
     }
 
     public void setApiName(String str) {
@@ -134,8 +134,8 @@ public class RequestHeader implements IMessageEntity {
         this.app_id = str;
     }
 
-    public void setKitSdkVersion(int i10) {
-        this.kitSdkVersion = i10;
+    public void setKitSdkVersion(int i7) {
+        this.kitSdkVersion = i7;
     }
 
     public void setParcelable(Parcelable parcelable) {
@@ -146,8 +146,8 @@ public class RequestHeader implements IMessageEntity {
         this.pkg_name = str;
     }
 
-    public void setSdkVersion(int i10) {
-        this.sdk_version = i10;
+    public void setSdkVersion(int i7) {
+        this.sdk_version = i7;
     }
 
     public void setSessionId(String str) {

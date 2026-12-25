@@ -9,58 +9,58 @@ import com.huawei.hms.support.hianalytics.HiAnalyticsUtils;
 import com.huawei.hms.support.log.HMSLog;
 import java.sql.Timestamp;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AnalyticsSwitchHolder {
     public static final int ANALYTICS_DISABLED = 2;
     public static final int ANALYTICS_ENABLED = 1;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile int f26403a;
+    private static volatile int f25632a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final Object f26404b = new Object();
+    private static final Object f25633b = new Object();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static volatile Long f26405c = 0L;
+    private static volatile Long f25634c = 0L;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static volatile boolean f26406d = false;
+    private static volatile boolean f25635d = false;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static volatile boolean f26407e = false;
+    private static volatile boolean f25636e = false;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ Context f26408a;
+        final /* synthetic */ Context f25637a;
 
         public a(Context context) {
-            this.f26408a = context;
+            this.f25637a = context;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            AnalyticsSwitchHolder.f(this.f26408a);
+            AnalyticsSwitchHolder.f(this.f25637a);
             HMSLog.i("AnalyticsSwitchHolder", "getStateForHmsAnalyticsProvider");
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class b implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ Context f26409a;
+        final /* synthetic */ Context f25638a;
 
         public b(Context context) {
-            this.f26409a = context;
+            this.f25638a = context;
         }
 
         @Override // java.lang.Runnable
         public void run() {
             HMSLog.i("AnalyticsSwitchHolder", "enter setAnalyticsStateAndTimestamp");
-            AnalyticsSwitchHolder.f(this.f26409a);
+            AnalyticsSwitchHolder.f(this.f25638a);
             HMSLog.i("AnalyticsSwitchHolder", "quit setAnalyticsStateAndTimestamp");
         }
     }
@@ -89,7 +89,7 @@ public class AnalyticsSwitchHolder {
     }
 
     private static void c(Context context) {
-        f26405c = Long.valueOf(new Timestamp(System.currentTimeMillis()).getTime());
+        f25634c = Long.valueOf(new Timestamp(System.currentTimeMillis()).getTime());
         new Thread(new a(context), "Thread-getStateForHmsAnalyticsProvider").start();
     }
 
@@ -99,10 +99,10 @@ public class AnalyticsSwitchHolder {
 
     private static void e(Context context) {
         Timestamp timestamp = new Timestamp(System.currentTimeMillis());
-        if (timestamp.getTime() - f26405c.longValue() < com.heytap.mcssdk.constant.a.f25240f || f26405c.longValue() <= 0) {
+        if (timestamp.getTime() - f25634c.longValue() < com.heytap.mcssdk.constant.a.f24473f || f25634c.longValue() <= 0) {
             return;
         }
-        f26405c = Long.valueOf(timestamp.getTime());
+        f25634c = Long.valueOf(timestamp.getTime());
         new Thread(new b(context), "Thread-refreshOobeAnalyticsState").start();
     }
 
@@ -113,29 +113,29 @@ public class AnalyticsSwitchHolder {
             return;
         }
         if (HiAnalyticsUtils.getInstance().getOobeAnalyticsState(context) != 1) {
-            synchronized (f26404b) {
-                f26403a = 2;
+            synchronized (f25633b) {
+                f25632a = 2;
             }
             com.huawei.hms.stats.a.c().a();
             return;
         }
-        synchronized (f26404b) {
-            f26403a = 1;
+        synchronized (f25633b) {
+            f25632a = 1;
         }
-        if (HiAnalyticsUtils.getInstance().getInitFlag() || f26406d) {
+        if (HiAnalyticsUtils.getInstance().getInitFlag() || f25635d) {
             return;
         }
         HMSBIInitializer.getInstance(context).initHaSDK();
-        f26406d = true;
+        f25635d = true;
     }
 
     public static int getAndRefreshAnalyticsState(Context context) {
-        int i10;
-        synchronized (f26404b) {
+        int i7;
+        synchronized (f25633b) {
             isAnalyticsDisabled(context);
-            i10 = f26403a;
+            i7 = f25632a;
         }
-        return i10;
+        return i7;
     }
 
     public static boolean getBiSetting(Context context) {
@@ -162,30 +162,30 @@ public class AnalyticsSwitchHolder {
     }
 
     public static boolean isAnalyticsDisabled(Context context) {
-        synchronized (f26404b) {
+        synchronized (f25633b) {
             try {
-                if (f26403a == 0) {
+                if (f25632a == 0) {
                     if (context == null) {
                         return true;
                     }
                     if (b(context)) {
                         HMSLog.i("AnalyticsSwitchHolder", "Builder->biReportSetting :true");
-                        f26403a = 1;
+                        f25632a = 1;
                     } else if (getBiSetting(context)) {
                         HMSLog.i("AnalyticsSwitchHolder", "Builder->biSetting :true");
-                        f26403a = 2;
+                        f25632a = 2;
                     } else if (d(context)) {
-                        f26403a = 1;
+                        f25632a = 1;
                     } else {
                         HMSLog.i("AnalyticsSwitchHolder", "not ChinaROM");
-                        f26403a = 3;
-                        f26407e = true;
+                        f25632a = 3;
+                        f25636e = true;
                         c(context);
                     }
-                } else if (f26407e) {
+                } else if (f25636e) {
                     e(context);
                 }
-                return f26403a != 1;
+                return f25632a != 1;
             } catch (Throwable th) {
                 throw th;
             }

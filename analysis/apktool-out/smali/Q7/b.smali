@@ -1,6 +1,6 @@
 .class public final LQ7/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/concurrent/Callable;
@@ -9,7 +9,7 @@
 # instance fields
 .field public a:LI7/c;
 
-.field public final b:LI4/c;
+.field public final b:LI4/d;
 
 
 # direct methods
@@ -29,23 +29,22 @@
 
     .line 6
     .line 7
-    new-instance v0, LI4/c;
+    new-instance v0, LI4/d;
 
     .line 8
     .line 9
-    const/16 v1, 0xa
+    const/4 v1, 0x5
 
     .line 10
-    .line 11
-    invoke-direct {v0, v1, p0}, LI4/c;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LI4/d;-><init>(ILjava/lang/Object;)V
 
+    .line 11
     .line 12
     .line 13
-    .line 14
-    iput-object v0, p0, LQ7/b;->b:LI4/c;
+    iput-object v0, p0, LQ7/b;->b:LI4/d;
 
+    .line 14
     .line 15
-    .line 16
     return-void
 .end method
 
@@ -127,7 +126,7 @@
     move-result-object v2
 
     .line 39
-    invoke-static {}, LU3/l;->g()LU3/l;
+    invoke-static {}, LU3/l;->m()LU3/l;
 
     .line 40
     .line 41
@@ -135,7 +134,7 @@
     move-result-object v0
 
     .line 43
-    iget-object v0, v0, LU3/l;->c:Ljava/lang/Object;
+    iget-object v0, v0, LU3/l;->b:Ljava/lang/Object;
 
     .line 44
     .line 45
@@ -268,7 +267,7 @@
     .line 109
     .line 110
     .line 111
-    invoke-static {}, LH7/d;->b()LH7/d;
+    invoke-static {}, LH7/d;->a()LH7/d;
 
     .line 112
     .line 113
@@ -284,12 +283,12 @@
 
     .line 118
     .line 119
-    invoke-virtual {v0, v3}, LH7/d;->c(Ljava/lang/String;)V
+    invoke-virtual {v0, v3}, LH7/d;->b(Ljava/lang/String;)V
 
     .line 120
     .line 121
     .line 122
-    invoke-static {}, LH7/d;->b()LH7/d;
+    invoke-static {}, LH7/d;->a()LH7/d;
 
     .line 123
     .line 124
@@ -297,7 +296,7 @@
     move-result-object v0
 
     .line 126
-    invoke-virtual {v0}, LH7/d;->d()Ljava/util/ArrayList;
+    invoke-virtual {v0}, LH7/d;->c()Ljava/util/ArrayList;
 
     .line 127
     .line 128
@@ -524,7 +523,7 @@
     .line 240
     .line 241
     :goto_1
-    invoke-static {}, LU3/l;->g()LU3/l;
+    invoke-static {}, LU3/l;->m()LU3/l;
 
     .line 242
     .line 243
@@ -532,7 +531,7 @@
     move-result-object v3
 
     .line 245
-    iget-object v5, v3, LU3/l;->b:Ljava/lang/Object;
+    iget-object v5, v3, LU3/l;->a:Ljava/lang/Object;
 
     .line 246
     .line 247
@@ -629,7 +628,7 @@
     .line 289
     .line 290
     .line 291
-    iget-object v8, v3, LU3/l;->c:Ljava/lang/Object;
+    iget-object v8, v3, LU3/l;->b:Ljava/lang/Object;
 
     .line 292
     .line 293
@@ -660,7 +659,7 @@
 
     .line 304
     :goto_5
-    invoke-static {}, LU3/l;->g()LU3/l;
+    invoke-static {}, LU3/l;->m()LU3/l;
 
     .line 305
     .line 306
@@ -668,7 +667,7 @@
     move-result-object v5
 
     .line 308
-    invoke-virtual {v5, v2}, LU3/l;->r(Ljava/lang/String;)Z
+    invoke-virtual {v5, v2}, LU3/l;->p(Ljava/lang/String;)Z
 
     .line 309
     .line 310
@@ -680,7 +679,7 @@
 
     .line 313
     .line 314
-    invoke-static {}, LU3/l;->g()LU3/l;
+    invoke-static {}, LU3/l;->m()LU3/l;
 
     .line 315
     .line 316
@@ -688,7 +687,7 @@
     move-result-object v0
 
     .line 318
-    invoke-virtual {v0, v2}, LU3/l;->v(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, v2}, LU3/l;->t(Ljava/lang/String;)Ljava/lang/String;
 
     .line 319
     .line 320
@@ -1090,7 +1089,7 @@
     move-result-object v3
 
     .line 530
-    iget-object v4, v1, LQ7/b;->b:LI4/c;
+    iget-object v4, v1, LQ7/b;->b:LI4/d;
 
     .line 531
     .line 532
@@ -1221,7 +1220,7 @@
 
     .line 594
     :cond_9
-    invoke-static {}, LU3/l;->g()LU3/l;
+    invoke-static {}, LU3/l;->m()LU3/l;
 
     .line 595
     .line 596
@@ -1229,7 +1228,7 @@
     move-result-object v3
 
     .line 598
-    invoke-virtual {v3, v2, v5}, LU3/l;->A(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v3, v2, v5}, LU3/l;->v(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 599
     .line 600

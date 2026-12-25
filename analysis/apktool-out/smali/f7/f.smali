@@ -1,6 +1,6 @@
 .class public final Lf7/f;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -12,7 +12,7 @@
 
 .field public d:Ljava/lang/String;
 
-.field public e:LEe/i;
+.field public e:LGe/j;
 
 .field public f:Lf7/e;
 
@@ -26,7 +26,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lf7/g;LEe/c;)V
+.method public constructor <init>(Lf7/g;LGe/c;)V
     .locals 0
 
     .line 1
@@ -34,7 +34,7 @@
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
     .line 4
     .line 5
@@ -96,7 +96,7 @@
     move-object v9, p0
 
     .line 21
-    invoke-virtual/range {v0 .. v9}, Lf7/g;->c(Ljava/io/InputStream;Le7/d;Ljava/lang/String;JZLNe/f;Lf7/e;LEe/c;)Ljava/lang/Object;
+    invoke-virtual/range {v0 .. v9}, Lf7/g;->c(Ljava/io/InputStream;Le7/d;Ljava/lang/String;JZLPe/f;Lf7/e;LGe/c;)Ljava/lang/Object;
 
     .line 22
     .line 23

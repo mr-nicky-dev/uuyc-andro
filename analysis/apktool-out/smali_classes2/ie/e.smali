@@ -1,110 +1,339 @@
-.class public final Lie/e;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Landroid/os/Parcelable$Creator;
+.class public abstract Lie/e;
+.super Lie/n;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# virtual methods
-.method public final createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
-    .locals 4
+# direct methods
+.method public constructor <init>(LXe/b;Lie/q;Lie/r;)V
+    .locals 1
 
     .line 1
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
+    const-string v0, "type"
 
     .line 2
     .line 3
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 4
-    move-result-object v0
-
     .line 5
-    sget-object v1, Landroid/os/ParcelFileDescriptor;->CREATOR:Landroid/os/Parcelable$Creator;
-
     .line 6
-    .line 7
-    invoke-interface {v1, p1}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+    const-string v0, "syntax"
 
+    .line 7
     .line 8
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 9
     .line 10
-    move-result-object v2
-
     .line 11
-    check-cast v2, Landroid/os/ParcelFileDescriptor;
+    sget-object v0, Lie/f;->b:Lie/f;
 
     .line 12
     .line 13
-    invoke-interface {v1, p1}, Landroid/os/Parcelable$Creator;->createFromParcel(Landroid/os/Parcel;)Ljava/lang/Object;
+    invoke-direct {p0, v0, p1, p2, p3}, Lie/n;-><init>(Lie/f;LXe/b;Lie/q;Ljava/lang/Object;)V
 
     .line 14
     .line 15
     .line 16
-    move-result-object v1
-
-    .line 17
-    check-cast v1, Landroid/os/ParcelFileDescriptor;
-
-    .line 18
-    .line 19
-    invoke-virtual {p1}, Landroid/os/Parcel;->readString()Ljava/lang/String;
-
-    .line 20
-    .line 21
-    .line 22
-    move-result-object p1
-
-    .line 23
-    if-eqz v2, :cond_0
-
-    .line 24
-    .line 25
-    if-eqz v1, :cond_0
-
-    .line 26
-    .line 27
-    new-instance v3, Lcom/tencent/mmkv/ParcelableMMKV;
-
-    .line 28
-    .line 29
-    invoke-virtual {v2}, Landroid/os/ParcelFileDescriptor;->detachFd()I
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v2
-
-    .line 33
-    invoke-virtual {v1}, Landroid/os/ParcelFileDescriptor;->detachFd()I
-
-    .line 34
-    .line 35
-    .line 36
-    move-result v1
-
-    .line 37
-    invoke-direct {v3, v0, v2, v1, p1}, Lcom/tencent/mmkv/ParcelableMMKV;-><init>(Ljava/lang/String;IILjava/lang/String;)V
-
-    .line 38
-    .line 39
-    .line 40
-    return-object v3
-
-    .line 41
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 42
-    return-object p1
+    return-void
 .end method
 
-.method public final newArray(I)[Ljava/lang/Object;
-    .locals 0
+
+# virtual methods
+.method public final c(Lie/b;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    new-array p1, p1, [Lcom/tencent/mmkv/ParcelableMMKV;
+    const-string v0, "reader"
 
     .line 2
     .line 3
-    return-object p1
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p1}, Lie/b;->m()I
+
+    .line 7
+    .line 8
+    .line 9
+    move-result p1
+
+    .line 10
+    invoke-virtual {p0, p1}, Lie/e;->m(I)Lie/r;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    if-eqz v0, :cond_0
+
+    .line 15
+    .line 16
+    return-object v0
+
+    .line 17
+    :cond_0
+    new-instance v0, Lie/m;
+
+    .line 18
+    .line 19
+    iget-object v1, p0, Lie/n;->b:LXe/b;
+
+    .line 20
+    .line 21
+    invoke-direct {v0, p1, v1}, Lie/m;-><init>(ILXe/b;)V
+
+    .line 22
+    .line 23
+    .line 24
+    throw v0
+.end method
+
+.method public final d(Lt8/b;)Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    const-string v0, "reader"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p1, p1, Lt8/b;->b:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    check-cast p1, Lie/b;
+
+    .line 9
+    .line 10
+    invoke-virtual {p1}, Lie/b;->m()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result p1
+
+    .line 14
+    invoke-virtual {p0, p1}, Lie/e;->m(I)Lie/r;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v0
+
+    .line 18
+    if-eqz v0, :cond_0
+
+    .line 19
+    .line 20
+    return-object v0
+
+    .line 21
+    :cond_0
+    new-instance v0, Lie/m;
+
+    .line 22
+    .line 23
+    iget-object v1, p0, Lie/n;->b:LXe/b;
+
+    .line 24
+    .line 25
+    invoke-direct {v0, p1, v1}, Lie/m;-><init>(ILXe/b;)V
+
+    .line 26
+    .line 27
+    .line 28
+    throw v0
+.end method
+
+.method public final f(LGf/a;Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1
+    check-cast p2, Lie/r;
+
+    .line 2
+    .line 3
+    const-string v0, "writer"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    const-string v0, "value"
+
+    .line 9
+    .line 10
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-interface {p2}, Lie/r;->getValue()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p2
+
+    .line 17
+    invoke-virtual {p1, p2}, LGf/a;->f(I)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-void
+.end method
+
+.method public final g(Lie/p;Ljava/lang/Object;)V
+    .locals 1
+
+    .line 1
+    check-cast p2, Lie/r;
+
+    .line 2
+    .line 3
+    const-string v0, "writer"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    const-string v0, "value"
+
+    .line 9
+    .line 10
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-interface {p2}, Lie/r;->getValue()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p2
+
+    .line 17
+    invoke-virtual {p1, p2}, Lie/p;->h(I)V
+
+    .line 18
+    .line 19
+    .line 20
+    return-void
+.end method
+
+.method public final j(Ljava/lang/Object;)I
+    .locals 1
+
+    .line 1
+    check-cast p1, Lie/r;
+
+    .line 2
+    .line 3
+    const-string v0, "value"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-interface {p1}, Lie/r;->getValue()I
+
+    .line 9
+    .line 10
+    .line 11
+    move-result p1
+
+    .line 12
+    and-int/lit8 v0, p1, -0x80
+
+    .line 13
+    .line 14
+    if-nez v0, :cond_0
+
+    .line 15
+    .line 16
+    const/4 p1, 0x1
+
+    .line 17
+    return p1
+
+    .line 18
+    :cond_0
+    and-int/lit16 v0, p1, -0x4000
+
+    .line 19
+    .line 20
+    if-nez v0, :cond_1
+
+    .line 21
+    .line 22
+    const/4 p1, 0x2
+
+    .line 23
+    return p1
+
+    .line 24
+    :cond_1
+    const/high16 v0, -0x200000
+
+    .line 25
+    .line 26
+    and-int/2addr v0, p1
+
+    .line 27
+    if-nez v0, :cond_2
+
+    .line 28
+    .line 29
+    const/4 p1, 0x3
+
+    .line 30
+    return p1
+
+    .line 31
+    :cond_2
+    const/high16 v0, -0x10000000
+
+    .line 32
+    .line 33
+    and-int/2addr p1, v0
+
+    .line 34
+    if-nez p1, :cond_3
+
+    .line 35
+    .line 36
+    const/4 p1, 0x4
+
+    .line 37
+    return p1
+
+    .line 38
+    :cond_3
+    const/4 p1, 0x5
+
+    .line 39
+    return p1
+.end method
+
+.method public abstract m(I)Lie/r;
 .end method

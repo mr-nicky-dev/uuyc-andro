@@ -21,7 +21,7 @@ import java.util.Map;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SASlinkCreator {
     private String mChannelName;
@@ -96,8 +96,8 @@ public class SASlinkCreator {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void trackSlinkCreate(int i10, String str, SensorsDataCreateSLinkCallback sensorsDataCreateSLinkCallback) {
-        trackSlinkCreate(i10, str, "", "", sensorsDataCreateSLinkCallback);
+    public void trackSlinkCreate(int i7, String str, SensorsDataCreateSLinkCallback sensorsDataCreateSLinkCallback) {
+        trackSlinkCreate(i7, str, "", "", sensorsDataCreateSLinkCallback);
     }
 
     public void createSLink(final Context context, final SensorsDataCreateSLinkCallback sensorsDataCreateSLinkCallback) {
@@ -125,17 +125,17 @@ public class SASlinkCreator {
                 jSONObject.put("jump_address", this.mRedirectURLOnOtherDevice);
                 new RequestHelper.Builder(HttpMethod.POST, requestUrl).header(map).jsonData(jSONObject.toString()).callback(new HttpCallback.JsonCallback() { // from class: com.sensorsdata.analytics.android.sdk.advert.SASlinkCreator.1
                     @Override // com.sensorsdata.analytics.android.sdk.network.HttpCallback
-                    public void onFailure(int i10, String str) {
-                        if (i10 == 0) {
-                            i10 = 10006;
+                    public void onFailure(int i7, String str) {
+                        if (i7 == 0) {
+                            i7 = 10006;
                         }
-                        SASlinkCreator.this.trackSlinkCreate(i10, str, sensorsDataCreateSLinkCallback);
+                        SASlinkCreator.this.trackSlinkCreate(i7, str, sensorsDataCreateSLinkCallback);
                     }
 
                     @Override // com.sensorsdata.analytics.android.sdk.network.HttpCallback
                     public void onResponse(JSONObject jSONObject2) {
                         String str;
-                        int i10;
+                        int i7;
                         String str2;
                         String str3;
                         String strOptString;
@@ -163,14 +163,14 @@ public class SASlinkCreator {
                                 str2 = "";
                                 str3 = str2;
                             }
-                            i10 = iOptInt;
+                            i7 = iOptInt;
                         } else {
                             str = stringResource;
-                            i10 = 10004;
+                            i7 = 10004;
                             str2 = "";
                             str3 = str2;
                         }
-                        SASlinkCreator.this.trackSlinkCreate(i10, str, str2, str3, sensorsDataCreateSLinkCallback);
+                        SASlinkCreator.this.trackSlinkCreate(i7, str, str2, str3, sensorsDataCreateSLinkCallback);
                     }
                 }).execute();
             }
@@ -297,16 +297,16 @@ public class SASlinkCreator {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void trackSlinkCreate(int i10, String str, String str2, String str3, SensorsDataCreateSLinkCallback sensorsDataCreateSLinkCallback) {
+    public void trackSlinkCreate(int i7, String str, String str2, String str3, SensorsDataCreateSLinkCallback sensorsDataCreateSLinkCallback) {
         SASlinkResponse sASlinkResponse = new SASlinkResponse();
         sASlinkResponse.slink = str3;
-        sASlinkResponse.statusCode = i10;
+        sASlinkResponse.statusCode = i7;
         sASlinkResponse.message = str;
         sASlinkResponse.slinkID = str2;
         sASlinkResponse.commonRedirectURI = this.mCommonRedirectURI;
         JSONObject jSONObject = new JSONObject();
         try {
-            JSONObject jSONObjectPut = jSONObject.put(SAAdvertConstants.Properties.DYNAMIC_SLINK_CHANNEL_TYPE, "app_share").put(SAAdvertConstants.Properties.DYNAMIC_SLINK_SOURCE, "Android").put(SAAdvertConstants.Properties.DYNAMIC_SLINK_CHANNEL_NAME, this.mChannelName).put(SAAdvertConstants.Properties.DYNAMIC_SLINK_DATA, "").put(SAAdvertConstants.Properties.DYNAMIC_SLINK_SHORT_URL, str3).put(SAAdvertConstants.Properties.DYNAMIC_SLINK_STATUS, i10);
+            JSONObject jSONObjectPut = jSONObject.put(SAAdvertConstants.Properties.DYNAMIC_SLINK_CHANNEL_TYPE, "app_share").put(SAAdvertConstants.Properties.DYNAMIC_SLINK_SOURCE, "Android").put(SAAdvertConstants.Properties.DYNAMIC_SLINK_CHANNEL_NAME, this.mChannelName).put(SAAdvertConstants.Properties.DYNAMIC_SLINK_DATA, "").put(SAAdvertConstants.Properties.DYNAMIC_SLINK_SHORT_URL, str3).put(SAAdvertConstants.Properties.DYNAMIC_SLINK_STATUS, i7);
             if (str.length() > 200) {
                 str = str.substring(0, PadEvent.KEYCODE_LEFT_STICK);
             }

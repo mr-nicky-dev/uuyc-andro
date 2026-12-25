@@ -12,13 +12,13 @@ import java.util.concurrent.atomic.AtomicInteger;
 public class d extends ThreadPoolExecutor implements AutoCloseable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final BlockingQueue<Runnable> f22711a = new LinkedBlockingQueue(256);
+    private static final BlockingQueue<Runnable> f21942a = new LinkedBlockingQueue(256);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final ThreadFactory f22712b = new ThreadFactory() { // from class: cn.com.chinatelecom.account.api.b.d.1
+    private static final ThreadFactory f21943b = new ThreadFactory() { // from class: cn.com.chinatelecom.account.api.b.d.1
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private final AtomicInteger f22713a = new AtomicInteger(1);
+        private final AtomicInteger f21944a = new AtomicInteger(1);
 
         @Override // java.util.concurrent.ThreadFactory
         public Thread newThread(Runnable runnable) {
@@ -57,11 +57,11 @@ public class d extends ThreadPoolExecutor implements AutoCloseable {
         }
     }
 
-    public d(int i10) {
-        this(i10, i10 * 2, 1L, TimeUnit.SECONDS, f22711a, f22712b);
+    public d(int i7) {
+        this(i7, i7 * 2, 1L, TimeUnit.SECONDS, f21942a, f21943b);
     }
 
-    public d(int i10, int i11, long j, TimeUnit timeUnit, BlockingQueue<Runnable> blockingQueue, ThreadFactory threadFactory) {
-        super(i10, i11, j, timeUnit, blockingQueue, threadFactory);
+    public d(int i7, int i10, long j, TimeUnit timeUnit, BlockingQueue<Runnable> blockingQueue, ThreadFactory threadFactory) {
+        super(i7, i10, j, timeUnit, blockingQueue, threadFactory);
     }
 }

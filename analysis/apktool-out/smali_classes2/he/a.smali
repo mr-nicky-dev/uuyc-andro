@@ -1,150 +1,97 @@
-.class public final Lhe/a;
-.super Lze/d;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Ljava/util/RandomAccess;
-.implements Ljava/io/Serializable;
+.class public abstract Lhe/a;
+.super Lhe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final a:Ljava/util/ArrayList;
+# static fields
+.field public static final b:Lp8/d;
+
+.field public static final c:Lw5/a;
+
+.field public static final d:LN6/f;
+
+.field public static final e:LQ4/a;
+
+.field public static final f:Lio/sentry/hints/i;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/List;)V
-    .locals 1
+.method static synthetic constructor <clinit>()V
+    .locals 2
 
     .line 1
-    const-string v0, "list"
+    new-instance v0, Lp8/d;
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sput-object v0, Lhe/a;->b:Lp8/d;
 
     .line 7
     .line 8
+    new-instance v0, Lw5/a;
+
     .line 9
-    new-instance v0, Ljava/util/ArrayList;
-
     .line 10
+    const/16 v1, 0x1a
+
     .line 11
-    check-cast p1, Ljava/util/Collection;
-
     .line 12
-    .line 13
-    invoke-direct {v0, p1}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
+    invoke-direct {v0, v1}, Lw5/a;-><init>(I)V
 
+    .line 13
     .line 14
     .line 15
+    sput-object v0, Lhe/a;->c:Lw5/a;
+
     .line 16
-    iput-object v0, p0, Lhe/a;->a:Ljava/util/ArrayList;
-
     .line 17
+    new-instance v0, LN6/f;
+
     .line 18
+    .line 19
+    const/16 v1, 0x1b
+
+    .line 20
+    .line 21
+    invoke-direct {v0, v1}, LN6/f;-><init>(I)V
+
+    .line 22
+    .line 23
+    .line 24
+    sput-object v0, Lhe/a;->d:LN6/f;
+
+    .line 25
+    .line 26
+    new-instance v0, LQ4/a;
+
+    .line 27
+    .line 28
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 29
+    .line 30
+    .line 31
+    sput-object v0, Lhe/a;->e:LQ4/a;
+
+    .line 32
+    .line 33
+    new-instance v0, Lio/sentry/hints/i;
+
+    .line 34
+    .line 35
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 36
+    .line 37
+    .line 38
+    sput-object v0, Lhe/a;->f:Lio/sentry/hints/i;
+
+    .line 39
+    .line 40
     return-void
-.end method
-
-.method private final writeReplace()Ljava/lang/Object;
-    .locals 2
-    .annotation system Ldalvik/annotation/Throws;
-        value = {
-            Ljava/io/ObjectStreamException;
-        }
-    .end annotation
-
-    .line 1
-    iget-object v0, p0, Lhe/a;->a:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-static {v0}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    const-string v1, "unmodifiableList(...)"
-
-    .line 8
-    .line 9
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 10
-    .line 11
-    .line 12
-    return-object v0
-.end method
-
-
-# virtual methods
-.method public final a()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lhe/a;->a:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/util/ArrayList;->size()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    return v0
-.end method
-
-.method public final get(I)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lhe/a;->a:Ljava/util/ArrayList;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0, p1}, Ljava/util/ArrayList;->get(I)Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p1
-
-    .line 7
-    return-object p1
-.end method
-
-.method public final toArray()[Ljava/lang/Object;
-    .locals 2
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    new-array v0, v0, [Ljava/lang/Object;
-
-    .line 3
-    .line 4
-    iget-object v1, p0, Lhe/a;->a:Ljava/util/ArrayList;
-
-    .line 5
-    .line 6
-    invoke-interface {v1, v0}, Ljava/util/Collection;->toArray([Ljava/lang/Object;)[Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v0
-
-    .line 10
-    return-object v0
 .end method

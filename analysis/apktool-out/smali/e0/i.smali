@@ -1,6 +1,6 @@
 .class public final Le0/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Le0/M;
@@ -9,7 +9,7 @@
 # instance fields
 .field public a:La0/t;
 
-.field public final b:Le0/k0;
+.field public final b:Le0/j0;
 
 
 # direct methods
@@ -17,7 +17,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Landroidx/compose/foundation/gestures/a;->c:Le0/k0;
+    sget-object v0, Landroidx/compose/foundation/gestures/a;->c:Le0/j0;
 
     .line 2
     .line 3
@@ -30,7 +30,7 @@
 
     .line 7
     .line 8
-    iput-object v0, p0, Le0/i;->b:Le0/k0;
+    iput-object v0, p0, Le0/i;->b:Le0/j0;
 
     .line 9
     .line 10
@@ -39,7 +39,7 @@
 
 
 # virtual methods
-.method public final a(Le0/u0;FLCe/d;)Ljava/lang/Object;
+.method public final a(Le0/t0;FLEe/e;)Ljava/lang/Object;
     .locals 2
 
     .line 1
@@ -50,16 +50,16 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, p2, p0, p1, v1}, Le0/h;-><init>(FLe0/i;Le0/u0;LCe/d;)V
+    invoke-direct {v0, p2, p0, p1, v1}, Le0/h;-><init>(FLe0/i;Le0/t0;LEe/e;)V
 
     .line 5
     .line 6
     .line 7
-    iget-object p1, p0, Le0/i;->b:Le0/k0;
+    iget-object p1, p0, Le0/i;->b:Le0/j0;
 
     .line 8
     .line 9
-    invoke-static {p1, v0, p3}, Lef/D;->R(LCe/i;LNe/f;LCe/d;)Ljava/lang/Object;
+    invoke-static {p1, v0, p3}, Lgf/D;->R(LEe/j;LPe/f;LEe/e;)Ljava/lang/Object;
 
     .line 10
     .line 11

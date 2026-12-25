@@ -1,6 +1,6 @@
 .class public final Lq1/y;
 .super Lq1/Q;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -26,70 +26,6 @@
 
 
 # virtual methods
-.method public final B(J)Lo1/c0;
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0, p1, p2}, Lo1/c0;->o0(J)V
-
-    .line 2
-    .line 3
-    .line 4
-    new-instance v0, LN1/a;
-
-    .line 5
-    .line 6
-    invoke-direct {v0, p1, p2}, LN1/a;-><init>(J)V
-
-    .line 7
-    .line 8
-    .line 9
-    iget-object v0, p0, Lq1/y;->u:Lq1/z;
-
-    .line 10
-    .line 11
-    iget-object v1, v0, Lq1/z;->P:Lq1/x;
-
-    .line 12
-    .line 13
-    iget-object v0, v0, Lq1/e0;->p:Lq1/e0;
-
-    .line 14
-    .line 15
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {v0}, Lq1/e0;->X0()Lq1/Q;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v0
-
-    .line 22
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
-
-    .line 23
-    .line 24
-    .line 25
-    invoke-interface {v1, p0, v0, p1, p2}, Lq1/x;->b(Lo1/S;Lo1/O;J)Lo1/Q;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object p1
-
-    .line 29
-    invoke-static {p0, p1}, Lq1/Q;->O0(Lq1/Q;Lo1/Q;)V
-
-    .line 30
-    .line 31
-    .line 32
-    return-object p0
-.end method
-
 .method public final U(I)I
     .locals 2
 
@@ -106,7 +42,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 8
     .line 9
@@ -119,12 +55,12 @@
     move-result-object v0
 
     .line 14
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 15
     .line 16
     .line 17
-    invoke-interface {v1, p0, v0, p1}, Lq1/x;->w(Lq1/P;Lo1/O;I)I
+    invoke-interface {v1, p0, v0, p1}, Lq1/x;->y(Lq1/P;Lo1/O;I)I
 
     .line 18
     .line 19
@@ -151,7 +87,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 8
     .line 9
@@ -164,12 +100,12 @@
     move-result-object v0
 
     .line 14
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 15
     .line 16
     .line 17
-    invoke-interface {v1, p0, v0, p1}, Lq1/x;->g(Lq1/P;Lo1/O;I)I
+    invoke-interface {v1, p0, v0, p1}, Lq1/x;->h(Lq1/P;Lo1/O;I)I
 
     .line 18
     .line 19
@@ -180,7 +116,7 @@
     return p1
 .end method
 
-.method public final s(I)I
+.method public final n(I)I
     .locals 2
 
     .line 1
@@ -196,7 +132,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 8
     .line 9
@@ -209,7 +145,7 @@
     move-result-object v0
 
     .line 14
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 15
     .line 16
@@ -225,7 +161,7 @@
     return p1
 .end method
 
-.method public final u(I)I
+.method public final q(I)I
     .locals 2
 
     .line 1
@@ -241,7 +177,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 8
     .line 9
@@ -254,7 +190,7 @@
     move-result-object v0
 
     .line 14
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 15
     .line 16
@@ -292,4 +228,68 @@
     .line 9
     .line 10
     return v0
+.end method
+
+.method public final w(J)Lo1/c0;
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0, p1, p2}, Lo1/c0;->o0(J)V
+
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, LN1/a;
+
+    .line 5
+    .line 6
+    invoke-direct {v0, p1, p2}, LN1/a;-><init>(J)V
+
+    .line 7
+    .line 8
+    .line 9
+    iget-object v0, p0, Lq1/y;->u:Lq1/z;
+
+    .line 10
+    .line 11
+    iget-object v1, v0, Lq1/z;->P:Lq1/x;
+
+    .line 12
+    .line 13
+    iget-object v0, v0, Lq1/e0;->p:Lq1/e0;
+
+    .line 14
+    .line 15
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {v0}, Lq1/e0;->X0()Lq1/Q;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-interface {v1, p0, v0, p1, p2}, Lq1/x;->a(Lo1/S;Lo1/O;J)Lo1/Q;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p1
+
+    .line 29
+    invoke-static {p0, p1}, Lq1/Q;->O0(Lq1/Q;Lo1/Q;)V
+
+    .line 30
+    .line 31
+    .line 32
+    return-object p0
 .end method

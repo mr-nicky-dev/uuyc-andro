@@ -1,11 +1,11 @@
 package I8;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract /* synthetic */ class d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final /* synthetic */ int[] f7599a;
+    public static final /* synthetic */ int[] f7832a;
 
     static {
         int[] iArr = new int[c.values().length];
@@ -14,17 +14,17 @@ public abstract /* synthetic */ class d {
         } catch (NoSuchFieldError unused) {
         }
         try {
-            c cVar = c.f7591a;
+            c cVar = c.f7824a;
             iArr[6] = 2;
         } catch (NoSuchFieldError unused2) {
         }
         try {
-            c cVar2 = c.f7591a;
+            c cVar2 = c.f7824a;
             iArr[2] = 3;
         } catch (NoSuchFieldError unused3) {
         }
         try {
-            c cVar3 = c.f7591a;
+            c cVar3 = c.f7824a;
             iArr[3] = 4;
         } catch (NoSuchFieldError unused4) {
         }
@@ -53,6 +53,6 @@ public abstract /* synthetic */ class d {
             iArr2[2] = 5;
         } catch (NoSuchFieldError unused9) {
         }
-        f7599a = iArr2;
+        f7832a = iArr2;
     }
 }

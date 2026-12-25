@@ -1,10 +1,8 @@
 package r6;
 
-import A0.C;
-import F.h;
 import F5.i;
-import U3.r;
-import Wd.f;
+import U3.m;
+import Yd.g;
 import android.graphics.Color;
 import android.os.Bundle;
 import android.view.View;
@@ -16,62 +14,62 @@ import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.google.android.material.bottomsheet.BottomSheetBehavior;
 import com.netease.uuremote.R;
 import java.util.WeakHashMap;
-import p306v2.H;
-import p306v2.Q;
+import p305v2.F;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d extends E {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public BottomSheetBehavior f44585a;
+    public BottomSheetBehavior f44839a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public FrameLayout f44586b;
+    public FrameLayout f44840b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public CoordinatorLayout f44587c;
+    public CoordinatorLayout f44841c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public FrameLayout f44588d;
+    public FrameLayout f44842d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public boolean f44589e;
+    public boolean f44843e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f44590f;
+    public boolean f44844f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public boolean f44591g;
+    public boolean f44845g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public c f44592h;
+    public c f44846h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public boolean f44593i;
-    public r j;
-    public f k;
+    public boolean f44847i;
+    public m j;
+    public g k;
 
     public final void b() {
-        if (this.f44586b == null) {
-            FrameLayout frameLayout = (FrameLayout) View.inflate(getContext(), R.layout.f28853d7, null);
-            this.f44586b = frameLayout;
-            this.f44587c = (CoordinatorLayout) frameLayout.findViewById(R.id.coordinator);
-            FrameLayout frameLayout2 = (FrameLayout) this.f44586b.findViewById(R.id.design_bottom_sheet);
-            this.f44588d = frameLayout2;
+        if (this.f44840b == null) {
+            FrameLayout frameLayout = (FrameLayout) View.inflate(getContext(), R.layout.d7, null);
+            this.f44840b = frameLayout;
+            this.f44841c = (CoordinatorLayout) frameLayout.findViewById(R.id.coordinator);
+            FrameLayout frameLayout2 = (FrameLayout) this.f44840b.findViewById(R.id.design_bottom_sheet);
+            this.f44842d = frameLayout2;
             BottomSheetBehavior bottomSheetBehaviorD = BottomSheetBehavior.D(frameLayout2);
-            this.f44585a = bottomSheetBehaviorD;
+            this.f44839a = bottomSheetBehaviorD;
             bottomSheetBehaviorD.w(this.k);
-            this.f44585a.J(this.f44589e);
-            this.j = new r(this.f44585a, this.f44588d);
+            this.f44839a.J(this.f44843e);
+            this.j = new m(this.f44839a, this.f44842d);
         }
     }
 
     public final BottomSheetBehavior c() {
-        if (this.f44585a == null) {
+        if (this.f44839a == null) {
             b();
         }
-        return this.f44585a;
+        return this.f44839a;
     }
 
     @Override // android.app.Dialog, android.content.DialogInterface
@@ -80,28 +78,28 @@ public final class d extends E {
         super.cancel();
     }
 
-    public final FrameLayout d(View view, int i10, ViewGroup.LayoutParams layoutParams) {
+    public final FrameLayout d(View view, int i7, ViewGroup.LayoutParams layoutParams) {
         b();
-        CoordinatorLayout coordinatorLayout = (CoordinatorLayout) this.f44586b.findViewById(R.id.coordinator);
-        if (i10 != 0 && view == null) {
-            view = getLayoutInflater().inflate(i10, (ViewGroup) coordinatorLayout, false);
+        CoordinatorLayout coordinatorLayout = (CoordinatorLayout) this.f44840b.findViewById(R.id.coordinator);
+        if (i7 != 0 && view == null) {
+            view = getLayoutInflater().inflate(i7, (ViewGroup) coordinatorLayout, false);
         }
-        if (this.f44593i) {
-            FrameLayout frameLayout = this.f44588d;
-            C c10 = new C(18, this);
-            WeakHashMap weakHashMap = Q.f47586a;
-            H.m(frameLayout, c10);
+        if (this.f44847i) {
+            FrameLayout frameLayout = this.f44842d;
+            p182m8.b bVar = new p182m8.b(24, this);
+            WeakHashMap weakHashMap = O.f47660a;
+            F.m(frameLayout, bVar);
         }
-        this.f44588d.removeAllViews();
+        this.f44842d.removeAllViews();
         if (layoutParams == null) {
-            this.f44588d.addView(view);
+            this.f44842d.addView(view);
         } else {
-            this.f44588d.addView(view, layoutParams);
+            this.f44842d.addView(view, layoutParams);
         }
         coordinatorLayout.findViewById(R.id.touch_outside).setOnClickListener(new i(2, this));
-        Q.n(this.f44588d, new F6.a(3, this));
-        this.f44588d.setOnTouchListener(new Q6.b(1));
-        return this.f44586b;
+        O.n(this.f44842d, new F6.a(3, this));
+        this.f44842d.setOnTouchListener(new Q6.b(1));
+        return this.f44840b;
     }
 
     @Override // android.app.Dialog, android.view.Window.Callback
@@ -109,30 +107,30 @@ public final class d extends E {
         super.onAttachedToWindow();
         Window window = getWindow();
         if (window != null) {
-            boolean z = this.f44593i && Color.alpha(window.getNavigationBarColor()) < 255;
-            FrameLayout frameLayout = this.f44586b;
+            boolean z = this.f44847i && Color.alpha(window.getNavigationBarColor()) < 255;
+            FrameLayout frameLayout = this.f44840b;
             if (frameLayout != null) {
                 frameLayout.setFitsSystemWindows(!z);
             }
-            CoordinatorLayout coordinatorLayout = this.f44587c;
+            CoordinatorLayout coordinatorLayout = this.f44841c;
             if (coordinatorLayout != null) {
                 coordinatorLayout.setFitsSystemWindows(!z);
             }
-            h.p(window, !z);
-            c cVar = this.f44592h;
+            Z4.a.x(window, !z);
+            c cVar = this.f44846h;
             if (cVar != null) {
                 cVar.e(window);
             }
         }
-        r rVar = this.j;
-        if (rVar == null) {
+        m mVar = this.j;
+        if (mVar == null) {
             return;
         }
-        View view = (View) rVar.f13319d;
-        G6.d dVar = (G6.d) rVar.f13317b;
-        if (this.f44589e) {
+        View view = (View) mVar.f13762d;
+        G6.d dVar = (G6.d) mVar.f13760b;
+        if (this.f44843e) {
             if (dVar != null) {
-                dVar.b((G6.b) rVar.f13318c, view, false);
+                dVar.b((G6.b) mVar.f13761c, view, false);
             }
         } else if (dVar != null) {
             dVar.c(view);
@@ -153,22 +151,22 @@ public final class d extends E {
     @Override // android.app.Dialog, android.view.Window.Callback
     public final void onDetachedFromWindow() {
         G6.d dVar;
-        c cVar = this.f44592h;
+        c cVar = this.f44846h;
         if (cVar != null) {
             cVar.e(null);
         }
-        r rVar = this.j;
-        if (rVar == null || (dVar = (G6.d) rVar.f13317b) == null) {
+        m mVar = this.j;
+        if (mVar == null || (dVar = (G6.d) mVar.f13760b) == null) {
             return;
         }
-        dVar.c((View) rVar.f13319d);
+        dVar.c((View) mVar.f13762d);
     }
 
     @Override // p031c.l, android.app.Dialog
     public final void onStart() {
         super.onStart();
-        BottomSheetBehavior bottomSheetBehavior = this.f44585a;
-        if (bottomSheetBehavior == null || bottomSheetBehavior.f23573L != 5) {
+        BottomSheetBehavior bottomSheetBehavior = this.f44839a;
+        if (bottomSheetBehavior == null || bottomSheetBehavior.f22803L != 5) {
             return;
         }
         bottomSheetBehavior.L(4);
@@ -176,22 +174,22 @@ public final class d extends E {
 
     @Override // android.app.Dialog
     public final void setCancelable(boolean z) {
-        r rVar;
+        m mVar;
         super.setCancelable(z);
-        if (this.f44589e != z) {
-            this.f44589e = z;
-            BottomSheetBehavior bottomSheetBehavior = this.f44585a;
+        if (this.f44843e != z) {
+            this.f44843e = z;
+            BottomSheetBehavior bottomSheetBehavior = this.f44839a;
             if (bottomSheetBehavior != null) {
                 bottomSheetBehavior.J(z);
             }
-            if (getWindow() == null || (rVar = this.j) == null) {
+            if (getWindow() == null || (mVar = this.j) == null) {
                 return;
             }
-            View view = (View) rVar.f13319d;
-            G6.d dVar = (G6.d) rVar.f13317b;
-            if (this.f44589e) {
+            View view = (View) mVar.f13762d;
+            G6.d dVar = (G6.d) mVar.f13760b;
+            if (this.f44843e) {
                 if (dVar != null) {
-                    dVar.b((G6.b) rVar.f13318c, view, false);
+                    dVar.b((G6.b) mVar.f13761c, view, false);
                 }
             } else if (dVar != null) {
                 dVar.c(view);
@@ -202,16 +200,16 @@ public final class d extends E {
     @Override // android.app.Dialog
     public final void setCanceledOnTouchOutside(boolean z) {
         super.setCanceledOnTouchOutside(z);
-        if (z && !this.f44589e) {
-            this.f44589e = true;
+        if (z && !this.f44843e) {
+            this.f44843e = true;
         }
-        this.f44590f = z;
-        this.f44591g = true;
+        this.f44844f = z;
+        this.f44845g = true;
     }
 
     @Override // androidx.appcompat.app.E, p031c.l, android.app.Dialog
-    public final void setContentView(int i10) {
-        super.setContentView(d(null, i10, null));
+    public final void setContentView(int i7) {
+        super.setContentView(d(null, i7, null));
     }
 
     @Override // androidx.appcompat.app.E, p031c.l, android.app.Dialog

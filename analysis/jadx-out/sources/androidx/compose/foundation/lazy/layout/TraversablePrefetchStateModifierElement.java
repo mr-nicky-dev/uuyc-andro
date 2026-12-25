@@ -1,26 +1,26 @@
 package androidx.compose.foundation.lazy.layout;
 
-import Oe.k;
+import Qe.k;
 import S0.o;
 import p175m0.K;
 import p175m0.a0;
-import p236q1.AbstractC2278a0;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class TraversablePrefetchStateModifierElement extends AbstractC2278a0 {
+final class TraversablePrefetchStateModifierElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final K f18327b;
+    public final K f18866b;
 
     public TraversablePrefetchStateModifierElement(K k) {
-        this.f18327b = k;
+        this.f18866b = k;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
         a0 a0Var = new a0();
-        a0Var.f41433o = this.f18327b;
+        a0Var.f41250o = this.f18866b;
         return a0Var;
     }
 
@@ -28,19 +28,19 @@ final class TraversablePrefetchStateModifierElement extends AbstractC2278a0 {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof TraversablePrefetchStateModifierElement) && k.a(this.f18327b, ((TraversablePrefetchStateModifierElement) obj).f18327b);
+        return (obj instanceof TraversablePrefetchStateModifierElement) && k.a(this.f18866b, ((TraversablePrefetchStateModifierElement) obj).f18866b);
     }
 
     public final int hashCode() {
-        return this.f18327b.hashCode();
+        return this.f18866b.hashCode();
     }
 
     public final String toString() {
-        return "TraversablePrefetchStateModifierElement(prefetchState=" + this.f18327b + ')';
+        return "TraversablePrefetchStateModifierElement(prefetchState=" + this.f18866b + ')';
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        ((a0) oVar).f41433o = this.f18327b;
+        ((a0) oVar).f41250o = this.f18866b;
     }
 }

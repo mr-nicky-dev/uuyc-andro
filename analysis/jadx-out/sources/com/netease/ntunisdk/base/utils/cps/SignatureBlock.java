@@ -7,7 +7,7 @@ import java.io.UnsupportedEncodingException;
 import java.util.Iterator;
 import java.util.LinkedList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SignatureBlock {
     LinkedList<IdValue> idValuesList = new LinkedList<>();
@@ -15,13 +15,11 @@ public class SignatureBlock {
     long size1;
     long size2;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class IdValue {
         static final int CUSTOM_CHANNEL_ID = -15322781;
         static final int V2_MARK = 1896449818;
-
-        /* JADX INFO: renamed from: id, reason: collision with root package name */
-        int f27967id;
+        int id;
         long size;
         byte[] value;
 
@@ -29,7 +27,7 @@ public class SignatureBlock {
             this.size = a.a(randomAccessFile);
             byte[] bArr = new byte[4];
             randomAccessFile.readFully(bArr);
-            this.f27967id = a.a(bArr[0], bArr[1], bArr[2], bArr[3]);
+            this.id = a.a(bArr[0], bArr[1], bArr[2], bArr[3]);
             byte[] bArr2 = new byte[(int) (this.size - 4)];
             this.value = bArr2;
             randomAccessFile.readFully(bArr2);
@@ -40,7 +38,7 @@ public class SignatureBlock {
         }
 
         public boolean hasV2Mark() {
-            return V2_MARK == this.f27967id;
+            return V2_MARK == this.id;
         }
     }
 
@@ -78,7 +76,7 @@ public class SignatureBlock {
 
     public String getChannel() throws UnsupportedEncodingException {
         for (IdValue idValue : this.idValuesList) {
-            if (idValue.f27967id == -15322781) {
+            if (idValue.id == -15322781) {
                 return idValue.getValue();
             }
         }

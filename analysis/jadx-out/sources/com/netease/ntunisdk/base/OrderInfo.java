@@ -1,7 +1,7 @@
 package com.netease.ntunisdk.base;
 
 import H.b;
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.text.TextUtils;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 import com.xiaomi.mipush.sdk.Constants;
@@ -15,9 +15,9 @@ import java.util.Map;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class OrderInfo implements Serializable {
     public static final int NT_OS_SDK_INVALID_CURRENCY = 9;
@@ -37,105 +37,105 @@ public class OrderInfo implements Serializable {
     public static final int S_WRONG_PRODUCT_ID = 7;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static Hashtable<String, ProductInfo> f27263a = new Hashtable<>();
+    private static Hashtable<String, ProductInfo> f26492a = new Hashtable<>();
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    private String f27264A;
+    private String f26493A;
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    private String f27265B;
+    private String f26494B;
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    private int f27266C;
+    private int f26495C;
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    private String f27267D;
+    private String f26496D;
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    private String f27268E;
+    private String f26497E;
 
     /* JADX INFO: renamed from: F, reason: collision with root package name */
-    private String f27269F;
+    private String f26498F;
 
     /* JADX INFO: renamed from: G, reason: collision with root package name */
-    private long f27270G;
+    private long f26499G;
 
     /* JADX INFO: renamed from: H, reason: collision with root package name */
-    private int f27271H;
+    private int f26500H;
 
     /* JADX INFO: renamed from: I, reason: collision with root package name */
-    private String f27272I;
+    private String f26501I;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f27273b;
+    private String f26502b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f27274c;
+    private String f26503c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private String f27275d;
+    private String f26504d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private float f27276e;
+    private float f26505e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private int f27277f;
+    private int f26506f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private String f27278g;
+    private String f26507g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private int f27279h;
+    private int f26508h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private String f27280i;
+    private String f26509i;
     private String j;
     private String k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private String f27281l;
+    private String f26510l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private String f27282m;
+    private String f26511m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private String f27283n;
+    private String f26512n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    private boolean f27284o;
+    private boolean f26513o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private String f27285p;
+    private String f26514p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    private String f27286q;
+    private String f26515q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    private String f27287r;
+    private String f26516r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    private String f27288s;
+    private String f26517s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    private String f27289t;
+    private String f26518t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    private String f27290u;
+    private String f26519u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    private String f27291v;
+    private String f26520v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    private String f27292w;
+    private String f26521w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    private String f27293x;
+    private String f26522x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    private int f27294y;
+    private int f26523y;
     private int z;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class ProductInfo {
         public int exchangeRatio;
         public String jellyExtra;
@@ -149,34 +149,34 @@ public class OrderInfo implements Serializable {
     }
 
     public OrderInfo(String str) {
-        this.f27276e = -1.0f;
-        this.f27277f = 1;
-        this.f27278g = "";
-        this.f27279h = 0;
-        this.f27280i = "";
+        this.f26505e = -1.0f;
+        this.f26506f = 1;
+        this.f26507g = "";
+        this.f26508h = 0;
+        this.f26509i = "";
         this.j = "";
         this.k = "";
-        this.f27281l = "";
-        this.f27282m = "";
-        this.f27283n = "";
-        this.f27284o = false;
-        this.f27285p = "";
-        this.f27286q = "";
-        this.f27287r = "";
-        this.f27288s = "";
-        this.f27289t = "";
-        this.f27290u = "";
-        this.f27291v = "";
-        this.f27292w = "";
-        this.f27293x = "";
-        this.f27264A = "";
-        this.f27265B = "";
-        this.f27266C = -1;
-        this.f27267D = "";
-        this.f27272I = "";
-        this.f27268E = "";
+        this.f26510l = "";
+        this.f26511m = "";
+        this.f26512n = "";
+        this.f26513o = false;
+        this.f26514p = "";
+        this.f26515q = "";
+        this.f26516r = "";
+        this.f26517s = "";
+        this.f26518t = "";
+        this.f26519u = "";
+        this.f26520v = "";
+        this.f26521w = "";
+        this.f26522x = "";
+        this.f26493A = "";
+        this.f26494B = "";
+        this.f26495C = -1;
+        this.f26496D = "";
+        this.f26501I = "";
+        this.f26497E = "";
         setProductId(str);
-        this.f27270G = System.currentTimeMillis();
+        this.f26499G = System.currentTimeMillis();
     }
 
     public static void a(String str) {
@@ -203,7 +203,7 @@ public class OrderInfo implements Serializable {
             if (iIntValue <= 0) {
                 iIntValue = 1;
             }
-            int i10 = iIntValue;
+            int i7 = iIntValue;
             Map map3 = new HashMap();
             JSONObject jSONObjectOptJSONObject2 = jSONObject.optJSONObject("channel_goodsids");
             if (jSONObjectOptJSONObject2 != null && jSONObjectOptJSONObject2.length() > 0) {
@@ -221,7 +221,7 @@ public class OrderInfo implements Serializable {
             if (jSONObjectOptJSONObject4 != null && jSONObjectOptJSONObject4.length() > 0) {
                 string = jSONObjectOptJSONObject4.toString();
             }
-            regProduct(strOptString, strOptString2, fOptDouble, i10, map4, map6, map2, string);
+            regProduct(strOptString, strOptString2, fOptDouble, i7, map4, map6, map2, string);
         } catch (JSONException e5) {
             e5.printStackTrace();
         }
@@ -240,11 +240,11 @@ public class OrderInfo implements Serializable {
     }
 
     public static Hashtable<String, ProductInfo> getProductList() {
-        return f27263a;
+        return f26492a;
     }
 
     public static boolean hasProduct(String str) {
-        return f27263a.containsKey(str);
+        return f26492a.containsKey(str);
     }
 
     public static OrderInfo jsonStr2Obj(String str) {
@@ -399,31 +399,31 @@ public class OrderInfo implements Serializable {
         return jSONObject;
     }
 
-    public static void regProduct(String str, String str2, float f10, int i10, Map<String, String> map) {
-        StringBuilder sbI = AbstractC2594p.i("regProduct: ", str, " ", str2, " ");
+    public static void regProduct(String str, String str2, float f10, int i7, Map<String, String> map) {
+        StringBuilder sbI = AbstractC2552p.i("regProduct: ", str, " ", str2, " ");
         sbI.append(f10);
         sbI.append(" ");
-        sbI.append(i10);
+        sbI.append(i7);
         sbI.append(" ");
         sbI.append(map == null ? "" : map.toString());
         UniSdkUtils.i("UniSDK OrderInfo", sbI.toString());
-        ProductInfo productInfo = f27263a.containsKey(str) ? f27263a.get(str) : new ProductInfo();
+        ProductInfo productInfo = f26492a.containsKey(str) ? f26492a.get(str) : new ProductInfo();
         productInfo.productId = str;
         productInfo.productName = str2;
         productInfo.productPrice = f10;
-        productInfo.exchangeRatio = i10;
+        productInfo.exchangeRatio = i7;
         if (map != null) {
             productInfo.sdkPids.putAll(map);
         }
         productInfo.payChannel = ((SdkBase) SdkMgr.getInst()).choosePayChannel(map);
         UniSdkUtils.i("UniSDK OrderInfo", "choose payChannel:" + productInfo.payChannel + " for pId:" + productInfo.productId);
-        f27263a.put(str, productInfo);
+        f26492a.put(str, productInfo);
     }
 
     public static List toList(JSONArray jSONArray) throws JSONException {
         ArrayList arrayList = new ArrayList();
-        for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-            Object map = jSONArray.get(i10);
+        for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+            Object map = jSONArray.get(i7);
             if (map instanceof JSONArray) {
                 map = toList((JSONArray) map);
             } else if (map instanceof JSONObject) {
@@ -451,11 +451,11 @@ public class OrderInfo implements Serializable {
     }
 
     public String getAid() {
-        return this.f27293x;
+        return this.f26522x;
     }
 
     public String getArrPriceLocaleId() {
-        return this.f27287r;
+        return this.f26516r;
     }
 
     public Map<String, Integer> getChannelGoodsTypes() {
@@ -467,27 +467,27 @@ public class OrderInfo implements Serializable {
     }
 
     public int getCount() {
-        if (this.f27277f <= 0) {
-            this.f27277f = 1;
+        if (this.f26506f <= 0) {
+            this.f26506f = 1;
         }
-        return this.f27277f;
+        return this.f26506f;
     }
 
     public String getCpOrderId() {
-        return this.f27269F;
+        return this.f26498F;
     }
 
     public String getCurOrderChannel() {
         UniSdkUtils.d("UniSDK OrderInfo", "getCurOrderChannel...");
-        return this.f27281l;
+        return this.f26510l;
     }
 
     public String getExtendJson() {
-        return this.f27268E;
+        return this.f26497E;
     }
 
     public String getExternalChannelId() {
-        return this.f27283n;
+        return this.f26512n;
     }
 
     public String getFFChannel() {
@@ -508,31 +508,31 @@ public class OrderInfo implements Serializable {
     }
 
     public int getJfAasFfCode() {
-        return this.f27266C;
+        return this.f26495C;
     }
 
     public String getJfAasFfRule() {
-        return this.f27267D;
+        return this.f26496D;
     }
 
     public int getJfCode() {
-        return this.f27294y;
+        return this.f26523y;
     }
 
     public String getJfExtInfo() {
-        return this.f27288s;
+        return this.f26517s;
     }
 
     public String getJfExtraJson() {
-        return this.f27272I;
+        return this.f26501I;
     }
 
     public String getJfGas3Url() {
-        return this.f27289t;
+        return this.f26518t;
     }
 
     public String getJfMessage() {
-        return this.f27264A;
+        return this.f26493A;
     }
 
     public int getJfSubCode() {
@@ -541,23 +541,23 @@ public class OrderInfo implements Serializable {
 
     public String getOrderChannel() {
         UniSdkUtils.d("UniSDK OrderInfo", "getOrderChannel...");
-        if (!TextUtils.isEmpty(this.f27281l)) {
-            return this.f27281l;
+        if (!TextUtils.isEmpty(this.f26510l)) {
+            return this.f26510l;
         }
         UniSdkUtils.d("UniSDK OrderInfo", "getPayChannel()");
         return getPayChannel();
     }
 
     public String getOrderCurrency() {
-        return this.f27282m;
+        return this.f26511m;
     }
 
     public String getOrderDesc() {
-        return this.f27278g;
+        return this.f26507g;
     }
 
     public String getOrderErrReason() {
-        return this.f27280i;
+        return this.f26509i;
     }
 
     public String getOrderEtc() {
@@ -565,15 +565,15 @@ public class OrderInfo implements Serializable {
     }
 
     public String getOrderId() {
-        return TextUtils.isEmpty(this.f27273b) ? "" : this.f27273b;
+        return TextUtils.isEmpty(this.f26502b) ? "" : this.f26502b;
     }
 
     public int getOrderStatus() {
-        return this.f27279h;
+        return this.f26508h;
     }
 
     public int getOrderType() {
-        return this.f27271H;
+        return this.f26500H;
     }
 
     public String getPayChannel() {
@@ -583,7 +583,7 @@ public class OrderInfo implements Serializable {
 
     public float getProductCurrentPrice() {
         ProductInfo productInfoA;
-        return (this.f27276e >= 0.0f || (productInfoA = a()) == null) ? this.f27276e : productInfoA.productPrice;
+        return (this.f26505e >= 0.0f || (productInfoA = a()) == null) ? this.f26505e : productInfoA.productPrice;
     }
 
     public int getProductExchangeRatio() {
@@ -595,7 +595,7 @@ public class OrderInfo implements Serializable {
     }
 
     public String getProductId() {
-        return this.f27275d;
+        return this.f26504d;
     }
 
     public String getProductName() {
@@ -612,11 +612,11 @@ public class OrderInfo implements Serializable {
     }
 
     public String getQrCodeParams() {
-        return this.f27285p;
+        return this.f26514p;
     }
 
     public String getSdkOrderId() {
-        String str = TextUtils.isEmpty(this.f27274c) ? this.f27273b : this.f27274c;
+        String str = TextUtils.isEmpty(this.f26503c) ? this.f26502b : this.f26503c;
         return str == null ? "" : str;
     }
 
@@ -629,7 +629,7 @@ public class OrderInfo implements Serializable {
     }
 
     public String getServerId() {
-        return this.f27291v;
+        return this.f26520v;
     }
 
     public String getSignature() {
@@ -637,23 +637,23 @@ public class OrderInfo implements Serializable {
     }
 
     public long getTimeStamp() {
-        return this.f27270G;
+        return this.f26499G;
     }
 
     public String getUid() {
-        return this.f27292w;
+        return this.f26521w;
     }
 
     public String getUnisdkJfExtCid() {
-        return this.f27265B;
+        return this.f26494B;
     }
 
     public String getUserData() {
-        return this.f27286q;
+        return this.f26515q;
     }
 
     public String getUserName() {
-        return this.f27290u;
+        return this.f26519u;
     }
 
     public boolean isCartOrder() {
@@ -666,7 +666,7 @@ public class OrderInfo implements Serializable {
     }
 
     public boolean isWebPayment() {
-        return this.f27284o;
+        return this.f26513o;
     }
 
     public JSONArray produceCartInfo() {
@@ -675,12 +675,12 @@ public class OrderInfo implements Serializable {
             try {
                 if (jSONArrayB.length() > 0) {
                     float f10 = 0.0f;
-                    for (int i10 = 0; i10 < jSONArrayB.length(); i10++) {
-                        JSONObject jSONObjectOptJSONObject = jSONArrayB.optJSONObject(i10);
+                    for (int i7 = 0; i7 < jSONArrayB.length(); i7++) {
+                        JSONObject jSONObjectOptJSONObject = jSONArrayB.optJSONObject(i7);
                         String strOptString = jSONObjectOptJSONObject.optString("goodsid");
                         int iOptInt = jSONObjectOptJSONObject.optInt("goodscount");
                         if (!TextUtils.isEmpty(strOptString) && hasProduct(strOptString) && iOptInt > 0) {
-                            ProductInfo productInfo = f27263a.get(strOptString);
+                            ProductInfo productInfo = f26492a.get(strOptString);
                             if (productInfo == null) {
                                 throw new IllegalStateException("production for [" + strOptString + "] not found");
                             }
@@ -704,27 +704,27 @@ public class OrderInfo implements Serializable {
     }
 
     public void setAid(String str) {
-        this.f27293x = str;
+        this.f26522x = str;
     }
 
     public void setArrPriceLocaleId(String str) {
-        this.f27287r = str;
+        this.f26516r = str;
     }
 
-    public void setCount(int i10) {
-        this.f27277f = i10;
+    public void setCount(int i7) {
+        this.f26506f = i7;
     }
 
     public void setCpOrderId(String str) {
-        this.f27269F = str;
+        this.f26498F = str;
     }
 
     public void setExtendJson(String str) {
-        this.f27268E = str;
+        this.f26497E = str;
     }
 
     public void setExternalChannelId(String str) {
-        this.f27283n = str;
+        this.f26512n = str;
     }
 
     public void setIsQRCodeOrder(boolean z) {
@@ -732,55 +732,55 @@ public class OrderInfo implements Serializable {
     }
 
     public void setIsWebPayment(boolean z) {
-        this.f27284o = z;
+        this.f26513o = z;
     }
 
-    public void setJfAasFfCode(int i10) {
-        this.f27266C = i10;
+    public void setJfAasFfCode(int i7) {
+        this.f26495C = i7;
     }
 
     public void setJfAasFfRule(String str) {
-        this.f27267D = str;
+        this.f26496D = str;
     }
 
-    public void setJfCode(int i10) {
-        this.f27294y = i10;
+    public void setJfCode(int i7) {
+        this.f26523y = i7;
     }
 
     public void setJfExtInfo(String str) {
-        this.f27288s = str;
+        this.f26517s = str;
     }
 
     public void setJfExtraJson(String str) {
-        this.f27272I = str;
+        this.f26501I = str;
     }
 
     public void setJfGas3Url(String str) {
-        this.f27289t = str;
+        this.f26518t = str;
     }
 
     public void setJfMessage(String str) {
-        this.f27264A = str;
+        this.f26493A = str;
     }
 
-    public void setJfSubCode(int i10) {
-        this.z = i10;
+    public void setJfSubCode(int i7) {
+        this.z = i7;
     }
 
     public void setOrderChannel(String str) {
-        this.f27281l = str;
+        this.f26510l = str;
     }
 
     public void setOrderCurrency(String str) {
-        this.f27282m = str;
+        this.f26511m = str;
     }
 
     public void setOrderDesc(String str) {
-        this.f27278g = str;
+        this.f26507g = str;
     }
 
     public void setOrderErrReason(String str) {
-        this.f27280i = str;
+        this.f26509i = str;
     }
 
     public void setOrderEtc(String str) {
@@ -788,38 +788,38 @@ public class OrderInfo implements Serializable {
     }
 
     public void setOrderId(String str) {
-        this.f27273b = str;
+        this.f26502b = str;
     }
 
-    public void setOrderStatus(int i10) {
-        this.f27279h = i10;
+    public void setOrderStatus(int i7) {
+        this.f26508h = i7;
     }
 
-    public void setOrderType(int i10) {
-        this.f27271H = i10;
+    public void setOrderType(int i7) {
+        this.f26500H = i7;
     }
 
     public void setProductCurrentPrice(float f10) throws Exception {
         if (f10 < 0.0f || f10 > Float.MAX_VALUE) {
             throw new Exception("product price error:".concat(String.valueOf(f10)));
         }
-        this.f27276e = f10;
+        this.f26505e = f10;
     }
 
     public void setProductId(String str) {
-        this.f27275d = str;
+        this.f26504d = str;
     }
 
     public void setQrCodeParams(String str) {
-        this.f27285p = str;
+        this.f26514p = str;
     }
 
     public void setSdkOrderId(String str) {
-        this.f27274c = str;
+        this.f26503c = str;
     }
 
     public void setServerId(String str) {
-        this.f27291v = str;
+        this.f26520v = str;
     }
 
     public void setSignature(String str) {
@@ -827,46 +827,46 @@ public class OrderInfo implements Serializable {
     }
 
     public void setUid(String str) {
-        this.f27292w = str;
+        this.f26521w = str;
     }
 
     public void setUnisdkJfExtCid(String str) {
-        this.f27265B = str;
+        this.f26494B = str;
     }
 
     public void setUserData(String str) {
-        this.f27286q = str;
+        this.f26515q = str;
     }
 
     public void setUserName(String str) {
-        this.f27290u = str;
+        this.f26519u = str;
     }
 
     public String toString() {
-        String str = this.f27273b;
+        String str = this.f26502b;
         String str2 = this.j;
-        String str3 = this.f27286q;
-        String str4 = this.f27288s;
-        int i10 = this.f27294y;
-        int i11 = this.z;
-        String str5 = this.f27264A;
-        String str6 = this.f27287r;
-        String str7 = this.f27265B;
-        String str8 = this.f27290u;
-        String str9 = this.f27291v;
-        String str10 = this.f27292w;
-        String str11 = this.f27293x;
-        int i12 = this.f27266C;
-        String str12 = this.f27268E;
-        StringBuilder sbI = AbstractC2594p.i("orderId:", str, "&orderEtc:", str2, "&userData:");
-        AbstractC0978a.w(sbI, str3, "&jfExtInfo:", str4, "&jfCode:");
-        b.w(sbI, i10, "&jfSubCode:", i11, "&jfMessage:");
-        AbstractC0978a.w(sbI, str5, "&arrPriceLocaleId:", str6, "&unisdkJfExtCid:");
-        AbstractC0978a.w(sbI, str7, "&userName:", str8, "&serverId:");
-        AbstractC0978a.w(sbI, str9, "&uid:", str10, "&aid:");
+        String str3 = this.f26515q;
+        String str4 = this.f26517s;
+        int i7 = this.f26523y;
+        int i10 = this.z;
+        String str5 = this.f26493A;
+        String str6 = this.f26516r;
+        String str7 = this.f26494B;
+        String str8 = this.f26519u;
+        String str9 = this.f26520v;
+        String str10 = this.f26521w;
+        String str11 = this.f26522x;
+        int i11 = this.f26495C;
+        String str12 = this.f26497E;
+        StringBuilder sbI = AbstractC2552p.i("orderId:", str, "&orderEtc:", str2, "&userData:");
+        AbstractC0945a.v(sbI, str3, "&jfExtInfo:", str4, "&jfCode:");
+        b.w(sbI, i7, "&jfSubCode:", i10, "&jfMessage:");
+        AbstractC0945a.v(sbI, str5, "&arrPriceLocaleId:", str6, "&unisdkJfExtCid:");
+        AbstractC0945a.v(sbI, str7, "&userName:", str8, "&serverId:");
+        AbstractC0945a.v(sbI, str9, "&uid:", str10, "&aid:");
         sbI.append(str11);
         sbI.append("&jfAasFfCode:");
-        sbI.append(i12);
+        sbI.append(i11);
         sbI.append("&extendJson:");
         sbI.append(str12);
         return sbI.toString();
@@ -886,8 +886,8 @@ public class OrderInfo implements Serializable {
         return hasProduct(productId);
     }
 
-    public static void regProduct(String str, String str2, float f10, int i10) {
-        regProduct(str, str2, f10, i10, null);
+    public static void regProduct(String str, String str2, float f10, int i7) {
+        regProduct(str, str2, f10, i7, null);
     }
 
     public static void regProduct(String str) {
@@ -940,59 +940,59 @@ public class OrderInfo implements Serializable {
     }
 
     private ProductInfo a() {
-        return f27263a.get(this.f27275d);
+        return f26492a.get(this.f26504d);
     }
 
     public OrderInfo(OrderInfo orderInfo) {
-        this.f27276e = -1.0f;
-        this.f27277f = 1;
-        this.f27278g = "";
-        this.f27279h = 0;
-        this.f27280i = "";
+        this.f26505e = -1.0f;
+        this.f26506f = 1;
+        this.f26507g = "";
+        this.f26508h = 0;
+        this.f26509i = "";
         this.j = "";
         this.k = "";
-        this.f27281l = "";
-        this.f27282m = "";
-        this.f27283n = "";
-        this.f27284o = false;
-        this.f27285p = "";
-        this.f27286q = "";
-        this.f27287r = "";
-        this.f27288s = "";
-        this.f27289t = "";
-        this.f27290u = "";
-        this.f27291v = "";
-        this.f27292w = "";
-        this.f27293x = "";
-        this.f27264A = "";
-        this.f27265B = "";
-        this.f27266C = -1;
-        this.f27267D = "";
-        this.f27272I = "";
-        this.f27268E = "";
-        this.f27273b = orderInfo.f27273b;
-        this.f27274c = orderInfo.f27274c;
-        this.f27269F = orderInfo.f27269F;
-        this.f27275d = orderInfo.f27275d;
-        this.f27276e = orderInfo.f27276e;
-        this.f27277f = orderInfo.f27277f;
-        this.f27278g = orderInfo.f27278g;
-        this.f27279h = orderInfo.f27279h;
-        this.f27280i = orderInfo.f27280i;
+        this.f26510l = "";
+        this.f26511m = "";
+        this.f26512n = "";
+        this.f26513o = false;
+        this.f26514p = "";
+        this.f26515q = "";
+        this.f26516r = "";
+        this.f26517s = "";
+        this.f26518t = "";
+        this.f26519u = "";
+        this.f26520v = "";
+        this.f26521w = "";
+        this.f26522x = "";
+        this.f26493A = "";
+        this.f26494B = "";
+        this.f26495C = -1;
+        this.f26496D = "";
+        this.f26501I = "";
+        this.f26497E = "";
+        this.f26502b = orderInfo.f26502b;
+        this.f26503c = orderInfo.f26503c;
+        this.f26498F = orderInfo.f26498F;
+        this.f26504d = orderInfo.f26504d;
+        this.f26505e = orderInfo.f26505e;
+        this.f26506f = orderInfo.f26506f;
+        this.f26507g = orderInfo.f26507g;
+        this.f26508h = orderInfo.f26508h;
+        this.f26509i = orderInfo.f26509i;
         this.j = orderInfo.j;
         this.k = orderInfo.k;
-        this.f27281l = orderInfo.f27281l;
-        this.f27282m = orderInfo.f27282m;
-        this.f27284o = orderInfo.f27284o;
-        this.f27285p = orderInfo.f27285p;
-        this.f27270G = System.currentTimeMillis();
+        this.f26510l = orderInfo.f26510l;
+        this.f26511m = orderInfo.f26511m;
+        this.f26513o = orderInfo.f26513o;
+        this.f26514p = orderInfo.f26514p;
+        this.f26499G = System.currentTimeMillis();
     }
 
-    public static void regProduct(String str, String str2, float f10, int i10, Map<String, String> map, Map<String, Integer> map2, Map<String, Integer> map3, String str3) {
+    public static void regProduct(String str, String str2, float f10, int i7, Map<String, String> map, Map<String, Integer> map2, Map<String, Integer> map3, String str3) {
         ProductInfo productInfo;
-        regProduct(str, str2, f10, i10, map);
-        if (f27263a.containsKey(str)) {
-            productInfo = f27263a.get(str);
+        regProduct(str, str2, f10, i7, map);
+        if (f26492a.containsKey(str)) {
+            productInfo = f26492a.get(str);
         } else {
             productInfo = new ProductInfo();
         }

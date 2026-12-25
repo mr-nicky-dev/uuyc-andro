@@ -1,66 +1,54 @@
 package Cf;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class K {
+public final class K extends Z {
 
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final String[] f3553a;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public static final K f3857d = new K(L.f3858a);
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final byte[] f3554b;
-
-    static {
-        String[] strArr = new String[93];
-        for (int i10 = 0; i10 < 32; i10++) {
-            strArr[i10] = "\\u" + b(i10 >> 12) + b(i10 >> 8) + b(i10 >> 4) + b(i10);
-        }
-        strArr[34] = "\\\"";
-        strArr[92] = "\\\\";
-        strArr[9] = "\\t";
-        strArr[8] = "\\b";
-        strArr[10] = "\\n";
-        strArr[13] = "\\r";
-        strArr[12] = "\\f";
-        f3553a = strArr;
-        byte[] bArr = new byte[93];
-        for (int i11 = 0; i11 < 32; i11++) {
-            bArr[i11] = 1;
-        }
-        bArr[34] = 34;
-        bArr[92] = 92;
-        bArr[9] = 116;
-        bArr[8] = 98;
-        bArr[10] = 110;
-        bArr[13] = 114;
-        bArr[12] = 102;
-        f3554b = bArr;
+    @Override // Cf.AbstractC0271n
+    public final int d(Object obj) {
+        long[] jArr = (long[]) obj;
+        Qe.k.e(jArr, "<this>");
+        return jArr.length;
     }
 
-    public static final void a(StringBuilder sb2, String str) {
-        Oe.k.e(str, "value");
-        sb2.append('\"');
-        int length = str.length();
-        int i10 = 0;
-        for (int i11 = 0; i11 < length; i11++) {
-            char cCharAt = str.charAt(i11);
-            String[] strArr = f3553a;
-            if (cCharAt < strArr.length && strArr[cCharAt] != null) {
-                sb2.append((CharSequence) str, i10, i11);
-                sb2.append(strArr[cCharAt]);
-                i10 = i11 + 1;
-            }
-        }
-        if (i10 != 0) {
-            sb2.append((CharSequence) str, i10, str.length());
-        } else {
-            sb2.append(str);
-        }
-        sb2.append('\"');
+    @Override // Cf.AbstractC0271n
+    public final void g(Bf.a aVar, int i7, Object obj) {
+        J j = (J) obj;
+        Qe.k.e(j, "builder");
+        long jT = aVar.t(this.f3888c, i7);
+        j.b(j.d() + 1);
+        long[] jArr = j.f3855a;
+        int i10 = j.f3856b;
+        j.f3856b = i10 + 1;
+        jArr[i10] = jT;
     }
 
-    public static final char b(int i10) {
-        int i11 = i10 & 15;
-        return (char) (i11 < 10 ? i11 + 48 : i11 + 87);
+    @Override // Cf.AbstractC0271n
+    public final Object h(Object obj) {
+        long[] jArr = (long[]) obj;
+        Qe.k.e(jArr, "<this>");
+        J j = new J();
+        j.f3855a = jArr;
+        j.f3856b = jArr.length;
+        j.b(10);
+        return j;
+    }
+
+    @Override // Cf.Z
+    public final Object j() {
+        return new long[0];
+    }
+
+    @Override // Cf.Z
+    public final void k(Bf.b bVar, Object obj, int i7) {
+        long[] jArr = (long[]) obj;
+        Qe.k.e(bVar, "encoder");
+        Qe.k.e(jArr, "content");
+        for (int i10 = 0; i10 < i7; i10++) {
+            bVar.s(this.f3888c, i10, jArr[i10]);
+        }
     }
 }

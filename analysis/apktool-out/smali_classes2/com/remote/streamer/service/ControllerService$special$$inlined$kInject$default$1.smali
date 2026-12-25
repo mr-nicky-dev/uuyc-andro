@@ -1,9 +1,9 @@
 .class public final Lcom/remote/streamer/service/ControllerService$special$$inlined$kInject$default$1;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements LPe/a;
 
 
 # annotations
@@ -19,27 +19,27 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "LNe/a;"
+        "LPe/a;"
     }
 .end annotation
 
 
 # instance fields
-.field final synthetic $parameters:LNe/a;
+.field final synthetic $parameters:LPe/a;
 
-.field final synthetic $qualifier:Lrg/a;
+.field final synthetic $qualifier:Ltg/a;
 
 
 # direct methods
-.method public constructor <init>(Lrg/a;LNe/a;)V
+.method public constructor <init>(Ltg/a;LPe/a;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/remote/streamer/service/ControllerService$special$$inlined$kInject$default$1;->$qualifier:Lrg/a;
+    iput-object p1, p0, Lcom/remote/streamer/service/ControllerService$special$$inlined$kInject$default$1;->$qualifier:Ltg/a;
 
     .line 2
     .line 3
-    iput-object p2, p0, Lcom/remote/streamer/service/ControllerService$special$$inlined$kInject$default$1;->$parameters:LNe/a;
+    iput-object p2, p0, Lcom/remote/streamer/service/ControllerService$special$$inlined$kInject$default$1;->$parameters:LPe/a;
 
     .line 4
     .line 5
@@ -63,15 +63,15 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/streamer/service/ControllerService$special$$inlined$kInject$default$1;->$qualifier:Lrg/a;
+    iget-object v0, p0, Lcom/remote/streamer/service/ControllerService$special$$inlined$kInject$default$1;->$qualifier:Ltg/a;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lcom/remote/streamer/service/ControllerService$special$$inlined$kInject$default$1;->$parameters:LNe/a;
+    iget-object v1, p0, Lcom/remote/streamer/service/ControllerService$special$$inlined$kInject$default$1;->$parameters:LPe/a;
 
     .line 4
     .line 5
-    sget-object v2, Ljg/a;->b:Lu8/a;
+    sget-object v2, Llg/a;->b:Lu8/a;
 
     .line 6
     .line 7
@@ -83,11 +83,11 @@
 
     .line 10
     .line 11
-    check-cast v2, Lsg/a;
+    check-cast v2, Lug/a;
 
     .line 12
     .line 13
-    iget-object v2, v2, Lsg/a;->d:Lug/a;
+    iget-object v2, v2, Lug/a;->d:Lwg/a;
 
     .line 14
     .line 15
@@ -95,7 +95,7 @@
 
     .line 16
     .line 17
-    invoke-static {v3}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v3}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 18
     .line 19
@@ -103,7 +103,7 @@
     move-result-object v3
 
     .line 21
-    invoke-virtual {v2, v3, v0, v1}, Lug/a;->a(LOe/e;Lrg/a;LNe/a;)Ljava/lang/Object;
+    invoke-virtual {v2, v3, v0, v1}, Lwg/a;->a(LQe/e;Ltg/a;LPe/a;)Ljava/lang/Object;
 
     .line 22
     .line 23

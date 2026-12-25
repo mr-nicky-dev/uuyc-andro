@@ -1,41 +1,41 @@
 package com.meizu.cloud.pushsdk.c.c;
 
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes.dex */
 public class i {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final f f26750a;
+    private final f f25979a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final String f26751b;
+    private final String f25980b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final c f26752c;
+    private final c f25981c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final j f26753d;
+    private final j f25982d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private final Object f26754e;
+    private final Object f25983e;
 
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private f f26755a;
+        private f f25984a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private String f26756b = "GET";
+        private String f25985b = "GET";
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private c.a f26757c = new c.a();
+        private c.a f25986c = new c.a();
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private j f26758d;
+        private j f25987d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private Object f26759e;
+        private Object f25988e;
 
         public a b() {
             return a("HEAD", (j) null);
@@ -58,12 +58,12 @@ public class i {
         }
 
         public a a(c cVar) {
-            this.f26757c = cVar.c();
+            this.f25986c = cVar.c();
             return this;
         }
 
         public i c() {
-            if (this.f26755a != null) {
+            if (this.f25984a != null) {
                 return new i(this);
             }
             throw new IllegalStateException("url == null");
@@ -73,7 +73,7 @@ public class i {
             if (fVar == null) {
                 throw new IllegalArgumentException("url == null");
             }
-            this.f26755a = fVar;
+            this.f25984a = fVar;
             return this;
         }
 
@@ -86,7 +86,7 @@ public class i {
         public a a(String str) {
             String string;
             StringBuilder sb2;
-            int i10;
+            int i7;
             f fVarC;
             if (str == null) {
                 throw new IllegalArgumentException("url == null");
@@ -94,7 +94,7 @@ public class i {
             if (!str.regionMatches(true, 0, "ws:", 0, 3)) {
                 if (str.regionMatches(true, 0, "wss:", 0, 4)) {
                     sb2 = new StringBuilder("https:");
-                    i10 = 4;
+                    i7 = 4;
                 } else {
                     string = str;
                 }
@@ -102,17 +102,17 @@ public class i {
                 if (fVarC != null) {
                     return a(fVarC);
                 }
-                throw new IllegalArgumentException(AbstractC2594p.d("unexpected url: ", string));
+                throw new IllegalArgumentException(AbstractC2552p.d("unexpected url: ", string));
             }
             sb2 = new StringBuilder("http:");
-            i10 = 3;
-            sb2.append(str.substring(i10));
+            i7 = 3;
+            sb2.append(str.substring(i7));
             string = sb2.toString();
             fVarC = f.c(string);
             if (fVarC != null) {
                 return a(fVarC);
             }
-            throw new IllegalArgumentException(AbstractC2594p.d("unexpected url: ", string));
+            throw new IllegalArgumentException(AbstractC2552p.d("unexpected url: ", string));
         }
 
         public a a(String str, j jVar) {
@@ -125,31 +125,31 @@ public class i {
             if (jVar == null && d.a(str)) {
                 throw new IllegalArgumentException(H.b.h("method ", str, " must have a request body."));
             }
-            this.f26756b = str;
-            this.f26758d = jVar;
+            this.f25985b = str;
+            this.f25987d = jVar;
             return this;
         }
 
         public a a(String str, String str2) {
-            this.f26757c.a(str, str2);
+            this.f25986c.a(str, str2);
             return this;
         }
     }
 
     private i(a aVar) {
-        this.f26750a = aVar.f26755a;
-        this.f26751b = aVar.f26756b;
-        this.f26752c = aVar.f26757c.a();
-        this.f26753d = aVar.f26758d;
-        this.f26754e = aVar.f26759e != null ? aVar.f26759e : this;
+        this.f25979a = aVar.f25984a;
+        this.f25980b = aVar.f25985b;
+        this.f25981c = aVar.f25986c.a();
+        this.f25982d = aVar.f25987d;
+        this.f25983e = aVar.f25988e != null ? aVar.f25988e : this;
     }
 
     public f a() {
-        return this.f26750a;
+        return this.f25979a;
     }
 
     public String b() {
-        return this.f26751b;
+        return this.f25980b;
     }
 
     public int c() {
@@ -169,20 +169,20 @@ public class i {
     }
 
     public c d() {
-        return this.f26752c;
+        return this.f25981c;
     }
 
     public j e() {
-        return this.f26753d;
+        return this.f25982d;
     }
 
     public String toString() {
         StringBuilder sb2 = new StringBuilder("Request{method=");
-        sb2.append(this.f26751b);
+        sb2.append(this.f25980b);
         sb2.append(", url=");
-        sb2.append(this.f26750a);
+        sb2.append(this.f25979a);
         sb2.append(", tag=");
-        Object obj = this.f26754e;
+        Object obj = this.f25983e;
         if (obj == this) {
             obj = null;
         }
@@ -192,6 +192,6 @@ public class i {
     }
 
     public String a(String str) {
-        return this.f26752c.a(str);
+        return this.f25981c.a(str);
     }
 }

@@ -1,81 +1,48 @@
-.class public abstract synthetic Le7/o;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final Le7/o;
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/a;
 
 
 # static fields
-.field public static final synthetic a:[I
+.field public static final b:Le7/o;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 3
+    .locals 2
 
     .line 1
-    invoke-static {}, Landroidx/lifecycle/n;->values()[Landroidx/lifecycle/n;
+    new-instance v0, Le7/o;
 
     .line 2
     .line 3
+    const/4 v1, 0x0
+
     .line 4
-    move-result-object v0
+    invoke-direct {v0, v1}, LQe/l;-><init>(I)V
 
     .line 5
-    array-length v0, v0
-
     .line 6
-    new-array v0, v0, [I
-
     .line 7
+    sput-object v0, Le7/o;->b:Le7/o;
+
     .line 8
-    :try_start_0
-    sget-object v1, Landroidx/lifecycle/n;->ON_CREATE:Landroidx/lifecycle/n;
-
     .line 9
-    .line 10
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 11
-    .line 12
-    .line 13
-    move-result v1
-
-    .line 14
-    const/4 v2, 0x1
-
-    .line 15
-    aput v2, v0, v1
-    :try_end_0
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 16
-    .line 17
-    :catch_0
-    :try_start_1
-    sget-object v1, Landroidx/lifecycle/n;->ON_DESTROY:Landroidx/lifecycle/n;
-
-    .line 18
-    .line 19
-    invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
-
-    .line 20
-    .line 21
-    .line 22
-    move-result v1
-
-    .line 23
-    const/4 v2, 0x2
-
-    .line 24
-    aput v2, v0, v1
-    :try_end_1
-    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
-
-    .line 25
-    .line 26
-    :catch_1
-    sput-object v0, Le7/o;->a:[I
-
-    .line 27
-    .line 28
     return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic invoke()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    sget-object v0, LBe/t;->a:LBe/t;
+
+    .line 2
+    .line 3
+    return-object v0
 .end method

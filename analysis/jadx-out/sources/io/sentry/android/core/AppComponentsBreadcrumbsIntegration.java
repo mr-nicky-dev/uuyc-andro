@@ -3,45 +3,45 @@ package io.sentry.android.core;
 import android.content.ComponentCallbacks2;
 import android.content.Context;
 import android.content.res.Configuration;
-import io.sentry.C2057e;
-import io.sentry.C2125v1;
-import io.sentry.InterfaceC2097o0;
+import io.sentry.C2060e;
+import io.sentry.C2128v1;
+import io.sentry.InterfaceC2100o0;
 import io.sentry.U1;
 import io.sentry.o2;
 import java.io.Closeable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class AppComponentsBreadcrumbsIntegration implements InterfaceC2097o0, Closeable, ComponentCallbacks2 {
+public final class AppComponentsBreadcrumbsIntegration implements InterfaceC2100o0, Closeable, ComponentCallbacks2 {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final io.sentry.G f38020e = new io.sentry.G();
+    public static final io.sentry.G f38312e = new io.sentry.G();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Context f38021a;
+    public final Context f38313a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public C2125v1 f38022b;
+    public C2128v1 f38314b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public SentryAndroidOptions f38023c;
+    public SentryAndroidOptions f38315c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final Kf.m f38024d = new Kf.m(com.heytap.mcssdk.constant.a.f25238d, 0);
+    public final Mf.l f38316d = new Mf.l(com.heytap.mcssdk.constant.a.f24471d, 0);
 
     public AppComponentsBreadcrumbsIntegration(Context context) {
-        io.sentry.util.d dVar = E.f38037a;
+        io.sentry.util.d dVar = E.f38329a;
         Context applicationContext = context.getApplicationContext();
-        this.f38021a = applicationContext != null ? applicationContext : context;
+        this.f38313a = applicationContext != null ? applicationContext : context;
     }
 
     public final void c(Runnable runnable) {
-        SentryAndroidOptions sentryAndroidOptions = this.f38023c;
+        SentryAndroidOptions sentryAndroidOptions = this.f38315c;
         if (sentryAndroidOptions != null) {
             try {
                 sentryAndroidOptions.getExecutorService().submit(runnable);
             } catch (Throwable th) {
-                this.f38023c.getLogger().f(U1.ERROR, th, "Failed to submit app components breadcrumb task", new Object[0]);
+                this.f38315c.getLogger().d(U1.ERROR, th, "Failed to submit app components breadcrumb task", new Object[0]);
             }
         }
     }
@@ -49,36 +49,36 @@ public final class AppComponentsBreadcrumbsIntegration implements InterfaceC2097
     @Override // java.io.Closeable, java.lang.AutoCloseable
     public final void close() {
         try {
-            this.f38021a.unregisterComponentCallbacks(this);
+            this.f38313a.unregisterComponentCallbacks(this);
         } catch (Throwable th) {
-            SentryAndroidOptions sentryAndroidOptions = this.f38023c;
+            SentryAndroidOptions sentryAndroidOptions = this.f38315c;
             if (sentryAndroidOptions != null) {
-                sentryAndroidOptions.getLogger().f(U1.DEBUG, th, "It was not possible to unregisterComponentCallbacks", new Object[0]);
+                sentryAndroidOptions.getLogger().d(U1.DEBUG, th, "It was not possible to unregisterComponentCallbacks", new Object[0]);
             }
         }
-        SentryAndroidOptions sentryAndroidOptions2 = this.f38023c;
+        SentryAndroidOptions sentryAndroidOptions2 = this.f38315c;
         if (sentryAndroidOptions2 != null) {
-            sentryAndroidOptions2.getLogger().l(U1.DEBUG, "AppComponentsBreadcrumbsIntegration removed.", new Object[0]);
+            sentryAndroidOptions2.getLogger().k(U1.DEBUG, "AppComponentsBreadcrumbsIntegration removed.", new Object[0]);
         }
     }
 
-    @Override // io.sentry.InterfaceC2097o0
-    public final void j(o2 o2Var) {
-        this.f38022b = C2125v1.f39257a;
+    @Override // io.sentry.InterfaceC2100o0
+    public final void i(o2 o2Var) {
+        this.f38314b = C2128v1.f39548a;
         SentryAndroidOptions sentryAndroidOptions = o2Var instanceof SentryAndroidOptions ? (SentryAndroidOptions) o2Var : null;
-        p000a.a.y(sentryAndroidOptions, "SentryAndroidOptions is required");
-        this.f38023c = sentryAndroidOptions;
+        p121i1.c.R(sentryAndroidOptions, "SentryAndroidOptions is required");
+        this.f38315c = sentryAndroidOptions;
         io.sentry.S logger = sentryAndroidOptions.getLogger();
         U1 u10 = U1.DEBUG;
-        logger.l(u10, "AppComponentsBreadcrumbsIntegration enabled: %s", Boolean.valueOf(this.f38023c.isEnableAppComponentBreadcrumbs()));
-        if (this.f38023c.isEnableAppComponentBreadcrumbs()) {
+        logger.k(u10, "AppComponentsBreadcrumbsIntegration enabled: %s", Boolean.valueOf(this.f38315c.isEnableAppComponentBreadcrumbs()));
+        if (this.f38315c.isEnableAppComponentBreadcrumbs()) {
             try {
-                this.f38021a.registerComponentCallbacks(this);
-                o2Var.getLogger().l(u10, "AppComponentsBreadcrumbsIntegration installed.", new Object[0]);
-                Z4.a.p("AppComponentsBreadcrumbs");
+                this.f38313a.registerComponentCallbacks(this);
+                o2Var.getLogger().k(u10, "AppComponentsBreadcrumbsIntegration installed.", new Object[0]);
+                p086fb.a.e("AppComponentsBreadcrumbs");
             } catch (Throwable th) {
-                this.f38023c.setEnableAppComponentBreadcrumbs(false);
-                o2Var.getLogger().f(U1.INFO, th, "ComponentCallbacks2 is not available.", new Object[0]);
+                this.f38315c.setEnableAppComponentBreadcrumbs(false);
+                o2Var.getLogger().d(U1.INFO, th, "ComponentCallbacks2 is not available.", new Object[0]);
             }
         }
     }
@@ -89,22 +89,22 @@ public final class AppComponentsBreadcrumbsIntegration implements InterfaceC2097
     }
 
     @Override // android.content.ComponentCallbacks2
-    public final void onTrimMemory(final int i10) {
-        if (i10 >= 40 && !this.f38024d.b()) {
+    public final void onTrimMemory(final int i7) {
+        if (i7 >= 40 && !this.f38316d.b()) {
             final long jCurrentTimeMillis = System.currentTimeMillis();
             c(new Runnable() { // from class: io.sentry.android.core.B
                 @Override // java.lang.Runnable
                 public final void run() {
-                    AppComponentsBreadcrumbsIntegration appComponentsBreadcrumbsIntegration = this.f38029a;
-                    if (appComponentsBreadcrumbsIntegration.f38022b != null) {
-                        C2057e c2057e = new C2057e(jCurrentTimeMillis);
-                        c2057e.f38714e = "system";
-                        c2057e.f38716g = "device.event";
-                        c2057e.f38713d = "Low memory";
-                        c2057e.b("LOW_MEMORY", "action");
-                        c2057e.b(Integer.valueOf(i10), "level");
-                        c2057e.f38718i = U1.WARNING;
-                        appComponentsBreadcrumbsIntegration.f38022b.d(c2057e, AppComponentsBreadcrumbsIntegration.f38020e);
+                    AppComponentsBreadcrumbsIntegration appComponentsBreadcrumbsIntegration = this.f38321a;
+                    if (appComponentsBreadcrumbsIntegration.f38314b != null) {
+                        C2060e c2060e = new C2060e(jCurrentTimeMillis);
+                        c2060e.f39005e = "system";
+                        c2060e.f39007g = "device.event";
+                        c2060e.f39004d = "Low memory";
+                        c2060e.b("LOW_MEMORY", "action");
+                        c2060e.b(Integer.valueOf(i7), "level");
+                        c2060e.f39009i = U1.WARNING;
+                        appComponentsBreadcrumbsIntegration.f38314b.d(c2060e, AppComponentsBreadcrumbsIntegration.f38312e);
                     }
                 }
             });

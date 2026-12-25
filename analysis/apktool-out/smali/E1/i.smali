@@ -1,6 +1,6 @@
 .class public final LE1/i;
 .super Landroid/text/style/ReplacementSpan;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -84,7 +84,7 @@
 
     .line 7
     .line 8
-    invoke-static {v0}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v0}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -240,7 +240,7 @@
     .line 49
     .line 50
     .line 51
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 52
     .line 53
@@ -324,7 +324,7 @@
     .line 85
     .line 86
     .line 87
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 88
     .line 89

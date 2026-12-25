@@ -19,7 +19,7 @@ import org.json.JSONObject;
 public final class b extends f {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final String f22717b = "b";
+    private static final String f21948b = "b";
 
     public b(Context context) {
         super(context);
@@ -54,7 +54,7 @@ public final class b extends f {
     /* JADX WARN: Type inference failed for: r13v7 */
     /* JADX WARN: Type inference failed for: r13v8 */
     /* JADX WARN: Type inference failed for: r13v9 */
-    public h a(String str, String str2, int i10, g gVar) {
+    public h a(String str, String str2, int i7, g gVar) {
         Throwable th;
         IOException iOException;
         UnknownHostException unknownHostException;
@@ -65,9 +65,9 @@ public final class b extends f {
         try {
             try {
                 try {
-                    HttpURLConnection httpURLConnectionB = b(str, str2, i10, gVar);
+                    HttpURLConnection httpURLConnectionB = b(str, str2, i7, gVar);
                     int responseCode = httpURLConnectionB.getResponseCode();
-                    int i11 = 0;
+                    int i10 = 0;
                     if (responseCode == 200) {
                         InputStream inputStream2 = httpURLConnectionB.getInputStream();
                         try {
@@ -85,12 +85,12 @@ public final class b extends f {
                                     socketTimeoutException = e5;
                                     bufferedReader = bufferedReader2;
                                     str2 = inputStream2;
-                                    hVar.f22749b = j.a(80005, cn.com.chinatelecom.account.api.a.d.a(j.f22807f) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + socketTimeoutException.getMessage());
-                                    CtAuth.warn(f22717b, "SocketTimeoutException-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + socketTimeoutException.getMessage(), socketTimeoutException);
+                                    hVar.f21980b = j.a(80005, cn.com.chinatelecom.account.api.a.d.a(j.f22038f) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + socketTimeoutException.getMessage());
+                                    CtAuth.warn(f21948b, "SocketTimeoutException-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + socketTimeoutException.getMessage(), socketTimeoutException);
                                     StringBuilder sb3 = new StringBuilder();
                                     sb3.append("SocketTimeoutException ：");
                                     sb3.append(socketTimeoutException.getMessage());
-                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb3.toString());
+                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb3.toString());
                                     if (bufferedReader != null) {
                                         bufferedReader.close();
                                     }
@@ -101,12 +101,12 @@ public final class b extends f {
                                     unknownHostException = e8;
                                     bufferedReader = bufferedReader2;
                                     str2 = inputStream2;
-                                    hVar.f22749b = j.a(80006, cn.com.chinatelecom.account.api.a.d.a(j.f22808g) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + unknownHostException.getMessage());
-                                    CtAuth.warn(f22717b, "UnknownHostException-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + unknownHostException.getMessage(), unknownHostException);
+                                    hVar.f21980b = j.a(80006, cn.com.chinatelecom.account.api.a.d.a(j.f22039g) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + unknownHostException.getMessage());
+                                    CtAuth.warn(f21948b, "UnknownHostException-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + unknownHostException.getMessage(), unknownHostException);
                                     StringBuilder sb4 = new StringBuilder();
                                     sb4.append("UnknownHostException ：");
                                     sb4.append(unknownHostException.getMessage());
-                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb4.toString());
+                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb4.toString());
                                     if (bufferedReader != null) {
                                         bufferedReader.close();
                                     }
@@ -117,12 +117,12 @@ public final class b extends f {
                                     iOException = e10;
                                     bufferedReader = bufferedReader2;
                                     str2 = inputStream2;
-                                    hVar.f22749b = j.a(80007, cn.com.chinatelecom.account.api.a.d.a(j.f22809h) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + iOException.getMessage());
-                                    CtAuth.warn(f22717b, "IOException-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + iOException.getMessage(), iOException);
+                                    hVar.f21980b = j.a(80007, cn.com.chinatelecom.account.api.a.d.a(j.f22040h) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + iOException.getMessage());
+                                    CtAuth.warn(f21948b, "IOException-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + iOException.getMessage(), iOException);
                                     StringBuilder sb5 = new StringBuilder();
                                     sb5.append("IOException ：");
                                     sb5.append(iOException.getMessage());
-                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb5.toString());
+                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb5.toString());
                                     if (bufferedReader != null) {
                                         bufferedReader.close();
                                     }
@@ -133,12 +133,12 @@ public final class b extends f {
                                     th = th2;
                                     bufferedReader = bufferedReader2;
                                     str2 = inputStream2;
-                                    hVar.f22749b = j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22803b) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage());
-                                    CtAuth.warn(f22717b, "Throwable-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage(), th);
+                                    hVar.f21980b = j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22034b) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage());
+                                    CtAuth.warn(f21948b, "Throwable-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage(), th);
                                     StringBuilder sb6 = new StringBuilder();
                                     sb6.append("Throwable ：");
                                     sb6.append(th.getMessage());
-                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb6.toString());
+                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb6.toString());
                                     if (bufferedReader != null) {
                                         bufferedReader.close();
                                     }
@@ -147,19 +147,19 @@ public final class b extends f {
                                     }
                                 }
                             }
-                            hVar.f22748a = 0;
+                            hVar.f21979a = 0;
                             String string = sb2.toString();
                             if (!TextUtils.isEmpty(string)) {
                                 JSONObject jSONObject = new JSONObject(string);
-                                hVar.f22749b = jSONObject;
-                                cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, jSONObject, null);
+                                hVar.f21980b = jSONObject;
+                                cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, jSONObject, null);
                             }
-                            cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, null);
-                            d dVarA = cn.com.chinatelecom.account.api.d.a.a(this.f22729a, httpURLConnectionB, true);
+                            cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, null);
+                            d dVarA = cn.com.chinatelecom.account.api.d.a.a(this.f21960a, httpURLConnectionB, true);
                             if (dVarA != null) {
-                                hVar.f22750c = dVarA.f22723a;
-                                hVar.f22751d = dVarA.f22727e;
-                                cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d).f(dVarA.f22725c).b(cn.com.chinatelecom.account.api.d.g.f(this.f22729a));
+                                hVar.f21981c = dVarA.f21954a;
+                                hVar.f21982d = dVarA.f21958e;
+                                cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d).f(dVarA.f21956c).b(cn.com.chinatelecom.account.api.d.g.f(this.f21960a));
                             }
                             bufferedReader = bufferedReader2;
                             inputStream = inputStream2;
@@ -178,29 +178,29 @@ public final class b extends f {
                         }
                     } else {
                         if (responseCode == 302) {
-                            int i12 = gVar.f22731b;
-                            if (i12 < 10) {
-                                gVar.f22731b = i12 + 1;
-                                gVar.f22735f = false;
+                            int i11 = gVar.f21962b;
+                            if (i11 < 10) {
+                                gVar.f21962b = i11 + 1;
+                                gVar.f21966f = false;
                                 String headerField = httpURLConnectionB.getHeaderField("Location");
                                 d dVarA2 = cn.com.chinatelecom.account.api.d.a.a(httpURLConnectionB);
-                                cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d).f(dVarA2.f22725c).b(cn.com.chinatelecom.account.api.d.g.f(this.f22729a));
-                                if (!TextUtils.isEmpty(dVarA2.f22726d) && !dVarA2.f22726d.equals("0")) {
-                                    i11 = 1;
+                                cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d).f(dVarA2.f21956c).b(cn.com.chinatelecom.account.api.d.g.f(this.f21960a));
+                                if (!TextUtils.isEmpty(dVarA2.f21957d) && !dVarA2.f21957d.equals("0")) {
+                                    i10 = 1;
                                 }
-                                CtAuth.info(f22717b, " method : " + i11);
-                                return a(headerField, null, i11, gVar, false);
+                                CtAuth.info(f21948b, " method : " + i10);
+                                return a(headerField, null, i10, gVar, false);
                             }
-                            JSONObject jSONObjectA = j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22803b) + "-Redirect more than 10 times");
-                            hVar.f22749b = jSONObjectA;
-                            cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, jSONObjectA, "Redirect more than 10 times");
+                            JSONObject jSONObjectA = j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22034b) + "-Redirect more than 10 times");
+                            hVar.f21980b = jSONObjectA;
+                            cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, jSONObjectA, "Redirect more than 10 times");
                         } else {
-                            hVar.f22749b = j.a(80002, cn.com.chinatelecom.account.api.a.d.a(j.f22804c) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + "-code : " + responseCode);
+                            hVar.f21980b = j.a(80002, cn.com.chinatelecom.account.api.a.d.a(j.f22035c) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + "-code : " + responseCode);
                             StringBuilder sb7 = new StringBuilder(" Http response code :");
                             sb7.append(responseCode);
                             String string2 = sb7.toString();
-                            cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, string2);
-                            CtAuth.info(f22717b, string2);
+                            cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, string2);
+                            CtAuth.info(f21948b, string2);
                         }
                         inputStream = null;
                     }
@@ -275,7 +275,7 @@ public final class b extends f {
     /* JADX WARN: Type inference failed for: r13v6 */
     /* JADX WARN: Type inference failed for: r13v7, types: [java.io.BufferedReader] */
     /* JADX WARN: Type inference failed for: r13v8 */
-    public h b(String str, String str2, int i10, g gVar, boolean z) {
+    public h b(String str, String str2, int i7, g gVar, boolean z) {
         InputStream inputStream;
         InputStream inputStream2;
         boolean zA;
@@ -291,36 +291,36 @@ public final class b extends f {
         try {
             try {
                 try {
-                    boolean zC = cn.com.chinatelecom.account.api.d.g.c(this.f22729a);
-                    zA = a(gVar.f22735f, gVar.f22736g);
+                    boolean zC = cn.com.chinatelecom.account.api.d.g.c(this.f21960a);
+                    zA = a(gVar.f21966f, gVar.f21967g);
                     if (zA) {
                         try {
                             try {
                                 strReplace = str;
                                 try {
-                                    strReplace = strReplace.replace(gVar.f22737h, gVar.f22736g);
+                                    strReplace = strReplace.replace(gVar.f21968h, gVar.f21967g);
                                 } catch (UnknownHostException e5) {
                                     e = e5;
                                     inputStream2 = null;
                                     inputStream = null;
                                     r16 = inputStream;
                                     if (!z) {
-                                        if (!gVar.f22734e && zA) {
-                                            hVar.f22751d = false;
+                                        if (!gVar.f21965e && zA) {
+                                            hVar.f21982d = false;
                                         }
-                                        hVar.f22749b = j.a(80006, cn.com.chinatelecom.account.api.a.d.a(j.f22808g) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
+                                        hVar.f21980b = j.a(80006, cn.com.chinatelecom.account.api.a.d.a(j.f22039g) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
                                         StringBuilder sb2 = new StringBuilder();
                                         sb2.append("UnknownHostException : ");
                                         sb2.append(e.getMessage());
-                                        cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb2.toString());
-                                        CtAuth.warn(f22717b, "UnknownHostException-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
+                                        cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb2.toString());
+                                        CtAuth.warn(f21948b, "UnknownHostException-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
                                     }
-                                    if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f22761g))) {
-                                        hVar.f22752e = "1";
+                                    if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f21992g))) {
+                                        hVar.f21983e = "1";
                                     } else {
-                                        hVar.f22752e = "2";
+                                        hVar.f21983e = "2";
                                     }
-                                    hVar.f22751d = true;
+                                    hVar.f21982d = true;
                                     if (r16 != 0) {
                                         try {
                                             r16.close();
@@ -354,22 +354,22 @@ public final class b extends f {
                                 inputStream = null;
                                 r16 = inputStream;
                                 if (!z) {
-                                    if (!gVar.f22734e) {
-                                        hVar.f22751d = false;
+                                    if (!gVar.f21965e) {
+                                        hVar.f21982d = false;
                                     }
-                                    hVar.f22749b = j.a(80006, cn.com.chinatelecom.account.api.a.d.a(j.f22808g) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
+                                    hVar.f21980b = j.a(80006, cn.com.chinatelecom.account.api.a.d.a(j.f22039g) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
                                     StringBuilder sb3 = new StringBuilder();
                                     sb3.append("UnknownHostException : ");
                                     sb3.append(e.getMessage());
-                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb3.toString());
-                                    CtAuth.warn(f22717b, "UnknownHostException-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
+                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb3.toString());
+                                    CtAuth.warn(f21948b, "UnknownHostException-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
                                 }
-                                if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f22761g))) {
-                                    hVar.f22752e = "1";
+                                if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f21992g))) {
+                                    hVar.f21983e = "1";
                                 } else {
-                                    hVar.f22752e = "2";
+                                    hVar.f21983e = "2";
                                 }
-                                hVar.f22751d = true;
+                                hVar.f21982d = true;
                                 if (r16 != 0) {
                                     r16.close();
                                     if (inputStream2 != null) {
@@ -391,15 +391,15 @@ public final class b extends f {
                             inputStream2 = null;
                             inputStream = null;
                             r15 = inputStream;
-                            if (!gVar.f22734e && zA) {
-                                hVar.f22751d = false;
+                            if (!gVar.f21965e && zA) {
+                                hVar.f21982d = false;
                             }
-                            hVar.f22749b = j.a(80005, cn.com.chinatelecom.account.api.a.d.a(j.f22807f) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
+                            hVar.f21980b = j.a(80005, cn.com.chinatelecom.account.api.a.d.a(j.f22038f) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
                             StringBuilder sb4 = new StringBuilder();
                             sb4.append("SocketTimeoutException : ");
                             sb4.append(e.getMessage());
-                            cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb4.toString());
-                            CtAuth.warn(f22717b, "STE_" + gVar.f22732c + "_" + e.getMessage(), e);
+                            cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb4.toString());
+                            CtAuth.warn(f21948b, "STE_" + gVar.f21963c + "_" + e.getMessage(), e);
                             if (r15 != 0) {
                                 r15.close();
                             }
@@ -412,15 +412,15 @@ public final class b extends f {
                             inputStream2 = null;
                             inputStream = null;
                             r14 = inputStream;
-                            if (!gVar.f22734e && zA) {
-                                hVar.f22751d = false;
+                            if (!gVar.f21965e && zA) {
+                                hVar.f21982d = false;
                             }
-                            hVar.f22749b = j.a(80007, cn.com.chinatelecom.account.api.a.d.a(j.f22809h) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
+                            hVar.f21980b = j.a(80007, cn.com.chinatelecom.account.api.a.d.a(j.f22040h) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
                             StringBuilder sb5 = new StringBuilder();
                             sb5.append("IOException : ");
                             sb5.append(e.getMessage());
-                            cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb5.toString());
-                            CtAuth.warn(f22717b, "IOException-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
+                            cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb5.toString());
+                            CtAuth.warn(f21948b, "IOException-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
                             if (r14 != 0) {
                                 r14.close();
                             }
@@ -433,15 +433,15 @@ public final class b extends f {
                             inputStream2 = null;
                             inputStream = null;
                             r13 = inputStream;
-                            if (!gVar.f22734e && zA) {
-                                hVar.f22751d = false;
+                            if (!gVar.f21965e && zA) {
+                                hVar.f21982d = false;
                             }
-                            hVar.f22749b = j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22803b) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage());
+                            hVar.f21980b = j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22034b) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage());
                             StringBuilder sb6 = new StringBuilder();
                             sb6.append("Throwable : ");
                             sb6.append(th.getMessage());
-                            cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb6.toString());
-                            CtAuth.warn(f22717b, "Throwable-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage(), th);
+                            cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb6.toString());
+                            CtAuth.warn(f21948b, "Throwable-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage(), th);
                             if (r13 != 0) {
                                 r13.close();
                             }
@@ -454,10 +454,10 @@ public final class b extends f {
                         strReplace = str;
                     }
                     try {
-                        if (gVar.f22731b > 0 && !zC && !a()) {
-                            f.a(this.f22729a, strReplace);
+                        if (gVar.f21962b > 0 && !zC && !a()) {
+                            f.a(this.f21960a, strReplace);
                         }
-                        HttpsURLConnection httpsURLConnectionC = c(strReplace, str2, i10, gVar);
+                        HttpsURLConnection httpsURLConnectionC = c(strReplace, str2, i7, gVar);
                         int responseCode = httpsURLConnectionC.getResponseCode();
                         long jCurrentTimeMillis = 0;
                         if (responseCode == 200) {
@@ -476,15 +476,15 @@ public final class b extends f {
                                     } catch (SocketTimeoutException e12) {
                                         e = e12;
                                         r15 = bufferedReader3;
-                                        if (!gVar.f22734e) {
-                                            hVar.f22751d = false;
+                                        if (!gVar.f21965e) {
+                                            hVar.f21982d = false;
                                         }
-                                        hVar.f22749b = j.a(80005, cn.com.chinatelecom.account.api.a.d.a(j.f22807f) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
+                                        hVar.f21980b = j.a(80005, cn.com.chinatelecom.account.api.a.d.a(j.f22038f) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
                                         StringBuilder sb8 = new StringBuilder();
                                         sb8.append("SocketTimeoutException : ");
                                         sb8.append(e.getMessage());
-                                        cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb8.toString());
-                                        CtAuth.warn(f22717b, "STE_" + gVar.f22732c + "_" + e.getMessage(), e);
+                                        cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb8.toString());
+                                        CtAuth.warn(f21948b, "STE_" + gVar.f21963c + "_" + e.getMessage(), e);
                                         if (r15 != 0) {
                                             r15.close();
                                         }
@@ -495,22 +495,22 @@ public final class b extends f {
                                         e = e13;
                                         r16 = bufferedReader3;
                                         if (!z) {
-                                            if (!gVar.f22734e) {
-                                                hVar.f22751d = false;
+                                            if (!gVar.f21965e) {
+                                                hVar.f21982d = false;
                                             }
-                                            hVar.f22749b = j.a(80006, cn.com.chinatelecom.account.api.a.d.a(j.f22808g) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
+                                            hVar.f21980b = j.a(80006, cn.com.chinatelecom.account.api.a.d.a(j.f22039g) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
                                             StringBuilder sb9 = new StringBuilder();
                                             sb9.append("UnknownHostException : ");
                                             sb9.append(e.getMessage());
-                                            cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb9.toString());
-                                            CtAuth.warn(f22717b, "UnknownHostException-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
+                                            cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb9.toString());
+                                            CtAuth.warn(f21948b, "UnknownHostException-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
                                         }
-                                        if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f22761g))) {
-                                            hVar.f22752e = "1";
+                                        if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f21992g))) {
+                                            hVar.f21983e = "1";
                                         } else {
-                                            hVar.f22752e = "2";
+                                            hVar.f21983e = "2";
                                         }
-                                        hVar.f22751d = true;
+                                        hVar.f21982d = true;
                                         if (r16 != 0) {
                                             r16.close();
                                             if (inputStream2 != null) {
@@ -528,15 +528,15 @@ public final class b extends f {
                                     } catch (IOException e14) {
                                         e = e14;
                                         r14 = bufferedReader3;
-                                        if (!gVar.f22734e) {
-                                            hVar.f22751d = false;
+                                        if (!gVar.f21965e) {
+                                            hVar.f21982d = false;
                                         }
-                                        hVar.f22749b = j.a(80007, cn.com.chinatelecom.account.api.a.d.a(j.f22809h) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
+                                        hVar.f21980b = j.a(80007, cn.com.chinatelecom.account.api.a.d.a(j.f22040h) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
                                         StringBuilder sb10 = new StringBuilder();
                                         sb10.append("IOException : ");
                                         sb10.append(e.getMessage());
-                                        cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb10.toString());
-                                        CtAuth.warn(f22717b, "IOException-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
+                                        cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb10.toString());
+                                        CtAuth.warn(f21948b, "IOException-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
                                         if (r14 != 0) {
                                             r14.close();
                                         }
@@ -546,15 +546,15 @@ public final class b extends f {
                                     } catch (Throwable th2) {
                                         th = th2;
                                         r13 = bufferedReader3;
-                                        if (!gVar.f22734e) {
-                                            hVar.f22751d = false;
+                                        if (!gVar.f21965e) {
+                                            hVar.f21982d = false;
                                         }
-                                        hVar.f22749b = j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22803b) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage());
+                                        hVar.f21980b = j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22034b) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage());
                                         StringBuilder sb11 = new StringBuilder();
                                         sb11.append("Throwable : ");
                                         sb11.append(th.getMessage());
-                                        cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb11.toString());
-                                        CtAuth.warn(f22717b, "Throwable-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage(), th);
+                                        cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb11.toString());
+                                        CtAuth.warn(f21948b, "Throwable-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage(), th);
                                         if (r13 != 0) {
                                             r13.close();
                                         }
@@ -563,32 +563,32 @@ public final class b extends f {
                                         }
                                     }
                                 }
-                                hVar.f22748a = 0;
+                                hVar.f21979a = 0;
                                 String string = sb7.toString();
                                 if (!TextUtils.isEmpty(string)) {
                                     JSONObject jSONObject = new JSONObject(string);
-                                    hVar.f22749b = jSONObject;
-                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, jSONObject, null);
+                                    hVar.f21980b = jSONObject;
+                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, jSONObject, null);
                                 }
-                                d dVarA = cn.com.chinatelecom.account.api.d.a.a(this.f22729a, httpsURLConnectionC, true);
+                                d dVarA = cn.com.chinatelecom.account.api.d.a.a(this.f21960a, httpsURLConnectionC, true);
                                 if (dVarA != null) {
-                                    hVar.f22750c = dVarA.f22723a;
-                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d).f(dVarA.f22725c);
+                                    hVar.f21981c = dVarA.f21954a;
+                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d).f(dVarA.f21956c);
                                 }
-                                if (dVarA.f22727e && z) {
-                                    if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f22761g))) {
-                                        hVar.f22752e = "1";
+                                if (dVarA.f21958e && z) {
+                                    if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f21992g))) {
+                                        hVar.f21983e = "1";
                                     } else {
-                                        hVar.f22752e = "2";
+                                        hVar.f21983e = "2";
                                     }
-                                    hVar.f22751d = true;
+                                    hVar.f21982d = true;
                                 }
                                 if (!z) {
-                                    if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f22760f))) {
-                                        context = this.f22729a;
+                                    if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f21991f))) {
+                                        context = this.f21960a;
                                     } else {
-                                        cn.com.chinatelecom.account.api.d.g.a(this.f22729a, "2");
-                                        context = this.f22729a;
+                                        cn.com.chinatelecom.account.api.d.g.a(this.f21960a, "2");
+                                        context = this.f21960a;
                                         jCurrentTimeMillis = System.currentTimeMillis();
                                     }
                                     cn.com.chinatelecom.account.api.d.g.a(context, jCurrentTimeMillis);
@@ -599,15 +599,15 @@ public final class b extends f {
                                 e = e15;
                                 inputStream = null;
                                 r15 = inputStream;
-                                if (!gVar.f22734e) {
-                                    hVar.f22751d = false;
+                                if (!gVar.f21965e) {
+                                    hVar.f21982d = false;
                                 }
-                                hVar.f22749b = j.a(80005, cn.com.chinatelecom.account.api.a.d.a(j.f22807f) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
+                                hVar.f21980b = j.a(80005, cn.com.chinatelecom.account.api.a.d.a(j.f22038f) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
                                 StringBuilder sb12 = new StringBuilder();
                                 sb12.append("SocketTimeoutException : ");
                                 sb12.append(e.getMessage());
-                                cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb12.toString());
-                                CtAuth.warn(f22717b, "STE_" + gVar.f22732c + "_" + e.getMessage(), e);
+                                cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb12.toString());
+                                CtAuth.warn(f21948b, "STE_" + gVar.f21963c + "_" + e.getMessage(), e);
                                 if (r15 != 0) {
                                     r15.close();
                                 }
@@ -620,22 +620,22 @@ public final class b extends f {
                                 inputStream = null;
                                 r16 = inputStream;
                                 if (!z) {
-                                    if (!gVar.f22734e) {
-                                        hVar.f22751d = false;
+                                    if (!gVar.f21965e) {
+                                        hVar.f21982d = false;
                                     }
-                                    hVar.f22749b = j.a(80006, cn.com.chinatelecom.account.api.a.d.a(j.f22808g) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
+                                    hVar.f21980b = j.a(80006, cn.com.chinatelecom.account.api.a.d.a(j.f22039g) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
                                     StringBuilder sb13 = new StringBuilder();
                                     sb13.append("UnknownHostException : ");
                                     sb13.append(e.getMessage());
-                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb13.toString());
-                                    CtAuth.warn(f22717b, "UnknownHostException-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
+                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb13.toString());
+                                    CtAuth.warn(f21948b, "UnknownHostException-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
                                 }
-                                if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f22761g))) {
-                                    hVar.f22752e = "1";
+                                if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f21992g))) {
+                                    hVar.f21983e = "1";
                                 } else {
-                                    hVar.f22752e = "2";
+                                    hVar.f21983e = "2";
                                 }
-                                hVar.f22751d = true;
+                                hVar.f21982d = true;
                                 if (r16 != 0) {
                                     r16.close();
                                     if (inputStream2 != null) {
@@ -655,15 +655,15 @@ public final class b extends f {
                                 e = e17;
                                 inputStream = null;
                                 r14 = inputStream;
-                                if (!gVar.f22734e) {
-                                    hVar.f22751d = false;
+                                if (!gVar.f21965e) {
+                                    hVar.f21982d = false;
                                 }
-                                hVar.f22749b = j.a(80007, cn.com.chinatelecom.account.api.a.d.a(j.f22809h) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
+                                hVar.f21980b = j.a(80007, cn.com.chinatelecom.account.api.a.d.a(j.f22040h) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
                                 StringBuilder sb14 = new StringBuilder();
                                 sb14.append("IOException : ");
                                 sb14.append(e.getMessage());
-                                cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb14.toString());
-                                CtAuth.warn(f22717b, "IOException-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
+                                cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb14.toString());
+                                CtAuth.warn(f21948b, "IOException-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
                                 if (r14 != 0) {
                                     r14.close();
                                 }
@@ -675,15 +675,15 @@ public final class b extends f {
                                 th = th3;
                                 inputStream = null;
                                 r13 = inputStream;
-                                if (!gVar.f22734e) {
-                                    hVar.f22751d = false;
+                                if (!gVar.f21965e) {
+                                    hVar.f21982d = false;
                                 }
-                                hVar.f22749b = j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22803b) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage());
+                                hVar.f21980b = j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22034b) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage());
                                 StringBuilder sb15 = new StringBuilder();
                                 sb15.append("Throwable : ");
                                 sb15.append(th.getMessage());
-                                cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb15.toString());
-                                CtAuth.warn(f22717b, "Throwable-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage(), th);
+                                cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb15.toString());
+                                CtAuth.warn(f21948b, "Throwable-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage(), th);
                                 if (r13 != 0) {
                                     r13.close();
                                 }
@@ -696,52 +696,52 @@ public final class b extends f {
                             inputStream = null;
                             try {
                                 if (responseCode == 302) {
-                                    int i11 = gVar.f22731b;
-                                    if (i11 < 10) {
-                                        gVar.f22731b = i11 + 1;
-                                        gVar.f22735f = false;
+                                    int i10 = gVar.f21962b;
+                                    if (i10 < 10) {
+                                        gVar.f21962b = i10 + 1;
+                                        gVar.f21966f = false;
                                         String headerField = httpsURLConnectionC.getHeaderField("Location");
                                         d dVarA2 = cn.com.chinatelecom.account.api.d.a.a(httpsURLConnectionC);
-                                        cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d).f(dVarA2.f22725c).b(cn.com.chinatelecom.account.api.d.g.f(this.f22729a));
-                                        int i12 = (TextUtils.isEmpty(dVarA2.f22726d) || dVarA2.f22726d.equals("0")) ? 0 : 1;
-                                        CtAuth.info(f22717b, "method : " + i12);
-                                        return a(headerField, null, i12, gVar, false);
+                                        cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d).f(dVarA2.f21956c).b(cn.com.chinatelecom.account.api.d.g.f(this.f21960a));
+                                        int i11 = (TextUtils.isEmpty(dVarA2.f21957d) || dVarA2.f21957d.equals("0")) ? 0 : 1;
+                                        CtAuth.info(f21948b, "method : " + i11);
+                                        return a(headerField, null, i11, gVar, false);
                                     }
-                                    JSONObject jSONObjectA = j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22803b) + "-Redirect more than 10 times");
-                                    hVar.f22749b = jSONObjectA;
-                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, jSONObjectA, "Redirect more than 10 times");
+                                    JSONObject jSONObjectA = j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22034b) + "-Redirect more than 10 times");
+                                    hVar.f21980b = jSONObjectA;
+                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, jSONObjectA, "Redirect more than 10 times");
                                 } else {
                                     if (!z) {
-                                        cn.com.chinatelecom.account.api.d.g.a(this.f22729a, 0L);
-                                        hVar.f22749b = j.a(80002, cn.com.chinatelecom.account.api.a.d.a(j.f22804c) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + "-code : " + responseCode);
+                                        cn.com.chinatelecom.account.api.d.g.a(this.f21960a, 0L);
+                                        hVar.f21980b = j.a(80002, cn.com.chinatelecom.account.api.a.d.a(j.f22035c) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + "-code : " + responseCode);
                                         StringBuilder sb16 = new StringBuilder("response code ：");
                                         sb16.append(responseCode);
                                         String string2 = sb16.toString();
-                                        cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, string2);
-                                        CtAuth.info(f22717b, string2);
+                                        cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, string2);
+                                        CtAuth.info(f21948b, string2);
                                         return hVar;
                                     }
-                                    if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f22761g))) {
-                                        hVar.f22752e = "1";
+                                    if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f21992g))) {
+                                        hVar.f21983e = "1";
                                     } else {
-                                        hVar.f22752e = "2";
+                                        hVar.f21983e = "2";
                                     }
-                                    hVar.f22751d = true;
+                                    hVar.f21982d = true;
                                 }
                                 bufferedReader2 = null;
                             } catch (SocketTimeoutException e18) {
                                 e = e18;
                                 inputStream2 = inputStream;
                                 r15 = inputStream;
-                                if (!gVar.f22734e) {
-                                    hVar.f22751d = false;
+                                if (!gVar.f21965e) {
+                                    hVar.f21982d = false;
                                 }
-                                hVar.f22749b = j.a(80005, cn.com.chinatelecom.account.api.a.d.a(j.f22807f) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
+                                hVar.f21980b = j.a(80005, cn.com.chinatelecom.account.api.a.d.a(j.f22038f) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
                                 StringBuilder sb17 = new StringBuilder();
                                 sb17.append("SocketTimeoutException : ");
                                 sb17.append(e.getMessage());
-                                cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb17.toString());
-                                CtAuth.warn(f22717b, "STE_" + gVar.f22732c + "_" + e.getMessage(), e);
+                                cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb17.toString());
+                                CtAuth.warn(f21948b, "STE_" + gVar.f21963c + "_" + e.getMessage(), e);
                                 if (r15 != 0) {
                                     r15.close();
                                 }
@@ -753,22 +753,22 @@ public final class b extends f {
                                 inputStream2 = inputStream;
                                 r16 = inputStream;
                                 if (!z) {
-                                    if (!gVar.f22734e) {
-                                        hVar.f22751d = false;
+                                    if (!gVar.f21965e) {
+                                        hVar.f21982d = false;
                                     }
-                                    hVar.f22749b = j.a(80006, cn.com.chinatelecom.account.api.a.d.a(j.f22808g) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
+                                    hVar.f21980b = j.a(80006, cn.com.chinatelecom.account.api.a.d.a(j.f22039g) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
                                     StringBuilder sb18 = new StringBuilder();
                                     sb18.append("UnknownHostException : ");
                                     sb18.append(e.getMessage());
-                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb18.toString());
-                                    CtAuth.warn(f22717b, "UnknownHostException-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
+                                    cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb18.toString());
+                                    CtAuth.warn(f21948b, "UnknownHostException-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
                                 }
-                                if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f22761g))) {
-                                    hVar.f22752e = "1";
+                                if (strReplace.contains(cn.com.chinatelecom.account.api.a.d.a(cn.com.chinatelecom.account.api.d.b.f21992g))) {
+                                    hVar.f21983e = "1";
                                 } else {
-                                    hVar.f22752e = "2";
+                                    hVar.f21983e = "2";
                                 }
-                                hVar.f22751d = true;
+                                hVar.f21982d = true;
                                 if (r16 != 0) {
                                     r16.close();
                                     if (inputStream2 != null) {
@@ -787,15 +787,15 @@ public final class b extends f {
                                 e = e20;
                                 inputStream2 = inputStream;
                                 r14 = inputStream;
-                                if (!gVar.f22734e) {
-                                    hVar.f22751d = false;
+                                if (!gVar.f21965e) {
+                                    hVar.f21982d = false;
                                 }
-                                hVar.f22749b = j.a(80007, cn.com.chinatelecom.account.api.a.d.a(j.f22809h) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
+                                hVar.f21980b = j.a(80007, cn.com.chinatelecom.account.api.a.d.a(j.f22040h) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage());
                                 StringBuilder sb19 = new StringBuilder();
                                 sb19.append("IOException : ");
                                 sb19.append(e.getMessage());
-                                cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb19.toString());
-                                CtAuth.warn(f22717b, "IOException-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
+                                cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb19.toString());
+                                CtAuth.warn(f21948b, "IOException-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + e.getMessage(), e);
                                 if (r14 != 0) {
                                     r14.close();
                                 }
@@ -806,15 +806,15 @@ public final class b extends f {
                                 th = th4;
                                 inputStream2 = inputStream;
                                 r13 = inputStream;
-                                if (!gVar.f22734e) {
-                                    hVar.f22751d = false;
+                                if (!gVar.f21965e) {
+                                    hVar.f21982d = false;
                                 }
-                                hVar.f22749b = j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22803b) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage());
+                                hVar.f21980b = j.a(80001, cn.com.chinatelecom.account.api.a.d.a(j.f22034b) + Constants.ACCEPT_TIME_SEPARATOR_SERVER + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage());
                                 StringBuilder sb110 = new StringBuilder();
                                 sb110.append("Throwable : ");
                                 sb110.append(th.getMessage());
-                                cn.com.chinatelecom.account.api.d.f.a(gVar.f22733d, hVar.f22749b, sb110.toString());
-                                CtAuth.warn(f22717b, "Throwable-" + gVar.f22732c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage(), th);
+                                cn.com.chinatelecom.account.api.d.f.a(gVar.f21964d, hVar.f21980b, sb110.toString());
+                                CtAuth.warn(f21948b, "Throwable-" + gVar.f21963c + Constants.ACCEPT_TIME_SEPARATOR_SERVER + th.getMessage(), th);
                                 if (r13 != 0) {
                                     r13.close();
                                 }
@@ -887,7 +887,7 @@ public final class b extends f {
     }
 
     @Override // cn.com.chinatelecom.account.api.c.e
-    public h a(String str, String str2, int i10, g gVar, boolean z) {
-        return a(str) ? b(str, str2, i10, gVar, z) : a(str, str2, i10, gVar);
+    public h a(String str, String str2, int i7, g gVar, boolean z) {
+        return a(str) ? b(str, str2, i7, gVar, z) : a(str, str2, i7, gVar);
     }
 }

@@ -4,7 +4,7 @@ import android.content.ComponentName;
 import android.content.ServiceConnection;
 import android.os.IBinder;
 import com.zui.deviceidservice.IDeviceidInterface;
-import p102h.a;
+import p105h.a;
 
 /* JADX INFO: loaded from: classes2.dex */
 @a
@@ -12,19 +12,19 @@ public class OpenDeviceId {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
     @a
-    private static String f32337c = "OpenDeviceId library";
+    private static String f31557c = "OpenDeviceId library";
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
     @a
-    private static boolean f32338d;
+    private static boolean f31558d;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     @a
-    private IDeviceidInterface f32339a;
+    private IDeviceidInterface f31559a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     @a
-    private CallBack f32340b;
+    private CallBack f31560b;
 
     /* JADX INFO: renamed from: com.zui.opendeviceidlibrary.OpenDeviceId$1, reason: invalid class name */
     @a
@@ -32,7 +32,7 @@ public class OpenDeviceId {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
         @a
-        final /* synthetic */ OpenDeviceId f32341a;
+        final /* synthetic */ OpenDeviceId f31561a;
 
         @Override // android.content.ServiceConnection
         @a

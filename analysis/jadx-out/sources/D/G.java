@@ -6,52 +6,52 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class G {
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public static final C0290c f3657h = new C0290c("camerax.core.captureConfig.rotation", Integer.TYPE, null);
+    public static final C0287c f4020h = new C0287c("camerax.core.captureConfig.rotation", Integer.TYPE, null);
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public static final C0290c f3658i = new C0290c("camerax.core.captureConfig.jpegQuality", Integer.class, null);
-    public static final C0290c j = new C0290c("camerax.core.captureConfig.resolvedFrameRate", Range.class, null);
+    public static final C0287c f4021i = new C0287c("camerax.core.captureConfig.jpegQuality", Integer.class, null);
+    public static final C0287c j = new C0287c("camerax.core.captureConfig.resolvedFrameRate", Range.class, null);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final ArrayList f3659a;
+    public final ArrayList f4022a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final C0299g0 f3660b;
+    public final C0296g0 f4023b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final int f3661c;
+    public final int f4024c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final List f3662d;
+    public final List f4025d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final boolean f3663e;
+    public final boolean f4026e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final z0 f3664f;
+    public final z0 f4027f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final InterfaceC0308p f3665g;
+    public final InterfaceC0305p f4028g;
 
-    public G(ArrayList arrayList, C0299g0 c0299g0, int i10, ArrayList arrayList2, boolean z, z0 z0Var, InterfaceC0308p interfaceC0308p) {
-        this.f3659a = arrayList;
-        this.f3660b = c0299g0;
-        this.f3661c = i10;
-        this.f3662d = Collections.unmodifiableList(arrayList2);
-        this.f3663e = z;
-        this.f3664f = z0Var;
-        this.f3665g = interfaceC0308p;
+    public G(ArrayList arrayList, C0296g0 c0296g0, int i7, ArrayList arrayList2, boolean z, z0 z0Var, InterfaceC0305p interfaceC0305p) {
+        this.f4022a = arrayList;
+        this.f4023b = c0296g0;
+        this.f4024c = i7;
+        this.f4025d = Collections.unmodifiableList(arrayList2);
+        this.f4026e = z;
+        this.f4027f = z0Var;
+        this.f4028g = interfaceC0305p;
     }
 
     public final int a() {
         Object objD = 0;
         try {
-            objD = this.f3660b.d(D0.f3637A0);
+            objD = this.f4023b.d(D0.f4000A0);
         } catch (IllegalArgumentException unused) {
         }
         Integer num = (Integer) objD;
@@ -62,7 +62,7 @@ public final class G {
     public final int b() {
         Object objD = 0;
         try {
-            objD = this.f3660b.d(D0.f3638B0);
+            objD = this.f4023b.d(D0.f4001B0);
         } catch (IllegalArgumentException unused) {
         }
         Integer num = (Integer) objD;

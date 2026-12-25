@@ -6,7 +6,7 @@ import java.io.OutputStream;
 import java.nio.ByteBuffer;
 import java.nio.charset.Charset;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class RealBufferedSink implements BufferedSink {
     public final Buffer buffer = new Buffer();
@@ -113,20 +113,20 @@ final class RealBufferedSink implements BufferedSink {
             }
 
             @Override // java.io.OutputStream
-            public void write(int i10) throws IOException {
+            public void write(int i7) throws IOException {
                 RealBufferedSink realBufferedSink = RealBufferedSink.this;
                 if (realBufferedSink.closed) {
                     throw new IOException("closed");
                 }
-                realBufferedSink.buffer.writeByte((int) ((byte) i10));
+                realBufferedSink.buffer.writeByte((int) ((byte) i7));
                 RealBufferedSink.this.emitCompleteSegments();
             }
 
             @Override // java.io.OutputStream
-            public void write(byte[] bArr, int i10, int i11) throws IOException {
+            public void write(byte[] bArr, int i7, int i10) throws IOException {
                 RealBufferedSink realBufferedSink = RealBufferedSink.this;
                 if (!realBufferedSink.closed) {
-                    realBufferedSink.buffer.write(bArr, i10, i11);
+                    realBufferedSink.buffer.write(bArr, i7, i10);
                     RealBufferedSink.this.emitCompleteSegments();
                     return;
                 }
@@ -170,11 +170,11 @@ final class RealBufferedSink implements BufferedSink {
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public BufferedSink writeByte(int i10) throws IOException {
+    public BufferedSink writeByte(int i7) throws IOException {
         if (this.closed) {
             throw new IllegalStateException("closed");
         }
-        this.buffer.writeByte(i10);
+        this.buffer.writeByte(i7);
         return emitCompleteSegments();
     }
 
@@ -197,20 +197,20 @@ final class RealBufferedSink implements BufferedSink {
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public BufferedSink writeInt(int i10) throws IOException {
+    public BufferedSink writeInt(int i7) throws IOException {
         if (this.closed) {
             throw new IllegalStateException("closed");
         }
-        this.buffer.writeInt(i10);
+        this.buffer.writeInt(i7);
         return emitCompleteSegments();
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public BufferedSink writeIntLe(int i10) throws IOException {
+    public BufferedSink writeIntLe(int i7) throws IOException {
         if (this.closed) {
             throw new IllegalStateException("closed");
         }
-        this.buffer.writeIntLe(i10);
+        this.buffer.writeIntLe(i7);
         return emitCompleteSegments();
     }
 
@@ -233,20 +233,20 @@ final class RealBufferedSink implements BufferedSink {
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public BufferedSink writeShort(int i10) throws IOException {
+    public BufferedSink writeShort(int i7) throws IOException {
         if (this.closed) {
             throw new IllegalStateException("closed");
         }
-        this.buffer.writeShort(i10);
+        this.buffer.writeShort(i7);
         return emitCompleteSegments();
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public BufferedSink writeShortLe(int i10) throws IOException {
+    public BufferedSink writeShortLe(int i7) throws IOException {
         if (this.closed) {
             throw new IllegalStateException("closed");
         }
-        this.buffer.writeShortLe(i10);
+        this.buffer.writeShortLe(i7);
         return emitCompleteSegments();
     }
 
@@ -269,11 +269,11 @@ final class RealBufferedSink implements BufferedSink {
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public BufferedSink writeUtf8CodePoint(int i10) throws IOException {
+    public BufferedSink writeUtf8CodePoint(int i7) throws IOException {
         if (this.closed) {
             throw new IllegalStateException("closed");
         }
-        this.buffer.writeUtf8CodePoint(i10);
+        this.buffer.writeUtf8CodePoint(i7);
         return emitCompleteSegments();
     }
 
@@ -287,18 +287,18 @@ final class RealBufferedSink implements BufferedSink {
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public BufferedSink writeString(String str, int i10, int i11, Charset charset) throws IOException {
+    public BufferedSink writeString(String str, int i7, int i10, Charset charset) throws IOException {
         if (!this.closed) {
-            this.buffer.writeString(str, i10, i11, charset);
+            this.buffer.writeString(str, i7, i10, charset);
             return emitCompleteSegments();
         }
         throw new IllegalStateException("closed");
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public BufferedSink writeUtf8(String str, int i10, int i11) throws IOException {
+    public BufferedSink writeUtf8(String str, int i7, int i10) throws IOException {
         if (!this.closed) {
-            this.buffer.writeUtf8(str, i10, i11);
+            this.buffer.writeUtf8(str, i7, i10);
             return emitCompleteSegments();
         }
         throw new IllegalStateException("closed");
@@ -314,9 +314,9 @@ final class RealBufferedSink implements BufferedSink {
     }
 
     @Override // com.netease.ntunisdk.okio.BufferedSink
-    public BufferedSink write(byte[] bArr, int i10, int i11) throws IOException {
+    public BufferedSink write(byte[] bArr, int i7, int i10) throws IOException {
         if (!this.closed) {
-            this.buffer.write(bArr, i10, i11);
+            this.buffer.write(bArr, i7, i10);
             return emitCompleteSegments();
         }
         throw new IllegalStateException("closed");

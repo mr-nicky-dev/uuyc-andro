@@ -13,15 +13,15 @@ public abstract class e implements Runnable {
     public static class a implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private e f22714a;
+        private e f21945a;
 
         public a(e eVar) {
-            this.f22714a = eVar;
+            this.f21945a = eVar;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            e eVar = this.f22714a;
+            e eVar = this.f21945a;
             if (eVar != null) {
                 eVar.timeout();
             }

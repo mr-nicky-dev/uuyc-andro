@@ -46,9 +46,9 @@ final class Relay {
             synchronized (Relay.this) {
                 try {
                     Relay relay = Relay.this;
-                    int i10 = relay.sourceCount - 1;
-                    relay.sourceCount = i10;
-                    if (i10 == 0) {
+                    int i7 = relay.sourceCount - 1;
+                    relay.sourceCount = i7;
+                    if (i7 == 0) {
                         RandomAccessFile randomAccessFile2 = relay.file;
                         relay.file = null;
                         randomAccessFile = randomAccessFile2;
@@ -108,7 +108,7 @@ final class Relay {
                                 long jMin3 = Math.min(j13, j);
                                 Relay.this.upstreamBuffer.copyTo(buffer, 0L, jMin3);
                                 this.sourcePos += jMin3;
-                                this.fileOperator.write(j11 + 32, Relay.this.upstreamBuffer.m48clone(), j13);
+                                this.fileOperator.write(j11 + 32, Relay.this.upstreamBuffer.m47clone(), j13);
                                 synchronized (Relay.this) {
                                     try {
                                         Relay relay5 = Relay.this;

@@ -1,29 +1,24 @@
 package Hf;
 
-import Oe.k;
-import java.util.concurrent.ThreadFactory;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class a implements ThreadFactory {
-
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ String f7392a;
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ boolean f7393b;
-
-    public /* synthetic */ a(String str, boolean z) {
-        this.f7392a = str;
-        this.f7393b = z;
+public final class a extends c {
+    @Override // Hf.c
+    public final p361yf.b a(List list) {
+        return fa.b.f36218a;
     }
 
-    @Override // java.util.concurrent.ThreadFactory
-    public final Thread newThread(Runnable runnable) {
-        String str = this.f7392a;
-        k.e(str, "$name");
-        Thread thread = new Thread(runnable, str);
-        thread.setDaemon(this.f7393b);
-        return thread;
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof a)) {
+            return false;
+        }
+        Object obj2 = fa.b.f36218a;
+        return obj2.equals(obj2);
+    }
+
+    public final int hashCode() {
+        return fa.b.f36218a.hashCode();
     }
 }

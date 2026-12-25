@@ -1,10 +1,10 @@
 .class public final Lcom/remote/proto/DrawClearRecvReq;
 .super Lcom/remote/proto/RecvRpcRequest;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public d:Lbc/E1;
+.field public d:Ldc/E1;
 
 .field public e:I
 
@@ -22,11 +22,11 @@
     .line 3
     .line 4
     .line 5
-    sget-object v0, Lbc/E1;->d:Lbc/E1;
+    sget-object v0, Ldc/E1;->d:Ldc/E1;
 
     .line 6
     .line 7
-    iput-object v0, p0, Lcom/remote/proto/DrawClearRecvReq;->d:Lbc/E1;
+    iput-object v0, p0, Lcom/remote/proto/DrawClearRecvReq;->d:Ldc/E1;
 
     .line 8
     .line 9
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final b(Lbc/i6;)V
+.method public final b(Ldc/i6;)V
     .locals 1
 
     .line 1
@@ -43,12 +43,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object p1, p1, Lbc/i6;->D:Lbc/M1;
+    iget-object p1, p1, Ldc/i6;->D:Ldc/M1;
 
     .line 7
     .line 8
@@ -56,7 +56,7 @@
 
     .line 9
     .line 10
-    iget-object p1, p1, Lbc/M1;->e:Lbc/G1;
+    iget-object p1, p1, Ldc/M1;->e:Ldc/G1;
 
     .line 11
     .line 12
@@ -64,15 +64,15 @@
 
     .line 13
     .line 14
-    iget-object v0, p1, Lbc/G1;->d:Lbc/E1;
+    iget-object v0, p1, Ldc/G1;->d:Ldc/E1;
 
     .line 15
     .line 16
-    iput-object v0, p0, Lcom/remote/proto/DrawClearRecvReq;->d:Lbc/E1;
+    iput-object v0, p0, Lcom/remote/proto/DrawClearRecvReq;->d:Ldc/E1;
 
     .line 17
     .line 18
-    iget p1, p1, Lbc/G1;->e:I
+    iget p1, p1, Ldc/G1;->e:I
 
     .line 19
     .line 20

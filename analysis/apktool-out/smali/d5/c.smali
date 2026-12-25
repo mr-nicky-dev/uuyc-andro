@@ -1,6 +1,6 @@
 .class public abstract Ld5/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -178,7 +178,7 @@
     move-result-object v0
 
     .line 13
-    invoke-static {v0}, Lt5/a;->p(Ljava/lang/Class;)Z
+    invoke-static {v0}, LZ4/a;->h(Ljava/lang/Class;)Z
 
     .line 14
     .line 15

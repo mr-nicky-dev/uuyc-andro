@@ -15,12 +15,12 @@ import java.util.concurrent.LinkedBlockingQueue;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class cq {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile cq f31113a;
+    private static volatile cq f30330a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Context f161a;
@@ -37,7 +37,7 @@ public class cq {
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final ArrayList<a> f163a = new ArrayList<>();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class a implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
@@ -50,7 +50,7 @@ public class cq {
         private WeakReference<Context> f169a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        protected String f31115b;
+        protected String f30332b;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         protected co f166a = null;
@@ -59,14 +59,14 @@ public class cq {
         private Random f170a = new Random();
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private int f31114a = 0;
+        private int f30331a = 0;
 
         public a(String str) {
             this.f168a = str;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public Object mo329a() {
+        public Object mo328a() {
             return null;
         }
 
@@ -85,13 +85,13 @@ public class cq {
 
         public void a(co coVar, Context context) {
             this.f166a = coVar;
-            this.f31115b = coVar.a();
+            this.f30332b = coVar.a();
             this.f169a = new WeakReference<>(context);
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m331a() {
-            return this.f166a == null || TextUtils.isEmpty(this.f31115b) || this.f169a == null;
+        public boolean m330a() {
+            return this.f166a == null || TextUtils.isEmpty(this.f30332b) || this.f169a == null;
         }
 
         public void a(a aVar) {
@@ -103,7 +103,7 @@ public class cq {
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public String m330a() {
+        public String m329a() {
             return this.f168a;
         }
 
@@ -114,7 +114,7 @@ public class cq {
         public void a(Context context) {
             a aVar = this.f167a;
             if (aVar != null) {
-                aVar.a(context, mo329a());
+                aVar.a(context, mo328a());
             }
             b(context);
         }
@@ -123,41 +123,41 @@ public class cq {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class d extends a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private String f31122a;
+        private String f30339a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         protected String[] f174a;
 
         public d(String str, String str2, String[] strArr) {
             super(str);
-            this.f31122a = str2;
+            this.f30339a = str2;
             this.f174a = strArr;
         }
 
         @Override // com.xiaomi.push.cq.a
         public void a(Context context, SQLiteDatabase sQLiteDatabase) {
-            sQLiteDatabase.delete(this.f31115b, this.f31122a, this.f174a);
+            sQLiteDatabase.delete(this.f30332b, this.f30339a, this.f174a);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class e extends a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private ContentValues f31123a;
+        private ContentValues f30340a;
 
         public e(String str, ContentValues contentValues) {
             super(str);
-            this.f31123a = contentValues;
+            this.f30340a = contentValues;
         }
 
         @Override // com.xiaomi.push.cq.a
         public void a(Context context, SQLiteDatabase sQLiteDatabase) {
-            sQLiteDatabase.insert(this.f31115b, null, this.f31123a);
+            sQLiteDatabase.insert(this.f30332b, null, this.f30340a);
         }
     }
 
@@ -173,13 +173,13 @@ public class cq {
         if (this.f162a == null) {
             throw new IllegalStateException("should exec init method first!");
         }
-        String strM330a = aVar.m330a();
+        String strM329a = aVar.m329a();
         synchronized (this.f164a) {
             try {
-                coVarA = this.f164a.get(strM330a);
+                coVarA = this.f164a.get(strM329a);
                 if (coVarA == null) {
-                    coVarA = this.f162a.a(this.f161a, strM330a);
-                    this.f164a.put(strM330a, coVarA);
+                    coVarA = this.f162a.a(this.f161a, strM329a);
+                    this.f164a.put(strM329a, coVarA);
                 }
             } catch (Throwable th) {
                 throw th;
@@ -192,22 +192,22 @@ public class cq {
         a((Runnable) aVar);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class c extends a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private ArrayList<a> f31121a;
+        private ArrayList<a> f30338a;
 
         public c(String str, ArrayList<a> arrayList) {
             super(str);
             ArrayList<a> arrayList2 = new ArrayList<>();
-            this.f31121a = arrayList2;
+            this.f30338a = arrayList2;
             arrayList2.addAll(arrayList);
         }
 
         @Override // com.xiaomi.push.cq.a
         public void a(Context context, SQLiteDatabase sQLiteDatabase) {
-            for (a aVar : this.f31121a) {
+            for (a aVar : this.f30338a) {
                 if (aVar != null) {
                     aVar.a(context, sQLiteDatabase);
                 }
@@ -217,7 +217,7 @@ public class cq {
         @Override // com.xiaomi.push.cq.a
         public final void a(Context context) {
             super.a(context);
-            for (a aVar : this.f31121a) {
+            for (a aVar : this.f30338a) {
                 if (aVar != null) {
                     aVar.a(context);
                 }
@@ -226,29 +226,29 @@ public class cq {
     }
 
     public static cq a(Context context) {
-        if (f31113a == null) {
+        if (f30330a == null) {
             synchronized (cq.class) {
                 try {
-                    if (f31113a == null) {
-                        f31113a = new cq(context);
+                    if (f30330a == null) {
+                        f30330a = new cq(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f31113a;
+        return f30330a;
     }
 
     private void a() {
         ag.a(this.f161a).b(new cr(this), com.xiaomi.push.service.ba.a(this.f161a).a(ig.StatDataProcessFrequency.a(), 5));
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class b<T> extends a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private int f31116a;
+        private int f30333a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private String f171a;
@@ -260,27 +260,27 @@ public class cq {
         private String[] f173a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private List<T> f31117b;
+        private List<T> f30334b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private String f31118c;
+        private String f30335c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private String f31119d;
+        private String f30336d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private String f31120e;
+        private String f30337e;
 
-        public b(String str, List<String> list, String str2, String[] strArr, String str3, String str4, String str5, int i10) {
+        public b(String str, List<String> list, String str2, String[] strArr, String str3, String str4, String str5, int i7) {
             super(str);
-            this.f31117b = new ArrayList();
+            this.f30334b = new ArrayList();
             this.f172a = list;
             this.f171a = str2;
             this.f173a = strArr;
-            this.f31118c = str3;
-            this.f31119d = str4;
-            this.f31120e = str5;
-            this.f31116a = i10;
+            this.f30335c = str3;
+            this.f30336d = str4;
+            this.f30337e = str5;
+            this.f30333a = i7;
         }
 
         public abstract T a(Context context, Cursor cursor);
@@ -288,7 +288,7 @@ public class cq {
         @Override // com.xiaomi.push.cq.a
         public void a(Context context, SQLiteDatabase sQLiteDatabase) {
             String[] strArr;
-            this.f31117b.clear();
+            this.f30334b.clear();
             List<String> list = this.f172a;
             if (list == null || list.size() <= 0) {
                 strArr = null;
@@ -297,18 +297,18 @@ public class cq {
                 this.f172a.toArray(strArr2);
                 strArr = strArr2;
             }
-            int i10 = this.f31116a;
-            Cursor cursorQuery = sQLiteDatabase.query(super.f31115b, strArr, this.f171a, this.f173a, this.f31118c, this.f31119d, this.f31120e, i10 > 0 ? String.valueOf(i10) : null);
+            int i7 = this.f30333a;
+            Cursor cursorQuery = sQLiteDatabase.query(super.f30332b, strArr, this.f171a, this.f173a, this.f30335c, this.f30336d, this.f30337e, i7 > 0 ? String.valueOf(i7) : null);
             if (cursorQuery != null && cursorQuery.moveToFirst()) {
                 do {
                     T tA = a(context, cursorQuery);
                     if (tA != null) {
-                        this.f31117b.add(tA);
+                        this.f30334b.add(tA);
                     }
                 } while (cursorQuery.moveToNext());
                 cursorQuery.close();
             }
-            a(context, (List) this.f31117b);
+            a(context, (List) this.f30334b);
         }
 
         public abstract void a(Context context, List<T> list);
@@ -325,13 +325,13 @@ public class cq {
             return;
         }
         if (this.f162a != null) {
-            String strM330a = aVar.m330a();
+            String strM329a = aVar.m329a();
             synchronized (this.f164a) {
                 try {
-                    coVarA = this.f164a.get(strM330a);
+                    coVarA = this.f164a.get(strM329a);
                     if (coVarA == null) {
-                        coVarA = this.f162a.a(this.f161a, strM330a);
-                        this.f164a.put(strM330a, coVarA);
+                        coVarA = this.f162a.a(this.f161a, strM329a);
+                        this.f164a.put(strM329a, coVarA);
                     }
                 } catch (Throwable th) {
                     throw th;
@@ -358,7 +358,7 @@ public class cq {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public String m328a(String str) {
+    public String m327a(String str) {
         return a(str).a();
     }
 
@@ -369,13 +369,13 @@ public class cq {
                 return;
             }
             for (a aVar : arrayList) {
-                if (aVar.m331a()) {
-                    aVar.a(a(aVar.m330a()), this.f161a);
+                if (aVar.m330a()) {
+                    aVar.a(a(aVar.m329a()), this.f161a);
                 }
-                ArrayList arrayList2 = (ArrayList) map.get(aVar.m330a());
+                ArrayList arrayList2 = (ArrayList) map.get(aVar.m329a());
                 if (arrayList2 == null) {
                     arrayList2 = new ArrayList();
-                    map.put(aVar.m330a(), arrayList2);
+                    map.put(aVar.m329a(), arrayList2);
                 }
                 arrayList2.add(aVar);
             }

@@ -3,7 +3,7 @@ package com.huawei.hms.support.api.entity.push;
 import com.huawei.hms.core.aidl.IMessageEntity;
 import com.huawei.hms.core.aidl.annotation.Packed;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class UpSendMsgReq implements IMessageEntity {
 
@@ -97,12 +97,12 @@ public class UpSendMsgReq implements IMessageEntity {
         this.packageName = str;
     }
 
-    public void setReceiptMode(int i10) {
-        this.receiptMode = i10;
+    public void setReceiptMode(int i7) {
+        this.receiptMode = i7;
     }
 
-    public void setSendMode(int i10) {
-        this.sendMode = i10;
+    public void setSendMode(int i7) {
+        this.sendMode = i7;
     }
 
     public void setTo(String str) {
@@ -113,7 +113,7 @@ public class UpSendMsgReq implements IMessageEntity {
         this.token = str;
     }
 
-    public void setTtl(int i10) {
-        this.ttl = i10;
+    public void setTtl(int i7) {
+        this.ttl = i7;
     }
 }

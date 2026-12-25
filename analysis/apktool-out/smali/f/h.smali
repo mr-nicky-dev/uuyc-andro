@@ -1,6 +1,6 @@
 .class public abstract Lf/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -291,7 +291,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -300,7 +300,7 @@
 
     .line 7
     .line 8
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -309,7 +309,7 @@
 
     .line 12
     .line 13
-    invoke-static {p4, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p4, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 14
     .line 15
@@ -513,7 +513,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -584,7 +584,7 @@
 
     .line 40
     .line 41
-    invoke-static {v1, p1, v0}, Lio/sentry/config/a;->i(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {v1, p1, v0}, LD5/h;->E(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     .line 42
     .line 43
@@ -670,159 +670,160 @@
 
     .line 12
     :cond_0
-    new-instance v1, LWe/h;
+    new-instance v1, LYe/g;
 
     .line 13
     .line 14
-    new-instance v2, LVc/p;
+    new-instance v2, LXc/k;
 
     .line 15
     .line 16
-    const/4 v3, 0x7
+    const/16 v3, 0xe
 
     .line 17
-    invoke-direct {v2, v3}, LVc/p;-><init>(I)V
-
     .line 18
+    invoke-direct {v2, v3}, LXc/k;-><init>(I)V
+
     .line 19
     .line 20
+    .line 21
     const/4 v3, 0x0
 
-    .line 21
+    .line 22
     sget-object v4, Lf/f;->b:Lf/f;
 
-    .line 22
     .line 23
-    invoke-direct {v1, v3, v4, v2}, LWe/h;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
     .line 24
+    invoke-direct {v1, v3, v4, v2}, LYe/g;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
     .line 25
     .line 26
-    new-instance v2, LWe/a;
-
     .line 27
-    .line 28
-    invoke-direct {v2, v1}, LWe/a;-><init>(LWe/i;)V
+    new-instance v2, LYe/a;
 
+    .line 28
     .line 29
+    invoke-direct {v2, v1}, LYe/a;-><init>(LYe/h;)V
+
     .line 30
     .line 31
-    invoke-virtual {v2}, LWe/a;->iterator()Ljava/util/Iterator;
-
     .line 32
+    invoke-virtual {v2}, LYe/a;->iterator()Ljava/util/Iterator;
+
     .line 33
     .line 34
+    .line 35
     move-result-object v1
 
-    .line 35
+    .line 36
     :cond_1
     invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
-    .line 36
     .line 37
     .line 38
+    .line 39
     move-result v2
 
-    .line 39
+    .line 40
     if-eqz v2, :cond_2
 
-    .line 40
     .line 41
+    .line 42
     invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    .line 42
     .line 43
     .line 44
-    move-result-object v2
-
     .line 45
-    check-cast v2, Ljava/lang/Number;
+    move-result-object v2
 
     .line 46
+    check-cast v2, Ljava/lang/Number;
+
     .line 47
+    .line 48
     invoke-virtual {v2}, Ljava/lang/Number;->intValue()I
 
-    .line 48
     .line 49
     .line 50
-    move-result v3
-
     .line 51
-    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result v3
 
     .line 52
+    invoke-static {v3}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
     .line 53
     .line 54
+    .line 55
     move-result-object v3
 
-    .line 55
+    .line 56
     iget-object v4, p0, Lf/h;->a:Ljava/util/LinkedHashMap;
 
-    .line 56
     .line 57
+    .line 58
     invoke-interface {v4, v3}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
 
-    .line 58
     .line 59
     .line 60
+    .line 61
     move-result v3
 
-    .line 61
+    .line 62
     if-nez v3, :cond_1
 
-    .line 62
     .line 63
+    .line 64
     invoke-virtual {v2}, Ljava/lang/Number;->intValue()I
 
-    .line 64
     .line 65
     .line 66
+    .line 67
     move-result v1
 
-    .line 67
+    .line 68
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    .line 68
     .line 69
     .line 70
+    .line 71
     move-result-object v2
 
-    .line 71
+    .line 72
     invoke-interface {v4, v2, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 72
     .line 73
     .line 74
+    .line 75
     invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    .line 75
     .line 76
     .line 77
+    .line 78
     move-result-object v1
 
-    .line 78
+    .line 79
     invoke-interface {v0, p1, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    .line 79
     .line 80
     .line 81
+    .line 82
     return-void
 
-    .line 82
+    .line 83
     :cond_2
     new-instance p1, Ljava/util/NoSuchElementException;
 
-    .line 83
     .line 84
+    .line 85
     const-string v0, "Sequence contains no element matching the predicate."
 
-    .line 85
     .line 86
+    .line 87
     invoke-direct {p1, v0}, Ljava/util/NoSuchElementException;-><init>(Ljava/lang/String;)V
 
-    .line 87
     .line 88
     .line 89
+    .line 90
     throw p1
 .end method
 
@@ -834,7 +835,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -922,7 +923,7 @@
 
     .line 47
     .line 48
-    invoke-static {v3, p1, v2}, Lc0/c0;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v3, p1, v2}, Lcom/meizu/cloud/pushsdk/handler/e;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 49
     .line 50
@@ -982,7 +983,7 @@
 
     .line 78
     .line 79
-    invoke-static {v0, p1, v1}, Lio/sentry/config/a;->i(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {v0, p1, v1}, LD5/h;->E(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     .line 80
     .line 81

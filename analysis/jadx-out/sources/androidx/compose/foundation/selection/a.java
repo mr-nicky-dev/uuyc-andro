@@ -1,53 +1,53 @@
 package androidx.compose.foundation.selection;
 
-import F0.C0449m;
-import F0.C0457q;
-import Ne.g;
+import F0.C0487m;
+import F0.C0495q;
+import Pe.g;
 import S0.p;
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import androidx.compose.foundation.c;
 import p032c0.N;
-import p090g0.i;
+import p091g0.i;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a implements g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ N f18351a;
+    public final /* synthetic */ N f18890a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ boolean f18352b;
+    public final /* synthetic */ boolean f18891b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ boolean f18353c;
+    public final /* synthetic */ boolean f18892c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ p347y1.g f18354d;
+    public final /* synthetic */ p348y1.g f18893d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ Ne.a f18355e;
+    public final /* synthetic */ Pe.a f18894e;
 
-    public a(N n4, boolean z, boolean z2, p347y1.g gVar, Ne.a aVar) {
-        this.f18351a = n4;
-        this.f18352b = z;
-        this.f18353c = z2;
-        this.f18354d = gVar;
-        this.f18355e = aVar;
+    public a(N n4, boolean z, boolean z2, p348y1.g gVar, Pe.a aVar) {
+        this.f18890a = n4;
+        this.f18891b = z;
+        this.f18892c = z2;
+        this.f18893d = gVar;
+        this.f18894e = aVar;
     }
 
-    @Override // Ne.g
-    public final Object a(Object obj, Object obj2, Object obj3) {
-        C0457q c0457q = (C0457q) obj2;
+    @Override // Pe.g
+    public final Object c(Object obj, Object obj2, Object obj3) {
+        C0495q c0495q = (C0495q) obj2;
         ((Number) obj3).intValue();
-        c0457q.Y(-1525724089);
-        Object objM = c0457q.M();
-        if (objM == C0449m.f5495a) {
-            objM = AbstractC0978a.h(c0457q);
+        c0495q.Y(-1525724089);
+        Object objM = c0495q.M();
+        if (objM == C0487m.f6177a) {
+            objM = AbstractC0945a.g(c0495q);
         }
         i iVar = (i) objM;
-        p pVarF = c.a(iVar, this.f18351a).f(new SelectableElement(this.f18352b, iVar, null, this.f18353c, this.f18354d, this.f18355e));
-        c0457q.p(false);
+        p pVarF = c.a(iVar, this.f18890a).f(new SelectableElement(this.f18891b, iVar, null, this.f18892c, this.f18893d, this.f18894e));
+        c0495q.p(false);
         return pVarF;
     }
 }

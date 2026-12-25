@@ -1,6 +1,6 @@
 .class public final Lz4/y;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -593,7 +593,7 @@
 
     .line 22
     .line 23
-    new-instance v0, Lt9/u;
+    new-instance v0, Lu/F;
 
     .line 24
     .line 25
@@ -601,7 +601,7 @@
 
     .line 26
     .line 27
-    invoke-direct {v0, v1, p0}, Lt9/u;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lu/F;-><init>(ILjava/lang/Object;)V
 
     .line 28
     .line 29

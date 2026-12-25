@@ -1,6 +1,6 @@
 .class public final Ly/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -75,7 +75,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {v1, v0}, LD/l0;->d(Ljava/lang/Class;)LD/i0;
+    invoke-virtual {v1, v0}, LD/l0;->c(Ljava/lang/Class;)LD/i0;
 
     .line 9
     .line 10

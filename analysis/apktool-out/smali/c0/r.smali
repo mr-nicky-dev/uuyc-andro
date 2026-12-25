@@ -1,19 +1,19 @@
 .class public final synthetic Lc0/r;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:LOe/r;
+.field public final synthetic b:LQe/r;
 
 
 # direct methods
-.method public synthetic constructor <init>(LOe/r;I)V
+.method public synthetic constructor <init>(LQe/r;I)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lc0/r;->b:LOe/r;
+    iput-object p1, p0, Lc0/r;->b:LQe/r;
 
     .line 4
     .line 5
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 3
 
     .line 1
@@ -43,7 +43,7 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Lc0/r;->b:LOe/r;
+    iget-object v1, p0, Lc0/r;->b:LQe/r;
 
     .line 4
     .line 5
@@ -68,11 +68,11 @@
 
     .line 15
     .line 16
-    iput-boolean p1, v1, LOe/r;->a:Z
+    iput-boolean p1, v1, LQe/r;->a:Z
 
     .line 17
     .line 18
-    sget-object p1, Lye/A;->a:Lye/A;
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 19
     .line 20
@@ -84,7 +84,7 @@
 
     .line 22
     .line 23
-    iget-boolean v0, v1, LOe/r;->a:Z
+    iget-boolean v0, v1, LQe/r;->a:Z
 
     .line 24
     .line 25
@@ -99,16 +99,16 @@
 
     .line 29
     .line 30
-    invoke-static {p1, v0}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 31
     .line 32
     .line 33
-    check-cast p1, Le0/j0;
+    check-cast p1, Le0/i0;
 
     .line 34
     .line 35
-    iget-boolean p1, p1, Le0/j0;->o:Z
+    iget-boolean p1, p1, Le0/i0;->o:Z
 
     .line 36
     .line 37
@@ -132,7 +132,7 @@
 
     .line 43
     :goto_1
-    iput-boolean p1, v1, LOe/r;->a:Z
+    iput-boolean p1, v1, LQe/r;->a:Z
 
     .line 44
     .line 45

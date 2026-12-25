@@ -36,26 +36,26 @@ final class Hpack {
         int nextHeaderIndex;
         private final BufferedSource source;
 
-        public Reader(int i10, int i11, Source source) {
+        public Reader(int i7, int i10, Source source) {
             this.headerList = new ArrayList();
             Header[] headerArr = new Header[8];
             this.dynamicTable = headerArr;
             this.nextHeaderIndex = headerArr.length - 1;
             this.headerCount = 0;
             this.dynamicTableByteCount = 0;
-            this.headerTableSizeSetting = i10;
-            this.maxDynamicTableByteCount = i11;
+            this.headerTableSizeSetting = i7;
+            this.maxDynamicTableByteCount = i10;
             this.source = Okio.buffer(source);
         }
 
         private void adjustDynamicTableByteCount() {
-            int i10 = this.maxDynamicTableByteCount;
-            int i11 = this.dynamicTableByteCount;
-            if (i10 < i11) {
-                if (i10 == 0) {
+            int i7 = this.maxDynamicTableByteCount;
+            int i10 = this.dynamicTableByteCount;
+            if (i7 < i10) {
+                if (i7 == 0) {
                     clearDynamicTable();
                 } else {
-                    evictToRecoverBytes(i11 - i10);
+                    evictToRecoverBytes(i10 - i7);
                 }
             }
         }
@@ -67,95 +67,95 @@ final class Hpack {
             this.dynamicTableByteCount = 0;
         }
 
-        private int dynamicTableIndex(int i10) {
-            return this.nextHeaderIndex + 1 + i10;
+        private int dynamicTableIndex(int i7) {
+            return this.nextHeaderIndex + 1 + i7;
         }
 
-        private int evictToRecoverBytes(int i10) {
-            int i11;
-            int i12 = 0;
-            if (i10 > 0) {
+        private int evictToRecoverBytes(int i7) {
+            int i10;
+            int i11 = 0;
+            if (i7 > 0) {
                 int length = this.dynamicTable.length;
                 while (true) {
                     length--;
-                    i11 = this.nextHeaderIndex;
-                    if (length < i11 || i10 <= 0) {
+                    i10 = this.nextHeaderIndex;
+                    if (length < i10 || i7 <= 0) {
                         break;
                     }
-                    int i13 = this.dynamicTable[length].hpackSize;
-                    i10 -= i13;
-                    this.dynamicTableByteCount -= i13;
+                    int i12 = this.dynamicTable[length].hpackSize;
+                    i7 -= i12;
+                    this.dynamicTableByteCount -= i12;
                     this.headerCount--;
-                    i12++;
+                    i11++;
                 }
                 Header[] headerArr = this.dynamicTable;
-                System.arraycopy(headerArr, i11 + 1, headerArr, i11 + 1 + i12, this.headerCount);
-                this.nextHeaderIndex += i12;
+                System.arraycopy(headerArr, i10 + 1, headerArr, i10 + 1 + i11, this.headerCount);
+                this.nextHeaderIndex += i11;
             }
-            return i12;
+            return i11;
         }
 
-        private ByteString getName(int i10) throws IOException {
+        private ByteString getName(int i7) throws IOException {
             Header header;
-            if (!isStaticHeader(i10)) {
-                int iDynamicTableIndex = dynamicTableIndex(i10 - Hpack.STATIC_HEADER_TABLE.length);
+            if (!isStaticHeader(i7)) {
+                int iDynamicTableIndex = dynamicTableIndex(i7 - Hpack.STATIC_HEADER_TABLE.length);
                 if (iDynamicTableIndex >= 0) {
                     Header[] headerArr = this.dynamicTable;
                     if (iDynamicTableIndex < headerArr.length) {
                         header = headerArr[iDynamicTableIndex];
                     }
                 }
-                throw new IOException("Header index too large " + (i10 + 1));
+                throw new IOException("Header index too large " + (i7 + 1));
             }
-            header = Hpack.STATIC_HEADER_TABLE[i10];
+            header = Hpack.STATIC_HEADER_TABLE[i7];
             return header.name;
         }
 
-        private void insertIntoDynamicTable(int i10, Header header) {
+        private void insertIntoDynamicTable(int i7, Header header) {
             this.headerList.add(header);
-            int i11 = header.hpackSize;
-            if (i10 != -1) {
-                i11 -= this.dynamicTable[dynamicTableIndex(i10)].hpackSize;
+            int i10 = header.hpackSize;
+            if (i7 != -1) {
+                i10 -= this.dynamicTable[dynamicTableIndex(i7)].hpackSize;
             }
-            int i12 = this.maxDynamicTableByteCount;
-            if (i11 > i12) {
+            int i11 = this.maxDynamicTableByteCount;
+            if (i10 > i11) {
                 clearDynamicTable();
                 return;
             }
-            int iEvictToRecoverBytes = evictToRecoverBytes((this.dynamicTableByteCount + i11) - i12);
-            if (i10 == -1) {
-                int i13 = this.headerCount + 1;
+            int iEvictToRecoverBytes = evictToRecoverBytes((this.dynamicTableByteCount + i10) - i11);
+            if (i7 == -1) {
+                int i12 = this.headerCount + 1;
                 Header[] headerArr = this.dynamicTable;
-                if (i13 > headerArr.length) {
+                if (i12 > headerArr.length) {
                     Header[] headerArr2 = new Header[headerArr.length * 2];
                     System.arraycopy(headerArr, 0, headerArr2, headerArr.length, headerArr.length);
                     this.nextHeaderIndex = this.dynamicTable.length - 1;
                     this.dynamicTable = headerArr2;
                 }
-                int i14 = this.nextHeaderIndex;
-                this.nextHeaderIndex = i14 - 1;
-                this.dynamicTable[i14] = header;
+                int i13 = this.nextHeaderIndex;
+                this.nextHeaderIndex = i13 - 1;
+                this.dynamicTable[i13] = header;
                 this.headerCount++;
             } else {
-                this.dynamicTable[dynamicTableIndex(i10) + iEvictToRecoverBytes + i10] = header;
+                this.dynamicTable[dynamicTableIndex(i7) + iEvictToRecoverBytes + i7] = header;
             }
-            this.dynamicTableByteCount += i11;
+            this.dynamicTableByteCount += i10;
         }
 
-        private boolean isStaticHeader(int i10) {
-            return i10 >= 0 && i10 <= Hpack.STATIC_HEADER_TABLE.length - 1;
+        private boolean isStaticHeader(int i7) {
+            return i7 >= 0 && i7 <= Hpack.STATIC_HEADER_TABLE.length - 1;
         }
 
         private int readByte() throws IOException {
             return this.source.readByte() & 255;
         }
 
-        private void readIndexedHeader(int i10) throws IOException {
-            if (isStaticHeader(i10)) {
-                this.headerList.add(Hpack.STATIC_HEADER_TABLE[i10]);
+        private void readIndexedHeader(int i7) throws IOException {
+            if (isStaticHeader(i7)) {
+                this.headerList.add(Hpack.STATIC_HEADER_TABLE[i7]);
                 return;
             }
-            int iDynamicTableIndex = dynamicTableIndex(i10 - Hpack.STATIC_HEADER_TABLE.length);
+            int iDynamicTableIndex = dynamicTableIndex(i7 - Hpack.STATIC_HEADER_TABLE.length);
             if (iDynamicTableIndex >= 0) {
                 Header[] headerArr = this.dynamicTable;
                 if (iDynamicTableIndex < headerArr.length) {
@@ -163,19 +163,19 @@ final class Hpack {
                     return;
                 }
             }
-            throw new IOException("Header index too large " + (i10 + 1));
+            throw new IOException("Header index too large " + (i7 + 1));
         }
 
-        private void readLiteralHeaderWithIncrementalIndexingIndexedName(int i10) throws IOException {
-            insertIntoDynamicTable(-1, new Header(getName(i10), readByteString()));
+        private void readLiteralHeaderWithIncrementalIndexingIndexedName(int i7) throws IOException {
+            insertIntoDynamicTable(-1, new Header(getName(i7), readByteString()));
         }
 
         private void readLiteralHeaderWithIncrementalIndexingNewName() throws IOException {
             insertIntoDynamicTable(-1, new Header(Hpack.checkLowercase(readByteString()), readByteString()));
         }
 
-        private void readLiteralHeaderWithoutIndexingIndexedName(int i10) throws IOException {
-            this.headerList.add(new Header(getName(i10), readByteString()));
+        private void readLiteralHeaderWithoutIndexingIndexedName(int i7) throws IOException {
+            this.headerList.add(new Header(getName(i7), readByteString()));
         }
 
         private void readLiteralHeaderWithoutIndexingNewName() throws IOException {
@@ -193,58 +193,58 @@ final class Hpack {
         }
 
         public ByteString readByteString() throws IOException {
-            int i10 = readByte();
-            boolean z = (i10 & 128) == 128;
-            int i11 = readInt(i10, 127);
-            return z ? ByteString.of(Huffman.get().decode(this.source.readByteArray(i11))) : this.source.readByteString(i11);
+            int i7 = readByte();
+            boolean z = (i7 & 128) == 128;
+            int i10 = readInt(i7, 127);
+            return z ? ByteString.of(Huffman.get().decode(this.source.readByteArray(i10))) : this.source.readByteString(i10);
         }
 
         public void readHeaders() throws IOException {
             while (!this.source.exhausted()) {
                 byte b4 = this.source.readByte();
-                int i10 = b4 & 255;
-                if (i10 == 128) {
+                int i7 = b4 & 255;
+                if (i7 == 128) {
                     throw new IOException("index == 0");
                 }
                 if ((b4 & 128) == 128) {
-                    readIndexedHeader(readInt(i10, 127) - 1);
-                } else if (i10 == 64) {
+                    readIndexedHeader(readInt(i7, 127) - 1);
+                } else if (i7 == 64) {
                     readLiteralHeaderWithIncrementalIndexingNewName();
                 } else if ((b4 & 64) == 64) {
-                    readLiteralHeaderWithIncrementalIndexingIndexedName(readInt(i10, Hpack.PREFIX_6_BITS) - 1);
+                    readLiteralHeaderWithIncrementalIndexingIndexedName(readInt(i7, Hpack.PREFIX_6_BITS) - 1);
                 } else if ((b4 & 32) == 32) {
-                    int i11 = readInt(i10, 31);
-                    this.maxDynamicTableByteCount = i11;
-                    if (i11 < 0 || i11 > this.headerTableSizeSetting) {
+                    int i10 = readInt(i7, 31);
+                    this.maxDynamicTableByteCount = i10;
+                    if (i10 < 0 || i10 > this.headerTableSizeSetting) {
                         throw new IOException("Invalid dynamic table size update " + this.maxDynamicTableByteCount);
                     }
                     adjustDynamicTableByteCount();
-                } else if (i10 == 16 || i10 == 0) {
+                } else if (i7 == 16 || i7 == 0) {
                     readLiteralHeaderWithoutIndexingNewName();
                 } else {
-                    readLiteralHeaderWithoutIndexingIndexedName(readInt(i10, 15) - 1);
+                    readLiteralHeaderWithoutIndexingIndexedName(readInt(i7, 15) - 1);
                 }
             }
         }
 
-        public int readInt(int i10, int i11) throws IOException {
-            int i12 = i10 & i11;
-            if (i12 < i11) {
-                return i12;
+        public int readInt(int i7, int i10) throws IOException {
+            int i11 = i7 & i10;
+            if (i11 < i10) {
+                return i11;
             }
-            int i13 = 0;
+            int i12 = 0;
             while (true) {
-                int i14 = readByte();
-                if ((i14 & 128) == 0) {
-                    return i11 + (i14 << i13);
+                int i13 = readByte();
+                if ((i13 & 128) == 0) {
+                    return i10 + (i13 << i12);
                 }
-                i11 += (i14 & 127) << i13;
-                i13 += 7;
+                i10 += (i13 & 127) << i12;
+                i12 += 7;
             }
         }
 
-        public Reader(int i10, Source source) {
-            this(i10, i10, source);
+        public Reader(int i7, Source source) {
+            this(i7, i7, source);
         }
     }
 
@@ -262,27 +262,27 @@ final class Hpack {
         private int smallestHeaderTableSizeSetting;
         private final boolean useCompression;
 
-        public Writer(int i10, boolean z, Buffer buffer) {
+        public Writer(int i7, boolean z, Buffer buffer) {
             this.smallestHeaderTableSizeSetting = NetworkUtil.UNAVAILABLE;
             Header[] headerArr = new Header[8];
             this.dynamicTable = headerArr;
             this.nextHeaderIndex = headerArr.length - 1;
             this.headerCount = 0;
             this.dynamicTableByteCount = 0;
-            this.headerTableSizeSetting = i10;
-            this.maxDynamicTableByteCount = i10;
+            this.headerTableSizeSetting = i7;
+            this.maxDynamicTableByteCount = i7;
             this.useCompression = z;
             this.out = buffer;
         }
 
         private void adjustDynamicTableByteCount() {
-            int i10 = this.maxDynamicTableByteCount;
-            int i11 = this.dynamicTableByteCount;
-            if (i10 < i11) {
-                if (i10 == 0) {
+            int i7 = this.maxDynamicTableByteCount;
+            int i10 = this.dynamicTableByteCount;
+            if (i7 < i10) {
+                if (i7 == 0) {
                     clearDynamicTable();
                 } else {
-                    evictToRecoverBytes(i11 - i10);
+                    evictToRecoverBytes(i10 - i7);
                 }
             }
         }
@@ -294,64 +294,64 @@ final class Hpack {
             this.dynamicTableByteCount = 0;
         }
 
-        private int evictToRecoverBytes(int i10) {
-            int i11;
-            int i12 = 0;
-            if (i10 > 0) {
+        private int evictToRecoverBytes(int i7) {
+            int i10;
+            int i11 = 0;
+            if (i7 > 0) {
                 int length = this.dynamicTable.length;
                 while (true) {
                     length--;
-                    i11 = this.nextHeaderIndex;
-                    if (length < i11 || i10 <= 0) {
+                    i10 = this.nextHeaderIndex;
+                    if (length < i10 || i7 <= 0) {
                         break;
                     }
-                    int i13 = this.dynamicTable[length].hpackSize;
-                    i10 -= i13;
-                    this.dynamicTableByteCount -= i13;
+                    int i12 = this.dynamicTable[length].hpackSize;
+                    i7 -= i12;
+                    this.dynamicTableByteCount -= i12;
                     this.headerCount--;
-                    i12++;
+                    i11++;
                 }
                 Header[] headerArr = this.dynamicTable;
-                System.arraycopy(headerArr, i11 + 1, headerArr, i11 + 1 + i12, this.headerCount);
+                System.arraycopy(headerArr, i10 + 1, headerArr, i10 + 1 + i11, this.headerCount);
                 Header[] headerArr2 = this.dynamicTable;
-                int i14 = this.nextHeaderIndex;
-                Arrays.fill(headerArr2, i14 + 1, i14 + 1 + i12, (Object) null);
-                this.nextHeaderIndex += i12;
+                int i13 = this.nextHeaderIndex;
+                Arrays.fill(headerArr2, i13 + 1, i13 + 1 + i11, (Object) null);
+                this.nextHeaderIndex += i11;
             }
-            return i12;
+            return i11;
         }
 
         private void insertIntoDynamicTable(Header header) {
-            int i10 = header.hpackSize;
-            int i11 = this.maxDynamicTableByteCount;
-            if (i10 > i11) {
+            int i7 = header.hpackSize;
+            int i10 = this.maxDynamicTableByteCount;
+            if (i7 > i10) {
                 clearDynamicTable();
                 return;
             }
-            evictToRecoverBytes((this.dynamicTableByteCount + i10) - i11);
-            int i12 = this.headerCount + 1;
+            evictToRecoverBytes((this.dynamicTableByteCount + i7) - i10);
+            int i11 = this.headerCount + 1;
             Header[] headerArr = this.dynamicTable;
-            if (i12 > headerArr.length) {
+            if (i11 > headerArr.length) {
                 Header[] headerArr2 = new Header[headerArr.length * 2];
                 System.arraycopy(headerArr, 0, headerArr2, headerArr.length, headerArr.length);
                 this.nextHeaderIndex = this.dynamicTable.length - 1;
                 this.dynamicTable = headerArr2;
             }
-            int i13 = this.nextHeaderIndex;
-            this.nextHeaderIndex = i13 - 1;
-            this.dynamicTable[i13] = header;
+            int i12 = this.nextHeaderIndex;
+            this.nextHeaderIndex = i12 - 1;
+            this.dynamicTable[i12] = header;
             this.headerCount++;
-            this.dynamicTableByteCount += i10;
+            this.dynamicTableByteCount += i7;
         }
 
-        public void setHeaderTableSizeSetting(int i10) {
-            this.headerTableSizeSetting = i10;
-            int iMin = Math.min(i10, SETTINGS_HEADER_TABLE_SIZE_LIMIT);
-            int i11 = this.maxDynamicTableByteCount;
-            if (i11 == iMin) {
+        public void setHeaderTableSizeSetting(int i7) {
+            this.headerTableSizeSetting = i7;
+            int iMin = Math.min(i7, SETTINGS_HEADER_TABLE_SIZE_LIMIT);
+            int i10 = this.maxDynamicTableByteCount;
+            if (i10 == iMin) {
                 return;
             }
-            if (iMin < i11) {
+            if (iMin < i10) {
                 this.smallestHeaderTableSizeSetting = Math.min(this.smallestHeaderTableSizeSetting, iMin);
             }
             this.emitDynamicTableSizeUpdate = true;
@@ -361,18 +361,18 @@ final class Hpack {
 
         public void writeByteString(ByteString byteString) throws IOException {
             int size;
-            int i10;
+            int i7;
             if (!this.useCompression || Huffman.get().encodedLength(byteString) >= byteString.size()) {
                 size = byteString.size();
-                i10 = 0;
+                i7 = 0;
             } else {
                 Buffer buffer = new Buffer();
                 Huffman.get().encode(byteString, buffer);
                 byteString = buffer.readByteString();
                 size = byteString.size();
-                i10 = 128;
+                i7 = 128;
             }
-            writeInt(size, 127, i10);
+            writeInt(size, 127, i7);
             this.out.write(byteString);
         }
 
@@ -381,17 +381,17 @@ final class Hpack {
             int length;
             int length2;
             if (this.emitDynamicTableSizeUpdate) {
-                int i10 = this.smallestHeaderTableSizeSetting;
-                if (i10 < this.maxDynamicTableByteCount) {
-                    writeInt(i10, 31, 32);
+                int i7 = this.smallestHeaderTableSizeSetting;
+                if (i7 < this.maxDynamicTableByteCount) {
+                    writeInt(i7, 31, 32);
                 }
                 this.emitDynamicTableSizeUpdate = false;
                 this.smallestHeaderTableSizeSetting = NetworkUtil.UNAVAILABLE;
                 writeInt(this.maxDynamicTableByteCount, 31, 32);
             }
             int size = list.size();
-            for (int i11 = 0; i11 < size; i11++) {
-                Header header = list.get(i11);
+            for (int i10 = 0; i10 < size; i10++) {
+                Header header = list.get(i10);
                 ByteString asciiLowercase = header.name.toAsciiLowercase();
                 ByteString byteString = header.value;
                 Integer num = Hpack.NAME_TO_FIRST_INDEX.get(asciiLowercase);
@@ -419,13 +419,13 @@ final class Hpack {
                 }
                 if (length2 == -1) {
                     int length3 = this.dynamicTable.length;
-                    for (int i12 = this.nextHeaderIndex + 1; i12 < length3; i12++) {
-                        if (Util.equal(this.dynamicTable[i12].name, asciiLowercase)) {
-                            if (Util.equal(this.dynamicTable[i12].value, byteString)) {
-                                length2 = (i12 - this.nextHeaderIndex) + Hpack.STATIC_HEADER_TABLE.length;
+                    for (int i11 = this.nextHeaderIndex + 1; i11 < length3; i11++) {
+                        if (Util.equal(this.dynamicTable[i11].name, asciiLowercase)) {
+                            if (Util.equal(this.dynamicTable[i11].value, byteString)) {
+                                length2 = (i11 - this.nextHeaderIndex) + Hpack.STATIC_HEADER_TABLE.length;
                                 break;
                             } else if (length == -1) {
-                                length = (i12 - this.nextHeaderIndex) + Hpack.STATIC_HEADER_TABLE.length;
+                                length = (i11 - this.nextHeaderIndex) + Hpack.STATIC_HEADER_TABLE.length;
                             }
                         }
                     }
@@ -448,22 +448,22 @@ final class Hpack {
             }
         }
 
-        public void writeInt(int i10, int i11, int i12) {
-            int i13;
+        public void writeInt(int i7, int i10, int i11) {
+            int i12;
             Buffer buffer;
-            if (i10 < i11) {
+            if (i7 < i10) {
                 buffer = this.out;
-                i13 = i10 | i12;
+                i12 = i7 | i11;
             } else {
-                this.out.writeByte(i12 | i11);
-                i13 = i10 - i11;
-                while (i13 >= 128) {
-                    this.out.writeByte(128 | (i13 & 127));
-                    i13 >>>= 7;
+                this.out.writeByte(i11 | i10);
+                i12 = i7 - i10;
+                while (i12 >= 128) {
+                    this.out.writeByte(128 | (i12 & 127));
+                    i12 >>>= 7;
                 }
                 buffer = this.out;
             }
-            buffer.writeByte(i13);
+            buffer.writeByte(i12);
         }
 
         public Writer(Buffer buffer) {
@@ -492,8 +492,8 @@ final class Hpack {
 
     public static ByteString checkLowercase(ByteString byteString) throws IOException {
         int size = byteString.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            byte b4 = byteString.getByte(i10);
+        for (int i7 = 0; i7 < size; i7++) {
+            byte b4 = byteString.getByte(i7);
             if (b4 >= 65 && b4 <= 90) {
                 throw new IOException("PROTOCOL_ERROR response malformed: mixed case name: " + byteString.utf8());
             }
@@ -503,16 +503,16 @@ final class Hpack {
 
     private static Map<ByteString, Integer> nameToFirstIndex() {
         LinkedHashMap linkedHashMap = new LinkedHashMap(STATIC_HEADER_TABLE.length);
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
             Header[] headerArr = STATIC_HEADER_TABLE;
-            if (i10 >= headerArr.length) {
+            if (i7 >= headerArr.length) {
                 return Collections.unmodifiableMap(linkedHashMap);
             }
-            if (!linkedHashMap.containsKey(headerArr[i10].name)) {
-                linkedHashMap.put(headerArr[i10].name, Integer.valueOf(i10));
+            if (!linkedHashMap.containsKey(headerArr[i7].name)) {
+                linkedHashMap.put(headerArr[i7].name, Integer.valueOf(i7));
             }
-            i10++;
+            i7++;
         }
     }
 }

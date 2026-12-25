@@ -7,51 +7,51 @@ import com.cmic.sso.sdk.e.n;
 import com.huawei.hms.framework.common.ContainerUtils;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class b {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static b f23195c;
+    private static b f22425c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private com.cmic.sso.sdk.a.a f23196a;
+    private com.cmic.sso.sdk.a.a f22426a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final com.cmic.sso.sdk.a.a f23197b;
+    private final com.cmic.sso.sdk.a.a f22427b;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private volatile boolean f23198d = false;
+    private volatile boolean f22428d = false;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private a f23199e;
+    private a f22429e;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface a {
         void a(com.cmic.sso.sdk.a.a aVar);
     }
 
     private b(boolean z) {
         com.cmic.sso.sdk.a.a aVarA = new com.cmic.sso.sdk.a.a.C0008a().a();
-        this.f23197b = aVarA;
+        this.f22427b = aVarA;
         if (z) {
-            this.f23196a = aVarA;
+            this.f22426a = aVarA;
         } else {
-            this.f23196a = d();
+            this.f22426a = d();
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public com.cmic.sso.sdk.a.a d() {
-        return new com.cmic.sso.sdk.a.a.C0008a().a(d.b(this.f23197b.a())).c(d.a(this.f23197b.c())).b(d.b(this.f23197b.b())).d(d.c(this.f23197b.d())).d(d.a(this.f23197b.h())).e(d.b(this.f23197b.i())).a(d.e(this.f23197b.e())).b(d.d(this.f23197b.f())).c(d.c(this.f23197b.g())).f(d.f(this.f23197b.j())).a(d.a(this.f23197b.k())).b(d.b(this.f23197b.l())).a();
+        return new com.cmic.sso.sdk.a.a.C0008a().a(d.b(this.f22427b.a())).c(d.a(this.f22427b.c())).b(d.b(this.f22427b.b())).d(d.c(this.f22427b.d())).d(d.a(this.f22427b.h())).e(d.b(this.f22427b.i())).a(d.e(this.f22427b.e())).b(d.d(this.f22427b.f())).c(d.c(this.f22427b.g())).f(d.f(this.f22427b.j())).a(d.a(this.f22427b.k())).b(d.b(this.f22427b.l())).a();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void b(com.cmic.sso.sdk.a aVar) {
-        if (this.f23198d) {
+        if (this.f22428d) {
             com.cmic.sso.sdk.e.c.a("UmcConfigHandle", "正在获取配置中...");
         } else {
-            this.f23198d = true;
+            this.f22428d = true;
             com.cmic.sso.sdk.c.c.a.a().a(false, aVar, new com.cmic.sso.sdk.c.c.d() { // from class: com.cmic.sso.sdk.a.b.1
                 @Override // com.cmic.sso.sdk.c.c.d
                 public void a(String str, String str2, JSONObject jSONObject) {
@@ -60,15 +60,15 @@ public class b {
                             b.this.a(jSONObject);
                             k.a("sdk_config_version", AuthnHelper.SDK_VERSION);
                             b bVar = b.this;
-                            bVar.f23196a = bVar.d();
-                            if (b.this.f23199e != null) {
-                                b.this.f23199e.a(b.this.f23196a);
+                            bVar.f22426a = bVar.d();
+                            if (b.this.f22429e != null) {
+                                b.this.f22429e.a(b.this.f22426a);
                             }
                         }
                     } catch (Exception e5) {
                         e5.printStackTrace();
                     }
-                    b.this.f23198d = false;
+                    b.this.f22428d = false;
                 }
             });
         }
@@ -81,30 +81,30 @@ public class b {
     }
 
     public void a(a aVar) {
-        this.f23199e = aVar;
+        this.f22429e = aVar;
     }
 
     public com.cmic.sso.sdk.a.a b() {
-        return this.f23196a;
+        return this.f22426a;
     }
 
     public static b a(boolean z) {
-        if (f23195c == null) {
+        if (f22425c == null) {
             synchronized (b.class) {
                 try {
-                    if (f23195c == null) {
-                        f23195c = new b(z);
+                    if (f22425c == null) {
+                        f22425c = new b(z);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f23195c;
+        return f22425c;
     }
 
     public com.cmic.sso.sdk.a.a a() {
-        return this.f23197b;
+        return this.f22427b;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -112,7 +112,7 @@ public class b {
         k.a aVarB = k.b("sso_config_xf");
         try {
             if (jSONObject.has("client_valid")) {
-                aVarB.a("client_valid", (Integer.parseInt(jSONObject.getString("client_valid")) * com.heytap.mcssdk.constant.a.f25239e) + System.currentTimeMillis());
+                aVarB.a("client_valid", (Integer.parseInt(jSONObject.getString("client_valid")) * com.heytap.mcssdk.constant.a.f24472e) + System.currentTimeMillis());
             }
             if (jSONObject.has("Configlist")) {
                 JSONObject jSONObject2 = jSONObject.getJSONObject("Configlist");
@@ -151,10 +151,10 @@ public class b {
                     String[] strArrSplit = jSONObject2.getString("LOGS_CONTROL").replace("h", "").split(ContainerUtils.FIELD_DELIMITER);
                     if (strArrSplit.length == 2 && !TextUtils.isEmpty(strArrSplit[0]) && !TextUtils.isEmpty(strArrSplit[1])) {
                         try {
-                            int i10 = Integer.parseInt(strArrSplit[0]);
-                            int i11 = Integer.parseInt(strArrSplit[1]);
-                            aVarB.a("maxFailedLogTimes", i10);
-                            aVarB.a("pauseTime", i11);
+                            int i7 = Integer.parseInt(strArrSplit[0]);
+                            int i10 = Integer.parseInt(strArrSplit[1]);
+                            aVarB.a("maxFailedLogTimes", i7);
+                            aVarB.a("pauseTime", i10);
                         } catch (Exception unused) {
                             com.cmic.sso.sdk.e.c.a("UmcConfigHandle", "解析日志上报限制时间次数异常");
                         }
@@ -175,17 +175,17 @@ public class b {
         String str3;
         String[] strArrSplit = str.split(ContainerUtils.FIELD_DELIMITER);
         int length = strArrSplit.length;
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
-            if (i10 >= length) {
+            if (i7 >= length) {
                 str3 = "";
                 break;
             }
-            str3 = strArrSplit[i10];
+            str3 = strArrSplit[i7];
             if (str3.contains(str2)) {
                 break;
             }
-            i10++;
+            i7++;
         }
         return !TextUtils.isEmpty(str3) ? str3.substring(str3.lastIndexOf(ContainerUtils.KEY_VALUE_DELIMITER) + 1) : str3;
     }

@@ -3,16 +3,16 @@ package androidx.compose.runtime;
 import android.os.Parcel;
 import android.os.Parcelable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b implements Parcelable.Creator {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f18428a;
+    public final /* synthetic */ int f18967a;
 
     @Override // android.os.Parcelable.Creator
     public final Object createFromParcel(Parcel parcel) {
-        switch (this.f18428a) {
+        switch (this.f18967a) {
             case 0:
                 return new ParcelableSnapshotMutableFloatState(parcel.readFloat());
             case 1:
@@ -23,14 +23,14 @@ public final class b implements Parcelable.Creator {
     }
 
     @Override // android.os.Parcelable.Creator
-    public final Object[] newArray(int i10) {
-        switch (this.f18428a) {
+    public final Object[] newArray(int i7) {
+        switch (this.f18967a) {
             case 0:
-                return new ParcelableSnapshotMutableFloatState[i10];
+                return new ParcelableSnapshotMutableFloatState[i7];
             case 1:
-                return new ParcelableSnapshotMutableIntState[i10];
+                return new ParcelableSnapshotMutableIntState[i7];
             default:
-                return new ParcelableSnapshotMutableLongState[i10];
+                return new ParcelableSnapshotMutableLongState[i7];
         }
     }
 }

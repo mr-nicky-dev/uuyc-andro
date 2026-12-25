@@ -1,6 +1,6 @@
 .class public LG7/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/google/protobuf/R1;
@@ -225,15 +225,15 @@
 
     const-string v0, "initUrl"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "initTitle"
 
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "cover"
 
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -426,7 +426,22 @@
     throw p1
 .end method
 
-.method public b()Lcom/google/protobuf/K2;
+.method public b()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, LG7/e;->e:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Ljava/lang/String;
+
+    .line 4
+    .line 5
+    return-object v0
+.end method
+
+.method public c()Lcom/google/protobuf/K2;
     .locals 2
 
     .line 1
@@ -444,21 +459,6 @@
     .line 7
     .line 8
     throw v0
-.end method
-
-.method public c()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, LG7/e;->e:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, Ljava/lang/String;
-
-    .line 4
-    .line 5
-    return-object v0
 .end method
 
 .method public d(Lcom/google/protobuf/N1;I)Lcom/google/protobuf/K2;
@@ -516,7 +516,18 @@
     throw p1
 .end method
 
-.method public g(Lcom/google/protobuf/N1;)V
+.method public g()Z
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, LG7/e;->c:Z
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public h(Lcom/google/protobuf/N1;)V
     .locals 2
 
     .line 1
@@ -549,17 +560,6 @@
     .line 14
     .line 15
     return-void
-.end method
-
-.method public h()Z
-    .locals 1
-
-    .line 1
-    iget-boolean v0, p0, LG7/e;->c:Z
-
-    .line 2
-    .line 3
-    return v0
 .end method
 
 .method public i(Lcom/google/protobuf/a2;)I

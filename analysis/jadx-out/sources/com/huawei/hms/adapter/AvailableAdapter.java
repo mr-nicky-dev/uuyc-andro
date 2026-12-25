@@ -17,40 +17,40 @@ import com.huawei.hms.utils.HMSPackageManager;
 import com.huawei.hms.utils.PackageManagerHelper;
 import com.huawei.hms.utils.UIUtil;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AvailableAdapter {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final int f25561a;
+    private final int f24793a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private AvailableCallBack f25562b;
+    private AvailableCallBack f24794b;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private SystemObserver f25564d = new a();
+    private SystemObserver f24796d = new a();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private boolean f25563c = false;
+    private boolean f24795c = false;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface AvailableCallBack {
-        void onComplete(int i10);
+        void onComplete(int i7);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements SystemObserver {
         public a() {
         }
 
         @Override // com.huawei.hms.adapter.sysobs.SystemObserver
-        public boolean onNoticeResult(int i10) {
+        public boolean onNoticeResult(int i7) {
             AvailableCallBack availableCallBackA = AvailableAdapter.this.a();
             if (availableCallBackA == null) {
                 HMSLog.e("AvailableAdapter", "onNoticeResult baseCallBack null");
                 return true;
             }
-            availableCallBackA.onComplete(i10);
+            availableCallBackA.onComplete(i7);
             return true;
         }
 
@@ -60,19 +60,19 @@ public class AvailableAdapter {
         }
 
         @Override // com.huawei.hms.adapter.sysobs.SystemObserver
-        public boolean onUpdateResult(int i10) {
+        public boolean onUpdateResult(int i7) {
             AvailableCallBack availableCallBackA = AvailableAdapter.this.a();
             if (availableCallBackA == null) {
                 HMSLog.e("AvailableAdapter", "onUpdateResult baseCallBack null");
                 return true;
             }
-            availableCallBackA.onComplete(i10);
+            availableCallBackA.onComplete(i7);
             return true;
         }
     }
 
-    public AvailableAdapter(int i10) {
-        this.f25561a = i10;
+    public AvailableAdapter(int i7) {
+        this.f24793a = i7;
     }
 
     private void b(Context context) {
@@ -82,7 +82,7 @@ public class AvailableAdapter {
     public int checkHuaweiMobileServicesForUpdate(Context context) {
         Checker.checkNonNull(context, "context must not be null.");
         int iA = a(context);
-        if (iA != 0 || !HMSPackageManager.getInstance(context).isApkNeedUpdate(this.f25561a)) {
+        if (iA != 0 || !HMSPackageManager.getInstance(context).isApkNeedUpdate(this.f24793a)) {
             return iA;
         }
         HMSLog.i("AvailableAdapter", "The current version does not meet the target version requirements");
@@ -92,23 +92,23 @@ public class AvailableAdapter {
     public int isHuaweiMobileServicesAvailable(Context context) {
         Checker.checkNonNull(context, "context must not be null.");
         int iA = a(context);
-        if (iA != 0 || !HMSPackageManager.getInstance(context).isApkUpdateNecessary(this.f25561a)) {
+        if (iA != 0 || !HMSPackageManager.getInstance(context).isApkUpdateNecessary(this.f24793a)) {
             return iA;
         }
         HMSLog.i("AvailableAdapter", "The current version does not meet the minimum version requirements");
         return 2;
     }
 
-    public boolean isUserNoticeError(int i10) {
-        return i10 == 29;
+    public boolean isUserNoticeError(int i7) {
+        return i7 == 29;
     }
 
-    public boolean isUserResolvableError(int i10) {
-        return i10 == 1 || i10 == 2;
+    public boolean isUserResolvableError(int i7) {
+        return i7 == 1 || i7 == 2;
     }
 
     public void setCalledBySolutionInstallHms(boolean z) {
-        this.f25563c = z;
+        this.f24795c = z;
     }
 
     public void startNotice(Activity activity, AvailableCallBack availableCallBack) {
@@ -120,8 +120,8 @@ public class AvailableAdapter {
             availableCallBack.onComplete(28);
         } else {
             HMSLog.i("AvailableAdapter", "startNotice");
-            this.f25562b = availableCallBack;
-            SystemManager.getSystemNotifier().registerObserver(this.f25564d);
+            this.f24794b = availableCallBack;
+            SystemManager.getSystemNotifier().registerObserver(this.f24796d);
             activity.startActivity(BridgeActivity.getIntentStartBridgeActivity(activity, AppSpoofResolution.class.getName()));
         }
     }
@@ -142,11 +142,11 @@ public class AvailableAdapter {
             return;
         }
         HMSLog.i("AvailableAdapter", "startResolution");
-        this.f25562b = availableCallBack;
-        SystemManager.getSystemNotifier().registerObserver(this.f25564d);
+        this.f24794b = availableCallBack;
+        SystemManager.getSystemNotifier().registerObserver(this.f24796d);
         Intent intentStartBridgeActivity = BridgeActivity.getIntentStartBridgeActivity(activity, UpdateAdapter.class.getName());
-        intentStartBridgeActivity.putExtra(CommonCode.MapKey.UPDATE_VERSION, this.f25561a);
-        if (this.f25563c) {
+        intentStartBridgeActivity.putExtra(CommonCode.MapKey.UPDATE_VERSION, this.f24793a);
+        if (this.f24795c) {
             intentStartBridgeActivity.putExtra("installHMS", "installHMS");
         }
         intentStartBridgeActivity.putExtra(CommonCode.MapKey.NEW_UPDATE, zA);
@@ -177,8 +177,8 @@ public class AvailableAdapter {
     private void a(Activity activity, AvailableCallBack availableCallBack) {
         HMSLog.i("AvailableAdapter", "<showHmsApkNotInstalledDialog> startResolution");
         if (NotInstalledHmsAdapter.getShowLock()) {
-            this.f25562b = availableCallBack;
-            SystemManager.getSystemNotifier().registerObserver(this.f25564d);
+            this.f24794b = availableCallBack;
+            SystemManager.getSystemNotifier().registerObserver(this.f24796d);
             activity.startActivity(BridgeActivity.getIntentStartBridgeActivity(activity, NotInstalledHmsAdapter.class.getName()));
             return;
         }
@@ -195,6 +195,6 @@ public class AvailableAdapter {
 
     /* JADX INFO: Access modifiers changed from: private */
     public AvailableCallBack a() {
-        return this.f25562b;
+        return this.f24794b;
     }
 }

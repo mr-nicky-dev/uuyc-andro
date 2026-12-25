@@ -3,9 +3,9 @@ package com.netease.pushclient;
 import android.content.Context;
 import android.util.Log;
 import com.netease.push.utils.PushConstants;
-import p109h8.e;
+import p112h8.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NativePushManager {
     private static final String TAG = "NGPush_NativePushManager";
@@ -66,11 +66,11 @@ public class NativePushManager {
         }
     }
 
-    public static boolean setAlarmTime(String str, int i10, int i11) {
+    public static boolean setAlarmTime(String str, int i7, int i10) {
         try {
             Class<?> cls = s_clazzImpl;
             Class cls2 = Integer.TYPE;
-            return ((Boolean) cls.getMethod("setAlarmTime", String.class, cls2, cls2).invoke(null, str, Integer.valueOf(i10), Integer.valueOf(i11))).booleanValue();
+            return ((Boolean) cls.getMethod("setAlarmTime", String.class, cls2, cls2).invoke(null, str, Integer.valueOf(i7), Integer.valueOf(i10))).booleanValue();
         } catch (Exception e5) {
             e5.printStackTrace();
             e.k(e5, new StringBuilder("setAlarmTime exception:"), TAG);
@@ -88,9 +88,9 @@ public class NativePushManager {
         }
     }
 
-    public static boolean setMonthRepeat(String str, int i10) {
+    public static boolean setMonthRepeat(String str, int i7) {
         try {
-            return ((Boolean) s_clazzImpl.getMethod("setMonthRepeat", String.class, Integer.TYPE).invoke(null, str, Integer.valueOf(i10))).booleanValue();
+            return ((Boolean) s_clazzImpl.getMethod("setMonthRepeat", String.class, Integer.TYPE).invoke(null, str, Integer.valueOf(i7))).booleanValue();
         } catch (Exception e5) {
             e5.printStackTrace();
             e.k(e5, new StringBuilder("setMonthRepeat exception:"), TAG);
@@ -98,9 +98,9 @@ public class NativePushManager {
         }
     }
 
-    public static boolean setMonthRepeatBackwards(String str, int i10) {
+    public static boolean setMonthRepeatBackwards(String str, int i7) {
         try {
-            return ((Boolean) s_clazzImpl.getMethod("setMonthRepeatBackwards", String.class, Integer.TYPE).invoke(null, str, Integer.valueOf(i10))).booleanValue();
+            return ((Boolean) s_clazzImpl.getMethod("setMonthRepeatBackwards", String.class, Integer.TYPE).invoke(null, str, Integer.valueOf(i7))).booleanValue();
         } catch (Exception e5) {
             e5.printStackTrace();
             e.k(e5, new StringBuilder("setMonthRepeatBackwards exception:"), TAG);
@@ -108,9 +108,9 @@ public class NativePushManager {
         }
     }
 
-    public static boolean setMonthRepeatNew(String str, int i10) {
+    public static boolean setMonthRepeatNew(String str, int i7) {
         try {
-            return ((Boolean) s_clazzImpl.getMethod("setMonthRepeat", String.class, Integer.TYPE).invoke(null, str, Integer.valueOf(PushConstants.MONTH_DAY(i10)))).booleanValue();
+            return ((Boolean) s_clazzImpl.getMethod("setMonthRepeat", String.class, Integer.TYPE).invoke(null, str, Integer.valueOf(PushConstants.MONTH_DAY(i7)))).booleanValue();
         } catch (Exception e5) {
             e5.printStackTrace();
             e.k(e5, new StringBuilder("setMonthRepeat exception:"), TAG);
@@ -118,11 +118,11 @@ public class NativePushManager {
         }
     }
 
-    public static boolean setOnce(String str, int i10, int i11, int i12) {
+    public static boolean setOnce(String str, int i7, int i10, int i11) {
         try {
             Class<?> cls = s_clazzImpl;
             Class cls2 = Integer.TYPE;
-            return ((Boolean) cls.getMethod("setOnce", String.class, cls2, cls2, cls2).invoke(null, str, Integer.valueOf(i10), Integer.valueOf(i11), Integer.valueOf(i12))).booleanValue();
+            return ((Boolean) cls.getMethod("setOnce", String.class, cls2, cls2, cls2).invoke(null, str, Integer.valueOf(i7), Integer.valueOf(i10), Integer.valueOf(i11))).booleanValue();
         } catch (Exception e5) {
             e5.printStackTrace();
             e.k(e5, new StringBuilder("setOnce exception:"), TAG);
@@ -130,9 +130,9 @@ public class NativePushManager {
         }
     }
 
-    public static boolean setOnceLater(String str, int i10) {
+    public static boolean setOnceLater(String str, int i7) {
         try {
-            return ((Boolean) s_clazzImpl.getMethod("setOnceLater", String.class, Integer.TYPE).invoke(null, str, Integer.valueOf(i10))).booleanValue();
+            return ((Boolean) s_clazzImpl.getMethod("setOnceLater", String.class, Integer.TYPE).invoke(null, str, Integer.valueOf(i7))).booleanValue();
         } catch (Exception e5) {
             e5.printStackTrace();
             e.k(e5, new StringBuilder("setOnceLater exception:"), TAG);
@@ -140,12 +140,12 @@ public class NativePushManager {
         }
     }
 
-    public static boolean setOnceNew(String str, int i10, int i11, int i12) {
-        int i13 = i11 - 1;
+    public static boolean setOnceNew(String str, int i7, int i10, int i11) {
+        int i12 = i10 - 1;
         try {
             Class<?> cls = s_clazzImpl;
             Class cls2 = Integer.TYPE;
-            return ((Boolean) cls.getMethod("setOnce", String.class, cls2, cls2, cls2).invoke(null, str, Integer.valueOf(i10), Integer.valueOf(i13), Integer.valueOf(i12))).booleanValue();
+            return ((Boolean) cls.getMethod("setOnce", String.class, cls2, cls2, cls2).invoke(null, str, Integer.valueOf(i7), Integer.valueOf(i12), Integer.valueOf(i11))).booleanValue();
         } catch (Exception e5) {
             e5.printStackTrace();
             e.k(e5, new StringBuilder("setOnce exception:"), TAG);
@@ -163,9 +163,9 @@ public class NativePushManager {
         }
     }
 
-    public static boolean setWeekRepeat(String str, int i10) {
+    public static boolean setWeekRepeat(String str, int i7) {
         try {
-            return ((Boolean) s_clazzImpl.getMethod("setWeekRepeat", String.class, Integer.TYPE).invoke(null, str, Integer.valueOf(i10))).booleanValue();
+            return ((Boolean) s_clazzImpl.getMethod("setWeekRepeat", String.class, Integer.TYPE).invoke(null, str, Integer.valueOf(i7))).booleanValue();
         } catch (Exception e5) {
             e5.printStackTrace();
             e.k(e5, new StringBuilder("setWeekRepeat exception:"), TAG);
@@ -173,36 +173,36 @@ public class NativePushManager {
         }
     }
 
-    public static boolean setWeekRepeatNew(String str, int i10) {
-        int i11;
-        switch (i10) {
+    public static boolean setWeekRepeatNew(String str, int i7) {
+        int i10;
+        switch (i7) {
             case 1:
-                i11 = 1;
+                i10 = 1;
                 break;
             case 2:
-                i11 = 2;
+                i10 = 2;
                 break;
             case 3:
-                i11 = 4;
+                i10 = 4;
                 break;
             case 4:
-                i11 = 8;
+                i10 = 8;
                 break;
             case 5:
-                i11 = 16;
+                i10 = 16;
                 break;
             case 6:
-                i11 = 32;
+                i10 = 32;
                 break;
             case 7:
-                i11 = 64;
+                i10 = 64;
                 break;
             default:
-                i11 = 0;
+                i10 = 0;
                 break;
         }
         try {
-            return ((Boolean) s_clazzImpl.getMethod("setWeekRepeat", String.class, Integer.TYPE).invoke(null, str, Integer.valueOf(i11))).booleanValue();
+            return ((Boolean) s_clazzImpl.getMethod("setWeekRepeat", String.class, Integer.TYPE).invoke(null, str, Integer.valueOf(i10))).booleanValue();
         } catch (Exception e5) {
             e5.printStackTrace();
             e.k(e5, new StringBuilder("setWeekRepeat exception:"), TAG);
@@ -244,11 +244,11 @@ public class NativePushManager {
         }
     }
 
-    public static boolean setAlarmTime(String str, int i10, int i11, String str2) {
+    public static boolean setAlarmTime(String str, int i7, int i10, String str2) {
         try {
             Class<?> cls = s_clazzImpl;
             Class cls2 = Integer.TYPE;
-            return ((Boolean) cls.getMethod("setAlarmTime", String.class, cls2, cls2, String.class).invoke(null, str, Integer.valueOf(i10), Integer.valueOf(i11), str2)).booleanValue();
+            return ((Boolean) cls.getMethod("setAlarmTime", String.class, cls2, cls2, String.class).invoke(null, str, Integer.valueOf(i7), Integer.valueOf(i10), str2)).booleanValue();
         } catch (Exception e5) {
             e5.printStackTrace();
             e.k(e5, new StringBuilder("setAlarmTime exception:"), TAG);
@@ -256,11 +256,11 @@ public class NativePushManager {
         }
     }
 
-    public static boolean setAlarmTime(String str, int i10, int i11, int i12, String str2) {
+    public static boolean setAlarmTime(String str, int i7, int i10, int i11, String str2) {
         try {
             Class<?> cls = s_clazzImpl;
             Class cls2 = Integer.TYPE;
-            return ((Boolean) cls.getMethod("setAlarmTime", String.class, cls2, cls2, cls2, String.class).invoke(null, str, Integer.valueOf(i10), Integer.valueOf(i11), Integer.valueOf(i12), str2)).booleanValue();
+            return ((Boolean) cls.getMethod("setAlarmTime", String.class, cls2, cls2, cls2, String.class).invoke(null, str, Integer.valueOf(i7), Integer.valueOf(i10), Integer.valueOf(i11), str2)).booleanValue();
         } catch (Exception e5) {
             e5.printStackTrace();
             e.k(e5, new StringBuilder("setAlarmTime exception:"), TAG);

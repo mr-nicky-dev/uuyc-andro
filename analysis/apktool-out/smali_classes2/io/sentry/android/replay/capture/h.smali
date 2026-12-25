@@ -1,9 +1,9 @@
 .class public final Lio/sentry/android/replay/capture/h;
-.super LOe/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # instance fields
@@ -28,7 +28,7 @@
     const/4 p1, 0x1
 
     .line 6
-    invoke-direct {p0, p1}, LOe/l;-><init>(I)V
+    invoke-direct {p0, p1}, LQe/l;-><init>(I)V
 
     .line 7
     .line 8
@@ -38,7 +38,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 2
 
     .line 1
@@ -59,7 +59,7 @@
 
     .line 9
     .line 10
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 11
     .line 12
@@ -103,7 +103,7 @@
     .line 32
     .line 33
     :cond_0
-    sget-object p1, Lye/A;->a:Lye/A;
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 34
     .line 35
@@ -119,7 +119,7 @@
 
     .line 39
     .line 40
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 41
     .line 42
@@ -163,7 +163,7 @@
     .line 62
     .line 63
     :cond_1
-    sget-object p1, Lye/A;->a:Lye/A;
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 64
     .line 65

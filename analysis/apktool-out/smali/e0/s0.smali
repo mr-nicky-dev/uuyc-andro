@@ -1,34 +1,75 @@
-.class public interface abstract Le0/s0;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final Le0/s0;
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+
+# instance fields
+.field public a:LQe/u;
+
+.field public synthetic b:Ljava/lang/Object;
+
+.field public final synthetic c:Le0/x0;
+
+.field public d:I
+
+
+# direct methods
+.method public constructor <init>(Le0/x0;LGe/c;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Le0/s0;->c:Le0/x0;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
 
 
 # virtual methods
-.method public abstract a()Z
-.end method
-
-.method public b()Z
-    .locals 1
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    const/4 v0, 0x1
+    iput-object p1, p0, Le0/s0;->b:Ljava/lang/Object;
 
     .line 2
-    return v0
-.end method
+    .line 3
+    iget p1, p0, Le0/s0;->d:I
 
-.method public c()Z
-    .locals 1
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
 
-    .line 1
-    const/4 v0, 0x1
+    .line 6
+    .line 7
+    or-int/2addr p1, v0
 
-    .line 2
-    return v0
-.end method
+    .line 8
+    iput p1, p0, Le0/s0;->d:I
 
-.method public abstract d(F)F
-.end method
+    .line 9
+    .line 10
+    iget-object p1, p0, Le0/s0;->c:Le0/x0;
 
-.method public abstract e(Lc0/W;LNe/f;LEe/c;)Ljava/lang/Object;
+    .line 11
+    .line 12
+    const-wide/16 v0, 0x0
+
+    .line 13
+    .line 14
+    invoke-virtual {p1, v0, v1, p0}, Le0/x0;->a(JLGe/c;)Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object p1
+
+    .line 18
+    return-object p1
 .end method

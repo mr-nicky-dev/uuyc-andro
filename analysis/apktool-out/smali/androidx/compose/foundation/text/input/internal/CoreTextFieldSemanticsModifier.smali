@@ -1,6 +1,6 @@
 .class public final Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -20,9 +20,9 @@
 
 .field public final e:Z
 
-.field public final f:La3/E;
+.field public final f:La3/D;
 
-.field public final g:LC0/g0;
+.field public final g:LC0/m0;
 
 .field public final h:LG1/k;
 
@@ -30,7 +30,7 @@
 
 
 # direct methods
-.method public constructor <init>(LG1/B;LG1/u;Lr0/P;ZLa3/E;LC0/g0;LG1/k;LX0/q;)V
+.method public constructor <init>(LG1/B;LG1/u;Lr0/P;ZLa3/D;LC0/m0;LG1/k;LX0/q;)V
     .locals 0
 
     .line 1
@@ -55,11 +55,11 @@
 
     .line 11
     .line 12
-    iput-object p5, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->f:La3/E;
+    iput-object p5, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->f:La3/D;
 
     .line 13
     .line 14
-    iput-object p6, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->g:LC0/g0;
+    iput-object p6, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->g:LC0/m0;
 
     .line 15
     .line 16
@@ -121,19 +121,19 @@
 
     .line 21
     .line 22
-    iget-object v1, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->f:La3/E;
+    iget-object v1, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->f:La3/D;
 
     .line 23
     .line 24
-    iput-object v1, v0, LA0/n;->u:La3/E;
+    iput-object v1, v0, LA0/n;->u:La3/D;
 
     .line 25
     .line 26
-    iget-object v1, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->g:LC0/g0;
+    iget-object v1, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->g:LC0/m0;
 
     .line 27
     .line 28
-    iput-object v1, v0, LA0/n;->v:LC0/g0;
+    iput-object v1, v0, LA0/n;->v:LC0/m0;
 
     .line 29
     .line 30
@@ -165,7 +165,7 @@
     .line 42
     .line 43
     .line 44
-    iput-object v2, v1, LC0/g0;->f:LNe/a;
+    iput-object v2, v1, LC0/m0;->f:LPe/a;
 
     .line 45
     .line 46
@@ -232,7 +232,7 @@
 
     .line 25
     .line 26
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 27
     .line 28
@@ -288,15 +288,15 @@
 
     .line 51
     :cond_5
-    iget-object v0, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->f:La3/E;
+    iget-object v0, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->f:La3/D;
 
     .line 52
     .line 53
-    iget-object v1, p1, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->f:La3/E;
+    iget-object v1, p1, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->f:La3/D;
 
     .line 54
     .line 55
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 56
     .line 57
@@ -312,11 +312,11 @@
 
     .line 62
     :cond_6
-    iget-object v0, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->g:LC0/g0;
+    iget-object v0, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->g:LC0/m0;
 
     .line 63
     .line 64
-    iget-object v1, p1, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->g:LC0/g0;
+    iget-object v1, p1, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->g:LC0/m0;
 
     .line 65
     .line 66
@@ -344,7 +344,7 @@
 
     .line 76
     .line 77
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 78
     .line 79
@@ -368,7 +368,7 @@
 
     .line 87
     .line 88
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 89
     .line 90
@@ -485,7 +485,7 @@
     move-result v0
 
     .line 41
-    iget-object v2, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->f:La3/E;
+    iget-object v2, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->f:La3/D;
 
     .line 42
     .line 43
@@ -503,7 +503,7 @@
     mul-int/2addr v2, v1
 
     .line 49
-    iget-object v0, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->g:LC0/g0;
+    iget-object v0, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->g:LC0/m0;
 
     .line 50
     .line 51
@@ -646,7 +646,7 @@
     .line 46
     .line 47
     .line 48
-    iget-object v1, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->f:La3/E;
+    iget-object v1, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->f:La3/D;
 
     .line 49
     .line 50
@@ -664,7 +664,7 @@
     .line 56
     .line 57
     .line 58
-    iget-object v1, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->g:LC0/g0;
+    iget-object v1, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->g:LC0/m0;
 
     .line 59
     .line 60
@@ -745,7 +745,7 @@
 
     .line 6
     .line 7
-    iget-object v2, p1, LA0/n;->v:LC0/g0;
+    iget-object v2, p1, LA0/n;->v:LC0/m0;
 
     .line 8
     .line 9
@@ -781,19 +781,19 @@
 
     .line 24
     .line 25
-    iget-object v5, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->f:La3/E;
+    iget-object v5, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->f:La3/D;
 
     .line 26
     .line 27
-    iput-object v5, p1, LA0/n;->u:La3/E;
+    iput-object v5, p1, LA0/n;->u:La3/D;
 
     .line 28
     .line 29
-    iget-object v5, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->g:LC0/g0;
+    iget-object v5, p0, Landroidx/compose/foundation/text/input/internal/CoreTextFieldSemanticsModifier;->g:LC0/m0;
 
     .line 30
     .line 31
-    iput-object v5, p1, LA0/n;->v:LC0/g0;
+    iput-object v5, p1, LA0/n;->v:LC0/m0;
 
     .line 32
     .line 33
@@ -821,7 +821,7 @@
 
     .line 44
     .line 45
-    invoke-static {v6, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v6, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 46
     .line 47
@@ -837,7 +837,7 @@
 
     .line 52
     .line 53
-    invoke-static {v0, v1}, LB1/Z;->c(J)Z
+    invoke-static {v0, v1}, LB1/Y;->c(J)Z
 
     .line 54
     .line 55
@@ -880,7 +880,7 @@
     .line 72
     .line 73
     .line 74
-    iput-object v0, v5, LC0/g0;->f:LNe/a;
+    iput-object v0, v5, LC0/m0;->f:LPe/a;
 
     .line 75
     .line 76

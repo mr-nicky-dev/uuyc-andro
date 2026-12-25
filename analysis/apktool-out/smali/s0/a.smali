@@ -1,13 +1,13 @@
 .class public final synthetic Ls0/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/i;
+.implements LPe/i;
 
 
 # virtual methods
-.method public final k(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+.method public final j(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 3
 
     .line 1
@@ -35,15 +35,15 @@
 
     .line 12
     .line 13
-    check-cast p5, LB1/Z;
+    check-cast p5, LB1/Y;
 
     .line 14
     .line 15
-    iget-wide v0, p5, LB1/Z;->a:J
+    iget-wide v0, p5, LB1/Y;->a:J
 
     .line 16
     .line 17
-    invoke-static {v0, v1}, LB1/Z;->f(J)I
+    invoke-static {v0, v1}, LB1/Y;->f(J)I
 
     .line 18
     .line 19
@@ -51,11 +51,11 @@
     move-result v0
 
     .line 21
-    iget-wide v1, p5, LB1/Z;->a:J
+    iget-wide v1, p5, LB1/Y;->a:J
 
     .line 22
     .line 23
-    invoke-static {v1, v2}, LB1/Z;->e(J)I
+    invoke-static {v1, v2}, LB1/Y;->e(J)I
 
     .line 24
     .line 25
@@ -158,7 +158,7 @@
     .line 74
     .line 75
     .line 76
-    sget-object p1, Lye/A;->a:Lye/A;
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 77
     .line 78

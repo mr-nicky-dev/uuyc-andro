@@ -11,12 +11,12 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class cb {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final Object f32195a = new Object();
+    public static final Object f31415a = new Object();
 
     public static void a(Context context, Cif cif) {
         if (ca.a(cif.e())) {
@@ -32,7 +32,7 @@ public class cb {
             byte[] bArrB = com.xiaomi.push.h.b(a(context), jl.a(cif));
             if (bArrB != null && bArrB.length >= 1) {
                 if (bArrB.length > 30720) {
-                    com.xiaomi.channel.commonutils.logger.b.m165a("TinyData write to cache file failed case too much data content item:" + cif.d() + "  ts:" + System.currentTimeMillis());
+                    com.xiaomi.channel.commonutils.logger.b.m164a("TinyData write to cache file failed case too much data content item:" + cif.d() + "  ts:" + System.currentTimeMillis());
                     com.xiaomi.push.x.a((Closeable) null);
                     com.xiaomi.push.x.a((Closeable) null);
                     return;
@@ -82,7 +82,7 @@ public class cb {
                     throw th;
                 }
             }
-            com.xiaomi.channel.commonutils.logger.b.m165a("TinyData write to cache file failed case encryption fail item:" + cif.d() + "  ts:" + System.currentTimeMillis());
+            com.xiaomi.channel.commonutils.logger.b.m164a("TinyData write to cache file failed case encryption fail item:" + cif.d() + "  ts:" + System.currentTimeMillis());
             com.xiaomi.push.x.a((Closeable) null);
             com.xiaomi.push.x.a((Closeable) null);
         } catch (IOException e10) {
@@ -101,13 +101,13 @@ public class cb {
         String strA = com.xiaomi.push.n.a(context).a("mipush", "td_key", "");
         if (TextUtils.isEmpty(strA)) {
             strA = com.xiaomi.push.bo.a(20);
-            com.xiaomi.push.n.a(context).m751a("mipush", "td_key", strA);
+            com.xiaomi.push.n.a(context).m750a("mipush", "td_key", strA);
         }
         return a(strA);
     }
 
     private static byte[] a(String str) {
-        byte[] bArrCopyOf = Arrays.copyOf(com.xiaomi.push.bl.m290a(str), 16);
+        byte[] bArrCopyOf = Arrays.copyOf(com.xiaomi.push.bl.m289a(str), 16);
         bArrCopyOf[0] = 68;
         bArrCopyOf[15] = 84;
         return bArrCopyOf;

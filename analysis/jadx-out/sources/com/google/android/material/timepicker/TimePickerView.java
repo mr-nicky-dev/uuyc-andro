@@ -10,48 +10,48 @@ import com.google.android.material.button.MaterialButtonToggleGroup;
 import com.google.android.material.chip.Chip;
 import com.netease.uuremote.R;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 class TimePickerView extends ConstraintLayout {
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    public static final /* synthetic */ int f24267A = 0;
+    public static final /* synthetic */ int f23499A = 0;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public final Chip f24268s;
+    public final Chip f23500s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public final Chip f24269t;
+    public final Chip f23501t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public final ClockHandView f24270u;
+    public final ClockHandView f23502u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public final ClockFaceView f24271v;
+    public final ClockFaceView f23503v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public final MaterialButtonToggleGroup f24272w;
+    public final MaterialButtonToggleGroup f23504w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public l f24273x;
+    public l f23505x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public l f24274y;
+    public l f23506y;
     public MaterialTimePicker z;
 
     public TimePickerView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
         s sVar = new s(0, this);
-        LayoutInflater.from(context).inflate(R.layout.f28911ca, this);
-        this.f24271v = (ClockFaceView) findViewById(R.id.material_clock_face);
+        LayoutInflater.from(context).inflate(R.layout.ca, this);
+        this.f23503v = (ClockFaceView) findViewById(R.id.material_clock_face);
         MaterialButtonToggleGroup materialButtonToggleGroup = (MaterialButtonToggleGroup) findViewById(R.id.material_clock_period_toggle);
-        this.f24272w = materialButtonToggleGroup;
-        materialButtonToggleGroup.f23641c.add(new o(1, this));
+        this.f23504w = materialButtonToggleGroup;
+        materialButtonToggleGroup.f22872c.add(new o(1, this));
         Chip chip = (Chip) findViewById(R.id.material_minute_tv);
-        this.f24268s = chip;
+        this.f23500s = chip;
         Chip chip2 = (Chip) findViewById(R.id.material_hour_tv);
-        this.f24269t = chip2;
-        this.f24270u = (ClockHandView) findViewById(R.id.material_clock_hand);
+        this.f23501t = chip2;
+        this.f23502u = (ClockHandView) findViewById(R.id.material_clock_hand);
         u uVar = new u(new GestureDetector(getContext(), new t(this)));
         chip.setOnTouchListener(uVar);
         chip2.setOnTouchListener(uVar);
@@ -64,10 +64,10 @@ class TimePickerView extends ConstraintLayout {
     }
 
     @Override // android.view.View
-    public final void onVisibilityChanged(View view, int i10) {
-        super.onVisibilityChanged(view, i10);
-        if (view == this && i10 == 0) {
-            this.f24269t.sendAccessibilityEvent(8);
+    public final void onVisibilityChanged(View view, int i7) {
+        super.onVisibilityChanged(view, i7);
+        if (view == this && i7 == 0) {
+            this.f23501t.sendAccessibilityEvent(8);
         }
     }
 }

@@ -1,25 +1,42 @@
 package H2;
 
-import B9.RunnableC0182i0;
-import android.content.Context;
-import java.util.concurrent.LinkedBlockingDeque;
-import java.util.concurrent.ThreadPoolExecutor;
-import java.util.concurrent.TimeUnit;
+import android.os.Trace;
+import com.google.android.material.navigation.NavigationBarItemView;
+import java.lang.reflect.Method;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class n implements j {
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static n f6941b;
+public final class n implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public Context f6942a;
+    public final /* synthetic */ int f7411a;
 
-    @Override // H2.j
-    public void a(p179m5.c cVar) {
-        ThreadPoolExecutor threadPoolExecutor = new ThreadPoolExecutor(0, 1, 15L, TimeUnit.SECONDS, new LinkedBlockingDeque(), new ThreadFactoryC0505a("EmojiCompatInitializer"));
-        threadPoolExecutor.allowCoreThreadTimeOut(true);
-        threadPoolExecutor.execute(new RunnableC0182i0(this, cVar, threadPoolExecutor, 2));
+    @Override // java.lang.Runnable
+    public final void run() {
+        switch (this.f7411a) {
+            case 0:
+                try {
+                    Method method = p250r2.e.f44833b;
+                    Trace.beginSection("EmojiCompat.EmojiCompatInitializer.run");
+                    if (k.d()) {
+                        k.a().e();
+                        break;
+                    }
+                    return;
+                } finally {
+                    Method method2 = p250r2.e.f44833b;
+                    Trace.endSection();
+                }
+            case 1:
+                int[] iArr = NavigationBarItemView.f23081q;
+                return;
+            default:
+                U7.b.l("ReportUtil [getQuery] 日志上传模块---请求nstool，获取网关，dns");
+                return;
+        }
+    }
+
+    public n(NavigationBarItemView navigationBarItemView, int i7) {
+        this.f7411a = 1;
     }
 }

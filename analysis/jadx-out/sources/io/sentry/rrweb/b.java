@@ -2,18 +2,18 @@ package io.sentry.rrweb;
 
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public c f39122a;
+    public c f39411a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public long f39123b = System.currentTimeMillis();
+    public long f39412b = System.currentTimeMillis();
 
     public b(c cVar) {
-        this.f39122a = cVar;
+        this.f39411a = cVar;
     }
 
     public boolean equals(Object obj) {
@@ -24,10 +24,10 @@ public abstract class b {
             return false;
         }
         b bVar = (b) obj;
-        return this.f39123b == bVar.f39123b && this.f39122a == bVar.f39122a;
+        return this.f39412b == bVar.f39412b && this.f39411a == bVar.f39411a;
     }
 
     public int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f39122a, Long.valueOf(this.f39123b)});
+        return Arrays.hashCode(new Object[]{this.f39411a, Long.valueOf(this.f39412b)});
     }
 }

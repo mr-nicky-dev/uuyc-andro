@@ -1,10 +1,10 @@
 .class public abstract LZ0/K;
 .super LZ0/n;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public a:LI4/d;
+.field public a:LI4/c;
 
 .field public b:J
 
@@ -35,11 +35,11 @@
 
 
 # virtual methods
-.method public final a(FJLGf/l;)V
+.method public final a(FJLIf/l;)V
     .locals 5
 
     .line 1
-    iget-object v0, p4, LGf/l;->c:Ljava/lang/Object;
+    iget-object v0, p4, LIf/l;->c:Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -47,7 +47,7 @@
 
     .line 4
     .line 5
-    iget-object v1, p0, LZ0/K;->a:LI4/d;
+    iget-object v1, p0, LZ0/K;->a:LI4/c;
 
     .line 6
     .line 7
@@ -87,7 +87,7 @@
 
     .line 23
     .line 24
-    iput-object v2, p0, LZ0/K;->a:LI4/d;
+    iput-object v2, p0, LZ0/K;->a:LI4/c;
 
     .line 25
     .line 26
@@ -109,7 +109,7 @@
 
     .line 35
     :cond_1
-    iget-object v1, p0, LZ0/K;->a:LI4/d;
+    iget-object v1, p0, LZ0/K;->a:LI4/c;
 
     .line 36
     .line 37
@@ -117,23 +117,23 @@
 
     .line 38
     .line 39
-    new-instance v1, LI4/d;
+    new-instance v1, LI4/c;
 
     .line 40
     .line 41
-    const/16 v3, 0x10
+    const/16 v3, 0xf
 
     .line 42
     .line 43
     const/4 v4, 0x0
 
     .line 44
-    invoke-direct {v1, v4, v3}, LI4/d;-><init>(CI)V
+    invoke-direct {v1, v3, v4}, LI4/c;-><init>(IZ)V
 
     .line 45
     .line 46
     .line 47
-    iput-object v1, p0, LZ0/K;->a:LI4/d;
+    iput-object v1, p0, LZ0/K;->a:LI4/c;
 
     .line 48
     .line 49
@@ -146,11 +146,11 @@
     move-result-object v3
 
     .line 53
-    iput-object v3, v1, LI4/d;->b:Ljava/lang/Object;
+    iput-object v3, v1, LI4/c;->b:Ljava/lang/Object;
 
     .line 54
     .line 55
-    iput-object v1, p0, LZ0/K;->a:LI4/d;
+    iput-object v1, p0, LZ0/K;->a:LI4/c;
 
     .line 56
     .line 57
@@ -192,13 +192,13 @@
 
     .line 74
     .line 75
-    invoke-virtual {p4, v3, v4}, LGf/l;->s(J)V
+    invoke-virtual {p4, v3, v4}, LIf/l;->s(J)V
 
     .line 76
     .line 77
     .line 78
     :cond_4
-    iget-object p2, p4, LGf/l;->d:Ljava/lang/Object;
+    iget-object p2, p4, LIf/l;->d:Ljava/lang/Object;
 
     .line 79
     .line 80
@@ -210,7 +210,7 @@
 
     .line 83
     .line 84
-    iget-object p3, v1, LI4/d;->b:Ljava/lang/Object;
+    iget-object p3, v1, LI4/c;->b:Ljava/lang/Object;
 
     .line 85
     .line 86
@@ -226,7 +226,7 @@
 
     .line 90
     :goto_1
-    invoke-static {p2, p3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p2, p3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 91
     .line 92
@@ -242,7 +242,7 @@
 
     .line 97
     .line 98
-    iget-object p2, v1, LI4/d;->b:Ljava/lang/Object;
+    iget-object p2, v1, LI4/c;->b:Ljava/lang/Object;
 
     .line 99
     .line 100
@@ -254,7 +254,7 @@
     .line 102
     .line 103
     :cond_6
-    invoke-virtual {p4, v2}, LGf/l;->w(Landroid/graphics/Shader;)V
+    invoke-virtual {p4, v2}, LIf/l;->w(Landroid/graphics/Shader;)V
 
     .line 104
     .line 105
@@ -290,7 +290,7 @@
 
     .line 119
     :cond_8
-    invoke-virtual {p4, p1}, LGf/l;->q(F)V
+    invoke-virtual {p4, p1}, LIf/l;->q(F)V
 
     .line 120
     .line 121

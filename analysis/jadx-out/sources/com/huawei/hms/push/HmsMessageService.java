@@ -1,5 +1,6 @@
 package com.huawei.hms.push;
 
+import Z.AbstractC0945a;
 import android.app.Service;
 import android.content.Context;
 import android.content.Intent;
@@ -19,43 +20,42 @@ import com.huawei.hms.support.log.HMSLog;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class HmsMessageService extends Service {
     public static final String PROXY_TYPE = "proxy_type";
     public static final String SUBJECT_ID = "subject_id";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final Messenger f26175a = new Messenger(new f(new b(this, null)));
+    private final Messenger f25407a = new Messenger(new f(new b(this, null)));
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ String f26176a;
+        final /* synthetic */ String f25408a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final /* synthetic */ String f26177b;
+        final /* synthetic */ String f25409b;
 
         public a(String str, String str2) {
-            this.f26176a = str;
-            this.f26177b = str2;
+            this.f25408a = str;
+            this.f25409b = str2;
         }
 
         @Override // java.lang.Runnable
         public void run() {
             Context applicationContext = HmsMessageService.this.getApplicationContext();
-            if (this.f26177b.equals(BaseUtils.getLocalToken(applicationContext, this.f26176a))) {
+            if (this.f25409b.equals(BaseUtils.getLocalToken(applicationContext, this.f25408a))) {
                 return;
             }
             HMSLog.i("HmsMessageService", "receive a new token, refresh the local token");
-            BaseUtils.saveToken(applicationContext, this.f26176a, this.f26177b);
+            BaseUtils.saveToken(applicationContext, this.f25408a, this.f25409b);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class b implements f.a {
         private b() {
         }
@@ -96,8 +96,8 @@ public class HmsMessageService extends Service {
         }
         try {
             JSONArray jSONArray = new JSONArray(stringExtra);
-            for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                JSONObject jSONObject = jSONArray.getJSONObject(i10);
+            for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                JSONObject jSONObject = jSONArray.getJSONObject(i7);
                 String strOptString = jSONObject.optString("transactionId");
                 String strOptString2 = jSONObject.optString(RemoteMessageConst.MSGID);
                 int iOptInt = jSONObject.optInt("ret", ErrorEnum.ERROR_UNKNOWN.getInternalCode());
@@ -164,14 +164,14 @@ public class HmsMessageService extends Service {
         } catch (RuntimeException e5) {
             HMSLog.e("HmsMessageService", "handle intent RuntimeException: " + e5.getMessage());
         } catch (Exception e8) {
-            c0.q(e8, new StringBuilder("handle intent exception: "), "HmsMessageService");
+            AbstractC0945a.u(e8, new StringBuilder("handle intent exception: "), "HmsMessageService");
         }
     }
 
     @Override // android.app.Service
     public IBinder onBind(Intent intent) {
         HMSLog.i("HmsMessageService", "start to bind");
-        return this.f26175a.getBinder();
+        return this.f25407a.getBinder();
     }
 
     @Override // android.app.Service
@@ -184,8 +184,8 @@ public class HmsMessageService extends Service {
     }
 
     @Override // android.app.Service
-    public int onStartCommand(Intent intent, int i10, int i11) {
-        HMSLog.i("HmsMessageService", "start to command , startId = " + i11);
+    public int onStartCommand(Intent intent, int i7, int i10) {
+        HMSLog.i("HmsMessageService", "start to command , startId = " + i10);
         handleIntentMessage(intent);
         return 2;
     }
@@ -216,7 +216,7 @@ public class HmsMessageService extends Service {
         a(PushNaming.GETTOKEN_ASYNC_RSP, str, intExtra);
         String stringExtra = intent.getStringExtra("subjectId");
         String stringExtra2 = intent.getStringExtra("message_proxy_type");
-        StringBuilder sbI = c0.i(intExtra, "doOnNewToken:transactionId = ", str, " , internalCode = ", ",subjectId:");
+        StringBuilder sbI = com.meizu.cloud.pushsdk.handler.e.i(intExtra, "doOnNewToken:transactionId = ", str, " , internalCode = ", ",subjectId:");
         sbI.append(stringExtra);
         sbI.append(",proxyType:");
         sbI.append(stringExtra2);
@@ -243,12 +243,12 @@ public class HmsMessageService extends Service {
         onMessageSent(str2);
     }
 
-    private void b(String str, String str2, int i10) {
-        StringBuilder sbI = c0.i(i10, "onSendError, message id:", str2, " error:", ", transactionId: ");
+    private void b(String str, String str2, int i7) {
+        StringBuilder sbI = com.meizu.cloud.pushsdk.handler.e.i(i7, "onSendError, message id:", str2, " error:", ", transactionId: ");
         sbI.append(str);
         HMSLog.i("HmsMessageService", sbI.toString());
-        a(PushNaming.UPSEND_MSG_ASYNC_RSP, str, i10);
-        onSendError(str2, new SendException(i10));
+        a(PushNaming.UPSEND_MSG_ASYNC_RSP, str, i7);
+        onSendError(str2, new SendException(i7));
     }
 
     public void onDeletedMessages() {
@@ -260,32 +260,32 @@ public class HmsMessageService extends Service {
     public void onMessageSent(String str) {
     }
 
-    private synchronized void a(Intent intent, Bundle bundle, String str, int i10) {
+    private synchronized void a(Intent intent, Bundle bundle, String str, int i7) {
         try {
             Context applicationContext = getApplicationContext();
             boolean zIsEmpty = TextUtils.isEmpty(BaseUtils.getCacheData(applicationContext, applicationContext.getPackageName(), false));
             if (bundle.isEmpty() && !zIsEmpty) {
                 HMSLog.i("HmsMessageService", "onTokenError to host app.");
-                onTokenError(new BaseException(i10));
+                onTokenError(new BaseException(i7));
                 BaseUtils.deleteCacheData(applicationContext, applicationContext.getPackageName());
             }
             if (TextUtils.isEmpty(str)) {
                 String[] subjectIds = BaseUtils.getSubjectIds(applicationContext);
                 if (subjectIds != null && subjectIds.length != 0) {
-                    for (int i11 = 0; i11 < subjectIds.length; i11++) {
+                    for (int i10 = 0; i10 < subjectIds.length; i10++) {
                         Bundle bundle2 = new Bundle();
-                        bundle2.putString(SUBJECT_ID, subjectIds[i11]);
-                        HMSLog.i("HmsMessageService", "onTokenError to sub app, subjectId:" + subjectIds[i11]);
-                        onTokenError(new BaseException(i10), bundle2);
+                        bundle2.putString(SUBJECT_ID, subjectIds[i10]);
+                        HMSLog.i("HmsMessageService", "onTokenError to sub app, subjectId:" + subjectIds[i10]);
+                        onTokenError(new BaseException(i7), bundle2);
                     }
                     BaseUtils.clearSubjectIds(applicationContext);
                 }
                 HMSLog.i("HmsMessageService", "onTokenError to host app with bundle.");
-                onTokenError(new BaseException(i10), bundle);
+                onTokenError(new BaseException(i7), bundle);
                 return;
             }
             HMSLog.i("HmsMessageService", "onTokenError to sub app, subjectId:" + str);
-            onTokenError(new BaseException(i10), bundle);
+            onTokenError(new BaseException(i7), bundle);
         } catch (Throwable th) {
             throw th;
         }
@@ -305,12 +305,12 @@ public class HmsMessageService extends Service {
             if (TextUtils.isEmpty(str)) {
                 String[] subjectIds = BaseUtils.getSubjectIds(applicationContext);
                 if (subjectIds != null && subjectIds.length != 0) {
-                    for (int i10 = 0; i10 < subjectIds.length; i10++) {
+                    for (int i7 = 0; i7 < subjectIds.length; i7++) {
                         Bundle bundle2 = new Bundle();
-                        bundle2.putString(SUBJECT_ID, subjectIds[i10]);
-                        HMSLog.i("HmsMessageService", "onNewToken to sub app, subjectId:" + subjectIds[i10]);
+                        bundle2.putString(SUBJECT_ID, subjectIds[i7]);
+                        HMSLog.i("HmsMessageService", "onNewToken to sub app, subjectId:" + subjectIds[i7]);
                         onNewToken(stringExtra, bundle2);
-                        a(stringExtra, subjectIds[i10]);
+                        a(stringExtra, subjectIds[i7]);
                     }
                     BaseUtils.clearSubjectIds(applicationContext);
                 }
@@ -332,10 +332,10 @@ public class HmsMessageService extends Service {
     public void onSendError(String str, Exception exc) {
     }
 
-    private void a(String str, String str2, int i10) {
+    private void a(String str, String str2, int i7) {
         if (TextUtils.isEmpty(str2)) {
             str2 = "null";
         }
-        PushBiUtil.reportExit(getApplicationContext(), str, str2, i10);
+        PushBiUtil.reportExit(getApplicationContext(), str, str2, i7);
     }
 }

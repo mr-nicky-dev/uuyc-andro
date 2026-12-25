@@ -1,6 +1,6 @@
 .class public abstract Lcom/google/android/material/navigation/NavigationBarItemView;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ln/w;
@@ -50,7 +50,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 1
+    .locals 2
 
     .line 1
     const v0, 0x10100a0
@@ -74,28 +74,31 @@
 
     .line 11
     .line 12
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/4 v1, 0x5
 
     .line 13
+    invoke-direct {v0, v1}, Lw5/a;-><init>(I)V
+
     .line 14
     .line 15
+    .line 16
     sput-object v0, Lcom/google/android/material/navigation/NavigationBarItemView;->r:Lw5/a;
 
-    .line 16
     .line 17
+    .line 18
     new-instance v0, LH6/a;
 
-    .line 18
     .line 19
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 20
+    invoke-direct {v0, v1}, Lw5/a;-><init>(I)V
+
     .line 21
     .line 22
+    .line 23
     sput-object v0, Lcom/google/android/material/navigation/NavigationBarItemView;->s:LH6/a;
 
-    .line 23
     .line 24
+    .line 25
     return-void
 .end method
 
@@ -777,7 +780,7 @@
 
     .line 32
     :cond_1
-    sget-object v1, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v1, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 33
     .line 34
@@ -1090,7 +1093,7 @@
     const/4 v3, 0x1
 
     .line 69
-    invoke-static {v2, v3, v0, v3, v1}, Ld4/i;->a(IIIIZ)Ld4/i;
+    invoke-static {v2, v3, v0, v3, v1}, LQ6/e;->a(IIIIZ)LQ6/e;
 
     .line 70
     .line 71
@@ -1098,7 +1101,7 @@
     move-result-object v0
 
     .line 73
-    iget-object v0, v0, Ld4/i;->a:Ljava/lang/Object;
+    iget-object v0, v0, LQ6/e;->a:Ljava/lang/Object;
 
     .line 74
     .line 75
@@ -1196,11 +1199,11 @@
     .line 2
     .line 3
     .line 4
-    new-instance p2, LH2/o;
+    new-instance p2, LH2/n;
 
     .line 5
     .line 6
-    invoke-direct {p2, p0, p1}, LH2/o;-><init>(Lcom/google/android/material/navigation/NavigationBarItemView;I)V
+    invoke-direct {p2, p0, p1}, LH2/n;-><init>(Lcom/google/android/material/navigation/NavigationBarItemView;I)V
 
     .line 7
     .line 8

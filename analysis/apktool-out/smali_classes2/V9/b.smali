@@ -1,71 +1,206 @@
-.class public final LV9/b;
-.super LEe/c;
+.class public final synthetic LV9/b;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/d;
 
 
 # instance fields
-.field public synthetic a:Ljava/lang/Object;
+.field public final synthetic a:I
 
-.field public b:I
+.field public final synthetic b:Ljava/lang/String;
 
-.field public final synthetic c:LB9/Q0;
+.field public final synthetic c:Lgf/z0;
 
 
 # direct methods
-.method public constructor <init>(LB9/Q0;LCe/d;)V
+.method public synthetic constructor <init>(Ljava/lang/String;Lgf/z0;I)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, LV9/b;->c:LB9/Q0;
+    iput p3, p0, LV9/b;->a:I
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
+    iput-object p1, p0, LV9/b;->b:Ljava/lang/String;
 
     .line 4
     .line 5
+    iput-object p2, p0, LV9/b;->c:Lgf/z0;
+
     .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
 
     .line 1
-    iput-object p1, p0, LV9/b;->a:Ljava/lang/Object;
+    iget v0, p0, LV9/b;->a:I
 
     .line 2
     .line 3
-    iget p1, p0, LV9/b;->b:I
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
-
     .line 6
-    .line 7
-    or-int/2addr p1, v0
+    iget-object v0, p0, LV9/b;->b:Ljava/lang/String;
 
+    .line 7
     .line 8
-    iput p1, p0, LV9/b;->b:I
+    iget-object v1, p0, LV9/b;->c:Lgf/z0;
 
     .line 9
     .line 10
-    iget-object p1, p0, LV9/b;->c:LB9/Q0;
+    check-cast p1, Ljava/lang/Throwable;
 
     .line 11
     .line 12
-    const/4 v0, 0x0
+    sget-object p1, Lf9/A1;->a:Ljava/lang/Object;
 
     .line 13
-    invoke-virtual {p1, v0, p0}, LB9/Q0;->b(Ljava/lang/Object;LCe/d;)Ljava/lang/Object;
-
     .line 14
-    .line 15
-    .line 16
-    move-result-object p1
+    monitor-enter p1
 
+    .line 15
+    :try_start_0
+    sget-object v2, Lf9/A1;->b:Ljava/util/LinkedHashMap;
+
+    .line 16
     .line 17
+    invoke-virtual {v2, v0}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v3
+
+    .line 21
+    if-ne v3, v1, :cond_0
+
+    .line 22
+    .line 23
+    invoke-interface {v2, v0}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 24
+    .line 25
+    .line 26
+    goto :goto_0
+
+    .line 27
+    :catchall_0
+    move-exception v0
+
+    .line 28
+    goto :goto_2
+
+    .line 29
+    :cond_0
+    :goto_0
+    monitor-exit p1
+
+    .line 30
+    :goto_1
+    sget-object p1, LAe/C;->a:LAe/C;
+
+    .line 31
+    .line 32
     return-object p1
+
+    .line 33
+    :goto_2
+    monitor-exit p1
+
+    .line 34
+    throw v0
+
+    .line 35
+    :pswitch_0
+    iget-object v0, p0, LV9/b;->b:Ljava/lang/String;
+
+    .line 36
+    .line 37
+    iget-object v1, p0, LV9/b;->c:Lgf/z0;
+
+    .line 38
+    .line 39
+    check-cast p1, Ljava/lang/Throwable;
+
+    .line 40
+    .line 41
+    sget-object p1, LV9/e;->b:Ljava/lang/Object;
+
+    .line 42
+    .line 43
+    monitor-enter p1
+
+    .line 44
+    :try_start_1
+    sget-object v2, LV9/e;->d:Ljava/util/LinkedHashMap;
+
+    .line 45
+    .line 46
+    invoke-virtual {v2, v0}, Ljava/util/LinkedHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object v3
+
+    .line 50
+    if-ne v3, v1, :cond_1
+
+    .line 51
+    .line 52
+    invoke-interface {v2, v0}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    .line 53
+    .line 54
+    .line 55
+    goto :goto_3
+
+    .line 56
+    :catchall_1
+    move-exception v0
+
+    .line 57
+    goto :goto_4
+
+    .line 58
+    :cond_1
+    :goto_3
+    monitor-exit p1
+
+    .line 59
+    goto :goto_1
+
+    .line 60
+    :goto_4
+    monitor-exit p1
+
+    .line 61
+    throw v0
+
+    .line 62
+    nop
+
+    .line 63
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

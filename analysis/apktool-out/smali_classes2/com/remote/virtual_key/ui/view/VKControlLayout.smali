@@ -1,10 +1,10 @@
 .class public final Lcom/remote/virtual_key/ui/view/VKControlLayout;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public a:LNe/f;
+.field public a:LPe/f;
 
 .field public b:I
 
@@ -26,9 +26,9 @@
 
 .field public final k:LX/F;
 
-.field public l:Ls9/p1;
+.field public l:Lt9/m1;
 
-.field public m:Ls9/p1;
+.field public m:Lt9/m1;
 
 .field public final n:Landroid/graphics/Rect;
 
@@ -42,7 +42,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -94,7 +94,7 @@
 
     .line 30
     .line 31
-    invoke-static {}, Ldb/a;->g()LX/F;
+    invoke-static {}, Lm5/b;->m()LX/F;
 
     .line 32
     .line 33
@@ -106,7 +106,7 @@
 
     .line 36
     .line 37
-    invoke-static {}, Ldb/a;->g()LX/F;
+    invoke-static {}, Lm5/b;->m()LX/F;
 
     .line 38
     .line 39
@@ -146,7 +146,7 @@
     move-result-object v0
 
     .line 5
-    instance-of v1, v0, LBd/o;
+    instance-of v1, v0, LDd/o;
 
     .line 6
     .line 7
@@ -154,7 +154,7 @@
 
     .line 8
     .line 9
-    check-cast v0, LBd/o;
+    check-cast v0, LDd/o;
 
     .line 10
     .line 11
@@ -178,7 +178,7 @@
 
     .line 17
     .line 18
-    iget-object v2, v0, LBd/o;->a:Ljava/lang/String;
+    iget-object v2, v0, LDd/o;->a:Ljava/lang/String;
 
     .line 19
     .line 20
@@ -194,7 +194,7 @@
 
     .line 25
     .line 26
-    invoke-static {p1}, Lba/n;->p(Landroid/view/View;)V
+    invoke-static {p1}, Lda/o;->p(Landroid/view/View;)V
 
     .line 27
     .line 28
@@ -211,7 +211,7 @@
 
     .line 33
     .line 34
-    invoke-virtual {v0}, LBd/o;->a()Ljava/lang/String;
+    invoke-virtual {v0}, LDd/o;->a()Ljava/lang/String;
 
     .line 35
     .line 36
@@ -223,7 +223,7 @@
 
     .line 39
     .line 40
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 41
     .line 42
@@ -235,7 +235,7 @@
 
     .line 45
     .line 46
-    invoke-static {p1}, Lba/n;->A(Landroid/view/View;)V
+    invoke-static {p1}, Lda/o;->A(Landroid/view/View;)V
 
     .line 47
     .line 48
@@ -252,7 +252,7 @@
 
     .line 53
     .line 54
-    invoke-static {p1}, Lba/n;->A(Landroid/view/View;)V
+    invoke-static {p1}, Lda/o;->A(Landroid/view/View;)V
 
     .line 55
     .line 56
@@ -261,7 +261,7 @@
 
     .line 58
     :cond_4
-    invoke-static {p1}, Lba/n;->p(Landroid/view/View;)V
+    invoke-static {p1}, Lda/o;->p(Landroid/view/View;)V
 
     .line 59
     .line 60
@@ -277,51 +277,52 @@
     .locals 2
 
     .line 1
-    new-instance v0, LB7/b;
+    new-instance v0, LAe/t;
 
     .line 2
     .line 3
-    const/4 v1, 0x3
+    const/16 v1, 0x9
 
     .line 4
-    invoke-direct {v0, v1, p0}, LB7/b;-><init>(ILjava/lang/Object;)V
-
     .line 5
+    invoke-direct {v0, v1, p0}, LAe/t;-><init>(ILjava/lang/Object;)V
+
     .line 6
     .line 7
+    .line 8
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
-    .line 8
     .line 9
     .line 10
+    .line 11
     move-result v1
 
-    .line 11
+    .line 12
     if-eqz v1, :cond_0
 
-    .line 12
     .line 13
+    .line 14
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    .line 14
     .line 15
     .line 16
+    .line 17
     move-result-object v1
 
-    .line 17
+    .line 18
     check-cast v1, Landroid/view/View;
 
-    .line 18
     .line 19
+    .line 20
     invoke-direct {p0, v1}, Lcom/remote/virtual_key/ui/view/VKControlLayout;->setVKVisibility(Landroid/view/View;)V
 
-    .line 20
     .line 21
     .line 22
+    .line 23
     goto :goto_0
 
-    .line 23
+    .line 24
     :cond_0
     return-void
 .end method
@@ -356,7 +357,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -365,7 +366,7 @@
 
     .line 7
     .line 8
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 9
     .line 10
@@ -384,7 +385,7 @@
 
     .line 16
     .line 17
-    iput-object v1, p0, Lcom/remote/virtual_key/ui/view/VKControlLayout;->l:Ls9/p1;
+    iput-object v1, p0, Lcom/remote/virtual_key/ui/view/VKControlLayout;->l:Lt9/m1;
 
     .line 18
     .line 19
@@ -493,7 +494,7 @@
 
     .line 70
     .line 71
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 72
     .line 73
@@ -509,7 +510,7 @@
 
     .line 78
     .line 79
-    iput-object v1, p0, Lcom/remote/virtual_key/ui/view/VKControlLayout;->m:Ls9/p1;
+    iput-object v1, p0, Lcom/remote/virtual_key/ui/view/VKControlLayout;->m:Lt9/m1;
 
     .line 80
     .line 81
@@ -830,7 +831,7 @@
 
     .line 91
     .line 92
-    iget-object v1, p0, Lcom/remote/virtual_key/ui/view/VKControlLayout;->l:Ls9/p1;
+    iget-object v1, p0, Lcom/remote/virtual_key/ui/view/VKControlLayout;->l:Lt9/m1;
 
     .line 93
     .line 94
@@ -838,7 +839,7 @@
 
     .line 95
     :cond_8
-    iget-object v1, p0, Lcom/remote/virtual_key/ui/view/VKControlLayout;->m:Ls9/p1;
+    iget-object v1, p0, Lcom/remote/virtual_key/ui/view/VKControlLayout;->m:Lt9/m1;
 
     .line 96
     .line 97
@@ -965,7 +966,7 @@
 
     .line 153
     .line 154
-    invoke-virtual {v1}, Ls9/p1;->invoke()Ljava/lang/Object;
+    invoke-virtual {v1}, Lt9/m1;->invoke()Ljava/lang/Object;
 
     .line 155
     .line 156
@@ -993,17 +994,17 @@
     return-object v0
 .end method
 
-.method public final getOnSizeChanged()LNe/f;
+.method public final getOnSizeChanged()LPe/f;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/f;"
+            "LPe/f;"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKControlLayout;->a:LNe/f;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/VKControlLayout;->a:LPe/f;
 
     .line 2
     .line 3
@@ -1055,7 +1056,7 @@
     .line 14
     :cond_1
     :goto_0
-    iget-object p3, p0, Lcom/remote/virtual_key/ui/view/VKControlLayout;->a:LNe/f;
+    iget-object p3, p0, Lcom/remote/virtual_key/ui/view/VKControlLayout;->a:LPe/f;
 
     .line 15
     .line 16
@@ -1079,7 +1080,7 @@
     move-result-object v0
 
     .line 26
-    invoke-interface {p3, p4, v0}, LNe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, p4, v0}, LPe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 27
     .line 28
@@ -1112,7 +1113,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1125,12 +1126,12 @@
 
     .line 9
     .line 10
-    invoke-static {v1, v0}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 11
     .line 12
     .line 13
-    instance-of v0, v1, LPe/a;
+    instance-of v0, v1, LRe/a;
 
     .line 14
     .line 15
@@ -1138,7 +1139,7 @@
 
     .line 16
     .line 17
-    instance-of v0, v1, LPe/f;
+    instance-of v0, v1, LRe/f;
 
     .line 18
     .line 19
@@ -1154,7 +1155,7 @@
 
     .line 23
     .line 24
-    invoke-static {v1, p1}, LOe/y;->h(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, p1}, LQe/y;->h(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 25
     .line 26
@@ -1184,18 +1185,18 @@
     return-void
 .end method
 
-.method public final setOnSizeChanged(LNe/f;)V
+.method public final setOnSizeChanged(LPe/f;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/f;",
+            "LPe/f;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/VKControlLayout;->a:LNe/f;
+    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/VKControlLayout;->a:LPe/f;
 
     .line 2
     .line 3
@@ -1268,7 +1269,7 @@
     move-result-object v3
 
     .line 28
-    instance-of v4, v3, LBd/o;
+    instance-of v4, v3, LDd/o;
 
     .line 29
     .line 30
@@ -1279,7 +1280,7 @@
 
     .line 32
     .line 33
-    check-cast v3, LBd/o;
+    check-cast v3, LDd/o;
 
     .line 34
     .line 35
@@ -1299,7 +1300,7 @@
 
     .line 40
     :cond_2
-    invoke-virtual {v3}, LBd/o;->a()Ljava/lang/String;
+    invoke-virtual {v3}, LDd/o;->a()Ljava/lang/String;
 
     .line 41
     .line 42
@@ -1311,7 +1312,7 @@
 
     .line 45
     .line 46
-    invoke-static {v3, v4}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v3, v4}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 47
     .line 48
@@ -1362,7 +1363,7 @@
     .line 69
     .line 70
     :goto_3
-    invoke-static {p0, v3}, Lba/n;->k(Landroid/view/View;I)Landroid/graphics/drawable/Drawable;
+    invoke-static {p0, v3}, Lda/o;->k(Landroid/view/View;I)Landroid/graphics/drawable/Drawable;
 
     .line 71
     .line 72

@@ -1,9 +1,9 @@
 .class public final Lio/sentry/android/replay/video/c;
-.super LOe/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements LPe/a;
 
 
 # static fields
@@ -22,7 +22,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, LOe/l;-><init>(I)V
+    invoke-direct {v0, v1}, LQe/l;-><init>(I)V
 
     .line 5
     .line 6
@@ -64,7 +64,7 @@
 
     .line 12
     .line 13
-    invoke-static {v0, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 14
     .line 15
@@ -96,7 +96,7 @@
 
     .line 27
     .line 28
-    invoke-static {v4, v5}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v5}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 29
     .line 30
@@ -105,7 +105,7 @@
 
     .line 32
     .line 33
-    invoke-static {v4, v5, v1}, LXe/o;->k0(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
+    invoke-static {v4, v5, v1}, LZe/n;->B0(Ljava/lang/CharSequence;Ljava/lang/CharSequence;Z)Z
 
     .line 34
     .line 35

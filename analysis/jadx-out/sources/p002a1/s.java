@@ -1,25 +1,25 @@
 package p002a1;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class s {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final float f16980a;
+    public final float f17480a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final float f16981b;
+    public final float f17481b;
 
     public s(float f10, float f11) {
-        this.f16980a = f10;
-        this.f16981b = f11;
+        this.f17480a = f10;
+        this.f17481b = f11;
     }
 
     public final float[] a() {
-        float f10 = this.f16980a;
-        float f11 = this.f16981b;
+        float f10 = this.f17480a;
+        float f11 = this.f17481b;
         return new float[]{f10 / f11, 1.0f, ((1.0f - f10) - f11) / f11};
     }
 
@@ -31,17 +31,17 @@ public final class s {
             return false;
         }
         s sVar = (s) obj;
-        return Float.compare(this.f16980a, sVar.f16980a) == 0 && Float.compare(this.f16981b, sVar.f16981b) == 0;
+        return Float.compare(this.f17480a, sVar.f17480a) == 0 && Float.compare(this.f17481b, sVar.f17481b) == 0;
     }
 
     public final int hashCode() {
-        return Float.hashCode(this.f16981b) + (Float.hashCode(this.f16980a) * 31);
+        return Float.hashCode(this.f17481b) + (Float.hashCode(this.f17480a) * 31);
     }
 
     public final String toString() {
         StringBuilder sb2 = new StringBuilder("WhitePoint(x=");
-        sb2.append(this.f16980a);
+        sb2.append(this.f17480a);
         sb2.append(", y=");
-        return AbstractC0978a.m(sb2, this.f16981b, ')');
+        return AbstractC0945a.m(sb2, this.f17481b, ')');
     }
 }

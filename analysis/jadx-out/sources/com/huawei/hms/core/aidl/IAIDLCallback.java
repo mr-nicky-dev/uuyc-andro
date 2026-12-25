@@ -6,33 +6,33 @@ import android.os.IInterface;
 import android.os.Parcel;
 import android.os.RemoteException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface IAIDLCallback extends IInterface {
     public static final String DESCRIPTOR = "com.huawei.hms.core.aidl.IAIDLCallback";
 
     void call(DataBuffer dataBuffer) throws RemoteException;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class Stub extends Binder implements IAIDLCallback {
         static final int TRANSACTION_call = 1;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static class a implements IAIDLCallback {
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public static IAIDLCallback f25815b;
+            public static IAIDLCallback f25047b;
 
             /* JADX INFO: renamed from: a, reason: collision with root package name */
-            private IBinder f25816a;
+            private IBinder f25048a;
 
             public a(IBinder iBinder) {
-                this.f25816a = iBinder;
+                this.f25048a = iBinder;
             }
 
             @Override // android.os.IInterface
             public IBinder asBinder() {
-                return this.f25816a;
+                return this.f25048a;
             }
 
             @Override // com.huawei.hms.core.aidl.IAIDLCallback
@@ -46,7 +46,7 @@ public interface IAIDLCallback extends IInterface {
                     } else {
                         parcelObtain.writeInt(0);
                     }
-                    if (this.f25816a.transact(1, parcelObtain, null, 1) || Stub.getDefaultImpl() == null) {
+                    if (this.f25048a.transact(1, parcelObtain, null, 1) || Stub.getDefaultImpl() == null) {
                         return;
                     }
                     Stub.getDefaultImpl().call(dataBuffer);
@@ -69,28 +69,28 @@ public interface IAIDLCallback extends IInterface {
         }
 
         public static IAIDLCallback getDefaultImpl() {
-            return a.f25815b;
+            return a.f25047b;
         }
 
         public static boolean setDefaultImpl(IAIDLCallback iAIDLCallback) {
-            if (a.f25815b != null) {
+            if (a.f25047b != null) {
                 throw new IllegalStateException("setDefaultImpl() called twice");
             }
             if (iAIDLCallback == null) {
                 return false;
             }
-            a.f25815b = iAIDLCallback;
+            a.f25047b = iAIDLCallback;
             return true;
         }
 
         @Override // android.os.Binder
-        public boolean onTransact(int i10, Parcel parcel, Parcel parcel2, int i11) throws RemoteException {
-            if (i10 == 1598968902) {
+        public boolean onTransact(int i7, Parcel parcel, Parcel parcel2, int i10) throws RemoteException {
+            if (i7 == 1598968902) {
                 parcel2.writeString(IAIDLCallback.DESCRIPTOR);
                 return true;
             }
-            if (i10 != 1) {
-                return super.onTransact(i10, parcel, parcel2, i11);
+            if (i7 != 1) {
+                return super.onTransact(i7, parcel, parcel2, i10);
             }
             parcel.enforceInterface(IAIDLCallback.DESCRIPTOR);
             call(parcel.readInt() != 0 ? DataBuffer.CREATOR.createFromParcel(parcel) : null);

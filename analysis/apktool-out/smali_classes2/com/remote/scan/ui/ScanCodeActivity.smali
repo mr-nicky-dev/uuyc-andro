@@ -1,6 +1,6 @@
 .class public final Lcom/remote/scan/ui/ScanCodeActivity;
 .super Lcom/remote/provider/BlinkActivity;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -16,13 +16,13 @@
 # instance fields
 .field public final I:Ljava/lang/String;
 
-.field public final J:Lye/p;
+.field public final J:LAe/q;
 
-.field public final K:LBc/a;
+.field public final K:LDc/a;
 
-.field public final L:Lye/p;
+.field public final L:LAe/q;
 
-.field public final M:Lhf/M;
+.field public final M:Lkf/M;
 
 .field public N:Landroid/widget/PopupWindow;
 
@@ -32,9 +32,9 @@
 
 .field public Q:Landroidx/appcompat/app/AlertDialog;
 
-.field public R:Lde/o;
+.field public R:Lfe/o;
 
-.field public final S:Lhf/Z;
+.field public final S:Lkf/Z;
 
 
 # direct methods
@@ -59,7 +59,7 @@
 
     .line 9
     .line 10
-    const/16 v1, 0xc
+    const/16 v1, 0x11
 
     .line 11
     .line 12
@@ -68,7 +68,7 @@
     .line 13
     .line 14
     .line 15
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 16
     .line 17
@@ -76,131 +76,130 @@
     move-result-object v0
 
     .line 19
-    iput-object v0, p0, Lcom/remote/scan/ui/ScanCodeActivity;->J:Lye/p;
+    iput-object v0, p0, Lcom/remote/scan/ui/ScanCodeActivity;->J:LAe/q;
 
     .line 20
     .line 21
-    new-instance v0, LBc/a;
+    new-instance v0, LDc/a;
 
     .line 22
     .line 23
-    new-instance v1, LB1/O;
+    new-instance v1, LDa/a;
 
     .line 24
     .line 25
-    const/16 v2, 0x1a
+    const/4 v2, 0x2
 
     .line 26
-    .line 27
-    invoke-direct {v1, v2}, LB1/O;-><init>(I)V
+    invoke-direct {v1, v2}, LDa/a;-><init>(I)V
 
+    .line 27
     .line 28
     .line 29
-    .line 30
-    invoke-direct {v0, v1}, LBc/a;-><init>(LB1/O;)V
+    invoke-direct {v0, v1}, LDc/a;-><init>(LDa/a;)V
 
+    .line 30
     .line 31
     .line 32
+    iput-object v0, p0, Lcom/remote/scan/ui/ScanCodeActivity;->K:LDc/a;
+
     .line 33
-    iput-object v0, p0, Lcom/remote/scan/ui/ScanCodeActivity;->K:LBc/a;
-
     .line 34
+    new-instance v0, LD0/i;
+
     .line 35
-    new-instance v0, LAa/i;
-
     .line 36
+    const/16 v1, 0x9
+
     .line 37
-    const/16 v1, 0xa
-
     .line 38
-    .line 39
-    invoke-direct {v0, v1}, LAa/i;-><init>(I)V
+    invoke-direct {v0, v1}, LD0/i;-><init>(I)V
 
+    .line 39
     .line 40
     .line 41
-    .line 42
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
+    .line 42
     .line 43
     .line 44
-    .line 45
     move-result-object v0
+
+    .line 45
+    iput-object v0, p0, Lcom/remote/scan/ui/ScanCodeActivity;->L:LAe/q;
 
     .line 46
-    iput-object v0, p0, Lcom/remote/scan/ui/ScanCodeActivity;->L:Lye/p;
-
     .line 47
-    .line 48
-    sget-object v0, Lgf/a;->b:Lgf/a;
+    sget-object v0, Ljf/a;->b:Ljf/a;
 
+    .line 48
     .line 49
-    .line 50
     const/4 v1, 0x1
 
-    .line 51
+    .line 50
     const/4 v2, 0x0
 
-    .line 52
+    .line 51
     const/4 v3, 0x5
 
-    .line 53
-    invoke-static {v2, v3, v0, v1}, Lhf/N;->b(IILgf/a;I)Lhf/M;
+    .line 52
+    invoke-static {v2, v3, v0, v1}, Lkf/N;->b(IILjf/a;I)Lkf/M;
 
+    .line 53
     .line 54
     .line 55
-    .line 56
     move-result-object v0
+
+    .line 56
+    iput-object v0, p0, Lcom/remote/scan/ui/ScanCodeActivity;->M:Lkf/M;
 
     .line 57
-    iput-object v0, p0, Lcom/remote/scan/ui/ScanCodeActivity;->M:Lhf/M;
-
     .line 58
-    .line 59
     new-instance v0, Lv8/b;
 
+    .line 59
     .line 60
-    .line 61
     invoke-direct {v0, p0}, Lv8/b;-><init>(Landroidx/fragment/app/G;)V
 
+    .line 61
     .line 62
     .line 63
-    .line 64
     iput-object v0, p0, Lcom/remote/scan/ui/ScanCodeActivity;->O:Lv8/b;
 
+    .line 64
     .line 65
-    .line 66
     const-string v0, "android.permission.CAMERA"
 
+    .line 66
     .line 67
-    .line 68
-    invoke-static {v0}, LE/e;->L(Ljava/lang/Object;)Ljava/util/Set;
+    invoke-static {v0}, Lm5/b;->Q(Ljava/lang/Object;)Ljava/util/Set;
 
+    .line 68
     .line 69
     .line 70
-    .line 71
     move-result-object v0
 
-    .line 72
+    .line 71
     iput-object v0, p0, Lcom/remote/scan/ui/ScanCodeActivity;->P:Ljava/util/Set;
 
+    .line 72
     .line 73
-    .line 74
     sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
+    .line 74
     .line 75
-    .line 76
-    invoke-static {v0}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
+    invoke-static {v0}, Lkf/N;->c(Ljava/lang/Object;)Lkf/Z;
 
+    .line 76
     .line 77
     .line 78
-    .line 79
     move-result-object v0
 
-    .line 80
-    iput-object v0, p0, Lcom/remote/scan/ui/ScanCodeActivity;->S:Lhf/Z;
+    .line 79
+    iput-object v0, p0, Lcom/remote/scan/ui/ScanCodeActivity;->S:Lkf/Z;
 
+    .line 80
     .line 81
-    .line 82
     return-void
 .end method
 
@@ -216,7 +215,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0}, Lze/l;->p0(Ljava/lang/Iterable;)Ljava/lang/Object;
+    invoke-static {v0}, LBe/m;->y0(Ljava/lang/Iterable;)Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -250,7 +249,7 @@
 
     .line 20
     :cond_0
-    sget-object v1, LBc/e;->a:[I
+    sget-object v1, LDc/e;->a:[I
 
     .line 21
     .line 22
@@ -305,14 +304,14 @@
 
     .line 45
     .line 46
-    new-instance p1, LBc/c;
+    new-instance p1, LDc/c;
 
     .line 47
     .line 48
     const/4 v0, 0x1
 
     .line 49
-    invoke-direct {p1, p0, v0}, LBc/c;-><init>(Lcom/remote/scan/ui/ScanCodeActivity;I)V
+    invoke-direct {p1, p0, v0}, LDc/c;-><init>(Lcom/remote/scan/ui/ScanCodeActivity;I)V
 
     .line 50
     .line 51
@@ -408,7 +407,7 @@
 
     .line 100
     :cond_1
-    new-instance p0, LK4/a;
+    new-instance p0, LAe/g;
 
     .line 101
     .line 102
@@ -421,14 +420,14 @@
 
     .line 106
     :cond_2
-    new-instance p1, LBc/c;
+    new-instance p1, LDc/c;
 
     .line 107
     .line 108
     const/4 v0, 0x0
 
     .line 109
-    invoke-direct {p1, p0, v0}, LBc/c;-><init>(Lcom/remote/scan/ui/ScanCodeActivity;I)V
+    invoke-direct {p1, p0, v0}, LDc/c;-><init>(Lcom/remote/scan/ui/ScanCodeActivity;I)V
 
     .line 110
     .line 111
@@ -524,7 +523,7 @@
 
     .line 160
     :cond_3
-    iget-object p1, p0, Lcom/remote/scan/ui/ScanCodeActivity;->R:Lde/o;
+    iget-object p1, p0, Lcom/remote/scan/ui/ScanCodeActivity;->R:Lfe/o;
 
     .line 161
     .line 162
@@ -532,7 +531,7 @@
 
     .line 163
     .line 164
-    invoke-virtual {p1}, Lde/g;->a()V
+    invoke-virtual {p1}, Lfe/g;->a()V
 
     .line 165
     .line 166
@@ -541,7 +540,7 @@
     const/4 p1, 0x0
 
     .line 168
-    iput-object p1, p0, Lcom/remote/scan/ui/ScanCodeActivity;->R:Lde/o;
+    iput-object p1, p0, Lcom/remote/scan/ui/ScanCodeActivity;->R:Lfe/o;
 
     .line 169
     .line 170
@@ -553,19 +552,19 @@
     move-result-object v0
 
     .line 174
-    new-instance v1, LAa/u;
+    new-instance v1, LCa/n;
 
     .line 175
     .line 176
     const/4 v2, 0x1
 
     .line 177
-    invoke-direct {v1, p0, p1, v2}, LAa/u;-><init>(Ljava/lang/Object;LCe/d;I)V
+    invoke-direct {v1, p0, p1, v2}, LCa/n;-><init>(Ljava/lang/Object;LEe/e;I)V
 
     .line 178
     .line 179
     .line 180
-    invoke-static {v0, v1}, Lhe/c;->I(Lef/B;LNe/f;)Lef/z0;
+    invoke-static {v0, v1}, Lm5/d;->X(Lgf/B;LPe/f;)Lgf/z0;
 
     .line 181
     .line 182
@@ -634,7 +633,7 @@
 
     .line 11
     .line 12
-    invoke-static {v3}, Lze/l;->p0(Ljava/lang/Iterable;)Ljava/lang/Object;
+    invoke-static {v3}, LBe/m;->y0(Ljava/lang/Iterable;)Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -665,7 +664,7 @@
 
     .line 26
     :cond_0
-    sget-object v3, LBc/e;->a:[I
+    sget-object v3, LDc/e;->a:[I
 
     .line 27
     .line 28
@@ -697,7 +696,7 @@
     move-result-object v0
 
     .line 41
-    new-instance v1, LAa/u;
+    new-instance v1, LCa/n;
 
     .line 42
     .line 43
@@ -707,12 +706,12 @@
     const/4 v3, 0x1
 
     .line 45
-    invoke-direct {v1, p0, v2, v3}, LAa/u;-><init>(Ljava/lang/Object;LCe/d;I)V
+    invoke-direct {v1, p0, v2, v3}, LCa/n;-><init>(Ljava/lang/Object;LEe/e;I)V
 
     .line 46
     .line 47
     .line 48
-    invoke-static {v0, v1}, Lhe/c;->I(Lef/B;LNe/f;)Lef/z0;
+    invoke-static {v0, v1}, Lm5/d;->X(Lgf/B;LPe/f;)Lgf/z0;
 
     .line 49
     .line 50
@@ -729,7 +728,7 @@
 
     .line 55
     .line 56
-    iget-object v2, p0, Lcom/remote/scan/ui/ScanCodeActivity;->R:Lde/o;
+    iget-object v2, p0, Lcom/remote/scan/ui/ScanCodeActivity;->R:Lfe/o;
 
     .line 57
     .line 58
@@ -737,7 +736,7 @@
 
     .line 59
     .line 60
-    new-instance v2, Lde/o;
+    new-instance v2, Lfe/o;
 
     .line 61
     .line 62
@@ -756,22 +755,22 @@
     .line 69
     .line 70
     .line 71
-    invoke-direct {v2, p0, v5, v3, v4}, Lde/o;-><init>(Landroid/app/Activity;III)V
+    invoke-direct {v2, p0, v5, v3, v4}, Lfe/o;-><init>(Landroid/app/Activity;III)V
 
     .line 72
     .line 73
     .line 74
-    invoke-virtual {v2}, Lde/g;->c()V
+    invoke-virtual {v2}, Lfe/g;->c()V
 
     .line 75
     .line 76
     .line 77
-    iput-object v2, p0, Lcom/remote/scan/ui/ScanCodeActivity;->R:Lde/o;
+    iput-object v2, p0, Lcom/remote/scan/ui/ScanCodeActivity;->R:Lfe/o;
 
     .line 78
     .line 79
     :cond_2
-    new-instance v6, LB9/a1;
+    new-instance v6, LC9/U0;
 
     .line 80
     .line 81
@@ -802,12 +801,12 @@
     move-object v8, p0
 
     .line 92
-    invoke-direct/range {v6 .. v14}, LB9/a1;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;III)V
+    invoke-direct/range {v6 .. v14}, LC9/U0;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;III)V
 
     .line 93
     .line 94
     .line 95
-    invoke-virtual {v0, v1, v6}, Lv8/b;->b(Ljava/util/Set;LNe/d;)V
+    invoke-virtual {v0, v1, v6}, Lv8/b;->b(Ljava/util/Set;LPe/d;)V
 
     .line 96
     .line 97
@@ -880,11 +879,11 @@
     .line 2
     .line 3
     .line 4
-    iget-object p1, p0, Lcom/remote/provider/BaseActivity;->A:Lye/p;
+    iget-object p1, p0, Lcom/remote/provider/BaseActivity;->A:LAe/q;
 
     .line 5
     .line 6
-    invoke-virtual {p1}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {p1}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -892,18 +891,18 @@
     move-result-object p1
 
     .line 10
-    check-cast p1, Lce/k;
+    check-cast p1, Lee/k;
 
     .line 11
     .line 12
     const/4 v0, 0x0
 
     .line 13
-    iget-object p1, p1, Lce/k;->a:Lj8/c;
+    iget-object p1, p1, Lee/k;->a:Lud/j;
 
     .line 14
     .line 15
-    invoke-virtual {p1, v0}, Lj8/c;->w(Z)V
+    invoke-virtual {p1, v0}, Lud/j;->c(Z)V
 
     .line 16
     .line 17
@@ -916,7 +915,7 @@
     move-result-object p1
 
     .line 22
-    new-instance v0, LBc/j;
+    new-instance v0, LDc/j;
 
     .line 23
     .line 24
@@ -926,31 +925,31 @@
     const/4 v2, 0x0
 
     .line 26
-    invoke-direct {v0, p0, v2, v1}, LBc/j;-><init>(Lcom/remote/scan/ui/ScanCodeActivity;LCe/d;I)V
+    invoke-direct {v0, p0, v2, v1}, LDc/j;-><init>(Lcom/remote/scan/ui/ScanCodeActivity;LEe/e;I)V
 
     .line 27
     .line 28
     .line 29
-    sget-object v1, Lef/O;->a:Lmf/e;
+    sget-object v1, Lgf/O;->a:Lof/e;
 
     .line 30
     .line 31
     const/4 v3, 0x2
 
     .line 32
-    invoke-static {p1, v1, v2, v0, v3}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {p1, v1, v2, v0, v3}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 33
     .line 34
     .line 35
-    new-instance p1, LBc/d;
+    new-instance p1, LDc/d;
 
     .line 36
     .line 37
     const/4 v0, 0x0
 
     .line 38
-    invoke-direct {p1, p0, v0}, LBc/d;-><init>(Lcom/remote/scan/ui/ScanCodeActivity;I)V
+    invoke-direct {p1, p0, v0}, LDc/d;-><init>(Lcom/remote/scan/ui/ScanCodeActivity;I)V
 
     .line 39
     .line 40

@@ -1,36 +1,36 @@
 .class public final Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;
 .super Lcom/remote/provider/BlinkFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final synthetic s:[LVe/e;
+.field public static final synthetic s:[LXe/e;
 
 
 # instance fields
 .field public final g:Ljava/lang/String;
 
-.field public final h:LI7/g;
+.field public final h:Lio/sentry/internal/debugmeta/c;
 
 .field public final i:Ljava/lang/Object;
 
 .field public final j:Ljava/lang/Object;
 
-.field public final k:Lye/p;
+.field public final k:LAe/q;
 
 .field public l:Landroid/graphics/PointF;
 
-.field public final m:LB9/q0;
+.field public final m:LC9/j0;
 
-.field public final n:Lye/p;
+.field public final n:LAe/q;
 
 .field public volatile o:Z
 
 .field public p:I
 
-.field public final q:Lhf/Z;
+.field public final q:Lkf/Z;
 
-.field public final r:Lhf/M;
+.field public final r:Lkf/M;
 
 
 # direct methods
@@ -38,7 +38,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, LOe/p;
+    new-instance v0, LQe/p;
 
     .line 2
     .line 3
@@ -57,12 +57,12 @@
     const/4 v4, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LOe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2, v3, v4}, LQe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v1, LOe/w;->a:LOe/x;
+    sget-object v1, LQe/w;->a:LQe/x;
 
     .line 14
     .line 15
@@ -74,7 +74,7 @@
     const/4 v1, 0x1
 
     .line 19
-    new-array v1, v1, [LVe/e;
+    new-array v1, v1, [LXe/e;
 
     .line 20
     .line 21
@@ -82,7 +82,7 @@
 
     .line 22
     .line 23
-    sput-object v1, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->s:[LVe/e;
+    sput-object v1, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->s:[LXe/e;
 
     .line 24
     .line 25
@@ -106,11 +106,11 @@
 
     .line 7
     .line 8
-    sget-object v0, LB9/f0;->i:LB9/f0;
+    sget-object v0, LC9/a0;->i:LC9/a0;
 
     .line 9
     .line 10
-    invoke-static {p0, v0}, Lp4/g;->i(Landroidx/fragment/app/Fragment;LNe/d;)LI7/g;
+    invoke-static {p0, v0}, LE/e;->m(Landroidx/fragment/app/Fragment;LPe/d;)Lio/sentry/internal/debugmeta/c;
 
     .line 11
     .line 12
@@ -118,51 +118,51 @@
     move-result-object v0
 
     .line 14
-    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->h:LI7/g;
+    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->h:Lio/sentry/internal/debugmeta/c;
 
     .line 15
     .line 16
-    new-instance v0, LB9/a0;
+    new-instance v0, LC9/V;
 
     .line 17
     .line 18
     const/4 v1, 0x1
 
     .line 19
-    invoke-direct {v0, p0, v1}, LB9/a0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
+    invoke-direct {v0, p0, v1}, LC9/V;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
 
     .line 20
     .line 21
     .line 22
-    new-instance v1, LB9/v0;
+    new-instance v1, LC9/o0;
 
     .line 23
     .line 24
     const/4 v2, 0x1
 
     .line 25
-    invoke-direct {v1, p0, v2}, LB9/v0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
+    invoke-direct {v1, p0, v2}, LC9/o0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
 
     .line 26
     .line 27
     .line 28
-    sget-object v2, Lye/i;->c:Lye/i;
+    sget-object v2, LAe/j;->c:LAe/j;
 
     .line 29
     .line 30
-    new-instance v3, LB9/w0;
+    new-instance v3, LC9/p0;
 
     .line 31
     .line 32
     const/4 v4, 0x0
 
     .line 33
-    invoke-direct {v3, p0, v1, v0, v4}, LB9/w0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v3, p0, v1, v0, v4}, LC9/p0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 34
     .line 35
     .line 36
-    invoke-static {v2, v3}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v2, v3}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 37
     .line 38
@@ -174,32 +174,32 @@
 
     .line 41
     .line 42
-    new-instance v0, LB9/v0;
+    new-instance v0, LC9/o0;
 
     .line 43
     .line 44
     const/4 v1, 0x0
 
     .line 45
-    invoke-direct {v0, p0, v1}, LB9/v0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
+    invoke-direct {v0, p0, v1}, LC9/o0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
 
     .line 46
     .line 47
     .line 48
-    new-instance v1, LA9/m;
+    new-instance v1, LA9/d;
 
     .line 49
     .line 50
-    const/16 v3, 0xa
+    const/16 v3, 0xb
 
     .line 51
     .line 52
-    invoke-direct {v1, p0, v0, v3}, LA9/m;-><init>(Landroidx/fragment/app/Fragment;LNe/a;I)V
+    invoke-direct {v1, p0, v0, v3}, LA9/d;-><init>(Landroidx/fragment/app/Fragment;LPe/a;I)V
 
     .line 53
     .line 54
     .line 55
-    invoke-static {v2, v1}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v2, v1}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 56
     .line 57
@@ -211,19 +211,19 @@
 
     .line 60
     .line 61
-    new-instance v0, LB9/a0;
+    new-instance v0, LC9/V;
 
     .line 62
     .line 63
     const/4 v1, 0x2
 
     .line 64
-    invoke-direct {v0, p0, v1}, LB9/a0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
+    invoke-direct {v0, p0, v1}, LC9/V;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
 
     .line 65
     .line 66
     .line 67
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 68
     .line 69
@@ -231,36 +231,36 @@
     move-result-object v0
 
     .line 71
-    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->k:Lye/p;
+    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->k:LAe/q;
 
     .line 72
     .line 73
-    new-instance v0, LB9/q0;
+    new-instance v0, LC9/j0;
 
     .line 74
     .line 75
-    invoke-direct {v0, p0}, LB9/q0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;)V
+    invoke-direct {v0, p0}, LC9/j0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;)V
 
     .line 76
     .line 77
     .line 78
-    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m:LB9/q0;
+    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m:LC9/j0;
 
     .line 79
     .line 80
-    new-instance v0, LB9/a0;
+    new-instance v0, LC9/V;
 
     .line 81
     .line 82
     const/4 v1, 0x3
 
     .line 83
-    invoke-direct {v0, p0, v1}, LB9/a0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
+    invoke-direct {v0, p0, v1}, LC9/V;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
 
     .line 84
     .line 85
     .line 86
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 87
     .line 88
@@ -268,7 +268,7 @@
     move-result-object v0
 
     .line 90
-    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->n:Lye/p;
+    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->n:LAe/q;
 
     .line 91
     .line 92
@@ -283,7 +283,7 @@
     move-result-object v1
 
     .line 97
-    invoke-static {v1}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
+    invoke-static {v1}, Lkf/N;->c(Ljava/lang/Object;)Lkf/Z;
 
     .line 98
     .line 99
@@ -291,11 +291,11 @@
     move-result-object v1
 
     .line 101
-    iput-object v1, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->q:Lhf/Z;
+    iput-object v1, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->q:Lkf/Z;
 
     .line 102
     .line 103
-    sget-object v1, Lgf/a;->b:Lgf/a;
+    sget-object v1, Ljf/a;->b:Ljf/a;
 
     .line 104
     .line 105
@@ -305,7 +305,7 @@
     const/4 v3, 0x5
 
     .line 107
-    invoke-static {v0, v3, v1, v2}, Lhf/N;->b(IILgf/a;I)Lhf/M;
+    invoke-static {v0, v3, v1, v2}, Lkf/N;->b(IILjf/a;I)Lkf/M;
 
     .line 108
     .line 109
@@ -313,14 +313,14 @@
     move-result-object v0
 
     .line 111
-    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->r:Lhf/M;
+    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->r:Lkf/M;
 
     .line 112
     .line 113
     return-void
 .end method
 
-.method public static final w(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;Llb/f;LCe/d;)Ljava/lang/Object;
+.method public static final v(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;Lnb/f;LEe/e;)Ljava/lang/Object;
     .locals 4
 
     .line 1
@@ -332,17 +332,17 @@
     move-result-object v0
 
     .line 5
-    new-instance v1, LAa/s;
+    new-instance v1, LAc/c;
 
     .line 6
     .line 7
-    const/4 v2, 0x3
+    const/4 v2, 0x6
 
     .line 8
     const/4 v3, 0x0
 
     .line 9
-    invoke-direct {v1, p0, p1, v3, v2}, LAa/s;-><init>(Ljava/lang/Object;Ljava/lang/Object;LCe/d;I)V
+    invoke-direct {v1, p0, p1, v3, v2}, LAc/c;-><init>(Ljava/lang/Object;Ljava/lang/Object;LEe/e;I)V
 
     .line 10
     .line 11
@@ -350,7 +350,7 @@
     const/4 p0, 0x3
 
     .line 13
-    invoke-static {v0, v3, v3, v1, p0}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {v0, v3, v3, v1, p0}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 14
     .line 15
@@ -358,7 +358,7 @@
     move-result-object p0
 
     .line 17
-    invoke-virtual {p0, p2}, Lef/r0;->g(LCe/d;)Ljava/lang/Object;
+    invoke-virtual {p0, p2}, Lgf/r0;->J(LEe/e;)Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -366,7 +366,7 @@
     move-result-object p0
 
     .line 21
-    sget-object p1, LDe/a;->a:LDe/a;
+    sget-object p1, LFe/a;->a:LFe/a;
 
     .line 22
     .line 23
@@ -378,18 +378,18 @@
 
     .line 26
     :cond_0
-    sget-object p0, Lye/A;->a:Lye/A;
+    sget-object p0, LAe/C;->a:LAe/C;
 
     .line 27
     .line 28
     return-object p0
 .end method
 
-.method public static final x(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;Llb/f;LCe/d;)Ljava/lang/Object;
+.method public static final x(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;Lnb/f;LEe/e;)Ljava/lang/Object;
     .locals 6
 
     .line 1
-    instance-of v0, p2, LB9/t0;
+    instance-of v0, p2, LC9/m0;
 
     .line 2
     .line 3
@@ -400,11 +400,11 @@
     move-object v0, p2
 
     .line 6
-    check-cast v0, LB9/t0;
+    check-cast v0, LC9/m0;
 
     .line 7
     .line 8
-    iget v1, v0, LB9/t0;->c:I
+    iget v1, v0, LC9/m0;->c:I
 
     .line 9
     .line 10
@@ -423,7 +423,7 @@
     sub-int/2addr v1, v2
 
     .line 17
-    iput v1, v0, LB9/t0;->c:I
+    iput v1, v0, LC9/m0;->c:I
 
     .line 18
     .line 19
@@ -431,25 +431,25 @@
 
     .line 20
     :cond_0
-    new-instance v0, LB9/t0;
+    new-instance v0, LC9/m0;
 
     .line 21
     .line 22
-    invoke-direct {v0, p2}, LEe/c;-><init>(LCe/d;)V
+    invoke-direct {v0, p2}, LGe/c;-><init>(LEe/e;)V
 
     .line 23
     .line 24
     .line 25
     :goto_0
-    iget-object p2, v0, LB9/t0;->b:Ljava/lang/Object;
+    iget-object p2, v0, LC9/m0;->b:Ljava/lang/Object;
 
     .line 26
     .line 27
-    sget-object v1, LDe/a;->a:LDe/a;
+    sget-object v1, LFe/a;->a:LFe/a;
 
     .line 28
     .line 29
-    iget v2, v0, LB9/t0;->c:I
+    iget v2, v0, LC9/m0;->c:I
 
     .line 30
     .line 31
@@ -459,7 +459,7 @@
     const/4 v4, 0x1
 
     .line 33
-    sget-object v5, Lye/A;->a:Lye/A;
+    sget-object v5, LAe/C;->a:LAe/C;
 
     .line 34
     .line 35
@@ -475,7 +475,7 @@
 
     .line 40
     .line 41
-    invoke-static {p2}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p2}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 42
     .line 43
@@ -501,11 +501,11 @@
 
     .line 53
     :cond_2
-    iget-object p0, v0, LB9/t0;->a:Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;
+    iget-object p0, v0, LC9/m0;->a:Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;
 
     .line 54
     .line 55
-    invoke-static {p2}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p2}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 56
     .line 57
@@ -514,12 +514,12 @@
 
     .line 59
     :cond_3
-    invoke-static {p2}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p2}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 60
     .line 61
     .line 62
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->r()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->p()LZ9/Z;
 
     .line 63
     .line 64
@@ -527,19 +527,19 @@
     move-result-object p2
 
     .line 66
-    iget-object p2, p2, LX9/Z;->J:Lhf/Z;
+    iget-object p2, p2, LZ9/Z;->J:Lkf/Z;
 
     .line 67
     .line 68
-    iput-object p0, v0, LB9/t0;->a:Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;
+    iput-object p0, v0, LC9/m0;->a:Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;
 
     .line 69
     .line 70
-    iput v4, v0, LB9/t0;->c:I
+    iput v4, v0, LC9/m0;->c:I
 
     .line 71
     .line 72
-    invoke-virtual {p2, p1, v0}, Lhf/Z;->b(Ljava/lang/Object;LCe/d;)Ljava/lang/Object;
+    invoke-virtual {p2, p1, v0}, Lkf/Z;->b(Ljava/lang/Object;LEe/e;)Ljava/lang/Object;
 
     .line 73
     .line 74
@@ -553,7 +553,7 @@
     .line 78
     :cond_4
     :goto_1
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->t()LX9/D;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->q()LZ9/D;
 
     .line 79
     .line 80
@@ -561,7 +561,7 @@
     move-result-object p0
 
     .line 82
-    iget-object p0, p0, LX9/D;->h:Lhf/Z;
+    iget-object p0, p0, LZ9/D;->h:Lkf/Z;
 
     .line 83
     .line 84
@@ -572,15 +572,15 @@
     const/4 p2, 0x0
 
     .line 87
-    iput-object p2, v0, LB9/t0;->a:Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;
+    iput-object p2, v0, LC9/m0;->a:Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;
 
     .line 88
     .line 89
-    iput v3, v0, LB9/t0;->c:I
+    iput v3, v0, LC9/m0;->c:I
 
     .line 90
     .line 91
-    invoke-virtual {p0, p1, v0}, Lhf/Z;->b(Ljava/lang/Object;LCe/d;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, v0}, Lkf/Z;->b(Ljava/lang/Object;LEe/e;)Ljava/lang/Object;
 
     .line 92
     .line 93
@@ -603,7 +603,7 @@
     .locals 5
 
     .line 1
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->t()LX9/D;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->q()LZ9/D;
 
     .line 2
     .line 3
@@ -611,7 +611,7 @@
     move-result-object v0
 
     .line 5
-    iget v0, v0, LX9/D;->c:F
+    iget v0, v0, LZ9/D;->c:F
 
     .line 6
     .line 7
@@ -649,7 +649,7 @@
 
     .line 24
     .line 25
-    invoke-static {v2, v1}, Lrb/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v1}, Ltb/a;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 26
     .line 27
@@ -701,7 +701,7 @@
 
     .line 48
     .line 49
-    invoke-static {p1, v3}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v3}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 50
     .line 51
@@ -710,7 +710,7 @@
 
     .line 53
     .line 54
-    invoke-virtual {p1}, Lcom/remote/app/ui/activity/ScreenActivity;->d0()LWa/a;
+    invoke-virtual {p1}, Lcom/remote/app/ui/activity/ScreenActivity;->d0()LYa/a;
 
     .line 55
     .line 56
@@ -718,11 +718,11 @@
     move-result-object p1
 
     .line 58
-    check-cast p1, LU3/l;
+    check-cast p1, Lio/sentry/internal/debugmeta/c;
 
     .line 59
     .line 60
-    invoke-virtual {p1}, LU3/l;->l()F
+    invoke-virtual {p1}, Lio/sentry/internal/debugmeta/c;->q()F
 
     .line 61
     .line 62
@@ -756,7 +756,7 @@
     move-result-object v3
 
     .line 78
-    invoke-static {v2, v3}, Lrb/a;->b(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v3}, Ltb/a;->b(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 79
     .line 80
@@ -795,7 +795,7 @@
 
     .line 95
     :cond_3
-    sget-object p1, Lgc/a;->a:LZf/d;
+    sget-object p1, Lic/a;->a:Lbg/d;
 
     .line 96
     .line 97
@@ -812,12 +812,12 @@
     .line 102
     .line 103
     .line 104
-    invoke-virtual {p1, v3}, LZf/d;->d(Ljava/lang/Object;)V
+    invoke-virtual {p1, v3}, Lbg/d;->d(Ljava/lang/Object;)V
 
     .line 105
     .line 106
     .line 107
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->t()LX9/D;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->q()LZ9/D;
 
     .line 108
     .line 109
@@ -825,14 +825,14 @@
     move-result-object p1
 
     .line 111
-    iget v1, p1, LX9/D;->c:F
+    iget v1, p1, LZ9/D;->c:F
 
     .line 112
     .line 113
     add-float/2addr v1, v0
 
     .line 114
-    iput v1, p1, LX9/D;->c:F
+    iput v1, p1, LZ9/D;->c:F
 
     .line 115
     .line 116
@@ -862,7 +862,7 @@
     move-result-object p1
 
     .line 130
-    invoke-static {v2, p1}, Lrb/a;->e(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, p1}, Ltb/a;->e(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 131
     .line 132
@@ -874,7 +874,7 @@
     .locals 9
 
     .line 1
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->r()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->p()LZ9/Z;
 
     .line 2
     .line 3
@@ -882,11 +882,11 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, LX9/Z;->J:Lhf/Z;
+    iget-object v0, v0, LZ9/Z;->J:Lkf/Z;
 
     .line 6
     .line 7
-    invoke-virtual {v0}, Lhf/Z;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, Lkf/Z;->getValue()Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -894,15 +894,15 @@
     move-result-object v0
 
     .line 11
-    check-cast v0, Llb/f;
+    check-cast v0, Lnb/f;
 
     .line 12
     .line 13
-    sget-object v1, Llb/a;->a:Llb/a;
+    sget-object v1, Lnb/a;->a:Lnb/a;
 
     .line 14
     .line 15
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 16
     .line 17
@@ -922,11 +922,11 @@
     .line 23
     .line 24
     :cond_0
-    sget-object v1, Llb/c;->a:Llb/c;
+    sget-object v1, Lnb/c;->a:Lnb/c;
 
     .line 25
     .line 26
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 27
     .line 28
@@ -961,7 +961,7 @@
 
     .line 42
     .line 43
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->r()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->p()LZ9/Z;
 
     .line 44
     .line 45
@@ -969,7 +969,7 @@
     move-result-object v0
 
     .line 47
-    iget-object v0, v0, LX9/Z;->I:Landroidx/lifecycle/F;
+    iget-object v0, v0, LZ9/Z;->I:Landroidx/lifecycle/F;
 
     .line 48
     .line 49
@@ -1005,7 +1005,7 @@
 
     .line 64
     :cond_1
-    sget-object v0, Lha/s;->a:Lye/p;
+    sget-object v0, Lja/q;->a:LAe/q;
 
     .line 65
     .line 66
@@ -1017,12 +1017,12 @@
     move-result-object v0
 
     .line 70
-    invoke-static {v0, v6}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v6}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 71
     .line 72
     .line 73
-    invoke-static {v0}, Lha/s;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Lja/q;->b(Landroid/content/Context;)Z
 
     .line 74
     .line 75
@@ -1038,12 +1038,12 @@
     move-result-object v1
 
     .line 81
-    invoke-static {v1, v5}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v5}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 82
     .line 83
     .line 84
-    invoke-static {v1}, Lha/s;->j(Landroid/app/Activity;)Landroid/util/Size;
+    invoke-static {v1}, Lja/q;->j(Landroid/app/Activity;)Landroid/util/Size;
 
     .line 85
     .line 86
@@ -1083,7 +1083,7 @@
 
     .line 103
     .line 104
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m()LCc/c;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->l()LEc/c;
 
     .line 105
     .line 106
@@ -1091,11 +1091,11 @@
     move-result-object v2
 
     .line 108
-    iget-object v2, v2, LCc/c;->f:LCc/d;
+    iget-object v2, v2, LEc/c;->f:LEc/d;
 
     .line 109
     .line 110
-    iget-object v2, v2, LCc/d;->b:Landroidx/constraintlayout/widget/ConstraintLayout;
+    iget-object v2, v2, LEc/d;->b:Landroidx/constraintlayout/widget/ConstraintLayout;
 
     .line 111
     .line 112
@@ -1149,12 +1149,12 @@
     move-result-object v0
 
     .line 135
-    invoke-static {v0, v4}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 136
     .line 137
     .line 138
-    invoke-static {v0, v3}, Lm5/e;->C(Landroid/content/res/Resources;I)I
+    invoke-static {v0, v3}, LD5/a;->B(Landroid/content/res/Resources;I)I
 
     .line 139
     .line 140
@@ -1209,11 +1209,11 @@
     .line 161
     .line 162
     :cond_5
-    sget-object v1, Llb/d;->a:Llb/d;
+    sget-object v1, Lnb/d;->a:Lnb/d;
 
     .line 163
     .line 164
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 165
     .line 166
@@ -1225,11 +1225,11 @@
 
     .line 169
     .line 170
-    sget-object v1, Llb/b;->a:Llb/b;
+    sget-object v1, Lnb/b;->a:Lnb/b;
 
     .line 171
     .line 172
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 173
     .line 174
@@ -1245,7 +1245,7 @@
 
     .line 179
     :cond_6
-    new-instance v0, LK4/a;
+    new-instance v0, LAe/g;
 
     .line 180
     .line 181
@@ -1259,7 +1259,7 @@
     .line 185
     :cond_7
     :goto_2
-    sget-object v0, Lha/s;->a:Lye/p;
+    sget-object v0, Lja/q;->a:LAe/q;
 
     .line 186
     .line 187
@@ -1271,12 +1271,12 @@
     move-result-object v0
 
     .line 191
-    invoke-static {v0, v6}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v6}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 192
     .line 193
     .line 194
-    invoke-static {v0}, Lha/s;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Lja/q;->b(Landroid/content/Context;)Z
 
     .line 195
     .line 196
@@ -1292,12 +1292,12 @@
     move-result-object v1
 
     .line 202
-    invoke-static {v1, v5}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v5}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 203
     .line 204
     .line 205
-    invoke-static {v1}, Lha/s;->j(Landroid/app/Activity;)Landroid/util/Size;
+    invoke-static {v1}, Lja/q;->j(Landroid/app/Activity;)Landroid/util/Size;
 
     .line 206
     .line 207
@@ -1313,7 +1313,7 @@
     move-result v1
 
     .line 213
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m()LCc/c;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->l()LEc/c;
 
     .line 214
     .line 215
@@ -1321,11 +1321,11 @@
     move-result-object v5
 
     .line 217
-    iget-object v5, v5, LCc/c;->f:LCc/d;
+    iget-object v5, v5, LEc/c;->f:LEc/d;
 
     .line 218
     .line 219
-    iget-object v5, v5, LCc/d;->b:Landroidx/constraintlayout/widget/ConstraintLayout;
+    iget-object v5, v5, LEc/d;->b:Landroidx/constraintlayout/widget/ConstraintLayout;
 
     .line 220
     .line 221
@@ -1426,12 +1426,12 @@
     move-result-object v2
 
     .line 266
-    invoke-static {v2, v4}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 267
     .line 268
     .line 269
-    invoke-static {v2, v3}, Lm5/e;->C(Landroid/content/res/Resources;I)I
+    invoke-static {v2, v3}, LD5/a;->B(Landroid/content/res/Resources;I)I
 
     .line 270
     .line 271
@@ -1476,7 +1476,7 @@
 
     .line 288
     .line 289
-    invoke-static {v7}, Lm5/e;->E(I)I
+    invoke-static {v7}, LD5/a;->D(I)I
 
     .line 290
     .line 291
@@ -1487,7 +1487,7 @@
     sub-int/2addr v0, v5
 
     .line 294
-    invoke-static {v2}, Lm5/e;->E(I)I
+    invoke-static {v2}, LD5/a;->D(I)I
 
     .line 295
     .line 296
@@ -1548,7 +1548,7 @@
 
     .line 319
     .line 320
-    invoke-static {v2, v0, v1}, Lt5/a;->v(III)I
+    invoke-static {v2, v0, v1}, Lw7/c;->n(III)I
 
     .line 321
     .line 322
@@ -1557,7 +1557,7 @@
 
     .line 324
     :goto_6
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m()LCc/c;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->l()LEc/c;
 
     .line 325
     .line 326
@@ -1565,7 +1565,7 @@
     move-result-object v1
 
     .line 328
-    iget-object v1, v1, LCc/c;->e:Landroidx/viewpager2/widget/ViewPager2;
+    iget-object v1, v1, LEc/c;->e:Landroidx/viewpager2/widget/ViewPager2;
 
     .line 329
     .line 330
@@ -1593,7 +1593,7 @@
     move-result-object v0
 
     .line 342
-    iget-object v3, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->q:Lhf/Z;
+    iget-object v3, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->q:Lkf/Z;
 
     .line 343
     .line 344
@@ -1605,7 +1605,7 @@
     const/4 v4, 0x0
 
     .line 348
-    invoke-virtual {v3, v4, v0}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {v3, v4, v0}, Lkf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 349
     .line 350
@@ -1635,7 +1635,7 @@
     throw v0
 .end method
 
-.method public final i()Ljava/lang/String;
+.method public final h()Ljava/lang/String;
     .locals 1
 
     .line 1
@@ -1646,11 +1646,11 @@
     return-object v0
 .end method
 
-.method public final m()LCc/c;
+.method public final l()LEc/c;
     .locals 2
 
     .line 1
-    sget-object v0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->s:[LVe/e;
+    sget-object v0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->s:[LXe/e;
 
     .line 2
     .line 3
@@ -1661,11 +1661,11 @@
 
     .line 5
     .line 6
-    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->h:LI7/g;
+    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->h:Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v1, p0, v0}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
+    invoke-virtual {v1, p0, v0}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
 
     .line 9
     .line 10
@@ -1673,11 +1673,156 @@
     move-result-object v0
 
     .line 12
-    check-cast v0, LCc/c;
+    check-cast v0, LEc/c;
 
     .line 13
     .line 14
     return-object v0
+.end method
+
+.method public final n()I
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-nez v0, :cond_0
+
+    .line 6
+    .line 7
+    goto :goto_0
+
+    .line 8
+    :cond_0
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->p()LZ9/Z;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    iget-object v0, v0, LZ9/Z;->J:Lkf/Z;
+
+    .line 13
+    .line 14
+    invoke-virtual {v0}, Lkf/Z;->getValue()Ljava/lang/Object;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v0
+
+    .line 18
+    check-cast v0, Lnb/f;
+
+    .line 19
+    .line 20
+    sget-object v1, Lnb/a;->a:Lnb/a;
+
+    .line 21
+    .line 22
+    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v0
+
+    .line 26
+    if-nez v0, :cond_1
+
+    .line 27
+    .line 28
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->l()LEc/c;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+
+    .line 32
+    iget-object v0, v0, LEc/c;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
+
+    .line 33
+    .line 34
+    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v0
+
+    .line 38
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->l()LEc/c;
+
+    .line 39
+    .line 40
+    .line 41
+    move-result-object v1
+
+    .line 42
+    iget-object v1, v1, LEc/c;->f:LEc/d;
+
+    .line 43
+    .line 44
+    iget-object v1, v1, LEc/d;->b:Landroidx/constraintlayout/widget/ConstraintLayout;
+
+    .line 45
+    .line 46
+    invoke-virtual {v1}, Landroid/view/View;->getHeight()I
+
+    .line 47
+    .line 48
+    .line 49
+    move-result v1
+
+    .line 50
+    iget-object v2, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->q:Lkf/Z;
+
+    .line 51
+    .line 52
+    invoke-virtual {v2}, Lkf/Z;->getValue()Ljava/lang/Object;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object v2
+
+    .line 56
+    check-cast v2, Ljava/lang/Number;
+
+    .line 57
+    .line 58
+    invoke-virtual {v2}, Ljava/lang/Number;->intValue()I
+
+    .line 59
+    .line 60
+    .line 61
+    move-result v2
+
+    .line 62
+    add-int/2addr v2, v1
+
+    .line 63
+    sub-int/2addr v0, v2
+
+    .line 64
+    return v0
+
+    .line 65
+    :cond_1
+    :goto_0
+    const/4 v0, 0x0
+
+    .line 66
+    return v0
 .end method
 
 .method public final onCreate(Landroid/os/Bundle;)V
@@ -1710,11 +1855,11 @@
 
     .line 14
     .line 15
-    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m:LB9/q0;
+    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m:LC9/j0;
 
     .line 16
     .line 17
-    invoke-static {v1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
     .line 19
@@ -1734,7 +1879,7 @@
     const/4 v2, 0x1
 
     .line 27
-    invoke-direct {v0, v1, v2}, Landroidx/fragment/app/N;-><init>(LM3/w;Z)V
+    invoke-direct {v0, v1, v2}, Landroidx/fragment/app/N;-><init>(Lag/a;Z)V
 
     .line 28
     .line 29
@@ -1755,12 +1900,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m()LCc/c;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->l()LEc/c;
 
     .line 7
     .line 8
@@ -1768,7 +1913,7 @@
     move-result-object p1
 
     .line 10
-    iget-object p1, p1, LCc/c;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
+    iget-object p1, p1, LEc/c;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
 
     .line 11
     .line 12
@@ -1776,7 +1921,7 @@
 
     .line 13
     .line 14
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -1801,11 +1946,11 @@
     move-result-object v0
 
     .line 8
-    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m:LB9/q0;
+    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m:LC9/j0;
 
     .line 9
     .line 10
-    invoke-virtual {v0, v1}, Landroidx/fragment/app/e0;->j0(LM3/w;)V
+    invoke-virtual {v0, v1}, Landroidx/fragment/app/e0;->j0(Lag/a;)V
 
     .line 11
     .line 12
@@ -1822,16 +1967,16 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lgc/a;->a:LZf/d;
+    sget-object v0, Lic/a;->a:Lbg/d;
 
     .line 5
     .line 6
-    invoke-virtual {v0, p0}, LZf/d;->l(Ljava/lang/Object;)V
+    invoke-virtual {v0, p0}, Lbg/d;->l(Ljava/lang/Object;)V
 
     .line 7
     .line 8
     .line 9
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->r()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->p()LZ9/Z;
 
     .line 10
     .line 11
@@ -1839,7 +1984,7 @@
     move-result-object v0
 
     .line 13
-    iget-object v0, v0, LX9/Z;->J:Lhf/Z;
+    iget-object v0, v0, LZ9/Z;->J:Lkf/Z;
 
     .line 14
     .line 15
@@ -1851,11 +1996,11 @@
     const/4 v1, 0x0
 
     .line 19
-    sget-object v2, Llb/a;->a:Llb/a;
+    sget-object v2, Lnb/a;->a:Lnb/a;
 
     .line 20
     .line 21
-    invoke-virtual {v0, v1, v2}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {v0, v1, v2}, Lkf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 22
     .line 23
@@ -1865,7 +2010,7 @@
 
 .method public final onLastClickSurface(LS8/k;)V
     .locals 1
-    .annotation runtime LZf/k;
+    .annotation runtime Lbg/k;
     .end annotation
 
     .line 1
@@ -1873,7 +2018,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1889,9 +2034,9 @@
     return-void
 .end method
 
-.method public final onSoftKeyboardControl(Lfc/b;)V
+.method public final onSoftKeyboardControl(Lhc/b;)V
     .locals 3
-    .annotation runtime LZf/k;
+    .annotation runtime Lbg/k;
     .end annotation
 
     .line 1
@@ -1899,12 +2044,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-boolean v0, p1, Lfc/b;->a:Z
+    iget-boolean v0, p1, Lhc/b;->a:Z
 
     .line 7
     .line 8
@@ -1912,11 +2057,11 @@
 
     .line 9
     .line 10
-    iget-object p1, p1, Lfc/b;->b:Ljava/lang/String;
+    iget-object p1, p1, Lhc/b;->b:Ljava/lang/String;
 
     .line 11
     .line 12
-    new-instance v0, LOc/p;
+    new-instance v0, LQc/q;
 
     .line 13
     .line 14
@@ -1969,21 +2114,21 @@
     .line 35
     .line 36
     :cond_1
-    invoke-direct {v0, v1, p1}, LOc/p;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v1, p1}, LQc/q;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 37
     .line 38
     .line 39
-    invoke-virtual {v0}, LOc/l;->a()V
+    invoke-virtual {v0}, LQc/m;->a()V
 
     .line 40
     .line 41
     .line 42
-    sget-object p1, Llb/c;->a:Llb/c;
+    sget-object p1, Lnb/c;->a:Lnb/c;
 
     .line 43
     .line 44
-    invoke-virtual {p0, p1}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->y(Llb/f;)V
+    invoke-virtual {p0, p1}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->y(Lnb/f;)V
 
     .line 45
     .line 46
@@ -1992,11 +2137,11 @@
 
     .line 48
     :cond_2
-    sget-object p1, Llb/a;->a:Llb/a;
+    sget-object p1, Lnb/a;->a:Lnb/a;
 
     .line 49
     .line 50
-    invoke-virtual {p0, p1}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->y(Llb/f;)V
+    invoke-virtual {p0, p1}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->y(Lnb/f;)V
 
     .line 51
     .line 52
@@ -2004,9 +2149,9 @@
     return-void
 .end method
 
-.method public final onSoftKeyboardToggle(Lfc/c;)V
+.method public final onSoftKeyboardToggle(Lhc/c;)V
     .locals 2
-    .annotation runtime LZf/k;
+    .annotation runtime Lbg/k;
     .end annotation
 
     .line 1
@@ -2014,12 +2159,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->r()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->p()LZ9/Z;
 
     .line 7
     .line 8
@@ -2027,11 +2172,11 @@
     move-result-object p1
 
     .line 10
-    iget-object p1, p1, LX9/Z;->J:Lhf/Z;
+    iget-object p1, p1, LZ9/Z;->J:Lkf/Z;
 
     .line 11
     .line 12
-    invoke-virtual {p1}, Lhf/Z;->getValue()Ljava/lang/Object;
+    invoke-virtual {p1}, Lkf/Z;->getValue()Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -2039,11 +2184,11 @@
     move-result-object p1
 
     .line 16
-    sget-object v0, Llb/a;->a:Llb/a;
+    sget-object v0, Lnb/a;->a:Lnb/a;
 
     .line 17
     .line 18
-    invoke-static {p1, v0}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1, v0}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 19
     .line 20
@@ -2055,7 +2200,7 @@
 
     .line 23
     .line 24
-    new-instance p1, LOc/p;
+    new-instance p1, LQc/q;
 
     .line 25
     .line 26
@@ -2103,21 +2248,21 @@
 
     .line 45
     .line 46
-    invoke-direct {p1, v0, v1}, LOc/p;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p1, v0, v1}, LQc/q;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 47
     .line 48
     .line 49
-    invoke-virtual {p1}, LOc/l;->a()V
+    invoke-virtual {p1}, LQc/m;->a()V
 
     .line 50
     .line 51
     .line 52
-    sget-object p1, Llb/c;->a:Llb/c;
+    sget-object p1, Lnb/c;->a:Lnb/c;
 
     .line 53
     .line 54
-    invoke-virtual {p0, p1}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->y(Llb/f;)V
+    invoke-virtual {p0, p1}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->y(Lnb/f;)V
 
     .line 55
     .line 56
@@ -2126,7 +2271,7 @@
 
     .line 58
     :cond_1
-    invoke-virtual {p0, v0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->y(Llb/f;)V
+    invoke-virtual {p0, v0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->y(Lnb/f;)V
 
     .line 59
     .line 60
@@ -2142,7 +2287,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -2176,7 +2321,7 @@
 
     .line 20
     .line 21
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 22
     .line 23
@@ -2242,7 +2387,7 @@
 
     .line 51
     .line 52
-    invoke-virtual {v0}, Landroidx/fragment/app/DialogFragment;->i()V
+    invoke-virtual {v0}, Landroidx/fragment/app/DialogFragment;->h()V
 
     .line 53
     .line 54
@@ -2251,7 +2396,7 @@
 
     .line 56
     :cond_2
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m()LCc/c;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->l()LEc/c;
 
     .line 57
     .line 58
@@ -2259,19 +2404,19 @@
     move-result-object p1
 
     .line 60
-    iget-object p2, p1, LCc/c;->c:Lcom/remote/screen_keyboard/ui/view/InvisibleEditText;
+    iget-object p2, p1, LEc/c;->c:Lcom/remote/screen_keyboard/ui/view/InvisibleEditText;
 
     .line 61
     .line 62
-    iget-object v1, p1, LCc/c;->e:Landroidx/viewpager2/widget/ViewPager2;
+    iget-object v1, p1, LEc/c;->e:Landroidx/viewpager2/widget/ViewPager2;
 
     .line 63
     .line 64
-    iget-object v2, p1, LCc/c;->f:LCc/d;
+    iget-object v2, p1, LEc/c;->f:LEc/d;
 
     .line 65
     .line 66
-    iget-object v3, v2, LCc/d;->f:Ljava/lang/Object;
+    iget-object v3, v2, LEc/d;->f:Ljava/lang/Object;
 
     .line 67
     .line 68
@@ -2284,7 +2429,7 @@
     .line 71
     .line 72
     .line 73
-    iget-object p2, p1, LCc/c;->c:Lcom/remote/screen_keyboard/ui/view/InvisibleEditText;
+    iget-object p2, p1, LEc/c;->c:Lcom/remote/screen_keyboard/ui/view/InvisibleEditText;
 
     .line 74
     .line 75
@@ -2304,7 +2449,7 @@
 
     .line 82
     .line 83
-    sget-object v5, Lha/s;->a:Lye/p;
+    sget-object v5, Lja/q;->a:LAe/q;
 
     .line 84
     .line 85
@@ -2320,12 +2465,12 @@
 
     .line 90
     .line 91
-    invoke-static {v5, v6}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v6}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 92
     .line 93
     .line 94
-    invoke-static {v5}, Lha/s;->i(Landroid/content/Context;)I
+    invoke-static {v5}, Lja/q;->i(Landroid/content/Context;)I
 
     .line 95
     .line 96
@@ -2342,28 +2487,28 @@
     .line 101
     .line 102
     .line 103
-    new-instance v4, LA9/a;
+    new-instance v4, LA9/b;
 
     .line 104
     .line 105
-    const/4 v5, 0x5
+    const/4 v5, 0x6
 
     .line 106
-    invoke-direct {v4, v5, p0}, LA9/a;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v4, v5, p0}, LA9/b;-><init>(ILjava/lang/Object;)V
 
     .line 107
     .line 108
     .line 109
-    invoke-virtual {p2, v4}, Lcom/remote/screen_keyboard/ui/view/InvisibleEditText;->setOnCommitTextListener(LNe/f;)V
+    invoke-virtual {p2, v4}, Lcom/remote/screen_keyboard/ui/view/InvisibleEditText;->setOnCommitTextListener(LPe/f;)V
 
     .line 110
     .line 111
     .line 112
-    new-instance p2, LB9/j0;
+    new-instance p2, LC9/e0;
 
     .line 113
     .line 114
-    invoke-direct {p2, p0}, LB9/j0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;)V
+    invoke-direct {p2, p0}, LC9/e0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;)V
 
     .line 115
     .line 116
@@ -2430,7 +2575,7 @@
 
     .line 146
     :cond_4
-    iget-object p2, v2, LCc/d;->c:Ljava/lang/Object;
+    iget-object p2, v2, LEc/d;->c:Ljava/lang/Object;
 
     .line 147
     .line 148
@@ -2438,24 +2583,24 @@
 
     .line 149
     .line 150
-    new-instance v5, LB9/d0;
+    new-instance v5, LC9/Y;
 
     .line 151
     .line 152
     const/4 v6, 0x1
 
     .line 153
-    invoke-direct {v5, p0, v6}, LB9/d0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
+    invoke-direct {v5, p0, v6}, LC9/Y;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
 
     .line 154
     .line 155
     .line 156
-    invoke-static {p2, v5}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p2, v5}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 157
     .line 158
     .line 159
-    iget-object p2, v2, LCc/d;->e:Ljava/lang/Object;
+    iget-object p2, v2, LEc/d;->e:Ljava/lang/Object;
 
     .line 160
     .line 161
@@ -2463,24 +2608,24 @@
 
     .line 162
     .line 163
-    new-instance v5, LB9/d0;
+    new-instance v5, LC9/Y;
 
     .line 164
     .line 165
     const/4 v7, 0x2
 
     .line 166
-    invoke-direct {v5, p0, v7}, LB9/d0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
+    invoke-direct {v5, p0, v7}, LC9/Y;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
 
     .line 167
     .line 168
     .line 169
-    invoke-static {p2, v5}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p2, v5}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 170
     .line 171
     .line 172
-    iget-object p2, v2, LCc/d;->d:Ljava/lang/Object;
+    iget-object p2, v2, LEc/d;->d:Ljava/lang/Object;
 
     .line 173
     .line 174
@@ -2488,19 +2633,19 @@
 
     .line 175
     .line 176
-    new-instance v2, LB9/d0;
+    new-instance v2, LC9/Y;
 
     .line 177
     .line 178
     const/4 v5, 0x3
 
     .line 179
-    invoke-direct {v2, p0, v5}, LB9/d0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
+    invoke-direct {v2, p0, v5}, LC9/Y;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
 
     .line 180
     .line 181
     .line 182
-    invoke-static {p2, v2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p2, v2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 183
     .line 184
@@ -2515,11 +2660,11 @@
     .line 189
     .line 190
     .line 191
-    new-instance p2, LB9/n0;
+    new-instance p2, LC9/i0;
 
     .line 192
     .line 193
-    invoke-direct {p2, p0, v4}, LB9/n0;-><init>(Lcom/remote/provider/BlinkFragment;I)V
+    invoke-direct {p2, p0, v4}, LC9/i0;-><init>(Lcom/remote/provider/BlinkFragment;I)V
 
     .line 194
     .line 195
@@ -2573,16 +2718,16 @@
 
     .line 219
     .line 220
-    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p2, v6}, LN6/f;-><init>(I)V
 
     .line 221
     .line 222
     .line 223
-    sget-object v2, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v2, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 224
     .line 225
-    invoke-static {v1, p2}, Lv2/H;->m(Landroid/view/View;Lv2/r;)V
+    invoke-static {v1, p2}, Lv2/F;->m(Landroid/view/View;Lv2/q;)V
 
     .line 226
     .line 227
@@ -2596,7 +2741,7 @@
 
     .line 231
     .line 232
-    invoke-direct {v2, v7, p0}, LB/C;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v5, p0}, LB/C;-><init>(ILjava/lang/Object;)V
 
     .line 233
     .line 234
@@ -2611,11 +2756,11 @@
     .line 239
     .line 240
     .line 241
-    iget-object p2, p1, LCc/c;->d:LCc/e;
+    iget-object p2, p1, LEc/c;->d:LEc/e;
 
     .line 242
     .line 243
-    iget-object p2, p2, LCc/e;->d:Landroid/view/View;
+    iget-object p2, p2, LEc/e;->d:Landroid/view/View;
 
     .line 244
     .line 245
@@ -2623,28 +2768,28 @@
 
     .line 246
     .line 247
-    new-instance v1, LA0/E;
+    new-instance v1, LA0/D;
 
     .line 248
     .line 249
-    const/4 v2, 0x6
+    const/4 v2, 0x7
 
     .line 250
-    invoke-direct {v1, v2, p1}, LA0/E;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p1}, LA0/D;-><init>(ILjava/lang/Object;)V
 
     .line 251
     .line 252
     .line 253
-    invoke-static {p2, v1}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p2, v1}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 254
     .line 255
     .line 256
-    iget-object p1, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->n:Lye/p;
+    iget-object p1, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->n:LAe/q;
 
     .line 257
     .line 258
-    invoke-virtual {p1}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {p1}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 259
     .line 260
@@ -2652,20 +2797,20 @@
     move-result-object p1
 
     .line 262
-    check-cast p1, Lha/n;
+    check-cast p1, Lja/n;
 
     .line 263
     .line 264
-    new-instance p2, LB9/d0;
+    new-instance p2, LC9/Y;
 
     .line 265
     .line 266
-    invoke-direct {p2, p0, v4}, LB9/d0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
+    invoke-direct {p2, p0, v4}, LC9/Y;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;I)V
 
     .line 267
     .line 268
     .line 269
-    iput-object p2, p1, Lha/n;->e:LNe/d;
+    iput-object p2, p1, Lja/n;->e:LPe/d;
 
     .line 270
     .line 271
@@ -2681,21 +2826,21 @@
 
     .line 276
     .line 277
-    const/16 v2, 0x14
+    const/16 v2, 0x1b
 
     .line 278
     .line 279
-    invoke-direct {v1, p1, p0, v0, v2}, LA0/d;-><init>(Ljava/lang/Object;Ljava/lang/Object;LCe/d;I)V
+    invoke-direct {v1, p1, p0, v0, v2}, LA0/d;-><init>(Ljava/lang/Object;Ljava/lang/Object;LEe/e;I)V
 
     .line 280
     .line 281
     .line 282
-    invoke-static {p2, v1}, Lhe/c;->I(Lef/B;LNe/f;)Lef/z0;
+    invoke-static {p2, v1}, Lm5/d;->X(Lgf/B;LPe/f;)Lgf/z0;
 
     .line 283
     .line 284
     .line 285
-    iget-object p1, p1, Lha/n;->c:Lhf/X;
+    iget-object p1, p1, Lja/n;->c:Lkf/X;
 
     .line 286
     .line 287
@@ -2703,35 +2848,35 @@
 
     .line 288
     .line 289
-    const/16 v1, 0x13
+    const/16 v1, 0x1a
 
     .line 290
     .line 291
-    invoke-direct {p2, p0, p1, v0, v1}, LA0/d;-><init>(Ljava/lang/Object;Ljava/lang/Object;LCe/d;I)V
+    invoke-direct {p2, p0, p1, v0, v1}, LA0/d;-><init>(Ljava/lang/Object;Ljava/lang/Object;LEe/e;I)V
 
     .line 292
     .line 293
     .line 294
-    invoke-static {p0, p2}, Lm5/b;->P(Landroidx/lifecycle/v;LNe/f;)Lef/z0;
+    invoke-static {p0, p2}, Lp4/g;->H(Landroidx/lifecycle/v;LPe/f;)Lgf/z0;
 
     .line 295
     .line 296
     .line 297
-    new-instance p1, LB9/h0;
+    new-instance p1, LC9/c0;
 
     .line 298
     .line 299
-    invoke-direct {p1, p0, v0, v5}, LB9/h0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;LCe/d;I)V
+    invoke-direct {p1, p0, v0, v5}, LC9/c0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;LEe/e;I)V
 
     .line 300
     .line 301
     .line 302
-    invoke-static {p0, p1}, Lm5/b;->P(Landroidx/lifecycle/v;LNe/f;)Lef/z0;
+    invoke-static {p0, p1}, Lp4/g;->H(Landroidx/lifecycle/v;LPe/f;)Lgf/z0;
 
     .line 303
     .line 304
     .line 305
-    sget-object p1, Lgc/a;->a:LZf/d;
+    sget-object p1, Lic/a;->a:Lbg/d;
 
     .line 306
     .line 307
@@ -2739,40 +2884,40 @@
 
     .line 308
     .line 309
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 310
     .line 311
     .line 312
-    invoke-static {p1, p0}, LB/e;->D(LZf/d;Ljava/lang/Object;)V
+    invoke-static {p1, p0}, Lp4/g;->D(Lbg/d;Ljava/lang/Object;)V
 
     .line 313
     .line 314
     .line 315
-    new-instance p1, LB9/h0;
+    new-instance p1, LC9/c0;
 
     .line 316
     .line 317
-    invoke-direct {p1, p0, v0, v6}, LB9/h0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;LCe/d;I)V
+    invoke-direct {p1, p0, v0, v6}, LC9/c0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;LEe/e;I)V
 
     .line 318
     .line 319
     .line 320
-    invoke-static {p0, p1}, Lm5/b;->P(Landroidx/lifecycle/v;LNe/f;)Lef/z0;
+    invoke-static {p0, p1}, Lp4/g;->H(Landroidx/lifecycle/v;LPe/f;)Lgf/z0;
 
     .line 321
     .line 322
     .line 323
-    new-instance p1, LB9/h0;
+    new-instance p1, LC9/c0;
 
     .line 324
     .line 325
-    invoke-direct {p1, p0, v0, v7}, LB9/h0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;LCe/d;I)V
+    invoke-direct {p1, p0, v0, v7}, LC9/c0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;LEe/e;I)V
 
     .line 326
     .line 327
     .line 328
-    invoke-static {p0, p1}, Lm5/b;->P(Landroidx/lifecycle/v;LNe/f;)Lef/z0;
+    invoke-static {p0, p1}, Lp4/g;->H(Landroidx/lifecycle/v;LPe/f;)Lgf/z0;
 
     .line 329
     .line 330
@@ -2789,7 +2934,7 @@
 
     .line 336
     .line 337
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 338
     .line 339
@@ -2802,16 +2947,16 @@
     move-result-object p1
 
     .line 344
-    new-instance p2, LB9/h0;
+    new-instance p2, LC9/c0;
 
     .line 345
     .line 346
-    invoke-direct {p2, p0, v0, v4}, LB9/h0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;LCe/d;I)V
+    invoke-direct {p2, p0, v0, v4}, LC9/c0;-><init>(Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;LEe/e;I)V
 
     .line 347
     .line 348
     .line 349
-    invoke-static {p1, p2}, Lhe/c;->I(Lef/B;LNe/f;)Lef/z0;
+    invoke-static {p1, p2}, Lm5/d;->X(Lgf/B;LPe/f;)Lgf/z0;
 
     .line 350
     .line 351
@@ -2836,152 +2981,7 @@
     throw p1
 .end method
 
-.method public final q()I
-    .locals 3
-
-    .line 1
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->isAdded()Z
-
-    .line 2
-    .line 3
-    .line 4
-    move-result v0
-
-    .line 5
-    if-nez v0, :cond_0
-
-    .line 6
-    .line 7
-    goto :goto_0
-
-    .line 8
-    :cond_0
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->r()LX9/Z;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v0
-
-    .line 12
-    iget-object v0, v0, LX9/Z;->J:Lhf/Z;
-
-    .line 13
-    .line 14
-    invoke-virtual {v0}, Lhf/Z;->getValue()Ljava/lang/Object;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object v0
-
-    .line 18
-    check-cast v0, Llb/f;
-
-    .line 19
-    .line 20
-    sget-object v1, Llb/a;->a:Llb/a;
-
-    .line 21
-    .line 22
-    invoke-virtual {v0, v1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
-
-    .line 23
-    .line 24
-    .line 25
-    move-result v0
-
-    .line 26
-    if-nez v0, :cond_1
-
-    .line 27
-    .line 28
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m()LCc/c;
-
-    .line 29
-    .line 30
-    .line 31
-    move-result-object v0
-
-    .line 32
-    iget-object v0, v0, LCc/c;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
-
-    .line 33
-    .line 34
-    invoke-virtual {v0}, Landroid/view/View;->getHeight()I
-
-    .line 35
-    .line 36
-    .line 37
-    move-result v0
-
-    .line 38
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m()LCc/c;
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-object v1
-
-    .line 42
-    iget-object v1, v1, LCc/c;->f:LCc/d;
-
-    .line 43
-    .line 44
-    iget-object v1, v1, LCc/d;->b:Landroidx/constraintlayout/widget/ConstraintLayout;
-
-    .line 45
-    .line 46
-    invoke-virtual {v1}, Landroid/view/View;->getHeight()I
-
-    .line 47
-    .line 48
-    .line 49
-    move-result v1
-
-    .line 50
-    iget-object v2, p0, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->q:Lhf/Z;
-
-    .line 51
-    .line 52
-    invoke-virtual {v2}, Lhf/Z;->getValue()Ljava/lang/Object;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object v2
-
-    .line 56
-    check-cast v2, Ljava/lang/Number;
-
-    .line 57
-    .line 58
-    invoke-virtual {v2}, Ljava/lang/Number;->intValue()I
-
-    .line 59
-    .line 60
-    .line 61
-    move-result v2
-
-    .line 62
-    add-int/2addr v2, v1
-
-    .line 63
-    sub-int/2addr v0, v2
-
-    .line 64
-    return v0
-
-    .line 65
-    :cond_1
-    :goto_0
-    const/4 v0, 0x0
-
-    .line 66
-    return v0
-.end method
-
-.method public final r()LX9/Z;
+.method public final p()LZ9/Z;
     .locals 1
 
     .line 1
@@ -2989,7 +2989,7 @@
 
     .line 2
     .line 3
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -2997,14 +2997,14 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LX9/Z;
+    check-cast v0, LZ9/Z;
 
     .line 8
     .line 9
     return-object v0
 .end method
 
-.method public final t()LX9/D;
+.method public final q()LZ9/D;
     .locals 1
 
     .line 1
@@ -3012,7 +3012,7 @@
 
     .line 2
     .line 3
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -3020,14 +3020,14 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LX9/D;
+    check-cast v0, LZ9/D;
 
     .line 8
     .line 9
     return-object v0
 .end method
 
-.method public final u(Ljava/util/List;)V
+.method public final s(Ljava/util/List;)V
     .locals 2
 
     .line 1
@@ -3088,7 +3088,7 @@
 
     .line 27
     .line 28
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 29
     .line 30
@@ -3109,7 +3109,7 @@
 
     .line 38
     :cond_1
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->r()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->p()LZ9/Z;
 
     .line 39
     .line 40
@@ -3117,7 +3117,7 @@
     move-result-object v1
 
     .line 42
-    invoke-virtual {v1, v0}, LX9/Z;->O0(Ljava/lang/String;)V
+    invoke-virtual {v1, v0}, LZ9/Z;->O0(Ljava/lang/String;)V
 
     .line 43
     .line 44
@@ -3130,7 +3130,7 @@
     return-void
 .end method
 
-.method public final v(Ljava/lang/String;Z)V
+.method public final t(Ljava/lang/String;Z)V
     .locals 1
 
     .line 1
@@ -3138,7 +3138,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -3167,7 +3167,7 @@
     return-void
 .end method
 
-.method public final y(Llb/f;)V
+.method public final y(Lnb/f;)V
     .locals 4
 
     .line 1
@@ -3183,7 +3183,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 8
     .line 9
@@ -3203,16 +3203,16 @@
     const/4 v2, 0x0
 
     .line 17
-    const/16 v3, 0x15
+    const/16 v3, 0x1c
 
     .line 18
     .line 19
-    invoke-direct {v1, p0, p1, v2, v3}, LA0/d;-><init>(Ljava/lang/Object;Ljava/lang/Object;LCe/d;I)V
+    invoke-direct {v1, p0, p1, v2, v3}, LA0/d;-><init>(Ljava/lang/Object;Ljava/lang/Object;LEe/e;I)V
 
     .line 20
     .line 21
     .line 22
-    invoke-static {v0, v1}, Lhe/c;->I(Lef/B;LNe/f;)Lef/z0;
+    invoke-static {v0, v1}, Lm5/d;->X(Lgf/B;LPe/f;)Lgf/z0;
 
     .line 23
     .line 24
@@ -3224,7 +3224,7 @@
     .locals 7
 
     .line 1
-    invoke-static {p1}, LXe/o;->v0(Ljava/lang/CharSequence;)Z
+    invoke-static {p1}, LZe/n;->M0(Ljava/lang/CharSequence;)Z
 
     .line 2
     .line 3
@@ -3240,7 +3240,7 @@
 
     .line 8
     :cond_0
-    new-instance v5, LOe/r;
+    new-instance v5, LQe/r;
 
     .line 9
     .line 10
@@ -3249,7 +3249,7 @@
     .line 11
     .line 12
     .line 13
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m()LCc/c;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->l()LEc/c;
 
     .line 14
     .line 15
@@ -3257,11 +3257,11 @@
     move-result-object v0
 
     .line 17
-    iget-object v0, v0, LCc/c;->d:LCc/e;
+    iget-object v0, v0, LEc/c;->d:LEc/e;
 
     .line 18
     .line 19
-    iget-object v0, v0, LCc/e;->b:Landroid/view/View;
+    iget-object v0, v0, LEc/e;->b:Landroid/view/View;
 
     .line 20
     .line 21
@@ -3274,7 +3274,7 @@
     .line 24
     .line 25
     .line 26
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m()LCc/c;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->l()LEc/c;
 
     .line 27
     .line 28
@@ -3282,11 +3282,11 @@
     move-result-object p1
 
     .line 30
-    iget-object p1, p1, LCc/c;->d:LCc/e;
+    iget-object p1, p1, LEc/c;->d:LEc/e;
 
     .line 31
     .line 32
-    iget-object p1, p1, LCc/e;->d:Landroid/view/View;
+    iget-object p1, p1, LEc/e;->d:Landroid/view/View;
 
     .line 33
     .line 34
@@ -3315,7 +3315,7 @@
     .line 43
     .line 44
     .line 45
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->m()LCc/c;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->l()LEc/c;
 
     .line 46
     .line 47
@@ -3323,11 +3323,11 @@
     move-result-object p1
 
     .line 49
-    iget-object p1, p1, LCc/c;->d:LCc/e;
+    iget-object p1, p1, LEc/c;->d:LEc/e;
 
     .line 50
     .line 51
-    iget-object p1, p1, LCc/e;->c:Landroid/view/View;
+    iget-object p1, p1, LEc/e;->c:Landroid/view/View;
 
     .line 52
     .line 53
@@ -3341,11 +3341,11 @@
     const/4 p1, 0x1
 
     .line 57
-    iput-boolean p1, v5, LOe/r;->a:Z
+    iput-boolean p1, v5, LQe/r;->a:Z
 
     .line 58
     .line 59
-    invoke-static {v3}, Lba/n;->A(Landroid/view/View;)V
+    invoke-static {v3}, Lda/o;->A(Landroid/view/View;)V
 
     .line 60
     .line 61
@@ -3373,7 +3373,7 @@
     .line 73
     .line 74
     .line 75
-    new-instance v1, LB9/b0;
+    new-instance v1, LC9/W;
 
     .line 76
     .line 77
@@ -3386,7 +3386,7 @@
     move v6, p2
 
     .line 80
-    invoke-direct/range {v1 .. v6}, LB9/b0;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Z)V
+    invoke-direct/range {v1 .. v6}, LC9/W;-><init>(ILjava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Z)V
 
     .line 81
     .line 82

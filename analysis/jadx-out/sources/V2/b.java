@@ -1,27 +1,27 @@
 package V2;
 
-import Oe.k;
+import Qe.k;
 import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final LinkedHashMap f14399a = new LinkedHashMap();
+    public final LinkedHashMap f14023a = new LinkedHashMap();
 
     public final boolean equals(Object obj) {
         if (obj instanceof b) {
-            return k.a(this.f14399a, ((b) obj).f14399a);
+            return k.a(this.f14023a, ((b) obj).f14023a);
         }
         return false;
     }
 
     public final int hashCode() {
-        return this.f14399a.hashCode();
+        return this.f14023a.hashCode();
     }
 
     public final String toString() {
-        return "CreationExtras(extras=" + this.f14399a + ')';
+        return "CreationExtras(extras=" + this.f14023a + ')';
     }
 }

@@ -1,27 +1,27 @@
 .class public final synthetic LK9/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/f;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lm9/p;
+.field public final synthetic b:Lh9/H;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lm9/p;I)V
+.method public synthetic constructor <init>(Lh9/H;II)V
     .locals 0
 
     .line 1
-    iput p2, p0, LK9/g;->a:I
+    iput p3, p0, LK9/g;->a:I
 
     .line 2
     .line 3
-    iput-object p1, p0, LK9/g;->b:Lm9/p;
+    iput-object p1, p0, LK9/g;->b:Lh9/H;
 
     .line 4
     .line 5
@@ -35,195 +35,214 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
     iget v0, p0, LK9/g;->a:I
 
     .line 2
     .line 3
-    check-cast p1, LN1/c;
+    check-cast p1, LF0/q;
 
     .line 4
     .line 5
-    packed-switch v0, :pswitch_data_0
+    check-cast p2, Ljava/lang/Integer;
 
     .line 6
     .line 7
-    .line 8
-    const-string v0, "$this$offset"
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 8
     .line 9
     .line 10
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    packed-switch v0, :pswitch_data_0
 
     .line 11
     .line 12
     .line 13
-    iget-object p1, p0, LK9/g;->b:Lm9/p;
+    const/4 p2, 0x1
 
     .line 14
-    .line 15
-    iget-object v0, p1, Lm9/p;->a:LRa/i;
+    invoke-static {p2}, LF0/b;->t(I)I
 
+    .line 15
     .line 16
     .line 17
-    iget v0, v0, LRa/i;->a:F
+    move-result p2
 
     .line 18
-    .line 19
-    invoke-static {v0}, LQe/b;->y(F)I
+    iget-object v0, p0, LK9/g;->b:Lh9/H;
 
+    .line 19
     .line 20
+    invoke-static {v0, p1, p2}, LSe/b;->a(Lh9/H;LF0/q;I)V
+
     .line 21
     .line 22
-    move-result v0
-
     .line 23
-    iget-object p1, p1, Lm9/p;->a:LRa/i;
+    :goto_0
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 24
     .line 25
-    iget p1, p1, LRa/i;->b:F
+    return-object p1
 
     .line 26
+    :pswitch_0
+    const/4 p2, 0x1
+
     .line 27
-    invoke-static {p1}, LQe/b;->y(F)I
+    invoke-static {p2}, LF0/b;->t(I)I
 
     .line 28
     .line 29
     .line 30
-    move-result p1
+    move-result p2
 
     .line 31
-    int-to-long v0, v0
+    iget-object v0, p0, LK9/g;->b:Lh9/H;
 
     .line 32
-    const/16 v2, 0x20
-
     .line 33
+    invoke-static {v0, p1, p2}, LQf/d;->d(Lh9/H;LF0/q;I)V
+
     .line 34
-    shl-long/2addr v0, v2
-
     .line 35
-    int-to-long v2, p1
-
     .line 36
-    const-wide v4, 0xffffffffL
+    goto :goto_0
 
     .line 37
+    :pswitch_1
+    const/4 p2, 0x1
+
     .line 38
+    invoke-static {p2}, LF0/b;->t(I)I
+
     .line 39
     .line 40
     .line 41
-    and-long/2addr v2, v4
+    move-result p2
 
     .line 42
-    or-long/2addr v0, v2
+    iget-object v0, p0, LK9/g;->b:Lh9/H;
 
     .line 43
-    new-instance p1, LN1/j;
-
     .line 44
-    .line 45
-    invoke-direct {p1, v0, v1}, LN1/j;-><init>(J)V
+    invoke-static {v0, p1, p2}, LM3/u;->g(Lh9/H;LF0/q;I)V
 
+    .line 45
     .line 46
     .line 47
+    goto :goto_0
+
     .line 48
-    return-object p1
+    :pswitch_2
+    const/4 p2, 0x1
 
     .line 49
-    :pswitch_0
-    const-string v0, "$this$offset"
+    invoke-static {p2}, LF0/b;->t(I)I
 
     .line 50
     .line 51
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 52
+    move-result p2
+
     .line 53
+    iget-object v0, p0, LK9/g;->b:Lh9/H;
+
     .line 54
-    iget-object p1, p0, LK9/g;->b:Lm9/p;
-
     .line 55
-    .line 56
-    iget-object v0, p1, Lm9/p;->a:LRa/i;
+    invoke-static {v0, p1, p2}, LF/h;->e(Lh9/H;LF0/q;I)V
 
+    .line 56
     .line 57
     .line 58
-    iget v0, v0, LRa/i;->a:F
+    goto :goto_0
 
     .line 59
+    :pswitch_3
+    const/4 p2, 0x1
+
     .line 60
-    invoke-static {v0}, LQe/b;->y(F)I
+    invoke-static {p2}, LF0/b;->t(I)I
 
     .line 61
     .line 62
     .line 63
-    move-result v0
+    move-result p2
 
     .line 64
-    iget-object p1, p1, Lm9/p;->a:LRa/i;
+    iget-object v0, p0, LK9/g;->b:Lh9/H;
 
     .line 65
     .line 66
-    iget p1, p1, LRa/i;->b:F
+    invoke-static {v0, p1, p2}, LD5/h;->c(Lh9/H;LF0/q;I)V
 
     .line 67
     .line 68
-    invoke-static {p1}, LQe/b;->y(F)I
-
     .line 69
+    goto :goto_0
+
     .line 70
+    :pswitch_4
+    const/4 p2, 0x1
+
     .line 71
-    move-result p1
+    invoke-static {p2}, LF0/b;->t(I)I
 
     .line 72
-    int-to-long v0, v0
-
     .line 73
-    const/16 v2, 0x20
-
     .line 74
+    move-result p2
+
     .line 75
-    shl-long/2addr v0, v2
+    iget-object v0, p0, LK9/g;->b:Lh9/H;
 
     .line 76
-    int-to-long v2, p1
-
     .line 77
-    const-wide v4, 0xffffffffL
+    invoke-static {v0, p1, p2}, LD5/a;->f(Lh9/H;LF0/q;I)V
 
     .line 78
     .line 79
     .line 80
+    goto :goto_0
+
     .line 81
+    :pswitch_5
+    const/4 p2, 0x1
+
     .line 82
-    and-long/2addr v2, v4
+    invoke-static {p2}, LF0/b;->t(I)I
 
     .line 83
-    or-long/2addr v0, v2
-
     .line 84
-    new-instance p1, LN1/j;
-
     .line 85
+    move-result p2
+
     .line 86
-    invoke-direct {p1, v0, v1}, LN1/j;-><init>(J)V
+    iget-object v0, p0, LK9/g;->b:Lh9/H;
 
     .line 87
     .line 88
-    .line 89
-    return-object p1
+    invoke-static {v0, p1, p2}, Lt5/a;->a(Lh9/H;LF0/q;I)V
 
+    .line 89
     .line 90
+    .line 91
+    goto :goto_0
+
+    .line 92
     nop
 
-    .line 91
+    .line 93
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

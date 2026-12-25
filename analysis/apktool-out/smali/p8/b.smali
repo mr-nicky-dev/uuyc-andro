@@ -1,6 +1,6 @@
 .class public final Lp8/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/concurrent/Callable;
@@ -13,11 +13,11 @@
 # instance fields
 .field public a:Lp8/c;
 
-.field public b:LU7/e;
+.field public b:Lbg/i;
 
-.field public c:Lj8/c;
+.field public c:Lm8/b;
 
-.field public d:LGf/p;
+.field public d:LIf/p;
 
 .field public e:Ljava/lang/String;
 
@@ -75,15 +75,15 @@
 
     .line 6
     .line 7
-    iput-object v0, p0, Lp8/b;->b:LU7/e;
+    iput-object v0, p0, Lp8/b;->b:Lbg/i;
 
     .line 8
     .line 9
-    iput-object v0, p0, Lp8/b;->c:Lj8/c;
+    iput-object v0, p0, Lp8/b;->c:Lm8/b;
 
     .line 10
     .line 11
-    iput-object v0, p0, Lp8/b;->d:LGf/p;
+    iput-object v0, p0, Lp8/b;->d:LIf/p;
 
     .line 12
     .line 13
@@ -131,7 +131,7 @@
 
     .line 14
     .line 15
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 16
     .line 17
@@ -268,7 +268,7 @@
     move-result-object v0
 
     .line 92
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 93
     .line 94
@@ -299,19 +299,19 @@
     .line 107
     .line 108
     .line 109
-    new-instance v0, LGf/p;
+    new-instance v0, LIf/p;
 
     .line 110
     .line 111
     const/4 v7, 0x1
 
     .line 112
-    invoke-direct {v0, v7}, LGf/p;-><init>(I)V
+    invoke-direct {v0, v7}, LIf/p;-><init>(I)V
 
     .line 113
     .line 114
     .line 115
-    iput-object v0, p0, Lp8/b;->d:LGf/p;
+    iput-object v0, p0, Lp8/b;->d:LIf/p;
 
     .line 116
     .line 117
@@ -331,7 +331,7 @@
 
     .line 124
     .line 125
-    iget-object v0, p0, Lp8/b;->d:LGf/p;
+    iget-object v0, p0, Lp8/b;->d:LIf/p;
 
     .line 126
     .line 127
@@ -339,7 +339,7 @@
 
     .line 128
     .line 129
-    iput-object v7, v0, LGf/p;->b:Ljava/lang/String;
+    iput-object v7, v0, LIf/p;->b:Ljava/lang/String;
 
     .line 130
     .line 131
@@ -355,11 +355,11 @@
 
     .line 135
     .line 136
-    iget-object v7, p0, Lp8/b;->d:LGf/p;
+    iget-object v7, p0, Lp8/b;->d:LIf/p;
 
     .line 137
     .line 138
-    iput v0, v7, LGf/p;->c:I
+    iput v0, v7, LIf/p;->c:I
 
     .line 139
     .line 140
@@ -372,16 +372,16 @@
 
     .line 143
     .line 144
-    iget-object v7, p0, Lp8/b;->d:LGf/p;
+    iget-object v7, p0, Lp8/b;->d:LIf/p;
 
     .line 145
     .line 146
-    iput-object v0, v7, LGf/p;->e:Ljava/lang/Object;
+    iput-object v0, v7, LIf/p;->e:Ljava/lang/Object;
 
     .line 147
     .line 148
     :cond_2
-    iget-object v0, p0, Lp8/b;->b:LU7/e;
+    iget-object v0, p0, Lp8/b;->b:Lbg/i;
 
     .line 149
     .line 150
@@ -389,16 +389,16 @@
 
     .line 151
     .line 152
-    iget-object v7, p0, Lp8/b;->d:LGf/p;
+    iget-object v7, p0, Lp8/b;->d:LIf/p;
 
     .line 153
     .line 154
-    iput-object v0, v7, LGf/p;->f:Ljava/lang/Object;
+    iput-object v0, v7, LIf/p;->f:Ljava/lang/Object;
 
     .line 155
     .line 156
     :cond_3
-    iget-object v0, p0, Lp8/b;->c:Lj8/c;
+    iget-object v0, p0, Lp8/b;->c:Lm8/b;
 
     .line 157
     .line 158
@@ -406,11 +406,11 @@
 
     .line 159
     .line 160
-    iget-object v7, p0, Lp8/b;->d:LGf/p;
+    iget-object v7, p0, Lp8/b;->d:LIf/p;
 
     .line 161
     .line 162
-    iput-object v0, v7, LGf/p;->g:Ljava/lang/Object;
+    iput-object v0, v7, LIf/p;->g:Ljava/lang/Object;
 
     .line 163
     .line 164
@@ -431,7 +431,7 @@
 
     .line 171
     .line 172
-    iget-object v0, p0, Lp8/b;->d:LGf/p;
+    iget-object v0, p0, Lp8/b;->d:LIf/p;
 
     .line 173
     .line 174
@@ -439,12 +439,12 @@
 
     .line 175
     .line 176
-    iput-object v7, v0, LGf/p;->d:Ljava/lang/String;
+    iput-object v7, v0, LIf/p;->d:Ljava/lang/String;
 
     .line 177
     .line 178
     :cond_5
-    iget-object v0, p0, Lp8/b;->d:LGf/p;
+    iget-object v0, p0, Lp8/b;->d:LIf/p;
 
     .line 179
     .line 180
@@ -550,7 +550,7 @@
     .line 236
     .line 237
     .line 238
-    iget v8, v0, LGf/p;->c:I
+    iget v8, v0, LIf/p;->c:I
 
     .line 239
     .line 240
@@ -568,7 +568,7 @@
     .line 246
     .line 247
     .line 248
-    iget-object v8, v0, LGf/p;->d:Ljava/lang/String;
+    iget-object v8, v0, LIf/p;->d:Ljava/lang/String;
 
     .line 249
     .line 250
@@ -585,12 +585,12 @@
     move-result-object v7
 
     .line 257
-    invoke-static {v7}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v7}, LF/h;->z(Ljava/lang/String;)V
 
     .line 258
     .line 259
     .line 260
-    iget v7, v0, LGf/p;->c:I
+    iget v7, v0, LIf/p;->c:I
 
     .line 261
     .line 262
@@ -602,12 +602,12 @@
 
     .line 265
     .line 266
-    invoke-static {v7}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v7}, LF/h;->z(Ljava/lang/String;)V
 
     .line 267
     .line 268
     .line 269
-    invoke-virtual/range {v0 .. v6}, LGf/p;->b(ILjava/lang/String;IIII)I
+    invoke-virtual/range {v0 .. v6}, LIf/p;->b(ILjava/lang/String;IIII)I
 
     .line 270
     .line 271
@@ -632,7 +632,7 @@
     .line 279
     .line 280
     .line 281
-    iget v8, v0, LGf/p;->c:I
+    iget v8, v0, LIf/p;->c:I
 
     .line 282
     .line 283
@@ -649,12 +649,12 @@
     move-result-object v7
 
     .line 290
-    invoke-static {v7}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v7}, LF/h;->z(Ljava/lang/String;)V
 
     .line 291
     .line 292
     .line 293
-    iget-object v7, v0, LGf/p;->i:Ljava/lang/Object;
+    iget-object v7, v0, LIf/p;->i:Ljava/lang/Object;
 
     .line 294
     .line 295
@@ -686,7 +686,7 @@
 
     .line 308
     .line 309
-    sget-object v1, Lt8/b;->b:Lt8/b;
+    sget-object v1, Lt8/b;->c:Lt8/b;
 
     .line 310
     .line 311
@@ -702,7 +702,7 @@
 
     .line 316
     :try_start_0
-    sget-object v2, Lt8/b;->b:Lt8/b;
+    sget-object v2, Lt8/b;->c:Lt8/b;
 
     .line 317
     .line 318
@@ -714,7 +714,7 @@
 
     .line 321
     .line 322
-    invoke-static {v2}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v2}, LF/h;->z(Ljava/lang/String;)V
 
     .line 323
     .line 324
@@ -723,150 +723,153 @@
 
     .line 326
     .line 327
-    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
-
-    .line 328
-    .line 329
-    .line 330
     const/4 v3, 0x0
 
+    .line 328
+    invoke-direct {v2, v3}, Lt8/b;-><init>(I)V
+
+    .line 329
+    .line 330
     .line 331
-    iput-object v3, v2, Lt8/b;->a:Ljava/lang/Object;
+    const/4 v3, 0x0
 
     .line 332
-    .line 333
-    sput-object v2, Lt8/b;->b:Lt8/b;
+    iput-object v3, v2, Lt8/b;->b:Ljava/lang/Object;
 
+    .line 333
     .line 334
+    sput-object v2, Lt8/b;->c:Lt8/b;
+
     .line 335
+    .line 336
     goto :goto_0
 
-    .line 336
+    .line 337
     :catchall_0
     move-exception v0
 
-    .line 337
+    .line 338
     goto :goto_1
 
-    .line 338
+    .line 339
     :cond_7
     :goto_0
     monitor-exit v1
 
-    .line 339
+    .line 340
     goto :goto_2
 
-    .line 340
+    .line 341
     :goto_1
     monitor-exit v1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 341
+    .line 342
     throw v0
 
-    .line 342
+    .line 343
     :cond_8
     :goto_2
-    sget-object v1, Lt8/b;->b:Lt8/b;
+    sget-object v1, Lt8/b;->c:Lt8/b;
 
-    .line 343
     .line 344
-    iget-object v2, v1, Lt8/b;->a:Ljava/lang/Object;
-
     .line 345
+    iget-object v2, v1, Lt8/b;->b:Ljava/lang/Object;
+
     .line 346
+    .line 347
     check-cast v2, Ljava/util/Timer;
 
-    .line 347
     .line 348
+    .line 349
     if-nez v2, :cond_9
 
-    .line 349
     .line 350
+    .line 351
     const-string v2, "ThreadPoolManager [getTimer] new Timer"
 
-    .line 351
     .line 352
-    invoke-static {v2}, Li1/c;->B(Ljava/lang/String;)V
-
     .line 353
+    invoke-static {v2}, LF/h;->z(Ljava/lang/String;)V
+
     .line 354
     .line 355
+    .line 356
     new-instance v2, Ljava/util/Timer;
 
-    .line 356
     .line 357
+    .line 358
     invoke-direct {v2}, Ljava/util/Timer;-><init>()V
 
-    .line 358
     .line 359
     .line 360
-    iput-object v2, v1, Lt8/b;->a:Ljava/lang/Object;
-
     .line 361
-    .line 362
-    :cond_9
-    iget-object v1, v1, Lt8/b;->a:Ljava/lang/Object;
+    iput-object v2, v1, Lt8/b;->b:Ljava/lang/Object;
 
+    .line 362
     .line 363
+    :cond_9
+    iget-object v1, v1, Lt8/b;->b:Ljava/lang/Object;
+
     .line 364
+    .line 365
     move-object v2, v1
 
-    .line 365
+    .line 366
     check-cast v2, Ljava/util/Timer;
 
-    .line 366
     .line 367
-    iget-object v1, v0, LGf/p;->i:Ljava/lang/Object;
-
     .line 368
+    iget-object v1, v0, LIf/p;->i:Ljava/lang/Object;
+
     .line 369
+    .line 370
     move-object v3, v1
 
-    .line 370
+    .line 371
     check-cast v3, Lp8/a;
 
-    .line 371
     .line 372
+    .line 373
     const/4 v1, 0x0
 
-    .line 373
+    .line 374
     int-to-long v4, v1
 
-    .line 374
-    iget v0, v0, LGf/p;->c:I
-
     .line 375
+    iget v0, v0, LIf/p;->c:I
+
     .line 376
+    .line 377
     const v6, 0xea60
 
-    .line 377
     .line 378
     .line 379
+    .line 380
     mul-int/2addr v0, v6
 
-    .line 380
+    .line 381
     int-to-long v6, v0
 
-    .line 381
+    .line 382
     invoke-virtual/range {v2 .. v7}, Ljava/util/Timer;->schedule(Ljava/util/TimerTask;JJ)V
 
-    .line 382
     .line 383
     .line 384
+    .line 385
     move v0, v1
 
-    .line 385
+    .line 386
     :goto_3
     invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
-    .line 386
     .line 387
     .line 388
+    .line 389
     move-result-object v0
 
-    .line 389
+    .line 390
     return-object v0
 .end method
 

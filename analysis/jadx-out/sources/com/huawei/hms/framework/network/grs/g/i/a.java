@@ -12,22 +12,22 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f25923a = "a";
+    private static final String f25155a = "a";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static d f25924b;
+    private static d f25156b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final Object f25925c = new Object();
+    private static final Object f25157c = new Object();
 
     public static synchronized d a(Context context) {
-        synchronized (f25925c) {
-            d dVar = f25924b;
+        synchronized (f25157c) {
+            d dVar = f25156b;
             if (dVar != null) {
                 return dVar;
             }
@@ -41,19 +41,19 @@ public class a {
                 JSONArray jSONArray = jSONObject.getJSONArray("grs_base_url");
                 if (jSONArray != null && jSONArray.length() > 0) {
                     arrayList = new ArrayList();
-                    for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                        arrayList.add(jSONArray.get(i10).toString());
+                    for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                        arrayList.add(jSONArray.get(i7).toString());
                     }
                 }
                 d dVar2 = new d();
-                f25924b = dVar2;
+                f25156b = dVar2;
                 dVar2.a(arrayList);
-                f25924b.a(jSONObject.getString("grs_query_endpoint_2.0"));
-                f25924b.a(jSONObject.getInt("grs_query_timeout"));
+                f25156b.a(jSONObject.getString("grs_query_endpoint_2.0"));
+                f25156b.a(jSONObject.getInt("grs_query_timeout"));
             } catch (JSONException e5) {
-                Logger.w(f25923a, "getGrsServerBean catch JSONException: %s", StringUtils.anonymizeMessage(e5.getMessage()));
+                Logger.w(f25155a, "getGrsServerBean catch JSONException: %s", StringUtils.anonymizeMessage(e5.getMessage()));
             }
-            return f25924b;
+            return f25156b;
         }
     }
 }

@@ -1,21 +1,21 @@
 package com.xiaomi.push;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class hs {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static aj f31539a = new aj(true, 20);
+    private static aj f30757a = new aj(true, 20);
 
     public static void a(Runnable runnable) {
-        f31539a.a(new ht(runnable));
+        f30757a.a(new ht(runnable));
     }
 
     public static void a(aj.b bVar) {
-        f31539a.a(bVar);
+        f30757a.a(bVar);
     }
 
     public static void a(aj.b bVar, long j) {
-        f31539a.a(bVar, j);
+        f30757a.a(bVar, j);
     }
 }

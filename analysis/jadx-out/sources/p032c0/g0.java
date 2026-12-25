@@ -1,32 +1,32 @@
 package p032c0;
 
-import F0.A;
-import F0.C0449m;
-import F0.C0457q;
+import android.widget.Magnifier;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class g0 {
+public class g0 implements e0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final A f22094a = new A(new f0(0));
+    public final Magnifier f21378a;
 
-    public static final C1464i a(C0457q c0457q) {
-        c0457q.Y(282942128);
-        C1465j c1465j = (C1465j) c0457q.j(f22094a);
-        if (c1465j == null) {
-            c0457q.p(false);
-            return null;
-        }
-        boolean zF = c0457q.f(c1465j);
-        Object objM = c0457q.M();
-        if (zF || objM == C0449m.f5495a) {
-            Object c1464i = new C1464i(c1465j.f22108a, c1465j.f22109b, c1465j.f22110c, c1465j.f22111d);
-            c0457q.i0(c1464i);
-            objM = c1464i;
-        }
-        C1464i c1464i2 = (C1464i) objM;
-        c0457q.p(false);
-        return c1464i2;
+    public g0(Magnifier magnifier) {
+        this.f21378a = magnifier;
+    }
+
+    @Override // p032c0.e0
+    public void a(long j, long j10) {
+        this.f21378a.show(Float.intBitsToFloat((int) (j >> 32)), Float.intBitsToFloat((int) (j & 4294967295L)));
+    }
+
+    public final void b() {
+        this.f21378a.dismiss();
+    }
+
+    public final long c() {
+        return (((long) this.f21378a.getHeight()) & 4294967295L) | (((long) this.f21378a.getWidth()) << 32);
+    }
+
+    public final void d() {
+        this.f21378a.update();
     }
 }

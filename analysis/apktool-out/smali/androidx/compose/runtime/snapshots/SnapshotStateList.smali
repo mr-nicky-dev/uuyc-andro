@@ -1,13 +1,13 @@
 .class public final Landroidx/compose/runtime/snapshots/SnapshotStateList;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/os/Parcelable;
-.implements LQ0/y;
+.implements LQ0/z;
 .implements Ljava/util/List;
 .implements Ljava/util/RandomAccess;
-.implements LPe/c;
+.implements LRe/c;
 
 
 # annotations
@@ -24,11 +24,11 @@
         ">",
         "Ljava/lang/Object;",
         "Landroid/os/Parcelable;",
-        "LQ0/y;",
+        "LQ0/z;",
         "Ljava/util/List<",
         "TT;>;",
         "Ljava/util/RandomAccess;",
-        "LPe/c;"
+        "LRe/c;"
     }
 .end annotation
 
@@ -47,7 +47,7 @@
 
 
 # instance fields
-.field public a:LQ0/v;
+.field public a:LQ0/w;
 
 
 # direct methods
@@ -55,14 +55,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, LQ0/p;
+    new-instance v0, LQ0/q;
 
     .line 2
     .line 3
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, LQ0/p;-><init>(I)V
+    invoke-direct {v0, v1}, LQ0/q;-><init>(I)V
 
     .line 5
     .line 6
@@ -78,7 +78,7 @@
     .locals 1
 
     .line 8
-    sget-object v0, LJ0/i;->b:LJ0/i;
+    sget-object v0, LJ0/j;->b:LJ0/j;
 
     invoke-direct {p0, v0}, Landroidx/compose/runtime/snapshots/SnapshotStateList;-><init>(LJ0/c;)V
 
@@ -92,18 +92,18 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {}, LQ0/m;->k()LQ0/g;
+    invoke-static {}, LQ0/n;->k()LQ0/g;
 
     move-result-object v0
 
     .line 3
-    new-instance v1, LQ0/v;
+    new-instance v1, LQ0/w;
 
     invoke-virtual {v0}, LQ0/g;->g()J
 
     move-result-wide v2
 
-    invoke-direct {v1, v2, v3, p1}, LQ0/v;-><init>(JLJ0/c;)V
+    invoke-direct {v1, v2, v3, p1}, LQ0/w;-><init>(JLJ0/c;)V
 
     .line 4
     instance-of v0, v0, LQ0/a;
@@ -111,31 +111,31 @@
     if-nez v0, :cond_0
 
     .line 5
-    new-instance v0, LQ0/v;
+    new-instance v0, LQ0/w;
 
     const/4 v2, 0x1
 
     int-to-long v2, v2
 
-    invoke-direct {v0, v2, v3, p1}, LQ0/v;-><init>(JLJ0/c;)V
+    invoke-direct {v0, v2, v3, p1}, LQ0/w;-><init>(JLJ0/c;)V
 
     .line 6
-    iput-object v0, v1, LQ0/A;->b:LQ0/A;
+    iput-object v0, v1, LQ0/B;->b:LQ0/B;
 
     .line 7
     :cond_0
-    iput-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iput-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()LQ0/A;
+.method public final a()LQ0/B;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v0, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 2
     .line 3
@@ -147,32 +147,32 @@
 
     .line 22
     :cond_0
-    sget-object v0, LQ0/q;->a:Ljava/lang/Object;
+    sget-object v0, LQ0/r;->a:Ljava/lang/Object;
 
     .line 23
     monitor-enter v0
 
     .line 24
     :try_start_0
-    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 25
     const-string v2, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>"
 
-    invoke-static {v1, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 26
-    invoke-static {v1}, LQ0/m;->i(LQ0/A;)LQ0/A;
+    invoke-static {v1}, LQ0/n;->i(LQ0/B;)LQ0/B;
 
     move-result-object v1
 
-    check-cast v1, LQ0/v;
+    check-cast v1, LQ0/w;
 
     .line 27
-    iget v2, v1, LQ0/v;->d:I
+    iget v2, v1, LQ0/w;->d:I
 
     .line 28
-    iget-object v1, v1, LQ0/v;->c:LJ0/c;
+    iget-object v1, v1, LQ0/w;->c:LJ0/c;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
@@ -180,7 +180,7 @@
     monitor-exit v0
 
     .line 30
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 31
     invoke-virtual {v1, p1, p2}, LJ0/c;->b(ILjava/lang/Object;)LJ0/c;
@@ -198,36 +198,36 @@
 
     .line 33
     :cond_1
-    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 34
     const-string v3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>"
 
-    invoke-static {v1, v3}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 35
-    sget-object v3, LQ0/m;->c:Ljava/lang/Object;
+    sget-object v3, LQ0/n;->c:Ljava/lang/Object;
 
     .line 36
     monitor-enter v3
 
     .line 37
     :try_start_1
-    invoke-static {}, LQ0/m;->k()LQ0/g;
+    invoke-static {}, LQ0/n;->k()LQ0/g;
 
     move-result-object v4
 
     .line 38
-    invoke-static {v1, p0, v4}, LQ0/m;->w(LQ0/A;LQ0/y;LQ0/g;)LQ0/A;
+    invoke-static {v1, p0, v4}, LQ0/n;->w(LQ0/B;LQ0/z;LQ0/g;)LQ0/B;
 
     move-result-object v1
 
-    check-cast v1, LQ0/v;
+    check-cast v1, LQ0/w;
 
     const/4 v5, 0x1
 
     .line 39
-    invoke-static {v1, v2, v0, v5}, LQ0/q;->b(LQ0/v;ILJ0/c;Z)Z
+    invoke-static {v1, v2, v0, v5}, LQ0/r;->b(LQ0/w;ILJ0/c;Z)Z
 
     move-result v0
     :try_end_1
@@ -237,7 +237,7 @@
     monitor-exit v3
 
     .line 41
-    invoke-static {v4, p0}, LQ0/m;->n(LQ0/g;LQ0/y;)V
+    invoke-static {v4, p0}, LQ0/n;->n(LQ0/g;LQ0/z;)V
 
     if-eqz v0, :cond_0
 
@@ -265,32 +265,32 @@
 
     .line 1
     :cond_0
-    sget-object v0, LQ0/q;->a:Ljava/lang/Object;
+    sget-object v0, LQ0/r;->a:Ljava/lang/Object;
 
     .line 2
     monitor-enter v0
 
     .line 3
     :try_start_0
-    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 4
     const-string v2, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>"
 
-    invoke-static {v1, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 5
-    invoke-static {v1}, LQ0/m;->i(LQ0/A;)LQ0/A;
+    invoke-static {v1}, LQ0/n;->i(LQ0/B;)LQ0/B;
 
     move-result-object v1
 
-    check-cast v1, LQ0/v;
+    check-cast v1, LQ0/w;
 
     .line 6
-    iget v2, v1, LQ0/v;->d:I
+    iget v2, v1, LQ0/w;->d:I
 
     .line 7
-    iget-object v1, v1, LQ0/v;->c:LJ0/c;
+    iget-object v1, v1, LQ0/w;->c:LJ0/c;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
@@ -298,7 +298,7 @@
     monitor-exit v0
 
     .line 9
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 10
     invoke-virtual {v1, p1}, LJ0/c;->f(Ljava/lang/Object;)LJ0/c;
@@ -318,36 +318,36 @@
 
     .line 12
     :cond_1
-    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 13
     const-string v3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>"
 
-    invoke-static {v1, v3}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 14
-    sget-object v3, LQ0/m;->c:Ljava/lang/Object;
+    sget-object v3, LQ0/n;->c:Ljava/lang/Object;
 
     .line 15
     monitor-enter v3
 
     .line 16
     :try_start_1
-    invoke-static {}, LQ0/m;->k()LQ0/g;
+    invoke-static {}, LQ0/n;->k()LQ0/g;
 
     move-result-object v4
 
     .line 17
-    invoke-static {v1, p0, v4}, LQ0/m;->w(LQ0/A;LQ0/y;LQ0/g;)LQ0/A;
+    invoke-static {v1, p0, v4}, LQ0/n;->w(LQ0/B;LQ0/z;LQ0/g;)LQ0/B;
 
     move-result-object v1
 
-    check-cast v1, LQ0/v;
+    check-cast v1, LQ0/w;
 
     const/4 v5, 0x1
 
     .line 18
-    invoke-static {v1, v2, v0, v5}, LQ0/q;->b(LQ0/v;ILJ0/c;Z)Z
+    invoke-static {v1, v2, v0, v5}, LQ0/r;->b(LQ0/w;ILJ0/c;Z)Z
 
     move-result v0
     :try_end_1
@@ -357,7 +357,7 @@
     monitor-exit v3
 
     .line 20
-    invoke-static {v4, p0}, LQ0/m;->n(LQ0/g;LQ0/y;)V
+    invoke-static {v4, p0}, LQ0/n;->n(LQ0/g;LQ0/z;)V
 
     if-eqz v0, :cond_0
 
@@ -389,7 +389,7 @@
 
     invoke-direct {v0, p1, p2, v1}, LD0/A;-><init>(ILjava/lang/Object;I)V
 
-    invoke-static {v0, p0}, LQ0/q;->g(LNe/d;Landroidx/compose/runtime/snapshots/SnapshotStateList;)Z
+    invoke-static {v0, p0}, LQ0/r;->g(LPe/d;Landroidx/compose/runtime/snapshots/SnapshotStateList;)Z
 
     move-result p1
 
@@ -401,32 +401,32 @@
 
     .line 2
     :cond_0
-    sget-object v0, LQ0/q;->a:Ljava/lang/Object;
+    sget-object v0, LQ0/r;->a:Ljava/lang/Object;
 
     .line 3
     monitor-enter v0
 
     .line 4
     :try_start_0
-    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 5
     const-string v2, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>"
 
-    invoke-static {v1, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
-    invoke-static {v1}, LQ0/m;->i(LQ0/A;)LQ0/A;
+    invoke-static {v1}, LQ0/n;->i(LQ0/B;)LQ0/B;
 
     move-result-object v1
 
-    check-cast v1, LQ0/v;
+    check-cast v1, LQ0/w;
 
     .line 7
-    iget v2, v1, LQ0/v;->d:I
+    iget v2, v1, LQ0/w;->d:I
 
     .line 8
-    iget-object v1, v1, LQ0/v;->c:LJ0/c;
+    iget-object v1, v1, LQ0/w;->c:LJ0/c;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
@@ -434,7 +434,7 @@
     monitor-exit v0
 
     .line 10
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 11
     invoke-virtual {v1, p1}, LJ0/c;->h(Ljava/util/Collection;)LJ0/c;
@@ -442,7 +442,7 @@
     move-result-object v0
 
     .line 12
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     move-result v1
 
@@ -454,36 +454,36 @@
 
     .line 13
     :cond_1
-    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 14
     const-string v3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>"
 
-    invoke-static {v1, v3}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
-    sget-object v3, LQ0/m;->c:Ljava/lang/Object;
+    sget-object v3, LQ0/n;->c:Ljava/lang/Object;
 
     .line 16
     monitor-enter v3
 
     .line 17
     :try_start_1
-    invoke-static {}, LQ0/m;->k()LQ0/g;
+    invoke-static {}, LQ0/n;->k()LQ0/g;
 
     move-result-object v4
 
     .line 18
-    invoke-static {v1, p0, v4}, LQ0/m;->w(LQ0/A;LQ0/y;LQ0/g;)LQ0/A;
+    invoke-static {v1, p0, v4}, LQ0/n;->w(LQ0/B;LQ0/z;LQ0/g;)LQ0/B;
 
     move-result-object v1
 
-    check-cast v1, LQ0/v;
+    check-cast v1, LQ0/w;
 
     const/4 v5, 0x1
 
     .line 19
-    invoke-static {v1, v2, v0, v5}, LQ0/q;->b(LQ0/v;ILJ0/c;Z)Z
+    invoke-static {v1, v2, v0, v5}, LQ0/r;->b(LQ0/w;ILJ0/c;Z)Z
 
     move-result v0
     :try_end_1
@@ -493,7 +493,7 @@
     monitor-exit v3
 
     .line 21
-    invoke-static {v4, p0}, LQ0/m;->n(LQ0/g;LQ0/y;)V
+    invoke-static {v4, p0}, LQ0/n;->n(LQ0/g;LQ0/z;)V
 
     if-eqz v0, :cond_0
 
@@ -520,7 +520,7 @@
 
     .line 1
     :cond_0
-    sget-object v0, LQ0/q;->a:Ljava/lang/Object;
+    sget-object v0, LQ0/r;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -528,7 +528,7 @@
 
     .line 4
     :try_start_0
-    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 5
     .line 6
@@ -536,12 +536,12 @@
 
     .line 7
     .line 8
-    invoke-static {v1, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    invoke-static {v1}, LQ0/m;->i(LQ0/A;)LQ0/A;
+    invoke-static {v1}, LQ0/n;->i(LQ0/B;)LQ0/B;
 
     .line 12
     .line 13
@@ -549,15 +549,15 @@
     move-result-object v1
 
     .line 15
-    check-cast v1, LQ0/v;
+    check-cast v1, LQ0/w;
 
     .line 16
     .line 17
-    iget v2, v1, LQ0/v;->d:I
+    iget v2, v1, LQ0/w;->d:I
 
     .line 18
     .line 19
-    iget-object v1, v1, LQ0/v;->c:LJ0/c;
+    iget-object v1, v1, LQ0/w;->c:LJ0/c;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
@@ -566,12 +566,12 @@
     monitor-exit v0
 
     .line 22
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 23
     .line 24
     .line 25
-    invoke-virtual {v1}, LJ0/c;->l()LJ0/f;
+    invoke-virtual {v1}, LJ0/c;->k()LJ0/g;
 
     .line 26
     .line 27
@@ -592,7 +592,7 @@
     .line 34
     .line 35
     .line 36
-    invoke-virtual {v0}, LJ0/f;->f()LJ0/c;
+    invoke-virtual {v0}, LJ0/g;->f()LJ0/c;
 
     .line 37
     .line 38
@@ -600,7 +600,7 @@
     move-result-object v0
 
     .line 40
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 41
     .line 42
@@ -612,7 +612,7 @@
 
     .line 45
     .line 46
-    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 47
     .line 48
@@ -620,12 +620,12 @@
 
     .line 49
     .line 50
-    invoke-static {v1, v3}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 51
     .line 52
     .line 53
-    sget-object v3, LQ0/m;->c:Ljava/lang/Object;
+    sget-object v3, LQ0/n;->c:Ljava/lang/Object;
 
     .line 54
     .line 55
@@ -633,7 +633,7 @@
 
     .line 56
     :try_start_1
-    invoke-static {}, LQ0/m;->k()LQ0/g;
+    invoke-static {}, LQ0/n;->k()LQ0/g;
 
     .line 57
     .line 58
@@ -641,7 +641,7 @@
     move-result-object v4
 
     .line 60
-    invoke-static {v1, p0, v4}, LQ0/m;->w(LQ0/A;LQ0/y;LQ0/g;)LQ0/A;
+    invoke-static {v1, p0, v4}, LQ0/n;->w(LQ0/B;LQ0/z;LQ0/g;)LQ0/B;
 
     .line 61
     .line 62
@@ -649,14 +649,14 @@
     move-result-object v1
 
     .line 64
-    check-cast v1, LQ0/v;
+    check-cast v1, LQ0/w;
 
     .line 65
     .line 66
     const/4 v5, 0x1
 
     .line 67
-    invoke-static {v1, v2, v0, v5}, LQ0/q;->b(LQ0/v;ILJ0/c;Z)Z
+    invoke-static {v1, v2, v0, v5}, LQ0/r;->b(LQ0/w;ILJ0/c;Z)Z
 
     .line 68
     .line 69
@@ -669,7 +669,7 @@
     monitor-exit v3
 
     .line 72
-    invoke-static {v4, p0}, LQ0/m;->n(LQ0/g;LQ0/y;)V
+    invoke-static {v4, p0}, LQ0/n;->n(LQ0/g;LQ0/z;)V
 
     .line 73
     .line 74
@@ -710,7 +710,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v0, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 2
     .line 3
@@ -718,12 +718,12 @@
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
     .line 8
-    sget-object v1, LQ0/m;->c:Ljava/lang/Object;
+    sget-object v1, LQ0/n;->c:Ljava/lang/Object;
 
     .line 9
     .line 10
@@ -731,7 +731,7 @@
 
     .line 11
     :try_start_0
-    invoke-static {}, LQ0/m;->k()LQ0/g;
+    invoke-static {}, LQ0/n;->k()LQ0/g;
 
     .line 12
     .line 13
@@ -739,7 +739,7 @@
     move-result-object v2
 
     .line 15
-    invoke-static {v0, p0, v2}, LQ0/m;->w(LQ0/A;LQ0/y;LQ0/g;)LQ0/A;
+    invoke-static {v0, p0, v2}, LQ0/n;->w(LQ0/B;LQ0/z;LQ0/g;)LQ0/B;
 
     .line 16
     .line 17
@@ -747,11 +747,11 @@
     move-result-object v0
 
     .line 19
-    check-cast v0, LQ0/v;
+    check-cast v0, LQ0/w;
 
     .line 20
     .line 21
-    sget-object v3, LQ0/q;->a:Ljava/lang/Object;
+    sget-object v3, LQ0/r;->a:Ljava/lang/Object;
 
     .line 22
     .line 23
@@ -761,15 +761,15 @@
 
     .line 24
     :try_start_1
-    sget-object v4, LJ0/i;->b:LJ0/i;
+    sget-object v4, LJ0/j;->b:LJ0/j;
 
     .line 25
     .line 26
-    iput-object v4, v0, LQ0/v;->c:LJ0/c;
+    iput-object v4, v0, LQ0/w;->c:LJ0/c;
 
     .line 27
     .line 28
-    iget v4, v0, LQ0/v;->d:I
+    iget v4, v0, LQ0/w;->d:I
 
     .line 29
     .line 30
@@ -777,11 +777,11 @@
 
     .line 31
     .line 32
-    iput v4, v0, LQ0/v;->d:I
+    iput v4, v0, LQ0/w;->d:I
 
     .line 33
     .line 34
-    iget v4, v0, LQ0/v;->e:I
+    iget v4, v0, LQ0/w;->e:I
 
     .line 35
     .line 36
@@ -789,7 +789,7 @@
 
     .line 37
     .line 38
-    iput v4, v0, LQ0/v;->e:I
+    iput v4, v0, LQ0/w;->e:I
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -804,7 +804,7 @@
     monitor-exit v1
 
     .line 42
-    invoke-static {v2, p0}, LQ0/m;->n(LQ0/g;LQ0/y;)V
+    invoke-static {v2, p0}, LQ0/n;->n(LQ0/g;LQ0/z;)V
 
     .line 43
     .line 44
@@ -843,7 +843,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p0}, LQ0/q;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/v;
+    invoke-static {p0}, LQ0/r;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/w;
 
     .line 2
     .line 3
@@ -851,7 +851,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, LQ0/v;->c:LJ0/c;
+    iget-object v0, v0, LQ0/w;->c:LJ0/c;
 
     .line 6
     .line 7
@@ -870,7 +870,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p0}, LQ0/q;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/v;
+    invoke-static {p0}, LQ0/r;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/w;
 
     .line 2
     .line 3
@@ -878,7 +878,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, LQ0/v;->c:LJ0/c;
+    iget-object v0, v0, LQ0/w;->c:LJ0/c;
 
     .line 6
     .line 7
@@ -907,7 +907,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p0}, LQ0/q;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/v;
+    invoke-static {p0}, LQ0/r;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/w;
 
     .line 2
     .line 3
@@ -915,7 +915,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, LQ0/v;->c:LJ0/c;
+    iget-object v0, v0, LQ0/w;->c:LJ0/c;
 
     .line 6
     .line 7
@@ -930,23 +930,23 @@
     return-object p1
 .end method
 
-.method public final h(LQ0/A;)V
+.method public final h(LQ0/B;)V
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v0, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 2
     .line 3
-    iput-object v0, p1, LQ0/A;->b:LQ0/A;
+    iput-object v0, p1, LQ0/B;->b:LQ0/B;
 
     .line 4
     .line 5
-    check-cast p1, LQ0/v;
+    check-cast p1, LQ0/w;
 
     .line 6
     .line 7
-    iput-object p1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iput-object p1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 8
     .line 9
@@ -957,7 +957,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p0}, LQ0/q;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/v;
+    invoke-static {p0}, LQ0/r;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/w;
 
     .line 2
     .line 3
@@ -965,7 +965,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, LQ0/v;->c:LJ0/c;
+    iget-object v0, v0, LQ0/w;->c:LJ0/c;
 
     .line 6
     .line 7
@@ -984,7 +984,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p0}, LQ0/q;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/v;
+    invoke-static {p0}, LQ0/r;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/w;
 
     .line 2
     .line 3
@@ -992,7 +992,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, LQ0/v;->c:LJ0/c;
+    iget-object v0, v0, LQ0/w;->c:LJ0/c;
 
     .line 6
     .line 7
@@ -1026,7 +1026,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p0}, LQ0/q;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/v;
+    invoke-static {p0}, LQ0/r;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/w;
 
     .line 2
     .line 3
@@ -1034,7 +1034,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, LQ0/v;->c:LJ0/c;
+    iget-object v0, v0, LQ0/w;->c:LJ0/c;
 
     .line 6
     .line 7
@@ -1053,11 +1053,11 @@
     .locals 2
 
     .line 1
-    new-instance v0, LAe/a;
+    new-instance v0, LCe/a;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p0, v1}, LAe/a;-><init>(Landroidx/compose/runtime/snapshots/SnapshotStateList;I)V
+    invoke-direct {v0, p0, v1}, LCe/a;-><init>(Landroidx/compose/runtime/snapshots/SnapshotStateList;I)V
 
     return-object v0
 .end method
@@ -1066,9 +1066,9 @@
     .locals 1
 
     .line 2
-    new-instance v0, LAe/a;
+    new-instance v0, LCe/a;
 
-    invoke-direct {v0, p0, p1}, LAe/a;-><init>(Landroidx/compose/runtime/snapshots/SnapshotStateList;I)V
+    invoke-direct {v0, p0, p1}, LCe/a;-><init>(Landroidx/compose/runtime/snapshots/SnapshotStateList;I)V
 
     return-object v0
 .end method
@@ -1083,32 +1083,32 @@
 
     .line 2
     :cond_0
-    sget-object v1, LQ0/q;->a:Ljava/lang/Object;
+    sget-object v1, LQ0/r;->a:Ljava/lang/Object;
 
     .line 3
     monitor-enter v1
 
     .line 4
     :try_start_0
-    iget-object v2, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v2, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 5
     const-string v3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>"
 
-    invoke-static {v2, v3}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
-    invoke-static {v2}, LQ0/m;->i(LQ0/A;)LQ0/A;
+    invoke-static {v2}, LQ0/n;->i(LQ0/B;)LQ0/B;
 
     move-result-object v2
 
-    check-cast v2, LQ0/v;
+    check-cast v2, LQ0/w;
 
     .line 7
-    iget v3, v2, LQ0/v;->d:I
+    iget v3, v2, LQ0/w;->d:I
 
     .line 8
-    iget-object v2, v2, LQ0/v;->c:LJ0/c;
+    iget-object v2, v2, LQ0/w;->c:LJ0/c;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
@@ -1116,10 +1116,10 @@
     monitor-exit v1
 
     .line 10
-    invoke-static {v2}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v2}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 11
-    invoke-virtual {v2, p1}, LJ0/c;->n(I)LJ0/c;
+    invoke-virtual {v2, p1}, LJ0/c;->m(I)LJ0/c;
 
     move-result-object v1
 
@@ -1134,36 +1134,36 @@
 
     .line 13
     :cond_1
-    iget-object v2, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v2, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 14
     const-string v4, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>"
 
-    invoke-static {v2, v4}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v4}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
-    sget-object v4, LQ0/m;->c:Ljava/lang/Object;
+    sget-object v4, LQ0/n;->c:Ljava/lang/Object;
 
     .line 16
     monitor-enter v4
 
     .line 17
     :try_start_1
-    invoke-static {}, LQ0/m;->k()LQ0/g;
+    invoke-static {}, LQ0/n;->k()LQ0/g;
 
     move-result-object v5
 
     .line 18
-    invoke-static {v2, p0, v5}, LQ0/m;->w(LQ0/A;LQ0/y;LQ0/g;)LQ0/A;
+    invoke-static {v2, p0, v5}, LQ0/n;->w(LQ0/B;LQ0/z;LQ0/g;)LQ0/B;
 
     move-result-object v2
 
-    check-cast v2, LQ0/v;
+    check-cast v2, LQ0/w;
 
     const/4 v6, 0x1
 
     .line 19
-    invoke-static {v2, v3, v1, v6}, LQ0/q;->b(LQ0/v;ILJ0/c;Z)Z
+    invoke-static {v2, v3, v1, v6}, LQ0/r;->b(LQ0/w;ILJ0/c;Z)Z
 
     move-result v1
     :try_end_1
@@ -1173,7 +1173,7 @@
     monitor-exit v4
 
     .line 21
-    invoke-static {v5, p0}, LQ0/m;->n(LQ0/g;LQ0/y;)V
+    invoke-static {v5, p0}, LQ0/n;->n(LQ0/g;LQ0/z;)V
 
     if-eqz v1, :cond_0
 
@@ -1201,32 +1201,32 @@
 
     .line 23
     :cond_0
-    sget-object v0, LQ0/q;->a:Ljava/lang/Object;
+    sget-object v0, LQ0/r;->a:Ljava/lang/Object;
 
     .line 24
     monitor-enter v0
 
     .line 25
     :try_start_0
-    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 26
     const-string v2, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.withCurrent>"
 
-    invoke-static {v1, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 27
-    invoke-static {v1}, LQ0/m;->i(LQ0/A;)LQ0/A;
+    invoke-static {v1}, LQ0/n;->i(LQ0/B;)LQ0/B;
 
     move-result-object v1
 
-    check-cast v1, LQ0/v;
+    check-cast v1, LQ0/w;
 
     .line 28
-    iget v2, v1, LQ0/v;->d:I
+    iget v2, v1, LQ0/w;->d:I
 
     .line 29
-    iget-object v1, v1, LQ0/v;->c:LJ0/c;
+    iget-object v1, v1, LQ0/w;->c:LJ0/c;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
@@ -1234,10 +1234,10 @@
     monitor-exit v0
 
     .line 31
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 32
-    invoke-virtual {v1, p1}, Lze/d;->indexOf(Ljava/lang/Object;)I
+    invoke-virtual {v1, p1}, LBe/d;->indexOf(Ljava/lang/Object;)I
 
     move-result v0
 
@@ -1246,7 +1246,7 @@
     if-eq v0, v3, :cond_1
 
     .line 33
-    invoke-virtual {v1, v0}, LJ0/c;->n(I)LJ0/c;
+    invoke-virtual {v1, v0}, LJ0/c;->m(I)LJ0/c;
 
     move-result-object v0
 
@@ -1269,36 +1269,36 @@
 
     .line 35
     :cond_2
-    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 36
     const-string v3, "null cannot be cast to non-null type androidx.compose.runtime.snapshots.StateListStateRecord<T of androidx.compose.runtime.snapshots.SnapshotStateListKt.writable>"
 
-    invoke-static {v1, v3}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 37
-    sget-object v3, LQ0/m;->c:Ljava/lang/Object;
+    sget-object v3, LQ0/n;->c:Ljava/lang/Object;
 
     .line 38
     monitor-enter v3
 
     .line 39
     :try_start_1
-    invoke-static {}, LQ0/m;->k()LQ0/g;
+    invoke-static {}, LQ0/n;->k()LQ0/g;
 
     move-result-object v4
 
     .line 40
-    invoke-static {v1, p0, v4}, LQ0/m;->w(LQ0/A;LQ0/y;LQ0/g;)LQ0/A;
+    invoke-static {v1, p0, v4}, LQ0/n;->w(LQ0/B;LQ0/z;LQ0/g;)LQ0/B;
 
     move-result-object v1
 
-    check-cast v1, LQ0/v;
+    check-cast v1, LQ0/w;
 
     const/4 v5, 0x1
 
     .line 41
-    invoke-static {v1, v2, v0, v5}, LQ0/q;->b(LQ0/v;ILJ0/c;Z)Z
+    invoke-static {v1, v2, v0, v5}, LQ0/r;->b(LQ0/w;ILJ0/c;Z)Z
 
     move-result v0
     :try_end_1
@@ -1308,7 +1308,7 @@
     monitor-exit v3
 
     .line 43
-    invoke-static {v4, p0}, LQ0/m;->n(LQ0/g;LQ0/y;)V
+    invoke-static {v4, p0}, LQ0/n;->n(LQ0/g;LQ0/z;)V
 
     if-eqz v0, :cond_0
 
@@ -1335,7 +1335,7 @@
 
     .line 1
     :cond_0
-    sget-object v0, LQ0/q;->a:Ljava/lang/Object;
+    sget-object v0, LQ0/r;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -1343,7 +1343,7 @@
 
     .line 4
     :try_start_0
-    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 5
     .line 6
@@ -1351,12 +1351,12 @@
 
     .line 7
     .line 8
-    invoke-static {v1, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    invoke-static {v1}, LQ0/m;->i(LQ0/A;)LQ0/A;
+    invoke-static {v1}, LQ0/n;->i(LQ0/B;)LQ0/B;
 
     .line 12
     .line 13
@@ -1364,15 +1364,15 @@
     move-result-object v1
 
     .line 15
-    check-cast v1, LQ0/v;
+    check-cast v1, LQ0/w;
 
     .line 16
     .line 17
-    iget v2, v1, LQ0/v;->d:I
+    iget v2, v1, LQ0/w;->d:I
 
     .line 18
     .line 19
-    iget-object v1, v1, LQ0/v;->c:LJ0/c;
+    iget-object v1, v1, LQ0/w;->c:LJ0/c;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
@@ -1381,7 +1381,7 @@
     monitor-exit v0
 
     .line 22
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 23
     .line 24
@@ -1398,7 +1398,7 @@
     .line 29
     .line 30
     .line 31
-    invoke-virtual {v1, v0}, LJ0/c;->m(LJ0/b;)LJ0/c;
+    invoke-virtual {v1, v0}, LJ0/c;->l(LJ0/b;)LJ0/c;
 
     .line 32
     .line 33
@@ -1406,7 +1406,7 @@
     move-result-object v0
 
     .line 35
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 36
     .line 37
@@ -1425,7 +1425,7 @@
 
     .line 43
     :cond_1
-    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v1, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 44
     .line 45
@@ -1433,12 +1433,12 @@
 
     .line 46
     .line 47
-    invoke-static {v1, v3}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 48
     .line 49
     .line 50
-    sget-object v3, LQ0/m;->c:Ljava/lang/Object;
+    sget-object v3, LQ0/n;->c:Ljava/lang/Object;
 
     .line 51
     .line 52
@@ -1446,7 +1446,7 @@
 
     .line 53
     :try_start_1
-    invoke-static {}, LQ0/m;->k()LQ0/g;
+    invoke-static {}, LQ0/n;->k()LQ0/g;
 
     .line 54
     .line 55
@@ -1454,7 +1454,7 @@
     move-result-object v4
 
     .line 57
-    invoke-static {v1, p0, v4}, LQ0/m;->w(LQ0/A;LQ0/y;LQ0/g;)LQ0/A;
+    invoke-static {v1, p0, v4}, LQ0/n;->w(LQ0/B;LQ0/z;LQ0/g;)LQ0/B;
 
     .line 58
     .line 59
@@ -1462,14 +1462,14 @@
     move-result-object v1
 
     .line 61
-    check-cast v1, LQ0/v;
+    check-cast v1, LQ0/w;
 
     .line 62
     .line 63
     const/4 v5, 0x1
 
     .line 64
-    invoke-static {v1, v2, v0, v5}, LQ0/q;->b(LQ0/v;ILJ0/c;Z)Z
+    invoke-static {v1, v2, v0, v5}, LQ0/r;->b(LQ0/w;ILJ0/c;Z)Z
 
     .line 65
     .line 66
@@ -1482,7 +1482,7 @@
     monitor-exit v3
 
     .line 69
-    invoke-static {v4, p0}, LQ0/m;->n(LQ0/g;LQ0/y;)V
+    invoke-static {v4, p0}, LQ0/n;->n(LQ0/g;LQ0/z;)V
 
     .line 70
     .line 71
@@ -1530,7 +1530,7 @@
     .line 5
     .line 6
     .line 7
-    invoke-static {v0, p0}, LQ0/q;->g(LNe/d;Landroidx/compose/runtime/snapshots/SnapshotStateList;)Z
+    invoke-static {v0, p0}, LQ0/r;->g(LPe/d;Landroidx/compose/runtime/snapshots/SnapshotStateList;)Z
 
     .line 8
     .line 9
@@ -1554,7 +1554,7 @@
 
     .line 5
     :cond_0
-    sget-object v1, LQ0/q;->a:Ljava/lang/Object;
+    sget-object v1, LQ0/r;->a:Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -1562,7 +1562,7 @@
 
     .line 8
     :try_start_0
-    iget-object v2, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v2, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 9
     .line 10
@@ -1570,12 +1570,12 @@
 
     .line 11
     .line 12
-    invoke-static {v2, v3}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 13
     .line 14
     .line 15
-    invoke-static {v2}, LQ0/m;->i(LQ0/A;)LQ0/A;
+    invoke-static {v2}, LQ0/n;->i(LQ0/B;)LQ0/B;
 
     .line 16
     .line 17
@@ -1583,15 +1583,15 @@
     move-result-object v2
 
     .line 19
-    check-cast v2, LQ0/v;
+    check-cast v2, LQ0/w;
 
     .line 20
     .line 21
-    iget v3, v2, LQ0/v;->d:I
+    iget v3, v2, LQ0/w;->d:I
 
     .line 22
     .line 23
-    iget-object v2, v2, LQ0/v;->c:LJ0/c;
+    iget-object v2, v2, LQ0/w;->c:LJ0/c;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
@@ -1600,12 +1600,12 @@
     monitor-exit v1
 
     .line 26
-    invoke-static {v2}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v2}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 27
     .line 28
     .line 29
-    invoke-virtual {v2, p1, p2}, LJ0/c;->o(ILjava/lang/Object;)LJ0/c;
+    invoke-virtual {v2, p1, p2}, LJ0/c;->n(ILjava/lang/Object;)LJ0/c;
 
     .line 30
     .line 31
@@ -1629,7 +1629,7 @@
 
     .line 40
     :cond_1
-    iget-object v2, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v2, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 41
     .line 42
@@ -1637,12 +1637,12 @@
 
     .line 43
     .line 44
-    invoke-static {v2, v4}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v4}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 45
     .line 46
     .line 47
-    sget-object v4, LQ0/m;->c:Ljava/lang/Object;
+    sget-object v4, LQ0/n;->c:Ljava/lang/Object;
 
     .line 48
     .line 49
@@ -1650,7 +1650,7 @@
 
     .line 50
     :try_start_1
-    invoke-static {}, LQ0/m;->k()LQ0/g;
+    invoke-static {}, LQ0/n;->k()LQ0/g;
 
     .line 51
     .line 52
@@ -1658,7 +1658,7 @@
     move-result-object v5
 
     .line 54
-    invoke-static {v2, p0, v5}, LQ0/m;->w(LQ0/A;LQ0/y;LQ0/g;)LQ0/A;
+    invoke-static {v2, p0, v5}, LQ0/n;->w(LQ0/B;LQ0/z;LQ0/g;)LQ0/B;
 
     .line 55
     .line 56
@@ -1666,14 +1666,14 @@
     move-result-object v2
 
     .line 58
-    check-cast v2, LQ0/v;
+    check-cast v2, LQ0/w;
 
     .line 59
     .line 60
     const/4 v6, 0x0
 
     .line 61
-    invoke-static {v2, v3, v1, v6}, LQ0/q;->b(LQ0/v;ILJ0/c;Z)Z
+    invoke-static {v2, v3, v1, v6}, LQ0/r;->b(LQ0/w;ILJ0/c;Z)Z
 
     .line 62
     .line 63
@@ -1686,7 +1686,7 @@
     monitor-exit v4
 
     .line 66
-    invoke-static {v5, p0}, LQ0/m;->n(LQ0/g;LQ0/y;)V
+    invoke-static {v5, p0}, LQ0/n;->n(LQ0/g;LQ0/z;)V
 
     .line 67
     .line 68
@@ -1723,7 +1723,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p0}, LQ0/q;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/v;
+    invoke-static {p0}, LQ0/r;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/w;
 
     .line 2
     .line 3
@@ -1731,7 +1731,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, LQ0/v;->c:LJ0/c;
+    iget-object v0, v0, LQ0/w;->c:LJ0/c;
 
     .line 6
     .line 7
@@ -1811,7 +1811,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p0}, LOe/j;->a(Ljava/util/Collection;)[Ljava/lang/Object;
+    invoke-static {p0}, LQe/j;->a(Ljava/util/Collection;)[Ljava/lang/Object;
 
     move-result-object v0
 
@@ -1822,7 +1822,7 @@
     .locals 0
 
     .line 2
-    invoke-static {p0, p1}, LOe/j;->b(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
+    invoke-static {p0, p1}, LQe/j;->b(Ljava/util/Collection;[Ljava/lang/Object;)[Ljava/lang/Object;
 
     move-result-object p1
 
@@ -1833,7 +1833,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/v;
+    iget-object v0, p0, Landroidx/compose/runtime/snapshots/SnapshotStateList;->a:LQ0/w;
 
     .line 2
     .line 3
@@ -1841,12 +1841,12 @@
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
     .line 8
-    invoke-static {v0}, LQ0/m;->i(LQ0/A;)LQ0/A;
+    invoke-static {v0}, LQ0/n;->i(LQ0/B;)LQ0/B;
 
     .line 9
     .line 10
@@ -1854,7 +1854,7 @@
     move-result-object v0
 
     .line 12
-    check-cast v0, LQ0/v;
+    check-cast v0, LQ0/w;
 
     .line 13
     .line 14
@@ -1871,7 +1871,7 @@
     .line 19
     .line 20
     .line 21
-    iget-object v0, v0, LQ0/v;->c:LJ0/c;
+    iget-object v0, v0, LQ0/w;->c:LJ0/c;
 
     .line 22
     .line 23
@@ -1917,7 +1917,7 @@
     .locals 3
 
     .line 1
-    invoke-static {p0}, LQ0/q;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/v;
+    invoke-static {p0}, LQ0/r;->e(Landroidx/compose/runtime/snapshots/SnapshotStateList;)LQ0/w;
 
     .line 2
     .line 3
@@ -1925,7 +1925,7 @@
     move-result-object p2
 
     .line 5
-    iget-object p2, p2, LQ0/v;->c:LJ0/c;
+    iget-object p2, p2, LQ0/w;->c:LJ0/c;
 
     .line 6
     .line 7

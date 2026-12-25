@@ -1,6 +1,6 @@
 .class public final Lc1/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lc1/d;
@@ -92,7 +92,7 @@
 
     .line 17
     .line 18
-    invoke-static {}, Lc1/f;->f()Landroid/graphics/RenderNode;
+    invoke-static {}, Lc0/o0;->b()Landroid/graphics/RenderNode;
 
     .line 19
     .line 20
@@ -112,7 +112,7 @@
 
     .line 27
     .line 28
-    invoke-static {v0}, Lc1/f;->m(Landroid/graphics/RenderNode;)V
+    invoke-static {v0}, Lc0/o0;->y(Landroid/graphics/RenderNode;)V
 
     .line 29
     .line 30
@@ -177,18 +177,7 @@
 
 
 # virtual methods
-.method public final A()F
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lc1/g;->m:F
-
-    .line 2
-    .line 3
-    return v0
-.end method
-
-.method public final B(Z)V
+.method public final A(Z)V
     .locals 0
 
     .line 1
@@ -204,7 +193,7 @@
     return-void
 .end method
 
-.method public final C()F
+.method public final B()F
     .locals 1
 
     .line 1
@@ -215,7 +204,7 @@
     return v0
 .end method
 
-.method public final D(I)V
+.method public final C(I)V
     .locals 0
 
     .line 1
@@ -231,7 +220,7 @@
     return-void
 .end method
 
-.method public final E(F)V
+.method public final D(F)V
     .locals 1
 
     .line 1
@@ -243,7 +232,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, p1}, Lc1/f;->A(Landroid/graphics/RenderNode;F)V
+    invoke-static {v0, p1}, Lc0/o0;->C(Landroid/graphics/RenderNode;F)V
 
     .line 6
     .line 7
@@ -251,7 +240,7 @@
     return-void
 .end method
 
-.method public final F(J)V
+.method public final E(J)V
     .locals 1
 
     .line 1
@@ -271,12 +260,124 @@
     move-result p1
 
     .line 9
-    invoke-static {v0, p1}, Lc1/f;->v(Landroid/graphics/RenderNode;I)V
+    invoke-static {v0, p1}, Lc0/o0;->p(Landroid/graphics/RenderNode;I)V
 
     .line 10
     .line 11
     .line 12
     return-void
+.end method
+
+.method public final F(LN1/c;LN1/m;Lc1/b;LBg/D;)V
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, Lc1/g;->c:Lb1/b;
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lc1/g;->d:Landroid/graphics/RenderNode;
+
+    .line 4
+    .line 5
+    invoke-static {v1}, Lc0/o0;->a(Landroid/graphics/RenderNode;)Landroid/graphics/RecordingCanvas;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v1
+
+    .line 9
+    :try_start_0
+    iget-object v2, p0, Lc1/g;->b:LZ0/q;
+
+    .line 10
+    .line 11
+    iget-object v3, v2, LZ0/q;->a:LZ0/b;
+
+    .line 12
+    .line 13
+    iget-object v4, v3, LZ0/b;->a:Landroid/graphics/Canvas;
+
+    .line 14
+    .line 15
+    iput-object v1, v3, LZ0/b;->a:Landroid/graphics/Canvas;
+
+    .line 16
+    .line 17
+    iget-object v1, v0, Lb1/b;->b:Lq5/d;
+
+    .line 18
+    .line 19
+    invoke-virtual {v1, p1}, Lq5/d;->v(LN1/c;)V
+
+    .line 20
+    .line 21
+    .line 22
+    invoke-virtual {v1, p2}, Lq5/d;->w(LN1/m;)V
+
+    .line 23
+    .line 24
+    .line 25
+    iput-object p3, v1, Lq5/d;->b:Ljava/lang/Object;
+
+    .line 26
+    .line 27
+    iget-wide p1, p0, Lc1/g;->e:J
+
+    .line 28
+    .line 29
+    invoke-virtual {v1, p1, p2}, Lq5/d;->x(J)V
+
+    .line 30
+    .line 31
+    .line 32
+    invoke-virtual {v1, v3}, Lq5/d;->u(LZ0/p;)V
+
+    .line 33
+    .line 34
+    .line 35
+    invoke-virtual {p4, v0}, LBg/D;->f(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 36
+    .line 37
+    .line 38
+    iget-object p1, v2, LZ0/q;->a:LZ0/b;
+
+    .line 39
+    .line 40
+    iput-object v4, p1, LZ0/b;->a:Landroid/graphics/Canvas;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 41
+    .line 42
+    iget-object p1, p0, Lc1/g;->d:Landroid/graphics/RenderNode;
+
+    .line 43
+    .line 44
+    invoke-static {p1}, Lc0/o0;->d(Landroid/graphics/RenderNode;)V
+
+    .line 45
+    .line 46
+    .line 47
+    return-void
+
+    .line 48
+    :catchall_0
+    move-exception p1
+
+    .line 49
+    iget-object p2, p0, Lc1/g;->d:Landroid/graphics/RenderNode;
+
+    .line 50
+    .line 51
+    invoke-static {p2}, Lc0/o0;->d(Landroid/graphics/RenderNode;)V
+
+    .line 52
+    .line 53
+    .line 54
+    throw p1
 .end method
 
 .method public final G()Landroid/graphics/Matrix;
@@ -309,7 +410,7 @@
 
     .line 13
     .line 14
-    invoke-static {v1, v0}, Lbb/a;->o(Landroid/graphics/RenderNode;Landroid/graphics/Matrix;)V
+    invoke-static {v1, v0}, Lc0/o0;->i(Landroid/graphics/RenderNode;Landroid/graphics/Matrix;)V
 
     .line 15
     .line 16
@@ -333,7 +434,7 @@
 
     .line 6
     .line 7
-    invoke-static {p1, v0}, Lbb/a;->g(Landroid/graphics/Canvas;Landroid/graphics/RenderNode;)V
+    invoke-static {p1, v0}, Lc0/o0;->c(Landroid/graphics/Canvas;Landroid/graphics/RenderNode;)V
 
     .line 8
     .line 9
@@ -353,7 +454,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, p1}, Lc1/f;->y(Landroid/graphics/RenderNode;F)V
+    invoke-static {v0, p1}, Lc0/o0;->B(Landroid/graphics/RenderNode;F)V
 
     .line 6
     .line 7
@@ -395,7 +496,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, p1}, Lbb/a;->D(Landroid/graphics/RenderNode;F)V
+    invoke-static {v0, p1}, Lc0/o0;->x(Landroid/graphics/RenderNode;F)V
 
     .line 6
     .line 7
@@ -505,7 +606,7 @@
 
     .line 39
     .line 40
-    invoke-static {v0, v1}, Lbb/a;->r(Landroid/graphics/RenderNode;Z)V
+    invoke-static {v0, v1}, Lc0/o0;->l(Landroid/graphics/RenderNode;Z)V
 
     .line 41
     .line 42
@@ -529,12 +630,12 @@
 
     .line 5
     .line 6
-    invoke-static {p1, p2}, Lbb/a;->q(Landroid/graphics/RenderNode;Landroid/graphics/Paint;)V
+    invoke-static {p1, p2}, Lc0/o0;->k(Landroid/graphics/RenderNode;Landroid/graphics/Paint;)V
 
     .line 7
     .line 8
     .line 9
-    invoke-static {p1}, Lbb/a;->y(Landroid/graphics/RenderNode;)V
+    invoke-static {p1}, Lc0/o0;->s(Landroid/graphics/RenderNode;)V
 
     .line 10
     .line 11
@@ -554,12 +655,12 @@
 
     .line 17
     .line 18
-    invoke-static {p1, p2}, Lbb/a;->w(Landroid/graphics/RenderNode;Landroid/graphics/Paint;)V
+    invoke-static {p1, p2}, Lc0/o0;->q(Landroid/graphics/RenderNode;Landroid/graphics/Paint;)V
 
     .line 19
     .line 20
     .line 21
-    invoke-static {p1}, Lbb/a;->A(Landroid/graphics/RenderNode;)V
+    invoke-static {p1}, Lc0/o0;->u(Landroid/graphics/RenderNode;)V
 
     .line 22
     .line 23
@@ -572,12 +673,12 @@
 
     .line 26
     .line 27
-    invoke-static {p1, p2}, Lbb/a;->w(Landroid/graphics/RenderNode;Landroid/graphics/Paint;)V
+    invoke-static {p1, p2}, Lc0/o0;->q(Landroid/graphics/RenderNode;Landroid/graphics/Paint;)V
 
     .line 28
     .line 29
     .line 30
-    invoke-static {p1}, Lbb/a;->y(Landroid/graphics/RenderNode;)V
+    invoke-static {p1}, Lc0/o0;->s(Landroid/graphics/RenderNode;)V
 
     .line 31
     .line 32
@@ -664,7 +765,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, p1}, Lc1/f;->B(Landroid/graphics/RenderNode;F)V
+    invoke-static {v0, p1}, Lc0/o0;->D(Landroid/graphics/RenderNode;F)V
 
     .line 6
     .line 7
@@ -695,7 +796,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, p1}, Lbb/a;->B(Landroid/graphics/RenderNode;F)V
+    invoke-static {v0, p1}, Lc0/o0;->v(Landroid/graphics/RenderNode;F)V
 
     .line 6
     .line 7
@@ -715,7 +816,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, p1}, Lc1/f;->C(Landroid/graphics/RenderNode;F)V
+    invoke-static {v0, p1}, Lc0/o0;->r(Landroid/graphics/RenderNode;F)V
 
     .line 6
     .line 7
@@ -735,7 +836,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, p1}, Lc1/f;->D(Landroid/graphics/RenderNode;F)V
+    invoke-static {v0, p1}, Lc1/f;->p(Landroid/graphics/RenderNode;F)V
 
     .line 6
     .line 7
@@ -751,7 +852,7 @@
 
     .line 2
     .line 3
-    invoke-static {p2, p1}, Lbb/a;->p(Landroid/graphics/RenderNode;Landroid/graphics/Outline;)V
+    invoke-static {p2, p1}, Lc0/o0;->j(Landroid/graphics/RenderNode;Landroid/graphics/Outline;)V
 
     .line 4
     .line 5
@@ -821,7 +922,7 @@
     move-result-object p1
 
     .line 18
-    invoke-static {v0, p1}, LZ0/a;->k(Landroid/graphics/Paint;Landroid/graphics/BlendMode;)V
+    invoke-static {v0, p1}, LZ0/a;->j(Landroid/graphics/Paint;Landroid/graphics/BlendMode;)V
 
     .line 19
     .line 20
@@ -834,119 +935,7 @@
     return-void
 .end method
 
-.method public final i(LN1/c;LN1/m;Lc1/b;LQ/d;)V
-    .locals 5
-
-    .line 1
-    iget-object v0, p0, Lc1/g;->c:Lb1/b;
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lc1/g;->d:Landroid/graphics/RenderNode;
-
-    .line 4
-    .line 5
-    invoke-static {v1}, Lbb/a;->d(Landroid/graphics/RenderNode;)Landroid/graphics/RecordingCanvas;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v1
-
-    .line 9
-    :try_start_0
-    iget-object v2, p0, Lc1/g;->b:LZ0/q;
-
-    .line 10
-    .line 11
-    iget-object v3, v2, LZ0/q;->a:LZ0/b;
-
-    .line 12
-    .line 13
-    iget-object v4, v3, LZ0/b;->a:Landroid/graphics/Canvas;
-
-    .line 14
-    .line 15
-    iput-object v1, v3, LZ0/b;->a:Landroid/graphics/Canvas;
-
-    .line 16
-    .line 17
-    iget-object v1, v0, Lb1/b;->b:Lq5/d;
-
-    .line 18
-    .line 19
-    invoke-virtual {v1, p1}, Lq5/d;->w(LN1/c;)V
-
-    .line 20
-    .line 21
-    .line 22
-    invoke-virtual {v1, p2}, Lq5/d;->x(LN1/m;)V
-
-    .line 23
-    .line 24
-    .line 25
-    iput-object p3, v1, Lq5/d;->c:Ljava/lang/Object;
-
-    .line 26
-    .line 27
-    iget-wide p1, p0, Lc1/g;->e:J
-
-    .line 28
-    .line 29
-    invoke-virtual {v1, p1, p2}, Lq5/d;->y(J)V
-
-    .line 30
-    .line 31
-    .line 32
-    invoke-virtual {v1, v3}, Lq5/d;->v(LZ0/p;)V
-
-    .line 33
-    .line 34
-    .line 35
-    invoke-virtual {p4, v0}, LQ/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 36
-    .line 37
-    .line 38
-    iget-object p1, v2, LZ0/q;->a:LZ0/b;
-
-    .line 39
-    .line 40
-    iput-object v4, p1, LZ0/b;->a:Landroid/graphics/Canvas;
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 41
-    .line 42
-    iget-object p1, p0, Lc1/g;->d:Landroid/graphics/RenderNode;
-
-    .line 43
-    .line 44
-    invoke-static {p1}, Lbb/a;->l(Landroid/graphics/RenderNode;)V
-
-    .line 45
-    .line 46
-    .line 47
-    return-void
-
-    .line 48
-    :catchall_0
-    move-exception p1
-
-    .line 49
-    iget-object p2, p0, Lc1/g;->d:Landroid/graphics/RenderNode;
-
-    .line 50
-    .line 51
-    invoke-static {p2}, Lbb/a;->l(Landroid/graphics/RenderNode;)V
-
-    .line 52
-    .line 53
-    .line 54
-    throw p1
-.end method
-
-.method public final j()V
+.method public final i()V
     .locals 1
 
     .line 1
@@ -954,7 +943,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lbb/a;->u(Landroid/graphics/RenderNode;)V
+    invoke-static {v0}, Lc0/o0;->n(Landroid/graphics/RenderNode;)V
 
     .line 4
     .line 5
@@ -962,7 +951,7 @@
     return-void
 .end method
 
-.method public final k()I
+.method public final j()I
     .locals 1
 
     .line 1
@@ -973,7 +962,7 @@
     return v0
 .end method
 
-.method public final l()LZ0/l;
+.method public final k()LZ0/l;
     .locals 1
 
     .line 1
@@ -983,7 +972,7 @@
     return-object v0
 .end method
 
-.method public final m(F)V
+.method public final l(F)V
     .locals 1
 
     .line 1
@@ -995,7 +984,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, p1}, Lbb/a;->m(Landroid/graphics/RenderNode;F)V
+    invoke-static {v0, p1}, Lc0/o0;->e(Landroid/graphics/RenderNode;F)V
 
     .line 6
     .line 7
@@ -1003,7 +992,7 @@
     return-void
 .end method
 
-.method public final n(IIJ)V
+.method public final m(IIJ)V
     .locals 4
 
     .line 1
@@ -1041,12 +1030,12 @@
     add-int/2addr v2, p2
 
     .line 17
-    invoke-static {v0, p1, p2, v1, v2}, Lc1/f;->p(Landroid/graphics/RenderNode;IIII)V
+    invoke-static {v0, p1, p2, v1, v2}, Lc0/o0;->h(Landroid/graphics/RenderNode;IIII)V
 
     .line 18
     .line 19
     .line 20
-    invoke-static {p3, p4}, Lt5/a;->N(J)J
+    invoke-static {p3, p4}, LSe/b;->v(J)J
 
     .line 21
     .line 22
@@ -1061,7 +1050,7 @@
     return-void
 .end method
 
-.method public final o()F
+.method public final n()F
     .locals 1
 
     .line 1
@@ -1072,7 +1061,7 @@
     return v0
 .end method
 
-.method public final p()Z
+.method public final o()Z
     .locals 1
 
     .line 1
@@ -1080,7 +1069,7 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Lbb/a;->t(Landroid/graphics/RenderNode;)Z
+    invoke-static {v0}, Lc0/o0;->m(Landroid/graphics/RenderNode;)Z
 
     .line 4
     .line 5
@@ -1091,7 +1080,7 @@
     return v0
 .end method
 
-.method public final q()F
+.method public final p()F
     .locals 1
 
     .line 1
@@ -1102,7 +1091,7 @@
     return v0
 .end method
 
-.method public final r(J)V
+.method public final q(J)V
     .locals 4
 
     .line 1
@@ -1135,7 +1124,7 @@
 
     .line 17
     .line 18
-    invoke-static {p1}, Lbb/a;->C(Landroid/graphics/RenderNode;)V
+    invoke-static {p1}, Lc0/o0;->w(Landroid/graphics/RenderNode;)V
 
     .line 19
     .line 20
@@ -1167,7 +1156,7 @@
     move-result v1
 
     .line 33
-    invoke-static {v0, v1}, Lc1/f;->n(Landroid/graphics/RenderNode;F)V
+    invoke-static {v0, v1}, Lc0/o0;->z(Landroid/graphics/RenderNode;F)V
 
     .line 34
     .line 35
@@ -1197,7 +1186,7 @@
     move-result p1
 
     .line 49
-    invoke-static {v0, p1}, Lc1/f;->u(Landroid/graphics/RenderNode;F)V
+    invoke-static {v0, p1}, Lc0/o0;->A(Landroid/graphics/RenderNode;F)V
 
     .line 50
     .line 51
@@ -1205,7 +1194,7 @@
     return-void
 .end method
 
-.method public final s()J
+.method public final r()J
     .locals 2
 
     .line 1
@@ -1216,7 +1205,7 @@
     return-wide v0
 .end method
 
-.method public final t(F)V
+.method public final s(F)V
     .locals 1
 
     .line 1
@@ -1228,7 +1217,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, p1}, Lbb/a;->v(Landroid/graphics/RenderNode;F)V
+    invoke-static {v0, p1}, Lc0/o0;->o(Landroid/graphics/RenderNode;F)V
 
     .line 6
     .line 7
@@ -1236,7 +1225,7 @@
     return-void
 .end method
 
-.method public final u()F
+.method public final t()F
     .locals 1
 
     .line 1
@@ -1247,7 +1236,7 @@
     return v0
 .end method
 
-.method public final v()J
+.method public final u()J
     .locals 2
 
     .line 1
@@ -1258,7 +1247,7 @@
     return-wide v0
 .end method
 
-.method public final w(J)V
+.method public final v(J)V
     .locals 1
 
     .line 1
@@ -1278,7 +1267,7 @@
     move-result p1
 
     .line 9
-    invoke-static {v0, p1}, Lc1/f;->o(Landroid/graphics/RenderNode;I)V
+    invoke-static {v0, p1}, Lc0/o0;->f(Landroid/graphics/RenderNode;I)V
 
     .line 10
     .line 11
@@ -1286,7 +1275,7 @@
     return-void
 .end method
 
-.method public final x()V
+.method public final w()V
     .locals 2
 
     .line 1
@@ -1328,7 +1317,7 @@
     return-void
 .end method
 
-.method public final y(F)V
+.method public final x(F)V
     .locals 1
 
     .line 1
@@ -1340,7 +1329,7 @@
 
     .line 4
     .line 5
-    invoke-static {v0, p1}, Lbb/a;->z(Landroid/graphics/RenderNode;F)V
+    invoke-static {v0, p1}, Lc0/o0;->t(Landroid/graphics/RenderNode;F)V
 
     .line 6
     .line 7
@@ -1348,11 +1337,22 @@
     return-void
 .end method
 
-.method public final z()F
+.method public final y()F
     .locals 1
 
     .line 1
     iget v0, p0, Lc1/g;->u:F
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public final z()F
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lc1/g;->m:F
 
     .line 2
     .line 3

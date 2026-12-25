@@ -6,42 +6,42 @@ import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
-import p076f2.c;
-import p076f2.r;
-import p076f2.s;
+import p078f2.c;
+import p078f2.r;
+import p078f2.s;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ReactiveGuide extends View implements r {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f18767a;
+    public int f19307a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f18768b;
+    public int f19308b;
 
     public int getApplyToConstraintSetId() {
-        return this.f18768b;
+        return this.f19308b;
     }
 
     public int getAttributeId() {
-        return this.f18767a;
+        return this.f19307a;
     }
 
     @Override // android.view.View
-    public final void onMeasure(int i10, int i11) {
+    public final void onMeasure(int i7, int i10) {
         setMeasuredDimension(0, 0);
     }
 
-    public void setApplyToConstraintSetId(int i10) {
-        this.f18768b = i10;
+    public void setApplyToConstraintSetId(int i7) {
+        this.f19308b = i7;
     }
 
-    public void setAttributeId(int i10) {
+    public void setAttributeId(int i7) {
         HashSet<WeakReference> hashSet;
         s sharedValues = ConstraintLayout.getSharedValues();
-        int i11 = this.f18767a;
-        if (i11 != -1 && (hashSet = (HashSet) sharedValues.f35225a.get(Integer.valueOf(i11))) != null) {
+        int i10 = this.f19307a;
+        if (i10 != -1 && (hashSet = (HashSet) sharedValues.f34281a.get(Integer.valueOf(i10))) != null) {
             ArrayList arrayList = new ArrayList();
             for (WeakReference weakReference : hashSet) {
                 r rVar = (r) weakReference.get();
@@ -51,33 +51,33 @@ public class ReactiveGuide extends View implements r {
             }
             hashSet.removeAll(arrayList);
         }
-        this.f18767a = i10;
-        if (i10 != -1) {
-            HashMap map = sharedValues.f35225a;
-            HashSet hashSet2 = (HashSet) map.get(Integer.valueOf(i10));
+        this.f19307a = i7;
+        if (i7 != -1) {
+            HashMap map = sharedValues.f34281a;
+            HashSet hashSet2 = (HashSet) map.get(Integer.valueOf(i7));
             if (hashSet2 == null) {
                 hashSet2 = new HashSet();
-                map.put(Integer.valueOf(i10), hashSet2);
+                map.put(Integer.valueOf(i7), hashSet2);
             }
             hashSet2.add(new WeakReference(this));
         }
     }
 
-    public void setGuidelineBegin(int i10) {
+    public void setGuidelineBegin(int i7) {
         c cVar = (c) getLayoutParams();
-        cVar.f35034a = i10;
+        cVar.f34089a = i7;
         setLayoutParams(cVar);
     }
 
-    public void setGuidelineEnd(int i10) {
+    public void setGuidelineEnd(int i7) {
         c cVar = (c) getLayoutParams();
-        cVar.f35036b = i10;
+        cVar.f34091b = i7;
         setLayoutParams(cVar);
     }
 
     public void setGuidelinePercent(float f10) {
         c cVar = (c) getLayoutParams();
-        cVar.f35038c = f10;
+        cVar.f34093c = f10;
         setLayoutParams(cVar);
     }
 
@@ -89,6 +89,6 @@ public class ReactiveGuide extends View implements r {
     }
 
     @Override // android.view.View
-    public void setVisibility(int i10) {
+    public void setVisibility(int i7) {
     }
 }

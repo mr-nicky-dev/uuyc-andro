@@ -7,69 +7,69 @@ import com.huawei.hms.support.log.HMSLog;
 import com.huawei.hms.utils.ResourceLoaderUtil;
 import com.huawei.hms.utils.Util;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ConnectionErrorMessages {
     private static boolean a(Context context) {
         return context != null && Util.isAvailableLibExist(context) && AvailableUtil.isInstallerLibExist(context);
     }
 
-    public static String getErrorDialogButtonMessage(Activity activity, int i10) {
+    public static String getErrorDialogButtonMessage(Activity activity, int i7) {
         if (activity == null) {
             return null;
         }
         if (ResourceLoaderUtil.getmContext() == null) {
             ResourceLoaderUtil.setmContext(activity.getApplicationContext());
         }
-        if (i10 == 1) {
+        if (i7 == 1) {
             return a(activity) ? ResourceLoaderUtil.getString("hms_install") : ResourceLoaderUtil.getString("hms_confirm");
         }
-        if (i10 != 2) {
+        if (i7 != 2) {
             return ResourceLoaderUtil.getString("hms_confirm");
         }
         return a(activity) ? ResourceLoaderUtil.getString("hms_update") : ResourceLoaderUtil.getString("hms_confirm");
     }
 
-    public static String getErrorMessage(Activity activity, int i10) {
+    public static String getErrorMessage(Activity activity, int i7) {
         if (activity == null) {
             return null;
         }
         if (ResourceLoaderUtil.getmContext() == null) {
             ResourceLoaderUtil.setmContext(activity.getApplicationContext());
         }
-        if (i10 == 1 || i10 == 2) {
+        if (i7 == 1 || i7 == 2) {
             return a(activity) ? ResourceLoaderUtil.getString("hms_update_title") : activity.getString(ResourceLoaderUtil.getStringId("hms_apk_not_installed_hints"), Util.getAppName(activity, activity.getPackageName()));
         }
         return null;
     }
 
-    public static String getErrorTitle(Activity activity, int i10) {
+    public static String getErrorTitle(Activity activity, int i7) {
         if (activity == null) {
             return null;
         }
         if (ResourceLoaderUtil.getmContext() == null) {
             ResourceLoaderUtil.setmContext(activity.getApplicationContext());
         }
-        if (i10 == 1) {
+        if (i7 == 1) {
             if (a(activity)) {
                 return ResourceLoaderUtil.getString("hms_install_message");
             }
             return null;
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             if (a(activity)) {
                 return ResourceLoaderUtil.getString("hms_update_message");
             }
             return null;
         }
-        if (i10 == 3) {
+        if (i7 == 3) {
             return ResourceLoaderUtil.getString("hms_bindfaildlg_message");
         }
-        if (i10 == 9) {
+        if (i7 == 9) {
             HMSLog.e("HuaweiApiAvailability", "Huawei Mobile Services is invalid. Cannot recover.");
             return null;
         }
-        HMSLog.e("HuaweiApiAvailability", "Unexpected error code " + i10);
+        HMSLog.e("HuaweiApiAvailability", "Unexpected error code " + i7);
         return null;
     }
 }

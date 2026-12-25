@@ -1,6 +1,6 @@
 .class public final Lio/sentry/cache/g;
 .super Lio/sentry/s1;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -54,7 +54,7 @@
 
     .line 7
     .line 8
-    const/16 v2, 0x17
+    const/16 v2, 0x16
 
     .line 9
     .line 10
@@ -109,7 +109,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, LB9/i0;
+    new-instance v0, LC9/d0;
 
     .line 2
     .line 3
@@ -117,7 +117,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, p0, p1, p2, v1}, LB9/i0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v0, p0, p1, p2, v1}, LC9/d0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 6
     .line 7
@@ -295,7 +295,7 @@
 
     .line 6
     .line 7
-    new-instance p1, LVb/b;
+    new-instance p1, LXb/b;
 
     .line 8
     .line 9
@@ -303,7 +303,7 @@
 
     .line 10
     .line 11
-    invoke-direct {p1, v0, p0}, LVb/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v0, p0}, LXb/b;-><init>(ILjava/lang/Object;)V
 
     .line 12
     .line 13
@@ -489,7 +489,7 @@
 
     .line 70
     .line 71
-    invoke-interface {p1, p3, v0, p2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, p3, v0, p2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 72
     .line 73
@@ -603,7 +603,7 @@
 
     .line 38
     .line 39
-    invoke-interface {v0, v1, v2, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v0, v1, v2, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 40
     .line 41
@@ -664,7 +664,7 @@
 
     .line 66
     .line 67
-    invoke-interface {v0, v1, v2, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v0, v1, v2, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 68
     .line 69

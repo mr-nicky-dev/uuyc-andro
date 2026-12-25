@@ -1,6 +1,6 @@
 .class public final Lcom/google/protobuf/r2;
 .super Lcom/google/protobuf/h;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/google/protobuf/s2;
@@ -382,7 +382,7 @@
 
     .line 19
     .line 20
-    invoke-virtual {v1}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 21
     .line 22
@@ -390,7 +390,7 @@
     move-result-object v2
 
     .line 24
-    invoke-virtual {v1}, Lcom/google/protobuf/o;->m()Z
+    invoke-virtual {v1}, Lcom/google/protobuf/o;->l()Z
 
     .line 25
     .line 26
@@ -561,7 +561,7 @@
     return-object v2
 .end method
 
-.method public final k()Lcom/google/protobuf/s2;
+.method public final j()Lcom/google/protobuf/s2;
     .locals 1
 
     .line 1
@@ -650,7 +650,7 @@
 
     .line 28
     .line 29
-    invoke-virtual {p1}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 30
     .line 31
@@ -735,7 +735,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {p1}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 26
     .line 27
@@ -786,7 +786,7 @@
     return v0
 .end method
 
-.method public final v(I)Ljava/lang/Object;
+.method public final y(I)Ljava/lang/Object;
     .locals 1
 
     .line 1

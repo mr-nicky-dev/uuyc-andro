@@ -2,21 +2,21 @@ package com.huawei.hms.hatool;
 
 import java.io.File;
 import java.io.IOException;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class x {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f26134a = q0.i().getFilesDir().getPath();
+    private String f25366a = q0.i().getFilesDir().getPath();
 
     private String a(String str) {
-        return this.f26134a + "/hms/component/".replace("component", str);
+        return this.f25366a + "/hms/component/".replace("component", str);
     }
 
     private String b(String str) throws Throwable {
-        File file = new File(a(str), AbstractC2594p.d("hianalytics_", str));
+        File file = new File(a(str), AbstractC2552p.d("hianalytics_", str));
         if (a(file)) {
             return k1.a(file);
         }
@@ -35,7 +35,7 @@ public class x {
 
     private void a(String str, String str2) throws Throwable {
         File file = new File(a(str));
-        File file2 = new File(a(str), AbstractC2594p.d("hianalytics_", str));
+        File file2 = new File(a(str), AbstractC2552p.d("hianalytics_", str));
         if (!file.exists() && file.mkdirs()) {
             v.c("hmsSdk", "file directory is mkdirs");
         }
@@ -85,23 +85,23 @@ public class x {
     }
 
     private char[] a(String str, String str2, String str3, String str4) {
-        byte[] bArrS = Qe.b.s(str);
-        byte[] bArrS2 = Qe.b.s(str2);
-        byte[] bArrS3 = Qe.b.s(str3);
-        byte[] bArrS4 = Qe.b.s(str4);
-        int length = bArrS.length;
-        if (length > bArrS2.length) {
-            length = bArrS2.length;
+        byte[] bArrH = p179m5.b.H(str);
+        byte[] bArrH2 = p179m5.b.H(str2);
+        byte[] bArrH3 = p179m5.b.H(str3);
+        byte[] bArrH4 = p179m5.b.H(str4);
+        int length = bArrH.length;
+        if (length > bArrH2.length) {
+            length = bArrH2.length;
         }
-        if (length > bArrS3.length) {
-            length = bArrS3.length;
+        if (length > bArrH3.length) {
+            length = bArrH3.length;
         }
-        if (length > bArrS4.length) {
-            length = bArrS4.length;
+        if (length > bArrH4.length) {
+            length = bArrH4.length;
         }
         char[] cArr = new char[length];
-        for (int i10 = 0; i10 < length; i10++) {
-            cArr[i10] = (char) (((bArrS[i10] ^ bArrS2[i10]) ^ bArrS3[i10]) ^ bArrS4[i10]);
+        for (int i7 = 0; i7 < length; i7++) {
+            cArr[i7] = (char) (((bArrH[i7] ^ bArrH2[i7]) ^ bArrH3[i7]) ^ bArrH4[i7]);
         }
         return cArr;
     }
@@ -129,6 +129,6 @@ public class x {
             strB3 = b("marfil");
             strB4 = b("maywnj");
         }
-        return Qe.b.k(p253r7.a.a(a(strB, strB2, strB3, strD), Qe.b.s(strB4), 16, false));
+        return p179m5.b.o(p252r7.a.a(a(strB, strB2, strB3, strD), p179m5.b.H(strB4), 16, false));
     }
 }

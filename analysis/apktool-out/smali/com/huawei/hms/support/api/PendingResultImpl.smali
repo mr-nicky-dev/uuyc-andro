@@ -1,6 +1,6 @@
 .class public abstract Lcom/huawei/hms/support/api/PendingResultImpl;
 .super Lcom/huawei/hms/support/api/client/InnerPendingResult;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -500,7 +500,7 @@
 
     const-string v1, "PendingResultImpl"
 
-    invoke-static {p1, v0, v1}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0, v1}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 2
     instance-of v0, p2, Lcom/huawei/hms/core/aidl/AbstractMessageEntity;
@@ -1509,7 +1509,7 @@
 
     .line 59
     .line 60
-    invoke-static {p1, v0, v2}, Lc0/c0;->q(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p1, v0, v2}, LZ/a;->u(Ljava/lang/Exception;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     .line 61
     .line 62

@@ -1,6 +1,6 @@
 .class public final Lio/sentry/W0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/k0;
@@ -33,7 +33,7 @@
 
 
 # virtual methods
-.method public final o(Lio/sentry/o2;LI7/g;)Lio/sentry/transport/g;
+.method public final m(Lio/sentry/o2;LA0/w;)Lio/sentry/transport/g;
     .locals 0
 
     .line 1

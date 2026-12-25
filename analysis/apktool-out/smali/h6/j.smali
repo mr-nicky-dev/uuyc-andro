@@ -1,13 +1,13 @@
 .class public final Lh6/j;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lh6/q;
 
 
 # virtual methods
-.method public final d(JJJLh6/e;FF)Lh6/p;
+.method public final a(JJJLh6/e;FF)Lh6/p;
     .locals 10
 
     .line 1
@@ -23,7 +23,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 8
     .line 9
@@ -59,7 +59,7 @@
 
     .line 24
     :cond_0
-    invoke-static/range {p5 .. p6}, Lm5/d;->y(J)Z
+    invoke-static/range {p5 .. p6}, LYe/k;->v(J)Z
 
     .line 25
     .line 26
@@ -351,7 +351,7 @@
     const/4 v1, 0x2
 
     .line 4
-    invoke-static {v1, v0}, Lm5/b;->B(IF)F
+    invoke-static {v1, v0}, LU3/f;->p(IF)F
 
     .line 5
     .line 6

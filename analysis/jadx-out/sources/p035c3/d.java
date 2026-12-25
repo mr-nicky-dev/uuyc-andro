@@ -1,32 +1,41 @@
 package p035c3;
 
-import androidx.lifecycle.EnumC1211n;
+import Qe.k;
+import android.content.Context;
+import android.content.res.TypedArray;
+import android.util.AttributeSet;
+import p004a3.InterfaceC1064d;
+import p004a3.x;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract /* synthetic */ class d {
+public final class d extends x implements InterfaceC1064d {
+    public String k;
 
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final /* synthetic */ int[] f22332a;
+    @Override // p004a3.x
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return obj != null && (obj instanceof d) && super.equals(obj) && k.a(this.k, ((d) obj).k);
+    }
 
-    static {
-        int[] iArr = new int[EnumC1211n.values().length];
-        try {
-            iArr[EnumC1211n.ON_CREATE.ordinal()] = 1;
-        } catch (NoSuchFieldError unused) {
+    @Override // p004a3.x
+    public final int hashCode() {
+        int iHashCode = super.hashCode() * 31;
+        String str = this.k;
+        return iHashCode + (str != null ? str.hashCode() : 0);
+    }
+
+    @Override // p004a3.x
+    public final void l(Context context, AttributeSet attributeSet) {
+        super.l(context, attributeSet);
+        TypedArray typedArrayObtainAttributes = context.getResources().obtainAttributes(attributeSet, l.f21638a);
+        k.d(typedArrayObtainAttributes, "context.resources.obtain….DialogFragmentNavigator)");
+        String string = typedArrayObtainAttributes.getString(0);
+        if (string != null) {
+            this.k = string;
         }
-        try {
-            iArr[EnumC1211n.ON_RESUME.ordinal()] = 2;
-        } catch (NoSuchFieldError unused2) {
-        }
-        try {
-            iArr[EnumC1211n.ON_STOP.ordinal()] = 3;
-        } catch (NoSuchFieldError unused3) {
-        }
-        try {
-            iArr[EnumC1211n.ON_DESTROY.ordinal()] = 4;
-        } catch (NoSuchFieldError unused4) {
-        }
-        f22332a = iArr;
+        typedArrayObtainAttributes.recycle();
     }
 }

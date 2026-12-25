@@ -1,13 +1,13 @@
 .class public final LP0/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LP0/f;
 
 
 # instance fields
-.field public final a:LNe/d;
+.field public final a:LPe/d;
 
 .field public final b:LX/K;
 
@@ -15,7 +15,7 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/Map;LNe/d;)V
+.method public constructor <init>(Ljava/util/Map;LPe/d;)V
     .locals 2
 
     .line 1
@@ -24,7 +24,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p2, p0, LP0/g;->a:LNe/d;
+    iput-object p2, p0, LP0/g;->a:LPe/d;
 
     .line 5
     .line 6
@@ -149,11 +149,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, LP0/g;->a:LNe/d;
+    iget-object v0, p0, LP0/g;->a:LPe/d;
 
     .line 2
     .line 3
-    invoke-interface {v0, p1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -200,7 +200,7 @@
 
     .line 10
     .line 11
-    sget-object v1, Lze/t;->a:Lze/t;
+    sget-object v1, LBe/u;->a:LBe/u;
 
     .line 12
     .line 13
@@ -656,11 +656,11 @@
     move-result-object v11
 
     .line 219
-    check-cast v11, LNe/a;
+    check-cast v11, LPe/a;
 
     .line 220
     .line 221
-    invoke-interface {v11}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v11}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 222
     .line 223
@@ -692,7 +692,7 @@
     move-result-object v11
 
     .line 237
-    invoke-static {v11}, LD5/a;->p([Ljava/lang/Object;)Ljava/util/ArrayList;
+    invoke-static {v11}, Lje/c;->k([Ljava/lang/Object;)Ljava/util/ArrayList;
 
     .line 238
     .line 239
@@ -714,7 +714,7 @@
 
     .line 247
     :cond_9
-    invoke-static {v11}, LP0/l;->a(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v11}, LP0/k;->a(Ljava/lang/Object;)Ljava/lang/String;
 
     .line 248
     .line 249
@@ -773,7 +773,7 @@
     move-result-object v25
 
     .line 276
-    check-cast v25, LNe/a;
+    check-cast v25, LPe/a;
 
     .line 277
     .line 278
@@ -781,7 +781,7 @@
 
     .line 279
     .line 280
-    invoke-interface/range {v25 .. v25}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface/range {v25 .. v25}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 281
     .line 282
@@ -809,7 +809,7 @@
 
     .line 293
     :cond_b
-    invoke-static {v1}, LP0/l;->a(Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v1}, LP0/k;->a(Ljava/lang/Object;)Ljava/lang/String;
 
     .line 294
     .line 295
@@ -1108,7 +1108,7 @@
     return-object v0
 .end method
 
-.method public final e(Ljava/lang/String;LNe/a;)LP0/e;
+.method public final e(Ljava/lang/String;LPe/a;)LP0/e;
     .locals 3
 
     .line 1
@@ -1136,7 +1136,7 @@
     move-result v2
 
     .line 12
-    invoke-static {v2}, Lm5/b;->J(C)Z
+    invoke-static {v2}, Lm5/c;->y(C)Z
 
     .line 13
     .line 14
@@ -1214,35 +1214,47 @@
 
     .line 51
     .line 52
-    invoke-direct {v1, v0, p1, p2}, Lq5/d;-><init>(LX/K;Ljava/lang/String;LNe/a;)V
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
     .line 53
     .line 54
     .line 55
-    return-object v1
+    iput-object v0, v1, Lq5/d;->b:Ljava/lang/Object;
 
     .line 56
-    :cond_2
-    add-int/lit8 v1, v1, 0x1
-
     .line 57
-    .line 58
-    goto :goto_0
+    iput-object p1, v1, Lq5/d;->a:Ljava/lang/Object;
 
+    .line 58
     .line 59
-    :cond_3
-    new-instance p1, Ljava/lang/IllegalArgumentException;
+    iput-object p2, v1, Lq5/d;->c:Ljava/lang/Object;
 
     .line 60
     .line 61
-    const-string p2, "Registered key is empty or blank"
+    return-object v1
 
     .line 62
+    :cond_2
+    add-int/lit8 v1, v1, 0x1
+
     .line 63
+    .line 64
+    goto :goto_0
+
+    .line 65
+    :cond_3
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    .line 66
+    .line 67
+    const-string p2, "Registered key is empty or blank"
+
+    .line 68
+    .line 69
     invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
 
-    .line 64
-    .line 65
-    .line 66
+    .line 70
+    .line 71
+    .line 72
     throw p1
 .end method

@@ -1,6 +1,6 @@
 .class public final Lcom/remote/widget/view/GVSwitch;
 .super Landroid/widget/CompoundButton;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -36,7 +36,7 @@
 
 .field public n:F
 
-.field public o:LNe/f;
+.field public o:LPe/f;
 
 .field public p:Z
 
@@ -81,7 +81,7 @@
     .line 1
     const-string v0, "context"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v0, 0x4
 
@@ -105,7 +105,7 @@
     :cond_0
     const-string p3, "context"
 
-    invoke-static {p1, p3}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p3}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 p3, 0x0
 
@@ -180,7 +180,7 @@
     move-result-object v3
 
     .line 17
-    sget-object v5, LTd/c;->c:[I
+    sget-object v5, LVd/c;->c:[I
 
     .line 18
     invoke-virtual {v3, p2, v5, p3, p3}, Landroid/content/res/Resources$Theme;->obtainStyledAttributes(Landroid/util/AttributeSet;[III)Landroid/content/res/TypedArray;
@@ -189,7 +189,7 @@
 
     const-string v3, "obtainStyledAttributes(...)"
 
-    invoke-static {p2, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 19
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
@@ -313,7 +313,7 @@
     iput p1, p0, Lcom/remote/widget/view/GVSwitch;->h:F
 
     .line 34
-    sget p1, Lba/n;->a:I
+    sget p1, Lda/o;->a:I
 
     .line 35
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -506,7 +506,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -966,7 +966,7 @@
     move-result-object v0
 
     .line 67
-    invoke-static {v0}, Lm5/a;->f0(Ljava/lang/CharSequence;)V
+    invoke-static {v0}, Lm5/b;->U(Ljava/lang/CharSequence;)V
 
     .line 68
     .line 69
@@ -1021,7 +1021,7 @@
 
     .line 13
     .line 14
-    sget-object v0, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 15
     .line 16
@@ -1077,11 +1077,11 @@
     .line 39
     .line 40
     .line 41
-    new-instance v1, Lde/h;
+    new-instance v1, Lfe/h;
 
     .line 42
     .line 43
-    invoke-direct {v1, p0, p1}, Lde/h;-><init>(Lcom/remote/widget/view/GVSwitch;Z)V
+    invoke-direct {v1, p0, p1}, Lfe/h;-><init>(Lcom/remote/widget/view/GVSwitch;Z)V
 
     .line 44
     .line 45
@@ -1131,7 +1131,7 @@
     .line 66
     .line 67
     .line 68
-    iget-object v0, p0, Lcom/remote/widget/view/GVSwitch;->o:LNe/f;
+    iget-object v0, p0, Lcom/remote/widget/view/GVSwitch;->o:LPe/f;
 
     .line 69
     .line 70
@@ -1159,7 +1159,7 @@
     move-result-object v2
 
     .line 82
-    invoke-interface {v0, p1, v2}, LNe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1, v2}, LPe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 83
     .line 84
@@ -1207,12 +1207,12 @@
     return-void
 .end method
 
-.method public final setGVSwitchCheckedChangeListener(LNe/f;)V
+.method public final setGVSwitchCheckedChangeListener(LPe/f;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/f;",
+            "LPe/f;",
             ")V"
         }
     .end annotation
@@ -1222,12 +1222,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iput-object p1, p0, Lcom/remote/widget/view/GVSwitch;->o:LNe/f;
+    iput-object p1, p0, Lcom/remote/widget/view/GVSwitch;->o:LPe/f;
 
     .line 7
     .line 8

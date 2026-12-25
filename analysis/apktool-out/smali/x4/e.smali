@@ -1,6 +1,6 @@
 .class public final Lx4/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lx4/g;
@@ -9,11 +9,11 @@
 # instance fields
 .field public final a:Lx4/h;
 
-.field public final b:Lt4/l;
+.field public final b:Lt4/k;
 
 
 # direct methods
-.method public constructor <init>(Lx4/h;Lt4/l;)V
+.method public constructor <init>(Lx4/h;Lt4/k;)V
     .locals 0
 
     .line 1
@@ -26,7 +26,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Lx4/e;->b:Lt4/l;
+    iput-object p2, p0, Lx4/e;->b:Lt4/k;
 
     .line 7
     .line 8
@@ -39,11 +39,11 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lx4/e;->b:Lt4/l;
+    iget-object v0, p0, Lx4/e;->b:Lt4/k;
 
     .line 2
     .line 3
-    instance-of v1, v0, Lt4/r;
+    instance-of v1, v0, Lt4/q;
 
     .line 4
     .line 5
@@ -55,11 +55,11 @@
 
     .line 8
     .line 9
-    check-cast v0, Lt4/r;
+    check-cast v0, Lt4/q;
 
     .line 10
     .line 11
-    iget-object v0, v0, Lt4/r;->a:Ld4/k;
+    iget-object v0, v0, Lt4/q;->a:Ld4/k;
 
     .line 12
     .line 13
@@ -88,7 +88,7 @@
 
     .line 24
     .line 25
-    invoke-interface {v2, v0}, Lv4/b;->d(Ld4/k;)V
+    invoke-interface {v2, v0}, Lv4/b;->b(Ld4/k;)V
 
     .line 26
     .line 27
@@ -97,7 +97,7 @@
 
     .line 29
     :cond_1
-    new-instance v0, LK4/a;
+    new-instance v0, LAe/g;
 
     .line 30
     .line 31

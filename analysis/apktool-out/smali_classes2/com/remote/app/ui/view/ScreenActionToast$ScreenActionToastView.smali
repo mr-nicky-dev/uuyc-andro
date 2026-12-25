@@ -1,6 +1,6 @@
 .class final Lcom/remote/app/ui/view/ScreenActionToast$ScreenActionToastView;
 .super Landroidx/constraintlayout/widget/ConstraintLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,11 +8,11 @@
 
 
 # instance fields
-.field public s:LCc/e;
+.field public s:LEc/e;
 
-.field public t:LH9/d;
+.field public t:LJ9/d;
 
-.field public u:LH9/d;
+.field public u:LJ9/d;
 
 
 # virtual methods
@@ -28,7 +28,7 @@
     move-object p1, p0
 
     .line 5
-    iget-object p2, p1, Lcom/remote/app/ui/view/ScreenActionToast$ScreenActionToastView;->s:LCc/e;
+    iget-object p2, p1, Lcom/remote/app/ui/view/ScreenActionToast$ScreenActionToastView;->s:LEc/e;
 
     .line 6
     .line 7
@@ -36,7 +36,7 @@
 
     .line 8
     .line 9
-    iget-object p2, p2, LCc/e;->d:Landroid/view/View;
+    iget-object p2, p2, LEc/e;->d:Landroid/view/View;
 
     .line 10
     .line 11
@@ -114,7 +114,7 @@
     sub-int/2addr v0, v1
 
     .line 46
-    sget v1, Lba/n;->a:I
+    sget v1, Lda/o;->a:I
 
     .line 47
     .line 48
@@ -213,7 +213,7 @@
     const/4 p2, 0x0
 
     .line 94
-    invoke-static {p2}, LQ9/n;->a(Z)V
+    invoke-static {p2}, LS9/n;->a(Z)V
 
     .line 95
     .line 96

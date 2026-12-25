@@ -1,95 +1,91 @@
 package p213ob;
 
-import D9.C0360f1;
-import com.huawei.hms.framework.common.ContainerUtils;
-import com.netease.push.utils.PushConstantsImpl;
-import com.xiaomi.mipush.sdk.Constants;
-import p357ye.k;
-import p370ze.l;
-import p370ze.x;
+import Af.g;
+import Bf.c;
+import Bf.d;
+import Cf.C0263f;
+import Cf.H;
+import Cf.InterfaceC0282z;
+import Cf.V;
+import Cf.i0;
+import Ef.q;
+import Qe.k;
+import p361yf.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class a {
+public final /* synthetic */ class a implements InterfaceC0282z {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final Object f42804a = x.T(new k("Ctrl", "Ctrl"), new k("Win", "Cmd"), new k("Alt", "Opt"));
+    public static final a f43283a;
+    private static final g descriptor;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final Object f42805b = x.T(new k("Ctrl", "Control"), new k("Win", "Command"), new k("Alt", "Option"));
-
-    /* JADX WARN: Type inference failed for: r1v1, types: [java.lang.Object, java.util.Map] */
-    public static String a(int i10, String str) {
-        String str2;
-        Oe.k.e(str, "keyName");
-        return (i10 == 4 && (str2 = (String) f42804a.get(str)) != null) ? str2 : str;
+    static {
+        a aVar = new a();
+        f43283a = aVar;
+        V v5 = new V("com.remote.keyboard.contract.event.InterruptKeyPressEvent", aVar, 3);
+        v5.l("interrept", true);
+        v5.l("action", true);
+        v5.l("key", false);
+        descriptor = v5;
     }
 
-    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
-    public static String b(int i10, int i11) {
-        String strA = b.a(i11);
-        switch (strA.hashCode()) {
-            case 44332:
-                if (strA.equals("- _")) {
-                    return Constants.ACCEPT_TIME_SEPARATOR_SERVER;
+    @Override // Cf.InterfaceC0282z
+    public final b[] childSerializers() {
+        return new b[]{C0263f.f3903a, i0.f3915a, H.f3852a};
+    }
+
+    @Override // p361yf.a
+    public final Object deserialize(c cVar) {
+        g gVar = descriptor;
+        Bf.a aVarB = cVar.b(gVar);
+        String strK = null;
+        boolean z = true;
+        int i7 = 0;
+        boolean zQ = false;
+        int iG = 0;
+        while (z) {
+            int iU = aVarB.u(gVar);
+            if (iU == -1) {
+                z = false;
+            } else if (iU == 0) {
+                zQ = aVarB.q(gVar, 0);
+                i7 |= 1;
+            } else if (iU == 1) {
+                strK = aVarB.k(gVar, 1);
+                i7 |= 2;
+            } else {
+                if (iU != 2) {
+                    throw new q(iU);
                 }
-                break;
-            case 56789:
-                if (strA.equals(": ;")) {
-                    return ";";
-                }
-                break;
-            case 58696:
-                if (strA.equals("< ,")) {
-                    return ",";
-                }
-                break;
-            case 59656:
-                if (strA.equals("= +")) {
-                    return ContainerUtils.KEY_VALUE_DELIMITER;
-                }
-                break;
-            case 60620:
-                if (strA.equals("> .")) {
-                    return PushConstantsImpl.KEY_SEPARATOR;
-                }
-                break;
-            case 61582:
-                if (strA.equals("? /")) {
-                    return "/";
-                }
-                break;
-            case 119286:
-                if (strA.equals("{ [")) {
-                    return "[";
-                }
-                break;
-            case 120248:
-                if (strA.equals("| \\")) {
-                    return "\\";
-                }
-                break;
-            case 121210:
-                if (strA.equals("} ]")) {
-                    return "]";
-                }
-                break;
-            case 3785506:
-                if (strA.equals("~  `")) {
-                    return "`";
-                }
-                break;
-            case 7900451:
-                if (strA.equals("“ '")) {
-                    return "'";
-                }
-                break;
+                iG = aVarB.g(gVar, 2);
+                i7 |= 4;
+            }
         }
-        return a(i10, strA);
+        aVarB.c(gVar);
+        return new c(strK, i7, iG, zQ);
     }
 
-    public static String c(int i10, String str) {
-        Oe.k.e(str, "skName");
-        return l.u0(b.g(str), "+", null, null, new C0360f1(i10, 13), 30);
+    @Override // p361yf.a
+    public final g getDescriptor() {
+        return descriptor;
+    }
+
+    @Override // p361yf.b
+    public final void serialize(d dVar, Object obj) {
+        c cVar = (c) obj;
+        k.e(cVar, "value");
+        String str = cVar.f43285b;
+        boolean z = cVar.f43284a;
+        g gVar = descriptor;
+        Bf.b bVarB = dVar.b(gVar);
+        if (bVarB.p(gVar) || !z) {
+            bVarB.w(gVar, 0, z);
+        }
+        if (bVarB.p(gVar) || !k.a(str, "kbd_press")) {
+            bVarB.k(gVar, 1, str);
+        }
+        bVarB.C(2, cVar.f43286c, gVar);
+        bVarB.c(gVar);
     }
 }

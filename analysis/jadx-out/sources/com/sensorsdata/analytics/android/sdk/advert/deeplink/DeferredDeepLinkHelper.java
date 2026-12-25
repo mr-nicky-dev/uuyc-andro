@@ -20,7 +20,7 @@ import com.sensorsdata.analytics.android.sdk.util.SADisplayUtil;
 import com.sensorsdata.analytics.android.sdk.util.TimeUtils;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DeferredDeepLinkHelper {
     public static void request(final JSONObject jSONObject, final SensorsDataDeferredDeepLinkCallback sensorsDataDeferredDeepLinkCallback, String str, final boolean z) {
@@ -121,7 +121,7 @@ public class DeferredDeepLinkHelper {
                 }
 
                 @Override // com.sensorsdata.analytics.android.sdk.network.HttpCallback
-                public void onFailure(int i10, String str2) {
+                public void onFailure(int i7, String str2) {
                     this.errorMsg = str2;
                 }
 

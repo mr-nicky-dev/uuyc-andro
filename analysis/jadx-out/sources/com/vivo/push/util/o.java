@@ -15,38 +15,38 @@ import java.net.URL;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class o extends AsyncTask<String, Void, List<Bitmap>> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f30878a;
+    private Context f30095a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private InsideNotificationItem f30879b;
+    private InsideNotificationItem f30096b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private long f30880c;
+    private long f30097c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private boolean f30881d;
+    private boolean f30098d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private int f30882e = 0;
+    private int f30099e = 0;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private NotifyArriveCallbackByUser f30883f;
+    private NotifyArriveCallbackByUser f30100f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private com.vivo.push.g.u.a f30884g;
+    private com.vivo.push.g.u.a f30101g;
 
     public o(Context context, InsideNotificationItem insideNotificationItem, long j, boolean z, com.vivo.push.g.u.a aVar, NotifyArriveCallbackByUser notifyArriveCallbackByUser) {
-        this.f30878a = context;
-        this.f30879b = insideNotificationItem;
-        this.f30880c = j;
-        this.f30881d = z;
-        this.f30884g = aVar;
-        this.f30883f = notifyArriveCallbackByUser;
+        this.f30095a = context;
+        this.f30096b = insideNotificationItem;
+        this.f30097c = j;
+        this.f30098d = z;
+        this.f30101g = aVar;
+        this.f30100f = notifyArriveCallbackByUser;
     }
 
     @Override // android.os.AsyncTask
@@ -65,16 +65,16 @@ public final class o extends AsyncTask<String, Void, List<Bitmap>> {
     public List<Bitmap> doInBackground(String... strArr) throws Throwable {
         InputStream inputStream;
         Bitmap bitmapDecodeStream;
-        this.f30882e = this.f30879b.getNotifyDisplayStatus();
+        this.f30099e = this.f30096b.getNotifyDisplayStatus();
         InputStream inputStream2 = null;
-        if (!this.f30881d) {
+        if (!this.f30098d) {
             t.d("ImageDownTask", "bitmap is not display by forbid net");
             return null;
         }
         ArrayList arrayList = new ArrayList();
-        for (int i10 = 0; i10 < 2; i10++) {
-            String str = strArr[i10];
-            t.d("ImageDownTask", "imgUrl=" + str + " i=" + i10);
+        for (int i7 = 0; i7 < 2; i7++) {
+            String str = strArr[i7];
+            t.d("ImageDownTask", "imgUrl=" + str + " i=" + i7);
             if (!TextUtils.isEmpty(str)) {
                 try {
                     HttpURLConnection httpURLConnection = (HttpURLConnection) new URL(str).openConnection();
@@ -134,7 +134,7 @@ public final class o extends AsyncTask<String, Void, List<Bitmap>> {
                     th = th2;
                 }
                 arrayList.add(bitmapDecodeStream);
-            } else if (i10 == 0) {
+            } else if (i7 == 0) {
                 arrayList.add(null);
             }
         }

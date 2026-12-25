@@ -1,61 +1,41 @@
 package R1;
 
 import java.util.ArrayList;
-import p204o1.b0;
+import java.util.List;
+import p204o1.O;
+import p204o1.P;
+import p204o1.Q;
+import p204o1.S;
 import p204o1.c0;
-import p357ye.A;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class m extends Oe.l implements Ne.d {
+public final class m implements P {
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f12443b;
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static final m f12466a = new m();
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ ArrayList f12444c;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ m(int i10, ArrayList arrayList) {
-        super(1);
-        this.f12443b = i10;
-        this.f12444c = arrayList;
-    }
-
-    @Override // Ne.d
-    public final Object e(Object obj) {
-        switch (this.f12443b) {
-            case 0:
-                b0 b0Var = (b0) obj;
-                ArrayList arrayList = this.f12444c;
-                int iF = D5.a.F(arrayList);
-                if (iF >= 0) {
-                    int i10 = 0;
-                    while (true) {
-                        b0.i(b0Var, (c0) arrayList.get(i10), 0, 0);
-                        if (i10 != iF) {
-                            i10++;
-                        }
-                    }
-                }
-                break;
-            case 1:
-                b0 b0Var2 = (b0) obj;
-                ArrayList arrayList2 = this.f12444c;
-                int size = arrayList2.size();
-                for (int i11 = 0; i11 < size; i11++) {
-                    b0Var2.f((c0) arrayList2.get(i11), 0, 0, 0.0f);
-                }
-                break;
-            default:
-                b0 b0Var3 = (b0) obj;
-                ArrayList arrayList3 = this.f12444c;
-                int size2 = arrayList3.size();
-                for (int i12 = 0; i12 < size2; i12++) {
-                    b0.k(b0Var3, (c0) arrayList3.get(i12), 0, 0);
-                }
-                break;
+    @Override // p204o1.P
+    public final Q d(S s10, List list, long j) {
+        int size = list.size();
+        Be.u uVar = Be.u.f2605a;
+        if (size == 0) {
+            return s10.I(0, 0, uVar, f.f12445f);
         }
-        return A.f48718a;
+        if (size == 1) {
+            c0 c0VarW = ((O) list.get(0)).w(j);
+            return s10.I(c0VarW.f43015a, c0VarW.f43016b, uVar, new k(c0VarW, 0));
+        }
+        ArrayList arrayList = new ArrayList(list.size());
+        int size2 = list.size();
+        int iMax = 0;
+        int iMax2 = 0;
+        for (int i7 = 0; i7 < size2; i7++) {
+            c0 c0VarW2 = ((O) list.get(i7)).w(j);
+            iMax = Math.max(iMax, c0VarW2.f43015a);
+            iMax2 = Math.max(iMax2, c0VarW2.f43016b);
+            arrayList.add(c0VarW2);
+        }
+        return s10.I(iMax, iMax2, uVar, new l(0, arrayList));
     }
 }

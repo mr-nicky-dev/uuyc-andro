@@ -1,9 +1,9 @@
 .class public final LQ3/g;
-.super LOe/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # static fields
@@ -22,7 +22,7 @@
     const/4 v1, 0x1
 
     .line 4
-    invoke-direct {v0, v1}, LOe/l;-><init>(I)V
+    invoke-direct {v0, v1}, LQe/l;-><init>(I)V
 
     .line 5
     .line 6
@@ -36,7 +36,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
     .line 1
@@ -48,7 +48,7 @@
 
     .line 4
     .line 5
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7

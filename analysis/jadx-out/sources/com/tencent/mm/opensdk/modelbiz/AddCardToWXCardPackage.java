@@ -1,6 +1,7 @@
 package com.tencent.mm.opensdk.modelbiz;
 
 import android.os.Bundle;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.tencent.mm.opensdk.modelbase.BaseReq;
 import com.tencent.mm.opensdk.modelbase.BaseResp;
 import java.util.LinkedList;
@@ -9,7 +10,6 @@ import org.json.JSONArray;
 import org.json.JSONObject;
 import org.json.JSONStringer;
 import org.json.JSONTokener;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes2.dex */
 public class AddCardToWXCardPackage {
@@ -62,7 +62,7 @@ public class AddCardToWXCardPackage {
                 jSONStringer.endArray();
                 jSONStringer.endObject();
             } catch (Exception e5) {
-                c0.y(e5, new StringBuilder("Req.toBundle exception:"), AddCardToWXCardPackage.TAG);
+                e.y(e5, new StringBuilder("Req.toBundle exception:"), AddCardToWXCardPackage.TAG);
             }
             bundle.putString("_wxapi_add_card_to_wx_card_list", jSONStringer.toString());
         }
@@ -92,8 +92,8 @@ public class AddCardToWXCardPackage {
             }
             try {
                 JSONArray jSONArray = ((JSONObject) new JSONTokener(string).nextValue()).getJSONArray("card_list");
-                for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                    JSONObject jSONObject = jSONArray.getJSONObject(i10);
+                for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                    JSONObject jSONObject = jSONArray.getJSONObject(i7);
                     WXCardItem wXCardItem = new WXCardItem();
                     wXCardItem.cardId = jSONObject.optString("card_id");
                     wXCardItem.cardExtMsg = jSONObject.optString("card_ext");
@@ -101,7 +101,7 @@ public class AddCardToWXCardPackage {
                     this.cardArrary.add(wXCardItem);
                 }
             } catch (Exception e5) {
-                c0.y(e5, new StringBuilder("fromBundle exception: "), AddCardToWXCardPackage.TAG);
+                e.y(e5, new StringBuilder("fromBundle exception: "), AddCardToWXCardPackage.TAG);
             }
         }
 
@@ -135,7 +135,7 @@ public class AddCardToWXCardPackage {
                 jSONStringer.endArray();
                 jSONStringer.endObject();
             } catch (Exception e5) {
-                c0.y(e5, new StringBuilder("Resp.toBundle exception:"), AddCardToWXCardPackage.TAG);
+                e.y(e5, new StringBuilder("Resp.toBundle exception:"), AddCardToWXCardPackage.TAG);
             }
             bundle.putString("_wxapi_add_card_to_wx_card_list", jSONStringer.toString());
         }

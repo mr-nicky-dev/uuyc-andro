@@ -7,28 +7,28 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class E2 {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public D2 f24394c;
+    public D2 f23626c;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final C1544l f24396e;
+    public final C1336l f23628e;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public volatile boolean f24392a = true;
+    public volatile boolean f23624a = true;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public volatile int f24393b = 1;
+    public volatile int f23625b = 1;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public ArrayList f24395d = null;
+    public ArrayList f23627d = null;
 
-    public E2(C1544l c1544l, LinkedHashMap linkedHashMap) {
-        this.f24396e = c1544l;
-        this.f24394c = new D2(this, linkedHashMap);
+    public E2(C1336l c1336l, LinkedHashMap linkedHashMap) {
+        this.f23628e = c1336l;
+        this.f23626c = new D2(this, linkedHashMap);
     }
 
     public final D2 a(ArrayList arrayList) {
@@ -43,7 +43,7 @@ public final class E2 {
 
     public final ArrayList b(D2 d9) {
         ArrayList arrayList = new ArrayList();
-        Iterator it = (Iterator) ((B2) ((C2) d9.entrySet()).iterator()).f24357c;
+        Iterator it = (Iterator) ((B2) ((C2) d9.entrySet()).iterator()).f23589c;
         if (!it.hasNext()) {
             return arrayList;
         }
@@ -54,41 +54,41 @@ public final class E2 {
     }
 
     public final void c() {
-        if (!this.f24392a) {
+        if (!this.f23624a) {
             throw new UnsupportedOperationException();
         }
     }
 
     public final List d() {
-        if (this.f24393b == 1) {
+        if (this.f23625b == 1) {
             synchronized (this) {
                 try {
-                    if (this.f24393b == 1) {
-                        this.f24395d = b(this.f24394c);
-                        this.f24393b = 3;
+                    if (this.f23625b == 1) {
+                        this.f23627d = b(this.f23626c);
+                        this.f23625b = 3;
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return Collections.unmodifiableList(this.f24395d);
+        return Collections.unmodifiableList(this.f23627d);
     }
 
     public final Map e() {
-        if (this.f24393b == 2) {
+        if (this.f23625b == 2) {
             synchronized (this) {
                 try {
-                    if (this.f24393b == 2) {
-                        this.f24394c = a(this.f24395d);
-                        this.f24393b = 3;
+                    if (this.f23625b == 2) {
+                        this.f23626c = a(this.f23627d);
+                        this.f23625b = 3;
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return Collections.unmodifiableMap(this.f24394c);
+        return Collections.unmodifiableMap(this.f23626c);
     }
 
     public final boolean equals(Object obj) {
@@ -99,25 +99,25 @@ public final class E2 {
     }
 
     public final List f() {
-        if (this.f24393b != 2) {
-            if (this.f24393b == 1) {
-                this.f24395d = b(this.f24394c);
+        if (this.f23625b != 2) {
+            if (this.f23625b == 1) {
+                this.f23627d = b(this.f23626c);
             }
-            this.f24394c = null;
-            this.f24393b = 2;
+            this.f23626c = null;
+            this.f23625b = 2;
         }
-        return this.f24395d;
+        return this.f23627d;
     }
 
     public final D2 g() {
-        if (this.f24393b != 1) {
-            if (this.f24393b == 2) {
-                this.f24394c = a(this.f24395d);
+        if (this.f23625b != 1) {
+            if (this.f23625b == 2) {
+                this.f23626c = a(this.f23627d);
             }
-            this.f24395d = null;
-            this.f24393b = 1;
+            this.f23627d = null;
+            this.f23625b = 1;
         }
-        return this.f24394c;
+        return this.f23626c;
     }
 
     public final int hashCode() {

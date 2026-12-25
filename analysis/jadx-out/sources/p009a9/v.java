@@ -1,28 +1,28 @@
 package p009a9;
 
-import Oe.k;
-import p179m5.d;
-import p298ub.EnumC2646s;
-import p298ub.F;
+import A0.AbstractC0055b;
+import Qe.k;
+import Qf.l;
+import p325wb.F;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class v extends d {
+public final class v extends l {
 
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final F f17307a;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final F f17801d;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Object f17308b;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final Object f17802e;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final EnumC2646s f17309c;
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final String f17803f;
 
-    public v(F f10, Object obj, EnumC2646s enumC2646s) {
-        k.e(enumC2646s, "grant");
-        this.f17307a = f10;
-        this.f17308b = obj;
-        this.f17309c = enumC2646s;
+    public v(F f10, Object obj, String str) {
+        k.e(str, "popupId");
+        this.f17801d = f10;
+        this.f17802e = obj;
+        this.f17803f = str;
     }
 
     public final boolean equals(Object obj) {
@@ -33,26 +33,31 @@ public final class v extends d {
             return false;
         }
         v vVar = (v) obj;
-        return this.f17307a == vVar.f17307a && k.a(this.f17308b, vVar.f17308b) && this.f17309c == vVar.f17309c;
+        return this.f17801d == vVar.f17801d && k.a(this.f17802e, vVar.f17802e) && k.a(this.f17803f, vVar.f17803f);
     }
 
     public final int hashCode() {
-        int iHashCode = this.f17307a.hashCode() * 31;
-        Object obj = this.f17308b;
-        return this.f17309c.hashCode() + ((iHashCode + (obj == null ? 0 : obj.hashCode())) * 31);
+        int iHashCode = this.f17801d.hashCode() * 31;
+        Object obj = this.f17802e;
+        return this.f17803f.hashCode() + ((iHashCode + (obj == null ? 0 : obj.hashCode())) * 31);
     }
 
-    @Override // p179m5.d
-    public final F s() {
-        return this.f17307a;
+    @Override // Qf.l
+    public final F l() {
+        return this.f17801d;
     }
 
-    @Override // p179m5.d
-    public final Object t() {
-        return this.f17308b;
+    @Override // Qf.l
+    public final Object m() {
+        return this.f17802e;
     }
 
     public final String toString() {
-        return "Passed(key=" + this.f17307a + ", level=" + this.f17308b + ", grant=" + this.f17309c + ")";
+        StringBuilder sb2 = new StringBuilder("DirectPurchase(key=");
+        sb2.append(this.f17801d);
+        sb2.append(", level=");
+        sb2.append(this.f17802e);
+        sb2.append(", popupId=");
+        return AbstractC0055b.o(sb2, this.f17803f, ")");
     }
 }

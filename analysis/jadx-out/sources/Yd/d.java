@@ -1,49 +1,69 @@
 package Yd;
 
-import Vc.p;
-import com.remote.app.ui.floatwindow.ScreenSurfaceFloatView;
-import com.remote.widget.floatwindow.FloatingEdgeView;
-import p354y9.m;
-import p357ye.A;
+import android.animation.Animator;
+import android.view.View;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class d implements Ne.a {
+public final class d implements Animator.AnimatorListener {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f16189a;
+    public final /* synthetic */ int f16203a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ FloatingEdgeView f16190b;
+    public final /* synthetic */ View f16204b;
 
-    public /* synthetic */ d(FloatingEdgeView floatingEdgeView, int i10) {
-        this.f16189a = i10;
-        this.f16190b = floatingEdgeView;
+    public /* synthetic */ d(View view, int i7) {
+        this.f16203a = i7;
+        this.f16204b = view;
     }
 
-    @Override // Ne.a
-    public final Object invoke() {
-        int i10 = this.f16189a;
-        FloatingEdgeView floatingEdgeView = this.f16190b;
-        switch (i10) {
+    @Override // android.animation.Animator.AnimatorListener
+    public final void onAnimationCancel(Animator animator) {
+        int i7 = this.f16203a;
+    }
+
+    @Override // android.animation.Animator.AnimatorListener
+    public final void onAnimationEnd(Animator animator) {
+        int i7 = this.f16203a;
+    }
+
+    @Override // android.animation.Animator.AnimatorListener
+    public final void onAnimationRepeat(Animator animator) {
+        int i7 = this.f16203a;
+    }
+
+    @Override // android.animation.Animator.AnimatorListener
+    public final void onAnimationStart(Animator animator) {
+        switch (this.f16203a) {
             case 0:
-                e eVar = floatingEdgeView.f30142u;
-                if (eVar != null) {
-                    ScreenSurfaceFloatView.x((ScreenSurfaceFloatView) ((m) eVar).f48469a);
-                }
-                return A.f48718a;
-            case 1:
-                int i11 = FloatingEdgeView.f30130F;
-                return new i(new p(19), new R8.b(4), floatingEdgeView);
-            case 2:
-                int i12 = FloatingEdgeView.f30130F;
-                return new i(new p(20), new R8.b(5), floatingEdgeView);
-            case 3:
-                int i13 = FloatingEdgeView.f30130F;
-                return new i(new p(18), new R8.b(3), floatingEdgeView);
+                View view = this.f16204b;
+                view.setScaleX(0.2f);
+                view.setScaleY(0.2f);
+                break;
             default:
-                int i14 = FloatingEdgeView.f30130F;
-                return new i(new p(21), new R8.b(6), floatingEdgeView);
+                View view2 = this.f16204b;
+                view2.setScaleX(0.2f);
+                view2.setScaleY(0.2f);
+                break;
         }
+    }
+
+    private final void a(Animator animator) {
+    }
+
+    private final void b(Animator animator) {
+    }
+
+    private final void c(Animator animator) {
+    }
+
+    private final void d(Animator animator) {
+    }
+
+    private final void e(Animator animator) {
+    }
+
+    private final void f(Animator animator) {
     }
 }

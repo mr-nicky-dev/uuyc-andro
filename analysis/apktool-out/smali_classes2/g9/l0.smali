@@ -1,87 +1,71 @@
 .class public final Lg9/l0;
-.super Lg9/B0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
 
 
-# static fields
-.field public static final a:Lg9/l0;
+# instance fields
+.field public synthetic a:Ljava/lang/Object;
+
+.field public b:I
+
+.field public final synthetic c:Lf9/B0;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Lf9/B0;LEe/e;)V
+    .locals 0
 
     .line 1
-    new-instance v0, Lg9/l0;
+    iput-object p1, p0, Lg9/l0;->c:Lf9/B0;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lg9/l0;->a:Lg9/l0;
-
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
     .line 1
-    const/4 v0, 0x1
+    iput-object p1, p0, Lg9/l0;->a:Ljava/lang/Object;
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
-    .line 4
-    return v0
+    iget p1, p0, Lg9/l0;->b:I
 
+    .line 4
     .line 5
-    :cond_0
-    instance-of p1, p1, Lg9/l0;
+    const/high16 v0, -0x80000000
 
     .line 6
     .line 7
-    if-nez p1, :cond_1
+    or-int/2addr p1, v0
 
     .line 8
-    .line 9
-    const/4 p1, 0x0
+    iput p1, p0, Lg9/l0;->b:I
 
+    .line 9
     .line 10
-    return p1
+    iget-object p1, p0, Lg9/l0;->c:Lf9/B0;
 
     .line 11
-    :cond_1
-    return v0
-.end method
+    .line 12
+    const/4 v0, 0x0
 
-.method public final hashCode()I
-    .locals 1
+    .line 13
+    invoke-virtual {p1, v0, p0}, Lf9/B0;->b(Ljava/lang/Object;LEe/e;)Ljava/lang/Object;
 
-    .line 1
-    const v0, -0x4cc48e54
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
 
-    .line 2
-    .line 3
-    .line 4
-    return v0
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    const-string v0, "ControlCenter"
-
-    .line 2
-    .line 3
-    return-object v0
+    .line 17
+    return-object p1
 .end method

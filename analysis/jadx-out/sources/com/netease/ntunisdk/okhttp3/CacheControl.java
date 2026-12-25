@@ -5,7 +5,7 @@ import com.meizu.cloud.pushsdk.constants.PushConstants;
 import com.netease.ntunisdk.okhttp3.internal.http.HttpHeaders;
 import java.util.concurrent.TimeUnit;
 import javax.annotation.Nullable;
-import p109h8.e;
+import p112h8.e;
 
 /* JADX INFO: loaded from: classes.dex */
 public final class CacheControl {
@@ -46,29 +46,29 @@ public final class CacheControl {
             return this;
         }
 
-        public Builder maxAge(int i10, TimeUnit timeUnit) {
-            if (i10 < 0) {
-                throw new IllegalArgumentException(e.i(i10, "maxAge < 0: "));
+        public Builder maxAge(int i7, TimeUnit timeUnit) {
+            if (i7 < 0) {
+                throw new IllegalArgumentException(e.i(i7, "maxAge < 0: "));
             }
-            long seconds = timeUnit.toSeconds(i10);
+            long seconds = timeUnit.toSeconds(i7);
             this.maxAgeSeconds = seconds > 2147483647L ? NetworkUtil.UNAVAILABLE : (int) seconds;
             return this;
         }
 
-        public Builder maxStale(int i10, TimeUnit timeUnit) {
-            if (i10 < 0) {
-                throw new IllegalArgumentException(e.i(i10, "maxStale < 0: "));
+        public Builder maxStale(int i7, TimeUnit timeUnit) {
+            if (i7 < 0) {
+                throw new IllegalArgumentException(e.i(i7, "maxStale < 0: "));
             }
-            long seconds = timeUnit.toSeconds(i10);
+            long seconds = timeUnit.toSeconds(i7);
             this.maxStaleSeconds = seconds > 2147483647L ? NetworkUtil.UNAVAILABLE : (int) seconds;
             return this;
         }
 
-        public Builder minFresh(int i10, TimeUnit timeUnit) {
-            if (i10 < 0) {
-                throw new IllegalArgumentException(e.i(i10, "minFresh < 0: "));
+        public Builder minFresh(int i7, TimeUnit timeUnit) {
+            if (i7 < 0) {
+                throw new IllegalArgumentException(e.i(i7, "minFresh < 0: "));
             }
-            long seconds = timeUnit.toSeconds(i10);
+            long seconds = timeUnit.toSeconds(i7);
             this.minFreshSeconds = seconds > 2147483647L ? NetworkUtil.UNAVAILABLE : (int) seconds;
             return this;
         }
@@ -189,14 +189,14 @@ public final class CacheControl {
     /* JADX WARN: Code duplicated, block: B:65:0x0139  */
     /* JADX WARN: Code duplicated, block: B:83:0x013b A[SYNTHETIC] */
     public static CacheControl parse(Headers headers) {
-        int i10;
+        int i7;
         int iSkipUntil;
         String strTrim;
         int iSkipUntil2;
         String strTrim2;
         Headers headers2 = headers;
         int size = headers2.size();
-        int i11 = 0;
+        int i10 = 0;
         boolean z = true;
         String str = null;
         boolean z2 = false;
@@ -211,16 +211,16 @@ public final class CacheControl {
         boolean z14 = false;
         boolean z15 = false;
         boolean z16 = false;
-        while (i11 < size) {
-            String strName = headers2.name(i11);
-            String strValue = headers2.value(i11);
+        while (i10 < size) {
+            String strName = headers2.name(i10);
+            String strValue = headers2.value(i10);
             if (strName.equalsIgnoreCase("Cache-Control")) {
                 if (str == null) {
                     str = strValue;
                 }
-                for (i10 = 0; i10 < strValue.length(); i10 = iSkipUntil2) {
-                    iSkipUntil = HttpHeaders.skipUntil(strValue, i10, "=,;");
-                    strTrim = strValue.substring(i10, iSkipUntil).trim();
+                for (i7 = 0; i7 < strValue.length(); i7 = iSkipUntil2) {
+                    iSkipUntil = HttpHeaders.skipUntil(strValue, i7, "=,;");
+                    strTrim = strValue.substring(i7, iSkipUntil).trim();
                     if (iSkipUntil != strValue.length() || strValue.charAt(iSkipUntil) == ',' || strValue.charAt(iSkipUntil) == ';') {
                         iSkipUntil2 = iSkipUntil + 1;
                         strTrim2 = null;
@@ -230,9 +230,9 @@ public final class CacheControl {
                             iSkipUntil2 = HttpHeaders.skipUntil(strValue, iSkipWhitespace, ",;");
                             strTrim2 = strValue.substring(iSkipWhitespace, iSkipUntil2).trim();
                         } else {
-                            int i12 = iSkipWhitespace + 1;
-                            int iSkipUntil3 = HttpHeaders.skipUntil(strValue, i12, "\"");
-                            strTrim2 = strValue.substring(i12, iSkipUntil3);
+                            int i11 = iSkipWhitespace + 1;
+                            int iSkipUntil3 = HttpHeaders.skipUntil(strValue, i11, "\"");
+                            strTrim2 = strValue.substring(i11, iSkipUntil3);
                             iSkipUntil2 = iSkipUntil3 + 1;
                         }
                     }
@@ -264,18 +264,18 @@ public final class CacheControl {
                         }
                     }
                 }
-                i11++;
+                i10++;
                 headers2 = headers;
             } else {
                 if (strName.equalsIgnoreCase("Pragma")) {
                 }
-                i11++;
+                i10++;
                 headers2 = headers;
             }
             z = false;
-            while (i10 < strValue.length()) {
-                iSkipUntil = HttpHeaders.skipUntil(strValue, i10, "=,;");
-                strTrim = strValue.substring(i10, iSkipUntil).trim();
+            while (i7 < strValue.length()) {
+                iSkipUntil = HttpHeaders.skipUntil(strValue, i7, "=,;");
+                strTrim = strValue.substring(i7, iSkipUntil).trim();
                 if (iSkipUntil != strValue.length()) {
                     iSkipUntil2 = iSkipUntil + 1;
                     strTrim2 = null;
@@ -311,7 +311,7 @@ public final class CacheControl {
                     }
                 }
             }
-            i11++;
+            i10++;
             headers2 = headers;
         }
         return new CacheControl(z2, z10, seconds, seconds2, z11, z12, z13, seconds3, seconds4, z14, z15, z16, !z ? null : str);
@@ -375,16 +375,16 @@ public final class CacheControl {
         return strHeaderValue;
     }
 
-    private CacheControl(boolean z, boolean z2, int i10, int i11, boolean z10, boolean z11, boolean z12, int i12, int i13, boolean z13, boolean z14, boolean z15, @Nullable String str) {
+    private CacheControl(boolean z, boolean z2, int i7, int i10, boolean z10, boolean z11, boolean z12, int i11, int i12, boolean z13, boolean z14, boolean z15, @Nullable String str) {
         this.noCache = z;
         this.noStore = z2;
-        this.maxAgeSeconds = i10;
-        this.sMaxAgeSeconds = i11;
+        this.maxAgeSeconds = i7;
+        this.sMaxAgeSeconds = i10;
         this.isPrivate = z10;
         this.isPublic = z11;
         this.mustRevalidate = z12;
-        this.maxStaleSeconds = i12;
-        this.minFreshSeconds = i13;
+        this.maxStaleSeconds = i11;
+        this.minFreshSeconds = i12;
         this.onlyIfCached = z13;
         this.noTransform = z14;
         this.immutable = z15;

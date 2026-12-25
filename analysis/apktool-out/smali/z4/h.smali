@@ -1,6 +1,6 @@
 .class public final synthetic Lz4/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/concurrent/Callable;
@@ -96,7 +96,7 @@
 
     .line 22
     .line 23
-    sget-object v0, Lt5/a;->j:LI4/d;
+    sget-object v0, LQf/l;->b:LI4/d;
 
     .line 24
     .line 25
@@ -112,7 +112,7 @@
 
     .line 30
     :try_start_0
-    sget-object v0, Lt5/a;->j:LI4/d;
+    sget-object v0, LQf/l;->b:LI4/d;
 
     .line 31
     .line 32
@@ -132,7 +132,7 @@
     move-result-object v4
 
     .line 40
-    sget-object v5, Lt5/a;->k:LI4/c;
+    sget-object v5, LQf/l;->c:LI4/c;
 
     .line 41
     .line 42
@@ -150,7 +150,7 @@
 
     .line 47
     :try_start_1
-    sget-object v7, Lt5/a;->k:LI4/c;
+    sget-object v7, LQf/l;->c:LI4/c;
 
     .line 48
     .line 49
@@ -162,11 +162,11 @@
 
     .line 52
     .line 53
-    new-instance v8, LM3/r;
+    new-instance v8, LM3/p;
 
     .line 54
     .line 55
-    invoke-direct {v8, v4}, LM3/r;-><init>(Landroid/content/Context;)V
+    invoke-direct {v8, v4}, LM3/p;-><init>(Landroid/content/Context;)V
 
     .line 56
     .line 57
@@ -179,7 +179,7 @@
     .line 60
     .line 61
     .line 62
-    sput-object v7, Lt5/a;->k:LI4/c;
+    sput-object v7, LQf/l;->c:LI4/c;
 
     .line 63
     .line 64
@@ -230,7 +230,7 @@
     .line 78
     .line 79
     .line 80
-    sput-object v0, Lt5/a;->j:LI4/d;
+    sput-object v0, LQf/l;->b:LI4/d;
 
     .line 81
     .line 82
@@ -288,7 +288,7 @@
     .line 98
     .line 99
     :try_start_3
-    invoke-virtual {v0, v3}, LI4/c;->x(Ljava/lang/String;)Ljava/io/File;
+    invoke-virtual {v0, v3}, LI4/c;->m(Ljava/lang/String;)Ljava/io/File;
 
     .line 100
     .line 101
@@ -317,7 +317,7 @@
     .line 110
     .line 111
     .line 112
-    invoke-static {v0, v8}, LF/h;->f(Ljava/io/File;Ljava/io/FileInputStream;)Ljava/io/FileInputStream;
+    invoke-static {v0, v8}, LU3/f;->h(Ljava/io/File;Ljava/io/FileInputStream;)Ljava/io/FileInputStream;
 
     .line 113
     .line 114
@@ -574,7 +574,7 @@
     .line 230
     .line 231
     :try_start_5
-    invoke-static {v3}, LQ4/a;->s(Ljava/lang/String;)LI4/a;
+    invoke-static {v3}, LQ4/a;->u(Ljava/lang/String;)LI4/a;
 
     .line 232
     .line 233
@@ -643,7 +643,7 @@
     move-result-object v5
 
     .line 258
-    invoke-virtual/range {v1 .. v6}, LI4/d;->I(Landroid/content/Context;Ljava/lang/String;Ljava/io/InputStream;Ljava/lang/String;Ljava/lang/String;)Lz4/w;
+    invoke-virtual/range {v1 .. v6}, LI4/d;->s(Landroid/content/Context;Ljava/lang/String;Ljava/io/InputStream;Ljava/lang/String;Ljava/lang/String;)Lz4/w;
 
     .line 259
     .line 260

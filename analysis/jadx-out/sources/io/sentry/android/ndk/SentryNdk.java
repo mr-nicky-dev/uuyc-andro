@@ -8,7 +8,7 @@ import io.sentry.protocol.r;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class SentryNdk {
     private static final CountDownLatch loadLibraryLatch = new CountDownLatch(1);
@@ -33,7 +33,7 @@ public final class SentryNdk {
 
     public static void init(SentryAndroidOptions sentryAndroidOptions) {
         r sdkVersion = sentryAndroidOptions.getSdkVersion();
-        int i10 = e.f38416a;
+        int i7 = e.f38708a;
         if (sdkVersion != null) {
             S1.d().b("maven:io.sentry:sentry-android-ndk", "8.16.0");
         }
@@ -42,10 +42,10 @@ public final class SentryNdk {
                 throw new IllegalStateException("Timeout waiting for Sentry NDK library to load");
             }
             String dsn = sentryAndroidOptions.getDsn();
-            p000a.a.y(dsn, "DSN is required for sentry-ndk");
+            p121i1.c.R(dsn, "DSN is required for sentry-ndk");
             boolean zIsDebug = sentryAndroidOptions.isDebug();
             String outboxPath = sentryAndroidOptions.getOutboxPath();
-            p000a.a.y(outboxPath, "outbox path is required for sentry-ndk");
+            p121i1.c.R(outboxPath, "outbox path is required for sentry-ndk");
             NdkOptions ndkOptions = new NdkOptions(dsn, zIsDebug, outboxPath, sentryAndroidOptions.getRelease(), sentryAndroidOptions.getEnvironment(), sentryAndroidOptions.getDist(), sentryAndroidOptions.getMaxBreadcrumbs(), sentryAndroidOptions.getNativeSdkName());
             int ndkHandlerStrategy = sentryAndroidOptions.getNdkHandlerStrategy();
             if (ndkHandlerStrategy == S.SENTRY_HANDLER_STRATEGY_DEFAULT.getValue()) {

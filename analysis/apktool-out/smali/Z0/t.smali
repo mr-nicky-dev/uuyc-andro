@@ -1,6 +1,6 @@
 .class public final synthetic LZ0/t;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/function/DoubleUnaryOperator;
@@ -9,11 +9,11 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:LNe/d;
+.field public final synthetic b:LPe/d;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILNe/d;)V
+.method public synthetic constructor <init>(ILPe/d;)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p2, p0, LZ0/t;->b:LNe/d;
+    iput-object p2, p0, LZ0/t;->b:LPe/d;
 
     .line 4
     .line 5
@@ -48,7 +48,7 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, LZ0/t;->b:LNe/d;
+    iget-object v0, p0, LZ0/t;->b:LPe/d;
 
     .line 7
     .line 8
@@ -60,7 +60,7 @@
     move-result-object p1
 
     .line 12
-    invoke-interface {v0, p1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -84,7 +84,7 @@
 
     .line 23
     :pswitch_0
-    iget-object v0, p0, LZ0/t;->b:LNe/d;
+    iget-object v0, p0, LZ0/t;->b:LPe/d;
 
     .line 24
     .line 25
@@ -96,7 +96,7 @@
     move-result-object p1
 
     .line 29
-    invoke-interface {v0, p1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 30
     .line 31

@@ -20,22 +20,22 @@ import java.util.Iterator;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SDKSwitcher {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static SDKSwitcher f27358c;
+    private static SDKSwitcher f26587c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private HashMap<String, String> f27359a = new HashMap<>();
+    private HashMap<String, String> f26588a = new HashMap<>();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private HashMap<String, Boolean> f27360b = new HashMap<>();
+    private HashMap<String, Boolean> f26589b = new HashMap<>();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface ParseDoneCallback {
         void onResult(HashMap<String, Boolean> map);
     }
@@ -45,13 +45,13 @@ public class SDKSwitcher {
             String channel = SdkMgr.getInst().getChannel();
             String sDKVersion = SdkMgr.getInst().getSDKVersion(channel);
             String baseVersion = SdkMgr.getBaseVersion();
-            StringBuilder sbI = AbstractC2594p.i("mOs=android, mChannel=", channel, ", mChannelVersion=", sDKVersion, ", mCommonVersion=");
+            StringBuilder sbI = AbstractC2552p.i("mOs=android, mChannel=", channel, ", mChannelVersion=", sDKVersion, ", mCommonVersion=");
             sbI.append(baseVersion);
             UniSdkUtils.i("SDKSwitcher", sbI.toString());
-            this.f27359a.put("os", "android");
-            this.f27359a.put("channel", channel);
-            this.f27359a.put("channel_version", sDKVersion);
-            this.f27359a.put("common_version", baseVersion);
+            this.f26588a.put("os", "android");
+            this.f26588a.put("channel", channel);
+            this.f26588a.put("channel_version", sDKVersion);
+            this.f26588a.put("common_version", baseVersion);
         }
     }
 
@@ -67,8 +67,8 @@ public class SDKSwitcher {
             if ("$or".equals(next)) {
                 JSONArray jSONArrayOptJSONArray = jSONObject.optJSONArray("$or");
                 if (jSONArrayOptJSONArray != null && jSONArrayOptJSONArray.length() > 0) {
-                    for (int i10 = 0; i10 < jSONArrayOptJSONArray.length(); i10++) {
-                        JSONObject jSONObjectOptJSONObject = jSONArrayOptJSONArray.optJSONObject(i10);
+                    for (int i7 = 0; i7 < jSONArrayOptJSONArray.length(); i7++) {
+                        JSONObject jSONObjectOptJSONObject = jSONArrayOptJSONArray.optJSONObject(i7);
                         Iterator<String> itKeys2 = jSONObjectOptJSONObject.keys();
                         while (itKeys2.hasNext()) {
                             String next2 = itKeys2.next();
@@ -97,19 +97,19 @@ public class SDKSwitcher {
     }
 
     public static SDKSwitcher getInstance() {
-        if (f27358c == null) {
-            f27358c = new SDKSwitcher();
+        if (f26587c == null) {
+            f26587c = new SDKSwitcher();
         }
-        return f27358c;
+        return f26587c;
     }
 
     public HashMap<String, Boolean> getSDKSwitcherMap() {
-        return this.f27360b;
+        return this.f26589b;
     }
 
     public void start(ParseDoneCallback parseDoneCallback, Context context) {
         UniSdkUtils.i("SDKSwitcher", "SDKSwitcher [start] start");
-        if (this.f27359a.size() == 0) {
+        if (this.f26588a.size() == 0) {
             UniSdkUtils.i("SDKSwitcher", "SDKSwitcher [start] param error");
         } else {
             a(context, parseDoneCallback, false);
@@ -261,12 +261,12 @@ public class SDKSwitcher {
                         JSONArray jSONArray = jSONObject2.getJSONArray("$or");
                         UniSdkUtils.i("SDKSwitcher", "query_array=" + jSONArray + ", length=" + jSONArray.length());
                         zB = false;
-                        for (int i10 = 0; i10 < jSONArray.length(); i10++) {
+                        for (int i7 = 0; i7 < jSONArray.length(); i7++) {
                             try {
-                                JSONObject jSONObject3 = jSONArray.getJSONObject(i10);
-                                UniSdkUtils.i("SDKSwitcher", i10 + "th query_unit=" + jSONObject3.toString());
+                                JSONObject jSONObject3 = jSONArray.getJSONObject(i7);
+                                UniSdkUtils.i("SDKSwitcher", i7 + "th query_unit=" + jSONObject3.toString());
                                 zB = b(str, jSONObject3);
-                                UniSdkUtils.i("SDKSwitcher", i10 + "th query_unit result=" + zB);
+                                UniSdkUtils.i("SDKSwitcher", i7 + "th query_unit result=" + zB);
                                 if (zB) {
                                     break;
                                 }
@@ -318,8 +318,8 @@ public class SDKSwitcher {
                 downloadSDKVersion = SdkMgr.getDLInst().getDownloadSDKVersion();
                 UniSdkUtils.i("SDKSwitcher", "sdk=" + str + ", sdk_version=" + downloadSDKVersion);
             }
-            if (this.f27359a.containsKey(str2)) {
-                downloadSDKVersion = this.f27359a.get(str2);
+            if (this.f26588a.containsKey(str2)) {
+                downloadSDKVersion = this.f26588a.get(str2);
             }
             Iterator<String> itKeys = jSONObject.keys();
             while (true) {
@@ -354,8 +354,8 @@ public class SDKSwitcher {
                     } else if ("$or".equals(next)) {
                         JSONArray jSONArrayOptJSONArray = jSONObject.optJSONArray("$or");
                         if (jSONArrayOptJSONArray != null && jSONArrayOptJSONArray.length() > 0) {
-                            for (int i10 = 0; i10 < jSONArrayOptJSONArray.length(); i10++) {
-                                String strOptString3 = jSONArrayOptJSONArray.optString(i10);
+                            for (int i7 = 0; i7 < jSONArrayOptJSONArray.length(); i7++) {
+                                String strOptString3 = jSONArrayOptJSONArray.optString(i7);
                                 if (!TextUtils.isEmpty(downloadSDKVersion) && downloadSDKVersion.equals(strOptString3)) {
                                     z = true;
                                     break;
@@ -372,8 +372,8 @@ public class SDKSwitcher {
                     } else if ("$in".equals(next)) {
                         JSONArray jSONArrayOptJSONArray2 = jSONObject.optJSONArray("$in");
                         if (jSONArrayOptJSONArray2 != null && jSONArrayOptJSONArray2.length() > 0) {
-                            for (int i11 = 0; i11 < jSONArrayOptJSONArray2.length(); i11++) {
-                                String strOptString5 = jSONArrayOptJSONArray2.optString(i11);
+                            for (int i10 = 0; i10 < jSONArrayOptJSONArray2.length(); i10++) {
+                                String strOptString5 = jSONArrayOptJSONArray2.optString(i10);
                                 if (!TextUtils.isEmpty(downloadSDKVersion) && downloadSDKVersion.equals(strOptString5)) {
                                     z = true;
                                     break;
@@ -405,46 +405,46 @@ public class SDKSwitcher {
     }
 
     private static int a(String str, String str2) {
-        int i10 = -2;
+        int i7 = -2;
         if (!TextUtils.isEmpty(str) && !TextUtils.isEmpty(str2)) {
             String[] strArrSplit = str.split("\\.|\\(|\\)");
             String[] strArrSplit2 = str2.split("\\.|\\(|\\)");
             int iMin = (strArrSplit == null || strArrSplit.length <= 0 || strArrSplit2 == null || strArrSplit2.length <= 0) ? 0 : Math.min(strArrSplit.length, strArrSplit2.length);
             if (iMin != 0) {
-                for (int i11 = 0; i11 < iMin; i11++) {
-                    int length = strArrSplit[i11].length() - strArrSplit2[i11].length();
+                for (int i10 = 0; i10 < iMin; i10++) {
+                    int length = strArrSplit[i10].length() - strArrSplit2[i10].length();
                     UniSdkUtils.i("SDKSwitcher", "diff =".concat(String.valueOf(length)));
                     if (length == 0) {
-                        if (strArrSplit[i11].compareTo(strArrSplit2[i11]) > 0) {
-                            i10 = 1;
+                        if (strArrSplit[i10].compareTo(strArrSplit2[i10]) > 0) {
+                            i7 = 1;
                             break;
                         }
-                        if (strArrSplit[i11].compareTo(strArrSplit2[i11]) < 0) {
-                            i10 = -1;
+                        if (strArrSplit[i10].compareTo(strArrSplit2[i10]) < 0) {
+                            i7 = -1;
                             break;
                         }
-                        if (strArrSplit[i11].compareTo(strArrSplit2[i11]) == 0) {
-                            i10 = 0;
+                        if (strArrSplit[i10].compareTo(strArrSplit2[i10]) == 0) {
+                            i7 = 0;
                         }
-                        if (i11 == iMin - 1) {
+                        if (i10 == iMin - 1) {
                             if (strArrSplit.length - strArrSplit2.length > 0) {
-                                i10 = 1;
+                                i7 = 1;
                             } else {
-                                i10 = strArrSplit.length - strArrSplit2.length < 0 ? -1 : 0;
+                                i7 = strArrSplit.length - strArrSplit2.length < 0 ? -1 : 0;
                             }
                         }
                     } else {
                         if (length != 0) {
-                            i10 = length;
+                            i7 = length;
                             break;
                         }
                     }
                 }
             }
-            StringBuilder sbI = AbstractC2594p.i("compareTo version1 =", str, ", version2 =", str2, ", result=");
-            sbI.append(i10);
+            StringBuilder sbI = AbstractC2552p.i("compareTo version1 =", str, ", version2 =", str2, ", result=");
+            sbI.append(i7);
             UniSdkUtils.i("SDKSwitcher", sbI.toString());
-            return i10;
+            return i7;
         }
         UniSdkUtils.e("SDKSwitcher", "compareTo param is error");
         return -2;
@@ -511,9 +511,9 @@ public class SDKSwitcher {
                                 if (TextUtils.isEmpty(propStr)) {
                                     propStr = SdkMgr.getInst().getPropStr(ConstProp.JF_GAMEID);
                                 }
-                                sDKSwitcher.f27359a.put("gameid", propStr);
-                                UniSdkUtils.i("SDKSwitcher", "requestSwitchInfo4SDK param mInfo=" + sDKSwitcher.f27359a.toString());
-                                sDKSwitcher.f27360b.put(next, Boolean.valueOf(sDKSwitcher.a(next, jSONObjectOptJSONObject)));
+                                sDKSwitcher.f26588a.put("gameid", propStr);
+                                UniSdkUtils.i("SDKSwitcher", "requestSwitchInfo4SDK param mInfo=" + sDKSwitcher.f26588a.toString());
+                                sDKSwitcher.f26589b.put(next, Boolean.valueOf(sDKSwitcher.a(next, jSONObjectOptJSONObject)));
                             } else {
                                 UniSdkUtils.w("SDKSwitcher", "requestSwitchInfo4SDK param error1");
                             }
@@ -527,6 +527,6 @@ public class SDKSwitcher {
                 e5.printStackTrace();
             }
         }
-        parseDoneCallback.onResult(sDKSwitcher.f27360b);
+        parseDoneCallback.onResult(sDKSwitcher.f26589b);
     }
 }

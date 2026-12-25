@@ -1,6 +1,6 @@
 .class public final LD6/d;
 .super Landroid/animation/AnimatorListenerAdapter;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -151,7 +151,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {v1, p1, v0}, LO4/c;->B0(Landroid/view/View;F)V
+    invoke-virtual {v1, p1, v0}, Lio/sentry/config/a;->J(Landroid/view/View;F)V
 
     .line 15
     .line 16
@@ -357,7 +357,7 @@
 
     .line 14
     .line 15
-    sget-object p1, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object p1, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 16
     .line 17

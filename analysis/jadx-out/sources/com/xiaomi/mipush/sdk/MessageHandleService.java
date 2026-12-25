@@ -13,43 +13,43 @@ import java.util.concurrent.LinkedBlockingQueue;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class MessageHandleService extends BaseService {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static ConcurrentLinkedQueue<a> f30931a = new ConcurrentLinkedQueue<>();
+    private static ConcurrentLinkedQueue<a> f30148a = new ConcurrentLinkedQueue<>();
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static ExecutorService f24a = new ThreadPoolExecutor(1, 1, 15, TimeUnit.SECONDS, new LinkedBlockingQueue());
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private Intent f30932a;
+        private Intent f30149a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private PushMessageReceiver f25a;
 
         public a(Intent intent, PushMessageReceiver pushMessageReceiver) {
             this.f25a = pushMessageReceiver;
-            this.f30932a = intent;
+            this.f30149a = intent;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public PushMessageReceiver m183a() {
+        public PushMessageReceiver m182a() {
             return this.f25a;
         }
 
         public Intent a() {
-            return this.f30932a;
+            return this.f30149a;
         }
     }
 
     public static void addJob(Context context, a aVar) {
         if (aVar != null) {
-            f30931a.add(aVar);
+            f30148a.add(aVar);
             b(context);
             startService(context);
         }
@@ -65,7 +65,7 @@ public class MessageHandleService extends BaseService {
     /* JADX INFO: Access modifiers changed from: private */
     public static void c(Context context) {
         try {
-            a(context, f30931a.poll());
+            a(context, f30148a.poll());
         } catch (RuntimeException e5) {
             com.xiaomi.channel.commonutils.logger.b.a(e5);
         }
@@ -83,8 +83,8 @@ public class MessageHandleService extends BaseService {
     }
 
     @Override // com.xiaomi.mipush.sdk.BaseService, android.app.Service
-    public void onStart(Intent intent, int i10) {
-        super.onStart(intent, i10);
+    public void onStart(Intent intent, int i7) {
+        super.onStart(intent, i7);
     }
 
     public static void a(Context context, Intent intent) {
@@ -100,23 +100,23 @@ public class MessageHandleService extends BaseService {
             return;
         }
         try {
-            PushMessageReceiver pushMessageReceiverM183a = aVar.m183a();
+            PushMessageReceiver pushMessageReceiverM182a = aVar.m182a();
             Intent intentA = aVar.a();
             int intExtra = intentA.getIntExtra("message_type", 1);
             if (intExtra != 1) {
                 if (intExtra != 3) {
                     if (intExtra == 5 && PushMessageHelper.ERROR_TYPE_NEED_PERMISSION.equals(intentA.getStringExtra(PushMessageHelper.ERROR_TYPE)) && (stringArrayExtra = intentA.getStringArrayExtra(PushMessageHelper.ERROR_MESSAGE)) != null) {
                         com.xiaomi.channel.commonutils.logger.b.e("begin execute onRequirePermissions, lack of necessary permissions");
-                        pushMessageReceiverM183a.onRequirePermissions(context, stringArrayExtra);
+                        pushMessageReceiverM182a.onRequirePermissions(context, stringArrayExtra);
                         return;
                     }
                     return;
                 }
                 MiPushCommandMessage miPushCommandMessage = (MiPushCommandMessage) intentA.getSerializableExtra(PushMessageHelper.KEY_COMMAND);
                 com.xiaomi.channel.commonutils.logger.b.e("(Local) begin execute onCommandResult, command=" + miPushCommandMessage.getCommand() + ", resultCode=" + miPushCommandMessage.getResultCode() + ", reason=" + miPushCommandMessage.getReason());
-                pushMessageReceiverM183a.onCommandResult(context, miPushCommandMessage);
+                pushMessageReceiverM182a.onCommandResult(context, miPushCommandMessage);
                 if (TextUtils.equals(miPushCommandMessage.getCommand(), fm.COMMAND_REGISTER.f355a)) {
-                    pushMessageReceiverM183a.onReceiveRegisterResult(context, miPushCommandMessage);
+                    pushMessageReceiverM182a.onReceiveRegisterResult(context, miPushCommandMessage);
                     PushMessageHandler.a(context, miPushCommandMessage);
                     if (miPushCommandMessage.getResultCode() == 0) {
                         h.b(context);
@@ -135,12 +135,12 @@ public class MessageHandleService extends BaseService {
             if (aVarA instanceof MiPushMessage) {
                 MiPushMessage miPushMessage = (MiPushMessage) aVarA;
                 if (!miPushMessage.isArrivedMessage()) {
-                    pushMessageReceiverM183a.onReceiveMessage(context, miPushMessage);
+                    pushMessageReceiverM182a.onReceiveMessage(context, miPushMessage);
                 }
                 if (miPushMessage.getPassThrough() == 1) {
                     fc.a(context.getApplicationContext()).a(context.getPackageName(), intentA, 2004, (String) null);
                     com.xiaomi.channel.commonutils.logger.b.d("MessageHandleService", "begin execute onReceivePassThroughMessage from " + miPushMessage.getMessageId());
-                    pushMessageReceiverM183a.onReceivePassThroughMessage(context, miPushMessage);
+                    pushMessageReceiverM182a.onReceivePassThroughMessage(context, miPushMessage);
                     return;
                 }
                 if (miPushMessage.isNotified()) {
@@ -150,19 +150,19 @@ public class MessageHandleService extends BaseService {
                         fc.a(context.getApplicationContext()).a(context.getPackageName(), intentA, 3007, (String) null);
                     }
                     com.xiaomi.channel.commonutils.logger.b.d("MessageHandleService", "begin execute onNotificationMessageClicked from\u3000" + miPushMessage.getMessageId());
-                    pushMessageReceiverM183a.onNotificationMessageClicked(context, miPushMessage);
+                    pushMessageReceiverM182a.onNotificationMessageClicked(context, miPushMessage);
                     return;
                 }
                 com.xiaomi.channel.commonutils.logger.b.d("MessageHandleService", "begin execute onNotificationMessageArrived from " + miPushMessage.getMessageId());
-                pushMessageReceiverM183a.onNotificationMessageArrived(context, miPushMessage);
+                pushMessageReceiverM182a.onNotificationMessageArrived(context, miPushMessage);
                 return;
             }
             if (aVarA instanceof MiPushCommandMessage) {
                 MiPushCommandMessage miPushCommandMessage2 = (MiPushCommandMessage) aVarA;
                 com.xiaomi.channel.commonutils.logger.b.d("MessageHandleService", "begin execute onCommandResult, command=" + miPushCommandMessage2.getCommand() + ", resultCode=" + miPushCommandMessage2.getResultCode() + ", reason=" + miPushCommandMessage2.getReason());
-                pushMessageReceiverM183a.onCommandResult(context, miPushCommandMessage2);
+                pushMessageReceiverM182a.onCommandResult(context, miPushCommandMessage2);
                 if (TextUtils.equals(miPushCommandMessage2.getCommand(), fm.COMMAND_REGISTER.f355a)) {
-                    pushMessageReceiverM183a.onReceiveRegisterResult(context, miPushCommandMessage2);
+                    pushMessageReceiverM182a.onReceiveRegisterResult(context, miPushCommandMessage2);
                     PushMessageHandler.a(context, miPushCommandMessage2);
                     if (miPushCommandMessage2.getResultCode() == 0) {
                         h.b(context);
@@ -180,8 +180,8 @@ public class MessageHandleService extends BaseService {
 
     @Override // com.xiaomi.mipush.sdk.BaseService
     /* JADX INFO: renamed from: a */
-    public boolean mo189a() {
-        ConcurrentLinkedQueue<a> concurrentLinkedQueue = f30931a;
+    public boolean mo188a() {
+        ConcurrentLinkedQueue<a> concurrentLinkedQueue = f30148a;
         return concurrentLinkedQueue != null && concurrentLinkedQueue.size() > 0;
     }
 }

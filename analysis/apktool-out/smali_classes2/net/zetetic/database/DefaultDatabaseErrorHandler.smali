@@ -1,6 +1,6 @@
 .class public final Lnet/zetetic/database/DefaultDatabaseErrorHandler;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lnet/zetetic/database/DatabaseErrorHandler;
@@ -94,7 +94,7 @@
     .line 34
     .line 35
     .line 36
-    invoke-static {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->j(Ljava/io/File;)Z
+    invoke-static {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->i(Ljava/io/File;)Z
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

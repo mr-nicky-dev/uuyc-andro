@@ -18,20 +18,20 @@ import java.util.zip.ZipFile;
 public class e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final File f27061a;
+    private final File f26290a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final File f27062b;
+    private final File f26291b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final String f27063c;
+    private final String f26292c;
 
     public e(String str, String str2) {
         File file = new File(str);
-        this.f27061a = file;
+        this.f26290a = file;
         File file2 = new File(str2);
-        this.f27062b = file2;
-        this.f27063c = file2.getAbsolutePath();
+        this.f26291b = file2;
+        this.f26292c = file2.getAbsolutePath();
         DebugLogger.i("ZipExtractTask", "Extract mInput file = " + file.toString());
         DebugLogger.i("ZipExtractTask", "Extract mOutput file = " + file2.toString());
     }
@@ -41,16 +41,16 @@ public class e {
         byte[] bArr = new byte[8192];
         BufferedInputStream bufferedInputStream = new BufferedInputStream(inputStream, 8192);
         BufferedOutputStream bufferedOutputStream = new BufferedOutputStream(outputStream, 8192);
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
             try {
                 try {
-                    int i11 = bufferedInputStream.read(bArr, 0, 8192);
-                    if (i11 == -1) {
+                    int i10 = bufferedInputStream.read(bArr, 0, 8192);
+                    if (i10 == -1) {
                         break;
                     }
-                    bufferedOutputStream.write(bArr, 0, i11);
-                    i10 += i11;
+                    bufferedOutputStream.write(bArr, 0, i10);
+                    i7 += i10;
                 } catch (IOException e5) {
                     DebugLogger.e("ZipExtractTask", "Extracted IOException:" + e5.toString());
                     try {
@@ -96,16 +96,16 @@ public class e {
             sb2.append(e.toString());
             DebugLogger.e("ZipExtractTask", sb2.toString());
         }
-        return i10;
+        return i7;
     }
 
     private void b() {
-        File file = this.f27061a;
+        File file = this.f26290a;
         if (file == null || !file.exists()) {
             return;
         }
-        StringBuilder sb2 = this.f27061a.delete() ? new StringBuilder("Delete file:") : new StringBuilder("Can't delete file:");
-        sb2.append(this.f27061a.toString());
+        StringBuilder sb2 = this.f26290a.delete() ? new StringBuilder("Delete file:") : new StringBuilder("Can't delete file:");
+        sb2.append(this.f26290a.toString());
         sb2.append(" after extracted.");
         DebugLogger.i("ZipExtractTask", sb2.toString());
     }
@@ -128,7 +128,7 @@ public class e {
         ZipFile zipFile4 = null;
         try {
             try {
-                ZipFile zipFile5 = new ZipFile(this.f27061a);
+                ZipFile zipFile5 = new ZipFile(this.f26290a);
                 try {
                     Enumeration<? extends ZipEntry> enumerationEntries = zipFile5.entries();
                     while (enumerationEntries.hasMoreElements()) {
@@ -140,10 +140,10 @@ public class e {
                             }
                             if (str2 == null && name != null) {
                                 str2 = name.split("/")[0];
-                                DebugLogger.i("ZipExtractTask", "Extract temp directory=" + this.f27062b + "/" + str2);
+                                DebugLogger.i("ZipExtractTask", "Extract temp directory=" + this.f26291b + "/" + str2);
                             }
                             if (name != null) {
-                                File file = new File(this.f27062b, name);
+                                File file = new File(this.f26291b, name);
                                 if (!file.getParentFile().exists()) {
                                     if (file.getParentFile().mkdirs()) {
                                         sb3 = new StringBuilder();
@@ -162,9 +162,9 @@ public class e {
                             }
                         }
                     }
-                    String str3 = this.f27062b + "/" + str2;
-                    if (!this.f27063c.equals(str3)) {
-                        a.a(str3, this.f27063c);
+                    String str3 = this.f26291b + "/" + str2;
+                    if (!this.f26292c.equals(str3)) {
+                        a.a(str3, this.f26292c);
                         z = true;
                     }
                     try {
@@ -187,9 +187,9 @@ public class e {
                             sb2.append(e.toString());
                             DebugLogger.e("ZipExtractTask", sb2.toString());
                             str = zipFile;
-                            DebugLogger.i("ZipExtractTask", "Extract file " + this.f27061a + ", UseTime =" + (SystemClock.currentThreadTimeMillis() - jCurrentThreadTimeMillis));
+                            DebugLogger.i("ZipExtractTask", "Extract file " + this.f26290a + ", UseTime =" + (SystemClock.currentThreadTimeMillis() - jCurrentThreadTimeMillis));
                             if (z) {
-                                a.b(this.f27062b + "/" + str);
+                                a.b(this.f26291b + "/" + str);
                             }
                             b();
                             return jA;
@@ -209,9 +209,9 @@ public class e {
                             sb2.append(e.toString());
                             DebugLogger.e("ZipExtractTask", sb2.toString());
                             str = zipFile;
-                            DebugLogger.i("ZipExtractTask", "Extract file " + this.f27061a + ", UseTime =" + (SystemClock.currentThreadTimeMillis() - jCurrentThreadTimeMillis));
+                            DebugLogger.i("ZipExtractTask", "Extract file " + this.f26290a + ", UseTime =" + (SystemClock.currentThreadTimeMillis() - jCurrentThreadTimeMillis));
                             if (z) {
-                                a.b(this.f27062b + "/" + str);
+                                a.b(this.f26291b + "/" + str);
                             }
                             b();
                             return jA;
@@ -231,9 +231,9 @@ public class e {
                             sb2.append(e.toString());
                             DebugLogger.e("ZipExtractTask", sb2.toString());
                             str = zipFile;
-                            DebugLogger.i("ZipExtractTask", "Extract file " + this.f27061a + ", UseTime =" + (SystemClock.currentThreadTimeMillis() - jCurrentThreadTimeMillis));
+                            DebugLogger.i("ZipExtractTask", "Extract file " + this.f26290a + ", UseTime =" + (SystemClock.currentThreadTimeMillis() - jCurrentThreadTimeMillis));
                             if (z) {
-                                a.b(this.f27062b + "/" + str);
+                                a.b(this.f26291b + "/" + str);
                             }
                             b();
                             return jA;
@@ -264,9 +264,9 @@ public class e {
         } catch (Exception e18) {
             e = e18;
         }
-        DebugLogger.i("ZipExtractTask", "Extract file " + this.f27061a + ", UseTime =" + (SystemClock.currentThreadTimeMillis() - jCurrentThreadTimeMillis));
+        DebugLogger.i("ZipExtractTask", "Extract file " + this.f26290a + ", UseTime =" + (SystemClock.currentThreadTimeMillis() - jCurrentThreadTimeMillis));
         if (z) {
-            a.b(this.f27062b + "/" + str);
+            a.b(this.f26291b + "/" + str);
         }
         b();
         return jA;

@@ -7,18 +7,18 @@ import java.util.HashMap;
 import java.util.Map;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class e {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static e f25988b;
+    private static e f25220b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static Map<String, Long> f25989c = new HashMap();
+    private static Map<String, Long> f25221c = new HashMap();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f25990a;
+    private Context f25222a;
 
     public static e a() {
         return b();
@@ -26,13 +26,13 @@ public class e {
 
     private static synchronized e b() {
         try {
-            if (f25988b == null) {
-                f25988b = new e();
+            if (f25220b == null) {
+                f25220b = new e();
             }
         } catch (Throwable th) {
             throw th;
         }
-        return f25988b;
+        return f25220b;
     }
 
     private void b(Context context) {
@@ -57,30 +57,30 @@ public class e {
     }
 
     public void a(Context context) {
-        this.f25990a = context;
+        this.f25222a = context;
         b(context);
         s.c().b().h(o.a());
     }
 
-    public void a(String str, int i10) {
-        if (this.f25990a == null) {
+    public void a(String str, int i7) {
+        if (this.f25222a == null) {
             v.e("hmsSdk", "onReport() null context or SDK was not init.");
         } else {
             v.c("hmsSdk", "onReport: Before calling runtaskhandler()");
-            a(str, n1.a(i10), q0.g());
+            a(str, n1.a(i7), q0.g());
         }
     }
 
-    public void a(String str, int i10, String str2, JSONObject jSONObject) {
+    public void a(String str, int i7, String str2, JSONObject jSONObject) {
         long jCurrentTimeMillis = System.currentTimeMillis();
-        if (2 == i10) {
+        if (2 == i7) {
             jCurrentTimeMillis = n1.a("yyyy-MM-dd", jCurrentTimeMillis);
         }
-        b0.c().a(new a0(str2, jSONObject, str, n1.a(i10), jCurrentTimeMillis));
+        b0.c().a(new a0(str2, jSONObject, str, n1.a(i7), jCurrentTimeMillis));
     }
 
-    public void a(String str, int i10, String str2, JSONObject jSONObject, long j) {
-        new i1(str, n1.a(i10), str2, jSONObject.toString(), j).a();
+    public void a(String str, int i7, String str2, JSONObject jSONObject, long j) {
+        new i1(str, n1.a(i7), str2, jSONObject.toString(), j).a();
     }
 
     public void a(String str, String str2) {
@@ -100,7 +100,7 @@ public class e {
     }
 
     public void a(String str, String str2, String str3) {
-        Context context = this.f25990a;
+        Context context = this.f25222a;
         if (context == null) {
             v.e("hmsSdk", "onReport() null context or SDK was not init.");
             return;

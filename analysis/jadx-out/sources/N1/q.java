@@ -1,17 +1,17 @@
 package N1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class q {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final long f9470a;
+    public final long f9970a;
 
-    public static long a(long j, float f10, float f11, int i10) {
-        if ((i10 & 1) != 0) {
+    public static long a(long j, float f10, float f11, int i7) {
+        if ((i7 & 1) != 0) {
             f10 = Float.intBitsToFloat((int) (j >> 32));
         }
-        if ((i10 & 2) != 0) {
+        if ((i7 & 2) != 0) {
             f11 = Float.intBitsToFloat((int) (j & 4294967295L));
         }
         return (((long) Float.floatToRawIntBits(f10)) << 32) | (((long) Float.floatToRawIntBits(f11)) & 4294967295L);
@@ -42,16 +42,16 @@ public final class q {
 
     public final boolean equals(Object obj) {
         if (obj instanceof q) {
-            return this.f9470a == ((q) obj).f9470a;
+            return this.f9970a == ((q) obj).f9970a;
         }
         return false;
     }
 
     public final int hashCode() {
-        return Long.hashCode(this.f9470a);
+        return Long.hashCode(this.f9970a);
     }
 
     public final String toString() {
-        return f(this.f9470a);
+        return f(this.f9970a);
     }
 }

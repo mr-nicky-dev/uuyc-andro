@@ -1,6 +1,6 @@
 .class public final Lo1/N;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lo1/y;
@@ -29,89 +29,7 @@
 
 
 # virtual methods
-.method public final A(J)J
-    .locals 4
-
-    .line 1
-    iget-object p1, p0, Lo1/N;->a:Lq1/Q;
-
-    .line 2
-    .line 3
-    iget-object p1, p1, Lq1/Q;->o:Lq1/e0;
-
-    .line 4
-    .line 5
-    invoke-virtual {p0}, Lo1/N;->a()J
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-wide v0
-
-    .line 9
-    const-wide/16 v2, 0x0
-
-    .line 10
-    .line 11
-    invoke-static {v2, v3, v0, v1}, LY0/b;->h(JJ)J
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-wide v0
-
-    .line 15
-    invoke-virtual {p1, v0, v1}, Lq1/e0;->A(J)J
-
-    .line 16
-    .line 17
-    .line 18
-    move-result-wide p1
-
-    .line 19
-    return-wide p1
-.end method
-
-.method public final G(J)J
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lo1/N;->a:Lq1/Q;
-
-    .line 2
-    .line 3
-    iget-object v0, v0, Lq1/Q;->o:Lq1/e0;
-
-    .line 4
-    .line 5
-    invoke-virtual {v0, p1, p2}, Lq1/e0;->G(J)J
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-wide p1
-
-    .line 9
-    invoke-virtual {p0}, Lo1/N;->a()J
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-wide v0
-
-    .line 13
-    invoke-static {p1, p2, v0, v1}, LY0/b;->h(JJ)J
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-wide p1
-
-    .line 17
-    return-wide p1
-.end method
-
-.method public final J()Lo1/y;
+.method public final E()Lo1/y;
     .locals 1
 
     .line 1
@@ -149,11 +67,11 @@
 
     .line 17
     .line 18
-    iget-object v0, v0, Lq1/H;->E:Lga/f;
+    iget-object v0, v0, Lq1/H;->E:Lia/f;
 
     .line 19
     .line 20
-    iget-object v0, v0, Lga/f;->e:Ljava/lang/Object;
+    iget-object v0, v0, Lia/f;->e:Ljava/lang/Object;
 
     .line 21
     .line 22
@@ -195,7 +113,7 @@
     return-object v0
 .end method
 
-.method public final P(J)J
+.method public final O(J)J
     .locals 2
 
     .line 1
@@ -207,7 +125,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1, p2}, Lq1/e0;->P(J)J
+    invoke-virtual {v0, p1, p2}, Lq1/e0;->O(J)J
 
     .line 6
     .line 7
@@ -234,7 +152,7 @@
     return-wide p1
 .end method
 
-.method public final Q(J)J
+.method public final R(J)J
     .locals 3
 
     .line 1
@@ -262,7 +180,7 @@
     move-result-wide p1
 
     .line 13
-    invoke-virtual {v0, p1, p2}, Lq1/e0;->Q(J)J
+    invoke-virtual {v0, p1, p2}, Lq1/e0;->R(J)J
 
     .line 14
     .line 15
@@ -411,7 +329,7 @@
     move-result-wide v6
 
     .line 40
-    invoke-static {p2, p3}, Lmg/c;->B(J)J
+    invoke-static {p2, p3}, LQf/d;->B(J)J
 
     .line 41
     .line 42
@@ -526,7 +444,7 @@
     move-result-wide v6
 
     .line 92
-    invoke-static {p2, p3}, Lmg/c;->B(J)J
+    invoke-static {p2, p3}, LQf/d;->B(J)J
 
     .line 93
     .line 94
@@ -637,7 +555,7 @@
 
     .line 142
     .line 143
-    invoke-static {p3}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {p3}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 144
     .line 145
@@ -650,7 +568,7 @@
 
     .line 149
     .line 150
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 151
     .line 152
@@ -933,7 +851,7 @@
     return-void
 .end method
 
-.method public final k(Lo1/y;J)J
+.method public final j(Lo1/y;J)J
     .locals 0
 
     .line 1
@@ -948,7 +866,7 @@
     return-wide p1
 .end method
 
-.method public final l()J
+.method public final k()J
     .locals 7
 
     .line 1
@@ -994,7 +912,7 @@
     return-wide v0
 .end method
 
-.method public final p(Lo1/y;[F)V
+.method public final m(Lo1/y;[F)V
     .locals 1
 
     .line 1
@@ -1006,10 +924,92 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1, p2}, Lq1/e0;->p(Lo1/y;[F)V
+    invoke-virtual {v0, p1, p2}, Lq1/e0;->m(Lo1/y;[F)V
 
     .line 6
     .line 7
     .line 8
     return-void
+.end method
+
+.method public final u(J)J
+    .locals 4
+
+    .line 1
+    iget-object p1, p0, Lo1/N;->a:Lq1/Q;
+
+    .line 2
+    .line 3
+    iget-object p1, p1, Lq1/Q;->o:Lq1/e0;
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lo1/N;->a()J
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-wide v0
+
+    .line 9
+    const-wide/16 v2, 0x0
+
+    .line 10
+    .line 11
+    invoke-static {v2, v3, v0, v1}, LY0/b;->h(JJ)J
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-wide v0
+
+    .line 15
+    invoke-virtual {p1, v0, v1}, Lq1/e0;->u(J)J
+
+    .line 16
+    .line 17
+    .line 18
+    move-result-wide p1
+
+    .line 19
+    return-wide p1
+.end method
+
+.method public final y(J)J
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, Lo1/N;->a:Lq1/Q;
+
+    .line 2
+    .line 3
+    iget-object v0, v0, Lq1/Q;->o:Lq1/e0;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2}, Lq1/e0;->y(J)J
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-wide p1
+
+    .line 9
+    invoke-virtual {p0}, Lo1/N;->a()J
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-wide v0
+
+    .line 13
+    invoke-static {p1, p2, v0, v1}, LY0/b;->h(JJ)J
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-wide p1
+
+    .line 17
+    return-wide p1
 .end method

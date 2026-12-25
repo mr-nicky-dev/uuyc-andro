@@ -7,55 +7,55 @@ import java.util.concurrent.TimeUnit;
 import java.util.concurrent.TimeoutException;
 import java.util.concurrent.atomic.AtomicBoolean;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class J {
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public static volatile J f37851i;
+    public static volatile J f38143i;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final long f37852a;
+    public final long f38144a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public volatile String f37853b;
+    public volatile String f38145b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public volatile long f37854c;
+    public volatile long f38146c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final AtomicBoolean f37855d;
+    public final AtomicBoolean f38147d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final H f37856e;
+    public final H f38148e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final ExecutorService f37857f;
+    public final ExecutorService f38149f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public static final long f37849g = TimeUnit.HOURS.toMillis(5);
+    public static final long f38141g = TimeUnit.HOURS.toMillis(5);
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public static final long f37850h = TimeUnit.SECONDS.toMillis(1);
+    public static final long f38142h = TimeUnit.SECONDS.toMillis(1);
     public static final io.sentry.util.a j = new io.sentry.util.a();
 
     public J() {
         H h5 = new H(0);
-        this.f37855d = new AtomicBoolean(false);
-        this.f37857f = Executors.newSingleThreadExecutor(new I(0));
-        this.f37852a = f37849g;
-        this.f37856e = h5;
+        this.f38147d = new AtomicBoolean(false);
+        this.f38149f = Executors.newSingleThreadExecutor(new I(0));
+        this.f38144a = f38141g;
+        this.f38148e = h5;
         a();
     }
 
     public final void a() {
         try {
-            this.f37857f.submit(new V3.c(2, this)).get(f37850h, TimeUnit.MILLISECONDS);
+            this.f38149f.submit(new V3.c(2, this)).get(f38142h, TimeUnit.MILLISECONDS);
         } catch (InterruptedException unused) {
             Thread.currentThread().interrupt();
-            this.f37854c = TimeUnit.SECONDS.toMillis(1L) + System.currentTimeMillis();
+            this.f38146c = TimeUnit.SECONDS.toMillis(1L) + System.currentTimeMillis();
         } catch (RuntimeException | ExecutionException | TimeoutException unused2) {
-            this.f37854c = TimeUnit.SECONDS.toMillis(1L) + System.currentTimeMillis();
+            this.f38146c = TimeUnit.SECONDS.toMillis(1L) + System.currentTimeMillis();
         }
     }
 }

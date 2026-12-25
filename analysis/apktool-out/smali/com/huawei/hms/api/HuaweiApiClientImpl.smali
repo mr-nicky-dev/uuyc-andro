@@ -1,6 +1,6 @@
 .class public Lcom/huawei/hms/api/HuaweiApiClientImpl;
 .super Lcom/huawei/hms/api/HuaweiApiClient;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/huawei/hms/support/api/client/InnerApiClient;
@@ -710,7 +710,7 @@
     const-string v4, "Enter onConnectionResult, connect to server result: "
 
     .line 52
-    invoke-static {v2, v4, v1}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v2, v4, v1}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 53
     sget-object v1, Lcom/huawei/hms/support/api/client/Status;->SUCCESS:Lcom/huawei/hms/support/api/client/Status;
@@ -962,7 +962,7 @@
     const-string v2, "HuaweiApiClientImpl"
 
     .line 6
-    invoke-static {p1, v1, v2}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v1, v2}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -2788,7 +2788,7 @@
     const-string v2, "Enter connect, Connection Status: "
 
     .line 4
-    invoke-static {v0, v2, v1}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2, v1}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     const/4 v2, 0x3
 
@@ -2883,7 +2883,7 @@
     const-string v0, "In connect, isHuaweiMobileServicesAvailable result: "
 
     .line 13
-    invoke-static {p1, v0, v1}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0, v1}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 14
     iget-object v0, p0, Lcom/huawei/hms/api/HuaweiApiClientImpl;->b:Landroid/content/Context;
@@ -2972,7 +2972,7 @@
 
     .line 15
     .line 16
-    invoke-static {v0, v2, v1}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2, v1}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 17
     .line 18
@@ -3160,7 +3160,7 @@
 
     .line 10
     .line 11
-    invoke-static {v0, v1, v2}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1, v2}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 12
     .line 13
@@ -4352,7 +4352,7 @@
 
     .line 99
     .line 100
-    invoke-static {v0, v1, v3}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1, v3}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 101
     .line 102

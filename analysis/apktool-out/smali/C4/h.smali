@@ -1,6 +1,6 @@
 .class public final LC4/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LC4/a;
@@ -51,7 +51,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {p1}, LF4/a;->a()LC4/e;
+    invoke-virtual {p1}, LF4/a;->b()LC4/e;
 
     .line 14
     .line 15
@@ -88,7 +88,7 @@
 
     .line 31
     .line 32
-    invoke-virtual {p1}, LF4/b;->a()LC4/e;
+    invoke-virtual {p1}, LF4/b;->b()LC4/e;
 
     .line 33
     .line 34
@@ -125,7 +125,7 @@
 
     .line 50
     .line 51
-    invoke-virtual {p1}, LF4/b;->a()LC4/e;
+    invoke-virtual {p1}, LF4/b;->b()LC4/e;
 
     .line 52
     .line 53
@@ -162,7 +162,7 @@
 
     .line 69
     .line 70
-    invoke-virtual {p1}, LF4/b;->a()LC4/e;
+    invoke-virtual {p1}, LF4/b;->b()LC4/e;
 
     .line 71
     .line 72
@@ -199,7 +199,7 @@
 
     .line 88
     .line 89
-    invoke-virtual {p1}, LF4/b;->a()LC4/e;
+    invoke-virtual {p1}, LF4/b;->b()LC4/e;
 
     .line 90
     .line 91

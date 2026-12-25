@@ -1,12 +1,12 @@
 .class public final Lcom/remote/streamer/internal/JsonUtil;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
 .field public static final INSTANCE:Lcom/remote/streamer/internal/JsonUtil;
 
-.field private static final json:LBf/c;
+.field private static final json:LDf/c;
 
 
 # direct methods
@@ -27,24 +27,24 @@
 
     .line 7
     .line 8
-    new-instance v0, LVc/p;
+    new-instance v0, La0/n0;
 
     .line 9
     .line 10
-    const/16 v1, 0x1d
+    const/16 v1, 0x16
 
     .line 11
     .line 12
-    invoke-direct {v0, v1}, LVc/p;-><init>(I)V
+    invoke-direct {v0, v1}, La0/n0;-><init>(I)V
 
     .line 13
     .line 14
     .line 15
-    sget-object v1, LBf/c;->d:LBf/b;
+    sget-object v1, LDf/c;->d:LDf/b;
 
     .line 16
     .line 17
-    invoke-static {v1, v0}, Lhe/c;->b(LBf/c;LNe/d;)LBf/s;
+    invoke-static {v1, v0}, Lm5/f;->c(LDf/c;LPe/d;)LDf/s;
 
     .line 18
     .line 19
@@ -52,7 +52,7 @@
     move-result-object v0
 
     .line 21
-    sput-object v0, Lcom/remote/streamer/internal/JsonUtil;->json:LBf/c;
+    sput-object v0, Lcom/remote/streamer/internal/JsonUtil;->json:LDf/c;
 
     .line 22
     .line 23
@@ -71,11 +71,11 @@
     return-void
 .end method
 
-.method public static synthetic a(LBf/h;)Lye/A;
+.method public static synthetic a(LDf/h;)LAe/C;
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lcom/remote/streamer/internal/JsonUtil;->json$lambda$0(LBf/h;)Lye/A;
+    invoke-static {p0}, Lcom/remote/streamer/internal/JsonUtil;->json$lambda$0(LDf/h;)LAe/C;
 
     .line 2
     .line 3
@@ -86,7 +86,7 @@
     return-object p0
 .end method
 
-.method private static final json$lambda$0(LBf/h;)Lye/A;
+.method private static final json$lambda$0(LDf/h;)LAe/C;
     .locals 1
 
     .line 1
@@ -94,7 +94,7 @@
 
     .line 2
     .line 3
-    invoke-static {p0, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -102,38 +102,38 @@
     const/4 v0, 0x1
 
     .line 7
-    iput-boolean v0, p0, LBf/h;->c:Z
+    iput-boolean v0, p0, LDf/h;->c:Z
 
     .line 8
     .line 9
-    iput-boolean v0, p0, LBf/h;->b:Z
+    iput-boolean v0, p0, LDf/h;->b:Z
 
     .line 10
     .line 11
-    sget-object p0, Lye/A;->a:Lye/A;
+    sget-object p0, LAe/C;->a:LAe/C;
 
     .line 12
     .line 13
     return-object p0
 .end method
 
-.method private final parse(Ljava/lang/String;)LBf/m;
+.method private final parse(Ljava/lang/String;)LDf/m;
     .locals 1
 
     .line 1
     :try_start_0
-    sget-object v0, Lcom/remote/streamer/internal/JsonUtil;->json:LBf/c;
+    sget-object v0, Lcom/remote/streamer/internal/JsonUtil;->json:LDf/c;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, LBf/c;->e(Ljava/lang/String;)LBf/m;
+    invoke-virtual {v0, p1}, LDf/c;->e(Ljava/lang/String;)LDf/m;
 
     .line 4
     .line 5
     .line 6
     move-result-object p1
     :try_end_0
-    .catch Lwf/i; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lyf/i; {:try_start_0 .. :try_end_0} :catch_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 7
@@ -153,14 +153,14 @@
     .locals 2
 
     .line 1
-    new-instance v0, LI4/c;
+    new-instance v0, LDf/A;
 
     .line 2
     .line 3
-    const/4 v1, 0x3
+    const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, LI4/c;-><init>(I)V
+    invoke-direct {v0, v1}, LDf/A;-><init>(I)V
 
     .line 5
     .line 6
@@ -180,7 +180,7 @@
 
     .line 13
     .line 14
-    invoke-static {v0, v1, p1}, Ldb/a;->K(LI4/c;Ljava/lang/String;Ljava/lang/Number;)V
+    invoke-static {v0, v1, p1}, Lm5/d;->a0(LDf/A;Ljava/lang/String;Ljava/lang/Number;)V
 
     .line 15
     .line 16
@@ -200,7 +200,7 @@
 
     .line 23
     .line 24
-    invoke-static {v0, p2, p1}, Ldb/a;->K(LI4/c;Ljava/lang/String;Ljava/lang/Number;)V
+    invoke-static {v0, p2, p1}, Lm5/d;->a0(LDf/A;Ljava/lang/String;Ljava/lang/Number;)V
 
     .line 25
     .line 26
@@ -220,7 +220,7 @@
 
     .line 33
     .line 34
-    invoke-static {v0, p2, p1}, Ldb/a;->K(LI4/c;Ljava/lang/String;Ljava/lang/Number;)V
+    invoke-static {v0, p2, p1}, Lm5/d;->a0(LDf/A;Ljava/lang/String;Ljava/lang/Number;)V
 
     .line 35
     .line 36
@@ -240,7 +240,7 @@
 
     .line 43
     .line 44
-    invoke-static {v0, p2, p1}, Ldb/a;->K(LI4/c;Ljava/lang/String;Ljava/lang/Number;)V
+    invoke-static {v0, p2, p1}, Lm5/d;->a0(LDf/A;Ljava/lang/String;Ljava/lang/Number;)V
 
     .line 45
     .line 46
@@ -260,7 +260,7 @@
 
     .line 53
     .line 54
-    invoke-static {v0, p2, p1}, Ldb/a;->K(LI4/c;Ljava/lang/String;Ljava/lang/Number;)V
+    invoke-static {v0, p2, p1}, Lm5/d;->a0(LDf/A;Ljava/lang/String;Ljava/lang/Number;)V
 
     .line 55
     .line 56
@@ -280,12 +280,12 @@
 
     .line 63
     .line 64
-    invoke-static {v0, p2, p1}, Ldb/a;->K(LI4/c;Ljava/lang/String;Ljava/lang/Number;)V
+    invoke-static {v0, p2, p1}, Lm5/d;->a0(LDf/A;Ljava/lang/String;Ljava/lang/Number;)V
 
     .line 65
     .line 66
     .line 67
-    invoke-virtual {v0}, LI4/c;->v()LBf/z;
+    invoke-virtual {v0}, LDf/A;->a()LDf/z;
 
     .line 68
     .line 69
@@ -293,7 +293,7 @@
     move-result-object p1
 
     .line 71
-    invoke-virtual {p1}, LBf/z;->toString()Ljava/lang/String;
+    invoke-virtual {p1}, LDf/z;->toString()Ljava/lang/String;
 
     .line 72
     .line 73
@@ -312,12 +312,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-direct {p0, p1}, Lcom/remote/streamer/internal/JsonUtil;->parse(Ljava/lang/String;)LBf/m;
+    invoke-direct {p0, p1}, Lcom/remote/streamer/internal/JsonUtil;->parse(Ljava/lang/String;)LDf/m;
 
     .line 7
     .line 8
@@ -342,14 +342,14 @@
     return p1
 .end method
 
-.method public final parseMediaTrack(Ljava/lang/String;)Lye/k;
+.method public final parseMediaTrack(Ljava/lang/String;)LAe/l;
     .locals 3
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
             "Ljava/lang/String;",
             ")",
-            "Lye/k;"
+            "LAe/l;"
         }
     .end annotation
 
@@ -358,12 +358,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-direct {p0, p1}, Lcom/remote/streamer/internal/JsonUtil;->parse(Ljava/lang/String;)LBf/m;
+    invoke-direct {p0, p1}, Lcom/remote/streamer/internal/JsonUtil;->parse(Ljava/lang/String;)LDf/m;
 
     .line 7
     .line 8
@@ -371,7 +371,7 @@
     move-result-object p1
 
     .line 10
-    instance-of v0, p1, LBf/z;
+    instance-of v0, p1, LDf/z;
 
     .line 11
     .line 12
@@ -382,7 +382,7 @@
 
     .line 14
     .line 15
-    check-cast p1, LBf/z;
+    check-cast p1, LDf/z;
 
     .line 16
     .line 17
@@ -406,7 +406,7 @@
 
     .line 23
     .line 24
-    invoke-virtual {p1, v0}, LBf/z;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, v0}, LDf/z;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -414,7 +414,7 @@
     move-result-object v0
 
     .line 28
-    check-cast v0, LBf/m;
+    check-cast v0, LDf/m;
 
     .line 29
     .line 30
@@ -422,7 +422,7 @@
 
     .line 31
     .line 32
-    invoke-static {v0}, LBf/n;->i(LBf/m;)LBf/D;
+    invoke-static {v0}, LDf/n;->i(LDf/m;)LDf/E;
 
     .line 33
     .line 34
@@ -430,7 +430,7 @@
     move-result-object v0
 
     .line 36
-    invoke-static {v0}, LBf/n;->f(LBf/D;)Ljava/lang/Integer;
+    invoke-static {v0}, LDf/n;->f(LDf/E;)Ljava/lang/Integer;
 
     .line 37
     .line 38
@@ -446,7 +446,7 @@
 
     .line 43
     .line 44
-    invoke-virtual {p1, v2}, LBf/z;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {p1, v2}, LDf/z;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 45
     .line 46
@@ -454,7 +454,7 @@
     move-result-object p1
 
     .line 48
-    check-cast p1, LBf/m;
+    check-cast p1, LDf/m;
 
     .line 49
     .line 50
@@ -462,7 +462,7 @@
 
     .line 51
     .line 52
-    invoke-static {p1}, LBf/n;->i(LBf/m;)LBf/D;
+    invoke-static {p1}, LDf/n;->i(LDf/m;)LDf/E;
 
     .line 53
     .line 54
@@ -470,7 +470,7 @@
     move-result-object p1
 
     .line 56
-    instance-of v2, p1, LBf/w;
+    instance-of v2, p1, LDf/w;
 
     .line 57
     .line 58
@@ -485,7 +485,7 @@
 
     .line 62
     :cond_2
-    invoke-virtual {p1}, LBf/D;->a()Ljava/lang/String;
+    invoke-virtual {p1}, LDf/E;->a()Ljava/lang/String;
 
     .line 63
     .line 64
@@ -502,11 +502,11 @@
 
     .line 69
     :cond_3
-    new-instance v1, Lye/k;
+    new-instance v1, LAe/l;
 
     .line 70
     .line 71
-    invoke-direct {v1, v0, p1}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v0, p1}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 72
     .line 73

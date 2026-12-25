@@ -1,9 +1,9 @@
 .class public final synthetic LT5/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements LPe/a;
 
 
 # instance fields
@@ -97,7 +97,7 @@
 
     .line 20
     .line 21
-    invoke-static {v2, v3}, Lm5/e;->W(J)Ljava/lang/String;
+    invoke-static {v2, v3}, La/a;->V(J)Ljava/lang/String;
 
     .line 22
     .line 23
@@ -105,7 +105,7 @@
     move-result-object v0
 
     .line 25
-    invoke-static {v1}, Lmg/c;->F(Lg6/h;)Ljava/lang/String;
+    invoke-static {v1}, Lag/a;->D(Lg6/h;)Ljava/lang/String;
 
     .line 26
     .line 27
@@ -117,7 +117,7 @@
 
     .line 30
     .line 31
-    invoke-static {v2, v3}, Lm5/e;->W(J)Ljava/lang/String;
+    invoke-static {v2, v3}, La/a;->V(J)Ljava/lang/String;
 
     .line 32
     .line 33
@@ -182,7 +182,7 @@
 
     .line 62
     .line 63
-    invoke-static {v0, v2, v3, v1}, Lcom/remote/streamer/service/ControllerService$delegateImpl$1;->f(Lcom/remote/streamer/service/ControllerService;JLcom/remote/streamer/StatsInfo;)Lye/A;
+    invoke-static {v0, v2, v3, v1}, Lcom/remote/streamer/service/ControllerService$delegateImpl$1;->f(Lcom/remote/streamer/service/ControllerService;JLcom/remote/streamer/StatsInfo;)LAe/C;
 
     .line 64
     .line 65
@@ -214,7 +214,7 @@
 
     .line 77
     .line 78
-    invoke-static {v0, v2, v3, v1}, Lcom/remote/streamer/service/ControlledService$delegateImpl$1;->g(Lcom/remote/streamer/model/NewControlInfo;JLcom/remote/streamer/service/ControlledService;)Lye/A;
+    invoke-static {v0, v2, v3, v1}, Lcom/remote/streamer/service/ControlledService$delegateImpl$1;->g(Lcom/remote/streamer/model/NewControlInfo;JLcom/remote/streamer/service/ControlledService;)LAe/C;
 
     .line 79
     .line 80
@@ -246,7 +246,7 @@
 
     .line 92
     .line 93
-    invoke-static {v0, v2, v3, v1}, Lcom/remote/streamer/service/ControlledService$delegateImpl$1;->j(Lcom/remote/streamer/service/ControlledService;JLcom/remote/streamer/StatsInfo;)Lye/A;
+    invoke-static {v0, v2, v3, v1}, Lcom/remote/streamer/service/ControlledService$delegateImpl$1;->j(Lcom/remote/streamer/service/ControlledService;JLcom/remote/streamer/StatsInfo;)LAe/C;
 
     .line 94
     .line 95
@@ -389,7 +389,7 @@
 
     .line 160
     :cond_3
-    new-instance v0, LK4/a;
+    new-instance v0, LAe/g;
 
     .line 161
     .line 162

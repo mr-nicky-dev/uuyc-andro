@@ -1,147 +1,150 @@
 package Hd;
 
-import Bf.D;
-import Bf.n;
-import Bf.z;
-import D9.P;
-import Id.g;
-import Oe.k;
-import android.webkit.JavascriptInterface;
-import androidx.lifecycle.S;
-import ef.O;
+import Ae.l;
+import Be.u;
+import Be.z;
+import Df.m;
+import Df.s;
+import G7.e;
+import Qc.i;
+import Qc.p;
+import Qe.k;
+import android.content.Context;
+import android.net.Uri;
+import com.alibaba.android.arouter.facade.Postcard;
+import com.remote.app.BlinkApplication;
+import com.remote.web.api.AndroidWebParams;
 import java.util.LinkedHashMap;
-import java.util.List;
 import java.util.Map;
-import p286u.AbstractC2594p;
-import p357ye.A;
-import p370ze.m;
-import p370ze.x;
+import p072ec.d;
+import p140ja.f;
+import p140ja.o;
+import p143je.c;
+import p186mc.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class a {
+public final class a extends Yb.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Ld.c f7379a;
+    public Jd.b f7632a;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final LinkedHashMap f7380b;
-
-    public a(Ld.c cVar, LinkedHashMap linkedHashMap) {
-        k.e(cVar, "presenter");
-        List listN = D5.a.N(g.f7784f, Id.f.f7778a, g.f7783e);
-        int iR = x.R(m.Y(listN, 10));
-        LinkedHashMap linkedHashMap2 = new LinkedHashMap(iR < 16 ? 16 : iR);
-        for (Object obj : listN) {
-            linkedHashMap2.put(((Kd.a) obj).getMethod(), obj);
+    public static boolean g(AndroidWebParams androidWebParams) {
+        if (!b.a()) {
+            return false;
         }
-        LinkedHashMap linkedHashMapV = x.V(linkedHashMap2, linkedHashMap);
-        k.e(cVar, "presenter");
-        this.f7379a = cVar;
-        List listN2 = D5.a.N(g.f7780b, g.f7781c, g.f7782d);
-        int iR2 = x.R(m.Y(listN2, 10));
-        LinkedHashMap linkedHashMap3 = new LinkedHashMap(iR2 >= 16 ? iR2 : 16);
-        for (Object obj2 : listN2) {
-            linkedHashMap3.put(((Kd.a) obj2).getMethod(), obj2);
+        Q4.a.x().getClass();
+        Postcard postcardWithTransition = Q4.a.k("/web/BridgeWebActivity").withParcelable(com.heytap.mcssdk.constant.b.f24504D, androidWebParams).withTransition(androidWebParams.f29292i, androidWebParams.j);
+        p042ca.a aVar = p042ca.a.f21779a;
+        Context contextB = p042ca.a.b();
+        if (contextB == null) {
+            BlinkApplication blinkApplication = f.f39818a;
+            contextB = f.a();
         }
-        this.f7380b = x.V(linkedHashMap3, linkedHashMapV);
+        postcardWithTransition.navigation(contextB);
+        return true;
     }
 
-    /* JADX WARN: Code duplicated, block: B:7:0x0013  */
-    public final Object a(String str, f fVar, Ee.c cVar) {
-        c cVar2;
-        z zVar;
-        String str2;
-        Throwable th;
-        Object objP;
-        if (cVar instanceof c) {
-            cVar2 = (c) cVar;
-            int i10 = cVar2.f7386e;
-            if ((i10 & Integer.MIN_VALUE) != 0) {
-                cVar2.f7386e = i10 - Integer.MIN_VALUE;
-            } else {
-                cVar2 = new c(this, cVar);
-            }
-        } else {
-            cVar2 = new c(this, cVar);
+    public static boolean j(AndroidWebParams androidWebParams) {
+        if (!b.a()) {
+            return false;
         }
-        Object objR = cVar2.f7384c;
-        De.a aVar = De.a.f4909a;
-        int i11 = cVar2.f7386e;
-        if (i11 == 0) {
-            p179m5.b.R(objR);
-            if (fVar instanceof e) {
-                I4.c cVar3 = new I4.c(3);
-                e eVar = (e) fVar;
-                z zVar2 = eVar.f7389a;
-                if (zVar2 != null) {
-                    for (Map.Entry entry : zVar2.f3075a.entrySet()) {
-                        cVar3.D((Bf.m) entry.getValue(), (String) entry.getKey());
-                    }
-                }
-                String str3 = eVar.f7390b;
-                if (str3 == null) {
-                    str3 = "";
-                }
-                p056db.a.L(cVar3, "msg", str3);
-                p056db.a.K(cVar3, "code", 0);
-                zVar = cVar3.v();
-            } else {
-                if (!(fVar instanceof d)) {
-                    throw new K4.a();
-                }
-                LinkedHashMap linkedHashMap = new LinkedHashMap();
-                d dVar = (d) fVar;
-                D dC = n.c(dVar.f7388b);
-                k.e(dC, "element");
-                D dB = n.b(Integer.valueOf(dVar.f7387a));
-                k.e(dB, "element");
-                zVar = new z(linkedHashMap);
-            }
-            str2 = str + "(" + zVar + ");";
-            try {
-                Ld.c cVar4 = this.f7379a;
-                cVar2.f7382a = str;
-                cVar2.f7383b = str2;
-                cVar2.f7386e = 1;
-                cVar4.getClass();
-                p187mf.e eVar2 = O.f34832a;
-                objR = ef.D.R(p159kf.n.f40813a, new P(cVar4, str2, (Ce.d) null, 28), cVar2);
-                if (objR == aVar) {
-                    return aVar;
-                }
-            } catch (Throwable th2) {
-                th = th2;
-                objP = p179m5.b.p(th);
-            }
-        } else {
-            if (i11 != 1) {
-                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
-            }
-            String str4 = cVar2.f7383b;
-            String str5 = cVar2.f7382a;
-            try {
-                p179m5.b.R(objR);
-                str2 = str4;
-                str = str5;
-            } catch (Throwable th3) {
-                th = th3;
-                str2 = str4;
-                str = str5;
-                objP = p179m5.b.p(th);
-            }
+        Q4.a.x().getClass();
+        Postcard postcardWithTransition = Q4.a.k("/web/WebViewActivity").withString("url", androidWebParams.f29290g).withString("title", androidWebParams.f29291h).withInt("enter_anim_res", androidWebParams.k).withInt("exit_anim_res", androidWebParams.f29293l).withTransition(androidWebParams.f29292i, androidWebParams.j);
+        p042ca.a aVar = p042ca.a.f21779a;
+        Context contextB = p042ca.a.b();
+        if (contextB == null) {
+            BlinkApplication blinkApplication = f.f39818a;
+            contextB = f.a();
         }
-        objP = (String) objR;
-        Throwable thA = p357ye.n.a(objP);
-        if (thA != null) {
-            p257rb.a.c("CommonJSBridge", AbstractC2594p.e("evaluateJavaScript failed, funName=", str, ", script=", str2), thA);
-        }
-        return A.f48718a;
+        postcardWithTransition.navigation(contextB);
+        return true;
     }
 
-    @JavascriptInterface
-    public void execute(String str) {
-        k.e(str, "json");
-        ef.D.F(S.j(this.f7379a), O.f34832a, null, new A0.g(this, str, (Ce.d) null, 2), 2);
+    public static /* synthetic */ void o(a aVar, String str, String str2, String str3, String str4, int i7) {
+        if ((i7 & 2) != 0) {
+            str2 = null;
+        }
+        if ((i7 & 4) != 0) {
+            str3 = null;
+        }
+        if ((i7 & 8) != 0) {
+            str4 = null;
+        }
+        aVar.n(str, str2, str3, str4);
+    }
+
+    public final boolean f(e eVar) {
+        if (eVar instanceof AndroidWebParams) {
+            return g((AndroidWebParams) eVar);
+        }
+        return g(new AndroidWebParams(572, eVar.l(), eVar.k(), eVar.b(), null, eVar.s(), eVar.g()));
+    }
+
+    public final boolean i(e eVar) {
+        if (eVar instanceof AndroidWebParams) {
+            return j((AndroidWebParams) eVar);
+        }
+        return j(new AndroidWebParams(956, eVar.l(), eVar.k(), null, null, eVar.s(), false));
+    }
+
+    public final void k(Map map) {
+        k.e(map, "extraQuery");
+        o oVar = new o(d.f33862e);
+        oVar.c(map);
+        g(new AndroidWebParams(2, oVar.toString(), null, "payLoading", "", false, true));
+    }
+
+    public final void l(String str, String str2, String str3, String str4, Map map) {
+        o oVar = new o(d.f33861d);
+        oVar.c(z.F(new l("tab", c.O(str)), new l("source", c.O(str2)), new l("source_detail", c.O(str3)), new l("source_detail_parameter", c.O(str4))));
+        if (map == null) {
+            map = u.f2605a;
+        }
+        oVar.c(map);
+        String string = oVar.toString();
+        if (str2 == null) {
+            str2 = "";
+        }
+        int i7 = 2;
+        String str5 = null;
+        g(new AndroidWebParams(i7, string, str5, "payLoading", str2, false, true));
+    }
+
+    public final void n(String str, String str2, String str3, String str4) {
+        String strK;
+        m mVar;
+        Df.z zVarF = h.f(p186mc.a.f41998g);
+        Object objA = null;
+        if (zVarF != null && (mVar = (m) zVarF.get("data")) != null) {
+            try {
+                s sVar = fa.h.f36221a;
+                sVar.getClass();
+                objA = sVar.a(Df.z.Companion.serializer(), mVar);
+            } catch (Exception e5) {
+                p284tb.a.c("JsonIO", mVar.toString(), e5);
+            }
+        }
+        Df.z zVar = (Df.z) objA;
+        if (zVar == null || (strK = og.c.K(zVar, "purchase_center", d.f33860c)) == null) {
+            strK = d.f33860c;
+        }
+        Uri.Builder builderBuildUpon = Uri.parse(strK).buildUpon();
+        builderBuildUpon.appendQueryParameter("refer_source", str);
+        if (str2 != null) {
+            builderBuildUpon.appendQueryParameter("tab", str2);
+        }
+        if (str3 != null && str3.length() != 0) {
+            builderBuildUpon.appendQueryParameter("disk_id", str3);
+        }
+        if (str4 != null && str4.length() != 0) {
+            builderBuildUpon.appendQueryParameter("binding_device_id", str4);
+        }
+        String string = builderBuildUpon.build().toString();
+        k.d(string, "toString(...)");
+        Qc.h hVar = new Qc.h(i.cloud_device_topup_pageshow);
+        ((LinkedHashMap) hVar.f12207b).put(p.refer_source, str);
+        hVar.a();
+        g(new AndroidWebParams(2, string, null, "payLoading", str, false, true));
     }
 }

@@ -1,37 +1,37 @@
 package org.greenrobot.eventbus.android;
 
-import B.AbstractC0111e;
-import N6.f;
 import Q4.a;
+import androidx.leanback.transition.e;
+import p112h8.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class AndroidComponentsImpl {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final AndroidComponentsImpl f42948c;
+    public static final AndroidComponentsImpl f43375c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final f f42949a;
+    public final a f43376a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final a f42950b;
+    public final h f43377b;
 
     static {
         AndroidComponentsImpl androidComponentsImpl = null;
-        if (AbstractC0111e.u()) {
+        if (e.z()) {
             try {
                 androidComponentsImpl = (AndroidComponentsImpl) AndroidComponentsImpl.class.getConstructor(null).newInstance(null);
             } catch (Throwable unused) {
             }
         }
-        f42948c = androidComponentsImpl;
+        f43375c = androidComponentsImpl;
     }
 
     public AndroidComponentsImpl() {
-        f fVar = new f();
         a aVar = new a();
-        this.f42949a = fVar;
-        this.f42950b = aVar;
+        h hVar = new h();
+        this.f43376a = aVar;
+        this.f43377b = hVar;
     }
 }

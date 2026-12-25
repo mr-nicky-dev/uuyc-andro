@@ -1,7 +1,7 @@
 package com.tencent.mm.opensdk.utils;
 
 import android.os.Bundle;
-import p032c0.c0;
+import com.meizu.cloud.pushsdk.handler.e;
 
 /* JADX INFO: loaded from: classes2.dex */
 public final class a {
@@ -12,7 +12,7 @@ public final class a {
         try {
             return bundle.getInt(str, -1);
         } catch (Exception e5) {
-            c0.y(e5, new StringBuilder("getIntExtra exception:"), "MicroMsg.IntentUtil");
+            e.y(e5, new StringBuilder("getIntExtra exception:"), "MicroMsg.IntentUtil");
             return -1;
         }
     }
@@ -24,7 +24,7 @@ public final class a {
         try {
             return bundle.getString(str);
         } catch (Exception e5) {
-            c0.y(e5, new StringBuilder("getStringExtra exception:"), "MicroMsg.IntentUtil");
+            e.y(e5, new StringBuilder("getStringExtra exception:"), "MicroMsg.IntentUtil");
             return null;
         }
     }

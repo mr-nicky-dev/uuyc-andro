@@ -1,29 +1,25 @@
 .class public final La0/P;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements La0/u;
 
 
 # virtual methods
-.method public final a(La0/n0;)La0/o0;
-    .locals 1
+.method public final a(La0/m0;)La0/o0;
+    .locals 0
 
     .line 1
-    new-instance p1, Lh8/h;
+    new-instance p1, LQ4/a;
 
     .line 2
     .line 3
-    const/16 v0, 0xe
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {p1, v0}, Lh8/h;-><init>(I)V
-
     .line 6
-    .line 7
-    .line 8
     return-object p1
 .end method
 

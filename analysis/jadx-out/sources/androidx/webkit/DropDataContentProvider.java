@@ -10,20 +10,20 @@ import android.os.ParcelFileDescriptor;
 import io.sentry.android.core.performance.f;
 import org.chromium.support_lib_boundary.DropDataContentProviderBoundaryInterface;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class DropDataContentProvider extends ContentProvider {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public DropDataContentProviderBoundaryInterface f20240a;
+    public DropDataContentProviderBoundaryInterface f20791a;
 
     public final DropDataContentProviderBoundaryInterface a() {
-        if (this.f20240a == null) {
-            DropDataContentProviderBoundaryInterface dropDataProvider = a.f3392a.getDropDataProvider();
-            this.f20240a = dropDataProvider;
+        if (this.f20791a == null) {
+            DropDataContentProviderBoundaryInterface dropDataProvider = a.f3129a.getDropDataProvider();
+            this.f20791a = dropDataProvider;
             dropDataProvider.onCreate();
         }
-        return this.f20240a;
+        return this.f20791a;
     }
 
     @Override // android.content.ContentProvider

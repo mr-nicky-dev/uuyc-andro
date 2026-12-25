@@ -1,6 +1,6 @@
 .class public final Li0/E;
 .super LZ/W;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -119,7 +119,7 @@
     return v0
 .end method
 
-.method public final g(Lq1/P;Lo1/O;I)I
+.method public final h(Lq1/P;Lo1/O;I)I
     .locals 1
 
     .line 1
@@ -158,7 +158,7 @@
     return p1
 .end method
 
-.method public final w(Lq1/P;Lo1/O;I)I
+.method public final y(Lq1/P;Lo1/O;I)I
     .locals 1
 
     .line 1

@@ -6,7 +6,7 @@ import java.io.IOException;
 import java.io.UnsupportedEncodingException;
 import java.nio.ByteBuffer;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ge {
 
@@ -29,10 +29,10 @@ public class ge {
     private byte[] f400b;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static String f31414b = hr.a(5) + Constants.ACCEPT_TIME_SEPARATOR_SERVER;
+    private static String f30632b = hr.a(5) + Constants.ACCEPT_TIME_SEPARATOR_SERVER;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static long f31413a = 0;
+    private static long f30631a = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static final byte[] f394a = new byte[0];
@@ -49,35 +49,35 @@ public class ge {
     public static synchronized String d() {
         StringBuilder sb2;
         sb2 = new StringBuilder();
-        sb2.append(f31414b);
-        long j = f31413a;
-        f31413a = 1 + j;
+        sb2.append(f30632b);
+        long j = f30631a;
+        f30631a = 1 + j;
         sb2.append(Long.toString(j));
         return sb2.toString();
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public long m513a() {
+    public long m512a() {
         return this.f399b;
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public String m521b() {
-        return this.f396a.m408d();
+    public String m520b() {
+        return this.f396a.m407d();
     }
 
     /* JADX INFO: renamed from: c, reason: collision with other method in class */
-    public String m524c() {
-        return this.f396a.m412f();
+    public String m523c() {
+        return this.f396a.m411f();
     }
 
     public String e() {
-        String strM410e = this.f396a.m410e();
-        if ("ID_NOT_AVAILABLE".equals(strM410e)) {
+        String strM409e = this.f396a.m409e();
+        if ("ID_NOT_AVAILABLE".equals(strM409e)) {
             return null;
         }
         if (this.f396a.g()) {
-            return strM410e;
+            return strM409e;
         }
         String strD = d();
         this.f396a.e(strD);
@@ -89,14 +89,14 @@ public class ge {
     }
 
     public String g() {
-        if (!this.f396a.m404b()) {
+        if (!this.f396a.m403b()) {
             return null;
         }
-        return Long.toString(this.f396a.m398a()) + "@" + this.f396a.m400a() + "/" + this.f396a.m403b();
+        return Long.toString(this.f396a.m397a()) + "@" + this.f396a.m399a() + "/" + this.f396a.m402b();
     }
 
     public String toString() {
-        return "Blob [chid=" + a() + "; Id=" + com.xiaomi.push.service.bd.a(e()) + "; cmd=" + m514a() + "; type=" + ((int) m516a()) + "; from=" + g() + " ]";
+        return "Blob [chid=" + a() + "; Id=" + com.xiaomi.push.service.bd.a(e()) + "; cmd=" + m513a() + "; type=" + ((int) m515a()) + "; from=" + g() + " ]";
     }
 
     public void a(String str, String str2) {
@@ -104,7 +104,7 @@ public class ge {
             throw new IllegalArgumentException("command should not be empty");
         }
         this.f396a.c(str);
-        this.f396a.m399a();
+        this.f396a.m398a();
         if (TextUtils.isEmpty(str2)) {
             return;
         }
@@ -120,13 +120,13 @@ public class ge {
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public boolean m522b() {
+    public boolean m521b() {
         return this.f396a.l();
     }
 
     /* JADX INFO: renamed from: c, reason: collision with other method in class */
-    public long m523c() {
-        return this.f396a.m398a();
+    public long m522c() {
+        return this.f396a.m397a();
     }
 
     public void b(long j) {
@@ -147,13 +147,13 @@ public class ge {
             this.f396a.a(strSubstring);
             this.f396a.b(strSubstring2);
         } catch (Exception e5) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("Blob parse user err " + e5.getMessage());
+            com.xiaomi.channel.commonutils.logger.b.m164a("Blob parse user err " + e5.getMessage());
         }
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public long m520b() {
-        return this.f396a.m402b();
+    public long m519b() {
+        return this.f396a.m401b();
     }
 
     public void b(String str) {
@@ -172,12 +172,12 @@ public class ge {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public String m514a() {
-        return this.f396a.m406c();
+    public String m513a() {
+        return this.f396a.m405c();
     }
 
-    public void a(int i10) {
-        this.f396a.a(i10);
+    public void a(int i7) {
+        this.f396a.a(i7);
     }
 
     public int a() {
@@ -193,7 +193,7 @@ public class ge {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m517a() {
+    public boolean m516a() {
         return this.f396a.j();
     }
 
@@ -225,39 +225,39 @@ public class ge {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public byte[] m518a() {
+    public byte[] m517a() {
         return gf.a(this, this.f400b);
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public byte[] m519a(String str) {
+    public byte[] m518a(String str) {
         if (this.f396a.e() == 1) {
             return gf.a(this, com.xiaomi.push.service.bo.a(com.xiaomi.push.service.bo.a(str, e()), this.f400b));
         }
         if (this.f396a.e() == 0) {
             return gf.a(this, this.f400b);
         }
-        com.xiaomi.channel.commonutils.logger.b.m165a("unknow cipher = " + this.f396a.e());
+        com.xiaomi.channel.commonutils.logger.b.m164a("unknow cipher = " + this.f396a.e());
         return gf.a(this, this.f400b);
     }
 
     @Deprecated
     public static ge a(hg hgVar, String str) {
-        int i10;
+        int i7;
         ge geVar = new ge();
         try {
-            i10 = Integer.parseInt(hgVar.k());
+            i7 = Integer.parseInt(hgVar.k());
         } catch (Exception e5) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("Blob parse chid err " + e5.getMessage());
-            i10 = 1;
+            com.xiaomi.channel.commonutils.logger.b.m164a("Blob parse chid err " + e5.getMessage());
+            i7 = 1;
         }
-        geVar.a(i10);
+        geVar.a(i7);
         geVar.a(hgVar.j());
         geVar.c(hgVar.m());
         geVar.b(hgVar.n());
         geVar.a("XMLMSG", (String) null);
         try {
-            geVar.a(hgVar.mo555a().getBytes("utf8"), str);
+            geVar.a(hgVar.mo554a().getBytes("utf8"), str);
             if (TextUtils.isEmpty(str)) {
                 geVar.a((short) 3);
             } else {
@@ -265,13 +265,13 @@ public class ge {
                 geVar.a("SECMSG", (String) null);
             }
         } catch (UnsupportedEncodingException e8) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("Blob setPayload err： " + e8.getMessage());
+            com.xiaomi.channel.commonutils.logger.b.m164a("Blob setPayload err： " + e8.getMessage());
         }
         return geVar;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public ByteBuffer mo515a(ByteBuffer byteBuffer) {
+    public ByteBuffer mo514a(ByteBuffer byteBuffer) {
         if (byteBuffer == null) {
             byteBuffer = ByteBuffer.allocate(c());
         }
@@ -279,7 +279,7 @@ public class ge {
         byteBuffer.putShort((short) this.f396a.a());
         byteBuffer.putInt(this.f400b.length);
         int iPosition = byteBuffer.position();
-        this.f396a.m376a(byteBuffer.array(), byteBuffer.arrayOffset() + iPosition, this.f396a.a());
+        this.f396a.m375a(byteBuffer.array(), byteBuffer.arrayOffset() + iPosition, this.f396a.a());
         byteBuffer.position(this.f396a.a() + iPosition);
         byteBuffer.put(this.f400b);
         return byteBuffer;
@@ -290,21 +290,21 @@ public class ge {
             ByteBuffer byteBufferSlice = byteBuffer.slice();
             short s10 = byteBufferSlice.getShort(0);
             short s11 = byteBufferSlice.getShort(2);
-            int i10 = byteBufferSlice.getInt(4);
+            int i7 = byteBufferSlice.getInt(4);
             ey.a aVar = new ey.a();
             aVar.a(byteBufferSlice.array(), byteBufferSlice.arrayOffset() + 8, (int) s11);
-            byte[] bArr = new byte[i10];
+            byte[] bArr = new byte[i7];
             byteBufferSlice.position(s11 + 8);
-            byteBufferSlice.get(bArr, 0, i10);
+            byteBufferSlice.get(bArr, 0, i7);
             return new ge(aVar, s10, bArr);
         } catch (Exception e5) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("read Blob err :" + e5.getMessage());
+            com.xiaomi.channel.commonutils.logger.b.m164a("read Blob err :" + e5.getMessage());
             throw new IOException("Malformed Input");
         }
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public short m516a() {
+    public short m515a() {
         return this.f398a;
     }
 

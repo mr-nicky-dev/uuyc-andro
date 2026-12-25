@@ -32,7 +32,7 @@ import java.lang.ref.WeakReference;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SDKManager implements OnExitListener {
     private static final String TAG = "SDKManager";
@@ -76,7 +76,7 @@ public class SDKManager implements OnExitListener {
             UniSdkUtils.e(TAG, "sdk not init");
             return;
         }
-        if (hasFeature(b.Exit.f27922e)) {
+        if (hasFeature(b.Exit.f27151e)) {
             SdkMgr.getInst().ntOpenExitView();
             return;
         }
@@ -170,11 +170,11 @@ public class SDKManager implements OnExitListener {
         }
     }
 
-    public void onActivityResult(int i10, int i11, Intent intent) {
+    public void onActivityResult(int i7, int i10, Intent intent) {
         if (SdkMgr.getInst() == null) {
             UniSdkUtils.e(TAG, "sdk not init");
         } else {
-            SdkMgr.getInst().handleOnActivityResult(i10, i11, intent);
+            SdkMgr.getInst().handleOnActivityResult(i7, i10, intent);
         }
     }
 
@@ -227,9 +227,9 @@ public class SDKManager implements OnExitListener {
         new Alerter(this.contextRef.get()).showDialog(this.contextRef.get().getString(ResUtils.getResId(this.contextRef.get(), "export_ef_alert_title", "string")), this.contextRef.get().getString(ResUtils.getResId(this.contextRef.get(), "export_ef_alert_message", "string")), this.contextRef.get().getString(ResUtils.getResId(this.contextRef.get(), "export_ef_alert_confirm", "string")), new DialogInterface.OnClickListener() { // from class: com.netease.ntunisdk.base.SDKManager.7
             @Override // android.content.DialogInterface.OnClickListener
             @SensorsDataInstrumented
-            public void onClick(DialogInterface dialogInterface, int i10) {
+            public void onClick(DialogInterface dialogInterface, int i7) {
                 SDKManager.this.exitApp();
-                SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i10);
+                SensorsDataAutoTrackHelper.trackDialog(dialogInterface, i7);
             }
         }, this.contextRef.get().getString(ResUtils.getResId(this.contextRef.get(), "export_ef_alert_cancel", "string")), null, true, true, null);
     }
@@ -242,11 +242,11 @@ public class SDKManager implements OnExitListener {
         }
     }
 
-    public void onRequestPermissionsResult(int i10, String[] strArr, int[] iArr) {
+    public void onRequestPermissionsResult(int i7, String[] strArr, int[] iArr) {
         if (SdkMgr.getInst() == null) {
             UniSdkUtils.e(TAG, "sdk not init");
         } else {
-            SdkMgr.getInst().handleOnRequestPermissionsResult(i10, strArr, iArr);
+            SdkMgr.getInst().handleOnRequestPermissionsResult(i7, strArr, iArr);
         }
     }
 
@@ -313,14 +313,14 @@ public class SDKManager implements OnExitListener {
         this.tmpKeyValues.clear();
         SdkMgr.getInst().ntInit(new OnFinishInitListener() { // from class: com.netease.ntunisdk.base.SDKManager.1
             @Override // com.netease.ntunisdk.base.OnFinishInitListener
-            public void finishInit(int i10) {
+            public void finishInit(int i7) {
                 SdkMgr.getInst().setExitListener(SDKManager.this, 1);
                 if (SDKManager.this.initCallback != null) {
                     SdkInit sdkInit = new SdkInit();
                     sdkInit.wrapFrom(null);
-                    sdkInit.code = (i10 == 0 ? a.Suc : a.Fail).ordinal();
-                    sdkInit.subcode = i10;
-                    sdkInit.message = (i10 == 0 ? a.Suc : a.Fail).f27916d;
+                    sdkInit.code = (i7 == 0 ? a.Suc : a.Fail).ordinal();
+                    sdkInit.subcode = i7;
+                    sdkInit.message = (i7 == 0 ? a.Suc : a.Fail).f27145d;
                     SDKManager.this.initCallback.onInitFinished(sdkInit.code, sdkInit.message, sdkInit.toString());
                 }
             }
@@ -355,10 +355,10 @@ public class SDKManager implements OnExitListener {
         this.loginCallback = loginCallback;
         SdkMgr.getInst().setLoginListener(new OnLoginDoneListener() { // from class: com.netease.ntunisdk.base.SDKManager.2
             @Override // com.netease.ntunisdk.base.OnLoginDoneListener
-            public void loginDone(int i10) {
+            public void loginDone(int i7) {
                 if (SDKManager.this.loginCallback != null) {
                     SdkAccount sdkAccount = new SdkAccount();
-                    sdkAccount.wrapFrom(Integer.valueOf(i10));
+                    sdkAccount.wrapFrom(Integer.valueOf(i7));
                     SDKManager.this.loginCallback.onLoginDone(sdkAccount.code, sdkAccount.message, sdkAccount.toString());
                 }
             }
@@ -369,21 +369,21 @@ public class SDKManager implements OnExitListener {
         this.logoutCallback = logoutCallback;
         SdkMgr.getInst().setLogoutListener(new OnLogoutDoneListener() { // from class: com.netease.ntunisdk.base.SDKManager.3
             @Override // com.netease.ntunisdk.base.OnLogoutDoneListener
-            public void logoutDone(int i10) {
+            public void logoutDone(int i7) {
                 if (SDKManager.this.logoutCallback != null) {
                     SdkState sdkState = new SdkState();
-                    if (i10 == 0) {
+                    if (i7 == 0) {
                         a aVar = a.Suc;
                         sdkState.code = aVar.ordinal();
-                        sdkState.message = aVar.f27916d;
-                    } else if (3 == i10) {
+                        sdkState.message = aVar.f27145d;
+                    } else if (3 == i7) {
                         a aVar2 = a.NeedRelogin;
                         sdkState.code = aVar2.ordinal();
-                        sdkState.message = aVar2.f27916d;
+                        sdkState.message = aVar2.f27145d;
                     } else {
                         a aVar3 = a.Fail;
                         sdkState.code = aVar3.ordinal();
-                        sdkState.message = aVar3.f27916d;
+                        sdkState.message = aVar3.f27145d;
                     }
                     SDKManager.this.logoutCallback.onLogoutDone(sdkState.code, sdkState.message, sdkState.toString());
                 }

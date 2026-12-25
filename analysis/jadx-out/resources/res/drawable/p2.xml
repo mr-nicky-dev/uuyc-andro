@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:height="@dimen/ih"
+    android:width="@dimen/sv"
+    android:viewportWidth="@integer/ar"
+    android:viewportHeight="@integer/j">
+    <path
+        android:name="outline"
+        android:pathData="@string/mtrl_switch_track_decoration_path"
+        android:strokeColor="?attr/colorOutline"
+        android:strokeWidth="2"/>
+</vector>

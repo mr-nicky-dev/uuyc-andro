@@ -1,6 +1,5 @@
 package com.xuexiang.xupdate.service;
 
-import U3.f;
 import android.app.Notification;
 import android.app.NotificationManager;
 import android.app.PendingIntent;
@@ -16,47 +15,48 @@ import android.graphics.drawable.BitmapDrawable;
 import android.graphics.drawable.Drawable;
 import android.os.Build;
 import android.os.IBinder;
+import android.support.v4.media.session.f;
 import androidx.core.graphics.drawable.IconCompat;
 import com.huawei.hms.push.constant.RemoteMessageConst;
 import com.netease.uuremote.R;
 import com.sensorsdata.analytics.android.sdk.aop.push.PushAutoTrackHelper;
+import io.sentry.config.a;
 import java.io.File;
-import p134j2.p;
-import p301ue.a;
+import p133j2.p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DownloadService extends Service {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static boolean f32291c = false;
+    public static boolean f31511c = false;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public NotificationManager f32292a;
+    public NotificationManager f31512a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public p f32293b;
+    public p f31513b;
 
     public static void a(DownloadService downloadService, File file) {
-        Intent intentQ = f.Q(file);
-        PushAutoTrackHelper.hookIntentGetActivity(downloadService, 0, intentQ, 134217728);
-        PendingIntent activity = PendingIntent.getActivity(downloadService, 0, intentQ, 134217728);
-        PushAutoTrackHelper.hookPendingIntentGetActivity(activity, downloadService, 0, intentQ, 134217728);
-        if (downloadService.f32293b == null) {
-            downloadService.f32293b = downloadService.b();
+        Intent intentC = f.C(file);
+        PushAutoTrackHelper.hookIntentGetActivity(downloadService, 0, intentC, 134217728);
+        PendingIntent activity = PendingIntent.getActivity(downloadService, 0, intentC, 134217728);
+        PushAutoTrackHelper.hookPendingIntentGetActivity(activity, downloadService, 0, intentC, 134217728);
+        if (downloadService.f31513b == null) {
+            downloadService.f31513b = downloadService.b();
         }
-        p pVar = downloadService.f32293b;
-        pVar.f39392g = activity;
-        pVar.f39390e = p.b(android.support.v4.media.session.f.w(downloadService));
-        pVar.f39391f = p.b(downloadService.getString(R.string.xupdate_download_complete));
-        pVar.f39395l = 0;
-        pVar.f39396m = 0;
-        Notification notification = pVar.f39401r;
+        p pVar = downloadService.f31513b;
+        pVar.f39683g = activity;
+        pVar.f39681e = p.b(a.m(downloadService));
+        pVar.f39682f = p.b(downloadService.getString(R.string.xupdate_download_complete));
+        pVar.f39686l = 0;
+        pVar.f39687m = 0;
+        Notification notification = pVar.f39692r;
         notification.defaults = -1;
         notification.flags |= 1;
-        Notification notificationA = downloadService.f32293b.a();
+        Notification notificationA = downloadService.f31513b.a();
         notificationA.flags = 16;
-        NotificationManager notificationManager = downloadService.f32292a;
+        NotificationManager notificationManager = downloadService.f31512a;
         notificationManager.notify(1000, notificationA);
         PushAutoTrackHelper.onNotify(notificationManager, 1000, notificationA);
     }
@@ -71,10 +71,10 @@ public class DownloadService extends Service {
         Bitmap bitmapCreateBitmap;
         Bitmap bitmapCreateScaledBitmap;
         p pVar = new p(this, "xupdate_channel_id");
-        pVar.f39390e = p.b(getString(R.string.xupdate_start_download));
-        pVar.f39391f = p.b(getString(R.string.xupdate_connecting_service));
-        Notification notification = pVar.f39401r;
-        notification.icon = R.drawable.f28773jc;
+        pVar.f39681e = p.b(getString(R.string.xupdate_start_download));
+        pVar.f39682f = p.b(getString(R.string.xupdate_connecting_service));
+        Notification notification = pVar.f39692r;
+        notification.icon = R.drawable.jc;
         IconCompat iconCompat = null;
         try {
             packageInfo = getPackageManager().getPackageInfo(getPackageName(), 0);
@@ -126,7 +126,7 @@ public class DownloadService extends Service {
         }
         if (bitmapCreateScaledBitmap != null) {
             if (Build.VERSION.SDK_INT < 27) {
-                Resources resources = pVar.f39386a.getResources();
+                Resources resources = pVar.f39677a.getResources();
                 int dimensionPixelSize = resources.getDimensionPixelSize(R.dimen.oo);
                 int dimensionPixelSize2 = resources.getDimensionPixelSize(R.dimen.no);
                 if (bitmapCreateScaledBitmap.getWidth() > dimensionPixelSize || bitmapCreateScaledBitmap.getHeight() > dimensionPixelSize2) {
@@ -137,18 +137,18 @@ public class DownloadService extends Service {
             PorterDuff.Mode mode = IconCompat.k;
             bitmapCreateScaledBitmap.getClass();
             IconCompat iconCompat2 = new IconCompat();
-            iconCompat2.f18811c = null;
-            iconCompat2.f18812d = null;
-            iconCompat2.f18813e = 0;
-            iconCompat2.f18814f = 0;
-            iconCompat2.f18815g = null;
-            iconCompat2.f18816h = IconCompat.k;
-            iconCompat2.f18817i = null;
-            iconCompat2.f18809a = 1;
-            iconCompat2.f18810b = bitmapCreateScaledBitmap;
+            iconCompat2.f19351c = null;
+            iconCompat2.f19352d = null;
+            iconCompat2.f19353e = 0;
+            iconCompat2.f19354f = 0;
+            iconCompat2.f19355g = null;
+            iconCompat2.f19356h = IconCompat.k;
+            iconCompat2.f19357i = null;
+            iconCompat2.f19349a = 1;
+            iconCompat2.f19350b = bitmapCreateScaledBitmap;
             iconCompat = iconCompat2;
         }
-        pVar.f39393h = iconCompat;
+        pVar.f39684h = iconCompat;
         pVar.c(2, true);
         pVar.c(16, true);
         notification.when = System.currentTimeMillis();
@@ -156,42 +156,42 @@ public class DownloadService extends Service {
     }
 
     public final void c(String str) {
-        p pVar = this.f32293b;
+        p pVar = this.f31513b;
         if (pVar != null) {
-            pVar.f39390e = p.b(android.support.v4.media.session.f.w(this));
-            pVar.f39391f = p.b(str);
-            Notification notificationA = this.f32293b.a();
+            pVar.f39681e = p.b(a.m(this));
+            pVar.f39682f = p.b(str);
+            Notification notificationA = this.f31513b.a();
             notificationA.flags = 16;
-            NotificationManager notificationManager = this.f32292a;
+            NotificationManager notificationManager = this.f31512a;
             notificationManager.notify(1000, notificationA);
             PushAutoTrackHelper.onNotify(notificationManager, 1000, notificationA);
         }
-        f32291c = false;
+        f31511c = false;
         stopSelf();
     }
 
     @Override // android.app.Service
     public final IBinder onBind(Intent intent) {
-        f32291c = true;
-        return new a(this);
+        f31511c = true;
+        return new p328we.a(this);
     }
 
     @Override // android.app.Service
     public final void onCreate() {
         super.onCreate();
-        this.f32292a = (NotificationManager) getSystemService(RemoteMessageConst.NOTIFICATION);
+        this.f31512a = (NotificationManager) getSystemService(RemoteMessageConst.NOTIFICATION);
     }
 
     @Override // android.app.Service
     public final void onDestroy() {
-        this.f32292a = null;
-        this.f32293b = null;
+        this.f31512a = null;
+        this.f31513b = null;
         super.onDestroy();
     }
 
     @Override // android.app.Service
     public final boolean onUnbind(Intent intent) {
-        f32291c = false;
+        f31511c = false;
         return super.onUnbind(intent);
     }
 }

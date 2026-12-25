@@ -1,15 +1,15 @@
 package com.remote.streamer.push;
 
-import Af.e0;
-import Af.i0;
-import Oe.f;
-import Oe.k;
-import p286u.AbstractC2594p;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.e0;
+import Cf.i0;
+import Qe.f;
+import Qe.k;
+import p287u.AbstractC2552p;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class CpcDiskInfoChanged extends PushMsg {
@@ -17,7 +17,7 @@ public final class CpcDiskInfoChanged extends PushMsg {
     public static final Companion Companion = new Companion(null);
     private final Data data;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -31,7 +31,7 @@ public final class CpcDiskInfoChanged extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class Data {
         public static final int $stable = 0;
@@ -39,7 +39,7 @@ public final class CpcDiskInfoChanged extends PushMsg {
         private final String diskId;
         private final String name;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -58,24 +58,24 @@ public final class CpcDiskInfoChanged extends PushMsg {
             this((String) null, (String) (0 == true ? 1 : 0), 3, (f) (0 == true ? 1 : 0));
         }
 
-        public static /* synthetic */ Data copy$default(Data data, String str, String str2, int i10, Object obj) {
-            if ((i10 & 1) != 0) {
+        public static /* synthetic */ Data copy$default(Data data, String str, String str2, int i7, Object obj) {
+            if ((i7 & 1) != 0) {
                 str = data.diskId;
             }
-            if ((i10 & 2) != 0) {
+            if ((i7 & 2) != 0) {
                 str2 = data.name;
             }
             return data.copy(str, str2);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, p371zf.b bVar, g gVar) {
-            if (bVar.g(gVar) || data.diskId != null) {
-                bVar.p(gVar, 0, i0.f1636a, data.diskId);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, Bf.b bVar, g gVar) {
+            if (bVar.p(gVar) || data.diskId != null) {
+                bVar.A(gVar, 0, i0.f3915a, data.diskId);
             }
-            if (!bVar.g(gVar) && data.name == null) {
+            if (!bVar.p(gVar) && data.name == null) {
                 return;
             }
-            bVar.p(gVar, 1, i0.f1636a, data.name);
+            bVar.A(gVar, 1, i0.f3915a, data.name);
         }
 
         public final String component1() {
@@ -117,16 +117,16 @@ public final class CpcDiskInfoChanged extends PushMsg {
         }
 
         public String toString() {
-            return AbstractC2594p.f("Data(diskId=", this.diskId, ", name=", this.name, ")");
+            return AbstractC2552p.f("Data(diskId=", this.diskId, ", name=", this.name, ")");
         }
 
-        public /* synthetic */ Data(int i10, String str, String str2, e0 e0Var) {
-            if ((i10 & 1) == 0) {
+        public /* synthetic */ Data(int i7, String str, String str2, e0 e0Var) {
+            if ((i7 & 1) == 0) {
                 this.diskId = null;
             } else {
                 this.diskId = str;
             }
-            if ((i10 & 2) == 0) {
+            if ((i7 & 2) == 0) {
                 this.name = null;
             } else {
                 this.name = str2;
@@ -138,8 +138,8 @@ public final class CpcDiskInfoChanged extends PushMsg {
             this.name = str2;
         }
 
-        public /* synthetic */ Data(String str, String str2, int i10, f fVar) {
-            this((i10 & 1) != 0 ? null : str, (i10 & 2) != 0 ? null : str2);
+        public /* synthetic */ Data(String str, String str2, int i7, f fVar) {
+            this((i7 & 1) != 0 ? null : str, (i7 & 2) != 0 ? null : str2);
         }
 
         public static /* synthetic */ void getDiskId$annotations() {
@@ -154,19 +154,19 @@ public final class CpcDiskInfoChanged extends PushMsg {
         this((Data) null, 1, (f) (0 == true ? 1 : 0));
     }
 
-    public static /* synthetic */ CpcDiskInfoChanged copy$default(CpcDiskInfoChanged cpcDiskInfoChanged, Data data, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ CpcDiskInfoChanged copy$default(CpcDiskInfoChanged cpcDiskInfoChanged, Data data, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             data = cpcDiskInfoChanged.data;
         }
         return cpcDiskInfoChanged.copy(data);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(CpcDiskInfoChanged cpcDiskInfoChanged, p371zf.b bVar, g gVar) {
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(CpcDiskInfoChanged cpcDiskInfoChanged, Bf.b bVar, g gVar) {
         PushMsg.write$Self(cpcDiskInfoChanged, bVar, gVar);
-        if (!bVar.g(gVar) && cpcDiskInfoChanged.data == null) {
+        if (!bVar.p(gVar) && cpcDiskInfoChanged.data == null) {
             return;
         }
-        bVar.p(gVar, 0, CpcDiskInfoChanged$Data$$serializer.INSTANCE, cpcDiskInfoChanged.data);
+        bVar.A(gVar, 0, CpcDiskInfoChanged$Data$$serializer.INSTANCE, cpcDiskInfoChanged.data);
     }
 
     public final Data component1() {
@@ -200,9 +200,9 @@ public final class CpcDiskInfoChanged extends PushMsg {
         return "CpcDiskInfoChanged(data=" + this.data + ")";
     }
 
-    public /* synthetic */ CpcDiskInfoChanged(int i10, Data data, e0 e0Var) {
-        super(i10, e0Var);
-        if ((i10 & 1) == 0) {
+    public /* synthetic */ CpcDiskInfoChanged(int i7, Data data, e0 e0Var) {
+        super(i7, e0Var);
+        if ((i7 & 1) == 0) {
             this.data = null;
         } else {
             this.data = data;
@@ -214,8 +214,8 @@ public final class CpcDiskInfoChanged extends PushMsg {
         this.data = data;
     }
 
-    public /* synthetic */ CpcDiskInfoChanged(Data data, int i10, f fVar) {
-        this((i10 & 1) != 0 ? null : data);
+    public /* synthetic */ CpcDiskInfoChanged(Data data, int i7, f fVar) {
+        this((i7 & 1) != 0 ? null : data);
     }
 
     public static /* synthetic */ void getData$annotations() {

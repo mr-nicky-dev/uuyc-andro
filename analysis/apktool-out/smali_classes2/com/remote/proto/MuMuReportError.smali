@@ -1,6 +1,6 @@
 .class public final Lcom/remote/proto/MuMuReportError;
 .super Lcom/remote/proto/ReportErrorNotify;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -32,16 +32,16 @@
 
 
 # virtual methods
-.method public final a(Lbc/U3;)V
+.method public final a(Ldc/U3;)V
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, Lcom/remote/proto/ReportErrorNotify;->a(Lbc/U3;)V
+    invoke-super {p0, p1}, Lcom/remote/proto/ReportErrorNotify;->a(Ldc/U3;)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p1, Lbc/U3;->o:Lbc/S5;
+    iget-object p1, p1, Ldc/U3;->o:Ldc/S5;
 
     .line 5
     .line 6
@@ -49,7 +49,7 @@
 
     .line 7
     .line 8
-    iget v0, p1, Lbc/S5;->g:I
+    iget v0, p1, Ldc/S5;->g:I
 
     .line 9
     .line 10
@@ -57,7 +57,7 @@
 
     .line 11
     .line 12
-    iget p1, p1, Lbc/S5;->e:I
+    iget p1, p1, Ldc/S5;->e:I
 
     .line 13
     .line 14

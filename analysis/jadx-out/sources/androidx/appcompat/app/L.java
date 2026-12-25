@@ -1,20 +1,20 @@
 package androidx.appcompat.app;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class L {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static L f17568d;
+    public static L f18108d;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public long f17569a;
+    public long f18109a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public long f17570b;
+    public long f18110b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f17571c;
+    public int f18111c;
 
     public final void a(double d9, double d10, long j) {
         float f10 = (j - 946728000000L) / 8.64E7f;
@@ -27,24 +27,24 @@ public final class L {
         double d13 = 0.01745329238474369d * d9;
         double dSin3 = (Math.sin(-0.10471975803375244d) - (Math.sin(dAsin) * Math.sin(d13))) / (Math.cos(dAsin) * Math.cos(d13));
         if (dSin3 >= 1.0d) {
-            this.f17571c = 1;
-            this.f17569a = -1L;
-            this.f17570b = -1L;
+            this.f18111c = 1;
+            this.f18109a = -1L;
+            this.f18110b = -1L;
         } else {
             if (dSin3 <= -1.0d) {
-                this.f17571c = 0;
-                this.f17569a = -1L;
-                this.f17570b = -1L;
+                this.f18111c = 0;
+                this.f18109a = -1L;
+                this.f18110b = -1L;
                 return;
             }
             double dAcos = (float) (Math.acos(dSin3) / 6.283185307179586d);
-            this.f17569a = Math.round((dSin2 + dAcos) * 8.64E7d) + 946728000000L;
+            this.f18109a = Math.round((dSin2 + dAcos) * 8.64E7d) + 946728000000L;
             long jRound = Math.round((dSin2 - dAcos) * 8.64E7d) + 946728000000L;
-            this.f17570b = jRound;
-            if (jRound >= j || this.f17569a <= j) {
-                this.f17571c = 1;
+            this.f18110b = jRound;
+            if (jRound >= j || this.f18109a <= j) {
+                this.f18111c = 1;
             } else {
-                this.f17571c = 0;
+                this.f18111c = 0;
             }
         }
     }

@@ -1,85 +1,117 @@
 .class public abstract LUe/a;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Ljava/lang/Iterable;
-.implements LPe/a;
-
-
-# instance fields
-.field public final a:C
-
-.field public final b:C
-
-.field public final c:I
-
-
-# direct methods
-.method public constructor <init>(CC)V
-    .locals 1
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-char p1, p0, LUe/a;->a:C
-
-    .line 5
-    .line 6
-    const/4 v0, 0x1
-
-    .line 7
-    invoke-static {p1, p2, v0}, La/a;->r(III)I
-
-    .line 8
-    .line 9
-    .line 10
-    move-result p1
-
-    .line 11
-    int-to-char p1, p1
-
-    .line 12
-    iput-char p1, p0, LUe/a;->b:C
-
-    .line 13
-    .line 14
-    iput v0, p0, LUe/a;->c:I
-
-    .line 15
-    .line 16
-    return-void
-.end method
+.super LUe/e;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public final iterator()Ljava/util/Iterator;
-    .locals 4
+.method public final a(I)I
+    .locals 2
 
     .line 1
-    new-instance v0, LUe/b;
+    invoke-virtual {p0}, LUe/a;->h()Ljava/util/Random;
 
     .line 2
     .line 3
-    iget-char v1, p0, LUe/a;->b:C
-
     .line 4
+    move-result-object v0
+
     .line 5
-    iget v2, p0, LUe/a;->c:I
+    invoke-virtual {v0}, Ljava/util/Random;->nextInt()I
 
     .line 6
     .line 7
-    iget-char v3, p0, LUe/a;->a:C
-
     .line 8
+    move-result v0
+
     .line 9
-    invoke-direct {v0, v3, v1, v2}, LUe/b;-><init>(CCI)V
+    rsub-int/lit8 v1, p1, 0x20
 
     .line 10
     .line 11
+    ushr-int/2addr v0, v1
+
     .line 12
-    return-object v0
+    neg-int p1, p1
+
+    .line 13
+    shr-int/lit8 p1, p1, 0x1f
+
+    .line 14
+    .line 15
+    and-int/2addr p1, v0
+
+    .line 16
+    return p1
+.end method
+
+.method public final b()I
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, LUe/a;->h()Ljava/util/Random;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0}, Ljava/util/Random;->nextInt()I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+.end method
+
+.method public final c(I)I
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, LUe/a;->h()Ljava/util/Random;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0, p1}, Ljava/util/Random;->nextInt(I)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result p1
+
+    .line 9
+    return p1
+.end method
+
+.method public final e()J
+    .locals 2
+
+    .line 1
+    invoke-virtual {p0}, LUe/a;->h()Ljava/util/Random;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    invoke-virtual {v0}, Ljava/util/Random;->nextLong()J
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-wide v0
+
+    .line 9
+    return-wide v0
+.end method
+
+.method public abstract h()Ljava/util/Random;
 .end method

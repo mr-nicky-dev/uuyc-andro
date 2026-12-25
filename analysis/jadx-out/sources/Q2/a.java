@@ -16,18 +16,18 @@ import androidx.leanback.widget.VerticalGridView;
 import androidx.viewpager.widget.ViewPager;
 import com.netease.uuremote.R;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a implements View.OnFocusChangeListener {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f11563a = 0;
+    public final /* synthetic */ int f11580a = 0;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public View f11564b;
+    public View f11581b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Object f11565c;
+    public Object f11582c;
 
     public /* synthetic */ a() {
     }
@@ -35,44 +35,44 @@ public final class a implements View.OnFocusChangeListener {
     @Override // android.view.View.OnFocusChangeListener
     public final void onFocusChange(View view, boolean z) {
         ViewPager viewPager;
-        switch (this.f11563a) {
+        switch (this.f11580a) {
             case 0:
                 if (z) {
-                    LinearLayout linearLayout = (LinearLayout) ((LeanbackTabLayout) this.f11564b).getChildAt(0);
-                    for (int i10 = 0; i10 < linearLayout.getChildCount(); i10++) {
-                        if (view == linearLayout.getChildAt(i10) && (viewPager = (ViewPager) this.f11565c) != null) {
+                    LinearLayout linearLayout = (LinearLayout) ((LeanbackTabLayout) this.f11581b).getChildAt(0);
+                    for (int i7 = 0; i7 < linearLayout.getChildCount(); i7++) {
+                        if (view == linearLayout.getChildAt(i7) && (viewPager = (ViewPager) this.f11582c) != null) {
                             viewPager.e();
                         }
                     }
                 }
                 break;
             default:
-                F f10 = (F) this.f11565c;
-                L l10 = f10.f19490l;
-                VerticalGridView verticalGridView = f10.f19484d;
-                if (verticalGridView.f20105t) {
+                F f10 = (F) this.f11582c;
+                L l10 = f10.f20038l;
+                VerticalGridView verticalGridView = f10.f20032d;
+                if (verticalGridView.f20656t) {
                     K k = (K) verticalGridView.M(view);
                     if (z) {
-                        this.f11564b = view;
+                        this.f11581b = view;
                         k.getClass();
-                    } else if (this.f11564b == view) {
+                    } else if (this.f11581b == view) {
                         l10.getClass();
-                        View view2 = k.f35316a;
-                        Animator animator = k.f19531y;
+                        View view2 = k.f34372a;
+                        Animator animator = k.f20079y;
                         if (animator != null) {
                             animator.cancel();
-                            k.f19531y = null;
+                            k.f20079y = null;
                         }
                         Context context = view2.getContext();
                         TypedValue typedValue = new TypedValue();
                         if (context.getTheme().resolveAttribute(R.attr.guidedActionUnpressedAnimation, typedValue, true)) {
                             Animator animatorLoadAnimator = AnimatorInflater.loadAnimator(context, typedValue.resourceId);
-                            k.f19531y = animatorLoadAnimator;
+                            k.f20079y = animatorLoadAnimator;
                             animatorLoadAnimator.setTarget(view2);
-                            k.f19531y.addListener(new g(4, k));
-                            k.f19531y.start();
+                            k.f20079y.addListener(new g(4, k));
+                            k.f20079y.start();
                         }
-                        this.f11564b = null;
+                        this.f11581b = null;
                     }
                     l10.getClass();
                     break;
@@ -82,6 +82,6 @@ public final class a implements View.OnFocusChangeListener {
     }
 
     public a(F f10, GuidedStepSupportFragment guidedStepSupportFragment) {
-        this.f11565c = f10;
+        this.f11582c = f10;
     }
 }

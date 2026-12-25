@@ -1,14 +1,14 @@
 package com.google.protobuf;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class J2 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final G2 f24464a;
+    public static final G2 f23696a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final I2 f24465b;
+    public static final I2 f23697b;
 
     static {
         G2 g10 = null;
@@ -16,7 +16,7 @@ public abstract class J2 {
             g10 = (G2) H2.class.getDeclaredConstructor(null).newInstance(null);
         } catch (Exception unused) {
         }
-        f24464a = g10;
-        f24465b = new I2();
+        f23696a = g10;
+        f23697b = new I2();
     }
 }

@@ -1,22 +1,23 @@
 package com.remote.streamer.controller;
 
-import Af.InterfaceC0106z;
-import Af.T;
-import Af.V;
-import Cf.q;
-import Oe.k;
+import Ae.InterfaceC0074c;
+import Ae.i;
+import Af.g;
+import Bf.a;
+import Bf.c;
+import Bf.d;
+import Cf.InterfaceC0282z;
+import Cf.T;
+import Cf.V;
+import Ef.q;
+import Qe.k;
 import java.util.List;
-import p330wf.b;
-import p357ye.c;
-import p357ye.h;
-import p358yf.g;
-import p371zf.a;
-import p371zf.d;
+import p361yf.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@c
-public final /* synthetic */ class DecodeCapabilities$$serializer implements InterfaceC0106z {
+@InterfaceC0074c
+public final /* synthetic */ class DecodeCapabilities$$serializer implements InterfaceC0282z {
     public static final int $stable;
     public static final DecodeCapabilities$$serializer INSTANCE;
     private static final g descriptor;
@@ -35,58 +36,58 @@ public final /* synthetic */ class DecodeCapabilities$$serializer implements Int
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public final b[] childSerializers() {
-        h[] hVarArr = DecodeCapabilities.$childSerializers;
-        return new b[]{hVarArr[0].getValue(), hVarArr[1].getValue()};
+        i[] iVarArr = DecodeCapabilities.$childSerializers;
+        return new b[]{iVarArr[0].getValue(), iVarArr[1].getValue()};
     }
 
-    @Override // p330wf.a
-    public final DecodeCapabilities deserialize(p371zf.c cVar) {
+    @Override // p361yf.a
+    public final DecodeCapabilities deserialize(c cVar) {
         k.e(cVar, "decoder");
         g gVar = descriptor;
         a aVarB = cVar.b(gVar);
-        h[] hVarArr = DecodeCapabilities.$childSerializers;
+        i[] iVarArr = DecodeCapabilities.$childSerializers;
         boolean z = true;
-        int i10 = 0;
+        int i7 = 0;
         List list = null;
         List list2 = null;
         while (z) {
-            int iK = aVarB.k(gVar);
-            if (iK == -1) {
+            int iU = aVarB.u(gVar);
+            if (iU == -1) {
                 z = false;
-            } else if (iK == 0) {
-                list = (List) aVarB.i(gVar, 0, (p330wf.a) hVarArr[0].getValue(), list);
-                i10 |= 1;
+            } else if (iU == 0) {
+                list = (List) aVarB.A(gVar, 0, (p361yf.a) iVarArr[0].getValue(), list);
+                i7 |= 1;
             } else {
-                if (iK != 1) {
-                    throw new q(iK);
+                if (iU != 1) {
+                    throw new q(iU);
                 }
-                list2 = (List) aVarB.i(gVar, 1, (p330wf.a) hVarArr[1].getValue(), list2);
-                i10 |= 2;
+                list2 = (List) aVarB.A(gVar, 1, (p361yf.a) iVarArr[1].getValue(), list2);
+                i7 |= 2;
             }
         }
         aVarB.c(gVar);
-        return new DecodeCapabilities(i10, list, list2, null);
+        return new DecodeCapabilities(i7, list, list2, null);
     }
 
-    @Override // p330wf.a
+    @Override // p361yf.a
     public final g getDescriptor() {
         return descriptor;
     }
 
-    @Override // p330wf.b
+    @Override // p361yf.b
     public final void serialize(d dVar, DecodeCapabilities decodeCapabilities) {
         k.e(dVar, "encoder");
         k.e(decodeCapabilities, "value");
         g gVar = descriptor;
-        p371zf.b bVarB = dVar.b(gVar);
+        Bf.b bVarB = dVar.b(gVar);
         DecodeCapabilities.write$Self$api_streamer_phoneProductionRelease(decodeCapabilities, bVarB, gVar);
         bVarB.c(gVar);
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public /* bridge */ b[] typeParametersSerializers() {
-        return T.f1593b;
+        return T.f3872b;
     }
 }

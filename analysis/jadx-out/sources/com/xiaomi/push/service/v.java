@@ -5,42 +5,42 @@ import android.os.Build;
 import android.text.TextUtils;
 import com.huawei.hms.support.hianalytics.HiAnalyticsConstant;
 import com.xiaomi.push.BuildConfig;
-import com.xiaomi.push.C1620r;
+import com.xiaomi.push.C1412r;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class v {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f32249a;
+    public final int f31469a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     public final String f1021a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final String f32250b;
+    public final String f31470b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final String f32251c;
+    public final String f31471c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final String f32252d;
+    public final String f31472d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final String f32253e;
+    public final String f31473e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final String f32254f;
+    public final String f31474f;
 
-    public v(String str, String str2, String str3, String str4, String str5, String str6, int i10) {
+    public v(String str, String str2, String str3, String str4, String str5, String str6, int i7) {
         this.f1021a = str;
-        this.f32250b = str2;
-        this.f32251c = str3;
-        this.f32252d = str4;
-        this.f32253e = str5;
-        this.f32254f = str6;
-        this.f32249a = i10;
+        this.f31470b = str2;
+        this.f31471c = str3;
+        this.f31472d = str4;
+        this.f31473e = str5;
+        this.f31474f = str6;
+        this.f31469a = i7;
     }
 
     private static boolean b(Context context) {
@@ -49,20 +49,20 @@ public class v {
 
     public bg.b a(XMPushService xMPushService) {
         bg.b bVar = new bg.b(xMPushService);
-        a(bVar, xMPushService, xMPushService.m781b(), "c");
+        a(bVar, xMPushService, xMPushService.m780b(), "c");
         return bVar;
     }
 
     public bg.b a(bg.b bVar, Context context, l lVar, String str) {
         bVar.f946a = context.getPackageName();
         bVar.f949b = this.f1021a;
-        bVar.f32109h = this.f32251c;
-        bVar.f32104c = this.f32250b;
-        bVar.f32108g = "5";
-        bVar.f32105d = "XMPUSH-PASS";
+        bVar.f31329h = this.f31471c;
+        bVar.f31324c = this.f31470b;
+        bVar.f31328g = "5";
+        bVar.f31325d = "XMPUSH-PASS";
         bVar.f948a = false;
         com.xiaomi.push.s.a aVar = new com.xiaomi.push.s.a();
-        aVar.a(HiAnalyticsConstant.BI_KEY_SDK_VER, 48).a("cpvn", BuildConfig.VERSION_NAME).a("cpvc", Integer.valueOf(BuildConfig.VERSION_CODE)).a("country_code", c.a(context).b()).a("region", c.a(context).a()).a("miui_vn", com.xiaomi.push.j.c()).a("miui_vc", Integer.valueOf(com.xiaomi.push.j.a(context))).a("xmsf_vc", Integer.valueOf(com.xiaomi.push.g.a(context, "com.xiaomi.xmsf"))).a("android_ver", Integer.valueOf(Build.VERSION.SDK_INT)).a("n_belong_to_app", Boolean.valueOf(ax.m809a(context))).a("systemui_vc", Integer.valueOf(com.xiaomi.push.g.a(context)));
+        aVar.a(HiAnalyticsConstant.BI_KEY_SDK_VER, 48).a("cpvn", BuildConfig.VERSION_NAME).a("cpvc", Integer.valueOf(BuildConfig.VERSION_CODE)).a("country_code", c.a(context).b()).a("region", c.a(context).a()).a("miui_vn", com.xiaomi.push.j.c()).a("miui_vc", Integer.valueOf(com.xiaomi.push.j.a(context))).a("xmsf_vc", Integer.valueOf(com.xiaomi.push.g.a(context, "com.xiaomi.xmsf"))).a("android_ver", Integer.valueOf(Build.VERSION.SDK_INT)).a("n_belong_to_app", Boolean.valueOf(ax.m808a(context))).a("systemui_vc", Integer.valueOf(com.xiaomi.push.g.a(context)));
         String strA = a(context);
         if (!TextUtils.isEmpty(strA)) {
             aVar.a("latest_country_code", strA);
@@ -75,26 +75,26 @@ public class v {
         if (!TextUtils.isEmpty(strE)) {
             aVar.a("device_mfr", strE);
         }
-        bVar.f32106e = aVar.toString();
-        String str2 = b(context) ? "1000271" : this.f32252d;
+        bVar.f31326e = aVar.toString();
+        String str2 = b(context) ? "1000271" : this.f31472d;
         com.xiaomi.push.s.a aVar2 = new com.xiaomi.push.s.a();
         aVar2.a(HiAnalyticsConstant.HaKey.BI_KEY_APPID, str2).a("locale", Locale.getDefault().toString()).a("sync", 1);
-        if (m870a(context)) {
+        if (m869a(context)) {
             aVar2.a("ab", str);
         }
-        bVar.f32107f = aVar2.toString();
+        bVar.f31327f = aVar2.toString();
         bVar.f945a = lVar;
         return bVar;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m870a(Context context) {
+    public static boolean m869a(Context context) {
         return "com.xiaomi.xmsf".equals(context.getPackageName()) && a();
     }
 
     public static boolean a() {
         try {
-            return C1620r.a(null, "miui.os.Build").getField("IS_ALPHA_BUILD").getBoolean(null);
+            return C1412r.a(null, "miui.os.Build").getField("IS_ALPHA_BUILD").getBoolean(null);
         } catch (Exception unused) {
             return false;
         }
@@ -105,8 +105,8 @@ public class v {
             if (!TextUtils.isEmpty(null)) {
                 return null;
             }
-            String strM668a = com.xiaomi.push.j.m668a("ro.miui.region");
-            return TextUtils.isEmpty(strM668a) ? com.xiaomi.push.j.m668a("ro.product.locale.region") : strM668a;
+            String strM667a = com.xiaomi.push.j.m667a("ro.miui.region");
+            return TextUtils.isEmpty(strM667a) ? com.xiaomi.push.j.m667a("ro.product.locale.region") : strM667a;
         }
         return com.xiaomi.push.j.b();
     }

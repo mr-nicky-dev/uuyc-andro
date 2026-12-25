@@ -1,31 +1,53 @@
 .class public final Ll0/p;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/d;
 
 
-# instance fields
-.field public final a:I
-
-.field public final b:I
+# static fields
+.field public static final a:Ll0/p;
 
 
 # direct methods
-.method public constructor <init>(II)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ll0/p;
 
     .line 2
     .line 3
-    .line 4
-    iput p1, p0, Ll0/p;->a:I
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
+    .line 4
     .line 5
     .line 6
-    iput p2, p0, Ll0/p;->b:I
+    sput-object v0, Ll0/p;->a:Ll0/p;
 
     .line 7
     .line 8
     return-void
+.end method
+
+
+# virtual methods
+.method public final bridge synthetic f(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/lang/Number;
+
+    .line 2
+    .line 3
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
+
+    .line 4
+    .line 5
+    .line 6
+    const/4 p1, 0x0
+
+    .line 7
+    return-object p1
 .end method

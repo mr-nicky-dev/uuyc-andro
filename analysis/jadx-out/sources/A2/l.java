@@ -8,29 +8,29 @@ import android.text.Spanned;
 import android.util.Log;
 import android.view.View;
 import android.widget.TextView;
-import p306v2.C2660g;
-import p306v2.InterfaceC2659f;
+import p305v2.C2633g;
+import p305v2.InterfaceC2632f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class l {
-    public static C2660g a(View view, C2660g c2660g) {
+    public static C2633g a(View view, C2633g c2633g) {
         CharSequence charSequenceCoerceToStyledText;
         if (Log.isLoggable("ReceiveContent", 3)) {
-            Log.d("ReceiveContent", "onReceive: " + c2660g);
+            Log.d("ReceiveContent", "onReceive: " + c2633g);
         }
-        InterfaceC2659f interfaceC2659f = c2660g.f47632a;
-        if (interfaceC2659f.d() == 2) {
-            return c2660g;
+        InterfaceC2632f interfaceC2632f = c2633g.f47707a;
+        if (interfaceC2632f.d() == 2) {
+            return c2633g;
         }
-        ClipData clipDataA = interfaceC2659f.a();
-        int iB = interfaceC2659f.b();
+        ClipData clipDataA = interfaceC2632f.a();
+        int iB = interfaceC2632f.b();
         TextView textView = (TextView) view;
         Editable editable = (Editable) textView.getText();
         Context context = textView.getContext();
         boolean z = false;
-        for (int i10 = 0; i10 < clipDataA.getItemCount(); i10++) {
-            ClipData.Item itemAt = clipDataA.getItemAt(i10);
+        for (int i7 = 0; i7 < clipDataA.getItemCount(); i7++) {
+            ClipData.Item itemAt = clipDataA.getItemAt(i7);
             if ((iB & 1) != 0) {
                 charSequenceCoerceToStyledText = itemAt.coerceToText(context);
                 if (charSequenceCoerceToStyledText instanceof Spanned) {

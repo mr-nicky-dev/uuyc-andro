@@ -1,6 +1,6 @@
 package io.sentry.android.core.internal.util;
 
-import M3.RunnableC0602j;
+import M3.RunnableC0614i;
 import android.app.Activity;
 import android.os.Handler;
 import android.os.Looper;
@@ -10,22 +10,22 @@ import android.view.Window;
 import io.sentry.android.core.F;
 import java.util.concurrent.atomic.AtomicReference;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class g implements ViewTreeObserver.OnDrawListener {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Handler f38292a = new Handler(Looper.getMainLooper());
+    public final Handler f38584a = new Handler(Looper.getMainLooper());
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final AtomicReference f38293b;
+    public final AtomicReference f38585b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Runnable f38294c;
+    public final Runnable f38586c;
 
     public g(View view, Runnable runnable) {
-        this.f38293b = new AtomicReference(view);
-        this.f38294c = runnable;
+        this.f38585b = new AtomicReference(view);
+        this.f38586c = runnable;
     }
 
     public static void a(Activity activity, Runnable runnable, F f10) {
@@ -34,7 +34,7 @@ public final class g implements ViewTreeObserver.OnDrawListener {
             View viewPeekDecorView = window.peekDecorView();
             if (viewPeekDecorView == null) {
                 Window.Callback callback = window.getCallback();
-                window.setCallback(new io.sentry.android.core.performance.h(callback != null ? callback : new io.sentry.android.core.internal.gestures.b(), new RunnableC0602j(window, callback, runnable, f10, 2)));
+                window.setCallback(new io.sentry.android.core.performance.h(callback != null ? callback : new io.sentry.android.core.internal.gestures.b(), new RunnableC0614i(window, callback, runnable, f10, 2)));
             } else {
                 g gVar = new g(viewPeekDecorView, runnable);
                 f10.getClass();
@@ -45,18 +45,18 @@ public final class g implements ViewTreeObserver.OnDrawListener {
 
     @Override // android.view.ViewTreeObserver.OnDrawListener
     public final void onDraw() {
-        final View view = (View) this.f38293b.getAndSet(null);
+        final View view = (View) this.f38585b.getAndSet(null);
         if (view == null) {
             return;
         }
         view.getViewTreeObserver().addOnGlobalLayoutListener(new ViewTreeObserver.OnGlobalLayoutListener() { // from class: io.sentry.android.core.internal.util.f
             @Override // android.view.ViewTreeObserver.OnGlobalLayoutListener
             public final void onGlobalLayout() {
-                g gVar = this.f38290a;
+                g gVar = this.f38582a;
                 gVar.getClass();
                 view.getViewTreeObserver().removeOnDrawListener(gVar);
             }
         });
-        this.f38292a.postAtFrontOfQueue(this.f38294c);
+        this.f38584a.postAtFrontOfQueue(this.f38586c);
     }
 }

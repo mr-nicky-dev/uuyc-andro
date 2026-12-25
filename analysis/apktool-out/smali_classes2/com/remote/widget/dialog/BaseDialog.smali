@@ -1,14 +1,16 @@
 .class public Lcom/remote/widget/dialog/BaseDialog;
 .super Landroidx/fragment/app/DialogFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public final r:Ljava/lang/String;
 
-.field public final s:Z
+.field public s:Z
 
-.field public t:Landroid/content/DialogInterface$OnDismissListener;
+.field public final t:Z
+
+.field public u:Landroid/content/DialogInterface$OnDismissListener;
 
 
 # direct methods
@@ -29,7 +31,7 @@
     move-result-object v0
 
     .line 8
-    invoke-static {v0}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    invoke-static {v0}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 9
     .line 10
@@ -37,7 +39,7 @@
     move-result-object v0
 
     .line 12
-    invoke-virtual {v0}, LOe/e;->c()Ljava/lang/String;
+    invoke-virtual {v0}, LQe/e;->c()Ljava/lang/String;
 
     .line 13
     .line 14
@@ -61,7 +63,7 @@
     const/4 v0, 0x1
 
     .line 23
-    iput-boolean v0, p0, Lcom/remote/widget/dialog/BaseDialog;->s:Z
+    iput-boolean v0, p0, Lcom/remote/widget/dialog/BaseDialog;->t:Z
 
     .line 24
     .line 25
@@ -70,7 +72,7 @@
 
 
 # virtual methods
-.method public i()V
+.method public h()V
     .locals 6
 
     .line 1
@@ -116,7 +118,7 @@
 
     .line 22
     .line 23
-    invoke-static {v2, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 24
     .line 25
@@ -125,12 +127,12 @@
 
     .line 27
     .line 28
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 29
     .line 30
     .line 31
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 32
     .line 33
@@ -175,12 +177,85 @@
 
     .line 53
     :cond_0
-    invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->k()V
+    invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->j()V
 
     .line 54
     .line 55
     .line 56
     return-void
+.end method
+
+.method public final n(Landroid/os/Bundle;)Landroid/app/Dialog;
+    .locals 5
+
+    .line 1
+    const-string v0, "tag"
+
+    .line 2
+    .line 3
+    iget-object v1, p0, Lcom/remote/widget/dialog/BaseDialog;->r:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    invoke-static {v1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
+
+    .line 9
+    .line 10
+    const-string v2, "]["
+
+    .line 11
+    .line 12
+    const-string v3, "]"
+
+    .line 13
+    .line 14
+    const-string v4, "["
+
+    .line 15
+    .line 16
+    invoke-static {v4, v0, v2, v1, v3}, Lu/p;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v0
+
+    .line 20
+    const-string v1, "onCreateDialog"
+
+    .line 21
+    .line 22
+    invoke-static {v0, v1}, Lcom/tencent/mars/xlog/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 23
+    .line 24
+    .line 25
+    invoke-super {p0, p1}, Landroidx/fragment/app/DialogFragment;->n(Landroid/os/Bundle;)Landroid/app/Dialog;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p1
+
+    .line 29
+    move-object v0, p1
+
+    .line 30
+    check-cast v0, Lc/l;
+
+    .line 31
+    .line 32
+    invoke-virtual {p0, v0}, Lcom/remote/widget/dialog/BaseDialog;->x(Lc/l;)V
+
+    .line 33
+    .line 34
+    .line 35
+    return-object p1
 .end method
 
 .method public onConfigurationChanged(Landroid/content/res/Configuration;)V
@@ -191,7 +266,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -201,7 +276,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->w()Z
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->v()Z
 
     .line 10
     .line 11
@@ -245,14 +320,14 @@
 
     .line 30
     .line 31
-    new-instance v0, LWd/h;
+    new-instance v0, LYd/i;
 
     .line 32
     .line 33
     const/4 v1, 0x0
 
     .line 34
-    invoke-direct {v0, p0, v1}, LWd/h;-><init>(Lcom/remote/widget/dialog/BaseDialog;I)V
+    invoke-direct {v0, p0, v1}, LYd/i;-><init>(Lcom/remote/widget/dialog/BaseDialog;I)V
 
     .line 35
     .line 36
@@ -283,12 +358,12 @@
 
     .line 7
     .line 8
-    invoke-static {v0, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    sget-object p1, Lrb/a;->b:Ljava/lang/String;
+    sget-object p1, Ltb/a;->b:Ljava/lang/String;
 
     .line 12
     .line 13
@@ -332,7 +407,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -345,12 +420,12 @@
 
     .line 9
     .line 10
-    invoke-static {v1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 14
     .line 15
@@ -411,12 +486,12 @@
 
     .line 7
     .line 8
-    invoke-static {v1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 12
     .line 13
@@ -469,12 +544,12 @@
 
     .line 7
     .line 8
-    invoke-static {v1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 12
     .line 13
@@ -527,12 +602,12 @@
 
     .line 7
     .line 8
-    invoke-static {v1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 12
     .line 13
@@ -576,7 +651,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -586,7 +661,7 @@
     .line 7
     .line 8
     .line 9
-    iget-object v0, p0, Lcom/remote/widget/dialog/BaseDialog;->t:Landroid/content/DialogInterface$OnDismissListener;
+    iget-object v0, p0, Lcom/remote/widget/dialog/BaseDialog;->u:Landroid/content/DialogInterface$OnDismissListener;
 
     .line 10
     .line 11
@@ -608,12 +683,12 @@
 
     .line 19
     .line 20
-    invoke-static {v0, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 21
     .line 22
     .line 23
-    sget-object p1, Lrb/a;->b:Ljava/lang/String;
+    sget-object p1, Ltb/a;->b:Ljava/lang/String;
 
     .line 24
     .line 25
@@ -666,12 +741,12 @@
 
     .line 7
     .line 8
-    invoke-static {v1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 12
     .line 13
@@ -731,12 +806,12 @@
 
     .line 7
     .line 8
-    invoke-static {v1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 12
     .line 13
@@ -794,12 +869,12 @@
 
     .line 7
     .line 8
-    invoke-static {v1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 12
     .line 13
@@ -845,7 +920,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -863,12 +938,12 @@
 
     .line 12
     .line 13
-    invoke-static {v1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 14
     .line 15
     .line 16
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 17
     .line 18
@@ -901,7 +976,7 @@
     .line 31
     .line 32
     .line 33
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->w()Z
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->v()Z
 
     .line 34
     .line 35
@@ -973,14 +1048,14 @@
 
     .line 68
     :cond_0
-    new-instance v1, LWd/h;
+    new-instance v1, LYd/i;
 
     .line 69
     .line 70
     const/4 v2, 0x1
 
     .line 71
-    invoke-direct {v1, p0, v2}, LWd/h;-><init>(Lcom/remote/widget/dialog/BaseDialog;I)V
+    invoke-direct {v1, p0, v2}, LYd/i;-><init>(Lcom/remote/widget/dialog/BaseDialog;I)V
 
     .line 72
     .line 73
@@ -1000,84 +1075,11 @@
     return-void
 .end method
 
-.method public final q(Landroid/os/Bundle;)Landroid/app/Dialog;
-    .locals 5
-
-    .line 1
-    const-string v0, "tag"
-
-    .line 2
-    .line 3
-    iget-object v1, p0, Lcom/remote/widget/dialog/BaseDialog;->r:Ljava/lang/String;
-
-    .line 4
-    .line 5
-    invoke-static {v1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    const-string v2, "]["
-
-    .line 11
-    .line 12
-    const-string v3, "]"
-
-    .line 13
-    .line 14
-    const-string v4, "["
-
-    .line 15
-    .line 16
-    invoke-static {v4, v0, v2, v1, v3}, Lu/p;->f(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    const-string v1, "onCreateDialog"
-
-    .line 21
-    .line 22
-    invoke-static {v0, v1}, Lcom/tencent/mars/xlog/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 23
-    .line 24
-    .line 25
-    invoke-super {p0, p1}, Landroidx/fragment/app/DialogFragment;->q(Landroid/os/Bundle;)Landroid/app/Dialog;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object p1
-
-    .line 29
-    move-object v0, p1
-
-    .line 30
-    check-cast v0, Lc/l;
-
-    .line 31
-    .line 32
-    invoke-virtual {p0, v0}, Lcom/remote/widget/dialog/BaseDialog;->x(Lc/l;)V
-
-    .line 33
-    .line 34
-    .line 35
-    return-object p1
-.end method
-
-.method public final w()Z
+.method public final v()Z
     .locals 2
 
     .line 1
-    sget-object v0, Lha/s;->a:Lye/p;
+    sget-object v0, Lja/q;->a:LAe/q;
 
     .line 2
     .line 3
@@ -1093,12 +1095,12 @@
 
     .line 8
     .line 9
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
     .line 12
-    invoke-static {v0}, Lha/s;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Lja/q;->b(Landroid/content/Context;)Z
 
     .line 13
     .line 14
@@ -1110,65 +1112,73 @@
 .end method
 
 .method public x(Lc/l;)V
-    .locals 1
+    .locals 2
 
     .line 1
-    const/4 v0, 0x0
+    iget-boolean v0, p0, Lcom/remote/widget/dialog/BaseDialog;->s:Z
 
     .line 2
+    .line 3
     invoke-virtual {p1, v0}, Landroid/app/Dialog;->setCancelable(Z)V
 
-    .line 3
     .line 4
     .line 5
-    invoke-virtual {p1, v0}, Landroid/app/Dialog;->setCanceledOnTouchOutside(Z)V
-
     .line 6
+    iget-boolean v0, p0, Lcom/remote/widget/dialog/BaseDialog;->s:Z
+
     .line 7
     .line 8
-    new-instance v0, LWd/g;
+    invoke-virtual {p1, v0}, Landroid/app/Dialog;->setCanceledOnTouchOutside(Z)V
 
     .line 9
     .line 10
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
     .line 11
+    new-instance v0, LYd/h;
+
     .line 12
     .line 13
-    invoke-virtual {p1, v0}, Landroid/app/Dialog;->setOnKeyListener(Landroid/content/DialogInterface$OnKeyListener;)V
+    const/4 v1, 0x0
 
     .line 14
+    invoke-direct {v0, p0, v1}, LYd/h;-><init>(Lcom/remote/widget/dialog/BaseDialog;I)V
+
     .line 15
     .line 16
-    iget-boolean v0, p0, Lcom/remote/widget/dialog/BaseDialog;->s:Z
-
     .line 17
-    .line 18
-    if-nez v0, :cond_0
+    invoke-virtual {p1, v0}, Landroid/app/Dialog;->setOnKeyListener(Landroid/content/DialogInterface$OnKeyListener;)V
 
+    .line 18
     .line 19
     .line 20
-    invoke-virtual {p1}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
+    iget-boolean v0, p0, Lcom/remote/widget/dialog/BaseDialog;->t:Z
 
     .line 21
     .line 22
-    .line 23
-    move-result-object p1
+    if-nez v0, :cond_0
 
+    .line 23
     .line 24
-    if-eqz p1, :cond_0
+    invoke-virtual {p1}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
 
     .line 25
     .line 26
-    const/16 v0, 0x20
-
     .line 27
+    move-result-object p1
+
     .line 28
-    invoke-virtual {p1, v0}, Landroid/view/Window;->addFlags(I)V
+    if-eqz p1, :cond_0
 
     .line 29
     .line 30
+    const/16 v0, 0x20
+
     .line 31
+    .line 32
+    invoke-virtual {p1, v0}, Landroid/view/Window;->addFlags(I)V
+
+    .line 33
+    .line 34
+    .line 35
     :cond_0
     return-void
 .end method
@@ -1180,23 +1190,27 @@
     const/4 p1, 0x0
 
     .line 2
-    iput-boolean p1, p0, Landroidx/fragment/app/DialogFragment;->h:Z
+    iput-boolean p1, p0, Lcom/remote/widget/dialog/BaseDialog;->s:Z
 
     .line 3
     .line 4
-    iget-object v0, p0, Landroidx/fragment/app/DialogFragment;->m:Landroid/app/Dialog;
+    iput-boolean p1, p0, Landroidx/fragment/app/DialogFragment;->h:Z
 
     .line 5
     .line 6
-    if-eqz v0, :cond_0
+    iget-object v0, p0, Landroidx/fragment/app/DialogFragment;->m:Landroid/app/Dialog;
 
     .line 7
     .line 8
-    invoke-virtual {v0, p1}, Landroid/app/Dialog;->setCancelable(Z)V
+    if-eqz v0, :cond_0
 
     .line 9
     .line 10
+    invoke-virtual {v0, p1}, Landroid/app/Dialog;->setCancelable(Z)V
+
     .line 11
+    .line 12
+    .line 13
     :cond_0
     return-void
 .end method
@@ -1247,7 +1261,7 @@
 
     .line 22
     .line 23
-    invoke-static {v2, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 24
     .line 25
@@ -1256,12 +1270,12 @@
 
     .line 27
     .line 28
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 29
     .line 30
     .line 31
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 32
     .line 33
@@ -1306,7 +1320,7 @@
 
     .line 53
     :cond_0
-    invoke-static {p0, p1, v2}, Lio/sentry/config/a;->r(Landroidx/fragment/app/DialogFragment;Landroidx/fragment/app/e0;Ljava/lang/String;)V
+    invoke-static {p0, p1, v2}, Lm5/f;->G(Landroidx/fragment/app/DialogFragment;Landroidx/fragment/app/e0;Ljava/lang/String;)V
 
     .line 54
     .line 55

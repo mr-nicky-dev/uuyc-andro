@@ -1,10 +1,10 @@
 .class public abstract Lcom/remote/proto/SendRpcResponse;
-.super Lt5/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Landroid/support/v4/media/session/f;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final l:J
+.field public final b:J
 
 
 # direct methods
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    iput-wide p1, p0, Lcom/remote/proto/SendRpcResponse;->l:J
+    iput-wide p1, p0, Lcom/remote/proto/SendRpcResponse;->b:J
 
     .line 5
     .line 6
@@ -26,14 +26,14 @@
 
 
 # virtual methods
-.method public abstract Q()Lbc/k6;
+.method public abstract K0()Ldc/k6;
 .end method
 
-.method public final q()Lbc/U3;
+.method public final u()Ldc/U3;
     .locals 15
 
     .line 1
-    invoke-super {p0}, Lt5/a;->q()Lbc/U3;
+    invoke-super {p0}, Landroid/support/v4/media/session/f;->u()Ldc/U3;
 
     .line 2
     .line 3
@@ -41,7 +41,7 @@
     move-result-object v0
 
     .line 5
-    invoke-virtual {p0}, Lcom/remote/proto/SendRpcResponse;->Q()Lbc/k6;
+    invoke-virtual {p0}, Lcom/remote/proto/SendRpcResponse;->K0()Ldc/k6;
 
     .line 6
     .line 7
@@ -49,19 +49,19 @@
     move-result-object v1
 
     .line 9
-    new-instance v2, Lbc/e6;
+    new-instance v2, Ldc/e6;
 
     .line 10
     .line 11
-    iget-wide v3, p0, Lcom/remote/proto/SendRpcResponse;->l:J
+    iget-wide v3, p0, Lcom/remote/proto/SendRpcResponse;->b:J
 
     .line 12
     .line 13
-    sget-object v5, LUf/m;->d:LUf/m;
+    sget-object v5, LWf/m;->d:LWf/m;
 
     .line 14
     .line 15
-    invoke-direct {v2, v3, v4, v5}, Lbc/e6;-><init>(JLUf/m;)V
+    invoke-direct {v2, v3, v4, v5}, Ldc/e6;-><init>(JLWf/m;)V
 
     .line 16
     .line 17
@@ -74,7 +74,7 @@
     .line 20
     .line 21
     .line 22
-    invoke-static {v1, v2, v3, v3, v4}, Lbc/k6;->c(Lbc/k6;Lbc/e6;Lbc/q3;Lbc/K0;I)Lbc/k6;
+    invoke-static {v1, v2, v3, v3, v4}, Ldc/k6;->c(Ldc/k6;Ldc/e6;Ldc/q3;Ldc/K0;I)Ldc/k6;
 
     .line 23
     .line 24
@@ -120,7 +120,7 @@
     const/4 v11, 0x0
 
     .line 40
-    invoke-static/range {v0 .. v14}, Lbc/U3;->c(Lbc/U3;Lbc/U6;Lbc/M3;Lbc/k4;Lbc/s6;Lbc/g6;Lbc/E6;Lbc/c7;Lbc/g7;Lbc/c5;Lbc/I3;Lbc/i6;Lbc/k6;Lbc/O3;I)Lbc/U3;
+    invoke-static/range {v0 .. v14}, Ldc/U3;->c(Ldc/U3;Ldc/U6;Ldc/M3;Ldc/k4;Ldc/s6;Ldc/g6;Ldc/E6;Ldc/c7;Ldc/g7;Ldc/c5;Ldc/I3;Ldc/i6;Ldc/k6;Ldc/O3;I)Ldc/U3;
 
     .line 41
     .line 42

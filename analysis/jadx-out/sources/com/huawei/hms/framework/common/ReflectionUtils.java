@@ -6,7 +6,7 @@ import java.lang.reflect.Method;
 import java.security.AccessController;
 import java.security.PrivilegedAction;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ReflectionUtils {
     private static final String TAG = "ReflectionUtils";
@@ -145,8 +145,8 @@ public class ReflectionUtils {
         if (objArr != null) {
             int length = objArr.length;
             clsArr = new Class[length];
-            for (int i10 = 0; i10 < length; i10++) {
-                setClassType(clsArr, objArr[i10], i10);
+            for (int i7 = 0; i7 < length; i7++) {
+                setClassType(clsArr, objArr[i7], i7);
             }
         } else {
             clsArr = null;
@@ -158,41 +158,41 @@ public class ReflectionUtils {
         return invoke(null, method, objArr);
     }
 
-    private static void setClassType(Class<?>[] clsArr, Object obj, int i10) {
+    private static void setClassType(Class<?>[] clsArr, Object obj, int i7) {
         if (obj instanceof Integer) {
-            clsArr[i10] = Integer.TYPE;
+            clsArr[i7] = Integer.TYPE;
             return;
         }
         if (obj instanceof Long) {
-            clsArr[i10] = Long.TYPE;
+            clsArr[i7] = Long.TYPE;
             return;
         }
         if (obj instanceof Double) {
-            clsArr[i10] = Double.TYPE;
+            clsArr[i7] = Double.TYPE;
             return;
         }
         if (obj instanceof Float) {
-            clsArr[i10] = Float.TYPE;
+            clsArr[i7] = Float.TYPE;
             return;
         }
         if (obj instanceof Boolean) {
-            clsArr[i10] = Boolean.TYPE;
+            clsArr[i7] = Boolean.TYPE;
             return;
         }
         if (obj instanceof Character) {
-            clsArr[i10] = Character.TYPE;
+            clsArr[i7] = Character.TYPE;
             return;
         }
         if (obj instanceof Byte) {
-            clsArr[i10] = Byte.TYPE;
+            clsArr[i7] = Byte.TYPE;
             return;
         }
         if (obj instanceof Void) {
-            clsArr[i10] = Void.TYPE;
+            clsArr[i7] = Void.TYPE;
         } else if (obj instanceof Short) {
-            clsArr[i10] = Short.TYPE;
+            clsArr[i7] = Short.TYPE;
         } else {
-            clsArr[i10] = obj.getClass();
+            clsArr[i7] = obj.getClass();
         }
     }
 

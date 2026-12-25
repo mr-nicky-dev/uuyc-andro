@@ -3,10 +3,10 @@ package com.meizu.cloud.pushsdk.platform.message;
 import A0.AbstractC0055b;
 import android.text.TextUtils;
 import com.meizu.cloud.pushinternal.DebugLogger;
+import com.meizu.cloud.pushsdk.handler.e;
 import java.io.Serializable;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public abstract class BasicPushStatus implements Serializable {
@@ -42,7 +42,7 @@ public abstract class BasicPushStatus implements Serializable {
                 } catch (JSONException e5) {
                     e = e5;
                     jSONObject = jSONObject2;
-                    c0.t(e, new StringBuilder("covert json error "), TAG);
+                    e.v(e, new StringBuilder("covert json error "), TAG);
                     return jSONObject;
                 }
             } catch (JSONException e8) {

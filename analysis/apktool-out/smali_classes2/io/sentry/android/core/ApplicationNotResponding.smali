@@ -1,6 +1,6 @@
 .class final Lio/sentry/android/core/ApplicationNotResponding;
 .super Ljava/lang/RuntimeException;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -25,7 +25,7 @@
 
     .line 5
     .line 6
-    invoke-static {p2, p1}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, p1}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 7
     .line 8

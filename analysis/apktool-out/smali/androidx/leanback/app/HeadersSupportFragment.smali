@@ -1,6 +1,6 @@
 .class public Landroidx/leanback/app/HeadersSupportFragment;
 .super Landroidx/leanback/app/BaseRowSupportFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -203,7 +203,7 @@
 
     .line 32
     .line 33
-    invoke-virtual {p0}, Landroidx/leanback/app/HeadersSupportFragment;->t()V
+    invoke-virtual {p0}, Landroidx/leanback/app/HeadersSupportFragment;->q()V
 
     .line 34
     .line 35
@@ -231,7 +231,7 @@
 
 
 # virtual methods
-.method public final h(Landroid/view/View;)Landroidx/leanback/widget/VerticalGridView;
+.method public final g(Landroid/view/View;)Landroidx/leanback/widget/VerticalGridView;
     .locals 1
 
     .line 1
@@ -255,7 +255,7 @@
     return-object p1
 .end method
 
-.method public final i()I
+.method public final h()I
     .locals 1
 
     .line 1
@@ -267,7 +267,7 @@
     return v0
 .end method
 
-.method public final k(Lf3/b0;II)V
+.method public final j(Lf3/b0;II)V
     .locals 0
 
     .line 1
@@ -338,7 +338,7 @@
     return-void
 .end method
 
-.method public final l()V
+.method public final k()V
     .locals 2
 
     .line 1
@@ -385,7 +385,7 @@
     .line 22
     .line 23
     :cond_0
-    invoke-super {p0}, Landroidx/leanback/app/BaseRowSupportFragment;->l()V
+    invoke-super {p0}, Landroidx/leanback/app/BaseRowSupportFragment;->k()V
 
     .line 24
     .line 25
@@ -505,7 +505,7 @@
     .line 54
     .line 55
     :cond_1
-    invoke-virtual {p0}, Landroidx/leanback/app/HeadersSupportFragment;->u()V
+    invoke-virtual {p0}, Landroidx/leanback/app/HeadersSupportFragment;->s()V
 
     .line 56
     .line 57
@@ -513,11 +513,11 @@
     return-void
 .end method
 
-.method public final t()V
+.method public final q()V
     .locals 2
 
     .line 1
-    invoke-super {p0}, Landroidx/leanback/app/BaseRowSupportFragment;->t()V
+    invoke-super {p0}, Landroidx/leanback/app/BaseRowSupportFragment;->q()V
 
     .line 2
     .line 3
@@ -530,7 +530,7 @@
 
     .line 7
     .line 8
-    iput-object v0, v1, Landroidx/leanback/widget/V;->h:LYf/a;
+    iput-object v0, v1, Landroidx/leanback/widget/V;->h:Lio/sentry/config/a;
 
     .line 9
     .line 10
@@ -545,7 +545,7 @@
     return-void
 .end method
 
-.method public final u()V
+.method public final s()V
     .locals 4
 
     .line 1

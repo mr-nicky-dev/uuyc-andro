@@ -1,6 +1,6 @@
 .class public final Landroidx/compose/foundation/lazy/layout/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -12,7 +12,7 @@
 
 
 # direct methods
-.method public constructor <init>(LUe/h;Landroidx/compose/foundation/lazy/layout/b;)V
+.method public constructor <init>(LWe/h;Landroidx/compose/foundation/lazy/layout/b;)V
     .locals 12
 
     .line 1
@@ -29,7 +29,7 @@
     move-result-object p2
 
     .line 8
-    iget v0, p1, LUe/f;->a:I
+    iget v0, p1, LWe/f;->a:I
 
     .line 9
     .line 10
@@ -51,7 +51,7 @@
     .line 17
     .line 18
     :goto_0
-    iget p1, p1, LUe/f;->b:I
+    iget p1, p1, LWe/f;->b:I
 
     .line 19
     .line 20
@@ -83,7 +83,7 @@
 
     .line 33
     .line 34
-    invoke-static {p1, p2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 35
     .line 36
@@ -358,7 +358,7 @@
 
     .line 170
     .line 171
-    invoke-interface {v5}, Lm0/n;->getKey()LNe/d;
+    invoke-interface {v5}, Lm0/n;->getKey()LPe/d;
 
     .line 172
     .line 173
@@ -418,7 +418,7 @@
     move-result-object v9
 
     .line 200
-    invoke-interface {v5, v9}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v5, v9}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 201
     .line 202

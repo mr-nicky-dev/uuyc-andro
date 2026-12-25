@@ -127,8 +127,8 @@ public final class Response implements Closeable {
             return this;
         }
 
-        public Builder code(int i10) {
-            this.code = i10;
+        public Builder code(int i7) {
+            this.code = i7;
             return this;
         }
 
@@ -247,11 +247,11 @@ public final class Response implements Closeable {
 
     public List<Challenge> challenges() {
         String str;
-        int i10 = this.code;
-        if (i10 == 401) {
+        int i7 = this.code;
+        if (i7 == 401) {
             str = "WWW-Authenticate";
         } else {
-            if (i10 != 407) {
+            if (i7 != 407) {
                 return Collections.EMPTY_LIST;
             }
             str = "Proxy-Authenticate";
@@ -287,11 +287,11 @@ public final class Response implements Closeable {
     }
 
     public boolean isRedirect() {
-        int i10 = this.code;
-        if (i10 == 307 || i10 == 308) {
+        int i7 = this.code;
+        if (i7 == 307 || i7 == 308) {
             return true;
         }
-        switch (i10) {
+        switch (i7) {
             case 300:
             case ConstProp.NT_SHARE_TYPE_MINI_PROGRAM /* 301 */:
             case ConstProp.NT_SHARE_TYPE_DOUYIN /* 302 */:
@@ -303,8 +303,8 @@ public final class Response implements Closeable {
     }
 
     public boolean isSuccessful() {
-        int i10 = this.code;
-        return i10 >= 200 && i10 < 300;
+        int i7 = this.code;
+        return i7 >= 200 && i7 < 300;
     }
 
     public String message() {
@@ -323,14 +323,14 @@ public final class Response implements Closeable {
     public ResponseBody peekBody(long j) throws IOException {
         BufferedSource bufferedSourceSource = this.body.source();
         bufferedSourceSource.request(j);
-        Buffer bufferM48clone = bufferedSourceSource.buffer().m48clone();
-        if (bufferM48clone.size() > j) {
+        Buffer bufferM47clone = bufferedSourceSource.buffer().m47clone();
+        if (bufferM47clone.size() > j) {
             Buffer buffer = new Buffer();
-            buffer.write(bufferM48clone, j);
-            bufferM48clone.clear();
-            bufferM48clone = buffer;
+            buffer.write(bufferM47clone, j);
+            bufferM47clone.clear();
+            bufferM47clone = buffer;
         }
-        return ResponseBody.create(this.body.contentType(), bufferM48clone.size(), bufferM48clone);
+        return ResponseBody.create(this.body.contentType(), bufferM47clone.size(), bufferM47clone);
     }
 
     @Nullable

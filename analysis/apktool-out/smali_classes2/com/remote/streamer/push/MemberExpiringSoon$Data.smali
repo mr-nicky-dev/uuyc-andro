@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/push/MemberExpiringSoon$Data;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -20,7 +20,7 @@
     }
 .end annotation
 
-.annotation runtime Lwf/h;
+.annotation runtime Lyf/h;
 .end annotation
 
 
@@ -54,7 +54,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/remote/streamer/push/MemberExpiringSoon$Data$Companion;-><init>(LOe/f;)V
+    invoke-direct {v0, v1}, Lcom/remote/streamer/push/MemberExpiringSoon$Data$Companion;-><init>(LQe/f;)V
 
     .line 5
     .line 6
@@ -86,12 +86,12 @@
 
     move-object v0, p0
 
-    invoke-direct/range {v0 .. v8}, Lcom/remote/streamer/push/MemberExpiringSoon$Data;-><init>(IIJILjava/lang/String;ILOe/f;)V
+    invoke-direct/range {v0 .. v8}, Lcom/remote/streamer/push/MemberExpiringSoon$Data;-><init>(IIJILjava/lang/String;ILQe/f;)V
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(IIIJILjava/lang/String;LAf/e0;)V
+.method public synthetic constructor <init>(IIIJILjava/lang/String;LCf/e0;)V
     .locals 1
 
     .line 2
@@ -172,7 +172,7 @@
 
     const-string v0, "content"
 
-    invoke-static {p6, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p6, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -195,7 +195,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(IIJILjava/lang/String;ILOe/f;)V
+.method public synthetic constructor <init>(IIJILjava/lang/String;ILQe/f;)V
     .locals 1
 
     and-int/lit8 p8, p7, 0x1
@@ -387,11 +387,11 @@
     return-void
 .end method
 
-.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/MemberExpiringSoon$Data;Lzf/b;Lyf/g;)V
+.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/MemberExpiringSoon$Data;LBf/b;LAf/g;)V
     .locals 4
 
     .line 1
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 2
     .line 3
@@ -423,13 +423,13 @@
     const/4 v1, 0x0
 
     .line 15
-    invoke-interface {p1, v1, v0, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v1, v0, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 16
     .line 17
     .line 18
     :cond_1
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 19
     .line 20
@@ -461,13 +461,13 @@
     const/4 v1, 0x1
 
     .line 32
-    invoke-interface {p1, v1, v0, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v1, v0, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 33
     .line 34
     .line 35
     :cond_3
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 36
     .line 37
@@ -507,13 +507,13 @@
     const/4 v2, 0x2
 
     .line 53
-    invoke-interface {p1, p2, v2, v0, v1}, Lzf/b;->f(Lyf/g;IJ)V
+    invoke-interface {p1, p2, v2, v0, v1}, LBf/b;->s(LAf/g;IJ)V
 
     .line 54
     .line 55
     .line 56
     :cond_5
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 57
     .line 58
@@ -545,13 +545,13 @@
     const/4 v1, 0x3
 
     .line 70
-    invoke-interface {p1, v1, v0, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v1, v0, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 71
     .line 72
     .line 73
     :cond_7
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 74
     .line 75
@@ -575,7 +575,7 @@
 
     .line 83
     .line 84
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 85
     .line 86
@@ -595,7 +595,7 @@
     const/4 v0, 0x4
 
     .line 93
-    invoke-interface {p1, p2, v0, p0}, Lzf/b;->m(Lyf/g;ILjava/lang/String;)V
+    invoke-interface {p1, p2, v0, p0}, LBf/b;->k(LAf/g;ILjava/lang/String;)V
 
     .line 94
     .line 95
@@ -669,7 +669,7 @@
 
     .line 2
     .line 3
-    invoke-static {p6, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p6, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -811,7 +811,7 @@
 
     .line 46
     .line 47
-    invoke-static {v1, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 48
     .line 49

@@ -14,30 +14,30 @@ import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class d implements a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static Map<String, c> f30758a = new ConcurrentHashMap();
+    private static Map<String, c> f29975a = new ConcurrentHashMap();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f30759b;
+    private String f29976b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private y f30760c;
+    private y f29977c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private volatile PushConfig f30761d;
+    private volatile PushConfig f29978d;
 
     public d(y yVar) {
-        this.f30760c = yVar;
+        this.f29977c = yVar;
     }
 
     @Override // com.vivo.push.restructure.b.a
     public final String a(Context context, String str) {
-        if (!TextUtils.isEmpty(this.f30759b)) {
-            return this.f30759b;
+        if (!TextUtils.isEmpty(this.f29976b)) {
+            return this.f29976b;
         }
         if (context == null || TextUtils.isEmpty(str)) {
             t.a("PushRelyImpl", "getReceiverClassName() params error, context = " + context + ", action = " + str);
@@ -45,11 +45,11 @@ public final class d implements a {
         }
         String packageName = context.getPackageName();
         String strA = a(context, packageName, str);
-        this.f30759b = strA;
+        this.f29976b = strA;
         if (TextUtils.isEmpty(strA)) {
             t.d("PushRelyImpl", " reflectReceiver error: receiver for: " + str + " not found, package: " + packageName);
         }
-        return this.f30759b;
+        return this.f29976b;
     }
 
     @Override // com.vivo.push.restructure.b.a
@@ -59,20 +59,20 @@ public final class d implements a {
 
     @Override // com.vivo.push.restructure.b.a
     public final String c() {
-        c cVar = f30758a.get(com.vivo.push.restructure.a.a().b().getPackageName());
+        c cVar = f29975a.get(com.vivo.push.restructure.a.a().b().getPackageName());
         if (cVar != null) {
             String strB = cVar.b();
             if (!TextUtils.isEmpty(strB)) {
                 return strB;
             }
         }
-        String strD = this.f30760c.d();
+        String strD = this.f29977c.d();
         if (!TextUtils.isEmpty(strD)) {
             if (cVar == null) {
                 cVar = new c();
             }
             cVar.b(strD);
-            f30758a.put(com.vivo.push.restructure.a.a().b().getPackageName(), cVar);
+            f29975a.put(com.vivo.push.restructure.a.a().b().getPackageName(), cVar);
         }
         return strD;
     }
@@ -84,33 +84,33 @@ public final class d implements a {
 
     @Override // com.vivo.push.restructure.b.a
     public final void e() {
-        this.f30760c.b();
-        f30758a.clear();
+        this.f29977c.b();
+        f29975a.clear();
     }
 
     @Override // com.vivo.push.restructure.b.a
     public final String f() {
-        return this.f30760c.b("APP_TOKEN", (String) null);
+        return this.f29977c.b("APP_TOKEN", (String) null);
     }
 
     @Override // com.vivo.push.restructure.b.a
     public final String g() {
-        return this.f30760c.b("APP_TAGS", (String) null);
+        return this.f29977c.b("APP_TAGS", (String) null);
     }
 
     @Override // com.vivo.push.restructure.b.a
     public final void h() {
-        this.f30760c.c("APP_TAGS");
+        this.f29977c.c("APP_TAGS");
     }
 
     @Override // com.vivo.push.restructure.b.a
     public final String i() {
-        return this.f30760c.b("APP_ALIAS", (String) null);
+        return this.f29977c.b("APP_ALIAS", (String) null);
     }
 
     @Override // com.vivo.push.restructure.b.a
     public final void j() {
-        this.f30760c.c("APP_ALIAS");
+        this.f29977c.c("APP_ALIAS");
     }
 
     @Override // com.vivo.push.restructure.b.a
@@ -124,37 +124,37 @@ public final class d implements a {
 
     @Override // com.vivo.push.restructure.b.a
     public final PushConfig l() {
-        if (this.f30761d != null) {
-            return this.f30761d;
+        if (this.f29978d != null) {
+            return this.f29978d;
         }
-        int iB = this.f30760c.b("PUSH_CLIENT_CONFIG", 1);
+        int iB = this.f29977c.b("PUSH_CLIENT_CONFIG", 1);
         return new PushConfig.Builder().agreePrivacyStatement((iB & 1) != 0).openMultiUserMode((iB & 2) != 0).build();
     }
 
     @Override // com.vivo.push.restructure.b.a
     public final void b(String str) {
-        this.f30760c.a("APP_APIKEY", str);
-        c cVar = f30758a.get(com.vivo.push.restructure.a.a().b().getPackageName());
+        this.f29977c.a("APP_APIKEY", str);
+        c cVar = f29975a.get(com.vivo.push.restructure.a.a().b().getPackageName());
         if (cVar == null) {
             cVar = new c();
         }
         cVar.b(str);
-        f30758a.put(com.vivo.push.restructure.a.a().b().getPackageName(), cVar);
+        f29975a.put(com.vivo.push.restructure.a.a().b().getPackageName(), cVar);
     }
 
     @Override // com.vivo.push.restructure.b.a
     public final void d(String str) {
-        this.f30760c.a("APP_TAGS", str);
+        this.f29977c.a("APP_TAGS", str);
     }
 
     @Override // com.vivo.push.restructure.b.a
     public final void e(String str) {
-        this.f30760c.a("APP_ALIAS", str);
+        this.f29977c.a("APP_ALIAS", str);
     }
 
     @Override // com.vivo.push.restructure.b.a
     public final void c(String str) {
-        this.f30760c.a("APP_TOKEN", str);
+        this.f29977c.a("APP_TOKEN", str);
     }
 
     private static String a(Context context, String str, String str2) {
@@ -169,7 +169,7 @@ public final class d implements a {
                 }
                 return listQueryBroadcastReceivers.get(0).activityInfo.name;
             } catch (Exception e5) {
-                p109h8.e.o(e5, new StringBuilder("error  "), "PushRelyImpl");
+                p112h8.e.o(e5, new StringBuilder("error  "), "PushRelyImpl");
             }
         }
         return null;
@@ -177,33 +177,33 @@ public final class d implements a {
 
     @Override // com.vivo.push.restructure.b.a
     public final String a() {
-        c cVar = f30758a.get(com.vivo.push.restructure.a.a().b().getPackageName());
+        c cVar = f29975a.get(com.vivo.push.restructure.a.a().b().getPackageName());
         if (cVar != null) {
             String strA = cVar.a();
             if (!TextUtils.isEmpty(strA)) {
                 return strA;
             }
         }
-        String strC = this.f30760c.c();
+        String strC = this.f29977c.c();
         if (!TextUtils.isEmpty(strC)) {
             if (cVar == null) {
                 cVar = new c();
             }
             cVar.a(strC);
-            f30758a.put(com.vivo.push.restructure.a.a().b().getPackageName(), cVar);
+            f29975a.put(com.vivo.push.restructure.a.a().b().getPackageName(), cVar);
         }
         return strC;
     }
 
     @Override // com.vivo.push.restructure.b.a
     public final void a(String str) {
-        this.f30760c.a("APP_APPID", str);
-        c cVar = f30758a.get(com.vivo.push.restructure.a.a().b().getPackageName());
+        this.f29977c.a("APP_APPID", str);
+        c cVar = f29975a.get(com.vivo.push.restructure.a.a().b().getPackageName());
         if (cVar == null) {
             cVar = new c();
         }
         cVar.a(str);
-        f30758a.put(com.vivo.push.restructure.a.a().b().getPackageName(), cVar);
+        f29975a.put(com.vivo.push.restructure.a.a().b().getPackageName(), cVar);
     }
 
     @Override // com.vivo.push.restructure.b.a
@@ -211,10 +211,10 @@ public final class d implements a {
         if (pushConfig == null) {
             return;
         }
-        this.f30761d = null;
+        this.f29978d = null;
         Context contextB = com.vivo.push.restructure.a.a().b();
-        this.f30760c.a("PUSH_CLIENT_CONFIG", (pushConfig.isAgreePrivacyStatement() ? 1 : 0) | (pushConfig.isOpenMultiUser() ? 2 : 0));
+        this.f29977c.a("PUSH_CLIENT_CONFIG", (pushConfig.isAgreePrivacyStatement() ? 1 : 0) | (pushConfig.isOpenMultiUser() ? 2 : 0));
         g.a().execute(new e(this, contextB, pushConfig));
-        this.f30761d = pushConfig;
+        this.f29978d = pushConfig;
     }
 }

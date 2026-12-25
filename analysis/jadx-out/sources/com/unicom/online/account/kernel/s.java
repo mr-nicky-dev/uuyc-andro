@@ -6,7 +6,7 @@ import javax.crypto.spec.SecretKeySpec;
 
 /* JADX INFO: loaded from: classes2.dex */
 public final class s {
-    public static byte[] a(byte[] bArr, byte[] bArr2, byte[] bArr3, int i10) throws t {
+    public static byte[] a(byte[] bArr, byte[] bArr2, byte[] bArr3, int i7) throws t {
         if (bArr == null || bArr.length != 16) {
             throw new t(o.E10410);
         }
@@ -17,7 +17,7 @@ public final class s {
             throw new t(o.E10411);
         }
         int length = bArr3.length;
-        if (i10 == 1) {
+        if (i7 == 1) {
             if (length <= 0) {
                 throw new t(o.E10408);
             }
@@ -31,10 +31,10 @@ public final class s {
         IvParameterSpec ivParameterSpec = new IvParameterSpec(bArr2);
         try {
             Cipher cipher = Cipher.getInstance("SM4/CBC/PKCS5Padding", "BC");
-            cipher.init(i10, new SecretKeySpec(bArr, "SM4"), ivParameterSpec);
+            cipher.init(i7, new SecretKeySpec(bArr, "SM4"), ivParameterSpec);
             return cipher.doFinal(bArr3);
         } catch (Exception e5) {
-            if (i10 == 1) {
+            if (i7 == 1) {
                 throw new t(o.E10204, e5);
             }
             throw new t(o.E10205, e5);

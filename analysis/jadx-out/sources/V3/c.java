@@ -7,44 +7,44 @@ import java.io.ByteArrayInputStream;
 import java.net.InetAddress;
 import java.util.concurrent.Callable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class c implements Callable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f14409a;
+    public final /* synthetic */ int f14033a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Object f14410b;
+    public final /* synthetic */ Object f14034b;
 
-    public /* synthetic */ c(int i10, Object obj) {
-        this.f14409a = i10;
-        this.f14410b = obj;
+    public /* synthetic */ c(int i7, Object obj) {
+        this.f14033a = i7;
+        this.f14034b = obj;
     }
 
     @Override // java.util.concurrent.Callable
     public final Object call() {
-        switch (this.f14409a) {
+        switch (this.f14033a) {
             case 0:
-                WorkDatabase workDatabase = (WorkDatabase) ((j8.c) this.f14410b).f39509a;
-                Long lQ = workDatabase.l().q("next_alarm_manager_id");
-                int iLongValue = lQ != null ? (int) lQ.longValue() : 0;
-                workDatabase.l().s(new U3.d("next_alarm_manager_id", Long.valueOf(iLongValue != Integer.MAX_VALUE ? iLongValue + 1 : 0)));
+                WorkDatabase workDatabase = (WorkDatabase) ((p182m8.b) this.f14034b).f41418b;
+                Long lG = workDatabase.l().g("next_alarm_manager_id");
+                int iLongValue = lG != null ? (int) lG.longValue() : 0;
+                workDatabase.l().i(new U3.d("next_alarm_manager_id", Long.valueOf(iLongValue != Integer.MAX_VALUE ? iLongValue + 1 : 0)));
                 return Integer.valueOf(iLongValue);
             case 1:
-                return (AssetFileDescriptor) this.f14410b;
+                return (AssetFileDescriptor) this.f14034b;
             case 2:
-                J j = (J) this.f14410b;
+                J j = (J) this.f14034b;
                 try {
-                    j.f37856e.getClass();
-                    j.f37853b = InetAddress.getLocalHost().getCanonicalHostName();
-                    j.f37854c = System.currentTimeMillis() + j.f37852a;
+                    j.f38148e.getClass();
+                    j.f38145b = InetAddress.getLocalHost().getCanonicalHostName();
+                    j.f38146c = System.currentTimeMillis() + j.f38144a;
                     return null;
                 } finally {
-                    j.f37855d.set(false);
+                    j.f38147d.set(false);
                 }
             default:
-                return p362z4.k.c((ByteArrayInputStream) this.f14410b, null);
+                return p365z4.k.c((ByteArrayInputStream) this.f14034b, null);
         }
     }
 }

@@ -1,6 +1,6 @@
 .class public final LV3/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -15,9 +15,9 @@
 # instance fields
 .field public final a:Landroid/content/Context;
 
-.field public final b:LM3/u;
+.field public final b:LM3/s;
 
-.field public final c:Lm8/b;
+.field public final c:Lt8/b;
 
 .field public d:I
 
@@ -66,7 +66,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Landroid/content/Context;LM3/u;)V
+.method public constructor <init>(Landroid/content/Context;LM3/s;)V
     .locals 0
 
     .line 1
@@ -87,15 +87,15 @@
 
     .line 9
     .line 10
-    iput-object p2, p0, LV3/b;->b:LM3/u;
+    iput-object p2, p0, LV3/b;->b:LM3/s;
 
     .line 11
     .line 12
-    iget-object p1, p2, LM3/u;->g:Lm8/b;
+    iget-object p1, p2, LM3/s;->g:Lt8/b;
 
     .line 13
     .line 14
-    iput-object p1, p0, LV3/b;->c:Lm8/b;
+    iput-object p1, p0, LV3/b;->c:Lt8/b;
 
     .line 15
     .line 16
@@ -246,27 +246,27 @@
 
     .line 4
     .line 5
-    iget-object v3, v1, LV3/b;->c:Lm8/b;
+    iget-object v3, v1, LV3/b;->c:Lt8/b;
 
     .line 6
     .line 7
-    iget-object v4, v1, LV3/b;->b:LM3/u;
+    iget-object v4, v1, LV3/b;->b:LM3/s;
 
     .line 8
     .line 9
-    iget-object v5, v4, LM3/u;->c:Landroidx/work/impl/WorkDatabase;
+    iget-object v5, v4, LM3/s;->c:Landroidx/work/impl/WorkDatabase;
 
     .line 10
     .line 11
-    iget-object v6, v4, LM3/u;->b:LL3/a;
+    iget-object v6, v4, LM3/s;->b:LL3/a;
 
     .line 12
     .line 13
-    iget-object v0, v4, LM3/u;->g:Lm8/b;
+    iget-object v0, v4, LM3/s;->g:Lt8/b;
 
     .line 14
     .line 15
-    iget-object v7, v4, LM3/u;->c:Landroidx/work/impl/WorkDatabase;
+    iget-object v7, v4, LM3/s;->c:Landroidx/work/impl/WorkDatabase;
 
     .line 16
     .line 17
@@ -302,7 +302,7 @@
     move-result-object v11
 
     .line 33
-    iget-object v11, v11, LU3/i;->a:Ljava/lang/Object;
+    iget-object v11, v11, LU3/i;->b:Ljava/lang/Object;
 
     .line 34
     .line 35
@@ -353,7 +353,7 @@
     const/4 v14, 0x0
 
     .line 56
-    invoke-static {v14, v13}, Lg3/m;->c(ILjava/lang/String;)Lg3/m;
+    invoke-static {v14, v13}, Lg3/n;->c(ILjava/lang/String;)Lg3/n;
 
     .line 57
     .line 58
@@ -457,7 +457,7 @@
     .line 104
     .line 105
     :cond_2
-    invoke-virtual {v13}, Lg3/m;->e()V
+    invoke-virtual {v13}, Lg3/n;->j()V
 
     .line 106
     .line 107
@@ -879,7 +879,7 @@
     .line 303
     .line 304
     :cond_a
-    invoke-virtual {v9}, LU3/m;->e()V
+    invoke-virtual {v9}, LU3/m;->i()V
 
     .line 305
     .line 306
@@ -920,7 +920,7 @@
 
     .line 321
     :goto_a
-    iget-object v1, v0, Lm8/b;->b:Ljava/lang/Object;
+    iget-object v1, v0, Lt8/b;->b:Ljava/lang/Object;
 
     .line 322
     .line 323
@@ -940,7 +940,7 @@
 
     .line 330
     .line 331
-    invoke-virtual {v1, v5}, LU3/e;->q(Ljava/lang/String;)Ljava/lang/Long;
+    invoke-virtual {v1, v5}, LU3/e;->g(Ljava/lang/String;)Ljava/lang/Long;
 
     .line 332
     .line 333
@@ -997,7 +997,7 @@
     .line 358
     .line 359
     .line 360
-    invoke-virtual {v4}, LM3/u;->e()V
+    invoke-virtual {v4}, LM3/s;->e()V
 
     .line 361
     .line 362
@@ -1024,7 +1024,7 @@
     .line 373
     .line 374
     .line 375
-    iget-object v0, v0, Lm8/b;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lt8/b;->b:Ljava/lang/Object;
 
     .line 376
     .line 377
@@ -1040,7 +1040,7 @@
     move-result-object v0
 
     .line 383
-    invoke-virtual {v0, v1}, LU3/e;->s(LU3/d;)V
+    invoke-virtual {v0, v1}, LU3/e;->i(LU3/d;)V
 
     .line 384
     .line 385
@@ -1198,7 +1198,7 @@
 
     .line 456
     .line 457
-    iget-object v1, v3, Lm8/b;->b:Ljava/lang/Object;
+    iget-object v1, v3, Lt8/b;->b:Ljava/lang/Object;
 
     .line 458
     .line 459
@@ -1214,7 +1214,7 @@
     move-result-object v1
 
     .line 465
-    invoke-virtual {v1, v2}, LU3/e;->q(Ljava/lang/String;)Ljava/lang/Long;
+    invoke-virtual {v1, v2}, LU3/e;->g(Ljava/lang/String;)Ljava/lang/Long;
 
     .line 466
     .line 467
@@ -1348,11 +1348,11 @@
     .line 525
     .line 526
     .line 527
-    iget-object v0, v4, LM3/u;->e:Ljava/util/List;
+    iget-object v0, v4, LM3/s;->e:Ljava/util/List;
 
     .line 528
     .line 529
-    invoke-static {v6, v7, v0}, LM3/k;->b(LL3/a;Landroidx/work/impl/WorkDatabase;Ljava/util/List;)V
+    invoke-static {v6, v7, v0}, LM3/j;->b(LL3/a;Landroidx/work/impl/WorkDatabase;Ljava/util/List;)V
 
     .line 530
     .line 531
@@ -1409,7 +1409,7 @@
     .line 554
     .line 555
     .line 556
-    invoke-virtual {v4}, LM3/u;->e()V
+    invoke-virtual {v4}, LM3/s;->e()V
 
     .line 557
     .line 558
@@ -1453,7 +1453,7 @@
     .line 578
     .line 579
     .line 580
-    iget-object v0, v3, Lm8/b;->b:Ljava/lang/Object;
+    iget-object v0, v3, Lt8/b;->b:Ljava/lang/Object;
 
     .line 581
     .line 582
@@ -1469,7 +1469,7 @@
     move-result-object v0
 
     .line 588
-    invoke-virtual {v0, v4}, LU3/e;->s(LU3/d;)V
+    invoke-virtual {v0, v4}, LU3/e;->i(LU3/d;)V
 
     .line 589
     .line 590
@@ -1502,7 +1502,7 @@
     .line 603
     .line 604
     :cond_16
-    invoke-virtual {v13}, Lg3/m;->e()V
+    invoke-virtual {v13}, Lg3/n;->j()V
 
     .line 605
     .line 606
@@ -1514,11 +1514,11 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, LV3/b;->b:LM3/u;
+    iget-object v0, p0, LV3/b;->b:LM3/s;
 
     .line 2
     .line 3
-    iget-object v0, v0, LM3/u;->b:LL3/a;
+    iget-object v0, v0, LM3/s;->b:LL3/a;
 
     .line 4
     .line 5
@@ -1636,7 +1636,7 @@
 
     .line 4
     .line 5
-    iget-object v2, p0, LV3/b;->b:LM3/u;
+    iget-object v2, p0, LV3/b;->b:LM3/s;
 
     .line 6
     .line 7
@@ -1655,7 +1655,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {v2}, LM3/u;->d()V
+    invoke-virtual {v2}, LM3/s;->d()V
 
     .line 14
     .line 15
@@ -1667,7 +1667,7 @@
     :cond_0
     :goto_0
     :try_start_1
-    invoke-static {v0}, Lio/sentry/config/a;->m(Landroid/content/Context;)V
+    invoke-static {v0}, Lm5/e;->b0(Landroid/content/Context;)V
     :try_end_1
     .catch Landroid/database/sqlite/SQLiteException; {:try_start_1 .. :try_end_1} :catch_9
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
@@ -1711,7 +1711,7 @@
     .line 30
     .line 31
     .line 32
-    invoke-virtual {v2}, LM3/u;->d()V
+    invoke-virtual {v2}, LM3/s;->d()V
 
     .line 33
     .line 34
@@ -1864,7 +1864,7 @@
     .line 92
     .line 93
     .line 94
-    iget-object v0, v2, LM3/u;->b:LL3/a;
+    iget-object v0, v2, LM3/s;->b:LL3/a;
 
     .line 95
     .line 96
@@ -1995,7 +1995,7 @@
     .line 153
     .line 154
     .line 155
-    iget-object v0, v2, LM3/u;->b:LL3/a;
+    iget-object v0, v2, LM3/s;->b:LL3/a;
 
     .line 156
     .line 157
@@ -2010,7 +2010,7 @@
 
     .line 161
     :goto_3
-    invoke-virtual {v2}, LM3/u;->d()V
+    invoke-virtual {v2}, LM3/s;->d()V
 
     .line 162
     .line 163

@@ -16,92 +16,92 @@ import androidx.appcompat.view.menu.ActionMenuItemView;
 import com.huawei.hms.framework.common.NetworkUtil;
 import com.tencent.mm.opensdk.modelmsg.WXVideoFileObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class ActionMenuView extends LinearLayoutCompat implements p188n.k, p188n.x {
+public class ActionMenuView extends LinearLayoutCompat implements p190n.k, p190n.x {
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    public InterfaceC1107o f17761A;
+    public InterfaceC1139o f18301A;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public p188n.l f17762p;
+    public p190n.l f18302p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public Context f17763q;
+    public Context f18303q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public int f17764r;
+    public int f18304r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public boolean f17765s;
+    public boolean f18305s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public C1101l f17766t;
+    public C1133l f18306t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public androidx.appcompat.app.K f17767u;
+    public androidx.appcompat.app.K f18307u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public p188n.j f17768v;
+    public p190n.j f18308v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public boolean f17769w;
+    public boolean f18309w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public int f17770x;
+    public int f18310x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public final int f17771y;
+    public final int f18311y;
     public final int z;
 
     public ActionMenuView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         setBaselineAligned(false);
         float f10 = context.getResources().getDisplayMetrics().density;
-        this.f17771y = (int) (56.0f * f10);
+        this.f18311y = (int) (56.0f * f10);
         this.z = (int) (f10 * 4.0f);
-        this.f17763q = context;
-        this.f17764r = 0;
+        this.f18303q = context;
+        this.f18304r = 0;
     }
 
-    public static C1105n j() {
-        C1105n c1105n = new C1105n(-2, -2);
-        c1105n.f18094a = false;
-        ((LinearLayout.LayoutParams) c1105n).gravity = 16;
-        return c1105n;
+    public static C1137n j() {
+        C1137n c1137n = new C1137n(-2, -2);
+        c1137n.f18633a = false;
+        ((LinearLayout.LayoutParams) c1137n).gravity = 16;
+        return c1137n;
     }
 
-    public static C1105n k(ViewGroup.LayoutParams layoutParams) {
-        C1105n c1105n;
+    public static C1137n k(ViewGroup.LayoutParams layoutParams) {
+        C1137n c1137n;
         if (layoutParams == null) {
             return j();
         }
-        if (layoutParams instanceof C1105n) {
-            C1105n c1105n2 = (C1105n) layoutParams;
-            c1105n = new C1105n(c1105n2);
-            c1105n.f18094a = c1105n2.f18094a;
+        if (layoutParams instanceof C1137n) {
+            C1137n c1137n2 = (C1137n) layoutParams;
+            c1137n = new C1137n(c1137n2);
+            c1137n.f18633a = c1137n2.f18633a;
         } else {
-            c1105n = new C1105n(layoutParams);
+            c1137n = new C1137n(layoutParams);
         }
-        if (((LinearLayout.LayoutParams) c1105n).gravity <= 0) {
-            ((LinearLayout.LayoutParams) c1105n).gravity = 16;
+        if (((LinearLayout.LayoutParams) c1137n).gravity <= 0) {
+            ((LinearLayout.LayoutParams) c1137n).gravity = 16;
         }
-        return c1105n;
+        return c1137n;
     }
 
-    @Override // p188n.x
-    public final void b(p188n.l lVar) {
-        this.f17762p = lVar;
+    @Override // p190n.x
+    public final void b(p190n.l lVar) {
+        this.f18302p = lVar;
     }
 
-    @Override // p188n.k
-    public final boolean c(p188n.n nVar) {
-        return this.f17762p.q(nVar, null, 0);
+    @Override // p190n.k
+    public final boolean c(p190n.n nVar) {
+        return this.f18302p.q(nVar, null, 0);
     }
 
     @Override // androidx.appcompat.widget.LinearLayoutCompat, android.view.ViewGroup
     public final boolean checkLayoutParams(ViewGroup.LayoutParams layoutParams) {
-        return layoutParams instanceof C1105n;
+        return layoutParams instanceof C1137n;
     }
 
     @Override // android.view.View
@@ -111,14 +111,14 @@ public class ActionMenuView extends LinearLayoutCompat implements p188n.k, p188n
 
     @Override // androidx.appcompat.widget.LinearLayoutCompat
     /* JADX INFO: renamed from: f */
-    public final /* bridge */ /* synthetic */ C1102l0 generateDefaultLayoutParams() {
+    public final /* bridge */ /* synthetic */ C1134l0 generateDefaultLayoutParams() {
         return j();
     }
 
     @Override // androidx.appcompat.widget.LinearLayoutCompat
     /* JADX INFO: renamed from: g */
-    public final C1102l0 generateLayoutParams(AttributeSet attributeSet) {
-        return new C1105n(getContext(), attributeSet);
+    public final C1134l0 generateLayoutParams(AttributeSet attributeSet) {
+        return new C1137n(getContext(), attributeSet);
     }
 
     @Override // androidx.appcompat.widget.LinearLayoutCompat, android.view.ViewGroup
@@ -132,43 +132,43 @@ public class ActionMenuView extends LinearLayoutCompat implements p188n.k, p188n
     }
 
     public Menu getMenu() {
-        if (this.f17762p == null) {
+        if (this.f18302p == null) {
             Context context = getContext();
-            p188n.l lVar = new p188n.l(context);
-            this.f17762p = lVar;
-            lVar.f41996e = new C1099k(this);
-            C1101l c1101l = new C1101l(context);
-            this.f17766t = c1101l;
-            c1101l.f18081l = true;
-            c1101l.f18082m = true;
-            p188n.u iVar = this.f17767u;
-            if (iVar == null) {
-                iVar = new io.sentry.hints.i(16);
+            p190n.l lVar = new p190n.l(context);
+            this.f18302p = lVar;
+            lVar.f42218e = new C1131k(this);
+            C1133l c1133l = new C1133l(context);
+            this.f18306t = c1133l;
+            c1133l.f18620l = true;
+            c1133l.f18621m = true;
+            p190n.u dVar = this.f18307u;
+            if (dVar == null) {
+                dVar = new p224p8.d();
             }
-            c1101l.f18076e = iVar;
-            this.f17762p.b(c1101l, this.f17763q);
-            C1101l c1101l2 = this.f17766t;
-            c1101l2.f18079h = this;
-            this.f17762p = c1101l2.f18074c;
+            c1133l.f18615e = dVar;
+            this.f18302p.b(c1133l, this.f18303q);
+            C1133l c1133l2 = this.f18306t;
+            c1133l2.f18618h = this;
+            this.f18302p = c1133l2.f18613c;
         }
-        return this.f17762p;
+        return this.f18302p;
     }
 
     public Drawable getOverflowIcon() {
         getMenu();
-        C1101l c1101l = this.f17766t;
-        ActionMenuPresenter$OverflowMenuButton actionMenuPresenter$OverflowMenuButton = c1101l.f18080i;
+        C1133l c1133l = this.f18306t;
+        ActionMenuPresenter$OverflowMenuButton actionMenuPresenter$OverflowMenuButton = c1133l.f18619i;
         if (actionMenuPresenter$OverflowMenuButton != null) {
             return actionMenuPresenter$OverflowMenuButton.getDrawable();
         }
-        if (c1101l.k) {
-            return c1101l.j;
+        if (c1133l.k) {
+            return c1133l.j;
         }
         return null;
     }
 
     public int getPopupTheme() {
-        return this.f17764r;
+        return this.f18304r;
     }
 
     public int getWindowAnimations() {
@@ -177,32 +177,32 @@ public class ActionMenuView extends LinearLayoutCompat implements p188n.k, p188n
 
     @Override // androidx.appcompat.widget.LinearLayoutCompat
     /* JADX INFO: renamed from: h */
-    public final /* bridge */ /* synthetic */ C1102l0 generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
+    public final /* bridge */ /* synthetic */ C1134l0 generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
         return k(layoutParams);
     }
 
-    public final boolean l(int i10) {
+    public final boolean l(int i7) {
         boolean zB = false;
-        if (i10 == 0) {
+        if (i7 == 0) {
             return false;
         }
-        KeyEvent.Callback childAt = getChildAt(i10 - 1);
-        KeyEvent.Callback childAt2 = getChildAt(i10);
-        if (i10 < getChildCount() && (childAt instanceof InterfaceC1103m)) {
-            zB = ((InterfaceC1103m) childAt).b();
+        KeyEvent.Callback childAt = getChildAt(i7 - 1);
+        KeyEvent.Callback childAt2 = getChildAt(i7);
+        if (i7 < getChildCount() && (childAt instanceof InterfaceC1135m)) {
+            zB = ((InterfaceC1135m) childAt).b();
         }
-        return (i10 <= 0 || !(childAt2 instanceof InterfaceC1103m)) ? zB : ((InterfaceC1103m) childAt2).c() | zB;
+        return (i7 <= 0 || !(childAt2 instanceof InterfaceC1135m)) ? zB : ((InterfaceC1135m) childAt2).c() | zB;
     }
 
     @Override // android.view.View
     public final void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
-        C1101l c1101l = this.f17766t;
-        if (c1101l != null) {
-            c1101l.g();
-            if (this.f17766t.i()) {
-                this.f17766t.c();
-                this.f17766t.l();
+        C1133l c1133l = this.f18306t;
+        if (c1133l != null) {
+            c1133l.g();
+            if (this.f18306t.i()) {
+                this.f18306t.c();
+                this.f18306t.l();
             }
         }
     }
@@ -210,100 +210,100 @@ public class ActionMenuView extends LinearLayoutCompat implements p188n.k, p188n
     @Override // android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        C1101l c1101l = this.f17766t;
-        if (c1101l != null) {
-            c1101l.c();
-            C1091g c1091g = c1101l.f18089t;
-            if (c1091g == null || !c1091g.b()) {
+        C1133l c1133l = this.f18306t;
+        if (c1133l != null) {
+            c1133l.c();
+            C1123g c1123g = c1133l.f18628t;
+            if (c1123g == null || !c1123g.b()) {
                 return;
             }
-            c1091g.f42059i.dismiss();
+            c1123g.f42281i.dismiss();
         }
     }
 
     @Override // androidx.appcompat.widget.LinearLayoutCompat, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
         int width;
         int paddingLeft;
-        if (!this.f17769w) {
-            super.onLayout(z, i10, i11, i12, i13);
+        if (!this.f18309w) {
+            super.onLayout(z, i7, i10, i11, i12);
             return;
         }
         int childCount = getChildCount();
-        int i14 = (i13 - i11) / 2;
+        int i13 = (i12 - i10) / 2;
         int dividerWidth = getDividerWidth();
-        int i15 = i12 - i10;
-        int paddingRight = (i15 - getPaddingRight()) - getPaddingLeft();
-        boolean z2 = d1.f18046a;
+        int i14 = i11 - i7;
+        int paddingRight = (i14 - getPaddingRight()) - getPaddingLeft();
+        boolean z2 = d1.f18585a;
         boolean z10 = getLayoutDirection() == 1;
+        int i15 = 0;
         int i16 = 0;
-        int i17 = 0;
-        for (int i18 = 0; i18 < childCount; i18++) {
-            View childAt = getChildAt(i18);
+        for (int i17 = 0; i17 < childCount; i17++) {
+            View childAt = getChildAt(i17);
             if (childAt.getVisibility() != 8) {
-                C1105n c1105n = (C1105n) childAt.getLayoutParams();
-                if (c1105n.f18094a) {
+                C1137n c1137n = (C1137n) childAt.getLayoutParams();
+                if (c1137n.f18633a) {
                     int measuredWidth = childAt.getMeasuredWidth();
-                    if (l(i18)) {
+                    if (l(i17)) {
                         measuredWidth += dividerWidth;
                     }
                     int measuredHeight = childAt.getMeasuredHeight();
                     if (z10) {
-                        paddingLeft = getPaddingLeft() + ((LinearLayout.LayoutParams) c1105n).leftMargin;
+                        paddingLeft = getPaddingLeft() + ((LinearLayout.LayoutParams) c1137n).leftMargin;
                         width = paddingLeft + measuredWidth;
                     } else {
-                        width = (getWidth() - getPaddingRight()) - ((LinearLayout.LayoutParams) c1105n).rightMargin;
+                        width = (getWidth() - getPaddingRight()) - ((LinearLayout.LayoutParams) c1137n).rightMargin;
                         paddingLeft = width - measuredWidth;
                     }
-                    int i19 = i14 - (measuredHeight / 2);
-                    childAt.layout(paddingLeft, i19, width, measuredHeight + i19);
+                    int i18 = i13 - (measuredHeight / 2);
+                    childAt.layout(paddingLeft, i18, width, measuredHeight + i18);
                     paddingRight -= measuredWidth;
-                    i16 = 1;
+                    i15 = 1;
                 } else {
-                    paddingRight -= (childAt.getMeasuredWidth() + ((LinearLayout.LayoutParams) c1105n).leftMargin) + ((LinearLayout.LayoutParams) c1105n).rightMargin;
-                    l(i18);
-                    i17++;
+                    paddingRight -= (childAt.getMeasuredWidth() + ((LinearLayout.LayoutParams) c1137n).leftMargin) + ((LinearLayout.LayoutParams) c1137n).rightMargin;
+                    l(i17);
+                    i16++;
                 }
             }
         }
-        if (childCount == 1 && i16 == 0) {
+        if (childCount == 1 && i15 == 0) {
             View childAt2 = getChildAt(0);
             int measuredWidth2 = childAt2.getMeasuredWidth();
             int measuredHeight2 = childAt2.getMeasuredHeight();
-            int i20 = (i15 / 2) - (measuredWidth2 / 2);
-            int i21 = i14 - (measuredHeight2 / 2);
-            childAt2.layout(i20, i21, measuredWidth2 + i20, measuredHeight2 + i21);
+            int i19 = (i14 / 2) - (measuredWidth2 / 2);
+            int i20 = i13 - (measuredHeight2 / 2);
+            childAt2.layout(i19, i20, measuredWidth2 + i19, measuredHeight2 + i20);
             return;
         }
-        int i22 = i17 - (i16 ^ 1);
-        int iMax = Math.max(0, i22 > 0 ? paddingRight / i22 : 0);
+        int i21 = i16 - (i15 ^ 1);
+        int iMax = Math.max(0, i21 > 0 ? paddingRight / i21 : 0);
         if (z10) {
             int width2 = getWidth() - getPaddingRight();
-            for (int i23 = 0; i23 < childCount; i23++) {
-                View childAt3 = getChildAt(i23);
-                C1105n c1105n2 = (C1105n) childAt3.getLayoutParams();
-                if (childAt3.getVisibility() != 8 && !c1105n2.f18094a) {
-                    int i24 = width2 - ((LinearLayout.LayoutParams) c1105n2).rightMargin;
+            for (int i22 = 0; i22 < childCount; i22++) {
+                View childAt3 = getChildAt(i22);
+                C1137n c1137n2 = (C1137n) childAt3.getLayoutParams();
+                if (childAt3.getVisibility() != 8 && !c1137n2.f18633a) {
+                    int i23 = width2 - ((LinearLayout.LayoutParams) c1137n2).rightMargin;
                     int measuredWidth3 = childAt3.getMeasuredWidth();
                     int measuredHeight3 = childAt3.getMeasuredHeight();
-                    int i25 = i14 - (measuredHeight3 / 2);
-                    childAt3.layout(i24 - measuredWidth3, i25, i24, measuredHeight3 + i25);
-                    width2 = i24 - ((measuredWidth3 + ((LinearLayout.LayoutParams) c1105n2).leftMargin) + iMax);
+                    int i24 = i13 - (measuredHeight3 / 2);
+                    childAt3.layout(i23 - measuredWidth3, i24, i23, measuredHeight3 + i24);
+                    width2 = i23 - ((measuredWidth3 + ((LinearLayout.LayoutParams) c1137n2).leftMargin) + iMax);
                 }
             }
             return;
         }
         int paddingLeft2 = getPaddingLeft();
-        for (int i26 = 0; i26 < childCount; i26++) {
-            View childAt4 = getChildAt(i26);
-            C1105n c1105n3 = (C1105n) childAt4.getLayoutParams();
-            if (childAt4.getVisibility() != 8 && !c1105n3.f18094a) {
-                int i27 = paddingLeft2 + ((LinearLayout.LayoutParams) c1105n3).leftMargin;
+        for (int i25 = 0; i25 < childCount; i25++) {
+            View childAt4 = getChildAt(i25);
+            C1137n c1137n3 = (C1137n) childAt4.getLayoutParams();
+            if (childAt4.getVisibility() != 8 && !c1137n3.f18633a) {
+                int i26 = paddingLeft2 + ((LinearLayout.LayoutParams) c1137n3).leftMargin;
                 int measuredWidth4 = childAt4.getMeasuredWidth();
                 int measuredHeight4 = childAt4.getMeasuredHeight();
-                int i28 = i14 - (measuredHeight4 / 2);
-                childAt4.layout(i27, i28, i27 + measuredWidth4, measuredHeight4 + i28);
-                paddingLeft2 = measuredWidth4 + ((LinearLayout.LayoutParams) c1105n3).rightMargin + iMax + i27;
+                int i27 = i13 - (measuredHeight4 / 2);
+                childAt4.layout(i26, i27, i26 + measuredWidth4, measuredHeight4 + i27);
+                paddingLeft2 = measuredWidth4 + ((LinearLayout.LayoutParams) c1137n3).rightMargin + iMax + i26;
             }
         }
     }
@@ -313,229 +313,229 @@ public class ActionMenuView extends LinearLayoutCompat implements p188n.k, p188n
     /* JADX WARN: Type inference failed for: r11v18 */
     /* JADX WARN: Type inference failed for: r11v41 */
     @Override // androidx.appcompat.widget.LinearLayoutCompat, android.view.View
-    public final void onMeasure(int i10, int i11) {
+    public final void onMeasure(int i7, int i10) {
+        int i11;
         int i12;
-        int i13;
         ?? r11;
+        int i13;
         int i14;
-        int i15;
-        p188n.l lVar;
-        boolean z = this.f17769w;
-        boolean z2 = View.MeasureSpec.getMode(i10) == 1073741824;
-        this.f17769w = z2;
+        p190n.l lVar;
+        boolean z = this.f18309w;
+        boolean z2 = View.MeasureSpec.getMode(i7) == 1073741824;
+        this.f18309w = z2;
         if (z != z2) {
-            this.f17770x = 0;
+            this.f18310x = 0;
         }
-        int size = View.MeasureSpec.getSize(i10);
-        if (this.f17769w && (lVar = this.f17762p) != null && size != this.f17770x) {
-            this.f17770x = size;
+        int size = View.MeasureSpec.getSize(i7);
+        if (this.f18309w && (lVar = this.f18302p) != null && size != this.f18310x) {
+            this.f18310x = size;
             lVar.p(true);
         }
         int childCount = getChildCount();
-        if (!this.f17769w || childCount <= 0) {
-            for (int i16 = 0; i16 < childCount; i16++) {
-                C1105n c1105n = (C1105n) getChildAt(i16).getLayoutParams();
-                ((LinearLayout.LayoutParams) c1105n).rightMargin = 0;
-                ((LinearLayout.LayoutParams) c1105n).leftMargin = 0;
+        if (!this.f18309w || childCount <= 0) {
+            for (int i15 = 0; i15 < childCount; i15++) {
+                C1137n c1137n = (C1137n) getChildAt(i15).getLayoutParams();
+                ((LinearLayout.LayoutParams) c1137n).rightMargin = 0;
+                ((LinearLayout.LayoutParams) c1137n).leftMargin = 0;
             }
-            super.onMeasure(i10, i11);
+            super.onMeasure(i7, i10);
             return;
         }
-        int mode = View.MeasureSpec.getMode(i11);
-        int size2 = View.MeasureSpec.getSize(i10);
-        int size3 = View.MeasureSpec.getSize(i11);
+        int mode = View.MeasureSpec.getMode(i10);
+        int size2 = View.MeasureSpec.getSize(i7);
+        int size3 = View.MeasureSpec.getSize(i10);
         int paddingRight = getPaddingRight() + getPaddingLeft();
         int paddingBottom = getPaddingBottom() + getPaddingTop();
-        int childMeasureSpec = ViewGroup.getChildMeasureSpec(i11, paddingBottom, -2);
-        int i17 = size2 - paddingRight;
-        int i18 = this.f17771y;
-        int i19 = i17 / i18;
-        int i20 = i17 % i18;
-        if (i19 == 0) {
-            setMeasuredDimension(i17, 0);
+        int childMeasureSpec = ViewGroup.getChildMeasureSpec(i10, paddingBottom, -2);
+        int i16 = size2 - paddingRight;
+        int i17 = this.f18311y;
+        int i18 = i16 / i17;
+        int i19 = i16 % i17;
+        if (i18 == 0) {
+            setMeasuredDimension(i16, 0);
             return;
         }
-        int i21 = (i20 / i19) + i18;
+        int i20 = (i19 / i18) + i17;
         int childCount2 = getChildCount();
         int iMax = 0;
-        int i22 = 0;
+        int i21 = 0;
         int iMax2 = 0;
-        int i23 = 0;
+        int i22 = 0;
         boolean z10 = false;
-        int i24 = 0;
+        int i23 = 0;
         long j = 0;
         while (true) {
-            i12 = this.z;
-            if (i23 >= childCount2) {
+            i11 = this.z;
+            if (i22 >= childCount2) {
                 break;
             }
-            View childAt = getChildAt(i23);
-            int i25 = size3;
-            int i26 = paddingBottom;
+            View childAt = getChildAt(i22);
+            int i24 = size3;
+            int i25 = paddingBottom;
             if (childAt.getVisibility() == 8) {
-                i14 = i21;
+                i13 = i20;
             } else {
                 boolean z11 = childAt instanceof ActionMenuItemView;
-                i22++;
+                i21++;
                 if (z11) {
-                    childAt.setPadding(i12, 0, i12, 0);
+                    childAt.setPadding(i11, 0, i11, 0);
                 }
-                C1105n c1105n2 = (C1105n) childAt.getLayoutParams();
-                c1105n2.f18099f = false;
-                c1105n2.f18096c = 0;
-                c1105n2.f18095b = 0;
-                c1105n2.f18097d = false;
-                ((LinearLayout.LayoutParams) c1105n2).leftMargin = 0;
-                ((LinearLayout.LayoutParams) c1105n2).rightMargin = 0;
-                c1105n2.f18098e = z11 && !TextUtils.isEmpty(((ActionMenuItemView) childAt).getText());
-                int i27 = c1105n2.f18094a ? 1 : i19;
-                C1105n c1105n3 = (C1105n) childAt.getLayoutParams();
-                int i28 = i19;
-                i14 = i21;
-                int iMakeMeasureSpec = View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(childMeasureSpec) - i26, View.MeasureSpec.getMode(childMeasureSpec));
+                C1137n c1137n2 = (C1137n) childAt.getLayoutParams();
+                c1137n2.f18638f = false;
+                c1137n2.f18635c = 0;
+                c1137n2.f18634b = 0;
+                c1137n2.f18636d = false;
+                ((LinearLayout.LayoutParams) c1137n2).leftMargin = 0;
+                ((LinearLayout.LayoutParams) c1137n2).rightMargin = 0;
+                c1137n2.f18637e = z11 && !TextUtils.isEmpty(((ActionMenuItemView) childAt).getText());
+                int i26 = c1137n2.f18633a ? 1 : i18;
+                C1137n c1137n3 = (C1137n) childAt.getLayoutParams();
+                int i27 = i18;
+                i13 = i20;
+                int iMakeMeasureSpec = View.MeasureSpec.makeMeasureSpec(View.MeasureSpec.getSize(childMeasureSpec) - i25, View.MeasureSpec.getMode(childMeasureSpec));
                 ActionMenuItemView actionMenuItemView = z11 ? (ActionMenuItemView) childAt : null;
                 boolean z12 = (actionMenuItemView == null || TextUtils.isEmpty(actionMenuItemView.getText())) ? false : true;
                 boolean z13 = z12;
-                if (i27 <= 0 || (z12 && i27 < 2)) {
-                    i15 = 0;
+                if (i26 <= 0 || (z12 && i26 < 2)) {
+                    i14 = 0;
                 } else {
-                    childAt.measure(View.MeasureSpec.makeMeasureSpec(i14 * i27, Integer.MIN_VALUE), iMakeMeasureSpec);
+                    childAt.measure(View.MeasureSpec.makeMeasureSpec(i13 * i26, Integer.MIN_VALUE), iMakeMeasureSpec);
                     int measuredWidth = childAt.getMeasuredWidth();
-                    i15 = measuredWidth / i14;
-                    if (measuredWidth % i14 != 0) {
-                        i15++;
+                    i14 = measuredWidth / i13;
+                    if (measuredWidth % i13 != 0) {
+                        i14++;
                     }
-                    if (z13 && i15 < 2) {
-                        i15 = 2;
+                    if (z13 && i14 < 2) {
+                        i14 = 2;
                     }
                 }
-                c1105n3.f18097d = !c1105n3.f18094a && z13;
-                c1105n3.f18095b = i15;
-                childAt.measure(View.MeasureSpec.makeMeasureSpec(i15 * i14, WXVideoFileObject.FILE_SIZE_LIMIT), iMakeMeasureSpec);
-                iMax2 = Math.max(iMax2, i15);
-                if (c1105n2.f18097d) {
-                    i24++;
+                c1137n3.f18636d = !c1137n3.f18633a && z13;
+                c1137n3.f18634b = i14;
+                childAt.measure(View.MeasureSpec.makeMeasureSpec(i14 * i13, WXVideoFileObject.FILE_SIZE_LIMIT), iMakeMeasureSpec);
+                iMax2 = Math.max(iMax2, i14);
+                if (c1137n2.f18636d) {
+                    i23++;
                 }
-                if (c1105n2.f18094a) {
+                if (c1137n2.f18633a) {
                     z10 = true;
                 }
-                i19 = i28 - i15;
+                i18 = i27 - i14;
                 iMax = Math.max(iMax, childAt.getMeasuredHeight());
-                if (i15 == 1) {
-                    j |= (long) (1 << i23);
+                if (i14 == 1) {
+                    j |= (long) (1 << i22);
                 }
             }
-            i23++;
-            size3 = i25;
-            paddingBottom = i26;
-            i21 = i14;
+            i22++;
+            size3 = i24;
+            paddingBottom = i25;
+            i20 = i13;
         }
-        int i29 = size3;
-        int i30 = i19;
-        int i31 = i21;
-        boolean z14 = z10 && i22 == 2;
-        int i32 = i30;
+        int i28 = size3;
+        int i29 = i18;
+        int i30 = i20;
+        boolean z14 = z10 && i21 == 2;
+        int i31 = i29;
         boolean z15 = false;
         while (true) {
-            if (i24 <= 0 || i32 <= 0) {
-                i13 = iMax;
+            if (i23 <= 0 || i31 <= 0) {
+                i12 = iMax;
                 break;
             }
-            int i33 = NetworkUtil.UNAVAILABLE;
+            int i32 = NetworkUtil.UNAVAILABLE;
             long j10 = 0;
+            int i33 = 0;
             int i34 = 0;
-            int i35 = 0;
-            while (i35 < childCount2) {
-                int i36 = iMax;
-                C1105n c1105n4 = (C1105n) getChildAt(i35).getLayoutParams();
+            while (i34 < childCount2) {
+                int i35 = iMax;
+                C1137n c1137n4 = (C1137n) getChildAt(i34).getLayoutParams();
                 boolean z16 = z14;
-                if (c1105n4.f18097d) {
-                    int i37 = c1105n4.f18095b;
-                    if (i37 < i33) {
-                        j10 = 1 << i35;
-                        i33 = i37;
-                        i34 = 1;
-                    } else if (i37 == i33) {
-                        j10 |= 1 << i35;
-                        i34++;
+                if (c1137n4.f18636d) {
+                    int i36 = c1137n4.f18634b;
+                    if (i36 < i32) {
+                        j10 = 1 << i34;
+                        i32 = i36;
+                        i33 = 1;
+                    } else if (i36 == i32) {
+                        j10 |= 1 << i34;
+                        i33++;
                     }
                 }
-                i35++;
+                i34++;
                 z14 = z16;
-                iMax = i36;
+                iMax = i35;
             }
-            i13 = iMax;
+            i12 = iMax;
             boolean z17 = z14;
             j |= j10;
-            if (i34 > i32) {
+            if (i33 > i31) {
                 break;
             }
-            int i38 = i33 + 1;
-            int i39 = 0;
-            while (i39 < childCount2) {
-                View childAt2 = getChildAt(i39);
-                C1105n c1105n5 = (C1105n) childAt2.getLayoutParams();
+            int i37 = i32 + 1;
+            int i38 = 0;
+            while (i38 < childCount2) {
+                View childAt2 = getChildAt(i38);
+                C1137n c1137n5 = (C1137n) childAt2.getLayoutParams();
                 boolean z18 = z10;
-                long j11 = 1 << i39;
+                long j11 = 1 << i38;
                 if ((j10 & j11) != 0) {
-                    if (z17 && c1105n5.f18098e) {
+                    if (z17 && c1137n5.f18637e) {
                         r11 = 1;
                         r11 = 1;
-                        if (i32 == 1) {
-                            childAt2.setPadding(i12 + i31, 0, i12, 0);
+                        if (i31 == 1) {
+                            childAt2.setPadding(i11 + i30, 0, i11, 0);
                         }
                     } else {
                         r11 = 1;
                     }
-                    c1105n5.f18095b += r11;
-                    c1105n5.f18099f = r11;
-                    i32--;
-                } else if (c1105n5.f18095b == i38) {
+                    c1137n5.f18634b += r11;
+                    c1137n5.f18638f = r11;
+                    i31--;
+                } else if (c1137n5.f18634b == i37) {
                     j |= j11;
                 }
-                i39++;
+                i38++;
                 z10 = z18;
             }
             z14 = z17;
-            iMax = i13;
+            iMax = i12;
             z15 = true;
         }
-        boolean z19 = !z10 && i22 == 1;
-        if (i32 > 0 && j != 0 && (i32 < i22 - 1 || z19 || iMax2 > 1)) {
+        boolean z19 = !z10 && i21 == 1;
+        if (i31 > 0 && j != 0 && (i31 < i21 - 1 || z19 || iMax2 > 1)) {
             float fBitCount = Long.bitCount(j);
             if (!z19) {
-                if ((j & 1) != 0 && !((C1105n) getChildAt(0).getLayoutParams()).f18098e) {
+                if ((j & 1) != 0 && !((C1137n) getChildAt(0).getLayoutParams()).f18637e) {
                     fBitCount -= 0.5f;
                 }
-                int i40 = childCount2 - 1;
-                if ((j & ((long) (1 << i40))) != 0 && !((C1105n) getChildAt(i40).getLayoutParams()).f18098e) {
+                int i39 = childCount2 - 1;
+                if ((j & ((long) (1 << i39))) != 0 && !((C1137n) getChildAt(i39).getLayoutParams()).f18637e) {
                     fBitCount -= 0.5f;
                 }
             }
-            int i41 = fBitCount > 0.0f ? (int) ((i32 * i31) / fBitCount) : 0;
+            int i40 = fBitCount > 0.0f ? (int) ((i31 * i30) / fBitCount) : 0;
             boolean z20 = z15;
-            for (int i42 = 0; i42 < childCount2; i42++) {
-                if ((j & ((long) (1 << i42))) != 0) {
-                    View childAt3 = getChildAt(i42);
-                    C1105n c1105n6 = (C1105n) childAt3.getLayoutParams();
+            for (int i41 = 0; i41 < childCount2; i41++) {
+                if ((j & ((long) (1 << i41))) != 0) {
+                    View childAt3 = getChildAt(i41);
+                    C1137n c1137n6 = (C1137n) childAt3.getLayoutParams();
                     if (childAt3 instanceof ActionMenuItemView) {
-                        c1105n6.f18096c = i41;
-                        c1105n6.f18099f = true;
-                        if (i42 == 0 && !c1105n6.f18098e) {
-                            ((LinearLayout.LayoutParams) c1105n6).leftMargin = (-i41) / 2;
+                        c1137n6.f18635c = i40;
+                        c1137n6.f18638f = true;
+                        if (i41 == 0 && !c1137n6.f18637e) {
+                            ((LinearLayout.LayoutParams) c1137n6).leftMargin = (-i40) / 2;
                         }
                         z20 = true;
-                    } else if (c1105n6.f18094a) {
-                        c1105n6.f18096c = i41;
-                        c1105n6.f18099f = true;
-                        ((LinearLayout.LayoutParams) c1105n6).rightMargin = (-i41) / 2;
+                    } else if (c1137n6.f18633a) {
+                        c1137n6.f18635c = i40;
+                        c1137n6.f18638f = true;
+                        ((LinearLayout.LayoutParams) c1137n6).rightMargin = (-i40) / 2;
                         z20 = true;
                     } else {
-                        if (i42 != 0) {
-                            ((LinearLayout.LayoutParams) c1105n6).leftMargin = i41 / 2;
+                        if (i41 != 0) {
+                            ((LinearLayout.LayoutParams) c1137n6).leftMargin = i40 / 2;
                         }
-                        if (i42 != childCount2 - 1) {
-                            ((LinearLayout.LayoutParams) c1105n6).rightMargin = i41 / 2;
+                        if (i41 != childCount2 - 1) {
+                            ((LinearLayout.LayoutParams) c1137n6).rightMargin = i40 / 2;
                         }
                     }
                 }
@@ -543,60 +543,60 @@ public class ActionMenuView extends LinearLayoutCompat implements p188n.k, p188n
             z15 = z20;
         }
         if (z15) {
-            for (int i43 = 0; i43 < childCount2; i43++) {
-                View childAt4 = getChildAt(i43);
-                C1105n c1105n7 = (C1105n) childAt4.getLayoutParams();
-                if (c1105n7.f18099f) {
-                    childAt4.measure(View.MeasureSpec.makeMeasureSpec((c1105n7.f18095b * i31) + c1105n7.f18096c, WXVideoFileObject.FILE_SIZE_LIMIT), childMeasureSpec);
+            for (int i42 = 0; i42 < childCount2; i42++) {
+                View childAt4 = getChildAt(i42);
+                C1137n c1137n7 = (C1137n) childAt4.getLayoutParams();
+                if (c1137n7.f18638f) {
+                    childAt4.measure(View.MeasureSpec.makeMeasureSpec((c1137n7.f18634b * i30) + c1137n7.f18635c, WXVideoFileObject.FILE_SIZE_LIMIT), childMeasureSpec);
                 }
             }
         }
-        setMeasuredDimension(i17, mode != 1073741824 ? i13 : i29);
+        setMeasuredDimension(i16, mode != 1073741824 ? i12 : i28);
     }
 
     public void setExpandedActionViewsExclusive(boolean z) {
-        this.f17766t.f18086q = z;
+        this.f18306t.f18625q = z;
     }
 
-    public void setOnMenuItemClickListener(InterfaceC1107o interfaceC1107o) {
-        this.f17761A = interfaceC1107o;
+    public void setOnMenuItemClickListener(InterfaceC1139o interfaceC1139o) {
+        this.f18301A = interfaceC1139o;
     }
 
     public void setOverflowIcon(Drawable drawable) {
         getMenu();
-        C1101l c1101l = this.f17766t;
-        ActionMenuPresenter$OverflowMenuButton actionMenuPresenter$OverflowMenuButton = c1101l.f18080i;
+        C1133l c1133l = this.f18306t;
+        ActionMenuPresenter$OverflowMenuButton actionMenuPresenter$OverflowMenuButton = c1133l.f18619i;
         if (actionMenuPresenter$OverflowMenuButton != null) {
             actionMenuPresenter$OverflowMenuButton.setImageDrawable(drawable);
         } else {
-            c1101l.k = true;
-            c1101l.j = drawable;
+            c1133l.k = true;
+            c1133l.j = drawable;
         }
     }
 
     public void setOverflowReserved(boolean z) {
-        this.f17765s = z;
+        this.f18305s = z;
     }
 
-    public void setPopupTheme(int i10) {
-        if (this.f17764r != i10) {
-            this.f17764r = i10;
-            if (i10 == 0) {
-                this.f17763q = getContext();
+    public void setPopupTheme(int i7) {
+        if (this.f18304r != i7) {
+            this.f18304r = i7;
+            if (i7 == 0) {
+                this.f18303q = getContext();
             } else {
-                this.f17763q = new ContextThemeWrapper(getContext(), i10);
+                this.f18303q = new ContextThemeWrapper(getContext(), i7);
             }
         }
     }
 
-    public void setPresenter(C1101l c1101l) {
-        this.f17766t = c1101l;
-        c1101l.f18079h = this;
-        this.f17762p = c1101l.f18074c;
+    public void setPresenter(C1133l c1133l) {
+        this.f18306t = c1133l;
+        c1133l.f18618h = this;
+        this.f18302p = c1133l.f18613c;
     }
 
     @Override // androidx.appcompat.widget.LinearLayoutCompat, android.view.ViewGroup
     public final ViewGroup.LayoutParams generateLayoutParams(AttributeSet attributeSet) {
-        return new C1105n(getContext(), attributeSet);
+        return new C1137n(getContext(), attributeSet);
     }
 }

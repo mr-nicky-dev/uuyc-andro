@@ -1,46 +1,60 @@
 .class public final Lgf/w;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lef/L0;
+.implements LEe/i;
 
 
 # instance fields
-.field public final a:Lef/m;
+.field public final a:LPe/d;
+
+.field public final b:LEe/i;
 
 
 # direct methods
-.method public constructor <init>(Lef/m;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, Lgf/w;->a:Lef/m;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final a(Lkf/r;I)V
+.method public constructor <init>(LEe/i;LPe/d;)V
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lgf/w;->a:Lef/m;
+    const-string v0, "baseKey"
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1, p2}, Lef/m;->a(Lkf/r;I)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 7
+    .line 8
+    .line 9
+    iput-object p2, p0, Lgf/w;->a:LPe/d;
+
+    .line 10
+    .line 11
+    instance-of p2, p1, Lgf/w;
+
+    .line 12
+    .line 13
+    if-eqz p2, :cond_0
+
+    .line 14
+    .line 15
+    check-cast p1, Lgf/w;
+
+    .line 16
+    .line 17
+    iget-object p1, p1, Lgf/w;->b:LEe/i;
+
+    .line 18
+    .line 19
+    :cond_0
+    iput-object p1, p0, Lgf/w;->b:LEe/i;
+
+    .line 20
+    .line 21
     return-void
 .end method

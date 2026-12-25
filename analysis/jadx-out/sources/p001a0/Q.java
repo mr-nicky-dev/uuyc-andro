@@ -1,28 +1,28 @@
 package p001a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Q {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public float f16708a;
+    public float f17208a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public double f16709b;
+    public double f17209b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public float f16710c;
+    public float f17210c;
 
     public final long a(float f10, float f11, long j) {
         double dSin;
         double dCos;
         double dExp;
         double dExp2;
-        float f12 = f10 - this.f16708a;
+        float f12 = f10 - this.f17208a;
         double d9 = j / 1000.0d;
-        float f13 = this.f16710c;
+        float f13 = this.f17210c;
         double d10 = ((double) f13) * ((double) f13);
-        double d11 = this.f16709b;
+        double d11 = this.f17209b;
         double d12 = ((double) (-f13)) * d11;
         if (f13 <= 1.0f) {
             if (f13 == 1.0f) {
@@ -31,7 +31,7 @@ public final class Q {
                 double d15 = (-d11) * d9;
                 double d16 = (d9 * d14) + d13;
                 dSin = Math.exp(d15) * d16;
-                dExp = Math.exp(d15) * d16 * (-this.f16709b);
+                dExp = Math.exp(d15) * d16 * (-this.f17209b);
                 dExp2 = Math.exp(d15) * d14;
             } else {
                 double d17 = 1;
@@ -43,7 +43,7 @@ public final class Q {
                 dSin = ((Math.sin(d20) * d19) + (Math.cos(d20) * d18)) * Math.exp(d21);
                 dCos = (((Math.cos(d20) * dSqrt * d19) + (Math.sin(d20) * (-dSqrt) * d18)) * Math.exp(d21)) + (d12 * dSin);
             }
-            return (((long) Float.floatToRawIntBits((float) dCos)) & 4294967295L) | (Float.floatToRawIntBits((float) (dSin + ((double) this.f16708a))) << 32);
+            return (((long) Float.floatToRawIntBits((float) dCos)) & 4294967295L) | (Float.floatToRawIntBits((float) (dSin + ((double) this.f17208a))) << 32);
         }
         double dSqrt2 = Math.sqrt(d10 - ((double) 1)) * d11;
         double d22 = d12 + dSqrt2;
@@ -57,6 +57,6 @@ public final class Q {
         dExp = Math.exp(d27) * d26 * d23;
         dExp2 = Math.exp(d28) * d25 * d22;
         dCos = dExp2 + dExp;
-        return (((long) Float.floatToRawIntBits((float) dCos)) & 4294967295L) | (Float.floatToRawIntBits((float) (dSin + ((double) this.f16708a))) << 32);
+        return (((long) Float.floatToRawIntBits((float) dCos)) & 4294967295L) | (Float.floatToRawIntBits((float) (dSin + ((double) this.f17208a))) << 32);
     }
 }

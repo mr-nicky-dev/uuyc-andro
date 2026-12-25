@@ -1,6 +1,6 @@
 .class public final synthetic LT6/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
@@ -89,7 +89,7 @@
 
     .line 25
     .line 26
-    iget-object v3, v2, Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;->w:LCc/e;
+    iget-object v3, v2, Lcom/remote/app/ui/dialog/RecentConnectionsBottomSheetDialog;->w:LEc/e;
 
     .line 27
     .line 28
@@ -97,7 +97,7 @@
 
     .line 29
     .line 30
-    iget-object v4, v3, LCc/e;->b:Landroid/view/View;
+    iget-object v4, v3, LEc/e;->b:Landroid/view/View;
 
     .line 31
     .line 32
@@ -137,7 +137,7 @@
     .line 48
     .line 49
     .line 50
-    iget-object v0, v3, LCc/e;->d:Landroid/view/View;
+    iget-object v0, v3, LEc/e;->d:Landroid/view/View;
 
     .line 51
     .line 52
@@ -153,7 +153,7 @@
     move-result-object v0
 
     .line 58
-    instance-of v3, v0, Lu9/l;
+    instance-of v3, v0, Lv9/l;
 
     .line 59
     .line 60
@@ -164,7 +164,7 @@
     move-object v1, v0
 
     .line 63
-    check-cast v1, Lu9/l;
+    check-cast v1, Lv9/l;
 
     .line 64
     .line 65
@@ -177,7 +177,7 @@
 
     .line 68
     .line 69
-    iget-boolean v2, v1, Lu9/l;->g:Z
+    iget-boolean v2, v1, Lv9/l;->g:Z
 
     .line 70
     .line 71
@@ -185,7 +185,7 @@
 
     .line 72
     .line 73
-    iput-boolean v0, v1, Lu9/l;->g:Z
+    iput-boolean v0, v1, Lv9/l;->g:Z
 
     .line 74
     .line 75
@@ -277,7 +277,7 @@
 
     .line 117
     .line 118
-    invoke-virtual {v2}, Lcom/google/android/material/datepicker/MaterialDatePicker;->w()V
+    invoke-virtual {v2}, Lcom/google/android/material/datepicker/MaterialDatePicker;->v()V
 
     .line 119
     .line 120
@@ -286,7 +286,7 @@
 
     .line 122
     :pswitch_3
-    check-cast v2, Lba/h;
+    check-cast v2, Lda/i;
 
     .line 123
     .line 124
@@ -323,15 +323,15 @@
     .line 139
     .line 140
     .line 141
-    new-instance v1, LB9/i0;
+    new-instance v1, LC9/d0;
 
     .line 142
     .line 143
-    const/16 v3, 0xe
+    const/16 v3, 0x10
 
     .line 144
     .line 145
-    invoke-direct {v1, p1, v2, v0, v3}, LB9/i0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {v1, p1, v2, v0, v3}, LC9/d0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 146
     .line 147
@@ -349,7 +349,7 @@
 
     .line 154
     :cond_5
-    invoke-virtual {v2, p1}, Lba/h;->onClick(Landroid/view/View;)V
+    invoke-virtual {v2, p1}, Lda/i;->onClick(Landroid/view/View;)V
 
     .line 155
     .line 156

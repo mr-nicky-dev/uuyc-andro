@@ -1,18 +1,18 @@
 package com.remote.widget.view;
 
-import K4.a;
-import Oe.k;
+import Ae.g;
+import Qe.k;
 import android.graphics.Matrix;
 import android.graphics.drawable.Drawable;
 import androidx.appcompat.widget.AppCompatImageView;
-import p059de.b;
+import p089fe.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class CropImageView extends AppCompatImageView {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public b f30164d;
+    public b f29382d;
 
     public final void a() {
         Matrix matrix;
@@ -27,7 +27,7 @@ public final class CropImageView extends AppCompatImageView {
         if (intrinsicWidth <= 0 || intrinsicHeight <= 0 || width <= 0 || height <= 0) {
             return;
         }
-        int iOrdinal = this.f30164d.ordinal();
+        int iOrdinal = this.f29382d.ordinal();
         if (iOrdinal == 0) {
             float f10 = width;
             float f11 = intrinsicWidth;
@@ -46,7 +46,7 @@ public final class CropImageView extends AppCompatImageView {
             matrix.postTranslate((f14 - (f15 * fMax2)) / 2.0f, 0.0f);
         } else {
             if (iOrdinal != 2) {
-                throw new a();
+                throw new g();
             }
             float f16 = width;
             float f17 = intrinsicWidth;
@@ -61,20 +61,20 @@ public final class CropImageView extends AppCompatImageView {
     }
 
     public final b getCropScale() {
-        return this.f30164d;
+        return this.f29382d;
     }
 
     public final void setCropScale(b bVar) {
         k.e(bVar, "value");
-        if (this.f30164d != bVar) {
-            this.f30164d = bVar;
+        if (this.f29382d != bVar) {
+            this.f29382d = bVar;
             a();
         }
     }
 
     @Override // android.widget.ImageView
-    public final boolean setFrame(int i10, int i11, int i12, int i13) {
-        boolean frame = super.setFrame(i10, i11, i12, i13);
+    public final boolean setFrame(int i7, int i10, int i11, int i12) {
+        boolean frame = super.setFrame(i7, i10, i11, i12);
         a();
         return frame;
     }

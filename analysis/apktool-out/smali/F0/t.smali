@@ -1,13 +1,13 @@
 .class public abstract LF0/t;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public abstract a(LF0/w;LNe/f;)V
+.method public abstract a(LF0/w;LPe/f;)V
 .end method
 
-.method public abstract b(LF0/w;Lio/sentry/android/core/a;LNe/f;)LX/L;
+.method public abstract b(LF0/w;Lio/sentry/android/core/a;LPe/f;)LX/L;
 .end method
 
 .method public c()V
@@ -43,7 +43,7 @@
     return-object v0
 .end method
 
-.method public abstract j()LCe/i;
+.method public abstract j()LEe/j;
 .end method
 
 .method public abstract k(LF0/w;)V

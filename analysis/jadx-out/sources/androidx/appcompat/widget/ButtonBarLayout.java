@@ -8,36 +8,36 @@ import android.widget.LinearLayout;
 import com.netease.uuremote.R;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ButtonBarLayout extends LinearLayout {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public boolean f17840a;
+    public boolean f18380a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f17841b;
+    public boolean f18381b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f17842c;
+    public int f18382c;
 
     public ButtonBarLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        this.f17842c = -1;
-        int[] iArr = p116i.a.k;
+        this.f18382c = -1;
+        int[] iArr = p119i.a.k;
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr);
-        p306v2.Q.m(this, context, iArr, attributeSet, typedArrayObtainStyledAttributes, 0);
-        this.f17840a = typedArrayObtainStyledAttributes.getBoolean(0, true);
+        p305v2.O.m(this, context, iArr, attributeSet, typedArrayObtainStyledAttributes, 0);
+        this.f18380a = typedArrayObtainStyledAttributes.getBoolean(0, true);
         typedArrayObtainStyledAttributes.recycle();
         if (getOrientation() == 1) {
-            setStacked(this.f17840a);
+            setStacked(this.f18380a);
         }
     }
 
     private void setStacked(boolean z) {
-        if (this.f17841b != z) {
-            if (!z || this.f17840a) {
-                this.f17841b = z;
+        if (this.f18381b != z) {
+            if (!z || this.f18380a) {
+                this.f18381b = z;
                 setOrientation(z ? 1 : 0);
                 setGravity(z ? 8388613 : 80);
                 View viewFindViewById = findViewById(R.id.spacer);
@@ -52,76 +52,76 @@ public class ButtonBarLayout extends LinearLayout {
     }
 
     @Override // android.widget.LinearLayout, android.view.View
-    public final void onMeasure(int i10, int i11) {
+    public final void onMeasure(int i7, int i10) {
         int iMakeMeasureSpec;
         boolean z;
-        int i12;
-        int size = View.MeasureSpec.getSize(i10);
+        int i11;
+        int size = View.MeasureSpec.getSize(i7);
         int paddingBottom = 0;
-        if (this.f17840a) {
-            if (size > this.f17842c && this.f17841b) {
+        if (this.f18380a) {
+            if (size > this.f18382c && this.f18381b) {
                 setStacked(false);
             }
-            this.f17842c = size;
+            this.f18382c = size;
         }
-        if (this.f17841b || View.MeasureSpec.getMode(i10) != 1073741824) {
-            iMakeMeasureSpec = i10;
+        if (this.f18381b || View.MeasureSpec.getMode(i7) != 1073741824) {
+            iMakeMeasureSpec = i7;
             z = false;
         } else {
             iMakeMeasureSpec = View.MeasureSpec.makeMeasureSpec(size, Integer.MIN_VALUE);
             z = true;
         }
-        super.onMeasure(iMakeMeasureSpec, i11);
-        if (this.f17840a && !this.f17841b && (getMeasuredWidthAndState() & (-16777216)) == 16777216) {
+        super.onMeasure(iMakeMeasureSpec, i10);
+        if (this.f18380a && !this.f18381b && (getMeasuredWidthAndState() & (-16777216)) == 16777216) {
             setStacked(true);
             z = true;
         }
         if (z) {
-            super.onMeasure(i10, i11);
+            super.onMeasure(i7, i10);
         }
         int childCount = getChildCount();
-        int i13 = 0;
+        int i12 = 0;
         while (true) {
-            i12 = -1;
-            if (i13 >= childCount) {
-                i13 = -1;
+            i11 = -1;
+            if (i12 >= childCount) {
+                i12 = -1;
                 break;
-            } else if (getChildAt(i13).getVisibility() == 0) {
+            } else if (getChildAt(i12).getVisibility() == 0) {
                 break;
             } else {
-                i13++;
+                i12++;
             }
         }
-        if (i13 >= 0) {
-            View childAt = getChildAt(i13);
+        if (i12 >= 0) {
+            View childAt = getChildAt(i12);
             LinearLayout.LayoutParams layoutParams = (LinearLayout.LayoutParams) childAt.getLayoutParams();
             int measuredHeight = childAt.getMeasuredHeight() + getPaddingTop() + layoutParams.topMargin + layoutParams.bottomMargin;
-            if (this.f17841b) {
+            if (this.f18381b) {
                 int childCount2 = getChildCount();
-                for (int i14 = i13 + 1; i14 < childCount2; i14++) {
-                    if (getChildAt(i14).getVisibility() == 0) {
-                        i12 = i14;
+                for (int i13 = i12 + 1; i13 < childCount2; i13++) {
+                    if (getChildAt(i13).getVisibility() == 0) {
+                        i11 = i13;
                         break;
                     }
                 }
-                paddingBottom = i12 >= 0 ? getChildAt(i12).getPaddingTop() + ((int) (getResources().getDisplayMetrics().density * 16.0f)) + measuredHeight : measuredHeight;
+                paddingBottom = i11 >= 0 ? getChildAt(i11).getPaddingTop() + ((int) (getResources().getDisplayMetrics().density * 16.0f)) + measuredHeight : measuredHeight;
             } else {
                 paddingBottom = getPaddingBottom() + measuredHeight;
             }
         }
-        WeakHashMap weakHashMap = p306v2.Q.f47586a;
+        WeakHashMap weakHashMap = p305v2.O.f47660a;
         if (getMinimumHeight() != paddingBottom) {
             setMinimumHeight(paddingBottom);
-            if (i11 == 0) {
-                super.onMeasure(i10, i11);
+            if (i10 == 0) {
+                super.onMeasure(i7, i10);
             }
         }
     }
 
     public void setAllowStacking(boolean z) {
-        if (this.f17840a != z) {
-            this.f17840a = z;
-            if (!z && this.f17841b) {
+        if (this.f18380a != z) {
+            this.f18380a = z;
+            if (!z && this.f18381b) {
                 setStacked(false);
             }
             requestLayout();

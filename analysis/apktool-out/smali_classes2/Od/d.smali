@@ -1,223 +1,130 @@
-.class public final synthetic LOd/d;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final LOd/d;
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/f;
+.implements LPe/d;
 
 
 # instance fields
-.field public final synthetic a:I
-
 .field public final synthetic b:I
 
-.field public final synthetic c:LNe/a;
+.field public final synthetic c:LT1/l;
 
-.field public final synthetic d:LS0/p;
+.field public final synthetic d:Ljava/util/List;
+
+.field public final synthetic e:Ljava/util/LinkedHashMap;
 
 
 # direct methods
-.method public synthetic constructor <init>(ILNe/a;LS0/p;I)V
+.method public synthetic constructor <init>(LT1/l;Ljava/util/List;Ljava/util/LinkedHashMap;I)V
     .locals 0
 
     .line 1
-    const/4 p4, 0x1
-
-    iput p4, p0, LOd/d;->a:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput p1, p0, LOd/d;->b:I
-
-    iput-object p2, p0, LOd/d;->c:LNe/a;
-
-    iput-object p3, p0, LOd/d;->d:LS0/p;
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(ILS0/p;LNe/a;I)V
-    .locals 0
+    iput p4, p0, LOd/d;->b:I
 
     .line 2
-    const/4 p4, 0x0
-
-    iput p4, p0, LOd/d;->a:I
-
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    iput p1, p0, LOd/d;->b:I
-
-    iput-object p2, p0, LOd/d;->d:LS0/p;
-
-    iput-object p3, p0, LOd/d;->c:LNe/a;
-
-    return-void
-.end method
-
-.method public synthetic constructor <init>(LS0/p;LNe/a;I)V
-    .locals 1
-
     .line 3
-    const/4 v0, 0x2
+    iput-object p1, p0, LOd/d;->c:LT1/l;
 
-    iput v0, p0, LOd/d;->a:I
+    .line 4
+    .line 5
+    iput-object p2, p0, LOd/d;->d:Ljava/util/List;
 
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    .line 6
+    .line 7
+    iput-object p3, p0, LOd/d;->e:Ljava/util/LinkedHashMap;
 
-    iput-object p1, p0, LOd/d;->d:LS0/p;
+    .line 8
+    .line 9
+    const/4 p1, 0x1
 
-    iput-object p2, p0, LOd/d;->c:LNe/a;
+    .line 10
+    invoke-direct {p0, p1}, LQe/l;-><init>(I)V
 
-    iput p3, p0, LOd/d;->b:I
-
+    .line 11
+    .line 12
+    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 3
 
     .line 1
-    iget v0, p0, LOd/d;->a:I
+    iget v0, p0, LOd/d;->b:I
 
     .line 2
     .line 3
-    check-cast p1, LF0/q;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    check-cast p2, Ljava/lang/Integer;
-
     .line 6
-    .line 7
-    packed-switch v0, :pswitch_data_0
+    check-cast p1, Lo1/b0;
 
+    .line 7
     .line 8
+    iget-object v0, p0, LOd/d;->d:Ljava/util/List;
+
     .line 9
     .line 10
-    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
+    iget-object v1, p0, LOd/d;->e:Ljava/util/LinkedHashMap;
 
     .line 11
     .line 12
+    iget-object v2, p0, LOd/d;->c:LT1/l;
+
     .line 13
-    iget p2, p0, LOd/d;->b:I
-
     .line 14
-    .line 15
-    or-int/lit8 p2, p2, 0x1
+    invoke-virtual {v2, p1, v0, v1}, LT1/l;->e(Lo1/b0;Ljava/util/List;Ljava/util/LinkedHashMap;)V
 
+    .line 15
     .line 16
     .line 17
-    invoke-static {p2}, LF0/b;->t(I)I
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 18
     .line 19
+    return-object p1
+
     .line 20
-    move-result p2
+    :pswitch_0
+    check-cast p1, Lo1/b0;
 
     .line 21
-    iget-object v0, p0, LOd/d;->c:LNe/a;
-
     .line 22
+    iget-object v0, p0, LOd/d;->d:Ljava/util/List;
+
     .line 23
-    iget-object v1, p0, LOd/d;->d:LS0/p;
-
     .line 24
-    .line 25
-    invoke-static {p2, p1, v0, v1}, Ls9/F0;->k(ILF0/q;LNe/a;LS0/p;)V
+    iget-object v1, p0, LOd/d;->e:Ljava/util/LinkedHashMap;
 
+    .line 25
     .line 26
+    iget-object v2, p0, LOd/d;->c:LT1/l;
+
     .line 27
     .line 28
-    :goto_0
-    sget-object p1, Lye/A;->a:Lye/A;
+    invoke-virtual {v2, p1, v0, v1}, LT1/l;->e(Lo1/b0;Ljava/util/List;Ljava/util/LinkedHashMap;)V
 
     .line 29
     .line 30
-    return-object p1
-
     .line 31
-    :pswitch_0
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 32
     .line 33
+    return-object p1
+
     .line 34
-    const/16 p2, 0x181
+    nop
 
     .line 35
-    .line 36
-    invoke-static {p2}, LF0/b;->t(I)I
-
-    .line 37
-    .line 38
-    .line 39
-    move-result p2
-
-    .line 40
-    iget v0, p0, LOd/d;->b:I
-
-    .line 41
-    .line 42
-    iget-object v1, p0, LOd/d;->c:LNe/a;
-
-    .line 43
-    .line 44
-    iget-object v2, p0, LOd/d;->d:LS0/p;
-
-    .line 45
-    .line 46
-    invoke-static {v0, p2, p1, v1, v2}, Ls9/F0;->z0(IILF0/q;LNe/a;LS0/p;)V
-
-    .line 47
-    .line 48
-    .line 49
-    goto :goto_0
-
-    .line 50
-    :pswitch_1
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 51
-    .line 52
-    .line 53
-    const/16 p2, 0x31
-
-    .line 54
-    .line 55
-    invoke-static {p2}, LF0/b;->t(I)I
-
-    .line 56
-    .line 57
-    .line 58
-    move-result p2
-
-    .line 59
-    iget v0, p0, LOd/d;->b:I
-
-    .line 60
-    .line 61
-    iget-object v1, p0, LOd/d;->c:LNe/a;
-
-    .line 62
-    .line 63
-    iget-object v2, p0, LOd/d;->d:LS0/p;
-
-    .line 64
-    .line 65
-    invoke-static {v0, p2, p1, v1, v2}, La/a;->c(IILF0/q;LNe/a;LS0/p;)V
-
-    .line 66
-    .line 67
-    .line 68
-    goto :goto_0
-
-    .line 69
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

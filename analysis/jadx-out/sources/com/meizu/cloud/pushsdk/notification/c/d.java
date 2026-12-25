@@ -8,17 +8,17 @@ import com.meizu.cloud.pushinternal.DebugLogger;
 public class d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static d f27059a;
+    private static d f26288a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private AssetManager f27060b;
+    private AssetManager f26289b;
 
     private d(Context context) {
         b(context);
     }
 
     private void b(Context context) {
-        this.f27060b = context.getAssets();
+        this.f26289b = context.getAssets();
     }
 
     public int a(Context context, String str, String str2) {
@@ -27,9 +27,9 @@ public class d {
     }
 
     public static d a(Context context) {
-        if (f27059a == null) {
-            f27059a = new d(context);
+        if (f26288a == null) {
+            f26288a = new d(context);
         }
-        return f27059a;
+        return f26288a;
     }
 }

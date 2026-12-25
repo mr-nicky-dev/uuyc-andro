@@ -29,8 +29,8 @@ public class WXMiniProgramObject implements WXMediaMessage.IMediaObject {
         } else if (d.b(this.userName)) {
             str = "userName is null";
         } else {
-            int i10 = this.miniprogramType;
-            if (i10 >= 0 && i10 <= 2) {
+            int i7 = this.miniprogramType;
+            if (i7 >= 0 && i7 <= 2) {
                 return true;
             }
             str = "miniprogram type should between MINIPTOGRAM_TYPE_RELEASE and MINIPROGRAM_TYPE_PREVIEW";

@@ -9,18 +9,18 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class b implements IPerfProcessor {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    protected Context f30925a;
+    protected Context f30142a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private HashMap<String, HashMap<String, com.xiaomi.clientreport.data.a>> f21a;
 
     public b(Context context) {
-        this.f30925a = context;
+        this.f30142a = context;
     }
 
     private String c(com.xiaomi.clientreport.data.a aVar) {
@@ -28,9 +28,9 @@ public class b implements IPerfProcessor {
         if (TextUtils.isEmpty(strB)) {
             return null;
         }
-        for (int i10 = 0; i10 < 20; i10++) {
-            String str = strB + i10;
-            if (ca.m321a(this.f30925a, str)) {
+        for (int i7 = 0; i7 < 20; i7++) {
+            String str = strB + i7;
+            if (ca.m320a(this.f30142a, str)) {
                 return str;
             }
         }
@@ -39,14 +39,14 @@ public class b implements IPerfProcessor {
 
     @Override // com.xiaomi.clientreport.processor.c
     public void a() throws Throwable {
-        ca.a(this.f30925a, "perf", "perfUploading");
-        File[] fileArrM322a = ca.m322a(this.f30925a, "perfUploading");
-        if (fileArrM322a == null || fileArrM322a.length <= 0) {
+        ca.a(this.f30142a, "perf", "perfUploading");
+        File[] fileArrM321a = ca.m321a(this.f30142a, "perfUploading");
+        if (fileArrM321a == null || fileArrM321a.length <= 0) {
             return;
         }
-        for (File file : fileArrM322a) {
+        for (File file : fileArrM321a) {
             if (file != null) {
-                List<String> listA = e.a(this.f30925a, file.getAbsolutePath());
+                List<String> listA = e.a(this.f30142a, file.getAbsolutePath());
                 file.delete();
                 a(listA);
             }
@@ -79,7 +79,7 @@ public class b implements IPerfProcessor {
     }
 
     public void a(List<String> list) {
-        ca.a(this.f30925a, list);
+        ca.a(this.f30142a, list);
     }
 
     public void a(com.xiaomi.clientreport.data.a[] aVarArr) {
@@ -92,14 +92,14 @@ public class b implements IPerfProcessor {
 
     private String b(com.xiaomi.clientreport.data.a aVar) {
         String str;
-        int i10 = aVar.production;
+        int i7 = aVar.production;
         String str2 = aVar.clientInterfaceId;
-        if (i10 > 0 && !TextUtils.isEmpty(str2)) {
-            str = String.valueOf(i10) + "#" + str2;
+        if (i7 > 0 && !TextUtils.isEmpty(str2)) {
+            str = String.valueOf(i7) + "#" + str2;
         } else {
             str = "";
         }
-        File file = new File(this.f30925a.getFilesDir(), "perf");
+        File file = new File(this.f30142a.getFilesDir(), "perf");
         if (!file.exists()) {
             file.mkdirs();
         }
@@ -108,7 +108,7 @@ public class b implements IPerfProcessor {
 
     @Override // com.xiaomi.clientreport.processor.d
     /* JADX INFO: renamed from: a */
-    public void mo177a(com.xiaomi.clientreport.data.a aVar) {
+    public void mo176a(com.xiaomi.clientreport.data.a aVar) {
         if ((aVar instanceof PerfClientReport) && this.f21a != null) {
             PerfClientReport perfClientReport = (PerfClientReport) aVar;
             String strA = a((com.xiaomi.clientreport.data.a) perfClientReport);

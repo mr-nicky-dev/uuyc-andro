@@ -1,67 +1,68 @@
 package com.netease.download.network;
 
-import B.C0110d;
+import B.C0079d;
 import I7.g;
 import J4.l;
+import U7.b;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 import android.net.NetworkInfo;
 import com.sensorsdata.analytics.android.sdk.aop.push.PushAutoTrackHelper;
-import p020b5.b;
+import og.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ConnectionChangeReceiver extends BroadcastReceiver {
     @Override // android.content.BroadcastReceiver
     public final void onReceive(Context context, Intent intent) {
-        int i10;
+        int i7;
         PushAutoTrackHelper.onBroadcastReceiver(this, context, intent);
         if (intent == null || !"android.net.conn.CONNECTIVITY_CHANGE".equals(intent.getAction())) {
             return;
         }
         try {
-            NetworkInfo networkInfoZ = b.z(context);
-            boolean z = networkInfoZ != null && networkInfoZ.isConnected();
-            U7.b.l("网络是否连接=" + z);
+            NetworkInfo networkInfoB = c.B(context);
+            boolean z = networkInfoB != null && networkInfoB.isConnected();
+            b.l("网络是否连接=" + z);
             if (!z) {
                 N7.b.c();
-                N7.b.a().g(12, "__DOWNLOAD_NETWORK_LOST__", "__DOWNLOAD_NETWORK_LOST__", "".getBytes(), "0", C0110d.L().M().f7576x, C0110d.L().M().z);
-                C0110d.L().M().f7534Y = 1;
+                N7.b.a().g(12, "__DOWNLOAD_NETWORK_LOST__", "__DOWNLOAD_NETWORK_LOST__", "".getBytes(), "0", C0079d.L().M().f7809x, C0079d.L().M().z);
+                C0079d.L().M().f7767Y = 1;
             }
-            NetworkInfo networkInfoZ2 = b.z(context);
-            if (networkInfoZ2 != null && networkInfoZ2.isConnected() && networkInfoZ2.getType() == 1) {
-                U7.b.l("连接的是WIFI网络");
-                i10 = 1;
+            NetworkInfo networkInfoB2 = c.B(context);
+            if (networkInfoB2 != null && networkInfoB2.isConnected() && networkInfoB2.getType() == 1) {
+                b.l("连接的是WIFI网络");
+                i7 = 1;
             } else {
-                NetworkInfo networkInfoZ3 = b.z(context);
-                if (networkInfoZ3 != null && networkInfoZ3.isConnected() && networkInfoZ3.getType() == 0) {
-                    U7.b.l("连接的是移动网络");
-                    i10 = 2;
+                NetworkInfo networkInfoB3 = c.B(context);
+                if (networkInfoB3 != null && networkInfoB3.isConnected() && networkInfoB3.getType() == 0) {
+                    b.l("连接的是移动网络");
+                    i7 = 2;
                 } else {
-                    i10 = 0;
+                    i7 = 0;
                 }
             }
-            U7.b.l("sPreValidStatus=" + b.f20505d + ", isNowConnected=" + z);
-            if (b.f20505d != 0 && !z) {
-                U7.b.l("没有网络连接,停止掉所有任务");
-                l.c().f7910b = 13;
-                C0110d.L().M().R(0);
-                g.H();
+            b.l("sPreValidStatus=" + c.f43362a + ", isNowConnected=" + z);
+            if (c.f43362a != 0 && !z) {
+                b.l("没有网络连接,停止掉所有任务");
+                l.b().f8208b = 13;
+                C0079d.L().M().R(0);
+                g.x();
             }
-            if (b.f20505d == 0 && z) {
-                U7.b.l("有网络连接，重新启动所有任务");
-                l.c().f7910b = 0;
+            if (c.f43362a == 0 && z) {
+                b.l("有网络连接，重新启动所有任务");
+                l.b().f8208b = 0;
             }
-            int i11 = b.f20505d;
-            if (i11 != 0 && i10 != i11) {
-                U7.b.l("网络状态发生了改变，原来是" + b.f20505d + ", 现在是" + i10);
-                C0110d.L().M().f7535Z = 1;
+            int i10 = c.f43362a;
+            if (i10 != 0 && i7 != i10) {
+                b.l("网络状态发生了改变，原来是" + c.f43362a + ", 现在是" + i7);
+                C0079d.L().M().f7768Z = 1;
                 K7.b.a().sendEmptyMessage(10);
             }
-            b.f20505d = i10;
+            c.f43362a = i7;
         } catch (Exception e5) {
-            U7.b.t("NetworkStatus [change] Exception=" + e5.toString());
+            b.t("NetworkStatus [change] Exception=" + e5.toString());
             e5.printStackTrace();
         }
     }

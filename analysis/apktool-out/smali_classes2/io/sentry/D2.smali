@@ -1,6 +1,6 @@
 .class public final Lio/sentry/D2;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/A0;
@@ -79,11 +79,11 @@
     .line 5
     new-instance v0, Lio/sentry/util/d;
 
-    new-instance v1, LB1/T;
+    new-instance v1, LB1/S;
 
     const/16 v2, 0x1d
 
-    invoke-direct {v1, v2}, LB1/T;-><init>(I)V
+    invoke-direct {v1, v2}, LB1/S;-><init>(I)V
 
     invoke-direct {v0, v1}, Lio/sentry/util/d;-><init>(Lio/sentry/util/c;)V
 
@@ -262,11 +262,11 @@
 
     .line 8
     .line 9
-    check-cast p1, LA0/w;
+    check-cast p1, Lt8/a;
 
     .line 10
     .line 11
-    invoke-virtual {p1, p2}, LA0/w;->q(Ljava/lang/String;)LA0/w;
+    invoke-virtual {p1, p2}, Lt8/a;->z(Ljava/lang/String;)Lt8/a;
 
     .line 12
     .line 13

@@ -1,6 +1,6 @@
 .class public Lcom/sensorsdata/analytics/android/sdk/util/AppInfoUtils;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -317,7 +317,7 @@
 
     .line 6
     .line 7
-    invoke-static {}, Lc;->m()Ljava/lang/String;
+    invoke-static {}, Lj4/a;->o()Ljava/lang/String;
 
     .line 8
     .line 9
@@ -484,7 +484,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-static {v2, v1}, LF/h;->h(Ljava/io/FileInputStream;Ljava/lang/String;)Ljava/io/FileInputStream;
+    invoke-static {v2, v1}, LU3/f;->j(Ljava/io/FileInputStream;Ljava/lang/String;)Ljava/io/FileInputStream;
 
     .line 10
     .line 11

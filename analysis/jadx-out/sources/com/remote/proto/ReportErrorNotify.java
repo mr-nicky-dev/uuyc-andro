@@ -1,38 +1,38 @@
 package com.remote.proto;
 
-import p012ac.k;
-import p027bc.S5;
-import p027bc.U3;
+import p044cc.k;
+import p057dc.S5;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class ReportErrorNotify extends k {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f29681c;
+    public int f28895c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public String f29682d;
+    public String f28896d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f29683e;
+    public int f28897e;
 
-    public /* synthetic */ ReportErrorNotify(int i10) {
+    public /* synthetic */ ReportErrorNotify(int i7) {
         this();
     }
 
-    @Override // p012ac.k
+    @Override // p044cc.k
     public void a(U3 u10) {
         super.a(u10);
-        S5 s10 = u10.f21093o;
+        S5 s10 = u10.f32317o;
         if (s10 != null) {
-            this.f29681c = s10.f21024e;
-            this.f29682d = s10.f21025f;
-            this.f29683e = s10.f21023d.f20991a;
+            this.f28895c = s10.f32248e;
+            this.f28896d = s10.f32249f;
+            this.f28897e = s10.f32247d.f32215a;
         }
     }
 
     private ReportErrorNotify() {
-        this.f29683e = -1;
+        this.f28897e = -1;
     }
 }

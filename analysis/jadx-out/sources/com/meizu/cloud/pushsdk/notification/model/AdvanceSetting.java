@@ -5,9 +5,9 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.text.TextUtils;
 import com.meizu.cloud.pushinternal.DebugLogger;
+import com.meizu.cloud.pushsdk.handler.e;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class AdvanceSetting implements Parcelable {
@@ -22,8 +22,8 @@ public class AdvanceSetting implements Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public AdvanceSetting[] newArray(int i10) {
-            return new AdvanceSetting[i10];
+        public AdvanceSetting[] newArray(int i7) {
+            return new AdvanceSetting[i7];
         }
     };
     public static final String HEAD_UP_NOTIFICATION = "hn";
@@ -49,7 +49,7 @@ public class AdvanceSetting implements Parcelable {
             try {
                 jSONObject = new JSONObject(str);
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse json string error "), TAG);
+                e.v(e5, new StringBuilder("parse json string error "), TAG);
                 jSONObject = null;
             }
         }
@@ -85,8 +85,8 @@ public class AdvanceSetting implements Parcelable {
         this.headUpNotification = z;
     }
 
-    public void setNetWorkType(int i10) {
-        this.netWorkType = i10;
+    public void setNetWorkType(int i7) {
+        this.netWorkType = i7;
     }
 
     public void setNotifyType(NotifyType notifyType) {
@@ -105,9 +105,9 @@ public class AdvanceSetting implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         parcel.writeInt(this.netWorkType);
-        parcel.writeParcelable(this.notifyType, i10);
+        parcel.writeParcelable(this.notifyType, i7);
         parcel.writeByte(this.clearNotification ? (byte) 1 : (byte) 0);
         parcel.writeByte(this.headUpNotification ? (byte) 1 : (byte) 0);
     }
@@ -140,7 +140,7 @@ public class AdvanceSetting implements Parcelable {
                 }
                 return advanceSetting;
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse json obj error "), TAG);
+                e.v(e5, new StringBuilder("parse json obj error "), TAG);
                 return advanceSetting;
             }
         }

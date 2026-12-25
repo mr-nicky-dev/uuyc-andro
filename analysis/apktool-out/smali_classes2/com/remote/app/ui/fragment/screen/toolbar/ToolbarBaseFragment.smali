@@ -1,14 +1,14 @@
 .class public Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;
 .super Lcom/remote/provider/BlinkFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final synthetic i:[LVe/e;
+.field public static final synthetic i:[LXe/e;
 
 
 # instance fields
-.field public final g:LI7/g;
+.field public final g:Lio/sentry/internal/debugmeta/c;
 
 .field public final h:Ljava/lang/Object;
 
@@ -18,7 +18,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, LOe/p;
+    new-instance v0, LQe/p;
 
     .line 2
     .line 3
@@ -37,12 +37,12 @@
     const/4 v4, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LOe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2, v3, v4}, LQe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v1, LOe/w;->a:LOe/x;
+    sget-object v1, LQe/w;->a:LQe/x;
 
     .line 14
     .line 15
@@ -54,7 +54,7 @@
     const/4 v1, 0x1
 
     .line 19
-    new-array v1, v1, [LVe/e;
+    new-array v1, v1, [LXe/e;
 
     .line 20
     .line 21
@@ -62,7 +62,7 @@
 
     .line 22
     .line 23
-    sput-object v1, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->i:[LVe/e;
+    sput-object v1, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->i:[LXe/e;
 
     .line 24
     .line 25
@@ -78,11 +78,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, LD9/d2;->i:LD9/d2;
+    sget-object v0, LE9/a2;->i:LE9/a2;
 
     .line 5
     .line 6
-    invoke-static {p0, v0}, Lp4/g;->i(Landroidx/fragment/app/Fragment;LNe/d;)LI7/g;
+    invoke-static {p0, v0}, LE/e;->m(Landroidx/fragment/app/Fragment;LPe/d;)Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
@@ -90,41 +90,41 @@
     move-result-object v0
 
     .line 10
-    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->g:LI7/g;
+    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->g:Lio/sentry/internal/debugmeta/c;
 
     .line 11
     .line 12
-    new-instance v0, LB9/H;
+    new-instance v0, LA9/c;
 
     .line 13
     .line 14
-    const/16 v1, 0x17
+    const/16 v1, 0x18
 
     .line 15
     .line 16
-    invoke-direct {v0, v1, p0}, LB9/H;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LA9/c;-><init>(ILjava/lang/Object;)V
 
     .line 17
     .line 18
     .line 19
-    sget-object v1, Lye/i;->c:Lye/i;
+    sget-object v1, LAe/j;->c:LAe/j;
 
     .line 20
     .line 21
-    new-instance v2, LD9/k0;
+    new-instance v2, LE9/c0;
 
     .line 22
     .line 23
-    const/16 v3, 0x12
+    const/16 v3, 0x13
 
     .line 24
     .line 25
-    invoke-direct {v2, v3, p0, v0}, LD9/k0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, p0, v0}, LE9/c0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 26
     .line 27
     .line 28
-    invoke-static {v1, v2}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v1, v2}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 29
     .line 30
@@ -141,7 +141,7 @@
 
 
 # virtual methods
-.method public m()Z
+.method public l()Z
     .locals 1
 
     .line 1
@@ -149,6 +149,40 @@
 
     .line 2
     return v0
+.end method
+
+.method public final n()LO8/C;
+    .locals 2
+
+    .line 1
+    sget-object v0, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->i:[LXe/e;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    aget-object v0, v0, v1
+
+    .line 5
+    .line 6
+    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->g:Lio/sentry/internal/debugmeta/c;
+
+    .line 7
+    .line 8
+    invoke-virtual {v1, p0, v0}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    check-cast v0, LO8/C;
+
+    .line 13
+    .line 14
+    return-object v0
 .end method
 
 .method public final onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
@@ -159,12 +193,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->q()LO8/C;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->n()LO8/C;
 
     .line 7
     .line 8
@@ -180,7 +214,7 @@
 
     .line 13
     .line 14
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -196,7 +230,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -206,7 +240,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->q()LO8/C;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->n()LO8/C;
 
     .line 10
     .line 11
@@ -226,7 +260,7 @@
 
     .line 18
     .line 19
-    invoke-static {p2, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 20
     .line 21
@@ -239,18 +273,18 @@
     move-result-object p2
 
     .line 26
-    new-instance v0, LA9/l;
+    new-instance v0, LCa/i;
 
     .line 27
     .line 28
-    const/16 v1, 0x1c
+    const/16 v1, 0x17
 
     .line 29
     .line 30
     const/4 v2, 0x0
 
     .line 31
-    invoke-direct {v0, p0, v2, v1}, LA9/l;-><init>(Ljava/lang/Object;LCe/d;I)V
+    invoke-direct {v0, p0, v2, v1}, LCa/i;-><init>(Ljava/lang/Object;LEe/e;I)V
 
     .line 32
     .line 33
@@ -258,7 +292,7 @@
     const/4 v1, 0x3
 
     .line 35
-    invoke-static {p2, v2, v2, v0, v1}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {p2, v2, v2, v0, v1}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 36
     .line 37
@@ -271,25 +305,25 @@
 
     .line 41
     .line 42
-    invoke-static {p2, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 43
     .line 44
     .line 45
-    new-instance v0, LA0/E;
+    new-instance v0, LA0/D;
 
     .line 46
     .line 47
-    const/16 v1, 0xf
+    const/16 v1, 0x13
 
     .line 48
     .line 49
-    invoke-direct {v0, v1, p0}, LA0/E;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LA0/D;-><init>(ILjava/lang/Object;)V
 
     .line 50
     .line 51
     .line 52
-    invoke-static {p2, v0}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p2, v0}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 53
     .line 54
@@ -298,20 +332,20 @@
 
     .line 56
     .line 57
-    new-instance p2, LC0/O;
+    new-instance p2, LDa/a;
 
     .line 58
     .line 59
-    const/16 v0, 0x8
+    const/16 v0, 0x9
 
     .line 60
     .line 61
-    invoke-direct {p2, v0}, LC0/O;-><init>(I)V
+    invoke-direct {p2, v0}, LDa/a;-><init>(I)V
 
     .line 62
     .line 63
     .line 64
-    invoke-static {p1, p2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p1, p2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 65
     .line 66
@@ -319,41 +353,7 @@
     return-void
 .end method
 
-.method public final q()LO8/C;
-    .locals 2
-
-    .line 1
-    sget-object v0, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->i:[LVe/e;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    aget-object v0, v0, v1
-
-    .line 5
-    .line 6
-    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->g:LI7/g;
-
-    .line 7
-    .line 8
-    invoke-virtual {v1, p0, v0}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v0
-
-    .line 12
-    check-cast v0, LO8/C;
-
-    .line 13
-    .line 14
-    return-object v0
-.end method
-
-.method public final r()Z
+.method public final p()Z
     .locals 1
 
     .line 1
@@ -361,7 +361,7 @@
 
     .line 2
     .line 3
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -369,15 +369,15 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LX9/Z;
+    check-cast v0, LZ9/Z;
 
     .line 8
     .line 9
-    iget-object v0, v0, LX9/Z;->O:Lhf/Z;
+    iget-object v0, v0, LZ9/Z;->O:Lkf/Z;
 
     .line 10
     .line 11
-    invoke-virtual {v0}, Lhf/Z;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, Lkf/Z;->getValue()Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -400,11 +400,11 @@
     return v0
 .end method
 
-.method public t(Z)V
+.method public q(Z)V
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->q()LO8/C;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->n()LO8/C;
 
     .line 2
     .line 3
@@ -421,7 +421,7 @@
     .line 8
     .line 9
     .line 10
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->q()LO8/C;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->n()LO8/C;
 
     .line 11
     .line 12
@@ -437,16 +437,16 @@
 
     .line 17
     .line 18
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 19
     .line 20
     .line 21
-    new-instance v1, LD9/e2;
+    new-instance v1, LE9/b2;
 
     .line 22
     .line 23
-    invoke-direct {v1, p0, p1}, LD9/e2;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;Z)V
+    invoke-direct {v1, p0, p1}, LE9/b2;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;Z)V
 
     .line 24
     .line 25
@@ -459,11 +459,11 @@
     return-void
 .end method
 
-.method public u()I
+.method public s()I
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->q()LO8/C;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->n()LO8/C;
 
     .line 2
     .line 3
@@ -486,7 +486,7 @@
     int-to-float v0, v0
 
     .line 12
-    invoke-virtual {p0}, Lcom/remote/provider/BlinkFragment;->k()Z
+    invoke-virtual {p0}, Lcom/remote/provider/BlinkFragment;->j()Z
 
     .line 13
     .line 14
@@ -522,7 +522,7 @@
     return v0
 .end method
 
-.method public final v(Landroid/view/ViewGroup;)V
+.method public final t(Landroid/view/ViewGroup;)V
     .locals 1
 
     .line 1
@@ -530,17 +530,17 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-static {p1}, Lba/n;->t(Landroid/view/View;)V
+    invoke-static {p1}, Lda/o;->t(Landroid/view/View;)V
 
     .line 7
     .line 8
     .line 9
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->q()LO8/C;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->n()LO8/C;
 
     .line 10
     .line 11
@@ -557,7 +557,7 @@
     .line 16
     .line 17
     .line 18
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->q()LO8/C;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->n()LO8/C;
 
     .line 19
     .line 20

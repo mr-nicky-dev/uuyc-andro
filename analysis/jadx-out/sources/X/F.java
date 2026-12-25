@@ -5,89 +5,89 @@ import java.util.Collection;
 import java.util.Map;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class F extends C0909t implements Pe.e {
+public final class F extends C0937t implements Re.e {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final K f15030e;
+    public final K f15289e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public C0911v f15031f;
+    public C0939v f15290f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public C0911v f15032g;
+    public C0939v f15291g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public N f15033h;
+    public N f15292h;
 
     public F(K k) {
         super(k);
-        this.f15030e = k;
+        this.f15289e = k;
     }
 
-    @Override // X.C0909t
+    @Override // X.C0937t
     public final Set a() {
-        C0911v c0911v = this.f15031f;
-        if (c0911v != null) {
-            return c0911v;
+        C0939v c0939v = this.f15290f;
+        if (c0939v != null) {
+            return c0939v;
         }
-        C0911v c0911v2 = new C0911v(this.f15030e, 0);
-        this.f15031f = c0911v2;
-        return c0911v2;
+        C0939v c0939v2 = new C0939v(this.f15289e, 0);
+        this.f15290f = c0939v2;
+        return c0939v2;
     }
 
-    @Override // X.C0909t
+    @Override // X.C0937t
     public final Set b() {
-        C0911v c0911v = this.f15032g;
-        if (c0911v != null) {
-            return c0911v;
+        C0939v c0939v = this.f15291g;
+        if (c0939v != null) {
+            return c0939v;
         }
-        C0911v c0911v2 = new C0911v(this.f15030e, 1);
-        this.f15032g = c0911v2;
-        return c0911v2;
+        C0939v c0939v2 = new C0939v(this.f15289e, 1);
+        this.f15291g = c0939v2;
+        return c0939v2;
     }
 
-    @Override // X.C0909t
+    @Override // X.C0937t
     public final Collection c() {
-        N n4 = this.f15033h;
+        N n4 = this.f15292h;
         if (n4 != null) {
             return n4;
         }
-        N n10 = new N(this.f15030e);
-        this.f15033h = n10;
+        N n10 = new N(this.f15289e);
+        this.f15292h = n10;
         return n10;
     }
 
-    @Override // X.C0909t, java.util.Map
+    @Override // X.C0937t, java.util.Map
     public final void clear() {
-        this.f15030e.a();
+        this.f15289e.a();
     }
 
-    @Override // X.C0909t, java.util.Map
+    @Override // X.C0937t, java.util.Map
     public final Object put(Object obj, Object obj2) {
-        K k = this.f15030e;
+        K k = this.f15289e;
         int iF = k.f(obj);
         if (iF < 0) {
             iF = ~iF;
         }
-        Object[] objArr = k.f15055c;
+        Object[] objArr = k.f15314c;
         Object obj3 = objArr[iF];
-        k.f15054b[iF] = obj;
+        k.f15313b[iF] = obj;
         objArr[iF] = obj2;
         return obj3;
     }
 
-    @Override // X.C0909t, java.util.Map
+    @Override // X.C0937t, java.util.Map
     public final void putAll(Map map) {
-        Oe.k.e(map, RemoteMessageConst.FROM);
+        Qe.k.e(map, RemoteMessageConst.FROM);
         for (Map.Entry entry : map.entrySet()) {
-            this.f15030e.m(entry.getKey(), entry.getValue());
+            this.f15289e.m(entry.getKey(), entry.getValue());
         }
     }
 
-    @Override // X.C0909t, java.util.Map
+    @Override // X.C0937t, java.util.Map
     public final Object remove(Object obj) {
-        return this.f15030e.k(obj);
+        return this.f15289e.k(obj);
     }
 }

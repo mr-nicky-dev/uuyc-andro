@@ -3,7 +3,7 @@ package com.hihonor.push.framework.aidl.entity;
 import com.hihonor.push.framework.aidl.IMessageEntity;
 import com.hihonor.push.framework.aidl.annotation.Packed;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ResponseHeader implements IMessageEntity {
 
@@ -25,16 +25,16 @@ public class ResponseHeader implements IMessageEntity {
         return this.statusMessage;
     }
 
-    public void setStatusCode(int i10) {
-        this.statusCode = i10;
+    public void setStatusCode(int i7) {
+        this.statusCode = i7;
     }
 
     public void setStatusMessage(String str) {
         this.statusMessage = str;
     }
 
-    public ResponseHeader(int i10, String str) {
-        this.statusCode = i10;
+    public ResponseHeader(int i7, String str) {
+        this.statusCode = i7;
         this.statusMessage = str;
     }
 }

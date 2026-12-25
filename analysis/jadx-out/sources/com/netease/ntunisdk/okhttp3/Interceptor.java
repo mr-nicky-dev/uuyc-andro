@@ -21,11 +21,11 @@ public interface Interceptor {
 
         Request request();
 
-        Chain withConnectTimeout(int i10, TimeUnit timeUnit);
+        Chain withConnectTimeout(int i7, TimeUnit timeUnit);
 
-        Chain withReadTimeout(int i10, TimeUnit timeUnit);
+        Chain withReadTimeout(int i7, TimeUnit timeUnit);
 
-        Chain withWriteTimeout(int i10, TimeUnit timeUnit);
+        Chain withWriteTimeout(int i7, TimeUnit timeUnit);
 
         int writeTimeoutMillis();
     }

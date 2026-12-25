@@ -29,73 +29,73 @@ import org.json.JSONObject;
 public class b {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private int f25314c;
+    private int f24547c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private int f25315d;
+    private int f24548d;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private int f25317f;
+    private int f24550f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private int f25318g;
+    private int f24551g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private StatusBarNotification f25319h;
+    private StatusBarNotification f24552h;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f25312a = 3;
+    private int f24545a = 3;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private List<NotificationSortMessage> f25313b = new ArrayList();
+    private List<NotificationSortMessage> f24546b = new ArrayList();
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private List<String> f25316e = new ArrayList();
+    private List<String> f24549e = new ArrayList();
 
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private static final b f25320a = new b();
+        private static final b f24553a = new b();
 
         private a() {
         }
     }
 
-    private int a(List<NotificationSortMessage> list, int i10) {
+    private int a(List<NotificationSortMessage> list, int i7) {
         int size = list == null ? 0 : list.size();
-        if (i10 <= 0 || size == 0) {
+        if (i7 <= 0 || size == 0) {
+            return i7;
+        }
+        if (size < i7) {
+            int i10 = i7 - size;
+            list.clear();
             return i10;
         }
-        if (size < i10) {
-            int i11 = i10 - size;
-            list.clear();
-            return i11;
-        }
-        for (int i12 = 0; i12 < i10; i12++) {
-            list.remove((size - 1) - i12);
+        for (int i11 = 0; i11 < i7; i11++) {
+            list.remove((size - 1) - i11);
         }
         return 0;
     }
 
     private void b() {
-        this.f25317f = 0;
-        this.f25318g = 0;
-        this.f25314c = 0;
-        this.f25315d = 0;
-        this.f25313b.clear();
-        this.f25316e.clear();
-        this.f25319h = null;
+        this.f24550f = 0;
+        this.f24551g = 0;
+        this.f24547c = 0;
+        this.f24548d = 0;
+        this.f24546b.clear();
+        this.f24549e.clear();
+        this.f24552h = null;
     }
 
     public static b a() {
-        return a.f25320a;
+        return a.f24553a;
     }
 
-    private void b(int i10) {
-        if (i10 == -1) {
-            this.f25318g++;
-        } else if (i10 == 1) {
-            this.f25317f++;
+    private void b(int i7) {
+        if (i7 == -1) {
+            this.f24551g++;
+        } else if (i7 == 1) {
+            this.f24550f++;
         }
     }
 
@@ -103,10 +103,10 @@ public class b {
         DataMessage dataMessage = new DataMessage(context.getPackageName(), notificationSortMessage.getMessageId());
         try {
             JSONObject jSONObject = new JSONObject();
-            jSONObject.put(d.b.f25303a, "false");
+            jSONObject.put(d.b.f24536a, "false");
             String statisticData = notificationSortMessage.getStatisticData();
             if (!TextUtils.isEmpty(statisticData)) {
-                jSONObject.put(d.b.f25304b, statisticData);
+                jSONObject.put(d.b.f24537b, statisticData);
             }
             dataMessage.setStatisticsExtra(jSONObject.toString());
         } catch (JSONException unused) {
@@ -114,21 +114,21 @@ public class b {
         return dataMessage;
     }
 
-    private void a(int i10) {
-        if (i10 == 7) {
-            this.f25314c++;
-        } else if (i10 == 5) {
-            this.f25315d++;
+    private void a(int i7) {
+        if (i7 == 7) {
+            this.f24547c++;
+        } else if (i7 == 5) {
+            this.f24548d++;
         }
     }
 
-    private void a(NotificationManager notificationManager, Context context, int i10) {
-        a(com.heytap.mcssdk.d.a.a(notificationManager, context.getPackageName()), i10);
+    private void a(NotificationManager notificationManager, Context context, int i7) {
+        a(com.heytap.mcssdk.d.a.a(notificationManager, context.getPackageName()), i7);
     }
 
-    private void a(Context context, NotificationManager notificationManager, int i10) {
-        a(this.f25313b, i10);
-        a(context, notificationManager, this.f25313b);
+    private void a(Context context, NotificationManager notificationManager, int i7) {
+        a(this.f24546b, i7);
+        a(context, notificationManager, this.f24546b);
     }
 
     private void a(Context context, NotificationManager notificationManager, List<NotificationSortMessage> list) {
@@ -141,14 +141,14 @@ public class b {
         a(context, notificationManager, jSONArray, list, arrayList);
         if (jSONArray.length() != 0) {
             try {
-                jSONObject.put(d.b.f25305c, jSONArray);
+                jSONObject.put(d.b.f24538c, jSONArray);
                 HeytapPushManager.cancelNotification(jSONObject);
             } catch (JSONException unused) {
             }
         }
         if (arrayList.size() != 0) {
             HashMap map = new HashMap();
-            map.put(c.a.f25299d, arrayList);
+            map.put(c.a.f24532d, arrayList);
             StatisticUtils.statisticEvent(context, map);
         }
     }
@@ -165,7 +165,7 @@ public class b {
                 }
             } else {
                 list2.add(a(context, notificationSortMessage));
-                this.f25316e.add(notificationSortMessage.getMessageId());
+                this.f24549e.add(notificationSortMessage.getMessageId());
             }
             notificationManager.cancel(notificationSortMessage.getNotifyId());
         }
@@ -175,21 +175,21 @@ public class b {
         if (notificationSortMessage.getAutoDelete() != 1) {
             return;
         }
-        if (this.f25313b.size() != 0) {
-            for (int size = this.f25313b.size() - 1; size >= 0; size--) {
-                NotificationSortMessage notificationSortMessage2 = this.f25313b.get(size);
+        if (this.f24546b.size() != 0) {
+            for (int size = this.f24546b.size() - 1; size >= 0; size--) {
+                NotificationSortMessage notificationSortMessage2 = this.f24546b.get(size);
                 if (notificationSortMessage.getImportantLevel() >= notificationSortMessage2.getImportantLevel() && notificationSortMessage.getPostTime() >= notificationSortMessage2.getPostTime()) {
-                    this.f25313b.add(size + 1, notificationSortMessage2);
+                    this.f24546b.add(size + 1, notificationSortMessage2);
                     return;
                 }
             }
         }
-        this.f25313b.add(0, notificationSortMessage);
+        this.f24546b.add(0, notificationSortMessage);
     }
 
     private void a(ISortListener iSortListener, boolean z, PushNotification.Builder builder) {
         if (iSortListener != null) {
-            iSortListener.buildCompleted(z, builder, this.f25316e);
+            iSortListener.buildCompleted(z, builder, this.f24549e);
         }
     }
 
@@ -212,7 +212,7 @@ public class b {
         a(iSortListener, a(builder, builder.getAutoDelete(), builder.getImportantLevel(), builder.getMessageId(), builder.getStatisticData()), builder);
     }
 
-    private void a(StatusBarNotification[] statusBarNotificationArr, int i10) {
+    private void a(StatusBarNotification[] statusBarNotificationArr, int i7) {
         b();
         if (statusBarNotificationArr != null && statusBarNotificationArr.length != 0) {
             for (StatusBarNotification statusBarNotification : statusBarNotificationArr) {
@@ -220,28 +220,28 @@ public class b {
                 boolean z = bundle.getBoolean(ConfigConstant.NotificationSort.EXTRA_IS_MCS, true);
                 long j = bundle.getLong(ConfigConstant.NotificationSort.EXTRA_POST_TIME, statusBarNotification.getPostTime());
                 String string = bundle.getString(ConfigConstant.NotificationSort.EXTRA_MESSAGE_ID, "");
-                int i11 = bundle.getInt(ConfigConstant.NotificationSort.EXTRA_AUTO_DELETE, 1);
-                int i12 = bundle.getInt(ConfigConstant.NotificationSort.EXTRA_IMPORTANT_LEVEL, 5);
+                int i10 = bundle.getInt(ConfigConstant.NotificationSort.EXTRA_AUTO_DELETE, 1);
+                int i11 = bundle.getInt(ConfigConstant.NotificationSort.EXTRA_IMPORTANT_LEVEL, 5);
                 String string2 = bundle.getString(ConfigConstant.NotificationSort.EXTRA_STATISTIC_DATA);
-                int id2 = statusBarNotification.getId();
-                if (i10 == id2) {
-                    this.f25319h = statusBarNotification;
+                int id = statusBarNotification.getId();
+                if (i7 == id) {
+                    this.f24552h = statusBarNotification;
                     return;
                 }
-                NotificationSortMessage notificationSortMessage = new NotificationSortMessage(string, i12, i11, z, j, id2, string2);
-                b(i11);
-                a(i12);
+                NotificationSortMessage notificationSortMessage = new NotificationSortMessage(string, i11, i10, z, j, id, string2);
+                b(i10);
+                a(i11);
                 a(notificationSortMessage);
             }
         }
         if (com.heytap.mcssdk.utils.d.g()) {
-            com.heytap.mcssdk.utils.d.b("initParams : notDelete:" + this.f25318g + " canDelete : " + this.f25317f + "\n highSize : " + this.f25314c + " normalSize :" + this.f25315d + '\n');
+            com.heytap.mcssdk.utils.d.b("initParams : notDelete:" + this.f24551g + " canDelete : " + this.f24550f + "\n highSize : " + this.f24547c + " normalSize :" + this.f24548d + '\n');
             StringBuilder sb2 = new StringBuilder("canDeleteList size : ");
-            sb2.append(this.f25313b.size());
+            sb2.append(this.f24546b.size());
             com.heytap.mcssdk.utils.d.b(sb2.toString());
-            for (int i13 = 0; i13 < this.f25313b.size(); i13++) {
-                NotificationSortMessage notificationSortMessage2 = this.f25313b.get(i13);
-                StringBuilder sbL = H.b.l(i13, "第", "条消息 messageId : ");
+            for (int i12 = 0; i12 < this.f24546b.size(); i12++) {
+                NotificationSortMessage notificationSortMessage2 = this.f24546b.get(i12);
+                StringBuilder sbL = H.b.l(i12, "第", "条消息 messageId : ");
                 sbL.append(notificationSortMessage2.getMessageId());
                 sbL.append(" importanceLevel : ");
                 sbL.append(notificationSortMessage2.getImportantLevel());
@@ -258,21 +258,21 @@ public class b {
 
     private boolean a(NotificationManager notificationManager, Context context, PushNotification.Builder builder, NotificationSortMessage notificationSortMessage) {
         if (com.heytap.mcssdk.utils.d.g()) {
-            com.heytap.mcssdk.utils.d.b("dealCurrentMessage : deleteNumber" + (this.f25317f + this.f25318g) + " keepNumber : " + this.f25312a);
+            com.heytap.mcssdk.utils.d.b("dealCurrentMessage : deleteNumber" + (this.f24550f + this.f24551g) + " keepNumber : " + this.f24545a);
         }
         boolean zA = true;
-        if (this.f25317f + this.f25318g < this.f25312a) {
-            StringBuilder sb2 = notificationSortMessage.getAutoDelete() == -1 ? new StringBuilder(d.a.f25301b) : new StringBuilder(d.a.f25302c);
+        if (this.f24550f + this.f24551g < this.f24545a) {
+            StringBuilder sb2 = notificationSortMessage.getAutoDelete() == -1 ? new StringBuilder(d.a.f24534b) : new StringBuilder(d.a.f24535c);
             sb2.append(context.getPackageName());
             notificationSortMessage.setGroup(sb2.toString());
         } else if (notificationSortMessage.getAutoDelete() == -1) {
-            notificationSortMessage.setGroup(d.a.f25301b + context.getPackageName());
-            int i10 = this.f25312a - this.f25318g;
+            notificationSortMessage.setGroup(d.a.f24534b + context.getPackageName());
+            int i7 = this.f24545a - this.f24551g;
             if (com.heytap.mcssdk.utils.d.g()) {
-                com.heytap.mcssdk.utils.d.b("dealCurrentMessage : allowDelete :" + i10);
+                com.heytap.mcssdk.utils.d.b("dealCurrentMessage : allowDelete :" + i7);
             }
-            if (i10 > 0) {
-                a(context, notificationManager, i10 - 1);
+            if (i7 > 0) {
+                a(context, notificationManager, i7 - 1);
             } else {
                 Notification notificationA = com.heytap.mcssdk.d.a.a(context, notificationSortMessage.getGroup(), builder);
                 if (notificationA != null) {
@@ -290,26 +290,26 @@ public class b {
             a(builder, notificationSortMessage);
             return zA;
         }
-        com.heytap.mcssdk.g.a.a(context, c.a.f25298c, a(context, notificationSortMessage));
+        com.heytap.mcssdk.g.a.a(context, c.a.f24531c, a(context, notificationSortMessage));
         return zA;
     }
 
     private boolean a(Context context, NotificationManager notificationManager, NotificationSortMessage notificationSortMessage) {
-        int i10 = this.f25318g;
-        int i11 = this.f25312a;
+        int i7 = this.f24551g;
+        int i10 = this.f24545a;
         boolean z = false;
-        if (i10 >= i11) {
+        if (i7 >= i10) {
             return false;
         }
-        int i12 = i11 - i10;
+        int i11 = i10 - i7;
         if (com.heytap.mcssdk.utils.d.g()) {
-            com.heytap.mcssdk.utils.d.b("judgeShowCurrentMessage : allowDelete" + i12);
+            com.heytap.mcssdk.utils.d.b("judgeShowCurrentMessage : allowDelete" + i11);
         }
-        if (notificationSortMessage.getImportantLevel() == 7 || (notificationSortMessage.getImportantLevel() != 5 ? this.f25314c + this.f25315d < i12 : this.f25314c < i12)) {
+        if (notificationSortMessage.getImportantLevel() == 7 || (notificationSortMessage.getImportantLevel() != 5 ? this.f24547c + this.f24548d < i11 : this.f24547c < i11)) {
             z = true;
         }
         if (z) {
-            a(context, notificationManager, i12 - 1);
+            a(context, notificationManager, i11 - 1);
         }
         return z;
     }
@@ -321,7 +321,7 @@ public class b {
         if (!com.heytap.mcssdk.d.a.a(notificationManager, context.getPackageName(), 4096)) {
             return true;
         }
-        notificationSortMessage.setGroup(d.a.f25301b + context.getPackageName());
+        notificationSortMessage.setGroup(d.a.f24534b + context.getPackageName());
         a(builder, notificationSortMessage);
         return false;
     }
@@ -329,11 +329,11 @@ public class b {
     private boolean a(Context context, PushNotification.Builder builder, NotificationSortMessage notificationSortMessage) {
         Notification notification;
         int verifyNotifyId = builder.getVerifyNotifyId();
-        StatusBarNotification statusBarNotification = this.f25319h;
+        StatusBarNotification statusBarNotification = this.f24552h;
         if (statusBarNotification == null || verifyNotifyId == -1 || (notification = statusBarNotification.getNotification()) == null) {
             return false;
         }
-        StringBuilder sb2 = notificationSortMessage.getAutoDelete() == 1 ? new StringBuilder(d.a.f25302c) : new StringBuilder(d.a.f25301b);
+        StringBuilder sb2 = notificationSortMessage.getAutoDelete() == 1 ? new StringBuilder(d.a.f24535c) : new StringBuilder(d.a.f24534b);
         sb2.append(context.getPackageName());
         notificationSortMessage.setGroup(sb2.toString());
         Bundle bundle = notification.extras;
@@ -342,17 +342,17 @@ public class b {
         }
         String string = bundle.getString(ConfigConstant.NotificationSort.EXTRA_MESSAGE_ID, "");
         a(builder, notificationSortMessage);
-        this.f25316e.add(string);
+        this.f24549e.add(string);
         return true;
     }
 
-    private boolean a(PushNotification.Builder builder, int i10, int i11, String str, String str2) {
+    private boolean a(PushNotification.Builder builder, int i7, int i10, String str, String str2) {
         Context context = PushService.getInstance().getContext();
         if (builder == null || context == null) {
             return false;
         }
         NotificationManager notificationManagerA = com.heytap.mcssdk.d.a.a(context);
-        NotificationSortMessage notificationSortMessage = new NotificationSortMessage(str, i11, i10, false, System.currentTimeMillis(), str2);
+        NotificationSortMessage notificationSortMessage = new NotificationSortMessage(str, i10, i7, false, System.currentTimeMillis(), str2);
         if (!a(context, notificationManagerA, notificationSortMessage, builder)) {
             return true;
         }

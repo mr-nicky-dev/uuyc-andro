@@ -1,6 +1,6 @@
 .class public abstract Lcom/huawei/hms/common/internal/BaseHmsClient;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/huawei/hms/support/api/client/AidlApiClient;
@@ -278,7 +278,7 @@
     const-string v2, "Enter connect, Connection Status: "
 
     .line 27
-    invoke-static {v0, v2, v1}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v2, v1}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     if-nez p2, :cond_2
 
@@ -386,7 +386,7 @@
     const-string v0, "check available result: "
 
     .line 39
-    invoke-static {p1, v0, v1}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0, v1}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     if-nez p1, :cond_5
 
@@ -472,7 +472,7 @@
     const-string p2, "HuaweiApiAvailability check available result: "
 
     .line 51
-    invoke-static {p1, p2, v1}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, p2, v1}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     if-nez p1, :cond_9
 
@@ -1442,7 +1442,7 @@
 
     .line 22
     .line 23
-    invoke-static {v0, v1, v2}, Lc0/c0;->n(ILjava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, v1, v2}, LZ/a;->s(ILjava/lang/String;Ljava/lang/String;)V
 
     .line 24
     .line 25

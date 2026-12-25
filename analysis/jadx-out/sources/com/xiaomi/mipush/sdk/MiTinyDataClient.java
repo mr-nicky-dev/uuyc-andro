@@ -16,18 +16,18 @@ import java.util.concurrent.ScheduledFuture;
 import java.util.concurrent.ScheduledThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class MiTinyDataClient {
     public static final String PENDING_REASON_APPID = "com.xiaomi.xmpushsdk.tinydataPending.appId";
     public static final String PENDING_REASON_CHANNEL = "com.xiaomi.xmpushsdk.tinydataPending.channel";
     public static final String PENDING_REASON_INIT = "com.xiaomi.xmpushsdk.tinydataPending.init";
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private static volatile a f30933a;
+        private static volatile a f30150a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private Context f26a;
@@ -45,7 +45,7 @@ public class MiTinyDataClient {
         private final ArrayList<Cif> f30a = new ArrayList<>();
 
         /* JADX INFO: renamed from: com.xiaomi.mipush.sdk.MiTinyDataClient$a$a, reason: collision with other inner class name */
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public class C0051a {
 
             /* JADX INFO: renamed from: a, reason: collision with other field name */
@@ -66,7 +66,7 @@ public class MiTinyDataClient {
             /* JADX INFO: Access modifiers changed from: private */
             public void b() {
                 Cif cifRemove = this.f32a.remove(0);
-                for (ja jaVar : ca.a(Arrays.asList(cifRemove), a.this.f26a.getPackageName(), b.m213a(a.this.f26a).m214a(), 30720)) {
+                for (ja jaVar : ca.a(Arrays.asList(cifRemove), a.this.f26a.getPackageName(), b.m212a(a.this.f26a).m213a(), 30720)) {
                     com.xiaomi.channel.commonutils.logger.b.c("MiTinyDataClient Send item by PushServiceClient.sendMessage(XmActionNotification)." + cifRemove.d());
                     ak.a(a.this.f26a).a(jaVar, ib.Notification, true, (io) null);
                 }
@@ -93,29 +93,29 @@ public class MiTinyDataClient {
             }
             Iterator it = arrayList.iterator();
             while (it.hasNext()) {
-                m186a((Cif) it.next());
+                m185a((Cif) it.next());
             }
         }
 
         public static a a() {
-            if (f30933a == null) {
+            if (f30150a == null) {
                 synchronized (a.class) {
                     try {
-                        if (f30933a == null) {
-                            f30933a = new a();
+                        if (f30150a == null) {
+                            f30150a = new a();
                         }
                     } catch (Throwable th) {
                         throw th;
                     }
                 }
             }
-            return f30933a;
+            return f30150a;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public void m184a(Context context) {
+        public void m183a(Context context) {
             if (context == null) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("context is null, MiTinyDataClientImp.init() failed.");
+                com.xiaomi.channel.commonutils.logger.b.m164a("context is null, MiTinyDataClientImp.init() failed.");
                 return;
             }
             this.f26a = context;
@@ -124,7 +124,7 @@ public class MiTinyDataClient {
         }
 
         private boolean b(Context context) {
-            return b.m213a(context).m214a() == null && !a(this.f26a);
+            return b.m212a(context).m213a() == null && !a(this.f26a);
         }
 
         private boolean b(Cif cif) {
@@ -142,7 +142,7 @@ public class MiTinyDataClient {
 
         public synchronized void a(String str) {
             if (TextUtils.isEmpty(str)) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("channel is null, MiTinyDataClientImp.setChannel(String) failed.");
+                com.xiaomi.channel.commonutils.logger.b.m164a("channel is null, MiTinyDataClientImp.setChannel(String) failed.");
             } else {
                 this.f29a = str;
                 b(MiTinyDataClient.PENDING_REASON_CHANNEL);
@@ -150,7 +150,7 @@ public class MiTinyDataClient {
         }
 
         private boolean a(Context context) {
-            if (!ak.a(context).m206a()) {
+            if (!ak.a(context).m205a()) {
                 return true;
             }
             try {
@@ -162,12 +162,12 @@ public class MiTinyDataClient {
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m185a() {
+        public boolean m184a() {
             return this.f26a != null;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public synchronized boolean m186a(Cif cif) {
+        public synchronized boolean m185a(Cif cif) {
             if (cif == null) {
                 return false;
             }
@@ -175,16 +175,16 @@ public class MiTinyDataClient {
                 if (ca.a(cif, true)) {
                     return false;
                 }
-                boolean z = TextUtils.isEmpty(cif.m586a()) && TextUtils.isEmpty(this.f29a);
-                boolean zM185a = m185a();
+                boolean z = TextUtils.isEmpty(cif.m585a()) && TextUtils.isEmpty(this.f29a);
+                boolean zM184a = m184a();
                 Context context = this.f26a;
                 boolean z2 = context == null || b(context);
-                if (zM185a && !z && !z2) {
+                if (zM184a && !z && !z2) {
                     com.xiaomi.channel.commonutils.logger.b.c("MiTinyDataClient Send item immediately." + cif.d());
                     if (TextUtils.isEmpty(cif.d())) {
                         cif.f(bd.a());
                     }
-                    if (TextUtils.isEmpty(cif.m586a())) {
+                    if (TextUtils.isEmpty(cif.m585a())) {
                         cif.a(this.f29a);
                     }
                     if (TextUtils.isEmpty(cif.c())) {
@@ -197,7 +197,7 @@ public class MiTinyDataClient {
                 }
                 if (z) {
                     com.xiaomi.channel.commonutils.logger.b.c("MiTinyDataClient Pending " + cif.b() + " reason is com.xiaomi.xmpushsdk.tinydataPending.channel");
-                } else if (!zM185a) {
+                } else if (!zM184a) {
                     com.xiaomi.channel.commonutils.logger.b.c("MiTinyDataClient Pending " + cif.b() + " reason is com.xiaomi.xmpushsdk.tinydataPending.init");
                 } else if (z2) {
                     com.xiaomi.channel.commonutils.logger.b.c("MiTinyDataClient Pending " + cif.b() + " reason is com.xiaomi.xmpushsdk.tinydataPending.appId");
@@ -227,12 +227,12 @@ public class MiTinyDataClient {
 
     public static void init(Context context, String str) {
         if (context == null) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("context is null, MiTinyDataClient.init(Context, String) failed.");
+            com.xiaomi.channel.commonutils.logger.b.m164a("context is null, MiTinyDataClient.init(Context, String) failed.");
             return;
         }
-        a.a().m184a(context);
+        a.a().m183a(context);
         if (TextUtils.isEmpty(str)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("channel is null or empty, MiTinyDataClient.init(Context, String) failed.");
+            com.xiaomi.channel.commonutils.logger.b.m164a("channel is null or empty, MiTinyDataClient.init(Context, String) failed.");
         } else {
             a.a().a(str);
         }
@@ -244,7 +244,7 @@ public class MiTinyDataClient {
         cif.c(str2);
         cif.a(j);
         cif.b(str3);
-        return a.a().m186a(cif);
+        return a.a().m185a(cif);
     }
 
     public static boolean upload(Context context, String str, String str2, long j, String str3) {
@@ -260,9 +260,9 @@ public class MiTinyDataClient {
 
     public static boolean upload(Context context, Cif cif) {
         com.xiaomi.channel.commonutils.logger.b.c("MiTinyDataClient.upload " + cif.d());
-        if (!a.a().m185a()) {
-            a.a().m184a(context);
+        if (!a.a().m184a()) {
+            a.a().m183a(context);
         }
-        return a.a().m186a(cif);
+        return a.a().m185a(cif);
     }
 }

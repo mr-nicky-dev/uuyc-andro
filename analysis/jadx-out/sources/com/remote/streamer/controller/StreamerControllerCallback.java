@@ -1,19 +1,19 @@
 package com.remote.streamer.controller;
 
-import Oe.k;
+import Qe.k;
 import com.remote.proto.RecvRpcRequest;
 import com.remote.proto.RecvRpcResponse;
 import com.remote.streamer.StatsInfo;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface StreamerControllerCallback {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class DefaultImpls {
         @Deprecated
-        public static void onConnectionErrorCode(StreamerControllerCallback streamerControllerCallback, int i10) {
-            StreamerControllerCallback.super.onConnectionErrorCode(i10);
+        public static void onConnectionErrorCode(StreamerControllerCallback streamerControllerCallback, int i7) {
+            StreamerControllerCallback.super.onConnectionErrorCode(i7);
         }
 
         @Deprecated
@@ -79,15 +79,15 @@ public interface StreamerControllerCallback {
         }
 
         @Deprecated
-        public static void onReceiveFileData(StreamerControllerCallback streamerControllerCallback, p012ac.k kVar) {
+        public static void onReceiveFileData(StreamerControllerCallback streamerControllerCallback, p044cc.k kVar) {
             k.e(kVar, "data");
             StreamerControllerCallback.super.onReceiveFileData(kVar);
         }
 
         @Deprecated
-        public static void onReceiveMediaTrack(StreamerControllerCallback streamerControllerCallback, int i10, String str) {
+        public static void onReceiveMediaTrack(StreamerControllerCallback streamerControllerCallback, int i7, String str) {
             k.e(str, "mediaType");
-            StreamerControllerCallback.super.onReceiveMediaTrack(i10, str);
+            StreamerControllerCallback.super.onReceiveMediaTrack(i7, str);
         }
 
         @Deprecated
@@ -103,15 +103,15 @@ public interface StreamerControllerCallback {
         }
 
         @Deprecated
-        public static void onReceiveTextData(StreamerControllerCallback streamerControllerCallback, p012ac.k kVar) {
+        public static void onReceiveTextData(StreamerControllerCallback streamerControllerCallback, p044cc.k kVar) {
             k.e(kVar, "data");
             StreamerControllerCallback.super.onReceiveTextData(kVar);
         }
 
         @Deprecated
-        public static void onRemoveMediaTrack(StreamerControllerCallback streamerControllerCallback, int i10, String str) {
+        public static void onRemoveMediaTrack(StreamerControllerCallback streamerControllerCallback, int i7, String str) {
             k.e(str, "mediaType");
-            StreamerControllerCallback.super.onRemoveMediaTrack(i10, str);
+            StreamerControllerCallback.super.onRemoveMediaTrack(i7, str);
         }
 
         @Deprecated
@@ -121,19 +121,19 @@ public interface StreamerControllerCallback {
         }
 
         @Deprecated
-        public static void onSignalData(StreamerControllerCallback streamerControllerCallback, p012ac.k kVar) {
+        public static void onSignalData(StreamerControllerCallback streamerControllerCallback, p044cc.k kVar) {
             k.e(kVar, "data");
             StreamerControllerCallback.super.onSignalData(kVar);
         }
 
         @Deprecated
-        public static void onReceiveBinaryData(StreamerControllerCallback streamerControllerCallback, p012ac.k kVar) {
+        public static void onReceiveBinaryData(StreamerControllerCallback streamerControllerCallback, p044cc.k kVar) {
             k.e(kVar, "data");
             StreamerControllerCallback.super.onReceiveBinaryData(kVar);
         }
 
         @Deprecated
-        public static void onReceiveControlData(StreamerControllerCallback streamerControllerCallback, p012ac.k kVar) {
+        public static void onReceiveControlData(StreamerControllerCallback streamerControllerCallback, p044cc.k kVar) {
             k.e(kVar, "data");
             StreamerControllerCallback.super.onReceiveControlData(kVar);
         }
@@ -145,11 +145,11 @@ public interface StreamerControllerCallback {
         }
     }
 
-    static /* synthetic */ void onConnectionState$default(StreamerControllerCallback streamerControllerCallback, PeerConnectionState peerConnectionState, PeerUnavailableReason peerUnavailableReason, int i10, Object obj) {
+    static /* synthetic */ void onConnectionState$default(StreamerControllerCallback streamerControllerCallback, PeerConnectionState peerConnectionState, PeerUnavailableReason peerUnavailableReason, int i7, Object obj) {
         if (obj != null) {
             throw new UnsupportedOperationException("Super calls with default arguments not supported in this target, function: onConnectionState");
         }
-        if ((i10 & 2) != 0) {
+        if ((i7 & 2) != 0) {
             peerUnavailableReason = PeerUnavailableReason.kPeerUnavailableReasonNone;
         }
         streamerControllerCallback.onConnectionState(peerConnectionState, peerUnavailableReason);
@@ -185,11 +185,11 @@ public interface StreamerControllerCallback {
         k.e(statsInfo, "statsInfo");
     }
 
-    default void onReceiveBinaryData(p012ac.k kVar) {
+    default void onReceiveBinaryData(p044cc.k kVar) {
         k.e(kVar, "data");
     }
 
-    default void onReceiveControlData(p012ac.k kVar) {
+    default void onReceiveControlData(p044cc.k kVar) {
         k.e(kVar, "data");
     }
 
@@ -197,11 +197,11 @@ public interface StreamerControllerCallback {
         k.e(str, "name");
     }
 
-    default void onReceiveFileData(p012ac.k kVar) {
+    default void onReceiveFileData(p044cc.k kVar) {
         k.e(kVar, "data");
     }
 
-    default void onReceiveMediaTrack(int i10, String str) {
+    default void onReceiveMediaTrack(int i7, String str) {
         k.e(str, "mediaType");
     }
 
@@ -213,11 +213,11 @@ public interface StreamerControllerCallback {
         k.e(recvRpcResponse, "rpcResponse");
     }
 
-    default void onReceiveTextData(p012ac.k kVar) {
+    default void onReceiveTextData(p044cc.k kVar) {
         k.e(kVar, "data");
     }
 
-    default void onRemoveMediaTrack(int i10, String str) {
+    default void onRemoveMediaTrack(int i7, String str) {
         k.e(str, "mediaType");
     }
 
@@ -225,7 +225,7 @@ public interface StreamerControllerCallback {
         k.e(controllerRoomState, "state");
     }
 
-    default void onSignalData(p012ac.k kVar) {
+    default void onSignalData(p044cc.k kVar) {
         k.e(kVar, "data");
     }
 
@@ -241,6 +241,6 @@ public interface StreamerControllerCallback {
         k.e(bArr, "data");
     }
 
-    default void onConnectionErrorCode(int i10) {
+    default void onConnectionErrorCode(int i7) {
     }
 }

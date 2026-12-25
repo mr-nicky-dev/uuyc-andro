@@ -1,10 +1,10 @@
 .class public final Lcom/remote/app/BlinkApplication;
 .super Landroid/app/Application;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:Lye/p;
+.field public final a:LAe/q;
 
 
 # direct methods
@@ -17,19 +17,19 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, LI9/g;
+    new-instance v0, LJ9/K;
 
     .line 5
     .line 6
-    const/4 v1, 0x1
+    const/4 v1, 0x5
 
     .line 7
-    invoke-direct {v0, v1, p0}, LI9/g;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LJ9/K;-><init>(ILjava/lang/Object;)V
 
     .line 8
     .line 9
     .line 10
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 11
     .line 12
@@ -37,18 +37,18 @@
     move-result-object v0
 
     .line 14
-    iput-object v0, p0, Lcom/remote/app/BlinkApplication;->a:Lye/p;
+    iput-object v0, p0, Lcom/remote/app/BlinkApplication;->a:LAe/q;
 
     .line 15
     .line 16
     return-void
 .end method
 
-.method public static a(Lcom/remote/app/BlinkApplication;)Lcc/c;
+.method public static a(Lcom/remote/app/BlinkApplication;)Lec/c;
     .locals 2
 
     .line 1
-    new-instance v0, Lcc/c;
+    new-instance v0, Lec/c;
 
     .line 2
     .line 3
@@ -64,12 +64,12 @@
 
     .line 8
     .line 9
-    invoke-static {p0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
     .line 12
-    invoke-direct {v0, p0}, Lcc/c;-><init>(Landroid/content/res/Resources;)V
+    invoke-direct {v0, p0}, Lec/c;-><init>(Landroid/content/res/Resources;)V
 
     .line 13
     .line 14
@@ -88,15 +88,15 @@
     .line 2
     .line 3
     .line 4
-    sget-object p1, Lha/f;->a:Lcom/remote/app/BlinkApplication;
+    sget-object p1, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 5
     .line 6
-    sput-object p0, Lha/f;->a:Lcom/remote/app/BlinkApplication;
+    sput-object p0, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 7
     .line 8
-    invoke-static {}, Lha/f;->a()Landroid/app/Application;
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
 
     .line 9
     .line 10
@@ -132,7 +132,7 @@
     move-result-object v3
 
     .line 26
-    invoke-static {}, Lha/f;->c()Ljava/lang/String;
+    invoke-static {}, Lja/f;->c()Ljava/lang/String;
 
     .line 27
     .line 28
@@ -152,7 +152,7 @@
     move-result-object v4
 
     .line 36
-    invoke-static {}, La/a;->p()Ljava/lang/String;
+    invoke-static {}, Lt5/a;->x()Ljava/lang/String;
 
     .line 37
     .line 38
@@ -160,7 +160,7 @@
     move-result-object p1
 
     .line 40
-    invoke-static {}, Lha/f;->a()Landroid/app/Application;
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
 
     .line 41
     .line 42
@@ -199,7 +199,7 @@
 
     .line 58
     :cond_0
-    invoke-static {}, Lha/f;->a()Landroid/app/Application;
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
 
     .line 59
     .line 60
@@ -246,7 +246,7 @@
     move-result-object v0
 
     .line 83
-    invoke-static {p1, v0, v7}, LXe/v;->g0(Ljava/lang/String;Ljava/lang/String;Z)Z
+    invoke-static {p1, v0, v7}, LZe/u;->x0(Ljava/lang/String;Ljava/lang/String;Z)Z
 
     .line 84
     .line 85
@@ -262,7 +262,7 @@
 
     .line 90
     :cond_1
-    invoke-static {}, Lha/f;->a()Landroid/app/Application;
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
 
     .line 91
     .line 92
@@ -302,7 +302,7 @@
 
     .line 109
     .line 110
-    invoke-static {v1, p1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, p1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 111
     .line 112
@@ -321,11 +321,11 @@
 
     .line 119
     :goto_1
-    const-string p1, "Android.4.52.0"
+    const-string p1, "Android.4.53.0"
 
     .line 120
     .line 121
-    sput-object p1, Lrb/a;->b:Ljava/lang/String;
+    sput-object p1, Ltb/a;->b:Ljava/lang/String;
 
     .line 122
     .line 123
@@ -333,7 +333,7 @@
 
     .line 124
     .line 125
-    invoke-static {v1, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 126
     .line 127
@@ -342,7 +342,7 @@
 
     .line 129
     .line 130
-    invoke-static {v3, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 131
     .line 132
@@ -351,7 +351,7 @@
 
     .line 134
     .line 135
-    invoke-static {v4, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 136
     .line 137
@@ -429,7 +429,7 @@
     .line 175
     .line 176
     .line 177
-    sget p1, Lcc/e;->a:I
+    sget p1, Lec/e;->a:I
 
     .line 178
     .line 179
@@ -445,11 +445,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/BlinkApplication;->a:Lye/p;
+    iget-object v0, p0, Lcom/remote/app/BlinkApplication;->a:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -457,7 +457,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Lcc/c;
+    check-cast v0, Lec/c;
 
     .line 8
     .line 9
@@ -472,7 +472,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -507,12 +507,12 @@
 
     .line 21
     .line 22
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 23
     .line 24
     .line 25
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 26
     .line 27
@@ -551,7 +551,7 @@
     .line 5
     .line 6
     .line 7
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 8
     .line 9
@@ -590,7 +590,7 @@
     move-result-object v0
 
     .line 28
-    const-string v1, "onCreate, revision:6b5552c2d"
+    const-string v1, "onCreate, revision:d6fe81504"
 
     .line 29
     .line 30
@@ -599,7 +599,7 @@
     .line 31
     .line 32
     .line 33
-    invoke-static {}, La/a;->u()Z
+    invoke-static {}, Lt5/a;->A()Z
 
     .line 34
     .line 35
@@ -611,11 +611,11 @@
 
     .line 38
     .line 39
-    new-instance v0, LK8/k;
+    new-instance v0, LK8/j;
 
     .line 40
     .line 41
-    invoke-direct {v0}, LK8/k;-><init>()V
+    invoke-direct {v0}, LK8/j;-><init>()V
 
     .line 42
     .line 43
@@ -624,7 +624,7 @@
 
     .line 45
     :cond_0
-    invoke-static {}, La/a;->p()Ljava/lang/String;
+    invoke-static {}, Lt5/a;->x()Ljava/lang/String;
 
     .line 46
     .line 47
@@ -632,11 +632,11 @@
     move-result-object v0
 
     .line 49
-    sget-object v1, Lha/f;->a:Lcom/remote/app/BlinkApplication;
+    sget-object v1, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 50
     .line 51
-    invoke-static {}, Lha/f;->a()Landroid/app/Application;
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
 
     .line 52
     .line 53
@@ -695,11 +695,11 @@
 
     .line 81
     .line 82
-    new-instance v0, LK8/m;
+    new-instance v0, LK8/l;
 
     .line 83
     .line 84
-    invoke-static {}, Lha/f;->a()Landroid/app/Application;
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
 
     .line 85
     .line 86
@@ -707,7 +707,7 @@
     move-result-object v1
 
     .line 88
-    invoke-direct {v0, v1}, Lr8/d;-><init>(Landroid/app/Application;)V
+    invoke-direct {v0, v1}, Lr8/c;-><init>(Landroid/app/Application;)V
 
     .line 89
     .line 90
@@ -716,17 +716,17 @@
 
     .line 92
     :cond_1
-    new-instance v0, Lr8/d;
+    new-instance v0, Lr8/c;
 
     .line 93
     .line 94
-    invoke-direct {v0, p0}, Lr8/d;-><init>(Landroid/app/Application;)V
+    invoke-direct {v0, p0}, Lr8/c;-><init>(Landroid/app/Application;)V
 
     .line 95
     .line 96
     .line 97
     :goto_0
-    invoke-virtual {v0}, Lr8/d;->n()V
+    invoke-virtual {v0}, Lr8/c;->Y()V
 
     .line 98
     .line 99

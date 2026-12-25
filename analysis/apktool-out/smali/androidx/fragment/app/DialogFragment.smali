@@ -1,6 +1,6 @@
 .class public Landroidx/fragment/app/DialogFragment;
 .super Landroidx/fragment/app/Fragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/content/DialogInterface$OnCancelListener;
@@ -168,11 +168,11 @@
     return-object v1
 .end method
 
-.method public h()V
+.method public g()V
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->i()V
+    invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->h()V
 
     .line 2
     .line 3
@@ -180,14 +180,14 @@
     return-void
 .end method
 
-.method public i()V
+.method public h()V
     .locals 1
 
     .line 1
     const/4 v0, 0x0
 
     .line 2
-    invoke-virtual {p0, v0, v0, v0}, Landroidx/fragment/app/DialogFragment;->l(ZZZ)V
+    invoke-virtual {p0, v0, v0, v0}, Landroidx/fragment/app/DialogFragment;->k(ZZZ)V
 
     .line 3
     .line 4
@@ -195,7 +195,7 @@
     return-void
 .end method
 
-.method public k()V
+.method public j()V
     .locals 2
 
     .line 1
@@ -205,7 +205,7 @@
     const/4 v1, 0x0
 
     .line 3
-    invoke-virtual {p0, v0, v1, v1}, Landroidx/fragment/app/DialogFragment;->l(ZZZ)V
+    invoke-virtual {p0, v0, v1, v1}, Landroidx/fragment/app/DialogFragment;->k(ZZZ)V
 
     .line 4
     .line 5
@@ -213,7 +213,7 @@
     return-void
 .end method
 
-.method public final l(ZZZ)V
+.method public final k(ZZZ)V
     .locals 3
 
     .line 1
@@ -528,16 +528,95 @@
     return-void
 .end method
 
-.method public m()V
+.method public l()V
     .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->i()V
+    invoke-virtual {p0}, Landroidx/fragment/app/DialogFragment;->h()V
 
     .line 2
     .line 3
     .line 4
     return-void
+.end method
+
+.method public n(Landroid/os/Bundle;)Landroid/app/Dialog;
+    .locals 2
+
+    .line 1
+    const/4 p1, 0x3
+
+    .line 2
+    invoke-static {p1}, Landroidx/fragment/app/e0;->M(I)Z
+
+    .line 3
+    .line 4
+    .line 5
+    move-result p1
+
+    .line 6
+    if-eqz p1, :cond_0
+
+    .line 7
+    .line 8
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    .line 9
+    .line 10
+    const-string v0, "onCreateDialog called for DialogFragment "
+
+    .line 11
+    .line 12
+    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object p1
+
+    .line 22
+    const-string v0, "FragmentManager"
+
+    .line 23
+    .line 24
+    invoke-static {v0, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+
+    .line 25
+    .line 26
+    .line 27
+    :cond_0
+    new-instance p1, Lc/l;
+
+    .line 28
+    .line 29
+    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v0
+
+    .line 33
+    iget v1, p0, Landroidx/fragment/app/DialogFragment;->g:I
+
+    .line 34
+    .line 35
+    invoke-direct {p1, v0, v1}, Lc/l;-><init>(Landroid/content/Context;I)V
+
+    .line 36
+    .line 37
+    .line 38
+    return-object p1
 .end method
 
 .method public final onAttach(Landroid/content/Context;)V
@@ -934,7 +1013,7 @@
     const/4 v0, 0x1
 
     .line 33
-    invoke-virtual {p0, v0, v0, p1}, Landroidx/fragment/app/DialogFragment;->l(ZZZ)V
+    invoke-virtual {p0, v0, v0, p1}, Landroidx/fragment/app/DialogFragment;->k(ZZZ)V
 
     .line 34
     .line 35
@@ -1010,7 +1089,7 @@
 
     .line 28
     .line 29
-    invoke-virtual {p0, p1}, Landroidx/fragment/app/DialogFragment;->q(Landroid/os/Bundle;)Landroid/app/Dialog;
+    invoke-virtual {p0, p1}, Landroidx/fragment/app/DialogFragment;->n(Landroid/os/Bundle;)Landroid/app/Dialog;
 
     .line 30
     .line 31
@@ -1034,7 +1113,7 @@
 
     .line 40
     .line 41
-    invoke-virtual {p0, p1, v5}, Landroidx/fragment/app/DialogFragment;->u(Landroid/app/Dialog;I)V
+    invoke-virtual {p0, p1, v5}, Landroidx/fragment/app/DialogFragment;->s(Landroid/app/Dialog;I)V
 
     .line 42
     .line 43
@@ -1554,7 +1633,7 @@
     .line 28
     .line 29
     .line 30
-    invoke-static {v0, p0}, Lde/e;->a0(Landroid/view/View;Lj3/g;)V
+    invoke-static {v0, p0}, Lm5/c;->D(Landroid/view/View;Lj3/g;)V
 
     .line 31
     .line 32
@@ -1639,144 +1718,7 @@
     return-void
 .end method
 
-.method public final performCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)V
-    .locals 0
-
-    .line 1
-    invoke-super {p0, p1, p2, p3}, Landroidx/fragment/app/Fragment;->performCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object p1, p0, Landroidx/fragment/app/Fragment;->mView:Landroid/view/View;
-
-    .line 5
-    .line 6
-    if-nez p1, :cond_0
-
-    .line 7
-    .line 8
-    iget-object p1, p0, Landroidx/fragment/app/DialogFragment;->m:Landroid/app/Dialog;
-
-    .line 9
-    .line 10
-    if-eqz p1, :cond_0
-
-    .line 11
-    .line 12
-    if-eqz p3, :cond_0
-
-    .line 13
-    .line 14
-    const-string p1, "android:savedDialogState"
-
-    .line 15
-    .line 16
-    invoke-virtual {p3, p1}, Landroid/os/Bundle;->getBundle(Ljava/lang/String;)Landroid/os/Bundle;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object p1
-
-    .line 20
-    if-eqz p1, :cond_0
-
-    .line 21
-    .line 22
-    iget-object p2, p0, Landroidx/fragment/app/DialogFragment;->m:Landroid/app/Dialog;
-
-    .line 23
-    .line 24
-    invoke-virtual {p2, p1}, Landroid/app/Dialog;->onRestoreInstanceState(Landroid/os/Bundle;)V
-
-    .line 25
-    .line 26
-    .line 27
-    :cond_0
-    return-void
-.end method
-
-.method public q(Landroid/os/Bundle;)Landroid/app/Dialog;
-    .locals 2
-
-    .line 1
-    const/4 p1, 0x3
-
-    .line 2
-    invoke-static {p1}, Landroidx/fragment/app/e0;->M(I)Z
-
-    .line 3
-    .line 4
-    .line 5
-    move-result p1
-
-    .line 6
-    if-eqz p1, :cond_0
-
-    .line 7
-    .line 8
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    .line 9
-    .line 10
-    const-string v0, "onCreateDialog called for DialogFragment "
-
-    .line 11
-    .line 12
-    invoke-direct {p1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 13
-    .line 14
-    .line 15
-    invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p1
-
-    .line 22
-    const-string v0, "FragmentManager"
-
-    .line 23
-    .line 24
-    invoke-static {v0, p1}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 25
-    .line 26
-    .line 27
-    :cond_0
-    new-instance p1, Lc/l;
-
-    .line 28
-    .line 29
-    invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->requireContext()Landroid/content/Context;
-
-    .line 30
-    .line 31
-    .line 32
-    move-result-object v0
-
-    .line 33
-    iget v1, p0, Landroidx/fragment/app/DialogFragment;->g:I
-
-    .line 34
-    .line 35
-    invoke-direct {p1, v0, v1}, Lc/l;-><init>(Landroid/content/Context;I)V
-
-    .line 36
-    .line 37
-    .line 38
-    return-object p1
-.end method
-
-.method public final r()Landroid/app/Dialog;
+.method public final p()Landroid/app/Dialog;
     .locals 3
 
     .line 1
@@ -1839,7 +1781,65 @@
     throw v0
 .end method
 
-.method public final t(II)V
+.method public final performCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)V
+    .locals 0
+
+    .line 1
+    invoke-super {p0, p1, p2, p3}, Landroidx/fragment/app/Fragment;->performCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object p1, p0, Landroidx/fragment/app/Fragment;->mView:Landroid/view/View;
+
+    .line 5
+    .line 6
+    if-nez p1, :cond_0
+
+    .line 7
+    .line 8
+    iget-object p1, p0, Landroidx/fragment/app/DialogFragment;->m:Landroid/app/Dialog;
+
+    .line 9
+    .line 10
+    if-eqz p1, :cond_0
+
+    .line 11
+    .line 12
+    if-eqz p3, :cond_0
+
+    .line 13
+    .line 14
+    const-string p1, "android:savedDialogState"
+
+    .line 15
+    .line 16
+    invoke-virtual {p3, p1}, Landroid/os/Bundle;->getBundle(Ljava/lang/String;)Landroid/os/Bundle;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p1
+
+    .line 20
+    if-eqz p1, :cond_0
+
+    .line 21
+    .line 22
+    iget-object p2, p0, Landroidx/fragment/app/DialogFragment;->m:Landroid/app/Dialog;
+
+    .line 23
+    .line 24
+    invoke-virtual {p2, p1}, Landroid/app/Dialog;->onRestoreInstanceState(Landroid/os/Bundle;)V
+
+    .line 25
+    .line 26
+    .line 27
+    :cond_0
+    return-void
+.end method
+
+.method public final q(II)V
     .locals 3
 
     .line 1
@@ -1960,7 +1960,7 @@
     return-void
 .end method
 
-.method public u(Landroid/app/Dialog;I)V
+.method public s(Landroid/app/Dialog;I)V
     .locals 2
 
     .line 1
@@ -2019,7 +2019,7 @@
     return-void
 .end method
 
-.method public v(Landroidx/fragment/app/e0;Ljava/lang/String;)V
+.method public t(Landroidx/fragment/app/e0;Ljava/lang/String;)V
     .locals 3
 
     .line 1

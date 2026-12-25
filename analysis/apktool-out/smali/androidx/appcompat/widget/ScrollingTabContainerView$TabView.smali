@@ -1,6 +1,6 @@
 .class Landroidx/appcompat/widget/ScrollingTabContainerView$TabView;
 .super Landroid/widget/LinearLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -61,7 +61,7 @@
 
     .line 18
     .line 19
-    invoke-static {p2, p1, v1, v0}, Lq5/d;->r(Landroid/content/Context;Landroid/util/AttributeSet;[II)Lq5/d;
+    invoke-static {p2, p1, v1, v0}, Lq5/d;->q(Landroid/content/Context;Landroid/util/AttributeSet;[II)Lq5/d;
 
     .line 20
     .line 21
@@ -69,7 +69,7 @@
     move-result-object p1
 
     .line 23
-    iget-object p2, p1, Lq5/d;->c:Ljava/lang/Object;
+    iget-object p2, p1, Lq5/d;->b:Ljava/lang/Object;
 
     .line 24
     .line 25
@@ -92,7 +92,7 @@
 
     .line 33
     .line 34
-    invoke-virtual {p1, p3}, Lq5/d;->m(I)Landroid/graphics/drawable/Drawable;
+    invoke-virtual {p1, p3}, Lq5/d;->l(I)Landroid/graphics/drawable/Drawable;
 
     .line 35
     .line 36
@@ -106,7 +106,7 @@
     .line 40
     .line 41
     :cond_0
-    invoke-virtual {p1}, Lq5/d;->u()V
+    invoke-virtual {p1}, Lq5/d;->s()V
 
     .line 42
     .line 43

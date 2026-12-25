@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/internal/util/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/N;
@@ -54,18 +54,18 @@
     iput-object v0, p0, Lio/sentry/android/core/internal/util/a;->d:Ljava/lang/Object;
 
     .line 6
-    new-instance v0, Lj8/c;
+    new-instance v0, Lm8/b;
 
-    invoke-direct {v0, p0}, Lj8/c;-><init>(Ljava/lang/Object;)V
+    const/16 v1, 0x16
+
+    invoke-direct {v0, v1, p0}, Lm8/b;-><init>(ILjava/lang/Object;)V
 
     iput-object v0, p0, Lio/sentry/android/core/internal/util/a;->e:Ljava/lang/Object;
 
     .line 7
-    new-instance v0, Lm8/b;
+    new-instance v0, Lt8/b;
 
-    const/16 v1, 0x1b
-
-    invoke-direct {v0, v1, p0}, Lm8/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lt8/b;-><init>(ILjava/lang/Object;)V
 
     iput-object v0, p0, Lio/sentry/android/core/internal/util/a;->f:Ljava/lang/Object;
 
@@ -158,7 +158,7 @@
 
     .line 17
     .line 18
-    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 19
     .line 20
@@ -228,7 +228,7 @@
 
     .line 12
     :cond_0
-    invoke-static {p0}, Lw7/c;->F(Landroid/content/Context;)Z
+    invoke-static {p0}, LM3/u;->A(Landroid/content/Context;)Z
 
     .line 13
     .line 14
@@ -252,7 +252,7 @@
 
     .line 23
     .line 24
-    invoke-interface {p1, p0, p2, p3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, p0, p2, p3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 25
     .line 26
@@ -287,7 +287,7 @@
 
     .line 37
     .line 38
-    invoke-interface {p1, p2, p3, p0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {p1, p2, p3, p0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 39
     .line 40
@@ -344,7 +344,7 @@
 
     .line 21
     :cond_0
-    invoke-static {v0}, Lw7/c;->F(Landroid/content/Context;)Z
+    invoke-static {v0}, LM3/u;->A(Landroid/content/Context;)Z
 
     .line 22
     .line 23
@@ -371,7 +371,7 @@
 
     .line 33
     .line 34
-    invoke-interface {v1, v0, v2, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v0, v2, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 35
     .line 36
@@ -410,7 +410,7 @@
 
     .line 52
     .line 53
-    invoke-interface {v1, v0, v2, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v0, v2, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 54
     .line 55
@@ -450,7 +450,7 @@
 
     .line 70
     .line 71
-    invoke-interface {v1, v0, v2, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v0, v2, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 72
     .line 73
@@ -540,7 +540,7 @@
 
     .line 108
     .line 109
-    invoke-interface {v1, v2, v3, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v1, v2, v3, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 110
     .line 111
@@ -588,7 +588,7 @@
 
     .line 18
     :cond_0
-    invoke-static {v0}, Lw7/c;->F(Landroid/content/Context;)Z
+    invoke-static {v0}, LM3/u;->A(Landroid/content/Context;)Z
 
     .line 19
     .line 20
@@ -615,7 +615,7 @@
 
     .line 30
     .line 31
-    invoke-interface {v1, v0, v2, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v0, v2, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 32
     .line 33
@@ -653,7 +653,7 @@
 
     .line 48
     .line 49
-    invoke-interface {v1, v0, v2, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v0, v2, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 50
     .line 51
@@ -711,7 +711,7 @@
 
     .line 72
     .line 73
-    invoke-interface {v1, v2, v3, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v1, v2, v3, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 74
     .line 75
@@ -1075,7 +1075,7 @@
 
     .line 55
     .line 56
-    invoke-interface {v1, v2, v3, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v1, v2, v3, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 57
     .line 58
@@ -1155,19 +1155,19 @@
 
     .line 8
     .line 9
-    iput-object v1, v0, Ll8/c;->b:Lm8/b;
+    iput-object v1, v0, Ll8/c;->b:Lt8/b;
 
     .line 10
     .line 11
-    iput-object v1, v0, Ll8/c;->c:LU7/e;
+    iput-object v1, v0, Ll8/c;->c:Lbg/i;
 
     .line 12
     .line 13
-    iput-object v1, v0, Ll8/c;->d:LA0/C;
+    iput-object v1, v0, Ll8/c;->d:Lj8/c;
 
     .line 14
     .line 15
-    iput-object v1, v0, Ll8/c;->e:Lj8/c;
+    iput-object v1, v0, Ll8/c;->e:Lm8/b;
 
     .line 16
     .line 17
@@ -1175,7 +1175,7 @@
 
     .line 18
     .line 19
-    invoke-static {}, Lp8/d;->l()Lp8/d;
+    invoke-static {}, Lp8/d;->u()Lp8/d;
 
     .line 20
     .line 21
@@ -1191,7 +1191,7 @@
 
     .line 26
     .line 27
-    check-cast v1, Lm8/b;
+    check-cast v1, Lt8/b;
 
     .line 28
     .line 29
@@ -1199,7 +1199,7 @@
 
     .line 30
     .line 31
-    check-cast v2, LU7/e;
+    check-cast v2, Lbg/i;
 
     .line 32
     .line 33
@@ -1207,7 +1207,7 @@
 
     .line 34
     .line 35
-    check-cast v3, LA0/C;
+    check-cast v3, Lj8/c;
 
     .line 36
     .line 37
@@ -1215,7 +1215,7 @@
 
     .line 38
     .line 39
-    check-cast v4, Lj8/c;
+    check-cast v4, Lm8/b;
 
     .line 40
     .line 41
@@ -1223,19 +1223,19 @@
 
     .line 42
     .line 43
-    iput-object v1, v0, Ll8/c;->b:Lm8/b;
+    iput-object v1, v0, Ll8/c;->b:Lt8/b;
 
     .line 44
     .line 45
-    iput-object v2, v0, Ll8/c;->c:LU7/e;
+    iput-object v2, v0, Ll8/c;->c:Lbg/i;
 
     .line 46
     .line 47
-    iput-object v3, v0, Ll8/c;->d:LA0/C;
+    iput-object v3, v0, Ll8/c;->d:Lj8/c;
 
     .line 48
     .line 49
-    iput-object v4, v0, Ll8/c;->e:Lj8/c;
+    iput-object v4, v0, Ll8/c;->e:Lm8/b;
 
     .line 50
     .line 51
@@ -1250,12 +1250,12 @@
 
     .line 2
     .line 3
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-static {}, LI7/g;->x()LI7/g;
+    invoke-static {}, LI7/g;->p()LI7/g;
 
     .line 7
     .line 8
@@ -1275,7 +1275,7 @@
 
     .line 15
     .line 16
-    invoke-static {}, LI7/g;->x()LI7/g;
+    invoke-static {}, LI7/g;->p()LI7/g;
 
     .line 17
     .line 18
@@ -1316,7 +1316,7 @@
     .line 35
     .line 36
     .line 37
-    invoke-static {}, LI7/g;->x()LI7/g;
+    invoke-static {}, LI7/g;->p()LI7/g;
 
     .line 38
     .line 39
@@ -1349,7 +1349,7 @@
 
     .line 53
     .line 54
-    invoke-static {}, LI7/g;->x()LI7/g;
+    invoke-static {}, LI7/g;->p()LI7/g;
 
     .line 55
     .line 56
@@ -1382,7 +1382,7 @@
     .line 68
     .line 69
     :goto_0
-    invoke-static {v0}, Li1/c;->B(Ljava/lang/String;)V
+    invoke-static {v0}, LF/h;->z(Ljava/lang/String;)V
 
     .line 70
     .line 71
@@ -1410,7 +1410,7 @@
     .line 82
     .line 83
     .line 84
-    invoke-static {}, Lt8/a;->w()Lt8/a;
+    invoke-static {}, Lt8/a;->n()Lt8/a;
 
     .line 85
     .line 86
@@ -1418,7 +1418,7 @@
     move-result-object v1
 
     .line 88
-    invoke-virtual {v1}, Lt8/a;->v()Ljava/util/concurrent/ExecutorService;
+    invoke-virtual {v1}, Lt8/a;->m()Ljava/util/concurrent/ExecutorService;
 
     .line 89
     .line 90
@@ -1451,7 +1451,7 @@
     .line 103
     .line 104
     .line 105
-    invoke-static {}, Lt8/a;->w()Lt8/a;
+    invoke-static {}, Lt8/a;->n()Lt8/a;
 
     .line 106
     .line 107
@@ -1459,7 +1459,7 @@
     move-result-object v1
 
     .line 109
-    invoke-virtual {v1}, Lt8/a;->v()Ljava/util/concurrent/ExecutorService;
+    invoke-virtual {v1}, Lt8/a;->m()Ljava/util/concurrent/ExecutorService;
 
     .line 110
     .line 111
@@ -1492,7 +1492,7 @@
     .line 124
     .line 125
     .line 126
-    invoke-static {}, Lt8/a;->w()Lt8/a;
+    invoke-static {}, Lt8/a;->n()Lt8/a;
 
     .line 127
     .line 128
@@ -1500,7 +1500,7 @@
     move-result-object v1
 
     .line 130
-    invoke-virtual {v1}, Lt8/a;->v()Ljava/util/concurrent/ExecutorService;
+    invoke-virtual {v1}, Lt8/a;->m()Ljava/util/concurrent/ExecutorService;
 
     .line 131
     .line 132
@@ -1533,7 +1533,7 @@
     .line 145
     .line 146
     .line 147
-    invoke-static {}, Lt8/a;->w()Lt8/a;
+    invoke-static {}, Lt8/a;->n()Lt8/a;
 
     .line 148
     .line 149
@@ -1541,7 +1541,7 @@
     move-result-object v1
 
     .line 151
-    invoke-virtual {v1}, Lt8/a;->v()Ljava/util/concurrent/ExecutorService;
+    invoke-virtual {v1}, Lt8/a;->m()Ljava/util/concurrent/ExecutorService;
 
     .line 152
     .line 153
@@ -1574,7 +1574,7 @@
     .line 166
     .line 167
     .line 168
-    invoke-static {}, Lt8/a;->w()Lt8/a;
+    invoke-static {}, Lt8/a;->n()Lt8/a;
 
     .line 169
     .line 170
@@ -1582,7 +1582,7 @@
     move-result-object v1
 
     .line 172
-    invoke-virtual {v1}, Lt8/a;->v()Ljava/util/concurrent/ExecutorService;
+    invoke-virtual {v1}, Lt8/a;->m()Ljava/util/concurrent/ExecutorService;
 
     .line 173
     .line 174
@@ -1615,7 +1615,7 @@
     .line 187
     .line 188
     .line 189
-    invoke-static {}, Lt8/a;->w()Lt8/a;
+    invoke-static {}, Lt8/a;->n()Lt8/a;
 
     .line 190
     .line 191
@@ -1623,7 +1623,7 @@
     move-result-object v1
 
     .line 193
-    invoke-virtual {v1}, Lt8/a;->v()Ljava/util/concurrent/ExecutorService;
+    invoke-virtual {v1}, Lt8/a;->m()Ljava/util/concurrent/ExecutorService;
 
     .line 194
     .line 195
@@ -1656,7 +1656,7 @@
     .line 208
     .line 209
     .line 210
-    invoke-static {}, Lt8/a;->w()Lt8/a;
+    invoke-static {}, Lt8/a;->n()Lt8/a;
 
     .line 211
     .line 212
@@ -1664,7 +1664,7 @@
     move-result-object v1
 
     .line 214
-    invoke-virtual {v1}, Lt8/a;->v()Ljava/util/concurrent/ExecutorService;
+    invoke-virtual {v1}, Lt8/a;->m()Ljava/util/concurrent/ExecutorService;
 
     .line 215
     .line 216

@@ -1,6 +1,6 @@
 .class final Landroidx/compose/ui/layout/LayoutElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -12,11 +12,11 @@
 
 
 # instance fields
-.field public final b:LNe/g;
+.field public final b:LPe/g;
 
 
 # direct methods
-.method public constructor <init>(LNe/g;)V
+.method public constructor <init>(LPe/g;)V
     .locals 0
 
     .line 1
@@ -25,7 +25,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/compose/ui/layout/LayoutElement;->b:LNe/g;
+    iput-object p1, p0, Landroidx/compose/ui/layout/LayoutElement;->b:LPe/g;
 
     .line 5
     .line 6
@@ -47,11 +47,11 @@
     .line 4
     .line 5
     .line 6
-    iget-object v1, p0, Landroidx/compose/ui/layout/LayoutElement;->b:LNe/g;
+    iget-object v1, p0, Landroidx/compose/ui/layout/LayoutElement;->b:LPe/g;
 
     .line 7
     .line 8
-    iput-object v1, v0, Lo1/C;->o:LNe/g;
+    iput-object v1, v0, Lo1/C;->o:LPe/g;
 
     .line 9
     .line 10
@@ -92,11 +92,11 @@
 
     .line 12
     .line 13
-    iget-object p1, p1, Landroidx/compose/ui/layout/LayoutElement;->b:LNe/g;
+    iget-object p1, p1, Landroidx/compose/ui/layout/LayoutElement;->b:LPe/g;
 
     .line 14
     .line 15
-    iget-object v1, p0, Landroidx/compose/ui/layout/LayoutElement;->b:LNe/g;
+    iget-object v1, p0, Landroidx/compose/ui/layout/LayoutElement;->b:LPe/g;
 
     .line 16
     .line 17
@@ -115,7 +115,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/ui/layout/LayoutElement;->b:LNe/g;
+    iget-object v0, p0, Landroidx/compose/ui/layout/LayoutElement;->b:LPe/g;
 
     .line 2
     .line 3
@@ -138,11 +138,11 @@
 
     .line 2
     .line 3
-    iget-object v0, p0, Landroidx/compose/ui/layout/LayoutElement;->b:LNe/g;
+    iget-object v0, p0, Landroidx/compose/ui/layout/LayoutElement;->b:LPe/g;
 
     .line 4
     .line 5
-    iput-object v0, p1, Lo1/C;->o:LNe/g;
+    iput-object v0, p1, Lo1/C;->o:LPe/g;
 
     .line 6
     .line 7

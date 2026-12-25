@@ -2,112 +2,112 @@ package com.cmic.sso.sdk.c.b;
 
 import java.net.URLEncoder;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class a extends g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public String f23286a = "";
+    public String f22516a = "";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public String f23287b = "";
+    public String f22517b = "";
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public String f23288c = "";
+    public String f22518c = "";
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public String f23289d = "";
+    public String f22519d = "";
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public String f23290e = "";
+    public String f22520e = "";
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public String f23291f = "";
+    public String f22521f = "";
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public String f23292g = "";
+    public String f22522g = "";
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public String f23293h = "";
+    public String f22523h = "";
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public String f23294i = "";
+    public String f22524i = "";
     public String j = "0";
     public String k = "1.0";
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public String f23295l = "";
+    public String f22525l = "";
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public String f23296m = "";
+    public String f22526m = "";
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public String f23297n = "";
+    public String f22527n = "";
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public String f23298o = "";
+    public String f22528o = "";
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public String f23299p = "";
+    public String f22529p = "";
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public String f23300q = "";
+    public String f22530q = "";
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public String f23301r = "";
+    public String f22531r = "";
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public String f23302s = "";
+    public String f22532s = "";
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public String f23303t = "";
+    public String f22533t = "";
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public String f23304u = "002";
+    public String f22534u = "002";
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public String f23305v = "";
+    public String f22535v = "";
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public String f23306w = "";
+    public String f22536w = "";
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public String f23307x = "";
+    public String f22537x = "";
 
     public void a(String str) {
-        this.f23305v = str;
+        this.f22535v = str;
     }
 
     public void b(String str) {
-        this.f23286a = t(str);
+        this.f22516a = t(str);
     }
 
     public void c(String str) {
-        this.f23287b = t(str);
+        this.f22517b = t(str);
     }
 
     public void d(String str) {
-        this.f23288c = t(str);
+        this.f22518c = t(str);
     }
 
     public void e(String str) {
-        this.f23290e = t(str);
+        this.f22520e = t(str);
     }
 
     public void f(String str) {
-        this.f23291f = t(str);
+        this.f22521f = t(str);
     }
 
     public void g(String str) {
-        this.f23292g = URLEncoder.encode(t(str));
+        this.f22522g = URLEncoder.encode(t(str));
     }
 
     public void h(String str) {
-        this.f23293h = URLEncoder.encode(t(str));
+        this.f22523h = URLEncoder.encode(t(str));
     }
 
     public void i(String str) {
-        this.f23294i = URLEncoder.encode(t(str));
+        this.f22524i = URLEncoder.encode(t(str));
     }
 
     public void j(String str) {
@@ -119,35 +119,35 @@ public abstract class a extends g {
     }
 
     public void l(String str) {
-        this.f23296m = t(str);
+        this.f22526m = t(str);
     }
 
     public void m(String str) {
-        this.f23297n = t(str);
+        this.f22527n = t(str);
     }
 
     public void n(String str) {
-        this.f23299p = t(str);
+        this.f22529p = t(str);
     }
 
     public void o(String str) {
-        this.f23300q = t(str);
+        this.f22530q = t(str);
     }
 
     public void p(String str) {
-        this.f23301r = t(str);
+        this.f22531r = t(str);
     }
 
     public void q(String str) {
-        this.f23302s = t(str);
+        this.f22532s = t(str);
     }
 
     public void r(String str) {
-        this.f23303t = t(str);
+        this.f22533t = t(str);
     }
 
     public void s(String str) {
-        this.f23306w = str;
+        this.f22536w = str;
     }
 
     public final String t(String str) {
@@ -155,11 +155,11 @@ public abstract class a extends g {
     }
 
     public void u(String str) {
-        this.f23307x = str;
+        this.f22537x = str;
     }
 
     @Override // com.cmic.sso.sdk.c.b.g
     public String a() {
-        return this.f23288c;
+        return this.f22518c;
     }
 }

@@ -1,6 +1,6 @@
 .class public final Lcom/remote/virtual_key/ui/view/WheelOutRingView;
 .super Landroidx/appcompat/widget/AppCompatImageView;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -20,7 +20,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 8
     .line 9
@@ -28,7 +28,7 @@
     const/4 v1, 0x6
 
     .line 11
-    invoke-static {v0, v1}, Lm5/e;->C(Landroid/content/res/Resources;I)I
+    invoke-static {v0, v1}, LD5/a;->B(Landroid/content/res/Resources;I)I
 
     .line 12
     .line 13
@@ -83,7 +83,7 @@
     mul-float/2addr v0, v1
 
     .line 13
-    invoke-static {v0}, LQe/b;->y(F)I
+    invoke-static {v0}, LSe/b;->r(F)I
 
     .line 14
     .line 15

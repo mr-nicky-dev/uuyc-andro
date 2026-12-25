@@ -20,12 +20,12 @@ import java.util.Iterator;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final int f30914a;
+    private static final int f30131a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static volatile a f8a;
@@ -52,10 +52,10 @@ public class a {
     private HashMap<String, HashMap<String, com.xiaomi.clientreport.data.a>> f14a = new HashMap<>();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private HashMap<String, ArrayList<com.xiaomi.clientreport.data.a>> f30915b = new HashMap<>();
+    private HashMap<String, ArrayList<com.xiaomi.clientreport.data.a>> f30132b = new HashMap<>();
 
     static {
-        f30914a = j.m670a() ? 30 : 10;
+        f30131a = j.m669a() ? 30 : 10;
     }
 
     private a(Context context) {
@@ -81,9 +81,9 @@ public class a {
     }
 
     private void f() {
-        if (a(this.f9a).m174a().isEventUploadSwitchOpen()) {
+        if (a(this.f9a).m173a().isEventUploadSwitchOpen()) {
             bx bxVar = new bx(this.f9a);
-            int eventUploadFrequency = (int) a(this.f9a).m174a().getEventUploadFrequency();
+            int eventUploadFrequency = (int) a(this.f9a).m173a().getEventUploadFrequency();
             if (eventUploadFrequency < 1800) {
                 eventUploadFrequency = 1800;
             }
@@ -93,7 +93,7 @@ public class a {
             synchronized (a.class) {
                 try {
                     if (!ag.a(this.f9a).a((ag.a) bxVar, eventUploadFrequency)) {
-                        ag.a(this.f9a).m246a("100886");
+                        ag.a(this.f9a).m245a("100886");
                         ag.a(this.f9a).a((ag.a) bxVar, eventUploadFrequency);
                     }
                 } catch (Throwable th) {
@@ -104,9 +104,9 @@ public class a {
     }
 
     private void g() {
-        if (a(this.f9a).m174a().isPerfUploadSwitchOpen()) {
+        if (a(this.f9a).m173a().isPerfUploadSwitchOpen()) {
             by byVar = new by(this.f9a);
-            int perfUploadFrequency = (int) a(this.f9a).m174a().getPerfUploadFrequency();
+            int perfUploadFrequency = (int) a(this.f9a).m173a().getPerfUploadFrequency();
             if (perfUploadFrequency < 1800) {
                 perfUploadFrequency = 1800;
             }
@@ -116,7 +116,7 @@ public class a {
             synchronized (a.class) {
                 try {
                     if (!ag.a(this.f9a).a((ag.a) byVar, perfUploadFrequency)) {
-                        ag.a(this.f9a).m246a("100887");
+                        ag.a(this.f9a).m245a("100887");
                         ag.a(this.f9a).a((ag.a) byVar, perfUploadFrequency);
                     }
                 } catch (Throwable th) {
@@ -127,7 +127,7 @@ public class a {
     }
 
     public void c() {
-        if (m174a().isPerfUploadSwitchOpen()) {
+        if (m173a().isPerfUploadSwitchOpen()) {
             bz bzVar = new bz();
             bzVar.a(this.f12a);
             bzVar.a(this.f9a);
@@ -139,12 +139,12 @@ public class a {
     public void b(EventClientReport eventClientReport) {
         IEventProcessor iEventProcessor = this.f11a;
         if (iEventProcessor != null) {
-            iEventProcessor.mo177a(eventClientReport);
+            iEventProcessor.mo176a(eventClientReport);
             if (a() >= 10) {
                 d();
-                ag.a(this.f9a).m246a("100888");
+                ag.a(this.f9a).m245a("100888");
             } else {
-                a(new d(this), f30914a);
+                a(new d(this), f30131a);
             }
         }
     }
@@ -168,18 +168,18 @@ public class a {
     public void b(PerfClientReport perfClientReport) {
         IPerfProcessor iPerfProcessor = this.f12a;
         if (iPerfProcessor != null) {
-            iPerfProcessor.mo177a(perfClientReport);
+            iPerfProcessor.mo176a(perfClientReport);
             if (b() >= 10) {
                 e();
-                ag.a(this.f9a).m246a("100889");
+                ag.a(this.f9a).m245a("100889");
             } else {
-                a(new f(this), f30914a);
+                a(new f(this), f30131a);
             }
         }
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public synchronized Config m174a() {
+    public synchronized Config m173a() {
         try {
             if (this.f10a == null) {
                 this.f10a = Config.defaultConfig(this.f9a);
@@ -193,7 +193,7 @@ public class a {
     /* JADX INFO: Access modifiers changed from: private */
     public int b() {
         HashMap<String, HashMap<String, com.xiaomi.clientreport.data.a>> map = this.f14a;
-        int i10 = 0;
+        int i7 = 0;
         if (map != null) {
             Iterator<String> it = map.keySet().iterator();
             while (it.hasNext()) {
@@ -203,17 +203,17 @@ public class a {
                     while (it2.hasNext()) {
                         com.xiaomi.clientreport.data.a aVar = map2.get(it2.next());
                         if (aVar instanceof PerfClientReport) {
-                            i10 = (int) (((long) i10) + ((PerfClientReport) aVar).perfCounts);
+                            i7 = (int) (((long) i7) + ((PerfClientReport) aVar).perfCounts);
                         }
                     }
                 }
             }
         }
-        return i10;
+        return i7;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m175a() {
+    public void m174a() {
         a(this.f9a).f();
         a(this.f9a).g();
     }
@@ -226,7 +226,7 @@ public class a {
         this.f10a = config;
         this.f11a = iEventProcessor;
         this.f12a = iPerfProcessor;
-        iEventProcessor.setEventMap(this.f30915b);
+        iEventProcessor.setEventMap(this.f30132b);
         this.f12a.setPerfMap(this.f14a);
     }
 
@@ -241,13 +241,13 @@ public class a {
             Config configBuild = Config.getBuilder().setAESKey(ca.a(this.f9a)).setEventEncrypted(this.f10a.isEventEncrypted()).setEventUploadSwitchOpen(z).setEventUploadFrequency(j).setPerfUploadSwitchOpen(z2).setPerfUploadFrequency(j10).build(this.f9a);
             this.f10a = configBuild;
             if (!configBuild.isEventUploadSwitchOpen()) {
-                ag.a(this.f9a).m246a("100886");
+                ag.a(this.f9a).m245a("100886");
             } else if (eventUploadFrequency != configBuild.getEventUploadFrequency()) {
                 com.xiaomi.channel.commonutils.logger.b.c(this.f9a.getPackageName() + "reset event job " + configBuild.getEventUploadFrequency());
                 f();
             }
             if (!this.f10a.isPerfUploadSwitchOpen()) {
-                ag.a(this.f9a).m246a("100887");
+                ag.a(this.f9a).m245a("100887");
                 return;
             }
             if (perfUploadFrequency != configBuild.getPerfUploadFrequency()) {
@@ -258,8 +258,8 @@ public class a {
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public void m176b() {
-        if (m174a().isEventUploadSwitchOpen()) {
+    public void m175b() {
+        if (m173a().isEventUploadSwitchOpen()) {
             bz bzVar = new bz();
             bzVar.a(this.f9a);
             bzVar.a(this.f11a);
@@ -267,42 +267,42 @@ public class a {
         }
     }
 
-    private void a(ag.a aVar, int i10) {
-        ag.a(this.f9a).b(aVar, i10);
+    private void a(ag.a aVar, int i7) {
+        ag.a(this.f9a).b(aVar, i7);
     }
 
     public void a(EventClientReport eventClientReport) {
-        if (m174a().isEventUploadSwitchOpen()) {
+        if (m173a().isEventUploadSwitchOpen()) {
             this.f15a.execute(new b(this, eventClientReport));
         }
     }
 
     public void a(PerfClientReport perfClientReport) {
-        if (m174a().isPerfUploadSwitchOpen()) {
+        if (m173a().isPerfUploadSwitchOpen()) {
             this.f15a.execute(new c(this, perfClientReport));
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public int a() {
-        HashMap<String, ArrayList<com.xiaomi.clientreport.data.a>> map = this.f30915b;
+        HashMap<String, ArrayList<com.xiaomi.clientreport.data.a>> map = this.f30132b;
         if (map == null) {
             return 0;
         }
         Iterator<String> it = map.keySet().iterator();
         int size = 0;
         while (it.hasNext()) {
-            ArrayList<com.xiaomi.clientreport.data.a> arrayList = this.f30915b.get(it.next());
+            ArrayList<com.xiaomi.clientreport.data.a> arrayList = this.f30132b.get(it.next());
             size += arrayList != null ? arrayList.size() : 0;
         }
         return size;
     }
 
-    public EventClientReport a(int i10, String str) {
+    public EventClientReport a(int i7, String str) {
         EventClientReport eventClientReport = new EventClientReport();
         eventClientReport.eventContent = str;
         eventClientReport.eventTime = System.currentTimeMillis();
-        eventClientReport.eventType = i10;
+        eventClientReport.eventType = i7;
         eventClientReport.eventId = bo.a(6);
         eventClientReport.production = 1000;
         eventClientReport.reportType = 1001;

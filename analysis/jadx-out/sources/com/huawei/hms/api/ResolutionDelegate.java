@@ -1,5 +1,6 @@
 package com.huawei.hms.api;
 
+import Z.AbstractC0945a;
 import android.app.Activity;
 import android.content.Intent;
 import android.os.Bundle;
@@ -11,9 +12,8 @@ import com.huawei.hms.adapter.internal.CommonCode;
 import com.huawei.hms.support.log.HMSLog;
 import com.huawei.hms.utils.IntentUtil;
 import java.lang.ref.WeakReference;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ResolutionDelegate implements IBridgeActivityDelegate {
     public static final String CALLBACK_METHOD = "CALLBACK_METHOD";
@@ -57,7 +57,7 @@ public class ResolutionDelegate implements IBridgeActivityDelegate {
         try {
             extras = activity.getIntent().getExtras();
         } catch (Exception e5) {
-            c0.q(e5, new StringBuilder("getExtras exception:"), TAG);
+            AbstractC0945a.u(e5, new StringBuilder("getExtras exception:"), TAG);
             extras = null;
         }
         if (extras != null) {
@@ -71,16 +71,16 @@ public class ResolutionDelegate implements IBridgeActivityDelegate {
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public boolean onBridgeActivityResult(int i10, int i11, Intent intent) {
-        if (i10 != getRequestCode()) {
+    public boolean onBridgeActivityResult(int i7, int i10, Intent intent) {
+        if (i7 != getRequestCode()) {
             return false;
         }
         BusResponseCallback responseCallback = getResponseCallback(CALLBACK_METHOD);
         int iIsHuaweiMobileServicesAvailable = HuaweiApiAvailability.getInstance().isHuaweiMobileServicesAvailable(this.mThisWeakRef.get(), 30000000);
-        if (i11 == -1 && iIsHuaweiMobileServicesAvailable == 0) {
+        if (i10 == -1 && iIsHuaweiMobileServicesAvailable == 0) {
             HMSLog.i(TAG, "Make service available success.");
         } else {
-            responseCallback.innerError(this.mThisWeakRef.get(), i11, "Make service available failed.");
+            responseCallback.innerError(this.mThisWeakRef.get(), i10, "Make service available failed.");
         }
         finishBridgeActivity();
         return true;
@@ -91,6 +91,6 @@ public class ResolutionDelegate implements IBridgeActivityDelegate {
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public void onKeyUp(int i10, KeyEvent keyEvent) {
+    public void onKeyUp(int i7, KeyEvent keyEvent) {
     }
 }

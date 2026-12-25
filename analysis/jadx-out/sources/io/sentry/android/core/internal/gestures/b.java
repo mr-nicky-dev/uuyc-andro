@@ -11,7 +11,7 @@ import android.view.Window;
 import android.view.WindowManager;
 import android.view.accessibility.AccessibilityEvent;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class b implements Window.Callback {
     @Override // android.view.Window.Callback
@@ -45,27 +45,27 @@ public final class b implements Window.Callback {
     }
 
     @Override // android.view.Window.Callback
-    public final boolean onCreatePanelMenu(int i10, Menu menu) {
+    public final boolean onCreatePanelMenu(int i7, Menu menu) {
         return false;
     }
 
     @Override // android.view.Window.Callback
-    public final View onCreatePanelView(int i10) {
+    public final View onCreatePanelView(int i7) {
         return null;
     }
 
     @Override // android.view.Window.Callback
-    public final boolean onMenuItemSelected(int i10, MenuItem menuItem) {
+    public final boolean onMenuItemSelected(int i7, MenuItem menuItem) {
         return false;
     }
 
     @Override // android.view.Window.Callback
-    public final boolean onMenuOpened(int i10, Menu menu) {
+    public final boolean onMenuOpened(int i7, Menu menu) {
         return false;
     }
 
     @Override // android.view.Window.Callback
-    public final boolean onPreparePanel(int i10, View view, Menu menu) {
+    public final boolean onPreparePanel(int i7, View view, Menu menu) {
         return false;
     }
 
@@ -85,7 +85,7 @@ public final class b implements Window.Callback {
     }
 
     @Override // android.view.Window.Callback
-    public final ActionMode onWindowStartingActionMode(ActionMode.Callback callback, int i10) {
+    public final ActionMode onWindowStartingActionMode(ActionMode.Callback callback, int i7) {
         return null;
     }
 
@@ -118,6 +118,6 @@ public final class b implements Window.Callback {
     }
 
     @Override // android.view.Window.Callback
-    public final void onPanelClosed(int i10, Menu menu) {
+    public final void onPanelClosed(int i7, Menu menu) {
     }
 }

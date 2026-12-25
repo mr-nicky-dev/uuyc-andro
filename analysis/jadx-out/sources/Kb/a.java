@@ -1,75 +1,46 @@
 package Kb;
 
-import F.h;
-import F0.C0427b;
-import F0.C0457q;
-import N9.G;
-import Ne.f;
-import S0.p;
-import p267s9.AbstractC2478p2;
-import p267s9.F0;
-import p297ua.h0;
-import p357ye.A;
+import Qe.k;
+import dg.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class a implements f {
+public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f8531a;
+    public final String f8858a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ boolean f8532b;
+    public final String f8859b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ boolean f8533c;
+    public final long f8860c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ Ne.a f8534d;
+    public final boolean f8861d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ Object f8535e;
+    public final b f8862e;
 
-    public /* synthetic */ a(Ib.a aVar, Ne.a aVar2, boolean z, boolean z2, int i10) {
-        this.f8531a = 0;
-        this.f8535e = aVar;
-        this.f8534d = aVar2;
-        this.f8532b = z;
-        this.f8533c = z2;
-    }
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final b f8863f;
 
-    @Override // Ne.f
-    public final Object invoke(Object obj, Object obj2) {
-        switch (this.f8531a) {
-            case 0:
-                ((Integer) obj2).getClass();
-                int iT = C0427b.t(3457);
-                h.a((Ib.a) this.f8535e, this.f8534d, this.f8532b, this.f8533c, (C0457q) obj, iT);
-                break;
-            case 1:
-                ((Integer) obj2).getClass();
-                int iT2 = C0427b.t(1);
-                G.f((String) this.f8535e, this.f8532b, this.f8533c, this.f8534d, (C0457q) obj, iT2);
-                break;
-            case 2:
-                ((Integer) obj2).getClass();
-                int iT3 = C0427b.t(1);
-                F0.x((h0) this.f8535e, this.f8532b, this.f8533c, this.f8534d, (C0457q) obj, iT3);
-                break;
-            default:
-                ((Integer) obj2).getClass();
-                int iT4 = C0427b.t(7);
-                AbstractC2478p2.d((p) this.f8535e, this.f8532b, this.f8533c, this.f8534d, (C0457q) obj, iT4);
-                break;
-        }
-        return A.f48718a;
-    }
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public final Pe.a f8864g;
 
-    public /* synthetic */ a(Object obj, boolean z, boolean z2, Ne.a aVar, int i10, int i11) {
-        this.f8531a = i11;
-        this.f8535e = obj;
-        this.f8532b = z;
-        this.f8533c = z2;
-        this.f8534d = aVar;
+    public a(String str, String str2, b bVar, b bVar2, Pe.a aVar, int i7) {
+        long j = (i7 & 4) != 0 ? 3000L : com.heytap.mcssdk.constant.a.f24483r;
+        boolean z = (i7 & 8) == 0;
+        bVar2 = (i7 & 64) != 0 ? null : bVar2;
+        aVar = (i7 & 128) != 0 ? null : aVar;
+        k.e(str, "title");
+        k.e(str2, "desc");
+        this.f8858a = str;
+        this.f8859b = str2;
+        this.f8860c = j;
+        this.f8861d = z;
+        this.f8862e = bVar;
+        this.f8863f = bVar2;
+        this.f8864g = aVar;
     }
 }

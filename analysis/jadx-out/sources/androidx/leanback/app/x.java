@@ -3,43 +3,43 @@ package androidx.leanback.app;
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class x extends AnimatorListenerAdapter {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f19400a;
+    public final /* synthetic */ int f19941a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ OnboardingSupportFragment f19401b;
+    public final /* synthetic */ OnboardingSupportFragment f19942b;
 
-    public /* synthetic */ x(OnboardingSupportFragment onboardingSupportFragment, int i10, byte b4) {
-        this.f19400a = i10;
-        this.f19401b = onboardingSupportFragment;
+    public /* synthetic */ x(OnboardingSupportFragment onboardingSupportFragment, int i7, byte b4) {
+        this.f19941a = i7;
+        this.f19942b = onboardingSupportFragment;
     }
 
     @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
     public final void onAnimationEnd(Animator animator) {
-        switch (this.f19400a) {
+        switch (this.f19941a) {
             case 0:
-                this.f19401b.j = true;
+                this.f19942b.j = true;
                 break;
             case 1:
-                OnboardingSupportFragment onboardingSupportFragment = this.f19401b;
-                onboardingSupportFragment.f19310f.setText(onboardingSupportFragment.l());
-                onboardingSupportFragment.f19311g.setText(onboardingSupportFragment.k());
+                OnboardingSupportFragment onboardingSupportFragment = this.f19942b;
+                onboardingSupportFragment.f19851f.setText(onboardingSupportFragment.k());
+                onboardingSupportFragment.f19852g.setText(onboardingSupportFragment.j());
                 break;
             case 2:
-                this.f19401b.f19307c.setVisibility(8);
+                this.f19942b.f19848c.setVisibility(8);
                 break;
             default:
-                this.f19401b.f19308d.setVisibility(8);
+                this.f19942b.f19849d.setVisibility(8);
                 break;
         }
     }
 
-    public x(OnboardingSupportFragment onboardingSupportFragment, int i10) {
-        this.f19400a = 1;
-        this.f19401b = onboardingSupportFragment;
+    public x(OnboardingSupportFragment onboardingSupportFragment, int i7) {
+        this.f19941a = 1;
+        this.f19942b = onboardingSupportFragment;
     }
 }

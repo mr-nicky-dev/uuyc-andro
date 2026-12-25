@@ -1,6 +1,6 @@
 .class public Landroidx/leanback/transition/FadeAndShortSlide;
 .super Landroid/transition/Visibility;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public a:LO4/c;
+.field public a:Landroid/support/v4/media/session/f;
 
 .field public b:Landroid/transition/Visibility;
 
@@ -376,7 +376,7 @@
 
     .line 29
     .line 30
-    iput-object p1, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:LO4/c;
+    iput-object p1, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:Landroid/support/v4/media/session/f;
 
     .line 31
     .line 32
@@ -405,7 +405,7 @@
 
     .line 42
     .line 43
-    iput-object p1, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:LO4/c;
+    iput-object p1, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:Landroid/support/v4/media/session/f;
 
     .line 44
     .line 45
@@ -417,7 +417,7 @@
 
     .line 47
     .line 48
-    iput-object p1, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:LO4/c;
+    iput-object p1, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:Landroid/support/v4/media/session/f;
 
     .line 49
     .line 50
@@ -429,7 +429,7 @@
 
     .line 52
     .line 53
-    iput-object p1, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:LO4/c;
+    iput-object p1, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:Landroid/support/v4/media/session/f;
 
     .line 54
     .line 55
@@ -441,7 +441,7 @@
 
     .line 57
     .line 58
-    iput-object p1, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:LO4/c;
+    iput-object p1, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:Landroid/support/v4/media/session/f;
 
     .line 59
     .line 60
@@ -453,7 +453,7 @@
 
     .line 62
     .line 63
-    iput-object p1, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:LO4/c;
+    iput-object p1, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:Landroid/support/v4/media/session/f;
 
     .line 64
     .line 65
@@ -664,11 +664,11 @@
     move-result v6
 
     .line 29
-    iget-object v5, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:LO4/c;
+    iget-object v5, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:Landroid/support/v4/media/session/f;
 
     .line 30
     .line 31
-    invoke-virtual {v5, p0, p1, p2, v2}, LO4/c;->b0(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
+    invoke-virtual {v5, p0, p1, p2, v2}, Landroid/support/v4/media/session/f;->A(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
 
     .line 32
     .line 33
@@ -684,11 +684,11 @@
     move-result v7
 
     .line 39
-    iget-object v8, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:LO4/c;
+    iget-object v8, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:Landroid/support/v4/media/session/f;
 
     .line 40
     .line 41
-    invoke-virtual {v8, p0, p1, p2, v2}, LO4/c;->c0(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
+    invoke-virtual {v8, p0, p1, p2, v2}, Landroid/support/v4/media/session/f;->B(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
 
     .line 42
     .line 43
@@ -721,7 +721,7 @@
     move-object v0, p2
 
     .line 54
-    invoke-static/range {v0 .. v9}, LY4/b;->l(Landroid/view/View;Landroid/transition/TransitionValues;IIFFFFLandroid/animation/TimeInterpolator;Landroidx/leanback/transition/FadeAndShortSlide;)Landroid/animation/ObjectAnimator;
+    invoke-static/range {v0 .. v9}, Li1/c;->u(Landroid/view/View;Landroid/transition/TransitionValues;IIFFFFLandroid/animation/TimeInterpolator;Landroidx/leanback/transition/FadeAndShortSlide;)Landroid/animation/ObjectAnimator;
 
     .line 55
     .line 56
@@ -854,11 +854,11 @@
     move-result v4
 
     .line 30
-    iget-object v6, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:LO4/c;
+    iget-object v6, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:Landroid/support/v4/media/session/f;
 
     .line 31
     .line 32
-    invoke-virtual {v6, p0, p1, p2, v2}, LO4/c;->b0(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
+    invoke-virtual {v6, p0, p1, p2, v2}, Landroid/support/v4/media/session/f;->A(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
 
     .line 33
     .line 34
@@ -877,11 +877,11 @@
     move-result v5
 
     .line 41
-    iget-object v8, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:LO4/c;
+    iget-object v8, p0, Landroidx/leanback/transition/FadeAndShortSlide;->a:Landroid/support/v4/media/session/f;
 
     .line 42
     .line 43
-    invoke-virtual {v8, p0, p1, p2, v2}, LO4/c;->c0(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
+    invoke-virtual {v8, p0, p1, p2, v2}, Landroid/support/v4/media/session/f;->B(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
 
     .line 44
     .line 45
@@ -911,7 +911,7 @@
     move-object v1, p3
 
     .line 55
-    invoke-static/range {v0 .. v9}, LY4/b;->l(Landroid/view/View;Landroid/transition/TransitionValues;IIFFFFLandroid/animation/TimeInterpolator;Landroidx/leanback/transition/FadeAndShortSlide;)Landroid/animation/ObjectAnimator;
+    invoke-static/range {v0 .. v9}, Li1/c;->u(Landroid/view/View;Landroid/transition/TransitionValues;IIFFFFLandroid/animation/TimeInterpolator;Landroidx/leanback/transition/FadeAndShortSlide;)Landroid/animation/ObjectAnimator;
 
     .line 56
     .line 57

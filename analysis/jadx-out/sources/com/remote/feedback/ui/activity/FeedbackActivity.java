@@ -1,53 +1,55 @@
 package com.remote.feedback.ui.activity;
 
-import B9.H;
-import Ha.a;
-import Oe.k;
+import A9.c;
+import Ae.j;
+import Ae.n;
+import Ae.q;
+import E.e;
+import Ja.a;
+import Qe.k;
+import U3.f;
+import Y4.b;
 import com.alibaba.android.arouter.facade.annotation.Route;
 import com.netease.uuremote.R;
 import com.remote.provider.BlinkActivity;
 import com.tencent.mars.xlog.Log;
 import java.io.File;
 import java.util.UUID;
-import p025ba.n;
-import p179m5.b;
-import p223p4.g;
-import p357ye.i;
-import p357ye.m;
-import p357ye.p;
+import p055da.o;
+import p104gf.H;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Route(path = "/feedback/FeedbackActivity")
 public final class FeedbackActivity extends BlinkActivity {
 
     /* JADX INFO: renamed from: M, reason: collision with root package name */
-    public static final /* synthetic */ int f29478M = 0;
+    public static final /* synthetic */ int f28694M = 0;
 
     /* JADX INFO: renamed from: I, reason: collision with root package name */
-    public final p f29479I = g.j(a.f7374i, this);
-    public final Object J = p179m5.a.J(i.f48730c, new H(27, this));
+    public final q f28695I = e.l(a.f8557i, this);
+    public final Object J = f.I(j.f1684c, new c(28, this));
 
     /* JADX INFO: renamed from: K, reason: collision with root package name */
-    public final String f29480K;
+    public final String f28696K;
 
     /* JADX INFO: renamed from: L, reason: collision with root package name */
-    public ef.H f29481L;
+    public H f28697L;
 
     public FeedbackActivity() {
         String string = UUID.randomUUID().toString();
         k.d(string, "toString(...)");
-        this.f29480K = string;
+        this.f28696K = string;
     }
 
     public static final void P(FeedbackActivity feedbackActivity) {
-        n.p(feedbackActivity.Q().f6055e);
-        n.p(feedbackActivity.Q().f6052b);
-        n.A(feedbackActivity.Q().f6053c);
+        o.p(feedbackActivity.Q().f7587e);
+        o.p(feedbackActivity.Q().f7584b);
+        o.A(feedbackActivity.Q().f7585c);
     }
 
-    public final Fa.a Q() {
-        return (Fa.a) this.f29479I.getValue();
+    public final Ha.a Q() {
+        return (Ha.a) this.f28695I.getValue();
     }
 
     @Override // android.app.Activity
@@ -57,13 +59,13 @@ public final class FeedbackActivity extends BlinkActivity {
     }
 
     /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
-    /* JADX WARN: Code duplicated, block: B:40:0x0119  */
+    /* JADX WARN: Code duplicated, block: B:40:0x011b  */
     /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r7v0, types: [java.lang.Object, ye.h] */
+    /* JADX WARN: Type inference failed for: r7v0, types: [Ae.i, java.lang.Object] */
     /*  JADX ERROR: JadxRuntimeException in pass: IfRegionVisitor
         jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r10v7 java.lang.Object, still in use, count: 2, list:
-          (r10v7 java.lang.Object) from 0x0172: PHI (r10 I:??) = (r10v4 java.lang.Object), (r10v7 java.lang.Object) binds: [B:62:0x0171, B:96:0x0172] A[DONT_GENERATE, DONT_INLINE]
-          (r10v7 java.lang.Object) from 0x0164: CHECK_CAST (ye.k) (r10v7 java.lang.Object)
+          (r10v7 java.lang.Object) from 0x0174: PHI (r10 I:??) = (r10v4 java.lang.Object), (r10v7 java.lang.Object) binds: [B:63:0x0173, B:97:0x0174] A[DONT_GENERATE, DONT_INLINE]
+          (r10v7 java.lang.Object) from 0x0166: CHECK_CAST (Ae.l) (r10v7 java.lang.Object)
         	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
         	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
         	at jadx.core.utils.InsnRemover.unbindInsn(InsnRemover.java:93)
@@ -79,7 +81,7 @@ public final class FeedbackActivity extends BlinkActivity {
     @Override // com.remote.provider.BlinkActivity, com.remote.provider.BaseActivity, androidx.fragment.app.G, p031c.k, android.app.Activity
     public final void onCreate(android.os.Bundle r21) {
         /*
-            Method dump skipped, instruction units count: 648
+            Method dump skipped, instruction units count: 650
             To view this dump add '--comments-level debug' option
         */
         throw new UnsupportedOperationException("Method not decompiled: com.remote.feedback.ui.activity.FeedbackActivity.onCreate(android.os.Bundle):void");
@@ -87,27 +89,27 @@ public final class FeedbackActivity extends BlinkActivity {
 
     @Override // com.remote.provider.BaseActivity, androidx.appcompat.app.AppCompatActivity, androidx.fragment.app.G, android.app.Activity
     public final void onDestroy() {
-        Object objP;
-        ef.H h5 = this.f29481L;
+        Object objS;
+        H h5 = this.f28697L;
         if (h5 != null) {
             h5.d(null);
             try {
-                objP = (String) h5.G();
+                objS = (String) h5.F();
             } catch (Throwable th) {
-                objP = b.p(th);
+                objS = b.s(th);
             }
-            if (objP instanceof m) {
-                objP = null;
+            if (objS instanceof n) {
+                objS = null;
             }
-            String str = (String) objP;
+            String str = (String) objS;
             if (str != null) {
                 String strConcat = "discard prepared log zip: ".concat(str);
                 k.e(strConcat, "message");
-                Log.i("[" + p257rb.a.f44651b + "][FeedbackActivity]", strConcat);
+                Log.i("[" + p284tb.a.f46656b + "][FeedbackActivity]", strConcat);
                 new File(str).delete();
             }
         }
-        this.f29481L = null;
+        this.f28697L = null;
         super.onDestroy();
     }
 }

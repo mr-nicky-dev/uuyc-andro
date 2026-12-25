@@ -10,11 +10,11 @@ import java.util.Map;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class JSONUtils {
-    private static void addIndentBlank(StringBuilder sb2, int i10) {
-        for (int i11 = 0; i11 < i10; i11++) {
+    private static void addIndentBlank(StringBuilder sb2, int i7) {
+        for (int i10 = 0; i10 < i7; i10++) {
             try {
                 sb2.append('\t');
             } catch (Exception e5) {
@@ -55,12 +55,12 @@ public class JSONUtils {
             try {
                 if (!"".equals(str)) {
                     StringBuilder sb2 = new StringBuilder();
-                    int i10 = 0;
+                    int i7 = 0;
                     char c10 = 0;
                     boolean z = false;
-                    int i11 = 0;
-                    while (i10 < str.length()) {
-                        char cCharAt = str.charAt(i10);
+                    int i10 = 0;
+                    while (i7 < str.length()) {
+                        char cCharAt = str.charAt(i7);
                         if (cCharAt == '\"') {
                             if (c10 != '\\') {
                                 z = !z;
@@ -70,14 +70,14 @@ public class JSONUtils {
                             sb2.append(cCharAt);
                             if (c10 != '\\' && !z) {
                                 sb2.append('\n');
-                                addIndentBlank(sb2, i11);
+                                addIndentBlank(sb2, i10);
                             }
                         } else if (cCharAt == '{') {
                             sb2.append(cCharAt);
                             if (!z) {
                                 sb2.append('\n');
-                                i11++;
-                                addIndentBlank(sb2, i11);
+                                i10++;
+                                addIndentBlank(sb2, i10);
                             }
                         } else if (cCharAt != '}') {
                             switch (cCharAt) {
@@ -85,8 +85,8 @@ public class JSONUtils {
                                     sb2.append(cCharAt);
                                     if (!z) {
                                         sb2.append('\n');
-                                        i11++;
-                                        addIndentBlank(sb2, i11);
+                                        i10++;
+                                        addIndentBlank(sb2, i10);
                                     }
                                     break;
                                 case '\\':
@@ -94,8 +94,8 @@ public class JSONUtils {
                                 case ']':
                                     if (!z) {
                                         sb2.append('\n');
-                                        i11--;
-                                        addIndentBlank(sb2, i11);
+                                        i10--;
+                                        addIndentBlank(sb2, i10);
                                     }
                                     sb2.append(cCharAt);
                                     break;
@@ -106,12 +106,12 @@ public class JSONUtils {
                         } else {
                             if (!z) {
                                 sb2.append('\n');
-                                i11--;
-                                addIndentBlank(sb2, i11);
+                                i10--;
+                                addIndentBlank(sb2, i10);
                             }
                             sb2.append(cCharAt);
                         }
-                        i10++;
+                        i7++;
                         c10 = cCharAt;
                     }
                     return sb2.toString();

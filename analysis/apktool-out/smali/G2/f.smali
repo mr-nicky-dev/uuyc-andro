@@ -1,6 +1,6 @@
 .class public abstract LG2/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -26,7 +26,7 @@
 
 .field public final c:Ljava/lang/Object;
 
-.field public final d:LQe/b;
+.field public final d:Lio/sentry/config/a;
 
 .field public e:Z
 
@@ -163,7 +163,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/Object;LQe/b;)V
+.method public constructor <init>(Ljava/lang/Object;Lio/sentry/config/a;)V
     .locals 2
 
     .line 1
@@ -246,7 +246,7 @@
 
     .line 41
     .line 42
-    iput-object p2, p0, LG2/f;->d:LQe/b;
+    iput-object p2, p0, LG2/f;->d:Lio/sentry/config/a;
 
     .line 43
     .line 44
@@ -569,7 +569,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, LG2/f;->d:LQe/b;
+    iget-object v0, p0, LG2/f;->d:Lio/sentry/config/a;
 
     .line 2
     .line 3
@@ -577,7 +577,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0, v1, p1}, LQe/b;->A(Ljava/lang/Object;F)V
+    invoke-virtual {v0, v1, p1}, Lio/sentry/config/a;->L(Ljava/lang/Object;F)V
 
     .line 6
     .line 7
@@ -622,15 +622,15 @@
     move-result-object v0
 
     .line 27
-    check-cast v0, LYd/h;
+    check-cast v0, Lae/g;
 
     .line 28
     .line 29
-    iget-object v1, v0, LYd/h;->a:LX7/a;
+    iget-object v1, v0, Lae/g;->a:LXc/o;
 
     .line 30
     .line 31
-    iget-object v0, v0, LYd/h;->b:Lcom/remote/widget/floatwindow/FloatingEdgeView;
+    iget-object v0, v0, Lae/g;->b:Lcom/remote/widget/floatwindow/FloatingEdgeView;
 
     .line 32
     .line 33
@@ -650,7 +650,7 @@
     move-result-object v0
 
     .line 41
-    invoke-virtual {v1, v0}, LX7/a;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v0}, LXc/o;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 42
     .line 43
@@ -753,7 +753,7 @@
 
     .line 19
     .line 20
-    iget-object v0, p0, LG2/f;->d:LQe/b;
+    iget-object v0, p0, LG2/f;->d:Lio/sentry/config/a;
 
     .line 21
     .line 22
@@ -761,7 +761,7 @@
 
     .line 23
     .line 24
-    invoke-virtual {v0, v1}, LQe/b;->r(Ljava/lang/Object;)F
+    invoke-virtual {v0, v1}, Lio/sentry/config/a;->r(Ljava/lang/Object;)F
 
     .line 25
     .line 26
@@ -856,7 +856,7 @@
 
     .line 71
     .line 72
-    iget-object v2, v0, LG2/b;->d:LU3/m;
+    iget-object v2, v0, LG2/b;->d:Lr8/c;
 
     .line 73
     .line 74
@@ -864,29 +864,29 @@
 
     .line 75
     .line 76
-    new-instance v2, LU3/m;
+    new-instance v2, Lr8/c;
 
     .line 77
     .line 78
-    iget-object v3, v0, LG2/b;->c:LA0/C;
+    iget-object v3, v0, LG2/b;->c:Lj8/c;
 
     .line 79
     .line 80
-    invoke-direct {v2, v3}, LU3/m;-><init>(LA0/C;)V
+    invoke-direct {v2, v3}, Lr8/c;-><init>(Lj8/c;)V
 
     .line 81
     .line 82
     .line 83
-    iput-object v2, v0, LG2/b;->d:LU3/m;
+    iput-object v2, v0, LG2/b;->d:Lr8/c;
 
     .line 84
     .line 85
     :cond_1
-    iget-object v0, v0, LG2/b;->d:LU3/m;
+    iget-object v0, v0, LG2/b;->d:Lr8/c;
 
     .line 86
     .line 87
-    iget-object v2, v0, LU3/m;->c:Ljava/lang/Object;
+    iget-object v2, v0, Lr8/c;->c:Ljava/lang/Object;
 
     .line 88
     .line 89
@@ -894,7 +894,7 @@
 
     .line 90
     .line 91
-    iget-object v0, v0, LU3/m;->d:Ljava/lang/Object;
+    iget-object v0, v0, Lr8/c;->d:Ljava/lang/Object;
 
     .line 92
     .line 93

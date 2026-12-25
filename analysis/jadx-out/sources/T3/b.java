@@ -12,9 +12,9 @@ import android.view.ViewStructure;
 import android.view.autofill.AutofillId;
 import android.view.contentcapture.ContentCaptureSession;
 import androidx.work.impl.foreground.SystemForegroundService;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class b {
     public static ContentCaptureSession a(View view) {
@@ -49,8 +49,8 @@ public abstract class b {
         contentCaptureSession.notifyViewsDisappeared(autofillId, jArr);
     }
 
-    public static Object i(int i10) {
-        switch (AbstractC2594p.l(i10)) {
+    public static Object i(int i7) {
+        switch (AbstractC2552p.l(i7)) {
             case 0:
                 return BlendMode.CLEAR;
             case 1:
@@ -114,31 +114,31 @@ public abstract class b {
         }
     }
 
-    public static Insets j(int i10, int i11, int i12, int i13) {
-        return Insets.of(i10, i11, i12, i13);
+    public static Insets j(int i7, int i10, int i11, int i12) {
+        return Insets.of(i7, i10, i11, i12);
     }
 
     public static void k(A4.a aVar, Object obj) {
         aVar.setBlendMode((BlendMode) obj);
     }
 
-    public static void l(SystemForegroundService systemForegroundService, int i10, Notification notification, int i11) {
-        systemForegroundService.startForeground(i10, notification, i11);
+    public static void l(SystemForegroundService systemForegroundService, int i7, Notification notification, int i10) {
+        systemForegroundService.startForeground(i7, notification, i10);
     }
 
-    public static void m(SystemForegroundService systemForegroundService, int i10, Notification notification, int i11) {
+    public static void m(SystemForegroundService systemForegroundService, int i7, Notification notification, int i10) {
         try {
-            systemForegroundService.startForeground(i10, notification, i11);
+            systemForegroundService.startForeground(i7, notification, i10);
         } catch (ForegroundServiceStartNotAllowedException e5) {
             q qVarD = q.d();
-            String str = SystemForegroundService.f20286e;
-            if (qVarD.f8773a <= 5) {
+            String str = SystemForegroundService.f20837e;
+            if (qVarD.f9045a <= 5) {
                 Log.w(str, "Unable to start foreground service", e5);
             }
         } catch (SecurityException e8) {
             q qVarD2 = q.d();
-            String str2 = SystemForegroundService.f20286e;
-            if (qVarD2.f8773a <= 5) {
+            String str2 = SystemForegroundService.f20837e;
+            if (qVarD2.f9045a <= 5) {
                 Log.w(str2, "Unable to start foreground service", e8);
             }
         }

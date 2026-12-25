@@ -1,41 +1,41 @@
 package com.xuexiang.xupdate.entity;
 
-import Gd.a;
+import Id.a;
 import android.os.Parcel;
 import android.os.Parcelable;
-import p143jd.d;
+import p171ld.d;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class UpdateEntity implements Parcelable {
     public static final Parcelable.Creator<UpdateEntity> CREATOR = new a(23);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public boolean f32282a;
+    public boolean f31502a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f32283b;
+    public boolean f31503b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f32284c;
+    public boolean f31504c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f32285d;
+    public int f31505d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public String f32286e;
+    public String f31506e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public String f32287f;
+    public String f31507f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public DownloadEntity f32288g;
+    public DownloadEntity f31508g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public boolean f32289h;
+    public boolean f31509h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public boolean f32290i;
+    public boolean f31510i;
     public d j;
 
     @Override // android.os.Parcelable
@@ -44,19 +44,19 @@ public class UpdateEntity implements Parcelable {
     }
 
     public final String toString() {
-        return "UpdateEntity{mHasUpdate=" + this.f32282a + ", mIsForce=" + this.f32283b + ", mIsIgnorable=" + this.f32284c + ", mVersionCode=" + this.f32285d + ", mVersionName='" + this.f32286e + "', mUpdateContent='" + this.f32287f + "', mDownloadEntity=" + this.f32288g + ", mIsSilent=" + this.f32289h + ", mIsAutoInstall=" + this.f32290i + ", mIUpdateHttpService=" + this.j + '}';
+        return "UpdateEntity{mHasUpdate=" + this.f31502a + ", mIsForce=" + this.f31503b + ", mIsIgnorable=" + this.f31504c + ", mVersionCode=" + this.f31505d + ", mVersionName='" + this.f31506e + "', mUpdateContent='" + this.f31507f + "', mDownloadEntity=" + this.f31508g + ", mIsSilent=" + this.f31509h + ", mIsAutoInstall=" + this.f31510i + ", mIUpdateHttpService=" + this.j + '}';
     }
 
     @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i10) {
-        parcel.writeByte(this.f32282a ? (byte) 1 : (byte) 0);
-        parcel.writeByte(this.f32283b ? (byte) 1 : (byte) 0);
-        parcel.writeByte(this.f32284c ? (byte) 1 : (byte) 0);
-        parcel.writeInt(this.f32285d);
-        parcel.writeString(this.f32286e);
-        parcel.writeString(this.f32287f);
-        parcel.writeParcelable(this.f32288g, i10);
-        parcel.writeByte(this.f32289h ? (byte) 1 : (byte) 0);
-        parcel.writeByte(this.f32290i ? (byte) 1 : (byte) 0);
+    public final void writeToParcel(Parcel parcel, int i7) {
+        parcel.writeByte(this.f31502a ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.f31503b ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.f31504c ? (byte) 1 : (byte) 0);
+        parcel.writeInt(this.f31505d);
+        parcel.writeString(this.f31506e);
+        parcel.writeString(this.f31507f);
+        parcel.writeParcelable(this.f31508g, i7);
+        parcel.writeByte(this.f31509h ? (byte) 1 : (byte) 0);
+        parcel.writeByte(this.f31510i ? (byte) 1 : (byte) 0);
     }
 }

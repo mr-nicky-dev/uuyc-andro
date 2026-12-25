@@ -1,6 +1,6 @@
 .class public final LZ0/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LZ0/p;
@@ -53,7 +53,42 @@
     return-void
 .end method
 
-.method public final b(LZ0/F;LGf/l;)V
+.method public final b()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, LZ0/b;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Landroid/graphics/Canvas;->save()I
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+.method public final c()V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, LZ0/b;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-static {v0, v1}, LZ0/I;->i(Landroid/graphics/Canvas;Z)V
+
+    .line 5
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public final d(LZ0/F;LIf/l;)V
     .locals 2
 
     .line 1
@@ -77,7 +112,7 @@
 
     .line 10
     .line 11
-    iget-object p2, p2, LGf/l;->c:Ljava/lang/Object;
+    iget-object p2, p2, LIf/l;->c:Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -110,7 +145,7 @@
     throw p1
 .end method
 
-.method public final c(LZ0/f;LGf/l;)V
+.method public final e(FJLIf/l;)V
     .locals 4
 
     .line 1
@@ -118,92 +153,63 @@
 
     .line 2
     .line 3
-    invoke-static {p1}, LZ0/I;->h(LZ0/f;)Landroid/graphics/Bitmap;
+    const/16 v1, 0x20
 
     .line 4
     .line 5
+    shr-long v1, p2, v1
+
     .line 6
-    move-result-object p1
-
     .line 7
-    const-wide/16 v1, 0x0
-
-    .line 8
-    .line 9
-    long-to-int v3, v1
-
-    .line 10
-    invoke-static {v3}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 11
-    .line 12
-    .line 13
-    move-result v3
-
-    .line 14
     long-to-int v1, v1
 
-    .line 15
+    .line 8
     invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
 
-    .line 16
-    .line 17
-    .line 18
+    .line 9
+    .line 10
+    .line 11
     move-result v1
 
+    .line 12
+    const-wide v2, 0xffffffffL
+
+    .line 13
+    .line 14
+    .line 15
+    .line 16
+    .line 17
+    and-long/2addr p2, v2
+
+    .line 18
+    long-to-int p2, p2
+
     .line 19
-    iget-object p2, p2, LGf/l;->c:Ljava/lang/Object;
+    invoke-static {p2}, Ljava/lang/Float;->intBitsToFloat(I)F
 
     .line 20
     .line 21
-    check-cast p2, Landroid/graphics/Paint;
-
     .line 22
+    move-result p2
+
     .line 23
-    invoke-virtual {v0, p1, v3, v1, p2}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
+    iget-object p3, p4, LIf/l;->c:Ljava/lang/Object;
 
     .line 24
     .line 25
+    check-cast p3, Landroid/graphics/Paint;
+
     .line 26
+    .line 27
+    invoke-virtual {v0, v1, p2, p1, p3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+
+    .line 28
+    .line 29
+    .line 30
     return-void
 .end method
 
-.method public final d()V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, LZ0/b;->a:Landroid/graphics/Canvas;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroid/graphics/Canvas;->save()I
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
-
-.method public final e()V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, LZ0/b;->a:Landroid/graphics/Canvas;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x0
-
-    .line 4
-    invoke-static {v0, v1}, LZ0/I;->i(Landroid/graphics/Canvas;Z)V
-
-    .line 5
-    .line 6
-    .line 7
-    return-void
-.end method
-
-.method public final g(LY0/c;LGf/l;)V
+.method public final g(LY0/c;LIf/l;)V
     .locals 7
 
     .line 1
@@ -227,7 +233,7 @@
 
     .line 10
     .line 11
-    iget-object p1, p2, LGf/l;->c:Ljava/lang/Object;
+    iget-object p1, p2, LIf/l;->c:Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -346,7 +352,46 @@
     return-void
 .end method
 
-.method public final j(FFFFFFLGf/l;)V
+.method public final j(FFFFLIf/l;)V
+    .locals 6
+
+    .line 1
+    iget-object v0, p0, LZ0/b;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    iget-object p5, p5, LIf/l;->c:Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    move-object v5, p5
+
+    .line 6
+    check-cast v5, Landroid/graphics/Paint;
+
+    .line 7
+    .line 8
+    move v1, p1
+
+    .line 9
+    move v2, p2
+
+    .line 10
+    move v3, p3
+
+    .line 11
+    move v4, p4
+
+    .line 12
+    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+.method public final k(FFFFFFLIf/l;)V
     .locals 8
 
     .line 1
@@ -354,7 +399,7 @@
 
     .line 2
     .line 3
-    iget-object p7, p7, LGf/l;->c:Ljava/lang/Object;
+    iget-object p7, p7, LIf/l;->c:Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -391,7 +436,7 @@
     return-void
 .end method
 
-.method public final k(JJLGf/l;)V
+.method public final l(JJLIf/l;)V
     .locals 7
 
     .line 1
@@ -468,7 +513,7 @@
     move-result v4
 
     .line 36
-    iget-object p3, p5, LGf/l;->c:Ljava/lang/Object;
+    iget-object p3, p5, LIf/l;->c:Ljava/lang/Object;
 
     .line 37
     .line 38
@@ -493,45 +538,6 @@
     .line 45
     .line 46
     .line 47
-    return-void
-.end method
-
-.method public final l(FFFFLGf/l;)V
-    .locals 6
-
-    .line 1
-    iget-object v0, p0, LZ0/b;->a:Landroid/graphics/Canvas;
-
-    .line 2
-    .line 3
-    iget-object p5, p5, LGf/l;->c:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    move-object v5, p5
-
-    .line 6
-    check-cast v5, Landroid/graphics/Paint;
-
-    .line 7
-    .line 8
-    move v1, p1
-
-    .line 9
-    move v2, p2
-
-    .line 10
-    move v3, p3
-
-    .line 11
-    move v4, p4
-
-    .line 12
-    invoke-virtual/range {v0 .. v5}, Landroid/graphics/Canvas;->drawRect(FFFFLandroid/graphics/Paint;)V
-
-    .line 13
-    .line 14
-    .line 15
     return-void
 .end method
 
@@ -623,59 +629,7 @@
     return-void
 .end method
 
-.method public final p(FFFFFFLGf/l;)V
-    .locals 9
-
-    .line 1
-    iget-object v0, p0, LZ0/b;->a:Landroid/graphics/Canvas;
-
-    .line 2
-    .line 3
-    move-object/from16 v1, p7
-
-    .line 4
-    .line 5
-    iget-object v1, v1, LGf/l;->c:Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    move-object v8, v1
-
-    .line 8
-    check-cast v8, Landroid/graphics/Paint;
-
-    .line 9
-    .line 10
-    const/4 v7, 0x1
-
-    .line 11
-    move v1, p1
-
-    .line 12
-    move v2, p2
-
-    .line 13
-    move v3, p3
-
-    .line 14
-    move v4, p4
-
-    .line 15
-    move v5, p5
-
-    .line 16
-    move v6, p6
-
-    .line 17
-    invoke-virtual/range {v0 .. v8}, Landroid/graphics/Canvas;->drawArc(FFFFFFZLandroid/graphics/Paint;)V
-
-    .line 18
-    .line 19
-    .line 20
-    return-void
-.end method
-
-.method public final q()V
+.method public final p()V
     .locals 1
 
     .line 1
@@ -691,7 +645,7 @@
     return-void
 .end method
 
-.method public final r(LZ0/f;JJJJLGf/l;)V
+.method public final q(LZ0/f;JJJJLIf/l;)V
     .locals 8
 
     .line 1
@@ -746,7 +700,7 @@
 
     .line 26
     .line 27
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 28
     .line 29
@@ -815,7 +769,7 @@
 
     .line 59
     .line 60
-    invoke-static {p2}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 61
     .line 62
@@ -874,7 +828,7 @@
 
     .line 86
     .line 87
-    iget-object p3, p3, LGf/l;->c:Ljava/lang/Object;
+    iget-object p3, p3, LIf/l;->c:Ljava/lang/Object;
 
     .line 88
     .line 89
@@ -890,7 +844,7 @@
     return-void
 .end method
 
-.method public final s(FJLGf/l;)V
+.method public final r(LZ0/f;LIf/l;)V
     .locals 4
 
     .line 1
@@ -898,59 +852,105 @@
 
     .line 2
     .line 3
-    const/16 v1, 0x20
+    invoke-static {p1}, LZ0/I;->h(LZ0/f;)Landroid/graphics/Bitmap;
 
     .line 4
     .line 5
-    shr-long v1, p2, v1
-
     .line 6
+    move-result-object p1
+
     .line 7
-    long-to-int v1, v1
+    const-wide/16 v1, 0x0
 
     .line 8
+    .line 9
+    long-to-int v3, v1
+
+    .line 10
+    invoke-static {v3}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v3
+
+    .line 14
+    long-to-int v1, v1
+
+    .line 15
     invoke-static {v1}, Ljava/lang/Float;->intBitsToFloat(I)F
 
-    .line 9
-    .line 10
-    .line 11
-    move-result v1
-
-    .line 12
-    const-wide v2, 0xffffffffL
-
-    .line 13
-    .line 14
-    .line 15
     .line 16
     .line 17
-    and-long/2addr p2, v2
-
     .line 18
-    long-to-int p2, p2
+    move-result v1
 
     .line 19
-    invoke-static {p2}, Ljava/lang/Float;->intBitsToFloat(I)F
+    iget-object p2, p2, LIf/l;->c:Ljava/lang/Object;
 
     .line 20
     .line 21
-    .line 22
-    move-result p2
+    check-cast p2, Landroid/graphics/Paint;
 
+    .line 22
     .line 23
-    iget-object p3, p4, LGf/l;->c:Ljava/lang/Object;
+    invoke-virtual {v0, p1, v3, v1, p2}, Landroid/graphics/Canvas;->drawBitmap(Landroid/graphics/Bitmap;FFLandroid/graphics/Paint;)V
 
     .line 24
     .line 25
-    check-cast p3, Landroid/graphics/Paint;
-
     .line 26
-    .line 27
-    invoke-virtual {v0, v1, p2, p1, p3}, Landroid/graphics/Canvas;->drawCircle(FFFLandroid/graphics/Paint;)V
+    return-void
+.end method
 
-    .line 28
-    .line 29
-    .line 30
+.method public final s(FFFFFFLIf/l;)V
+    .locals 9
+
+    .line 1
+    iget-object v0, p0, LZ0/b;->a:Landroid/graphics/Canvas;
+
+    .line 2
+    .line 3
+    move-object/from16 v1, p7
+
+    .line 4
+    .line 5
+    iget-object v1, v1, LIf/l;->c:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    move-object v8, v1
+
+    .line 8
+    check-cast v8, Landroid/graphics/Paint;
+
+    .line 9
+    .line 10
+    const/4 v7, 0x1
+
+    .line 11
+    move v1, p1
+
+    .line 12
+    move v2, p2
+
+    .line 13
+    move v3, p3
+
+    .line 14
+    move v4, p4
+
+    .line 15
+    move v5, p5
+
+    .line 16
+    move v6, p6
+
+    .line 17
+    invoke-virtual/range {v0 .. v8}, Landroid/graphics/Canvas;->drawArc(FFFFFFZLandroid/graphics/Paint;)V
+
+    .line 18
+    .line 19
+    .line 20
     return-void
 .end method
 

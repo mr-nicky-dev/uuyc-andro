@@ -1,6 +1,6 @@
 package U7;
 
-import F.h;
+import U3.f;
 import com.netease.ntunisdk.base.utils.HashUtil;
 import java.io.FileInputStream;
 import java.io.IOException;
@@ -8,16 +8,16 @@ import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final HashMap f13340a;
+    public static final HashMap f13827a;
 
     static {
         HashMap map = new HashMap();
-        f13340a = map;
+        f13827a = map;
         try {
             map.put(HashUtil.Algorithm.MD5, MessageDigest.getInstance(HashUtil.Algorithm.MD5));
             map.put(HashUtil.Algorithm.SHA1, MessageDigest.getInstance(HashUtil.Algorithm.SHA1));
@@ -32,27 +32,27 @@ public abstract class c {
     /* JADX WARN: Type inference failed for: r1v1 */
     /* JADX WARN: Type inference failed for: r1v2, types: [java.io.FileInputStream] */
     public static synchronized String a(String str, String str2) {
-        FileInputStream fileInputStreamH;
-        int i10;
+        FileInputStream fileInputStreamJ;
+        int i7;
         ?? r4 = 0;
         if (str == null) {
             return null;
         }
-        MessageDigest messageDigest = (MessageDigest) f13340a.get(str.toUpperCase());
+        MessageDigest messageDigest = (MessageDigest) f13827a.get(str.toUpperCase());
         try {
             if (messageDigest == null) {
                 return null;
             }
             try {
-                fileInputStreamH = h.h(new FileInputStream(str2), str2);
+                fileInputStreamJ = f.j(new FileInputStream(str2), str2);
                 try {
                     byte[] bArr = new byte[32768];
                     while (true) {
-                        int i11 = fileInputStreamH.read(bArr);
-                        if (i11 == -1) {
+                        int i10 = fileInputStreamJ.read(bArr);
+                        if (i10 == -1) {
                             break;
                         }
-                        messageDigest.update(bArr, 0, i11);
+                        messageDigest.update(bArr, 0, i10);
                         throw th;
                     }
                     byte[] bArrDigest = messageDigest.digest();
@@ -62,7 +62,7 @@ public abstract class c {
                     }
                     String string = sb2.toString();
                     try {
-                        fileInputStreamH.close();
+                        fileInputStreamJ.close();
                     } catch (IOException e5) {
                         e5.printStackTrace();
                     }
@@ -70,9 +70,9 @@ public abstract class c {
                 } catch (IOException e8) {
                     e = e8;
                     e.printStackTrace();
-                    if (fileInputStreamH != null) {
+                    if (fileInputStreamJ != null) {
                         try {
-                            fileInputStreamH.close();
+                            fileInputStreamJ.close();
                         } catch (IOException e10) {
                             e10.printStackTrace();
                         }
@@ -81,7 +81,7 @@ public abstract class c {
                 }
             } catch (IOException e11) {
                 e = e11;
-                fileInputStreamH = null;
+                fileInputStreamJ = null;
             } catch (Throwable th) {
                 th = th;
                 if (r4 != 0) {
@@ -101,7 +101,7 @@ public abstract class c {
 
     public static synchronized String b(byte[] bArr) {
         try {
-            MessageDigest messageDigest = (MessageDigest) f13340a.get(HashUtil.Algorithm.SHA1.toUpperCase());
+            MessageDigest messageDigest = (MessageDigest) f13827a.get(HashUtil.Algorithm.SHA1.toUpperCase());
             if (messageDigest == null) {
                 return null;
             }

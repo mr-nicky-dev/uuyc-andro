@@ -1,6 +1,6 @@
 .class final Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -12,11 +12,11 @@
 
 
 # instance fields
-.field public final b:LC0/Y;
+.field public final b:LC0/d0;
 
 
 # direct methods
-.method public constructor <init>(LC0/Y;)V
+.method public constructor <init>(LC0/d0;)V
     .locals 0
 
     .line 1
@@ -25,7 +25,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;->b:LC0/Y;
+    iput-object p1, p0, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;->b:LC0/d0;
 
     .line 5
     .line 6
@@ -42,11 +42,11 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;->b:LC0/Y;
+    iget-object v1, p0, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;->b:LC0/d0;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lx0/e;-><init>(LC0/Y;)V
+    invoke-direct {v0, v1}, Lx0/e;-><init>(LC0/d0;)V
 
     .line 6
     .line 7
@@ -82,11 +82,11 @@
 
     .line 10
     .line 11
-    iget-object p1, p1, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;->b:LC0/Y;
+    iget-object p1, p1, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;->b:LC0/d0;
 
     .line 12
     .line 13
-    iget-object v0, p0, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;->b:LC0/Y;
+    iget-object v0, p0, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;->b:LC0/d0;
 
     .line 14
     .line 15
@@ -113,7 +113,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;->b:LC0/Y;
+    iget-object v0, p0, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;->b:LC0/d0;
 
     .line 2
     .line 3
@@ -136,11 +136,11 @@
 
     .line 2
     .line 3
-    iget-object v0, p0, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;->b:LC0/Y;
+    iget-object v0, p0, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;->b:LC0/d0;
 
     .line 4
     .line 5
-    iput-object v0, p1, Lx0/e;->q:LC0/Y;
+    iput-object v0, p1, Lx0/e;->q:LC0/d0;
 
     .line 6
     .line 7

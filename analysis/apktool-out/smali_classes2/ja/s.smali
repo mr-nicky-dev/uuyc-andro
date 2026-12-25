@@ -1,22 +1,41 @@
-.class public final Lja/s;
+.class public abstract Lja/s;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# virtual methods
-.method public final serializer()Lwf/b;
-    .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Lwf/b;"
-        }
-    .end annotation
+# static fields
+.field public static final a:LAe/q;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    sget-object v0, Lja/r;->a:Lja/r;
+    new-instance v0, Lhd/d;
 
     .line 2
     .line 3
-    return-object v0
+    const/16 v1, 0x11
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Lhd/d;-><init>(I)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    sput-object v0, Lja/s;->a:LAe/q;
+
+    .line 13
+    .line 14
+    return-void
 .end method

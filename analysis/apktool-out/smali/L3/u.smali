@@ -1,10 +1,10 @@
 .class public final LL3/u;
-.super LU3/f;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Landroidx/leanback/widget/f0;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic f:I
+.field public final synthetic b:I
 
 
 # direct methods
@@ -12,7 +12,7 @@
     .locals 0
 
     .line 1
-    iput p1, p0, LL3/u;->f:I
+    iput p1, p0, LL3/u;->b:I
 
     .line 2
     .line 3
@@ -30,7 +30,7 @@
     .locals 1
 
     .line 1
-    iget v0, p0, LL3/u;->f:I
+    iget v0, p0, LL3/u;->b:I
 
     .line 2
     .line 3

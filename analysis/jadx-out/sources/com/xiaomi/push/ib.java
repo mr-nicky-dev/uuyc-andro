@@ -3,7 +3,7 @@ package com.xiaomi.push;
 import com.netease.ntunisdk.base.ConstProp;
 import com.netease.ntunisdk.base.PadEvent;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum ib {
     Registration(1),
@@ -48,19 +48,19 @@ public enum ib {
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final int f494a;
 
-    ib(int i10) {
-        this.f494a = i10;
+    ib(int i7) {
+        this.f494a = i7;
     }
 
     public int a() {
         return this.f494a;
     }
 
-    public static ib a(int i10) {
-        if (i10 == 200) {
+    public static ib a(int i7) {
+        if (i7 == 200) {
             return SimulatorJob;
         }
-        switch (i10) {
+        switch (i7) {
             case 1:
                 return Registration;
             case 2:
@@ -100,7 +100,7 @@ public enum ib {
             case 19:
                 return ExpandTopicInXmq;
             default:
-                switch (i10) {
+                switch (i7) {
                     case 22:
                         return SendMessageNew;
                     case 23:
@@ -108,7 +108,7 @@ public enum ib {
                     case 24:
                         return DeleteInvalidMessage;
                     default:
-                        switch (i10) {
+                        switch (i7) {
                             case 99:
                                 return BadAction;
                             case 100:
@@ -124,7 +124,7 @@ public enum ib {
                             case 105:
                                 return BatchMessage;
                             default:
-                                switch (i10) {
+                                switch (i7) {
                                     case 107:
                                         return StatCounter;
                                     case 108:
@@ -134,7 +134,7 @@ public enum ib {
                                     case ConstProp.NT_SHARE_TYPE_KAKAO /* 110 */:
                                         return UpdateRegistration;
                                     default:
-                                        switch (i10) {
+                                        switch (i7) {
                                             case 112:
                                                 return BatchMessageNew;
                                             case ConstProp.NT_SHARE_TYPE_VK /* 113 */:

@@ -6,21 +6,21 @@ import android.animation.AnimatorListenerAdapter;
 import android.view.View;
 import android.view.ViewGroup;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b extends AnimatorListenerAdapter {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ BaseSlider f23962a;
+    public final /* synthetic */ BaseSlider f23193a;
 
     public b(BaseSlider baseSlider) {
-        this.f23962a = baseSlider;
+        this.f23193a = baseSlider;
     }
 
     @Override // android.animation.AnimatorListenerAdapter, android.animation.Animator.AnimatorListener
     public final void onAnimationEnd(Animator animator) {
         super.onAnimationEnd(animator);
-        View view = this.f23962a;
+        View view = this.f23193a;
         View rootView = view.getRootView();
         ViewGroup viewGroup = (ViewGroup) rootView.findViewById(R.id.content);
         if (viewGroup == null) {
@@ -29,7 +29,7 @@ public final class b extends AnimatorListenerAdapter {
         if (viewGroup != null) {
             viewGroup.getOverlay();
         }
-        int i10 = BaseSlider.f23922G;
+        int i7 = BaseSlider.f23153G;
         throw null;
     }
 }

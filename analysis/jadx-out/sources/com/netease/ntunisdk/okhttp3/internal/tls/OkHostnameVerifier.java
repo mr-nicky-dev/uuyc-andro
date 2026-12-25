@@ -32,7 +32,7 @@ public final class OkHostnameVerifier implements HostnameVerifier {
         return arrayList;
     }
 
-    private static List<String> getSubjectAltNames(X509Certificate x509Certificate, int i10) {
+    private static List<String> getSubjectAltNames(X509Certificate x509Certificate, int i7) {
         Integer num;
         String str;
         ArrayList arrayList = new ArrayList();
@@ -42,7 +42,7 @@ public final class OkHostnameVerifier implements HostnameVerifier {
                 return Collections.EMPTY_LIST;
             }
             for (List<?> list : subjectAlternativeNames) {
-                if (list != null && list.size() >= 2 && (num = (Integer) list.get(0)) != null && num.intValue() == i10 && (str = (String) list.get(1)) != null) {
+                if (list != null && list.size() >= 2 && (num = (Integer) list.get(0)) != null && num.intValue() == i7 && (str = (String) list.get(1)) != null) {
                     arrayList.add(str);
                 }
             }
@@ -55,8 +55,8 @@ public final class OkHostnameVerifier implements HostnameVerifier {
     private boolean verifyIpAddress(String str, X509Certificate x509Certificate) {
         List<String> subjectAltNames = getSubjectAltNames(x509Certificate, 7);
         int size = subjectAltNames.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            if (str.equalsIgnoreCase(subjectAltNames.get(i10))) {
+        for (int i7 = 0; i7 < size; i7++) {
+            if (str.equalsIgnoreCase(subjectAltNames.get(i7))) {
                 return true;
             }
         }

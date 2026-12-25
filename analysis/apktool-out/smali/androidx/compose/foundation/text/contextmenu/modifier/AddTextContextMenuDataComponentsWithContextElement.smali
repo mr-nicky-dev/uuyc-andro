@@ -1,6 +1,6 @@
 .class final Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -12,11 +12,11 @@
 
 
 # instance fields
-.field public final b:LC0/k0;
+.field public final b:LC0/q0;
 
 
 # direct methods
-.method public constructor <init>(LC0/k0;)V
+.method public constructor <init>(LC0/q0;)V
     .locals 0
 
     .line 1
@@ -25,7 +25,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;->b:LC0/k0;
+    iput-object p1, p0, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;->b:LC0/q0;
 
     .line 5
     .line 6
@@ -47,11 +47,11 @@
     .line 4
     .line 5
     .line 6
-    iget-object v1, p0, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;->b:LC0/k0;
+    iget-object v1, p0, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;->b:LC0/q0;
 
     .line 7
     .line 8
-    iput-object v1, v0, Lx0/b;->q:LC0/k0;
+    iput-object v1, v0, Lx0/b;->q:LC0/q0;
 
     .line 9
     .line 10
@@ -59,7 +59,7 @@
 
     .line 11
     .line 12
-    new-instance v2, Lt4/i;
+    new-instance v2, Lt9/d2;
 
     .line 13
     .line 14
@@ -67,7 +67,7 @@
 
     .line 15
     .line 16
-    invoke-direct {v2, v3, v0}, Lt4/i;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v3, v0}, Lt9/d2;-><init>(ILjava/lang/Object;)V
 
     .line 17
     .line 18
@@ -77,7 +77,7 @@
     .line 20
     .line 21
     .line 22
-    iput-object v2, v1, Lx0/a;->o:Lt4/i;
+    iput-object v2, v1, Lx0/a;->o:Lt9/d2;
 
     .line 23
     .line 24
@@ -117,11 +117,11 @@
 
     .line 10
     .line 11
-    iget-object p1, p1, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;->b:LC0/k0;
+    iget-object p1, p1, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;->b:LC0/q0;
 
     .line 12
     .line 13
-    iget-object v0, p0, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;->b:LC0/k0;
+    iget-object v0, p0, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;->b:LC0/q0;
 
     .line 14
     .line 15
@@ -148,7 +148,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;->b:LC0/k0;
+    iget-object v0, p0, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;->b:LC0/q0;
 
     .line 2
     .line 3
@@ -171,11 +171,11 @@
 
     .line 2
     .line 3
-    iget-object v0, p0, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;->b:LC0/k0;
+    iget-object v0, p0, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;->b:LC0/q0;
 
     .line 4
     .line 5
-    iput-object v0, p1, Lx0/b;->q:LC0/k0;
+    iput-object v0, p1, Lx0/b;->q:LC0/q0;
 
     .line 6
     .line 7

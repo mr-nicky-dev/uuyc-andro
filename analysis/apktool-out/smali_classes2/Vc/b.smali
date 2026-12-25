@@ -1,94 +1,165 @@
-.class public final synthetic LVc/b;
-.super LOe/i;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements LNe/f;
+.class public final LVc/b;
+.super LVc/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# static fields
-.field public static final i:LVc/b;
+# instance fields
+.field public a:J
 
-
-# direct methods
-.method static constructor <clinit>()V
-    .locals 6
-
-    .line 1
-    new-instance v0, LVc/b;
-
-    .line 2
-    .line 3
-    const-string v4, "<init>(Ljava/lang/String;Ljava/lang/String;)V"
-
-    .line 4
-    .line 5
-    const/4 v5, 0x0
-
-    .line 6
-    const/4 v1, 0x2
-
-    .line 7
-    const-class v2, LVc/d;
-
-    .line 8
-    .line 9
-    const-string v3, "<init>"
-
-    .line 10
-    .line 11
-    invoke-direct/range {v0 .. v5}, LOe/i;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
-
-    .line 12
-    .line 13
-    .line 14
-    sput-object v0, LVc/b;->i:LVc/b;
-
-    .line 15
-    .line 16
-    return-void
-.end method
+.field public b:Z
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final a(LDf/z;)V
+    .locals 2
 
     .line 1
-    check-cast p1, Ljava/lang/String;
+    const-string v0, "action"
 
     .line 2
     .line 3
-    check-cast p2, Ljava/lang/String;
+    invoke-virtual {p1, v0}, LDf/z;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 4
     .line 5
-    const-string v0, "p0"
-
     .line 6
+    move-result-object v0
+
     .line 7
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    check-cast v0, LDf/m;
 
     .line 8
     .line 9
+    if-eqz v0, :cond_0
+
     .line 10
-    const-string v0, "p1"
-
     .line 11
-    .line 12
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0}, LDf/n;->i(LDf/m;)LDf/E;
 
+    .line 12
     .line 13
     .line 14
+    :cond_0
+    const-string v0, "cursor_type"
+
     .line 15
-    new-instance v0, LVc/d;
-
     .line 16
-    .line 17
-    invoke-direct {v0, p1, p2}, LVc/d;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, LDf/z;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 17
     .line 18
     .line 19
+    move-result-object v0
+
     .line 20
-    return-object v0
+    check-cast v0, LDf/m;
+
+    .line 21
+    .line 22
+    if-eqz v0, :cond_1
+
+    .line 23
+    .line 24
+    invoke-static {v0}, LDf/n;->i(LDf/m;)LDf/E;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v0
+
+    .line 28
+    invoke-static {v0}, LDf/n;->j(LDf/E;)Ljava/lang/Long;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+
+    .line 32
+    if-eqz v0, :cond_1
+
+    .line 33
+    .line 34
+    invoke-virtual {v0}, Ljava/lang/Long;->longValue()J
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-wide v0
+
+    .line 38
+    goto :goto_0
+
+    .line 39
+    :cond_1
+    const-wide/16 v0, 0x7f00
+
+    .line 40
+    .line 41
+    :goto_0
+    iput-wide v0, p0, LVc/b;->a:J
+
+    .line 42
+    .line 43
+    const-string v0, "obsoleted"
+
+    .line 44
+    .line 45
+    invoke-virtual {p1, v0}, LDf/z;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-object p1
+
+    .line 49
+    check-cast p1, LDf/m;
+
+    .line 50
+    .line 51
+    if-eqz p1, :cond_2
+
+    .line 52
+    .line 53
+    invoke-static {p1}, LDf/n;->i(LDf/m;)LDf/E;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object p1
+
+    .line 57
+    invoke-static {p1}, LDf/n;->e(LDf/E;)Ljava/lang/Boolean;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object p1
+
+    .line 61
+    if-eqz p1, :cond_2
+
+    .line 62
+    .line 63
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 64
+    .line 65
+    .line 66
+    move-result p1
+
+    .line 67
+    goto :goto_1
+
+    .line 68
+    :cond_2
+    const/4 p1, 0x0
+
+    .line 69
+    :goto_1
+    iput-boolean p1, p0, LVc/b;->b:Z
+
+    .line 70
+    .line 71
+    return-void
 .end method

@@ -1,6 +1,6 @@
 .class public final Landroidx/compose/ui/window/PopupLayout;
 .super Landroidx/compose/ui/platform/AbstractComposeView;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -14,21 +14,21 @@
 # instance fields
 .field public final A:[I
 
-.field public i:LNe/a;
+.field public i:LPe/a;
 
-.field public j:LR1/y;
+.field public j:LR1/w;
 
 .field public k:Ljava/lang/String;
 
 .field public final l:Landroid/view/View;
 
-.field public final m:LR1/w;
+.field public final m:LR1/u;
 
 .field public final n:Landroid/view/WindowManager;
 
 .field public final o:Landroid/view/WindowManager$LayoutParams;
 
-.field public p:LR1/x;
+.field public p:LR1/v;
 
 .field public q:LN1/m;
 
@@ -42,7 +42,7 @@
 
 .field public final v:Landroid/graphics/Rect;
 
-.field public final w:LQ0/u;
+.field public final w:LQ0/v;
 
 .field public x:LG6/c;
 
@@ -52,7 +52,7 @@
 
 
 # direct methods
-.method public constructor <init>(LNe/a;LR1/y;Ljava/lang/String;Landroid/view/View;LN1/c;LR1/x;Ljava/util/UUID;)V
+.method public constructor <init>(LPe/a;LR1/w;Ljava/lang/String;Landroid/view/View;LN1/c;LR1/v;Ljava/util/UUID;)V
     .locals 3
 
     .line 1
@@ -68,7 +68,7 @@
 
     .line 6
     .line 7
-    new-instance v0, LR1/v;
+    new-instance v0, LR1/t;
 
     .line 8
     .line 9
@@ -81,7 +81,7 @@
 
     .line 13
     :cond_0
-    new-instance v0, LR1/w;
+    new-instance v0, LR1/u;
 
     .line 14
     .line 15
@@ -107,11 +107,11 @@
     .line 24
     .line 25
     .line 26
-    iput-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->i:LNe/a;
+    iput-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->i:LPe/a;
 
     .line 27
     .line 28
-    iput-object p2, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/y;
+    iput-object p2, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/w;
 
     .line 29
     .line 30
@@ -123,7 +123,7 @@
 
     .line 33
     .line 34
-    iput-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->m:LR1/w;
+    iput-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->m:LR1/u;
 
     .line 35
     .line 36
@@ -151,7 +151,7 @@
 
     .line 47
     .line 48
-    invoke-static {p1, p2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 49
     .line 50
@@ -182,11 +182,11 @@
 
     .line 64
     .line 65
-    iget-object p2, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/y;
+    iget-object p2, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/w;
 
     .line 66
     .line 67
-    invoke-static {p4}, LR1/o;->c(Landroid/view/View;)Z
+    invoke-static {p4}, LR1/n;->c(Landroid/view/View;)Z
 
     .line 68
     .line 69
@@ -194,11 +194,11 @@
     move-result p3
 
     .line 71
-    iget-boolean v0, p2, LR1/y;->b:Z
+    iget-boolean v0, p2, LR1/w;->b:Z
 
     .line 72
     .line 73
-    iget p2, p2, LR1/y;->a:I
+    iget p2, p2, LR1/w;->a:I
 
     .line 74
     .line 75
@@ -312,7 +312,7 @@
 
     .line 127
     .line 128
-    iput-object p6, p0, Landroidx/compose/ui/window/PopupLayout;->p:LR1/x;
+    iput-object p6, p0, Landroidx/compose/ui/window/PopupLayout;->p:LR1/v;
 
     .line 129
     .line 130
@@ -348,231 +348,232 @@
 
     .line 145
     .line 146
-    new-instance p1, LD3/a;
+    new-instance p1, LBg/t;
 
     .line 147
     .line 148
-    const/4 p2, 0x7
+    const/16 p2, 0x9
 
     .line 149
-    invoke-direct {p1, p2, p0}, LD3/a;-><init>(ILjava/lang/Object;)V
-
     .line 150
+    invoke-direct {p1, p2, p0}, LBg/t;-><init>(ILjava/lang/Object;)V
+
     .line 151
     .line 152
-    invoke-static {p1}, Landroidx/compose/runtime/d;->e(LNe/a;)LF0/E;
-
     .line 153
+    invoke-static {p1}, Landroidx/compose/runtime/d;->e(LPe/a;)LF0/E;
+
     .line 154
     .line 155
-    move-result-object p1
-
     .line 156
-    iput-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->u:LF0/E;
+    move-result-object p1
 
     .line 157
+    iput-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->u:LF0/E;
+
     .line 158
+    .line 159
     const/16 p1, 0x8
 
-    .line 159
     .line 160
+    .line 161
     int-to-float p1, p1
 
-    .line 161
+    .line 162
     new-instance p2, Landroid/graphics/Rect;
 
-    .line 162
     .line 163
+    .line 164
     invoke-direct {p2}, Landroid/graphics/Rect;-><init>()V
 
-    .line 164
     .line 165
     .line 166
+    .line 167
     iput-object p2, p0, Landroidx/compose/ui/window/PopupLayout;->v:Landroid/graphics/Rect;
 
-    .line 167
     .line 168
-    new-instance p2, LQ0/u;
-
     .line 169
-    .line 170
-    new-instance p3, LR1/h;
+    new-instance p2, LQ0/v;
 
+    .line 170
     .line 171
+    new-instance p3, LR1/g;
+
     .line 172
+    .line 173
     const/4 p6, 0x2
 
-    .line 173
-    invoke-direct {p3, p0, p6}, LR1/h;-><init>(Landroidx/compose/ui/window/PopupLayout;I)V
-
     .line 174
+    invoke-direct {p3, p0, p6}, LR1/g;-><init>(Landroidx/compose/ui/window/PopupLayout;I)V
+
     .line 175
     .line 176
-    invoke-direct {p2, p3}, LQ0/u;-><init>(LNe/d;)V
-
     .line 177
+    invoke-direct {p2, p3}, LQ0/v;-><init>(LPe/d;)V
+
     .line 178
     .line 179
-    iput-object p2, p0, Landroidx/compose/ui/window/PopupLayout;->w:LQ0/u;
-
     .line 180
+    iput-object p2, p0, Landroidx/compose/ui/window/PopupLayout;->w:LQ0/v;
+
     .line 181
+    .line 182
     const p2, 0x1020002
 
-    .line 182
     .line 183
     .line 184
+    .line 185
     invoke-virtual {p0, p2}, Landroid/view/View;->setId(I)V
 
-    .line 185
     .line 186
     .line 187
+    .line 188
     invoke-static {p4}, Landroidx/lifecycle/S;->g(Landroid/view/View;)Landroidx/lifecycle/v;
 
-    .line 188
     .line 189
     .line 190
-    move-result-object p2
-
     .line 191
-    invoke-static {p0, p2}, Landroidx/lifecycle/S;->n(Landroid/view/View;Landroidx/lifecycle/v;)V
+    move-result-object p2
 
     .line 192
+    invoke-static {p0, p2}, Landroidx/lifecycle/S;->n(Landroid/view/View;Landroidx/lifecycle/v;)V
+
     .line 193
     .line 194
+    .line 195
     invoke-static {p4}, Landroidx/lifecycle/S;->h(Landroid/view/View;)Landroidx/lifecycle/e0;
 
-    .line 195
     .line 196
     .line 197
-    move-result-object p2
-
     .line 198
-    invoke-static {p0, p2}, Landroidx/lifecycle/S;->o(Landroid/view/View;Landroidx/lifecycle/e0;)V
+    move-result-object p2
 
     .line 199
+    invoke-static {p0, p2}, Landroidx/lifecycle/S;->o(Landroid/view/View;Landroidx/lifecycle/e0;)V
+
     .line 200
     .line 201
-    invoke-static {p4}, Lde/e;->z(Landroid/view/View;)Lj3/g;
-
     .line 202
+    invoke-static {p4}, Lm5/c;->u(Landroid/view/View;)Lj3/g;
+
     .line 203
     .line 204
-    move-result-object p2
-
     .line 205
-    invoke-static {p0, p2}, Lde/e;->a0(Landroid/view/View;Lj3/g;)V
+    move-result-object p2
 
     .line 206
+    invoke-static {p0, p2}, Lm5/c;->D(Landroid/view/View;Lj3/g;)V
+
     .line 207
     .line 208
+    .line 209
     new-instance p2, Ljava/lang/StringBuilder;
 
-    .line 209
     .line 210
+    .line 211
     const-string p3, "Popup:"
 
-    .line 211
     .line 212
+    .line 213
     invoke-direct {p2, p3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
-    .line 213
     .line 214
     .line 215
+    .line 216
     invoke-virtual {p2, p7}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
-    .line 216
     .line 217
     .line 218
+    .line 219
     invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
-    .line 219
     .line 220
     .line 221
+    .line 222
     move-result-object p2
 
-    .line 222
+    .line 223
     const p3, 0x7f0b016b
 
-    .line 223
     .line 224
     .line 225
+    .line 226
     invoke-virtual {p0, p3, p2}, Landroid/view/View;->setTag(ILjava/lang/Object;)V
 
-    .line 226
     .line 227
     .line 228
+    .line 229
     const/4 p2, 0x0
 
-    .line 229
+    .line 230
     invoke-virtual {p0, p2}, Landroid/view/ViewGroup;->setClipChildren(Z)V
 
-    .line 230
     .line 231
     .line 232
+    .line 233
     invoke-interface {p5, p1}, LN1/c;->g0(F)F
 
-    .line 233
     .line 234
     .line 235
+    .line 236
     move-result p1
 
-    .line 236
+    .line 237
     invoke-virtual {p0, p1}, Landroid/view/View;->setElevation(F)V
 
-    .line 237
     .line 238
     .line 239
-    new-instance p1, LR1/s;
-
     .line 240
-    .line 241
-    invoke-direct {p1, p2}, LR1/s;-><init>(I)V
+    new-instance p1, LR1/r;
 
+    .line 241
     .line 242
+    invoke-direct {p1, p2}, LR1/r;-><init>(I)V
+
     .line 243
     .line 244
+    .line 245
     invoke-virtual {p0, p1}, Landroid/view/View;->setOutlineProvider(Landroid/view/ViewOutlineProvider;)V
 
-    .line 245
     .line 246
     .line 247
-    sget-object p1, LR1/r;->a:LN0/e;
-
     .line 248
+    sget-object p1, LR1/q;->a:LN0/e;
+
     .line 249
+    .line 250
     invoke-static {p1}, Landroidx/compose/runtime/d;->j(Ljava/lang/Object;)LF0/b0;
 
-    .line 250
     .line 251
     .line 252
+    .line 253
     move-result-object p1
 
-    .line 253
+    .line 254
     iput-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->y:LF0/b0;
 
-    .line 254
     .line 255
+    .line 256
     const/4 p1, 0x2
 
-    .line 256
+    .line 257
     new-array p1, p1, [I
 
-    .line 257
     .line 258
+    .line 259
     iput-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->A:[I
 
-    .line 259
     .line 260
+    .line 261
     return-void
 .end method
 
-.method private final getContent()LNe/f;
+.method private final getContent()LPe/f;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/f;"
+            "LPe/f;"
         }
     .end annotation
 
@@ -593,7 +594,7 @@
     move-result-object v0
 
     .line 9
-    check-cast v0, LNe/f;
+    check-cast v0, LPe/f;
 
     .line 10
     .line 11
@@ -638,7 +639,7 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->m:LR1/w;
+    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->m:LR1/u;
 
     .line 2
     .line 3
@@ -660,7 +661,7 @@
     .line 11
     .line 12
     .line 13
-    sget-object v0, LR1/o;->a:LF0/A;
+    sget-object v0, LR1/n;->a:LF0/A;
 
     .line 14
     .line 15
@@ -707,12 +708,12 @@
     return-object p0
 .end method
 
-.method private final setContent(LNe/f;)V
+.method private final setContent(LPe/f;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/f;",
+            "LPe/f;",
             ")V"
         }
     .end annotation
@@ -839,7 +840,7 @@
 
     .line 33
     .line 34
-    invoke-direct {p0}, Landroidx/compose/ui/window/PopupLayout;->getContent()LNe/f;
+    invoke-direct {p0}, Landroidx/compose/ui/window/PopupLayout;->getContent()LPe/f;
 
     .line 35
     .line 36
@@ -855,7 +856,7 @@
     move-result-object v1
 
     .line 42
-    invoke-interface {v0, p2, v1}, LNe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p2, v1}, LPe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 43
     .line 44
@@ -882,19 +883,19 @@
 
     .line 54
     .line 55
-    new-instance v0, LR1/t;
+    new-instance v0, LBg/o;
 
     .line 56
     .line 57
-    const/4 v1, 0x0
+    const/4 v1, 0x1
 
     .line 58
-    invoke-direct {v0, p0, p1, v1}, LR1/t;-><init>(Landroidx/compose/ui/platform/AbstractComposeView;II)V
+    invoke-direct {v0, p0, p1, v1}, LBg/o;-><init>(Landroidx/compose/ui/platform/AbstractComposeView;II)V
 
     .line 59
     .line 60
     .line 61
-    iput-object v0, p2, LF0/p0;->d:LNe/f;
+    iput-object v0, p2, LF0/p0;->d:LPe/f;
 
     .line 62
     .line 63
@@ -906,11 +907,11 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/y;
+    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/w;
 
     .line 2
     .line 3
-    iget-boolean v0, v0, LR1/y;->c:Z
+    iget-boolean v0, v0, LR1/w;->c:Z
 
     .line 4
     .line 5
@@ -1058,7 +1059,7 @@
 
     .line 72
     .line 73
-    iget-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->i:LNe/a;
+    iget-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->i:LPe/a;
 
     .line 74
     .line 75
@@ -1066,7 +1067,7 @@
 
     .line 76
     .line 77
-    invoke-interface {p1}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 78
     .line 79
@@ -1099,7 +1100,7 @@
     move-object p1, p0
 
     .line 5
-    iget-object p2, p1, Landroidx/compose/ui/window/PopupLayout;->j:LR1/y;
+    iget-object p2, p1, Landroidx/compose/ui/window/PopupLayout;->j:LR1/w;
 
     .line 6
     .line 7
@@ -1155,7 +1156,7 @@
 
     .line 31
     .line 32
-    iget-object p2, p1, Landroidx/compose/ui/window/PopupLayout;->m:LR1/w;
+    iget-object p2, p1, Landroidx/compose/ui/window/PopupLayout;->m:LR1/u;
 
     .line 33
     .line 34
@@ -1180,7 +1181,7 @@
     .locals 1
 
     .line 1
-    iget-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/y;
+    iget-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/w;
 
     .line 2
     .line 3
@@ -1321,11 +1322,11 @@
     return-object v0
 .end method
 
-.method public final getPositionProvider()LR1/x;
+.method public final getPositionProvider()LR1/v;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->p:LR1/x;
+    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->p:LR1/v;
 
     .line 2
     .line 3
@@ -1380,7 +1381,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0, p2}, Landroidx/compose/ui/window/PopupLayout;->setContent(LNe/f;)V
+    invoke-direct {p0, p2}, Landroidx/compose/ui/window/PopupLayout;->setContent(LPe/f;)V
 
     .line 5
     .line 6
@@ -1395,11 +1396,11 @@
     return-void
 .end method
 
-.method public final j(LNe/a;LR1/y;Ljava/lang/String;LN1/m;)V
+.method public final j(LPe/a;LR1/w;Ljava/lang/String;LN1/m;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->i:LNe/a;
+    iput-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->i:LPe/a;
 
     .line 2
     .line 3
@@ -1407,11 +1408,11 @@
 
     .line 4
     .line 5
-    iget-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/y;
+    iget-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/w;
 
     .line 6
     .line 7
-    invoke-static {p1, p2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1, p2}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 8
     .line 9
@@ -1432,7 +1433,7 @@
     .line 15
     .line 16
     .line 17
-    iput-object p2, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/y;
+    iput-object p2, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/w;
 
     .line 18
     .line 19
@@ -1440,7 +1441,7 @@
 
     .line 20
     .line 21
-    invoke-static {p1}, LR1/o;->c(Landroid/view/View;)Z
+    invoke-static {p1}, LR1/n;->c(Landroid/view/View;)Z
 
     .line 22
     .line 23
@@ -1448,11 +1449,11 @@
     move-result p1
 
     .line 25
-    iget-boolean p3, p2, LR1/y;->b:Z
+    iget-boolean p3, p2, LR1/w;->b:Z
 
     .line 26
     .line 27
-    iget p2, p2, LR1/y;->a:I
+    iget p2, p2, LR1/w;->a:I
 
     .line 28
     .line 29
@@ -1494,7 +1495,7 @@
 
     .line 45
     .line 46
-    iget-object p2, p0, Landroidx/compose/ui/window/PopupLayout;->m:LR1/w;
+    iget-object p2, p0, Landroidx/compose/ui/window/PopupLayout;->m:LR1/u;
 
     .line 47
     .line 48
@@ -1536,7 +1537,7 @@
 
     .line 66
     :cond_3
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 67
     .line 68
@@ -1605,7 +1606,7 @@
 
     .line 18
     :cond_1
-    invoke-interface {v0}, Lo1/y;->l()J
+    invoke-interface {v0}, Lo1/y;->k()J
 
     .line 19
     .line 20
@@ -1871,7 +1872,7 @@
     or-long/2addr v4, v1
 
     .line 39
-    new-instance v1, LOe/u;
+    new-instance v1, LQe/u;
 
     .line 40
     .line 41
@@ -1884,36 +1885,36 @@
 
     .line 45
     .line 46
-    iput-wide v11, v1, LOe/u;->a:J
+    iput-wide v11, v1, LQe/u;->a:J
 
     .line 47
     .line 48
-    sget-object v11, LR1/g;->g:LR1/g;
+    sget-object v11, LR1/f;->g:LR1/f;
 
     .line 49
     .line 50
-    new-instance v0, LR1/u;
+    new-instance v0, LR1/s;
 
     .line 51
     .line 52
     move-object v2, p0
 
     .line 53
-    invoke-direct/range {v0 .. v7}, LR1/u;-><init>(LOe/u;Landroidx/compose/ui/window/PopupLayout;LN1/k;JJ)V
+    invoke-direct/range {v0 .. v7}, LR1/s;-><init>(LQe/u;Landroidx/compose/ui/window/PopupLayout;LN1/k;JJ)V
 
     .line 54
     .line 55
     .line 56
-    iget-object v3, v2, Landroidx/compose/ui/window/PopupLayout;->w:LQ0/u;
+    iget-object v3, v2, Landroidx/compose/ui/window/PopupLayout;->w:LQ0/v;
 
     .line 57
     .line 58
-    invoke-virtual {v3, p0, v11, v0}, LQ0/u;->c(Ljava/lang/Object;LNe/d;LNe/a;)V
+    invoke-virtual {v3, p0, v11, v0}, LQ0/v;->c(Ljava/lang/Object;LPe/d;LPe/a;)V
 
     .line 59
     .line 60
     .line 61
-    iget-wide v0, v1, LOe/u;->a:J
+    iget-wide v0, v1, LQe/u;->a:J
 
     .line 62
     .line 63
@@ -1942,15 +1943,15 @@
 
     .line 73
     .line 74
-    iget-object v0, v2, Landroidx/compose/ui/window/PopupLayout;->j:LR1/y;
+    iget-object v0, v2, Landroidx/compose/ui/window/PopupLayout;->j:LR1/w;
 
     .line 75
     .line 76
-    iget-boolean v0, v0, LR1/y;->e:Z
+    iget-boolean v0, v0, LR1/w;->e:Z
 
     .line 77
     .line 78
-    iget-object v1, v2, Landroidx/compose/ui/window/PopupLayout;->m:LR1/w;
+    iget-object v1, v2, Landroidx/compose/ui/window/PopupLayout;->m:LR1/u;
 
     .line 79
     .line 80
@@ -1972,7 +1973,7 @@
     long-to-int v3, v3
 
     .line 88
-    invoke-virtual {v1, p0, v0, v3}, LR1/w;->a(Landroidx/compose/ui/window/PopupLayout;II)V
+    invoke-virtual {v1, p0, v0, v3}, LR1/u;->a(Landroidx/compose/ui/window/PopupLayout;II)V
 
     .line 89
     .line 90
@@ -2005,20 +2006,20 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->w:LQ0/u;
+    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->w:LQ0/v;
 
     .line 5
     .line 6
-    invoke-virtual {v0}, LQ0/u;->d()V
+    invoke-virtual {v0}, LQ0/v;->d()V
 
     .line 7
     .line 8
     .line 9
-    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/y;
+    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/w;
 
     .line 10
     .line 11
-    iget-boolean v0, v0, LR1/y;->c:Z
+    iget-boolean v0, v0, LR1/w;->c:Z
 
     .line 12
     .line 13
@@ -2050,7 +2051,7 @@
 
     .line 25
     .line 26
-    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->i:LNe/a;
+    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->i:LPe/a;
 
     .line 27
     .line 28
@@ -2075,7 +2076,7 @@
 
     .line 37
     .line 38
-    invoke-static {p0, v0}, LR1/p;->f(Landroidx/compose/ui/window/PopupLayout;LG6/c;)V
+    invoke-static {p0, v0}, LR1/o;->f(Landroidx/compose/ui/window/PopupLayout;LG6/c;)V
 
     .line 39
     .line 40
@@ -2094,11 +2095,11 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->w:LQ0/u;
+    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->w:LQ0/v;
 
     .line 5
     .line 6
-    iget-object v1, v0, LQ0/u;->h:LQ0/f;
+    iget-object v1, v0, LQ0/v;->h:LQ0/f;
 
     .line 7
     .line 8
@@ -2112,7 +2113,7 @@
     .line 12
     .line 13
     :cond_0
-    invoke-virtual {v0}, LQ0/u;->a()V
+    invoke-virtual {v0}, LQ0/v;->a()V
 
     .line 14
     .line 15
@@ -2133,7 +2134,7 @@
 
     .line 23
     .line 24
-    invoke-static {p0, v0}, LR1/p;->g(Landroidx/compose/ui/window/PopupLayout;LG6/c;)V
+    invoke-static {p0, v0}, LR1/o;->g(Landroidx/compose/ui/window/PopupLayout;LG6/c;)V
 
     .line 25
     .line 26
@@ -2153,11 +2154,11 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/y;
+    iget-object v0, p0, Landroidx/compose/ui/window/PopupLayout;->j:LR1/w;
 
     .line 2
     .line 3
-    iget-boolean v0, v0, LR1/y;->d:Z
+    iget-boolean v0, v0, LR1/w;->d:Z
 
     .line 4
     .line 5
@@ -2286,7 +2287,7 @@
     .line 63
     .line 64
     :cond_1
-    iget-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->i:LNe/a;
+    iget-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->i:LPe/a;
 
     .line 65
     .line 66
@@ -2294,7 +2295,7 @@
 
     .line 67
     .line 68
-    invoke-interface {p1}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 69
     .line 70
@@ -2322,7 +2323,7 @@
 
     .line 80
     .line 81
-    iget-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->i:LNe/a;
+    iget-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->i:LPe/a;
 
     .line 82
     .line 83
@@ -2330,7 +2331,7 @@
 
     .line 84
     .line 85
-    invoke-interface {p1}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 86
     .line 87
@@ -2389,11 +2390,11 @@
     return-void
 .end method
 
-.method public final setPositionProvider(LR1/x;)V
+.method public final setPositionProvider(LR1/v;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->p:LR1/x;
+    iput-object p1, p0, Landroidx/compose/ui/window/PopupLayout;->p:LR1/v;
 
     .line 2
     .line 3

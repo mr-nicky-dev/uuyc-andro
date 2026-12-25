@@ -1,8 +1,8 @@
 package com.tencent.mm.opensdk.modelmsg;
 
 import android.os.Bundle;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.tencent.mm.opensdk.utils.Log;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes2.dex */
 public class WXStateSceneDataObject implements SendMessageToWX.IWXSceneDataObject {
@@ -87,7 +87,7 @@ public class WXStateSceneDataObject implements SendMessageToWX.IWXSceneDataObjec
                 this.stateJumpInfo = iWXStateJumpInfo;
                 iWXStateJumpInfo.unserialize(bundle);
             } catch (Exception e5) {
-                c0.y(e5, c0.k("get WXSceneDataObject from bundle failed: unknown ident ", string, ", ex = "), TAG);
+                e.y(e5, e.j("get WXSceneDataObject from bundle failed: unknown ident ", string, ", ex = "), TAG);
             }
         }
     }

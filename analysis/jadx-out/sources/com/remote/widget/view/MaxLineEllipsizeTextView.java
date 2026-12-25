@@ -1,45 +1,45 @@
 package com.remote.widget.view;
 
-import Oe.k;
+import Ae.C;
+import Ae.o;
+import Qe.k;
+import Y4.b;
 import android.text.StaticLayout;
 import android.text.TextUtils;
 import android.widget.TextView;
 import androidx.appcompat.widget.AppCompatTextView;
 import com.tencent.mars.xlog.Log;
-import p179m5.b;
-import p257rb.a;
-import p357ye.A;
-import p357ye.n;
+import p284tb.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class MaxLineEllipsizeTextView extends AppCompatTextView implements TextUtils.EllipsizeCallback {
     /* JADX WARN: Code duplicated, block: B:23:0x0092  */
     /* JADX WARN: Code duplicated, block: B:29:0x00a0  */
     /* JADX WARN: Code duplicated, block: B:38:? A[RETURN, SYNTHETIC] */
     @Override // androidx.appcompat.widget.AppCompatTextView, android.widget.TextView, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
         Throwable th;
-        Object objP;
+        Object objS;
         Throwable thA;
-        super.onLayout(z, i10, i11, i12, i13);
+        super.onLayout(z, i7, i10, i11, i12);
         try {
             StaticLayout staticLayoutBuild = StaticLayout.Builder.obtain(getText(), 0, getText().length(), getPaint(), getWidth()).setEllipsize(getEllipsize()).setMaxLines(getMaxLines()).setLineSpacing(getLineSpacingExtra(), getLineSpacingMultiplier()).setIncludePad(false).build();
             k.d(staticLayoutBuild, "build(...)");
             if (getMaxLines() <= 0 || getMaxLines() >= staticLayoutBuild.getLineCount()) {
-                objP = A.f48718a;
+                objS = C.f1672a;
             } else {
                 int maxLines = getMaxLines();
                 float lineWidth = 0.0f;
-                for (int i14 = 0; i14 < maxLines; i14++) {
+                for (int i13 = 0; i13 < maxLines; i13++) {
                     try {
-                        lineWidth += staticLayoutBuild.getLineWidth(i14);
+                        lineWidth += staticLayoutBuild.getLineWidth(i13);
                     } catch (Throwable th2) {
                         th = th2;
-                        objP = b.p(th);
-                        thA = n.a(objP);
+                        objS = b.s(th);
+                        thA = o.a(objS);
                         if (thA != null) {
-                            Log.e(H.b.h("[", a.f44651b, "]"), io.sentry.config.a.s(thA));
+                            Log.e(H.b.h("[", a.f46656b, "]"), Se.b.t(thA));
                         }
                     }
                 }
@@ -51,28 +51,28 @@ public final class MaxLineEllipsizeTextView extends AppCompatTextView implements
                     } catch (Throwable th3) {
                         th = th3;
                         th = th;
-                        objP = b.p(th);
+                        objS = b.s(th);
                     }
                 }
-                objP = A.f48718a;
+                objS = C.f1672a;
             }
         } catch (Throwable th4) {
             th = th4;
         }
-        thA = n.a(objP);
+        thA = o.a(objS);
         if (thA != null) {
-            Log.e(H.b.h("[", a.f44651b, "]"), io.sentry.config.a.s(thA));
+            Log.e(H.b.h("[", a.f46656b, "]"), Se.b.t(thA));
         }
     }
 
     @Override // android.widget.TextView
     public final void setText(CharSequence charSequence, TextView.BufferType bufferType) {
         k.e(charSequence, "text");
-        k.e(bufferType, com.heytap.mcssdk.constant.b.f25274b);
+        k.e(bufferType, com.heytap.mcssdk.constant.b.f24507b);
         super.setText(charSequence, bufferType);
     }
 
     @Override // android.text.TextUtils.EllipsizeCallback
-    public final void ellipsized(int i10, int i11) {
+    public final void ellipsized(int i7, int i10) {
     }
 }

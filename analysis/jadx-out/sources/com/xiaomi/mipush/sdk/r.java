@@ -9,44 +9,44 @@ import android.content.pm.PermissionInfo;
 import android.content.pm.ResolveInfo;
 import android.content.pm.ServiceInfo;
 import android.text.TextUtils;
-import com.xiaomi.push.C1620r;
+import com.xiaomi.push.C1412r;
 import com.xiaomi.push.service.bk;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class r {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a extends RuntimeException {
         public a(String str) {
             super(str);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class b {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public String f30992a;
+        public String f30209a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         public boolean f77a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public String f30993b;
+        public String f30210b;
 
         /* JADX INFO: renamed from: b, reason: collision with other field name */
         public boolean f78b;
 
         public b(String str, boolean z, boolean z2, String str2) {
-            this.f30992a = str;
+            this.f30209a = str;
             this.f77a = z;
             this.f78b = z2;
-            this.f30993b = str2;
+            this.f30210b = str2;
         }
     }
 
@@ -104,7 +104,7 @@ public class r {
                     b bVar = (b) map2.remove(serviceInfo.name);
                     boolean z = bVar.f77a;
                     boolean z2 = bVar.f78b;
-                    String str = bVar.f30993b;
+                    String str = bVar.f30210b;
                     if (z != serviceInfo.enabled) {
                         throw new a(String.format("<service android:name=\"%1$s\" .../> in AndroidManifest had the wrong enabled attribute, which should be android:enabled=%2$b.", serviceInfo.name, Boolean.valueOf(z)));
                     }
@@ -183,10 +183,10 @@ public class r {
     public static void c(Context context) {
         PackageManager packageManager = context.getPackageManager();
         String packageName = context.getPackageName();
-        Intent intent = new Intent(bk.f32153q);
+        Intent intent = new Intent(bk.f31373q);
         intent.setPackage(packageName);
         try {
-            ActivityInfo activityInfoA = a(packageManager, intent, C1620r.a(context, "com.xiaomi.push.service.receivers.PingReceiver"));
+            ActivityInfo activityInfoA = a(packageManager, intent, C1412r.a(context, "com.xiaomi.push.service.receivers.PingReceiver"));
             if (MiPushClient.shouldUseMIUIPush(context)) {
                 if (activityInfoA != null) {
                     a(activityInfoA, new Boolean[]{Boolean.TRUE, Boolean.FALSE});
@@ -207,7 +207,7 @@ public class r {
             ActivityInfo activityInfo = it.next().activityInfo;
             if (activityInfo != null) {
                 try {
-                    if (!TextUtils.isEmpty(activityInfo.name) && PushMessageReceiver.class.isAssignableFrom(C1620r.a(context, activityInfo.name)) && activityInfo.enabled) {
+                    if (!TextUtils.isEmpty(activityInfo.name) && PushMessageReceiver.class.isAssignableFrom(C1412r.a(context, activityInfo.name)) && activityInfo.enabled) {
                         z = true;
                     }
                     if (z) {

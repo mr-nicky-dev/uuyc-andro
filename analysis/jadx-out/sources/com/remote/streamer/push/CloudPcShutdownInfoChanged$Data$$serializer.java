@@ -1,27 +1,27 @@
 package com.remote.streamer.push;
 
-import Af.C0087f;
-import Af.H;
-import Af.InterfaceC0106z;
-import Af.L;
-import Af.T;
-import Af.V;
-import Af.i0;
-import Cf.q;
-import Oe.k;
-import Of.l;
+import Ae.InterfaceC0074c;
+import Af.g;
+import Bf.a;
+import Bf.c;
+import Bf.d;
+import Cf.C0263f;
+import Cf.H;
+import Cf.InterfaceC0282z;
+import Cf.L;
+import Cf.T;
+import Cf.V;
+import Cf.i0;
+import Ef.q;
+import Qe.k;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 import com.meizu.cloud.pushsdk.notification.model.TimeDisplaySetting;
-import p330wf.b;
-import p357ye.c;
-import p358yf.g;
-import p371zf.a;
-import p371zf.d;
+import p361yf.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@c
-public final /* synthetic */ class CloudPcShutdownInfoChanged$Data$$serializer implements InterfaceC0106z {
+@InterfaceC0074c
+public final /* synthetic */ class CloudPcShutdownInfoChanged$Data$$serializer implements InterfaceC0282z {
     public static final int $stable;
     public static final CloudPcShutdownInfoChanged$Data$$serializer INSTANCE;
     private static final g descriptor;
@@ -42,71 +42,71 @@ public final /* synthetic */ class CloudPcShutdownInfoChanged$Data$$serializer i
     private CloudPcShutdownInfoChanged$Data$$serializer() {
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public final b[] childSerializers() {
-        b bVarK = l.K(H.f1573a);
-        b bVarK2 = l.K(C0087f.f1624a);
-        L l10 = L.f1579a;
-        return new b[]{i0.f1636a, bVarK, bVarK2, l.K(l10), l.K(l10)};
+        b bVarA = Y4.b.A(H.f3852a);
+        b bVarA2 = Y4.b.A(C0263f.f3903a);
+        L l10 = L.f3858a;
+        return new b[]{i0.f3915a, bVarA, bVarA2, Y4.b.A(l10), Y4.b.A(l10)};
     }
 
-    @Override // p330wf.a
-    public final CloudPcShutdownInfoChanged.Data deserialize(p371zf.c cVar) {
+    @Override // p361yf.a
+    public final CloudPcShutdownInfoChanged.Data deserialize(c cVar) {
         k.e(cVar, "decoder");
         g gVar = descriptor;
         a aVarB = cVar.b(gVar);
-        int i10 = 0;
-        String strU = null;
+        int i7 = 0;
+        String strK = null;
         Integer num = null;
         Boolean bool = null;
         Long l10 = null;
         Long l11 = null;
         boolean z = true;
         while (z) {
-            int iK = aVarB.k(gVar);
-            if (iK == -1) {
+            int iU = aVarB.u(gVar);
+            if (iU == -1) {
                 z = false;
-            } else if (iK == 0) {
-                strU = aVarB.u(gVar, 0);
-                i10 |= 1;
-            } else if (iK == 1) {
-                num = (Integer) aVarB.g(gVar, 1, H.f1573a, num);
-                i10 |= 2;
-            } else if (iK == 2) {
-                bool = (Boolean) aVarB.g(gVar, 2, C0087f.f1624a, bool);
-                i10 |= 4;
-            } else if (iK == 3) {
-                l10 = (Long) aVarB.g(gVar, 3, L.f1579a, l10);
-                i10 |= 8;
+            } else if (iU == 0) {
+                strK = aVarB.k(gVar, 0);
+                i7 |= 1;
+            } else if (iU == 1) {
+                num = (Integer) aVarB.z(gVar, 1, H.f3852a, num);
+                i7 |= 2;
+            } else if (iU == 2) {
+                bool = (Boolean) aVarB.z(gVar, 2, C0263f.f3903a, bool);
+                i7 |= 4;
+            } else if (iU == 3) {
+                l10 = (Long) aVarB.z(gVar, 3, L.f3858a, l10);
+                i7 |= 8;
             } else {
-                if (iK != 4) {
-                    throw new q(iK);
+                if (iU != 4) {
+                    throw new q(iU);
                 }
-                l11 = (Long) aVarB.g(gVar, 4, L.f1579a, l11);
-                i10 |= 16;
+                l11 = (Long) aVarB.z(gVar, 4, L.f3858a, l11);
+                i7 |= 16;
             }
         }
         aVarB.c(gVar);
-        return new CloudPcShutdownInfoChanged.Data(i10, strU, num, bool, l10, l11, null);
+        return new CloudPcShutdownInfoChanged.Data(i7, strK, num, bool, l10, l11, null);
     }
 
-    @Override // p330wf.a
+    @Override // p361yf.a
     public final g getDescriptor() {
         return descriptor;
     }
 
-    @Override // p330wf.b
+    @Override // p361yf.b
     public final void serialize(d dVar, CloudPcShutdownInfoChanged.Data data) {
         k.e(dVar, "encoder");
         k.e(data, "value");
         g gVar = descriptor;
-        p371zf.b bVarB = dVar.b(gVar);
+        Bf.b bVarB = dVar.b(gVar);
         CloudPcShutdownInfoChanged.Data.write$Self$api_streamer_phoneProductionRelease(data, bVarB, gVar);
         bVarB.c(gVar);
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public /* bridge */ b[] typeParametersSerializers() {
-        return T.f1593b;
+        return T.f3872b;
     }
 }

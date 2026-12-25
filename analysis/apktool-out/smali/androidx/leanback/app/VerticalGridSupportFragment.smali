@@ -1,6 +1,6 @@
 .class public Landroidx/leanback/app/VerticalGridSupportFragment;
 .super Landroidx/leanback/app/BaseSupportFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -47,7 +47,7 @@
 
 
 # virtual methods
-.method public final m()Ljava/lang/Object;
+.method public final l()Ljava/lang/Object;
     .locals 2
 
     .line 1
@@ -81,6 +81,31 @@
 
     .line 16
     return-object v0
+.end method
+
+.method public final n()V
+    .locals 2
+
+    .line 1
+    invoke-super {p0}, Landroidx/leanback/app/BaseSupportFragment;->n()V
+
+    .line 2
+    .line 3
+    .line 4
+    iget-object v0, p0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/m;
+
+    .line 5
+    .line 6
+    iget-object v1, p0, Landroidx/leanback/app/VerticalGridSupportFragment;->w:Landroidx/leanback/app/g;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, v1}, LU3/m;->b(LR2/b;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
 .end method
 
 .method public final onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
@@ -124,7 +149,7 @@
 
     .line 19
     .line 20
-    invoke-virtual {p0, p1, v0, p3}, Landroidx/leanback/app/BrandedSupportFragment;->h(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)V
+    invoke-virtual {p0, p1, v0, p3}, Landroidx/leanback/app/BrandedSupportFragment;->g(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)V
 
     .line 21
     .line 22
@@ -229,41 +254,16 @@
     return-void
 .end method
 
-.method public final q()V
-    .locals 2
-
-    .line 1
-    invoke-super {p0}, Landroidx/leanback/app/BaseSupportFragment;->q()V
-
-    .line 2
-    .line 3
-    .line 4
-    iget-object v0, p0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/r;
-
-    .line 5
-    .line 6
-    iget-object v1, p0, Landroidx/leanback/app/VerticalGridSupportFragment;->w:Landroidx/leanback/app/g;
-
-    .line 7
-    .line 8
-    invoke-virtual {v0, v1}, LU3/r;->N(LR2/a;)V
-
-    .line 9
-    .line 10
-    .line 11
-    return-void
-.end method
-
-.method public final r()V
+.method public final p()V
     .locals 3
 
     .line 1
-    invoke-super {p0}, Landroidx/leanback/app/BaseSupportFragment;->r()V
+    invoke-super {p0}, Landroidx/leanback/app/BaseSupportFragment;->p()V
 
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/r;
+    iget-object v0, p0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/m;
 
     .line 5
     .line 6
@@ -280,11 +280,11 @@
 
     .line 12
     .line 13
-    iget-object v2, p0, Landroidx/leanback/app/BaseSupportFragment;->o:LH2/s;
+    iget-object v2, p0, Landroidx/leanback/app/BaseSupportFragment;->o:LR2/a;
 
     .line 14
     .line 15
-    invoke-static {v0, v1, v2}, LU3/r;->P(LR2/a;LR2/a;LH2/s;)V
+    invoke-static {v0, v1, v2}, LU3/m;->e(LR2/b;LR2/b;LR2/a;)V
 
     .line 16
     .line 17
@@ -292,7 +292,7 @@
     return-void
 .end method
 
-.method public final w(Ljava/lang/Object;)V
+.method public final v(Ljava/lang/Object;)V
     .locals 1
 
     .line 1

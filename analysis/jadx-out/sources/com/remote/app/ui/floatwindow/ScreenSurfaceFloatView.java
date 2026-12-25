@@ -1,11 +1,14 @@
 package com.remote.app.ui.floatwindow;
 
 import A0.AbstractC0055b;
-import B9.S0;
-import F8.q;
-import Ne.d;
+import Ae.q;
+import Ba.C;
+import C9.K0;
+import Ee.e;
 import O8.P;
-import Oe.k;
+import Pe.a;
+import Pe.d;
+import Qe.k;
 import android.app.Application;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -25,144 +28,142 @@ import com.remote.app.BlinkApplication;
 import com.remote.app.ui.floatwindow.ScreenSurfaceFloatView;
 import com.remote.streamer.StreamerSurfaceView;
 import com.remote.widget.floatwindow.FloatingEdgeView;
-import ef.C1853c0;
-import ef.z0;
 import java.util.LinkedHashMap;
 import java.util.UUID;
-import p010aa.h;
-import p027bc.W0;
-import p068e9.C1701e5;
-import p068e9.C1775p2;
-import p068e9.C1781q1;
-import p111ha.s;
-import p114he.c;
-import p179m5.a;
-import p246qe.b;
-import p297ua.b0;
-import p354y9.f;
-import p354y9.i;
-import p354y9.j;
-import p354y9.l;
-import p354y9.m;
-import p354y9.n;
-import p354y9.o;
-import p357ye.A;
-import p357ye.p;
-import p368za.C;
+import p042ca.h;
+import p055da.o;
+import p057dc.W0;
+import p085f9.C1770g5;
+import p085f9.C1830p2;
+import p085f9.C1836q1;
+import p104gf.C1936c0;
+import p104gf.z0;
+import p179m5.c;
+import p287u.G;
+import p324wa.c0;
+import p326wc.n;
+import p359yd.b;
+import p370z9.f;
+import p370z9.i;
+import p370z9.j;
+import p370z9.l;
+import p370z9.m;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ScreenSurfaceFloatView extends FloatingEdgeView {
 
     /* JADX INFO: renamed from: W, reason: collision with root package name */
-    public static final /* synthetic */ int f29193W = 0;
+    public static final /* synthetic */ int f28408W = 0;
 
     /* JADX INFO: renamed from: G, reason: collision with root package name */
-    public final String f29194G;
+    public final String f28409G;
 
     /* JADX INFO: renamed from: H, reason: collision with root package name */
-    public final W0 f29195H;
+    public final W0 f28410H;
 
     /* JADX INFO: renamed from: I, reason: collision with root package name */
-    public final n f29196I;
+    public final l f28411I;
     public final i J;
 
     /* JADX INFO: renamed from: K, reason: collision with root package name */
-    public final p f29197K;
+    public final q f28412K;
 
     /* JADX INFO: renamed from: L, reason: collision with root package name */
-    public final p f29198L;
+    public final q f28413L;
 
     /* JADX INFO: renamed from: M, reason: collision with root package name */
-    public final p f29199M;
+    public final q f28414M;
 
     /* JADX INFO: renamed from: N, reason: collision with root package name */
-    public final p f29200N;
+    public final q f28415N;
 
     /* JADX INFO: renamed from: O, reason: collision with root package name */
-    public final p f29201O;
+    public final q f28416O;
 
     /* JADX INFO: renamed from: P, reason: collision with root package name */
-    public final p f29202P;
+    public final q f28417P;
 
     /* JADX INFO: renamed from: Q, reason: collision with root package name */
-    public final f f29203Q;
+    public final f f28418Q;
 
     /* JADX INFO: renamed from: R, reason: collision with root package name */
-    public final p f29204R;
-    public final p S;
+    public final q f28419R;
+
+    /* JADX INFO: renamed from: S, reason: collision with root package name */
+    public final q f28420S;
 
     /* JADX INFO: renamed from: T, reason: collision with root package name */
-    public z0 f29205T;
+    public z0 f28421T;
 
     /* JADX INFO: renamed from: U, reason: collision with root package name */
-    public final p f29206U;
+    public final q f28422U;
 
     /* JADX INFO: renamed from: V, reason: collision with root package name */
-    public boolean f29207V;
+    public boolean f28423V;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ScreenSurfaceFloatView(final Application application, String str, W0 w4, n nVar, i iVar) {
+    public ScreenSurfaceFloatView(final Application application, String str, W0 w4, l lVar, i iVar) {
         super(application);
         k.e(str, "deviceId");
         k.e(iVar, "actionCallback");
-        this.f29194G = str;
-        this.f29195H = w4;
-        this.f29196I = nVar;
+        this.f28409G = str;
+        this.f28410H = w4;
+        this.f28411I = lVar;
         this.J = iVar;
-        final int i10 = 0;
-        this.f29197K = a.K(new Ne.a() { // from class: y9.h
-            @Override // Ne.a
+        final int i7 = 0;
+        this.f28412K = U3.f.J(new a() { // from class: z9.h
+            @Override // Pe.a
             public final Object invoke() {
-                int i11 = i10;
+                int i10 = i7;
                 Application application2 = application;
-                switch (i11) {
+                switch (i10) {
                     case 0:
-                        int i12 = ScreenSurfaceFloatView.f29193W;
+                        int i11 = ScreenSurfaceFloatView.f28408W;
                         return new StreamerSurfaceView(application2);
                     default:
-                        int i13 = ScreenSurfaceFloatView.f29193W;
-                        LayoutInflater layoutInflaterFrom = LayoutInflater.from(io.sentry.config.a.u(application2));
+                        int i12 = ScreenSurfaceFloatView.f28408W;
+                        LayoutInflater layoutInflaterFrom = LayoutInflater.from(io.sentry.config.a.O(application2));
                         k.d(layoutInflaterFrom, "from(...)");
                         View viewInflate = layoutInflaterFrom.inflate(R.layout.k, (ViewGroup) null, false);
-                        int i14 = R.id.actionContainer;
-                        ConstraintLayout constraintLayout = (ConstraintLayout) a.u(viewInflate, R.id.actionContainer);
+                        int i13 = R.id.actionContainer;
+                        ConstraintLayout constraintLayout = (ConstraintLayout) c.t(viewInflate, R.id.actionContainer);
                         if (constraintLayout != null) {
-                            i14 = R.id.aliasTv;
-                            TextView textView = (TextView) a.u(viewInflate, R.id.aliasTv);
+                            i13 = R.id.aliasTv;
+                            TextView textView = (TextView) c.t(viewInflate, R.id.aliasTv);
                             if (textView != null) {
-                                i14 = R.id.audioIv;
-                                AppCompatImageView appCompatImageView = (AppCompatImageView) a.u(viewInflate, R.id.audioIv);
+                                i13 = R.id.audioIv;
+                                AppCompatImageView appCompatImageView = (AppCompatImageView) c.t(viewInflate, R.id.audioIv);
                                 if (appCompatImageView != null) {
-                                    i14 = R.id.closeIv;
-                                    AppCompatImageView appCompatImageView2 = (AppCompatImageView) a.u(viewInflate, R.id.closeIv);
+                                    i13 = R.id.closeIv;
+                                    AppCompatImageView appCompatImageView2 = (AppCompatImageView) c.t(viewInflate, R.id.closeIv);
                                     if (appCompatImageView2 != null) {
-                                        i14 = R.id.fullscreenIv;
-                                        AppCompatImageView appCompatImageView3 = (AppCompatImageView) a.u(viewInflate, R.id.fullscreenIv);
+                                        i13 = R.id.fullscreenIv;
+                                        AppCompatImageView appCompatImageView3 = (AppCompatImageView) c.t(viewInflate, R.id.fullscreenIv);
                                         if (appCompatImageView3 != null) {
-                                            i14 = R.id.guideGroup;
-                                            Group group = (Group) a.u(viewInflate, R.id.guideGroup);
+                                            i13 = R.id.guideGroup;
+                                            Group group = (Group) c.t(viewInflate, R.id.guideGroup);
                                             if (group != null) {
-                                                i14 = R.id.guideIcon;
-                                                if (((AppCompatImageView) a.u(viewInflate, R.id.guideIcon)) != null) {
-                                                    i14 = R.id.guideTv;
-                                                    if (((TextView) a.u(viewInflate, R.id.guideTv)) != null) {
-                                                        i14 = R.id.loading;
-                                                        Group group2 = (Group) a.u(viewInflate, R.id.loading);
+                                                i13 = R.id.guideIcon;
+                                                if (((AppCompatImageView) c.t(viewInflate, R.id.guideIcon)) != null) {
+                                                    i13 = R.id.guideTv;
+                                                    if (((TextView) c.t(viewInflate, R.id.guideTv)) != null) {
+                                                        i13 = R.id.loading;
+                                                        Group group2 = (Group) c.t(viewInflate, R.id.loading);
                                                         if (group2 != null) {
-                                                            i14 = R.id.loadingTv;
-                                                            TextView textView2 = (TextView) a.u(viewInflate, R.id.loadingTv);
+                                                            i13 = R.id.loadingTv;
+                                                            TextView textView2 = (TextView) c.t(viewInflate, R.id.loadingTv);
                                                             if (textView2 != null) {
-                                                                i14 = R.id.overlay;
-                                                                View viewU = a.u(viewInflate, R.id.overlay);
-                                                                if (viewU != null) {
-                                                                    i14 = R.id.progress;
-                                                                    ProgressBar progressBar = (ProgressBar) a.u(viewInflate, R.id.progress);
+                                                                i13 = R.id.overlay;
+                                                                View viewT = c.t(viewInflate, R.id.overlay);
+                                                                if (viewT != null) {
+                                                                    i13 = R.id.progress;
+                                                                    ProgressBar progressBar = (ProgressBar) c.t(viewInflate, R.id.progress);
                                                                     if (progressBar != null) {
-                                                                        i14 = R.id.rightContainer;
-                                                                        ConstraintLayout constraintLayout2 = (ConstraintLayout) a.u(viewInflate, R.id.rightContainer);
+                                                                        i13 = R.id.rightContainer;
+                                                                        ConstraintLayout constraintLayout2 = (ConstraintLayout) c.t(viewInflate, R.id.rightContainer);
                                                                         if (constraintLayout2 != null) {
-                                                                            return new P((ConstraintLayout) viewInflate, constraintLayout, textView, appCompatImageView, appCompatImageView2, appCompatImageView3, group, group2, textView2, viewU, progressBar, constraintLayout2);
+                                                                            return new P((ConstraintLayout) viewInflate, constraintLayout, textView, appCompatImageView, appCompatImageView2, appCompatImageView3, group, group2, textView2, viewT, progressBar, constraintLayout2);
                                                                         }
                                                                     }
                                                                 }
@@ -176,24 +177,124 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
                                 }
                             }
                         }
-                        throw new NullPointerException("Missing required view with ID: ".concat(viewInflate.getResources().getResourceName(i14)));
+                        throw new NullPointerException("Missing required view with ID: ".concat(viewInflate.getResources().getResourceName(i13)));
                 }
             }
         });
-        this.f29198L = a.K(new p315vf.i(17));
-        final int i11 = 3;
-        this.f29199M = a.K(new Ne.a(this) { // from class: y9.g
+        final int i10 = 3;
+        this.f28413L = U3.f.J(new b(i10));
+        this.f28414M = U3.f.J(new a(this) { // from class: z9.g
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenSurfaceFloatView f48458b;
+            public final /* synthetic */ ScreenSurfaceFloatView f49270b;
 
             {
-                this.f48458b = this;
+                this.f49270b = this;
             }
 
             /* JADX WARN: Code duplicated, block: B:18:0x0071  */
             /* JADX WARN: Code duplicated, block: B:21:0x007f  */
-            @Override // Ne.a
+            @Override // Pe.a
+            public final Object invoke() {
+                float f10;
+                int i11;
+                float f11;
+                int i12;
+                int i13;
+                int i14;
+                float f12;
+                int i15;
+                int i16 = i10;
+                ScreenSurfaceFloatView screenSurfaceFloatView = this.f49270b;
+                switch (i16) {
+                    case 0:
+                        int i17 = ScreenSurfaceFloatView.f28408W;
+                        return new k(screenSurfaceFloatView);
+                    case 1:
+                        return ScreenSurfaceFloatView.r(screenSurfaceFloatView);
+                    case 2:
+                        int i18 = ScreenSurfaceFloatView.f28408W;
+                        h hVarF = p140ja.q.f(false);
+                        int i19 = hVarF.f21805b;
+                        int i20 = hVarF.f21804a;
+                        float f13 = screenSurfaceFloatView.getContext().getResources().getDisplayMetrics().density;
+                        float f14 = i19 / f13;
+                        float f15 = 0.45f;
+                        if (f14 >= 600.0f) {
+                            if (f14 < 1024.0f) {
+                                f11 = 0.3f;
+                                f15 = 0.55f;
+                                i11 = 24;
+                            } else {
+                                f10 = 0.25f;
+                                i11 = 24;
+                            }
+                            int i21 = (int) (i11 * f13);
+                            float f16 = i20;
+                            i12 = (int) (0.4f * f16);
+                            float f17 = i19 - (i21 * 2);
+                            i13 = (int) (f15 * f17);
+                            i14 = (int) (i13 / 1.7777778f);
+                            f12 = f16 * 0.5f;
+                            if (i14 > f12) {
+                                i13 = (int) (i12 * 1.7777778f);
+                                i14 = i12;
+                            }
+                            i15 = (int) (f17 * f10);
+                            if (((int) (i15 / 1.7777778f)) > f12) {
+                                i15 = (int) (i12 * 1.7777778f);
+                            }
+                            float f18 = i15 / i13;
+                            j jVar = new j(i13, i14, i21, f18);
+                            screenSurfaceFloatView.setMinScale(f18);
+                            screenSurfaceFloatView.setEdgeMarginPx(i21);
+                            return jVar;
+                        }
+                        i11 = 16;
+                        f11 = 0.45f;
+                        f15 = 1.0f;
+                        f10 = f11;
+                        int i22 = (int) (i11 * f13);
+                        float f19 = i20;
+                        i12 = (int) (0.4f * f19);
+                        float f110 = i19 - (i22 * 2);
+                        i13 = (int) (f15 * f110);
+                        i14 = (int) (i13 / 1.7777778f);
+                        f12 = f19 * 0.5f;
+                        if (i14 > f12) {
+                            i13 = (int) (i12 * 1.7777778f);
+                            i14 = i12;
+                        }
+                        i15 = (int) (f110 * f10);
+                        if (((int) (i15 / 1.7777778f)) > f12) {
+                            i15 = (int) (i12 * 1.7777778f);
+                        }
+                        float f111 = i15 / i13;
+                        j jVar2 = new j(i13, i14, i22, f111);
+                        screenSurfaceFloatView.setMinScale(f111);
+                        screenSurfaceFloatView.setEdgeMarginPx(i22);
+                        return jVar2;
+                    case 3:
+                        return ScreenSurfaceFloatView.p(screenSurfaceFloatView);
+                    default:
+                        return ScreenSurfaceFloatView.s(screenSurfaceFloatView);
+                }
+            }
+        });
+        final int i11 = 4;
+        this.f28415N = U3.f.J(new b(i11));
+        this.f28416O = U3.f.J(new a(this) { // from class: z9.g
+
+            /* JADX INFO: renamed from: b, reason: collision with root package name */
+            public final /* synthetic */ ScreenSurfaceFloatView f49270b;
+
+            {
+                this.f49270b = this;
+            }
+
+            /* JADX WARN: Code duplicated, block: B:18:0x0071  */
+            /* JADX WARN: Code duplicated, block: B:21:0x007f  */
+            @Override // Pe.a
             public final Object invoke() {
                 float f10;
                 int i12;
@@ -204,20 +305,20 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
                 float f12;
                 int i16;
                 int i17 = i11;
-                ScreenSurfaceFloatView screenSurfaceFloatView = this.f48458b;
+                ScreenSurfaceFloatView screenSurfaceFloatView = this.f49270b;
                 switch (i17) {
                     case 0:
-                        int i18 = ScreenSurfaceFloatView.f29193W;
-                        return new l(screenSurfaceFloatView);
+                        int i18 = ScreenSurfaceFloatView.f28408W;
+                        return new k(screenSurfaceFloatView);
                     case 1:
                         return ScreenSurfaceFloatView.r(screenSurfaceFloatView);
                     case 2:
-                        int i19 = ScreenSurfaceFloatView.f29193W;
-                        h hVarF = s.f(false);
-                        int i20 = hVarF.f17345b;
-                        int i21 = hVarF.f17344a;
+                        int i19 = ScreenSurfaceFloatView.f28408W;
+                        h hVarF = p140ja.q.f(false);
+                        int i110 = hVarF.f21805b;
+                        int i20 = hVarF.f21804a;
                         float f13 = screenSurfaceFloatView.getContext().getResources().getDisplayMetrics().density;
-                        float f14 = i20 / f13;
+                        float f14 = i110 / f13;
                         float f15 = 0.45f;
                         if (f14 >= 600.0f) {
                             if (f14 < 1024.0f) {
@@ -229,149 +330,49 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
                                 i12 = 24;
                             }
                             int i22 = (int) (i12 * f13);
-                            float f16 = i21;
-                            i13 = (int) (0.4f * f16);
-                            float f17 = i20 - (i22 * 2);
-                            i14 = (int) (f15 * f17);
+                            float f19 = i20;
+                            i13 = (int) (0.4f * f19);
+                            float f110 = i110 - (i22 * 2);
+                            i14 = (int) (f15 * f110);
                             i15 = (int) (i14 / 1.7777778f);
-                            f12 = f16 * 0.5f;
+                            f12 = f19 * 0.5f;
                             if (i15 > f12) {
                                 i14 = (int) (i13 * 1.7777778f);
                                 i15 = i13;
                             }
-                            i16 = (int) (f17 * f10);
+                            i16 = (int) (f110 * f10);
                             if (((int) (i16 / 1.7777778f)) > f12) {
                                 i16 = (int) (i13 * 1.7777778f);
                             }
-                            float f18 = i16 / i14;
-                            j jVar = new j(i14, i15, i22, f18);
-                            screenSurfaceFloatView.setMinScale(f18);
+                            float f111 = i16 / i14;
+                            j jVar2 = new j(i14, i15, i22, f111);
+                            screenSurfaceFloatView.setMinScale(f111);
                             screenSurfaceFloatView.setEdgeMarginPx(i22);
-                            return jVar;
+                            return jVar2;
                         }
                         i12 = 16;
                         f11 = 0.45f;
                         f15 = 1.0f;
                         f10 = f11;
                         int i23 = (int) (i12 * f13);
-                        float f19 = i21;
-                        i13 = (int) (0.4f * f19);
-                        float f110 = i20 - (i23 * 2);
-                        i14 = (int) (f15 * f110);
+                        float f112 = i20;
+                        i13 = (int) (0.4f * f112);
+                        float f113 = i110 - (i23 * 2);
+                        i14 = (int) (f15 * f113);
                         i15 = (int) (i14 / 1.7777778f);
-                        f12 = f19 * 0.5f;
+                        f12 = f112 * 0.5f;
                         if (i15 > f12) {
                             i14 = (int) (i13 * 1.7777778f);
                             i15 = i13;
                         }
-                        i16 = (int) (f110 * f10);
+                        i16 = (int) (f113 * f10);
                         if (((int) (i16 / 1.7777778f)) > f12) {
                             i16 = (int) (i13 * 1.7777778f);
                         }
-                        float f111 = i16 / i14;
-                        j jVar2 = new j(i14, i15, i23, f111);
-                        screenSurfaceFloatView.setMinScale(f111);
-                        screenSurfaceFloatView.setEdgeMarginPx(i23);
-                        return jVar2;
-                    case 3:
-                        return ScreenSurfaceFloatView.p(screenSurfaceFloatView);
-                    default:
-                        return ScreenSurfaceFloatView.s(screenSurfaceFloatView);
-                }
-            }
-        });
-        this.f29200N = a.K(new p315vf.i(18));
-        final int i12 = 4;
-        this.f29201O = a.K(new Ne.a(this) { // from class: y9.g
-
-            /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenSurfaceFloatView f48458b;
-
-            {
-                this.f48458b = this;
-            }
-
-            /* JADX WARN: Code duplicated, block: B:18:0x0071  */
-            /* JADX WARN: Code duplicated, block: B:21:0x007f  */
-            @Override // Ne.a
-            public final Object invoke() {
-                float f10;
-                int i13;
-                float f11;
-                int i14;
-                int i15;
-                int i16;
-                float f12;
-                int i17;
-                int i18 = i12;
-                ScreenSurfaceFloatView screenSurfaceFloatView = this.f48458b;
-                switch (i18) {
-                    case 0:
-                        int i19 = ScreenSurfaceFloatView.f29193W;
-                        return new l(screenSurfaceFloatView);
-                    case 1:
-                        return ScreenSurfaceFloatView.r(screenSurfaceFloatView);
-                    case 2:
-                        int i110 = ScreenSurfaceFloatView.f29193W;
-                        h hVarF = s.f(false);
-                        int i20 = hVarF.f17345b;
-                        int i21 = hVarF.f17344a;
-                        float f13 = screenSurfaceFloatView.getContext().getResources().getDisplayMetrics().density;
-                        float f14 = i20 / f13;
-                        float f15 = 0.45f;
-                        if (f14 >= 600.0f) {
-                            if (f14 < 1024.0f) {
-                                f11 = 0.3f;
-                                f15 = 0.55f;
-                                i13 = 24;
-                            } else {
-                                f10 = 0.25f;
-                                i13 = 24;
-                            }
-                            int i23 = (int) (i13 * f13);
-                            float f19 = i21;
-                            i14 = (int) (0.4f * f19);
-                            float f110 = i20 - (i23 * 2);
-                            i15 = (int) (f15 * f110);
-                            i16 = (int) (i15 / 1.7777778f);
-                            f12 = f19 * 0.5f;
-                            if (i16 > f12) {
-                                i15 = (int) (i14 * 1.7777778f);
-                                i16 = i14;
-                            }
-                            i17 = (int) (f110 * f10);
-                            if (((int) (i17 / 1.7777778f)) > f12) {
-                                i17 = (int) (i14 * 1.7777778f);
-                            }
-                            float f111 = i17 / i15;
-                            j jVar2 = new j(i15, i16, i23, f111);
-                            screenSurfaceFloatView.setMinScale(f111);
-                            screenSurfaceFloatView.setEdgeMarginPx(i23);
-                            return jVar2;
-                        }
-                        i13 = 16;
-                        f11 = 0.45f;
-                        f15 = 1.0f;
-                        f10 = f11;
-                        int i24 = (int) (i13 * f13);
-                        float f112 = i21;
-                        i14 = (int) (0.4f * f112);
-                        float f113 = i20 - (i24 * 2);
-                        i15 = (int) (f15 * f113);
-                        i16 = (int) (i15 / 1.7777778f);
-                        f12 = f112 * 0.5f;
-                        if (i16 > f12) {
-                            i15 = (int) (i14 * 1.7777778f);
-                            i16 = i14;
-                        }
-                        i17 = (int) (f113 * f10);
-                        if (((int) (i17 / 1.7777778f)) > f12) {
-                            i17 = (int) (i14 * 1.7777778f);
-                        }
-                        float f114 = i17 / i15;
-                        j jVar3 = new j(i15, i16, i24, f114);
+                        float f114 = i16 / i14;
+                        j jVar3 = new j(i14, i15, i23, f114);
                         screenSurfaceFloatView.setMinScale(f114);
-                        screenSurfaceFloatView.setEdgeMarginPx(i24);
+                        screenSurfaceFloatView.setEdgeMarginPx(i23);
                         return jVar3;
                     case 3:
                         return ScreenSurfaceFloatView.p(screenSurfaceFloatView);
@@ -380,59 +381,59 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
                 }
             }
         });
-        final int i13 = 1;
-        this.f29202P = a.K(new Ne.a() { // from class: y9.h
-            @Override // Ne.a
+        final int i12 = 1;
+        this.f28417P = U3.f.J(new a() { // from class: z9.h
+            @Override // Pe.a
             public final Object invoke() {
-                int i14 = i13;
+                int i13 = i12;
                 Application application2 = application;
-                switch (i14) {
+                switch (i13) {
                     case 0:
-                        int i15 = ScreenSurfaceFloatView.f29193W;
+                        int i14 = ScreenSurfaceFloatView.f28408W;
                         return new StreamerSurfaceView(application2);
                     default:
-                        int i16 = ScreenSurfaceFloatView.f29193W;
-                        LayoutInflater layoutInflaterFrom = LayoutInflater.from(io.sentry.config.a.u(application2));
+                        int i15 = ScreenSurfaceFloatView.f28408W;
+                        LayoutInflater layoutInflaterFrom = LayoutInflater.from(io.sentry.config.a.O(application2));
                         k.d(layoutInflaterFrom, "from(...)");
                         View viewInflate = layoutInflaterFrom.inflate(R.layout.k, (ViewGroup) null, false);
-                        int i17 = R.id.actionContainer;
-                        ConstraintLayout constraintLayout = (ConstraintLayout) a.u(viewInflate, R.id.actionContainer);
+                        int i16 = R.id.actionContainer;
+                        ConstraintLayout constraintLayout = (ConstraintLayout) c.t(viewInflate, R.id.actionContainer);
                         if (constraintLayout != null) {
-                            i17 = R.id.aliasTv;
-                            TextView textView = (TextView) a.u(viewInflate, R.id.aliasTv);
+                            i16 = R.id.aliasTv;
+                            TextView textView = (TextView) c.t(viewInflate, R.id.aliasTv);
                             if (textView != null) {
-                                i17 = R.id.audioIv;
-                                AppCompatImageView appCompatImageView = (AppCompatImageView) a.u(viewInflate, R.id.audioIv);
+                                i16 = R.id.audioIv;
+                                AppCompatImageView appCompatImageView = (AppCompatImageView) c.t(viewInflate, R.id.audioIv);
                                 if (appCompatImageView != null) {
-                                    i17 = R.id.closeIv;
-                                    AppCompatImageView appCompatImageView2 = (AppCompatImageView) a.u(viewInflate, R.id.closeIv);
+                                    i16 = R.id.closeIv;
+                                    AppCompatImageView appCompatImageView2 = (AppCompatImageView) c.t(viewInflate, R.id.closeIv);
                                     if (appCompatImageView2 != null) {
-                                        i17 = R.id.fullscreenIv;
-                                        AppCompatImageView appCompatImageView3 = (AppCompatImageView) a.u(viewInflate, R.id.fullscreenIv);
+                                        i16 = R.id.fullscreenIv;
+                                        AppCompatImageView appCompatImageView3 = (AppCompatImageView) c.t(viewInflate, R.id.fullscreenIv);
                                         if (appCompatImageView3 != null) {
-                                            i17 = R.id.guideGroup;
-                                            Group group = (Group) a.u(viewInflate, R.id.guideGroup);
+                                            i16 = R.id.guideGroup;
+                                            Group group = (Group) c.t(viewInflate, R.id.guideGroup);
                                             if (group != null) {
-                                                i17 = R.id.guideIcon;
-                                                if (((AppCompatImageView) a.u(viewInflate, R.id.guideIcon)) != null) {
-                                                    i17 = R.id.guideTv;
-                                                    if (((TextView) a.u(viewInflate, R.id.guideTv)) != null) {
-                                                        i17 = R.id.loading;
-                                                        Group group2 = (Group) a.u(viewInflate, R.id.loading);
+                                                i16 = R.id.guideIcon;
+                                                if (((AppCompatImageView) c.t(viewInflate, R.id.guideIcon)) != null) {
+                                                    i16 = R.id.guideTv;
+                                                    if (((TextView) c.t(viewInflate, R.id.guideTv)) != null) {
+                                                        i16 = R.id.loading;
+                                                        Group group2 = (Group) c.t(viewInflate, R.id.loading);
                                                         if (group2 != null) {
-                                                            i17 = R.id.loadingTv;
-                                                            TextView textView2 = (TextView) a.u(viewInflate, R.id.loadingTv);
+                                                            i16 = R.id.loadingTv;
+                                                            TextView textView2 = (TextView) c.t(viewInflate, R.id.loadingTv);
                                                             if (textView2 != null) {
-                                                                i17 = R.id.overlay;
-                                                                View viewU = a.u(viewInflate, R.id.overlay);
-                                                                if (viewU != null) {
-                                                                    i17 = R.id.progress;
-                                                                    ProgressBar progressBar = (ProgressBar) a.u(viewInflate, R.id.progress);
+                                                                i16 = R.id.overlay;
+                                                                View viewT = c.t(viewInflate, R.id.overlay);
+                                                                if (viewT != null) {
+                                                                    i16 = R.id.progress;
+                                                                    ProgressBar progressBar = (ProgressBar) c.t(viewInflate, R.id.progress);
                                                                     if (progressBar != null) {
-                                                                        i17 = R.id.rightContainer;
-                                                                        ConstraintLayout constraintLayout2 = (ConstraintLayout) a.u(viewInflate, R.id.rightContainer);
+                                                                        i16 = R.id.rightContainer;
+                                                                        ConstraintLayout constraintLayout2 = (ConstraintLayout) c.t(viewInflate, R.id.rightContainer);
                                                                         if (constraintLayout2 != null) {
-                                                                            return new P((ConstraintLayout) viewInflate, constraintLayout, textView, appCompatImageView, appCompatImageView2, appCompatImageView3, group, group2, textView2, viewU, progressBar, constraintLayout2);
+                                                                            return new P((ConstraintLayout) viewInflate, constraintLayout, textView, appCompatImageView, appCompatImageView2, appCompatImageView3, group, group2, textView2, viewT, progressBar, constraintLayout2);
                                                                         }
                                                                     }
                                                                 }
@@ -446,24 +447,123 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
                                 }
                             }
                         }
-                        throw new NullPointerException("Missing required view with ID: ".concat(viewInflate.getResources().getResourceName(i17)));
+                        throw new NullPointerException("Missing required view with ID: ".concat(viewInflate.getResources().getResourceName(i16)));
                 }
             }
         });
-        final int i14 = 0;
-        this.f29203Q = new f(this, i14);
-        this.f29204R = a.K(new Ne.a(this) { // from class: y9.g
+        final int i13 = 0;
+        this.f28418Q = new f(this, i13);
+        this.f28419R = U3.f.J(new a(this) { // from class: z9.g
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenSurfaceFloatView f48458b;
+            public final /* synthetic */ ScreenSurfaceFloatView f49270b;
 
             {
-                this.f48458b = this;
+                this.f49270b = this;
             }
 
             /* JADX WARN: Code duplicated, block: B:18:0x0071  */
             /* JADX WARN: Code duplicated, block: B:21:0x007f  */
-            @Override // Ne.a
+            @Override // Pe.a
+            public final Object invoke() {
+                float f10;
+                int i14;
+                float f11;
+                int i15;
+                int i16;
+                int i17;
+                float f12;
+                int i18;
+                int i19 = i13;
+                ScreenSurfaceFloatView screenSurfaceFloatView = this.f49270b;
+                switch (i19) {
+                    case 0:
+                        int i110 = ScreenSurfaceFloatView.f28408W;
+                        return new k(screenSurfaceFloatView);
+                    case 1:
+                        return ScreenSurfaceFloatView.r(screenSurfaceFloatView);
+                    case 2:
+                        int i111 = ScreenSurfaceFloatView.f28408W;
+                        h hVarF = p140ja.q.f(false);
+                        int i112 = hVarF.f21805b;
+                        int i20 = hVarF.f21804a;
+                        float f13 = screenSurfaceFloatView.getContext().getResources().getDisplayMetrics().density;
+                        float f14 = i112 / f13;
+                        float f15 = 0.45f;
+                        if (f14 >= 600.0f) {
+                            if (f14 < 1024.0f) {
+                                f11 = 0.3f;
+                                f15 = 0.55f;
+                                i14 = 24;
+                            } else {
+                                f10 = 0.25f;
+                                i14 = 24;
+                            }
+                            int i23 = (int) (i14 * f13);
+                            float f112 = i20;
+                            i15 = (int) (0.4f * f112);
+                            float f113 = i112 - (i23 * 2);
+                            i16 = (int) (f15 * f113);
+                            i17 = (int) (i16 / 1.7777778f);
+                            f12 = f112 * 0.5f;
+                            if (i17 > f12) {
+                                i16 = (int) (i15 * 1.7777778f);
+                                i17 = i15;
+                            }
+                            i18 = (int) (f113 * f10);
+                            if (((int) (i18 / 1.7777778f)) > f12) {
+                                i18 = (int) (i15 * 1.7777778f);
+                            }
+                            float f114 = i18 / i16;
+                            j jVar3 = new j(i16, i17, i23, f114);
+                            screenSurfaceFloatView.setMinScale(f114);
+                            screenSurfaceFloatView.setEdgeMarginPx(i23);
+                            return jVar3;
+                        }
+                        i14 = 16;
+                        f11 = 0.45f;
+                        f15 = 1.0f;
+                        f10 = f11;
+                        int i24 = (int) (i14 * f13);
+                        float f115 = i20;
+                        i15 = (int) (0.4f * f115);
+                        float f116 = i112 - (i24 * 2);
+                        i16 = (int) (f15 * f116);
+                        i17 = (int) (i16 / 1.7777778f);
+                        f12 = f115 * 0.5f;
+                        if (i17 > f12) {
+                            i16 = (int) (i15 * 1.7777778f);
+                            i17 = i15;
+                        }
+                        i18 = (int) (f116 * f10);
+                        if (((int) (i18 / 1.7777778f)) > f12) {
+                            i18 = (int) (i15 * 1.7777778f);
+                        }
+                        float f117 = i18 / i16;
+                        j jVar4 = new j(i16, i17, i24, f117);
+                        screenSurfaceFloatView.setMinScale(f117);
+                        screenSurfaceFloatView.setEdgeMarginPx(i24);
+                        return jVar4;
+                    case 3:
+                        return ScreenSurfaceFloatView.p(screenSurfaceFloatView);
+                    default:
+                        return ScreenSurfaceFloatView.s(screenSurfaceFloatView);
+                }
+            }
+        });
+        final int i14 = 1;
+        this.f28420S = U3.f.J(new a(this) { // from class: z9.g
+
+            /* JADX INFO: renamed from: b, reason: collision with root package name */
+            public final /* synthetic */ ScreenSurfaceFloatView f49270b;
+
+            {
+                this.f49270b = this;
+            }
+
+            /* JADX WARN: Code duplicated, block: B:18:0x0071  */
+            /* JADX WARN: Code duplicated, block: B:21:0x007f  */
+            @Override // Pe.a
             public final Object invoke() {
                 float f10;
                 int i15;
@@ -474,20 +574,20 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
                 float f12;
                 int i19;
                 int i110 = i14;
-                ScreenSurfaceFloatView screenSurfaceFloatView = this.f48458b;
+                ScreenSurfaceFloatView screenSurfaceFloatView = this.f49270b;
                 switch (i110) {
                     case 0:
-                        int i111 = ScreenSurfaceFloatView.f29193W;
-                        return new l(screenSurfaceFloatView);
+                        int i111 = ScreenSurfaceFloatView.f28408W;
+                        return new k(screenSurfaceFloatView);
                     case 1:
                         return ScreenSurfaceFloatView.r(screenSurfaceFloatView);
                     case 2:
-                        int i112 = ScreenSurfaceFloatView.f29193W;
-                        h hVarF = s.f(false);
-                        int i20 = hVarF.f17345b;
-                        int i21 = hVarF.f17344a;
+                        int i112 = ScreenSurfaceFloatView.f28408W;
+                        h hVarF = p140ja.q.f(false);
+                        int i113 = hVarF.f21805b;
+                        int i20 = hVarF.f21804a;
                         float f13 = screenSurfaceFloatView.getContext().getResources().getDisplayMetrics().density;
-                        float f14 = i20 / f13;
+                        float f14 = i113 / f13;
                         float f15 = 0.45f;
                         if (f14 >= 600.0f) {
                             if (f14 < 1024.0f) {
@@ -499,50 +599,50 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
                                 i15 = 24;
                             }
                             int i24 = (int) (i15 * f13);
-                            float f112 = i21;
-                            i16 = (int) (0.4f * f112);
-                            float f113 = i20 - (i24 * 2);
-                            i17 = (int) (f15 * f113);
+                            float f115 = i20;
+                            i16 = (int) (0.4f * f115);
+                            float f116 = i113 - (i24 * 2);
+                            i17 = (int) (f15 * f116);
                             i18 = (int) (i17 / 1.7777778f);
-                            f12 = f112 * 0.5f;
+                            f12 = f115 * 0.5f;
                             if (i18 > f12) {
                                 i17 = (int) (i16 * 1.7777778f);
                                 i18 = i16;
                             }
-                            i19 = (int) (f113 * f10);
+                            i19 = (int) (f116 * f10);
                             if (((int) (i19 / 1.7777778f)) > f12) {
                                 i19 = (int) (i16 * 1.7777778f);
                             }
-                            float f114 = i19 / i17;
-                            j jVar3 = new j(i17, i18, i24, f114);
-                            screenSurfaceFloatView.setMinScale(f114);
+                            float f117 = i19 / i17;
+                            j jVar4 = new j(i17, i18, i24, f117);
+                            screenSurfaceFloatView.setMinScale(f117);
                             screenSurfaceFloatView.setEdgeMarginPx(i24);
-                            return jVar3;
+                            return jVar4;
                         }
                         i15 = 16;
                         f11 = 0.45f;
                         f15 = 1.0f;
                         f10 = f11;
                         int i25 = (int) (i15 * f13);
-                        float f115 = i21;
-                        i16 = (int) (0.4f * f115);
-                        float f116 = i20 - (i25 * 2);
-                        i17 = (int) (f15 * f116);
+                        float f118 = i20;
+                        i16 = (int) (0.4f * f118);
+                        float f119 = i113 - (i25 * 2);
+                        i17 = (int) (f15 * f119);
                         i18 = (int) (i17 / 1.7777778f);
-                        f12 = f115 * 0.5f;
+                        f12 = f118 * 0.5f;
                         if (i18 > f12) {
                             i17 = (int) (i16 * 1.7777778f);
                             i18 = i16;
                         }
-                        i19 = (int) (f116 * f10);
+                        i19 = (int) (f119 * f10);
                         if (((int) (i19 / 1.7777778f)) > f12) {
                             i19 = (int) (i16 * 1.7777778f);
                         }
-                        float f117 = i19 / i17;
-                        j jVar4 = new j(i17, i18, i25, f117);
-                        screenSurfaceFloatView.setMinScale(f117);
+                        float f1110 = i19 / i17;
+                        j jVar5 = new j(i17, i18, i25, f1110);
+                        screenSurfaceFloatView.setMinScale(f1110);
                         screenSurfaceFloatView.setEdgeMarginPx(i25);
-                        return jVar4;
+                        return jVar5;
                     case 3:
                         return ScreenSurfaceFloatView.p(screenSurfaceFloatView);
                     default:
@@ -550,19 +650,19 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
                 }
             }
         });
-        final int i15 = 1;
-        this.S = a.K(new Ne.a(this) { // from class: y9.g
+        final int i15 = 2;
+        this.f28422U = U3.f.J(new a(this) { // from class: z9.g
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenSurfaceFloatView f48458b;
+            public final /* synthetic */ ScreenSurfaceFloatView f49270b;
 
             {
-                this.f48458b = this;
+                this.f49270b = this;
             }
 
             /* JADX WARN: Code duplicated, block: B:18:0x0071  */
             /* JADX WARN: Code duplicated, block: B:21:0x007f  */
-            @Override // Ne.a
+            @Override // Pe.a
             public final Object invoke() {
                 float f10;
                 int i16;
@@ -573,20 +673,20 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
                 float f12;
                 int i110;
                 int i111 = i15;
-                ScreenSurfaceFloatView screenSurfaceFloatView = this.f48458b;
+                ScreenSurfaceFloatView screenSurfaceFloatView = this.f49270b;
                 switch (i111) {
                     case 0:
-                        int i112 = ScreenSurfaceFloatView.f29193W;
-                        return new l(screenSurfaceFloatView);
+                        int i112 = ScreenSurfaceFloatView.f28408W;
+                        return new k(screenSurfaceFloatView);
                     case 1:
                         return ScreenSurfaceFloatView.r(screenSurfaceFloatView);
                     case 2:
-                        int i113 = ScreenSurfaceFloatView.f29193W;
-                        h hVarF = s.f(false);
-                        int i20 = hVarF.f17345b;
-                        int i21 = hVarF.f17344a;
+                        int i113 = ScreenSurfaceFloatView.f28408W;
+                        h hVarF = p140ja.q.f(false);
+                        int i114 = hVarF.f21805b;
+                        int i20 = hVarF.f21804a;
                         float f13 = screenSurfaceFloatView.getContext().getResources().getDisplayMetrics().density;
-                        float f14 = i20 / f13;
+                        float f14 = i114 / f13;
                         float f15 = 0.45f;
                         if (f14 >= 600.0f) {
                             if (f14 < 1024.0f) {
@@ -598,148 +698,49 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
                                 i16 = 24;
                             }
                             int i25 = (int) (i16 * f13);
-                            float f115 = i21;
-                            i17 = (int) (0.4f * f115);
-                            float f116 = i20 - (i25 * 2);
-                            i18 = (int) (f15 * f116);
+                            float f118 = i20;
+                            i17 = (int) (0.4f * f118);
+                            float f119 = i114 - (i25 * 2);
+                            i18 = (int) (f15 * f119);
                             i19 = (int) (i18 / 1.7777778f);
-                            f12 = f115 * 0.5f;
+                            f12 = f118 * 0.5f;
                             if (i19 > f12) {
                                 i18 = (int) (i17 * 1.7777778f);
                                 i19 = i17;
                             }
-                            i110 = (int) (f116 * f10);
+                            i110 = (int) (f119 * f10);
                             if (((int) (i110 / 1.7777778f)) > f12) {
                                 i110 = (int) (i17 * 1.7777778f);
                             }
-                            float f117 = i110 / i18;
-                            j jVar4 = new j(i18, i19, i25, f117);
-                            screenSurfaceFloatView.setMinScale(f117);
+                            float f1110 = i110 / i18;
+                            j jVar5 = new j(i18, i19, i25, f1110);
+                            screenSurfaceFloatView.setMinScale(f1110);
                             screenSurfaceFloatView.setEdgeMarginPx(i25);
-                            return jVar4;
+                            return jVar5;
                         }
                         i16 = 16;
                         f11 = 0.45f;
                         f15 = 1.0f;
                         f10 = f11;
                         int i26 = (int) (i16 * f13);
-                        float f118 = i21;
-                        i17 = (int) (0.4f * f118);
-                        float f119 = i20 - (i26 * 2);
-                        i18 = (int) (f15 * f119);
+                        float f1111 = i20;
+                        i17 = (int) (0.4f * f1111);
+                        float f1112 = i114 - (i26 * 2);
+                        i18 = (int) (f15 * f1112);
                         i19 = (int) (i18 / 1.7777778f);
-                        f12 = f118 * 0.5f;
+                        f12 = f1111 * 0.5f;
                         if (i19 > f12) {
                             i18 = (int) (i17 * 1.7777778f);
                             i19 = i17;
                         }
-                        i110 = (int) (f119 * f10);
+                        i110 = (int) (f1112 * f10);
                         if (((int) (i110 / 1.7777778f)) > f12) {
                             i110 = (int) (i17 * 1.7777778f);
                         }
-                        float f1110 = i110 / i18;
-                        j jVar5 = new j(i18, i19, i26, f1110);
-                        screenSurfaceFloatView.setMinScale(f1110);
-                        screenSurfaceFloatView.setEdgeMarginPx(i26);
-                        return jVar5;
-                    case 3:
-                        return ScreenSurfaceFloatView.p(screenSurfaceFloatView);
-                    default:
-                        return ScreenSurfaceFloatView.s(screenSurfaceFloatView);
-                }
-            }
-        });
-        final int i16 = 2;
-        this.f29206U = a.K(new Ne.a(this) { // from class: y9.g
-
-            /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenSurfaceFloatView f48458b;
-
-            {
-                this.f48458b = this;
-            }
-
-            /* JADX WARN: Code duplicated, block: B:18:0x0071  */
-            /* JADX WARN: Code duplicated, block: B:21:0x007f  */
-            @Override // Ne.a
-            public final Object invoke() {
-                float f10;
-                int i17;
-                float f11;
-                int i18;
-                int i19;
-                int i110;
-                float f12;
-                int i111;
-                int i112 = i16;
-                ScreenSurfaceFloatView screenSurfaceFloatView = this.f48458b;
-                switch (i112) {
-                    case 0:
-                        int i113 = ScreenSurfaceFloatView.f29193W;
-                        return new l(screenSurfaceFloatView);
-                    case 1:
-                        return ScreenSurfaceFloatView.r(screenSurfaceFloatView);
-                    case 2:
-                        int i114 = ScreenSurfaceFloatView.f29193W;
-                        h hVarF = s.f(false);
-                        int i20 = hVarF.f17345b;
-                        int i21 = hVarF.f17344a;
-                        float f13 = screenSurfaceFloatView.getContext().getResources().getDisplayMetrics().density;
-                        float f14 = i20 / f13;
-                        float f15 = 0.45f;
-                        if (f14 >= 600.0f) {
-                            if (f14 < 1024.0f) {
-                                f11 = 0.3f;
-                                f15 = 0.55f;
-                                i17 = 24;
-                            } else {
-                                f10 = 0.25f;
-                                i17 = 24;
-                            }
-                            int i26 = (int) (i17 * f13);
-                            float f118 = i21;
-                            i18 = (int) (0.4f * f118);
-                            float f119 = i20 - (i26 * 2);
-                            i19 = (int) (f15 * f119);
-                            i110 = (int) (i19 / 1.7777778f);
-                            f12 = f118 * 0.5f;
-                            if (i110 > f12) {
-                                i19 = (int) (i18 * 1.7777778f);
-                                i110 = i18;
-                            }
-                            i111 = (int) (f119 * f10);
-                            if (((int) (i111 / 1.7777778f)) > f12) {
-                                i111 = (int) (i18 * 1.7777778f);
-                            }
-                            float f1110 = i111 / i19;
-                            j jVar5 = new j(i19, i110, i26, f1110);
-                            screenSurfaceFloatView.setMinScale(f1110);
-                            screenSurfaceFloatView.setEdgeMarginPx(i26);
-                            return jVar5;
-                        }
-                        i17 = 16;
-                        f11 = 0.45f;
-                        f15 = 1.0f;
-                        f10 = f11;
-                        int i27 = (int) (i17 * f13);
-                        float f1111 = i21;
-                        i18 = (int) (0.4f * f1111);
-                        float f1112 = i20 - (i27 * 2);
-                        i19 = (int) (f15 * f1112);
-                        i110 = (int) (i19 / 1.7777778f);
-                        f12 = f1111 * 0.5f;
-                        if (i110 > f12) {
-                            i19 = (int) (i18 * 1.7777778f);
-                            i110 = i18;
-                        }
-                        i111 = (int) (f1112 * f10);
-                        if (((int) (i111 / 1.7777778f)) > f12) {
-                            i111 = (int) (i18 * 1.7777778f);
-                        }
-                        float f1113 = i111 / i19;
-                        j jVar6 = new j(i19, i110, i27, f1113);
+                        float f1113 = i110 / i18;
+                        j jVar6 = new j(i18, i19, i26, f1113);
                         screenSurfaceFloatView.setMinScale(f1113);
-                        screenSurfaceFloatView.setEdgeMarginPx(i27);
+                        screenSurfaceFloatView.setEdgeMarginPx(i26);
                         return jVar6;
                     case 3:
                         return ScreenSurfaceFloatView.p(screenSurfaceFloatView);
@@ -750,58 +751,58 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
         });
     }
 
-    private final p366z8.a getConfigService() {
-        return (p366z8.a) this.f29200N.getValue();
+    private final p369z8.a getConfigService() {
+        return (p369z8.a) this.f28415N.getValue();
     }
 
-    private final l getConnectCallback() {
-        return (l) this.f29204R.getValue();
+    private final p370z9.k getConnectCallback() {
+        return (p370z9.k) this.f28419R.getValue();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public final C1781q1 getConnectPresenter() {
-        return (C1781q1) this.S.getValue();
+    public final C1836q1 getConnectPresenter() {
+        return (C1836q1) this.f28420S.getValue();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public final String getDeviceAlias() {
-        return (String) this.f29199M.getValue();
+        return (String) this.f28414M.getValue();
     }
 
-    private final p311va.a getDeviceRepository() {
-        return (p311va.a) this.f29198L.getValue();
+    private final p341xa.a getDeviceRepository() {
+        return (p341xa.a) this.f28413L.getValue();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public final P getLayer() {
-        return (P) this.f29202P.getValue();
+        return (P) this.f28417P.getValue();
     }
 
     private final j getSizeSpec() {
-        return (j) this.f29206U.getValue();
+        return (j) this.f28422U.getValue();
     }
 
     private final StreamerSurfaceView getSurface() {
-        return (StreamerSurfaceView) this.f29197K.getValue();
+        return (StreamerSurfaceView) this.f28412K.getValue();
     }
 
-    private final C1701e5 getSurfacePresenter() {
-        return (C1701e5) this.f29201O.getValue();
+    private final C1770g5 getSurfacePresenter() {
+        return (C1770g5) this.f28416O.getValue();
     }
 
     public static void n(ScreenSurfaceFloatView screenSurfaceFloatView, View view) {
         k.e(view, AdvanceSetting.NETWORK_TYPE);
         P layer = screenSurfaceFloatView.getLayer();
-        f fVar = screenSurfaceFloatView.f29203Q;
-        if (layer.f10342g.getVisibility() == 0) {
+        f fVar = screenSurfaceFloatView.f28418Q;
+        if (layer.f10420g.getVisibility() == 0) {
             screenSurfaceFloatView.z();
             return;
         }
         screenSurfaceFloatView.removeCallbacks(fVar);
-        if (screenSurfaceFloatView.getLayer().f10337b.getVisibility() == 0) {
-            p025ba.n.p(screenSurfaceFloatView.getLayer().f10337b);
+        if (screenSurfaceFloatView.getLayer().f10415b.getVisibility() == 0) {
+            o.p(screenSurfaceFloatView.getLayer().f10415b);
         } else {
-            p025ba.n.A(screenSurfaceFloatView.getLayer().f10337b);
+            o.A(screenSurfaceFloatView.getLayer().f10415b);
             screenSurfaceFloatView.postDelayed(fVar, 3000L);
         }
         screenSurfaceFloatView.A();
@@ -809,52 +810,52 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
 
     public static void o(ScreenSurfaceFloatView screenSurfaceFloatView, View view) {
         k.e(view, AdvanceSetting.NETWORK_TYPE);
-        q qVar = (q) screenSurfaceFloatView.getConfigService();
-        qVar.f5974d.e(qVar, q.f5943P0[1], Boolean.valueOf(!((q) screenSurfaceFloatView.getConfigService()).a()));
-        screenSurfaceFloatView.getSurfacePresenter().n(((q) screenSurfaceFloatView.getConfigService()).a());
-        screenSurfaceFloatView.getLayer().f10339d.setSelected(((q) screenSurfaceFloatView.getConfigService()).a());
+        F8.q qVar = (F8.q) screenSurfaceFloatView.getConfigService();
+        qVar.f6657d.e(qVar, F8.q.f6625P0[1], Boolean.valueOf(!((F8.q) screenSurfaceFloatView.getConfigService()).a()));
+        screenSurfaceFloatView.getSurfacePresenter().m(((F8.q) screenSurfaceFloatView.getConfigService()).a());
+        screenSurfaceFloatView.getLayer().f10417d.setSelected(((F8.q) screenSurfaceFloatView.getConfigService()).a());
     }
 
     public static String p(ScreenSurfaceFloatView screenSurfaceFloatView) {
         String str;
-        b0 b0VarC = ((C) screenSurfaceFloatView.getDeviceRepository()).c(screenSurfaceFloatView.f29194G);
-        return (b0VarC == null || (str = b0VarC.f47090c) == null) ? "" : str;
+        c0 c0VarC = ((C) screenSurfaceFloatView.getDeviceRepository()).c(screenSurfaceFloatView.f28409G);
+        return (c0VarC == null || (str = c0VarC.f48134c) == null) ? "" : str;
     }
 
     public static void q(ScreenSurfaceFloatView screenSurfaceFloatView) {
-        p025ba.n.p(screenSurfaceFloatView.getLayer().f10337b);
+        o.p(screenSurfaceFloatView.getLayer().f10415b);
         screenSurfaceFloatView.A();
     }
 
-    public static C1781q1 r(ScreenSurfaceFloatView screenSurfaceFloatView) {
+    public static C1836q1 r(ScreenSurfaceFloatView screenSurfaceFloatView) {
         String string = UUID.randomUUID().toString();
         k.d(string, "toString(...)");
-        return new C1781q1(string, screenSurfaceFloatView.getConnectCallback(), screenSurfaceFloatView.f29194G);
+        return new C1836q1(string, screenSurfaceFloatView.getConnectCallback(), screenSurfaceFloatView.f28409G);
     }
 
-    public static C1701e5 s(ScreenSurfaceFloatView screenSurfaceFloatView) {
-        return new C1701e5(screenSurfaceFloatView.f29194G, screenSurfaceFloatView.getSurface());
+    public static C1770g5 s(ScreenSurfaceFloatView screenSurfaceFloatView) {
+        return new C1770g5(screenSurfaceFloatView.f28409G, screenSurfaceFloatView.getSurface());
     }
 
     public static final void w(ScreenSurfaceFloatView screenSurfaceFloatView, float f10) {
         float f11 = f10 >= 0.625f ? f10 : 0.625f;
-        screenSurfaceFloatView.getLayer().f10340e.setPivotX(0.0f);
-        screenSurfaceFloatView.getLayer().f10340e.setPivotY(0.0f);
-        p025ba.n.u(screenSurfaceFloatView.getLayer().f10340e, f11);
-        screenSurfaceFloatView.getLayer().f10345l.setPivotX(screenSurfaceFloatView.getLayer().f10345l.getWidth());
-        screenSurfaceFloatView.getLayer().f10345l.setPivotY(0.0f);
-        p025ba.n.u(screenSurfaceFloatView.getLayer().f10345l, f11);
-        screenSurfaceFloatView.getLayer().f10338c.setPivotX(0.0f);
-        screenSurfaceFloatView.getLayer().f10338c.setPivotY(screenSurfaceFloatView.getLayer().f10338c.getHeight());
-        p025ba.n.u(screenSurfaceFloatView.getLayer().f10338c, f11);
-        p025ba.n.u(screenSurfaceFloatView.getLayer().k, f10);
-        p025ba.n.u(screenSurfaceFloatView.getLayer().f10344i, f10);
+        screenSurfaceFloatView.getLayer().f10418e.setPivotX(0.0f);
+        screenSurfaceFloatView.getLayer().f10418e.setPivotY(0.0f);
+        o.u(screenSurfaceFloatView.getLayer().f10418e, f11);
+        screenSurfaceFloatView.getLayer().f10423l.setPivotX(screenSurfaceFloatView.getLayer().f10423l.getWidth());
+        screenSurfaceFloatView.getLayer().f10423l.setPivotY(0.0f);
+        o.u(screenSurfaceFloatView.getLayer().f10423l, f11);
+        screenSurfaceFloatView.getLayer().f10416c.setPivotX(0.0f);
+        screenSurfaceFloatView.getLayer().f10416c.setPivotY(screenSurfaceFloatView.getLayer().f10416c.getHeight());
+        o.u(screenSurfaceFloatView.getLayer().f10416c, f11);
+        o.u(screenSurfaceFloatView.getLayer().k, f10);
+        o.u(screenSurfaceFloatView.getLayer().f10422i, f10);
     }
 
     public static final void x(ScreenSurfaceFloatView screenSurfaceFloatView) {
-        f fVar = screenSurfaceFloatView.f29203Q;
+        f fVar = screenSurfaceFloatView.f28418Q;
         screenSurfaceFloatView.removeCallbacks(fVar);
-        p025ba.n.A(screenSurfaceFloatView.getLayer().f10337b);
+        o.A(screenSurfaceFloatView.getLayer().f10415b);
         screenSurfaceFloatView.A();
         screenSurfaceFloatView.postDelayed(fVar, 3000L);
     }
@@ -862,17 +863,17 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
     /* JADX WARN: Code duplicated, block: B:10:0x0036  */
     public final void A() {
         boolean z;
-        ConstraintLayout constraintLayout = getLayer().f10337b;
+        ConstraintLayout constraintLayout = getLayer().f10415b;
         k.d(constraintLayout, "actionContainer");
         if (constraintLayout.getVisibility() == 0) {
             z = true;
         } else {
-            Group group = getLayer().f10342g;
+            Group group = getLayer().f10420g;
             k.d(group, "guideGroup");
             if (group.getVisibility() == 0) {
                 z = true;
             } else {
-                Group group2 = getLayer().f10343h;
+                Group group2 = getLayer().f10421h;
                 k.d(group2, "loading");
                 if (group2.getVisibility() == 0) {
                     z = true;
@@ -891,80 +892,80 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
     }
 
     public final W0 getConnectOptions() {
-        return this.f29195H;
+        return this.f28410H;
     }
 
     public final boolean getDetachForFullscreen() {
-        return this.f29207V;
+        return this.f28423V;
     }
 
     public final String getDeviceId() {
-        return this.f29194G;
+        return this.f28409G;
     }
 
-    public final n getUiConfig() {
-        return this.f29196I;
+    public final l getUiConfig() {
+        return this.f28411I;
     }
 
     @Override // com.remote.widget.floatwindow.FloatingEdgeView, android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        AbstractC0055b.u("[", p257rb.a.f44651b, "][ScreenSurfaceFloatView]", "onAttachToWindow");
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][ScreenSurfaceFloatView]", "onAttachToWindow");
         getConnectPresenter().e();
         getSurfacePresenter().e();
-        getSurface().getHolder().setFixedSize(getSizeSpec().f48461a, getSizeSpec().f48462b);
+        getSurface().getHolder().setFixedSize(getSizeSpec().f49273a, getSizeSpec().f49274b);
         addView(getSurface(), new FrameLayout.LayoutParams(-1, -1));
-        addView(getLayer().f10336a, new FrameLayout.LayoutParams(-1, -1));
-        AppCompatImageView appCompatImageView = getLayer().f10340e;
-        n nVar = this.f29196I;
-        boolean z = nVar.f48470a;
-        boolean z2 = nVar.f48471b;
-        final int i10 = 0;
+        addView(getLayer().f10414a, new FrameLayout.LayoutParams(-1, -1));
+        AppCompatImageView appCompatImageView = getLayer().f10418e;
+        l lVar = this.f28411I;
+        boolean z = lVar.f49278a;
+        boolean z2 = lVar.f49279b;
+        final int i7 = 0;
         appCompatImageView.setVisibility(z ? 0 : 8);
-        if (nVar.f48470a) {
-            p025ba.n.r(getLayer().f10340e, new d(this) { // from class: y9.e
+        if (lVar.f49278a) {
+            o.r(getLayer().f10418e, new d(this) { // from class: z9.e
 
                 /* JADX INFO: renamed from: b, reason: collision with root package name */
-                public final /* synthetic */ ScreenSurfaceFloatView f48454b;
+                public final /* synthetic */ ScreenSurfaceFloatView f49266b;
 
                 {
-                    this.f48454b = this;
+                    this.f49266b = this;
                 }
 
-                @Override // Ne.d
-                public final Object e(Object obj) {
-                    int i11 = i10;
-                    A a10 = A.f48718a;
-                    ScreenSurfaceFloatView screenSurfaceFloatView = this.f48454b;
+                @Override // Pe.d
+                public final Object f(Object obj) {
+                    int i10 = i7;
+                    Ae.C c10 = Ae.C.f1672a;
+                    ScreenSurfaceFloatView screenSurfaceFloatView = this.f49266b;
                     View view = (View) obj;
-                    switch (i11) {
+                    switch (i10) {
                         case 0:
-                            int i12 = ScreenSurfaceFloatView.f29193W;
+                            int i11 = ScreenSurfaceFloatView.f28408W;
                             k.e(view, AdvanceSetting.NETWORK_TYPE);
-                            new Oc.f(Oc.i.click_mini_close).a();
+                            new Qc.f(Qc.i.click_mini_close).a();
                             i iVar = screenSurfaceFloatView.J;
-                            String str = screenSurfaceFloatView.f29194G;
-                            ((b) iVar).getClass();
+                            String str = screenSurfaceFloatView.f28409G;
+                            ((p268s8.b) iVar).getClass();
                             k.e(str, "deviceId");
-                            o.c(str, false);
+                            m.c(str, false);
                             break;
                         case 1:
-                            int i13 = ScreenSurfaceFloatView.f29193W;
+                            int i12 = ScreenSurfaceFloatView.f28408W;
                             k.e(view, AdvanceSetting.NETWORK_TYPE);
-                            new Oc.f(Oc.i.click_mini_back).a();
+                            new Qc.f(Qc.i.click_mini_back).a();
                             i iVar2 = screenSurfaceFloatView.J;
-                            String str2 = screenSurfaceFloatView.f29194G;
-                            ((b) iVar2).getClass();
+                            String str2 = screenSurfaceFloatView.f28409G;
+                            ((p268s8.b) iVar2).getClass();
                             k.e(str2, "deviceId");
-                            Q4.a.u().getClass();
-                            Postcard postcardN = Q4.a.n("/app/ScreenActivity");
-                            postcardN.with(a.j(new p357ye.k("start_from", "float_window")));
-                            postcardN.withString(PushConstants.DEVICE_ID, str2);
-                            postcardN.withTransition(R.anim.f28040h, R.anim.f28045p);
-                            BlinkApplication blinkApplication = p111ha.f.f36994a;
-                            postcardN.navigation(p111ha.f.a());
-                            LinkedHashMap linkedHashMap = o.f48474a;
-                            o.c(str2, true);
+                            Q4.a.x().getClass();
+                            Postcard postcardK = Q4.a.k("/app/ScreenActivity");
+                            postcardK.with(E.e.o(new Ae.l("start_from", "float_window")));
+                            postcardK.withString(PushConstants.DEVICE_ID, str2);
+                            postcardK.withTransition(R.anim.h, R.anim.p);
+                            BlinkApplication blinkApplication = p140ja.f.f39818a;
+                            postcardK.navigation(p140ja.f.a());
+                            LinkedHashMap linkedHashMap = m.f49282a;
+                            m.c(str2, true);
                             break;
                         case 2:
                             ScreenSurfaceFloatView.o(screenSurfaceFloatView, view);
@@ -973,54 +974,54 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
                             ScreenSurfaceFloatView.n(screenSurfaceFloatView, view);
                             break;
                     }
-                    return a10;
+                    return c10;
                 }
             });
         }
-        final int i11 = 1;
-        p025ba.n.r(getLayer().f10341f, new d(this) { // from class: y9.e
+        final int i10 = 1;
+        o.r(getLayer().f10419f, new d(this) { // from class: z9.e
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenSurfaceFloatView f48454b;
+            public final /* synthetic */ ScreenSurfaceFloatView f49266b;
 
             {
-                this.f48454b = this;
+                this.f49266b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
-                int i12 = i11;
-                A a10 = A.f48718a;
-                ScreenSurfaceFloatView screenSurfaceFloatView = this.f48454b;
+            @Override // Pe.d
+            public final Object f(Object obj) {
+                int i11 = i10;
+                Ae.C c10 = Ae.C.f1672a;
+                ScreenSurfaceFloatView screenSurfaceFloatView = this.f49266b;
                 View view = (View) obj;
-                switch (i12) {
+                switch (i11) {
                     case 0:
-                        int i13 = ScreenSurfaceFloatView.f29193W;
+                        int i12 = ScreenSurfaceFloatView.f28408W;
                         k.e(view, AdvanceSetting.NETWORK_TYPE);
-                        new Oc.f(Oc.i.click_mini_close).a();
+                        new Qc.f(Qc.i.click_mini_close).a();
                         i iVar = screenSurfaceFloatView.J;
-                        String str = screenSurfaceFloatView.f29194G;
-                        ((b) iVar).getClass();
+                        String str = screenSurfaceFloatView.f28409G;
+                        ((p268s8.b) iVar).getClass();
                         k.e(str, "deviceId");
-                        o.c(str, false);
+                        m.c(str, false);
                         break;
                     case 1:
-                        int i14 = ScreenSurfaceFloatView.f29193W;
+                        int i13 = ScreenSurfaceFloatView.f28408W;
                         k.e(view, AdvanceSetting.NETWORK_TYPE);
-                        new Oc.f(Oc.i.click_mini_back).a();
+                        new Qc.f(Qc.i.click_mini_back).a();
                         i iVar2 = screenSurfaceFloatView.J;
-                        String str2 = screenSurfaceFloatView.f29194G;
-                        ((b) iVar2).getClass();
+                        String str2 = screenSurfaceFloatView.f28409G;
+                        ((p268s8.b) iVar2).getClass();
                         k.e(str2, "deviceId");
-                        Q4.a.u().getClass();
-                        Postcard postcardN = Q4.a.n("/app/ScreenActivity");
-                        postcardN.with(a.j(new p357ye.k("start_from", "float_window")));
-                        postcardN.withString(PushConstants.DEVICE_ID, str2);
-                        postcardN.withTransition(R.anim.f28040h, R.anim.f28045p);
-                        BlinkApplication blinkApplication = p111ha.f.f36994a;
-                        postcardN.navigation(p111ha.f.a());
-                        LinkedHashMap linkedHashMap = o.f48474a;
-                        o.c(str2, true);
+                        Q4.a.x().getClass();
+                        Postcard postcardK = Q4.a.k("/app/ScreenActivity");
+                        postcardK.with(E.e.o(new Ae.l("start_from", "float_window")));
+                        postcardK.withString(PushConstants.DEVICE_ID, str2);
+                        postcardK.withTransition(R.anim.h, R.anim.p);
+                        BlinkApplication blinkApplication = p140ja.f.f39818a;
+                        postcardK.navigation(p140ja.f.a());
+                        LinkedHashMap linkedHashMap = m.f49282a;
+                        m.c(str2, true);
                         break;
                     case 2:
                         ScreenSurfaceFloatView.o(screenSurfaceFloatView, view);
@@ -1029,59 +1030,59 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
                         ScreenSurfaceFloatView.n(screenSurfaceFloatView, view);
                         break;
                 }
-                return a10;
+                return c10;
             }
         });
-        getLayer().f10338c.setVisibility(nVar.f48473d ? 0 : 8);
-        getLayer().f10338c.setText(getDeviceAlias());
-        getLayer().f10339d.setVisibility(z2 ? 0 : 8);
+        getLayer().f10416c.setVisibility(lVar.f49281d ? 0 : 8);
+        getLayer().f10416c.setText(getDeviceAlias());
+        getLayer().f10417d.setVisibility(z2 ? 0 : 8);
         if (z2) {
-            getSurfacePresenter().n(((q) getConfigService()).a());
-            getLayer().f10339d.setSelected(((q) getConfigService()).a());
-            final int i12 = 2;
-            p025ba.n.r(getLayer().f10339d, new d(this) { // from class: y9.e
+            getSurfacePresenter().m(((F8.q) getConfigService()).a());
+            getLayer().f10417d.setSelected(((F8.q) getConfigService()).a());
+            final int i11 = 2;
+            o.r(getLayer().f10417d, new d(this) { // from class: z9.e
 
                 /* JADX INFO: renamed from: b, reason: collision with root package name */
-                public final /* synthetic */ ScreenSurfaceFloatView f48454b;
+                public final /* synthetic */ ScreenSurfaceFloatView f49266b;
 
                 {
-                    this.f48454b = this;
+                    this.f49266b = this;
                 }
 
-                @Override // Ne.d
-                public final Object e(Object obj) {
-                    int i13 = i12;
-                    A a10 = A.f48718a;
-                    ScreenSurfaceFloatView screenSurfaceFloatView = this.f48454b;
+                @Override // Pe.d
+                public final Object f(Object obj) {
+                    int i12 = i11;
+                    Ae.C c10 = Ae.C.f1672a;
+                    ScreenSurfaceFloatView screenSurfaceFloatView = this.f49266b;
                     View view = (View) obj;
-                    switch (i13) {
+                    switch (i12) {
                         case 0:
-                            int i14 = ScreenSurfaceFloatView.f29193W;
+                            int i13 = ScreenSurfaceFloatView.f28408W;
                             k.e(view, AdvanceSetting.NETWORK_TYPE);
-                            new Oc.f(Oc.i.click_mini_close).a();
+                            new Qc.f(Qc.i.click_mini_close).a();
                             i iVar = screenSurfaceFloatView.J;
-                            String str = screenSurfaceFloatView.f29194G;
-                            ((b) iVar).getClass();
+                            String str = screenSurfaceFloatView.f28409G;
+                            ((p268s8.b) iVar).getClass();
                             k.e(str, "deviceId");
-                            o.c(str, false);
+                            m.c(str, false);
                             break;
                         case 1:
-                            int i15 = ScreenSurfaceFloatView.f29193W;
+                            int i14 = ScreenSurfaceFloatView.f28408W;
                             k.e(view, AdvanceSetting.NETWORK_TYPE);
-                            new Oc.f(Oc.i.click_mini_back).a();
+                            new Qc.f(Qc.i.click_mini_back).a();
                             i iVar2 = screenSurfaceFloatView.J;
-                            String str2 = screenSurfaceFloatView.f29194G;
-                            ((b) iVar2).getClass();
+                            String str2 = screenSurfaceFloatView.f28409G;
+                            ((p268s8.b) iVar2).getClass();
                             k.e(str2, "deviceId");
-                            Q4.a.u().getClass();
-                            Postcard postcardN = Q4.a.n("/app/ScreenActivity");
-                            postcardN.with(a.j(new p357ye.k("start_from", "float_window")));
-                            postcardN.withString(PushConstants.DEVICE_ID, str2);
-                            postcardN.withTransition(R.anim.f28040h, R.anim.f28045p);
-                            BlinkApplication blinkApplication = p111ha.f.f36994a;
-                            postcardN.navigation(p111ha.f.a());
-                            LinkedHashMap linkedHashMap = o.f48474a;
-                            o.c(str2, true);
+                            Q4.a.x().getClass();
+                            Postcard postcardK = Q4.a.k("/app/ScreenActivity");
+                            postcardK.with(E.e.o(new Ae.l("start_from", "float_window")));
+                            postcardK.withString(PushConstants.DEVICE_ID, str2);
+                            postcardK.withTransition(R.anim.h, R.anim.p);
+                            BlinkApplication blinkApplication = p140ja.f.f39818a;
+                            postcardK.navigation(p140ja.f.a());
+                            LinkedHashMap linkedHashMap = m.f49282a;
+                            m.c(str2, true);
                             break;
                         case 2:
                             ScreenSurfaceFloatView.o(screenSurfaceFloatView, view);
@@ -1090,59 +1091,59 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
                             ScreenSurfaceFloatView.n(screenSurfaceFloatView, view);
                             break;
                     }
-                    return a10;
+                    return c10;
                 }
             });
         } else {
-            getSurfacePresenter().n(nVar.f48472c);
+            getSurfacePresenter().m(lVar.f49280c);
         }
-        setCallback(new m(this));
-        ConstraintLayout constraintLayout = getLayer().f10336a;
+        setCallback(new G(6, this));
+        ConstraintLayout constraintLayout = getLayer().f10414a;
         k.d(constraintLayout, "getRoot(...)");
-        final int i13 = 3;
-        p025ba.n.r(constraintLayout, new d(this) { // from class: y9.e
+        final int i12 = 3;
+        o.r(constraintLayout, new d(this) { // from class: z9.e
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ ScreenSurfaceFloatView f48454b;
+            public final /* synthetic */ ScreenSurfaceFloatView f49266b;
 
             {
-                this.f48454b = this;
+                this.f49266b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
-                int i14 = i13;
-                A a10 = A.f48718a;
-                ScreenSurfaceFloatView screenSurfaceFloatView = this.f48454b;
+            @Override // Pe.d
+            public final Object f(Object obj) {
+                int i13 = i12;
+                Ae.C c10 = Ae.C.f1672a;
+                ScreenSurfaceFloatView screenSurfaceFloatView = this.f49266b;
                 View view = (View) obj;
-                switch (i14) {
+                switch (i13) {
                     case 0:
-                        int i15 = ScreenSurfaceFloatView.f29193W;
+                        int i14 = ScreenSurfaceFloatView.f28408W;
                         k.e(view, AdvanceSetting.NETWORK_TYPE);
-                        new Oc.f(Oc.i.click_mini_close).a();
+                        new Qc.f(Qc.i.click_mini_close).a();
                         i iVar = screenSurfaceFloatView.J;
-                        String str = screenSurfaceFloatView.f29194G;
-                        ((b) iVar).getClass();
+                        String str = screenSurfaceFloatView.f28409G;
+                        ((p268s8.b) iVar).getClass();
                         k.e(str, "deviceId");
-                        o.c(str, false);
+                        m.c(str, false);
                         break;
                     case 1:
-                        int i16 = ScreenSurfaceFloatView.f29193W;
+                        int i15 = ScreenSurfaceFloatView.f28408W;
                         k.e(view, AdvanceSetting.NETWORK_TYPE);
-                        new Oc.f(Oc.i.click_mini_back).a();
+                        new Qc.f(Qc.i.click_mini_back).a();
                         i iVar2 = screenSurfaceFloatView.J;
-                        String str2 = screenSurfaceFloatView.f29194G;
-                        ((b) iVar2).getClass();
+                        String str2 = screenSurfaceFloatView.f28409G;
+                        ((p268s8.b) iVar2).getClass();
                         k.e(str2, "deviceId");
-                        Q4.a.u().getClass();
-                        Postcard postcardN = Q4.a.n("/app/ScreenActivity");
-                        postcardN.with(a.j(new p357ye.k("start_from", "float_window")));
-                        postcardN.withString(PushConstants.DEVICE_ID, str2);
-                        postcardN.withTransition(R.anim.f28040h, R.anim.f28045p);
-                        BlinkApplication blinkApplication = p111ha.f.f36994a;
-                        postcardN.navigation(p111ha.f.a());
-                        LinkedHashMap linkedHashMap = o.f48474a;
-                        o.c(str2, true);
+                        Q4.a.x().getClass();
+                        Postcard postcardK = Q4.a.k("/app/ScreenActivity");
+                        postcardK.with(E.e.o(new Ae.l("start_from", "float_window")));
+                        postcardK.withString(PushConstants.DEVICE_ID, str2);
+                        postcardK.withTransition(R.anim.h, R.anim.p);
+                        BlinkApplication blinkApplication = p140ja.f.f39818a;
+                        postcardK.navigation(p140ja.f.a());
+                        LinkedHashMap linkedHashMap = m.f49282a;
+                        m.c(str2, true);
                         break;
                     case 2:
                         ScreenSurfaceFloatView.o(screenSurfaceFloatView, view);
@@ -1151,82 +1152,82 @@ public final class ScreenSurfaceFloatView extends FloatingEdgeView {
                         ScreenSurfaceFloatView.n(screenSurfaceFloatView, view);
                         break;
                 }
-                return a10;
+                return c10;
             }
         });
-        if (!p024b9.a.f20567a.a("key_float_window_guide_shown", false)) {
-            p025ba.n.A(getLayer().f10342g);
+        if (!p025b9.a.f21114a.a("key_float_window_guide_shown", false)) {
+            o.A(getLayer().f10420g);
             A();
         }
         if (!isLaidOut() || isLayoutRequested()) {
-            addOnLayoutChangeListener(new S0(13, this));
+            addOnLayoutChangeListener(new K0(13, this));
         } else {
             w(this, getCurrentScale());
         }
-        getConnectPresenter().k();
-        getSurfacePresenter().k();
-        BlinkApplication blinkApplication = p111ha.f.f36994a;
-        this.f29205T = c.I(C1853c0.f34858a, new p184ma.p(this, null, 23));
+        getConnectPresenter().j();
+        getSurfacePresenter().j();
+        BlinkApplication blinkApplication = p140ja.f.f39818a;
+        this.f28421T = p179m5.d.X(C1936c0.f36839a, new p283ta.b(this, null, 11));
     }
 
     @Override // com.remote.widget.floatwindow.FloatingEdgeView, android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        String str = "onDetachedFromWindow, detachForFullscreen=" + this.f29207V;
+        String str = "onDetachedFromWindow, detachForFullscreen=" + this.f28423V;
         k.e(str, "message");
-        AbstractC0055b.u("[", p257rb.a.f44651b, "][ScreenSurfaceFloatView]", str);
-        z0 z0Var = this.f29205T;
-        Ce.d dVar = null;
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][ScreenSurfaceFloatView]", str);
+        z0 z0Var = this.f28421T;
+        e eVar = null;
         if (z0Var != null) {
             z0Var.d(null);
         }
-        this.f29205T = null;
-        removeCallbacks(this.f29203Q);
-        getSurfacePresenter().h();
-        getConnectPresenter().h();
-        if (this.f29207V) {
-            this.f29207V = false;
-            p299uc.p pVar = getConnectPresenter().f34495h;
-            if (pVar != null) {
-                z0 z0Var2 = pVar.f47416x;
+        this.f28421T = null;
+        removeCallbacks(this.f28418Q);
+        getSurfacePresenter().g();
+        getConnectPresenter().g();
+        if (this.f28423V) {
+            this.f28423V = false;
+            n nVar = getConnectPresenter().f35923h;
+            if (nVar != null) {
+                z0 z0Var2 = nVar.f48448x;
                 if (z0Var2 != null) {
                     z0Var2.d(null);
                 }
-                BlinkApplication blinkApplication = p111ha.f.f36994a;
-                pVar.f47416x = c.I(C1853c0.f34858a, new C1775p2(pVar, dVar, 3));
+                BlinkApplication blinkApplication = p140ja.f.f39818a;
+                nVar.f48448x = p179m5.d.X(C1936c0.f36839a, new C1830p2(nVar, eVar, 3));
             }
         } else {
-            p299uc.p pVar2 = getConnectPresenter().f34495h;
-            if (pVar2 != null) {
-                pVar2.C();
+            n nVar2 = getConnectPresenter().f35923h;
+            if (nVar2 != null) {
+                nVar2.C();
             }
         }
-        LinkedHashMap linkedHashMap = o.f48474a;
-        o.c(this.f29194G, false);
+        LinkedHashMap linkedHashMap = m.f49282a;
+        m.c(this.f28409G, false);
     }
 
     public final void setDetachForFullscreen(boolean z) {
-        this.f29207V = z;
+        this.f28423V = z;
     }
 
-    public final void y(int i10, float f10, int i11) {
+    public final void y(int i7, float f10, int i10) {
         WindowManager.LayoutParams layoutParams = new WindowManager.LayoutParams();
-        layoutParams.width = getSizeSpec().f48461a;
-        layoutParams.height = getSizeSpec().f48462b;
+        layoutParams.width = getSizeSpec().f49273a;
+        layoutParams.height = getSizeSpec().f49274b;
         layoutParams.type = 2038;
         layoutParams.flags = 520;
         layoutParams.format = -3;
         layoutParams.gravity = 8388659;
-        if (p024b9.a.f20567a.a("key_float_window_guide_shown", false)) {
-            f(layoutParams, f10, i10, i11);
+        if (p025b9.a.f21114a.a("key_float_window_guide_shown", false)) {
+            f(layoutParams, f10, i7, i10);
         } else {
             f(layoutParams, 1.0f, 0, 0);
         }
     }
 
     public final void z() {
-        p025ba.n.n(getLayer().f10342g);
-        p024b9.a.f20567a.c("key_float_window_guide_shown", true);
+        o.n(getLayer().f10420g);
+        p025b9.a.f21114a.c("key_float_window_guide_shown", true);
         A();
     }
 }

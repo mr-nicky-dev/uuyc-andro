@@ -12,56 +12,56 @@ import com.google.android.material.appbar.MaterialToolbar;
 import com.netease.uuremote.R;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
-import p306v2.Q;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class k {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final int[] f5873a = {R.attr.colorPrimary};
+    public static final int[] f6555a = {R.attr.colorPrimary};
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final int[] f5874b = {R.attr.colorPrimaryVariant};
+    public static final int[] f6556b = {R.attr.colorPrimaryVariant};
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final A3.a f5875c = new A3.a(2);
+    public static final A3.a f6557c = new A3.a(2);
 
-    public static void a(Context context, AttributeSet attributeSet, int i10, int i11) {
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p150k6.a.f40074L, i10, i11);
+    public static void a(Context context, AttributeSet attributeSet, int i7, int i10) {
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p149k6.a.f40191L, i7, i10);
         boolean z = typedArrayObtainStyledAttributes.getBoolean(1, false);
         typedArrayObtainStyledAttributes.recycle();
         if (z) {
             TypedValue typedValue = new TypedValue();
             if (!context.getTheme().resolveAttribute(R.attr.isMaterialTheme, typedValue, true) || (typedValue.type == 18 && typedValue.data == 0)) {
-                c(context, f5874b, "Theme.MaterialComponents");
+                c(context, f6556b, "Theme.MaterialComponents");
             }
         }
-        c(context, f5873a, "Theme.AppCompat");
+        c(context, f6555a, "Theme.AppCompat");
     }
 
-    public static void b(Context context, AttributeSet attributeSet, int[] iArr, int i10, int i11, int... iArr2) {
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p150k6.a.f40074L, i10, i11);
+    public static void b(Context context, AttributeSet attributeSet, int[] iArr, int i7, int i10, int... iArr2) {
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p149k6.a.f40191L, i7, i10);
         boolean z = false;
         if (!typedArrayObtainStyledAttributes.getBoolean(2, false)) {
             typedArrayObtainStyledAttributes.recycle();
             return;
         }
         if (iArr2.length != 0) {
-            TypedArray typedArrayObtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, iArr, i10, i11);
+            TypedArray typedArrayObtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, iArr, i7, i10);
             int length = iArr2.length;
-            int i12 = 0;
+            int i11 = 0;
             while (true) {
-                if (i12 >= length) {
+                if (i11 >= length) {
                     typedArrayObtainStyledAttributes2.recycle();
                     z = true;
                     break;
                 } else {
-                    if (typedArrayObtainStyledAttributes2.getResourceId(iArr2[i12], -1) == -1) {
+                    if (typedArrayObtainStyledAttributes2.getResourceId(iArr2[i11], -1) == -1) {
                         typedArrayObtainStyledAttributes2.recycle();
                         break;
                     }
-                    i12++;
+                    i11++;
                 }
             }
         } else if (typedArrayObtainStyledAttributes.getResourceId(0, -1) != -1) {
@@ -76,8 +76,8 @@ public abstract class k {
 
     public static void c(Context context, int[] iArr, String str) {
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(iArr);
-        for (int i10 = 0; i10 < iArr.length; i10++) {
-            if (!typedArrayObtainStyledAttributes.hasValue(i10)) {
+        for (int i7 = 0; i7 < iArr.length; i7++) {
+            if (!typedArrayObtainStyledAttributes.hasValue(i7)) {
                 typedArrayObtainStyledAttributes.recycle();
                 throw new IllegalArgumentException(H.b.h("The style on this component requires your app theme to be ", str, " (or a descendant)."));
             }
@@ -85,14 +85,14 @@ public abstract class k {
         typedArrayObtainStyledAttributes.recycle();
     }
 
-    public static float d(Context context, int i10) {
-        return TypedValue.applyDimension(1, i10, context.getResources().getDisplayMetrics());
+    public static float d(Context context, int i7) {
+        return TypedValue.applyDimension(1, i7, context.getResources().getDisplayMetrics());
     }
 
     public static ArrayList e(MaterialToolbar materialToolbar, CharSequence charSequence) {
         ArrayList arrayList = new ArrayList();
-        for (int i10 = 0; i10 < materialToolbar.getChildCount(); i10++) {
-            View childAt = materialToolbar.getChildAt(i10);
+        for (int i7 = 0; i7 < materialToolbar.getChildCount(); i7++) {
+            View childAt = materialToolbar.getChildAt(i7);
             if (childAt instanceof TextView) {
                 TextView textView = (TextView) childAt;
                 if (TextUtils.equals(textView.getText(), charSequence)) {
@@ -104,27 +104,27 @@ public abstract class k {
     }
 
     public static boolean f(View view) {
-        WeakHashMap weakHashMap = Q.f47586a;
+        WeakHashMap weakHashMap = O.f47660a;
         return view.getLayoutDirection() == 1;
     }
 
-    public static TypedArray g(Context context, AttributeSet attributeSet, int[] iArr, int i10, int i11, int... iArr2) {
-        a(context, attributeSet, i10, i11);
-        b(context, attributeSet, iArr, i10, i11, iArr2);
-        return context.obtainStyledAttributes(attributeSet, iArr, i10, i11);
+    public static TypedArray g(Context context, AttributeSet attributeSet, int[] iArr, int i7, int i10, int... iArr2) {
+        a(context, attributeSet, i7, i10);
+        b(context, attributeSet, iArr, i7, i10, iArr2);
+        return context.obtainStyledAttributes(attributeSet, iArr, i7, i10);
     }
 
-    public static PorterDuff.Mode h(int i10, PorterDuff.Mode mode) {
-        if (i10 == 3) {
+    public static PorterDuff.Mode h(int i7, PorterDuff.Mode mode) {
+        if (i7 == 3) {
             return PorterDuff.Mode.SRC_OVER;
         }
-        if (i10 == 5) {
+        if (i7 == 5) {
             return PorterDuff.Mode.SRC_IN;
         }
-        if (i10 == 9) {
+        if (i7 == 9) {
             return PorterDuff.Mode.SRC_ATOP;
         }
-        switch (i10) {
+        switch (i7) {
             case 14:
                 return PorterDuff.Mode.MULTIPLY;
             case 15:

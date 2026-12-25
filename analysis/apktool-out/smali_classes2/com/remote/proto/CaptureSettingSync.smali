@@ -1,14 +1,14 @@
 .class public final Lcom/remote/proto/CaptureSettingSync;
-.super Lac/k;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lcc/k;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public c:Lbc/y2;
+.field public c:Ldc/y2;
 
-.field public d:Lbc/E7;
+.field public d:Ldc/E7;
 
-.field public e:Lbc/P;
+.field public e:Ldc/P;
 
 .field public f:I
 
@@ -20,9 +20,9 @@
 
 .field public j:I
 
-.field public k:Lbc/N;
+.field public k:Ldc/N;
 
-.field public l:Lbc/o6;
+.field public l:Ldc/o6;
 
 
 # direct methods
@@ -30,48 +30,48 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Lac/k;-><init>()V
+    invoke-direct {p0}, Lcc/k;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lbc/y2;->f:Lbc/y2;
+    sget-object v0, Ldc/y2;->f:Ldc/y2;
 
     .line 5
     .line 6
-    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->c:Lbc/y2;
+    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->c:Ldc/y2;
 
     .line 7
     .line 8
-    sget-object v0, Lbc/E7;->i:Lbc/E7;
+    sget-object v0, Ldc/E7;->i:Ldc/E7;
 
     .line 9
     .line 10
-    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->d:Lbc/E7;
+    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->d:Ldc/E7;
 
     .line 11
     .line 12
-    sget-object v0, Lbc/P;->d:Lbc/P;
+    sget-object v0, Ldc/P;->d:Ldc/P;
 
     .line 13
     .line 14
-    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->e:Lbc/P;
+    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->e:Ldc/P;
 
     .line 15
     .line 16
-    sget-object v0, Lbc/N;->d:Lbc/N;
+    sget-object v0, Ldc/N;->d:Ldc/N;
 
     .line 17
     .line 18
-    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->k:Lbc/N;
+    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->k:Ldc/N;
 
     .line 19
     .line 20
-    sget-object v0, Lbc/o6;->d:Lbc/o6;
+    sget-object v0, Ldc/o6;->d:Ldc/o6;
 
     .line 21
     .line 22
-    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->l:Lbc/o6;
+    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->l:Ldc/o6;
 
     .line 23
     .line 24
@@ -80,16 +80,16 @@
 
 
 # virtual methods
-.method public final a(Lbc/U3;)V
+.method public final a(Ldc/U3;)V
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, Lac/k;->a(Lbc/U3;)V
+    invoke-super {p0, p1}, Lcc/k;->a(Ldc/U3;)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p1, Lbc/U3;->B:Lbc/H;
+    iget-object p1, p1, Ldc/U3;->B:Ldc/H;
 
     .line 5
     .line 6
@@ -97,31 +97,31 @@
 
     .line 7
     .line 8
-    iget-object v0, p1, Lbc/H;->d:Lbc/y2;
+    iget-object v0, p1, Ldc/H;->d:Ldc/y2;
 
     .line 9
     .line 10
-    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->c:Lbc/y2;
+    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->c:Ldc/y2;
 
     .line 11
     .line 12
-    iget-object v0, p1, Lbc/H;->e:Lbc/E7;
+    iget-object v0, p1, Ldc/H;->e:Ldc/E7;
 
     .line 13
     .line 14
-    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->d:Lbc/E7;
+    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->d:Ldc/E7;
 
     .line 15
     .line 16
-    iget-object v0, p1, Lbc/H;->f:Lbc/P;
+    iget-object v0, p1, Ldc/H;->f:Ldc/P;
 
     .line 17
     .line 18
-    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->e:Lbc/P;
+    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->e:Ldc/P;
 
     .line 19
     .line 20
-    iget v0, p1, Lbc/H;->g:I
+    iget v0, p1, Ldc/H;->g:I
 
     .line 21
     .line 22
@@ -129,7 +129,7 @@
 
     .line 23
     .line 24
-    iget v0, p1, Lbc/H;->h:I
+    iget v0, p1, Ldc/H;->h:I
 
     .line 25
     .line 26
@@ -137,7 +137,7 @@
 
     .line 27
     .line 28
-    iget v0, p1, Lbc/H;->i:I
+    iget v0, p1, Ldc/H;->i:I
 
     .line 29
     .line 30
@@ -145,7 +145,7 @@
 
     .line 31
     .line 32
-    iget v0, p1, Lbc/H;->l:I
+    iget v0, p1, Ldc/H;->l:I
 
     .line 33
     .line 34
@@ -153,7 +153,7 @@
 
     .line 35
     .line 36
-    iget v0, p1, Lbc/H;->m:I
+    iget v0, p1, Ldc/H;->m:I
 
     .line 37
     .line 38
@@ -161,19 +161,19 @@
 
     .line 39
     .line 40
-    iget-object v0, p1, Lbc/H;->j:Lbc/N;
+    iget-object v0, p1, Ldc/H;->j:Ldc/N;
 
     .line 41
     .line 42
-    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->k:Lbc/N;
+    iput-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->k:Ldc/N;
 
     .line 43
     .line 44
-    iget-object p1, p1, Lbc/H;->n:Lbc/o6;
+    iget-object p1, p1, Ldc/H;->n:Ldc/o6;
 
     .line 45
     .line 46
-    iput-object p1, p0, Lcom/remote/proto/CaptureSettingSync;->l:Lbc/o6;
+    iput-object p1, p0, Lcom/remote/proto/CaptureSettingSync;->l:Ldc/o6;
 
     .line 47
     .line 48
@@ -185,15 +185,15 @@
     .locals 11
 
     .line 1
-    iget-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->c:Lbc/y2;
+    iget-object v0, p0, Lcom/remote/proto/CaptureSettingSync;->c:Ldc/y2;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lcom/remote/proto/CaptureSettingSync;->d:Lbc/E7;
+    iget-object v1, p0, Lcom/remote/proto/CaptureSettingSync;->d:Ldc/E7;
 
     .line 4
     .line 5
-    iget-object v2, p0, Lcom/remote/proto/CaptureSettingSync;->e:Lbc/P;
+    iget-object v2, p0, Lcom/remote/proto/CaptureSettingSync;->e:Ldc/P;
 
     .line 6
     .line 7
@@ -201,7 +201,7 @@
 
     .line 8
     .line 9
-    iget-object v4, p0, Lcom/remote/proto/CaptureSettingSync;->k:Lbc/N;
+    iget-object v4, p0, Lcom/remote/proto/CaptureSettingSync;->k:Ldc/N;
 
     .line 10
     .line 11

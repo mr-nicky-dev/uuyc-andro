@@ -4,7 +4,7 @@ import java.io.IOException;
 import java.util.zip.Deflater;
 import org.codehaus.mojo.animal_sniffer.IgnoreJRERequirement;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class DeflaterSink implements Sink {
     private boolean closed;
@@ -25,13 +25,13 @@ public final class DeflaterSink implements Sink {
             if (z) {
                 Deflater deflater = this.deflater;
                 byte[] bArr = segmentWritableSegment.data;
-                int i10 = segmentWritableSegment.limit;
-                iDeflate = deflater.deflate(bArr, i10, 8192 - i10, 2);
+                int i7 = segmentWritableSegment.limit;
+                iDeflate = deflater.deflate(bArr, i7, 8192 - i7, 2);
             } else {
                 Deflater deflater2 = this.deflater;
                 byte[] bArr2 = segmentWritableSegment.data;
-                int i11 = segmentWritableSegment.limit;
-                iDeflate = deflater2.deflate(bArr2, i11, 8192 - i11);
+                int i10 = segmentWritableSegment.limit;
+                iDeflate = deflater2.deflate(bArr2, i10, 8192 - i10);
             }
             if (iDeflate > 0) {
                 segmentWritableSegment.limit += iDeflate;
@@ -104,9 +104,9 @@ public final class DeflaterSink implements Sink {
             deflate(false);
             long j10 = iMin;
             buffer.size -= j10;
-            int i10 = segment.pos + iMin;
-            segment.pos = i10;
-            if (i10 == segment.limit) {
+            int i7 = segment.pos + iMin;
+            segment.pos = i7;
+            if (i7 == segment.limit) {
                 buffer.head = segment.pop();
                 SegmentPool.recycle(segment);
             }

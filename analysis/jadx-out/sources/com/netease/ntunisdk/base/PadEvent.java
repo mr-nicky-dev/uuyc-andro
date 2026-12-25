@@ -1,6 +1,6 @@
 package com.netease.ntunisdk.base;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PadEvent {
     public static final int ACTION_BLUETOOTH_POWEROFF = 10;
@@ -48,64 +48,64 @@ public class PadEvent {
     public static final int KEYCODE_RIGHT_STICK = 201;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private long f27295a;
+    private long f26524a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private int f27296b;
+    private int f26525b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private int f27297c;
+    private int f26526c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private int f27298d;
+    private int f26527d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private float f27299e;
+    private float f26528e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private int f27300f;
+    private int f26529f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private float f27301g;
+    private float f26530g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private float f27302h;
+    private float f26531h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private int f27303i;
+    private int f26532i;
     private int j;
 
-    public PadEvent(long j, int i10) {
-        this.f27295a = j;
-        this.f27296b = i10;
+    public PadEvent(long j, int i7) {
+        this.f26524a = j;
+        this.f26525b = i7;
     }
 
     public int getAction() {
-        return this.f27298d;
+        return this.f26527d;
     }
 
     public int getDeviceId() {
-        return this.f27296b;
+        return this.f26525b;
     }
 
     public long getEventTime() {
-        return this.f27295a;
+        return this.f26524a;
     }
 
     public int getKeyCode() {
-        return this.f27297c;
+        return this.f26526c;
     }
 
     public int getMotionKeyCode() {
-        return this.f27300f;
+        return this.f26529f;
     }
 
     public float getPressure() {
-        return this.f27299e;
+        return this.f26528e;
     }
 
     public int getState() {
-        return this.f27303i;
+        return this.f26532i;
     }
 
     public int getStateAction() {
@@ -113,33 +113,33 @@ public class PadEvent {
     }
 
     public float getX() {
-        return this.f27301g;
+        return this.f26530g;
     }
 
     public float getY() {
-        return this.f27302h;
+        return this.f26531h;
     }
 
-    public PadEvent(long j, int i10, int i11, int i12, float f10) {
-        this.f27295a = j;
-        this.f27296b = i10;
-        this.f27297c = i11;
-        this.f27298d = i12;
-        this.f27299e = f10;
+    public PadEvent(long j, int i7, int i10, int i11, float f10) {
+        this.f26524a = j;
+        this.f26525b = i7;
+        this.f26526c = i10;
+        this.f26527d = i11;
+        this.f26528e = f10;
     }
 
-    public PadEvent(long j, int i10, int i11, float f10, float f11) {
-        this.f27295a = j;
-        this.f27296b = i10;
-        this.f27300f = i11;
-        this.f27301g = f10;
-        this.f27302h = f11;
+    public PadEvent(long j, int i7, int i10, float f10, float f11) {
+        this.f26524a = j;
+        this.f26525b = i7;
+        this.f26529f = i10;
+        this.f26530g = f10;
+        this.f26531h = f11;
     }
 
-    public PadEvent(long j, int i10, int i11, int i12) {
-        this.f27295a = j;
-        this.f27296b = i10;
-        this.f27303i = i11;
-        this.j = i12;
+    public PadEvent(long j, int i7, int i10, int i11) {
+        this.f26524a = j;
+        this.f26525b = i7;
+        this.f26532i = i10;
+        this.j = i11;
     }
 }

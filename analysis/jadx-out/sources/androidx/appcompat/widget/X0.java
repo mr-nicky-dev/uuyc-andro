@@ -1,49 +1,45 @@
 package androidx.appcompat.widget;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class X0 extends E.e {
+public final class X0 extends Y4.b {
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f18003b;
+    /* JADX INFO: renamed from: h, reason: collision with root package name */
+    public final /* synthetic */ int f18544h;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f18004c;
+    /* JADX INFO: renamed from: i, reason: collision with root package name */
+    public boolean f18545i;
+    public int j;
+    public final /* synthetic */ Object k;
 
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f18005d;
-
-    /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ Object f18006e;
-
-    public X0(Y0 y6, int i10) {
-        this.f18003b = 0;
-        this.f18006e = y6;
-        this.f18005d = i10;
-        this.f18004c = false;
+    public X0(Y0 y6, int i7) {
+        this.f18544h = 0;
+        this.k = y6;
+        this.j = i7;
+        this.f18545i = false;
     }
 
-    @Override // E.e, p306v2.V
+    @Override // Y4.b, p305v2.T
     public void a() {
-        switch (this.f18003b) {
+        switch (this.f18544h) {
             case 0:
-                this.f18004c = true;
+                this.f18545i = true;
                 break;
         }
     }
 
-    @Override // E.e, p306v2.V
-    public final void c() {
-        switch (this.f18003b) {
+    @Override // Y4.b, p305v2.T
+    public final void b() {
+        switch (this.f18544h) {
             case 0:
-                ((Y0) this.f18006e).f18007a.setVisibility(0);
+                ((Y0) this.k).f18546a.setVisibility(0);
                 break;
             default:
-                if (!this.f18004c) {
-                    this.f18004c = true;
-                    p306v2.V v5 = ((p174m.j) this.f18006e).f41357d;
-                    if (v5 != null) {
-                        v5.c();
+                if (!this.f18545i) {
+                    this.f18545i = true;
+                    p305v2.T t10 = ((p174m.j) this.k).f41174d;
+                    if (t10 != null) {
+                        t10.b();
                     }
                     break;
                 }
@@ -51,35 +47,35 @@ public final class X0 extends E.e {
         }
     }
 
-    @Override // p306v2.V
-    public final void d() {
-        switch (this.f18003b) {
+    @Override // p305v2.T
+    public final void c() {
+        switch (this.f18544h) {
             case 0:
-                if (!this.f18004c) {
-                    ((Y0) this.f18006e).f18007a.setVisibility(this.f18005d);
+                if (!this.f18545i) {
+                    ((Y0) this.k).f18546a.setVisibility(this.j);
                 }
                 break;
             default:
-                int i10 = this.f18005d + 1;
-                this.f18005d = i10;
-                p174m.j jVar = (p174m.j) this.f18006e;
-                if (i10 == jVar.f41354a.size()) {
-                    p306v2.V v5 = jVar.f41357d;
-                    if (v5 != null) {
-                        v5.d();
+                int i7 = this.j + 1;
+                this.j = i7;
+                p174m.j jVar = (p174m.j) this.k;
+                if (i7 == jVar.f41171a.size()) {
+                    p305v2.T t10 = jVar.f41174d;
+                    if (t10 != null) {
+                        t10.c();
                     }
-                    this.f18005d = 0;
-                    this.f18004c = false;
-                    jVar.f41358e = false;
+                    this.j = 0;
+                    this.f18545i = false;
+                    jVar.f41175e = false;
                 }
                 break;
         }
     }
 
     public X0(p174m.j jVar) {
-        this.f18003b = 1;
-        this.f18006e = jVar;
-        this.f18004c = false;
-        this.f18005d = 0;
+        this.f18544h = 1;
+        this.k = jVar;
+        this.f18545i = false;
+        this.j = 0;
     }
 }

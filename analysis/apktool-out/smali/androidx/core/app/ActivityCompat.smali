@@ -1,6 +1,6 @@
 .class public Landroidx/core/app/ActivityCompat;
 .super Landroidx/core/content/ContextCompat;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -653,7 +653,7 @@
     .line 18
     .line 19
     .line 20
-    new-instance v1, LVb/b;
+    new-instance v1, LXb/b;
 
     .line 21
     .line 22
@@ -661,7 +661,7 @@
 
     .line 23
     .line 24
-    invoke-direct {v1, v2, p0}, LVb/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p0}, LXb/b;-><init>(ILjava/lang/Object;)V
 
     .line 25
     .line 26
@@ -674,7 +674,7 @@
     return-void
 .end method
 
-.method public static requestDragAndDropPermissions(Landroid/app/Activity;Landroid/view/DragEvent;)Lv2/k;
+.method public static requestDragAndDropPermissions(Landroid/app/Activity;Landroid/view/DragEvent;)Lv2/j;
     .locals 0
 
     .line 1
@@ -690,7 +690,7 @@
 
     .line 6
     .line 7
-    new-instance p0, Lv2/k;
+    new-instance p0, Lv2/j;
 
     .line 8
     .line 9

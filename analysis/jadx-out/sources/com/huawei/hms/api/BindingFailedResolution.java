@@ -1,5 +1,6 @@
 package com.huawei.hms.api;
 
+import Z.AbstractC0945a;
 import android.app.Activity;
 import android.content.ComponentName;
 import android.content.Context;
@@ -21,9 +22,8 @@ import com.huawei.hms.utils.HMSPackageManager;
 import com.huawei.hms.utils.ResourceLoaderUtil;
 import com.huawei.hms.utils.UIUtil;
 import com.huawei.hms.utils.Util;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BindingFailedResolution implements IBridgeActivityDelegate, ServiceConnection {
     private static final Object LOCK_CONNECT_TIMEOUT_HANDLER = new Object();
@@ -38,7 +38,7 @@ public class BindingFailedResolution implements IBridgeActivityDelegate, Service
     private Handler mConnectTimeoutHandler = null;
     private Handler selfDestroyHandler = null;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Handler.Callback {
         public a() {
         }
@@ -55,7 +55,7 @@ public class BindingFailedResolution implements IBridgeActivityDelegate, Service
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class b implements Handler.Callback {
         public b() {
         }
@@ -71,7 +71,7 @@ public class BindingFailedResolution implements IBridgeActivityDelegate, Service
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class c implements AbstractDialog.Callback {
         public c() {
         }
@@ -91,7 +91,7 @@ public class BindingFailedResolution implements IBridgeActivityDelegate, Service
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class d extends AbstractPromptDialog {
         private d() {
         }
@@ -169,14 +169,14 @@ public class BindingFailedResolution implements IBridgeActivityDelegate, Service
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void finishBridgeActivity(int i10) {
+    public void finishBridgeActivity(int i7) {
         Activity activity = getActivity();
         if (activity == null || activity.isFinishing()) {
             return;
         }
-        HMSLog.i(TAG, "finishBridgeActivity：" + i10);
+        HMSLog.i(TAG, "finishBridgeActivity：" + i7);
         Intent intent = new Intent();
-        intent.putExtra(BridgeActivity.EXTRA_RESULT, i10);
+        intent.putExtra(BridgeActivity.EXTRA_RESULT, i7);
         activity.setResult(-1, intent);
         Util.unBindServiceCatchException(activity, this);
         activity.finish();
@@ -198,12 +198,12 @@ public class BindingFailedResolution implements IBridgeActivityDelegate, Service
         }
     }
 
-    private void noticeBindResult(boolean z, int i10) {
+    private void noticeBindResult(boolean z, int i7) {
         FailedBinderCallBack.BinderCallBack binderCallBack;
         if (!z || (binderCallBack = this.callBack) == null) {
             return;
         }
-        binderCallBack.binderCallBack(i10);
+        binderCallBack.binderCallBack(i7);
     }
 
     private void postConnDelayHandle() {
@@ -213,7 +213,7 @@ public class BindingFailedResolution implements IBridgeActivityDelegate, Service
         } else {
             this.mConnectTimeoutHandler = new Handler(Looper.getMainLooper(), new b());
         }
-        this.mConnectTimeoutHandler.sendEmptyMessageDelayed(2, com.heytap.mcssdk.constant.a.f25250r);
+        this.mConnectTimeoutHandler.sendEmptyMessageDelayed(2, com.heytap.mcssdk.constant.a.f24483r);
     }
 
     private void selfDestroyHandle() {
@@ -296,12 +296,12 @@ public class BindingFailedResolution implements IBridgeActivityDelegate, Service
             try {
                 longExtra = intent.getLongExtra(FailedBinderCallBack.CALLER_ID, 0L);
             } catch (Exception e5) {
-                c0.q(e5, new StringBuilder("getExtras for callId exception:"), TAG);
+                AbstractC0945a.u(e5, new StringBuilder("getExtras for callId exception:"), TAG);
             }
             this.callBack = FailedBinderCallBack.getInstance().getCallBack(Long.valueOf(longExtra));
         }
         this.curActivity = activity;
-        BindingFailedResolveMgr.f25624b.a(activity);
+        BindingFailedResolveMgr.f24856b.a(activity);
         selfDestroyHandle();
         tryStartHmsActivity(activity);
     }
@@ -309,13 +309,13 @@ public class BindingFailedResolution implements IBridgeActivityDelegate, Service
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
     public void onBridgeActivityDestroy() {
         cancelConnDelayHandle();
-        BindingFailedResolveMgr.f25624b.b(this.curActivity);
+        BindingFailedResolveMgr.f24856b.b(this.curActivity);
         this.curActivity = null;
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public boolean onBridgeActivityResult(int i10, int i11, Intent intent) {
-        if (i10 != getRequestCode()) {
+    public boolean onBridgeActivityResult(int i7, int i10, Intent intent) {
+        if (i7 != getRequestCode()) {
             return false;
         }
         HMSLog.i(TAG, "onBridgeActivityResult");
@@ -338,7 +338,7 @@ public class BindingFailedResolution implements IBridgeActivityDelegate, Service
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public void onKeyUp(int i10, KeyEvent keyEvent) {
+    public void onKeyUp(int i7, KeyEvent keyEvent) {
         HMSLog.i(TAG, "On key up when resolve conn error");
     }
 

@@ -10,21 +10,21 @@ import com.vivo.push.model.NotifyArriveCallbackByUser;
 import java.security.PublicKey;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    protected String f30845a;
+    protected String f30062a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    protected long f30846b;
+    protected long f30063b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    protected Context f30847c;
+    protected Context f30064c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    protected NotifyArriveCallbackByUser f30848d;
+    protected NotifyArriveCallbackByUser f30065d;
 
     public static void a(Intent intent, Context context) {
         try {
@@ -36,7 +36,7 @@ public abstract class b {
             intent.putExtra("security_avoid_pull_rsa", strA);
             intent.putExtra("security_avoid_rsa_public_key", publicKeyA == null ? "com.vivo.pushservice" : aa.a(publicKeyA));
         } catch (Exception e5) {
-            p109h8.e.o(e5, new StringBuilder("pushNotificationBySystem encrypt ："), "BaseNotifyClickIntentParam");
+            p112h8.e.o(e5, new StringBuilder("pushNotificationBySystem encrypt ："), "BaseNotifyClickIntentParam");
             intent.putExtra("security_avoid_pull_rsa", "com.vivo.pushservice");
             intent.putExtra("security_avoid_rsa_public_key", "com.vivo.pushservice");
         }
@@ -49,27 +49,27 @@ public abstract class b {
     public abstract Intent a(Context context, InsideNotificationItem insideNotificationItem, NotifyArriveCallbackByUser notifyArriveCallbackByUser);
 
     public final long b() {
-        return this.f30846b;
+        return this.f30063b;
     }
 
     public final Intent a(Context context, String str, long j, InsideNotificationItem insideNotificationItem, NotifyArriveCallbackByUser notifyArriveCallbackByUser) {
-        this.f30846b = j;
-        this.f30845a = str;
-        this.f30847c = context;
-        this.f30848d = notifyArriveCallbackByUser;
+        this.f30063b = j;
+        this.f30062a = str;
+        this.f30064c = context;
+        this.f30065d = notifyArriveCallbackByUser;
         Intent intentA = a(context, insideNotificationItem, notifyArriveCallbackByUser);
         int iA = a();
         if (iA <= 0) {
             return intentA;
         }
         HashMap map = new HashMap();
-        map.put(com.heytap.mcssdk.constant.b.f25275c, String.valueOf(this.f30846b));
+        map.put(com.heytap.mcssdk.constant.b.f24508c, String.valueOf(this.f30063b));
         String strA = com.vivo.push.restructure.a.a().e().a();
         if (!TextUtils.isEmpty(strA)) {
             map.put("remoteAppId", strA);
         }
-        map.put(AdvertisementOption.AD_PACKAGE, this.f30845a);
-        map.put("clientsdkver", String.valueOf(ag.c(this.f30847c, this.f30845a)));
+        map.put(AdvertisementOption.AD_PACKAGE, this.f30062a);
+        map.put("clientsdkver", String.valueOf(ag.c(this.f30064c, this.f30062a)));
         f.a(iA, (HashMap<String, String>) map);
         return null;
     }

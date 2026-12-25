@@ -1,6 +1,6 @@
 .class public abstract Lq1/e0;
 .super Lq1/P;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lo1/O;
@@ -31,7 +31,7 @@
 
 .field public E:LZ0/p;
 
-.field public F:LR1/k;
+.field public F:LR1/j;
 
 .field public final G:Lq1/d0;
 
@@ -51,7 +51,7 @@
 
 .field public s:Z
 
-.field public t:LNe/d;
+.field public t:LPe/d;
 
 .field public u:LN1/c;
 
@@ -143,7 +143,7 @@
 
     .line 38
     .line 39
-    invoke-static {}, Lm5/d;->a()LN1/d;
+    invoke-static {}, LM3/u;->f()LN1/d;
 
     .line 40
     .line 41
@@ -355,7 +355,7 @@
 
     .line 21
     .line 22
-    invoke-static {p0, v0}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 23
     .line 24
@@ -369,71 +369,6 @@
 
 
 # virtual methods
-.method public final A(J)J
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Lq1/e0;->Z0()LS0/o;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    iget-boolean v0, v0, LS0/o;->n:Z
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_0
-
-    .line 8
-    .line 9
-    const-string v0, "LayoutCoordinate operations are only valid when isAttached is true"
-
-    .line 10
-    .line 11
-    invoke-static {v0}, Ln1/a;->b(Ljava/lang/String;)V
-
-    .line 12
-    .line 13
-    .line 14
-    :cond_0
-    invoke-virtual {p0, p1, p2}, Lq1/e0;->Q(J)J
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-wide p1
-
-    .line 18
-    iget-object v0, p0, Lq1/e0;->o:Lq1/H;
-
-    .line 19
-    .line 20
-    invoke-static {v0}, Lq1/K;->a(Lq1/H;)Landroidx/compose/ui/node/Owner;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v0
-
-    .line 24
-    check-cast v0, Landroidx/compose/ui/platform/AndroidComposeView;
-
-    .line 25
-    .line 26
-    invoke-virtual {v0, p1, p2}, Landroidx/compose/ui/platform/AndroidComposeView;->q(J)J
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-wide p1
-
-    .line 30
-    return-wide p1
-.end method
-
 .method public final A1(J)Z
     .locals 4
 
@@ -537,152 +472,7 @@
     return-object v0
 .end method
 
-.method public final D0()Lo1/y;
-    .locals 0
-
-    .line 1
-    return-object p0
-.end method
-
-.method public final F0()Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lq1/e0;->x:Lo1/Q;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 v0, 0x1
-
-    .line 6
-    return v0
-
-    .line 7
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 8
-    return v0
-.end method
-
-.method public final G(J)J
-    .locals 3
-
-    .line 1
-    invoke-virtual {p0}, Lq1/e0;->Z0()LS0/o;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    iget-boolean v0, v0, LS0/o;->n:Z
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_0
-
-    .line 8
-    .line 9
-    const-string v0, "LayoutCoordinate operations are only valid when isAttached is true"
-
-    .line 10
-    .line 11
-    invoke-static {v0}, Ln1/a;->b(Ljava/lang/String;)V
-
-    .line 12
-    .line 13
-    .line 14
-    :cond_0
-    invoke-static {p0}, Lo1/k0;->i(Lo1/y;)Lo1/y;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object v0
-
-    .line 18
-    iget-object v1, p0, Lq1/e0;->o:Lq1/H;
-
-    .line 19
-    .line 20
-    invoke-static {v1}, Lq1/K;->a(Lq1/H;)Landroidx/compose/ui/node/Owner;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v1
-
-    .line 24
-    check-cast v1, Landroidx/compose/ui/platform/AndroidComposeView;
-
-    .line 25
-    .line 26
-    invoke-virtual {v1}, Landroidx/compose/ui/platform/AndroidComposeView;->z()V
-
-    .line 27
-    .line 28
-    .line 29
-    iget-object v1, v1, Landroidx/compose/ui/platform/AndroidComposeView;->T:[F
-
-    .line 30
-    .line 31
-    invoke-static {p1, p2, v1}, LZ0/A;->b(J[F)J
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-wide p1
-
-    .line 35
-    const-wide/16 v1, 0x0
-
-    .line 36
-    .line 37
-    invoke-interface {v0, v1, v2}, Lo1/y;->Q(J)J
-
-    .line 38
-    .line 39
-    .line 40
-    move-result-wide v1
-
-    .line 41
-    invoke-static {p1, p2, v1, v2}, LY0/b;->g(JJ)J
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-wide p1
-
-    .line 45
-    invoke-virtual {p0, v0, p1, p2}, Lq1/e0;->i1(Lo1/y;J)J
-
-    .line 46
-    .line 47
-    .line 48
-    move-result-wide p1
-
-    .line 49
-    return-wide p1
-.end method
-
-.method public final G0()Lq1/H;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lq1/e0;->o:Lq1/H;
-
-    .line 2
-    .line 3
-    return-object v0
-.end method
-
-.method public final H()Ljava/lang/Object;
+.method public final D()Ljava/lang/Object;
     .locals 11
 
     .line 1
@@ -690,7 +480,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lq1/H;->E:Lga/f;
+    iget-object v1, v0, Lq1/H;->E:Lia/f;
 
     .line 4
     .line 5
@@ -698,7 +488,7 @@
 
     .line 6
     .line 7
-    invoke-virtual {v1, v2}, Lga/f;->e(I)Z
+    invoke-virtual {v1, v2}, Lia/f;->e(I)Z
 
     .line 8
     .line 9
@@ -718,11 +508,11 @@
     .line 15
     .line 16
     .line 17
-    iget-object v1, v0, Lq1/H;->E:Lga/f;
+    iget-object v1, v0, Lq1/H;->E:Lia/f;
 
     .line 18
     .line 19
-    iget-object v1, v1, Lga/f;->f:Ljava/lang/Object;
+    iget-object v1, v1, Lia/f;->f:Ljava/lang/Object;
 
     .line 20
     .line 21
@@ -941,6 +731,107 @@
     return-object v3
 .end method
 
+.method public final D0()Lo1/y;
+    .locals 0
+
+    .line 1
+    return-object p0
+.end method
+
+.method public final E()Lo1/y;
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lq1/e0;->Z0()LS0/o;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-boolean v0, v0, LS0/o;->n:Z
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_0
+
+    .line 8
+    .line 9
+    const-string v0, "LayoutCoordinate operations are only valid when isAttached is true"
+
+    .line 10
+    .line 11
+    invoke-static {v0}, Ln1/a;->b(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    :cond_0
+    invoke-virtual {p0}, Lq1/e0;->j1()V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object v0, p0, Lq1/e0;->o:Lq1/H;
+
+    .line 18
+    .line 19
+    iget-object v0, v0, Lq1/H;->E:Lia/f;
+
+    .line 20
+    .line 21
+    iget-object v0, v0, Lia/f;->e:Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    check-cast v0, Lq1/e0;
+
+    .line 24
+    .line 25
+    iget-object v0, v0, Lq1/e0;->q:Lq1/e0;
+
+    .line 26
+    .line 27
+    return-object v0
+.end method
+
+.method public final F0()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lq1/e0;->x:Lo1/Q;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    const/4 v0, 0x1
+
+    .line 6
+    return v0
+
+    .line 7
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 8
+    return v0
+.end method
+
+.method public final G0()Lq1/H;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lq1/e0;->o:Lq1/H;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
 .method public final H0()Lo1/Q;
     .locals 2
 
@@ -981,64 +872,6 @@
 
     .line 2
     .line 3
-    return-object v0
-.end method
-
-.method public final J()Lo1/y;
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Lq1/e0;->Z0()LS0/o;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    iget-boolean v0, v0, LS0/o;->n:Z
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_0
-
-    .line 8
-    .line 9
-    const-string v0, "LayoutCoordinate operations are only valid when isAttached is true"
-
-    .line 10
-    .line 11
-    invoke-static {v0}, Ln1/a;->b(Ljava/lang/String;)V
-
-    .line 12
-    .line 13
-    .line 14
-    :cond_0
-    invoke-virtual {p0}, Lq1/e0;->j1()V
-
-    .line 15
-    .line 16
-    .line 17
-    iget-object v0, p0, Lq1/e0;->o:Lq1/H;
-
-    .line 18
-    .line 19
-    iget-object v0, v0, Lq1/H;->E:Lga/f;
-
-    .line 20
-    .line 21
-    iget-object v0, v0, Lga/f;->e:Ljava/lang/Object;
-
-    .line 22
-    .line 23
-    check-cast v0, Lq1/e0;
-
-    .line 24
-    .line 25
-    iget-object v0, v0, Lq1/e0;->q:Lq1/e0;
-
-    .line 26
-    .line 27
     return-object v0
 .end method
 
@@ -1090,16 +923,89 @@
 
     .line 16
     .line 17
-    iget-object v3, p0, Lq1/e0;->t:LNe/d;
+    iget-object v3, p0, Lq1/e0;->t:LPe/d;
 
     .line 18
     .line 19
-    invoke-virtual {p0, v0, v1, v2, v3}, Lo1/c0;->e0(JFLNe/d;)V
+    invoke-virtual {p0, v0, v1, v2, v3}, Lo1/c0;->e0(JFLPe/d;)V
 
     .line 20
     .line 21
     .line 22
     return-void
+.end method
+
+.method public final O(J)J
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lq1/e0;->Z0()LS0/o;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-boolean v0, v0, LS0/o;->n:Z
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_0
+
+    .line 8
+    .line 9
+    const-string v0, "LayoutCoordinate operations are only valid when isAttached is true"
+
+    .line 10
+    .line 11
+    invoke-static {v0}, Ln1/a;->b(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    :cond_0
+    iget-object v0, p0, Lq1/e0;->o:Lq1/H;
+
+    .line 15
+    .line 16
+    invoke-static {v0}, Lq1/K;->a(Lq1/H;)Landroidx/compose/ui/node/Owner;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v0
+
+    .line 20
+    check-cast v0, Landroidx/compose/ui/platform/AndroidComposeView;
+
+    .line 21
+    .line 22
+    invoke-virtual {v0, p1, p2}, Landroidx/compose/ui/platform/AndroidComposeView;->D(J)J
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-wide p1
+
+    .line 26
+    invoke-static {p0}, Lo1/k0;->i(Lo1/y;)Lo1/y;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object v0
+
+    .line 30
+    invoke-virtual {p0, v0, p1, p2}, Lq1/e0;->i1(Lo1/y;J)J
+
+    .line 31
+    .line 32
+    .line 33
+    move-result-wide p1
+
+    .line 34
+    return-wide p1
 .end method
 
 .method public final O0(Lq1/e0;LY0/a;Z)V
@@ -1270,79 +1176,6 @@
     return-void
 .end method
 
-.method public final P(J)J
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Lq1/e0;->Z0()LS0/o;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    iget-boolean v0, v0, LS0/o;->n:Z
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_0
-
-    .line 8
-    .line 9
-    const-string v0, "LayoutCoordinate operations are only valid when isAttached is true"
-
-    .line 10
-    .line 11
-    invoke-static {v0}, Ln1/a;->b(Ljava/lang/String;)V
-
-    .line 12
-    .line 13
-    .line 14
-    :cond_0
-    iget-object v0, p0, Lq1/e0;->o:Lq1/H;
-
-    .line 15
-    .line 16
-    invoke-static {v0}, Lq1/K;->a(Lq1/H;)Landroidx/compose/ui/node/Owner;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v0
-
-    .line 20
-    check-cast v0, Landroidx/compose/ui/platform/AndroidComposeView;
-
-    .line 21
-    .line 22
-    invoke-virtual {v0, p1, p2}, Landroidx/compose/ui/platform/AndroidComposeView;->D(J)J
-
-    .line 23
-    .line 24
-    .line 25
-    move-result-wide p1
-
-    .line 26
-    invoke-static {p0}, Lo1/k0;->i(Lo1/y;)Lo1/y;
-
-    .line 27
-    .line 28
-    .line 29
-    move-result-object v0
-
-    .line 30
-    invoke-virtual {p0, v0, p1, p2}, Lq1/e0;->i1(Lo1/y;J)J
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-wide p1
-
-    .line 34
-    return-wide p1
-.end method
-
 .method public final P0(Lq1/e0;J)J
     .locals 2
 
@@ -1363,7 +1196,7 @@
 
     .line 7
     .line 8
-    invoke-static {p1, v0}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1, v0}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 9
     .line 10
@@ -1408,68 +1241,6 @@
     move-result-wide p1
 
     .line 28
-    return-wide p1
-.end method
-
-.method public final Q(J)J
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, Lq1/e0;->Z0()LS0/o;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    iget-boolean v0, v0, LS0/o;->n:Z
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_0
-
-    .line 8
-    .line 9
-    const-string v0, "LayoutCoordinate operations are only valid when isAttached is true"
-
-    .line 10
-    .line 11
-    invoke-static {v0}, Ln1/a;->b(Ljava/lang/String;)V
-
-    .line 12
-    .line 13
-    .line 14
-    :cond_0
-    invoke-virtual {p0}, Lq1/e0;->j1()V
-
-    .line 15
-    .line 16
-    .line 17
-    move-object v0, p0
-
-    .line 18
-    :goto_0
-    if-eqz v0, :cond_1
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, p1, p2}, Lq1/e0;->u1(J)J
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-wide p1
-
-    .line 24
-    iget-object v0, v0, Lq1/e0;->q:Lq1/e0;
-
-    .line 25
-    .line 26
-    goto :goto_0
-
-    .line 27
-    :cond_1
     return-wide p1
 .end method
 
@@ -1531,7 +1302,7 @@
     move-result p1
 
     .line 27
-    invoke-virtual {p0}, Lo1/c0;->Z()I
+    invoke-virtual {p0}, Lo1/c0;->X()I
 
     .line 28
     .line 29
@@ -1609,6 +1380,68 @@
     return-wide p1
 .end method
 
+.method public final R(J)J
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lq1/e0;->Z0()LS0/o;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-boolean v0, v0, LS0/o;->n:Z
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_0
+
+    .line 8
+    .line 9
+    const-string v0, "LayoutCoordinate operations are only valid when isAttached is true"
+
+    .line 10
+    .line 11
+    invoke-static {v0}, Ln1/a;->b(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    :cond_0
+    invoke-virtual {p0}, Lq1/e0;->j1()V
+
+    .line 15
+    .line 16
+    .line 17
+    move-object v0, p0
+
+    .line 18
+    :goto_0
+    if-eqz v0, :cond_1
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, p1, p2}, Lq1/e0;->u1(J)J
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-wide p1
+
+    .line 24
+    iget-object v0, v0, Lq1/e0;->q:Lq1/e0;
+
+    .line 25
+    .line 26
+    goto :goto_0
+
+    .line 27
+    :cond_1
+    return-wide p1
+.end method
+
 .method public final R0(JJ)F
     .locals 8
 
@@ -1662,7 +1495,7 @@
 
     .line 25
     .line 26
-    invoke-virtual {p0}, Lo1/c0;->Z()I
+    invoke-virtual {p0}, Lo1/c0;->X()I
 
     .line 27
     .line 28
@@ -1822,7 +1655,7 @@
 
     .line 96
     :cond_2
-    invoke-virtual {p0}, Lo1/c0;->Z()I
+    invoke-virtual {p0}, Lo1/c0;->X()I
 
     .line 97
     .line 98
@@ -1982,7 +1815,7 @@
 
     .line 4
     .line 5
-    invoke-interface {v0, p1, p2}, Lq1/m0;->b(LZ0/p;Lc1/b;)V
+    invoke-interface {v0, p1, p2}, Lq1/m0;->c(LZ0/p;Lc1/b;)V
 
     .line 6
     .line 7
@@ -2106,7 +1939,7 @@
 
     .line 26
     .line 27
-    invoke-static {v4, v5}, Lt5/a;->N(J)J
+    invoke-static {v4, v5}, LSe/b;->v(J)J
 
     .line 28
     .line 29
@@ -2436,7 +2269,7 @@
     move-result-object v0
 
     .line 54
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 55
     .line 56
@@ -2469,7 +2302,7 @@
     move-result-object v2
 
     .line 69
-    invoke-static {v2}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v2}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 70
     .line 71
@@ -2550,11 +2383,11 @@
 
     .line 104
     :cond_9
-    iget-object p1, v0, Lq1/H;->E:Lga/f;
+    iget-object p1, v0, Lq1/H;->E:Lia/f;
 
     .line 105
     .line 106
-    iget-object p1, p1, Lga/f;->d:Ljava/lang/Object;
+    iget-object p1, p1, Lia/f;->d:Ljava/lang/Object;
 
     .line 107
     .line 108
@@ -2840,11 +2673,11 @@
 
     .line 2
     .line 3
-    iget-object v0, v0, Lq1/H;->E:Lga/f;
+    iget-object v0, v0, Lq1/H;->E:Lia/f;
 
     .line 4
     .line 5
-    iget-object v1, v0, Lga/f;->e:Ljava/lang/Object;
+    iget-object v1, v0, Lia/f;->e:Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -2856,7 +2689,7 @@
 
     .line 10
     .line 11
-    iget-object p1, v0, Lga/f;->g:Ljava/lang/Object;
+    iget-object p1, v0, Lia/f;->g:Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -2934,7 +2767,7 @@
     .locals 1
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Lq1/e0;->Q(J)J
+    invoke-virtual {p0, p1, p2}, Lq1/e0;->R(J)J
 
     .line 2
     .line 3
@@ -3460,7 +3293,7 @@
 
     .line 68
     .line 69
-    invoke-interface {p1}, Lo1/y;->l()J
+    invoke-interface {p1}, Lo1/y;->k()J
 
     .line 70
     .line 71
@@ -3485,7 +3318,7 @@
 
     .line 79
     .line 80
-    invoke-interface {p1}, Lo1/y;->l()J
+    invoke-interface {p1}, Lo1/y;->k()J
 
     .line 81
     .line 82
@@ -3550,7 +3383,7 @@
 
     .line 110
     .line 111
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 112
     .line 113
@@ -3690,7 +3523,7 @@
 
     .line 46
     .line 47
-    invoke-static {v5}, LD5/a;->F(Ljava/util/List;)I
+    invoke-static {v5}, Lje/c;->y(Ljava/util/List;)I
 
     .line 48
     .line 49
@@ -3849,7 +3682,7 @@
 
     .line 120
     .line 121
-    invoke-virtual {p0}, Lo1/c0;->Z()I
+    invoke-virtual {p0}, Lo1/c0;->X()I
 
     .line 122
     .line 123
@@ -3959,7 +3792,7 @@
 
     .line 171
     .line 172
-    invoke-static {v5}, LD5/a;->F(Ljava/util/List;)I
+    invoke-static {v5}, Lje/c;->y(Ljava/util/List;)I
 
     .line 173
     .line 174
@@ -4311,7 +4144,7 @@
 
     .line 31
     .line 32
-    invoke-virtual {v1, v2, v3}, Lq1/e0;->A(J)J
+    invoke-virtual {v1, v2, v3}, Lq1/e0;->u(J)J
 
     .line 33
     .line 34
@@ -4485,7 +4318,7 @@
 
     .line 44
     .line 45
-    invoke-static {p1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 46
     .line 47
@@ -4502,6 +4335,21 @@
     move-result-wide p1
 
     .line 53
+    return-wide p1
+.end method
+
+.method public final j(Lo1/y;J)J
+    .locals 0
+
+    .line 1
+    invoke-virtual {p0, p1, p2, p3}, Lq1/e0;->i1(Lo1/y;J)J
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-wide p1
+
+    .line 5
     return-wide p1
 .end method
 
@@ -4529,19 +4377,15 @@
     return-void
 .end method
 
-.method public final k(Lo1/y;J)J
-    .locals 0
+.method public final k()J
+    .locals 2
 
     .line 1
-    invoke-virtual {p0, p1, p2, p3}, Lq1/e0;->i1(Lo1/y;J)J
+    iget-wide v0, p0, Lo1/c0;->c:J
 
     .line 2
     .line 3
-    .line 4
-    move-result-wide p1
-
-    .line 5
-    return-wide p1
+    return-wide v0
 .end method
 
 .method public abstract k0(JFLc1/b;)V
@@ -4590,7 +4434,7 @@
 
     .line 19
     .line 20
-    invoke-static {}, LQ4/a;->t()LQ0/g;
+    invoke-static {}, LN6/f;->c()LQ0/g;
 
     .line 21
     .line 22
@@ -4605,7 +4449,7 @@
 
     .line 26
     .line 27
-    invoke-virtual {v2}, LQ0/g;->e()LNe/d;
+    invoke-virtual {v2}, LQ0/g;->e()LPe/d;
 
     .line 28
     .line 29
@@ -4621,7 +4465,7 @@
 
     .line 33
     :goto_0
-    invoke-static {v2}, LQ4/a;->v(LQ0/g;)LQ0/g;
+    invoke-static {v2}, LN6/f;->d(LQ0/g;)LQ0/g;
 
     .line 34
     .line 35
@@ -4738,7 +4582,7 @@
 
     .line 84
     .line 85
-    invoke-interface {v7, v9, v10}, Lq1/w;->k(J)V
+    invoke-interface {v7, v9, v10}, Lq1/w;->m(J)V
 
     .line 86
     .line 87
@@ -4900,7 +4744,7 @@
     .line 154
     :cond_b
     :goto_7
-    invoke-static {v2, v5, v4}, LQ4/a;->D(LQ0/g;LQ0/g;LNe/d;)V
+    invoke-static {v2, v5, v4}, LN6/f;->f(LQ0/g;LQ0/g;LPe/d;)V
 
     .line 155
     .line 156
@@ -4909,7 +4753,7 @@
 
     .line 158
     :goto_8
-    invoke-static {v2, v5, v4}, LQ4/a;->D(LQ0/g;LQ0/g;LNe/d;)V
+    invoke-static {v2, v5, v4}, LN6/f;->f(LQ0/g;LQ0/g;LPe/d;)V
 
     .line 159
     .line 160
@@ -4919,17 +4763,6 @@
     .line 162
     :cond_c
     return-void
-.end method
-
-.method public final l()J
-    .locals 2
-
-    .line 1
-    iget-wide v0, p0, Lo1/c0;->c:J
-
-    .line 2
-    .line 3
-    return-wide v0
 .end method
 
 .method public final l1()V
@@ -5039,7 +4872,7 @@
 
     .line 46
     .line 47
-    invoke-interface {v4, p0}, Lq1/w;->l(Lo1/y;)V
+    invoke-interface {v4, p0}, Lq1/w;->n(Lo1/y;)V
 
     .line 48
     .line 49
@@ -5199,6 +5032,49 @@
     .line 116
     :cond_a
     :goto_6
+    return-void
+.end method
+
+.method public final m(Lo1/y;[F)V
+    .locals 1
+
+    .line 1
+    invoke-static {p1}, Lq1/e0;->t1(Lo1/y;)Lq1/e0;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    invoke-virtual {p1}, Lq1/e0;->j1()V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p0, p1}, Lq1/e0;->V0(Lq1/e0;)Lq1/e0;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v0
+
+    .line 12
+    invoke-static {p2}, LZ0/A;->d([F)V
+
+    .line 13
+    .line 14
+    .line 15
+    invoke-virtual {p1, v0, p2}, Lq1/e0;->x1(Lq1/e0;[F)V
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {p0, v0, p2}, Lq1/e0;->w1(Lq1/e0;[F)V
+
+    .line 19
+    .line 20
+    .line 21
     return-void
 .end method
 
@@ -5365,7 +5241,7 @@
 
     .line 45
     .line 46
-    invoke-interface {v8}, Lq1/r0;->i()J
+    invoke-interface {v8}, Lq1/r0;->k()J
 
     .line 47
     .line 48
@@ -5611,7 +5487,7 @@
     move-result v1
 
     .line 160
-    invoke-virtual {v13}, Lo1/c0;->Z()I
+    invoke-virtual {v13}, Lo1/c0;->X()I
 
     .line 161
     .line 162
@@ -5653,7 +5529,7 @@
 
     .line 179
     .line 180
-    invoke-static {v5}, LD5/a;->F(Ljava/util/List;)I
+    invoke-static {v5}, Lje/c;->y(Ljava/util/List;)I
 
     .line 181
     .line 182
@@ -5786,7 +5662,7 @@
 
     .line 245
     .line 246
-    invoke-static {v5}, LD5/a;->F(Ljava/util/List;)I
+    invoke-static {v5}, Lje/c;->y(Ljava/util/List;)I
 
     .line 247
     .line 248
@@ -6264,7 +6140,7 @@
 
     .line 474
     .line 475
-    invoke-interface {v3}, Lq1/r0;->S()V
+    invoke-interface {v3}, Lq1/r0;->U()V
 
     .line 476
     .line 477
@@ -6469,50 +6345,7 @@
 .method public abstract o1(LZ0/p;Lc1/b;)V
 .end method
 
-.method public final p(Lo1/y;[F)V
-    .locals 1
-
-    .line 1
-    invoke-static {p1}, Lq1/e0;->t1(Lo1/y;)Lq1/e0;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p1
-
-    .line 5
-    invoke-virtual {p1}, Lq1/e0;->j1()V
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-virtual {p0, p1}, Lq1/e0;->V0(Lq1/e0;)Lq1/e0;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object v0
-
-    .line 12
-    invoke-static {p2}, LZ0/A;->d([F)V
-
-    .line 13
-    .line 14
-    .line 15
-    invoke-virtual {p1, v0, p2}, Lq1/e0;->x1(Lq1/e0;[F)V
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {p0, v0, p2}, Lq1/e0;->w1(Lq1/e0;[F)V
-
-    .line 19
-    .line 20
-    .line 21
-    return-void
-.end method
-
-.method public final p1(JFLNe/d;Lc1/b;)V
+.method public final p1(JFLPe/d;Lc1/b;)V
     .locals 6
 
     .line 1
@@ -6563,7 +6396,7 @@
 
     .line 21
     .line 22
-    invoke-virtual {p0, v2, v0}, Lq1/e0;->y1(LNe/d;Z)V
+    invoke-virtual {p0, v2, v0}, Lq1/e0;->y1(LPe/d;Z)V
 
     .line 23
     .line 24
@@ -6589,7 +6422,7 @@
     move-result-object p4
 
     .line 35
-    iget-object v0, p0, Lq1/e0;->F:LR1/k;
+    iget-object v0, p0, Lq1/e0;->F:LR1/j;
 
     .line 36
     .line 37
@@ -6609,19 +6442,19 @@
     .line 43
     .line 44
     .line 45
-    new-instance v2, LR1/k;
+    new-instance v2, LR1/j;
 
     .line 46
     .line 47
     const/4 v4, 0x3
 
     .line 48
-    invoke-direct {v2, v4, p0, v0}, LR1/k;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v4, p0, v0}, LR1/j;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 49
     .line 50
     .line 51
-    iput-object v2, p0, Lq1/e0;->F:LR1/k;
+    iput-object v2, p0, Lq1/e0;->F:LR1/j;
 
     .line 52
     .line 53
@@ -6637,7 +6470,7 @@
 
     .line 57
     .line 58
-    invoke-virtual {p4, v0, v2, p5}, Landroidx/compose/ui/platform/AndroidComposeView;->g(LNe/f;Lq1/d0;Lc1/b;)Lq1/m0;
+    invoke-virtual {p4, v0, v2, p5}, Landroidx/compose/ui/platform/AndroidComposeView;->g(LPe/f;Lq1/d0;Lc1/b;)Lq1/m0;
 
     .line 59
     .line 60
@@ -6688,13 +6521,13 @@
 
     .line 83
     .line 84
-    invoke-virtual {p0, v2, v0}, Lq1/e0;->y1(LNe/d;Z)V
+    invoke-virtual {p0, v2, v0}, Lq1/e0;->y1(LPe/d;Z)V
 
     .line 85
     .line 86
     .line 87
     :cond_4
-    invoke-virtual {p0, p4, v0}, Lq1/e0;->y1(LNe/d;Z)V
+    invoke-virtual {p0, p4, v0}, Lq1/e0;->y1(LPe/d;Z)V
 
     .line 88
     .line 89
@@ -6845,11 +6678,11 @@
     .line 162
     .line 163
     :cond_9
-    iget-object p1, v3, Lq1/H;->E:Lga/f;
+    iget-object p1, v3, Lq1/H;->E:Lia/f;
 
     .line 164
     .line 165
-    iget-object p1, p1, Lga/f;->e:Ljava/lang/Object;
+    iget-object p1, p1, Lia/f;->e:Ljava/lang/Object;
 
     .line 166
     .line 167
@@ -6899,55 +6732,6 @@
     .line 189
     :cond_a
     return-void
-.end method
-
-.method public final q()Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lq1/e0;->I:Lq1/m0;
-
-    .line 2
-    .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    iget-boolean v0, p0, Lq1/e0;->r:Z
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_0
-
-    .line 8
-    .line 9
-    iget-object v0, p0, Lq1/e0;->o:Lq1/H;
-
-    .line 10
-    .line 11
-    invoke-virtual {v0}, Lq1/H;->V()Z
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v0
-
-    .line 15
-    if-eqz v0, :cond_0
-
-    .line 16
-    .line 17
-    const/4 v0, 0x1
-
-    .line 18
-    return v0
-
-    .line 19
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 20
-    return v0
 .end method
 
 .method public final q1(LY0/a;ZZ)V
@@ -7208,6 +6992,55 @@
     return-void
 .end method
 
+.method public final r()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lq1/e0;->I:Lq1/m0;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    iget-boolean v0, p0, Lq1/e0;->r:Z
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_0
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Lq1/e0;->o:Lq1/H;
+
+    .line 10
+    .line 11
+    invoke-virtual {v0}, Lq1/H;->V()Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    if-eqz v0, :cond_0
+
+    .line 16
+    .line 17
+    const/4 v0, 0x1
+
+    .line 18
+    return v0
+
+    .line 19
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 20
+    return v0
+.end method
+
 .method public final r1()V
     .locals 2
 
@@ -7239,7 +7072,7 @@
     const/4 v0, 0x0
 
     .line 13
-    invoke-virtual {p0, v1, v0}, Lq1/e0;->y1(LNe/d;Z)V
+    invoke-virtual {p0, v1, v0}, Lq1/e0;->y1(LPe/d;Z)V
 
     .line 14
     .line 15
@@ -7440,7 +7273,7 @@
     .line 84
     .line 85
     .line 86
-    iget-object v2, v0, Lq1/e0;->t:LNe/d;
+    iget-object v2, v0, Lq1/e0;->t:LPe/d;
 
     .line 87
     .line 88
@@ -7556,7 +7389,7 @@
 
     .line 137
     .line 138
-    invoke-interface {v8}, Lq1/o;->P()V
+    invoke-interface {v8}, Lq1/o;->R()V
 
     .line 139
     .line 140
@@ -8154,6 +7987,71 @@
     return-void
 .end method
 
+.method public final u(J)J
+    .locals 1
+
+    .line 1
+    invoke-virtual {p0}, Lq1/e0;->Z0()LS0/o;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-boolean v0, v0, LS0/o;->n:Z
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_0
+
+    .line 8
+    .line 9
+    const-string v0, "LayoutCoordinate operations are only valid when isAttached is true"
+
+    .line 10
+    .line 11
+    invoke-static {v0}, Ln1/a;->b(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    :cond_0
+    invoke-virtual {p0, p1, p2}, Lq1/e0;->R(J)J
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-wide p1
+
+    .line 18
+    iget-object v0, p0, Lq1/e0;->o:Lq1/H;
+
+    .line 19
+    .line 20
+    invoke-static {v0}, Lq1/K;->a(Lq1/H;)Landroidx/compose/ui/node/Owner;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v0
+
+    .line 24
+    check-cast v0, Landroidx/compose/ui/platform/AndroidComposeView;
+
+    .line 25
+    .line 26
+    invoke-virtual {v0, p1, p2}, Landroidx/compose/ui/platform/AndroidComposeView;->q(J)J
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-wide p1
+
+    .line 30
+    return-wide p1
+.end method
+
 .method public final u1(J)J
     .locals 6
 
@@ -8431,7 +8329,7 @@
 
     .line 70
     .line 71
-    invoke-virtual {p0}, Lo1/c0;->Z()I
+    invoke-virtual {p0}, Lo1/c0;->X()I
 
     .line 72
     .line 73
@@ -8501,7 +8399,7 @@
 
     .line 101
     .line 102
-    invoke-static {v2}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v2}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 103
     .line 104
@@ -8542,7 +8440,7 @@
     .locals 5
 
     .line 1
-    invoke-static {p1, p0}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1, p0}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 2
     .line 3
@@ -8558,7 +8456,7 @@
 
     .line 8
     .line 9
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 10
     .line 11
@@ -8773,7 +8671,7 @@
 
     .line 51
     .line 52
-    invoke-static {v0}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 53
     .line 54
@@ -8785,7 +8683,109 @@
     return-void
 .end method
 
-.method public final y1(LNe/d;Z)V
+.method public final y(J)J
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, Lq1/e0;->Z0()LS0/o;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-boolean v0, v0, LS0/o;->n:Z
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_0
+
+    .line 8
+    .line 9
+    const-string v0, "LayoutCoordinate operations are only valid when isAttached is true"
+
+    .line 10
+    .line 11
+    invoke-static {v0}, Ln1/a;->b(Ljava/lang/String;)V
+
+    .line 12
+    .line 13
+    .line 14
+    :cond_0
+    invoke-static {p0}, Lo1/k0;->i(Lo1/y;)Lo1/y;
+
+    .line 15
+    .line 16
+    .line 17
+    move-result-object v0
+
+    .line 18
+    iget-object v1, p0, Lq1/e0;->o:Lq1/H;
+
+    .line 19
+    .line 20
+    invoke-static {v1}, Lq1/K;->a(Lq1/H;)Landroidx/compose/ui/node/Owner;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v1
+
+    .line 24
+    check-cast v1, Landroidx/compose/ui/platform/AndroidComposeView;
+
+    .line 25
+    .line 26
+    invoke-virtual {v1}, Landroidx/compose/ui/platform/AndroidComposeView;->z()V
+
+    .line 27
+    .line 28
+    .line 29
+    iget-object v1, v1, Landroidx/compose/ui/platform/AndroidComposeView;->T:[F
+
+    .line 30
+    .line 31
+    invoke-static {p1, p2, v1}, LZ0/A;->b(J[F)J
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-wide p1
+
+    .line 35
+    const-wide/16 v1, 0x0
+
+    .line 36
+    .line 37
+    invoke-interface {v0, v1, v2}, Lo1/y;->R(J)J
+
+    .line 38
+    .line 39
+    .line 40
+    move-result-wide v1
+
+    .line 41
+    invoke-static {p1, p2, v1, v2}, LY0/b;->g(JJ)J
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-wide p1
+
+    .line 45
+    invoke-virtual {p0, v0, p1, p2}, Lq1/e0;->i1(Lo1/y;J)J
+
+    .line 46
+    .line 47
+    .line 48
+    move-result-wide p1
+
+    .line 49
+    return-wide p1
+.end method
+
+.method public final y1(LPe/d;Z)V
     .locals 7
 
     .line 1
@@ -8830,7 +8830,7 @@
 
     .line 18
     .line 19
-    iget-object p2, p0, Lq1/e0;->t:LNe/d;
+    iget-object p2, p0, Lq1/e0;->t:LPe/d;
 
     .line 20
     .line 21
@@ -8846,7 +8846,7 @@
 
     .line 26
     .line 27
-    invoke-static {p2, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p2, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 28
     .line 29
@@ -8925,7 +8925,7 @@
 
     .line 61
     .line 62
-    iput-object p1, p0, Lq1/e0;->t:LNe/d;
+    iput-object p1, p0, Lq1/e0;->t:LPe/d;
 
     .line 63
     .line 64
@@ -8945,7 +8945,7 @@
     move-result-object p1
 
     .line 72
-    iget-object p2, p0, Lq1/e0;->F:LR1/k;
+    iget-object p2, p0, Lq1/e0;->F:LR1/j;
 
     .line 73
     .line 74
@@ -8965,19 +8965,19 @@
     .line 80
     .line 81
     .line 82
-    new-instance v0, LR1/k;
+    new-instance v0, LR1/j;
 
     .line 83
     .line 84
     const/4 v3, 0x3
 
     .line 85
-    invoke-direct {v0, v3, p0, p2}, LR1/k;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v3, p0, p2}, LR1/j;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 86
     .line 87
     .line 88
-    iput-object v0, p0, Lq1/e0;->F:LR1/k;
+    iput-object v0, p0, Lq1/e0;->F:LR1/j;
 
     .line 89
     .line 90
@@ -8989,7 +8989,7 @@
 
     .line 92
     .line 93
-    invoke-virtual {p1, p2, v4, v5}, Landroidx/compose/ui/platform/AndroidComposeView;->g(LNe/f;Lq1/d0;Lc1/b;)Lq1/m0;
+    invoke-virtual {p1, p2, v4, v5}, Landroidx/compose/ui/platform/AndroidComposeView;->g(LPe/f;Lq1/d0;Lc1/b;)Lq1/m0;
 
     .line 94
     .line 95
@@ -9084,7 +9084,7 @@
 
     .line 141
     :cond_7
-    iput-object v5, p0, Lq1/e0;->t:LNe/d;
+    iput-object v5, p0, Lq1/e0;->t:LPe/d;
 
     .line 142
     .line 143
@@ -9221,7 +9221,7 @@
 
     .line 11
     .line 12
-    iget-object v2, p0, Lq1/e0;->t:LNe/d;
+    iget-object v2, p0, Lq1/e0;->t:LPe/d;
 
     .line 13
     .line 14
@@ -9255,17 +9255,17 @@
     const/4 v4, 0x0
 
     .line 30
-    invoke-virtual {v3, v4}, LZ0/J;->s(F)V
+    invoke-virtual {v3, v4}, LZ0/J;->q(F)V
 
     .line 31
     .line 32
     .line 33
-    invoke-virtual {v3, v4}, LZ0/J;->u(F)V
+    invoke-virtual {v3, v4}, LZ0/J;->r(F)V
 
     .line 34
     .line 35
     .line 36
-    invoke-virtual {v3, v4}, LZ0/J;->k(F)V
+    invoke-virtual {v3, v4}, LZ0/J;->j(F)V
 
     .line 37
     .line 38
@@ -9279,7 +9279,7 @@
     .line 42
     .line 43
     .line 44
-    invoke-virtual {v3, v5, v6}, LZ0/J;->p(J)V
+    invoke-virtual {v3, v5, v6}, LZ0/J;->m(J)V
 
     .line 45
     .line 46
@@ -9340,7 +9340,7 @@
 
     .line 74
     .line 75
-    invoke-virtual {v3, v4, v5}, LZ0/J;->q(J)V
+    invoke-virtual {v3, v4, v5}, LZ0/J;->n(J)V
 
     .line 76
     .line 77
@@ -9349,7 +9349,7 @@
 
     .line 79
     .line 80
-    invoke-virtual {v3, v4}, LZ0/J;->l(LZ0/M;)V
+    invoke-virtual {v3, v4}, LZ0/J;->k(LZ0/M;)V
 
     .line 81
     .line 82
@@ -9440,7 +9440,7 @@
 
     .line 124
     .line 125
-    invoke-static {v5, v6}, Lt5/a;->N(J)J
+    invoke-static {v5, v6}, LSe/b;->v(J)J
 
     .line 126
     .line 127
@@ -9472,20 +9472,20 @@
 
     .line 140
     .line 141
-    new-instance v7, LD3/a;
+    new-instance v7, LBg/t;
 
     .line 142
     .line 143
-    const/16 v8, 0x16
+    const/16 v8, 0x18
 
     .line 144
     .line 145
-    invoke-direct {v7, v8, v2}, LD3/a;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v7, v8, v2}, LBg/t;-><init>(ILjava/lang/Object;)V
 
     .line 146
     .line 147
     .line 148
-    invoke-virtual {v5, p0, v6, v7}, Lq1/o0;->a(Lq1/n0;LNe/d;LNe/a;)V
+    invoke-virtual {v5, p0, v6, v7}, Lq1/o0;->a(Lq1/n0;LPe/d;LPe/a;)V
 
     .line 149
     .line 150
@@ -9889,7 +9889,7 @@
 
     .line 348
     .line 349
-    invoke-static {p1}, LH/b;->b(Ljava/lang/String;)LK4/a;
+    invoke-static {p1}, LH/b;->b(Ljava/lang/String;)LAe/g;
 
     .line 350
     .line 351
@@ -9901,7 +9901,7 @@
 
     .line 354
     :cond_8
-    iget-object p1, p0, Lq1/e0;->t:LNe/d;
+    iget-object p1, p0, Lq1/e0;->t:LPe/d;
 
     .line 355
     .line 356

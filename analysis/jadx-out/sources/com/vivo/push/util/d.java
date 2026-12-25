@@ -3,14 +3,14 @@ package com.vivo.push.util;
 import android.graphics.Bitmap;
 import android.graphics.Matrix;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class d {
-    public static Bitmap a(Bitmap bitmap, int i10, int i11) {
+    public static Bitmap a(Bitmap bitmap, int i7, int i10) {
         int width = bitmap.getWidth();
         int height = bitmap.getHeight();
-        float f10 = i10 / width;
-        float f11 = i11 / height;
+        float f10 = i7 / width;
+        float f11 = i10 / height;
         try {
             Matrix matrix = new Matrix();
             matrix.postScale(f10, f11);

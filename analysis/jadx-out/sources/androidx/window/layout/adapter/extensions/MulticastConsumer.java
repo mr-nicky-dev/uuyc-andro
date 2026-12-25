@@ -1,61 +1,62 @@
 package androidx.window.layout.adapter.extensions;
 
 import C.d;
-import F3.k;
+import F3.j;
 import H3.e;
+import Qe.k;
 import android.content.Context;
 import androidx.window.extensions.core.util.function.Consumer;
 import androidx.window.extensions.layout.WindowLayoutInfo;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
 import java.util.concurrent.locks.ReentrantLock;
-import p289u2.a;
+import p290u2.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class MulticastConsumer implements a, Consumer<WindowLayoutInfo> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Context f20241a;
+    public final Context f20792a;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public k f20243c;
+    public j f20794c;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final ReentrantLock f20242b = new ReentrantLock();
+    public final ReentrantLock f20793b = new ReentrantLock();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final LinkedHashSet f20244d = new LinkedHashSet();
+    public final LinkedHashSet f20795d = new LinkedHashSet();
 
     public MulticastConsumer(Context context) {
-        this.f20241a = context;
+        this.f20792a = context;
     }
 
     public final void a(d dVar) {
-        ReentrantLock reentrantLock = this.f20242b;
+        ReentrantLock reentrantLock = this.f20793b;
         reentrantLock.lock();
         try {
-            k kVar = this.f20243c;
-            if (kVar != null) {
-                dVar.accept(kVar);
+            j jVar = this.f20794c;
+            if (jVar != null) {
+                dVar.accept(jVar);
             }
-            this.f20244d.add(dVar);
+            this.f20795d.add(dVar);
         } finally {
             reentrantLock.unlock();
         }
     }
 
-    @Override // p289u2.a
+    @Override // p290u2.a
     public void accept(WindowLayoutInfo windowLayoutInfo) {
-        Oe.k.e(windowLayoutInfo, "value");
-        ReentrantLock reentrantLock = this.f20242b;
+        k.e(windowLayoutInfo, "value");
+        ReentrantLock reentrantLock = this.f20793b;
         reentrantLock.lock();
         try {
-            k kVarC = e.c(this.f20241a, windowLayoutInfo);
-            this.f20243c = kVarC;
-            Iterator it = this.f20244d.iterator();
+            j jVarC = e.c(this.f20792a, windowLayoutInfo);
+            this.f20794c = jVarC;
+            Iterator it = this.f20795d.iterator();
             while (it.hasNext()) {
-                ((a) it.next()).accept(kVarC);
+                ((a) it.next()).accept(jVarC);
             }
             reentrantLock.unlock();
         } catch (Throwable th) {

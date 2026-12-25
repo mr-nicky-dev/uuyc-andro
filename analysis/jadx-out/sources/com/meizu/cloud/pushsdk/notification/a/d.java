@@ -13,7 +13,7 @@ import com.meizu.cloud.pushsdk.notification.PushNotificationBuilder;
 import com.meizu.cloud.pushsdk.notification.c.e;
 import com.meizu.cloud.pushsdk.util.MinSdkChecker;
 import java.io.File;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes.dex */
 public class d extends c {
@@ -39,7 +39,7 @@ public class d extends c {
             DebugLogger.e("AbstractPushNotification", "only wifi can download act");
             return;
         }
-        if (messageV4.getActVideoSetting().isWifiDisplay() && !com.meizu.cloud.pushsdk.util.a.b(this.f27046a)) {
+        if (messageV4.getActVideoSetting().isWifiDisplay() && !com.meizu.cloud.pushsdk.util.a.b(this.f26275a)) {
             DebugLogger.e("AbstractPushNotification", "only wifi can download act");
             return;
         }
@@ -51,7 +51,7 @@ public class d extends c {
             StringBuilder sb2 = new StringBuilder();
             sb2.append(str);
             String str2 = File.separator;
-            String strG = AbstractC2594p.g(sb2, str2, "ACT-", strValueOf);
+            String strG = AbstractC2552p.g(sb2, str2, "ACT-", strValueOf);
             boolean zA = new e(AbstractC0055b.w(str, str2, strValueOf), strG).a();
             DebugLogger.i("AbstractPushNotification", "zip file " + zA);
             if (zA) {
@@ -67,7 +67,7 @@ public class d extends c {
         com.meizu.cloud.pushsdk.d.b.a.b.a(new Runnable() { // from class: com.meizu.cloud.pushsdk.notification.a.d.1
             @Override // java.lang.Runnable
             public void run() {
-                for (File file : com.meizu.cloud.pushsdk.notification.c.a.b(str, String.valueOf(System.currentTimeMillis() - com.heytap.mcssdk.constant.a.f25240f))) {
+                for (File file : com.meizu.cloud.pushsdk.notification.c.a.b(str, String.valueOf(System.currentTimeMillis() - com.heytap.mcssdk.constant.a.f24473f))) {
                     com.meizu.cloud.pushsdk.notification.c.a.b(file.getPath());
                     DebugLogger.i("AbstractPushNotification", "Delete file directory " + file.getName() + "\n");
                 }

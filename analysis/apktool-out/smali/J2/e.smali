@@ -1,6 +1,6 @@
 .class public final LJ2/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/text/method/KeyListener;
@@ -9,36 +9,39 @@
 # instance fields
 .field public final a:Landroid/text/method/KeyListener;
 
-.field public final b:Lw5/a;
+.field public final b:Lk8/c;
 
 
 # direct methods
 .method public constructor <init>(Landroid/text/method/KeyListener;)V
-    .locals 1
+    .locals 2
 
     .line 1
-    new-instance v0, Lw5/a;
+    new-instance v0, Lk8/c;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/4 v1, 0x6
 
     .line 4
+    invoke-direct {v0, v1}, Lk8/c;-><init>(I)V
+
     .line 5
     .line 6
+    .line 7
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 7
     .line 8
     .line 9
+    .line 10
     iput-object p1, p0, LJ2/e;->a:Landroid/text/method/KeyListener;
 
-    .line 10
     .line 11
-    iput-object v0, p0, LJ2/e;->b:Lw5/a;
-
     .line 12
+    iput-object v0, p0, LJ2/e;->b:Lk8/c;
+
     .line 13
+    .line 14
     return-void
 .end method
 
@@ -83,7 +86,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, LJ2/e;->b:Lw5/a;
+    iget-object v0, p0, LJ2/e;->b:Lk8/c;
 
     .line 2
     .line 3
@@ -121,7 +124,7 @@
 
     .line 18
     :cond_0
-    invoke-static {p2, p4, v1}, Lq5/d;->h(Landroid/text/Editable;Landroid/view/KeyEvent;Z)Z
+    invoke-static {p2, p4, v1}, Lq5/d;->g(Landroid/text/Editable;Landroid/view/KeyEvent;Z)Z
 
     .line 19
     .line 20
@@ -133,7 +136,7 @@
 
     .line 23
     :cond_1
-    invoke-static {p2, p4, v2}, Lq5/d;->h(Landroid/text/Editable;Landroid/view/KeyEvent;Z)Z
+    invoke-static {p2, p4, v2}, Lq5/d;->g(Landroid/text/Editable;Landroid/view/KeyEvent;Z)Z
 
     .line 24
     .line 25

@@ -1,33 +1,68 @@
-.class public final Lqd/b;
-.super Lf3/b0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public abstract Lqd/b;
+.super Lqd/H;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final u:LO8/M;
+.field public p:I
 
 
 # direct methods
-.method public constructor <init>(LO8/M;)V
-    .locals 1
+.method public constructor <init>(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    .locals 9
 
     .line 1
-    iget-object v0, p1, LO8/M;->b:Landroid/view/View;
+    const-string v0, "vkId"
 
     .line 2
     .line 3
-    check-cast v0, Landroid/widget/TextView;
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
-    invoke-direct {p0, v0}, Lf3/b0;-><init>(Landroid/view/View;)V
-
     .line 6
+    const-string v0, "displayName"
+
     .line 7
     .line 8
-    iput-object p1, p0, Lqd/b;->u:LO8/M;
+    invoke-static {p5, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
+    .line 11
+    const/4 v7, 0x0
+
+    .line 12
+    const/16 v8, 0xfe0
+
+    .line 13
+    .line 14
+    const/4 v6, 0x0
+
+    .line 15
+    move-object v1, p0
+
+    .line 16
+    move-object v2, p2
+
+    .line 17
+    move-object v3, p3
+
+    .line 18
+    move-object v4, p4
+
+    .line 19
+    move-object v5, p5
+
+    .line 20
+    invoke-direct/range {v1 .. v8}, Lqd/H;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/Float;Ljava/lang/Float;I)V
+
+    .line 21
+    .line 22
+    .line 23
+    iput p1, v1, Lqd/b;->p:I
+
+    .line 24
+    .line 25
     return-void
 .end method

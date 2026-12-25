@@ -51,9 +51,9 @@ public final class RouteSelector {
                 throw new NoSuchElementException();
             }
             List<Route> list = this.routes;
-            int i10 = this.nextRouteIndex;
-            this.nextRouteIndex = i10 + 1;
-            return list.get(i10);
+            int i7 = this.nextRouteIndex;
+            this.nextRouteIndex = i7 + 1;
+            return list.get(i7);
         }
     }
 
@@ -83,9 +83,9 @@ public final class RouteSelector {
             throw new SocketException("No route to " + this.address.url().host() + "; exhausted proxy configurations: " + this.proxies);
         }
         List<Proxy> list = this.proxies;
-        int i10 = this.nextProxyIndex;
-        this.nextProxyIndex = i10 + 1;
-        Proxy proxy = list.get(i10);
+        int i7 = this.nextProxyIndex;
+        this.nextProxyIndex = i7 + 1;
+        Proxy proxy = list.get(i7);
         resetNextInetSocketAddress(proxy);
         return proxy;
     }
@@ -120,8 +120,8 @@ public final class RouteSelector {
         }
         this.eventListener.dnsEnd(this.call, strHost, listLookup);
         int size = listLookup.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            this.inetSocketAddresses.add(new InetSocketAddress(listLookup.get(i10), iPort));
+        for (int i7 = 0; i7 < size; i7++) {
+            this.inetSocketAddresses.add(new InetSocketAddress(listLookup.get(i7), iPort));
         }
     }
 
@@ -156,8 +156,8 @@ public final class RouteSelector {
         while (hasNextProxy()) {
             Proxy proxyNextProxy = nextProxy();
             int size = this.inetSocketAddresses.size();
-            for (int i10 = 0; i10 < size; i10++) {
-                Route route = new Route(this.address, proxyNextProxy, this.inetSocketAddresses.get(i10));
+            for (int i7 = 0; i7 < size; i7++) {
+                Route route = new Route(this.address, proxyNextProxy, this.inetSocketAddresses.get(i7));
                 if (this.routeDatabase.shouldPostpone(route)) {
                     this.postponedRoutes.add(route);
                 } else {

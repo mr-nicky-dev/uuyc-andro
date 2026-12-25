@@ -10,23 +10,23 @@ public final class c {
         return context.getSharedPreferences(b(context), 0);
     }
 
-    public static int b(Context context, String str, int i10) {
+    public static int b(Context context, String str, int i7) {
         if (context != null && !TextUtils.isEmpty(str)) {
             try {
-                return a(context).getInt(str, i10);
+                return a(context).getInt(str, i7);
             } catch (Exception e5) {
                 e5.printStackTrace();
             }
         }
-        return i10;
+        return i7;
     }
 
-    public static void a(Context context, String str, int i10) {
+    public static void a(Context context, String str, int i7) {
         if (context == null || TextUtils.isEmpty(str)) {
             return;
         }
         try {
-            a(context).edit().putInt(str, i10).commit();
+            a(context).edit().putInt(str, i7).commit();
         } catch (Exception e5) {
             e5.printStackTrace();
         }

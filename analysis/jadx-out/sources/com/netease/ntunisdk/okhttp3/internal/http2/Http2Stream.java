@@ -29,9 +29,7 @@ public final class Http2Stream {
     private boolean hasResponseHeaders;
     private Header.Listener headersListener;
     private final Deque<Headers> headersQueue;
-
-    /* JADX INFO: renamed from: id, reason: collision with root package name */
-    final int f28009id;
+    final int id;
     final StreamTimeout readTimeout;
     final FramingSink sink;
     private final FramingSource source;
@@ -76,7 +74,7 @@ public final class Http2Stream {
             http2Stream2.writeTimeout.enter();
             try {
                 Http2Stream http2Stream3 = Http2Stream.this;
-                http2Stream3.connection.writeData(http2Stream3.f28009id, z && jMin == this.sendBuffer.size(), this.sendBuffer, jMin);
+                http2Stream3.connection.writeData(http2Stream3.id, z && jMin == this.sendBuffer.size(), this.sendBuffer, jMin);
             } finally {
                 Http2Stream.this.writeTimeout.exitAndThrowIfTimedOut();
             }
@@ -96,7 +94,7 @@ public final class Http2Stream {
                             }
                         } else {
                             Http2Stream http2Stream = Http2Stream.this;
-                            http2Stream.connection.writeData(http2Stream.f28009id, true, null, 0L);
+                            http2Stream.connection.writeData(http2Stream.id, true, null, 0L);
                         }
                     }
                     synchronized (Http2Stream.this) {
@@ -219,7 +217,7 @@ public final class Http2Stream {
                                         j11 = -1;
                                         if (j12 >= http2Stream2.connection.okHttpSettings.getInitialWindowSize() / 2) {
                                             Http2Stream http2Stream3 = Http2Stream.this;
-                                            http2Stream3.connection.writeWindowUpdateLater(http2Stream3.f28009id, http2Stream3.unacknowledgedBytesRead);
+                                            http2Stream3.connection.writeWindowUpdateLater(http2Stream3.id, http2Stream3.unacknowledgedBytesRead);
                                             Http2Stream.this.unacknowledgedBytesRead = 0L;
                                         }
                                     } else {
@@ -343,7 +341,7 @@ public final class Http2Stream {
         }
     }
 
-    public Http2Stream(int i10, Http2Connection http2Connection, boolean z, boolean z2, @Nullable Headers headers) {
+    public Http2Stream(int i7, Http2Connection http2Connection, boolean z, boolean z2, @Nullable Headers headers) {
         ArrayDeque arrayDeque = new ArrayDeque();
         this.headersQueue = arrayDeque;
         this.readTimeout = new StreamTimeout();
@@ -352,7 +350,7 @@ public final class Http2Stream {
         if (http2Connection == null) {
             throw new NullPointerException("connection == null");
         }
-        this.f28009id = i10;
+        this.id = i7;
         this.connection = http2Connection;
         this.bytesLeftInWriteWindow = http2Connection.peerSettings.getInitialWindowSize();
         FramingSource framingSource = new FramingSource(http2Connection.okHttpSettings.getInitialWindowSize());
@@ -378,7 +376,7 @@ public final class Http2Stream {
                 if (this.errorCode == null && (!this.source.finished || !this.sink.finished)) {
                     this.errorCode = errorCode;
                     notifyAll();
-                    this.connection.removeStream(this.f28009id);
+                    this.connection.removeStream(this.id);
                     return true;
                 }
                 return false;
@@ -423,7 +421,7 @@ public final class Http2Stream {
             if (zIsOpen) {
                 return;
             }
-            this.connection.removeStream(this.f28009id);
+            this.connection.removeStream(this.id);
         }
     }
 
@@ -442,13 +440,13 @@ public final class Http2Stream {
 
     public void close(ErrorCode errorCode) throws IOException {
         if (closeInternal(errorCode)) {
-            this.connection.writeSynReset(this.f28009id, errorCode);
+            this.connection.writeSynReset(this.id, errorCode);
         }
     }
 
     public void closeLater(ErrorCode errorCode) {
         if (closeInternal(errorCode)) {
-            this.connection.writeSynResetLater(this.f28009id, errorCode);
+            this.connection.writeSynResetLater(this.id, errorCode);
         }
     }
 
@@ -461,7 +459,7 @@ public final class Http2Stream {
     }
 
     public int getId() {
-        return this.f28009id;
+        return this.id;
     }
 
     public Sink getSink() {
@@ -482,7 +480,7 @@ public final class Http2Stream {
     }
 
     public boolean isLocallyInitiated() {
-        return this.connection.client == ((this.f28009id & 1) == 1);
+        return this.connection.client == ((this.id & 1) == 1);
     }
 
     public synchronized boolean isOpen() {
@@ -507,8 +505,8 @@ public final class Http2Stream {
         return this.readTimeout;
     }
 
-    public void receiveData(BufferedSource bufferedSource, int i10) throws IOException {
-        this.source.receive(bufferedSource, i10);
+    public void receiveData(BufferedSource bufferedSource, int i7) throws IOException {
+        this.source.receive(bufferedSource, i7);
     }
 
     public void receiveFin() {
@@ -521,7 +519,7 @@ public final class Http2Stream {
         if (zIsOpen) {
             return;
         }
-        this.connection.removeStream(this.f28009id);
+        this.connection.removeStream(this.id);
     }
 
     public void receiveHeaders(List<Header> list) {
@@ -535,7 +533,7 @@ public final class Http2Stream {
         if (zIsOpen) {
             return;
         }
-        this.connection.removeStream(this.f28009id);
+        this.connection.removeStream(this.id);
     }
 
     public synchronized void receiveRstStream(ErrorCode errorCode) {
@@ -608,7 +606,7 @@ public final class Http2Stream {
             }
             z10 = z2;
         }
-        this.connection.writeSynReply(this.f28009id, z11, list);
+        this.connection.writeSynReply(this.id, z11, list);
         if (z10) {
             this.connection.flush();
         }

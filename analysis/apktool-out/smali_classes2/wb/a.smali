@@ -1,268 +1,302 @@
-.class public final Lwb/a;
-.super LYa/A;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public abstract Lwb/a;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final e:Ljava/lang/String;
+# static fields
+.field public static final a:Ljava/util/LinkedHashMap;
 
-.field public final f:I
+.field public static final b:LDf/z;
 
-.field public final g:Ljava/lang/String;
+.field public static final c:LAe/q;
+
+.field public static final d:Lc4/b;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;ILjava/lang/String;)V
-    .locals 2
-
-    .line 1
-    const-string v0, "activityId"
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    const-string v0, "popupId"
-
-    .line 7
-    .line 8
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 9
-    .line 10
-    .line 11
-    const-string v0, "/api/v1/member/trial"
-
-    .line 12
-    .line 13
-    sget-object v1, LYa/F;->c:LYa/F;
-
-    .line 14
-    .line 15
-    invoke-direct {p0, v0, v1}, LYa/A;-><init>(Ljava/lang/String;LYa/F;)V
-
-    .line 16
-    .line 17
-    .line 18
-    iput-object p1, p0, Lwb/a;->e:Ljava/lang/String;
-
-    .line 19
-    .line 20
-    iput p2, p0, Lwb/a;->f:I
-
-    .line 21
-    .line 22
-    iput-object p3, p0, Lwb/a;->g:Ljava/lang/String;
-
-    .line 23
-    .line 24
-    return-void
-.end method
-
-
-# virtual methods
-.method public final c()Ljava/lang/String;
+.method static constructor <clinit>()V
     .locals 5
 
     .line 1
-    sget-object v0, Lda/h;->a:LBf/s;
+    sget-object v0, Lwb/F;->q:LHe/b;
 
     .line 2
     .line 3
-    new-instance v0, Lye/k;
+    new-instance v1, Ljava/util/LinkedHashMap;
 
     .line 4
     .line 5
-    const-string v1, "activity_id"
+    const/16 v2, 0xa
 
     .line 6
     .line 7
-    iget-object v2, p0, Lwb/a;->e:Ljava/lang/String;
+    invoke-static {v0, v2}, LBe/n;->h0(Ljava/lang/Iterable;I)I
 
     .line 8
     .line 9
-    invoke-direct {v0, v1, v2}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
     .line 10
-    .line 11
-    .line 12
-    iget v1, p0, Lwb/a;->f:I
+    move-result v2
 
+    .line 11
+    invoke-static {v2}, LBe/z;->D(I)I
+
+    .line 12
     .line 13
     .line 14
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result v2
 
     .line 15
+    const/16 v3, 0x10
+
     .line 16
     .line 17
-    move-result-object v1
+    if-ge v2, v3, :cond_0
 
     .line 18
-    new-instance v2, Lye/k;
-
     .line 19
+    move v2, v3
+
     .line 20
-    const-string v3, "expected_days"
+    :cond_0
+    invoke-direct {v1, v2}, Ljava/util/LinkedHashMap;-><init>(I)V
 
     .line 21
     .line 22
-    invoke-direct {v2, v3, v1}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
     .line 23
+    new-instance v2, LAe/t;
+
     .line 24
     .line 25
-    new-instance v1, Lye/k;
+    const/4 v3, 0x6
 
     .line 26
-    .line 27
-    const-string v3, "popup_id"
+    invoke-direct {v2, v3, v0}, LAe/t;-><init>(ILjava/lang/Object;)V
 
+    .line 27
     .line 28
     .line 29
-    iget-object v4, p0, Lwb/a;->g:Ljava/lang/String;
+    :goto_0
+    invoke-virtual {v2}, LAe/t;->hasNext()Z
 
     .line 30
     .line 31
-    invoke-direct {v1, v3, v4}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
-
     .line 32
-    .line 33
-    .line 34
-    filled-new-array {v0, v2, v1}, [Lye/k;
+    move-result v0
 
+    .line 33
+    if-eqz v0, :cond_1
+
+    .line 34
     .line 35
+    invoke-virtual {v2}, LAe/t;->next()Ljava/lang/Object;
+
     .line 36
     .line 37
-    move-result-object v0
-
     .line 38
-    invoke-static {v0}, Lze/x;->T([Lye/k;)Ljava/util/Map;
+    move-result-object v0
 
     .line 39
-    .line 40
-    .line 41
-    move-result-object v0
+    move-object v3, v0
 
+    .line 40
+    check-cast v3, Lwb/F;
+
+    .line 41
     .line 42
-    :try_start_0
-    sget-object v1, Lda/h;->a:LBf/s;
+    invoke-static {v3}, Lw7/c;->h(Lwb/F;)Lwb/v;
 
     .line 43
     .line 44
-    iget-object v2, v1, LBf/c;->b:Lu8/a;
-
     .line 45
+    move-result-object v3
+
     .line 46
-    new-instance v3, LAf/B;
+    invoke-static {v3}, Lje/c;->M(Ljava/lang/Object;)Ljava/util/List;
 
     .line 47
     .line 48
-    sget-object v4, LAf/i0;->a:LAf/i0;
-
     .line 49
+    move-result-object v3
+
     .line 50
-    const-class v4, Ljava/lang/Object;
+    invoke-interface {v1, v0, v3}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 51
     .line 52
-    invoke-static {v4}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
-
     .line 53
-    .line 54
-    .line 55
-    move-result-object v4
+    goto :goto_0
 
+    .line 54
+    :cond_1
+    sput-object v1, Lwb/a;->a:Ljava/util/LinkedHashMap;
+
+    .line 55
     .line 56
-    invoke-static {v2, v4}, LB/e;->y(Lu8/a;LOe/e;)Lwf/b;
+    new-instance v0, Ljava/util/LinkedHashMap;
 
     .line 57
     .line 58
+    invoke-direct {v0}, Ljava/util/LinkedHashMap;-><init>()V
+
     .line 59
-    move-result-object v2
-
     .line 60
-    const/4 v4, 0x1
-
     .line 61
-    invoke-direct {v3, v2, v4}, LAf/B;-><init>(Lwf/b;I)V
+    invoke-virtual {v1}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
 
     .line 62
     .line 63
     .line 64
-    invoke-virtual {v1, v3, v0}, LBf/c;->d(Lwf/b;Ljava/lang/Object;)Ljava/lang/String;
+    move-result-object v1
 
     .line 65
+    invoke-interface {v1}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
     .line 66
     .line 67
-    move-result-object v0
-    :try_end_0
-    .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
     .line 68
-    return-object v0
+    move-result-object v1
 
     .line 69
-    :catch_0
-    move-exception v1
+    :goto_1
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
     .line 70
-    invoke-static {v0}, LA0/b;->q(Ljava/util/Map;)Ljava/lang/String;
-
     .line 71
     .line 72
+    move-result v2
+
     .line 73
-    move-result-object v0
+    if-eqz v2, :cond_2
 
     .line 74
-    const-string v2, ""
-
     .line 75
-    .line 76
-    if-nez v0, :cond_0
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
+    .line 76
     .line 77
     .line 78
-    move-object v0, v2
+    move-result-object v2
 
     .line 79
-    :cond_0
-    const-string v3, "JsonIO"
+    check-cast v2, Ljava/util/Map$Entry;
 
     .line 80
     .line 81
-    invoke-static {v3, v0, v1}, Lrb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
     .line 82
     .line 83
     .line 84
-    sget-object v0, Laa/b;->a:Lye/p;
+    move-result-object v3
 
     .line 85
-    .line 86
-    goto :goto_0
+    check-cast v3, Lwb/F;
 
+    .line 86
     .line 87
-    :catch_1
-    invoke-static {v0}, Lm5/a;->d0(Ljava/lang/Object;)LBf/m;
+    invoke-interface {v2}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
     .line 88
     .line 89
     .line 90
-    move-result-object v0
+    move-result-object v2
 
     .line 91
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    check-cast v2, Ljava/util/List;
 
     .line 92
     .line 93
+    invoke-virtual {v3}, Ljava/lang/Enum;->name()Ljava/lang/String;
+
     .line 94
+    .line 95
+    .line 96
+    move-result-object v3
+
+    .line 97
+    invoke-static {v2}, LB/e;->F(Ljava/util/List;)LDf/z;
+
+    .line 98
+    .line 99
+    .line 100
     move-result-object v2
 
-    .line 95
-    :goto_0
-    return-object v2
+    .line 101
+    const-string v4, "key"
+
+    .line 102
+    .line 103
+    invoke-static {v3, v4}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 104
+    .line 105
+    .line 106
+    invoke-interface {v0, v3, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 107
+    .line 108
+    .line 109
+    move-result-object v2
+
+    .line 110
+    check-cast v2, LDf/m;
+
+    .line 111
+    .line 112
+    goto :goto_1
+
+    .line 113
+    :cond_2
+    new-instance v1, LDf/z;
+
+    .line 114
+    .line 115
+    invoke-direct {v1, v0}, LDf/z;-><init>(Ljava/util/Map;)V
+
+    .line 116
+    .line 117
+    .line 118
+    sput-object v1, Lwb/a;->b:LDf/z;
+
+    .line 119
+    .line 120
+    new-instance v0, Lwa/z;
+
+    .line 121
+    .line 122
+    const/16 v1, 0xa
+
+    .line 123
+    .line 124
+    invoke-direct {v0, v1}, Lwa/z;-><init>(I)V
+
+    .line 125
+    .line 126
+    .line 127
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
+
+    .line 128
+    .line 129
+    .line 130
+    move-result-object v0
+
+    .line 131
+    sput-object v0, Lwb/a;->c:LAe/q;
+
+    .line 132
+    .line 133
+    new-instance v0, Lc4/b;
+
+    .line 134
+    .line 135
+    invoke-direct {v0}, Lc4/b;-><init>()V
+
+    .line 136
+    .line 137
+    .line 138
+    sput-object v0, Lwb/a;->d:Lc4/b;
+
+    .line 139
+    .line 140
+    return-void
 .end method

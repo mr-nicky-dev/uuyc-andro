@@ -1,6 +1,6 @@
 .class public interface abstract LG1/p;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
@@ -13,10 +13,10 @@
 .method public abstract c()V
 .end method
 
-.method public abstract d()V
+.method public abstract d(LG1/u;La3/D;LB1/V;LDc/h;LY0/c;LY0/c;)V
 .end method
 
-.method public abstract e(LG1/u;La3/E;LB1/W;LBc/h;LY0/c;LY0/c;)V
+.method public abstract e()V
 .end method
 
 .method public abstract f(LY0/c;)V

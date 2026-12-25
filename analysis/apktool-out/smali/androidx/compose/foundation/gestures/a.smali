@@ -1,16 +1,16 @@
 .class public abstract Landroidx/compose/foundation/gestures/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final a:Lc0/f0;
+.field public static final a:Lda/h;
 
-.field public static final b:Le0/l0;
+.field public static final b:Le0/k0;
 
-.field public static final c:Le0/k0;
+.field public static final c:Le0/j0;
 
-.field public static final d:Le0/m0;
+.field public static final d:Le0/l0;
 
 
 # direct methods
@@ -18,23 +18,23 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lc0/f0;
+    new-instance v0, Lda/h;
 
     .line 2
     .line 3
     const/4 v1, 0x5
 
     .line 4
-    invoke-direct {v0, v1}, Lc0/f0;-><init>(I)V
+    invoke-direct {v0, v1}, Lda/h;-><init>(I)V
 
     .line 5
     .line 6
     .line 7
-    sput-object v0, Landroidx/compose/foundation/gestures/a;->a:Lc0/f0;
+    sput-object v0, Landroidx/compose/foundation/gestures/a;->a:Lda/h;
 
     .line 8
     .line 9
-    new-instance v0, Le0/l0;
+    new-instance v0, Le0/k0;
 
     .line 10
     .line 11
@@ -43,11 +43,11 @@
     .line 12
     .line 13
     .line 14
-    sput-object v0, Landroidx/compose/foundation/gestures/a;->b:Le0/l0;
+    sput-object v0, Landroidx/compose/foundation/gestures/a;->b:Le0/k0;
 
     .line 15
     .line 16
-    new-instance v0, Le0/k0;
+    new-instance v0, Le0/j0;
 
     .line 17
     .line 18
@@ -56,11 +56,11 @@
     .line 19
     .line 20
     .line 21
-    sput-object v0, Landroidx/compose/foundation/gestures/a;->c:Le0/k0;
+    sput-object v0, Landroidx/compose/foundation/gestures/a;->c:Le0/j0;
 
     .line 22
     .line 23
-    new-instance v0, Le0/m0;
+    new-instance v0, Le0/l0;
 
     .line 24
     .line 25
@@ -69,18 +69,18 @@
     .line 26
     .line 27
     .line 28
-    sput-object v0, Landroidx/compose/foundation/gestures/a;->d:Le0/m0;
+    sput-object v0, Landroidx/compose/foundation/gestures/a;->d:Le0/l0;
 
     .line 29
     .line 30
     return-void
 .end method
 
-.method public static final a(Le0/y0;JLEe/c;)Ljava/lang/Object;
+.method public static final a(Le0/x0;JLGe/c;)Ljava/lang/Object;
     .locals 11
 
     .line 1
-    instance-of v0, p3, Le0/n0;
+    instance-of v0, p3, Le0/m0;
 
     .line 2
     .line 3
@@ -91,11 +91,11 @@
     move-object v0, p3
 
     .line 6
-    check-cast v0, Le0/n0;
+    check-cast v0, Le0/m0;
 
     .line 7
     .line 8
-    iget v1, v0, Le0/n0;->d:I
+    iget v1, v0, Le0/m0;->d:I
 
     .line 9
     .line 10
@@ -114,7 +114,7 @@
     sub-int/2addr v1, v2
 
     .line 17
-    iput v1, v0, Le0/n0;->d:I
+    iput v1, v0, Le0/m0;->d:I
 
     .line 18
     .line 19
@@ -122,25 +122,25 @@
 
     .line 20
     :cond_0
-    new-instance v0, Le0/n0;
+    new-instance v0, Le0/m0;
 
     .line 21
     .line 22
-    invoke-direct {v0, p3}, LEe/c;-><init>(LCe/d;)V
+    invoke-direct {v0, p3}, LGe/c;-><init>(LEe/e;)V
 
     .line 23
     .line 24
     .line 25
     :goto_0
-    iget-object p3, v0, Le0/n0;->c:Ljava/lang/Object;
+    iget-object p3, v0, Le0/m0;->c:Ljava/lang/Object;
 
     .line 26
     .line 27
-    sget-object v1, LDe/a;->a:LDe/a;
+    sget-object v1, LFe/a;->a:LFe/a;
 
     .line 28
     .line 29
-    iget v2, v0, Le0/n0;->d:I
+    iget v2, v0, Le0/m0;->d:I
 
     .line 30
     .line 31
@@ -155,15 +155,15 @@
 
     .line 35
     .line 36
-    iget-object p0, v0, Le0/n0;->b:LOe/s;
+    iget-object p0, v0, Le0/m0;->b:LQe/s;
 
     .line 37
     .line 38
-    iget-object p1, v0, Le0/n0;->a:Le0/y0;
+    iget-object p1, v0, Le0/m0;->a:Le0/x0;
 
     .line 39
     .line 40
-    invoke-static {p3}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p3}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 41
     .line 42
@@ -195,12 +195,12 @@
 
     .line 54
     :cond_2
-    invoke-static {p3}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p3}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 55
     .line 56
     .line 57
-    new-instance v8, LOe/s;
+    new-instance v8, LQe/s;
 
     .line 58
     .line 59
@@ -213,7 +213,7 @@
 
     .line 63
     .line 64
-    new-instance v4, LAa/k;
+    new-instance v4, LC0/r;
 
     .line 65
     .line 66
@@ -229,24 +229,24 @@
     move-wide v6, p1
 
     .line 70
-    invoke-direct/range {v4 .. v10}, LAa/k;-><init>(Ljava/lang/Object;JLjava/lang/Object;LCe/d;I)V
+    invoke-direct/range {v4 .. v10}, LC0/r;-><init>(Ljava/lang/Object;JLjava/lang/Object;LEe/e;I)V
 
     .line 71
     .line 72
     .line 73
-    iput-object v5, v0, Le0/n0;->a:Le0/y0;
+    iput-object v5, v0, Le0/m0;->a:Le0/x0;
 
     .line 74
     .line 75
-    iput-object v8, v0, Le0/n0;->b:LOe/s;
+    iput-object v8, v0, Le0/m0;->b:LQe/s;
 
     .line 76
     .line 77
-    iput v3, v0, Le0/n0;->d:I
+    iput v3, v0, Le0/m0;->d:I
 
     .line 78
     .line 79
-    invoke-virtual {v5, p3, v4, v0}, Le0/y0;->f(Lc0/W;LNe/f;LEe/c;)Ljava/lang/Object;
+    invoke-virtual {v5, p3, v4, v0}, Le0/x0;->f(Lc0/W;LPe/f;LGe/c;)Ljava/lang/Object;
 
     .line 80
     .line 81
@@ -266,11 +266,11 @@
 
     .line 87
     :goto_1
-    iget p1, v8, LOe/s;->a:F
+    iget p1, v8, LQe/s;->a:F
 
     .line 88
     .line 89
-    invoke-virtual {p0, p1}, Le0/y0;->h(F)J
+    invoke-virtual {p0, p1}, Le0/x0;->h(F)J
 
     .line 90
     .line 91
@@ -290,7 +290,7 @@
     return-object p2
 .end method
 
-.method public static b(Lr0/g0;Le0/b0;ZZ)LS0/p;
+.method public static b(Lr0/h0;Le0/a0;ZZ)LS0/p;
     .locals 1
 
     .line 1
@@ -298,7 +298,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p0, p1, p2, p3}, Landroidx/compose/foundation/gestures/ScrollableElement;-><init>(Le0/s0;Le0/b0;ZZ)V
+    invoke-direct {v0, p0, p1, p2, p3}, Landroidx/compose/foundation/gestures/ScrollableElement;-><init>(Le0/r0;Le0/a0;ZZ)V
 
     .line 4
     .line 5

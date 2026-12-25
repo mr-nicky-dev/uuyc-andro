@@ -1,17 +1,17 @@
 package com.remote.proto;
 
-import Uf.m;
-import p027bc.C1320k6;
-import p027bc.I1;
-import p027bc.O1;
-import p027bc.S1;
-import p027bc.W1;
+import Wf.m;
+import p057dc.C1510k6;
+import p057dc.I1;
+import p057dc.O1;
+import p057dc.S1;
+import p057dc.W1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class DrawClearSendResp extends SendRpcResponse {
     @Override // com.remote.proto.SendRpcResponse
-    public final C1320k6 Q() {
-        return new C1320k6(null, null, null, new O1((S1) null, new I1(0, m.f14340d), (W1) null, 13), 1069547519);
+    public final C1510k6 K0() {
+        return new C1510k6(null, null, null, new O1((S1) null, new I1(0, m.f15221d), (W1) null, 13), 1069547519);
     }
 }

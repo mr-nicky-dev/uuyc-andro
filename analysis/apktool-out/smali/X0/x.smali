@@ -1,9 +1,9 @@
 .class public final LX0/x;
-.super LOe/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # instance fields
@@ -15,13 +15,13 @@
 
 .field public final synthetic e:I
 
-.field public final synthetic f:LQ1/f;
+.field public final synthetic f:LBg/x;
 
 .field public final synthetic g:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(LX0/v;LX0/v;Ljava/lang/Object;ILQ1/f;I)V
+.method public synthetic constructor <init>(LX0/v;LX0/v;Ljava/lang/Object;ILBg/x;I)V
     .locals 0
 
     .line 1
@@ -45,14 +45,14 @@
 
     .line 10
     .line 11
-    iput-object p5, p0, LX0/x;->f:LQ1/f;
+    iput-object p5, p0, LX0/x;->f:LBg/x;
 
     .line 12
     .line 13
     const/4 p1, 0x1
 
     .line 14
-    invoke-direct {p0, p1}, LOe/l;-><init>(I)V
+    invoke-direct {p0, p1}, LQe/l;-><init>(I)V
 
     .line 15
     .line 16
@@ -62,7 +62,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 4
 
     .line 1
@@ -135,11 +135,11 @@
 
     .line 34
     .line 35
-    iget-object v3, p0, LX0/x;->f:LQ1/f;
+    iget-object v3, p0, LX0/x;->f:LBg/x;
 
     .line 36
     .line 37
-    invoke-static {v2, v3, v0, v1}, LX0/f;->A(ILQ1/f;LX0/v;LY0/c;)Z
+    invoke-static {v2, v3, v0, v1}, LX0/f;->A(ILBg/x;LX0/v;LY0/c;)Z
 
     .line 38
     .line 39
@@ -251,11 +251,11 @@
 
     .line 86
     .line 87
-    iget-object v3, p0, LX0/x;->f:LQ1/f;
+    iget-object v3, p0, LX0/x;->f:LBg/x;
 
     .line 88
     .line 89
-    invoke-static {v0, v1, v2, v3}, LX0/f;->B(LX0/v;LX0/v;ILQ1/f;)Z
+    invoke-static {v0, v1, v2, v3}, LX0/f;->B(LX0/v;LX0/v;ILBg/x;)Z
 
     .line 90
     .line 91

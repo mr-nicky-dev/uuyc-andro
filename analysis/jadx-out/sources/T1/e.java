@@ -2,23 +2,23 @@ package T1;
 
 import A0.AbstractC0055b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Object f12938a;
+    public final Object f13438a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f12939b;
+    public final int f13439b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final c f12940c;
+    public final c f13440c;
 
-    public e(Object obj, int i10, c cVar) {
-        this.f12938a = obj;
-        this.f12939b = i10;
-        this.f12940c = cVar;
+    public e(Object obj, int i7, c cVar) {
+        this.f13438a = obj;
+        this.f13439b = i7;
+        this.f13440c = cVar;
     }
 
     public final boolean equals(Object obj) {
@@ -29,14 +29,14 @@ public final class e {
             return false;
         }
         e eVar = (e) obj;
-        return this.f12938a.equals(eVar.f12938a) && this.f12939b == eVar.f12939b && this.f12940c.equals(eVar.f12940c);
+        return this.f13438a.equals(eVar.f13438a) && this.f13439b == eVar.f13439b && this.f13440c.equals(eVar.f13440c);
     }
 
     public final int hashCode() {
-        return this.f12940c.hashCode() + AbstractC0055b.b(this.f12939b, this.f12938a.hashCode() * 31, 31);
+        return this.f13440c.hashCode() + AbstractC0055b.b(this.f13439b, this.f13438a.hashCode() * 31, 31);
     }
 
     public final String toString() {
-        return "VerticalAnchor(id=" + this.f12938a + ", index=" + this.f12939b + ", reference=" + this.f12940c + ')';
+        return "VerticalAnchor(id=" + this.f13438a + ", index=" + this.f13439b + ", reference=" + this.f13440c + ')';
     }
 }

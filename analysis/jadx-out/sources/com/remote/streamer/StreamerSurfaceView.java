@@ -1,13 +1,13 @@
 package com.remote.streamer;
 
-import Oe.k;
+import Qe.k;
 import android.content.Context;
 import android.util.AttributeSet;
 import android.util.Log;
 import android.view.SurfaceView;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class StreamerSurfaceView extends SurfaceView {
     private long nativeGLesRendererHandle;
@@ -66,14 +66,14 @@ public final class StreamerSurfaceView extends SurfaceView {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public StreamerSurfaceView(Context context, AttributeSet attributeSet, int i10) {
-        super(context, attributeSet, i10);
+    public StreamerSurfaceView(Context context, AttributeSet attributeSet, int i7) {
+        super(context, attributeSet, i7);
         k.e(context, "context");
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public StreamerSurfaceView(Context context, AttributeSet attributeSet, int i10, int i11) {
-        super(context, attributeSet, i10, i11);
+    public StreamerSurfaceView(Context context, AttributeSet attributeSet, int i7, int i10) {
+        super(context, attributeSet, i7, i10);
         k.e(context, "context");
     }
 }

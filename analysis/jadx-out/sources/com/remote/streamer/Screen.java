@@ -1,16 +1,16 @@
 package com.remote.streamer;
 
 import A0.AbstractC0055b;
-import Af.T;
-import Af.e0;
-import Oe.f;
-import Oe.k;
-import p286u.AbstractC2594p;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.T;
+import Cf.e0;
+import Qe.f;
+import Qe.k;
+import p287u.AbstractC2552p;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class Screen {
@@ -20,7 +20,7 @@ public final class Screen {
     private final int fps;
     private final int screenId;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -34,33 +34,33 @@ public final class Screen {
         }
     }
 
-    public /* synthetic */ Screen(int i10, int i11, int i12, ScreenResolution screenResolution, e0 e0Var) {
-        if (7 != (i10 & 7)) {
-            T.g(i10, 7, Screen$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ Screen(int i7, int i10, int i11, ScreenResolution screenResolution, e0 e0Var) {
+        if (7 != (i7 & 7)) {
+            T.g(i7, 7, Screen$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
-        this.screenId = i11;
-        this.fps = i12;
+        this.screenId = i10;
+        this.fps = i11;
         this.currentResolution = screenResolution;
     }
 
-    public static /* synthetic */ Screen copy$default(Screen screen, int i10, int i11, ScreenResolution screenResolution, int i12, Object obj) {
-        if ((i12 & 1) != 0) {
-            i10 = screen.screenId;
+    public static /* synthetic */ Screen copy$default(Screen screen, int i7, int i10, ScreenResolution screenResolution, int i11, Object obj) {
+        if ((i11 & 1) != 0) {
+            i7 = screen.screenId;
         }
-        if ((i12 & 2) != 0) {
-            i11 = screen.fps;
+        if ((i11 & 2) != 0) {
+            i10 = screen.fps;
         }
-        if ((i12 & 4) != 0) {
+        if ((i11 & 4) != 0) {
             screenResolution = screen.currentResolution;
         }
-        return screen.copy(i10, i11, screenResolution);
+        return screen.copy(i7, i10, screenResolution);
     }
 
-    public static final /* synthetic */ void write$Self$plugin_streamer_phoneProductionRelease(Screen screen, p371zf.b bVar, g gVar) {
-        bVar.w(0, screen.screenId, gVar);
-        bVar.w(1, screen.fps, gVar);
-        bVar.D(gVar, 2, ScreenResolution$$serializer.INSTANCE, screen.currentResolution);
+    public static final /* synthetic */ void write$Self$plugin_streamer_phoneProductionRelease(Screen screen, Bf.b bVar, g gVar) {
+        bVar.C(0, screen.screenId, gVar);
+        bVar.C(1, screen.fps, gVar);
+        bVar.r(gVar, 2, ScreenResolution$$serializer.INSTANCE, screen.currentResolution);
     }
 
     public final int component1() {
@@ -75,9 +75,9 @@ public final class Screen {
         return this.currentResolution;
     }
 
-    public final Screen copy(int i10, int i11, ScreenResolution screenResolution) {
+    public final Screen copy(int i7, int i10, ScreenResolution screenResolution) {
         k.e(screenResolution, "currentResolution");
-        return new Screen(i10, i11, screenResolution);
+        return new Screen(i7, i10, screenResolution);
     }
 
     public boolean equals(Object obj) {
@@ -116,19 +116,19 @@ public final class Screen {
     }
 
     public String toString() {
-        int i10 = this.screenId;
-        int i11 = this.fps;
+        int i7 = this.screenId;
+        int i10 = this.fps;
         ScreenResolution screenResolution = this.currentResolution;
-        StringBuilder sbH = AbstractC2594p.h(i10, i11, "Screen(screenId=", ", fps=", ", currentResolution=");
+        StringBuilder sbH = AbstractC2552p.h(i7, i10, "Screen(screenId=", ", fps=", ", currentResolution=");
         sbH.append(screenResolution);
         sbH.append(")");
         return sbH.toString();
     }
 
-    public Screen(int i10, int i11, ScreenResolution screenResolution) {
+    public Screen(int i7, int i10, ScreenResolution screenResolution) {
         k.e(screenResolution, "currentResolution");
-        this.screenId = i10;
-        this.fps = i11;
+        this.screenId = i7;
+        this.fps = i10;
         this.currentResolution = screenResolution;
     }
 

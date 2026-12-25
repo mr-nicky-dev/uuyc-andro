@@ -14,7 +14,7 @@ import java.util.Map;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class TimeUtils {
     public static final String YYYY_MM_DD = "yyyy-MM-dd";
@@ -25,7 +25,7 @@ public class TimeUtils {
     public static Float duration(long j, long j10) {
         Float fValueOf = Float.valueOf(0.0f);
         long j11 = j10 - j;
-        if (j11 >= 0 && j11 <= a.f25240f) {
+        if (j11 >= 0 && j11 <= a.f24473f) {
             try {
                 return Float.valueOf(Math.round(j11) / 1000.0f);
             } catch (Exception e5) {

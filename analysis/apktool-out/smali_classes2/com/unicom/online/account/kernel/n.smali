@@ -75,7 +75,6 @@
     .line 23
     .line 24
     .line 25
-    .line 26
     :array_1
     .array-data 2
         0x30s

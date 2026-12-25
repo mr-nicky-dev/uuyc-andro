@@ -1,9 +1,9 @@
 package com.remote.virtual_key.ui.view;
 
-import Ad.b;
-import Bd.C0232o;
-import Ne.f;
-import Oe.k;
+import Cd.b;
+import Dd.C0354o;
+import Pe.f;
+import Qe.k;
 import android.content.Context;
 import android.content.res.Resources;
 import android.view.MotionEvent;
@@ -11,29 +11,28 @@ import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import android.widget.ImageView;
 import com.netease.uuremote.R;
-import p179m5.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class MouseVKView extends VKWidget {
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    public ImageView f30020E;
+    public ImageView f29237E;
 
     /* JADX INFO: renamed from: F, reason: collision with root package name */
-    public String f30021F;
+    public String f29238F;
 
     /* JADX INFO: renamed from: G, reason: collision with root package name */
-    public f f30022G;
+    public f f29239G;
 
     /* JADX INFO: renamed from: H, reason: collision with root package name */
-    public float f30023H;
+    public float f29240H;
 
     public MouseVKView(Context context) {
         super(context, null, 0);
-        this.f30021F = "";
+        this.f29238F = "";
         setLayoutParams(new ViewGroup.LayoutParams(getCurrentSize(), getCurrentSize()));
-        setBackgroundResource(R.drawable.f28517qb);
+        setBackgroundResource(R.drawable.qb);
     }
 
     private final int getCurrentIconSize() {
@@ -47,13 +46,13 @@ public final class MouseVKView extends VKWidget {
     private final float getMaxPadding() {
         Resources resources = getResources();
         k.d(resources, "getResources(...)");
-        return e.F(resources, 15.0f);
+        return D5.a.E(resources, 15.0f);
     }
 
     private final float getMinPadding() {
         Resources resources = getResources();
         k.d(resources, "getResources(...)");
-        return e.F(resources, 7.0f);
+        return D5.a.E(resources, 7.0f);
     }
 
     @Override // com.remote.virtual_key.ui.view.VKWidget
@@ -84,33 +83,33 @@ public final class MouseVKView extends VKWidget {
                 if (actionMasked != 0) {
                     if (actionMasked == 1) {
                         setSelected(false);
-                        fVar = this.f30022G;
+                        fVar = this.f29239G;
                         if (fVar != null) {
                             fVar.invoke(Boolean.FALSE, 0);
                         }
                     } else if (actionMasked == 2) {
-                        float y6 = motionEvent.getY() - this.f30023H;
+                        float y6 = motionEvent.getY() - this.f29240H;
                         if (Math.abs(y6) >= 5.0f) {
-                            f fVar2 = this.f30022G;
+                            f fVar2 = this.f29239G;
                             if (fVar2 != null) {
                                 fVar2.invoke(Boolean.TRUE, Integer.valueOf((int) y6));
                             }
-                            this.f30023H = motionEvent.getY();
+                            this.f29240H = motionEvent.getY();
                         }
                     } else if (actionMasked == 3) {
                         setSelected(false);
-                        fVar = this.f30022G;
+                        fVar = this.f29239G;
                         if (fVar != null) {
                             fVar.invoke(Boolean.FALSE, 0);
                         }
                     }
                 } else if (r(motionEvent.getX(motionEvent.getActionIndex()), motionEvent.getY(motionEvent.getActionIndex()))) {
                     setSelected(true);
-                    f fVar3 = this.f30022G;
+                    f fVar3 = this.f29239G;
                     if (fVar3 != null) {
                         fVar3.invoke(Boolean.TRUE, 0);
                     }
-                    this.f30023H = motionEvent.getY();
+                    this.f29240H = motionEvent.getY();
                     return true;
                 }
                 return super.onTouchEvent(motionEvent);
@@ -122,12 +121,12 @@ public final class MouseVKView extends VKWidget {
     @Override // com.remote.virtual_key.ui.view.VKWidget
     public final b s(String str) {
         if (str.equals("click")) {
-            return b.f1513b;
+            return b.f3792b;
         }
         if (str.equals("movable")) {
-            return b.f1514c;
+            return b.f3793c;
         }
-        return (str.equals("lock") && y()) ? b.f1515d : b.f1512a;
+        return (str.equals("lock") && y()) ? b.f3794d : b.f3791a;
     }
 
     @Override // com.remote.virtual_key.ui.view.VKWidget
@@ -136,7 +135,7 @@ public final class MouseVKView extends VKWidget {
         layoutParams.width = getCurrentSize();
         layoutParams.height = getCurrentSize();
         setLayoutParams(layoutParams);
-        ImageView imageView = this.f30020E;
+        ImageView imageView = this.f29237E;
         if (imageView != null) {
             ViewGroup.LayoutParams layoutParams2 = imageView.getLayoutParams();
             layoutParams2.width = getCurrentIconSize();
@@ -146,20 +145,20 @@ public final class MouseVKView extends VKWidget {
         }
     }
 
-    public final void w(C0232o c0232o) {
-        String str = c0232o.f3005e;
-        String str2 = c0232o.f3002b;
+    public final void w(C0354o c0354o) {
+        String str = c0354o.f4790e;
+        String str2 = c0354o.f4787b;
         if (k.a(str2, "directional_mouse_scroll")) {
             str = "双向滚轮";
         } else if (k.a(str2, "oneway_mouse_scroll")) {
-            String str3 = c0232o.f3007g.f2968c;
+            String str3 = c0354o.f4792g.f4753c;
             if (k.a(str3, "up")) {
                 str = "上滚轮";
             } else if (k.a(str3, "down")) {
                 str = "下滚轮";
             }
         }
-        x(str, c0232o.a());
+        x(str, c0354o.a());
     }
 
     /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
@@ -176,7 +175,7 @@ public final class MouseVKView extends VKWidget {
         Integer numValueOf;
         k.e(str, "name");
         k.e(str2, "label");
-        this.f30021F = str;
+        this.f29238F = str;
         switch (str2) {
             case "MOUSE_SECONDARY":
                 numValueOf = Integer.valueOf(R.drawable.ex);
@@ -191,7 +190,7 @@ public final class MouseVKView extends VKWidget {
                 numValueOf = Integer.valueOf(R.drawable.cp);
                 break;
             case "MOUSE_PRIMARY":
-                numValueOf = Integer.valueOf(R.drawable.f28766hc);
+                numValueOf = Integer.valueOf(R.drawable.hc);
                 break;
             default:
                 int iHashCode = str.hashCode();
@@ -208,7 +207,7 @@ public final class MouseVKView extends VKWidget {
                         numValueOf = Integer.valueOf(R.drawable.js);
                     }
                 } else if (iHashCode == 660674649 && str.equals("双向滚轮")) {
-                    numValueOf = Integer.valueOf(R.drawable.f28769ga);
+                    numValueOf = Integer.valueOf(R.drawable.ga);
                 } else {
                     numValueOf = null;
                 }
@@ -216,7 +215,7 @@ public final class MouseVKView extends VKWidget {
         }
         if (numValueOf != null) {
             int iIntValue = numValueOf.intValue();
-            if (this.f30020E == null) {
+            if (this.f29237E == null) {
                 ImageView imageView = new ImageView(getContext());
                 FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(getCurrentIconSize(), getCurrentIconSize());
                 layoutParams.gravity = 17;
@@ -225,9 +224,9 @@ public final class MouseVKView extends VKWidget {
                 imageView.setAdjustViewBounds(true);
                 imageView.setPadding(getCurrentPadding(), getCurrentPadding(), getCurrentPadding(), getCurrentPadding());
                 addView(imageView);
-                this.f30020E = imageView;
+                this.f29237E = imageView;
             }
-            ImageView imageView2 = this.f30020E;
+            ImageView imageView2 = this.f29237E;
             if (imageView2 != null) {
                 imageView2.setImageResource(iIntValue);
             }
@@ -235,7 +234,7 @@ public final class MouseVKView extends VKWidget {
     }
 
     public final boolean y() {
-        String str = this.f30021F;
+        String str = this.f29238F;
         switch (str.hashCode()) {
             case 3642011:
                 return !str.equals("wasd");

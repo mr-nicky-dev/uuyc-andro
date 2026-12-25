@@ -16,23 +16,23 @@ import java.lang.reflect.Method;
 import java.util.List;
 import java.util.function.DoubleUnaryOperator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class I {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final H f16429a = new H();
+    public static final H f16438a = new H();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static Method f16430b;
+    public static Method f16439b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static Method f16431c;
+    public static Method f16440c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static boolean f16432d;
+    public static boolean f16441d;
 
-    public static final int A(float f10, float[] fArr, int i10) {
+    public static final int A(float f10, float[] fArr, int i7) {
         float f11 = f10 >= 0.0f ? f10 : 0.0f;
         if (f11 > 1.0f) {
             f11 = 1.0f;
@@ -40,15 +40,15 @@ public abstract class I {
         if (Math.abs(f11 - f10) > 1.05E-6f) {
             f11 = Float.NaN;
         }
-        fArr[i10] = f11;
+        fArr[i7] = f11;
         return !Float.isNaN(f11) ? 1 : 0;
     }
 
-    public static final C1004b a(C1008f c1008f) {
-        Canvas canvas = AbstractC1005c.f16476a;
-        C1004b c1004b = new C1004b();
-        c1004b.f16473a = new Canvas(h(c1008f));
-        return c1004b;
+    public static final C0971b a(C0975f c0975f) {
+        Canvas canvas = AbstractC0972c.f16485a;
+        C0971b c0971b = new C0971b();
+        c0971b.f16482a = new Canvas(h(c0975f));
+        return c0971b;
     }
 
     /* JADX WARN: Code duplicated, block: B:101:0x0147  */
@@ -83,12 +83,13 @@ public abstract class I {
     /* JADX WARN: Code duplicated, block: B:97:0x0137  */
     /* JADX WARN: Code duplicated, block: B:99:0x013d  */
     public static final long b(float f10, float f11, float f12, float f13, p002a1.c cVar) {
+        int i7;
         int i10;
         int i11;
-        int i12;
         float fB;
         float fA;
         int iFloatToRawIntBits;
+        int i12;
         int i13;
         int i14;
         int i15;
@@ -96,10 +97,10 @@ public abstract class I {
         int i17;
         int i18;
         int i19;
-        int i20;
         float fB2;
         float fA2;
         int iFloatToRawIntBits2;
+        int i20;
         int i21;
         int i22;
         int i23;
@@ -107,39 +108,38 @@ public abstract class I {
         int i25;
         int i26;
         int i27;
-        int i28;
         float f14;
         if (cVar.c()) {
             float f15 = f13 < 0.0f ? 0.0f : f13;
             if (f15 > 1.0f) {
                 f15 = 1.0f;
             }
-            int i29 = ((int) ((f15 * 255.0f) + 0.5f)) << 24;
+            int i28 = ((int) ((f15 * 255.0f) + 0.5f)) << 24;
             float f16 = f10 < 0.0f ? 0.0f : f10;
             if (f16 > 1.0f) {
                 f16 = 1.0f;
             }
-            int i30 = i29 | (((int) ((f16 * 255.0f) + 0.5f)) << 16);
+            int i29 = i28 | (((int) ((f16 * 255.0f) + 0.5f)) << 16);
             float f17 = f11 < 0.0f ? 0.0f : f11;
             if (f17 > 1.0f) {
                 f17 = 1.0f;
             }
-            int i31 = i30 | (((int) ((f17 * 255.0f) + 0.5f)) << 8);
+            int i30 = i29 | (((int) ((f17 * 255.0f) + 0.5f)) << 8);
             f14 = f12 >= 0.0f ? f12 : 0.0f;
-            long j = ((long) (i31 | ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 255.0f) + 0.5f)))) << 32;
-            int i32 = r.f16506h;
+            long j = ((long) (i30 | ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 255.0f) + 0.5f)))) << 32;
+            int i31 = r.f16515h;
             return j;
         }
-        long j10 = cVar.f16909b;
-        int i33 = p002a1.b.f16907e;
+        long j10 = cVar.f17409b;
+        int i32 = p002a1.b.f17407e;
         if (((int) (j10 >> 32)) != 3) {
             y.a("Color only works with ColorSpaces with 3 components");
         }
-        int i34 = cVar.f16910c;
-        if (i34 == -1) {
+        int i33 = cVar.f17410c;
+        if (i33 == -1) {
             y.a("Unknown color space, please use a color space in ColorSpaces");
         }
-        int i35 = 0;
+        int i34 = 0;
         float fB3 = cVar.b(0);
         float fA3 = cVar.a(0);
         if (f10 >= fB3) {
@@ -149,26 +149,26 @@ public abstract class I {
             fA3 = fB3;
         }
         int iFloatToRawIntBits3 = Float.floatToRawIntBits(fA3);
-        int i36 = iFloatToRawIntBits3 >>> 31;
-        int i37 = (iFloatToRawIntBits3 >>> 23) & 255;
-        int i38 = iFloatToRawIntBits3 & 8388607;
-        if (i37 == 255) {
-            i11 = i38 != 0 ? 512 : 0;
-            i10 = 31;
+        int i35 = iFloatToRawIntBits3 >>> 31;
+        int i36 = (iFloatToRawIntBits3 >>> 23) & 255;
+        int i37 = iFloatToRawIntBits3 & 8388607;
+        if (i36 == 255) {
+            i10 = i37 != 0 ? 512 : 0;
+            i7 = 31;
         } else {
-            i10 = i37 - 112;
-            if (i10 >= 31) {
-                i11 = 0;
-                i10 = 49;
+            i7 = i36 - 112;
+            if (i7 >= 31) {
+                i10 = 0;
+                i7 = 49;
             } else {
-                if (i10 > 0) {
-                    int i39 = i38 >> 13;
+                if (i7 > 0) {
+                    int i38 = i37 >> 13;
                     if ((iFloatToRawIntBits3 & 4096) != 0) {
-                        i12 = (((i10 << 10) | i39) + 1) | (i36 << 15);
+                        i11 = (((i7 << 10) | i38) + 1) | (i35 << 15);
                     } else {
-                        i11 = i39;
+                        i10 = i38;
                     }
-                    short s10 = (short) i12;
+                    short s10 = (short) i11;
                     fB = cVar.b(1);
                     fA = cVar.a(1);
                     if (f11 >= fB) {
@@ -178,30 +178,30 @@ public abstract class I {
                         fA = fB;
                     }
                     iFloatToRawIntBits = Float.floatToRawIntBits(fA);
-                    i13 = iFloatToRawIntBits >>> 31;
-                    i14 = (iFloatToRawIntBits >>> 23) & 255;
-                    i15 = iFloatToRawIntBits & 8388607;
-                    if (i14 == 255) {
-                        if (i15 != 0) {
-                            i18 = 512;
+                    i12 = iFloatToRawIntBits >>> 31;
+                    i13 = (iFloatToRawIntBits >>> 23) & 255;
+                    i14 = iFloatToRawIntBits & 8388607;
+                    if (i13 == 255) {
+                        if (i14 != 0) {
+                            i17 = 512;
                         } else {
-                            i18 = 0;
+                            i17 = 0;
                         }
-                        i16 = 31;
+                        i15 = 31;
                     } else {
-                        i16 = i14 - 112;
-                        if (i16 >= 31) {
-                            i18 = 0;
-                            i16 = 49;
+                        i15 = i13 - 112;
+                        if (i15 >= 31) {
+                            i17 = 0;
+                            i15 = 49;
                         } else {
-                            if (i16 <= 0) {
-                                i17 = i15 >> 13;
+                            if (i15 <= 0) {
+                                i16 = i14 >> 13;
                                 if ((iFloatToRawIntBits & 4096) != 0) {
-                                    i19 = (((i16 << 10) | i17) + 1) | (i13 << 15);
+                                    i18 = (((i15 << 10) | i16) + 1) | (i12 << 15);
                                 } else {
-                                    i18 = i17;
+                                    i17 = i16;
                                 }
-                                short s11 = (short) i19;
+                                short s11 = (short) i18;
                                 fB2 = cVar.b(2);
                                 fA2 = cVar.a(2);
                                 if (f12 >= fB2) {
@@ -211,66 +211,66 @@ public abstract class I {
                                     fA2 = fB2;
                                 }
                                 iFloatToRawIntBits2 = Float.floatToRawIntBits(fA2);
-                                i21 = iFloatToRawIntBits2 >>> 31;
-                                i22 = (iFloatToRawIntBits2 >>> 23) & 255;
-                                i23 = 8388607 & iFloatToRawIntBits2;
-                                if (i22 == 255) {
-                                    i26 = i23 != 0 ? 512 : 0;
-                                    i35 = 31;
+                                i20 = iFloatToRawIntBits2 >>> 31;
+                                i21 = (iFloatToRawIntBits2 >>> 23) & 255;
+                                i22 = 8388607 & iFloatToRawIntBits2;
+                                if (i21 == 255) {
+                                    i25 = i22 != 0 ? 512 : 0;
+                                    i34 = 31;
                                 } else {
-                                    i24 = i22 - 112;
-                                    if (i24 >= 31) {
-                                        i26 = 0;
-                                        i35 = 49;
+                                    i23 = i21 - 112;
+                                    if (i23 >= 31) {
+                                        i25 = 0;
+                                        i34 = 49;
                                     } else {
-                                        if (i24 <= 0) {
-                                            i25 = i23 >> 13;
+                                        if (i23 <= 0) {
+                                            i24 = i22 >> 13;
                                             if ((iFloatToRawIntBits2 & 4096) != 0) {
-                                                i27 = (((i24 << 10) | i25) + 1) | (i21 << 15);
+                                                i26 = (((i23 << 10) | i24) + 1) | (i20 << 15);
                                             } else {
-                                                i26 = i25;
-                                                i35 = i24;
+                                                i25 = i24;
+                                                i34 = i23;
                                             }
-                                            short s12 = (short) i27;
+                                            short s12 = (short) i26;
                                             f14 = f13 >= 0.0f ? f13 : 0.0f;
-                                            long j11 = (((long) i34) & 63) | ((((long) s10) & 65535) << 48) | ((((long) s11) & 65535) << 32) | ((65535 & ((long) s12)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
-                                            int i40 = r.f16506h;
+                                            long j11 = (((long) i33) & 63) | ((((long) s10) & 65535) << 48) | ((((long) s11) & 65535) << 32) | ((65535 & ((long) s12)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
+                                            int i39 = r.f16515h;
                                             return j11;
                                         }
-                                        if (i24 >= -10) {
-                                            i28 = (i23 | 8388608) >> (1 - i24);
-                                            if ((i28 & 4096) != 0) {
-                                                i28 += 8192;
+                                        if (i23 >= -10) {
+                                            i27 = (i22 | 8388608) >> (1 - i23);
+                                            if ((i27 & 4096) != 0) {
+                                                i27 += 8192;
                                             }
-                                            i26 = i28 >> 13;
+                                            i25 = i27 >> 13;
                                         } else {
-                                            i26 = 0;
+                                            i25 = 0;
                                         }
                                     }
                                 }
-                                i27 = i26 | (i21 << 15) | (i35 << 10);
-                                short s13 = (short) i27;
+                                i26 = i25 | (i20 << 15) | (i34 << 10);
+                                short s13 = (short) i26;
                                 if (f13 >= 0.0f) {
                                 }
-                                long j12 = (((long) i34) & 63) | ((((long) s10) & 65535) << 48) | ((((long) s11) & 65535) << 32) | ((65535 & ((long) s13)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
-                                int i41 = r.f16506h;
+                                long j12 = (((long) i33) & 63) | ((((long) s10) & 65535) << 48) | ((((long) s11) & 65535) << 32) | ((65535 & ((long) s13)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
+                                int i310 = r.f16515h;
                                 return j12;
                             }
-                            if (i16 >= -10) {
-                                i20 = (i15 | 8388608) >> (1 - i16);
-                                if ((i20 & 4096) != 0) {
-                                    i20 += 8192;
+                            if (i15 >= -10) {
+                                i19 = (i14 | 8388608) >> (1 - i15);
+                                if ((i19 & 4096) != 0) {
+                                    i19 += 8192;
                                 }
-                                i18 = i20 >> 13;
-                                i16 = 0;
+                                i17 = i19 >> 13;
+                                i15 = 0;
                             } else {
-                                i18 = 0;
-                                i16 = 0;
+                                i17 = 0;
+                                i15 = 0;
                             }
                         }
                     }
-                    i19 = i18 | (i13 << 15) | (i16 << 10);
-                    short s14 = (short) i19;
+                    i18 = i17 | (i12 << 15) | (i15 << 10);
+                    short s14 = (short) i18;
                     fB2 = cVar.b(2);
                     fA2 = cVar.a(2);
                     if (f12 >= fB2) {
@@ -280,67 +280,67 @@ public abstract class I {
                         fA2 = fB2;
                     }
                     iFloatToRawIntBits2 = Float.floatToRawIntBits(fA2);
-                    i21 = iFloatToRawIntBits2 >>> 31;
-                    i22 = (iFloatToRawIntBits2 >>> 23) & 255;
-                    i23 = 8388607 & iFloatToRawIntBits2;
-                    if (i22 == 255) {
-                        i26 = i23 != 0 ? 512 : 0;
-                        i35 = 31;
+                    i20 = iFloatToRawIntBits2 >>> 31;
+                    i21 = (iFloatToRawIntBits2 >>> 23) & 255;
+                    i22 = 8388607 & iFloatToRawIntBits2;
+                    if (i21 == 255) {
+                        i25 = i22 != 0 ? 512 : 0;
+                        i34 = 31;
                     } else {
-                        i24 = i22 - 112;
-                        if (i24 >= 31) {
-                            i26 = 0;
-                            i35 = 49;
+                        i23 = i21 - 112;
+                        if (i23 >= 31) {
+                            i25 = 0;
+                            i34 = 49;
                         } else {
-                            if (i24 <= 0) {
-                                i25 = i23 >> 13;
+                            if (i23 <= 0) {
+                                i24 = i22 >> 13;
                                 if ((iFloatToRawIntBits2 & 4096) != 0) {
-                                    i27 = (((i24 << 10) | i25) + 1) | (i21 << 15);
+                                    i26 = (((i23 << 10) | i24) + 1) | (i20 << 15);
                                 } else {
-                                    i26 = i25;
-                                    i35 = i24;
+                                    i25 = i24;
+                                    i34 = i23;
                                 }
-                                short s15 = (short) i27;
+                                short s15 = (short) i26;
                                 if (f13 >= 0.0f) {
                                 }
-                                long j13 = (((long) i34) & 63) | ((((long) s10) & 65535) << 48) | ((((long) s14) & 65535) << 32) | ((65535 & ((long) s15)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
-                                int i42 = r.f16506h;
+                                long j13 = (((long) i33) & 63) | ((((long) s10) & 65535) << 48) | ((((long) s14) & 65535) << 32) | ((65535 & ((long) s15)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
+                                int i311 = r.f16515h;
                                 return j13;
                             }
-                            if (i24 >= -10) {
-                                i28 = (i23 | 8388608) >> (1 - i24);
-                                if ((i28 & 4096) != 0) {
-                                    i28 += 8192;
+                            if (i23 >= -10) {
+                                i27 = (i22 | 8388608) >> (1 - i23);
+                                if ((i27 & 4096) != 0) {
+                                    i27 += 8192;
                                 }
-                                i26 = i28 >> 13;
+                                i25 = i27 >> 13;
                             } else {
-                                i26 = 0;
+                                i25 = 0;
                             }
                         }
                     }
-                    i27 = i26 | (i21 << 15) | (i35 << 10);
-                    short s16 = (short) i27;
+                    i26 = i25 | (i20 << 15) | (i34 << 10);
+                    short s16 = (short) i26;
                     if (f13 >= 0.0f) {
                     }
-                    long j14 = (((long) i34) & 63) | ((((long) s10) & 65535) << 48) | ((((long) s14) & 65535) << 32) | ((65535 & ((long) s16)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
-                    int i43 = r.f16506h;
+                    long j14 = (((long) i33) & 63) | ((((long) s10) & 65535) << 48) | ((((long) s14) & 65535) << 32) | ((65535 & ((long) s16)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
+                    int i312 = r.f16515h;
                     return j14;
                 }
-                if (i10 >= -10) {
-                    int i44 = (i38 | 8388608) >> (1 - i10);
-                    if ((i44 & 4096) != 0) {
-                        i44 += 8192;
+                if (i7 >= -10) {
+                    int i40 = (i37 | 8388608) >> (1 - i7);
+                    if ((i40 & 4096) != 0) {
+                        i40 += 8192;
                     }
-                    i11 = i44 >> 13;
-                    i10 = 0;
+                    i10 = i40 >> 13;
+                    i7 = 0;
                 } else {
-                    i11 = 0;
                     i10 = 0;
+                    i7 = 0;
                 }
             }
         }
-        i12 = i11 | (i36 << 15) | (i10 << 10);
-        short s17 = (short) i12;
+        i11 = i10 | (i35 << 15) | (i7 << 10);
+        short s17 = (short) i11;
         fB = cVar.b(1);
         fA = cVar.a(1);
         if (f11 >= fB) {
@@ -350,30 +350,30 @@ public abstract class I {
             fA = fB;
         }
         iFloatToRawIntBits = Float.floatToRawIntBits(fA);
-        i13 = iFloatToRawIntBits >>> 31;
-        i14 = (iFloatToRawIntBits >>> 23) & 255;
-        i15 = iFloatToRawIntBits & 8388607;
-        if (i14 == 255) {
-            if (i15 != 0) {
-                i18 = 512;
+        i12 = iFloatToRawIntBits >>> 31;
+        i13 = (iFloatToRawIntBits >>> 23) & 255;
+        i14 = iFloatToRawIntBits & 8388607;
+        if (i13 == 255) {
+            if (i14 != 0) {
+                i17 = 512;
             } else {
-                i18 = 0;
+                i17 = 0;
             }
-            i16 = 31;
+            i15 = 31;
         } else {
-            i16 = i14 - 112;
-            if (i16 >= 31) {
-                i18 = 0;
-                i16 = 49;
+            i15 = i13 - 112;
+            if (i15 >= 31) {
+                i17 = 0;
+                i15 = 49;
             } else {
-                if (i16 <= 0) {
-                    i17 = i15 >> 13;
+                if (i15 <= 0) {
+                    i16 = i14 >> 13;
                     if ((iFloatToRawIntBits & 4096) != 0) {
-                        i19 = (((i16 << 10) | i17) + 1) | (i13 << 15);
+                        i18 = (((i15 << 10) | i16) + 1) | (i12 << 15);
                     } else {
-                        i18 = i17;
+                        i17 = i16;
                     }
-                    short s18 = (short) i19;
+                    short s18 = (short) i18;
                     fB2 = cVar.b(2);
                     fA2 = cVar.a(2);
                     if (f12 >= fB2) {
@@ -383,67 +383,67 @@ public abstract class I {
                         fA2 = fB2;
                     }
                     iFloatToRawIntBits2 = Float.floatToRawIntBits(fA2);
-                    i21 = iFloatToRawIntBits2 >>> 31;
-                    i22 = (iFloatToRawIntBits2 >>> 23) & 255;
-                    i23 = 8388607 & iFloatToRawIntBits2;
-                    if (i22 == 255) {
-                        i26 = i23 != 0 ? 512 : 0;
-                        i35 = 31;
+                    i20 = iFloatToRawIntBits2 >>> 31;
+                    i21 = (iFloatToRawIntBits2 >>> 23) & 255;
+                    i22 = 8388607 & iFloatToRawIntBits2;
+                    if (i21 == 255) {
+                        i25 = i22 != 0 ? 512 : 0;
+                        i34 = 31;
                     } else {
-                        i24 = i22 - 112;
-                        if (i24 >= 31) {
-                            i26 = 0;
-                            i35 = 49;
+                        i23 = i21 - 112;
+                        if (i23 >= 31) {
+                            i25 = 0;
+                            i34 = 49;
                         } else {
-                            if (i24 <= 0) {
-                                i25 = i23 >> 13;
+                            if (i23 <= 0) {
+                                i24 = i22 >> 13;
                                 if ((iFloatToRawIntBits2 & 4096) != 0) {
-                                    i27 = (((i24 << 10) | i25) + 1) | (i21 << 15);
+                                    i26 = (((i23 << 10) | i24) + 1) | (i20 << 15);
                                 } else {
-                                    i26 = i25;
-                                    i35 = i24;
+                                    i25 = i24;
+                                    i34 = i23;
                                 }
-                                short s19 = (short) i27;
+                                short s19 = (short) i26;
                                 if (f13 >= 0.0f) {
                                 }
-                                long j15 = (((long) i34) & 63) | ((((long) s17) & 65535) << 48) | ((((long) s18) & 65535) << 32) | ((65535 & ((long) s19)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
-                                int i45 = r.f16506h;
+                                long j15 = (((long) i33) & 63) | ((((long) s17) & 65535) << 48) | ((((long) s18) & 65535) << 32) | ((65535 & ((long) s19)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
+                                int i313 = r.f16515h;
                                 return j15;
                             }
-                            if (i24 >= -10) {
-                                i28 = (i23 | 8388608) >> (1 - i24);
-                                if ((i28 & 4096) != 0) {
-                                    i28 += 8192;
+                            if (i23 >= -10) {
+                                i27 = (i22 | 8388608) >> (1 - i23);
+                                if ((i27 & 4096) != 0) {
+                                    i27 += 8192;
                                 }
-                                i26 = i28 >> 13;
+                                i25 = i27 >> 13;
                             } else {
-                                i26 = 0;
+                                i25 = 0;
                             }
                         }
                     }
-                    i27 = i26 | (i21 << 15) | (i35 << 10);
-                    short s110 = (short) i27;
+                    i26 = i25 | (i20 << 15) | (i34 << 10);
+                    short s110 = (short) i26;
                     if (f13 >= 0.0f) {
                     }
-                    long j16 = (((long) i34) & 63) | ((((long) s17) & 65535) << 48) | ((((long) s18) & 65535) << 32) | ((65535 & ((long) s110)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
-                    int i46 = r.f16506h;
+                    long j16 = (((long) i33) & 63) | ((((long) s17) & 65535) << 48) | ((((long) s18) & 65535) << 32) | ((65535 & ((long) s110)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
+                    int i314 = r.f16515h;
                     return j16;
                 }
-                if (i16 >= -10) {
-                    i20 = (i15 | 8388608) >> (1 - i16);
-                    if ((i20 & 4096) != 0) {
-                        i20 += 8192;
+                if (i15 >= -10) {
+                    i19 = (i14 | 8388608) >> (1 - i15);
+                    if ((i19 & 4096) != 0) {
+                        i19 += 8192;
                     }
-                    i18 = i20 >> 13;
-                    i16 = 0;
+                    i17 = i19 >> 13;
+                    i15 = 0;
                 } else {
-                    i18 = 0;
-                    i16 = 0;
+                    i17 = 0;
+                    i15 = 0;
                 }
             }
         }
-        i19 = i18 | (i13 << 15) | (i16 << 10);
-        short s111 = (short) i19;
+        i18 = i17 | (i12 << 15) | (i15 << 10);
+        short s111 = (short) i18;
         fB2 = cVar.b(2);
         fA2 = cVar.a(2);
         if (f12 >= fB2) {
@@ -453,62 +453,62 @@ public abstract class I {
             fA2 = fB2;
         }
         iFloatToRawIntBits2 = Float.floatToRawIntBits(fA2);
-        i21 = iFloatToRawIntBits2 >>> 31;
-        i22 = (iFloatToRawIntBits2 >>> 23) & 255;
-        i23 = 8388607 & iFloatToRawIntBits2;
-        if (i22 == 255) {
-            i26 = i23 != 0 ? 512 : 0;
-            i35 = 31;
+        i20 = iFloatToRawIntBits2 >>> 31;
+        i21 = (iFloatToRawIntBits2 >>> 23) & 255;
+        i22 = 8388607 & iFloatToRawIntBits2;
+        if (i21 == 255) {
+            i25 = i22 != 0 ? 512 : 0;
+            i34 = 31;
         } else {
-            i24 = i22 - 112;
-            if (i24 >= 31) {
-                i26 = 0;
-                i35 = 49;
+            i23 = i21 - 112;
+            if (i23 >= 31) {
+                i25 = 0;
+                i34 = 49;
             } else {
-                if (i24 <= 0) {
-                    i25 = i23 >> 13;
+                if (i23 <= 0) {
+                    i24 = i22 >> 13;
                     if ((iFloatToRawIntBits2 & 4096) != 0) {
-                        i27 = (((i24 << 10) | i25) + 1) | (i21 << 15);
+                        i26 = (((i23 << 10) | i24) + 1) | (i20 << 15);
                     } else {
-                        i26 = i25;
-                        i35 = i24;
+                        i25 = i24;
+                        i34 = i23;
                     }
-                    short s112 = (short) i27;
+                    short s112 = (short) i26;
                     if (f13 >= 0.0f) {
                     }
-                    long j17 = (((long) i34) & 63) | ((((long) s17) & 65535) << 48) | ((((long) s111) & 65535) << 32) | ((65535 & ((long) s112)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
-                    int i47 = r.f16506h;
+                    long j17 = (((long) i33) & 63) | ((((long) s17) & 65535) << 48) | ((((long) s111) & 65535) << 32) | ((65535 & ((long) s112)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
+                    int i315 = r.f16515h;
                     return j17;
                 }
-                if (i24 >= -10) {
-                    i28 = (i23 | 8388608) >> (1 - i24);
-                    if ((i28 & 4096) != 0) {
-                        i28 += 8192;
+                if (i23 >= -10) {
+                    i27 = (i22 | 8388608) >> (1 - i23);
+                    if ((i27 & 4096) != 0) {
+                        i27 += 8192;
                     }
-                    i26 = i28 >> 13;
+                    i25 = i27 >> 13;
                 } else {
-                    i26 = 0;
+                    i25 = 0;
                 }
             }
         }
-        i27 = i26 | (i21 << 15) | (i35 << 10);
-        short s113 = (short) i27;
+        i26 = i25 | (i20 << 15) | (i34 << 10);
+        short s113 = (short) i26;
         if (f13 >= 0.0f) {
         }
-        long j18 = (((long) i34) & 63) | ((((long) s17) & 65535) << 48) | ((((long) s111) & 65535) << 32) | ((65535 & ((long) s113)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
-        int i48 = r.f16506h;
+        long j18 = (((long) i33) & 63) | ((((long) s17) & 65535) << 48) | ((((long) s111) & 65535) << 32) | ((65535 & ((long) s113)) << 16) | ((((long) ((int) (((f14 <= 1.0f ? f14 : 1.0f) * 1023.0f) + 0.5f))) & 1023) << 6);
+        int i316 = r.f16515h;
         return j18;
     }
 
-    public static final long c(int i10) {
-        long j = ((long) i10) << 32;
-        int i11 = r.f16506h;
+    public static final long c(int i7) {
+        long j = ((long) i7) << 32;
+        int i10 = r.f16515h;
         return j;
     }
 
     public static final long d(long j) {
         long j10 = j << 32;
-        int i10 = r.f16506h;
+        int i7 = r.f16515h;
         return j10;
     }
 
@@ -518,163 +518,163 @@ public abstract class I {
     /* JADX WARN: Code duplicated, block: B:67:0x015b  */
     /* JADX WARN: Code duplicated, block: B:68:0x0163  */
     /* JADX WARN: Code duplicated, block: B:69:0x0180  */
-    public static C1008f e(int i10, int i11, int i12) {
+    public static C0975f e(int i7, int i10, int i11) {
         ColorSpace colorSpace;
         String str;
         float[] fArrA;
         ColorSpace.Rgb.TransferParameters transferParameters;
         ColorSpace rgb;
         ColorSpace rgb2;
-        p002a1.q qVar = p002a1.d.f16915e;
-        u(i12);
-        int i13 = Build.VERSION.SDK_INT;
-        Bitmap.Config configU = u(i12);
-        if (Oe.k.a(qVar, qVar)) {
+        p002a1.q qVar = p002a1.d.f17415e;
+        u(i11);
+        int i12 = Build.VERSION.SDK_INT;
+        Bitmap.Config configU = u(i11);
+        if (Qe.k.a(qVar, qVar)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.SRGB);
-        } else if (Oe.k.a(qVar, p002a1.d.f16925q)) {
+        } else if (Qe.k.a(qVar, p002a1.d.f17425q)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.ACES);
-        } else if (Oe.k.a(qVar, p002a1.d.f16926r)) {
+        } else if (Qe.k.a(qVar, p002a1.d.f17426r)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.ACESCG);
-        } else if (Oe.k.a(qVar, p002a1.d.f16923o)) {
+        } else if (Qe.k.a(qVar, p002a1.d.f17423o)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.ADOBE_RGB);
-        } else if (Oe.k.a(qVar, p002a1.d.j)) {
+        } else if (Qe.k.a(qVar, p002a1.d.j)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.BT2020);
-        } else if (Oe.k.a(qVar, p002a1.d.f16919i)) {
+        } else if (Qe.k.a(qVar, p002a1.d.f17419i)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.BT709);
-        } else if (Oe.k.a(qVar, p002a1.d.f16928t)) {
+        } else if (Qe.k.a(qVar, p002a1.d.f17428t)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.CIE_LAB);
-        } else if (Oe.k.a(qVar, p002a1.d.f16927s)) {
+        } else if (Qe.k.a(qVar, p002a1.d.f17427s)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.CIE_XYZ);
-        } else if (Oe.k.a(qVar, p002a1.d.k)) {
+        } else if (Qe.k.a(qVar, p002a1.d.k)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.DCI_P3);
-        } else if (Oe.k.a(qVar, p002a1.d.f16920l)) {
+        } else if (Qe.k.a(qVar, p002a1.d.f17420l)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.DISPLAY_P3);
-        } else if (Oe.k.a(qVar, p002a1.d.f16917g)) {
+        } else if (Qe.k.a(qVar, p002a1.d.f17417g)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.EXTENDED_SRGB);
-        } else if (Oe.k.a(qVar, p002a1.d.f16918h)) {
+        } else if (Qe.k.a(qVar, p002a1.d.f17418h)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.LINEAR_EXTENDED_SRGB);
-        } else if (Oe.k.a(qVar, p002a1.d.f16916f)) {
+        } else if (Qe.k.a(qVar, p002a1.d.f17416f)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.LINEAR_SRGB);
-        } else if (Oe.k.a(qVar, p002a1.d.f16921m)) {
+        } else if (Qe.k.a(qVar, p002a1.d.f17421m)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.NTSC_1953);
-        } else if (Oe.k.a(qVar, p002a1.d.f16924p)) {
+        } else if (Qe.k.a(qVar, p002a1.d.f17424p)) {
             colorSpace = ColorSpace.get(ColorSpace.Named.PRO_PHOTO_RGB);
         } else {
-            if (!Oe.k.a(qVar, p002a1.d.f16922n)) {
-                if (i13 >= 34) {
-                    if (Oe.k.a(qVar, p002a1.d.f16930v)) {
+            if (!Qe.k.a(qVar, p002a1.d.f17422n)) {
+                if (i12 >= 34) {
+                    if (Qe.k.a(qVar, p002a1.d.f17430v)) {
                         rgb2 = ColorSpace.get(ColorSpace.Named.BT2020_HLG);
                     } else {
-                        rgb2 = Oe.k.a(qVar, p002a1.d.f16931w) ? ColorSpace.get(ColorSpace.Named.BT2020_PQ) : null;
+                        rgb2 = Qe.k.a(qVar, p002a1.d.f17431w) ? ColorSpace.get(ColorSpace.Named.BT2020_PQ) : null;
                     }
                     if (rgb2 != null) {
                         rgb = rgb2;
                     } else if (qVar != null) {
-                        str = qVar.f16908a;
-                        fArrA = qVar.f16961d.a();
-                        p002a1.r rVar = qVar.f16964g;
+                        str = qVar.f17408a;
+                        fArrA = qVar.f17461d.a();
+                        p002a1.r rVar = qVar.f17464g;
                         if (rVar != null) {
                         }
                         if (transferParameters != null) {
-                            rgb2 = new ColorSpace.Rgb(str, qVar.f16965h, fArrA, transferParameters);
+                            rgb2 = new ColorSpace.Rgb(str, qVar.f17465h, fArrA, transferParameters);
                             rgb = rgb2;
                         } else {
-                            float[] fArr = qVar.f16965h;
-                            final p002a1.p pVar = qVar.f16967l;
-                            final int i14 = 0;
+                            float[] fArr = qVar.f17465h;
+                            final p002a1.p pVar = qVar.f17467l;
+                            final int i13 = 0;
                             DoubleUnaryOperator doubleUnaryOperator = new DoubleUnaryOperator() { // from class: Z0.t
+                                @Override // java.util.function.DoubleUnaryOperator
+                                public final double applyAsDouble(double d9) {
+                                    switch (i13) {
+                                        case 0:
+                                            break;
+                                    }
+                                    return ((Number) pVar.f(Double.valueOf(d9))).doubleValue();
+                                }
+                            };
+                            final p002a1.p pVar2 = qVar.f17470o;
+                            final int i14 = 1;
+                            rgb = new ColorSpace.Rgb(str, fArr, fArrA, doubleUnaryOperator, new DoubleUnaryOperator() { // from class: Z0.t
                                 @Override // java.util.function.DoubleUnaryOperator
                                 public final double applyAsDouble(double d9) {
                                     switch (i14) {
                                         case 0:
                                             break;
                                     }
-                                    return ((Number) pVar.e(Double.valueOf(d9))).doubleValue();
+                                    return ((Number) pVar2.f(Double.valueOf(d9))).doubleValue();
                                 }
-                            };
-                            final p002a1.p pVar2 = qVar.f16970o;
-                            final int i15 = 1;
-                            rgb = new ColorSpace.Rgb(str, fArr, fArrA, doubleUnaryOperator, new DoubleUnaryOperator() { // from class: Z0.t
-                                @Override // java.util.function.DoubleUnaryOperator
-                                public final double applyAsDouble(double d9) {
-                                    switch (i15) {
-                                        case 0:
-                                            break;
-                                    }
-                                    return ((Number) pVar2.e(Double.valueOf(d9))).doubleValue();
-                                }
-                            }, qVar.f16962e, qVar.f16963f);
+                            }, qVar.f17462e, qVar.f17463f);
                         }
                     } else {
                         colorSpace = ColorSpace.get(ColorSpace.Named.SRGB);
                     }
                 } else if (qVar != null) {
-                    str = qVar.f16908a;
-                    fArrA = qVar.f16961d.a();
-                    p002a1.r rVar2 = qVar.f16964g;
-                    transferParameters = rVar2 != null ? new ColorSpace.Rgb.TransferParameters(rVar2.f16974b, rVar2.f16975c, rVar2.f16976d, rVar2.f16977e, rVar2.f16978f, rVar2.f16979g, rVar2.f16973a) : null;
+                    str = qVar.f17408a;
+                    fArrA = qVar.f17461d.a();
+                    p002a1.r rVar2 = qVar.f17464g;
+                    transferParameters = rVar2 != null ? new ColorSpace.Rgb.TransferParameters(rVar2.f17474b, rVar2.f17475c, rVar2.f17476d, rVar2.f17477e, rVar2.f17478f, rVar2.f17479g, rVar2.f17473a) : null;
                     if (transferParameters != null) {
-                        rgb2 = new ColorSpace.Rgb(str, qVar.f16965h, fArrA, transferParameters);
+                        rgb2 = new ColorSpace.Rgb(str, qVar.f17465h, fArrA, transferParameters);
                         rgb = rgb2;
                     } else {
-                        float[] fArr2 = qVar.f16965h;
-                        final Ne.d pVar3 = qVar.f16967l;
-                        final int i16 = 0;
+                        float[] fArr2 = qVar.f17465h;
+                        final Pe.d pVar3 = qVar.f17467l;
+                        final int i15 = 0;
                         DoubleUnaryOperator doubleUnaryOperator2 = new DoubleUnaryOperator() { // from class: Z0.t
+                            @Override // java.util.function.DoubleUnaryOperator
+                            public final double applyAsDouble(double d9) {
+                                switch (i15) {
+                                    case 0:
+                                        break;
+                                }
+                                return ((Number) pVar3.f(Double.valueOf(d9))).doubleValue();
+                            }
+                        };
+                        final Pe.d pVar4 = qVar.f17470o;
+                        final int i16 = 1;
+                        rgb = new ColorSpace.Rgb(str, fArr2, fArrA, doubleUnaryOperator2, new DoubleUnaryOperator() { // from class: Z0.t
                             @Override // java.util.function.DoubleUnaryOperator
                             public final double applyAsDouble(double d9) {
                                 switch (i16) {
                                     case 0:
                                         break;
                                 }
-                                return ((Number) pVar3.e(Double.valueOf(d9))).doubleValue();
+                                return ((Number) pVar4.f(Double.valueOf(d9))).doubleValue();
                             }
-                        };
-                        final Ne.d pVar4 = qVar.f16970o;
-                        final int i17 = 1;
-                        rgb = new ColorSpace.Rgb(str, fArr2, fArrA, doubleUnaryOperator2, new DoubleUnaryOperator() { // from class: Z0.t
-                            @Override // java.util.function.DoubleUnaryOperator
-                            public final double applyAsDouble(double d9) {
-                                switch (i17) {
-                                    case 0:
-                                        break;
-                                }
-                                return ((Number) pVar4.e(Double.valueOf(d9))).doubleValue();
-                            }
-                        }, qVar.f16962e, qVar.f16963f);
+                        }, qVar.f17462e, qVar.f17463f);
                     }
                 } else {
                     colorSpace = ColorSpace.get(ColorSpace.Named.SRGB);
                 }
-                return new C1008f(Bitmap.createBitmap((DisplayMetrics) null, i10, i11, configU, true, rgb));
+                return new C0975f(Bitmap.createBitmap((DisplayMetrics) null, i7, i10, configU, true, rgb));
             }
             colorSpace = ColorSpace.get(ColorSpace.Named.SMPTE_C);
         }
         rgb = colorSpace;
-        return new C1008f(Bitmap.createBitmap((DisplayMetrics) null, i10, i11, configU, true, rgb));
+        return new C0975f(Bitmap.createBitmap((DisplayMetrics) null, i7, i10, configU, true, rgb));
     }
 
-    public static final Gf.l f() {
-        return new Gf.l(new Paint(7));
+    public static final If.l f() {
+        return new If.l(new Paint(7));
     }
 
     public static final long g(float f10, float f11) {
         long jFloatToRawIntBits = (((long) Float.floatToRawIntBits(f11)) & 4294967295L) | (Float.floatToRawIntBits(f10) << 32);
-        int i10 = P.f16471c;
+        int i7 = P.f16480c;
         return jFloatToRawIntBits;
     }
 
-    public static final Bitmap h(C1008f c1008f) {
-        if (c1008f instanceof C1008f) {
-            return c1008f.f16485a;
+    public static final Bitmap h(C0975f c0975f) {
+        if (c0975f instanceof C0975f) {
+            return c0975f.f16494a;
         }
         throw new UnsupportedOperationException("Unable to obtain android.graphics.Bitmap");
     }
 
     public static void i(Canvas canvas, boolean z) {
         Method method;
-        int i10 = Build.VERSION.SDK_INT;
-        if (i10 >= 29) {
+        int i7 = Build.VERSION.SDK_INT;
+        if (i7 >= 29) {
             if (z) {
                 canvas.enableZ();
                 return;
@@ -683,31 +683,31 @@ public abstract class I {
                 return;
             }
         }
-        if (!f16432d) {
+        if (!f16441d) {
             try {
-                if (i10 == 28) {
+                if (i7 == 28) {
                     Method declaredMethod = Class.class.getDeclaredMethod("getDeclaredMethod", String.class, new Class[0].getClass());
-                    f16430b = (Method) declaredMethod.invoke(Canvas.class, "insertReorderBarrier", new Class[0]);
-                    f16431c = (Method) declaredMethod.invoke(Canvas.class, "insertInorderBarrier", new Class[0]);
+                    f16439b = (Method) declaredMethod.invoke(Canvas.class, "insertReorderBarrier", new Class[0]);
+                    f16440c = (Method) declaredMethod.invoke(Canvas.class, "insertInorderBarrier", new Class[0]);
                 } else {
-                    f16430b = Canvas.class.getDeclaredMethod("insertReorderBarrier", null);
-                    f16431c = Canvas.class.getDeclaredMethod("insertInorderBarrier", null);
+                    f16439b = Canvas.class.getDeclaredMethod("insertReorderBarrier", null);
+                    f16440c = Canvas.class.getDeclaredMethod("insertInorderBarrier", null);
                 }
-                Method method2 = f16430b;
+                Method method2 = f16439b;
                 if (method2 != null) {
                     method2.setAccessible(true);
                 }
-                Method method3 = f16431c;
+                Method method3 = f16440c;
                 if (method3 != null) {
                     method3.setAccessible(true);
                 }
             } catch (IllegalAccessException | NoSuchMethodException | InvocationTargetException unused) {
             }
-            f16432d = true;
+            f16441d = true;
         }
         if (z) {
             try {
-                Method method4 = f16430b;
+                Method method4 = f16439b;
                 if (method4 != null) {
                     method4.invoke(canvas, null);
                 }
@@ -715,7 +715,7 @@ public abstract class I {
                 return;
             }
         }
-        if (z || (method = f16431c) == null) {
+        if (z || (method = f16440c) == null) {
             return;
         }
         method.invoke(canvas, null);
@@ -727,19 +727,19 @@ public abstract class I {
 
     public static final float l(long j) {
         p002a1.c cVarF = r.f(j);
-        if (!p002a1.b.a(cVarF.f16909b, p002a1.b.f16903a)) {
-            y.a("The specified color must be encoded in an RGB color space. The supplied color space is " + ((Object) p002a1.b.b(cVarF.f16909b)));
+        if (!p002a1.b.a(cVarF.f17409b, p002a1.b.f17403a)) {
+            y.a("The specified color must be encoded in an RGB color space. The supplied color space is " + ((Object) p002a1.b.b(cVarF.f17409b)));
         }
-        p002a1.m mVar = ((p002a1.q) cVarF).f16971p;
-        double dH = mVar.h(r.h(j));
-        float fH = (float) ((mVar.h(r.e(j)) * 0.0722d) + (mVar.h(r.g(j)) * 0.7152d) + (dH * 0.2126d));
-        if (fH < 0.0f) {
-            fH = 0.0f;
+        p002a1.m mVar = ((p002a1.q) cVarF).f17471p;
+        double dI = mVar.i(r.h(j));
+        float fI = (float) ((mVar.i(r.e(j)) * 0.0722d) + (mVar.i(r.g(j)) * 0.7152d) + (dI * 0.2126d));
+        if (fI < 0.0f) {
+            fI = 0.0f;
         }
-        if (fH > 1.0f) {
+        if (fI > 1.0f) {
             return 1.0f;
         }
-        return fH;
+        return fI;
     }
 
     public static final void m(Matrix matrix, float[] fArr) {
@@ -806,129 +806,129 @@ public abstract class I {
     }
 
     public static final long o(Y0.c cVar) {
-        float f10 = cVar.f15895c - cVar.f15893a;
-        return (((long) Float.floatToRawIntBits(cVar.f15896d - cVar.f15894b)) & 4294967295L) | (Float.floatToRawIntBits(f10) << 32);
+        float f10 = cVar.f15889c - cVar.f15887a;
+        return (((long) Float.floatToRawIntBits(cVar.f15890d - cVar.f15888b)) & 4294967295L) | (Float.floatToRawIntBits(f10) << 32);
     }
 
-    public static final BlendMode p(int i10) {
-        if (i10 == 0) {
+    public static final BlendMode p(int i7) {
+        if (i7 == 0) {
             return BlendMode.CLEAR;
         }
-        if (i10 == 1) {
+        if (i7 == 1) {
             return BlendMode.SRC;
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             return BlendMode.DST;
         }
-        if (i10 == 3) {
+        if (i7 == 3) {
             return BlendMode.SRC_OVER;
         }
-        if (i10 == 4) {
+        if (i7 == 4) {
             return BlendMode.DST_OVER;
         }
-        if (i10 == 5) {
+        if (i7 == 5) {
             return BlendMode.SRC_IN;
         }
-        if (i10 == 6) {
+        if (i7 == 6) {
             return BlendMode.DST_IN;
         }
-        if (i10 == 7) {
+        if (i7 == 7) {
             return BlendMode.SRC_OUT;
         }
-        if (i10 == 8) {
+        if (i7 == 8) {
             return BlendMode.DST_OUT;
         }
-        if (i10 == 9) {
+        if (i7 == 9) {
             return BlendMode.SRC_ATOP;
         }
-        if (i10 == 10) {
+        if (i7 == 10) {
             return BlendMode.DST_ATOP;
         }
-        if (i10 == 11) {
+        if (i7 == 11) {
             return BlendMode.XOR;
         }
-        if (i10 == 12) {
+        if (i7 == 12) {
             return BlendMode.PLUS;
         }
-        if (i10 == 13) {
+        if (i7 == 13) {
             return BlendMode.MODULATE;
         }
-        if (i10 == 14) {
+        if (i7 == 14) {
             return BlendMode.SCREEN;
         }
-        if (i10 == 15) {
+        if (i7 == 15) {
             return BlendMode.OVERLAY;
         }
-        if (i10 == 16) {
+        if (i7 == 16) {
             return BlendMode.DARKEN;
         }
-        if (i10 == 17) {
+        if (i7 == 17) {
             return BlendMode.LIGHTEN;
         }
-        if (i10 == 18) {
+        if (i7 == 18) {
             return BlendMode.COLOR_DODGE;
         }
-        if (i10 == 19) {
+        if (i7 == 19) {
             return BlendMode.COLOR_BURN;
         }
-        if (i10 == 20) {
+        if (i7 == 20) {
             return BlendMode.HARD_LIGHT;
         }
-        if (i10 == 21) {
+        if (i7 == 21) {
             return BlendMode.SOFT_LIGHT;
         }
-        if (i10 == 22) {
+        if (i7 == 22) {
             return BlendMode.DIFFERENCE;
         }
-        if (i10 == 23) {
+        if (i7 == 23) {
             return BlendMode.EXCLUSION;
         }
-        if (i10 == 24) {
+        if (i7 == 24) {
             return BlendMode.MULTIPLY;
         }
-        if (i10 == 25) {
+        if (i7 == 25) {
             return BlendMode.HUE;
         }
-        if (i10 == 26) {
+        if (i7 == 26) {
             return BlendMode.SATURATION;
         }
-        if (i10 == 27) {
+        if (i7 == 27) {
             return BlendMode.COLOR;
         }
-        return i10 == 28 ? BlendMode.LUMINOSITY : BlendMode.SRC_OVER;
+        return i7 == 28 ? BlendMode.LUMINOSITY : BlendMode.SRC_OVER;
     }
 
     public static final Rect q(N1.k kVar) {
-        return new Rect(kVar.f9457a, kVar.f9458b, kVar.f9459c, kVar.f9460d);
+        return new Rect(kVar.f9957a, kVar.f9958b, kVar.f9959c, kVar.f9960d);
     }
 
     public static final Rect r(Y0.c cVar) {
-        return new Rect((int) cVar.f15893a, (int) cVar.f15894b, (int) cVar.f15895c, (int) cVar.f15896d);
+        return new Rect((int) cVar.f15887a, (int) cVar.f15888b, (int) cVar.f15889c, (int) cVar.f15890d);
     }
 
     public static final RectF s(Y0.c cVar) {
-        return new RectF(cVar.f15893a, cVar.f15894b, cVar.f15895c, cVar.f15896d);
+        return new RectF(cVar.f15887a, cVar.f15888b, cVar.f15889c, cVar.f15890d);
     }
 
     public static final int t(long j) {
-        float[] fArr = p002a1.d.f16911a;
-        return (int) (r.a(j, p002a1.d.f16915e) >>> 32);
+        float[] fArr = p002a1.d.f17411a;
+        return (int) (r.a(j, p002a1.d.f17415e) >>> 32);
     }
 
-    public static final Bitmap.Config u(int i10) {
-        if (i10 == 0) {
+    public static final Bitmap.Config u(int i7) {
+        if (i7 == 0) {
             return Bitmap.Config.ARGB_8888;
         }
-        if (i10 == 1) {
+        if (i7 == 1) {
             return Bitmap.Config.ALPHA_8;
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             return Bitmap.Config.RGB_565;
         }
-        if (i10 == 3) {
+        if (i7 == 3) {
             return Bitmap.Config.RGBA_F16;
         }
-        return i10 == 4 ? Bitmap.Config.HARDWARE : Bitmap.Config.ARGB_8888;
+        return i7 == 4 ? Bitmap.Config.HARDWARE : Bitmap.Config.ARGB_8888;
     }
 
     public static final Y0.c v(Rect rect) {
@@ -939,147 +939,147 @@ public abstract class I {
         return new Y0.c(rectF.left, rectF.top, rectF.right, rectF.bottom);
     }
 
-    public static final PorterDuff.Mode x(int i10) {
-        if (i10 == 0) {
+    public static final PorterDuff.Mode x(int i7) {
+        if (i7 == 0) {
             return PorterDuff.Mode.CLEAR;
         }
-        if (i10 == 1) {
+        if (i7 == 1) {
             return PorterDuff.Mode.SRC;
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             return PorterDuff.Mode.DST;
         }
-        if (i10 == 3) {
+        if (i7 == 3) {
             return PorterDuff.Mode.SRC_OVER;
         }
-        if (i10 == 4) {
+        if (i7 == 4) {
             return PorterDuff.Mode.DST_OVER;
         }
-        if (i10 == 5) {
+        if (i7 == 5) {
             return PorterDuff.Mode.SRC_IN;
         }
-        if (i10 == 6) {
+        if (i7 == 6) {
             return PorterDuff.Mode.DST_IN;
         }
-        if (i10 == 7) {
+        if (i7 == 7) {
             return PorterDuff.Mode.SRC_OUT;
         }
-        if (i10 == 8) {
+        if (i7 == 8) {
             return PorterDuff.Mode.DST_OUT;
         }
-        if (i10 == 9) {
+        if (i7 == 9) {
             return PorterDuff.Mode.SRC_ATOP;
         }
-        if (i10 == 10) {
+        if (i7 == 10) {
             return PorterDuff.Mode.DST_ATOP;
         }
-        if (i10 == 11) {
+        if (i7 == 11) {
             return PorterDuff.Mode.XOR;
         }
-        if (i10 == 12) {
+        if (i7 == 12) {
             return PorterDuff.Mode.ADD;
         }
-        if (i10 == 14) {
+        if (i7 == 14) {
             return PorterDuff.Mode.SCREEN;
         }
-        if (i10 == 15) {
+        if (i7 == 15) {
             return PorterDuff.Mode.OVERLAY;
         }
-        if (i10 == 16) {
+        if (i7 == 16) {
             return PorterDuff.Mode.DARKEN;
         }
-        if (i10 == 17) {
+        if (i7 == 17) {
             return PorterDuff.Mode.LIGHTEN;
         }
-        return i10 == 13 ? PorterDuff.Mode.MULTIPLY : PorterDuff.Mode.SRC_OVER;
+        return i7 == 13 ? PorterDuff.Mode.MULTIPLY : PorterDuff.Mode.SRC_OVER;
     }
 
-    public static String y(int i10) {
-        if (i10 == 0) {
+    public static String y(int i7) {
+        if (i7 == 0) {
             return "Clear";
         }
-        if (i10 == 1) {
+        if (i7 == 1) {
             return "Src";
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             return "Dst";
         }
-        if (i10 == 3) {
+        if (i7 == 3) {
             return "SrcOver";
         }
-        if (i10 == 4) {
+        if (i7 == 4) {
             return "DstOver";
         }
-        if (i10 == 5) {
+        if (i7 == 5) {
             return "SrcIn";
         }
-        if (i10 == 6) {
+        if (i7 == 6) {
             return "DstIn";
         }
-        if (i10 == 7) {
+        if (i7 == 7) {
             return "SrcOut";
         }
-        if (i10 == 8) {
+        if (i7 == 8) {
             return "DstOut";
         }
-        if (i10 == 9) {
+        if (i7 == 9) {
             return "SrcAtop";
         }
-        if (i10 == 10) {
+        if (i7 == 10) {
             return "DstAtop";
         }
-        if (i10 == 11) {
+        if (i7 == 11) {
             return "Xor";
         }
-        if (i10 == 12) {
+        if (i7 == 12) {
             return "Plus";
         }
-        if (i10 == 13) {
+        if (i7 == 13) {
             return "Modulate";
         }
-        if (i10 == 14) {
+        if (i7 == 14) {
             return "Screen";
         }
-        if (i10 == 15) {
+        if (i7 == 15) {
             return "Overlay";
         }
-        if (i10 == 16) {
+        if (i7 == 16) {
             return "Darken";
         }
-        if (i10 == 17) {
+        if (i7 == 17) {
             return "Lighten";
         }
-        if (i10 == 18) {
+        if (i7 == 18) {
             return "ColorDodge";
         }
-        if (i10 == 19) {
+        if (i7 == 19) {
             return "ColorBurn";
         }
-        if (i10 == 20) {
+        if (i7 == 20) {
             return "HardLight";
         }
-        if (i10 == 21) {
+        if (i7 == 21) {
             return "Softlight";
         }
-        if (i10 == 22) {
+        if (i7 == 22) {
             return "Difference";
         }
-        if (i10 == 23) {
+        if (i7 == 23) {
             return "Exclusion";
         }
-        if (i10 == 24) {
+        if (i7 == 24) {
             return "Multiply";
         }
-        if (i10 == 25) {
+        if (i7 == 25) {
             return "Hue";
         }
-        if (i10 == 26) {
+        if (i7 == 26) {
             return "Saturation";
         }
-        if (i10 == 27) {
+        if (i7 == 27) {
             return "Color";
         }
-        return i10 == 28 ? "Luminosity" : "Unknown";
+        return i7 == 28 ? "Luminosity" : "Unknown";
     }
 
     public static final void z(List list, List list2) {

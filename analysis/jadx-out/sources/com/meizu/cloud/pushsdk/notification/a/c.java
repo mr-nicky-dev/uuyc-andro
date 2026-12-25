@@ -23,10 +23,10 @@ public class c extends com.meizu.cloud.pushsdk.notification.a {
         String str;
         if ((!MzSystemUtils.isInternational() || MzSystemUtils.isMeizuAndFlyme()) && (appIconSetting = messageV3.getAppIconSetting()) != null) {
             if (!appIconSetting.isDefaultLargeIcon()) {
-                if (Thread.currentThread() != this.f27046a.getMainLooper().getThread()) {
+                if (Thread.currentThread() != this.f26275a.getMainLooper().getThread()) {
                     Bitmap bitmapA2 = a(appIconSetting.getLargeIconUrl());
                     if (bitmapA2 == null) {
-                        builder.setLargeIcon(a(this.f27046a, messageV3.getUploadDataPackageName()));
+                        builder.setLargeIcon(a(this.f26275a, messageV3.getUploadDataPackageName()));
                         return;
                     } else {
                         DebugLogger.i("AbstractPushNotification", "On other Thread down load largeIcon image success");
@@ -36,18 +36,18 @@ public class c extends com.meizu.cloud.pushsdk.notification.a {
                 }
                 return;
             }
-            PushNotificationBuilder pushNotificationBuilder = this.f27047b;
+            PushNotificationBuilder pushNotificationBuilder = this.f26276b;
             if (pushNotificationBuilder == null || pushNotificationBuilder.getLargeIcon() == 0) {
-                PushNotificationBuilder pushNotificationBuilder2 = this.f27047b;
+                PushNotificationBuilder pushNotificationBuilder2 = this.f26276b;
                 if (pushNotificationBuilder2 == null || pushNotificationBuilder2.getAppLargeIcon() == null) {
-                    bitmapA = a(this.f27046a, messageV3.getUploadDataPackageName());
+                    bitmapA = a(this.f26275a, messageV3.getUploadDataPackageName());
                     str = "set largeIcon by package default large icon";
                 } else {
-                    bitmapA = this.f27047b.getAppLargeIcon();
+                    bitmapA = this.f26276b.getAppLargeIcon();
                     str = "set largeIcon by bitmap provided by user setting";
                 }
             } else {
-                bitmapA = BitmapFactory.decodeResource(this.f27046a.getResources(), this.f27047b.getLargeIcon());
+                bitmapA = BitmapFactory.decodeResource(this.f26275a.getResources(), this.f26276b.getLargeIcon());
                 str = "set largeIcon by resource id";
             }
             DebugLogger.i("AbstractPushNotification", str);

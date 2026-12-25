@@ -1,6 +1,6 @@
 .class public final Lcom/remote/proto/SendEchoRequest;
 .super Lcom/remote/proto/SendSimpleAction;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -21,11 +21,11 @@
 
 
 # virtual methods
-.method public final q()Lbc/U3;
+.method public final u()Ldc/U3;
     .locals 16
 
     .line 1
-    invoke-super/range {p0 .. p0}, Lt5/a;->q()Lbc/U3;
+    invoke-super/range {p0 .. p0}, Landroid/support/v4/media/session/f;->u()Ldc/U3;
 
     .line 2
     .line 3
@@ -33,11 +33,11 @@
     move-result-object v1
 
     .line 5
-    sget-object v0, Lda/h;->a:LBf/s;
+    sget-object v0, Lfa/h;->a:LDf/s;
 
     .line 6
     .line 7
-    iget-wide v2, v1, Lbc/U3;->d:J
+    iget-wide v2, v1, Ldc/U3;->d:J
 
     .line 8
     .line 9
@@ -49,7 +49,7 @@
     move-result-object v0
 
     .line 13
-    new-instance v2, Lye/k;
+    new-instance v2, LAe/l;
 
     .line 14
     .line 15
@@ -57,12 +57,12 @@
 
     .line 16
     .line 17
-    invoke-direct {v2, v3, v0}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, v0}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 18
     .line 19
     .line 20
-    invoke-static {v2}, Lze/x;->S(Lye/k;)Ljava/util/Map;
+    invoke-static {v2}, LBe/z;->E(LAe/l;)Ljava/util/Map;
 
     .line 21
     .line 22
@@ -71,7 +71,7 @@
 
     .line 24
     :try_start_0
-    sget-object v0, Lda/h;->a:LBf/s;
+    sget-object v0, Lfa/h;->a:LDf/s;
 
     .line 25
     .line 26
@@ -80,27 +80,27 @@
     .line 27
     .line 28
     .line 29
-    new-instance v3, LAf/B;
+    new-instance v3, LCf/B;
 
     .line 30
     .line 31
-    sget-object v4, LAf/i0;->a:LAf/i0;
+    sget-object v4, LCf/i0;->a:LCf/i0;
 
     .line 32
     .line 33
-    sget-object v4, LAf/L;->a:LAf/L;
+    sget-object v4, LCf/L;->a:LCf/L;
 
     .line 34
     .line 35
     const/4 v5, 0x1
 
     .line 36
-    invoke-direct {v3, v4, v5}, LAf/B;-><init>(Lwf/b;I)V
+    invoke-direct {v3, v4, v5}, LCf/B;-><init>(Lyf/b;I)V
 
     .line 37
     .line 38
     .line 39
-    invoke-virtual {v0, v3, v2}, LBf/c;->d(Lwf/b;Ljava/lang/Object;)Ljava/lang/String;
+    invoke-virtual {v0, v3, v2}, LDf/c;->d(Lyf/b;Ljava/lang/Object;)Ljava/lang/String;
 
     .line 40
     .line 41
@@ -146,12 +146,12 @@
 
     .line 56
     .line 57
-    invoke-static {v4, v2, v0}, Lrb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {v4, v2, v0}, Ltb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 58
     .line 59
     .line 60
-    sget-object v0, Laa/b;->a:Lye/p;
+    sget-object v0, Lca/c;->a:LAe/q;
 
     .line 61
     .line 62
@@ -162,7 +162,7 @@
 
     .line 64
     :catch_1
-    invoke-static {v2}, Lm5/a;->d0(Ljava/lang/Object;)LBf/m;
+    invoke-static {v2}, Log/c;->T(Ljava/lang/Object;)LDf/m;
 
     .line 65
     .line 66
@@ -182,15 +182,15 @@
 
     .line 73
     :goto_1
-    sget-object v3, Lbc/S6;->d:Lbc/S6;
+    sget-object v3, Ldc/S6;->d:Ldc/S6;
 
     .line 74
     .line 75
-    sget-object v6, Lac/d;->a:Lbc/A2;
+    sget-object v6, Lcc/d;->a:Ldc/A2;
 
     .line 76
     .line 77
-    new-instance v2, Lbc/U6;
+    new-instance v2, Ldc/U6;
 
     .line 78
     .line 79
@@ -204,7 +204,7 @@
     const/4 v5, 0x0
 
     .line 83
-    invoke-direct/range {v2 .. v8}, Lbc/U6;-><init>(Lbc/S6;Ljava/lang/String;Lbc/f;Lbc/A2;Ljava/lang/Integer;I)V
+    invoke-direct/range {v2 .. v8}, Ldc/U6;-><init>(Ldc/S6;Ljava/lang/String;Ldc/f;Ldc/A2;Ljava/lang/Integer;I)V
 
     .line 84
     .line 85
@@ -244,7 +244,7 @@
     const/4 v13, 0x0
 
     .line 99
-    invoke-static/range {v1 .. v15}, Lbc/U3;->c(Lbc/U3;Lbc/U6;Lbc/M3;Lbc/k4;Lbc/s6;Lbc/g6;Lbc/E6;Lbc/c7;Lbc/g7;Lbc/c5;Lbc/I3;Lbc/i6;Lbc/k6;Lbc/O3;I)Lbc/U3;
+    invoke-static/range {v1 .. v15}, Ldc/U3;->c(Ldc/U3;Ldc/U6;Ldc/M3;Ldc/k4;Ldc/s6;Ldc/g6;Ldc/E6;Ldc/c7;Ldc/g7;Ldc/c5;Ldc/I3;Ldc/i6;Ldc/k6;Ldc/O3;I)Ldc/U3;
 
     .line 100
     .line 101

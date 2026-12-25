@@ -5,31 +5,31 @@ import android.widget.ImageView;
 import android.widget.TextView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class K implements p320w3.a {
+public final class K implements p319w3.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final ConstraintLayout f10317a;
+    public final ConstraintLayout f10395a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final ImageView f10318b;
+    public final ImageView f10396b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final TextView f10319c;
+    public final TextView f10397c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final View f10320d;
+    public final View f10398d;
 
     public K(ConstraintLayout constraintLayout, ImageView imageView, TextView textView, View view) {
-        this.f10317a = constraintLayout;
-        this.f10318b = imageView;
-        this.f10319c = textView;
-        this.f10320d = view;
+        this.f10395a = constraintLayout;
+        this.f10396b = imageView;
+        this.f10397c = textView;
+        this.f10398d = view;
     }
 
-    @Override // p320w3.a
+    @Override // p319w3.a
     public final View getRoot() {
-        return this.f10317a;
+        return this.f10395a;
     }
 }

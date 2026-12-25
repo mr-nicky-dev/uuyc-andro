@@ -6,5 +6,5 @@ import com.netease.uuremote.R;
 public abstract class l {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final int[] f12370a = {R.attr.implementationMode, R.attr.scaleType};
+    public static final int[] f12397a = {R.attr.implementationMode, R.attr.scaleType};
 }

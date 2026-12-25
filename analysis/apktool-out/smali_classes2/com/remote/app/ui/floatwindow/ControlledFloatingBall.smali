@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/floatwindow/ControlledFloatingBall;
 .super Lcom/remote/widget/floatwindow/FloatingEdgeView;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
@@ -151,7 +151,7 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 5
     .line 6
@@ -184,7 +184,7 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 5
     .line 6

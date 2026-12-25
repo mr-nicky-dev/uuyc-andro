@@ -16,12 +16,12 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ax {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static Context f32081a;
+    private static Context f31301a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static Object f926a;
@@ -36,23 +36,23 @@ public class ax {
     private String f929a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f32082b;
+    private String f31302b;
 
     private ax(String str) {
         this.f929a = str;
     }
 
     public static String b(String str, String str2) {
-        return a(m808a() ? "mipush|%s|%s" : "mipush_%s_%s", str, str2);
+        return a(m807a() ? "mipush|%s|%s" : "mipush_%s_%s", str, str2);
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public Context m812a() {
-        return f32081a;
+    public Context m811a() {
+        return f31301a;
     }
 
     public String c(String str, String str2) {
-        return m808a() ? str : str2;
+        return m807a() ? str : str2;
     }
 
     public String toString() {
@@ -60,7 +60,7 @@ public class ax {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public String m813a() {
+    public String m812a() {
         return this.f929a;
     }
 
@@ -81,25 +81,25 @@ public class ax {
     }
 
     public String b() {
-        if (TextUtils.isEmpty(this.f32082b)) {
-            this.f32082b = b("default");
+        if (TextUtils.isEmpty(this.f31302b)) {
+            this.f31302b = b("default");
         }
-        return this.f32082b;
+        return this.f31302b;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m809a(Context context) {
+    public static boolean m808a(Context context) {
         a(context);
-        return m808a();
+        return m807a();
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public List<StatusBarNotification> m817b() {
+    public List<StatusBarNotification> m816b() {
         String str = this.f929a;
         NotificationManager notificationManagerA = a();
         ArrayList arrayList = null;
         try {
-            if (m808a()) {
+            if (m807a()) {
                 int iA = com.xiaomi.push.i.a();
                 if (iA != -1) {
                     return (List) a(com.xiaomi.push.bj.a(f926a, "getAppActiveNotifications", str, Integer.valueOf(iA)));
@@ -118,7 +118,7 @@ public class ax {
                     } catch (Throwable th) {
                         th = th;
                         arrayList = arrayList2;
-                        m807a("getActiveNotifications error " + th);
+                        m806a("getActiveNotifications error " + th);
                         return arrayList;
                     }
                 }
@@ -138,11 +138,11 @@ public class ax {
     }
 
     private static void a(Context context) {
-        if (f32081a == null) {
-            f32081a = context.getApplicationContext();
+        if (f31301a == null) {
+            f31301a = context.getApplicationContext();
             NotificationManager notificationManagerA = a();
             Boolean bool = (Boolean) com.xiaomi.push.bj.a((Object) notificationManagerA, "isSystemConditionProviderEnabled", "xmsf_fake_condition_provider_path");
-            m807a("fwk is support.init:" + bool);
+            m806a("fwk is support.init:" + bool);
             boolean zBooleanValue = bool != null ? bool.booleanValue() : false;
             f928a = zBooleanValue;
             if (zBooleanValue) {
@@ -152,12 +152,12 @@ public class ax {
     }
 
     private static NotificationManager a() {
-        return (NotificationManager) f32081a.getSystemService(RemoteMessageConst.NOTIFICATION);
+        return (NotificationManager) f31301a.getSystemService(RemoteMessageConst.NOTIFICATION);
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private static boolean m808a() {
-        if (com.xiaomi.push.j.m670a() && ba.a(f32081a).a(ig.NotificationBelongToAppSwitch.a(), true)) {
+    private static boolean m807a() {
+        if (com.xiaomi.push.j.m669a() && ba.a(f31301a).a(ig.NotificationBelongToAppSwitch.a(), true)) {
             return f928a;
         }
         return false;
@@ -165,7 +165,7 @@ public class ax {
 
     private static int a(String str) {
         try {
-            return f32081a.getPackageManager().getPackageUid(str, 0);
+            return f31301a.getPackageManager().getPackageUid(str, 0);
         } catch (Exception unused) {
             return -1;
         }
@@ -193,7 +193,7 @@ public class ax {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public boolean m816a(String str) {
+    public boolean m815a(String str) {
         if (TextUtils.isEmpty(str)) {
             return false;
         }
@@ -201,18 +201,18 @@ public class ax {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public String m814a(String str) {
+    public String m813a(String str) {
         if (TextUtils.isEmpty(str)) {
             return b();
         }
-        return com.xiaomi.push.j.m671a(m812a()) ? b(str) : str;
+        return com.xiaomi.push.j.m670a(m811a()) ? b(str) : str;
     }
 
     @TargetApi(26)
     public void a(NotificationChannel notificationChannel) {
         String str = this.f929a;
         try {
-            if (m808a()) {
+            if (m807a()) {
                 int iA = a(str);
                 if (iA != -1) {
                     com.xiaomi.push.bj.b(f926a, "createNotificationChannelsForPackage", str, Integer.valueOf(iA), a(Arrays.asList(notificationChannel)));
@@ -222,18 +222,18 @@ public class ax {
             }
             a().createNotificationChannel(notificationChannel);
         } catch (Exception e5) {
-            m807a("createNotificationChannel error" + e5);
+            m806a("createNotificationChannel error" + e5);
         }
     }
 
     @TargetApi(26)
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public NotificationChannel m811a(String str) {
+    public NotificationChannel m810a(String str) {
         try {
-            if (m808a()) {
-                List<NotificationChannel> listM815a = m815a();
-                if (listM815a != null) {
-                    for (NotificationChannel notificationChannel : listM815a) {
+            if (m807a()) {
+                List<NotificationChannel> listM814a = m814a();
+                if (listM814a != null) {
+                    for (NotificationChannel notificationChannel : listM814a) {
                         if (str.equals(notificationChannel.getId())) {
                             return notificationChannel;
                         }
@@ -243,7 +243,7 @@ public class ax {
             }
             return a().getNotificationChannel(str);
         } catch (Exception e5) {
-            m807a("getNotificationChannel error" + e5);
+            m806a("getNotificationChannel error" + e5);
             return null;
         }
     }
@@ -251,12 +251,12 @@ public class ax {
     /* JADX WARN: Unreachable blocks removed: 2, instructions: 2 */
     @TargetApi(26)
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public List<NotificationChannel> m815a() {
+    public List<NotificationChannel> m814a() {
         String str;
         String str2 = this.f929a;
         List<NotificationChannel> notificationChannels = null;
         try {
-            if (m808a()) {
+            if (m807a()) {
                 int iA = a(str2);
                 if (iA != -1) {
                     List<NotificationChannel> list = (List) a(com.xiaomi.push.bj.a(f926a, "getNotificationChannelsForPackage", str2, Integer.valueOf(iA), Boolean.FALSE));
@@ -269,7 +269,7 @@ public class ax {
                 notificationChannels = a().getNotificationChannels();
                 str = "mipush_%s_%s";
             }
-            if (!com.xiaomi.push.j.m670a() || notificationChannels == null) {
+            if (!com.xiaomi.push.j.m669a() || notificationChannels == null) {
                 return notificationChannels;
             }
             ArrayList arrayList = new ArrayList();
@@ -281,7 +281,7 @@ public class ax {
             }
             return arrayList;
         } catch (Exception e5) {
-            m807a("getNotificationChannels error " + e5);
+            m806a("getNotificationChannels error " + e5);
             return notificationChannels;
         }
     }
@@ -299,69 +299,69 @@ public class ax {
             }
             a(notificationChannel);
         } catch (Exception e5) {
-            m807a("updateNotificationChannel error " + e5);
+            m806a("updateNotificationChannel error " + e5);
         }
     }
 
-    public void a(int i10, Notification notification) {
+    public void a(int i7, Notification notification) {
         String str = this.f929a;
         NotificationManager notificationManagerA = a();
         try {
-            int i11 = Build.VERSION.SDK_INT;
-            if (m808a()) {
+            int i10 = Build.VERSION.SDK_INT;
+            if (m807a()) {
                 notification.extras.putString("xmsf_target_package", str);
-                if (i11 >= 29) {
-                    notificationManagerA.notifyAsPackage(str, null, i10, notification);
+                if (i10 >= 29) {
+                    notificationManagerA.notifyAsPackage(str, null, i7, notification);
                     return;
                 } else {
-                    notificationManagerA.notify(i10, notification);
+                    notificationManagerA.notify(i7, notification);
                     return;
                 }
             }
-            notificationManagerA.notify(i10, notification);
+            notificationManagerA.notify(i7, notification);
         } catch (Exception unused) {
         }
     }
 
-    public void a(int i10) {
+    public void a(int i7) {
         String str = this.f929a;
         try {
-            if (m808a()) {
+            if (m807a()) {
                 int iA = com.xiaomi.push.i.a();
-                String packageName = m812a().getPackageName();
+                String packageName = m811a().getPackageName();
                 if (Build.VERSION.SDK_INT >= 30) {
-                    com.xiaomi.push.bj.b(f926a, "cancelNotificationWithTag", str, packageName, null, Integer.valueOf(i10), Integer.valueOf(iA));
+                    com.xiaomi.push.bj.b(f926a, "cancelNotificationWithTag", str, packageName, null, Integer.valueOf(i7), Integer.valueOf(iA));
                 } else {
-                    com.xiaomi.push.bj.b(f926a, "cancelNotificationWithTag", str, null, Integer.valueOf(i10), Integer.valueOf(iA));
+                    com.xiaomi.push.bj.b(f926a, "cancelNotificationWithTag", str, null, Integer.valueOf(i7), Integer.valueOf(iA));
                 }
-                m807a("cancel succ:" + i10);
+                m806a("cancel succ:" + i7);
                 return;
             }
-            a().cancel(i10);
+            a().cancel(i7);
         } catch (Exception e5) {
-            m807a("cancel error" + e5);
+            m806a("cancel error" + e5);
         }
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private StatusBarNotification[] m810a() {
-        if (!com.xiaomi.push.j.m671a(m812a())) {
+    private StatusBarNotification[] m809a() {
+        if (!com.xiaomi.push.j.m670a(m811a())) {
             return null;
         }
         try {
-            Object objA = com.xiaomi.push.bj.a(f926a, "getActiveNotifications", m812a().getPackageName());
+            Object objA = com.xiaomi.push.bj.a(f926a, "getActiveNotifications", m811a().getPackageName());
             if (objA instanceof StatusBarNotification[]) {
                 return (StatusBarNotification[]) objA;
             }
             return null;
         } catch (Throwable th) {
-            m807a("getAllNotifications error " + th);
+            m806a("getAllNotifications error " + th);
             return null;
         }
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static void m807a(String str) {
-        com.xiaomi.channel.commonutils.logger.b.m165a("NMHelper:" + str);
+    public static void m806a(String str) {
+        com.xiaomi.channel.commonutils.logger.b.m164a("NMHelper:" + str);
     }
 }

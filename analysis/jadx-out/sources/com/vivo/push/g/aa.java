@@ -13,27 +13,27 @@ import com.vivo.push.util.NotifyAdapterUtil;
 import java.security.PublicKey;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class aa extends com.vivo.push.s {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    protected PushMessageCallback f30624b;
+    protected PushMessageCallback f29841b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private int f30625c;
+    private int f29842c;
 
     public aa(com.vivo.push.v vVar) {
         super(vVar);
-        this.f30625c = 0;
+        this.f29842c = 0;
     }
 
     public final void a(PushMessageCallback pushMessageCallback) {
-        this.f30624b = pushMessageCallback;
+        this.f29841b = pushMessageCallback;
     }
 
     public final int b() {
-        NotificationManager notificationManager = (NotificationManager) this.f30794a.getSystemService(RemoteMessageConst.NOTIFICATION);
+        NotificationManager notificationManager = (NotificationManager) this.f30011a.getSystemService(RemoteMessageConst.NOTIFICATION);
         if (notificationManager != null && !notificationManager.areNotificationsEnabled()) {
             return 2104;
         }
@@ -50,7 +50,7 @@ public abstract class aa extends com.vivo.push.s {
     }
 
     public final int c() {
-        return this.f30625c;
+        return this.f29842c;
     }
 
     public final boolean a(PublicKey publicKey, String str, String str2) {
@@ -77,7 +77,7 @@ public abstract class aa extends com.vivo.push.s {
                 return true;
             }
             com.vivo.push.util.t.d("OnVerifyCallBackCommand", "vertify fail srcDigest is ".concat(str));
-            com.vivo.push.util.t.c(this.f30794a, "vertify fail srcDigest is ".concat(str));
+            com.vivo.push.util.t.c(this.f30011a, "vertify fail srcDigest is ".concat(str));
             return false;
         } catch (Exception e5) {
             e5.printStackTrace();
@@ -88,31 +88,31 @@ public abstract class aa extends com.vivo.push.s {
 
     public final int a(NotifyArriveCallbackByUser notifyArriveCallbackByUser) {
         if (notifyArriveCallbackByUser == null) {
-            com.vivo.push.util.t.b("OnVerifyCallBackCommand", "pkg name : " + this.f30794a.getPackageName() + " 应用到达回调返回值为空，不做处理");
-            com.vivo.push.util.t.b(this.f30794a, "应用到达回调返回值异常，导致通知无法展示，如需打开请在onNotificationMessageArrived中返回正确的对象");
+            com.vivo.push.util.t.b("OnVerifyCallBackCommand", "pkg name : " + this.f30011a.getPackageName() + " 应用到达回调返回值为空，不做处理");
+            com.vivo.push.util.t.b(this.f30011a, "应用到达回调返回值异常，导致通知无法展示，如需打开请在onNotificationMessageArrived中返回正确的对象");
             return 2163;
         }
         if (!notifyArriveCallbackByUser.isIntercept()) {
             return 0;
         }
-        com.vivo.push.util.t.b("OnVerifyCallBackCommand", "pkg name : " + this.f30794a.getPackageName() + " 应用主动拦截通知");
-        com.vivo.push.util.t.b(this.f30794a, "应用主动拦截通知，导致通知无法展示，如需打开请在onNotificationMessageArrived中返回false");
+        com.vivo.push.util.t.b("OnVerifyCallBackCommand", "pkg name : " + this.f30011a.getPackageName() + " 应用主动拦截通知");
+        com.vivo.push.util.t.b(this.f30011a, "应用主动拦截通知，导致通知无法展示，如需打开请在onNotificationMessageArrived中返回false");
         return 2120;
     }
 
     public final HashMap<String, String> a(long j) {
         HashMap<String, String> map = new HashMap<>();
-        map.put(com.heytap.mcssdk.constant.b.f25275c, String.valueOf(j));
+        map.put(com.heytap.mcssdk.constant.b.f24508c, String.valueOf(j));
         String strA = com.vivo.push.restructure.a.a().e().a();
         if (!TextUtils.isEmpty(strA)) {
             map.put("remoteAppId", strA);
         }
-        Context context = this.f30794a;
+        Context context = this.f30011a;
         map.put("clientsdkver", String.valueOf(com.vivo.push.util.ag.c(context, context.getPackageName())));
         return map;
     }
 
-    public final void a(int i10) {
-        this.f30625c = i10;
+    public final void a(int i7) {
+        this.f29842c = i7;
     }
 }

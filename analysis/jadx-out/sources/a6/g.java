@@ -1,191 +1,191 @@
 package a6;
 
+import Be.z;
 import F0.H0;
-import F0.InterfaceC0428b0;
-import F0.InterfaceC0467v0;
+import F0.InterfaceC0466b0;
+import F0.v0;
 import N1.j;
-import androidx.lifecycle.AbstractC1213p;
-import ef.D;
-import ef.O;
-import io.sentry.hints.i;
+import androidx.lifecycle.AbstractC1245p;
 import java.util.LinkedHashMap;
 import java.util.Map;
-import p004a3.C1054k;
+import p004a3.C1071k;
 import p038c6.s;
-import p080f6.k;
-import p159kf.n;
-import p370ze.x;
+import p082f6.k;
+import p104gf.D;
+import p104gf.O;
+import p112h8.h;
+import p189mf.n;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class g implements InterfaceC0467v0 {
+public final class g implements v0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final s f17225a;
+    public final s f17720a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final AbstractC1213p f17226b;
+    public final AbstractC1245p f17721b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public p159kf.d f17227c;
+    public p189mf.d f17722c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f17228d;
+    public int f17723d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final k f17229e;
+    public final k f17724e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final p095g6.f f17230f;
+    public final p096g6.f f17725f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final InterfaceC0428b0 f17231g;
+    public final InterfaceC0466b0 f17726g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final InterfaceC0428b0 f17232h;
+    public final InterfaceC0466b0 f17727h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final InterfaceC0428b0 f17233i;
-    public final InterfaceC0428b0 j;
-    public final InterfaceC0428b0 k;
+    public final InterfaceC0466b0 f17728i;
+    public final InterfaceC0466b0 j;
+    public final InterfaceC0466b0 k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final InterfaceC0428b0 f17234l;
+    public final InterfaceC0466b0 f17729l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final InterfaceC0428b0 f17235m;
+    public final InterfaceC0466b0 f17730m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final InterfaceC0428b0 f17236n;
+    public final InterfaceC0466b0 f17731n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final H0 f17237o;
+    public final H0 f17732o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public final InterfaceC0428b0 f17238p;
+    public final InterfaceC0466b0 f17733p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public final InterfaceC0428b0 f17239q;
+    public final InterfaceC0466b0 f17734q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public final InterfaceC0428b0 f17240r;
+    public final InterfaceC0466b0 f17735r;
 
     /* JADX WARN: Type inference failed for: r10v16, types: [java.lang.Object, java.util.Map] */
-    public g(s sVar, AbstractC1213p abstractC1213p) {
-        Oe.k.e(abstractC1213p, "lifecycle");
-        this.f17225a = sVar;
-        this.f17226b = abstractC1213p;
-        k kVar = new k(sVar.f22457a, new i(15), new I4.c(15, this), new c(this, 0), new c(this, 1));
-        this.f17229e = kVar;
-        this.f17230f = sVar.f22457a;
-        this.f17231g = androidx.compose.runtime.d.j(Boolean.valueOf(kVar.f35586q));
-        this.f17232h = androidx.compose.runtime.d.j((U5.d) kVar.f35580i.f13346a);
+    public g(s sVar, AbstractC1245p abstractC1245p) {
+        Qe.k.e(abstractC1245p, "lifecycle");
+        this.f17720a = sVar;
+        this.f17721b = abstractC1245p;
+        k kVar = new k(sVar.f21743a, new h(), new p281t8.b(13, this), new c(this, 0), new c(this, 1));
+        this.f17724e = kVar;
+        this.f17725f = sVar.f21743a;
+        this.f17726g = androidx.compose.runtime.d.j(Boolean.valueOf(kVar.f34642q));
+        this.f17727h = androidx.compose.runtime.d.j((U5.d) kVar.f34636i.f21168b);
         Boolean bool = Boolean.FALSE;
         androidx.compose.runtime.d.j(bool);
-        androidx.compose.runtime.d.j(kVar.f35588s);
-        androidx.compose.runtime.d.g(kVar.f35587r);
+        androidx.compose.runtime.d.j(kVar.f34644s);
+        androidx.compose.runtime.d.g(kVar.f34643r);
         androidx.compose.runtime.d.j(bool);
-        this.f17233i = androidx.compose.runtime.d.j(Boolean.valueOf(kVar.f35589t));
+        this.f17728i = androidx.compose.runtime.d.j(Boolean.valueOf(kVar.f34645t));
         androidx.compose.runtime.d.j(bool);
-        this.j = androidx.compose.runtime.d.j(kVar.f35591v);
+        this.j = androidx.compose.runtime.d.j(kVar.f34647v);
         this.k = androidx.compose.runtime.d.j(bool);
-        this.f17234l = androidx.compose.runtime.d.j(Boolean.valueOf(kVar.f35593x));
-        this.f17235m = androidx.compose.runtime.d.j(kVar.f35592w);
-        ?? r10 = kVar.f35571C;
-        LinkedHashMap linkedHashMap = new LinkedHashMap(x.R(r10.size()));
+        this.f17729l = androidx.compose.runtime.d.j(Boolean.valueOf(kVar.f34649x));
+        this.f17730m = androidx.compose.runtime.d.j(kVar.f34648w);
+        ?? r10 = kVar.f34627C;
+        LinkedHashMap linkedHashMap = new LinkedHashMap(z.D(r10.size()));
         for (Map.Entry entry : r10.entrySet()) {
             Object key = entry.getKey();
-            long j = ((p095g6.b) entry.getValue()).f36185a;
-            int i10 = p095g6.b.f36184c;
+            long j = ((p096g6.b) entry.getValue()).f36406a;
+            int i7 = p096g6.b.f36405c;
             linkedHashMap.put(key, new j((((long) ((int) (j >> 32))) << 32) | (4294967295L & ((long) ((int) (j & 4294967295L))))));
         }
-        this.f17236n = androidx.compose.runtime.d.j(linkedHashMap);
-        this.f17237o = androidx.compose.runtime.d.g(this.f17229e.f35569A);
-        this.f17238p = androidx.compose.runtime.d.j(android.support.v4.media.session.f.R(this.f17229e.f35570B));
-        this.f17239q = androidx.compose.runtime.d.j(this.f17229e.f35594y);
-        this.f17240r = androidx.compose.runtime.d.j(this.f17229e.z);
-        k kVar2 = this.f17229e;
-        AbstractC1213p abstractC1213p2 = this.f17226b;
-        C1054k c1054k = kVar2.f35584o;
-        p179m5.a.X();
-        if (Oe.k.a(kVar2.f35590u, abstractC1213p2)) {
+        this.f17731n = androidx.compose.runtime.d.j(linkedHashMap);
+        this.f17732o = androidx.compose.runtime.d.g(this.f17724e.f34625A);
+        this.f17733p = androidx.compose.runtime.d.j(p179m5.c.H(this.f17724e.f34626B));
+        this.f17734q = androidx.compose.runtime.d.j(this.f17724e.f34650y);
+        this.f17735r = androidx.compose.runtime.d.j(this.f17724e.z);
+        k kVar2 = this.f17724e;
+        AbstractC1245p abstractC1245p2 = this.f17721b;
+        C1071k c1071k = kVar2.f34640o;
+        Se.b.p();
+        if (Qe.k.a(kVar2.f34646u, abstractC1245p2)) {
             return;
         }
-        AbstractC1213p abstractC1213p3 = kVar2.f35590u;
-        if (abstractC1213p3 != null) {
-            abstractC1213p3.b(c1054k);
+        AbstractC1245p abstractC1245p3 = kVar2.f34646u;
+        if (abstractC1245p3 != null) {
+            abstractC1245p3.b(c1071k);
         }
-        kVar2.f35590u = abstractC1213p2;
-        if (kVar2.f35577f == null || abstractC1213p2 == null) {
+        kVar2.f34646u = abstractC1245p2;
+        if (kVar2.f34633f == null || abstractC1245p2 == null) {
             return;
         }
-        abstractC1213p2.a(c1054k);
+        abstractC1245p2.a(c1071k);
     }
 
-    @Override // F0.InterfaceC0467v0
+    @Override // F0.v0
     public final void a() {
         b();
     }
 
-    @Override // F0.InterfaceC0467v0
+    @Override // F0.v0
     public final void b() {
-        p159kf.d dVar;
-        int i10 = this.f17228d;
-        if (i10 <= 0) {
+        p189mf.d dVar;
+        int i7 = this.f17723d;
+        if (i7 <= 0) {
             return;
         }
-        int i11 = i10 - 1;
-        this.f17228d = i11;
-        if (i11 == 0 && (dVar = this.f17227c) != null) {
-            k kVar = this.f17229e;
+        int i10 = i7 - 1;
+        this.f17723d = i10;
+        if (i10 == 0 && (dVar = this.f17722c) != null) {
+            k kVar = this.f17724e;
             kVar.getClass();
-            p179m5.a.X();
-            p159kf.d dVar2 = kVar.f35577f;
+            Se.b.p();
+            p189mf.d dVar2 = kVar.f34633f;
             if (dVar2 != null) {
-                AbstractC1213p abstractC1213p = kVar.f35590u;
-                if (abstractC1213p != null) {
-                    abstractC1213p.b(kVar.f35584o);
+                AbstractC1245p abstractC1245p = kVar.f34646u;
+                if (abstractC1245p != null) {
+                    abstractC1245p.b(kVar.f34640o);
                 }
                 kVar.a("setCoroutineScope");
                 kVar.b("setCoroutineScope");
                 D.l(dVar2, null);
-                kVar.f35577f = null;
+                kVar.f34633f = null;
             }
             D.l(dVar, D.a("onForgotten", null));
-            this.f17227c = null;
+            this.f17722c = null;
         }
     }
 
-    @Override // F0.InterfaceC0467v0
+    @Override // F0.v0
     public final void f() {
-        int i10 = 1;
-        int i11 = this.f17228d + 1;
-        this.f17228d = i11;
-        if (i11 != 1) {
+        int i7 = 1;
+        int i10 = this.f17723d + 1;
+        this.f17723d = i10;
+        if (i10 != 1) {
             return;
         }
-        p187mf.e eVar = O.f34832a;
-        p088ff.d dVar = n.f40813a;
-        this.f17227c = D.c(dVar);
-        k kVar = this.f17229e;
+        p215of.e eVar = O.f36813a;
+        p118hf.d dVar = n.f42119a;
+        this.f17722c = D.c(dVar);
+        k kVar = this.f17724e;
         kVar.getClass();
-        p179m5.a.X();
-        if (kVar.f35577f != null) {
+        Se.b.p();
+        if (kVar.f34633f != null) {
             return;
         }
-        p159kf.d dVarC = D.c(dVar);
-        kVar.f35577f = dVarC;
-        Ce.d dVar2 = null;
-        D.F(dVarC, null, null, new p080f6.j(kVar, dVar2, 0), 3);
-        D.F(dVarC, null, null, new p080f6.j(kVar, dVar2, i10), 3);
-        D.F(dVarC, null, null, new p080f6.j(kVar, dVar2, 2), 3);
-        D.F(dVarC, null, null, new p080f6.j(kVar, dVar2, 3), 3);
-        D.F(dVarC, null, null, new p080f6.j(kVar, dVar2, 4), 3);
-        AbstractC1213p abstractC1213p = kVar.f35590u;
-        if (abstractC1213p != null) {
-            abstractC1213p.a(kVar.f35584o);
+        p189mf.d dVarC = D.c(dVar);
+        kVar.f34633f = dVarC;
+        Ee.e eVar2 = null;
+        D.F(dVarC, null, null, new p082f6.j(kVar, eVar2, 0), 3);
+        D.F(dVarC, null, null, new p082f6.j(kVar, eVar2, i7), 3);
+        D.F(dVarC, null, null, new p082f6.j(kVar, eVar2, 2), 3);
+        D.F(dVarC, null, null, new p082f6.j(kVar, eVar2, 3), 3);
+        D.F(dVarC, null, null, new p082f6.j(kVar, eVar2, 4), 3);
+        AbstractC1245p abstractC1245p = kVar.f34646u;
+        if (abstractC1245p != null) {
+            abstractC1245p.a(kVar.f34640o);
         }
-        if (kVar.f35585p != null) {
+        if (kVar.f34641p != null) {
             kVar.f("setImage");
         }
     }

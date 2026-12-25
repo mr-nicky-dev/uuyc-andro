@@ -16,15 +16,15 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.concurrent.atomic.AtomicInteger;
 import org.json.JSONObject;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class q {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     @SuppressLint({"StaticFieldLeak"})
-    private static volatile q f32226a;
+    private static volatile q f31446a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private long f998a;
@@ -57,25 +57,25 @@ public class q {
     private final AtomicInteger f1005b = new AtomicInteger(0);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final AtomicInteger f32228c = new AtomicInteger(0);
+    private final AtomicInteger f31448c = new AtomicInteger(0);
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private int f997a = -1;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private long f32227b = -1;
+    private long f31447b = -1;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final boolean f32229d = m852g();
+    private final boolean f31449d = m851g();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a {
         public static String a() {
             return "support_wifi_digest";
         }
 
         public static String b(String str) {
-            return AbstractC2594p.d("HB_dead_time_", str);
+            return AbstractC2552p.d("HB_dead_time_", str);
         }
 
         public static String c() {
@@ -111,7 +111,7 @@ public class q {
         }
 
         public static String a(String str) {
-            return AbstractC2594p.d("HB_", str);
+            return AbstractC2552p.d("HB_", str);
         }
 
         public static String b() {
@@ -121,7 +121,7 @@ public class q {
 
     private q(Context context) {
         this.f999a = context;
-        this.f1007c = com.xiaomi.push.j.m671a(context);
+        this.f1007c = com.xiaomi.push.j.m670a(context);
         this.f1006b = ba.a(context).a(ig.IntelligentHeartbeatSwitchBoolean.a(), true);
         SharedPreferences sharedPreferences = context.getSharedPreferences("hb_record", 0);
         this.f1000a = sharedPreferences;
@@ -141,7 +141,7 @@ public class q {
         if ("WIFI-ID-UNKNOWN".equals(str)) {
             String str2 = this.f1001a;
             if (str2 == null || !str2.startsWith("W-")) {
-                if (this.f32229d) {
+                if (this.f31449d) {
                     this.f1001a = "W-NETWORK_ID_WIFI_DEFAULT";
                 } else {
                     this.f1001a = null;
@@ -150,10 +150,10 @@ public class q {
         } else {
             this.f1001a = str;
         }
-        int i10 = this.f1000a.getInt(a.a(this.f1001a), -1);
+        int i7 = this.f1000a.getInt(a.a(this.f1001a), -1);
         long j = this.f1000a.getLong(a.b(this.f1001a), -1L);
         long jCurrentTimeMillis = System.currentTimeMillis();
-        if (i10 != -1) {
+        if (i7 != -1) {
             if (j == -1) {
                 this.f1000a.edit().putLong(a.b(this.f1001a), jCurrentTimeMillis + d()).apply();
             } else if (jCurrentTimeMillis > j) {
@@ -166,7 +166,7 @@ public class q {
         } else {
             this.f1003a = true;
         }
-        com.xiaomi.channel.commonutils.logger.b.m165a("[HB] network changed, netid:" + this.f1001a + ", " + this.f1003a);
+        com.xiaomi.channel.commonutils.logger.b.m164a("[HB] network changed, netid:" + this.f1001a + ", " + this.f1003a);
     }
 
     private void e() {
@@ -178,9 +178,9 @@ public class q {
 
     private void f() {
         String strG;
-        int i10 = this.f997a;
-        if (i10 != 0) {
-            strG = i10 != 1 ? null : a.h();
+        int i7 = this.f997a;
+        if (i7 != 0) {
+            strG = i7 != 1 ? null : a.h();
         } else {
             strG = a.g();
         }
@@ -195,16 +195,16 @@ public class q {
     }
 
     private void g() {
-        int i10;
+        int i7;
         String[] strArrSplit;
         String[] strArrSplit2;
-        if (m848c()) {
+        if (m847c()) {
             String string = this.f1000a.getString(a.f(), null);
             char c10 = 0;
             if (!TextUtils.isEmpty(string) && (strArrSplit = string.split("###")) != null) {
-                int i11 = 0;
-                while (i11 < strArrSplit.length) {
-                    if (!TextUtils.isEmpty(strArrSplit[i11]) && (strArrSplit2 = strArrSplit[i11].split(":::")) != null && strArrSplit2.length >= 4) {
+                int i10 = 0;
+                while (i10 < strArrSplit.length) {
+                    if (!TextUtils.isEmpty(strArrSplit[i10]) && (strArrSplit2 = strArrSplit[i10].split(":::")) != null && strArrSplit2.length >= 4) {
                         String str = strArrSplit2[c10];
                         String str2 = strArrSplit2[1];
                         String str3 = strArrSplit2[2];
@@ -217,9 +217,9 @@ public class q {
                         map.put("interval", str3);
                         map.put("timestamp", str4);
                         a("category_hb_change", null, map);
-                        com.xiaomi.channel.commonutils.logger.b.m165a("[HB] report hb changed events.");
+                        com.xiaomi.channel.commonutils.logger.b.m164a("[HB] report hb changed events.");
                     }
-                    i11++;
+                    i10++;
                     c10 = 0;
                 }
                 this.f1000a.edit().remove(a.f()).apply();
@@ -233,14 +233,14 @@ public class q {
                     map2.put("model", Build.MODEL);
                     map2.put("timestamp", String.valueOf(System.currentTimeMillis() / 1000));
                     a("category_hb_change", null, map2);
-                    com.xiaomi.channel.commonutils.logger.b.m165a("[HB] report support wifi digest events.");
+                    com.xiaomi.channel.commonutils.logger.b.m164a("[HB] report support wifi digest events.");
                     this.f1000a.edit().putLong(a.b(), jCurrentTimeMillis).apply();
                 }
             }
-            if (m850e()) {
-                int i12 = this.f1000a.getInt(a.d(), 0);
-                int i13 = this.f1000a.getInt(a.e(), 0);
-                if (i12 > 0 || i13 > 0) {
+            if (m849e()) {
+                int i11 = this.f1000a.getInt(a.d(), 0);
+                int i12 = this.f1000a.getInt(a.e(), 0);
+                if (i11 > 0 || i12 > 0) {
                     long j10 = this.f1000a.getLong(a.c(), -1L);
                     String strValueOf = String.valueOf(235000);
                     String strValueOf2 = String.valueOf(j10);
@@ -248,57 +248,57 @@ public class q {
                     try {
                         JSONObject jSONObject = new JSONObject();
                         jSONObject.put("interval", strValueOf);
-                        jSONObject.put("c_short", String.valueOf(i12));
-                        jSONObject.put("c_long", String.valueOf(i13));
-                        jSONObject.put("count", String.valueOf(i12 + i13));
+                        jSONObject.put("c_short", String.valueOf(i11));
+                        jSONObject.put("c_long", String.valueOf(i12));
+                        jSONObject.put("count", String.valueOf(i11 + i12));
                         jSONObject.put("start_time", strValueOf2);
                         jSONObject.put("end_time", strValueOf3);
                         String string2 = jSONObject.toString();
                         HashMap map3 = new HashMap();
                         map3.put("event", "long_and_short_hb_count");
                         a("category_hb_count", string2, map3);
-                        com.xiaomi.channel.commonutils.logger.b.m165a("[HB] report short/long hb count events.");
+                        com.xiaomi.channel.commonutils.logger.b.m164a("[HB] report short/long hb count events.");
                     } catch (Throwable unused) {
                     }
                 }
                 this.f1000a.edit().putInt(a.d(), 0).putInt(a.e(), 0).putLong(a.c(), System.currentTimeMillis()).apply();
             }
-            if (m851f()) {
+            if (m850f()) {
                 String strValueOf4 = String.valueOf(this.f998a);
                 String strValueOf5 = String.valueOf(System.currentTimeMillis());
-                int i14 = this.f1000a.getInt(a.g(), 0);
-                if (i14 > 0) {
+                int i13 = this.f1000a.getInt(a.g(), 0);
+                if (i13 > 0) {
                     try {
                         JSONObject jSONObject2 = new JSONObject();
                         jSONObject2.put(HiAnalyticsConstant.BI_KEY_NET_TYPE, "M");
-                        jSONObject2.put("ptc", i14);
+                        jSONObject2.put("ptc", i13);
                         jSONObject2.put("start_time", strValueOf4);
                         jSONObject2.put("end_time", strValueOf5);
                         String string3 = jSONObject2.toString();
                         HashMap map4 = new HashMap();
                         map4.put("event", "ptc_event");
                         a("category_lc_ptc", string3, map4);
-                        com.xiaomi.channel.commonutils.logger.b.m165a("[HB] report ping timeout count events of mobile network.");
+                        com.xiaomi.channel.commonutils.logger.b.m164a("[HB] report ping timeout count events of mobile network.");
                         this.f1000a.edit().putInt(a.g(), 0).apply();
                     } catch (Throwable unused2) {
-                        i10 = 0;
+                        i7 = 0;
                         this.f1000a.edit().putInt(a.g(), 0).apply();
                     }
                 }
-                i10 = 0;
-                int i15 = this.f1000a.getInt(a.h(), i10);
-                if (i15 > 0) {
+                i7 = 0;
+                int i14 = this.f1000a.getInt(a.h(), i7);
+                if (i14 > 0) {
                     try {
                         JSONObject jSONObject3 = new JSONObject();
                         jSONObject3.put(HiAnalyticsConstant.BI_KEY_NET_TYPE, "W");
-                        jSONObject3.put("ptc", i15);
+                        jSONObject3.put("ptc", i14);
                         jSONObject3.put("start_time", strValueOf4);
                         jSONObject3.put("end_time", strValueOf5);
                         String string4 = jSONObject3.toString();
                         HashMap map5 = new HashMap();
                         map5.put("event", "ptc_event");
                         a("category_lc_ptc", string4, map5);
-                        com.xiaomi.channel.commonutils.logger.b.m165a("[HB] report ping timeout count events of wifi network.");
+                        com.xiaomi.channel.commonutils.logger.b.m164a("[HB] report ping timeout count events of wifi network.");
                     } catch (Throwable unused3) {
                     }
                     this.f1000a.edit().putInt(a.h(), 0).apply();
@@ -310,19 +310,19 @@ public class q {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m854a() {
+    public void m853a() {
     }
 
     /* JADX INFO: renamed from: c, reason: collision with other method in class */
-    public void m858c() {
-        if (m849d()) {
+    public void m857c() {
+        if (m848d()) {
             this.f1004b = this.f1001a;
         }
     }
 
     /* JADX INFO: renamed from: d, reason: collision with other method in class */
-    public void m859d() {
-        if (m849d()) {
+    public void m858d() {
+        if (m848d()) {
             g();
             if (this.f1003a) {
                 this.f1002a.getAndSet(0);
@@ -331,18 +331,18 @@ public class q {
     }
 
     public static q a(Context context) {
-        if (f32226a == null) {
+        if (f31446a == null) {
             synchronized (q.class) {
                 try {
-                    if (f32226a == null) {
-                        f32226a = new q(context);
+                    if (f31446a == null) {
+                        f31446a = new q(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f32226a;
+        return f31446a;
     }
 
     private long c() {
@@ -350,7 +350,7 @@ public class q {
     }
 
     /* JADX INFO: renamed from: e, reason: collision with other method in class */
-    private boolean m850e() {
+    private boolean m849e() {
         long j = this.f1000a.getLong(a.c(), -1L);
         if (j == -1) {
             return false;
@@ -373,7 +373,7 @@ public class q {
     private void d(String str) {
         String str2;
         String string;
-        if (m848c() && !TextUtils.isEmpty(str)) {
+        if (m847c() && !TextUtils.isEmpty(str)) {
             if (str.startsWith("W-")) {
                 str2 = "W";
             } else if (!str.startsWith("M-")) {
@@ -405,13 +405,13 @@ public class q {
 
     public synchronized void a(com.xiaomi.push.bi biVar) {
         try {
-            if (m849d()) {
+            if (m848d()) {
                 String str = null;
                 if (biVar != null) {
                     if (biVar.a() == 0) {
-                        String strM285b = biVar.m285b();
-                        if (!TextUtils.isEmpty(strM285b) && !GrsBaseInfo.CountryCodeSource.UNKNOWN.equalsIgnoreCase(strM285b)) {
-                            str = "M-" + strM285b;
+                        String strM284b = biVar.m284b();
+                        if (!TextUtils.isEmpty(strM284b) && !GrsBaseInfo.CountryCodeSource.UNKNOWN.equalsIgnoreCase(strM284b)) {
+                            str = "M-" + strM284b;
                         }
                         b(str);
                         this.f997a = 0;
@@ -433,12 +433,12 @@ public class q {
     }
 
     /* JADX INFO: renamed from: c, reason: collision with other method in class */
-    private boolean m848c() {
-        return m849d() && ba.a(this.f999a).a(ig.IntelligentHeartbeatDataCollectSwitchBoolean.a(), true) && com.xiaomi.push.m.China.name().equals(c.a(this.f999a).a());
+    private boolean m847c() {
+        return m848d() && ba.a(this.f999a).a(ig.IntelligentHeartbeatDataCollectSwitchBoolean.a(), true) && com.xiaomi.push.m.China.name().equals(c.a(this.f999a).a());
     }
 
     /* JADX INFO: renamed from: f, reason: collision with other method in class */
-    private boolean m851f() {
+    private boolean m850f() {
         if (this.f998a == -1) {
             return false;
         }
@@ -448,14 +448,14 @@ public class q {
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public void m857b() {
-        if (m849d()) {
+    public void m856b() {
+        if (m848d()) {
             f();
             if (this.f1003a && !TextUtils.isEmpty(this.f1001a) && this.f1001a.equals(this.f1004b)) {
                 this.f1002a.getAndIncrement();
-                com.xiaomi.channel.commonutils.logger.b.m165a("[HB] ping timeout count:" + this.f1002a);
-                if (m847a()) {
-                    com.xiaomi.channel.commonutils.logger.b.m165a("[HB] change hb interval for net:" + this.f1001a);
+                com.xiaomi.channel.commonutils.logger.b.m164a("[HB] ping timeout count:" + this.f1002a);
+                if (m846a()) {
+                    com.xiaomi.channel.commonutils.logger.b.m164a("[HB] change hb interval for net:" + this.f1001a);
                     c(this.f1001a);
                     this.f1003a = false;
                     this.f1002a.getAndSet(0);
@@ -466,12 +466,12 @@ public class q {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public synchronized void m855a(String str) {
+    public synchronized void m854a(String str) {
         try {
             if (!TextUtils.isEmpty(str)) {
                 e();
             }
-            if (m849d() && !TextUtils.isEmpty(str)) {
+            if (m848d() && !TextUtils.isEmpty(str)) {
                 b("W-" + str);
             }
         } catch (Throwable th) {
@@ -479,17 +479,17 @@ public class q {
         }
     }
 
-    public void a(int i10) {
-        this.f1000a.edit().putLong(a.j(), System.currentTimeMillis() + ((long) (i10 * 1000))).apply();
+    public void a(int i7) {
+        this.f1000a.edit().putLong(a.j(), System.currentTimeMillis() + ((long) (i7 * 1000))).apply();
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public long m856b() {
-        return this.f32227b;
+    public long m855b() {
+        return this.f31447b;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private boolean m847a() {
+    private boolean m846a() {
         return this.f1002a.get() >= Math.max(ba.a(this.f999a).a(ig.IntelligentHeartbeatNATCountInt.a(), 3), 3);
     }
 
@@ -499,7 +499,7 @@ public class q {
                 if (!ba.a(this.f999a).a(ig.IntelligentHeartbeatUseInMobileNetworkBoolean.a(), false)) {
                     return true;
                 }
-            } else if (this.f1001a.equals("W-NETWORK_ID_WIFI_DEFAULT") && !m852g()) {
+            } else if (this.f1001a.equals("W-NETWORK_ID_WIFI_DEFAULT") && !m851g()) {
                 return true;
             }
         }
@@ -507,12 +507,12 @@ public class q {
     }
 
     /* JADX INFO: renamed from: d, reason: collision with other method in class */
-    private boolean m849d() {
-        return this.f1007c && (this.f1006b || this.f32229d || ((c() > System.currentTimeMillis() ? 1 : (c() == System.currentTimeMillis() ? 0 : -1)) >= 0));
+    private boolean m848d() {
+        return this.f1007c && (this.f1006b || this.f31449d || ((c() > System.currentTimeMillis() ? 1 : (c() == System.currentTimeMillis() ? 0 : -1)) >= 0));
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public long m853a() {
+    public long m852a() {
         int iA;
         long jB = gv.b();
         if (this.f1007c && !b() && ((ba.a(this.f999a).a(ig.IntelligentHeartbeatSwitchBoolean.a(), true) || c() >= System.currentTimeMillis()) && (iA = a()) != -1)) {
@@ -521,8 +521,8 @@ public class q {
         if (!TextUtils.isEmpty(this.f1001a) && !"WIFI-ID-UNKNOWN".equals(this.f1001a) && this.f997a == 1) {
             a(jB < 300000);
         }
-        this.f32227b = jB;
-        com.xiaomi.channel.commonutils.logger.b.m165a("[HB] ping interval:" + jB);
+        this.f31447b = jB;
+        com.xiaomi.channel.commonutils.logger.b.m164a("[HB] ping interval:" + jB);
         return jB;
     }
 
@@ -545,8 +545,8 @@ public class q {
 
     private void a(boolean z) {
         String strE;
-        if (m848c()) {
-            int iIncrementAndGet = (z ? this.f1005b : this.f32228c).incrementAndGet();
+        if (m847c()) {
+            int iIncrementAndGet = (z ? this.f1005b : this.f31448c).incrementAndGet();
             com.xiaomi.channel.commonutils.logger.b.b("[HB] " + (z ? "short" : "long") + " ping interval count: " + iIncrementAndGet);
             if (iIncrementAndGet >= 5) {
                 if (z) {
@@ -554,13 +554,13 @@ public class q {
                 } else {
                     strE = a.e();
                 }
-                int i10 = this.f1000a.getInt(strE, 0) + iIncrementAndGet;
-                this.f1000a.edit().putInt(strE, i10).apply();
-                com.xiaomi.channel.commonutils.logger.b.m165a("[HB] accumulate " + (z ? "short" : "long") + " hb count(" + i10 + ") and write to file. ");
+                int i7 = this.f1000a.getInt(strE, 0) + iIncrementAndGet;
+                this.f1000a.edit().putInt(strE, i7).apply();
+                com.xiaomi.channel.commonutils.logger.b.m164a("[HB] accumulate " + (z ? "short" : "long") + " hb count(" + i7 + ") and write to file. ");
                 if (z) {
                     this.f1005b.set(0);
                 } else {
-                    this.f32228c.set(0);
+                    this.f31448c.set(0);
                 }
             }
         }
@@ -582,11 +582,11 @@ public class q {
         if (map == null) {
             map = new HashMap<>();
         }
-        v vVarM871a = w.m871a(this.f999a);
-        if (vVarM871a == null || TextUtils.isEmpty(vVarM871a.f1021a)) {
+        v vVarM870a = w.m870a(this.f999a);
+        if (vVarM870a == null || TextUtils.isEmpty(vVarM870a.f1021a)) {
             str3 = null;
         } else {
-            String[] strArrSplit = vVarM871a.f1021a.split("@");
+            String[] strArrSplit = vVarM870a.f1021a.split("@");
             if (strArrSplit.length > 0) {
                 str3 = strArrSplit[0];
             } else {
@@ -607,7 +607,7 @@ public class q {
     }
 
     /* JADX INFO: renamed from: g, reason: collision with other method in class */
-    private boolean m852g() {
+    private boolean m851g() {
         return ba.a(this.f999a).a(ig.IntelligentHeartbeatForUnsupportWifiDigestBoolean.a(), true);
     }
 }

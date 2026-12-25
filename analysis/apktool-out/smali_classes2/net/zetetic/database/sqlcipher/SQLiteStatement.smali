@@ -1,13 +1,13 @@
 .class public final Lnet/zetetic/database/sqlcipher/SQLiteStatement;
 .super Lnet/zetetic/database/sqlcipher/SQLiteProgram;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ln3/g;
 
 
 # virtual methods
-.method public final i0()J
+.method public final h0()J
     .locals 5
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 5
     .line 6
-    invoke-virtual {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->C()Lnet/zetetic/database/sqlcipher/SQLiteSession;
+    invoke-virtual {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->K()Lnet/zetetic/database/sqlcipher/SQLiteSession;
 
     .line 7
     .line 8
@@ -50,7 +50,7 @@
     .line 19
     .line 20
     .line 21
-    invoke-static {v4}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->y(Z)I
+    invoke-static {v4}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->J(Z)I
 
     .line 22
     .line 23
@@ -180,7 +180,7 @@
 
     .line 5
     .line 6
-    invoke-virtual {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->C()Lnet/zetetic/database/sqlcipher/SQLiteSession;
+    invoke-virtual {v0}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->K()Lnet/zetetic/database/sqlcipher/SQLiteSession;
 
     .line 7
     .line 8
@@ -209,7 +209,7 @@
     .line 19
     .line 20
     .line 21
-    invoke-static {v4}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->y(Z)I
+    invoke-static {v4}, Lnet/zetetic/database/sqlcipher/SQLiteDatabase;->J(Z)I
 
     .line 22
     .line 23

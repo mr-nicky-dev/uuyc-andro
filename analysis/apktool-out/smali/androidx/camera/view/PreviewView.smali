@@ -1,6 +1,6 @@
 .class public final Landroidx/camera/view/PreviewView;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -28,9 +28,9 @@
 
 .field public final j:LR/f;
 
-.field public final k:LB9/y1;
+.field public final k:LC9/s1;
 
-.field public final l:LI4/d;
+.field public final l:Lbg/i;
 
 
 # direct methods
@@ -147,40 +147,40 @@
 
     .line 55
     .line 56
-    new-instance v1, LB9/y1;
+    new-instance v1, LC9/s1;
 
     .line 57
     .line 58
     const/4 v2, 0x1
 
     .line 59
-    invoke-direct {v1, v2, p0}, LB9/y1;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p0}, LC9/s1;-><init>(ILjava/lang/Object;)V
 
     .line 60
     .line 61
     .line 62
-    iput-object v1, p0, Landroidx/camera/view/PreviewView;->k:LB9/y1;
+    iput-object v1, p0, Landroidx/camera/view/PreviewView;->k:LC9/s1;
 
     .line 63
     .line 64
-    new-instance v1, LI4/d;
+    new-instance v1, Lbg/i;
 
     .line 65
     .line 66
-    const/16 v2, 0xc
+    const/16 v2, 0xb
 
     .line 67
     .line 68
-    invoke-direct {v1, v2, p0}, LI4/d;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p0}, Lbg/i;-><init>(ILjava/lang/Object;)V
 
     .line 69
     .line 70
     .line 71
-    iput-object v1, p0, Landroidx/camera/view/PreviewView;->l:LI4/d;
+    iput-object v1, p0, Landroidx/camera/view/PreviewView;->l:Lbg/i;
 
     .line 72
     .line 73
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 74
     .line 75
@@ -211,7 +211,7 @@
     move-object v2, p1
 
     .line 88
-    invoke-static/range {v1 .. v6}, Lv2/Q;->m(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
+    invoke-static/range {v1 .. v6}, Lv2/O;->m(Landroid/view/View;Landroid/content/Context;[ILandroid/util/AttributeSet;Landroid/content/res/TypedArray;I)V
 
     .line 89
     .line 90
@@ -320,11 +320,11 @@
     .line 138
     .line 139
     .line 140
-    new-instance p1, Lh8/h;
+    new-instance p1, LQ4/a;
 
     .line 141
     .line 142
-    new-instance v3, LB1/T;
+    new-instance v3, LB1/S;
 
     .line 143
     .line 144
@@ -332,181 +332,177 @@
 
     .line 145
     .line 146
-    invoke-direct {v3, v4}, LB1/T;-><init>(I)V
+    invoke-direct {v3, v4}, LB1/S;-><init>(I)V
 
     .line 147
     .line 148
     .line 149
-    invoke-direct {p1, v2, v3}, Lh8/h;-><init>(Landroid/content/Context;LB1/T;)V
+    const-string v3, "context"
 
     .line 150
     .line 151
-    .line 152
-    invoke-virtual {p0}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
+    invoke-static {v2, v3}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 152
     .line 153
     .line 154
+    invoke-static {v2}, Landroid/view/ViewConfiguration;->get(Landroid/content/Context;)Landroid/view/ViewConfiguration;
+
     .line 155
-    move-result-object p1
-
     .line 156
-    if-nez p1, :cond_0
-
     .line 157
+    move-result-object v3
+
     .line 158
-    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+    invoke-virtual {v3}, Landroid/view/ViewConfiguration;->getScaledTouchSlop()I
 
     .line 159
     .line 160
     .line 161
-    move-result-object p1
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     .line 162
-    const v3, 0x106000c
-
     .line 163
     .line 164
-    .line 165
-    invoke-static {p1, v3}, Landroidx/core/content/ContextCompat;->getColor(Landroid/content/Context;I)I
+    new-instance v3, Landroid/view/GestureDetector;
 
+    .line 165
     .line 166
+    new-instance v4, LS/a;
+
     .line 167
     .line 168
-    move-result p1
+    const/4 v5, 0x0
 
     .line 169
-    invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundColor(I)V
+    invoke-direct {v4, v5, p1}, LS/a;-><init>(ILjava/lang/Object;)V
 
     .line 170
     .line 171
     .line 172
-    :cond_0
-    new-instance p1, Landroidx/camera/view/ScreenFlashView;
+    invoke-direct {v3, v2, v4}, Landroid/view/GestureDetector;-><init>(Landroid/content/Context;Landroid/view/GestureDetector$OnGestureListener;)V
 
     .line 173
     .line 174
-    const/4 v3, 0x0
-
     .line 175
-    invoke-direct {p1, v2, v3, v0, v0}, Landroid/view/View;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+    invoke-virtual {p0}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
 
     .line 176
     .line 177
     .line 178
-    const/4 v0, -0x1
+    move-result-object p1
 
     .line 179
-    invoke-virtual {p1, v0}, Landroid/view/View;->setBackgroundColor(I)V
+    if-nez p1, :cond_0
 
     .line 180
     .line 181
+    invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
+
     .line 182
-    const/4 v2, 0x0
-
     .line 183
-    invoke-virtual {p1, v2}, Landroid/view/View;->setAlpha(F)V
-
     .line 184
-    .line 185
-    .line 186
-    const v2, 0x7f7fffff    # Float.MAX_VALUE
+    move-result-object p1
 
+    .line 185
+    const v3, 0x106000c
+
+    .line 186
     .line 187
     .line 188
-    .line 189
-    invoke-virtual {p1, v2}, Landroid/view/View;->setElevation(F)V
+    invoke-static {p1, v3}, Landroidx/core/content/ContextCompat;->getColor(Landroid/content/Context;I)I
 
+    .line 189
     .line 190
     .line 191
+    move-result p1
+
     .line 192
-    iput-object p1, v1, Landroidx/camera/view/PreviewView;->c:Landroidx/camera/view/ScreenFlashView;
+    invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundColor(I)V
 
     .line 193
     .line 194
-    new-instance v2, Landroid/widget/LinearLayout$LayoutParams;
-
     .line 195
+    :cond_0
+    new-instance p1, Landroidx/camera/view/ScreenFlashView;
+
     .line 196
-    invoke-direct {v2, v0, v0}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
-
     .line 197
-    .line 198
-    .line 199
-    invoke-virtual {p1, v2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+    const/4 v3, 0x0
 
+    .line 198
+    invoke-direct {p1, v2, v3, v0, v0}, Landroid/view/View;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;II)V
+
+    .line 199
     .line 200
     .line 201
+    const/4 v0, -0x1
+
     .line 202
-    return-void
+    invoke-virtual {p1, v0}, Landroid/view/View;->setBackgroundColor(I)V
 
     .line 203
-    :catchall_0
-    move-exception v0
-
     .line 204
-    move-object p1, v0
-
     .line 205
-    goto :goto_2
+    const/4 v2, 0x0
 
     .line 206
-    :cond_1
-    add-int/lit8 v6, v6, 0x1
+    invoke-virtual {p1, v2}, Landroid/view/View;->setAlpha(F)V
 
     .line 207
     .line 208
-    goto :goto_1
-
     .line 209
-    :cond_2
-    :try_start_1
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    const v2, 0x7f7fffff    # Float.MAX_VALUE
 
     .line 210
     .line 211
-    new-instance v2, Ljava/lang/StringBuilder;
-
     .line 212
-    .line 213
-    const-string v3, "Unknown implementation mode id "
+    invoke-virtual {p1, v2}, Landroid/view/View;->setElevation(F)V
 
+    .line 213
     .line 214
     .line 215
-    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    iput-object p1, v1, Landroidx/camera/view/PreviewView;->c:Landroidx/camera/view/ScreenFlashView;
 
     .line 216
     .line 217
-    .line 218
-    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+    new-instance v2, Landroid/widget/LinearLayout$LayoutParams;
 
+    .line 218
     .line 219
+    invoke-direct {v2, v0, v0}, Landroid/widget/LinearLayout$LayoutParams;-><init>(II)V
+
     .line 220
     .line 221
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
     .line 222
+    invoke-virtual {p1, v2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
+
     .line 223
     .line 224
-    move-result-object p1
-
     .line 225
-    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    return-void
 
     .line 226
+    :catchall_0
+    move-exception v0
+
     .line 227
+    move-object p1, v0
+
     .line 228
-    throw v0
+    goto :goto_2
 
     .line 229
-    :cond_3
+    :cond_1
     add-int/lit8 v6, v6, 0x1
 
     .line 230
     .line 231
-    goto :goto_0
+    goto :goto_1
 
     .line 232
-    :cond_4
+    :cond_2
+    :try_start_1
     new-instance v0, Ljava/lang/IllegalArgumentException;
 
     .line 233
@@ -515,7 +511,7 @@
 
     .line 235
     .line 236
-    const-string v3, "Unknown scale type id "
+    const-string v3, "Unknown implementation mode id "
 
     .line 237
     .line 238
@@ -543,24 +539,72 @@
     .line 250
     .line 251
     throw v0
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     .line 252
-    :goto_2
-    invoke-virtual {v5}, Landroid/content/res/TypedArray;->recycle()V
+    :cond_3
+    add-int/lit8 v6, v6, 0x1
 
     .line 253
     .line 254
+    goto/16 :goto_0
+
     .line 255
+    .line 256
+    :cond_4
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    .line 257
+    .line 258
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 259
+    .line 260
+    const-string v3, "Unknown scale type id "
+
+    .line 261
+    .line 262
+    invoke-direct {v2, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 263
+    .line 264
+    .line 265
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 266
+    .line 267
+    .line 268
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 269
+    .line 270
+    .line 271
+    move-result-object p1
+
+    .line 272
+    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 273
+    .line 274
+    .line 275
+    throw v0
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 276
+    :goto_2
+    invoke-virtual {v5}, Landroid/content/res/TypedArray;->recycle()V
+
+    .line 277
+    .line 278
+    .line 279
     throw p1
 .end method
 
-.method public static b(LB/t0;LR/g;)Z
+.method public static b(LB/s0;LR/g;)Z
     .locals 4
 
     .line 1
-    iget-object p0, p0, LB/t0;->d:LD/y;
+    iget-object p0, p0, LB/s0;->d:LD/y;
 
     .line 2
     .line 3
@@ -600,7 +644,7 @@
 
     .line 20
     .line 21
-    invoke-virtual {v1, v0}, LD/l0;->d(Ljava/lang/Class;)LD/i0;
+    invoke-virtual {v1, v0}, LD/l0;->c(Ljava/lang/Class;)LD/i0;
 
     .line 22
     .line 23
@@ -626,7 +670,7 @@
 
     .line 32
     .line 33
-    invoke-virtual {v3, v0}, LD/l0;->d(Ljava/lang/Class;)LD/i0;
+    invoke-virtual {v3, v0}, LD/l0;->c(Ljava/lang/Class;)LD/i0;
 
     .line 34
     .line 35
@@ -783,7 +827,7 @@
     return-object v0
 .end method
 
-.method private getScreenFlashInternal()LB/S;
+.method private getScreenFlashInternal()LB/Q;
     .locals 1
 
     .line 1
@@ -791,7 +835,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroidx/camera/view/ScreenFlashView;->getScreenFlash()LB/S;
+    invoke-virtual {v0}, Landroidx/camera/view/ScreenFlashView;->getScreenFlash()LB/Q;
 
     .line 4
     .line 5
@@ -923,7 +967,7 @@
     return v0
 .end method
 
-.method private setScreenFlashUiInfo(LB/S;)V
+.method private setScreenFlashUiInfo(LB/Q;)V
     .locals 1
 
     .line 1
@@ -935,7 +979,7 @@
 
     .line 4
     .line 5
-    invoke-static {p1, v0}, LY4/b;->n(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Landroidx/leanback/widget/f0;->n(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 6
     .line 7
@@ -949,7 +993,7 @@
     .locals 5
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
@@ -1092,7 +1136,7 @@
     .line 70
     .line 71
     .line 72
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 73
     .line 74
@@ -1180,7 +1224,7 @@
     .locals 8
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
@@ -1439,7 +1483,7 @@
     .locals 1
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
@@ -1454,7 +1498,7 @@
     .locals 1
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
@@ -1466,11 +1510,11 @@
     return-object v0
 .end method
 
-.method public getMeteringPointFactory()LB/d0;
+.method public getMeteringPointFactory()LB/c0;
     .locals 1
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
@@ -1490,7 +1534,7 @@
 
     .line 2
     .line 3
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 4
     .line 5
@@ -1663,7 +1707,7 @@
 
     .line 86
     .line 87
-    invoke-static {v3, v1}, LY4/b;->L(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, v1}, Landroidx/leanback/widget/f0;->T(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 88
     .line 89
@@ -1713,7 +1757,7 @@
 
     .line 110
     .line 111
-    invoke-static {v3, v0}, LY4/b;->n(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, v0}, Landroidx/leanback/widget/f0;->n(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 112
     .line 113
@@ -1742,7 +1786,7 @@
     .locals 1
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
@@ -1758,11 +1802,11 @@
     return-object v0
 .end method
 
-.method public getScreenFlash()LB/S;
+.method public getScreenFlash()LB/Q;
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Landroidx/camera/view/PreviewView;->getScreenFlashInternal()LB/S;
+    invoke-direct {p0}, Landroidx/camera/view/PreviewView;->getScreenFlashInternal()LB/Q;
 
     .line 2
     .line 3
@@ -1777,7 +1821,7 @@
     .locals 5
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
@@ -1897,27 +1941,27 @@
     return-object v1
 .end method
 
-.method public getSurfaceProvider()LB/g0;
+.method public getSurfaceProvider()LB/f0;
     .locals 1
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Landroidx/camera/view/PreviewView;->l:LI4/d;
+    iget-object v0, p0, Landroidx/camera/view/PreviewView;->l:Lbg/i;
 
     .line 5
     .line 6
     return-object v0
 .end method
 
-.method public getViewPort()LB/w0;
+.method public getViewPort()LB/v0;
     .locals 3
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
@@ -1954,7 +1998,7 @@
     .line 17
     .line 18
     .line 19
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 20
     .line 21
@@ -2022,7 +2066,7 @@
     .line 52
     .line 53
     .line 54
-    new-instance v0, LB/w0;
+    new-instance v0, LB/v0;
 
     .line 55
     .line 56
@@ -2091,7 +2135,7 @@
     .line 24
     .line 25
     :goto_0
-    iget-object v0, p0, Landroidx/camera/view/PreviewView;->k:LB9/y1;
+    iget-object v0, p0, Landroidx/camera/view/PreviewView;->k:LC9/s1;
 
     .line 26
     .line 27
@@ -2114,12 +2158,12 @@
     .line 36
     .line 37
     :cond_1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 38
     .line 39
     .line 40
-    invoke-virtual {p0}, Landroidx/camera/view/PreviewView;->getViewPort()LB/w0;
+    invoke-virtual {p0}, Landroidx/camera/view/PreviewView;->getViewPort()LB/v0;
 
     .line 41
     .line 42
@@ -2136,7 +2180,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Landroidx/camera/view/PreviewView;->k:LB9/y1;
+    iget-object v0, p0, Landroidx/camera/view/PreviewView;->k:LC9/s1;
 
     .line 5
     .line 6
@@ -2191,22 +2235,22 @@
     .locals 0
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
     .line 4
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 5
     .line 6
     .line 7
-    invoke-virtual {p0}, Landroidx/camera/view/PreviewView;->getViewPort()LB/w0;
+    invoke-virtual {p0}, Landroidx/camera/view/PreviewView;->getViewPort()LB/v0;
 
     .line 8
     .line 9
     .line 10
-    invoke-direct {p0}, Landroidx/camera/view/PreviewView;->getScreenFlashInternal()LB/S;
+    invoke-direct {p0}, Landroidx/camera/view/PreviewView;->getScreenFlashInternal()LB/Q;
 
     .line 11
     .line 12
@@ -2214,7 +2258,7 @@
     move-result-object p1
 
     .line 14
-    invoke-direct {p0, p1}, Landroidx/camera/view/PreviewView;->setScreenFlashUiInfo(LB/S;)V
+    invoke-direct {p0, p1}, Landroidx/camera/view/PreviewView;->setScreenFlashUiInfo(LB/Q;)V
 
     .line 15
     .line 16
@@ -2226,7 +2270,7 @@
     .locals 0
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
@@ -2242,7 +2286,7 @@
     .locals 1
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
@@ -2260,12 +2304,12 @@
     .line 9
     .line 10
     .line 11
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 12
     .line 13
     .line 14
-    invoke-virtual {p0}, Landroidx/camera/view/PreviewView;->getViewPort()LB/w0;
+    invoke-virtual {p0}, Landroidx/camera/view/PreviewView;->getViewPort()LB/v0;
 
     .line 15
     .line 16
@@ -2293,7 +2337,7 @@
     .locals 1
 
     .line 1
-    invoke-static {}, Landroidx/leanback/widget/f0;->f()V
+    invoke-static {}, Lw7/c;->i()V
 
     .line 2
     .line 3
@@ -2307,7 +2351,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-direct {p0}, Landroidx/camera/view/PreviewView;->getScreenFlashInternal()LB/S;
+    invoke-direct {p0}, Landroidx/camera/view/PreviewView;->getScreenFlashInternal()LB/Q;
 
     .line 10
     .line 11
@@ -2315,7 +2359,7 @@
     move-result-object p1
 
     .line 13
-    invoke-direct {p0, p1}, Landroidx/camera/view/PreviewView;->setScreenFlashUiInfo(LB/S;)V
+    invoke-direct {p0, p1}, Landroidx/camera/view/PreviewView;->setScreenFlashUiInfo(LB/Q;)V
 
     .line 14
     .line 15

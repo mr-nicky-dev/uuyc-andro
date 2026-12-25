@@ -12,7 +12,7 @@ import java.util.Set;
 import java.util.concurrent.TimeUnit;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface ISensorsDataAPI extends IUserIdentityAPI, SAAdvertAPIProtocol, AutoTrackProtocol, SAExposureAPIProtocol {
     void addHeatMapActivities(List<Class<?>> list);
@@ -145,11 +145,11 @@ public interface ISensorsDataAPI extends IUserIdentityAPI, SAAdvertAPIProtocol, 
 
     void setCookie(String str, boolean z);
 
-    void setFlushBulkSize(int i10);
+    void setFlushBulkSize(int i7);
 
-    void setFlushInterval(int i10);
+    void setFlushInterval(int i7);
 
-    void setFlushNetworkPolicy(int i10);
+    void setFlushNetworkPolicy(int i7);
 
     void setGPSLocation(double d9, double d10);
 
@@ -161,7 +161,7 @@ public interface ISensorsDataAPI extends IUserIdentityAPI, SAAdvertAPIProtocol, 
 
     void setServerUrl(String str, boolean z);
 
-    void setSessionIntervalTime(int i10);
+    void setSessionIntervalTime(int i7);
 
     void setTrackEventCallBack(SensorsDataTrackEventCallBack sensorsDataTrackEventCallBack);
 

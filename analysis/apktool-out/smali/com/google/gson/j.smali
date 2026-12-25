@@ -1,6 +1,6 @@
 .class public final Lcom/google/gson/j;
 .super Lcom/google/gson/y;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -51,7 +51,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p1}, Ld7/a;->n0()I
+    invoke-virtual {p1}, Ld7/a;->o0()I
 
     .line 7
     .line 8
@@ -67,7 +67,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {p1}, Ld7/a;->f0()V
+    invoke-virtual {p1}, Ld7/a;->k0()V
 
     .line 15
     .line 16
@@ -148,7 +148,7 @@
     .line 50
     .line 51
     :goto_1
-    invoke-virtual {p1}, Ld7/a;->y()Z
+    invoke-virtual {p1}, Ld7/a;->K()Z
 
     .line 52
     .line 53
@@ -201,7 +201,7 @@
 
     .line 77
     :cond_2
-    invoke-virtual {p1}, Ld7/a;->k()V
+    invoke-virtual {p1}, Ld7/a;->x()V
 
     .line 78
     .line 79

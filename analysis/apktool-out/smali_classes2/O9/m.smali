@@ -1,279 +1,359 @@
 .class public final LO9/m;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Landroid/widget/SeekBar$OnSeekBarChangeListener;
-
-
-# instance fields
-.field public final synthetic a:Lhf/Z;
-
-.field public final synthetic b:Lhf/Z;
-
-.field public final synthetic c:Lhf/Z;
-
-.field public final synthetic d:LO9/y;
-
-.field public final synthetic e:Lhf/I;
-
-
-# direct methods
-.method public constructor <init>(Lhf/Z;Lhf/Z;Lhf/Z;LO9/y;Lhf/I;)V
-    .locals 0
-
-    .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 2
-    .line 3
-    .line 4
-    iput-object p1, p0, LO9/m;->a:Lhf/Z;
-
-    .line 5
-    .line 6
-    iput-object p2, p0, LO9/m;->b:Lhf/Z;
-
-    .line 7
-    .line 8
-    iput-object p3, p0, LO9/m;->c:Lhf/Z;
-
-    .line 9
-    .line 10
-    iput-object p4, p0, LO9/m;->d:LO9/y;
-
-    .line 11
-    .line 12
-    iput-object p5, p0, LO9/m;->e:Lhf/I;
-
-    .line 13
-    .line 14
-    return-void
-.end method
+.implements LZ0/M;
 
 
 # virtual methods
-.method public final onProgressChanged(Landroid/widget/SeekBar;IZ)V
-    .locals 0
+.method public final a(JLN1/m;LN1/c;)LZ0/I;
+    .locals 17
 
     .line 1
-    if-nez p3, :cond_0
+    move-object/from16 v0, p4
 
     .line 2
     .line 3
-    return-void
+    const-string v1, "layoutDirection"
 
     .line 4
-    :cond_0
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 5
+    move-object/from16 v2, p3
+
     .line 6
     .line 7
-    move-result-object p1
+    invoke-static {v2, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 8
-    const/4 p2, 0x0
-
     .line 9
-    iget-object p3, p0, LO9/m;->a:Lhf/Z;
-
     .line 10
-    .line 11
-    invoke-virtual {p3, p2, p1}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
+    const-string v1, "density"
 
+    .line 11
     .line 12
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 13
     .line 14
-    iget-object p1, p0, LO9/m;->c:Lhf/Z;
-
     .line 15
-    .line 16
-    iget-object p2, p0, LO9/m;->d:LO9/y;
-
-    .line 17
-    .line 18
-    iget-object p3, p0, LO9/m;->b:Lhf/Z;
-
-    .line 19
-    .line 20
-    invoke-static {p3, p1, p2}, LO9/y;->j(Lhf/Z;Lhf/Z;LO9/y;)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-void
-.end method
-
-.method public final onStartTrackingTouch(Landroid/widget/SeekBar;)V
-    .locals 2
-
-    .line 1
-    iget-object p1, p0, LO9/m;->c:Lhf/Z;
-
-    .line 2
-    .line 3
-    iget-object v0, p0, LO9/m;->d:LO9/y;
-
-    .line 4
-    .line 5
-    iget-object v1, p0, LO9/m;->b:Lhf/Z;
-
-    .line 6
-    .line 7
-    invoke-static {v1, p1, v0}, LO9/y;->j(Lhf/Z;Lhf/Z;LO9/y;)V
-
-    .line 8
-    .line 9
-    .line 10
-    return-void
-.end method
-
-.method public final onStopTrackingTouch(Landroid/widget/SeekBar;)V
-    .locals 4
-
-    .line 1
-    iget-object v0, p0, LO9/m;->d:LO9/y;
-
-    .line 2
-    .line 3
-    iget-object v1, v0, LO9/y;->b:LX9/Z;
-
-    .line 4
-    .line 5
-    invoke-virtual {v1}, LX9/Z;->j0()LN8/d;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v1
-
-    .line 9
-    sget-object v2, LN8/d;->f:LN8/d;
-
-    .line 10
-    .line 11
-    if-ne v1, v2, :cond_0
-
-    .line 12
-    .line 13
-    iget-object v1, v0, LO9/y;->i:LD9/x1;
-
-    .line 14
-    .line 15
-    if-eqz v1, :cond_0
+    const/4 v1, 0x3
 
     .line 16
+    int-to-float v1, v1
+
     .line 17
-    iget-object v2, p0, LO9/m;->e:Lhf/I;
+    invoke-interface {v0, v1}, LN1/c;->g0(F)F
 
     .line 18
     .line 19
-    iget-object v2, v2, Lhf/I;->a:Lhf/X;
-
     .line 20
+    move-result v3
+
     .line 21
-    invoke-interface {v2}, Lhf/X;->getValue()Ljava/lang/Object;
+    const/4 v1, 0x4
 
     .line 22
+    int-to-float v1, v1
+
     .line 23
+    invoke-interface {v0, v1}, LN1/c;->g0(F)F
+
     .line 24
-    move-result-object v2
-
     .line 25
-    check-cast v2, Ljava/lang/Number;
-
     .line 26
+    move-result v1
+
     .line 27
-    invoke-virtual {v2}, Ljava/lang/Number;->intValue()I
+    const/16 v2, 0xa
 
     .line 28
     .line 29
+    int-to-float v2, v2
+
     .line 30
-    move-result v2
+    invoke-interface {v0, v2}, LN1/c;->g0(F)F
 
     .line 31
-    const v3, 0xf4240
-
     .line 32
     .line 33
+    move-result v0
+
     .line 34
-    mul-int/2addr v2, v3
+    invoke-static {}, LZ0/k;->a()LZ0/h;
 
     .line 35
-    invoke-static {v2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 36
     .line 37
+    move-result-object v9
+
     .line 38
-    move-result-object v2
+    const/4 v2, 0x0
 
     .line 39
-    invoke-virtual {v1, v2}, LD9/x1;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v9, v2, v2}, LZ0/h;->d(FF)V
 
     .line 40
     .line 41
     .line 42
-    :cond_0
-    iget-object v0, v0, LO9/y;->a:LO8/d;
+    const/16 v4, 0x20
 
     .line 43
     .line 44
-    iget-object v0, v0, LO8/d;->h:Ljava/lang/Object;
+    shr-long v4, p1, v4
 
     .line 45
     .line 46
-    check-cast v0, Lcom/remote/widget/view/TextTabLayout;
+    long-to-int v4, v4
 
     .line 47
-    .line 48
-    invoke-virtual {v0}, Lcom/remote/widget/view/TextTabLayout;->b()V
+    invoke-static {v4}, Ljava/lang/Float;->intBitsToFloat(I)F
 
+    .line 48
     .line 49
     .line 50
+    move-result v5
+
     .line 51
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    invoke-virtual {v9, v5, v2}, LZ0/h;->c(FF)V
 
     .line 52
     .line 53
     .line 54
-    move-result-wide v0
+    invoke-static {v4}, Ljava/lang/Float;->intBitsToFloat(I)F
 
     .line 55
-    const/16 v2, 0x1f4
-
     .line 56
     .line 57
-    int-to-long v2, v2
+    move-result v2
 
     .line 58
-    add-long/2addr v0, v2
+    const v5, 0x3f19999a    # 0.6f
 
     .line 59
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
     .line 60
     .line 61
+    mul-float/2addr v5, v3
+
     .line 62
-    move-result-object v0
+    sub-float v11, v2, v5
 
     .line 63
-    const/4 v1, 0x0
-
     .line 64
-    iget-object v2, p0, LO9/m;->b:Lhf/Z;
+    invoke-static {v4}, Ljava/lang/Float;->intBitsToFloat(I)F
 
     .line 65
     .line 66
-    invoke-virtual {v2, v1, v0}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
-
     .line 67
-    .line 68
-    .line 69
-    invoke-static {p1}, Lcom/sensorsdata/analytics/android/autotrack/aop/SensorsDataAutoTrackHelper;->trackViewOnClick(Landroid/view/View;)V
+    move-result v2
 
+    .line 68
+    sub-float v13, v2, v3
+
+    .line 69
     .line 70
+    const/high16 v2, 0x3f000000    # 0.5f
+
     .line 71
     .line 72
-    return-void
+    mul-float v14, v3, v2
+
+    .line 73
+    .line 74
+    invoke-static {v4}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 75
+    .line 76
+    .line 77
+    move-result v2
+
+    .line 78
+    sub-float v15, v2, v3
+
+    .line 79
+    .line 80
+    add-float v16, v3, v1
+
+    .line 81
+    .line 82
+    iget-object v2, v9, LZ0/h;->a:Landroid/graphics/Path;
+
+    .line 83
+    .line 84
+    const/4 v12, 0x0
+
+    .line 85
+    move-object v10, v2
+
+    .line 86
+    invoke-virtual/range {v10 .. v16}, Landroid/graphics/Path;->cubicTo(FFFFFF)V
+
+    .line 87
+    .line 88
+    .line 89
+    move/from16 v1, v16
+
+    .line 90
+    .line 91
+    invoke-static {v4}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 92
+    .line 93
+    .line 94
+    move-result v6
+
+    .line 95
+    sub-float/2addr v6, v3
+
+    .line 96
+    const-wide v7, 0xffffffffL
+
+    .line 97
+    .line 98
+    .line 99
+    .line 100
+    .line 101
+    and-long v7, p1, v7
+
+    .line 102
+    .line 103
+    long-to-int v7, v7
+
+    .line 104
+    invoke-static {v7}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 105
+    .line 106
+    .line 107
+    move-result v8
+
+    .line 108
+    sub-float/2addr v8, v0
+
+    .line 109
+    invoke-virtual {v9, v6, v8}, LZ0/h;->c(FF)V
+
+    .line 110
+    .line 111
+    .line 112
+    invoke-static {v4}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 113
+    .line 114
+    .line 115
+    move-result v6
+
+    .line 116
+    sub-float/2addr v6, v3
+
+    .line 117
+    invoke-static {v7}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 118
+    .line 119
+    .line 120
+    move-result v8
+
+    .line 121
+    invoke-static {v4}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 122
+    .line 123
+    .line 124
+    move-result v4
+
+    .line 125
+    sub-float/2addr v4, v3
+
+    .line 126
+    sub-float/2addr v4, v0
+
+    .line 127
+    invoke-static {v7}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 128
+    .line 129
+    .line 130
+    move-result v10
+
+    .line 131
+    invoke-virtual {v2, v6, v8, v4, v10}, Landroid/graphics/Path;->quadTo(FFFF)V
+
+    .line 132
+    .line 133
+    .line 134
+    invoke-static {v7}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 135
+    .line 136
+    .line 137
+    move-result v4
+
+    .line 138
+    invoke-virtual {v9, v0, v4}, LZ0/h;->c(FF)V
+
+    .line 139
+    .line 140
+    .line 141
+    invoke-static {v7}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 142
+    .line 143
+    .line 144
+    move-result v4
+
+    .line 145
+    invoke-static {v7}, Ljava/lang/Float;->intBitsToFloat(I)F
+
+    .line 146
+    .line 147
+    .line 148
+    move-result v6
+
+    .line 149
+    sub-float/2addr v6, v0
+
+    .line 150
+    invoke-virtual {v2, v3, v4, v3, v6}, Landroid/graphics/Path;->quadTo(FFFF)V
+
+    .line 151
+    .line 152
+    .line 153
+    invoke-virtual {v9, v3, v1}, LZ0/h;->c(FF)V
+
+    .line 154
+    .line 155
+    .line 156
+    const/4 v7, 0x0
+
+    .line 157
+    const/4 v8, 0x0
+
+    .line 158
+    const/4 v6, 0x0
+
+    .line 159
+    move v4, v14
+
+    .line 160
+    invoke-virtual/range {v2 .. v8}, Landroid/graphics/Path;->cubicTo(FFFFFF)V
+
+    .line 161
+    .line 162
+    .line 163
+    invoke-virtual {v2}, Landroid/graphics/Path;->close()V
+
+    .line 164
+    .line 165
+    .line 166
+    new-instance v0, LZ0/B;
+
+    .line 167
+    .line 168
+    invoke-direct {v0, v9}, LZ0/B;-><init>(LZ0/F;)V
+
+    .line 169
+    .line 170
+    .line 171
+    return-object v0
 .end method

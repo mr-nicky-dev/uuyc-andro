@@ -1,31 +1,31 @@
 package androidx.compose.foundation.layout;
 
-import Oe.k;
+import Qe.k;
 import S0.o;
-import p117i0.C2000j;
-import p236q1.AbstractC2278a0;
+import p120i0.C2003j;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class BoxChildDataElement extends AbstractC2278a0 {
+final class BoxChildDataElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final S0.d f18278b;
+    public final S0.d f18817b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final boolean f18279c;
+    public final boolean f18818c;
 
     public BoxChildDataElement(S0.d dVar, boolean z) {
-        this.f18278b = dVar;
-        this.f18279c = z;
+        this.f18817b = dVar;
+        this.f18818c = z;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        C2000j c2000j = new C2000j();
-        c2000j.f37335o = this.f18278b;
-        c2000j.f37336p = this.f18279c;
-        return c2000j;
+        C2003j c2003j = new C2003j();
+        c2003j.f37619o = this.f18817b;
+        c2003j.f37620p = this.f18818c;
+        return c2003j;
     }
 
     public final boolean equals(Object obj) {
@@ -33,17 +33,17 @@ final class BoxChildDataElement extends AbstractC2278a0 {
             return true;
         }
         BoxChildDataElement boxChildDataElement = obj instanceof BoxChildDataElement ? (BoxChildDataElement) obj : null;
-        return boxChildDataElement != null && k.a(this.f18278b, boxChildDataElement.f18278b) && this.f18279c == boxChildDataElement.f18279c;
+        return boxChildDataElement != null && k.a(this.f18817b, boxChildDataElement.f18817b) && this.f18818c == boxChildDataElement.f18818c;
     }
 
     public final int hashCode() {
-        return Boolean.hashCode(this.f18279c) + (this.f18278b.hashCode() * 31);
+        return Boolean.hashCode(this.f18818c) + (this.f18817b.hashCode() * 31);
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        C2000j c2000j = (C2000j) oVar;
-        c2000j.f37335o = this.f18278b;
-        c2000j.f37336p = this.f18279c;
+        C2003j c2003j = (C2003j) oVar;
+        c2003j.f37619o = this.f18817b;
+        c2003j.f37620p = this.f18818c;
     }
 }

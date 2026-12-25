@@ -1,29 +1,29 @@
 package W0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c implements N1.c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public a f14809a = f.f14813a;
+    public a f14208a = f.f14212a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public p279t8.b f14810b;
+    public I4.c f14209b;
 
-    public final p279t8.b a(Ne.d dVar) {
-        p279t8.b bVar = new p279t8.b();
-        bVar.f46416a = dVar;
-        this.f14810b = bVar;
-        return bVar;
+    public final I4.c a(Pe.d dVar) {
+        I4.c cVar = new I4.c(13, false);
+        cVar.f7674b = dVar;
+        this.f14209b = cVar;
+        return cVar;
     }
 
     @Override // N1.c
     public final float c0() {
-        return this.f14809a.getDensity().c0();
+        return this.f14208a.getDensity().c0();
     }
 
     @Override // N1.c
     public final float getDensity() {
-        return this.f14809a.getDensity().getDensity();
+        return this.f14208a.getDensity().getDensity();
     }
 }

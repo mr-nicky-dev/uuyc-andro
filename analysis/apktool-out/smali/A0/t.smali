@@ -1,6 +1,6 @@
 .class public final synthetic LA0/t;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/os/CancellationSignal$OnCancelListener;
@@ -52,14 +52,14 @@
 
     .line 7
     .line 8
-    check-cast v0, Lef/z0;
+    check-cast v0, Lgf/z0;
 
     .line 9
     .line 10
     const/4 v1, 0x0
 
     .line 11
-    invoke-virtual {v0, v1}, Lef/r0;->d(Ljava/util/concurrent/CancellationException;)V
+    invoke-virtual {v0, v1}, Lgf/r0;->d(Ljava/util/concurrent/CancellationException;)V
 
     .line 12
     .line 13
@@ -72,7 +72,7 @@
 
     .line 16
     .line 17
-    check-cast v0, LC0/g0;
+    check-cast v0, LC0/m0;
 
     .line 18
     .line 19
@@ -80,7 +80,7 @@
 
     .line 20
     .line 21
-    iget-object v1, v0, LC0/g0;->d:Lr0/P;
+    iget-object v1, v0, LC0/m0;->d:Lr0/P;
 
     .line 22
     .line 23
@@ -88,7 +88,7 @@
 
     .line 24
     .line 25
-    sget-wide v2, LB1/Z;->b:J
+    sget-wide v2, LB1/Y;->b:J
 
     .line 26
     .line 27
@@ -98,7 +98,7 @@
     .line 29
     .line 30
     :cond_0
-    iget-object v0, v0, LC0/g0;->d:Lr0/P;
+    iget-object v0, v0, LC0/m0;->d:Lr0/P;
 
     .line 31
     .line 32
@@ -106,7 +106,7 @@
 
     .line 33
     .line 34
-    sget-wide v1, LB1/Z;->b:J
+    sget-wide v1, LB1/Y;->b:J
 
     .line 35
     .line 36

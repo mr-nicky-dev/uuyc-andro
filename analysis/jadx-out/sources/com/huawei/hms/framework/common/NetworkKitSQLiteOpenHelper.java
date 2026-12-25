@@ -1,12 +1,12 @@
 package com.huawei.hms.framework.common;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.database.sqlite.SQLiteDatabase;
 import android.database.sqlite.SQLiteOpenHelper;
 import java.io.File;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NetworkKitSQLiteOpenHelper extends SQLiteOpenHelper {
     private static final String DB_NAME_DYNAMIC = "networkkit_dynamic.db";
@@ -23,8 +23,8 @@ public class NetworkKitSQLiteOpenHelper extends SQLiteOpenHelper {
         }
     }
 
-    private NetworkKitSQLiteOpenHelper(Context context, String str, int i10) {
-        super(context, str, (SQLiteDatabase.CursorFactory) null, i10);
+    private NetworkKitSQLiteOpenHelper(Context context, String str, int i7) {
+        super(context, str, (SQLiteDatabase.CursorFactory) null, i7);
     }
 
     public static NetworkKitSQLiteOpenHelper getInstance() {
@@ -68,7 +68,7 @@ public class NetworkKitSQLiteOpenHelper extends SQLiteOpenHelper {
         SQLiteDatabase networkKitReadableDatabase = getNetworkKitReadableDatabase();
         if (networkKitReadableDatabase != null) {
             String strReplace = networkKitReadableDatabase.getPath().replace(dbName, str);
-            if (AbstractC0978a.z(strReplace)) {
+            if (AbstractC0945a.x(strReplace)) {
                 return SQLiteDatabase.openDatabase(strReplace, null, 0);
             }
             Logger.i(TAG, "old db is not exists");
@@ -141,10 +141,10 @@ public class NetworkKitSQLiteOpenHelper extends SQLiteOpenHelper {
     }
 
     @Override // android.database.sqlite.SQLiteOpenHelper
-    public void onDowngrade(SQLiteDatabase sQLiteDatabase, int i10, int i11) {
+    public void onDowngrade(SQLiteDatabase sQLiteDatabase, int i7, int i10) {
     }
 
     @Override // android.database.sqlite.SQLiteOpenHelper
-    public void onUpgrade(SQLiteDatabase sQLiteDatabase, int i10, int i11) {
+    public void onUpgrade(SQLiteDatabase sQLiteDatabase, int i7, int i10) {
     }
 }

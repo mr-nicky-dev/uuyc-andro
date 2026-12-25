@@ -1,6 +1,6 @@
 .class public final Lcom/google/protobuf/t0;
 .super Lcom/google/protobuf/Q1;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -857,7 +857,7 @@
 
     .line 23
     .line 24
-    invoke-static {v0, v4, v2, v3}, LZ/a;->d(IIII)I
+    invoke-static {v0, v4, v2, v3}, LZ/a;->e(IIII)I
 
     .line 25
     .line 26
@@ -896,7 +896,7 @@
     const/4 v1, 0x2
 
     .line 42
-    invoke-static {v0, v4, v1, v3}, LZ/a;->d(IIII)I
+    invoke-static {v0, v4, v1, v3}, LZ/a;->e(IIII)I
 
     .line 43
     .line 44
@@ -935,7 +935,7 @@
     const/4 v1, 0x3
 
     .line 60
-    invoke-static {v0, v4, v1, v3}, LZ/a;->d(IIII)I
+    invoke-static {v0, v4, v1, v3}, LZ/a;->e(IIII)I
 
     .line 61
     .line 62
@@ -974,7 +974,7 @@
     const/4 v1, 0x7
 
     .line 78
-    invoke-static {v0, v4, v1, v3}, LZ/a;->d(IIII)I
+    invoke-static {v0, v4, v1, v3}, LZ/a;->e(IIII)I
 
     .line 79
     .line 80
@@ -1018,7 +1018,7 @@
 
     .line 98
     .line 99
-    invoke-static {v0, v4, v1, v3}, LZ/a;->d(IIII)I
+    invoke-static {v0, v4, v1, v3}, LZ/a;->e(IIII)I
 
     .line 100
     .line 101
@@ -1364,11 +1364,11 @@
     .locals 4
 
     .line 1
-    new-instance v0, LU3/c;
+    new-instance v0, LI7/g;
 
     .line 2
     .line 3
-    invoke-direct {v0, p0}, LU3/c;-><init>(Lcom/google/protobuf/Q1;)V
+    invoke-direct {v0, p0}, LI7/g;-><init>(Lcom/google/protobuf/Q1;)V
 
     .line 4
     .line 5
@@ -1524,7 +1524,7 @@
 
     .line 77
     :cond_4
-    invoke-virtual {v0, p1}, LU3/c;->u(Lcom/google/protobuf/w;)V
+    invoke-virtual {v0, p1}, LI7/g;->A(Lcom/google/protobuf/w;)V
 
     .line 78
     .line 79

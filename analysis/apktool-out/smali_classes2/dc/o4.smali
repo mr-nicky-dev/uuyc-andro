@@ -1,0 +1,51 @@
+.class public final Ldc/o4;
+.super Lie/e;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+
+# virtual methods
+.method public final m(I)Lie/r;
+    .locals 1
+
+    .line 1
+    sget-object v0, Ldc/p4;->b:LN6/f;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 4
+    .line 5
+    .line 6
+    if-eqz p1, :cond_1
+
+    .line 7
+    .line 8
+    const/4 v0, 0x1
+
+    .line 9
+    if-eq p1, v0, :cond_0
+
+    .line 10
+    .line 11
+    const/4 p1, 0x0
+
+    .line 12
+    return-object p1
+
+    .line 13
+    :cond_0
+    sget-object p1, Ldc/p4;->e:Ldc/p4;
+
+    .line 14
+    .line 15
+    return-object p1
+
+    .line 16
+    :cond_1
+    sget-object p1, Ldc/p4;->d:Ldc/p4;
+
+    .line 17
+    .line 18
+    return-object p1
+.end method

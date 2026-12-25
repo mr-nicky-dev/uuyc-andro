@@ -16,44 +16,44 @@ public class CtSetting {
     }
 
     public static int getConnTimeout(CtSetting ctSetting) {
-        int i10;
-        if (ctSetting == null || (i10 = ctSetting.connTimeout) <= 0) {
+        int i7;
+        if (ctSetting == null || (i7 = ctSetting.connTimeout) <= 0) {
             return 5000;
         }
-        return i10;
+        return i7;
     }
 
     public static int getReadTimeout(CtSetting ctSetting) {
-        int i10;
-        if (ctSetting == null || (i10 = ctSetting.readTimeout) <= 0) {
+        int i7;
+        if (ctSetting == null || (i7 = ctSetting.readTimeout) <= 0) {
             return 5000;
         }
-        return i10;
+        return i7;
     }
 
     public static int getTotalTimeout(CtSetting ctSetting) {
-        int i10;
-        if (ctSetting == null || (i10 = ctSetting.totalTimeout) <= 0) {
+        int i7;
+        if (ctSetting == null || (i7 = ctSetting.totalTimeout) <= 0) {
             return 10000;
         }
-        return i10;
+        return i7;
     }
 
-    public void setConnTimeout(int i10) {
-        this.connTimeout = i10;
+    public void setConnTimeout(int i7) {
+        this.connTimeout = i7;
     }
 
-    public void setReadTimeout(int i10) {
+    public void setReadTimeout(int i7) {
+        this.readTimeout = i7;
+    }
+
+    public void setTotalTimeout(int i7) {
+        this.totalTimeout = i7;
+    }
+
+    public CtSetting(int i7, int i10, int i11) {
+        this.connTimeout = i7;
         this.readTimeout = i10;
-    }
-
-    public void setTotalTimeout(int i10) {
-        this.totalTimeout = i10;
-    }
-
-    public CtSetting(int i10, int i11, int i12) {
-        this.connTimeout = i10;
-        this.readTimeout = i11;
-        this.totalTimeout = i12;
+        this.totalTimeout = i11;
     }
 }

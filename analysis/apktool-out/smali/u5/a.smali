@@ -1,6 +1,6 @@
 .class public abstract Lu5/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -28,7 +28,7 @@
     return-void
 .end method
 
-.method public static a(Landroid/content/Context;Lq5/d;)Lt8/a;
+.method public static a(Landroid/content/Context;Lr8/c;)LU3/l;
     .locals 12
 
     .line 1
@@ -53,7 +53,7 @@
     .line 10
     :cond_0
     :try_start_0
-    invoke-virtual {p1}, Lq5/d;->toString()Ljava/lang/String;
+    invoke-virtual {p1}, Lr8/c;->toString()Ljava/lang/String;
 
     .line 11
     .line 12
@@ -62,7 +62,7 @@
 
     .line 14
     .line 15
-    iget-object v4, p1, Lq5/d;->b:Ljava/lang/Object;
+    iget-object v4, p1, Lr8/c;->b:Ljava/lang/Object;
 
     .line 16
     .line 17
@@ -70,7 +70,7 @@
 
     .line 18
     .line 19
-    iget-object v5, p1, Lq5/d;->c:Ljava/lang/Object;
+    iget-object v5, p1, Lr8/c;->c:Ljava/lang/Object;
 
     .line 20
     .line 21
@@ -372,7 +372,7 @@
     .line 161
     .line 162
     :goto_3
-    iget-object p1, p1, Lq5/d;->d:Ljava/lang/Object;
+    iget-object p1, p1, Lr8/c;->d:Ljava/lang/Object;
 
     .line 163
     .line 164
@@ -837,182 +837,178 @@
 
     .line 381
     :cond_c
-    new-instance v1, Lt8/a;
+    new-instance v1, LU3/l;
 
     .line 382
     .line 383
-    const/16 v3, 0xe
-
-    .line 384
-    .line 385
-    invoke-direct {v1, v3, v5, v4}, Lt8/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v5, v4}, LU3/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_2
 
+    .line 384
+    .line 385
     .line 386
-    .line 387
-    .line 388
     :try_start_5
     invoke-virtual {p0}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_3
 
+    .line 387
+    .line 388
     .line 389
-    .line 390
-    .line 391
     :catchall_3
     :try_start_6
     invoke-virtual {v0}, Ljava/io/InputStream;->close()V
     :try_end_6
     .catchall {:try_start_6 .. :try_end_6} :catchall_4
 
+    .line 390
+    .line 391
     .line 392
-    .line 393
-    .line 394
     :catchall_4
     if-eqz p1, :cond_d
 
-    .line 395
-    .line 396
+    .line 393
+    .line 394
     :try_start_7
     invoke-virtual {p1}, Ljava/io/OutputStream;->close()V
     :try_end_7
     .catchall {:try_start_7 .. :try_end_7} :catchall_5
 
+    .line 395
+    .line 396
     .line 397
-    .line 398
-    .line 399
     :catchall_5
     :cond_d
     return-object v1
 
-    .line 400
+    .line 398
     :goto_a
     move-object v11, p1
 
-    .line 401
+    .line 399
     move-object p1, p0
 
-    .line 402
+    .line 400
     move-object p0, v1
 
-    .line 403
+    .line 401
     move-object v1, v0
 
-    .line 404
+    .line 402
     move-object v0, v11
 
-    .line 405
+    .line 403
     goto :goto_b
 
-    .line 406
+    .line 404
     :catchall_6
     move-exception v0
 
-    .line 407
+    .line 405
     goto/16 :goto_5
 
-    .line 408
-    .line 409
+    .line 406
+    .line 407
     :goto_b
     :try_start_8
-    invoke-static {p0}, LO4/c;->P(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Landroidx/leanback/widget/f0;->h(Ljava/lang/Throwable;)V
     :try_end_8
     .catchall {:try_start_8 .. :try_end_8} :catchall_a
 
+    .line 408
+    .line 409
     .line 410
-    .line 411
-    .line 412
     if-eqz p1, :cond_e
 
-    .line 413
-    .line 414
+    .line 411
+    .line 412
     :try_start_9
     invoke-virtual {p1}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_7
 
+    .line 413
+    .line 414
     .line 415
-    .line 416
-    .line 417
     :catchall_7
     :cond_e
     if-eqz v1, :cond_f
 
-    .line 418
-    .line 419
+    .line 416
+    .line 417
     :try_start_a
     invoke-virtual {v1}, Ljava/io/InputStream;->close()V
     :try_end_a
     .catchall {:try_start_a .. :try_end_a} :catchall_8
 
+    .line 418
+    .line 419
     .line 420
-    .line 421
-    .line 422
     :catchall_8
     :cond_f
     if-eqz v0, :cond_10
 
-    .line 423
-    .line 424
+    .line 421
+    .line 422
     :try_start_b
     invoke-virtual {v0}, Ljava/io/OutputStream;->close()V
     :try_end_b
     .catchall {:try_start_b .. :try_end_b} :catchall_9
 
+    .line 423
+    .line 424
     .line 425
-    .line 426
-    .line 427
     :catchall_9
     :cond_10
     :goto_c
     return-object v2
 
-    .line 428
+    .line 426
     :catchall_a
     move-exception p0
 
-    .line 429
+    .line 427
     if-eqz p1, :cond_11
 
-    .line 430
-    .line 431
+    .line 428
+    .line 429
     :try_start_c
     invoke-virtual {p1}, Ljava/net/HttpURLConnection;->disconnect()V
     :try_end_c
     .catchall {:try_start_c .. :try_end_c} :catchall_b
 
+    .line 430
+    .line 431
     .line 432
-    .line 433
-    .line 434
     :catchall_b
     :cond_11
     if-eqz v1, :cond_12
 
-    .line 435
-    .line 436
+    .line 433
+    .line 434
     :try_start_d
     invoke-virtual {v1}, Ljava/io/InputStream;->close()V
     :try_end_d
     .catchall {:try_start_d .. :try_end_d} :catchall_c
 
+    .line 435
+    .line 436
     .line 437
-    .line 438
-    .line 439
     :catchall_c
     :cond_12
     if-eqz v0, :cond_13
 
-    .line 440
-    .line 441
+    .line 438
+    .line 439
     :try_start_e
     invoke-virtual {v0}, Ljava/io/OutputStream;->close()V
     :try_end_e
     .catchall {:try_start_e .. :try_end_e} :catchall_d
 
+    .line 440
+    .line 441
     .line 442
-    .line 443
-    .line 444
     :catchall_d
     :cond_13
     throw p0
@@ -1058,218 +1054,221 @@
 
     .line 15
     .line 16
-    new-instance v6, LQ4/a;
+    new-instance v6, LN6/f;
 
     .line 17
     .line 18
-    invoke-direct {v6}, Ljava/lang/Object;-><init>()V
+    const/4 v2, 0x4
 
     .line 19
+    invoke-direct {v6, v2}, LN6/f;-><init>(I)V
+
     .line 20
     .line 21
+    .line 22
     new-instance v7, LE5/c;
 
-    .line 22
     .line 23
+    .line 24
     const/4 v14, 0x1
 
-    .line 24
+    .line 25
     invoke-direct {v7, v14, p0}, LE5/c;-><init>(ILjava/lang/Object;)V
 
-    .line 25
     .line 26
     .line 27
+    .line 28
     const-wide/16 v9, 0xa
 
-    .line 28
     .line 29
+    .line 30
     const/4 v13, 0x0
 
-    .line 30
+    .line 31
     const/4 v12, 0x0
 
-    .line 31
+    .line 32
     const/4 v2, 0x2
 
-    .line 32
+    .line 33
     const-wide/16 v3, 0xa
 
-    .line 33
     .line 34
+    .line 35
     const/4 v8, 0x0
 
-    .line 35
+    .line 36
     move-object v11, v5
 
-    .line 36
+    .line 37
     invoke-static/range {v2 .. v13}, LE5/b;->b(IJLjava/util/concurrent/TimeUnit;LE5/a;Ljava/util/concurrent/Callable;ZJLjava/util/concurrent/TimeUnit;LB5/b;Z)Ljava/lang/Object;
 
-    .line 37
     .line 38
     .line 39
+    .line 40
     move-result-object p0
 
-    .line 40
+    .line 41
     check-cast p0, Landroid/net/NetworkInfo;
 
-    .line 41
     .line 42
+    .line 43
     if-eqz p0, :cond_2
 
-    .line 43
     .line 44
+    .line 45
     invoke-virtual {p0}, Landroid/net/NetworkInfo;->isAvailable()Z
 
-    .line 45
     .line 46
     .line 47
-    move-result v2
-
     .line 48
-    if-eqz v2, :cond_2
+    move-result v2
 
     .line 49
+    if-eqz v2, :cond_2
+
     .line 50
+    .line 51
     invoke-virtual {p0}, Landroid/net/NetworkInfo;->getType()I
 
-    .line 51
     .line 52
     .line 53
+    .line 54
     move-result v2
 
-    .line 54
+    .line 55
     if-ne v2, v14, :cond_1
 
-    .line 55
     .line 56
+    .line 57
     const-string v0, "wifi"
 
-    .line 57
     .line 58
+    .line 59
     goto :goto_1
 
-    .line 59
+    .line 60
     :cond_1
     invoke-virtual {p0}, Landroid/net/NetworkInfo;->getExtraInfo()Ljava/lang/String;
 
-    .line 60
     .line 61
     .line 62
+    .line 63
     move-result-object p0
 
-    .line 63
+    .line 64
     invoke-virtual {p0}, Ljava/lang/String;->toLowerCase()Ljava/lang/String;
 
-    .line 64
     .line 65
     .line 66
+    .line 67
     move-result-object v0
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 67
+    .line 68
     :catch_0
     :cond_2
     :goto_1
     if-eqz v0, :cond_3
 
-    .line 68
     .line 69
+    .line 70
     const-string p0, "wap"
 
-    .line 70
     .line 71
+    .line 72
     invoke-virtual {v0, p0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
-    .line 72
     .line 73
     .line 74
+    .line 75
     move-result p0
 
-    .line 75
+    .line 76
     if-nez p0, :cond_3
 
-    .line 76
     .line 77
+    .line 78
     goto :goto_2
 
-    .line 78
+    .line 79
     :cond_3
     :try_start_1
     const-string p0, "https.proxyHost"
 
-    .line 79
     .line 80
+    .line 81
     invoke-static {p0}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
 
-    .line 81
     .line 82
     .line 83
+    .line 84
     move-result-object p0
 
-    .line 84
+    .line 85
     const-string v0, "https.proxyPort"
 
-    .line 85
     .line 86
+    .line 87
     invoke-static {v0}, Ljava/lang/System;->getProperty(Ljava/lang/String;)Ljava/lang/String;
 
-    .line 87
     .line 88
     .line 89
+    .line 90
     move-result-object v0
 
-    .line 90
+    .line 91
     invoke-static {p0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
 
-    .line 91
     .line 92
     .line 93
+    .line 94
     move-result v2
 
-    .line 94
+    .line 95
     if-nez v2, :cond_4
 
-    .line 95
     .line 96
+    .line 97
     new-instance v2, Ljava/net/Proxy;
 
-    .line 97
     .line 98
+    .line 99
     sget-object v3, Ljava/net/Proxy$Type;->HTTP:Ljava/net/Proxy$Type;
 
-    .line 99
     .line 100
+    .line 101
     new-instance v4, Ljava/net/InetSocketAddress;
 
-    .line 101
     .line 102
+    .line 103
     invoke-static {v0}, Ljava/lang/Integer;->parseInt(Ljava/lang/String;)I
 
-    .line 103
     .line 104
     .line 105
+    .line 106
     move-result v0
 
-    .line 106
+    .line 107
     invoke-direct {v4, p0, v0}, Ljava/net/InetSocketAddress;-><init>(Ljava/lang/String;I)V
 
-    .line 107
     .line 108
     .line 109
+    .line 110
     invoke-direct {v2, v3, v4}, Ljava/net/Proxy;-><init>(Ljava/net/Proxy$Type;Ljava/net/SocketAddress;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
-    .line 110
     .line 111
     .line 112
+    .line 113
     move-object v1, v2
 
-    .line 113
+    .line 114
     nop
 
-    .line 114
+    .line 115
     :catchall_0
     :cond_4
     :goto_2

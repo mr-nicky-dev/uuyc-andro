@@ -4,7 +4,7 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import com.huawei.hms.common.internal.safeparcel.SafeParcelReader;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class FeatureCreator implements Parcelable.Creator<Feature> {
     /* JADX WARN: Can't rename method to resolve collision */
@@ -15,17 +15,17 @@ public final class FeatureCreator implements Parcelable.Creator<Feature> {
             return null;
         }
         int iValidateObjectHeader = SafeParcelReader.validateObjectHeader(parcel);
-        int i10 = 0;
+        int i7 = 0;
         long j = -1;
-        int i11 = 0;
-        while (i10 <= iValidateObjectHeader && parcel.dataPosition() < iValidateObjectHeader) {
-            i10++;
+        int i10 = 0;
+        while (i7 <= iValidateObjectHeader && parcel.dataPosition() < iValidateObjectHeader) {
+            i7++;
             int header = SafeParcelReader.readHeader(parcel);
             int fieldId = SafeParcelReader.getFieldId(header);
             if (fieldId == 1) {
                 strCreateString = SafeParcelReader.createString(parcel, header);
             } else if (fieldId == 2) {
-                i11 = SafeParcelReader.readInt(parcel, header);
+                i10 = SafeParcelReader.readInt(parcel, header);
             } else if (fieldId != 3) {
                 SafeParcelReader.skipUnknownField(parcel, header);
             } else {
@@ -33,12 +33,12 @@ public final class FeatureCreator implements Parcelable.Creator<Feature> {
             }
         }
         SafeParcelReader.ensureAtEnd(parcel, iValidateObjectHeader);
-        return new Feature(strCreateString, i11, j);
+        return new Feature(strCreateString, i10, j);
     }
 
     /* JADX WARN: Can't rename method to resolve collision */
     @Override // android.os.Parcelable.Creator
-    public final Feature[] newArray(int i10) {
-        return new Feature[i10];
+    public final Feature[] newArray(int i7) {
+        return new Feature[i7];
     }
 }

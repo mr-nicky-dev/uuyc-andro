@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:id="@+id/month_navigation_bar"
+    android:paddingTop="@dimen/h3"
+    android:paddingBottom="@dimen/v3"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <FrameLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1">
+        <com.google.android.material.button.MaterialButton
+            android:gravity="start|center_vertical"
+            android:layout_gravity="start"
+            android:id="@+id/month_navigation_fragment_toggle"
+            android:layout_width="wrap_content"
+            android:layout_height="@dimen/tk"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            app:icon="@drawable/au"
+            app:iconGravity="textEnd"
+            app:iconPadding="4dp"
+            style="?attr/materialCalendarYearNavigationButton"/>
+    </FrameLayout>
+    <com.google.android.material.button.MaterialButton
+        android:gravity="center"
+        android:id="@+id/month_navigation_previous"
+        android:layout_width="@dimen/hn"
+        android:layout_height="@dimen/tk"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:contentDescription="@string/mtrl_picker_a11y_prev_month"
+        app:icon="@drawable/l5"
+        style="?attr/materialCalendarMonthNavigationButton"/>
+    <com.google.android.material.button.MaterialButton
+        android:gravity="center"
+        android:id="@+id/month_navigation_next"
+        android:layout_width="@dimen/hn"
+        android:layout_height="@dimen/tk"
+        android:insetTop="0dp"
+        android:insetBottom="0dp"
+        android:contentDescription="@string/mtrl_picker_a11y_next_month"
+        app:icon="@drawable/mn"
+        style="?attr/materialCalendarMonthNavigationButton"/>
+</LinearLayout>

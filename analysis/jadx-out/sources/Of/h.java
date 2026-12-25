@@ -1,112 +1,217 @@
 package Of;
 
-import Gf.v;
-import java.security.KeyManagementException;
-import java.security.KeyStore;
-import java.security.KeyStoreException;
-import java.security.NoSuchAlgorithmException;
-import java.security.Provider;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Iterator;
-import java.util.List;
-import javax.net.ssl.SSLContext;
-import javax.net.ssl.SSLSocket;
-import javax.net.ssl.SSLSocketFactory;
-import javax.net.ssl.TrustManager;
-import javax.net.ssl.TrustManagerFactory;
-import javax.net.ssl.X509TrustManager;
-import org.conscrypt.Conscrypt;
+import C0.C0176l;
+import If.o;
+import If.q;
+import If.u;
+import If.v;
+import If.w;
+import If.z;
+import Mf.k;
+import Wf.A;
+import Wf.B;
+import Wf.F;
+import Wf.G;
+import Wf.l;
+import java.io.EOFException;
+import java.io.IOException;
+import java.net.Proxy;
+import java.net.Socket;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class h extends n {
+public final class h implements Nf.d {
 
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final boolean f11168d;
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final u f10787a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final k f10788b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Provider f11169c;
+    public final l f10789c;
 
-    static {
-        boolean z = false;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final Wf.k f10790d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public int f10791e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final a f10792f;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public o f10793g;
+
+    public h(u uVar, k kVar, B b4, A a10) {
+        Qe.k.e(b4, "source");
+        Qe.k.e(a10, "sink");
+        this.f10787a = uVar;
+        this.f10788b = kVar;
+        this.f10789c = b4;
+        this.f10790d = a10;
+        this.f10792f = new a(b4);
+    }
+
+    @Override // Nf.d
+    public final k a() {
+        return this.f10788b;
+    }
+
+    @Override // Nf.d
+    public final long b(If.A a10) {
+        if (!Nf.e.a(a10)) {
+            return 0L;
+        }
+        if ("chunked".equalsIgnoreCase(If.A.c(a10, "Transfer-Encoding"))) {
+            return -1L;
+        }
+        return Jf.b.j(a10);
+    }
+
+    @Override // Nf.d
+    public final void c(w wVar) {
+        Qe.k.e(wVar, "request");
+        Proxy.Type type = this.f10788b.f9850b.f7902b.type();
+        Qe.k.d(type, "connection.route().proxy.type()");
+        StringBuilder sb2 = new StringBuilder();
+        sb2.append(wVar.f8069b);
+        sb2.append(' ');
+        q qVar = wVar.f8068a;
+        if (qVar.f8005i || type != Proxy.Type.HTTP) {
+            String strB = qVar.b();
+            String strD = qVar.d();
+            if (strD != null) {
+                strB = strB + '?' + strD;
+            }
+            sb2.append(strB);
+        } else {
+            sb2.append(qVar);
+        }
+        sb2.append(" HTTP/1.1");
+        String string = sb2.toString();
+        Qe.k.d(string, "StringBuilder().apply(builderAction).toString()");
+        g(wVar.f8070c, string);
+    }
+
+    @Override // Nf.d
+    public final void cancel() {
+        Socket socket = this.f10788b.f9851c;
+        if (socket != null) {
+            Jf.b.e(socket);
+        }
+    }
+
+    @Override // Nf.d
+    public final G d(If.A a10) {
+        if (!Nf.e.a(a10)) {
+            return f(0L);
+        }
+        if ("chunked".equalsIgnoreCase(If.A.c(a10, "Transfer-Encoding"))) {
+            q qVar = a10.f7886a.f8068a;
+            if (this.f10791e == 4) {
+                this.f10791e = 5;
+                return new d(this, qVar);
+            }
+            throw new IllegalStateException(("state: " + this.f10791e).toString());
+        }
+        long j = Jf.b.j(a10);
+        if (j != -1) {
+            return f(j);
+        }
+        if (this.f10791e == 4) {
+            this.f10791e = 5;
+            this.f10788b.k();
+            return new g(this);
+        }
+        throw new IllegalStateException(("state: " + this.f10791e).toString());
+    }
+
+    @Override // Nf.d
+    public final F e(w wVar, long j) {
+        Qe.k.e(wVar, "request");
+        if ("chunked".equalsIgnoreCase(wVar.f8070c.a("Transfer-Encoding"))) {
+            if (this.f10791e == 1) {
+                this.f10791e = 2;
+                return new c(this);
+            }
+            throw new IllegalStateException(("state: " + this.f10791e).toString());
+        }
+        if (j == -1) {
+            throw new IllegalStateException("Cannot stream a request body without chunked encoding or a known content length!");
+        }
+        if (this.f10791e == 1) {
+            this.f10791e = 2;
+            return new f(this);
+        }
+        throw new IllegalStateException(("state: " + this.f10791e).toString());
+    }
+
+    public final e f(long j) {
+        if (this.f10791e == 4) {
+            this.f10791e = 5;
+            return new e(this, j);
+        }
+        throw new IllegalStateException(("state: " + this.f10791e).toString());
+    }
+
+    @Override // Nf.d
+    public final void finishRequest() {
+        this.f10790d.flush();
+    }
+
+    @Override // Nf.d
+    public final void flushRequest() {
+        this.f10790d.flush();
+    }
+
+    public final void g(o oVar, String str) {
+        Qe.k.e(str, "requestLine");
+        if (this.f10791e != 0) {
+            throw new IllegalStateException(("state: " + this.f10791e).toString());
+        }
+        Wf.k kVar = this.f10790d;
+        kVar.writeUtf8(str).writeUtf8("\r\n");
+        int size = oVar.size();
+        for (int i7 = 0; i7 < size; i7++) {
+            kVar.writeUtf8(oVar.b(i7)).writeUtf8(": ").writeUtf8(oVar.h(i7)).writeUtf8("\r\n");
+        }
+        kVar.writeUtf8("\r\n");
+        this.f10791e = 1;
+    }
+
+    @Override // Nf.d
+    public final z readResponseHeaders(boolean z) {
+        a aVar = this.f10792f;
+        int i7 = this.f10791e;
+        if (i7 != 1 && i7 != 2 && i7 != 3) {
+            throw new IllegalStateException(("state: " + this.f10791e).toString());
+        }
         try {
-            Class.forName("org.conscrypt.Conscrypt$Version", false, f.class.getClassLoader());
-            if (Conscrypt.isAvailable() && f.a()) {
-                z = true;
+            String utf8LineStrict = ((l) aVar.f10769c).readUtf8LineStrict(aVar.f10768b);
+            aVar.f10768b -= (long) utf8LineStrict.length();
+            C0176l c0176lS = p143je.c.S(utf8LineStrict);
+            int i10 = c0176lS.f2980b;
+            z zVar = new z();
+            zVar.f8080b = (v) c0176lS.f2981c;
+            zVar.f8081c = i10;
+            zVar.f8082d = (String) c0176lS.f2982d;
+            zVar.f8084f = aVar.k().f();
+            if (z && i10 == 100) {
+                return null;
             }
-        } catch (ClassNotFoundException | NoClassDefFoundError unused) {
-        }
-        f11168d = z;
-    }
-
-    public h() {
-        Provider providerNewProvider = Conscrypt.newProvider();
-        Oe.k.d(providerNewProvider, "newProvider()");
-        this.f11169c = providerNewProvider;
-    }
-
-    @Override // Of.n
-    public final void d(SSLSocket sSLSocket, String str, List list) {
-        Oe.k.e(list, "protocols");
-        if (Conscrypt.isConscrypt(sSLSocket)) {
-            Conscrypt.setUseSessionTickets(sSLSocket, true);
-            ArrayList arrayList = new ArrayList();
-            for (Object obj : list) {
-                if (((v) obj) != v.HTTP_1_0) {
-                    arrayList.add(obj);
-                }
+            if (i10 == 100) {
+                this.f10791e = 3;
+                return zVar;
             }
-            ArrayList arrayList2 = new ArrayList(p370ze.m.Y(arrayList, 10));
-            Iterator it = arrayList.iterator();
-            while (it.hasNext()) {
-                arrayList2.add(((v) it.next()).f6819a);
+            if (102 > i10 || i10 >= 200) {
+                this.f10791e = 4;
+                return zVar;
             }
-            Conscrypt.setApplicationProtocols(sSLSocket, (String[]) arrayList2.toArray(new String[0]));
+            this.f10791e = 3;
+            return zVar;
+        } catch (EOFException e5) {
+            throw new IOException("unexpected end of stream on ".concat(this.f10788b.f9850b.f7901a.f7918h.g()), e5);
         }
-    }
-
-    @Override // Of.n
-    public final String f(SSLSocket sSLSocket) {
-        if (Conscrypt.isConscrypt(sSLSocket)) {
-            return Conscrypt.getApplicationProtocol(sSLSocket);
-        }
-        return null;
-    }
-
-    @Override // Of.n
-    public final SSLContext k() throws NoSuchAlgorithmException {
-        SSLContext sSLContext = SSLContext.getInstance("TLS", this.f11169c);
-        Oe.k.d(sSLContext, "getInstance(\"TLS\", provider)");
-        return sSLContext;
-    }
-
-    @Override // Of.n
-    public final SSLSocketFactory l(X509TrustManager x509TrustManager) throws NoSuchAlgorithmException, KeyManagementException {
-        SSLContext sSLContextK = k();
-        sSLContextK.init(null, new TrustManager[]{x509TrustManager}, null);
-        SSLSocketFactory socketFactory = sSLContextK.getSocketFactory();
-        Oe.k.d(socketFactory, "newSSLContext().apply {\n…null)\n    }.socketFactory");
-        return socketFactory;
-    }
-
-    @Override // Of.n
-    public final X509TrustManager m() throws NoSuchAlgorithmException, KeyStoreException {
-        TrustManagerFactory trustManagerFactory = TrustManagerFactory.getInstance(TrustManagerFactory.getDefaultAlgorithm());
-        trustManagerFactory.init((KeyStore) null);
-        TrustManager[] trustManagers = trustManagerFactory.getTrustManagers();
-        Oe.k.b(trustManagers);
-        if (trustManagers.length == 1) {
-            TrustManager trustManager = trustManagers[0];
-            if (trustManager instanceof X509TrustManager) {
-                Oe.k.c(trustManager, "null cannot be cast to non-null type javax.net.ssl.X509TrustManager");
-                X509TrustManager x509TrustManager = (X509TrustManager) trustManager;
-                Conscrypt.setHostnameVerifier(x509TrustManager, g.f11167a);
-                return x509TrustManager;
-            }
-        }
-        String string = Arrays.toString(trustManagers);
-        Oe.k.d(string, "toString(this)");
-        throw new IllegalStateException("Unexpected default trust managers: ".concat(string).toString());
     }
 }

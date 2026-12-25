@@ -1,173 +1,116 @@
 .class public final LR1/s;
-.super Landroid/view/ViewOutlineProvider;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/a;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic b:LQe/u;
+
+.field public final synthetic c:Landroidx/compose/ui/window/PopupLayout;
+
+.field public final synthetic d:LN1/k;
+
+.field public final synthetic e:J
+
+.field public final synthetic f:J
 
 
 # direct methods
-.method public synthetic constructor <init>(I)V
+.method public constructor <init>(LQe/u;Landroidx/compose/ui/window/PopupLayout;LN1/k;JJ)V
     .locals 0
 
     .line 1
-    iput p1, p0, LR1/s;->a:I
+    iput-object p1, p0, LR1/s;->b:LQe/u;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Landroid/view/ViewOutlineProvider;-><init>()V
+    iput-object p2, p0, LR1/s;->c:Landroidx/compose/ui/window/PopupLayout;
 
     .line 4
     .line 5
+    iput-object p3, p0, LR1/s;->d:LN1/k;
+
     .line 6
+    .line 7
+    iput-wide p4, p0, LR1/s;->e:J
+
+    .line 8
+    .line 9
+    iput-wide p6, p0, LR1/s;->f:J
+
+    .line 10
+    .line 11
+    const/4 p1, 0x0
+
+    .line 12
+    invoke-direct {p0, p1}, LQe/l;-><init>(I)V
+
+    .line 13
+    .line 14
+    .line 15
     return-void
 .end method
 
 
 # virtual methods
-.method public final getOutline(Landroid/view/View;Landroid/graphics/Outline;)V
-    .locals 2
+.method public final invoke()Ljava/lang/Object;
+    .locals 8
 
     .line 1
-    iget v0, p0, LR1/s;->a:I
+    iget-object v0, p0, LR1/s;->c:Landroidx/compose/ui/window/PopupLayout;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    invoke-virtual {v0}, Landroidx/compose/ui/window/PopupLayout;->getPositionProvider()LR1/v;
 
     .line 4
     .line 5
     .line 6
-    const-string p2, "null cannot be cast to non-null type androidx.compose.ui.platform.ViewLayer"
+    move-result-object v1
 
     .line 7
-    .line 8
-    invoke-static {p1, p2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-virtual {v0}, Landroidx/compose/ui/window/PopupLayout;->getParentLayoutDirection()LN1/m;
 
+    .line 8
     .line 9
     .line 10
+    move-result-object v5
+
     .line 11
-    check-cast p1, Landroidx/compose/ui/platform/ViewLayer;
+    iget-wide v6, p0, LR1/s;->f:J
 
     .line 12
     .line 13
-    const/4 p1, 0x0
+    iget-object v2, p0, LR1/s;->d:LN1/k;
 
     .line 14
-    throw p1
-
     .line 15
-    :pswitch_0
-    instance-of v0, p1, Landroidx/compose/ui/graphics/layer/ViewLayer;
+    iget-wide v3, p0, LR1/s;->e:J
 
     .line 16
     .line 17
-    if-eqz v0, :cond_0
+    invoke-interface/range {v1 .. v7}, LR1/v;->a(LN1/k;JLN1/m;J)J
 
     .line 18
     .line 19
-    check-cast p1, Landroidx/compose/ui/graphics/layer/ViewLayer;
-
     .line 20
+    move-result-wide v0
+
     .line 21
-    iget-object p1, p1, Landroidx/compose/ui/graphics/layer/ViewLayer;->e:Landroid/graphics/Outline;
+    iget-object v2, p0, LR1/s;->b:LQe/u;
 
     .line 22
     .line 23
-    if-eqz p1, :cond_0
+    iput-wide v0, v2, LQe/u;->a:J
 
     .line 24
     .line 25
-    invoke-virtual {p2, p1}, Landroid/graphics/Outline;->set(Landroid/graphics/Outline;)V
+    sget-object v0, LAe/C;->a:LAe/C;
 
     .line 26
     .line 27
-    .line 28
-    :cond_0
-    return-void
-
-    .line 29
-    :pswitch_1
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    .line 30
-    .line 31
-    .line 32
-    move-result v0
-
-    .line 33
-    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
-
-    .line 34
-    .line 35
-    .line 36
-    move-result p1
-
-    .line 37
-    const/4 v1, 0x0
-
-    .line 38
-    invoke-virtual {p2, v1, v1, v0, p1}, Landroid/graphics/Outline;->setRect(IIII)V
-
-    .line 39
-    .line 40
-    .line 41
-    const/high16 p1, 0x3f800000    # 1.0f
-
-    .line 42
-    .line 43
-    invoke-virtual {p2, p1}, Landroid/graphics/Outline;->setAlpha(F)V
-
-    .line 44
-    .line 45
-    .line 46
-    return-void
-
-    .line 47
-    :pswitch_2
-    invoke-virtual {p1}, Landroid/view/View;->getWidth()I
-
-    .line 48
-    .line 49
-    .line 50
-    move-result v0
-
-    .line 51
-    invoke-virtual {p1}, Landroid/view/View;->getHeight()I
-
-    .line 52
-    .line 53
-    .line 54
-    move-result p1
-
-    .line 55
-    const/4 v1, 0x0
-
-    .line 56
-    invoke-virtual {p2, v1, v1, v0, p1}, Landroid/graphics/Outline;->setRect(IIII)V
-
-    .line 57
-    .line 58
-    .line 59
-    const/4 p1, 0x0
-
-    .line 60
-    invoke-virtual {p2, p1}, Landroid/graphics/Outline;->setAlpha(F)V
-
-    .line 61
-    .line 62
-    .line 63
-    return-void
-
-    .line 64
-    nop
-
-    .line 65
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object v0
 .end method

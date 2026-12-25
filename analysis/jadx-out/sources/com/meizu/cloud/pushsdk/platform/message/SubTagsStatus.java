@@ -30,8 +30,8 @@ public class SubTagsStatus extends BasicPushStatus {
             return this.tagName;
         }
 
-        public void setTagId(int i10) {
-            this.tagId = i10;
+        public void setTagId(int i7) {
+            this.tagId = i7;
         }
 
         public void setTagName(String str) {
@@ -67,8 +67,8 @@ public class SubTagsStatus extends BasicPushStatus {
         }
         JSONArray jSONArray = jSONObject.getJSONArray("tags");
         ArrayList arrayList = new ArrayList();
-        for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-            JSONObject jSONObject2 = jSONArray.getJSONObject(i10);
+        for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+            JSONObject jSONObject2 = jSONArray.getJSONObject(i7);
             Tag tag = new Tag();
             if (!jSONObject2.isNull("tagId")) {
                 tag.tagId = jSONObject2.getInt("tagId");

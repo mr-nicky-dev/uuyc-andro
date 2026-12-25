@@ -17,12 +17,12 @@ import java.util.Locale;
 import java.util.NoSuchElementException;
 import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final Type[] f15250a = new Type[0];
+    public static final Type[] f15509a = new Type[0];
 
     public static Type a(Type type) {
         if (type instanceof Class) {
@@ -109,13 +109,13 @@ public abstract class d {
         if (cls2.isInterface()) {
             Class<?>[] interfaces = cls.getInterfaces();
             int length = interfaces.length;
-            for (int i10 = 0; i10 < length; i10++) {
-                Class<?> cls3 = interfaces[i10];
+            for (int i7 = 0; i7 < length; i7++) {
+                Class<?> cls3 = interfaces[i7];
                 if (cls3 == cls2) {
-                    return cls.getGenericInterfaces()[i10];
+                    return cls.getGenericInterfaces()[i7];
                 }
                 if (cls2.isAssignableFrom(cls3)) {
-                    return f(cls.getGenericInterfaces()[i10], interfaces[i10], cls2);
+                    return f(cls.getGenericInterfaces()[i7], interfaces[i7], cls2);
                 }
             }
         }
@@ -155,31 +155,31 @@ public abstract class d {
         throw new IllegalArgumentException("Expected a Class, ParameterizedType, or GenericArrayType, but <" + type + "> is of type " + (type == null ? "null" : type.getClass().getName()));
     }
 
-    public static SimpleDateFormat h(int i10, int i11) {
+    public static SimpleDateFormat h(int i7, int i10) {
         String str;
         String str2;
         StringBuilder sb2 = new StringBuilder();
-        if (i10 == 0) {
+        if (i7 == 0) {
             str = "EEEE, MMMM d, yyyy";
-        } else if (i10 == 1) {
+        } else if (i7 == 1) {
             str = "MMMM d, yyyy";
-        } else if (i10 == 2) {
+        } else if (i7 == 2) {
             str = "MMM d, yyyy";
         } else {
-            if (i10 != 3) {
-                throw new IllegalArgumentException(p109h8.e.i(i10, "Unknown DateFormat style: "));
+            if (i7 != 3) {
+                throw new IllegalArgumentException(p112h8.e.i(i7, "Unknown DateFormat style: "));
             }
             str = "M/d/yy";
         }
         sb2.append(str);
         sb2.append(" ");
-        if (i11 == 0 || i11 == 1) {
+        if (i10 == 0 || i10 == 1) {
             str2 = "h:mm:ss a z";
-        } else if (i11 == 2) {
+        } else if (i10 == 2) {
             str2 = "h:mm:ss a";
         } else {
-            if (i11 != 3) {
-                throw new IllegalArgumentException(p109h8.e.i(i11, "Unknown DateFormat style: "));
+            if (i10 != 3) {
+                throw new IllegalArgumentException(p112h8.e.i(i10, "Unknown DateFormat style: "));
             }
             str2 = "h:mm a";
         }
@@ -243,7 +243,7 @@ public abstract class d {
         TypeVariable typeVariable;
         TypeVariable typeVariable2 = null;
         do {
-            int i10 = 0;
+            int i7 = 0;
             if (!(type2 instanceof TypeVariable)) {
                 if (!(type2 instanceof Class)) {
                     if (type2 instanceof GenericArrayType) {
@@ -263,7 +263,7 @@ public abstract class d {
                                 } else {
                                     upperBounds2 = new Type[]{typeI};
                                 }
-                                type2 = new c(upperBounds2, f15250a);
+                                type2 = new c(upperBounds2, f15509a);
                                 break;
                             }
                             typeI2 = i(type, cls, lowerBounds[0], map);
@@ -284,16 +284,16 @@ public abstract class d {
                         z = !Objects.equals(typeI3, ownerType);
                         actualTypeArguments = type2.getActualTypeArguments();
                         length = actualTypeArguments.length;
-                        while (i10 < length) {
-                            typeI4 = i(type, cls, actualTypeArguments[i10], map);
-                            if (Objects.equals(typeI4, actualTypeArguments[i10])) {
+                        while (i7 < length) {
+                            typeI4 = i(type, cls, actualTypeArguments[i7], map);
+                            if (Objects.equals(typeI4, actualTypeArguments[i7])) {
                                 if (!z) {
                                     actualTypeArguments = (Type[]) actualTypeArguments.clone();
                                     z = true;
                                 }
-                                actualTypeArguments[i10] = typeI4;
+                                actualTypeArguments[i7] = typeI4;
                             }
-                            i10++;
+                            i7++;
                         }
                         if (z) {
                             break;
@@ -329,7 +329,7 @@ public abstract class d {
                                     } else {
                                         upperBounds2 = new Type[]{typeI};
                                     }
-                                    type2 = new c(upperBounds2, f15250a);
+                                    type2 = new c(upperBounds2, f15509a);
                                     break;
                                 }
                                 break;
@@ -353,16 +353,16 @@ public abstract class d {
                         z = !Objects.equals(typeI3, ownerType2);
                         actualTypeArguments = type2.getActualTypeArguments();
                         length = actualTypeArguments.length;
-                        while (i10 < length) {
-                            typeI4 = i(type, cls, actualTypeArguments[i10], map);
-                            if (Objects.equals(typeI4, actualTypeArguments[i10])) {
+                        while (i7 < length) {
+                            typeI4 = i(type, cls, actualTypeArguments[i7], map);
+                            if (Objects.equals(typeI4, actualTypeArguments[i7])) {
                                 if (!z) {
                                     actualTypeArguments = (Type[]) actualTypeArguments.clone();
                                     z = true;
                                 }
-                                actualTypeArguments[i10] = typeI4;
+                                actualTypeArguments[i7] = typeI4;
                             }
-                            i10++;
+                            i7++;
                         }
                         if (z) {
                             break;
@@ -411,14 +411,14 @@ public abstract class d {
                     TypeVariable[] typeParameters = cls4.getTypeParameters();
                     int length2 = typeParameters.length;
                     while (true) {
-                        if (i10 >= length2) {
+                        if (i7 >= length2) {
                             throw new NoSuchElementException();
                         }
-                        if (typeVariable.equals(typeParameters[i10])) {
-                            type2 = ((ParameterizedType) typeF).getActualTypeArguments()[i10];
+                        if (typeVariable.equals(typeParameters[i7])) {
+                            type2 = ((ParameterizedType) typeF).getActualTypeArguments()[i7];
                             break;
                         }
-                        i10++;
+                        i7++;
                     }
                 } else {
                     type2 = typeVariable;

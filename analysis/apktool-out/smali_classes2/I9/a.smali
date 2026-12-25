@@ -1,92 +1,73 @@
-.class public final LI9/a;
+.class public final synthetic LI9/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements Landroid/widget/TextView$OnEditorActionListener;
 
 
 # instance fields
-.field public final a:Lcom/remote/streamer/StreamerSurfaceView;
+.field public final synthetic a:LPe/d;
 
-.field public final b:Lye/p;
+.field public final synthetic b:LEc/e;
+
+.field public final synthetic c:LI9/d;
 
 
 # direct methods
-.method public constructor <init>(Lcom/remote/streamer/StreamerSurfaceView;)V
-    .locals 1
+.method public synthetic constructor <init>(LPe/d;LEc/e;LI9/d;)V
+    .locals 0
 
     .line 1
-    const-string v0, "surfaceView"
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 4
+    iput-object p1, p0, LI9/a;->a:LPe/d;
+
     .line 5
     .line 6
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, LI9/a;->b:LEc/e;
 
     .line 7
     .line 8
+    iput-object p3, p0, LI9/a;->c:LI9/d;
+
     .line 9
-    iput-object p1, p0, LI9/a;->a:Lcom/remote/streamer/StreamerSurfaceView;
-
     .line 10
-    .line 11
-    new-instance p1, LE8/C;
-
-    .line 12
-    .line 13
-    const/16 v0, 0x14
-
-    .line 14
-    .line 15
-    invoke-direct {p1, v0}, LE8/C;-><init>(I)V
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p1
-
-    .line 22
-    iput-object p1, p0, LI9/a;->b:Lye/p;
-
-    .line 23
-    .line 24
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(IJ)V
+.method public final onEditorAction(Landroid/widget/TextView;ILandroid/view/KeyEvent;)Z
     .locals 3
 
     .line 1
-    iget-object v0, p0, LI9/a;->a:Lcom/remote/streamer/StreamerSurfaceView;
+    const/4 p1, 0x0
 
     .line 2
+    const/4 v0, 0x1
+
     .line 3
-    invoke-virtual {v0}, Landroid/view/SurfaceView;->getHolder()Landroid/view/SurfaceHolder;
+    if-eqz p3, :cond_1
 
     .line 4
     .line 5
+    invoke-virtual {p3}, Landroid/view/KeyEvent;->getAction()I
+
     .line 6
-    move-result-object v1
-
     .line 7
-    invoke-interface {v1}, Landroid/view/SurfaceHolder;->getSurface()Landroid/view/Surface;
-
     .line 8
-    .line 9
-    .line 10
-    move-result-object v1
+    move-result v1
 
+    .line 9
+    if-nez v1, :cond_1
+
+    .line 10
     .line 11
-    invoke-virtual {v1}, Landroid/view/Surface;->isValid()Z
+    invoke-virtual {p3}, Landroid/view/KeyEvent;->getKeyCode()I
 
     .line 12
     .line 13
@@ -94,64 +75,137 @@
     move-result v1
 
     .line 15
-    if-nez v1, :cond_0
+    const/16 v2, 0x42
 
     .line 16
     .line 17
-    sget-object p1, Lrb/a;->b:Ljava/lang/String;
+    if-eq v1, v2, :cond_0
 
     .line 18
     .line 19
-    const-string p2, "["
+    invoke-virtual {p3}, Landroid/view/KeyEvent;->getKeyCode()I
 
     .line 20
     .line 21
-    const-string p3, "][AndroidVideoRenderDelegate]"
-
     .line 22
+    move-result p3
+
     .line 23
-    const-string v0, "startVideoRender skip, surface invalid"
+    const/16 v1, 0xa0
 
     .line 24
     .line 25
-    invoke-static {p2, p1, p3, v0}, LA0/b;->u(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    if-ne p3, v1, :cond_1
 
     .line 26
     .line 27
+    :cond_0
+    move p3, v0
+
     .line 28
-    return-void
+    goto :goto_0
 
     .line 29
-    :cond_0
-    iget-object v1, p0, LI9/a;->b:Lye/p;
+    :cond_1
+    move p3, p1
 
     .line 30
+    :goto_0
+    const/4 v1, 0x6
+
     .line 31
-    invoke-virtual {v1}, Lye/p;->getValue()Ljava/lang/Object;
+    if-eq p2, v1, :cond_3
 
     .line 32
     .line 33
-    .line 34
-    move-result-object v1
+    if-eqz p3, :cond_2
 
+    .line 34
     .line 35
-    check-cast v1, Lcom/remote/streamer/service/AndroidControllerService;
+    goto :goto_1
 
     .line 36
+    :cond_2
+    return p1
+
     .line 37
-    new-instance v2, Lcom/remote/streamer/model/AndroidVideoRenderConfig;
+    :cond_3
+    :goto_1
+    iget-object p1, p0, LI9/a;->b:LEc/e;
 
     .line 38
     .line 39
-    invoke-direct {v2, p1, v0}, Lcom/remote/streamer/model/AndroidVideoRenderConfig;-><init>(ILandroid/view/SurfaceView;)V
+    iget-object p1, p1, LEc/e;->d:Landroid/view/View;
 
     .line 40
     .line 41
-    .line 42
-    invoke-virtual {v1, p2, p3, v2}, Lcom/remote/streamer/service/AndroidControllerService;->startVideoRender(JLcom/remote/streamer/model/AndroidVideoRenderConfig;)V
+    check-cast p1, Landroidx/appcompat/widget/AppCompatEditText;
 
+    .line 42
     .line 43
+    invoke-virtual {p1}, Landroidx/appcompat/widget/AppCompatEditText;->getText()Landroid/text/Editable;
+
     .line 44
     .line 45
-    return-void
+    .line 46
+    move-result-object p1
+
+    .line 47
+    if-eqz p1, :cond_4
+
+    .line 48
+    .line 49
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object p1
+
+    .line 53
+    goto :goto_2
+
+    .line 54
+    :cond_4
+    const/4 p1, 0x0
+
+    .line 55
+    :goto_2
+    if-nez p1, :cond_5
+
+    .line 56
+    .line 57
+    const-string p1, ""
+
+    .line 58
+    .line 59
+    :cond_5
+    iget-object p2, p0, LI9/a;->a:LPe/d;
+
+    .line 60
+    .line 61
+    invoke-interface {p2, p1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 62
+    .line 63
+    .line 64
+    iget-object p1, p0, LI9/a;->c:LI9/d;
+
+    .line 65
+    .line 66
+    iget-object p1, p1, LI9/d;->a:Landroidx/appcompat/app/AlertDialog;
+
+    .line 67
+    .line 68
+    if-eqz p1, :cond_6
+
+    .line 69
+    .line 70
+    invoke-virtual {p1}, Landroidx/appcompat/app/E;->dismiss()V
+
+    .line 71
+    .line 72
+    .line 73
+    :cond_6
+    return v0
 .end method

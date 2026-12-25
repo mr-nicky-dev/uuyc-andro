@@ -1,391 +1,304 @@
 .class public final Lia/e;
-.super Lga/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/j;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/f;
 
 
 # instance fields
-.field public final synthetic b:I
+.field public a:I
 
-.field public final synthetic c:Lia/h;
+.field public final synthetic b:J
+
+.field public final synthetic c:J
+
+.field public final synthetic d:Lia/f;
+
+.field public final synthetic e:Lia/c;
 
 
 # direct methods
-.method public constructor <init>(Lia/h;I)V
+.method public constructor <init>(JJLia/f;Lia/c;LEe/e;)V
     .locals 0
 
     .line 1
-    iput p2, p0, Lia/e;->b:I
+    iput-wide p1, p0, Lia/e;->b:J
 
     .line 2
     .line 3
-    packed-switch p2, :pswitch_data_0
+    iput-wide p3, p0, Lia/e;->c:J
 
     .line 4
     .line 5
+    iput-object p5, p0, Lia/e;->d:Lia/f;
+
     .line 6
-    iput-object p1, p0, Lia/e;->c:Lia/h;
-
     .line 7
-    .line 8
-    iget-object p1, p1, LL3/z;->a:Ljava/lang/Object;
+    iput-object p6, p0, Lia/e;->e:Lia/c;
 
+    .line 8
     .line 9
+    const/4 p1, 0x2
+
     .line 10
-    check-cast p1, Ljava/lang/String;
+    invoke-direct {p0, p1, p7}, LGe/j;-><init>(ILEe/e;)V
 
     .line 11
     .line 12
-    const-string p2, ".BootDevice"
-
     .line 13
-    .line 14
-    invoke-static {p1, p2}, LA0/b;->k(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 15
-    .line 16
-    .line 17
-    move-result-object p1
-
-    .line 18
-    invoke-direct {p0, p1}, Lga/a;-><init>(Ljava/lang/String;)V
-
-    .line 19
-    .line 20
-    .line 21
     return-void
-
-    .line 22
-    :pswitch_0
-    iput-object p1, p0, Lia/e;->c:Lia/h;
-
-    .line 23
-    .line 24
-    iget-object p1, p1, LL3/z;->a:Ljava/lang/Object;
-
-    .line 25
-    .line 26
-    check-cast p1, Ljava/lang/String;
-
-    .line 27
-    .line 28
-    const-string p2, ".SpeedTestState"
-
-    .line 29
-    .line 30
-    invoke-static {p1, p2}, LA0/b;->k(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 31
-    .line 32
-    .line 33
-    move-result-object p1
-
-    .line 34
-    invoke-direct {p0, p1}, Lga/a;-><init>(Ljava/lang/String;)V
-
-    .line 35
-    .line 36
-    .line 37
-    return-void
-
-    .line 38
-    :pswitch_1
-    iput-object p1, p0, Lia/e;->c:Lia/h;
-
-    .line 39
-    .line 40
-    iget-object p1, p1, LL3/z;->a:Ljava/lang/Object;
-
-    .line 41
-    .line 42
-    check-cast p1, Ljava/lang/String;
-
-    .line 43
-    .line 44
-    const-string p2, ".CheckDevice"
-
-    .line 45
-    .line 46
-    invoke-static {p1, p2}, LA0/b;->k(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
-
-    .line 47
-    .line 48
-    .line 49
-    move-result-object p1
-
-    .line 50
-    invoke-direct {p0, p1}, Lga/a;-><init>(Ljava/lang/String;)V
-
-    .line 51
-    .line 52
-    .line 53
-    return-void
-
-    .line 54
-    nop
-
-    .line 55
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method
 
 
 # virtual methods
-.method public b()V
-    .locals 5
+.method public final create(Ljava/lang/Object;LEe/e;)LEe/e;
+    .locals 8
 
     .line 1
-    iget v0, p0, Lia/e;->b:I
+    new-instance v0, Lia/e;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    iget-object v5, p0, Lia/e;->d:Lia/f;
 
     .line 4
     .line 5
-    .line 6
-    invoke-super {p0}, Lga/a;->b()V
+    iget-object v6, p0, Lia/e;->e:Lia/c;
 
+    .line 6
     .line 7
+    iget-wide v1, p0, Lia/e;->b:J
+
     .line 8
     .line 9
-    return-void
+    iget-wide v3, p0, Lia/e;->c:J
 
     .line 10
-    :pswitch_0
-    invoke-super {p0}, Lga/a;->b()V
-
     .line 11
-    .line 12
-    .line 13
-    iget-object v0, p0, Lia/e;->c:Lia/h;
+    move-object v7, p2
 
+    .line 12
+    invoke-direct/range {v0 .. v7}, Lia/e;-><init>(JJLia/f;Lia/c;LEe/e;)V
+
+    .line 13
     .line 14
     .line 15
-    iget-object v1, v0, Lia/h;->e:Le9/H0;
-
-    .line 16
-    .line 17
-    invoke-static {v1}, Landroidx/lifecycle/S;->j(Landroidx/lifecycle/v;)Landroidx/lifecycle/q;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object v1
-
-    .line 21
-    new-instance v2, Lia/c;
-
-    .line 22
-    .line 23
-    const/4 v3, 0x0
-
-    .line 24
-    const/4 v4, 0x0
-
-    .line 25
-    invoke-direct {v2, v0, v4, v3}, Lia/c;-><init>(Lia/h;LCe/d;I)V
-
-    .line 26
-    .line 27
-    .line 28
-    const/4 v0, 0x3
-
-    .line 29
-    invoke-static {v1, v4, v4, v2, v0}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
-
-    .line 30
-    .line 31
-    .line 32
-    return-void
-
-    .line 33
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    return-object v0
 .end method
 
-.method public final c(Lga/c;)V
-    .locals 5
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
 
     .line 1
-    iget v0, p0, Lia/e;->b:I
+    check-cast p1, Lgf/B;
 
     .line 2
     .line 3
-    iget-object v1, p0, Lia/e;->c:Lia/h;
+    check-cast p2, LEe/e;
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    invoke-virtual {p0, p1, p2}, Lia/e;->create(Ljava/lang/Object;LEe/e;)LEe/e;
 
     .line 6
-    const/4 v3, 0x3
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    check-cast p1, Lia/e;
+
+    .line 10
+    .line 11
+    sget-object p2, LAe/C;->a:LAe/C;
+
+    .line 12
+    .line 13
+    invoke-virtual {p1, p2}, Lia/e;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 8
+
+    .line 1
+    sget-object v0, LFe/a;->a:LFe/a;
+
+    .line 2
+    .line 3
+    iget v1, p0, Lia/e;->a:I
+
+    .line 4
+    .line 5
+    const/4 v2, 0x1
+
+    .line 6
+    if-eqz v1, :cond_1
 
     .line 7
-    packed-switch v0, :pswitch_data_0
-
     .line 8
+    if-ne v1, v2, :cond_0
+
     .line 9
     .line 10
-    invoke-super {p0, p1}, Lga/a;->c(Lga/c;)V
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 11
     .line 12
     .line 13
-    iget p1, p1, Lga/c;->a:I
+    goto :goto_0
 
     .line 14
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalStateException;
+
     .line 15
-    sget-object v0, Lia/g;->a:[Lia/g;
-
     .line 16
-    .line 17
-    const/4 v0, 0x2
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
 
+    .line 17
     .line 18
-    if-ne p1, v0, :cond_0
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
     .line 19
     .line 20
-    iget-object p1, v1, Lia/h;->e:Le9/H0;
-
     .line 21
+    throw p1
+
     .line 22
-    invoke-static {p1}, Landroidx/lifecycle/S;->j(Landroidx/lifecycle/v;)Landroidx/lifecycle/q;
+    :cond_1
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 23
     .line 24
     .line 25
-    move-result-object p1
+    iget-wide v3, p0, Lia/e;->b:J
 
     .line 26
-    new-instance v0, Lia/c;
-
     .line 27
-    .line 28
-    const/4 v4, 0x4
+    iput v2, p0, Lia/e;->a:I
 
+    .line 28
     .line 29
-    invoke-direct {v0, v1, v2, v4}, Lia/c;-><init>(Lia/h;LCe/d;I)V
+    invoke-static {v3, v4, p0}, Lgf/D;->p(JLEe/e;)Ljava/lang/Object;
 
     .line 30
     .line 31
     .line 32
-    invoke-static {p1, v2, v2, v0, v3}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    move-result-object p1
 
     .line 33
+    if-ne p1, v0, :cond_2
+
     .line 34
     .line 35
-    :cond_0
-    return-void
+    return-object v0
 
     .line 36
-    :pswitch_0
-    invoke-super {p0, p1}, Lga/a;->c(Lga/c;)V
+    :cond_2
+    :goto_0
+    iget-wide v0, p0, Lia/e;->c:J
 
     .line 37
     .line 38
+    iget-object p1, p0, Lia/e;->d:Lia/f;
+
     .line 39
-    iget p1, p1, Lga/c;->a:I
-
     .line 40
+    iget-object p1, p1, Lia/f;->g:Ljava/lang/Object;
+
     .line 41
-    sget-object v0, Lia/g;->a:[Lia/g;
-
     .line 42
+    check-cast p1, Lcf/c;
+
     .line 43
-    if-nez p1, :cond_1
-
     .line 44
+    iget-wide v2, p1, Lcf/c;->a:J
+
     .line 45
-    iget-object p1, v1, Lia/h;->e:Le9/H0;
-
     .line 46
-    .line 47
-    invoke-static {p1}, Landroidx/lifecycle/S;->j(Landroidx/lifecycle/v;)Landroidx/lifecycle/q;
+    cmp-long p1, v0, v2
 
+    .line 47
     .line 48
+    if-nez p1, :cond_3
+
     .line 49
     .line 50
-    move-result-object p1
+    iget-object p1, p0, Lia/e;->d:Lia/f;
 
     .line 51
-    new-instance v0, Lia/c;
-
     .line 52
-    .line 53
-    invoke-direct {v0, v1, v2, v3}, Lia/c;-><init>(Lia/h;LCe/d;I)V
+    invoke-virtual {p1}, Lia/f;->f()Z
 
+    .line 53
     .line 54
     .line 55
+    move-result p1
+
     .line 56
-    invoke-static {p1, v2, v2, v0, v3}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    if-eqz p1, :cond_3
 
     .line 57
     .line 58
-    .line 59
-    :cond_1
-    return-void
+    iget-object p1, p0, Lia/e;->d:Lia/f;
 
+    .line 59
     .line 60
-    :pswitch_1
-    invoke-super {p0, p1}, Lga/a;->c(Lga/c;)V
+    iget-object p1, p1, Lia/f;->d:Ljava/lang/Object;
 
     .line 61
     .line 62
+    check-cast p1, Ljf/h;
+
     .line 63
-    iget p1, p1, Lga/c;->a:I
-
     .line 64
+    iget-object v0, p0, Lia/e;->e:Lia/c;
+
     .line 65
-    sget-object v0, Lia/g;->a:[Lia/g;
-
     .line 66
-    .line 67
-    const/4 v0, 0x1
+    iget-wide v6, p0, Lia/e;->c:J
 
+    .line 67
     .line 68
-    if-ne p1, v0, :cond_2
+    iget v2, v0, Lia/c;->a:I
 
     .line 69
     .line 70
-    iget-object p1, v1, Lia/h;->e:Le9/H0;
+    iget-object v3, v0, Lia/c;->b:Ljava/lang/Object;
 
     .line 71
     .line 72
-    invoke-static {p1}, Landroidx/lifecycle/S;->j(Landroidx/lifecycle/v;)Landroidx/lifecycle/q;
+    iget-wide v4, v0, Lia/c;->c:J
 
     .line 73
     .line 74
-    .line 75
-    move-result-object p1
+    new-instance v1, Lia/c;
 
+    .line 75
     .line 76
-    new-instance v4, Lia/c;
+    invoke-direct/range {v1 .. v7}, Lia/c;-><init>(ILjava/lang/Object;JJ)V
 
     .line 77
     .line 78
-    invoke-direct {v4, v1, v2, v0}, Lia/c;-><init>(Lia/h;LCe/d;I)V
-
     .line 79
+    invoke-interface {p1, v1}, Ljf/y;->o(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 80
     .line 81
-    invoke-static {p1, v2, v2, v4, v3}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
-
     .line 82
+    :cond_3
+    sget-object p1, LAe/C;->a:LAe/C;
+
     .line 83
     .line 84
-    :cond_2
-    return-void
-
-    .line 85
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object p1
 .end method

@@ -1,74 +1,74 @@
 package p175m0;
 
-import F0.InterfaceC0428b0;
+import F0.InterfaceC0466b0;
 import F0.L0;
 import androidx.compose.runtime.d;
-import p103h0.a;
+import p106h0.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class G {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Object f41368a;
+    public final Object f41185a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final H f41369b;
+    public final H f41186b;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f41371d;
+    public int f41188d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public G f41372e;
+    public G f41189e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f41373f;
+    public boolean f41190f;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f41370c = -1;
+    public int f41187c = -1;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final InterfaceC0428b0 f41374g = d.j(null);
+    public final InterfaceC0466b0 f41191g = d.j(null);
 
     public G(Object obj, H h5) {
-        this.f41368a = obj;
-        this.f41369b = h5;
+        this.f41185a = obj;
+        this.f41186b = h5;
     }
 
     public final G a() {
-        if (this.f41373f) {
+        if (this.f41190f) {
             a.c("Pin should not be called on an already disposed item ");
         }
-        if (this.f41371d == 0) {
-            this.f41369b.f41375a.add(this);
-            G g10 = (G) ((L0) this.f41374g).getValue();
+        if (this.f41188d == 0) {
+            this.f41186b.f41192a.add(this);
+            G g10 = (G) ((L0) this.f41191g).getValue();
             if (g10 != null) {
                 g10.a();
             } else {
                 g10 = null;
             }
-            this.f41372e = g10;
+            this.f41189e = g10;
         }
-        this.f41371d++;
+        this.f41188d++;
         return this;
     }
 
     public final void b() {
-        if (this.f41373f) {
+        if (this.f41190f) {
             return;
         }
-        if (this.f41371d <= 0) {
+        if (this.f41188d <= 0) {
             a.c("Release should only be called once");
         }
-        int i10 = this.f41371d - 1;
-        this.f41371d = i10;
-        if (i10 == 0) {
-            this.f41369b.f41375a.remove(this);
-            G g10 = this.f41372e;
+        int i7 = this.f41188d - 1;
+        this.f41188d = i7;
+        if (i7 == 0) {
+            this.f41186b.f41192a.remove(this);
+            G g10 = this.f41189e;
             if (g10 != null) {
                 g10.b();
             }
-            this.f41372e = null;
+            this.f41189e = null;
         }
     }
 }

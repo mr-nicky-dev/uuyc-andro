@@ -10,24 +10,24 @@ import java.util.Map;
 public class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f26973a = "c";
+    private static final String f26202a = "c";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final HashMap<String, String> f26974b;
+    private final HashMap<String, String> f26203b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final HashMap<String, Object> f26975c;
+    private final HashMap<String, Object> f26204c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final HashMap<String, String> f26976d;
+    private final HashMap<String, String> f26205d;
 
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private Context f26977a = null;
+        private Context f26206a = null;
 
         public a a(Context context) {
-            this.f26977a = context;
+            this.f26206a = context;
             return this;
         }
 
@@ -37,17 +37,17 @@ public class c {
     }
 
     private c(a aVar) {
-        this.f26974b = new HashMap<>();
-        this.f26975c = new HashMap<>();
-        this.f26976d = new HashMap<>();
+        this.f26203b = new HashMap<>();
+        this.f26204c = new HashMap<>();
+        this.f26205d = new HashMap<>();
         d();
         e();
         f();
         g();
-        if (aVar.f26977a != null) {
-            a(aVar.f26977a);
+        if (aVar.f26206a != null) {
+            a(aVar.f26206a);
         }
-        com.meizu.cloud.pushsdk.d.f.c.c(f26973a, "Subject created successfully.", new Object[0]);
+        com.meizu.cloud.pushsdk.d.f.c.c(f26202a, "Subject created successfully.", new Object[0]);
     }
 
     private void d() {
@@ -67,15 +67,15 @@ public class c {
     }
 
     public Map<String, Object> a() {
-        return this.f26975c;
+        return this.f26204c;
     }
 
     public Map<String, String> b() {
-        return this.f26976d;
+        return this.f26205d;
     }
 
     public Map<String, String> c() {
-        return this.f26974b;
+        return this.f26203b;
     }
 
     public void a(Context context) {
@@ -93,6 +93,6 @@ public class c {
         if (str == null || str2 == null || str.isEmpty() || str2.isEmpty()) {
             return;
         }
-        this.f26976d.put(str, str2);
+        this.f26205d.put(str, str2);
     }
 }

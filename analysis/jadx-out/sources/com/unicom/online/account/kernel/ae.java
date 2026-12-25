@@ -7,7 +7,7 @@ import java.util.concurrent.Executors;
 public final class ae {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static ExecutorService f30398a = Executors.newSingleThreadExecutor();
+    private static ExecutorService f29615a = Executors.newSingleThreadExecutor();
 
     public static void a() {
         z.a();

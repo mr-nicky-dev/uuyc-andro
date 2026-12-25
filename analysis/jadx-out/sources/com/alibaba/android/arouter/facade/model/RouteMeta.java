@@ -7,7 +7,7 @@ import com.alibaba.android.arouter.facade.enums.RouteType;
 import java.util.Map;
 import javax.lang.model.element.Element;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class RouteMeta {
     private Class<?> destination;
@@ -25,8 +25,8 @@ public class RouteMeta {
         this.priority = -1;
     }
 
-    public static RouteMeta build(RouteType routeType, Class<?> cls, String str, String str2, int i10, int i11) {
-        return new RouteMeta(routeType, null, cls, null, str, str2, null, i10, i11);
+    public static RouteMeta build(RouteType routeType, Class<?> cls, String str, String str2, int i7, int i10) {
+        return new RouteMeta(routeType, null, cls, null, str, str2, null, i7, i10);
     }
 
     public Class<?> getDestination() {
@@ -74,8 +74,8 @@ public class RouteMeta {
         return this;
     }
 
-    public RouteMeta setExtra(int i10) {
-        this.extra = i10;
+    public RouteMeta setExtra(int i7) {
+        this.extra = i7;
         return this;
     }
 
@@ -102,8 +102,8 @@ public class RouteMeta {
         return this;
     }
 
-    public RouteMeta setPriority(int i10) {
-        this.priority = i10;
+    public RouteMeta setPriority(int i7) {
+        this.priority = i7;
         return this;
     }
 
@@ -138,8 +138,8 @@ public class RouteMeta {
         return AbstractC0055b.o(sb2, this.name, "'}");
     }
 
-    public static RouteMeta build(RouteType routeType, Class<?> cls, String str, String str2, Map<String, Integer> map, int i10, int i11) {
-        return new RouteMeta(routeType, null, cls, null, str, str2, map, i10, i11);
+    public static RouteMeta build(RouteType routeType, Class<?> cls, String str, String str2, Map<String, Integer> map, int i7, int i10) {
+        return new RouteMeta(routeType, null, cls, null, str, str2, map, i7, i10);
     }
 
     public RouteMeta(Route route, Class<?> cls, RouteType routeType) {
@@ -150,7 +150,7 @@ public class RouteMeta {
         this(routeType, element, null, route.name(), route.path(), route.group(), map, route.priority(), route.extras());
     }
 
-    public RouteMeta(RouteType routeType, Element element, Class<?> cls, String str, String str2, String str3, Map<String, Integer> map, int i10, int i11) {
+    public RouteMeta(RouteType routeType, Element element, Class<?> cls, String str, String str2, String str3, Map<String, Integer> map, int i7, int i10) {
         this.type = routeType;
         this.name = str;
         this.destination = cls;
@@ -158,7 +158,7 @@ public class RouteMeta {
         this.path = str2;
         this.group = str3;
         this.paramsType = map;
-        this.priority = i10;
-        this.extra = i11;
+        this.priority = i7;
+        this.extra = i10;
     }
 }

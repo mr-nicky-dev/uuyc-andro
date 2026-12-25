@@ -1,10 +1,10 @@
 .class public abstract LJ4/o;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final a:Lt8/a;
+.field public static final a:Lio/sentry/internal/debugmeta/c;
 
 
 # direct methods
@@ -28,7 +28,7 @@
     move-result-object v0
 
     .line 9
-    invoke-static {v0}, Lt8/a;->A([Ljava/lang/String;)Lt8/a;
+    invoke-static {v0}, Lio/sentry/internal/debugmeta/c;->x([Ljava/lang/String;)Lio/sentry/internal/debugmeta/c;
 
     .line 10
     .line 11
@@ -36,23 +36,23 @@
     move-result-object v0
 
     .line 13
-    sput-object v0, LJ4/o;->a:Lt8/a;
+    sput-object v0, LJ4/o;->a:Lio/sentry/internal/debugmeta/c;
 
     .line 14
     .line 15
     return-void
 .end method
 
-.method public static a(LK4/c;)I
+.method public static a(LK4/b;)I
     .locals 6
 
     .line 1
-    invoke-virtual {p0}, LK4/c;->c()V
+    invoke-virtual {p0}, LK4/b;->c()V
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, LK4/c;->w()D
+    invoke-virtual {p0}, LK4/b;->D()D
 
     .line 5
     .line 6
@@ -73,7 +73,7 @@
     double-to-int v0, v0
 
     .line 15
-    invoke-virtual {p0}, LK4/c;->w()D
+    invoke-virtual {p0}, LK4/b;->D()D
 
     .line 16
     .line 17
@@ -87,7 +87,7 @@
     double-to-int v1, v4
 
     .line 21
-    invoke-virtual {p0}, LK4/c;->w()D
+    invoke-virtual {p0}, LK4/b;->D()D
 
     .line 22
     .line 23
@@ -102,7 +102,7 @@
 
     .line 27
     :goto_0
-    invoke-virtual {p0}, LK4/c;->k()Z
+    invoke-virtual {p0}, LK4/b;->x()Z
 
     .line 28
     .line 29
@@ -114,7 +114,7 @@
 
     .line 32
     .line 33
-    invoke-virtual {p0}, LK4/c;->O()V
+    invoke-virtual {p0}, LK4/b;->a0()V
 
     .line 34
     .line 35
@@ -123,7 +123,7 @@
 
     .line 37
     :cond_0
-    invoke-virtual {p0}, LK4/c;->g()V
+    invoke-virtual {p0}, LK4/b;->g()V
 
     .line 38
     .line 39
@@ -143,11 +143,11 @@
     return p0
 .end method
 
-.method public static b(LK4/c;F)Landroid/graphics/PointF;
+.method public static b(LK4/b;F)Landroid/graphics/PointF;
     .locals 4
 
     .line 1
-    invoke-virtual {p0}, LK4/c;->C()I
+    invoke-virtual {p0}, LK4/b;->L()I
 
     .line 2
     .line 3
@@ -181,7 +181,7 @@
 
     .line 16
     .line 17
-    invoke-virtual {p0}, LK4/c;->w()D
+    invoke-virtual {p0}, LK4/b;->D()D
 
     .line 18
     .line 19
@@ -192,7 +192,7 @@
     double-to-float v0, v0
 
     .line 22
-    invoke-virtual {p0}, LK4/c;->w()D
+    invoke-virtual {p0}, LK4/b;->D()D
 
     .line 23
     .line 24
@@ -204,7 +204,7 @@
 
     .line 27
     :goto_0
-    invoke-virtual {p0}, LK4/c;->k()Z
+    invoke-virtual {p0}, LK4/b;->x()Z
 
     .line 28
     .line 29
@@ -216,7 +216,7 @@
 
     .line 32
     .line 33
-    invoke-virtual {p0}, LK4/c;->O()V
+    invoke-virtual {p0}, LK4/b;->a0()V
 
     .line 34
     .line 35
@@ -248,7 +248,7 @@
 
     .line 46
     .line 47
-    invoke-virtual {p0}, LK4/c;->C()I
+    invoke-virtual {p0}, LK4/b;->L()I
 
     .line 48
     .line 49
@@ -285,7 +285,7 @@
 
     .line 65
     :cond_2
-    invoke-virtual {p0}, LK4/c;->e()V
+    invoke-virtual {p0}, LK4/b;->e()V
 
     .line 66
     .line 67
@@ -297,7 +297,7 @@
 
     .line 70
     :goto_1
-    invoke-virtual {p0}, LK4/c;->k()Z
+    invoke-virtual {p0}, LK4/b;->x()Z
 
     .line 71
     .line 72
@@ -309,11 +309,11 @@
 
     .line 75
     .line 76
-    sget-object v2, LJ4/o;->a:Lt8/a;
+    sget-object v2, LJ4/o;->a:Lio/sentry/internal/debugmeta/c;
 
     .line 77
     .line 78
-    invoke-virtual {p0, v2}, LK4/c;->H(Lt8/a;)I
+    invoke-virtual {p0, v2}, LK4/b;->Y(Lio/sentry/internal/debugmeta/c;)I
 
     .line 79
     .line 80
@@ -332,12 +332,12 @@
 
     .line 86
     .line 87
-    invoke-virtual {p0}, LK4/c;->L()V
+    invoke-virtual {p0}, LK4/b;->Z()V
 
     .line 88
     .line 89
     .line 90
-    invoke-virtual {p0}, LK4/c;->O()V
+    invoke-virtual {p0}, LK4/b;->a0()V
 
     .line 91
     .line 92
@@ -346,7 +346,7 @@
 
     .line 94
     :cond_3
-    invoke-static {p0}, LJ4/o;->d(LK4/c;)F
+    invoke-static {p0}, LJ4/o;->d(LK4/b;)F
 
     .line 95
     .line 96
@@ -358,7 +358,7 @@
 
     .line 99
     :cond_4
-    invoke-static {p0}, LJ4/o;->d(LK4/c;)F
+    invoke-static {p0}, LJ4/o;->d(LK4/b;)F
 
     .line 100
     .line 101
@@ -370,7 +370,7 @@
 
     .line 104
     :cond_5
-    invoke-virtual {p0}, LK4/c;->j()V
+    invoke-virtual {p0}, LK4/b;->j()V
 
     .line 105
     .line 106
@@ -394,12 +394,12 @@
 
     .line 115
     :cond_6
-    invoke-virtual {p0}, LK4/c;->c()V
+    invoke-virtual {p0}, LK4/b;->c()V
 
     .line 116
     .line 117
     .line 118
-    invoke-virtual {p0}, LK4/c;->w()D
+    invoke-virtual {p0}, LK4/b;->D()D
 
     .line 119
     .line 120
@@ -410,7 +410,7 @@
     double-to-float v0, v2
 
     .line 123
-    invoke-virtual {p0}, LK4/c;->w()D
+    invoke-virtual {p0}, LK4/b;->D()D
 
     .line 124
     .line 125
@@ -422,7 +422,7 @@
 
     .line 128
     :goto_2
-    invoke-virtual {p0}, LK4/c;->C()I
+    invoke-virtual {p0}, LK4/b;->L()I
 
     .line 129
     .line 130
@@ -434,7 +434,7 @@
 
     .line 133
     .line 134
-    invoke-virtual {p0}, LK4/c;->O()V
+    invoke-virtual {p0}, LK4/b;->a0()V
 
     .line 135
     .line 136
@@ -443,7 +443,7 @@
 
     .line 138
     :cond_7
-    invoke-virtual {p0}, LK4/c;->g()V
+    invoke-virtual {p0}, LK4/b;->g()V
 
     .line 139
     .line 140
@@ -466,7 +466,7 @@
     return-object p0
 .end method
 
-.method public static c(LK4/c;F)Ljava/util/ArrayList;
+.method public static c(LK4/b;F)Ljava/util/ArrayList;
     .locals 3
 
     .line 1
@@ -479,13 +479,13 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, LK4/c;->c()V
+    invoke-virtual {p0}, LK4/b;->c()V
 
     .line 7
     .line 8
     .line 9
     :goto_0
-    invoke-virtual {p0}, LK4/c;->C()I
+    invoke-virtual {p0}, LK4/b;->L()I
 
     .line 10
     .line 11
@@ -500,12 +500,12 @@
 
     .line 15
     .line 16
-    invoke-virtual {p0}, LK4/c;->c()V
+    invoke-virtual {p0}, LK4/b;->c()V
 
     .line 17
     .line 18
     .line 19
-    invoke-static {p0, p1}, LJ4/o;->b(LK4/c;F)Landroid/graphics/PointF;
+    invoke-static {p0, p1}, LJ4/o;->b(LK4/b;F)Landroid/graphics/PointF;
 
     .line 20
     .line 21
@@ -518,7 +518,7 @@
     .line 24
     .line 25
     .line 26
-    invoke-virtual {p0}, LK4/c;->g()V
+    invoke-virtual {p0}, LK4/b;->g()V
 
     .line 27
     .line 28
@@ -527,7 +527,7 @@
 
     .line 30
     :cond_0
-    invoke-virtual {p0}, LK4/c;->g()V
+    invoke-virtual {p0}, LK4/b;->g()V
 
     .line 31
     .line 32
@@ -535,11 +535,11 @@
     return-object v0
 .end method
 
-.method public static d(LK4/c;)F
+.method public static d(LK4/b;)F
     .locals 3
 
     .line 1
-    invoke-virtual {p0}, LK4/c;->C()I
+    invoke-virtual {p0}, LK4/b;->L()I
 
     .line 2
     .line 3
@@ -566,7 +566,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {p0}, LK4/c;->w()D
+    invoke-virtual {p0}, LK4/b;->D()D
 
     .line 15
     .line 16
@@ -614,12 +614,12 @@
 
     .line 36
     :cond_1
-    invoke-virtual {p0}, LK4/c;->c()V
+    invoke-virtual {p0}, LK4/b;->c()V
 
     .line 37
     .line 38
     .line 39
-    invoke-virtual {p0}, LK4/c;->w()D
+    invoke-virtual {p0}, LK4/b;->D()D
 
     .line 40
     .line 41
@@ -631,7 +631,7 @@
 
     .line 44
     :goto_0
-    invoke-virtual {p0}, LK4/c;->k()Z
+    invoke-virtual {p0}, LK4/b;->x()Z
 
     .line 45
     .line 46
@@ -643,7 +643,7 @@
 
     .line 49
     .line 50
-    invoke-virtual {p0}, LK4/c;->O()V
+    invoke-virtual {p0}, LK4/b;->a0()V
 
     .line 51
     .line 52
@@ -652,7 +652,7 @@
 
     .line 54
     :cond_2
-    invoke-virtual {p0}, LK4/c;->g()V
+    invoke-virtual {p0}, LK4/b;->g()V
 
     .line 55
     .line 56

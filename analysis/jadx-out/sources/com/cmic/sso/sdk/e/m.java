@@ -10,24 +10,24 @@ import com.huawei.hms.android.SystemUtils;
 import com.xiaomi.mipush.sdk.Constants;
 import java.lang.reflect.Method;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class m {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f23411a = Build.BRAND;
+    private static final String f22641a = Build.BRAND;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final String f23412b = Build.MODEL;
+    private static final String f22642b = Build.MODEL;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final String f23413c = "android" + Build.VERSION.RELEASE;
+    private static final String f22643c = "android" + Build.VERSION.RELEASE;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static final boolean f23414d;
+    private static final boolean f22644d;
 
     static {
-        f23414d = Build.VERSION.SDK_INT <= 28;
+        f22644d = Build.VERSION.SDK_INT <= 28;
     }
 
     public static int a(Context context, boolean z, com.cmic.sso.sdk.a aVar) {
@@ -59,25 +59,25 @@ public class m {
     }
 
     public static String b() {
-        return f23412b;
+        return f22642b;
     }
 
     public static String c() {
-        return f23413c;
+        return f22643c;
     }
 
     public static boolean d() {
-        return f23414d;
+        return f22644d;
     }
 
     public static boolean e() {
-        String str = f23411a;
+        String str = f22641a;
         c.a(Constants.PHONE_BRAND, str);
         return SystemUtils.PRODUCT_HUAWEI.equalsIgnoreCase(str);
     }
 
     public static boolean f() {
-        String str = f23411a;
+        String str = f22641a;
         c.a(Constants.PHONE_BRAND, str);
         return SystemUtils.PRODUCT_HONOR.equalsIgnoreCase(str);
     }
@@ -109,7 +109,7 @@ public class m {
     }
 
     public static String a() {
-        return f23411a;
+        return f22641a;
     }
 
     public static boolean a(Context context) {

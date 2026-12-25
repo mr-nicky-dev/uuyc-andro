@@ -1,6 +1,6 @@
 .class public final Lio/sentry/J2;
 .super Lio/sentry/A2;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -65,7 +65,7 @@
 
     .line 16
     .line 17
-    invoke-static {p1, p3}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p3}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
     .line 19
@@ -143,7 +143,7 @@
     .line 50
     .line 51
     :goto_2
-    invoke-static {v2, p1, p2, p3}, Landroidx/leanback/widget/f0;->i(Lio/sentry/c;Ljava/lang/Boolean;Ljava/lang/Double;Ljava/lang/Double;)Lio/sentry/c;
+    invoke-static {v2, p1, p2, p3}, Lje/c;->u(Lio/sentry/c;Ljava/lang/Boolean;Ljava/lang/Double;Ljava/lang/Double;)Lio/sentry/c;
 
     .line 52
     .line 53
@@ -158,7 +158,7 @@
     return-void
 .end method
 
-.method public static b(Lq5/d;)Lio/sentry/J2;
+.method public static b(LU3/m;)Lio/sentry/J2;
     .locals 5
 
     .line 1
@@ -167,7 +167,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object v0, p0, Lq5/d;->d:Ljava/lang/Object;
+    iget-object v0, p0, LU3/m;->d:Ljava/lang/Object;
 
     .line 5
     .line 6
@@ -183,7 +183,7 @@
 
     .line 11
     .line 12
-    iget-object v2, p0, Lq5/d;->b:Ljava/lang/Object;
+    iget-object v2, p0, LU3/m;->b:Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -191,7 +191,7 @@
 
     .line 15
     .line 16
-    iget-object p0, p0, Lq5/d;->c:Ljava/lang/Object;
+    iget-object p0, p0, LU3/m;->c:Ljava/lang/Object;
 
     .line 17
     .line 18
@@ -231,7 +231,7 @@
 
     .line 35
     .line 36
-    invoke-static {v0, v4, v4, v4}, Landroidx/leanback/widget/f0;->i(Lio/sentry/c;Ljava/lang/Boolean;Ljava/lang/Double;Ljava/lang/Double;)Lio/sentry/c;
+    invoke-static {v0, v4, v4, v4}, Lje/c;->u(Lio/sentry/c;Ljava/lang/Boolean;Ljava/lang/Double;Ljava/lang/Double;)Lio/sentry/c;
 
     .line 37
     .line 38

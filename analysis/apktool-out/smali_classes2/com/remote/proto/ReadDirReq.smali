@@ -1,10 +1,10 @@
 .class public final Lcom/remote/proto/ReadDirReq;
 .super Lcom/remote/proto/FileTransferFtpSendReq;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final o:Ljava/lang/String;
+.field public final e:Ljava/lang/String;
 
 
 # direct methods
@@ -16,7 +16,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -29,7 +29,7 @@
     .line 8
     .line 9
     .line 10
-    iput-object p1, p0, Lcom/remote/proto/ReadDirReq;->o:Ljava/lang/String;
+    iput-object p1, p0, Lcom/remote/proto/ReadDirReq;->e:Ljava/lang/String;
 
     .line 11
     .line 12
@@ -38,19 +38,19 @@
 
 
 # virtual methods
-.method public final Q()Lbc/i6;
+.method public final K0()Ldc/i6;
     .locals 25
 
     .line 1
-    new-instance v0, Lbc/i6;
+    new-instance v0, Ldc/i6;
 
     .line 2
     .line 3
-    new-instance v1, Lbc/o3;
+    new-instance v1, Ldc/o3;
 
     .line 4
     .line 5
-    new-instance v7, Lbc/C5;
+    new-instance v7, Ldc/C5;
 
     .line 6
     .line 7
@@ -58,18 +58,18 @@
 
     .line 8
     .line 9
-    iget-object v2, v11, Lcom/remote/proto/ReadDirReq;->o:Ljava/lang/String;
+    iget-object v2, v11, Lcom/remote/proto/ReadDirReq;->e:Ljava/lang/String;
 
     .line 10
     .line 11
-    sget-object v3, LUf/m;->d:LUf/m;
+    sget-object v3, LWf/m;->d:LWf/m;
 
     .line 12
     .line 13
     const/4 v4, 0x0
 
     .line 14
-    invoke-direct {v7, v4, v2, v3}, Lbc/C5;-><init>(Lbc/i7;Ljava/lang/String;LUf/m;)V
+    invoke-direct {v7, v4, v2, v3}, Ldc/C5;-><init>(Ldc/i7;Ljava/lang/String;LWf/m;)V
 
     .line 15
     .line 16
@@ -96,7 +96,7 @@
     const/4 v8, 0x0
 
     .line 25
-    invoke-direct/range {v1 .. v10}, Lbc/o3;-><init>(Lbc/s3;Lbc/y3;Lbc/c3;Lbc/e3;Lbc/i3;Lbc/C5;Lbc/I2;Lbc/S;I)V
+    invoke-direct/range {v1 .. v10}, Ldc/o3;-><init>(Ldc/s3;Ldc/y3;Ldc/c3;Ldc/e3;Ldc/i3;Ldc/C5;Ldc/I2;Ldc/S;I)V
 
     .line 26
     .line 27
@@ -164,7 +164,7 @@
 
     .line 54
     .line 55
-    invoke-direct/range {v0 .. v24}, Lbc/i6;-><init>(Lbc/D;Lbc/O4;Lbc/o3;Lbc/M0;Lbc/Q7;Lbc/y5;Lbc/W4;Lbc/s7;Lbc/W6;Lbc/I7;Lbc/y6;Lbc/s5;Lbc/e5;Lbc/w7;Lbc/e2;Lbc/M1;Lbc/J;Lbc/M5;Lbc/A7;Lbc/o5;Lbc/q1;Lbc/Q3;II)V
+    invoke-direct/range {v0 .. v24}, Ldc/i6;-><init>(Ldc/D;Ldc/O4;Ldc/o3;Ldc/M0;Ldc/Q7;Ldc/y5;Ldc/W4;Ldc/s7;Ldc/W6;Ldc/I7;Ldc/y6;Ldc/s5;Ldc/e5;Ldc/w7;Ldc/e2;Ldc/M1;Ldc/J;Ldc/M5;Ldc/A7;Ldc/o5;Ldc/q1;Ldc/Q3;II)V
 
     .line 56
     .line 57

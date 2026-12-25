@@ -22,17 +22,17 @@ import com.xiaomi.push.jr;
 import java.nio.ByteBuffer;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class aj {
     public static void a(XMPushService xMPushService) {
-        v vVarM871a = w.m871a(xMPushService.getApplicationContext());
-        if (vVarM871a != null) {
-            bg.b bVarA = w.m871a(xMPushService.getApplicationContext()).a(xMPushService);
-            com.xiaomi.channel.commonutils.logger.b.m165a("prepare account. " + bVarA.f946a);
+        v vVarM870a = w.m870a(xMPushService.getApplicationContext());
+        if (vVarM870a != null) {
+            bg.b bVarA = w.m870a(xMPushService.getApplicationContext()).a(xMPushService);
+            com.xiaomi.channel.commonutils.logger.b.m164a("prepare account. " + bVarA.f946a);
             a(xMPushService, bVarA);
             bg.a().a(bVarA);
-            a(xMPushService, vVarM871a, 172800);
+            a(xMPushService, vVarM870a, 172800);
         }
     }
 
@@ -49,8 +49,8 @@ final class aj {
         return a(str, str2, jaVar, ib.Notification);
     }
 
-    private static void a(XMPushService xMPushService, v vVar, int i10) {
-        by.a(xMPushService).a(new ak("MSAID", i10, xMPushService, vVar));
+    private static void a(XMPushService xMPushService, v vVar, int i7) {
+        by.a(xMPushService).a(new ak("MSAID", i7, xMPushService, vVar));
     }
 
     private static String a(ix ixVar) {
@@ -75,9 +75,9 @@ final class aj {
             String str = vVar.f1021a;
             ixVar.f653a.f580a = str.substring(0, str.indexOf("@"));
             ixVar.f653a.f584c = str.substring(str.indexOf("/") + 1);
-            geVar.a(jl.a(ixVar), vVar.f32251c);
+            geVar.a(jl.a(ixVar), vVar.f31471c);
             geVar.a((short) 1);
-            com.xiaomi.channel.commonutils.logger.b.m165a("try send mi push message. packagename:" + ixVar.f658b + " action:" + ixVar.f651a);
+            com.xiaomi.channel.commonutils.logger.b.m164a("try send mi push message. packagename:" + ixVar.f658b + " action:" + ixVar.f651a);
             return geVar;
         } catch (NullPointerException e5) {
             com.xiaomi.channel.commonutils.logger.b.a(e5);
@@ -89,7 +89,7 @@ final class aj {
         ix ixVar = new ix();
         try {
             jl.a(ixVar, bArr);
-            return a(w.m871a((Context) xMPushService), xMPushService, ixVar);
+            return a(w.m870a((Context) xMPushService), xMPushService, ixVar);
         } catch (jr e5) {
             com.xiaomi.channel.commonutils.logger.b.a(e5);
             return null;
@@ -132,12 +132,12 @@ final class aj {
 
     public static void a(XMPushService xMPushService, String str, byte[] bArr) {
         ds.a(str, xMPushService.getApplicationContext(), bArr);
-        gp gpVarM776a = xMPushService.m776a();
-        if (gpVarM776a != null) {
-            if (gpVarM776a.mo531a()) {
+        gp gpVarM775a = xMPushService.m775a();
+        if (gpVarM775a != null) {
+            if (gpVarM775a.mo530a()) {
                 ge geVarA = a(xMPushService, bArr);
                 if (geVarA != null) {
-                    gpVarM776a.b(geVarA);
+                    gpVarM775a.b(geVarA);
                     return;
                 } else {
                     z.a(xMPushService, str, bArr, ErrorCode.ERROR_INVALID_PAYLOAD, "not a valid message");
@@ -151,12 +151,12 @@ final class aj {
 
     public static void a(XMPushService xMPushService, ix ixVar) {
         ds.a(ixVar.b(), xMPushService.getApplicationContext(), ixVar, -1);
-        gp gpVarM776a = xMPushService.m776a();
-        if (gpVarM776a != null) {
-            if (gpVarM776a.mo531a()) {
-                ge geVarA = a(w.m871a((Context) xMPushService), xMPushService, ixVar);
+        gp gpVarM775a = xMPushService.m775a();
+        if (gpVarM775a != null) {
+            if (gpVarM775a.mo530a()) {
+                ge geVarA = a(w.m870a((Context) xMPushService), xMPushService, ixVar);
                 if (geVarA != null) {
-                    gpVarM776a.b(geVarA);
+                    gpVarM775a.b(geVarA);
                     return;
                 }
                 return;

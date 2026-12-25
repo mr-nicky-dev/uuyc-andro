@@ -6,8 +6,8 @@ import java.util.Locale;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import javax.annotation.Nullable;
-import p109h8.e;
-import p286u.AbstractC2594p;
+import p112h8.e;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes.dex */
 public final class MediaType {
@@ -54,7 +54,7 @@ public final class MediaType {
                     strGroup3 = strGroup3.substring(1, strGroup3.length() - 1);
                 }
                 if (str2 != null && !strGroup3.equalsIgnoreCase(str2)) {
-                    throw new IllegalArgumentException(AbstractC0055b.m(AbstractC2594p.i("Multiple charsets defined: \"", str2, "\" and: \"", strGroup3, "\" for: \""), str, '\"'));
+                    throw new IllegalArgumentException(AbstractC0055b.m(AbstractC2552p.i("Multiple charsets defined: \"", str2, "\" and: \"", strGroup3, "\" for: \""), str, '\"'));
                 }
                 str2 = strGroup3;
             }

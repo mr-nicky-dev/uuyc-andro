@@ -18,155 +18,155 @@ import android.view.View;
 import android.view.animation.DecelerateInterpolator;
 import com.netease.uuremote.R;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PagingIndicator extends View {
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    public static final DecelerateInterpolator f19556A = new DecelerateInterpolator();
+    public static final DecelerateInterpolator f20104A = new DecelerateInterpolator();
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    public static final z0 f19557B;
+    public static final z0 f20105B;
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    public static final z0 f19558C;
+    public static final z0 f20106C;
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    public static final z0 f19559D;
+    public static final z0 f20107D;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public boolean f19560a;
+    public boolean f20108a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f19561b;
+    public final int f20109b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final int f19562c;
+    public final int f20110c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final int f19563d;
+    public final int f20111d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final int f19564e;
+    public final int f20112e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final int f19565f;
+    public final int f20113f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final int f19566g;
+    public final int f20114g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final int f19567h;
+    public final int f20115h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public C1170b0[] f19568i;
+    public C1202b0[] f20116i;
     public int[] j;
     public int[] k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public int[] f19569l;
+    public int[] f20117l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public int f19570m;
+    public int f20118m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public int f19571n;
+    public int f20119n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public int f19572o;
+    public int f20120o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public int f19573p;
+    public int f20121p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public int f19574q;
+    public int f20122q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public final Paint f19575r;
+    public final Paint f20123r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public final Paint f19576s;
+    public final Paint f20124s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public final AnimatorSet f19577t;
+    public final AnimatorSet f20125t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public final AnimatorSet f19578u;
+    public final AnimatorSet f20126u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public final AnimatorSet f19579v;
+    public final AnimatorSet f20127v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public Bitmap f19580w;
+    public Bitmap f20128w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public Paint f19581x;
+    public Paint f20129x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public final Rect f19582y;
+    public final Rect f20130y;
     public final float z;
 
     static {
         Class<Float> cls = Float.class;
-        f19557B = new z0(cls, "alpha", 1);
-        f19558C = new z0(cls, "diameter", 2);
-        f19559D = new z0(cls, "translation_x", 3);
+        f20105B = new z0(cls, "alpha", 1);
+        f20106C = new z0(cls, "diameter", 2);
+        f20107D = new z0(cls, "translation_x", 3);
     }
 
     public PagingIndicator(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
         AnimatorSet animatorSet = new AnimatorSet();
-        this.f19579v = animatorSet;
+        this.f20127v = animatorSet;
         Resources resources = getResources();
-        int[] iArr = O2.a.f10171c;
+        int[] iArr = O2.a.f10253c;
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr, 0, 0);
-        p306v2.Q.m(this, context, iArr, attributeSet, typedArrayObtainStyledAttributes, 0);
+        p305v2.O.m(this, context, iArr, attributeSet, typedArrayObtainStyledAttributes, 0);
         int dimensionPixelOffset = typedArrayObtainStyledAttributes.getDimensionPixelOffset(6, getResources().getDimensionPixelOffset(R.dimen.ov));
-        this.f19562c = dimensionPixelOffset;
-        int i10 = dimensionPixelOffset * 2;
-        this.f19561b = i10;
+        this.f20110c = dimensionPixelOffset;
+        int i7 = dimensionPixelOffset * 2;
+        this.f20109b = i7;
         int dimensionPixelOffset2 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(2, getResources().getDimensionPixelOffset(R.dimen.nv));
-        this.f19565f = dimensionPixelOffset2;
-        int i11 = dimensionPixelOffset2 * 2;
-        this.f19564e = i11;
-        this.f19563d = typedArrayObtainStyledAttributes.getDimensionPixelOffset(5, getResources().getDimensionPixelOffset(R.dimen.uh));
-        this.f19566g = typedArrayObtainStyledAttributes.getDimensionPixelOffset(4, getResources().getDimensionPixelOffset(R.dimen.pw));
+        this.f20113f = dimensionPixelOffset2;
+        int i10 = dimensionPixelOffset2 * 2;
+        this.f20112e = i10;
+        this.f20111d = typedArrayObtainStyledAttributes.getDimensionPixelOffset(5, getResources().getDimensionPixelOffset(R.dimen.uh));
+        this.f20114g = typedArrayObtainStyledAttributes.getDimensionPixelOffset(4, getResources().getDimensionPixelOffset(R.dimen.pw));
         int color = typedArrayObtainStyledAttributes.getColor(3, getResources().getColor(R.color.lb_page_indicator_dot));
         Paint paint = new Paint(1);
-        this.f19575r = paint;
+        this.f20123r = paint;
         paint.setColor(color);
-        this.f19574q = typedArrayObtainStyledAttributes.getColor(0, getResources().getColor(R.color.lb_page_indicator_arrow_background));
-        if (this.f19581x == null && typedArrayObtainStyledAttributes.hasValue(1)) {
+        this.f20122q = typedArrayObtainStyledAttributes.getColor(0, getResources().getColor(R.color.lb_page_indicator_arrow_background));
+        if (this.f20129x == null && typedArrayObtainStyledAttributes.hasValue(1)) {
             setArrowColor(typedArrayObtainStyledAttributes.getColor(1, 0));
         }
         typedArrayObtainStyledAttributes.recycle();
-        this.f19560a = resources.getConfiguration().getLayoutDirection() == 0;
+        this.f20108a = resources.getConfiguration().getLayoutDirection() == 0;
         int color2 = resources.getColor(R.color.lb_page_indicator_arrow_shadow);
         int dimensionPixelSize = resources.getDimensionPixelSize(R.dimen.qv);
-        this.f19567h = dimensionPixelSize;
+        this.f20115h = dimensionPixelSize;
         Paint paint2 = new Paint(1);
-        this.f19576s = paint2;
+        this.f20124s = paint2;
         float dimensionPixelSize2 = resources.getDimensionPixelSize(R.dimen.hw);
         paint2.setShadowLayer(dimensionPixelSize, dimensionPixelSize2, dimensionPixelSize2, color2);
-        this.f19580w = d();
-        this.f19582y = new Rect(0, 0, this.f19580w.getWidth(), this.f19580w.getHeight());
-        float f10 = i11;
-        this.z = this.f19580w.getWidth() / f10;
+        this.f20128w = d();
+        this.f20130y = new Rect(0, 0, this.f20128w.getWidth(), this.f20128w.getHeight());
+        float f10 = i10;
+        this.z = this.f20128w.getWidth() / f10;
         AnimatorSet animatorSet2 = new AnimatorSet();
-        this.f19577t = animatorSet2;
-        z0 z0Var = f19557B;
+        this.f20125t = animatorSet2;
+        z0 z0Var = f20105B;
         ObjectAnimator objectAnimatorOfFloat = ObjectAnimator.ofFloat((Object) null, z0Var, 0.0f, 1.0f);
         objectAnimatorOfFloat.setDuration(167L);
-        DecelerateInterpolator decelerateInterpolator = f19556A;
+        DecelerateInterpolator decelerateInterpolator = f20104A;
         objectAnimatorOfFloat.setInterpolator(decelerateInterpolator);
-        float f11 = i10;
-        z0 z0Var2 = f19558C;
+        float f11 = i7;
+        z0 z0Var2 = f20106C;
         ObjectAnimator objectAnimatorOfFloat2 = ObjectAnimator.ofFloat((Object) null, z0Var2, f11, f10);
         objectAnimatorOfFloat2.setDuration(417L);
         objectAnimatorOfFloat2.setInterpolator(decelerateInterpolator);
         animatorSet2.playTogether(objectAnimatorOfFloat, objectAnimatorOfFloat2, c());
         AnimatorSet animatorSet3 = new AnimatorSet();
-        this.f19578u = animatorSet3;
+        this.f20126u = animatorSet3;
         ObjectAnimator objectAnimatorOfFloat3 = ObjectAnimator.ofFloat((Object) null, z0Var, 1.0f, 0.0f);
         objectAnimatorOfFloat3.setDuration(167L);
         objectAnimatorOfFloat3.setInterpolator(decelerateInterpolator);
@@ -179,7 +179,7 @@ public class PagingIndicator extends View {
     }
 
     private int getDesiredHeight() {
-        return getPaddingBottom() + getPaddingTop() + this.f19564e + this.f19567h;
+        return getPaddingBottom() + getPaddingTop() + this.f20112e + this.f20115h;
     }
 
     private int getDesiredWidth() {
@@ -187,59 +187,59 @@ public class PagingIndicator extends View {
     }
 
     private int getRequiredWidth() {
-        return ((this.f19571n - 3) * this.f19563d) + (this.f19566g * 2) + (this.f19562c * 2);
+        return ((this.f20119n - 3) * this.f20111d) + (this.f20114g * 2) + (this.f20110c * 2);
     }
 
-    private void setSelectedPage(int i10) {
-        if (i10 == this.f19572o) {
+    private void setSelectedPage(int i7) {
+        if (i7 == this.f20120o) {
             return;
         }
-        this.f19572o = i10;
+        this.f20120o = i7;
         a();
     }
 
     public final void a() {
-        int i10;
-        int i11 = 0;
+        int i7;
+        int i10 = 0;
         while (true) {
-            i10 = this.f19572o;
+            i7 = this.f20120o;
             float f10 = -1.0f;
-            if (i11 >= i10) {
+            if (i10 >= i7) {
                 break;
             }
-            this.f19568i[i11].b();
-            C1170b0 c1170b0 = this.f19568i[i11];
-            if (i11 != this.f19573p) {
+            this.f20116i[i10].b();
+            C1202b0 c1202b0 = this.f20116i[i10];
+            if (i10 != this.f20121p) {
                 f10 = 1.0f;
             }
-            c1170b0.f19700h = f10;
-            c1170b0.f19696d = this.k[i11];
-            i11++;
+            c1202b0.f20248h = f10;
+            c1202b0.f20244d = this.k[i10];
+            i10++;
         }
-        C1170b0 c1170b1 = this.f19568i[i10];
-        c1170b1.f19695c = 0.0f;
-        c1170b1.f19696d = 0.0f;
-        PagingIndicator pagingIndicator = c1170b1.j;
-        c1170b1.f19697e = pagingIndicator.f19564e;
-        float f11 = pagingIndicator.f19565f;
-        c1170b1.f19698f = f11;
-        c1170b1.f19699g = f11 * pagingIndicator.z;
-        c1170b1.f19693a = 1.0f;
-        c1170b1.a();
-        C1170b0[] c1170b0Arr = this.f19568i;
-        int i12 = this.f19572o;
-        C1170b0 c1170b2 = c1170b0Arr[i12];
-        c1170b2.f19700h = this.f19573p >= i12 ? 1.0f : -1.0f;
-        c1170b2.f19696d = this.j[i12];
+        C1202b0 c1202b1 = this.f20116i[i7];
+        c1202b1.f20243c = 0.0f;
+        c1202b1.f20244d = 0.0f;
+        PagingIndicator pagingIndicator = c1202b1.j;
+        c1202b1.f20245e = pagingIndicator.f20112e;
+        float f11 = pagingIndicator.f20113f;
+        c1202b1.f20246f = f11;
+        c1202b1.f20247g = f11 * pagingIndicator.z;
+        c1202b1.f20241a = 1.0f;
+        c1202b1.a();
+        C1202b0[] c1202b0Arr = this.f20116i;
+        int i11 = this.f20120o;
+        C1202b0 c1202b2 = c1202b0Arr[i11];
+        c1202b2.f20248h = this.f20121p >= i11 ? 1.0f : -1.0f;
+        c1202b2.f20244d = this.j[i11];
         while (true) {
-            i12++;
-            if (i12 >= this.f19571n) {
+            i11++;
+            if (i11 >= this.f20119n) {
                 return;
             }
-            this.f19568i[i12].b();
-            C1170b0 c1170b3 = this.f19568i[i12];
-            c1170b3.f19700h = 1.0f;
-            c1170b3.f19696d = this.f19569l[i12];
+            this.f20116i[i11].b();
+            C1202b0 c1202b3 = this.f20116i[i11];
+            c1202b3.f20248h = 1.0f;
+            c1202b3.f20244d = this.f20117l[i11];
         }
     }
 
@@ -248,62 +248,62 @@ public class PagingIndicator extends View {
         int paddingTop = getPaddingTop();
         int width = getWidth() - getPaddingRight();
         int requiredWidth = getRequiredWidth();
-        int i10 = (paddingLeft + width) / 2;
-        int i11 = this.f19571n;
-        int[] iArr = new int[i11];
+        int i7 = (paddingLeft + width) / 2;
+        int i10 = this.f20119n;
+        int[] iArr = new int[i10];
         this.j = iArr;
-        int[] iArr2 = new int[i11];
+        int[] iArr2 = new int[i10];
         this.k = iArr2;
-        int[] iArr3 = new int[i11];
-        this.f19569l = iArr3;
-        boolean z = this.f19560a;
-        int i12 = this.f19562c;
-        int i13 = this.f19566g;
-        int i14 = this.f19563d;
-        int i15 = 1;
+        int[] iArr3 = new int[i10];
+        this.f20117l = iArr3;
+        boolean z = this.f20108a;
+        int i11 = this.f20110c;
+        int i12 = this.f20114g;
+        int i13 = this.f20111d;
+        int i14 = 1;
         if (z) {
-            int i16 = i10 - (requiredWidth / 2);
-            iArr[0] = ((i16 + i12) - i14) + i13;
-            iArr2[0] = i16 + i12;
-            iArr3[0] = (i13 * 2) + ((i16 + i12) - (i14 * 2));
-            while (i15 < this.f19571n) {
+            int i15 = i7 - (requiredWidth / 2);
+            iArr[0] = ((i15 + i11) - i13) + i12;
+            iArr2[0] = i15 + i11;
+            iArr3[0] = (i12 * 2) + ((i15 + i11) - (i13 * 2));
+            while (i14 < this.f20119n) {
                 int[] iArr4 = this.j;
                 int[] iArr5 = this.k;
-                int i17 = i15 - 1;
-                iArr4[i15] = iArr5[i17] + i13;
-                iArr5[i15] = iArr5[i17] + i14;
-                this.f19569l[i15] = iArr4[i17] + i13;
-                i15++;
+                int i16 = i14 - 1;
+                iArr4[i14] = iArr5[i16] + i12;
+                iArr5[i14] = iArr5[i16] + i13;
+                this.f20117l[i14] = iArr4[i16] + i12;
+                i14++;
             }
         } else {
-            int i18 = (requiredWidth / 2) + i10;
-            iArr[0] = ((i18 - i12) + i14) - i13;
-            iArr2[0] = i18 - i12;
-            iArr3[0] = ((i14 * 2) + (i18 - i12)) - (i13 * 2);
-            while (i15 < this.f19571n) {
+            int i17 = (requiredWidth / 2) + i7;
+            iArr[0] = ((i17 - i11) + i13) - i12;
+            iArr2[0] = i17 - i11;
+            iArr3[0] = ((i13 * 2) + (i17 - i11)) - (i12 * 2);
+            while (i14 < this.f20119n) {
                 int[] iArr6 = this.j;
                 int[] iArr7 = this.k;
-                int i19 = i15 - 1;
-                iArr6[i15] = iArr7[i19] - i13;
-                iArr7[i15] = iArr7[i19] - i14;
-                this.f19569l[i15] = iArr6[i19] - i13;
-                i15++;
+                int i18 = i14 - 1;
+                iArr6[i14] = iArr7[i18] - i12;
+                iArr7[i14] = iArr7[i18] - i13;
+                this.f20117l[i14] = iArr6[i18] - i12;
+                i14++;
             }
         }
-        this.f19570m = paddingTop + this.f19565f;
+        this.f20118m = paddingTop + this.f20113f;
         a();
     }
 
     public final ObjectAnimator c() {
-        ObjectAnimator objectAnimatorOfFloat = ObjectAnimator.ofFloat((Object) null, f19559D, (-this.f19566g) + this.f19563d, 0.0f);
+        ObjectAnimator objectAnimatorOfFloat = ObjectAnimator.ofFloat((Object) null, f20107D, (-this.f20114g) + this.f20111d, 0.0f);
         objectAnimatorOfFloat.setDuration(417L);
-        objectAnimatorOfFloat.setInterpolator(f19556A);
+        objectAnimatorOfFloat.setInterpolator(f20104A);
         return objectAnimatorOfFloat;
     }
 
     public final Bitmap d() {
-        Bitmap bitmapDecodeResource = BitmapFactory.decodeResource(getResources(), R.drawable.f28714ib);
-        if (this.f19560a) {
+        Bitmap bitmapDecodeResource = BitmapFactory.decodeResource(getResources(), R.drawable.ib);
+        if (this.f20108a) {
             return bitmapDecodeResource;
         }
         Matrix matrix = new Matrix();
@@ -311,22 +311,22 @@ public class PagingIndicator extends View {
         return Bitmap.createBitmap(bitmapDecodeResource, 0, 0, bitmapDecodeResource.getWidth(), bitmapDecodeResource.getHeight(), matrix, false);
     }
 
-    public final void e(int i10, boolean z) {
-        if (this.f19572o == i10) {
+    public final void e(int i7, boolean z) {
+        if (this.f20120o == i7) {
             return;
         }
-        AnimatorSet animatorSet = this.f19579v;
+        AnimatorSet animatorSet = this.f20127v;
         if (animatorSet.isStarted()) {
             animatorSet.end();
         }
-        int i11 = this.f19572o;
-        this.f19573p = i11;
+        int i10 = this.f20120o;
+        this.f20121p = i10;
         if (z) {
-            this.f19578u.setTarget(this.f19568i[i11]);
-            this.f19577t.setTarget(this.f19568i[i10]);
+            this.f20126u.setTarget(this.f20116i[i10]);
+            this.f20125t.setTarget(this.f20116i[i7]);
             animatorSet.start();
         }
-        setSelectedPage(i10);
+        setSelectedPage(i7);
     }
 
     public int[] getDotSelectedLeftX() {
@@ -334,7 +334,7 @@ public class PagingIndicator extends View {
     }
 
     public int[] getDotSelectedRightX() {
-        return this.f19569l;
+        return this.f20117l;
     }
 
     public int[] getDotSelectedX() {
@@ -342,60 +342,60 @@ public class PagingIndicator extends View {
     }
 
     public int getPageCount() {
-        return this.f19571n;
+        return this.f20119n;
     }
 
     @Override // android.view.View
     public final void onDraw(Canvas canvas) {
-        for (int i10 = 0; i10 < this.f19571n; i10++) {
-            C1170b0 c1170b0 = this.f19568i[i10];
-            float f10 = c1170b0.f19696d + c1170b0.f19695c;
-            PagingIndicator pagingIndicator = c1170b0.j;
-            int i11 = pagingIndicator.f19570m;
-            Paint paint = pagingIndicator.f19576s;
-            canvas.drawCircle(f10, i11, c1170b0.f19698f, pagingIndicator.f19575r);
-            if (c1170b0.f19693a > 0.0f) {
-                paint.setColor(c1170b0.f19694b);
-                canvas.drawCircle(f10, pagingIndicator.f19570m, c1170b0.f19698f, paint);
-                Bitmap bitmap = pagingIndicator.f19580w;
-                Rect rect = pagingIndicator.f19582y;
-                float f11 = c1170b0.f19699g;
-                float f12 = pagingIndicator.f19570m;
-                canvas.drawBitmap(bitmap, rect, new Rect((int) (f10 - f11), (int) (f12 - f11), (int) (f10 + f11), (int) (f12 + f11)), pagingIndicator.f19581x);
+        for (int i7 = 0; i7 < this.f20119n; i7++) {
+            C1202b0 c1202b0 = this.f20116i[i7];
+            float f10 = c1202b0.f20244d + c1202b0.f20243c;
+            PagingIndicator pagingIndicator = c1202b0.j;
+            int i10 = pagingIndicator.f20118m;
+            Paint paint = pagingIndicator.f20124s;
+            canvas.drawCircle(f10, i10, c1202b0.f20246f, pagingIndicator.f20123r);
+            if (c1202b0.f20241a > 0.0f) {
+                paint.setColor(c1202b0.f20242b);
+                canvas.drawCircle(f10, pagingIndicator.f20118m, c1202b0.f20246f, paint);
+                Bitmap bitmap = pagingIndicator.f20128w;
+                Rect rect = pagingIndicator.f20130y;
+                float f11 = c1202b0.f20247g;
+                float f12 = pagingIndicator.f20118m;
+                canvas.drawBitmap(bitmap, rect, new Rect((int) (f10 - f11), (int) (f12 - f11), (int) (f10 + f11), (int) (f12 + f11)), pagingIndicator.f20129x);
             }
         }
     }
 
     @Override // android.view.View
-    public final void onMeasure(int i10, int i11) {
+    public final void onMeasure(int i7, int i10) {
         int desiredHeight = getDesiredHeight();
-        int mode = View.MeasureSpec.getMode(i11);
+        int mode = View.MeasureSpec.getMode(i10);
         if (mode == Integer.MIN_VALUE) {
-            desiredHeight = Math.min(desiredHeight, View.MeasureSpec.getSize(i11));
+            desiredHeight = Math.min(desiredHeight, View.MeasureSpec.getSize(i10));
         } else if (mode == 1073741824) {
-            desiredHeight = View.MeasureSpec.getSize(i11);
+            desiredHeight = View.MeasureSpec.getSize(i10);
         }
         int desiredWidth = getDesiredWidth();
-        int mode2 = View.MeasureSpec.getMode(i10);
+        int mode2 = View.MeasureSpec.getMode(i7);
         if (mode2 == Integer.MIN_VALUE) {
-            desiredWidth = Math.min(desiredWidth, View.MeasureSpec.getSize(i10));
+            desiredWidth = Math.min(desiredWidth, View.MeasureSpec.getSize(i7));
         } else if (mode2 == 1073741824) {
-            desiredWidth = View.MeasureSpec.getSize(i10);
+            desiredWidth = View.MeasureSpec.getSize(i7);
         }
         setMeasuredDimension(desiredWidth, desiredHeight);
     }
 
     @Override // android.view.View
-    public final void onRtlPropertiesChanged(int i10) {
-        super.onRtlPropertiesChanged(i10);
-        boolean z = i10 == 0;
-        if (this.f19560a != z) {
-            this.f19560a = z;
-            this.f19580w = d();
-            C1170b0[] c1170b0Arr = this.f19568i;
-            if (c1170b0Arr != null) {
-                for (C1170b0 c1170b0 : c1170b0Arr) {
-                    c1170b0.f19701i = c1170b0.j.f19560a ? 1.0f : -1.0f;
+    public final void onRtlPropertiesChanged(int i7) {
+        super.onRtlPropertiesChanged(i7);
+        boolean z = i7 == 0;
+        if (this.f20108a != z) {
+            this.f20108a = z;
+            this.f20128w = d();
+            C1202b0[] c1202b0Arr = this.f20116i;
+            if (c1202b0Arr != null) {
+                for (C1202b0 c1202b0 : c1202b0Arr) {
+                    c1202b0.f20249i = c1202b0.j.f20108a ? 1.0f : -1.0f;
                 }
             }
             b();
@@ -404,34 +404,34 @@ public class PagingIndicator extends View {
     }
 
     @Override // android.view.View
-    public final void onSizeChanged(int i10, int i11, int i12, int i13) {
-        setMeasuredDimension(i10, i11);
+    public final void onSizeChanged(int i7, int i10, int i11, int i12) {
+        setMeasuredDimension(i7, i10);
         b();
     }
 
-    public void setArrowBackgroundColor(int i10) {
-        this.f19574q = i10;
+    public void setArrowBackgroundColor(int i7) {
+        this.f20122q = i7;
     }
 
-    public void setArrowColor(int i10) {
-        if (this.f19581x == null) {
-            this.f19581x = new Paint();
+    public void setArrowColor(int i7) {
+        if (this.f20129x == null) {
+            this.f20129x = new Paint();
         }
-        this.f19581x.setColorFilter(new PorterDuffColorFilter(i10, PorterDuff.Mode.SRC_IN));
+        this.f20129x.setColorFilter(new PorterDuffColorFilter(i7, PorterDuff.Mode.SRC_IN));
     }
 
-    public void setDotBackgroundColor(int i10) {
-        this.f19575r.setColor(i10);
+    public void setDotBackgroundColor(int i7) {
+        this.f20123r.setColor(i7);
     }
 
-    public void setPageCount(int i10) {
-        if (i10 <= 0) {
+    public void setPageCount(int i7) {
+        if (i7 <= 0) {
             throw new IllegalArgumentException("The page count should be a positive integer");
         }
-        this.f19571n = i10;
-        this.f19568i = new C1170b0[i10];
-        for (int i11 = 0; i11 < this.f19571n; i11++) {
-            this.f19568i[i11] = new C1170b0(this);
+        this.f20119n = i7;
+        this.f20116i = new C1202b0[i7];
+        for (int i10 = 0; i10 < this.f20119n; i10++) {
+            this.f20116i[i10] = new C1202b0(this);
         }
         b();
         setSelectedPage(0);

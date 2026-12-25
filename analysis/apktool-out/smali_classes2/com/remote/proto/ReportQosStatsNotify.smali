@@ -1,6 +1,6 @@
 .class public final Lcom/remote/proto/ReportQosStatsNotify;
-.super Lac/k;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lcc/k;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -8,7 +8,7 @@
 
 .field public d:Ljava/lang/String;
 
-.field public e:Lbc/E7;
+.field public e:Ldc/E7;
 
 
 # direct methods
@@ -16,16 +16,16 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Lac/k;-><init>()V
+    invoke-direct {p0}, Lcc/k;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lbc/E7;->d:Lbc/E7;
+    sget-object v0, Ldc/E7;->d:Ldc/E7;
 
     .line 5
     .line 6
-    iput-object v0, p0, Lcom/remote/proto/ReportQosStatsNotify;->e:Lbc/E7;
+    iput-object v0, p0, Lcom/remote/proto/ReportQosStatsNotify;->e:Ldc/E7;
 
     .line 7
     .line 8
@@ -34,16 +34,16 @@
 
 
 # virtual methods
-.method public final a(Lbc/U3;)V
+.method public final a(Ldc/U3;)V
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, Lac/k;->a(Lbc/U3;)V
+    invoke-super {p0, p1}, Lcc/k;->a(Ldc/U3;)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p1, Lbc/U3;->q:Lbc/U5;
+    iget-object p1, p1, Ldc/U3;->q:Ldc/U5;
 
     .line 5
     .line 6
@@ -51,7 +51,7 @@
 
     .line 7
     .line 8
-    iget-object v0, p1, Lbc/U5;->e:Ljava/lang/String;
+    iget-object v0, p1, Ldc/U5;->e:Ljava/lang/String;
 
     .line 9
     .line 10
@@ -59,7 +59,7 @@
 
     .line 11
     .line 12
-    iget-object v0, p1, Lbc/U5;->d:Ljava/lang/String;
+    iget-object v0, p1, Ldc/U5;->d:Ljava/lang/String;
 
     .line 13
     .line 14
@@ -67,11 +67,11 @@
 
     .line 15
     .line 16
-    iget-object p1, p1, Lbc/U5;->g:Lbc/E7;
+    iget-object p1, p1, Ldc/U5;->g:Ldc/E7;
 
     .line 17
     .line 18
-    iput-object p1, p0, Lcom/remote/proto/ReportQosStatsNotify;->e:Lbc/E7;
+    iput-object p1, p0, Lcom/remote/proto/ReportQosStatsNotify;->e:Ldc/E7;
 
     .line 19
     .line 20

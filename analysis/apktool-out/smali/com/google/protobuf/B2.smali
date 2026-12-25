@@ -1,6 +1,6 @@
 .class public final Lcom/google/protobuf/B2;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/Iterator;
@@ -262,11 +262,11 @@
 
     .line 19
     .line 20
-    iget-object v1, v1, Lio/sentry/cache/tape/d;->c:Lj8/c;
+    iget-object v1, v1, Lio/sentry/cache/tape/d;->c:Lt8/b;
 
     .line 21
     .line 22
-    iget-object v1, v1, Lj8/c;->a:Ljava/lang/Object;
+    iget-object v1, v1, Lt8/b;->b:Ljava/lang/Object;
 
     .line 23
     .line 24
@@ -412,7 +412,7 @@
 
     .line 83
     .line 84
-    invoke-interface {v1, v2, v0, v4, v3}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v2, v0, v4, v3}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 85
     .line 86

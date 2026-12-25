@@ -1,14 +1,14 @@
 .class public final Lo6/a;
-.super Lhe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LE/e;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public f:I
+.field public b:I
 
-.field public g:I
+.field public c:I
 
-.field public final synthetic h:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+.field public final synthetic d:Lcom/google/android/material/behavior/SwipeDismissBehavior;
 
 
 # direct methods
@@ -21,14 +21,14 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lo6/a;->h:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+    iput-object p1, p0, Lo6/a;->d:Lcom/google/android/material/behavior/SwipeDismissBehavior;
 
     .line 5
     .line 6
     const/4 p1, -0x1
 
     .line 7
-    iput p1, p0, Lo6/a;->g:I
+    iput p1, p0, Lo6/a;->c:I
 
     .line 8
     .line 9
@@ -41,7 +41,7 @@
     .locals 1
 
     .line 1
-    iput p2, p0, Lo6/a;->g:I
+    iput p2, p0, Lo6/a;->c:I
 
     .line 2
     .line 3
@@ -53,7 +53,7 @@
     move-result p2
 
     .line 7
-    iput p2, p0, Lo6/a;->f:I
+    iput p2, p0, Lo6/a;->b:I
 
     .line 8
     .line 9
@@ -69,7 +69,7 @@
 
     .line 14
     .line 15
-    iget-object p2, p0, Lo6/a;->h:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+    iget-object p2, p0, Lo6/a;->d:Lcom/google/android/material/behavior/SwipeDismissBehavior;
 
     .line 16
     .line 17
@@ -118,7 +118,7 @@
     int-to-float p3, p3
 
     .line 6
-    iget-object v0, p0, Lo6/a;->h:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+    iget-object v0, p0, Lo6/a;->d:Lcom/google/android/material/behavior/SwipeDismissBehavior;
 
     .line 7
     .line 8
@@ -147,7 +147,7 @@
     mul-float/2addr v1, v0
 
     .line 19
-    iget v0, p0, Lo6/a;->f:I
+    iget v0, p0, Lo6/a;->b:I
 
     .line 20
     .line 21
@@ -250,7 +250,7 @@
     const/4 p3, -0x1
 
     .line 2
-    iput p3, p0, Lo6/a;->g:I
+    iput p3, p0, Lo6/a;->c:I
 
     .line 3
     .line 4
@@ -272,7 +272,7 @@
     const/4 v2, 0x0
 
     .line 12
-    iget-object v3, p0, Lo6/a;->h:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+    iget-object v3, p0, Lo6/a;->d:Lcom/google/android/material/behavior/SwipeDismissBehavior;
 
     .line 13
     .line 14
@@ -283,7 +283,7 @@
 
     .line 16
     .line 17
-    sget-object v5, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v5, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 18
     .line 19
@@ -389,7 +389,7 @@
     move-result v1
 
     .line 62
-    iget v5, p0, Lo6/a;->f:I
+    iget v5, p0, Lo6/a;->b:I
 
     .line 63
     .line 64
@@ -451,7 +451,7 @@
     move-result p2
 
     .line 91
-    iget v0, p0, Lo6/a;->f:I
+    iget v0, p0, Lo6/a;->b:I
 
     .line 92
     .line 93
@@ -471,7 +471,7 @@
     .line 98
     :cond_7
     :goto_2
-    iget p2, p0, Lo6/a;->f:I
+    iget p2, p0, Lo6/a;->b:I
 
     .line 99
     .line 100
@@ -487,7 +487,7 @@
 
     .line 104
     :cond_8
-    iget v0, p0, Lo6/a;->f:I
+    iget v0, p0, Lo6/a;->b:I
 
     .line 105
     .line 106
@@ -525,7 +525,7 @@
     .line 121
     .line 122
     .line 123
-    sget-object p3, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object p3, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 124
     .line 125
@@ -538,11 +538,11 @@
     return-void
 .end method
 
-.method public final T(Landroid/view/View;I)Z
+.method public final V(Landroid/view/View;I)Z
     .locals 2
 
     .line 1
-    iget v0, p0, Lo6/a;->g:I
+    iget v0, p0, Lo6/a;->c:I
 
     .line 2
     .line 3
@@ -558,7 +558,7 @@
     .line 7
     .line 8
     :cond_0
-    iget-object p2, p0, Lo6/a;->h:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+    iget-object p2, p0, Lo6/a;->d:Lcom/google/android/material/behavior/SwipeDismissBehavior;
 
     .line 9
     .line 10
@@ -587,11 +587,11 @@
     return p1
 .end method
 
-.method public final n(Landroid/view/View;I)I
+.method public final q(Landroid/view/View;I)I
     .locals 3
 
     .line 1
-    sget-object v0, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
@@ -621,7 +621,7 @@
 
     .line 13
     :goto_0
-    iget-object v2, p0, Lo6/a;->h:Lcom/google/android/material/behavior/SwipeDismissBehavior;
+    iget-object v2, p0, Lo6/a;->d:Lcom/google/android/material/behavior/SwipeDismissBehavior;
 
     .line 14
     .line 15
@@ -637,7 +637,7 @@
 
     .line 20
     .line 21
-    iget v0, p0, Lo6/a;->f:I
+    iget v0, p0, Lo6/a;->b:I
 
     .line 22
     .line 23
@@ -652,7 +652,7 @@
     sub-int/2addr v0, p1
 
     .line 28
-    iget p1, p0, Lo6/a;->f:I
+    iget p1, p0, Lo6/a;->b:I
 
     .line 29
     .line 30
@@ -660,7 +660,7 @@
 
     .line 31
     :cond_1
-    iget v0, p0, Lo6/a;->f:I
+    iget v0, p0, Lo6/a;->b:I
 
     .line 32
     .line 33
@@ -688,7 +688,7 @@
 
     .line 42
     .line 43
-    iget v0, p0, Lo6/a;->f:I
+    iget v0, p0, Lo6/a;->b:I
 
     .line 44
     .line 45
@@ -704,7 +704,7 @@
 
     .line 50
     :cond_3
-    iget v0, p0, Lo6/a;->f:I
+    iget v0, p0, Lo6/a;->b:I
 
     .line 51
     .line 52
@@ -719,7 +719,7 @@
     sub-int/2addr v0, p1
 
     .line 57
-    iget p1, p0, Lo6/a;->f:I
+    iget p1, p0, Lo6/a;->b:I
 
     .line 58
     .line 59
@@ -727,7 +727,7 @@
 
     .line 60
     :cond_4
-    iget v0, p0, Lo6/a;->f:I
+    iget v0, p0, Lo6/a;->b:I
 
     .line 61
     .line 62
@@ -742,7 +742,7 @@
     sub-int/2addr v0, v1
 
     .line 67
-    iget v1, p0, Lo6/a;->f:I
+    iget v1, p0, Lo6/a;->b:I
 
     .line 68
     .line 69
@@ -777,7 +777,7 @@
     return p1
 .end method
 
-.method public final o(Landroid/view/View;I)I
+.method public final r(Landroid/view/View;I)I
     .locals 0
 
     .line 1
@@ -792,7 +792,7 @@
     return p1
 .end method
 
-.method public final s(Landroid/view/View;)I
+.method public final z(Landroid/view/View;)I
     .locals 0
 
     .line 1

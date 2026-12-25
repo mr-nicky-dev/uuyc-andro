@@ -1,6 +1,6 @@
 .class public abstract Landroidx/leanback/app/OnboardingSupportFragment;
 .super Landroidx/fragment/app/Fragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -113,7 +113,7 @@
 
 
 # virtual methods
-.method public final h(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
+.method public final g(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
     .locals 6
 
     .line 1
@@ -480,16 +480,16 @@
     .end array-data
 .end method
 
-.method public abstract i()I
+.method public abstract h()I
+.end method
+
+.method public abstract j()Ljava/lang/CharSequence;
 .end method
 
 .method public abstract k()Ljava/lang/CharSequence;
 .end method
 
-.method public abstract l()Ljava/lang/CharSequence;
-.end method
-
-.method public final m()V
+.method public final l()V
     .locals 2
 
     .line 1
@@ -509,7 +509,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->i()I
+    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->h()I
 
     .line 9
     .line 10
@@ -537,11 +537,53 @@
 
     .line 21
     .line 22
-    invoke-virtual {p0, v0}, Landroidx/leanback/app/OnboardingSupportFragment;->w(I)V
+    invoke-virtual {p0, v0}, Landroidx/leanback/app/OnboardingSupportFragment;->v(I)V
 
     .line 23
     .line 24
     .line 25
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public final n()V
+    .locals 2
+
+    .line 1
+    iget-boolean v0, p0, Landroidx/leanback/app/OnboardingSupportFragment;->i:Z
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    goto :goto_0
+
+    .line 6
+    :cond_0
+    iget v0, p0, Landroidx/leanback/app/OnboardingSupportFragment;->k:I
+
+    .line 7
+    .line 8
+    if-lez v0, :cond_1
+
+    .line 9
+    .line 10
+    add-int/lit8 v1, v0, -0x1
+
+    .line 11
+    .line 12
+    iput v1, p0, Landroidx/leanback/app/OnboardingSupportFragment;->k:I
+
+    .line 13
+    .line 14
+    invoke-virtual {p0, v0}, Landroidx/leanback/app/OnboardingSupportFragment;->v(I)V
+
+    .line 15
+    .line 16
+    .line 17
     :cond_1
     :goto_0
     return-void
@@ -1090,7 +1132,7 @@
 
     .line 64
     .line 65
-    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->v()V
+    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->t()V
 
     .line 66
     .line 67
@@ -1099,7 +1141,7 @@
 
     .line 69
     :cond_1
-    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->v()V
+    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->t()V
 
     .line 70
     .line 71
@@ -1107,58 +1149,16 @@
     return-void
 .end method
 
-.method public final q()V
-    .locals 2
-
-    .line 1
-    iget-boolean v0, p0, Landroidx/leanback/app/OnboardingSupportFragment;->i:Z
-
-    .line 2
-    .line 3
-    if-nez v0, :cond_0
-
-    .line 4
-    .line 5
-    goto :goto_0
-
-    .line 6
-    :cond_0
-    iget v0, p0, Landroidx/leanback/app/OnboardingSupportFragment;->k:I
-
-    .line 7
-    .line 8
-    if-lez v0, :cond_1
-
-    .line 9
-    .line 10
-    add-int/lit8 v1, v0, -0x1
-
-    .line 11
-    .line 12
-    iput v1, p0, Landroidx/leanback/app/OnboardingSupportFragment;->k:I
-
-    .line 13
-    .line 14
-    invoke-virtual {p0, v0}, Landroidx/leanback/app/OnboardingSupportFragment;->w(I)V
-
-    .line 15
-    .line 16
-    .line 17
-    :cond_1
-    :goto_0
-    return-void
+.method public abstract p()Landroid/view/View;
 .end method
 
-.method public abstract r()Landroid/view/View;
+.method public abstract q()Landroid/view/View;
 .end method
 
-.method public abstract t()Landroid/view/View;
+.method public abstract s()Landroid/view/View;
 .end method
 
-.method public abstract u()Landroid/view/View;
-.end method
-
-.method public final v()V
+.method public final t()V
     .locals 6
 
     .line 1
@@ -1251,7 +1251,7 @@
 
     .line 44
     .line 45
-    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->r()Landroid/view/View;
+    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->p()Landroid/view/View;
 
     .line 46
     .line 47
@@ -1294,7 +1294,7 @@
 
     .line 66
     .line 67
-    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->t()Landroid/view/View;
+    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->q()Landroid/view/View;
 
     .line 68
     .line 69
@@ -1334,7 +1334,7 @@
 
     .line 87
     .line 88
-    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->u()Landroid/view/View;
+    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->s()Landroid/view/View;
 
     .line 89
     .line 90
@@ -1388,7 +1388,7 @@
     .line 115
     .line 116
     .line 117
-    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->i()I
+    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->h()I
 
     .line 118
     .line 119
@@ -1407,7 +1407,7 @@
 
     .line 125
     .line 126
-    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->i()I
+    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->h()I
 
     .line 127
     .line 128
@@ -1438,7 +1438,7 @@
 
     .line 141
     .line 142
-    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->i()I
+    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->h()I
 
     .line 143
     .line 144
@@ -1480,7 +1480,7 @@
 
     .line 161
     .line 162
-    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->l()Ljava/lang/CharSequence;
+    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->k()Ljava/lang/CharSequence;
 
     .line 163
     .line 164
@@ -1497,7 +1497,7 @@
 
     .line 170
     .line 171
-    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->k()Ljava/lang/CharSequence;
+    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->j()Ljava/lang/CharSequence;
 
     .line 172
     .line 173
@@ -1544,7 +1544,7 @@
     move-result-object v0
 
     .line 195
-    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->i()I
+    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->h()I
 
     .line 196
     .line 197
@@ -1743,7 +1743,7 @@
     return-void
 .end method
 
-.method public final w(I)V
+.method public final v(I)V
     .locals 9
 
     .line 1
@@ -1813,7 +1813,7 @@
     move-object v3, p0
 
     .line 34
-    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->h(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
+    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->g(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
 
     .line 35
     .line 36
@@ -1834,7 +1834,7 @@
 
     .line 44
     .line 45
-    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->h(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
+    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->g(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
 
     .line 46
     .line 47
@@ -1863,7 +1863,7 @@
     const/4 v5, 0x1
 
     .line 60
-    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->h(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
+    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->g(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
 
     .line 61
     .line 62
@@ -1884,7 +1884,7 @@
 
     .line 70
     .line 71
-    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->h(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
+    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->g(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
 
     .line 72
     .line 73
@@ -1920,7 +1920,7 @@
     const/4 v5, 0x0
 
     .line 88
-    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->h(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
+    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->g(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
 
     .line 89
     .line 90
@@ -1941,7 +1941,7 @@
 
     .line 98
     .line 99
-    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->h(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
+    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->g(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
 
     .line 100
     .line 101
@@ -1970,7 +1970,7 @@
     const/4 v5, 0x1
 
     .line 114
-    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->h(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
+    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->g(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
 
     .line 115
     .line 116
@@ -1991,7 +1991,7 @@
 
     .line 124
     .line 125
-    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->h(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
+    invoke-virtual/range {v3 .. v8}, Landroidx/leanback/app/OnboardingSupportFragment;->g(Landroid/view/View;ZIJ)Landroid/animation/AnimatorSet;
 
     .line 126
     .line 127
@@ -2035,7 +2035,7 @@
 
     .line 147
     .line 148
-    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->i()I
+    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->h()I
 
     .line 149
     .line 150
@@ -2140,7 +2140,7 @@
 
     .line 202
     :cond_2
-    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->i()I
+    invoke-virtual {p0}, Landroidx/leanback/app/OnboardingSupportFragment;->h()I
 
     .line 203
     .line 204

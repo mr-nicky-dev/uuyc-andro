@@ -1,327 +1,57 @@
-.class public final LM3/d;
-.super Lh3/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final synthetic LM3/d;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
-
-# static fields
-.field public static final d:LM3/d;
-
-.field public static final e:LM3/d;
-
-.field public static final f:LM3/d;
-
-.field public static final g:LM3/d;
-
-.field public static final h:LM3/d;
-
-.field public static final i:LM3/d;
-
-.field public static final j:LM3/d;
-
-.field public static final k:LM3/d;
-
-.field public static final l:LM3/d;
-
-.field public static final m:LM3/d;
+# interfaces
+.implements Ljava/util/concurrent/Callable;
 
 
 # instance fields
-.field public final synthetic c:I
+.field public final synthetic a:I
+
+.field public final synthetic b:Ljava/lang/Object;
+
+.field public final synthetic c:Ljava/lang/Object;
+
+.field public final synthetic d:Ljava/lang/Object;
 
 
 # direct methods
-.method static synthetic constructor <clinit>()V
-    .locals 4
-
-    .line 1
-    new-instance v0, LM3/d;
-
-    .line 2
-    .line 3
-    const/16 v1, 0xc
-
-    .line 4
-    .line 5
-    const/4 v2, 0x0
-
-    .line 6
-    const/16 v3, 0xb
-
-    .line 7
-    .line 8
-    invoke-direct {v0, v3, v1, v2}, LM3/d;-><init>(III)V
-
-    .line 9
-    .line 10
-    .line 11
-    sput-object v0, LM3/d;->d:LM3/d;
-
-    .line 12
-    .line 13
-    new-instance v0, LM3/d;
-
-    .line 14
-    .line 15
-    const/16 v1, 0xd
-
-    .line 16
-    .line 17
-    const/4 v2, 0x1
-
-    .line 18
-    const/16 v3, 0xc
-
-    .line 19
-    .line 20
-    invoke-direct {v0, v3, v1, v2}, LM3/d;-><init>(III)V
-
-    .line 21
-    .line 22
-    .line 23
-    sput-object v0, LM3/d;->e:LM3/d;
-
-    .line 24
-    .line 25
-    new-instance v0, LM3/d;
-
-    .line 26
-    .line 27
-    const/16 v1, 0x10
-
-    .line 28
-    .line 29
-    const/4 v2, 0x2
-
-    .line 30
-    const/16 v3, 0xf
-
-    .line 31
-    .line 32
-    invoke-direct {v0, v3, v1, v2}, LM3/d;-><init>(III)V
-
-    .line 33
-    .line 34
-    .line 35
-    sput-object v0, LM3/d;->f:LM3/d;
-
-    .line 36
-    .line 37
-    new-instance v0, LM3/d;
-
-    .line 38
-    .line 39
-    const/16 v1, 0x11
-
-    .line 40
-    .line 41
-    const/4 v2, 0x3
-
-    .line 42
-    const/16 v3, 0x10
-
-    .line 43
-    .line 44
-    invoke-direct {v0, v3, v1, v2}, LM3/d;-><init>(III)V
-
-    .line 45
-    .line 46
-    .line 47
-    sput-object v0, LM3/d;->g:LM3/d;
-
-    .line 48
-    .line 49
-    new-instance v0, LM3/d;
-
-    .line 50
-    .line 51
-    const/4 v1, 0x2
-
-    .line 52
-    const/4 v2, 0x4
-
-    .line 53
-    const/4 v3, 0x1
-
-    .line 54
-    invoke-direct {v0, v3, v1, v2}, LM3/d;-><init>(III)V
-
-    .line 55
-    .line 56
-    .line 57
-    sput-object v0, LM3/d;->h:LM3/d;
-
-    .line 58
-    .line 59
-    new-instance v0, LM3/d;
-
-    .line 60
-    .line 61
-    const/4 v1, 0x4
-
-    .line 62
-    const/4 v2, 0x5
-
-    .line 63
-    const/4 v3, 0x3
-
-    .line 64
-    invoke-direct {v0, v3, v1, v2}, LM3/d;-><init>(III)V
-
-    .line 65
-    .line 66
-    .line 67
-    sput-object v0, LM3/d;->i:LM3/d;
-
-    .line 68
-    .line 69
-    new-instance v0, LM3/d;
-
-    .line 70
-    .line 71
-    const/4 v1, 0x5
-
-    .line 72
-    const/4 v2, 0x6
-
-    .line 73
-    const/4 v3, 0x4
-
-    .line 74
-    invoke-direct {v0, v3, v1, v2}, LM3/d;-><init>(III)V
-
-    .line 75
-    .line 76
-    .line 77
-    sput-object v0, LM3/d;->j:LM3/d;
-
-    .line 78
-    .line 79
-    new-instance v0, LM3/d;
-
-    .line 80
-    .line 81
-    const/4 v1, 0x7
-
-    .line 82
-    const/4 v2, 0x7
-
-    .line 83
-    const/4 v3, 0x6
-
-    .line 84
-    invoke-direct {v0, v3, v1, v2}, LM3/d;-><init>(III)V
-
-    .line 85
-    .line 86
-    .line 87
-    sput-object v0, LM3/d;->k:LM3/d;
-
-    .line 88
-    .line 89
-    new-instance v0, LM3/d;
-
-    .line 90
-    .line 91
-    const/16 v1, 0x8
-
-    .line 92
-    .line 93
-    const/16 v2, 0x8
-
-    .line 94
-    .line 95
-    const/4 v3, 0x7
-
-    .line 96
-    invoke-direct {v0, v3, v1, v2}, LM3/d;-><init>(III)V
-
-    .line 97
-    .line 98
-    .line 99
-    sput-object v0, LM3/d;->l:LM3/d;
-
-    .line 100
-    .line 101
-    new-instance v0, LM3/d;
-
-    .line 102
-    .line 103
-    const/16 v1, 0x9
-
-    .line 104
-    .line 105
-    const/16 v2, 0x9
-
-    .line 106
-    .line 107
-    const/16 v3, 0x8
-
-    .line 108
-    .line 109
-    invoke-direct {v0, v3, v1, v2}, LM3/d;-><init>(III)V
-
-    .line 110
-    .line 111
-    .line 112
-    sput-object v0, LM3/d;->m:LM3/d;
-
-    .line 113
-    .line 114
-    return-void
-.end method
-
-.method public constructor <init>(I)V
-    .locals 1
-
-    iput p1, p0, LM3/d;->c:I
-
-    packed-switch p1, :pswitch_data_0
-
-    const/16 p1, 0xe
-
-    const/16 v0, 0xf
-
-    .line 2
-    invoke-direct {p0, p1, v0}, Lh3/a;-><init>(II)V
-
-    return-void
-
-    :pswitch_0
-    const/16 p1, 0x13
-
-    const/16 v0, 0x14
-
-    .line 3
-    invoke-direct {p0, p1, v0}, Lh3/a;-><init>(II)V
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0xf
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public synthetic constructor <init>(III)V
+.method public synthetic constructor <init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
     .locals 0
 
     .line 1
-    iput p3, p0, LM3/d;->c:I
+    iput p4, p0, LM3/d;->a:I
 
-    invoke-direct {p0, p1, p2}, Lh3/a;-><init>(II)V
+    .line 2
+    .line 3
+    iput-object p1, p0, LM3/d;->b:Ljava/lang/Object;
 
+    .line 4
+    .line 5
+    iput-object p2, p0, LM3/d;->c:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    iput-object p3, p0, LM3/d;->d:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 10
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(Ln3/a;)V
-    .locals 3
+.method public final call()Ljava/lang/Object;
+    .locals 8
 
     .line 1
-    iget v0, p0, LM3/d;->c:I
+    iget v0, p0, LM3/d;->a:I
 
     .line 2
     .line 3
@@ -330,708 +60,466 @@
     .line 4
     .line 5
     .line 6
-    const-string v0, "ALTER TABLE `WorkSpec` ADD COLUMN `trace_tag` TEXT DEFAULT NULL"
+    iget-object v0, p0, LM3/d;->b:Ljava/lang/Object;
 
     .line 7
     .line 8
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    check-cast v0, Ljava/io/File;
 
     .line 9
     .line 10
-    .line 11
-    return-void
+    iget-object v1, p0, LM3/d;->c:Ljava/lang/Object;
 
+    .line 11
     .line 12
-    :pswitch_0
-    const-string v0, "ALTER TABLE `WorkSpec` ADD COLUMN `required_network_request` BLOB NOT NULL DEFAULT x\'\'"
+    check-cast v1, Lio/sentry/d1;
 
     .line 13
     .line 14
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    iget-object v2, p0, LM3/d;->d:Ljava/lang/Object;
 
     .line 15
     .line 16
-    .line 17
-    return-void
+    check-cast v2, Lio/sentry/e0;
 
+    .line 17
     .line 18
-    :pswitch_1
-    const-string v0, "CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT NOT NULL, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `last_enqueue_time` INTEGER NOT NULL DEFAULT -1, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `period_count` INTEGER NOT NULL DEFAULT 0, `generation` INTEGER NOT NULL DEFAULT 0, `next_schedule_time_override` INTEGER NOT NULL DEFAULT 9223372036854775807, `next_schedule_time_override_generation` INTEGER NOT NULL DEFAULT 0, `stop_reason` INTEGER NOT NULL DEFAULT -256, `required_network_type` INTEGER NOT NULL, `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))"
+    const-string v3, "Failed to serialize profile chunk\n"
 
     .line 19
     .line 20
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    invoke-virtual {v0}, Ljava/io/File;->exists()Z
 
     .line 21
     .line 22
     .line 23
-    const-string v0, "INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`next_schedule_time_override`,`next_schedule_time_override_generation`,`stop_reason`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) SELECT `id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`next_schedule_time_override`,`next_schedule_time_override_generation`,`stop_reason`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers` FROM `WorkSpec`"
+    move-result v4
 
     .line 24
-    .line 25
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    if-eqz v4, :cond_1
 
+    .line 25
     .line 26
+    invoke-virtual {v0}, Ljava/io/File;->getPath()Ljava/lang/String;
+
     .line 27
     .line 28
-    const-string v0, "DROP TABLE `WorkSpec`"
-
     .line 29
+    move-result-object v4
+
     .line 30
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    const-wide/32 v5, 0x3200000
 
     .line 31
     .line 32
     .line 33
-    const-string v0, "ALTER TABLE `_new_WorkSpec` RENAME TO `WorkSpec`"
+    invoke-static {v5, v6, v4}, Landroid/support/v4/media/session/f;->y0(JLjava/lang/String;)[B
 
     .line 34
     .line 35
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
     .line 36
+    move-result-object v4
+
     .line 37
+    :try_start_0
+    new-instance v5, Ljava/lang/String;
+
     .line 38
-    const-string v0, "CREATE INDEX IF NOT EXISTS `index_WorkSpec_schedule_requested_at` ON `WorkSpec` (`schedule_requested_at`)"
-
     .line 39
-    .line 40
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    invoke-static {v4}, Lio/sentry/vendor/a;->a([B)[B
 
+    .line 40
     .line 41
     .line 42
+    move-result-object v4
+
     .line 43
-    const-string v0, "CREATE INDEX IF NOT EXISTS `index_WorkSpec_last_enqueue_time` ON `WorkSpec` (`last_enqueue_time`)"
+    const-string v6, "US-ASCII"
 
     .line 44
     .line 45
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    invoke-direct {v5, v4, v6}, Ljava/lang/String;-><init>([BLjava/lang/String;)V
+    :try_end_0
+    .catch Ljava/io/UnsupportedEncodingException; {:try_start_0 .. :try_end_0} :catch_1
 
     .line 46
     .line 47
     .line 48
-    const-string v0, "UPDATE WorkSpec SET `last_enqueue_time` = -1 WHERE `last_enqueue_time` = 0"
+    invoke-virtual {v5}, Ljava/lang/String;->isEmpty()Z
 
     .line 49
     .line 50
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
     .line 51
-    .line 52
-    .line 53
-    return-void
+    move-result v4
 
+    .line 52
+    if-nez v4, :cond_0
+
+    .line 53
     .line 54
-    :pswitch_2
-    const-string v0, "ALTER TABLE `WorkSpec` ADD COLUMN `stop_reason` INTEGER NOT NULL DEFAULT -256"
+    iput-object v5, v1, Lio/sentry/d1;->l:Ljava/lang/String;
 
     .line 55
     .line 56
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    :try_start_1
+    new-instance v4, Ljava/io/ByteArrayOutputStream;
 
     .line 57
     .line 58
+    invoke-direct {v4}, Ljava/io/ByteArrayOutputStream;-><init>()V
+    :try_end_1
+    .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_0
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
     .line 59
-    return-void
-
     .line 60
-    :pswitch_3
-    const-string v0, "ALTER TABLE `WorkSpec` ADD COLUMN `next_schedule_time_override` INTEGER NOT NULL DEFAULT 9223372036854775807"
-
     .line 61
-    .line 62
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    :try_start_2
+    new-instance v5, Ljava/io/BufferedWriter;
 
+    .line 62
     .line 63
+    new-instance v6, Ljava/io/OutputStreamWriter;
+
     .line 64
     .line 65
-    const-string v0, "ALTER TABLE `WorkSpec` ADD COLUMN `next_schedule_time_override_generation` INTEGER NOT NULL DEFAULT 0"
+    sget-object v7, Lio/sentry/M1;->d:Ljava/nio/charset/Charset;
 
     .line 66
     .line 67
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    invoke-direct {v6, v4, v7}, Ljava/io/OutputStreamWriter;-><init>(Ljava/io/OutputStream;Ljava/nio/charset/Charset;)V
 
     .line 68
     .line 69
     .line 70
-    return-void
+    invoke-direct {v5, v6}, Ljava/io/BufferedWriter;-><init>(Ljava/io/Writer;)V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_1
 
     .line 71
-    :pswitch_4
-    const-string v0, "CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT NOT NULL, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `last_enqueue_time` INTEGER NOT NULL, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `period_count` INTEGER NOT NULL DEFAULT 0, `generation` INTEGER NOT NULL DEFAULT 0, `required_network_type` INTEGER NOT NULL, `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))"
-
     .line 72
     .line 73
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    :try_start_3
+    invoke-interface {v2, v1, v5}, Lio/sentry/e0;->e(Ljava/lang/Object;Ljava/io/BufferedWriter;)V
 
     .line 74
     .line 75
     .line 76
-    const-string v0, "INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) SELECT `id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`period_count`,`generation`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers` FROM `WorkSpec`"
+    invoke-virtual {v4}, Ljava/io/ByteArrayOutputStream;->toByteArray()[B
 
     .line 77
     .line 78
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
     .line 79
-    .line 80
-    .line 81
-    const-string v0, "DROP TABLE `WorkSpec`"
+    move-result-object v1
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_2
 
+    .line 80
+    :try_start_4
+    invoke-virtual {v5}, Ljava/io/Writer;->close()V
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
+    .line 81
     .line 82
     .line 83
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    :try_start_5
+    invoke-virtual {v4}, Ljava/io/ByteArrayOutputStream;->close()V
+    :try_end_5
+    .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_0
+    .catchall {:try_start_5 .. :try_end_5} :catchall_0
 
     .line 84
     .line 85
     .line 86
-    const-string v0, "ALTER TABLE `_new_WorkSpec` RENAME TO `WorkSpec`"
+    invoke-virtual {v0}, Ljava/io/File;->delete()Z
 
     .line 87
     .line 88
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
     .line 89
+    return-object v1
+
     .line 90
+    :catchall_0
+    move-exception v1
+
     .line 91
-    const-string v0, "CREATE INDEX IF NOT EXISTS `index_WorkSpec_schedule_requested_at` ON `WorkSpec` (`schedule_requested_at`)"
+    goto :goto_4
 
     .line 92
+    :catch_0
+    move-exception v1
+
     .line 93
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    goto :goto_3
 
     .line 94
+    :catchall_1
+    move-exception v1
+
     .line 95
+    goto :goto_1
+
     .line 96
-    const-string v0, "CREATE INDEX IF NOT EXISTS `index_WorkSpec_last_enqueue_time` ON `WorkSpec` (`last_enqueue_time`)"
+    :catchall_2
+    move-exception v1
 
     .line 97
-    .line 98
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    :try_start_6
+    invoke-virtual {v5}, Ljava/io/Writer;->close()V
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_3
 
+    .line 98
     .line 99
     .line 100
+    goto :goto_0
+
     .line 101
-    return-void
+    :catchall_3
+    move-exception v2
 
     .line 102
-    :pswitch_5
-    const-string v0, "CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `last_enqueue_time` INTEGER NOT NULL, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `period_count` INTEGER NOT NULL DEFAULT 0, `required_network_type` INTEGER NOT NULL, `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))"
+    :try_start_7
+    invoke-virtual {v1, v2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
 
     .line 103
     .line 104
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
     .line 105
-    .line 106
-    .line 107
-    const-string v0, "INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`last_enqueue_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) SELECT `id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`period_start_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers` FROM `WorkSpec`"
+    :goto_0
+    throw v1
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_1
 
+    .line 106
+    :goto_1
+    :try_start_8
+    invoke-virtual {v4}, Ljava/io/ByteArrayOutputStream;->close()V
+    :try_end_8
+    .catchall {:try_start_8 .. :try_end_8} :catchall_4
+
+    .line 107
     .line 108
     .line 109
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    goto :goto_2
 
     .line 110
-    .line 111
-    .line 112
-    const-string v0, "DROP TABLE `WorkSpec`"
+    :catchall_4
+    move-exception v2
 
+    .line 111
+    :try_start_9
+    invoke-virtual {v1, v2}, Ljava/lang/Throwable;->addSuppressed(Ljava/lang/Throwable;)V
+
+    .line 112
     .line 113
     .line 114
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    :goto_2
+    throw v1
+    :try_end_9
+    .catch Ljava/io/IOException; {:try_start_9 .. :try_end_9} :catch_0
+    .catchall {:try_start_9 .. :try_end_9} :catchall_0
 
     .line 115
+    :goto_3
+    :try_start_a
+    new-instance v2, Lio/sentry/exception/b;
+
     .line 116
     .line 117
-    const-string v0, "ALTER TABLE `_new_WorkSpec` RENAME TO `WorkSpec`"
+    invoke-virtual {v1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     .line 118
     .line 119
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
     .line 120
+    move-result-object v1
+
     .line 121
+    new-instance v4, Ljava/lang/StringBuilder;
+
     .line 122
-    const-string v0, "CREATE INDEX IF NOT EXISTS `index_WorkSpec_schedule_requested_at` ON `WorkSpec` (`schedule_requested_at`)"
-
     .line 123
-    .line 124
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    invoke-direct {v4, v3}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 124
     .line 125
     .line 126
-    .line 127
-    const-string v0, "CREATE INDEX IF NOT EXISTS `index_WorkSpec_last_enqueue_time` ON `WorkSpec` (`last_enqueue_time`)"
+    invoke-virtual {v4, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 127
     .line 128
     .line 129
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 130
     .line 131
     .line 132
-    const-string v0, "UPDATE workspec SET period_count = 1 WHERE last_enqueue_time <> 0 AND interval_duration <> 0"
+    move-result-object v1
 
     .line 133
-    .line 134
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    invoke-direct {v2, v1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
 
+    .line 134
     .line 135
     .line 136
+    throw v2
+    :try_end_a
+    .catchall {:try_start_a .. :try_end_a} :catchall_0
+
     .line 137
-    new-instance v0, Landroid/content/ContentValues;
+    :goto_4
+    invoke-virtual {v0}, Ljava/io/File;->delete()Z
 
     .line 138
     .line 139
-    const/4 v1, 0x1
-
     .line 140
-    invoke-direct {v0, v1}, Landroid/content/ContentValues;-><init>(I)V
+    throw v1
 
     .line 141
+    :cond_0
+    new-instance v0, Lio/sentry/exception/b;
+
     .line 142
     .line 143
-    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+    const-string v1, "Profiling trace file is empty"
 
     .line 144
     .line 145
+    invoke-direct {v0, v1}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
+
     .line 146
-    move-result-wide v1
-
     .line 147
-    invoke-static {v1, v2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
     .line 148
+    throw v0
+
     .line 149
+    :catch_1
+    move-exception v0
+
     .line 150
-    move-result-object v1
+    new-instance v1, Ljava/lang/AssertionError;
 
     .line 151
-    const-string v2, "last_enqueue_time"
-
     .line 152
-    .line 153
-    invoke-virtual {v0, v2, v1}, Landroid/content/ContentValues;->put(Ljava/lang/String;Ljava/lang/Long;)V
+    invoke-direct {v1, v0}, Ljava/lang/AssertionError;-><init>(Ljava/lang/Object;)V
 
+    .line 153
     .line 154
     .line 155
+    throw v1
+
     .line 156
-    const/4 v1, 0x0
+    :cond_1
+    new-instance v1, Lio/sentry/exception/b;
 
     .line 157
-    new-array v1, v1, [Ljava/lang/Object;
-
     .line 158
-    .line 159
-    invoke-interface {p1, v0, v1}, Ln3/a;->h0(Landroid/content/ContentValues;[Ljava/lang/Object;)I
+    invoke-virtual {v0}, Ljava/io/File;->getName()Ljava/lang/String;
 
+    .line 159
     .line 160
     .line 161
+    move-result-object v0
+
     .line 162
-    return-void
+    const-string v2, "Dropping profile chunk, because the file \'"
 
     .line 163
-    :pswitch_6
-    const-string v0, "CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (`id` TEXT NOT NULL, `state` INTEGER NOT NULL, `worker_class_name` TEXT NOT NULL, `input_merger_class_name` TEXT, `input` BLOB NOT NULL, `output` BLOB NOT NULL, `initial_delay` INTEGER NOT NULL, `interval_duration` INTEGER NOT NULL, `flex_duration` INTEGER NOT NULL, `run_attempt_count` INTEGER NOT NULL, `backoff_policy` INTEGER NOT NULL, `backoff_delay_duration` INTEGER NOT NULL, `period_start_time` INTEGER NOT NULL, `minimum_retention_duration` INTEGER NOT NULL, `schedule_requested_at` INTEGER NOT NULL, `run_in_foreground` INTEGER NOT NULL, `out_of_quota_policy` INTEGER NOT NULL, `required_network_type` INTEGER NOT NULL, `requires_charging` INTEGER NOT NULL, `requires_device_idle` INTEGER NOT NULL, `requires_battery_not_low` INTEGER NOT NULL, `requires_storage_not_low` INTEGER NOT NULL, `trigger_content_update_delay` INTEGER NOT NULL, `trigger_max_content_delay` INTEGER NOT NULL, `content_uri_triggers` BLOB NOT NULL, PRIMARY KEY(`id`))"
-
     .line 164
-    .line 165
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    const-string v3, "\' doesn\'t exists"
 
+    .line 165
     .line 166
+    invoke-static {v2, v0, v3}, LH/b;->h(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
     .line 167
     .line 168
-    const-string v0, "INSERT INTO `_new_WorkSpec` (`id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`period_start_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers`) SELECT `id`,`state`,`worker_class_name`,`input_merger_class_name`,`input`,`output`,`initial_delay`,`interval_duration`,`flex_duration`,`run_attempt_count`,`backoff_policy`,`backoff_delay_duration`,`period_start_time`,`minimum_retention_duration`,`schedule_requested_at`,`run_in_foreground`,`out_of_quota_policy`,`required_network_type`,`requires_charging`,`requires_device_idle`,`requires_battery_not_low`,`requires_storage_not_low`,`trigger_content_update_delay`,`trigger_max_content_delay`,`content_uri_triggers` FROM `WorkSpec`"
-
     .line 169
+    move-result-object v0
+
     .line 170
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    invoke-direct {v1, v0}, Ljava/lang/Exception;-><init>(Ljava/lang/String;)V
 
     .line 171
     .line 172
     .line 173
-    const-string v0, "DROP TABLE `WorkSpec`"
+    throw v1
 
     .line 174
-    .line 175
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    :pswitch_0
+    iget-object v0, p0, LM3/d;->b:Ljava/lang/Object;
 
+    .line 175
     .line 176
+    check-cast v0, LM3/e;
+
     .line 177
     .line 178
-    const-string v0, "ALTER TABLE `_new_WorkSpec` RENAME TO `WorkSpec`"
+    iget-object v1, p0, LM3/d;->c:Ljava/lang/Object;
 
     .line 179
     .line 180
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    check-cast v1, Ljava/util/ArrayList;
 
     .line 181
     .line 182
+    iget-object v2, p0, LM3/d;->d:Ljava/lang/Object;
+
     .line 183
-    const-string v0, "CREATE INDEX IF NOT EXISTS `index_WorkSpec_schedule_requested_at` ON `WorkSpec` (`schedule_requested_at`)"
-
     .line 184
-    .line 185
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    check-cast v2, Ljava/lang/String;
 
+    .line 185
     .line 186
+    iget-object v0, v0, LM3/e;->e:Landroidx/work/impl/WorkDatabase;
+
     .line 187
     .line 188
-    const-string v0, "CREATE INDEX IF NOT EXISTS `index_WorkSpec_period_start_time` ON `WorkSpec` (`period_start_time`)"
+    invoke-virtual {v0}, Landroidx/work/impl/WorkDatabase;->v()LU3/r;
 
     .line 189
     .line 190
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
     .line 191
+    move-result-object v3
+
     .line 192
+    invoke-virtual {v3, v2}, LU3/r;->e(Ljava/lang/String;)Ljava/util/ArrayList;
+
     .line 193
-    return-void
-
     .line 194
-    :pswitch_7
-    const-string v0, "ALTER TABLE workspec ADD COLUMN `run_in_foreground` INTEGER NOT NULL DEFAULT 0"
-
     .line 195
+    move-result-object v3
+
     .line 196
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    invoke-virtual {v1, v3}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
     .line 197
     .line 198
     .line 199
-    return-void
+    invoke-virtual {v0}, Landroidx/work/impl/WorkDatabase;->u()LU3/p;
 
     .line 200
-    :pswitch_8
-    const-string v0, "\n    CREATE INDEX IF NOT EXISTS `index_WorkSpec_period_start_time` ON `workspec`(`period_start_time`)\n    "
-
     .line 201
     .line 202
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    move-result-object v0
 
     .line 203
+    invoke-virtual {v0, v2}, LU3/p;->h(Ljava/lang/String;)LU3/o;
+
     .line 204
     .line 205
-    return-void
-
     .line 206
-    :pswitch_9
-    const-string v0, "\n    CREATE TABLE IF NOT EXISTS `WorkProgress` (`work_spec_id` TEXT NOT NULL, `progress`\n    BLOB NOT NULL, PRIMARY KEY(`work_spec_id`), FOREIGN KEY(`work_spec_id`)\n    REFERENCES `WorkSpec`(`id`) ON UPDATE CASCADE ON DELETE CASCADE )\n    "
+    move-result-object v0
 
     .line 207
+    return-object v0
+
     .line 208
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
+    nop
 
     .line 209
-    .line 210
-    .line 211
-    return-void
-
-    .line 212
-    :pswitch_a
-    const-string v0, "ALTER TABLE workspec ADD COLUMN `trigger_content_update_delay` INTEGER NOT NULL DEFAULT -1"
-
-    .line 213
-    .line 214
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 215
-    .line 216
-    .line 217
-    const-string v0, "ALTER TABLE workspec ADD COLUMN `trigger_max_content_delay` INTEGER NOT NULL DEFAULT -1"
-
-    .line 218
-    .line 219
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 220
-    .line 221
-    .line 222
-    return-void
-
-    .line 223
-    :pswitch_b
-    const-string v0, "\n    UPDATE workspec SET schedule_requested_at = 0\n    WHERE state NOT IN (2, 3, 5)\n        AND schedule_requested_at = -1\n        AND interval_duration <> 0\n    "
-
-    .line 224
-    .line 225
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 226
-    .line 227
-    .line 228
-    return-void
-
-    .line 229
-    :pswitch_c
-    const-string v0, "\n    CREATE TABLE IF NOT EXISTS `SystemIdInfo` (`work_spec_id` TEXT NOT NULL, `system_id`\n    INTEGER NOT NULL, PRIMARY KEY(`work_spec_id`), FOREIGN KEY(`work_spec_id`)\n    REFERENCES `WorkSpec`(`id`) ON UPDATE CASCADE ON DELETE CASCADE )\n    "
-
-    .line 230
-    .line 231
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 232
-    .line 233
-    .line 234
-    const-string v0, "\n    INSERT INTO SystemIdInfo(work_spec_id, system_id)\n    SELECT work_spec_id, alarm_id AS system_id FROM alarmInfo\n    "
-
-    .line 235
-    .line 236
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 237
-    .line 238
-    .line 239
-    const-string v0, "DROP TABLE IF EXISTS alarmInfo"
-
-    .line 240
-    .line 241
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 242
-    .line 243
-    .line 244
-    const-string v0, "\n                INSERT OR IGNORE INTO worktag(tag, work_spec_id)\n                SELECT worker_class_name AS tag, id AS work_spec_id FROM workspec\n                "
-
-    .line 245
-    .line 246
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 247
-    .line 248
-    .line 249
-    return-void
-
-    .line 250
-    :pswitch_d
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 251
-    .line 252
-    const-string v1, "UPDATE WorkSpec\n                SET input_merger_class_name = \'"
-
-    .line 253
-    .line 254
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 255
-    .line 256
-    .line 257
-    const-class v1, Landroidx/work/OverwritingInputMerger;
-
-    .line 258
-    .line 259
-    invoke-virtual {v1}, Ljava/lang/Class;->getName()Ljava/lang/String;
-
-    .line 260
-    .line 261
-    .line 262
-    move-result-object v1
-
-    .line 263
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 264
-    .line 265
-    .line 266
-    const-string v1, "\'\n                WHERE input_merger_class_name IS NULL\n                "
-
-    .line 267
-    .line 268
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 269
-    .line 270
-    .line 271
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 272
-    .line 273
-    .line 274
-    move-result-object v0
-
-    .line 275
-    invoke-static {v0}, LXe/p;->O(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 276
-    .line 277
-    .line 278
-    move-result-object v0
-
-    .line 279
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 280
-    .line 281
-    .line 282
-    const-string v0, "CREATE TABLE IF NOT EXISTS `_new_WorkSpec` (\n                `id` TEXT NOT NULL,\n                `state` INTEGER NOT NULL,\n                `worker_class_name` TEXT NOT NULL,\n                `input_merger_class_name` TEXT NOT NULL,\n                `input` BLOB NOT NULL,\n                `output` BLOB NOT NULL,\n                `initial_delay` INTEGER NOT NULL,\n                `interval_duration` INTEGER NOT NULL,\n                `flex_duration` INTEGER NOT NULL,\n                `run_attempt_count` INTEGER NOT NULL,\n                `backoff_policy` INTEGER NOT NULL,\n                `backoff_delay_duration` INTEGER NOT NULL,\n                `last_enqueue_time` INTEGER NOT NULL,\n                `minimum_retention_duration` INTEGER NOT NULL,\n                `schedule_requested_at` INTEGER NOT NULL,\n                `run_in_foreground` INTEGER NOT NULL,\n                `out_of_quota_policy` INTEGER NOT NULL,\n                `period_count` INTEGER NOT NULL DEFAULT 0,\n                `generation` INTEGER NOT NULL DEFAULT 0,\n                `required_network_type` INTEGER NOT NULL,\n                `requires_charging` INTEGER NOT NULL,\n                `requires_device_idle` INTEGER NOT NULL,\n                `requires_battery_not_low` INTEGER NOT NULL,\n                `requires_storage_not_low` INTEGER NOT NULL,\n                `trigger_content_update_delay` INTEGER NOT NULL,\n                `trigger_max_content_delay` INTEGER NOT NULL,\n                `content_uri_triggers` BLOB NOT NULL,\n                PRIMARY KEY(`id`)\n                )"
-
-    .line 283
-    .line 284
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 285
-    .line 286
-    .line 287
-    const-string v0, "INSERT INTO `_new_WorkSpec` (\n            `id`,\n            `state`,\n            `worker_class_name`,\n            `input_merger_class_name`,\n            `input`,\n            `output`,\n            `initial_delay`,\n            `interval_duration`,\n            `flex_duration`,\n            `run_attempt_count`,\n            `backoff_policy`,\n            `backoff_delay_duration`,\n            `last_enqueue_time`,\n            `minimum_retention_duration`,\n            `schedule_requested_at`,\n            `run_in_foreground`,\n            `out_of_quota_policy`,\n            `period_count`,\n            `generation`,\n            `required_network_type`,\n            `requires_charging`,\n            `requires_device_idle`,\n            `requires_battery_not_low`,\n            `requires_storage_not_low`,\n            `trigger_content_update_delay`,\n            `trigger_max_content_delay`,\n            `content_uri_triggers`\n            ) SELECT\n            `id`,\n            `state`,\n            `worker_class_name`,\n            `input_merger_class_name`,\n            `input`,\n            `output`,\n            `initial_delay`,\n            `interval_duration`,\n            `flex_duration`,\n            `run_attempt_count`,\n            `backoff_policy`,\n            `backoff_delay_duration`,\n            `last_enqueue_time`,\n            `minimum_retention_duration`,\n            `schedule_requested_at`,\n            `run_in_foreground`,\n            `out_of_quota_policy`,\n            `period_count`,\n            `generation`,\n            `required_network_type`,\n            `requires_charging`,\n            `requires_device_idle`,\n            `requires_battery_not_low`,\n            `requires_storage_not_low`,\n            `trigger_content_update_delay`,\n            `trigger_max_content_delay`,\n            `content_uri_triggers`\n            FROM `WorkSpec`"
-
-    .line 288
-    .line 289
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 290
-    .line 291
-    .line 292
-    const-string v0, "DROP TABLE `WorkSpec`"
-
-    .line 293
-    .line 294
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 295
-    .line 296
-    .line 297
-    const-string v0, "ALTER TABLE `_new_WorkSpec` RENAME TO `WorkSpec`"
-
-    .line 298
-    .line 299
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 300
-    .line 301
-    .line 302
-    const-string v0, "CREATE INDEX IF NOT EXISTS `index_WorkSpec_schedule_requested_at`ON `WorkSpec` (`schedule_requested_at`)"
-
-    .line 303
-    .line 304
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 305
-    .line 306
-    .line 307
-    const-string v0, "CREATE INDEX IF NOT EXISTS `index_WorkSpec_last_enqueue_time` ON`WorkSpec` (`last_enqueue_time`)"
-
-    .line 308
-    .line 309
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 310
-    .line 311
-    .line 312
-    return-void
-
-    .line 313
-    :pswitch_e
-    const-string v0, "DELETE FROM SystemIdInfo WHERE work_spec_id IN (SELECT work_spec_id FROM SystemIdInfo LEFT JOIN WorkSpec ON work_spec_id = id WHERE WorkSpec.id IS NULL)"
-
-    .line 314
-    .line 315
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 316
-    .line 317
-    .line 318
-    const-string v0, "ALTER TABLE `WorkSpec` ADD COLUMN `generation` INTEGER NOT NULL DEFAULT 0"
-
-    .line 319
-    .line 320
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 321
-    .line 322
-    .line 323
-    const-string v0, "CREATE TABLE IF NOT EXISTS `_new_SystemIdInfo` (\n            `work_spec_id` TEXT NOT NULL, \n            `generation` INTEGER NOT NULL DEFAULT 0, \n            `system_id` INTEGER NOT NULL, \n            PRIMARY KEY(`work_spec_id`, `generation`), \n            FOREIGN KEY(`work_spec_id`) REFERENCES `WorkSpec`(`id`) \n                ON UPDATE CASCADE ON DELETE CASCADE )"
-
-    .line 324
-    .line 325
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 326
-    .line 327
-    .line 328
-    const-string v0, "INSERT INTO `_new_SystemIdInfo` (`work_spec_id`,`system_id`) SELECT `work_spec_id`,`system_id` FROM `SystemIdInfo`"
-
-    .line 329
-    .line 330
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 331
-    .line 332
-    .line 333
-    const-string v0, "DROP TABLE `SystemIdInfo`"
-
-    .line 334
-    .line 335
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 336
-    .line 337
-    .line 338
-    const-string v0, "ALTER TABLE `_new_SystemIdInfo` RENAME TO `SystemIdInfo`"
-
-    .line 339
-    .line 340
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 341
-    .line 342
-    .line 343
-    return-void
-
-    .line 344
-    :pswitch_f
-    const-string v0, "UPDATE workspec SET required_network_type = 0 WHERE required_network_type IS NULL "
-
-    .line 345
-    .line 346
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 347
-    .line 348
-    .line 349
-    const-string v0, "UPDATE workspec SET content_uri_triggers = x\'\' WHERE content_uri_triggers is NULL"
-
-    .line 350
-    .line 351
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 352
-    .line 353
-    .line 354
-    return-void
-
-    .line 355
-    :pswitch_10
-    const-string v0, "ALTER TABLE workspec ADD COLUMN `out_of_quota_policy` INTEGER NOT NULL DEFAULT 0"
-
-    .line 356
-    .line 357
-    invoke-interface {p1, v0}, Ln3/a;->s(Ljava/lang/String;)V
-
-    .line 358
-    .line 359
-    .line 360
-    return-void
-
-    .line 361
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_10
-        :pswitch_f
-        :pswitch_e
-        :pswitch_d
-        :pswitch_c
-        :pswitch_b
-        :pswitch_a
-        :pswitch_9
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

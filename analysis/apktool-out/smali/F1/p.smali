@@ -1,6 +1,6 @@
 .class public final LF1/p;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -103,7 +103,7 @@
 
     .line 4
     .line 5
-    const-string v0, "None"
+    const-string v0, "Normal"
 
     .line 6
     .line 7
@@ -118,7 +118,7 @@
 
     .line 10
     .line 11
-    const-string v0, "Weight"
+    const-string v0, "Italic"
 
     .line 12
     .line 13
@@ -126,41 +126,9 @@
 
     .line 14
     :cond_1
-    const/4 v1, 0x2
-
-    .line 15
-    if-ne v0, v1, :cond_2
-
-    .line 16
-    .line 17
-    const-string v0, "Style"
-
-    .line 18
-    .line 19
-    return-object v0
-
-    .line 20
-    :cond_2
-    const v1, 0xffff
-
-    .line 21
-    .line 22
-    .line 23
-    if-ne v0, v1, :cond_3
-
-    .line 24
-    .line 25
-    const-string v0, "All"
-
-    .line 26
-    .line 27
-    return-object v0
-
-    .line 28
-    :cond_3
     const-string v0, "Invalid"
 
-    .line 29
-    .line 30
+    .line 15
+    .line 16
     return-object v0
 .end method

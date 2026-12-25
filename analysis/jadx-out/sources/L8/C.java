@@ -1,26 +1,26 @@
 package L8;
 
-import Af.T;
+import Cf.T;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-@p330wf.h
+@p361yf.h
 public final class C {
     public static final B Companion = new B();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f8834a;
+    public final String f9108a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final z f8835b;
+    public final z f9109b;
 
-    public /* synthetic */ C(int i10, String str, z zVar) {
-        if (3 != (i10 & 3)) {
-            T.g(i10, 3, A.f8833a.getDescriptor());
+    public /* synthetic */ C(int i7, String str, z zVar) {
+        if (3 != (i7 & 3)) {
+            T.g(i7, 3, A.f9107a.getDescriptor());
             throw null;
         }
-        this.f8834a = str;
-        this.f8835b = zVar;
+        this.f9108a = str;
+        this.f9109b = zVar;
     }
 
     public final boolean equals(Object obj) {
@@ -31,14 +31,14 @@ public final class C {
             return false;
         }
         C c10 = (C) obj;
-        return Oe.k.a(this.f8834a, c10.f8834a) && Oe.k.a(this.f8835b, c10.f8835b);
+        return Qe.k.a(this.f9108a, c10.f9108a) && Qe.k.a(this.f9109b, c10.f9109b);
     }
 
     public final int hashCode() {
-        return this.f8835b.hashCode() + (this.f8834a.hashCode() * 31);
+        return this.f9109b.hashCode() + (this.f9108a.hashCode() * 31);
     }
 
     public final String toString() {
-        return "PresetItem(presetId=" + this.f8834a + ", locales=" + this.f8835b + ")";
+        return "PresetItem(presetId=" + this.f9108a + ", locales=" + this.f9109b + ")";
     }
 }

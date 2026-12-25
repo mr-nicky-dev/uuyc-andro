@@ -19,16 +19,16 @@ import com.huawei.hms.support.log.HMSLog;
 import com.huawei.hms.utils.JsonUtil;
 import p209o7.f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SubscribeNotificationTask extends TaskApiCall<PushClient, SubscribeResult> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Activity f26285a;
+    private Activity f25517a;
 
     public SubscribeNotificationTask(Activity activity, String str, SubscribeNotificationReq subscribeNotificationReq, String str2) {
         super(str, JsonUtil.createJsonString(subscribeNotificationReq), str2);
-        this.f26285a = activity;
+        this.f25517a = activity;
     }
 
     private boolean a(PushClient pushClient, ResponseErrorCode responseErrorCode) {
@@ -39,7 +39,7 @@ public class SubscribeNotificationTask extends TaskApiCall<PushClient, Subscribe
         }
         Intent intent = (Intent) parcelable;
         intent.putExtra("app_token", BaseUtils.getLocalToken(pushClient.getContext(), null));
-        this.f26285a.startActivityForResult(intent, 1001);
+        this.f25517a.startActivityForResult(intent, 1001);
         return true;
     }
 

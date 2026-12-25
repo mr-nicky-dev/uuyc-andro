@@ -1,7 +1,7 @@
 package com.netease.push.utils;
 
-import F.h;
-import M3.w;
+import U3.f;
+import Y4.b;
 import android.content.Context;
 import com.sensorsdata.analytics.android.sdk.util.Base64Coder;
 import java.io.BufferedInputStream;
@@ -9,7 +9,7 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class FileUtils {
     private static final String PUSH_DIR = "unisdk_push";
@@ -53,7 +53,7 @@ public class FileUtils {
             }
             int length = (int) file2.length();
             byte[] bArr = new byte[length];
-            BufferedInputStream bufferedInputStream = new BufferedInputStream(h.f(file2, new FileInputStream(file2)));
+            BufferedInputStream bufferedInputStream = new BufferedInputStream(f.h(file2, new FileInputStream(file2)));
             bufferedInputStream.read(bArr, 0, length);
             bufferedInputStream.close();
             return new String(bArr, Base64Coder.CHARSET_UTF8);
@@ -70,10 +70,10 @@ public class FileUtils {
                 file.mkdirs();
             }
             File file2 = new File(file, str);
-            FileOutputStream fileOutputStreamU = w.U(file2, new FileOutputStream(file2, false), false);
-            fileOutputStreamU.write(str2.getBytes(Base64Coder.CHARSET_UTF8));
-            fileOutputStreamU.flush();
-            fileOutputStreamU.close();
+            FileOutputStream fileOutputStreamP = b.p(file2, new FileOutputStream(file2, false), false);
+            fileOutputStreamP.write(str2.getBytes(Base64Coder.CHARSET_UTF8));
+            fileOutputStreamP.flush();
+            fileOutputStreamP.close();
             return true;
         } catch (Exception e5) {
             PushLog.e(TAG, "write exception:" + e5.toString());

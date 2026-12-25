@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/Streamer;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -45,11 +45,11 @@
 
     .line 7
     .line 8
-    sget-object v0, Laa/b;->m:Lye/p;
+    sget-object v0, Lca/c;->m:LAe/q;
 
     .line 9
     .line 10
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 11
     .line 12
@@ -81,11 +81,11 @@
 
     .line 25
     .line 26
-    sget-object v1, Lha/f;->a:Lcom/remote/app/BlinkApplication;
+    sget-object v1, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 27
     .line 28
-    invoke-static {}, Lha/f;->c()Ljava/lang/String;
+    invoke-static {}, Lja/f;->c()Ljava/lang/String;
 
     .line 29
     .line 30

@@ -1,6 +1,6 @@
 .class public interface abstract Lcom/remote/streamer/controlled/StreamerControlledCallback;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -72,11 +72,11 @@
     return-void
 .end method
 
-.method public static synthetic access$onNewControl$jd(Lcom/remote/streamer/controlled/StreamerControlledCallback;Lbc/W0;Ljava/lang/String;Ljava/lang/String;)V
+.method public static synthetic access$onNewControl$jd(Lcom/remote/streamer/controlled/StreamerControlledCallback;Ldc/W0;Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
 
     .line 1
-    invoke-super {p0, p1, p2, p3}, Lcom/remote/streamer/controlled/StreamerControlledCallback;->onNewControl(Lbc/W0;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-super {p0, p1, p2, p3}, Lcom/remote/streamer/controlled/StreamerControlledCallback;->onNewControl(Ldc/W0;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 2
     .line 3
@@ -96,11 +96,11 @@
     return-void
 .end method
 
-.method public static synthetic access$onReceiveBinaryData$jd(Lcom/remote/streamer/controlled/StreamerControlledCallback;Lac/k;)V
+.method public static synthetic access$onReceiveBinaryData$jd(Lcom/remote/streamer/controlled/StreamerControlledCallback;Lcc/k;)V
     .locals 0
 
     .line 1
-    invoke-super {p0, p1}, Lcom/remote/streamer/controlled/StreamerControlledCallback;->onReceiveBinaryData(Lac/k;)V
+    invoke-super {p0, p1}, Lcom/remote/streamer/controlled/StreamerControlledCallback;->onReceiveBinaryData(Lcc/k;)V
 
     return-void
 .end method
@@ -114,11 +114,11 @@
     return-void
 .end method
 
-.method public static synthetic access$onReceiveControlData$jd(Lcom/remote/streamer/controlled/StreamerControlledCallback;Lac/k;)V
+.method public static synthetic access$onReceiveControlData$jd(Lcom/remote/streamer/controlled/StreamerControlledCallback;Lcc/k;)V
     .locals 0
 
     .line 1
-    invoke-super {p0, p1}, Lcom/remote/streamer/controlled/StreamerControlledCallback;->onReceiveControlData(Lac/k;)V
+    invoke-super {p0, p1}, Lcom/remote/streamer/controlled/StreamerControlledCallback;->onReceiveControlData(Lcc/k;)V
 
     return-void
 .end method
@@ -144,11 +144,11 @@
     return-void
 .end method
 
-.method public static synthetic access$onReceiveFileData$jd(Lcom/remote/streamer/controlled/StreamerControlledCallback;Lac/k;)V
+.method public static synthetic access$onReceiveFileData$jd(Lcom/remote/streamer/controlled/StreamerControlledCallback;Lcc/k;)V
     .locals 0
 
     .line 1
-    invoke-super {p0, p1}, Lcom/remote/streamer/controlled/StreamerControlledCallback;->onReceiveFileData(Lac/k;)V
+    invoke-super {p0, p1}, Lcom/remote/streamer/controlled/StreamerControlledCallback;->onReceiveFileData(Lcc/k;)V
 
     .line 2
     .line 3
@@ -180,11 +180,11 @@
     return-void
 .end method
 
-.method public static synthetic access$onReceiveTextData$jd(Lcom/remote/streamer/controlled/StreamerControlledCallback;Lac/k;)V
+.method public static synthetic access$onReceiveTextData$jd(Lcom/remote/streamer/controlled/StreamerControlledCallback;Lcc/k;)V
     .locals 0
 
     .line 1
-    invoke-super {p0, p1}, Lcom/remote/streamer/controlled/StreamerControlledCallback;->onReceiveTextData(Lac/k;)V
+    invoke-super {p0, p1}, Lcom/remote/streamer/controlled/StreamerControlledCallback;->onReceiveTextData(Lcc/k;)V
 
     .line 2
     .line 3
@@ -228,7 +228,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -244,7 +244,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -260,7 +260,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -269,7 +269,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -277,7 +277,7 @@
     return-void
 .end method
 
-.method public onNewControl(Lbc/W0;Ljava/lang/String;Ljava/lang/String;)V
+.method public onNewControl(Ldc/W0;Ljava/lang/String;Ljava/lang/String;)V
     .locals 1
 
     .line 1
@@ -285,7 +285,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -294,7 +294,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -303,7 +303,7 @@
 
     .line 12
     .line 13
-    invoke-static {p3, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 14
     .line 15
@@ -319,7 +319,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -327,13 +327,13 @@
     return-void
 .end method
 
-.method public onReceiveBinaryData(Lac/k;)V
+.method public onReceiveBinaryData(Lcc/k;)V
     .locals 1
 
     .line 1
     const-string v0, "data"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -344,18 +344,18 @@
     .line 2
     const-string v0, "data"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     return-void
 .end method
 
-.method public onReceiveControlData(Lac/k;)V
+.method public onReceiveControlData(Lcc/k;)V
     .locals 1
 
     .line 1
     const-string v0, "data"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -366,7 +366,7 @@
     .line 2
     const-string v0, "data"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -379,7 +379,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -387,7 +387,7 @@
     return-void
 .end method
 
-.method public onReceiveFileData(Lac/k;)V
+.method public onReceiveFileData(Lcc/k;)V
     .locals 1
 
     .line 1
@@ -395,7 +395,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -411,7 +411,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -427,7 +427,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -435,7 +435,7 @@
     return-void
 .end method
 
-.method public onReceiveTextData(Lac/k;)V
+.method public onReceiveTextData(Lcc/k;)V
     .locals 1
 
     .line 1
@@ -443,7 +443,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -459,7 +459,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5

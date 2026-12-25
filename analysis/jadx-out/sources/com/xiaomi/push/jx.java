@@ -2,59 +2,59 @@ package com.xiaomi.push;
 
 import java.nio.ByteBuffer;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class jx {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    protected kh f31993a;
+    protected kh f31213a;
 
     public jx(kh khVar) {
-        this.f31993a = khVar;
+        this.f31213a = khVar;
     }
 
     public abstract byte a();
 
     /* JADX INFO: renamed from: a */
-    public abstract double mo734a();
+    public abstract double mo733a();
 
     /* JADX INFO: renamed from: a */
-    public abstract int mo735a();
+    public abstract int mo734a();
 
     /* JADX INFO: renamed from: a */
-    public abstract long mo736a();
+    public abstract long mo735a();
 
     /* JADX INFO: renamed from: a */
-    public abstract ju mo737a();
+    public abstract ju mo736a();
 
     /* JADX INFO: renamed from: a */
-    public abstract jv mo738a();
+    public abstract jv mo737a();
 
     /* JADX INFO: renamed from: a */
-    public abstract jw mo739a();
+    public abstract jw mo738a();
 
     /* JADX INFO: renamed from: a */
-    public abstract kb mo740a();
+    public abstract kb mo739a();
 
     /* JADX INFO: renamed from: a */
-    public abstract kc mo741a();
+    public abstract kc mo740a();
 
     /* JADX INFO: renamed from: a */
-    public abstract String mo742a();
+    public abstract String mo741a();
 
     /* JADX INFO: renamed from: a */
-    public abstract ByteBuffer mo743a();
+    public abstract ByteBuffer mo742a();
 
     /* JADX INFO: renamed from: a */
-    public abstract short mo744a();
+    public abstract short mo743a();
 
     /* JADX INFO: renamed from: a */
-    public abstract void mo745a();
+    public abstract void mo744a();
 
     public abstract void a(byte b4);
 
     /* JADX INFO: renamed from: a */
-    public abstract void mo746a(int i10);
+    public abstract void mo745a(int i7);
 
     public abstract void a(long j);
 
@@ -75,7 +75,7 @@ public abstract class jx {
     public abstract void a(boolean z);
 
     /* JADX INFO: renamed from: a */
-    public abstract boolean mo747a();
+    public abstract boolean mo746a();
 
     public abstract void b();
 

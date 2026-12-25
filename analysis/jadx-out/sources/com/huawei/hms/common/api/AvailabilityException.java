@@ -1,40 +1,40 @@
 package com.huawei.hms.common.api;
 
+import Z.AbstractC0945a;
 import com.huawei.hms.api.Api;
 import com.huawei.hms.api.ConnectionResult;
 import com.huawei.hms.api.HuaweiApiAvailability;
 import com.huawei.hms.common.HuaweiApi;
 import com.huawei.hms.support.log.HMSLog;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AvailabilityException extends Exception {
     private static final String TAG = "AvailabilityException";
     private String message = null;
 
-    private ConnectionResult generateConnectionResult(int i10) {
-        c0.n(i10, "The availability check result is: ", TAG);
-        setMessage(i10);
-        return new ConnectionResult(i10);
+    private ConnectionResult generateConnectionResult(int i7) {
+        AbstractC0945a.s(i7, "The availability check result is: ", TAG);
+        setMessage(i7);
+        return new ConnectionResult(i7);
     }
 
-    private void setMessage(int i10) {
-        if (i10 == 21) {
+    private void setMessage(int i7) {
+        if (i7 == 21) {
             this.message = "ANDROID_VERSION_UNSUPPORT";
             return;
         }
-        if (i10 == 0) {
+        if (i7 == 0) {
             this.message = "success";
             return;
         }
-        if (i10 == 1) {
+        if (i7 == 1) {
             this.message = "SERVICE_MISSING";
             return;
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             this.message = "SERVICE_VERSION_UPDATE_REQUIRED";
-        } else if (i10 != 3) {
+        } else if (i7 != 3) {
             this.message = "INTERNAL_ERROR";
         } else {
             this.message = "SERVICE_DISABLED";

@@ -1,316 +1,866 @@
-.class public final synthetic Lja/y;
+.class public final Lja/y;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LAf/z;
+.implements Ljava/io/Closeable;
 
 
-# static fields
-.field public static final a:Lja/y;
+# instance fields
+.field public final a:LWf/k;
 
-.field private static final descriptor:Lyf/g;
+.field public final b:Ljava/util/ArrayList;
+
+.field public c:Z
+
+.field public d:J
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(LWf/k;)V
+    .locals 1
 
     .line 1
-    new-instance v0, Lja/y;
+    const-string v0, "sink"
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lja/y;->a:Lja/y;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 7
     .line 8
-    new-instance v1, LAf/V;
-
     .line 9
+    iput-object p1, p0, Lja/y;->a:LWf/k;
+
     .line 10
-    const-string v2, "com.remote.cloud.api.PcGoodsResData"
-
     .line 11
-    .line 12
-    const/4 v3, 0x1
+    new-instance p1, Ljava/util/ArrayList;
 
+    .line 12
     .line 13
-    invoke-direct {v1, v2, v0, v3}, LAf/V;-><init>(Ljava/lang/String;LAf/z;I)V
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
 
     .line 14
     .line 15
     .line 16
-    const-string v0, "pc_type_groups"
+    iput-object p1, p0, Lja/y;->b:Ljava/util/ArrayList;
 
     .line 17
     .line 18
-    const/4 v2, 0x0
-
-    .line 19
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
-
-    .line 20
-    .line 21
-    .line 22
-    sput-object v1, Lja/y;->descriptor:Lyf/g;
-
-    .line 23
-    .line 24
     return-void
 .end method
 
 
 # virtual methods
-.method public final childSerializers()[Lwf/b;
-    .locals 3
+.method public final c(Ljava/lang/String;LWf/B;)V
+    .locals 18
 
     .line 1
-    sget-object v0, Lja/G;->b:[Lye/h;
+    move-object/from16 v1, p0
 
     .line 2
     .line 3
-    const/4 v1, 0x1
-
-    .line 4
-    new-array v1, v1, [Lwf/b;
-
-    .line 5
-    .line 6
-    const/4 v2, 0x0
-
-    .line 7
-    aget-object v0, v0, v2
-
-    .line 8
-    .line 9
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v0
-
-    .line 13
-    aput-object v0, v1, v2
-
-    .line 14
-    .line 15
-    return-object v1
-.end method
-
-.method public final deserialize(Lzf/c;)Ljava/lang/Object;
-    .locals 9
-
-    .line 1
-    sget-object v0, Lja/y;->descriptor:Lyf/g;
-
-    .line 2
-    .line 3
-    invoke-interface {p1, v0}, Lzf/c;->b(Lyf/g;)Lzf/a;
+    const-string v0, "name"
 
     .line 4
     .line 5
-    .line 6
-    move-result-object p1
+    move-object/from16 v3, p1
 
+    .line 6
     .line 7
-    sget-object v1, Lja/G;->b:[Lye/h;
+    invoke-static {v3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 8
     .line 9
-    const/4 v2, 0x1
-
     .line 10
-    const/4 v3, 0x0
+    iget-boolean v0, v1, Lja/y;->c:Z
 
     .line 11
-    const/4 v4, 0x0
-
     .line 12
-    move v5, v2
+    if-nez v0, :cond_4
 
     .line 13
-    move v6, v3
-
     .line 14
-    :goto_0
-    if-eqz v5, :cond_2
+    invoke-virtual/range {p2 .. p2}, LWf/B;->readByteArray()[B
 
     .line 15
     .line 16
-    invoke-interface {p1, v0}, Lzf/a;->k(Lyf/g;)I
+    .line 17
+    move-result-object v0
+
+    .line 18
+    array-length v7, v0
+
+    .line 19
+    array-length v2, v0
+
+    .line 20
+    const-wide v4, 0xffffffffL
+
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    const/4 v6, 0x0
+
+    .line 26
+    move-wide v9, v4
+
+    .line 27
+    move v8, v6
+
+    .line 28
+    :goto_0
+    const/16 v11, 0x8
+
+    .line 29
+    .line 30
+    const/4 v12, 0x1
+
+    .line 31
+    if-ge v8, v2, :cond_2
+
+    .line 32
+    .line 33
+    aget-byte v13, v0, v8
+
+    .line 34
+    .line 35
+    int-to-long v13, v13
+
+    .line 36
+    const-wide/16 v15, 0xff
+
+    .line 37
+    .line 38
+    and-long/2addr v13, v15
+
+    .line 39
+    xor-long/2addr v9, v13
+
+    .line 40
+    move v13, v6
+
+    .line 41
+    :goto_1
+    if-ge v13, v11, :cond_1
+
+    .line 42
+    .line 43
+    const-wide/16 v14, 0x1
+
+    .line 44
+    .line 45
+    and-long/2addr v14, v9
+
+    .line 46
+    const-wide/16 v16, 0x0
+
+    .line 47
+    .line 48
+    cmp-long v14, v14, v16
+
+    .line 49
+    .line 50
+    if-eqz v14, :cond_0
+
+    .line 51
+    .line 52
+    ushr-long/2addr v9, v12
+
+    .line 53
+    const-wide v14, 0xedb88320L
+
+    .line 54
+    .line 55
+    .line 56
+    .line 57
+    .line 58
+    xor-long/2addr v9, v14
+
+    .line 59
+    goto :goto_2
+
+    .line 60
+    :cond_0
+    ushr-long/2addr v9, v12
+
+    .line 61
+    :goto_2
+    add-int/lit8 v13, v13, 0x1
+
+    .line 62
+    .line 63
+    goto :goto_1
+
+    .line 64
+    :cond_1
+    add-int/lit8 v8, v8, 0x1
+
+    .line 65
+    .line 66
+    goto :goto_0
+
+    .line 67
+    :cond_2
+    xor-long/2addr v4, v9
+
+    .line 68
+    new-instance v2, LWf/j;
+
+    .line 69
+    .line 70
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
+
+    .line 71
+    .line 72
+    .line 73
+    new-instance v8, LOf/f;
+
+    .line 74
+    .line 75
+    new-instance v9, Ljava/util/zip/Deflater;
+
+    .line 76
+    .line 77
+    const/4 v10, -0x1
+
+    .line 78
+    invoke-direct {v9, v10, v12}, Ljava/util/zip/Deflater;-><init>(IZ)V
+
+    .line 79
+    .line 80
+    .line 81
+    invoke-direct {v8, v2, v9}, LOf/f;-><init>(LWf/j;Ljava/util/zip/Deflater;)V
+
+    .line 82
+    .line 83
+    .line 84
+    :try_start_0
+    new-instance v9, LWf/j;
+
+    .line 85
+    .line 86
+    invoke-direct {v9}, Ljava/lang/Object;-><init>()V
+
+    .line 87
+    .line 88
+    .line 89
+    invoke-virtual {v9, v0}, LWf/j;->write([B)V
+
+    .line 90
+    .line 91
+    .line 92
+    int-to-long v12, v7
+
+    .line 93
+    invoke-virtual {v8, v9, v12, v13}, LOf/f;->G(LWf/j;J)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_1
+
+    .line 94
+    .line 95
+    .line 96
+    :try_start_1
+    invoke-virtual {v8}, LOf/f;->close()V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    .line 97
+    .line 98
+    .line 99
+    const/4 v0, 0x0
+
+    .line 100
+    goto :goto_4
+
+    .line 101
+    :catchall_0
+    move-exception v0
+
+    .line 102
+    goto :goto_4
+
+    .line 103
+    :catchall_1
+    move-exception v0
+
+    .line 104
+    move-object v9, v0
+
+    .line 105
+    :try_start_2
+    invoke-virtual {v8}, LOf/f;->close()V
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
+
+    .line 106
+    .line 107
+    .line 108
+    goto :goto_3
+
+    .line 109
+    :catchall_2
+    move-exception v0
+
+    .line 110
+    invoke-static {v9, v0}, LSe/b;->c(Ljava/lang/Throwable;Ljava/lang/Throwable;)V
+
+    .line 111
+    .line 112
+    .line 113
+    :goto_3
+    move-object v0, v9
+
+    .line 114
+    :goto_4
+    if-nez v0, :cond_3
+
+    .line 115
+    .line 116
+    iget-wide v8, v2, LWf/j;->b:J
+
+    .line 117
+    .line 118
+    invoke-virtual {v2, v8, v9}, LWf/j;->readByteArray(J)[B
+
+    .line 119
+    .line 120
+    .line 121
+    move-result-object v0
+
+    .line 122
+    array-length v2, v0
+
+    .line 123
+    invoke-static {v3}, LZe/u;->o0(Ljava/lang/String;)[B
+
+    .line 124
+    .line 125
+    .line 126
+    move-result-object v10
+
+    .line 127
+    iget-wide v8, v1, Lja/y;->d:J
+
+    .line 128
+    .line 129
+    const v12, 0x4034b50
+
+    .line 130
+    .line 131
+    .line 132
+    iget-object v13, v1, Lja/y;->a:LWf/k;
+
+    .line 133
+    .line 134
+    invoke-interface {v13, v12}, LWf/k;->writeIntLe(I)LWf/k;
+
+    .line 135
+    .line 136
+    .line 137
+    const/16 v12, 0x14
+
+    .line 138
+    .line 139
+    invoke-interface {v13, v12}, LWf/k;->writeShortLe(I)LWf/k;
+
+    .line 140
+    .line 141
+    .line 142
+    invoke-interface {v13, v6}, LWf/k;->writeShortLe(I)LWf/k;
+
+    .line 143
+    .line 144
+    .line 145
+    invoke-interface {v13, v11}, LWf/k;->writeShortLe(I)LWf/k;
+
+    .line 146
+    .line 147
+    .line 148
+    invoke-interface {v13, v6}, LWf/k;->writeShortLe(I)LWf/k;
+
+    .line 149
+    .line 150
+    .line 151
+    invoke-interface {v13, v6}, LWf/k;->writeShortLe(I)LWf/k;
+
+    .line 152
+    .line 153
+    .line 154
+    long-to-int v11, v4
+
+    .line 155
+    invoke-interface {v13, v11}, LWf/k;->writeIntLe(I)LWf/k;
+
+    .line 156
+    .line 157
+    .line 158
+    invoke-interface {v13, v2}, LWf/k;->writeIntLe(I)LWf/k;
+
+    .line 159
+    .line 160
+    .line 161
+    invoke-interface {v13, v7}, LWf/k;->writeIntLe(I)LWf/k;
+
+    .line 162
+    .line 163
+    .line 164
+    array-length v11, v10
+
+    .line 165
+    invoke-interface {v13, v11}, LWf/k;->writeShortLe(I)LWf/k;
+
+    .line 166
+    .line 167
+    .line 168
+    invoke-interface {v13, v6}, LWf/k;->writeShortLe(I)LWf/k;
+
+    .line 169
+    .line 170
+    .line 171
+    invoke-interface {v13, v10}, LWf/k;->write([B)LWf/k;
+
+    .line 172
+    .line 173
+    .line 174
+    invoke-interface {v13, v0}, LWf/k;->write([B)LWf/k;
+
+    .line 175
+    .line 176
+    .line 177
+    move v6, v2
+
+    .line 178
+    new-instance v2, Lja/x;
+
+    .line 179
+    .line 180
+    invoke-direct/range {v2 .. v9}, Lja/x;-><init>(Ljava/lang/String;JIIJ)V
+
+    .line 181
+    .line 182
+    .line 183
+    iget-object v0, v1, Lja/y;->b:Ljava/util/ArrayList;
+
+    .line 184
+    .line 185
+    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 186
+    .line 187
+    .line 188
+    iget-wide v2, v1, Lja/y;->d:J
+
+    .line 189
+    .line 190
+    array-length v0, v10
+
+    .line 191
+    add-int/lit8 v0, v0, 0x1e
+
+    .line 192
+    .line 193
+    add-int/2addr v0, v6
+
+    .line 194
+    int-to-long v4, v0
+
+    .line 195
+    add-long/2addr v2, v4
+
+    .line 196
+    iput-wide v2, v1, Lja/y;->d:J
+
+    .line 197
+    .line 198
+    return-void
+
+    .line 199
+    :cond_3
+    throw v0
+
+    .line 200
+    :cond_4
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 201
+    .line 202
+    const-string v2, "ZipWriter has already been finished"
+
+    .line 203
+    .line 204
+    invoke-direct {v0, v2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 205
+    .line 206
+    .line 207
+    throw v0
+.end method
+
+.method public final close()V
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lja/y;->c:Z
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {p0}, Lja/y;->e()V
+
+    .line 6
+    .line 7
+    .line 8
+    :cond_0
+    iget-object v0, p0, Lja/y;->a:LWf/k;
+
+    .line 9
+    .line 10
+    invoke-interface {v0}, LWf/F;->close()V
+
+    .line 11
+    .line 12
+    .line 13
+    return-void
+.end method
+
+.method public final e()V
+    .locals 10
+
+    .line 1
+    iget-boolean v0, p0, Lja/y;->c:Z
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_1
+
+    .line 4
+    .line 5
+    const/4 v0, 0x1
+
+    .line 6
+    iput-boolean v0, p0, Lja/y;->c:Z
+
+    .line 7
+    .line 8
+    iget-wide v0, p0, Lja/y;->d:J
+
+    .line 9
+    .line 10
+    iget-object v2, p0, Lja/y;->b:Ljava/util/ArrayList;
+
+    .line 11
+    .line 12
+    invoke-virtual {v2}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+
+    .line 13
+    .line 14
+    .line 15
+    move-result-object v3
+
+    .line 16
+    :goto_0
+    invoke-interface {v3}, Ljava/util/Iterator;->hasNext()Z
 
     .line 17
     .line 18
     .line 19
-    move-result v7
+    move-result v4
 
     .line 20
-    const/4 v8, -0x1
+    const/4 v5, 0x0
 
     .line 21
-    if-eq v7, v8, :cond_1
+    iget-object v6, p0, Lja/y;->a:LWf/k;
 
     .line 22
     .line 23
-    if-nez v7, :cond_0
+    if-eqz v4, :cond_0
 
     .line 24
     .line 25
-    aget-object v6, v1, v3
+    invoke-interface {v3}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 26
     .line 27
-    invoke-interface {v6}, Lye/h;->getValue()Ljava/lang/Object;
-
     .line 28
-    .line 29
-    .line 30
-    move-result-object v6
+    move-result-object v4
 
+    .line 29
+    check-cast v4, Lja/x;
+
+    .line 30
     .line 31
-    check-cast v6, Lwf/a;
+    iget-object v7, v4, Lja/x;->a:Ljava/lang/String;
 
     .line 32
     .line 33
-    invoke-interface {p1, v0, v3, v6, v4}, Lzf/a;->i(Lyf/g;ILwf/a;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {v7}, LZe/u;->o0(Ljava/lang/String;)[B
 
     .line 34
     .line 35
     .line 36
-    move-result-object v4
+    move-result-object v7
 
     .line 37
-    check-cast v4, Ljava/util/List;
+    const v8, 0x2014b50
 
     .line 38
     .line 39
-    move v6, v2
-
     .line 40
-    goto :goto_0
+    invoke-interface {v6, v8}, LWf/k;->writeIntLe(I)LWf/k;
 
     .line 41
-    :cond_0
-    new-instance p1, LCf/q;
-
     .line 42
     .line 43
-    invoke-direct {p1, v7}, LCf/q;-><init>(I)V
+    const/16 v8, 0x14
 
     .line 44
     .line 45
+    invoke-interface {v6, v8}, LWf/k;->writeShortLe(I)LWf/k;
+
     .line 46
-    throw p1
-
     .line 47
-    :cond_1
-    move v5, v3
-
     .line 48
-    goto :goto_0
+    invoke-interface {v6, v8}, LWf/k;->writeShortLe(I)LWf/k;
 
     .line 49
-    :cond_2
-    invoke-interface {p1, v0}, Lzf/a;->c(Lyf/g;)V
-
     .line 50
     .line 51
-    .line 52
-    new-instance p1, Lja/G;
+    invoke-interface {v6, v5}, LWf/k;->writeShortLe(I)LWf/k;
 
+    .line 52
     .line 53
     .line 54
-    invoke-direct {p1, v6, v4}, Lja/G;-><init>(ILjava/util/List;)V
+    const/16 v8, 0x8
 
     .line 55
     .line 56
+    invoke-interface {v6, v8}, LWf/k;->writeShortLe(I)LWf/k;
+
     .line 57
-    return-object p1
-.end method
+    .line 58
+    .line 59
+    invoke-interface {v6, v5}, LWf/k;->writeShortLe(I)LWf/k;
 
-.method public final getDescriptor()Lyf/g;
-    .locals 1
+    .line 60
+    .line 61
+    .line 62
+    invoke-interface {v6, v5}, LWf/k;->writeShortLe(I)LWf/k;
 
-    .line 1
-    sget-object v0, Lja/y;->descriptor:Lyf/g;
+    .line 63
+    .line 64
+    .line 65
+    iget-wide v8, v4, Lja/x;->b:J
 
-    .line 2
-    .line 3
-    return-object v0
-.end method
+    .line 66
+    .line 67
+    long-to-int v8, v8
 
-.method public final serialize(Lzf/d;Ljava/lang/Object;)V
-    .locals 3
+    .line 68
+    invoke-interface {v6, v8}, LWf/k;->writeIntLe(I)LWf/k;
 
-    .line 1
-    check-cast p2, Lja/G;
+    .line 69
+    .line 70
+    .line 71
+    iget v8, v4, Lja/x;->c:I
 
-    .line 2
-    .line 3
-    const-string v0, "value"
+    .line 72
+    .line 73
+    invoke-interface {v6, v8}, LWf/k;->writeIntLe(I)LWf/k;
 
-    .line 4
-    .line 5
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 74
+    .line 75
+    .line 76
+    iget v8, v4, Lja/x;->d:I
 
-    .line 6
-    .line 7
-    .line 8
-    sget-object v0, Lja/y;->descriptor:Lyf/g;
+    .line 77
+    .line 78
+    invoke-interface {v6, v8}, LWf/k;->writeIntLe(I)LWf/k;
 
-    .line 9
-    .line 10
-    invoke-interface {p1, v0}, Lzf/d;->b(Lyf/g;)Lzf/b;
+    .line 79
+    .line 80
+    .line 81
+    array-length v8, v7
 
-    .line 11
-    .line 12
-    .line 13
-    move-result-object p1
+    .line 82
+    invoke-interface {v6, v8}, LWf/k;->writeShortLe(I)LWf/k;
 
-    .line 14
-    sget-object v1, Lja/G;->b:[Lye/h;
+    .line 83
+    .line 84
+    .line 85
+    invoke-interface {v6, v5}, LWf/k;->writeShortLe(I)LWf/k;
 
-    .line 15
-    .line 16
-    const/4 v2, 0x0
+    .line 86
+    .line 87
+    .line 88
+    invoke-interface {v6, v5}, LWf/k;->writeShortLe(I)LWf/k;
 
-    .line 17
-    aget-object v1, v1, v2
+    .line 89
+    .line 90
+    .line 91
+    invoke-interface {v6, v5}, LWf/k;->writeShortLe(I)LWf/k;
 
-    .line 18
-    .line 19
-    invoke-interface {v1}, Lye/h;->getValue()Ljava/lang/Object;
+    .line 92
+    .line 93
+    .line 94
+    invoke-interface {v6, v5}, LWf/k;->writeShortLe(I)LWf/k;
 
-    .line 20
-    .line 21
-    .line 22
-    move-result-object v1
+    .line 95
+    .line 96
+    .line 97
+    invoke-interface {v6, v5}, LWf/k;->writeIntLe(I)LWf/k;
 
-    .line 23
-    check-cast v1, Lwf/b;
+    .line 98
+    .line 99
+    .line 100
+    iget-wide v4, v4, Lja/x;->e:J
 
-    .line 24
-    .line 25
-    iget-object p2, p2, Lja/G;->a:Ljava/util/List;
+    .line 101
+    .line 102
+    long-to-int v4, v4
 
-    .line 26
-    .line 27
-    invoke-interface {p1, v0, v2, v1, p2}, Lzf/b;->D(Lyf/g;ILwf/b;Ljava/lang/Object;)V
+    .line 103
+    invoke-interface {v6, v4}, LWf/k;->writeIntLe(I)LWf/k;
 
-    .line 28
-    .line 29
-    .line 30
-    invoke-interface {p1, v0}, Lzf/b;->c(Lyf/g;)V
+    .line 104
+    .line 105
+    .line 106
+    invoke-interface {v6, v7}, LWf/k;->write([B)LWf/k;
 
-    .line 31
-    .line 32
-    .line 33
+    .line 107
+    .line 108
+    .line 109
+    iget-wide v4, p0, Lja/y;->d:J
+
+    .line 110
+    .line 111
+    array-length v6, v7
+
+    .line 112
+    add-int/lit8 v6, v6, 0x2e
+
+    .line 113
+    .line 114
+    int-to-long v6, v6
+
+    .line 115
+    add-long/2addr v4, v6
+
+    .line 116
+    iput-wide v4, p0, Lja/y;->d:J
+
+    .line 117
+    .line 118
+    goto :goto_0
+
+    .line 119
+    :cond_0
+    iget-wide v3, p0, Lja/y;->d:J
+
+    .line 120
+    .line 121
+    sub-long/2addr v3, v0
+
+    .line 122
+    const v7, 0x6054b50
+
+    .line 123
+    .line 124
+    .line 125
+    invoke-interface {v6, v7}, LWf/k;->writeIntLe(I)LWf/k;
+
+    .line 126
+    .line 127
+    .line 128
+    invoke-interface {v6, v5}, LWf/k;->writeShortLe(I)LWf/k;
+
+    .line 129
+    .line 130
+    .line 131
+    invoke-interface {v6, v5}, LWf/k;->writeShortLe(I)LWf/k;
+
+    .line 132
+    .line 133
+    .line 134
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    .line 135
+    .line 136
+    .line 137
+    move-result v7
+
+    .line 138
+    invoke-interface {v6, v7}, LWf/k;->writeShortLe(I)LWf/k;
+
+    .line 139
+    .line 140
+    .line 141
+    invoke-virtual {v2}, Ljava/util/ArrayList;->size()I
+
+    .line 142
+    .line 143
+    .line 144
+    move-result v2
+
+    .line 145
+    invoke-interface {v6, v2}, LWf/k;->writeShortLe(I)LWf/k;
+
+    .line 146
+    .line 147
+    .line 148
+    long-to-int v2, v3
+
+    .line 149
+    invoke-interface {v6, v2}, LWf/k;->writeIntLe(I)LWf/k;
+
+    .line 150
+    .line 151
+    .line 152
+    long-to-int v0, v0
+
+    .line 153
+    invoke-interface {v6, v0}, LWf/k;->writeIntLe(I)LWf/k;
+
+    .line 154
+    .line 155
+    .line 156
+    invoke-interface {v6, v5}, LWf/k;->writeShortLe(I)LWf/k;
+
+    .line 157
+    .line 158
+    .line 159
+    invoke-interface {v6}, LWf/k;->flush()V
+
+    .line 160
+    .line 161
+    .line 162
     return-void
+
+    .line 163
+    :cond_1
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 164
+    .line 165
+    const-string v1, "ZipWriter has already been finished"
+
+    .line 166
+    .line 167
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 168
+    .line 169
+    .line 170
+    throw v0
 .end method

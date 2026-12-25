@@ -1,6 +1,6 @@
 package com.sensorsdata.analytics.android.sdk.util;
 
-import F.h;
+import U3.f;
 import android.app.Application;
 import android.content.Context;
 import android.content.pm.ApplicationInfo;
@@ -14,7 +14,7 @@ import java.io.FileInputStream;
 import java.io.IOException;
 import java.lang.reflect.Method;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class AppInfoUtils {
     private static String mAppVersionName;
@@ -90,36 +90,36 @@ public class AppInfoUtils {
     }
 
     private static String getCurrentProcessNameByCmd() {
-        FileInputStream fileInputStreamH;
+        FileInputStream fileInputStreamJ;
         try {
             try {
-                fileInputStreamH = h.h(new FileInputStream("/proc/self/cmdline"), "/proc/self/cmdline");
+                fileInputStreamJ = f.j(new FileInputStream("/proc/self/cmdline"), "/proc/self/cmdline");
                 try {
                     byte[] bArr = new byte[256];
-                    int i10 = 0;
+                    int i7 = 0;
                     while (true) {
-                        int i11 = fileInputStreamH.read();
-                        if (i11 <= 0 || i10 >= 256) {
+                        int i10 = fileInputStreamJ.read();
+                        if (i10 <= 0 || i7 >= 256) {
                             break;
                         }
-                        bArr[i10] = (byte) i11;
-                        i10++;
+                        bArr[i7] = (byte) i10;
+                        i7++;
                     }
-                    if (i10 <= 0) {
-                        fileInputStreamH.close();
+                    if (i7 <= 0) {
+                        fileInputStreamJ.close();
                         return null;
                     }
-                    String str = new String(bArr, 0, i10, Base64Coder.CHARSET_UTF8);
+                    String str = new String(bArr, 0, i7, Base64Coder.CHARSET_UTF8);
                     try {
-                        fileInputStreamH.close();
+                        fileInputStreamJ.close();
                         return str;
                     } catch (IOException e5) {
                         SALog.printStackTrace(e5);
                         return str;
                     }
                 } catch (Throwable unused) {
-                    if (fileInputStreamH != null) {
-                        fileInputStreamH.close();
+                    if (fileInputStreamJ != null) {
+                        fileInputStreamJ.close();
                     }
                     return null;
                 }
@@ -128,7 +128,7 @@ public class AppInfoUtils {
                 return null;
             }
         } catch (Throwable unused2) {
-            fileInputStreamH = null;
+            fileInputStreamJ = null;
         }
     }
 

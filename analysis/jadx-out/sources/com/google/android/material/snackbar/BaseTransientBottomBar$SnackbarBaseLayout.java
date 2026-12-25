@@ -4,7 +4,6 @@ import F6.k;
 import N6.j;
 import N6.n;
 import Q6.b;
-import Q6.c;
 import U6.a;
 import android.content.Context;
 import android.content.res.ColorStateList;
@@ -21,75 +20,76 @@ import android.widget.FrameLayout;
 import com.netease.uuremote.R;
 import com.tencent.mm.opensdk.modelmsg.WXVideoFileObject;
 import java.util.WeakHashMap;
-import p306v2.F;
-import p306v2.H;
-import p306v2.Q;
+import p305v2.D;
+import p305v2.F;
+import p305v2.O;
+import p321w7.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BaseTransientBottomBar$SnackbarBaseLayout extends FrameLayout {
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public static final b f23964i = new b(0);
+    public static final b f23195i = new b(0);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final n f23965a;
+    public final n f23196a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f23966b;
+    public int f23197b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final float f23967c;
+    public final float f23198c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final float f23968d;
+    public final float f23199d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final int f23969e;
+    public final int f23200e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final int f23970f;
+    public final int f23201f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public ColorStateList f23971g;
+    public ColorStateList f23202g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public PorterDuff.Mode f23972h;
+    public PorterDuff.Mode f23203h;
 
     public BaseTransientBottomBar$SnackbarBaseLayout(Context context, AttributeSet attributeSet) {
         Drawable drawable;
         super(a.a(context, attributeSet, 0, 0), attributeSet);
         Context context2 = getContext();
-        TypedArray typedArrayObtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, p150k6.a.f40069F);
+        TypedArray typedArrayObtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, p149k6.a.f40186F);
         if (typedArrayObtainStyledAttributes.hasValue(6)) {
             float dimensionPixelSize = typedArrayObtainStyledAttributes.getDimensionPixelSize(6, 0);
-            WeakHashMap weakHashMap = Q.f47586a;
-            H.k(this, dimensionPixelSize);
+            WeakHashMap weakHashMap = O.f47660a;
+            F.k(this, dimensionPixelSize);
         }
-        this.f23966b = typedArrayObtainStyledAttributes.getInt(2, 0);
+        this.f23197b = typedArrayObtainStyledAttributes.getInt(2, 0);
         if (typedArrayObtainStyledAttributes.hasValue(8) || typedArrayObtainStyledAttributes.hasValue(9)) {
-            this.f23965a = n.b(context2, attributeSet, 0, 0).a();
+            this.f23196a = n.b(context2, attributeSet, 0, 0).a();
         }
-        this.f23967c = typedArrayObtainStyledAttributes.getFloat(3, 1.0f);
-        setBackgroundTintList(p020b5.b.u(context2, typedArrayObtainStyledAttributes, 4));
+        this.f23198c = typedArrayObtainStyledAttributes.getFloat(3, 1.0f);
+        setBackgroundTintList(p086fb.b.w(context2, typedArrayObtainStyledAttributes, 4));
         setBackgroundTintMode(k.h(typedArrayObtainStyledAttributes.getInt(5, -1), PorterDuff.Mode.SRC_IN));
-        this.f23968d = typedArrayObtainStyledAttributes.getFloat(1, 1.0f);
-        this.f23969e = typedArrayObtainStyledAttributes.getDimensionPixelSize(0, -1);
-        this.f23970f = typedArrayObtainStyledAttributes.getDimensionPixelSize(7, -1);
+        this.f23199d = typedArrayObtainStyledAttributes.getFloat(1, 1.0f);
+        this.f23200e = typedArrayObtainStyledAttributes.getDimensionPixelSize(0, -1);
+        this.f23201f = typedArrayObtainStyledAttributes.getDimensionPixelSize(7, -1);
         typedArrayObtainStyledAttributes.recycle();
-        setOnTouchListener(f23964i);
+        setOnTouchListener(f23195i);
         setFocusable(true);
         if (getBackground() == null) {
-            int iF = p020b5.b.F(p020b5.b.t(this, R.attr.colorSurface), getBackgroundOverlayColorAlpha(), p020b5.b.t(this, R.attr.colorOnSurface));
-            n nVar = this.f23965a;
+            int iF = c.F(c.t(this, R.attr.colorSurface), getBackgroundOverlayColorAlpha(), c.t(this, R.attr.colorOnSurface));
+            n nVar = this.f23196a;
             if (nVar != null) {
-                int i10 = c.f11642a;
+                int i7 = Q6.c.f11660a;
                 j jVar = new j(nVar);
                 jVar.l(ColorStateList.valueOf(iF));
                 drawable = jVar;
             } else {
                 Resources resources = getResources();
-                int i11 = c.f11642a;
+                int i10 = Q6.c.f11660a;
                 float dimension = resources.getDimension(R.dimen.as);
                 GradientDrawable gradientDrawable = new GradientDrawable();
                 gradientDrawable.setShape(0);
@@ -97,40 +97,40 @@ public class BaseTransientBottomBar$SnackbarBaseLayout extends FrameLayout {
                 gradientDrawable.setColor(iF);
                 drawable = gradientDrawable;
             }
-            ColorStateList colorStateList = this.f23971g;
+            ColorStateList colorStateList = this.f23202g;
             if (colorStateList != null) {
                 drawable.setTintList(colorStateList);
             }
-            WeakHashMap weakHashMap2 = Q.f47586a;
+            WeakHashMap weakHashMap2 = O.f47660a;
             setBackground(drawable);
         }
     }
 
     public float getActionTextColorAlpha() {
-        return this.f23968d;
+        return this.f23199d;
     }
 
     public int getAnimationMode() {
-        return this.f23966b;
+        return this.f23197b;
     }
 
     public float getBackgroundOverlayColorAlpha() {
-        return this.f23967c;
+        return this.f23198c;
     }
 
     public int getMaxInlineActionWidth() {
-        return this.f23970f;
+        return this.f23201f;
     }
 
     public int getMaxWidth() {
-        return this.f23969e;
+        return this.f23200e;
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        WeakHashMap weakHashMap = Q.f47586a;
-        F.c(this);
+        WeakHashMap weakHashMap = O.f47660a;
+        D.c(this);
     }
 
     @Override // android.view.ViewGroup, android.view.View
@@ -139,22 +139,22 @@ public class BaseTransientBottomBar$SnackbarBaseLayout extends FrameLayout {
     }
 
     @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
-        super.onLayout(z, i10, i11, i12, i13);
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
+        super.onLayout(z, i7, i10, i11, i12);
     }
 
     @Override // android.widget.FrameLayout, android.view.View
-    public void onMeasure(int i10, int i11) {
-        super.onMeasure(i10, i11);
-        int i12 = this.f23969e;
-        if (i12 <= 0 || getMeasuredWidth() <= i12) {
+    public void onMeasure(int i7, int i10) {
+        super.onMeasure(i7, i10);
+        int i11 = this.f23200e;
+        if (i11 <= 0 || getMeasuredWidth() <= i11) {
             return;
         }
-        super.onMeasure(View.MeasureSpec.makeMeasureSpec(i12, WXVideoFileObject.FILE_SIZE_LIMIT), i11);
+        super.onMeasure(View.MeasureSpec.makeMeasureSpec(i11, WXVideoFileObject.FILE_SIZE_LIMIT), i10);
     }
 
-    public void setAnimationMode(int i10) {
-        this.f23966b = i10;
+    public void setAnimationMode(int i7) {
+        this.f23197b = i7;
     }
 
     @Override // android.view.View
@@ -164,21 +164,21 @@ public class BaseTransientBottomBar$SnackbarBaseLayout extends FrameLayout {
 
     @Override // android.view.View
     public void setBackgroundDrawable(Drawable drawable) {
-        if (drawable != null && this.f23971g != null) {
+        if (drawable != null && this.f23202g != null) {
             drawable = drawable.mutate();
-            drawable.setTintList(this.f23971g);
-            drawable.setTintMode(this.f23972h);
+            drawable.setTintList(this.f23202g);
+            drawable.setTintMode(this.f23203h);
         }
         super.setBackgroundDrawable(drawable);
     }
 
     @Override // android.view.View
     public void setBackgroundTintList(ColorStateList colorStateList) {
-        this.f23971g = colorStateList;
+        this.f23202g = colorStateList;
         if (getBackground() != null) {
             Drawable drawableMutate = getBackground().mutate();
             drawableMutate.setTintList(colorStateList);
-            drawableMutate.setTintMode(this.f23972h);
+            drawableMutate.setTintMode(this.f23203h);
             if (drawableMutate != getBackground()) {
                 super.setBackgroundDrawable(drawableMutate);
             }
@@ -187,7 +187,7 @@ public class BaseTransientBottomBar$SnackbarBaseLayout extends FrameLayout {
 
     @Override // android.view.View
     public void setBackgroundTintMode(PorterDuff.Mode mode) {
-        this.f23972h = mode;
+        this.f23203h = mode;
         if (getBackground() != null) {
             Drawable drawableMutate = getBackground().mutate();
             drawableMutate.setTintMode(mode);
@@ -208,10 +208,10 @@ public class BaseTransientBottomBar$SnackbarBaseLayout extends FrameLayout {
 
     @Override // android.view.View
     public void setOnClickListener(View.OnClickListener onClickListener) {
-        setOnTouchListener(onClickListener != null ? null : f23964i);
+        setOnTouchListener(onClickListener != null ? null : f23195i);
         super.setOnClickListener(onClickListener);
     }
 
-    private void setBaseTransientBottomBar(c cVar) {
+    private void setBaseTransientBottomBar(Q6.c cVar) {
     }
 }

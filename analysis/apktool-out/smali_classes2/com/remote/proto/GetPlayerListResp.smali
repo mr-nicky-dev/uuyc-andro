@@ -1,6 +1,6 @@
 .class public final Lcom/remote/proto/GetPlayerListResp;
 .super Lcom/remote/proto/MuMuOperateResp;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -22,7 +22,7 @@
     .line 3
     .line 4
     .line 5
-    sget-object v0, Lze/s;->a:Lze/s;
+    sget-object v0, LBe/t;->a:LBe/t;
 
     .line 6
     .line 7
@@ -35,16 +35,16 @@
 
 
 # virtual methods
-.method public final a(Lbc/U3;)V
+.method public final a(Ldc/U3;)V
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, Lac/k;->a(Lbc/U3;)V
+    invoke-super {p0, p1}, Lcc/k;->a(Ldc/U3;)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p1, Lbc/U3;->i:Lbc/k4;
+    iget-object p1, p1, Ldc/U3;->i:Ldc/k4;
 
     .line 5
     .line 6
@@ -52,7 +52,7 @@
 
     .line 7
     .line 8
-    iget-object p1, p1, Lbc/k4;->d:Lbc/m4;
+    iget-object p1, p1, Ldc/k4;->d:Ldc/m4;
 
     .line 9
     .line 10
@@ -60,7 +60,7 @@
 
     .line 11
     .line 12
-    iget-boolean v0, p1, Lbc/m4;->d:Z
+    iget-boolean v0, p1, Ldc/m4;->d:Z
 
     .line 13
     .line 14
@@ -80,7 +80,7 @@
 
     .line 19
     .line 20
-    iget-object p1, p1, Lbc/m4;->e:Ljava/util/List;
+    iget-object p1, p1, Ldc/m4;->e:Ljava/util/List;
 
     .line 21
     .line 22
@@ -96,7 +96,7 @@
 
     .line 25
     .line 26
-    sget-object p1, Lze/s;->a:Lze/s;
+    sget-object p1, LBe/t;->a:LBe/t;
 
     .line 27
     .line 28

@@ -1,36 +1,78 @@
 .class public final Lyc/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/d;
 
 
-# instance fields
-.field public final a:Lrc/i;
-
-.field public b:Lef/z0;
+# static fields
+.field public static final a:Lyc/b;
 
 
 # direct methods
-.method public constructor <init>(Lrc/i;)V
+.method static constructor <clinit>()V
     .locals 1
 
     .line 1
-    const-string v0, "fromDevice"
+    new-instance v0, Lyc/b;
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    sput-object v0, Lyc/b;->a:Lyc/b;
 
     .line 7
     .line 8
-    .line 9
-    iput-object p1, p0, Lyc/b;->a:Lrc/i;
+    return-void
+.end method
 
+
+# virtual methods
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    .line 1
+    check-cast p1, Lcom/remote/streamer/api/model/LocalDisplayInfo;
+
+    .line 2
+    .line 3
+    const-string v0, "it"
+
+    .line 4
+    .line 5
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p1}, Lcom/remote/streamer/api/model/LocalDisplayInfo;->getDisplayId()I
+
+    .line 9
     .line 10
     .line 11
-    return-void
+    move-result p1
+
+    .line 12
+    const-string v0, "(id="
+
+    .line 13
+    .line 14
+    const-string v1, ")"
+
+    .line 15
+    .line 16
+    invoke-static {p1, v0, v1}, Lu/p;->c(ILjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object p1
+
+    .line 20
+    return-object p1
 .end method

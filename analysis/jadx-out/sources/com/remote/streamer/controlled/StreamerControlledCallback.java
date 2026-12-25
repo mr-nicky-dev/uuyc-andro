@@ -1,27 +1,27 @@
 package com.remote.streamer.controlled;
 
-import Oe.k;
+import Qe.k;
 import com.remote.proto.RecvRpcRequest;
 import com.remote.proto.RecvRpcResponse;
 import com.remote.streamer.StatsInfo;
 import com.remote.streamer.controller.ControlledRoomState;
 import com.remote.streamer.controller.PeerConnectionState;
-import p027bc.W0;
+import p057dc.W0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface StreamerControlledCallback {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class DefaultImpls {
         @Deprecated
-        public static void onCaptureFailed(StreamerControlledCallback streamerControlledCallback, int i10, int i11, int i12, int i13) {
-            StreamerControlledCallback.super.onCaptureFailed(i10, i11, i12, i13);
+        public static void onCaptureFailed(StreamerControlledCallback streamerControlledCallback, int i7, int i10, int i11, int i12) {
+            StreamerControlledCallback.super.onCaptureFailed(i7, i10, i11, i12);
         }
 
         @Deprecated
-        public static void onConnectionErrorCode(StreamerControlledCallback streamerControlledCallback, int i10) {
-            StreamerControlledCallback.super.onConnectionErrorCode(i10);
+        public static void onConnectionErrorCode(StreamerControlledCallback streamerControlledCallback, int i7) {
+            StreamerControlledCallback.super.onConnectionErrorCode(i7);
         }
 
         @Deprecated
@@ -76,7 +76,7 @@ public interface StreamerControlledCallback {
         }
 
         @Deprecated
-        public static void onReceiveFileData(StreamerControlledCallback streamerControlledCallback, p012ac.k kVar) {
+        public static void onReceiveFileData(StreamerControlledCallback streamerControlledCallback, p044cc.k kVar) {
             k.e(kVar, "data");
             StreamerControlledCallback.super.onReceiveFileData(kVar);
         }
@@ -94,7 +94,7 @@ public interface StreamerControlledCallback {
         }
 
         @Deprecated
-        public static void onReceiveTextData(StreamerControlledCallback streamerControlledCallback, p012ac.k kVar) {
+        public static void onReceiveTextData(StreamerControlledCallback streamerControlledCallback, p044cc.k kVar) {
             k.e(kVar, "data");
             StreamerControlledCallback.super.onReceiveTextData(kVar);
         }
@@ -106,13 +106,13 @@ public interface StreamerControlledCallback {
         }
 
         @Deprecated
-        public static void onReceiveBinaryData(StreamerControlledCallback streamerControlledCallback, p012ac.k kVar) {
+        public static void onReceiveBinaryData(StreamerControlledCallback streamerControlledCallback, p044cc.k kVar) {
             k.e(kVar, "data");
             StreamerControlledCallback.super.onReceiveBinaryData(kVar);
         }
 
         @Deprecated
-        public static void onReceiveControlData(StreamerControlledCallback streamerControlledCallback, p012ac.k kVar) {
+        public static void onReceiveControlData(StreamerControlledCallback streamerControlledCallback, p044cc.k kVar) {
             k.e(kVar, "data");
             StreamerControlledCallback.super.onReceiveControlData(kVar);
         }
@@ -141,11 +141,11 @@ public interface StreamerControlledCallback {
         k.e(statsInfo, "statsInfo");
     }
 
-    default void onReceiveBinaryData(p012ac.k kVar) {
+    default void onReceiveBinaryData(p044cc.k kVar) {
         k.e(kVar, "data");
     }
 
-    default void onReceiveControlData(p012ac.k kVar) {
+    default void onReceiveControlData(p044cc.k kVar) {
         k.e(kVar, "data");
     }
 
@@ -153,7 +153,7 @@ public interface StreamerControlledCallback {
         k.e(str, "name");
     }
 
-    default void onReceiveFileData(p012ac.k kVar) {
+    default void onReceiveFileData(p044cc.k kVar) {
         k.e(kVar, "data");
     }
 
@@ -165,7 +165,7 @@ public interface StreamerControlledCallback {
         k.e(recvRpcResponse, "rpcResponse");
     }
 
-    default void onReceiveTextData(p012ac.k kVar) {
+    default void onReceiveTextData(p044cc.k kVar) {
         k.e(kVar, "data");
     }
 
@@ -181,9 +181,9 @@ public interface StreamerControlledCallback {
         k.e(str, "data");
     }
 
-    default void onConnectionErrorCode(int i10) {
+    default void onConnectionErrorCode(int i7) {
     }
 
-    default void onCaptureFailed(int i10, int i11, int i12, int i13) {
+    default void onCaptureFailed(int i7, int i10, int i11, int i12) {
     }
 }

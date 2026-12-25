@@ -1,5 +1,6 @@
 package C1;
 
+import Ae.t;
 import android.os.Build;
 import android.text.BoringLayout;
 import android.text.Layout;
@@ -10,70 +11,70 @@ import android.text.TextPaint;
 import android.text.style.CharacterStyle;
 import android.text.style.MetricAffectingSpan;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class h {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final CharSequence f3363a;
+    public final CharSequence f3100a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final TextPaint f3364b;
+    public final TextPaint f3101b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final int f3365c;
+    public final int f3102c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public float f3366d = Float.NaN;
+    public float f3103d = Float.NaN;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public float f3367e = Float.NaN;
+    public float f3104e = Float.NaN;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public BoringLayout.Metrics f3368f;
+    public BoringLayout.Metrics f3105f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public boolean f3369g;
+    public boolean f3106g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public CharSequence f3370h;
+    public CharSequence f3107h;
 
-    public h(CharSequence charSequence, TextPaint textPaint, int i10) {
-        this.f3363a = charSequence;
-        this.f3364b = textPaint;
-        this.f3365c = i10;
+    public h(CharSequence charSequence, TextPaint textPaint, int i7) {
+        this.f3100a = charSequence;
+        this.f3101b = textPaint;
+        this.f3102c = i7;
     }
 
     public final BoringLayout.Metrics a() {
         BoringLayout.Metrics metricsIsBoring;
-        if (!this.f3369g) {
-            TextDirectionHeuristic textDirectionHeuristicA = n.a(this.f3365c);
-            int i10 = Build.VERSION.SDK_INT;
-            CharSequence charSequence = this.f3363a;
-            TextPaint textPaint = this.f3364b;
-            if (i10 >= 33) {
+        if (!this.f3106g) {
+            TextDirectionHeuristic textDirectionHeuristicA = n.a(this.f3102c);
+            int i7 = Build.VERSION.SDK_INT;
+            CharSequence charSequence = this.f3100a;
+            TextPaint textPaint = this.f3101b;
+            if (i7 >= 33) {
                 metricsIsBoring = BoringLayout.isBoring(charSequence, textPaint, textDirectionHeuristicA, true, null);
             } else {
                 metricsIsBoring = !textDirectionHeuristicA.isRtl(charSequence, 0, charSequence.length()) ? BoringLayout.isBoring(charSequence, textPaint, null) : null;
             }
-            this.f3368f = metricsIsBoring;
-            this.f3369g = true;
+            this.f3105f = metricsIsBoring;
+            this.f3106g = true;
         }
-        return this.f3368f;
+        return this.f3105f;
     }
 
     public final CharSequence b() {
         CharacterStyle[] characterStyleArr;
-        CharSequence charSequence = this.f3370h;
+        CharSequence charSequence = this.f3107h;
         if (charSequence == null) {
-            charSequence = this.f3363a;
+            charSequence = this.f3100a;
             if (charSequence instanceof Spanned) {
                 Spanned spanned = (Spanned) charSequence;
                 if (j.f(spanned, CharacterStyle.class) && (characterStyleArr = (CharacterStyle[]) spanned.getSpans(0, charSequence.length(), CharacterStyle.class)) != null && characterStyleArr.length != 0) {
-                    B7.b bVarI = Oe.k.i(characterStyleArr);
+                    t tVarI = Qe.k.i(characterStyleArr);
                     SpannableString spannableString = null;
-                    while (bVarI.hasNext()) {
-                        CharacterStyle characterStyle = (CharacterStyle) bVarI.next();
+                    while (tVarI.hasNext()) {
+                        CharacterStyle characterStyle = (CharacterStyle) tVarI.next();
                         if (!(characterStyle instanceof MetricAffectingSpan)) {
                             if (spannableString == null) {
                                 spannableString = new SpannableString(charSequence);
@@ -86,7 +87,7 @@ public final class h {
                     }
                 }
             }
-            this.f3370h = charSequence;
+            this.f3107h = charSequence;
         }
         return charSequence;
     }
@@ -94,17 +95,17 @@ public final class h {
     /* JADX WARN: Code duplicated, block: B:22:0x0051  */
     /* JADX WARN: Code duplicated, block: B:25:0x005a  */
     public final float c() {
-        if (!Float.isNaN(this.f3366d)) {
-            return this.f3366d;
+        if (!Float.isNaN(this.f3103d)) {
+            return this.f3103d;
         }
         BoringLayout.Metrics metricsA = a();
         float fCeil = metricsA != null ? metricsA.width : -1;
-        TextPaint textPaint = this.f3364b;
+        TextPaint textPaint = this.f3101b;
         if (fCeil < 0.0f) {
             fCeil = (float) Math.ceil(Layout.getDesiredWidth(b(), 0, b().length(), textPaint));
         }
         if (fCeil != 0.0f) {
-            CharSequence charSequence = this.f3363a;
+            CharSequence charSequence = this.f3100a;
             if (charSequence instanceof Spanned) {
                 Spanned spanned = (Spanned) charSequence;
                 if (j.f(spanned, E1.f.class) || j.f(spanned, E1.e.class)) {
@@ -116,7 +117,7 @@ public final class h {
                 fCeil += 0.5f;
             }
         }
-        this.f3366d = fCeil;
+        this.f3103d = fCeil;
         return fCeil;
     }
 }

@@ -4,22 +4,22 @@ import android.content.Context;
 import android.text.TextUtils;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class aw implements aq {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile aw f31035a;
+    private static volatile aw f30252a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
-    private int f116a = av.f31034a;
+    private int f116a = av.f30251a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private aq f117a;
 
     private aw(Context context) {
         this.f117a = av.a(context);
-        com.xiaomi.channel.commonutils.logger.b.m165a("create id manager is: " + this.f116a);
+        com.xiaomi.channel.commonutils.logger.b.m164a("create id manager is: " + this.f116a);
     }
 
     public void a() {
@@ -38,30 +38,30 @@ public class aw implements aq {
     }
 
     public static aw a(Context context) {
-        if (f31035a == null) {
+        if (f30252a == null) {
             synchronized (aw.class) {
                 try {
-                    if (f31035a == null) {
-                        f31035a = new aw(context.getApplicationContext());
+                    if (f30252a == null) {
+                        f30252a = new aw(context.getApplicationContext());
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f31035a;
+        return f30252a;
     }
 
     @Override // com.xiaomi.push.aq
     /* JADX INFO: renamed from: a */
-    public boolean mo252a() {
-        return this.f117a.mo252a();
+    public boolean mo251a() {
+        return this.f117a.mo251a();
     }
 
     @Override // com.xiaomi.push.aq
     /* JADX INFO: renamed from: a */
-    public String mo251a() {
-        return a(this.f117a.mo251a());
+    public String mo250a() {
+        return a(this.f117a.mo250a());
     }
 
     public void a(Map<String, String> map) {
@@ -72,9 +72,9 @@ public class aw implements aq {
         if (!TextUtils.isEmpty(strB)) {
             map.put("udid", strB);
         }
-        String strMo251a = mo251a();
-        if (!TextUtils.isEmpty(strMo251a)) {
-            map.put("oaid", strMo251a);
+        String strMo250a = mo250a();
+        if (!TextUtils.isEmpty(strMo250a)) {
+            map.put("oaid", strMo250a);
         }
         String strC = c();
         if (!TextUtils.isEmpty(strC)) {

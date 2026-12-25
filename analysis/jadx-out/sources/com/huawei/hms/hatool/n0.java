@@ -1,25 +1,25 @@
 package com.huawei.hms.hatool;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class n0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f26079a;
+    private int f25311a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f26080b;
+    private String f25312b;
 
-    public n0(int i10, String str) {
-        this.f26079a = i10;
-        this.f26080b = str;
+    public n0(int i7, String str) {
+        this.f25311a = i7;
+        this.f25312b = str;
     }
 
     public String a() {
-        return this.f26080b;
+        return this.f25312b;
     }
 
     public int b() {
-        return this.f26079a;
+        return this.f25311a;
     }
 }

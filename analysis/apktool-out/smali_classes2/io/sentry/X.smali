@@ -1,19 +1,16 @@
 .class public interface abstract Lio/sentry/X;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public abstract A(Lq5/d;)V
-.end method
-
 .method public abstract B(Lio/sentry/O1;)V
 .end method
 
 .method public abstract C()Lio/sentry/protocol/c;
 .end method
 
-.method public abstract D(Lio/sentry/m1;)Lq5/d;
+.method public abstract D(Lio/sentry/m1;)LU3/m;
 .end method
 
 .method public abstract E()Ljava/lang/String;
@@ -82,10 +79,13 @@
 .method public abstract l()Lio/sentry/y2;
 .end method
 
-.method public abstract m()LU3/e;
+.method public abstract m()LU3/c;
 .end method
 
 .method public abstract n()Lio/sentry/protocol/n;
+.end method
+
+.method public abstract o(LU3/m;)V
 .end method
 
 .method public abstract p()V
@@ -100,7 +100,7 @@
 .method public abstract s()Lio/sentry/U1;
 .end method
 
-.method public abstract t()Lq5/d;
+.method public abstract t()LU3/m;
 .end method
 
 .method public abstract u(Lio/sentry/n1;)Lio/sentry/y2;

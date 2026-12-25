@@ -18,51 +18,51 @@ import android.widget.VideoView;
 import com.sensorsdata.analytics.android.autotrack.aop.SensorsDataAutoTrackHelper;
 import com.sensorsdata.analytics.android.sdk.SensorsDataInstrumented;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class StartupDialog {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static StartupDialog f27844a;
+    private static StartupDialog f27073a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Handler f27845b;
+    private Handler f27074b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private Dialog f27846c;
+    private Dialog f27075c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private RelativeLayout f27847d;
+    private RelativeLayout f27076d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private Runnable f27848e;
+    private Runnable f27077e;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface OnClickSplashFinishListener {
         void onClickSplash();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface StartupFinishListener {
         void finishListener();
     }
 
-    private StartupDialog(Context context, int i10, int i11, int i12, final StartupFinishListener startupFinishListener, boolean z, final OnClickSplashFinishListener onClickSplashFinishListener) {
+    private StartupDialog(Context context, int i7, int i10, int i11, final StartupFinishListener startupFinishListener, boolean z, final OnClickSplashFinishListener onClickSplashFinishListener) {
         UniSdkUtils.i("UniSDK Base", "StartupDialog construct");
-        this.f27846c = new Dialog(context, android.R.style.Theme.Black.NoTitleBar.Fullscreen);
+        this.f27075c = new Dialog(context, android.R.style.Theme.Black.NoTitleBar.Fullscreen);
         RelativeLayout relativeLayout = new RelativeLayout(context.getApplicationContext());
-        this.f27847d = relativeLayout;
-        relativeLayout.setBackgroundColor(i11);
-        this.f27847d.setSystemUiVisibility(1536);
+        this.f27076d = relativeLayout;
+        relativeLayout.setBackgroundColor(i10);
+        this.f27076d.setSystemUiVisibility(1536);
         try {
-            Window window = this.f27846c.getWindow();
+            Window window = this.f27075c.getWindow();
             WindowManager.LayoutParams attributes = window.getAttributes();
             attributes.getClass().getField("layoutInDisplayCutoutMode").setInt(attributes, 1);
             window.setAttributes(attributes);
         } catch (Exception unused) {
         }
-        if (i10 == 1) {
-            UniSdkUtils.i("UniSDK Base", "SPLASH_TYPE: " + i10 + " SPLASH_TYPE_PNG ");
+        if (i7 == 1) {
+            UniSdkUtils.i("UniSDK Base", "SPLASH_TYPE: " + i7 + " SPLASH_TYPE_PNG ");
             RelativeLayout.LayoutParams layoutParams = new RelativeLayout.LayoutParams(-1, -1);
             layoutParams.addRule(13);
             int identifier = z ? context.getResources().getIdentifier("netease_splash", "drawable", context.getPackageName()) : context.getResources().getIdentifier("sdk_startup_logo", "drawable", context.getPackageName());
@@ -73,9 +73,9 @@ public class StartupDialog {
                 imageView.setScaleType(ImageView.ScaleType.CENTER_INSIDE);
             }
             imageView.setImageResource(identifier);
-            this.f27847d.addView(imageView, layoutParams);
-        } else if (i10 == 2) {
-            UniSdkUtils.i("UniSDK Base", "SPLASH_TYPE: " + i10 + " SPLASH_TYPE_MEDIA ");
+            this.f27076d.addView(imageView, layoutParams);
+        } else if (i7 == 2) {
+            UniSdkUtils.i("UniSDK Base", "SPLASH_TYPE: " + i7 + " SPLASH_TYPE_MEDIA ");
             RelativeLayout.LayoutParams layoutParams2 = new RelativeLayout.LayoutParams(-1, -1);
             layoutParams2.addRule(12);
             layoutParams2.addRule(10);
@@ -87,11 +87,11 @@ public class StartupDialog {
             videoView.setVideoURI(Uri.parse(str));
             videoView.requestFocus();
             videoView.setLayoutParams(layoutParams2);
-            this.f27847d.addView(videoView, layoutParams2);
+            this.f27076d.addView(videoView, layoutParams2);
             videoView.setOnErrorListener(new MediaPlayer.OnErrorListener() { // from class: com.netease.ntunisdk.base.StartupDialog.1
                 @Override // android.media.MediaPlayer.OnErrorListener
-                public final boolean onError(MediaPlayer mediaPlayer, int i13, int i14) {
-                    UniSdkUtils.i("UniSDK Base", "MediaPlayer error what : " + i13 + " extra : " + i14);
+                public final boolean onError(MediaPlayer mediaPlayer, int i12, int i13) {
+                    UniSdkUtils.i("UniSDK Base", "MediaPlayer error what : " + i12 + " extra : " + i13);
                     return true;
                 }
             });
@@ -103,7 +103,7 @@ public class StartupDialog {
                 }
             });
         }
-        this.f27847d.setOnClickListener(new View.OnClickListener() { // from class: com.netease.ntunisdk.base.StartupDialog.3
+        this.f27076d.setOnClickListener(new View.OnClickListener() { // from class: com.netease.ntunisdk.base.StartupDialog.3
             @Override // android.view.View.OnClickListener
             @SensorsDataInstrumented
             public final void onClick(View view) {
@@ -114,10 +114,10 @@ public class StartupDialog {
                 SensorsDataAutoTrackHelper.trackViewOnClick(view);
             }
         });
-        this.f27846c.setContentView(this.f27847d);
-        this.f27846c.setCancelable(false);
-        this.f27846c.setCanceledOnTouchOutside(false);
-        this.f27846c.setOnDismissListener(new DialogInterface.OnDismissListener() { // from class: com.netease.ntunisdk.base.StartupDialog.4
+        this.f27075c.setContentView(this.f27076d);
+        this.f27075c.setCancelable(false);
+        this.f27075c.setCanceledOnTouchOutside(false);
+        this.f27075c.setOnDismissListener(new DialogInterface.OnDismissListener() { // from class: com.netease.ntunisdk.base.StartupDialog.4
             @Override // android.content.DialogInterface.OnDismissListener
             public final void onDismiss(DialogInterface dialogInterface) {
                 UniSdkUtils.i("UniSDK Base", "StartupDialog onDismiss");
@@ -126,7 +126,7 @@ public class StartupDialog {
                     startupFinishListener2.finishListener();
                 }
                 if (SdkMgr.getInst().getPropInt(ConstProp.CLEAR_FOCUS_WHEN_STARTUP, 0) != 0) {
-                    StartupDialog.this.f27846c.getWindow().clearFlags(8);
+                    StartupDialog.this.f27075c.getWindow().clearFlags(8);
                 }
             }
         });
@@ -134,13 +134,13 @@ public class StartupDialog {
             return;
         }
         final AlphaAnimation alphaAnimation = new AlphaAnimation(1.0f, 0.0f);
-        alphaAnimation.setDuration(i12 * 1000);
+        alphaAnimation.setDuration(i11 * 1000);
         alphaAnimation.setAnimationListener(new Animation.AnimationListener() { // from class: com.netease.ntunisdk.base.StartupDialog.5
             @Override // android.view.animation.Animation.AnimationListener
             public final void onAnimationEnd(Animation animation) {
                 UniSdkUtils.i("UniSDK Base", "onAnimationEnd!");
-                if (StartupDialog.this.f27846c.isShowing()) {
-                    StartupDialog.this.f27846c.dismiss();
+                if (StartupDialog.this.f27075c.isShowing()) {
+                    StartupDialog.this.f27075c.dismiss();
                 }
             }
 
@@ -152,27 +152,27 @@ public class StartupDialog {
             public final void onAnimationStart(Animation animation) {
             }
         });
-        this.f27848e = new Runnable() { // from class: com.netease.ntunisdk.base.StartupDialog.6
+        this.f27077e = new Runnable() { // from class: com.netease.ntunisdk.base.StartupDialog.6
             @Override // java.lang.Runnable
             public final void run() {
-                StartupDialog.this.f27847d.startAnimation(alphaAnimation);
+                StartupDialog.this.f27076d.startAnimation(alphaAnimation);
             }
         };
     }
 
     public static void ntCloseFlash() {
-        if (f27844a == null) {
+        if (f27073a == null) {
             UniSdkUtils.e("UniSDK Base", "startupDialogInst not instance");
             return;
         }
         UniSdkUtils.d("UniSDK Base", "call ntCloseFlash");
-        StartupDialog startupDialog = f27844a;
-        Handler handler = startupDialog.f27845b;
+        StartupDialog startupDialog = f27073a;
+        Handler handler = startupDialog.f27074b;
         if (handler != null) {
-            handler.removeCallbacks(startupDialog.f27848e);
+            handler.removeCallbacks(startupDialog.f27077e);
         }
-        if (f27844a.f27846c.isShowing()) {
-            f27844a.f27846c.dismiss();
+        if (f27073a.f27075c.isShowing()) {
+            f27073a.f27075c.dismiss();
         }
     }
 
@@ -181,43 +181,43 @@ public class StartupDialog {
     }
 
     public static void popStartupSecond(Context context, OnClickSplashFinishListener onClickSplashFinishListener) {
-        if (f27844a == null) {
+        if (f27073a == null) {
             UniSdkUtils.d("UniSDK Base", "new startupDialogInst");
-            f27844a = new StartupDialog(context, 1, SdkMgr.getInst().getPropInt(ConstProp.SPLASH_COLOR, -1), 1, null, true, onClickSplashFinishListener);
+            f27073a = new StartupDialog(context, 1, SdkMgr.getInst().getPropInt(ConstProp.SPLASH_COLOR, -1), 1, null, true, onClickSplashFinishListener);
         }
-        f27844a.f27846c.show();
-        f27844a.f27845b = new Handler(Looper.getMainLooper());
-        StartupDialog startupDialog = f27844a;
-        Handler handler = startupDialog.f27845b;
+        f27073a.f27075c.show();
+        f27073a.f27074b = new Handler(Looper.getMainLooper());
+        StartupDialog startupDialog = f27073a;
+        Handler handler = startupDialog.f27074b;
         Runnable runnable = new Runnable() { // from class: com.netease.ntunisdk.base.StartupDialog.7
             @Override // java.lang.Runnable
             public final void run() {
-                if (StartupDialog.f27844a.f27846c.isShowing()) {
-                    StartupDialog.f27844a.f27846c.dismiss();
+                if (StartupDialog.f27073a.f27075c.isShowing()) {
+                    StartupDialog.f27073a.f27075c.dismiss();
                 }
             }
         };
-        startupDialog.f27848e = runnable;
+        startupDialog.f27077e = runnable;
         handler.postDelayed(runnable, 30000L);
     }
 
-    public static void popStartup(Context context, StartupFinishListener startupFinishListener, int i10) {
-        popStartup(context, startupFinishListener, i10, SdkMgr.getInst().getPropInt(ConstProp.SPLASH_TYPE, 1));
+    public static void popStartup(Context context, StartupFinishListener startupFinishListener, int i7) {
+        popStartup(context, startupFinishListener, i7, SdkMgr.getInst().getPropInt(ConstProp.SPLASH_TYPE, 1));
     }
 
-    public static void popStartup(Context context, StartupFinishListener startupFinishListener, int i10, int i11) {
+    public static void popStartup(Context context, StartupFinishListener startupFinishListener, int i7, int i10) {
         int propInt = SdkMgr.getInst().getPropInt(ConstProp.SPLASH_TIME, 1);
         int propInt2 = SdkMgr.getInst().getPropInt(ConstProp.SPLASH_STAY_TIME, 2);
-        StartupDialog startupDialog = new StartupDialog(context, i11, i10, propInt, startupFinishListener);
+        StartupDialog startupDialog = new StartupDialog(context, i10, i7, propInt, startupFinishListener);
         if (SdkMgr.getInst().getPropInt(ConstProp.CLEAR_FOCUS_WHEN_STARTUP, 0) != 0) {
-            startupDialog.f27846c.getWindow().addFlags(8);
+            startupDialog.f27075c.getWindow().addFlags(8);
         }
-        startupDialog.f27846c.show();
-        new Handler(Looper.getMainLooper()).postDelayed(startupDialog.f27848e, ((long) propInt2) * 1000);
-        UniSdkUtils.i("UniSDK Base", "StartupDialog popStartup color: " + i10 + ", type=" + i11);
+        startupDialog.f27075c.show();
+        new Handler(Looper.getMainLooper()).postDelayed(startupDialog.f27077e, ((long) propInt2) * 1000);
+        UniSdkUtils.i("UniSDK Base", "StartupDialog popStartup color: " + i7 + ", type=" + i10);
     }
 
-    private StartupDialog(Context context, int i10, int i11, int i12, StartupFinishListener startupFinishListener) {
-        this(context, i10, i11, i12, startupFinishListener, false, null);
+    private StartupDialog(Context context, int i7, int i10, int i11, StartupFinishListener startupFinishListener) {
+        this(context, i7, i10, i11, startupFinishListener, false, null);
     }
 }

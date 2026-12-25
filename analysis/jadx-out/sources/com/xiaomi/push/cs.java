@@ -3,19 +3,19 @@ package com.xiaomi.push;
 import android.content.Context;
 import android.database.sqlite.SQLiteDatabase;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class cs implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ Context f31125a;
+    final /* synthetic */ Context f30342a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     final /* synthetic */ cq.a f175a;
 
     public cs(cq.a aVar, Context context) {
         this.f175a = aVar;
-        this.f31125a = context;
+        this.f30342a = context;
     }
 
     /* JADX WARN: Code duplicated, block: B:19:0x002f A[Catch: Exception -> 0x0027, DONT_GENERATE, TRY_LEAVE, TryCatch #3 {Exception -> 0x0027, blocks: (B:14:0x0023, B:17:0x0029, B:19:0x002f), top: B:50:0x0023 }] */
@@ -29,7 +29,7 @@ class cs implements Runnable {
             sQLiteDatabaseA = this.f175a.a();
             if (sQLiteDatabaseA != null && sQLiteDatabaseA.isOpen()) {
                 sQLiteDatabaseA.beginTransaction();
-                this.f175a.a(this.f31125a, sQLiteDatabaseA);
+                this.f175a.a(this.f30342a, sQLiteDatabaseA);
                 sQLiteDatabaseA.setTransactionSuccessful();
             }
             if (sQLiteDatabaseA != null) {
@@ -66,7 +66,7 @@ class cs implements Runnable {
                     }
                 } catch (Exception e11) {
                     com.xiaomi.channel.commonutils.logger.b.a(e11);
-                    this.f175a.a(this.f31125a);
+                    this.f175a.a(this.f30342a);
                 }
             } else {
                 coVar = this.f175a.f166a;
@@ -74,7 +74,7 @@ class cs implements Runnable {
                     coVar.close();
                 }
             }
-            this.f175a.a(this.f31125a);
+            this.f175a.a(this.f30342a);
         }
     }
 }

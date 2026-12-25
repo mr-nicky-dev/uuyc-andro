@@ -1,6 +1,6 @@
 .class public final Lcom/google/protobuf/k;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/Iterator;
@@ -109,7 +109,7 @@
 
     .line 12
     .line 13
-    invoke-virtual {v1, v0}, Lcom/google/protobuf/o;->l(I)B
+    invoke-virtual {v1, v0}, Lcom/google/protobuf/o;->k(I)B
 
     .line 14
     .line 15

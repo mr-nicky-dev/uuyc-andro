@@ -1,43 +1,43 @@
 package L;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class g implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f8658a;
+    public final /* synthetic */ int f8930a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ k f8659b;
+    public final /* synthetic */ k f8931b;
 
-    public /* synthetic */ g(k kVar, int i10) {
-        this.f8658a = i10;
-        this.f8659b = kVar;
+    public /* synthetic */ g(k kVar, int i7) {
+        this.f8930a = i7;
+        this.f8931b = kVar;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        switch (this.f8658a) {
+        switch (this.f8930a) {
             case 0:
-                this.f8659b.a();
+                this.f8931b.a();
                 break;
             case 1:
-                this.f8659b.b();
+                this.f8931b.b();
                 break;
             default:
-                k kVar = this.f8659b;
-                m mVar = kVar.f8673r;
+                k kVar = this.f8931b;
+                m mVar = kVar.f8945r;
                 if (mVar != null) {
                     mVar.e();
                 }
-                if (kVar.f8672q == null) {
-                    S1.i iVar = kVar.f8671p;
-                    iVar.f12642d = true;
-                    S1.l lVar = iVar.f12640b;
-                    if (lVar != null && lVar.f12645b.cancel(true)) {
-                        iVar.f12639a = null;
-                        iVar.f12640b = null;
-                        iVar.f12641c = null;
+                if (kVar.f8944q == null) {
+                    S1.i iVar = kVar.f8943p;
+                    iVar.f12689d = true;
+                    S1.l lVar = iVar.f12687b;
+                    if (lVar != null && lVar.f12692b.cancel(true)) {
+                        iVar.f12686a = null;
+                        iVar.f12687b = null;
+                        iVar.f12688c = null;
                         break;
                     }
                 }

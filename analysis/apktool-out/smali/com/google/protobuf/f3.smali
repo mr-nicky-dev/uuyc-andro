@@ -1,6 +1,6 @@
 .class public abstract Lcom/google/protobuf/f3;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -1249,7 +1249,7 @@
 
     .line 19
     .line 20
-    invoke-interface {p1, v1}, Lcom/google/protobuf/s2;->v(I)Ljava/lang/Object;
+    invoke-interface {p1, v1}, Lcom/google/protobuf/s2;->y(I)Ljava/lang/Object;
 
     .line 21
     .line 22

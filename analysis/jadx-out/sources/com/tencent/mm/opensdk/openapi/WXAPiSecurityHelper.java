@@ -6,6 +6,7 @@ import android.net.Uri;
 import android.os.Handler;
 import android.os.Looper;
 import com.heytap.mcssdk.constant.a;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.sensorsdata.analytics.android.sdk.util.Base64Coder;
 import com.tencent.mm.opensdk.modelbase.BaseReq;
 import com.tencent.mm.opensdk.modelmsg.SendMessageToWX;
@@ -26,7 +27,6 @@ import java.util.TimerTask;
 import java.util.concurrent.CopyOnWriteArraySet;
 import org.json.JSONArray;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes2.dex */
 class WXAPiSecurityHelper {
@@ -111,8 +111,8 @@ class WXAPiSecurityHelper {
 
         public long getLegalUserWaitTime() {
             long j = this.userWaitTimeMs;
-            if (j <= 100 || j >= a.f25238d) {
-                j = a.f25250r;
+            if (j <= 100 || j >= a.f24471d) {
+                j = a.f24483r;
             }
             Log.d(WXAPiSecurityHelper.TAG, "getLegalUserWaitTime = ".concat(String.valueOf(j)));
             return j;
@@ -167,11 +167,11 @@ class WXAPiSecurityHelper {
             Log.w(TAG, "response json is too long!");
             return 0;
         }
-        int i10 = promiseShareRule.state;
-        if (i10 == 2) {
+        int i7 = promiseShareRule.state;
+        if (i7 == 2) {
             str2 = "checkRuleCanPass, not in rule";
         } else {
-            if (i10 != 1 || !promiseShareRule.appidInRule.equals(promiseShareRule.reqAppid)) {
+            if (i7 != 1 || !promiseShareRule.appidInRule.equals(promiseShareRule.reqAppid)) {
                 Log.d(TAG, "checkRuleCanPass, unknown");
                 return 0;
             }
@@ -198,22 +198,22 @@ class WXAPiSecurityHelper {
             Log.i(TAG, "checkUrlParameters, host empty!");
             return false;
         }
-        for (int i10 = 0; i10 < promiseShareRule.urlRuleList.size(); i10++) {
-            UrlRule urlRule = promiseShareRule.urlRuleList.get(i10);
+        for (int i7 = 0; i7 < promiseShareRule.urlRuleList.size(); i7++) {
+            UrlRule urlRule = promiseShareRule.urlRuleList.get(i7);
             if (host.equals(urlRule.host)) {
-                int i11 = 0;
-                for (int i12 = 0; i12 < urlRule.mustQueryKey.size(); i12++) {
+                int i10 = 0;
+                for (int i11 = 0; i11 < urlRule.mustQueryKey.size(); i11++) {
                     try {
-                        String str2 = urlRule.mustQueryKey.get(i12);
+                        String str2 = urlRule.mustQueryKey.get(i11);
                         Log.d(TAG, "checkRuleCanPass, key = ".concat(String.valueOf(str2)));
                         if (!d.b(uri.getQueryParameter(str2))) {
-                            i11++;
+                            i10++;
                         }
                     } catch (Exception e5) {
-                        c0.y(e5, new StringBuilder("checkRuleCanPass, parse fail, e = %s"), TAG);
+                        e.y(e5, new StringBuilder("checkRuleCanPass, parse fail, e = %s"), TAG);
                     }
                 }
-                boolean z = i11 == urlRule.mustQueryKey.size();
+                boolean z = i10 == urlRule.mustQueryKey.size();
                 Log.d(TAG, "checkRuleCanPass, rule.host = " + urlRule.host + ", queryOk = " + z);
                 return z;
             }
@@ -319,7 +319,7 @@ class WXAPiSecurityHelper {
             jSONObject.put(STORE_VALUE_DATA, strCookStoreJson);
             commitSp(str, jSONObject.toString());
         } catch (Exception e5) {
-            c0.y(e5, new StringBuilder("storeCheckResp fail, ex = "), TAG);
+            e.y(e5, new StringBuilder("storeCheckResp fail, ex = "), TAG);
         }
     }
 
@@ -367,15 +367,15 @@ class WXAPiSecurityHelper {
             promiseShareRule.buffer = jSONObject.optString("buffer", "");
             JSONArray jSONArrayOptJSONArray = jSONObject.optJSONArray("rules");
             if (jSONArrayOptJSONArray != null) {
-                for (int i10 = 0; i10 < jSONArrayOptJSONArray.length(); i10++) {
-                    JSONObject jSONObject2 = jSONArrayOptJSONArray.getJSONObject(i10);
+                for (int i7 = 0; i7 < jSONArrayOptJSONArray.length(); i7++) {
+                    JSONObject jSONObject2 = jSONArrayOptJSONArray.getJSONObject(i7);
                     UrlRule urlRule = new UrlRule();
                     urlRule.host = jSONObject2.optString("host");
                     JSONArray jSONArrayOptJSONArray2 = jSONObject2.optJSONArray("querys");
                     if (jSONArrayOptJSONArray2 != null) {
-                        for (int i11 = 0; i11 < jSONArrayOptJSONArray2.length(); i11++) {
-                            if (!d.b(jSONArrayOptJSONArray2.optString(i11, ""))) {
-                                urlRule.mustQueryKey.add(jSONArrayOptJSONArray2.optString(i11, ""));
+                        for (int i10 = 0; i10 < jSONArrayOptJSONArray2.length(); i10++) {
+                            if (!d.b(jSONArrayOptJSONArray2.optString(i10, ""))) {
+                                urlRule.mustQueryKey.add(jSONArrayOptJSONArray2.optString(i10, ""));
                             }
                         }
                     }
@@ -384,7 +384,7 @@ class WXAPiSecurityHelper {
             }
             return promiseShareRule;
         } catch (Exception e5) {
-            c0.y(e5, new StringBuilder("coverJson2ShareRule fail, ex = "), TAG);
+            e.y(e5, new StringBuilder("coverJson2ShareRule fail, ex = "), TAG);
             return promiseShareRule;
         }
     }
@@ -392,9 +392,9 @@ class WXAPiSecurityHelper {
     public String cookStoreJson(String str, PromiseShareRule promiseShareRule) {
         if (promiseShareRule != null && !d.b(str)) {
             try {
-                int i10 = promiseShareRule.state;
-                if (i10 != 2) {
-                    return i10 == 1 ? covertShareRule2Json(promiseShareRule) : "";
+                int i7 = promiseShareRule.state;
+                if (i7 != 2) {
+                    return i7 == 1 ? covertShareRule2Json(promiseShareRule) : "";
                 }
                 JSONObject jSONObject = new JSONObject();
                 jSONObject.put("state", promiseShareRule.state);
@@ -402,7 +402,7 @@ class WXAPiSecurityHelper {
                 jSONObject.put("buffer", promiseShareRule.buffer.length() > 64 ? "" : promiseShareRule.buffer);
                 return jSONObject.toString();
             } catch (Exception e5) {
-                c0.y(e5, new StringBuilder("storeCheckResp fail, ex = "), TAG);
+                e.y(e5, new StringBuilder("storeCheckResp fail, ex = "), TAG);
             }
         }
         return "";
@@ -429,7 +429,7 @@ class WXAPiSecurityHelper {
             jSONObject.put("rules", jSONArray);
             return jSONObject.toString();
         } catch (Exception e5) {
-            c0.y(e5, new StringBuilder("covertShareRule2Json fail, ex = "), TAG);
+            e.y(e5, new StringBuilder("covertShareRule2Json fail, ex = "), TAG);
             return "";
         }
     }
@@ -522,7 +522,7 @@ class WXAPiSecurityHelper {
             Log.d(TAG, str2);
             return wXSecurityData;
         } catch (Exception e5) {
-            c0.y(e5, new StringBuilder("getStoredData fail, ex = "), TAG);
+            e.y(e5, new StringBuilder("getStoredData fail, ex = "), TAG);
             return wXSecurityData;
         }
     }
@@ -556,7 +556,7 @@ class WXAPiSecurityHelper {
             httpURLConnection.disconnect();
             return stringBuffer;
         } catch (Exception e5) {
-            c0.y(e5, new StringBuilder("http request fail, ex = "), TAG);
+            e.y(e5, new StringBuilder("http request fail, ex = "), TAG);
             return stringBuffer;
         }
     }

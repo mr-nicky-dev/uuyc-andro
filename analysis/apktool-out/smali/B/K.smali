@@ -1,30 +1,54 @@
-.class public final synthetic LB/K;
+.class public abstract LB/K;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements LD/V;
 
 
 # instance fields
-.field public final synthetic a:LB/L;
+.field public a:LB/C;
 
-.field public final synthetic b:LB/X;
+.field public volatile b:I
 
-.field public final synthetic c:Landroid/graphics/Matrix;
+.field public volatile c:I
 
-.field public final synthetic d:LB/X;
+.field public volatile d:I
 
-.field public final synthetic e:Landroid/graphics/Rect;
+.field public volatile e:Z
 
-.field public final synthetic f:LB/D;
+.field public volatile f:Z
 
-.field public final synthetic g:LS1/i;
+.field public g:Ljava/util/concurrent/Executor;
+
+.field public h:LB/j0;
+
+.field public i:Landroid/media/ImageWriter;
+
+.field public j:Landroid/graphics/Rect;
+
+.field public k:Landroid/graphics/Rect;
+
+.field public l:Landroid/graphics/Matrix;
+
+.field public m:Landroid/graphics/Matrix;
+
+.field public n:Ljava/nio/ByteBuffer;
+
+.field public o:Ljava/nio/ByteBuffer;
+
+.field public p:Ljava/nio/ByteBuffer;
+
+.field public q:Ljava/nio/ByteBuffer;
+
+.field public final r:Ljava/lang/Object;
+
+.field public s:Z
 
 
 # direct methods
-.method public synthetic constructor <init>(LB/L;LB/X;Landroid/graphics/Matrix;LB/X;Landroid/graphics/Rect;LB/D;LS1/i;)V
-    .locals 0
+.method public constructor <init>()V
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -32,268 +56,1263 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LB/K;->a:LB/L;
+    const/4 v0, 0x1
 
     .line 5
+    iput v0, p0, LB/K;->d:I
+
     .line 6
-    iput-object p2, p0, LB/K;->b:LB/X;
-
     .line 7
+    new-instance v1, Landroid/graphics/Rect;
+
     .line 8
-    iput-object p3, p0, LB/K;->c:Landroid/graphics/Matrix;
-
     .line 9
-    .line 10
-    iput-object p4, p0, LB/K;->d:LB/X;
+    invoke-direct {v1}, Landroid/graphics/Rect;-><init>()V
 
+    .line 10
     .line 11
     .line 12
-    iput-object p5, p0, LB/K;->e:Landroid/graphics/Rect;
+    iput-object v1, p0, LB/K;->j:Landroid/graphics/Rect;
 
     .line 13
     .line 14
-    iput-object p6, p0, LB/K;->f:LB/D;
+    new-instance v1, Landroid/graphics/Rect;
 
     .line 15
     .line 16
-    iput-object p7, p0, LB/K;->g:LS1/i;
+    invoke-direct {v1}, Landroid/graphics/Rect;-><init>()V
 
     .line 17
     .line 18
+    .line 19
+    iput-object v1, p0, LB/K;->k:Landroid/graphics/Rect;
+
+    .line 20
+    .line 21
+    new-instance v1, Landroid/graphics/Matrix;
+
+    .line 22
+    .line 23
+    invoke-direct {v1}, Landroid/graphics/Matrix;-><init>()V
+
+    .line 24
+    .line 25
+    .line 26
+    iput-object v1, p0, LB/K;->l:Landroid/graphics/Matrix;
+
+    .line 27
+    .line 28
+    new-instance v1, Landroid/graphics/Matrix;
+
+    .line 29
+    .line 30
+    invoke-direct {v1}, Landroid/graphics/Matrix;-><init>()V
+
+    .line 31
+    .line 32
+    .line 33
+    iput-object v1, p0, LB/K;->m:Landroid/graphics/Matrix;
+
+    .line 34
+    .line 35
+    new-instance v1, Ljava/lang/Object;
+
+    .line 36
+    .line 37
+    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+
+    .line 38
+    .line 39
+    .line 40
+    iput-object v1, p0, LB/K;->r:Ljava/lang/Object;
+
+    .line 41
+    .line 42
+    iput-boolean v0, p0, LB/K;->s:Z
+
+    .line 43
+    .line 44
     return-void
 .end method
 
 
 # virtual methods
-.method public final run()V
-    .locals 13
+.method public final a(LD/W;)V
+    .locals 2
 
     .line 1
-    iget-object v0, p0, LB/K;->a:LB/L;
+    :try_start_0
+    invoke-virtual {p0, p1}, LB/K;->b(LD/W;)LB/W;
 
     .line 2
     .line 3
-    iget-object v1, p0, LB/K;->b:LB/X;
-
     .line 4
+    move-result-object p1
+
     .line 5
-    iget-object v7, p0, LB/K;->c:Landroid/graphics/Matrix;
+    if-eqz p1, :cond_0
 
     .line 6
     .line 7
-    iget-object v8, p0, LB/K;->d:LB/X;
+    invoke-virtual {p0, p1}, LB/K;->f(LB/W;)V
+    :try_end_0
+    .catch Ljava/lang/IllegalStateException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 8
     .line 9
-    iget-object v9, p0, LB/K;->e:Landroid/graphics/Rect;
-
     .line 10
+    return-void
+
     .line 11
-    iget-object v10, p0, LB/K;->f:LB/D;
+    :catch_0
+    move-exception p1
 
     .line 12
+    goto :goto_0
+
     .line 13
-    iget-object v11, p0, LB/K;->g:LS1/i;
+    :cond_0
+    return-void
 
     .line 14
+    :goto_0
+    const-string v0, "ImageAnalysisAnalyzer"
+
     .line 15
-    iget-boolean v2, v0, LB/L;->s:Z
+    .line 16
+    const-string v1, "Failed to acquire image."
+
+    .line 17
+    .line 18
+    invoke-static {v0, v1, p1}, Landroidx/leanback/widget/f0;->q(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 19
+    .line 20
+    .line 21
+    return-void
+.end method
+
+.method public abstract b(LD/W;)LB/W;
+.end method
+
+.method public final c(LB/W;)LV6/a;
+    .locals 16
+
+    .line 1
+    move-object/from16 v1, p0
+
+    .line 2
+    .line 3
+    move-object/from16 v2, p1
+
+    .line 4
+    .line 5
+    iget-boolean v0, v1, LB/K;->e:Z
+
+    .line 6
+    .line 7
+    const/4 v9, 0x0
+
+    .line 8
+    if-eqz v0, :cond_0
+
+    .line 9
+    .line 10
+    iget v0, v1, LB/K;->b:I
+
+    .line 11
+    .line 12
+    move v8, v0
+
+    .line 13
+    goto :goto_0
+
+    .line 14
+    :cond_0
+    move v8, v9
+
+    .line 15
+    :goto_0
+    iget-object v3, v1, LB/K;->r:Ljava/lang/Object;
 
     .line 16
     .line 17
-    if-eqz v2, :cond_3
+    monitor-enter v3
 
     .line 18
-    .line 19
-    invoke-interface {v1}, LB/X;->T()LB/V;
+    :try_start_0
+    iget-object v0, v1, LB/K;->g:Ljava/util/concurrent/Executor;
 
+    .line 19
     .line 20
+    iget-object v10, v1, LB/K;->a:LB/C;
+
     .line 21
     .line 22
-    move-result-object v2
+    iget-boolean v4, v1, LB/K;->e:Z
 
     .line 23
-    invoke-interface {v2}, LB/V;->a()LD/z0;
-
     .line 24
-    .line 25
-    .line 26
-    move-result-object v3
+    const/4 v11, 0x1
 
+    .line 25
+    if-eqz v4, :cond_1
+
+    .line 26
     .line 27
-    invoke-interface {v1}, LB/X;->T()LB/V;
+    iget v4, v1, LB/K;->c:I
 
     .line 28
     .line 29
-    .line 30
-    move-result-object v1
+    if-eq v8, v4, :cond_1
 
+    .line 30
     .line 31
-    invoke-interface {v1}, LB/V;->c()J
+    move v12, v11
 
     .line 32
+    goto :goto_1
+
     .line 33
+    :catchall_0
+    move-exception v0
+
     .line 34
-    move-result-wide v4
+    move-object v14, v3
 
     .line 35
-    iget-boolean v1, v0, LB/L;->e:Z
+    goto/16 :goto_7
 
     .line 36
     .line 37
-    const/4 v12, 0x0
+    :cond_1
+    move v12, v9
 
     .line 38
-    if-eqz v1, :cond_0
+    :goto_1
+    if-eqz v12, :cond_2
 
     .line 39
     .line 40
-    move v6, v12
+    invoke-virtual {v1, v2, v8}, LB/K;->h(LB/W;I)V
 
     .line 41
-    goto :goto_0
-
     .line 42
-    :cond_0
-    iget v0, v0, LB/L;->b:I
-
     .line 43
-    .line 44
-    move v6, v0
+    :cond_2
+    iget-boolean v4, v1, LB/K;->e:Z
 
+    .line 44
     .line 45
-    :goto_0
-    new-instance v2, LB/h;
+    if-eqz v4, :cond_3
 
     .line 46
     .line 47
-    invoke-direct/range {v2 .. v7}, LB/h;-><init>(LD/z0;JILandroid/graphics/Matrix;)V
+    invoke-virtual/range {p0 .. p1}, LB/K;->e(LB/W;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 48
     .line 49
     .line 50
-    new-instance v0, LB/l0;
+    :cond_3
+    move-object v4, v3
 
     .line 51
-    .line 52
-    const/4 v1, 0x0
+    :try_start_1
+    iget-object v3, v1, LB/K;->h:LB/j0;
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_5
 
+    .line 52
     .line 53
-    invoke-direct {v0, v8, v1, v2}, LB/l0;-><init>(LB/X;Landroid/util/Size;LB/V;)V
+    move-object v5, v4
 
     .line 54
+    :try_start_2
+    iget-object v4, v1, LB/K;->i:Landroid/media/ImageWriter;
+
     .line 55
     .line 56
-    invoke-virtual {v9}, Landroid/graphics/Rect;->isEmpty()Z
+    iget-object v6, v1, LB/K;->n:Ljava/nio/ByteBuffer;
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_4
 
     .line 57
     .line 58
+    move-object v7, v5
+
     .line 59
-    move-result v2
+    :try_start_3
+    iget-object v5, v1, LB/K;->o:Ljava/nio/ByteBuffer;
 
     .line 60
-    if-nez v2, :cond_2
-
     .line 61
-    .line 62
-    new-instance v2, Landroid/graphics/Rect;
+    iget-object v13, v1, LB/K;->p:Ljava/nio/ByteBuffer;
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_3
 
+    .line 62
     .line 63
+    move-object v14, v7
+
     .line 64
-    invoke-direct {v2, v9}, Landroid/graphics/Rect;-><init>(Landroid/graphics/Rect;)V
+    :try_start_4
+    iget-object v7, v1, LB/K;->q:Ljava/nio/ByteBuffer;
 
     .line 65
     .line 66
+    monitor-exit v14
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_2
+
     .line 67
-    iget v3, v0, LB/l0;->g:I
+    if-eqz v10, :cond_a
 
     .line 68
     .line 69
-    iget v4, v0, LB/l0;->h:I
+    if-eqz v0, :cond_a
 
     .line 70
     .line 71
-    invoke-virtual {v2, v12, v12, v3, v4}, Landroid/graphics/Rect;->intersect(IIII)Z
+    iget-boolean v14, v1, LB/K;->s:Z
 
     .line 72
     .line 73
-    .line 74
-    move-result v3
+    if-eqz v14, :cond_a
 
+    .line 74
     .line 75
-    if-nez v3, :cond_1
+    if-eqz v3, :cond_6
 
     .line 76
     .line 77
-    invoke-virtual {v2}, Landroid/graphics/Rect;->setEmpty()V
+    iget v14, v1, LB/K;->d:I
 
     .line 78
     .line 79
+    const/4 v15, 0x2
+
     .line 80
-    :cond_1
-    iget-object v3, v0, LB/l0;->d:Ljava/lang/Object;
+    if-ne v14, v15, :cond_4
 
     .line 81
     .line 82
-    monitor-enter v3
+    iget-boolean v4, v1, LB/K;->f:Z
 
     .line 83
-    :try_start_0
-    iput-object v2, v0, LB/l0;->f:Landroid/graphics/Rect;
-
     .line 84
+    invoke-static {v2, v3, v6, v8, v4}, Landroidx/camera/core/ImageProcessingUtil;->b(LB/W;LD/W;Ljava/nio/ByteBuffer;IZ)LB/N;
+
     .line 85
-    monitor-exit v3
-
     .line 86
-    goto :goto_1
-
     .line 87
-    :catchall_0
-    move-exception v0
+    move-result-object v3
 
     .line 88
-    monitor-exit v3
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    :goto_2
+    move-object v2, v3
 
     .line 89
-    throw v0
+    goto :goto_3
 
     .line 90
-    :cond_2
-    :goto_1
-    invoke-interface {v10, v0}, LB/D;->i(LB/l0;)V
+    :cond_4
+    iget v6, v1, LB/K;->d:I
 
     .line 91
     .line 92
+    if-ne v6, v11, :cond_6
+
     .line 93
-    invoke-virtual {v11, v1}, LS1/i;->b(Ljava/lang/Object;)Z
+    .line 94
+    iget-boolean v6, v1, LB/K;->f:Z
+
+    .line 95
+    .line 96
+    if-eqz v6, :cond_5
+
+    .line 97
+    .line 98
+    invoke-static {v2}, Landroidx/camera/core/ImageProcessingUtil;->a(LB/W;)V
+
+    .line 99
+    .line 100
+    .line 101
+    :cond_5
+    if-eqz v4, :cond_6
+
+    .line 102
+    .line 103
+    if-eqz v5, :cond_6
+
+    .line 104
+    .line 105
+    if-eqz v13, :cond_6
+
+    .line 106
+    .line 107
+    if-eqz v7, :cond_6
+
+    .line 108
+    .line 109
+    move-object v6, v13
+
+    .line 110
+    invoke-static/range {v2 .. v8}, Landroidx/camera/core/ImageProcessingUtil;->e(LB/W;LD/W;Landroid/media/ImageWriter;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;Ljava/nio/ByteBuffer;I)LB/N;
+
+    .line 111
+    .line 112
+    .line 113
+    move-result-object v3
+
+    .line 114
+    goto :goto_2
+
+    .line 115
+    :cond_6
+    const/4 v2, 0x0
+
+    .line 116
+    :goto_3
+    if-nez v2, :cond_7
+
+    .line 117
+    .line 118
+    move v9, v11
+
+    .line 119
+    :cond_7
+    if-eqz v9, :cond_8
+
+    .line 120
+    .line 121
+    move-object/from16 v5, p1
+
+    .line 122
+    .line 123
+    goto :goto_4
+
+    .line 124
+    :cond_8
+    move-object v5, v2
+
+    .line 125
+    :goto_4
+    new-instance v6, Landroid/graphics/Rect;
+
+    .line 126
+    .line 127
+    invoke-direct {v6}, Landroid/graphics/Rect;-><init>()V
+
+    .line 128
+    .line 129
+    .line 130
+    new-instance v4, Landroid/graphics/Matrix;
+
+    .line 131
+    .line 132
+    invoke-direct {v4}, Landroid/graphics/Matrix;-><init>()V
+
+    .line 133
+    .line 134
+    .line 135
+    iget-object v2, v1, LB/K;->r:Ljava/lang/Object;
+
+    .line 136
+    .line 137
+    monitor-enter v2
+
+    .line 138
+    if-eqz v12, :cond_9
+
+    .line 139
+    .line 140
+    if-nez v9, :cond_9
+
+    .line 141
+    .line 142
+    :try_start_5
+    invoke-interface/range {p1 .. p1}, LB/W;->m()I
+
+    .line 143
+    .line 144
+    .line 145
+    move-result v3
+
+    .line 146
+    invoke-interface/range {p1 .. p1}, LB/W;->l()I
+
+    .line 147
+    .line 148
+    .line 149
+    move-result v7
+
+    .line 150
+    invoke-interface {v5}, LB/W;->m()I
+
+    .line 151
+    .line 152
+    .line 153
+    move-result v9
+
+    .line 154
+    invoke-interface {v5}, LB/W;->l()I
+
+    .line 155
+    .line 156
+    .line 157
+    move-result v11
+
+    .line 158
+    invoke-virtual {v1, v3, v7, v9, v11}, LB/K;->g(IIII)V
+
+    .line 159
+    .line 160
+    .line 161
+    goto :goto_5
+
+    .line 162
+    :catchall_1
+    move-exception v0
+
+    .line 163
+    goto :goto_6
+
+    .line 164
+    :cond_9
+    :goto_5
+    iput v8, v1, LB/K;->c:I
+
+    .line 165
+    .line 166
+    iget-object v3, v1, LB/K;->k:Landroid/graphics/Rect;
+
+    .line 167
+    .line 168
+    invoke-virtual {v6, v3}, Landroid/graphics/Rect;->set(Landroid/graphics/Rect;)V
+
+    .line 169
+    .line 170
+    .line 171
+    iget-object v3, v1, LB/K;->m:Landroid/graphics/Matrix;
+
+    .line 172
+    .line 173
+    invoke-virtual {v4, v3}, Landroid/graphics/Matrix;->set(Landroid/graphics/Matrix;)V
+
+    .line 174
+    .line 175
+    .line 176
+    monitor-exit v2
+    :try_end_5
+    .catchall {:try_start_5 .. :try_end_5} :catchall_1
+
+    .line 177
+    move-object v2, v0
+
+    .line 178
+    new-instance v0, LB/I;
+
+    .line 179
+    .line 180
+    move-object/from16 v3, p1
+
+    .line 181
+    .line 182
+    move-object v7, v10
+
+    .line 183
+    invoke-direct/range {v0 .. v7}, LB/I;-><init>(LB/K;Ljava/util/concurrent/Executor;LB/W;Landroid/graphics/Matrix;LB/W;Landroid/graphics/Rect;LB/C;)V
+
+    .line 184
+    .line 185
+    .line 186
+    invoke-static {v0}, Lag/a;->k(LS1/j;)LS1/l;
+
+    .line 187
+    .line 188
+    .line 189
+    move-result-object v0
+
+    .line 190
+    return-object v0
+
+    .line 191
+    :goto_6
+    :try_start_6
+    monitor-exit v2
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_1
+
+    .line 192
+    throw v0
+
+    .line 193
+    :cond_a
+    new-instance v0, LAe/g;
+
+    .line 194
+    .line 195
+    const-string v1, "No analyzer or executor currently set."
+
+    .line 196
+    .line 197
+    invoke-direct {v0, v1}, LAe/g;-><init>(Ljava/lang/String;)V
+
+    .line 198
+    .line 199
+    .line 200
+    new-instance v1, LG/k;
+
+    .line 201
+    .line 202
+    const/4 v2, 0x1
+
+    .line 203
+    invoke-direct {v1, v2, v0}, LG/k;-><init>(ILjava/lang/Object;)V
+
+    .line 204
+    .line 205
+    .line 206
+    return-object v1
+
+    .line 207
+    :catchall_2
+    move-exception v0
+
+    .line 208
+    goto :goto_7
+
+    .line 209
+    :catchall_3
+    move-exception v0
+
+    .line 210
+    move-object v14, v7
+
+    .line 211
+    goto :goto_7
+
+    .line 212
+    :catchall_4
+    move-exception v0
+
+    .line 213
+    move-object v14, v5
+
+    .line 214
+    goto :goto_7
+
+    .line 215
+    :catchall_5
+    move-exception v0
+
+    .line 216
+    move-object v14, v4
+
+    .line 217
+    :goto_7
+    :try_start_7
+    monitor-exit v14
+    :try_end_7
+    .catchall {:try_start_7 .. :try_end_7} :catchall_2
+
+    .line 218
+    throw v0
+.end method
+
+.method public abstract d()V
+.end method
+
+.method public final e(LB/W;)V
+    .locals 3
+
+    .line 1
+    iget v0, p0, LB/K;->d:I
+
+    .line 2
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    if-ne v0, v1, :cond_3
+
+    .line 5
+    .line 6
+    iget-object v0, p0, LB/K;->o:Ljava/nio/ByteBuffer;
+
+    .line 7
+    .line 8
+    if-nez v0, :cond_0
+
+    .line 9
+    .line 10
+    invoke-interface {p1}, LB/W;->m()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v0
+
+    .line 14
+    invoke-interface {p1}, LB/W;->l()I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result v1
+
+    .line 18
+    mul-int/2addr v1, v0
+
+    .line 19
+    invoke-static {v1}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
+
+    .line 20
+    .line 21
+    .line 22
+    move-result-object v0
+
+    .line 23
+    iput-object v0, p0, LB/K;->o:Ljava/nio/ByteBuffer;
+
+    .line 24
+    .line 25
+    :cond_0
+    iget-object v0, p0, LB/K;->o:Ljava/nio/ByteBuffer;
+
+    .line 26
+    .line 27
+    const/4 v1, 0x0
+
+    .line 28
+    invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+
+    .line 29
+    .line 30
+    .line 31
+    iget-object v0, p0, LB/K;->p:Ljava/nio/ByteBuffer;
+
+    .line 32
+    .line 33
+    if-nez v0, :cond_1
+
+    .line 34
+    .line 35
+    invoke-interface {p1}, LB/W;->m()I
+
+    .line 36
+    .line 37
+    .line 38
+    move-result v0
+
+    .line 39
+    invoke-interface {p1}, LB/W;->l()I
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v2
+
+    .line 43
+    mul-int/2addr v2, v0
+
+    .line 44
+    div-int/lit8 v2, v2, 0x4
+
+    .line 45
+    .line 46
+    invoke-static {v2}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object v0
+
+    .line 50
+    iput-object v0, p0, LB/K;->p:Ljava/nio/ByteBuffer;
+
+    .line 51
+    .line 52
+    :cond_1
+    iget-object v0, p0, LB/K;->p:Ljava/nio/ByteBuffer;
+
+    .line 53
+    .line 54
+    invoke-virtual {v0, v1}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+
+    .line 55
+    .line 56
+    .line 57
+    iget-object v0, p0, LB/K;->q:Ljava/nio/ByteBuffer;
+
+    .line 58
+    .line 59
+    if-nez v0, :cond_2
+
+    .line 60
+    .line 61
+    invoke-interface {p1}, LB/W;->m()I
+
+    .line 62
+    .line 63
+    .line 64
+    move-result v0
+
+    .line 65
+    invoke-interface {p1}, LB/W;->l()I
+
+    .line 66
+    .line 67
+    .line 68
+    move-result p1
+
+    .line 69
+    mul-int/2addr p1, v0
+
+    .line 70
+    div-int/lit8 p1, p1, 0x4
+
+    .line 71
+    .line 72
+    invoke-static {p1}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
+
+    .line 73
+    .line 74
+    .line 75
+    move-result-object p1
+
+    .line 76
+    iput-object p1, p0, LB/K;->q:Ljava/nio/ByteBuffer;
+
+    .line 77
+    .line 78
+    :cond_2
+    iget-object p1, p0, LB/K;->q:Ljava/nio/ByteBuffer;
+
+    .line 79
+    .line 80
+    invoke-virtual {p1, v1}, Ljava/nio/ByteBuffer;->position(I)Ljava/nio/Buffer;
+
+    .line 81
+    .line 82
+    .line 83
+    return-void
+
+    .line 84
+    :cond_3
+    iget v0, p0, LB/K;->d:I
+
+    .line 85
+    .line 86
+    const/4 v1, 0x2
+
+    .line 87
+    if-ne v0, v1, :cond_4
+
+    .line 88
+    .line 89
+    iget-object v0, p0, LB/K;->n:Ljava/nio/ByteBuffer;
+
+    .line 90
+    .line 91
+    if-nez v0, :cond_4
+
+    .line 92
+    .line 93
+    invoke-interface {p1}, LB/W;->m()I
 
     .line 94
     .line 95
     .line 96
-    return-void
+    move-result v0
 
     .line 97
-    :cond_3
-    new-instance v0, LK4/a;
+    invoke-interface {p1}, LB/W;->l()I
 
     .line 98
     .line 99
-    const-string v1, "ImageAnalysis is detached"
-
     .line 100
+    move-result p1
+
     .line 101
-    invoke-direct {v0, v1}, LK4/a;-><init>(Ljava/lang/String;)V
+    mul-int/2addr p1, v0
 
     .line 102
+    mul-int/lit8 p1, p1, 0x4
+
     .line 103
     .line 104
-    invoke-virtual {v11, v0}, LS1/i;->c(Ljava/lang/Throwable;)Z
+    invoke-static {p1}, Ljava/nio/ByteBuffer;->allocateDirect(I)Ljava/nio/ByteBuffer;
 
     .line 105
     .line 106
     .line 107
+    move-result-object p1
+
+    .line 108
+    iput-object p1, p0, LB/K;->n:Ljava/nio/ByteBuffer;
+
+    .line 109
+    .line 110
+    :cond_4
+    return-void
+.end method
+
+.method public abstract f(LB/W;)V
+.end method
+
+.method public final g(IIII)V
+    .locals 4
+
+    .line 1
+    iget v0, p0, LB/K;->b:I
+
+    .line 2
+    .line 3
+    new-instance v1, Landroid/graphics/Matrix;
+
+    .line 4
+    .line 5
+    invoke-direct {v1}, Landroid/graphics/Matrix;-><init>()V
+
+    .line 6
+    .line 7
+    .line 8
+    if-lez v0, :cond_0
+
+    .line 9
+    .line 10
+    new-instance v2, Landroid/graphics/RectF;
+
+    .line 11
+    .line 12
+    int-to-float p1, p1
+
+    .line 13
+    int-to-float p2, p2
+
+    .line 14
+    const/4 v3, 0x0
+
+    .line 15
+    invoke-direct {v2, v3, v3, p1, p2}, Landroid/graphics/RectF;-><init>(FFFF)V
+
+    .line 16
+    .line 17
+    .line 18
+    sget-object p1, LE/f;->a:Landroid/graphics/RectF;
+
+    .line 19
+    .line 20
+    sget-object p2, Landroid/graphics/Matrix$ScaleToFit;->FILL:Landroid/graphics/Matrix$ScaleToFit;
+
+    .line 21
+    .line 22
+    invoke-virtual {v1, v2, p1, p2}, Landroid/graphics/Matrix;->setRectToRect(Landroid/graphics/RectF;Landroid/graphics/RectF;Landroid/graphics/Matrix$ScaleToFit;)Z
+
+    .line 23
+    .line 24
+    .line 25
+    int-to-float v0, v0
+
+    .line 26
+    invoke-virtual {v1, v0}, Landroid/graphics/Matrix;->postRotate(F)Z
+
+    .line 27
+    .line 28
+    .line 29
+    new-instance v0, Landroid/graphics/RectF;
+
+    .line 30
+    .line 31
+    int-to-float p3, p3
+
+    .line 32
+    int-to-float p4, p4
+
+    .line 33
+    invoke-direct {v0, v3, v3, p3, p4}, Landroid/graphics/RectF;-><init>(FFFF)V
+
+    .line 34
+    .line 35
+    .line 36
+    new-instance p3, Landroid/graphics/Matrix;
+
+    .line 37
+    .line 38
+    invoke-direct {p3}, Landroid/graphics/Matrix;-><init>()V
+
+    .line 39
+    .line 40
+    .line 41
+    invoke-virtual {p3, p1, v0, p2}, Landroid/graphics/Matrix;->setRectToRect(Landroid/graphics/RectF;Landroid/graphics/RectF;Landroid/graphics/Matrix$ScaleToFit;)Z
+
+    .line 42
+    .line 43
+    .line 44
+    invoke-virtual {v1, p3}, Landroid/graphics/Matrix;->postConcat(Landroid/graphics/Matrix;)Z
+
+    .line 45
+    .line 46
+    .line 47
+    :cond_0
+    iget-object p1, p0, LB/K;->j:Landroid/graphics/Rect;
+
+    .line 48
+    .line 49
+    new-instance p2, Landroid/graphics/RectF;
+
+    .line 50
+    .line 51
+    invoke-direct {p2, p1}, Landroid/graphics/RectF;-><init>(Landroid/graphics/Rect;)V
+
+    .line 52
+    .line 53
+    .line 54
+    invoke-virtual {v1, p2}, Landroid/graphics/Matrix;->mapRect(Landroid/graphics/RectF;)Z
+
+    .line 55
+    .line 56
+    .line 57
+    new-instance p1, Landroid/graphics/Rect;
+
+    .line 58
+    .line 59
+    invoke-direct {p1}, Landroid/graphics/Rect;-><init>()V
+
+    .line 60
+    .line 61
+    .line 62
+    invoke-virtual {p2, p1}, Landroid/graphics/RectF;->round(Landroid/graphics/Rect;)V
+
+    .line 63
+    .line 64
+    .line 65
+    iput-object p1, p0, LB/K;->k:Landroid/graphics/Rect;
+
+    .line 66
+    .line 67
+    iget-object p1, p0, LB/K;->m:Landroid/graphics/Matrix;
+
+    .line 68
+    .line 69
+    iget-object p2, p0, LB/K;->l:Landroid/graphics/Matrix;
+
+    .line 70
+    .line 71
+    invoke-virtual {p1, p2, v1}, Landroid/graphics/Matrix;->setConcat(Landroid/graphics/Matrix;Landroid/graphics/Matrix;)Z
+
+    .line 72
+    .line 73
+    .line 74
+    return-void
+.end method
+
+.method public final h(LB/W;I)V
+    .locals 5
+
+    .line 1
+    iget-object v0, p0, LB/K;->h:LB/j0;
+
+    .line 2
+    .line 3
+    if-nez v0, :cond_0
+
+    .line 4
+    .line 5
+    goto :goto_4
+
+    .line 6
+    :cond_0
+    invoke-virtual {v0}, LB/j0;->e()V
+
+    .line 7
+    .line 8
+    .line 9
+    invoke-interface {p1}, LB/W;->m()I
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v0
+
+    .line 13
+    invoke-interface {p1}, LB/W;->l()I
+
+    .line 14
+    .line 15
+    .line 16
+    move-result p1
+
+    .line 17
+    iget-object v1, p0, LB/K;->h:LB/j0;
+
+    .line 18
+    .line 19
+    invoke-virtual {v1}, LB/j0;->g()I
+
+    .line 20
+    .line 21
+    .line 22
+    move-result v1
+
+    .line 23
+    iget-object v2, p0, LB/K;->h:LB/j0;
+
+    .line 24
+    .line 25
+    invoke-virtual {v2}, LB/j0;->v()I
+
+    .line 26
+    .line 27
+    .line 28
+    move-result v2
+
+    .line 29
+    const/16 v3, 0x5a
+
+    .line 30
+    .line 31
+    const/4 v4, 0x1
+
+    .line 32
+    if-eq p2, v3, :cond_2
+
+    .line 33
+    .line 34
+    const/16 v3, 0x10e
+
+    .line 35
+    .line 36
+    if-ne p2, v3, :cond_1
+
+    .line 37
+    .line 38
+    goto :goto_0
+
+    .line 39
+    :cond_1
+    const/4 p2, 0x0
+
+    .line 40
+    goto :goto_1
+
+    .line 41
+    :cond_2
+    :goto_0
+    move p2, v4
+
+    .line 42
+    :goto_1
+    if-eqz p2, :cond_3
+
+    .line 43
+    .line 44
+    move v3, p1
+
+    .line 45
+    goto :goto_2
+
+    .line 46
+    :cond_3
+    move v3, v0
+
+    .line 47
+    :goto_2
+    if-eqz p2, :cond_4
+
+    .line 48
+    .line 49
+    goto :goto_3
+
+    .line 50
+    :cond_4
+    move v0, p1
+
+    .line 51
+    :goto_3
+    new-instance p1, LB/j0;
+
+    .line 52
+    .line 53
+    invoke-static {v3, v0, v1, v2}, Landroid/support/v4/media/session/f;->v(IIII)LB/d;
+
+    .line 54
+    .line 55
+    .line 56
+    move-result-object p2
+
+    .line 57
+    invoke-direct {p1, p2}, LB/j0;-><init>(LD/W;)V
+
+    .line 58
+    .line 59
+    .line 60
+    iput-object p1, p0, LB/K;->h:LB/j0;
+
+    .line 61
+    .line 62
+    iget p1, p0, LB/K;->d:I
+
+    .line 63
+    .line 64
+    if-ne p1, v4, :cond_6
+
+    .line 65
+    .line 66
+    iget-object p1, p0, LB/K;->i:Landroid/media/ImageWriter;
+
+    .line 67
+    .line 68
+    if-eqz p1, :cond_5
+
+    .line 69
+    .line 70
+    invoke-virtual {p1}, Landroid/media/ImageWriter;->close()V
+
+    .line 71
+    .line 72
+    .line 73
+    :cond_5
+    iget-object p1, p0, LB/K;->h:LB/j0;
+
+    .line 74
+    .line 75
+    invoke-virtual {p1}, LB/j0;->getSurface()Landroid/view/Surface;
+
+    .line 76
+    .line 77
+    .line 78
+    move-result-object p1
+
+    .line 79
+    iget-object p2, p0, LB/K;->h:LB/j0;
+
+    .line 80
+    .line 81
+    invoke-virtual {p2}, LB/j0;->v()I
+
+    .line 82
+    .line 83
+    .line 84
+    move-result p2
+
+    .line 85
+    invoke-static {p1, p2}, Landroid/media/ImageWriter;->newInstance(Landroid/view/Surface;I)Landroid/media/ImageWriter;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object p1
+
+    .line 89
+    iput-object p1, p0, LB/K;->i:Landroid/media/ImageWriter;
+
+    .line 90
+    .line 91
+    :cond_6
+    :goto_4
     return-void
 .end method

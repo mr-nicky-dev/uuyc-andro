@@ -1,6 +1,6 @@
 .class public final LJ2/a;
 .super Landroid/text/Editable$Factory;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -46,11 +46,11 @@
 
     .line 4
     .line 5
-    new-instance v1, LH2/y;
+    new-instance v1, LH2/x;
 
     .line 6
     .line 7
-    invoke-direct {v1, v0, p1}, LH2/y;-><init>(Ljava/lang/Class;Ljava/lang/CharSequence;)V
+    invoke-direct {v1, v0, p1}, LH2/x;-><init>(Ljava/lang/Class;Ljava/lang/CharSequence;)V
 
     .line 8
     .line 9

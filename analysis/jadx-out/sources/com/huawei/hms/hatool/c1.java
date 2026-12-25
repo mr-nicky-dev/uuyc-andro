@@ -11,7 +11,7 @@ import java.util.Set;
 import org.json.JSONArray;
 import org.json.JSONException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class c1 {
     public static Map<String, List<b1>> a(Context context, String str) {
@@ -91,10 +91,10 @@ public class c1 {
             if (jSONArray.length() == 0) {
                 return;
             }
-            for (int i10 = 0; i10 < jSONArray.length(); i10++) {
+            for (int i7 = 0; i7 < jSONArray.length(); i7++) {
                 b1 b1Var = new b1();
                 try {
-                    b1Var.a(jSONArray.getJSONObject(i10));
+                    b1Var.a(jSONArray.getJSONObject(i7));
                     arrayList.add(b1Var);
                 } catch (JSONException unused) {
                     v.e("hmsSdk", "JSON Exception happened when create data for report - readDataToRecord");

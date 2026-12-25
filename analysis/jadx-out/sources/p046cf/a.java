@@ -1,49 +1,30 @@
 package p046cf;
 
-import Oe.k;
-import java.util.Collection;
-import java.util.Iterator;
-import java.util.List;
-import java.util.ListIterator;
-import p030bf.b;
-import p370ze.d;
+import java.util.concurrent.atomic.AtomicIntegerFieldUpdater;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class a extends d implements b, Collection, Pe.a {
-    @Override // p370ze.AbstractC2702a, java.util.Collection, java.util.List
-    public final boolean contains(Object obj) {
-        return indexOf(obj) != -1;
+public final class a {
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public static final AtomicIntegerFieldUpdater f21868b = AtomicIntegerFieldUpdater.newUpdater(a.class, "a");
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public volatile int f21869a;
+
+    public final boolean a() {
+        return f21868b.compareAndSet(this, 0, 1);
     }
 
-    @Override // p370ze.AbstractC2702a, java.util.Collection, java.util.List
-    public final boolean containsAll(Collection collection) {
-        k.e(collection, "elements");
-        Collection collection2 = collection;
-        if (collection2.isEmpty()) {
-            return true;
-        }
-        Iterator it = collection2.iterator();
-        while (it.hasNext()) {
-            if (!contains(it.next())) {
-                return false;
-            }
-        }
-        return true;
+    public final boolean b() {
+        return this.f21869a != 0;
     }
 
-    @Override // p370ze.d, java.util.Collection, java.lang.Iterable, java.util.List
-    public final Iterator iterator() {
-        return listIterator(0);
+    public final void c(boolean z) {
+        this.f21869a = z ? 1 : 0;
     }
 
-    @Override // p370ze.d, java.util.List
-    public final ListIterator listIterator() {
-        return listIterator(0);
-    }
-
-    @Override // p370ze.d, java.util.List
-    public final List subList(int i10, int i11) {
-        return new p030bf.a(this, i10, i11);
+    public final String toString() {
+        return String.valueOf(b());
     }
 }

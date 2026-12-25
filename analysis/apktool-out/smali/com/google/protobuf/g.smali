@@ -1,6 +1,6 @@
 .class public abstract Lcom/google/protobuf/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/google/protobuf/Y2;
@@ -983,7 +983,7 @@
     .end annotation
 
     .line 11
-    invoke-virtual {p1}, Lcom/google/protobuf/o;->n()Lcom/google/protobuf/s;
+    invoke-virtual {p1}, Lcom/google/protobuf/o;->m()Lcom/google/protobuf/s;
 
     move-result-object p1
 

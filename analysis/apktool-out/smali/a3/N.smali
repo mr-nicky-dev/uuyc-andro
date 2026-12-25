@@ -1,199 +1,341 @@
-.class public La3/N;
-.super La3/O;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public abstract La3/N;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+
+# static fields
+.field public static final b:La3/H;
+
+.field public static final c:La3/H;
+
+.field public static final d:La3/G;
+
+.field public static final e:La3/G;
+
+.field public static final f:La3/H;
+
+.field public static final g:La3/G;
+
+.field public static final h:La3/G;
+
+.field public static final i:La3/H;
+
+.field public static final j:La3/G;
+
+.field public static final k:La3/G;
+
+.field public static final l:La3/H;
+
+.field public static final m:La3/G;
+
+.field public static final n:La3/G;
+
+.field public static final o:La3/H;
+
+.field public static final p:La3/G;
+
+.field public static final q:La3/G;
 
 
 # instance fields
-.field public final r:Ljava/lang/Class;
+.field public final a:Z
 
 
 # direct methods
-.method public constructor <init>(ILjava/lang/Class;)V
-    .locals 0
-
-    const/4 p1, 0x0
-
-    .line 8
-    invoke-direct {p0, p1}, La3/O;-><init>(Z)V
-
-    .line 9
-    const-class p1, Ljava/io/Serializable;
-
-    invoke-virtual {p1, p2}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
-
-    move-result p1
-
-    if-eqz p1, :cond_0
-
-    .line 10
-    iput-object p2, p0, La3/N;->r:Ljava/lang/Class;
-
-    return-void
-
-    .line 11
-    :cond_0
-    new-instance p1, Ljava/lang/StringBuilder;
-
-    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string p2, " does not implement Serializable."
-
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    .line 12
-    new-instance p2, Ljava/lang/IllegalArgumentException;
-
-    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-direct {p2, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw p2
-.end method
-
-.method public constructor <init>(Ljava/lang/Class;)V
-    .locals 1
-
-    const/4 v0, 0x1
+.method static constructor <clinit>()V
+    .locals 4
 
     .line 1
-    invoke-direct {p0, v0}, La3/O;-><init>(Z)V
+    new-instance v0, La3/H;
 
     .line 2
-    const-class v0, Ljava/io/Serializable;
-
-    invoke-virtual {v0, p1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Class;->isEnum()Z
-
-    move-result v0
-
-    if-nez v0, :cond_0
+    const/4 v1, 0x2
 
     .line 4
-    iput-object p1, p0, La3/N;->r:Ljava/lang/Class;
-
-    return-void
+    const/4 v2, 0x0
 
     .line 5
-    :cond_0
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string p1, " is an Enum. You should use EnumType instead."
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    new-instance v0, Ljava/lang/IllegalArgumentException;
-
-    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
-    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    throw v0
+    invoke-direct {v0, v2, v1}, La3/H;-><init>(ZI)V
 
     .line 6
-    :cond_1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    const-string p1, " does not implement Serializable."
-
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    move-result-object p1
-
     .line 7
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    .line 8
+    sput-object v0, La3/N;->b:La3/H;
 
-    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    .line 9
+    .line 10
+    new-instance v0, La3/H;
 
-    move-result-object p1
+    .line 11
+    .line 12
+    const/4 v1, 0x4
 
-    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+    .line 13
+    invoke-direct {v0, v2, v1}, La3/H;-><init>(ZI)V
 
-    throw v0
+    .line 14
+    .line 15
+    .line 16
+    sput-object v0, La3/N;->c:La3/H;
+
+    .line 17
+    .line 18
+    new-instance v0, La3/G;
+
+    .line 19
+    .line 20
+    const/4 v3, 0x1
+
+    .line 21
+    invoke-direct {v0, v3, v1}, La3/G;-><init>(ZI)V
+
+    .line 22
+    .line 23
+    .line 24
+    sput-object v0, La3/N;->d:La3/G;
+
+    .line 25
+    .line 26
+    new-instance v0, La3/G;
+
+    .line 27
+    .line 28
+    const/4 v1, 0x5
+
+    .line 29
+    invoke-direct {v0, v3, v1}, La3/G;-><init>(ZI)V
+
+    .line 30
+    .line 31
+    .line 32
+    sput-object v0, La3/N;->e:La3/G;
+
+    .line 33
+    .line 34
+    new-instance v0, La3/H;
+
+    .line 35
+    .line 36
+    const/4 v1, 0x3
+
+    .line 37
+    invoke-direct {v0, v2, v1}, La3/H;-><init>(ZI)V
+
+    .line 38
+    .line 39
+    .line 40
+    sput-object v0, La3/N;->f:La3/H;
+
+    .line 41
+    .line 42
+    new-instance v0, La3/G;
+
+    .line 43
+    .line 44
+    const/4 v1, 0x6
+
+    .line 45
+    invoke-direct {v0, v3, v1}, La3/G;-><init>(ZI)V
+
+    .line 46
+    .line 47
+    .line 48
+    sput-object v0, La3/N;->g:La3/G;
+
+    .line 49
+    .line 50
+    new-instance v0, La3/G;
+
+    .line 51
+    .line 52
+    const/4 v1, 0x7
+
+    .line 53
+    invoke-direct {v0, v3, v1}, La3/G;-><init>(ZI)V
+
+    .line 54
+    .line 55
+    .line 56
+    sput-object v0, La3/N;->h:La3/G;
+
+    .line 57
+    .line 58
+    new-instance v0, La3/H;
+
+    .line 59
+    .line 60
+    const/4 v1, 0x1
+
+    .line 61
+    invoke-direct {v0, v2, v1}, La3/H;-><init>(ZI)V
+
+    .line 62
+    .line 63
+    .line 64
+    sput-object v0, La3/N;->i:La3/H;
+
+    .line 65
+    .line 66
+    new-instance v0, La3/G;
+
+    .line 67
+    .line 68
+    const/4 v1, 0x2
+
+    .line 69
+    invoke-direct {v0, v3, v1}, La3/G;-><init>(ZI)V
+
+    .line 70
+    .line 71
+    .line 72
+    sput-object v0, La3/N;->j:La3/G;
+
+    .line 73
+    .line 74
+    new-instance v0, La3/G;
+
+    .line 75
+    .line 76
+    const/4 v1, 0x3
+
+    .line 77
+    invoke-direct {v0, v3, v1}, La3/G;-><init>(ZI)V
+
+    .line 78
+    .line 79
+    .line 80
+    sput-object v0, La3/N;->k:La3/G;
+
+    .line 81
+    .line 82
+    new-instance v0, La3/H;
+
+    .line 83
+    .line 84
+    const/4 v1, 0x0
+
+    .line 85
+    invoke-direct {v0, v2, v1}, La3/H;-><init>(ZI)V
+
+    .line 86
+    .line 87
+    .line 88
+    sput-object v0, La3/N;->l:La3/H;
+
+    .line 89
+    .line 90
+    new-instance v0, La3/G;
+
+    .line 91
+    .line 92
+    invoke-direct {v0, v3, v1}, La3/G;-><init>(ZI)V
+
+    .line 93
+    .line 94
+    .line 95
+    sput-object v0, La3/N;->m:La3/G;
+
+    .line 96
+    .line 97
+    new-instance v0, La3/G;
+
+    .line 98
+    .line 99
+    const/4 v1, 0x1
+
+    .line 100
+    invoke-direct {v0, v3, v1}, La3/G;-><init>(ZI)V
+
+    .line 101
+    .line 102
+    .line 103
+    sput-object v0, La3/N;->n:La3/G;
+
+    .line 104
+    .line 105
+    new-instance v0, La3/H;
+
+    .line 106
+    .line 107
+    const/4 v1, 0x5
+
+    .line 108
+    invoke-direct {v0, v3, v1}, La3/H;-><init>(ZI)V
+
+    .line 109
+    .line 110
+    .line 111
+    sput-object v0, La3/N;->o:La3/H;
+
+    .line 112
+    .line 113
+    new-instance v0, La3/G;
+
+    .line 114
+    .line 115
+    const/16 v1, 0x8
+
+    .line 116
+    .line 117
+    invoke-direct {v0, v3, v1}, La3/G;-><init>(ZI)V
+
+    .line 118
+    .line 119
+    .line 120
+    sput-object v0, La3/N;->p:La3/G;
+
+    .line 121
+    .line 122
+    new-instance v0, La3/G;
+
+    .line 123
+    .line 124
+    const/16 v1, 0x9
+
+    .line 125
+    .line 126
+    invoke-direct {v0, v3, v1}, La3/G;-><init>(ZI)V
+
+    .line 127
+    .line 128
+    .line 129
+    sput-object v0, La3/N;->q:La3/G;
+
+    .line 130
+    .line 131
+    return-void
+.end method
+
+.method public constructor <init>(Z)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-boolean p1, p0, La3/N;->a:Z
+
+    .line 5
+    .line 6
+    return-void
 .end method
 
 
 # virtual methods
-.method public final a(Landroid/os/Bundle;Ljava/lang/String;)Ljava/lang/Object;
-    .locals 2
-
-    .line 1
-    const-string v0, "bundle"
-
-    .line 2
-    .line 3
-    const-string v1, "key"
-
-    .line 4
-    .line 5
-    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->j(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object p1
-
-    .line 9
-    check-cast p1, Ljava/io/Serializable;
-
-    .line 10
-    .line 11
-    return-object p1
+.method public abstract a(Landroid/os/Bundle;Ljava/lang/String;)Ljava/lang/Object;
 .end method
 
-.method public b()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, La3/N;->r:Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    return-object v0
+.method public abstract b()Ljava/lang/String;
 .end method
 
-.method public bridge synthetic d(Ljava/lang/String;)Ljava/lang/Object;
+.method public c(Ljava/lang/Object;Ljava/lang/String;)Ljava/lang/Object;
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1}, La3/N;->f(Ljava/lang/String;)Ljava/io/Serializable;
+    invoke-virtual {p0, p2}, La3/N;->d(Ljava/lang/String;)Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -204,146 +346,23 @@
     return-object p1
 .end method
 
-.method public final e(Ljava/lang/String;Landroid/os/Bundle;Ljava/lang/Object;)V
-    .locals 1
-
-    .line 1
-    check-cast p3, Ljava/io/Serializable;
-
-    .line 2
-    .line 3
-    const-string v0, "key"
-
-    .line 4
-    .line 5
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    const-string v0, "value"
-
-    .line 9
-    .line 10
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 11
-    .line 12
-    .line 13
-    iget-object v0, p0, La3/N;->r:Ljava/lang/Class;
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, p3}, Ljava/lang/Class;->cast(Ljava/lang/Object;)Ljava/lang/Object;
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {p2, p1, p3}, Landroid/os/Bundle;->putSerializable(Ljava/lang/String;Ljava/io/Serializable;)V
-
-    .line 19
-    .line 20
-    .line 21
-    return-void
+.method public abstract d(Ljava/lang/String;)Ljava/lang/Object;
 .end method
 
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 1
-
-    .line 1
-    if-ne p0, p1, :cond_0
-
-    .line 2
-    .line 3
-    const/4 p1, 0x1
-
-    .line 4
-    return p1
-
-    .line 5
-    :cond_0
-    instance-of v0, p1, La3/N;
-
-    .line 6
-    .line 7
-    if-nez v0, :cond_1
-
-    .line 8
-    .line 9
-    const/4 p1, 0x0
-
-    .line 10
-    return p1
-
-    .line 11
-    :cond_1
-    check-cast p1, La3/N;
-
-    .line 12
-    .line 13
-    iget-object p1, p1, La3/N;->r:Ljava/lang/Class;
-
-    .line 14
-    .line 15
-    iget-object v0, p0, La3/N;->r:Ljava/lang/Class;
-
-    .line 16
-    .line 17
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 18
-    .line 19
-    .line 20
-    move-result p1
-
-    .line 21
-    return p1
+.method public abstract e(Ljava/lang/String;Landroid/os/Bundle;Ljava/lang/Object;)V
 .end method
 
-.method public f(Ljava/lang/String;)Ljava/io/Serializable;
+.method public final toString()Ljava/lang/String;
     .locals 1
 
     .line 1
-    const-string v0, "value"
+    invoke-virtual {p0}, La3/N;->b()Ljava/lang/String;
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 4
+    move-result-object v0
+
     .line 5
-    .line 6
-    new-instance p1, Ljava/lang/UnsupportedOperationException;
-
-    .line 7
-    .line 8
-    const-string v0, "Serializables don\'t support default values."
-
-    .line 9
-    .line 10
-    invoke-direct {p1, v0}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
-
-    .line 11
-    .line 12
-    .line 13
-    throw p1
-.end method
-
-.method public final hashCode()I
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, La3/N;->r:Ljava/lang/Class;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    return v0
+    return-object v0
 .end method

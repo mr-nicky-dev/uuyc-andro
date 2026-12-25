@@ -1,6 +1,6 @@
 .class public final Lu4/h;
 .super Landroid/graphics/drawable/Drawable;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/graphics/drawable/Drawable$Callback;
@@ -348,7 +348,7 @@
 
     .line 25
     .line 26
-    invoke-static {v1, v2, v3, v4, v5}, Lde/e;->p(IIIILu4/g;)D
+    invoke-static {v1, v2, v3, v4, v5}, LM3/u;->t(IIIILu4/g;)D
 
     .line 27
     .line 28
@@ -377,7 +377,7 @@
     div-double/2addr v7, v9
 
     .line 37
-    invoke-static {v7, v8}, LQe/b;->x(D)I
+    invoke-static {v7, v8}, LSe/b;->q(D)I
 
     .line 38
     .line 39
@@ -400,7 +400,7 @@
     div-double/2addr v7, v9
 
     .line 46
-    invoke-static {v7, v8}, LQe/b;->x(D)I
+    invoke-static {v7, v8}, LSe/b;->q(D)I
 
     .line 47
     .line 48

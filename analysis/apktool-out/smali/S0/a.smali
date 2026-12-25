@@ -1,6 +1,6 @@
 .class public abstract LS0/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -51,7 +51,7 @@
     return-void
 .end method
 
-.method public static final a(LS0/p;LNe/g;)LS0/p;
+.method public static final a(LS0/p;LPe/g;)LS0/p;
     .locals 1
 
     .line 1
@@ -59,7 +59,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p1}, LS0/k;-><init>(LNe/g;)V
+    invoke-direct {v0, p1}, LS0/k;-><init>(LPe/g;)V
 
     .line 4
     .line 5
@@ -83,7 +83,7 @@
 
     .line 2
     .line 3
-    invoke-interface {p1, v0}, LS0/p;->a(LNe/d;)Z
+    invoke-interface {p1, v0}, LS0/p;->c(LPe/d;)Z
 
     .line 4
     .line 5
@@ -115,14 +115,14 @@
     .line 16
     .line 17
     .line 18
-    new-instance v0, LR1/t;
+    new-instance v0, LBg/o;
 
     .line 19
     .line 20
-    const/4 v1, 0x1
+    const/4 v1, 0x2
 
     .line 21
-    invoke-direct {v0, v1, p0}, LR1/t;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LBg/o;-><init>(ILjava/lang/Object;)V
 
     .line 22
     .line 23
@@ -131,7 +131,7 @@
 
     .line 25
     .line 26
-    invoke-interface {p1, v0, v1}, LS0/p;->c(LNe/f;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0, v1}, LS0/p;->b(LPe/f;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 27
     .line 28

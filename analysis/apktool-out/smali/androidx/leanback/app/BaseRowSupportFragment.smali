@@ -1,10 +1,10 @@
 .class abstract Landroidx/leanback/app/BaseRowSupportFragment;
 .super Landroidx/fragment/app/Fragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public b:Lr8/d;
+.field public b:Lr8/c;
 
 .field public c:Landroidx/leanback/widget/VerticalGridView;
 
@@ -111,7 +111,7 @@
 
 
 # virtual methods
-.method public h(Landroid/view/View;)Landroidx/leanback/widget/VerticalGridView;
+.method public g(Landroid/view/View;)Landroidx/leanback/widget/VerticalGridView;
     .locals 0
 
     .line 1
@@ -122,17 +122,17 @@
     return-object p1
 .end method
 
-.method public abstract i()I
+.method public abstract h()I
 .end method
 
-.method public k(Lf3/b0;II)V
+.method public j(Lf3/b0;II)V
     .locals 0
 
     .line 1
     return-void
 .end method
 
-.method public l()V
+.method public k()V
     .locals 3
 
     .line 1
@@ -195,7 +195,7 @@
     return-void
 .end method
 
-.method public m()Z
+.method public l()Z
     .locals 3
 
     .line 1
@@ -238,11 +238,36 @@
     return v2
 .end method
 
+.method public final n(Lr8/c;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroidx/leanback/app/BaseRowSupportFragment;->b:Lr8/c;
+
+    .line 2
+    .line 3
+    if-eq v0, p1, :cond_0
+
+    .line 4
+    .line 5
+    iput-object p1, p0, Landroidx/leanback/app/BaseRowSupportFragment;->b:Lr8/c;
+
+    .line 6
+    .line 7
+    invoke-virtual {p0}, Landroidx/leanback/app/BaseRowSupportFragment;->q()V
+
+    .line 8
+    .line 9
+    .line 10
+    :cond_0
+    return-void
+.end method
+
 .method public onCreateView(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Landroid/os/Bundle;)Landroid/view/View;
     .locals 1
 
     .line 1
-    invoke-virtual {p0}, Landroidx/leanback/app/BaseRowSupportFragment;->i()I
+    invoke-virtual {p0}, Landroidx/leanback/app/BaseRowSupportFragment;->h()I
 
     .line 2
     .line 3
@@ -261,7 +286,7 @@
     move-result-object p1
 
     .line 10
-    invoke-virtual {p0, p1}, Landroidx/leanback/app/BaseRowSupportFragment;->h(Landroid/view/View;)Landroidx/leanback/widget/VerticalGridView;
+    invoke-virtual {p0, p1}, Landroidx/leanback/app/BaseRowSupportFragment;->g(Landroid/view/View;)Landroidx/leanback/widget/VerticalGridView;
 
     .line 11
     .line 12
@@ -285,7 +310,7 @@
 
     .line 21
     .line 22
-    invoke-virtual {p0}, Landroidx/leanback/app/BaseRowSupportFragment;->m()Z
+    invoke-virtual {p0}, Landroidx/leanback/app/BaseRowSupportFragment;->l()Z
 
     .line 23
     .line 24
@@ -435,7 +460,7 @@
     .line 11
     .line 12
     :cond_0
-    invoke-virtual {p0}, Landroidx/leanback/app/BaseRowSupportFragment;->r()V
+    invoke-virtual {p0}, Landroidx/leanback/app/BaseRowSupportFragment;->p()V
 
     .line 13
     .line 14
@@ -456,36 +481,11 @@
     return-void
 .end method
 
-.method public final q(Lr8/d;)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Landroidx/leanback/app/BaseRowSupportFragment;->b:Lr8/d;
-
-    .line 2
-    .line 3
-    if-eq v0, p1, :cond_0
-
-    .line 4
-    .line 5
-    iput-object p1, p0, Landroidx/leanback/app/BaseRowSupportFragment;->b:Lr8/d;
-
-    .line 6
-    .line 7
-    invoke-virtual {p0}, Landroidx/leanback/app/BaseRowSupportFragment;->t()V
-
-    .line 8
-    .line 9
-    .line 10
-    :cond_0
-    return-void
-.end method
-
-.method public final r()V
+.method public final p()V
     .locals 2
 
     .line 1
-    iget-object v0, p0, Landroidx/leanback/app/BaseRowSupportFragment;->b:Lr8/d;
+    iget-object v0, p0, Landroidx/leanback/app/BaseRowSupportFragment;->b:Lr8/c;
 
     .line 2
     .line 3
@@ -527,7 +527,7 @@
     .line 20
     .line 21
     :cond_1
-    invoke-virtual {v1}, Landroidx/leanback/widget/V;->c()I
+    invoke-virtual {v1}, Landroidx/leanback/widget/V;->a()I
 
     .line 22
     .line 23
@@ -597,11 +597,11 @@
     return-void
 .end method
 
-.method public t()V
+.method public q()V
     .locals 4
 
     .line 1
-    iget-object v0, p0, Landroidx/leanback/app/BaseRowSupportFragment;->b:Lr8/d;
+    iget-object v0, p0, Landroidx/leanback/app/BaseRowSupportFragment;->b:Lr8/c;
 
     .line 2
     .line 3
@@ -613,7 +613,7 @@
 
     .line 6
     .line 7
-    iget-object v3, v1, Landroidx/leanback/widget/V;->d:Lr8/d;
+    iget-object v3, v1, Landroidx/leanback/widget/V;->d:Lr8/c;
 
     .line 8
     .line 9
@@ -629,7 +629,7 @@
 
     .line 13
     .line 14
-    iget-object v3, v3, Lr8/d;->a:Ljava/lang/Object;
+    iget-object v3, v3, Lr8/c;->b:Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -643,7 +643,7 @@
     .line 20
     .line 21
     :cond_1
-    iput-object v0, v1, Landroidx/leanback/widget/V;->d:Lr8/d;
+    iput-object v0, v1, Landroidx/leanback/widget/V;->d:Lr8/c;
 
     .line 22
     .line 23
@@ -660,7 +660,7 @@
 
     .line 29
     :cond_2
-    iget-object v0, v0, Lr8/d;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lr8/c;->b:Ljava/lang/Object;
 
     .line 30
     .line 31
@@ -677,7 +677,7 @@
 
     .line 37
     .line 38
-    iget-object v2, v1, Landroidx/leanback/widget/V;->d:Lr8/d;
+    iget-object v2, v1, Landroidx/leanback/widget/V;->d:Lr8/c;
 
     .line 39
     .line 40
@@ -690,7 +690,7 @@
 
     .line 44
     .line 45
-    iget-object v0, v1, Landroidx/leanback/widget/V;->d:Lr8/d;
+    iget-object v0, v1, Landroidx/leanback/widget/V;->d:Lr8/c;
 
     .line 46
     .line 47
@@ -735,7 +735,7 @@
 
     .line 67
     .line 68
-    invoke-virtual {p0}, Landroidx/leanback/app/BaseRowSupportFragment;->r()V
+    invoke-virtual {p0}, Landroidx/leanback/app/BaseRowSupportFragment;->p()V
 
     .line 69
     .line 70

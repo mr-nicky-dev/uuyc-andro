@@ -7,26 +7,26 @@ import android.text.Spannable;
 import android.text.TextWatcher;
 import android.widget.EditText;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class i implements TextWatcher {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final EditText f7870a;
+    public final EditText f8168a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public h f7871b;
+    public h f8169b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f7872c = true;
+    public boolean f8170c = true;
 
     public i(EditText editText) {
-        this.f7870a = editText;
+        this.f8168a = editText;
     }
 
-    public static void a(EditText editText, int i10) {
+    public static void a(EditText editText, int i7) {
         int length;
-        if (i10 == 1 && editText != null && editText.isAttachedToWindow()) {
+        if (i7 == 1 && editText != null && editText.isAttachedToWindow()) {
             Editable editableText = editText.getEditableText();
             int selectionStart = Selection.getSelectionStart(editableText);
             int selectionEnd = Selection.getSelectionEnd(editableText);
@@ -49,23 +49,23 @@ public final class i implements TextWatcher {
     }
 
     @Override // android.text.TextWatcher
-    public final void onTextChanged(CharSequence charSequence, int i10, int i11, int i12) {
-        EditText editText = this.f7870a;
-        if (!editText.isInEditMode() && this.f7872c && k.d() && i11 <= i12 && (charSequence instanceof Spannable)) {
+    public final void onTextChanged(CharSequence charSequence, int i7, int i10, int i11) {
+        EditText editText = this.f8168a;
+        if (!editText.isInEditMode() && this.f8170c && k.d() && i10 <= i11 && (charSequence instanceof Spannable)) {
             int iC = k.a().c();
             if (iC != 0) {
                 if (iC == 1) {
-                    k.a().g(i10, i12 + i10, 0, (Spannable) charSequence);
+                    k.a().g(i7, i11 + i7, 0, (Spannable) charSequence);
                     return;
                 } else if (iC != 3) {
                     return;
                 }
             }
             k kVarA = k.a();
-            if (this.f7871b == null) {
-                this.f7871b = new h(editText);
+            if (this.f8169b == null) {
+                this.f8169b = new h(editText);
             }
-            kVarA.h(this.f7871b);
+            kVarA.h(this.f8169b);
         }
     }
 
@@ -74,6 +74,6 @@ public final class i implements TextWatcher {
     }
 
     @Override // android.text.TextWatcher
-    public final void beforeTextChanged(CharSequence charSequence, int i10, int i11, int i12) {
+    public final void beforeTextChanged(CharSequence charSequence, int i7, int i10, int i11) {
     }
 }

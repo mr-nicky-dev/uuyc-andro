@@ -1,6 +1,6 @@
 .class public final Landroidx/lifecycle/V;
 .super Landroidx/lifecycle/c0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroidx/lifecycle/a0;
@@ -90,7 +90,7 @@
 
     .line 34
     .line 35
-    invoke-static {p1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 36
     .line 37
@@ -169,7 +169,7 @@
     .locals 3
 
     .line 1
-    sget-object v0, Landroidx/lifecycle/S;->e:LQ4/a;
+    sget-object v0, Landroidx/lifecycle/S;->e:Lio/sentry/hints/i;
 
     .line 2
     .line 3
@@ -193,7 +193,7 @@
 
     .line 12
     .line 13
-    sget-object v2, Landroidx/lifecycle/S;->a:Lk8/c;
+    sget-object v2, Landroidx/lifecycle/S;->a:Lw5/a;
 
     .line 14
     .line 15
@@ -209,7 +209,7 @@
 
     .line 20
     .line 21
-    sget-object v2, Landroidx/lifecycle/S;->b:Lp8/d;
+    sget-object v2, Landroidx/lifecycle/S;->b:LN6/f;
 
     .line 22
     .line 23
@@ -225,7 +225,7 @@
 
     .line 28
     .line 29
-    sget-object v0, Landroidx/lifecycle/Z;->d:LN6/f;
+    sget-object v0, Landroidx/lifecycle/Z;->d:Lh8/h;
 
     .line 30
     .line 31
@@ -427,11 +427,11 @@
     throw p1
 .end method
 
-.method public final c(LOe/e;LV2/d;)Landroidx/lifecycle/Y;
+.method public final c(LQe/e;LV2/d;)Landroidx/lifecycle/Y;
     .locals 0
 
     .line 1
-    invoke-static {p1}, Lm5/b;->D(LVe/b;)Ljava/lang/Class;
+    invoke-static {p1}, Lm5/d;->S(LXe/b;)Ljava/lang/Class;
 
     .line 2
     .line 3
@@ -466,7 +466,7 @@
 
     .line 6
     .line 7
-    invoke-static {v1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 8
     .line 9
@@ -595,12 +595,12 @@
 
     .line 53
     .line 54
-    invoke-static {p1}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {p1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 55
     .line 56
     .line 57
-    invoke-static {p2}, LYf/a;->i(Ljava/lang/Class;)Landroidx/lifecycle/Y;
+    invoke-static {p2}, Lm5/e;->P(Ljava/lang/Class;)Landroidx/lifecycle/Y;
 
     .line 58
     .line 59
@@ -616,7 +616,7 @@
 
     .line 63
     .line 64
-    invoke-static {v4}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v4}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 65
     .line 66

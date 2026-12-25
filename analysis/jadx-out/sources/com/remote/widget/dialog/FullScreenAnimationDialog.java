@@ -1,27 +1,27 @@
 package com.remote.widget.dialog;
 
 import F6.l;
-import Oe.k;
+import Qe.k;
 import android.app.Dialog;
 import android.os.Bundle;
 import android.view.View;
 import android.view.Window;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class FullScreenAnimationDialog extends FullScreenDialog {
 
-    /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public final boolean f30096u = true;
+    /* JADX INFO: renamed from: v, reason: collision with root package name */
+    public final boolean f29314v = true;
 
     @Override // com.remote.widget.dialog.BaseDialog, androidx.fragment.app.DialogFragment
-    public final void i() {
+    public final void h() {
         Window window;
-        Dialog dialog = this.f18927m;
+        Dialog dialog = this.f19467m;
         if (((dialog == null || (window = dialog.getWindow()) == null) ? null : window.getDecorView()) == null) {
-            super.i();
+            super.h();
         } else {
-            super.i();
+            super.h();
         }
     }
 
@@ -32,7 +32,7 @@ public abstract class FullScreenAnimationDialog extends FullScreenDialog {
         View decorView;
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        if (!this.f30096u || (dialog = this.f18927m) == null || (window = dialog.getWindow()) == null || (decorView = window.getDecorView()) == null) {
+        if (!this.f29314v || (dialog = this.f19467m) == null || (window = dialog.getWindow()) == null || (decorView = window.getDecorView()) == null) {
             return;
         }
         decorView.setScaleX(0.0f);

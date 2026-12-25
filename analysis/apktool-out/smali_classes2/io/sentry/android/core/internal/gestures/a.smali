@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/internal/gestures/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/internal/gestures/a;
@@ -86,7 +86,7 @@
     move-result-object v3
 
     .line 26
-    invoke-static {p1}, Lt5/a;->A(Landroid/view/KeyEvent$Callback;)Ljava/lang/String;
+    invoke-static {p1}, LF/h;->w(Landroid/view/KeyEvent$Callback;)Ljava/lang/String;
 
     .line 27
     .line 28
@@ -255,7 +255,7 @@
     move-result-object v4
 
     .line 102
-    invoke-static {v1}, Lt5/a;->A(Landroid/view/KeyEvent$Callback;)Ljava/lang/String;
+    invoke-static {v1}, LF/h;->w(Landroid/view/KeyEvent$Callback;)Ljava/lang/String;
 
     .line 103
     .line 104

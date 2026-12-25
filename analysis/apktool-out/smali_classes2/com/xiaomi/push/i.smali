@@ -1,6 +1,6 @@
 .class public Lcom/xiaomi/push/i;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -827,7 +827,7 @@
     .line 1
     const-string v0, "/proc/meminfo"
 
-    invoke-static {v0}, LZ/a;->z(Ljava/lang/String;)Z
+    invoke-static {v0}, LZ/a;->x(Ljava/lang/String;)Z
 
     move-result v1
 
@@ -1860,7 +1860,7 @@
     .line 49
     .line 50
     .line 51
-    invoke-static {v9, v0, v3, v0, v4}, LZ/a;->w(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v9, v0, v3, v0, v4}, LZ/a;->v(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 52
     .line 53

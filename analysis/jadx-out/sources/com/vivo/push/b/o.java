@@ -3,12 +3,12 @@ package com.vivo.push.b;
 import android.text.TextUtils;
 import com.vivo.push.model.UnvarnishedMessage;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class o extends v {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    protected UnvarnishedMessage f30553a;
+    protected UnvarnishedMessage f29770a;
 
     public o() {
         super(3);
@@ -17,7 +17,7 @@ public final class o extends v {
     @Override // com.vivo.push.b.v, com.vivo.push.b.s, com.vivo.push.v
     public final void c(com.vivo.push.d dVar) {
         super.c(dVar);
-        dVar.a("msg_v1", this.f30553a.unpackToJson());
+        dVar.a("msg_v1", this.f29770a.unpackToJson());
     }
 
     @Override // com.vivo.push.b.v, com.vivo.push.b.s, com.vivo.push.v
@@ -28,13 +28,13 @@ public final class o extends v {
             return;
         }
         UnvarnishedMessage unvarnishedMessage = new UnvarnishedMessage(strA);
-        this.f30553a = unvarnishedMessage;
+        this.f29770a = unvarnishedMessage;
         unvarnishedMessage.setMsgId(g());
-        this.f30553a.setTransmissionMessageEventType(dVar.b("transmission_message_event_type", 0));
+        this.f29770a.setTransmissionMessageEventType(dVar.b("transmission_message_event_type", 0));
     }
 
     public final UnvarnishedMessage e() {
-        return this.f30553a;
+        return this.f29770a;
     }
 
     @Override // com.vivo.push.b.s, com.vivo.push.v
@@ -43,7 +43,7 @@ public final class o extends v {
     }
 
     public final String d() {
-        UnvarnishedMessage unvarnishedMessage = this.f30553a;
+        UnvarnishedMessage unvarnishedMessage = this.f29770a;
         if (unvarnishedMessage == null) {
             return null;
         }

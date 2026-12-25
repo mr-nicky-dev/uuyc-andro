@@ -1,175 +1,106 @@
-.class public Lc0/j0;
+.class public final synthetic Lc0/j0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lc0/h0;
+.implements LPe/a;
 
 
 # instance fields
-.field public final a:Landroid/widget/Magnifier;
+.field public final synthetic a:I
+
+.field public final synthetic b:Lc0/k0;
 
 
 # direct methods
-.method public constructor <init>(Landroid/widget/Magnifier;)V
+.method public synthetic constructor <init>(Lc0/k0;I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, Lc0/j0;->a:I
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lc0/j0;->a:Landroid/widget/Magnifier;
+    iput-object p1, p0, Lc0/j0;->b:Lc0/k0;
 
+    .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public a(JJ)V
-    .locals 2
-
-    .line 1
-    iget-object p3, p0, Lc0/j0;->a:Landroid/widget/Magnifier;
-
-    .line 2
-    .line 3
-    const/16 p4, 0x20
-
-    .line 4
-    .line 5
-    shr-long v0, p1, p4
-
-    .line 6
-    .line 7
-    long-to-int p4, v0
-
-    .line 8
-    invoke-static {p4}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 9
-    .line 10
-    .line 11
-    move-result p4
-
-    .line 12
-    const-wide v0, 0xffffffffL
-
-    .line 13
-    .line 14
-    .line 15
-    .line 16
-    .line 17
-    and-long/2addr p1, v0
-
-    .line 18
-    long-to-int p1, p1
-
-    .line 19
-    invoke-static {p1}, Ljava/lang/Float;->intBitsToFloat(I)F
-
-    .line 20
-    .line 21
-    .line 22
-    move-result p1
-
-    .line 23
-    invoke-virtual {p3, p4, p1}, Landroid/widget/Magnifier;->show(FF)V
-
-    .line 24
-    .line 25
-    .line 26
-    return-void
-.end method
-
-.method public final b()V
+.method public final invoke()Ljava/lang/Object;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lc0/j0;->a:Landroid/widget/Magnifier;
+    iget v0, p0, Lc0/j0;->a:I
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Landroid/widget/Magnifier;->dismiss()V
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    return-void
-.end method
+    iget-object v0, p0, Lc0/j0;->b:Lc0/k0;
 
-.method public final c()J
-    .locals 6
+    .line 7
+    .line 8
+    iget-object v0, v0, Lc0/k0;->o:Lc0/m0;
 
-    .line 1
-    iget-object v0, p0, Lc0/j0;->a:Landroid/widget/Magnifier;
+    .line 9
+    .line 10
+    invoke-virtual {v0}, Lc0/m0;->g()I
 
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroid/widget/Magnifier;->getWidth()I
-
-    .line 4
-    .line 5
-    .line 6
+    .line 11
+    .line 12
+    .line 13
     move-result v0
 
-    .line 7
-    iget-object v1, p0, Lc0/j0;->a:Landroid/widget/Magnifier;
-
-    .line 8
-    .line 9
-    invoke-virtual {v1}, Landroid/widget/Magnifier;->getHeight()I
-
-    .line 10
-    .line 11
-    .line 12
-    move-result v1
-
-    .line 13
-    int-to-long v2, v0
-
     .line 14
-    const/16 v0, 0x20
+    :goto_0
+    int-to-float v0, v0
 
     .line 15
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
     .line 16
-    shl-long/2addr v2, v0
-
     .line 17
-    int-to-long v0, v1
-
     .line 18
-    const-wide v4, 0xffffffffL
+    move-result-object v0
 
     .line 19
+    return-object v0
+
     .line 20
+    :pswitch_0
+    iget-object v0, p0, Lc0/j0;->b:Lc0/k0;
+
     .line 21
     .line 22
-    .line 23
-    and-long/2addr v0, v4
+    iget-object v0, v0, Lc0/k0;->o:Lc0/m0;
 
+    .line 23
     .line 24
-    or-long/2addr v0, v2
+    invoke-virtual {v0}, Lc0/m0;->h()I
 
     .line 25
-    return-wide v0
-.end method
+    .line 26
+    .line 27
+    move-result v0
 
-.method public final d()V
-    .locals 1
+    .line 28
+    goto :goto_0
 
-    .line 1
-    iget-object v0, p0, Lc0/j0;->a:Landroid/widget/Magnifier;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Landroid/widget/Magnifier;->update()V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
+    .line 29
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

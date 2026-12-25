@@ -1,56 +1,56 @@
 package io.sentry.android.core;
 
 import android.content.Context;
-import io.sentry.C2109q;
-import io.sentry.InterfaceC2097o0;
+import io.sentry.C2112q;
+import io.sentry.InterfaceC2100o0;
 import io.sentry.U1;
 import io.sentry.o2;
 import java.io.Closeable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class AnrIntegration implements InterfaceC2097o0, Closeable {
+public final class AnrIntegration implements InterfaceC2100o0, Closeable {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static C2021b f38010e;
+    public static C2024b f38302e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static final io.sentry.util.a f38011f = new io.sentry.util.a();
+    public static final io.sentry.util.a f38303f = new io.sentry.util.a();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Context f38012a;
+    public final Context f38304a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f38013b = false;
+    public boolean f38305b = false;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final io.sentry.util.a f38014c = new io.sentry.util.a();
+    public final io.sentry.util.a f38306c = new io.sentry.util.a();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public o2 f38015d;
+    public o2 f38307d;
 
     public AnrIntegration(Context context) {
-        io.sentry.util.d dVar = E.f38037a;
+        io.sentry.util.d dVar = E.f38329a;
         Context applicationContext = context.getApplicationContext();
-        this.f38012a = applicationContext != null ? applicationContext : context;
+        this.f38304a = applicationContext != null ? applicationContext : context;
     }
 
     public final void c(SentryAndroidOptions sentryAndroidOptions) {
-        C2109q c2109qA = f38011f.a();
+        C2112q c2112qA = f38303f.a();
         try {
-            if (f38010e == null) {
+            if (f38302e == null) {
                 io.sentry.S logger = sentryAndroidOptions.getLogger();
                 U1 u10 = U1.DEBUG;
-                logger.l(u10, "ANR timeout in milliseconds: %d", Long.valueOf(sentryAndroidOptions.getAnrTimeoutIntervalMillis()));
-                C2021b c2021b = new C2021b(sentryAndroidOptions.getAnrTimeoutIntervalMillis(), sentryAndroidOptions.isAnrReportInDebug(), new A.f(17, this, sentryAndroidOptions), sentryAndroidOptions.getLogger(), this.f38012a);
-                f38010e = c2021b;
-                c2021b.start();
-                sentryAndroidOptions.getLogger().l(u10, "AnrIntegration installed.", new Object[0]);
+                logger.k(u10, "ANR timeout in milliseconds: %d", Long.valueOf(sentryAndroidOptions.getAnrTimeoutIntervalMillis()));
+                C2024b c2024b = new C2024b(sentryAndroidOptions.getAnrTimeoutIntervalMillis(), sentryAndroidOptions.isAnrReportInDebug(), new A.f(17, this, sentryAndroidOptions), sentryAndroidOptions.getLogger(), this.f38304a);
+                f38302e = c2024b;
+                c2024b.start();
+                sentryAndroidOptions.getLogger().k(u10, "AnrIntegration installed.", new Object[0]);
             }
-            c2109qA.close();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
                 throw th;
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
@@ -61,25 +61,25 @@ public final class AnrIntegration implements InterfaceC2097o0, Closeable {
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
     public final void close() {
-        C2109q c2109qA = this.f38014c.a();
+        C2112q c2112qA = this.f38306c.a();
         try {
-            this.f38013b = true;
-            c2109qA.close();
-            C2109q c2109qA2 = f38011f.a();
+            this.f38305b = true;
+            c2112qA.close();
+            C2112q c2112qA2 = f38303f.a();
             try {
-                C2021b c2021b = f38010e;
-                if (c2021b != null) {
-                    c2021b.interrupt();
-                    f38010e = null;
-                    o2 o2Var = this.f38015d;
+                C2024b c2024b = f38302e;
+                if (c2024b != null) {
+                    c2024b.interrupt();
+                    f38302e = null;
+                    o2 o2Var = this.f38307d;
                     if (o2Var != null) {
-                        o2Var.getLogger().l(U1.DEBUG, "AnrIntegration removed.", new Object[0]);
+                        o2Var.getLogger().k(U1.DEBUG, "AnrIntegration removed.", new Object[0]);
                     }
                 }
-                c2109qA2.close();
+                c2112qA2.close();
             } catch (Throwable th) {
                 try {
-                    c2109qA2.close();
+                    c2112qA2.close();
                 } catch (Throwable th2) {
                     th.addSuppressed(th2);
                 }
@@ -87,7 +87,7 @@ public final class AnrIntegration implements InterfaceC2097o0, Closeable {
             }
         } catch (Throwable th3) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th4) {
                 th3.addSuppressed(th4);
             }
@@ -95,17 +95,17 @@ public final class AnrIntegration implements InterfaceC2097o0, Closeable {
         }
     }
 
-    @Override // io.sentry.InterfaceC2097o0
-    public final void j(o2 o2Var) {
-        this.f38015d = o2Var;
+    @Override // io.sentry.InterfaceC2100o0
+    public final void i(o2 o2Var) {
+        this.f38307d = o2Var;
         SentryAndroidOptions sentryAndroidOptions = (SentryAndroidOptions) o2Var;
-        sentryAndroidOptions.getLogger().l(U1.DEBUG, "AnrIntegration enabled: %s", Boolean.valueOf(sentryAndroidOptions.isAnrEnabled()));
+        sentryAndroidOptions.getLogger().k(U1.DEBUG, "AnrIntegration enabled: %s", Boolean.valueOf(sentryAndroidOptions.isAnrEnabled()));
         if (sentryAndroidOptions.isAnrEnabled()) {
-            Z4.a.p("Anr");
+            p086fb.a.e("Anr");
             try {
-                sentryAndroidOptions.getExecutorService().submit(new RunnableC2039u(0, this, sentryAndroidOptions));
+                sentryAndroidOptions.getExecutorService().submit(new RunnableC2042u(0, this, sentryAndroidOptions));
             } catch (Throwable th) {
-                sentryAndroidOptions.getLogger().h(U1.DEBUG, "Failed to start AnrIntegration on executor thread.", th);
+                sentryAndroidOptions.getLogger().f(U1.DEBUG, "Failed to start AnrIntegration on executor thread.", th);
             }
         }
     }

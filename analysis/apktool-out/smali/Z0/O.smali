@@ -1,6 +1,6 @@
 .class public final LZ0/O;
 .super LZ0/n;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -26,7 +26,7 @@
 
 
 # virtual methods
-.method public final a(FJLGf/l;)V
+.method public final a(FJLIf/l;)V
     .locals 2
 
     .line 1
@@ -34,7 +34,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {p4, p2}, LGf/l;->q(F)V
+    invoke-virtual {p4, p2}, LIf/l;->q(F)V
 
     .line 4
     .line 5
@@ -75,12 +75,12 @@
 
     .line 22
     :goto_0
-    invoke-virtual {p4, v0, v1}, LGf/l;->s(J)V
+    invoke-virtual {p4, v0, v1}, LIf/l;->s(J)V
 
     .line 23
     .line 24
     .line 25
-    iget-object p1, p4, LGf/l;->d:Ljava/lang/Object;
+    iget-object p1, p4, LIf/l;->d:Ljava/lang/Object;
 
     .line 26
     .line 27
@@ -95,7 +95,7 @@
     const/4 p1, 0x0
 
     .line 32
-    invoke-virtual {p4, p1}, LGf/l;->w(Landroid/graphics/Shader;)V
+    invoke-virtual {p4, p1}, LIf/l;->w(Landroid/graphics/Shader;)V
 
     .line 33
     .line 34

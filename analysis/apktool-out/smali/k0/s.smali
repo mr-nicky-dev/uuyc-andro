@@ -1,6 +1,6 @@
 .class public final Lk0/s;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LS0/n;
@@ -9,11 +9,11 @@
 # instance fields
 .field public final synthetic b:I
 
-.field public final synthetic c:Le0/s0;
+.field public final synthetic c:Le0/r0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Le0/s0;I)V
+.method public synthetic constructor <init>(Le0/r0;I)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lk0/s;->c:Le0/s0;
+    iput-object p1, p0, Lk0/s;->c:Le0/r0;
 
     .line 4
     .line 5

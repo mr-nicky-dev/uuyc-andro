@@ -1,10 +1,10 @@
 .class public final LU0/b;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public a:Lgf/c;
+.field public a:Ljf/c;
 
 .field public synthetic b:Ljava/lang/Object;
 
@@ -14,7 +14,7 @@
 
 
 # direct methods
-.method public constructor <init>(LU0/c;LEe/c;)V
+.method public constructor <init>(LU0/c;LGe/c;)V
     .locals 0
 
     .line 1
@@ -22,7 +22,7 @@
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
     .line 4
     .line 5
@@ -59,7 +59,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {p1, p0}, LU0/c;->a(LEe/c;)Ljava/lang/Object;
+    invoke-virtual {p1, p0}, LU0/c;->a(LGe/c;)Ljava/lang/Object;
 
     .line 13
     .line 14

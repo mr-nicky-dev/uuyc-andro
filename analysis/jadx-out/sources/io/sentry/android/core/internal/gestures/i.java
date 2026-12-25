@@ -11,129 +11,129 @@ import android.view.Window;
 import android.view.WindowManager;
 import android.view.accessibility.AccessibilityEvent;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class i implements Window.Callback {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Window.Callback f38259a;
+    public final Window.Callback f38551a;
 
     public i(Window.Callback callback) {
-        this.f38259a = callback;
+        this.f38551a = callback;
     }
 
     @Override // android.view.Window.Callback
     public final boolean dispatchGenericMotionEvent(MotionEvent motionEvent) {
-        return this.f38259a.dispatchGenericMotionEvent(motionEvent);
+        return this.f38551a.dispatchGenericMotionEvent(motionEvent);
     }
 
     @Override // android.view.Window.Callback
     public final boolean dispatchKeyEvent(KeyEvent keyEvent) {
-        return this.f38259a.dispatchKeyEvent(keyEvent);
+        return this.f38551a.dispatchKeyEvent(keyEvent);
     }
 
     @Override // android.view.Window.Callback
     public final boolean dispatchKeyShortcutEvent(KeyEvent keyEvent) {
-        return this.f38259a.dispatchKeyShortcutEvent(keyEvent);
+        return this.f38551a.dispatchKeyShortcutEvent(keyEvent);
     }
 
     @Override // android.view.Window.Callback
     public final boolean dispatchPopulateAccessibilityEvent(AccessibilityEvent accessibilityEvent) {
-        return this.f38259a.dispatchPopulateAccessibilityEvent(accessibilityEvent);
+        return this.f38551a.dispatchPopulateAccessibilityEvent(accessibilityEvent);
     }
 
     @Override // android.view.Window.Callback
     public boolean dispatchTouchEvent(MotionEvent motionEvent) {
-        return this.f38259a.dispatchTouchEvent(motionEvent);
+        return this.f38551a.dispatchTouchEvent(motionEvent);
     }
 
     @Override // android.view.Window.Callback
     public final boolean dispatchTrackballEvent(MotionEvent motionEvent) {
-        return this.f38259a.dispatchTrackballEvent(motionEvent);
+        return this.f38551a.dispatchTrackballEvent(motionEvent);
     }
 
     @Override // android.view.Window.Callback
     public final void onActionModeFinished(ActionMode actionMode) {
-        this.f38259a.onActionModeFinished(actionMode);
+        this.f38551a.onActionModeFinished(actionMode);
     }
 
     @Override // android.view.Window.Callback
     public final void onActionModeStarted(ActionMode actionMode) {
-        this.f38259a.onActionModeStarted(actionMode);
+        this.f38551a.onActionModeStarted(actionMode);
     }
 
     @Override // android.view.Window.Callback
     public final void onAttachedToWindow() {
-        this.f38259a.onAttachedToWindow();
+        this.f38551a.onAttachedToWindow();
     }
 
     @Override // android.view.Window.Callback
     public void onContentChanged() {
-        this.f38259a.onContentChanged();
+        this.f38551a.onContentChanged();
     }
 
     @Override // android.view.Window.Callback
-    public final boolean onCreatePanelMenu(int i10, Menu menu) {
-        return this.f38259a.onCreatePanelMenu(i10, menu);
+    public final boolean onCreatePanelMenu(int i7, Menu menu) {
+        return this.f38551a.onCreatePanelMenu(i7, menu);
     }
 
     @Override // android.view.Window.Callback
-    public final View onCreatePanelView(int i10) {
-        return this.f38259a.onCreatePanelView(i10);
+    public final View onCreatePanelView(int i7) {
+        return this.f38551a.onCreatePanelView(i7);
     }
 
     @Override // android.view.Window.Callback
     public final void onDetachedFromWindow() {
-        this.f38259a.onDetachedFromWindow();
+        this.f38551a.onDetachedFromWindow();
     }
 
     @Override // android.view.Window.Callback
-    public final boolean onMenuItemSelected(int i10, MenuItem menuItem) {
-        return this.f38259a.onMenuItemSelected(i10, menuItem);
+    public final boolean onMenuItemSelected(int i7, MenuItem menuItem) {
+        return this.f38551a.onMenuItemSelected(i7, menuItem);
     }
 
     @Override // android.view.Window.Callback
-    public final boolean onMenuOpened(int i10, Menu menu) {
-        return this.f38259a.onMenuOpened(i10, menu);
+    public final boolean onMenuOpened(int i7, Menu menu) {
+        return this.f38551a.onMenuOpened(i7, menu);
     }
 
     @Override // android.view.Window.Callback
-    public final void onPanelClosed(int i10, Menu menu) {
-        this.f38259a.onPanelClosed(i10, menu);
+    public final void onPanelClosed(int i7, Menu menu) {
+        this.f38551a.onPanelClosed(i7, menu);
     }
 
     @Override // android.view.Window.Callback
-    public final boolean onPreparePanel(int i10, View view, Menu menu) {
-        return this.f38259a.onPreparePanel(i10, view, menu);
+    public final boolean onPreparePanel(int i7, View view, Menu menu) {
+        return this.f38551a.onPreparePanel(i7, view, menu);
     }
 
     @Override // android.view.Window.Callback
     public final boolean onSearchRequested() {
-        return this.f38259a.onSearchRequested();
+        return this.f38551a.onSearchRequested();
     }
 
     @Override // android.view.Window.Callback
     public final void onWindowAttributesChanged(WindowManager.LayoutParams layoutParams) {
-        this.f38259a.onWindowAttributesChanged(layoutParams);
+        this.f38551a.onWindowAttributesChanged(layoutParams);
     }
 
     @Override // android.view.Window.Callback
     public final void onWindowFocusChanged(boolean z) {
-        this.f38259a.onWindowFocusChanged(z);
+        this.f38551a.onWindowFocusChanged(z);
     }
 
     @Override // android.view.Window.Callback
     public final ActionMode onWindowStartingActionMode(ActionMode.Callback callback) {
-        return this.f38259a.onWindowStartingActionMode(callback);
+        return this.f38551a.onWindowStartingActionMode(callback);
     }
 
     @Override // android.view.Window.Callback
     public final boolean onSearchRequested(SearchEvent searchEvent) {
-        return this.f38259a.onSearchRequested(searchEvent);
+        return this.f38551a.onSearchRequested(searchEvent);
     }
 
     @Override // android.view.Window.Callback
-    public final ActionMode onWindowStartingActionMode(ActionMode.Callback callback, int i10) {
-        return this.f38259a.onWindowStartingActionMode(callback, i10);
+    public final ActionMode onWindowStartingActionMode(ActionMode.Callback callback, int i7) {
+        return this.f38551a.onWindowStartingActionMode(callback, i7);
     }
 }

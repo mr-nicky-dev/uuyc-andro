@@ -1,6 +1,6 @@
 .class public final Ln0/b;
 .super Ln0/v;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -16,47 +16,46 @@
     .locals 3
 
     .line 1
-    new-instance v0, Ll0/s;
+    new-instance v0, Lmf/u;
 
     .line 2
     .line 3
     const/4 v1, 0x2
 
     .line 4
-    invoke-direct {v0, v1}, Ll0/s;-><init>(I)V
+    invoke-direct {v0, v1}, Lmf/u;-><init>(I)V
 
     .line 5
     .line 6
     .line 7
-    new-instance v1, Lkb/v0;
+    new-instance v1, Ll0/w;
 
     .line 8
     .line 9
-    const/16 v2, 0x9
+    const/4 v2, 0x7
 
     .line 10
-    .line 11
-    invoke-direct {v1, v2}, Lkb/v0;-><init>(I)V
+    invoke-direct {v1, v2}, Ll0/w;-><init>(I)V
 
+    .line 11
     .line 12
     .line 13
-    .line 14
-    invoke-static {v0, v1}, LP0/l;->b(LNe/f;LNe/d;)Lc5/a;
+    invoke-static {v0, v1}, LP0/k;->b(LPe/f;LPe/d;)Lc5/a;
 
+    .line 14
     .line 15
     .line 16
-    .line 17
     move-result-object v0
 
-    .line 18
+    .line 17
     sput-object v0, Ln0/b;->I:Lc5/a;
 
+    .line 18
     .line 19
-    .line 20
     return-void
 .end method
 
-.method public constructor <init>(IFLNe/a;)V
+.method public constructor <init>(IFLPe/a;)V
     .locals 0
 
     .line 1
@@ -102,11 +101,11 @@
     move-result-object v0
 
     .line 9
-    check-cast v0, LNe/a;
+    check-cast v0, LPe/a;
 
     .line 10
     .line 11
-    invoke-interface {v0}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v0}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 12
     .line 13

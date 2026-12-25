@@ -10,7 +10,7 @@ import com.netease.push.utils.PushConstantsImpl;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Reflect {
     private static final String TAG = "NGPush_Reflect";
@@ -29,7 +29,7 @@ public final class Reflect {
                 return null;
             }
             if ("setNotUsePushPlatform".equalsIgnoreCase(strOptString)) {
-                PushManagerImpl.setNotUsePushPlatform(jSONObject.optString(b.f25274b), jSONObject.optBoolean("result"));
+                PushManagerImpl.setNotUsePushPlatform(jSONObject.optString(b.f24507b), jSONObject.optBoolean("result"));
                 return null;
             }
             if ("init".equalsIgnoreCase(strOptString)) {
@@ -101,7 +101,7 @@ public final class Reflect {
                 return PushManagerImpl.getSenderID(jSONObject.optString("serviceType"));
             }
             if ("setAppID".equalsIgnoreCase(strOptString)) {
-                PushManagerImpl.setAppID(jSONObject.optString("serviceType"), jSONObject.optString(b.f25291u));
+                PushManagerImpl.setAppID(jSONObject.optString("serviceType"), jSONObject.optString(b.f24524u));
                 return null;
             }
             if ("getAppID".equalsIgnoreCase(strOptString)) {

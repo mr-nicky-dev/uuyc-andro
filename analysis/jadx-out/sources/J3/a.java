@@ -1,22 +1,22 @@
 package J3;
 
-import Oe.k;
+import Qe.k;
 import android.content.Context;
 import android.view.WindowInsets;
 import android.view.WindowManager;
-import p306v2.t0;
+import p305v2.r0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final a f7874a = new a();
+    public static final a f8172a = new a();
 
-    public final t0 a(Context context) {
+    public final r0 a(Context context) {
         k.e(context, "context");
         WindowInsets windowInsets = ((WindowManager) context.getSystemService(WindowManager.class)).getCurrentWindowMetrics().getWindowInsets();
         k.d(windowInsets, "context.getSystemService…indowMetrics.windowInsets");
-        return t0.g(null, windowInsets);
+        return r0.g(null, windowInsets);
     }
 }

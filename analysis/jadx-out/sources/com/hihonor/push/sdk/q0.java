@@ -12,15 +12,15 @@ import java.util.zip.Inflater;
 import java.util.zip.InflaterInputStream;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class q0 implements Callable<HonorPushDataMsg> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Intent f25472a;
+    public final Intent f24705a;
 
     public q0(Intent intent) {
-        this.f25472a = intent;
+        this.f24705a = intent;
     }
 
     /* JADX WARN: Code duplicated, block: B:38:0x0087  */
@@ -32,7 +32,7 @@ public class q0 implements Callable<HonorPushDataMsg> {
         byte[] byteArrayExtra;
         String string;
         String strOptString;
-        Intent intent = this.f25472a;
+        Intent intent = this.f24705a;
         if (intent == null) {
             return null;
         }
@@ -43,7 +43,7 @@ public class q0 implements Callable<HonorPushDataMsg> {
             c.a("PassByMsgIntentParser", "parserMsgId", e5);
         }
         try {
-            byteArrayExtra = this.f25472a.getByteArrayExtra("msg_content");
+            byteArrayExtra = this.f24705a.getByteArrayExtra("msg_content");
         } catch (Exception e8) {
             c.a("PassByMsgIntentParser", "parseMsgContent", e8);
             byteArrayExtra = null;
@@ -56,11 +56,11 @@ public class q0 implements Callable<HonorPushDataMsg> {
                 try {
                     byte[] bArr = new byte[256];
                     while (true) {
-                        int i10 = inflaterInputStream.read(bArr);
-                        if (i10 <= 0) {
+                        int i7 = inflaterInputStream.read(bArr);
+                        if (i7 <= 0) {
                             break;
                         }
-                        byteArrayOutputStream.write(bArr, 0, i10);
+                        byteArrayOutputStream.write(bArr, 0, i7);
                     }
                     string = byteArrayOutputStream.toString(Base64Coder.CHARSET_UTF8);
                     b.a(byteArrayInputStream);

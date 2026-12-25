@@ -14,7 +14,7 @@ import java.util.Set;
 import java.util.TreeSet;
 import org.json.JSONException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PushSetting {
     private static final String FILE_NAME = "neteasepush";
@@ -170,12 +170,12 @@ public class PushSetting {
         }
     }
 
-    private static int getInt(Context context, String str, int i10) {
+    private static int getInt(Context context, String str, int i7) {
         try {
-            return Integer.parseInt(FileUtils.read(context, str, i10 + ""));
+            return Integer.parseInt(FileUtils.read(context, str, i7 + ""));
         } catch (Exception e5) {
             PushLog.e(TAG, e5.toString());
-            return i10;
+            return i7;
         }
     }
 
@@ -216,13 +216,13 @@ public class PushSetting {
         return hashSet;
     }
 
-    public static final int getNiepushMode(Context context, int i10) {
-        return getInt(context, SYSTEM_NIEPUSH_MODE, getMultiProcessShared(context).getInt(SYSTEM_NIEPUSH_MODE, i10));
+    public static final int getNiepushMode(Context context, int i7) {
+        return getInt(context, SYSTEM_NIEPUSH_MODE, getMultiProcessShared(context).getInt(SYSTEM_NIEPUSH_MODE, i7));
     }
 
-    public static final int getNiepushMode2(Context context, int i10) {
+    public static final int getNiepushMode2(Context context, int i7) {
         SharedPreferences fileShared = getFileShared(context, context.getPackageName());
-        return fileShared == null ? i10 : fileShared.getInt(SYSTEM_NIEPUSH_MODE, i10);
+        return fileShared == null ? i7 : fileShared.getInt(SYSTEM_NIEPUSH_MODE, i7);
     }
 
     public static final Set<String> getPackages(Context context) {
@@ -281,8 +281,8 @@ public class PushSetting {
         PushLog.i(TAG, "PatchPlaceholder");
     }
 
-    private static boolean putInt(Context context, String str, int i10) {
-        return FileUtils.write(context, str, i10 + "");
+    private static boolean putInt(Context context, String str, int i7) {
+        return FileUtils.write(context, str, i7 + "");
     }
 
     private static boolean putString(Context context, String str, String str2) {
@@ -323,9 +323,9 @@ public class PushSetting {
         putInt(context, SYSTEM_CUR_USE_NIEPUSH, z ? 1 : 0);
     }
 
-    public static final void setCurVerCode(Context context, int i10) {
-        getMultiProcessShared(context).edit().putInt(SYSTEM_CUR_VERCODE, i10).commit();
-        putInt(context, SYSTEM_CUR_VERCODE, i10);
+    public static final void setCurVerCode(Context context, int i7) {
+        getMultiProcessShared(context).edit().putInt(SYSTEM_CUR_VERCODE, i7).commit();
+        putInt(context, SYSTEM_CUR_VERCODE, i7);
     }
 
     public static final void setDevId(Context context, String str) {
@@ -381,17 +381,17 @@ public class PushSetting {
         fileShared.edit().putString(KEY_PUSHNAMES, strJoin).commit();
     }
 
-    public static final void setNiepushMode(Context context, int i10) {
-        getMultiProcessShared(context).edit().putInt(SYSTEM_NIEPUSH_MODE, i10).commit();
-        putInt(context, SYSTEM_NIEPUSH_MODE, i10);
+    public static final void setNiepushMode(Context context, int i7) {
+        getMultiProcessShared(context).edit().putInt(SYSTEM_NIEPUSH_MODE, i7).commit();
+        putInt(context, SYSTEM_NIEPUSH_MODE, i7);
     }
 
-    public static final void setNiepushMode2(Context context, int i10) {
+    public static final void setNiepushMode2(Context context, int i7) {
         SharedPreferences fileShared = getFileShared(context, context.getPackageName());
         if (fileShared == null) {
             return;
         }
-        fileShared.edit().putInt(SYSTEM_NIEPUSH_MODE, i10).commit();
+        fileShared.edit().putInt(SYSTEM_NIEPUSH_MODE, i7).commit();
     }
 
     public static final void setPackages(Context context, Set<String> set) {
@@ -421,12 +421,12 @@ public class PushSetting {
         getCurShared(context).edit().putString(str + ".registrationid", str2).commit();
     }
 
-    public static final void setRepeatProtectInterval(Context context, int i10) {
+    public static final void setRepeatProtectInterval(Context context, int i7) {
         SharedPreferences fileShared = getFileShared(context, context.getPackageName());
         if (fileShared == null) {
             return;
         }
-        fileShared.edit().putInt("norepeatinterval", i10).commit();
+        fileShared.edit().putInt("norepeatinterval", i7).commit();
     }
 
     public static final void setSenderID(Context context, String str, String str2) {
@@ -449,12 +449,12 @@ public class PushSetting {
         fileShared.edit().putBoolean("sound", z).commit();
     }
 
-    public static final void setVerCode(Context context, int i10) {
+    public static final void setVerCode(Context context, int i7) {
         SharedPreferences fileShared = getFileShared(context, context.getPackageName());
         if (fileShared == null) {
             return;
         }
-        fileShared.edit().putInt(KEY_VERCODE, i10).commit();
+        fileShared.edit().putInt(KEY_VERCODE, i7).commit();
     }
 
     public static final void setVibrate(Context context, boolean z) {

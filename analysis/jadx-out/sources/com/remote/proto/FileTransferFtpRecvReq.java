@@ -1,26 +1,26 @@
 package com.remote.proto;
 
-import Oe.k;
-import p027bc.C1302i6;
-import p027bc.C1353o3;
+import Qe.k;
+import p057dc.C1492i6;
+import p057dc.C1543o3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class FileTransferFtpRecvReq extends RecvRpcRequest {
-    public /* synthetic */ FileTransferFtpRecvReq(int i10) {
+    public /* synthetic */ FileTransferFtpRecvReq(int i7) {
         this();
     }
 
     @Override // com.remote.proto.RecvRpcRequest
-    public final void b(C1302i6 c1302i6) {
-        k.e(c1302i6, "rpcRequest");
-        C1353o3 c1353o3 = c1302i6.k;
-        if (c1353o3 != null) {
-            c(c1353o3);
+    public final void b(C1492i6 c1492i6) {
+        k.e(c1492i6, "rpcRequest");
+        C1543o3 c1543o3 = c1492i6.k;
+        if (c1543o3 != null) {
+            c(c1543o3);
         }
     }
 
-    public abstract void c(C1353o3 c1353o3);
+    public abstract void c(C1543o3 c1543o3);
 
     private FileTransferFtpRecvReq() {
         super(0);

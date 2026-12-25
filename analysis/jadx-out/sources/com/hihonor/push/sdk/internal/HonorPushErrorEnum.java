@@ -3,7 +3,7 @@ package com.hihonor.push.sdk.internal;
 import android.util.SparseArray;
 import com.hihonor.push.sdk.common.data.ApiException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public enum HonorPushErrorEnum {
     SUCCESS(0, "success"),
@@ -37,19 +37,19 @@ public enum HonorPushErrorEnum {
 
     static {
         HonorPushErrorEnum[] honorPushErrorEnumArrValues = values();
-        for (int i10 = 0; i10 < 24; i10++) {
-            HonorPushErrorEnum honorPushErrorEnum = honorPushErrorEnumArrValues[i10];
+        for (int i7 = 0; i7 < 24; i7++) {
+            HonorPushErrorEnum honorPushErrorEnum = honorPushErrorEnumArrValues[i7];
             ENUM_MAPPER.put(honorPushErrorEnum.statusCode, honorPushErrorEnum);
         }
     }
 
-    HonorPushErrorEnum(int i10, String str) {
-        this.statusCode = i10;
+    HonorPushErrorEnum(int i7, String str) {
+        this.statusCode = i7;
         this.message = str;
     }
 
-    public static HonorPushErrorEnum fromCode(int i10) {
-        return ENUM_MAPPER.get(i10, ERROR_UNKNOWN);
+    public static HonorPushErrorEnum fromCode(int i7) {
+        return ENUM_MAPPER.get(i7, ERROR_UNKNOWN);
     }
 
     public int getErrorCode() {

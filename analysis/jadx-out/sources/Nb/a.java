@@ -1,31 +1,26 @@
 package Nb;
 
-import Oe.k;
-import android.os.Bundle;
+import com.netease.pushclient.PushManager;
+import p104gf.C1955m;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class a extends e {
+public final class a implements PushManager.NgPushCallback {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Bundle f9989a;
+    public final /* synthetic */ C1955m f10190a;
 
-    public a(Bundle bundle) {
-        this.f9989a = bundle;
+    public a(C1955m c1955m) {
+        this.f10190a = c1955m;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        return (obj instanceof a) && k.a(this.f9989a, ((a) obj).f9989a);
+    @Override // com.netease.pushclient.PushManager.NgPushCallback
+    public final void onFailed(String str, int i7, String str2) {
+        this.f10190a.resumeWith(Boolean.FALSE);
     }
 
-    public final int hashCode() {
-        return this.f9989a.hashCode();
-    }
-
-    public final String toString() {
-        return "Cancel(srcData=" + this.f9989a + ')';
+    @Override // com.netease.pushclient.PushManager.NgPushCallback
+    public final void onSuccess(String str) {
+        this.f10190a.resumeWith(Boolean.TRUE);
     }
 }

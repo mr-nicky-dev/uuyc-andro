@@ -1,6 +1,6 @@
 .class public final Lcoil3/compose/internal/ContentPainterElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -18,9 +18,9 @@
 
 .field public final d:Le4/a;
 
-.field public final e:LNe/d;
+.field public final e:LPe/d;
 
-.field public final f:LNe/d;
+.field public final f:LPe/d;
 
 .field public final g:LS0/d;
 
@@ -30,7 +30,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lt4/h;Ld4/m;Le4/a;LNe/d;LNe/d;LS0/d;Lo1/k;Le4/h;)V
+.method public constructor <init>(Lt4/h;Ld4/m;Le4/a;LPe/d;LPe/d;LS0/d;Lo1/k;Le4/h;)V
     .locals 0
 
     .line 1
@@ -51,11 +51,11 @@
 
     .line 9
     .line 10
-    iput-object p4, p0, Lcoil3/compose/internal/ContentPainterElement;->e:LNe/d;
+    iput-object p4, p0, Lcoil3/compose/internal/ContentPainterElement;->e:LPe/d;
 
     .line 11
     .line 12
-    iput-object p5, p0, Lcoil3/compose/internal/ContentPainterElement;->f:LNe/d;
+    iput-object p5, p0, Lcoil3/compose/internal/ContentPainterElement;->f:LPe/d;
 
     .line 13
     .line 14
@@ -110,19 +110,19 @@
     .line 15
     .line 16
     .line 17
-    iget-object v2, p0, Lcoil3/compose/internal/ContentPainterElement;->e:LNe/d;
+    iget-object v2, p0, Lcoil3/compose/internal/ContentPainterElement;->e:LPe/d;
 
     .line 18
     .line 19
-    iput-object v2, v1, Lcoil3/compose/AsyncImagePainter;->m:LNe/d;
+    iput-object v2, v1, Lcoil3/compose/AsyncImagePainter;->m:LPe/d;
 
     .line 20
     .line 21
-    iget-object v2, p0, Lcoil3/compose/internal/ContentPainterElement;->f:LNe/d;
+    iget-object v2, p0, Lcoil3/compose/internal/ContentPainterElement;->f:LPe/d;
 
     .line 22
     .line 23
-    iput-object v2, v1, Lcoil3/compose/AsyncImagePainter;->n:LNe/d;
+    iput-object v2, v1, Lcoil3/compose/AsyncImagePainter;->n:LPe/d;
 
     .line 24
     .line 25
@@ -279,7 +279,7 @@
 
     .line 37
     .line 38
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 39
     .line 40
@@ -295,15 +295,15 @@
 
     .line 45
     :cond_4
-    iget-object v0, p0, Lcoil3/compose/internal/ContentPainterElement;->e:LNe/d;
+    iget-object v0, p0, Lcoil3/compose/internal/ContentPainterElement;->e:LPe/d;
 
     .line 46
     .line 47
-    iget-object v1, p1, Lcoil3/compose/internal/ContentPainterElement;->e:LNe/d;
+    iget-object v1, p1, Lcoil3/compose/internal/ContentPainterElement;->e:LPe/d;
 
     .line 48
     .line 49
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 50
     .line 51
@@ -319,15 +319,15 @@
 
     .line 56
     :cond_5
-    iget-object v0, p0, Lcoil3/compose/internal/ContentPainterElement;->f:LNe/d;
+    iget-object v0, p0, Lcoil3/compose/internal/ContentPainterElement;->f:LPe/d;
 
     .line 57
     .line 58
-    iget-object v1, p1, Lcoil3/compose/internal/ContentPainterElement;->f:LNe/d;
+    iget-object v1, p1, Lcoil3/compose/internal/ContentPainterElement;->f:LPe/d;
 
     .line 59
     .line 60
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 61
     .line 62
@@ -351,7 +351,7 @@
 
     .line 70
     .line 71
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 72
     .line 73
@@ -375,7 +375,7 @@
 
     .line 81
     .line 82
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 83
     .line 84
@@ -419,7 +419,7 @@
 
     .line 101
     .line 102
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 103
     .line 104
@@ -505,7 +505,7 @@
     mul-int/2addr v0, v1
 
     .line 26
-    iget-object v2, p0, Lcoil3/compose/internal/ContentPainterElement;->e:LNe/d;
+    iget-object v2, p0, Lcoil3/compose/internal/ContentPainterElement;->e:LPe/d;
 
     .line 27
     .line 28
@@ -526,7 +526,7 @@
     const/4 v0, 0x0
 
     .line 35
-    iget-object v3, p0, Lcoil3/compose/internal/ContentPainterElement;->f:LNe/d;
+    iget-object v3, p0, Lcoil3/compose/internal/ContentPainterElement;->f:LPe/d;
 
     .line 36
     .line 37
@@ -611,7 +611,7 @@
 
     .line 71
     .line 72
-    invoke-static {v2, v4, v5}, LZ/a;->c(IFI)I
+    invoke-static {v2, v4, v5}, LZ/a;->d(IFI)I
 
     .line 73
     .line 74
@@ -728,7 +728,7 @@
     .line 36
     .line 37
     .line 38
-    iget-object v1, p0, Lcoil3/compose/internal/ContentPainterElement;->e:LNe/d;
+    iget-object v1, p0, Lcoil3/compose/internal/ContentPainterElement;->e:LPe/d;
 
     .line 39
     .line 40
@@ -746,7 +746,7 @@
     .line 46
     .line 47
     .line 48
-    iget-object v1, p0, Lcoil3/compose/internal/ContentPainterElement;->f:LNe/d;
+    iget-object v1, p0, Lcoil3/compose/internal/ContentPainterElement;->f:LPe/d;
 
     .line 49
     .line 50
@@ -896,19 +896,19 @@
 
     .line 23
     .line 24
-    iget-object v5, p0, Lcoil3/compose/internal/ContentPainterElement;->e:LNe/d;
+    iget-object v5, p0, Lcoil3/compose/internal/ContentPainterElement;->e:LPe/d;
 
     .line 25
     .line 26
-    iput-object v5, v4, Lcoil3/compose/AsyncImagePainter;->m:LNe/d;
+    iput-object v5, v4, Lcoil3/compose/AsyncImagePainter;->m:LPe/d;
 
     .line 27
     .line 28
-    iget-object v5, p0, Lcoil3/compose/internal/ContentPainterElement;->f:LNe/d;
+    iget-object v5, p0, Lcoil3/compose/internal/ContentPainterElement;->f:LPe/d;
 
     .line 29
     .line 30
-    iput-object v5, v4, Lcoil3/compose/AsyncImagePainter;->n:LNe/d;
+    iput-object v5, v4, Lcoil3/compose/AsyncImagePainter;->n:LPe/d;
 
     .line 31
     .line 32
@@ -1015,7 +1015,7 @@
 
     .line 80
     .line 81
-    invoke-static {v1, v4}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v4}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 82
     .line 83
@@ -1041,7 +1041,7 @@
 
     .line 93
     .line 94
-    invoke-static {v2, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v2, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 95
     .line 96

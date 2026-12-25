@@ -1,233 +1,234 @@
 package com.remote.virtual_key.ui.fragment;
 
-import A0.C;
-import Bd.E;
-import I7.g;
-import Ne.d;
-import Oe.k;
-import Oe.w;
-import Ve.e;
+import Ae.C;
+import Ae.j;
+import Ae.q;
+import D5.a;
+import Dd.E;
+import Pe.d;
+import Qe.k;
+import Qe.p;
+import Qe.w;
+import U3.f;
+import U3.r;
+import Xe.e;
 import android.content.Context;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.compose.ui.platform.ComposeView;
-import androidx.lifecycle.InterfaceC1218v;
+import androidx.lifecycle.InterfaceC1250v;
 import androidx.lifecycle.S;
 import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import com.remote.provider.BlinkFragment;
 import com.remote.virtual_key.ui.fragment.VKPlanTabOfficialFragment;
 import com.remote.widget.view.RefreshLoadLayout;
+import io.sentry.internal.debugmeta.c;
 import java.util.Iterator;
-import p025ba.n;
-import p059de.m;
-import p068e9.L4;
-import p077f3.D;
-import p077f3.L;
-import p111ha.s;
-import p114he.c;
-import p115hf.N;
-import p115hf.Z;
-import p173ld.l;
-import p179m5.a;
-import p269sd.A0;
-import p269sd.B0;
-import p269sd.C2528k;
-import p269sd.D0;
-import p269sd.r0;
-import p269sd.z0;
-import p300ud.b;
-import p357ye.A;
-import p357ye.i;
-import p357ye.p;
+import p055da.o;
+import p079f3.D;
+import p079f3.L;
+import p085f9.Y1;
+import p089fe.m;
+import p158kf.N;
+import p158kf.Z;
+import p202nd.l;
+import p272sd.g;
+import p299ud.B0;
+import p299ud.C2607k;
+import p299ud.C2616o0;
+import p299ud.x0;
+import p299ud.y0;
+import p299ud.z0;
+import p327wd.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class VKPlanTabOfficialFragment extends BlinkFragment {
     public static final /* synthetic */ e[] j;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final g f29909g = p223p4.g.i(this, A0.f45844i);
+    public final c f29123g = E.e.m(this, y0.f47556i);
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final Object f29910h = a.J(i.f48730c, new C2528k(this, new z0(this, 0), 13));
+    public final Object f29124h = f.I(j.f1684c, new C2607k(this, new x0(this, 0), 14));
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final p f29911i = a.K(new z0(this, 1));
+    public final q f29125i = f.J(new x0(this, 1));
 
     static {
-        Oe.p pVar = new Oe.p(VKPlanTabOfficialFragment.class, "binding", "getBinding()Lcom/remote/virtual_key/databinding/FragmentVkPlanTabBinding;", 0);
-        w.f11157a.getClass();
+        p pVar = new p(VKPlanTabOfficialFragment.class, "binding", "getBinding()Lcom/remote/virtual_key/databinding/FragmentVkPlanTabBinding;", 0);
+        w.f12327a.getClass();
         j = new e[]{pVar};
     }
 
     @Override // com.remote.provider.BlinkFragment
-    public final void l() {
-        super.l();
-        RefreshLoadLayout refreshLoadLayout = m().f41240a;
+    public final void k() {
+        super.k();
+        RefreshLoadLayout refreshLoadLayout = l().f42736a;
         k.d(refreshLoadLayout, "getRoot(...)");
-        p pVar = s.f37025a;
-        Context context = m().f41240a.getContext();
+        q qVar = p140ja.q.f39844a;
+        Context context = l().f42736a.getContext();
         k.d(context, "getContext(...)");
-        int width = s.b(context) ? ((int) (refreshLoadLayout.getWidth() * 0.1f)) - p179m5.e.E(45) : 0;
-        RefreshLoadLayout refreshLoadLayout2 = m().f41240a;
+        int width = p140ja.q.b(context) ? ((int) (refreshLoadLayout.getWidth() * 0.1f)) - a.D(45) : 0;
+        RefreshLoadLayout refreshLoadLayout2 = l().f42736a;
         k.d(refreshLoadLayout2, "getRoot(...)");
-        n.G(refreshLoadLayout2, Integer.valueOf(width), null, Integer.valueOf(width), null, 10);
-        L layoutManager = m().f41241b.getLayoutManager();
+        o.G(refreshLoadLayout2, Integer.valueOf(width), null, Integer.valueOf(width), null, 10);
+        L layoutManager = l().f42737b.getLayoutManager();
         GridLayoutManager gridLayoutManager = layoutManager instanceof GridLayoutManager ? (GridLayoutManager) layoutManager : null;
         if (gridLayoutManager != null) {
-            gridLayoutManager.J1(k() ? 3 : 2);
+            gridLayoutManager.J1(j() ? 3 : 2);
         }
     }
 
-    public final l m() {
-        return (l) this.f29909g.z(this, j[0]);
+    public final l l() {
+        return (l) this.f29123g.v(this, j[0]);
+    }
+
+    /* JADX WARN: Type inference failed for: r0v0, types: [Ae.i, java.lang.Object] */
+    public final p372zd.e n() {
+        return (p372zd.e) this.f29124h.getValue();
     }
 
     @Override // androidx.fragment.app.Fragment
     public final View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
         k.e(layoutInflater, "inflater");
-        RefreshLoadLayout refreshLoadLayout = m().f41240a;
+        RefreshLoadLayout refreshLoadLayout = l().f42736a;
         k.d(refreshLoadLayout, "getRoot(...)");
         return refreshLoadLayout;
     }
 
-    /* JADX WARN: Type inference failed for: r10v3, types: [sd.y0] */
-    /* JADX WARN: Type inference failed for: r11v3, types: [sd.y0] */
+    /* JADX WARN: Type inference failed for: r10v3, types: [ud.w0] */
+    /* JADX WARN: Type inference failed for: r11v3, types: [ud.w0] */
     @Override // com.remote.provider.BlinkFragment, com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public void onViewCreated(View view, Bundle bundle) {
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        D0 d9 = new D0(this, p179m5.e.E(20), p179m5.e.E(20));
-        final int i10 = 0;
-        ?? r10 = new d(this) { // from class: sd.y0
+        B0 b4 = new B0(this, a.D(20), a.D(20));
+        final int i7 = 0;
+        ?? r10 = new d(this) { // from class: ud.w0
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ VKPlanTabOfficialFragment f46097b;
+            public final /* synthetic */ VKPlanTabOfficialFragment f47548b;
 
             {
-                this.f46097b = this;
+                this.f47548b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
+                int i10 = i7;
+                C c10 = C.f1672a;
+                VKPlanTabOfficialFragment vKPlanTabOfficialFragment = this.f47548b;
+                E e5 = (E) obj;
+                switch (i10) {
+                    case 0:
+                        e[] eVarArr = VKPlanTabOfficialFragment.j;
+                        k.e(e5, "plan");
+                        q qVar = vKPlanTabOfficialFragment.f29125i;
+                        if (((b) qVar.getValue()).l(e5)) {
+                            ((b) qVar.getValue()).n(e5);
+                        }
+                        break;
+                    default:
+                        e[] eVarArr2 = VKPlanTabOfficialFragment.j;
+                        k.e(e5, "plan");
+                        ((b) vKPlanTabOfficialFragment.f29125i.getValue()).m(e5);
+                        new Qc.e(12).a();
+                        break;
+                }
+                return c10;
+            }
+        };
+        final int i10 = 1;
+        ?? r11 = new d(this) { // from class: ud.w0
+
+            /* JADX INFO: renamed from: b, reason: collision with root package name */
+            public final /* synthetic */ VKPlanTabOfficialFragment f47548b;
+
+            {
+                this.f47548b = this;
+            }
+
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i11 = i10;
-                A a10 = A.f48718a;
-                VKPlanTabOfficialFragment vKPlanTabOfficialFragment = this.f46097b;
+                C c10 = C.f1672a;
+                VKPlanTabOfficialFragment vKPlanTabOfficialFragment = this.f47548b;
                 E e5 = (E) obj;
                 switch (i11) {
                     case 0:
                         e[] eVarArr = VKPlanTabOfficialFragment.j;
                         k.e(e5, "plan");
-                        p pVar = vKPlanTabOfficialFragment.f29911i;
-                        if (((b) pVar.getValue()).m(e5)) {
-                            ((b) pVar.getValue()).o(e5);
+                        q qVar = vKPlanTabOfficialFragment.f29125i;
+                        if (((b) qVar.getValue()).l(e5)) {
+                            ((b) qVar.getValue()).n(e5);
                         }
                         break;
                     default:
                         e[] eVarArr2 = VKPlanTabOfficialFragment.j;
                         k.e(e5, "plan");
-                        ((b) vKPlanTabOfficialFragment.f29911i.getValue()).n(e5);
-                        new Oc.e(12).a();
+                        ((b) vKPlanTabOfficialFragment.f29125i.getValue()).m(e5);
+                        new Qc.e(12).a();
                         break;
                 }
-                return a10;
+                return c10;
             }
         };
-        final int i11 = 1;
-        ?? r11 = new d(this) { // from class: sd.y0
-
-            /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ VKPlanTabOfficialFragment f46097b;
-
-            {
-                this.f46097b = this;
-            }
-
-            @Override // Ne.d
-            public final Object e(Object obj) {
-                int i12 = i11;
-                A a10 = A.f48718a;
-                VKPlanTabOfficialFragment vKPlanTabOfficialFragment = this.f46097b;
-                E e5 = (E) obj;
-                switch (i12) {
-                    case 0:
-                        e[] eVarArr = VKPlanTabOfficialFragment.j;
-                        k.e(e5, "plan");
-                        p pVar = vKPlanTabOfficialFragment.f29911i;
-                        if (((b) pVar.getValue()).m(e5)) {
-                            ((b) pVar.getValue()).o(e5);
-                        }
-                        break;
-                    default:
-                        e[] eVarArr2 = VKPlanTabOfficialFragment.j;
-                        k.e(e5, "plan");
-                        ((b) vKPlanTabOfficialFragment.f29911i.getValue()).n(e5);
-                        new Oc.e(12).a();
-                        break;
-                }
-                return a10;
-            }
-        };
-        RefreshLoadLayout refreshLoadLayout = m().f41240a;
+        RefreshLoadLayout refreshLoadLayout = l().f42736a;
         Context context = refreshLoadLayout.getContext();
         k.d(context, "getContext(...)");
-        Ce.d dVar = null;
+        Ee.e eVar = null;
         ComposeView composeView = new ComposeView(context, null, 6);
         Z zC = N.c(Boolean.FALSE);
-        composeView.setContent(new N0.e(-753211340, new r0(zC, 1), true));
+        composeView.setContent(new N0.e(-753211340, new C2616o0(zC, 1), true));
         refreshLoadLayout.setRefreshView(composeView);
-        refreshLoadLayout.setRefreshLoadListener(new C(20, zC));
-        refreshLoadLayout.setRefreshLoadFullyListener(new p254r8.d(this, zC, refreshLoadLayout));
-        p343xd.d dVarQ = q();
-        if (!((Boolean) dVarQ.f48219q.f37071a.getValue()).booleanValue() && dVarQ.f48212h.getValue() == null) {
-            InterfaceC1218v viewLifecycleOwner = getViewLifecycleOwner();
+        refreshLoadLayout.setRefreshLoadListener(new p182m8.b(28, zC));
+        refreshLoadLayout.setRefreshLoadFullyListener(new r(this, zC, refreshLoadLayout));
+        p372zd.e eVarN = n();
+        if (!((Boolean) eVarN.f49320q.f40419a.getValue()).booleanValue() && eVarN.f49313h.getValue() == null) {
+            InterfaceC1250v viewLifecycleOwner = getViewLifecycleOwner();
             k.d(viewLifecycleOwner, "getViewLifecycleOwner(...)");
-            c.I(S.j(viewLifecycleOwner), new L4(refreshLoadLayout, zC, dVarQ, dVar, 21));
+            p179m5.d.X(S.j(viewLifecycleOwner), new Y1(refreshLoadLayout, zC, eVarN, eVar, 26));
         }
-        RecyclerView recyclerView = m().f41241b;
+        RecyclerView recyclerView = l().f42737b;
         recyclerView.getContext();
         GridLayoutManager gridLayoutManager = new GridLayoutManager();
-        gridLayoutManager.f20010K = new m(recyclerView, gridLayoutManager, 1);
+        gridLayoutManager.f20560K = new m(recyclerView, gridLayoutManager, 1);
         recyclerView.setLayoutManager(gridLayoutManager);
-        recyclerView.setAdapter(new p245qd.g(r10, r11));
-        recyclerView.i(d9);
-        InterfaceC1218v viewLifecycleOwner2 = getViewLifecycleOwner();
+        recyclerView.setAdapter(new g(r10, r11));
+        recyclerView.i(b4);
+        InterfaceC1250v viewLifecycleOwner2 = getViewLifecycleOwner();
         k.d(viewLifecycleOwner2, "getViewLifecycleOwner(...)");
-        c.I(S.j(viewLifecycleOwner2), new B0(this, dVar, 0));
-        InterfaceC1218v viewLifecycleOwner3 = getViewLifecycleOwner();
+        p179m5.d.X(S.j(viewLifecycleOwner2), new z0(this, eVar, 0));
+        InterfaceC1250v viewLifecycleOwner3 = getViewLifecycleOwner();
         k.d(viewLifecycleOwner3, "getViewLifecycleOwner(...)");
-        c.I(S.j(viewLifecycleOwner3), new B0(this, dVar, 1));
+        p179m5.d.X(S.j(viewLifecycleOwner3), new z0(this, eVar, 1));
     }
 
-    /* JADX WARN: Type inference failed for: r0v0, types: [java.lang.Object, ye.h] */
-    public final p343xd.d q() {
-        return (p343xd.d) this.f29910h.getValue();
-    }
-
-    public final void r(String str) {
-        D adapter = m().f41241b.getAdapter();
+    public final void p(String str) {
+        D adapter = l().f42737b.getAdapter();
         k.c(adapter, "null cannot be cast to non-null type com.remote.virtual_key.ui.adapter.VKPlanWithHeaderAdapter");
-        Iterator it = ((p245qd.g) adapter).f43793g.iterator();
-        int i10 = 0;
+        Iterator it = ((g) adapter).f45267g.iterator();
+        int i7 = 0;
         while (true) {
             if (!it.hasNext()) {
-                i10 = -1;
+                i7 = -1;
                 break;
             }
             Object next = it.next();
             E e5 = next instanceof E ? (E) next : null;
-            if (k.a(e5 != null ? e5.f2901a.f2914a : null, str)) {
+            if (k.a(e5 != null ? e5.f4686a.f4699a : null, str)) {
                 break;
             } else {
-                i10++;
+                i7++;
             }
         }
-        Integer numValueOf = i10 >= 0 ? Integer.valueOf(i10) : null;
+        Integer numValueOf = i7 >= 0 ? Integer.valueOf(i7) : null;
         if (numValueOf != null) {
-            m().f41241b.k0(numValueOf.intValue());
+            l().f42737b.k0(numValueOf.intValue());
         }
     }
 }

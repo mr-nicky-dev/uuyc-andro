@@ -10,22 +10,22 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class d extends a {
     public d(Context context, String str, boolean z) {
-        this.f25864d = z;
+        this.f25096d = z;
         if (a(TextUtils.isEmpty(str) ? "grs_app_global_route_config.json" : str, context) == 0) {
-            this.f25863c = true;
+            this.f25095c = true;
         }
     }
 
     @Override // com.huawei.hms.framework.network.grs.f.a
     public int b(String str) {
-        this.f25861a = new com.huawei.hms.framework.network.grs.local.model.a();
+        this.f25093a = new com.huawei.hms.framework.network.grs.local.model.a();
         try {
             JSONObject jSONObject = new JSONObject(str).getJSONArray("applications").getJSONObject(0);
-            this.f25861a.b(jSONObject.getString("name"));
+            this.f25093a.b(jSONObject.getString("name"));
             JSONArray jSONArray = jSONObject.getJSONArray("services");
             if (jSONArray != null && jSONArray.length() != 0) {
                 if (jSONObject.has("customservices")) {
@@ -44,7 +44,7 @@ public class d extends a {
     public int c(String str) {
         JSONArray jSONArray;
         JSONArray jSONArray2;
-        this.f25862b = new ArrayList(16);
+        this.f25094b = new ArrayList(16);
         try {
             JSONObject jSONObject = new JSONObject(str);
             if (jSONObject.has("countryOrAreaGroups")) {
@@ -59,12 +59,12 @@ public class d extends a {
                 return -1;
             }
             if (jSONArray.length() != 0) {
-                for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                    JSONObject jSONObject2 = jSONArray.getJSONObject(i10);
+                for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                    JSONObject jSONObject2 = jSONArray.getJSONObject(i7);
                     com.huawei.hms.framework.network.grs.local.model.b bVar = new com.huawei.hms.framework.network.grs.local.model.b();
                     bVar.b(jSONObject2.getString("id"));
                     bVar.c(jSONObject2.getString("name"));
-                    bVar.a(jSONObject2.getString(com.heytap.mcssdk.constant.b.f25281i));
+                    bVar.a(jSONObject2.getString(com.heytap.mcssdk.constant.b.f24514i));
                     if (jSONObject2.has("countriesOrAreas")) {
                         jSONArray2 = jSONObject2.getJSONArray("countriesOrAreas");
                     } else if (jSONObject2.has("countries")) {
@@ -75,11 +75,11 @@ public class d extends a {
                     }
                     HashSet hashSet = new HashSet(16);
                     if (jSONArray2 != null && jSONArray2.length() != 0) {
-                        for (int i11 = 0; i11 < jSONArray2.length(); i11++) {
-                            hashSet.add((String) jSONArray2.get(i11));
+                        for (int i10 = 0; i10 < jSONArray2.length(); i10++) {
+                            hashSet.add((String) jSONArray2.get(i10));
                         }
                         bVar.a(hashSet);
-                        this.f25862b.add(bVar);
+                        this.f25094b.add(bVar);
                     }
                     return -1;
                 }
@@ -97,7 +97,7 @@ public class d extends a {
     }
 
     public d(boolean z, boolean z2) {
-        this.f25864d = z2;
-        this.f25863c = z;
+        this.f25096d = z2;
+        this.f25095c = z;
     }
 }

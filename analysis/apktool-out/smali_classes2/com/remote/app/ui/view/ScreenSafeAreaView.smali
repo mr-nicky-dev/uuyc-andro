@@ -1,13 +1,13 @@
 .class public final Lcom/remote/app/ui/view/ScreenSafeAreaView;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/view/ViewTreeObserver$OnPreDrawListener;
 
 
 # instance fields
-.field public a:LNe/j;
+.field public a:LPe/j;
 
 .field public b:I
 
@@ -33,7 +33,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -67,7 +67,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 8
     .line 9
@@ -102,7 +102,7 @@
 
     .line 23
     .line 24
-    invoke-static {}, Lv2/a0;->D()I
+    invoke-static {}, Lv2/Y;->D()I
 
     .line 25
     .line 26
@@ -110,7 +110,7 @@
     move-result v2
 
     .line 28
-    invoke-static {v1, v2}, Lv2/a0;->s(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
+    invoke-static {v1, v2}, Lv2/Y;->s(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
 
     .line 29
     .line 30
@@ -227,7 +227,7 @@
 
     .line 85
     .line 86
-    invoke-static {}, Lv2/a0;->D()I
+    invoke-static {}, Lv2/Y;->D()I
 
     .line 87
     .line 88
@@ -235,7 +235,7 @@
     move-result v2
 
     .line 90
-    invoke-static {v0, v2}, Lv2/a0;->s(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
+    invoke-static {v0, v2}, Lv2/Y;->s(Landroid/view/WindowInsets;I)Landroid/graphics/Insets;
 
     .line 91
     .line 92
@@ -365,7 +365,7 @@
 
     .line 151
     .line 152
-    invoke-static {v0}, Li7/a;->m(Landroid/view/WindowInsets;)Landroid/view/DisplayCutout;
+    invoke-static {v0}, Lj4/a;->l(Landroid/view/WindowInsets;)Landroid/view/DisplayCutout;
 
     .line 153
     .line 154
@@ -669,7 +669,7 @@
 
     .line 290
     .line 291
-    iget-object v7, p0, Lcom/remote/app/ui/view/ScreenSafeAreaView;->a:LNe/j;
+    iget-object v7, p0, Lcom/remote/app/ui/view/ScreenSafeAreaView;->a:LPe/j;
 
     .line 292
     .line 293
@@ -725,7 +725,7 @@
     move-result-object v13
 
     .line 319
-    invoke-interface/range {v7 .. v13}, LNe/j;->j(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface/range {v7 .. v13}, LPe/j;->i(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 320
     .line 321
@@ -805,18 +805,18 @@
     return v0
 .end method
 
-.method public final setOnSafeAreaChangedListener(LNe/j;)V
+.method public final setOnSafeAreaChangedListener(LPe/j;)V
     .locals 8
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/j;",
+            "LPe/j;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/view/ScreenSafeAreaView;->a:LNe/j;
+    iput-object p1, p0, Lcom/remote/app/ui/view/ScreenSafeAreaView;->a:LPe/j;
 
     .line 2
     .line 3
@@ -907,7 +907,7 @@
     move-object v1, p1
 
     .line 46
-    invoke-interface/range {v1 .. v7}, LNe/j;->j(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface/range {v1 .. v7}, LPe/j;->i(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 47
     .line 48

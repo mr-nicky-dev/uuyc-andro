@@ -1,37 +1,51 @@
 package Ye;
 
-import java.io.Externalizable;
-import java.io.IOException;
-import java.io.ObjectInput;
-import java.io.ObjectOutput;
+import Be.t;
+import W9.r;
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class j implements Externalizable {
-    private static final long serialVersionUID = 0;
-
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public long f16233a;
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f16234b;
-
-    private final Object readResolve() {
-        e eVar = e.f16222c;
-        return g.i(this.f16234b, this.f16233a);
+public abstract class j extends k {
+    public static h I(Iterator it) {
+        Qe.k.e(it, "<this>");
+        return new a(new Be.l(4, it));
     }
 
-    @Override // java.io.Externalizable
-    public final void readExternal(ObjectInput objectInput) {
-        Oe.k.e(objectInput, "input");
-        this.f16233a = objectInput.readLong();
-        this.f16234b = objectInput.readInt();
+    public static f J(Be.l lVar, Pe.d dVar) {
+        return new f(lVar, true, dVar);
     }
 
-    @Override // java.io.Externalizable
-    public final void writeExternal(ObjectOutput objectOutput) throws IOException {
-        Oe.k.e(objectOutput, "output");
-        objectOutput.writeLong(this.f16233a);
-        objectOutput.writeInt(this.f16234b);
+    public static f K(h hVar) {
+        return new f(hVar, false, new Xc.k(15));
+    }
+
+    public static h L(Object obj, Pe.d dVar) {
+        if (obj == null) {
+            return d.f16229a;
+        }
+        return new g(0, new r(7, obj), dVar);
+    }
+
+    public static h M(Object... objArr) {
+        return objArr.length == 0 ? d.f16229a : new Be.l(0, objArr);
+    }
+
+    public static List N(h hVar) {
+        Iterator it = hVar.iterator();
+        if (!it.hasNext()) {
+            return t.f2604a;
+        }
+        Object next = it.next();
+        if (!it.hasNext()) {
+            return p143je.c.M(next);
+        }
+        ArrayList arrayList = new ArrayList();
+        arrayList.add(next);
+        while (it.hasNext()) {
+            arrayList.add(it.next());
+        }
+        return arrayList;
     }
 }

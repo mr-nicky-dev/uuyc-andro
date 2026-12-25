@@ -1,6 +1,6 @@
 .class public abstract Lcom/remote/proto/RecvRpcRequest;
-.super Lac/k;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lcc/k;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -12,7 +12,7 @@
     .locals 0
 
     .line 2
-    invoke-direct {p0}, Lac/k;-><init>()V
+    invoke-direct {p0}, Lcc/k;-><init>()V
 
     return-void
 .end method
@@ -28,16 +28,16 @@
 
 
 # virtual methods
-.method public final a(Lbc/U3;)V
+.method public final a(Ldc/U3;)V
     .locals 2
 
     .line 1
-    invoke-super {p0, p1}, Lac/k;->a(Lbc/U3;)V
+    invoke-super {p0, p1}, Lcc/k;->a(Ldc/U3;)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p1, Lbc/U3;->x:Lbc/i6;
+    iget-object p1, p1, Ldc/U3;->x:Ldc/i6;
 
     .line 5
     .line 6
@@ -45,7 +45,7 @@
 
     .line 7
     .line 8
-    iget-object v0, p1, Lbc/i6;->d:Lbc/W5;
+    iget-object v0, p1, Ldc/i6;->d:Ldc/W5;
 
     .line 9
     .line 10
@@ -53,7 +53,7 @@
 
     .line 11
     .line 12
-    iget-wide v0, v0, Lbc/W5;->d:J
+    iget-wide v0, v0, Ldc/W5;->d:J
 
     .line 13
     .line 14
@@ -62,7 +62,7 @@
     .line 15
     .line 16
     :cond_0
-    invoke-virtual {p0, p1}, Lcom/remote/proto/RecvRpcRequest;->b(Lbc/i6;)V
+    invoke-virtual {p0, p1}, Lcom/remote/proto/RecvRpcRequest;->b(Ldc/i6;)V
 
     .line 17
     .line 18
@@ -71,5 +71,5 @@
     return-void
 .end method
 
-.method public abstract b(Lbc/i6;)V
+.method public abstract b(Ldc/i6;)V
 .end method

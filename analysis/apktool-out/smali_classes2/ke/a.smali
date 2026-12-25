@@ -1,18 +1,15 @@
 .class public final Lke/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Landroid/view/GestureDetector$OnDoubleTapListener;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic a:LF0/T;
+.field public final a:Lcom/tencent/mmkv/MMKV;
 
 
 # direct methods
-.method public constructor <init>(LF0/T;)V
-    .locals 0
+.method public constructor <init>(Ljava/lang/String;)V
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -20,121 +17,153 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lke/a;->a:LF0/T;
+    const/4 v0, 0x1
 
     .line 5
+    invoke-static {v0, p1}, Lcom/tencent/mmkv/MMKV;->c(ILjava/lang/String;)Lcom/tencent/mmkv/MMKV;
+
     .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    iput-object p1, p0, Lke/a;->a:Lcom/tencent/mmkv/MMKV;
+
+    .line 10
+    .line 11
     return-void
 .end method
 
 
 # virtual methods
-.method public final onDoubleTap(Landroid/view/MotionEvent;)Z
-    .locals 0
-
-    .line 1
-    iget-object p1, p0, Lke/a;->a:LF0/T;
-
-    .line 2
-    .line 3
-    iget-object p1, p1, LF0/T;->d:Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    check-cast p1, Lr8/c;
-
-    .line 6
-    .line 7
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 8
-    .line 9
-    .line 10
-    const/4 p1, 0x0
-
-    .line 11
-    return p1
-.end method
-
-.method public final onDoubleTapEvent(Landroid/view/MotionEvent;)Z
-    .locals 0
-
-    .line 1
-    const/4 p1, 0x1
-
-    .line 2
-    return p1
-.end method
-
-.method public final onSingleTapConfirmed(Landroid/view/MotionEvent;)Z
+.method public final a(Ljava/lang/String;Z)Z
     .locals 1
 
     .line 1
-    iget-object p1, p0, Lke/a;->a:LF0/T;
+    const-string v0, "key"
 
     .line 2
     .line 3
-    iget-object p1, p1, LF0/T;->d:Ljava/lang/Object;
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
-    check-cast p1, Lr8/c;
-
     .line 6
+    iget-object v0, p0, Lke/a;->a:Lcom/tencent/mmkv/MMKV;
+
     .line 7
-    iget-object p1, p1, Lr8/c;->b:Ljava/lang/Object;
-
     .line 8
-    .line 9
-    check-cast p1, Lcom/termux/view/TerminalView;
+    invoke-virtual {v0, p1, p2}, Lcom/tencent/mmkv/MMKV;->getBoolean(Ljava/lang/String;Z)Z
 
+    .line 9
     .line 10
     .line 11
-    iget-object v0, p1, Lcom/termux/view/TerminalView;->b:Lje/e;
+    move-result p1
 
     .line 12
-    .line 13
-    if-nez v0, :cond_0
-
-    .line 14
-    .line 15
-    goto :goto_0
-
-    .line 16
-    :cond_0
-    invoke-virtual {p1}, Lcom/termux/view/TerminalView;->f()Z
-
-    .line 17
-    .line 18
-    .line 19
-    move-result v0
-
-    .line 20
-    if-eqz v0, :cond_1
-
-    .line 21
-    .line 22
-    invoke-virtual {p1}, Lcom/termux/view/TerminalView;->k()V
-
-    .line 23
-    .line 24
-    .line 25
-    goto :goto_0
-
-    .line 26
-    :cond_1
-    iget-object p1, p1, Lcom/termux/view/TerminalView;->d:Lke/d;
-
-    .line 27
-    .line 28
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 29
-    .line 30
-    .line 31
-    :goto_0
-    const/4 p1, 0x1
-
-    .line 32
     return p1
+.end method
+
+.method public final b(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    const-string v0, "key"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lke/a;->a:Lcom/tencent/mmkv/MMKV;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, p1, p2}, Lcom/tencent/mmkv/MMKV;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object p1
+
+    .line 12
+    return-object p1
+.end method
+
+.method public final c(Ljava/lang/String;Z)V
+    .locals 1
+
+    .line 1
+    const-string v0, "key"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lke/a;->a:Lcom/tencent/mmkv/MMKV;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, p1, p2}, Lcom/tencent/mmkv/MMKV;->putBoolean(Ljava/lang/String;Z)Landroid/content/SharedPreferences$Editor;
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public final d(Ljava/lang/String;Ljava/lang/String;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "key"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lke/a;->a:Lcom/tencent/mmkv/MMKV;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, p1, p2}, Lcom/tencent/mmkv/MMKV;->putString(Ljava/lang/String;Ljava/lang/String;)Landroid/content/SharedPreferences$Editor;
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method
+
+.method public final e(Ljava/lang/String;)V
+    .locals 1
+
+    .line 1
+    const-string v0, "key"
+
+    .line 2
+    .line 3
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lke/a;->a:Lcom/tencent/mmkv/MMKV;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0, p1}, Lcom/tencent/mmkv/MMKV;->d(Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
 .end method

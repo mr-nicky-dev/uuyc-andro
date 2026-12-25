@@ -1,71 +1,71 @@
 package R3;
 
-import Oe.k;
+import Qe.k;
 import U3.o;
 import android.os.Build;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class c extends b {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f12480b;
+    public final /* synthetic */ int f12500b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final int f12481c;
+    public final int f12501c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public c(S3.e eVar, int i10) {
+    public c(S3.e eVar, int i7) {
         super(eVar);
-        this.f12480b = i10;
-        switch (i10) {
+        this.f12500b = i7;
+        switch (i7) {
             case 2:
                 k.e(eVar, "tracker");
                 super(eVar);
-                this.f12481c = 7;
+                this.f12501c = 7;
                 break;
             case 3:
                 k.e(eVar, "tracker");
                 super(eVar);
-                this.f12481c = 7;
+                this.f12501c = 7;
                 break;
             case 4:
                 k.e(eVar, "tracker");
                 super(eVar);
-                this.f12481c = 9;
+                this.f12501c = 9;
                 break;
             default:
                 k.e(eVar, "tracker");
-                this.f12481c = 6;
+                this.f12501c = 6;
                 break;
         }
     }
 
     @Override // R3.d
     public final boolean b(o oVar) {
-        switch (this.f12480b) {
+        switch (this.f12500b) {
             case 0:
                 k.e(oVar, "workSpec");
-                return oVar.j.f8746c;
+                return oVar.j.f9018c;
             case 1:
                 k.e(oVar, "workSpec");
-                return oVar.j.f8748e;
+                return oVar.j.f9020e;
             case 2:
                 k.e(oVar, "workSpec");
-                return oVar.j.f8744a == 2;
+                return oVar.j.f9016a == 2;
             case 3:
                 k.e(oVar, "workSpec");
-                int i10 = oVar.j.f8744a;
-                return i10 == 3 || (Build.VERSION.SDK_INT >= 30 && i10 == 6);
+                int i7 = oVar.j.f9016a;
+                return i7 == 3 || (Build.VERSION.SDK_INT >= 30 && i7 == 6);
             default:
                 k.e(oVar, "workSpec");
-                return oVar.j.f8749f;
+                return oVar.j.f9021f;
         }
     }
 
     @Override // R3.b
     public final int d() {
-        switch (this.f12480b) {
+        switch (this.f12500b) {
             case 0:
                 break;
             case 1:
@@ -75,13 +75,13 @@ public final class c extends b {
             case 3:
                 break;
         }
-        return this.f12481c;
+        return this.f12501c;
     }
 
     @Override // R3.b
     public final boolean e(Object obj) {
         boolean zBooleanValue;
-        switch (this.f12480b) {
+        switch (this.f12500b) {
             case 0:
                 zBooleanValue = ((Boolean) obj).booleanValue();
                 break;
@@ -91,11 +91,11 @@ public final class c extends b {
             case 2:
                 Q3.e eVar = (Q3.e) obj;
                 k.e(eVar, "value");
-                return (eVar.f11570a && eVar.f11571b) ? false : true;
+                return (eVar.f11587a && eVar.f11588b) ? false : true;
             case 3:
                 Q3.e eVar2 = (Q3.e) obj;
                 k.e(eVar2, "value");
-                return !eVar2.f11570a || eVar2.f11572c;
+                return !eVar2.f11587a || eVar2.f11589c;
             default:
                 zBooleanValue = ((Boolean) obj).booleanValue();
                 break;
@@ -106,8 +106,8 @@ public final class c extends b {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public c(S3.a aVar) {
         super(aVar);
-        this.f12480b = 1;
+        this.f12500b = 1;
         k.e(aVar, "tracker");
-        this.f12481c = 5;
+        this.f12501c = 5;
     }
 }

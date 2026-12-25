@@ -11,11 +11,11 @@ import com.meizu.cloud.pushsdk.handler.MzPushMessage;
 public class d extends com.meizu.cloud.pushsdk.handler.a.a<MessageV3> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f27038a;
+    private Context f26267a;
 
     public d(Context context, com.meizu.cloud.pushsdk.handler.a aVar) {
         super(context, aVar);
-        this.f27038a = context;
+        this.f26267a = context;
     }
 
     @Override // com.meizu.cloud.pushsdk.handler.c
@@ -44,7 +44,7 @@ public class d extends com.meizu.cloud.pushsdk.handler.a.a<MessageV3> {
             c().c(d(), MzPushMessage.fromMessageV3(messageV3));
         }
         c(messageV3);
-        a(this.f27038a, messageV3);
+        a(this.f26267a, messageV3);
     }
 
     @Override // com.meizu.cloud.pushsdk.handler.c

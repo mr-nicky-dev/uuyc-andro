@@ -14,33 +14,33 @@ import java.util.concurrent.locks.LockSupport;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class h implements V6.a {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final boolean f12632d = Boolean.parseBoolean(System.getProperty("guava.concurrent.generate_cancellation_cause", "false"));
+    public static final boolean f12679d = Boolean.parseBoolean(System.getProperty("guava.concurrent.generate_cancellation_cause", "false"));
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final Logger f12633e = Logger.getLogger(h.class.getName());
+    public static final Logger f12680e = Logger.getLogger(h.class.getName());
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static final D5.h f12634f;
+    public static final p000a.a f12681f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public static final Object f12635g;
+    public static final Object f12682g;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public volatile Object f12636a;
+    public volatile Object f12683a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public volatile d f12637b;
+    public volatile d f12684b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public volatile g f12638c;
+    public volatile g f12685c;
 
     static {
-        D5.h fVar;
+        p000a.a fVar;
         try {
             fVar = new e(AtomicReferenceFieldUpdater.newUpdater(g.class, Thread.class, "a"), AtomicReferenceFieldUpdater.newUpdater(g.class, g.class, "b"), AtomicReferenceFieldUpdater.newUpdater(h.class, g.class, "c"), AtomicReferenceFieldUpdater.newUpdater(h.class, d.class, "b"), AtomicReferenceFieldUpdater.newUpdater(h.class, Object.class, "a"));
             th = null;
@@ -48,11 +48,11 @@ public abstract class h implements V6.a {
             th = th;
             fVar = new f();
         }
-        f12634f = fVar;
+        f12681f = fVar;
         if (th != null) {
-            f12633e.log(Level.SEVERE, "SafeAtomicHelper is broken!", th);
+            f12680e.log(Level.SEVERE, "SafeAtomicHelper is broken!", th);
         }
-        f12635g = new Object();
+        f12682g = new Object();
     }
 
     public static void c(h hVar) {
@@ -61,35 +61,35 @@ public abstract class h implements V6.a {
         d dVar2;
         d dVar3;
         do {
-            gVar = hVar.f12638c;
-        } while (!f12634f.p(hVar, gVar, g.f12629c));
+            gVar = hVar.f12685c;
+        } while (!f12681f.w(hVar, gVar, g.f12676c));
         while (true) {
             dVar = null;
             if (gVar == null) {
                 break;
             }
-            Thread thread = gVar.f12630a;
+            Thread thread = gVar.f12677a;
             if (thread != null) {
-                gVar.f12630a = null;
+                gVar.f12677a = null;
                 LockSupport.unpark(thread);
             }
-            gVar = gVar.f12631b;
+            gVar = gVar.f12678b;
         }
         do {
-            dVar2 = hVar.f12637b;
-        } while (!f12634f.n(hVar, dVar2, d.f12620d));
+            dVar2 = hVar.f12684b;
+        } while (!f12681f.u(hVar, dVar2, d.f12667d));
         while (true) {
             dVar3 = dVar;
             dVar = dVar2;
             if (dVar == null) {
                 break;
             }
-            dVar2 = dVar.f12623c;
-            dVar.f12623c = dVar3;
+            dVar2 = dVar.f12670c;
+            dVar.f12670c = dVar3;
         }
         while (dVar3 != null) {
-            d dVar4 = dVar3.f12623c;
-            d(dVar3.f12621a, dVar3.f12622b);
+            d dVar4 = dVar3.f12670c;
+            d(dVar3.f12668a, dVar3.f12669b);
             dVar3 = dVar4;
         }
     }
@@ -98,21 +98,21 @@ public abstract class h implements V6.a {
         try {
             executor.execute(runnable);
         } catch (RuntimeException e5) {
-            f12633e.log(Level.SEVERE, "RuntimeException while executing runnable " + runnable + " with executor " + executor, (Throwable) e5);
+            f12680e.log(Level.SEVERE, "RuntimeException while executing runnable " + runnable + " with executor " + executor, (Throwable) e5);
         }
     }
 
     public static Object e(Object obj) throws ExecutionException {
         if (obj instanceof a) {
-            Throwable th = ((a) obj).f12617a;
+            Throwable th = ((a) obj).f12664a;
             CancellationException cancellationException = new CancellationException("Task was cancelled.");
             cancellationException.initCause(th);
             throw cancellationException;
         }
         if (obj instanceof c) {
-            throw new ExecutionException(((c) obj).f12619a);
+            throw new ExecutionException(((c) obj).f12666a);
         }
-        if (obj == f12635g) {
+        if (obj == f12682g) {
             return null;
         }
         return obj;
@@ -143,16 +143,16 @@ public abstract class h implements V6.a {
     @Override // V6.a
     public final void a(Runnable runnable, Executor executor) {
         executor.getClass();
-        d dVar = this.f12637b;
-        d dVar2 = d.f12620d;
+        d dVar = this.f12684b;
+        d dVar2 = d.f12667d;
         if (dVar != dVar2) {
             d dVar3 = new d(runnable, executor);
             do {
-                dVar3.f12623c = dVar;
-                if (f12634f.n(this, dVar, dVar3)) {
+                dVar3.f12670c = dVar;
+                if (f12681f.u(this, dVar, dVar3)) {
                     return;
                 } else {
-                    dVar = this.f12637b;
+                    dVar = this.f12684b;
                 }
             } while (dVar != dVar2);
         }
@@ -181,16 +181,16 @@ public abstract class h implements V6.a {
     @Override // java.util.concurrent.Future
     public final boolean cancel(boolean z) {
         a aVar;
-        Object obj = this.f12636a;
+        Object obj = this.f12683a;
         if (obj != null) {
             return false;
         }
-        if (f12632d) {
+        if (f12679d) {
             aVar = new a(new CancellationException("Future.cancel() was called."), z);
         } else {
-            aVar = z ? a.f12615b : a.f12616c;
+            aVar = z ? a.f12662b : a.f12663c;
         }
-        if (!f12634f.o(this, obj, aVar)) {
+        if (!f12681f.v(this, obj, aVar)) {
             return false;
         }
         c(this);
@@ -207,31 +207,31 @@ public abstract class h implements V6.a {
 
     @Override // java.util.concurrent.Future
     public final Object get(long j, TimeUnit timeUnit) throws InterruptedException, TimeoutException {
-        g gVar = g.f12629c;
+        g gVar = g.f12676c;
         long nanos = timeUnit.toNanos(j);
         if (Thread.interrupted()) {
             throw new InterruptedException();
         }
-        Object obj = this.f12636a;
+        Object obj = this.f12683a;
         if (obj != null) {
             return e(obj);
         }
         long jNanoTime = nanos > 0 ? System.nanoTime() + nanos : 0L;
         if (nanos >= 1000) {
-            g gVar2 = this.f12638c;
+            g gVar2 = this.f12685c;
             if (gVar2 != gVar) {
                 g gVar3 = new g();
                 while (true) {
-                    D5.h hVar = f12634f;
-                    hVar.F(gVar3, gVar2);
-                    if (hVar.p(this, gVar2, gVar3)) {
+                    p000a.a aVar = f12681f;
+                    aVar.K(gVar3, gVar2);
+                    if (aVar.w(this, gVar2, gVar3)) {
                         do {
                             LockSupport.parkNanos(this, nanos);
                             if (Thread.interrupted()) {
                                 h(gVar3);
                                 throw new InterruptedException();
                             }
-                            Object obj2 = this.f12636a;
+                            Object obj2 = this.f12683a;
                             if (obj2 != null) {
                                 return e(obj2);
                             }
@@ -240,15 +240,15 @@ public abstract class h implements V6.a {
                         h(gVar3);
                         break;
                     }
-                    gVar2 = this.f12638c;
+                    gVar2 = this.f12685c;
                     if (gVar2 == gVar) {
                     }
                 }
             }
-            return e(this.f12636a);
+            return e(this.f12683a);
         }
         while (nanos > 0) {
-            Object obj3 = this.f12636a;
+            Object obj3 = this.f12683a;
             if (obj3 != null) {
                 return e(obj3);
             }
@@ -289,22 +289,22 @@ public abstract class h implements V6.a {
     }
 
     public final void h(g gVar) {
-        gVar.f12630a = null;
+        gVar.f12677a = null;
         while (true) {
-            g gVar2 = this.f12638c;
-            if (gVar2 == g.f12629c) {
+            g gVar2 = this.f12685c;
+            if (gVar2 == g.f12676c) {
                 return;
             }
             g gVar3 = null;
             while (gVar2 != null) {
-                g gVar4 = gVar2.f12631b;
-                if (gVar2.f12630a != null) {
+                g gVar4 = gVar2.f12678b;
+                if (gVar2.f12677a != null) {
                     gVar3 = gVar2;
                 } else if (gVar3 != null) {
-                    gVar3.f12631b = gVar4;
-                    if (gVar3.f12630a == null) {
+                    gVar3.f12678b = gVar4;
+                    if (gVar3.f12677a == null) {
                     }
-                } else if (!f12634f.p(this, gVar2, gVar4)) {
+                } else if (!f12681f.w(this, gVar2, gVar4)) {
                 }
                 gVar2 = gVar4;
             }
@@ -314,7 +314,7 @@ public abstract class h implements V6.a {
 
     public boolean i(Throwable th) {
         th.getClass();
-        if (!f12634f.o(this, null, new c(th))) {
+        if (!f12681f.v(this, null, new c(th))) {
             return false;
         }
         c(this);
@@ -323,12 +323,12 @@ public abstract class h implements V6.a {
 
     @Override // java.util.concurrent.Future
     public final boolean isCancelled() {
-        return this.f12636a instanceof a;
+        return this.f12683a instanceof a;
     }
 
     @Override // java.util.concurrent.Future
     public final boolean isDone() {
-        return this.f12636a != null;
+        return this.f12683a != null;
     }
 
     public final String toString() {
@@ -336,7 +336,7 @@ public abstract class h implements V6.a {
         StringBuilder sb2 = new StringBuilder();
         sb2.append(super.toString());
         sb2.append("[status=");
-        if (this.f12636a instanceof a) {
+        if (this.f12683a instanceof a) {
             sb2.append("CANCELLED");
         } else if (isDone()) {
             b(sb2);
@@ -363,23 +363,23 @@ public abstract class h implements V6.a {
     @Override // java.util.concurrent.Future
     public final Object get() throws InterruptedException {
         Object obj;
-        g gVar = g.f12629c;
+        g gVar = g.f12676c;
         if (!Thread.interrupted()) {
-            Object obj2 = this.f12636a;
+            Object obj2 = this.f12683a;
             if (obj2 != null) {
                 return e(obj2);
             }
-            g gVar2 = this.f12638c;
+            g gVar2 = this.f12685c;
             if (gVar2 != gVar) {
                 g gVar3 = new g();
                 do {
-                    D5.h hVar = f12634f;
-                    hVar.F(gVar3, gVar2);
-                    if (hVar.p(this, gVar2, gVar3)) {
+                    p000a.a aVar = f12681f;
+                    aVar.K(gVar3, gVar2);
+                    if (aVar.w(this, gVar2, gVar3)) {
                         do {
                             LockSupport.park(this);
                             if (!Thread.interrupted()) {
-                                obj = this.f12636a;
+                                obj = this.f12683a;
                             } else {
                                 h(gVar3);
                                 throw new InterruptedException();
@@ -387,10 +387,10 @@ public abstract class h implements V6.a {
                         } while (obj == null);
                         return e(obj);
                     }
-                    gVar2 = this.f12638c;
+                    gVar2 = this.f12685c;
                 } while (gVar2 != gVar);
             }
-            return e(this.f12636a);
+            return e(this.f12683a);
         }
         throw new InterruptedException();
     }

@@ -10,14 +10,14 @@ import android.view.View;
 import android.widget.Adapter;
 import android.widget.GridView;
 import android.widget.ListAdapter;
-import p306v2.Q;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class MaterialCalendarGridView extends GridView {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final boolean f23726a;
+    public final boolean f22957a;
 
     public MaterialCalendarGridView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
@@ -26,8 +26,8 @@ final class MaterialCalendarGridView extends GridView {
             setNextFocusLeftId(com.netease.uuremote.R.id.cancel_button);
             setNextFocusRightId(com.netease.uuremote.R.id.confirm_button);
         }
-        this.f23726a = MaterialDatePicker.y(getContext(), com.netease.uuremote.R.attr.nestedScrollable);
-        Q.n(this, new A2.f(3));
+        this.f22957a = MaterialDatePicker.y(getContext(), com.netease.uuremote.R.attr.nestedScrollable);
+        O.n(this, new A2.f(3));
     }
 
     public final l a() {
@@ -58,29 +58,29 @@ final class MaterialCalendarGridView extends GridView {
     }
 
     @Override // android.widget.GridView, android.widget.AbsListView, android.view.View
-    public final void onFocusChanged(boolean z, int i10, Rect rect) {
+    public final void onFocusChanged(boolean z, int i7, Rect rect) {
         if (!z) {
-            super.onFocusChanged(false, i10, rect);
+            super.onFocusChanged(false, i7, rect);
             return;
         }
-        if (i10 == 33) {
+        if (i7 == 33) {
             setSelection(((l) super.getAdapter()).c());
-        } else if (i10 == 130) {
+        } else if (i7 == 130) {
             setSelection(((l) super.getAdapter()).a());
         } else {
-            super.onFocusChanged(true, i10, rect);
+            super.onFocusChanged(true, i7, rect);
         }
     }
 
     @Override // android.widget.GridView, android.widget.AbsListView, android.view.View, android.view.KeyEvent.Callback
-    public final boolean onKeyDown(int i10, KeyEvent keyEvent) {
-        if (!super.onKeyDown(i10, keyEvent)) {
+    public final boolean onKeyDown(int i7, KeyEvent keyEvent) {
+        if (!super.onKeyDown(i7, keyEvent)) {
             return false;
         }
         if (getSelectedItemPosition() == -1 || getSelectedItemPosition() >= ((l) super.getAdapter()).a()) {
             return true;
         }
-        if (19 != i10) {
+        if (19 != i7) {
             return false;
         }
         setSelection(((l) super.getAdapter()).a());
@@ -88,21 +88,21 @@ final class MaterialCalendarGridView extends GridView {
     }
 
     @Override // android.widget.GridView, android.widget.AbsListView, android.view.View
-    public final void onMeasure(int i10, int i11) {
-        if (!this.f23726a) {
-            super.onMeasure(i10, i11);
+    public final void onMeasure(int i7, int i10) {
+        if (!this.f22957a) {
+            super.onMeasure(i7, i10);
             return;
         }
-        super.onMeasure(i10, View.MeasureSpec.makeMeasureSpec(16777215, Integer.MIN_VALUE));
+        super.onMeasure(i7, View.MeasureSpec.makeMeasureSpec(16777215, Integer.MIN_VALUE));
         getLayoutParams().height = getMeasuredHeight();
     }
 
     @Override // android.widget.GridView, android.widget.AdapterView
-    public final void setSelection(int i10) {
-        if (i10 < ((l) super.getAdapter()).a()) {
+    public final void setSelection(int i7) {
+        if (i7 < ((l) super.getAdapter()).a()) {
             super.setSelection(((l) super.getAdapter()).a());
         } else {
-            super.setSelection(i10);
+            super.setSelection(i7);
         }
     }
 

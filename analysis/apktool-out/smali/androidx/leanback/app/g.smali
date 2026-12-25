@@ -1,6 +1,6 @@
 .class public final Landroidx/leanback/app/g;
-.super LR2/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LR2/b;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -26,7 +26,7 @@
 
     .line 6
     .line 7
-    invoke-direct {p0, p1}, LR2/a;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, LR2/b;-><init>(Ljava/lang/String;)V
 
     .line 8
     .line 9

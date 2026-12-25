@@ -1,26 +1,29 @@
 package A;
 
-import A0.C;
-import B.P;
-import B.X;
-import B.b0;
-import B.h0;
+import Ae.C;
+import B.AbstractC0080e;
+import B.O;
+import B.W;
+import B.a0;
+import B.g0;
+import C9.R0;
 import D.M;
-import D9.D;
+import E9.B;
 import F8.q;
 import G1.w;
 import G1.x;
-import H2.u;
-import H9.C0514d;
-import H9.j0;
+import H2.t;
+import J9.C0558d;
+import J9.C0573m;
+import J9.m0;
 import L.m;
 import L.o;
 import O8.T;
-import O9.G;
-import Oe.k;
+import Q9.G;
+import Qe.k;
+import S1.i;
 import S1.l;
-import U3.i;
-import Ua.C0802c;
+import Wa.C0835c;
 import X.y;
 import android.content.Context;
 import android.graphics.PointF;
@@ -34,18 +37,15 @@ import com.google.android.material.sidesheet.SideSheetBehavior;
 import com.netease.uuremote.R;
 import com.remote.app.ui.fragment.screen.ScreenToolbarFragment;
 import com.remote.app.ui.view.ToolbarFloatingButton;
-import ef.InterfaceC1863h0;
 import java.lang.reflect.Method;
 import java.nio.MappedByteBuffer;
 import java.util.Iterator;
 import java.util.concurrent.ScheduledFuture;
-import p261s2.g;
-import p286u.C2592n;
-import p286u.r;
-import p306v2.C2676x;
-import p357ye.A;
+import p104gf.InterfaceC1946h0;
+import p287u.C2550n;
+import p287u.r;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class d implements Runnable {
 
@@ -55,62 +55,62 @@ public final /* synthetic */ class d implements Runnable {
     /* JADX INFO: renamed from: b, reason: collision with root package name */
     public final /* synthetic */ Object f1046b;
 
-    public /* synthetic */ d(int i10, Object obj) {
-        this.f1045a = i10;
+    public /* synthetic */ d(int i7, Object obj) {
+        this.f1045a = i7;
         this.f1046b = obj;
     }
 
     private final void a() {
-        u uVar = (u) this.f1046b;
-        synchronized (uVar.f6957d) {
+        t tVar = (t) this.f1046b;
+        synchronized (tVar.f7425d) {
             try {
-                if (uVar.f6961h == null) {
+                if (tVar.f7429h == null) {
                     return;
                 }
                 try {
-                    g gVarC = uVar.c();
-                    int i10 = gVarC.f44790e;
-                    if (i10 == 2) {
-                        synchronized (uVar.f6957d) {
+                    p263s2.g gVarC = tVar.c();
+                    int i7 = gVarC.f45086e;
+                    if (i7 == 2) {
+                        synchronized (tVar.f7425d) {
                         }
                     }
-                    if (i10 != 0) {
-                        throw new RuntimeException("fetchFonts result is not OK. (" + i10 + ")");
+                    if (i7 != 0) {
+                        throw new RuntimeException("fetchFonts result is not OK. (" + i7 + ")");
                     }
                     try {
-                        Method method = p251r2.e.f44579b;
+                        Method method = p250r2.e.f44833b;
                         Trace.beginSection("EmojiCompat.FontRequestEmojiCompatConfig.buildTypeface");
-                        p152k8.c cVar = uVar.f6956c;
-                        Context context = uVar.f6954a;
+                        p151k8.c cVar = tVar.f7424c;
+                        Context context = tVar.f7422a;
                         cVar.getClass();
-                        g[] gVarArr = {gVarC};
-                        p179m5.b bVar = p191n2.e.f42215a;
-                        Trace.beginSection(p277t5.a.O("TypefaceCompat.createFromFontInfo"));
+                        p263s2.g[] gVarArr = {gVarC};
+                        Y4.b bVar = p193n2.e.f42437a;
+                        Trace.beginSection(Y4.b.S("TypefaceCompat.createFromFontInfo"));
                         try {
-                            Typeface typefaceR = p191n2.e.f42215a.r(context, gVarArr, 0);
+                            Typeface typefaceU = p193n2.e.f42437a.u(context, gVarArr, 0);
                             Trace.endSection();
-                            MappedByteBuffer mappedByteBufferM0 = p179m5.c.m0(uVar.f6954a, gVarC.f44786a);
-                            if (mappedByteBufferM0 == null || typefaceR == null) {
+                            MappedByteBuffer mappedByteBufferU = Z4.a.u(tVar.f7422a, gVarC.f45082a);
+                            if (mappedByteBufferU == null || typefaceU == null) {
                                 throw new RuntimeException("Unable to open file.");
                             }
                             try {
                                 Trace.beginSection("EmojiCompat.MetadataRepo.create");
-                                i iVar = new i(typefaceR, p179m5.d.E(mappedByteBufferM0));
+                                p171ld.d dVar = new p171ld.d(typefaceU, AbstractC0080e.U(mappedByteBufferU));
                                 Trace.endSection();
                                 Trace.endSection();
-                                synchronized (uVar.f6957d) {
+                                synchronized (tVar.f7425d) {
                                     try {
-                                        p179m5.c cVar2 = uVar.f6961h;
-                                        if (cVar2 != null) {
-                                            cVar2.o0(iVar);
+                                        p279t5.a aVar = tVar.f7429h;
+                                        if (aVar != null) {
+                                            aVar.D(dVar);
                                         }
                                     } catch (Throwable th) {
                                         throw th;
                                     }
                                 }
-                                uVar.b();
+                                tVar.b();
                             } catch (Throwable th2) {
-                                Method method2 = p251r2.e.f44579b;
+                                Method method2 = p250r2.e.f44833b;
                                 Trace.endSection();
                                 throw th2;
                             }
@@ -119,18 +119,18 @@ public final /* synthetic */ class d implements Runnable {
                             throw th3;
                         }
                     } catch (Throwable th4) {
-                        Method method3 = p251r2.e.f44579b;
+                        Method method3 = p250r2.e.f44833b;
                         Trace.endSection();
                         throw th4;
                     }
                 } catch (Throwable th5) {
-                    synchronized (uVar.f6957d) {
+                    synchronized (tVar.f7425d) {
                         try {
-                            p179m5.c cVar3 = uVar.f6961h;
-                            if (cVar3 != null) {
-                                cVar3.n0(th5);
+                            p279t5.a aVar2 = tVar.f7429h;
+                            if (aVar2 != null) {
+                                aVar2.C(th5);
                             }
-                            uVar.b();
+                            tVar.b();
                         } catch (Throwable th6) {
                             throw th6;
                         }
@@ -142,18 +142,19 @@ public final /* synthetic */ class d implements Runnable {
         }
     }
 
-    /* JADX WARN: Code duplicated, block: B:29:0x00c6  */
-    /* JADX WARN: Type inference failed for: r0v39, types: [java.lang.Object, ye.h] */
-    /* JADX WARN: Type inference failed for: r0v51, types: [java.lang.Object, ye.h] */
+    /* JADX WARN: Code duplicated, block: B:29:0x00c7  */
+    /* JADX WARN: Type inference failed for: r0v39, types: [Ae.i, java.lang.Object] */
+    /* JADX WARN: Type inference failed for: r0v51, types: [Ae.i, java.lang.Object] */
     @Override // java.lang.Runnable
     public final void run() {
         View viewFindFocus;
         int[] iArr;
+        int i7 = 4;
         int i10 = 2;
         switch (this.f1045a) {
             case 0:
                 e eVar = (e) this.f1046b;
-                S1.i iVar = eVar.f1053g;
+                i iVar = eVar.f1053g;
                 if (iVar != null) {
                     iVar.b(null);
                     eVar.f1053g = null;
@@ -161,14 +162,14 @@ public final /* synthetic */ class d implements Runnable {
                 }
                 return;
             case 1:
-                P p10 = (P) this.f1046b;
-                synchronized (p10.f1753u) {
+                O o5 = (O) this.f1046b;
+                synchronized (o5.f1799u) {
                     try {
-                        p10.f1755w = null;
-                        X x10 = p10.f1754v;
-                        if (x10 != null) {
-                            p10.f1754v = null;
-                            p10.f(x10);
+                        o5.f1801w = null;
+                        W w4 = o5.f1800v;
+                        if (w4 != null) {
+                            o5.f1800v = null;
+                            o5.f(w4);
                         }
                     } catch (Throwable th) {
                         throw th;
@@ -177,30 +178,30 @@ public final /* synthetic */ class d implements Runnable {
                 }
                 return;
             case 2:
-                ((h0) this.f1046b).n();
+                ((g0) this.f1046b).n();
                 return;
             case 3:
-                ScreenToolbarFragment screenToolbarFragment = (ScreenToolbarFragment) this.f1046b;
-                Ve.e[] eVarArr = ScreenToolbarFragment.f29300n;
-                screenToolbarFragment.m();
+                ((U3.c) ((a0) this.f1046b).f1820b).getClass();
                 return;
             case 4:
-                ((U3.e) ((b0) this.f1046b).f1777b).getClass();
-                return;
-            case 5:
                 ((C.f) this.f1046b).c();
                 return;
+            case 5:
+                ScreenToolbarFragment screenToolbarFragment = (ScreenToolbarFragment) this.f1046b;
+                Xe.e[] eVarArr = ScreenToolbarFragment.f28516n;
+                screenToolbarFragment.l();
+                return;
             case 6:
-                C2592n c2592n = (C2592n) this.f1046b;
-                if (c2592n.f46782c.f46799H == 4) {
-                    c2592n.f46782c.K(false);
+                C2550n c2550n = (C2550n) this.f1046b;
+                if (c2550n.f46939c.f46956H == 4) {
+                    c2550n.f46939c.K(false);
                     return;
                 }
                 return;
             case 7:
-                I4.c cVar = (I4.c) this.f1046b;
-                if (((r) cVar.f7439b).f46799H == 9) {
-                    ((r) cVar.f7439b).C();
+                p182m8.b bVar = (p182m8.b) this.f1046b;
+                if (((r) bVar.f41418b).f46956H == 9) {
+                    ((r) bVar.f41418b).C();
                     return;
                 }
                 return;
@@ -214,20 +215,20 @@ public final /* synthetic */ class d implements Runnable {
                 ((ScheduledFuture) this.f1046b).cancel(true);
                 return;
             case 11:
-                ((S1.i) this.f1046b).b(null);
+                ((i) this.f1046b).b(null);
                 return;
             case 12:
                 x xVar = (x) this.f1046b;
-                p254r8.d dVar = xVar.f6274b;
-                xVar.f6284n = null;
-                H0.e eVar2 = xVar.f6283m;
-                View view = xVar.f6273a;
+                p237q5.d dVar = xVar.f6873b;
+                xVar.f6883n = null;
+                H0.e eVar2 = xVar.f6882m;
+                View view = xVar.f6872a;
                 if (!view.isFocused() && (viewFindFocus = view.getRootView().findFocus()) != null && viewFindFocus.onCheckIsTextEditor()) {
                     eVar2.h();
                     return;
                 }
-                Object[] objArr = eVar2.f6898a;
-                int i11 = eVar2.f6900c;
+                Object[] objArr = eVar2.f7373a;
+                int i11 = eVar2.f7375c;
                 Boolean bool = null;
                 Boolean boolValueOf = null;
                 for (int i12 = 0; i12 < i11; i12++) {
@@ -238,10 +239,10 @@ public final /* synthetic */ class d implements Runnable {
                             bool = Boolean.FALSE;
                         } else {
                             if (iOrdinal != 2 && iOrdinal != 3) {
-                                throw new K4.a();
+                                throw new Ae.g();
                             }
                             if (!k.a(bool, Boolean.FALSE)) {
-                                boolValueOf = Boolean.valueOf(wVar == w.f6270c);
+                                boolValueOf = Boolean.valueOf(wVar == w.f6869c);
                             }
                         }
                     } else {
@@ -251,17 +252,17 @@ public final /* synthetic */ class d implements Runnable {
                 }
                 eVar2.h();
                 if (k.a(bool, Boolean.TRUE)) {
-                    ((InputMethodManager) dVar.f44612b.getValue()).restartInput((View) dVar.f44611a);
+                    ((InputMethodManager) dVar.f43969b.getValue()).restartInput((View) dVar.f43968a);
                 }
                 if (boolValueOf != null) {
                     if (boolValueOf.booleanValue()) {
-                        ((C2676x) ((C) dVar.f44613c).f1061b).f();
+                        ((R0) ((p302v.g) dVar.f43970c).f47627a).b();
                     } else {
-                        ((C2676x) ((C) dVar.f44613c).f1061b).d();
+                        ((R0) ((p302v.g) dVar.f43970c).f47627a).a();
                     }
                 }
                 if (k.a(bool, Boolean.FALSE)) {
-                    ((InputMethodManager) dVar.f44612b.getValue()).restartInput((View) dVar.f44611a);
+                    ((InputMethodManager) dVar.f43969b.getValue()).restartInput((View) dVar.f43968a);
                     return;
                 }
                 return;
@@ -269,26 +270,26 @@ public final /* synthetic */ class d implements Runnable {
                 a();
                 return;
             case 14:
-                j0 j0Var = (j0) this.f1046b;
-                com.remote.app.ui.view.c cVar2 = new com.remote.app.ui.view.c(j0Var.f7277d);
-                cVar2.c(true);
-                cVar2.d(p179m5.e.R(R.string.screen_toast_clipboard_enable), p179m5.e.R(R.string.screen_toast_clipboard_go_to));
-                cVar2.f29467c = new C0514d(cVar2, i10);
-                cVar2.f29468d = new E8.C(18);
-                cVar2.e();
-                q qVar = (q) j0Var.f7278e.q0();
-                qVar.f5961P.e(qVar, q.f5943P0[43], Boolean.TRUE);
+                m0 m0Var = (m0) this.f1046b;
+                com.remote.app.ui.view.c cVar = new com.remote.app.ui.view.c(m0Var.f8474d);
+                cVar.c(true);
+                cVar.d(D5.a.Y(R.string.screen_toast_clipboard_enable), D5.a.Y(R.string.screen_toast_clipboard_go_to));
+                cVar.f28683c = new C0558d(cVar, i10);
+                cVar.f28684d = new C0573m(i7);
+                cVar.e();
+                q qVar = (q) m0Var.f8475e.q0();
+                qVar.f6643P.e(qVar, q.f6625P0[43], Boolean.TRUE);
                 return;
             case 15:
                 ((m) this.f1046b).close();
                 return;
             case 16:
-                L.c cVar3 = (L.c) this.f1046b;
-                cVar3.j = true;
-                cVar3.c();
+                L.c cVar2 = (L.c) this.f1046b;
+                cVar2.j = true;
+                cVar2.c();
                 return;
             case 17:
-                o oVar = (o) ((U3.m) this.f1046b).f13274d;
+                o oVar = (o) ((U3.m) this.f1046b).f13762d;
                 if (oVar != null) {
                     Iterator it = oVar.values().iterator();
                     while (it.hasNext()) {
@@ -298,19 +299,19 @@ public final /* synthetic */ class d implements Runnable {
                 }
                 return;
             case 18:
-                InterfaceC1863h0 interfaceC1863h0 = (InterfaceC1863h0) this.f1046b;
-                if (interfaceC1863h0 != null) {
-                    interfaceC1863h0.d(null);
+                InterfaceC1946h0 interfaceC1946h0 = (InterfaceC1946h0) this.f1046b;
+                if (interfaceC1946h0 != null) {
+                    interfaceC1946h0.d(null);
                     return;
                 }
                 return;
             case 19:
                 M.e eVar3 = (M.e) this.f1046b;
-                eVar3.f9018f = true;
+                eVar3.f9275f = true;
                 eVar3.c();
                 return;
             case 20:
-                o oVar2 = (o) ((p295u8.a) this.f1046b).f46999e;
+                o oVar2 = (o) ((p296u8.a) this.f1046b).f47157e;
                 if (oVar2 != null) {
                     Iterator it2 = oVar2.values().iterator();
                     while (it2.hasNext()) {
@@ -321,65 +322,65 @@ public final /* synthetic */ class d implements Runnable {
                 return;
             case 21:
                 O6.e eVar4 = (O6.e) this.f1046b;
-                eVar4.f10247c = false;
-                SideSheetBehavior sideSheetBehavior = (SideSheetBehavior) eVar4.f10249e;
-                E2.e eVar5 = sideSheetBehavior.f23908i;
+                eVar4.f10325c = false;
+                SideSheetBehavior sideSheetBehavior = (SideSheetBehavior) eVar4.f10327e;
+                E2.e eVar5 = sideSheetBehavior.f23139i;
                 if (eVar5 != null && eVar5.h()) {
-                    eVar4.a(eVar4.f10246b);
+                    eVar4.a(eVar4.f10324b);
                     return;
                 } else {
-                    if (sideSheetBehavior.f23907h == 2) {
-                        sideSheetBehavior.x(eVar4.f10246b);
+                    if (sideSheetBehavior.f23138h == 2) {
+                        sideSheetBehavior.x(eVar4.f10324b);
                         return;
                     }
                     return;
                 }
             case 22:
                 G g10 = (G) this.f1046b;
-                T t10 = g10.f10604a;
-                if (t10.f10364a.isAttachedToWindow()) {
-                    D d9 = g10.f10610g;
-                    if (d9 != null) {
-                        d9.e(Integer.valueOf(g10.f10611h));
+                T t10 = g10.f11761a;
+                if (t10.f10442a.isAttachedToWindow()) {
+                    B b4 = g10.f11767g;
+                    if (b4 != null) {
+                        b4.f(Integer.valueOf(g10.f11768h));
                     }
-                    t10.f10364a.postDelayed(g10.f10612i, 100L);
+                    t10.f10442a.postDelayed(g10.f11769i, 100L);
                     return;
                 }
                 return;
             case 23:
-                ((com.remote.app.ui.view.c) this.f1046b).a();
+                ((M) this.f1046b).f();
                 return;
             case 24:
-                ToolbarFloatingButton toolbarFloatingButton = (ToolbarFloatingButton) this.f1046b;
-                if (toolbarFloatingButton.f29458e == 1) {
-                    toolbarFloatingButton.setAlpha(0.45f);
-                    toolbarFloatingButton.f29458e = 0;
-                    return;
-                }
+                ((com.remote.app.ui.view.c) this.f1046b).a();
                 return;
             case 25:
-                ((M) this.f1046b).f();
+                ToolbarFloatingButton toolbarFloatingButton = (ToolbarFloatingButton) this.f1046b;
+                if (toolbarFloatingButton.f28674e == 1) {
+                    toolbarFloatingButton.setAlpha(0.45f);
+                    toolbarFloatingButton.f28674e = 0;
+                    return;
+                }
                 return;
             case 26:
                 ((com.google.android.material.textfield.b) this.f1046b).s(true);
                 return;
             case 27:
                 com.google.android.material.textfield.d dVar2 = (com.google.android.material.textfield.d) this.f1046b;
-                boolean zIsPopupShowing = dVar2.f24174h.isPopupShowing();
+                boolean zIsPopupShowing = dVar2.f23406h.isPopupShowing();
                 dVar2.s(zIsPopupShowing);
-                dVar2.f24177m = zIsPopupShowing;
+                dVar2.f23409m = zIsPopupShowing;
                 return;
             case 28:
-                U0.c cVar4 = (U0.c) this.f1046b;
-                boolean zE = cVar4.e();
-                AndroidComposeView androidComposeView = cVar4.f13171a;
+                U0.c cVar3 = (U0.c) this.f1046b;
+                boolean zE = cVar3.e();
+                AndroidComposeView androidComposeView = cVar3.f13665a;
                 if (zE) {
                     Trace.beginSection("ContentCapture:changeChecker");
                     try {
                         androidComposeView.r(true);
-                        y yVar = cVar4.f13180l;
-                        int[] iArr2 = yVar.f15111b;
-                        long[] jArr = yVar.f15110a;
+                        y yVar = cVar3.f13674l;
+                        int[] iArr2 = yVar.f15370b;
+                        long[] jArr = yVar.f15369a;
                         int length = jArr.length - 2;
                         if (length >= 0) {
                             int i13 = 0;
@@ -391,9 +392,9 @@ public final /* synthetic */ class d implements Runnable {
                                     while (i15 < i14) {
                                         if ((255 & j) < 128) {
                                             int i16 = iArr2[(i13 << 3) + i15];
-                                            if (!cVar4.d().a(i16)) {
-                                                cVar4.f13174d.add(new U0.d(i16, cVar4.k, U0.e.f13189b, null));
-                                                cVar4.f13178h.m(A.f48718a);
+                                            if (!cVar3.d().a(i16)) {
+                                                cVar3.f13668d.add(new U0.d(i16, cVar3.k, U0.e.f13683b, null));
+                                                cVar3.f13672h.o(C.f1672a);
                                             }
                                         }
                                         j >>= 8;
@@ -414,11 +415,11 @@ public final /* synthetic */ class d implements Runnable {
                         }
                         Trace.beginSection("ContentCapture:sendAppearEvents");
                         try {
-                            cVar4.g(androidComposeView.getSemanticsOwner().a(), cVar4.f13181m);
+                            cVar3.g(androidComposeView.getSemanticsOwner().a(), cVar3.f13675m);
                             Trace.endSection();
-                            cVar4.b(cVar4.d());
-                            cVar4.k();
-                            cVar4.f13182n = false;
+                            cVar3.b(cVar3.d());
+                            cVar3.k();
+                            cVar3.f13676n = false;
                             return;
                         } finally {
                             Trace.endSection();
@@ -430,28 +431,28 @@ public final /* synthetic */ class d implements Runnable {
                 }
                 return;
             default:
-                Va.c cVar5 = (Va.c) this.f1046b;
-                if (cVar5.f14549e == -1 || cVar5.f14550f == null) {
+                Xa.c cVar4 = (Xa.c) this.f1046b;
+                if (cVar4.f15636e == -1 || cVar4.f15637f == null) {
                     return;
                 }
-                if (((Boolean) cVar5.f14548d.invoke()).booleanValue()) {
-                    cVar5.b();
+                if (((Boolean) cVar4.f15635d.invoke()).booleanValue()) {
+                    cVar4.b();
                     return;
                 }
-                cVar5.f14552h = true;
-                Va.d dVar3 = cVar5.f14547c;
-                PointF pointF = cVar5.f14550f;
+                cVar4.f15639h = true;
+                Xa.d dVar3 = cVar4.f15634c;
+                PointF pointF = cVar4.f15637f;
                 k.b(pointF);
                 float f10 = pointF.x;
-                PointF pointF2 = cVar5.f14550f;
+                PointF pointF2 = cVar4.f15637f;
                 k.b(pointF2);
                 float f11 = pointF2.y;
-                PointF pointF3 = cVar5.f14550f;
+                PointF pointF3 = cVar4.f15637f;
                 k.b(pointF3);
                 float f12 = pointF3.x;
-                PointF pointF4 = cVar5.f14550f;
+                PointF pointF4 = cVar4.f15637f;
                 k.b(pointF4);
-                dVar3.a(new C0802c(true, f10, f11, f12, pointF4.y, 0.0f, 0.0f));
+                dVar3.c(new C0835c(true, f10, f11, f12, pointF4.y, 0.0f, 0.0f));
                 return;
         }
     }

@@ -1,0 +1,93 @@
+.class public final LSa/o0;
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+
+# instance fields
+.field public synthetic a:Ljava/lang/Object;
+
+.field public final synthetic b:LSa/s0;
+
+.field public c:I
+
+
+# direct methods
+.method public constructor <init>(LSa/s0;LGe/c;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, LSa/o0;->b:LSa/s0;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, LSa/o0;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    iget p1, p0, LSa/o0;->c:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
+
+    .line 6
+    .line 7
+    or-int/2addr p1, v0
+
+    .line 8
+    iput p1, p0, LSa/o0;->c:I
+
+    .line 9
+    .line 10
+    iget-object p1, p0, LSa/o0;->b:LSa/s0;
+
+    .line 11
+    .line 12
+    const/4 v0, 0x0
+
+    .line 13
+    invoke-static {p1, v0, p0}, LSa/s0;->o(LSa/s0;Lwc/n;LGe/c;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    sget-object v0, LFe/a;->a:LFe/a;
+
+    .line 18
+    .line 19
+    if-ne p1, v0, :cond_0
+
+    .line 20
+    .line 21
+    return-object p1
+
+    .line 22
+    :cond_0
+    new-instance v0, LAe/o;
+
+    .line 23
+    .line 24
+    invoke-direct {v0, p1}, LAe/o;-><init>(Ljava/lang/Object;)V
+
+    .line 25
+    .line 26
+    .line 27
+    return-object v0
+.end method

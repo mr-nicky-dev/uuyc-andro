@@ -1,14 +1,28 @@
 package Ye;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+import java.util.Iterator;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class f {
+public final class f implements h {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final a f16226a;
+    public final h f16235a;
 
-    static {
-        Integer num = Ie.a.f7794a;
-        f16226a = num == null || num.intValue() >= 26 ? new p109h8.h(6) : new io.sentry.hints.i(6);
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final boolean f16236b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final Pe.d f16237c;
+
+    public f(h hVar, boolean z, Pe.d dVar) {
+        this.f16235a = hVar;
+        this.f16236b = z;
+        this.f16237c = dVar;
+    }
+
+    @Override // Ye.h
+    public final Iterator iterator() {
+        return new e(this);
     }
 }

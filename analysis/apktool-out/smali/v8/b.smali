@@ -1,6 +1,6 @@
 .class public final Lv8/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -16,7 +16,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -43,7 +43,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -155,7 +155,7 @@
     return-object v0
 .end method
 
-.method public final b(Ljava/util/Set;LNe/d;)V
+.method public final b(Ljava/util/Set;LPe/d;)V
     .locals 5
 
     .line 1
@@ -163,7 +163,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -184,7 +184,7 @@
 
     .line 13
     .line 14
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -230,7 +230,7 @@
     move-result-object v0
 
     .line 37
-    invoke-static {v0, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 38
     .line 39
@@ -261,20 +261,20 @@
     .line 52
     .line 53
     :goto_0
-    new-instance v0, LM3/J;
+    new-instance v0, LBg/l;
 
     .line 54
     .line 55
-    const/16 v2, 0x17
+    const/16 v2, 0x19
 
     .line 56
     .line 57
-    invoke-direct {v0, v2, p2, p0}, LM3/J;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v2, p2, p0}, LBg/l;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 58
     .line 59
     .line 60
-    iput-object v0, v1, Lcom/platform/permissionhelper/PermissionFragment;->b:LM3/J;
+    iput-object v0, v1, Lcom/platform/permissionhelper/PermissionFragment;->b:LBg/l;
 
     .line 61
     .line 62

@@ -1,36 +1,36 @@
 package androidx.compose.ui.semantics;
 
 import A0.AbstractC0055b;
-import Oe.k;
-import Pe.a;
-import X.C0909t;
+import Ae.e;
+import Qe.k;
+import Re.a;
+import X.C0937t;
 import X.K;
 import X.S;
 import com.huawei.hms.push.constant.RemoteMessageConst;
 import java.util.Iterator;
-import p250r1.F;
-import p347y1.t;
-import p357ye.e;
+import p249r1.F;
+import p348y1.t;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class SemanticsConfiguration implements Iterable, a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final K f18614a;
+    public final K f19154a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public C0909t f18615b;
+    public C0937t f19155b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f18616c;
+    public boolean f19156c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public boolean f18617d;
+    public boolean f19157d;
 
     public SemanticsConfiguration() {
-        long[] jArr = S.f15071a;
-        this.f18614a = new K();
+        long[] jArr = S.f15330a;
+        this.f19154a = new K();
     }
 
     /* JADX WARN: Code duplicated, block: B:14:0x005d A[DONT_INVERT] */
@@ -38,42 +38,42 @@ public final class SemanticsConfiguration implements Iterable, a {
     /* JADX WARN: Code duplicated, block: B:18:0x0062 A[EDGE_INSN: B:18:0x0062->B:16:0x0062 BREAK  A[LOOP:0: B:5:0x0028->B:15:0x005f], SYNTHETIC] */
     public final SemanticsConfiguration a() {
         SemanticsConfiguration semanticsConfiguration = new SemanticsConfiguration();
-        semanticsConfiguration.f18616c = this.f18616c;
-        semanticsConfiguration.f18617d = this.f18617d;
-        K k = semanticsConfiguration.f18614a;
+        semanticsConfiguration.f19156c = this.f19156c;
+        semanticsConfiguration.f19157d = this.f19157d;
+        K k = semanticsConfiguration.f19154a;
         k.getClass();
-        K k10 = this.f18614a;
+        K k10 = this.f19154a;
         k.e(k10, RemoteMessageConst.FROM);
-        Object[] objArr = k10.f15054b;
-        Object[] objArr2 = k10.f15055c;
-        long[] jArr = k10.f15053a;
+        Object[] objArr = k10.f15313b;
+        Object[] objArr2 = k10.f15314c;
+        long[] jArr = k10.f15312a;
         int length = jArr.length - 2;
         if (length >= 0) {
-            int i10 = 0;
+            int i7 = 0;
             while (true) {
-                long j = jArr[i10];
+                long j = jArr[i7];
                 if ((((~j) << 7) & j & (-9187201950435737472L)) == -9187201950435737472L) {
-                    if (i10 != length) {
+                    if (i7 != length) {
                         break;
                         break;
                     }
-                    i10++;
+                    i7++;
                 } else {
-                    int i11 = 8 - ((~(i10 - length)) >>> 31);
-                    for (int i12 = 0; i12 < i11; i12++) {
+                    int i10 = 8 - ((~(i7 - length)) >>> 31);
+                    for (int i11 = 0; i11 < i10; i11++) {
                         if ((255 & j) < 128) {
-                            int i13 = (i10 << 3) + i12;
-                            k.m(objArr[i13], objArr2[i13]);
+                            int i12 = (i7 << 3) + i11;
+                            k.m(objArr[i12], objArr2[i12]);
                         }
                         j >>= 8;
                     }
-                    if (i11 != 8) {
+                    if (i10 != 8) {
                         break;
                     }
-                    if (i10 != length) {
+                    if (i7 != length) {
                         break;
                     }
-                    i10++;
+                    i7++;
                 }
             }
         }
@@ -81,7 +81,7 @@ public final class SemanticsConfiguration implements Iterable, a {
     }
 
     public final Object b(t tVar) {
-        Object objG = this.f18614a.g(tVar);
+        Object objG = this.f19154a.g(tVar);
         if (objG != null) {
             return objG;
         }
@@ -96,68 +96,68 @@ public final class SemanticsConfiguration implements Iterable, a {
             return false;
         }
         SemanticsConfiguration semanticsConfiguration = (SemanticsConfiguration) obj;
-        return k.a(this.f18614a, semanticsConfiguration.f18614a) && this.f18616c == semanticsConfiguration.f18616c && this.f18617d == semanticsConfiguration.f18617d;
+        return k.a(this.f19154a, semanticsConfiguration.f19154a) && this.f19156c == semanticsConfiguration.f19156c && this.f19157d == semanticsConfiguration.f19157d;
     }
 
     public final void f(SemanticsConfiguration semanticsConfiguration) {
-        K k = semanticsConfiguration.f18614a;
-        Object[] objArr = k.f15054b;
-        Object[] objArr2 = k.f15055c;
-        long[] jArr = k.f15053a;
+        K k = semanticsConfiguration.f19154a;
+        Object[] objArr = k.f15313b;
+        Object[] objArr2 = k.f15314c;
+        long[] jArr = k.f15312a;
         int length = jArr.length - 2;
         if (length < 0) {
             return;
         }
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
-            long j = jArr[i10];
+            long j = jArr[i7];
             if ((((~j) << 7) & j & (-9187201950435737472L)) != -9187201950435737472L) {
-                int i11 = 8 - ((~(i10 - length)) >>> 31);
-                for (int i12 = 0; i12 < i11; i12++) {
+                int i10 = 8 - ((~(i7 - length)) >>> 31);
+                for (int i11 = 0; i11 < i10; i11++) {
                     if ((255 & j) < 128) {
-                        int i13 = (i10 << 3) + i12;
-                        Object obj = objArr[i13];
-                        Object obj2 = objArr2[i13];
+                        int i12 = (i7 << 3) + i11;
+                        Object obj = objArr[i12];
+                        Object obj2 = objArr2[i12];
                         t tVar = (t) obj;
-                        K k10 = this.f18614a;
+                        K k10 = this.f19154a;
                         Object objG = k10.g(tVar);
                         k.c(tVar, "null cannot be cast to non-null type androidx.compose.ui.semantics.SemanticsPropertyKey<kotlin.Any?>");
-                        Object objInvoke = tVar.f48370b.invoke(objG, obj2);
+                        Object objInvoke = tVar.f48890b.invoke(objG, obj2);
                         if (objInvoke != null) {
                             k10.m(tVar, objInvoke);
                         }
                     }
                     j >>= 8;
                 }
-                if (i11 != 8) {
+                if (i10 != 8) {
                     return;
                 }
             }
-            if (i10 == length) {
+            if (i7 == length) {
                 return;
             } else {
-                i10++;
+                i7++;
             }
         }
     }
 
     public final void h(t tVar, Object obj) {
-        boolean z = obj instanceof p347y1.a;
-        K k = this.f18614a;
+        boolean z = obj instanceof p348y1.a;
+        K k = this.f19154a;
         if (z && k.c(tVar)) {
             Object objG = k.g(tVar);
             k.c(objG, "null cannot be cast to non-null type androidx.compose.ui.semantics.AccessibilityAction<*>");
-            p347y1.a aVar = (p347y1.a) objG;
-            p347y1.a aVar2 = (p347y1.a) obj;
-            String str = aVar2.f48256a;
+            p348y1.a aVar = (p348y1.a) objG;
+            p348y1.a aVar2 = (p348y1.a) obj;
+            String str = aVar2.f48776a;
             if (str == null) {
-                str = aVar.f48256a;
+                str = aVar.f48776a;
             }
-            e eVar = aVar2.f48257b;
+            e eVar = aVar2.f48777b;
             if (eVar == null) {
-                eVar = aVar.f48257b;
+                eVar = aVar.f48777b;
             }
-            k.m(tVar, new p347y1.a(str, eVar));
+            k.m(tVar, new p348y1.a(str, eVar));
         } else {
             k.m(tVar, obj);
         }
@@ -165,20 +165,20 @@ public final class SemanticsConfiguration implements Iterable, a {
     }
 
     public final int hashCode() {
-        return Boolean.hashCode(this.f18617d) + AbstractC0055b.e(this.f18614a.hashCode() * 31, 31, this.f18616c);
+        return Boolean.hashCode(this.f19157d) + AbstractC0055b.e(this.f19154a.hashCode() * 31, 31, this.f19156c);
     }
 
     @Override // java.lang.Iterable
     public final Iterator iterator() {
-        C0909t c0909t = this.f18615b;
-        if (c0909t == null) {
-            K k = this.f18614a;
+        C0937t c0937t = this.f19155b;
+        if (c0937t == null) {
+            K k = this.f19154a;
             k.getClass();
-            C0909t c0909t2 = new C0909t(k);
-            this.f18615b = c0909t2;
-            c0909t = c0909t2;
+            C0937t c0937t2 = new C0937t(k);
+            this.f19155b = c0937t2;
+            c0937t = c0937t2;
         }
-        return c0909t.a().iterator();
+        return c0937t.a().iterator();
     }
 
     /* JADX WARN: Code duplicated, block: B:21:0x0078 A[DONT_INVERT, PHI: r2
@@ -188,54 +188,54 @@ public final class SemanticsConfiguration implements Iterable, a {
     public final String toString() {
         String str;
         StringBuilder sb2 = new StringBuilder();
-        if (this.f18616c) {
+        if (this.f19156c) {
             sb2.append("mergeDescendants=true");
             str = ", ";
         } else {
             str = "";
         }
-        if (this.f18617d) {
+        if (this.f19157d) {
             sb2.append(str);
             sb2.append("isClearingSemantics=true");
             str = ", ";
         }
-        K k = this.f18614a;
-        Object[] objArr = k.f15054b;
-        Object[] objArr2 = k.f15055c;
-        long[] jArr = k.f15053a;
+        K k = this.f19154a;
+        Object[] objArr = k.f15313b;
+        Object[] objArr2 = k.f15314c;
+        long[] jArr = k.f15312a;
         int length = jArr.length - 2;
         if (length >= 0) {
-            int i10 = 0;
+            int i7 = 0;
             while (true) {
-                long j = jArr[i10];
+                long j = jArr[i7];
                 if ((((~j) << 7) & j & (-9187201950435737472L)) == -9187201950435737472L) {
-                    if (i10 != length) {
+                    if (i7 != length) {
                         break;
                         break;
                     }
-                    i10++;
+                    i7++;
                 } else {
-                    int i11 = 8 - ((~(i10 - length)) >>> 31);
-                    for (int i12 = 0; i12 < i11; i12++) {
+                    int i10 = 8 - ((~(i7 - length)) >>> 31);
+                    for (int i11 = 0; i11 < i10; i11++) {
                         if ((255 & j) < 128) {
-                            int i13 = (i10 << 3) + i12;
-                            Object obj = objArr[i13];
-                            Object obj2 = objArr2[i13];
+                            int i12 = (i7 << 3) + i11;
+                            Object obj = objArr[i12];
+                            Object obj2 = objArr2[i12];
                             sb2.append(str);
-                            sb2.append(((t) obj).f48369a);
+                            sb2.append(((t) obj).f48889a);
                             sb2.append(" : ");
                             sb2.append(obj2);
                             str = ", ";
                         }
                         j >>= 8;
                     }
-                    if (i11 != 8) {
+                    if (i10 != 8) {
                         break;
                     }
-                    if (i10 != length) {
+                    if (i7 != length) {
                         break;
                     }
-                    i10++;
+                    i7++;
                 }
             }
         }

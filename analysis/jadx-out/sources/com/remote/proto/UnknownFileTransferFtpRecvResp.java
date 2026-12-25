@@ -1,9 +1,9 @@
 package com.remote.proto;
 
-import Oe.k;
-import p027bc.C1371q3;
+import Qe.k;
+import p057dc.C1561q3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class UnknownFileTransferFtpRecvResp extends FileTransferFtpRecvResp {
     public UnknownFileTransferFtpRecvResp() {
@@ -11,7 +11,7 @@ public final class UnknownFileTransferFtpRecvResp extends FileTransferFtpRecvRes
     }
 
     @Override // com.remote.proto.FileTransferFtpRecvResp
-    public final void c(C1371q3 c1371q3) {
-        k.e(c1371q3, "fileTransferFtpResponse");
+    public final void c(C1561q3 c1561q3) {
+        k.e(c1561q3, "fileTransferFtpResponse");
     }
 }

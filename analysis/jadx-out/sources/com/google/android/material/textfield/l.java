@@ -6,24 +6,24 @@ import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.EditText;
 import androidx.appcompat.widget.AppCompatTextView;
-import p306v2.C2655b;
+import p305v2.C2628b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class l extends C2655b {
+public final class l extends C2628b {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final TextInputLayout f24198d;
+    public final TextInputLayout f23430d;
 
     public l(TextInputLayout textInputLayout) {
-        this.f24198d = textInputLayout;
+        this.f23430d = textInputLayout;
     }
 
-    @Override // p306v2.C2655b
-    public final void d(View view, p319w2.f fVar) {
-        AccessibilityNodeInfo accessibilityNodeInfo = fVar.f47882a;
-        this.f47608a.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
-        TextInputLayout textInputLayout = this.f24198d;
+    @Override // p305v2.C2628b
+    public final void d(View view, p318w2.f fVar) {
+        AccessibilityNodeInfo accessibilityNodeInfo = fVar.f47996a;
+        this.f47687a.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
+        TextInputLayout textInputLayout = this.f23430d;
         EditText editText = textInputLayout.getEditText();
         CharSequence text = editText != null ? editText.getText() : null;
         CharSequence hint = textInputLayout.getHint();
@@ -33,17 +33,17 @@ public final class l extends C2655b {
         CharSequence counterOverflowDescription = textInputLayout.getCounterOverflowDescription();
         boolean zIsEmpty = TextUtils.isEmpty(text);
         boolean zIsEmpty2 = TextUtils.isEmpty(hint);
-        boolean z = textInputLayout.f24135e1;
+        boolean z = textInputLayout.f23367e1;
         boolean zIsEmpty3 = TextUtils.isEmpty(error);
         boolean z2 = (zIsEmpty3 && TextUtils.isEmpty(counterOverflowDescription)) ? false : true;
         String string = !zIsEmpty2 ? hint.toString() : "";
-        StartCompoundLayout startCompoundLayout = textInputLayout.f24128b;
-        AppCompatTextView appCompatTextView = startCompoundLayout.f24080b;
+        StartCompoundLayout startCompoundLayout = textInputLayout.f23360b;
+        AppCompatTextView appCompatTextView = startCompoundLayout.f23311b;
         if (appCompatTextView.getVisibility() == 0) {
             accessibilityNodeInfo.setLabelFor(appCompatTextView);
             accessibilityNodeInfo.setTraversalAfter(appCompatTextView);
         } else {
-            accessibilityNodeInfo.setTraversalAfter(startCompoundLayout.f24082d);
+            accessibilityNodeInfo.setTraversalAfter(startCompoundLayout.f23313d);
         }
         if (!zIsEmpty) {
             fVar.o(text);
@@ -69,16 +69,16 @@ public final class l extends C2655b {
             }
             accessibilityNodeInfo.setError(error);
         }
-        AppCompatTextView appCompatTextView2 = textInputLayout.j.f13070y;
+        AppCompatTextView appCompatTextView2 = textInputLayout.j.f13570y;
         if (appCompatTextView2 != null) {
             accessibilityNodeInfo.setLabelFor(appCompatTextView2);
         }
-        textInputLayout.f24130c.b().m(fVar);
+        textInputLayout.f23362c.b().m(fVar);
     }
 
-    @Override // p306v2.C2655b
+    @Override // p305v2.C2628b
     public final void e(View view, AccessibilityEvent accessibilityEvent) {
         super.e(view, accessibilityEvent);
-        this.f24198d.f24130c.b().n(accessibilityEvent);
+        this.f23430d.f23362c.b().n(accessibilityEvent);
     }
 }

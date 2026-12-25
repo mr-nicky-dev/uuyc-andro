@@ -1,6 +1,6 @@
 .class public final Lcom/remote/proto/SnapShot;
 .super Lcom/remote/proto/RomMessage;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -25,16 +25,16 @@
 
 
 # virtual methods
-.method public final a(Lbc/U3;)V
+.method public final a(Ldc/U3;)V
     .locals 0
 
     .line 1
-    invoke-super {p0, p1}, Lcom/remote/proto/RomMessage;->a(Lbc/U3;)V
+    invoke-super {p0, p1}, Lcom/remote/proto/RomMessage;->a(Ldc/U3;)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p1, Lbc/U3;->m:Lbc/g6;
+    iget-object p1, p1, Ldc/U3;->m:Ldc/g6;
 
     .line 5
     .line 6
@@ -42,11 +42,11 @@
 
     .line 7
     .line 8
-    iget-object p1, p1, Lbc/g6;->g:LUf/m;
+    iget-object p1, p1, Ldc/g6;->g:LWf/m;
 
     .line 9
     .line 10
-    invoke-virtual {p1}, LUf/m;->r()[B
+    invoke-virtual {p1}, LWf/m;->r()[B
 
     .line 11
     .line 12

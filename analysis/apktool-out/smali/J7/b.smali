@@ -1,6 +1,6 @@
 .class public final LJ7/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -24,7 +24,7 @@
 
 .field public g:J
 
-.field public h:LA0/C;
+.field public h:Lt8/b;
 
 
 # direct methods
@@ -120,19 +120,19 @@
 
     .line 34
     .line 35
-    new-instance v1, LA0/C;
+    new-instance v1, Lt8/b;
 
     .line 36
     .line 37
-    const/4 v2, 0x4
+    const/4 v2, 0x7
 
     .line 38
-    invoke-direct {v1, v2, v0}, LA0/C;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, v0}, Lt8/b;-><init>(ILjava/lang/Object;)V
 
     .line 39
     .line 40
     .line 41
-    iput-object v1, v0, LJ7/b;->h:LA0/C;
+    iput-object v1, v0, LJ7/b;->h:Lt8/b;
 
     .line 42
     .line 43

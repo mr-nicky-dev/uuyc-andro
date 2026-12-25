@@ -4,46 +4,46 @@ import android.content.Context;
 import com.hihonor.push.sdk.internal.HonorPushErrorEnum;
 import java.lang.ref.WeakReference;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class l {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final l f25453e = new l();
+    public static final l f24686e = new l();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public WeakReference<Context> f25454a;
+    public WeakReference<Context> f24687a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public volatile boolean f25455b = false;
+    public volatile boolean f24688b = false;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public volatile boolean f25456c = false;
+    public volatile boolean f24689c = false;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public s f25457d;
+    public s f24690d;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public final /* synthetic */ Runnable f25458a;
+        public final /* synthetic */ Runnable f24691a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public final /* synthetic */ HonorPushCallback f25459b;
+        public final /* synthetic */ HonorPushCallback f24692b;
 
         public a(Runnable runnable, HonorPushCallback honorPushCallback) {
-            this.f25458a = runnable;
-            this.f25459b = honorPushCallback;
+            this.f24691a = runnable;
+            this.f24692b = honorPushCallback;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            if (l.this.f25455b) {
-                this.f25458a.run();
+            if (l.this.f24688b) {
+                this.f24691a.run();
                 return;
             }
-            HonorPushCallback honorPushCallback = this.f25459b;
+            HonorPushCallback honorPushCallback = this.f24692b;
             if (honorPushCallback != null) {
                 HonorPushErrorEnum honorPushErrorEnum = HonorPushErrorEnum.ERROR_NOT_INITIALIZED;
                 honorPushCallback.onFailure(honorPushErrorEnum.getErrorCode(), honorPushErrorEnum.getMessage());
@@ -56,7 +56,7 @@ public class l {
     }
 
     public Context a() {
-        return this.f25454a.get();
+        return this.f24687a.get();
     }
 
     public final void a(Runnable runnable, HonorPushCallback<?> honorPushCallback) {

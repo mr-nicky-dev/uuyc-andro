@@ -17,36 +17,36 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ay {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final a<String, String, String> f32083a;
+    public static final a<String, String, String> f31303a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     static Boolean f930a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final a<String, String, String> f32084b;
+    public static final a<String, String, String> f31304b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final a<String, String, String> f32085c;
+    public static final a<String, String, String> f31305c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final a<String, String, String> f32086d;
+    public static final a<String, String, String> f31306d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final a<String, String, String> f32087e;
+    public static final a<String, String, String> f31307e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static final a<String, String, String> f32088f;
+    public static final a<String, String, String> f31308f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public static final a<String, String, String> f32089g;
+    public static final a<String, String, String> f31309g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public static final a<String, String, String> f32090h;
+    public static final a<String, String, String> f31310h;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static final String[] f932a = {"com.mi.globalbrowser", "com.android.browser"};
@@ -54,47 +54,47 @@ public class ay {
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static String f931a = null;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a<F, S, T> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        F f32091a;
+        F f31311a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        S f32092b;
+        S f31312b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        T f32093c;
+        T f31313c;
 
         private a(F f10, S s10, T t10) {
-            this.f32091a = f10;
-            this.f32092b = s10;
-            this.f32093c = t10;
+            this.f31311a = f10;
+            this.f31312b = s10;
+            this.f31313c = t10;
         }
     }
 
     static {
         String str = "getNotificationSettings";
-        f32083a = new a<>(str, str, str);
+        f31303a = new a<>(str, str, str);
         String str2 = "canSound";
-        f32084b = new a<>("setSound", str2, str2);
+        f31304b = new a<>("setSound", str2, str2);
         String str3 = "canVibrate";
-        f32085c = new a<>("setVibrate", str3, str3);
+        f31305c = new a<>("setVibrate", str3, str3);
         String str4 = "canLights";
-        f32086d = new a<>("setLights", str4, str4);
+        f31306d = new a<>("setLights", str4, str4);
         String str5 = "canShowOnKeyguard";
-        f32087e = new a<>("setShowOnKeyguard", str5, str5);
-        f32088f = new a<>("setFloat", "canFloat", "canShowFloat");
+        f31307e = new a<>("setShowOnKeyguard", str5, str5);
+        f31308f = new a<>("setFloat", "canFloat", "canShowFloat");
         String str6 = "canShowBadge";
-        f32089g = new a<>("setShowBadge", str6, str6);
+        f31309g = new a<>("setShowBadge", str6, str6);
         String str7 = "canShowOngoing";
-        f32090h = new a<>("setShowOngoing", str7, str7);
+        f31310h = new a<>("setShowOngoing", str7, str7);
     }
 
     public static boolean a() {
-        Bundle bundleM845a;
+        Bundle bundleM844a;
         if (f930a == null) {
-            if (Build.VERSION.SDK_INT < 30 || (bundleM845a = g.m845a("com.xiaomi.xmsf", (String) null)) == null || bundleM845a.isEmpty()) {
+            if (Build.VERSION.SDK_INT < 30 || (bundleM844a = g.m844a("com.xiaomi.xmsf", (String) null)) == null || bundleM844a.isEmpty()) {
                 f930a = Boolean.FALSE;
             } else {
                 f930a = Boolean.TRUE;
@@ -166,7 +166,7 @@ public class ay {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static Notification.Action[] m820a(Notification notification) {
+    public static Notification.Action[] m819a(Notification notification) {
         Parcelable[] parcelableArray;
         Notification.Action[] actionArr = notification.actions;
         if (actionArr != null) {
@@ -201,11 +201,11 @@ public class ay {
                 return;
             }
         }
-        com.xiaomi.channel.commonutils.logger.b.m165a("cp map to b fail:" + str);
+        com.xiaomi.channel.commonutils.logger.b.m164a("cp map to b fail:" + str);
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static void m818a(Notification notification, String str) {
+    public static void m817a(Notification notification, String str) {
         try {
             Bundle bundle = notification.extras;
             if (bundle != null) {
@@ -233,27 +233,27 @@ public class ay {
         }
     }
 
-    public static void a(Notification notification, int i10) {
+    public static void a(Notification notification, int i7) {
         try {
             Bundle bundle = notification.extras;
             if (bundle != null) {
-                bundle.putInt("miui.messageCount", i10);
+                bundle.putInt("miui.messageCount", i7);
             }
             Object objA = com.xiaomi.push.bj.a(notification, "extraNotification");
             if (objA != null) {
-                com.xiaomi.push.bj.a(objA, "setMessageCount", Integer.valueOf(i10));
+                com.xiaomi.push.bj.a(objA, "setMessageCount", Integer.valueOf(i7));
             }
         } catch (Exception unused) {
         }
     }
 
-    public static void a(Notification notification, int i10, int i11) {
+    public static void a(Notification notification, int i7, int i10) {
         if (notification != null) {
             if (notification.extras == null) {
                 notification.extras = new Bundle();
             }
-            notification.extras.putInt("is_priority", i10);
-            notification.extras.putInt("mipush_class", i11);
+            notification.extras.putInt("is_priority", i7);
+            notification.extras.putInt("mipush_class", i10);
         }
     }
 
@@ -271,10 +271,10 @@ public class ay {
             } else if (obj instanceof Bundle) {
                 objA = ((Bundle) obj).get(str);
             } else {
-                com.xiaomi.channel.commonutils.logger.b.m165a("not support get value from classType:" + obj);
+                com.xiaomi.channel.commonutils.logger.b.m164a("not support get value from classType:" + obj);
             }
         } catch (Exception e5) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("get value error " + e5);
+            com.xiaomi.channel.commonutils.logger.b.m164a("get value error " + e5);
         }
         return objA == null ? t10 : (T) objA;
     }
@@ -293,8 +293,8 @@ public class ay {
         }
         arrayList.addAll(Arrays.asList(f932a));
         int size = arrayList.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            String str2 = (String) arrayList.get(i10);
+        for (int i7 = 0; i7 < size; i7++) {
+            String str2 = (String) arrayList.get(i7);
             if (!TextUtils.isEmpty(str2)) {
                 Intent intent2 = new Intent(intent);
                 intent2.setPackage(str2);
@@ -305,7 +305,7 @@ public class ay {
                     }
                     continue;
                 } catch (Exception e5) {
-                    com.xiaomi.channel.commonutils.logger.b.m165a("can't match url intent. " + e5);
+                    com.xiaomi.channel.commonutils.logger.b.m164a("can't match url intent. " + e5);
                 }
             }
         }
@@ -316,13 +316,13 @@ public class ay {
         try {
             return Settings.Global.getInt(contentResolver, "user_aggregate", 0);
         } catch (Exception e5) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("get user aggregate failed, " + e5);
+            com.xiaomi.channel.commonutils.logger.b.m164a("get user aggregate failed, " + e5);
             return 0;
         }
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m819a(ContentResolver contentResolver) {
+    public static boolean m818a(ContentResolver contentResolver) {
         int iA = a(contentResolver);
         return iA == 1 || iA == 2;
     }
@@ -341,11 +341,11 @@ public class ay {
             return -1;
         }
         try {
-            Bundle bundleA = a(context, aVar.f32092b, str, str2, (Bundle) null);
-            if (bundleA == null || !bundleA.containsKey(aVar.f32093c)) {
+            Bundle bundleA = a(context, aVar.f31312b, str, str2, (Bundle) null);
+            if (bundleA == null || !bundleA.containsKey(aVar.f31313c)) {
                 return -1;
             }
-            return bundleA.getBoolean(aVar.f32093c) ? 1 : 0;
+            return bundleA.getBoolean(aVar.f31313c) ? 1 : 0;
         } catch (Exception unused) {
             return -1;
         }
@@ -353,7 +353,7 @@ public class ay {
 
     public static Bundle a(Context context, String str, String str2) {
         try {
-            return a(context, f32083a.f32092b, str, str2, (Bundle) null);
+            return a(context, f31303a.f31312b, str, str2, (Bundle) null);
         } catch (Exception unused) {
             return null;
         }
@@ -365,8 +365,8 @@ public class ay {
         }
         try {
             Bundle bundle = new Bundle();
-            bundle.putBoolean(aVar.f32093c, z);
-            a(context, aVar.f32091a, str, str2, bundle);
+            bundle.putBoolean(aVar.f31313c, z);
+            a(context, aVar.f31311a, str, str2, bundle);
             return true;
         } catch (Exception unused) {
             return false;

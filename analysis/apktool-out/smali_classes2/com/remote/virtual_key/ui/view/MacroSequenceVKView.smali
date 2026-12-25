@@ -1,6 +1,6 @@
 .class public final Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;
 .super Lcom/remote/virtual_key/ui/view/VKWidget;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -20,13 +20,13 @@
 
 .field public final J:Ljava/util/ArrayList;
 
-.field public final K:Lkf/d;
+.field public final K:Lmf/d;
 
-.field public L:Lef/z0;
+.field public L:Lgf/z0;
 
-.field public M:LNe/a;
+.field public M:LPe/a;
 
-.field public N:LNe/f;
+.field public N:LPe/f;
 
 .field public final O:Landroid/animation/ValueAnimator;
 
@@ -78,7 +78,7 @@
     const/4 p1, 0x5
 
     .line 17
-    invoke-static {p1}, Lm5/e;->E(I)I
+    invoke-static {p1}, LD5/a;->D(I)I
 
     .line 18
     .line 19
@@ -103,7 +103,7 @@
 
     .line 29
     .line 30
-    invoke-static {}, Lef/D;->f()Lef/B0;
+    invoke-static {}, Lgf/D;->f()Lgf/B0;
 
     .line 31
     .line 32
@@ -111,15 +111,15 @@
     move-result-object v2
 
     .line 34
-    sget-object v3, Lef/O;->a:Lmf/e;
+    sget-object v3, Lgf/O;->a:Lof/e;
 
     .line 35
     .line 36
-    sget-object v3, Lkf/n;->a:Lff/d;
+    sget-object v3, Lmf/n;->a:Lhf/d;
 
     .line 37
     .line 38
-    invoke-static {v2, v3}, LB/e;->B(LCe/g;LCe/i;)LCe/i;
+    invoke-static {v2, v3}, LQf/d;->x(LEe/h;LEe/j;)LEe/j;
 
     .line 39
     .line 40
@@ -127,7 +127,7 @@
     move-result-object v2
 
     .line 42
-    invoke-static {v2}, Lef/D;->c(LCe/i;)Lkf/d;
+    invoke-static {v2}, Lgf/D;->c(LEe/j;)Lmf/d;
 
     .line 43
     .line 44
@@ -135,7 +135,7 @@
     move-result-object v2
 
     .line 46
-    iput-object v2, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->K:Lkf/d;
+    iput-object v2, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->K:Lmf/d;
 
     .line 47
     .line 48
@@ -203,7 +203,7 @@
 
     .line 81
     .line 82
-    invoke-static {v3, v4}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 83
     .line 84
@@ -380,14 +380,14 @@
     .line 174
     .line 175
     .line 176
-    new-instance p2, LQ9/m;
+    new-instance p2, LS9/m;
 
     .line 177
     .line 178
     const/4 v0, 0x4
 
     .line 179
-    invoke-direct {p2, v0, p0}, LQ9/m;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p2, v0, p0}, LS9/m;-><init>(ILjava/lang/Object;)V
 
     .line 180
     .line 181
@@ -567,7 +567,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->L:Lef/z0;
+    iget-object v0, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->L:Lgf/z0;
 
     .line 2
     .line 3
@@ -578,13 +578,13 @@
 
     .line 5
     .line 6
-    invoke-virtual {v0, v1}, Lef/r0;->d(Ljava/util/concurrent/CancellationException;)V
+    invoke-virtual {v0, v1}, Lgf/r0;->d(Ljava/util/concurrent/CancellationException;)V
 
     .line 7
     .line 8
     .line 9
     :cond_0
-    iput-object v1, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->L:Lef/z0;
+    iput-object v1, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->L:Lgf/z0;
 
     .line 10
     .line 11
@@ -636,7 +636,7 @@
 
     .line 13
     .line 14
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 15
     .line 16
@@ -956,7 +956,7 @@
 
     .line 168
     .line 169
-    iget-object p1, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->L:Lef/z0;
+    iget-object p1, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->L:Lgf/z0;
 
     .line 170
     .line 171
@@ -967,13 +967,13 @@
 
     .line 173
     .line 174
-    invoke-virtual {p1, v0}, Lef/r0;->d(Ljava/util/concurrent/CancellationException;)V
+    invoke-virtual {p1, v0}, Lgf/r0;->d(Ljava/util/concurrent/CancellationException;)V
 
     .line 175
     .line 176
     .line 177
     :cond_8
-    iput-object v0, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->L:Lef/z0;
+    iput-object v0, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->L:Lgf/z0;
 
     .line 178
     .line 179
@@ -982,70 +982,71 @@
     .line 180
     .line 181
     .line 182
-    new-instance p1, Lu9/m;
+    new-instance p1, Lu9/l;
 
     .line 183
     .line 184
-    const/4 v3, 0x5
+    const/16 v3, 0x10
 
     .line 185
-    invoke-direct {p1, v3, p0}, Lu9/m;-><init>(ILjava/lang/Object;)V
-
     .line 186
+    invoke-direct {p1, v3, p0}, Lu9/l;-><init>(ILjava/lang/Object;)V
+
     .line 187
     .line 188
-    new-instance v3, Lg9/w;
-
     .line 189
-    .line 190
-    invoke-direct {v3, p0, p1, v0}, Lg9/w;-><init>(Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;Lu9/m;LCe/d;)V
+    new-instance v3, Lh9/w;
 
+    .line 190
     .line 191
+    invoke-direct {v3, p0, p1, v0}, Lh9/w;-><init>(Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;Lu9/l;LEe/e;)V
+
     .line 192
     .line 193
-    iget-object p1, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->K:Lkf/d;
-
     .line 194
-    .line 195
-    invoke-static {p1, v0, v0, v3, v1}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    iget-object p1, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->K:Lmf/d;
 
+    .line 195
     .line 196
+    invoke-static {p1, v0, v0, v3, v1}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
+
     .line 197
     .line 198
+    .line 199
     move-result-object p1
 
-    .line 199
-    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->L:Lef/z0;
-
     .line 200
+    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->L:Lgf/z0;
+
     .line 201
+    .line 202
     iput-boolean v2, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->P:Z
 
-    .line 202
     .line 203
+    .line 204
     :cond_9
     return v2
 
-    .line 204
+    .line 205
     :cond_a
     :goto_0
     invoke-super {p0, p1}, Lcom/remote/virtual_key/ui/view/VKWidget;->onTouchEvent(Landroid/view/MotionEvent;)Z
 
-    .line 205
     .line 206
     .line 207
+    .line 208
     move-result p1
 
-    .line 208
+    .line 209
     return p1
 .end method
 
-.method public final setKeyFireListener(LNe/f;)V
+.method public final setKeyFireListener(LPe/f;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/f;",
+            "LPe/f;",
             ")V"
         }
     .end annotation
@@ -1055,12 +1056,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->N:LNe/f;
+    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->N:LPe/f;
 
     .line 7
     .line 8
@@ -1075,7 +1076,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1100,7 +1101,7 @@
 
     .line 15
     .line 16
-    invoke-static {v0}, Lba/n;->t(Landroid/view/View;)V
+    invoke-static {v0}, Lda/o;->t(Landroid/view/View;)V
 
     .line 17
     .line 18
@@ -1264,12 +1265,12 @@
     return-void
 .end method
 
-.method public final setMacroSequenceLoader(LNe/a;)V
+.method public final setMacroSequenceLoader(LPe/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/a;",
+            "LPe/a;",
             ")V"
         }
     .end annotation
@@ -1279,12 +1280,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->M:LNe/a;
+    iput-object p1, p0, Lcom/remote/virtual_key/ui/view/MacroSequenceVKView;->M:LPe/a;
 
     .line 7
     .line 8

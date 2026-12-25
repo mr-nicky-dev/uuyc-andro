@@ -25,11 +25,11 @@ public final class BridgeInterceptor implements Interceptor {
     private String cookieHeader(List<Cookie> list) {
         StringBuilder sb2 = new StringBuilder();
         int size = list.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            if (i10 > 0) {
+        for (int i7 = 0; i7 < size; i7++) {
+            if (i7 > 0) {
                 sb2.append("; ");
             }
-            Cookie cookie = list.get(i10);
+            Cookie cookie = list.get(i7);
             sb2.append(cookie.name());
             sb2.append('=');
             sb2.append(cookie.value());

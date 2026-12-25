@@ -1,18 +1,19 @@
 package com.remote.app.ui.fragment.screen.toolbar;
 
-import B9.H;
-import D9.C0365h0;
-import D9.C0368i0;
-import D9.C0371j0;
-import D9.C0374k0;
-import D9.F;
-import I7.g;
-import O8.C0665k;
-import Oe.k;
-import Oe.p;
-import Oe.w;
-import Ve.e;
-import X9.Z;
+import Ae.j;
+import D5.a;
+import E9.C0380c0;
+import E9.C0392g0;
+import E9.C0395h0;
+import E9.C0398i0;
+import E9.D;
+import O8.C0651k;
+import Qe.k;
+import Qe.p;
+import Qe.w;
+import U3.f;
+import Xe.e;
+import Z9.Z;
 import android.os.Bundle;
 import android.text.Html;
 import android.text.SpannableString;
@@ -25,75 +26,75 @@ import androidx.appcompat.widget.AppCompatTextView;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import com.netease.uuremote.R;
-import p013ae.c;
-import p025ba.n;
-import p029be.d;
-import p179m5.a;
-import p296u9.t;
-import p357ye.i;
+import io.sentry.hints.i;
+import io.sentry.internal.debugmeta.c;
+import p055da.o;
+import p059de.d;
+import p277t3.t;
+import p309v9.s;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class GamepadManagerFragment extends ToolbarBaseFragment {
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public static final /* synthetic */ e[] f29335m;
-    public t k;
-    public final g j = p223p4.g.i(this, C0368i0.f4589i);
+    public static final /* synthetic */ e[] f28551m;
+    public s k;
+    public final c j = E.e.m(this, C0395h0.f5531i);
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final Object f29336l = a.J(i.f48730c, new C0374k0(0, this, new H(14, this)));
+    public final Object f28552l = f.I(j.f1684c, new C0380c0(1, this, new A9.c(15, this)));
 
     static {
         p pVar = new p(GamepadManagerFragment.class, "binding", "getBinding()Lcom/remote/app/databinding/FragmentGamepadManagerBinding;", 0);
-        w.f11157a.getClass();
-        f29335m = new e[]{pVar};
+        w.f12327a.getClass();
+        f28551m = new e[]{pVar};
     }
 
     @Override // com.remote.provider.BlinkFragment
-    public final void l() {
+    public final void k() {
         int width;
-        super.l();
-        C0665k c0665kW = w();
-        if (r()) {
-            width = p179m5.e.E(16);
+        super.k();
+        C0651k c0651kV = v();
+        if (p()) {
+            width = a.D(16);
         } else {
             View view = getView();
             width = (int) ((view != null ? view.getWidth() : 0) * 0.05f);
         }
-        n.G(c0665kW.f10470c, Integer.valueOf(width), null, Integer.valueOf(width), null, 10);
+        o.G(c0651kV.f10548c, Integer.valueOf(width), null, Integer.valueOf(width), null, 10);
     }
 
-    /* JADX WARN: Type inference failed for: r14v13, types: [java.lang.Object, ye.h] */
+    /* JADX WARN: Type inference failed for: r14v13, types: [Ae.i, java.lang.Object] */
     @Override // com.remote.app.ui.fragment.screen.toolbar.ToolbarBaseFragment, com.remote.provider.BlinkFragment, com.remote.provider.BaseFragment, androidx.fragment.app.Fragment
     public void onViewCreated(View view, Bundle bundle) {
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        p275t3.t tVar = new p275t3.t();
-        d dVar = d.f21882a;
-        tVar.J(new p029be.e(view));
+        t tVar = new t();
+        d dVar = d.f33103a;
+        tVar.J(new p059de.e(view));
         tVar.A(200L);
         setEnterTransition(tVar);
-        ViewGroup viewGroup = w().f10468a;
+        ViewGroup viewGroup = v().f10546a;
         k.d(viewGroup, "getRoot(...)");
-        v(viewGroup);
-        C0665k c0665kW = w();
-        ((AppCompatTextView) w().f10469b.f10298d).setText(R.string.toolbar_peripherals_gamepad);
-        n.r((AppCompatImageView) w().f10469b.f10297c, new C0365h0(this, 0));
-        c0665kW.f10474g.setOnScrollChangeListener(new F(1, c0665kW, this));
-        RecyclerView recyclerView = w().f10473f;
+        t(viewGroup);
+        C0651k c0651kV = v();
+        ((AppCompatTextView) v().f10547b.f10376d).setText(R.string.toolbar_peripherals_gamepad);
+        o.r((AppCompatImageView) v().f10547b.f10375c, new C0392g0(this, 0));
+        c0651kV.f10552g.setOnScrollChangeListener(new D(1, c0651kV, this));
+        RecyclerView recyclerView = v().f10551f;
         getContext();
         recyclerView.setLayoutManager(new LinearLayoutManager(1));
-        RecyclerView recyclerView2 = w().f10473f;
-        t tVar2 = new t();
-        this.k = tVar2;
-        recyclerView2.setAdapter(tVar2);
-        w().f10472e.setText(Html.fromHtml(p179m5.e.R(R.string.gamepad_hint_desc)));
-        int i10 = c.f17403e;
-        TextView textView = w().f10472e;
-        int iO = p179m5.e.O(R.color.text_link);
-        int iO2 = p179m5.e.O(R.color.text_link_pressed);
-        p152k8.c cVar = new p152k8.c(3);
+        RecyclerView recyclerView2 = v().f10551f;
+        s sVar = new s();
+        this.k = sVar;
+        recyclerView2.setAdapter(sVar);
+        v().f10550e.setText(Html.fromHtml(a.Y(R.string.gamepad_hint_desc)));
+        int i7 = p045ce.c.f21863e;
+        TextView textView = v().f10550e;
+        int iV = a.V(R.color.text_link);
+        int iV2 = a.V(R.color.text_link_pressed);
+        i iVar = new i();
         SpannableString spannableStringValueOf = SpannableString.valueOf(textView.getText());
         URLSpan[] uRLSpanArr = (URLSpan[]) spannableStringValueOf.getSpans(0, spannableStringValueOf.length(), URLSpan.class);
         k.b(uRLSpanArr);
@@ -101,19 +102,19 @@ public final class GamepadManagerFragment extends ToolbarBaseFragment {
             for (URLSpan uRLSpan : uRLSpanArr) {
                 String url = uRLSpan.getURL();
                 k.d(url, "getURL(...)");
-                spannableStringValueOf.setSpan(new c(url, iO, cVar), spannableStringValueOf.getSpanStart(uRLSpan), spannableStringValueOf.getSpanEnd(uRLSpan), 33);
+                spannableStringValueOf.setSpan(new p045ce.c(url, iV, iVar), spannableStringValueOf.getSpanStart(uRLSpan), spannableStringValueOf.getSpanEnd(uRLSpan), 33);
                 spannableStringValueOf.removeSpan(uRLSpan);
             }
         }
         textView.setHighlightColor(0);
-        if (!(textView.getMovementMethod() instanceof Td.a)) {
-            textView.setMovementMethod(new Td.a(iO2));
+        if (!(textView.getMovementMethod() instanceof Vd.a)) {
+            textView.setMovementMethod(new Vd.a(iV2));
         }
         textView.setText(spannableStringValueOf);
-        ((Z) this.f29336l.getValue()).f15416G.e(getViewLifecycleOwner(), new C0371j0(0, new C0365h0(this, 1)));
+        ((Z) this.f28552l.getValue()).f16710G.e(getViewLifecycleOwner(), new C0398i0(0, new C0392g0(this, 1)));
     }
 
-    public final C0665k w() {
-        return (C0665k) this.j.z(this, f29335m[0]);
+    public final C0651k v() {
+        return (C0651k) this.j.v(this, f28551m[0]);
     }
 }

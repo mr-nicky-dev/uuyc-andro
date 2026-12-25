@@ -1,28 +1,30 @@
 package com.remote.streamer.controller;
 
-import Af.C0084c;
-import Af.T;
-import Af.e0;
-import Oe.f;
-import Oe.k;
+import Ae.i;
+import Ae.j;
+import Af.g;
+import Cf.C0260c;
+import Cf.T;
+import Cf.e0;
+import Qe.f;
+import Qe.k;
+import Wc.d;
 import java.util.List;
-import p179m5.a;
-import p330wf.b;
-import p330wf.h;
-import p357ye.i;
-import p358yf.g;
+import p012ad.a;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class DecodeCapabilities {
-    private static final p357ye.h[] $childSerializers;
+    private static final i[] $childSerializers;
     private final List<DecodeCapability> H264;
     private final List<DecodeCapability> H265;
     public static final Companion Companion = new Companion(null);
     public static final int $stable = 8;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -37,13 +39,13 @@ public final class DecodeCapabilities {
     }
 
     static {
-        i iVar = i.f48729b;
-        $childSerializers = new p357ye.h[]{a.J(iVar, new X8.a(11)), a.J(iVar, new X8.a(12))};
+        j jVar = j.f1683b;
+        $childSerializers = new i[]{U3.f.I(jVar, new d(29)), U3.f.I(jVar, new a(0))};
     }
 
-    public /* synthetic */ DecodeCapabilities(int i10, List list, List list2, e0 e0Var) {
-        if (3 != (i10 & 3)) {
-            T.g(i10, 3, DecodeCapabilities$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ DecodeCapabilities(int i7, List list, List list2, e0 e0Var) {
+        if (3 != (i7 & 3)) {
+            T.g(i7, 3, DecodeCapabilities$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
         this.H264 = list;
@@ -52,29 +54,29 @@ public final class DecodeCapabilities {
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final /* synthetic */ b _childSerializers$_anonymous_() {
-        return new C0084c(DecodeCapability$$serializer.INSTANCE);
+        return new C0260c(DecodeCapability$$serializer.INSTANCE);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final /* synthetic */ b _childSerializers$_anonymous_$0() {
-        return new C0084c(DecodeCapability$$serializer.INSTANCE);
+        return new C0260c(DecodeCapability$$serializer.INSTANCE);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public static /* synthetic */ DecodeCapabilities copy$default(DecodeCapabilities decodeCapabilities, List list, List list2, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ DecodeCapabilities copy$default(DecodeCapabilities decodeCapabilities, List list, List list2, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             list = decodeCapabilities.H264;
         }
-        if ((i10 & 2) != 0) {
+        if ((i7 & 2) != 0) {
             list2 = decodeCapabilities.H265;
         }
         return decodeCapabilities.copy(list, list2);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(DecodeCapabilities decodeCapabilities, p371zf.b bVar, g gVar) {
-        p357ye.h[] hVarArr = $childSerializers;
-        bVar.D(gVar, 0, (b) hVarArr[0].getValue(), decodeCapabilities.H264);
-        bVar.D(gVar, 1, (b) hVarArr[1].getValue(), decodeCapabilities.H265);
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(DecodeCapabilities decodeCapabilities, Bf.b bVar, g gVar) {
+        i[] iVarArr = $childSerializers;
+        bVar.r(gVar, 0, (b) iVarArr[0].getValue(), decodeCapabilities.H264);
+        bVar.r(gVar, 1, (b) iVarArr[1].getValue(), decodeCapabilities.H265);
     }
 
     public final List<DecodeCapability> component1() {

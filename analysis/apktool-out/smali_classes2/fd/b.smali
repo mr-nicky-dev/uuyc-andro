@@ -1,22 +1,38 @@
-.class public final Lfd/b;
+.class public abstract Lfd/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# virtual methods
-.method public final serializer()Lwf/b;
+# static fields
+.field public static final synthetic a:I
+
+
+# direct methods
+.method static constructor <clinit>()V
     .locals 1
-    .annotation system Ldalvik/annotation/Signature;
-        value = {
-            "()",
-            "Lwf/b;"
-        }
-    .end annotation
 
     .line 1
-    sget-object v0, Lfd/a;->a:Lfd/a;
+    const-string v0, "AppVersionUtil"
 
     .line 2
     .line 3
-    return-object v0
+    sput-object v0, Lte/b;->b:Ljava/lang/String;
+
+    .line 4
+    .line 5
+    const/4 v0, 0x1
+
+    .line 6
+    sput-boolean v0, Lte/b;->c:Z
+
+    .line 7
+    .line 8
+    const/4 v0, 0x3
+
+    .line 9
+    sput v0, Lte/b;->d:I
+
+    .line 10
+    .line 11
+    return-void
 .end method

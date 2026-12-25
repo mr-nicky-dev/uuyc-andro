@@ -1,6 +1,6 @@
 .class public abstract synthetic Lh8/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -470,7 +470,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {p2, p3}, Lde/e;->n(ILF0/q;)J
+    invoke-static {p2, p3}, Lio/sentry/config/a;->e(ILF0/q;)J
 
     .line 5
     .line 6
@@ -579,27 +579,27 @@
     .locals 0
 
     .line 1
-    invoke-static {p0}, Lb5/b;->a(I)J
+    invoke-static {p0}, Lm5/c;->a(I)J
 
     .line 2
     .line 3
     .line 4
-    invoke-static {p1}, Lb5/b;->a(I)J
+    invoke-static {p1}, Lm5/c;->a(I)J
 
     .line 5
     .line 6
     .line 7
-    invoke-static {p2}, Lb5/b;->a(I)J
+    invoke-static {p2}, Lm5/c;->a(I)J
 
     .line 8
     .line 9
     .line 10
-    invoke-static {p3}, Lb5/b;->a(I)J
+    invoke-static {p3}, Lm5/c;->a(I)J
 
     .line 11
     .line 12
     .line 13
-    invoke-static {p4}, Lb5/b;->a(I)J
+    invoke-static {p4}, Lm5/c;->a(I)J
 
     .line 14
     .line 15
@@ -666,7 +666,7 @@
     move-result-object p0
 
     .line 13
-    invoke-static {p0}, Li1/c;->O(Ljava/lang/String;)V
+    invoke-static {p0}, LF/h;->I(Ljava/lang/String;)V
 
     .line 14
     .line 15
@@ -674,7 +674,7 @@
     return-void
 .end method
 
-.method public static m(Ljava/util/HashMap;Ljava/lang/String;LA0/w;Ljava/lang/String;Lio/sentry/S;)V
+.method public static m(Ljava/util/HashMap;Ljava/lang/String;Lt8/a;Ljava/lang/String;Lio/sentry/S;)V
     .locals 0
 
     .line 1
@@ -686,12 +686,12 @@
     move-result-object p0
 
     .line 5
-    invoke-virtual {p2, p3}, LA0/w;->f(Ljava/lang/String;)LA0/w;
+    invoke-virtual {p2, p3}, Lt8/a;->q(Ljava/lang/String;)Lt8/a;
 
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p2, p4, p0}, LA0/w;->m(Lio/sentry/S;Ljava/lang/Object;)LA0/w;
+    invoke-virtual {p2, p4, p0}, Lt8/a;->w(Lio/sentry/S;Ljava/lang/Object;)Lt8/a;
 
     .line 9
     .line 10
@@ -699,7 +699,7 @@
     return-void
 .end method
 
-.method public static n(Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;LA0/w;Ljava/lang/String;Lio/sentry/S;)V
+.method public static n(Ljava/util/concurrent/ConcurrentHashMap;Ljava/lang/String;Lt8/a;Ljava/lang/String;Lio/sentry/S;)V
     .locals 0
 
     .line 1
@@ -711,12 +711,12 @@
     move-result-object p0
 
     .line 5
-    invoke-virtual {p2, p3}, LA0/w;->f(Ljava/lang/String;)LA0/w;
+    invoke-virtual {p2, p3}, Lt8/a;->q(Ljava/lang/String;)Lt8/a;
 
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p2, p4, p0}, LA0/w;->m(Lio/sentry/S;Ljava/lang/Object;)LA0/w;
+    invoke-virtual {p2, p4, p0}, Lt8/a;->w(Lio/sentry/S;Ljava/lang/Object;)Lt8/a;
 
     .line 9
     .line 10

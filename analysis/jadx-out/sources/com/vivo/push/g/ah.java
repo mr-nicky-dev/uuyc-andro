@@ -2,7 +2,7 @@ package com.vivo.push.g;
 
 import com.heytap.msp.push.callback.INotificationPermissionCallback;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ah {
     public static com.vivo.push.s a(com.vivo.push.v vVar) {

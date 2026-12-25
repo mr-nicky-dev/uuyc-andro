@@ -1,6 +1,6 @@
 package com.vivo.push.util;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class VivoPushException extends Exception {
     public static final int REASON_CODE_ACCESS = 10000;
@@ -14,8 +14,8 @@ public class VivoPushException extends Exception {
         return this.mReasonCode;
     }
 
-    public VivoPushException(int i10, String str) {
+    public VivoPushException(int i7, String str) {
         super(str);
-        this.mReasonCode = i10;
+        this.mReasonCode = i7;
     }
 }

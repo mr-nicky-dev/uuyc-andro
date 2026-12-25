@@ -18,7 +18,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractNodesManager {
     protected static final String CALL_TYPE_PAGE_INFO = "page_info";
@@ -31,7 +31,7 @@ public abstract class AbstractNodesManager {
     private boolean mHasWebView;
     protected String mLastThirdNodeMsg = null;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class NodeRect {
         public float left;
         public float top;
@@ -46,8 +46,8 @@ public abstract class AbstractNodesManager {
         if (jSONArray != null) {
             try {
                 if (jSONArray.length() > 0) {
-                    for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                        JSONObject jSONObjectOptJSONObject = jSONArray.optJSONObject(i10);
+                    for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                        JSONObject jSONObjectOptJSONObject = jSONArray.optJSONObject(i7);
                         CommonNode extraNodesInfo = parseExtraNodesInfo(jSONObjectOptJSONObject);
                         extraNodesInfo.setId(jSONObjectOptJSONObject.optString("id"));
                         extraNodesInfo.set$element_content(jSONObjectOptJSONObject.optString(AutoTrackConstants.ELEMENT_CONTENT));
@@ -65,8 +65,8 @@ public abstract class AbstractNodesManager {
                         JSONArray jSONArrayOptJSONArray = jSONObjectOptJSONObject.optJSONArray("subelements");
                         ArrayList arrayList = new ArrayList();
                         if (jSONArrayOptJSONArray != null && jSONArrayOptJSONArray.length() > 0) {
-                            for (int i11 = 0; i11 < jSONArrayOptJSONArray.length(); i11++) {
-                                String strOptString = jSONArrayOptJSONArray.optString(i11);
+                            for (int i10 = 0; i10 < jSONArrayOptJSONArray.length(); i10++) {
+                                String strOptString = jSONArrayOptJSONArray.optString(i10);
                                 if (!TextUtils.isEmpty(strOptString)) {
                                     arrayList.add(strOptString);
                                     if (!map.containsKey(strOptString)) {
@@ -127,9 +127,9 @@ public abstract class AbstractNodesManager {
                 return null;
             }
             ArrayList arrayList2 = new ArrayList();
-            for (int i10 = 0; i10 < jSONArrayOptJSONArray.length(); i10++) {
+            for (int i7 = 0; i7 < jSONArrayOptJSONArray.length(); i7++) {
                 try {
-                    JSONObject jSONObject = jSONArrayOptJSONArray.getJSONObject(i10);
+                    JSONObject jSONObject = jSONArrayOptJSONArray.getJSONObject(i7);
                     if (jSONObject != null) {
                         arrayList2.add(new NodeInfo.AlertInfo(jSONObject.optString("title"), jSONObject.optString("message"), jSONObject.optString("link_text"), jSONObject.optString("link_url")));
                     }

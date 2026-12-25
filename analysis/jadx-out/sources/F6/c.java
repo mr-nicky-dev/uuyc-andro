@@ -7,19 +7,19 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.ViewParent;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final ThreadLocal f5853a = new ThreadLocal();
+    public static final ThreadLocal f6535a = new ThreadLocal();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final ThreadLocal f5854b = new ThreadLocal();
+    public static final ThreadLocal f6536b = new ThreadLocal();
 
     public static void a(ViewGroup viewGroup, View view, Rect rect) {
         rect.set(0, 0, view.getWidth(), view.getHeight());
-        ThreadLocal threadLocal = f5853a;
+        ThreadLocal threadLocal = f6535a;
         Matrix matrix = (Matrix) threadLocal.get();
         if (matrix == null) {
             matrix = new Matrix();
@@ -28,7 +28,7 @@ public abstract class c {
             matrix.reset();
         }
         b(viewGroup, view, matrix);
-        ThreadLocal threadLocal2 = f5854b;
+        ThreadLocal threadLocal2 = f6536b;
         RectF rectF = (RectF) threadLocal2.get();
         if (rectF == null) {
             rectF = new RectF();

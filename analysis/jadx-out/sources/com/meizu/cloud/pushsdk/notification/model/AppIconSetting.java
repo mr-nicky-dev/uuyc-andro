@@ -5,9 +5,9 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.text.TextUtils;
 import com.meizu.cloud.pushinternal.DebugLogger;
+import com.meizu.cloud.pushsdk.handler.e;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class AppIconSetting implements Parcelable {
@@ -21,8 +21,8 @@ public class AppIconSetting implements Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public AppIconSetting[] newArray(int i10) {
-            return new AppIconSetting[i10];
+        public AppIconSetting[] newArray(int i7) {
+            return new AppIconSetting[i7];
         }
     };
     public static final String DEFAULT_LARGE_ICON = "di";
@@ -43,7 +43,7 @@ public class AppIconSetting implements Parcelable {
             try {
                 jSONObject = new JSONObject(str);
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse json string error "), TAG);
+                e.v(e5, new StringBuilder("parse json string error "), TAG);
                 jSONObject = null;
             }
         }
@@ -79,7 +79,7 @@ public class AppIconSetting implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         parcel.writeByte(this.defaultLargeIcon ? (byte) 1 : (byte) 0);
         parcel.writeString(this.largeIconUrl);
     }
@@ -102,7 +102,7 @@ public class AppIconSetting implements Parcelable {
                 }
                 return appIconSetting;
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse json obj error "), TAG);
+                e.v(e5, new StringBuilder("parse json obj error "), TAG);
                 return appIconSetting;
             }
         }

@@ -1,21 +1,21 @@
 .class public final Lo1/C;
 .super LS0/o;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lq1/x;
 
 
 # instance fields
-.field public o:LNe/g;
+.field public o:LPe/g;
 
 
 # virtual methods
-.method public final b(Lo1/S;Lo1/O;J)Lo1/Q;
+.method public final a(Lo1/S;Lo1/O;J)Lo1/Q;
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lo1/C;->o:LNe/g;
+    iget-object v0, p0, Lo1/C;->o:LPe/g;
 
     .line 2
     .line 3
@@ -28,7 +28,7 @@
     .line 6
     .line 7
     .line 8
-    invoke-interface {v0, p1, p2, v1}, LNe/g;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1, p2, v1}, LPe/g;->c(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 9
     .line 10
@@ -60,7 +60,7 @@
     .line 6
     .line 7
     .line 8
-    iget-object v1, p0, Lo1/C;->o:LNe/g;
+    iget-object v1, p0, Lo1/C;->o:LPe/g;
 
     .line 9
     .line 10

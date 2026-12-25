@@ -11,7 +11,7 @@ import javax.net.ssl.SSLPeerUnverifiedException;
 import javax.net.ssl.SSLSocket;
 import javax.net.ssl.SSLSocketFactory;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class TLSSniSocketFactory extends SSLSocketFactory {
     private static final String TAG = "TLSSniSocketFactory";
@@ -37,27 +37,27 @@ public class TLSSniSocketFactory extends SSLSocketFactory {
     }
 
     @Override // javax.net.SocketFactory
-    public Socket createSocket(String str, int i10) throws IOException {
+    public Socket createSocket(String str, int i7) throws IOException {
         return null;
     }
 
     @Override // javax.net.SocketFactory
-    public Socket createSocket(String str, int i10, InetAddress inetAddress, int i11) throws IOException {
+    public Socket createSocket(String str, int i7, InetAddress inetAddress, int i10) throws IOException {
         return null;
     }
 
     @Override // javax.net.SocketFactory
-    public Socket createSocket(InetAddress inetAddress, int i10) throws IOException {
+    public Socket createSocket(InetAddress inetAddress, int i7) throws IOException {
         return null;
     }
 
     @Override // javax.net.SocketFactory
-    public Socket createSocket(InetAddress inetAddress, int i10, InetAddress inetAddress2, int i11) throws IOException {
+    public Socket createSocket(InetAddress inetAddress, int i7, InetAddress inetAddress2, int i10) throws IOException {
         return null;
     }
 
     @Override // javax.net.ssl.SSLSocketFactory
-    public Socket createSocket(Socket socket, String str, int i10, boolean z) throws IOException {
+    public Socket createSocket(Socket socket, String str, int i7, boolean z) throws IOException {
         String requestProperty = this.conn.getRequestProperty("Host");
         if (requestProperty != null) {
             str = requestProperty;
@@ -69,7 +69,7 @@ public class TLSSniSocketFactory extends SSLSocketFactory {
             socket.close();
         }
         SSLCertificateSocketFactory sSLCertificateSocketFactory = (SSLCertificateSocketFactory) SSLCertificateSocketFactory.getDefault(PushConstants.WORK_RECEIVER_EVENT_CORE_ERROR);
-        SSLSocket sSLSocket = (SSLSocket) sSLCertificateSocketFactory.createSocket(inetAddress, i10);
+        SSLSocket sSLSocket = (SSLSocket) sSLCertificateSocketFactory.createSocket(inetAddress, i7);
         sSLSocket.setEnabledProtocols(sSLSocket.getSupportedProtocols());
         UniSdkUtils.d(str2, "Setting SNI hostname");
         sSLCertificateSocketFactory.setHostname(sSLSocket, str);

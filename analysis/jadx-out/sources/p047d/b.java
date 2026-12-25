@@ -1,41 +1,41 @@
 package p047d;
 
-import Ne.a;
-import Oe.l;
+import Pe.a;
+import Qe.l;
 import java.util.UUID;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b extends l implements a {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final b f32343c;
+    public static final b f31563c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final b f32344d;
+    public static final b f31564d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final b f32345e;
+    public static final b f31565e;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f32346b;
+    public final /* synthetic */ int f31566b;
 
     static {
-        int i10 = 0;
-        f32343c = new b(i10, 0);
-        f32344d = new b(i10, 1);
-        f32345e = new b(i10, 2);
+        int i7 = 0;
+        f31563c = new b(i7, 0);
+        f31564d = new b(i7, 1);
+        f31565e = new b(i7, 2);
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ b(int i10, int i11) {
-        super(i10);
-        this.f32346b = i11;
+    public /* synthetic */ b(int i7, int i10) {
+        super(i7);
+        this.f31566b = i10;
     }
 
-    @Override // Ne.a
+    @Override // Pe.a
     public final Object invoke() {
-        switch (this.f32346b) {
+        switch (this.f31566b) {
             case 0:
                 return UUID.randomUUID().toString();
             case 1:

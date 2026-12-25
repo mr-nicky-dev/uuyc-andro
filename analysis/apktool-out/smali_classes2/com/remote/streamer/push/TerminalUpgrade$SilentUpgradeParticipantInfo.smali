@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/push/TerminalUpgrade$SilentUpgradeParticipantInfo;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -20,7 +20,7 @@
     }
 .end annotation
 
-.annotation runtime Lwf/h;
+.annotation runtime Lyf/h;
 .end annotation
 
 
@@ -48,7 +48,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/remote/streamer/push/TerminalUpgrade$SilentUpgradeParticipantInfo$Companion;-><init>(LOe/f;)V
+    invoke-direct {v0, v1}, Lcom/remote/streamer/push/TerminalUpgrade$SilentUpgradeParticipantInfo$Companion;-><init>(LQe/f;)V
 
     .line 5
     .line 6
@@ -70,12 +70,12 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {p0, v2, v0, v1, v2}, Lcom/remote/streamer/push/TerminalUpgrade$SilentUpgradeParticipantInfo;-><init>(Ljava/lang/String;IILOe/f;)V
+    invoke-direct {p0, v2, v0, v1, v2}, Lcom/remote/streamer/push/TerminalUpgrade$SilentUpgradeParticipantInfo;-><init>(Ljava/lang/String;IILQe/f;)V
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(ILjava/lang/String;ILAf/e0;)V
+.method public synthetic constructor <init>(ILjava/lang/String;ILCf/e0;)V
     .locals 0
 
     .line 2
@@ -121,7 +121,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Ljava/lang/String;IILOe/f;)V
+.method public synthetic constructor <init>(Ljava/lang/String;IILQe/f;)V
     .locals 0
 
     and-int/lit8 p4, p3, 0x1
@@ -199,11 +199,11 @@
     return-void
 .end method
 
-.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/TerminalUpgrade$SilentUpgradeParticipantInfo;Lzf/b;Lyf/g;)V
+.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/TerminalUpgrade$SilentUpgradeParticipantInfo;LBf/b;LAf/g;)V
     .locals 3
 
     .line 1
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 2
     .line 3
@@ -228,7 +228,7 @@
     .line 11
     .line 12
     :goto_0
-    sget-object v0, LAf/i0;->a:LAf/i0;
+    sget-object v0, LCf/i0;->a:LCf/i0;
 
     .line 13
     .line 14
@@ -239,13 +239,13 @@
     const/4 v2, 0x0
 
     .line 17
-    invoke-interface {p1, p2, v2, v0, v1}, Lzf/b;->p(Lyf/g;ILwf/b;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, v2, v0, v1}, LBf/b;->A(LAf/g;ILyf/b;Ljava/lang/Object;)V
 
     .line 18
     .line 19
     .line 20
     :cond_1
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 21
     .line 22
@@ -277,7 +277,7 @@
     const/4 v0, 0x1
 
     .line 34
-    invoke-interface {p1, v0, p0, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v0, p0, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 35
     .line 36
@@ -368,7 +368,7 @@
 
     .line 16
     .line 17
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19

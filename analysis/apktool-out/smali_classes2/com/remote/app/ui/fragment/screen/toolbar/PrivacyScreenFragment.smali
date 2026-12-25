@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/fragment/screen/toolbar/PrivacyScreenFragment;
 .super Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -21,37 +21,37 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, LB9/H;
+    new-instance v0, LA9/c;
 
     .line 5
     .line 6
-    const/16 v1, 0x13
+    const/16 v1, 0x14
 
     .line 7
     .line 8
-    invoke-direct {v0, v1, p0}, LB9/H;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LA9/c;-><init>(ILjava/lang/Object;)V
 
     .line 9
     .line 10
     .line 11
-    sget-object v1, Lye/i;->c:Lye/i;
+    sget-object v1, LAe/j;->c:LAe/j;
 
     .line 12
     .line 13
-    new-instance v2, LD9/k0;
+    new-instance v2, LE9/c0;
 
     .line 14
     .line 15
-    const/16 v3, 0x9
+    const/16 v3, 0xa
 
     .line 16
     .line 17
-    invoke-direct {v2, v3, p0, v0}, LD9/k0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, p0, v0}, LE9/c0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 18
     .line 19
     .line 20
-    invoke-static {v1, v2}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v1, v2}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 21
     .line 22
@@ -66,11 +66,11 @@
     return-void
 .end method
 
-.method public static final w(Lcom/remote/app/ui/fragment/screen/toolbar/PrivacyScreenFragment;Landroidx/fragment/app/e0;Lbc/U4;LEe/c;)Ljava/lang/Object;
+.method public static final v(Lcom/remote/app/ui/fragment/screen/toolbar/PrivacyScreenFragment;Landroidx/fragment/app/e0;Ldc/U4;LGe/c;)Ljava/lang/Object;
     .locals 6
 
     .line 1
-    instance-of v0, p3, LD9/R0;
+    instance-of v0, p3, LE9/P0;
 
     .line 2
     .line 3
@@ -81,11 +81,11 @@
     move-object v0, p3
 
     .line 6
-    check-cast v0, LD9/R0;
+    check-cast v0, LE9/P0;
 
     .line 7
     .line 8
-    iget v1, v0, LD9/R0;->e:I
+    iget v1, v0, LE9/P0;->e:I
 
     .line 9
     .line 10
@@ -104,7 +104,7 @@
     sub-int/2addr v1, v2
 
     .line 17
-    iput v1, v0, LD9/R0;->e:I
+    iput v1, v0, LE9/P0;->e:I
 
     .line 18
     .line 19
@@ -112,25 +112,25 @@
 
     .line 20
     :cond_0
-    new-instance v0, LD9/R0;
+    new-instance v0, LE9/P0;
 
     .line 21
     .line 22
-    invoke-direct {v0, p0, p3}, LD9/R0;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/PrivacyScreenFragment;LEe/c;)V
+    invoke-direct {v0, p0, p3}, LE9/P0;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/PrivacyScreenFragment;LGe/c;)V
 
     .line 23
     .line 24
     .line 25
     :goto_0
-    iget-object p3, v0, LD9/R0;->c:Ljava/lang/Object;
+    iget-object p3, v0, LE9/P0;->c:Ljava/lang/Object;
 
     .line 26
     .line 27
-    sget-object v1, LDe/a;->a:LDe/a;
+    sget-object v1, LFe/a;->a:LFe/a;
 
     .line 28
     .line 29
-    iget v2, v0, LD9/R0;->e:I
+    iget v2, v0, LE9/P0;->e:I
 
     .line 30
     .line 31
@@ -145,15 +145,15 @@
 
     .line 35
     .line 36
-    iget-object p2, v0, LD9/R0;->b:Lbc/U4;
+    iget-object p2, v0, LE9/P0;->b:Ldc/U4;
 
     .line 37
     .line 38
-    iget-object p1, v0, LD9/R0;->a:Landroidx/fragment/app/e0;
+    iget-object p1, v0, LE9/P0;->a:Landroidx/fragment/app/e0;
 
     .line 39
     .line 40
-    invoke-static {p3}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p3}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 41
     .line 42
@@ -179,7 +179,7 @@
 
     .line 52
     :cond_2
-    invoke-static {p3}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-static {p3}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 53
     .line 54
@@ -188,12 +188,12 @@
 
     .line 56
     .line 57
-    invoke-direct {p3, p2}, Lcom/remote/proto/PrivacyScreenSetting;-><init>(Lbc/U4;)V
+    invoke-direct {p3, p2}, Lcom/remote/proto/PrivacyScreenSetting;-><init>(Ldc/U4;)V
 
     .line 58
     .line 59
     .line 60
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/PrivacyScreenFragment;->x()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/PrivacyScreenFragment;->x()LZ9/Z;
 
     .line 61
     .line 62
@@ -201,7 +201,7 @@
     move-result-object v2
 
     .line 64
-    invoke-virtual {v2}, LX9/Z;->S()Luc/p;
+    invoke-virtual {v2}, LZ9/Z;->S()Lwc/n;
 
     .line 65
     .line 66
@@ -209,19 +209,19 @@
     move-result-object v2
 
     .line 68
-    iput-object p1, v0, LD9/R0;->a:Landroidx/fragment/app/e0;
+    iput-object p1, v0, LE9/P0;->a:Landroidx/fragment/app/e0;
 
     .line 69
     .line 70
-    iput-object p2, v0, LD9/R0;->b:Lbc/U4;
+    iput-object p2, v0, LE9/P0;->b:Ldc/U4;
 
     .line 71
     .line 72
-    iput v3, v0, LD9/R0;->e:I
+    iput v3, v0, LE9/P0;->e:I
 
     .line 73
     .line 74
-    invoke-virtual {v2, p3, v0}, Luc/p;->A(Lcom/remote/proto/SendRpcRequest;LCe/d;)Ljava/lang/Object;
+    invoke-virtual {v2, p3, v0}, Lwc/n;->A(Lcom/remote/proto/SendRpcRequest;LEe/e;)Ljava/lang/Object;
 
     .line 75
     .line 76
@@ -238,11 +238,11 @@
     .line 81
     :cond_3
     :goto_1
-    check-cast p3, Lrc/v;
+    check-cast p3, Ltc/v;
 
     .line 82
     .line 83
-    instance-of v0, p3, Lrc/w;
+    instance-of v0, p3, Ltc/w;
 
     .line 84
     .line 85
@@ -250,11 +250,11 @@
 
     .line 86
     .line 87
-    check-cast p3, Lrc/w;
+    check-cast p3, Ltc/w;
 
     .line 88
     .line 89
-    iget-object p3, p3, Lrc/w;->a:Ljava/lang/Object;
+    iget-object p3, p3, Ltc/w;->a:Ljava/lang/Object;
 
     .line 90
     .line 91
@@ -266,11 +266,11 @@
 
     .line 94
     .line 95
-    new-instance v0, Lrc/w;
+    new-instance v0, Ltc/w;
 
     .line 96
     .line 97
-    invoke-direct {v0, p3}, Lrc/w;-><init>(Ljava/lang/Object;)V
+    invoke-direct {v0, p3}, Ltc/w;-><init>(Ljava/lang/Object;)V
 
     .line 98
     .line 99
@@ -279,15 +279,15 @@
 
     .line 101
     :cond_4
-    new-instance v0, Lrc/u;
+    new-instance v0, Ltc/u;
 
     .line 102
     .line 103
-    sget-object p3, Lrc/t;->e:Lrc/t;
+    sget-object p3, Ltc/t;->e:Ltc/t;
 
     .line 104
     .line 105
-    invoke-direct {v0, p3}, Lrc/u;-><init>(Lrc/t;)V
+    invoke-direct {v0, p3}, Ltc/u;-><init>(Ltc/t;)V
 
     .line 106
     .line 107
@@ -296,7 +296,7 @@
 
     .line 109
     :cond_5
-    instance-of v0, p3, Lrc/u;
+    instance-of v0, p3, Ltc/u;
 
     .line 110
     .line 111
@@ -304,25 +304,25 @@
 
     .line 112
     .line 113
-    new-instance v0, Lrc/u;
+    new-instance v0, Ltc/u;
 
     .line 114
     .line 115
-    check-cast p3, Lrc/u;
+    check-cast p3, Ltc/u;
 
     .line 116
     .line 117
-    iget-object p3, p3, Lrc/u;->a:Lrc/t;
+    iget-object p3, p3, Ltc/u;->a:Ltc/t;
 
     .line 118
     .line 119
-    invoke-direct {v0, p3}, Lrc/u;-><init>(Lrc/t;)V
+    invoke-direct {v0, p3}, Ltc/u;-><init>(Ltc/t;)V
 
     .line 120
     .line 121
     .line 122
     :goto_2
-    instance-of p3, v0, Lrc/w;
+    instance-of p3, v0, Ltc/w;
 
     .line 123
     .line 124
@@ -330,11 +330,11 @@
 
     .line 125
     .line 126
-    check-cast v0, Lrc/w;
+    check-cast v0, Ltc/w;
 
     .line 127
     .line 128
-    iget-object p3, v0, Lrc/w;->a:Ljava/lang/Object;
+    iget-object p3, v0, Ltc/w;->a:Ljava/lang/Object;
 
     .line 129
     .line 130
@@ -342,7 +342,7 @@
 
     .line 131
     .line 132
-    sget-object v0, Lbc/U4;->f:Lbc/U4;
+    sget-object v0, Ldc/U4;->f:Ldc/U4;
 
     .line 133
     .line 134
@@ -379,7 +379,7 @@
     .line 149
     .line 150
     .line 151
-    invoke-static {p2}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {p2}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 152
     .line 153
@@ -387,7 +387,7 @@
     move-result-object p2
 
     .line 155
-    iput-object p2, p0, Lcom/remote/widget/dialog/MessageConfirmDialog;->w:Ljava/lang/String;
+    iput-object p2, p0, Lcom/remote/widget/dialog/MessageConfirmDialog;->x:Ljava/lang/String;
 
     .line 156
     .line 157
@@ -396,7 +396,7 @@
     .line 158
     .line 159
     .line 160
-    invoke-static {p2}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {p2}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 161
     .line 162
@@ -404,11 +404,11 @@
     move-result-object p2
 
     .line 164
-    iput-object p2, p0, Lcom/remote/widget/dialog/MessageConfirmDialog;->x:Ljava/lang/String;
+    iput-object p2, p0, Lcom/remote/widget/dialog/MessageConfirmDialog;->y:Ljava/lang/String;
 
     .line 165
     .line 166
-    invoke-static {p0, p1, v1}, Lio/sentry/config/a;->r(Landroidx/fragment/app/DialogFragment;Landroidx/fragment/app/e0;Ljava/lang/String;)V
+    invoke-static {p0, p1, v1}, Lm5/f;->G(Landroidx/fragment/app/DialogFragment;Landroidx/fragment/app/e0;Ljava/lang/String;)V
 
     .line 167
     .line 168
@@ -432,7 +432,7 @@
 
     .line 176
     .line 177
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/PrivacyScreenFragment;->x()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/PrivacyScreenFragment;->x()LZ9/Z;
 
     .line 178
     .line 179
@@ -440,7 +440,7 @@
     move-result-object p1
 
     .line 181
-    invoke-virtual {p1}, LX9/Z;->Y()Lic/f;
+    invoke-virtual {p1}, LZ9/Z;->Y()Lkc/f;
 
     .line 182
     .line 183
@@ -448,11 +448,11 @@
     move-result-object p1
 
     .line 185
-    sget-object p3, Lic/a;->T:Lic/a;
+    sget-object p3, Lkc/a;->T:Lkc/a;
 
     .line 186
     .line 187
-    invoke-static {p1, p3}, Lm5/a;->H(Lic/f;Lic/a;)Z
+    invoke-static {p1, p3}, LU3/f;->G(Lkc/f;Lkc/a;)Z
 
     .line 188
     .line 189
@@ -464,7 +464,7 @@
 
     .line 192
     .line 193
-    sget-object p1, Lb9/a;->a:Lie/a;
+    sget-object p1, Lb9/a;->a:Lke/a;
 
     .line 194
     .line 195
@@ -472,7 +472,7 @@
 
     .line 196
     .line 197
-    invoke-virtual {p1, p3, v3}, Lie/a;->a(Ljava/lang/String;Z)Z
+    invoke-virtual {p1, p3, v3}, Lke/a;->a(Ljava/lang/String;Z)Z
 
     .line 198
     .line 199
@@ -491,12 +491,12 @@
     const/4 v0, 0x0
 
     .line 206
-    invoke-virtual {p1, p3, v0}, Lie/a;->c(Ljava/lang/String;Z)V
+    invoke-virtual {p1, p3, v0}, Lke/a;->c(Ljava/lang/String;Z)V
 
     .line 207
     .line 208
     .line 209
-    sget-object p1, Lgc/a;->a:LZf/d;
+    sget-object p1, Lic/a;->a:Lbg/d;
 
     .line 210
     .line 211
@@ -509,13 +509,13 @@
     .line 214
     .line 215
     .line 216
-    invoke-virtual {p1, p3}, LZf/d;->d(Ljava/lang/Object;)V
+    invoke-virtual {p1, p3}, Lbg/d;->d(Ljava/lang/Object;)V
 
     .line 217
     .line 218
     .line 219
     :cond_7
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/PrivacyScreenFragment;->x()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/PrivacyScreenFragment;->x()LZ9/Z;
 
     .line 220
     .line 221
@@ -523,7 +523,7 @@
     move-result-object p0
 
     .line 223
-    invoke-virtual {p0, p2}, LX9/Z;->I0(Lbc/U4;)V
+    invoke-virtual {p0, p2}, LZ9/Z;->I0(Ldc/U4;)V
 
     .line 224
     .line 225
@@ -561,7 +561,7 @@
 
     .line 242
     :cond_8
-    new-instance p0, LK4/a;
+    new-instance p0, LAe/g;
 
     .line 243
     .line 244
@@ -589,7 +589,7 @@
     .line 254
     .line 255
     :goto_3
-    invoke-static {p0}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {p0}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 256
     .line 257
@@ -651,7 +651,7 @@
     .line 284
     .line 285
     .line 286
-    invoke-static {p1, p0}, Lm5/e;->S(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {p1, p0}, LD5/a;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 287
     .line 288
@@ -663,7 +663,7 @@
 
     .line 291
     :cond_c
-    new-instance p0, LK4/a;
+    new-instance p0, LAe/g;
 
     .line 292
     .line 293
@@ -702,7 +702,7 @@
     .line 309
     .line 310
     .line 311
-    invoke-static {p1, p0}, Lm5/e;->S(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {p1, p0}, LD5/a;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 312
     .line 313
@@ -722,25 +722,25 @@
 
     .line 318
     .line 319
-    sget-object p1, LXd/d;->a:LXd/d;
+    sget-object p1, LZd/d;->a:LZd/d;
 
     .line 320
     .line 321
-    sget-object p1, LXd/e;->a:LXd/e;
+    sget-object p1, LZd/e;->a:LZd/e;
 
     .line 322
     .line 323
     const/4 p1, 0x6
 
     .line 324
-    invoke-static {p0, v1, p1}, LXd/h;->j(Ljava/lang/String;LXd/f;I)V
+    invoke-static {p0, v1, p1}, LZd/h;->j(Ljava/lang/String;LZd/f;I)V
 
     .line 325
     .line 326
     .line 327
     :cond_f
     :goto_5
-    sget-object p0, Lye/A;->a:Lye/A;
+    sget-object p0, LAe/C;->a:LAe/C;
 
     .line 328
     .line 329
@@ -748,7 +748,7 @@
 
     .line 330
     :cond_10
-    new-instance p0, LK4/a;
+    new-instance p0, LAe/g;
 
     .line 331
     .line 332
@@ -770,7 +770,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -789,15 +789,15 @@
     .line 12
     .line 13
     .line 14
-    new-instance v0, Lbe/e;
+    new-instance v0, Lde/e;
 
     .line 15
     .line 16
-    sget-object v1, Lbe/d;->a:Lbe/d;
+    sget-object v1, Lde/d;->a:Lde/d;
 
     .line 17
     .line 18
-    invoke-direct {v0, p1}, Lbe/e;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, p1}, Lde/e;-><init>(Landroid/view/View;)V
 
     .line 19
     .line 20
@@ -821,7 +821,7 @@
     .line 30
     .line 31
     .line 32
-    invoke-static {p0}, LZ4/b;->j(Landroidx/fragment/app/Fragment;)La3/C;
+    invoke-static {p0}, LQf/d;->m(Landroidx/fragment/app/Fragment;)La3/B;
 
     .line 33
     .line 34
@@ -845,7 +845,7 @@
 
     .line 43
     .line 44
-    invoke-static {p1, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 45
     .line 46
@@ -861,50 +861,49 @@
     .line 50
     .line 51
     .line 52
-    invoke-virtual {p0, v0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->v(Landroid/view/ViewGroup;)V
+    invoke-virtual {p0, v0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->t(Landroid/view/ViewGroup;)V
 
     .line 53
     .line 54
     .line 55
-    new-instance p1, LC0/k0;
+    new-instance p1, LC0/q0;
 
     .line 56
     .line 57
-    const/16 v1, 0x8
+    const/4 v1, 0x7
 
     .line 58
-    .line 59
-    invoke-direct {p1, v1, p0, p2}, LC0/k0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p1, v1, p0, p2}, LC0/q0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
+    .line 59
     .line 60
     .line 61
-    .line 62
     new-instance p2, LN0/e;
 
+    .line 62
     .line 63
-    .line 64
     const v1, 0x5f3c29dc
 
+    .line 64
     .line 65
     .line 66
-    .line 67
     const/4 v2, 0x1
 
-    .line 68
+    .line 67
     invoke-direct {p2, v1, p1, v2}, LN0/e;-><init>(ILjava/lang/Object;Z)V
 
+    .line 68
     .line 69
     .line 70
-    .line 71
-    invoke-virtual {v0, p2}, Landroidx/compose/ui/platform/ComposeView;->setContent(LNe/f;)V
+    invoke-virtual {v0, p2}, Landroidx/compose/ui/platform/ComposeView;->setContent(LPe/f;)V
 
+    .line 71
     .line 72
     .line 73
-    .line 74
     return-void
 .end method
 
-.method public final x()LX9/Z;
+.method public final x()LZ9/Z;
     .locals 1
 
     .line 1
@@ -912,7 +911,7 @@
 
     .line 2
     .line 3
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -920,7 +919,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LX9/Z;
+    check-cast v0, LZ9/Z;
 
     .line 8
     .line 9

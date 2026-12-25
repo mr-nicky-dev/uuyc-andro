@@ -1,6 +1,6 @@
 .class public final Lcom/netease/nis/quicklogin/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -20,7 +20,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;LDc/a;)V
+.method public constructor <init>(Landroid/content/Context;LFc/a;)V
     .locals 0
 
     .line 1
@@ -33,7 +33,7 @@
 
     .line 5
     .line 6
-    iget-boolean p1, p2, LDc/a;->d:Z
+    iget-boolean p1, p2, LFc/a;->d:Z
 
     .line 7
     .line 8
@@ -41,7 +41,7 @@
 
     .line 9
     .line 10
-    iget-object p1, p2, LDc/a;->e:Ljava/lang/Object;
+    iget-object p1, p2, LFc/a;->e:Ljava/lang/Object;
 
     .line 11
     .line 12
@@ -53,7 +53,7 @@
 
     .line 15
     .line 16
-    iget-object p1, p2, LDc/a;->a:Ljava/lang/String;
+    iget-object p1, p2, LFc/a;->a:Ljava/lang/String;
 
     .line 17
     .line 18
@@ -61,7 +61,7 @@
 
     .line 19
     .line 20
-    iget-object p1, p2, LDc/a;->b:Ljava/lang/String;
+    iget-object p1, p2, LFc/a;->b:Ljava/lang/String;
 
     .line 21
     .line 22
@@ -69,7 +69,7 @@
 
     .line 23
     .line 24
-    iget p1, p2, LDc/a;->c:I
+    iget p1, p2, LFc/a;->c:I
 
     .line 25
     .line 26

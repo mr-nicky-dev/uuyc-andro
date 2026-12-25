@@ -1,16 +1,16 @@
 .class public final Lcom/remote/proto/LaunchApp;
-.super Lt5/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Landroid/support/v4/media/session/f;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final l:Ljava/lang/String;
+.field public final b:Ljava/lang/String;
 
-.field public m:Ljava/lang/String;
+.field public c:Ljava/lang/String;
 
-.field public n:Ljava/lang/String;
+.field public d:Ljava/lang/String;
 
-.field public o:Ljava/lang/String;
+.field public e:Ljava/lang/String;
 
 
 # direct methods
@@ -23,7 +23,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/remote/proto/LaunchApp;->l:Ljava/lang/String;
+    iput-object p1, p0, Lcom/remote/proto/LaunchApp;->b:Ljava/lang/String;
 
     .line 5
     .line 6
@@ -32,11 +32,11 @@
 
 
 # virtual methods
-.method public final q()Lbc/U3;
+.method public final u()Ldc/U3;
     .locals 15
 
     .line 1
-    invoke-super {p0}, Lt5/a;->q()Lbc/U3;
+    invoke-super {p0}, Landroid/support/v4/media/session/f;->u()Ldc/U3;
 
     .line 2
     .line 3
@@ -44,11 +44,11 @@
     move-result-object v0
 
     .line 5
-    new-instance v1, Lbc/M3;
+    new-instance v1, Ldc/M3;
 
     .line 6
     .line 7
-    iget-object v2, p0, Lcom/remote/proto/LaunchApp;->m:Ljava/lang/String;
+    iget-object v2, p0, Lcom/remote/proto/LaunchApp;->c:Ljava/lang/String;
 
     .line 8
     .line 9
@@ -64,7 +64,7 @@
 
     .line 14
     :cond_0
-    iget-object v4, p0, Lcom/remote/proto/LaunchApp;->n:Ljava/lang/String;
+    iget-object v4, p0, Lcom/remote/proto/LaunchApp;->d:Ljava/lang/String;
 
     .line 15
     .line 16
@@ -76,7 +76,7 @@
 
     .line 19
     :cond_1
-    iget-object v5, p0, Lcom/remote/proto/LaunchApp;->o:Ljava/lang/String;
+    iget-object v5, p0, Lcom/remote/proto/LaunchApp;->e:Ljava/lang/String;
 
     .line 20
     .line 21
@@ -92,18 +92,18 @@
 
     .line 25
     .line 26
-    sget-object v7, LUf/m;->d:LUf/m;
+    sget-object v7, LWf/m;->d:LWf/m;
 
     .line 27
     .line 28
     move-object v3, v2
 
     .line 29
-    iget-object v2, p0, Lcom/remote/proto/LaunchApp;->l:Ljava/lang/String;
+    iget-object v2, p0, Lcom/remote/proto/LaunchApp;->b:Ljava/lang/String;
 
     .line 30
     .line 31
-    invoke-direct/range {v1 .. v7}, Lbc/M3;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LUf/m;)V
+    invoke-direct/range {v1 .. v7}, Ldc/M3;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;LWf/m;)V
 
     .line 32
     .line 33
@@ -152,7 +152,7 @@
     const/4 v12, 0x0
 
     .line 50
-    invoke-static/range {v0 .. v14}, Lbc/U3;->c(Lbc/U3;Lbc/U6;Lbc/M3;Lbc/k4;Lbc/s6;Lbc/g6;Lbc/E6;Lbc/c7;Lbc/g7;Lbc/c5;Lbc/I3;Lbc/i6;Lbc/k6;Lbc/O3;I)Lbc/U3;
+    invoke-static/range {v0 .. v14}, Ldc/U3;->c(Ldc/U3;Ldc/U6;Ldc/M3;Ldc/k4;Ldc/s6;Ldc/g6;Ldc/E6;Ldc/c7;Ldc/g7;Ldc/c5;Ldc/I3;Ldc/i6;Ldc/k6;Ldc/O3;I)Ldc/U3;
 
     .line 51
     .line 52

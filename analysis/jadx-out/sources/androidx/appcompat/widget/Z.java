@@ -4,27 +4,27 @@ import android.graphics.drawable.Drawable;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class Z {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final boolean f18023a;
+    public static final boolean f18562a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final Method f18024b;
+    public static final Method f18563b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final Field f18025c;
+    public static final Field f18564c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final Field f18026d;
+    public static final Field f18565d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final Field f18027e;
+    public static final Field f18566e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static final Field f18028f;
+    public static final Field f18567f;
 
     /* JADX WARN: Code duplicated, block: B:25:0x004a  */
     /* JADX WARN: Code duplicated, block: B:26:0x0057  */
@@ -60,60 +60,60 @@ public abstract class Z {
                     field4 = null;
                     z = false;
                     if (z) {
-                        f18024b = method;
-                        f18025c = field;
-                        f18026d = field2;
-                        f18027e = field3;
-                        f18028f = field4;
-                        f18023a = true;
+                        f18563b = method;
+                        f18564c = field;
+                        f18565d = field2;
+                        f18566e = field3;
+                        f18567f = field4;
+                        f18562a = true;
                         return;
                     }
-                    f18024b = null;
-                    f18025c = null;
-                    f18026d = null;
-                    f18027e = null;
-                    f18028f = null;
-                    f18023a = false;
+                    f18563b = null;
+                    f18564c = null;
+                    f18565d = null;
+                    f18566e = null;
+                    f18567f = null;
+                    f18562a = false;
                 } catch (NoSuchFieldException unused4) {
                     field2 = null;
                     field3 = field2;
                     field4 = null;
                     z = false;
                     if (z) {
-                        f18024b = method;
-                        f18025c = field;
-                        f18026d = field2;
-                        f18027e = field3;
-                        f18028f = field4;
-                        f18023a = true;
+                        f18563b = method;
+                        f18564c = field;
+                        f18565d = field2;
+                        f18566e = field3;
+                        f18567f = field4;
+                        f18562a = true;
                         return;
                     }
-                    f18024b = null;
-                    f18025c = null;
-                    f18026d = null;
-                    f18027e = null;
-                    f18028f = null;
-                    f18023a = false;
+                    f18563b = null;
+                    f18564c = null;
+                    f18565d = null;
+                    f18566e = null;
+                    f18567f = null;
+                    f18562a = false;
                 } catch (NoSuchMethodException unused5) {
                     field2 = null;
                     field3 = field2;
                     field4 = null;
                     z = false;
                     if (z) {
-                        f18024b = method;
-                        f18025c = field;
-                        f18026d = field2;
-                        f18027e = field3;
-                        f18028f = field4;
-                        f18023a = true;
+                        f18563b = method;
+                        f18564c = field;
+                        f18565d = field2;
+                        f18566e = field3;
+                        f18567f = field4;
+                        f18562a = true;
                         return;
                     }
-                    f18024b = null;
-                    f18025c = null;
-                    f18026d = null;
-                    f18027e = null;
-                    f18028f = null;
-                    f18023a = false;
+                    f18563b = null;
+                    f18564c = null;
+                    f18565d = null;
+                    f18566e = null;
+                    f18567f = null;
+                    f18562a = false;
                 }
             } catch (ClassNotFoundException unused6) {
                 field = null;
@@ -122,20 +122,20 @@ public abstract class Z {
                 field4 = null;
                 z = false;
                 if (z) {
-                    f18024b = method;
-                    f18025c = field;
-                    f18026d = field2;
-                    f18027e = field3;
-                    f18028f = field4;
-                    f18023a = true;
+                    f18563b = method;
+                    f18564c = field;
+                    f18565d = field2;
+                    f18566e = field3;
+                    f18567f = field4;
+                    f18562a = true;
                     return;
                 }
-                f18024b = null;
-                f18025c = null;
-                f18026d = null;
-                f18027e = null;
-                f18028f = null;
-                f18023a = false;
+                f18563b = null;
+                f18564c = null;
+                f18565d = null;
+                f18566e = null;
+                f18567f = null;
+                f18562a = false;
             } catch (NoSuchFieldException unused7) {
                 field = null;
                 field2 = field;
@@ -143,20 +143,20 @@ public abstract class Z {
                 field4 = null;
                 z = false;
                 if (z) {
-                    f18024b = method;
-                    f18025c = field;
-                    f18026d = field2;
-                    f18027e = field3;
-                    f18028f = field4;
-                    f18023a = true;
+                    f18563b = method;
+                    f18564c = field;
+                    f18565d = field2;
+                    f18566e = field3;
+                    f18567f = field4;
+                    f18562a = true;
                     return;
                 }
-                f18024b = null;
-                f18025c = null;
-                f18026d = null;
-                f18027e = null;
-                f18028f = null;
-                f18023a = false;
+                f18563b = null;
+                f18564c = null;
+                f18565d = null;
+                f18566e = null;
+                f18567f = null;
+                f18562a = false;
             } catch (NoSuchMethodException unused8) {
                 field = null;
                 field2 = field;
@@ -164,20 +164,20 @@ public abstract class Z {
                 field4 = null;
                 z = false;
                 if (z) {
-                    f18024b = method;
-                    f18025c = field;
-                    f18026d = field2;
-                    f18027e = field3;
-                    f18028f = field4;
-                    f18023a = true;
+                    f18563b = method;
+                    f18564c = field;
+                    f18565d = field2;
+                    f18566e = field3;
+                    f18567f = field4;
+                    f18562a = true;
                     return;
                 }
-                f18024b = null;
-                f18025c = null;
-                f18026d = null;
-                f18027e = null;
-                f18028f = null;
-                f18023a = false;
+                f18563b = null;
+                f18564c = null;
+                f18565d = null;
+                f18566e = null;
+                f18567f = null;
+                f18562a = false;
             }
         } catch (ClassNotFoundException unused9) {
             method = null;
@@ -190,19 +190,19 @@ public abstract class Z {
             field = null;
         }
         if (z) {
-            f18024b = method;
-            f18025c = field;
-            f18026d = field2;
-            f18027e = field3;
-            f18028f = field4;
-            f18023a = true;
+            f18563b = method;
+            f18564c = field;
+            f18565d = field2;
+            f18566e = field3;
+            f18567f = field4;
+            f18562a = true;
             return;
         }
-        f18024b = null;
-        f18025c = null;
-        f18026d = null;
-        f18027e = null;
-        f18028f = null;
-        f18023a = false;
+        f18563b = null;
+        f18564c = null;
+        f18565d = null;
+        f18566e = null;
+        f18567f = null;
+        f18562a = false;
     }
 }

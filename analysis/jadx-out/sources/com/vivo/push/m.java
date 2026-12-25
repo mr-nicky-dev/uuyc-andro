@@ -16,56 +16,56 @@ import java.util.List;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class m {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile m f30681a;
+    private static volatile m f29898a;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private Context f30688h;
+    private Context f29905h;
     private String j;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private Boolean f30691m;
+    private Boolean f29908m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private Long f30692n;
+    private Long f29909n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    private boolean f30693o;
+    private boolean f29910o;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    private int f30695q;
+    private int f29912q;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private long f30682b = -1;
+    private long f29899b = -1;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private long f30683c = -1;
+    private long f29900c = -1;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private long f30684d = -1;
+    private long f29901d = -1;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private long f30685e = -1;
+    private long f29902e = -1;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private long f30686f = -1;
+    private long f29903f = -1;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private long f30687g = -1;
+    private long f29904g = -1;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private boolean f30689i = true;
+    private boolean f29906i = true;
     private SparseArray<a> k = new SparseArray<>();
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private int f30690l = 0;
+    private int f29907l = 0;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private IPushClientFactory f30694p = new l();
+    private IPushClientFactory f29911p = new l();
 
     private m() {
     }
@@ -90,19 +90,19 @@ public final class m {
     }
 
     private boolean l() {
-        if (this.f30691m == null) {
-            this.f30691m = Boolean.valueOf(k() >= 1230 && ag.d(this.f30688h));
+        if (this.f29908m == null) {
+            this.f29908m = Boolean.valueOf(k() >= 1230 && ag.d(this.f29905h));
         }
-        return this.f30691m.booleanValue();
+        return this.f29908m.booleanValue();
     }
 
     public final boolean d() {
-        if (this.f30688h == null) {
+        if (this.f29905h == null) {
             com.vivo.push.util.t.d("PushClientManager", "support:context is null");
             return false;
         }
         Boolean boolValueOf = Boolean.valueOf(l());
-        this.f30691m = boolValueOf;
+        this.f29908m = boolValueOf;
         return boolValueOf.booleanValue();
     }
 
@@ -112,15 +112,15 @@ public final class m {
     }
 
     public final boolean f() {
-        return this.f30693o;
+        return this.f29910o;
     }
 
     public final boolean g() {
-        return this.f30689i;
+        return this.f29906i;
     }
 
     public final Context h() {
-        return this.f30688h;
+        return this.f29905h;
     }
 
     public final String i() {
@@ -128,33 +128,33 @@ public final class m {
     }
 
     public final int j() {
-        return this.f30695q;
+        return this.f29912q;
     }
 
     public final long k() {
-        Context context = this.f30688h;
+        Context context = this.f29905h;
         if (context == null) {
             return -1L;
         }
-        if (this.f30692n == null) {
-            this.f30692n = Long.valueOf(ag.a(context));
+        if (this.f29909n == null) {
+            this.f29909n = Long.valueOf(ag.a(context));
         }
-        return this.f30692n.longValue();
+        return this.f29909n.longValue();
     }
 
     public static synchronized m a() {
         try {
-            if (f30681a == null) {
-                f30681a = new m();
+            if (f29898a == null) {
+                f29898a = new m();
             }
         } catch (Throwable th) {
             throw th;
         }
-        return f30681a;
+        return f29898a;
     }
 
     public final void b() throws VivoPushException {
-        Context context = this.f30688h;
+        Context context = this.f29905h;
         if (context != null) {
             ag.b(context);
         }
@@ -188,51 +188,51 @@ public final class m {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private IPushActionListener f30696a;
+        private IPushActionListener f29913a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private com.vivo.push.b.c f30697b;
+        private com.vivo.push.b.c f29914b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private IPushActionListener f30698c;
+        private IPushActionListener f29915c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private Runnable f30699d;
+        private Runnable f29916d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private Object[] f30700e;
+        private Object[] f29917e;
 
         public a(com.vivo.push.b.c cVar, IPushActionListener iPushActionListener) {
-            this.f30697b = cVar;
-            this.f30696a = iPushActionListener;
+            this.f29914b = cVar;
+            this.f29913a = iPushActionListener;
         }
 
-        public final void a(int i10, Object... objArr) {
-            this.f30700e = objArr;
-            IPushActionListener iPushActionListener = this.f30698c;
+        public final void a(int i7, Object... objArr) {
+            this.f29917e = objArr;
+            IPushActionListener iPushActionListener = this.f29915c;
             if (iPushActionListener != null) {
-                iPushActionListener.onStateChanged(i10);
+                iPushActionListener.onStateChanged(i7);
             }
-            IPushActionListener iPushActionListener2 = this.f30696a;
+            IPushActionListener iPushActionListener2 = this.f29913a;
             if (iPushActionListener2 != null) {
-                iPushActionListener2.onStateChanged(i10);
+                iPushActionListener2.onStateChanged(i7);
             }
         }
 
         public final Object[] b() {
-            return this.f30700e;
+            return this.f29917e;
         }
 
         public final void a(Runnable runnable) {
-            this.f30699d = runnable;
+            this.f29916d = runnable;
         }
 
         public final void a() {
-            Runnable runnable = this.f30699d;
+            Runnable runnable = this.f29916d;
             if (runnable == null) {
                 com.vivo.push.util.t.a("PushClientManager", "task is null");
             } else {
@@ -241,15 +241,15 @@ public final class m {
         }
 
         public final void a(IPushActionListener iPushActionListener) {
-            this.f30698c = iPushActionListener;
+            this.f29915c = iPushActionListener;
         }
     }
 
     public final synchronized void a(Context context) {
-        if (this.f30688h == null) {
-            this.f30688h = ContextDelegate.getContext(context);
-            this.f30693o = com.vivo.push.util.z.c(context, context.getPackageName());
-            ac.c().a(this.f30688h);
+        if (this.f29905h == null) {
+            this.f29905h = ContextDelegate.getContext(context);
+            this.f29910o = com.vivo.push.util.z.c(context, context.getPackageName());
+            ac.c().a(this.f29905h);
             a(new com.vivo.push.b.g());
             this.j = com.vivo.push.restructure.a.a().e().i();
         }
@@ -295,7 +295,7 @@ public final class m {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void c(String str) {
-        t.a(new RunnableC1619r(this, str));
+        t.a(new RunnableC1411r(this, str));
     }
 
     public final void b(IPushActionListener iPushActionListener, String str, String str2) {
@@ -303,7 +303,7 @@ public final class m {
     }
 
     public final void b(String str, String str2, String str3, IPushActionListener iPushActionListener) {
-        if (this.f30688h == null) {
+        if (this.f29905h == null) {
             if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(102);
                 return;
@@ -331,14 +331,14 @@ public final class m {
             }
             return;
         }
-        if (!a(this.f30685e)) {
+        if (!a(this.f29902e)) {
             if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(1002);
                 return;
             }
             return;
         }
-        if (this.f30693o) {
+        if (this.f29910o) {
             if (!l()) {
                 if (iPushActionListener != null) {
                     iPushActionListener.onStateChanged(101);
@@ -355,11 +355,11 @@ public final class m {
         }
         ArrayList arrayList = new ArrayList();
         arrayList.add(str);
-        com.vivo.push.b.a aVar = new com.vivo.push.b.a(false, this.f30688h.getPackageName(), arrayList);
+        com.vivo.push.b.a aVar = new com.vivo.push.b.a(false, this.f29905h.getPackageName(), arrayList);
         aVar.b(100);
         aVar.c(str2);
         aVar.d(str3);
-        this.f30685e = SystemClock.elapsedRealtime();
+        this.f29902e = SystemClock.elapsedRealtime();
         String strA = a(new a(aVar, iPushActionListener));
         aVar.b(strA);
         a(aVar);
@@ -367,11 +367,11 @@ public final class m {
     }
 
     public final void a(boolean z) {
-        this.f30689i = z;
+        this.f29906i = z;
     }
 
     public final void a(IPushActionListener iPushActionListener, String str, String str2) {
-        if (this.f30688h == null) {
+        if (this.f29905h == null) {
             if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(102);
                 return;
@@ -386,23 +386,23 @@ public final class m {
             return;
         }
         com.vivo.push.restructure.a.a().h().b();
-        if (!a(this.f30682b)) {
+        if (!a(this.f29899b)) {
             if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(1002);
                 return;
             }
             return;
         }
-        this.f30682b = SystemClock.elapsedRealtime();
-        String packageName = this.f30688h.getPackageName();
+        this.f29899b = SystemClock.elapsedRealtime();
+        String packageName = this.f29905h.getPackageName();
         a aVarA = null;
-        if (this.f30688h != null) {
+        if (this.f29905h != null) {
             com.vivo.push.b.b bVar = new com.vivo.push.b.b(true, packageName);
             bVar.e();
             bVar.c(str);
             bVar.d(str2);
             bVar.b(100);
-            if (!this.f30693o || l()) {
+            if (!this.f29910o || l()) {
                 aVarA = a(bVar, iPushActionListener);
             } else if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(101);
@@ -421,9 +421,9 @@ public final class m {
     public synchronized a b(String str) {
         if (str != null) {
             try {
-                int i10 = Integer.parseInt(str);
-                a aVar = this.k.get(i10);
-                this.k.delete(i10);
+                int i7 = Integer.parseInt(str);
+                a aVar = this.k.get(i7);
+                this.k.delete(i7);
                 return aVar;
             } catch (Exception unused) {
             }
@@ -440,21 +440,21 @@ public final class m {
     }
 
     public final void b(ArrayList<String> arrayList, String str, String str2, IPushActionListener iPushActionListener) {
-        if (this.f30688h == null) {
+        if (this.f29905h == null) {
             if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(102);
                 return;
             }
             return;
         }
-        if (!a(this.f30687g)) {
+        if (!a(this.f29904g)) {
             if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(1002);
                 return;
             }
             return;
         }
-        this.f30687g = SystemClock.elapsedRealtime();
+        this.f29904g = SystemClock.elapsedRealtime();
         if (arrayList.size() < 0) {
             if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(20002);
@@ -472,7 +472,7 @@ public final class m {
                 return;
             }
         }
-        if (this.f30693o) {
+        if (this.f29910o) {
             if (!l()) {
                 if (iPushActionListener != null) {
                     iPushActionListener.onStateChanged(101);
@@ -487,7 +487,7 @@ public final class m {
                 return;
             }
         }
-        com.vivo.push.b.z zVar = new com.vivo.push.b.z(false, this.f30688h.getPackageName(), arrayList);
+        com.vivo.push.b.z zVar = new com.vivo.push.b.z(false, this.f29905h.getPackageName(), arrayList);
         zVar.b(500);
         zVar.c(str);
         zVar.d(str2);
@@ -497,8 +497,8 @@ public final class m {
         c(strA);
     }
 
-    private void a(IPushActionListener iPushActionListener, String str, String str2, int i10) {
-        if (this.f30688h == null) {
+    private void a(IPushActionListener iPushActionListener, String str, String str2, int i7) {
+        if (this.f29905h == null) {
             if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(102);
             }
@@ -507,9 +507,9 @@ public final class m {
                 iPushActionListener.onStateChanged(10001);
             }
         } else {
-            if (a(this.f30683c)) {
-                this.f30683c = SystemClock.elapsedRealtime();
-                a aVarA = a(iPushActionListener, this.f30688h.getPackageName(), str, str2, i10);
+            if (a(this.f29900c)) {
+                this.f29900c = SystemClock.elapsedRealtime();
+                a aVarA = a(iPushActionListener, this.f29905h.getPackageName(), str, str2, i7);
                 if (aVarA == null) {
                     return;
                 }
@@ -523,8 +523,8 @@ public final class m {
         }
     }
 
-    private a a(IPushActionListener iPushActionListener, String str, String str2, String str3, int i10) {
-        if (this.f30688h == null) {
+    private a a(IPushActionListener iPushActionListener, String str, String str2, String str3, int i7) {
+        if (this.f29905h == null) {
             if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(102);
             }
@@ -533,12 +533,12 @@ public final class m {
         com.vivo.push.b.b bVar = new com.vivo.push.b.b(false, str);
         bVar.c(str2);
         bVar.d(str3);
-        if (i10 > 0) {
-            bVar.a(i10);
+        if (i7 > 0) {
+            bVar.a(i7);
         }
         bVar.e();
         bVar.b(100);
-        if (this.f30693o) {
+        if (this.f29910o) {
             if (!l()) {
                 if (iPushActionListener != null) {
                     iPushActionListener.onStateChanged(101);
@@ -551,23 +551,23 @@ public final class m {
             aVar.a(new q(this, bVar, strA));
             return aVar;
         }
-        if (bVar.a(this.f30688h) == 2) {
+        if (bVar.a(this.f29905h) == 2) {
             return a(bVar, iPushActionListener);
         }
         return a(bVar, iPushActionListener);
     }
 
-    public final void a(String str, int i10, Object... objArr) {
+    public final void a(String str, int i7, Object... objArr) {
         a aVarB = b(str);
         if (aVarB != null) {
-            aVarB.a(i10, objArr);
+            aVarB.a(i7, objArr);
         } else {
             com.vivo.push.util.t.d("PushClientManager", "notifyApp token is null");
         }
     }
 
     public final void a(String str, String str2, String str3, IPushActionListener iPushActionListener) {
-        if (this.f30688h == null) {
+        if (this.f29905h == null) {
             if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(102);
                 return;
@@ -595,7 +595,7 @@ public final class m {
                     return;
                 }
                 return;
-            } else if (this.f30693o) {
+            } else if (this.f29910o) {
                 if (!l()) {
                     if (iPushActionListener != null) {
                         iPushActionListener.onStateChanged(101);
@@ -611,7 +611,7 @@ public final class m {
                 }
             }
         }
-        if (!a(this.f30684d)) {
+        if (!a(this.f29901d)) {
             if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(1002);
                 return;
@@ -620,11 +620,11 @@ public final class m {
         }
         ArrayList arrayList = new ArrayList();
         arrayList.add(str);
-        com.vivo.push.b.a aVar = new com.vivo.push.b.a(true, this.f30688h.getPackageName(), arrayList);
+        com.vivo.push.b.a aVar = new com.vivo.push.b.a(true, this.f29905h.getPackageName(), arrayList);
         aVar.b(100);
         aVar.c(str2);
         aVar.d(str3);
-        this.f30684d = SystemClock.elapsedRealtime();
+        this.f29901d = SystemClock.elapsedRealtime();
         String strA = a(new a(aVar, iPushActionListener));
         aVar.b(strA);
         a(aVar);
@@ -645,39 +645,39 @@ public final class m {
         com.vivo.push.restructure.a.a().e().e(str);
     }
 
-    public final void a(String str, int i10) {
+    public final void a(String str, int i7) {
         a aVarB = b(str);
         if (aVarB != null) {
-            aVarB.a(i10, new Object[0]);
+            aVarB.a(i7, new Object[0]);
         } else {
             com.vivo.push.util.t.d("PushClientManager", "notifyStatusChanged token is null");
         }
     }
 
     private synchronized String a(a aVar) {
-        int i10;
-        this.k.put(this.f30690l, aVar);
-        i10 = this.f30690l;
-        this.f30690l = i10 + 1;
-        return Integer.toString(i10);
+        int i7;
+        this.k.put(this.f29907l, aVar);
+        i7 = this.f29907l;
+        this.f29907l = i7 + 1;
+        return Integer.toString(i7);
     }
 
     public final void a(ArrayList<String> arrayList, String str, String str2, IPushActionListener iPushActionListener) {
-        if (this.f30688h == null) {
+        if (this.f29905h == null) {
             if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(102);
                 return;
             }
             return;
         }
-        if (!a(this.f30686f)) {
+        if (!a(this.f29903f)) {
             if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(1002);
                 return;
             }
             return;
         }
-        this.f30686f = SystemClock.elapsedRealtime();
+        this.f29903f = SystemClock.elapsedRealtime();
         if (arrayList.size() < 0) {
             if (iPushActionListener != null) {
                 iPushActionListener.onStateChanged(20002);
@@ -702,7 +702,7 @@ public final class m {
                 return;
             }
         }
-        if (this.f30693o) {
+        if (this.f29910o) {
             if (!l()) {
                 if (iPushActionListener != null) {
                     iPushActionListener.onStateChanged(101);
@@ -717,7 +717,7 @@ public final class m {
                 return;
             }
         }
-        com.vivo.push.b.z zVar = new com.vivo.push.b.z(true, this.f30688h.getPackageName(), arrayList);
+        com.vivo.push.b.z zVar = new com.vivo.push.b.z(true, this.f29905h.getPackageName(), arrayList);
         zVar.b(500);
         zVar.c(str);
         zVar.d(str2);
@@ -728,8 +728,8 @@ public final class m {
     }
 
     public final int a(Intent intent, PushMessageCallback pushMessageCallback) {
-        v vVarCreateReceiverCommand = this.f30694p.createReceiverCommand(intent);
-        Context context = a().f30688h;
+        v vVarCreateReceiverCommand = this.f29911p.createReceiverCommand(intent);
+        Context context = a().f29905h;
         if (vVarCreateReceiverCommand == null) {
             com.vivo.push.util.t.a("PushClientManager", "sendCommand, null command!");
             if (context == null) {
@@ -738,7 +738,7 @@ public final class m {
             com.vivo.push.util.t.c(context, "[执行指令失败]指令空！");
             return 2805;
         }
-        com.vivo.push.g.aa aaVarCreateReceiveTask = this.f30694p.createReceiveTask(vVarCreateReceiverCommand);
+        com.vivo.push.g.aa aaVarCreateReceiveTask = this.f29911p.createReceiveTask(vVarCreateReceiverCommand);
         if (aaVarCreateReceiveTask == null) {
             com.vivo.push.util.t.a("PushClientManager", "sendCommand, null command task! pushCommand = ".concat(String.valueOf(vVarCreateReceiverCommand)));
             if (context == null) {
@@ -756,7 +756,7 @@ public final class m {
     }
 
     public final void a(v vVar) {
-        Context context = a().f30688h;
+        Context context = a().f29905h;
         if (vVar == null) {
             com.vivo.push.util.t.a("PushClientManager", "sendCommand, null command!");
             if (context != null) {
@@ -765,7 +765,7 @@ public final class m {
             }
             return;
         }
-        s sVarCreateTask = this.f30694p.createTask(vVar);
+        s sVarCreateTask = this.f29911p.createTask(vVar);
         if (sVarCreateTask == null) {
             com.vivo.push.util.t.a("PushClientManager", "sendCommand, null command task! pushCommand = ".concat(String.valueOf(vVar)));
             if (context != null) {

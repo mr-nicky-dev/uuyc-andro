@@ -4,28 +4,28 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a1 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f25404b;
+    public boolean f24637b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Object f25405c;
+    public Object f24638c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public Exception f25406d;
+    public Exception f24639d;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Object f25403a = new Object();
+    public final Object f24636a = new Object();
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public List<j0<Object>> f25407e = new ArrayList();
+    public List<j0<Object>> f24640e = new ArrayList();
 
     public final void a() {
-        synchronized (this.f25403a) {
-            Iterator<j0<Object>> it = this.f25407e.iterator();
+        synchronized (this.f24636a) {
+            Iterator<j0<Object>> it = this.f24640e.iterator();
             while (it.hasNext()) {
                 try {
                     it.next().a(this);
@@ -35,26 +35,26 @@ public final class a1 {
                     throw new RuntimeException(e8);
                 }
             }
-            this.f25407e = null;
+            this.f24640e = null;
         }
     }
 
     public final Exception b() {
         Exception exc;
-        synchronized (this.f25403a) {
-            exc = this.f25406d;
+        synchronized (this.f24636a) {
+            exc = this.f24639d;
         }
         return exc;
     }
 
     public final Object c() {
         Object obj;
-        synchronized (this.f25403a) {
+        synchronized (this.f24636a) {
             try {
-                if (this.f25406d != null) {
-                    throw new RuntimeException(this.f25406d);
+                if (this.f24639d != null) {
+                    throw new RuntimeException(this.f24639d);
                 }
-                obj = this.f25405c;
+                obj = this.f24638c;
             } catch (Throwable th) {
                 throw th;
             }
@@ -63,7 +63,7 @@ public final class a1 {
     }
 
     public final boolean d() {
-        synchronized (this.f25403a) {
+        synchronized (this.f24636a) {
         }
         return false;
     }
@@ -71,11 +71,11 @@ public final class a1 {
     /* JADX WARN: Code duplicated, block: B:11:0x0012  */
     public final boolean e() {
         boolean z;
-        synchronized (this.f25403a) {
+        synchronized (this.f24636a) {
             try {
-                if (this.f25404b) {
+                if (this.f24637b) {
                     d();
-                    if (this.f25406d == null) {
+                    if (this.f24639d == null) {
                         z = true;
                     } else {
                         z = false;
@@ -91,10 +91,10 @@ public final class a1 {
     }
 
     public final a1 a(j0 j0Var) {
-        synchronized (this.f25403a) {
+        synchronized (this.f24636a) {
             try {
-                if (!this.f25404b) {
-                    this.f25407e.add(j0Var);
+                if (!this.f24637b) {
+                    this.f24640e.add(j0Var);
                 } else {
                     j0Var.a(this);
                 }

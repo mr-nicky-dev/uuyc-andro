@@ -1,6 +1,6 @@
 package com.google.android.material.search;
 
-import D5.h;
+import Ye.k;
 import android.content.Context;
 import android.content.res.ColorStateList;
 import android.graphics.drawable.Drawable;
@@ -20,39 +20,39 @@ import androidx.customview.view.AbsSavedState;
 import com.google.android.material.appbar.AppBarLayout;
 import com.netease.uuremote.R;
 import java.util.WeakHashMap;
-import p188n.l;
-import p306v2.H;
-import p306v2.Q;
+import p190n.l;
+import p305v2.F;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SearchBar extends Toolbar {
 
     /* JADX INFO: renamed from: U, reason: collision with root package name */
-    public Drawable f23890U;
+    public Drawable f23121U;
 
     /* JADX INFO: renamed from: V, reason: collision with root package name */
-    public int f23891V;
+    public int f23122V;
 
     /* JADX INFO: renamed from: W, reason: collision with root package name */
-    public boolean f23892W;
+    public boolean f23123W;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new a();
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public String f23893c;
+        public String f23124c;
 
         public SavedState(Parcel parcel, ClassLoader classLoader) {
             super(parcel, classLoader);
-            this.f23893c = parcel.readString();
+            this.f23124c = parcel.readString();
         }
 
         @Override // androidx.customview.view.AbsSavedState, android.os.Parcelable
-        public final void writeToParcel(Parcel parcel, int i10) {
-            super.writeToParcel(parcel, i10);
-            parcel.writeString(this.f23893c);
+        public final void writeToParcel(Parcel parcel, int i7) {
+            super.writeToParcel(parcel, i7);
+            parcel.writeString(this.f23124c);
         }
     }
 
@@ -60,20 +60,20 @@ public class SearchBar extends Toolbar {
         ImageButton imageButton;
         Drawable navigationIcon = getNavigationIcon();
         if (navigationIcon != null) {
-            int i10 = 0;
+            int i7 = 0;
             while (true) {
-                if (i10 >= getChildCount()) {
+                if (i7 >= getChildCount()) {
                     imageButton = null;
                     break;
                 }
-                View childAt = getChildAt(i10);
+                View childAt = getChildAt(i7);
                 if (childAt instanceof ImageButton) {
                     imageButton = (ImageButton) childAt;
                     if (imageButton.getDrawable() == navigationIcon) {
                         break;
                     }
                 }
-                i10++;
+                i7++;
             }
         } else {
             imageButton = null;
@@ -87,9 +87,9 @@ public class SearchBar extends Toolbar {
         imageButton.setFocusable(z2);
         Drawable background = imageButton.getBackground();
         if (background != null) {
-            this.f23890U = background;
+            this.f23121U = background;
         }
-        imageButton.setBackgroundDrawable(z ? null : this.f23890U);
+        imageButton.setBackgroundDrawable(z ? null : this.f23121U);
     }
 
     public View getCenterView() {
@@ -97,8 +97,8 @@ public class SearchBar extends Toolbar {
     }
 
     public float getCompatElevation() {
-        WeakHashMap weakHashMap = Q.f47586a;
-        return H.e(this);
+        WeakHashMap weakHashMap = O.f47660a;
+        return F.e(this);
     }
 
     public float getCornerSize() {
@@ -106,7 +106,7 @@ public class SearchBar extends Toolbar {
     }
 
     public int getDefaultMarginVerticalResource() {
-        return R.dimen.f28325rf;
+        return R.dimen.rf;
     }
 
     public int getDefaultNavigationIconResource() {
@@ -118,7 +118,7 @@ public class SearchBar extends Toolbar {
     }
 
     public int getMenuResId() {
-        return this.f23891V;
+        return this.f23122V;
     }
 
     public int getStrokeColor() {
@@ -138,14 +138,14 @@ public class SearchBar extends Toolbar {
     }
 
     @Override // androidx.appcompat.widget.Toolbar
-    public final void n(int i10) {
+    public final void n(int i7) {
         Menu menu = getMenu();
         boolean z = menu instanceof l;
         if (z) {
             ((l) menu).w();
         }
-        super.n(i10);
-        this.f23891V = i10;
+        super.n(i7);
+        this.f23122V = i7;
         if (z) {
             ((l) menu).v();
         }
@@ -154,7 +154,7 @@ public class SearchBar extends Toolbar {
     @Override // androidx.appcompat.widget.Toolbar, android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        h.K(this, null);
+        k.C(this, null);
         throw null;
     }
 
@@ -179,15 +179,15 @@ public class SearchBar extends Toolbar {
             return;
         }
         SavedState savedState = (SavedState) parcelable;
-        super.onRestoreInstanceState(savedState.f18857a);
-        setText(savedState.f23893c);
+        super.onRestoreInstanceState(savedState.f19397a);
+        setText(savedState.f23124c);
     }
 
     @Override // androidx.appcompat.widget.Toolbar, android.view.View
     public final Parcelable onSaveInstanceState() {
         SavedState savedState = new SavedState(super.onSaveInstanceState());
         CharSequence text = getText();
-        savedState.f23893c = text == null ? null : text.toString();
+        savedState.f23124c = text == null ? null : text.toString();
         return savedState;
     }
 
@@ -198,15 +198,15 @@ public class SearchBar extends Toolbar {
     }
 
     public void setDefaultScrollFlagsEnabled(boolean z) {
-        this.f23892W = z;
+        this.f23123W = z;
         if (getLayoutParams() instanceof p180m6.b) {
             p180m6.b bVar = (p180m6.b) getLayoutParams();
-            if (this.f23892W) {
-                if (bVar.f41574a == 0) {
-                    bVar.f41574a = 53;
+            if (this.f23123W) {
+                if (bVar.f41391a == 0) {
+                    bVar.f41391a = 53;
                 }
-            } else if (bVar.f41574a == 53) {
-                bVar.f41574a = 0;
+            } else if (bVar.f41391a == 53) {
+                bVar.f41391a = 0;
             }
         }
     }
@@ -235,11 +235,11 @@ public class SearchBar extends Toolbar {
         throw null;
     }
 
-    public void setStrokeColor(int i10) {
-        if (getStrokeColor() == i10) {
+    public void setStrokeColor(int i7) {
+        if (getStrokeColor() == i7) {
             return;
         }
-        ColorStateList.valueOf(i10);
+        ColorStateList.valueOf(i7);
         throw null;
     }
 
@@ -253,21 +253,21 @@ public class SearchBar extends Toolbar {
         throw null;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class ScrollingViewBehavior extends AppBarLayout.ScrollingViewBehavior {
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        public boolean f23894g;
+        public boolean f23125g;
 
         public ScrollingViewBehavior() {
-            this.f23894g = false;
+            this.f23125g = false;
         }
 
-        @Override // com.google.android.material.appbar.AppBarLayout.ScrollingViewBehavior, p105h2.b
+        @Override // com.google.android.material.appbar.AppBarLayout.ScrollingViewBehavior, p108h2.b
         public final boolean h(CoordinatorLayout coordinatorLayout, View view, View view2) {
             super.h(coordinatorLayout, view, view2);
-            if (!this.f23894g && (view2 instanceof AppBarLayout)) {
-                this.f23894g = true;
+            if (!this.f23125g && (view2 instanceof AppBarLayout)) {
+                this.f23125g = true;
                 AppBarLayout appBarLayout = (AppBarLayout) view2;
                 appBarLayout.setBackgroundColor(0);
                 appBarLayout.setTargetElevation(0.0f);
@@ -277,15 +277,15 @@ public class SearchBar extends Toolbar {
 
         public ScrollingViewBehavior(Context context, AttributeSet attributeSet) {
             super(context, attributeSet);
-            this.f23894g = false;
+            this.f23125g = false;
         }
     }
 
-    public void setHint(int i10) {
+    public void setHint(int i7) {
         throw null;
     }
 
-    public void setText(int i10) {
+    public void setText(int i7) {
         throw null;
     }
 

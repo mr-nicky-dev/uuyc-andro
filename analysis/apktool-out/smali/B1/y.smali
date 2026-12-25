@@ -1,9 +1,9 @@
 .class public final synthetic LB1/y;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # instance fields
@@ -53,7 +53,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 14
 
     .line 1
@@ -61,7 +61,7 @@
 
     .line 2
     .line 3
-    sget-object v1, Lye/A;->a:Lye/A;
+    sget-object v1, LAe/C;->a:LAe/C;
 
     .line 4
     .line 5
@@ -82,7 +82,7 @@
     .line 12
     .line 13
     .line 14
-    check-cast v4, LNe/d;
+    check-cast v4, LPe/d;
 
     .line 15
     .line 16
@@ -94,7 +94,7 @@
 
     .line 19
     .line 20
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 21
     .line 22
@@ -132,7 +132,7 @@
 
     .line 39
     .line 40
-    invoke-static {v0, p1}, Lba/n;->I(Landroid/view/View;I)V
+    invoke-static {v0, p1}, Lda/o;->I(Landroid/view/View;I)V
 
     .line 41
     .line 42
@@ -142,7 +142,7 @@
     .line 44
     .line 45
     .line 46
-    invoke-static {p1}, Lm5/e;->P(I)Landroid/graphics/drawable/Drawable;
+    invoke-static {p1}, LD5/a;->W(I)Landroid/graphics/drawable/Drawable;
 
     .line 47
     .line 48
@@ -163,14 +163,14 @@
     .line 55
     .line 56
     .line 57
-    new-instance p1, LUd/Q;
+    new-instance p1, LWd/Q;
 
     .line 58
     .line 59
     const/4 v1, 0x0
 
     .line 60
-    invoke-direct {p1, v1, v4}, LUd/Q;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v1, v4}, LWd/Q;-><init>(ILjava/lang/Object;)V
 
     .line 61
     .line 62
@@ -208,7 +208,7 @@
 
     .line 78
     .line 79
-    sget-object p1, Lcom/remote/app/ui/fragment/screen/toolbar/RemoteDisplaySettingsFragment;->n:[LVe/e;
+    sget-object p1, Lcom/remote/app/ui/fragment/screen/toolbar/RemoteDisplaySettingsFragment;->n:[LXe/e;
 
     .line 80
     .line 81
@@ -216,7 +216,7 @@
 
     .line 82
     .line 83
-    invoke-static {v6, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 84
     .line 85
@@ -236,7 +236,7 @@
     .line 93
     .line 94
     .line 95
-    invoke-static {p1}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {p1}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 96
     .line 97
@@ -256,16 +256,16 @@
 
     .line 104
     .line 105
-    invoke-static {p1, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 106
     .line 107
     .line 108
-    iput-object p1, v6, Lcom/remote/widget/dialog/MessageDialog;->x:Ljava/lang/CharSequence;
+    iput-object p1, v6, Lcom/remote/widget/dialog/MessageDialog;->y:Ljava/lang/CharSequence;
 
     .line 109
     .line 110
-    new-instance p1, LAf/t;
+    new-instance p1, LCf/t;
 
     .line 111
     .line 112
@@ -276,7 +276,7 @@
 
     .line 114
     .line 115
-    invoke-direct {p1, v6, v7, v8, v0}, LAf/t;-><init>(Ljava/lang/Object;Ljava/lang/Object;II)V
+    invoke-direct {p1, v6, v7, v8, v0}, LCf/t;-><init>(Ljava/lang/Object;Ljava/lang/Object;II)V
 
     .line 116
     .line 117
@@ -286,7 +286,7 @@
     .line 119
     .line 120
     .line 121
-    invoke-static {v0}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {v0}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 122
     .line 123
@@ -294,15 +294,15 @@
     move-result-object v0
 
     .line 125
-    iput-object v0, v6, Lcom/remote/widget/dialog/MessageDialog;->z:Ljava/lang/String;
+    iput-object v0, v6, Lcom/remote/widget/dialog/MessageDialog;->A:Ljava/lang/String;
 
     .line 126
     .line 127
-    iput-object p1, v6, Lcom/remote/widget/dialog/MessageDialog;->E:LNe/a;
+    iput-object p1, v6, Lcom/remote/widget/dialog/MessageDialog;->F:LPe/a;
 
     .line 128
     .line 129
-    new-instance v5, LD9/C1;
+    new-instance v5, LE9/z1;
 
     .line 130
     .line 131
@@ -313,7 +313,7 @@
 
     .line 133
     .line 134
-    invoke-direct/range {v5 .. v10}, LD9/C1;-><init>(Ljava/lang/Object;Ljava/lang/Object;III)V
+    invoke-direct/range {v5 .. v10}, LE9/z1;-><init>(Ljava/lang/Object;Ljava/lang/Object;III)V
 
     .line 135
     .line 136
@@ -323,7 +323,7 @@
     .line 138
     .line 139
     .line 140
-    invoke-static {p1}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {p1}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 141
     .line 142
@@ -331,11 +331,11 @@
     move-result-object p1
 
     .line 144
-    iput-object p1, v6, Lcom/remote/widget/dialog/MessageDialog;->y:Ljava/lang/String;
+    iput-object p1, v6, Lcom/remote/widget/dialog/MessageDialog;->z:Ljava/lang/String;
 
     .line 145
     .line 146
-    iput-object v5, v6, Lcom/remote/widget/dialog/MessageDialog;->D:LNe/a;
+    iput-object v5, v6, Lcom/remote/widget/dialog/MessageDialog;->E:LPe/a;
 
     .line 147
     .line 148
@@ -358,7 +358,7 @@
 
     .line 155
     .line 156
-    invoke-static {v7, p1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, p1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 157
     .line 158
@@ -373,14 +373,14 @@
     .line 163
     .line 164
     .line 165
-    new-instance p1, LA9/n;
+    new-instance p1, LB9/k;
 
     .line 166
     .line 167
-    const/4 v0, 0x7
+    const/4 v0, 0x6
 
     .line 168
-    invoke-direct {p1, v0, v4, v7}, LA9/n;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p1, v0, v4, v7}, LB9/k;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 169
     .line 170
@@ -390,7 +390,7 @@
     .line 172
     .line 173
     .line 174
-    invoke-static {v0}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {v0}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 175
     .line 176
@@ -398,22 +398,22 @@
     move-result-object v0
 
     .line 178
-    iput-object v0, v7, Lcom/remote/widget/dialog/MessageDialog;->y:Ljava/lang/String;
+    iput-object v0, v7, Lcom/remote/widget/dialog/MessageDialog;->z:Ljava/lang/String;
 
     .line 179
     .line 180
-    iput-object p1, v7, Lcom/remote/widget/dialog/MessageDialog;->D:LNe/a;
+    iput-object p1, v7, Lcom/remote/widget/dialog/MessageDialog;->E:LPe/a;
 
     .line 181
     .line 182
-    new-instance v5, LB9/T;
+    new-instance v5, LBb/d;
 
     .line 183
     .line 184
     const/4 v12, 0x0
 
     .line 185
-    const/4 v13, 0x1
+    const/4 v13, 0x2
 
     .line 186
     const/4 v6, 0x0
@@ -434,7 +434,7 @@
     const/4 v11, 0x0
 
     .line 194
-    invoke-direct/range {v5 .. v13}, LB9/T;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;III)V
+    invoke-direct/range {v5 .. v13}, LBb/d;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;III)V
 
     .line 195
     .line 196
@@ -444,7 +444,7 @@
     .line 198
     .line 199
     .line 200
-    invoke-static {p1}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {p1}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 201
     .line 202
@@ -452,11 +452,11 @@
     move-result-object p1
 
     .line 204
-    iput-object p1, v7, Lcom/remote/widget/dialog/MessageDialog;->z:Ljava/lang/String;
+    iput-object p1, v7, Lcom/remote/widget/dialog/MessageDialog;->A:Ljava/lang/String;
 
     .line 205
     .line 206
-    iput-object v5, v7, Lcom/remote/widget/dialog/MessageDialog;->E:LNe/a;
+    iput-object v5, v7, Lcom/remote/widget/dialog/MessageDialog;->F:LPe/a;
 
     .line 207
     .line 208

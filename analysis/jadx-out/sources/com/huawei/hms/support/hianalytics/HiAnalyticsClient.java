@@ -6,7 +6,7 @@ import com.huawei.hms.support.log.HMSLog;
 import com.huawei.hms.utils.Util;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class HiAnalyticsClient extends HiAnalyticsBase {
     private static final String TAG = "HiAnalyticsClient";
@@ -20,31 +20,31 @@ public class HiAnalyticsClient extends HiAnalyticsBase {
         return "";
     }
 
-    public static void reportExit(Context context, String str, String str2, int i10, int i11) {
+    public static void reportExit(Context context, String str, String str2, int i7, int i10) {
         if (context == null) {
             HMSLog.e(TAG, "<reportExit 5 param> context is null.");
         } else {
-            reportExit(context, str, str2, Util.getAppId(context), i10, i11, 0);
+            reportExit(context, str, str2, Util.getAppId(context), i7, i10, 0);
         }
     }
 
-    public static void reportExit(Context context, String str, String str2, int i10, int i11, int i12) {
+    public static void reportExit(Context context, String str, String str2, int i7, int i10, int i11) {
         if (context == null) {
             HMSLog.e(TAG, "<reportExit 6 param> context is null.");
         } else {
-            reportExit(context, str, str2, Util.getAppId(context), i10, i11, i12);
+            reportExit(context, str, str2, Util.getAppId(context), i7, i10, i11);
         }
     }
 
-    public static String reportEntry(Context context, String str, int i10) {
+    public static String reportEntry(Context context, String str, int i7) {
         if (context == null) {
             HMSLog.e(TAG, "<reportEntry 3 param> context is null.");
             return "";
         }
-        return reportEntry(context, str, Util.getAppId(context), i10);
+        return reportEntry(context, str, Util.getAppId(context), i7);
     }
 
-    public static void reportExit(Context context, String str, String str2, String str3, int i10, int i11, int i12) {
+    public static void reportExit(Context context, String str, String str2, String str3, int i7, int i10, int i11) {
         if (context == null) {
             HMSLog.e(TAG, "<reportExit 7 param> context is null.");
             return;
@@ -53,26 +53,26 @@ public class HiAnalyticsClient extends HiAnalyticsBase {
         mapForBi.put(HiAnalyticsConstant.HaKey.BI_KEY_APPID, str3);
         mapForBi.put(HiAnalyticsConstant.HaKey.BI_KEY_TRANSID, str2);
         mapForBi.put(HiAnalyticsConstant.HaKey.BI_KEY_DIRECTION, HiAnalyticsConstant.Direction.RESPONSE);
-        mapForBi.put(HiAnalyticsConstant.HaKey.BI_KEY_RESULT, String.valueOf(i10));
-        mapForBi.put("result", String.valueOf(i11));
-        mapForBi.put("version", HiAnalyticsUtil.versionCodeToName(String.valueOf(i12)));
+        mapForBi.put(HiAnalyticsConstant.HaKey.BI_KEY_RESULT, String.valueOf(i7));
+        mapForBi.put("result", String.valueOf(i10));
+        mapForBi.put("version", HiAnalyticsUtil.versionCodeToName(String.valueOf(i11)));
         mapForBi.put(HiAnalyticsConstant.HaKey.BI_KEY_PHONETYPE, Util.getSystemProperties("ro.logsystem.usertype", ""));
         HiAnalyticsUtil.getInstance().onNewEvent(context, HiAnalyticsConstant.HMS_SDK_KIT_API_CALLED, mapForBi);
     }
 
-    public static String reportEntry(Context context, String str, String str2, int i10) {
+    public static String reportEntry(Context context, String str, String str2, int i7) {
         if (context == null) {
             HMSLog.e(TAG, "<reportEntry 4 param> context is null.");
             return "";
         }
-        String id2 = TransactionIdCreater.getId(str2, str);
+        String id = TransactionIdCreater.getId(str2, str);
         Map<String, String> mapForBi = HiAnalyticsBase.getMapForBi(context, str);
         mapForBi.put(HiAnalyticsConstant.HaKey.BI_KEY_APPID, str2);
-        mapForBi.put(HiAnalyticsConstant.HaKey.BI_KEY_TRANSID, id2);
+        mapForBi.put(HiAnalyticsConstant.HaKey.BI_KEY_TRANSID, id);
         mapForBi.put(HiAnalyticsConstant.HaKey.BI_KEY_DIRECTION, HiAnalyticsConstant.Direction.REQUEST);
-        mapForBi.put("version", HiAnalyticsUtil.versionCodeToName(String.valueOf(i10)));
+        mapForBi.put("version", HiAnalyticsUtil.versionCodeToName(String.valueOf(i7)));
         mapForBi.put(HiAnalyticsConstant.HaKey.BI_KEY_PHONETYPE, Util.getSystemProperties("ro.logsystem.usertype", ""));
         HiAnalyticsUtil.getInstance().onNewEvent(context, HiAnalyticsConstant.HMS_SDK_KIT_API_CALLED, mapForBi);
-        return id2;
+        return id;
     }
 }

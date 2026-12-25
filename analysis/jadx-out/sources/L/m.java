@@ -1,81 +1,82 @@
 package L;
 
 import B.C;
-import B.C0115i;
-import B.RunnableC0109c;
-import D.InterfaceC0316y;
+import B.C0084i;
+import B.RunnableC0078c;
+import D.InterfaceC0313y;
 import android.graphics.RectF;
 import android.opengl.Matrix;
 import android.util.Log;
 import android.util.Size;
 import android.view.Surface;
+import androidx.leanback.widget.AbstractC1210f0;
 import java.io.Closeable;
 import java.util.concurrent.Executor;
 import java.util.concurrent.RejectedExecutionException;
 import java.util.concurrent.atomic.AtomicReference;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class m implements Closeable {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Surface f8688b;
+    public final Surface f8960b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final int f8689c;
+    public final int f8961c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final Size f8690d;
+    public final Size f8962d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final float[] f8691e;
+    public final float[] f8963e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public p289u2.a f8692f;
+    public p290u2.a f8964f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public Executor f8693g;
+    public Executor f8965g;
     public final S1.l j;
     public S1.i k;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Object f8687a = new Object();
+    public final Object f8959a = new Object();
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public boolean f8694h = false;
+    public boolean f8966h = false;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public boolean f8695i = false;
+    public boolean f8967i = false;
 
-    public m(Surface surface, int i10, Size size, C0115i c0115i, C0115i c0115i2) {
+    public m(Surface surface, int i7, Size size, C0084i c0084i, C0084i c0084i2) {
         float[] fArr = new float[16];
-        this.f8691e = fArr;
-        this.f8688b = surface;
-        this.f8689c = i10;
-        this.f8690d = size;
-        c(fArr, new float[16], c0115i);
-        c(new float[16], new float[16], c0115i2);
-        this.j = E.e.F(new C(7, this));
+        this.f8963e = fArr;
+        this.f8960b = surface;
+        this.f8961c = i7;
+        this.f8962d = size;
+        c(fArr, new float[16], c0084i);
+        c(new float[16], new float[16], c0084i2);
+        this.j = p015ag.a.k(new C(7, this));
     }
 
-    public static void c(float[] fArr, float[] fArr2, C0115i c0115i) {
+    public static void c(float[] fArr, float[] fArr2, C0084i c0084i) {
         Matrix.setIdentityM(fArr, 0);
-        if (c0115i == null) {
+        if (c0084i == null) {
             return;
         }
-        Size size = c0115i.f1817a;
-        boolean z = c0115i.f1821e;
-        int i10 = c0115i.f1820d;
-        android.support.v4.media.session.f.K(fArr);
-        android.support.v4.media.session.f.J(fArr, i10);
+        Size size = c0084i.f1869a;
+        boolean z = c0084i.f1873e;
+        int i7 = c0084i.f1872d;
+        p279t5.a.F(fArr);
+        p279t5.a.E(fArr, i7);
         if (z) {
             Matrix.translateM(fArr, 0, 1.0f, 0.0f, 0.0f);
             Matrix.scaleM(fArr, 0, -1.0f, 1.0f, 1.0f);
         }
-        Size sizeE = E.f.e(size, i10);
+        Size sizeE = E.f.e(size, i7);
         float f10 = 0;
-        android.graphics.Matrix matrixA = E.f.a(new RectF(f10, f10, size.getWidth(), size.getHeight()), new RectF(f10, f10, sizeE.getWidth(), sizeE.getHeight()), i10, z);
-        RectF rectF = new RectF(c0115i.f1818b);
+        android.graphics.Matrix matrixA = E.f.a(new RectF(f10, f10, size.getWidth(), size.getHeight()), new RectF(f10, f10, sizeE.getWidth(), sizeE.getHeight()), i7, z);
+        RectF rectF = new RectF(c0084i.f1870b);
         matrixA.mapRect(rectF);
         float width = rectF.left / sizeE.getWidth();
         float height = ((sizeE.getHeight() - rectF.height()) - rectF.top) / sizeE.getHeight();
@@ -83,13 +84,13 @@ public final class m implements Closeable {
         float fHeight = rectF.height() / sizeE.getHeight();
         Matrix.translateM(fArr, 0, width, height, 0.0f);
         Matrix.scaleM(fArr, 0, fWidth, fHeight, 1.0f);
-        InterfaceC0316y interfaceC0316y = c0115i.f1819c;
+        InterfaceC0313y interfaceC0313y = c0084i.f1871c;
         Matrix.setIdentityM(fArr2, 0);
-        android.support.v4.media.session.f.K(fArr2);
-        if (interfaceC0316y != null) {
-            p059de.e.k("Camera has no transform.", interfaceC0316y.m());
-            android.support.v4.media.session.f.J(fArr2, interfaceC0316y.o().b());
-            if (interfaceC0316y.o().f() == 0) {
+        p279t5.a.F(fArr2);
+        if (interfaceC0313y != null) {
+            D5.h.x("Camera has no transform.", interfaceC0313y.m());
+            p279t5.a.E(fArr2, interfaceC0313y.o().b());
+            if (interfaceC0313y.o().f() == 0) {
                 Matrix.translateM(fArr2, 0, 1.0f, 0.0f, 0.0f);
                 Matrix.scaleM(fArr2, 0, -1.0f, 1.0f, 1.0f);
             }
@@ -100,10 +101,10 @@ public final class m implements Closeable {
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
     public final void close() {
-        synchronized (this.f8687a) {
+        synchronized (this.f8959a) {
             try {
-                if (!this.f8695i) {
-                    this.f8695i = true;
+                if (!this.f8967i) {
+                    this.f8967i = true;
                 }
             } catch (Throwable th) {
                 throw th;
@@ -112,31 +113,31 @@ public final class m implements Closeable {
         this.k.b(null);
     }
 
-    public final Surface d(F.d dVar, p289u2.a aVar) {
+    public final Surface d(F.d dVar, p290u2.a aVar) {
         boolean z;
-        synchronized (this.f8687a) {
-            this.f8693g = dVar;
-            this.f8692f = aVar;
-            z = this.f8694h;
+        synchronized (this.f8959a) {
+            this.f8965g = dVar;
+            this.f8964f = aVar;
+            z = this.f8966h;
         }
         if (z) {
             e();
         }
-        return this.f8688b;
+        return this.f8960b;
     }
 
     public final void e() {
         Executor executor;
-        p289u2.a aVar;
+        p290u2.a aVar;
         AtomicReference atomicReference = new AtomicReference();
-        synchronized (this.f8687a) {
+        synchronized (this.f8959a) {
             try {
-                if (this.f8693g == null || (aVar = this.f8692f) == null) {
-                    this.f8694h = true;
-                } else if (!this.f8695i) {
+                if (this.f8965g == null || (aVar = this.f8964f) == null) {
+                    this.f8966h = true;
+                } else if (!this.f8967i) {
                     atomicReference.set(aVar);
-                    executor = this.f8693g;
-                    this.f8694h = false;
+                    executor = this.f8965g;
+                    this.f8966h = false;
                 }
                 executor = null;
             } catch (Throwable th) {
@@ -145,9 +146,9 @@ public final class m implements Closeable {
         }
         if (executor != null) {
             try {
-                executor.execute(new RunnableC0109c(10, this, atomicReference));
+                executor.execute(new RunnableC0078c(10, this, atomicReference));
             } catch (RejectedExecutionException e5) {
-                if (Y4.b.z(3, "SurfaceOutputImpl")) {
+                if (AbstractC1210f0.L(3, "SurfaceOutputImpl")) {
                     Log.d("SurfaceOutputImpl", "Processor executor closed. Close request not posted.", e5);
                 }
             }

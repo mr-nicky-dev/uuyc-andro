@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="mz">24dp</dimen>
+    <dimen name="vw">80dp</dimen>
+    <dimen name="ot">64dp</dimen>
+    <dimen name="ty">8dp</dimen>
+    <dimen name="v5">8dp</dimen>
+    <dimen name="jh">580dp</dimen>
+    <dimen name="vu">320dp</dimen>
+    <dimen name="ij">0dp</dimen>
+    <dimen name="e4">2dp</dimen>
+    <dimen name="a1">576dp</dimen>
+    <dimen name="e8">320dp</dimen>
+    <dimen name="p2">@dimen/ss</dimen>
+    <dimen name="am">160dp</dimen>
+    <dimen name="ks">64dp</dimen>
+    <dimen name="jy">64dp</dimen>
+</resources>

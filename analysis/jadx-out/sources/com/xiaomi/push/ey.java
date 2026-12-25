@@ -5,11 +5,11 @@ import com.netease.push.proto.nano.ClientSdkgate;
 import com.tencent.mm.opensdk.constants.ConstantsAPI;
 import java.io.IOException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ey {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class a extends com.xiaomi.push.e {
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
@@ -31,24 +31,24 @@ public final class ey {
         private boolean f281f;
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        private boolean f31249g;
+        private boolean f30466g;
 
         /* JADX INFO: renamed from: h, reason: collision with root package name */
-        private boolean f31250h;
+        private boolean f30467h;
 
         /* JADX INFO: renamed from: i, reason: collision with root package name */
-        private boolean f31251i;
+        private boolean f30468i;
         private boolean j;
         private boolean k;
 
         /* JADX INFO: renamed from: l, reason: collision with root package name */
-        private boolean f31252l;
+        private boolean f30469l;
 
         /* JADX INFO: renamed from: m, reason: collision with root package name */
-        private boolean f31253m;
+        private boolean f30470m;
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private int f31243a = 0;
+        private int f30460a = 0;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private long f268a = 0;
@@ -69,16 +69,16 @@ public final class ey {
         private String f279e = "";
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private int f31244b = 1;
+        private int f30461b = 1;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private int f31245c = 0;
+        private int f30462c = 0;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private int f31246d = 0;
+        private int f30463d = 0;
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private String f31248f = "";
+        private String f30465f = "";
 
         /* JADX INFO: renamed from: b, reason: collision with other field name */
         private long f271b = 0;
@@ -87,42 +87,42 @@ public final class ey {
         private long f274c = 0;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private int f31247e = -1;
+        private int f30464e = -1;
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public boolean m404b() {
+        public boolean m403b() {
             return this.f273b;
         }
 
         public int c() {
-            return this.f31243a;
+            return this.f30460a;
         }
 
         /* JADX INFO: renamed from: d, reason: collision with other method in class */
-        public boolean m409d() {
+        public boolean m408d() {
             return this.f278d;
         }
 
         /* JADX INFO: renamed from: e, reason: collision with other method in class */
-        public boolean m411e() {
+        public boolean m410e() {
             return this.f280e;
         }
 
         /* JADX INFO: renamed from: f, reason: collision with other method in class */
-        public boolean m413f() {
+        public boolean m412f() {
             return this.f281f;
         }
 
         public boolean g() {
-            return this.f31249g;
+            return this.f30466g;
         }
 
         public boolean h() {
-            return this.f31250h;
+            return this.f30467h;
         }
 
         public boolean i() {
-            return this.f31251i;
+            return this.f30468i;
         }
 
         public boolean j() {
@@ -134,45 +134,45 @@ public final class ey {
         }
 
         public boolean l() {
-            return this.f31252l;
+            return this.f30469l;
         }
 
         public boolean m() {
-            return this.f31253m;
+            return this.f30470m;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m401a() {
+        public boolean m400a() {
             return this.f270a;
         }
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public String m403b() {
+        public String m402b() {
             return this.f272b;
         }
 
         /* JADX INFO: renamed from: c, reason: collision with other method in class */
-        public boolean m407c() {
+        public boolean m406c() {
             return this.f276c;
         }
 
         /* JADX INFO: renamed from: d, reason: collision with other method in class */
-        public String m408d() {
+        public String m407d() {
             return this.f277d;
         }
 
         /* JADX INFO: renamed from: e, reason: collision with other method in class */
-        public String m410e() {
+        public String m409e() {
             return this.f279e;
         }
 
         public int f() {
-            return this.f31246d;
+            return this.f30463d;
         }
 
-        public a a(int i10) {
+        public a a(int i7) {
             this.f270a = true;
-            this.f31243a = i10;
+            this.f30460a = i7;
             return this;
         }
 
@@ -183,7 +183,7 @@ public final class ey {
         }
 
         /* JADX INFO: renamed from: c, reason: collision with other method in class */
-        public String m406c() {
+        public String m405c() {
             return this.f275c;
         }
 
@@ -194,14 +194,14 @@ public final class ey {
         }
 
         public a e(String str) {
-            this.f31249g = true;
+            this.f30466g = true;
             this.f279e = str;
             return this;
         }
 
         /* JADX INFO: renamed from: f, reason: collision with other method in class */
-        public String m412f() {
-            return this.f31248f;
+        public String m411f() {
+            return this.f30465f;
         }
 
         public a c(String str) {
@@ -212,27 +212,27 @@ public final class ey {
 
         public a f(String str) {
             this.k = true;
-            this.f31248f = str;
+            this.f30465f = str;
             return this;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public long m398a() {
+        public long m397a() {
             return this.f268a;
         }
 
-        public a b(int i10) {
-            this.f31250h = true;
-            this.f31244b = i10;
+        public a b(int i7) {
+            this.f30467h = true;
+            this.f30461b = i7;
             return this;
         }
 
         public int d() {
-            return this.f31244b;
+            return this.f30461b;
         }
 
         public int e() {
-            return this.f31245c;
+            return this.f30462c;
         }
 
         public a a(long j) {
@@ -241,36 +241,36 @@ public final class ey {
             return this;
         }
 
-        public a c(int i10) {
-            this.f31251i = true;
-            this.f31245c = i10;
+        public a c(int i7) {
+            this.f30468i = true;
+            this.f30462c = i7;
             return this;
         }
 
-        public a d(int i10) {
+        public a d(int i7) {
             this.j = true;
-            this.f31246d = i10;
+            this.f30463d = i7;
             return this;
         }
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public long m402b() {
+        public long m401b() {
             return this.f271b;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public String m400a() {
+        public String m399a() {
             return this.f269a;
         }
 
         public a b(long j) {
-            this.f31252l = true;
+            this.f30469l = true;
             this.f271b = j;
             return this;
         }
 
         /* JADX INFO: renamed from: c, reason: collision with other method in class */
-        public long m405c() {
+        public long m404c() {
             return this.f274c;
         }
 
@@ -281,31 +281,31 @@ public final class ey {
         }
 
         public a c(long j) {
-            this.f31253m = true;
+            this.f30470m = true;
             this.f274c = j;
             return this;
         }
 
         @Override // com.xiaomi.push.e
         public int b() {
-            int iA = m401a() ? com.xiaomi.push.c.a(1, c()) : 0;
-            if (m404b()) {
-                iA += com.xiaomi.push.c.b(2, m398a());
+            int iA = m400a() ? com.xiaomi.push.c.a(1, c()) : 0;
+            if (m403b()) {
+                iA += com.xiaomi.push.c.b(2, m397a());
             }
-            if (m407c()) {
-                iA += com.xiaomi.push.c.a(3, m400a());
+            if (m406c()) {
+                iA += com.xiaomi.push.c.a(3, m399a());
             }
-            if (m409d()) {
-                iA += com.xiaomi.push.c.a(4, m403b());
+            if (m408d()) {
+                iA += com.xiaomi.push.c.a(4, m402b());
             }
-            if (m411e()) {
-                iA += com.xiaomi.push.c.a(5, m406c());
+            if (m410e()) {
+                iA += com.xiaomi.push.c.a(5, m405c());
             }
-            if (m413f()) {
-                iA += com.xiaomi.push.c.a(6, m408d());
+            if (m412f()) {
+                iA += com.xiaomi.push.c.a(6, m407d());
             }
             if (g()) {
-                iA += com.xiaomi.push.c.a(7, m410e());
+                iA += com.xiaomi.push.c.a(7, m409e());
             }
             if (h()) {
                 iA += com.xiaomi.push.c.a(8, d());
@@ -317,20 +317,20 @@ public final class ey {
                 iA += com.xiaomi.push.c.a(10, f());
             }
             if (k()) {
-                iA += com.xiaomi.push.c.a(11, m412f());
+                iA += com.xiaomi.push.c.a(11, m411f());
             }
             if (l()) {
-                iA += com.xiaomi.push.c.b(12, m402b());
+                iA += com.xiaomi.push.c.b(12, m401b());
             }
             if (m()) {
-                iA += com.xiaomi.push.c.b(13, m405c());
+                iA += com.xiaomi.push.c.b(13, m404c());
             }
-            this.f31247e = iA;
+            this.f30464e = iA;
             return iA;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public a m399a() {
+        public a m398a() {
             this.f281f = false;
             this.f277d = "";
             return this;
@@ -338,103 +338,103 @@ public final class ey {
 
         @Override // com.xiaomi.push.e
         public void a(com.xiaomi.push.c cVar) throws IOException {
-            if (m401a()) {
-                cVar.m301a(1, c());
+            if (m400a()) {
+                cVar.m300a(1, c());
             }
-            if (m404b()) {
-                cVar.m315b(2, m398a());
+            if (m403b()) {
+                cVar.m314b(2, m397a());
             }
-            if (m407c()) {
-                cVar.m305a(3, m400a());
+            if (m406c()) {
+                cVar.m304a(3, m399a());
             }
-            if (m409d()) {
-                cVar.m305a(4, m403b());
+            if (m408d()) {
+                cVar.m304a(4, m402b());
             }
-            if (m411e()) {
-                cVar.m305a(5, m406c());
+            if (m410e()) {
+                cVar.m304a(5, m405c());
             }
-            if (m413f()) {
-                cVar.m305a(6, m408d());
+            if (m412f()) {
+                cVar.m304a(6, m407d());
             }
             if (g()) {
-                cVar.m305a(7, m410e());
+                cVar.m304a(7, m409e());
             }
             if (h()) {
-                cVar.m301a(8, d());
+                cVar.m300a(8, d());
             }
             if (i()) {
-                cVar.m301a(9, e());
+                cVar.m300a(9, e());
             }
             if (j()) {
-                cVar.m301a(10, f());
+                cVar.m300a(10, f());
             }
             if (k()) {
-                cVar.m305a(11, m412f());
+                cVar.m304a(11, m411f());
             }
             if (l()) {
-                cVar.m315b(12, m402b());
+                cVar.m314b(12, m401b());
             }
             if (m()) {
-                cVar.m315b(13, m405c());
+                cVar.m314b(13, m404c());
             }
         }
 
         @Override // com.xiaomi.push.e
         public int a() {
-            if (this.f31247e < 0) {
+            if (this.f30464e < 0) {
                 b();
             }
-            return this.f31247e;
+            return this.f30464e;
         }
 
         @Override // com.xiaomi.push.e
         public a a(com.xiaomi.push.b bVar) throws com.xiaomi.push.d {
             while (true) {
-                int iM259a = bVar.m259a();
-                switch (iM259a) {
+                int iM258a = bVar.m258a();
+                switch (iM258a) {
                     case 0:
                         break;
                     case 8:
-                        a(bVar.m268b());
+                        a(bVar.m267b());
                         break;
                     case 16:
-                        a(bVar.m269b());
+                        a(bVar.m268b());
                         break;
                     case 26:
-                        a(bVar.m262a());
+                        a(bVar.m261a());
                         break;
                     case 34:
-                        b(bVar.m262a());
+                        b(bVar.m261a());
                         break;
                     case ConstantsAPI.COMMAND_FINDER_BIND /* 42 */:
-                        c(bVar.m262a());
+                        c(bVar.m261a());
                         break;
                     case 50:
-                        d(bVar.m262a());
+                        d(bVar.m261a());
                         break;
                     case 58:
-                        e(bVar.m262a());
+                        e(bVar.m261a());
                         break;
                     case 64:
-                        b(bVar.m268b());
+                        b(bVar.m267b());
                         break;
                     case 72:
-                        c(bVar.m268b());
+                        c(bVar.m267b());
                         break;
                     case ClientSdkgate.Notification.SYSTEM_CONTENT_FIELD_NUMBER /* 80 */:
-                        d(bVar.m268b());
+                        d(bVar.m267b());
                         break;
                     case 90:
-                        f(bVar.m262a());
+                        f(bVar.m261a());
                         break;
                     case 96:
-                        b(bVar.m269b());
+                        b(bVar.m268b());
                         break;
                     case 104:
-                        c(bVar.m269b());
+                        c(bVar.m268b());
                         break;
                     default:
-                        if (!a(bVar, iM259a)) {
+                        if (!a(bVar, iM258a)) {
                         }
                         break;
                 }
@@ -443,7 +443,7 @@ public final class ey {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class b extends com.xiaomi.push.e {
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
@@ -456,64 +456,64 @@ public final class ey {
         private boolean f285d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private boolean f31258e;
+        private boolean f30475e;
 
         /* JADX INFO: renamed from: b, reason: collision with other field name */
         private boolean f283b = false;
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private int f31254a = 0;
+        private int f30471a = 0;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private int f31255b = 0;
+        private int f30472b = 0;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private int f31256c = 0;
+        private int f30473c = 0;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private int f31257d = -1;
+        private int f30474d = -1;
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public boolean m415b() {
+        public boolean m414b() {
             return this.f282a;
         }
 
         public int c() {
-            return this.f31254a;
+            return this.f30471a;
         }
 
         public int d() {
-            return this.f31255b;
+            return this.f30472b;
         }
 
         public int e() {
-            return this.f31256c;
+            return this.f30473c;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m414a() {
+        public boolean m413a() {
             return this.f283b;
         }
 
-        public b b(int i10) {
+        public b b(int i7) {
             this.f285d = true;
-            this.f31255b = i10;
+            this.f30472b = i7;
             return this;
         }
 
         /* JADX INFO: renamed from: c, reason: collision with other method in class */
-        public boolean m416c() {
+        public boolean m415c() {
             return this.f284c;
         }
 
         /* JADX INFO: renamed from: d, reason: collision with other method in class */
-        public boolean m417d() {
+        public boolean m416d() {
             return this.f285d;
         }
 
         /* JADX INFO: renamed from: e, reason: collision with other method in class */
-        public boolean m418e() {
-            return this.f31258e;
+        public boolean m417e() {
+            return this.f30475e;
         }
 
         public b a(boolean z) {
@@ -522,77 +522,77 @@ public final class ey {
             return this;
         }
 
-        public b c(int i10) {
-            this.f31258e = true;
-            this.f31256c = i10;
+        public b c(int i7) {
+            this.f30475e = true;
+            this.f30473c = i7;
             return this;
         }
 
         @Override // com.xiaomi.push.e
         public int b() {
-            int iA = m415b() ? com.xiaomi.push.c.a(1, m414a()) : 0;
-            if (m416c()) {
+            int iA = m414b() ? com.xiaomi.push.c.a(1, m413a()) : 0;
+            if (m415c()) {
                 iA += com.xiaomi.push.c.a(3, c());
             }
-            if (m417d()) {
+            if (m416d()) {
                 iA += com.xiaomi.push.c.a(4, d());
             }
-            if (m418e()) {
+            if (m417e()) {
                 iA += com.xiaomi.push.c.a(5, e());
             }
-            this.f31257d = iA;
+            this.f30474d = iA;
             return iA;
         }
 
-        public b a(int i10) {
+        public b a(int i7) {
             this.f284c = true;
-            this.f31254a = i10;
+            this.f30471a = i7;
             return this;
         }
 
         @Override // com.xiaomi.push.e
         public void a(com.xiaomi.push.c cVar) throws IOException {
-            if (m415b()) {
-                cVar.m306a(1, m414a());
+            if (m414b()) {
+                cVar.m305a(1, m413a());
             }
-            if (m416c()) {
-                cVar.m301a(3, c());
+            if (m415c()) {
+                cVar.m300a(3, c());
             }
-            if (m417d()) {
-                cVar.m301a(4, d());
+            if (m416d()) {
+                cVar.m300a(4, d());
             }
-            if (m418e()) {
-                cVar.m301a(5, e());
+            if (m417e()) {
+                cVar.m300a(5, e());
             }
         }
 
         @Override // com.xiaomi.push.e
         public int a() {
-            if (this.f31257d < 0) {
+            if (this.f30474d < 0) {
                 b();
             }
-            return this.f31257d;
+            return this.f30474d;
         }
 
         @Override // com.xiaomi.push.e
         public b a(com.xiaomi.push.b bVar) throws com.xiaomi.push.d {
             while (true) {
-                int iM259a = bVar.m259a();
-                if (iM259a == 0) {
+                int iM258a = bVar.m258a();
+                if (iM258a == 0) {
                     break;
                 }
-                if (iM259a == 8) {
-                    a(bVar.m265a());
-                } else if (iM259a == 24) {
-                    a(bVar.m268b());
-                } else if (iM259a == 32) {
-                    b(bVar.m268b());
-                } else if (iM259a != 40) {
-                    if (!a(bVar, iM259a)) {
+                if (iM258a == 8) {
+                    a(bVar.m264a());
+                } else if (iM258a == 24) {
+                    a(bVar.m267b());
+                } else if (iM258a == 32) {
+                    b(bVar.m267b());
+                } else if (iM258a != 40) {
+                    if (!a(bVar, iM258a)) {
                         break;
                     }
                 } else {
-                    c(bVar.m268b());
+                    c(bVar.m267b());
                 }
             }
             return this;
@@ -603,7 +603,7 @@ public final class ey {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class c extends com.xiaomi.push.e {
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
@@ -628,106 +628,106 @@ public final class ey {
         private String f286a = "";
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private String f31260b = "";
+        private String f30477b = "";
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private String f31261c = "";
+        private String f30478c = "";
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private String f31262d = "";
+        private String f30479d = "";
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private String f31263e = "";
+        private String f30480e = "";
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private String f31264f = "";
+        private String f30481f = "";
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private int f31259a = -1;
+        private int f30476a = -1;
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public String m421b() {
-            return this.f31260b;
+        public String m420b() {
+            return this.f30477b;
         }
 
         public String c() {
-            return this.f31261c;
+            return this.f30478c;
         }
 
         public String d() {
-            return this.f31262d;
+            return this.f30479d;
         }
 
         public String e() {
-            return this.f31263e;
+            return this.f30480e;
         }
 
         public String f() {
-            return this.f31264f;
+            return this.f30481f;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public String m419a() {
+        public String m418a() {
             return this.f286a;
         }
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public boolean m422b() {
+        public boolean m421b() {
             return this.f288b;
         }
 
         /* JADX INFO: renamed from: c, reason: collision with other method in class */
-        public boolean m423c() {
+        public boolean m422c() {
             return this.f289c;
         }
 
         /* JADX INFO: renamed from: d, reason: collision with other method in class */
-        public boolean m424d() {
+        public boolean m423d() {
             return this.f290d;
         }
 
         /* JADX INFO: renamed from: e, reason: collision with other method in class */
-        public boolean m425e() {
+        public boolean m424e() {
             return this.f291e;
         }
 
         /* JADX INFO: renamed from: f, reason: collision with other method in class */
-        public boolean m426f() {
+        public boolean m425f() {
             return this.f292f;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m420a() {
+        public boolean m419a() {
             return this.f287a;
         }
 
         public c b(String str) {
             this.f288b = true;
-            this.f31260b = str;
+            this.f30477b = str;
             return this;
         }
 
         public c c(String str) {
             this.f289c = true;
-            this.f31261c = str;
+            this.f30478c = str;
             return this;
         }
 
         public c d(String str) {
             this.f290d = true;
-            this.f31262d = str;
+            this.f30479d = str;
             return this;
         }
 
         public c e(String str) {
             this.f291e = true;
-            this.f31263e = str;
+            this.f30480e = str;
             return this;
         }
 
         public c f(String str) {
             this.f292f = true;
-            this.f31264f = str;
+            this.f30481f = str;
             return this;
         }
 
@@ -739,86 +739,86 @@ public final class ey {
 
         @Override // com.xiaomi.push.e
         public int b() {
-            int iA = m420a() ? com.xiaomi.push.c.a(1, m419a()) : 0;
-            if (m422b()) {
-                iA += com.xiaomi.push.c.a(2, m421b());
+            int iA = m419a() ? com.xiaomi.push.c.a(1, m418a()) : 0;
+            if (m421b()) {
+                iA += com.xiaomi.push.c.a(2, m420b());
             }
-            if (m423c()) {
+            if (m422c()) {
                 iA += com.xiaomi.push.c.a(3, c());
             }
-            if (m424d()) {
+            if (m423d()) {
                 iA += com.xiaomi.push.c.a(4, d());
             }
-            if (m425e()) {
+            if (m424e()) {
                 iA += com.xiaomi.push.c.a(5, e());
             }
-            if (m426f()) {
+            if (m425f()) {
                 iA += com.xiaomi.push.c.a(6, f());
             }
-            this.f31259a = iA;
+            this.f30476a = iA;
             return iA;
         }
 
         @Override // com.xiaomi.push.e
         public void a(com.xiaomi.push.c cVar) throws IOException {
-            if (m420a()) {
-                cVar.m305a(1, m419a());
+            if (m419a()) {
+                cVar.m304a(1, m418a());
             }
-            if (m422b()) {
-                cVar.m305a(2, m421b());
+            if (m421b()) {
+                cVar.m304a(2, m420b());
             }
-            if (m423c()) {
-                cVar.m305a(3, c());
+            if (m422c()) {
+                cVar.m304a(3, c());
             }
-            if (m424d()) {
-                cVar.m305a(4, d());
+            if (m423d()) {
+                cVar.m304a(4, d());
             }
-            if (m425e()) {
-                cVar.m305a(5, e());
+            if (m424e()) {
+                cVar.m304a(5, e());
             }
-            if (m426f()) {
-                cVar.m305a(6, f());
+            if (m425f()) {
+                cVar.m304a(6, f());
             }
         }
 
         @Override // com.xiaomi.push.e
         public int a() {
-            if (this.f31259a < 0) {
+            if (this.f30476a < 0) {
                 b();
             }
-            return this.f31259a;
+            return this.f30476a;
         }
 
         @Override // com.xiaomi.push.e
         public c a(com.xiaomi.push.b bVar) throws com.xiaomi.push.d {
             while (true) {
-                int iM259a = bVar.m259a();
-                if (iM259a == 0) {
+                int iM258a = bVar.m258a();
+                if (iM258a == 0) {
                     break;
                 }
-                if (iM259a == 10) {
-                    a(bVar.m262a());
-                } else if (iM259a == 18) {
-                    b(bVar.m262a());
-                } else if (iM259a == 26) {
-                    c(bVar.m262a());
-                } else if (iM259a == 34) {
-                    d(bVar.m262a());
-                } else if (iM259a == 42) {
-                    e(bVar.m262a());
-                } else if (iM259a != 50) {
-                    if (!a(bVar, iM259a)) {
+                if (iM258a == 10) {
+                    a(bVar.m261a());
+                } else if (iM258a == 18) {
+                    b(bVar.m261a());
+                } else if (iM258a == 26) {
+                    c(bVar.m261a());
+                } else if (iM258a == 34) {
+                    d(bVar.m261a());
+                } else if (iM258a == 42) {
+                    e(bVar.m261a());
+                } else if (iM258a != 50) {
+                    if (!a(bVar, iM258a)) {
                         break;
                     }
                 } else {
-                    f(bVar.m262a());
+                    f(bVar.m261a());
                 }
             }
             return this;
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class d extends com.xiaomi.push.e {
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
@@ -828,10 +828,10 @@ public final class ey {
         private boolean f296c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private boolean f31268d;
+        private boolean f30485d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private boolean f31269e;
+        private boolean f30486e;
 
         /* JADX INFO: renamed from: b, reason: collision with other field name */
         private boolean f295b = false;
@@ -840,44 +840,44 @@ public final class ey {
         private String f293a = "";
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private String f31266b = "";
+        private String f30483b = "";
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private String f31267c = "";
+        private String f30484c = "";
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private int f31265a = -1;
+        private int f30482a = -1;
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public boolean m430b() {
+        public boolean m429b() {
             return this.f294a;
         }
 
         /* JADX INFO: renamed from: c, reason: collision with other method in class */
-        public boolean m431c() {
+        public boolean m430c() {
             return this.f296c;
         }
 
         public boolean d() {
-            return this.f31268d;
+            return this.f30485d;
         }
 
         public boolean e() {
-            return this.f31269e;
+            return this.f30486e;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m428a() {
+        public boolean m427a() {
             return this.f295b;
         }
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public String m429b() {
-            return this.f31266b;
+        public String m428b() {
+            return this.f30483b;
         }
 
         public String c() {
-            return this.f31267c;
+            return this.f30484c;
         }
 
         public d a(boolean z) {
@@ -887,35 +887,35 @@ public final class ey {
         }
 
         public d b(String str) {
-            this.f31268d = true;
-            this.f31266b = str;
+            this.f30485d = true;
+            this.f30483b = str;
             return this;
         }
 
         public d c(String str) {
-            this.f31269e = true;
-            this.f31267c = str;
+            this.f30486e = true;
+            this.f30484c = str;
             return this;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public String m427a() {
+        public String m426a() {
             return this.f293a;
         }
 
         @Override // com.xiaomi.push.e
         public int b() {
-            int iA = m430b() ? com.xiaomi.push.c.a(1, m428a()) : 0;
-            if (m431c()) {
-                iA += com.xiaomi.push.c.a(2, m427a());
+            int iA = m429b() ? com.xiaomi.push.c.a(1, m427a()) : 0;
+            if (m430c()) {
+                iA += com.xiaomi.push.c.a(2, m426a());
             }
             if (d()) {
-                iA += com.xiaomi.push.c.a(3, m429b());
+                iA += com.xiaomi.push.c.a(3, m428b());
             }
             if (e()) {
                 iA += com.xiaomi.push.c.a(4, c());
             }
-            this.f31265a = iA;
+            this.f30482a = iA;
             return iA;
         }
 
@@ -927,47 +927,47 @@ public final class ey {
 
         @Override // com.xiaomi.push.e
         public void a(com.xiaomi.push.c cVar) throws IOException {
-            if (m430b()) {
-                cVar.m306a(1, m428a());
+            if (m429b()) {
+                cVar.m305a(1, m427a());
             }
-            if (m431c()) {
-                cVar.m305a(2, m427a());
+            if (m430c()) {
+                cVar.m304a(2, m426a());
             }
             if (d()) {
-                cVar.m305a(3, m429b());
+                cVar.m304a(3, m428b());
             }
             if (e()) {
-                cVar.m305a(4, c());
+                cVar.m304a(4, c());
             }
         }
 
         @Override // com.xiaomi.push.e
         public int a() {
-            if (this.f31265a < 0) {
+            if (this.f30482a < 0) {
                 b();
             }
-            return this.f31265a;
+            return this.f30482a;
         }
 
         @Override // com.xiaomi.push.e
         public d a(com.xiaomi.push.b bVar) throws com.xiaomi.push.d {
             while (true) {
-                int iM259a = bVar.m259a();
-                if (iM259a == 0) {
+                int iM258a = bVar.m258a();
+                if (iM258a == 0) {
                     break;
                 }
-                if (iM259a == 8) {
-                    a(bVar.m265a());
-                } else if (iM259a == 18) {
-                    a(bVar.m262a());
-                } else if (iM259a == 26) {
-                    b(bVar.m262a());
-                } else if (iM259a != 34) {
-                    if (!a(bVar, iM259a)) {
+                if (iM258a == 8) {
+                    a(bVar.m264a());
+                } else if (iM258a == 18) {
+                    a(bVar.m261a());
+                } else if (iM258a == 26) {
+                    b(bVar.m261a());
+                } else if (iM258a != 34) {
+                    if (!a(bVar, iM258a)) {
                         break;
                     }
                 } else {
-                    c(bVar.m262a());
+                    c(bVar.m261a());
                 }
             }
             return this;
@@ -978,7 +978,7 @@ public final class ey {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class e extends com.xiaomi.push.e {
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
@@ -997,13 +997,13 @@ public final class ey {
         private boolean f305c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private int f31273d;
+        private int f30490d;
 
         /* JADX INFO: renamed from: d, reason: collision with other field name */
         private boolean f307d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private int f31274e;
+        private int f30491e;
 
         /* JADX INFO: renamed from: e, reason: collision with other field name */
         private boolean f309e;
@@ -1012,24 +1012,24 @@ public final class ey {
         private boolean f310f;
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        private boolean f31276g;
+        private boolean f30493g;
 
         /* JADX INFO: renamed from: h, reason: collision with root package name */
-        private boolean f31277h;
+        private boolean f30494h;
 
         /* JADX INFO: renamed from: i, reason: collision with root package name */
-        private boolean f31278i;
+        private boolean f30495i;
         private boolean j;
         private boolean k;
 
         /* JADX INFO: renamed from: l, reason: collision with root package name */
-        private boolean f31279l;
+        private boolean f30496l;
 
         /* JADX INFO: renamed from: m, reason: collision with root package name */
-        private boolean f31280m;
+        private boolean f30497m;
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private int f31270a = 0;
+        private int f30487a = 0;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private String f299a = "";
@@ -1041,7 +1041,7 @@ public final class ey {
         private String f304c = "";
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private int f31271b = 0;
+        private int f30488b = 0;
 
         /* JADX INFO: renamed from: d, reason: collision with other field name */
         private String f306d = "";
@@ -1050,56 +1050,56 @@ public final class ey {
         private String f308e = "";
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private String f31275f = "";
+        private String f30492f = "";
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private b f298a = null;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private int f31272c = 0;
+        private int f30489c = 0;
 
         public e() {
-            com.xiaomi.push.a aVar = com.xiaomi.push.a.f31002a;
+            com.xiaomi.push.a aVar = com.xiaomi.push.a.f30219a;
             this.f297a = aVar;
             this.f301b = aVar;
-            this.f31273d = 0;
-            this.f31274e = -1;
+            this.f30490d = 0;
+            this.f30491e = -1;
         }
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public boolean m438b() {
+        public boolean m437b() {
             return this.f303b;
         }
 
         public int c() {
-            return this.f31270a;
+            return this.f30487a;
         }
 
         /* JADX INFO: renamed from: d, reason: collision with other method in class */
-        public boolean m442d() {
+        public boolean m441d() {
             return this.f307d;
         }
 
         /* JADX INFO: renamed from: e, reason: collision with other method in class */
-        public boolean m444e() {
+        public boolean m443e() {
             return this.f309e;
         }
 
         /* JADX INFO: renamed from: f, reason: collision with other method in class */
-        public boolean m446f() {
+        public boolean m445f() {
             return this.f310f;
         }
 
         public boolean g() {
-            return this.f31276g;
+            return this.f30493g;
         }
 
         public boolean h() {
-            return this.f31277h;
+            return this.f30494h;
         }
 
         public boolean i() {
-            return this.f31278i;
+            return this.f30495i;
         }
 
         public boolean j() {
@@ -1111,45 +1111,45 @@ public final class ey {
         }
 
         public boolean l() {
-            return this.f31279l;
+            return this.f30496l;
         }
 
         public boolean m() {
-            return this.f31280m;
+            return this.f30497m;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m435a() {
+        public boolean m434a() {
             return this.f300a;
         }
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public String m437b() {
+        public String m436b() {
             return this.f302b;
         }
 
         /* JADX INFO: renamed from: c, reason: collision with other method in class */
-        public boolean m440c() {
+        public boolean m439c() {
             return this.f305c;
         }
 
         public int d() {
-            return this.f31271b;
+            return this.f30488b;
         }
 
         /* JADX INFO: renamed from: e, reason: collision with other method in class */
-        public String m443e() {
+        public String m442e() {
             return this.f308e;
         }
 
         /* JADX INFO: renamed from: f, reason: collision with other method in class */
-        public String m445f() {
-            return this.f31275f;
+        public String m444f() {
+            return this.f30492f;
         }
 
-        public e a(int i10) {
+        public e a(int i7) {
             this.f300a = true;
-            this.f31270a = i10;
+            this.f30487a = i7;
             return this;
         }
 
@@ -1160,24 +1160,24 @@ public final class ey {
         }
 
         /* JADX INFO: renamed from: c, reason: collision with other method in class */
-        public String m439c() {
+        public String m438c() {
             return this.f304c;
         }
 
         /* JADX INFO: renamed from: d, reason: collision with other method in class */
-        public String m441d() {
+        public String m440d() {
             return this.f306d;
         }
 
         public e e(String str) {
-            this.f31276g = true;
+            this.f30493g = true;
             this.f308e = str;
             return this;
         }
 
         public e f(String str) {
-            this.f31277h = true;
-            this.f31275f = str;
+            this.f30494h = true;
+            this.f30492f = str;
             return this;
         }
 
@@ -1194,22 +1194,22 @@ public final class ey {
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public String m434a() {
+        public String m433a() {
             return this.f299a;
         }
 
-        public e b(int i10) {
+        public e b(int i7) {
             this.f309e = true;
-            this.f31271b = i10;
+            this.f30488b = i7;
             return this;
         }
 
         public int e() {
-            return this.f31272c;
+            return this.f30489c;
         }
 
         public int f() {
-            return this.f31273d;
+            return this.f30490d;
         }
 
         public e a(String str) {
@@ -1218,86 +1218,86 @@ public final class ey {
             return this;
         }
 
-        public e c(int i10) {
+        public e c(int i7) {
             this.j = true;
-            this.f31272c = i10;
+            this.f30489c = i7;
             return this;
         }
 
-        public e d(int i10) {
-            this.f31280m = true;
-            this.f31273d = i10;
+        public e d(int i7) {
+            this.f30497m = true;
+            this.f30490d = i7;
             return this;
         }
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public com.xiaomi.push.a m436b() {
+        public com.xiaomi.push.a m435b() {
             return this.f301b;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public b m433a() {
+        public b m432a() {
             return this.f298a;
         }
 
         public e b(com.xiaomi.push.a aVar) {
-            this.f31279l = true;
+            this.f30496l = true;
             this.f301b = aVar;
             return this;
         }
 
         public e a(b bVar) {
             bVar.getClass();
-            this.f31278i = true;
+            this.f30495i = true;
             this.f298a = bVar;
             return this;
         }
 
         @Override // com.xiaomi.push.e
         public int b() {
-            int iB = m435a() ? com.xiaomi.push.c.b(1, c()) : 0;
-            if (m438b()) {
-                iB += com.xiaomi.push.c.a(2, m434a());
+            int iB = m434a() ? com.xiaomi.push.c.b(1, c()) : 0;
+            if (m437b()) {
+                iB += com.xiaomi.push.c.a(2, m433a());
             }
-            if (m440c()) {
-                iB += com.xiaomi.push.c.a(3, m437b());
+            if (m439c()) {
+                iB += com.xiaomi.push.c.a(3, m436b());
             }
-            if (m442d()) {
-                iB += com.xiaomi.push.c.a(4, m439c());
+            if (m441d()) {
+                iB += com.xiaomi.push.c.a(4, m438c());
             }
-            if (m444e()) {
+            if (m443e()) {
                 iB += com.xiaomi.push.c.a(5, d());
             }
-            if (m446f()) {
-                iB += com.xiaomi.push.c.a(6, m441d());
+            if (m445f()) {
+                iB += com.xiaomi.push.c.a(6, m440d());
             }
             if (g()) {
-                iB += com.xiaomi.push.c.a(7, m443e());
+                iB += com.xiaomi.push.c.a(7, m442e());
             }
             if (h()) {
-                iB += com.xiaomi.push.c.a(8, m445f());
+                iB += com.xiaomi.push.c.a(8, m444f());
             }
             if (i()) {
-                iB += com.xiaomi.push.c.a(9, (com.xiaomi.push.e) m433a());
+                iB += com.xiaomi.push.c.a(9, (com.xiaomi.push.e) m432a());
             }
             if (j()) {
                 iB += com.xiaomi.push.c.a(10, e());
             }
             if (k()) {
-                iB += com.xiaomi.push.c.a(11, m432a());
+                iB += com.xiaomi.push.c.a(11, m431a());
             }
             if (l()) {
-                iB += com.xiaomi.push.c.a(12, m436b());
+                iB += com.xiaomi.push.c.a(12, m435b());
             }
             if (m()) {
                 iB += com.xiaomi.push.c.a(13, f());
             }
-            this.f31274e = iB;
+            this.f30491e = iB;
             return iB;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public com.xiaomi.push.a m432a() {
+        public com.xiaomi.push.a m431a() {
             return this.f297a;
         }
 
@@ -1309,85 +1309,85 @@ public final class ey {
 
         @Override // com.xiaomi.push.e
         public void a(com.xiaomi.push.c cVar) throws IOException {
-            if (m435a()) {
-                cVar.m314b(1, c());
+            if (m434a()) {
+                cVar.m313b(1, c());
             }
-            if (m438b()) {
-                cVar.m305a(2, m434a());
+            if (m437b()) {
+                cVar.m304a(2, m433a());
             }
-            if (m440c()) {
-                cVar.m305a(3, m437b());
+            if (m439c()) {
+                cVar.m304a(3, m436b());
             }
-            if (m442d()) {
-                cVar.m305a(4, m439c());
+            if (m441d()) {
+                cVar.m304a(4, m438c());
             }
-            if (m444e()) {
-                cVar.m301a(5, d());
+            if (m443e()) {
+                cVar.m300a(5, d());
             }
-            if (m446f()) {
-                cVar.m305a(6, m441d());
+            if (m445f()) {
+                cVar.m304a(6, m440d());
             }
             if (g()) {
-                cVar.m305a(7, m443e());
+                cVar.m304a(7, m442e());
             }
             if (h()) {
-                cVar.m305a(8, m445f());
+                cVar.m304a(8, m444f());
             }
             if (i()) {
-                cVar.m304a(9, (com.xiaomi.push.e) m433a());
+                cVar.m303a(9, (com.xiaomi.push.e) m432a());
             }
             if (j()) {
-                cVar.m301a(10, e());
+                cVar.m300a(10, e());
             }
             if (k()) {
-                cVar.m303a(11, m432a());
+                cVar.m302a(11, m431a());
             }
             if (l()) {
-                cVar.m303a(12, m436b());
+                cVar.m302a(12, m435b());
             }
             if (m()) {
-                cVar.m301a(13, f());
+                cVar.m300a(13, f());
             }
         }
 
         @Override // com.xiaomi.push.e
         public int a() {
-            if (this.f31274e < 0) {
+            if (this.f30491e < 0) {
                 b();
             }
-            return this.f31274e;
+            return this.f30491e;
         }
 
         @Override // com.xiaomi.push.e
         public e a(com.xiaomi.push.b bVar) throws com.xiaomi.push.d {
             while (true) {
-                int iM259a = bVar.m259a();
-                switch (iM259a) {
+                int iM258a = bVar.m258a();
+                switch (iM258a) {
                     case 0:
                         break;
                     case 8:
                         a(bVar.c());
                         break;
                     case 18:
-                        a(bVar.m262a());
+                        a(bVar.m261a());
                         break;
                     case 26:
-                        b(bVar.m262a());
+                        b(bVar.m261a());
                         break;
                     case 34:
-                        c(bVar.m262a());
+                        c(bVar.m261a());
                         break;
                     case ErrorCode.MISSING_REQUIRED_ARGUMENTS /* 40 */:
-                        b(bVar.m268b());
+                        b(bVar.m267b());
                         break;
                     case 50:
-                        d(bVar.m262a());
+                        d(bVar.m261a());
                         break;
                     case 58:
-                        e(bVar.m262a());
+                        e(bVar.m261a());
                         break;
                     case 66:
-                        f(bVar.m262a());
+                        f(bVar.m261a());
                         break;
                     case 74:
                         b bVar2 = new b();
@@ -1395,19 +1395,19 @@ public final class ey {
                         a(bVar2);
                         break;
                     case ClientSdkgate.Notification.SYSTEM_CONTENT_FIELD_NUMBER /* 80 */:
-                        c(bVar.m268b());
+                        c(bVar.m267b());
                         break;
                     case 90:
-                        a(bVar.m261a());
+                        a(bVar.m260a());
                         break;
                     case 98:
-                        b(bVar.m261a());
+                        b(bVar.m260a());
                         break;
                     case 104:
-                        d(bVar.m268b());
+                        d(bVar.m267b());
                         break;
                     default:
-                        if (!a(bVar, iM259a)) {
+                        if (!a(bVar, iM258a)) {
                         }
                         break;
                 }
@@ -1416,7 +1416,7 @@ public final class ey {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class f extends com.xiaomi.push.e {
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
@@ -1426,47 +1426,47 @@ public final class ey {
         private boolean f314b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private boolean f31283c;
+        private boolean f30500c;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private String f312a = "";
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private String f31282b = "";
+        private String f30499b = "";
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private b f311a = null;
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private int f31281a = -1;
+        private int f30498a = -1;
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public String m450b() {
-            return this.f31282b;
+        public String m449b() {
+            return this.f30499b;
         }
 
         public boolean c() {
-            return this.f31283c;
+            return this.f30500c;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public String m448a() {
+        public String m447a() {
             return this.f312a;
         }
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public boolean m451b() {
+        public boolean m450b() {
             return this.f314b;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m449a() {
+        public boolean m448a() {
             return this.f313a;
         }
 
         public f b(String str) {
             this.f314b = true;
-            this.f31282b = str;
+            this.f30499b = str;
             return this;
         }
 
@@ -1478,63 +1478,63 @@ public final class ey {
 
         @Override // com.xiaomi.push.e
         public int b() {
-            int iA = m449a() ? com.xiaomi.push.c.a(1, m448a()) : 0;
-            if (m451b()) {
-                iA += com.xiaomi.push.c.a(2, m450b());
+            int iA = m448a() ? com.xiaomi.push.c.a(1, m447a()) : 0;
+            if (m450b()) {
+                iA += com.xiaomi.push.c.a(2, m449b());
             }
             if (c()) {
-                iA += com.xiaomi.push.c.a(3, (com.xiaomi.push.e) m447a());
+                iA += com.xiaomi.push.c.a(3, (com.xiaomi.push.e) m446a());
             }
-            this.f31281a = iA;
+            this.f30498a = iA;
             return iA;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public b m447a() {
+        public b m446a() {
             return this.f311a;
         }
 
         public f a(b bVar) {
             bVar.getClass();
-            this.f31283c = true;
+            this.f30500c = true;
             this.f311a = bVar;
             return this;
         }
 
         @Override // com.xiaomi.push.e
         public void a(com.xiaomi.push.c cVar) throws IOException {
-            if (m449a()) {
-                cVar.m305a(1, m448a());
+            if (m448a()) {
+                cVar.m304a(1, m447a());
             }
-            if (m451b()) {
-                cVar.m305a(2, m450b());
+            if (m450b()) {
+                cVar.m304a(2, m449b());
             }
             if (c()) {
-                cVar.m304a(3, (com.xiaomi.push.e) m447a());
+                cVar.m303a(3, (com.xiaomi.push.e) m446a());
             }
         }
 
         @Override // com.xiaomi.push.e
         public int a() {
-            if (this.f31281a < 0) {
+            if (this.f30498a < 0) {
                 b();
             }
-            return this.f31281a;
+            return this.f30498a;
         }
 
         @Override // com.xiaomi.push.e
         public f a(com.xiaomi.push.b bVar) throws com.xiaomi.push.d {
             while (true) {
-                int iM259a = bVar.m259a();
-                if (iM259a == 0) {
+                int iM258a = bVar.m258a();
+                if (iM258a == 0) {
                     break;
                 }
-                if (iM259a == 10) {
-                    a(bVar.m262a());
-                } else if (iM259a == 18) {
-                    b(bVar.m262a());
-                } else if (iM259a != 26) {
-                    if (!a(bVar, iM259a)) {
+                if (iM258a == 10) {
+                    a(bVar.m261a());
+                } else if (iM258a == 18) {
+                    b(bVar.m261a());
+                } else if (iM258a != 26) {
+                    if (!a(bVar, iM258a)) {
                         break;
                     }
                 } else {
@@ -1551,7 +1551,7 @@ public final class ey {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class g extends com.xiaomi.push.e {
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
@@ -1567,52 +1567,52 @@ public final class ey {
         private String f315a = "";
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private String f31285b = "";
+        private String f30502b = "";
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private String f31286c = "";
+        private String f30503c = "";
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private int f31284a = -1;
+        private int f30501a = -1;
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public String m454b() {
-            return this.f31285b;
+        public String m453b() {
+            return this.f30502b;
         }
 
         public String c() {
-            return this.f31286c;
+            return this.f30503c;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public String m452a() {
+        public String m451a() {
             return this.f315a;
         }
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public boolean m455b() {
+        public boolean m454b() {
             return this.f317b;
         }
 
         /* JADX INFO: renamed from: c, reason: collision with other method in class */
-        public boolean m456c() {
+        public boolean m455c() {
             return this.f318c;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m453a() {
+        public boolean m452a() {
             return this.f316a;
         }
 
         public g b(String str) {
             this.f317b = true;
-            this.f31285b = str;
+            this.f30502b = str;
             return this;
         }
 
         public g c(String str) {
             this.f318c = true;
-            this.f31286c = str;
+            this.f30503c = str;
             return this;
         }
 
@@ -1624,55 +1624,55 @@ public final class ey {
 
         @Override // com.xiaomi.push.e
         public int b() {
-            int iA = m453a() ? com.xiaomi.push.c.a(1, m452a()) : 0;
-            if (m455b()) {
-                iA += com.xiaomi.push.c.a(2, m454b());
+            int iA = m452a() ? com.xiaomi.push.c.a(1, m451a()) : 0;
+            if (m454b()) {
+                iA += com.xiaomi.push.c.a(2, m453b());
             }
-            if (m456c()) {
+            if (m455c()) {
                 iA += com.xiaomi.push.c.a(3, c());
             }
-            this.f31284a = iA;
+            this.f30501a = iA;
             return iA;
         }
 
         @Override // com.xiaomi.push.e
         public void a(com.xiaomi.push.c cVar) throws IOException {
-            if (m453a()) {
-                cVar.m305a(1, m452a());
+            if (m452a()) {
+                cVar.m304a(1, m451a());
             }
-            if (m455b()) {
-                cVar.m305a(2, m454b());
+            if (m454b()) {
+                cVar.m304a(2, m453b());
             }
-            if (m456c()) {
-                cVar.m305a(3, c());
+            if (m455c()) {
+                cVar.m304a(3, c());
             }
         }
 
         @Override // com.xiaomi.push.e
         public int a() {
-            if (this.f31284a < 0) {
+            if (this.f30501a < 0) {
                 b();
             }
-            return this.f31284a;
+            return this.f30501a;
         }
 
         @Override // com.xiaomi.push.e
         public g a(com.xiaomi.push.b bVar) throws com.xiaomi.push.d {
             while (true) {
-                int iM259a = bVar.m259a();
-                if (iM259a == 0) {
+                int iM258a = bVar.m258a();
+                if (iM258a == 0) {
                     break;
                 }
-                if (iM259a == 10) {
-                    a(bVar.m262a());
-                } else if (iM259a == 18) {
-                    b(bVar.m262a());
-                } else if (iM259a != 26) {
-                    if (!a(bVar, iM259a)) {
+                if (iM258a == 10) {
+                    a(bVar.m261a());
+                } else if (iM258a == 18) {
+                    b(bVar.m261a());
+                } else if (iM258a != 26) {
+                    if (!a(bVar, iM258a)) {
                         break;
                     }
                 } else {
-                    c(bVar.m262a());
+                    c(bVar.m261a());
                 }
             }
             return this;
@@ -1683,7 +1683,7 @@ public final class ey {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class h extends com.xiaomi.push.e {
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
@@ -1693,46 +1693,46 @@ public final class ey {
         private boolean f321b;
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private int f31287a = 0;
+        private int f30504a = 0;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private String f319a = "";
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private int f31288b = -1;
+        private int f30505b = -1;
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public boolean m459b() {
+        public boolean m458b() {
             return this.f321b;
         }
 
         public int c() {
-            return this.f31287a;
+            return this.f30504a;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m458a() {
+        public boolean m457a() {
             return this.f320a;
         }
 
         @Override // com.xiaomi.push.e
         public int b() {
-            int iA = m458a() ? com.xiaomi.push.c.a(1, c()) : 0;
-            if (m459b()) {
-                iA += com.xiaomi.push.c.a(2, m457a());
+            int iA = m457a() ? com.xiaomi.push.c.a(1, c()) : 0;
+            if (m458b()) {
+                iA += com.xiaomi.push.c.a(2, m456a());
             }
-            this.f31288b = iA;
+            this.f30505b = iA;
             return iA;
         }
 
-        public h a(int i10) {
+        public h a(int i7) {
             this.f320a = true;
-            this.f31287a = i10;
+            this.f30504a = i7;
             return this;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public String m457a() {
+        public String m456a() {
             return this.f319a;
         }
 
@@ -1744,37 +1744,37 @@ public final class ey {
 
         @Override // com.xiaomi.push.e
         public void a(com.xiaomi.push.c cVar) throws IOException {
-            if (m458a()) {
-                cVar.m301a(1, c());
+            if (m457a()) {
+                cVar.m300a(1, c());
             }
-            if (m459b()) {
-                cVar.m305a(2, m457a());
+            if (m458b()) {
+                cVar.m304a(2, m456a());
             }
         }
 
         @Override // com.xiaomi.push.e
         public int a() {
-            if (this.f31288b < 0) {
+            if (this.f30505b < 0) {
                 b();
             }
-            return this.f31288b;
+            return this.f30505b;
         }
 
         @Override // com.xiaomi.push.e
         public h a(com.xiaomi.push.b bVar) throws com.xiaomi.push.d {
             while (true) {
-                int iM259a = bVar.m259a();
-                if (iM259a == 0) {
+                int iM258a = bVar.m258a();
+                if (iM258a == 0) {
                     break;
                 }
-                if (iM259a == 8) {
-                    a(bVar.m268b());
-                } else if (iM259a != 18) {
-                    if (!a(bVar, iM259a)) {
+                if (iM258a == 8) {
+                    a(bVar.m267b());
+                } else if (iM258a != 18) {
+                    if (!a(bVar, iM258a)) {
                         break;
                     }
                 } else {
-                    a(bVar.m262a());
+                    a(bVar.m261a());
                 }
             }
             return this;
@@ -1785,32 +1785,32 @@ public final class ey {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class i extends com.xiaomi.push.e {
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private boolean f323a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
-        private com.xiaomi.push.a f322a = com.xiaomi.push.a.f31002a;
+        private com.xiaomi.push.a f322a = com.xiaomi.push.a.f30219a;
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private int f31289a = -1;
+        private int f30506a = -1;
 
         @Override // com.xiaomi.push.e
         public int b() {
-            int iA = m461a() ? com.xiaomi.push.c.a(1, m460a()) : 0;
-            this.f31289a = iA;
+            int iA = m460a() ? com.xiaomi.push.c.a(1, m459a()) : 0;
+            this.f30506a = iA;
             return iA;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public com.xiaomi.push.a m460a() {
+        public com.xiaomi.push.a m459a() {
             return this.f322a;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m461a() {
+        public boolean m460a() {
             return this.f323a;
         }
 
@@ -1822,32 +1822,32 @@ public final class ey {
 
         @Override // com.xiaomi.push.e
         public void a(com.xiaomi.push.c cVar) throws IOException {
-            if (m461a()) {
-                cVar.m303a(1, m460a());
+            if (m460a()) {
+                cVar.m302a(1, m459a());
             }
         }
 
         @Override // com.xiaomi.push.e
         public int a() {
-            if (this.f31289a < 0) {
+            if (this.f30506a < 0) {
                 b();
             }
-            return this.f31289a;
+            return this.f30506a;
         }
 
         @Override // com.xiaomi.push.e
         public i a(com.xiaomi.push.b bVar) throws com.xiaomi.push.d {
             while (true) {
-                int iM259a = bVar.m259a();
-                if (iM259a == 0) {
+                int iM258a = bVar.m258a();
+                if (iM258a == 0) {
                     break;
                 }
-                if (iM259a != 10) {
-                    if (!a(bVar, iM259a)) {
+                if (iM258a != 10) {
+                    if (!a(bVar, iM258a)) {
                         break;
                     }
                 } else {
-                    a(bVar.m261a());
+                    a(bVar.m260a());
                 }
             }
             return this;
@@ -1858,46 +1858,46 @@ public final class ey {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class j extends com.xiaomi.push.e {
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private boolean f326a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private boolean f31291b;
+        private boolean f30508b;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
-        private com.xiaomi.push.a f324a = com.xiaomi.push.a.f31002a;
+        private com.xiaomi.push.a f324a = com.xiaomi.push.a.f30219a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private b f325a = null;
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private int f31290a = -1;
+        private int f30507a = -1;
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public boolean m465b() {
-            return this.f31291b;
+        public boolean m464b() {
+            return this.f30508b;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public com.xiaomi.push.a m462a() {
+        public com.xiaomi.push.a m461a() {
             return this.f324a;
         }
 
         @Override // com.xiaomi.push.e
         public int b() {
-            int iA = m464a() ? com.xiaomi.push.c.a(1, m462a()) : 0;
-            if (m465b()) {
-                iA += com.xiaomi.push.c.a(2, (com.xiaomi.push.e) m463a());
+            int iA = m463a() ? com.xiaomi.push.c.a(1, m461a()) : 0;
+            if (m464b()) {
+                iA += com.xiaomi.push.c.a(2, (com.xiaomi.push.e) m462a());
             }
-            this.f31290a = iA;
+            this.f30507a = iA;
             return iA;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m464a() {
+        public boolean m463a() {
             return this.f326a;
         }
 
@@ -1908,46 +1908,46 @@ public final class ey {
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public b m463a() {
+        public b m462a() {
             return this.f325a;
         }
 
         public j a(b bVar) {
             bVar.getClass();
-            this.f31291b = true;
+            this.f30508b = true;
             this.f325a = bVar;
             return this;
         }
 
         @Override // com.xiaomi.push.e
         public void a(com.xiaomi.push.c cVar) throws IOException {
-            if (m464a()) {
-                cVar.m303a(1, m462a());
+            if (m463a()) {
+                cVar.m302a(1, m461a());
             }
-            if (m465b()) {
-                cVar.m304a(2, (com.xiaomi.push.e) m463a());
+            if (m464b()) {
+                cVar.m303a(2, (com.xiaomi.push.e) m462a());
             }
         }
 
         @Override // com.xiaomi.push.e
         public int a() {
-            if (this.f31290a < 0) {
+            if (this.f30507a < 0) {
                 b();
             }
-            return this.f31290a;
+            return this.f30507a;
         }
 
         @Override // com.xiaomi.push.e
         public j a(com.xiaomi.push.b bVar) throws com.xiaomi.push.d {
             while (true) {
-                int iM259a = bVar.m259a();
-                if (iM259a == 0) {
+                int iM258a = bVar.m258a();
+                if (iM258a == 0) {
                     break;
                 }
-                if (iM259a == 10) {
-                    a(bVar.m261a());
-                } else if (iM259a != 18) {
-                    if (!a(bVar, iM259a)) {
+                if (iM258a == 10) {
+                    a(bVar.m260a());
+                } else if (iM258a != 18) {
+                    if (!a(bVar, iM258a)) {
                         break;
                     }
                 } else {
@@ -1964,7 +1964,7 @@ public final class ey {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class k extends com.xiaomi.push.e {
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
@@ -1974,16 +1974,16 @@ public final class ey {
         private boolean f332b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private boolean f31294c;
+        private boolean f30511c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private boolean f31295d;
+        private boolean f30512d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private boolean f31296e;
+        private boolean f30513e;
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        private boolean f31298g;
+        private boolean f30515g;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private String f328a = "";
@@ -1998,56 +1998,56 @@ public final class ey {
         private long f330b = 0;
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private boolean f31297f = false;
+        private boolean f30514f = false;
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private int f31292a = 0;
+        private int f30509a = 0;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private int f31293b = -1;
+        private int f30510b = -1;
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public String m470b() {
+        public String m469b() {
             return this.f331b;
         }
 
         /* JADX INFO: renamed from: c, reason: collision with other method in class */
-        public boolean m472c() {
-            return this.f31294c;
+        public boolean m471c() {
+            return this.f30511c;
         }
 
         public boolean d() {
-            return this.f31295d;
+            return this.f30512d;
         }
 
         public boolean e() {
-            return this.f31297f;
+            return this.f30514f;
         }
 
         public boolean f() {
-            return this.f31296e;
+            return this.f30513e;
         }
 
         public boolean g() {
-            return this.f31298g;
+            return this.f30515g;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public String m467a() {
+        public String m466a() {
             return this.f328a;
         }
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public boolean m471b() {
+        public boolean m470b() {
             return this.f332b;
         }
 
         public int c() {
-            return this.f31292a;
+            return this.f30509a;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public boolean m468a() {
+        public boolean m467a() {
             return this.f329a;
         }
 
@@ -2064,38 +2064,38 @@ public final class ey {
         }
 
         /* JADX INFO: renamed from: b, reason: collision with other method in class */
-        public long m469b() {
+        public long m468b() {
             return this.f330b;
         }
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        public long m466a() {
+        public long m465a() {
             return this.f327a;
         }
 
         public k b(long j) {
-            this.f31295d = true;
+            this.f30512d = true;
             this.f330b = j;
             return this;
         }
 
         public k a(long j) {
-            this.f31294c = true;
+            this.f30511c = true;
             this.f327a = j;
             return this;
         }
 
         @Override // com.xiaomi.push.e
         public int b() {
-            int iA = m468a() ? com.xiaomi.push.c.a(1, m467a()) : 0;
-            if (m471b()) {
-                iA += com.xiaomi.push.c.a(2, m470b());
+            int iA = m467a() ? com.xiaomi.push.c.a(1, m466a()) : 0;
+            if (m470b()) {
+                iA += com.xiaomi.push.c.a(2, m469b());
             }
-            if (m472c()) {
-                iA += com.xiaomi.push.c.a(3, m466a());
+            if (m471c()) {
+                iA += com.xiaomi.push.c.a(3, m465a());
             }
             if (d()) {
-                iA += com.xiaomi.push.c.a(4, m469b());
+                iA += com.xiaomi.push.c.a(4, m468b());
             }
             if (f()) {
                 iA += com.xiaomi.push.c.a(5, e());
@@ -2103,75 +2103,75 @@ public final class ey {
             if (g()) {
                 iA += com.xiaomi.push.c.a(6, c());
             }
-            this.f31293b = iA;
+            this.f30510b = iA;
             return iA;
         }
 
         public k a(boolean z) {
-            this.f31296e = true;
-            this.f31297f = z;
+            this.f30513e = true;
+            this.f30514f = z;
             return this;
         }
 
-        public k a(int i10) {
-            this.f31298g = true;
-            this.f31292a = i10;
+        public k a(int i7) {
+            this.f30515g = true;
+            this.f30509a = i7;
             return this;
         }
 
         @Override // com.xiaomi.push.e
         public void a(com.xiaomi.push.c cVar) throws IOException {
-            if (m468a()) {
-                cVar.m305a(1, m467a());
+            if (m467a()) {
+                cVar.m304a(1, m466a());
             }
-            if (m471b()) {
-                cVar.m305a(2, m470b());
+            if (m470b()) {
+                cVar.m304a(2, m469b());
             }
-            if (m472c()) {
-                cVar.m302a(3, m466a());
+            if (m471c()) {
+                cVar.m301a(3, m465a());
             }
             if (d()) {
-                cVar.m302a(4, m469b());
+                cVar.m301a(4, m468b());
             }
             if (f()) {
-                cVar.m306a(5, e());
+                cVar.m305a(5, e());
             }
             if (g()) {
-                cVar.m301a(6, c());
+                cVar.m300a(6, c());
             }
         }
 
         @Override // com.xiaomi.push.e
         public int a() {
-            if (this.f31293b < 0) {
+            if (this.f30510b < 0) {
                 b();
             }
-            return this.f31293b;
+            return this.f30510b;
         }
 
         @Override // com.xiaomi.push.e
         public k a(com.xiaomi.push.b bVar) throws com.xiaomi.push.d {
             while (true) {
-                int iM259a = bVar.m259a();
-                if (iM259a == 0) {
+                int iM258a = bVar.m258a();
+                if (iM258a == 0) {
                     break;
                 }
-                if (iM259a == 10) {
-                    a(bVar.m262a());
-                } else if (iM259a == 18) {
-                    b(bVar.m262a());
-                } else if (iM259a == 24) {
-                    a(bVar.m260a());
-                } else if (iM259a == 32) {
-                    b(bVar.m260a());
-                } else if (iM259a == 40) {
-                    a(bVar.m265a());
-                } else if (iM259a != 48) {
-                    if (!a(bVar, iM259a)) {
+                if (iM258a == 10) {
+                    a(bVar.m261a());
+                } else if (iM258a == 18) {
+                    b(bVar.m261a());
+                } else if (iM258a == 24) {
+                    a(bVar.m259a());
+                } else if (iM258a == 32) {
+                    b(bVar.m259a());
+                } else if (iM258a == 40) {
+                    a(bVar.m264a());
+                } else if (iM258a != 48) {
+                    if (!a(bVar, iM258a)) {
                         break;
                     }
                 } else {
-                    a(bVar.m268b());
+                    a(bVar.m267b());
                 }
             }
             return this;

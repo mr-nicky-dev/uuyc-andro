@@ -5,7 +5,7 @@ import com.hihonor.push.framework.aidl.entity.PushTokenResult;
 import com.hihonor.push.sdk.common.data.ApiException;
 import com.hihonor.push.sdk.internal.HonorPushErrorEnum;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class e1 extends f1<PushTokenResult> {
     public e1(String str, IMessageEntity iMessageEntity) {
@@ -24,15 +24,15 @@ public class e1 extends f1<PushTokenResult> {
                 PushTokenResult pushTokenResult = (PushTokenResult) obj;
                 String pushToken = pushTokenResult.getPushToken();
                 try {
-                    d.f25414b.a(l.f25453e.a(), pushToken);
+                    d.f24647b.a(l.f24686e.a(), pushToken);
                 } catch (Exception unused) {
                 }
-                this.f25430a.a((TResult) pushTokenResult);
+                this.f24663a.a((TResult) pushTokenResult);
                 return;
             }
             apiException = HonorPushErrorEnum.ERROR_INTERNAL_ERROR.toApiException();
         }
         apiException.getErrorCode();
-        this.f25430a.a((Exception) apiException);
+        this.f24663a.a((Exception) apiException);
     }
 }

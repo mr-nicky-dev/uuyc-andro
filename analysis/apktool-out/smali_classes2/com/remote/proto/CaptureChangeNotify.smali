@@ -1,10 +1,10 @@
 .class public final Lcom/remote/proto/CaptureChangeNotify;
-.super Lac/k;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lcc/k;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public c:Lbc/m;
+.field public c:Ldc/m;
 
 .field public d:I
 
@@ -16,7 +16,7 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Lac/k;-><init>()V
+    invoke-direct {p0}, Lcc/k;-><init>()V
 
     .line 2
     .line 3
@@ -34,16 +34,16 @@
 
 
 # virtual methods
-.method public final a(Lbc/U3;)V
+.method public final a(Ldc/U3;)V
     .locals 1
 
     .line 1
-    invoke-super {p0, p1}, Lac/k;->a(Lbc/U3;)V
+    invoke-super {p0, p1}, Lcc/k;->a(Ldc/U3;)V
 
     .line 2
     .line 3
     .line 4
-    iget-object p1, p1, Lbc/U3;->k:Lbc/n;
+    iget-object p1, p1, Ldc/U3;->k:Ldc/n;
 
     .line 5
     .line 6
@@ -51,15 +51,15 @@
 
     .line 7
     .line 8
-    iget-object v0, p1, Lbc/n;->d:Lbc/m;
+    iget-object v0, p1, Ldc/n;->d:Ldc/m;
 
     .line 9
     .line 10
-    iput-object v0, p0, Lcom/remote/proto/CaptureChangeNotify;->c:Lbc/m;
+    iput-object v0, p0, Lcom/remote/proto/CaptureChangeNotify;->c:Ldc/m;
 
     .line 11
     .line 12
-    iget v0, p1, Lbc/n;->e:I
+    iget v0, p1, Ldc/n;->e:I
 
     .line 13
     .line 14
@@ -67,7 +67,7 @@
 
     .line 15
     .line 16
-    iget-object p1, p1, Lbc/n;->f:Ljava/lang/String;
+    iget-object p1, p1, Ldc/n;->f:Ljava/lang/String;
 
     .line 17
     .line 18

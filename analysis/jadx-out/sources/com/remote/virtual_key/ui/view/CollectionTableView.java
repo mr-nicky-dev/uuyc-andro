@@ -1,8 +1,8 @@
 package com.remote.virtual_key.ui.view;
 
-import Ne.d;
 import O8.M;
-import Oe.k;
+import Pe.d;
+import Qe.k;
 import android.content.Context;
 import android.view.LayoutInflater;
 import android.view.MotionEvent;
@@ -10,123 +10,123 @@ import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import com.netease.uuremote.R;
-import p025ba.n;
-import p077f3.b0;
-import p129ic.f;
-import p179m5.e;
-import p313vd.h;
+import p055da.o;
+import p079f3.b0;
+import p155kc.f;
+import p179m5.c;
+import p343xd.i;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class CollectionTableView extends ConstraintLayout {
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public final f f29944s;
+    public final f f29159s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public final boolean f29945t;
+    public final boolean f29160t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public final M f29946u;
+    public final M f29161u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public d f29947v;
+    public d f29162v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public Ne.f f29948w;
+    public Pe.f f29163w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public Ne.a f29949x;
+    public Pe.a f29164x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public Ne.a f29950y;
+    public Pe.a f29165y;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public CollectionTableView(Context context, f fVar, boolean z) {
         super(context, null, 0);
         k.e(fVar, "deviceAttr");
-        this.f29944s = fVar;
-        this.f29945t = z;
-        LayoutInflater.from(context).inflate(R.layout.f28945a2, this);
-        RecyclerView recyclerView = (RecyclerView) p179m5.a.u(this, R.id.recyclerView);
+        this.f29159s = fVar;
+        this.f29160t = z;
+        LayoutInflater.from(context).inflate(R.layout.a2, this);
+        RecyclerView recyclerView = (RecyclerView) c.t(this, R.id.recyclerView);
         if (recyclerView == null) {
             throw new NullPointerException("Missing required view with ID: ".concat(getResources().getResourceName(R.id.recyclerView)));
         }
-        this.f29946u = new M(this, recyclerView, 9);
-        setPadding(e.E(1), e.E(1), e.E(1), e.E(1));
-        setBackgroundResource(R.drawable.f28493qe);
-        n.v(recyclerView, e.G(9));
+        this.f29161u = new M(this, recyclerView, 9);
+        setPadding(D5.a.D(1), D5.a.D(1), D5.a.D(1), D5.a.D(1));
+        setBackgroundResource(R.drawable.qe);
+        o.v(recyclerView, D5.a.F(9));
         recyclerView.setOverScrollMode(2);
         recyclerView.setLayoutManager(new GridLayoutManager());
-        int iE = e.E(1);
-        recyclerView.i(new h(iE % 2 != 0 ? iE + 1 : iE));
-        recyclerView.f20103r.add(new p313vd.d(this, recyclerView));
+        int iD = D5.a.D(1);
+        recyclerView.i(new i(iD % 2 != 0 ? iD + 1 : iD));
+        recyclerView.f20654r.add(new p343xd.d(this, recyclerView));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public final int getCellHeight() {
-        return e.E(40);
+        return D5.a.D(40);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public final int getCellWidth() {
-        return e.E(64);
+        return D5.a.D(64);
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final boolean dispatchTouchEvent(MotionEvent motionEvent) {
-        d dVar = this.f29947v;
+        d dVar = this.f29162v;
         if (dVar == null) {
             return super.dispatchTouchEvent(motionEvent);
         }
         k.b(dVar);
-        if (((Boolean) dVar.e(motionEvent)).booleanValue()) {
+        if (((Boolean) dVar.f(motionEvent)).booleanValue()) {
             return true;
         }
         return super.dispatchTouchEvent(motionEvent);
     }
 
-    public final Ne.a getSelectedLockChecker() {
-        return this.f29950y;
+    public final Pe.a getSelectedLockChecker() {
+        return this.f29165y;
     }
 
-    public final Ne.a getSelectedSlotChecker() {
-        return this.f29949x;
+    public final Pe.a getSelectedSlotChecker() {
+        return this.f29164x;
     }
 
-    public final Ne.f getSlotSelectedCallback() {
-        return this.f29948w;
+    public final Pe.f getSlotSelectedCallback() {
+        return this.f29163w;
     }
 
     public final d getTouchIntercept() {
-        return this.f29947v;
+        return this.f29162v;
     }
 
     public final void p() {
-        M m4 = this.f29946u;
-        int childCount = ((RecyclerView) m4.f10330c).getChildCount();
-        for (int i10 = 0; i10 < childCount; i10++) {
-            b0 b0VarI = ((RecyclerView) m4.f10330c).I(i10);
-            p313vd.f fVar = b0VarI instanceof p313vd.f ? (p313vd.f) b0VarI : null;
+        M m4 = this.f29161u;
+        int childCount = ((RecyclerView) m4.f10408c).getChildCount();
+        for (int i7 = 0; i7 < childCount; i7++) {
+            b0 b0VarI = ((RecyclerView) m4.f10408c).I(i7);
+            p343xd.f fVar = b0VarI instanceof p343xd.f ? (p343xd.f) b0VarI : null;
             if (fVar != null) {
                 fVar.u();
             }
         }
     }
 
-    public final void setSelectedLockChecker(Ne.a aVar) {
-        this.f29950y = aVar;
+    public final void setSelectedLockChecker(Pe.a aVar) {
+        this.f29165y = aVar;
     }
 
-    public final void setSelectedSlotChecker(Ne.a aVar) {
-        this.f29949x = aVar;
+    public final void setSelectedSlotChecker(Pe.a aVar) {
+        this.f29164x = aVar;
     }
 
-    public final void setSlotSelectedCallback(Ne.f fVar) {
-        this.f29948w = fVar;
+    public final void setSlotSelectedCallback(Pe.f fVar) {
+        this.f29163w = fVar;
     }
 
     public final void setTouchIntercept(d dVar) {
-        this.f29947v = dVar;
+        this.f29162v = dVar;
     }
 }

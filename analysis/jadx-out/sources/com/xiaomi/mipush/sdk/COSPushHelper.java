@@ -4,12 +4,12 @@ import android.content.Context;
 import android.content.Intent;
 import android.os.SystemClock;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class COSPushHelper {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static long f30928a = 0;
+    private static long f30145a = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static volatile boolean f22a = false;
@@ -21,9 +21,9 @@ public class COSPushHelper {
     public static void doInNetworkChange(Context context) {
         long jElapsedRealtime = SystemClock.elapsedRealtime();
         if (getNeedRegister()) {
-            long j = f30928a;
+            long j = f30145a;
             if (j <= 0 || j + 300000 <= jElapsedRealtime) {
-                f30928a = jElapsedRealtime;
+                f30145a = jElapsedRealtime;
                 registerCOSAssemblePush(context);
             }
         }
@@ -34,13 +34,13 @@ public class COSPushHelper {
     }
 
     public static boolean hasNetwork(Context context) {
-        return h.m236a(context);
+        return h.m235a(context);
     }
 
     public static void registerCOSAssemblePush(Context context) {
         AbstractPushManager abstractPushManagerA = e.a(context).a(d.ASSEMBLE_PUSH_COS);
         if (abstractPushManagerA != null) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("ASSEMBLE_PUSH :  register cos when network change!");
+            com.xiaomi.channel.commonutils.logger.b.m164a("ASSEMBLE_PUSH :  register cos when network change!");
             abstractPushManagerA.register();
         }
     }
@@ -50,7 +50,7 @@ public class COSPushHelper {
     }
 
     public static void uploadToken(Context context, String str) {
-        h.m235a(context, d.ASSEMBLE_PUSH_COS, str);
+        h.m234a(context, d.ASSEMBLE_PUSH_COS, str);
     }
 
     public static void onNotificationMessageCome(Context context, String str) {

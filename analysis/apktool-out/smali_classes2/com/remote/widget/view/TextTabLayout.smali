@@ -1,6 +1,6 @@
 .class public final Lcom/remote/widget/view/TextTabLayout;
 .super Lcom/remote/widget/view/RoundCornerFrameLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,13 +8,13 @@
 
 
 # instance fields
-.field public final e:Lye/p;
+.field public final e:LAe/q;
 
-.field public f:LNe/d;
+.field public f:LPe/d;
 
 .field public g:Ljava/util/Set;
 
-.field public final h:Lde/t;
+.field public final h:Lfe/t;
 
 
 # direct methods
@@ -24,7 +24,7 @@
     .line 1
     const-string v0, "context"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v0, 0x4
 
@@ -46,7 +46,7 @@
     :cond_0
     const-string p3, "context"
 
-    invoke-static {p1, p3}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p3}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 p3, 0x0
 
@@ -54,24 +54,24 @@
     invoke-direct {p0, p1, p2, p3}, Lcom/remote/widget/view/RoundCornerFrameLayout;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
 
     .line 4
-    new-instance p2, LJ9/e;
+    new-instance p2, LL9/e;
 
-    const/16 p3, 0x19
+    const/16 p3, 0x1c
 
-    invoke-direct {p2, p3, p1, p0}, LJ9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p2, p3, p1, p0}, LL9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-static {p2}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {p2}, LU3/f;->J(LPe/a;)LAe/q;
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/remote/widget/view/TextTabLayout;->e:Lye/p;
+    iput-object p1, p0, Lcom/remote/widget/view/TextTabLayout;->e:LAe/q;
 
     .line 5
-    new-instance p1, Lde/t;
+    new-instance p1, Lfe/t;
 
-    invoke-direct {p1, p0}, Lde/t;-><init>(Lcom/remote/widget/view/TextTabLayout;)V
+    invoke-direct {p1, p0}, Lfe/t;-><init>(Lcom/remote/widget/view/TextTabLayout;)V
 
-    iput-object p1, p0, Lcom/remote/widget/view/TextTabLayout;->h:Lde/t;
+    iput-object p1, p0, Lcom/remote/widget/view/TextTabLayout;->h:Lfe/t;
 
     .line 6
     invoke-virtual {p0}, Landroid/view/View;->getBackground()Landroid/graphics/drawable/Drawable;
@@ -81,7 +81,7 @@
     if-nez p2, :cond_1
 
     .line 7
-    sget p2, Lba/n;->a:I
+    sget p2, Lda/o;->a:I
 
     .line 8
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
@@ -99,11 +99,11 @@
 
     .line 10
     :cond_1
-    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     move-result-object p2
 
-    iget-object p2, p2, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object p2, p2, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 11
     invoke-virtual {p2, p1}, Lcom/google/android/material/tabs/TabLayout;->a(Lcom/google/android/material/tabs/b;)V
@@ -111,15 +111,15 @@
     return-void
 .end method
 
-.method private final getBinding()LVd/f;
+.method private final getBinding()LXd/f;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/view/TextTabLayout;->e:Lye/p;
+    iget-object v0, p0, Lcom/remote/widget/view/TextTabLayout;->e:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -127,7 +127,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LVd/f;
+    check-cast v0, LXd/f;
 
     .line 8
     .line 9
@@ -140,12 +140,12 @@
     .locals 2
 
     .line 1
-    invoke-static {p0}, Lba/n;->f(Landroid/view/View;)V
+    invoke-static {p0}, Lda/o;->f(Landroid/view/View;)V
 
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 5
     .line 6
@@ -153,7 +153,7 @@
     move-result-object v0
 
     .line 8
-    iget-object v0, v0, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object v0, v0, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 9
     .line 10
@@ -174,7 +174,7 @@
     .locals 3
 
     .line 1
-    invoke-static {p0}, Lba/n;->h(Landroid/view/View;)V
+    invoke-static {p0}, Lda/o;->h(Landroid/view/View;)V
 
     .line 2
     .line 3
@@ -233,7 +233,7 @@
     move-result v1
 
     .line 30
-    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 31
     .line 32
@@ -241,7 +241,7 @@
     move-result-object v2
 
     .line 34
-    iget-object v2, v2, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object v2, v2, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 35
     .line 36
@@ -265,7 +265,7 @@
 
     .line 45
     .line 46
-    invoke-static {v1}, Lba/n;->f(Landroid/view/View;)V
+    invoke-static {v1}, Lda/o;->f(Landroid/view/View;)V
 
     .line 47
     .line 48
@@ -274,7 +274,7 @@
 
     .line 50
     :cond_1
-    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 51
     .line 52
@@ -282,7 +282,7 @@
     move-result-object v0
 
     .line 54
-    iget-object v0, v0, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object v0, v0, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 55
     .line 56
@@ -303,7 +303,7 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 2
     .line 3
@@ -311,7 +311,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object v0, v0, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 6
     .line 7
@@ -344,7 +344,7 @@
 
     .line 20
     :cond_1
-    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 21
     .line 22
@@ -352,7 +352,7 @@
     move-result-object p2
 
     .line 24
-    iget-object p2, p2, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object p2, p2, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 25
     .line 26
@@ -360,7 +360,7 @@
 
     .line 27
     .line 28
-    iget-object v0, p0, Lcom/remote/widget/view/TextTabLayout;->h:Lde/t;
+    iget-object v0, p0, Lcom/remote/widget/view/TextTabLayout;->h:Lfe/t;
 
     .line 29
     .line 30
@@ -374,7 +374,7 @@
     .line 34
     .line 35
     .line 36
-    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 37
     .line 38
@@ -382,7 +382,7 @@
     move-result-object p1
 
     .line 40
-    iget-object p1, p1, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object p1, p1, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 41
     .line 42
@@ -398,7 +398,7 @@
     .locals 2
 
     .line 1
-    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 2
     .line 3
@@ -406,7 +406,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object v0, v0, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 6
     .line 7
@@ -516,7 +516,7 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 2
     .line 3
@@ -524,7 +524,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object v0, v0, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 6
     .line 7
@@ -598,7 +598,7 @@
 
     .line 8
     .line 9
-    invoke-static {v1, v3}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v3}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -607,7 +607,7 @@
 
     .line 13
     .line 14
-    invoke-direct {v0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {v0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 15
     .line 16
@@ -615,7 +615,7 @@
     move-result-object v3
 
     .line 18
-    iget-object v3, v3, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object v3, v3, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 19
     .line 20
@@ -674,11 +674,11 @@
 
     .line 45
     .line 46
-    check-cast v6, Lde/s;
+    check-cast v6, Lfe/s;
 
     .line 47
     .line 48
-    invoke-direct {v0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {v0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 49
     .line 50
@@ -686,11 +686,11 @@
     move-result-object v9
 
     .line 52
-    iget-object v9, v9, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object v9, v9, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 53
     .line 54
-    invoke-direct {v0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {v0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 55
     .line 56
@@ -698,7 +698,7 @@
     move-result-object v10
 
     .line 58
-    iget-object v10, v10, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object v10, v10, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 59
     .line 60
@@ -748,7 +748,7 @@
     .line 82
     .line 83
     .line 84
-    invoke-static {v11, v12}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {v11, v12}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 85
     .line 86
@@ -769,7 +769,7 @@
     .line 93
     .line 94
     .line 95
-    invoke-static {v11, v12}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {v11, v12}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 96
     .line 97
@@ -786,7 +786,7 @@
     .line 102
     .line 103
     .line 104
-    invoke-static {v11, v12}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {v11, v12}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 105
     .line 106
@@ -803,7 +803,7 @@
     .line 111
     .line 112
     .line 113
-    invoke-static {v11, v12}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {v11, v12}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 114
     .line 115
@@ -824,7 +824,7 @@
     .line 122
     .line 123
     .line 124
-    invoke-static {v11, v12}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {v11, v12}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 125
     .line 126
@@ -849,7 +849,7 @@
     .line 135
     .line 136
     .line 137
-    invoke-static {v11, v12}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {v11, v12}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 138
     .line 139
@@ -878,7 +878,7 @@
     .line 150
     .line 151
     .line 152
-    invoke-static {v11, v7}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {v11, v7}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 153
     .line 154
@@ -952,15 +952,15 @@
     .line 184
     .line 185
     .line 186
-    iget-object v7, v6, Lde/s;->a:Ljava/lang/String;
+    iget-object v7, v6, Lfe/s;->a:Ljava/lang/String;
 
     .line 187
     .line 188
-    iget-object v13, v6, Lde/s;->b:Ljava/lang/String;
+    iget-object v13, v6, Lfe/s;->b:Ljava/lang/String;
 
     .line 189
     .line 190
-    iget-object v6, v6, Lde/s;->c:Ljava/lang/Integer;
+    iget-object v6, v6, Lfe/s;->c:Ljava/lang/Integer;
 
     .line 191
     .line 192
@@ -1047,7 +1047,7 @@
     .line 230
     .line 231
     .line 232
-    invoke-direct {v0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {v0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 233
     .line 234
@@ -1055,7 +1055,7 @@
     move-result-object v4
 
     .line 236
-    iget-object v4, v4, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object v4, v4, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 237
     .line 238
@@ -1079,7 +1079,7 @@
 
     .line 247
     .line 248
-    invoke-static {v4, v6}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v6}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 249
     .line 250
@@ -1148,7 +1148,7 @@
     .line 277
     .line 278
     :goto_6
-    invoke-static {v4, v7}, Lba/n;->i(Landroid/view/View;Z)V
+    invoke-static {v4, v7}, Lda/o;->i(Landroid/view/View;Z)V
 
     .line 279
     .line 280
@@ -1161,12 +1161,12 @@
 
     .line 283
     .line 284
-    invoke-static {v4, v6}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v6}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 285
     .line 286
     .line 287
-    invoke-static {v4}, Lba/n;->f(Landroid/view/View;)V
+    invoke-static {v4}, Lda/o;->f(Landroid/view/View;)V
 
     .line 288
     .line 289
@@ -1255,7 +1255,7 @@
 
     .line 328
     :cond_c
-    invoke-static {}, LD5/a;->X()V
+    invoke-static {}, Lje/c;->Z()V
 
     .line 329
     .line 330
@@ -1291,7 +1291,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 5
     .line 6
@@ -1299,11 +1299,11 @@
     move-result-object p1
 
     .line 8
-    iget-object p1, p1, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object p1, p1, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 9
     .line 10
-    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 11
     .line 12
@@ -1311,7 +1311,7 @@
     move-result-object p2
 
     .line 14
-    iget-object p2, p2, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object p2, p2, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 15
     .line 16
@@ -1331,12 +1331,12 @@
     return-void
 .end method
 
-.method public final setOnTabSelectedListener(LNe/d;)V
+.method public final setOnTabSelectedListener(LPe/d;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/d;",
+            "LPe/d;",
             ")V"
         }
     .end annotation
@@ -1346,12 +1346,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iput-object p1, p0, Lcom/remote/widget/view/TextTabLayout;->f:LNe/d;
+    iput-object p1, p0, Lcom/remote/widget/view/TextTabLayout;->f:LPe/d;
 
     .line 7
     .line 8
@@ -1362,7 +1362,7 @@
     .locals 1
 
     .line 1
-    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 2
     .line 3
@@ -1370,7 +1370,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object v0, v0, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 6
     .line 7
@@ -1386,7 +1386,7 @@
     .locals 4
 
     .line 1
-    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LVd/f;
+    invoke-direct {p0}, Lcom/remote/widget/view/TextTabLayout;->getBinding()LXd/f;
 
     .line 2
     .line 3
@@ -1394,7 +1394,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v0, v0, LVd/f;->b:Lcom/google/android/material/tabs/TabLayout;
+    iget-object v0, v0, LXd/f;->b:Lcom/google/android/material/tabs/TabLayout;
 
     .line 6
     .line 7
@@ -1402,7 +1402,7 @@
 
     .line 8
     .line 9
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -1439,7 +1439,7 @@
     move-result-object p1
 
     .line 28
-    invoke-static {v0, v1, v2, v3, p1}, Lba/n;->w(Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;)V
+    invoke-static {v0, v1, v2, v3, p1}, Lda/o;->w(Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;)V
 
     .line 29
     .line 30

@@ -6,45 +6,45 @@ import javax.crypto.Cipher;
 import javax.crypto.spec.IvParameterSpec;
 import javax.crypto.spec.SecretKeySpec;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class a {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static volatile a f30814c;
+    private static volatile a f30031c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private byte[] f30815a;
+    private byte[] f30032a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private byte[] f30816b;
+    private byte[] f30033b;
 
     private a(Context context) {
         ac.c().a(ContextDelegate.getContext(context));
     }
 
     public static a a(Context context) {
-        if (f30814c == null) {
+        if (f30031c == null) {
             synchronized (a.class) {
                 try {
-                    if (f30814c == null) {
-                        f30814c = new a(context.getApplicationContext());
+                    if (f30031c == null) {
+                        f30031c = new a(context.getApplicationContext());
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f30814c;
+        return f30031c;
     }
 
     private synchronized byte[] b() {
-        byte[] bArr = this.f30816b;
+        byte[] bArr = this.f30033b;
         if (bArr != null && bArr.length > 0) {
             return bArr;
         }
         byte[] bArrE = ac.c().e();
-        this.f30816b = bArrE;
+        this.f30033b = bArrE;
         return bArrE;
     }
 
@@ -60,13 +60,13 @@ public class a {
 
     private synchronized byte[] a() {
         try {
-            byte[] bArr = this.f30815a;
+            byte[] bArr = this.f30032a;
             if (bArr == null || bArr.length <= 0) {
-                this.f30815a = ac.c().d();
+                this.f30032a = ac.c().d();
             }
         } catch (Throwable th) {
             throw th;
         }
-        return this.f30815a;
+        return this.f30032a;
     }
 }

@@ -29,7 +29,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PushProcess {
     private static final String DIR_NAME = "sensors.push";
@@ -46,7 +46,7 @@ public class PushProcess {
     private final AtomicInteger mSAIntentId;
     private final int myPid;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class NotificationInfo {
         String content;
         long time;
@@ -177,7 +177,7 @@ public class PushProcess {
                 if (fileArrListFiles != null) {
                     long jCurrentTimeMillis = System.currentTimeMillis();
                     for (File file : fileArrListFiles) {
-                        if (jCurrentTimeMillis - file.lastModified() > a.f25240f) {
+                        if (jCurrentTimeMillis - file.lastModified() > a.f24473f) {
                             SALog.i(TAG, "clean file: " + file);
                             file.delete();
                         }
@@ -287,11 +287,11 @@ public class PushProcess {
         }
     }
 
-    public void onNotify(String str, int i10, final Notification notification) {
+    public void onNotify(String str, int i7, final Notification notification) {
         if (this.customizeEnable) {
             try {
                 if (notification.contentIntent != null) {
-                    SALog.i(TAG, "onNotify, tag: " + str + ", id=" + i10);
+                    SALog.i(TAG, "onNotify, tag: " + str + ", id=" + i7);
                     final NotificationInfo notificationInfo = getNotificationInfo(notification);
                     if (notificationInfo != null) {
                         this.mPushHandler.post(new Runnable() { // from class: com.sensorsdata.analytics.android.sdk.push.core.PushProcess.2

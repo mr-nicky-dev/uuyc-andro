@@ -7,9 +7,9 @@ import android.text.TextUtils;
 import com.meizu.cloud.pushinternal.DebugLogger;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
 import com.meizu.cloud.pushsdk.handler.MessageV3;
+import com.meizu.cloud.pushsdk.handler.e;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class a implements Parcelable {
@@ -22,19 +22,19 @@ public class a implements Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public a[] newArray(int i10) {
-            return new a[i10];
+        public a[] newArray(int i7) {
+            return new a[i7];
         }
     };
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f27064a;
+    private int f26293a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f27065b;
+    private String f26294b;
 
     public a() {
-        this.f27064a = 0;
+        this.f26293a = 0;
     }
 
     public static int b(MessageV3 messageV3) {
@@ -52,13 +52,13 @@ public class a implements Parcelable {
             }
             return b(new JSONObject(str).getString("no"));
         } catch (JSONException e5) {
-            c0.t(e5, new StringBuilder("parse notificationMessage error "), "NotifyOption");
+            e.v(e5, new StringBuilder("parse notificationMessage error "), "NotifyOption");
             return null;
         }
     }
 
     public int a() {
-        return this.f27064a;
+        return this.f26293a;
     }
 
     @Override // android.os.Parcelable
@@ -68,21 +68,21 @@ public class a implements Parcelable {
 
     public String toString() {
         StringBuilder sb2 = new StringBuilder("NotifyOption{notifyId=");
-        sb2.append(this.f27064a);
+        sb2.append(this.f26293a);
         sb2.append(", notifyKey='");
-        return AbstractC0055b.o(sb2, this.f27065b, "'}");
+        return AbstractC0055b.o(sb2, this.f26294b, "'}");
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
-        parcel.writeInt(this.f27064a);
-        parcel.writeString(this.f27065b);
+    public void writeToParcel(Parcel parcel, int i7) {
+        parcel.writeInt(this.f26293a);
+        parcel.writeString(this.f26294b);
     }
 
     public a(Parcel parcel) {
-        this.f27064a = 0;
-        this.f27064a = parcel.readInt();
-        this.f27065b = parcel.readString();
+        this.f26293a = 0;
+        this.f26293a = parcel.readInt();
+        this.f26294b = parcel.readString();
     }
 
     public static a a(MessageV3 messageV3) {
@@ -105,7 +105,7 @@ public class a implements Parcelable {
             try {
                 jSONObject = new JSONObject(str);
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse json string error "), "NotifyOption");
+                e.v(e5, new StringBuilder("parse json string error "), "NotifyOption");
                 jSONObject = null;
             }
         }
@@ -124,7 +124,7 @@ public class a implements Parcelable {
                 }
                 return aVar;
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse json obj error "), "NotifyOption");
+                e.v(e5, new StringBuilder("parse json obj error "), "NotifyOption");
                 return aVar;
             }
         }
@@ -133,14 +133,14 @@ public class a implements Parcelable {
     }
 
     public String b() {
-        return this.f27065b;
+        return this.f26294b;
     }
 
-    public void a(int i10) {
-        this.f27064a = i10;
+    public void a(int i7) {
+        this.f26293a = i7;
     }
 
     public void a(String str) {
-        this.f27065b = str;
+        this.f26294b = str;
     }
 }

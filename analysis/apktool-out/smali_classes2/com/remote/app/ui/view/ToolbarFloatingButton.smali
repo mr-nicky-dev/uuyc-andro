@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/view/ToolbarFloatingButton;
 .super Landroidx/appcompat/widget/AppCompatImageView;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -16,7 +16,7 @@
 
 
 # instance fields
-.field public d:LNe/a;
+.field public d:LPe/a;
 
 .field public e:I
 
@@ -40,7 +40,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -64,7 +64,7 @@
 
     .line 14
     .line 15
-    const/16 p2, 0x18
+    const/16 p2, 0x19
 
     .line 16
     .line 17
@@ -77,7 +77,7 @@
 
     .line 21
     .line 22
-    new-instance v2, LOe/u;
+    new-instance v2, LQe/u;
 
     .line 23
     .line 24
@@ -86,7 +86,7 @@
     .line 25
     .line 26
     .line 27
-    new-instance v3, LOe/s;
+    new-instance v3, LQe/s;
 
     .line 28
     .line 29
@@ -95,7 +95,7 @@
     .line 30
     .line 31
     .line 32
-    new-instance v4, LOe/s;
+    new-instance v4, LQe/s;
 
     .line 33
     .line 34
@@ -104,7 +104,7 @@
     .line 35
     .line 36
     .line 37
-    new-instance v5, LOe/s;
+    new-instance v5, LQe/s;
 
     .line 38
     .line 39
@@ -113,7 +113,7 @@
     .line 40
     .line 41
     .line 42
-    new-instance v6, LOe/s;
+    new-instance v6, LQe/s;
 
     .line 43
     .line 44
@@ -122,7 +122,7 @@
     .line 45
     .line 46
     .line 47
-    new-instance v7, LOe/s;
+    new-instance v7, LQe/s;
 
     .line 48
     .line 49
@@ -131,7 +131,7 @@
     .line 50
     .line 51
     .line 52
-    new-instance v8, LOe/s;
+    new-instance v8, LQe/s;
 
     .line 53
     .line 54
@@ -140,14 +140,14 @@
     .line 55
     .line 56
     .line 57
-    new-instance v0, LQ9/G;
+    new-instance v0, LS9/F;
 
     .line 58
     .line 59
     move-object v1, p0
 
     .line 60
-    invoke-direct/range {v0 .. v8}, LQ9/G;-><init>(Lcom/remote/app/ui/view/ToolbarFloatingButton;LOe/u;LOe/s;LOe/s;LOe/s;LOe/s;LOe/s;LOe/s;)V
+    invoke-direct/range {v0 .. v8}, LS9/F;-><init>(Lcom/remote/app/ui/view/ToolbarFloatingButton;LQe/u;LQe/s;LQe/s;LQe/s;LQe/s;LQe/s;LQe/s;)V
 
     .line 61
     .line 62
@@ -160,7 +160,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/remote/app/ui/view/ToolbarFloatingButton;LOe/u;LOe/s;LOe/s;LOe/s;LOe/s;LOe/s;LOe/s;Landroid/view/MotionEvent;)Z
+.method public static a(Lcom/remote/app/ui/view/ToolbarFloatingButton;LQe/u;LQe/s;LQe/s;LQe/s;LQe/s;LQe/s;LQe/s;Landroid/view/MotionEvent;)Z
     .locals 6
 
     .line 1
@@ -271,14 +271,14 @@
     move-result p1
 
     .line 49
-    iget p4, p4, LOe/s;->a:F
+    iget p4, p4, LQe/s;->a:F
 
     .line 50
     .line 51
     sub-float/2addr p1, p4
 
     .line 52
-    iget p4, p6, LOe/s;->a:F
+    iget p4, p6, LQe/s;->a:F
 
     .line 53
     .line 54
@@ -293,21 +293,21 @@
     move-result p4
 
     .line 59
-    iget p5, p5, LOe/s;->a:F
+    iget p5, p5, LQe/s;->a:F
 
     .line 60
     .line 61
     sub-float/2addr p4, p5
 
     .line 62
-    iget p5, p7, LOe/s;->a:F
+    iget p5, p7, LQe/s;->a:F
 
     .line 63
     .line 64
     sub-float/2addr p4, p5
 
     .line 65
-    iget p2, p2, LOe/s;->a:F
+    iget p2, p2, LQe/s;->a:F
 
     .line 66
     .line 67
@@ -330,7 +330,7 @@
     move-result p5
 
     .line 76
-    invoke-static {p2, p1, p5}, Lt5/a;->u(FFF)F
+    invoke-static {p2, p1, p5}, Lw7/c;->m(FFF)F
 
     .line 77
     .line 78
@@ -343,7 +343,7 @@
     .line 81
     .line 82
     .line 83
-    iget p1, p3, LOe/s;->a:F
+    iget p1, p3, LQe/s;->a:F
 
     .line 84
     .line 85
@@ -366,7 +366,7 @@
     move-result p3
 
     .line 94
-    invoke-static {p1, p2, p3}, Lt5/a;->u(FFF)F
+    invoke-static {p1, p2, p3}, Lw7/c;->m(FFF)F
 
     .line 95
     .line 96
@@ -396,7 +396,7 @@
     move-result p1
 
     .line 109
-    iget p2, p4, LOe/s;->a:F
+    iget p2, p4, LQe/s;->a:F
 
     .line 110
     .line 111
@@ -427,7 +427,7 @@
     move-result p1
 
     .line 124
-    iget p2, p5, LOe/s;->a:F
+    iget p2, p5, LQe/s;->a:F
 
     .line 125
     .line 126
@@ -464,14 +464,14 @@
     move-result p0
 
     .line 141
-    iget p1, p4, LOe/s;->a:F
+    iget p1, p4, LQe/s;->a:F
 
     .line 142
     .line 143
     sub-float/2addr p0, p1
 
     .line 144
-    iput p0, p6, LOe/s;->a:F
+    iput p0, p6, LQe/s;->a:F
 
     .line 145
     .line 146
@@ -483,14 +483,14 @@
     move-result p0
 
     .line 150
-    iget p1, p5, LOe/s;->a:F
+    iget p1, p5, LQe/s;->a:F
 
     .line 151
     .line 152
     sub-float/2addr p0, p1
 
     .line 153
-    iput p0, p7, LOe/s;->a:F
+    iput p0, p7, LQe/s;->a:F
 
     .line 154
     .line 155
@@ -506,7 +506,7 @@
     move-result p1
 
     .line 160
-    iget p2, p4, LOe/s;->a:F
+    iget p2, p4, LQe/s;->a:F
 
     .line 161
     .line 162
@@ -537,7 +537,7 @@
     move-result p1
 
     .line 175
-    iget p2, p5, LOe/s;->a:F
+    iget p2, p5, LQe/s;->a:F
 
     .line 176
     .line 177
@@ -574,14 +574,14 @@
     move-result p0
 
     .line 192
-    iget p1, p4, LOe/s;->a:F
+    iget p1, p4, LQe/s;->a:F
 
     .line 193
     .line 194
     sub-float/2addr p0, p1
 
     .line 195
-    iput p0, p6, LOe/s;->a:F
+    iput p0, p6, LQe/s;->a:F
 
     .line 196
     .line 197
@@ -593,14 +593,14 @@
     move-result p0
 
     .line 201
-    iget p1, p5, LOe/s;->a:F
+    iget p1, p5, LQe/s;->a:F
 
     .line 202
     .line 203
     sub-float/2addr p0, p1
 
     .line 204
-    iput p0, p7, LOe/s;->a:F
+    iput p0, p7, LQe/s;->a:F
 
     .line 205
     .line 206
@@ -659,7 +659,7 @@
     move-result-wide p2
 
     .line 231
-    iget-wide p4, p1, LOe/u;->a:J
+    iget-wide p4, p1, LQe/u;->a:J
 
     .line 232
     .line 233
@@ -685,7 +685,7 @@
 
     .line 242
     .line 243
-    new-instance p1, LOc/b;
+    new-instance p1, LQc/b;
 
     .line 244
     .line 245
@@ -696,17 +696,17 @@
     const/4 p3, 0x0
 
     .line 248
-    invoke-direct {p1, p2, p3}, LOc/b;-><init>(IZ)V
+    invoke-direct {p1, p2, p3}, LQc/b;-><init>(IZ)V
 
     .line 249
     .line 250
     .line 251
-    invoke-virtual {p1}, LOc/l;->a()V
+    invoke-virtual {p1}, LQc/m;->a()V
 
     .line 252
     .line 253
     .line 254
-    iget-object p0, p0, Lcom/remote/app/ui/view/ToolbarFloatingButton;->d:LNe/a;
+    iget-object p0, p0, Lcom/remote/app/ui/view/ToolbarFloatingButton;->d:LPe/a;
 
     .line 255
     .line 256
@@ -714,7 +714,7 @@
 
     .line 257
     .line 258
-    invoke-interface {p0}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 259
     .line 260
@@ -731,7 +731,7 @@
     move-result-wide p2
 
     .line 266
-    iget-wide p4, p1, LOe/u;->a:J
+    iget-wide p4, p1, LQe/u;->a:J
 
     .line 267
     .line 268
@@ -757,7 +757,7 @@
 
     .line 277
     .line 278
-    new-instance p1, LOc/b;
+    new-instance p1, LQc/b;
 
     .line 279
     .line 280
@@ -768,12 +768,12 @@
     const/4 p3, 0x0
 
     .line 283
-    invoke-direct {p1, p2, p3}, LOc/b;-><init>(IZ)V
+    invoke-direct {p1, p2, p3}, LQc/b;-><init>(IZ)V
 
     .line 284
     .line 285
     .line 286
-    invoke-virtual {p1}, LOc/l;->a()V
+    invoke-virtual {p1}, LQc/m;->a()V
 
     .line 287
     .line 288
@@ -783,7 +783,7 @@
     .line 290
     .line 291
     .line 292
-    iget-object p0, p0, Lcom/remote/app/ui/view/ToolbarFloatingButton;->d:LNe/a;
+    iget-object p0, p0, Lcom/remote/app/ui/view/ToolbarFloatingButton;->d:LPe/a;
 
     .line 293
     .line 294
@@ -791,7 +791,7 @@
 
     .line 295
     .line 296
-    invoke-interface {p0}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p0}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 297
     .line 298
@@ -829,7 +829,7 @@
     move-result-wide v4
 
     .line 314
-    iput-wide v4, p1, LOe/u;->a:J
+    iput-wide v4, p1, LQe/u;->a:J
 
     .line 315
     .line 316
@@ -850,7 +850,7 @@
     move-result p1
 
     .line 325
-    iput p1, p2, LOe/s;->a:F
+    iput p1, p2, LQe/s;->a:F
 
     .line 326
     .line 327
@@ -862,7 +862,7 @@
     move-result p1
 
     .line 331
-    iput p1, p3, LOe/s;->a:F
+    iput p1, p3, LQe/s;->a:F
 
     .line 332
     .line 333
@@ -874,7 +874,7 @@
     move-result p1
 
     .line 337
-    iput p1, p4, LOe/s;->a:F
+    iput p1, p4, LQe/s;->a:F
 
     .line 338
     .line 339
@@ -886,7 +886,7 @@
     move-result p1
 
     .line 343
-    iput p1, p5, LOe/s;->a:F
+    iput p1, p5, LQe/s;->a:F
 
     .line 344
     .line 345
@@ -905,11 +905,11 @@
     const/4 p0, 0x0
 
     .line 352
-    iput p0, p6, LOe/s;->a:F
+    iput p0, p6, LQe/s;->a:F
 
     .line 353
     .line 354
-    iput p0, p7, LOe/s;->a:F
+    iput p0, p7, LQe/s;->a:F
 
     .line 355
     .line 356
@@ -976,7 +976,7 @@
 
     .line 12
     .line 13
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 14
     .line 15
@@ -985,7 +985,7 @@
 
     .line 17
     .line 18
-    invoke-static {v1, v3}, Lm5/e;->C(Landroid/content/res/Resources;I)I
+    invoke-static {v1, v3}, LD5/a;->B(Landroid/content/res/Resources;I)I
 
     .line 19
     .line 20
@@ -1005,12 +1005,12 @@
     move-result-object v1
 
     .line 28
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 29
     .line 30
     .line 31
-    invoke-static {v1, v3}, Lm5/e;->C(Landroid/content/res/Resources;I)I
+    invoke-static {v1, v3}, LD5/a;->B(Landroid/content/res/Resources;I)I
 
     .line 32
     .line 33
@@ -1132,7 +1132,7 @@
 
     .line 19
     .line 20
-    invoke-static {v0, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 21
     .line 22
@@ -1141,7 +1141,7 @@
 
     .line 24
     .line 25
-    invoke-static {v0, v2}, Lm5/e;->C(Landroid/content/res/Resources;I)I
+    invoke-static {v0, v2}, LD5/a;->B(Landroid/content/res/Resources;I)I
 
     .line 26
     .line 27
@@ -1201,7 +1201,7 @@
 
     .line 19
     .line 20
-    invoke-static {v0, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 21
     .line 22
@@ -1210,7 +1210,7 @@
 
     .line 24
     .line 25
-    invoke-static {v0, v2}, Lm5/e;->C(Landroid/content/res/Resources;I)I
+    invoke-static {v0, v2}, LD5/a;->B(Landroid/content/res/Resources;I)I
 
     .line 26
     .line 27
@@ -1295,7 +1295,7 @@
 
     .line 6
     .line 7
-    invoke-static {v0, v1}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 8
     .line 9
@@ -1495,7 +1495,7 @@
 
     .line 86
     .line 87
-    invoke-static {v2, v5, v6}, Lt5/a;->u(FFF)F
+    invoke-static {v2, v5, v6}, Lw7/c;->m(FFF)F
 
     .line 88
     .line 89
@@ -1549,7 +1549,7 @@
 
     .line 111
     .line 112
-    invoke-static {v2, v5, v6}, Lt5/a;->u(FFF)F
+    invoke-static {v2, v5, v6}, Lw7/c;->m(FFF)F
 
     .line 113
     .line 114
@@ -1591,7 +1591,7 @@
 
     .line 130
     .line 131
-    invoke-static {v0, v3, v4}, Lt5/a;->u(FFF)F
+    invoke-static {v0, v3, v4}, Lw7/c;->m(FFF)F
 
     .line 132
     .line 133
@@ -1648,7 +1648,7 @@
 
     .line 156
     .line 157
-    invoke-static {v0, v3, v4}, Lt5/a;->u(FFF)F
+    invoke-static {v0, v3, v4}, Lw7/c;->m(FFF)F
 
     .line 158
     .line 159
@@ -1775,14 +1775,14 @@
     .line 216
     .line 217
     .line 218
-    new-instance v0, LQ9/H;
+    new-instance v0, LS9/G;
 
     .line 219
     .line 220
     const/4 v6, 0x0
 
     .line 221
-    invoke-direct/range {v0 .. v6}, LQ9/H;-><init>(Ljava/lang/Object;FFFFI)V
+    invoke-direct/range {v0 .. v6}, LS9/G;-><init>(Ljava/lang/Object;FFFFI)V
 
     .line 222
     .line 223
@@ -1801,11 +1801,11 @@
     .line 230
     .line 231
     .line 232
-    new-instance v0, LQ9/I;
+    new-instance v0, LS9/H;
 
     .line 233
     .line 234
-    invoke-direct {v0, v1, v14}, LQ9/I;-><init>(Lcom/remote/app/ui/view/ToolbarFloatingButton;I)V
+    invoke-direct {v0, v1, v14}, LS9/H;-><init>(Lcom/remote/app/ui/view/ToolbarFloatingButton;I)V
 
     .line 235
     .line 236
@@ -1815,14 +1815,14 @@
     .line 238
     .line 239
     .line 240
-    new-instance v0, LQ9/I;
+    new-instance v0, LS9/H;
 
     .line 241
     .line 242
     const/4 v2, 0x0
 
     .line 243
-    invoke-direct {v0, v1, v2}, LQ9/I;-><init>(Lcom/remote/app/ui/view/ToolbarFloatingButton;I)V
+    invoke-direct {v0, v1, v2}, LS9/H;-><init>(Lcom/remote/app/ui/view/ToolbarFloatingButton;I)V
 
     .line 244
     .line 245
@@ -1851,17 +1851,17 @@
     .end array-data
 .end method
 
-.method public final getOnClickListener()LNe/a;
+.method public final getOnClickListener()LPe/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/a;"
+            "LPe/a;"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/ToolbarFloatingButton;->d:LNe/a;
+    iget-object v0, p0, Lcom/remote/app/ui/view/ToolbarFloatingButton;->d:LPe/a;
 
     .line 2
     .line 3
@@ -1977,14 +1977,14 @@
 
     .line 20
     :cond_0
-    new-instance v0, LB9/S0;
+    new-instance v0, LC9/K0;
 
     .line 21
     .line 22
     const/4 v1, 0x3
 
     .line 23
-    invoke-direct {v0, v1, p0}, LB9/S0;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LC9/K0;-><init>(ILjava/lang/Object;)V
 
     .line 24
     .line 25
@@ -2005,7 +2005,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -2101,18 +2101,18 @@
     return-void
 .end method
 
-.method public final setOnClickListener(LNe/a;)V
+.method public final setOnClickListener(LPe/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/a;",
+            "LPe/a;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/view/ToolbarFloatingButton;->d:LNe/a;
+    iput-object p1, p0, Lcom/remote/app/ui/view/ToolbarFloatingButton;->d:LPe/a;
 
     .line 2
     .line 3

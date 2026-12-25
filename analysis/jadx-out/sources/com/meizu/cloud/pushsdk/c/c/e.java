@@ -94,7 +94,7 @@ public class e implements a {
         }
     }
 
-    public static boolean a(int i10) {
-        return i10 >= 200 && i10 < 300;
+    public static boolean a(int i7) {
+        return i7 >= 200 && i7 < 300;
     }
 }

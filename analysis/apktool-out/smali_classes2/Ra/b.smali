@@ -1,1097 +1,755 @@
 .class public final LRa/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public a:Z
+.field public final a:LAe/q;
 
-.field public b:Z
 
-.field public c:Z
+# direct methods
+.method public constructor <init>()V
+    .locals 2
 
-.field public d:Z
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-.field public e:Z
+    .line 2
+    .line 3
+    .line 4
+    new-instance v0, LPd/b;
 
-.field public f:Z
+    .line 5
+    .line 6
+    const/16 v1, 0xc
+
+    .line 7
+    .line 8
+    invoke-direct {v0, v1}, LPd/b;-><init>(I)V
+
+    .line 9
+    .line 10
+    .line 11
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object v0
+
+    .line 15
+    iput-object v0, p0, LRa/b;->a:LAe/q;
+
+    .line 16
+    .line 17
+    return-void
+.end method
 
 
 # virtual methods
-.method public final a(LUa/o;)LB/e;
-    .locals 6
+.method public final a(Ljava/lang/String;Ljava/lang/String;LGe/c;)Ljava/io/Serializable;
+    .locals 14
 
     .line 1
-    instance-of v0, p1, LUa/d;
+    move-object/from16 v0, p3
 
     .line 2
     .line 3
-    const/4 v1, 0x0
+    instance-of v1, v0, LRa/a;
 
     .line 4
-    const/4 v2, 0x1
-
     .line 5
-    sget-object v3, LRa/g;->a:LRa/g;
+    if-eqz v1, :cond_0
 
     .line 6
     .line 7
-    if-eqz v0, :cond_6
+    move-object v1, v0
 
     .line 8
+    check-cast v1, LRa/a;
+
     .line 9
-    check-cast p1, LUa/d;
-
     .line 10
+    iget v2, v1, LRa/a;->c:I
+
     .line 11
-    iget-object p1, p1, LUa/d;->a:LUa/e;
-
     .line 12
-    .line 13
-    invoke-virtual {p1}, Ljava/lang/Enum;->ordinal()I
+    const/high16 v3, -0x80000000
 
+    .line 13
     .line 14
+    and-int v4, v2, v3
+
     .line 15
     .line 16
-    move-result p1
+    if-eqz v4, :cond_0
 
     .line 17
-    if-eqz p1, :cond_4
-
     .line 18
+    sub-int/2addr v2, v3
+
     .line 19
-    const-string v0, "draw is not active, event cancel"
+    iput v2, v1, LRa/a;->c:I
 
     .line 20
     .line 21
-    if-eq p1, v2, :cond_2
+    goto :goto_0
 
     .line 22
-    .line 23
-    const/4 v2, 0x2
+    :cond_0
+    new-instance v1, LRa/a;
 
+    .line 23
     .line 24
-    if-ne p1, v2, :cond_1
+    invoke-direct {v1, p0, v0}, LRa/a;-><init>(LRa/b;LGe/c;)V
 
     .line 25
     .line 26
-    iget-boolean p1, p0, LRa/b;->f:Z
-
     .line 27
+    :goto_0
+    iget-object v0, v1, LRa/a;->a:Ljava/lang/Object;
+
     .line 28
-    if-eqz p1, :cond_0
-
     .line 29
+    sget-object v2, LFe/a;->a:LFe/a;
+
     .line 30
-    iput-boolean v1, p0, LRa/b;->f:Z
-
     .line 31
-    .line 32
-    return-object v3
+    iget v3, v1, LRa/a;->c:I
 
+    .line 32
     .line 33
-    :cond_0
-    new-instance p1, LRa/h;
+    const/4 v4, 0x1
 
     .line 34
-    .line 35
-    invoke-direct {p1, v0}, LRa/h;-><init>(Ljava/lang/String;)V
+    if-eqz v3, :cond_2
 
+    .line 35
     .line 36
+    if-ne v3, v4, :cond_1
+
     .line 37
     .line 38
-    return-object p1
+    invoke-static {v0}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 39
-    :cond_1
-    new-instance p1, LK4/a;
-
     .line 40
     .line 41
-    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
+    goto :goto_1
 
     .line 42
+    :cond_1
+    new-instance p1, Ljava/lang/IllegalStateException;
+
     .line 43
     .line 44
-    throw p1
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
 
     .line 45
-    :cond_2
-    iget-boolean p1, p0, LRa/b;->f:Z
-
     .line 46
-    .line 47
-    if-eqz p1, :cond_3
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
+    .line 47
     .line 48
     .line 49
-    goto/16 :goto_0
+    throw p1
 
     .line 50
-    .line 51
-    :cond_3
-    new-instance p1, LRa/h;
+    :cond_2
+    invoke-static {v0}, LY4/b;->P(Ljava/lang/Object;)V
 
+    .line 51
     .line 52
     .line 53
-    invoke-direct {p1, v0}, LRa/h;-><init>(Ljava/lang/String;)V
+    iget-object v0, p0, LRa/b;->a:LAe/q;
 
     .line 54
     .line 55
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
+
     .line 56
-    return-object p1
-
     .line 57
-    :cond_4
-    iget-boolean p1, p0, LRa/b;->d:Z
-
     .line 58
+    move-result-object v0
+
     .line 59
-    if-nez p1, :cond_5
+    check-cast v0, LAc/u;
 
     .line 60
     .line 61
-    iget-boolean p1, p0, LRa/b;->c:Z
+    invoke-virtual {v0, p1}, LAc/u;->a(Ljava/lang/String;)Lwc/n;
 
     .line 62
     .line 63
-    if-nez p1, :cond_5
-
     .line 64
+    move-result-object p1
+
     .line 65
-    iget-boolean p1, p0, LRa/b;->a:Z
+    if-nez p1, :cond_3
 
     .line 66
     .line 67
-    if-nez p1, :cond_5
+    new-instance p1, LMa/r;
 
     .line 68
     .line 69
-    iget-boolean p1, p0, LRa/b;->b:Z
+    invoke-direct {p1}, LMa/r;-><init>()V
 
     .line 70
     .line 71
-    if-nez p1, :cond_5
-
     .line 72
-    .line 73
-    iget-boolean p1, p0, LRa/b;->e:Z
+    invoke-static {p1}, LY4/b;->s(Ljava/lang/Throwable;)LAe/n;
 
+    .line 73
     .line 74
     .line 75
-    if-nez p1, :cond_5
+    move-result-object p1
 
     .line 76
+    return-object p1
+
     .line 77
-    iput-boolean v2, p0, LRa/b;->f:Z
+    :cond_3
+    new-instance v0, Lcom/remote/proto/ReadDirReq;
 
     .line 78
     .line 79
-    return-object v3
+    move-object/from16 v3, p2
 
     .line 80
-    :cond_5
-    new-instance p1, LRa/h;
-
     .line 81
-    .line 82
-    const-string v0, "other gesture is active, draw cancel"
+    invoke-direct {v0, v3}, Lcom/remote/proto/ReadDirReq;-><init>(Ljava/lang/String;)V
 
+    .line 82
     .line 83
     .line 84
-    invoke-direct {p1, v0}, LRa/h;-><init>(Ljava/lang/String;)V
+    iput v4, v1, LRa/a;->c:I
 
     .line 85
     .line 86
+    invoke-virtual {p1, v0, v1}, Lwc/n;->A(Lcom/remote/proto/SendRpcRequest;LEe/e;)Ljava/lang/Object;
+
     .line 87
-    return-object p1
-
     .line 88
-    :cond_6
-    instance-of v0, p1, LUa/y;
-
     .line 89
+    move-result-object v0
+
     .line 90
-    const/4 v4, 0x0
+    if-ne v0, v2, :cond_4
 
     .line 91
-    if-eqz v0, :cond_a
-
     .line 92
+    return-object v2
+
     .line 93
-    check-cast p1, LUa/y;
+    :cond_4
+    :goto_1
+    check-cast v0, Ltc/v;
 
     .line 94
     .line 95
-    iget-boolean v0, p1, LUa/y;->a:Z
+    instance-of p1, v0, Ltc/w;
 
     .line 96
     .line 97
-    if-eqz v0, :cond_8
+    if-eqz p1, :cond_6
 
     .line 98
     .line 99
-    iget-boolean v1, p0, LRa/b;->b:Z
+    check-cast v0, Ltc/w;
 
     .line 100
     .line 101
-    if-nez v1, :cond_7
+    iget-object p1, v0, Ltc/w;->a:Ljava/lang/Object;
 
     .line 102
     .line 103
-    iget-boolean v1, p0, LRa/b;->d:Z
+    instance-of v0, p1, Lcom/remote/proto/ReadDirResp;
 
     .line 104
     .line 105
-    if-nez v1, :cond_7
+    if-eqz v0, :cond_5
 
     .line 106
     .line 107
-    iget-boolean v1, p0, LRa/b;->f:Z
+    new-instance v0, Ltc/w;
 
     .line 108
     .line 109
-    if-nez v1, :cond_7
+    invoke-direct {v0, p1}, Ltc/w;-><init>(Ljava/lang/Object;)V
 
     .line 110
     .line 111
-    if-eqz v0, :cond_28
-
     .line 112
+    goto :goto_2
+
     .line 113
-    iget v0, p1, LUa/y;->f:F
+    :cond_5
+    new-instance v0, Ltc/u;
 
     .line 114
     .line 115
-    cmpg-float v0, v0, v4
+    sget-object p1, Ltc/t;->e:Ltc/t;
 
     .line 116
     .line 117
-    if-nez v0, :cond_28
+    invoke-direct {v0, p1}, Ltc/u;-><init>(Ltc/t;)V
 
     .line 118
     .line 119
-    iget p1, p1, LUa/y;->g:F
-
     .line 120
+    goto :goto_2
+
     .line 121
-    cmpg-float p1, p1, v4
+    :cond_6
+    instance-of p1, v0, Ltc/u;
 
     .line 122
     .line 123
-    if-nez p1, :cond_28
+    if-eqz p1, :cond_12
 
     .line 124
     .line 125
-    iput-boolean v2, p0, LRa/b;->e:Z
+    new-instance p1, Ltc/u;
 
     .line 126
     .line 127
-    return-object v3
+    check-cast v0, Ltc/u;
 
     .line 128
-    :cond_7
-    new-instance p1, LRa/h;
-
     .line 129
+    iget-object v0, v0, Ltc/u;->a:Ltc/t;
+
     .line 130
-    const-string v0, "long press drag or scroll is active, event cancel"
-
     .line 131
-    .line 132
-    invoke-direct {p1, v0}, LRa/h;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Ltc/u;-><init>(Ltc/t;)V
 
+    .line 132
     .line 133
     .line 134
+    move-object v0, p1
+
     .line 135
-    return-object p1
+    :goto_2
+    nop
 
     .line 136
-    :cond_8
-    iget-boolean p1, p0, LRa/b;->e:Z
+    instance-of p1, v0, Ltc/u;
 
     .line 137
     .line 138
-    if-eqz p1, :cond_9
+    if-eqz p1, :cond_7
 
     .line 139
     .line 140
-    iput-boolean v1, p0, LRa/b;->e:Z
+    move-object v1, v0
 
     .line 141
-    .line 142
-    return-object v3
+    check-cast v1, Ltc/u;
 
+    .line 142
     .line 143
-    :cond_9
-    new-instance p1, LRa/h;
+    iget-object v1, v1, Ltc/u;->a:Ltc/t;
 
     .line 144
     .line 145
-    const-string v0, "pointer move is not active, event cancel"
+    iget v1, v1, Ltc/t;->a:I
 
     .line 146
     .line 147
-    invoke-direct {p1, v0}, LRa/h;-><init>(Ljava/lang/String;)V
+    goto :goto_3
 
     .line 148
+    :cond_7
+    instance-of v1, v0, Ltc/w;
+
     .line 149
     .line 150
-    return-object p1
+    if-eqz v1, :cond_11
 
     .line 151
-    :cond_a
-    instance-of v0, p1, LUa/a;
-
     .line 152
+    move-object v1, v0
+
     .line 153
-    const-string v5, "scroll is active, event cancel"
+    check-cast v1, Ltc/w;
 
     .line 154
     .line 155
-    if-eqz v0, :cond_c
+    iget-object v1, v1, Ltc/w;->a:Ljava/lang/Object;
 
     .line 156
     .line 157
-    iget-boolean p1, p0, LRa/b;->d:Z
+    check-cast v1, Lcom/remote/proto/FileTransferFtpRecvResp;
 
     .line 158
     .line 159
-    if-nez p1, :cond_b
+    iget-object v1, v1, Lcom/remote/proto/FileTransferFtpRecvResp;->d:Ldc/m3;
 
     .line 160
     .line 161
-    goto/16 :goto_0
+    iget v1, v1, Ldc/m3;->a:I
 
     .line 162
     .line 163
-    :cond_b
-    new-instance p1, LRa/h;
+    :goto_3
+    sget-object v2, Ldc/m3;->b:Lio/sentry/hints/i;
 
     .line 164
     .line 165
-    invoke-direct {p1, v5}, LRa/h;-><init>(Ljava/lang/String;)V
+    if-eq v1, v4, :cond_a
 
     .line 166
     .line 167
-    .line 168
-    return-object p1
+    new-instance v1, LMa/w;
 
+    .line 168
     .line 169
-    :cond_c
-    instance-of v0, p1, LUa/b;
+    if-eqz p1, :cond_8
 
     .line 170
     .line 171
-    if-eqz v0, :cond_e
+    check-cast v0, Ltc/u;
 
     .line 172
     .line 173
-    iget-boolean p1, p0, LRa/b;->d:Z
+    iget-object p1, v0, Ltc/u;->a:Ltc/t;
 
     .line 174
     .line 175
-    if-nez p1, :cond_d
+    iget p1, p1, Ltc/t;->a:I
 
     .line 176
     .line 177
-    goto/16 :goto_0
+    goto :goto_4
 
     .line 178
+    :cond_8
+    instance-of p1, v0, Ltc/w;
+
     .line 179
-    :cond_d
-    new-instance p1, LRa/h;
-
     .line 180
-    .line 181
-    invoke-direct {p1, v5}, LRa/h;-><init>(Ljava/lang/String;)V
+    if-eqz p1, :cond_9
 
+    .line 181
     .line 182
+    check-cast v0, Ltc/w;
+
     .line 183
     .line 184
-    return-object p1
+    iget-object p1, v0, Ltc/w;->a:Ljava/lang/Object;
 
     .line 185
-    :cond_e
-    instance-of v0, p1, LUa/c;
-
     .line 186
+    check-cast p1, Lcom/remote/proto/FileTransferFtpRecvResp;
+
     .line 187
-    if-eqz v0, :cond_14
-
     .line 188
+    iget-object p1, p1, Lcom/remote/proto/FileTransferFtpRecvResp;->d:Ldc/m3;
+
     .line 189
-    check-cast p1, LUa/c;
-
     .line 190
-    .line 191
-    iget-boolean v0, p1, LUa/c;->a:Z
+    iget p1, p1, Ldc/m3;->a:I
 
+    .line 191
     .line 192
+    :goto_4
+    const/4 v0, 0x0
+
     .line 193
-    const-string v5, "long press drag is not active, event cancel"
+    const/4 v2, 0x6
 
     .line 194
-    .line 195
-    if-eqz v0, :cond_12
+    invoke-direct {v1, p1, v0, v2}, LMa/w;-><init>(ILjava/lang/String;I)V
 
+    .line 195
     .line 196
     .line 197
-    if-eqz v0, :cond_10
+    invoke-static {v1}, LY4/b;->s(Ljava/lang/Throwable;)LAe/n;
 
     .line 198
     .line 199
-    iget v0, p1, LUa/c;->f:F
-
     .line 200
+    move-result-object p1
+
     .line 201
-    cmpg-float v0, v0, v4
+    return-object p1
 
     .line 202
+    :cond_9
+    new-instance p1, LAe/g;
+
     .line 203
-    if-nez v0, :cond_10
-
     .line 204
-    .line 205
-    iget p1, p1, LUa/c;->g:F
+    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
 
+    .line 205
     .line 206
     .line 207
-    cmpg-float p1, p1, v4
+    throw p1
 
     .line 208
+    :cond_a
+    check-cast v0, Ltc/w;
+
     .line 209
-    if-nez p1, :cond_10
-
     .line 210
+    iget-object p1, v0, Ltc/w;->a:Ljava/lang/Object;
+
     .line 211
-    iget-boolean p1, p0, LRa/b;->d:Z
-
     .line 212
+    check-cast p1, Lcom/remote/proto/ReadDirResp;
+
     .line 213
-    if-nez p1, :cond_f
-
     .line 214
+    iget-object p1, p1, Lcom/remote/proto/ReadDirResp;->e:Ljava/util/List;
+
     .line 215
-    iget-boolean p1, p0, LRa/b;->c:Z
-
     .line 216
+    check-cast p1, Ljava/lang/Iterable;
+
     .line 217
-    if-nez p1, :cond_f
-
     .line 218
+    new-instance v0, Ljava/util/ArrayList;
+
     .line 219
-    iget-boolean p1, p0, LRa/b;->f:Z
-
     .line 220
+    const/16 v1, 0xa
+
     .line 221
-    if-nez p1, :cond_f
-
     .line 222
-    .line 223
-    iput-boolean v2, p0, LRa/b;->b:Z
+    invoke-static {p1, v1}, LBe/n;->h0(Ljava/lang/Iterable;I)I
 
+    .line 223
     .line 224
     .line 225
-    return-object v3
+    move-result v1
 
     .line 226
-    :cond_f
-    new-instance p1, LRa/h;
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
 
     .line 227
     .line 228
-    const-string v0, "scroll or scale is active, event cancel"
-
     .line 229
-    .line 230
-    invoke-direct {p1, v0}, LRa/h;-><init>(Ljava/lang/String;)V
+    invoke-interface {p1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
+    .line 230
     .line 231
     .line 232
+    move-result-object p1
+
     .line 233
-    return-object p1
+    :goto_5
+    invoke-interface {p1}, Ljava/util/Iterator;->hasNext()Z
 
     .line 234
-    :cond_10
-    iget-boolean p1, p0, LRa/b;->b:Z
-
     .line 235
     .line 236
-    if-eqz p1, :cond_11
+    move-result v1
 
     .line 237
+    if-eqz v1, :cond_10
+
     .line 238
-    goto/16 :goto_0
-
     .line 239
-    .line 240
-    :cond_11
-    new-instance p1, LRa/h;
+    invoke-interface {p1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
+    .line 240
     .line 241
     .line 242
-    invoke-direct {p1, v5}, LRa/h;-><init>(Ljava/lang/String;)V
+    move-result-object v1
 
     .line 243
+    check-cast v1, Ldc/G2;
+
     .line 244
     .line 245
-    return-object p1
+    const-string v2, "<this>"
 
     .line 246
-    :cond_12
-    iget-boolean p1, p0, LRa/b;->b:Z
-
     .line 247
-    .line 248
-    if-eqz p1, :cond_13
+    invoke-static {v1, v2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 248
     .line 249
     .line 250
-    iput-boolean v1, p0, LRa/b;->b:Z
+    iget-object v6, v1, Ldc/G2;->e:Ljava/lang/String;
 
     .line 251
     .line 252
-    return-object v3
+    iget-wide v11, v1, Ldc/G2;->f:J
 
     .line 253
-    :cond_13
-    new-instance p1, LRa/h;
-
     .line 254
-    .line 255
-    invoke-direct {p1, v5}, LRa/h;-><init>(Ljava/lang/String;)V
+    iget-object v2, v1, Ldc/G2;->d:Ldc/C3;
 
+    .line 255
     .line 256
+    invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
+
     .line 257
     .line 258
-    return-object p1
-
     .line 259
-    :cond_14
-    instance-of v0, p1, LUa/z;
+    move-result v2
 
     .line 260
+    if-eqz v2, :cond_f
+
     .line 261
-    if-eqz v0, :cond_18
-
     .line 262
-    .line 263
-    check-cast p1, LUa/z;
+    if-eq v2, v4, :cond_e
 
+    .line 263
     .line 264
+    const/4 v3, 0x2
+
     .line 265
-    iget-boolean p1, p1, LUa/z;->a:Z
+    if-eq v2, v3, :cond_d
 
     .line 266
     .line 267
-    if-eqz p1, :cond_16
+    const/4 v3, 0x3
 
     .line 268
-    .line 269
-    iget-boolean p1, p0, LRa/b;->d:Z
+    if-eq v2, v3, :cond_c
 
+    .line 269
     .line 270
+    const/4 v3, 0x4
+
     .line 271
-    if-nez p1, :cond_15
+    if-ne v2, v3, :cond_b
 
     .line 272
     .line 273
-    iget-boolean p1, p0, LRa/b;->b:Z
+    sget-object v2, LNa/f;->h:LNa/f;
 
     .line 274
     .line 275
-    if-nez p1, :cond_15
+    :goto_6
+    move-object v8, v2
 
     .line 276
+    goto :goto_7
+
     .line 277
-    iget-boolean p1, p0, LRa/b;->c:Z
+    :cond_b
+    new-instance p1, LAe/g;
 
     .line 278
     .line 279
-    if-nez p1, :cond_15
+    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
 
     .line 280
     .line 281
-    iget-boolean p1, p0, LRa/b;->f:Z
-
     .line 282
+    throw p1
+
     .line 283
-    if-nez p1, :cond_15
+    :cond_c
+    sget-object v2, LNa/f;->g:LNa/f;
 
     .line 284
     .line 285
-    iput-boolean v2, p0, LRa/b;->a:Z
+    goto :goto_6
 
     .line 286
-    .line 287
-    return-object v3
+    :cond_d
+    sget-object v2, LNa/f;->d:LNa/f;
 
+    .line 287
     .line 288
-    :cond_15
-    new-instance p1, LRa/h;
+    goto :goto_6
 
     .line 289
-    .line 290
-    const-string v0, "scroll, long press drag, scale or draw is active, event cancel"
+    :cond_e
+    sget-object v2, LNa/f;->f:LNa/f;
 
+    .line 290
     .line 291
+    goto :goto_6
+
     .line 292
-    invoke-direct {p1, v0}, LRa/h;-><init>(Ljava/lang/String;)V
+    :cond_f
+    sget-object v2, LNa/f;->e:LNa/f;
 
     .line 293
     .line 294
+    goto :goto_6
+
     .line 295
-    return-object p1
+    :goto_7
+    iget-wide v9, v1, Ldc/G2;->g:J
 
     .line 296
-    :cond_16
-    iget-boolean p1, p0, LRa/b;->a:Z
-
     .line 297
+    iget-object v2, v1, Ldc/G2;->h:Ljava/lang/String;
+
     .line 298
-    if-eqz p1, :cond_17
-
     .line 299
+    const/16 v3, 0x5c
+
     .line 300
-    iput-boolean v1, p0, LRa/b;->a:Z
-
     .line 301
-    .line 302
-    return-object v3
+    const/16 v5, 0x2f
 
+    .line 302
     .line 303
-    :cond_17
-    new-instance p1, LRa/h;
+    invoke-static {v2, v3, v5}, LZe/u;->u0(Ljava/lang/String;CC)Ljava/lang/String;
 
     .line 304
     .line 305
-    const-string v0, "touch move is not active, event cancel"
-
     .line 306
+    move-result-object v7
+
     .line 307
-    invoke-direct {p1, v0}, LRa/h;-><init>(Ljava/lang/String;)V
+    iget-object v13, v1, Ldc/G2;->i:Ljava/lang/String;
 
     .line 308
     .line 309
-    .line 310
-    return-object p1
+    new-instance v5, LNa/d;
 
+    .line 310
     .line 311
-    :cond_18
-    instance-of v0, p1, LUa/S;
+    invoke-direct/range {v5 .. v13}, LNa/d;-><init>(Ljava/lang/String;Ljava/lang/String;LNa/f;JJLjava/lang/String;)V
 
     .line 312
     .line 313
-    const-string v4, "scroll is not active, event cancel"
-
     .line 314
-    .line 315
-    if-eqz v0, :cond_1c
+    invoke-virtual {v0, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
+    .line 315
     .line 316
     .line 317
-    check-cast p1, LUa/S;
+    goto :goto_5
 
     .line 318
+    :cond_10
+    return-object v0
+
     .line 319
-    iget-boolean p1, p1, LUa/S;->a:Z
+    :cond_11
+    new-instance p1, LAe/g;
 
     .line 320
     .line 321
-    if-eqz p1, :cond_1a
+    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
 
     .line 322
     .line 323
-    iget-boolean p1, p0, LRa/b;->c:Z
-
     .line 324
+    throw p1
+
     .line 325
-    if-nez p1, :cond_19
+    :cond_12
+    new-instance p1, LAe/g;
 
     .line 326
     .line 327
-    iget-boolean p1, p0, LRa/b;->b:Z
+    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
 
     .line 328
     .line 329
-    if-nez p1, :cond_19
-
     .line 330
-    .line 331
-    iget-boolean p1, p0, LRa/b;->f:Z
-
-    .line 332
-    .line 333
-    if-nez p1, :cond_19
-
-    .line 334
-    .line 335
-    iput-boolean v2, p0, LRa/b;->d:Z
-
-    .line 336
-    .line 337
-    return-object v3
-
-    .line 338
-    :cond_19
-    new-instance p1, LRa/h;
-
-    .line 339
-    .line 340
-    const-string v0, "scale or long press drag is active, event cancel"
-
-    .line 341
-    .line 342
-    invoke-direct {p1, v0}, LRa/h;-><init>(Ljava/lang/String;)V
-
-    .line 343
-    .line 344
-    .line 345
-    return-object p1
-
-    .line 346
-    :cond_1a
-    iget-boolean p1, p0, LRa/b;->d:Z
-
-    .line 347
-    .line 348
-    if-eqz p1, :cond_1b
-
-    .line 349
-    .line 350
-    iput-boolean v1, p0, LRa/b;->d:Z
-
-    .line 351
-    .line 352
-    return-object v3
-
-    .line 353
-    :cond_1b
-    new-instance p1, LRa/h;
-
-    .line 354
-    .line 355
-    invoke-direct {p1, v4}, LRa/h;-><init>(Ljava/lang/String;)V
-
-    .line 356
-    .line 357
-    .line 358
-    return-object p1
-
-    .line 359
-    :cond_1c
-    instance-of v0, p1, LUa/M;
-
-    .line 360
-    .line 361
-    if-eqz v0, :cond_1e
-
-    .line 362
-    .line 363
-    iget-boolean p1, p0, LRa/b;->d:Z
-
-    .line 364
-    .line 365
-    if-eqz p1, :cond_1d
-
-    .line 366
-    .line 367
-    goto :goto_0
-
-    .line 368
-    :cond_1d
-    new-instance p1, LRa/h;
-
-    .line 369
-    .line 370
-    invoke-direct {p1, v4}, LRa/h;-><init>(Ljava/lang/String;)V
-
-    .line 371
-    .line 372
-    .line 373
-    return-object p1
-
-    .line 374
-    :cond_1e
-    instance-of v0, p1, LUa/Q;
-
-    .line 375
-    .line 376
-    const-string v4, "scale is not active, event cancel"
-
-    .line 377
-    .line 378
-    if-eqz v0, :cond_22
-
-    .line 379
-    .line 380
-    check-cast p1, LUa/Q;
-
-    .line 381
-    .line 382
-    iget-boolean p1, p1, LUa/Q;->a:Z
-
-    .line 383
-    .line 384
-    if-eqz p1, :cond_20
-
-    .line 385
-    .line 386
-    iget-boolean p1, p0, LRa/b;->d:Z
-
-    .line 387
-    .line 388
-    if-nez p1, :cond_1f
-
-    .line 389
-    .line 390
-    iget-boolean p1, p0, LRa/b;->b:Z
-
-    .line 391
-    .line 392
-    if-nez p1, :cond_1f
-
-    .line 393
-    .line 394
-    iget-boolean p1, p0, LRa/b;->f:Z
-
-    .line 395
-    .line 396
-    if-nez p1, :cond_1f
-
-    .line 397
-    .line 398
-    iput-boolean v2, p0, LRa/b;->c:Z
-
-    .line 399
-    .line 400
-    return-object v3
-
-    .line 401
-    :cond_1f
-    new-instance p1, LRa/h;
-
-    .line 402
-    .line 403
-    const-string v0, "scroll or long press drag is active, event cancel"
-
-    .line 404
-    .line 405
-    invoke-direct {p1, v0}, LRa/h;-><init>(Ljava/lang/String;)V
-
-    .line 406
-    .line 407
-    .line 408
-    return-object p1
-
-    .line 409
-    :cond_20
-    iget-boolean p1, p0, LRa/b;->c:Z
-
-    .line 410
-    .line 411
-    if-eqz p1, :cond_21
-
-    .line 412
-    .line 413
-    iput-boolean v1, p0, LRa/b;->c:Z
-
-    .line 414
-    .line 415
-    return-object v3
-
-    .line 416
-    :cond_21
-    new-instance p1, LRa/h;
-
-    .line 417
-    .line 418
-    invoke-direct {p1, v4}, LRa/h;-><init>(Ljava/lang/String;)V
-
-    .line 419
-    .line 420
-    .line 421
-    return-object p1
-
-    .line 422
-    :cond_22
-    instance-of v0, p1, LUa/T;
-
-    .line 423
-    .line 424
-    if-eqz v0, :cond_24
-
-    .line 425
-    .line 426
-    iget-boolean p1, p0, LRa/b;->c:Z
-
-    .line 427
-    .line 428
-    if-eqz p1, :cond_23
-
-    .line 429
-    .line 430
-    goto :goto_0
-
-    .line 431
-    :cond_23
-    new-instance p1, LRa/h;
-
-    .line 432
-    .line 433
-    invoke-direct {p1, v4}, LRa/h;-><init>(Ljava/lang/String;)V
-
-    .line 434
-    .line 435
-    .line 436
-    return-object p1
-
-    .line 437
-    :cond_24
-    instance-of v0, p1, LUa/P;
-
-    .line 438
-    .line 439
-    if-eqz v0, :cond_26
-
-    .line 440
-    .line 441
-    iget-boolean p1, p0, LRa/b;->c:Z
-
-    .line 442
-    .line 443
-    if-eqz p1, :cond_25
-
-    .line 444
-    .line 445
-    goto :goto_0
-
-    .line 446
-    :cond_25
-    new-instance p1, LRa/h;
-
-    .line 447
-    .line 448
-    invoke-direct {p1, v4}, LRa/h;-><init>(Ljava/lang/String;)V
-
-    .line 449
-    .line 450
-    .line 451
-    return-object p1
-
-    .line 452
-    :cond_26
-    instance-of p1, p1, LUa/D;
-
-    .line 453
-    .line 454
-    if-eqz p1, :cond_28
-
-    .line 455
-    .line 456
-    iget-boolean p1, p0, LRa/b;->c:Z
-
-    .line 457
-    .line 458
-    if-nez p1, :cond_27
-
-    .line 459
-    .line 460
-    goto :goto_0
-
-    .line 461
-    :cond_27
-    new-instance p1, LRa/h;
-
-    .line 462
-    .line 463
-    const-string v0, "scale is active, event cancel"
-
-    .line 464
-    .line 465
-    invoke-direct {p1, v0}, LRa/h;-><init>(Ljava/lang/String;)V
-
-    .line 466
-    .line 467
-    .line 468
-    return-object p1
-
-    .line 469
-    :cond_28
-    :goto_0
-    return-object v3
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 8
-
-    .line 1
-    iget-boolean v0, p0, LRa/b;->e:Z
-
-    .line 2
-    .line 3
-    iget-boolean v1, p0, LRa/b;->a:Z
-
-    .line 4
-    .line 5
-    iget-boolean v2, p0, LRa/b;->b:Z
-
-    .line 6
-    .line 7
-    iget-boolean v3, p0, LRa/b;->c:Z
-
-    .line 8
-    .line 9
-    iget-boolean v4, p0, LRa/b;->d:Z
-
-    .line 10
-    .line 11
-    const-string v5, ", touch move active: "
-
-    .line 12
-    .line 13
-    const-string v6, ", long press drag active: "
-
-    .line 14
-    .line 15
-    const-string v7, "pointer move active: "
-
-    .line 16
-    .line 17
-    invoke-static {v7, v5, v6, v0, v1}, LH/b;->q(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ZZ)Ljava/lang/StringBuilder;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object v0
-
-    .line 21
-    const-string v1, ", scale active: "
-
-    .line 22
-    .line 23
-    const-string v5, ", scroll active: "
-
-    .line 24
-    .line 25
-    invoke-static {v0, v2, v1, v3, v5}, LH/b;->y(Ljava/lang/StringBuilder;ZLjava/lang/String;ZLjava/lang/String;)V
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v0, v4}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
-
-    .line 29
-    .line 30
-    .line 31
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object v0
-
-    .line 35
-    return-object v0
+    throw p1
 .end method

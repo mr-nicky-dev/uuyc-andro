@@ -1,139 +1,123 @@
 .class public final synthetic LNd/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements Landroid/webkit/DownloadListener;
 
 
 # instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:LLd/c;
+.field public final synthetic a:LNd/c;
 
 
 # direct methods
-.method public synthetic constructor <init>(LLd/c;I)V
+.method public synthetic constructor <init>(LNd/c;)V
     .locals 0
 
     .line 1
-    iput p2, p0, LNd/a;->a:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, LNd/a;->b:LLd/c;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LNd/a;->a:LNd/c;
 
+    .line 5
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final onDownloadStart(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;J)V
     .locals 2
 
     .line 1
-    iget v0, p0, LNd/a;->a:I
+    const-string p2, "download "
 
     .line 2
     .line 3
-    iget-object v1, p0, LNd/a;->b:LLd/c;
+    const-string p3, " "
 
     .line 4
     .line 5
-    check-cast p1, Ljava/lang/String;
+    invoke-static {p2, p1, p3, p4, p3}, Lu/p;->i(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 6
     .line 7
-    packed-switch v0, :pswitch_data_0
-
     .line 8
-    .line 9
-    .line 10
-    sget-object v0, LRd/a;->b:LR8/b;
+    move-result-object p2
 
+    .line 9
+    invoke-virtual {p2, p5, p6}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 10
     .line 11
     .line 12
-    iget-object v1, v1, LLd/c;->h:Landroid/webkit/WebView;
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 13
     .line 14
-    invoke-static {p1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
-
     .line 15
-    .line 16
-    .line 17
-    move-result-object p1
+    move-result-object p2
 
+    .line 16
+    const-string p3, "message"
+
+    .line 17
     .line 18
-    invoke-virtual {v0, v1, p1}, LR8/b;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {p2, p3}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 19
     .line 20
     .line 21
-    move-result-object p1
+    sget-object p3, Ltb/a;->b:Ljava/lang/String;
 
     .line 22
-    check-cast p1, Ljava/lang/Boolean;
-
     .line 23
-    .line 24
-    return-object p1
+    const-string v0, "["
 
+    .line 24
     .line 25
-    :pswitch_0
-    sget v0, Lcom/remote/web/ui/bridge/BridgeWebActivity;->I:I
+    const-string v1, "][AndroidWebViewPresenter]"
 
     .line 26
     .line 27
-    const-string v0, "url"
+    invoke-static {v0, p3, v1, p2}, LA0/b;->u(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 28
     .line 29
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 30
+    iget-object p2, p0, LNd/a;->a:LNd/c;
+
     .line 31
     .line 32
-    sget-object v0, LRd/a;->b:LR8/b;
+    iget-object p2, p2, LNd/c;->g:LPe/g;
 
     .line 33
     .line 34
-    iget-object v1, v1, LLd/c;->h:Landroid/webkit/WebView;
+    if-eqz p2, :cond_0
 
     .line 35
     .line 36
-    invoke-static {p1}, Landroid/net/Uri;->parse(Ljava/lang/String;)Landroid/net/Uri;
+    invoke-static {p1}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 37
     .line 38
     .line 39
-    move-result-object p1
+    invoke-static {p5, p6}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
 
     .line 40
-    invoke-virtual {v0, v1, p1}, LR8/b;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-
     .line 41
     .line 42
+    move-result-object p3
+
     .line 43
-    move-result-object p1
+    invoke-interface {p2, p1, p4, p3}, LPe/g;->c(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 44
-    check-cast p1, Ljava/lang/Boolean;
-
     .line 45
     .line 46
-    return-object p1
-
-    .line 47
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    :cond_0
+    return-void
 .end method

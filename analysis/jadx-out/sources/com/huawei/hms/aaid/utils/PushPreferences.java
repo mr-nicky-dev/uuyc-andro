@@ -1,5 +1,6 @@
 package com.huawei.hms.aaid.utils;
 
+import Z.AbstractC0945a;
 import android.content.ContentValues;
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -8,15 +9,14 @@ import java.io.File;
 import java.lang.reflect.Constructor;
 import java.util.HashMap;
 import java.util.Map;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PushPreferences {
     public static final String TAG = "PushPreferences";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    protected SharedPreferences f25536a;
+    protected SharedPreferences f24768a;
 
     public PushPreferences(Context context, String str) {
         if (context == null) {
@@ -33,10 +33,10 @@ public class PushPreferences {
             context = contextCreateDeviceProtectedStorageContext;
         }
         SharedPreferences sharedPreferencesB = b(context, str);
-        this.f25536a = sharedPreferencesB;
+        this.f24768a = sharedPreferencesB;
         if (sharedPreferencesB == null) {
             HMSLog.w(TAG, "get new sharedPreferences failed,start to get from context. ");
-            this.f25536a = context.getSharedPreferences(str, 0);
+            this.f24768a = context.getSharedPreferences(str, 0);
         }
     }
 
@@ -48,7 +48,7 @@ public class PushPreferences {
             }
             return null;
         } catch (Exception e5) {
-            c0.q(e5, new StringBuilder("get failed error."), TAG);
+            AbstractC0945a.u(e5, new StringBuilder("get failed error."), TAG);
             return null;
         }
     }
@@ -63,13 +63,13 @@ public class PushPreferences {
             declaredConstructor.setAccessible(true);
             return (SharedPreferences) declaredConstructor.newInstance(fileA, 0);
         } catch (Exception e5) {
-            c0.q(e5, new StringBuilder("get SharedPreferences error."), TAG);
+            AbstractC0945a.u(e5, new StringBuilder("get SharedPreferences error."), TAG);
             return null;
         }
     }
 
     public boolean clear() {
-        SharedPreferences sharedPreferences = this.f25536a;
+        SharedPreferences sharedPreferences = this.f24768a;
         if (sharedPreferences != null) {
             return sharedPreferences.edit().clear().commit();
         }
@@ -77,22 +77,22 @@ public class PushPreferences {
     }
 
     public boolean containsKey(String str) {
-        SharedPreferences sharedPreferences = this.f25536a;
+        SharedPreferences sharedPreferences = this.f24768a;
         return sharedPreferences != null && sharedPreferences.contains(str);
     }
 
     public Map<String, ?> getAll() {
-        SharedPreferences sharedPreferences = this.f25536a;
+        SharedPreferences sharedPreferences = this.f24768a;
         return sharedPreferences != null ? sharedPreferences.getAll() : new HashMap();
     }
 
     public boolean getBoolean(String str) {
-        SharedPreferences sharedPreferences = this.f25536a;
+        SharedPreferences sharedPreferences = this.f24768a;
         return sharedPreferences != null && sharedPreferences.getBoolean(str, false);
     }
 
     public int getInt(String str) {
-        SharedPreferences sharedPreferences = this.f25536a;
+        SharedPreferences sharedPreferences = this.f24768a;
         if (sharedPreferences != null) {
             return sharedPreferences.getInt(str, 0);
         }
@@ -100,7 +100,7 @@ public class PushPreferences {
     }
 
     public long getLong(String str) {
-        SharedPreferences sharedPreferences = this.f25536a;
+        SharedPreferences sharedPreferences = this.f24768a;
         if (sharedPreferences != null) {
             return sharedPreferences.getLong(str, 0L);
         }
@@ -108,13 +108,13 @@ public class PushPreferences {
     }
 
     public String getString(String str) {
-        SharedPreferences sharedPreferences = this.f25536a;
+        SharedPreferences sharedPreferences = this.f24768a;
         return sharedPreferences != null ? sharedPreferences.getString(str, "") : "";
     }
 
     public ContentValues read() {
         Map<String, ?> all;
-        SharedPreferences sharedPreferences = this.f25536a;
+        SharedPreferences sharedPreferences = this.f24768a;
         if (sharedPreferences == null || (all = sharedPreferences.getAll()) == null) {
             return null;
         }
@@ -141,15 +141,15 @@ public class PushPreferences {
 
     public boolean removeKey(String str) {
         SharedPreferences.Editor editorEdit;
-        SharedPreferences sharedPreferences = this.f25536a;
-        if (sharedPreferences == null || !sharedPreferences.contains(str) || (editorEdit = this.f25536a.edit()) == null) {
+        SharedPreferences sharedPreferences = this.f24768a;
+        if (sharedPreferences == null || !sharedPreferences.contains(str) || (editorEdit = this.f24768a.edit()) == null) {
             return false;
         }
         return editorEdit.remove(str).commit();
     }
 
     public boolean save(String str, Object obj) {
-        SharedPreferences sharedPreferences = this.f25536a;
+        SharedPreferences sharedPreferences = this.f24768a;
         if (sharedPreferences == null) {
             return false;
         }
@@ -176,7 +176,7 @@ public class PushPreferences {
 
     public void saveBoolean(String str, boolean z) {
         SharedPreferences.Editor editorEdit;
-        SharedPreferences sharedPreferences = this.f25536a;
+        SharedPreferences sharedPreferences = this.f24768a;
         if (sharedPreferences == null || (editorEdit = sharedPreferences.edit()) == null) {
             return;
         }
@@ -185,7 +185,7 @@ public class PushPreferences {
 
     public void saveInt(String str, Integer num) {
         SharedPreferences.Editor editorEdit;
-        SharedPreferences sharedPreferences = this.f25536a;
+        SharedPreferences sharedPreferences = this.f24768a;
         if (sharedPreferences == null || (editorEdit = sharedPreferences.edit()) == null) {
             return;
         }
@@ -194,7 +194,7 @@ public class PushPreferences {
 
     public void saveLong(String str, Long l10) {
         SharedPreferences.Editor editorEdit;
-        SharedPreferences sharedPreferences = this.f25536a;
+        SharedPreferences sharedPreferences = this.f24768a;
         if (sharedPreferences == null || (editorEdit = sharedPreferences.edit()) == null) {
             return;
         }
@@ -209,7 +209,7 @@ public class PushPreferences {
 
     public boolean saveString(String str, String str2) {
         SharedPreferences.Editor editorEdit;
-        SharedPreferences sharedPreferences = this.f25536a;
+        SharedPreferences sharedPreferences = this.f24768a;
         if (sharedPreferences == null || (editorEdit = sharedPreferences.edit()) == null) {
             return false;
         }
@@ -217,7 +217,7 @@ public class PushPreferences {
     }
 
     public boolean write(ContentValues contentValues) {
-        if (this.f25536a == null || contentValues == null) {
+        if (this.f24768a == null || contentValues == null) {
             return false;
         }
         boolean z = true;
@@ -230,15 +230,15 @@ public class PushPreferences {
     }
 
     public boolean removeKey(String[] strArr) {
-        if (this.f25536a == null) {
+        if (this.f24768a == null) {
             return false;
         }
         for (String str : strArr) {
-            if (this.f25536a.contains(str)) {
-                this.f25536a.edit().remove(str);
+            if (this.f24768a.contains(str)) {
+                this.f24768a.edit().remove(str);
             }
         }
-        this.f25536a.edit().commit();
+        this.f24768a.edit().commit();
         return true;
     }
 }

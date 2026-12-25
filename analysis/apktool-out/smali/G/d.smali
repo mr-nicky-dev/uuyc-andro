@@ -1,6 +1,6 @@
 .class public LG/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LV6/a;
@@ -20,13 +20,13 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    new-instance v0, Lm8/b;
+    new-instance v0, Lt8/b;
 
-    const/4 v1, 0x6
+    const/4 v1, 0x4
 
-    invoke-direct {v0, v1, p0}, Lm8/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lt8/b;-><init>(ILjava/lang/Object;)V
 
-    invoke-static {v0}, LE/e;->F(LS1/j;)LS1/l;
+    invoke-static {v0}, Lag/a;->k(LS1/j;)LS1/l;
 
     move-result-object v0
 

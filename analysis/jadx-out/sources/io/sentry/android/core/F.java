@@ -8,18 +8,18 @@ import io.sentry.U1;
 import io.sentry.o2;
 import java.lang.ref.WeakReference;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class F implements io.sentry.transport.h {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final F f38047b = new F();
+    public static final F f38339b = new F();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public Object f38048a;
+    public Object f38340a;
 
     public F() {
-        this.f38048a = new Handler(Looper.getMainLooper());
+        this.f38340a = new Handler(Looper.getMainLooper());
     }
 
     /* JADX WARN: Code duplicated, block: B:42:0x0097  */
@@ -53,30 +53,30 @@ public final class F implements io.sentry.transport.h {
             }
             return Boolean.valueOf(z);
         } catch (Throwable th) {
-            ((io.sentry.S) this.f38048a).h(U1.ERROR, "Error checking whether application is running in an emulator.", th);
+            ((io.sentry.S) this.f38340a).f(U1.ERROR, "Error checking whether application is running in an emulator.", th);
             return null;
         }
     }
 
     public void b(Runnable runnable) {
-        ((Handler) this.f38048a).post(runnable);
+        ((Handler) this.f38340a).post(runnable);
     }
 
     public void c(Activity activity) {
-        WeakReference weakReference = (WeakReference) this.f38048a;
+        WeakReference weakReference = (WeakReference) this.f38340a;
         if (weakReference == null || weakReference.get() != activity) {
-            this.f38048a = new WeakReference(activity);
+            this.f38340a = new WeakReference(activity);
         }
     }
 
     @Override // io.sentry.transport.h
     public boolean isConnected() {
-        int i10 = AbstractC2038t.f38391a[((o2) this.f38048a).getConnectionStatusProvider().b().ordinal()];
-        return i10 == 1 || i10 == 2 || i10 == 3;
+        int i7 = AbstractC2041t.f38683a[((o2) this.f38340a).getConnectionStatusProvider().b().ordinal()];
+        return i7 == 1 || i7 == 2 || i7 == 3;
     }
 
     public F(io.sentry.S s10) {
-        p000a.a.y(s10, "The ILogger object is required.");
-        this.f38048a = s10;
+        p121i1.c.R(s10, "The ILogger object is required.");
+        this.f38340a = s10;
     }
 }

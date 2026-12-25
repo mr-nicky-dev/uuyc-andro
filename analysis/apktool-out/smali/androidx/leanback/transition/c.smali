@@ -1,10 +1,10 @@
 .class public final Landroidx/leanback/transition/c;
-.super LO4/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Landroid/support/v4/media/session/f;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic j:Landroidx/leanback/transition/FadeAndShortSlide;
+.field public final synthetic b:Landroidx/leanback/transition/FadeAndShortSlide;
 
 
 # direct methods
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/leanback/transition/c;->j:Landroidx/leanback/transition/FadeAndShortSlide;
+    iput-object p1, p0, Landroidx/leanback/transition/c;->b:Landroidx/leanback/transition/FadeAndShortSlide;
 
     .line 5
     .line 6
@@ -26,7 +26,7 @@
 
 
 # virtual methods
-.method public final c0(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
+.method public final B(Landroidx/leanback/transition/FadeAndShortSlide;Landroid/view/ViewGroup;Landroid/view/View;[I)F
     .locals 3
 
     .line 1
@@ -57,7 +57,7 @@
     .line 12
     .line 13
     .line 14
-    iget-object v1, p0, Landroidx/leanback/transition/c;->j:Landroidx/leanback/transition/FadeAndShortSlide;
+    iget-object v1, p0, Landroidx/leanback/transition/c;->b:Landroidx/leanback/transition/FadeAndShortSlide;
 
     .line 15
     .line 16

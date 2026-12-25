@@ -1,32 +1,50 @@
 package p001a0;
 
 import F0.L0;
-import Ne.a;
-import Oe.k;
+import F0.R0;
+import Pe.d;
+import Qe.l;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class b0 implements a {
+public final class b0 implements R0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f16766a;
+    public final f0 f17267a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ i0 f16767b;
+    public d f17268b;
 
-    public /* synthetic */ b0(i0 i0Var, int i10) {
-        this.f16766a = i10;
-        this.f16767b = i0Var;
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public l f17269c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ c0 f17270d;
+
+    /* JADX WARN: Multi-variable type inference failed */
+    public b0(c0 c0Var, f0 f0Var, d dVar, d dVar2) {
+        this.f17270d = c0Var;
+        this.f17267a = f0Var;
+        this.f17268b = dVar;
+        this.f17269c = (l) dVar2;
     }
 
-    @Override // Ne.a
-    public final Object invoke() {
-        switch (this.f16766a) {
-            case 0:
-                i0 i0Var = this.f16767b;
-                return Boolean.valueOf((k.a(((L0) i0Var.f16822d).getValue(), i0Var.c()) && i0Var.f16825g.g() == Long.MIN_VALUE && !((Boolean) ((L0) i0Var.f16826h).getValue()).booleanValue()) ? false : true);
-            default:
-                return Long.valueOf(this.f16767b.b());
+    /* JADX WARN: Type inference failed for: r0v0, types: [Pe.d, Qe.l] */
+    /* JADX WARN: Type inference failed for: r1v5, types: [Pe.d, Qe.l] */
+    public final void a(d0 d0Var) {
+        Object objF = this.f17269c.f(d0Var.c());
+        boolean zG = this.f17270d.f17289c.g();
+        f0 f0Var = this.f17267a;
+        if (zG) {
+            f0Var.g(this.f17269c.f(d0Var.a()), objF, (InterfaceC1058x) this.f17268b.f(d0Var));
+        } else {
+            f0Var.h(objF, (InterfaceC1058x) this.f17268b.f(d0Var));
         }
+    }
+
+    @Override // F0.R0
+    public final Object getValue() {
+        a(this.f17270d.f17289c.f());
+        return ((L0) this.f17267a.f17303h).getValue();
     }
 }

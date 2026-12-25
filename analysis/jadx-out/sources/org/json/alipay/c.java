@@ -5,76 +5,76 @@ import java.io.IOException;
 import java.io.Reader;
 import java.io.StringReader;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f42954a;
+    private int f43381a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Reader f42955b;
+    private Reader f43382b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private char f42956c;
+    private char f43383c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private boolean f42957d;
+    private boolean f43384d;
 
     private c(Reader reader) {
-        this.f42955b = reader.markSupported() ? reader : new BufferedReader(reader);
-        this.f42957d = false;
-        this.f42954a = 0;
+        this.f43382b = reader.markSupported() ? reader : new BufferedReader(reader);
+        this.f43384d = false;
+        this.f43381a = 0;
     }
 
-    private String a(int i10) throws JSONException {
-        if (i10 == 0) {
+    private String a(int i7) throws JSONException {
+        if (i7 == 0) {
             return "";
         }
-        char[] cArr = new char[i10];
-        int i11 = 0;
-        if (this.f42957d) {
-            this.f42957d = false;
-            cArr[0] = this.f42956c;
-            i11 = 1;
+        char[] cArr = new char[i7];
+        int i10 = 0;
+        if (this.f43384d) {
+            this.f43384d = false;
+            cArr[0] = this.f43383c;
+            i10 = 1;
         }
-        while (i11 < i10) {
+        while (i10 < i7) {
             try {
-                int i12 = this.f42955b.read(cArr, i11, i10 - i11);
-                if (i12 == -1) {
+                int i11 = this.f43382b.read(cArr, i10, i7 - i10);
+                if (i11 == -1) {
                     break;
                 }
-                i11 += i12;
+                i10 += i11;
             } catch (IOException e5) {
                 throw new JSONException(e5);
             }
         }
-        this.f42954a += i11;
-        if (i11 < i10) {
+        this.f43381a += i10;
+        if (i10 < i7) {
             throw a("Substring bounds error");
         }
-        this.f42956c = cArr[i10 - 1];
+        this.f43383c = cArr[i7 - 1];
         return new String(cArr);
     }
 
     public final char b() throws JSONException {
-        if (this.f42957d) {
-            this.f42957d = false;
-            char c10 = this.f42956c;
+        if (this.f43384d) {
+            this.f43384d = false;
+            char c10 = this.f43383c;
             if (c10 != 0) {
-                this.f42954a++;
+                this.f43381a++;
             }
             return c10;
         }
         try {
-            int i10 = this.f42955b.read();
-            if (i10 <= 0) {
-                this.f42956c = (char) 0;
+            int i7 = this.f43382b.read();
+            if (i7 <= 0) {
+                this.f43383c = (char) 0;
                 return (char) 0;
             }
-            this.f42954a++;
-            char c11 = (char) i10;
-            this.f42956c = c11;
+            this.f43381a++;
+            char c11 = (char) i7;
+            this.f43383c = c11;
             return c11;
         } catch (IOException e5) {
             throw new JSONException(e5);
@@ -155,7 +155,7 @@ public final class c {
                             return Boolean.FALSE;
                         }
                         if (strTrim.equalsIgnoreCase("null")) {
-                            return b.f42952a;
+                            return b.f43379a;
                         }
                         if ((c10 >= '0' && c10 <= '9') || c10 == '.' || c10 == '-' || c10 == '+') {
                             if (c10 == '0') {
@@ -219,7 +219,7 @@ public final class c {
     }
 
     public final String toString() {
-        return " at character " + this.f42954a;
+        return " at character " + this.f43381a;
     }
 
     public c(String str) {
@@ -233,11 +233,11 @@ public final class c {
     }
 
     public final void a() {
-        int i10;
-        if (this.f42957d || (i10 = this.f42954a) <= 0) {
+        int i7;
+        if (this.f43384d || (i7 = this.f43381a) <= 0) {
             throw new JSONException("Stepping back two steps is not supported");
         }
-        this.f42954a = i10 - 1;
-        this.f42957d = true;
+        this.f43381a = i7 - 1;
+        this.f43384d = true;
     }
 }

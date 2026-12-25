@@ -1,15 +1,15 @@
-.class public final Lv/t;
+.class public Lv/t;
 .super Lv/s;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public final i()Ljava/util/Set;
-    .locals 2
+.method public final l(Ljava/lang/String;)Landroid/hardware/camera2/CameraCharacteristics;
+    .locals 1
 
     .line 1
     :try_start_0
-    iget-object v0, p0, LU3/c;->b:Ljava/lang/Object;
+    iget-object v0, p0, LI7/g;->b:Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -17,31 +17,70 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0}, Landroid/hardware/camera2/CameraManager;->getConcurrentCameraIds()Ljava/util/Set;
+    invoke-virtual {v0, p1}, Landroid/hardware/camera2/CameraManager;->getCameraCharacteristics(Ljava/lang/String;)Landroid/hardware/camera2/CameraCharacteristics;
 
     .line 6
     .line 7
     .line 8
-    move-result-object v0
+    move-result-object p1
     :try_end_0
     .catch Landroid/hardware/camera2/CameraAccessException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 9
-    return-object v0
+    return-object p1
 
     .line 10
     :catch_0
-    move-exception v0
+    move-exception p1
 
     .line 11
-    new-instance v1, Lv/a;
+    new-instance v0, Lv/a;
 
     .line 12
     .line 13
-    invoke-direct {v1, v0}, Lv/a;-><init>(Landroid/hardware/camera2/CameraAccessException;)V
+    invoke-direct {v0, p1}, Lv/a;-><init>(Landroid/hardware/camera2/CameraAccessException;)V
 
     .line 14
     .line 15
     .line 16
-    throw v1
+    throw v0
+.end method
+
+.method public final u(Ljava/lang/String;Ljava/util/concurrent/Executor;Landroid/hardware/camera2/CameraDevice$StateCallback;)V
+    .locals 1
+
+    .line 1
+    :try_start_0
+    iget-object v0, p0, LI7/g;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Landroid/hardware/camera2/CameraManager;
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1, p2, p3}, Landroid/hardware/camera2/CameraManager;->openCamera(Ljava/lang/String;Ljava/util/concurrent/Executor;Landroid/hardware/camera2/CameraDevice$StateCallback;)V
+    :try_end_0
+    .catch Landroid/hardware/camera2/CameraAccessException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 6
+    .line 7
+    .line 8
+    return-void
+
+    .line 9
+    :catch_0
+    move-exception p1
+
+    .line 10
+    new-instance p2, Lv/a;
+
+    .line 11
+    .line 12
+    invoke-direct {p2, p1}, Lv/a;-><init>(Landroid/hardware/camera2/CameraAccessException;)V
+
+    .line 13
+    .line 14
+    .line 15
+    throw p2
 .end method

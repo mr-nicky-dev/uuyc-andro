@@ -11,13 +11,13 @@ import com.netease.push.utils.PushConstantsImpl;
 import com.sensorsdata.analytics.android.sdk.SALog;
 import java.lang.reflect.Field;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ToastUtil {
     private static final String TAG = "ToastUtil";
     private static final Handler mToastMainHandler = new Handler(Looper.getMainLooper());
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class HandlerProxy extends Handler {
         private Handler mHandler;
 
@@ -36,8 +36,8 @@ public class ToastUtil {
 
     private static void hookToast(Toast toast) {
         Field fieldFindFieldObj;
-        int i10 = Build.VERSION.SDK_INT;
-        if (isHuaWei() && 26 == i10) {
+        int i7 = Build.VERSION.SDK_INT;
+        if (isHuaWei() && 26 == i7) {
             try {
                 Object objFindFieldRecur = ReflectUtil.findFieldRecur(toast, "mTN");
                 if (objFindFieldRecur == null || (fieldFindFieldObj = ReflectUtil.findFieldObj(objFindFieldRecur.getClass(), "mHandler")) == null) {
@@ -82,20 +82,20 @@ public class ToastUtil {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static void showToast(Context context, String str, int i10) {
-        Toast toastMakeText = Toast.makeText(context, str, i10);
+    public static void showToast(Context context, String str, int i7) {
+        Toast toastMakeText = Toast.makeText(context, str, i7);
         hookToast(toastMakeText);
         toastMakeText.show();
     }
 
-    private static void showToastToMain(final Context context, final String str, final int i10) {
+    private static void showToastToMain(final Context context, final String str, final int i7) {
         if (Looper.myLooper() == Looper.getMainLooper()) {
-            showToast(context, str, i10);
+            showToast(context, str, i7);
         } else {
             mToastMainHandler.post(new Runnable() { // from class: com.sensorsdata.analytics.android.sdk.util.ToastUtil.1
                 @Override // java.lang.Runnable
                 public void run() {
-                    ToastUtil.showToast(context, str, i10);
+                    ToastUtil.showToast(context, str, i7);
                 }
             });
         }

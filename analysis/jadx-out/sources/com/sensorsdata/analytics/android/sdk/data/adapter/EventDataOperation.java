@@ -12,7 +12,7 @@ import com.sensorsdata.analytics.android.sdk.core.business.instantevent.InstantE
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class EventDataOperation extends DataOperation {
     public EventDataOperation(Context context) {
@@ -36,7 +36,7 @@ class EventDataOperation extends DataOperation {
     /* JADX WARN: Code duplicated, block: B:38:0x00be  */
     /* JADX WARN: Code duplicated, block: B:41:0x00c5  */
     /* JADX WARN: Code duplicated, block: B:43:0x00ca A[RETURN] */
-    private String[] queryDataInner(Uri uri, boolean z, int i10) {
+    private String[] queryDataInner(Uri uri, boolean z, int i7) {
         Throwable th;
         Cursor cursorQuery;
         String str;
@@ -44,7 +44,7 @@ class EventDataOperation extends DataOperation {
         String string2;
         JSONArray jSONArray = new JSONArray();
         try {
-            cursorQuery = this.contentResolver.query(uri, null, "is_instant_event=?", new String[]{z ? "1" : "0"}, "created_at ASC LIMIT " + i10);
+            cursorQuery = this.contentResolver.query(uri, null, "is_instant_event=?", new String[]{z ? "1" : "0"}, "created_at ASC LIMIT " + i7);
             if (cursorQuery != null) {
                 try {
                     StringBuilder sb2 = new StringBuilder();
@@ -147,14 +147,14 @@ class EventDataOperation extends DataOperation {
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.data.adapter.DataOperation
-    public String[] queryData(Uri uri, int i10) {
-        return queryData(uri, false, i10);
+    public String[] queryData(Uri uri, int i7) {
+        return queryData(uri, false, i7);
     }
 
     @Override // com.sensorsdata.analytics.android.sdk.data.adapter.DataOperation
-    public String[] queryData(Uri uri, boolean z, int i10) {
+    public String[] queryData(Uri uri, boolean z, int i7) {
         try {
-            return queryDataInner(uri, z, i10);
+            return queryDataInner(uri, z, i7);
         } catch (SQLiteBlobTooBigException e5) {
             SALog.i(this.TAG, "Could not pull records for SensorsData out of database events. SQLiteBlobTooBigException ", e5);
             return handleBigException(uri, z);

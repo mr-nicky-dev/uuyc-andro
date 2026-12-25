@@ -1,79 +1,45 @@
 package E8;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX WARN: Unknown enum class pattern. Please report as an issue! */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class g extends Ee.i implements Ne.f {
+public final class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f5148a;
+    public static final g f5100a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Ya.p f5149b;
+    public static final g f5101b;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ g(Ya.p pVar, Ce.d dVar, int i10) {
-        super(2, dVar);
-        this.f5148a = i10;
-        this.f5149b = pVar;
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public static final g f5102c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public static final g f5103d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public static final /* synthetic */ g[] f5104e;
+
+    static {
+        g gVar = new g("INIT", 0);
+        f5100a = gVar;
+        g gVar2 = new g("QUICK_LOGIN", 1);
+        f5101b = gVar2;
+        g gVar3 = new g("SMS_LOGIN", 2);
+        f5102c = gVar3;
+        g gVar4 = new g("QR_CODE_LOGIN", 3);
+        f5103d = gVar4;
+        g[] gVarArr = {gVar, gVar2, gVar3, gVar4};
+        f5104e = gVarArr;
+        F.h.t(gVarArr);
     }
 
-    @Override // Ee.a
-    public final Ce.d create(Object obj, Ce.d dVar) {
-        switch (this.f5148a) {
-            case 0:
-                return new g(this.f5149b, dVar, 0);
-            case 1:
-                return new g(this.f5149b, dVar, 1);
-            default:
-                return new g(this.f5149b, dVar, 2);
-        }
+    public static g valueOf(String str) {
+        return (g) Enum.valueOf(g.class, str);
     }
 
-    @Override // Ne.f
-    public final Object invoke(Object obj, Object obj2) {
-        ef.B b4 = (ef.B) obj;
-        Ce.d dVar = (Ce.d) obj2;
-        switch (this.f5148a) {
-            case 0:
-                g gVar = (g) create(b4, dVar);
-                p357ye.A a10 = p357ye.A.f48718a;
-                gVar.invokeSuspend(a10);
-                return a10;
-            case 1:
-                g gVar2 = (g) create(b4, dVar);
-                p357ye.A a11 = p357ye.A.f48718a;
-                gVar2.invokeSuspend(a11);
-                return a11;
-            default:
-                g gVar3 = (g) create(b4, dVar);
-                p357ye.A a12 = p357ye.A.f48718a;
-                gVar3.invokeSuspend(a12);
-                return a12;
-        }
-    }
-
-    @Override // Ee.a
-    public final Object invokeSuspend(Object obj) {
-        int i10 = this.f5148a;
-        p357ye.A a10 = p357ye.A.f48718a;
-        Ya.p pVar = this.f5149b;
-        switch (i10) {
-            case 0:
-                De.a aVar = De.a.f4909a;
-                p179m5.b.R(obj);
-                Xd.h.j(pVar.b(), null, 30);
-                break;
-            case 1:
-                De.a aVar2 = De.a.f4909a;
-                p179m5.b.R(obj);
-                Xd.h.j(pVar.b(), Xd.f.f15838b, 26);
-                break;
-            default:
-                De.a aVar3 = De.a.f4909a;
-                p179m5.b.R(obj);
-                Xd.h.j(pVar.b(), Xd.f.f15838b, 26);
-                break;
-        }
-        return a10;
+    public static g[] values() {
+        return (g[]) f5104e.clone();
     }
 }

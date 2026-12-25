@@ -1,11 +1,11 @@
 .class public abstract Lcom/remote/widget/dialog/FullScreenDialog;
 .super Lcom/remote/widget/dialog/BaseDialog;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
 .method public constructor <init>()V
-    .locals 0
+    .locals 1
 
     .line 1
     invoke-direct {p0}, Lcom/remote/widget/dialog/BaseDialog;-><init>()V
@@ -13,6 +13,13 @@
     .line 2
     .line 3
     .line 4
+    const/4 v0, 0x0
+
+    .line 5
+    iput-boolean v0, p0, Lcom/remote/widget/dialog/BaseDialog;->s:Z
+
+    .line 6
+    .line 7
     return-void
 .end method
 
@@ -29,7 +36,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p3}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p3}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -69,7 +76,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -95,7 +102,7 @@
 
     .line 16
     .line 17
-    invoke-static {p2, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
     .line 19
@@ -145,11 +152,11 @@
     move-result-object v0
 
     .line 14
-    new-instance v1, LA0/C;
+    new-instance v1, Lv/g;
 
     .line 15
     .line 16
-    invoke-direct {v1, v0}, LA0/C;-><init>(Landroid/view/View;)V
+    invoke-direct {v1, v0}, Lv/g;-><init>(Landroid/view/View;)V
 
     .line 17
     .line 18
@@ -170,11 +177,11 @@
 
     .line 26
     .line 27
-    new-instance v0, Lv2/x0;
+    new-instance v0, Lv2/v0;
 
     .line 28
     .line 29
-    invoke-direct {v0, p1, v1}, Lv2/w0;-><init>(Landroid/view/Window;LA0/C;)V
+    invoke-direct {v0, p1, v1}, Lv2/u0;-><init>(Landroid/view/Window;Lv/g;)V
 
     .line 30
     .line 31
@@ -187,11 +194,11 @@
 
     .line 34
     .line 35
-    new-instance v0, Lv2/w0;
+    new-instance v0, Lv2/u0;
 
     .line 36
     .line 37
-    invoke-direct {v0, p1, v1}, Lv2/w0;-><init>(Landroid/view/Window;LA0/C;)V
+    invoke-direct {v0, p1, v1}, Lv2/u0;-><init>(Landroid/view/Window;Lv/g;)V
 
     .line 38
     .line 39
@@ -200,11 +207,11 @@
 
     .line 41
     :cond_1
-    new-instance v0, Lv2/u0;
+    new-instance v0, Lv2/s0;
 
     .line 42
     .line 43
-    invoke-direct {v0, p1, v1}, Lv2/u0;-><init>(Landroid/view/Window;LA0/C;)V
+    invoke-direct {v0, p1, v1}, Lv2/s0;-><init>(Landroid/view/Window;Lv/g;)V
 
     .line 44
     .line 45
@@ -244,7 +251,7 @@
     .line 62
     .line 63
     .line 64
-    sget-object v2, Lha/s;->a:Lye/p;
+    sget-object v2, Lja/q;->a:LAe/q;
 
     .line 65
     .line 66
@@ -286,7 +293,7 @@
 
     .line 82
     :goto_1
-    invoke-static {v4, v3}, Lc;->w(Landroid/view/WindowManager$LayoutParams;I)V
+    invoke-static {v4, v3}, Lj4/a;->v(Landroid/view/WindowManager$LayoutParams;I)V
 
     .line 83
     .line 84
@@ -297,12 +304,12 @@
     .line 87
     .line 88
     :cond_3
-    invoke-static {p1, v1}, LF/h;->p(Landroid/view/Window;Z)V
+    invoke-static {p1, v1}, LZ4/a;->x(Landroid/view/Window;Z)V
 
     .line 89
     .line 90
     .line 91
-    invoke-virtual {v0, v5}, LO4/c;->z0(Z)V
+    invoke-virtual {v0, v5}, La/a;->O(Z)V
 
     .line 92
     .line 93
@@ -315,7 +322,7 @@
 
     .line 97
     .line 98
-    invoke-static {p1}, Lbb/a;->s(Landroid/view/Window;)V
+    invoke-static {p1}, LZ0/a;->k(Landroid/view/Window;)V
 
     .line 99
     .line 100
@@ -325,7 +332,7 @@
 
     .line 102
     .line 103
-    invoke-static {p1}, Lbb/a;->x(Landroid/view/Window;)V
+    invoke-static {p1}, LZ0/a;->q(Landroid/view/Window;)V
 
     .line 104
     .line 105
@@ -336,7 +343,7 @@
     .line 107
     .line 108
     .line 109
-    invoke-static {v0}, Lm5/e;->P(I)Landroid/graphics/drawable/Drawable;
+    invoke-static {v0}, LD5/a;->W(I)Landroid/graphics/drawable/Drawable;
 
     .line 110
     .line 111

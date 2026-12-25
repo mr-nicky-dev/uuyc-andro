@@ -2,35 +2,35 @@ package androidx.compose.foundation.lazy.layout;
 
 import S0.o;
 import p001a0.S;
-import p175m0.C2212g;
-import p236q1.AbstractC2278a0;
+import p175m0.C2188g;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class LazyLayoutAnimateItemElement extends AbstractC2278a0 {
+public final class LazyLayoutAnimateItemElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final S f18316b;
+    public final S f18855b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final S f18317c;
+    public final S f18856c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final S f18318d;
+    public final S f18857d;
 
     public LazyLayoutAnimateItemElement(S s10, S s11, S s12) {
-        this.f18316b = s10;
-        this.f18317c = s11;
-        this.f18318d = s12;
+        this.f18855b = s10;
+        this.f18856c = s11;
+        this.f18857d = s12;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        C2212g c2212g = new C2212g();
-        c2212g.f41448o = this.f18316b;
-        c2212g.f41449p = this.f18317c;
-        c2212g.f41450q = this.f18318d;
-        return c2212g;
+        C2188g c2188g = new C2188g();
+        c2188g.f41265o = this.f18855b;
+        c2188g.f41266p = this.f18856c;
+        c2188g.f41267q = this.f18857d;
+        return c2188g;
     }
 
     public final boolean equals(Object obj) {
@@ -41,22 +41,22 @@ public final class LazyLayoutAnimateItemElement extends AbstractC2278a0 {
             return false;
         }
         LazyLayoutAnimateItemElement lazyLayoutAnimateItemElement = (LazyLayoutAnimateItemElement) obj;
-        return this.f18316b.equals(lazyLayoutAnimateItemElement.f18316b) && this.f18317c.equals(lazyLayoutAnimateItemElement.f18317c) && this.f18318d.equals(lazyLayoutAnimateItemElement.f18318d);
+        return this.f18855b.equals(lazyLayoutAnimateItemElement.f18855b) && this.f18856c.equals(lazyLayoutAnimateItemElement.f18856c) && this.f18857d.equals(lazyLayoutAnimateItemElement.f18857d);
     }
 
     public final int hashCode() {
-        return this.f18318d.hashCode() + ((this.f18317c.hashCode() + (this.f18316b.hashCode() * 31)) * 31);
+        return this.f18857d.hashCode() + ((this.f18856c.hashCode() + (this.f18855b.hashCode() * 31)) * 31);
     }
 
     public final String toString() {
-        return "LazyLayoutAnimateItemElement(fadeInSpec=" + this.f18316b + ", placementSpec=" + this.f18317c + ", fadeOutSpec=" + this.f18318d + ')';
+        return "LazyLayoutAnimateItemElement(fadeInSpec=" + this.f18855b + ", placementSpec=" + this.f18856c + ", fadeOutSpec=" + this.f18857d + ')';
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        C2212g c2212g = (C2212g) oVar;
-        c2212g.f41448o = this.f18316b;
-        c2212g.f41449p = this.f18317c;
-        c2212g.f41450q = this.f18318d;
+        C2188g c2188g = (C2188g) oVar;
+        c2188g.f41265o = this.f18855b;
+        c2188g.f41266p = this.f18856c;
+        c2188g.f41267q = this.f18857d;
     }
 }

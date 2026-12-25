@@ -7,22 +7,22 @@ import java.util.LinkedHashMap;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class bt extends JSONObject implements br {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final int f31088a = 2;
+    private static final int f30305a = 2;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final int f31089b = 3;
+    private static final int f30306b = 3;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final LinkedHashMap<String, Integer> f139a = new LinkedHashMap<>();
 
     @Override // com.xiaomi.push.br
     public int a() {
-        int iIntValue = f31088a;
+        int iIntValue = f30305a;
         Iterator<Integer> it = this.f139a.values().iterator();
         while (it.hasNext()) {
             iIntValue += it.next().intValue();
@@ -31,11 +31,11 @@ public class bt extends JSONObject implements br {
     }
 
     @Override // org.json.JSONObject
-    public JSONObject put(String str, int i10) {
+    public JSONObject put(String str, int i7) {
         if (!TextUtils.isEmpty(str)) {
-            this.f139a.put(str, Integer.valueOf(String.valueOf(i10).length() + str.length() + f31089b));
+            this.f139a.put(str, Integer.valueOf(String.valueOf(i7).length() + str.length() + f30306b));
         }
-        return super.put(str, i10);
+        return super.put(str, i7);
     }
 
     @Override // org.json.JSONObject
@@ -47,7 +47,7 @@ public class bt extends JSONObject implements br {
     @Override // org.json.JSONObject
     public JSONObject put(String str, long j) {
         if (!TextUtils.isEmpty(str)) {
-            this.f139a.put(str, Integer.valueOf(String.valueOf(j).length() + str.length() + f31089b));
+            this.f139a.put(str, Integer.valueOf(String.valueOf(j).length() + str.length() + f30306b));
         }
         return super.put(str, j);
     }
@@ -55,7 +55,7 @@ public class bt extends JSONObject implements br {
     @Override // org.json.JSONObject
     public JSONObject put(String str, double d9) {
         if (!TextUtils.isEmpty(str)) {
-            this.f139a.put(str, Integer.valueOf(String.valueOf(d9).length() + str.length() + f31089b));
+            this.f139a.put(str, Integer.valueOf(String.valueOf(d9).length() + str.length() + f30306b));
         }
         return super.put(str, d9);
     }
@@ -65,10 +65,10 @@ public class bt extends JSONObject implements br {
         JSONObject jSONObjectPut = super.put(str, obj);
         if (!TextUtils.isEmpty(str) && obj != null) {
             if (obj instanceof br) {
-                this.f139a.put(str, Integer.valueOf(((br) obj).a() + str.length() + f31089b));
+                this.f139a.put(str, Integer.valueOf(((br) obj).a() + str.length() + f30306b));
                 return jSONObjectPut;
             }
-            this.f139a.put(str, Integer.valueOf(str.length() + String.valueOf(obj).getBytes(StandardCharsets.UTF_8).length + f31089b + f31088a));
+            this.f139a.put(str, Integer.valueOf(str.length() + String.valueOf(obj).getBytes(StandardCharsets.UTF_8).length + f30306b + f30305a));
         }
         return jSONObjectPut;
     }
@@ -76,7 +76,7 @@ public class bt extends JSONObject implements br {
     @Override // org.json.JSONObject
     public JSONObject put(String str, boolean z) {
         if (!TextUtils.isEmpty(str)) {
-            this.f139a.put(str, Integer.valueOf(String.valueOf(z).length() + str.length() + f31089b));
+            this.f139a.put(str, Integer.valueOf(String.valueOf(z).length() + str.length() + f30306b));
         }
         return super.put(str, z);
     }

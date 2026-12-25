@@ -28,7 +28,7 @@ import javax.net.ssl.SSLSession;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NetUtil {
     private static final String CHARSET_UTF8 = "utf-8";
@@ -45,14 +45,14 @@ public class NetUtil {
     public static int SO_TIMEOUT = 10000;
     private static String TAG = "UniSDK NetUtil";
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface HttpURLConnectionListener {
         void afterConnect(String str, HttpURLConnection httpURLConnection);
 
         void preConnect(HttpURLConnection httpURLConnection);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface InputStreamDealer<T> {
         T process(InputStream inputStream) throws Exception;
     }
@@ -313,7 +313,7 @@ public class NetUtil {
             jSONObject.put("domain", url.getHost());
             jSONObject.put("oversea", SdkMgr.getInst().hasFeature("EB") ? "1" : "0");
             HttpDNSProxy.getInstance().httpdns(jSONObject, new HttpDnsCallBack() { // from class: com.netease.ntunisdk.base.utils.NetUtil.5
-                public final void onResult(int i10, JSONObject jSONObject2) {
+                public final void onResult(int i7, JSONObject jSONObject2) {
                     JSONObject jSONObjectOptJSONObject;
                     JSONArray jSONArrayOptJSONArray;
                     int length;
@@ -321,7 +321,7 @@ public class NetUtil {
                     int length2;
                     HttpURLConnection httpURLConnection = null;
                     try {
-                        if (i10 == 0 || 3 == i10) {
+                        if (i7 == 0 || 3 == i7) {
                             final String strOptString = jSONObject2.optString("domain");
                             JSONObject jSONObjectOptJSONObject2 = jSONObject2.optJSONObject("httpdnsips");
                             final String strOptString2 = (jSONObjectOptJSONObject2 == null || (jSONArrayOptJSONArray2 = jSONObjectOptJSONObject2.optJSONArray("addrs")) == null || (length2 = jSONArrayOptJSONArray2.length()) <= 0) ? null : jSONArrayOptJSONArray2.optString(new Random().nextInt(length2));
@@ -348,10 +348,10 @@ public class NetUtil {
                                 if (wgetMethodListener2 != null) {
                                     wgetMethodListener2.execute(httpURLConnection);
                                 }
-                                UniSdkUtils.d(NetUtil.TAG, String.format("HTTPDnsDo, httpdns success, code=%s, result=%s", Integer.valueOf(i10), jSONObject2));
+                                UniSdkUtils.d(NetUtil.TAG, String.format("HTTPDnsDo, httpdns success, code=%s, result=%s", Integer.valueOf(i7), jSONObject2));
                             }
                         } else {
-                            UniSdkUtils.e(NetUtil.TAG, String.format("HTTPDnsDo, httpdns failed, code=%s, result=%s", Integer.valueOf(i10), jSONObject2));
+                            UniSdkUtils.e(NetUtil.TAG, String.format("HTTPDnsDo, httpdns failed, code=%s, result=%s", Integer.valueOf(i7), jSONObject2));
                         }
                         if (httpURLConnection != null) {
                             httpURLConnection.disconnect();
@@ -379,11 +379,11 @@ public class NetUtil {
         byte[] bArr = new byte[16384];
         while (true) {
             try {
-                int i10 = inputStream.read(bArr, 0, 16384);
-                if (i10 == -1) {
+                int i7 = inputStream.read(bArr, 0, 16384);
+                if (i7 == -1) {
                     break;
                 }
-                byteArrayOutputStream.write(bArr, 0, i10);
+                byteArrayOutputStream.write(bArr, 0, i7);
             } catch (IOException e5) {
                 e5.printStackTrace();
             }

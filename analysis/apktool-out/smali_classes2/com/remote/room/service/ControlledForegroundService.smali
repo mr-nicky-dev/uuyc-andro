@@ -1,18 +1,18 @@
 .class public final Lcom/remote/room/service/ControlledForegroundService;
 .super Landroid/app/Service;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
 .field public static volatile c:Landroid/media/projection/MediaProjection;
 
-.field public static volatile d:Lyc/o;
+.field public static volatile d:LAc/y;
 
 
 # instance fields
-.field public final a:Lye/p;
+.field public final a:LAe/q;
 
-.field public final b:Lye/p;
+.field public final b:LAe/q;
 
 
 # direct methods
@@ -25,56 +25,54 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lu9/m;
+    new-instance v0, LA0/v;
 
     .line 5
     .line 6
-    const/16 v1, 0x10
+    const/4 v1, 0x3
 
     .line 7
-    .line 8
-    invoke-direct {v0, v1, p0}, Lu9/m;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LA0/v;-><init>(ILjava/lang/Object;)V
 
+    .line 8
     .line 9
     .line 10
-    .line 11
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
+    .line 11
     .line 12
     .line 13
-    .line 14
     move-result-object v0
 
+    .line 14
+    iput-object v0, p0, Lcom/remote/room/service/ControlledForegroundService;->a:LAe/q;
+
     .line 15
-    iput-object v0, p0, Lcom/remote/room/service/ControlledForegroundService;->a:Lye/p;
-
     .line 16
-    .line 17
-    new-instance v0, Lvf/i;
+    new-instance v0, LAb/a;
 
+    .line 17
     .line 18
+    const/4 v1, 0x2
+
     .line 19
-    const/16 v1, 0x15
+    invoke-direct {v0, v1}, LAb/a;-><init>(I)V
 
     .line 20
     .line 21
-    invoke-direct {v0, v1}, Lvf/i;-><init>(I)V
-
     .line 22
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
+
     .line 23
     .line 24
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
-
     .line 25
-    .line 26
-    .line 27
     move-result-object v0
 
-    .line 28
-    iput-object v0, p0, Lcom/remote/room/service/ControlledForegroundService;->b:Lye/p;
+    .line 26
+    iput-object v0, p0, Lcom/remote/room/service/ControlledForegroundService;->b:LAe/q;
 
-    .line 29
-    .line 30
+    .line 27
+    .line 28
     return-void
 .end method
 
@@ -84,11 +82,11 @@
     .locals 5
 
     .line 1
-    iget-object v0, p0, Lcom/remote/room/service/ControlledForegroundService;->b:Lye/p;
+    iget-object v0, p0, Lcom/remote/room/service/ControlledForegroundService;->b:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -96,15 +94,15 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, Lyc/m;
+    check-cast v0, LAc/u;
 
     .line 8
     .line 9
-    iget-object v0, v0, Lyc/m;->b:Lyc/n;
+    iget-object v0, v0, LAc/u;->b:LAc/x;
 
     .line 10
     .line 11
-    invoke-virtual {v0}, Lyc/n;->n()Lhf/X;
+    invoke-virtual {v0}, LAc/x;->m()Lkf/X;
 
     .line 12
     .line 13
@@ -112,7 +110,7 @@
     move-result-object v0
 
     .line 15
-    invoke-interface {v0}, Lhf/X;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, Lkf/X;->getValue()Ljava/lang/Object;
 
     .line 16
     .line 17
@@ -120,7 +118,7 @@
     move-result-object v0
 
     .line 19
-    check-cast v0, Lsc/r;
+    check-cast v0, Luc/r;
 
     .line 20
     .line 21
@@ -128,7 +126,7 @@
 
     .line 22
     .line 23
-    iget-object v0, v0, Lsc/r;->a:Lua/h0;
+    iget-object v0, v0, Luc/r;->a:Lwa/i0;
 
     .line 24
     .line 25
@@ -136,7 +134,7 @@
 
     .line 26
     .line 27
-    iget-object v0, v0, Lua/h0;->c:Ljava/lang/String;
+    iget-object v0, v0, Lwa/i0;->c:Ljava/lang/String;
 
     .line 28
     .line 29
@@ -175,7 +173,7 @@
 
     .line 45
     .line 46
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 47
     .line 48
@@ -230,210 +228,203 @@
 
     .line 74
     .line 75
-    new-instance v2, LU3/l;
+    new-instance v2, LU3/e;
 
     .line 76
     .line 77
-    const/16 v3, 0xa
+    invoke-direct {v2}, Ljava/lang/Object;-><init>()V
 
     .line 78
     .line 79
-    const/4 v4, 0x0
-
     .line 80
-    invoke-direct {v2, v3, v4}, LU3/l;-><init>(IZ)V
+    invoke-static {v0}, Lj2/p;->b(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
 
     .line 81
     .line 82
     .line 83
-    invoke-static {v0}, Lj2/p;->b(Ljava/lang/CharSequence;)Ljava/lang/CharSequence;
-
-    .line 84
-    .line 85
-    .line 86
     move-result-object v0
 
-    .line 87
-    iput-object v0, v2, LU3/l;->c:Ljava/lang/Object;
+    .line 84
+    iput-object v0, v2, LU3/e;->b:Ljava/lang/Object;
 
+    .line 85
+    .line 86
+    invoke-virtual {v1, v2}, Lj2/p;->d(LU3/e;)V
+
+    .line 87
     .line 88
     .line 89
-    invoke-virtual {v1, v2}, Lj2/p;->d(LU3/l;)V
+    const/high16 v0, 0x7f100000
 
     .line 90
     .line 91
-    .line 92
-    const/high16 v0, 0x7f100000
-
-    .line 93
-    .line 94
     iget-object v2, v1, Lj2/p;->r:Landroid/app/Notification;
 
-    .line 95
-    .line 96
+    .line 92
+    .line 93
     iput v0, v2, Landroid/app/Notification;->icon:I
 
+    .line 94
+    .line 95
+    invoke-static {}, LQ4/a;->x()LQ4/a;
+
+    .line 96
     .line 97
     .line 98
-    invoke-static {}, LQ4/a;->u()LQ4/a;
-
-    .line 99
-    .line 100
-    .line 101
     move-result-object v0
 
-    .line 102
+    .line 99
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 100
+    .line 101
+    .line 102
+    const-string v0, "/app/ControlledStatusActivity"
 
     .line 103
     .line 104
-    .line 105
-    const-string v0, "/app/ControlledStatusActivity"
+    invoke-static {v0}, LQ4/a;->k(Ljava/lang/String;)Lcom/alibaba/android/arouter/facade/Postcard;
 
+    .line 105
     .line 106
     .line 107
-    invoke-static {v0}, LQ4/a;->n(Ljava/lang/String;)Lcom/alibaba/android/arouter/facade/Postcard;
-
-    .line 108
-    .line 109
-    .line 110
     move-result-object v0
 
+    .line 108
+    invoke-static {v0}, LO4/c;->t(Lcom/alibaba/android/arouter/facade/Postcard;)V
+
+    .line 109
+    .line 110
     .line 111
-    invoke-static {v0}, LO4/c;->V(Lcom/alibaba/android/arouter/facade/Postcard;)V
+    new-instance v2, Landroid/content/Intent;
 
     .line 112
     .line 113
-    .line 114
-    new-instance v2, Landroid/content/Intent;
-
-    .line 115
-    .line 116
     invoke-virtual {v0}, Lcom/alibaba/android/arouter/facade/model/RouteMeta;->getDestination()Ljava/lang/Class;
 
-    .line 117
-    .line 118
-    .line 119
+    .line 114
+    .line 115
+    .line 116
     move-result-object v0
 
-    .line 120
+    .line 117
     invoke-direct {v2, p0, v0}, Landroid/content/Intent;-><init>(Landroid/content/Context;Ljava/lang/Class;)V
+
+    .line 118
+    .line 119
+    .line 120
+    const/high16 v0, 0x14000000
 
     .line 121
     .line 122
-    .line 123
-    const/high16 v0, 0x14000000
-
-    .line 124
-    .line 125
     invoke-virtual {v2, v0}, Landroid/content/Intent;->setFlags(I)Landroid/content/Intent;
 
-    .line 126
-    .line 127
-    .line 128
+    .line 123
+    .line 124
+    .line 125
     const/4 v0, 0x0
 
-    .line 129
+    .line 126
     const/high16 v3, 0xc000000
 
+    .line 127
+    .line 128
+    invoke-static {p0, v0, v2, v3}, Lcom/sensorsdata/analytics/android/sdk/aop/push/PushAutoTrackHelper;->hookIntentGetActivity(Landroid/content/Context;ILandroid/content/Intent;I)V
+
+    .line 129
     .line 130
     .line 131
-    invoke-static {p0, v0, v2, v3}, Lcom/sensorsdata/analytics/android/sdk/aop/push/PushAutoTrackHelper;->hookIntentGetActivity(Landroid/content/Context;ILandroid/content/Intent;I)V
+    invoke-static {p0, v0, v2, v3}, Landroid/app/PendingIntent;->getActivity(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
 
     .line 132
     .line 133
     .line 134
-    invoke-static {p0, v0, v2, v3}, Landroid/app/PendingIntent;->getActivity(Landroid/content/Context;ILandroid/content/Intent;I)Landroid/app/PendingIntent;
-
-    .line 135
-    .line 136
-    .line 137
     move-result-object v4
 
-    .line 138
+    .line 135
     invoke-static {v4, p0, v0, v2, v3}, Lcom/sensorsdata/analytics/android/sdk/aop/push/PushAutoTrackHelper;->hookPendingIntentGetActivity(Landroid/app/PendingIntent;Landroid/content/Context;ILandroid/content/Intent;I)V
+
+    .line 136
+    .line 137
+    .line 138
+    const-string v2, "getActivity(...)"
 
     .line 139
     .line 140
-    .line 141
-    const-string v2, "getActivity(...)"
+    invoke-static {v4, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 141
     .line 142
     .line 143
-    invoke-static {v4, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    iput-object v4, v1, Lj2/p;->g:Landroid/app/PendingIntent;
 
     .line 144
     .line 145
+    const/4 v2, -0x1
+
     .line 146
-    iput-object v4, v1, Lj2/p;->g:Landroid/app/PendingIntent;
+    iput v2, v1, Lj2/p;->i:I
 
     .line 147
     .line 148
-    const/4 v2, -0x1
-
-    .line 149
-    iput v2, v1, Lj2/p;->i:I
-
-    .line 150
-    .line 151
     const-string v2, "service"
 
-    .line 152
-    .line 153
+    .line 149
+    .line 150
     iput-object v2, v1, Lj2/p;->n:Ljava/lang/String;
 
-    .line 154
-    .line 155
+    .line 151
+    .line 152
     const/4 v2, 0x2
 
-    .line 156
+    .line 153
     const/4 v3, 0x1
 
-    .line 157
+    .line 154
     invoke-virtual {v1, v2, v3}, Lj2/p;->c(IZ)V
+
+    .line 155
+    .line 156
+    .line 157
+    const/16 v2, 0x10
 
     .line 158
     .line 159
-    .line 160
-    const/16 v2, 0x10
+    invoke-virtual {v1, v2, v0}, Lj2/p;->c(IZ)V
 
+    .line 160
     .line 161
     .line 162
-    invoke-virtual {v1, v2, v0}, Lj2/p;->c(IZ)V
+    const/16 v0, 0x8
 
     .line 163
     .line 164
-    .line 165
-    const/16 v0, 0x8
+    invoke-virtual {v1, v0, v3}, Lj2/p;->c(IZ)V
 
+    .line 165
     .line 166
     .line 167
-    invoke-virtual {v1, v0, v3}, Lj2/p;->c(IZ)V
+    iput-boolean v3, v1, Lj2/p;->s:Z
 
     .line 168
     .line 169
-    .line 170
-    iput-boolean v3, v1, Lj2/p;->s:Z
-
-    .line 171
-    .line 172
     invoke-virtual {v1}, Lj2/p;->a()Landroid/app/Notification;
 
-    .line 173
-    .line 174
-    .line 175
+    .line 170
+    .line 171
+    .line 172
     move-result-object v0
 
-    .line 176
+    .line 173
     const-string v1, "build(...)"
 
+    .line 174
+    .line 175
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 176
     .line 177
     .line 178
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 179
-    .line 180
-    .line 181
     return-object v0
 .end method
 
@@ -444,16 +435,16 @@
     const/4 v0, 0x0
 
     .line 2
-    invoke-static {v0}, Li1/c;->I(Z)V
+    invoke-static {v0}, LQf/l;->x(Z)V
 
     .line 3
     .line 4
     .line 5
-    sget-object v1, Lha/f;->a:Lcom/remote/app/BlinkApplication;
+    sget-object v1, Lja/f;->a:Lcom/remote/app/BlinkApplication;
 
     .line 6
     .line 7
-    invoke-static {}, Lha/f;->a()Landroid/app/Application;
+    invoke-static {}, Lja/f;->a()Landroid/app/Application;
 
     .line 8
     .line 9
@@ -501,7 +492,7 @@
 
     .line 30
     .line 31
-    sget-object v2, Lrb/a;->b:Ljava/lang/String;
+    sget-object v2, Ltb/a;->b:Ljava/lang/String;
 
     .line 32
     .line 33
@@ -514,16 +505,16 @@
 
     .line 37
     :cond_0
-    new-instance v0, Lyc/o;
+    new-instance v0, LAc/y;
 
     .line 38
     .line 39
-    invoke-direct {v0, p0, p1}, Lyc/o;-><init>(Lcom/remote/room/service/ControlledForegroundService;Landroid/media/projection/MediaProjection;)V
+    invoke-direct {v0, p0, p1}, LAc/y;-><init>(Lcom/remote/room/service/ControlledForegroundService;Landroid/media/projection/MediaProjection;)V
 
     .line 40
     .line 41
     .line 42
-    sput-object v0, Lcom/remote/room/service/ControlledForegroundService;->d:Lyc/o;
+    sput-object v0, Lcom/remote/room/service/ControlledForegroundService;->d:LAc/y;
 
     .line 43
     .line 44
@@ -531,11 +522,11 @@
 
     .line 45
     .line 46
-    sget-object v2, Lha/c;->a:Lye/p;
+    sget-object v2, Lja/c;->a:LAe/q;
 
     .line 47
     .line 48
-    invoke-static {}, Lha/c;->a()Landroid/os/Handler;
+    invoke-static {}, Lja/c;->a()Landroid/os/Handler;
 
     .line 49
     .line 50
@@ -552,7 +543,7 @@
 
     .line 56
     .line 57
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 58
     .line 59
@@ -561,11 +552,11 @@
     .line 60
     .line 61
     .line 62
-    iget-object p1, p0, Lcom/remote/room/service/ControlledForegroundService;->b:Lye/p;
+    iget-object p1, p0, Lcom/remote/room/service/ControlledForegroundService;->b:LAe/q;
 
     .line 63
     .line 64
-    invoke-virtual {p1}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {p1}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 65
     .line 66
@@ -573,26 +564,26 @@
     move-result-object p1
 
     .line 68
-    check-cast p1, Lyc/m;
+    check-cast p1, LAc/u;
 
     .line 69
     .line 70
-    iget-object p1, p1, Lyc/m;->c:Lyc/l;
+    iget-object p1, p1, LAc/u;->c:LAc/s;
 
     .line 71
     .line 72
-    iget-object p1, p1, Lyc/l;->l:Lhf/Z;
+    iget-object p1, p1, LAc/s;->l:Lkf/Z;
 
     .line 73
     .line 74
-    new-instance p2, Lyc/t;
+    new-instance p2, LAc/G;
 
     .line 75
     .line 76
     const/4 v0, 0x1
 
     .line 77
-    invoke-direct {p2, v0, v0}, Lyc/t;-><init>(ZZ)V
+    invoke-direct {p2, v0, v0}, LAc/G;-><init>(ZZ)V
 
     .line 78
     .line 79
@@ -605,7 +596,7 @@
     const/4 v1, 0x0
 
     .line 84
-    invoke-virtual {p1, v1, p2}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-virtual {p1, v1, p2}, Lkf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 85
     .line 86
@@ -632,7 +623,7 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 5
     .line 6
@@ -709,11 +700,11 @@
     .line 43
     .line 44
     .line 45
-    iget-object v1, p0, Lcom/remote/room/service/ControlledForegroundService;->a:Lye/p;
+    iget-object v1, p0, Lcom/remote/room/service/ControlledForegroundService;->a:LAe/q;
 
     .line 46
     .line 47
-    invoke-virtual {v1}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v1}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 48
     .line 49
@@ -737,7 +728,7 @@
     .locals 3
 
     .line 1
-    sget-object v0, Lrb/a;->b:Ljava/lang/String;
+    sget-object v0, Ltb/a;->b:Ljava/lang/String;
 
     .line 2
     .line 3
@@ -788,16 +779,16 @@
     const/4 v0, 0x0
 
     .line 28
-    invoke-static {v0}, Li1/c;->I(Z)V
+    invoke-static {v0}, LQf/l;->x(Z)V
 
     .line 29
     .line 30
     .line 31
-    iget-object v0, p0, Lcom/remote/room/service/ControlledForegroundService;->a:Lye/p;
+    iget-object v0, p0, Lcom/remote/room/service/ControlledForegroundService;->a:LAe/q;
 
     .line 32
     .line 33
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 34
     .line 35
@@ -859,7 +850,7 @@
 
     .line 13
     .line 14
-    invoke-static {p2, p3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p2, p3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 15
     .line 16
@@ -913,7 +904,7 @@
 
     .line 39
     .line 40
-    sget-object p1, Lrb/a;->b:Ljava/lang/String;
+    sget-object p1, Ltb/a;->b:Ljava/lang/String;
 
     .line 41
     .line 42
@@ -1045,7 +1036,7 @@
 
     .line 101
     :goto_2
-    invoke-static {v1}, Li1/c;->I(Z)V
+    invoke-static {v1}, LQf/l;->x(Z)V
 
     .line 102
     .line 103
@@ -1055,7 +1046,7 @@
     .line 105
     .line 106
     .line 107
-    sget-object p2, Laa/b;->a:Lye/p;
+    sget-object p2, Lca/c;->a:LAe/q;
 
     .line 108
     .line 109
@@ -1067,7 +1058,7 @@
 
     .line 112
     .line 113
-    invoke-static {p3, p2, p1}, Lrb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-static {p3, p2, p1}, Ltb/a;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 114
     .line 115
@@ -1076,11 +1067,11 @@
 
     .line 117
     :cond_4
-    iget-object p1, p0, Lcom/remote/room/service/ControlledForegroundService;->a:Lye/p;
+    iget-object p1, p0, Lcom/remote/room/service/ControlledForegroundService;->a:LAe/q;
 
     .line 118
     .line 119
-    invoke-virtual {p1}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {p1}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 120
     .line 121

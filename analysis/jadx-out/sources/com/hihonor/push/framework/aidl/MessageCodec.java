@@ -10,7 +10,7 @@ import java.lang.reflect.Type;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MessageCodec {
     private static final String BUNDLE_NEXT = "_next_item_";
@@ -53,11 +53,11 @@ public class MessageCodec {
         if (obj instanceof Bundle) {
             try {
                 Bundle bundle2 = (Bundle) obj;
-                int i10 = bundle2.getInt(PACKED_TYPE, -1);
-                if (i10 == 1) {
+                int i7 = bundle2.getInt(PACKED_TYPE, -1);
+                if (i7 == 1) {
                     return parseGenericType(field.getGenericType(), bundle2);
                 }
-                if (i10 == 0) {
+                if (i7 == 0) {
                     return parseMessageEntity((Bundle) obj, (IMessageEntity) field.getType().newInstance());
                 }
             } catch (Exception unused) {
@@ -78,11 +78,11 @@ public class MessageCodec {
             if (!messageEntity.getClass().isPrimitive() && !(messageEntity instanceof Serializable)) {
                 if (messageEntity instanceof Bundle) {
                     Bundle bundle2 = (Bundle) messageEntity;
-                    int i10 = bundle2.getInt(PACKED_TYPE, -1);
-                    if (i10 == 1) {
+                    int i7 = bundle2.getInt(PACKED_TYPE, -1);
+                    if (i7 == 1) {
                         throw new InstantiationException("Nested List can not be supported");
                     }
-                    if (i10 != 0) {
+                    if (i7 != 0) {
                         throw new InstantiationException("Unknown type can not be supported");
                     }
                     messageEntity = parseMessageEntity(bundle2, (IMessageEntity) ((Class) ((ParameterizedType) type).getActualTypeArguments()[0]).newInstance());

@@ -1,112 +1,114 @@
 package p049d1;
 
-import Gf.l;
-import I4.c;
+import If.l;
+import M3.u;
 import N1.m;
-import Oe.k;
-import Z0.C1014l;
+import Qe.k;
+import U7.e;
+import Y0.c;
+import Z0.C0981l;
 import Z0.I;
-import Z0.InterfaceC1018p;
-import p017b1.b;
-import p236q1.J;
+import Z0.InterfaceC0985p;
+import p018b1.b;
+import p234q1.J;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public l f32384a;
+    public l f31604a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f32385b;
+    public boolean f31605b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public C1014l f32386c;
+    public C0981l f31606c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public float f32387d = 1.0f;
+    public float f31607d = 1.0f;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public m f32388e = m.f9462a;
+    public m f31608e = m.f9962a;
 
     public boolean c(float f10) {
         return false;
     }
 
-    public boolean d(C1014l c1014l) {
+    public boolean d(C0981l c0981l) {
         return false;
     }
 
-    public final void g(J j, long j10, float f10, C1014l c1014l) {
-        b bVar = j.f43215a;
-        if (this.f32387d != f10) {
+    public final void g(J j, long j10, float f10, C0981l c0981l) {
+        b bVar = j.f43688a;
+        if (this.f31607d != f10) {
             if (!c(f10)) {
                 if (f10 == 1.0f) {
-                    l lVar = this.f32384a;
+                    l lVar = this.f31604a;
                     if (lVar != null) {
                         lVar.q(f10);
                     }
-                    this.f32385b = false;
+                    this.f31605b = false;
                 } else {
-                    l lVarF = this.f32384a;
+                    l lVarF = this.f31604a;
                     if (lVarF == null) {
                         lVarF = I.f();
-                        this.f32384a = lVarF;
+                        this.f31604a = lVarF;
                     }
                     lVarF.q(f10);
-                    this.f32385b = true;
+                    this.f31605b = true;
                 }
             }
-            this.f32387d = f10;
+            this.f31607d = f10;
         }
-        if (!k.a(this.f32386c, c1014l)) {
-            if (!d(c1014l)) {
-                if (c1014l == null) {
-                    l lVar2 = this.f32384a;
+        if (!k.a(this.f31606c, c0981l)) {
+            if (!d(c0981l)) {
+                if (c0981l == null) {
+                    l lVar2 = this.f31604a;
                     if (lVar2 != null) {
                         lVar2.t(null);
                     }
-                    this.f32385b = false;
+                    this.f31605b = false;
                 } else {
-                    l lVarF2 = this.f32384a;
+                    l lVarF2 = this.f31604a;
                     if (lVarF2 == null) {
                         lVarF2 = I.f();
-                        this.f32384a = lVarF2;
+                        this.f31604a = lVarF2;
                     }
-                    lVarF2.t(c1014l);
-                    this.f32385b = true;
+                    lVarF2.t(c0981l);
+                    this.f31605b = true;
                 }
             }
-            this.f32386c = c1014l;
+            this.f31606c = c0981l;
         }
         m layoutDirection = j.getLayoutDirection();
-        if (this.f32388e != layoutDirection) {
+        if (this.f31608e != layoutDirection) {
             e(layoutDirection);
-            this.f32388e = layoutDirection;
+            this.f31608e = layoutDirection;
         }
-        int i10 = (int) (j10 >> 32);
-        float fIntBitsToFloat = Float.intBitsToFloat((int) (bVar.d() >> 32)) - Float.intBitsToFloat(i10);
-        int i11 = (int) (j10 & 4294967295L);
-        float fIntBitsToFloat2 = Float.intBitsToFloat((int) (bVar.d() & 4294967295L)) - Float.intBitsToFloat(i11);
-        ((c) bVar.f20307b.f43496b).z(0.0f, 0.0f, fIntBitsToFloat, fIntBitsToFloat2);
+        int i7 = (int) (j10 >> 32);
+        float fIntBitsToFloat = Float.intBitsToFloat((int) (bVar.d() >> 32)) - Float.intBitsToFloat(i7);
+        int i10 = (int) (j10 & 4294967295L);
+        float fIntBitsToFloat2 = Float.intBitsToFloat((int) (bVar.d() & 4294967295L)) - Float.intBitsToFloat(i10);
+        ((e) bVar.f20858b.f43968a).M(0.0f, 0.0f, fIntBitsToFloat, fIntBitsToFloat2);
         if (f10 > 0.0f) {
             try {
-                if (Float.intBitsToFloat(i10) > 0.0f && Float.intBitsToFloat(i11) > 0.0f) {
-                    if (this.f32385b) {
-                        float fIntBitsToFloat3 = Float.intBitsToFloat(i10);
-                        Y0.c cVarG = p322w7.c.g(0L, (((long) Float.floatToRawIntBits(Float.intBitsToFloat(i11))) & 4294967295L) | (Float.floatToRawIntBits(fIntBitsToFloat3) << 32));
-                        InterfaceC1018p interfaceC1018pK = bVar.f20307b.k();
-                        l lVarF3 = this.f32384a;
+                if (Float.intBitsToFloat(i7) > 0.0f && Float.intBitsToFloat(i10) > 0.0f) {
+                    if (this.f31605b) {
+                        float fIntBitsToFloat3 = Float.intBitsToFloat(i7);
+                        c cVarL = u.l(0L, (((long) Float.floatToRawIntBits(Float.intBitsToFloat(i10))) & 4294967295L) | (Float.floatToRawIntBits(fIntBitsToFloat3) << 32));
+                        InterfaceC0985p interfaceC0985pJ = bVar.f20858b.j();
+                        l lVarF3 = this.f31604a;
                         if (lVarF3 == null) {
                             lVarF3 = I.f();
-                            this.f32384a = lVarF3;
+                            this.f31604a = lVarF3;
                         }
                         try {
-                            interfaceC1018pK.g(cVarG, lVarF3);
+                            interfaceC0985pJ.g(cVarL, lVarF3);
                             i(j);
-                            interfaceC1018pK.q();
+                            interfaceC0985pJ.p();
                         } catch (Throwable th) {
-                            interfaceC1018pK.q();
+                            interfaceC0985pJ.p();
                             throw th;
                         }
                     } else {
@@ -114,11 +116,11 @@ public abstract class a {
                     }
                 }
             } catch (Throwable th2) {
-                ((c) bVar.f20307b.f43496b).z(-0.0f, -0.0f, -fIntBitsToFloat, -fIntBitsToFloat2);
+                ((e) bVar.f20858b.f43968a).M(-0.0f, -0.0f, -fIntBitsToFloat, -fIntBitsToFloat2);
                 throw th2;
             }
         }
-        ((c) bVar.f20307b.f43496b).z(-0.0f, -0.0f, -fIntBitsToFloat, -fIntBitsToFloat2);
+        ((e) bVar.f20858b.f43968a).M(-0.0f, -0.0f, -fIntBitsToFloat, -fIntBitsToFloat2);
     }
 
     public abstract long h();

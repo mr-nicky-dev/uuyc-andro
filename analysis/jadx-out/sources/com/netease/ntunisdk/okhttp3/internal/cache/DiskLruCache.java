@@ -144,23 +144,23 @@ public final class DiskLruCache implements Closeable, Flushable {
             if (this.entry.currentEditor != this) {
                 return;
             }
-            int i10 = 0;
+            int i7 = 0;
             while (true) {
                 DiskLruCache diskLruCache = DiskLruCache.this;
-                if (i10 >= diskLruCache.valueCount) {
+                if (i7 >= diskLruCache.valueCount) {
                     this.entry.currentEditor = null;
                     return;
                 } else {
                     try {
-                        diskLruCache.fileSystem.delete(this.entry.dirtyFiles[i10]);
+                        diskLruCache.fileSystem.delete(this.entry.dirtyFiles[i7]);
                     } catch (IOException unused) {
                     }
-                    i10++;
+                    i7++;
                 }
             }
         }
 
-        public Sink newSink(int i10) {
+        public Sink newSink(int i7) {
             synchronized (DiskLruCache.this) {
                 try {
                     if (this.done) {
@@ -171,10 +171,10 @@ public final class DiskLruCache implements Closeable, Flushable {
                         return Okio.blackhole();
                     }
                     if (!entry.readable) {
-                        this.written[i10] = true;
+                        this.written[i7] = true;
                     }
                     try {
-                        return new FaultHidingSink(DiskLruCache.this.fileSystem.sink(entry.dirtyFiles[i10])) { // from class: com.netease.ntunisdk.okhttp3.internal.cache.DiskLruCache.Editor.1
+                        return new FaultHidingSink(DiskLruCache.this.fileSystem.sink(entry.dirtyFiles[i7])) { // from class: com.netease.ntunisdk.okhttp3.internal.cache.DiskLruCache.Editor.1
                             @Override // com.netease.ntunisdk.okhttp3.internal.cache.FaultHidingSink
                             public void onException(IOException iOException) {
                                 synchronized (DiskLruCache.this) {
@@ -191,7 +191,7 @@ public final class DiskLruCache implements Closeable, Flushable {
             }
         }
 
-        public Source newSource(int i10) {
+        public Source newSource(int i7) {
             synchronized (DiskLruCache.this) {
                 try {
                     if (this.done) {
@@ -202,7 +202,7 @@ public final class DiskLruCache implements Closeable, Flushable {
                         return null;
                     }
                     try {
-                        return DiskLruCache.this.fileSystem.source(entry.cleanFiles[i10]);
+                        return DiskLruCache.this.fileSystem.source(entry.cleanFiles[i7]);
                     } catch (FileNotFoundException unused) {
                         return null;
                     }
@@ -224,18 +224,18 @@ public final class DiskLruCache implements Closeable, Flushable {
 
         public Entry(String str) {
             this.key = str;
-            int i10 = DiskLruCache.this.valueCount;
-            this.lengths = new long[i10];
-            this.cleanFiles = new File[i10];
-            this.dirtyFiles = new File[i10];
+            int i7 = DiskLruCache.this.valueCount;
+            this.lengths = new long[i7];
+            this.cleanFiles = new File[i7];
+            this.dirtyFiles = new File[i7];
             StringBuilder sb2 = new StringBuilder(str);
             sb2.append('.');
             int length = sb2.length();
-            for (int i11 = 0; i11 < DiskLruCache.this.valueCount; i11++) {
-                sb2.append(i11);
-                this.cleanFiles[i11] = new File(DiskLruCache.this.directory, sb2.toString());
+            for (int i10 = 0; i10 < DiskLruCache.this.valueCount; i10++) {
+                sb2.append(i10);
+                this.cleanFiles[i10] = new File(DiskLruCache.this.directory, sb2.toString());
                 sb2.append(".tmp");
-                this.dirtyFiles[i11] = new File(DiskLruCache.this.directory, sb2.toString());
+                this.dirtyFiles[i10] = new File(DiskLruCache.this.directory, sb2.toString());
                 sb2.setLength(length);
             }
         }
@@ -248,9 +248,9 @@ public final class DiskLruCache implements Closeable, Flushable {
             if (strArr.length != DiskLruCache.this.valueCount) {
                 throw invalidLengths(strArr);
             }
-            for (int i10 = 0; i10 < strArr.length; i10++) {
+            for (int i7 = 0; i7 < strArr.length; i7++) {
                 try {
-                    this.lengths[i10] = Long.parseLong(strArr[i10]);
+                    this.lengths[i7] = Long.parseLong(strArr[i7]);
                 } catch (NumberFormatException unused) {
                     throw invalidLengths(strArr);
                 }
@@ -265,24 +265,24 @@ public final class DiskLruCache implements Closeable, Flushable {
             }
             Source[] sourceArr = new Source[DiskLruCache.this.valueCount];
             long[] jArr = (long[]) this.lengths.clone();
+            int i7 = 0;
             int i10 = 0;
-            int i11 = 0;
             while (true) {
                 try {
                     DiskLruCache diskLruCache2 = DiskLruCache.this;
-                    if (i11 >= diskLruCache2.valueCount) {
+                    if (i10 >= diskLruCache2.valueCount) {
                         return diskLruCache2.new Snapshot(this.key, this.sequenceNumber, sourceArr, jArr);
                     }
-                    sourceArr[i11] = diskLruCache2.fileSystem.source(this.cleanFiles[i11]);
-                    i11++;
+                    sourceArr[i10] = diskLruCache2.fileSystem.source(this.cleanFiles[i10]);
+                    i10++;
                 } catch (FileNotFoundException unused) {
                     while (true) {
                         diskLruCache = DiskLruCache.this;
-                        if (i10 >= diskLruCache.valueCount || (source = sourceArr[i10]) == null) {
+                        if (i7 >= diskLruCache.valueCount || (source = sourceArr[i7]) == null) {
                             break;
                         }
                         Util.closeQuietly(source);
-                        i10++;
+                        i7++;
                     }
                     try {
                         diskLruCache.removeEntry(this);
@@ -326,12 +326,12 @@ public final class DiskLruCache implements Closeable, Flushable {
             return DiskLruCache.this.edit(this.key, this.sequenceNumber);
         }
 
-        public long getLength(int i10) {
-            return this.lengths[i10];
+        public long getLength(int i7) {
+            return this.lengths[i7];
         }
 
-        public Source getSource(int i10) {
-            return this.sources[i10];
+        public Source getSource(int i7) {
+            return this.sources[i7];
         }
 
         public String key() {
@@ -339,14 +339,14 @@ public final class DiskLruCache implements Closeable, Flushable {
         }
     }
 
-    public DiskLruCache(FileSystem fileSystem, File file, int i10, int i11, long j, Executor executor) {
+    public DiskLruCache(FileSystem fileSystem, File file, int i7, int i10, long j, Executor executor) {
         this.fileSystem = fileSystem;
         this.directory = file;
-        this.appVersion = i10;
+        this.appVersion = i7;
         this.journalFile = new File(file, JOURNAL_FILE);
         this.journalFileTmp = new File(file, JOURNAL_FILE_TEMP);
         this.journalFileBackup = new File(file, JOURNAL_FILE_BACKUP);
-        this.valueCount = i11;
+        this.valueCount = i10;
         this.maxSize = j;
         this.executor = executor;
     }
@@ -357,12 +357,12 @@ public final class DiskLruCache implements Closeable, Flushable {
         }
     }
 
-    public static DiskLruCache create(FileSystem fileSystem, File file, int i10, int i11, long j) {
+    public static DiskLruCache create(FileSystem fileSystem, File file, int i7, int i10, long j) {
         if (j <= 0) {
             throw new IllegalArgumentException("maxSize <= 0");
         }
-        if (i11 > 0) {
-            return new DiskLruCache(fileSystem, file, i10, i11, j, new ThreadPoolExecutor(0, 1, 60L, TimeUnit.SECONDS, new LinkedBlockingQueue(), Util.threadFactory("OkHttp DiskLruCache", true)));
+        if (i10 > 0) {
+            return new DiskLruCache(fileSystem, file, i7, i10, j, new ThreadPoolExecutor(0, 1, 60L, TimeUnit.SECONDS, new LinkedBlockingQueue(), Util.threadFactory("OkHttp DiskLruCache", true)));
         }
         throw new IllegalArgumentException("valueCount <= 0");
     }
@@ -383,18 +383,18 @@ public final class DiskLruCache implements Closeable, Flushable {
         Iterator<Entry> it = this.lruEntries.values().iterator();
         while (it.hasNext()) {
             Entry next = it.next();
-            int i10 = 0;
+            int i7 = 0;
             if (next.currentEditor == null) {
-                while (i10 < this.valueCount) {
-                    this.size += next.lengths[i10];
-                    i10++;
+                while (i7 < this.valueCount) {
+                    this.size += next.lengths[i7];
+                    i7++;
                 }
             } else {
                 next.currentEditor = null;
-                while (i10 < this.valueCount) {
-                    this.fileSystem.delete(next.cleanFiles[i10]);
-                    this.fileSystem.delete(next.dirtyFiles[i10]);
-                    i10++;
+                while (i7 < this.valueCount) {
+                    this.fileSystem.delete(next.cleanFiles[i7]);
+                    this.fileSystem.delete(next.dirtyFiles[i7]);
+                    i7++;
                 }
                 it.remove();
             }
@@ -412,13 +412,13 @@ public final class DiskLruCache implements Closeable, Flushable {
             if (!MAGIC.equals(utf8LineStrict) || !"1".equals(utf8LineStrict2) || !Integer.toString(this.appVersion).equals(utf8LineStrict3) || !Integer.toString(this.valueCount).equals(utf8LineStrict4) || !"".equals(utf8LineStrict5)) {
                 throw new IOException("unexpected journal header: [" + utf8LineStrict + ", " + utf8LineStrict2 + ", " + utf8LineStrict4 + ", " + utf8LineStrict5 + "]");
             }
-            int i10 = 0;
+            int i7 = 0;
             while (true) {
                 try {
                     readJournalLine(bufferedSourceBuffer.readUtf8LineStrict());
-                    i10++;
+                    i7++;
                 } catch (EOFException unused) {
-                    this.redundantOpCount = i10 - this.lruEntries.size();
+                    this.redundantOpCount = i7 - this.lruEntries.size();
                     if (bufferedSourceBuffer.exhausted()) {
                         this.journalWriter = newJournalWriter();
                     } else {
@@ -440,16 +440,16 @@ public final class DiskLruCache implements Closeable, Flushable {
         if (iIndexOf == -1) {
             throw new IOException("unexpected journal line: ".concat(str));
         }
-        int i10 = iIndexOf + 1;
-        int iIndexOf2 = str.indexOf(32, i10);
+        int i7 = iIndexOf + 1;
+        int iIndexOf2 = str.indexOf(32, i7);
         if (iIndexOf2 == -1) {
-            strSubstring = str.substring(i10);
+            strSubstring = str.substring(i7);
             if (iIndexOf == 6 && str.startsWith(REMOVE)) {
                 this.lruEntries.remove(strSubstring);
                 return;
             }
         } else {
-            strSubstring = str.substring(i10, iIndexOf2);
+            strSubstring = str.substring(i7, iIndexOf2);
         }
         Entry entry = this.lruEntries.get(strSubstring);
         if (entry == null) {
@@ -504,27 +504,27 @@ public final class DiskLruCache implements Closeable, Flushable {
             throw new IllegalStateException();
         }
         if (z && !entry.readable) {
-            for (int i10 = 0; i10 < this.valueCount; i10++) {
-                if (!editor.written[i10]) {
+            for (int i7 = 0; i7 < this.valueCount; i7++) {
+                if (!editor.written[i7]) {
                     editor.abort();
-                    throw new IllegalStateException("Newly created entry didn't create value for index " + i10);
+                    throw new IllegalStateException("Newly created entry didn't create value for index " + i7);
                 }
-                if (!this.fileSystem.exists(entry.dirtyFiles[i10])) {
+                if (!this.fileSystem.exists(entry.dirtyFiles[i7])) {
                     editor.abort();
                     return;
                 }
             }
         }
-        for (int i11 = 0; i11 < this.valueCount; i11++) {
-            File file = entry.dirtyFiles[i11];
+        for (int i10 = 0; i10 < this.valueCount; i10++) {
+            File file = entry.dirtyFiles[i10];
             if (!z) {
                 this.fileSystem.delete(file);
             } else if (this.fileSystem.exists(file)) {
-                File file2 = entry.cleanFiles[i11];
+                File file2 = entry.cleanFiles[i10];
                 this.fileSystem.rename(file, file2);
-                long j = entry.lengths[i11];
+                long j = entry.lengths[i10];
                 long size = this.fileSystem.size(file2);
-                entry.lengths[i11] = size;
+                entry.lengths[i10] = size;
                 this.size = (this.size - j) + size;
             }
         }
@@ -655,8 +655,8 @@ public final class DiskLruCache implements Closeable, Flushable {
     }
 
     public boolean journalRebuildRequired() {
-        int i10 = this.redundantOpCount;
-        return i10 >= 2000 && i10 >= this.lruEntries.size();
+        int i7 = this.redundantOpCount;
+        return i7 >= 2000 && i7 >= this.lruEntries.size();
     }
 
     public synchronized void rebuildJournal() throws IOException {
@@ -721,12 +721,12 @@ public final class DiskLruCache implements Closeable, Flushable {
         if (editor != null) {
             editor.detach();
         }
-        for (int i10 = 0; i10 < this.valueCount; i10++) {
-            this.fileSystem.delete(entry.cleanFiles[i10]);
+        for (int i7 = 0; i7 < this.valueCount; i7++) {
+            this.fileSystem.delete(entry.cleanFiles[i7]);
             long j = this.size;
             long[] jArr = entry.lengths;
-            this.size = j - jArr[i10];
-            jArr[i10] = 0;
+            this.size = j - jArr[i7];
+            jArr[i7] = 0;
         }
         this.redundantOpCount++;
         this.journalWriter.writeUtf8(REMOVE).writeByte(32).writeUtf8(entry.key).writeByte(10);

@@ -1,6 +1,6 @@
 .class public final Lm/e;
 .super Lm/b;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ln/j;
@@ -11,7 +11,7 @@
 
 .field public d:Landroidx/appcompat/widget/ActionBarContextView;
 
-.field public e:Lio/sentry/internal/debugmeta/c;
+.field public e:Lc5/a;
 
 .field public f:Ljava/lang/ref/WeakReference;
 
@@ -44,11 +44,11 @@
 
     .line 8
     .line 9
-    iget-object v0, p0, Lm/e;->e:Lio/sentry/internal/debugmeta/c;
+    iget-object v0, p0, Lm/e;->e:Lc5/a;
 
     .line 10
     .line 11
-    invoke-virtual {v0, p0}, Lio/sentry/internal/debugmeta/c;->a(Lm/b;)V
+    invoke-virtual {v0, p0}, Lc5/a;->a(Lm/b;)V
 
     .line 12
     .line 13
@@ -60,19 +60,19 @@
     .locals 0
 
     .line 1
-    iget-object p1, p0, Lm/e;->e:Lio/sentry/internal/debugmeta/c;
+    iget-object p1, p0, Lm/e;->e:Lc5/a;
 
     .line 2
     .line 3
-    iget-object p1, p1, Lio/sentry/internal/debugmeta/c;->a:Ljava/lang/Object;
+    iget-object p1, p1, Lc5/a;->a:Ljava/lang/Object;
 
     .line 4
     .line 5
-    check-cast p1, Ljd/d;
+    check-cast p1, Lr8/a;
 
     .line 6
     .line 7
-    invoke-virtual {p1, p0, p2}, Ljd/d;->f(Lm/b;Landroid/view/MenuItem;)Z
+    invoke-virtual {p1, p0, p2}, Lr8/a;->i(Lm/b;Landroid/view/MenuItem;)Z
 
     .line 8
     .line 9
@@ -117,7 +117,18 @@
     return-object v0
 .end method
 
-.method public final d(Ln/l;)V
+.method public final d()Ln/l;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lm/e;->h:Ln/l;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final e(Ln/l;)V
     .locals 0
 
     .line 1
@@ -136,17 +147,6 @@
     .line 8
     .line 9
     return-void
-.end method
-
-.method public final e()Ln/l;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Lm/e;->h:Ln/l;
-
-    .line 2
-    .line 3
-    return-object v0
 .end method
 
 .method public final f()Landroid/view/MenuInflater;
@@ -219,7 +219,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lm/e;->e:Lio/sentry/internal/debugmeta/c;
+    iget-object v0, p0, Lm/e;->e:Lc5/a;
 
     .line 2
     .line 3
@@ -227,7 +227,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0, p0, v1}, Lio/sentry/internal/debugmeta/c;->c(Lm/b;Landroid/view/Menu;)Z
+    invoke-virtual {v0, p0, v1}, Lc5/a;->d(Lm/b;Landroid/view/Menu;)Z
 
     .line 6
     .line 7

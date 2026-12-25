@@ -1,53 +1,38 @@
 package Q8;
 
-import Af.T;
-import java.util.Map;
-
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-@p330wf.h
-public final class z {
-    public static final y Companion = new y();
+public final class z extends AbstractC0715a {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final p357ye.h[] f11724c = {null, p179m5.a.J(p357ye.i.f48729b, new w(0))};
+    public final String f11737c = "InternalDeeplinkHandler";
 
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f11725a;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final y f11738d = new y(this, 0);
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Map f11726b;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final y f11739e = new y(this, 1);
 
-    public /* synthetic */ z(int i10, Map map, String str) {
-        if (3 != (i10 & 3)) {
-            T.g(i10, 3, x.f11723a.getDescriptor());
-            throw null;
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final q f11740f = new q(5);
+
+    @Override // Q8.AbstractC0715a
+    public final p255ra.a b(String str) {
+        p255ra.f[] fVarArr = p255ra.f.f45009a;
+        if (str.equals("openBrowser")) {
+            return this.f11738d;
         }
-        this.f11725a = str;
-        this.f11726b = map;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        if (str.equals("feedback")) {
+            return this.f11739e;
         }
-        if (!(obj instanceof z)) {
-            return false;
+        if (str.equals("customerService")) {
+            return this.f11740f;
         }
-        z zVar = (z) obj;
-        return Oe.k.a(this.f11725a, zVar.f11725a) && Oe.k.a(this.f11726b, zVar.f11726b);
+        return null;
     }
 
-    public final int hashCode() {
-        return this.f11726b.hashCode() + (this.f11725a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return "FeedbackParam(page=" + this.f11725a + ", params=" + this.f11726b + ")";
-    }
-
-    public z(String str, Ae.g gVar) {
-        this.f11725a = str;
-        this.f11726b = gVar;
+    @Override // Q8.AbstractC0715a
+    public final String d() {
+        return this.f11737c;
     }
 }

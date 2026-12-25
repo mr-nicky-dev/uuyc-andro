@@ -1,14 +1,14 @@
 .class public final Lcom/remote/proto/DrawStrokeSendReq;
 .super Lcom/remote/proto/SendRpcRequest;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final n:Ljava/lang/Integer;
+.field public final d:Ljava/lang/Integer;
 
-.field public final o:I
+.field public final e:I
 
-.field public final p:Ljava/util/ArrayList;
+.field public final f:Ljava/util/ArrayList;
 
 
 # direct methods
@@ -24,15 +24,15 @@
     .line 3
     .line 4
     .line 5
-    iput-object p1, p0, Lcom/remote/proto/DrawStrokeSendReq;->n:Ljava/lang/Integer;
+    iput-object p1, p0, Lcom/remote/proto/DrawStrokeSendReq;->d:Ljava/lang/Integer;
 
     .line 6
     .line 7
-    iput p2, p0, Lcom/remote/proto/DrawStrokeSendReq;->o:I
+    iput p2, p0, Lcom/remote/proto/DrawStrokeSendReq;->e:I
 
     .line 8
     .line 9
-    iput-object p3, p0, Lcom/remote/proto/DrawStrokeSendReq;->p:Ljava/util/ArrayList;
+    iput-object p3, p0, Lcom/remote/proto/DrawStrokeSendReq;->f:Ljava/util/ArrayList;
 
     .line 10
     .line 11
@@ -41,7 +41,7 @@
 
 
 # virtual methods
-.method public final Q()Lbc/i6;
+.method public final K0()Ldc/i6;
     .locals 26
 
     .line 1
@@ -49,31 +49,31 @@
 
     .line 2
     .line 3
-    new-instance v1, Lbc/i6;
+    new-instance v1, Ldc/i6;
 
     .line 4
     .line 5
-    new-instance v2, Lbc/M1;
+    new-instance v2, Ldc/M1;
 
     .line 6
     .line 7
-    new-instance v3, Lbc/Q1;
+    new-instance v3, Ldc/Q1;
 
     .line 8
     .line 9
-    sget-object v9, LUf/m;->d:LUf/m;
+    sget-object v9, LWf/m;->d:LWf/m;
 
     .line 10
     .line 11
-    iget v4, v0, Lcom/remote/proto/DrawStrokeSendReq;->o:I
+    iget v4, v0, Lcom/remote/proto/DrawStrokeSendReq;->e:I
 
     .line 12
     .line 13
-    iget-object v5, v0, Lcom/remote/proto/DrawStrokeSendReq;->p:Ljava/util/ArrayList;
+    iget-object v5, v0, Lcom/remote/proto/DrawStrokeSendReq;->f:Ljava/util/ArrayList;
 
     .line 14
     .line 15
-    iget-object v6, v0, Lcom/remote/proto/DrawStrokeSendReq;->n:Ljava/lang/Integer;
+    iget-object v6, v0, Lcom/remote/proto/DrawStrokeSendReq;->d:Ljava/lang/Integer;
 
     .line 16
     .line 17
@@ -83,7 +83,7 @@
     const/4 v8, 0x0
 
     .line 19
-    invoke-direct/range {v3 .. v9}, Lbc/Q1;-><init>(ILjava/util/List;Ljava/lang/Integer;Ljava/lang/Float;Ljava/lang/Integer;LUf/m;)V
+    invoke-direct/range {v3 .. v9}, Ldc/Q1;-><init>(ILjava/util/List;Ljava/lang/Integer;Ljava/lang/Float;Ljava/lang/Integer;LWf/m;)V
 
     .line 20
     .line 21
@@ -95,7 +95,7 @@
 
     .line 24
     .line 25
-    invoke-direct {v2, v3, v4, v4, v5}, Lbc/M1;-><init>(Lbc/Q1;Lbc/G1;Lbc/U1;I)V
+    invoke-direct {v2, v3, v4, v4, v5}, Ldc/M1;-><init>(Ldc/Q1;Ldc/G1;Ldc/U1;I)V
 
     .line 26
     .line 27
@@ -174,7 +174,7 @@
 
     .line 59
     .line 60
-    invoke-direct/range {v1 .. v25}, Lbc/i6;-><init>(Lbc/D;Lbc/O4;Lbc/o3;Lbc/M0;Lbc/Q7;Lbc/y5;Lbc/W4;Lbc/s7;Lbc/W6;Lbc/I7;Lbc/y6;Lbc/s5;Lbc/e5;Lbc/w7;Lbc/e2;Lbc/M1;Lbc/J;Lbc/M5;Lbc/A7;Lbc/o5;Lbc/q1;Lbc/Q3;II)V
+    invoke-direct/range {v1 .. v25}, Ldc/i6;-><init>(Ldc/D;Ldc/O4;Ldc/o3;Ldc/M0;Ldc/Q7;Ldc/y5;Ldc/W4;Ldc/s7;Ldc/W6;Ldc/I7;Ldc/y6;Ldc/s5;Ldc/e5;Ldc/w7;Ldc/e2;Ldc/M1;Ldc/J;Ldc/M5;Ldc/A7;Ldc/o5;Ldc/q1;Ldc/Q3;II)V
 
     .line 61
     .line 62
@@ -182,7 +182,7 @@
     return-object v1
 .end method
 
-.method public final S(Lic/f;)Z
+.method public final M0(Lkc/f;)Z
     .locals 1
 
     .line 1
@@ -190,7 +190,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5

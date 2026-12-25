@@ -7,65 +7,65 @@ import io.sentry.Y0;
 import java.io.IOException;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class s implements A0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public String f39040a;
+    public String f39329a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public String f39041b;
+    public String f39330b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public String f39042c;
+    public String f39331c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public Long f39043d;
+    public Long f39332d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public y f39044e;
+    public y f39333e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public k f39045f;
+    public k f39334f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public HashMap f39046g;
+    public HashMap f39335g;
 
     @Override // io.sentry.A0
     public final void serialize(Y0 y6, S s10) throws IOException {
-        A0.w wVar = (A0.w) y6;
-        wVar.b();
-        if (this.f39040a != null) {
-            wVar.f(com.heytap.mcssdk.constant.b.f25274b);
-            wVar.q(this.f39040a);
+        p281t8.a aVar = (p281t8.a) y6;
+        aVar.h();
+        if (this.f39329a != null) {
+            aVar.q(com.heytap.mcssdk.constant.b.f24507b);
+            aVar.z(this.f39329a);
         }
-        if (this.f39041b != null) {
-            wVar.f("value");
-            wVar.q(this.f39041b);
+        if (this.f39330b != null) {
+            aVar.q("value");
+            aVar.z(this.f39330b);
         }
-        if (this.f39042c != null) {
-            wVar.f("module");
-            wVar.q(this.f39042c);
+        if (this.f39331c != null) {
+            aVar.q("module");
+            aVar.z(this.f39331c);
         }
-        if (this.f39043d != null) {
-            wVar.f(CrashHianalyticsData.THREAD_ID);
-            wVar.p(this.f39043d);
+        if (this.f39332d != null) {
+            aVar.q(CrashHianalyticsData.THREAD_ID);
+            aVar.y(this.f39332d);
         }
-        if (this.f39044e != null) {
-            wVar.f("stacktrace");
-            wVar.m(s10, this.f39044e);
+        if (this.f39333e != null) {
+            aVar.q("stacktrace");
+            aVar.w(s10, this.f39333e);
         }
-        if (this.f39045f != null) {
-            wVar.f("mechanism");
-            wVar.m(s10, this.f39045f);
+        if (this.f39334f != null) {
+            aVar.q("mechanism");
+            aVar.w(s10, this.f39334f);
         }
-        HashMap map = this.f39046g;
+        HashMap map = this.f39335g;
         if (map != null) {
             for (String str : map.keySet()) {
-                p109h8.e.m(this.f39046g, str, wVar, str, s10);
+                p112h8.e.m(this.f39335g, str, aVar, str, s10);
             }
         }
-        wVar.c();
+        aVar.k();
     }
 }

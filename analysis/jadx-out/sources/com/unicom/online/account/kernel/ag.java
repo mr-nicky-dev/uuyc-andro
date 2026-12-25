@@ -6,62 +6,62 @@ import com.meizu.cloud.pushsdk.constants.PushConstants;
 public final class ag {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static String f30406a = "123.125.99.31";
+    public static String f29623a = "123.125.99.31";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static int f30407b = 0;
+    public static int f29624b = 0;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static String f30408c = "0";
+    public static String f29625c = "0";
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static String f30409d = "";
+    private static String f29626d = "";
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static String f30410e = "";
+    private static String f29627e = "";
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static String f30411f = "";
+    private static String f29628f = "";
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private static int f30412g = 5;
+    private static int f29629g = 5;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private static int f30413h = -1;
+    private static int f29630h = -1;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private static String f30414i = "";
+    private static String f29631i = "";
     private static String j = "";
     private static String k = "";
 
     public static String a() {
-        return f30408c;
+        return f29625c;
     }
 
     public static String b() {
-        return f30409d;
+        return f29626d;
     }
 
     public static String c() {
-        return f30410e;
+        return f29627e;
     }
 
     public static String d() {
         String strA = l.a();
-        f30410e = strA;
+        f29627e = strA;
         return strA;
     }
 
     public static String e() {
-        return f30411f;
+        return f29628f;
     }
 
     public static int f() {
-        return f30412g;
+        return f29629g;
     }
 
     public static int g() {
-        return f30413h;
+        return f29630h;
     }
 
     public static void h(String str) {
@@ -72,13 +72,13 @@ public final class ag {
         k = str;
     }
 
-    public static void a(int i10) {
-        f30407b = i10;
+    public static void a(int i7) {
+        f29624b = i7;
     }
 
-    public static String b(int i10) {
+    public static String b(int i7) {
         StringBuilder sb2;
-        if (!z.a(i10) && z.b(i10)) {
+        if (!z.a(i7) && z.b(i7)) {
             sb2 = new StringBuilder("https://");
             sb2.append(h.g());
             sb2.append("/unicomUaid/android/v1.0/qc?");
@@ -90,17 +90,17 @@ public final class ag {
         return sb2.toString();
     }
 
-    public static void c(int i10) {
-        f30412g = i10;
+    public static void c(int i7) {
+        f29629g = i7;
     }
 
-    public static void d(int i10) {
-        f30413h = i10;
+    public static void d(int i7) {
+        f29630h = i7;
     }
 
     public static void e(String str) {
         af.b("APN:".concat(String.valueOf(str)));
-        f30411f = str;
+        f29628f = str;
     }
 
     public static String f(String str) {
@@ -114,22 +114,22 @@ public final class ag {
     }
 
     public static void g(String str) {
-        f30414i = str;
+        f29631i = str;
     }
 
     public static boolean a(String str) {
-        return str.contains("auth.wosms.cn") || str.contains(h.g()) || str.contains(f30406a) || str.contains("msv6.wosms.cn") || str.contains("ali.wosms.cn") || str.contains("test.wosms.cn") || str.contains("m.zzx.cnklog.com") || str.contains("10010.com") || str.contains("id6.me") || str.contains("cmpassport.com");
+        return str.contains("auth.wosms.cn") || str.contains(h.g()) || str.contains(f29623a) || str.contains("msv6.wosms.cn") || str.contains("ali.wosms.cn") || str.contains("test.wosms.cn") || str.contains("m.zzx.cnklog.com") || str.contains("10010.com") || str.contains("id6.me") || str.contains("cmpassport.com");
     }
 
     public static void b(String str) {
-        f30408c = str;
+        f29625c = str;
     }
 
     public static void c(String str) {
-        f30409d = str;
+        f29626d = str;
     }
 
     public static void d(String str) {
-        f30410e = str;
+        f29627e = str;
     }
 }

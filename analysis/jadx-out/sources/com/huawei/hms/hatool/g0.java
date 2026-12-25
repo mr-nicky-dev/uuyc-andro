@@ -6,32 +6,32 @@ import java.util.Map;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class g0 {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static g0 f25998c;
+    private static g0 f25230c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f25999a;
+    private Context f25231a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final Object f26000b = new Object();
+    private final Object f25232b = new Object();
 
     private g0() {
     }
 
     public static g0 a() {
-        if (f25998c == null) {
+        if (f25230c == null) {
             b();
         }
-        return f25998c;
+        return f25230c;
     }
 
     private static synchronized void b() {
-        if (f25998c == null) {
-            f25998c = new g0();
+        if (f25230c == null) {
+            f25230c = new g0();
         }
     }
 
@@ -49,15 +49,15 @@ public final class g0 {
         return jSONObject;
     }
 
-    public void b(String str, int i10, String str2, LinkedHashMap<String, String> linkedHashMap) {
-        e.a().a(str, i10, str2, a(linkedHashMap), System.currentTimeMillis());
+    public void b(String str, int i7, String str2, LinkedHashMap<String, String> linkedHashMap) {
+        e.a().a(str, i7, str2, a(linkedHashMap), System.currentTimeMillis());
     }
 
     public void a(Context context) {
-        synchronized (this.f26000b) {
+        synchronized (this.f25232b) {
             try {
-                if (this.f25999a == null) {
-                    this.f25999a = context;
+                if (this.f25231a == null) {
+                    this.f25231a = context;
                     e.a().a(context);
                 }
             } catch (Throwable th) {
@@ -66,12 +66,12 @@ public final class g0 {
         }
     }
 
-    public void a(String str, int i10) {
-        e.a().a(str, i10);
+    public void a(String str, int i7) {
+        e.a().a(str, i7);
     }
 
-    public void a(String str, int i10, String str2, LinkedHashMap<String, String> linkedHashMap) {
-        e.a().a(str, i10, str2, a(linkedHashMap));
+    public void a(String str, int i7, String str2, LinkedHashMap<String, String> linkedHashMap) {
+        e.a().a(str, i7, str2, a(linkedHashMap));
     }
 
     public void a(String str, Context context, String str2, String str3) {

@@ -25,8 +25,8 @@ import androidx.appcompat.widget.ActionBarOverlayLayout;
 import androidx.appcompat.widget.AppCompatSpinner;
 import androidx.appcompat.widget.AppCompatTextView;
 import androidx.appcompat.widget.C0;
-import androidx.appcompat.widget.C1102l0;
-import androidx.appcompat.widget.InterfaceC1087e;
+import androidx.appcompat.widget.C1134l0;
+import androidx.appcompat.widget.InterfaceC1119e;
 import androidx.appcompat.widget.LinearLayoutCompat;
 import androidx.appcompat.widget.S0;
 import androidx.appcompat.widget.ScrollingTabContainerView;
@@ -34,18 +34,17 @@ import androidx.appcompat.widget.Toolbar;
 import androidx.appcompat.widget.X0;
 import androidx.appcompat.widget.Y;
 import androidx.appcompat.widget.Y0;
-import androidx.fragment.app.C1130a;
+import androidx.fragment.app.C1162a;
 import androidx.fragment.app.f0;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
-import p306v2.Q;
-import p306v2.U;
-import p306v2.V;
-import p306v2.W;
+import p305v2.S;
+import p305v2.T;
+import p305v2.U;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
+public class WindowDecorActionBar extends ActionBar implements InterfaceC1119e {
     private static final long FADE_IN_DURATION_MS = 200;
     private static final long FADE_OUT_DURATION_MS = 100;
     private static final int INVALID_POSITION = -1;
@@ -76,13 +75,13 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     private Context mThemedContext;
     private ArrayList<P> mTabs = new ArrayList<>();
     private int mSavedTabPosition = -1;
-    private ArrayList<InterfaceC1064b> mMenuVisibilityListeners = new ArrayList<>();
+    private ArrayList<InterfaceC1096b> mMenuVisibilityListeners = new ArrayList<>();
     private int mCurWindowVisibility = 0;
     boolean mContentAnimations = true;
     private boolean mNowShowing = true;
-    final V mHideListener = new N(this, 0);
-    final V mShowListener = new N(this, 1);
-    final W mUpdateListener = new J(this);
+    final T mHideListener = new N(this, 0);
+    final T mShowListener = new N(this, 1);
+    final U mUpdateListener = new J(this);
 
     public WindowDecorActionBar(Activity activity, boolean z) {
         this.mActivity = activity;
@@ -108,20 +107,20 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
         this.mTabs.clear();
         ScrollingTabContainerView scrollingTabContainerView = this.mTabScrollView;
         if (scrollingTabContainerView != null) {
-            scrollingTabContainerView.f17921c.removeAllViews();
-            AppCompatSpinner appCompatSpinner = scrollingTabContainerView.f17922d;
+            scrollingTabContainerView.f18461c.removeAllViews();
+            AppCompatSpinner appCompatSpinner = scrollingTabContainerView.f18462d;
             if (appCompatSpinner != null) {
                 ((C0) appCompatSpinner.getAdapter()).notifyDataSetChanged();
             }
-            if (scrollingTabContainerView.f17923e) {
+            if (scrollingTabContainerView.f18463e) {
                 scrollingTabContainerView.requestLayout();
             }
         }
         this.mSavedTabPosition = -1;
     }
 
-    private void configureTab(AbstractC1066d abstractC1066d, int i10) {
-        ((P) abstractC1066d).getClass();
+    private void configureTab(AbstractC1098d abstractC1098d, int i7) {
+        ((P) abstractC1098d).getClass();
         throw new IllegalStateException("Action Bar Tab must have a Callback");
     }
 
@@ -133,14 +132,14 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
         ScrollingTabContainerView scrollingTabContainerView = new ScrollingTabContainerView(context);
         new D6.d(1, scrollingTabContainerView);
         scrollingTabContainerView.setHorizontalScrollBarEnabled(false);
-        p279t8.b bVarS = p279t8.b.s(context);
-        scrollingTabContainerView.setContentHeight(bVarS.v());
-        scrollingTabContainerView.f17925g = ((Context) bVarS.f46416a).getResources().getDimensionPixelSize(com.netease.uuremote.R.dimen.f28084u2);
+        I4.c cVarJ = I4.c.j(context);
+        scrollingTabContainerView.setContentHeight(cVarJ.s());
+        scrollingTabContainerView.f18465g = ((Context) cVarJ.f7674b).getResources().getDimensionPixelSize(com.netease.uuremote.R.dimen.u2);
         LinearLayoutCompat linearLayoutCompat = new LinearLayoutCompat(scrollingTabContainerView.getContext(), null, com.netease.uuremote.R.attr.actionBarTabBarStyle);
         linearLayoutCompat.setMeasureWithLargestChildEnabled(true);
         linearLayoutCompat.setGravity(17);
-        linearLayoutCompat.setLayoutParams(new C1102l0(-2, -1));
-        scrollingTabContainerView.f17921c = linearLayoutCompat;
+        linearLayoutCompat.setLayoutParams(new C1134l0(-2, -1));
+        scrollingTabContainerView.f18461c = linearLayoutCompat;
         scrollingTabContainerView.addView(linearLayoutCompat, new ViewGroup.LayoutParams(-2, -1));
         if (this.mHasEmbeddedTabs) {
             scrollingTabContainerView.setVisibility(0);
@@ -150,7 +149,7 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
                 scrollingTabContainerView.setVisibility(0);
                 ActionBarOverlayLayout actionBarOverlayLayout = this.mOverlayLayout;
                 if (actionBarOverlayLayout != null) {
-                    p306v2.F.c(actionBarOverlayLayout);
+                    p305v2.D.c(actionBarOverlayLayout);
                 }
             } else {
                 scrollingTabContainerView.setVisibility(8);
@@ -196,16 +195,16 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
         if (y6 == null || this.mContextView == null || actionBarContainer == null) {
             throw new IllegalStateException(getClass().getSimpleName().concat(" can only be used with a compatible window decor layout"));
         }
-        Context context = ((Y0) y6).f18007a.getContext();
+        Context context = ((Y0) y6).f18546a.getContext();
         this.mContext = context;
-        boolean z = (((Y0) this.mDecorToolbar).f18008b & 4) != 0;
+        boolean z = (((Y0) this.mDecorToolbar).f18547b & 4) != 0;
         if (z) {
             this.mDisplayHomeAsUpSet = true;
         }
-        Context context2 = (Context) p279t8.b.s(context).f46416a;
+        Context context2 = (Context) I4.c.j(context).f7674b;
         setHomeButtonEnabled(context2.getApplicationInfo().targetSdkVersion < 14 || z);
         setHasEmbeddedTabs(context2.getResources().getBoolean(com.netease.uuremote.R.bool.abc_action_bar_embed_tabs));
-        TypedArray typedArrayObtainStyledAttributes = this.mContext.obtainStyledAttributes(null, p116i.a.f37212a, com.netease.uuremote.R.attr.actionBarStyle, 0);
+        TypedArray typedArrayObtainStyledAttributes = this.mContext.obtainStyledAttributes(null, p119i.a.f37493a, com.netease.uuremote.R.attr.actionBarStyle, 0);
         if (typedArrayObtainStyledAttributes.getBoolean(14, false)) {
             setHideOnContentScrollEnabled(true);
         }
@@ -232,14 +231,14 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
                 scrollingTabContainerView.setVisibility(0);
                 ActionBarOverlayLayout actionBarOverlayLayout = this.mOverlayLayout;
                 if (actionBarOverlayLayout != null) {
-                    WeakHashMap weakHashMap = Q.f47586a;
-                    p306v2.F.c(actionBarOverlayLayout);
+                    WeakHashMap weakHashMap = p305v2.O.f47660a;
+                    p305v2.D.c(actionBarOverlayLayout);
                 }
             } else {
                 scrollingTabContainerView.setVisibility(8);
             }
         }
-        ((Y0) this.mDecorToolbar).f18007a.setCollapsible(!this.mHasEmbeddedTabs && z2);
+        ((Y0) this.mDecorToolbar).f18546a.setCollapsible(!this.mHasEmbeddedTabs && z2);
         this.mOverlayLayout.setHasNonEmbeddedTabs(!this.mHasEmbeddedTabs && z2);
     }
 
@@ -275,18 +274,18 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void addOnMenuVisibilityListener(InterfaceC1064b interfaceC1064b) {
-        this.mMenuVisibilityListeners.add(interfaceC1064b);
+    public void addOnMenuVisibilityListener(InterfaceC1096b interfaceC1096b) {
+        this.mMenuVisibilityListeners.add(interfaceC1096b);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void addTab(AbstractC1066d abstractC1066d) {
-        addTab(abstractC1066d, this.mTabs.isEmpty());
+    public void addTab(AbstractC1098d abstractC1098d) {
+        addTab(abstractC1098d, this.mTabs.isEmpty());
     }
 
     public void animateToMode(boolean z) {
-        U uH;
-        U uH2;
+        S sH;
+        S sH2;
         if (z) {
             showForActionMode();
         } else {
@@ -294,41 +293,41 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
         }
         if (!shouldAnimateContextView()) {
             if (z) {
-                ((Y0) this.mDecorToolbar).f18007a.setVisibility(4);
+                ((Y0) this.mDecorToolbar).f18546a.setVisibility(4);
                 this.mContextView.setVisibility(0);
                 return;
             } else {
-                ((Y0) this.mDecorToolbar).f18007a.setVisibility(0);
+                ((Y0) this.mDecorToolbar).f18546a.setVisibility(0);
                 this.mContextView.setVisibility(8);
                 return;
             }
         }
         if (z) {
             Y0 y6 = (Y0) this.mDecorToolbar;
-            uH = Q.a(y6.f18007a);
-            uH.a(0.0f);
-            uH.c(FADE_OUT_DURATION_MS);
-            uH.d(new X0(y6, 4));
-            uH2 = this.mContextView.h(0, FADE_IN_DURATION_MS);
+            sH = p305v2.O.a(y6.f18546a);
+            sH.a(0.0f);
+            sH.c(FADE_OUT_DURATION_MS);
+            sH.d(new X0(y6, 4));
+            sH2 = this.mContextView.h(0, FADE_IN_DURATION_MS);
         } else {
             Y0 y10 = (Y0) this.mDecorToolbar;
-            U uA = Q.a(y10.f18007a);
-            uA.a(1.0f);
-            uA.c(FADE_IN_DURATION_MS);
-            uA.d(new X0(y10, 0));
-            uH = this.mContextView.h(8, FADE_OUT_DURATION_MS);
-            uH2 = uA;
+            S sA = p305v2.O.a(y10.f18546a);
+            sA.a(1.0f);
+            sA.c(FADE_IN_DURATION_MS);
+            sA.d(new X0(y10, 0));
+            sH = this.mContextView.h(8, FADE_OUT_DURATION_MS);
+            sH2 = sA;
         }
         p174m.j jVar = new p174m.j();
-        ArrayList arrayList = jVar.f41354a;
-        arrayList.add(uH);
-        View view = (View) uH.f47594a.get();
+        ArrayList arrayList = jVar.f41171a;
+        arrayList.add(sH);
+        View view = (View) sH.f47668a.get();
         long duration = view != null ? view.animate().getDuration() : 0L;
-        View view2 = (View) uH2.f47594a.get();
+        View view2 = (View) sH2.f47668a.get();
         if (view2 != null) {
             view2.animate().setStartDelay(duration);
         }
-        arrayList.add(uH2);
+        arrayList.add(sH2);
         jVar.b();
     }
 
@@ -336,11 +335,11 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     public boolean collapseActionView() {
         S0 s1;
         Y y6 = this.mDecorToolbar;
-        if (y6 == null || (s1 = ((Y0) y6).f18007a.f17954M) == null || s1.f17917b == null) {
+        if (y6 == null || (s1 = ((Y0) y6).f18546a.f18494M) == null || s1.f18457b == null) {
             return false;
         }
-        S0 s10 = ((Y0) y6).f18007a.f17954M;
-        p188n.n nVar = s10 == null ? null : s10.f17917b;
+        S0 s10 = ((Y0) y6).f18546a.f18494M;
+        p190n.n nVar = s10 == null ? null : s10.f18457b;
         if (nVar == null) {
             return true;
         }
@@ -377,7 +376,7 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
             jVar.a();
         }
         if (this.mCurWindowVisibility != 0 || (!this.mShowHideAnimationEnabled && !z)) {
-            this.mHideListener.d();
+            this.mHideListener.c();
             return;
         }
         this.mContainerView.setAlpha(1.0f);
@@ -389,36 +388,36 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
             this.mContainerView.getLocationInWindow(iArr);
             f10 -= iArr[1];
         }
-        U uA = Q.a(this.mContainerView);
-        uA.e(f10);
-        W w4 = this.mUpdateListener;
-        View view2 = (View) uA.f47594a.get();
+        S sA = p305v2.O.a(this.mContainerView);
+        sA.e(f10);
+        U u10 = this.mUpdateListener;
+        View view2 = (View) sA.f47668a.get();
         if (view2 != null) {
-            view2.animate().setUpdateListener(w4 != null ? new Q9.m(w4, view2) : null);
+            view2.animate().setUpdateListener(u10 != null ? new S9.m(u10, view2) : null);
         }
-        boolean z2 = jVar2.f41358e;
-        ArrayList arrayList = jVar2.f41354a;
+        boolean z2 = jVar2.f41175e;
+        ArrayList arrayList = jVar2.f41171a;
         if (!z2) {
-            arrayList.add(uA);
+            arrayList.add(sA);
         }
         if (this.mContentAnimations && (view = this.mContentView) != null) {
-            U uA2 = Q.a(view);
-            uA2.e(f10);
-            if (!jVar2.f41358e) {
-                arrayList.add(uA2);
+            S sA2 = p305v2.O.a(view);
+            sA2.e(f10);
+            if (!jVar2.f41175e) {
+                arrayList.add(sA2);
             }
         }
         Interpolator interpolator = sHideInterpolator;
-        boolean z10 = jVar2.f41358e;
+        boolean z10 = jVar2.f41175e;
         if (!z10) {
-            jVar2.f41356c = interpolator;
+            jVar2.f41173c = interpolator;
         }
         if (!z10) {
-            jVar2.f41355b = 250L;
+            jVar2.f41172b = 250L;
         }
-        V v5 = this.mHideListener;
+        T t10 = this.mHideListener;
         if (!z10) {
-            jVar2.f41357d = v5;
+            jVar2.f41174d = t10;
         }
         this.mCurrentShowAnim = jVar2;
         jVar2.b();
@@ -442,37 +441,37 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
             }
             this.mContainerView.setTranslationY(f10);
             p174m.j jVar2 = new p174m.j();
-            U uA = Q.a(this.mContainerView);
-            uA.e(0.0f);
-            W w4 = this.mUpdateListener;
-            View view3 = (View) uA.f47594a.get();
+            S sA = p305v2.O.a(this.mContainerView);
+            sA.e(0.0f);
+            U u10 = this.mUpdateListener;
+            View view3 = (View) sA.f47668a.get();
             if (view3 != null) {
-                view3.animate().setUpdateListener(w4 != null ? new Q9.m(w4, view3) : null);
+                view3.animate().setUpdateListener(u10 != null ? new S9.m(u10, view3) : null);
             }
-            boolean z2 = jVar2.f41358e;
-            ArrayList arrayList = jVar2.f41354a;
+            boolean z2 = jVar2.f41175e;
+            ArrayList arrayList = jVar2.f41171a;
             if (!z2) {
-                arrayList.add(uA);
+                arrayList.add(sA);
             }
             if (this.mContentAnimations && (view2 = this.mContentView) != null) {
                 view2.setTranslationY(f10);
-                U uA2 = Q.a(this.mContentView);
-                uA2.e(0.0f);
-                if (!jVar2.f41358e) {
-                    arrayList.add(uA2);
+                S sA2 = p305v2.O.a(this.mContentView);
+                sA2.e(0.0f);
+                if (!jVar2.f41175e) {
+                    arrayList.add(sA2);
                 }
             }
             Interpolator interpolator = sShowInterpolator;
-            boolean z10 = jVar2.f41358e;
+            boolean z10 = jVar2.f41175e;
             if (!z10) {
-                jVar2.f41356c = interpolator;
+                jVar2.f41173c = interpolator;
             }
             if (!z10) {
-                jVar2.f41355b = 250L;
+                jVar2.f41172b = 250L;
             }
-            V v5 = this.mShowListener;
+            T t10 = this.mShowListener;
             if (!z10) {
-                jVar2.f41357d = v5;
+                jVar2.f41174d = t10;
             }
             this.mCurrentShowAnim = jVar2;
             jVar2.b();
@@ -482,35 +481,35 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
             if (this.mContentAnimations && (view = this.mContentView) != null) {
                 view.setTranslationY(0.0f);
             }
-            this.mShowListener.d();
+            this.mShowListener.c();
         }
         ActionBarOverlayLayout actionBarOverlayLayout = this.mOverlayLayout;
         if (actionBarOverlayLayout != null) {
-            WeakHashMap weakHashMap = Q.f47586a;
-            p306v2.F.c(actionBarOverlayLayout);
+            WeakHashMap weakHashMap = p305v2.O.f47660a;
+            p305v2.D.c(actionBarOverlayLayout);
         }
     }
 
-    @Override // androidx.appcompat.widget.InterfaceC1087e
+    @Override // androidx.appcompat.widget.InterfaceC1119e
     public void enableContentAnimations(boolean z) {
         this.mContentAnimations = z;
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public View getCustomView() {
-        return ((Y0) this.mDecorToolbar).f18011e;
+        return ((Y0) this.mDecorToolbar).f18550e;
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public int getDisplayOptions() {
-        return ((Y0) this.mDecorToolbar).f18008b;
+        return ((Y0) this.mDecorToolbar).f18547b;
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public float getElevation() {
         ActionBarContainer actionBarContainer = this.mContainerView;
-        WeakHashMap weakHashMap = Q.f47586a;
-        return p306v2.H.e(actionBarContainer);
+        WeakHashMap weakHashMap = p305v2.O.f47660a;
+        return p305v2.F.e(actionBarContainer);
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -526,14 +525,14 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     @Override // androidx.appcompat.app.ActionBar
     public int getNavigationItemCount() {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        int i10 = y6.f18020p;
-        if (i10 != 1) {
-            if (i10 != 2) {
+        int i7 = y6.f18559p;
+        if (i7 != 1) {
+            if (i7 != 2) {
                 return 0;
             }
             return this.mTabs.size();
         }
-        AppCompatSpinner appCompatSpinner = y6.f18010d;
+        AppCompatSpinner appCompatSpinner = y6.f18549d;
         if (appCompatSpinner != null) {
             return appCompatSpinner.getCount();
         }
@@ -542,21 +541,21 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
 
     @Override // androidx.appcompat.app.ActionBar
     public int getNavigationMode() {
-        return ((Y0) this.mDecorToolbar).f18020p;
+        return ((Y0) this.mDecorToolbar).f18559p;
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public int getSelectedNavigationIndex() {
         P p10;
         Y0 y6 = (Y0) this.mDecorToolbar;
-        int i10 = y6.f18020p;
-        if (i10 != 1) {
-            if (i10 == 2 && (p10 = this.mSelectedTab) != null) {
-                return p10.f17581a;
+        int i7 = y6.f18559p;
+        if (i7 != 1) {
+            if (i7 == 2 && (p10 = this.mSelectedTab) != null) {
+                return p10.f18121a;
             }
             return -1;
         }
-        AppCompatSpinner appCompatSpinner = y6.f18010d;
+        AppCompatSpinner appCompatSpinner = y6.f18549d;
         if (appCompatSpinner != null) {
             return appCompatSpinner.getSelectedItemPosition();
         }
@@ -564,18 +563,18 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public AbstractC1066d getSelectedTab() {
+    public AbstractC1098d getSelectedTab() {
         return this.mSelectedTab;
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public CharSequence getSubtitle() {
-        return ((Y0) this.mDecorToolbar).f18007a.getSubtitle();
+        return ((Y0) this.mDecorToolbar).f18546a.getSubtitle();
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public AbstractC1066d getTabAt(int i10) {
-        return this.mTabs.get(i10);
+    public AbstractC1098d getTabAt(int i7) {
+        return this.mTabs.get(i7);
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -588,9 +587,9 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
         if (this.mThemedContext == null) {
             TypedValue typedValue = new TypedValue();
             this.mContext.getTheme().resolveAttribute(com.netease.uuremote.R.attr.actionBarWidgetTheme, typedValue, true);
-            int i10 = typedValue.resourceId;
-            if (i10 != 0) {
-                this.mThemedContext = new ContextThemeWrapper(this.mContext, i10);
+            int i7 = typedValue.resourceId;
+            if (i7 != 0) {
+                this.mThemedContext = new ContextThemeWrapper(this.mContext, i7);
             } else {
                 this.mThemedContext = this.mContext;
             }
@@ -600,15 +599,15 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
 
     @Override // androidx.appcompat.app.ActionBar
     public CharSequence getTitle() {
-        return ((Y0) this.mDecorToolbar).f18007a.getTitle();
+        return ((Y0) this.mDecorToolbar).f18546a.getTitle();
     }
 
     public boolean hasIcon() {
-        return ((Y0) this.mDecorToolbar).f18012f != null;
+        return ((Y0) this.mDecorToolbar).f18551f != null;
     }
 
     public boolean hasLogo() {
-        return ((Y0) this.mDecorToolbar).f18013g != null;
+        return ((Y0) this.mDecorToolbar).f18552g != null;
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -620,7 +619,7 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
         updateVisibility(false);
     }
 
-    @Override // androidx.appcompat.widget.InterfaceC1087e
+    @Override // androidx.appcompat.widget.InterfaceC1119e
     public void hideForSystem() {
         if (this.mHiddenBySystem) {
             return;
@@ -631,7 +630,7 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
 
     @Override // androidx.appcompat.app.ActionBar
     public boolean isHideOnContentScrollEnabled() {
-        return this.mOverlayLayout.f17745i;
+        return this.mOverlayLayout.f18285i;
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -648,10 +647,10 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
         AppCompatTextView appCompatTextView;
         Layout layout;
         Y y6 = this.mDecorToolbar;
-        if (y6 != null && (appCompatTextView = ((Y0) y6).f18007a.f17962b) != null && (layout = appCompatTextView.getLayout()) != null) {
+        if (y6 != null && (appCompatTextView = ((Y0) y6).f18546a.f18503b) != null && (layout = appCompatTextView.getLayout()) != null) {
             int lineCount = layout.getLineCount();
-            for (int i10 = 0; i10 < lineCount; i10++) {
-                if (layout.getEllipsisCount(i10) > 0) {
+            for (int i7 = 0; i7 < lineCount; i7++) {
+                if (layout.getEllipsisCount(i7) > 0) {
                     return true;
                 }
             }
@@ -660,16 +659,16 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public AbstractC1066d newTab() {
+    public AbstractC1098d newTab() {
         return new P(this);
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public void onConfigurationChanged(Configuration configuration) {
-        setHasEmbeddedTabs(((Context) p279t8.b.s(this.mContext).f46416a).getResources().getBoolean(com.netease.uuremote.R.bool.abc_action_bar_embed_tabs));
+        setHasEmbeddedTabs(((Context) I4.c.j(this.mContext).f7674b).getResources().getBoolean(com.netease.uuremote.R.bool.abc_action_bar_embed_tabs));
     }
 
-    @Override // androidx.appcompat.widget.InterfaceC1087e
+    @Override // androidx.appcompat.widget.InterfaceC1119e
     public void onContentScrollStarted() {
         p174m.j jVar = this.mCurrentShowAnim;
         if (jVar != null) {
@@ -679,19 +678,19 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public boolean onKeyShortcut(int i10, KeyEvent keyEvent) {
-        p188n.l lVar;
+    public boolean onKeyShortcut(int i7, KeyEvent keyEvent) {
+        p190n.l lVar;
         O o5 = this.mActionMode;
-        if (o5 == null || (lVar = o5.f17577d) == null) {
+        if (o5 == null || (lVar = o5.f18117d) == null) {
             return false;
         }
         lVar.setQwertyMode(KeyCharacterMap.load(keyEvent != null ? keyEvent.getDeviceId() : -1).getKeyboardType() != 1);
-        return lVar.performShortcut(i10, keyEvent, 0);
+        return lVar.performShortcut(i7, keyEvent, 0);
     }
 
-    @Override // androidx.appcompat.widget.InterfaceC1087e
-    public void onWindowVisibilityChanged(int i10) {
-        this.mCurWindowVisibility = i10;
+    @Override // androidx.appcompat.widget.InterfaceC1119e
+    public void onWindowVisibilityChanged(int i7) {
+        this.mCurWindowVisibility = i7;
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -700,47 +699,47 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void removeOnMenuVisibilityListener(InterfaceC1064b interfaceC1064b) {
-        this.mMenuVisibilityListeners.remove(interfaceC1064b);
+    public void removeOnMenuVisibilityListener(InterfaceC1096b interfaceC1096b) {
+        this.mMenuVisibilityListeners.remove(interfaceC1096b);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void removeTab(AbstractC1066d abstractC1066d) {
-        removeTabAt(((P) abstractC1066d).f17581a);
+    public void removeTab(AbstractC1098d abstractC1098d) {
+        removeTabAt(((P) abstractC1098d).f18121a);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void removeTabAt(int i10) {
+    public void removeTabAt(int i7) {
         ScrollingTabContainerView scrollingTabContainerView = this.mTabScrollView;
         if (scrollingTabContainerView == null) {
             return;
         }
         P p10 = this.mSelectedTab;
-        int i11 = p10 != null ? p10.f17581a : this.mSavedTabPosition;
-        scrollingTabContainerView.f17921c.removeViewAt(i10);
-        AppCompatSpinner appCompatSpinner = scrollingTabContainerView.f17922d;
+        int i10 = p10 != null ? p10.f18121a : this.mSavedTabPosition;
+        scrollingTabContainerView.f18461c.removeViewAt(i7);
+        AppCompatSpinner appCompatSpinner = scrollingTabContainerView.f18462d;
         if (appCompatSpinner != null) {
             ((C0) appCompatSpinner.getAdapter()).notifyDataSetChanged();
         }
-        if (scrollingTabContainerView.f17923e) {
+        if (scrollingTabContainerView.f18463e) {
             scrollingTabContainerView.requestLayout();
         }
-        P pRemove = this.mTabs.remove(i10);
+        P pRemove = this.mTabs.remove(i7);
         if (pRemove != null) {
-            pRemove.f17581a = -1;
+            pRemove.f18121a = -1;
         }
         int size = this.mTabs.size();
-        for (int i12 = i10; i12 < size; i12++) {
-            this.mTabs.get(i12).f17581a = i12;
+        for (int i11 = i7; i11 < size; i11++) {
+            this.mTabs.get(i11).f18121a = i11;
         }
-        if (i11 == i10) {
-            selectTab(this.mTabs.isEmpty() ? null : this.mTabs.get(Math.max(0, i10 - 1)));
+        if (i10 == i7) {
+            selectTab(this.mTabs.isEmpty() ? null : this.mTabs.get(Math.max(0, i7 - 1)));
         }
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public boolean requestFocus() {
-        Toolbar toolbar = ((Y0) this.mDecorToolbar).f18007a;
+        Toolbar toolbar = ((Y0) this.mDecorToolbar).f18546a;
         if (toolbar == null || toolbar.hasFocus()) {
             return false;
         }
@@ -749,30 +748,30 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void selectTab(AbstractC1066d abstractC1066d) {
-        C1130a c1130a;
+    public void selectTab(AbstractC1098d abstractC1098d) {
+        C1162a c1162a;
         if (getNavigationMode() != 2) {
-            this.mSavedTabPosition = abstractC1066d != null ? ((P) abstractC1066d).f17581a : -1;
+            this.mSavedTabPosition = abstractC1098d != null ? ((P) abstractC1098d).f18121a : -1;
             return;
         }
-        if (!(this.mActivity instanceof androidx.fragment.app.G) || ((Y0) this.mDecorToolbar).f18007a.isInEditMode()) {
-            c1130a = null;
+        if (!(this.mActivity instanceof androidx.fragment.app.G) || ((Y0) this.mDecorToolbar).f18546a.isInEditMode()) {
+            c1162a = null;
         } else {
             f0 f0VarF = ((androidx.fragment.app.G) this.mActivity).F();
             f0VarF.getClass();
-            c1130a = new C1130a(f0VarF);
-            if (c1130a.f19018g) {
+            c1162a = new C1162a(f0VarF);
+            if (c1162a.f19558g) {
                 throw new IllegalStateException("This transaction is already being added to the back stack");
             }
-            c1130a.f19019h = false;
+            c1162a.f19559h = false;
         }
         P p10 = this.mSelectedTab;
-        if (p10 != abstractC1066d) {
-            this.mTabScrollView.setTabSelected(abstractC1066d != null ? ((P) abstractC1066d).f17581a : -1);
+        if (p10 != abstractC1098d) {
+            this.mTabScrollView.setTabSelected(abstractC1098d != null ? ((P) abstractC1098d).f18121a : -1);
             if (this.mSelectedTab != null) {
                 throw null;
             }
-            P p11 = (P) abstractC1066d;
+            P p11 = (P) abstractC1098d;
             this.mSelectedTab = p11;
             if (p11 != null) {
                 throw null;
@@ -780,10 +779,10 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
         } else if (p10 != null) {
             throw null;
         }
-        if (c1130a == null || c1130a.f19012a.isEmpty()) {
+        if (c1162a == null || c1162a.f19552a.isEmpty()) {
             return;
         }
-        c1130a.f();
+        c1162a.f();
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -792,8 +791,8 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setCustomView(int i10) {
-        setCustomView(LayoutInflater.from(getThemedContext()).inflate(i10, (ViewGroup) ((Y0) this.mDecorToolbar).f18007a, false));
+    public void setCustomView(int i7) {
+        setCustomView(LayoutInflater.from(getThemedContext()).inflate(i7, (ViewGroup) ((Y0) this.mDecorToolbar).f18546a, false));
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -810,11 +809,11 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setDisplayOptions(int i10) {
-        if ((i10 & 4) != 0) {
+    public void setDisplayOptions(int i7) {
+        if ((i7 & 4) != 0) {
             this.mDisplayHomeAsUpSet = true;
         }
-        ((Y0) this.mDecorToolbar).c(i10);
+        ((Y0) this.mDecorToolbar).c(i7);
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -840,21 +839,21 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     @Override // androidx.appcompat.app.ActionBar
     public void setElevation(float f10) {
         ActionBarContainer actionBarContainer = this.mContainerView;
-        WeakHashMap weakHashMap = Q.f47586a;
-        p306v2.H.k(actionBarContainer, f10);
+        WeakHashMap weakHashMap = p305v2.O.f47660a;
+        p305v2.F.k(actionBarContainer, f10);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setHideOffset(int i10) {
-        if (i10 != 0 && !this.mOverlayLayout.f17743g) {
+    public void setHideOffset(int i7) {
+        if (i7 != 0 && !this.mOverlayLayout.f18283g) {
             throw new IllegalStateException("Action bar must be in overlay mode (Window.FEATURE_OVERLAY_ACTION_BAR) to set a non-zero hide offset");
         }
-        this.mOverlayLayout.setActionBarHideOffset(i10);
+        this.mOverlayLayout.setActionBarHideOffset(i7);
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public void setHideOnContentScrollEnabled(boolean z) {
-        if (z && !this.mOverlayLayout.f17743g) {
+        if (z && !this.mOverlayLayout.f18283g) {
             throw new IllegalStateException("Action bar must be in overlay mode (Window.FEATURE_OVERLAY_ACTION_BAR) to enable hide on content scroll");
         }
         this.mHideOnContentScroll = z;
@@ -864,21 +863,21 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     @Override // androidx.appcompat.app.ActionBar
     public void setHomeActionContentDescription(CharSequence charSequence) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        y6.f18016l = charSequence;
+        y6.f18555l = charSequence;
         y6.j();
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public void setHomeAsUpIndicator(Drawable drawable) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        y6.f18014h = drawable;
-        Toolbar toolbar = y6.f18007a;
-        if ((y6.f18008b & 4) == 0) {
+        y6.f18553h = drawable;
+        Toolbar toolbar = y6.f18546a;
+        if ((y6.f18547b & 4) == 0) {
             toolbar.setNavigationIcon((Drawable) null);
             return;
         }
         if (drawable == null) {
-            drawable = y6.f18022r;
+            drawable = y6.f18561r;
         }
         toolbar.setNavigationIcon(drawable);
     }
@@ -889,72 +888,72 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setIcon(int i10) {
-        ((Y0) this.mDecorToolbar).e(i10);
+    public void setIcon(int i7) {
+        ((Y0) this.mDecorToolbar).e(i7);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setListNavigationCallbacks(SpinnerAdapter spinnerAdapter, InterfaceC1065c interfaceC1065c) {
+    public void setListNavigationCallbacks(SpinnerAdapter spinnerAdapter, InterfaceC1097c interfaceC1097c) {
         Y y6 = this.mDecorToolbar;
-        I i10 = new I();
+        I i7 = new I();
         Y0 y10 = (Y0) y6;
         y10.a();
-        y10.f18010d.setAdapter(spinnerAdapter);
-        y10.f18010d.setOnItemSelectedListener(i10);
+        y10.f18549d.setAdapter(spinnerAdapter);
+        y10.f18549d.setOnItemSelectedListener(i7);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setLogo(int i10) {
-        ((Y0) this.mDecorToolbar).f(i10);
+    public void setLogo(int i7) {
+        ((Y0) this.mDecorToolbar).f(i7);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setNavigationMode(int i10) {
+    public void setNavigationMode(int i7) {
         ActionBarOverlayLayout actionBarOverlayLayout;
-        int i11 = ((Y0) this.mDecorToolbar).f18020p;
-        if (i11 == 2) {
+        int i10 = ((Y0) this.mDecorToolbar).f18559p;
+        if (i10 == 2) {
             this.mSavedTabPosition = getSelectedNavigationIndex();
             selectTab(null);
             this.mTabScrollView.setVisibility(8);
         }
-        if (i11 != i10 && !this.mHasEmbeddedTabs && (actionBarOverlayLayout = this.mOverlayLayout) != null) {
-            WeakHashMap weakHashMap = Q.f47586a;
-            p306v2.F.c(actionBarOverlayLayout);
+        if (i10 != i7 && !this.mHasEmbeddedTabs && (actionBarOverlayLayout = this.mOverlayLayout) != null) {
+            WeakHashMap weakHashMap = p305v2.O.f47660a;
+            p305v2.D.c(actionBarOverlayLayout);
         }
-        ((Y0) this.mDecorToolbar).h(i10);
+        ((Y0) this.mDecorToolbar).h(i7);
         boolean z = false;
-        if (i10 == 2) {
+        if (i7 == 2) {
             ensureTabsExist();
             this.mTabScrollView.setVisibility(0);
-            int i12 = this.mSavedTabPosition;
-            if (i12 != -1) {
-                setSelectedNavigationItem(i12);
+            int i11 = this.mSavedTabPosition;
+            if (i11 != -1) {
+                setSelectedNavigationItem(i11);
                 this.mSavedTabPosition = -1;
             }
         }
-        ((Y0) this.mDecorToolbar).f18007a.setCollapsible(i10 == 2 && !this.mHasEmbeddedTabs);
+        ((Y0) this.mDecorToolbar).f18546a.setCollapsible(i7 == 2 && !this.mHasEmbeddedTabs);
         ActionBarOverlayLayout actionBarOverlayLayout2 = this.mOverlayLayout;
-        if (i10 == 2 && !this.mHasEmbeddedTabs) {
+        if (i7 == 2 && !this.mHasEmbeddedTabs) {
             z = true;
         }
         actionBarOverlayLayout2.setHasNonEmbeddedTabs(z);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setSelectedNavigationItem(int i10) {
+    public void setSelectedNavigationItem(int i7) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        int i11 = y6.f18020p;
-        if (i11 != 1) {
-            if (i11 != 2) {
+        int i10 = y6.f18559p;
+        if (i10 != 1) {
+            if (i10 != 2) {
                 throw new IllegalStateException("setSelectedNavigationIndex not valid for current navigation mode");
             }
-            selectTab(this.mTabs.get(i10));
+            selectTab(this.mTabs.get(i7));
         } else {
-            AppCompatSpinner appCompatSpinner = y6.f18010d;
+            AppCompatSpinner appCompatSpinner = y6.f18549d;
             if (appCompatSpinner == null) {
                 throw new IllegalStateException("Can't set dropdown selected position without an adapter");
             }
-            appCompatSpinner.setSelection(i10);
+            appCompatSpinner.setSelection(i7);
         }
     }
 
@@ -974,27 +973,27 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setSubtitle(int i10) {
-        setSubtitle(this.mContext.getString(i10));
+    public void setSubtitle(int i7) {
+        setSubtitle(this.mContext.getString(i7));
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setTitle(int i10) {
-        setTitle(this.mContext.getString(i10));
+    public void setTitle(int i7) {
+        setTitle(this.mContext.getString(i7));
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public void setWindowTitle(CharSequence charSequence) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        if (y6.f18015i) {
+        if (y6.f18554i) {
             return;
         }
-        Toolbar toolbar = y6.f18007a;
+        Toolbar toolbar = y6.f18546a;
         y6.j = charSequence;
-        if ((y6.f18008b & 8) != 0) {
+        if ((y6.f18547b & 8) != 0) {
             toolbar.setTitle(charSequence);
-            if (y6.f18015i) {
-                Q.o(toolbar.getRootView(), charSequence);
+            if (y6.f18554i) {
+                p305v2.O.o(toolbar.getRootView(), charSequence);
             }
         }
     }
@@ -1007,7 +1006,7 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
         }
     }
 
-    @Override // androidx.appcompat.widget.InterfaceC1087e
+    @Override // androidx.appcompat.widget.InterfaceC1119e
     public void showForSystem() {
         if (this.mHiddenBySystem) {
             this.mHiddenBySystem = false;
@@ -1024,12 +1023,12 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
         this.mOverlayLayout.setHideOnContentScrollEnabled(false);
         this.mContextView.g();
         O o10 = new O(this, this.mContextView.getContext(), aVar);
-        p188n.l lVar = o10.f17577d;
+        p190n.l lVar = o10.f18117d;
         lVar.w();
         try {
-            boolean zD = o10.f17578e.d(o10, lVar);
+            boolean zG = o10.f18118e.g(o10, lVar);
             lVar.v();
-            if (!zD) {
+            if (!zG) {
                 return null;
             }
             this.mActionMode = o10;
@@ -1044,21 +1043,21 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void addTab(AbstractC1066d abstractC1066d, int i10) {
-        addTab(abstractC1066d, i10, this.mTabs.isEmpty());
+    public void addTab(AbstractC1098d abstractC1098d, int i7) {
+        addTab(abstractC1098d, i7, this.mTabs.isEmpty());
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public void setIcon(Drawable drawable) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        y6.f18012f = drawable;
+        y6.f18551f = drawable;
         y6.k();
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public void setLogo(Drawable drawable) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        y6.f18013g = drawable;
+        y6.f18552g = drawable;
         y6.k();
     }
 
@@ -1070,40 +1069,40 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     @Override // androidx.appcompat.app.ActionBar
     public void setTitle(CharSequence charSequence) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        y6.f18015i = true;
-        Toolbar toolbar = y6.f18007a;
+        y6.f18554i = true;
+        Toolbar toolbar = y6.f18546a;
         y6.j = charSequence;
-        if ((y6.f18008b & 8) != 0) {
+        if ((y6.f18547b & 8) != 0) {
             toolbar.setTitle(charSequence);
-            if (y6.f18015i) {
-                Q.o(toolbar.getRootView(), charSequence);
+            if (y6.f18554i) {
+                p305v2.O.o(toolbar.getRootView(), charSequence);
             }
         }
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void addTab(AbstractC1066d abstractC1066d, boolean z) {
+    public void addTab(AbstractC1098d abstractC1098d, boolean z) {
         ensureTabsExist();
-        this.mTabScrollView.b(abstractC1066d, z);
-        configureTab(abstractC1066d, this.mTabs.size());
+        this.mTabScrollView.b(abstractC1098d, z);
+        configureTab(abstractC1098d, this.mTabs.size());
         if (z) {
-            selectTab(abstractC1066d);
+            selectTab(abstractC1098d);
         }
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setDisplayOptions(int i10, int i11) {
+    public void setDisplayOptions(int i7, int i10) {
         Y y6 = this.mDecorToolbar;
-        int i12 = ((Y0) y6).f18008b;
-        if ((i11 & 4) != 0) {
+        int i11 = ((Y0) y6).f18547b;
+        if ((i10 & 4) != 0) {
             this.mDisplayHomeAsUpSet = true;
         }
-        ((Y0) y6).c((i10 & i11) | ((~i11) & i12));
+        ((Y0) y6).c((i7 & i10) | ((~i10) & i11));
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setHomeActionContentDescription(int i10) {
-        ((Y0) this.mDecorToolbar).g(i10);
+    public void setHomeActionContentDescription(int i7) {
+        ((Y0) this.mDecorToolbar).g(i7);
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -1112,34 +1111,34 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setCustomView(View view, C1063a c1063a) {
-        view.setLayoutParams(c1063a);
+    public void setCustomView(View view, C1095a c1095a) {
+        view.setLayoutParams(c1095a);
         ((Y0) this.mDecorToolbar).b(view);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setHomeAsUpIndicator(int i10) {
+    public void setHomeAsUpIndicator(int i7) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        Toolbar toolbar = y6.f18007a;
-        Drawable drawableW = i10 != 0 ? p020b5.b.w(toolbar.getContext(), i10) : null;
-        y6.f18014h = drawableW;
-        if ((y6.f18008b & 4) == 0) {
+        Toolbar toolbar = y6.f18546a;
+        Drawable drawableO = i7 != 0 ? p179m5.a.o(toolbar.getContext(), i7) : null;
+        y6.f18553h = drawableO;
+        if ((y6.f18547b & 4) == 0) {
             toolbar.setNavigationIcon((Drawable) null);
             return;
         }
-        if (drawableW == null) {
-            drawableW = y6.f18022r;
+        if (drawableO == null) {
+            drawableO = y6.f18561r;
         }
-        toolbar.setNavigationIcon(drawableW);
+        toolbar.setNavigationIcon(drawableO);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void addTab(AbstractC1066d abstractC1066d, int i10, boolean z) {
+    public void addTab(AbstractC1098d abstractC1098d, int i7, boolean z) {
         ensureTabsExist();
-        this.mTabScrollView.a(abstractC1066d, i10, z);
-        configureTab(abstractC1066d, i10);
+        this.mTabScrollView.a(abstractC1098d, i7, z);
+        configureTab(abstractC1098d, i7);
         if (z) {
-            selectTab(abstractC1066d);
+            selectTab(abstractC1098d);
         }
     }
 
@@ -1147,7 +1146,7 @@ public class WindowDecorActionBar extends ActionBar implements InterfaceC1087e {
         init(dialog.getWindow().getDecorView());
     }
 
-    @Override // androidx.appcompat.widget.InterfaceC1087e
+    @Override // androidx.appcompat.widget.InterfaceC1119e
     public void onContentScrollStopped() {
     }
 

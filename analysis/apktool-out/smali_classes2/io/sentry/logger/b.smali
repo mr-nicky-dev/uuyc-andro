@@ -1,6 +1,6 @@
 .class public final Lio/sentry/logger/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/logger/a;
@@ -17,9 +17,9 @@
 
 .field public final c:Ljava/util/concurrent/ConcurrentLinkedQueue;
 
-.field public final d:Lio/sentry/internal/debugmeta/c;
+.field public final d:Lc5/a;
 
-.field public final e:Lt8/b;
+.field public final e:LI4/d;
 
 
 # direct methods
@@ -52,20 +52,20 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, Lt8/b;
+    new-instance v0, LI4/d;
 
     .line 5
     .line 6
-    const/16 v1, 0x16
+    const/16 v1, 0x10
 
     .line 7
     .line 8
-    invoke-direct {v0, v1}, Lt8/b;-><init>(I)V
+    invoke-direct {v0, v1}, LI4/d;-><init>(I)V
 
     .line 9
     .line 10
     .line 11
-    iput-object v0, p0, Lio/sentry/logger/b;->e:Lt8/b;
+    iput-object v0, p0, Lio/sentry/logger/b;->e:LI4/d;
 
     .line 12
     .line 13
@@ -90,7 +90,7 @@
 
     .line 23
     .line 24
-    new-instance p1, Lio/sentry/internal/debugmeta/c;
+    new-instance p1, Lc5/a;
 
     .line 25
     .line 26
@@ -98,12 +98,12 @@
 
     .line 27
     .line 28
-    invoke-direct {p1, p2}, Lio/sentry/internal/debugmeta/c;-><init>(I)V
+    invoke-direct {p1, p2}, Lc5/a;-><init>(I)V
 
     .line 29
     .line 30
     .line 31
-    iput-object p1, p0, Lio/sentry/logger/b;->d:Lio/sentry/internal/debugmeta/c;
+    iput-object p1, p0, Lio/sentry/logger/b;->d:Lc5/a;
 
     .line 32
     .line 33
@@ -116,7 +116,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lio/sentry/logger/b;->d:Lio/sentry/internal/debugmeta/c;
+    iget-object v0, p0, Lio/sentry/logger/b;->d:Lc5/a;
 
     .line 2
     .line 3
@@ -132,7 +132,7 @@
     .line 7
     .line 8
     .line 9
-    new-instance p1, LVb/b;
+    new-instance p1, LXb/b;
 
     .line 10
     .line 11
@@ -140,12 +140,12 @@
 
     .line 12
     .line 13
-    invoke-direct {p1, v1, p0}, LVb/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v1, p0}, LXb/b;-><init>(ILjava/lang/Object;)V
 
     .line 14
     .line 15
     .line 16
-    invoke-virtual {v0, p1}, Lio/sentry/internal/debugmeta/c;->submit(Ljava/lang/Runnable;)Ljava/util/concurrent/Future;
+    invoke-virtual {v0, p1}, Lc5/a;->submit(Ljava/lang/Runnable;)Ljava/util/concurrent/Future;
 
     .line 17
     .line 18
@@ -166,7 +166,7 @@
     move-result-wide v1
 
     .line 26
-    invoke-virtual {v0, v1, v2}, Lio/sentry/internal/debugmeta/c;->b(J)V
+    invoke-virtual {v0, v1, v2}, Lc5/a;->b(J)V
 
     .line 27
     .line 28
@@ -303,7 +303,7 @@
     .line 49
     .line 50
     :try_start_0
-    invoke-virtual {v3, v1}, LE0/k;->m(Lio/sentry/X1;)LU3/l;
+    invoke-virtual {v3, v1}, LE0/k;->m(Lio/sentry/X1;)LU3/e;
 
     .line 51
     .line 52
@@ -314,7 +314,7 @@
     const/4 v4, 0x0
 
     .line 55
-    invoke-virtual {v3, v1, v4}, LE0/k;->C(LU3/l;Lio/sentry/G;)Lio/sentry/protocol/t;
+    invoke-virtual {v3, v1, v4}, LE0/k;->C(LU3/e;Lio/sentry/G;)Lio/sentry/protocol/t;
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -356,7 +356,7 @@
 
     .line 73
     .line 74
-    invoke-interface {v3, v4, v1, v5, v6}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v3, v4, v1, v5, v6}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 75
     .line 76
@@ -374,11 +374,11 @@
 
     .line 82
     .line 83
-    iget-object v1, p0, Lio/sentry/logger/b;->e:Lt8/b;
+    iget-object v1, p0, Lio/sentry/logger/b;->e:LI4/d;
 
     .line 84
     .line 85
-    iget-object v1, v1, Lt8/b;->a:Ljava/lang/Object;
+    iget-object v1, v1, LI4/d;->b:Ljava/lang/Object;
 
     .line 86
     .line 87
@@ -442,7 +442,7 @@
     .line 13
     :goto_0
     :try_start_0
-    iget-object v1, p0, Lio/sentry/logger/b;->d:Lio/sentry/internal/debugmeta/c;
+    iget-object v1, p0, Lio/sentry/logger/b;->d:Lc5/a;
 
     .line 14
     .line 15
@@ -461,7 +461,7 @@
     int-to-long v3, p1
 
     .line 22
-    invoke-virtual {v1, v2, v3, v4}, Lio/sentry/internal/debugmeta/c;->q(Ljava/lang/Runnable;J)Ljava/util/concurrent/Future;
+    invoke-virtual {v1, v2, v3, v4}, Lc5/a;->q(Ljava/lang/Runnable;J)Ljava/util/concurrent/Future;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -517,7 +517,7 @@
     .line 4
     .line 5
     :try_start_0
-    iget-object v1, p0, Lio/sentry/logger/b;->e:Lt8/b;
+    iget-object v1, p0, Lio/sentry/logger/b;->e:LI4/d;
 
     .line 6
     .line 7
@@ -530,7 +530,7 @@
     .line 10
     .line 11
     .line 12
-    iget-object v1, v1, Lt8/b;->a:Ljava/lang/Object;
+    iget-object v1, v1, LI4/d;->b:Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -580,7 +580,7 @@
 
     .line 34
     .line 35
-    invoke-interface {p2, v0, v1, p1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {p2, v0, v1, p1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 36
     .line 37

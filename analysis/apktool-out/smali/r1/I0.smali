@@ -1,6 +1,6 @@
 .class public interface abstract Lr1/I0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
@@ -32,7 +32,7 @@
     int-to-float v0, v0
 
     .line 4
-    invoke-static {v0, v0}, Lm5/e;->g(FF)J
+    invoke-static {v0, v0}, LO4/c;->b(FF)J
 
     .line 5
     .line 6

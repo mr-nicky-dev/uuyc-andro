@@ -1,72 +1,225 @@
-.class public final Lhf/e;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public abstract Lhf/e;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public synthetic a:Ljava/lang/Object;
+# static fields
+.field public static final synthetic a:I
 
-.field public final synthetic b:LO9/i;
-
-.field public c:I
+.field private static volatile choreographer:Landroid/view/Choreographer;
 
 
 # direct methods
-.method public constructor <init>(LO9/i;LCe/d;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput-object p1, p0, Lhf/e;->b:LO9/i;
+    :try_start_0
+    new-instance v0, Lhf/d;
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
 
     .line 4
     .line 5
     .line 6
+    move-result-object v1
+
+    .line 7
+    invoke-static {v1}, Lhf/e;->a(Landroid/os/Looper;)Landroid/os/Handler;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v1
+
+    .line 11
+    invoke-direct {v0, v1}, Lhf/d;-><init>(Landroid/os/Handler;)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 12
+    .line 13
+    .line 14
+    goto :goto_0
+
+    .line 15
+    :catchall_0
+    move-exception v0
+
+    .line 16
+    invoke-static {v0}, LY4/b;->s(Ljava/lang/Throwable;)LAe/n;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v0
+
+    .line 20
+    :goto_0
+    instance-of v1, v0, LAe/n;
+
+    .line 21
+    .line 22
+    if-eqz v1, :cond_0
+
+    .line 23
+    .line 24
+    const/4 v0, 0x0
+
+    .line 25
+    :cond_0
+    check-cast v0, Lhf/d;
+
+    .line 26
+    .line 27
     return-void
 .end method
 
-
-# virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public static final a(Landroid/os/Looper;)Landroid/os/Handler;
+    .locals 5
 
     .line 1
-    iput-object p1, p0, Lhf/e;->a:Ljava/lang/Object;
+    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
 
     .line 2
     .line 3
-    iget p1, p0, Lhf/e;->c:I
+    const/16 v1, 0x1c
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    or-int/2addr p1, v0
+    const-class v3, Landroid/os/Looper;
 
+    .line 7
     .line 8
-    iput p1, p0, Lhf/e;->c:I
+    const-class v4, Landroid/os/Handler;
 
     .line 9
     .line 10
-    iget-object p1, p0, Lhf/e;->b:LO9/i;
+    if-lt v0, v1, :cond_0
 
     .line 11
     .line 12
-    const/4 v0, 0x0
+    const-string v0, "createAsync"
 
     .line 13
-    invoke-virtual {p1, v0, p0}, LO9/i;->b(Ljava/lang/Object;LCe/d;)Ljava/lang/Object;
-
     .line 14
+    filled-new-array {v3}, [Ljava/lang/Class;
+
     .line 15
     .line 16
-    move-result-object p1
-
     .line 17
-    return-object p1
+    move-result-object v1
+
+    .line 18
+    invoke-virtual {v4, v0, v1}, Ljava/lang/Class;->getDeclaredMethod(Ljava/lang/String;[Ljava/lang/Class;)Ljava/lang/reflect/Method;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v0
+
+    .line 22
+    filled-new-array {p0}, [Ljava/lang/Object;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p0
+
+    .line 26
+    invoke-virtual {v0, v2, p0}, Ljava/lang/reflect/Method;->invoke(Ljava/lang/Object;[Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p0
+
+    .line 30
+    const-string v0, "null cannot be cast to non-null type android.os.Handler"
+
+    .line 31
+    .line 32
+    invoke-static {p0, v0}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 33
+    .line 34
+    .line 35
+    check-cast p0, Landroid/os/Handler;
+
+    .line 36
+    .line 37
+    return-object p0
+
+    .line 38
+    :cond_0
+    :try_start_0
+    const-class v0, Landroid/os/Handler$Callback;
+
+    .line 39
+    .line 40
+    sget-object v1, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
+
+    .line 41
+    .line 42
+    filled-new-array {v3, v0, v1}, [Ljava/lang/Class;
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object v0
+
+    .line 46
+    invoke-virtual {v4, v0}, Ljava/lang/Class;->getDeclaredConstructor([Ljava/lang/Class;)Ljava/lang/reflect/Constructor;
+
+    .line 47
+    .line 48
+    .line 49
+    move-result-object v0
+    :try_end_0
+    .catch Ljava/lang/NoSuchMethodException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 50
+    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
+
+    .line 51
+    .line 52
+    filled-new-array {p0, v2, v1}, [Ljava/lang/Object;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object p0
+
+    .line 56
+    invoke-virtual {v0, p0}, Ljava/lang/reflect/Constructor;->newInstance([Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 57
+    .line 58
+    .line 59
+    move-result-object p0
+
+    .line 60
+    check-cast p0, Landroid/os/Handler;
+
+    .line 61
+    .line 62
+    return-object p0
+
+    .line 63
+    :catch_0
+    new-instance v0, Landroid/os/Handler;
+
+    .line 64
+    .line 65
+    invoke-direct {v0, p0}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    .line 66
+    .line 67
+    .line 68
+    return-object v0
 .end method

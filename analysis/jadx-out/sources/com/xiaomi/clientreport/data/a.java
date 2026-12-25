@@ -6,7 +6,7 @@ import com.xiaomi.push.j;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class a {
     public String clientInterfaceId;
@@ -15,7 +15,7 @@ public class a {
     public int reportType;
     private String sdkVersion;
     private String os = ca.a();
-    private String miuiVersion = j.m667a();
+    private String miuiVersion = j.m666a();
 
     public String getPackageName() {
         return this.pkgName;
@@ -38,7 +38,7 @@ public class a {
             jSONObject.put("os", this.os);
             jSONObject.put("miuiVersion", this.miuiVersion);
             jSONObject.put(PushClientConstants.TAG_PKG_NAME, this.pkgName);
-            jSONObject.put(com.heytap.mcssdk.constant.b.f25270C, this.sdkVersion);
+            jSONObject.put(com.heytap.mcssdk.constant.b.f24503C, this.sdkVersion);
             return jSONObject;
         } catch (JSONException e5) {
             com.xiaomi.channel.commonutils.logger.b.a(e5);

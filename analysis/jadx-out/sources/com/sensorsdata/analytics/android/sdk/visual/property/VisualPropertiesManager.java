@@ -27,9 +27,9 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class VisualPropertiesManager {
     private static final String PROPERTY_TYPE_NUMBER = "NUMBER";
@@ -40,7 +40,7 @@ public class VisualPropertiesManager {
     private VisualConfig mVisualConfig;
     private final VisualPropertiesH5Helper mVisualPropertiesH5Helper;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface CollectLogListener {
         void onCheckEventConfigFailure();
 
@@ -57,7 +57,7 @@ public class VisualPropertiesManager {
         void onSwitchClose();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class SingletonHolder {
         private static final VisualPropertiesManager INSTANCE = new VisualPropertiesManager();
 
@@ -65,7 +65,7 @@ public class VisualPropertiesManager {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum VisualEventType {
         APP_CLICK("appclick", "$AppClick"),
         WEB_CLICK("appclick", VisualConstants.WEB_CLICK_EVENT_NAME);
@@ -133,13 +133,13 @@ public class VisualPropertiesManager {
             return false;
         }
         if (!TextUtils.equals(processName, visualConfig.appId)) {
-            SALog.i(TAG, AbstractC2594p.f("app_id is not equals: current app_id is ", processName, ", config app_id is ", this.mVisualConfig.appId, " "));
+            SALog.i(TAG, AbstractC2552p.f("app_id is not equals: current app_id is ", processName, ", config app_id is ", this.mVisualConfig.appId, " "));
             return false;
         }
         if (TextUtils.equals(queryParameter, this.mVisualConfig.project)) {
             return true;
         }
-        SALog.i(TAG, AbstractC2594p.f("project is not equals: current project is ", queryParameter, ", config project is ", this.mVisualConfig.project, " "));
+        SALog.i(TAG, AbstractC2552p.f("project is not equals: current project is ", queryParameter, ", config project is ", this.mVisualConfig.project, " "));
         return false;
     }
 

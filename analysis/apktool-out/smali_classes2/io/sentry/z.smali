@@ -1,6 +1,6 @@
 .class public final Lio/sentry/z;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/P;
@@ -56,7 +56,7 @@
 
 
 # virtual methods
-.method public final a(Ljava/io/BufferedInputStream;)LU3/l;
+.method public final a(Ljava/io/BufferedInputStream;)LU3/e;
     .locals 12
 
     .line 1
@@ -437,11 +437,11 @@
     .line 170
     .line 171
     :goto_5
-    new-instance p1, LU3/l;
+    new-instance p1, LU3/e;
 
     .line 172
     .line 173
-    invoke-direct {p1, v2, v4}, LU3/l;-><init>(Lio/sentry/I1;Ljava/util/List;)V
+    invoke-direct {p1, v2, v4}, LU3/e;-><init>(Lio/sentry/I1;Ljava/util/List;)V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_0
 

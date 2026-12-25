@@ -3,114 +3,107 @@
 
 # interfaces
 .implements Lre/a;
-.implements Lv2/r;
 .implements Lu/d;
 
 
-# instance fields
-.field public final synthetic a:I
-
-
 # direct methods
-.method public synthetic constructor <init>(I)V
-    .locals 0
+.method public static c(Landroidx/fragment/app/e0;Lcom/remote/app/model/emulator/MuMuEmulator;Lcom/remote/app/model/mumu/MuMuSettingsRange;Lcom/remote/app/model/mumu/MuMuSettingsKeys;Lcom/remote/app/model/mumu/MuMuSettings;LPe/h;LPe/h;)Lcom/remote/app/ui/dialog/EmulatorSettingsDialog;
+    .locals 3
 
     .line 1
-    iput p1, p0, Lp7/d;->a:I
+    const-string v0, "emulator"
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    return-void
-.end method
+    new-instance v0, Lcom/remote/app/ui/dialog/EmulatorSettingsDialog;
 
-.method public static c(ILjava/lang/String;Ljava/lang/String;)V
-    .locals 0
-
-    .line 1
-    packed-switch p0, :pswitch_data_0
-
-    .line 2
-    .line 3
-    .line 4
-    invoke-static {p1, p2}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
-
-    .line 5
-    .line 6
     .line 7
-    return-void
-
     .line 8
-    :pswitch_0
-    invoke-static {p1, p2}, Landroid/util/Log;->wtf(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-direct {v0}, Lcom/remote/app/ui/dialog/EmulatorSettingsDialog;-><init>()V
 
     .line 9
     .line 10
     .line 11
-    return-void
+    const/4 v1, 0x1
 
     .line 12
-    :pswitch_1
-    invoke-static {p1, p2}, Landroid/util/Log;->e(Ljava/lang/String;Ljava/lang/String;)I
+    iput-boolean v1, v0, Lcom/remote/app/ui/dialog/EmulatorSettingsDialog;->F:Z
 
     .line 13
     .line 14
-    .line 15
-    return-void
+    new-instance v1, Landroid/os/Bundle;
 
+    .line 15
     .line 16
-    :pswitch_2
-    invoke-static {p1, p2}, Landroid/util/Log;->w(Ljava/lang/String;Ljava/lang/String;)I
+    invoke-direct {v1}, Landroid/os/Bundle;-><init>()V
 
     .line 17
     .line 18
     .line 19
-    return-void
+    const-string v2, "mumu_emulator"
 
     .line 20
-    :pswitch_3
-    invoke-static {p1, p2}, Landroid/util/Log;->i(Ljava/lang/String;Ljava/lang/String;)I
-
     .line 21
+    invoke-virtual {v1, v2, p1}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
+
     .line 22
     .line 23
-    return-void
-
     .line 24
-    :pswitch_4
-    invoke-static {p1, p2}, Landroid/util/Log;->d(Ljava/lang/String;Ljava/lang/String;)I
+    const-string p1, "mumu_settings_range"
 
     .line 25
     .line 26
+    invoke-virtual {v1, p1, p2}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
+
     .line 27
-    return-void
-
     .line 28
-    :pswitch_5
-    invoke-static {p1, p2}, Landroid/util/Log;->v(Ljava/lang/String;Ljava/lang/String;)I
-
     .line 29
+    const-string p1, "mumu_settings_key"
+
     .line 30
     .line 31
-    return-void
+    invoke-virtual {v1, p1, p3}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
 
     .line 32
-    nop
-
     .line 33
-    :pswitch_data_0
-    .packed-switch 0x2
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 34
+    const-string p1, "mumu_edit_settings"
+
+    .line 35
+    .line 36
+    invoke-virtual {v1, p1, p4}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
+
+    .line 37
+    .line 38
+    .line 39
+    invoke-virtual {v0, v1}, Landroidx/fragment/app/Fragment;->setArguments(Landroid/os/Bundle;)V
+
+    .line 40
+    .line 41
+    .line 42
+    iput-object p5, v0, Lcom/remote/app/ui/dialog/EmulatorSettingsDialog;->J:LPe/h;
+
+    .line 43
+    .line 44
+    iput-object p6, v0, Lcom/remote/app/ui/dialog/EmulatorSettingsDialog;->K:LPe/h;
+
+    .line 45
+    .line 46
+    const-string p1, "EmulatorSettingsDialog"
+
+    .line 47
+    .line 48
+    invoke-static {v0, p0, p1}, Lm5/f;->G(Landroidx/fragment/app/DialogFragment;Landroidx/fragment/app/e0;Ljava/lang/String;)V
+
+    .line 49
+    .line 50
+    .line 51
+    return-object v0
 .end method
 
 
@@ -145,294 +138,41 @@
     return p1
 .end method
 
-.method public g(ILjava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
-    .locals 3
+.method public f(Lqe/a;)V
+    .locals 4
 
     .line 1
-    if-eqz p3, :cond_0
+    const/4 v0, 0x6
 
     .line 2
-    .line 3
-    invoke-virtual {p3}, Ljava/lang/String;->length()I
+    invoke-static {v0}, Lte/b;->c(I)Z
 
+    .line 3
     .line 4
     .line 5
+    move-result v1
+
     .line 6
-    move-result v0
+    if-eqz v1, :cond_0
 
     .line 7
-    if-nez v0, :cond_0
-
     .line 8
-    .line 9
-    const/4 p3, 0x0
+    sget-object v1, Lte/b;->a:Lte/a;
 
+    .line 9
     .line 10
+    sget-object v2, Lte/b;->b:Ljava/lang/String;
+
+    .line 11
+    .line 12
+    const/4 v3, 0x0
+
+    .line 13
+    invoke-interface {v1, v0, v2, v3, p1}, Lte/a;->g(ILjava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 14
+    .line 15
+    .line 16
     :cond_0
-    const/16 v0, 0x100
-
-    .line 11
-    .line 12
-    const/4 v1, 0x0
-
-    .line 13
-    if-nez p3, :cond_2
-
-    .line 14
-    .line 15
-    if-nez p4, :cond_1
-
-    .line 16
-    .line 17
     return-void
-
-    .line 18
-    :cond_1
-    new-instance p3, Ljava/io/StringWriter;
-
-    .line 19
-    .line 20
-    invoke-direct {p3, v0}, Ljava/io/StringWriter;-><init>(I)V
-
-    .line 21
-    .line 22
-    .line 23
-    new-instance v0, Ljava/io/PrintWriter;
-
-    .line 24
-    .line 25
-    invoke-direct {v0, p3, v1}, Ljava/io/PrintWriter;-><init>(Ljava/io/Writer;Z)V
-
-    .line 26
-    .line 27
-    .line 28
-    invoke-virtual {p4, v0}, Ljava/lang/Throwable;->printStackTrace(Ljava/io/PrintWriter;)V
-
-    .line 29
-    .line 30
-    .line 31
-    invoke-virtual {v0}, Ljava/io/PrintWriter;->flush()V
-
-    .line 32
-    .line 33
-    .line 34
-    invoke-virtual {p3}, Ljava/io/StringWriter;->toString()Ljava/lang/String;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object p3
-
-    .line 38
-    goto :goto_0
-
-    .line 39
-    :cond_2
-    if-eqz p4, :cond_3
-
-    .line 40
-    .line 41
-    const-string v2, "\n"
-
-    .line 42
-    .line 43
-    invoke-static {p3, v2}, LH/b;->p(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object p3
-
-    .line 47
-    new-instance v2, Ljava/io/StringWriter;
-
-    .line 48
-    .line 49
-    invoke-direct {v2, v0}, Ljava/io/StringWriter;-><init>(I)V
-
-    .line 50
-    .line 51
-    .line 52
-    new-instance v0, Ljava/io/PrintWriter;
-
-    .line 53
-    .line 54
-    invoke-direct {v0, v2, v1}, Ljava/io/PrintWriter;-><init>(Ljava/io/Writer;Z)V
-
-    .line 55
-    .line 56
-    .line 57
-    invoke-virtual {p4, v0}, Ljava/lang/Throwable;->printStackTrace(Ljava/io/PrintWriter;)V
-
-    .line 58
-    .line 59
-    .line 60
-    invoke-virtual {v0}, Ljava/io/PrintWriter;->flush()V
-
-    .line 61
-    .line 62
-    .line 63
-    invoke-virtual {v2}, Ljava/io/StringWriter;->toString()Ljava/lang/String;
-
-    .line 64
-    .line 65
-    .line 66
-    move-result-object p4
-
-    .line 67
-    invoke-virtual {p3, p4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 68
-    .line 69
-    .line 70
-    invoke-virtual {p3}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 71
-    .line 72
-    .line 73
-    move-result-object p3
-
-    .line 74
-    :cond_3
-    :goto_0
-    invoke-virtual {p3}, Ljava/lang/String;->length()I
-
-    .line 75
-    .line 76
-    .line 77
-    move-result p4
-
-    .line 78
-    div-int/lit16 p4, p4, 0xfa0
-
-    .line 79
-    .line 80
-    if-lez p4, :cond_5
-
-    .line 81
-    .line 82
-    move v0, v1
-
-    .line 83
-    :goto_1
-    if-ge v1, p4, :cond_4
-
-    .line 84
-    .line 85
-    add-int/lit16 v2, v0, 0xfa0
-
-    .line 86
-    .line 87
-    invoke-virtual {p3, v0, v2}, Ljava/lang/String;->substring(II)Ljava/lang/String;
-
-    .line 88
-    .line 89
-    .line 90
-    move-result-object v0
-
-    .line 91
-    invoke-static {p1, p2, v0}, Lp7/d;->c(ILjava/lang/String;Ljava/lang/String;)V
-
-    .line 92
-    .line 93
-    .line 94
-    add-int/lit8 v1, v1, 0x1
-
-    .line 95
-    .line 96
-    move v0, v2
-
-    .line 97
-    goto :goto_1
-
-    .line 98
-    :cond_4
-    invoke-virtual {p3}, Ljava/lang/String;->length()I
-
-    .line 99
-    .line 100
-    .line 101
-    move-result p4
-
-    .line 102
-    invoke-virtual {p3, v0, p4}, Ljava/lang/String;->substring(II)Ljava/lang/String;
-
-    .line 103
-    .line 104
-    .line 105
-    move-result-object p3
-
-    .line 106
-    invoke-static {p1, p2, p3}, Lp7/d;->c(ILjava/lang/String;Ljava/lang/String;)V
-
-    .line 107
-    .line 108
-    .line 109
-    return-void
-
-    .line 110
-    :cond_5
-    invoke-static {p1, p2, p3}, Lp7/d;->c(ILjava/lang/String;Ljava/lang/String;)V
-
-    .line 111
-    .line 112
-    .line 113
-    return-void
-.end method
-
-.method public n(Landroid/view/View;Lv2/t0;)Lv2/t0;
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lp7/d;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    const-string v0, "view"
-
-    .line 7
-    .line 8
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 9
-    .line 10
-    .line 11
-    invoke-static {p1, p2}, Lba/n;->a(Landroid/view/View;Lv2/t0;)V
-
-    .line 12
-    .line 13
-    .line 14
-    return-object p2
-
-    .line 15
-    :pswitch_0
-    const-string v0, "view"
-
-    .line 16
-    .line 17
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-static {p1, p2}, Lba/n;->a(Landroid/view/View;Lv2/t0;)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-object p2
-
-    .line 24
-    nop
-
-    .line 25
-    :pswitch_data_0
-    .packed-switch 0x2
-        :pswitch_0
-    .end packed-switch
 .end method

@@ -1,6 +1,6 @@
 .class public final Lcom/remote/widget/view/GestureFrameLayout;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field public final a:Lye/p;
+.field public final a:LAe/q;
 
 .field public final b:I
 
@@ -18,15 +18,15 @@
 
 .field public e:I
 
-.field public f:Lde/j;
+.field public f:Lfe/j;
 
-.field public g:LNe/d;
+.field public g:LPe/d;
 
-.field public final h:LQ9/E;
+.field public final h:LS/a;
 
 
 # direct methods
-.method public constructor <init>(LTd/e;)V
+.method public constructor <init>(LVd/e;)V
     .locals 2
 
     .line 1
@@ -38,20 +38,20 @@
     .line 3
     .line 4
     .line 5
-    new-instance v0, LJ9/e;
+    new-instance v0, LL9/e;
 
     .line 6
     .line 7
-    const/16 v1, 0x18
+    const/16 v1, 0x1b
 
     .line 8
     .line 9
-    invoke-direct {v0, v1, p1, p0}, LJ9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p1, p0}, LL9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 10
     .line 11
     .line 12
-    invoke-static {v0}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {v0}, LU3/f;->J(LPe/a;)LAe/q;
 
     .line 13
     .line 14
@@ -59,7 +59,7 @@
     move-result-object v0
 
     .line 16
-    iput-object v0, p0, Lcom/remote/widget/view/GestureFrameLayout;->a:Lye/p;
+    iput-object v0, p0, Lcom/remote/widget/view/GestureFrameLayout;->a:LAe/q;
 
     .line 17
     .line 18
@@ -107,19 +107,19 @@
 
     .line 39
     .line 40
-    new-instance p1, LQ9/E;
+    new-instance p1, LS/a;
 
     .line 41
     .line 42
     const/4 v0, 0x3
 
     .line 43
-    invoke-direct {p1, v0, p0}, LQ9/E;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p1, v0, p0}, LS/a;-><init>(ILjava/lang/Object;)V
 
     .line 44
     .line 45
     .line 46
-    iput-object p1, p0, Lcom/remote/widget/view/GestureFrameLayout;->h:LQ9/E;
+    iput-object p1, p0, Lcom/remote/widget/view/GestureFrameLayout;->h:LS/a;
 
     .line 47
     .line 48
@@ -130,11 +130,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/view/GestureFrameLayout;->a:Lye/p;
+    iget-object v0, p0, Lcom/remote/widget/view/GestureFrameLayout;->a:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -151,28 +151,28 @@
 
 
 # virtual methods
-.method public final getOrientationChangeListener()LNe/d;
+.method public final getOrientationChangeListener()LPe/d;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/d;"
+            "LPe/d;"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/view/GestureFrameLayout;->g:LNe/d;
+    iget-object v0, p0, Lcom/remote/widget/view/GestureFrameLayout;->g:LPe/d;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final getScrollListener()Lde/j;
+.method public final getScrollListener()Lfe/j;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/view/GestureFrameLayout;->f:Lde/j;
+    iget-object v0, p0, Lcom/remote/widget/view/GestureFrameLayout;->f:Lfe/j;
 
     .line 2
     .line 3
@@ -187,7 +187,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -213,7 +213,7 @@
 
     .line 16
     .line 17
-    iget-object v0, p0, Lcom/remote/widget/view/GestureFrameLayout;->g:LNe/d;
+    iget-object v0, p0, Lcom/remote/widget/view/GestureFrameLayout;->g:LPe/d;
 
     .line 18
     .line 19
@@ -229,7 +229,7 @@
     move-result-object p1
 
     .line 25
-    invoke-interface {v0, p1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 26
     .line 27
@@ -246,7 +246,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -279,7 +279,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -330,7 +330,7 @@
 
     .line 26
     .line 27
-    iget-object v0, p0, Lcom/remote/widget/view/GestureFrameLayout;->f:Lde/j;
+    iget-object v0, p0, Lcom/remote/widget/view/GestureFrameLayout;->f:Lfe/j;
 
     .line 28
     .line 29
@@ -353,7 +353,7 @@
     sub-float/2addr p1, v1
 
     .line 38
-    check-cast v0, LI4/d;
+    check-cast v0, Lj8/c;
 
     .line 39
     .line 40
@@ -368,26 +368,26 @@
 
     .line 44
     .line 45
-    iget-object p1, v0, LI4/d;->b:Ljava/lang/Object;
+    iget-object p1, v0, Lj8/c;->b:Ljava/lang/Object;
 
     .line 46
     .line 47
-    check-cast p1, Lde/g;
+    check-cast p1, Lfe/g;
 
     .line 48
     .line 49
-    iget-object v0, p1, Lde/g;->b:Lcom/remote/widget/view/GestureFrameLayout;
+    iget-object v0, p1, Lfe/g;->b:Lcom/remote/widget/view/GestureFrameLayout;
 
     .line 50
     .line 51
-    new-instance v1, LVb/b;
+    new-instance v1, LXb/b;
 
     .line 52
     .line 53
     const/4 v2, 0x7
 
     .line 54
-    invoke-direct {v1, v2, p1}, LVb/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, p1}, LXb/b;-><init>(ILjava/lang/Object;)V
 
     .line 55
     .line 56
@@ -413,29 +413,29 @@
     return p1
 .end method
 
-.method public final setOrientationChangeListener(LNe/d;)V
+.method public final setOrientationChangeListener(LPe/d;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/d;",
+            "LPe/d;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/widget/view/GestureFrameLayout;->g:LNe/d;
+    iput-object p1, p0, Lcom/remote/widget/view/GestureFrameLayout;->g:LPe/d;
 
     .line 2
     .line 3
     return-void
 .end method
 
-.method public final setScrollListener(Lde/j;)V
+.method public final setScrollListener(Lfe/j;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/remote/widget/view/GestureFrameLayout;->f:Lde/j;
+    iput-object p1, p0, Lcom/remote/widget/view/GestureFrameLayout;->f:Lfe/j;
 
     .line 2
     .line 3

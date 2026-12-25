@@ -3,17 +3,17 @@ package androidx.camera.camera2.internal.compat.quirk;
 import D.i0;
 import android.hardware.camera2.CameraCharacteristics;
 import android.util.Range;
-import p303v.j;
+import p302v.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AeFpsRangeLegacyQuirk implements i0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Range f18166a;
+    public final Range f18705a;
 
-    public AeFpsRangeLegacyQuirk(j jVar) {
-        Range[] rangeArr = (Range[]) jVar.a(CameraCharacteristics.CONTROL_AE_AVAILABLE_TARGET_FPS_RANGES);
+    public AeFpsRangeLegacyQuirk(k kVar) {
+        Range[] rangeArr = (Range[]) kVar.a(CameraCharacteristics.CONTROL_AE_AVAILABLE_TARGET_FPS_RANGES);
         Range range = null;
         if (rangeArr != null && rangeArr.length != 0) {
             for (Range range2 : rangeArr) {
@@ -23,6 +23,6 @@ public class AeFpsRangeLegacyQuirk implements i0 {
                 }
             }
         }
-        this.f18166a = range;
+        this.f18705a = range;
     }
 }

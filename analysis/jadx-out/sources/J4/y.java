@@ -5,44 +5,44 @@ import com.meizu.cloud.pushsdk.notification.model.NotifyType;
 import java.util.ArrayList;
 import java.util.Collections;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class y implements E {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final y f7933a = new y();
+    public static final y f8231a = new y();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final p279t8.a f7934b = p279t8.a.A("c", NotifyType.VIBRATE, "i", "o");
+    public static final io.sentry.internal.debugmeta.c f8232b = io.sentry.internal.debugmeta.c.x("c", NotifyType.VIBRATE, "i", "o");
 
     @Override // J4.E
-    public final Object b(K4.c cVar, float f10) {
-        if (cVar.C() == 1) {
-            cVar.c();
+    public final Object a(K4.b bVar, float f10) {
+        if (bVar.L() == 1) {
+            bVar.c();
         }
-        cVar.e();
+        bVar.e();
         ArrayList arrayListC = null;
         ArrayList arrayListC2 = null;
         ArrayList arrayListC3 = null;
-        boolean zV = false;
-        while (cVar.k()) {
-            int iH = cVar.H(f7934b);
-            if (iH == 0) {
-                zV = cVar.v();
-            } else if (iH == 1) {
-                arrayListC = o.c(cVar, f10);
-            } else if (iH == 2) {
-                arrayListC2 = o.c(cVar, f10);
-            } else if (iH != 3) {
-                cVar.L();
-                cVar.O();
+        boolean zY = false;
+        while (bVar.x()) {
+            int iY = bVar.Y(f8232b);
+            if (iY == 0) {
+                zY = bVar.y();
+            } else if (iY == 1) {
+                arrayListC = o.c(bVar, f10);
+            } else if (iY == 2) {
+                arrayListC2 = o.c(bVar, f10);
+            } else if (iY != 3) {
+                bVar.Z();
+                bVar.a0();
             } else {
-                arrayListC3 = o.c(cVar, f10);
+                arrayListC3 = o.c(bVar, f10);
             }
         }
-        cVar.j();
-        if (cVar.C() == 2) {
-            cVar.g();
+        bVar.j();
+        if (bVar.L() == 2) {
+            bVar.g();
         }
         if (arrayListC == null || arrayListC2 == null || arrayListC3 == null) {
             throw new IllegalArgumentException("Shape data was missing information.");
@@ -53,16 +53,16 @@ public final class y implements E {
         int size = arrayListC.size();
         PointF pointF = (PointF) arrayListC.get(0);
         ArrayList arrayList = new ArrayList(size);
-        for (int i10 = 1; i10 < size; i10++) {
-            PointF pointF2 = (PointF) arrayListC.get(i10);
-            int i11 = i10 - 1;
-            arrayList.add(new E4.a(L4.f.a((PointF) arrayListC.get(i11), (PointF) arrayListC3.get(i11)), L4.f.a(pointF2, (PointF) arrayListC2.get(i10)), pointF2));
+        for (int i7 = 1; i7 < size; i7++) {
+            PointF pointF2 = (PointF) arrayListC.get(i7);
+            int i10 = i7 - 1;
+            arrayList.add(new E4.a(L4.f.a((PointF) arrayListC.get(i10), (PointF) arrayListC3.get(i10)), L4.f.a(pointF2, (PointF) arrayListC2.get(i7)), pointF2));
         }
-        if (zV) {
+        if (zY) {
             PointF pointF3 = (PointF) arrayListC.get(0);
-            int i12 = size - 1;
-            arrayList.add(new E4.a(L4.f.a((PointF) arrayListC.get(i12), (PointF) arrayListC3.get(i12)), L4.f.a(pointF3, (PointF) arrayListC2.get(0)), pointF3));
+            int i11 = size - 1;
+            arrayList.add(new E4.a(L4.f.a((PointF) arrayListC.get(i11), (PointF) arrayListC3.get(i11)), L4.f.a(pointF3, (PointF) arrayListC2.get(0)), pointF3));
         }
-        return new G4.k(pointF, zV, arrayList);
+        return new G4.k(pointF, zY, arrayList);
     }
 }

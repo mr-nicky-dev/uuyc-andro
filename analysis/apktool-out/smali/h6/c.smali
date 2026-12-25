@@ -1,6 +1,6 @@
 .class public final Lh6/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -154,7 +154,7 @@
     mul-int/2addr v1, v2
 
     .line 9
-    invoke-static {v1, v0, v2}, LZ/a;->c(IFI)I
+    invoke-static {v1, v0, v2}, LZ/a;->d(IFI)I
 
     .line 10
     .line 11
@@ -162,7 +162,7 @@
     move-result v1
 
     .line 13
-    invoke-static {v1, v0, v2}, LZ/a;->c(IFI)I
+    invoke-static {v1, v0, v2}, LZ/a;->d(IFI)I
 
     .line 14
     .line 15

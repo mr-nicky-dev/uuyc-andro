@@ -1,19 +1,19 @@
-.class public final Lf9/e0;
+.class public final synthetic Lf9/e0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lhf/h;
+.implements LPe/a;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lf9/j0;
+.field public final synthetic b:Lf9/h0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lf9/j0;I)V
+.method public synthetic constructor <init>(Lf9/h0;I)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lf9/e0;->b:Lf9/j0;
+    iput-object p1, p0, Lf9/e0;->b:Lf9/h0;
 
     .line 4
     .line 5
@@ -35,309 +35,211 @@
 
 
 # virtual methods
-.method public final b(Ljava/lang/Object;LCe/d;)Ljava/lang/Object;
-    .locals 4
+.method public final invoke()Ljava/lang/Object;
+    .locals 7
 
     .line 1
-    iget p2, p0, Lf9/e0;->a:I
+    iget v0, p0, Lf9/e0;->a:I
 
     .line 2
     .line 3
-    packed-switch p2, :pswitch_data_0
+    const-string v1, "cloud_disk"
 
     .line 4
     .line 5
-    .line 6
-    check-cast p1, LS8/F;
+    const-string v2, "pay_clouddisk_device_detail"
 
+    .line 6
     .line 7
+    const/4 v3, 0x0
+
     .line 8
-    iget-object p2, p1, LS8/F;->a:Ljava/lang/String;
+    sget-object v4, LAe/C;->a:LAe/C;
 
     .line 9
     .line 10
-    if-eqz p2, :cond_1
+    iget-object v5, p0, Lf9/e0;->b:Lf9/h0;
 
     .line 11
     .line 12
-    invoke-virtual {p2}, Ljava/lang/String;->length()I
+    packed-switch v0, :pswitch_data_0
 
     .line 13
     .line 14
     .line 15
-    move-result p2
+    iget-object v0, v5, Lf9/h0;->g:Ljava/lang/Object;
 
     .line 16
-    if-nez p2, :cond_0
-
     .line 17
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
+
     .line 18
-    goto :goto_0
-
     .line 19
-    :cond_0
-    iget-object p2, p0, Lf9/e0;->b:Lf9/j0;
-
     .line 20
+    move-result-object v0
+
     .line 21
-    iget-wide v0, p2, Lf9/j0;->f:J
+    check-cast v0, LHd/a;
 
     .line 22
     .line 23
-    const-wide/16 v2, 0x1
+    sget-object v6, Lca/c;->a:LAe/q;
 
     .line 24
     .line 25
-    add-long/2addr v0, v2
+    iget-object v5, v5, Lf9/h0;->k:Ljava/lang/String;
 
     .line 26
-    iput-wide v0, p2, Lf9/j0;->f:J
-
     .line 27
-    .line 28
-    iget-object p2, p2, Lf9/j0;->i:Lhf/Z;
+    invoke-virtual {v0, v2, v1, v3, v5}, LHd/a;->n(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
+    .line 28
     .line 29
     .line 30
-    new-instance v2, Lf9/c0;
+    return-object v4
 
     .line 31
+    :pswitch_0
+    iget-object v0, v5, Lf9/h0;->g:Ljava/lang/Object;
+
     .line 32
-    iget-object p1, p1, LS8/F;->a:Ljava/lang/String;
-
     .line 33
-    .line 34
-    invoke-direct {v2, v0, v1, p1}, Lf9/c0;-><init>(JLjava/lang/String;)V
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
+    .line 34
     .line 35
     .line 36
+    move-result-object v0
+
     .line 37
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    check-cast v0, LHd/a;
 
     .line 38
     .line 39
-    .line 40
-    const/4 p1, 0x0
+    sget-object v6, Lca/c;->a:LAe/q;
 
+    .line 40
     .line 41
-    invoke-virtual {p2, p1, v2}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
+    iget-object v5, v5, Lf9/h0;->k:Ljava/lang/String;
 
     .line 42
     .line 43
-    .line 44
-    :cond_1
-    :goto_0
-    sget-object p1, Lye/A;->a:Lye/A;
+    invoke-virtual {v0, v2, v1, v3, v5}, LHd/a;->n(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
+    .line 44
     .line 45
     .line 46
-    return-object p1
+    return-object v4
 
     .line 47
-    :pswitch_0
-    check-cast p1, LS8/i;
+    :pswitch_1
+    iget-object v0, v5, Lf9/h0;->h:Ljava/lang/Object;
 
     .line 48
     .line 49
-    iget-object p2, p0, Lf9/e0;->b:Lf9/j0;
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 50
     .line 51
-    iget-object v0, p2, Lf9/j0;->e:Ljava/util/HashSet;
-
     .line 52
+    move-result-object v0
+
     .line 53
-    iget-boolean v1, p1, LS8/i;->b:Z
+    check-cast v0, LK8/a;
 
     .line 54
     .line 55
-    iget-object p1, p1, LS8/i;->a:Ljava/lang/String;
+    invoke-static {v0}, LK8/a;->h(LK8/a;)V
 
     .line 56
     .line 57
-    if-eqz v1, :cond_2
-
     .line 58
+    return-object v4
+
     .line 59
-    invoke-virtual {v0, p1}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
+    :pswitch_2
+    iget-object v0, v5, Lf9/h0;->h:Ljava/lang/Object;
 
     .line 60
     .line 61
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
+
     .line 62
-    move-result p1
-
     .line 63
-    goto :goto_1
-
     .line 64
-    :cond_2
-    invoke-virtual {v0, p1}, Ljava/util/HashSet;->remove(Ljava/lang/Object;)Z
+    move-result-object v0
 
     .line 65
+    check-cast v0, LK8/a;
+
     .line 66
     .line 67
-    move-result p1
+    invoke-static {v0}, LK8/a;->h(LK8/a;)V
 
     .line 68
-    :goto_1
-    if-eqz p1, :cond_8
-
     .line 69
     .line 70
-    iget-object p1, p2, Lf9/j0;->d:Ljava/util/LinkedHashMap;
+    return-object v4
 
     .line 71
-    .line 72
-    invoke-virtual {p1}, Ljava/util/LinkedHashMap;->entrySet()Ljava/util/Set;
+    :pswitch_3
+    iget-object v0, v5, Lf9/h0;->f:Ljava/lang/Object;
 
+    .line 72
     .line 73
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
+
     .line 74
     .line 75
-    move-result-object p1
-
     .line 76
-    const-string v1, "<get-entries>(...)"
+    move-result-object v0
 
     .line 77
-    .line 78
-    invoke-static {p1, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    check-cast v0, Lta/c;
 
+    .line 78
     .line 79
+    invoke-virtual {v0}, Lta/c;->i()Lxa/a;
+
     .line 80
     .line 81
-    check-cast p1, Ljava/lang/Iterable;
-
     .line 82
+    move-result-object v0
+
     .line 83
-    invoke-static {p1}, Lze/l;->w0(Ljava/lang/Iterable;)Ljava/lang/Object;
+    return-object v0
 
     .line 84
+    :pswitch_4
+    iget-object v0, v5, Lf9/h0;->e:Ljava/lang/Object;
+
     .line 85
     .line 86
-    move-result-object p1
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 87
-    check-cast p1, Ljava/util/Map$Entry;
-
     .line 88
     .line 89
-    if-eqz p1, :cond_3
+    move-result-object v0
 
     .line 90
-    .line 91
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    check-cast v0, Lka/l;
 
+    .line 91
     .line 92
+    iget-object v0, v0, Lka/l;->c:Loa/c;
+
     .line 93
     .line 94
-    move-result-object p1
+    return-object v0
 
     .line 95
-    check-cast p1, Ljava/lang/String;
-
-    .line 96
-    .line 97
-    if-nez p1, :cond_7
-
-    .line 98
-    .line 99
-    :cond_3
-    const-string p1, "scroll_roller"
-
-    .line 100
-    .line 101
-    invoke-virtual {v0, p1}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
-
-    .line 102
-    .line 103
-    .line 104
-    move-result p1
-
-    .line 105
-    if-eqz p1, :cond_4
-
-    .line 106
-    .line 107
-    const-string p1, "\u6eda\u52a8"
-
-    .line 108
-    .line 109
-    goto :goto_2
-
-    .line 110
-    :cond_4
-    const-string p1, "selected_move"
-
-    .line 111
-    .line 112
-    invoke-virtual {v0, p1}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
-
-    .line 113
-    .line 114
-    .line 115
-    move-result p1
-
-    .line 116
-    if-eqz p1, :cond_5
-
-    .line 117
-    .line 118
-    const-string p1, "\u62d6\u52a8"
-
-    .line 119
-    .line 120
-    goto :goto_2
-
-    .line 121
-    :cond_5
-    const-string p1, "right_mouse"
-
-    .line 122
-    .line 123
-    invoke-virtual {v0, p1}, Ljava/util/HashSet;->contains(Ljava/lang/Object;)Z
-
-    .line 124
-    .line 125
-    .line 126
-    move-result p1
-
-    .line 127
-    if-eqz p1, :cond_6
-
-    .line 128
-    .line 129
-    const-string p1, "\u53f3\u952e\u64cd\u4f5c\u6a21\u5f0f"
-
-    .line 130
-    .line 131
-    goto :goto_2
-
-    .line 132
-    :cond_6
-    const/4 p1, 0x0
-
-    .line 133
-    :cond_7
-    :goto_2
-    iget-object p2, p2, Lf9/j0;->g:Lhf/Z;
-
-    .line 134
-    .line 135
-    invoke-virtual {p2, p1}, Lhf/Z;->l(Ljava/lang/Object;)V
-
-    .line 136
-    .line 137
-    .line 138
-    :cond_8
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 139
-    .line 140
-    return-object p1
-
-    .line 141
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

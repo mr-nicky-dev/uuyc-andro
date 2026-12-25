@@ -5,7 +5,7 @@ import android.util.AttributeSet;
 import android.view.View;
 import android.widget.LinearLayout;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 class GuidedStepRootLayout extends LinearLayout {
     public GuidedStepRootLayout(Context context, AttributeSet attributeSet) {
@@ -13,9 +13,9 @@ class GuidedStepRootLayout extends LinearLayout {
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
-    public final View focusSearch(View view, int i10) {
-        View viewFocusSearch = super.focusSearch(view, i10);
-        if ((i10 != 17 && i10 != 66) || Z4.b.t(this, viewFocusSearch)) {
+    public final View focusSearch(View view, int i7) {
+        View viewFocusSearch = super.focusSearch(view, i7);
+        if ((i7 != 17 && i7 != 66) || p179m5.a.p(this, viewFocusSearch)) {
             return viewFocusSearch;
         }
         getLayoutDirection();

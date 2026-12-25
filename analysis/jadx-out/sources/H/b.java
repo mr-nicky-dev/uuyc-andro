@@ -1,6 +1,6 @@
 package H;
 
-import Qa.U0;
+import Sa.Q0;
 import android.content.res.TypedArray;
 import android.media.MediaDrm;
 import android.media.MediaMetadataRetriever;
@@ -8,13 +8,13 @@ import com.tencent.mars.xlog.Log;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.ForkJoinPool;
 import java.util.concurrent.TimeUnit;
-import p094g4.q;
+import p095g4.q;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract /* synthetic */ class b {
-    public static /* synthetic */ String A(int i10) {
-        switch (i10) {
+    public static /* synthetic */ String A(int i7) {
+        switch (i7) {
             case 1:
                 return "NOT_REQUIRED";
             case 2:
@@ -32,8 +32,8 @@ public abstract /* synthetic */ class b {
         }
     }
 
-    public static /* synthetic */ String B(int i10) {
-        switch (i10) {
+    public static /* synthetic */ String B(int i7) {
+        switch (i7) {
             case 1:
                 return "ENQUEUED";
             case 2:
@@ -51,34 +51,34 @@ public abstract /* synthetic */ class b {
         }
     }
 
-    public static final boolean a(int i10) {
-        return i10 == 3 || i10 == 4 || i10 == 6;
+    public static final boolean a(int i7) {
+        return i7 == 3 || i7 == 4 || i7 == 6;
     }
 
-    public static K4.a b(String str) {
-        p190n1.a.c(str);
-        return new K4.a();
+    public static Ae.g b(String str) {
+        p192n1.a.c(str);
+        return new Ae.g();
     }
 
-    public static String c(int i10, int i11, String str, String str2) {
-        return str + i10 + str2 + i11;
+    public static String c(int i7, int i10, String str, String str2) {
+        return str + i7 + str2 + i10;
     }
 
-    public static String d(int i10, int i11, String str, String str2, String str3) {
-        Oe.k.d(str, str2);
-        return str3.substring(i10 + i11);
+    public static String d(int i7, int i10, String str, String str2, String str3) {
+        Qe.k.d(str, str2);
+        return str3.substring(i7 + i10);
     }
 
-    public static String e(int i10, String str) {
-        return i10 + str;
+    public static String e(int i7, String str) {
+        return i7 + str;
     }
 
     public static String f(long j, String str) {
         return str + j;
     }
 
-    public static String g(String str, long j, String str2, U0 u10) {
-        return str + j + str2 + u10;
+    public static String g(String str, long j, String str2, Q0 q2) {
+        return str + j + str2 + q2;
     }
 
     public static String h(String str, String str2, String str3) {
@@ -94,7 +94,7 @@ public abstract /* synthetic */ class b {
     public static String j(StringBuilder sb2, String str, String str2) {
         sb2.append(str);
         String string = sb2.toString();
-        Oe.k.e(string, str2);
+        Qe.k.e(string, str2);
         return string;
     }
 
@@ -104,16 +104,16 @@ public abstract /* synthetic */ class b {
         return sb2.toString();
     }
 
-    public static StringBuilder l(int i10, String str, String str2) {
+    public static StringBuilder l(int i7, String str, String str2) {
         StringBuilder sb2 = new StringBuilder(str);
-        sb2.append(i10);
+        sb2.append(i7);
         sb2.append(str2);
         return sb2;
     }
 
-    public static StringBuilder m(int i10, String str, String str2, String str3, String str4) {
+    public static StringBuilder m(int i7, String str, String str2, String str3, String str4) {
         StringBuilder sb2 = new StringBuilder(str);
-        sb2.append(i10);
+        sb2.append(i7);
         sb2.append(str2);
         sb2.append(str3);
         sb2.append(str4);
@@ -149,21 +149,21 @@ public abstract /* synthetic */ class b {
         return sb2;
     }
 
-    public static /* synthetic */ void r(int i10) {
-        if (i10 != 0) {
+    public static /* synthetic */ void r(int i7) {
+        if (i7 != 0) {
             return;
         }
         NullPointerException nullPointerException = new NullPointerException();
-        Oe.k.j(nullPointerException, Oe.k.class.getName());
+        Qe.k.j(nullPointerException, Qe.k.class.getName());
         throw nullPointerException;
     }
 
-    public static /* synthetic */ void s(int i10, String str) {
-        if (i10 != 0) {
+    public static /* synthetic */ void s(int i7, String str) {
+        if (i7 != 0) {
             return;
         }
-        NullPointerException nullPointerException = new NullPointerException(Oe.k.h(str));
-        Oe.k.j(nullPointerException, Oe.k.class.getName());
+        NullPointerException nullPointerException = new NullPointerException(Qe.k.h(str));
+        Qe.k.j(nullPointerException, Qe.k.class.getName());
         throw nullPointerException;
     }
 
@@ -256,10 +256,10 @@ public abstract /* synthetic */ class b {
         Log.w(str + str2 + str3, str4);
     }
 
-    public static void w(StringBuilder sb2, int i10, String str, int i11, String str2) {
-        sb2.append(i10);
+    public static void w(StringBuilder sb2, int i7, String str, int i10, String str2) {
+        sb2.append(i7);
         sb2.append(str);
-        sb2.append(i11);
+        sb2.append(i10);
         sb2.append(str2);
     }
 
@@ -276,8 +276,8 @@ public abstract /* synthetic */ class b {
         sb2.append(str2);
     }
 
-    public static /* synthetic */ String z(int i10) {
-        switch (i10) {
+    public static /* synthetic */ String z(int i7) {
+        switch (i7) {
             case 1:
                 return "BEGIN_ARRAY";
             case 2:

@@ -1,16 +1,16 @@
 package R0;
 
-import Oe.k;
+import Qe.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Integer f12391a;
+    public final Integer f12418a;
 
-    public a(p179m5.e eVar, Integer num) {
-        this.f12391a = num;
+    public a(Se.b bVar, Integer num) {
+        this.f12418a = num;
     }
 
     public final boolean equals(Object obj) {
@@ -18,7 +18,7 @@ public final class a {
             return true;
         }
         if (obj instanceof a) {
-            return k.a(null, null) && k.a(this.f12391a, ((a) obj).f12391a);
+            return k.a(null, null) && k.a(this.f12418a, ((a) obj).f12418a);
         }
         return false;
     }
@@ -28,6 +28,6 @@ public final class a {
     }
 
     public final String toString() {
-        return "ComposeStackTraceFrame(sourceInfo=" + ((Object) null) + ", groupOffset=" + this.f12391a + ')';
+        return "ComposeStackTraceFrame(sourceInfo=" + ((Object) null) + ", groupOffset=" + this.f12418a + ')';
     }
 }

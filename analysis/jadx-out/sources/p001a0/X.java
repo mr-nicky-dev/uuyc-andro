@@ -1,372 +1,373 @@
 package p001a0;
 
 import A0.AbstractC0055b;
-import Aa.B;
-import B9.C0186j1;
-import Bf.s;
-import D5.a;
-import F0.C0427b;
-import F0.C0449m;
-import F0.C0457q;
-import F0.InterfaceC0428b0;
-import F0.InterfaceC0446k0;
-import F0.S0;
+import Ae.C;
+import Ae.l;
+import Ae.q;
+import C9.C0201d1;
+import Ca.t;
+import Df.s;
+import F0.C0465b;
+import F0.C0487m;
+import F0.C0495q;
+import F0.InterfaceC0466b0;
+import F0.InterfaceC0484k0;
+import F0.R0;
 import F0.W;
 import N0.e;
-import Ne.d;
-import Ne.h;
-import Oe.k;
-import Oe.v;
-import S0.c;
+import Pe.d;
+import Pe.h;
+import Qc.b;
+import Qe.k;
+import Qe.v;
+import Qe.w;
 import S0.m;
 import S0.p;
-import Xb.c0;
-import Xe.w;
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
+import Zb.b0;
+import androidx.compose.foundation.layout.a;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
-import p068e9.AbstractC1733j2;
-import p068e9.C1695e;
-import p068e9.C1699e3;
-import p068e9.C1706f3;
-import p068e9.C1712g2;
-import p068e9.C1719h2;
-import p068e9.C1720h3;
-import p068e9.C1726i2;
-import p115hf.Z;
-import p117i0.AbstractC2003m;
-import p161l0.g;
-import p179m5.b;
+import p085f9.AbstractC1788j2;
+import p085f9.C1750e;
+import p085f9.C1754e3;
+import p085f9.C1761f3;
+import p085f9.C1767g2;
+import p085f9.C1774h2;
+import p085f9.C1775h3;
+import p085f9.C1781i2;
+import p120i0.AbstractC2006m;
+import p143je.c;
+import p158kf.Z;
+import p160l0.g;
 import p204o1.P;
-import p236q1.A;
-import p236q1.C2286h;
-import p236q1.C2287i;
-import p236q1.InterfaceC2288j;
-import p297ua.C2619p;
-import p297ua.b0;
-import p368za.C;
-import p370ze.l;
+import p234q1.A;
+import p234q1.C2295h;
+import p234q1.C2296i;
+import p234q1.InterfaceC2297j;
+import p324wa.C2667p;
+import p324wa.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class X implements d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f16727a = 1;
+    public final /* synthetic */ int f17227a = 1;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ float f16728b;
+    public final /* synthetic */ float f17228b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ Object f16729c;
+    public final /* synthetic */ Object f17229c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ Object f16730d;
+    public final /* synthetic */ Object f17230d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ Object f16731e;
+    public final /* synthetic */ Object f17231e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final /* synthetic */ Object f16732f;
+    public final /* synthetic */ Object f17232f;
 
-    public /* synthetic */ X(float f10, InterfaceC0428b0 interfaceC0428b0, S0 s1, C1720h3 c1720h3, Map map) {
-        this.f16729c = interfaceC0428b0;
-        this.f16730d = map;
-        this.f16728b = f10;
-        this.f16731e = c1720h3;
-        this.f16732f = s1;
+    public /* synthetic */ X(float f10, InterfaceC0466b0 interfaceC0466b0, R0 r4, C1775h3 c1775h3, Map map) {
+        this.f17229c = interfaceC0466b0;
+        this.f17230d = map;
+        this.f17228b = f10;
+        this.f17231e = c1775h3;
+        this.f17232f = r4;
     }
 
-    @Override // Ne.d
-    public final Object e(Object obj) {
-        switch (this.f16727a) {
+    @Override // Pe.d
+    public final Object f(Object obj) {
+        switch (this.f17227a) {
             case 0:
-                v vVar = (v) this.f16729c;
-                InterfaceC1023e interfaceC1023e = (InterfaceC1023e) this.f16730d;
-                C1028j c1028j = (C1028j) this.f16731e;
-                d dVar = (d) this.f16732f;
+                v vVar = (v) this.f17229c;
+                InterfaceC1040e interfaceC1040e = (InterfaceC1040e) this.f17230d;
+                C1045j c1045j = (C1045j) this.f17231e;
+                d dVar = (d) this.f17232f;
                 long jLongValue = ((Long) obj).longValue();
-                Object obj2 = vVar.f11156a;
+                Object obj2 = vVar.f12326a;
                 k.b(obj2);
-                AbstractC1021c.k((C1026h) obj2, jLongValue, this.f16728b, interfaceC1023e, c1028j, dVar);
+                AbstractC1038c.k((C1043h) obj2, jLongValue, this.f17228b, interfaceC1040e, c1045j, dVar);
                 break;
             default:
-                final InterfaceC0428b0 interfaceC0428b0 = (InterfaceC0428b0) this.f16729c;
-                final Map map = (Map) this.f16730d;
-                final C1720h3 c1720h3 = (C1720h3) this.f16731e;
-                final S0 s1 = (S0) this.f16732f;
+                final InterfaceC0466b0 interfaceC0466b0 = (InterfaceC0466b0) this.f17229c;
+                final Map map = (Map) this.f17230d;
+                final C1775h3 c1775h3 = (C1775h3) this.f17231e;
+                final R0 r4 = (R0) this.f17232f;
                 g gVar = (g) obj;
                 k.e(gVar, "$this$LazyVerticalGrid");
-                List list = (List) interfaceC0428b0.getValue();
-                final float f10 = this.f16728b;
-                g.h(gVar, list.size(), new B(5, list), new w(list, 2, (byte) 0), new e(1208635741, new C0186j1(11, new e(-253379712, new h() { // from class: s9.F1
-                    @Override // Ne.h
+                List list = (List) interfaceC0466b0.getValue();
+                final float f10 = this.f17228b;
+                g.h(gVar, list.size(), new t(5, list), new Ze.v(list, 2, (byte) 0), new e(1208635741, new C0201d1(11, new e(-253379712, new h() { // from class: t9.D1
+                    @Override // Pe.h
                     public final Object h(Object obj3, Object obj4, Object obj5, Object obj6) {
-                        int i10;
+                        int i7;
                         Integer num = (Integer) obj3;
                         int iIntValue = num.intValue();
-                        final AbstractC1733j2 abstractC1733j2 = (AbstractC1733j2) obj4;
-                        C0457q c0457q = (C0457q) obj5;
+                        final AbstractC1788j2 abstractC1788j2 = (AbstractC1788j2) obj4;
+                        C0495q c0495q = (C0495q) obj5;
                         int iIntValue2 = ((Integer) obj6).intValue();
-                        k.e(abstractC1733j2, "item");
+                        k.e(abstractC1788j2, "item");
                         if ((iIntValue2 & 6) == 0) {
-                            i10 = (c0457q.d(iIntValue) ? 4 : 2) | iIntValue2;
+                            i7 = (c0495q.d(iIntValue) ? 4 : 2) | iIntValue2;
                         } else {
-                            i10 = iIntValue2;
+                            i7 = iIntValue2;
                         }
                         if ((iIntValue2 & 48) == 0) {
-                            i10 |= c0457q.f(abstractC1733j2) ? 32 : 16;
+                            i7 |= c0495q.f(abstractC1788j2) ? 32 : 16;
                         }
-                        if (c0457q.P(i10 & 1, (i10 & 147) != 146)) {
-                            InterfaceC0428b0 interfaceC0428b1 = interfaceC0428b0;
-                            boolean z = iIntValue == a.F((List) interfaceC0428b1.getValue());
-                            boolean z2 = abstractC1733j2 instanceof C1726i2;
-                            m mVar = m.f12599b;
+                        if (c0495q.P(i7 & 1, (i7 & 147) != 146)) {
+                            InterfaceC0466b0 interfaceC0466b1 = interfaceC0466b0;
+                            boolean z = iIntValue == c.y((List) interfaceC0466b1.getValue());
+                            boolean z2 = abstractC1788j2 instanceof C1781i2;
+                            m mVar = m.f12646b;
                             float f11 = f10;
-                            final C1720h3 c1720h4 = c1720h3;
-                            W w4 = C0449m.f5495a;
+                            final C1775h3 c1775h4 = c1775h3;
+                            W w4 = C0487m.f6177a;
                             if (z2) {
-                                c0457q.Y(2117718714);
+                                c0495q.Y(2117718714);
                                 Object obj7 = map.get(num);
                                 k.b(obj7);
-                                p357ye.k kVar = (p357ye.k) obj7;
-                                p pVarP = androidx.compose.foundation.layout.a.p(androidx.compose.foundation.layout.a.k(mVar, ((Number) kVar.f48732a).intValue() == 0 ? androidx.compose.foundation.layout.a.b(f11, 0.0f, 6, 0.0f, 10) : androidx.compose.foundation.layout.a.b(6, 0.0f, f11, 0.0f, 10)), 0.0f, ((Number) kVar.f48733b).intValue() == 0 ? 16 : 12, 0.0f, 0.0f, 13);
-                                P pD = AbstractC2003m.d(c.f12575a, false);
-                                int iHashCode = Long.hashCode(c0457q.f5537T);
-                                InterfaceC0446k0 interfaceC0446k0L = c0457q.l();
-                                p pVarC = S0.a.c(c0457q, pVarP);
-                                InterfaceC2288j.f43396K0.getClass();
-                                A a10 = C2287i.f43391b;
-                                c0457q.b0();
-                                if (c0457q.S) {
-                                    c0457q.k(a10);
+                                l lVar = (l) obj7;
+                                p pVarP = a.p(a.k(mVar, ((Number) lVar.f1686a).intValue() == 0 ? a.b(f11, 0.0f, 6, 0.0f, 10) : a.b(6, 0.0f, f11, 0.0f, 10)), 0.0f, ((Number) lVar.f1687b).intValue() == 0 ? 16 : 12, 0.0f, 0.0f, 13);
+                                P pD = AbstractC2006m.d(S0.c.f12622a, false);
+                                int iHashCode = Long.hashCode(c0495q.f6220T);
+                                InterfaceC0484k0 interfaceC0484k0L = c0495q.l();
+                                p pVarC = S0.a.c(c0495q, pVarP);
+                                InterfaceC2297j.f43869K0.getClass();
+                                A a10 = C2296i.f43864b;
+                                c0495q.b0();
+                                if (c0495q.f6219S) {
+                                    c0495q.k(a10);
                                 } else {
-                                    c0457q.l0();
+                                    c0495q.l0();
                                 }
-                                C0427b.r(c0457q, C2287i.f43394e, pD);
-                                C0427b.r(c0457q, C2287i.f43393d, interfaceC0446k0L);
-                                C2286h c2286h = C2287i.f43395f;
-                                if (c0457q.S || !k.a(c0457q.M(), Integer.valueOf(iHashCode))) {
-                                    AbstractC0978a.r(iHashCode, c0457q, iHashCode, c2286h);
+                                C0465b.r(c0495q, C2296i.f43867e, pD);
+                                C0465b.r(c0495q, C2296i.f43866d, interfaceC0484k0L);
+                                C2295h c2295h = C2296i.f43868f;
+                                if (c0495q.f6219S || !k.a(c0495q.M(), Integer.valueOf(iHashCode))) {
+                                    AbstractC0945a.r(iHashCode, c0495q, iHashCode, c2295h);
                                 }
-                                C0427b.r(c0457q, C2287i.f43392c, pVarC);
-                                C1726i2 c1726i2 = (C1726i2) abstractC1733j2;
-                                boolean zContains = ((Set) s1.getValue()).contains(Integer.valueOf(c1726i2.f34318a));
-                                boolean zH = c0457q.h(c1720h4) | ((i10 & 112) == 32);
-                                Object objM = c0457q.M();
+                                C0465b.r(c0495q, C2296i.f43865c, pVarC);
+                                C1781i2 c1781i2 = (C1781i2) abstractC1788j2;
+                                boolean zContains = ((Set) r4.getValue()).contains(Integer.valueOf(c1781i2.f35742a));
+                                boolean zH = c0495q.h(c1775h4) | ((i7 & 112) == 32);
+                                Object objM = c0495q.M();
                                 if (zH || objM == w4) {
-                                    final int i11 = 0;
-                                    objM = new Ne.a() { // from class: s9.D1
-                                        /* JADX WARN: Type inference failed for: r2v13, types: [java.lang.Object, ye.h] */
-                                        @Override // Ne.a
+                                    final int i10 = 0;
+                                    objM = new Pe.a() { // from class: t9.B1
+                                        /* JADX WARN: Type inference failed for: r2v13, types: [Ae.i, java.lang.Object] */
+                                        @Override // Pe.a
                                         public final Object invoke() {
-                                            b0 b0Var;
+                                            c0 c0Var;
                                             Object next;
                                             String str;
                                             String string;
-                                            int i12 = i11;
-                                            p357ye.A a11 = p357ye.A.f48718a;
-                                            AbstractC1733j2 abstractC1733j3 = abstractC1733j2;
-                                            C1720h3 c1720h5 = c1720h4;
-                                            switch (i12) {
+                                            int i11 = i10;
+                                            C c10 = C.f1672a;
+                                            AbstractC1788j2 abstractC1788j3 = abstractC1788j2;
+                                            C1775h3 c1775h5 = c1775h4;
+                                            switch (i11) {
                                                 case 0:
-                                                    C1726i2 c1726i3 = (C1726i2) abstractC1733j3;
-                                                    String str2 = c1726i3.f34319b;
-                                                    int i13 = c1726i3.f34318a;
+                                                    C1781i2 c1781i3 = (C1781i2) abstractC1788j3;
+                                                    String str2 = c1781i3.f35743b;
+                                                    int i12 = c1781i3.f35742a;
                                                     k.e(str2, "name");
-                                                    List list2 = (List) ((C) ((p311va.a) c1720h5.f34287l.getValue())).f49008d.getValue();
-                                                    Ce.d dVar2 = null;
+                                                    List list2 = (List) ((Ba.C) ((p341xa.a) c1775h5.f35718l.getValue())).f2454d.getValue();
+                                                    Ee.e eVar = null;
                                                     if (list2 != null) {
                                                         Iterator it = list2.iterator();
                                                         while (true) {
                                                             if (it.hasNext()) {
                                                                 next = it.next();
-                                                                C2619p c2619p = ((b0) next).f47098m;
-                                                                if (c2619p == null || c2619p.f47143b != i13) {
+                                                                C2667p c2667p = ((c0) next).f48142m;
+                                                                if (c2667p == null || c2667p.f48184b != i12) {
                                                                 }
                                                             } else {
                                                                 next = null;
                                                             }
                                                         }
-                                                        b0Var = (b0) next;
+                                                        c0Var = (c0) next;
                                                     } else {
-                                                        b0Var = null;
+                                                        c0Var = null;
                                                     }
-                                                    if (b0Var == null) {
-                                                        b.L(c1720h5.f16613c, new C1706f3(c1720h5, i13, dVar2, 0));
+                                                    if (c0Var == null) {
+                                                        p221p4.g.y(c1775h5.f21129c, new C1761f3(c1775h5, i12, eVar, 0));
                                                     } else {
-                                                        Z z10 = c1720h5.f34290o;
-                                                        C1695e c1695e = new C1695e(i13, b0Var.f47088a, str2);
+                                                        Z z10 = c1775h5.f35721o;
+                                                        C1750e c1750e = new C1750e(i12, c0Var.f48132a, str2);
                                                         z10.getClass();
-                                                        z10.m(null, c1695e);
+                                                        z10.m(null, c1750e);
                                                     }
                                                     break;
                                                 default:
-                                                    C1712g2 c1712g2 = (C1712g2) abstractC1733j3;
-                                                    String str3 = c1712g2.f34262a;
-                                                    String str4 = c1712g2.f34264c;
-                                                    String str5 = c1712g2.f34263b;
+                                                    C1767g2 c1767g2 = (C1767g2) abstractC1788j3;
+                                                    String str3 = c1767g2.f35677a;
+                                                    String str4 = c1767g2.f35679c;
+                                                    String str5 = c1767g2.f35678b;
                                                     k.e(str3, "gameId");
                                                     k.e(str5, "name");
-                                                    new Oc.b(str5, 1).a();
-                                                    K8.b bVar = (K8.b) c1720h5.f34285h.getValue();
-                                                    Xb.b0 b0Var2 = Xb.b0.GamePcSpec;
-                                                    s sVar = da.h.f32575a;
-                                                    Xb.P p10 = new Xb.P(str3, str4, str5, str4);
+                                                    new b(str5, 1).a();
+                                                    K8.a aVar = (K8.a) c1775h5.f35716h.getValue();
+                                                    b0 b0Var = b0.GamePcSpec;
+                                                    s sVar = fa.h.f36221a;
+                                                    Zb.P p10 = new Zb.P(str3, str4, str5, str4);
                                                     try {
-                                                        s sVar2 = da.h.f32575a;
+                                                        s sVar2 = fa.h.f36221a;
                                                         sVar2.getClass();
-                                                        string = sVar2.d(Xb.P.Companion.serializer(), p10);
+                                                        string = sVar2.d(Zb.P.Companion.serializer(), p10);
                                                     } catch (IllegalArgumentException unused) {
-                                                        string = p179m5.a.d0(p10).toString();
+                                                        string = og.c.T(p10).toString();
                                                     } catch (Exception e5) {
-                                                        String strB = Oe.w.a(Xb.P.class).b();
+                                                        String strB = w.a(Zb.P.class).b();
                                                         if (strB == null) {
                                                             strB = "";
                                                         }
-                                                        p257rb.a.c("JsonIO", strB, e5);
-                                                        p357ye.p pVar = p010aa.b.f17322a;
+                                                        p284tb.a.c("JsonIO", strB, e5);
+                                                        q qVar = p042ca.c.f21783a;
                                                         str = "";
                                                     }
                                                     str = string;
-                                                    K8.b.j(bVar, b0Var2, str, c0.f15769a, c0.f15771c, 16);
+                                                    K8.a.j(aVar, b0Var, str, Zb.c0.f17056a, Zb.c0.f17058c, 16);
                                                     break;
                                             }
-                                            return a11;
+                                            return c10;
                                         }
                                     };
-                                    c0457q.i0(objM);
+                                    c0495q.i0(objM);
                                 }
-                                F0.u1(c1726i2, zContains, (Ne.a) objM, c0457q, (i10 >> 3) & 14);
-                                c0457q.p(true);
-                                c0457q.p(false);
-                            } else if (abstractC1733j2 instanceof C1719h2) {
-                                c0457q.Y(2118903751);
-                                C1719h2 c1719h2 = (C1719h2) abstractC1733j2;
-                                p pVarP2 = androidx.compose.foundation.layout.a.p(mVar, 0.0f, 32, 0.0f, 2, 5);
-                                boolean zH2 = c0457q.h(c1720h4);
-                                Object objM2 = c0457q.M();
+                                B0.u1(c1781i2, zContains, (Pe.a) objM, c0495q, (i7 >> 3) & 14);
+                                c0495q.p(true);
+                                c0495q.p(false);
+                            } else if (abstractC1788j2 instanceof C1774h2) {
+                                c0495q.Y(2118903751);
+                                C1774h2 c1774h2 = (C1774h2) abstractC1788j2;
+                                p pVarP2 = a.p(mVar, 0.0f, 32, 0.0f, 2, 5);
+                                boolean zH2 = c0495q.h(c1775h4);
+                                Object objM2 = c0495q.M();
                                 if (zH2 || objM2 == w4) {
-                                    objM2 = new C1699e3(c1720h4, 3);
-                                    c0457q.i0(objM2);
+                                    objM2 = new C1754e3(c1775h4, 3);
+                                    c0495q.i0(objM2);
                                 }
-                                F0.B0(c1719h2, (Ne.a) objM2, pVarP2, f11, c0457q, ((i10 >> 3) & 14) | 384);
-                                c0457q.p(false);
+                                B0.B0(c1774h2, (Pe.a) objM2, pVarP2, f11, c0495q, ((i7 >> 3) & 14) | 384);
+                                c0495q.p(false);
                             } else {
-                                if (!(abstractC1733j2 instanceof C1712g2)) {
-                                    throw AbstractC0055b.f(1315238212, c0457q, false);
+                                if (!(abstractC1788j2 instanceof C1767g2)) {
+                                    throw AbstractC0055b.f(1315238212, c0495q, false);
                                 }
-                                c0457q.Y(2119282974);
-                                C1712g2 c1712g2 = (C1712g2) abstractC1733j2;
-                                p pVarP3 = androidx.compose.foundation.layout.a.p(mVar, 0.0f, 0.0f, 0.0f, z ? 32 : 0, 7);
-                                int i12 = iIntValue + 1;
-                                boolean z10 = i12 != ((List) interfaceC0428b1.getValue()).size() && (l.r0(i12, (List) interfaceC0428b1.getValue()) instanceof C1712g2);
-                                boolean zH3 = c0457q.h(c1720h4) | ((i10 & 112) == 32);
-                                Object objM3 = c0457q.M();
+                                c0495q.Y(2119282974);
+                                C1767g2 c1767g2 = (C1767g2) abstractC1788j2;
+                                p pVarP3 = a.p(mVar, 0.0f, 0.0f, 0.0f, z ? 32 : 0, 7);
+                                int i11 = iIntValue + 1;
+                                boolean z10 = i11 != ((List) interfaceC0466b1.getValue()).size() && (Be.m.A0(i11, (List) interfaceC0466b1.getValue()) instanceof C1767g2);
+                                boolean zH3 = c0495q.h(c1775h4) | ((i7 & 112) == 32);
+                                Object objM3 = c0495q.M();
                                 if (zH3 || objM3 == w4) {
-                                    final int i13 = 1;
-                                    objM3 = new Ne.a() { // from class: s9.D1
-                                        /* JADX WARN: Type inference failed for: r2v13, types: [java.lang.Object, ye.h] */
-                                        @Override // Ne.a
+                                    final int i12 = 1;
+                                    objM3 = new Pe.a() { // from class: t9.B1
+                                        /* JADX WARN: Type inference failed for: r2v13, types: [Ae.i, java.lang.Object] */
+                                        @Override // Pe.a
                                         public final Object invoke() {
-                                            b0 b0Var;
+                                            c0 c0Var;
                                             Object next;
                                             String str;
                                             String string;
-                                            int i14 = i13;
-                                            p357ye.A a11 = p357ye.A.f48718a;
-                                            AbstractC1733j2 abstractC1733j3 = abstractC1733j2;
-                                            C1720h3 c1720h5 = c1720h4;
-                                            switch (i14) {
+                                            int i13 = i12;
+                                            C c10 = C.f1672a;
+                                            AbstractC1788j2 abstractC1788j3 = abstractC1788j2;
+                                            C1775h3 c1775h5 = c1775h4;
+                                            switch (i13) {
                                                 case 0:
-                                                    C1726i2 c1726i3 = (C1726i2) abstractC1733j3;
-                                                    String str2 = c1726i3.f34319b;
-                                                    int i15 = c1726i3.f34318a;
+                                                    C1781i2 c1781i3 = (C1781i2) abstractC1788j3;
+                                                    String str2 = c1781i3.f35743b;
+                                                    int i14 = c1781i3.f35742a;
                                                     k.e(str2, "name");
-                                                    List list2 = (List) ((C) ((p311va.a) c1720h5.f34287l.getValue())).f49008d.getValue();
-                                                    Ce.d dVar2 = null;
+                                                    List list2 = (List) ((Ba.C) ((p341xa.a) c1775h5.f35718l.getValue())).f2454d.getValue();
+                                                    Ee.e eVar = null;
                                                     if (list2 != null) {
                                                         Iterator it = list2.iterator();
                                                         while (true) {
                                                             if (it.hasNext()) {
                                                                 next = it.next();
-                                                                C2619p c2619p = ((b0) next).f47098m;
-                                                                if (c2619p == null || c2619p.f47143b != i15) {
+                                                                C2667p c2667p = ((c0) next).f48142m;
+                                                                if (c2667p == null || c2667p.f48184b != i14) {
                                                                 }
                                                             } else {
                                                                 next = null;
                                                             }
                                                         }
-                                                        b0Var = (b0) next;
+                                                        c0Var = (c0) next;
                                                     } else {
-                                                        b0Var = null;
+                                                        c0Var = null;
                                                     }
-                                                    if (b0Var == null) {
-                                                        b.L(c1720h5.f16613c, new C1706f3(c1720h5, i15, dVar2, 0));
+                                                    if (c0Var == null) {
+                                                        p221p4.g.y(c1775h5.f21129c, new C1761f3(c1775h5, i14, eVar, 0));
                                                     } else {
-                                                        Z z11 = c1720h5.f34290o;
-                                                        C1695e c1695e = new C1695e(i15, b0Var.f47088a, str2);
+                                                        Z z11 = c1775h5.f35721o;
+                                                        C1750e c1750e = new C1750e(i14, c0Var.f48132a, str2);
                                                         z11.getClass();
-                                                        z11.m(null, c1695e);
+                                                        z11.m(null, c1750e);
                                                     }
                                                     break;
                                                 default:
-                                                    C1712g2 c1712g3 = (C1712g2) abstractC1733j3;
-                                                    String str3 = c1712g3.f34262a;
-                                                    String str4 = c1712g3.f34264c;
-                                                    String str5 = c1712g3.f34263b;
+                                                    C1767g2 c1767g3 = (C1767g2) abstractC1788j3;
+                                                    String str3 = c1767g3.f35677a;
+                                                    String str4 = c1767g3.f35679c;
+                                                    String str5 = c1767g3.f35678b;
                                                     k.e(str3, "gameId");
                                                     k.e(str5, "name");
-                                                    new Oc.b(str5, 1).a();
-                                                    K8.b bVar = (K8.b) c1720h5.f34285h.getValue();
-                                                    Xb.b0 b0Var2 = Xb.b0.GamePcSpec;
-                                                    s sVar = da.h.f32575a;
-                                                    Xb.P p10 = new Xb.P(str3, str4, str5, str4);
+                                                    new b(str5, 1).a();
+                                                    K8.a aVar = (K8.a) c1775h5.f35716h.getValue();
+                                                    b0 b0Var = b0.GamePcSpec;
+                                                    s sVar = fa.h.f36221a;
+                                                    Zb.P p10 = new Zb.P(str3, str4, str5, str4);
                                                     try {
-                                                        s sVar2 = da.h.f32575a;
+                                                        s sVar2 = fa.h.f36221a;
                                                         sVar2.getClass();
-                                                        string = sVar2.d(Xb.P.Companion.serializer(), p10);
+                                                        string = sVar2.d(Zb.P.Companion.serializer(), p10);
                                                     } catch (IllegalArgumentException unused) {
-                                                        string = p179m5.a.d0(p10).toString();
+                                                        string = og.c.T(p10).toString();
                                                     } catch (Exception e5) {
-                                                        String strB = Oe.w.a(Xb.P.class).b();
+                                                        String strB = w.a(Zb.P.class).b();
                                                         if (strB == null) {
                                                             strB = "";
                                                         }
-                                                        p257rb.a.c("JsonIO", strB, e5);
-                                                        p357ye.p pVar = p010aa.b.f17322a;
+                                                        p284tb.a.c("JsonIO", strB, e5);
+                                                        q qVar = p042ca.c.f21783a;
                                                         str = "";
                                                     }
                                                     str = string;
-                                                    K8.b.j(bVar, b0Var2, str, c0.f15769a, c0.f15771c, 16);
+                                                    K8.a.j(aVar, b0Var, str, Zb.c0.f17056a, Zb.c0.f17058c, 16);
                                                     break;
                                             }
-                                            return a11;
+                                            return c10;
                                         }
                                     };
-                                    c0457q.i0(objM3);
+                                    c0495q.i0(objM3);
                                 }
-                                F0.p0(c1712g2, z10, (Ne.a) objM3, pVarP3, f11, c0457q, (i10 >> 3) & 14);
-                                c0457q.p(false);
+                                B0.p0(c1767g2, z10, (Pe.a) objM3, pVarP3, f11, c0495q, (i7 >> 3) & 14);
+                                c0495q.p(false);
                             }
                         } else {
-                            c0457q.S();
+                            c0495q.S();
                         }
-                        return p357ye.A.f48718a;
+                        return C.f1672a;
                     }
                 }, true), list), true), 8);
                 break;
         }
-        return p357ye.A.f48718a;
+        return C.f1672a;
     }
 
-    public /* synthetic */ X(v vVar, float f10, InterfaceC1023e interfaceC1023e, C1028j c1028j, d dVar) {
-        this.f16729c = vVar;
-        this.f16728b = f10;
-        this.f16730d = interfaceC1023e;
-        this.f16731e = c1028j;
-        this.f16732f = dVar;
+    public /* synthetic */ X(v vVar, float f10, InterfaceC1040e interfaceC1040e, C1045j c1045j, d dVar) {
+        this.f17229c = vVar;
+        this.f17228b = f10;
+        this.f17230d = interfaceC1040e;
+        this.f17231e = c1045j;
+        this.f17232f = dVar;
     }
 }

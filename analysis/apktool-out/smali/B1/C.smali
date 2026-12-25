@@ -1,10 +1,10 @@
 .class public final LB1/C;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:LJ1/c;
+.field public final a:LJ1/d;
 
 .field public final b:I
 
@@ -12,7 +12,7 @@
 
 
 # direct methods
-.method public constructor <init>(LJ1/c;II)V
+.method public constructor <init>(LJ1/d;II)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LB1/C;->a:LJ1/c;
+    iput-object p1, p0, LB1/C;->a:LJ1/d;
 
     .line 5
     .line 6
@@ -66,11 +66,11 @@
 
     .line 10
     .line 11
-    iget-object v0, p0, LB1/C;->a:LJ1/c;
+    iget-object v0, p0, LB1/C;->a:LJ1/d;
 
     .line 12
     .line 13
-    iget-object v1, p1, LB1/C;->a:LJ1/c;
+    iget-object v1, p1, LB1/C;->a:LJ1/d;
 
     .line 14
     .line 15
@@ -137,7 +137,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, LB1/C;->a:LJ1/c;
+    iget-object v0, p0, LB1/C;->a:LJ1/d;
 
     .line 2
     .line 3
@@ -203,7 +203,7 @@
     .line 6
     .line 7
     .line 8
-    iget-object v1, p0, LB1/C;->a:LJ1/c;
+    iget-object v1, p0, LB1/C;->a:LJ1/d;
 
     .line 9
     .line 10

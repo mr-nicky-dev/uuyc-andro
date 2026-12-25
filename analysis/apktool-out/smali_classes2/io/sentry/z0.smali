@@ -1,6 +1,6 @@
 .class public final Lio/sentry/z0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/io/Closeable;
@@ -62,14 +62,14 @@
     return-void
 .end method
 
-.method private final q0(Z)V
+.method private final r0(Z)V
     .locals 0
 
     .line 1
     return-void
 .end method
 
-.method private final r0()V
+.method private final s0()V
     .locals 0
 
     .line 1
@@ -78,7 +78,130 @@
 
 
 # virtual methods
-.method public final C()I
+.method public final D()Ljava/lang/Double;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lio/sentry/z0;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    instance-of v1, v0, Ljava/lang/Number;
+
+    .line 11
+    .line 12
+    if-eqz v1, :cond_0
+
+    .line 13
+    .line 14
+    check-cast v0, Ljava/lang/Number;
+
+    .line 15
+    .line 16
+    invoke-virtual {v0}, Ljava/lang/Number;->doubleValue()D
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-wide v0
+
+    .line 20
+    invoke-static {v0, v1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v0
+
+    .line 24
+    goto :goto_0
+
+    .line 25
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 26
+    :goto_0
+    return-object v0
+
+    .line 27
+    :pswitch_0
+    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
+
+    .line 28
+    .line 29
+    check-cast v0, Lio/sentry/vendor/gson/stream/a;
+
+    .line 30
+    .line 31
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->m0()Lio/sentry/vendor/gson/stream/b;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v1
+
+    .line 35
+    sget-object v2, Lio/sentry/vendor/gson/stream/b;->NULL:Lio/sentry/vendor/gson/stream/b;
+
+    .line 36
+    .line 37
+    if-ne v1, v2, :cond_1
+
+    .line 38
+    .line 39
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->e0()V
+
+    .line 40
+    .line 41
+    .line 42
+    const/4 v0, 0x0
+
+    .line 43
+    goto :goto_1
+
+    .line 44
+    :cond_1
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->P()D
+
+    .line 45
+    .line 46
+    .line 47
+    move-result-wide v0
+
+    .line 48
+    invoke-static {v0, v1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v0
+
+    .line 52
+    :goto_1
+    return-object v0
+
+    .line 53
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final J()F
     .locals 2
 
     .line 1
@@ -91,7 +214,220 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    instance-of v1, v0, Ljava/lang/Number;
+
+    .line 11
+    .line 12
+    if-eqz v1, :cond_0
+
+    .line 13
+    .line 14
+    check-cast v0, Ljava/lang/Number;
+
+    .line 15
+    .line 16
+    invoke-virtual {v0}, Ljava/lang/Number;->floatValue()F
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v0
+
+    .line 20
+    return v0
+
+    .line 21
+    :cond_0
+    new-instance v0, Ljava/io/IOException;
+
+    .line 22
+    .line 23
+    const-string v1, "Expected float"
+
+    .line 24
+    .line 25
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    .line 26
+    .line 27
+    .line 28
+    throw v0
+
+    .line 29
+    :pswitch_0
+    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
+
+    .line 30
+    .line 31
+    check-cast v0, Lio/sentry/vendor/gson/stream/a;
+
+    .line 32
+    .line 33
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->P()D
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-wide v0
+
+    .line 37
+    double-to-float v0, v0
+
+    .line 38
+    return v0
+
+    .line 39
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final K()Ljava/lang/Float;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lio/sentry/z0;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    instance-of v1, v0, Ljava/lang/Number;
+
+    .line 11
+    .line 12
+    if-eqz v1, :cond_0
+
+    .line 13
+    .line 14
+    check-cast v0, Ljava/lang/Number;
+
+    .line 15
+    .line 16
+    invoke-virtual {v0}, Ljava/lang/Number;->floatValue()F
+
+    .line 17
+    .line 18
+    .line 19
+    move-result v0
+
+    .line 20
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 21
+    .line 22
+    .line 23
+    move-result-object v0
+
+    .line 24
+    goto :goto_0
+
+    .line 25
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 26
+    :goto_0
+    return-object v0
+
+    .line 27
+    :pswitch_0
+    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
+
+    .line 28
+    .line 29
+    check-cast v0, Lio/sentry/vendor/gson/stream/a;
+
+    .line 30
+    .line 31
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->m0()Lio/sentry/vendor/gson/stream/b;
+
+    .line 32
+    .line 33
+    .line 34
+    move-result-object v1
+
+    .line 35
+    sget-object v2, Lio/sentry/vendor/gson/stream/b;->NULL:Lio/sentry/vendor/gson/stream/b;
+
+    .line 36
+    .line 37
+    if-ne v1, v2, :cond_1
+
+    .line 38
+    .line 39
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->e0()V
+
+    .line 40
+    .line 41
+    .line 42
+    const/4 v0, 0x0
+
+    .line 43
+    goto :goto_1
+
+    .line 44
+    :cond_1
+    invoke-virtual {p0}, Lio/sentry/z0;->J()F
+
+    .line 45
+    .line 46
+    .line 47
+    move-result v0
+
+    .line 48
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v0
+
+    .line 52
+    :goto_1
+    return-object v0
+
+    .line 53
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final L()I
+    .locals 2
+
+    .line 1
+    iget v0, p0, Lio/sentry/z0;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -148,7 +484,7 @@
 
     .line 32
     .line 33
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->H()I
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->Y()I
 
     .line 34
     .line 35
@@ -168,7 +504,7 @@
     .end packed-switch
 .end method
 
-.method public final D()Ljava/lang/Integer;
+.method public final P()Ljava/lang/Integer;
     .locals 3
 
     .line 1
@@ -181,7 +517,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -237,7 +573,7 @@
 
     .line 30
     .line 31
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->l0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->m0()Lio/sentry/vendor/gson/stream/b;
 
     .line 32
     .line 33
@@ -253,7 +589,7 @@
 
     .line 38
     .line 39
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->d0()V
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->e0()V
 
     .line 40
     .line 41
@@ -265,7 +601,7 @@
 
     .line 44
     :cond_1
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->H()I
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->Y()I
 
     .line 45
     .line 46
@@ -291,7 +627,7 @@
     .end packed-switch
 .end method
 
-.method public final H(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/ArrayList;
+.method public final Y(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/ArrayList;
     .locals 5
 
     .line 1
@@ -312,7 +648,7 @@
 
     .line 9
     .line 10
-    invoke-virtual {p0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {p0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     .line 11
     .line 12
@@ -328,7 +664,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -364,7 +700,7 @@
     .line 33
     .line 34
     .line 35
-    invoke-virtual {p0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {p0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     .line 36
     .line 37
@@ -456,13 +792,13 @@
 
     .line 76
     .line 77
-    invoke-interface {p1, v3, v4, v2}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {p1, v3, v4, v2}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 78
     .line 79
     .line 80
     :goto_0
-    invoke-virtual {p0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {p0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     .line 81
     .line 82
@@ -542,7 +878,7 @@
 
     .line 112
     .line 113
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->l0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->m0()Lio/sentry/vendor/gson/stream/b;
 
     .line 114
     .line 115
@@ -558,7 +894,7 @@
 
     .line 120
     .line 121
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->d0()V
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->e0()V
 
     .line 122
     .line 123
@@ -647,13 +983,13 @@
 
     .line 160
     .line 161
-    invoke-interface {p1, v3, v4, v2}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {p1, v3, v4, v2}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 162
     .line 163
     .line 164
     :goto_4
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->l0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->m0()Lio/sentry/vendor/gson/stream/b;
 
     .line 165
     .line 166
@@ -670,7 +1006,7 @@
     .line 171
     .line 172
     :cond_8
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->k()V
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->x()V
 
     .line 173
     .line 174
@@ -688,7 +1024,7 @@
     .end packed-switch
 .end method
 
-.method public final L()J
+.method public final Z()J
     .locals 2
 
     .line 1
@@ -701,7 +1037,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -758,7 +1094,7 @@
 
     .line 32
     .line 33
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->L()J
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->Z()J
 
     .line 34
     .line 35
@@ -778,7 +1114,7 @@
     .end packed-switch
 .end method
 
-.method public final O()Ljava/lang/Long;
+.method public final a0()Ljava/lang/Long;
     .locals 3
 
     .line 1
@@ -791,7 +1127,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -847,7 +1183,7 @@
 
     .line 30
     .line 31
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->l0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->m0()Lio/sentry/vendor/gson/stream/b;
 
     .line 32
     .line 33
@@ -863,7 +1199,7 @@
 
     .line 38
     .line 39
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->d0()V
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->e0()V
 
     .line 40
     .line 41
@@ -875,7 +1211,7 @@
 
     .line 44
     :cond_1
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->L()J
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->Z()J
 
     .line 45
     .line 46
@@ -901,7 +1237,7 @@
     .end packed-switch
 .end method
 
-.method public final a0(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/HashMap;
+.method public final b0(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/HashMap;
     .locals 5
 
     .line 1
@@ -914,7 +1250,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {p0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     .line 7
     .line 8
@@ -930,7 +1266,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -966,7 +1302,7 @@
     .line 29
     .line 30
     .line 31
-    invoke-virtual {p0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {p0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     .line 32
     .line 33
@@ -1035,7 +1371,7 @@
     .line 64
     :cond_2
     :try_start_1
-    invoke-virtual {p0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {p0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     .line 65
     .line 66
@@ -1074,13 +1410,13 @@
 
     .line 80
     .line 81
-    invoke-interface {p1, v2, v3, v1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {p1, v2, v3, v1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 82
     .line 83
     .line 84
     :goto_0
-    invoke-virtual {p0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {p0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     .line 85
     .line 86
@@ -1096,7 +1432,7 @@
 
     .line 91
     .line 92
-    invoke-virtual {p0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {p0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     .line 93
     .line 94
@@ -1160,7 +1496,7 @@
 
     .line 117
     .line 118
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->l0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->m0()Lio/sentry/vendor/gson/stream/b;
 
     .line 119
     .line 120
@@ -1176,7 +1512,7 @@
 
     .line 125
     .line 126
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->d0()V
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->e0()V
 
     .line 127
     .line 128
@@ -1235,7 +1571,7 @@
     .line 153
     :cond_6
     :try_start_3
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->O()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->a0()Ljava/lang/String;
 
     .line 154
     .line 155
@@ -1273,13 +1609,13 @@
 
     .line 169
     .line 170
-    invoke-interface {p1, v3, v4, v2}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {p1, v3, v4, v2}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 171
     .line 172
     .line 173
     :goto_4
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->l0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->m0()Lio/sentry/vendor/gson/stream/b;
 
     .line 174
     .line 175
@@ -1295,7 +1631,7 @@
 
     .line 180
     .line 181
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->l0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->m0()Lio/sentry/vendor/gson/stream/b;
 
     .line 182
     .line 183
@@ -1312,7 +1648,7 @@
     .line 188
     .line 189
     :cond_7
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->v()V
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->y()V
 
     .line 190
     .line 191
@@ -1541,146 +1877,6 @@
     .end packed-switch
 .end method
 
-.method public final d0()Ljava/lang/String;
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lio/sentry/z0;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    check-cast v0, Ljava/util/ArrayDeque;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0}, Ljava/util/ArrayDeque;->peekLast()Ljava/lang/Object;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v0
-
-    .line 14
-    check-cast v0, Ljava/util/Map$Entry;
-
-    .line 15
-    .line 16
-    if-eqz v0, :cond_0
-
-    .line 17
-    .line 18
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object v1
-
-    .line 22
-    if-eqz v1, :cond_0
-
-    .line 23
-    .line 24
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    .line 25
-    .line 26
-    .line 27
-    move-result-object v0
-
-    .line 28
-    check-cast v0, Ljava/lang/String;
-
-    .line 29
-    .line 30
-    return-object v0
-
-    .line 31
-    :cond_0
-    new-instance v0, Ljava/io/IOException;
-
-    .line 32
-    .line 33
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 34
-    .line 35
-    const-string v2, "Expected a name but was "
-
-    .line 36
-    .line 37
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 38
-    .line 39
-    .line 40
-    invoke-virtual {p0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
-
-    .line 41
-    .line 42
-    .line 43
-    move-result-object v2
-
-    .line 44
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 45
-    .line 46
-    .line 47
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 48
-    .line 49
-    .line 50
-    move-result-object v1
-
-    .line 51
-    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    .line 52
-    .line 53
-    .line 54
-    throw v0
-
-    .line 55
-    :pswitch_0
-    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
-
-    .line 56
-    .line 57
-    check-cast v0, Lio/sentry/vendor/gson/stream/a;
-
-    .line 58
-    .line 59
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->O()Ljava/lang/String;
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-object v0
-
-    .line 63
-    return-object v0
-
-    .line 64
-    nop
-
-    .line 65
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
 .method public final e()V
     .locals 5
 
@@ -1872,7 +2068,215 @@
     .end packed-switch
 .end method
 
-.method public final e0()Ljava/lang/Object;
+.method public final e0()Ljava/lang/String;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lio/sentry/z0;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    check-cast v0, Ljava/util/ArrayDeque;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0}, Ljava/util/ArrayDeque;->peekLast()Ljava/lang/Object;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object v0
+
+    .line 14
+    check-cast v0, Ljava/util/Map$Entry;
+
+    .line 15
+    .line 16
+    if-eqz v0, :cond_0
+
+    .line 17
+    .line 18
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    .line 19
+    .line 20
+    .line 21
+    move-result-object v1
+
+    .line 22
+    if-eqz v1, :cond_0
+
+    .line 23
+    .line 24
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v0
+
+    .line 28
+    check-cast v0, Ljava/lang/String;
+
+    .line 29
+    .line 30
+    return-object v0
+
+    .line 31
+    :cond_0
+    new-instance v0, Ljava/io/IOException;
+
+    .line 32
+    .line 33
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 34
+    .line 35
+    const-string v2, "Expected a name but was "
+
+    .line 36
+    .line 37
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 38
+    .line 39
+    .line 40
+    invoke-virtual {p0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
+
+    .line 41
+    .line 42
+    .line 43
+    move-result-object v2
+
+    .line 44
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 45
+    .line 46
+    .line 47
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 48
+    .line 49
+    .line 50
+    move-result-object v1
+
+    .line 51
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    .line 52
+    .line 53
+    .line 54
+    throw v0
+
+    .line 55
+    :pswitch_0
+    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
+
+    .line 56
+    .line 57
+    check-cast v0, Lio/sentry/vendor/gson/stream/a;
+
+    .line 58
+    .line 59
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->a0()Ljava/lang/String;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v0
+
+    .line 63
+    return-object v0
+
+    .line 64
+    nop
+
+    .line 65
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final g()V
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lio/sentry/z0;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    check-cast v0, Ljava/util/ArrayDeque;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0}, Ljava/util/ArrayDeque;->size()I
+
+    .line 11
+    .line 12
+    .line 13
+    move-result v1
+
+    .line 14
+    const/4 v2, 0x1
+
+    .line 15
+    if-le v1, v2, :cond_0
+
+    .line 16
+    .line 17
+    invoke-virtual {v0}, Ljava/util/ArrayDeque;->removeLast()Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    :cond_0
+    return-void
+
+    .line 21
+    :pswitch_0
+    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    check-cast v0, Lio/sentry/vendor/gson/stream/a;
+
+    .line 24
+    .line 25
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->y()V
+
+    .line 26
+    .line 27
+    .line 28
+    return-void
+
+    .line 29
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final i0()Ljava/lang/Object;
     .locals 2
 
     .line 1
@@ -1885,7 +2289,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -1897,36 +2301,34 @@
 
     .line 11
     :pswitch_0
-    new-instance v0, LD/l0;
+    new-instance v0, LL7/f;
 
     .line 12
     .line 13
-    const/4 v1, 0x2
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 14
-    invoke-direct {v0, v1}, LD/l0;-><init>(I)V
-
     .line 15
     .line 16
-    .line 17
-    invoke-virtual {v0, p0}, LD/l0;->h(Lio/sentry/z0;)V
+    new-instance v1, Ljava/util/ArrayList;
 
+    .line 17
     .line 18
+    invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
+
     .line 19
     .line 20
-    invoke-virtual {v0}, LD/l0;->e()Lio/sentry/u0;
-
     .line 21
+    iput-object v1, v0, LL7/f;->a:Ljava/util/ArrayList;
+
     .line 22
     .line 23
-    move-result-object v0
+    invoke-virtual {v0, p0}, LL7/f;->f(Lio/sentry/z0;)V
 
     .line 24
-    if-eqz v0, :cond_0
-
     .line 25
     .line 26
-    invoke-interface {v0}, Lio/sentry/u0;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LL7/f;->b()Lio/sentry/u0;
 
     .line 27
     .line 28
@@ -1934,24 +2336,127 @@
     move-result-object v0
 
     .line 30
-    goto :goto_0
+    if-eqz v0, :cond_0
 
     .line 31
+    .line 32
+    invoke-interface {v0}, Lio/sentry/u0;->getValue()Ljava/lang/Object;
+
+    .line 33
+    .line 34
+    .line 35
+    move-result-object v0
+
+    .line 36
+    goto :goto_0
+
+    .line 37
     :cond_0
     const/4 v0, 0x0
 
-    .line 32
+    .line 38
     :goto_0
     return-object v0
 
-    .line 33
+    .line 39
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0
     .end packed-switch
 .end method
 
-.method public final f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+.method public final j()Ljava/lang/Boolean;
+    .locals 3
+
+    .line 1
+    iget v0, p0, Lio/sentry/z0;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    check-cast v0, Ljava/lang/Boolean;
+
+    .line 11
+    .line 12
+    return-object v0
+
+    .line 13
+    :pswitch_0
+    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    check-cast v0, Lio/sentry/vendor/gson/stream/a;
+
+    .line 16
+    .line 17
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->m0()Lio/sentry/vendor/gson/stream/b;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v1
+
+    .line 21
+    sget-object v2, Lio/sentry/vendor/gson/stream/b;->NULL:Lio/sentry/vendor/gson/stream/b;
+
+    .line 22
+    .line 23
+    if-ne v1, v2, :cond_0
+
+    .line 24
+    .line 25
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->e0()V
+
+    .line 26
+    .line 27
+    .line 28
+    const/4 v0, 0x0
+
+    .line 29
+    goto :goto_0
+
+    .line 30
+    :cond_0
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->L()Z
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 35
+    .line 36
+    .line 37
+    move-result-object v0
+
+    .line 38
+    :goto_0
+    return-object v0
+
+    .line 39
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
     .locals 3
 
     .line 1
@@ -2040,7 +2545,7 @@
 
     .line 39
     .line 40
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->l0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->m0()Lio/sentry/vendor/gson/stream/b;
 
     .line 41
     .line 42
@@ -2056,7 +2561,7 @@
 
     .line 47
     .line 48
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->d0()V
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->e0()V
 
     .line 49
     .line 50
@@ -2089,364 +2594,7 @@
     .end packed-switch
 .end method
 
-.method public final g()V
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lio/sentry/z0;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    check-cast v0, Ljava/util/ArrayDeque;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0}, Ljava/util/ArrayDeque;->size()I
-
-    .line 11
-    .line 12
-    .line 13
-    move-result v1
-
-    .line 14
-    const/4 v2, 0x1
-
-    .line 15
-    if-le v1, v2, :cond_0
-
-    .line 16
-    .line 17
-    invoke-virtual {v0}, Ljava/util/ArrayDeque;->removeLast()Ljava/lang/Object;
-
-    .line 18
-    .line 19
-    .line 20
-    :cond_0
-    return-void
-
-    .line 21
-    :pswitch_0
-    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
-
-    .line 22
-    .line 23
-    check-cast v0, Lio/sentry/vendor/gson/stream/a;
-
-    .line 24
-    .line 25
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->v()V
-
-    .line 26
-    .line 27
-    .line 28
-    return-void
-
-    .line 29
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final j()Ljava/lang/Boolean;
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lio/sentry/z0;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v0
-
-    .line 10
-    check-cast v0, Ljava/lang/Boolean;
-
-    .line 11
-    .line 12
-    return-object v0
-
-    .line 13
-    :pswitch_0
-    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    check-cast v0, Lio/sentry/vendor/gson/stream/a;
-
-    .line 16
-    .line 17
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->l0()Lio/sentry/vendor/gson/stream/b;
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-object v1
-
-    .line 21
-    sget-object v2, Lio/sentry/vendor/gson/stream/b;->NULL:Lio/sentry/vendor/gson/stream/b;
-
-    .line 22
-    .line 23
-    if-ne v1, v2, :cond_0
-
-    .line 24
-    .line 25
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->d0()V
-
-    .line 26
-    .line 27
-    .line 28
-    const/4 v0, 0x0
-
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_0
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->C()Z
-
-    .line 31
-    .line 32
-    .line 33
-    move-result v0
-
-    .line 34
-    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 35
-    .line 36
-    .line 37
-    move-result-object v0
-
-    .line 38
-    :goto_0
-    return-object v0
-
-    .line 39
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final k(Lio/sentry/S;)Ljava/util/Date;
-    .locals 4
-
-    .line 1
-    iget v0, p0, Lio/sentry/z0;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v0
-
-    .line 10
-    check-cast v0, Ljava/lang/String;
-
-    .line 11
-    .line 12
-    const/4 v1, 0x0
-
-    .line 13
-    if-nez v0, :cond_0
-
-    .line 14
-    .line 15
-    goto :goto_0
-
-    .line 16
-    :cond_0
-    :try_start_0
-    invoke-static {v0}, Lm5/d;->p(Ljava/lang/String;)Ljava/util/Date;
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-object v1
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    .line 20
-    goto :goto_0
-
-    .line 21
-    :catch_0
-    :try_start_1
-    invoke-static {v0}, Lm5/d;->q(Ljava/lang/String;)Ljava/util/Date;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v1
-    :try_end_1
-    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
-
-    .line 25
-    goto :goto_0
-
-    .line 26
-    :catch_1
-    move-exception v0
-
-    .line 27
-    sget-object v2, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
-
-    .line 28
-    .line 29
-    const-string v3, "Error when deserializing millis timestamp format."
-
-    .line 30
-    .line 31
-    invoke-interface {p1, v2, v3, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 32
-    .line 33
-    .line 34
-    :goto_0
-    return-object v1
-
-    .line 35
-    :pswitch_0
-    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
-
-    .line 36
-    .line 37
-    check-cast v0, Lio/sentry/vendor/gson/stream/a;
-
-    .line 38
-    .line 39
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->l0()Lio/sentry/vendor/gson/stream/b;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object v1
-
-    .line 43
-    sget-object v2, Lio/sentry/vendor/gson/stream/b;->NULL:Lio/sentry/vendor/gson/stream/b;
-
-    .line 44
-    .line 45
-    const/4 v3, 0x0
-
-    .line 46
-    if-ne v1, v2, :cond_1
-
-    .line 47
-    .line 48
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->d0()V
-
-    .line 49
-    .line 50
-    .line 51
-    goto :goto_1
-
-    .line 52
-    :cond_1
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->f0()Ljava/lang/String;
-
-    .line 53
-    .line 54
-    .line 55
-    move-result-object v0
-
-    .line 56
-    if-nez v0, :cond_2
-
-    .line 57
-    .line 58
-    goto :goto_1
-
-    .line 59
-    :cond_2
-    :try_start_2
-    invoke-static {v0}, Lm5/d;->p(Ljava/lang/String;)Ljava/util/Date;
-
-    .line 60
-    .line 61
-    .line 62
-    move-result-object v3
-    :try_end_2
-    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
-
-    .line 63
-    goto :goto_1
-
-    .line 64
-    :catch_2
-    :try_start_3
-    invoke-static {v0}, Lm5/d;->q(Ljava/lang/String;)Ljava/util/Date;
-
-    .line 65
-    .line 66
-    .line 67
-    move-result-object v3
-    :try_end_3
-    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_3
-
-    .line 68
-    goto :goto_1
-
-    .line 69
-    :catch_3
-    move-exception v0
-
-    .line 70
-    sget-object v1, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
-
-    .line 71
-    .line 72
-    const-string v2, "Error when deserializing millis timestamp format."
-
-    .line 73
-    .line 74
-    invoke-interface {p1, v1, v2, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
-
-    .line 75
-    .line 76
-    .line 77
-    :goto_1
-    return-object v3
-
-    .line 78
-    nop
-
-    .line 79
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final k0()Ljava/lang/String;
+.method public final l0()Ljava/lang/String;
     .locals 2
 
     .line 1
@@ -2459,7 +2607,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -2504,7 +2652,7 @@
 
     .line 26
     .line 27
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->f0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->k0()Ljava/lang/String;
 
     .line 28
     .line 29
@@ -2524,7 +2672,7 @@
     .end packed-switch
 .end method
 
-.method public final l0()Ljava/lang/String;
+.method public final m0()Ljava/lang/String;
     .locals 3
 
     .line 1
@@ -2537,7 +2685,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -2561,7 +2709,7 @@
 
     .line 16
     .line 17
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->l0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->m0()Lio/sentry/vendor/gson/stream/b;
 
     .line 18
     .line 19
@@ -2577,7 +2725,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->d0()V
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->e0()V
 
     .line 26
     .line 27
@@ -2589,7 +2737,7 @@
 
     .line 30
     :cond_0
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->f0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->k0()Ljava/lang/String;
 
     .line 31
     .line 32
@@ -2607,7 +2755,7 @@
     .end packed-switch
 .end method
 
-.method public final m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+.method public final n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
     .locals 2
 
     .line 1
@@ -2621,7 +2769,7 @@
     .line 5
     .line 6
     :try_start_0
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -2659,7 +2807,7 @@
     move-result-object p3
 
     .line 23
-    invoke-interface {p1, v0, p2, v1, p3}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, p2, v1, p3}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 24
     .line 25
@@ -2670,7 +2818,7 @@
     .line 27
     :pswitch_0
     :try_start_1
-    invoke-virtual {p0}, Lio/sentry/z0;->e0()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/z0;->i0()Ljava/lang/Object;
 
     .line 28
     .line 29
@@ -2708,7 +2856,7 @@
     move-result-object p3
 
     .line 44
-    invoke-interface {p1, v0, p2, v1, p3}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, p2, v1, p3}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 45
     .line 46
@@ -2726,7 +2874,7 @@
     .end packed-switch
 .end method
 
-.method public n0()Ljava/lang/Object;
+.method public o0()Ljava/lang/Object;
     .locals 2
 
     .line 1
@@ -2796,7 +2944,7 @@
     throw v1
 .end method
 
-.method public final o0()Lio/sentry/vendor/gson/stream/b;
+.method public final p0()Lio/sentry/vendor/gson/stream/b;
     .locals 2
 
     .line 1
@@ -3002,7 +3150,7 @@
 
     .line 91
     .line 92
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->l0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->m0()Lio/sentry/vendor/gson/stream/b;
 
     .line 93
     .line 94
@@ -3019,7 +3167,7 @@
     .end packed-switch
 .end method
 
-.method public final p0(Z)V
+.method public final q0(Z)V
     .locals 1
 
     .line 1
@@ -3060,7 +3208,205 @@
     .end packed-switch
 .end method
 
-.method public final v()D
+.method public final x(Lio/sentry/S;)Ljava/util/Date;
+    .locals 4
+
+    .line 1
+    iget v0, p0, Lio/sentry/z0;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
+
+    .line 7
+    .line 8
+    .line 9
+    move-result-object v0
+
+    .line 10
+    check-cast v0, Ljava/lang/String;
+
+    .line 11
+    .line 12
+    const/4 v1, 0x0
+
+    .line 13
+    if-nez v0, :cond_0
+
+    .line 14
+    .line 15
+    goto :goto_0
+
+    .line 16
+    :cond_0
+    :try_start_0
+    invoke-static {v0}, LB/e;->L(Ljava/lang/String;)Ljava/util/Date;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v1
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 20
+    goto :goto_0
+
+    .line 21
+    :catch_0
+    :try_start_1
+    invoke-static {v0}, LB/e;->M(Ljava/lang/String;)Ljava/util/Date;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v1
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
+
+    .line 25
+    goto :goto_0
+
+    .line 26
+    :catch_1
+    move-exception v0
+
+    .line 27
+    sget-object v2, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
+
+    .line 28
+    .line 29
+    const-string v3, "Error when deserializing millis timestamp format."
+
+    .line 30
+    .line 31
+    invoke-interface {p1, v2, v3, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 32
+    .line 33
+    .line 34
+    :goto_0
+    return-object v1
+
+    .line 35
+    :pswitch_0
+    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
+
+    .line 36
+    .line 37
+    check-cast v0, Lio/sentry/vendor/gson/stream/a;
+
+    .line 38
+    .line 39
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->m0()Lio/sentry/vendor/gson/stream/b;
+
+    .line 40
+    .line 41
+    .line 42
+    move-result-object v1
+
+    .line 43
+    sget-object v2, Lio/sentry/vendor/gson/stream/b;->NULL:Lio/sentry/vendor/gson/stream/b;
+
+    .line 44
+    .line 45
+    const/4 v3, 0x0
+
+    .line 46
+    if-ne v1, v2, :cond_1
+
+    .line 47
+    .line 48
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->e0()V
+
+    .line 49
+    .line 50
+    .line 51
+    goto :goto_1
+
+    .line 52
+    :cond_1
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->k0()Ljava/lang/String;
+
+    .line 53
+    .line 54
+    .line 55
+    move-result-object v0
+
+    .line 56
+    if-nez v0, :cond_2
+
+    .line 57
+    .line 58
+    goto :goto_1
+
+    .line 59
+    :cond_2
+    :try_start_2
+    invoke-static {v0}, LB/e;->L(Ljava/lang/String;)Ljava/util/Date;
+
+    .line 60
+    .line 61
+    .line 62
+    move-result-object v3
+    :try_end_2
+    .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
+
+    .line 63
+    goto :goto_1
+
+    .line 64
+    :catch_2
+    :try_start_3
+    invoke-static {v0}, LB/e;->M(Ljava/lang/String;)Ljava/util/Date;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object v3
+    :try_end_3
+    .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_3
+
+    .line 68
+    goto :goto_1
+
+    .line 69
+    :catch_3
+    move-exception v0
+
+    .line 70
+    sget-object v1, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
+
+    .line 71
+    .line 72
+    const-string v2, "Error when deserializing millis timestamp format."
+
+    .line 73
+    .line 74
+    invoke-interface {p1, v1, v2, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    .line 75
+    .line 76
+    .line 77
+    :goto_1
+    return-object v3
+
+    .line 78
+    nop
+
+    .line 79
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final y()D
     .locals 2
 
     .line 1
@@ -3073,7 +3419,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/z0;->o0()Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -3130,7 +3476,7 @@
 
     .line 32
     .line 33
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->D()D
+    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->P()D
 
     .line 34
     .line 35
@@ -3144,342 +3490,6 @@
     nop
 
     .line 39
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final w()Ljava/lang/Double;
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lio/sentry/z0;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v0
-
-    .line 10
-    instance-of v1, v0, Ljava/lang/Number;
-
-    .line 11
-    .line 12
-    if-eqz v1, :cond_0
-
-    .line 13
-    .line 14
-    check-cast v0, Ljava/lang/Number;
-
-    .line 15
-    .line 16
-    invoke-virtual {v0}, Ljava/lang/Number;->doubleValue()D
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-wide v0
-
-    .line 20
-    invoke-static {v0, v1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v0
-
-    .line 24
-    goto :goto_0
-
-    .line 25
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 26
-    :goto_0
-    return-object v0
-
-    .line 27
-    :pswitch_0
-    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
-
-    .line 28
-    .line 29
-    check-cast v0, Lio/sentry/vendor/gson/stream/a;
-
-    .line 30
-    .line 31
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->l0()Lio/sentry/vendor/gson/stream/b;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object v1
-
-    .line 35
-    sget-object v2, Lio/sentry/vendor/gson/stream/b;->NULL:Lio/sentry/vendor/gson/stream/b;
-
-    .line 36
-    .line 37
-    if-ne v1, v2, :cond_1
-
-    .line 38
-    .line 39
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->d0()V
-
-    .line 40
-    .line 41
-    .line 42
-    const/4 v0, 0x0
-
-    .line 43
-    goto :goto_1
-
-    .line 44
-    :cond_1
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->D()D
-
-    .line 45
-    .line 46
-    .line 47
-    move-result-wide v0
-
-    .line 48
-    invoke-static {v0, v1}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v0
-
-    .line 52
-    :goto_1
-    return-object v0
-
-    .line 53
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final x()F
-    .locals 2
-
-    .line 1
-    iget v0, p0, Lio/sentry/z0;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v0
-
-    .line 10
-    instance-of v1, v0, Ljava/lang/Number;
-
-    .line 11
-    .line 12
-    if-eqz v1, :cond_0
-
-    .line 13
-    .line 14
-    check-cast v0, Ljava/lang/Number;
-
-    .line 15
-    .line 16
-    invoke-virtual {v0}, Ljava/lang/Number;->floatValue()F
-
-    .line 17
-    .line 18
-    .line 19
-    move-result v0
-
-    .line 20
-    return v0
-
-    .line 21
-    :cond_0
-    new-instance v0, Ljava/io/IOException;
-
-    .line 22
-    .line 23
-    const-string v1, "Expected float"
-
-    .line 24
-    .line 25
-    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    .line 26
-    .line 27
-    .line 28
-    throw v0
-
-    .line 29
-    :pswitch_0
-    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
-
-    .line 30
-    .line 31
-    check-cast v0, Lio/sentry/vendor/gson/stream/a;
-
-    .line 32
-    .line 33
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->D()D
-
-    .line 34
-    .line 35
-    .line 36
-    move-result-wide v0
-
-    .line 37
-    double-to-float v0, v0
-
-    .line 38
-    return v0
-
-    .line 39
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final y()Ljava/lang/Float;
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lio/sentry/z0;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p0}, Lio/sentry/z0;->n0()Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v0
-
-    .line 10
-    instance-of v1, v0, Ljava/lang/Number;
-
-    .line 11
-    .line 12
-    if-eqz v1, :cond_0
-
-    .line 13
-    .line 14
-    check-cast v0, Ljava/lang/Number;
-
-    .line 15
-    .line 16
-    invoke-virtual {v0}, Ljava/lang/Number;->floatValue()F
-
-    .line 17
-    .line 18
-    .line 19
-    move-result v0
-
-    .line 20
-    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v0
-
-    .line 24
-    goto :goto_0
-
-    .line 25
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 26
-    :goto_0
-    return-object v0
-
-    .line 27
-    :pswitch_0
-    iget-object v0, p0, Lio/sentry/z0;->b:Ljava/lang/Object;
-
-    .line 28
-    .line 29
-    check-cast v0, Lio/sentry/vendor/gson/stream/a;
-
-    .line 30
-    .line 31
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->l0()Lio/sentry/vendor/gson/stream/b;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object v1
-
-    .line 35
-    sget-object v2, Lio/sentry/vendor/gson/stream/b;->NULL:Lio/sentry/vendor/gson/stream/b;
-
-    .line 36
-    .line 37
-    if-ne v1, v2, :cond_1
-
-    .line 38
-    .line 39
-    invoke-virtual {v0}, Lio/sentry/vendor/gson/stream/a;->d0()V
-
-    .line 40
-    .line 41
-    .line 42
-    const/4 v0, 0x0
-
-    .line 43
-    goto :goto_1
-
-    .line 44
-    :cond_1
-    invoke-virtual {p0}, Lio/sentry/z0;->x()F
-
-    .line 45
-    .line 46
-    .line 47
-    move-result v0
-
-    .line 48
-    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v0
-
-    .line 52
-    :goto_1
-    return-object v0
-
-    .line 53
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

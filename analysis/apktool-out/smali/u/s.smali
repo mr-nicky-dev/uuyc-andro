@@ -1,6 +1,6 @@
 .class public final Lu/s;
 .super Landroidx/lifecycle/E;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -113,14 +113,14 @@
 
     .line 21
     .line 22
-    new-instance v0, LH9/C;
+    new-instance v0, LJ9/D;
 
     .line 23
     .line 24
     const/4 v1, 0x3
 
     .line 25
-    invoke-direct {v0, v1, p0}, LH9/C;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LJ9/D;-><init>(ILjava/lang/Object;)V
 
     .line 26
     .line 27

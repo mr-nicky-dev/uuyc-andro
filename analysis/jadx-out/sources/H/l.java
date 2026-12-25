@@ -1,43 +1,43 @@
 package H;
 
-import D.InterfaceC0314w;
+import D.InterfaceC0311w;
 import D.U;
 import android.util.Rational;
 import android.util.Size;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class l {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f6881a;
+    public final int f7356a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f6882b;
+    public final int f7357b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Rational f6883c;
+    public final Rational f7358c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final boolean f6884d;
+    public final boolean f7359d;
 
-    public l(InterfaceC0314w interfaceC0314w, Rational rational) {
-        this.f6881a = interfaceC0314w.b();
-        this.f6882b = interfaceC0314w.f();
-        this.f6883c = rational;
+    public l(InterfaceC0311w interfaceC0311w, Rational rational) {
+        this.f7356a = interfaceC0311w.b();
+        this.f7357b = interfaceC0311w.f();
+        this.f7358c = rational;
         boolean z = true;
         if (rational != null && rational.getNumerator() < rational.getDenominator()) {
             z = false;
         }
-        this.f6884d = z;
+        this.f7359d = z;
     }
 
     public final Size a(U u10) {
-        int iP = u10.p();
-        Size size = (Size) u10.e(U.f3716l0, null);
+        int iR = u10.r();
+        Size size = (Size) u10.e(U.f4079l0, null);
         if (size != null) {
-            int iM = Z4.b.m(Z4.b.x(iP), this.f6881a, 1 == this.f6882b);
-            if (iM == 90 || iM == 270) {
+            int iC = og.c.C(og.c.S(iR), this.f7356a, 1 == this.f7357b);
+            if (iC == 90 || iC == 270) {
                 return new Size(size.getHeight(), size.getWidth());
             }
         }

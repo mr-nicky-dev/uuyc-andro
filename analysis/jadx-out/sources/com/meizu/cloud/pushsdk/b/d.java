@@ -6,28 +6,28 @@ import com.huawei.hms.framework.common.ContainerUtils;
 class d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final char[] f26565a = {'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '+', '/'};
+    private static final char[] f25794a = {'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J', 'K', 'L', 'M', 'N', 'O', 'P', 'Q', 'R', 'S', 'T', 'U', 'V', 'W', 'X', 'Y', 'Z', 'a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z', '0', '1', '2', '3', '4', '5', '6', '7', '8', '9', '+', '/'};
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final char f26566b = (char) Integer.parseInt("00000011", 2);
+    private static final char f25795b = (char) Integer.parseInt("00000011", 2);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final char f26567c = (char) Integer.parseInt("00001111", 2);
+    private static final char f25796c = (char) Integer.parseInt("00001111", 2);
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static final char f26568d = (char) Integer.parseInt("00111111", 2);
+    private static final char f25797d = (char) Integer.parseInt("00111111", 2);
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private final String f26569e;
+    private final String f25798e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private char[] f26570f;
+    private char[] f25799f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private int f26571g = 0;
+    private int f25800g = 0;
 
     public d(String str) {
-        this.f26569e = str;
+        this.f25798e = str;
         a();
     }
 
@@ -38,29 +38,29 @@ class d {
         }
         StringBuilder sb2 = new StringBuilder(((bArr.length + 2) / 3) * 4);
         int length = bArr.length;
-        int i10 = 0;
-        while (i10 < length) {
-            int i11 = i10 + 1;
-            int i12 = bArr[i10] & 255;
-            if (i11 == length) {
-                sb2.append(this.f26570f[i12 >>> 2]);
-                sb2.append(this.f26570f[(f26566b & i12) << 4]);
+        int i7 = 0;
+        while (i7 < length) {
+            int i10 = i7 + 1;
+            int i11 = bArr[i7] & 255;
+            if (i10 == length) {
+                sb2.append(this.f25799f[i11 >>> 2]);
+                sb2.append(this.f25799f[(f25795b & i11) << 4]);
                 str = "==";
             } else {
-                int i13 = i10 + 2;
-                int i14 = bArr[i11] & 255;
-                if (i13 == length) {
-                    sb2.append(this.f26570f[i12 >>> 2]);
-                    sb2.append(this.f26570f[((f26566b & i12) << 4) | (i14 >>> 4)]);
-                    sb2.append(this.f26570f[(f26567c & i14) << 2]);
+                int i12 = i7 + 2;
+                int i13 = bArr[i10] & 255;
+                if (i12 == length) {
+                    sb2.append(this.f25799f[i11 >>> 2]);
+                    sb2.append(this.f25799f[((f25795b & i11) << 4) | (i13 >>> 4)]);
+                    sb2.append(this.f25799f[(f25796c & i13) << 2]);
                     str = ContainerUtils.KEY_VALUE_DELIMITER;
                 } else {
-                    i10 += 3;
-                    int i15 = bArr[i13] & 255;
-                    sb2.append(this.f26570f[i12 >>> 2]);
-                    sb2.append(this.f26570f[((i12 & f26566b) << 4) | (i14 >>> 4)]);
-                    sb2.append(this.f26570f[((i14 & f26567c) << 2) | (i15 >>> 6)]);
-                    sb2.append(this.f26570f[f26568d & i15]);
+                    i7 += 3;
+                    int i14 = bArr[i12] & 255;
+                    sb2.append(this.f25799f[i11 >>> 2]);
+                    sb2.append(this.f25799f[((i11 & f25795b) << 4) | (i13 >>> 4)]);
+                    sb2.append(this.f25799f[((i13 & f25796c) << 2) | (i14 >>> 6)]);
+                    sb2.append(this.f25799f[f25797d & i14]);
                 }
             }
             sb2.append(str);
@@ -70,17 +70,17 @@ class d {
     }
 
     private void a() {
-        char[] cArr = new char[f26565a.length];
-        int i10 = 0;
-        this.f26571g = this.f26569e.charAt(0) % '\r';
+        char[] cArr = new char[f25794a.length];
+        int i7 = 0;
+        this.f25800g = this.f25798e.charAt(0) % '\r';
         while (true) {
-            char[] cArr2 = f26565a;
-            if (i10 >= cArr2.length) {
-                this.f26570f = cArr;
+            char[] cArr2 = f25794a;
+            if (i7 >= cArr2.length) {
+                this.f25799f = cArr;
                 return;
             } else {
-                cArr[i10] = cArr2[(this.f26571g + i10) % cArr2.length];
-                i10++;
+                cArr[i7] = cArr2[(this.f25800g + i7) % cArr2.length];
+                i7++;
             }
         }
     }

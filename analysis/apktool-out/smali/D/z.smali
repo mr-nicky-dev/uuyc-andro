@@ -1,6 +1,6 @@
 .class public final LD/z;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -63,7 +63,7 @@
 
     .line 7
     :cond_0
-    instance-of p2, p1, LB/Z;
+    instance-of p2, p1, LB/Y;
 
     const/4 v0, 0x0
 

@@ -4,38 +4,38 @@ import com.google.gson.y;
 import java.io.IOException;
 import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class k extends y {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final LinkedHashMap f16057a;
+    public final LinkedHashMap f16056a;
 
     public k(LinkedHashMap linkedHashMap) {
-        this.f16057a = linkedHashMap;
+        this.f16056a = linkedHashMap;
     }
 
     @Override // com.google.gson.y
-    public final Object a(p054d7.a aVar) throws IOException {
-        if (aVar.n0() == 9) {
-            aVar.f0();
+    public final Object a(p053d7.a aVar) throws IOException {
+        if (aVar.o0() == 9) {
+            aVar.k0();
             return null;
         }
         Object objB = b();
         try {
             aVar.e();
-            while (aVar.y()) {
-                j jVar = (j) this.f16057a.get(aVar.d0());
-                if (jVar == null || !jVar.f16053d) {
-                    aVar.t0();
+            while (aVar.K()) {
+                j jVar = (j) this.f16056a.get(aVar.e0());
+                if (jVar == null || !jVar.f16052d) {
+                    aVar.u0();
                 } else {
                     d(objB, aVar, jVar);
                 }
             }
-            aVar.v();
+            aVar.y();
             return c(objB);
         } catch (IllegalAccessException e5) {
-            p179m5.c cVar = p007a7.c.f17245a;
+            O4.c cVar = p007a7.c.f17740a;
             throw new RuntimeException("Unexpected IllegalAccessException occurred (Gson 2.10.1). Certain ReflectionAccessFilter features require Java >= 9 to work correctly. If you are not using ReflectionAccessFilter, report this to the Gson maintainers.", e5);
         } catch (IllegalStateException e8) {
             throw new com.google.gson.s(e8);
@@ -46,5 +46,5 @@ public abstract class k extends y {
 
     public abstract Object c(Object obj);
 
-    public abstract void d(Object obj, p054d7.a aVar, j jVar);
+    public abstract void d(Object obj, p053d7.a aVar, j jVar);
 }

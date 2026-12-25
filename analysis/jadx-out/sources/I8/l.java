@@ -1,28 +1,28 @@
 package I8;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class l extends Ee.c {
+public final class l extends Ge.c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public /* synthetic */ Object f7625a;
+    public /* synthetic */ Object f7859a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ p137j5.a f7626b;
+    public final /* synthetic */ p136j5.a f7860b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f7627c;
+    public int f7861c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public l(p137j5.a aVar, Ee.c cVar) {
+    public l(p136j5.a aVar, Ge.c cVar) {
         super(cVar);
-        this.f7626b = aVar;
+        this.f7860b = aVar;
     }
 
-    @Override // Ee.a
+    @Override // Ge.a
     public final Object invokeSuspend(Object obj) {
-        this.f7625a = obj;
-        this.f7627c |= Integer.MIN_VALUE;
-        return this.f7626b.n(this);
+        this.f7859a = obj;
+        this.f7861c |= Integer.MIN_VALUE;
+        return this.f7860b.n(this);
     }
 }

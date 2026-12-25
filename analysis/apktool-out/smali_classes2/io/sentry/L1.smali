@@ -1,6 +1,6 @@
 .class public final synthetic Lio/sentry/L1;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/concurrent/Callable;
@@ -252,7 +252,7 @@
     .line 91
     .line 92
     .line 93
-    invoke-static {v8, v9, v0}, LU3/f;->a0(JLjava/lang/String;)[B
+    invoke-static {v8, v9, v0}, Landroid/support/v4/media/session/f;->y0(JLjava/lang/String;)[B
 
     .line 94
     .line 95
@@ -327,7 +327,7 @@
     move-result-object v1
 
     .line 127
-    invoke-static {v1}, LU3/f;->I(Ljava/io/File;)Z
+    invoke-static {v1}, Landroid/support/v4/media/session/f;->x(Ljava/io/File;)Z
 
     .line 128
     .line 129
@@ -425,7 +425,7 @@
 
     .line 160
     .line 161
-    invoke-interface {v3, v1, v5, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v3, v1, v5, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
     :try_end_a
     .catchall {:try_start_a .. :try_end_a} :catchall_5
 
@@ -448,7 +448,7 @@
     move-result-object v0
 
     .line 172
-    invoke-static {v0}, LU3/f;->I(Ljava/io/File;)Z
+    invoke-static {v0}, Landroid/support/v4/media/session/f;->x(Ljava/io/File;)Z
 
     .line 173
     .line 174
@@ -490,7 +490,7 @@
     move-result-object v1
 
     .line 190
-    invoke-static {v1}, LU3/f;->I(Ljava/io/File;)Z
+    invoke-static {v1}, Landroid/support/v4/media/session/f;->x(Ljava/io/File;)Z
 
     .line 191
     .line 192

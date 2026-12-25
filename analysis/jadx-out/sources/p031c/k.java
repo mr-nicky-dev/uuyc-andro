@@ -1,5 +1,6 @@
 package p031c;
 
+import Ae.q;
 import U3.m;
 import android.app.Activity;
 import android.app.Application;
@@ -16,13 +17,13 @@ import android.view.View;
 import android.view.Window;
 import androidx.fragment.app.E;
 import androidx.fragment.app.G;
-import androidx.lifecycle.AbstractC1213p;
-import androidx.lifecycle.C1220x;
-import androidx.lifecycle.EnumC1211n;
-import androidx.lifecycle.EnumC1212o;
-import androidx.lifecycle.InterfaceC1207j;
-import androidx.lifecycle.InterfaceC1216t;
-import androidx.lifecycle.InterfaceC1218v;
+import androidx.lifecycle.AbstractC1245p;
+import androidx.lifecycle.C1252x;
+import androidx.lifecycle.EnumC1243n;
+import androidx.lifecycle.EnumC1244o;
+import androidx.lifecycle.InterfaceC1239j;
+import androidx.lifecycle.InterfaceC1248t;
+import androidx.lifecycle.InterfaceC1250v;
 import androidx.lifecycle.L;
 import androidx.lifecycle.N;
 import androidx.lifecycle.S;
@@ -38,122 +39,152 @@ import java.util.LinkedHashMap;
 import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.concurrent.CopyOnWriteArraySet;
 import java.util.concurrent.atomic.AtomicInteger;
-import p059de.e;
-import p060e.a;
-import p073f.h;
-import p073f.i;
-import p134j2.o;
-import p134j2.r;
-import p134j2.s;
-import p134j2.t;
-import p135j3.b;
-import p135j3.f;
-import p135j3.g;
-import p163l2.c;
-import p163l2.d;
-import p306v2.InterfaceC2665l;
-import p306v2.InterfaceC2666m;
-import p357ye.p;
+import p061e.a;
+import p075f.h;
+import p075f.i;
+import p099g9.J;
+import p133j2.o;
+import p133j2.r;
+import p133j2.s;
+import p133j2.t;
+import p134j3.b;
+import p134j3.e;
+import p134j3.f;
+import p134j3.g;
+import p162l2.c;
+import p162l2.d;
+import p305v2.InterfaceC2637k;
+import p305v2.InterfaceC2638l;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class k extends Activity implements e0, InterfaceC1207j, g, z, i, c, d, r, s, InterfaceC2666m, InterfaceC1218v, InterfaceC2665l {
+public abstract class k extends Activity implements e0, InterfaceC1239j, g, z, i, c, d, r, s, InterfaceC2638l, InterfaceC1250v, InterfaceC2637k {
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public static final /* synthetic */ int f21918s = 0;
+    public static final /* synthetic */ int f21211s = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final C1220x f21919a = new C1220x(this);
+    public final C1252x f21212a = new C1252x(this);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final a f21920b = new a();
+    public final a f21213b = new a();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final m f21921c;
+    public final m f21214c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final f f21922d;
+    public final f f21215d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public d0 f21923e;
+    public d0 f21216e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final g f21924f;
+    public final g f21217f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final p f21925g;
+    public final q f21218g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final i f21926h;
+    public final i f21219h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final CopyOnWriteArrayList f21927i;
+    public final CopyOnWriteArrayList f21220i;
     public final CopyOnWriteArrayList j;
     public final CopyOnWriteArrayList k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final CopyOnWriteArrayList f21928l;
+    public final CopyOnWriteArrayList f21221l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final CopyOnWriteArrayList f21929m;
+    public final CopyOnWriteArrayList f21222m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final CopyOnWriteArrayList f21930n;
+    public final CopyOnWriteArrayList f21223n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public boolean f21931o;
+    public boolean f21224o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public boolean f21932p;
+    public boolean f21225p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public final p f21933q;
+    public final q f21226q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public final p f21934r;
+    public final q f21227r;
 
     public k() {
         final G g10 = (G) this;
-        this.f21921c = new m(new c(g10, 0));
-        f fVar = new f(new p164l3.a(this, new gg.d(3, this)));
-        this.f21922d = fVar;
-        this.f21924f = new g(g10);
-        this.f21925g = p179m5.a.K(new j(g10, 2));
+        this.f21214c = new m(new c(g10, 0));
+        f fVar = new f(new p163l3.a(this, new J(7, this)));
+        this.f21215d = fVar;
+        this.f21217f = new g(g10);
+        this.f21218g = U3.f.J(new j(g10, 2));
         new AtomicInteger();
-        this.f21926h = new i(g10);
-        this.f21927i = new CopyOnWriteArrayList();
+        this.f21219h = new i(g10);
+        this.f21220i = new CopyOnWriteArrayList();
         this.j = new CopyOnWriteArrayList();
         this.k = new CopyOnWriteArrayList();
-        this.f21928l = new CopyOnWriteArrayList();
-        this.f21929m = new CopyOnWriteArrayList();
-        this.f21930n = new CopyOnWriteArrayList();
-        C1220x c1220x = this.f21919a;
-        if (c1220x == null) {
+        this.f21221l = new CopyOnWriteArrayList();
+        this.f21222m = new CopyOnWriteArrayList();
+        this.f21223n = new CopyOnWriteArrayList();
+        C1252x c1252x = this.f21212a;
+        if (c1252x == null) {
             throw new IllegalStateException("getLifecycle() returned null in ComponentActivity's constructor. Please make sure you are lazily constructing your Lifecycle in the first call to getLifecycle() rather than relying on field initialization.");
         }
-        final int i10 = 0;
-        c1220x.a(new InterfaceC1216t() { // from class: c.d
-            @Override // androidx.lifecycle.InterfaceC1216t
-            public final void c(InterfaceC1218v interfaceC1218v, EnumC1211n enumC1211n) {
+        final int i7 = 0;
+        c1252x.a(new InterfaceC1248t() { // from class: c.d
+            @Override // androidx.lifecycle.InterfaceC1248t
+            public final void c(InterfaceC1250v interfaceC1250v, EnumC1243n enumC1243n) {
+                Window window;
+                View viewPeekDecorView;
+                switch (i7) {
+                    case 0:
+                        G g11 = g10;
+                        if (enumC1243n == EnumC1243n.ON_STOP && (window = g11.getWindow()) != null && (viewPeekDecorView = window.peekDecorView()) != null) {
+                            viewPeekDecorView.cancelPendingInputEvents();
+                            break;
+                        }
+                        break;
+                    default:
+                        G g12 = g10;
+                        if (enumC1243n == EnumC1243n.ON_DESTROY) {
+                            g12.f21213b.f33115a = null;
+                            if (!g12.isChangingConfigurations()) {
+                                g12.getViewModelStore().a();
+                            }
+                            g gVar = g12.f21217f;
+                            G g13 = gVar.f21203d;
+                            g13.getWindow().getDecorView().removeCallbacks(gVar);
+                            g13.getWindow().getDecorView().getViewTreeObserver().removeOnDrawListener(gVar);
+                        }
+                        break;
+                }
+            }
+        });
+        final int i10 = 1;
+        this.f21212a.a(new InterfaceC1248t() { // from class: c.d
+            @Override // androidx.lifecycle.InterfaceC1248t
+            public final void c(InterfaceC1250v interfaceC1250v, EnumC1243n enumC1243n) {
                 Window window;
                 View viewPeekDecorView;
                 switch (i10) {
                     case 0:
                         G g11 = g10;
-                        if (enumC1211n == EnumC1211n.ON_STOP && (window = g11.getWindow()) != null && (viewPeekDecorView = window.peekDecorView()) != null) {
+                        if (enumC1243n == EnumC1243n.ON_STOP && (window = g11.getWindow()) != null && (viewPeekDecorView = window.peekDecorView()) != null) {
                             viewPeekDecorView.cancelPendingInputEvents();
                             break;
                         }
                         break;
                     default:
                         G g12 = g10;
-                        if (enumC1211n == EnumC1211n.ON_DESTROY) {
-                            g12.f21920b.f32625a = null;
+                        if (enumC1243n == EnumC1243n.ON_DESTROY) {
+                            g12.f21213b.f33115a = null;
                             if (!g12.isChangingConfigurations()) {
                                 g12.getViewModelStore().a();
                             }
-                            g gVar = g12.f21924f;
-                            G g13 = gVar.f21910d;
+                            g gVar = g12.f21217f;
+                            G g13 = gVar.f21203d;
                             g13.getWindow().getDecorView().removeCallbacks(gVar);
                             g13.getWindow().getDecorView().getViewTreeObserver().removeOnDrawListener(gVar);
                         }
@@ -161,70 +192,40 @@ public abstract class k extends Activity implements e0, InterfaceC1207j, g, z, i
                 }
             }
         });
-        final int i11 = 1;
-        this.f21919a.a(new InterfaceC1216t() { // from class: c.d
-            @Override // androidx.lifecycle.InterfaceC1216t
-            public final void c(InterfaceC1218v interfaceC1218v, EnumC1211n enumC1211n) {
-                Window window;
-                View viewPeekDecorView;
-                switch (i11) {
-                    case 0:
-                        G g11 = g10;
-                        if (enumC1211n == EnumC1211n.ON_STOP && (window = g11.getWindow()) != null && (viewPeekDecorView = window.peekDecorView()) != null) {
-                            viewPeekDecorView.cancelPendingInputEvents();
-                            break;
-                        }
-                        break;
-                    default:
-                        G g12 = g10;
-                        if (enumC1211n == EnumC1211n.ON_DESTROY) {
-                            g12.f21920b.f32625a = null;
-                            if (!g12.isChangingConfigurations()) {
-                                g12.getViewModelStore().a();
-                            }
-                            g gVar = g12.f21924f;
-                            G g13 = gVar.f21910d;
-                            g13.getWindow().getDecorView().removeCallbacks(gVar);
-                            g13.getWindow().getDecorView().getViewTreeObserver().removeOnDrawListener(gVar);
-                        }
-                        break;
-                }
-            }
-        });
-        this.f21919a.a(new b(6, g10));
+        this.f21212a.a(new b(5, g10));
         fVar.a();
         S.e(this);
-        fVar.f39414b.c("android:support:activity-result", new U2.a(3, g10));
+        fVar.f39705b.c("android:support:activity-result", new U2.a(3, g10));
         z(new E(g10, 1));
-        this.f21933q = p179m5.a.K(new j(g10, 0));
-        this.f21934r = p179m5.a.K(new j(g10, 3));
+        this.f21226q = U3.f.J(new j(g10, 0));
+        this.f21227r = U3.f.J(new j(g10, 3));
     }
 
     public final a0 A() {
-        return (a0) this.f21933q.getValue();
+        return (a0) this.f21226q.getValue();
     }
 
     public final void B() {
         View decorView = getWindow().getDecorView();
-        Oe.k.d(decorView, "window.decorView");
+        Qe.k.d(decorView, "window.decorView");
         S.n(decorView, this);
         View decorView2 = getWindow().getDecorView();
-        Oe.k.d(decorView2, "window.decorView");
+        Qe.k.d(decorView2, "window.decorView");
         S.o(decorView2, this);
         View decorView3 = getWindow().getDecorView();
-        Oe.k.d(decorView3, "window.decorView");
-        e.a0(decorView3, this);
+        Qe.k.d(decorView3, "window.decorView");
+        p179m5.c.D(decorView3, this);
         View decorView4 = getWindow().getDecorView();
-        Oe.k.d(decorView4, "window.decorView");
+        Qe.k.d(decorView4, "window.decorView");
         decorView4.setTag(R.id.view_tree_on_back_pressed_dispatcher_owner, this);
         View decorView5 = getWindow().getDecorView();
-        Oe.k.d(decorView5, "window.decorView");
+        Qe.k.d(decorView5, "window.decorView");
         decorView5.setTag(R.id.report_drawn, this);
     }
 
     public final void C(Bundle bundle) {
         super.onCreate(bundle);
-        int i10 = N.f19869b;
+        int i7 = N.f20419b;
         L.b(this);
     }
 
@@ -233,66 +234,72 @@ public abstract class k extends Activity implements e0, InterfaceC1207j, g, z, i
     }
 
     public final void E(Bundle bundle) {
-        Oe.k.e(bundle, "outState");
-        this.f21919a.g(EnumC1212o.f19935c);
+        Qe.k.e(bundle, "outState");
+        this.f21212a.g(EnumC1244o.f20485c);
         super.onSaveInstanceState(bundle);
     }
 
     @Override // android.app.Activity, android.view.Window.Callback
     public boolean dispatchKeyEvent(KeyEvent keyEvent) {
-        Oe.k.e(keyEvent, "event");
+        Qe.k.e(keyEvent, "event");
         View decorView = getWindow().getDecorView();
-        Oe.k.d(decorView, "window.decorView");
-        if (D5.a.y(decorView, keyEvent)) {
+        Qe.k.d(decorView, "window.decorView");
+        if (Se.b.g(decorView, keyEvent)) {
             return true;
         }
-        return D5.a.z(this, decorView, this, keyEvent);
+        return Se.b.h(this, decorView, this, keyEvent);
     }
 
     @Override // android.app.Activity, android.view.Window.Callback
     public final boolean dispatchKeyShortcutEvent(KeyEvent keyEvent) {
-        Oe.k.e(keyEvent, "event");
+        Qe.k.e(keyEvent, "event");
         View decorView = getWindow().getDecorView();
-        Oe.k.d(decorView, "window.decorView");
-        if (D5.a.y(decorView, keyEvent)) {
+        Qe.k.d(decorView, "window.decorView");
+        if (Se.b.g(decorView, keyEvent)) {
             return true;
         }
         return super.dispatchKeyShortcutEvent(keyEvent);
     }
 
-    @Override // androidx.lifecycle.InterfaceC1207j
+    @Override // p162l2.d
+    public final void g(p290u2.a aVar) {
+        Qe.k.e(aVar, "listener");
+        this.j.add(aVar);
+    }
+
+    @Override // androidx.lifecycle.InterfaceC1239j
     public final V2.b getDefaultViewModelCreationExtras() {
         V2.d dVar = new V2.d(0);
         Application application = getApplication();
-        LinkedHashMap linkedHashMap = dVar.f14399a;
+        LinkedHashMap linkedHashMap = dVar.f14023a;
         if (application != null) {
             Application application2 = getApplication();
-            Oe.k.d(application2, "application");
-            linkedHashMap.put(Z.f19908d, application2);
+            Qe.k.d(application2, "application");
+            linkedHashMap.put(Z.f20458d, application2);
         }
-        linkedHashMap.put(S.f19885a, this);
-        linkedHashMap.put(S.f19886b, this);
+        linkedHashMap.put(S.f20435a, this);
+        linkedHashMap.put(S.f20436b, this);
         Intent intent = getIntent();
         Bundle extras = intent != null ? intent.getExtras() : null;
         if (extras != null) {
-            linkedHashMap.put(S.f19887c, extras);
+            linkedHashMap.put(S.f20437c, extras);
         }
         return dVar;
     }
 
-    @Override // androidx.lifecycle.InterfaceC1218v
-    public final AbstractC1213p getLifecycle() {
-        return this.f21919a;
+    @Override // androidx.lifecycle.InterfaceC1250v
+    public final AbstractC1245p getLifecycle() {
+        return this.f21212a;
     }
 
     @Override // p031c.z
     public final y getOnBackPressedDispatcher() {
-        return (y) this.f21934r.getValue();
+        return (y) this.f21227r.getValue();
     }
 
-    @Override // p135j3.g
-    public final p135j3.e getSavedStateRegistry() {
-        return this.f21922d.f39414b;
+    @Override // p134j3.g
+    public final e getSavedStateRegistry() {
+        return this.f21215d.f39705b;
     }
 
     @Override // androidx.lifecycle.e0
@@ -300,63 +307,57 @@ public abstract class k extends Activity implements e0, InterfaceC1207j, g, z, i
         if (getApplication() == null) {
             throw new IllegalStateException("Your activity is not yet attached to the Application instance. You can't request ViewModel before onCreate call.");
         }
-        if (this.f21923e == null) {
+        if (this.f21216e == null) {
             f fVar = (f) getLastNonConfigurationInstance();
             if (fVar != null) {
-                this.f21923e = fVar.f21906a;
+                this.f21216e = fVar.f21199a;
             }
-            if (this.f21923e == null) {
-                this.f21923e = new d0();
+            if (this.f21216e == null) {
+                this.f21216e = new d0();
             }
         }
-        d0 d0Var = this.f21923e;
-        Oe.k.b(d0Var);
+        d0 d0Var = this.f21216e;
+        Qe.k.b(d0Var);
         return d0Var;
     }
 
-    @Override // p163l2.d
-    public final void h(p289u2.a aVar) {
-        Oe.k.e(aVar, "listener");
-        this.j.add(aVar);
+    @Override // p075f.i
+    public final h h() {
+        return this.f21219h;
     }
 
-    @Override // p073f.i
-    public final h i() {
-        return this.f21926h;
+    @Override // p133j2.r
+    public final void j(p290u2.a aVar) {
+        Qe.k.e(aVar, "listener");
+        this.f21221l.remove(aVar);
     }
 
-    @Override // p134j2.r
-    public final void k(p289u2.a aVar) {
-        Oe.k.e(aVar, "listener");
-        this.f21928l.remove(aVar);
+    @Override // p305v2.InterfaceC2638l
+    public final void k(androidx.fragment.app.S s10) {
+        Qe.k.e(s10, "provider");
+        m mVar = this.f21214c;
+        ((CopyOnWriteArrayList) mVar.f13761c).add(s10);
+        ((Runnable) mVar.f13760b).run();
     }
 
-    @Override // p306v2.InterfaceC2666m
-    public final void l(androidx.fragment.app.S s10) {
-        Oe.k.e(s10, "provider");
-        m mVar = this.f21921c;
-        ((CopyOnWriteArrayList) mVar.f13273c).add(s10);
-        ((Runnable) mVar.f13272b).run();
-    }
-
-    @Override // p306v2.InterfaceC2665l
-    public final boolean m(KeyEvent keyEvent) {
-        Oe.k.e(keyEvent, "event");
+    @Override // p305v2.InterfaceC2637k
+    public final boolean l(KeyEvent keyEvent) {
+        Qe.k.e(keyEvent, "event");
         return super.dispatchKeyEvent(keyEvent);
     }
 
-    @Override // p163l2.c
-    public final void n(p289u2.a aVar) {
-        Oe.k.e(aVar, "listener");
-        this.f21927i.add(aVar);
+    @Override // p162l2.c
+    public final void n(p290u2.a aVar) {
+        Qe.k.e(aVar, "listener");
+        this.f21220i.add(aVar);
     }
 
     @Override // android.app.Activity
-    public void onActivityResult(int i10, int i11, Intent intent) {
-        if (this.f21926h.a(i10, i11, intent)) {
+    public void onActivityResult(int i7, int i10, Intent intent) {
+        if (this.f21219h.a(i7, i10, intent)) {
             return;
         }
-        super.onActivityResult(i10, i11, intent);
+        super.onActivityResult(i7, i10, intent);
     }
 
     @Override // android.app.Activity
@@ -366,54 +367,54 @@ public abstract class k extends Activity implements e0, InterfaceC1207j, g, z, i
 
     @Override // android.app.Activity, android.content.ComponentCallbacks
     public void onConfigurationChanged(Configuration configuration) {
-        Oe.k.e(configuration, "newConfig");
+        Qe.k.e(configuration, "newConfig");
         super.onConfigurationChanged(configuration);
-        Iterator it = this.f21927i.iterator();
+        Iterator it = this.f21220i.iterator();
         while (it.hasNext()) {
-            ((p289u2.a) it.next()).accept(configuration);
+            ((p290u2.a) it.next()).accept(configuration);
         }
     }
 
     @Override // android.app.Activity
     public void onCreate(Bundle bundle) {
-        this.f21922d.b(bundle);
-        a aVar = this.f21920b;
+        this.f21215d.b(bundle);
+        a aVar = this.f21213b;
         aVar.getClass();
-        aVar.f32625a = this;
-        Iterator it = ((CopyOnWriteArraySet) aVar.f32626b).iterator();
+        aVar.f33115a = this;
+        Iterator it = ((CopyOnWriteArraySet) aVar.f33116b).iterator();
         while (it.hasNext()) {
-            ((p060e.b) it.next()).a(this);
+            ((p061e.b) it.next()).a(this);
         }
         C(bundle);
-        int i10 = N.f19869b;
+        int i7 = N.f20419b;
         L.b(this);
     }
 
     @Override // android.app.Activity, android.view.Window.Callback
-    public final boolean onCreatePanelMenu(int i10, Menu menu) {
-        Oe.k.e(menu, "menu");
-        if (i10 != 0) {
+    public final boolean onCreatePanelMenu(int i7, Menu menu) {
+        Qe.k.e(menu, "menu");
+        if (i7 != 0) {
             return true;
         }
-        super.onCreatePanelMenu(i10, menu);
+        super.onCreatePanelMenu(i7, menu);
         MenuInflater menuInflater = getMenuInflater();
-        Iterator it = ((CopyOnWriteArrayList) this.f21921c.f13273c).iterator();
+        Iterator it = ((CopyOnWriteArrayList) this.f21214c.f13761c).iterator();
         while (it.hasNext()) {
-            ((androidx.fragment.app.S) it.next()).f19000a.k(menu, menuInflater);
+            ((androidx.fragment.app.S) it.next()).f19540a.k(menu, menuInflater);
         }
         return true;
     }
 
     @Override // android.app.Activity, android.view.Window.Callback
-    public boolean onMenuItemSelected(int i10, MenuItem menuItem) {
-        Oe.k.e(menuItem, "item");
-        if (super.onMenuItemSelected(i10, menuItem)) {
+    public boolean onMenuItemSelected(int i7, MenuItem menuItem) {
+        Qe.k.e(menuItem, "item");
+        if (super.onMenuItemSelected(i7, menuItem)) {
             return true;
         }
-        if (i10 == 0) {
-            Iterator it = ((CopyOnWriteArrayList) this.f21921c.f13273c).iterator();
+        if (i7 == 0) {
+            Iterator it = ((CopyOnWriteArrayList) this.f21214c.f13761c).iterator();
             while (it.hasNext()) {
-                if (((androidx.fragment.app.S) it.next()).f19000a.p(menuItem)) {
+                if (((androidx.fragment.app.S) it.next()).f19540a.p(menuItem)) {
                     return true;
                 }
             }
@@ -423,142 +424,142 @@ public abstract class k extends Activity implements e0, InterfaceC1207j, g, z, i
 
     @Override // android.app.Activity
     public final void onMultiWindowModeChanged(boolean z) {
-        if (this.f21931o) {
+        if (this.f21224o) {
             return;
         }
-        Iterator it = this.f21928l.iterator();
+        Iterator it = this.f21221l.iterator();
         while (it.hasNext()) {
-            ((p289u2.a) it.next()).accept(new o(z));
+            ((p290u2.a) it.next()).accept(new o(z));
         }
     }
 
     @Override // android.app.Activity
     public void onNewIntent(Intent intent) {
-        Oe.k.e(intent, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
+        Qe.k.e(intent, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
         super.onNewIntent(intent);
         Iterator it = this.k.iterator();
         while (it.hasNext()) {
-            ((p289u2.a) it.next()).accept(intent);
+            ((p290u2.a) it.next()).accept(intent);
         }
     }
 
     @Override // android.app.Activity, android.view.Window.Callback
-    public void onPanelClosed(int i10, Menu menu) {
-        Oe.k.e(menu, "menu");
-        Iterator it = ((CopyOnWriteArrayList) this.f21921c.f13273c).iterator();
+    public void onPanelClosed(int i7, Menu menu) {
+        Qe.k.e(menu, "menu");
+        Iterator it = ((CopyOnWriteArrayList) this.f21214c.f13761c).iterator();
         while (it.hasNext()) {
-            ((androidx.fragment.app.S) it.next()).f19000a.q(menu);
+            ((androidx.fragment.app.S) it.next()).f19540a.q(menu);
         }
-        super.onPanelClosed(i10, menu);
+        super.onPanelClosed(i7, menu);
     }
 
     @Override // android.app.Activity
     public final void onPictureInPictureModeChanged(boolean z) {
-        if (this.f21932p) {
+        if (this.f21225p) {
             return;
         }
-        Iterator it = this.f21929m.iterator();
+        Iterator it = this.f21222m.iterator();
         while (it.hasNext()) {
-            ((p289u2.a) it.next()).accept(new t(z));
+            ((p290u2.a) it.next()).accept(new t(z));
         }
     }
 
     @Override // android.app.Activity, android.view.Window.Callback
-    public final boolean onPreparePanel(int i10, View view, Menu menu) {
-        Oe.k.e(menu, "menu");
-        if (i10 != 0) {
+    public final boolean onPreparePanel(int i7, View view, Menu menu) {
+        Qe.k.e(menu, "menu");
+        if (i7 != 0) {
             return true;
         }
-        super.onPreparePanel(i10, view, menu);
-        Iterator it = ((CopyOnWriteArrayList) this.f21921c.f13273c).iterator();
+        super.onPreparePanel(i7, view, menu);
+        Iterator it = ((CopyOnWriteArrayList) this.f21214c.f13761c).iterator();
         while (it.hasNext()) {
-            ((androidx.fragment.app.S) it.next()).f19000a.t(menu);
+            ((androidx.fragment.app.S) it.next()).f19540a.t(menu);
         }
         return true;
     }
 
     @Override // android.app.Activity
-    public void onRequestPermissionsResult(int i10, String[] strArr, int[] iArr) {
-        Oe.k.e(strArr, "permissions");
-        Oe.k.e(iArr, "grantResults");
-        if (this.f21926h.a(i10, -1, new Intent().putExtra("androidx.activity.result.contract.extra.PERMISSIONS", strArr).putExtra("androidx.activity.result.contract.extra.PERMISSION_GRANT_RESULTS", iArr))) {
+    public void onRequestPermissionsResult(int i7, String[] strArr, int[] iArr) {
+        Qe.k.e(strArr, "permissions");
+        Qe.k.e(iArr, "grantResults");
+        if (this.f21219h.a(i7, -1, new Intent().putExtra("androidx.activity.result.contract.extra.PERMISSIONS", strArr).putExtra("androidx.activity.result.contract.extra.PERMISSION_GRANT_RESULTS", iArr))) {
             return;
         }
-        super.onRequestPermissionsResult(i10, strArr, iArr);
+        super.onRequestPermissionsResult(i7, strArr, iArr);
     }
 
     @Override // android.app.Activity
     public final Object onRetainNonConfigurationInstance() {
         f fVar;
-        d0 d0Var = this.f21923e;
+        d0 d0Var = this.f21216e;
         if (d0Var == null && (fVar = (f) getLastNonConfigurationInstance()) != null) {
-            d0Var = fVar.f21906a;
+            d0Var = fVar.f21199a;
         }
         if (d0Var == null) {
             return null;
         }
         f fVar2 = new f();
-        fVar2.f21906a = d0Var;
+        fVar2.f21199a = d0Var;
         return fVar2;
     }
 
     @Override // android.app.Activity
     public void onSaveInstanceState(Bundle bundle) {
-        Oe.k.e(bundle, "outState");
-        C1220x c1220x = this.f21919a;
-        if (c1220x != null) {
-            c1220x.g(EnumC1212o.f19935c);
+        Qe.k.e(bundle, "outState");
+        C1252x c1252x = this.f21212a;
+        if (c1252x != null) {
+            c1252x.g(EnumC1244o.f20485c);
         }
         E(bundle);
-        this.f21922d.c(bundle);
+        this.f21215d.c(bundle);
     }
 
     @Override // android.app.Activity, android.content.ComponentCallbacks2
-    public final void onTrimMemory(int i10) {
-        super.onTrimMemory(i10);
+    public final void onTrimMemory(int i7) {
+        super.onTrimMemory(i7);
         Iterator it = this.j.iterator();
         while (it.hasNext()) {
-            ((p289u2.a) it.next()).accept(Integer.valueOf(i10));
+            ((p290u2.a) it.next()).accept(Integer.valueOf(i7));
         }
     }
 
     @Override // android.app.Activity
     public final void onUserLeaveHint() {
         super.onUserLeaveHint();
-        Iterator it = this.f21930n.iterator();
+        Iterator it = this.f21223n.iterator();
         while (it.hasNext()) {
             ((Runnable) it.next()).run();
         }
     }
 
-    @Override // p134j2.s
-    public final void q(p289u2.a aVar) {
-        Oe.k.e(aVar, "listener");
-        this.f21929m.remove(aVar);
+    @Override // p133j2.s
+    public final void p(p290u2.a aVar) {
+        Qe.k.e(aVar, "listener");
+        this.f21222m.remove(aVar);
     }
 
-    @Override // p163l2.d
-    public final void r(p289u2.a aVar) {
-        Oe.k.e(aVar, "listener");
+    @Override // p162l2.d
+    public final void q(p290u2.a aVar) {
+        Qe.k.e(aVar, "listener");
         this.j.remove(aVar);
     }
 
     @Override // android.app.Activity
     public final void reportFullyDrawn() {
         try {
-            if (p277t5.a.D()) {
-                Trace.beginSection(p277t5.a.O("reportFullyDrawn() for ComponentActivity"));
+            if (Y4.b.D()) {
+                Trace.beginSection(Y4.b.S("reportFullyDrawn() for ComponentActivity"));
             }
             super.reportFullyDrawn();
-            r rVar = (r) this.f21925g.getValue();
-            synchronized (rVar.f21937b) {
+            r rVar = (r) this.f21218g.getValue();
+            synchronized (rVar.f21230b) {
                 try {
-                    rVar.f21938c = true;
-                    Iterator it = rVar.f21939d.iterator();
+                    rVar.f21231c = true;
+                    Iterator it = rVar.f21232d.iterator();
                     while (it.hasNext()) {
-                        ((Ne.a) it.next()).invoke();
+                        ((Pe.a) it.next()).invoke();
                     }
-                    rVar.f21939d.clear();
+                    rVar.f21232d.clear();
                 } catch (Throwable th) {
                     throw th;
                 }
@@ -570,113 +571,113 @@ public abstract class k extends Activity implements e0, InterfaceC1207j, g, z, i
         }
     }
 
+    @Override // p133j2.s
+    public final void s(p290u2.a aVar) {
+        Qe.k.e(aVar, "listener");
+        this.f21222m.add(aVar);
+    }
+
     @Override // android.app.Activity
     public void setContentView(View view) {
         B();
         View decorView = getWindow().getDecorView();
-        Oe.k.d(decorView, "window.decorView");
-        g gVar = this.f21924f;
+        Qe.k.d(decorView, "window.decorView");
+        g gVar = this.f21217f;
         gVar.getClass();
-        if (!gVar.f21909c) {
-            gVar.f21909c = true;
+        if (!gVar.f21202c) {
+            gVar.f21202c = true;
             decorView.getViewTreeObserver().addOnDrawListener(gVar);
         }
         super.setContentView(view);
     }
 
     @Override // android.app.Activity
-    public final void startActivityForResult(Intent intent, int i10) {
-        Oe.k.e(intent, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
-        super.startActivityForResult(intent, i10);
+    public final void startActivityForResult(Intent intent, int i7) {
+        Qe.k.e(intent, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
+        super.startActivityForResult(intent, i7);
     }
 
     @Override // android.app.Activity
-    public final void startIntentSenderForResult(IntentSender intentSender, int i10, Intent intent, int i11, int i12, int i13) throws IntentSender.SendIntentException {
-        Oe.k.e(intentSender, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
-        super.startIntentSenderForResult(intentSender, i10, intent, i11, i12, i13);
+    public final void startIntentSenderForResult(IntentSender intentSender, int i7, Intent intent, int i10, int i11, int i12) throws IntentSender.SendIntentException {
+        Qe.k.e(intentSender, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
+        super.startIntentSenderForResult(intentSender, i7, intent, i10, i11, i12);
     }
 
-    @Override // p134j2.s
-    public final void t(p289u2.a aVar) {
-        Oe.k.e(aVar, "listener");
-        this.f21929m.add(aVar);
-    }
-
-    @Override // p306v2.InterfaceC2666m
-    public final void u(androidx.fragment.app.S s10) {
-        Oe.k.e(s10, "provider");
-        m mVar = this.f21921c;
-        ((CopyOnWriteArrayList) mVar.f13273c).remove(s10);
-        if (((HashMap) mVar.f13274d).remove(s10) != null) {
+    @Override // p305v2.InterfaceC2638l
+    public final void t(androidx.fragment.app.S s10) {
+        Qe.k.e(s10, "provider");
+        m mVar = this.f21214c;
+        ((CopyOnWriteArrayList) mVar.f13761c).remove(s10);
+        if (((HashMap) mVar.f13762d).remove(s10) != null) {
             throw new ClassCastException();
         }
-        ((Runnable) mVar.f13272b).run();
+        ((Runnable) mVar.f13760b).run();
     }
 
-    @Override // p134j2.r
-    public final void v(p289u2.a aVar) {
-        Oe.k.e(aVar, "listener");
-        this.f21928l.add(aVar);
+    @Override // p133j2.r
+    public final void u(p290u2.a aVar) {
+        Qe.k.e(aVar, "listener");
+        this.f21221l.add(aVar);
     }
 
-    @Override // p163l2.c
-    public final void x(p289u2.a aVar) {
-        Oe.k.e(aVar, "listener");
-        this.f21927i.remove(aVar);
+    @Override // p162l2.c
+    public final void x(p290u2.a aVar) {
+        Qe.k.e(aVar, "listener");
+        this.f21220i.remove(aVar);
     }
 
-    public final void z(p060e.b bVar) {
-        a aVar = this.f21920b;
+    public final void z(p061e.b bVar) {
+        a aVar = this.f21213b;
         aVar.getClass();
-        k kVar = (k) aVar.f32625a;
+        k kVar = (k) aVar.f33115a;
         if (kVar != null) {
             bVar.a(kVar);
         }
-        ((CopyOnWriteArraySet) aVar.f32626b).add(bVar);
+        ((CopyOnWriteArraySet) aVar.f33116b).add(bVar);
     }
 
     @Override // android.app.Activity
-    public final void startActivityForResult(Intent intent, int i10, Bundle bundle) {
-        Oe.k.e(intent, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
-        super.startActivityForResult(intent, i10, bundle);
+    public final void startActivityForResult(Intent intent, int i7, Bundle bundle) {
+        Qe.k.e(intent, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
+        super.startActivityForResult(intent, i7, bundle);
     }
 
     @Override // android.app.Activity
-    public final void startIntentSenderForResult(IntentSender intentSender, int i10, Intent intent, int i11, int i12, int i13, Bundle bundle) throws IntentSender.SendIntentException {
-        Oe.k.e(intentSender, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
-        super.startIntentSenderForResult(intentSender, i10, intent, i11, i12, i13, bundle);
+    public final void startIntentSenderForResult(IntentSender intentSender, int i7, Intent intent, int i10, int i11, int i12, Bundle bundle) throws IntentSender.SendIntentException {
+        Qe.k.e(intentSender, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
+        super.startIntentSenderForResult(intentSender, i7, intent, i10, i11, i12, bundle);
     }
 
     @Override // android.app.Activity
     public final void onMultiWindowModeChanged(boolean z, Configuration configuration) {
-        Oe.k.e(configuration, "newConfig");
-        this.f21931o = true;
+        Qe.k.e(configuration, "newConfig");
+        this.f21224o = true;
         try {
             super.onMultiWindowModeChanged(z, configuration);
-            this.f21931o = false;
-            Iterator it = this.f21928l.iterator();
+            this.f21224o = false;
+            Iterator it = this.f21221l.iterator();
             while (it.hasNext()) {
-                ((p289u2.a) it.next()).accept(new o(z));
+                ((p290u2.a) it.next()).accept(new o(z));
             }
         } catch (Throwable th) {
-            this.f21931o = false;
+            this.f21224o = false;
             throw th;
         }
     }
 
     @Override // android.app.Activity
     public final void onPictureInPictureModeChanged(boolean z, Configuration configuration) {
-        Oe.k.e(configuration, "newConfig");
-        this.f21932p = true;
+        Qe.k.e(configuration, "newConfig");
+        this.f21225p = true;
         try {
             super.onPictureInPictureModeChanged(z, configuration);
-            this.f21932p = false;
-            Iterator it = this.f21929m.iterator();
+            this.f21225p = false;
+            Iterator it = this.f21222m.iterator();
             while (it.hasNext()) {
-                ((p289u2.a) it.next()).accept(new t(z));
+                ((p290u2.a) it.next()).accept(new t(z));
             }
         } catch (Throwable th) {
-            this.f21932p = false;
+            this.f21225p = false;
             throw th;
         }
     }

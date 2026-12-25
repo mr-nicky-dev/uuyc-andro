@@ -1,6 +1,6 @@
 .class public final Lio/sentry/n;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/B;
@@ -266,7 +266,7 @@
 
     .line 91
     .line 92
-    invoke-interface {p2, v0, v1, p1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p2, v0, v1, p1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 93
     .line 94
@@ -301,7 +301,7 @@
 
     .line 107
     .line 108
-    invoke-interface {p2, v0, v2, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p2, v0, v2, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 109
     .line 110
@@ -316,7 +316,7 @@
 
     .line 113
     .line 114
-    invoke-static {p2}, LY4/b;->t(Lio/sentry/G;)Ljava/lang/Object;
+    invoke-static {p2}, Landroidx/leanback/widget/f0;->u(Lio/sentry/G;)Ljava/lang/Object;
 
     .line 115
     .line 116
@@ -444,7 +444,7 @@
 
     .line 173
     .line 174
-    invoke-interface {v0, v1, v2, p1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, v2, p1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 175
     .line 176

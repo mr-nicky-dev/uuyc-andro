@@ -1,12 +1,12 @@
 .class public final LV8/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:Lg9/b;
+.field public final a:Lh9/b;
 
-.field public final b:Lg9/B;
+.field public final b:Lh9/A;
 
 .field public final c:Z
 
@@ -22,7 +22,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lg9/b;Lg9/B;ZZZZZZ)V
+.method public constructor <init>(Lh9/b;Lh9/A;ZZZZZZ)V
     .locals 1
 
     .line 1
@@ -30,7 +30,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -39,7 +39,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -49,11 +49,11 @@
     .line 12
     .line 13
     .line 14
-    iput-object p1, p0, LV8/a;->a:Lg9/b;
+    iput-object p1, p0, LV8/a;->a:Lh9/b;
 
     .line 15
     .line 16
-    iput-object p2, p0, LV8/a;->b:Lg9/B;
+    iput-object p2, p0, LV8/a;->b:Lh9/A;
 
     .line 17
     .line 18
@@ -114,11 +114,11 @@
 
     .line 10
     .line 11
-    iget-object v0, p0, LV8/a;->a:Lg9/b;
+    iget-object v0, p0, LV8/a;->a:Lh9/b;
 
     .line 12
     .line 13
-    iget-object v1, p1, LV8/a;->a:Lg9/b;
+    iget-object v1, p1, LV8/a;->a:Lh9/b;
 
     .line 14
     .line 15
@@ -130,11 +130,11 @@
 
     .line 18
     :cond_2
-    iget-object v0, p0, LV8/a;->b:Lg9/B;
+    iget-object v0, p0, LV8/a;->b:Lh9/A;
 
     .line 19
     .line 20
-    iget-object v1, p1, LV8/a;->b:Lg9/B;
+    iget-object v1, p1, LV8/a;->b:Lh9/A;
 
     .line 21
     .line 22
@@ -257,7 +257,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, LV8/a;->a:Lg9/b;
+    iget-object v0, p0, LV8/a;->a:Lh9/b;
 
     .line 2
     .line 3
@@ -276,7 +276,7 @@
     mul-int/2addr v0, v1
 
     .line 10
-    iget-object v2, p0, LV8/a;->b:Lg9/B;
+    iget-object v2, p0, LV8/a;->b:Lh9/A;
 
     .line 11
     .line 12
@@ -408,7 +408,7 @@
     .line 6
     .line 7
     .line 8
-    iget-object v1, p0, LV8/a;->a:Lg9/b;
+    iget-object v1, p0, LV8/a;->a:Lh9/b;
 
     .line 9
     .line 10
@@ -426,7 +426,7 @@
     .line 16
     .line 17
     .line 18
-    iget-object v1, p0, LV8/a;->b:Lg9/B;
+    iget-object v1, p0, LV8/a;->b:Lh9/A;
 
     .line 19
     .line 20

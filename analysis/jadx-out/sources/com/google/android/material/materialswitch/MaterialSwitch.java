@@ -12,11 +12,10 @@ import android.util.AttributeSet;
 import android.view.View;
 import androidx.appcompat.widget.SwitchCompat;
 import com.netease.uuremote.R;
-import p020b5.b;
-import p191n2.a;
-import p239q5.d;
+import p193n2.a;
+import p237q5.d;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MaterialSwitch extends SwitchCompat {
     private static final int DEF_STYLE_RES = 2132083785;
@@ -40,19 +39,19 @@ public class MaterialSwitch extends SwitchCompat {
     }
 
     private void refreshThumbDrawable() {
-        this.thumbDrawable = c.X(this.thumbDrawable, this.thumbTintList, getThumbTintMode());
-        this.thumbIconDrawable = c.X(this.thumbIconDrawable, this.thumbIconTintList, this.thumbIconTintMode);
+        this.thumbDrawable = c.v(this.thumbDrawable, this.thumbTintList, getThumbTintMode());
+        this.thumbIconDrawable = c.v(this.thumbIconDrawable, this.thumbIconTintList, this.thumbIconTintMode);
         updateDrawableTints();
         Drawable drawable = this.thumbDrawable;
         Drawable drawable2 = this.thumbIconDrawable;
-        int i10 = this.thumbIconSize;
-        super.setThumbDrawable(c.W(drawable, drawable2, i10, i10));
+        int i7 = this.thumbIconSize;
+        super.setThumbDrawable(c.u(drawable, drawable2, i7, i7));
         refreshDrawableState();
     }
 
     private void refreshTrackDrawable() {
-        this.trackDrawable = c.X(this.trackDrawable, this.trackTintList, getTrackTintMode());
-        this.trackDecorationDrawable = c.X(this.trackDecorationDrawable, this.trackDecorationTintList, this.trackDecorationTintMode);
+        this.trackDrawable = c.v(this.trackDrawable, this.trackTintList, getTrackTintMode());
+        this.trackDecorationDrawable = c.v(this.trackDecorationDrawable, this.trackDecorationTintList, this.trackDecorationTintMode);
         updateDrawableTints();
         Drawable layerDrawable = this.trackDrawable;
         if (layerDrawable != null && this.trackDecorationDrawable != null) {
@@ -151,21 +150,21 @@ public class MaterialSwitch extends SwitchCompat {
     }
 
     @Override // androidx.appcompat.widget.SwitchCompat, android.widget.CompoundButton, android.widget.TextView, android.view.View
-    public int[] onCreateDrawableState(int i10) {
-        int[] iArrOnCreateDrawableState = super.onCreateDrawableState(i10 + 1);
+    public int[] onCreateDrawableState(int i7) {
+        int[] iArrOnCreateDrawableState = super.onCreateDrawableState(i7 + 1);
         if (this.thumbIconDrawable != null) {
             View.mergeDrawableStates(iArrOnCreateDrawableState, STATE_SET_WITH_ICON);
         }
         int[] iArr = new int[iArrOnCreateDrawableState.length];
-        int i11 = 0;
-        for (int i12 : iArrOnCreateDrawableState) {
-            if (i12 != 16842912) {
-                iArr[i11] = i12;
-                i11++;
+        int i10 = 0;
+        for (int i11 : iArrOnCreateDrawableState) {
+            if (i11 != 16842912) {
+                iArr[i10] = i11;
+                i10++;
             }
         }
         this.currentStateUnchecked = iArr;
-        this.currentStateChecked = c.a0(iArrOnCreateDrawableState);
+        this.currentStateChecked = c.z(iArrOnCreateDrawableState);
         return iArrOnCreateDrawableState;
     }
 
@@ -180,13 +179,13 @@ public class MaterialSwitch extends SwitchCompat {
         refreshThumbDrawable();
     }
 
-    public void setThumbIconResource(int i10) {
-        setThumbIconDrawable(b.w(getContext(), i10));
+    public void setThumbIconResource(int i7) {
+        setThumbIconDrawable(p179m5.a.o(getContext(), i7));
     }
 
-    public void setThumbIconSize(int i10) {
-        if (this.thumbIconSize != i10) {
-            this.thumbIconSize = i10;
+    public void setThumbIconSize(int i7) {
+        if (this.thumbIconSize != i7) {
+            this.thumbIconSize = i7;
             refreshThumbDrawable();
         }
     }
@@ -218,8 +217,8 @@ public class MaterialSwitch extends SwitchCompat {
         refreshTrackDrawable();
     }
 
-    public void setTrackDecorationResource(int i10) {
-        setTrackDecorationDrawable(b.w(getContext(), i10));
+    public void setTrackDecorationResource(int i7) {
+        setTrackDecorationDrawable(p179m5.a.o(getContext(), i7));
     }
 
     public void setTrackDecorationTintList(ColorStateList colorStateList) {
@@ -255,9 +254,9 @@ public class MaterialSwitch extends SwitchCompat {
     }
 
     /* JADX WARN: Illegal instructions before constructor call */
-    public MaterialSwitch(Context context, AttributeSet attributeSet, int i10) {
-        int i11 = DEF_STYLE_RES;
-        super(U6.a.a(context, attributeSet, i10, i11), attributeSet, i10);
+    public MaterialSwitch(Context context, AttributeSet attributeSet, int i7) {
+        int i10 = DEF_STYLE_RES;
+        super(U6.a.a(context, attributeSet, i7, i10), attributeSet, i7);
         this.thumbIconSize = -1;
         Context context2 = getContext();
         this.thumbDrawable = super.getThumbDrawable();
@@ -266,21 +265,21 @@ public class MaterialSwitch extends SwitchCompat {
         this.trackDrawable = super.getTrackDrawable();
         this.trackTintList = super.getTrackTintList();
         super.setTrackTintList(null);
-        k.a(context2, attributeSet, i10, i11);
-        int[] iArr = p150k6.a.f40094v;
-        k.b(context2, attributeSet, iArr, i10, i11, new int[0]);
-        TypedArray typedArrayObtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, iArr, i10, i11);
+        k.a(context2, attributeSet, i7, i10);
+        int[] iArr = p149k6.a.f40211v;
+        k.b(context2, attributeSet, iArr, i7, i10, new int[0]);
+        TypedArray typedArrayObtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, iArr, i7, i10);
         d dVar = new d(context2, typedArrayObtainStyledAttributes);
-        this.thumbIconDrawable = dVar.m(0);
+        this.thumbIconDrawable = dVar.l(0);
         this.thumbIconSize = typedArrayObtainStyledAttributes.getDimensionPixelSize(1, -1);
-        this.thumbIconTintList = dVar.l(2);
-        int i12 = typedArrayObtainStyledAttributes.getInt(3, -1);
+        this.thumbIconTintList = dVar.k(2);
+        int i11 = typedArrayObtainStyledAttributes.getInt(3, -1);
         PorterDuff.Mode mode = PorterDuff.Mode.SRC_IN;
-        this.thumbIconTintMode = k.h(i12, mode);
-        this.trackDecorationDrawable = dVar.m(4);
-        this.trackDecorationTintList = dVar.l(5);
+        this.thumbIconTintMode = k.h(i11, mode);
+        this.trackDecorationDrawable = dVar.l(4);
+        this.trackDecorationTintList = dVar.k(5);
         this.trackDecorationTintMode = k.h(typedArrayObtainStyledAttributes.getInt(6, -1), mode);
-        dVar.u();
+        dVar.s();
         setEnforceSwitchWidth(false);
         refreshThumbDrawable();
         refreshTrackDrawable();

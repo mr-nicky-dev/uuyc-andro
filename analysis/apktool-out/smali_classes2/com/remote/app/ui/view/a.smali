@@ -1,9 +1,9 @@
 .class public final synthetic Lcom/remote/app/ui/view/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # instance fields
@@ -29,7 +29,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 1
 
     .line 1
@@ -45,7 +45,7 @@
 
     .line 6
     .line 7
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 8
     .line 9
@@ -54,7 +54,7 @@
 
     .line 11
     .line 12
-    iget-object p1, p1, Lcom/remote/app/ui/view/ScreenActionToast$ScreenActionToastView;->u:LH9/d;
+    iget-object p1, p1, Lcom/remote/app/ui/view/ScreenActionToast$ScreenActionToastView;->u:LJ9/d;
 
     .line 13
     .line 14
@@ -62,13 +62,13 @@
 
     .line 15
     .line 16
-    invoke-virtual {p1}, LH9/d;->invoke()Ljava/lang/Object;
+    invoke-virtual {p1}, LJ9/d;->invoke()Ljava/lang/Object;
 
     .line 17
     .line 18
     .line 19
     :cond_0
-    sget-object p1, Lye/A;->a:Lye/A;
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 20
     .line 21

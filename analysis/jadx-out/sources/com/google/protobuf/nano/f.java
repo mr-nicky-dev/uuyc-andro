@@ -4,16 +4,16 @@ import java.io.IOException;
 import java.lang.reflect.InvocationTargetException;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class f {
     protected volatile int cachedSize = -1;
 
-    public static final <T extends f> T mergeFrom(T t10, byte[] bArr, int i10, int i11) throws e {
+    public static final <T extends f> T mergeFrom(T t10, byte[] bArr, int i7, int i10) throws e {
         try {
-            a aVar = new a(bArr, i10, i11);
+            a aVar = new a(bArr, i7, i10);
             t10.mergeFrom(aVar);
-            if (aVar.f24961f == 0) {
+            if (aVar.f24194f == 0) {
                 return t10;
             }
             throw new e("Protocol message end-group tag did not match expected tag.");
@@ -39,11 +39,11 @@ public abstract class f {
         return Arrays.equals(bArr, bArr2);
     }
 
-    public static final void toByteArray(f fVar, byte[] bArr, int i10, int i11) {
+    public static final void toByteArray(f fVar, byte[] bArr, int i7, int i10) {
         try {
-            c cVar = new c(bArr, i10, i11);
+            c cVar = new c(bArr, i7, i10);
             fVar.writeTo(cVar);
-            if (cVar.f24964a.remaining() == 0) {
+            if (cVar.f24197a.remaining() == 0) {
             } else {
                 throw new IllegalStateException("Did not write as much data as expected.");
             }
@@ -84,7 +84,7 @@ public abstract class f {
     public abstract void writeTo(c cVar);
 
     /* JADX INFO: renamed from: clone, reason: merged with bridge method [inline-methods] */
-    public f m45clone() throws CloneNotSupportedException {
+    public f m44clone() throws CloneNotSupportedException {
         return (f) super.clone();
     }
 

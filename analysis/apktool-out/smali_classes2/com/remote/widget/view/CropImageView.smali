@@ -1,10 +1,10 @@
 .class public final Lcom/remote/widget/view/CropImageView;
 .super Landroidx/appcompat/widget/AppCompatImageView;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public d:Lde/b;
+.field public d:Lfe/b;
 
 
 # virtual methods
@@ -125,7 +125,7 @@
 
     .line 54
     :cond_1
-    iget-object v4, p0, Lcom/remote/widget/view/CropImageView;->d:Lde/b;
+    iget-object v4, p0, Lcom/remote/widget/view/CropImageView;->d:Lfe/b;
 
     .line 55
     .line 56
@@ -225,7 +225,7 @@
 
     .line 99
     :cond_2
-    new-instance v0, LK4/a;
+    new-instance v0, LAe/g;
 
     .line 100
     .line 101
@@ -376,18 +376,18 @@
     return-void
 .end method
 
-.method public final getCropScale()Lde/b;
+.method public final getCropScale()Lfe/b;
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/remote/widget/view/CropImageView;->d:Lde/b;
+    iget-object v0, p0, Lcom/remote/widget/view/CropImageView;->d:Lfe/b;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final setCropScale(Lde/b;)V
+.method public final setCropScale(Lfe/b;)V
     .locals 1
 
     .line 1
@@ -395,12 +395,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lcom/remote/widget/view/CropImageView;->d:Lde/b;
+    iget-object v0, p0, Lcom/remote/widget/view/CropImageView;->d:Lfe/b;
 
     .line 7
     .line 8
@@ -408,7 +408,7 @@
 
     .line 9
     .line 10
-    iput-object p1, p0, Lcom/remote/widget/view/CropImageView;->d:Lde/b;
+    iput-object p1, p0, Lcom/remote/widget/view/CropImageView;->d:Lfe/b;
 
     .line 11
     .line 12

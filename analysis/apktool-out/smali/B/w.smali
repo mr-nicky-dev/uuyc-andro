@@ -1,6 +1,6 @@
 .class public final LB/w;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LH/m;
@@ -216,7 +216,7 @@
 
     .line 93
     .line 94
-    const-class v2, LB/j0;
+    const-class v2, LB/i0;
 
     .line 95
     .line 96
@@ -271,18 +271,7 @@
 
 
 # virtual methods
-.method public final j()LD/I;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, LB/w;->a:LD/g0;
-
-    .line 2
-    .line 3
-    return-object v0
-.end method
-
-.method public final k()LB/s;
+.method public final j()LB/s;
     .locals 2
 
     .line 1
@@ -320,7 +309,7 @@
     return-object v0
 .end method
 
-.method public final m()Ls/a;
+.method public final k()Ls/a;
     .locals 2
 
     .line 1
@@ -358,7 +347,18 @@
     return-object v0
 .end method
 
-.method public final n()J
+.method public final l()LD/I;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, LB/w;->a:LD/g0;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final m()J
     .locals 3
 
     .line 1
@@ -452,7 +452,7 @@
     return-object v0
 .end method
 
-.method public final q()Ls/c;
+.method public final p()Ls/c;
     .locals 2
 
     .line 1

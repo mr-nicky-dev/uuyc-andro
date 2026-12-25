@@ -1,6 +1,6 @@
 package androidx.appcompat.widget;
 
-import C0.C0259l;
+import C0.C0176l;
 import android.content.Context;
 import android.content.res.ColorStateList;
 import android.graphics.Bitmap;
@@ -12,199 +12,199 @@ import android.util.AttributeSet;
 import android.widget.ImageButton;
 import android.widget.ImageView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AppCompatImageButton extends ImageButton {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Kf.o f17794a;
+    public final Mf.n f18334a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final C0259l f17795b;
+    public final C0176l f18335b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f17796c;
+    public boolean f18336c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public AppCompatImageButton(Context context, AttributeSet attributeSet, int i10) {
-        super(context, attributeSet, i10);
+    public AppCompatImageButton(Context context, AttributeSet attributeSet, int i7) {
+        super(context, attributeSet, i7);
         N0.a(context);
-        this.f17796c = false;
+        this.f18336c = false;
         M0.a(getContext(), this);
-        Kf.o oVar = new Kf.o(this);
-        this.f17794a = oVar;
-        oVar.l(attributeSet, i10);
-        C0259l c0259l = new C0259l(this);
-        this.f17795b = c0259l;
-        c0259l.m(attributeSet, i10);
+        Mf.n nVar = new Mf.n(this);
+        this.f18334a = nVar;
+        nVar.l(attributeSet, i7);
+        C0176l c0176l = new C0176l(this);
+        this.f18335b = c0176l;
+        c0176l.m(attributeSet, i7);
     }
 
     @Override // android.widget.ImageView, android.view.View
     public final void drawableStateChanged() {
         super.drawableStateChanged();
-        Kf.o oVar = this.f17794a;
-        if (oVar != null) {
-            oVar.a();
+        Mf.n nVar = this.f18334a;
+        if (nVar != null) {
+            nVar.a();
         }
-        C0259l c0259l = this.f17795b;
-        if (c0259l != null) {
-            c0259l.e();
+        C0176l c0176l = this.f18335b;
+        if (c0176l != null) {
+            c0176l.e();
         }
     }
 
     public ColorStateList getSupportBackgroundTintList() {
-        Kf.o oVar = this.f17794a;
-        if (oVar != null) {
-            return oVar.h();
+        Mf.n nVar = this.f18334a;
+        if (nVar != null) {
+            return nVar.h();
         }
         return null;
     }
 
     public PorterDuff.Mode getSupportBackgroundTintMode() {
-        Kf.o oVar = this.f17794a;
-        if (oVar != null) {
-            return oVar.i();
+        Mf.n nVar = this.f18334a;
+        if (nVar != null) {
+            return nVar.i();
         }
         return null;
     }
 
     public ColorStateList getSupportImageTintList() {
-        Gf.i iVar;
-        C0259l c0259l = this.f17795b;
-        if (c0259l == null || (iVar = (Gf.i) c0259l.f3281d) == null) {
+        If.i iVar;
+        C0176l c0176l = this.f18335b;
+        if (c0176l == null || (iVar = (If.i) c0176l.f2982d) == null) {
             return null;
         }
-        return (ColorStateList) iVar.f6709c;
+        return (ColorStateList) iVar.f7957c;
     }
 
     public PorterDuff.Mode getSupportImageTintMode() {
-        Gf.i iVar;
-        C0259l c0259l = this.f17795b;
-        if (c0259l == null || (iVar = (Gf.i) c0259l.f3281d) == null) {
+        If.i iVar;
+        C0176l c0176l = this.f18335b;
+        if (c0176l == null || (iVar = (If.i) c0176l.f2982d) == null) {
             return null;
         }
-        return (PorterDuff.Mode) iVar.f6710d;
+        return (PorterDuff.Mode) iVar.f7958d;
     }
 
     @Override // android.widget.ImageView, android.view.View
     public final boolean hasOverlappingRendering() {
-        return !(((ImageView) this.f17795b.f3280c).getBackground() instanceof RippleDrawable) && super.hasOverlappingRendering();
+        return !(((ImageView) this.f18335b.f2981c).getBackground() instanceof RippleDrawable) && super.hasOverlappingRendering();
     }
 
     @Override // android.view.View
     public void setBackgroundDrawable(Drawable drawable) {
         super.setBackgroundDrawable(drawable);
-        Kf.o oVar = this.f17794a;
-        if (oVar != null) {
-            oVar.n();
+        Mf.n nVar = this.f18334a;
+        if (nVar != null) {
+            nVar.n();
         }
     }
 
     @Override // android.view.View
-    public void setBackgroundResource(int i10) {
-        super.setBackgroundResource(i10);
-        Kf.o oVar = this.f17794a;
-        if (oVar != null) {
-            oVar.o(i10);
+    public void setBackgroundResource(int i7) {
+        super.setBackgroundResource(i7);
+        Mf.n nVar = this.f18334a;
+        if (nVar != null) {
+            nVar.o(i7);
         }
     }
 
     @Override // android.widget.ImageView
     public void setImageBitmap(Bitmap bitmap) {
         super.setImageBitmap(bitmap);
-        C0259l c0259l = this.f17795b;
-        if (c0259l != null) {
-            c0259l.e();
+        C0176l c0176l = this.f18335b;
+        if (c0176l != null) {
+            c0176l.e();
         }
     }
 
     @Override // android.widget.ImageView
     public void setImageDrawable(Drawable drawable) {
-        C0259l c0259l = this.f17795b;
-        if (c0259l != null && drawable != null && !this.f17796c) {
-            c0259l.f3279b = drawable.getLevel();
+        C0176l c0176l = this.f18335b;
+        if (c0176l != null && drawable != null && !this.f18336c) {
+            c0176l.f2980b = drawable.getLevel();
         }
         super.setImageDrawable(drawable);
-        if (c0259l != null) {
-            c0259l.e();
-            if (this.f17796c) {
+        if (c0176l != null) {
+            c0176l.e();
+            if (this.f18336c) {
                 return;
             }
-            ImageView imageView = (ImageView) c0259l.f3280c;
+            ImageView imageView = (ImageView) c0176l.f2981c;
             if (imageView.getDrawable() != null) {
-                imageView.getDrawable().setLevel(c0259l.f3279b);
+                imageView.getDrawable().setLevel(c0176l.f2980b);
             }
         }
     }
 
     @Override // android.widget.ImageView
-    public void setImageLevel(int i10) {
-        super.setImageLevel(i10);
-        this.f17796c = true;
+    public void setImageLevel(int i7) {
+        super.setImageLevel(i7);
+        this.f18336c = true;
     }
 
     @Override // android.widget.ImageView
-    public void setImageResource(int i10) {
-        C0259l c0259l = this.f17795b;
-        ImageView imageView = (ImageView) c0259l.f3280c;
-        if (i10 != 0) {
-            Drawable drawableW = p020b5.b.w(imageView.getContext(), i10);
-            if (drawableW != null) {
-                AbstractC1082b0.a(drawableW);
+    public void setImageResource(int i7) {
+        C0176l c0176l = this.f18335b;
+        ImageView imageView = (ImageView) c0176l.f2981c;
+        if (i7 != 0) {
+            Drawable drawableO = p179m5.a.o(imageView.getContext(), i7);
+            if (drawableO != null) {
+                AbstractC1114b0.a(drawableO);
             }
-            imageView.setImageDrawable(drawableW);
+            imageView.setImageDrawable(drawableO);
         } else {
             imageView.setImageDrawable(null);
         }
-        c0259l.e();
+        c0176l.e();
     }
 
     @Override // android.widget.ImageView
     public void setImageURI(Uri uri) {
         super.setImageURI(uri);
-        C0259l c0259l = this.f17795b;
-        if (c0259l != null) {
-            c0259l.e();
+        C0176l c0176l = this.f18335b;
+        if (c0176l != null) {
+            c0176l.e();
         }
     }
 
     public void setSupportBackgroundTintList(ColorStateList colorStateList) {
-        Kf.o oVar = this.f17794a;
-        if (oVar != null) {
-            oVar.t(colorStateList);
+        Mf.n nVar = this.f18334a;
+        if (nVar != null) {
+            nVar.t(colorStateList);
         }
     }
 
     public void setSupportBackgroundTintMode(PorterDuff.Mode mode) {
-        Kf.o oVar = this.f17794a;
-        if (oVar != null) {
-            oVar.u(mode);
+        Mf.n nVar = this.f18334a;
+        if (nVar != null) {
+            nVar.u(mode);
         }
     }
 
     public void setSupportImageTintList(ColorStateList colorStateList) {
-        C0259l c0259l = this.f17795b;
-        if (c0259l != null) {
-            if (((Gf.i) c0259l.f3281d) == null) {
-                c0259l.f3281d = new Gf.i();
+        C0176l c0176l = this.f18335b;
+        if (c0176l != null) {
+            if (((If.i) c0176l.f2982d) == null) {
+                c0176l.f2982d = new If.i();
             }
-            Gf.i iVar = (Gf.i) c0259l.f3281d;
-            iVar.f6709c = colorStateList;
-            iVar.f6708b = true;
-            c0259l.e();
+            If.i iVar = (If.i) c0176l.f2982d;
+            iVar.f7957c = colorStateList;
+            iVar.f7956b = true;
+            c0176l.e();
         }
     }
 
     public void setSupportImageTintMode(PorterDuff.Mode mode) {
-        C0259l c0259l = this.f17795b;
-        if (c0259l != null) {
-            if (((Gf.i) c0259l.f3281d) == null) {
-                c0259l.f3281d = new Gf.i();
+        C0176l c0176l = this.f18335b;
+        if (c0176l != null) {
+            if (((If.i) c0176l.f2982d) == null) {
+                c0176l.f2982d = new If.i();
             }
-            Gf.i iVar = (Gf.i) c0259l.f3281d;
-            iVar.f6710d = mode;
-            iVar.f6707a = true;
-            c0259l.e();
+            If.i iVar = (If.i) c0176l.f2982d;
+            iVar.f7958d = mode;
+            iVar.f7955a = true;
+            c0176l.e();
         }
     }
 }

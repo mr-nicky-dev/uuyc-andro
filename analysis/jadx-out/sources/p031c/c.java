@@ -1,28 +1,28 @@
 package p031c;
 
-import Oe.k;
+import Qe.k;
 import androidx.fragment.app.G;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class c implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f21899a;
+    public final /* synthetic */ int f21192a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ G f21900b;
+    public final /* synthetic */ G f21193b;
 
-    public /* synthetic */ c(G g10, int i10) {
-        this.f21899a = i10;
-        this.f21900b = g10;
+    public /* synthetic */ c(G g10, int i7) {
+        this.f21192a = i7;
+        this.f21193b = g10;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        switch (this.f21899a) {
+        switch (this.f21192a) {
             case 0:
-                this.f21900b.invalidateOptionsMenu();
+                this.f21193b.invalidateOptionsMenu();
                 return;
             default:
                 try {

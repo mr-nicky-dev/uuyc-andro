@@ -21,12 +21,12 @@ import java.util.Iterator;
 import java.util.Locale;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ApplicationHandler extends Application {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static Map<String, SdkApplication> f27243a = new HashMap();
+    private static Map<String, SdkApplication> f26472a = new HashMap();
 
     private static String a(Context context) {
         int iAvailable;
@@ -107,11 +107,11 @@ public class ApplicationHandler extends Application {
                 Log.d("ApplicationHandler", "Class.forName(" + str2 + ")");
                 Constructor<?>[] constructors = Class.forName(str2).getConstructors();
                 if (constructors != null) {
-                    for (int i10 = 0; i10 < constructors.length; i10++) {
-                        Type[] genericParameterTypes = constructors[i10].getGenericParameterTypes();
+                    for (int i7 = 0; i7 < constructors.length; i7++) {
+                        Type[] genericParameterTypes = constructors[i7].getGenericParameterTypes();
                         if (genericParameterTypes != null && genericParameterTypes.length == 1) {
-                            SdkApplication sdkApplication = (SdkApplication) constructors[i10].newInstance(context);
-                            f27243a.put(sdkApplication.getChannel(), sdkApplication);
+                            SdkApplication sdkApplication = (SdkApplication) constructors[i7].newInstance(context);
+                            f26472a.put(sdkApplication.getChannel(), sdkApplication);
                             break;
                         }
                     }
@@ -159,24 +159,24 @@ public class ApplicationHandler extends Application {
     }
 
     public static SdkApplication getSdkApplication(String str) {
-        return f27243a.get(str);
+        return f26472a.get(str);
     }
 
     public static void handleOnApplicationAttachBaseContext(Context context) {
         b(context);
-        Log.d("ApplicationHandler", "sdkMap size:" + f27243a.size());
-        Iterator<String> it = f27243a.keySet().iterator();
+        Log.d("ApplicationHandler", "sdkMap size:" + f26472a.size());
+        Iterator<String> it = f26472a.keySet().iterator();
         while (it.hasNext()) {
-            f27243a.get(it.next()).handleOnApplicationAttachBaseContext(context);
+            f26472a.get(it.next()).handleOnApplicationAttachBaseContext(context);
         }
     }
 
     public static void handleOnApplicationConfigurationChanged(Context context, Application application, Configuration configuration) {
-        Log.d("ApplicationHandler", "sdkMap size:" + f27243a.size());
+        Log.d("ApplicationHandler", "sdkMap size:" + f26472a.size());
         try {
-            Iterator<String> it = f27243a.keySet().iterator();
+            Iterator<String> it = f26472a.keySet().iterator();
             while (it.hasNext()) {
-                f27243a.get(it.next()).handleOnApplicationConfigurationChanged(context, application, configuration);
+                f26472a.get(it.next()).handleOnApplicationConfigurationChanged(context, application, configuration);
             }
         } catch (Throwable th) {
             UniSdkUtils.w("ApplicationHandler", th.getMessage());
@@ -184,11 +184,11 @@ public class ApplicationHandler extends Application {
     }
 
     public static void handleOnApplicationLowMemory(Context context, Application application) {
-        Log.d("ApplicationHandler", "sdkMap size:" + f27243a.size());
+        Log.d("ApplicationHandler", "sdkMap size:" + f26472a.size());
         try {
-            Iterator<String> it = f27243a.keySet().iterator();
+            Iterator<String> it = f26472a.keySet().iterator();
             while (it.hasNext()) {
-                f27243a.get(it.next()).handleOnApplicationLowMemory(context, application);
+                f26472a.get(it.next()).handleOnApplicationLowMemory(context, application);
             }
         } catch (Throwable th) {
             UniSdkUtils.w("ApplicationHandler", th.getMessage());
@@ -196,37 +196,37 @@ public class ApplicationHandler extends Application {
     }
 
     public static void handleOnApplicationOnCreate(Context context) {
-        Log.i("ApplicationHandler", "sdkMap size:" + f27243a.size());
-        if (f27243a.isEmpty()) {
+        Log.i("ApplicationHandler", "sdkMap size:" + f26472a.size());
+        if (f26472a.isEmpty()) {
             Log.i("ApplicationHandler", "sdkMap.isEmpty");
             b(context);
         }
-        Log.i("ApplicationHandler", "sdkMap size:" + f27243a.size());
-        Iterator<String> it = f27243a.keySet().iterator();
+        Log.i("ApplicationHandler", "sdkMap size:" + f26472a.size());
+        Iterator<String> it = f26472a.keySet().iterator();
         while (it.hasNext()) {
-            f27243a.get(it.next()).handleOnApplicationOnCreate(context);
+            f26472a.get(it.next()).handleOnApplicationOnCreate(context);
         }
         a();
     }
 
     public static void handleOnApplicationTerminate(Context context, Application application) {
-        Log.d("ApplicationHandler", "sdkMap size:" + f27243a.size());
+        Log.d("ApplicationHandler", "sdkMap size:" + f26472a.size());
         try {
-            Iterator<String> it = f27243a.keySet().iterator();
+            Iterator<String> it = f26472a.keySet().iterator();
             while (it.hasNext()) {
-                f27243a.get(it.next()).handleOnApplicationTerminate(context, application);
+                f26472a.get(it.next()).handleOnApplicationTerminate(context, application);
             }
         } catch (Throwable th) {
             UniSdkUtils.w("ApplicationHandler", th.getMessage());
         }
     }
 
-    public static void handleOnApplicationTrimMemory(Context context, Application application, int i10) {
-        Log.d("ApplicationHandler", "sdkMap size:" + f27243a.size());
+    public static void handleOnApplicationTrimMemory(Context context, Application application, int i7) {
+        Log.d("ApplicationHandler", "sdkMap size:" + f26472a.size());
         try {
-            Iterator<String> it = f27243a.keySet().iterator();
+            Iterator<String> it = f26472a.keySet().iterator();
             while (it.hasNext()) {
-                f27243a.get(it.next()).handleOnApplicationTrimMemory(context, application, i10);
+                f26472a.get(it.next()).handleOnApplicationTrimMemory(context, application, i7);
             }
         } catch (Throwable th) {
             UniSdkUtils.w("ApplicationHandler", th.getMessage());
@@ -266,32 +266,32 @@ public class ApplicationHandler extends Application {
     }
 
     @Override // android.app.Application, android.content.ComponentCallbacks2
-    public void onTrimMemory(int i10) {
-        super.onTrimMemory(i10);
-        handleOnApplicationTrimMemory(getApplicationContext(), this, i10);
+    public void onTrimMemory(int i7) {
+        super.onTrimMemory(i7);
+        handleOnApplicationTrimMemory(getApplicationContext(), this, i7);
     }
 
     public static void handleOnApplicationAttachBaseContext(Context context, Application application) {
         Log.i("ApplicationHandler", "ApplicationHandler [handleOnApplicationAttachBaseContext]");
         b(context);
-        Log.i("ApplicationHandler", "sdkMap size:" + f27243a.size());
-        for (String str : f27243a.keySet()) {
-            f27243a.get(str).handleOnApplicationAttachBaseContext(context, application);
-            f27243a.get(str).handleOnApplicationAttachBaseContext(context);
+        Log.i("ApplicationHandler", "sdkMap size:" + f26472a.size());
+        for (String str : f26472a.keySet()) {
+            f26472a.get(str).handleOnApplicationAttachBaseContext(context, application);
+            f26472a.get(str).handleOnApplicationAttachBaseContext(context);
         }
     }
 
     public static void handleOnApplicationOnCreate(Context context, Application application) {
         String[] strArrSplit;
-        Log.i("ApplicationHandler", "sdkMap size:" + f27243a.size());
-        if (f27243a.isEmpty()) {
+        Log.i("ApplicationHandler", "sdkMap size:" + f26472a.size());
+        if (f26472a.isEmpty()) {
             Log.i("ApplicationHandler", "sdkMap.isEmpty");
             b(context);
         }
-        Log.i("ApplicationHandler", "sdkMap size:" + f27243a.size());
-        for (String str : f27243a.keySet()) {
-            f27243a.get(str).handleOnApplicationOnCreate(context, application);
-            f27243a.get(str).handleOnApplicationOnCreate(context);
+        Log.i("ApplicationHandler", "sdkMap size:" + f26472a.size());
+        for (String str : f26472a.keySet()) {
+            f26472a.get(str).handleOnApplicationOnCreate(context, application);
+            f26472a.get(str).handleOnApplicationOnCreate(context);
         }
         a();
         Log.i("ApplicationHandler", "ApplicationHandler [handleOnApplicationOnCreate]");
@@ -324,7 +324,7 @@ public class ApplicationHandler extends Application {
     }
 
     private static void a() {
-        Map<String, SdkApplication> map = f27243a;
+        Map<String, SdkApplication> map = f26472a;
         if (map != null) {
             map.clear();
         }

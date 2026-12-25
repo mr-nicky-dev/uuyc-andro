@@ -1,30 +1,31 @@
 package org.koin.androidx.scope;
 
-import Oe.k;
+import Ae.q;
+import Qe.k;
+import U3.f;
 import android.os.Bundle;
 import android.view.View;
 import androidx.fragment.app.Fragment;
 import com.sensorsdata.analytics.android.autotrack.aop.FragmentTrackHelper;
 import com.sensorsdata.analytics.android.sdk.SensorsDataInstrumented;
-import fg.a;
-import gg.d;
-import p357ye.p;
+import hg.a;
+import p099g9.J;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class ScopeFragment extends Fragment implements a {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final p f42959b;
+    public final q f43386b;
 
     public ScopeFragment() {
         super(0);
-        this.f42959b = p179m5.a.K(new d(0, this));
+        this.f43386b = f.J(new J(6, this));
     }
 
-    @Override // fg.a
-    public final ug.a e() {
-        return (ug.a) this.f42959b.getValue();
+    @Override // hg.a
+    public final wg.a e() {
+        return (wg.a) this.f43386b.getValue();
     }
 
     @Override // androidx.fragment.app.Fragment

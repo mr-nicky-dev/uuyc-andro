@@ -1,6 +1,6 @@
 .class public final LD1/a;
 .super Landroid/text/SegmentFinder;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -34,7 +34,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Lt8/a;->k(I)I
+    invoke-virtual {v0, p1}, Lt8/a;->f(I)I
 
     .line 4
     .line 5
@@ -53,7 +53,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Lt8/a;->b(I)I
+    invoke-virtual {v0, p1}, Lt8/a;->a(I)I
 
     .line 4
     .line 5
@@ -72,7 +72,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Lt8/a;->e(I)I
+    invoke-virtual {v0, p1}, Lt8/a;->b(I)I
 
     .line 4
     .line 5
@@ -91,7 +91,7 @@
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1}, Lt8/a;->j(I)I
+    invoke-virtual {v0, p1}, Lt8/a;->d(I)I
 
     .line 4
     .line 5

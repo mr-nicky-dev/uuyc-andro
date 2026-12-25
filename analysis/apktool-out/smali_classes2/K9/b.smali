@@ -1,23 +1,23 @@
 .class public final synthetic LK9/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/f;
+.implements LPe/a;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lm9/m;
+.field public final synthetic b:LPe/d;
 
-.field public final synthetic c:Z
+.field public final synthetic c:LS8/e;
 
-.field public final synthetic d:I
+.field public final synthetic d:LF0/b0;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lm9/m;ZII)V
+.method public synthetic constructor <init>(LPe/d;LS8/e;LF0/b0;I)V
     .locals 0
 
     .line 1
@@ -25,15 +25,15 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, LK9/b;->b:Lm9/m;
+    iput-object p1, p0, LK9/b;->b:LPe/d;
 
     .line 4
     .line 5
-    iput-boolean p2, p0, LK9/b;->c:Z
+    iput-object p2, p0, LK9/b;->c:LS8/e;
 
     .line 6
     .line 7
-    iput p3, p0, LK9/b;->d:I
+    iput-object p3, p0, LK9/b;->d:LF0/b0;
 
     .line 8
     .line 9
@@ -47,7 +47,7 @@
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+.method public final invoke()Ljava/lang/Object;
     .locals 2
 
     .line 1
@@ -55,94 +55,76 @@
 
     .line 2
     .line 3
-    check-cast p1, LF0/q;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    check-cast p2, Ljava/lang/Integer;
-
     .line 6
+    iget-object v0, p0, LK9/b;->d:LF0/b0;
+
     .line 7
-    invoke-virtual {p2}, Ljava/lang/Integer;->intValue()I
-
     .line 8
-    .line 9
-    .line 10
-    packed-switch v0, :pswitch_data_0
+    const/4 v1, 0x0
 
+    .line 9
+    invoke-interface {v0, v1}, LF0/b0;->setValue(Ljava/lang/Object;)V
+
+    .line 10
     .line 11
     .line 12
+    iget-object v0, p0, LK9/b;->b:LPe/d;
+
     .line 13
-    iget p2, p0, LK9/b;->d:I
-
     .line 14
+    iget-object v1, p0, LK9/b;->c:LS8/e;
+
     .line 15
-    or-int/lit8 p2, p2, 0x1
-
     .line 16
-    .line 17
-    invoke-static {p2}, LF0/b;->t(I)I
+    invoke-interface {v0, v1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 17
     .line 18
     .line 19
-    .line 20
-    move-result p2
+    :goto_0
+    sget-object v0, LAe/C;->a:LAe/C;
 
+    .line 20
     .line 21
-    iget-object v0, p0, LK9/b;->b:Lm9/m;
+    return-object v0
 
     .line 22
-    .line 23
-    iget-boolean v1, p0, LK9/b;->c:Z
+    :pswitch_0
+    iget-object v0, p0, LK9/b;->d:LF0/b0;
 
+    .line 23
     .line 24
+    const/4 v1, 0x0
+
     .line 25
-    invoke-static {v0, v1, p1, p2}, Lw7/c;->d(Lm9/m;ZLF0/q;I)V
+    invoke-interface {v0, v1}, LF0/b0;->setValue(Ljava/lang/Object;)V
 
     .line 26
     .line 27
     .line 28
-    :goto_0
-    sget-object p1, Lye/A;->a:Lye/A;
+    iget-object v0, p0, LK9/b;->b:LPe/d;
 
     .line 29
     .line 30
-    return-object p1
+    iget-object v1, p0, LK9/b;->c:LS8/e;
 
     .line 31
-    :pswitch_0
-    iget p2, p0, LK9/b;->d:I
-
     .line 32
-    .line 33
-    or-int/lit8 p2, p2, 0x1
+    invoke-interface {v0, v1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 33
     .line 34
     .line 35
-    invoke-static {p2}, LF0/b;->t(I)I
-
-    .line 36
-    .line 37
-    .line 38
-    move-result p2
-
-    .line 39
-    iget-object v0, p0, LK9/b;->b:Lm9/m;
-
-    .line 40
-    .line 41
-    iget-boolean v1, p0, LK9/b;->c:Z
-
-    .line 42
-    .line 43
-    invoke-static {v0, v1, p1, p2}, Lw7/c;->d(Lm9/m;ZLF0/q;I)V
-
-    .line 44
-    .line 45
-    .line 46
     goto :goto_0
 
-    .line 47
+    .line 36
+    nop
+
+    .line 37
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

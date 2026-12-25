@@ -1,1089 +1,1981 @@
 package p179m5;
 
-import Af.a0;
-import Be.a;
-import C0.T;
-import C0.U;
-import F0.C0427b;
-import F0.C0449m;
-import F0.C0456p0;
-import F0.C0457q;
-import F0.InterfaceC0446k0;
-import F1.z;
-import N0.e;
-import N1.c;
-import Oe.k;
-import Oe.w;
-import R8.b;
-import Xe.o;
-import Z.AbstractC0978a;
+import Ae.C;
+import Be.t;
+import Bf.a;
+import Bf.c;
+import C0.u0;
+import Cf.Y;
+import Ee.j;
+import F.h;
+import F0.C0465b;
+import F0.C0487m;
+import F0.C0494p0;
+import F0.C0495q;
+import F0.InterfaceC0466b0;
+import F0.InterfaceC0484k0;
+import F0.R0;
+import F0.W;
+import G8.x;
+import M3.u;
+import N1.o;
+import Pe.f;
+import Qe.i;
+import Qe.k;
+import S0.g;
+import S0.m;
+import S0.p;
+import Wd.AbstractC0907z;
+import Z.AbstractC0945a;
 import Z0.I;
+import Z0.r;
+import Z0.w;
 import android.content.Context;
-import android.content.pm.PackageManager;
-import android.graphics.Typeface;
-import android.os.Build;
+import android.database.Cursor;
 import android.os.LocaleList;
 import android.text.Spannable;
+import android.text.TextUtils;
 import android.text.style.AbsoluteSizeSpan;
 import android.text.style.ForegroundColorSpan;
 import android.text.style.LocaleSpan;
 import android.text.style.RelativeSizeSpan;
-import com.remote.app.model.mumu.MuMuPerformanceItem;
-import com.remote.app.model.mumu.MuMuRenderModeItem;
-import com.remote.app.model.mumu.MuMuResolutionItem;
-import com.remote.app.model.mumu.MuMuSettings;
-import com.remote.app.model.mumu.MuMuSettingsKeys;
-import com.remote.app.model.mumu.MuMuSettingsRange;
+import android.util.Log;
+import androidx.compose.foundation.layout.FillElement;
+import androidx.compose.foundation.layout.b;
+import androidx.compose.ui.draw.ShadowGraphicsLayerElement;
+import com.tencent.mm.opensdk.modelmsg.WXMediaMessage;
 import java.io.IOException;
+import java.io.RandomAccessFile;
 import java.lang.reflect.Method;
-import java.math.BigDecimal;
-import java.math.RoundingMode;
-import java.nio.ByteBuffer;
-import java.nio.ByteOrder;
-import java.nio.MappedByteBuffer;
-import java.text.ParseException;
-import java.text.ParsePosition;
 import java.util.ArrayList;
 import java.util.Arrays;
-import java.util.Calendar;
-import java.util.Collection;
-import java.util.Date;
-import java.util.GregorianCalendar;
-import java.util.HashMap;
+import java.util.Collections;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
-import java.util.TimeZone;
-import org.json.JSONObject;
-import p010aa.h;
-import p027bc.C1389s4;
-import p027bc.C1407u4;
-import p027bc.C1425w4;
-import p027bc.K3;
-import p027bc.M6;
-import p027bc.O6;
-import p027bc.W3;
-import p027bc.Y5;
-import p032c0.c0;
-import p111ha.s;
-import p155kb.C2199t;
-import p155kb.C2202w;
-import p155kb.O;
+import java.util.Random;
+import p032c0.m0;
+import p104gf.B;
+import p104gf.C1967y;
+import p104gf.D;
+import p104gf.H;
+import p104gf.O;
+import p104gf.z0;
+import p120i0.AbstractC2001h;
+import p120i0.AbstractC2006m;
+import p120i0.J;
+import p120i0.M;
+import p120i0.Q;
+import p120i0.S;
+import p120i0.T;
+import p179m5.d;
+import p185mb.X;
+import p189mf.n;
 import p204o1.P;
-import p223p4.g;
-import p236q1.A;
-import p236q1.C2286h;
-import p236q1.C2287i;
-import p236q1.InterfaceC2288j;
-import p258rc.i;
-import p286u.AbstractC2594p;
-import p297ua.b0;
-import p298ub.AbstractC2649v;
-import p298ub.EnumC2646s;
-import p298ub.F;
-import p298ub.K;
-import p357ye.p;
-import p357ye.t;
-import p357ye.v;
-import p358yf.f;
-import p370ze.l;
-import p370ze.m;
+import p233q0.e;
+import p234q1.A;
+import p234q1.C2295h;
+import p234q1.C2296i;
+import p234q1.InterfaceC2297j;
+import p287u.AbstractC2552p;
+import p325wb.C2684h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class d {
-    public static final boolean A(K k, long j) {
-        k.e(k, "<this>");
-        if (k.f47221i) {
-            return true;
-        }
-        long j10 = j - k.f47219g;
-        return j10 >= 0 && j10 >= k.f47214b - k.f47218f;
-    }
+public abstract class d implements c, a {
 
-    public static final MuMuSettings B(C1389s4 c1389s4, MuMuSettingsRange muMuSettingsRange) {
-        Object next;
-        Object next2;
-        k.e(c1389s4, "<this>");
-        ArrayList arrayList = muMuSettingsRange.f29042c;
-        ArrayList arrayList2 = muMuSettingsRange.f29041b;
-        ArrayList arrayList3 = muMuSettingsRange.f29043d;
-        C1407u4 c1407u4 = c1389s4.f21715f;
-        Object obj = null;
-        String str = c1407u4 != null ? c1407u4.f21755e : null;
-        if (str == null) {
-            str = "";
-        }
-        Iterator it = arrayList2.iterator();
-        do {
-            if (!it.hasNext()) {
-                next = null;
-                break;
-            }
-            next = it.next();
-        } while (!k.a(((MuMuRenderModeItem) next).f29017a, str));
-        MuMuRenderModeItem muMuRenderModeItem = (MuMuRenderModeItem) next;
-        if (muMuRenderModeItem == null) {
-            muMuRenderModeItem = (MuMuRenderModeItem) l.o0(arrayList2);
-        }
-        MuMuRenderModeItem muMuRenderModeItem2 = muMuRenderModeItem;
-        M6 m10 = c1389s4.f21716g;
-        String str2 = m10 != null ? m10.f20903g : null;
-        if (str2 == null) {
-            str2 = "";
-        }
-        Iterator it2 = arrayList.iterator();
-        do {
-            if (!it2.hasNext()) {
-                next2 = null;
-                break;
-            }
-            next2 = it2.next();
-        } while (!k.a(((MuMuPerformanceItem) next2).f29013a, str2));
-        MuMuPerformanceItem muMuPerformanceItem = (MuMuPerformanceItem) next2;
-        if (muMuPerformanceItem == null) {
-            muMuPerformanceItem = (MuMuPerformanceItem) l.o0(arrayList);
-        }
-        MuMuPerformanceItem muMuPerformanceItem2 = muMuPerformanceItem;
-        O6 o10 = c1389s4.f21717h;
-        String str3 = o10 != null ? o10.f20948h : null;
-        String str4 = str3 != null ? str3 : "";
-        for (Object obj2 : arrayList3) {
-            if (k.a(((MuMuResolutionItem) obj2).f29019a, str4)) {
-                obj = obj2;
-                break;
-            }
-        }
-        MuMuResolutionItem muMuResolutionItem = (MuMuResolutionItem) obj;
-        if (muMuResolutionItem == null) {
-            muMuResolutionItem = (MuMuResolutionItem) l.o0(arrayList3);
-        }
-        p pVar = s.f37025a;
-        int i10 = s.f(false).f17344a;
-        int i11 = s.f(false).f17345b;
-        int iE = s.e();
-        int i12 = muMuSettingsRange.f29047h;
-        if (i10 <= i12 && i10 >= (i12 = muMuSettingsRange.f29046g)) {
-            int i13 = muMuSettingsRange.j;
-            if (i11 <= i13 && i11 >= (i13 = muMuSettingsRange.f29048i)) {
-                int i14 = muMuSettingsRange.k;
-                if (iE < i14) {
-                    iE = i14;
-                } else {
-                    int i15 = muMuSettingsRange.f29049l;
-                    if (iE > i15) {
-                        iE = i15;
-                    }
-                }
-            } else {
-                double d9 = (((double) i13) * 1.0d) / ((double) i11);
-                i10 = (int) (((double) i10) * d9);
-                iE = (int) (d9 * ((double) iE));
-                i11 = i13;
-            }
-        } else {
-            double d10 = (((double) i12) * 1.0d) / ((double) i10);
-            i11 = (int) (((double) i11) * d10);
-            iE = (int) (d10 * ((double) iE));
-            i10 = i12;
-        }
-        boolean z = muMuResolutionItem.f29020b == i10 && muMuResolutionItem.f29021c == i11 && muMuResolutionItem.f29022d == iE;
-        MuMuResolutionItem muMuResolutionItem2 = new MuMuResolutionItem("_follow_device_", i10, i11, iE);
-        arrayList3.add(0, muMuResolutionItem2);
-        return new MuMuSettings(c1389s4.f21713d, muMuRenderModeItem2, muMuPerformanceItem2, z ? muMuResolutionItem2 : muMuResolutionItem, false);
-    }
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static Method f41385a;
 
-    public static final void C(C1389s4 c1389s4) {
-        k.e(c1389s4, "<this>");
-        C1407u4 c1407u4 = c1389s4.f21715f;
-        String str = c1407u4 != null ? c1407u4.f21754d : null;
-        if (str == null) {
-            str = "";
-        }
-        M6 m10 = c1389s4.f21716g;
-        String str2 = m10 != null ? m10.f20900d : null;
-        if (str2 == null) {
-            str2 = "";
-        }
-        String str3 = m10 != null ? m10.f20901e : null;
-        if (str3 == null) {
-            str3 = "";
-        }
-        String str4 = m10 != null ? m10.f20902f : null;
-        if (str4 == null) {
-            str4 = "";
-        }
-        O6 o10 = c1389s4.f21717h;
-        String str5 = o10 != null ? o10.f20944d : null;
-        if (str5 == null) {
-            str5 = "";
-        }
-        String str6 = o10 != null ? o10.f20945e : null;
-        if (str6 == null) {
-            str6 = "";
-        }
-        String str7 = o10 != null ? o10.f20946f : null;
-        if (str7 == null) {
-            str7 = "";
-        }
-        String str8 = o10 != null ? o10.f20947g : null;
-        String str9 = str8 != null ? str8 : "";
-        String str10 = str;
-        new MuMuSettingsKeys(str10, str2, str3, str4, str5, str6, str7, str9, 14433);
-    }
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public static Context f41386b;
 
-    /* JADX WARN: Code duplicated, block: B:42:0x00b9  */
-    /* JADX WARN: Code duplicated, block: B:53:0x00d1  */
-    public static final MuMuSettingsRange D(C1389s4 c1389s4) {
-        W3 w4;
-        W3 w10;
-        W3 w11;
-        W3 w12;
-        W3 w13;
-        W3 w14;
+    /* JADX WARN: Code duplicated, block: B:100:0x01e8  */
+    /* JADX WARN: Code duplicated, block: B:103:0x01f5  */
+    /* JADX WARN: Code duplicated, block: B:105:0x0203  */
+    /* JADX WARN: Code duplicated, block: B:108:0x0233  */
+    /* JADX WARN: Code duplicated, block: B:109:0x0237  */
+    /* JADX WARN: Code duplicated, block: B:112:0x0244  */
+    /* JADX WARN: Code duplicated, block: B:114:0x0252  */
+    /* JADX WARN: Code duplicated, block: B:117:0x029b  */
+    /* JADX WARN: Code duplicated, block: B:118:0x029f  */
+    /* JADX WARN: Code duplicated, block: B:121:0x02ac  */
+    /* JADX WARN: Code duplicated, block: B:123:0x02ba  */
+    /* JADX WARN: Code duplicated, block: B:127:0x02d7  */
+    /* JADX WARN: Code duplicated, block: B:129:0x02fa  */
+    /* JADX WARN: Code duplicated, block: B:130:0x02fc  */
+    /* JADX WARN: Code duplicated, block: B:133:0x0309 A[ADDED_TO_REGION] */
+    /* JADX WARN: Code duplicated, block: B:136:0x030f  */
+    /* JADX WARN: Code duplicated, block: B:140:0x0372  */
+    /* JADX WARN: Code duplicated, block: B:142:0x03b0  */
+    /* JADX WARN: Code duplicated, block: B:145:0x03be  */
+    /* JADX WARN: Code duplicated, block: B:147:0x03ff  */
+    /* JADX WARN: Code duplicated, block: B:150:0x040c  */
+    /* JADX WARN: Code duplicated, block: B:152:0x0447  */
+    /* JADX WARN: Code duplicated, block: B:153:0x0449  */
+    /* JADX WARN: Code duplicated, block: B:156:0x0450 A[ADDED_TO_REGION] */
+    /* JADX WARN: Code duplicated, block: B:159:0x0456  */
+    /* JADX WARN: Code duplicated, block: B:162:0x0485  */
+    /* JADX WARN: Code duplicated, block: B:165:0x04b9  */
+    /* JADX WARN: Code duplicated, block: B:166:0x04bd  */
+    /* JADX WARN: Code duplicated, block: B:169:0x04d0  */
+    /* JADX WARN: Code duplicated, block: B:171:0x04de  */
+    /* JADX WARN: Code duplicated, block: B:174:0x04e8  */
+    /* JADX WARN: Code duplicated, block: B:176:0x0509  */
+    /* JADX WARN: Code duplicated, block: B:178:0x0570  */
+    /* JADX WARN: Code duplicated, block: B:181:0x057d  */
+    /* JADX WARN: Code duplicated, block: B:183:0x0353 A[EDGE_INSN: B:183:0x0353->B:138:0x0353 BREAK  A[LOOP:0: B:125:0x02ce->B:137:0x031b], SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:186:? A[RETURN, SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:38:0x0097  */
+    /* JADX WARN: Code duplicated, block: B:39:0x009a  */
+    /* JADX WARN: Code duplicated, block: B:42:0x00a2  */
+    /* JADX WARN: Code duplicated, block: B:43:0x00a9  */
+    /* JADX WARN: Code duplicated, block: B:45:0x00b1  */
+    /* JADX WARN: Code duplicated, block: B:46:0x00b4  */
+    /* JADX WARN: Code duplicated, block: B:50:0x00bc  */
+    /* JADX WARN: Code duplicated, block: B:51:0x00c5  */
+    /* JADX WARN: Code duplicated, block: B:53:0x00cf  */
+    /* JADX WARN: Code duplicated, block: B:54:0x00d2  */
+    /* JADX WARN: Code duplicated, block: B:58:0x00dc  */
+    /* JADX WARN: Code duplicated, block: B:59:0x00df  */
+    /* JADX WARN: Code duplicated, block: B:66:0x00f3  */
+    /* JADX WARN: Code duplicated, block: B:69:0x00fc  */
+    /* JADX WARN: Code duplicated, block: B:79:0x011d  */
+    /* JADX WARN: Code duplicated, block: B:81:0x0121  */
+    /* JADX WARN: Code duplicated, block: B:83:0x0142  */
+    /* JADX WARN: Code duplicated, block: B:84:0x0146  */
+    /* JADX WARN: Code duplicated, block: B:86:0x0149  */
+    /* JADX WARN: Code duplicated, block: B:87:0x0154  */
+    /* JADX WARN: Code duplicated, block: B:90:0x0189  */
+    /* JADX WARN: Code duplicated, block: B:91:0x018d  */
+    /* JADX WARN: Code duplicated, block: B:94:0x01a0  */
+    /* JADX WARN: Code duplicated, block: B:96:0x01ae  */
+    /* JADX WARN: Code duplicated, block: B:99:0x01e4  */
+    public static final void F(final List list, final f fVar, final Pe.a aVar, final Pe.a aVar2, final p pVar, final Pe.a aVar3, p049d1.a aVar4, final Pe.a aVar5, float f10, long j, final int i7, C0495q c0495q, final int i10, final int i11) {
+        p049d1.a aVarA;
+        int i12;
+        int i13;
+        int i14;
+        float f11;
+        int i15;
+        int i16;
+        int i17;
+        int i18;
+        int i19;
+        char c10;
+        boolean z;
+        final long j10;
+        final float f12;
+        final p049d1.a aVar6;
+        C0494p0 c0494p0R;
+        float f13;
+        int i20;
+        long jT;
+        p049d1.a aVar7;
+        int i21;
+        int iHashCode;
+        p049d1.a aVar8;
+        A a10;
+        C2295h c2295h;
+        m mVar;
+        long j11;
+        float f14;
+        int iHashCode2;
+        m0 m0VarE;
+        int iHashCode3;
+        float f15;
+        float f16;
+        int iHashCode4;
+        Iterator it;
+        boolean zHasNext;
+        W w4;
+        C0495q c0495q2;
+        boolean zC;
+        b bVar;
+        boolean z2;
+        boolean z10;
+        boolean z11;
+        int iHashCode5;
+        A a11;
+        C2295h c2295h2;
+        p049d1.a aVar9;
+        boolean z12;
+        boolean z13;
+        Object objM;
         String str;
-        String str2;
-        String str3;
-        List<Y5> list;
-        List<String> list2;
-        List<String> list3;
-        Object next;
-        int i10;
-        float f10;
-        String str4;
-        String str5;
-        List<C1425w4> list4;
-        List<K3> list5;
-        k.e(c1389s4, "<this>");
-        O6 o10 = c1389s4.f21717h;
-        M6 m10 = c1389s4.f21716g;
-        ArrayList arrayList = new ArrayList();
-        C1407u4 c1407u4 = c1389s4.f21715f;
-        if (c1407u4 != null && (list5 = c1407u4.f21756f) != null) {
-            for (K3 k10 : list5) {
-                k.e(k10, "lv");
-                arrayList.add(new MuMuRenderModeItem(k10.f20846d, k10.f20847e));
-            }
+        boolean z14;
+        boolean zF;
+        Object objM2;
+        C0495q c0495q3 = c0495q;
+        g gVar = S0.c.j;
+        k.e(list, "chips");
+        k.e(fVar, "onChipPressed");
+        k.e(aVar, "onImeSwitch");
+        k.e(aVar2, "onCollapse");
+        c0495q3.Z(893773048);
+        int i22 = (c0495q3.h(list) ? 4 : 2) | i10 | (c0495q3.h(fVar) ? 32 : 16) | (c0495q3.h(aVar) ? 256 : 128) | (c0495q3.h(aVar2) ? 2048 : 1024);
+        if ((i10 & 24576) == 0) {
+            i22 |= c0495q3.f(pVar) ? 16384 : 8192;
         }
-        ArrayList arrayList2 = new ArrayList();
-        if (m10 != null && (list4 = m10.f20906l) != null) {
-            for (C1425w4 c1425w4 : list4) {
-                k.e(c1425w4, "lp");
-                arrayList2.add(new MuMuPerformanceItem(c1425w4.f21798d, c1425w4.f21799e, Float.parseFloat(c1425w4.f21801g), (int) Float.parseFloat(c1425w4.f21800f)));
-            }
-        }
-        Object obj = null;
-        if (k.a(m10 != null ? m10.f20903g : null, "custom")) {
-            Iterator it = arrayList2.iterator();
-            do {
-                if (!it.hasNext()) {
-                    next = null;
-                    break;
-                }
-                next = it.next();
-            } while (!((MuMuPerformanceItem) next).a());
-            MuMuPerformanceItem muMuPerformanceItem = (MuMuPerformanceItem) next;
-            if (muMuPerformanceItem != null) {
-                if (m10 == null || (str5 = m10.f20904h) == null) {
-                    i10 = 0;
-                } else {
-                    if (o.v0(str5)) {
-                        str5 = null;
-                    }
-                    if (str5 != null) {
-                        i10 = (int) Float.parseFloat(str5);
-                    } else {
-                        i10 = 0;
-                    }
-                }
-                muMuPerformanceItem.f29015c = i10;
-                if (m10 == null || (str4 = m10.f20905i) == null) {
-                    f10 = 0.0f;
-                } else {
-                    if (o.v0(str4)) {
-                        str4 = null;
-                    }
-                    if (str4 != null) {
-                        f10 = Float.parseFloat(str4);
-                    } else {
-                        f10 = 0.0f;
-                    }
-                }
-                muMuPerformanceItem.f29016d = f10;
-            }
-        }
-        ArrayList arrayList3 = new ArrayList();
-        if (m10 != null && (list3 = m10.j) != null) {
-            for (String str6 : list3) {
-                if (!o.v0(str6)) {
-                    arrayList3.add(Integer.valueOf((int) Float.parseFloat(str6)));
-                }
-            }
-        }
-        ArrayList arrayList4 = new ArrayList();
-        if (m10 != null && (list2 = m10.k) != null) {
-            for (String str7 : list2) {
-                if (!o.v0(str7)) {
-                    arrayList4.add(Float.valueOf(Float.parseFloat(str7)));
-                }
-            }
-        }
-        ArrayList arrayList5 = new ArrayList();
-        if (o10 != null && (list = o10.f20953o) != null) {
-            for (Y5 y6 : list) {
-                String str8 = y6.f21205e;
-                String str9 = y6.f21207g;
-                String str10 = y6.f21206f;
-                if (!o.v0(str8) && !o.v0(str10) && !o.v0(str9)) {
-                    arrayList5.add(new MuMuResolutionItem(y6.f21204d, (int) Float.parseFloat(y6.f21205e), (int) Float.parseFloat(str10), (int) Float.parseFloat(str9)));
-                }
-            }
-        }
-        if (k.a(o10 != null ? o10.f20948h : null, "custom")) {
-            for (Object obj2 : arrayList5) {
-                if (((MuMuResolutionItem) obj2).b()) {
-                    obj = obj2;
-                    break;
-                }
-            }
-            MuMuResolutionItem muMuResolutionItem = (MuMuResolutionItem) obj;
-            if (muMuResolutionItem != null) {
-                muMuResolutionItem.f29020b = (o10 == null || (str3 = o10.f20949i) == null) ? 0 : (int) Float.parseFloat(str3);
-                muMuResolutionItem.f29021c = (o10 == null || (str2 = o10.j) == null) ? 0 : (int) Float.parseFloat(str2);
-                muMuResolutionItem.f29022d = (o10 == null || (str = o10.k) == null) ? 0 : (int) Float.parseFloat(str);
-            }
-        }
-        p370ze.p.a0(arrayList5, new a(2, new b(9)));
-        return new MuMuSettingsRange(c1389s4.f21713d, arrayList, arrayList2, arrayList5, arrayList3, arrayList4, (o10 == null || (w14 = o10.f20950l) == null) ? 0 : w14.f21166d, (o10 == null || (w13 = o10.f20950l) == null) ? 0 : w13.f21167e, (o10 == null || (w12 = o10.f20951m) == null) ? 0 : w12.f21166d, (o10 == null || (w11 = o10.f20951m) == null) ? 0 : w11.f21167e, (o10 == null || (w10 = o10.f20952n) == null) ? 0 : w10.f21166d, (o10 == null || (w4 = o10.f20952n) == null) ? 0 : w4.f21167e);
-    }
-
-    public static I2.b E(MappedByteBuffer mappedByteBuffer) throws IOException {
-        long j;
-        ByteBuffer byteBufferDuplicate = mappedByteBuffer.duplicate();
-        byteBufferDuplicate.order(ByteOrder.BIG_ENDIAN);
-        byteBufferDuplicate.position(byteBufferDuplicate.position() + 4);
-        int i10 = byteBufferDuplicate.getShort() & 65535;
-        if (i10 > 100) {
-            throw new IOException("Cannot read metadata.");
-        }
-        byteBufferDuplicate.position(byteBufferDuplicate.position() + 6);
-        int i11 = 0;
-        while (true) {
-            if (i11 >= i10) {
-                j = -1;
-                break;
-            }
-            int i12 = byteBufferDuplicate.getInt();
-            byteBufferDuplicate.position(byteBufferDuplicate.position() + 4);
-            j = ((long) byteBufferDuplicate.getInt()) & 4294967295L;
-            byteBufferDuplicate.position(byteBufferDuplicate.position() + 4);
-            if (1835365473 == i12) {
-                break;
-            }
-            i11++;
-        }
-        if (j != -1) {
-            byteBufferDuplicate.position(byteBufferDuplicate.position() + ((int) (j - ((long) byteBufferDuplicate.position()))));
-            byteBufferDuplicate.position(byteBufferDuplicate.position() + 12);
-            long j10 = ((long) byteBufferDuplicate.getInt()) & 4294967295L;
-            for (int i13 = 0; i13 < j10; i13++) {
-                int i14 = byteBufferDuplicate.getInt();
-                long j11 = ((long) byteBufferDuplicate.getInt()) & 4294967295L;
-                byteBufferDuplicate.getInt();
-                if (1164798569 == i14 || 1701669481 == i14) {
-                    byteBufferDuplicate.position((int) (j11 + j));
-                    I2.b bVar = new I2.b();
-                    byteBufferDuplicate.order(ByteOrder.LITTLE_ENDIAN);
-                    int iPosition = byteBufferDuplicate.position() + byteBufferDuplicate.getInt(byteBufferDuplicate.position());
-                    bVar.f1539d = byteBufferDuplicate;
-                    bVar.f1536a = iPosition;
-                    int i15 = iPosition - byteBufferDuplicate.getInt(iPosition);
-                    bVar.f1537b = i15;
-                    bVar.f1538c = ((ByteBuffer) bVar.f1539d).getShort(i15);
-                    return bVar;
-                }
-            }
-        }
-        throw new IOException("Cannot read metadata.");
-    }
-
-    public static final float F(long j, float f10, c cVar) {
-        if (N1.o.a(j, N1.o.f9467c)) {
-            return f10;
-        }
-        long jB = N1.o.b(j);
-        if (N1.p.a(jB, 4294967296L)) {
-            return cVar.B0(j);
-        }
-        if (N1.p.a(jB, 8589934592L)) {
-            return N1.o.c(j) * f10;
-        }
-        return Float.NaN;
-    }
-
-    public static final float G(long j, float f10, c cVar) {
-        float fC;
-        long jB = N1.o.b(j);
-        if (N1.p.a(jB, 4294967296L)) {
-            if (cVar.c0() <= 1.05d) {
-                return cVar.B0(j);
-            }
-            fC = N1.o.c(j) / N1.o.c(cVar.N(f10));
-        } else {
-            if (!N1.p.a(jB, 8589934592L)) {
-                return Float.NaN;
-            }
-            fC = N1.o.c(j);
-        }
-        return fC * f10;
-    }
-
-    public static final long H(int i10, long j) {
-        if (i10 % 180 == 0) {
-            return j;
-        }
-        int i11 = p095g6.d.f36192c;
-        return b((int) (4294967295L & j), (int) (j >> 32));
-    }
-
-    public static final long I(K k, long j) {
-        k.e(k, "<this>");
-        return (j - k.f47220h) + k.f47218f;
-    }
-
-    public static final void J(Spannable spannable, long j, int i10, int i11) {
-        if (j != 16) {
-            spannable.setSpan(new ForegroundColorSpan(I.t(j)), i10, i11, 33);
-        }
-    }
-
-    public static final void K(Spannable spannable, long j, c cVar, int i10, int i11) {
-        long jB = N1.o.b(j);
-        if (N1.p.a(jB, 4294967296L)) {
-            spannable.setSpan(new AbsoluteSizeSpan(Qe.b.y(cVar.B0(j)), false), i10, i11, 33);
-        } else if (N1.p.a(jB, 8589934592L)) {
-            spannable.setSpan(new RelativeSizeSpan(N1.o.c(j)), i10, i11, 33);
-        }
-    }
-
-    public static final void L(Spannable spannable, I1.b bVar, int i10, int i11) {
-        if (bVar != null) {
-            ArrayList arrayList = new ArrayList(m.Y(bVar, 10));
-            Iterator it = bVar.f7407a.iterator();
-            while (it.hasNext()) {
-                arrayList.add(((I1.a) it.next()).f7405a);
-            }
-            Locale[] localeArr = (Locale[]) arrayList.toArray(new Locale[0]);
-            spannable.setSpan(new LocaleSpan(new LocaleList((Locale[]) Arrays.copyOf(localeArr, localeArr.length))), i10, i11, 33);
-        }
-    }
-
-    public static final long M(K k, long j) {
-        k.e(k, "<this>");
-        if (k.f47221i) {
-            return 0L;
-        }
-        return I(k, j);
-    }
-
-    /* JADX WARN: Code duplicated, block: B:14:0x0029  */
-    /* JADX WARN: Code duplicated, block: B:21:0x0036  */
-    /* JADX WARN: Multi-variable type inference failed */
-    public static final Object N(int i10, Object obj, z zVar, F1.s sVar, int i11) {
-        Object[] objArr;
-        Object[] objArr2;
-        if (!(obj instanceof Typeface)) {
-            return obj;
-        }
-        boolean z = false;
-        int i12 = 0;
-        z = false;
-        if ((i10 & 1) == 0 || k.a(zVar.f5725a, sVar)) {
-            objArr = false;
-        } else {
-            F1.s sVar2 = F1.s.f5714e;
-            if (sVar.compareTo(sVar2) < 0 || k.f(zVar.f5725a.f5719a, sVar2.f5719a) >= 0) {
-                objArr = false;
+        int i23 = i22 | (c0495q3.h(aVar3) ? WXMediaMessage.MINI_PROGRAM__THUMB_LENGHT : WXMediaMessage.THUMB_LENGTH_LIMIT);
+        if ((i11 & 64) == 0) {
+            aVarA = aVar4;
+            int i24 = c0495q3.h(aVarA) ? 1048576 : 524288;
+            int i25 = i23 | i24;
+            if (c0495q3.h(aVar5)) {
+                i12 = 8388608;
             } else {
-                objArr = true;
+                i12 = 4194304;
             }
-        }
-        if ((i10 & 2) != 0) {
-            zVar.getClass();
-            if (i11 == 0) {
-                objArr2 = false;
+            i13 = i25 | i12;
+            i14 = i11 & 256;
+            if (i14 != 0) {
+                i16 = i13 | 100663296;
+                f11 = f10;
             } else {
-                objArr2 = true;
+                f11 = f10;
+                if (c0495q3.c(f11)) {
+                    i15 = 67108864;
+                } else {
+                    i15 = 33554432;
+                }
+                i16 = i13 | i15;
             }
-        } else {
-            objArr2 = false;
-        }
-        if (objArr2 != true && objArr != true) {
-            return obj;
-        }
-        if (Build.VERSION.SDK_INT >= 28) {
-            int i13 = objArr != false ? sVar.f5719a : zVar.f5725a.f5719a;
-            if (objArr2 != true) {
-                zVar.getClass();
-            } else if (i11 == 1) {
+            i17 = i11 & WXMediaMessage.TITLE_LENGTH_LIMIT;
+            if (i17 != 0) {
+                i19 = i16 | 805306368;
+            } else {
+                if (c0495q3.e(j)) {
+                    i18 = 536870912;
+                } else {
+                    i18 = 268435456;
+                }
+                i19 = i16 | i18;
+            }
+            if (c0495q3.d(i7)) {
+                c10 = 4;
+            } else {
+                c10 = 2;
+            }
+            if ((i19 & 306783379) == 306783378 || (c10 & 3) != 2) {
                 z = true;
+            } else {
+                z = false;
             }
-            return Typeface.create((Typeface) obj, i13, z);
-        }
-        Object[] objArr3 = objArr2 == true && i11 == 1;
-        if (objArr3 == true && objArr == true) {
-            i12 = 3;
-        } else if (objArr == true) {
-            i12 = 1;
-        } else if (objArr3 != false) {
-            i12 = 2;
-        }
-        return Typeface.create((Typeface) obj, i12);
-    }
-
-    public static final i O(b0 b0Var) {
-        k.e(b0Var, "<this>");
-        return new i(b0Var.f47088a, b0Var.f47089b, b0Var.f47090c, b0Var.f47095h);
-    }
-
-    public static final h P(h hVar) {
-        k.e(hVar, "<this>");
-        int i10 = hVar.f17344a;
-        int i11 = hVar.f17345b;
-        return new h(Math.max(i10, i11), Math.min(i10, i11));
-    }
-
-    public static final String Q(long j) {
-        int i10 = p095g6.d.f36192c;
-        return ((int) (j >> 32)) + "x" + ((int) (j & 4294967295L));
-    }
-
-    public static final long R(long j) {
-        int i10 = p095g6.d.f36192c;
-        return g.g((int) (j >> 32), (int) (j & 4294967295L));
-    }
-
-    public static final t S(String str) {
-        int i10;
-        b.m(10);
-        int length = str.length();
-        if (length == 0) {
-            return null;
-        }
-        int i11 = 0;
-        char cCharAt = str.charAt(0);
-        if (k.f(cCharAt, 48) < 0) {
-            i10 = 1;
-            if (length == 1 || cCharAt != '+') {
-                return null;
+            if (c0495q3.P(i19 & 1, z)) {
+                c0495q3.U();
+                if ((i10 & 1) != 0 || c0495q3.z()) {
+                    if ((i11 & 64) != 0) {
+                        i19 &= -3670017;
+                        aVarA = p226pa.d.a(new dg.b("drawable:ic_keyboard_screen_min_20", b.Q(new dg.c("composeRes/kmp-keyboard/drawable/ic_keyboard_screen_min_20.webp", b.Q(dg.a.f33109a)))), c0495q3);
+                    }
+                    if (i14 != 0) {
+                        f13 = 29;
+                    } else {
+                        f13 = f11;
+                    }
+                    if (i17 != 0) {
+                        i20 = i19;
+                        jT = U3.f.t(13);
+                        aVar7 = aVarA;
+                    } else {
+                        i20 = i19;
+                    }
+                    c0495q3.q();
+                    g gVar2 = S0.c.k;
+                    i21 = i20 >> 12;
+                    S sA = Q.a(AbstractC2001h.g(16), gVar2, c0495q3, 54);
+                    iHashCode = Long.hashCode(c0495q3.f6220T);
+                    InterfaceC0484k0 interfaceC0484k0L = c0495q3.l();
+                    p pVarC = S0.a.c(c0495q3, pVar);
+                    InterfaceC2297j.f43869K0.getClass();
+                    aVar8 = aVar7;
+                    a10 = C2296i.f43864b;
+                    c0495q3.b0();
+                    if (c0495q3.f6219S) {
+                        c0495q3.k(a10);
+                    } else {
+                        c0495q3.l0();
+                    }
+                    C2295h c2295h3 = C2296i.f43867e;
+                    C0465b.r(c0495q3, c2295h3, sA);
+                    C2295h c2295h4 = C2296i.f43866d;
+                    C0465b.r(c0495q3, c2295h4, interfaceC0484k0L);
+                    c2295h = C2296i.f43868f;
+                    if (c0495q3.f6219S || !k.a(c0495q3.M(), Integer.valueOf(iHashCode))) {
+                        AbstractC0945a.r(iHashCode, c0495q3, iHashCode, c2295h);
+                    }
+                    C2295h c2295h5 = C2296i.f43865c;
+                    C0465b.r(c0495q3, c2295h5, pVarC);
+                    mVar = m.f12646b;
+                    p pVarA = T.a(mVar, 1.0f);
+                    FillElement fillElement = androidx.compose.foundation.layout.d.f18846b;
+                    p pVarF = pVarA.f(fillElement);
+                    j11 = jT;
+                    S sA2 = Q.a(AbstractC2001h.f37612a, gVar, c0495q3, 0);
+                    f14 = f13;
+                    iHashCode2 = Long.hashCode(c0495q3.f6220T);
+                    InterfaceC0484k0 interfaceC0484k0L2 = c0495q3.l();
+                    p pVarC2 = S0.a.c(c0495q3, pVarF);
+                    c0495q3.b0();
+                    if (c0495q3.f6219S) {
+                        c0495q3.k(a10);
+                    } else {
+                        c0495q3.l0();
+                    }
+                    C0465b.r(c0495q3, c2295h3, sA2);
+                    C0465b.r(c0495q3, c2295h4, interfaceC0484k0L2);
+                    if (c0495q3.f6219S || !k.a(c0495q3.M(), Integer.valueOf(iHashCode2))) {
+                        AbstractC0945a.r(iHashCode2, c0495q3, iHashCode2, c2295h);
+                    }
+                    C0465b.r(c0495q3, c2295h5, pVarC2);
+                    m0VarE = u.E(c0495q3);
+                    p pVarF2 = T.a(mVar, 1.0f).f(fillElement);
+                    P pD = AbstractC2006m.d(S0.c.f12622a, false);
+                    iHashCode3 = Long.hashCode(c0495q3.f6220T);
+                    InterfaceC0484k0 interfaceC0484k0L3 = c0495q3.l();
+                    p pVarC3 = S0.a.c(c0495q3, pVarF2);
+                    c0495q3.b0();
+                    if (c0495q3.f6219S) {
+                        c0495q3.k(a10);
+                    } else {
+                        c0495q3.l0();
+                    }
+                    C0465b.r(c0495q3, c2295h3, pD);
+                    C0465b.r(c0495q3, c2295h4, interfaceC0484k0L3);
+                    if (c0495q3.f6219S || !k.a(c0495q3.M(), Integer.valueOf(iHashCode3))) {
+                        AbstractC0945a.r(iHashCode3, c0495q3, iHashCode3, c2295h);
+                    }
+                    C0465b.r(c0495q3, c2295h5, pVarC3);
+                    f15 = 4;
+                    p pVarP = androidx.compose.foundation.layout.a.p(u.G(androidx.compose.foundation.layout.d.b(mVar, 1.0f), m0VarE, false), 0.0f, 0.0f, f15, 1, 3);
+                    float f17 = 6;
+                    S sA3 = Q.a(AbstractC2001h.g(f17), gVar2, c0495q3, 54);
+                    f16 = f17;
+                    iHashCode4 = Long.hashCode(c0495q3.f6220T);
+                    InterfaceC0484k0 interfaceC0484k0L4 = c0495q3.l();
+                    p pVarC4 = S0.a.c(c0495q3, pVarP);
+                    c0495q3.b0();
+                    if (c0495q3.f6219S) {
+                        c0495q3.k(a10);
+                    } else {
+                        c0495q3.l0();
+                    }
+                    C0465b.r(c0495q3, c2295h3, sA3);
+                    C0465b.r(c0495q3, c2295h4, interfaceC0484k0L4);
+                    if (c0495q3.f6219S || !k.a(c0495q3.M(), Integer.valueOf(iHashCode4))) {
+                        AbstractC0945a.r(iHashCode4, c0495q3, iHashCode4, c2295h);
+                    }
+                    C0465b.r(c0495q3, c2295h5, pVarC4);
+                    c0495q3.Y(-38535759);
+                    it = list.iterator();
+                    while (true) {
+                        zHasNext = it.hasNext();
+                        w4 = C0487m.f6177a;
+                        if (!zHasNext) {
+                            break;
+                        }
+                        str = (String) it.next();
+                        String strC = p242qb.a.c(i7, str);
+                        X x10 = X.f41672a;
+                        M mA = androidx.compose.foundation.layout.a.a(f15, 0.0f, 2);
+                        float f18 = f14;
+                        p pVarO = androidx.compose.foundation.layout.d.o(androidx.compose.foundation.layout.d.f18846b, f18, 0.0f, 2);
+                        if ((i20 & 112) == 32) {
+                            z14 = true;
+                        } else {
+                            z14 = false;
+                        }
+                        zF = z14 | c0495q3.f(str);
+                        objM2 = c0495q3.M();
+                        if (zF || objM2 == w4) {
+                            objM2 = new J(10, fVar, str);
+                            c0495q3.i0(objM2);
+                        }
+                        long j12 = j11;
+                        og.c.e(strC, x10, (Pe.d) objM2, pVarO, null, 0.0f, mA, new o(j12), false, false, c0495q, ((i20 >> 6) & 29360128) | 1572912, 816);
+                        f16 = f16;
+                        f14 = f18;
+                        c0495q3 = c0495q;
+                        j11 = j12;
+                    }
+                    float f19 = f14;
+                    c0495q2 = c0495q3;
+                    float f20 = f16;
+                    long j13 = j11;
+                    c0495q2.p(false);
+                    c0495q2.p(true);
+                    zC = m0VarE.c();
+                    bVar = b.f18842a;
+                    if (zC) {
+                        c0495q2.Y(-294780960);
+                        z2 = false;
+                        AbstractC2006m.a(androidx.compose.foundation.a.a(androidx.compose.foundation.layout.d.m(bVar.a(mVar, S0.c.f12625d), 40).f(androidx.compose.foundation.layout.d.f18846b), w5.a.j(0.0f, 0.0f, 14, p143je.c.N(new r(p256rb.a.f45017h), new r(r.f16513f))), null, 6), c0495q2, 0);
+                    } else {
+                        z2 = false;
+                        c0495q2.Y(-298740776);
+                    }
+                    c0495q2.p(z2);
+                    if (m0VarE.d()) {
+                        c0495q2.Y(-294230462);
+                        z10 = false;
+                        AbstractC2006m.a(androidx.compose.foundation.a.a(androidx.compose.foundation.layout.d.m(bVar.a(mVar, S0.c.f12627f), 40).f(androidx.compose.foundation.layout.d.f18846b), w5.a.j(0.0f, 0.0f, 14, p143je.c.N(new r(r.f16513f), new r(p256rb.a.f45017h))), null, 6), c0495q2, 0);
+                    } else {
+                        z10 = false;
+                        c0495q2.Y(-298740776);
+                    }
+                    c0495q2.p(z10);
+                    c0495q2.p(true);
+                    if (aVar5 != null) {
+                        c0495q2.Y(1280614883);
+                        X x11 = X.f41672a;
+                        p049d1.a aVarA2 = p226pa.d.a(new dg.b("drawable:ic_keyboard_more_20", b.Q(new dg.c("composeRes/kmp-keyboard/drawable/ic_keyboard_more_20.webp", b.Q(dg.a.f33109a)))), c0495q2);
+                        float f21 = 20;
+                        p pVarF3 = androidx.compose.foundation.layout.d.m(mVar, 29).f(androidx.compose.foundation.layout.d.f18846b);
+                        if ((i20 & 29360128) == 8388608) {
+                            z13 = true;
+                        } else {
+                            z13 = false;
+                        }
+                        objM = c0495q2.M();
+                        if (z13 || objM == w4) {
+                            objM = new u0(7, aVar5);
+                            c0495q2.i0(objM);
+                        }
+                        og.c.e("", x11, (Pe.d) objM, pVarF3, aVarA2, f21, null, null, false, false, c0495q, 199734, 960);
+                        c0495q3 = c0495q;
+                        z11 = false;
+                    } else {
+                        c0495q3 = c0495q2;
+                        z11 = false;
+                        c0495q3.Y(1275536370);
+                    }
+                    c0495q3.p(z11);
+                    c0495q3.p(true);
+                    S sA4 = Q.a(AbstractC2001h.g(f20), gVar, c0495q3, 6);
+                    iHashCode5 = Long.hashCode(c0495q3.f6220T);
+                    InterfaceC0484k0 interfaceC0484k0L5 = c0495q3.l();
+                    p pVarC5 = S0.a.c(c0495q3, mVar);
+                    InterfaceC2297j.f43869K0.getClass();
+                    a11 = C2296i.f43864b;
+                    c0495q3.b0();
+                    if (c0495q3.f6219S) {
+                        c0495q3.k(a11);
+                    } else {
+                        c0495q3.l0();
+                    }
+                    C0465b.r(c0495q3, C2296i.f43867e, sA4);
+                    C0465b.r(c0495q3, C2296i.f43866d, interfaceC0484k0L5);
+                    c2295h2 = C2296i.f43868f;
+                    if (c0495q3.f6219S || !k.a(c0495q3.M(), Integer.valueOf(iHashCode5))) {
+                        AbstractC0945a.r(iHashCode5, c0495q3, iHashCode5, c2295h2);
+                    }
+                    C0465b.r(c0495q3, C2296i.f43865c, pVarC5);
+                    if (aVar3 != null) {
+                        c0495q3.Y(719352679);
+                        aVar9 = aVar8;
+                        G(aVar9, aVar3, 0L, false, c0495q3, (14 & (i20 >> 18)) | (i21 & 112), 28);
+                        z12 = false;
+                    } else {
+                        aVar9 = aVar8;
+                        z12 = false;
+                        c0495q3.Y(713721033);
+                    }
+                    c0495q3.p(z12);
+                    dg.a aVar10 = dg.a.f33109a;
+                    G(p226pa.d.a(new dg.b("drawable:ic_keyboard_ime_switch_20", b.Q(new dg.c("composeRes/kmp-keyboard/drawable/ic_keyboard_ime_switch_20.webp", b.Q(aVar10)))), c0495q3), aVar, 0L, false, c0495q3, (i20 >> 3) & 112, 28);
+                    G(p226pa.d.a(new dg.b("drawable:ic_keyboard_collapse_20", b.Q(new dg.c("composeRes/kmp-keyboard/drawable/ic_keyboard_collapse_20.webp", b.Q(aVar10)))), c0495q3), aVar2, 0L, false, c0495q3, (i20 >> 6) & 112, 28);
+                    c0495q3.p(true);
+                    c0495q3.p(true);
+                    f12 = f19;
+                    aVar6 = aVar9;
+                    j10 = j13;
+                } else {
+                    c0495q3.S();
+                    if ((i11 & 64) != 0) {
+                        i19 &= -3670017;
+                    }
+                    i20 = i19;
+                    f13 = f11;
+                }
+                aVar7 = aVarA;
+                jT = j;
+                c0495q3.q();
+                g gVar3 = S0.c.k;
+                i21 = i20 >> 12;
+                S sA5 = Q.a(AbstractC2001h.g(16), gVar3, c0495q3, 54);
+                iHashCode = Long.hashCode(c0495q3.f6220T);
+                InterfaceC0484k0 interfaceC0484k0L6 = c0495q3.l();
+                p pVarC6 = S0.a.c(c0495q3, pVar);
+                InterfaceC2297j.f43869K0.getClass();
+                aVar8 = aVar7;
+                a10 = C2296i.f43864b;
+                c0495q3.b0();
+                if (c0495q3.f6219S) {
+                    c0495q3.k(a10);
+                } else {
+                    c0495q3.l0();
+                }
+                C2295h c2295h6 = C2296i.f43867e;
+                C0465b.r(c0495q3, c2295h6, sA5);
+                C2295h c2295h7 = C2296i.f43866d;
+                C0465b.r(c0495q3, c2295h7, interfaceC0484k0L6);
+                c2295h = C2296i.f43868f;
+                if (c0495q3.f6219S) {
+                    AbstractC0945a.r(iHashCode, c0495q3, iHashCode, c2295h);
+                } else {
+                    AbstractC0945a.r(iHashCode, c0495q3, iHashCode, c2295h);
+                }
+                C2295h c2295h8 = C2296i.f43865c;
+                C0465b.r(c0495q3, c2295h8, pVarC6);
+                mVar = m.f12646b;
+                p pVarA2 = T.a(mVar, 1.0f);
+                FillElement fillElement2 = androidx.compose.foundation.layout.d.f18846b;
+                p pVarF4 = pVarA2.f(fillElement2);
+                j11 = jT;
+                S sA6 = Q.a(AbstractC2001h.f37612a, gVar, c0495q3, 0);
+                f14 = f13;
+                iHashCode2 = Long.hashCode(c0495q3.f6220T);
+                InterfaceC0484k0 interfaceC0484k0L7 = c0495q3.l();
+                p pVarC7 = S0.a.c(c0495q3, pVarF4);
+                c0495q3.b0();
+                if (c0495q3.f6219S) {
+                    c0495q3.k(a10);
+                } else {
+                    c0495q3.l0();
+                }
+                C0465b.r(c0495q3, c2295h6, sA6);
+                C0465b.r(c0495q3, c2295h7, interfaceC0484k0L7);
+                if (c0495q3.f6219S) {
+                    AbstractC0945a.r(iHashCode2, c0495q3, iHashCode2, c2295h);
+                } else {
+                    AbstractC0945a.r(iHashCode2, c0495q3, iHashCode2, c2295h);
+                }
+                C0465b.r(c0495q3, c2295h8, pVarC7);
+                m0VarE = u.E(c0495q3);
+                p pVarF5 = T.a(mVar, 1.0f).f(fillElement2);
+                P pD2 = AbstractC2006m.d(S0.c.f12622a, false);
+                iHashCode3 = Long.hashCode(c0495q3.f6220T);
+                InterfaceC0484k0 interfaceC0484k0L8 = c0495q3.l();
+                p pVarC8 = S0.a.c(c0495q3, pVarF5);
+                c0495q3.b0();
+                if (c0495q3.f6219S) {
+                    c0495q3.k(a10);
+                } else {
+                    c0495q3.l0();
+                }
+                C0465b.r(c0495q3, c2295h6, pD2);
+                C0465b.r(c0495q3, c2295h7, interfaceC0484k0L8);
+                if (c0495q3.f6219S) {
+                    AbstractC0945a.r(iHashCode3, c0495q3, iHashCode3, c2295h);
+                } else {
+                    AbstractC0945a.r(iHashCode3, c0495q3, iHashCode3, c2295h);
+                }
+                C0465b.r(c0495q3, c2295h8, pVarC8);
+                f15 = 4;
+                p pVarP2 = androidx.compose.foundation.layout.a.p(u.G(androidx.compose.foundation.layout.d.b(mVar, 1.0f), m0VarE, false), 0.0f, 0.0f, f15, 1, 3);
+                float f110 = 6;
+                S sA7 = Q.a(AbstractC2001h.g(f110), gVar3, c0495q3, 54);
+                f16 = f110;
+                iHashCode4 = Long.hashCode(c0495q3.f6220T);
+                InterfaceC0484k0 interfaceC0484k0L9 = c0495q3.l();
+                p pVarC9 = S0.a.c(c0495q3, pVarP2);
+                c0495q3.b0();
+                if (c0495q3.f6219S) {
+                    c0495q3.k(a10);
+                } else {
+                    c0495q3.l0();
+                }
+                C0465b.r(c0495q3, c2295h6, sA7);
+                C0465b.r(c0495q3, c2295h7, interfaceC0484k0L9);
+                if (c0495q3.f6219S) {
+                    AbstractC0945a.r(iHashCode4, c0495q3, iHashCode4, c2295h);
+                } else {
+                    AbstractC0945a.r(iHashCode4, c0495q3, iHashCode4, c2295h);
+                }
+                C0465b.r(c0495q3, c2295h8, pVarC9);
+                c0495q3.Y(-38535759);
+                it = list.iterator();
+                while (true) {
+                    zHasNext = it.hasNext();
+                    w4 = C0487m.f6177a;
+                    if (!zHasNext) {
+                        break;
+                        break;
+                    }
+                    str = (String) it.next();
+                    String strC2 = p242qb.a.c(i7, str);
+                    X x12 = X.f41672a;
+                    M mA2 = androidx.compose.foundation.layout.a.a(f15, 0.0f, 2);
+                    float f111 = f14;
+                    p pVarO2 = androidx.compose.foundation.layout.d.o(androidx.compose.foundation.layout.d.f18846b, f111, 0.0f, 2);
+                    if ((i20 & 112) == 32) {
+                        z14 = true;
+                    } else {
+                        z14 = false;
+                    }
+                    zF = z14 | c0495q3.f(str);
+                    objM2 = c0495q3.M();
+                    if (zF) {
+                        objM2 = new J(10, fVar, str);
+                        c0495q3.i0(objM2);
+                    } else {
+                        objM2 = new J(10, fVar, str);
+                        c0495q3.i0(objM2);
+                    }
+                    long j14 = j11;
+                    og.c.e(strC2, x12, (Pe.d) objM2, pVarO2, null, 0.0f, mA2, new o(j14), false, false, c0495q, ((i20 >> 6) & 29360128) | 1572912, 816);
+                    f16 = f16;
+                    f14 = f111;
+                    c0495q3 = c0495q;
+                    j11 = j14;
+                }
+                float f112 = f14;
+                c0495q2 = c0495q3;
+                float f22 = f16;
+                long j15 = j11;
+                c0495q2.p(false);
+                c0495q2.p(true);
+                zC = m0VarE.c();
+                bVar = b.f18842a;
+                if (zC) {
+                    c0495q2.Y(-294780960);
+                    z2 = false;
+                    AbstractC2006m.a(androidx.compose.foundation.a.a(androidx.compose.foundation.layout.d.m(bVar.a(mVar, S0.c.f12625d), 40).f(androidx.compose.foundation.layout.d.f18846b), w5.a.j(0.0f, 0.0f, 14, p143je.c.N(new r(p256rb.a.f45017h), new r(r.f16513f))), null, 6), c0495q2, 0);
+                } else {
+                    z2 = false;
+                    c0495q2.Y(-298740776);
+                }
+                c0495q2.p(z2);
+                if (m0VarE.d()) {
+                    c0495q2.Y(-294230462);
+                    z10 = false;
+                    AbstractC2006m.a(androidx.compose.foundation.a.a(androidx.compose.foundation.layout.d.m(bVar.a(mVar, S0.c.f12627f), 40).f(androidx.compose.foundation.layout.d.f18846b), w5.a.j(0.0f, 0.0f, 14, p143je.c.N(new r(r.f16513f), new r(p256rb.a.f45017h))), null, 6), c0495q2, 0);
+                } else {
+                    z10 = false;
+                    c0495q2.Y(-298740776);
+                }
+                c0495q2.p(z10);
+                c0495q2.p(true);
+                if (aVar5 != null) {
+                    c0495q2.Y(1280614883);
+                    X x13 = X.f41672a;
+                    p049d1.a aVarA3 = p226pa.d.a(new dg.b("drawable:ic_keyboard_more_20", b.Q(new dg.c("composeRes/kmp-keyboard/drawable/ic_keyboard_more_20.webp", b.Q(dg.a.f33109a)))), c0495q2);
+                    float f23 = 20;
+                    p pVarF6 = androidx.compose.foundation.layout.d.m(mVar, 29).f(androidx.compose.foundation.layout.d.f18846b);
+                    if ((i20 & 29360128) == 8388608) {
+                        z13 = true;
+                    } else {
+                        z13 = false;
+                    }
+                    objM = c0495q2.M();
+                    if (z13) {
+                        objM = new u0(7, aVar5);
+                        c0495q2.i0(objM);
+                    } else {
+                        objM = new u0(7, aVar5);
+                        c0495q2.i0(objM);
+                    }
+                    og.c.e("", x13, (Pe.d) objM, pVarF6, aVarA3, f23, null, null, false, false, c0495q, 199734, 960);
+                    c0495q3 = c0495q;
+                    z11 = false;
+                } else {
+                    c0495q3 = c0495q2;
+                    z11 = false;
+                    c0495q3.Y(1275536370);
+                }
+                c0495q3.p(z11);
+                c0495q3.p(true);
+                S sA8 = Q.a(AbstractC2001h.g(f22), gVar, c0495q3, 6);
+                iHashCode5 = Long.hashCode(c0495q3.f6220T);
+                InterfaceC0484k0 interfaceC0484k0L10 = c0495q3.l();
+                p pVarC10 = S0.a.c(c0495q3, mVar);
+                InterfaceC2297j.f43869K0.getClass();
+                a11 = C2296i.f43864b;
+                c0495q3.b0();
+                if (c0495q3.f6219S) {
+                    c0495q3.k(a11);
+                } else {
+                    c0495q3.l0();
+                }
+                C0465b.r(c0495q3, C2296i.f43867e, sA8);
+                C0465b.r(c0495q3, C2296i.f43866d, interfaceC0484k0L10);
+                c2295h2 = C2296i.f43868f;
+                if (c0495q3.f6219S) {
+                    AbstractC0945a.r(iHashCode5, c0495q3, iHashCode5, c2295h2);
+                } else {
+                    AbstractC0945a.r(iHashCode5, c0495q3, iHashCode5, c2295h2);
+                }
+                C0465b.r(c0495q3, C2296i.f43865c, pVarC10);
+                if (aVar3 != null) {
+                    c0495q3.Y(719352679);
+                    aVar9 = aVar8;
+                    G(aVar9, aVar3, 0L, false, c0495q3, (14 & (i20 >> 18)) | (i21 & 112), 28);
+                    z12 = false;
+                } else {
+                    aVar9 = aVar8;
+                    z12 = false;
+                    c0495q3.Y(713721033);
+                }
+                c0495q3.p(z12);
+                dg.a aVar11 = dg.a.f33109a;
+                G(p226pa.d.a(new dg.b("drawable:ic_keyboard_ime_switch_20", b.Q(new dg.c("composeRes/kmp-keyboard/drawable/ic_keyboard_ime_switch_20.webp", b.Q(aVar11)))), c0495q3), aVar, 0L, false, c0495q3, (i20 >> 3) & 112, 28);
+                G(p226pa.d.a(new dg.b("drawable:ic_keyboard_collapse_20", b.Q(new dg.c("composeRes/kmp-keyboard/drawable/ic_keyboard_collapse_20.webp", b.Q(aVar11)))), c0495q3), aVar2, 0L, false, c0495q3, (i20 >> 6) & 112, 28);
+                c0495q3.p(true);
+                c0495q3.p(true);
+                f12 = f112;
+                aVar6 = aVar9;
+                j10 = j15;
+            } else {
+                c0495q3.S();
+                j10 = j;
+                f12 = f11;
+                aVar6 = aVarA;
             }
+            c0494p0R = c0495q3.r();
+            if (c0494p0R != null) {
+                c0494p0R.f6198d = new f() { // from class: mb.O
+                    @Override // Pe.f
+                    public final Object invoke(Object obj, Object obj2) {
+                        ((Integer) obj2).getClass();
+                        int iT = C0465b.t(i10 | 1);
+                        d.F(list, fVar, aVar, aVar2, pVar, aVar3, aVar6, aVar5, f12, j10, i7, (C0495q) obj, iT, i11);
+                        return C.f1672a;
+                    }
+                };
+            }
+        }
+        aVarA = aVar4;
+        int i26 = i23 | i24;
+        if (c0495q3.h(aVar5)) {
+            i12 = 8388608;
         } else {
-            i10 = 0;
+            i12 = 4194304;
         }
-        int iDivideUnsigned = 119304647;
-        while (i10 < length) {
-            int iDigit = Character.digit((int) str.charAt(i10), 10);
-            if (iDigit < 0) {
-                return null;
+        i13 = i26 | i12;
+        i14 = i11 & 256;
+        if (i14 != 0) {
+            i16 = i13 | 100663296;
+            f11 = f10;
+        } else {
+            f11 = f10;
+            if (c0495q3.c(f11)) {
+                i15 = 67108864;
+            } else {
+                i15 = 33554432;
             }
-            if (Integer.compareUnsigned(i11, iDivideUnsigned) > 0) {
-                if (iDivideUnsigned != 119304647) {
-                    return null;
-                }
-                iDivideUnsigned = Integer.divideUnsigned(-1, 10);
-                if (Integer.compareUnsigned(i11, iDivideUnsigned) > 0) {
-                    return null;
-                }
-            }
-            int i12 = i11 * 10;
-            int i13 = iDigit + i12;
-            if (Integer.compareUnsigned(i13, i12) < 0) {
-                return null;
-            }
-            i10++;
-            i11 = i13;
+            i16 = i13 | i15;
         }
-        return new t(i11);
+        i17 = i11 & WXMediaMessage.TITLE_LENGTH_LIMIT;
+        if (i17 != 0) {
+            i19 = i16 | 805306368;
+        } else {
+            if (c0495q3.e(j)) {
+                i18 = 536870912;
+            } else {
+                i18 = 268435456;
+            }
+            i19 = i16 | i18;
+        }
+        if (c0495q3.d(i7)) {
+            c10 = 4;
+        } else {
+            c10 = 2;
+        }
+        if ((i19 & 306783379) == 306783378) {
+            z = true;
+        } else {
+            z = true;
+        }
+        if (c0495q3.P(i19 & 1, z)) {
+            c0495q3.U();
+            if ((i10 & 1) != 0) {
+                if ((i11 & 64) != 0) {
+                    i19 &= -3670017;
+                    aVarA = p226pa.d.a(new dg.b("drawable:ic_keyboard_screen_min_20", b.Q(new dg.c("composeRes/kmp-keyboard/drawable/ic_keyboard_screen_min_20.webp", b.Q(dg.a.f33109a)))), c0495q3);
+                }
+                if (i14 != 0) {
+                    f13 = 29;
+                } else {
+                    f13 = f11;
+                }
+                if (i17 != 0) {
+                    i20 = i19;
+                    jT = U3.f.t(13);
+                    aVar7 = aVarA;
+                } else {
+                    i20 = i19;
+                    aVar7 = aVarA;
+                    jT = j;
+                }
+            } else {
+                if ((i11 & 64) != 0) {
+                    i19 &= -3670017;
+                    aVarA = p226pa.d.a(new dg.b("drawable:ic_keyboard_screen_min_20", b.Q(new dg.c("composeRes/kmp-keyboard/drawable/ic_keyboard_screen_min_20.webp", b.Q(dg.a.f33109a)))), c0495q3);
+                }
+                if (i14 != 0) {
+                    f13 = 29;
+                } else {
+                    f13 = f11;
+                }
+                if (i17 != 0) {
+                    i20 = i19;
+                    jT = U3.f.t(13);
+                    aVar7 = aVarA;
+                } else {
+                    i20 = i19;
+                    aVar7 = aVarA;
+                    jT = j;
+                }
+            }
+            c0495q3.q();
+            g gVar4 = S0.c.k;
+            i21 = i20 >> 12;
+            S sA9 = Q.a(AbstractC2001h.g(16), gVar4, c0495q3, 54);
+            iHashCode = Long.hashCode(c0495q3.f6220T);
+            InterfaceC0484k0 interfaceC0484k0L11 = c0495q3.l();
+            p pVarC11 = S0.a.c(c0495q3, pVar);
+            InterfaceC2297j.f43869K0.getClass();
+            aVar8 = aVar7;
+            a10 = C2296i.f43864b;
+            c0495q3.b0();
+            if (c0495q3.f6219S) {
+                c0495q3.k(a10);
+            } else {
+                c0495q3.l0();
+            }
+            C2295h c2295h9 = C2296i.f43867e;
+            C0465b.r(c0495q3, c2295h9, sA9);
+            C2295h c2295h10 = C2296i.f43866d;
+            C0465b.r(c0495q3, c2295h10, interfaceC0484k0L11);
+            c2295h = C2296i.f43868f;
+            if (c0495q3.f6219S) {
+                AbstractC0945a.r(iHashCode, c0495q3, iHashCode, c2295h);
+            } else {
+                AbstractC0945a.r(iHashCode, c0495q3, iHashCode, c2295h);
+            }
+            C2295h c2295h11 = C2296i.f43865c;
+            C0465b.r(c0495q3, c2295h11, pVarC11);
+            mVar = m.f12646b;
+            p pVarA3 = T.a(mVar, 1.0f);
+            FillElement fillElement3 = androidx.compose.foundation.layout.d.f18846b;
+            p pVarF7 = pVarA3.f(fillElement3);
+            j11 = jT;
+            S sA10 = Q.a(AbstractC2001h.f37612a, gVar, c0495q3, 0);
+            f14 = f13;
+            iHashCode2 = Long.hashCode(c0495q3.f6220T);
+            InterfaceC0484k0 interfaceC0484k0L12 = c0495q3.l();
+            p pVarC12 = S0.a.c(c0495q3, pVarF7);
+            c0495q3.b0();
+            if (c0495q3.f6219S) {
+                c0495q3.k(a10);
+            } else {
+                c0495q3.l0();
+            }
+            C0465b.r(c0495q3, c2295h9, sA10);
+            C0465b.r(c0495q3, c2295h10, interfaceC0484k0L12);
+            if (c0495q3.f6219S) {
+                AbstractC0945a.r(iHashCode2, c0495q3, iHashCode2, c2295h);
+            } else {
+                AbstractC0945a.r(iHashCode2, c0495q3, iHashCode2, c2295h);
+            }
+            C0465b.r(c0495q3, c2295h11, pVarC12);
+            m0VarE = u.E(c0495q3);
+            p pVarF8 = T.a(mVar, 1.0f).f(fillElement3);
+            P pD3 = AbstractC2006m.d(S0.c.f12622a, false);
+            iHashCode3 = Long.hashCode(c0495q3.f6220T);
+            InterfaceC0484k0 interfaceC0484k0L13 = c0495q3.l();
+            p pVarC13 = S0.a.c(c0495q3, pVarF8);
+            c0495q3.b0();
+            if (c0495q3.f6219S) {
+                c0495q3.k(a10);
+            } else {
+                c0495q3.l0();
+            }
+            C0465b.r(c0495q3, c2295h9, pD3);
+            C0465b.r(c0495q3, c2295h10, interfaceC0484k0L13);
+            if (c0495q3.f6219S) {
+                AbstractC0945a.r(iHashCode3, c0495q3, iHashCode3, c2295h);
+            } else {
+                AbstractC0945a.r(iHashCode3, c0495q3, iHashCode3, c2295h);
+            }
+            C0465b.r(c0495q3, c2295h11, pVarC13);
+            f15 = 4;
+            p pVarP3 = androidx.compose.foundation.layout.a.p(u.G(androidx.compose.foundation.layout.d.b(mVar, 1.0f), m0VarE, false), 0.0f, 0.0f, f15, 1, 3);
+            float f113 = 6;
+            S sA11 = Q.a(AbstractC2001h.g(f113), gVar4, c0495q3, 54);
+            f16 = f113;
+            iHashCode4 = Long.hashCode(c0495q3.f6220T);
+            InterfaceC0484k0 interfaceC0484k0L14 = c0495q3.l();
+            p pVarC14 = S0.a.c(c0495q3, pVarP3);
+            c0495q3.b0();
+            if (c0495q3.f6219S) {
+                c0495q3.k(a10);
+            } else {
+                c0495q3.l0();
+            }
+            C0465b.r(c0495q3, c2295h9, sA11);
+            C0465b.r(c0495q3, c2295h10, interfaceC0484k0L14);
+            if (c0495q3.f6219S) {
+                AbstractC0945a.r(iHashCode4, c0495q3, iHashCode4, c2295h);
+            } else {
+                AbstractC0945a.r(iHashCode4, c0495q3, iHashCode4, c2295h);
+            }
+            C0465b.r(c0495q3, c2295h11, pVarC14);
+            c0495q3.Y(-38535759);
+            it = list.iterator();
+            while (true) {
+                zHasNext = it.hasNext();
+                w4 = C0487m.f6177a;
+                if (!zHasNext) {
+                    break;
+                    break;
+                }
+                str = (String) it.next();
+                String strC3 = p242qb.a.c(i7, str);
+                X x14 = X.f41672a;
+                M mA3 = androidx.compose.foundation.layout.a.a(f15, 0.0f, 2);
+                float f114 = f14;
+                p pVarO3 = androidx.compose.foundation.layout.d.o(androidx.compose.foundation.layout.d.f18846b, f114, 0.0f, 2);
+                if ((i20 & 112) == 32) {
+                    z14 = true;
+                } else {
+                    z14 = false;
+                }
+                zF = z14 | c0495q3.f(str);
+                objM2 = c0495q3.M();
+                if (zF) {
+                    objM2 = new J(10, fVar, str);
+                    c0495q3.i0(objM2);
+                } else {
+                    objM2 = new J(10, fVar, str);
+                    c0495q3.i0(objM2);
+                }
+                long j16 = j11;
+                og.c.e(strC3, x14, (Pe.d) objM2, pVarO3, null, 0.0f, mA3, new o(j16), false, false, c0495q, ((i20 >> 6) & 29360128) | 1572912, 816);
+                f16 = f16;
+                f14 = f114;
+                c0495q3 = c0495q;
+                j11 = j16;
+            }
+            float f115 = f14;
+            c0495q2 = c0495q3;
+            float f24 = f16;
+            long j17 = j11;
+            c0495q2.p(false);
+            c0495q2.p(true);
+            zC = m0VarE.c();
+            bVar = b.f18842a;
+            if (zC) {
+                c0495q2.Y(-294780960);
+                z2 = false;
+                AbstractC2006m.a(androidx.compose.foundation.a.a(androidx.compose.foundation.layout.d.m(bVar.a(mVar, S0.c.f12625d), 40).f(androidx.compose.foundation.layout.d.f18846b), w5.a.j(0.0f, 0.0f, 14, p143je.c.N(new r(p256rb.a.f45017h), new r(r.f16513f))), null, 6), c0495q2, 0);
+            } else {
+                z2 = false;
+                c0495q2.Y(-298740776);
+            }
+            c0495q2.p(z2);
+            if (m0VarE.d()) {
+                c0495q2.Y(-294230462);
+                z10 = false;
+                AbstractC2006m.a(androidx.compose.foundation.a.a(androidx.compose.foundation.layout.d.m(bVar.a(mVar, S0.c.f12627f), 40).f(androidx.compose.foundation.layout.d.f18846b), w5.a.j(0.0f, 0.0f, 14, p143je.c.N(new r(r.f16513f), new r(p256rb.a.f45017h))), null, 6), c0495q2, 0);
+            } else {
+                z10 = false;
+                c0495q2.Y(-298740776);
+            }
+            c0495q2.p(z10);
+            c0495q2.p(true);
+            if (aVar5 != null) {
+                c0495q2.Y(1280614883);
+                X x15 = X.f41672a;
+                p049d1.a aVarA4 = p226pa.d.a(new dg.b("drawable:ic_keyboard_more_20", b.Q(new dg.c("composeRes/kmp-keyboard/drawable/ic_keyboard_more_20.webp", b.Q(dg.a.f33109a)))), c0495q2);
+                float f25 = 20;
+                p pVarF9 = androidx.compose.foundation.layout.d.m(mVar, 29).f(androidx.compose.foundation.layout.d.f18846b);
+                if ((i20 & 29360128) == 8388608) {
+                    z13 = true;
+                } else {
+                    z13 = false;
+                }
+                objM = c0495q2.M();
+                if (z13) {
+                    objM = new u0(7, aVar5);
+                    c0495q2.i0(objM);
+                } else {
+                    objM = new u0(7, aVar5);
+                    c0495q2.i0(objM);
+                }
+                og.c.e("", x15, (Pe.d) objM, pVarF9, aVarA4, f25, null, null, false, false, c0495q, 199734, 960);
+                c0495q3 = c0495q;
+                z11 = false;
+            } else {
+                c0495q3 = c0495q2;
+                z11 = false;
+                c0495q3.Y(1275536370);
+            }
+            c0495q3.p(z11);
+            c0495q3.p(true);
+            S sA12 = Q.a(AbstractC2001h.g(f24), gVar, c0495q3, 6);
+            iHashCode5 = Long.hashCode(c0495q3.f6220T);
+            InterfaceC0484k0 interfaceC0484k0L15 = c0495q3.l();
+            p pVarC15 = S0.a.c(c0495q3, mVar);
+            InterfaceC2297j.f43869K0.getClass();
+            a11 = C2296i.f43864b;
+            c0495q3.b0();
+            if (c0495q3.f6219S) {
+                c0495q3.k(a11);
+            } else {
+                c0495q3.l0();
+            }
+            C0465b.r(c0495q3, C2296i.f43867e, sA12);
+            C0465b.r(c0495q3, C2296i.f43866d, interfaceC0484k0L15);
+            c2295h2 = C2296i.f43868f;
+            if (c0495q3.f6219S) {
+                AbstractC0945a.r(iHashCode5, c0495q3, iHashCode5, c2295h2);
+            } else {
+                AbstractC0945a.r(iHashCode5, c0495q3, iHashCode5, c2295h2);
+            }
+            C0465b.r(c0495q3, C2296i.f43865c, pVarC15);
+            if (aVar3 != null) {
+                c0495q3.Y(719352679);
+                aVar9 = aVar8;
+                G(aVar9, aVar3, 0L, false, c0495q3, (14 & (i20 >> 18)) | (i21 & 112), 28);
+                z12 = false;
+            } else {
+                aVar9 = aVar8;
+                z12 = false;
+                c0495q3.Y(713721033);
+            }
+            c0495q3.p(z12);
+            dg.a aVar12 = dg.a.f33109a;
+            G(p226pa.d.a(new dg.b("drawable:ic_keyboard_ime_switch_20", b.Q(new dg.c("composeRes/kmp-keyboard/drawable/ic_keyboard_ime_switch_20.webp", b.Q(aVar12)))), c0495q3), aVar, 0L, false, c0495q3, (i20 >> 3) & 112, 28);
+            G(p226pa.d.a(new dg.b("drawable:ic_keyboard_collapse_20", b.Q(new dg.c("composeRes/kmp-keyboard/drawable/ic_keyboard_collapse_20.webp", b.Q(aVar12)))), c0495q3), aVar2, 0L, false, c0495q3, (i20 >> 6) & 112, 28);
+            c0495q3.p(true);
+            c0495q3.p(true);
+            f12 = f115;
+            aVar6 = aVar9;
+            j10 = j17;
+        } else {
+            c0495q3.S();
+            j10 = j;
+            f12 = f11;
+            aVar6 = aVarA;
+        }
+        c0494p0R = c0495q3.r();
+        if (c0494p0R != null) {
+            c0494p0R.f6198d = new f() { // from class: mb.O
+                @Override // Pe.f
+                public final Object invoke(Object obj, Object obj2) {
+                    ((Integer) obj2).getClass();
+                    int iT = C0465b.t(i10 | 1);
+                    d.F(list, fVar, aVar, aVar2, pVar, aVar3, aVar6, aVar5, f12, j10, i7, (C0495q) obj, iT, i11);
+                    return C.f1672a;
+                }
+            };
+        }
     }
 
-    public static final v T(String str) {
-        k.e(str, "<this>");
-        b.m(10);
-        int length = str.length();
-        if (length == 0) {
-            return null;
+    /* JADX WARN: Code duplicated, block: B:41:0x0078  */
+    /* JADX WARN: Code duplicated, block: B:42:0x007a  */
+    /* JADX WARN: Code duplicated, block: B:45:0x0083  */
+    /* JADX WARN: Code duplicated, block: B:54:0x009d  */
+    /* JADX WARN: Code duplicated, block: B:56:0x00a1  */
+    /* JADX WARN: Code duplicated, block: B:58:0x00a7  */
+    /* JADX WARN: Code duplicated, block: B:62:0x00ba  */
+    /* JADX WARN: Code duplicated, block: B:65:0x00fe  */
+    /* JADX WARN: Code duplicated, block: B:66:0x0102  */
+    /* JADX WARN: Code duplicated, block: B:71:0x0123  */
+    /* JADX WARN: Code duplicated, block: B:73:0x014d  */
+    /* JADX WARN: Code duplicated, block: B:76:0x0157  */
+    /* JADX WARN: Code duplicated, block: B:78:? A[RETURN, SYNTHETIC] */
+    public static final void G(final p049d1.a aVar, final Pe.a aVar2, long j, boolean z, C0495q c0495q, final int i7, final int i10) {
+        int i11;
+        final long j10;
+        boolean z2;
+        int i12;
+        boolean z10;
+        final boolean z11;
+        C0494p0 c0494p0R;
+        int iHashCode;
+        A a10;
+        C2295h c2295h;
+        C0495q c0495q2 = c0495q;
+        k.e(aVar, "icon");
+        k.e(aVar2, "onClick");
+        c0495q2.Z(-1021038205);
+        if ((i7 & 6) == 0) {
+            i11 = (c0495q2.h(aVar) ? 4 : 2) | i7;
+        } else {
+            i11 = i7;
         }
-        int i10 = 0;
-        char cCharAt = str.charAt(0);
-        if (k.f(cCharAt, 48) < 0) {
-            i10 = 1;
-            if (length == 1 || cCharAt != '+') {
-                return null;
+        if ((i7 & 48) == 0) {
+            i11 |= c0495q2.h(aVar2) ? 32 : 16;
+        }
+        if ((i7 & 384) == 0) {
+            if ((i10 & 4) == 0) {
+                j10 = j;
+                int i13 = c0495q2.e(j10) ? 256 : 128;
+                i11 |= i13;
+            } else {
+                j10 = j;
+            }
+            i11 |= i13;
+        } else {
+            j10 = j;
+        }
+        int i14 = i10 & 8;
+        if (i14 == 0) {
+            if ((i7 & 3072) == 0) {
+                z2 = z;
+                i11 |= c0495q2.g(z2) ? 2048 : 1024;
+            }
+            i12 = i11 | 24576;
+            if ((i12 & 9363) != 9362) {
+                z10 = true;
+            } else {
+                z10 = false;
+            }
+            if (c0495q2.P(i12 & 1, z10)) {
+                c0495q2.U();
+                if ((i7 & 1) != 0 || c0495q2.z()) {
+                    if ((i10 & 4) != 0) {
+                        j10 = p256rb.a.f45012c;
+                        i12 &= -897;
+                    }
+                    if (i14 != 0) {
+                        z2 = true;
+                    }
+                } else {
+                    c0495q2.S();
+                    if ((i10 & 4) != 0) {
+                        i12 &= -897;
+                    }
+                }
+                int i15 = i12;
+                long j11 = j10;
+                c0495q2.q();
+                boolean z12 = z2;
+                p pVarB = androidx.compose.foundation.a.b(b.s(AbstractC0907z.N(a.i(androidx.compose.foundation.layout.a.c(androidx.compose.foundation.layout.d.f18846b, 1.0f, false), z2 ? 1.0f : 0.4f), null, AbstractC0907z.D(0.4f), 0L, z2, aVar2, c0495q2, 13), e.f43622a), j11, I.f16438a);
+                P pD = AbstractC2006m.d(S0.c.f12626e, false);
+                iHashCode = Long.hashCode(c0495q2.f6220T);
+                InterfaceC0484k0 interfaceC0484k0L = c0495q2.l();
+                p pVarC = S0.a.c(c0495q2, pVarB);
+                InterfaceC2297j.f43869K0.getClass();
+                a10 = C2296i.f43864b;
+                c0495q2.b0();
+                if (c0495q2.f6219S) {
+                    c0495q2.k(a10);
+                } else {
+                    c0495q2.l0();
+                }
+                C0465b.r(c0495q2, C2296i.f43867e, pD);
+                C0465b.r(c0495q2, C2296i.f43866d, interfaceC0484k0L);
+                c2295h = C2296i.f43868f;
+                if (c0495q2.f6219S || !k.a(c0495q2.M(), Integer.valueOf(iHashCode))) {
+                    AbstractC0945a.r(iHashCode, c0495q2, iHashCode, c2295h);
+                }
+                C0465b.r(c0495q2, C2296i.f43865c, pVarC);
+                h.f(aVar, null, androidx.compose.foundation.layout.d.b(m.f12646b, 0.54f), null, null, 0.0f, null, c0495q, (i15 & 14) | 432, 56);
+                c0495q2 = c0495q;
+                c0495q2.p(true);
+                j10 = j11;
+                z11 = z12;
+            } else {
+                c0495q2.S();
+                z11 = z2;
+            }
+            c0494p0R = c0495q2.r();
+            if (c0494p0R != null) {
+                c0494p0R.f6198d = new f() { // from class: mb.P
+                    @Override // Pe.f
+                    public final Object invoke(Object obj, Object obj2) {
+                        ((Integer) obj2).getClass();
+                        d.G(aVar, aVar2, j10, z11, (C0495q) obj, C0465b.t(i7 | 1), i10);
+                        return C.f1672a;
+                    }
+                };
             }
         }
-        long j = 10;
-        long j10 = 0;
-        long jDivideUnsigned = 512409557603043100L;
-        while (i10 < length) {
-            int iDigit = Character.digit((int) str.charAt(i10), 10);
-            if (iDigit < 0) {
-                return null;
-            }
-            if (Long.compareUnsigned(j10, jDivideUnsigned) > 0) {
-                if (jDivideUnsigned != 512409557603043100L) {
-                    return null;
+        i11 |= 3072;
+        z2 = z;
+        i12 = i11 | 24576;
+        if ((i12 & 9363) != 9362) {
+            z10 = true;
+        } else {
+            z10 = false;
+        }
+        if (c0495q2.P(i12 & 1, z10)) {
+            c0495q2.U();
+            if ((i7 & 1) != 0) {
+                if ((i10 & 4) != 0) {
+                    j10 = p256rb.a.f45012c;
+                    i12 &= -897;
                 }
-                jDivideUnsigned = Long.divideUnsigned(-1L, j);
-                if (Long.compareUnsigned(j10, jDivideUnsigned) > 0) {
-                    return null;
+                if (i14 != 0) {
+                    z2 = true;
+                }
+            } else {
+                if ((i10 & 4) != 0) {
+                    j10 = p256rb.a.f45012c;
+                    i12 &= -897;
+                }
+                if (i14 != 0) {
+                    z2 = true;
                 }
             }
-            long j11 = j10 * j;
-            long j12 = (((long) iDigit) & 4294967295L) + j11;
-            if (Long.compareUnsigned(j12, j11) < 0) {
-                return null;
+            int i16 = i12;
+            long j12 = j10;
+            c0495q2.q();
+            boolean z13 = z2;
+            p pVarB2 = androidx.compose.foundation.a.b(b.s(AbstractC0907z.N(a.i(androidx.compose.foundation.layout.a.c(androidx.compose.foundation.layout.d.f18846b, 1.0f, false), z2 ? 1.0f : 0.4f), null, AbstractC0907z.D(0.4f), 0L, z2, aVar2, c0495q2, 13), e.f43622a), j12, I.f16438a);
+            P pD2 = AbstractC2006m.d(S0.c.f12626e, false);
+            iHashCode = Long.hashCode(c0495q2.f6220T);
+            InterfaceC0484k0 interfaceC0484k0L2 = c0495q2.l();
+            p pVarC2 = S0.a.c(c0495q2, pVarB2);
+            InterfaceC2297j.f43869K0.getClass();
+            a10 = C2296i.f43864b;
+            c0495q2.b0();
+            if (c0495q2.f6219S) {
+                c0495q2.k(a10);
+            } else {
+                c0495q2.l0();
             }
-            i10++;
+            C0465b.r(c0495q2, C2296i.f43867e, pD2);
+            C0465b.r(c0495q2, C2296i.f43866d, interfaceC0484k0L2);
+            c2295h = C2296i.f43868f;
+            if (c0495q2.f6219S) {
+                AbstractC0945a.r(iHashCode, c0495q2, iHashCode, c2295h);
+            } else {
+                AbstractC0945a.r(iHashCode, c0495q2, iHashCode, c2295h);
+            }
+            C0465b.r(c0495q2, C2296i.f43865c, pVarC2);
+            h.f(aVar, null, androidx.compose.foundation.layout.d.b(m.f12646b, 0.54f), null, null, 0.0f, null, c0495q, (i16 & 14) | 432, 56);
+            c0495q2 = c0495q;
+            c0495q2.p(true);
             j10 = j12;
-        }
-        return new v(j10);
-    }
-
-    public static final boolean U(Throwable th, Ne.a aVar) {
-        Iterable iterableG;
-        Object objInvoke;
-        k.e(th, "<this>");
-        Integer num = He.a.f7391a;
-        R0.d dVar = null;
-        if (num == null || num.intValue() >= 19) {
-            Throwable[] suppressed = th.getSuppressed();
-            k.d(suppressed, "getSuppressed(...)");
-            iterableG = p370ze.k.G(suppressed);
+            z11 = z13;
         } else {
-            Method method = Ge.a.f6637b;
-            iterableG = (method == null || (objInvoke = method.invoke(th, null)) == null) ? p370ze.s.f49141a : p370ze.k.G((Throwable[]) objInvoke);
+            c0495q2.S();
+            z11 = z2;
         }
-        Iterable iterable = iterableG;
-        boolean z = false;
-        if (!(iterable instanceof Collection) || !((Collection) iterable).isEmpty()) {
-            Iterator it = iterable.iterator();
-            while (it.hasNext()) {
-                if (((Throwable) it.next()) instanceof R0.d) {
-                    return false;
+        c0494p0R = c0495q2.r();
+        if (c0494p0R != null) {
+            c0494p0R.f6198d = new f() { // from class: mb.P
+                @Override // Pe.f
+                public final Object invoke(Object obj, Object obj2) {
+                    ((Integer) obj2).getClass();
+                    d.G(aVar, aVar2, j10, z11, (C0495q) obj, C0465b.t(i7 | 1), i10);
+                    return C.f1672a;
                 }
-            }
+            };
         }
+    }
+
+    public static final void H(final C2684h c2684h, final boolean z, final Pe.d dVar, final Pe.d dVar2, C0495q c0495q, final int i7) {
+        k.e(c2684h, "strategy");
+        k.e(dVar, "onButton");
+        k.e(dVar2, "onShown");
+        c0495q.Z(334372646);
+        int i10 = i7 | (c0495q.h(c2684h) ? 4 : 2) | (c0495q.g(z) ? 32 : 16) | (c0495q.h(dVar) ? 256 : 128) | (c0495q.h(dVar2) ? 2048 : 1024);
+        if (c0495q.P(i10 & 1, (i10 & 1171) != 1170)) {
+            p325wb.X x10 = c2684h.f48333c;
+            if (x10 == null) {
+                C0494p0 c0494p0R = c0495q.r();
+                if (c0494p0R != null) {
+                    final int i11 = 0;
+                    c0494p0R.f6198d = new f(c2684h, z, dVar, dVar2, i7, i11) { // from class: G9.h
+
+                        /* JADX INFO: renamed from: a, reason: collision with root package name */
+                        public final /* synthetic */ int f7247a;
+
+                        /* JADX INFO: renamed from: b, reason: collision with root package name */
+                        public final /* synthetic */ C2684h f7248b;
+
+                        /* JADX INFO: renamed from: c, reason: collision with root package name */
+                        public final /* synthetic */ boolean f7249c;
+
+                        /* JADX INFO: renamed from: d, reason: collision with root package name */
+                        public final /* synthetic */ Pe.d f7250d;
+
+                        /* JADX INFO: renamed from: e, reason: collision with root package name */
+                        public final /* synthetic */ Pe.d f7251e;
+
+                        {
+                            this.f7247a = i11;
+                        }
+
+                        @Override // Pe.f
+                        public final Object invoke(Object obj, Object obj2) {
+                            switch (this.f7247a) {
+                                case 0:
+                                    ((Integer) obj2).getClass();
+                                    int iT = C0465b.t(9);
+                                    p179m5.d.H(this.f7248b, this.f7249c, this.f7250d, this.f7251e, (C0495q) obj, iT);
+                                    break;
+                                default:
+                                    ((Integer) obj2).getClass();
+                                    int iT2 = C0465b.t(9);
+                                    p179m5.d.H(this.f7248b, this.f7249c, this.f7250d, this.f7251e, (C0495q) obj, iT2);
+                                    break;
+                            }
+                            return C.f1672a;
+                        }
+                    };
+                    return;
+                }
+                return;
+            }
+            boolean z2 = false;
+            String str = c2684h.f48331a;
+            boolean z10 = (i10 & 7168) == 2048;
+            if ((i10 & 14) == 4 || c0495q.h(c2684h)) {
+                z2 = true;
+            }
+            boolean z11 = z10 | z2;
+            Object objM = c0495q.M();
+            if (z11 || objM == C0487m.f6177a) {
+                objM = new A0.p(dVar2, c2684h, null, 23);
+                c0495q.i0(objM);
+            }
+            C0465b.g(c0495q, (f) objM, str);
+            p325wb.W w4 = p325wb.X.Companion;
+            G9.g.b(x10, dVar, null, z, c0495q, ((i10 >> 3) & 112) | 8 | ((i10 << 6) & 7168));
+        } else {
+            c0495q.S();
+        }
+        C0494p0 c0494p0R2 = c0495q.r();
+        if (c0494p0R2 != null) {
+            final int i12 = 1;
+            c0494p0R2.f6198d = new f(c2684h, z, dVar, dVar2, i7, i12) { // from class: G9.h
+
+                /* JADX INFO: renamed from: a, reason: collision with root package name */
+                public final /* synthetic */ int f7247a;
+
+                /* JADX INFO: renamed from: b, reason: collision with root package name */
+                public final /* synthetic */ C2684h f7248b;
+
+                /* JADX INFO: renamed from: c, reason: collision with root package name */
+                public final /* synthetic */ boolean f7249c;
+
+                /* JADX INFO: renamed from: d, reason: collision with root package name */
+                public final /* synthetic */ Pe.d f7250d;
+
+                /* JADX INFO: renamed from: e, reason: collision with root package name */
+                public final /* synthetic */ Pe.d f7251e;
+
+                {
+                    this.f7247a = i12;
+                }
+
+                @Override // Pe.f
+                public final Object invoke(Object obj, Object obj2) {
+                    switch (this.f7247a) {
+                        case 0:
+                            ((Integer) obj2).getClass();
+                            int iT = C0465b.t(9);
+                            p179m5.d.H(this.f7248b, this.f7249c, this.f7250d, this.f7251e, (C0495q) obj, iT);
+                            break;
+                        default:
+                            ((Integer) obj2).getClass();
+                            int iT2 = C0465b.t(9);
+                            p179m5.d.H(this.f7248b, this.f7249c, this.f7250d, this.f7251e, (C0495q) obj, iT2);
+                            break;
+                    }
+                    return C.f1672a;
+                }
+            };
+        }
+    }
+
+    public static synchronized long I(Context context, String str) {
+        long j;
+        String strG;
         try {
-            List list = (List) aVar.invoke();
-            boolean zIsEmpty = list.isEmpty();
-            z = !zIsEmpty;
-            if (!zIsEmpty) {
-                dVar = new R0.d(list);
-            }
-        } catch (Throwable th2) {
-            dVar = th2;
+            strG = D5.h.g(null, context, str, null);
+        } catch (Throwable unused) {
         }
-        if (dVar != null) {
-            io.sentry.config.a.b(th, dVar);
+        j = (!TextUtils.isEmpty(strG) ? Long.parseLong(strG) : 0L) + 1;
+        try {
+            D5.h.k(null, context, str, Long.toString(j));
+        } catch (Throwable unused2) {
         }
-        return z;
-    }
-
-    public static N1.d a() {
-        return new N1.d(1.0f, 1.0f);
-    }
-
-    public static final long b(int i10, int i11) {
-        long j = (((long) i11) & 4294967295L) | (((long) i10) << 32);
-        int i12 = p095g6.d.f36192c;
         return j;
     }
 
-    public static final a0 c(String str, f fVar) {
-        if (o.v0(str)) {
-            throw new IllegalArgumentException("Blank serial names are prohibited");
+    public static String J() {
+        int i7 = p5.b.f43470a;
+        String strH = f.h("ro.aliyun.clouduuid");
+        if (TextUtils.isEmpty(strH)) {
+            strH = f.h("ro.sys.aliyun.clouduuid");
         }
-        Object it = ((Ae.i) Af.b0.f1613a.values()).iterator();
-        while (((Ae.f) it).hasNext()) {
-            p330wf.b bVar = (p330wf.b) ((Ae.d) it).next();
-            if (str.equals(bVar.getDescriptor().a())) {
-                StringBuilder sbK = c0.k("\n                The name of serial descriptor should uniquely identify associated serializer.\n                For serial name ", str, " there already exists ");
-                sbK.append(w.a(bVar.getClass()).c());
-                sbK.append(".\n                Please refer to SerialDescriptor documentation for additional information.\n            ");
-                throw new IllegalArgumentException(Xe.p.O(sbK.toString()));
+        if (TextUtils.isEmpty(strH)) {
+            try {
+                strH = (String) Class.forName("com.yunos.baseservice.clouduuid.CloudUUID").getMethod("getCloudUUID", null).invoke(null, null);
+            } catch (Exception unused) {
+                strH = "";
             }
         }
-        return new a0(str, fVar);
+        if (!p5.b.b(strH)) {
+            return strH;
+        }
+        int iCurrentTimeMillis = (int) (System.currentTimeMillis() / 1000);
+        int iNanoTime = (int) System.nanoTime();
+        int iNextInt = new Random().nextInt();
+        int iNextInt2 = new Random().nextInt();
+        byte[] bArrD = c.d(iCurrentTimeMillis);
+        byte[] bArrD2 = c.d(iNanoTime);
+        byte[] bArrD3 = c.d(iNextInt);
+        byte[] bArrD4 = c.d(iNextInt2);
+        byte[] bArr = new byte[16];
+        System.arraycopy(bArrD, 0, bArr, 0, 4);
+        System.arraycopy(bArrD2, 0, bArr, 4, 4);
+        System.arraycopy(bArrD3, 0, bArr, 8, 4);
+        System.arraycopy(bArrD4, 0, bArr, 12, 4);
+        return b.p(bArr);
     }
 
-    public static final void d(S0.p pVar, e eVar, C0457q c0457q, int i10) {
-        c0457q.Z(-1854833411);
-        int i11 = (c0457q.f(pVar) ? 4 : 2) | i10;
-        if (c0457q.P(i11 & 1, (i11 & 19) != 18)) {
-            Object objM = c0457q.M();
-            if (objM == C0449m.f5495a) {
-                objM = U.f3158a;
-                c0457q.i0(objM);
+    public static final boolean K(String str) {
+        for (int i7 = 0; i7 < str.length(); i7++) {
+            char cCharAt = str.charAt(i7);
+            if (k.f(cCharAt, 128) >= 0 || Character.isLetter(cCharAt)) {
+                return true;
             }
-            P p10 = (P) objM;
-            int iHashCode = Long.hashCode(c0457q.f5537T);
-            InterfaceC0446k0 interfaceC0446k0L = c0457q.l();
-            S0.p pVarC = S0.a.c(c0457q, pVar);
-            InterfaceC2288j.f43396K0.getClass();
-            A a10 = C2287i.f43391b;
-            c0457q.b0();
-            if (c0457q.S) {
-                c0457q.k(a10);
-            } else {
-                c0457q.l0();
-            }
-            C0427b.r(c0457q, C2287i.f43394e, p10);
-            C0427b.r(c0457q, C2287i.f43393d, interfaceC0446k0L);
-            C2286h c2286h = C2287i.f43395f;
-            if (c0457q.S || !k.a(c0457q.M(), Integer.valueOf(iHashCode))) {
-                AbstractC0978a.r(iHashCode, c0457q, iHashCode, c2286h);
-            }
-            C0427b.r(c0457q, C2287i.f43392c, pVarC);
-            eVar.invoke(c0457q, 6);
-            c0457q.p(true);
-        } else {
-            c0457q.S();
         }
-        C0456p0 c0456p0R = c0457q.r();
-        if (c0456p0R != null) {
-            c0456p0R.f5516d = new T(pVar, eVar, i10, 0);
+        return false;
+    }
+
+    public static H L(B b4, f fVar) {
+        p104gf.C c10 = p104gf.C.f36779a;
+        k.e(b4, "<this>");
+        p215of.e eVar = O.f36813a;
+        return D.g(b4, p215of.d.f43341c, c10, fVar);
+    }
+
+    public static H M(W2.a aVar, f fVar) {
+        p104gf.C c10 = p104gf.C.f36779a;
+        p215of.e eVar = O.f36813a;
+        return D.g(aVar, n.f42119a, c10, fVar);
+    }
+
+    public static H N(B b4, f fVar) {
+        p104gf.C c10 = p104gf.C.f36779a;
+        k.e(b4, "<this>");
+        return D.g(b4, O.f36813a, c10, fVar);
+    }
+
+    public static final void O(T1.m mVar, List list) {
+        int size = list.size();
+        for (int i7 = 0; i7 < size; i7++) {
+            p204o1.O o5 = (p204o1.O) list.get(i7);
+            Object objA = androidx.compose.ui.layout.a.a(o5);
+            if (objA == null) {
+                o5.D();
+                objA = new p151k8.c(10);
+            }
+            Y1.b bVarB = mVar.b(objA.toString());
+            if (bVarB != null) {
+                bVarB.f15937f0 = o5;
+                p019b2.d dVar = bVarB.f15939g0;
+                if (dVar != null) {
+                    dVar.f20937h0 = o5;
+                }
+            }
+            o5.D();
         }
     }
 
-    public static String e(String str) {
-        Context context = b.f41570c;
-        if (context == null) {
-            return "";
+    public static final float Q(int i7, float f10) {
+        if (Float.isNaN(f10)) {
+            return f10;
+        }
+        double dPow = Math.pow(10.0d, i7);
+        return (float) (Math.rint(((double) f10) * dPow) / dPow);
+    }
+
+    public static final int R(Cursor cursor, String str) {
+        String strP0;
+        k.e(cursor, "c");
+        int columnIndex = cursor.getColumnIndex(str);
+        if (columnIndex < 0) {
+            columnIndex = cursor.getColumnIndex("`" + str + '`');
+            if (columnIndex < 0) {
+                columnIndex = -1;
+            }
+        }
+        if (columnIndex >= 0) {
+            return columnIndex;
         }
         try {
-            return context.getPackageManager().getPackageInfo(str, 0).versionName;
-        } catch (PackageManager.NameNotFoundException e5) {
-            Xe.p.k("f", "getVersion NameNotFoundException : " + e5.getMessage());
-            return "";
-        } catch (Exception e8) {
-            Xe.p.k("f", "getVersion: " + e8.getMessage());
-            return "";
-        } catch (Throwable unused) {
-            Xe.p.k("f", "throwable");
-            return "";
+            String[] columnNames = cursor.getColumnNames();
+            k.d(columnNames, "c.columnNames");
+            strP0 = Be.k.p0(columnNames, null, null, 63);
+        } catch (Exception e5) {
+            Log.d("RoomCursorUtil", "Cannot collect column names for debug purposes", e5);
+            strP0 = "unknown";
         }
+        throw new IllegalArgumentException(AbstractC2552p.e("column '", str, "' does not exist. Available columns: ", strP0));
     }
 
-    public static final ArrayList f(Map map, F f10, long j) {
-        k.e(map, "<this>");
-        List listN = D5.a.N(EnumC2646s.f47320c, EnumC2646s.f47321d, EnumC2646s.f47319b);
-        ArrayList arrayList = new ArrayList();
-        Iterator it = listN.iterator();
-        while (it.hasNext()) {
-            AbstractC2649v abstractC2649vW = w(map, f10, (EnumC2646s) it.next(), j);
-            if (abstractC2649vW != null) {
-                arrayList.add(abstractC2649vW);
+    public static final Class S(Xe.b bVar) {
+        k.e(bVar, "<this>");
+        Class clsA = ((Qe.d) bVar).a();
+        k.c(clsA, "null cannot be cast to non-null type java.lang.Class<T of kotlin.jvm.JvmClassMappingKt.<get-java>>");
+        return clsA;
+    }
+
+    /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
+    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
+    public static final Class T(Xe.b bVar) {
+        k.e(bVar, "<this>");
+        Class clsA = ((Qe.d) bVar).a();
+        if (clsA.isPrimitive()) {
+            String name = clsA.getName();
+            switch (name.hashCode()) {
+                case -1325958191:
+                    if (name.equals("double")) {
+                        return Double.class;
+                    }
+                    break;
+                case 104431:
+                    if (name.equals("int")) {
+                        return Integer.class;
+                    }
+                    break;
+                case 3039496:
+                    if (name.equals("byte")) {
+                        return Byte.class;
+                    }
+                    break;
+                case 3052374:
+                    if (name.equals("char")) {
+                        return Character.class;
+                    }
+                    break;
+                case 3327612:
+                    if (name.equals("long")) {
+                        return Long.class;
+                    }
+                    break;
+                case 3625364:
+                    if (name.equals("void")) {
+                        return Void.class;
+                    }
+                    break;
+                case 64711720:
+                    if (name.equals("boolean")) {
+                        return Boolean.class;
+                    }
+                    break;
+                case 97526364:
+                    if (name.equals("float")) {
+                        return Float.class;
+                    }
+                    break;
+                case 109413500:
+                    if (name.equals("short")) {
+                        return Short.class;
+                    }
+                    break;
             }
         }
-        return arrayList;
+        return clsA;
     }
 
-    public static final p358yf.h g(String str, p358yf.g[] gVarArr, Ne.d dVar) {
-        if (o.v0(str)) {
-            throw new IllegalArgumentException("Blank serial names are prohibited");
-        }
-        p358yf.a aVar = new p358yf.a(str);
-        dVar.e(aVar);
-        return new p358yf.h(str, p358yf.k.f48786b, aVar.f48756c.size(), p370ze.k.k0(gVarArr), aVar);
+    public static boolean U(byte b4) {
+        return b4 == 6 || b4 == 7 || b4 == 8 || b4 == 9 || b4 == 10 || b4 == 12 || b4 == 11 || b4 == 13;
     }
 
-    public static final p358yf.h h(String str, e eVar, p358yf.g[] gVarArr, Ne.d dVar) {
-        k.e(str, "serialName");
-        if (o.v0(str)) {
-            throw new IllegalArgumentException("Blank serial names are prohibited");
-        }
-        if (eVar.equals(p358yf.k.f48786b)) {
-            throw new IllegalArgumentException("For StructureKind.CLASS please use 'buildClassSerialDescriptor' instead");
-        }
-        p358yf.a aVar = new p358yf.a(str);
-        dVar.e(aVar);
-        return new p358yf.h(str, eVar, aVar.f48756c.size(), p370ze.k.k0(gVarArr), aVar);
+    public static final z0 V(B b4, f fVar) {
+        k.e(b4, "<this>");
+        p215of.e eVar = O.f36813a;
+        return D.F(b4, p215of.d.f43341c, null, fVar, 2);
     }
 
-    public static p358yf.h i(String str, e eVar, p358yf.g[] gVarArr) {
-        k.e(str, "serialName");
-        if (o.v0(str)) {
-            throw new IllegalArgumentException("Blank serial names are prohibited");
-        }
-        if (eVar.equals(p358yf.k.f48786b)) {
-            throw new IllegalArgumentException("For StructureKind.CLASS please use 'buildClassSerialDescriptor' instead");
-        }
-        p358yf.a aVar = new p358yf.a(str);
-        return new p358yf.h(str, eVar, aVar.f48756c.size(), p370ze.k.k0(gVarArr), aVar);
+    public static final z0 W(B b4, j jVar, f fVar) {
+        k.e(jVar, "context");
+        return D.F(b4, jVar.Z(new F1.n(C1967y.f36908a, 2)), null, fVar, 2);
     }
 
-    public static final p357ye.k j(float f10, C2202w c2202w, O o5) {
-        k.e(c2202w, "keyBoardRow");
-        k.e(o5, "standardParam");
-        List<C2199t> list = c2202w.f40647a;
-        double d9 = 0.0d;
-        double d10 = 0.0d;
-        for (C2199t c2199t : list) {
-            d10 += ((double) c2199t.f40623e) + ((double) c2199t.f40624f);
-        }
-        Iterator it = list.iterator();
-        while (it.hasNext()) {
-            d9 += (double) ((C2199t) it.next()).f40625g;
-        }
-        float f11 = o5.f40301a / o5.f40303c;
-        float f12 = f10 / ((float) ((((double) f11) * d9) + d10));
-        return new p357ye.k(new N1.f(f12), new N1.f(f11 * f12));
+    public static final z0 X(B b4, f fVar) {
+        k.e(b4, "<this>");
+        p215of.e eVar = O.f36813a;
+        return D.F(b4, n.f42119a, null, fVar, 2);
     }
 
-    public static JSONObject k(ArrayList arrayList, HashMap map, int i10) {
-        JSONObject jSONObject = new JSONObject();
-        Iterator it = arrayList.iterator();
-        while (it.hasNext()) {
-            p195n8.b bVar = (p195n8.b) it.next();
-            ArrayList arrayList2 = (ArrayList) map.get(bVar.f42266b);
-            int iMax = Math.max(0, (i10 * 2) - arrayList2.size());
-            int i11 = i10 - iMax;
-            long[] jArr = new long[i10];
-            for (int i12 = 0; i12 < i11; i12++) {
-                jArr[i12] = ((Long) arrayList2.get(i10 + i12)).longValue() - ((Long) arrayList2.get(i12)).longValue();
+    public static final long Y(float f10, long j) {
+        return (Float.isNaN(f10) || f10 >= 1.0f) ? j : r.b(r.d(j) * f10, j);
+    }
+
+    public static final void Z(Df.A a10, String str, Boolean bool) {
+        k.e(str, "key");
+        a10.b(Df.n.a(bool), str);
+    }
+
+    public static final void a0(Df.A a10, String str, Number number) {
+        k.e(str, "key");
+        a10.b(Df.n.b(number), str);
+    }
+
+    public static final void b0(Df.A a10, String str, String str2) {
+        k.e(str, "key");
+        a10.b(Df.n.c(str2), str);
+    }
+
+    /* JADX WARN: Code duplicated, block: B:32:0x00a2  */
+    /* JADX WARN: Code duplicated, block: B:44:0x0111  */
+    public static p284tb.c c0(j8.c cVar) throws IOException {
+        boolean z;
+        p284tb.c cVar2;
+        U7.e eVar = (U7.e) cVar.f39801b;
+        while (true) {
+            z = true;
+            if (cVar.A() >= cVar.z()) {
+                cVar2 = null;
+                break;
             }
-            while (i11 < i10) {
-                jArr[i11] = -1;
-                i11++;
-            }
-            try {
-                JSONObject jSONObjectU = u(i10, jArr, iMax);
-                p118i1.c.B("key:" + bVar.f42265a + "[" + bVar.f42266b + "],result:" + jSONObjectU.toString());
-                jSONObject.put(bVar.f42265a, jSONObjectU);
-            } catch (Exception unused) {
-            }
-        }
-        return jSONObject;
-    }
-
-    public static final AbstractC2649v l(Map map, F f10, long j) {
-        k.e(map, "<this>");
-        k.e(f10, "key");
-        List list = (List) map.get(f10);
-        Object obj = null;
-        if (list == null) {
-            return null;
-        }
-        for (Object obj2 : list) {
-            if (((AbstractC2649v) obj2).e(j)) {
-                obj = obj2;
+            byte bF = cVar.F();
+            if (bF == 1 || bF == 2 || bF == 3 || bF == 4 || bF == 5 || U(bF)) {
+                cVar2 = new p284tb.c();
+                cVar2.f46663f = new byte[64];
+                cVar2.f46660c = bF;
                 break;
             }
         }
-        return (AbstractC2649v) obj;
-    }
-
-    public static final AbstractC2649v m(K k, F f10, long j) {
-        k.e(k, "<this>");
-        k.e(f10, "key");
-        return l(k.f47216d, f10, I(k, j));
-    }
-
-    public static Date n() {
-        return Calendar.getInstance(io.sentry.vendor.gson.internal.bind.util.a.f39262a).getTime();
-    }
-
-    public static Date o(long j) {
-        Calendar calendar = Calendar.getInstance(io.sentry.vendor.gson.internal.bind.util.a.f39262a);
-        calendar.setTimeInMillis(j);
-        return calendar.getTime();
-    }
-
-    public static Date p(String str) {
-        try {
-            return io.sentry.vendor.gson.internal.bind.util.a.c(str, new ParsePosition(0));
-        } catch (ParseException unused) {
-            throw new IllegalArgumentException(AbstractC2594p.d("timestamp is not ISO format ", str));
-        }
-    }
-
-    public static Date q(String str) {
-        try {
-            return o(new BigDecimal(str).setScale(3, RoundingMode.DOWN).movePointRight(3).longValue());
-        } catch (NumberFormatException unused) {
-            throw new IllegalArgumentException(AbstractC2594p.d("timestamp is not millis format ", str));
-        }
-    }
-
-    public static final String r(K k) {
-        k.e(k, "<this>");
-        LinkedHashMap linkedHashMap = new LinkedHashMap();
-        Bf.z zVar = k.f47217e;
-        k.e(zVar, "element");
-        return new Bf.z(linkedHashMap).toString();
-    }
-
-    public static JSONObject u(int i10, long[] jArr, int i11) {
-        long j;
-        long j10;
-        long j11;
-        long j12;
-        long[] jArr2 = jArr;
-        int i12 = i11;
-        try {
-            JSONObject jSONObject = new JSONObject();
-            JSONObject jSONObject2 = new JSONObject();
-            JSONObject jSONObject3 = new JSONObject();
-            if (i12 != 0 && i12 != jArr2.length) {
-                int length = jArr2.length - i12;
-                long[] jArr3 = new long[length];
-                int i13 = 0;
-                for (long j13 : jArr2) {
-                    if (j13 != -1) {
-                        if (i13 >= length) {
-                            break;
-                        }
-                        jArr3[i13] = j13;
-                        i13++;
-                    }
+        if (cVar2 != null) {
+            cVar2.f46658a = cVar.A() - 1;
+            byte b4 = cVar2.f46660c;
+            if (b4 == 1 || b4 == 2) {
+                cVar2.f46659b = 5;
+                if (cVar.A() + ((long) 4) <= cVar.z()) {
+                    cVar2.f46662e = cVar.G();
+                } else {
+                    z = false;
                 }
-                jArr2 = jArr3;
-            }
-            double d9 = 0.0d;
-            if (jArr2.length > 0) {
-                Arrays.sort(jArr2);
-                int length2 = jArr2.length;
-                double d10 = 0.0d;
-                for (long j14 : jArr2) {
-                    d10 += j14;
+            } else if (b4 == 3 || b4 == 4 || b4 == 5) {
+                cVar2.f46659b = 9;
+                if (cVar.A() + ((long) 2) + 2 + ((long) 4) <= cVar.z()) {
+                    eVar.getClass();
+                    ((RandomAccessFile) eVar.f13835a).read(new byte[2]);
+                    cVar2.f46661d = cVar.F();
+                    cVar.F();
+                    cVar2.f46662e = cVar.G();
+                } else {
+                    z = false;
                 }
-                double d11 = length2;
-                double d12 = d10 / d11;
-                int i14 = 0;
-                while (i14 < length2) {
-                    double d13 = jArr2[i14] - d12;
-                    d9 += d13 * d13;
-                    i14++;
-                    length2 = length2;
+            } else if (U(b4)) {
+                cVar2.f46659b = 73;
+                if (cVar.A() + ((long) 2) + 2 + ((long) 4) + ((long) 64) <= cVar.z()) {
+                    eVar.getClass();
+                    ((RandomAccessFile) eVar.f13835a).read(new byte[2]);
+                    cVar2.f46661d = cVar.F();
+                    cVar.F();
+                    cVar2.f46662e = cVar.G();
+                    byte[] bArr = cVar2.f46663f;
+                    k.e(bArr, "buffer");
+                    eVar.getClass();
+                    ((RandomAccessFile) eVar.f13835a).read(bArr);
+                } else {
+                    z = false;
                 }
-                int i15 = 0;
-                double dSqrt = Math.sqrt(d9 / d11);
-                j = jArr2[jArr2.length - 1];
-                j11 = jArr2[0];
-                long j15 = jArr2[jArr2.length / 2];
-                int length3 = jArr2.length;
-                long j16 = 0;
-                int i16 = 0;
-                while (i15 < length3) {
-                    long j17 = jArr2[i15];
-                    double d14 = dSqrt;
-                    if (Math.abs(j17 - j15) < d14) {
-                        j16 += j17;
-                        i16++;
-                    }
-                    i15++;
-                    dSqrt = d14;
-                }
-                double d15 = dSqrt;
-                j10 = j15;
-                j12 = j16 / ((long) (i16 == 0 ? 1 : i16));
-                d9 = d15;
             } else {
-                j = 1000;
-                i12 = i10;
-                j10 = 1000;
-                j11 = 1000;
-                j12 = 1000;
+                z = false;
             }
-            jSONObject.put("rtt", jSONObject2);
-            jSONObject2.put("max", j);
-            jSONObject2.put("min", j11);
-            jSONObject2.put("mid", j10);
-            jSONObject2.put("std", d9);
-            jSONObject2.put("total", j12);
-            jSONObject3.put("send", i10);
-            jSONObject3.put("recv", i10 - i12);
-            jSONObject3.put("loss", i12);
-            jSONObject.put("pkg", jSONObject3);
-            return jSONObject;
-        } catch (Exception unused) {
-            return null;
-        }
-    }
-
-    public static String v(Date date) {
-        TimeZone timeZone = io.sentry.vendor.gson.internal.bind.util.a.f39262a;
-        GregorianCalendar gregorianCalendar = new GregorianCalendar(timeZone, Locale.US);
-        gregorianCalendar.setTime(date);
-        StringBuilder sb2 = new StringBuilder(23 + (timeZone.getRawOffset() == 0 ? 1 : 6));
-        io.sentry.vendor.gson.internal.bind.util.a.b(sb2, gregorianCalendar.get(1), 4);
-        sb2.append('-');
-        io.sentry.vendor.gson.internal.bind.util.a.b(sb2, gregorianCalendar.get(2) + 1, 2);
-        sb2.append('-');
-        io.sentry.vendor.gson.internal.bind.util.a.b(sb2, gregorianCalendar.get(5), 2);
-        sb2.append('T');
-        io.sentry.vendor.gson.internal.bind.util.a.b(sb2, gregorianCalendar.get(11), 2);
-        sb2.append(':');
-        io.sentry.vendor.gson.internal.bind.util.a.b(sb2, gregorianCalendar.get(12), 2);
-        sb2.append(':');
-        io.sentry.vendor.gson.internal.bind.util.a.b(sb2, gregorianCalendar.get(13), 2);
-        sb2.append('.');
-        io.sentry.vendor.gson.internal.bind.util.a.b(sb2, gregorianCalendar.get(14), 3);
-        int offset = timeZone.getOffset(gregorianCalendar.getTimeInMillis());
-        if (offset != 0) {
-            int i10 = offset / 60000;
-            int iAbs = Math.abs(i10 / 60);
-            int iAbs2 = Math.abs(i10 % 60);
-            sb2.append(offset >= 0 ? '+' : '-');
-            io.sentry.vendor.gson.internal.bind.util.a.b(sb2, iAbs, 2);
-            sb2.append(':');
-            io.sentry.vendor.gson.internal.bind.util.a.b(sb2, iAbs2, 2);
-        } else {
-            sb2.append('Z');
-        }
-        return sb2.toString();
-    }
-
-    public static final AbstractC2649v w(Map map, F f10, EnumC2646s enumC2646s, long j) {
-        k.e(map, "<this>");
-        k.e(enumC2646s, "grantType");
-        List<AbstractC2649v> list = (List) map.get(f10);
-        if (list == null) {
-            return null;
-        }
-        for (AbstractC2649v abstractC2649v : list) {
-            if (abstractC2649v.c() == enumC2646s && abstractC2649v.e(j)) {
-                return abstractC2649v;
+            if (z) {
+                if (cVar.A() + ((long) cVar2.f46662e) <= cVar.z()) {
+                    byte[] bArr2 = new byte[cVar2.f46662e];
+                    eVar.getClass();
+                    ((RandomAccessFile) eVar.f13835a).read(bArr2);
+                    if (cVar.F() != 0) {
+                        z = false;
+                    }
+                } else {
+                    z = false;
+                }
             }
+        }
+        if (z) {
+            return cVar2;
         }
         return null;
     }
 
-    public static final boolean x(long j) {
-        int i10 = p095g6.d.f36192c;
-        return ((int) (j >> 32)) <= 0 || ((int) (j & 4294967295L)) <= 0;
+    public static final void d0(p009a9.f fVar, C0495q c0495q, int i7) {
+        k.e(fVar, "campaign");
+        c0495q.Z(562870892);
+        int i10 = (c0495q.h(fVar) ? 4 : 2) | i7;
+        if (c0495q.P(i10 & 1, (i10 & 3) != 2)) {
+            InterfaceC0466b0 interfaceC0466b0B = androidx.compose.runtime.d.b(fVar.f17760b, c0495q);
+            InterfaceC0466b0 interfaceC0466b0B2 = androidx.compose.runtime.d.b(fVar.f17762d, c0495q);
+            C2684h c2684h = (C2684h) interfaceC0466b0B.getValue();
+            if (c2684h == null) {
+                c0495q.Y(934620590);
+            } else {
+                c0495q.Y(934620591);
+                boolean zH = c0495q.h(fVar);
+                Object objM = c0495q.M();
+                if (zH || objM == C0487m.f6177a) {
+                    Bb.d dVar = new Bb.d(0, fVar, p009a9.f.class, "onUserDismiss", "onUserDismiss$app_phoneProductionRelease()V", 0, 0, 7);
+                    c0495q.i0(dVar);
+                    objM = dVar;
+                }
+                AbstractC0907z.j(false, false, (Pe.a) ((i) objM), N0.k.d(1016124508, new x((Object) c2684h, (Object) fVar, (R0) interfaceC0466b0B2, 4), c0495q), c0495q, 3126, 0);
+            }
+            c0495q.p(false);
+        } else {
+            c0495q.S();
+        }
+        C0494p0 c0494p0R = c0495q.r();
+        if (c0494p0R != null) {
+            c0494p0R.f6198d = new A9.b(fVar, i7, 16);
+        }
     }
 
-    public static final boolean y(long j) {
-        int i10 = p095g6.d.f36192c;
-        return ((int) (j >> 32)) > 0 && ((int) (j & 4294967295L)) > 0;
+    public static final float e0(long j, float f10, N1.c cVar) {
+        if (o.a(j, o.f9967c)) {
+            return f10;
+        }
+        long jB = o.b(j);
+        if (N1.p.a(jB, 4294967296L)) {
+            return cVar.B0(j);
+        }
+        if (N1.p.a(jB, 8589934592L)) {
+            return o.c(j) * f10;
+        }
+        return Float.NaN;
     }
 
-    public static final boolean z(K k, long j) {
-        k.e(k, "<this>");
-        if (k.f47221i) {
-            return false;
+    public static final float f0(long j, float f10, N1.c cVar) {
+        float fC;
+        long jB = o.b(j);
+        if (N1.p.a(jB, 4294967296L)) {
+            if (cVar.c0() <= 1.05d) {
+                return cVar.B0(j);
+            }
+            fC = o.c(j) / o.c(cVar.P(f10));
+        } else {
+            if (!N1.p.a(jB, 8589934592L)) {
+                return Float.NaN;
+            }
+            fC = o.c(j);
         }
-        Long l10 = k.f47215c;
-        if (l10 != null) {
-            return j - k.f47219g >= l10.longValue() - k.f47218f;
+        return fC * f10;
+    }
+
+    public static final void g0(Spannable spannable, long j, int i7, int i10) {
+        if (j != 16) {
+            spannable.setSpan(new ForegroundColorSpan(I.t(j)), i7, i10, 33);
         }
+    }
+
+    public static final void h0(Spannable spannable, long j, N1.c cVar, int i7, int i10) {
+        long jB = o.b(j);
+        if (N1.p.a(jB, 4294967296L)) {
+            spannable.setSpan(new AbsoluteSizeSpan(Se.b.r(cVar.B0(j)), false), i7, i10, 33);
+        } else if (N1.p.a(jB, 8589934592L)) {
+            spannable.setSpan(new RelativeSizeSpan(o.c(j)), i7, i10, 33);
+        }
+    }
+
+    public static final void i0(Spannable spannable, I1.b bVar, int i7, int i10) {
+        if (bVar != null) {
+            ArrayList arrayList = new ArrayList(Be.n.h0(bVar, 10));
+            Iterator it = bVar.f7643a.iterator();
+            while (it.hasNext()) {
+                arrayList.add(((I1.a) it.next()).f7641a);
+            }
+            Locale[] localeArr = (Locale[]) arrayList.toArray(new Locale[0]);
+            spannable.setSpan(new LocaleSpan(new LocaleList((Locale[]) Arrays.copyOf(localeArr, localeArr.length))), i7, i10, 33);
+        }
+    }
+
+    public static p j0(p pVar, float f10, Z0.M m4, long j, long j10, int i7) {
+        boolean z;
+        if ((i7 & 4) != 0) {
+            z = Float.compare(f10, (float) 0) > 0;
+        } else {
+            z = false;
+        }
+        return (Float.compare(f10, (float) 0) > 0 || z) ? pVar.f(new ShadowGraphicsLayerElement(f10, m4, z, (i7 & 8) != 0 ? w.f16520a : j, (i7 & 16) != 0 ? w.f16520a : j10)) : pVar;
+    }
+
+    public static final List k0(List list) {
+        int size = list.size();
+        if (size != 0) {
+            return size != 1 ? Collections.unmodifiableList(new ArrayList(list)) : Collections.singletonList(Be.m.x0(list));
+        }
+        return t.f2604a;
+    }
+
+    public static final Map l0(Map map) {
+        int size = map.size();
+        if (size == 0) {
+            return Be.u.f2605a;
+        }
+        if (size != 1) {
+            return Collections.unmodifiableMap(new LinkedHashMap(map));
+        }
+        Map.Entry entry = (Map.Entry) Be.m.w0(map.entrySet());
+        return Collections.singletonMap(entry.getKey(), entry.getValue());
+    }
+
+    public static final Object m0(f fVar, Ee.e eVar) {
+        p215of.e eVar2 = O.f36813a;
+        return D.R(p215of.d.f43341c, fVar, eVar);
+    }
+
+    public static final Object n0(f fVar, Ee.e eVar) {
+        p215of.e eVar2 = O.f36813a;
+        return D.R(n.f42119a, fVar, eVar);
+    }
+
+    public Object A(Af.g gVar, int i7, p361yf.a aVar, Object obj) {
+        k.e(gVar, "descriptor");
+        k.e(aVar, "deserializer");
+        return w(aVar);
+    }
+
+    @Override // Bf.c
+    public abstract byte B();
+
+    @Override // Bf.c
+    public abstract short C();
+
+    @Override // Bf.c
+    public float D() {
+        P();
+        throw null;
+    }
+
+    @Override // Bf.c
+    public double E() {
+        P();
+        throw null;
+    }
+
+    public void P() {
+        throw new p361yf.i(Qe.w.a(getClass()) + " can't retrieve untyped values");
+    }
+
+    @Override // Bf.c
+    public a b(Af.g gVar) {
+        k.e(gVar, "descriptor");
+        return this;
+    }
+
+    public void c(Af.g gVar) {
+        k.e(gVar, "descriptor");
+    }
+
+    @Override // Bf.a
+    public c d(Y y6, int i7) {
+        k.e(y6, "descriptor");
+        return x(y6.j(i7));
+    }
+
+    @Override // Bf.c
+    public boolean e() {
+        P();
+        throw null;
+    }
+
+    @Override // Bf.c
+    public char f() {
+        P();
+        throw null;
+    }
+
+    @Override // Bf.a
+    public int g(Af.g gVar, int i7) {
+        k.e(gVar, "descriptor");
+        return n();
+    }
+
+    @Override // Bf.a
+    public float h(Af.g gVar, int i7) {
+        k.e(gVar, "descriptor");
+        return D();
+    }
+
+    @Override // Bf.a
+    public char i(Y y6, int i7) {
+        k.e(y6, "descriptor");
+        return f();
+    }
+
+    @Override // Bf.a
+    public short j(Y y6, int i7) {
+        k.e(y6, "descriptor");
+        return C();
+    }
+
+    @Override // Bf.a
+    public String k(Af.g gVar, int i7) {
+        k.e(gVar, "descriptor");
+        return p();
+    }
+
+    @Override // Bf.c
+    public int l(Af.g gVar) {
+        k.e(gVar, "enumDescriptor");
+        P();
+        throw null;
+    }
+
+    @Override // Bf.c
+    public abstract int n();
+
+    @Override // Bf.a
+    public byte o(Y y6, int i7) {
+        k.e(y6, "descriptor");
+        return B();
+    }
+
+    @Override // Bf.c
+    public String p() {
+        P();
+        throw null;
+    }
+
+    @Override // Bf.a
+    public boolean q(Af.g gVar, int i7) {
+        k.e(gVar, "descriptor");
+        return e();
+    }
+
+    @Override // Bf.c
+    public abstract long r();
+
+    @Override // Bf.c
+    public boolean s() {
         return true;
     }
 
-    public abstract F s();
+    @Override // Bf.a
+    public long t(Af.g gVar, int i7) {
+        k.e(gVar, "descriptor");
+        return r();
+    }
 
-    public abstract Object t();
+    @Override // Bf.a
+    public double v(Af.g gVar, int i7) {
+        k.e(gVar, "descriptor");
+        return E();
+    }
+
+    @Override // Bf.c
+    public c x(Af.g gVar) {
+        k.e(gVar, "descriptor");
+        return this;
+    }
+
+    @Override // Bf.a
+    public Object z(Af.g gVar, int i7, p361yf.a aVar, Object obj) {
+        k.e(gVar, "descriptor");
+        k.e(aVar, "deserializer");
+        if (aVar.getDescriptor().c() || s()) {
+            return w(aVar);
+        }
+        return null;
+    }
 }

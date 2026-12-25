@@ -1,10 +1,10 @@
 .class public abstract Landroidx/compose/foundation/layout/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method public static a(FFI)Li0/L;
+.method public static a(FFI)Li0/M;
     .locals 2
 
     .line 1
@@ -35,11 +35,11 @@
 
     .line 12
     :cond_1
-    new-instance p2, Li0/L;
+    new-instance p2, Li0/M;
 
     .line 13
     .line 14
-    invoke-direct {p2, p0, p1, p0, p1}, Li0/L;-><init>(FFFF)V
+    invoke-direct {p2, p0, p1, p0, p1}, Li0/M;-><init>(FFFF)V
 
     .line 15
     .line 16
@@ -47,7 +47,7 @@
     return-object p2
 .end method
 
-.method public static b(FFFFI)Li0/L;
+.method public static b(FFFFI)Li0/M;
     .locals 2
 
     .line 1
@@ -102,11 +102,11 @@
 
     .line 22
     :cond_3
-    new-instance p4, Li0/L;
+    new-instance p4, Li0/M;
 
     .line 23
     .line 24
-    invoke-direct {p4, p0, p1, p2, p3}, Li0/L;-><init>(FFFF)V
+    invoke-direct {p4, p0, p1, p2, p3}, Li0/M;-><init>(FFFF)V
 
     .line 25
     .line 26
@@ -138,7 +138,7 @@
     return-object p0
 .end method
 
-.method public static final d(Li0/L;LN1/m;)F
+.method public static final d(Li0/M;LN1/m;)F
     .locals 1
 
     .line 1
@@ -150,7 +150,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Li0/L;->b(LN1/m;)F
+    invoke-virtual {p0, p1}, Li0/M;->b(LN1/m;)F
 
     .line 6
     .line 7
@@ -162,7 +162,7 @@
 
     .line 10
     :cond_0
-    invoke-virtual {p0, p1}, Li0/L;->a(LN1/m;)F
+    invoke-virtual {p0, p1}, Li0/M;->a(LN1/m;)F
 
     .line 11
     .line 12
@@ -173,7 +173,7 @@
     return p0
 .end method
 
-.method public static final e(Li0/L;LN1/m;)F
+.method public static final e(Li0/M;LN1/m;)F
     .locals 1
 
     .line 1
@@ -185,7 +185,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {p0, p1}, Li0/L;->a(LN1/m;)F
+    invoke-virtual {p0, p1}, Li0/M;->a(LN1/m;)F
 
     .line 6
     .line 7
@@ -197,7 +197,7 @@
 
     .line 10
     :cond_0
-    invoke-virtual {p0, p1}, Li0/L;->b(LN1/m;)F
+    invoke-virtual {p0, p1}, Li0/M;->b(LN1/m;)F
 
     .line 11
     .line 12
@@ -301,7 +301,7 @@
     return p0
 .end method
 
-.method public static final h(LS0/p;LNe/d;)LS0/p;
+.method public static final h(LS0/p;LPe/d;)LS0/p;
     .locals 1
 
     .line 1
@@ -309,7 +309,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p1}, Landroidx/compose/foundation/layout/OffsetPxElement;-><init>(LNe/d;)V
+    invoke-direct {v0, p1}, Landroidx/compose/foundation/layout/OffsetPxElement;-><init>(LPe/d;)V
 
     .line 4
     .line 5
@@ -391,7 +391,7 @@
     return-object p0
 .end method
 
-.method public static final k(LS0/p;Li0/L;)LS0/p;
+.method public static final k(LS0/p;Li0/M;)LS0/p;
     .locals 1
 
     .line 1
@@ -399,7 +399,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p1}, Landroidx/compose/foundation/layout/PaddingValuesElement;-><init>(Li0/L;)V
+    invoke-direct {v0, p1}, Landroidx/compose/foundation/layout/PaddingValuesElement;-><init>(Li0/M;)V
 
     .line 4
     .line 5

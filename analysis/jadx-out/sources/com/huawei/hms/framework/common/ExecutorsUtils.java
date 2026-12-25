@@ -7,9 +7,9 @@ import java.util.concurrent.SynchronousQueue;
 import java.util.concurrent.ThreadFactory;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicInteger;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ExecutorsUtils {
     private static final String THREADNAME_HEADER = "NetworkKit_";
@@ -34,14 +34,14 @@ public class ExecutorsUtils {
         return threadPoolExcutorEnhance;
     }
 
-    public static ExecutorService newFixedThreadPool(int i10, String str) {
-        ThreadPoolExcutorEnhance threadPoolExcutorEnhance = new ThreadPoolExcutorEnhance(i10, i10, 60L, TimeUnit.SECONDS, new LinkedBlockingQueue(), createThreadFactory(str));
+    public static ExecutorService newFixedThreadPool(int i7, String str) {
+        ThreadPoolExcutorEnhance threadPoolExcutorEnhance = new ThreadPoolExcutorEnhance(i7, i7, 60L, TimeUnit.SECONDS, new LinkedBlockingQueue(), createThreadFactory(str));
         threadPoolExcutorEnhance.allowCoreThreadTimeOut(true);
         return threadPoolExcutorEnhance;
     }
 
-    public static ScheduledExecutorService newScheduledThreadPool(int i10, String str) {
-        return new ScheduledThreadPoolExecutorEnhance(i10, createThreadFactory(str));
+    public static ScheduledExecutorService newScheduledThreadPool(int i7, String str) {
+        return new ScheduledThreadPoolExecutorEnhance(i7, createThreadFactory(str));
     }
 
     public static ExecutorService newSingleThreadExecutor(String str) {
@@ -49,6 +49,6 @@ public class ExecutorsUtils {
     }
 
     public static Thread newThread(Runnable runnable, String str) {
-        return new Thread(runnable, AbstractC2594p.d(THREADNAME_HEADER, str));
+        return new Thread(runnable, AbstractC2552p.d(THREADNAME_HEADER, str));
     }
 }

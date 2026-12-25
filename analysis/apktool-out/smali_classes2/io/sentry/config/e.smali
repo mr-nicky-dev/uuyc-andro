@@ -1,6 +1,6 @@
 .class public final Lio/sentry/config/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/config/d;
@@ -25,7 +25,7 @@
     .line 3
     const-string p1, "properties are required"
 
-    invoke-static {p2, p1}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, p1}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     iput-object p2, p0, Lio/sentry/config/e;->b:Ljava/util/Properties;
 

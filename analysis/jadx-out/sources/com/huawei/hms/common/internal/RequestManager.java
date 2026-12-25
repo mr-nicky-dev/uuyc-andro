@@ -13,7 +13,7 @@ import java.util.Map;
 import java.util.Queue;
 import java.util.concurrent.ConcurrentLinkedQueue;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class RequestManager implements Handler.Callback {
     public static final int NOTIFY_CONNECT_FAILED = 10012;
@@ -21,44 +21,44 @@ public class RequestManager implements Handler.Callback {
     public static final int NOTIFY_CONNECT_SUSPENDED = 10013;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static volatile RequestManager f25787b;
+    private static volatile RequestManager f25019b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static Handler f25788c;
+    private static Handler f25020c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final Object f25786a = new Object();
+    private static final Object f25018a = new Object();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static Queue<HuaweiApi.RequestHandler> f25789d = new ConcurrentLinkedQueue();
+    private static Queue<HuaweiApi.RequestHandler> f25021d = new ConcurrentLinkedQueue();
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static Map<String, HuaweiApi.RequestHandler> f25790e = new LinkedHashMap();
+    private static Map<String, HuaweiApi.RequestHandler> f25022e = new LinkedHashMap();
 
     private RequestManager(Looper looper) {
-        f25788c = new Handler(looper, this);
+        f25020c = new Handler(looper, this);
     }
 
     public static void addRequestToQueue(HuaweiApi.RequestHandler requestHandler) {
-        f25789d.add(requestHandler);
+        f25021d.add(requestHandler);
     }
 
     public static void addToConnectedReqMap(final String str, final HuaweiApi.RequestHandler requestHandler) {
-        if (f25788c == null) {
+        if (f25020c == null) {
             return;
         }
         HMSLog.i("RequestManager", "addToConnectedReqMap");
-        f25788c.post(new Runnable() { // from class: com.huawei.hms.common.internal.RequestManager.1
+        f25020c.post(new Runnable() { // from class: com.huawei.hms.common.internal.RequestManager.1
             @Override // java.lang.Runnable
             public void run() {
-                RequestManager.f25790e.put(str, requestHandler);
+                RequestManager.f25022e.put(str, requestHandler);
             }
         });
     }
 
     private void b() {
-        while (!f25789d.isEmpty()) {
-            HuaweiApi.RequestHandler requestHandlerPoll = f25789d.poll();
+        while (!f25021d.isEmpty()) {
+            HuaweiApi.RequestHandler requestHandlerPoll = f25021d.poll();
             if (requestHandlerPoll != null) {
                 Object client = requestHandlerPoll.getClient();
                 if (client instanceof BaseHmsClient) {
@@ -72,15 +72,15 @@ public class RequestManager implements Handler.Callback {
 
     private void c() {
         HMSLog.i("RequestManager", "NOTIFY_CONNECT_SUSPENDED.");
-        while (!f25789d.isEmpty()) {
-            f25789d.poll().onConnectionSuspended(1);
+        while (!f25021d.isEmpty()) {
+            f25021d.poll().onConnectionSuspended(1);
         }
         d();
     }
 
     private void d() {
-        HMSLog.i("RequestManager", "notifyRunningRequestConnectSuspend, connectedReqMap.size(): " + f25790e.size());
-        Iterator<Map.Entry<String, HuaweiApi.RequestHandler>> it = f25790e.entrySet().iterator();
+        HMSLog.i("RequestManager", "notifyRunningRequestConnectSuspend, connectedReqMap.size(): " + f25022e.size());
+        Iterator<Map.Entry<String, HuaweiApi.RequestHandler>> it = f25022e.entrySet().iterator();
         while (it.hasNext()) {
             try {
                 it.next().getValue().onConnectionSuspended(1);
@@ -92,33 +92,33 @@ public class RequestManager implements Handler.Callback {
     }
 
     public static Handler getHandler() {
-        return f25788c;
+        return f25020c;
     }
 
     public static RequestManager getInstance() {
-        synchronized (f25786a) {
+        synchronized (f25018a) {
             try {
-                if (f25787b == null) {
+                if (f25019b == null) {
                     HandlerThread handlerThread = new HandlerThread("RequestManager");
                     handlerThread.start();
-                    f25787b = new RequestManager(handlerThread.getLooper());
+                    f25019b = new RequestManager(handlerThread.getLooper());
                 }
             } catch (Throwable th) {
                 throw th;
             }
         }
-        return f25787b;
+        return f25019b;
     }
 
     public static void removeReqByTransId(final String str) {
-        if (f25788c == null) {
+        if (f25020c == null) {
             return;
         }
         HMSLog.i("RequestManager", "removeReqByTransId");
-        f25788c.post(new Runnable() { // from class: com.huawei.hms.common.internal.RequestManager.2
+        f25020c.post(new Runnable() { // from class: com.huawei.hms.common.internal.RequestManager.2
             @Override // java.lang.Runnable
             public void run() {
-                RequestManager.f25790e.remove(str);
+                RequestManager.f25022e.remove(str);
             }
         });
     }
@@ -150,7 +150,7 @@ public class RequestManager implements Handler.Callback {
         try {
             BaseHmsClient.ConnectionResultWrapper connectionResultWrapper = (BaseHmsClient.ConnectionResultWrapper) message.obj;
             HuaweiApi.RequestHandler request = connectionResultWrapper.getRequest();
-            f25789d.remove(request);
+            f25021d.remove(request);
             request.onConnectionFailed(connectionResultWrapper.getConnectionResult());
         } catch (RuntimeException e5) {
             HMSLog.e("RequestManager", "<handleConnectFailed> handle Failed" + e5.getMessage());

@@ -12,7 +12,7 @@ import cn.com.chinatelecom.account.api.d.f;
 import cn.com.chinatelecom.account.api.d.g;
 import cn.com.chinatelecom.account.api.d.j;
 import org.json.JSONObject;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes.dex */
 public class CtAuth {
@@ -42,7 +42,7 @@ public class CtAuth {
 
     public static void info(String str, String str2) {
         if (mTraceLogger != null) {
-            mTraceLogger.info(AbstractC2594p.d("CT_", str), str2);
+            mTraceLogger.info(AbstractC2552p.d("CT_", str), str2);
         }
     }
 
@@ -68,7 +68,7 @@ public class CtAuth {
 
     public static void warn(String str, String str2, Throwable th) {
         if (mTraceLogger != null) {
-            mTraceLogger.warn(AbstractC2594p.d("CT_", str), str2, th);
+            mTraceLogger.warn(AbstractC2552p.d("CT_", str), str2, th);
         }
     }
 
@@ -117,7 +117,7 @@ public class CtAuth {
         requestPreLogin(ctSetting, resultListener);
     }
 
-    public void requestPreLogin(CtSetting ctSetting, int i10, ResultListener resultListener) {
+    public void requestPreLogin(CtSetting ctSetting, int i7, ResultListener resultListener) {
         info(TAG, "called requestPreLogin()");
         if (resultListener == null) {
             return;
@@ -131,21 +131,21 @@ public class CtAuth {
             return;
         }
         if (g.c(mContext)) {
-            new cn.com.chinatelecom.account.api.b.a(mContext, mAppId, mAppSecret).a(d.a(b.f22759e), ctSetting, i10, resultListener);
+            new cn.com.chinatelecom.account.api.b.a(mContext, mAppId, mAppSecret).a(d.a(b.f21990e), ctSetting, i7, resultListener);
         } else if (g.d(mContext)) {
-            new cn.com.chinatelecom.account.api.b.a(mContext, mAppId, mAppSecret).b(d.a(b.f22759e), ctSetting, i10, resultListener);
+            new cn.com.chinatelecom.account.api.b.a(mContext, mAppId, mAppSecret).b(d.a(b.f21990e), ctSetting, i7, resultListener);
         } else {
             postResultOnMainThread(null, j.d(), resultListener);
         }
     }
 
     public void setDomainName(String str, String str2, String str3) {
-        g.f22794a = str;
-        g.f22795b = str2;
-        g.f22796c = str3;
+        g.f22025a = str;
+        g.f22026b = str2;
+        g.f22027c = str3;
     }
 
     public void requestPreLogin(CtSetting ctSetting, ResultListener resultListener) {
-        requestPreLogin(ctSetting, a.f22656d, resultListener);
+        requestPreLogin(ctSetting, a.f21887d, resultListener);
     }
 }

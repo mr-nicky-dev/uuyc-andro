@@ -1,9 +1,9 @@
 .class public final Lio/sentry/android/replay/capture/b;
-.super LOe/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements LPe/a;
 
 
 # instance fields
@@ -40,7 +40,7 @@
     const/4 p1, 0x0
 
     .line 10
-    invoke-direct {p0, p1}, LOe/l;-><init>(I)V
+    invoke-direct {p0, p1}, LQe/l;-><init>(I)V
 
     .line 11
     .line 12
@@ -97,7 +97,7 @@
     .line 22
     .line 23
     :cond_0
-    sget-object v0, Lye/A;->a:Lye/A;
+    sget-object v0, LAe/C;->a:LAe/C;
 
     .line 24
     .line 25
@@ -144,7 +144,7 @@
 
     .line 44
     :cond_1
-    invoke-static {v0}, Lm5/d;->v(Ljava/util/Date;)Ljava/lang/String;
+    invoke-static {v0}, LB/e;->O(Ljava/util/Date;)Ljava/lang/String;
 
     .line 45
     .line 46
@@ -163,7 +163,7 @@
     .line 52
     .line 53
     :cond_2
-    sget-object v0, Lye/A;->a:Lye/A;
+    sget-object v0, LAe/C;->a:LAe/C;
 
     .line 54
     .line 55
@@ -205,7 +205,7 @@
     .line 72
     .line 73
     :cond_3
-    sget-object v0, Lye/A;->a:Lye/A;
+    sget-object v0, LAe/C;->a:LAe/C;
 
     .line 74
     .line 75
@@ -214,6 +214,7 @@
     .line 76
     nop
 
+    .line 77
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_1

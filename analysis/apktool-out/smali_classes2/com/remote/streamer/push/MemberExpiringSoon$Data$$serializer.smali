@@ -1,12 +1,15 @@
 .class public final synthetic Lcom/remote/streamer/push/MemberExpiringSoon$Data$$serializer;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LAf/z;
+.implements LCf/z;
 
 
 # annotations
+.annotation runtime LAe/c;
+.end annotation
+
 .annotation system Ldalvik/annotation/EnclosingClass;
     value = Lcom/remote/streamer/push/MemberExpiringSoon$Data;
 .end annotation
@@ -19,11 +22,8 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/Object;",
-        "LAf/z;"
+        "LCf/z;"
     }
-.end annotation
-
-.annotation runtime Lye/c;
 .end annotation
 
 
@@ -32,7 +32,7 @@
 
 .field public static final INSTANCE:Lcom/remote/streamer/push/MemberExpiringSoon$Data$$serializer;
 
-.field private static final descriptor:Lyf/g;
+.field private static final descriptor:LAf/g;
 
 
 # direct methods
@@ -61,7 +61,7 @@
 
     .line 11
     .line 12
-    new-instance v1, LAf/V;
+    new-instance v1, LCf/V;
 
     .line 13
     .line 14
@@ -72,7 +72,7 @@
     const/4 v3, 0x5
 
     .line 17
-    invoke-direct {v1, v2, v0, v3}, LAf/V;-><init>(Ljava/lang/String;LAf/z;I)V
+    invoke-direct {v1, v2, v0, v3}, LCf/V;-><init>(Ljava/lang/String;LCf/z;I)V
 
     .line 18
     .line 19
@@ -84,7 +84,7 @@
     const/4 v2, 0x1
 
     .line 23
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 24
     .line 25
@@ -93,7 +93,7 @@
 
     .line 27
     .line 28
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 29
     .line 30
@@ -102,7 +102,7 @@
 
     .line 32
     .line 33
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 34
     .line 35
@@ -111,7 +111,7 @@
 
     .line 37
     .line 38
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 39
     .line 40
@@ -120,12 +120,12 @@
 
     .line 42
     .line 43
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 44
     .line 45
     .line 46
-    sput-object v1, Lcom/remote/streamer/push/MemberExpiringSoon$Data$$serializer;->descriptor:Lyf/g;
+    sput-object v1, Lcom/remote/streamer/push/MemberExpiringSoon$Data$$serializer;->descriptor:LAf/g;
 
     .line 47
     .line 48
@@ -146,12 +146,12 @@
 
 
 # virtual methods
-.method public final childSerializers()[Lwf/b;
+.method public final childSerializers()[Lyf/b;
     .locals 4
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()[",
-            "Lwf/b;"
+            "Lyf/b;"
         }
     .end annotation
 
@@ -159,11 +159,11 @@
     const/4 v0, 0x5
 
     .line 2
-    new-array v0, v0, [Lwf/b;
+    new-array v0, v0, [Lyf/b;
 
     .line 3
     .line 4
-    sget-object v1, LAf/H;->a:LAf/H;
+    sget-object v1, LCf/H;->a:LCf/H;
 
     .line 5
     .line 6
@@ -181,7 +181,7 @@
 
     .line 11
     .line 12
-    sget-object v2, LAf/L;->a:LAf/L;
+    sget-object v2, LCf/L;->a:LCf/L;
 
     .line 13
     .line 14
@@ -199,7 +199,7 @@
 
     .line 19
     .line 20
-    sget-object v1, LAf/i0;->a:LAf/i0;
+    sget-object v1, LCf/i0;->a:LCf/i0;
 
     .line 21
     .line 22
@@ -213,19 +213,19 @@
     return-object v0
 .end method
 
-.method public final deserialize(Lzf/c;)Lcom/remote/streamer/push/MemberExpiringSoon$Data;
+.method public final deserialize(LBf/c;)Lcom/remote/streamer/push/MemberExpiringSoon$Data;
     .locals 16
 
     move-object/from16 v0, p1
 
     const-string v1, "decoder"
 
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    sget-object v1, Lcom/remote/streamer/push/MemberExpiringSoon$Data$$serializer;->descriptor:Lyf/g;
+    sget-object v1, Lcom/remote/streamer/push/MemberExpiringSoon$Data$$serializer;->descriptor:LAf/g;
 
-    invoke-interface {v0, v1}, Lzf/c;->b(Lyf/g;)Lzf/a;
+    invoke-interface {v0, v1}, LBf/c;->b(LAf/g;)LBf/a;
 
     move-result-object v0
 
@@ -254,7 +254,7 @@
     :goto_0
     if-eqz v4, :cond_6
 
-    invoke-interface {v0, v1}, Lzf/a;->k(Lyf/g;)I
+    invoke-interface {v0, v1}, LBf/a;->u(LAf/g;)I
 
     move-result v5
 
@@ -278,7 +278,7 @@
 
     if-ne v5, v6, :cond_0
 
-    invoke-interface {v0, v1, v6}, Lzf/a;->u(Lyf/g;I)Ljava/lang/String;
+    invoke-interface {v0, v1, v6}, LBf/a;->k(LAf/g;I)Ljava/lang/String;
 
     move-result-object v14
 
@@ -287,14 +287,14 @@
     goto :goto_0
 
     :cond_0
-    new-instance v0, LCf/q;
+    new-instance v0, LEf/q;
 
-    invoke-direct {v0, v5}, LCf/q;-><init>(I)V
+    invoke-direct {v0, v5}, LEf/q;-><init>(I)V
 
     throw v0
 
     :cond_1
-    invoke-interface {v0, v1, v6}, Lzf/a;->d(Lyf/g;I)I
+    invoke-interface {v0, v1, v6}, LBf/a;->g(LAf/g;I)I
 
     move-result v13
 
@@ -303,7 +303,7 @@
     goto :goto_0
 
     :cond_2
-    invoke-interface {v0, v1, v6}, Lzf/a;->l(Lyf/g;I)J
+    invoke-interface {v0, v1, v6}, LBf/a;->t(LAf/g;I)J
 
     move-result-wide v11
 
@@ -312,7 +312,7 @@
     goto :goto_0
 
     :cond_3
-    invoke-interface {v0, v1, v2}, Lzf/a;->d(Lyf/g;I)I
+    invoke-interface {v0, v1, v2}, LBf/a;->g(LAf/g;I)I
 
     move-result v10
 
@@ -321,7 +321,7 @@
     goto :goto_0
 
     :cond_4
-    invoke-interface {v0, v1, v3}, Lzf/a;->d(Lyf/g;I)I
+    invoke-interface {v0, v1, v3}, LBf/a;->g(LAf/g;I)I
 
     move-result v9
 
@@ -335,86 +335,86 @@
     goto :goto_0
 
     :cond_6
-    invoke-interface {v0, v1}, Lzf/a;->c(Lyf/g;)V
+    invoke-interface {v0, v1}, LBf/a;->c(LAf/g;)V
 
     new-instance v7, Lcom/remote/streamer/push/MemberExpiringSoon$Data;
 
     const/4 v15, 0x0
 
-    invoke-direct/range {v7 .. v15}, Lcom/remote/streamer/push/MemberExpiringSoon$Data;-><init>(IIIJILjava/lang/String;LAf/e0;)V
+    invoke-direct/range {v7 .. v15}, Lcom/remote/streamer/push/MemberExpiringSoon$Data;-><init>(IIIJILjava/lang/String;LCf/e0;)V
 
     return-object v7
 .end method
 
-.method public bridge synthetic deserialize(Lzf/c;)Ljava/lang/Object;
+.method public bridge synthetic deserialize(LBf/c;)Ljava/lang/Object;
     .locals 0
 
     .line 2
-    invoke-virtual {p0, p1}, Lcom/remote/streamer/push/MemberExpiringSoon$Data$$serializer;->deserialize(Lzf/c;)Lcom/remote/streamer/push/MemberExpiringSoon$Data;
+    invoke-virtual {p0, p1}, Lcom/remote/streamer/push/MemberExpiringSoon$Data$$serializer;->deserialize(LBf/c;)Lcom/remote/streamer/push/MemberExpiringSoon$Data;
 
     move-result-object p1
 
     return-object p1
 .end method
 
-.method public final getDescriptor()Lyf/g;
+.method public final getDescriptor()LAf/g;
     .locals 1
 
     .line 1
-    sget-object v0, Lcom/remote/streamer/push/MemberExpiringSoon$Data$$serializer;->descriptor:Lyf/g;
+    sget-object v0, Lcom/remote/streamer/push/MemberExpiringSoon$Data$$serializer;->descriptor:LAf/g;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final serialize(Lzf/d;Lcom/remote/streamer/push/MemberExpiringSoon$Data;)V
+.method public final serialize(LBf/d;Lcom/remote/streamer/push/MemberExpiringSoon$Data;)V
     .locals 1
 
     const-string v0, "encoder"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const-string v0, "value"
 
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
-    sget-object v0, Lcom/remote/streamer/push/MemberExpiringSoon$Data$$serializer;->descriptor:Lyf/g;
+    sget-object v0, Lcom/remote/streamer/push/MemberExpiringSoon$Data$$serializer;->descriptor:LAf/g;
 
-    invoke-interface {p1, v0}, Lzf/d;->b(Lyf/g;)Lzf/b;
+    invoke-interface {p1, v0}, LBf/d;->b(LAf/g;)LBf/b;
 
     move-result-object p1
 
-    invoke-static {p2, p1, v0}, Lcom/remote/streamer/push/MemberExpiringSoon$Data;->write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/MemberExpiringSoon$Data;Lzf/b;Lyf/g;)V
+    invoke-static {p2, p1, v0}, Lcom/remote/streamer/push/MemberExpiringSoon$Data;->write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/MemberExpiringSoon$Data;LBf/b;LAf/g;)V
 
-    invoke-interface {p1, v0}, Lzf/b;->c(Lyf/g;)V
+    invoke-interface {p1, v0}, LBf/b;->c(LAf/g;)V
 
     return-void
 .end method
 
-.method public bridge synthetic serialize(Lzf/d;Ljava/lang/Object;)V
+.method public bridge synthetic serialize(LBf/d;Ljava/lang/Object;)V
     .locals 0
 
     .line 2
     check-cast p2, Lcom/remote/streamer/push/MemberExpiringSoon$Data;
 
-    invoke-virtual {p0, p1, p2}, Lcom/remote/streamer/push/MemberExpiringSoon$Data$$serializer;->serialize(Lzf/d;Lcom/remote/streamer/push/MemberExpiringSoon$Data;)V
+    invoke-virtual {p0, p1, p2}, Lcom/remote/streamer/push/MemberExpiringSoon$Data$$serializer;->serialize(LBf/d;Lcom/remote/streamer/push/MemberExpiringSoon$Data;)V
 
     return-void
 .end method
 
-.method public bridge typeParametersSerializers()[Lwf/b;
+.method public bridge typeParametersSerializers()[Lyf/b;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()[",
-            "Lwf/b;"
+            "Lyf/b;"
         }
     .end annotation
 
     .line 1
-    sget-object v0, LAf/T;->b:[Lwf/b;
+    sget-object v0, LCf/T;->b:[Lyf/b;
 
     .line 2
     .line 3

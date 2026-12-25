@@ -13,7 +13,7 @@ import java.io.OutputStream;
 import java.net.HttpURLConnection;
 import java.util.zip.Deflater;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class k1 {
     public static String a(File file) throws Throwable {
@@ -26,11 +26,11 @@ public final class k1 {
                     h hVar = new h(1024);
                     byte[] bArr = new byte[1024];
                     while (true) {
-                        int i10 = fileInputStream.read(bArr);
-                        if (i10 == -1) {
+                        int i7 = fileInputStream.read(bArr);
+                        if (i7 == -1) {
                             break;
                         }
-                        hVar.a(bArr, i10);
+                        hVar.a(bArr, i7);
                     }
                     if (hVar.b() == 0) {
                         a((Closeable) fileInputStream);
@@ -68,11 +68,11 @@ public final class k1 {
         try {
             byte[] bArr = new byte[1024];
             while (true) {
-                int i10 = inputStream.read(bArr);
-                if (i10 == -1) {
+                int i7 = inputStream.read(bArr);
+                if (i7 == -1) {
                     return byteArrayOutputStream.toString(Base64Coder.CHARSET_UTF8);
                 }
-                byteArrayOutputStream.write(bArr, 0, i10);
+                byteArrayOutputStream.write(bArr, 0, i7);
             }
         } finally {
             a((Closeable) byteArrayOutputStream);

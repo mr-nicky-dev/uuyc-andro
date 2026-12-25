@@ -1,33 +1,33 @@
 package com.vivo.push.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class u extends v {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private long f30569a;
+    private long f29786a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private int f30570b;
+    private int f29787b;
 
     public u() {
         super(20);
-        this.f30569a = -1L;
+        this.f29786a = -1L;
     }
 
     @Override // com.vivo.push.b.v, com.vivo.push.b.s, com.vivo.push.v
     public final void c(com.vivo.push.d dVar) {
         super.c(dVar);
-        dVar.a("undo_msg_v1", this.f30569a);
-        dVar.a("undo_msg_type_v1", this.f30570b);
+        dVar.a("undo_msg_v1", this.f29786a);
+        dVar.a("undo_msg_type_v1", this.f29787b);
     }
 
     public final long d() {
-        return this.f30569a;
+        return this.f29786a;
     }
 
     public final String e() {
-        long j = this.f30569a;
+        long j = this.f29786a;
         if (j != -1) {
             return String.valueOf(j);
         }
@@ -42,7 +42,7 @@ public final class u extends v {
     @Override // com.vivo.push.b.v, com.vivo.push.b.s, com.vivo.push.v
     public final void d(com.vivo.push.d dVar) {
         super.d(dVar);
-        this.f30569a = dVar.b("undo_msg_v1", this.f30569a);
-        this.f30570b = dVar.b("undo_msg_type_v1", 0);
+        this.f29786a = dVar.b("undo_msg_v1", this.f29786a);
+        this.f29787b = dVar.b("undo_msg_type_v1", 0);
     }
 }

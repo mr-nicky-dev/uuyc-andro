@@ -3,9 +3,9 @@ package I7;
 import N6.l;
 import N6.n;
 import O8.F;
-import O9.B;
-import Oe.k;
-import X9.Z;
+import Q9.B;
+import Qe.k;
+import Z9.Z;
 import android.os.Build;
 import android.text.TextUtils;
 import android.view.View;
@@ -14,98 +14,106 @@ import android.widget.TextView;
 import com.netease.uuremote.R;
 import com.remote.proto.CaptureSettingSync;
 import java.util.TimeZone;
-import p027bc.C1338m6;
-import p027bc.C1404u1;
-import p027bc.U7;
+import p057dc.C1528m6;
+import p057dc.C1594u1;
+import p057dc.U7;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public static a f7448m;
+    public static a f7681m;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public Object f7449a = new l();
+    public Object f7682a = new l();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Object f7450b = new l();
+    public Object f7683b = new l();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Object f7451c = new l();
+    public Object f7684c = new l();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public Object f7452d = new l();
+    public Object f7685d = new l();
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public Object f7453e = new N6.a(0.0f);
+    public Object f7686e = new N6.a(0.0f);
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public Object f7454f = new N6.a(0.0f);
+    public Object f7687f = new N6.a(0.0f);
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public Object f7455g = new N6.a(0.0f);
+    public Object f7688g = new N6.a(0.0f);
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public Object f7456h = new N6.a(0.0f);
+    public Object f7689h = new N6.a(0.0f);
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public Object f7457i = new N6.f();
-    public Object j = new N6.f();
-    public Object k = new N6.f();
+    public Object f7690i;
+    public Object j;
+    public Object k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public Object f7458l = new N6.f();
+    public Object f7691l;
+
+    public a() {
+        int i7 = 0;
+        this.f7690i = new N6.f(i7);
+        this.j = new N6.f(i7);
+        this.k = new N6.f(i7);
+        this.f7691l = new N6.f(i7);
+    }
 
     public static a b() {
-        if (f7448m == null) {
+        if (f7681m == null) {
             a aVar = new a();
-            aVar.f7449a = null;
-            aVar.f7450b = null;
-            aVar.f7451c = null;
-            aVar.f7452d = null;
-            aVar.f7453e = null;
-            aVar.f7454f = null;
-            aVar.f7455g = null;
-            aVar.f7456h = null;
-            aVar.f7457i = null;
+            aVar.f7682a = null;
+            aVar.f7683b = null;
+            aVar.f7684c = null;
+            aVar.f7685d = null;
+            aVar.f7686e = null;
+            aVar.f7687f = null;
+            aVar.f7688g = null;
+            aVar.f7689h = null;
+            aVar.f7690i = null;
             aVar.j = null;
             aVar.k = null;
-            aVar.f7458l = "";
-            f7448m = aVar;
+            aVar.f7691l = "";
+            f7681m = aVar;
         }
-        return f7448m;
+        return f7681m;
     }
 
     public n a() {
         n nVar = new n();
-        nVar.f9545a = (D5.a) this.f7449a;
-        nVar.f9546b = (D5.a) this.f7450b;
-        nVar.f9547c = (D5.a) this.f7451c;
-        nVar.f9548d = (D5.a) this.f7452d;
-        nVar.f9549e = (N6.d) this.f7453e;
-        nVar.f9550f = (N6.d) this.f7454f;
-        nVar.f9551g = (N6.d) this.f7455g;
-        nVar.f9552h = (N6.d) this.f7456h;
-        nVar.f9553i = (N6.f) this.f7457i;
+        nVar.f10047a = (Z4.a) this.f7682a;
+        nVar.f10048b = (Z4.a) this.f7683b;
+        nVar.f10049c = (Z4.a) this.f7684c;
+        nVar.f10050d = (Z4.a) this.f7685d;
+        nVar.f10051e = (N6.d) this.f7686e;
+        nVar.f10052f = (N6.d) this.f7687f;
+        nVar.f10053g = (N6.d) this.f7688g;
+        nVar.f10054h = (N6.d) this.f7689h;
+        nVar.f10055i = (N6.f) this.f7690i;
         nVar.j = (N6.f) this.j;
         nVar.k = (N6.f) this.k;
-        nVar.f9554l = (N6.f) this.f7458l;
+        nVar.f10056l = (N6.f) this.f7691l;
         return nVar;
     }
 
     public String c() {
-        return (String) this.f7450b;
+        return (String) this.f7683b;
     }
 
     public String d() {
-        if (TextUtils.isEmpty((String) this.f7455g)) {
-            B5.c.f().getClass();
-            String id2 = TimeZone.getDefault().getID();
-            U7.b.l("ReportUtil [getTimeZone] 日志上传模块---地区=" + id2);
-            this.f7455g = id2;
+        if (TextUtils.isEmpty((String) this.f7688g)) {
+            p182m8.b.G().getClass();
+            String id = TimeZone.getDefault().getID();
+            U7.b.l("ReportUtil [getTimeZone] 日志上传模块---地区=" + id);
+            this.f7688g = id;
         }
-        return (String) this.f7455g;
+        return (String) this.f7688g;
     }
 
     public String e() {
@@ -113,45 +121,45 @@ public final class a {
     }
 
     public String f() {
-        if (TextUtils.isEmpty((String) this.f7453e)) {
-            B5.c.f().getClass();
-            this.f7453e = Build.MODEL;
+        if (TextUtils.isEmpty((String) this.f7686e)) {
+            p182m8.b.G().getClass();
+            this.f7686e = Build.MODEL;
         }
-        return (String) this.f7453e;
+        return (String) this.f7686e;
     }
 
     public String g() {
-        if (TextUtils.isEmpty((String) this.f7451c)) {
-            B5.c.f().getClass();
-            this.f7451c = "android";
+        if (TextUtils.isEmpty((String) this.f7684c)) {
+            p182m8.b.G().getClass();
+            this.f7684c = "android";
         }
-        return (String) this.f7451c;
+        return (String) this.f7684c;
     }
 
     public String h() {
-        if (TextUtils.isEmpty((String) this.f7452d)) {
-            B5.c.f().getClass();
-            this.f7452d = Build.VERSION.RELEASE;
+        if (TextUtils.isEmpty((String) this.f7685d)) {
+            p182m8.b.G().getClass();
+            this.f7685d = Build.VERSION.RELEASE;
         }
-        return (String) this.f7452d;
+        return (String) this.f7685d;
     }
 
     public String i() {
         String[] strArrSplit;
-        if (TextUtils.isEmpty((String) this.f7454f)) {
-            B5.c.f().getClass();
+        if (TextUtils.isEmpty((String) this.f7687f)) {
+            p182m8.b.G().getClass();
             String displayName = TimeZone.getDefault().getDisplayName(false, 0);
             if (!TextUtils.isEmpty(displayName) && (strArrSplit = displayName.split("\\+|:")) != null && strArrSplit.length > 1) {
                 displayName = "+" + strArrSplit[1];
             }
             U7.b.l("ReportUtil [getTimeZone] 日志上传模块---时差=" + displayName);
-            this.f7454f = displayName;
+            this.f7687f = displayName;
         }
-        return (String) this.f7454f;
+        return (String) this.f7687f;
     }
 
     public String j() {
-        return (String) this.f7458l;
+        return (String) this.f7691l;
     }
 
     public String k() {
@@ -159,48 +167,48 @@ public final class a {
     }
 
     public String l() {
-        return (String) this.f7457i;
+        return (String) this.f7690i;
     }
 
     public String m() {
-        return (String) this.f7456h;
+        return (String) this.f7689h;
     }
 
-    public void n(C1338m6 c1338m6) {
-        LinearLayout linearLayout = (LinearLayout) ((F) this.f7449a).f10299e;
+    public void n(C1528m6 c1528m6) {
+        LinearLayout linearLayout = (LinearLayout) ((F) this.f7682a).f10377e;
+        int i7 = 0;
         int i10 = 0;
-        int i11 = 0;
         while (true) {
-            if (!(i11 < linearLayout.getChildCount())) {
+            if (!(i10 < linearLayout.getChildCount())) {
                 return;
             }
-            int i12 = i11 + 1;
-            View childAt = linearLayout.getChildAt(i11);
+            int i11 = i10 + 1;
+            View childAt = linearLayout.getChildAt(i10);
             if (childAt == null) {
                 throw new IndexOutOfBoundsException();
             }
-            int i13 = i10 + 1;
-            if (i10 < 0) {
-                D5.a.X();
+            int i12 = i7 + 1;
+            if (i7 < 0) {
+                p143je.c.Z();
                 throw null;
             }
             Object tag = childAt.getTag();
             Integer num = tag instanceof Integer ? (Integer) tag : null;
-            boolean z = num != null && num.intValue() == c1338m6.f21562d;
+            boolean z = num != null && num.intValue() == c1528m6.f32786d;
             ((TextView) childAt.findViewById(R.id.screenTv)).setSelected(z);
             View viewFindViewById = childAt.findViewById(R.id.subMenuLayout);
             k.d(viewFindViewById, "findViewById(...)");
             viewFindViewById.setVisibility(z ? 0 : 8);
-            i11 = i12;
-            i10 = i13;
+            i10 = i11;
+            i7 = i12;
         }
     }
 
     public void o(float f10) {
-        this.f7453e = new N6.a(f10);
-        this.f7454f = new N6.a(f10);
-        this.f7455g = new N6.a(f10);
-        this.f7456h = new N6.a(f10);
+        this.f7686e = new N6.a(f10);
+        this.f7687f = new N6.a(f10);
+        this.f7688g = new N6.a(f10);
+        this.f7689h = new N6.a(f10);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -208,93 +216,93 @@ public final class a {
     /* JADX WARN: Type inference failed for: r15v2, types: [java.lang.Enum] */
     /* JADX WARN: Type inference failed for: r15v5 */
     public void p() {
-        Uc.j jVar;
+        Wc.k kVar;
         String str;
-        String strS;
-        String strS2;
-        String strR;
-        Z z = (Z) this.f7451c;
-        C1338m6 c1338m6V = z.V();
-        if (c1338m6V == null) {
+        String strZ;
+        String strZ2;
+        String strY;
+        Z z = (Z) this.f7684c;
+        C1528m6 c1528m6V = z.V();
+        if (c1528m6V == null) {
             return;
         }
-        p129ic.a aVarM0 = z.m0();
-        n(c1338m6V);
-        U7 u10 = c1338m6V.f21564f;
+        p155kc.a aVarM0 = z.m0();
+        n(c1528m6V);
+        U7 u10 = c1528m6V.f32788f;
         if (u10 == null) {
             return;
         }
-        int iOrdinal = c1338m6V.f21569m.ordinal();
+        int iOrdinal = c1528m6V.f32793m.ordinal();
         if (iOrdinal != 2) {
-            jVar = iOrdinal != 3 ? Uc.j.f13637b : Uc.j.f13639d;
+            kVar = iOrdinal != 3 ? Wc.k.f14518b : Wc.k.f14520d;
         } else {
-            jVar = Uc.j.f13638c;
+            kVar = Wc.k.f14519c;
         }
-        LinearLayout linearLayout = (LinearLayout) ((F) this.f7449a).f10299e;
+        LinearLayout linearLayout = (LinearLayout) ((F) this.f7682a).f10377e;
+        int i7 = 0;
         int i10 = 0;
-        int i11 = 0;
         while (true) {
-            if (!(i11 < linearLayout.getChildCount())) {
+            if (!(i10 < linearLayout.getChildCount())) {
                 return;
             }
-            int i12 = i11 + 1;
-            View childAt = linearLayout.getChildAt(i11);
+            int i11 = i10 + 1;
+            View childAt = linearLayout.getChildAt(i10);
             if (childAt == null) {
                 throw new IndexOutOfBoundsException();
             }
-            int i13 = i10 + 1;
-            if (i10 < 0) {
-                D5.a.X();
+            int i12 = i7 + 1;
+            if (i7 < 0) {
+                p143je.c.Z();
                 throw null;
             }
             Object tag = childAt.getTag();
             Integer num = tag instanceof Integer ? (Integer) tag : null;
-            int i14 = c1338m6V.f21562d;
-            if (num != null && num.intValue() == i14) {
+            int i13 = c1528m6V.f32786d;
+            if (num != null && num.intValue() == i13) {
                 View viewFindViewById = childAt.findViewById(R.id.orientationLayout);
                 k.d(viewFindViewById, "findViewById(...)");
                 viewFindViewById.setVisibility(aVarM0 != null ? 0 : 8);
                 TextView textView = (TextView) childAt.findViewById(R.id.resolutionDescTv);
-                int iOrdinal2 = jVar.ordinal();
+                int iOrdinal2 = kVar.ordinal();
                 if (iOrdinal2 == 2) {
                     str = null;
-                    strS = p179m5.e.S(R.string.follow_local_resolution_prefix, new Object[]{p179m5.a.Z(u10)});
+                    strZ = D5.a.Z(R.string.follow_local_resolution_prefix, new Object[]{p279t5.a.I(u10)});
                 } else if (iOrdinal2 == 3 && !z.Y().b()) {
                     str = null;
-                    strS = p179m5.e.S(R.string.follow_remote_resolution_prefix, new Object[]{p179m5.a.Z(u10)});
+                    strZ = D5.a.Z(R.string.follow_remote_resolution_prefix, new Object[]{p279t5.a.I(u10)});
                 } else {
-                    strS = p179m5.a.Z(u10);
+                    strZ = p279t5.a.I(u10);
                     str = null;
                 }
-                textView.setText(strS);
-                C1404u1 c1404u1 = c1338m6V.k;
+                textView.setText(strZ);
+                C1594u1 c1594u1 = c1528m6V.k;
                 TextView textView2 = (TextView) childAt.findViewById(R.id.scaleDescTv);
-                if (c1404u1 != null) {
-                    int i15 = c1404u1.f21739d;
-                    strS2 = i15 == c1404u1.f21740e ? p179m5.e.S(R.string.fragment_remote_settings_recommend_scale, new Object[]{Integer.valueOf(i15)}) : H.b.e(i15, "%");
+                if (c1594u1 != null) {
+                    int i14 = c1594u1.f32963d;
+                    strZ2 = i14 == c1594u1.f32964e ? D5.a.Z(R.string.fragment_remote_settings_recommend_scale, new Object[]{Integer.valueOf(i14)}) : H.b.e(i14, "%");
                 } else {
-                    strS2 = str;
+                    strZ2 = str;
                 }
-                textView2.setText(strS2);
+                textView2.setText(strZ2);
                 TextView textView3 = (TextView) childAt.findViewById(R.id.orientationDescTv);
-                if (aVarM0 == p129ic.a.f37658R) {
-                    CaptureSettingSync captureSettingSync = (CaptureSettingSync) z.f15555w0.d();
-                    ?? r15 = captureSettingSync != null ? captureSettingSync.f29534l : str;
-                    strR = p179m5.e.R((r15 == 0 ? -1 : B.f10587a[r15.ordinal()]) == 1 ? R.string.fragment_remote_settings_orientation_portrait : R.string.fragment_remote_settings_orientation_landscape);
+                if (aVarM0 == p155kc.a.f40343R) {
+                    CaptureSettingSync captureSettingSync = (CaptureSettingSync) z.f16850w0.d();
+                    ?? r15 = captureSettingSync != null ? captureSettingSync.f28749l : str;
+                    strY = D5.a.Y((r15 == 0 ? -1 : B.f11744a[r15.ordinal()]) == 1 ? R.string.fragment_remote_settings_orientation_portrait : R.string.fragment_remote_settings_orientation_landscape);
                 } else {
-                    int iOrdinal3 = c1338m6V.f21572p.ordinal();
+                    int iOrdinal3 = c1528m6V.f32796p.ordinal();
                     if (iOrdinal3 == 1) {
-                        strR = "横向";
+                        strY = "横向";
                     } else if (iOrdinal3 != 2) {
-                        strR = iOrdinal3 != 3 ? "未知" : "跟随本机方向";
+                        strY = iOrdinal3 != 3 ? "未知" : "跟随本机方向";
                     } else {
-                        strR = "纵向";
+                        strY = "纵向";
                     }
                 }
-                textView3.setText(strR);
+                textView3.setText(strY);
             }
-            i11 = i12;
-            i10 = i13;
+            i10 = i11;
+            i7 = i12;
         }
     }
 }

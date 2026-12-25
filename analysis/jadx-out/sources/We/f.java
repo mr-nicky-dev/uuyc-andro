@@ -1,117 +1,85 @@
 package We;
 
 import java.util.Iterator;
-import java.util.NoSuchElementException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class f implements Iterator, Pe.a {
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Iterator f14987b;
-
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public Object f14989d;
-
-    /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ i f14990e;
+public class f implements Iterable, Re.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f14986a = 0;
+    public final int f15154a;
+
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final int f15155b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f14988c = -1;
+    public final int f15156c;
 
-    public f(g gVar) {
-        this.f14990e = gVar;
-        this.f14987b = gVar.f14991a.iterator();
-    }
-
-    public void a() {
-        Object next;
-        g gVar = (g) this.f14990e;
-        do {
-            Iterator it = this.f14987b;
-            if (!it.hasNext()) {
-                this.f14988c = 0;
-                return;
-            }
-            next = it.next();
-        } while (((Boolean) gVar.f14993c.e(next)).booleanValue() != gVar.f14992b);
-        this.f14989d = next;
-        this.f14988c = 1;
-    }
-
-    /* JADX WARN: Type inference failed for: r1v4, types: [Ne.d, Oe.l] */
-    public void b() {
-        Iterator it = this.f14987b;
-        if (it.hasNext()) {
-            Object next = it.next();
-            if (((Boolean) ((Oe.l) ((h) this.f14990e).f14996c).e(next)).booleanValue()) {
-                this.f14988c = 1;
-                this.f14989d = next;
-                return;
-            }
+    public f(int i7, int i10, int i11) {
+        if (i11 == 0) {
+            throw new IllegalArgumentException("Step must be non-zero.");
         }
-        this.f14988c = 0;
-    }
-
-    @Override // java.util.Iterator
-    public final boolean hasNext() {
-        switch (this.f14986a) {
-            case 0:
-                if (this.f14988c == -1) {
-                    a();
-                }
-                return this.f14988c == 1;
-            default:
-                if (this.f14988c == -1) {
-                    b();
-                }
-                return this.f14988c == 1;
+        if (i11 == Integer.MIN_VALUE) {
+            throw new IllegalArgumentException("Step must be greater than Int.MIN_VALUE to avoid overflow on negation.");
         }
+        this.f15154a = i7;
+        this.f15155b = Qf.d.t(i7, i10, i11);
+        this.f15156c = i11;
     }
 
-    @Override // java.util.Iterator
-    public final Object next() {
-        switch (this.f14986a) {
-            case 0:
-                if (this.f14988c == -1) {
-                    a();
-                }
-                if (this.f14988c == 0) {
-                    throw new NoSuchElementException();
-                }
-                Object obj = this.f14989d;
-                this.f14989d = null;
-                this.f14988c = -1;
-                return obj;
-            default:
-                if (this.f14988c == -1) {
-                    b();
-                }
-                if (this.f14988c == 0) {
-                    throw new NoSuchElementException();
-                }
-                Object obj2 = this.f14989d;
-                this.f14989d = null;
-                this.f14988c = -1;
-                return obj2;
+    public boolean equals(Object obj) {
+        if (!(obj instanceof f)) {
+            return false;
         }
-    }
-
-    @Override // java.util.Iterator
-    public final void remove() {
-        switch (this.f14986a) {
-            case 0:
-                throw new UnsupportedOperationException("Operation is not supported for read-only collection");
-            default:
-                throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+        if (isEmpty() && ((f) obj).isEmpty()) {
+            return true;
         }
+        f fVar = (f) obj;
+        return this.f15154a == fVar.f15154a && this.f15155b == fVar.f15155b && this.f15156c == fVar.f15156c;
     }
 
-    public f(h hVar) {
-        this.f14990e = hVar;
-        this.f14987b = ((i) hVar.f14995b).iterator();
+    public int hashCode() {
+        if (isEmpty()) {
+            return -1;
+        }
+        return (((this.f15154a * 31) + this.f15155b) * 31) + this.f15156c;
+    }
+
+    public boolean isEmpty() {
+        int i7 = this.f15156c;
+        int i10 = this.f15155b;
+        int i11 = this.f15154a;
+        if (i7 > 0) {
+            return i11 > i10;
+        }
+        return i11 < i10;
+    }
+
+    @Override // java.lang.Iterable
+    public final Iterator iterator() {
+        return new g(this.f15154a, this.f15155b, this.f15156c);
+    }
+
+    public String toString() {
+        StringBuilder sb2;
+        int i7 = this.f15155b;
+        int i10 = this.f15154a;
+        int i11 = this.f15156c;
+        if (i11 > 0) {
+            sb2 = new StringBuilder();
+            sb2.append(i10);
+            sb2.append("..");
+            sb2.append(i7);
+            sb2.append(" step ");
+            sb2.append(i11);
+        } else {
+            sb2 = new StringBuilder();
+            sb2.append(i10);
+            sb2.append(" downTo ");
+            sb2.append(i7);
+            sb2.append(" step ");
+            sb2.append(-i11);
+        }
+        return sb2.toString();
     }
 }

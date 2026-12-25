@@ -1,134 +1,172 @@
 .class public final synthetic Lt9/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/f;
+.implements LPe/d;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:LV9/j;
-
-.field public final synthetic c:LS0/p;
+.field public final synthetic b:Lwa/f0;
 
 
 # direct methods
-.method public synthetic constructor <init>(LV9/j;LS0/p;II)V
+.method public synthetic constructor <init>(Lwa/f0;I)V
     .locals 0
 
     .line 1
-    iput p4, p0, Lt9/f;->a:I
+    iput p2, p0, Lt9/f;->a:I
 
     .line 2
     .line 3
-    iput-object p1, p0, Lt9/f;->b:LV9/j;
+    iput-object p1, p0, Lt9/f;->b:Lwa/f0;
 
     .line 4
     .line 5
-    iput-object p2, p0, Lt9/f;->c:LS0/p;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
     .line 7
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 8
-    .line 9
-    .line 10
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
     iget v0, p0, Lt9/f;->a:I
 
     .line 2
     .line 3
-    check-cast p1, LF0/q;
+    check-cast p1, Ljava/lang/Integer;
 
     .line 4
     .line 5
-    check-cast p2, Ljava/lang/Integer;
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
 
     .line 6
     .line 7
-    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 8
+    move-result p1
+
     .line 9
-    .line 10
     packed-switch v0, :pswitch_data_0
 
+    .line 10
     .line 11
     .line 12
-    .line 13
-    const/4 p2, 0x1
+    iget-object v0, p0, Lt9/f;->b:Lwa/f0;
 
+    .line 13
     .line 14
-    invoke-static {p2}, LF0/b;->t(I)I
+    iget-object v0, v0, Lwa/f0;->d:Ljava/util/List;
 
     .line 15
     .line 16
+    invoke-interface {v0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
     .line 17
-    move-result p2
-
     .line 18
-    iget-object v0, p0, Lt9/f;->b:LV9/j;
-
     .line 19
+    move-result-object p1
+
     .line 20
-    iget-object v1, p0, Lt9/f;->c:LS0/p;
+    check-cast p1, Lwa/c0;
 
     .line 21
     .line 22
-    invoke-static {v0, v1, p1, p2}, LY4/b;->d(LV9/j;LS0/p;LF0/q;I)V
+    iget-object p1, p1, Lwa/c0;->a:Ljava/lang/String;
 
     .line 23
     .line 24
+    const-string v0, "tv_"
+
     .line 25
-    :goto_0
-    sget-object p1, Lye/A;->a:Lye/A;
-
     .line 26
+    :goto_0
+    invoke-static {v0, p1}, Lu/p;->d(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
     .line 27
-    return-object p1
-
     .line 28
-    :pswitch_0
-    const/4 p2, 0x1
-
     .line 29
-    invoke-static {p2}, LF0/b;->t(I)I
+    move-result-object p1
 
     .line 30
-    .line 31
-    .line 32
-    move-result p2
+    return-object p1
 
+    .line 31
+    :pswitch_0
+    iget-object v0, p0, Lt9/f;->b:Lwa/f0;
+
+    .line 32
     .line 33
-    iget-object v0, p0, Lt9/f;->b:LV9/j;
+    iget-object v0, v0, Lwa/f0;->c:Ljava/util/List;
 
     .line 34
     .line 35
-    iget-object v1, p0, Lt9/f;->c:LS0/p;
+    invoke-interface {v0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     .line 36
     .line 37
-    invoke-static {v0, v1, p1, p2}, LY4/b;->d(LV9/j;LS0/p;LF0/q;I)V
-
     .line 38
+    move-result-object p1
+
     .line 39
+    check-cast p1, Lwa/c0;
+
     .line 40
+    .line 41
+    iget-object p1, p1, Lwa/c0;->a:Ljava/lang/String;
+
+    .line 42
+    .line 43
+    const-string v0, "desktop_"
+
+    .line 44
+    .line 45
     goto :goto_0
 
-    .line 41
+    .line 46
+    :pswitch_1
+    iget-object v0, p0, Lt9/f;->b:Lwa/f0;
+
+    .line 47
+    .line 48
+    iget-object v0, v0, Lwa/f0;->b:Ljava/util/List;
+
+    .line 49
+    .line 50
+    invoke-interface {v0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    .line 51
+    .line 52
+    .line 53
+    move-result-object p1
+
+    .line 54
+    check-cast p1, Lwa/c0;
+
+    .line 55
+    .line 56
+    iget-object p1, p1, Lwa/c0;->a:Ljava/lang/String;
+
+    .line 57
+    .line 58
+    const-string v0, "mobile_"
+
+    .line 59
+    .line 60
+    goto :goto_0
+
+    .line 61
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

@@ -1,23 +1,23 @@
 package com.game.platform.code;
 
-import Fe.a;
 import H.b;
-import Oe.f;
-import Oe.k;
+import He.a;
+import Qe.f;
+import Qe.k;
 import android.graphics.Bitmap;
 import com.game.platform.code.models.BarcodeFormat;
 import com.sensorsdata.analytics.android.sdk.util.Base64Coder;
-import p109h8.e;
-import p286u.AbstractC2594p;
+import p112h8.e;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class BarcodeWriter implements AutoCloseable {
     public static final Companion Companion = new Companion(null);
     private static final long INVALID_PTR = 0;
     private long nativeWriterPtr;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -45,7 +45,7 @@ public final class BarcodeWriter implements AutoCloseable {
     }
 
     /* JADX WARN: Code duplicated, block: B:11:0x0013  */
-    private final BarcodeWriteException createWriteException(int i10, String str) {
+    private final BarcodeWriteException createWriteException(int i7, String str) {
         String str2;
         String lastNativeErrorMessage = NativeUtilsKt.getLastNativeErrorMessage();
         if (lastNativeErrorMessage == null) {
@@ -61,30 +61,30 @@ public final class BarcodeWriter implements AutoCloseable {
             }
         }
         a entries = BarcodeWriteException.ErrorCode.getEntries();
-        return new BarcodeWriteException(str2, (BarcodeWriteException.ErrorCode) ((i10 < 0 || i10 >= entries.size()) ? BarcodeWriteException.ErrorCode.INTERNAL_ERROR : entries.get(i10)), null, 4, null);
+        return new BarcodeWriteException(str2, (BarcodeWriteException.ErrorCode) ((i7 < 0 || i7 >= entries.size()) ? BarcodeWriteException.ErrorCode.INTERNAL_ERROR : entries.get(i7)), null, 4, null);
     }
 
     private final native void destroyMultiFormatWriter(long j);
 
-    public static /* synthetic */ Bitmap encodeToBitmap$default(BarcodeWriter barcodeWriter, String str, int i10, int i11, int i12, int i13, Object obj) throws BarcodeWriteException {
-        if ((i13 & 4) != 0) {
-            i11 = i10;
+    public static /* synthetic */ Bitmap encodeToBitmap$default(BarcodeWriter barcodeWriter, String str, int i7, int i10, int i11, int i12, Object obj) throws BarcodeWriteException {
+        if ((i12 & 4) != 0) {
+            i10 = i7;
         }
-        if ((i13 & 8) != 0) {
-            i12 = -16777216;
+        if ((i12 & 8) != 0) {
+            i11 = -16777216;
         }
-        return barcodeWriter.encodeToBitmap(str, i10, i11, i12);
+        return barcodeWriter.encodeToBitmap(str, i7, i10, i11);
     }
 
     private final long initializeWriter(BarcodeFormat barcodeFormat) throws BarcodeWriteException {
         long[] jArr = new long[1];
         int iNativeCreateWriter = nativeCreateWriter(barcodeFormat.name(), jArr);
         if (iNativeCreateWriter != 0) {
-            throw createWriteException(iNativeCreateWriter, AbstractC2594p.d("Failed to create MultiFormatWriter for format: ", barcodeFormat.name()));
+            throw createWriteException(iNativeCreateWriter, AbstractC2552p.d("Failed to create MultiFormatWriter for format: ", barcodeFormat.name()));
         }
         long j = jArr[0];
         if (j == 0) {
-            throw new BarcodeWriteException(AbstractC2594p.d("Failed to create MultiFormatWriter for format: ", barcodeFormat.name()), BarcodeWriteException.ErrorCode.WRITER_CREATION_FAILED, null, 4, null);
+            throw new BarcodeWriteException(AbstractC2552p.d("Failed to create MultiFormatWriter for format: ", barcodeFormat.name()), BarcodeWriteException.ErrorCode.WRITER_CREATION_FAILED, null, 4, null);
         }
         int iNativeSetEncoding = nativeSetEncoding(j, Base64Coder.CHARSET_UTF8);
         if (iNativeSetEncoding == 0) {
@@ -96,13 +96,13 @@ public final class BarcodeWriter implements AutoCloseable {
 
     private final native int nativeCreateWriter(String str, long[] jArr);
 
-    private final native int nativeEncode(long j, String str, int i10, int i11, int i12, Bitmap bitmap);
+    private final native int nativeEncode(long j, String str, int i7, int i10, int i11, Bitmap bitmap);
 
-    private final native int nativeSetEccLevel(long j, int i10);
+    private final native int nativeSetEccLevel(long j, int i7);
 
     private final native int nativeSetEncoding(long j, String str);
 
-    private final native int nativeSetMargin(long j, int i10);
+    private final native int nativeSetMargin(long j, int i7);
 
     @Override // java.lang.AutoCloseable
     public void close() {
@@ -113,18 +113,18 @@ public final class BarcodeWriter implements AutoCloseable {
         }
     }
 
-    public final Bitmap encodeToBitmap(String str, int i10, int i11, int i12) throws BarcodeWriteException {
+    public final Bitmap encodeToBitmap(String str, int i7, int i10, int i11) throws BarcodeWriteException {
         k.e(str, "contents");
         long jCheckPtr = checkPtr();
         if (str.length() == 0) {
             throw new BarcodeWriteException("Contents cannot be empty", BarcodeWriteException.ErrorCode.NULL_INPUT, null, 4, null);
         }
-        if (i10 <= 0 || i11 <= 0) {
-            throw new BarcodeWriteException(b.c(i10, i11, "Width and height must be positive: width=", ", height="), BarcodeWriteException.ErrorCode.INVALID_ARGS, null, 4, null);
+        if (i7 <= 0 || i10 <= 0) {
+            throw new BarcodeWriteException(b.c(i7, i10, "Width and height must be positive: width=", ", height="), BarcodeWriteException.ErrorCode.INVALID_ARGS, null, 4, null);
         }
-        Bitmap bitmapCreateBitmap = Bitmap.createBitmap(i10, i11, Bitmap.Config.ARGB_8888);
+        Bitmap bitmapCreateBitmap = Bitmap.createBitmap(i7, i10, Bitmap.Config.ARGB_8888);
         k.d(bitmapCreateBitmap, "createBitmap(...)");
-        int iNativeEncode = nativeEncode(jCheckPtr, str, i10, i11, i12, bitmapCreateBitmap);
+        int iNativeEncode = nativeEncode(jCheckPtr, str, i7, i10, i11, bitmapCreateBitmap);
         if (iNativeEncode == 0) {
             return bitmapCreateBitmap;
         }
@@ -132,23 +132,23 @@ public final class BarcodeWriter implements AutoCloseable {
         throw createWriteException(iNativeEncode, "Failed to encode barcode");
     }
 
-    public final void setEccLevel(int i10) throws BarcodeWriteException {
+    public final void setEccLevel(int i7) throws BarcodeWriteException {
         long jCheckPtr = checkPtr();
-        if (i10 < 0 || i10 >= 9) {
-            throw new BarcodeWriteException(e.i(i10, "ECC level must be in range 0..8, got "), BarcodeWriteException.ErrorCode.INVALID_ARGS, null, 4, null);
+        if (i7 < 0 || i7 >= 9) {
+            throw new BarcodeWriteException(e.i(i7, "ECC level must be in range 0..8, got "), BarcodeWriteException.ErrorCode.INVALID_ARGS, null, 4, null);
         }
-        int iNativeSetEccLevel = nativeSetEccLevel(jCheckPtr, i10);
+        int iNativeSetEccLevel = nativeSetEccLevel(jCheckPtr, i7);
         if (iNativeSetEccLevel != 0) {
             throw createWriteException(iNativeSetEccLevel, "Failed to set ECC level");
         }
     }
 
-    public final void setMargin(int i10) throws BarcodeWriteException {
+    public final void setMargin(int i7) throws BarcodeWriteException {
         long jCheckPtr = checkPtr();
-        if (i10 < 0) {
-            throw new BarcodeWriteException(e.i(i10, "Margin must be non-negative, got "), BarcodeWriteException.ErrorCode.INVALID_ARGS, null, 4, null);
+        if (i7 < 0) {
+            throw new BarcodeWriteException(e.i(i7, "Margin must be non-negative, got "), BarcodeWriteException.ErrorCode.INVALID_ARGS, null, 4, null);
         }
-        int iNativeSetMargin = nativeSetMargin(jCheckPtr, i10);
+        int iNativeSetMargin = nativeSetMargin(jCheckPtr, i7);
         if (iNativeSetMargin != 0) {
             throw createWriteException(iNativeSetMargin, "Failed to set margin");
         }

@@ -12,165 +12,165 @@ import android.graphics.PointF;
 import android.graphics.RectF;
 import java.util.ArrayList;
 import java.util.List;
-import p362z4.v;
+import p365z4.v;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class b implements C4.a, l, f {
+public abstract class b implements C4.a, k, e {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final p362z4.s f2204e;
+    public final p365z4.s f2249e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final H4.b f2205f;
+    public final H4.b f2250f;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final float[] f2207h;
+    public final float[] f2252h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final A4.a f2208i;
+    public final A4.a f2253i;
     public final C4.i j;
     public final C4.f k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final ArrayList f2209l;
+    public final ArrayList f2254l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final C4.i f2210m;
+    public final C4.i f2255m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public C4.r f2211n;
+    public C4.r f2256n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public C4.e f2212o;
+    public C4.e f2257o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public float f2213p;
+    public float f2258p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public final C4.h f2214q;
+    public final C4.h f2259q;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final PathMeasure f2200a = new PathMeasure();
+    public final PathMeasure f2245a = new PathMeasure();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Path f2201b = new Path();
+    public final Path f2246b = new Path();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Path f2202c = new Path();
+    public final Path f2247c = new Path();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final RectF f2203d = new RectF();
+    public final RectF f2248d = new RectF();
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final ArrayList f2206g = new ArrayList();
+    public final ArrayList f2251g = new ArrayList();
 
-    public b(p362z4.s sVar, H4.b bVar, Paint.Cap cap, Paint.Join join, float f10, F4.a aVar, F4.b bVar2, ArrayList arrayList, F4.b bVar3) {
+    public b(p365z4.s sVar, H4.b bVar, Paint.Cap cap, Paint.Join join, float f10, F4.a aVar, F4.b bVar2, ArrayList arrayList, F4.b bVar3) {
         A4.a aVar2 = new A4.a(1, 0);
-        this.f2208i = aVar2;
-        this.f2213p = 0.0f;
-        this.f2204e = sVar;
-        this.f2205f = bVar;
+        this.f2253i = aVar2;
+        this.f2258p = 0.0f;
+        this.f2249e = sVar;
+        this.f2250f = bVar;
         aVar2.setStyle(Paint.Style.STROKE);
         aVar2.setStrokeCap(cap);
         aVar2.setStrokeJoin(join);
         aVar2.setStrokeMiter(f10);
-        this.k = (C4.f) aVar.a();
-        this.j = (C4.i) bVar2.a();
+        this.k = (C4.f) aVar.b();
+        this.j = (C4.i) bVar2.b();
         if (bVar3 == null) {
-            this.f2210m = null;
+            this.f2255m = null;
         } else {
-            this.f2210m = (C4.i) bVar3.a();
+            this.f2255m = (C4.i) bVar3.b();
         }
-        this.f2209l = new ArrayList(arrayList.size());
-        this.f2207h = new float[arrayList.size()];
-        for (int i10 = 0; i10 < arrayList.size(); i10++) {
-            this.f2209l.add(((F4.b) arrayList.get(i10)).a());
+        this.f2254l = new ArrayList(arrayList.size());
+        this.f2252h = new float[arrayList.size()];
+        for (int i7 = 0; i7 < arrayList.size(); i7++) {
+            this.f2254l.add(((F4.b) arrayList.get(i7)).b());
         }
         bVar.d(this.k);
         bVar.d(this.j);
-        for (int i11 = 0; i11 < this.f2209l.size(); i11++) {
-            bVar.d((C4.e) this.f2209l.get(i11));
+        for (int i10 = 0; i10 < this.f2254l.size(); i10++) {
+            bVar.d((C4.e) this.f2254l.get(i10));
         }
-        C4.i iVar = this.f2210m;
+        C4.i iVar = this.f2255m;
         if (iVar != null) {
             bVar.d(iVar);
         }
         this.k.a(this);
         this.j.a(this);
-        for (int i12 = 0; i12 < arrayList.size(); i12++) {
-            ((C4.e) this.f2209l.get(i12)).a(this);
+        for (int i11 = 0; i11 < arrayList.size(); i11++) {
+            ((C4.e) this.f2254l.get(i11)).a(this);
         }
-        C4.i iVar2 = this.f2210m;
+        C4.i iVar2 = this.f2255m;
         if (iVar2 != null) {
             iVar2.a(this);
         }
         if (bVar.k() != null) {
-            C4.e eVarA = ((F4.b) bVar.k().f39509a).a();
-            this.f2212o = eVarA;
-            eVarA.a(this);
-            bVar.d(this.f2212o);
+            C4.e eVarB = ((F4.b) bVar.k().f41418b).b();
+            this.f2257o = eVarB;
+            eVarB.a(this);
+            bVar.d(this.f2257o);
         }
         if (bVar.l() != null) {
-            this.f2214q = new C4.h(this, bVar, bVar.l());
+            this.f2259q = new C4.h(this, bVar, bVar.l());
         }
     }
 
     @Override // C4.a
     public final void a() {
-        this.f2204e.invalidateSelf();
+        this.f2249e.invalidateSelf();
     }
 
     /* JADX WARN: Code duplicated, block: B:23:0x0050  */
     /* JADX WARN: Code duplicated, block: B:25:0x0054 A[DONT_INVERT] */
     /* JADX WARN: Code duplicated, block: B:26:0x0056  */
     /* JADX WARN: Code duplicated, block: B:39:0x0062 A[SYNTHETIC] */
-    @Override // B4.d
+    @Override // B4.c
     public final void b(List list, List list2) {
         ArrayList arrayList;
         ArrayList arrayList2 = (ArrayList) list;
         a aVar = null;
-        u uVar = null;
+        t tVar = null;
         for (int size = arrayList2.size() - 1; size >= 0; size--) {
-            d dVar = (d) arrayList2.get(size);
-            if (dVar instanceof u) {
-                u uVar2 = (u) dVar;
-                if (uVar2.f2330c == 2) {
-                    uVar = uVar2;
+            c cVar = (c) arrayList2.get(size);
+            if (cVar instanceof t) {
+                t tVar2 = (t) cVar;
+                if (tVar2.f2373c == 2) {
+                    tVar = tVar2;
                 }
             }
         }
-        if (uVar != null) {
-            uVar.d(this);
+        if (tVar != null) {
+            tVar.d(this);
         }
         int size2 = list2.size();
         while (true) {
             size2--;
-            arrayList = this.f2206g;
+            arrayList = this.f2251g;
             if (size2 < 0) {
                 break;
             }
-            d dVar2 = (d) list2.get(size2);
-            if (dVar2 instanceof u) {
-                u uVar3 = (u) dVar2;
-                if (uVar3.f2330c == 2) {
+            c cVar2 = (c) list2.get(size2);
+            if (cVar2 instanceof t) {
+                t tVar3 = (t) cVar2;
+                if (tVar3.f2373c == 2) {
                     if (aVar != null) {
                         arrayList.add(aVar);
                     }
-                    a aVar2 = new a(uVar3);
-                    uVar3.d(this);
+                    a aVar2 = new a(tVar3);
+                    tVar3.d(this);
                     aVar = aVar2;
-                } else if (!(dVar2 instanceof n)) {
+                } else if (!(cVar2 instanceof m)) {
                     if (aVar == null) {
-                        aVar = new a(uVar);
+                        aVar = new a(tVar);
                     }
-                    aVar.f2198a.add((n) dVar2);
+                    aVar.f2243a.add((m) cVar2);
                 }
-            } else if (!(dVar2 instanceof n)) {
+            } else if (!(cVar2 instanceof m)) {
                 if (aVar == null) {
-                    aVar = new a(uVar);
+                    aVar = new a(tVar);
                 }
-                aVar.f2198a.add((n) dVar2);
+                aVar.f2243a.add((m) cVar2);
             }
         }
         if (aVar != null) {
@@ -178,15 +178,15 @@ public abstract class b implements C4.a, l, f {
         }
     }
 
-    @Override // B4.f
+    @Override // B4.e
     public final void c(RectF rectF, Matrix matrix, boolean z) {
-        Path path = this.f2201b;
+        Path path = this.f2246b;
         path.reset();
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
-            ArrayList arrayList = this.f2206g;
-            if (i10 >= arrayList.size()) {
-                RectF rectF2 = this.f2203d;
+            ArrayList arrayList = this.f2251g;
+            if (i7 >= arrayList.size()) {
+                RectF rectF2 = this.f2248d;
                 path.computeBounds(rectF2, false);
                 float fK = this.j.k() / 2.0f;
                 rectF2.set(rectF2.left - fK, rectF2.top - fK, rectF2.right + fK, rectF2.bottom + fK);
@@ -194,11 +194,11 @@ public abstract class b implements C4.a, l, f {
                 rectF.set(rectF.left - 1.0f, rectF.top - 1.0f, rectF.right + 1.0f, rectF.bottom + 1.0f);
                 return;
             }
-            a aVar = (a) arrayList.get(i10);
-            for (int i11 = 0; i11 < aVar.f2198a.size(); i11++) {
-                path.addPath(((n) aVar.f2198a.get(i11)).getPath(), matrix);
+            a aVar = (a) arrayList.get(i7);
+            for (int i10 = 0; i10 < aVar.f2243a.size(); i10++) {
+                path.addPath(((m) aVar.f2243a.get(i10)).getPath(), matrix);
             }
-            i10++;
+            i7++;
         }
     }
 
@@ -213,17 +213,17 @@ public abstract class b implements C4.a, l, f {
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
-    @Override // B4.f
-    public void e(Canvas canvas, Matrix matrix, int i10) {
-        int i11;
+    @Override // B4.e
+    public void e(Canvas canvas, Matrix matrix, int i7) {
+        int i10;
         float f10;
         BlurMaskFilter blurMaskFilter;
         float[] fArr;
         b bVar = this;
-        float[] fArr2 = (float[]) L4.g.f8814d.get();
+        float[] fArr2 = (float[]) L4.g.f9086d.get();
         boolean z = false;
         fArr2[0] = 0.0f;
-        int i12 = 1;
+        int i11 = 1;
         fArr2[1] = 0.0f;
         fArr2[2] = 37394.73f;
         fArr2[3] = 39575.234f;
@@ -232,88 +232,88 @@ public abstract class b implements C4.a, l, f {
             return;
         }
         C4.f fVar = bVar.k;
-        float fK = (i10 / 255.0f) * fVar.k(fVar.f3401c.d(), fVar.c());
+        float fK = (i7 / 255.0f) * fVar.k(fVar.f3138c.g(), fVar.c());
         float f11 = 100.0f;
-        PointF pointF = L4.f.f8810a;
+        PointF pointF = L4.f.f9082a;
         int iMax = Math.max(0, Math.min(255, (int) ((fK / 100.0f) * 255.0f)));
-        A4.a aVar = bVar.f2208i;
+        A4.a aVar = bVar.f2253i;
         aVar.setAlpha(iMax);
         aVar.setStrokeWidth(L4.g.d(matrix) * bVar.j.k());
         if (aVar.getStrokeWidth() <= 0.0f) {
             return;
         }
-        ArrayList arrayList = bVar.f2209l;
+        ArrayList arrayList = bVar.f2254l;
         if (!arrayList.isEmpty()) {
             float fD = L4.g.d(matrix);
-            int i13 = 0;
+            int i12 = 0;
             while (true) {
                 int size = arrayList.size();
-                fArr = bVar.f2207h;
-                if (i13 >= size) {
+                fArr = bVar.f2252h;
+                if (i12 >= size) {
                     break;
                 }
-                float fFloatValue = ((Float) ((C4.e) arrayList.get(i13)).e()).floatValue();
-                fArr[i13] = fFloatValue;
-                if (i13 % 2 == 0) {
+                float fFloatValue = ((Float) ((C4.e) arrayList.get(i12)).e()).floatValue();
+                fArr[i12] = fFloatValue;
+                if (i12 % 2 == 0) {
                     if (fFloatValue < 1.0f) {
-                        fArr[i13] = 1.0f;
+                        fArr[i12] = 1.0f;
                     }
                 } else if (fFloatValue < 0.1f) {
-                    fArr[i13] = 0.1f;
+                    fArr[i12] = 0.1f;
                 }
-                fArr[i13] = fArr[i13] * fD;
-                i13++;
+                fArr[i12] = fArr[i12] * fD;
+                i12++;
             }
-            C4.i iVar = bVar.f2210m;
+            C4.i iVar = bVar.f2255m;
             aVar.setPathEffect(new DashPathEffect(fArr, iVar == null ? 0.0f : ((Float) iVar.e()).floatValue() * fD));
         }
-        C4.r rVar = bVar.f2211n;
+        C4.r rVar = bVar.f2256n;
         if (rVar != null) {
             aVar.setColorFilter((ColorFilter) rVar.e());
         }
-        C4.e eVar = bVar.f2212o;
+        C4.e eVar = bVar.f2257o;
         if (eVar != null) {
             float fFloatValue2 = ((Float) eVar.e()).floatValue();
             if (fFloatValue2 == 0.0f) {
                 aVar.setMaskFilter(null);
-            } else if (fFloatValue2 != bVar.f2213p) {
-                H4.b bVar2 = bVar.f2205f;
-                if (bVar2.f6984A == fFloatValue2) {
-                    blurMaskFilter = bVar2.f6985B;
+            } else if (fFloatValue2 != bVar.f2258p) {
+                H4.b bVar2 = bVar.f2250f;
+                if (bVar2.f7457A == fFloatValue2) {
+                    blurMaskFilter = bVar2.f7458B;
                 } else {
                     BlurMaskFilter blurMaskFilter2 = new BlurMaskFilter(fFloatValue2 / 2.0f, BlurMaskFilter.Blur.NORMAL);
-                    bVar2.f6985B = blurMaskFilter2;
-                    bVar2.f6984A = fFloatValue2;
+                    bVar2.f7458B = blurMaskFilter2;
+                    bVar2.f7457A = fFloatValue2;
                     blurMaskFilter = blurMaskFilter2;
                 }
                 aVar.setMaskFilter(blurMaskFilter);
             }
-            bVar.f2213p = fFloatValue2;
+            bVar.f2258p = fFloatValue2;
         }
-        C4.h hVar = bVar.f2214q;
+        C4.h hVar = bVar.f2259q;
         if (hVar != null) {
             hVar.b(aVar);
         }
-        int i14 = 0;
+        int i13 = 0;
         while (true) {
-            ArrayList arrayList2 = bVar.f2206g;
-            if (i14 >= arrayList2.size()) {
+            ArrayList arrayList2 = bVar.f2251g;
+            if (i13 >= arrayList2.size()) {
                 return;
             }
-            a aVar2 = (a) arrayList2.get(i14);
-            u uVar = aVar2.f2199b;
-            ArrayList arrayList3 = aVar2.f2198a;
-            Path path = bVar.f2201b;
-            if (uVar != null) {
+            a aVar2 = (a) arrayList2.get(i13);
+            t tVar = aVar2.f2244b;
+            ArrayList arrayList3 = aVar2.f2243a;
+            Path path = bVar.f2246b;
+            if (tVar != null) {
                 path.reset();
-                for (int size2 = arrayList3.size() - i12; size2 >= 0; size2--) {
-                    path.addPath(((n) arrayList3.get(size2)).getPath(), matrix);
+                for (int size2 = arrayList3.size() - i11; size2 >= 0; size2--) {
+                    path.addPath(((m) arrayList3.get(size2)).getPath(), matrix);
                 }
-                float fFloatValue3 = ((Float) uVar.f2331d.e()).floatValue() / f11;
-                float fFloatValue4 = ((Float) uVar.f2332e.e()).floatValue() / f11;
-                float fFloatValue5 = ((Float) uVar.f2333f.e()).floatValue() / 360.0f;
+                float fFloatValue3 = ((Float) tVar.f2374d.e()).floatValue() / f11;
+                float fFloatValue4 = ((Float) tVar.f2375e.e()).floatValue() / f11;
+                float fFloatValue5 = ((Float) tVar.f2376f.e()).floatValue() / 360.0f;
                 if (fFloatValue3 >= 0.01f || fFloatValue4 <= 0.99f) {
-                    PathMeasure pathMeasure = bVar.f2200a;
+                    PathMeasure pathMeasure = bVar.f2245a;
                     pathMeasure.setPath(path, z);
                     float length = pathMeasure.getLength();
                     while (pathMeasure.nextContour()) {
@@ -322,12 +322,12 @@ public abstract class b implements C4.a, l, f {
                     float f12 = fFloatValue5 * length;
                     float f13 = (fFloatValue3 * length) + f12;
                     float fMin = Math.min((fFloatValue4 * length) + f12, (f13 + length) - 1.0f);
-                    int size3 = arrayList3.size() - i12;
+                    int size3 = arrayList3.size() - i11;
                     float f14 = 0.0f;
                     while (size3 >= 0) {
-                        int i15 = i12;
-                        Path path2 = ((n) arrayList3.get(size3)).getPath();
-                        Path path3 = bVar.f2202c;
+                        int i14 = i11;
+                        Path path2 = ((m) arrayList3.get(size3)).getPath();
+                        Path path3 = bVar.f2247c;
                         path3.set(path2);
                         path3.transform(matrix);
                         pathMeasure.setPath(path3, z);
@@ -356,90 +356,90 @@ public abstract class b implements C4.a, l, f {
                         f14 += length2;
                         size3--;
                         bVar = this;
-                        i12 = i15;
+                        i11 = i14;
                         z = false;
                     }
                 } else {
                     canvas.drawPath(path, aVar);
                 }
-                i11 = i12;
+                i10 = i11;
             } else {
-                i11 = i12;
+                i10 = i11;
                 path.reset();
                 for (int size4 = arrayList3.size() - 1; size4 >= 0; size4--) {
-                    path.addPath(((n) arrayList3.get(size4)).getPath(), matrix);
+                    path.addPath(((m) arrayList3.get(size4)).getPath(), matrix);
                 }
                 canvas.drawPath(path, aVar);
             }
-            i14++;
+            i13++;
             bVar = this;
-            i12 = i11;
+            i11 = i10;
             z = false;
             f11 = 100.0f;
         }
     }
 
     @Override // E4.f
-    public final void f(E4.e eVar, int i10, ArrayList arrayList, E4.e eVar2) {
-        L4.f.f(eVar, i10, arrayList, eVar2, this);
+    public final void f(E4.e eVar, int i7, ArrayList arrayList, E4.e eVar2) {
+        L4.f.f(eVar, i7, arrayList, eVar2, this);
     }
 
     @Override // E4.f
     public void g(U3.l lVar, Object obj) {
-        PointF pointF = v.f48937a;
+        PointF pointF = v.f49205a;
         if (obj == 4) {
             this.k.j(lVar);
             return;
         }
-        if (obj == v.f48948n) {
+        if (obj == v.f49216n) {
             this.j.j(lVar);
             return;
         }
-        ColorFilter colorFilter = v.f48932F;
-        H4.b bVar = this.f2205f;
+        ColorFilter colorFilter = v.f49200F;
+        H4.b bVar = this.f2250f;
         if (obj == colorFilter) {
-            C4.r rVar = this.f2211n;
+            C4.r rVar = this.f2256n;
             if (rVar != null) {
                 bVar.o(rVar);
             }
             C4.r rVar2 = new C4.r(lVar, null);
-            this.f2211n = rVar2;
+            this.f2256n = rVar2;
             rVar2.a(this);
-            bVar.d(this.f2211n);
+            bVar.d(this.f2256n);
             return;
         }
-        if (obj == v.f48941e) {
-            C4.e eVar = this.f2212o;
+        if (obj == v.f49209e) {
+            C4.e eVar = this.f2257o;
             if (eVar != null) {
                 eVar.j(lVar);
                 return;
             }
             C4.r rVar3 = new C4.r(lVar, null);
-            this.f2212o = rVar3;
+            this.f2257o = rVar3;
             rVar3.a(this);
-            bVar.d(this.f2212o);
+            bVar.d(this.f2257o);
             return;
         }
-        C4.h hVar = this.f2214q;
+        C4.h hVar = this.f2259q;
         if (obj == 5 && hVar != null) {
-            hVar.f3410b.j(lVar);
+            hVar.f3147b.j(lVar);
             return;
         }
-        if (obj == v.f48928B && hVar != null) {
+        if (obj == v.f49196B && hVar != null) {
             hVar.c(lVar);
             return;
         }
-        if (obj == v.f48929C && hVar != null) {
-            hVar.f3412d.j(lVar);
+        if (obj == v.f49197C && hVar != null) {
+            hVar.f3149d.j(lVar);
             return;
         }
-        if (obj == v.f48930D && hVar != null) {
-            hVar.f3413e.j(lVar);
+        if (obj == v.f49198D && hVar != null) {
+            hVar.f3150e.j(lVar);
         } else {
-            if (obj != v.f48931E || hVar == null) {
+            if (obj != v.f49199E || hVar == null) {
                 return;
             }
-            hVar.f3414f.j(lVar);
+            hVar.f3151f.j(lVar);
         }
     }
 }

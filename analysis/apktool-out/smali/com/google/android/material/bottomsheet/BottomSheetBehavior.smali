@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/bottomsheet/BottomSheetBehavior;
 .super Lh2/b;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LG6/b;
@@ -336,7 +336,7 @@
     if-eqz v9, :cond_0
 
     .line 34
-    invoke-static {p1, v6, v8}, Lb5/b;->u(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {p1, v6, v8}, Lfb/b;->w(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     move-result-object v9
 
@@ -860,11 +860,11 @@
 
     .line 8
     :cond_0
-    sget-object v0, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 9
     .line 10
-    invoke-static {p0}, Lv2/H;->h(Landroid/view/View;)Z
+    invoke-static {p0}, Lv2/F;->h(Landroid/view/View;)Z
 
     .line 11
     .line 12
@@ -1141,7 +1141,7 @@
 
     .line 5
     .line 6
-    invoke-static {p1, v0}, Lv2/Q;->k(Landroid/view/View;I)V
+    invoke-static {p1, v0}, Lv2/O;->k(Landroid/view/View;I)V
 
     .line 7
     .line 8
@@ -1149,7 +1149,7 @@
     const/4 v0, 0x0
 
     .line 10
-    invoke-static {p1, v0}, Lv2/Q;->h(Landroid/view/View;I)V
+    invoke-static {p1, v0}, Lv2/O;->h(Landroid/view/View;I)V
 
     .line 11
     .line 12
@@ -1158,12 +1158,12 @@
 
     .line 14
     .line 15
-    invoke-static {p1, v1}, Lv2/Q;->k(Landroid/view/View;I)V
+    invoke-static {p1, v1}, Lv2/O;->k(Landroid/view/View;I)V
 
     .line 16
     .line 17
     .line 18
-    invoke-static {p1, v0}, Lv2/Q;->h(Landroid/view/View;I)V
+    invoke-static {p1, v0}, Lv2/O;->h(Landroid/view/View;I)V
 
     .line 19
     .line 20
@@ -1172,12 +1172,12 @@
 
     .line 22
     .line 23
-    invoke-static {p1, v1}, Lv2/Q;->k(Landroid/view/View;I)V
+    invoke-static {p1, v1}, Lv2/O;->k(Landroid/view/View;I)V
 
     .line 24
     .line 25
     .line 26
-    invoke-static {p1, v0}, Lv2/Q;->h(Landroid/view/View;I)V
+    invoke-static {p1, v0}, Lv2/O;->h(Landroid/view/View;I)V
 
     .line 27
     .line 28
@@ -1201,12 +1201,12 @@
 
     .line 37
     .line 38
-    invoke-static {p1, v3}, Lv2/Q;->k(Landroid/view/View;I)V
+    invoke-static {p1, v3}, Lv2/O;->k(Landroid/view/View;I)V
 
     .line 39
     .line 40
     .line 41
-    invoke-static {p1, v0}, Lv2/Q;->h(Landroid/view/View;I)V
+    invoke-static {p1, v0}, Lv2/O;->h(Landroid/view/View;I)V
 
     .line 42
     .line 43
@@ -1968,7 +1968,7 @@
 
     .line 94
     .line 95
-    sget-object p1, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object p1, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 96
     .line 97
@@ -2586,7 +2586,7 @@
     move-result-object v6
 
     .line 28
-    new-instance v7, LCf/w;
+    new-instance v7, LEf/w;
 
     .line 29
     .line 30
@@ -2594,12 +2594,12 @@
 
     .line 31
     .line 32
-    invoke-direct {v7, p0, v1, v0}, LCf/w;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v7, p0, v1, v0}, LEf/w;-><init>(Ljava/lang/Object;II)V
 
     .line 33
     .line 34
     .line 35
-    invoke-static {p1}, Lv2/Q;->f(Landroid/view/View;)Ljava/util/ArrayList;
+    invoke-static {p1}, Lv2/O;->f(Landroid/view/View;)Ljava/util/ArrayList;
 
     .line 36
     .line 37
@@ -2708,7 +2708,7 @@
 
     .line 84
     :goto_1
-    sget-object v8, Lv2/Q;->d:[I
+    sget-object v8, Lv2/O;->d:[I
 
     .line 85
     .line 86
@@ -2838,7 +2838,7 @@
     .line 137
     .line 138
     .line 139
-    invoke-static {p1}, Lv2/Q;->d(Landroid/view/View;)Landroid/view/View$AccessibilityDelegate;
+    invoke-static {p1}, Lv2/O;->d(Landroid/view/View;)Landroid/view/View$AccessibilityDelegate;
 
     .line 140
     .line 141
@@ -2904,7 +2904,7 @@
     .line 168
     .line 169
     :cond_9
-    invoke-static {p1, v0}, Lv2/Q;->n(Landroid/view/View;Lv2/b;)V
+    invoke-static {p1, v0}, Lv2/O;->n(Landroid/view/View;Lv2/b;)V
 
     .line 170
     .line 171
@@ -2917,12 +2917,12 @@
     move-result v0
 
     .line 176
-    invoke-static {p1, v0}, Lv2/Q;->k(Landroid/view/View;I)V
+    invoke-static {p1, v0}, Lv2/O;->k(Landroid/view/View;I)V
 
     .line 177
     .line 178
     .line 179
-    invoke-static {p1}, Lv2/Q;->f(Landroid/view/View;)Ljava/util/ArrayList;
+    invoke-static {p1}, Lv2/O;->f(Landroid/view/View;)Ljava/util/ArrayList;
 
     .line 180
     .line 181
@@ -2935,7 +2935,7 @@
     .line 184
     .line 185
     .line 186
-    invoke-static {p1, v2}, Lv2/Q;->h(Landroid/view/View;I)V
+    invoke-static {p1, v2}, Lv2/O;->h(Landroid/view/View;I)V
 
     .line 187
     .line 188
@@ -2981,7 +2981,7 @@
 
     .line 206
     .line 207
-    new-instance v2, LCf/w;
+    new-instance v2, LEf/w;
 
     .line 208
     .line 209
@@ -2989,12 +2989,12 @@
 
     .line 210
     .line 211
-    invoke-direct {v2, p0, v0, v3}, LCf/w;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v2, p0, v0, v3}, LEf/w;-><init>(Ljava/lang/Object;II)V
 
     .line 212
     .line 213
     .line 214
-    invoke-static {p1, p2, v2}, Lv2/Q;->l(Landroid/view/View;Lw2/e;Lw2/o;)V
+    invoke-static {p1, p2, v2}, Lv2/O;->l(Landroid/view/View;Lw2/e;Lw2/o;)V
 
     .line 215
     .line 216
@@ -3031,7 +3031,7 @@
 
     .line 229
     .line 230
-    new-instance v1, LCf/w;
+    new-instance v1, LEf/w;
 
     .line 231
     .line 232
@@ -3039,12 +3039,12 @@
 
     .line 233
     .line 234
-    invoke-direct {v1, p0, v0, v3}, LCf/w;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v1, p0, v0, v3}, LEf/w;-><init>(Ljava/lang/Object;II)V
 
     .line 235
     .line 236
     .line 237
-    invoke-static {p1, p2, v1}, Lv2/Q;->l(Landroid/view/View;Lw2/e;Lw2/o;)V
+    invoke-static {p1, p2, v1}, Lv2/O;->l(Landroid/view/View;Lw2/e;Lw2/o;)V
 
     .line 238
     .line 239
@@ -3053,7 +3053,7 @@
 
     .line 241
     .line 242
-    new-instance v0, LCf/w;
+    new-instance v0, LEf/w;
 
     .line 243
     .line 244
@@ -3061,12 +3061,12 @@
 
     .line 245
     .line 246
-    invoke-direct {v0, p0, v2, v1}, LCf/w;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v0, p0, v2, v1}, LEf/w;-><init>(Ljava/lang/Object;II)V
 
     .line 247
     .line 248
     .line 249
-    invoke-static {p1, p2, v0}, Lv2/Q;->l(Landroid/view/View;Lw2/e;Lw2/o;)V
+    invoke-static {p1, p2, v0}, Lv2/O;->l(Landroid/view/View;Lw2/e;Lw2/o;)V
 
     .line 250
     .line 251
@@ -3091,7 +3091,7 @@
 
     .line 259
     .line 260
-    new-instance v0, LCf/w;
+    new-instance v0, LEf/w;
 
     .line 261
     .line 262
@@ -3099,12 +3099,12 @@
 
     .line 263
     .line 264
-    invoke-direct {v0, p0, v1, v2}, LCf/w;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v0, p0, v1, v2}, LEf/w;-><init>(Ljava/lang/Object;II)V
 
     .line 265
     .line 266
     .line 267
-    invoke-static {p1, p2, v0}, Lv2/Q;->l(Landroid/view/View;Lw2/e;Lw2/o;)V
+    invoke-static {p1, p2, v0}, Lv2/O;->l(Landroid/view/View;Lw2/e;Lw2/o;)V
 
     .line 268
     .line 269
@@ -3129,7 +3129,7 @@
 
     .line 277
     .line 278
-    new-instance v0, LCf/w;
+    new-instance v0, LEf/w;
 
     .line 279
     .line 280
@@ -3137,12 +3137,12 @@
 
     .line 281
     .line 282
-    invoke-direct {v0, p0, v1, v2}, LCf/w;-><init>(Ljava/lang/Object;II)V
+    invoke-direct {v0, p0, v1, v2}, LEf/w;-><init>(Ljava/lang/Object;II)V
 
     .line 283
     .line 284
     .line 285
-    invoke-static {p1, p2, v0}, Lv2/Q;->l(Landroid/view/View;Lw2/e;Lw2/o;)V
+    invoke-static {p1, p2, v0}, Lv2/O;->l(Landroid/view/View;Lw2/e;Lw2/o;)V
 
     .line 286
     .line 287
@@ -4571,7 +4571,7 @@
     .locals 8
 
     .line 1
-    sget-object v0, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
@@ -4612,7 +4612,7 @@
 
     .line 20
     .line 21
-    const/4 v2, 0x3
+    const/4 v2, 0x2
 
     .line 22
     const/4 v3, 0x0
@@ -4801,16 +4801,16 @@
 
     .line 112
     .line 113
-    new-instance v5, LA0/w;
+    new-instance v5, Lio/sentry/internal/debugmeta/c;
 
     .line 114
     .line 115
-    invoke-direct {v5, v2, v4, v0}, LA0/w;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v5, v2, v4, v0}, Lio/sentry/internal/debugmeta/c;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 116
     .line 117
     .line 118
-    invoke-static {p2, v5}, Lv2/H;->m(Landroid/view/View;Lv2/r;)V
+    invoke-static {p2, v5}, Lv2/F;->m(Landroid/view/View;Lv2/q;)V
 
     .line 119
     .line 120
@@ -4827,7 +4827,7 @@
 
     .line 126
     .line 127
-    invoke-static {p2}, Lv2/F;->c(Landroid/view/View;)V
+    invoke-static {p2}, Lv2/D;->c(Landroid/view/View;)V
 
     .line 128
     .line 129
@@ -4860,7 +4860,7 @@
     .line 142
     .line 143
     .line 144
-    invoke-static {p2, v0}, Lv2/Q;->p(Landroid/view/View;LCf/g;)V
+    invoke-static {p2, v0}, Lv2/O;->p(Landroid/view/View;LEf/g;)V
 
     .line 145
     .line 146
@@ -4920,7 +4920,7 @@
 
     .line 175
     .line 176
-    invoke-static {p2}, Lv2/H;->e(Landroid/view/View;)F
+    invoke-static {p2}, Lv2/F;->e(Landroid/view/View;)F
 
     .line 177
     .line 178
@@ -4946,7 +4946,7 @@
 
     .line 187
     .line 188
-    invoke-static {p2, v0}, Lv2/H;->i(Landroid/view/View;Landroid/content/res/ColorStateList;)V
+    invoke-static {p2, v0}, Lv2/F;->i(Landroid/view/View;Landroid/content/res/ColorStateList;)V
 
     .line 189
     .line 190
@@ -5000,7 +5000,7 @@
 
     .line 214
     .line 215
-    invoke-direct {v0, v4, p1, v5}, LE2/e;-><init>(Landroid/content/Context;Landroid/view/ViewGroup;Lhe/c;)V
+    invoke-direct {v0, v4, p1, v5}, LE2/e;-><init>(Landroid/content/Context;Landroid/view/ViewGroup;LE/e;)V
 
     .line 216
     .line 217
@@ -5201,103 +5201,103 @@
 
     .line 307
     .line 308
-    if-ne p1, v2, :cond_d
+    const/4 p3, 0x3
 
     .line 309
+    if-ne p1, p3, :cond_d
+
     .line 310
+    .line 311
     invoke-virtual {p0}, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->F()I
 
-    .line 311
     .line 312
     .line 313
+    .line 314
     move-result p1
 
-    .line 314
+    .line 315
     invoke-virtual {p2, p1}, Landroid/view/View;->offsetTopAndBottom(I)V
 
-    .line 315
     .line 316
     .line 317
+    .line 318
     goto :goto_6
 
-    .line 318
+    .line 319
     :cond_d
     const/4 p3, 0x6
 
-    .line 319
+    .line 320
     if-ne p1, p3, :cond_e
 
-    .line 320
     .line 321
+    .line 322
     iget p1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->E:I
 
-    .line 322
     .line 323
+    .line 324
     invoke-virtual {p2, p1}, Landroid/view/View;->offsetTopAndBottom(I)V
 
-    .line 324
     .line 325
     .line 326
+    .line 327
     goto :goto_6
 
-    .line 327
+    .line 328
     :cond_e
     iget-boolean p3, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->I:Z
 
-    .line 328
     .line 329
+    .line 330
     if-eqz p3, :cond_f
 
-    .line 330
     .line 331
+    .line 332
     const/4 p3, 0x5
 
-    .line 332
+    .line 333
     if-ne p1, p3, :cond_f
 
-    .line 333
     .line 334
+    .line 335
     iget p1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->T:I
 
-    .line 335
     .line 336
+    .line 337
     invoke-virtual {p2, p1}, Landroid/view/View;->offsetTopAndBottom(I)V
 
-    .line 337
     .line 338
     .line 339
+    .line 340
     goto :goto_6
 
-    .line 340
+    .line 341
     :cond_f
     const/4 p3, 0x4
 
-    .line 341
+    .line 342
     if-ne p1, p3, :cond_10
 
-    .line 342
     .line 343
+    .line 344
     iget p1, p0, Lcom/google/android/material/bottomsheet/BottomSheetBehavior;->G:I
 
-    .line 344
     .line 345
+    .line 346
     invoke-virtual {p2, p1}, Landroid/view/View;->offsetTopAndBottom(I)V
 
-    .line 346
     .line 347
     .line 348
+    .line 349
     goto :goto_6
 
-    .line 349
+    .line 350
     :cond_10
     if-eq p1, v1, :cond_11
 
-    .line 350
     .line 351
-    const/4 p3, 0x2
-
     .line 352
-    if-ne p1, p3, :cond_12
+    if-ne p1, v2, :cond_12
 
     .line 353
     .line 354
@@ -5677,7 +5677,7 @@
     neg-int p3, p4
 
     .line 44
-    sget-object p4, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object p4, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 45
     .line 46
@@ -5713,7 +5713,7 @@
     neg-int p3, p5
 
     .line 60
-    sget-object p4, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object p4, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 61
     .line 62
@@ -5780,7 +5780,7 @@
     neg-int p3, p4
 
     .line 91
-    sget-object p4, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object p4, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 92
     .line 93
@@ -5818,7 +5818,7 @@
     neg-int p3, p5
 
     .line 107
-    sget-object p4, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object p4, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 108
     .line 109
@@ -6922,7 +6922,7 @@
     move-result v2
 
     .line 48
-    invoke-static {v0}, LC0/r;->h(Landroid/view/WindowInsets;)Landroid/view/RoundedCorner;
+    invoke-static {v0}, LC0/s;->h(Landroid/view/WindowInsets;)Landroid/view/RoundedCorner;
 
     .line 49
     .line 50

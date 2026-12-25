@@ -11,11 +11,11 @@ import java.util.Map;
 public class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f26978a = "a";
+    private static final String f26207a = "a";
 
     public static Map a(String str, Context context) {
         try {
-            String str2 = f26978a;
+            String str2 = f26207a;
             c.b(str2, "Attempting to retrieve map from: %s", str);
             ObjectInputStream objectInputStream = new ObjectInputStream(context.openFileInput(str));
             HashMap map = (HashMap) objectInputStream.readObject();
@@ -23,14 +23,14 @@ public class a {
             c.b(str2, " + Retrieved map from file: %s", map);
             return map;
         } catch (IOException | ClassNotFoundException e5) {
-            c.a(f26978a, " + Exception getting vars map: %s", e5.getMessage());
+            c.a(f26207a, " + Exception getting vars map: %s", e5.getMessage());
             return null;
         }
     }
 
     public static boolean a(String str, Map map, Context context) {
         try {
-            String str2 = f26978a;
+            String str2 = f26207a;
             c.b(str2, "Attempting to save: %s", map);
             ObjectOutputStream objectOutputStream = new ObjectOutputStream(context.openFileOutput(str, 0));
             objectOutputStream.writeObject(map);
@@ -38,7 +38,7 @@ public class a {
             c.b(str2, " + Successfully saved KV Pairs to: %s", str);
             return true;
         } catch (IOException e5) {
-            c.a(f26978a, " + Exception saving vars map: %s", e5.getMessage());
+            c.a(f26207a, " + Exception saving vars map: %s", e5.getMessage());
             return false;
         }
     }

@@ -1,7 +1,8 @@
 package com.bun.miitmdid.core;
 
-import F.h;
+import U3.f;
 import android.content.Context;
+import com.meizu.cloud.pushsdk.handler.e;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.IOException;
@@ -12,8 +13,7 @@ import java.nio.ByteBuffer;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
-import p032c0.c0;
-import p102h.a;
+import p105h.a;
 
 /* JADX INFO: loaded from: classes.dex */
 @a
@@ -75,11 +75,11 @@ public class JLibrary {
     @a
     public static ByteBuffer ReadByteBuffer(String str) {
         try {
-            FileInputStream fileInputStreamH = h.h(new FileInputStream(str), str);
-            ByteBuffer byteBufferAllocate = ByteBuffer.allocate(fileInputStreamH.available());
-            for (int i10 = 0; i10 < fileInputStreamH.available(); i10 += fileInputStreamH.read(byteBufferAllocate.array(), i10, fileInputStreamH.available() - i10)) {
+            FileInputStream fileInputStreamJ = f.j(new FileInputStream(str), str);
+            ByteBuffer byteBufferAllocate = ByteBuffer.allocate(fileInputStreamJ.available());
+            for (int i7 = 0; i7 < fileInputStreamJ.available(); i7 += fileInputStreamJ.read(byteBufferAllocate.array(), i7, fileInputStreamJ.available() - i7)) {
             }
-            fileInputStreamH.close();
+            fileInputStreamJ.close();
             return byteBufferAllocate;
         } catch (Exception e5) {
             e5.printStackTrace();
@@ -112,52 +112,52 @@ public class JLibrary {
             } catch (NoSuchMethodException unused) {
             }
         }
-        StringBuilder sbK = c0.k("Method ", str, " with parameters ");
-        sbK.append(Arrays.asList(clsArr));
-        sbK.append(" not found in ");
-        sbK.append(obj.getClass());
-        throw new NoSuchMethodException(sbK.toString());
+        StringBuilder sbJ = e.j("Method ", str, " with parameters ");
+        sbJ.append(Arrays.asList(clsArr));
+        sbJ.append(" not found in ");
+        sbJ.append(obj.getClass());
+        throw new NoSuchMethodException(sbJ.toString());
     }
 
     @a
     public static void o0oo0o0(Context context2, String str) throws Exception {
+        int i7;
         int i10;
-        int i11;
         try {
             InputStream inputStreamOpen = context2.getAssets().open(str);
             o00o0a0odod = Utils.getXdataDir(context2, "");
             o00o0a0odou = Utils.getYdataDir(context2, "");
             File file = new File(o00o0a0odod);
             File file2 = new File(o00o0a0odou);
-            int i12 = 3;
+            int i11 = 3;
             if (!file.exists()) {
-                int i13 = 3;
+                int i12 = 3;
                 while (true) {
-                    i10 = i13 - 1;
-                    if (i13 <= 0 || file.mkdir()) {
+                    i7 = i12 - 1;
+                    if (i12 <= 0 || file.mkdir()) {
                         break;
                         break;
                     }
-                    i13 = i10;
+                    i12 = i7;
                 }
             } else {
-                i10 = 3;
+                i7 = 3;
             }
-            if (i10 == -1) {
+            if (i7 == -1) {
                 throw new IllegalStateException("User dir cannot be created: " + file.getAbsolutePath());
             }
             if (!file2.exists()) {
                 while (true) {
-                    i11 = i12 - 1;
-                    if (i12 <= 0 || file2.mkdir()) {
+                    i10 = i11 - 1;
+                    if (i11 <= 0 || file2.mkdir()) {
                         break;
                         break;
                     }
-                    i12 = i11;
+                    i11 = i10;
                 }
-                i12 = i11;
+                i11 = i10;
             }
-            if (i12 == -1) {
+            if (i11 == -1) {
                 throw new IllegalStateException("User dir cannot be created: " + file2.getAbsolutePath());
             }
             if (!Utils.update(context2)) {

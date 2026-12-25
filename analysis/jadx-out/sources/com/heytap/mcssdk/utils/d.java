@@ -6,172 +6,172 @@ import android.util.Log;
 public class d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final String f25334a = "mcssdk---";
+    public static final String f24567a = "mcssdk---";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static String f25335b = "MCS";
+    private static String f24568b = "MCS";
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static boolean f25336c = false;
+    private static boolean f24569c = false;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static boolean f25337d = false;
+    private static boolean f24570d = false;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static boolean f25338e = true;
+    private static boolean f24571e = true;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static boolean f25339f = true;
+    private static boolean f24572f = true;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private static boolean f25340g = true;
+    private static boolean f24573g = true;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private static String f25341h = "-->";
+    private static String f24574h = "-->";
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private static boolean f25342i = true;
+    private static boolean f24575i = true;
 
     public static String a() {
-        return f25335b;
+        return f24568b;
     }
 
     public static void b(String str) {
-        if (f25338e && f25342i) {
-            Log.d(f25334a, f25335b + f25341h + str);
+        if (f24571e && f24575i) {
+            Log.d(f24567a, f24568b + f24574h + str);
         }
     }
 
     public static void c(String str) {
-        if (f25337d && f25342i) {
-            Log.i(f25334a, f25335b + f25341h + str);
+        if (f24570d && f24575i) {
+            Log.i(f24567a, f24568b + f24574h + str);
         }
     }
 
     public static void d(String str) {
-        if (f25339f && f25342i) {
-            Log.w(f25334a, f25335b + f25341h + str);
+        if (f24572f && f24575i) {
+            Log.w(f24567a, f24568b + f24574h + str);
         }
     }
 
     public static void e(String str) {
-        if (f25340g && f25342i) {
-            Log.e(f25334a, f25335b + f25341h + str);
+        if (f24573g && f24575i) {
+            Log.e(f24567a, f24568b + f24574h + str);
         }
     }
 
     public static void f(String str) {
-        f25335b = str;
+        f24568b = str;
     }
 
     public static void g(String str) {
-        f25341h = str;
+        f24574h = str;
     }
 
     public static String h() {
-        return f25341h;
+        return f24574h;
     }
 
     public static void a(Exception exc) {
-        if (!f25340g || exc == null) {
+        if (!f24573g || exc == null) {
             return;
         }
-        Log.e(f25334a, exc.getMessage());
+        Log.e(f24567a, exc.getMessage());
     }
 
     public static void b(String str, String str2) {
-        if (f25338e && f25342i) {
-            Log.d(str, f25335b + f25341h + str2);
+        if (f24571e && f24575i) {
+            Log.d(str, f24568b + f24574h + str2);
         }
     }
 
     public static void c(String str, String str2) {
-        if (f25337d && f25342i) {
-            Log.i(str, f25335b + f25341h + str2);
+        if (f24570d && f24575i) {
+            Log.i(str, f24568b + f24574h + str2);
         }
     }
 
     public static void d(String str, String str2) {
-        if (f25339f && f25342i) {
-            Log.w(str, f25335b + f25341h + str2);
+        if (f24572f && f24575i) {
+            Log.w(str, f24568b + f24574h + str2);
         }
     }
 
     public static void e(String str, String str2) {
-        if (f25340g && f25342i) {
-            Log.e(str, f25335b + f25341h + str2);
+        if (f24573g && f24575i) {
+            Log.e(str, f24568b + f24574h + str2);
         }
     }
 
     public static void f(boolean z) {
-        f25342i = z;
+        f24575i = z;
         boolean z2 = z;
-        f25336c = z2;
-        f25338e = z2;
-        f25337d = z2;
-        f25339f = z2;
-        f25340g = z2;
+        f24569c = z2;
+        f24571e = z2;
+        f24570d = z2;
+        f24572f = z2;
+        f24573g = z2;
     }
 
     public static boolean g() {
-        return f25342i;
+        return f24575i;
     }
 
     public static void a(String str) {
-        if (f25336c && f25342i) {
-            Log.v(f25334a, f25335b + f25341h + str);
+        if (f24569c && f24575i) {
+            Log.v(f24567a, f24568b + f24574h + str);
         }
     }
 
     public static void b(boolean z) {
-        f25338e = z;
+        f24571e = z;
     }
 
     public static void c(boolean z) {
-        f25337d = z;
+        f24570d = z;
     }
 
     public static void d(boolean z) {
-        f25339f = z;
+        f24572f = z;
     }
 
     public static void e(boolean z) {
-        f25340g = z;
+        f24573g = z;
     }
 
     public static boolean f() {
-        return f25340g;
+        return f24573g;
     }
 
     public static void a(String str, String str2) {
-        if (f25336c && f25342i) {
-            Log.v(str, f25335b + f25341h + str2);
+        if (f24569c && f24575i) {
+            Log.v(str, f24568b + f24574h + str2);
         }
     }
 
     public static boolean b() {
-        return f25336c;
+        return f24569c;
     }
 
     public static boolean c() {
-        return f25338e;
+        return f24571e;
     }
 
     public static boolean d() {
-        return f25337d;
+        return f24570d;
     }
 
     public static boolean e() {
-        return f25339f;
+        return f24572f;
     }
 
     public static void a(String str, Throwable th) {
-        if (f25340g) {
+        if (f24573g) {
             Log.e(str, th.toString());
         }
     }
 
     public static void a(boolean z) {
-        f25336c = z;
+        f24569c = z;
     }
 }

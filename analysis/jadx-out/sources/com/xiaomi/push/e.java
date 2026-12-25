@@ -2,7 +2,7 @@ package com.xiaomi.push;
 
 import java.io.IOException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class e {
     public abstract int a();
@@ -12,19 +12,19 @@ public abstract class e {
     public abstract void a(c cVar);
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public byte[] m377a() {
+    public byte[] m376a() {
         int iB = b();
         byte[] bArr = new byte[iB];
-        m376a(bArr, 0, iB);
+        m375a(bArr, 0, iB);
         return bArr;
     }
 
     public abstract int b();
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m376a(byte[] bArr, int i10, int i11) {
+    public void m375a(byte[] bArr, int i7, int i10) {
         try {
-            c cVarA = c.a(bArr, i10, i11);
+            c cVarA = c.a(bArr, i7, i10);
             a(cVarA);
             cVarA.b();
         } catch (IOException unused) {
@@ -36,11 +36,11 @@ public abstract class e {
         return a(bArr, 0, bArr.length);
     }
 
-    public e a(byte[] bArr, int i10, int i11) throws d {
+    public e a(byte[] bArr, int i7, int i10) throws d {
         try {
-            b bVarA = b.a(bArr, i10, i11);
+            b bVarA = b.a(bArr, i7, i10);
             a(bVarA);
-            bVarA.m264a(0);
+            bVarA.m263a(0);
             return this;
         } catch (d e5) {
             throw e5;
@@ -49,7 +49,7 @@ public abstract class e {
         }
     }
 
-    public boolean a(b bVar, int i10) {
-        return bVar.m266a(i10);
+    public boolean a(b bVar, int i7) {
+        return bVar.m265a(i7);
     }
 }

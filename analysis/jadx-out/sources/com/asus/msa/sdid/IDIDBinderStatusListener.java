@@ -5,7 +5,7 @@ import android.os.IBinder;
 import android.os.IInterface;
 import android.os.Parcel;
 import com.asus.msa.SupplementaryDID.IDidAidlInterface;
-import p102h.a;
+import p105h.a;
 
 /* JADX INFO: loaded from: classes.dex */
 @a
@@ -19,7 +19,7 @@ public interface IDIDBinderStatusListener extends IInterface {
 
             /* JADX INFO: renamed from: a, reason: collision with root package name */
             @a
-            public IBinder f23068a;
+            public IBinder f22298a;
 
             @Override // com.asus.msa.sdid.IDIDBinderStatusListener
             @a
@@ -45,7 +45,7 @@ public interface IDIDBinderStatusListener extends IInterface {
 
         @Override // android.os.Binder
         @a
-        public native boolean onTransact(int i10, Parcel parcel, Parcel parcel2, int i11);
+        public native boolean onTransact(int i7, Parcel parcel, Parcel parcel2, int i10);
     }
 
     @a

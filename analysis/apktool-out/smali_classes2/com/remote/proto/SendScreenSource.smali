@@ -1,14 +1,14 @@
 .class public final Lcom/remote/proto/SendScreenSource;
-.super Lt5/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Landroid/support/v4/media/session/f;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final l:Lbc/s6;
+.field public final b:Ldc/s6;
 
 
 # direct methods
-.method public constructor <init>(Lbc/s6;)V
+.method public constructor <init>(Ldc/s6;)V
     .locals 0
 
     .line 1
@@ -17,7 +17,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lcom/remote/proto/SendScreenSource;->l:Lbc/s6;
+    iput-object p1, p0, Lcom/remote/proto/SendScreenSource;->b:Ldc/s6;
 
     .line 5
     .line 6
@@ -26,11 +26,11 @@
 
 
 # virtual methods
-.method public final q()Lbc/U3;
+.method public final u()Ldc/U3;
     .locals 15
 
     .line 1
-    invoke-super {p0}, Lt5/a;->q()Lbc/U3;
+    invoke-super {p0}, Landroid/support/v4/media/session/f;->u()Ldc/U3;
 
     .line 2
     .line 3
@@ -55,7 +55,7 @@
     const/4 v3, 0x0
 
     .line 12
-    iget-object v4, p0, Lcom/remote/proto/SendScreenSource;->l:Lbc/s6;
+    iget-object v4, p0, Lcom/remote/proto/SendScreenSource;->b:Ldc/s6;
 
     .line 13
     .line 14
@@ -83,7 +83,7 @@
     const/4 v12, 0x0
 
     .line 22
-    invoke-static/range {v0 .. v14}, Lbc/U3;->c(Lbc/U3;Lbc/U6;Lbc/M3;Lbc/k4;Lbc/s6;Lbc/g6;Lbc/E6;Lbc/c7;Lbc/g7;Lbc/c5;Lbc/I3;Lbc/i6;Lbc/k6;Lbc/O3;I)Lbc/U3;
+    invoke-static/range {v0 .. v14}, Ldc/U3;->c(Ldc/U3;Ldc/U6;Ldc/M3;Ldc/k4;Ldc/s6;Ldc/g6;Ldc/E6;Ldc/c7;Ldc/g7;Ldc/c5;Ldc/I3;Ldc/i6;Ldc/k6;Ldc/O3;I)Ldc/U3;
 
     .line 23
     .line 24

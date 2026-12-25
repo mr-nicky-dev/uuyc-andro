@@ -15,7 +15,7 @@ import java.util.HashSet;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class UnisdkDeviceUtil {
     private static final String TAG = "NGPush_UnisdkDeviceUtil";
@@ -26,12 +26,12 @@ public class UnisdkDeviceUtil {
     public static String unisdkmacAddress = "";
     public static String unisdkimei = "";
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface Callback {
         void done(String str);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface GaidCallback extends Callback {
     }
 
@@ -166,8 +166,8 @@ public class UnisdkDeviceUtil {
             return true;
         }
         char cCharAt = str.charAt(0);
-        for (int i10 = 0; i10 != str.length(); i10++) {
-            if (str.charAt(i10) != cCharAt) {
+        for (int i7 = 0; i7 != str.length(); i7++) {
+            if (str.charAt(i7) != cCharAt) {
                 return false;
             }
         }

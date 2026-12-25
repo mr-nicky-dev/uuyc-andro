@@ -1,6 +1,6 @@
 .class public abstract LC4/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -92,7 +92,7 @@
 
     .line 32
     .line 33
-    new-instance p1, LQ4/a;
+    new-instance p1, Lp8/d;
 
     .line 34
     .line 35
@@ -196,7 +196,7 @@
 
     .line 10
     .line 11
-    invoke-interface {v0}, LC4/b;->j()F
+    invoke-interface {v0}, LC4/b;->i()F
 
     .line 12
     .line 13
@@ -224,7 +224,7 @@
 
     .line 2
     .line 3
-    invoke-interface {v0}, LC4/b;->d()LM4/a;
+    invoke-interface {v0}, LC4/b;->g()LM4/a;
 
     .line 4
     .line 5
@@ -303,7 +303,7 @@
 
     .line 7
     .line 8
-    invoke-interface {v0}, LC4/b;->d()LM4/a;
+    invoke-interface {v0}, LC4/b;->g()LM4/a;
 
     .line 9
     .line 10
@@ -395,7 +395,7 @@
 
     .line 10
     .line 11
-    invoke-interface {v2, v0}, LC4/b;->c(F)Z
+    invoke-interface {v2, v0}, LC4/b;->f(F)Z
 
     .line 12
     .line 13
@@ -415,7 +415,7 @@
 
     .line 20
     :cond_0
-    invoke-interface {v2}, LC4/b;->d()LM4/a;
+    invoke-interface {v2}, LC4/b;->g()LM4/a;
 
     .line 21
     .line 22
@@ -606,7 +606,7 @@
 
     .line 17
     .line 18
-    invoke-interface {v0}, LC4/b;->k()F
+    invoke-interface {v0}, LC4/b;->j()F
 
     .line 19
     .line 20
@@ -639,7 +639,7 @@
 
     .line 33
     .line 34
-    invoke-interface {v0}, LC4/b;->k()F
+    invoke-interface {v0}, LC4/b;->j()F
 
     .line 35
     .line 36
@@ -706,7 +706,7 @@
 
     .line 63
     .line 64
-    invoke-interface {v0, p1}, LC4/b;->f(F)Z
+    invoke-interface {v0, p1}, LC4/b;->h(F)Z
 
     .line 65
     .line 66

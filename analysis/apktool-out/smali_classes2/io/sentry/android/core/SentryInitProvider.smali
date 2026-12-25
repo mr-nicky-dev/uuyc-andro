@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/SentryInitProvider;
 .super Lio/sentry/android/core/J;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -133,7 +133,7 @@
 
     .line 22
     .line 23
-    invoke-virtual {v0, v1, v3, v4}, Lio/sentry/android/core/r;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-virtual {v0, v1, v3, v4}, Lio/sentry/android/core/r;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 24
     .line 25
@@ -265,7 +265,7 @@
 
     .line 78
     .line 79
-    invoke-virtual {v0, v5, v6, v4}, Lio/sentry/android/core/r;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-virtual {v0, v5, v6, v4}, Lio/sentry/android/core/r;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 80
     .line 81
@@ -372,7 +372,7 @@
     move-result-object v5
 
     .line 131
-    invoke-static {v5}, Lcom/huawei/hms/framework/common/a;->f(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
+    invoke-static {v5}, Ldb/a;->e(Landroid/app/ActivityManager$RecentTaskInfo;)Landroid/content/Intent;
 
     .line 132
     .line 133

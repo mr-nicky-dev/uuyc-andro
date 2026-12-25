@@ -1,6 +1,6 @@
 .class public final Landroidx/leanback/app/G;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Runnable;
@@ -118,7 +118,7 @@
 
     .line 36
     .line 37
-    iget-object v1, v1, Landroidx/leanback/app/BaseRowSupportFragment;->b:Lr8/d;
+    iget-object v1, v1, Landroidx/leanback/app/BaseRowSupportFragment;->b:Lr8/c;
 
     .line 38
     .line 39
@@ -138,7 +138,7 @@
     const/4 v4, 0x0
 
     .line 47
-    invoke-virtual {v1, v4}, Landroidx/leanback/app/BaseRowSupportFragment;->q(Lr8/d;)V
+    invoke-virtual {v1, v4}, Landroidx/leanback/app/BaseRowSupportFragment;->n(Lr8/c;)V
 
     .line 48
     .line 49

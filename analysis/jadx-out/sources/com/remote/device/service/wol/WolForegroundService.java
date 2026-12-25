@@ -2,11 +2,12 @@ package com.remote.device.service.wol;
 
 import A0.AbstractC0055b;
 import A0.v;
-import Aa.C0070k;
-import K8.d;
-import Oe.k;
-import Oe.w;
-import U3.i;
+import Ae.q;
+import C0.r;
+import K8.c;
+import Qe.k;
+import Qe.w;
+import U3.f;
 import android.app.ActivityManager;
 import android.app.Notification;
 import android.app.NotificationChannel;
@@ -22,46 +23,47 @@ import com.remote.app.BlinkApplication;
 import com.sensorsdata.analytics.android.sdk.aop.push.PushAutoTrackHelper;
 import com.tencent.mars.xlog.Log;
 import com.tencent.mm.opensdk.modelmsg.WXVideoFileObject;
-import ef.B;
-import ef.D;
-import ef.O;
-import ef.z0;
 import java.util.concurrent.atomic.AtomicLong;
-import p111ha.f;
-import p131ie.b;
-import p179m5.a;
-import p357ye.p;
+import p104gf.B;
+import p104gf.D;
+import p104gf.O;
+import p104gf.z0;
+import p133j2.i;
+import p133j2.p;
+import p157ke.b;
+import p171ld.d;
+import p284tb.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class WolForegroundService extends Service {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static boolean f29473e;
+    public static boolean f28689e;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public PowerManager.WakeLock f29475b;
+    public PowerManager.WakeLock f28691b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public z0 f29476c;
+    public z0 f28692c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final p f29474a = a.K(new v(11, this));
+    public final q f28690a = f.J(new v(16, this));
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final AtomicLong f29477d = new AtomicLong(0);
+    public final AtomicLong f28693d = new AtomicLong(0);
 
     public final Notification a() {
-        p134j2.p pVar = new p134j2.p(this, "boot_device_service_channel");
-        pVar.f39390e = p134j2.p.b(getString(R.string.device_boot_device_watcher_notification_title));
-        pVar.f39391f = p134j2.p.b(getString(R.string.device_boot_device_watcher_notification_text));
-        pVar.f39401r.icon = R.mipmap.f28963a;
-        pVar.f39394i = -1;
-        pVar.f39397n = "service";
+        p pVar = new p(this, "boot_device_service_channel");
+        pVar.f39681e = p.b(getString(R.string.device_boot_device_watcher_notification_title));
+        pVar.f39682f = p.b(getString(R.string.device_boot_device_watcher_notification_text));
+        pVar.f39692r.icon = R.mipmap.a;
+        pVar.f39685i = -1;
+        pVar.f39688n = "service";
         pVar.c(2, true);
         pVar.c(16, false);
         pVar.c(8, true);
-        pVar.f39402s = true;
+        pVar.f39693s = true;
         Notification notificationA = pVar.a();
         k.d(notificationA, "build(...)");
         return notificationA;
@@ -75,77 +77,77 @@ public final class WolForegroundService extends Service {
     @Override // android.app.Service
     public final void onCreate() {
         super.onCreate();
-        AbstractC0055b.u("[", p257rb.a.f44651b, "][WolForegroundService]", "wol device foreground service created");
+        AbstractC0055b.u("[", a.f46656b, "][WolForegroundService]", "wol device foreground service created");
         String string = getString(R.string.device_boot_device_notification_channel_name);
         k.d(string, "getString(...)");
         String string2 = getString(R.string.device_boot_device_notification_channel_description);
         k.d(string2, "getString(...)");
         NotificationChannel notificationChannel = new NotificationChannel("boot_device_service_channel", string, 2);
         notificationChannel.setDescription(string2);
-        ((NotificationManager) this.f29474a.getValue()).createNotificationChannel(notificationChannel);
+        ((NotificationManager) this.f28690a.getValue()).createNotificationChannel(notificationChannel);
         Object systemService = getSystemService("power");
         k.c(systemService, "null cannot be cast to non-null type android.os.PowerManager");
-        BlinkApplication blinkApplication = f.f36994a;
-        PowerManager.WakeLock wakeLockNewWakeLock = ((PowerManager) systemService).newWakeLock(1, f.a().getPackageName() + ":WolForegroundService");
-        this.f29475b = wakeLockNewWakeLock;
+        BlinkApplication blinkApplication = p140ja.f.f39818a;
+        PowerManager.WakeLock wakeLockNewWakeLock = ((PowerManager) systemService).newWakeLock(1, p140ja.f.a().getPackageName() + ":WolForegroundService");
+        this.f28691b = wakeLockNewWakeLock;
         if (wakeLockNewWakeLock != null) {
             wakeLockNewWakeLock.acquire(300000L);
         }
-        PowerManager.WakeLock wakeLock = this.f29475b;
+        PowerManager.WakeLock wakeLock = this.f28691b;
         z0 z0VarF = null;
         String str = "WakeLock acquired: " + (wakeLock != null ? Boolean.valueOf(wakeLock.isHeld()) : null);
         k.e(str, "message");
-        Log.i("[" + p257rb.a.f44651b + "][WolForegroundService]", str);
-        i iVar = new i();
-        iVar.f13259a = this;
+        Log.i("[" + a.f46656b + "][WolForegroundService]", str);
+        d dVar = new d();
+        dVar.f40986a = this;
         Object systemService2 = getSystemService("power");
         k.c(systemService2, "null cannot be cast to non-null type android.os.PowerManager");
-        iVar.f13260b = (PowerManager) systemService2;
+        dVar.f40987b = (PowerManager) systemService2;
         Object systemService3 = getSystemService(PushConstants.INTENT_ACTIVITY_NAME);
         k.c(systemService3, "null cannot be cast to non-null type android.app.ActivityManager");
-        iVar.f13261c = (ActivityManager) systemService3;
-        iVar.f13262d = b.a("system_freeze_analysis");
-        p295u8.a aVar = jg.a.f39813b;
+        dVar.f40988c = (ActivityManager) systemService3;
+        dVar.f40989d = b.a("system_freeze_analysis");
+        p296u8.a aVar = lg.a.f41117b;
         if (aVar == null) {
             throw new IllegalStateException("KoinApplication has not been started");
         }
-        B bC = ((d) ((sg.a) aVar.f46998d).f46145d.c(w.a(d.class), null, null)).c();
+        B bC = ((c) ((ug.a) aVar.f47156d).f47605d.c(w.a(c.class), null, null)).c();
         if (bC != null) {
-            z0VarF = D.F(bC, O.f34832a, null, new C0070k(this, iVar, null), 2);
+            z0VarF = D.F(bC, O.f36813a, null, new r(this, dVar, null), 2);
         }
-        this.f29476c = z0VarF;
-        f29473e = true;
+        this.f28692c = z0VarF;
+        f28689e = true;
     }
 
     @Override // android.app.Service
     public final void onDestroy() {
         super.onDestroy();
-        ((NotificationManager) this.f29474a.getValue()).cancel(2000);
-        PowerManager.WakeLock wakeLock = this.f29475b;
+        ((NotificationManager) this.f28690a.getValue()).cancel(2000);
+        PowerManager.WakeLock wakeLock = this.f28691b;
         if (wakeLock != null) {
             wakeLock.setReferenceCounted(false);
         }
-        PowerManager.WakeLock wakeLock2 = this.f29475b;
+        PowerManager.WakeLock wakeLock2 = this.f28691b;
         if (wakeLock2 != null) {
             wakeLock2.release();
         }
-        z0 z0Var = this.f29476c;
+        z0 z0Var = this.f28692c;
         if (z0Var != null) {
             z0Var.d(null);
         }
-        f29473e = false;
+        f28689e = false;
     }
 
     @Override // android.app.Service
-    public final int onStartCommand(Intent intent, int i10, int i11) {
-        PushAutoTrackHelper.onServiceStartCommand(this, intent, i10, i11);
+    public final int onStartCommand(Intent intent, int i7, int i10) {
+        PushAutoTrackHelper.onServiceStartCommand(this, intent, i7, i10);
         try {
-            p134j2.i.f(this, 2000, a(), Build.VERSION.SDK_INT >= 34 ? WXVideoFileObject.FILE_SIZE_LIMIT : 0);
+            i.f(this, 2000, a(), Build.VERSION.SDK_INT >= 34 ? WXVideoFileObject.FILE_SIZE_LIMIT : 0);
         } catch (Exception e5) {
-            p257rb.a.c("WolForegroundService", "startForeground: ", e5);
+            a.c("WolForegroundService", "startForeground: ", e5);
         }
-        boolean z = Ba.i.f2816a;
-        Ba.i.b();
+        boolean z = Da.i.f4605a;
+        Da.i.b();
         return 1;
     }
 }

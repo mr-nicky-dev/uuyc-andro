@@ -1,26 +1,26 @@
 package H;
 
-import D.C0292d;
+import D.C0289d;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f6842a;
+    public final String f7317a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final C0292d f6843b;
+    public final C0289d f7318b;
 
-    public a(String str, C0292d c0292d) {
+    public a(String str, C0289d c0289d) {
         if (str == null) {
             throw new NullPointerException("Null cameraIdString");
         }
-        this.f6842a = str;
-        if (c0292d == null) {
+        this.f7317a = str;
+        if (c0289d == null) {
             throw new NullPointerException("Null cameraConfigId");
         }
-        this.f6843b = c0292d;
+        this.f7318b = c0289d;
     }
 
     public final boolean equals(Object obj) {
@@ -29,7 +29,7 @@ public final class a {
         }
         if (obj instanceof a) {
             a aVar = (a) obj;
-            if (this.f6842a.equals(aVar.f6842a) && this.f6843b.equals(aVar.f6843b)) {
+            if (this.f7317a.equals(aVar.f7317a) && this.f7318b.equals(aVar.f7318b)) {
                 return true;
             }
         }
@@ -37,10 +37,10 @@ public final class a {
     }
 
     public final int hashCode() {
-        return ((this.f6842a.hashCode() ^ 1000003) * 1000003) ^ this.f6843b.hashCode();
+        return ((this.f7317a.hashCode() ^ 1000003) * 1000003) ^ this.f7318b.hashCode();
     }
 
     public final String toString() {
-        return "CameraId{cameraIdString=" + this.f6842a + ", cameraConfigId=" + this.f6843b + "}";
+        return "CameraId{cameraIdString=" + this.f7317a + ", cameraConfigId=" + this.f7318b + "}";
     }
 }

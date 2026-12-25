@@ -1,12 +1,12 @@
 .class public final Landroidx/leanback/app/p;
-.super LU3/f;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lfb/b;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final synthetic f:I
+.field public final synthetic a:I
 
-.field public final g:Ljava/lang/Object;
+.field public final b:Ljava/lang/Object;
 
 
 # direct methods
@@ -15,13 +15,13 @@
 
     const/4 v0, 0x2
 
-    iput v0, p0, Landroidx/leanback/app/p;->f:I
+    iput v0, p0, Landroidx/leanback/app/p;->a:I
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p1, p0, Landroidx/leanback/app/p;->g:Ljava/lang/Object;
+    iput-object p1, p0, Landroidx/leanback/app/p;->b:Ljava/lang/Object;
 
     return-void
 .end method
@@ -29,7 +29,7 @@
 .method public constructor <init>(Landroidx/leanback/app/DetailsSupportFragment;I)V
     .locals 0
 
-    iput p2, p0, Landroidx/leanback/app/p;->f:I
+    iput p2, p0, Landroidx/leanback/app/p;->a:I
 
     packed-switch p2, :pswitch_data_0
 
@@ -41,7 +41,7 @@
 
     invoke-direct {p2, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
-    iput-object p2, p0, Landroidx/leanback/app/p;->g:Ljava/lang/Object;
+    iput-object p2, p0, Landroidx/leanback/app/p;->b:Ljava/lang/Object;
 
     return-void
 
@@ -54,7 +54,7 @@
 
     invoke-direct {p2, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
 
-    iput-object p2, p0, Landroidx/leanback/app/p;->g:Ljava/lang/Object;
+    iput-object p2, p0, Landroidx/leanback/app/p;->b:Ljava/lang/Object;
 
     return-void
 
@@ -68,11 +68,11 @@
 
 
 # virtual methods
-.method public U()V
+.method public P()V
     .locals 2
 
     .line 1
-    iget v0, p0, Landroidx/leanback/app/p;->f:I
+    iget v0, p0, Landroidx/leanback/app/p;->a:I
 
     .line 2
     .line 3
@@ -85,7 +85,7 @@
 
     .line 7
     :pswitch_0
-    iget-object v0, p0, Landroidx/leanback/app/p;->g:Ljava/lang/Object;
+    iget-object v0, p0, Landroidx/leanback/app/p;->b:Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -113,15 +113,15 @@
 
     .line 20
     :cond_0
-    iget-object v1, v0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/r;
+    iget-object v1, v0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/m;
 
     .line 21
     .line 22
-    iget-object v0, v0, Landroidx/leanback/app/DetailsSupportFragment;->H:LH2/s;
+    iget-object v0, v0, Landroidx/leanback/app/DetailsSupportFragment;->H:LR2/a;
 
     .line 23
     .line 24
-    invoke-virtual {v1, v0}, LU3/r;->Q(LH2/s;)V
+    invoke-virtual {v1, v0}, LU3/m;->k(LR2/a;)V
 
     .line 25
     .line 26
@@ -139,11 +139,11 @@
     .end packed-switch
 .end method
 
-.method public V()V
+.method public Q()V
     .locals 2
 
     .line 1
-    iget v0, p0, Landroidx/leanback/app/p;->f:I
+    iget v0, p0, Landroidx/leanback/app/p;->a:I
 
     .line 2
     .line 3
@@ -157,7 +157,7 @@
 
     .line 7
     :pswitch_1
-    iget-object v0, p0, Landroidx/leanback/app/p;->g:Ljava/lang/Object;
+    iget-object v0, p0, Landroidx/leanback/app/p;->b:Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -172,15 +172,15 @@
 
     .line 13
     .line 14
-    iget-object v1, v0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/r;
+    iget-object v1, v0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/m;
 
     .line 15
     .line 16
-    iget-object v0, v0, Landroidx/leanback/app/BaseSupportFragment;->r:LH2/s;
+    iget-object v0, v0, Landroidx/leanback/app/BaseSupportFragment;->r:LR2/a;
 
     .line 17
     .line 18
-    invoke-virtual {v1, v0}, LU3/r;->Q(LH2/s;)V
+    invoke-virtual {v1, v0}, LU3/m;->k(LR2/a;)V
 
     .line 19
     .line 20
@@ -189,7 +189,7 @@
 
     .line 22
     :pswitch_2
-    iget-object v0, p0, Landroidx/leanback/app/p;->g:Ljava/lang/Object;
+    iget-object v0, p0, Landroidx/leanback/app/p;->b:Ljava/lang/Object;
 
     .line 23
     .line 24
@@ -217,15 +217,15 @@
 
     .line 35
     :cond_0
-    iget-object v1, v0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/r;
+    iget-object v1, v0, Landroidx/leanback/app/BaseSupportFragment;->t:LU3/m;
 
     .line 36
     .line 37
-    iget-object v0, v0, Landroidx/leanback/app/DetailsSupportFragment;->H:LH2/s;
+    iget-object v0, v0, Landroidx/leanback/app/DetailsSupportFragment;->H:LR2/a;
 
     .line 38
     .line 39
-    invoke-virtual {v1, v0}, LU3/r;->Q(LH2/s;)V
+    invoke-virtual {v1, v0}, LU3/m;->k(LR2/a;)V
 
     .line 40
     .line 41
@@ -242,11 +242,11 @@
     .end packed-switch
 .end method
 
-.method public W()V
+.method public R()V
     .locals 1
 
     .line 1
-    iget v0, p0, Landroidx/leanback/app/p;->f:I
+    iget v0, p0, Landroidx/leanback/app/p;->a:I
 
     .line 2
     .line 3
@@ -259,7 +259,7 @@
 
     .line 7
     :pswitch_0
-    iget-object v0, p0, Landroidx/leanback/app/p;->g:Ljava/lang/Object;
+    iget-object v0, p0, Landroidx/leanback/app/p;->b:Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -283,7 +283,7 @@
 
     .line 18
     :pswitch_1
-    iget-object v0, p0, Landroidx/leanback/app/p;->g:Ljava/lang/Object;
+    iget-object v0, p0, Landroidx/leanback/app/p;->b:Ljava/lang/Object;
 
     .line 19
     .line 20

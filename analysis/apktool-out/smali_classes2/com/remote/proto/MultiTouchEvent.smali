@@ -1,54 +1,54 @@
 .class public final Lcom/remote/proto/MultiTouchEvent;
-.super Lt5/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Landroid/support/v4/media/session/f;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final l:Lbc/n7;
+.field public final b:Ldc/n7;
 
-.field public final m:Ljava/util/List;
+.field public final c:Ljava/util/List;
 
 
 # direct methods
-.method public constructor <init>(Lbc/n7;)V
+.method public constructor <init>(Ldc/n7;)V
     .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p1, p0, Lcom/remote/proto/MultiTouchEvent;->l:Lbc/n7;
+    iput-object p1, p0, Lcom/remote/proto/MultiTouchEvent;->b:Ldc/n7;
 
     .line 3
-    sget-object p1, Lze/s;->a:Lze/s;
+    sget-object p1, LBe/t;->a:LBe/t;
 
-    iput-object p1, p0, Lcom/remote/proto/MultiTouchEvent;->m:Ljava/util/List;
+    iput-object p1, p0, Lcom/remote/proto/MultiTouchEvent;->c:Ljava/util/List;
 
     return-void
 .end method
 
-.method public constructor <init>(Lbc/n7;Ljava/util/List;)V
+.method public constructor <init>(Ldc/n7;Ljava/util/List;)V
     .locals 0
 
     .line 4
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    iput-object p1, p0, Lcom/remote/proto/MultiTouchEvent;->l:Lbc/n7;
+    iput-object p1, p0, Lcom/remote/proto/MultiTouchEvent;->b:Ldc/n7;
 
     .line 6
-    iput-object p2, p0, Lcom/remote/proto/MultiTouchEvent;->m:Ljava/util/List;
+    iput-object p2, p0, Lcom/remote/proto/MultiTouchEvent;->c:Ljava/util/List;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final q()Lbc/U3;
+.method public final u()Ldc/U3;
     .locals 15
 
     .line 1
-    invoke-super {p0}, Lt5/a;->q()Lbc/U3;
+    invoke-super {p0}, Landroid/support/v4/media/session/f;->u()Ldc/U3;
 
     .line 2
     .line 3
@@ -56,7 +56,7 @@
     move-result-object v0
 
     .line 5
-    iget-object v1, p0, Lcom/remote/proto/MultiTouchEvent;->m:Ljava/util/List;
+    iget-object v1, p0, Lcom/remote/proto/MultiTouchEvent;->c:Ljava/util/List;
 
     .line 6
     .line 7
@@ -72,7 +72,7 @@
 
     .line 12
     .line 13
-    invoke-static {v1, v3}, Lze/m;->Y(Ljava/lang/Iterable;I)I
+    invoke-static {v1, v3}, LBe/n;->h0(Ljava/lang/Iterable;I)I
 
     .line 14
     .line 15
@@ -114,7 +114,7 @@
     move-result-object v3
 
     .line 34
-    check-cast v3, Lac/i;
+    check-cast v3, Lcc/i;
 
     .line 35
     .line 36
@@ -122,31 +122,31 @@
 
     .line 37
     .line 38
-    invoke-static {v3, v4}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3, v4}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 39
     .line 40
     .line 41
-    new-instance v5, Lbc/q7;
+    new-instance v5, Ldc/q7;
 
     .line 42
     .line 43
-    iget v6, v3, Lac/i;->a:I
+    iget v6, v3, Lcc/i;->a:I
 
     .line 44
     .line 45
-    iget v7, v3, Lac/i;->b:F
+    iget v7, v3, Lcc/i;->b:F
 
     .line 46
     .line 47
-    iget v8, v3, Lac/i;->c:F
+    iget v8, v3, Lcc/i;->c:F
 
     .line 48
     .line 49
     const/4 v12, 0x0
 
     .line 50
-    sget-object v13, LUf/m;->d:LUf/m;
+    sget-object v13, LWf/m;->d:LWf/m;
 
     .line 51
     .line 52
@@ -161,7 +161,7 @@
     const/4 v11, 0x0
 
     .line 57
-    invoke-direct/range {v5 .. v13}, Lbc/q7;-><init>(IFFFFFFLUf/m;)V
+    invoke-direct/range {v5 .. v13}, Ldc/q7;-><init>(IFFFFFFLWf/m;)V
 
     .line 58
     .line 59
@@ -175,28 +175,28 @@
 
     .line 64
     :cond_0
-    new-instance v1, Lbc/o7;
+    new-instance v1, Ldc/o7;
 
     .line 65
     .line 66
-    sget-object v3, LUf/m;->d:LUf/m;
+    sget-object v3, LWf/m;->d:LWf/m;
 
     .line 67
     .line 68
-    iget-object v4, p0, Lcom/remote/proto/MultiTouchEvent;->l:Lbc/n7;
+    iget-object v4, p0, Lcom/remote/proto/MultiTouchEvent;->b:Ldc/n7;
 
     .line 69
     .line 70
-    invoke-direct {v1, v4, v2, v3}, Lbc/o7;-><init>(Lbc/n7;Ljava/util/List;LUf/m;)V
+    invoke-direct {v1, v4, v2, v3}, Ldc/o7;-><init>(Ldc/n7;Ljava/util/List;LWf/m;)V
 
     .line 71
     .line 72
     .line 73
-    new-instance v10, Lbc/I3;
+    new-instance v10, Ldc/I3;
 
     .line 74
     .line 75
-    invoke-direct {v10, v1, v3}, Lbc/I3;-><init>(Lbc/o7;LUf/m;)V
+    invoke-direct {v10, v1, v3}, Ldc/I3;-><init>(Ldc/o7;LWf/m;)V
 
     .line 76
     .line 77
@@ -242,7 +242,7 @@
     const/4 v12, 0x0
 
     .line 93
-    invoke-static/range {v0 .. v14}, Lbc/U3;->c(Lbc/U3;Lbc/U6;Lbc/M3;Lbc/k4;Lbc/s6;Lbc/g6;Lbc/E6;Lbc/c7;Lbc/g7;Lbc/c5;Lbc/I3;Lbc/i6;Lbc/k6;Lbc/O3;I)Lbc/U3;
+    invoke-static/range {v0 .. v14}, Ldc/U3;->c(Ldc/U3;Ldc/U6;Ldc/M3;Ldc/k4;Ldc/s6;Ldc/g6;Ldc/E6;Ldc/c7;Ldc/g7;Ldc/c5;Ldc/I3;Ldc/i6;Ldc/k6;Ldc/O3;I)Ldc/U3;
 
     .line 94
     .line 95

@@ -16,8 +16,8 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Set;
 import javax.annotation.Nullable;
-import p109h8.e;
-import p286u.AbstractC2594p;
+import p112h8.e;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes.dex */
 public final class HttpUrl {
@@ -72,8 +72,8 @@ public final class HttpUrl {
             arrayList.add("");
         }
 
-        private static String canonicalizeHost(String str, int i10, int i11) {
-            return Util.canonicalizeHost(HttpUrl.percentDecode(str, i10, i11, false));
+        private static String canonicalizeHost(String str, int i7, int i10) {
+            return Util.canonicalizeHost(HttpUrl.percentDecode(str, i7, i10, false));
         }
 
         private boolean isDot(String str) {
@@ -84,13 +84,13 @@ public final class HttpUrl {
             return str.equals("..") || str.equalsIgnoreCase("%2e.") || str.equalsIgnoreCase(".%2e") || str.equalsIgnoreCase("%2e%2e");
         }
 
-        private static int parsePort(String str, int i10, int i11) {
+        private static int parsePort(String str, int i7, int i10) {
             try {
-                int i12 = Integer.parseInt(HttpUrl.canonicalize(str, i10, i11, "", false, false, false, true, null));
-                if (i12 <= 0 || i12 > 65535) {
+                int i11 = Integer.parseInt(HttpUrl.canonicalize(str, i7, i10, "", false, false, false, true, null));
+                if (i11 <= 0 || i11 > 65535) {
                     return -1;
                 }
-                return i12;
+                return i11;
             } catch (NumberFormatException unused) {
             }
         }
@@ -105,27 +105,27 @@ public final class HttpUrl {
             }
         }
 
-        private static int portColonOffset(String str, int i10, int i11) {
-            while (i10 < i11) {
-                char cCharAt = str.charAt(i10);
+        private static int portColonOffset(String str, int i7, int i10) {
+            while (i7 < i10) {
+                char cCharAt = str.charAt(i7);
                 if (cCharAt == ':') {
-                    return i10;
+                    return i7;
                 }
                 if (cCharAt == '[') {
                     do {
-                        i10++;
-                        if (i10 >= i11) {
+                        i7++;
+                        if (i7 >= i10) {
                             break;
                         }
-                    } while (str.charAt(i10) != ']');
+                    } while (str.charAt(i7) != ']');
                 }
-                i10++;
+                i7++;
             }
-            return i11;
+            return i10;
         }
 
-        private void push(String str, int i10, int i11, boolean z, boolean z2) {
-            String strCanonicalize = HttpUrl.canonicalize(str, i10, i11, HttpUrl.PATH_SEGMENT_ENCODE_SET, z2, false, false, true, null);
+        private void push(String str, int i7, int i10, boolean z, boolean z2) {
+            String strCanonicalize = HttpUrl.canonicalize(str, i7, i10, HttpUrl.PATH_SEGMENT_ENCODE_SET, z2, false, false, true, null);
             if (isDot(strCanonicalize)) {
                 return;
             }
@@ -157,51 +157,51 @@ public final class HttpUrl {
             }
         }
 
-        private void resolvePath(String str, int i10, int i11) {
-            if (i10 == i11) {
+        private void resolvePath(String str, int i7, int i10) {
+            if (i7 == i10) {
                 return;
             }
-            char cCharAt = str.charAt(i10);
+            char cCharAt = str.charAt(i7);
             if (cCharAt == '/' || cCharAt == '\\') {
                 this.encodedPathSegments.clear();
                 this.encodedPathSegments.add("");
-                i10++;
+                i7++;
             } else {
                 List<String> list = this.encodedPathSegments;
                 list.set(list.size() - 1, "");
             }
-            int i12 = i10;
-            while (i12 < i11) {
-                int iDelimiterOffset = Util.delimiterOffset(str, i12, i11, "/\\");
-                boolean z = iDelimiterOffset < i11;
+            int i11 = i7;
+            while (i11 < i10) {
+                int iDelimiterOffset = Util.delimiterOffset(str, i11, i10, "/\\");
+                boolean z = iDelimiterOffset < i10;
                 String str2 = str;
-                push(str2, i12, iDelimiterOffset, z, true);
+                push(str2, i11, iDelimiterOffset, z, true);
                 if (z) {
                     iDelimiterOffset++;
                 }
-                i12 = iDelimiterOffset;
+                i11 = iDelimiterOffset;
                 str = str2;
             }
         }
 
-        private static int schemeDelimiterOffset(String str, int i10, int i11) {
-            if (i11 - i10 < 2) {
+        private static int schemeDelimiterOffset(String str, int i7, int i10) {
+            if (i10 - i7 < 2) {
                 return -1;
             }
-            char cCharAt = str.charAt(i10);
+            char cCharAt = str.charAt(i7);
             if ((cCharAt >= 'a' && cCharAt <= 'z') || (cCharAt >= 'A' && cCharAt <= 'Z')) {
                 while (true) {
-                    i10++;
-                    if (i10 >= i11) {
+                    i7++;
+                    if (i7 >= i10) {
                         break;
                     }
-                    char cCharAt2 = str.charAt(i10);
+                    char cCharAt2 = str.charAt(i7);
                     if (cCharAt2 < 'a' || cCharAt2 > 'z') {
                         if (cCharAt2 < 'A' || cCharAt2 > 'Z') {
                             if (cCharAt2 < '0' || cCharAt2 > '9') {
                                 if (cCharAt2 != '+' && cCharAt2 != '-' && cCharAt2 != '.') {
                                     if (cCharAt2 == ':') {
-                                        return i10;
+                                        return i7;
                                     }
                                 }
                             }
@@ -212,17 +212,17 @@ public final class HttpUrl {
             return -1;
         }
 
-        private static int slashCount(String str, int i10, int i11) {
-            int i12 = 0;
-            while (i10 < i11) {
-                char cCharAt = str.charAt(i10);
+        private static int slashCount(String str, int i7, int i10) {
+            int i11 = 0;
+            while (i7 < i10) {
+                char cCharAt = str.charAt(i7);
                 if (cCharAt != '\\' && cCharAt != '/') {
                     break;
                 }
-                i12++;
-                i10++;
+                i11++;
+                i7++;
             }
-            return i12;
+            return i11;
         }
 
         public Builder addEncodedPathSegment(String str) {
@@ -290,8 +290,8 @@ public final class HttpUrl {
         }
 
         public int effectivePort() {
-            int i10 = this.port;
-            return i10 != -1 ? i10 : HttpUrl.defaultPort(this.scheme);
+            int i7 = this.port;
+            return i7 != -1 ? i7 : HttpUrl.defaultPort(this.scheme);
         }
 
         public Builder encodedFragment(@Nullable String str) {
@@ -351,7 +351,7 @@ public final class HttpUrl {
         public Builder parse(@Nullable HttpUrl httpUrl, String str) {
             int iDelimiterOffset;
             String str2;
-            int i10;
+            int i7;
             String str3;
             String str4 = str;
             int iSkipLeadingAsciiWhitespace = Util.skipLeadingAsciiWhitespace(str4, 0, str4.length());
@@ -379,11 +379,11 @@ public final class HttpUrl {
             int iSlashCount = slashCount(str4, iSkipLeadingAsciiWhitespace, iSkipTrailingAsciiWhitespace);
             char c10 = '#';
             if (iSlashCount >= 2 || httpUrl == null || !httpUrl.scheme.equals(this.scheme)) {
-                int i11 = iSkipLeadingAsciiWhitespace + iSlashCount;
+                int i10 = iSkipLeadingAsciiWhitespace + iSlashCount;
                 boolean z = false;
                 boolean z2 = false;
                 while (true) {
-                    iDelimiterOffset = Util.delimiterOffset(str4, i11, iSkipTrailingAsciiWhitespace, "@/\\?#");
+                    iDelimiterOffset = Util.delimiterOffset(str4, i10, iSkipTrailingAsciiWhitespace, "@/\\?#");
                     byte bCharAt = iDelimiterOffset != iSkipTrailingAsciiWhitespace ? str4.charAt(iDelimiterOffset) : (byte) -1;
                     if (bCharAt == -1 || bCharAt == c10 || bCharAt == 47 || bCharAt == 92 || bCharAt == 63) {
                         break;
@@ -392,52 +392,52 @@ public final class HttpUrl {
                         str3 = str4;
                     } else {
                         if (z) {
-                            i10 = iDelimiterOffset;
+                            i7 = iDelimiterOffset;
                             StringBuilder sb2 = new StringBuilder();
                             sb2.append(this.encodedPassword);
                             sb2.append("%40");
                             str3 = str;
-                            sb2.append(HttpUrl.canonicalize(str3, i11, i10, " \"':;<=>@[]^`{}|/\\?#", true, false, false, true, null));
+                            sb2.append(HttpUrl.canonicalize(str3, i10, i7, " \"':;<=>@[]^`{}|/\\?#", true, false, false, true, null));
                             this.encodedPassword = sb2.toString();
                         } else {
-                            int iDelimiterOffset2 = Util.delimiterOffset(str4, i11, iDelimiterOffset, ':');
-                            String strCanonicalize = HttpUrl.canonicalize(str, i11, iDelimiterOffset2, " \"':;<=>@[]^`{}|/\\?#", true, false, false, true, null);
+                            int iDelimiterOffset2 = Util.delimiterOffset(str4, i10, iDelimiterOffset, ':');
+                            String strCanonicalize = HttpUrl.canonicalize(str, i10, iDelimiterOffset2, " \"':;<=>@[]^`{}|/\\?#", true, false, false, true, null);
                             if (z2) {
-                                strCanonicalize = AbstractC2594p.g(new StringBuilder(), this.encodedUsername, "%40", strCanonicalize);
+                                strCanonicalize = AbstractC2552p.g(new StringBuilder(), this.encodedUsername, "%40", strCanonicalize);
                             }
                             this.encodedUsername = strCanonicalize;
                             if (iDelimiterOffset2 != iDelimiterOffset) {
-                                i10 = iDelimiterOffset;
-                                this.encodedPassword = HttpUrl.canonicalize(str, iDelimiterOffset2 + 1, i10, " \"':;<=>@[]^`{}|/\\?#", true, false, false, true, null);
+                                i7 = iDelimiterOffset;
+                                this.encodedPassword = HttpUrl.canonicalize(str, iDelimiterOffset2 + 1, i7, " \"':;<=>@[]^`{}|/\\?#", true, false, false, true, null);
                                 z = true;
                             } else {
-                                i10 = iDelimiterOffset;
+                                i7 = iDelimiterOffset;
                             }
                             str3 = str;
                             z2 = true;
                         }
-                        i11 = i10 + 1;
+                        i10 = i7 + 1;
                     }
                     str4 = str3;
                     c10 = '#';
                 }
                 str2 = str4;
-                int i12 = i11;
-                int iPortColonOffset = portColonOffset(str2, i12, iDelimiterOffset);
-                int i13 = iPortColonOffset + 1;
-                if (i13 < iDelimiterOffset) {
-                    this.host = canonicalizeHost(str2, i12, iPortColonOffset);
-                    int port = parsePort(str2, i13, iDelimiterOffset);
+                int i11 = i10;
+                int iPortColonOffset = portColonOffset(str2, i11, iDelimiterOffset);
+                int i12 = iPortColonOffset + 1;
+                if (i12 < iDelimiterOffset) {
+                    this.host = canonicalizeHost(str2, i11, iPortColonOffset);
+                    int port = parsePort(str2, i12, iDelimiterOffset);
                     this.port = port;
                     if (port == -1) {
-                        throw new IllegalArgumentException("Invalid URL port: \"" + str2.substring(i13, iDelimiterOffset) + '\"');
+                        throw new IllegalArgumentException("Invalid URL port: \"" + str2.substring(i12, iDelimiterOffset) + '\"');
                     }
                 } else {
-                    this.host = canonicalizeHost(str2, i12, iPortColonOffset);
+                    this.host = canonicalizeHost(str2, i11, iPortColonOffset);
                     this.port = HttpUrl.defaultPort(this.scheme);
                 }
                 if (this.host == null) {
-                    throw new IllegalArgumentException("Invalid URL host: \"" + str2.substring(i12, iPortColonOffset) + '\"');
+                    throw new IllegalArgumentException("Invalid URL host: \"" + str2.substring(i11, iPortColonOffset) + '\"');
                 }
                 iSkipLeadingAsciiWhitespace = iDelimiterOffset;
             } else {
@@ -473,11 +473,11 @@ public final class HttpUrl {
             return this;
         }
 
-        public Builder port(int i10) {
-            if (i10 <= 0 || i10 > 65535) {
-                throw new IllegalArgumentException(e.i(i10, "unexpected port: "));
+        public Builder port(int i7) {
+            if (i7 <= 0 || i7 > 65535) {
+                throw new IllegalArgumentException(e.i(i7, "unexpected port: "));
             }
-            this.port = i10;
+            this.port = i7;
             return this;
         }
 
@@ -488,16 +488,16 @@ public final class HttpUrl {
 
         public Builder reencodeForUri() {
             int size = this.encodedPathSegments.size();
-            for (int i10 = 0; i10 < size; i10++) {
-                this.encodedPathSegments.set(i10, HttpUrl.canonicalize(this.encodedPathSegments.get(i10), HttpUrl.PATH_SEGMENT_ENCODE_SET_URI, true, true, false, true));
+            for (int i7 = 0; i7 < size; i7++) {
+                this.encodedPathSegments.set(i7, HttpUrl.canonicalize(this.encodedPathSegments.get(i7), HttpUrl.PATH_SEGMENT_ENCODE_SET_URI, true, true, false, true));
             }
             List<String> list = this.encodedQueryNamesAndValues;
             if (list != null) {
                 int size2 = list.size();
-                for (int i11 = 0; i11 < size2; i11++) {
-                    String str = this.encodedQueryNamesAndValues.get(i11);
+                for (int i10 = 0; i10 < size2; i10++) {
+                    String str = this.encodedQueryNamesAndValues.get(i10);
                     if (str != null) {
-                        this.encodedQueryNamesAndValues.set(i11, HttpUrl.canonicalize(str, HttpUrl.QUERY_COMPONENT_ENCODE_SET_URI, true, true, true, true));
+                        this.encodedQueryNamesAndValues.set(i10, HttpUrl.canonicalize(str, HttpUrl.QUERY_COMPONENT_ENCODE_SET_URI, true, true, true, true));
                     }
                 }
             }
@@ -530,8 +530,8 @@ public final class HttpUrl {
             return this;
         }
 
-        public Builder removePathSegment(int i10) {
-            this.encodedPathSegments.remove(i10);
+        public Builder removePathSegment(int i7) {
+            this.encodedPathSegments.remove(i7);
             if (this.encodedPathSegments.isEmpty()) {
                 this.encodedPathSegments.add("");
             }
@@ -553,12 +553,12 @@ public final class HttpUrl {
             return this;
         }
 
-        public Builder setEncodedPathSegment(int i10, String str) {
+        public Builder setEncodedPathSegment(int i7, String str) {
             if (str == null) {
                 throw new NullPointerException("encodedPathSegment == null");
             }
             String strCanonicalize = HttpUrl.canonicalize(str, 0, str.length(), HttpUrl.PATH_SEGMENT_ENCODE_SET, true, false, false, true, null);
-            this.encodedPathSegments.set(i10, strCanonicalize);
+            this.encodedPathSegments.set(i7, strCanonicalize);
             if (isDot(strCanonicalize) || isDotDot(strCanonicalize)) {
                 throw new IllegalArgumentException("unexpected path segment: ".concat(str));
             }
@@ -571,7 +571,7 @@ public final class HttpUrl {
             return this;
         }
 
-        public Builder setPathSegment(int i10, String str) {
+        public Builder setPathSegment(int i7, String str) {
             if (str == null) {
                 throw new NullPointerException("pathSegment == null");
             }
@@ -579,7 +579,7 @@ public final class HttpUrl {
             if (isDot(strCanonicalize) || isDotDot(strCanonicalize)) {
                 throw new IllegalArgumentException("unexpected path segment: ".concat(str));
             }
-            this.encodedPathSegments.set(i10, strCanonicalize);
+            this.encodedPathSegments.set(i7, strCanonicalize);
             return this;
         }
 
@@ -647,12 +647,12 @@ public final class HttpUrl {
         }
 
         private Builder addPathSegments(String str, boolean z) {
-            int i10 = 0;
+            int i7 = 0;
             while (true) {
-                int iDelimiterOffset = Util.delimiterOffset(str, i10, str.length(), "/\\");
-                push(str, i10, iDelimiterOffset, iDelimiterOffset < str.length(), z);
-                i10 = iDelimiterOffset + 1;
-                if (i10 > str.length()) {
+                int iDelimiterOffset = Util.delimiterOffset(str, i7, str.length(), "/\\");
+                push(str, i7, iDelimiterOffset, iDelimiterOffset < str.length(), z);
+                i7 = iDelimiterOffset + 1;
+                if (i7 > str.length()) {
                     return this;
                 }
                 str = str;
@@ -675,19 +675,19 @@ public final class HttpUrl {
         this.url = builder.toString();
     }
 
-    public static String canonicalize(String str, int i10, int i11, String str2, boolean z, boolean z2, boolean z10, boolean z11, Charset charset) {
-        int iCharCount = i10;
-        while (iCharCount < i11) {
+    public static String canonicalize(String str, int i7, int i10, String str2, boolean z, boolean z2, boolean z10, boolean z11, Charset charset) {
+        int iCharCount = i7;
+        while (iCharCount < i10) {
             int iCodePointAt = str.codePointAt(iCharCount);
-            if (iCodePointAt < 32 || iCodePointAt == 127 || ((iCodePointAt >= 128 && z11) || str2.indexOf(iCodePointAt) != -1 || ((iCodePointAt == 37 && (!z || (z2 && !percentEncoded(str, iCharCount, i11)))) || (iCodePointAt == 43 && z10)))) {
+            if (iCodePointAt < 32 || iCodePointAt == 127 || ((iCodePointAt >= 128 && z11) || str2.indexOf(iCodePointAt) != -1 || ((iCodePointAt == 37 && (!z || (z2 && !percentEncoded(str, iCharCount, i10)))) || (iCodePointAt == 43 && z10)))) {
                 Buffer buffer = new Buffer();
-                buffer.writeUtf8(str, i10, iCharCount);
-                canonicalize(buffer, str, iCharCount, i11, str2, z, z2, z10, z11, charset);
+                buffer.writeUtf8(str, i7, iCharCount);
+                canonicalize(buffer, str, iCharCount, i10, str2, z, z2, z10, z11, charset);
                 return buffer.readUtf8();
             }
             iCharCount += Character.charCount(iCodePointAt);
         }
-        return str.substring(i10, i11);
+        return str.substring(i7, i10);
     }
 
     public static int defaultPort(String str) {
@@ -703,10 +703,10 @@ public final class HttpUrl {
 
     public static void namesAndValuesToQueryString(StringBuilder sb2, List<String> list) {
         int size = list.size();
-        for (int i10 = 0; i10 < size; i10 += 2) {
-            String str = list.get(i10);
-            String str2 = list.get(i10 + 1);
-            if (i10 > 0) {
+        for (int i7 = 0; i7 < size; i7 += 2) {
+            String str = list.get(i7);
+            String str2 = list.get(i7 + 1);
+            if (i7 > 0) {
                 sb2.append('&');
             }
             sb2.append(str);
@@ -728,49 +728,49 @@ public final class HttpUrl {
 
     public static void pathSegmentsToString(StringBuilder sb2, List<String> list) {
         int size = list.size();
-        for (int i10 = 0; i10 < size; i10++) {
+        for (int i7 = 0; i7 < size; i7++) {
             sb2.append('/');
-            sb2.append(list.get(i10));
+            sb2.append(list.get(i7));
         }
     }
 
-    public static String percentDecode(String str, int i10, int i11, boolean z) {
-        for (int i12 = i10; i12 < i11; i12++) {
-            char cCharAt = str.charAt(i12);
+    public static String percentDecode(String str, int i7, int i10, boolean z) {
+        for (int i11 = i7; i11 < i10; i11++) {
+            char cCharAt = str.charAt(i11);
             if (cCharAt == '%' || (cCharAt == '+' && z)) {
                 Buffer buffer = new Buffer();
-                buffer.writeUtf8(str, i10, i12);
-                percentDecode(buffer, str, i12, i11, z);
+                buffer.writeUtf8(str, i7, i11);
+                percentDecode(buffer, str, i11, i10, z);
                 return buffer.readUtf8();
             }
         }
-        return str.substring(i10, i11);
+        return str.substring(i7, i10);
     }
 
-    public static boolean percentEncoded(String str, int i10, int i11) {
-        int i12 = i10 + 2;
-        return i12 < i11 && str.charAt(i10) == '%' && Util.decodeHexDigit(str.charAt(i10 + 1)) != -1 && Util.decodeHexDigit(str.charAt(i12)) != -1;
+    public static boolean percentEncoded(String str, int i7, int i10) {
+        int i11 = i7 + 2;
+        return i11 < i10 && str.charAt(i7) == '%' && Util.decodeHexDigit(str.charAt(i7 + 1)) != -1 && Util.decodeHexDigit(str.charAt(i11)) != -1;
     }
 
     public static List<String> queryStringToNamesAndValues(String str) {
         String strSubstring;
         ArrayList arrayList = new ArrayList();
-        int i10 = 0;
-        while (i10 <= str.length()) {
-            int iIndexOf = str.indexOf(38, i10);
+        int i7 = 0;
+        while (i7 <= str.length()) {
+            int iIndexOf = str.indexOf(38, i7);
             if (iIndexOf == -1) {
                 iIndexOf = str.length();
             }
-            int iIndexOf2 = str.indexOf(61, i10);
+            int iIndexOf2 = str.indexOf(61, i7);
             if (iIndexOf2 == -1 || iIndexOf2 > iIndexOf) {
-                arrayList.add(str.substring(i10, iIndexOf));
+                arrayList.add(str.substring(i7, iIndexOf));
                 strSubstring = null;
             } else {
-                arrayList.add(str.substring(i10, iIndexOf2));
+                arrayList.add(str.substring(i7, iIndexOf2));
                 strSubstring = str.substring(iIndexOf2 + 1, iIndexOf);
             }
             arrayList.add(strSubstring);
-            i10 = iIndexOf + 1;
+            i7 = iIndexOf + 1;
         }
         return arrayList;
     }
@@ -802,9 +802,9 @@ public final class HttpUrl {
         int iDelimiterOffset = Util.delimiterOffset(str, iIndexOf, str.length(), "?#");
         ArrayList arrayList = new ArrayList();
         while (iIndexOf < iDelimiterOffset) {
-            int i10 = iIndexOf + 1;
-            int iDelimiterOffset2 = Util.delimiterOffset(this.url, i10, iDelimiterOffset, '/');
-            arrayList.add(this.url.substring(i10, iDelimiterOffset2));
+            int i7 = iIndexOf + 1;
+            int iDelimiterOffset2 = Util.delimiterOffset(this.url, i7, iDelimiterOffset, '/');
+            arrayList.add(this.url.substring(i7, iDelimiterOffset2));
             iIndexOf = iDelimiterOffset2;
         }
         return arrayList;
@@ -897,18 +897,18 @@ public final class HttpUrl {
             return null;
         }
         int size = list.size();
-        for (int i10 = 0; i10 < size; i10 += 2) {
-            if (str.equals(this.queryNamesAndValues.get(i10))) {
-                return this.queryNamesAndValues.get(i10 + 1);
+        for (int i7 = 0; i7 < size; i7 += 2) {
+            if (str.equals(this.queryNamesAndValues.get(i7))) {
+                return this.queryNamesAndValues.get(i7 + 1);
             }
         }
         return null;
     }
 
-    public String queryParameterName(int i10) {
+    public String queryParameterName(int i7) {
         List<String> list = this.queryNamesAndValues;
         if (list != null) {
-            return list.get(i10 * 2);
+            return list.get(i7 * 2);
         }
         throw new IndexOutOfBoundsException();
     }
@@ -919,16 +919,16 @@ public final class HttpUrl {
         }
         LinkedHashSet linkedHashSet = new LinkedHashSet();
         int size = this.queryNamesAndValues.size();
-        for (int i10 = 0; i10 < size; i10 += 2) {
-            linkedHashSet.add(this.queryNamesAndValues.get(i10));
+        for (int i7 = 0; i7 < size; i7 += 2) {
+            linkedHashSet.add(this.queryNamesAndValues.get(i7));
         }
         return Collections.unmodifiableSet(linkedHashSet);
     }
 
-    public String queryParameterValue(int i10) {
+    public String queryParameterValue(int i7) {
         List<String> list = this.queryNamesAndValues;
         if (list != null) {
-            return list.get((i10 * 2) + 1);
+            return list.get((i7 * 2) + 1);
         }
         throw new IndexOutOfBoundsException();
     }
@@ -939,9 +939,9 @@ public final class HttpUrl {
         }
         ArrayList arrayList = new ArrayList();
         int size = this.queryNamesAndValues.size();
-        for (int i10 = 0; i10 < size; i10 += 2) {
-            if (str.equals(this.queryNamesAndValues.get(i10))) {
-                arrayList.add(this.queryNamesAndValues.get(i10 + 1));
+        for (int i7 = 0; i7 < size; i7 += 2) {
+            if (str.equals(this.queryNamesAndValues.get(i7))) {
+                arrayList.add(this.queryNamesAndValues.get(i7 + 1));
             }
         }
         return Collections.unmodifiableList(arrayList);
@@ -1043,28 +1043,28 @@ public final class HttpUrl {
     private List<String> percentDecode(List<String> list, boolean z) {
         int size = list.size();
         ArrayList arrayList = new ArrayList(size);
-        for (int i10 = 0; i10 < size; i10++) {
-            String str = list.get(i10);
+        for (int i7 = 0; i7 < size; i7++) {
+            String str = list.get(i7);
             arrayList.add(str != null ? percentDecode(str, z) : null);
         }
         return Collections.unmodifiableList(arrayList);
     }
 
-    public static void canonicalize(Buffer buffer, String str, int i10, int i11, String str2, boolean z, boolean z2, boolean z10, boolean z11, Charset charset) {
+    public static void canonicalize(Buffer buffer, String str, int i7, int i10, String str2, boolean z, boolean z2, boolean z10, boolean z11, Charset charset) {
         Buffer buffer2 = null;
-        while (i10 < i11) {
-            int iCodePointAt = str.codePointAt(i10);
+        while (i7 < i10) {
+            int iCodePointAt = str.codePointAt(i7);
             if (!z || (iCodePointAt != 9 && iCodePointAt != 10 && iCodePointAt != 12 && iCodePointAt != 13)) {
                 if (iCodePointAt == 43 && z10) {
                     buffer.writeUtf8(z ? "+" : "%2B");
-                } else if (iCodePointAt < 32 || iCodePointAt == 127 || ((iCodePointAt >= 128 && z11) || str2.indexOf(iCodePointAt) != -1 || (iCodePointAt == 37 && (!z || (z2 && !percentEncoded(str, i10, i11)))))) {
+                } else if (iCodePointAt < 32 || iCodePointAt == 127 || ((iCodePointAt >= 128 && z11) || str2.indexOf(iCodePointAt) != -1 || (iCodePointAt == 37 && (!z || (z2 && !percentEncoded(str, i7, i10)))))) {
                     if (buffer2 == null) {
                         buffer2 = new Buffer();
                     }
                     if (charset == null || charset.equals(Util.UTF_8)) {
                         buffer2.writeUtf8CodePoint(iCodePointAt);
                     } else {
-                        buffer2.writeString(str, i10, Character.charCount(iCodePointAt) + i10, charset);
+                        buffer2.writeString(str, i7, Character.charCount(iCodePointAt) + i7, charset);
                     }
                     while (!buffer2.exhausted()) {
                         byte b4 = buffer2.readByte();
@@ -1077,30 +1077,30 @@ public final class HttpUrl {
                     buffer.writeUtf8CodePoint(iCodePointAt);
                 }
             }
-            i10 += Character.charCount(iCodePointAt);
+            i7 += Character.charCount(iCodePointAt);
         }
     }
 
     /* JADX WARN: Code duplicated, block: B:15:0x0039  */
-    public static void percentDecode(Buffer buffer, String str, int i10, int i11, boolean z) {
-        int i12;
-        while (i10 < i11) {
-            int iCodePointAt = str.codePointAt(i10);
-            if (iCodePointAt == 37 && (i12 = i10 + 2) < i11) {
-                int iDecodeHexDigit = Util.decodeHexDigit(str.charAt(i10 + 1));
-                int iDecodeHexDigit2 = Util.decodeHexDigit(str.charAt(i12));
+    public static void percentDecode(Buffer buffer, String str, int i7, int i10, boolean z) {
+        int i11;
+        while (i7 < i10) {
+            int iCodePointAt = str.codePointAt(i7);
+            if (iCodePointAt == 37 && (i11 = i7 + 2) < i10) {
+                int iDecodeHexDigit = Util.decodeHexDigit(str.charAt(i7 + 1));
+                int iDecodeHexDigit2 = Util.decodeHexDigit(str.charAt(i11));
                 if (iDecodeHexDigit == -1 || iDecodeHexDigit2 == -1) {
                     buffer.writeUtf8CodePoint(iCodePointAt);
                 } else {
                     buffer.writeByte((iDecodeHexDigit << 4) + iDecodeHexDigit2);
-                    i10 = i12;
+                    i7 = i11;
                 }
             } else if (iCodePointAt == 43 && z) {
                 buffer.writeByte(32);
             } else {
                 buffer.writeUtf8CodePoint(iCodePointAt);
             }
-            i10 += Character.charCount(iCodePointAt);
+            i7 += Character.charCount(iCodePointAt);
         }
     }
 }

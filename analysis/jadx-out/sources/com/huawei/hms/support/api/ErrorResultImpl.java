@@ -12,40 +12,40 @@ import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.Type;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class ErrorResultImpl<R extends Result> extends PendingResult<R> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private R f26307a = null;
+    private R f25539a = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private int f26308b;
+    private int f25540b;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ ResultCallback f26309a;
+        final /* synthetic */ ResultCallback f25541a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final /* synthetic */ ErrorResultImpl f26310b;
+        final /* synthetic */ ErrorResultImpl f25542b;
 
         public a(ResultCallback resultCallback, ErrorResultImpl errorResultImpl) {
-            this.f26309a = resultCallback;
-            this.f26310b = errorResultImpl;
+            this.f25541a = resultCallback;
+            this.f25542b = errorResultImpl;
         }
 
         @Override // java.lang.Runnable
         public void run() {
-            ResultCallback resultCallback = this.f26309a;
+            ResultCallback resultCallback = this.f25541a;
             ErrorResultImpl errorResultImpl = ErrorResultImpl.this;
-            resultCallback.onResult(errorResultImpl.a(errorResultImpl.f26308b, this.f26310b));
+            resultCallback.onResult(errorResultImpl.a(errorResultImpl.f25540b, this.f25542b));
         }
     }
 
-    public ErrorResultImpl(int i10) {
-        this.f26308b = i10;
+    public ErrorResultImpl(int i7) {
+        this.f25540b = i7;
     }
 
     @Override // com.huawei.hms.support.api.client.PendingResult
@@ -74,27 +74,27 @@ public abstract class ErrorResultImpl<R extends Result> extends PendingResult<R>
     @Override // com.huawei.hms.support.api.client.PendingResult
     public R await(long j, TimeUnit timeUnit) {
         if (Looper.myLooper() != Looper.getMainLooper()) {
-            return (R) a(this.f26308b, this);
+            return (R) a(this.f25540b, this);
         }
         throw new IllegalStateException("await must not be called on the UI thread");
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public R a(int i10, ErrorResultImpl errorResultImpl) {
+    public R a(int i7, ErrorResultImpl errorResultImpl) {
         Type genericSuperclass = errorResultImpl.getClass().getGenericSuperclass();
         if (genericSuperclass == null) {
             return null;
         }
         try {
             R r4 = (R) GenericTypeReflector.getType(((ParameterizedType) genericSuperclass).getActualTypeArguments()[0]).newInstance();
-            this.f26307a = r4;
-            r4.setStatus(new Status(i10));
+            this.f25539a = r4;
+            r4.setStatus(new Status(i7));
         } catch (IllegalAccessException unused) {
             HMSLog.e("ErrorResultImpl", "IllegalAccessException");
         } catch (InstantiationException unused2) {
             HMSLog.e("ErrorResultImpl", "InstantiationException");
         }
-        return this.f26307a;
+        return this.f25539a;
     }
 
     @Override // com.huawei.hms.support.api.client.PendingResult

@@ -1,6 +1,6 @@
 .class public interface abstract LD/D0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LH/m;
@@ -89,7 +89,7 @@
 
     .line 27
     .line 28
-    const-class v2, Lu/y;
+    const-class v2, Lu/x;
 
     .line 29
     .line 30
@@ -263,7 +263,7 @@
 
 
 # virtual methods
-.method public r()LD/F0;
+.method public s()LD/F0;
     .locals 1
 
     .line 1
@@ -286,7 +286,7 @@
     return-object v0
 .end method
 
-.method public z()I
+.method public x()I
     .locals 2
 
     .line 1

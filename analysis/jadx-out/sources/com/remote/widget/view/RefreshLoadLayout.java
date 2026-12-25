@@ -1,8 +1,8 @@
 package com.remote.widget.view;
 
 import H.b;
-import Oe.k;
-import Td.c;
+import Qe.k;
+import Vd.c;
 import android.animation.Animator;
 import android.animation.ValueAnimator;
 import android.content.Context;
@@ -13,142 +13,142 @@ import android.view.ViewGroup;
 import android.widget.LinearLayout;
 import com.huawei.hms.push.constant.RemoteMessageConst;
 import java.util.WeakHashMap;
-import p004a3.E;
-import p059de.p;
-import p059de.q;
-import p286u.AbstractC2594p;
-import p306v2.C2668o;
-import p306v2.H;
-import p306v2.InterfaceC2667n;
-import p306v2.InterfaceC2670q;
-import p306v2.Q;
+import p004a3.D;
+import p089fe.p;
+import p089fe.q;
+import p287u.AbstractC2552p;
+import p305v2.C2640n;
+import p305v2.F;
+import p305v2.InterfaceC2639m;
+import p305v2.InterfaceC2642p;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class RefreshLoadLayout extends LinearLayout implements InterfaceC2670q, InterfaceC2667n, ValueAnimator.AnimatorUpdateListener, Animator.AnimatorListener {
+public final class RefreshLoadLayout extends LinearLayout implements InterfaceC2642p, InterfaceC2639m, ValueAnimator.AnimatorUpdateListener, Animator.AnimatorListener {
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public static final /* synthetic */ int f30232r = 0;
+    public static final /* synthetic */ int f29450r = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f30233a;
+    public final String f29451a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public View f30234b;
+    public View f29452b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public View f30235c;
+    public View f29453c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f30236d;
+    public int f29454d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f30237e;
+    public int f29455e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final int f30238f;
+    public final int f29456f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public View f30239g;
+    public View f29457g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public int f30240h;
+    public int f29458h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public int f30241i;
+    public int f29459i;
     public boolean j;
     public boolean k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public q f30242l;
+    public q f29460l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public p f30243m;
+    public p f29461m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final ValueAnimator f30244n;
+    public final ValueAnimator f29462n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final E f30245o;
+    public final D f29463o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public final C2668o f30246p;
+    public final C2640n f29464p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public boolean f30247q;
+    public boolean f29465q;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public RefreshLoadLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
         k.e(context, "context");
-        this.f30233a = "RefreshLoadLayout";
+        this.f29451a = "RefreshLoadLayout";
         ValueAnimator duration = ValueAnimator.ofFloat(1.0f, 0.0f).setDuration(300L);
         k.d(duration, "setDuration(...)");
-        this.f30244n = duration;
-        this.f30245o = new E();
-        this.f30246p = new C2668o(this);
+        this.f29462n = duration;
+        this.f29463o = new D();
+        this.f29464p = new C2640n(this);
         setOrientation(1);
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, c.f13154f, 0, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, c.f14185f, 0, 0);
         k.d(typedArrayObtainStyledAttributes, "obtainStyledAttributes(...)");
         int indexCount = typedArrayObtainStyledAttributes.getIndexCount();
-        for (int i10 = 0; i10 < indexCount; i10++) {
-            int index = typedArrayObtainStyledAttributes.getIndex(i10);
+        for (int i7 = 0; i7 < indexCount; i7++) {
+            int index = typedArrayObtainStyledAttributes.getIndex(i7);
             if (index == 1) {
-                this.f30238f = typedArrayObtainStyledAttributes.getResourceId(index, 0);
+                this.f29456f = typedArrayObtainStyledAttributes.getResourceId(index, 0);
             } else if (index == 0) {
-                this.f30247q = typedArrayObtainStyledAttributes.getBoolean(index, false);
+                this.f29465q = typedArrayObtainStyledAttributes.getBoolean(index, false);
             }
         }
         typedArrayObtainStyledAttributes.recycle();
-        ValueAnimator valueAnimator = this.f30244n;
+        ValueAnimator valueAnimator = this.f29462n;
         valueAnimator.addUpdateListener(this);
         valueAnimator.addListener(this);
-        WeakHashMap weakHashMap = Q.f47586a;
-        H.l(this, true);
-        C2668o c2668o = this.f30246p;
+        WeakHashMap weakHashMap = O.f47660a;
+        F.l(this, true);
+        C2640n c2640n = this.f29464p;
         boolean zIsNestedScrollingEnabled = isNestedScrollingEnabled();
-        if (c2668o.f47661d) {
-            H.p(c2668o.f47660c);
+        if (c2640n.f47736d) {
+            F.p(c2640n.f47735c);
         }
-        c2668o.f47661d = zIsNestedScrollingEnabled;
+        c2640n.f47736d = zIsNestedScrollingEnabled;
     }
 
     /* JADX WARN: Code duplicated, block: B:12:0x0023  */
     /* JADX WARN: Code duplicated, block: B:14:0x0027  */
-    public final int a(int i10) {
+    public final int a(int i7) {
         int scrollY;
         View view;
         if (!i()) {
             return 0;
         }
-        int scrollY2 = getScrollY() + i10;
+        int scrollY2 = getScrollY() + i7;
         if (scrollY2 <= 0) {
-            if (scrollY2 < (-this.f30236d)) {
-                scrollY = getScrollY() + this.f30236d;
+            if (scrollY2 < (-this.f29454d)) {
+                scrollY = getScrollY() + this.f29454d;
             }
-            if (i10 != 0) {
-                view = this.f30234b;
+            if (i7 != 0) {
+                view = this.f29452b;
                 if (view != null) {
                     view.setVisibility(0);
                 }
-                scrollBy(0, i10);
+                scrollBy(0, i7);
             }
-            return i10;
+            return i7;
         }
         scrollY = getScrollY();
-        i10 = -scrollY;
-        if (i10 != 0) {
-            view = this.f30234b;
+        i7 = -scrollY;
+        if (i7 != 0) {
+            view = this.f29452b;
             if (view != null) {
                 view.setVisibility(0);
             }
-            scrollBy(0, i10);
+            scrollBy(0, i7);
         }
-        return i10;
+        return i7;
     }
 
     public final boolean b() {
-        View view = this.f30235c;
+        View view = this.f29453c;
         if (view == null) {
             return false;
         }
@@ -156,94 +156,94 @@ public final class RefreshLoadLayout extends LinearLayout implements InterfaceC2
         return view.getVisibility() != 8;
     }
 
-    @Override // p306v2.InterfaceC2670q
-    public final void c(View view, int i10, int i11, int i12, int i13, int i14, int[] iArr) {
-        this.f30246p.d(null, i10, i11, i12, i13, iArr, i14);
+    @Override // p305v2.InterfaceC2642p
+    public final void c(View view, int i7, int i10, int i11, int i12, int i13, int[] iArr) {
+        this.f29464p.d(null, i7, i10, i11, i12, iArr, i13);
     }
 
     @Override // android.view.View
-    public final boolean canScrollVertically(int i10) {
+    public final boolean canScrollVertically(int i7) {
         View view;
-        return super.canScrollVertically(i10) || ((view = this.f30239g) != null && view.canScrollVertically(i10));
+        return super.canScrollVertically(i7) || ((view = this.f29457g) != null && view.canScrollVertically(i7));
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final void d(View view, int i10, int i11, int i12, int i13, int i14) {
-        this.f30246p.d(null, i10, i11, i12, i13, null, i14);
+    @Override // p305v2.InterfaceC2641o
+    public final void d(View view, int i7, int i10, int i11, int i12, int i13) {
+        this.f29464p.d(null, i7, i10, i11, i12, null, i13);
     }
 
     @Override // android.view.View
     public final boolean dispatchNestedFling(float f10, float f11, boolean z) {
-        return this.f30246p.a(f10, f11, z);
+        return this.f29464p.a(f10, f11, z);
     }
 
     @Override // android.view.View
     public final boolean dispatchNestedPreFling(float f10, float f11) {
-        return this.f30246p.b(f10, f11);
+        return this.f29464p.b(f10, f11);
     }
 
     @Override // android.view.View
-    public final boolean dispatchNestedPreScroll(int i10, int i11, int[] iArr, int[] iArr2) {
-        return this.f30246p.c(iArr, i10, i11, iArr2, 0);
+    public final boolean dispatchNestedPreScroll(int i7, int i10, int[] iArr, int[] iArr2) {
+        return this.f29464p.c(iArr, i7, i10, iArr2, 0);
     }
 
     @Override // android.view.View
-    public final boolean dispatchNestedScroll(int i10, int i11, int i12, int i13, int[] iArr) {
-        return this.f30246p.d(iArr, i10, i11, i12, i13, null, 0);
+    public final boolean dispatchNestedScroll(int i7, int i10, int i11, int i12, int[] iArr) {
+        return this.f29464p.d(iArr, i7, i10, i11, i12, null, 0);
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final boolean e(View view, View view2, int i10, int i11) {
+    @Override // p305v2.InterfaceC2641o
+    public final boolean e(View view, View view2, int i7, int i10) {
         k.e(view, "child");
-        k.e(this.f30233a, RemoteMessageConst.Notification.TAG);
-        k.e("onStartNestedScroll " + i10, "message");
-        this.f30246p.g(i10, i11);
-        return (i10 & 2) != 0;
+        k.e(this.f29451a, RemoteMessageConst.Notification.TAG);
+        k.e("onStartNestedScroll " + i7, "message");
+        this.f29464p.g(i7, i10);
+        return (i7 & 2) != 0;
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final void f(View view, View view2, int i10, int i11) {
+    @Override // p305v2.InterfaceC2641o
+    public final void f(View view, View view2, int i7, int i10) {
         k.e(view, "child");
-        E e5 = this.f30245o;
-        if (i11 == 1) {
-            e5.f17037b = i10;
+        D d9 = this.f29463o;
+        if (i10 == 1) {
+            d9.f17534b = i7;
         } else {
-            e5.f17036a = i10;
+            d9.f17533a = i7;
         }
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final void g(View view, int i10) {
+    @Override // p305v2.InterfaceC2641o
+    public final void g(View view, int i7) {
         boolean z;
         p pVar;
-        this.f30246p.h(i10);
-        E e5 = this.f30245o;
-        if (i10 == 1) {
-            e5.f17037b = 0;
+        this.f29464p.h(i7);
+        D d9 = this.f29463o;
+        if (i7 == 1) {
+            d9.f17534b = 0;
         } else {
-            e5.f17036a = 0;
+            d9.f17533a = 0;
         }
-        int i11 = this.f30241i;
+        int i10 = this.f29459i;
         boolean z2 = this.j;
         boolean z10 = this.k;
-        StringBuilder sbH = AbstractC2594p.h(i11, i10, "onStopNestedScroll, lastDy ", ", type ", ", isRefreshing ");
+        StringBuilder sbH = AbstractC2552p.h(i10, i7, "onStopNestedScroll, lastDy ", ", type ", ", isRefreshing ");
         b.y(sbH, z2, ", isLoading ", z10, ", target ");
         sbH.append(view);
         String string = sbH.toString();
-        k.e(this.f30233a, RemoteMessageConst.Notification.TAG);
+        k.e(this.f29451a, RemoteMessageConst.Notification.TAG);
         k.e(string, "message");
-        View view2 = this.f30239g;
+        View view2 = this.f29457g;
         if (view2 != null) {
             if (!this.j && !this.k) {
                 if (i() && getScrollY() < 0) {
-                    if (!i() || getScrollY() >= 0 || getScrollY() != (-this.f30236d) || (pVar = this.f30243m) == null) {
-                        q qVar = this.f30242l;
+                    if (!i() || getScrollY() >= 0 || getScrollY() != (-this.f29454d) || (pVar = this.f29461m) == null) {
+                        q qVar = this.f29460l;
                         if (qVar != null) {
-                            qVar.w();
+                            qVar.j();
                         }
                         z = false;
                     } else {
-                        pVar.c();
+                        pVar.d();
                         z = true;
                     }
                     this.j = z;
@@ -252,82 +252,82 @@ public final class RefreshLoadLayout extends LinearLayout implements InterfaceC2
                     }
                 }
                 if (b() && getScrollY() > 0) {
-                    if (b() && getScrollY() > 0 && getScrollY() == this.f30237e) {
-                        p pVar2 = this.f30243m;
+                    if (b() && getScrollY() > 0 && getScrollY() == this.f29455e) {
+                        p pVar2 = this.f29461m;
                     }
                     this.k = false;
                     if (b() && getScrollY() > 0) {
-                        this.f30244n.end();
-                        View view3 = this.f30239g;
+                        this.f29462n.end();
+                        View view3 = this.f29457g;
                         if (view3 != null) {
-                            view3.scrollBy(0, this.f30237e);
+                            view3.scrollBy(0, this.f29455e);
                         }
                     }
                 }
             }
             if (!this.j && !this.k) {
-                if (this.f30234b == null && this.f30241i < 0 && !view2.canScrollVertically(-1)) {
-                    q qVar2 = this.f30242l;
+                if (this.f29452b == null && this.f29459i < 0 && !view2.canScrollVertically(-1)) {
+                    q qVar2 = this.f29460l;
                     if (qVar2 != null) {
-                        qVar2.w();
+                        qVar2.j();
                     }
                     this.j = false;
                 }
-                if (this.f30235c == null && this.f30241i > 0 && !view2.canScrollVertically(1)) {
+                if (this.f29453c == null && this.f29459i > 0 && !view2.canScrollVertically(1)) {
                     this.k = false;
                 }
             }
         }
-        this.f30241i = 0;
+        this.f29459i = 0;
     }
 
     public final boolean getAutoLoadMore() {
-        return this.f30247q;
+        return this.f29465q;
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final void h(View view, int i10, int i11, int[] iArr, int i12) {
-        this.f30246p.c(iArr, i10, i11, null, i12);
-        int i13 = i11 - iArr[1];
-        this.f30241i = i13;
-        View view2 = this.f30239g;
+    @Override // p305v2.InterfaceC2641o
+    public final void h(View view, int i7, int i10, int[] iArr, int i11) {
+        this.f29464p.c(iArr, i7, i10, null, i11);
+        int i12 = i10 - iArr[1];
+        this.f29459i = i12;
+        View view2 = this.f29457g;
         if (view2 != null) {
-            if (i13 < 0 && i12 == 0 && !view2.canScrollVertically(-1)) {
+            if (i12 < 0 && i11 == 0 && !view2.canScrollVertically(-1)) {
                 int[] iArr2 = new int[2];
-                this.f30246p.d(null, 0, 0, i10, i13, iArr2, i12);
-                iArr[1] = iArr[1] + iArr2[1] + a(i13 - iArr2[1]);
+                this.f29464p.d(null, 0, 0, i7, i12, iArr2, i11);
+                iArr[1] = iArr[1] + iArr2[1] + a(i12 - iArr2[1]);
             }
-            if (i13 > 0) {
-                if (i12 == 0 || this.f30247q) {
-                    View view3 = this.f30239g;
+            if (i12 > 0) {
+                if (i11 == 0 || this.f29465q) {
+                    View view3 = this.f29457g;
                     k.b(view3);
                     if (view3.canScrollVertically(1)) {
                         return;
                     }
                     int[] iArr3 = new int[2];
-                    this.f30246p.d(null, 0, 0, i10, i13, iArr3, i12);
-                    int scrollY = i13 - iArr3[1];
-                    int i14 = 0;
+                    this.f29464p.d(null, 0, 0, i7, i12, iArr3, i11);
+                    int scrollY = i12 - iArr3[1];
+                    int i13 = 0;
                     if (b()) {
                         int scrollY2 = getScrollY() + scrollY;
                         if (scrollY2 < 0) {
                             scrollY = getScrollY();
                         } else {
-                            int i15 = this.f30237e;
-                            if (scrollY2 > i15) {
-                                scrollY = i15 - getScrollY();
+                            int i14 = this.f29455e;
+                            if (scrollY2 > i14) {
+                                scrollY = i14 - getScrollY();
                             }
                         }
                         if (scrollY != 0) {
-                            View view4 = this.f30235c;
+                            View view4 = this.f29453c;
                             if (view4 != null) {
                                 view4.setVisibility(0);
                             }
                             scrollBy(0, scrollY);
                         }
-                        i14 = scrollY;
+                        i13 = scrollY;
                     }
-                    iArr[1] = iArr[1] + iArr3[1] + i14;
+                    iArr[1] = iArr[1] + iArr3[1] + i13;
                 }
             }
         }
@@ -335,11 +335,11 @@ public final class RefreshLoadLayout extends LinearLayout implements InterfaceC2
 
     @Override // android.view.View
     public final boolean hasNestedScrollingParent() {
-        return this.f30246p.f(0);
+        return this.f29464p.f(0);
     }
 
     public final boolean i() {
-        View view = this.f30234b;
+        View view = this.f29452b;
         if (view == null) {
             return false;
         }
@@ -348,13 +348,13 @@ public final class RefreshLoadLayout extends LinearLayout implements InterfaceC2
     }
 
     public final void j(boolean z) {
-        k.e(this.f30233a, RemoteMessageConst.Notification.TAG);
+        k.e(this.f29451a, RemoteMessageConst.Notification.TAG);
         k.e("onRefreshEnd " + z, "message");
         this.j = false;
         if (!i() || getScrollY() >= 0) {
             return;
         }
-        ValueAnimator valueAnimator = this.f30244n;
+        ValueAnimator valueAnimator = this.f29462n;
         if (z) {
             if (valueAnimator.isStarted()) {
                 return;
@@ -362,9 +362,9 @@ public final class RefreshLoadLayout extends LinearLayout implements InterfaceC2
             valueAnimator.start();
         } else {
             valueAnimator.end();
-            View view = this.f30239g;
+            View view = this.f29457g;
             if (view != null) {
-                view.scrollBy(0, -this.f30236d);
+                view.scrollBy(0, -this.f29454d);
             }
         }
     }
@@ -379,11 +379,11 @@ public final class RefreshLoadLayout extends LinearLayout implements InterfaceC2
         View view;
         View view2;
         k.e(animator, "animation");
-        k.e(this.f30233a, RemoteMessageConst.Notification.TAG);
-        if (i() && (view2 = this.f30234b) != null) {
+        k.e(this.f29451a, RemoteMessageConst.Notification.TAG);
+        if (i() && (view2 = this.f29452b) != null) {
             view2.setVisibility(4);
         }
-        if (!b() || (view = this.f30235c) == null) {
+        if (!b() || (view = this.f29453c) == null) {
             return;
         }
         view.setVisibility(4);
@@ -397,82 +397,82 @@ public final class RefreshLoadLayout extends LinearLayout implements InterfaceC2
     @Override // android.animation.Animator.AnimatorListener
     public final void onAnimationStart(Animator animator) {
         k.e(animator, "animation");
-        if (animator.equals(this.f30244n)) {
-            this.f30240h = getScrollY();
+        if (animator.equals(this.f29462n)) {
+            this.f29458h = getScrollY();
         }
     }
 
     @Override // android.animation.ValueAnimator.AnimatorUpdateListener
     public final void onAnimationUpdate(ValueAnimator valueAnimator) {
         k.e(valueAnimator, "animation");
-        if (valueAnimator.equals(this.f30244n)) {
+        if (valueAnimator.equals(this.f29462n)) {
             Object animatedValue = valueAnimator.getAnimatedValue();
             k.c(animatedValue, "null cannot be cast to non-null type kotlin.Float");
             float fFloatValue = ((Float) animatedValue).floatValue();
             if (fFloatValue == 1.0f) {
                 return;
             }
-            scrollTo(0, (int) (fFloatValue * this.f30240h));
+            scrollTo(0, (int) (fFloatValue * this.f29458h));
         }
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        this.f30244n.cancel();
+        this.f29462n.cancel();
     }
 
     @Override // android.widget.LinearLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
-        super.onLayout(z, i10, i11, i12, i13);
-        int i14 = this.f30238f;
-        if (i14 > 0 && this.f30239g == null) {
-            View viewFindViewById = findViewById(i14);
-            this.f30239g = viewFindViewById;
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
+        super.onLayout(z, i7, i10, i11, i12);
+        int i13 = this.f29456f;
+        if (i13 > 0 && this.f29457g == null) {
+            View viewFindViewById = findViewById(i13);
+            this.f29457g = viewFindViewById;
             k.b(viewFindViewById);
             ViewGroup.LayoutParams layoutParams = viewFindViewById.getLayoutParams();
             k.c(layoutParams, "null cannot be cast to non-null type android.widget.LinearLayout.LayoutParams");
             LinearLayout.LayoutParams layoutParams2 = (LinearLayout.LayoutParams) layoutParams;
             layoutParams2.height = -2;
             layoutParams2.weight = 1.0f;
-            View view = this.f30239g;
+            View view = this.f29457g;
             k.b(view);
             view.setLayoutParams(layoutParams2);
         }
-        int i15 = this.f30236d;
-        String str = this.f30233a;
-        if (i15 == 0 && i()) {
-            View view2 = this.f30234b;
+        int i14 = this.f29454d;
+        String str = this.f29451a;
+        if (i14 == 0 && i()) {
+            View view2 = this.f29452b;
             k.b(view2);
             int height = view2.getHeight();
-            this.f30236d = height;
+            this.f29454d = height;
             k.e(str, RemoteMessageConst.Notification.TAG);
             k.e("onLayout refreshHeight " + height, "message");
-            View view3 = this.f30234b;
+            View view3 = this.f29452b;
             k.b(view3);
             ViewGroup.LayoutParams layoutParams3 = view3.getLayoutParams();
             if (layoutParams3 == null) {
                 throw new NullPointerException("null cannot be cast to non-null type android.widget.LinearLayout.LayoutParams");
             }
             LinearLayout.LayoutParams layoutParams4 = (LinearLayout.LayoutParams) layoutParams3;
-            layoutParams4.topMargin = -this.f30236d;
+            layoutParams4.topMargin = -this.f29454d;
             view3.setLayoutParams(layoutParams4);
         }
-        if (this.f30237e == 0 && b()) {
-            View view4 = this.f30235c;
+        if (this.f29455e == 0 && b()) {
+            View view4 = this.f29453c;
             k.b(view4);
             int height2 = view4.getHeight();
-            this.f30237e = height2;
+            this.f29455e = height2;
             k.e(str, RemoteMessageConst.Notification.TAG);
             k.e("onLayout loadHeight " + height2, "message");
-            View view5 = this.f30235c;
+            View view5 = this.f29453c;
             k.b(view5);
             ViewGroup.LayoutParams layoutParams5 = view5.getLayoutParams();
             if (layoutParams5 == null) {
                 throw new NullPointerException("null cannot be cast to non-null type android.widget.LinearLayout.LayoutParams");
             }
             LinearLayout.LayoutParams layoutParams6 = (LinearLayout.LayoutParams) layoutParams5;
-            layoutParams6.bottomMargin = -this.f30237e;
+            layoutParams6.bottomMargin = -this.f29455e;
             view5.setLayoutParams(layoutParams6);
         }
     }
@@ -480,40 +480,40 @@ public final class RefreshLoadLayout extends LinearLayout implements InterfaceC2
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final boolean onNestedFling(View view, float f10, float f11, boolean z) {
         k.e(view, "target");
-        return this.f30246p.a(f10, f11, z);
+        return this.f29464p.a(f10, f11, z);
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final boolean onNestedPreFling(View view, float f10, float f11) {
         k.e(view, "target");
-        return this.f30246p.b(f10, f11);
+        return this.f29464p.b(f10, f11);
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
-    public final void onNestedPreScroll(View view, int i10, int i11, int[] iArr) {
+    public final void onNestedPreScroll(View view, int i7, int i10, int[] iArr) {
         k.e(view, "target");
         k.e(iArr, "consumed");
-        h(view, i10, i11, iArr, 0);
+        h(view, i7, i10, iArr, 0);
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
-    public final void onNestedScroll(View view, int i10, int i11, int i12, int i13) {
+    public final void onNestedScroll(View view, int i7, int i10, int i11, int i12) {
         k.e(view, "target");
-        d(view, i10, i11, i12, i13, 0);
+        d(view, i7, i10, i11, i12, 0);
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
-    public final void onNestedScrollAccepted(View view, View view2, int i10) {
+    public final void onNestedScrollAccepted(View view, View view2, int i7) {
         k.e(view, "child");
         k.e(view2, "target");
-        f(view, view2, i10, 0);
+        f(view, view2, i7, 0);
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
-    public final boolean onStartNestedScroll(View view, View view2, int i10) {
+    public final boolean onStartNestedScroll(View view, View view2, int i7) {
         k.e(view, "child");
         k.e(view2, "target");
-        return e(view, view2, i10, 0);
+        return e(view, view2, i7, 0);
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
@@ -523,16 +523,16 @@ public final class RefreshLoadLayout extends LinearLayout implements InterfaceC2
     }
 
     public final void setAutoLoadMore(boolean z) {
-        this.f30247q = z;
+        this.f29465q = z;
     }
 
     public final void setLoadView(View view) {
-        View view2 = this.f30235c;
+        View view2 = this.f29453c;
         if (view2 != null) {
             removeView(view2);
         }
-        this.f30235c = view;
-        this.f30237e = 0;
+        this.f29453c = view;
+        this.f29455e = 0;
         if (view != null) {
             addView(view, new LinearLayout.LayoutParams(-1, -2));
             view.setVisibility(4);
@@ -541,21 +541,21 @@ public final class RefreshLoadLayout extends LinearLayout implements InterfaceC2
 
     public final void setRefreshLoadFullyListener(p pVar) {
         k.e(pVar, "listener");
-        this.f30243m = pVar;
+        this.f29461m = pVar;
     }
 
     public final void setRefreshLoadListener(q qVar) {
         k.e(qVar, "listener");
-        this.f30242l = qVar;
+        this.f29460l = qVar;
     }
 
     public final void setRefreshView(View view) {
-        View view2 = this.f30234b;
+        View view2 = this.f29452b;
         if (view2 != null) {
             removeView(view2);
         }
-        this.f30234b = view;
-        this.f30236d = 0;
+        this.f29452b = view;
+        this.f29454d = 0;
         if (view != null) {
             addView(view, 0, new LinearLayout.LayoutParams(-1, -2));
             view.setVisibility(4);
@@ -563,12 +563,12 @@ public final class RefreshLoadLayout extends LinearLayout implements InterfaceC2
     }
 
     @Override // android.view.View
-    public final boolean startNestedScroll(int i10) {
-        return this.f30246p.g(i10, 0);
+    public final boolean startNestedScroll(int i7) {
+        return this.f29464p.g(i7, 0);
     }
 
     @Override // android.view.View
     public final void stopNestedScroll() {
-        this.f30246p.h(0);
+        this.f29464p.h(0);
     }
 }

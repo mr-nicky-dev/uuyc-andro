@@ -1,173 +1,153 @@
-.class public final LQ9/g;
+.class public abstract synthetic LQ9/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements LNe/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final synthetic a:I
-
-.field public final synthetic b:Lc/k;
+# static fields
+.field public static final synthetic a:[I
 
 
 # direct methods
-.method public synthetic constructor <init>(Lc/k;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 6
 
     .line 1
-    iput p2, p0, LQ9/g;->a:I
+    invoke-static {}, LN8/d;->values()[LN8/d;
 
     .line 2
     .line 3
-    iput-object p1, p0, LQ9/g;->b:Lc/k;
-
     .line 4
+    move-result-object v0
+
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    array-length v0, v0
 
     .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 7
-
-    .line 1
-    iget v0, p0, LQ9/g;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, LQ9/g;->b:Lc/k;
+    new-array v0, v0, [I
 
     .line 7
     .line 8
-    invoke-virtual {v0}, Lc/k;->getViewModelStore()Landroidx/lifecycle/d0;
+    const/4 v1, 0x1
 
     .line 9
-    .line 10
-    .line 11
-    move-result-object v2
+    const/4 v2, 0x2
 
+    .line 10
+    :try_start_0
+    aput v1, v0, v2
+    :try_end_0
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 11
     .line 12
-    invoke-virtual {v0}, Lc/k;->getDefaultViewModelCreationExtras()LV2/b;
+    :catch_0
+    const/4 v3, 0x3
 
     .line 13
+    :try_start_1
+    sget-object v4, LN8/d;->a:LN8/d;
+
     .line 14
     .line 15
-    move-result-object v3
+    aput v2, v0, v3
+    :try_end_1
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_1 .. :try_end_1} :catch_1
 
     .line 16
-    invoke-static {v0}, Li1/c;->x(Landroid/content/ComponentCallbacks;)Lug/a;
-
     .line 17
-    .line 18
-    .line 19
-    move-result-object v5
+    :catch_1
+    const/4 v4, 0x4
 
+    .line 18
+    :try_start_2
+    sget-object v5, LN8/d;->a:LN8/d;
+
+    .line 19
     .line 20
-    const-class v0, LX9/Z;
+    aput v3, v0, v4
+    :try_end_2
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
 
     .line 21
     .line 22
-    invoke-static {v0}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    :catch_2
+    :try_start_3
+    sget-object v5, LN8/d;->a:LN8/d;
 
     .line 23
     .line 24
+    const/4 v5, 0x0
+
     .line 25
-    move-result-object v1
+    aput v4, v0, v5
+    :try_end_3
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_3 .. :try_end_3} :catch_3
 
     .line 26
-    const/4 v4, 0x0
-
     .line 27
-    const/4 v6, 0x0
+    :catch_3
+    sput-object v0, LQ9/g;->a:[I
 
     .line 28
-    invoke-static/range {v1 .. v6}, LD5/a;->T(LOe/e;Landroidx/lifecycle/d0;LV2/b;Lrg/a;Lug/a;LNe/a;)Landroidx/lifecycle/Y;
-
     .line 29
+    invoke-static {}, Ldc/E7;->values()[Ldc/E7;
+
     .line 30
     .line 31
-    move-result-object v0
-
     .line 32
-    return-object v0
+    move-result-object v0
 
     .line 33
-    :pswitch_0
-    iget-object v0, p0, LQ9/g;->b:Lc/k;
+    array-length v0, v0
 
     .line 34
-    .line 35
-    invoke-virtual {v0}, Lc/k;->getViewModelStore()Landroidx/lifecycle/d0;
+    new-array v0, v0, [I
 
+    .line 35
     .line 36
+    :try_start_4
+    aput v1, v0, v2
+    :try_end_4
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
+
     .line 37
     .line 38
-    move-result-object v2
+    :catch_4
+    :try_start_5
+    sget-object v5, Ldc/E7;->b:LN6/f;
 
     .line 39
-    invoke-virtual {v0}, Lc/k;->getDefaultViewModelCreationExtras()LV2/b;
-
     .line 40
+    aput v2, v0, v3
+    :try_end_5
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_5 .. :try_end_5} :catch_5
+
     .line 41
     .line 42
-    move-result-object v3
+    :catch_5
+    :try_start_6
+    sget-object v2, Ldc/E7;->b:LN6/f;
 
     .line 43
-    invoke-static {v0}, Li1/c;->x(Landroid/content/ComponentCallbacks;)Lug/a;
-
     .line 44
+    aput v3, v0, v1
+    :try_end_6
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_6 .. :try_end_6} :catch_6
+
     .line 45
     .line 46
-    move-result-object v5
+    :catch_6
+    :try_start_7
+    sget-object v1, Ldc/E7;->b:LN6/f;
 
     .line 47
-    const-class v0, LX9/Z;
-
     .line 48
+    aput v4, v0, v4
+    :try_end_7
+    .catch Ljava/lang/NoSuchFieldError; {:try_start_7 .. :try_end_7} :catch_7
+
     .line 49
-    invoke-static {v0}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
-
     .line 50
-    .line 51
-    .line 52
-    move-result-object v1
-
-    .line 53
-    const/4 v4, 0x0
-
-    .line 54
-    const/4 v6, 0x0
-
-    .line 55
-    invoke-static/range {v1 .. v6}, LD5/a;->T(LOe/e;Landroidx/lifecycle/d0;LV2/b;Lrg/a;Lug/a;LNe/a;)Landroidx/lifecycle/Y;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object v0
-
-    .line 59
-    return-object v0
-
-    .line 60
-    nop
-
-    .line 61
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    :catch_7
+    return-void
 .end method

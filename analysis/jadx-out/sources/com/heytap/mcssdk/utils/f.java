@@ -9,16 +9,16 @@ import java.util.concurrent.Executors;
 public class f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final ExecutorService f25350a = Executors.newSingleThreadExecutor();
+    private static final ExecutorService f24583a = Executors.newSingleThreadExecutor();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static Handler f25351b = new Handler(Looper.getMainLooper());
+    private static Handler f24584b = new Handler(Looper.getMainLooper());
 
     public static void a(Runnable runnable) {
-        f25350a.execute(runnable);
+        f24583a.execute(runnable);
     }
 
     public static void b(Runnable runnable) {
-        f25351b.post(runnable);
+        f24584b.post(runnable);
     }
 }

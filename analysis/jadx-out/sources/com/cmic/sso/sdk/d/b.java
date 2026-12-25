@@ -12,12 +12,12 @@ import java.util.HashMap;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private com.cmic.sso.sdk.a f23390a;
+    private com.cmic.sso.sdk.a f22620a;
 
     private static void a(a aVar, com.cmic.sso.sdk.a aVar2) {
         if (aVar == null || aVar2 == null) {
@@ -66,9 +66,9 @@ public class b {
             }
             aVarA.j(str2);
             a(aVarA, aVar);
-            if (aVarA.f23367a.size() > 0) {
+            if (aVarA.f22597a.size() > 0) {
                 jSONArray = new JSONArray();
-                for (Throwable th : aVarA.f23367a) {
+                for (Throwable th : aVarA.f22597a) {
                     StringBuffer stringBuffer = new StringBuffer();
                     JSONObject jSONObject = new JSONObject();
                     for (StackTraceElement stackTraceElement : th.getStackTrace()) {
@@ -79,7 +79,7 @@ public class b {
                     jSONObject.put("stack", stringBuffer.toString());
                     jSONArray.put(jSONObject);
                 }
-                aVarA.f23367a.clear();
+                aVarA.f22597a.clear();
             } else {
                 jSONArray = null;
             }
@@ -94,15 +94,15 @@ public class b {
     }
 
     private void a(JSONObject jSONObject, com.cmic.sso.sdk.a aVar) {
-        this.f23390a = aVar;
+        this.f22620a = aVar;
         a(jSONObject);
     }
 
     private void a(JSONObject jSONObject) {
-        com.cmic.sso.sdk.c.c.a.a().a(jSONObject, this.f23390a, new d() { // from class: com.cmic.sso.sdk.d.b.1
+        com.cmic.sso.sdk.c.c.a.a().a(jSONObject, this.f22620a, new d() { // from class: com.cmic.sso.sdk.d.b.1
             @Override // com.cmic.sso.sdk.c.c.d
             public void a(String str, String str2, JSONObject jSONObject2) {
-                com.cmic.sso.sdk.a.a aVarB = b.this.f23390a.b();
+                com.cmic.sso.sdk.a.a aVarB = b.this.f22620a.b();
                 HashMap map = new HashMap();
                 if (str.equals("103000")) {
                     map.put("logFailTimes", 0);

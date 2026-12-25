@@ -1,185 +1,119 @@
 package Ra;
 
-import B.AbstractC0111e;
-import Ua.AbstractC0814o;
-import Ua.C0800a;
-import Ua.C0801b;
-import Ua.C0802c;
-import Ua.C0803d;
-import Ua.C0823y;
-import Ua.C0824z;
-import Ua.D;
-import Ua.M;
-import Ua.P;
-import Ua.Q;
-import Ua.S;
-import Ua.T;
+import Ac.u;
+import Ma.r;
+import com.remote.proto.FileTransferFtpRecvResp;
+import com.remote.proto.ReadDirReq;
+import com.remote.proto.ReadDirResp;
+import java.io.Serializable;
+import java.util.ArrayList;
+import java.util.List;
+import p057dc.EnumC1525m3;
+import p057dc.G2;
+import p285tc.t;
+import p285tc.v;
+import p285tc.w;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public boolean f12520a;
+    public final Ae.q f12521a = U3.f.J(new Pd.b(12));
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f12521b;
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f12522c;
-
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public boolean f12523d;
-
-    /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public boolean f12524e;
-
-    /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f12525f;
-
-    public final AbstractC0111e a(AbstractC0814o abstractC0814o) {
-        boolean z = abstractC0814o instanceof C0803d;
-        g gVar = g.f12540a;
-        if (z) {
-            int iOrdinal = ((C0803d) abstractC0814o).f13545a.ordinal();
-            if (iOrdinal == 0) {
-                if (this.f12523d || this.f12522c || this.f12520a || this.f12521b || this.f12524e) {
-                    return new h("other gesture is active, draw cancel");
-                }
-                this.f12525f = true;
-                return gVar;
-            }
-            if (iOrdinal != 1) {
-                if (iOrdinal != 2) {
-                    throw new K4.a();
-                }
-                if (!this.f12525f) {
-                    return new h("draw is not active, event cancel");
-                }
-                this.f12525f = false;
-                return gVar;
-            }
-            if (!this.f12525f) {
-                return new h("draw is not active, event cancel");
-            }
-        } else if (abstractC0814o instanceof C0823y) {
-            C0823y c0823y = (C0823y) abstractC0814o;
-            boolean z2 = c0823y.f13582a;
-            if (!z2) {
-                if (!this.f12524e) {
-                    return new h("pointer move is not active, event cancel");
-                }
-                this.f12524e = false;
-                return gVar;
-            }
-            if (this.f12521b || this.f12523d || this.f12525f) {
-                return new h("long press drag or scroll is active, event cancel");
-            }
-            if (z2 && c0823y.f13587f == 0.0f && c0823y.f13588g == 0.0f) {
-                this.f12524e = true;
-                return gVar;
-            }
-        } else if (abstractC0814o instanceof C0800a) {
-            if (this.f12523d) {
-                return new h("scroll is active, event cancel");
-            }
-        } else if (abstractC0814o instanceof C0801b) {
-            if (this.f12523d) {
-                return new h("scroll is active, event cancel");
-            }
-        } else if (abstractC0814o instanceof C0802c) {
-            C0802c c0802c = (C0802c) abstractC0814o;
-            boolean z10 = c0802c.f13538a;
-            if (!z10) {
-                if (!this.f12521b) {
-                    return new h("long press drag is not active, event cancel");
-                }
-                this.f12521b = false;
-                return gVar;
-            }
-            if (z10 && c0802c.f13543f == 0.0f && c0802c.f13544g == 0.0f) {
-                if (this.f12523d || this.f12522c || this.f12525f) {
-                    return new h("scroll or scale is active, event cancel");
-                }
-                this.f12521b = true;
-                return gVar;
-            }
-            if (!this.f12521b) {
-                return new h("long press drag is not active, event cancel");
+    /* JADX WARN: Code duplicated, block: B:7:0x0015  */
+    public final Serializable a(String str, String str2, Ge.c cVar) {
+        a aVar;
+        v uVar;
+        int i7;
+        Na.f fVar;
+        int i10;
+        if (cVar instanceof a) {
+            aVar = (a) cVar;
+            int i11 = aVar.f12520c;
+            if ((i11 & Integer.MIN_VALUE) != 0) {
+                aVar.f12520c = i11 - Integer.MIN_VALUE;
+            } else {
+                aVar = new a(this, cVar);
             }
         } else {
-            if (abstractC0814o instanceof C0824z) {
-                if (!((C0824z) abstractC0814o).f13589a) {
-                    if (!this.f12520a) {
-                        return new h("touch move is not active, event cancel");
-                    }
-                    this.f12520a = false;
-                    return gVar;
-                }
-                if (this.f12523d || this.f12521b || this.f12522c || this.f12525f) {
-                    return new h("scroll, long press drag, scale or draw is active, event cancel");
-                }
-                this.f12520a = true;
-                return gVar;
-            }
-            if (abstractC0814o instanceof S) {
-                if (!((S) abstractC0814o).f13522a) {
-                    if (!this.f12523d) {
-                        return new h("scroll is not active, event cancel");
-                    }
-                    this.f12523d = false;
-                    return gVar;
-                }
-                if (this.f12522c || this.f12521b || this.f12525f) {
-                    return new h("scale or long press drag is active, event cancel");
-                }
-                this.f12523d = true;
-                return gVar;
-            }
-            if (abstractC0814o instanceof M) {
-                if (!this.f12523d) {
-                    return new h("scroll is not active, event cancel");
-                }
-            } else {
-                if (abstractC0814o instanceof Q) {
-                    if (!((Q) abstractC0814o).f13521a) {
-                        if (!this.f12522c) {
-                            return new h("scale is not active, event cancel");
-                        }
-                        this.f12522c = false;
-                        return gVar;
-                    }
-                    if (this.f12523d || this.f12521b || this.f12525f) {
-                        return new h("scroll or long press drag is active, event cancel");
-                    }
-                    this.f12522c = true;
-                    return gVar;
-                }
-                if (abstractC0814o instanceof T) {
-                    if (!this.f12522c) {
-                        return new h("scale is not active, event cancel");
-                    }
-                } else if (abstractC0814o instanceof P) {
-                    if (!this.f12522c) {
-                        return new h("scale is not active, event cancel");
-                    }
-                } else if ((abstractC0814o instanceof D) && this.f12522c) {
-                    return new h("scale is active, event cancel");
-                }
-            }
+            aVar = new a(this, cVar);
         }
-        return gVar;
-    }
-
-    public final String toString() {
-        boolean z = this.f12524e;
-        boolean z2 = this.f12520a;
-        boolean z10 = this.f12521b;
-        boolean z11 = this.f12522c;
-        boolean z12 = this.f12523d;
-        StringBuilder sbQ = H.b.q("pointer move active: ", ", touch move active: ", ", long press drag active: ", z, z2);
-        H.b.y(sbQ, z10, ", scale active: ", z11, ", scroll active: ");
-        sbQ.append(z12);
-        return sbQ.toString();
+        Object objA = aVar.f12518a;
+        Fe.a aVar2 = Fe.a.f6699a;
+        int i12 = aVar.f12520c;
+        if (i12 == 0) {
+            Y4.b.P(objA);
+            p326wc.n nVarA = ((u) this.f12521a.getValue()).a(str);
+            if (nVarA == null) {
+                return Y4.b.s(new r());
+            }
+            ReadDirReq readDirReq = new ReadDirReq(str2);
+            aVar.f12520c = 1;
+            objA = nVarA.A(readDirReq, aVar);
+            if (objA == aVar2) {
+                return aVar2;
+            }
+        } else {
+            if (i12 != 1) {
+                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
+            }
+            Y4.b.P(objA);
+        }
+        v vVar = (v) objA;
+        if (vVar instanceof w) {
+            Object obj = ((w) vVar).f46723a;
+            uVar = obj instanceof ReadDirResp ? new w(obj) : new p285tc.u(t.PARSED_ERROR);
+        } else {
+            if (!(vVar instanceof p285tc.u)) {
+                throw new Ae.g();
+            }
+            uVar = new p285tc.u(((p285tc.u) vVar).f46722a);
+        }
+        boolean z = uVar instanceof p285tc.u;
+        if (z) {
+            i7 = ((p285tc.u) uVar).f46722a.f46721a;
+        } else {
+            if (!(uVar instanceof w)) {
+                throw new Ae.g();
+            }
+            i7 = ((FileTransferFtpRecvResp) ((w) uVar).f46723a).f28820d.f32778a;
+        }
+        io.sentry.hints.i iVar = EnumC1525m3.f32764b;
+        if (i7 != 1) {
+            if (z) {
+                i10 = ((p285tc.u) uVar).f46722a.f46721a;
+            } else {
+                if (!(uVar instanceof w)) {
+                    throw new Ae.g();
+                }
+                i10 = ((FileTransferFtpRecvResp) ((w) uVar).f46723a).f28820d.f32778a;
+            }
+            return Y4.b.s(new Ma.w(i10, null, 6));
+        }
+        List<G2> list = ((ReadDirResp) ((w) uVar).f46723a).f28886e;
+        ArrayList arrayList = new ArrayList(Be.n.h0(list, 10));
+        for (G2 g10 : list) {
+            Qe.k.e(g10, "<this>");
+            String str3 = g10.f32004e;
+            long j = g10.f32005f;
+            int iOrdinal = g10.f32003d.ordinal();
+            if (iOrdinal == 0) {
+                fVar = Na.f.DIR;
+            } else if (iOrdinal == 1) {
+                fVar = Na.f.DIR_LINK;
+            } else if (iOrdinal == 2) {
+                fVar = Na.f.DIR_DRIVER;
+            } else if (iOrdinal == 3) {
+                fVar = Na.f.FILE;
+            } else {
+                if (iOrdinal != 4) {
+                    throw new Ae.g();
+                }
+                fVar = Na.f.FILE_LINK;
+            }
+            arrayList.add(new Na.d(str3, Ze.u.u0(g10.f32007h, '\\', '/'), fVar, g10.f32006g, j, g10.f32008i));
+        }
+        return arrayList;
     }
 }

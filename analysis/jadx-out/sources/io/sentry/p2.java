@@ -3,7 +3,7 @@ package io.sentry;
 import java.io.IOException;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum p2 implements A0 {
     SESSION,
@@ -11,6 +11,6 @@ public enum p2 implements A0 {
 
     @Override // io.sentry.A0
     public void serialize(Y0 y6, S s10) throws IOException {
-        ((A0.w) y6).q(name().toLowerCase(Locale.ROOT));
+        ((p281t8.a) y6).z(name().toLowerCase(Locale.ROOT));
     }
 }

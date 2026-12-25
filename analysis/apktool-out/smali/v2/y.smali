@@ -1,65 +1,37 @@
-.class public final synthetic Lv2/y;
+.class public abstract Lv2/y;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final synthetic a:Ljava/util/concurrent/atomic/AtomicBoolean;
+# static fields
+.field public static final a:Ljava/util/Map;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ljava/util/concurrent/atomic/AtomicBoolean;)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 1
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    new-instance v0, Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lv2/y;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 5
-    .line 6
-    return-void
-.end method
-
-
-# virtual methods
-.method public final onControllableInsetsChanged(Landroid/view/WindowInsetsController;I)V
-    .locals 0
-
-    .line 1
-    iget-object p1, p0, Lv2/y;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    .line 2
-    .line 3
-    and-int/lit8 p2, p2, 0x8
+    invoke-direct {v0}, Ljava/util/WeakHashMap;-><init>()V
 
     .line 4
     .line 5
-    if-eqz p2, :cond_0
-
     .line 6
+    invoke-static {v0}, Ljava/util/Collections;->synchronizedMap(Ljava/util/Map;)Ljava/util/Map;
+
     .line 7
-    const/4 p2, 0x1
-
     .line 8
-    goto :goto_0
-
     .line 9
-    :cond_0
-    const/4 p2, 0x0
+    move-result-object v0
 
     .line 10
-    :goto_0
-    invoke-virtual {p1, p2}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
+    sput-object v0, Lv2/y;->a:Ljava/util/Map;
 
     .line 11
     .line 12
-    .line 13
     return-void
 .end method

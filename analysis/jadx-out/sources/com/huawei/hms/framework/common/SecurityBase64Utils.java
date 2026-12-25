@@ -3,7 +3,7 @@ package com.huawei.hms.framework.common;
 import android.util.Base64;
 import com.huawei.secure.android.common.util.SafeBase64;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SecurityBase64Utils {
     private static final String SAFE_BASE64_PATH = "com.huawei.secure.android.common.util.SafeBase64";
@@ -25,23 +25,23 @@ public class SecurityBase64Utils {
         }
     }
 
-    public static byte[] decode(String str, int i10) {
+    public static byte[] decode(String str, int i7) {
         if (isAegisBase64LibraryLoaded || checkCompatible(SAFE_BASE64_PATH)) {
-            return SafeBase64.decode(str, i10);
+            return SafeBase64.decode(str, i7);
         }
         try {
-            return Base64.decode(str, i10);
+            return Base64.decode(str, i7);
         } catch (Exception unused) {
             return new byte[0];
         }
     }
 
-    public static String encodeToString(byte[] bArr, int i10) {
+    public static String encodeToString(byte[] bArr, int i7) {
         if (isAegisBase64LibraryLoaded || checkCompatible(SAFE_BASE64_PATH)) {
-            return SafeBase64.encodeToString(bArr, i10);
+            return SafeBase64.encodeToString(bArr, i7);
         }
         try {
-            return Base64.encodeToString(bArr, i10);
+            return Base64.encodeToString(bArr, i7);
         } catch (Exception unused) {
             return null;
         }

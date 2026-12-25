@@ -1,13 +1,13 @@
 package io.sentry;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface S {
-    void f(U1 u10, Throwable th, String str, Object... objArr);
+    void d(U1 u10, Throwable th, String str, Object... objArr);
 
-    void h(U1 u10, String str, Throwable th);
+    void f(U1 u10, String str, Throwable th);
 
-    void l(U1 u10, String str, Object... objArr);
+    void k(U1 u10, String str, Object... objArr);
 
-    boolean m(U1 u10);
+    boolean n(U1 u10);
 }

@@ -5,12 +5,12 @@ import android.util.Log;
 import com.tencent.mm.opensdk.modelmsg.WXMediaMessage;
 import java.util.regex.Pattern;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class LogUtil {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final Pattern f25698a = Pattern.compile("[0-9]*[a-z|A-Z]*[一-龥]*");
+    private static final Pattern f24930a = Pattern.compile("[0-9]*[a-z|A-Z]*[一-龥]*");
 
     private static String a(String str, boolean z) {
         StringBuilder sb2 = new StringBuilder(WXMediaMessage.TITLE_LENGTH_LIMIT);
@@ -43,18 +43,18 @@ public class LogUtil {
             return str;
         }
         int length = str.length();
-        int i10 = 1;
+        int i7 = 1;
         if (1 == length) {
             return String.valueOf('*');
         }
         StringBuilder sb2 = new StringBuilder(length);
-        for (int i11 = 0; i11 < length; i11++) {
-            char cCharAt = str.charAt(i11);
-            if (f25698a.matcher(String.valueOf(cCharAt)).matches()) {
-                if (i10 % 2 == 0) {
+        for (int i10 = 0; i10 < length; i10++) {
+            char cCharAt = str.charAt(i10);
+            if (f24930a.matcher(String.valueOf(cCharAt)).matches()) {
+                if (i7 % 2 == 0) {
                     cCharAt = '*';
                 }
-                i10++;
+                i7++;
             }
             sb2.append(cCharAt);
         }

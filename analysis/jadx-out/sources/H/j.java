@@ -1,44 +1,45 @@
 package H;
 
-import B.S;
-import p357ye.A;
+import Ae.C;
+import B.Q;
+import androidx.leanback.widget.AbstractC1210f0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class j implements S {
+public final class j implements Q {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final S f6873a;
+    public final Q f7348a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Object f6874b = new Object();
+    public final Object f7349b = new Object();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f6875c;
+    public boolean f7350c;
 
-    public j(S s10) {
-        this.f6873a = s10;
+    public j(Q q2) {
+        this.f7348a = q2;
     }
 
     public final void a() {
-        A a10;
-        synchronized (this.f6874b) {
+        C c10;
+        synchronized (this.f7349b) {
             try {
-                if (this.f6875c) {
-                    S s10 = this.f6873a;
-                    if (s10 != null) {
-                        s10.clear();
-                        a10 = A.f48718a;
+                if (this.f7350c) {
+                    Q q2 = this.f7348a;
+                    if (q2 != null) {
+                        q2.clear();
+                        c10 = C.f1672a;
                     } else {
-                        a10 = null;
+                        c10 = null;
                     }
-                    if (a10 == null) {
-                        Y4.b.p("ScreenFlashWrapper", "completePendingScreenFlashClear: screenFlash is null!");
+                    if (c10 == null) {
+                        AbstractC1210f0.p("ScreenFlashWrapper", "completePendingScreenFlashClear: screenFlash is null!");
                     }
                 } else {
-                    Y4.b.L("ScreenFlashWrapper", "completePendingScreenFlashClear: none pending!");
+                    AbstractC1210f0.T("ScreenFlashWrapper", "completePendingScreenFlashClear: none pending!");
                 }
-                this.f6875c = false;
+                this.f7350c = false;
             } catch (Throwable th) {
                 throw th;
             }
@@ -46,11 +47,11 @@ public final class j implements S {
     }
 
     public final void b() {
-        synchronized (this.f6874b) {
+        synchronized (this.f7349b) {
         }
     }
 
-    @Override // B.S
+    @Override // B.Q
     public final void clear() {
         a();
     }

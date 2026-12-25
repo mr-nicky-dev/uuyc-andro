@@ -1,165 +1,203 @@
 .class public final synthetic Lt9/y;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements La3/m;
+.implements LPe/f;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/remote/app/ui/activity/ScreenActivity;
+.field public final synthetic b:F
+
+.field public final synthetic c:Ljava/lang/Object;
+
+.field public final synthetic d:Ljava/lang/Object;
+
+.field public final synthetic e:Ljava/lang/Object;
+
+.field public final synthetic f:Ljava/lang/Object;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/remote/app/ui/activity/ScreenActivity;I)V
-    .locals 0
+.method public synthetic constructor <init>(FLf9/X3;Lf9/z4;LF0/b0;LF0/R0;)V
+    .locals 1
 
     .line 1
-    iput p2, p0, Lt9/y;->a:I
+    const/4 v0, 0x1
 
-    .line 2
-    .line 3
-    iput-object p1, p0, Lt9/y;->b:Lcom/remote/app/ui/activity/ScreenActivity;
+    iput v0, p0, Lt9/y;->a:I
 
-    .line 4
-    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 6
-    .line 7
-    .line 8
+    iput p1, p0, Lt9/y;->b:F
+
+    iput-object p2, p0, Lt9/y;->c:Ljava/lang/Object;
+
+    iput-object p3, p0, Lt9/y;->d:Ljava/lang/Object;
+
+    iput-object p4, p0, Lt9/y;->e:Ljava/lang/Object;
+
+    iput-object p5, p0, Lt9/y;->f:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lf9/O;Ljava/util/List;Lk0/u;FLf9/N;I)V
+    .locals 0
+
+    .line 2
+    const/4 p6, 0x0
+
+    iput p6, p0, Lt9/y;->a:I
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lt9/y;->c:Ljava/lang/Object;
+
+    iput-object p2, p0, Lt9/y;->d:Ljava/lang/Object;
+
+    iput-object p3, p0, Lt9/y;->e:Ljava/lang/Object;
+
+    iput p4, p0, Lt9/y;->b:F
+
+    iput-object p5, p0, Lt9/y;->f:Ljava/lang/Object;
+
     return-void
 .end method
 
 
 # virtual methods
-.method public final a(La3/C;La3/y;)V
-    .locals 9
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 8
 
     .line 1
-    iget p1, p0, Lt9/y;->a:I
+    iget v0, p0, Lt9/y;->a:I
 
     .line 2
     .line 3
-    const-string v0, "null cannot be cast to non-null type androidx.lifecycle.MutableLiveData<kotlin.Int>"
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    const/4 v1, 0x0
-
     .line 6
-    const/4 v2, 0x1
+    iget-object v0, p0, Lt9/y;->c:Ljava/lang/Object;
 
     .line 7
-    const v3, 0x7f0b021b
-
     .line 8
+    check-cast v0, Lf9/X3;
+
     .line 9
     .line 10
-    const-string v4, "][ScreenActivity]"
+    iget-object v1, p0, Lt9/y;->d:Ljava/lang/Object;
 
     .line 11
     .line 12
-    const-string v5, "["
+    check-cast v1, Lf9/z4;
 
     .line 13
     .line 14
-    const-string v6, "message"
+    iget-object v2, p0, Lt9/y;->e:Ljava/lang/Object;
 
     .line 15
     .line 16
-    const-string v7, "destination"
+    check-cast v2, LF0/b0;
 
     .line 17
     .line 18
-    iget-object v8, p0, Lt9/y;->b:Lcom/remote/app/ui/activity/ScreenActivity;
+    iget-object v3, p0, Lt9/y;->f:Ljava/lang/Object;
 
     .line 19
     .line 20
-    packed-switch p1, :pswitch_data_0
+    check-cast v3, LF0/R0;
 
     .line 21
     .line 22
+    check-cast p1, Lk1/t;
+
     .line 23
-    sget p1, Lcom/remote/app/ui/activity/ScreenActivity;->p1:I
-
     .line 24
-    .line 25
-    invoke-static {p2, v7}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    check-cast p2, LY0/b;
 
+    .line 25
     .line 26
+    const-string v4, "change"
+
     .line 27
     .line 28
-    new-instance p1, Ljava/lang/StringBuilder;
+    invoke-static {p1, v4}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 29
     .line 30
-    const-string v7, "front page destination "
-
     .line 31
-    .line 32
-    invoke-direct {p1, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {p1}, Lk1/t;->a()V
 
+    .line 32
     .line 33
     .line 34
-    .line 35
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    invoke-interface {v2}, LF0/R0;->getValue()Ljava/lang/Object;
 
+    .line 35
     .line 36
     .line 37
+    move-result-object p1
+
     .line 38
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    check-cast p1, Ljava/lang/Number;
 
     .line 39
     .line 40
+    invoke-virtual {p1}, Ljava/lang/Number;->floatValue()F
+
     .line 41
-    move-result-object p1
-
     .line 42
-    invoke-static {p1, v6}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 43
+    move-result p1
+
     .line 44
+    iget-wide v4, p2, LY0/b;->a:J
+
     .line 45
-    sget-object v6, Lrb/a;->b:Ljava/lang/String;
-
     .line 46
-    .line 47
-    new-instance v7, Ljava/lang/StringBuilder;
+    const-wide v6, 0xffffffffL
 
+    .line 47
     .line 48
     .line 49
-    invoke-direct {v7, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
     .line 50
     .line 51
+    and-long/2addr v4, v6
+
     .line 52
-    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    long-to-int p2, v4
 
     .line 53
+    invoke-static {p2}, Ljava/lang/Float;->intBitsToFloat(I)F
+
     .line 54
     .line 55
-    invoke-virtual {v7, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 56
+    move-result p2
+
     .line 57
+    add-float/2addr p2, p1
+
     .line 58
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-static {p2}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
 
     .line 59
     .line 60
     .line 61
-    move-result-object v4
+    move-result-object p1
 
     .line 62
-    invoke-static {v4, p1}, Lcom/tencent/mars/xlog/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-interface {v2, p1}, LF0/b0;->setValue(Ljava/lang/Object;)V
 
     .line 63
     .line 64
     .line 65
-    invoke-virtual {v8}, Lcom/remote/app/ui/activity/ScreenActivity;->b0()LO8/b;
+    invoke-interface {v2}, LF0/R0;->getValue()Ljava/lang/Object;
 
     .line 66
     .line 67
@@ -167,258 +205,281 @@
     move-result-object p1
 
     .line 69
-    iget-object p1, p1, LO8/b;->f:Landroidx/fragment/app/FragmentContainerView;
+    check-cast p1, Ljava/lang/Number;
 
     .line 70
     .line 71
-    iget v4, p2, La3/y;->h:I
+    invoke-virtual {p1}, Ljava/lang/Number;->floatValue()F
 
     .line 72
     .line 73
-    if-eq v4, v3, :cond_0
-
     .line 74
+    move-result p1
+
     .line 75
-    move v1, v2
+    iget p2, p0, Lt9/y;->b:F
 
     .line 76
-    :cond_0
-    invoke-virtual {p1, v1}, Landroid/view/View;->setClickable(Z)V
-
     .line 77
-    .line 78
-    .line 79
-    invoke-virtual {v8}, Lcom/remote/app/ui/activity/ScreenActivity;->j0()LX9/Z;
+    div-float/2addr p1, p2
 
+    .line 78
+    invoke-static {p1}, LSe/b;->r(F)I
+
+    .line 79
     .line 80
     .line 81
+    move-result p1
+
     .line 82
-    move-result-object p1
+    invoke-interface {v3}, LF0/R0;->getValue()Ljava/lang/Object;
 
     .line 83
-    iget-object p1, p1, LX9/Z;->B1:Landroidx/lifecycle/F;
-
     .line 84
     .line 85
-    invoke-static {p1, v0}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    move-result-object v4
 
     .line 86
+    check-cast v4, Ljava/util/List;
+
     .line 87
     .line 88
-    iget p2, p2, La3/y;->h:I
+    invoke-interface {v4, v0}, Ljava/util/List;->indexOf(Ljava/lang/Object;)I
 
     .line 89
     .line 90
-    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 91
-    .line 92
-    .line 93
-    move-result-object p2
+    move-result v0
 
+    .line 92
+    add-int v4, v0, p1
+
+    .line 93
     .line 94
-    invoke-virtual {p1, p2}, Landroidx/lifecycle/F;->j(Ljava/lang/Object;)V
+    invoke-interface {v3}, LF0/R0;->getValue()Ljava/lang/Object;
 
     .line 95
     .line 96
     .line 97
-    return-void
+    move-result-object v3
 
     .line 98
-    :pswitch_0
-    sget p1, Lcom/remote/app/ui/activity/ScreenActivity;->p1:I
+    check-cast v3, Ljava/util/List;
 
     .line 99
     .line 100
-    invoke-static {p2, v7}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v3}, Lje/c;->y(Ljava/util/List;)I
 
     .line 101
     .line 102
     .line 103
-    new-instance p1, Ljava/lang/StringBuilder;
+    move-result v3
 
     .line 104
+    const/4 v5, 0x0
+
     .line 105
-    const-string v7, "page destination "
+    invoke-static {v4, v5, v3}, Lw7/c;->n(III)I
 
     .line 106
     .line 107
-    invoke-direct {p1, v7}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
     .line 108
-    .line 109
-    .line 110
-    invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    move-result v3
 
+    .line 109
+    if-eq v3, v0, :cond_0
+
+    .line 110
     .line 111
+    iget-object v1, v1, Lf9/z4;->D:Lkf/Z;
+
     .line 112
     .line 113
-    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1}, Lkf/Z;->getValue()Ljava/lang/Object;
 
     .line 114
     .line 115
     .line 116
-    move-result-object p1
+    move-result-object v4
 
     .line 117
-    invoke-static {p1, v6}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    check-cast v4, Ljava/util/Collection;
 
     .line 118
     .line 119
-    .line 120
-    sget-object v6, Lrb/a;->b:Ljava/lang/String;
+    invoke-static {v4}, LBe/m;->Y0(Ljava/util/Collection;)Ljava/util/ArrayList;
 
+    .line 120
     .line 121
     .line 122
-    new-instance v7, Ljava/lang/StringBuilder;
+    move-result-object v4
 
     .line 123
-    .line 124
-    invoke-direct {v7, v5}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    invoke-virtual {v4, v0}, Ljava/util/ArrayList;->remove(I)Ljava/lang/Object;
 
+    .line 124
     .line 125
     .line 126
+    move-result-object v0
+
     .line 127
-    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    check-cast v0, Lf9/X3;
 
     .line 128
     .line 129
-    .line 130
-    invoke-virtual {v7, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v4, v3, v0}, Ljava/util/ArrayList;->add(ILjava/lang/Object;)V
 
+    .line 130
     .line 131
     .line 132
+    const/4 v0, 0x0
+
     .line 133
-    invoke-virtual {v7}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    invoke-virtual {v1, v0, v4}, Lkf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 134
     .line 135
     .line 136
-    move-result-object v4
+    invoke-interface {v2}, LF0/R0;->getValue()Ljava/lang/Object;
 
     .line 137
-    invoke-static {v4, p1}, Lcom/tencent/mars/xlog/Log;->i(Ljava/lang/String;Ljava/lang/String;)V
-
     .line 138
     .line 139
+    move-result-object v0
+
     .line 140
-    invoke-virtual {v8}, Lcom/remote/app/ui/activity/ScreenActivity;->b0()LO8/b;
+    check-cast v0, Ljava/lang/Number;
 
     .line 141
     .line 142
+    invoke-virtual {v0}, Ljava/lang/Number;->floatValue()F
+
     .line 143
-    move-result-object p1
-
     .line 144
-    iget-object p1, p1, LO8/b;->h:Landroidx/fragment/app/FragmentContainerView;
-
     .line 145
+    move-result v0
+
     .line 146
-    iget v4, p2, La3/y;->h:I
+    int-to-float p1, p1
 
     .line 147
+    mul-float/2addr p1, p2
+
     .line 148
-    if-eq v4, v3, :cond_1
+    sub-float/2addr v0, p1
 
     .line 149
+    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
     .line 150
-    move v1, v2
-
     .line 151
-    :cond_1
-    invoke-virtual {p1, v1}, Landroid/view/View;->setClickable(Z)V
-
     .line 152
-    .line 153
-    .line 154
-    invoke-virtual {v8}, Lcom/remote/app/ui/activity/ScreenActivity;->j0()LX9/Z;
-
-    .line 155
-    .line 156
-    .line 157
     move-result-object p1
 
+    .line 153
+    invoke-interface {v2, p1}, LF0/b0;->setValue(Ljava/lang/Object;)V
+
+    .line 154
+    .line 155
+    .line 156
+    :cond_0
+    sget-object p1, LAe/C;->a:LAe/C;
+
+    .line 157
     .line 158
-    iget-object p1, p1, LX9/Z;->a1:Landroidx/lifecycle/F;
+    return-object p1
 
     .line 159
+    :pswitch_0
+    iget-object v0, p0, Lt9/y;->c:Ljava/lang/Object;
+
     .line 160
-    invoke-static {p1, v0}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 161
+    move-object v1, v0
+
     .line 162
+    check-cast v1, Lf9/O;
+
     .line 163
-    iget v0, p2, La3/y;->h:I
-
     .line 164
+    iget-object v0, p0, Lt9/y;->d:Ljava/lang/Object;
+
     .line 165
-    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
-
     .line 166
-    .line 167
-    .line 168
-    move-result-object v0
+    move-object v2, v0
 
+    .line 167
+    check-cast v2, Ljava/util/List;
+
+    .line 168
     .line 169
-    invoke-virtual {p1, v0}, Landroidx/lifecycle/F;->j(Ljava/lang/Object;)V
+    iget-object v0, p0, Lt9/y;->e:Ljava/lang/Object;
 
     .line 170
     .line 171
+    move-object v3, v0
+
     .line 172
-    iget p1, p2, La3/y;->h:I
+    check-cast v3, Lk0/u;
 
     .line 173
     .line 174
-    if-ne p1, v3, :cond_2
+    iget-object v0, p0, Lt9/y;->f:Ljava/lang/Object;
 
     .line 175
     .line 176
-    invoke-virtual {v8}, Lcom/remote/app/ui/activity/ScreenActivity;->i0()Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;
+    move-object v5, v0
 
     .line 177
+    check-cast v5, Lf9/N;
+
     .line 178
     .line 179
-    move-result-object p1
+    move-object v6, p1
 
     .line 180
-    if-eqz p1, :cond_3
+    check-cast v6, LF0/q;
 
     .line 181
     .line 182
-    invoke-virtual {p1}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->x()V
+    check-cast p2, Ljava/lang/Integer;
 
     .line 183
     .line 184
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 185
-    goto :goto_0
-
     .line 186
-    :cond_2
-    invoke-virtual {v8}, Lcom/remote/app/ui/activity/ScreenActivity;->i0()Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;
-
     .line 187
+    const/4 p1, 0x1
+
     .line 188
+    invoke-static {p1}, LF0/b;->t(I)I
+
     .line 189
-    move-result-object p1
-
     .line 190
-    if-eqz p1, :cond_3
-
     .line 191
+    move-result v7
+
     .line 192
-    invoke-virtual {p1}, Lcom/remote/app/ui/fragment/screen/ScreenSurfaceFragment;->y()V
+    iget v4, p0, Lt9/y;->b:F
 
     .line 193
     .line 194
-    .line 195
-    :cond_3
-    :goto_0
-    return-void
+    invoke-static/range {v1 .. v7}, Lt9/r0;->w(Lf9/O;Ljava/util/List;Lk0/u;FLf9/N;LF0/q;I)V
 
+    .line 195
     .line 196
+    .line 197
+    sget-object p1, LAe/C;->a:LAe/C;
+
+    .line 198
+    .line 199
+    return-object p1
+
+    .line 200
     nop
 
-    .line 197
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

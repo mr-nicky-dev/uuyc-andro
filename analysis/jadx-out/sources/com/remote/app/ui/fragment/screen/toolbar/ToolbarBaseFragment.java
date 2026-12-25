@@ -1,59 +1,61 @@
 package com.remote.app.ui.fragment.screen.toolbar;
 
-import A0.E;
-import A9.l;
-import B9.H;
-import C0.O;
-import D9.C0374k0;
-import D9.d2;
-import D9.e2;
-import I7.g;
+import Ae.j;
+import Ca.C0253i;
+import Da.a;
+import E9.C0380c0;
+import E9.a2;
+import E9.b2;
 import O8.C;
-import Oe.k;
-import Oe.p;
-import Oe.w;
-import Ve.e;
-import X9.Z;
+import Qe.k;
+import Qe.p;
+import Qe.w;
+import U3.f;
+import Xe.e;
+import Z9.Z;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
-import androidx.lifecycle.InterfaceC1218v;
+import androidx.lifecycle.InterfaceC1250v;
 import androidx.lifecycle.S;
 import com.remote.provider.BlinkFragment;
-import ef.D;
-import p025ba.n;
-import p179m5.a;
-import p357ye.i;
+import io.sentry.internal.debugmeta.c;
+import p055da.o;
+import p104gf.D;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ToolbarBaseFragment extends BlinkFragment {
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public static final /* synthetic */ e[] f29372i;
+    public static final /* synthetic */ e[] f28588i;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final g f29373g = p223p4.g.i(this, d2.f4519i);
+    public final c f28589g = E.e.m(this, a2.f5419i);
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final Object f29374h = a.J(i.f48730c, new C0374k0(18, this, new H(23, this)));
+    public final Object f28590h = f.I(j.f1684c, new C0380c0(19, this, new A9.c(24, this)));
 
     static {
         p pVar = new p(ToolbarBaseFragment.class, "binding", "getBinding()Lcom/remote/app/databinding/FragmentToolbarBaseBinding;", 0);
-        w.f11157a.getClass();
-        f29372i = new e[]{pVar};
+        w.f12327a.getClass();
+        f28588i = new e[]{pVar};
     }
 
-    public boolean m() {
+    public boolean l() {
         return false;
+    }
+
+    public final C n() {
+        return (C) this.f28589g.v(this, f28588i[0]);
     }
 
     @Override // androidx.fragment.app.Fragment
     public final View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
         k.e(layoutInflater, "inflater");
-        FrameLayout frameLayout = q().f10273a;
+        FrameLayout frameLayout = n().f10351a;
         k.d(frameLayout, "getRoot(...)");
         return frameLayout;
     }
@@ -62,40 +64,36 @@ public class ToolbarBaseFragment extends BlinkFragment {
     public void onViewCreated(View view, Bundle bundle) {
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        C cQ = q();
-        InterfaceC1218v viewLifecycleOwner = getViewLifecycleOwner();
+        C cN = n();
+        InterfaceC1250v viewLifecycleOwner = getViewLifecycleOwner();
         k.d(viewLifecycleOwner, "getViewLifecycleOwner(...)");
-        D.F(S.j(viewLifecycleOwner), null, null, new l(this, null, 28), 3);
-        FrameLayout frameLayout = cQ.f10273a;
+        D.F(S.j(viewLifecycleOwner), null, null, new C0253i(this, null, 23), 3);
+        FrameLayout frameLayout = cN.f10351a;
         k.d(frameLayout, "getRoot(...)");
-        n.r(frameLayout, new E(15, this));
-        n.r(cQ.f10274b, new O(8));
+        o.r(frameLayout, new A0.D(19, this));
+        o.r(cN.f10352b, new a(9));
     }
 
-    public final C q() {
-        return (C) this.f29373g.z(this, f29372i[0]);
+    /* JADX WARN: Type inference failed for: r0v0, types: [Ae.i, java.lang.Object] */
+    public final boolean p() {
+        return ((Boolean) ((Z) this.f28590h.getValue()).f16732O.getValue()).booleanValue();
     }
 
-    /* JADX WARN: Type inference failed for: r0v0, types: [java.lang.Object, ye.h] */
-    public final boolean r() {
-        return ((Boolean) ((Z) this.f29374h.getValue()).f15438O.getValue()).booleanValue();
-    }
-
-    public void t(boolean z) {
-        q().f10273a.requestLayout();
-        FrameLayout frameLayout = q().f10273a;
+    public void q(boolean z) {
+        n().f10351a.requestLayout();
+        FrameLayout frameLayout = n().f10351a;
         k.d(frameLayout, "getRoot(...)");
-        frameLayout.addOnLayoutChangeListener(new e2(this, z));
+        frameLayout.addOnLayoutChangeListener(new b2(this, z));
     }
 
-    public int u() {
-        return (int) (q().f10273a.getHeight() * (k() ? 0.42f : 0.38f));
+    public int s() {
+        return (int) (n().f10351a.getHeight() * (j() ? 0.42f : 0.38f));
     }
 
-    public final void v(ViewGroup viewGroup) {
+    public final void t(ViewGroup viewGroup) {
         k.e(viewGroup, "view");
-        n.t(viewGroup);
-        q().f10274b.removeAllViews();
-        q().f10274b.addView(viewGroup);
+        o.t(viewGroup);
+        n().f10352b.removeAllViews();
+        n().f10352b.addView(viewGroup);
     }
 }

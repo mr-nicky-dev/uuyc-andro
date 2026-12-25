@@ -1,98 +1,69 @@
-.class public abstract Loa/b;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final Loa/b;
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# static fields
-.field public static final a:Ljava/lang/String;
+# instance fields
+.field public synthetic a:Ljava/lang/Object;
 
-.field public static final b:Ljava/lang/String;
+.field public final synthetic b:Loa/c;
 
-.field public static final c:Ljava/lang/String;
-
-.field public static final d:Ljava/lang/String;
-
-.field public static final e:Ljava/lang/String;
-
-.field public static final f:Ljava/lang/String;
+.field public c:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public constructor <init>(Loa/c;LGe/c;)V
+    .locals 0
 
     .line 1
-    sget-object v0, Lpa/f;->a:[Lpa/f;
+    iput-object p1, p0, Loa/b;->b:Loa/c;
 
     .line 2
     .line 3
-    const-string v0, "uuremote://internal/customerService"
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
     .line 4
     .line 5
-    sput-object v0, Loa/b;->a:Ljava/lang/String;
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, Loa/b;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    iget p1, p0, Loa/b;->c:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
 
     .line 6
     .line 7
-    sget-object v0, Lpa/b;->a:[Lpa/b;
+    or-int/2addr p1, v0
 
     .line 8
+    iput p1, p0, Loa/b;->c:I
+
     .line 9
-    const-string v0, "uuremote://external/device/detail?id=%s"
-
     .line 10
+    iget-object p1, p0, Loa/b;->b:Loa/c;
+
     .line 11
-    sput-object v0, Loa/b;->b:Ljava/lang/String;
-
     .line 12
-    .line 13
-    const-string v0, "uuremote://external?push_type=%s"
+    invoke-virtual {p1, p0}, Loa/c;->b(LGe/c;)Ljava/lang/Object;
 
+    .line 13
     .line 14
     .line 15
-    sput-object v0, Loa/b;->c:Ljava/lang/String;
+    move-result-object p1
 
     .line 16
-    .line 17
-    sget-object v0, Lpa/b;->a:[Lpa/b;
-
-    .line 18
-    .line 19
-    const-string v0, "uuremote://external/device/control?id=%s&source=%s&from=%s&expire=%d"
-
-    .line 20
-    .line 21
-    sput-object v0, Loa/b;->d:Ljava/lang/String;
-
-    .line 22
-    .line 23
-    sget-object v0, Lpa/b;->a:[Lpa/b;
-
-    .line 24
-    .line 25
-    const-string v0, "uuremote://external/qrcodeLogin"
-
-    .line 26
-    .line 27
-    sput-object v0, Loa/b;->e:Ljava/lang/String;
-
-    .line 28
-    .line 29
-    sget-object v0, Lpa/b;->a:[Lpa/b;
-
-    .line 30
-    .line 31
-    sget-object v0, Lpa/b;->a:[Lpa/b;
-
-    .line 32
-    .line 33
-    const-string v0, "uuremote://external/purchase/member?tab=global_vip&source=%s"
-
-    .line 34
-    .line 35
-    sput-object v0, Loa/b;->f:Ljava/lang/String;
-
-    .line 36
-    .line 37
-    return-void
+    return-object p1
 .end method

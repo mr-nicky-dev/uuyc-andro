@@ -150,8 +150,8 @@ public final class MultipartBody extends RequestBody {
         String str2;
         sb2.append('\"');
         int length = str.length();
-        for (int i10 = 0; i10 < length; i10++) {
-            char cCharAt = str.charAt(i10);
+        for (int i7 = 0; i7 < length; i7++) {
+            char cCharAt = str.charAt(i7);
             if (cCharAt == '\n') {
                 str2 = "%0A";
             } else if (cCharAt != '\r') {
@@ -180,8 +180,8 @@ public final class MultipartBody extends RequestBody {
         }
         int size = this.parts.size();
         long j = 0;
-        for (int i10 = 0; i10 < size; i10++) {
-            Part part = this.parts.get(i10);
+        for (int i7 = 0; i7 < size; i7++) {
+            Part part = this.parts.get(i7);
             Headers headers = part.headers;
             RequestBody requestBody = part.body;
             bufferedSink.write(DASHDASH);
@@ -189,8 +189,8 @@ public final class MultipartBody extends RequestBody {
             bufferedSink.write(CRLF);
             if (headers != null) {
                 int size2 = headers.size();
-                for (int i11 = 0; i11 < size2; i11++) {
-                    bufferedSink.writeUtf8(headers.name(i11)).write(COLONSPACE).writeUtf8(headers.value(i11)).write(CRLF);
+                for (int i10 = 0; i10 < size2; i10++) {
+                    bufferedSink.writeUtf8(headers.name(i10)).write(COLONSPACE).writeUtf8(headers.value(i10)).write(CRLF);
                 }
             }
             MediaType mediaTypeContentType = requestBody.contentType();
@@ -246,8 +246,8 @@ public final class MultipartBody extends RequestBody {
         return this.contentType;
     }
 
-    public Part part(int i10) {
-        return this.parts.get(i10);
+    public Part part(int i7) {
+        return this.parts.get(i7);
     }
 
     public List<Part> parts() {

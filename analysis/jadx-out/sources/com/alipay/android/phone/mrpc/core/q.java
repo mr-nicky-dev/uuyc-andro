@@ -47,67 +47,67 @@ import org.apache.http.params.HttpParams;
 import org.apache.http.protocol.BasicHttpContext;
 import org.apache.http.protocol.HttpContext;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class q implements Callable<u> {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static final HttpRequestRetryHandler f22945e = new ad();
+    private static final HttpRequestRetryHandler f22175e = new ad();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public l f22946a;
+    public l f22176a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Context f22947b;
+    public Context f22177b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public o f22948c;
+    public o f22178c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public String f22949d;
+    public String f22179d;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private HttpUriRequest f22950f;
+    private HttpUriRequest f22180f;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private CookieManager f22953i;
+    private CookieManager f22183i;
     private AbstractHttpEntity j;
     private HttpHost k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private URL f22954l;
+    private URL f22184l;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    private String f22959q;
+    private String f22189q;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private HttpContext f22951g = new BasicHttpContext();
+    private HttpContext f22181g = new BasicHttpContext();
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private CookieStore f22952h = new BasicCookieStore();
+    private CookieStore f22182h = new BasicCookieStore();
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private int f22955m = 0;
+    private int f22185m = 0;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private boolean f22956n = false;
+    private boolean f22186n = false;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    private boolean f22957o = false;
+    private boolean f22187o = false;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private String f22958p = null;
+    private String f22188p = null;
 
     public q(l lVar, o oVar) {
-        this.f22946a = lVar;
-        this.f22947b = lVar.f22923a;
-        this.f22948c = oVar;
+        this.f22176a = lVar;
+        this.f22177b = lVar.f22153a;
+        this.f22178c = oVar;
     }
 
     private static long a(String[] strArr) {
         String str;
-        for (int i10 = 0; i10 < strArr.length; i10++) {
-            if ("max-age".equalsIgnoreCase(strArr[i10]) && (str = strArr[i10 + 1]) != null) {
+        for (int i7 = 0; i7 < strArr.length; i7++) {
+            if ("max-age".equalsIgnoreCase(strArr[i7]) && (str = strArr[i7 + 1]) != null) {
                 try {
                     return Long.parseLong(str);
                 } catch (Exception unused) {
@@ -137,31 +137,31 @@ public final class q implements Callable<u> {
     }
 
     private HttpUriRequest c() {
-        HttpUriRequest httpUriRequest = this.f22950f;
+        HttpUriRequest httpUriRequest = this.f22180f;
         if (httpUriRequest != null) {
             return httpUriRequest;
         }
         if (this.j == null) {
-            byte[] bArrB = this.f22948c.b();
-            String strB = this.f22948c.b("gzip");
+            byte[] bArrB = this.f22178c.b();
+            String strB = this.f22178c.b("gzip");
             if (bArrB != null) {
                 if (TextUtils.equals(strB, "true")) {
                     this.j = b.a(bArrB);
                 } else {
                     this.j = new ByteArrayEntity(bArrB);
                 }
-                this.j.setContentType(this.f22948c.c());
+                this.j.setContentType(this.f22178c.c());
             }
         }
         AbstractHttpEntity abstractHttpEntity = this.j;
         if (abstractHttpEntity != null) {
             HttpPost httpPost = new HttpPost(b());
             httpPost.setEntity(abstractHttpEntity);
-            this.f22950f = httpPost;
+            this.f22180f = httpPost;
         } else {
-            this.f22950f = new HttpGet(b());
+            this.f22180f = new HttpGet(b());
         }
-        return this.f22950f;
+        return this.f22180f;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -172,11 +172,11 @@ public final class q implements Callable<u> {
         HttpHost httpHost;
         while (true) {
             try {
-                NetworkInfo[] allNetworkInfo = ((ConnectivityManager) this.f22947b.getSystemService("connectivity")).getAllNetworkInfo();
+                NetworkInfo[] allNetworkInfo = ((ConnectivityManager) this.f22177b.getSystemService("connectivity")).getAllNetworkInfo();
                 if (allNetworkInfo != null) {
                     for (NetworkInfo networkInfo : allNetworkInfo) {
                         if (networkInfo != null && networkInfo.isAvailable() && networkInfo.isConnectedOrConnecting()) {
-                            ArrayList<Header> arrayListD = this.f22948c.d();
+                            ArrayList<Header> arrayListD = this.f22178c.d();
                             if (arrayListD != null && !arrayListD.isEmpty()) {
                                 Iterator<Header> it = arrayListD.iterator();
                                 while (it.hasNext()) {
@@ -185,14 +185,14 @@ public final class q implements Callable<u> {
                             }
                             b.a((HttpRequest) c());
                             b.b((HttpRequest) c());
-                            c().addHeader("cookie", i().getCookie(this.f22948c.a()));
-                            this.f22951g.setAttribute("http.cookie-store", this.f22952h);
-                            this.f22946a.a().a(f22945e);
+                            c().addHeader("cookie", i().getCookie(this.f22178c.a()));
+                            this.f22181g.setAttribute("http.cookie-store", this.f22182h);
+                            this.f22176a.a().a(f22175e);
                             long jCurrentTimeMillis = System.currentTimeMillis();
                             f();
-                            this.f22950f.getURI().toString();
-                            HttpParams params = this.f22946a.a().getParams();
-                            NetworkInfo activeNetworkInfo = ((ConnectivityManager) this.f22947b.getSystemService("connectivity")).getActiveNetworkInfo();
+                            this.f22180f.getURI().toString();
+                            HttpParams params = this.f22176a.a().getParams();
+                            NetworkInfo activeNetworkInfo = ((ConnectivityManager) this.f22177b.getSystemService("connectivity")).getActiveNetworkInfo();
                             HttpHost httpHost2 = null;
                             if (activeNetworkInfo == null || !activeNetworkInfo.isAvailable()) {
                                 httpHost = null;
@@ -219,10 +219,10 @@ public final class q implements Callable<u> {
                             if (g() == 80) {
                                 httpHost3 = new HttpHost(h().getHost());
                             }
-                            HttpResponse httpResponseExecute = this.f22946a.a().execute(httpHost3, this.f22950f, this.f22951g);
-                            this.f22946a.b(System.currentTimeMillis() - jCurrentTimeMillis);
-                            List<Cookie> cookies = this.f22952h.getCookies();
-                            if (this.f22948c.e()) {
+                            HttpResponse httpResponseExecute = this.f22176a.a().execute(httpHost3, this.f22180f, this.f22181g);
+                            this.f22176a.b(System.currentTimeMillis() - jCurrentTimeMillis);
+                            List<Cookie> cookies = this.f22182h.getCookies();
+                            if (this.f22178c.e()) {
                                 i().removeAllCookie();
                             }
                             if (!cookies.isEmpty()) {
@@ -235,7 +235,7 @@ public final class q implements Callable<u> {
                                         sb2.append("; domain=");
                                         sb2.append(cookie.getDomain());
                                         sb2.append(cookie.isSecure() ? "; Secure" : "");
-                                        i().setCookie(this.f22948c.a(), sb2.toString());
+                                        i().setCookie(this.f22178c.a(), sb2.toString());
                                         CookieSyncManager.getInstance().sync();
                                     }
                                 }
@@ -252,7 +252,7 @@ public final class q implements Callable<u> {
                                 } catch (Exception unused) {
                                 }
                             }
-                            if (this.f22948c.a() != null && !TextUtils.isEmpty(f())) {
+                            if (this.f22178c.a() != null && !TextUtils.isEmpty(f())) {
                                 f();
                             }
                             return uVarA;
@@ -262,7 +262,7 @@ public final class q implements Callable<u> {
                 throw new HttpException(1, "The network is not available");
             } catch (HttpException e5) {
                 e();
-                if (this.f22948c.f() != null) {
+                if (this.f22178c.f() != null) {
                     e5.getCode();
                     e5.getMsg();
                 }
@@ -270,15 +270,15 @@ public final class q implements Callable<u> {
                 throw e5;
             } catch (NullPointerException e8) {
                 e();
-                int i10 = this.f22955m;
-                if (i10 > 0) {
+                int i7 = this.f22185m;
+                if (i7 > 0) {
                     e8.toString();
                     throw new HttpException(0, String.valueOf(e8));
                 }
-                this.f22955m = i10 + 1;
+                this.f22185m = i7 + 1;
             } catch (SocketTimeoutException e10) {
                 e();
-                if (this.f22948c.f() != null) {
+                if (this.f22178c.f() != null) {
                     e10.toString();
                 }
                 e10.toString();
@@ -287,69 +287,69 @@ public final class q implements Callable<u> {
                 throw new RuntimeException("Url parser error!", e11.getCause());
             } catch (UnknownHostException e12) {
                 e();
-                if (this.f22948c.f() != null) {
+                if (this.f22178c.f() != null) {
                     e12.toString();
                 }
                 e12.toString();
                 throw new HttpException(9, String.valueOf(e12));
             } catch (SSLHandshakeException e13) {
                 e();
-                if (this.f22948c.f() != null) {
+                if (this.f22178c.f() != null) {
                     e13.toString();
                 }
                 e13.toString();
                 throw new HttpException(2, String.valueOf(e13));
             } catch (SSLPeerUnverifiedException e14) {
                 e();
-                if (this.f22948c.f() != null) {
+                if (this.f22178c.f() != null) {
                     e14.toString();
                 }
                 e14.toString();
                 throw new HttpException(2, String.valueOf(e14));
             } catch (SSLException e15) {
                 e();
-                if (this.f22948c.f() != null) {
+                if (this.f22178c.f() != null) {
                     e15.toString();
                 }
                 e15.toString();
                 throw new HttpException(6, String.valueOf(e15));
             } catch (NoHttpResponseException e16) {
                 e();
-                if (this.f22948c.f() != null) {
+                if (this.f22178c.f() != null) {
                     e16.toString();
                 }
                 e16.toString();
                 throw new HttpException(5, String.valueOf(e16));
             } catch (ConnectionPoolTimeoutException e17) {
                 e();
-                if (this.f22948c.f() != null) {
+                if (this.f22178c.f() != null) {
                     e17.toString();
                 }
                 e17.toString();
                 throw new HttpException(3, String.valueOf(e17));
             } catch (ConnectTimeoutException e18) {
                 e();
-                if (this.f22948c.f() != null) {
+                if (this.f22178c.f() != null) {
                     e18.toString();
                 }
                 e18.toString();
                 throw new HttpException(3, String.valueOf(e18));
             } catch (HttpHostConnectException e19) {
                 e();
-                if (this.f22948c.f() != null) {
+                if (this.f22178c.f() != null) {
                     e19.toString();
                 }
                 throw new HttpException(8, String.valueOf(e19));
             } catch (IOException e20) {
                 e();
-                if (this.f22948c.f() != null) {
+                if (this.f22178c.f() != null) {
                     e20.toString();
                 }
                 e20.toString();
                 throw new HttpException(6, String.valueOf(e20));
             } catch (Exception e21) {
                 e();
-                if (this.f22948c.f() != null) {
+                if (this.f22178c.f() != null) {
                     e21.toString();
                 }
                 throw new HttpException(0, String.valueOf(e21));
@@ -358,18 +358,18 @@ public final class q implements Callable<u> {
     }
 
     private void e() {
-        HttpUriRequest httpUriRequest = this.f22950f;
+        HttpUriRequest httpUriRequest = this.f22180f;
         if (httpUriRequest != null) {
             httpUriRequest.abort();
         }
     }
 
     private String f() {
-        if (!TextUtils.isEmpty(this.f22959q)) {
-            return this.f22959q;
+        if (!TextUtils.isEmpty(this.f22189q)) {
+            return this.f22189q;
         }
-        String strB = this.f22948c.b("operationType");
-        this.f22959q = strB;
+        String strB = this.f22178c.b("operationType");
+        this.f22189q = strB;
         return strB;
     }
 
@@ -379,22 +379,22 @@ public final class q implements Callable<u> {
     }
 
     private URL h() {
-        URL url = this.f22954l;
+        URL url = this.f22184l;
         if (url != null) {
             return url;
         }
-        URL url2 = new URL(this.f22948c.a());
-        this.f22954l = url2;
+        URL url2 = new URL(this.f22178c.a());
+        this.f22184l = url2;
         return url2;
     }
 
     private CookieManager i() {
-        CookieManager cookieManager = this.f22953i;
+        CookieManager cookieManager = this.f22183i;
         if (cookieManager != null) {
             return cookieManager;
         }
         CookieManager cookieManager2 = CookieManager.getInstance();
-        this.f22953i = cookieManager2;
+        this.f22183i = cookieManager2;
         return cookieManager2;
     }
 
@@ -407,8 +407,8 @@ public final class q implements Callable<u> {
     }
 
     private URI b() {
-        String strA = this.f22948c.a();
-        String str = this.f22949d;
+        String strA = this.f22178c.a();
+        String str = this.f22179d;
         if (str != null) {
             strA = str;
         }
@@ -419,10 +419,10 @@ public final class q implements Callable<u> {
     }
 
     public final o a() {
-        return this.f22948c;
+        return this.f22178c;
     }
 
-    private u a(HttpResponse httpResponse, int i10, String str) throws Throwable {
+    private u a(HttpResponse httpResponse, int i7, String str) throws Throwable {
         String str2;
         Thread.currentThread().getId();
         HttpEntity entity = httpResponse.getEntity();
@@ -441,10 +441,10 @@ public final class q implements Callable<u> {
                 long jCurrentTimeMillis = System.currentTimeMillis();
                 a(entity, byteArrayOutputStream2);
                 byte[] byteArray = byteArrayOutputStream2.toByteArray();
-                this.f22957o = false;
-                this.f22946a.c(System.currentTimeMillis() - jCurrentTimeMillis);
-                this.f22946a.a(byteArray.length);
-                p pVar = new p(a(httpResponse), i10, str, byteArray);
+                this.f22187o = false;
+                this.f22176a.c(System.currentTimeMillis() - jCurrentTimeMillis);
+                this.f22176a.a(byteArray.length);
+                p pVar = new p(a(httpResponse), i7, str, byteArray);
                 long jB = b(httpResponse);
                 Header contentType = httpResponse.getEntity().getContentType();
                 if (contentType != null) {
@@ -497,12 +497,12 @@ public final class q implements Callable<u> {
             try {
                 byte[] bArr = new byte[2048];
                 while (true) {
-                    int i10 = inputStreamA.read(bArr);
-                    if (i10 == -1 || this.f22948c.h()) {
+                    int i7 = inputStreamA.read(bArr);
+                    if (i7 == -1 || this.f22178c.h()) {
                         break;
                     }
-                    outputStream.write(bArr, 0, i10);
-                    this.f22948c.f();
+                    outputStream.write(bArr, 0, i7);
+                    this.f22178c.f();
                 }
                 outputStream.flush();
                 r.a(inputStreamA);

@@ -6,17 +6,17 @@ import com.xiaomi.push.fe;
 import com.xiaomi.push.ix;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class as {
-    public abstract fe a(Context context, int i10, String str, Map<String, String> map);
+    public abstract fe a(Context context, int i7, String str, Map<String, String> map);
 
-    public abstract void a(ix ixVar, Map<String, String> map, int i10, Notification notification);
+    public abstract void a(ix ixVar, Map<String, String> map, int i7, Notification notification);
 
     public abstract void a(String str);
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public abstract boolean m802a(Context context, int i10, String str, Map<String, String> map);
+    public abstract boolean m801a(Context context, int i7, String str, Map<String, String> map);
 
-    public abstract boolean a(Map<String, String> map, int i10, Notification notification);
+    public abstract boolean a(Map<String, String> map, int i7, Notification notification);
 }

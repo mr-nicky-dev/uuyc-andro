@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/ScreenshotEventProcessor;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/B;
@@ -11,7 +11,7 @@
 
 .field public final b:Lio/sentry/android/core/F;
 
-.field public final c:LKf/m;
+.field public final c:LMf/l;
 
 
 # direct methods
@@ -28,7 +28,7 @@
 
     .line 5
     .line 6
-    invoke-static {p1, v0}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 7
     .line 8
@@ -41,7 +41,7 @@
 
     .line 12
     .line 13
-    new-instance p2, LKf/m;
+    new-instance p2, LMf/l;
 
     .line 14
     .line 15
@@ -52,12 +52,12 @@
     const/4 v2, 0x3
 
     .line 18
-    invoke-direct {p2, v0, v1, v2}, LKf/m;-><init>(JI)V
+    invoke-direct {p2, v0, v1, v2}, LMf/l;-><init>(JI)V
 
     .line 19
     .line 20
     .line 21
-    iput-object p2, p0, Lio/sentry/android/core/ScreenshotEventProcessor;->c:LKf/m;
+    iput-object p2, p0, Lio/sentry/android/core/ScreenshotEventProcessor;->c:LMf/l;
 
     .line 22
     .line 23
@@ -77,7 +77,7 @@
 
     .line 30
     .line 31
-    invoke-static {p1}, LZ4/a;->p(Ljava/lang/String;)V
+    invoke-static {p1}, Lfb/a;->e(Ljava/lang/String;)V
 
     .line 32
     .line 33
@@ -148,7 +148,7 @@
 
     .line 27
     .line 28
-    invoke-interface {p2, v0, v1, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p2, v0, v1, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 29
     .line 30
@@ -200,7 +200,7 @@
 
     .line 50
     .line 51
-    invoke-static {p2}, LY4/b;->x(Lio/sentry/G;)Z
+    invoke-static {p2}, Landroidx/leanback/widget/f0;->K(Lio/sentry/G;)Z
 
     .line 52
     .line 53
@@ -217,11 +217,11 @@
     .line 58
     .line 59
     :cond_3
-    iget-object v4, p0, Lio/sentry/android/core/ScreenshotEventProcessor;->c:LKf/m;
+    iget-object v4, p0, Lio/sentry/android/core/ScreenshotEventProcessor;->c:LMf/l;
 
     .line 60
     .line 61
-    invoke-virtual {v4}, LKf/m;->b()Z
+    invoke-virtual {v4}, LMf/l;->b()Z
 
     .line 62
     .line 63
@@ -308,7 +308,7 @@
 
     .line 104
     .line 105
-    invoke-interface {v0, v4, v5, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v4, v5, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 106
     .line 107
@@ -342,7 +342,7 @@
 
     .line 121
     .line 122
-    invoke-interface {v0, v4, v5, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v4, v5, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 123
     .line 124
@@ -376,7 +376,7 @@
 
     .line 138
     .line 139
-    invoke-interface {v0, v4, v5, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v4, v5, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 140
     .line 141
@@ -602,7 +602,7 @@
 
     .line 243
     .line 244
-    invoke-interface {v0, v7, v8, v5}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v0, v7, v8, v5}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_2
 
@@ -651,7 +651,7 @@
 
     .line 261
     .line 262
-    invoke-interface {v0, v4, v5, v2}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v0, v4, v5, v2}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 263
     .line 264
@@ -673,7 +673,7 @@
 
     .line 271
     .line 272
-    invoke-interface {v0, v4, v5, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v4, v5, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 273
     .line 274
@@ -694,7 +694,7 @@
 
     .line 281
     .line 282
-    invoke-interface {v0, v4, v5, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v4, v5, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 283
     .line 284
@@ -708,14 +708,14 @@
 
     .line 288
     :cond_d
-    new-instance v0, LM3/E;
+    new-instance v0, LM3/D;
 
     .line 289
     .line 290
     const/4 v2, 0x6
 
     .line 291
-    invoke-direct {v0, v2, p0, v3}, LM3/E;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v2, p0, v3}, LM3/D;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 292
     .line 293
@@ -724,7 +724,7 @@
 
     .line 295
     .line 296
-    invoke-direct {v2, v0}, Lio/sentry/a;-><init>(LM3/E;)V
+    invoke-direct {v2, v0}, Lio/sentry/a;-><init>(LM3/D;)V
 
     .line 297
     .line 298

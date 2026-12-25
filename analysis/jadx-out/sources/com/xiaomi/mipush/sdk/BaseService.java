@@ -8,21 +8,21 @@ import android.os.IBinder;
 import android.os.Message;
 import java.lang.ref.WeakReference;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class BaseService extends Service {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private a f30926a;
+    private a f30143a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a extends Handler {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private WeakReference<BaseService> f30927a;
+        private WeakReference<BaseService> f30144a;
 
         public a(WeakReference<BaseService> weakReference) {
-            this.f30927a = weakReference;
+            this.f30144a = weakReference;
         }
 
         public void a() {
@@ -36,11 +36,11 @@ public abstract class BaseService extends Service {
         public void handleMessage(Message message) {
             WeakReference<BaseService> weakReference;
             BaseService baseService;
-            if (message.what != 1001 || (weakReference = this.f30927a) == null || (baseService = weakReference.get()) == null) {
+            if (message.what != 1001 || (weakReference = this.f30144a) == null || (baseService = weakReference.get()) == null) {
                 return;
             }
             com.xiaomi.channel.commonutils.logger.b.c("TimeoutHandler " + baseService.toString() + " kill self");
-            if (!baseService.mo189a()) {
+            if (!baseService.mo188a()) {
                 baseService.stopSelf();
             } else {
                 com.xiaomi.channel.commonutils.logger.b.c("TimeoutHandler has job");
@@ -50,7 +50,7 @@ public abstract class BaseService extends Service {
     }
 
     /* JADX INFO: renamed from: a */
-    public abstract boolean mo189a();
+    public abstract boolean mo188a();
 
     @Override // android.app.Service
     public IBinder onBind(Intent intent) {
@@ -58,18 +58,18 @@ public abstract class BaseService extends Service {
     }
 
     @Override // android.app.Service
-    public void onStart(Intent intent, int i10) {
-        super.onStart(intent, i10);
-        if (this.f30926a == null) {
-            this.f30926a = new a(new WeakReference(this));
+    public void onStart(Intent intent, int i7) {
+        super.onStart(intent, i7);
+        if (this.f30143a == null) {
+            this.f30143a = new a(new WeakReference(this));
         }
-        this.f30926a.a();
+        this.f30143a.a();
     }
 
     @Override // android.app.Service
-    public int onStartCommand(Intent intent, int i10, int i11) {
-        int iOnStartCommand = super.onStartCommand(intent, i10, i11);
-        if (com.xiaomi.push.j.m671a((Context) this)) {
+    public int onStartCommand(Intent intent, int i7, int i10) {
+        int iOnStartCommand = super.onStartCommand(intent, i7, i10);
+        if (com.xiaomi.push.j.m670a((Context) this)) {
             return iOnStartCommand;
         }
         return 2;

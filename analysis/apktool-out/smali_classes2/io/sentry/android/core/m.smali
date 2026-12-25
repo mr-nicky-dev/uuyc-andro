@@ -1,6 +1,6 @@
 .class public final synthetic Lio/sentry/android/core/m;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/util/c;
@@ -29,7 +29,7 @@
 
 
 # virtual methods
-.method public e()Ljava/lang/Object;
+.method public c()Ljava/lang/Object;
     .locals 7
 
     .line 1
@@ -76,7 +76,7 @@
 
     .line 21
     .line 22
-    invoke-interface {v0, v1, v3, v4}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, v3, v4}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 23
     .line 24
@@ -155,7 +155,7 @@
     move-result-object v3
 
     .line 61
-    invoke-interface {v4, v5, v6, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v4, v5, v6, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -189,7 +189,7 @@
 
     .line 74
     .line 75
-    invoke-interface {v0, v3, v4, v1}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v0, v3, v4, v1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 76
     .line 77

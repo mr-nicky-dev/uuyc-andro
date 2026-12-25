@@ -1,74 +1,22 @@
 .class public final Lla/g;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-
-# instance fields
-.field public a:J
-
-.field public synthetic b:Ljava/lang/Object;
-
-.field public final synthetic c:Lla/h;
-
-.field public d:I
-
-
-# direct methods
-.method public constructor <init>(Lla/h;LEe/c;)V
-    .locals 0
-
-    .line 1
-    iput-object p1, p0, Lla/g;->c:Lla/h;
-
-    .line 2
-    .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-.end method
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final serializer()Lyf/b;
     .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Lyf/b;"
+        }
+    .end annotation
 
     .line 1
-    iput-object p1, p0, Lla/g;->b:Ljava/lang/Object;
+    sget-object v0, Lla/f;->a:Lla/f;
 
     .line 2
     .line 3
-    iget p1, p0, Lla/g;->d:I
-
-    .line 4
-    .line 5
-    const/high16 v0, -0x80000000
-
-    .line 6
-    .line 7
-    or-int/2addr p1, v0
-
-    .line 8
-    iput p1, p0, Lla/g;->d:I
-
-    .line 9
-    .line 10
-    iget-object p1, p0, Lla/g;->c:Lla/h;
-
-    .line 11
-    .line 12
-    const/4 v0, 0x0
-
-    .line 13
-    invoke-virtual {p1, v0, p0}, Lla/h;->a(Ljava/lang/String;LEe/c;)Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object p1
-
-    .line 17
-    return-object p1
+    return-object v0
 .end method

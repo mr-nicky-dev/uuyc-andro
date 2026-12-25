@@ -1,23 +1,24 @@
 package K0;
 
-import Cf.w;
+import Be.AbstractC0145e;
+import Ef.w;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class c extends p370ze.e implements I0.d {
+public class c extends AbstractC0145e implements I0.d {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final c f8091c = new c(m.f8114e, 0);
+    public static final c f8595c = new c(m.f8618e, 0);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final m f8092a;
+    public final m f8596a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f8093b;
+    public final int f8597b;
 
-    public c(m mVar, int i10) {
-        this.f8092a = mVar;
-        this.f8093b = i10;
+    public c(m mVar, int i7) {
+        this.f8596a = mVar;
+        this.f8597b = i7;
     }
 
     @Override // I0.d
@@ -27,17 +28,17 @@ public class c extends p370ze.e implements I0.d {
     }
 
     public final c b(Object obj, L0.a aVar) {
-        w wVarU = this.f8092a.u(obj, obj != null ? obj.hashCode() : 0, aVar, 0);
-        return wVarU == null ? this : new c((m) wVarU.f3606c, this.f8093b + wVarU.f3605b);
+        w wVarU = this.f8596a.u(obj, obj != null ? obj.hashCode() : 0, aVar, 0);
+        return wVarU == null ? this : new c((m) wVarU.f5966c, this.f8597b + wVarU.f5965b);
     }
 
     @Override // java.util.Map
     public boolean containsKey(Object obj) {
-        return this.f8092a.d(obj != null ? obj.hashCode() : 0, obj, 0);
+        return this.f8596a.d(obj != null ? obj.hashCode() : 0, obj, 0);
     }
 
     @Override // java.util.Map
     public Object get(Object obj) {
-        return this.f8092a.g(obj != null ? obj.hashCode() : 0, obj, 0);
+        return this.f8596a.g(obj != null ? obj.hashCode() : 0, obj, 0);
     }
 }

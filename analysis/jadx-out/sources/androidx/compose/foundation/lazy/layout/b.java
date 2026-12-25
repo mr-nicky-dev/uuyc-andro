@@ -1,35 +1,35 @@
 package androidx.compose.foundation.lazy.layout;
 
-import C0.C0259l;
+import C0.C0176l;
 import S0.p;
-import p061e0.EnumC1624b0;
-import p175m0.C2211f;
-import p175m0.InterfaceC2217l;
+import p062e0.EnumC1646a0;
+import p175m0.C2187f;
+import p175m0.InterfaceC2193l;
 import p175m0.N;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class b {
-    public static final p d(InterfaceC2217l interfaceC2217l, I4.c cVar, EnumC1624b0 enumC1624b0) {
-        return new LazyLayoutBeyondBoundsModifierElement(interfaceC2217l, cVar, enumC1624b0);
+    public static final p d(InterfaceC2193l interfaceC2193l, I4.d dVar, EnumC1646a0 enumC1646a0) {
+        return new LazyLayoutBeyondBoundsModifierElement(interfaceC2193l, dVar, enumC1646a0);
     }
 
-    public static final p e(p pVar, Ve.c cVar, N n4, EnumC1624b0 enumC1624b0, boolean z) {
-        return pVar.f(new LazyLayoutSemanticsModifier(cVar, n4, enumC1624b0, z));
+    public static final p e(p pVar, Xe.c cVar, N n4, EnumC1646a0 enumC1646a0, boolean z) {
+        return pVar.f(new LazyLayoutSemanticsModifier(cVar, n4, enumC1646a0, z));
     }
 
-    public Object a(int i10) {
-        C2211f c2211fG = b().g(i10);
-        return c2211fG.f41447c.getType().e(Integer.valueOf(i10 - c2211fG.f41445a));
+    public Object a(int i7) {
+        C2187f c2187fG = b().g(i7);
+        return c2187fG.f41264c.getType().f(Integer.valueOf(i7 - c2187fG.f41262a));
     }
 
-    public abstract C0259l b();
+    public abstract C0176l b();
 
-    public Object c(int i10) {
-        Object objE;
-        C2211f c2211fG = b().g(i10);
-        int i11 = i10 - c2211fG.f41445a;
-        Ne.d key = c2211fG.f41447c.getKey();
-        return (key == null || (objE = key.e(Integer.valueOf(i11))) == null) ? new DefaultLazyKey(i10) : objE;
+    public Object c(int i7) {
+        Object objF;
+        C2187f c2187fG = b().g(i7);
+        int i10 = i7 - c2187fG.f41262a;
+        Pe.d key = c2187fG.f41264c.getKey();
+        return (key == null || (objF = key.f(Integer.valueOf(i10))) == null) ? new DefaultLazyKey(i7) : objF;
     }
 }

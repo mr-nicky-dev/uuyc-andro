@@ -1,19 +1,18 @@
 .class public final LF1/E;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LF1/F;
+.implements LF1/G;
+.implements LF0/R0;
 
 
 # instance fields
-.field public final a:Ljava/lang/Object;
-
-.field public final b:Z
+.field public final a:LF1/d;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Object;Z)V
+.method public constructor <init>(LF1/d;)V
     .locals 0
 
     .line 1
@@ -22,14 +21,10 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, LF1/E;->a:Ljava/lang/Object;
+    iput-object p1, p0, LF1/E;->a:LF1/d;
 
     .line 5
     .line 6
-    iput-boolean p2, p0, LF1/E;->b:Z
-
-    .line 7
-    .line 8
     return-void
 .end method
 
@@ -39,10 +34,14 @@
     .locals 1
 
     .line 1
-    iget-boolean v0, p0, LF1/E;->b:Z
+    iget-object v0, p0, LF1/E;->a:LF1/d;
 
     .line 2
     .line 3
+    iget-boolean v0, v0, LF1/d;->e:Z
+
+    .line 4
+    .line 5
     return v0
 .end method
 
@@ -50,9 +49,17 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, LF1/E;->a:Ljava/lang/Object;
+    iget-object v0, p0, LF1/E;->a:LF1/d;
 
     .line 2
     .line 3
+    invoke-virtual {v0}, LF1/d;->getValue()Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
     return-object v0
 .end method

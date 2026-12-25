@@ -1,10 +1,10 @@
 .class public abstract Landroidx/compose/foundation/text/contextmenu/modifier/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method public static final a(LS0/p;LC0/k0;)LS0/p;
+.method public static final a(LS0/p;LC0/q0;)LS0/p;
     .locals 1
 
     .line 1
@@ -12,7 +12,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p1}, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;-><init>(LC0/k0;)V
+    invoke-direct {v0, p1}, Landroidx/compose/foundation/text/contextmenu/modifier/AddTextContextMenuDataComponentsWithContextElement;-><init>(LC0/q0;)V
 
     .line 4
     .line 5
@@ -28,7 +28,7 @@
     return-object p0
 .end method
 
-.method public static final b(LC0/Y;)LS0/p;
+.method public static final b(LC0/d0;)LS0/p;
     .locals 1
 
     .line 1
@@ -36,7 +36,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p0}, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;-><init>(LC0/Y;)V
+    invoke-direct {v0, p0}, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuGestureElement;-><init>(LC0/d0;)V
 
     .line 4
     .line 5
@@ -44,7 +44,7 @@
     return-object v0
 .end method
 
-.method public static final c(LS0/p;Lr8/b;LC0/Y;LC0/Z;LC0/X;)LS0/p;
+.method public static final c(LS0/p;Lx0/h;LC0/d0;LC0/e0;LC0/c0;)LS0/p;
     .locals 1
 
     .line 1
@@ -52,7 +52,7 @@
 
     .line 2
     .line 3
-    invoke-direct {v0, p1, p2, p3, p4}, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuToolbarHandlerElement;-><init>(Lr8/b;LC0/Y;LC0/Z;LC0/X;)V
+    invoke-direct {v0, p1, p2, p3, p4}, Landroidx/compose/foundation/text/contextmenu/modifier/TextContextMenuToolbarHandlerElement;-><init>(Lx0/h;LC0/d0;LC0/e0;LC0/c0;)V
 
     .line 4
     .line 5

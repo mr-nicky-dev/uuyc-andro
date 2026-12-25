@@ -10,25 +10,25 @@ import java.util.concurrent.TimeUnit;
 public class a implements Executor {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final ThreadPoolExecutor f26548a;
+    private final ThreadPoolExecutor f25777a;
 
     /* JADX INFO: renamed from: com.meizu.cloud.pushsdk.b.c.a$a, reason: collision with other inner class name */
     public static class C0018a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private static a f26549a = new a();
+        private static a f25778a = new a();
     }
 
     private a() {
-        this.f26548a = new ThreadPoolExecutor(0, NetworkUtil.UNAVAILABLE, 60L, TimeUnit.SECONDS, new SynchronousQueue(), new d().a("io-pool-%d").a());
+        this.f25777a = new ThreadPoolExecutor(0, NetworkUtil.UNAVAILABLE, 60L, TimeUnit.SECONDS, new SynchronousQueue(), new d().a("io-pool-%d").a());
     }
 
     public static a a() {
-        return C0018a.f26549a;
+        return C0018a.f25778a;
     }
 
     @Override // java.util.concurrent.Executor
     public void execute(Runnable runnable) {
-        this.f26548a.execute(runnable);
+        this.f25777a.execute(runnable);
     }
 }

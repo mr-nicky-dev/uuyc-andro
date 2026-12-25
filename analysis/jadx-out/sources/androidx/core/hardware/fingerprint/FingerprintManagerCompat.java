@@ -7,21 +7,21 @@ import android.os.Handler;
 import java.security.Signature;
 import javax.crypto.Cipher;
 import javax.crypto.Mac;
-import p251r2.a;
+import p250r2.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Deprecated
 public class FingerprintManagerCompat {
     private final Context mContext;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Api23Impl {
         private Api23Impl() {
         }
 
-        public static void authenticate(Object obj, Object obj2, CancellationSignal cancellationSignal, int i10, Object obj3, Handler handler) {
-            ((FingerprintManager) obj).authenticate((FingerprintManager.CryptoObject) obj2, cancellationSignal, i10, (FingerprintManager.AuthenticationCallback) obj3, handler);
+        public static void authenticate(Object obj, Object obj2, CancellationSignal cancellationSignal, int i7, Object obj3, Handler handler) {
+            ((FingerprintManager) obj).authenticate((FingerprintManager.CryptoObject) obj2, cancellationSignal, i7, (FingerprintManager.AuthenticationCallback) obj3, handler);
         }
 
         public static FingerprintManager.CryptoObject getCryptoObject(Object obj) {
@@ -77,7 +77,7 @@ public class FingerprintManagerCompat {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class AuthenticationResult {
         private final CryptoObject mCryptoObject;
 
@@ -109,8 +109,8 @@ public class FingerprintManagerCompat {
     private static FingerprintManager.AuthenticationCallback wrapCallback(final AuthenticationCallback authenticationCallback) {
         return new FingerprintManager.AuthenticationCallback() { // from class: androidx.core.hardware.fingerprint.FingerprintManagerCompat.1
             @Override // android.hardware.fingerprint.FingerprintManager.AuthenticationCallback
-            public void onAuthenticationError(int i10, CharSequence charSequence) {
-                authenticationCallback.onAuthenticationError(i10, charSequence);
+            public void onAuthenticationError(int i7, CharSequence charSequence) {
+                authenticationCallback.onAuthenticationError(i7, charSequence);
             }
 
             @Override // android.hardware.fingerprint.FingerprintManager.AuthenticationCallback
@@ -119,8 +119,8 @@ public class FingerprintManagerCompat {
             }
 
             @Override // android.hardware.fingerprint.FingerprintManager.AuthenticationCallback
-            public void onAuthenticationHelp(int i10, CharSequence charSequence) {
-                authenticationCallback.onAuthenticationHelp(i10, charSequence);
+            public void onAuthenticationHelp(int i7, CharSequence charSequence) {
+                authenticationCallback.onAuthenticationHelp(i7, charSequence);
             }
 
             @Override // android.hardware.fingerprint.FingerprintManager.AuthenticationCallback
@@ -134,10 +134,10 @@ public class FingerprintManagerCompat {
         return Api23Impl.wrapCryptoObject(cryptoObject);
     }
 
-    public void authenticate(CryptoObject cryptoObject, int i10, CancellationSignal cancellationSignal, AuthenticationCallback authenticationCallback, Handler handler) {
+    public void authenticate(CryptoObject cryptoObject, int i7, CancellationSignal cancellationSignal, AuthenticationCallback authenticationCallback, Handler handler) {
         FingerprintManager fingerprintManagerOrNull = getFingerprintManagerOrNull(this.mContext);
         if (fingerprintManagerOrNull != null) {
-            Api23Impl.authenticate(fingerprintManagerOrNull, wrapCryptoObject(cryptoObject), cancellationSignal, i10, wrapCallback(authenticationCallback), handler);
+            Api23Impl.authenticate(fingerprintManagerOrNull, wrapCryptoObject(cryptoObject), cancellationSignal, i7, wrapCallback(authenticationCallback), handler);
         }
     }
 
@@ -151,7 +151,7 @@ public class FingerprintManagerCompat {
         return fingerprintManagerOrNull != null && Api23Impl.isHardwareDetected(fingerprintManagerOrNull);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class CryptoObject {
         private final Cipher mCipher;
         private final Mac mMac;
@@ -189,19 +189,19 @@ public class FingerprintManagerCompat {
     }
 
     @Deprecated
-    public void authenticate(CryptoObject cryptoObject, int i10, a aVar, AuthenticationCallback authenticationCallback, Handler handler) {
+    public void authenticate(CryptoObject cryptoObject, int i7, a aVar, AuthenticationCallback authenticationCallback, Handler handler) {
         CancellationSignal cancellationSignal;
         if (aVar != null) {
             synchronized (aVar) {
                 try {
-                    if (aVar.f44572c == null) {
+                    if (aVar.f44826c == null) {
                         CancellationSignal cancellationSignal2 = new CancellationSignal();
-                        aVar.f44572c = cancellationSignal2;
-                        if (aVar.f44570a) {
+                        aVar.f44826c = cancellationSignal2;
+                        if (aVar.f44824a) {
                             cancellationSignal2.cancel();
                         }
                     }
-                    cancellationSignal = aVar.f44572c;
+                    cancellationSignal = aVar.f44826c;
                 } catch (Throwable th) {
                     throw th;
                 }
@@ -209,10 +209,10 @@ public class FingerprintManagerCompat {
         } else {
             cancellationSignal = null;
         }
-        authenticate(cryptoObject, i10, cancellationSignal, authenticationCallback, handler);
+        authenticate(cryptoObject, i7, cancellationSignal, authenticationCallback, handler);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class AuthenticationCallback {
         public void onAuthenticationFailed() {
         }
@@ -220,10 +220,10 @@ public class FingerprintManagerCompat {
         public void onAuthenticationSucceeded(AuthenticationResult authenticationResult) {
         }
 
-        public void onAuthenticationError(int i10, CharSequence charSequence) {
+        public void onAuthenticationError(int i7, CharSequence charSequence) {
         }
 
-        public void onAuthenticationHelp(int i10, CharSequence charSequence) {
+        public void onAuthenticationHelp(int i7, CharSequence charSequence) {
         }
     }
 }

@@ -1,21 +1,21 @@
 package L8;
 
-import Af.T;
+import Cf.T;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-@p330wf.h
+@p361yf.h
 public final class z {
     public static final y Companion = new y();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final w f8887a;
+    public final w f9161a;
 
-    public /* synthetic */ z(int i10, w wVar) {
-        if (1 == (i10 & 1)) {
-            this.f8887a = wVar;
+    public /* synthetic */ z(int i7, w wVar) {
+        if (1 == (i7 & 1)) {
+            this.f9161a = wVar;
         } else {
-            T.g(i10, 1, x.f8886a.getDescriptor());
+            T.g(i7, 1, x.f9160a.getDescriptor());
             throw null;
         }
     }
@@ -24,14 +24,14 @@ public final class z {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof z) && Oe.k.a(this.f8887a, ((z) obj).f8887a);
+        return (obj instanceof z) && Qe.k.a(this.f9161a, ((z) obj).f9161a);
     }
 
     public final int hashCode() {
-        return this.f8887a.f8885a.hashCode();
+        return this.f9161a.f9159a.hashCode();
     }
 
     public final String toString() {
-        return "Locales(default=" + this.f8887a + ")";
+        return "Locales(default=" + this.f9161a + ")";
     }
 }

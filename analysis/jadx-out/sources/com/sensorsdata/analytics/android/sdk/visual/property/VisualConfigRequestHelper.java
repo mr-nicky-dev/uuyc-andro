@@ -13,14 +13,14 @@ import com.sensorsdata.analytics.android.sdk.network.RequestHelper;
 import com.sensorsdata.analytics.android.sdk.util.AppInfoUtils;
 import com.sensorsdata.analytics.android.sdk.util.Dispatcher;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class VisualConfigRequestHelper {
     private static final String TAG = "SA.VP.VisualConfigRequestHelper";
     private volatile CountDownTimer mCountDownTimer;
 
     /* JADX INFO: renamed from: com.sensorsdata.analytics.android.sdk.visual.property.VisualConfigRequestHelper$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class AnonymousClass1 implements Runnable {
         final /* synthetic */ IApiCallback val$callback;
         final /* synthetic */ Context val$context;
@@ -55,10 +55,10 @@ public class VisualConfigRequestHelper {
                                 } else {
                                     new RequestHelper.Builder(HttpMethod.GET, requestUrl).callback(new HttpCallback.StringCallback() { // from class: com.sensorsdata.analytics.android.sdk.visual.property.VisualConfigRequestHelper.1.1.1
                                         @Override // com.sensorsdata.analytics.android.sdk.network.HttpCallback
-                                        public void onFailure(int i10, String str) {
-                                            if (i10 == 304 || i10 == 404 || i10 == 205) {
+                                        public void onFailure(int i7, String str) {
+                                            if (i7 == 304 || i7 == 404 || i7 == 205) {
                                                 VisualConfigRequestHelper.this.resetTimer();
-                                                if (i10 == 205) {
+                                                if (i7 == 205) {
                                                     VisualPropertiesManager.getInstance().save2Cache("");
                                                 }
                                                 SALog.i(VisualConfigRequestHelper.TAG, "requestVisualConfig return 304 Or 404");
@@ -100,7 +100,7 @@ public class VisualConfigRequestHelper {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface IApiCallback {
         void onSuccess(String str);
     }

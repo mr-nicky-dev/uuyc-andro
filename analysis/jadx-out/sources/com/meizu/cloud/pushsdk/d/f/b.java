@@ -9,13 +9,13 @@ public enum b {
 
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private final int f26984e;
+    private final int f26213e;
 
-    b(int i10) {
-        this.f26984e = i10;
+    b(int i7) {
+        this.f26213e = i7;
     }
 
     public int a() {
-        return this.f26984e;
+        return this.f26213e;
     }
 }

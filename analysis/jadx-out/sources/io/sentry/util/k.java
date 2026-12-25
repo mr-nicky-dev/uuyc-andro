@@ -2,12 +2,12 @@ package io.sentry.util;
 
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class k {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final char[] f39248a = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'};
+    public static final char[] f39539a = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'};
 
     static {
         long[] jArr = new long[128];
@@ -37,7 +37,7 @@ public abstract class k {
     }
 
     public static void a(char[] cArr, long j) {
-        char[] cArr2 = f39248a;
+        char[] cArr2 = f39539a;
         cArr[0] = cArr2[(int) (((-1152921504606846976L) & j) >>> 60)];
         cArr[1] = cArr2[(int) ((1080863910568919040L & j) >>> 56)];
         cArr[2] = cArr2[(int) ((67553994410557440L & j) >>> 52)];

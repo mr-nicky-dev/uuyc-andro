@@ -1,6 +1,6 @@
 .class public final Ln0/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lj1/a;
@@ -15,7 +15,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Le0/b0;->a:Le0/b0;
+    sget-object v0, Le0/a0;->a:Le0/a0;
 
     .line 2
     .line 3
@@ -33,49 +33,11 @@
 
 
 # virtual methods
-.method public final G(JJLCe/d;)Ljava/lang/Object;
-    .locals 0
-
-    .line 1
-    sget-object p1, Le0/b0;->a:Le0/b0;
-
-    .line 2
-    .line 3
-    sget-object p1, Le0/b0;->a:Le0/b0;
-
-    .line 4
-    .line 5
-    const/4 p1, 0x0
-
-    .line 6
-    const/4 p2, 0x1
-
-    .line 7
-    invoke-static {p3, p4, p1, p1, p2}, LN1/q;->a(JFFI)J
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-wide p1
-
-    .line 11
-    new-instance p3, LN1/q;
-
-    .line 12
-    .line 13
-    invoke-direct {p3, p1, p2}, LN1/q;-><init>(J)V
-
-    .line 14
-    .line 15
-    .line 16
-    return-object p3
-.end method
-
-.method public final O(IJ)J
+.method public final Q(IJ)J
     .locals 7
 
     .line 1
-    sget-object v0, Le0/b0;->a:Le0/b0;
+    sget-object v0, Le0/a0;->a:Le0/a0;
 
     .line 2
     .line 3
@@ -257,7 +219,7 @@
     move-result v3
 
     .line 86
-    invoke-static {v3, v0, v2}, Lt5/a;->u(FFF)F
+    invoke-static {v3, v0, v2}, Lw7/c;->m(FFF)F
 
     .line 87
     .line 88
@@ -272,7 +234,7 @@
 
     .line 92
     .line 93
-    invoke-virtual {p1, v0}, Le0/k;->d(F)F
+    invoke-virtual {p1, v0}, Le0/k;->e(F)F
 
     .line 94
     .line 95
@@ -283,7 +245,7 @@
     neg-float p1, p1
 
     .line 98
-    sget-object v0, Le0/b0;->a:Le0/b0;
+    sget-object v0, Le0/a0;->a:Le0/a0;
 
     .line 99
     .line 100
@@ -351,6 +313,44 @@
     return-wide p1
 .end method
 
+.method public final i(JJLEe/e;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    sget-object p1, Le0/a0;->a:Le0/a0;
+
+    .line 2
+    .line 3
+    sget-object p1, Le0/a0;->a:Le0/a0;
+
+    .line 4
+    .line 5
+    const/4 p1, 0x0
+
+    .line 6
+    const/4 p2, 0x1
+
+    .line 7
+    invoke-static {p3, p4, p1, p1, p2}, LN1/q;->a(JFFI)J
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-wide p1
+
+    .line 11
+    new-instance p3, LN1/q;
+
+    .line 12
+    .line 13
+    invoke-direct {p3, p1, p2}, LN1/q;-><init>(J)V
+
+    .line 14
+    .line 15
+    .line 16
+    return-object p3
+.end method
+
 .method public final z0(JJI)J
     .locals 0
 
@@ -362,7 +362,7 @@
 
     .line 3
     .line 4
-    sget-object p1, Le0/b0;->a:Le0/b0;
+    sget-object p1, Le0/a0;->a:Le0/a0;
 
     .line 5
     .line 6

@@ -7,7 +7,7 @@ import com.netease.push.proto.nano.ProtoClient;
 import com.netease.push.utils.PushLog;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ProtoClientWrapper {
     public static final byte GET_NEW_ID_TYPE = 1;
@@ -28,21 +28,19 @@ public class ProtoClientWrapper {
     public static final short TLS_FLAG = 1;
     public static final byte UNREGISTER_TYPE = 7;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface DataMarshal {
         byte[] Marshal();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class DevInfo implements DataMarshal {
         public String model = "";
         public String screen = "";
         public String os = "";
         public String osver = "";
         public String mac = "";
-
-        /* JADX INFO: renamed from: id, reason: collision with root package name */
-        public String f28010id = "";
+        public String id = "";
 
         public static DevInfo UnmarshalDevInfo(byte[] bArr) throws Exception {
             DevInfo devInfo = new DevInfo();
@@ -53,7 +51,7 @@ public class ProtoClientWrapper {
                 devInfo.os = from.os;
                 devInfo.osver = from.osver;
                 devInfo.mac = from.mac;
-                devInfo.f28010id = from.f28015id;
+                devInfo.id = from.id;
                 return devInfo;
             } catch (Exception e5) {
                 PushLog.e("AndroidPush", "parse data error:" + Arrays.toString(bArr));
@@ -73,16 +71,14 @@ public class ProtoClientWrapper {
             pbDevInfo.os = this.os;
             pbDevInfo.osver = this.osver;
             pbDevInfo.mac = this.mac;
-            pbDevInfo.f28015id = this.f28010id;
+            pbDevInfo.id = this.id;
             return f.toByteArray(pbDevInfo);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class DevServiceInfo implements DataMarshal {
-
-        /* JADX INFO: renamed from: id, reason: collision with root package name */
-        public String f28011id;
+        public String id;
         public String service;
         public long time;
 
@@ -94,7 +90,7 @@ public class ProtoClientWrapper {
             DevServiceInfo devServiceInfo = new DevServiceInfo();
             try {
                 ProtoClient.PbDevServiceInfo from = ProtoClient.PbDevServiceInfo.parseFrom(bArr);
-                devServiceInfo.f28011id = from.f28016id;
+                devServiceInfo.id = from.id;
                 devServiceInfo.service = from.service;
                 devServiceInfo.time = from.time;
                 return devServiceInfo;
@@ -107,18 +103,16 @@ public class ProtoClientWrapper {
         @Override // com.netease.push.proto.ProtoClientWrapper.DataMarshal
         public byte[] Marshal() {
             ProtoClient.PbDevServiceInfo pbDevServiceInfo = new ProtoClient.PbDevServiceInfo();
-            pbDevServiceInfo.f28016id = this.f28011id;
+            pbDevServiceInfo.id = this.id;
             pbDevServiceInfo.service = this.service;
             pbDevServiceInfo.time = this.time;
             return f.toByteArray(pbDevServiceInfo);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class DevServiceInfos implements DataMarshal {
-
-        /* JADX INFO: renamed from: id, reason: collision with root package name */
-        public String f28012id;
+        public String id;
         public String key;
         public ServiceInfo[] serviceInfos;
         public String ver;
@@ -131,14 +125,14 @@ public class ProtoClientWrapper {
             DevServiceInfos devServiceInfos = new DevServiceInfos();
             try {
                 ProtoClient.PbLoginInfo from = ProtoClient.PbLoginInfo.parseFrom(bArr);
-                devServiceInfos.f28012id = from.f28017id;
+                devServiceInfos.id = from.id;
                 devServiceInfos.ver = from.ver;
                 devServiceInfos.key = from.key;
                 int length = from.serviceinfos.length;
                 devServiceInfos.serviceInfos = new ServiceInfo[length];
-                for (int i10 = 0; i10 < length; i10++) {
-                    ServiceInfo serviceInfo = devServiceInfos.serviceInfos[i10];
-                    ProtoClient.PbServiceInfo pbServiceInfo = from.serviceinfos[i10];
+                for (int i7 = 0; i7 < length; i7++) {
+                    ServiceInfo serviceInfo = devServiceInfos.serviceInfos[i7];
+                    ProtoClient.PbServiceInfo pbServiceInfo = from.serviceinfos[i7];
                     serviceInfo.service = pbServiceInfo.service;
                     serviceInfo.time = pbServiceInfo.time;
                 }
@@ -152,8 +146,8 @@ public class ProtoClientWrapper {
         @Override // com.netease.push.proto.ProtoClientWrapper.DataMarshal
         public byte[] Marshal() {
             ProtoClient.PbLoginInfo pbLoginInfo = new ProtoClient.PbLoginInfo();
-            if (!TextUtils.isEmpty(this.f28012id)) {
-                pbLoginInfo.f28017id = this.f28012id;
+            if (!TextUtils.isEmpty(this.id)) {
+                pbLoginInfo.id = this.id;
             }
             if (!TextUtils.isEmpty(this.ver)) {
                 pbLoginInfo.ver = this.ver;
@@ -163,16 +157,16 @@ public class ProtoClientWrapper {
             }
             int length = this.serviceInfos.length;
             pbLoginInfo.serviceinfos = new ProtoClient.PbServiceInfo[length];
-            for (int i10 = 0; i10 < length; i10++) {
-                pbLoginInfo.serviceinfos[i10] = new ProtoClient.PbServiceInfo();
-                pbLoginInfo.serviceinfos[i10].service = new String(this.serviceInfos[i10].service);
-                pbLoginInfo.serviceinfos[i10].time = this.serviceInfos[i10].time;
+            for (int i7 = 0; i7 < length; i7++) {
+                pbLoginInfo.serviceinfos[i7] = new ProtoClient.PbServiceInfo();
+                pbLoginInfo.serviceinfos[i7].service = new String(this.serviceInfos[i7].service);
+                pbLoginInfo.serviceinfos[i7].time = this.serviceInfos[i7].time;
             }
             return f.toByteArray(pbLoginInfo);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Message implements DataMarshal {
         public String channelId;
         public String channelName;
@@ -242,11 +236,9 @@ public class ProtoClientWrapper {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class MessageInfo implements DataMarshal {
-
-        /* JADX INFO: renamed from: id, reason: collision with root package name */
-        public String f28013id;
+        public String id;
         public Message[] messages;
 
         private void patchPlaceholder() {
@@ -257,11 +249,11 @@ public class ProtoClientWrapper {
             MessageInfo messageInfo = new MessageInfo();
             try {
                 ProtoClient.PbMessageInfo from = ProtoClient.PbMessageInfo.parseFrom(bArr);
-                messageInfo.f28013id = from.f28018id;
+                messageInfo.id = from.id;
                 int length = from.messages.length;
                 messageInfo.messages = new Message[length];
-                for (int i10 = 0; i10 < length; i10++) {
-                    messageInfo.messages[i10] = Message.UnmarshalMessage(from.messages[i10]);
+                for (int i7 = 0; i7 < length; i7++) {
+                    messageInfo.messages[i7] = Message.UnmarshalMessage(from.messages[i7]);
                 }
                 return messageInfo;
             } catch (Exception e5) {
@@ -276,16 +268,14 @@ public class ProtoClientWrapper {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class NewIdInfo implements DataMarshal {
-
-        /* JADX INFO: renamed from: id, reason: collision with root package name */
-        public String f28014id;
+        public String id;
 
         public static NewIdInfo UnmarshalNewIdInfo(byte[] bArr) throws Exception {
             NewIdInfo newIdInfo = new NewIdInfo();
             try {
-                newIdInfo.f28014id = ProtoClient.PbNewIdInfo.parseFrom(bArr).f28019id;
+                newIdInfo.id = ProtoClient.PbNewIdInfo.parseFrom(bArr).id;
                 return newIdInfo;
             } catch (Exception e5) {
                 PushLog.e("AndroidPush", "parse data error:" + Arrays.toString(bArr));
@@ -300,12 +290,12 @@ public class ProtoClientWrapper {
         @Override // com.netease.push.proto.ProtoClientWrapper.DataMarshal
         public byte[] Marshal() {
             ProtoClient.PbNewIdInfo pbNewIdInfo = new ProtoClient.PbNewIdInfo();
-            pbNewIdInfo.f28019id = this.f28014id;
+            pbNewIdInfo.id = this.id;
             return f.toByteArray(pbNewIdInfo);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class ServiceInfo {
         public String service;
         public long time;
@@ -315,8 +305,8 @@ public class ProtoClientWrapper {
         }
     }
 
-    public static int BytesToUint16(byte[] bArr, int i10) {
-        return ((bArr[i10] & 255) << 8) + (bArr[i10 + 1] & 255);
+    public static int BytesToUint16(byte[] bArr, int i7) {
+        return ((bArr[i7] & 255) << 8) + (bArr[i7 + 1] & 255);
     }
 
     public static final byte[] MarshalObject(byte b4, DataMarshal dataMarshal) {
@@ -333,9 +323,9 @@ public class ProtoClientWrapper {
         return bArr;
     }
 
-    public static void Uint16ToBytes(byte[] bArr, int i10, int i11) {
-        bArr[i10] = (byte) (((65535 & i11) >> 8) & 255);
-        bArr[i10 + 1] = (byte) (i11 & 255);
+    public static void Uint16ToBytes(byte[] bArr, int i7, int i10) {
+        bArr[i7] = (byte) (((65535 & i10) >> 8) & 255);
+        bArr[i7 + 1] = (byte) (i10 & 255);
     }
 
     public static Packet UnmarshalPacket(byte[] bArr) {
@@ -377,7 +367,7 @@ public class ProtoClientWrapper {
         PushLog.i(TAG, "PatchPlaceholder");
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Packet {
         public byte[] data;
         public int length;

@@ -3,35 +3,35 @@ package Y6;
 import com.google.gson.y;
 import com.google.gson.z;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class q implements z {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ Class f16071a;
+    public final /* synthetic */ Class f16070a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Class f16072b;
+    public final /* synthetic */ Class f16071b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ y f16073c;
+    public final /* synthetic */ y f16072c;
 
     public q(Class cls, Class cls2, y yVar) {
-        this.f16071a = cls;
-        this.f16072b = cls2;
-        this.f16073c = yVar;
+        this.f16070a = cls;
+        this.f16071b = cls2;
+        this.f16072c = yVar;
     }
 
     @Override // com.google.gson.z
-    public final y a(p295u8.a aVar, p039c7.a aVar2) {
-        Class cls = aVar2.f22480a;
-        if (cls == this.f16071a || cls == this.f16072b) {
-            return this.f16073c;
+    public final y a(p296u8.a aVar, p039c7.a aVar2) {
+        Class cls = aVar2.f21766a;
+        if (cls == this.f16070a || cls == this.f16071b) {
+            return this.f16072c;
         }
         return null;
     }
 
     public final String toString() {
-        return "Factory[type=" + this.f16072b.getName() + "+" + this.f16071a.getName() + ",adapter=" + this.f16073c + "]";
+        return "Factory[type=" + this.f16071b.getName() + "+" + this.f16070a.getName() + ",adapter=" + this.f16072c + "]";
     }
 }

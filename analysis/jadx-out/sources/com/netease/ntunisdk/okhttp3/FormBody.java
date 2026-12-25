@@ -67,13 +67,13 @@ public final class FormBody extends RequestBody {
     private long writeOrCountBytes(@Nullable BufferedSink bufferedSink, boolean z) {
         Buffer buffer = z ? new Buffer() : bufferedSink.buffer();
         int size = this.encodedNames.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            if (i10 > 0) {
+        for (int i7 = 0; i7 < size; i7++) {
+            if (i7 > 0) {
                 buffer.writeByte(38);
             }
-            buffer.writeUtf8(this.encodedNames.get(i10));
+            buffer.writeUtf8(this.encodedNames.get(i7));
             buffer.writeByte(61);
-            buffer.writeUtf8(this.encodedValues.get(i10));
+            buffer.writeUtf8(this.encodedValues.get(i7));
         }
         if (!z) {
             return 0L;
@@ -93,24 +93,24 @@ public final class FormBody extends RequestBody {
         return CONTENT_TYPE;
     }
 
-    public String encodedName(int i10) {
-        return this.encodedNames.get(i10);
+    public String encodedName(int i7) {
+        return this.encodedNames.get(i7);
     }
 
-    public String encodedValue(int i10) {
-        return this.encodedValues.get(i10);
+    public String encodedValue(int i7) {
+        return this.encodedValues.get(i7);
     }
 
-    public String name(int i10) {
-        return HttpUrl.percentDecode(encodedName(i10), true);
+    public String name(int i7) {
+        return HttpUrl.percentDecode(encodedName(i7), true);
     }
 
     public int size() {
         return this.encodedNames.size();
     }
 
-    public String value(int i10) {
-        return HttpUrl.percentDecode(encodedValue(i10), true);
+    public String value(int i7) {
+        return HttpUrl.percentDecode(encodedValue(i7), true);
     }
 
     @Override // com.netease.ntunisdk.okhttp3.RequestBody

@@ -14,38 +14,38 @@ import android.text.TextUtils;
 import android.widget.RemoteViews;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ff extends fg {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f31309a;
+    private int f30526a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private PendingIntent f335a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private int f31310b;
+    private int f30527b;
 
     /* JADX INFO: renamed from: b, reason: collision with other field name */
     private Bitmap f336b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private int f31311c;
+    private int f30528c;
 
     /* JADX INFO: renamed from: c, reason: collision with other field name */
     private CharSequence f337c;
 
-    public ff(Context context, int i10, String str) {
-        super(context, i10, str);
-        this.f31309a = 16777216;
-        this.f31310b = 16777216;
-        this.f31311c = 16777216;
+    public ff(Context context, int i7, String str) {
+        super(context, i7, str);
+        this.f30526a = 16777216;
+        this.f30527b = 16777216;
+        this.f30528c = 16777216;
     }
 
     @Override // com.xiaomi.push.fg
     /* JADX INFO: renamed from: a */
-    public String mo484a() {
+    public String mo483a() {
         return "notification_colorful";
     }
 
@@ -55,12 +55,12 @@ public class ff extends fg {
     }
 
     public ff c(String str) {
-        if (m487b() && !TextUtils.isEmpty(str)) {
+        if (m486b() && !TextUtils.isEmpty(str)) {
             try {
-                this.f31311c = Color.parseColor(str);
+                this.f30528c = Color.parseColor(str);
                 return this;
             } catch (Exception unused) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("parse colorful notification image text color error");
+                com.xiaomi.channel.commonutils.logger.b.m164a("parse colorful notification image text color error");
             }
         }
         return this;
@@ -68,8 +68,8 @@ public class ff extends fg {
 
     @Override // com.xiaomi.push.fg
     /* JADX INFO: renamed from: a */
-    public boolean mo478a() {
-        if (!j.m670a()) {
+    public boolean mo477a() {
+        if (!j.m669a()) {
             return false;
         }
         Resources resources = a().getResources();
@@ -78,19 +78,19 @@ public class ff extends fg {
     }
 
     public ff b(String str) {
-        if (m487b() && !TextUtils.isEmpty(str)) {
+        if (m486b() && !TextUtils.isEmpty(str)) {
             try {
-                this.f31309a = Color.parseColor(str);
+                this.f30526a = Color.parseColor(str);
                 return this;
             } catch (Exception unused) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("parse colorful notification bg color error");
+                com.xiaomi.channel.commonutils.logger.b.m164a("parse colorful notification bg color error");
             }
         }
         return this;
     }
 
     public ff a(CharSequence charSequence, PendingIntent pendingIntent) {
-        if (m487b()) {
+        if (m486b()) {
             super.addAction(0, charSequence, pendingIntent);
             this.f337c = charSequence;
             this.f335a = pendingIntent;
@@ -100,13 +100,13 @@ public class ff extends fg {
 
     @Override // com.xiaomi.push.fe
     /* JADX INFO: renamed from: a */
-    public ff mo479a(String str) {
-        if (m487b() && !TextUtils.isEmpty(str)) {
+    public ff mo478a(String str) {
+        if (m486b() && !TextUtils.isEmpty(str)) {
             try {
-                this.f31310b = Color.parseColor(str);
+                this.f30527b = Color.parseColor(str);
                 return this;
             } catch (Exception unused) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("parse colorful notification button bg color error");
+                com.xiaomi.channel.commonutils.logger.b.m164a("parse colorful notification button bg color error");
             }
         }
         return this;
@@ -115,105 +115,105 @@ public class ff extends fg {
     @Override // com.xiaomi.push.fg
     /* JADX INFO: renamed from: a */
     public ff setLargeIcon(Bitmap bitmap) {
-        if (m487b() && bitmap != null) {
+        if (m486b() && bitmap != null) {
             if (bitmap.getWidth() == 984 && bitmap.getHeight() >= 177 && bitmap.getHeight() <= 207) {
                 this.f336b = bitmap;
                 return this;
             }
-            com.xiaomi.channel.commonutils.logger.b.m165a("colorful notification bg image resolution error, must [984*177, 984*207]");
+            com.xiaomi.channel.commonutils.logger.b.m164a("colorful notification bg image resolution error, must [984*177, 984*207]");
         }
         return this;
     }
 
     @Override // com.xiaomi.push.fg, com.xiaomi.push.fe
     /* JADX INFO: renamed from: a */
-    public void mo477a() {
-        if (m487b()) {
-            super.mo477a();
+    public void mo476a() {
+        if (m486b()) {
+            super.mo476a();
             Resources resources = a().getResources();
             String packageName = a().getPackageName();
             int iA = a(resources, "icon", "id", packageName);
             if (((fg) this).f338a == null) {
                 a(iA);
             } else {
-                m483a().setImageViewBitmap(iA, ((fg) this).f338a);
+                m482a().setImageViewBitmap(iA, ((fg) this).f338a);
             }
             int iA2 = a(resources, "title", "id", packageName);
             int iA3 = a(resources, "content", "id", packageName);
-            m483a().setTextViewText(iA2, ((fg) this).f340a);
-            m483a().setTextViewText(iA3, ((fg) this).f345b);
+            m482a().setTextViewText(iA2, ((fg) this).f340a);
+            m482a().setTextViewText(iA3, ((fg) this).f345b);
             if (!TextUtils.isEmpty(this.f337c)) {
                 int iA4 = a(resources, "buttonContainer", "id", packageName);
                 int iA5 = a(resources, "button", "id", packageName);
                 int iA6 = a(resources, "buttonBg", "id", packageName);
-                m483a().setViewVisibility(iA4, 0);
-                m483a().setTextViewText(iA5, this.f337c);
-                m483a().setOnClickPendingIntent(iA4, this.f335a);
-                if (this.f31310b != 16777216) {
+                m482a().setViewVisibility(iA4, 0);
+                m482a().setTextViewText(iA5, this.f337c);
+                m482a().setOnClickPendingIntent(iA4, this.f335a);
+                if (this.f30527b != 16777216) {
                     int iA7 = a(70.0f);
                     int iA8 = a(29.0f);
-                    m483a().setImageViewBitmap(iA6, com.xiaomi.push.service.am.a(a(this.f31310b, iA7, iA8, iA8 / 2.0f)));
-                    m483a().setTextColor(iA5, m485a(this.f31310b) ? -1 : -16777216);
+                    m482a().setImageViewBitmap(iA6, com.xiaomi.push.service.am.a(a(this.f30527b, iA7, iA8, iA8 / 2.0f)));
+                    m482a().setTextColor(iA5, m484a(this.f30527b) ? -1 : -16777216);
                 }
             }
             int iA9 = a(resources, "bg", "id", packageName);
             int iA10 = a(resources, "container", "id", packageName);
-            if (this.f31309a != 16777216) {
+            if (this.f30526a != 16777216) {
                 if (j.a(a()) >= 10) {
-                    m483a().setImageViewBitmap(iA9, com.xiaomi.push.service.am.a(a(this.f31309a, 984, 192, 30.0f)));
+                    m482a().setImageViewBitmap(iA9, com.xiaomi.push.service.am.a(a(this.f30526a, 984, 192, 30.0f)));
                 } else {
-                    m483a().setImageViewBitmap(iA9, com.xiaomi.push.service.am.a(a(this.f31309a, 984, 192, 0.0f)));
+                    m482a().setImageViewBitmap(iA9, com.xiaomi.push.service.am.a(a(this.f30526a, 984, 192, 0.0f)));
                 }
-                a(m483a(), iA10, iA2, iA3, m485a(this.f31309a));
+                a(m482a(), iA10, iA2, iA3, m484a(this.f30526a));
             } else if (this.f336b != null) {
                 if (j.a(a()) >= 10) {
-                    m483a().setImageViewBitmap(iA9, a(this.f336b, 30.0f));
+                    m482a().setImageViewBitmap(iA9, a(this.f336b, 30.0f));
                 } else {
-                    m483a().setImageViewBitmap(iA9, this.f336b);
+                    m482a().setImageViewBitmap(iA9, this.f336b);
                 }
                 Map<String, String> map = ((fg) this).f343a;
-                if (map != null && this.f31311c == 16777216) {
+                if (map != null && this.f30528c == 16777216) {
                     c(map.get("notification_image_text_color"));
                 }
-                int i10 = this.f31311c;
-                a(m483a(), iA10, iA2, iA3, i10 == 16777216 || !m485a(i10));
+                int i7 = this.f30528c;
+                a(m482a(), iA10, iA2, iA3, i7 == 16777216 || !m484a(i7));
             } else {
-                m483a().setViewVisibility(iA, 8);
-                m483a().setViewVisibility(iA9, 8);
+                m482a().setViewVisibility(iA, 8);
+                m482a().setViewVisibility(iA9, 8);
                 try {
-                    bj.a((Object) this, "setStyle", C1620r.a(a(), "android.app.Notification$DecoratedCustomViewStyle").getConstructor(null).newInstance(null));
+                    bj.a((Object) this, "setStyle", C1412r.a(a(), "android.app.Notification$DecoratedCustomViewStyle").getConstructor(null).newInstance(null));
                 } catch (Exception unused) {
-                    com.xiaomi.channel.commonutils.logger.b.m165a("load class DecoratedCustomViewStyle failed");
+                    com.xiaomi.channel.commonutils.logger.b.m164a("load class DecoratedCustomViewStyle failed");
                 }
             }
             Bundle bundle = new Bundle();
             bundle.putBoolean("miui.customHeight", true);
             addExtras(bundle);
-            setCustomContentView(m483a());
+            setCustomContentView(m482a());
             return;
         }
-        m486b();
+        m485b();
     }
 
-    private void a(RemoteViews remoteViews, int i10, int i11, int i12, boolean z) {
+    private void a(RemoteViews remoteViews, int i7, int i10, int i11, boolean z) {
         int iA = a(6.0f);
-        remoteViews.setViewPadding(i10, iA, 0, iA, 0);
+        remoteViews.setViewPadding(i7, iA, 0, iA, 0);
         if (z) {
+            remoteViews.setTextColor(i10, -1);
             remoteViews.setTextColor(i11, -1);
-            remoteViews.setTextColor(i12, -1);
         } else {
+            remoteViews.setTextColor(i10, -16777216);
             remoteViews.setTextColor(i11, -16777216);
-            remoteViews.setTextColor(i12, -16777216);
         }
     }
 
-    private Drawable a(int i10, int i11, int i12, float f10) {
+    private Drawable a(int i7, int i10, int i11, float f10) {
         ShapeDrawable shapeDrawable = new ShapeDrawable();
         shapeDrawable.setShape(new RoundRectShape(new float[]{f10, f10, f10, f10, f10, f10, f10, f10}, null, null));
-        shapeDrawable.getPaint().setColor(i10);
+        shapeDrawable.getPaint().setColor(i7);
         shapeDrawable.getPaint().setStyle(Paint.Style.FILL);
-        shapeDrawable.setIntrinsicWidth(i11);
-        shapeDrawable.setIntrinsicHeight(i12);
+        shapeDrawable.setIntrinsicWidth(i10);
+        shapeDrawable.setIntrinsicHeight(i11);
         return shapeDrawable;
     }
 }

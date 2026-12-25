@@ -8,27 +8,27 @@ import java.lang.reflect.Type;
 import java.util.Map;
 import java.util.concurrent.atomic.AtomicInteger;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class z {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final ThreadLocal<Object> f22970a = new ThreadLocal<>();
+    private static final ThreadLocal<Object> f22200a = new ThreadLocal<>();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final ThreadLocal<Map<String, Object>> f22971b = new ThreadLocal<>();
+    private static final ThreadLocal<Map<String, Object>> f22201b = new ThreadLocal<>();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private byte f22972c = 0;
+    private byte f22202c = 0;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private AtomicInteger f22973d = new AtomicInteger();
+    private AtomicInteger f22203d = new AtomicInteger();
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private x f22974e;
+    private x f22204e;
 
     public z(x xVar) {
-        this.f22974e = xVar;
+        this.f22204e = xVar;
     }
 
     public final Object a(Method method, Object[] objArr) {
@@ -39,22 +39,22 @@ public final class z {
         boolean z = method.getAnnotation(ResetCookie.class) != null;
         Type genericReturnType = method.getGenericReturnType();
         method.getAnnotations();
-        ThreadLocal<Object> threadLocal = f22970a;
+        ThreadLocal<Object> threadLocal = f22200a;
         threadLocal.set(null);
-        ThreadLocal<Map<String, Object>> threadLocal2 = f22971b;
+        ThreadLocal<Map<String, Object>> threadLocal2 = f22201b;
         threadLocal2.set(null);
         if (operationType == null) {
             throw new IllegalStateException("OperationType must be set.");
         }
         String strValue = operationType.value();
-        int iIncrementAndGet = this.f22973d.incrementAndGet();
+        int iIncrementAndGet = this.f22203d.incrementAndGet();
         try {
-            if (this.f22972c == 0) {
+            if (this.f22202c == 0) {
                 com.alipay.android.phone.mrpc.core.a.e eVar = new com.alipay.android.phone.mrpc.core.a.e(iIncrementAndGet, strValue, objArr);
                 if (threadLocal2.get() != null) {
                     eVar.a(threadLocal2.get());
                 }
-                byte[] bArr = (byte[]) new j(this.f22974e.a(), method, iIncrementAndGet, strValue, eVar.a(), z).a();
+                byte[] bArr = (byte[]) new j(this.f22204e.a(), method, iIncrementAndGet, strValue, eVar.a(), z).a();
                 threadLocal2.set(null);
                 Object objA = new com.alipay.android.phone.mrpc.core.a.d(genericReturnType, bArr).a();
                 if (genericReturnType != Void.TYPE) {

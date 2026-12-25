@@ -1,14 +1,19 @@
 package io.sentry.android.replay.viewhierarchy;
 
+import Ae.q;
+import B1.U;
 import B1.V;
-import B1.W;
-import B1.a0;
+import B1.Z;
+import Be.m;
+import F.h;
 import N1.o;
-import Oe.k;
+import Qe.k;
+import S0.p;
 import X.K;
 import Z0.I;
 import Z0.r;
 import Z0.s;
+import Ze.n;
 import android.graphics.Rect;
 import androidx.compose.ui.semantics.SemanticsConfiguration;
 import com.huawei.hms.push.constant.RemoteMessageConst;
@@ -20,31 +25,28 @@ import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
 import java.util.List;
-import p204o1.InterfaceC2258y;
+import p204o1.InterfaceC2284y;
 import p204o1.k0;
-import p236q1.C2297t;
-import p236q1.H;
-import p236q1.e0;
-import p347y1.i;
-import p347y1.q;
-import p357ye.p;
-import p370ze.l;
+import p234q1.C2306t;
+import p234q1.H;
+import p234q1.e0;
+import p348y1.i;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final p f38587a = p179m5.a.K(a.f38586b);
+    public static final q f38879a = U3.f.J(a.f38878b);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static boolean f38588b;
+    public static boolean f38880b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static WeakReference f38589c;
+    public static WeakReference f38881c;
 
     public static final SemanticsConfiguration a(H h5) {
-        Method method = (Method) f38587a.getValue();
+        Method method = (Method) f38879a.getValue();
         return method != null ? (SemanticsConfiguration) method.invoke(h5, null) : h5.getCollapsedSemantics$ui_release();
     }
 
@@ -53,7 +55,7 @@ public abstract class b {
         String str;
         Object obj = null;
         if (semanticsConfiguration != null) {
-            Object objG = semanticsConfiguration.f18614a.g(v.f38572a);
+            Object objG = semanticsConfiguration.f19154a.g(v.f38864a);
             obj = (String) (objG != null ? objG : null);
         }
         if (k.a(obj, "unmask")) {
@@ -65,8 +67,8 @@ public abstract class b {
         if (z) {
             str = "android.widget.ImageView";
         } else if (semanticsConfiguration != null) {
-            K k = semanticsConfiguration.f18614a;
-            if (k.c(q.z) || k.c(i.j) || k.c(q.f48333D)) {
+            K k = semanticsConfiguration.f19154a;
+            if (k.c(p348y1.q.z) || k.c(i.j) || k.c(p348y1.q.f48853D)) {
                 str = "android.widget.TextView";
             } else {
                 str = "android.view.View";
@@ -74,10 +76,10 @@ public abstract class b {
         } else {
             str = "android.view.View";
         }
-        if (o2Var.getSessionReplay().f39172d.contains(str)) {
+        if (o2Var.getSessionReplay().f39461d.contains(str)) {
             return false;
         }
-        return o2Var.getSessionReplay().f39171c.contains(str);
+        return o2Var.getSessionReplay().f39460c.contains(str);
     }
 
     /* JADX WARN: Code duplicated, block: B:102:0x0217 A[Catch: all -> 0x022a, TryCatch #2 {all -> 0x022a, blocks: (B:100:0x0201, B:102:0x0217, B:105:0x021d), top: B:204:0x0201 }] */
@@ -137,100 +139,100 @@ public abstract class b {
         boolean z11;
         List listD;
         int size;
-        int i10;
+        int i7;
         p049d1.a aVar;
         boolean z12;
         boolean z13;
         boolean z14;
         String name;
-        S0.p pVar;
+        p pVar;
         Object obj;
         boolean z15;
         ArrayList arrayList;
         List listD2;
         int size2;
-        int i11;
+        int i10;
         boolean z16;
         r rVar;
-        W w4;
+        V v5;
         r rVar2;
         o oVar;
         long j;
         boolean zA;
-        p254r8.f fVar2;
+        p253r8.f fVar2;
         Integer numValueOf;
-        V v5;
-        a0 a0Var;
-        V v10;
-        a0 a0Var2;
-        S0.p pVar2;
+        U u10;
+        Z z17;
+        U u11;
+        Z z18;
+        p pVar2;
         String name2;
         Object obj2;
         s sVar;
         r rVar3;
         Object objG;
-        p347y1.a aVar2;
-        Ne.d dVar;
+        p348y1.a aVar2;
+        Pe.d dVar;
         f fVar3 = fVar;
         H0.b bVar = (H0.b) h5.p();
-        H0.e eVar2 = (H0.e) bVar.f6890b;
+        H0.e eVar2 = (H0.e) bVar.f7365b;
         if (bVar.isEmpty()) {
             return;
         }
-        ArrayList arrayList2 = new ArrayList(eVar2.f6900c);
-        int i12 = eVar2.f6900c;
-        int i13 = 0;
-        while (i13 < i12) {
-            H h7 = (H) bVar.get(i13);
+        ArrayList arrayList2 = new ArrayList(eVar2.f7375c);
+        int i11 = eVar2.f7375c;
+        int i12 = 0;
+        while (i12 < i11) {
+            H h7 = (H) bVar.get(i12);
             boolean zW = h7.W();
-            ga.f fVar4 = h7.f43173E;
+            ia.f fVar4 = h7.f43646E;
             if (zW && h7.V()) {
                 if (z) {
-                    f38589c = new WeakReference(k0.i((C2297t) fVar4.f36682d));
+                    f38881c = new WeakReference(k0.i((C2306t) fVar4.f37932d));
                 }
-                C2297t c2297t = (C2297t) fVar4.f36682d;
-                WeakReference weakReference = f38589c;
-                InterfaceC2258y interfaceC2258yI = weakReference != null ? (InterfaceC2258y) weakReference.get() : null;
-                k.e(c2297t, "<this>");
-                if (interfaceC2258yI == null) {
-                    interfaceC2258yI = k0.i(c2297t);
+                C2306t c2306t = (C2306t) fVar4.f37932d;
+                WeakReference weakReference = f38881c;
+                InterfaceC2284y interfaceC2284yI = weakReference != null ? (InterfaceC2284y) weakReference.get() : null;
+                k.e(c2306t, "<this>");
+                if (interfaceC2284yI == null) {
+                    interfaceC2284yI = k0.i(c2306t);
                 }
-                float fL = (int) (interfaceC2258yI.l() >> 32);
-                float fL2 = (int) (interfaceC2258yI.l() & 4294967295L);
-                Y0.c cVarE = interfaceC2258yI.e(c2297t, true);
-                float f10 = cVarE.f15893a;
+                float fK = (int) (interfaceC2284yI.k() >> 32);
+                float fK2 = (int) (interfaceC2284yI.k() & 4294967295L);
+                Y0.c cVarE = interfaceC2284yI.e(c2306t, true);
+                float f10 = cVarE.f15887a;
                 if (f10 < 0.0f) {
                     f10 = 0.0f;
                 }
-                if (f10 > fL) {
-                    f10 = fL;
+                if (f10 > fK) {
+                    f10 = fK;
                 }
-                float f11 = cVarE.f15894b;
+                float f11 = cVarE.f15888b;
                 if (f11 < 0.0f) {
                     f11 = 0.0f;
                 }
-                if (f11 > fL2) {
-                    f11 = fL2;
+                if (f11 > fK2) {
+                    f11 = fK2;
                 }
-                float f12 = cVarE.f15895c;
+                float f12 = cVarE.f15889c;
                 if (f12 < 0.0f) {
                     f12 = 0.0f;
                 }
-                if (f12 <= fL) {
-                    fL = f12;
+                if (f12 <= fK) {
+                    fK = f12;
                 }
-                float f13 = cVarE.f15896d;
+                float f13 = cVarE.f15890d;
                 float f14 = f13 >= 0.0f ? f13 : 0.0f;
-                if (f14 <= fL2) {
-                    fL2 = f14;
+                if (f14 <= fK2) {
+                    fK2 = f14;
                 }
-                if (f10 == fL || f11 == fL2) {
+                if (f10 == fK || f11 == fK2) {
                     rect = new Rect();
                 } else {
-                    long jC = interfaceC2258yI.c(p277t5.a.h(f10, f11));
-                    long jC2 = interfaceC2258yI.c(p277t5.a.h(fL, f11));
-                    long jC3 = interfaceC2258yI.c(p277t5.a.h(fL, fL2));
-                    long jC4 = interfaceC2258yI.c(p277t5.a.h(f10, fL2));
+                    long jC = interfaceC2284yI.c(h.h(f10, f11));
+                    long jC2 = interfaceC2284yI.c(h.h(fK, f11));
+                    long jC3 = interfaceC2284yI.c(h.h(fK, fK2));
+                    long jC4 = interfaceC2284yI.c(h.h(f10, fK2));
                     float fE = Y0.b.e(jC);
                     float fE2 = Y0.b.e(jC2);
                     float fE3 = Y0.b.e(jC4);
@@ -245,10 +247,10 @@ public abstract class b {
                 }
                 try {
                     SemanticsConfiguration semanticsConfigurationA = a(h7);
-                    if (((e0) fVar4.f36683e).h1()) {
+                    if (((e0) fVar4.f37933e).h1()) {
                         z2 = false;
                     } else if (semanticsConfigurationA != null) {
-                        if (semanticsConfigurationA.f18614a.c(q.f48355o)) {
+                        if (semanticsConfigurationA.f19154a.c(p348y1.q.f48875o)) {
                             z2 = false;
                         } else if (rect.height() > 0 || rect.width() <= 0) {
                             z2 = false;
@@ -262,17 +264,17 @@ public abstract class b {
                     }
                     if (semanticsConfigurationA != null) {
                         z10 = true;
-                        z11 = semanticsConfigurationA.f18614a.c(i.j) ? z10 : false;
+                        z11 = semanticsConfigurationA.f19154a.c(i.j) ? z10 : false;
                         if (semanticsConfigurationA != null) {
-                            if (semanticsConfigurationA.f18614a.c(q.z) != z10) {
+                            if (semanticsConfigurationA.f19154a.c(p348y1.q.z) != z10) {
                                 if (z11) {
                                     listD = h7.D();
                                     size = listD.size();
-                                    i10 = 0;
+                                    i7 = 0;
                                     while (true) {
-                                        if (i10 < size) {
-                                            pVar = ((p204o1.V) listD.get(i10)).f42604a;
-                                            if (Xe.o.k0(pVar.getClass().getName(), "Painter", false)) {
+                                        if (i7 < size) {
+                                            pVar = ((p204o1.V) listD.get(i7)).f43002a;
+                                            if (n.B0(pVar.getClass().getName(), "Painter", false)) {
                                                 try {
                                                     Field declaredField = pVar.getClass().getDeclaredField("painter");
                                                     declaredField.setAccessible(true);
@@ -284,7 +286,7 @@ public abstract class b {
                                                 } catch (Throwable unused) {
                                                 }
                                             } else {
-                                                i10++;
+                                                i7++;
                                             }
                                         }
                                         aVar = null;
@@ -298,10 +300,10 @@ public abstract class b {
                                         }
                                         int I10 = h7.I();
                                         int iS = h7.s();
-                                        float f19 = fVar3.f38595c;
+                                        float f19 = fVar3.f38887c;
                                         if (z13) {
                                             name = aVar.getClass().getName();
-                                            if (!Xe.o.k0(name, "Vector", false) || Xe.o.k0(name, "Color", false) || Xe.o.k0(name, "Brush", false)) {
+                                            if (!n.B0(name, "Vector", false) || n.B0(name, "Color", false) || n.B0(name, "Brush", false)) {
                                                 z14 = false;
                                             } else {
                                                 z14 = true;
@@ -316,7 +318,7 @@ public abstract class b {
                                         } else {
                                             z12 = true;
                                         }
-                                        cVar = new c(h7.I(), h7.s(), fVar3.f38595c, fVar3, z12, rect);
+                                        cVar = new c(h7.I(), h7.s(), fVar3.f38887c, fVar3, z12, rect);
                                     }
                                     eVar = cVar;
                                 }
@@ -328,26 +330,26 @@ public abstract class b {
                             }
                             arrayList = new ArrayList();
                             if (semanticsConfigurationA != null) {
-                                objG = semanticsConfigurationA.f18614a.g(i.f48274a);
+                                objG = semanticsConfigurationA.f19154a.g(i.f48794a);
                                 if (objG == null) {
                                     objG = null;
                                 }
-                                aVar2 = (p347y1.a) objG;
-                                if (aVar2 != null && (dVar = (Ne.d) aVar2.f48257b) != null) {
+                                aVar2 = (p348y1.a) objG;
+                                if (aVar2 != null && (dVar = (Pe.d) aVar2.f48777b) != null) {
                                 }
                             }
                             listD2 = h7.D();
                             size2 = listD2.size();
-                            i11 = 0;
+                            i10 = 0;
                             z16 = false;
                             rVar = null;
-                            while (i11 < size2) {
-                                pVar2 = ((p204o1.V) listD2.get(i11)).f42604a;
+                            while (i10 < size2) {
+                                pVar2 = ((p204o1.V) listD2.get(i10)).f43002a;
                                 List list = listD2;
                                 name2 = pVar2.getClass().getName();
                                 ArrayList arrayList3 = arrayList;
-                                boolean z17 = z11;
-                                if (Xe.o.k0(name2, "Text", false)) {
+                                boolean z19 = z11;
+                                if (n.B0(name2, "Text", false)) {
                                     try {
                                         Field declaredField2 = pVar2.getClass().getDeclaredField(RemoteMessageConst.Notification.COLOR);
                                         declaredField2.setAccessible(true);
@@ -366,55 +368,55 @@ public abstract class b {
                                     } catch (Throwable unused2) {
                                         rVar = null;
                                     }
-                                } else if (Xe.o.k0(name2, "Fill", false)) {
+                                } else if (n.B0(name2, "Fill", false)) {
                                     z16 = true;
                                 }
-                                i11++;
+                                i10++;
                                 arrayList = arrayList3;
                                 listD2 = list;
-                                z11 = z17;
+                                z11 = z19;
                             }
-                            boolean z18 = z11;
-                            w4 = (W) l.q0(arrayList);
-                            if (w4 != null || (v10 = w4.f2098a) == null || (a0Var2 = v10.f2090b) == null) {
+                            boolean z20 = z11;
+                            v5 = (V) m.z0(arrayList);
+                            if (v5 != null || (u11 = v5.f2143a) == null || (z18 = u11.f2135b) == null) {
                                 rVar2 = null;
                             } else {
-                                rVar2 = new r(a0Var2.b());
+                                rVar2 = new r(z18.b());
                             }
-                            if (rVar2 != null || rVar2.f16507a != r.f16505g) {
+                            if (rVar2 != null || rVar2.f16516a != r.f16514g) {
                                 rVar = rVar2;
                             }
-                            if (w4 != null || (v5 = w4.f2098a) == null || (a0Var = v5.f2090b) == null) {
+                            if (v5 != null || (u10 = v5.f2143a) == null || (z17 = u10.f2135b) == null) {
                                 oVar = null;
                             } else {
-                                oVar = new o(a0Var.f2122a.f2069b);
+                                oVar = new o(z17.f2161a.f2114b);
                             }
-                            j = o.f9467c;
+                            j = o.f9967c;
                             if (oVar == null) {
                                 zA = false;
                             } else {
-                                zA = o.a(oVar.f9468a, j);
+                                zA = o.a(oVar.f9968a, j);
                             }
-                            if (w4 != null || z18 || zA) {
+                            if (v5 != null || z20 || zA) {
                                 fVar2 = null;
                             } else {
-                                fVar2 = new p254r8.f(w4, z16);
+                                fVar2 = new p253r8.f(v5, z16);
                             }
                             if (rVar != null) {
-                                numValueOf = Integer.valueOf(I.t(rVar.f16507a) | (-16777216));
+                                numValueOf = Integer.valueOf(I.t(rVar.f16516a) | (-16777216));
                             } else {
                                 numValueOf = null;
                             }
-                            eVar = new e(fVar2, numValueOf, 0, 0, h7.I(), h7.s(), fVar3.f38595c, fVar, z15, rect);
+                            eVar = new e(fVar2, numValueOf, 0, 0, h7.I(), h7.s(), fVar3.f38887c, fVar, z15, rect);
                             fVar3 = fVar;
                         } else if (z11) {
                             listD = h7.D();
                             size = listD.size();
-                            i10 = 0;
+                            i7 = 0;
                             while (true) {
-                                if (i10 < size) {
-                                    pVar = ((p204o1.V) listD.get(i10)).f42604a;
-                                    if (Xe.o.k0(pVar.getClass().getName(), "Painter", false)) {
+                                if (i7 < size) {
+                                    pVar = ((p204o1.V) listD.get(i7)).f43002a;
+                                    if (n.B0(pVar.getClass().getName(), "Painter", false)) {
                                         Field declaredField3 = pVar.getClass().getDeclaredField("painter");
                                         declaredField3.setAccessible(true);
                                         obj = declaredField3.get(pVar);
@@ -423,7 +425,7 @@ public abstract class b {
                                             break;
                                         }
                                     } else {
-                                        i10++;
+                                        i7++;
                                     }
                                 }
                                 aVar = null;
@@ -437,10 +439,10 @@ public abstract class b {
                                 }
                                 int I11 = h7.I();
                                 int iS2 = h7.s();
-                                float f110 = fVar3.f38595c;
+                                float f110 = fVar3.f38887c;
                                 if (z13) {
                                     name = aVar.getClass().getName();
-                                    if (Xe.o.k0(name, "Vector", false)) {
+                                    if (n.B0(name, "Vector", false)) {
                                         z14 = false;
                                     } else {
                                         z14 = false;
@@ -455,7 +457,7 @@ public abstract class b {
                                 } else {
                                     z12 = false;
                                 }
-                                cVar = new c(h7.I(), h7.s(), fVar3.f38595c, fVar3, z12, rect);
+                                cVar = new c(h7.I(), h7.s(), fVar3.f38887c, fVar3, z12, rect);
                             }
                             eVar = cVar;
                         } else {
@@ -466,26 +468,26 @@ public abstract class b {
                             }
                             arrayList = new ArrayList();
                             if (semanticsConfigurationA != null) {
-                                objG = semanticsConfigurationA.f18614a.g(i.f48274a);
+                                objG = semanticsConfigurationA.f19154a.g(i.f48794a);
                                 if (objG == null) {
                                     objG = null;
                                 }
-                                aVar2 = (p347y1.a) objG;
+                                aVar2 = (p348y1.a) objG;
                                 if (aVar2 != null) {
                                 }
                             }
                             listD2 = h7.D();
                             size2 = listD2.size();
-                            i11 = 0;
+                            i10 = 0;
                             z16 = false;
                             rVar = null;
-                            while (i11 < size2) {
-                                pVar2 = ((p204o1.V) listD2.get(i11)).f42604a;
+                            while (i10 < size2) {
+                                pVar2 = ((p204o1.V) listD2.get(i10)).f43002a;
                                 List list2 = listD2;
                                 name2 = pVar2.getClass().getName();
                                 ArrayList arrayList4 = arrayList;
-                                boolean z19 = z11;
-                                if (Xe.o.k0(name2, "Text", false)) {
+                                boolean z110 = z11;
+                                if (n.B0(name2, "Text", false)) {
                                     Field declaredField4 = pVar2.getClass().getDeclaredField(RemoteMessageConst.Notification.COLOR);
                                     declaredField4.setAccessible(true);
                                     obj2 = declaredField4.get(pVar2);
@@ -500,17 +502,17 @@ public abstract class b {
                                         rVar3 = null;
                                     }
                                     rVar = rVar3;
-                                } else if (Xe.o.k0(name2, "Fill", false)) {
+                                } else if (n.B0(name2, "Fill", false)) {
                                     z16 = true;
                                 }
-                                i11++;
+                                i10++;
                                 arrayList = arrayList4;
                                 listD2 = list2;
-                                z11 = z19;
+                                z11 = z110;
                             }
-                            boolean z110 = z11;
-                            w4 = (W) l.q0(arrayList);
-                            if (w4 != null) {
+                            boolean z21 = z11;
+                            v5 = (V) m.z0(arrayList);
+                            if (v5 != null) {
                                 rVar2 = null;
                             } else {
                                 rVar2 = null;
@@ -520,46 +522,46 @@ public abstract class b {
                             } else {
                                 rVar = rVar2;
                             }
-                            if (w4 != null) {
+                            if (v5 != null) {
                                 oVar = null;
                             } else {
                                 oVar = null;
                             }
-                            j = o.f9467c;
+                            j = o.f9967c;
                             if (oVar == null) {
                                 zA = false;
                             } else {
-                                zA = o.a(oVar.f9468a, j);
+                                zA = o.a(oVar.f9968a, j);
                             }
-                            if (w4 != null) {
+                            if (v5 != null) {
                                 fVar2 = null;
                             } else {
                                 fVar2 = null;
                             }
                             if (rVar != null) {
-                                numValueOf = Integer.valueOf(I.t(rVar.f16507a) | (-16777216));
+                                numValueOf = Integer.valueOf(I.t(rVar.f16516a) | (-16777216));
                             } else {
                                 numValueOf = null;
                             }
-                            eVar = new e(fVar2, numValueOf, 0, 0, h7.I(), h7.s(), fVar3.f38595c, fVar, z15, rect);
+                            eVar = new e(fVar2, numValueOf, 0, 0, h7.I(), h7.s(), fVar3.f38887c, fVar, z15, rect);
                             fVar3 = fVar;
                         }
                     } else {
                         z10 = true;
                     }
                     if (semanticsConfigurationA != null) {
-                        if (semanticsConfigurationA.f18614a.c(q.f48333D) == z10) {
+                        if (semanticsConfigurationA.f19154a.c(p348y1.q.f48853D) == z10) {
                         }
                         if (semanticsConfigurationA != null) {
-                            if (semanticsConfigurationA.f18614a.c(q.z) != z10) {
+                            if (semanticsConfigurationA.f19154a.c(p348y1.q.z) != z10) {
                                 if (z11) {
                                     listD = h7.D();
                                     size = listD.size();
-                                    i10 = 0;
+                                    i7 = 0;
                                     while (true) {
-                                        if (i10 < size) {
-                                            pVar = ((p204o1.V) listD.get(i10)).f42604a;
-                                            if (Xe.o.k0(pVar.getClass().getName(), "Painter", false)) {
+                                        if (i7 < size) {
+                                            pVar = ((p204o1.V) listD.get(i7)).f43002a;
+                                            if (n.B0(pVar.getClass().getName(), "Painter", false)) {
                                                 Field declaredField5 = pVar.getClass().getDeclaredField("painter");
                                                 declaredField5.setAccessible(true);
                                                 obj = declaredField5.get(pVar);
@@ -568,7 +570,7 @@ public abstract class b {
                                                     break;
                                                 }
                                             } else {
-                                                i10++;
+                                                i7++;
                                             }
                                         }
                                         aVar = null;
@@ -582,10 +584,10 @@ public abstract class b {
                                         }
                                         int I12 = h7.I();
                                         int iS3 = h7.s();
-                                        float f111 = fVar3.f38595c;
+                                        float f111 = fVar3.f38887c;
                                         if (z13) {
                                             name = aVar.getClass().getName();
-                                            if (Xe.o.k0(name, "Vector", false)) {
+                                            if (n.B0(name, "Vector", false)) {
                                                 z14 = false;
                                             } else {
                                                 z14 = false;
@@ -600,7 +602,7 @@ public abstract class b {
                                         } else {
                                             z12 = false;
                                         }
-                                        cVar = new c(h7.I(), h7.s(), fVar3.f38595c, fVar3, z12, rect);
+                                        cVar = new c(h7.I(), h7.s(), fVar3.f38887c, fVar3, z12, rect);
                                     }
                                     eVar = cVar;
                                 }
@@ -612,26 +614,26 @@ public abstract class b {
                             }
                             arrayList = new ArrayList();
                             if (semanticsConfigurationA != null) {
-                                objG = semanticsConfigurationA.f18614a.g(i.f48274a);
+                                objG = semanticsConfigurationA.f19154a.g(i.f48794a);
                                 if (objG == null) {
                                     objG = null;
                                 }
-                                aVar2 = (p347y1.a) objG;
+                                aVar2 = (p348y1.a) objG;
                                 if (aVar2 != null) {
                                 }
                             }
                             listD2 = h7.D();
                             size2 = listD2.size();
-                            i11 = 0;
+                            i10 = 0;
                             z16 = false;
                             rVar = null;
-                            while (i11 < size2) {
-                                pVar2 = ((p204o1.V) listD2.get(i11)).f42604a;
+                            while (i10 < size2) {
+                                pVar2 = ((p204o1.V) listD2.get(i10)).f43002a;
                                 List list3 = listD2;
                                 name2 = pVar2.getClass().getName();
                                 ArrayList arrayList5 = arrayList;
                                 boolean z111 = z11;
-                                if (Xe.o.k0(name2, "Text", false)) {
+                                if (n.B0(name2, "Text", false)) {
                                     Field declaredField6 = pVar2.getClass().getDeclaredField(RemoteMessageConst.Notification.COLOR);
                                     declaredField6.setAccessible(true);
                                     obj2 = declaredField6.get(pVar2);
@@ -646,17 +648,17 @@ public abstract class b {
                                         rVar3 = null;
                                     }
                                     rVar = rVar3;
-                                } else if (Xe.o.k0(name2, "Fill", false)) {
+                                } else if (n.B0(name2, "Fill", false)) {
                                     z16 = true;
                                 }
-                                i11++;
+                                i10++;
                                 arrayList = arrayList5;
                                 listD2 = list3;
                                 z11 = z111;
                             }
-                            boolean z112 = z11;
-                            w4 = (W) l.q0(arrayList);
-                            if (w4 != null) {
+                            boolean z22 = z11;
+                            v5 = (V) m.z0(arrayList);
+                            if (v5 != null) {
                                 rVar2 = null;
                             } else {
                                 rVar2 = null;
@@ -666,28 +668,28 @@ public abstract class b {
                             } else {
                                 rVar = rVar2;
                             }
-                            if (w4 != null) {
+                            if (v5 != null) {
                                 oVar = null;
                             } else {
                                 oVar = null;
                             }
-                            j = o.f9467c;
+                            j = o.f9967c;
                             if (oVar == null) {
                                 zA = false;
                             } else {
-                                zA = o.a(oVar.f9468a, j);
+                                zA = o.a(oVar.f9968a, j);
                             }
-                            if (w4 != null) {
+                            if (v5 != null) {
                                 fVar2 = null;
                             } else {
                                 fVar2 = null;
                             }
                             if (rVar != null) {
-                                numValueOf = Integer.valueOf(I.t(rVar.f16507a) | (-16777216));
+                                numValueOf = Integer.valueOf(I.t(rVar.f16516a) | (-16777216));
                             } else {
                                 numValueOf = null;
                             }
-                            eVar = new e(fVar2, numValueOf, 0, 0, h7.I(), h7.s(), fVar3.f38595c, fVar, z15, rect);
+                            eVar = new e(fVar2, numValueOf, 0, 0, h7.I(), h7.s(), fVar3.f38887c, fVar, z15, rect);
                             fVar3 = fVar;
                         } else if (z11) {
                             if (z2) {
@@ -697,26 +699,26 @@ public abstract class b {
                             }
                             arrayList = new ArrayList();
                             if (semanticsConfigurationA != null) {
-                                objG = semanticsConfigurationA.f18614a.g(i.f48274a);
+                                objG = semanticsConfigurationA.f19154a.g(i.f48794a);
                                 if (objG == null) {
                                     objG = null;
                                 }
-                                aVar2 = (p347y1.a) objG;
+                                aVar2 = (p348y1.a) objG;
                                 if (aVar2 != null) {
                                 }
                             }
                             listD2 = h7.D();
                             size2 = listD2.size();
-                            i11 = 0;
+                            i10 = 0;
                             z16 = false;
                             rVar = null;
-                            while (i11 < size2) {
-                                pVar2 = ((p204o1.V) listD2.get(i11)).f42604a;
+                            while (i10 < size2) {
+                                pVar2 = ((p204o1.V) listD2.get(i10)).f43002a;
                                 List list4 = listD2;
                                 name2 = pVar2.getClass().getName();
                                 ArrayList arrayList6 = arrayList;
-                                boolean z113 = z11;
-                                if (Xe.o.k0(name2, "Text", false)) {
+                                boolean z112 = z11;
+                                if (n.B0(name2, "Text", false)) {
                                     Field declaredField7 = pVar2.getClass().getDeclaredField(RemoteMessageConst.Notification.COLOR);
                                     declaredField7.setAccessible(true);
                                     obj2 = declaredField7.get(pVar2);
@@ -731,17 +733,17 @@ public abstract class b {
                                         rVar3 = null;
                                     }
                                     rVar = rVar3;
-                                } else if (Xe.o.k0(name2, "Fill", false)) {
+                                } else if (n.B0(name2, "Fill", false)) {
                                     z16 = true;
                                 }
-                                i11++;
+                                i10++;
                                 arrayList = arrayList6;
                                 listD2 = list4;
-                                z11 = z113;
+                                z11 = z112;
                             }
-                            boolean z114 = z11;
-                            w4 = (W) l.q0(arrayList);
-                            if (w4 != null) {
+                            boolean z23 = z11;
+                            v5 = (V) m.z0(arrayList);
+                            if (v5 != null) {
                                 rVar2 = null;
                             } else {
                                 rVar2 = null;
@@ -751,37 +753,37 @@ public abstract class b {
                             } else {
                                 rVar = rVar2;
                             }
-                            if (w4 != null) {
+                            if (v5 != null) {
                                 oVar = null;
                             } else {
                                 oVar = null;
                             }
-                            j = o.f9467c;
+                            j = o.f9967c;
                             if (oVar == null) {
                                 zA = false;
                             } else {
-                                zA = o.a(oVar.f9468a, j);
+                                zA = o.a(oVar.f9968a, j);
                             }
-                            if (w4 != null) {
+                            if (v5 != null) {
                                 fVar2 = null;
                             } else {
                                 fVar2 = null;
                             }
                             if (rVar != null) {
-                                numValueOf = Integer.valueOf(I.t(rVar.f16507a) | (-16777216));
+                                numValueOf = Integer.valueOf(I.t(rVar.f16516a) | (-16777216));
                             } else {
                                 numValueOf = null;
                             }
-                            eVar = new e(fVar2, numValueOf, 0, 0, h7.I(), h7.s(), fVar3.f38595c, fVar, z15, rect);
+                            eVar = new e(fVar2, numValueOf, 0, 0, h7.I(), h7.s(), fVar3.f38887c, fVar, z15, rect);
                             fVar3 = fVar;
                         } else {
                             listD = h7.D();
                             size = listD.size();
-                            i10 = 0;
+                            i7 = 0;
                             while (true) {
-                                if (i10 < size) {
-                                    pVar = ((p204o1.V) listD.get(i10)).f42604a;
-                                    if (Xe.o.k0(pVar.getClass().getName(), "Painter", false)) {
+                                if (i7 < size) {
+                                    pVar = ((p204o1.V) listD.get(i7)).f43002a;
+                                    if (n.B0(pVar.getClass().getName(), "Painter", false)) {
                                         Field declaredField8 = pVar.getClass().getDeclaredField("painter");
                                         declaredField8.setAccessible(true);
                                         obj = declaredField8.get(pVar);
@@ -790,7 +792,7 @@ public abstract class b {
                                             break;
                                         }
                                     } else {
-                                        i10++;
+                                        i7++;
                                     }
                                 }
                                 aVar = null;
@@ -804,10 +806,10 @@ public abstract class b {
                                 }
                                 int I13 = h7.I();
                                 int iS4 = h7.s();
-                                float f112 = fVar3.f38595c;
+                                float f112 = fVar3.f38887c;
                                 if (z13) {
                                     name = aVar.getClass().getName();
-                                    if (Xe.o.k0(name, "Vector", false)) {
+                                    if (n.B0(name, "Vector", false)) {
                                         z14 = false;
                                     } else {
                                         z14 = false;
@@ -822,21 +824,21 @@ public abstract class b {
                                 } else {
                                     z12 = false;
                                 }
-                                cVar = new c(h7.I(), h7.s(), fVar3.f38595c, fVar3, z12, rect);
+                                cVar = new c(h7.I(), h7.s(), fVar3.f38887c, fVar3, z12, rect);
                             }
                             eVar = cVar;
                         }
                     }
                     if (semanticsConfigurationA != null) {
-                        if (semanticsConfigurationA.f18614a.c(q.z) != z10) {
+                        if (semanticsConfigurationA.f19154a.c(p348y1.q.z) != z10) {
                             if (z11) {
                                 listD = h7.D();
                                 size = listD.size();
-                                i10 = 0;
+                                i7 = 0;
                                 while (true) {
-                                    if (i10 < size) {
-                                        pVar = ((p204o1.V) listD.get(i10)).f42604a;
-                                        if (Xe.o.k0(pVar.getClass().getName(), "Painter", false)) {
+                                    if (i7 < size) {
+                                        pVar = ((p204o1.V) listD.get(i7)).f43002a;
+                                        if (n.B0(pVar.getClass().getName(), "Painter", false)) {
                                             Field declaredField9 = pVar.getClass().getDeclaredField("painter");
                                             declaredField9.setAccessible(true);
                                             obj = declaredField9.get(pVar);
@@ -845,7 +847,7 @@ public abstract class b {
                                                 break;
                                             }
                                         } else {
-                                            i10++;
+                                            i7++;
                                         }
                                     }
                                     aVar = null;
@@ -859,10 +861,10 @@ public abstract class b {
                                     }
                                     int I14 = h7.I();
                                     int iS5 = h7.s();
-                                    float f113 = fVar3.f38595c;
+                                    float f113 = fVar3.f38887c;
                                     if (z13) {
                                         name = aVar.getClass().getName();
-                                        if (Xe.o.k0(name, "Vector", false)) {
+                                        if (n.B0(name, "Vector", false)) {
                                             z14 = false;
                                         } else {
                                             z14 = false;
@@ -877,7 +879,7 @@ public abstract class b {
                                     } else {
                                         z12 = false;
                                     }
-                                    cVar = new c(h7.I(), h7.s(), fVar3.f38595c, fVar3, z12, rect);
+                                    cVar = new c(h7.I(), h7.s(), fVar3.f38887c, fVar3, z12, rect);
                                 }
                                 eVar = cVar;
                             }
@@ -889,26 +891,26 @@ public abstract class b {
                         }
                         arrayList = new ArrayList();
                         if (semanticsConfigurationA != null) {
-                            objG = semanticsConfigurationA.f18614a.g(i.f48274a);
+                            objG = semanticsConfigurationA.f19154a.g(i.f48794a);
                             if (objG == null) {
                                 objG = null;
                             }
-                            aVar2 = (p347y1.a) objG;
+                            aVar2 = (p348y1.a) objG;
                             if (aVar2 != null) {
                             }
                         }
                         listD2 = h7.D();
                         size2 = listD2.size();
-                        i11 = 0;
+                        i10 = 0;
                         z16 = false;
                         rVar = null;
-                        while (i11 < size2) {
-                            pVar2 = ((p204o1.V) listD2.get(i11)).f42604a;
+                        while (i10 < size2) {
+                            pVar2 = ((p204o1.V) listD2.get(i10)).f43002a;
                             List list5 = listD2;
                             name2 = pVar2.getClass().getName();
                             ArrayList arrayList7 = arrayList;
-                            boolean z115 = z11;
-                            if (Xe.o.k0(name2, "Text", false)) {
+                            boolean z113 = z11;
+                            if (n.B0(name2, "Text", false)) {
                                 Field declaredField10 = pVar2.getClass().getDeclaredField(RemoteMessageConst.Notification.COLOR);
                                 declaredField10.setAccessible(true);
                                 obj2 = declaredField10.get(pVar2);
@@ -923,17 +925,17 @@ public abstract class b {
                                     rVar3 = null;
                                 }
                                 rVar = rVar3;
-                            } else if (Xe.o.k0(name2, "Fill", false)) {
+                            } else if (n.B0(name2, "Fill", false)) {
                                 z16 = true;
                             }
-                            i11++;
+                            i10++;
                             arrayList = arrayList7;
                             listD2 = list5;
-                            z11 = z115;
+                            z11 = z113;
                         }
-                        boolean z116 = z11;
-                        w4 = (W) l.q0(arrayList);
-                        if (w4 != null) {
+                        boolean z24 = z11;
+                        v5 = (V) m.z0(arrayList);
+                        if (v5 != null) {
                             rVar2 = null;
                         } else {
                             rVar2 = null;
@@ -943,28 +945,28 @@ public abstract class b {
                         } else {
                             rVar = rVar2;
                         }
-                        if (w4 != null) {
+                        if (v5 != null) {
                             oVar = null;
                         } else {
                             oVar = null;
                         }
-                        j = o.f9467c;
+                        j = o.f9967c;
                         if (oVar == null) {
                             zA = false;
                         } else {
-                            zA = o.a(oVar.f9468a, j);
+                            zA = o.a(oVar.f9968a, j);
                         }
-                        if (w4 != null) {
+                        if (v5 != null) {
                             fVar2 = null;
                         } else {
                             fVar2 = null;
                         }
                         if (rVar != null) {
-                            numValueOf = Integer.valueOf(I.t(rVar.f16507a) | (-16777216));
+                            numValueOf = Integer.valueOf(I.t(rVar.f16516a) | (-16777216));
                         } else {
                             numValueOf = null;
                         }
-                        eVar = new e(fVar2, numValueOf, 0, 0, h7.I(), h7.s(), fVar3.f38595c, fVar, z15, rect);
+                        eVar = new e(fVar2, numValueOf, 0, 0, h7.I(), h7.s(), fVar3.f38887c, fVar, z15, rect);
                         fVar3 = fVar;
                     } else if (z11) {
                         if (z2) {
@@ -974,26 +976,26 @@ public abstract class b {
                         }
                         arrayList = new ArrayList();
                         if (semanticsConfigurationA != null) {
-                            objG = semanticsConfigurationA.f18614a.g(i.f48274a);
+                            objG = semanticsConfigurationA.f19154a.g(i.f48794a);
                             if (objG == null) {
                                 objG = null;
                             }
-                            aVar2 = (p347y1.a) objG;
+                            aVar2 = (p348y1.a) objG;
                             if (aVar2 != null) {
                             }
                         }
                         listD2 = h7.D();
                         size2 = listD2.size();
-                        i11 = 0;
+                        i10 = 0;
                         z16 = false;
                         rVar = null;
-                        while (i11 < size2) {
-                            pVar2 = ((p204o1.V) listD2.get(i11)).f42604a;
+                        while (i10 < size2) {
+                            pVar2 = ((p204o1.V) listD2.get(i10)).f43002a;
                             List list6 = listD2;
                             name2 = pVar2.getClass().getName();
                             ArrayList arrayList8 = arrayList;
-                            boolean z117 = z11;
-                            if (Xe.o.k0(name2, "Text", false)) {
+                            boolean z114 = z11;
+                            if (n.B0(name2, "Text", false)) {
                                 Field declaredField11 = pVar2.getClass().getDeclaredField(RemoteMessageConst.Notification.COLOR);
                                 declaredField11.setAccessible(true);
                                 obj2 = declaredField11.get(pVar2);
@@ -1008,17 +1010,17 @@ public abstract class b {
                                     rVar3 = null;
                                 }
                                 rVar = rVar3;
-                            } else if (Xe.o.k0(name2, "Fill", false)) {
+                            } else if (n.B0(name2, "Fill", false)) {
                                 z16 = true;
                             }
-                            i11++;
+                            i10++;
                             arrayList = arrayList8;
                             listD2 = list6;
-                            z11 = z117;
+                            z11 = z114;
                         }
-                        boolean z118 = z11;
-                        w4 = (W) l.q0(arrayList);
-                        if (w4 != null) {
+                        boolean z25 = z11;
+                        v5 = (V) m.z0(arrayList);
+                        if (v5 != null) {
                             rVar2 = null;
                         } else {
                             rVar2 = null;
@@ -1028,37 +1030,37 @@ public abstract class b {
                         } else {
                             rVar = rVar2;
                         }
-                        if (w4 != null) {
+                        if (v5 != null) {
                             oVar = null;
                         } else {
                             oVar = null;
                         }
-                        j = o.f9467c;
+                        j = o.f9967c;
                         if (oVar == null) {
                             zA = false;
                         } else {
-                            zA = o.a(oVar.f9468a, j);
+                            zA = o.a(oVar.f9968a, j);
                         }
-                        if (w4 != null) {
+                        if (v5 != null) {
                             fVar2 = null;
                         } else {
                             fVar2 = null;
                         }
                         if (rVar != null) {
-                            numValueOf = Integer.valueOf(I.t(rVar.f16507a) | (-16777216));
+                            numValueOf = Integer.valueOf(I.t(rVar.f16516a) | (-16777216));
                         } else {
                             numValueOf = null;
                         }
-                        eVar = new e(fVar2, numValueOf, 0, 0, h7.I(), h7.s(), fVar3.f38595c, fVar, z15, rect);
+                        eVar = new e(fVar2, numValueOf, 0, 0, h7.I(), h7.s(), fVar3.f38887c, fVar, z15, rect);
                         fVar3 = fVar;
                     } else {
                         listD = h7.D();
                         size = listD.size();
-                        i10 = 0;
+                        i7 = 0;
                         while (true) {
-                            if (i10 < size) {
-                                pVar = ((p204o1.V) listD.get(i10)).f42604a;
-                                if (Xe.o.k0(pVar.getClass().getName(), "Painter", false)) {
+                            if (i7 < size) {
+                                pVar = ((p204o1.V) listD.get(i7)).f43002a;
+                                if (n.B0(pVar.getClass().getName(), "Painter", false)) {
                                     Field declaredField12 = pVar.getClass().getDeclaredField("painter");
                                     declaredField12.setAccessible(true);
                                     obj = declaredField12.get(pVar);
@@ -1067,7 +1069,7 @@ public abstract class b {
                                         break;
                                     }
                                 } else {
-                                    i10++;
+                                    i7++;
                                 }
                             }
                             aVar = null;
@@ -1081,10 +1083,10 @@ public abstract class b {
                             }
                             int I15 = h7.I();
                             int iS6 = h7.s();
-                            float f114 = fVar3.f38595c;
+                            float f114 = fVar3.f38887c;
                             if (z13) {
                                 name = aVar.getClass().getName();
-                                if (Xe.o.k0(name, "Vector", false)) {
+                                if (n.B0(name, "Vector", false)) {
                                     z14 = false;
                                 } else {
                                     z14 = false;
@@ -1099,25 +1101,25 @@ public abstract class b {
                             } else {
                                 z12 = false;
                             }
-                            cVar = new c(h7.I(), h7.s(), fVar3.f38595c, fVar3, z12, rect);
+                            cVar = new c(h7.I(), h7.s(), fVar3.f38887c, fVar3, z12, rect);
                         }
                         eVar = cVar;
                     }
                 } catch (Throwable th) {
-                    if (!f38588b) {
-                        f38588b = true;
-                        o2Var.getLogger().f(U1.ERROR, th, "Error retrieving semantics information from Compose tree. Most likely you're using\nan unsupported version of androidx.compose.ui:ui. The supported\nversion range is 1.5.0 - 1.8.0.\nIf you're using a newer version, please open a github issue with the version\nyou're using, so we can add support for it.", new Object[0]);
+                    if (!f38880b) {
+                        f38880b = true;
+                        o2Var.getLogger().d(U1.ERROR, th, "Error retrieving semantics information from Compose tree. Most likely you're using\nan unsupported version of androidx.compose.ui:ui. The supported\nversion range is 1.5.0 - 1.8.0.\nIf you're using a newer version, please open a github issue with the version\nyou're using, so we can add support for it.", new Object[0]);
                     }
                     int I16 = h7.I();
                     int iS7 = h7.s();
-                    float f20 = fVar3.f38595c;
-                    if (!((e0) fVar4.f36683e).h1() && rect.height() > 0) {
+                    float f20 = fVar3.f38887c;
+                    if (!((e0) fVar4.f37933e).h1() && rect.height() > 0) {
                         rect.width();
                     }
                     cVar = new c(I16, iS7, f20, fVar3, true, rect);
                 }
             } else {
-                i13 = i13;
+                i12 = i12;
                 h7 = h7;
                 eVar = null;
             }
@@ -1125,8 +1127,8 @@ public abstract class b {
                 arrayList2.add(eVar);
                 c(h7, eVar, false, o2Var);
             }
-            i13++;
+            i12++;
         }
-        fVar3.f38598f = arrayList2;
+        fVar3.f38890f = arrayList2;
     }
 }

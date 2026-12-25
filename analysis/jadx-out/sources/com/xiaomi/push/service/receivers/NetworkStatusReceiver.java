@@ -18,39 +18,39 @@ import com.xiaomi.push.hu;
 import com.xiaomi.push.l;
 import com.xiaomi.push.service.ServiceClient;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class NetworkStatusReceiver extends BroadcastReceiver {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static boolean f32243a = false;
+    private static boolean f31463a = false;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private boolean f32244b = true;
+    private boolean f31464b = true;
 
     public NetworkStatusReceiver() {
     }
 
     @Override // android.content.BroadcastReceiver
     public void onReceive(Context context, Intent intent) {
-        if (this.f32244b) {
+        if (this.f31464b) {
             return;
         }
-        bf.m279a();
+        bf.m278a();
         l.a().post(new a(this, context));
     }
 
     public static boolean a() {
-        return f32243a;
+        return f31463a;
     }
 
     public NetworkStatusReceiver(Object obj) {
-        f32243a = true;
+        f31463a = true;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void a(Context context) {
-        if (!ak.a(context).m206a() && b.m213a(context).m222c() && !b.m213a(context).m225f()) {
+        if (!ak.a(context).m205a() && b.m212a(context).m221c() && !b.m212a(context).m224f()) {
             try {
                 Intent intent = new Intent();
                 intent.setComponent(new ComponentName(context, "com.xiaomi.push.service.XMPushService"));
@@ -60,11 +60,11 @@ public class NetworkStatusReceiver extends BroadcastReceiver {
                 com.xiaomi.channel.commonutils.logger.b.a(e5);
             }
         }
-        hu.m571a(context);
-        if (bf.m280a(context) && ak.a(context).m209b()) {
-            ak.a(context).m210c();
+        hu.m570a(context);
+        if (bf.m279a(context) && ak.a(context).m208b()) {
+            ak.a(context).m209c();
         }
-        if (bf.m280a(context)) {
+        if (bf.m279a(context)) {
             if ("syncing".equals(ab.a(context).a(aq.DISABLE_PUSH))) {
                 MiPushClient.disablePush(context);
             }

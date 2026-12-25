@@ -14,10 +14,10 @@ public abstract class WebSocketListener {
     public void onOpen(WebSocket webSocket, Response response) {
     }
 
-    public void onClosed(WebSocket webSocket, int i10, String str) {
+    public void onClosed(WebSocket webSocket, int i7, String str) {
     }
 
-    public void onClosing(WebSocket webSocket, int i10, String str) {
+    public void onClosing(WebSocket webSocket, int i7, String str) {
     }
 
     public void onFailure(WebSocket webSocket, Throwable th, @Nullable Response response) {

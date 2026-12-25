@@ -13,10 +13,10 @@ import java.util.HashMap;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class h {
-    public static void a(Context context, final SdkBase sdkBase, final int i10) {
+    public static void a(Context context, final SdkBase sdkBase, final int i7) {
         Exception exc;
         final JSONObject jSONObject;
         String propStr = SdkMgr.getInst().getPropStr(ConstProp.UNISDK_JF_GAS3_URL);
@@ -101,7 +101,7 @@ public final class h {
                         if (585 == this.responseCode && 585 == iOptInt && !zHasFeature) {
                             UniSdkUtils.w("UniSauth", "uni_sauth fallback!!!");
                             SdkMgr.getInst().setPropInt(ConstProp.UNI_SAUTH_FALLBACK, 1);
-                            sdkBase.jfCheckRealNameDone(i10);
+                            sdkBase.jfCheckRealNameDone(i7);
                         } else if (SdkMgr.getInst().hasFeature(ConstProp.ENABLE_CHANGE_LOCATION) && 401 == iOptInt && 32 == iOptInt2) {
                             String strOptString2 = jSONObject4.optString("account_region");
                             if (!TextUtils.isEmpty(strOptString2)) {
@@ -118,9 +118,9 @@ public final class h {
                                 sdkBase.setLoginSauthInfo();
                             }
                             if (z) {
-                                sdkBase.checkRealName(i10);
+                                sdkBase.checkRealName(i7);
                             } else {
-                                j.a(sdkBase, i10);
+                                j.a(sdkBase, i7);
                             }
                         } else {
                             String strConcat = "uni_sauth result code != 200, result:".concat(String.valueOf(str2));
@@ -160,10 +160,10 @@ public final class h {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static void a(SdkBase sdkBase, int i10) {
+    public static void a(SdkBase sdkBase, int i7) {
         sdkBase.setPropInt(ConstProp.LOGIN_STAT, 0);
         sdkBase.setPropStr(ConstProp.SAUTH_STR, null);
         sdkBase.setPropStr(ConstProp.SAUTH_JSON, null);
-        sdkBase.jfCheckRealNameDone(i10);
+        sdkBase.jfCheckRealNameDone(i7);
     }
 }

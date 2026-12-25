@@ -1,21 +1,21 @@
 .class public final synthetic LB/m0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Ljava/lang/Runnable;
+.implements LS1/j;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:LB/s0;
+.field public final synthetic b:Ljava/util/concurrent/atomic/AtomicReference;
 
-.field public final synthetic c:LB/l;
+.field public final synthetic c:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(LB/s0;LB/l;I)V
+.method public synthetic constructor <init>(Ljava/util/concurrent/atomic/AtomicReference;Ljava/lang/String;I)V
     .locals 0
 
     .line 1
@@ -23,11 +23,11 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, LB/m0;->b:LB/s0;
+    iput-object p1, p0, LB/m0;->b:Ljava/util/concurrent/atomic/AtomicReference;
 
     .line 4
     .line 5
-    iput-object p2, p0, LB/m0;->c:LB/l;
+    iput-object p2, p0, LB/m0;->c:Ljava/lang/String;
 
     .line 6
     .line 7
@@ -41,8 +41,8 @@
 
 
 # virtual methods
-.method public final run()V
-    .locals 2
+.method public final j(LS1/i;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
     iget v0, p0, LB/m0;->a:I
@@ -54,43 +54,152 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, LB/m0;->b:LB/s0;
+    iget-object v0, p0, LB/m0;->b:Ljava/util/concurrent/atomic/AtomicReference;
 
     .line 7
     .line 8
-    iget-object v1, p0, LB/m0;->c:LB/l;
+    invoke-virtual {v0, p1}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
 
     .line 9
     .line 10
-    invoke-interface {v0, v1}, LB/s0;->b(LB/l;)V
-
     .line 11
+    new-instance p1, Ljava/lang/StringBuilder;
+
     .line 12
     .line 13
-    return-void
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
     .line 14
-    :pswitch_0
-    iget-object v0, p0, LB/m0;->b:LB/s0;
-
     .line 15
     .line 16
-    iget-object v1, p0, LB/m0;->c:LB/l;
+    iget-object v0, p0, LB/m0;->c:Ljava/lang/String;
 
     .line 17
     .line 18
-    invoke-interface {v0, v1}, LB/s0;->b(LB/l;)V
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 19
     .line 20
     .line 21
-    return-void
+    const-string v0, "-Surface"
 
     .line 22
-    nop
+    .line 23
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 24
+    .line 25
+    .line 26
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p1
+
+    .line 30
+    return-object p1
+
+    .line 31
+    :pswitch_0
+    iget-object v0, p0, LB/m0;->b:Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 32
+    .line 33
+    invoke-virtual {v0, p1}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
+
+    .line 34
+    .line 35
+    .line 36
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    .line 37
+    .line 38
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 39
+    .line 40
+    .line 41
+    iget-object v0, p0, LB/m0;->c:Ljava/lang/String;
+
+    .line 42
+    .line 43
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 44
+    .line 45
+    .line 46
+    const-string v0, "-status"
+
+    .line 47
+    .line 48
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 49
+    .line 50
+    .line 51
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 52
+    .line 53
+    .line 54
+    move-result-object p1
+
+    .line 55
+    return-object p1
+
+    .line 56
+    :pswitch_1
+    iget-object v0, p0, LB/m0;->b:Ljava/util/concurrent/atomic/AtomicReference;
+
+    .line 57
+    .line 58
+    invoke-virtual {v0, p1}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
+
+    .line 59
+    .line 60
+    .line 61
+    new-instance p1, Ljava/lang/StringBuilder;
+
+    .line 62
+    .line 63
+    invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 64
+    .line 65
+    .line 66
+    iget-object v0, p0, LB/m0;->c:Ljava/lang/String;
+
+    .line 67
+    .line 68
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 69
+    .line 70
+    .line 71
+    const-string v0, "-cancellation"
+
+    .line 72
+    .line 73
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 74
+    .line 75
+    .line 76
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object p1
+
+    .line 80
+    return-object p1
+
+    .line 81
     :pswitch_data_0
     .packed-switch 0x0
+        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

@@ -1,24 +1,25 @@
 package com.remote.app.ui.fragment.screen;
 
-import A9.m;
-import Aa.C0068i;
-import B9.C0175g;
-import B9.C0181i;
-import B9.C0184j;
-import B9.C0187k;
-import B9.C0189l;
-import B9.C0191m;
-import B9.C0193n;
-import B9.ViewOnFocusChangeListenerC0178h;
-import Cc.b;
-import F0.Q0;
-import I7.g;
-import Ne.d;
-import Oe.k;
-import Oe.w;
-import Uc.c;
-import Ve.e;
-import X9.D;
+import A9.d;
+import Ad.y;
+import Ae.j;
+import Ae.q;
+import Be.m;
+import C9.C0204f;
+import C9.C0208h;
+import C9.C0210i;
+import C9.C0212j;
+import C9.C0214k;
+import C9.C0216l;
+import C9.C0218m;
+import C9.ViewOnFocusChangeListenerC0206g;
+import Ec.b;
+import Qe.k;
+import Qe.p;
+import Qe.w;
+import U3.f;
+import Xe.e;
+import Z9.D;
 import android.os.Bundle;
 import android.text.Editable;
 import android.view.LayoutInflater;
@@ -27,7 +28,7 @@ import android.view.ViewGroup;
 import android.widget.EditText;
 import android.widget.TextView;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import androidx.fragment.app.C1130a;
+import androidx.fragment.app.C1162a;
 import androidx.fragment.app.DialogFragment;
 import androidx.fragment.app.Fragment;
 import androidx.fragment.app.e0;
@@ -39,66 +40,70 @@ import com.netease.uuremote.R;
 import com.remote.app.ui.fragment.screen.SKAddFragment;
 import com.remote.provider.BaseFragment;
 import com.remote.widget.dialog.MsgBtnDivideDialog;
-import ef.O;
-import io.sentry.hints.i;
+import io.sentry.internal.debugmeta.c;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.WeakHashMap;
-import p025ba.n;
-import p179m5.a;
-import p306v2.H;
-import p306v2.Q;
-import p357ye.p;
-import p370ze.l;
+import p055da.o;
+import p189mf.n;
+import p305v2.F;
+import p305v2.O;
+import w5.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class SKAddFragment extends BaseFragment {
-    public static final i k;
+    public static final a k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public static final /* synthetic */ e[] f29215l;
+    public static final /* synthetic */ e[] f28431l;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final g f29216d = p223p4.g.i(this, C0189l.f2648i);
+    public final c f28432d = E.e.m(this, C0214k.f3443i);
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final g f29217e = p223p4.g.i(this, C0193n.f2665i);
+    public final c f28433e = E.e.m(this, C0218m.f3463i);
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final Object f29218f = a.J(p357ye.i.f48730c, new m(this, new C0175g(this, 3), 2));
+    public final Object f28434f = f.I(j.f1684c, new d(this, new C0204f(this, 3), 3));
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final p f29219g = a.K(new C0175g(this, 4));
+    public final q f28435g = f.J(new C0204f(this, 4));
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final p f29220h = a.K(new C0068i(6));
+    public final q f28436h = f.J(new Ab.a(20));
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final ArrayList f29221i = new ArrayList();
+    public final ArrayList f28437i = new ArrayList();
     public boolean j;
 
     static {
-        Oe.p pVar = new Oe.p(SKAddFragment.class, "landscapeBinding", "getLandscapeBinding()Lcom/remote/screen_keyboard/databinding/FragmentLandSkAddBinding;", 0);
-        w.f11157a.getClass();
-        f29215l = new e[]{pVar, new Oe.p(SKAddFragment.class, "portraitBinding", "getPortraitBinding()Lcom/remote/screen_keyboard/databinding/FragmentPortSkAddBinding;", 0)};
-        k = new i(1);
+        p pVar = new p(SKAddFragment.class, "landscapeBinding", "getLandscapeBinding()Lcom/remote/screen_keyboard/databinding/FragmentLandSkAddBinding;", 0);
+        w.f12327a.getClass();
+        f28431l = new e[]{pVar, new p(SKAddFragment.class, "portraitBinding", "getPortraitBinding()Lcom/remote/screen_keyboard/databinding/FragmentPortSkAddBinding;", 0)};
+        k = new a(2);
     }
 
-    public final Cc.a i() {
-        return (Cc.a) this.f29216d.z(this, f29215l[0]);
+    public final Ec.a h() {
+        return (Ec.a) this.f28432d.v(this, f28431l[0]);
     }
 
-    public final b k() {
-        return (b) this.f29217e.z(this, f29215l[1]);
+    public final b j() {
+        return (b) this.f28433e.v(this, f28431l[1]);
     }
 
-    public final c l() {
-        return (c) this.f29219g.getValue();
+    public final Wc.c k() {
+        return (Wc.c) this.f28435g.getValue();
     }
 
-    public final String m() {
-        return l.u0(this.f29221i, "+", null, null, null, 62);
+    public final String l() {
+        return m.D0(this.f28437i, "+", null, null, null, 62);
+    }
+
+    public final EditText n() {
+        EditText editText = this.j ? h().f5837f : j().f5847h;
+        k.b(editText);
+        return editText;
     }
 
     @Override // androidx.fragment.app.Fragment
@@ -106,7 +111,7 @@ public final class SKAddFragment extends BaseFragment {
         k.e(layoutInflater, "inflater");
         boolean z = getResources().getConfiguration().orientation != 1;
         this.j = z;
-        View root = (z ? i() : k()).getRoot();
+        View root = (z ? h() : j()).getRoot();
         k.d(root, "getRoot(...)");
         return root;
     }
@@ -116,400 +121,394 @@ public final class SKAddFragment extends BaseFragment {
         String str;
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        List<Fragment> listF = getChildFragmentManager().f19066c.f();
+        List<Fragment> listF = getChildFragmentManager().f19606c.f();
         k.d(listF, "getFragments(...)");
         for (Fragment fragment : listF) {
             DialogFragment dialogFragment = fragment instanceof DialogFragment ? (DialogFragment) fragment : null;
             if (dialogFragment != null) {
-                dialogFragment.i();
+                dialogFragment.h();
             }
         }
-        ArrayList arrayList = this.f29221i;
+        ArrayList arrayList = this.f28437i;
         arrayList.clear();
-        c cVarL = l();
-        if (cVarL != null && (str = cVarL.f13599a) != null) {
-            arrayList.addAll(p213ob.b.g(str));
+        Wc.c cVarK = k();
+        if (cVarK != null && (str = cVarK.f14479a) != null) {
+            arrayList.addAll(p242qb.b.g(str));
         }
-        ConstraintLayout constraintLayout = this.j ? i().f3482h : k().j;
+        ConstraintLayout constraintLayout = this.j ? h().f5839h : j().j;
+        N6.f fVar = new N6.f(3);
+        WeakHashMap weakHashMap = O.f47660a;
+        F.m(constraintLayout, fVar);
+        final int i7 = 0;
         final int i10 = 1;
-        p152k8.c cVar = new p152k8.c(1);
-        WeakHashMap weakHashMap = Q.f47586a;
-        H.m(constraintLayout, cVar);
-        final int i11 = 0;
         if (this.j) {
-            n.r(i().f3477c, new d(this) { // from class: B9.e
+            o.r(h().f5834c, new Pe.d(this) { // from class: C9.d
 
                 /* JADX INFO: renamed from: b, reason: collision with root package name */
-                public final /* synthetic */ SKAddFragment f2577b;
+                public final /* synthetic */ SKAddFragment f3384b;
 
                 {
-                    this.f2577b = this;
+                    this.f3384b = this;
                 }
 
-                @Override // Ne.d
-                public final Object e(Object obj) {
-                    int i12 = i10;
-                    p357ye.A a10 = p357ye.A.f48718a;
-                    SKAddFragment sKAddFragment = this.f2577b;
+                @Override // Pe.d
+                public final Object f(Object obj) {
+                    int i11 = i10;
+                    Ae.C c10 = Ae.C.f1672a;
+                    SKAddFragment sKAddFragment = this.f3384b;
                     View view2 = (View) obj;
-                    switch (i12) {
+                    switch (i11) {
                         case 0:
-                            io.sentry.hints.i iVar = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            w5.a aVar = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
                             sKAddFragment.x();
                             break;
                         case 1:
-                            io.sentry.hints.i iVar2 = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                            sKAddFragment.v();
+                            w5.a aVar2 = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            sKAddFragment.t();
                             break;
                         default:
-                            io.sentry.hints.i iVar3 = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                            sKAddFragment.q().clearFocus();
-                            p025ba.n.q(sKAddFragment.q());
+                            w5.a aVar3 = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            sKAddFragment.n().clearFocus();
+                            p055da.o.q(sKAddFragment.n());
                             break;
                     }
-                    return a10;
+                    return c10;
                 }
             });
-            n.r(i().f3476b, new d(this) { // from class: B9.e
+            o.r(h().f5833b, new Pe.d(this) { // from class: C9.d
 
                 /* JADX INFO: renamed from: b, reason: collision with root package name */
-                public final /* synthetic */ SKAddFragment f2577b;
+                public final /* synthetic */ SKAddFragment f3384b;
 
                 {
-                    this.f2577b = this;
+                    this.f3384b = this;
                 }
 
-                @Override // Ne.d
-                public final Object e(Object obj) {
-                    int i12 = i10;
-                    p357ye.A a10 = p357ye.A.f48718a;
-                    SKAddFragment sKAddFragment = this.f2577b;
+                @Override // Pe.d
+                public final Object f(Object obj) {
+                    int i11 = i10;
+                    Ae.C c10 = Ae.C.f1672a;
+                    SKAddFragment sKAddFragment = this.f3384b;
                     View view2 = (View) obj;
-                    switch (i12) {
+                    switch (i11) {
                         case 0:
-                            io.sentry.hints.i iVar = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            w5.a aVar = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
                             sKAddFragment.x();
                             break;
                         case 1:
-                            io.sentry.hints.i iVar2 = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                            sKAddFragment.v();
+                            w5.a aVar2 = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            sKAddFragment.t();
                             break;
                         default:
-                            io.sentry.hints.i iVar3 = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                            sKAddFragment.q().clearFocus();
-                            p025ba.n.q(sKAddFragment.q());
+                            w5.a aVar3 = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            sKAddFragment.n().clearFocus();
+                            p055da.o.q(sKAddFragment.n());
                             break;
                     }
-                    return a10;
+                    return c10;
                 }
             });
-            n.r(i().f3479e, new d(this) { // from class: B9.e
+            o.r(h().f5836e, new Pe.d(this) { // from class: C9.d
 
                 /* JADX INFO: renamed from: b, reason: collision with root package name */
-                public final /* synthetic */ SKAddFragment f2577b;
+                public final /* synthetic */ SKAddFragment f3384b;
 
                 {
-                    this.f2577b = this;
+                    this.f3384b = this;
                 }
 
-                @Override // Ne.d
-                public final Object e(Object obj) {
-                    int i12 = i11;
-                    p357ye.A a10 = p357ye.A.f48718a;
-                    SKAddFragment sKAddFragment = this.f2577b;
+                @Override // Pe.d
+                public final Object f(Object obj) {
+                    int i11 = i7;
+                    Ae.C c10 = Ae.C.f1672a;
+                    SKAddFragment sKAddFragment = this.f3384b;
                     View view2 = (View) obj;
-                    switch (i12) {
+                    switch (i11) {
                         case 0:
-                            io.sentry.hints.i iVar = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            w5.a aVar = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
                             sKAddFragment.x();
                             break;
                         case 1:
-                            io.sentry.hints.i iVar2 = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                            sKAddFragment.v();
+                            w5.a aVar2 = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            sKAddFragment.t();
                             break;
                         default:
-                            io.sentry.hints.i iVar3 = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                            sKAddFragment.q().clearFocus();
-                            p025ba.n.q(sKAddFragment.q());
+                            w5.a aVar3 = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            sKAddFragment.n().clearFocus();
+                            p055da.o.q(sKAddFragment.n());
                             break;
                     }
-                    return a10;
+                    return c10;
                 }
             });
-            t(i().f3478d);
+            q(h().f5835d);
         } else {
-            n.r(k().f3485c, new d(this) { // from class: B9.e
+            o.r(j().f5842c, new Pe.d(this) { // from class: C9.d
 
                 /* JADX INFO: renamed from: b, reason: collision with root package name */
-                public final /* synthetic */ SKAddFragment f2577b;
+                public final /* synthetic */ SKAddFragment f3384b;
 
                 {
-                    this.f2577b = this;
+                    this.f3384b = this;
                 }
 
-                @Override // Ne.d
-                public final Object e(Object obj) {
-                    int i12 = i10;
-                    p357ye.A a10 = p357ye.A.f48718a;
-                    SKAddFragment sKAddFragment = this.f2577b;
+                @Override // Pe.d
+                public final Object f(Object obj) {
+                    int i11 = i10;
+                    Ae.C c10 = Ae.C.f1672a;
+                    SKAddFragment sKAddFragment = this.f3384b;
                     View view2 = (View) obj;
-                    switch (i12) {
+                    switch (i11) {
                         case 0:
-                            io.sentry.hints.i iVar = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            w5.a aVar = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
                             sKAddFragment.x();
                             break;
                         case 1:
-                            io.sentry.hints.i iVar2 = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                            sKAddFragment.v();
+                            w5.a aVar2 = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            sKAddFragment.t();
                             break;
                         default:
-                            io.sentry.hints.i iVar3 = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                            sKAddFragment.q().clearFocus();
-                            p025ba.n.q(sKAddFragment.q());
+                            w5.a aVar3 = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            sKAddFragment.n().clearFocus();
+                            p055da.o.q(sKAddFragment.n());
                             break;
                     }
-                    return a10;
+                    return c10;
                 }
             });
-            n.r(k().f3484b, new d(this) { // from class: B9.e
+            o.r(j().f5841b, new Pe.d(this) { // from class: C9.d
 
                 /* JADX INFO: renamed from: b, reason: collision with root package name */
-                public final /* synthetic */ SKAddFragment f2577b;
+                public final /* synthetic */ SKAddFragment f3384b;
 
                 {
-                    this.f2577b = this;
+                    this.f3384b = this;
                 }
 
-                @Override // Ne.d
-                public final Object e(Object obj) {
-                    int i12 = i10;
-                    p357ye.A a10 = p357ye.A.f48718a;
-                    SKAddFragment sKAddFragment = this.f2577b;
+                @Override // Pe.d
+                public final Object f(Object obj) {
+                    int i11 = i10;
+                    Ae.C c10 = Ae.C.f1672a;
+                    SKAddFragment sKAddFragment = this.f3384b;
                     View view2 = (View) obj;
-                    switch (i12) {
+                    switch (i11) {
                         case 0:
-                            io.sentry.hints.i iVar = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            w5.a aVar = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
                             sKAddFragment.x();
                             break;
                         case 1:
-                            io.sentry.hints.i iVar2 = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                            sKAddFragment.v();
+                            w5.a aVar2 = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            sKAddFragment.t();
                             break;
                         default:
-                            io.sentry.hints.i iVar3 = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                            sKAddFragment.q().clearFocus();
-                            p025ba.n.q(sKAddFragment.q());
+                            w5.a aVar3 = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            sKAddFragment.n().clearFocus();
+                            p055da.o.q(sKAddFragment.n());
                             break;
                     }
-                    return a10;
+                    return c10;
                 }
             });
-            n.r(k().f3488f, new d(this) { // from class: B9.e
+            o.r(j().f5845f, new Pe.d(this) { // from class: C9.d
 
                 /* JADX INFO: renamed from: b, reason: collision with root package name */
-                public final /* synthetic */ SKAddFragment f2577b;
+                public final /* synthetic */ SKAddFragment f3384b;
 
                 {
-                    this.f2577b = this;
+                    this.f3384b = this;
                 }
 
-                @Override // Ne.d
-                public final Object e(Object obj) {
-                    int i12 = i11;
-                    p357ye.A a10 = p357ye.A.f48718a;
-                    SKAddFragment sKAddFragment = this.f2577b;
+                @Override // Pe.d
+                public final Object f(Object obj) {
+                    int i11 = i7;
+                    Ae.C c10 = Ae.C.f1672a;
+                    SKAddFragment sKAddFragment = this.f3384b;
                     View view2 = (View) obj;
-                    switch (i12) {
+                    switch (i11) {
                         case 0:
-                            io.sentry.hints.i iVar = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            w5.a aVar = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
                             sKAddFragment.x();
                             break;
                         case 1:
-                            io.sentry.hints.i iVar2 = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                            sKAddFragment.v();
+                            w5.a aVar2 = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            sKAddFragment.t();
                             break;
                         default:
-                            io.sentry.hints.i iVar3 = SKAddFragment.k;
-                            Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                            sKAddFragment.q().clearFocus();
-                            p025ba.n.q(sKAddFragment.q());
+                            w5.a aVar3 = SKAddFragment.k;
+                            Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                            sKAddFragment.n().clearFocus();
+                            p055da.o.q(sKAddFragment.n());
                             break;
                     }
-                    return a10;
+                    return c10;
                 }
             });
-            t(k().f3487e);
+            q(j().f5844e);
         }
-        ConstraintLayout constraintLayout2 = this.j ? i().f3475a : k().f3483a;
+        ConstraintLayout constraintLayout2 = this.j ? h().f5832a : j().f5840a;
         k.b(constraintLayout2);
-        final int i12 = 2;
-        n.r(constraintLayout2, new d(this) { // from class: B9.e
+        final int i11 = 2;
+        o.r(constraintLayout2, new Pe.d(this) { // from class: C9.d
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ SKAddFragment f2577b;
+            public final /* synthetic */ SKAddFragment f3384b;
 
             {
-                this.f2577b = this;
+                this.f3384b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
-                int i13 = i12;
-                p357ye.A a10 = p357ye.A.f48718a;
-                SKAddFragment sKAddFragment = this.f2577b;
+            @Override // Pe.d
+            public final Object f(Object obj) {
+                int i12 = i11;
+                Ae.C c10 = Ae.C.f1672a;
+                SKAddFragment sKAddFragment = this.f3384b;
                 View view2 = (View) obj;
-                switch (i13) {
+                switch (i12) {
                     case 0:
-                        io.sentry.hints.i iVar = SKAddFragment.k;
-                        Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                        w5.a aVar = SKAddFragment.k;
+                        Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
                         sKAddFragment.x();
                         break;
                     case 1:
-                        io.sentry.hints.i iVar2 = SKAddFragment.k;
-                        Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                        sKAddFragment.v();
+                        w5.a aVar2 = SKAddFragment.k;
+                        Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                        sKAddFragment.t();
                         break;
                     default:
-                        io.sentry.hints.i iVar3 = SKAddFragment.k;
-                        Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                        sKAddFragment.q().clearFocus();
-                        p025ba.n.q(sKAddFragment.q());
+                        w5.a aVar3 = SKAddFragment.k;
+                        Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                        sKAddFragment.n().clearFocus();
+                        p055da.o.q(sKAddFragment.n());
                         break;
                 }
-                return a10;
+                return c10;
             }
         });
-        r().setSingleLine();
-        r().addTextChangedListener(new C0187k(this, i11));
-        n.z(r(), R.drawable.ak);
-        q().setSingleLine();
-        q().setOnFocusChangeListener(new ViewOnFocusChangeListenerC0178h(0, this));
-        q().addTextChangedListener(new C0187k(this, i10));
-        r().post(new Runnable(this) { // from class: B9.f
+        p().setSingleLine();
+        p().addTextChangedListener(new C0212j(this, i7));
+        o.z(p(), R.drawable.ak);
+        n().setSingleLine();
+        n().setOnFocusChangeListener(new ViewOnFocusChangeListenerC0206g(0, this));
+        n().addTextChangedListener(new C0212j(this, i10));
+        p().post(new Runnable(this) { // from class: C9.e
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ SKAddFragment f2589b;
+            public final /* synthetic */ SKAddFragment f3393b;
 
             {
-                this.f2589b = this;
+                this.f3393b = this;
             }
 
-            /* JADX WARN: Type inference failed for: r1v5, types: [java.lang.Object, ye.h] */
+            /* JADX WARN: Type inference failed for: r1v5, types: [Ae.i, java.lang.Object] */
             @Override // java.lang.Runnable
             public final void run() {
                 String str2;
-                int i13 = i10;
+                int i12 = i10;
                 String strC = null;
-                SKAddFragment sKAddFragment = this.f2589b;
-                switch (i13) {
+                SKAddFragment sKAddFragment = this.f3393b;
+                switch (i12) {
                     case 0:
-                        io.sentry.hints.i iVar = SKAddFragment.k;
-                        EditText editTextQ = sKAddFragment.q();
-                        Uc.c cVarL2 = sKAddFragment.l();
-                        editTextQ.setText(cVarL2 != null ? cVarL2.f13600b : null);
+                        w5.a aVar = SKAddFragment.k;
+                        EditText editTextN = sKAddFragment.n();
+                        Wc.c cVarK2 = sKAddFragment.k();
+                        editTextN.setText(cVarK2 != null ? cVarK2.f14480b : null);
                         break;
                     default:
-                        io.sentry.hints.i iVar2 = SKAddFragment.k;
-                        EditText editTextR = sKAddFragment.r();
-                        Uc.c cVarL3 = sKAddFragment.l();
-                        if (cVarL3 != null && (str2 = cVarL3.f13599a) != null) {
-                            Object obj = p213ob.a.f42804a;
-                            strC = p213ob.a.c(((X9.D) sKAddFragment.f29218f.getValue()).f15331b.f37697a, str2);
+                        w5.a aVar2 = SKAddFragment.k;
+                        EditText editTextP = sKAddFragment.p();
+                        Wc.c cVarK3 = sKAddFragment.k();
+                        if (cVarK3 != null && (str2 = cVarK3.f14479a) != null) {
+                            Object obj = p242qb.a.f44027a;
+                            strC = p242qb.a.c(((Z9.D) sKAddFragment.f28434f.getValue()).f16622b.f40383a, str2);
                         }
-                        editTextR.setText(strC);
+                        editTextP.setText(strC);
                         break;
                 }
             }
         });
-        q().post(new Runnable(this) { // from class: B9.f
+        n().post(new Runnable(this) { // from class: C9.e
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ SKAddFragment f2589b;
+            public final /* synthetic */ SKAddFragment f3393b;
 
             {
-                this.f2589b = this;
+                this.f3393b = this;
             }
 
-            /* JADX WARN: Type inference failed for: r1v5, types: [java.lang.Object, ye.h] */
+            /* JADX WARN: Type inference failed for: r1v5, types: [Ae.i, java.lang.Object] */
             @Override // java.lang.Runnable
             public final void run() {
                 String str2;
-                int i13 = i11;
+                int i12 = i7;
                 String strC = null;
-                SKAddFragment sKAddFragment = this.f2589b;
-                switch (i13) {
+                SKAddFragment sKAddFragment = this.f3393b;
+                switch (i12) {
                     case 0:
-                        io.sentry.hints.i iVar = SKAddFragment.k;
-                        EditText editTextQ = sKAddFragment.q();
-                        Uc.c cVarL2 = sKAddFragment.l();
-                        editTextQ.setText(cVarL2 != null ? cVarL2.f13600b : null);
+                        w5.a aVar = SKAddFragment.k;
+                        EditText editTextN = sKAddFragment.n();
+                        Wc.c cVarK2 = sKAddFragment.k();
+                        editTextN.setText(cVarK2 != null ? cVarK2.f14480b : null);
                         break;
                     default:
-                        io.sentry.hints.i iVar2 = SKAddFragment.k;
-                        EditText editTextR = sKAddFragment.r();
-                        Uc.c cVarL3 = sKAddFragment.l();
-                        if (cVarL3 != null && (str2 = cVarL3.f13599a) != null) {
-                            Object obj = p213ob.a.f42804a;
-                            strC = p213ob.a.c(((X9.D) sKAddFragment.f29218f.getValue()).f15331b.f37697a, str2);
+                        w5.a aVar2 = SKAddFragment.k;
+                        EditText editTextP = sKAddFragment.p();
+                        Wc.c cVarK3 = sKAddFragment.k();
+                        if (cVarK3 != null && (str2 = cVarK3.f14479a) != null) {
+                            Object obj = p242qb.a.f44027a;
+                            strC = p242qb.a.c(((Z9.D) sKAddFragment.f28434f.getValue()).f16622b.f40383a, str2);
                         }
-                        editTextR.setText(strC);
+                        editTextP.setText(strC);
                         break;
                 }
             }
         });
-        u();
-        requireActivity().getOnBackPressedDispatcher().a(this, new C0191m(0, this));
+        s();
+        requireActivity().getOnBackPressedDispatcher().a(this, new C0216l(0, this));
     }
 
-    public final EditText q() {
-        EditText editText = this.j ? i().f3480f : k().f3490h;
+    public final EditText p() {
+        EditText editText = this.j ? h().f5838g : j().f5848i;
         k.b(editText);
         return editText;
     }
 
-    public final EditText r() {
-        EditText editText = this.j ? i().f3481g : k().f3491i;
-        k.b(editText);
-        return editText;
-    }
-
-    /* JADX WARN: Type inference failed for: r2v0, types: [java.lang.Object, ye.h] */
-    public final void t(RecyclerView recyclerView) {
+    /* JADX WARN: Type inference failed for: r2v0, types: [Ae.i, java.lang.Object] */
+    public final void q(RecyclerView recyclerView) {
         requireContext();
         recyclerView.setLayoutManager(new LinearLayoutManager(0));
-        Ec.a aVar = new Ec.a(((D) this.f29218f.getValue()).f15331b.f37697a, this.j, new A9.a(3, this), new C0175g(this, 2));
+        Gc.a aVar = new Gc.a(((D) this.f28434f.getValue()).f16622b.f40383a, this.j, new A9.b(4, this), new C0204f(this, 2));
         aVar.g();
         recyclerView.setAdapter(aVar);
-        recyclerView.j(new C0181i(0, this));
-        recyclerView.setOnFlingListener(new C0184j(this));
+        recyclerView.j(new C0208h(0, this));
+        recyclerView.setOnFlingListener(new C0210i(this));
         y(0);
     }
 
     /* JADX WARN: Code duplicated, block: B:11:0x002e  */
-    public final void u() {
+    public final void s() {
         boolean z;
-        TextView textView = this.j ? i().f3479e : k().f3488f;
-        if (this.f29221i.isEmpty()) {
+        TextView textView = this.j ? h().f5836e : j().f5845f;
+        if (this.f28437i.isEmpty()) {
             z = false;
         } else {
-            Editable text = q().getText();
+            Editable text = n().getText();
             k.d(text, "getText(...)");
             if (text.length() > 0) {
                 z = true;
@@ -520,65 +519,65 @@ public final class SKAddFragment extends BaseFragment {
         textView.setEnabled(z);
     }
 
-    public final void v() {
-        String string = q().getText().toString();
-        c cVarL = l();
-        if (k.a(cVarL != null ? cVarL.f13599a : null, m())) {
-            c cVarL2 = l();
-            if (k.a(cVarL2 != null ? cVarL2.f13600b : null, string)) {
-                w();
+    public final void t() {
+        String string = n().getText().toString();
+        Wc.c cVarK = k();
+        if (k.a(cVarK != null ? cVarK.f14479a : null, l())) {
+            Wc.c cVarK2 = k();
+            if (k.a(cVarK2 != null ? cVarK2.f14480b : null, string)) {
+                v();
                 return;
             }
         }
-        if (!(this.j ? i().f3479e : k().f3488f).isEnabled()) {
-            w();
+        if (!(this.j ? h().f5836e : j().f5845f).isEnabled()) {
+            v();
             return;
         }
         e0 childFragmentManager = getChildFragmentManager();
         k.d(childFragmentManager, "getChildFragmentManager(...)");
         MsgBtnDivideDialog msgBtnDivideDialog = new MsgBtnDivideDialog();
         msgBtnDivideDialog.D(R.string.cancel_add_sk_confirm);
-        C0175g c0175g = new C0175g(this, 0);
-        msgBtnDivideDialog.f30122C = Integer.valueOf(R.string.save);
-        msgBtnDivideDialog.f30124E = c0175g;
-        C0175g c0175g2 = new C0175g(this, 1);
-        msgBtnDivideDialog.f30123D = Integer.valueOf(R.string.widget_dialog_negative);
-        msgBtnDivideDialog.f30125F = c0175g2;
-        io.sentry.config.a.r(msgBtnDivideDialog, childFragmentManager, "MsgBtnDivideDialog");
+        C0204f c0204f = new C0204f(this, 0);
+        msgBtnDivideDialog.f29341D = Integer.valueOf(R.string.save);
+        msgBtnDivideDialog.f29343F = c0204f;
+        C0204f c0204f2 = new C0204f(this, 1);
+        msgBtnDivideDialog.f29342E = Integer.valueOf(R.string.widget_dialog_negative);
+        msgBtnDivideDialog.f29344G = c0204f2;
+        p179m5.f.G(msgBtnDivideDialog, childFragmentManager, "MsgBtnDivideDialog");
     }
 
-    public final void w() {
+    public final void v() {
         if (isAdded()) {
             e0 parentFragmentManager = getParentFragmentManager();
             k.d(parentFragmentManager, "getParentFragmentManager(...)");
-            C1130a c1130a = new C1130a(parentFragmentManager);
-            c1130a.m(this);
-            c1130a.f();
+            C1162a c1162a = new C1162a(parentFragmentManager);
+            c1162a.m(this);
+            c1162a.f();
         }
     }
 
-    /* JADX WARN: Type inference failed for: r2v1, types: [java.lang.Object, ye.h] */
+    /* JADX WARN: Type inference failed for: r0v3, types: [Ae.i, java.lang.Object] */
     public final void x() {
-        String string = q().getText().toString();
-        c cVarL = l();
-        c cVarA = cVarL != null ? c.a(cVarL, m(), string, 0, 12) : new c(m(), string, 0, "");
-        D d9 = (D) this.f29218f.getValue();
+        String string = n().getText().toString();
+        Wc.c cVarK = k();
+        Wc.c cVarA = cVarK != null ? Wc.c.a(cVarK, l(), string, 0, 12) : new Wc.c(l(), string, 0, "");
+        D d9 = (D) this.f28434f.getValue();
         d9.getClass();
         W2.a aVarL = S.l(d9);
-        p187mf.e eVar = O.f34832a;
-        ef.D.F(aVarL, p159kf.n.f40813a.f36058f, null, new Q0(d9, cVarL, cVarA, (Ce.d) null), 2);
-        w();
+        p215of.e eVar = p104gf.O.f36813a;
+        p104gf.D.F(aVarL, n.f42119a.f37490f, null, new y(d9, cVarK, cVarA, null, 3), 2);
+        v();
     }
 
-    public final void y(int i10) {
+    public final void y(int i7) {
         if (this.j) {
             return;
         }
-        View view = k().f3486d;
+        View view = j().f5843d;
         k.d(view, "firstIndicator");
-        View view2 = k().f3489g;
+        View view2 = j().f5846g;
         k.d(view2, "secondIndicator");
-        view.setSelected(i10 == 0);
-        view2.setSelected(i10 != 0);
+        view.setSelected(i7 == 0);
+        view2.setSelected(i7 != 0);
     }
 }

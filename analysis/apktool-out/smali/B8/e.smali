@@ -1,6 +1,6 @@
 .class public final LB8/e;
-.super LYa/A;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lab/B;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -12,11 +12,11 @@
     .locals 1
 
     .line 1
-    sget-object v0, LYa/F;->b:LYa/F;
+    sget-object v0, Lab/G;->b:Lab/G;
 
     .line 2
     .line 3
-    invoke-direct {p0, p1, v0}, LYa/A;-><init>(Ljava/lang/String;LYa/F;)V
+    invoke-direct {p0, p1, v0}, Lab/B;-><init>(Ljava/lang/String;Lab/G;)V
 
     .line 4
     .line 5

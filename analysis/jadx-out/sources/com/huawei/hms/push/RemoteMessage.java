@@ -20,7 +20,7 @@ import java.util.Map;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class RemoteMessage implements Parcelable {
     public static final Parcelable.Creator<RemoteMessage> CREATOR;
@@ -29,46 +29,46 @@ public class RemoteMessage implements Parcelable {
     public static final int PRIORITY_UNKNOWN = 0;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final String[] f26190c;
+    private static final String[] f25422c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static final int[] f26191d;
+    private static final int[] f25423d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static final long[] f26192e;
+    private static final long[] f25424e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static final HashMap<String, Object> f26193f;
+    private static final HashMap<String, Object> f25425f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private static final HashMap<String, Object> f26194g;
+    private static final HashMap<String, Object> f25426g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private static final HashMap<String, Object> f26195h;
+    private static final HashMap<String, Object> f25427h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private static final HashMap<String, Object> f26196i;
+    private static final HashMap<String, Object> f25428i;
     private static final HashMap<String, Object> j;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Bundle f26197a;
+    private Bundle f25429a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Notification f26198b;
+    private Notification f25430b;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Builder {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private final Bundle f26199a;
+        private final Bundle f25431a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final Map<String, String> f26200b;
+        private final Map<String, String> f25432b;
 
         public Builder(String str) {
             Bundle bundle = new Bundle();
-            this.f26199a = bundle;
-            this.f26200b = new HashMap();
+            this.f25431a = bundle;
+            this.f25432b = new HashMap();
             bundle.putString(RemoteMessageConst.TO, str);
         }
 
@@ -76,7 +76,7 @@ public class RemoteMessage implements Parcelable {
             if (str == null) {
                 throw new IllegalArgumentException("add data failed, key is null.");
             }
-            this.f26200b.put(str, str2);
+            this.f25432b.put(str, str2);
             return this;
         }
 
@@ -84,25 +84,25 @@ public class RemoteMessage implements Parcelable {
             Bundle bundle = new Bundle();
             JSONObject jSONObject = new JSONObject();
             try {
-                for (Map.Entry<String, String> entry : this.f26200b.entrySet()) {
+                for (Map.Entry<String, String> entry : this.f25432b.entrySet()) {
                     jSONObject.put(entry.getKey(), entry.getValue());
                 }
                 try {
                     String string = jSONObject.toString();
                     JSONObject jSONObject2 = new JSONObject();
-                    jSONObject2.put(RemoteMessageConst.COLLAPSE_KEY, this.f26199a.getString(RemoteMessageConst.COLLAPSE_KEY));
-                    jSONObject2.put(RemoteMessageConst.TTL, this.f26199a.getInt(RemoteMessageConst.TTL));
-                    jSONObject2.put(RemoteMessageConst.SEND_MODE, this.f26199a.getInt(RemoteMessageConst.SEND_MODE));
-                    jSONObject2.put(RemoteMessageConst.RECEIPT_MODE, this.f26199a.getInt(RemoteMessageConst.RECEIPT_MODE));
+                    jSONObject2.put(RemoteMessageConst.COLLAPSE_KEY, this.f25431a.getString(RemoteMessageConst.COLLAPSE_KEY));
+                    jSONObject2.put(RemoteMessageConst.TTL, this.f25431a.getInt(RemoteMessageConst.TTL));
+                    jSONObject2.put(RemoteMessageConst.SEND_MODE, this.f25431a.getInt(RemoteMessageConst.SEND_MODE));
+                    jSONObject2.put(RemoteMessageConst.RECEIPT_MODE, this.f25431a.getInt(RemoteMessageConst.RECEIPT_MODE));
                     JSONObject jSONObject3 = new JSONObject();
                     if (jSONObject.length() != 0) {
                         jSONObject3.put("data", string);
                     }
-                    jSONObject3.put(RemoteMessageConst.MSGID, this.f26199a.getString(RemoteMessageConst.MSGID));
+                    jSONObject3.put(RemoteMessageConst.MSGID, this.f25431a.getString(RemoteMessageConst.MSGID));
                     jSONObject2.put(RemoteMessageConst.MessageBody.MSG_CONTENT, jSONObject3);
-                    bundle.putByteArray(RemoteMessageConst.MSGBODY, jSONObject2.toString().getBytes(m.f26238a));
-                    bundle.putString(RemoteMessageConst.TO, this.f26199a.getString(RemoteMessageConst.TO));
-                    bundle.putString("message_type", this.f26199a.getString("message_type"));
+                    bundle.putByteArray(RemoteMessageConst.MSGBODY, jSONObject2.toString().getBytes(m.f25470a));
+                    bundle.putString(RemoteMessageConst.TO, this.f25431a.getString(RemoteMessageConst.TO));
+                    bundle.putString("message_type", this.f25431a.getString("message_type"));
                     return new RemoteMessage(bundle);
                 } catch (JSONException unused) {
                     HMSLog.w("RemoteMessage", "JSONException: parse message body failed.");
@@ -115,142 +115,142 @@ public class RemoteMessage implements Parcelable {
         }
 
         public Builder clearData() {
-            this.f26200b.clear();
+            this.f25432b.clear();
             return this;
         }
 
         public Builder setCollapseKey(String str) {
-            this.f26199a.putString(RemoteMessageConst.COLLAPSE_KEY, str);
+            this.f25431a.putString(RemoteMessageConst.COLLAPSE_KEY, str);
             return this;
         }
 
         public Builder setData(Map<String, String> map) {
-            this.f26200b.clear();
+            this.f25432b.clear();
             for (Map.Entry<String, String> entry : map.entrySet()) {
-                this.f26200b.put(entry.getKey(), entry.getValue());
+                this.f25432b.put(entry.getKey(), entry.getValue());
             }
             return this;
         }
 
         public Builder setMessageId(String str) {
-            this.f26199a.putString(RemoteMessageConst.MSGID, str);
+            this.f25431a.putString(RemoteMessageConst.MSGID, str);
             return this;
         }
 
         public Builder setMessageType(String str) {
-            this.f26199a.putString("message_type", str);
+            this.f25431a.putString("message_type", str);
             return this;
         }
 
-        public Builder setReceiptMode(int i10) {
-            if (i10 != 1 && i10 != 0) {
+        public Builder setReceiptMode(int i7) {
+            if (i7 != 1 && i7 != 0) {
                 throw new IllegalArgumentException("receipt mode can only be 0 or 1.");
             }
-            this.f26199a.putInt(RemoteMessageConst.RECEIPT_MODE, i10);
+            this.f25431a.putInt(RemoteMessageConst.RECEIPT_MODE, i7);
             return this;
         }
 
-        public Builder setSendMode(int i10) {
-            if (i10 != 0 && i10 != 1) {
+        public Builder setSendMode(int i7) {
+            if (i7 != 0 && i7 != 1) {
                 throw new IllegalArgumentException("send mode can only be 0 or 1.");
             }
-            this.f26199a.putInt(RemoteMessageConst.SEND_MODE, i10);
+            this.f25431a.putInt(RemoteMessageConst.SEND_MODE, i7);
             return this;
         }
 
-        public Builder setTtl(int i10) {
-            if (i10 < 1 || i10 > 1296000) {
+        public Builder setTtl(int i7) {
+            if (i7 < 1 || i7 > 1296000) {
                 throw new IllegalArgumentException("ttl must be greater than or equal to 1 and less than or equal to 1296000");
             }
-            this.f26199a.putInt(RemoteMessageConst.TTL, i10);
+            this.f25431a.putInt(RemoteMessageConst.TTL, i7);
             return this;
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @Retention(RetentionPolicy.SOURCE)
     public @interface MessagePriority {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Notification implements Serializable {
 
         /* JADX INFO: renamed from: A, reason: collision with root package name */
-        private final long[] f26201A;
+        private final long[] f25433A;
 
         /* JADX INFO: renamed from: B, reason: collision with root package name */
-        private final String f26202B;
+        private final String f25434B;
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private final String f26203a;
+        private final String f25435a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final String f26204b;
+        private final String f25436b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private final String[] f26205c;
+        private final String[] f25437c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private final String f26206d;
+        private final String f25438d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private final String f26207e;
+        private final String f25439e;
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private final String[] f26208f;
+        private final String[] f25440f;
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        private final String f26209g;
+        private final String f25441g;
 
         /* JADX INFO: renamed from: h, reason: collision with root package name */
-        private final String f26210h;
+        private final String f25442h;
 
         /* JADX INFO: renamed from: i, reason: collision with root package name */
-        private final String f26211i;
+        private final String f25443i;
         private final String j;
         private final String k;
 
         /* JADX INFO: renamed from: l, reason: collision with root package name */
-        private final String f26212l;
+        private final String f25444l;
 
         /* JADX INFO: renamed from: m, reason: collision with root package name */
-        private final String f26213m;
+        private final String f25445m;
 
         /* JADX INFO: renamed from: n, reason: collision with root package name */
-        private final Uri f26214n;
+        private final Uri f25446n;
 
         /* JADX INFO: renamed from: o, reason: collision with root package name */
-        private final int f26215o;
+        private final int f25447o;
 
         /* JADX INFO: renamed from: p, reason: collision with root package name */
-        private final String f26216p;
+        private final String f25448p;
 
         /* JADX INFO: renamed from: q, reason: collision with root package name */
-        private final int f26217q;
+        private final int f25449q;
 
         /* JADX INFO: renamed from: r, reason: collision with root package name */
-        private final int f26218r;
+        private final int f25450r;
 
         /* JADX INFO: renamed from: s, reason: collision with root package name */
-        private final int f26219s;
+        private final int f25451s;
 
         /* JADX INFO: renamed from: t, reason: collision with root package name */
-        private final int[] f26220t;
+        private final int[] f25452t;
 
         /* JADX INFO: renamed from: u, reason: collision with root package name */
-        private final String f26221u;
+        private final String f25453u;
 
         /* JADX INFO: renamed from: v, reason: collision with root package name */
-        private final int f26222v;
+        private final int f25454v;
 
         /* JADX INFO: renamed from: w, reason: collision with root package name */
-        private final String f26223w;
+        private final String f25455w;
 
         /* JADX INFO: renamed from: x, reason: collision with root package name */
-        private final int f26224x;
+        private final int f25456x;
 
         /* JADX INFO: renamed from: y, reason: collision with root package name */
-        private final String f26225y;
+        private final String f25457y;
         private final String z;
 
         public /* synthetic */ Notification(Bundle bundle, a aVar) {
@@ -270,24 +270,24 @@ public class RemoteMessage implements Parcelable {
         }
 
         public Integer getBadgeNumber() {
-            return a(this.f26223w);
+            return a(this.f25455w);
         }
 
         public String getBody() {
-            return this.f26206d;
+            return this.f25438d;
         }
 
         public String[] getBodyLocalizationArgs() {
-            String[] strArr = this.f26208f;
+            String[] strArr = this.f25440f;
             return strArr == null ? new String[0] : (String[]) strArr.clone();
         }
 
         public String getBodyLocalizationKey() {
-            return this.f26207e;
+            return this.f25439e;
         }
 
         public String getChannelId() {
-            return this.f26213m;
+            return this.f25445m;
         }
 
         public String getClickAction() {
@@ -299,11 +299,11 @@ public class RemoteMessage implements Parcelable {
         }
 
         public String getIcon() {
-            return this.f26209g;
+            return this.f25441g;
         }
 
         public Uri getImageUrl() {
-            String str = this.f26216p;
+            String str = this.f25448p;
             if (str == null) {
                 return null;
             }
@@ -311,32 +311,32 @@ public class RemoteMessage implements Parcelable {
         }
 
         public Integer getImportance() {
-            return a(this.f26225y);
+            return a(this.f25457y);
         }
 
         public String getIntentUri() {
-            return this.f26212l;
+            return this.f25444l;
         }
 
         public int[] getLightSettings() {
-            int[] iArr = this.f26220t;
+            int[] iArr = this.f25452t;
             return iArr == null ? new int[0] : (int[]) iArr.clone();
         }
 
         public Uri getLink() {
-            return this.f26214n;
+            return this.f25446n;
         }
 
         public int getNotifyId() {
-            return this.f26215o;
+            return this.f25447o;
         }
 
         public String getSound() {
-            return this.f26210h;
+            return this.f25442h;
         }
 
         public String getTag() {
-            return this.f26211i;
+            return this.f25443i;
         }
 
         public String getTicker() {
@@ -344,33 +344,33 @@ public class RemoteMessage implements Parcelable {
         }
 
         public String getTitle() {
-            return this.f26203a;
+            return this.f25435a;
         }
 
         public String[] getTitleLocalizationArgs() {
-            String[] strArr = this.f26205c;
+            String[] strArr = this.f25437c;
             return strArr == null ? new String[0] : (String[]) strArr.clone();
         }
 
         public String getTitleLocalizationKey() {
-            return this.f26204b;
+            return this.f25436b;
         }
 
         public long[] getVibrateConfig() {
-            long[] jArr = this.f26201A;
+            long[] jArr = this.f25433A;
             return jArr == null ? new long[0] : (long[]) jArr.clone();
         }
 
         public Integer getVisibility() {
-            return a(this.f26202B);
+            return a(this.f25434B);
         }
 
         public Long getWhen() {
-            if (TextUtils.isEmpty(this.f26221u)) {
+            if (TextUtils.isEmpty(this.f25453u)) {
                 return null;
             }
             try {
-                return Long.valueOf(DateUtil.parseUtcToMillisecond(this.f26221u));
+                return Long.valueOf(DateUtil.parseUtcToMillisecond(this.f25453u));
             } catch (StringIndexOutOfBoundsException unused) {
                 HMSLog.w("RemoteMessage", "StringIndexOutOfBoundsException: parse when failed.");
                 return null;
@@ -381,59 +381,59 @@ public class RemoteMessage implements Parcelable {
         }
 
         public boolean isAutoCancel() {
-            return this.f26224x == 1;
+            return this.f25456x == 1;
         }
 
         public boolean isDefaultLight() {
-            return this.f26217q == 1;
+            return this.f25449q == 1;
         }
 
         public boolean isDefaultSound() {
-            return this.f26218r == 1;
+            return this.f25450r == 1;
         }
 
         public boolean isDefaultVibrate() {
-            return this.f26219s == 1;
+            return this.f25451s == 1;
         }
 
         public boolean isLocalOnly() {
-            return this.f26222v == 1;
+            return this.f25454v == 1;
         }
 
         private Notification(Bundle bundle) {
-            this.f26203a = bundle.getString(RemoteMessageConst.Notification.NOTIFY_TITLE);
-            this.f26206d = bundle.getString("content");
-            this.f26204b = bundle.getString(RemoteMessageConst.Notification.TITLE_LOC_KEY);
-            this.f26207e = bundle.getString(RemoteMessageConst.Notification.BODY_LOC_KEY);
-            this.f26205c = bundle.getStringArray(RemoteMessageConst.Notification.TITLE_LOC_ARGS);
-            this.f26208f = bundle.getStringArray(RemoteMessageConst.Notification.BODY_LOC_ARGS);
-            this.f26209g = bundle.getString("icon");
+            this.f25435a = bundle.getString(RemoteMessageConst.Notification.NOTIFY_TITLE);
+            this.f25438d = bundle.getString("content");
+            this.f25436b = bundle.getString(RemoteMessageConst.Notification.TITLE_LOC_KEY);
+            this.f25439e = bundle.getString(RemoteMessageConst.Notification.BODY_LOC_KEY);
+            this.f25437c = bundle.getStringArray(RemoteMessageConst.Notification.TITLE_LOC_ARGS);
+            this.f25440f = bundle.getStringArray(RemoteMessageConst.Notification.BODY_LOC_ARGS);
+            this.f25441g = bundle.getString("icon");
             this.j = bundle.getString(RemoteMessageConst.Notification.COLOR);
-            this.f26210h = bundle.getString("sound");
-            this.f26211i = bundle.getString(RemoteMessageConst.Notification.TAG);
-            this.f26213m = bundle.getString(RemoteMessageConst.Notification.CHANNEL_ID);
+            this.f25442h = bundle.getString("sound");
+            this.f25443i = bundle.getString(RemoteMessageConst.Notification.TAG);
+            this.f25445m = bundle.getString(RemoteMessageConst.Notification.CHANNEL_ID);
             this.k = bundle.getString(RemoteMessageConst.Notification.CLICK_ACTION);
-            this.f26212l = bundle.getString(RemoteMessageConst.Notification.INTENT_URI);
-            this.f26215o = bundle.getInt(RemoteMessageConst.Notification.NOTIFY_ID);
+            this.f25444l = bundle.getString(RemoteMessageConst.Notification.INTENT_URI);
+            this.f25447o = bundle.getInt(RemoteMessageConst.Notification.NOTIFY_ID);
             String string = bundle.getString("url");
-            this.f26214n = !TextUtils.isEmpty(string) ? Uri.parse(string) : null;
-            this.f26216p = bundle.getString(RemoteMessageConst.Notification.NOTIFY_ICON);
-            this.f26217q = bundle.getInt(RemoteMessageConst.Notification.DEFAULT_LIGHT_SETTINGS);
-            this.f26218r = bundle.getInt(RemoteMessageConst.Notification.DEFAULT_SOUND);
-            this.f26219s = bundle.getInt(RemoteMessageConst.Notification.DEFAULT_VIBRATE_TIMINGS);
-            this.f26220t = bundle.getIntArray(RemoteMessageConst.Notification.LIGHT_SETTINGS);
-            this.f26221u = bundle.getString(RemoteMessageConst.Notification.WHEN);
-            this.f26222v = bundle.getInt(RemoteMessageConst.Notification.LOCAL_ONLY);
-            this.f26223w = bundle.getString(RemoteMessageConst.Notification.BADGE_SET_NUM, null);
-            this.f26224x = bundle.getInt(RemoteMessageConst.Notification.AUTO_CANCEL);
-            this.f26225y = bundle.getString(RemoteMessageConst.Notification.PRIORITY, null);
+            this.f25446n = !TextUtils.isEmpty(string) ? Uri.parse(string) : null;
+            this.f25448p = bundle.getString(RemoteMessageConst.Notification.NOTIFY_ICON);
+            this.f25449q = bundle.getInt(RemoteMessageConst.Notification.DEFAULT_LIGHT_SETTINGS);
+            this.f25450r = bundle.getInt(RemoteMessageConst.Notification.DEFAULT_SOUND);
+            this.f25451s = bundle.getInt(RemoteMessageConst.Notification.DEFAULT_VIBRATE_TIMINGS);
+            this.f25452t = bundle.getIntArray(RemoteMessageConst.Notification.LIGHT_SETTINGS);
+            this.f25453u = bundle.getString(RemoteMessageConst.Notification.WHEN);
+            this.f25454v = bundle.getInt(RemoteMessageConst.Notification.LOCAL_ONLY);
+            this.f25455w = bundle.getString(RemoteMessageConst.Notification.BADGE_SET_NUM, null);
+            this.f25456x = bundle.getInt(RemoteMessageConst.Notification.AUTO_CANCEL);
+            this.f25457y = bundle.getString(RemoteMessageConst.Notification.PRIORITY, null);
             this.z = bundle.getString(RemoteMessageConst.Notification.TICKER);
-            this.f26201A = bundle.getLongArray(RemoteMessageConst.Notification.VIBRATE_TIMINGS);
-            this.f26202B = bundle.getString(RemoteMessageConst.Notification.VISIBILITY, null);
+            this.f25433A = bundle.getLongArray(RemoteMessageConst.Notification.VIBRATE_TIMINGS);
+            this.f25434B = bundle.getString(RemoteMessageConst.Notification.VISIBILITY, null);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Parcelable.Creator<RemoteMessage> {
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
@@ -443,20 +443,20 @@ public class RemoteMessage implements Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public RemoteMessage[] newArray(int i10) {
-            return new RemoteMessage[i10];
+        public RemoteMessage[] newArray(int i7) {
+            return new RemoteMessage[i7];
         }
     }
 
     static {
         String[] strArr = new String[0];
-        f26190c = strArr;
+        f25422c = strArr;
         int[] iArr = new int[0];
-        f26191d = iArr;
+        f25423d = iArr;
         long[] jArr = new long[0];
-        f26192e = jArr;
+        f25424e = jArr;
         HashMap<String, Object> map = new HashMap<>(8);
-        f26193f = map;
+        f25425f = map;
         map.put(RemoteMessageConst.FROM, "");
         map.put(RemoteMessageConst.COLLAPSE_KEY, "");
         map.put(RemoteMessageConst.SEND_TIME, "");
@@ -466,7 +466,7 @@ public class RemoteMessage implements Parcelable {
         map.put(RemoteMessageConst.SEND_MODE, 0);
         map.put(RemoteMessageConst.RECEIPT_MODE, 0);
         HashMap<String, Object> map2 = new HashMap<>(8);
-        f26194g = map2;
+        f25426g = map2;
         map2.put(RemoteMessageConst.Notification.TITLE_LOC_KEY, "");
         map2.put(RemoteMessageConst.Notification.BODY_LOC_KEY, "");
         map2.put(RemoteMessageConst.Notification.NOTIFY_ICON, "");
@@ -476,7 +476,7 @@ public class RemoteMessage implements Parcelable {
         map2.put(RemoteMessageConst.Notification.NOTIFY_TITLE, "");
         map2.put("content", "");
         HashMap<String, Object> map3 = new HashMap<>(8);
-        f26195h = map3;
+        f25427h = map3;
         map3.put("icon", "");
         map3.put(RemoteMessageConst.Notification.COLOR, "");
         map3.put("sound", "");
@@ -486,7 +486,7 @@ public class RemoteMessage implements Parcelable {
         map3.put(RemoteMessageConst.Notification.DEFAULT_VIBRATE_TIMINGS, 1);
         map3.put(RemoteMessageConst.Notification.VIBRATE_TIMINGS, jArr);
         HashMap<String, Object> map4 = new HashMap<>(8);
-        f26196i = map4;
+        f25428i = map4;
         map4.put(RemoteMessageConst.Notification.TAG, "");
         map4.put(RemoteMessageConst.Notification.WHEN, "");
         map4.put(RemoteMessageConst.Notification.LOCAL_ONLY, 1);
@@ -504,7 +504,7 @@ public class RemoteMessage implements Parcelable {
     }
 
     public RemoteMessage(Bundle bundle) {
-        this.f26197a = a(bundle);
+        this.f25429a = a(bundle);
     }
 
     private Bundle a(Bundle bundle) {
@@ -528,7 +528,7 @@ public class RemoteMessage implements Parcelable {
         bundle2.putString("data", string);
         bundle2.putString(RemoteMessageConst.MSGID, string4);
         bundle2.putString("message_type", string3);
-        JsonUtil.transferJsonObjectToBundle(jSONObjectB, bundle2, f26193f);
+        JsonUtil.transferJsonObjectToBundle(jSONObjectB, bundle2, f25425f);
         bundle2.putBundle(RemoteMessageConst.NOTIFICATION, a(jSONObjectB, jSONObjectA, jSONObjectD, jSONObjectB2, jSONObjectC));
         return bundle2;
     }
@@ -562,12 +562,12 @@ public class RemoteMessage implements Parcelable {
     }
 
     public String getAnalyticInfo() {
-        return this.f26197a.getString(RemoteMessageConst.ANALYTIC_INFO);
+        return this.f25429a.getString(RemoteMessageConst.ANALYTIC_INFO);
     }
 
     public Map<String, String> getAnalyticInfoMap() {
         HashMap map = new HashMap();
-        String string = this.f26197a.getString(RemoteMessageConst.ANALYTIC_INFO);
+        String string = this.f25429a.getString(RemoteMessageConst.ANALYTIC_INFO);
         if (string != null && !string.trim().isEmpty()) {
             try {
                 JSONObject jSONObject = new JSONObject(string);
@@ -584,16 +584,16 @@ public class RemoteMessage implements Parcelable {
     }
 
     public String getCollapseKey() {
-        return this.f26197a.getString(RemoteMessageConst.COLLAPSE_KEY);
+        return this.f25429a.getString(RemoteMessageConst.COLLAPSE_KEY);
     }
 
     public String getData() {
-        return this.f26197a.getString("data");
+        return this.f25429a.getString("data");
     }
 
     public Map<String, String> getDataOfMap() {
         HashMap map = new HashMap();
-        String string = this.f26197a.getString("data");
+        String string = this.f25429a.getString("data");
         if (string != null && !string.trim().isEmpty()) {
             try {
                 JSONObject jSONObject = new JSONObject(string);
@@ -610,48 +610,48 @@ public class RemoteMessage implements Parcelable {
     }
 
     public String getFrom() {
-        return this.f26197a.getString(RemoteMessageConst.FROM);
+        return this.f25429a.getString(RemoteMessageConst.FROM);
     }
 
     public String getMessageId() {
-        return this.f26197a.getString(RemoteMessageConst.MSGID);
+        return this.f25429a.getString(RemoteMessageConst.MSGID);
     }
 
     public String getMessageType() {
-        return this.f26197a.getString("message_type");
+        return this.f25429a.getString("message_type");
     }
 
     public Notification getNotification() {
-        Bundle bundle = this.f26197a.getBundle(RemoteMessageConst.NOTIFICATION);
+        Bundle bundle = this.f25429a.getBundle(RemoteMessageConst.NOTIFICATION);
         a aVar = null;
-        if (this.f26198b == null && bundle != null) {
-            this.f26198b = new Notification(bundle, aVar);
+        if (this.f25430b == null && bundle != null) {
+            this.f25430b = new Notification(bundle, aVar);
         }
-        if (this.f26198b == null) {
-            this.f26198b = new Notification(new Bundle(), aVar);
+        if (this.f25430b == null) {
+            this.f25430b = new Notification(new Bundle(), aVar);
         }
-        return this.f26198b;
+        return this.f25430b;
     }
 
     public int getOriginalUrgency() {
-        int i10 = this.f26197a.getInt(RemoteMessageConst.ORI_URGENCY);
-        if (i10 == 1 || i10 == 2) {
-            return i10;
+        int i7 = this.f25429a.getInt(RemoteMessageConst.ORI_URGENCY);
+        if (i7 == 1 || i7 == 2) {
+            return i7;
         }
         return 0;
     }
 
     public int getReceiptMode() {
-        return this.f26197a.getInt(RemoteMessageConst.RECEIPT_MODE);
+        return this.f25429a.getInt(RemoteMessageConst.RECEIPT_MODE);
     }
 
     public int getSendMode() {
-        return this.f26197a.getInt(RemoteMessageConst.SEND_MODE);
+        return this.f25429a.getInt(RemoteMessageConst.SEND_MODE);
     }
 
     public long getSentTime() {
         try {
-            String string = this.f26197a.getString(RemoteMessageConst.SEND_TIME);
+            String string = this.f25429a.getString(RemoteMessageConst.SEND_TIME);
             if (TextUtils.isEmpty(string)) {
                 return 0L;
             }
@@ -663,34 +663,34 @@ public class RemoteMessage implements Parcelable {
     }
 
     public String getTo() {
-        return this.f26197a.getString(RemoteMessageConst.TO);
+        return this.f25429a.getString(RemoteMessageConst.TO);
     }
 
     public String getToken() {
-        return this.f26197a.getString(RemoteMessageConst.DEVICE_TOKEN);
+        return this.f25429a.getString(RemoteMessageConst.DEVICE_TOKEN);
     }
 
     public int getTtl() {
-        return this.f26197a.getInt(RemoteMessageConst.TTL);
+        return this.f25429a.getInt(RemoteMessageConst.TTL);
     }
 
     public int getUrgency() {
-        int i10 = this.f26197a.getInt(RemoteMessageConst.URGENCY);
-        if (i10 == 1 || i10 == 2) {
-            return i10;
+        int i7 = this.f25429a.getInt(RemoteMessageConst.URGENCY);
+        if (i7 == 1 || i7 == 2) {
+            return i7;
         }
         return 0;
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
-        parcel.writeBundle(this.f26197a);
-        parcel.writeSerializable(this.f26198b);
+    public void writeToParcel(Parcel parcel, int i7) {
+        parcel.writeBundle(this.f25429a);
+        parcel.writeSerializable(this.f25430b);
     }
 
     public RemoteMessage(Parcel parcel) {
-        this.f26197a = parcel.readBundle();
-        this.f26198b = (Notification) parcel.readSerializable();
+        this.f25429a = parcel.readBundle();
+        this.f25430b = (Notification) parcel.readSerializable();
     }
 
     private static JSONObject b(JSONObject jSONObject) {
@@ -702,9 +702,9 @@ public class RemoteMessage implements Parcelable {
 
     private Bundle a(JSONObject jSONObject, JSONObject jSONObject2, JSONObject jSONObject3, JSONObject jSONObject4, JSONObject jSONObject5) {
         Bundle bundle = new Bundle();
-        JsonUtil.transferJsonObjectToBundle(jSONObject3, bundle, f26194g);
-        JsonUtil.transferJsonObjectToBundle(jSONObject4, bundle, f26195h);
-        JsonUtil.transferJsonObjectToBundle(jSONObject, bundle, f26196i);
+        JsonUtil.transferJsonObjectToBundle(jSONObject3, bundle, f25426g);
+        JsonUtil.transferJsonObjectToBundle(jSONObject4, bundle, f25427h);
+        JsonUtil.transferJsonObjectToBundle(jSONObject, bundle, f25428i);
         JsonUtil.transferJsonObjectToBundle(jSONObject5, bundle, j);
         bundle.putInt(RemoteMessageConst.Notification.NOTIFY_ID, JsonUtil.getInt(jSONObject2, RemoteMessageConst.Notification.NOTIFY_ID, 0));
         return bundle;

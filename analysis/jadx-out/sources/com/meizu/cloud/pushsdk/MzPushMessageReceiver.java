@@ -145,7 +145,7 @@ public abstract class MzPushMessageReceiver extends BroadcastReceiver {
     public abstract void onUnRegisterStatus(Context context, UnRegisterStatus unRegisterStatus);
 
     public void onUpdateNotificationBuilder(PushNotificationBuilder pushNotificationBuilder) {
-        pushNotificationBuilder.setStatusBarIcon(R.drawable.f28758p0);
+        pushNotificationBuilder.setStatusBarIcon(R.drawable.p0);
     }
 
     public void onMessage(Context context, String str) {

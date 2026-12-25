@@ -3,43 +3,43 @@ package com.huawei.hms.common.internal;
 import java.util.ArrayList;
 import java.util.ListIterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BindResolveClients {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final Object f25767b = new Object();
+    private static final Object f24999b = new Object();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private ArrayList<ResolveClientBean> f25768a;
+    private ArrayList<ResolveClientBean> f25000a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class b {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private static final BindResolveClients f25769a = new BindResolveClients();
+        private static final BindResolveClients f25001a = new BindResolveClients();
     }
 
     public static BindResolveClients getInstance() {
-        return b.f25769a;
+        return b.f25001a;
     }
 
     public boolean isClientRegistered(ResolveClientBean resolveClientBean) {
         boolean zContains;
-        synchronized (f25767b) {
-            zContains = this.f25768a.contains(resolveClientBean);
+        synchronized (f24999b) {
+            zContains = this.f25000a.contains(resolveClientBean);
         }
         return zContains;
     }
 
     public void notifyClientReconnect() {
-        synchronized (f25767b) {
+        synchronized (f24999b) {
             try {
-                ListIterator<ResolveClientBean> listIterator = this.f25768a.listIterator();
+                ListIterator<ResolveClientBean> listIterator = this.f25000a.listIterator();
                 while (listIterator.hasNext()) {
                     listIterator.next().clientReconnect();
                 }
-                this.f25768a.clear();
+                this.f25000a.clear();
             } catch (Throwable th) {
                 throw th;
             }
@@ -50,10 +50,10 @@ public class BindResolveClients {
         if (resolveClientBean == null) {
             return;
         }
-        synchronized (f25767b) {
+        synchronized (f24999b) {
             try {
-                if (!this.f25768a.contains(resolveClientBean)) {
-                    this.f25768a.add(resolveClientBean);
+                if (!this.f25000a.contains(resolveClientBean)) {
+                    this.f25000a.add(resolveClientBean);
                 }
             } catch (Throwable th) {
                 throw th;
@@ -65,10 +65,10 @@ public class BindResolveClients {
         if (resolveClientBean == null) {
             return;
         }
-        synchronized (f25767b) {
+        synchronized (f24999b) {
             try {
-                if (this.f25768a.contains(resolveClientBean)) {
-                    ListIterator<ResolveClientBean> listIterator = this.f25768a.listIterator();
+                if (this.f25000a.contains(resolveClientBean)) {
+                    ListIterator<ResolveClientBean> listIterator = this.f25000a.listIterator();
                     while (listIterator.hasNext()) {
                         if (resolveClientBean.equals(listIterator.next())) {
                             listIterator.remove();
@@ -83,12 +83,12 @@ public class BindResolveClients {
     }
 
     public void unRegisterAll() {
-        synchronized (f25767b) {
-            this.f25768a.clear();
+        synchronized (f24999b) {
+            this.f25000a.clear();
         }
     }
 
     private BindResolveClients() {
-        this.f25768a = new ArrayList<>();
+        this.f25000a = new ArrayList<>();
     }
 }

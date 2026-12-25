@@ -6,10 +6,10 @@ import android.util.Log;
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static boolean f30389a = false;
+    private static boolean f29606a = false;
 
     public static void a(String str) {
-        if (f30389a) {
+        if (f29606a) {
             Log.i("uniaccount", "6.1.3 ".concat(String.valueOf(str)));
         }
     }
@@ -19,6 +19,6 @@ public final class a {
     }
 
     public static void a(boolean z) {
-        f30389a = z;
+        f29606a = z;
     }
 }

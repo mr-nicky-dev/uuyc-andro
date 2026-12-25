@@ -1,6 +1,6 @@
 .class public final Landroidx/lifecycle/g0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroidx/lifecycle/t;
@@ -11,13 +11,13 @@
 
 .field public final synthetic b:Landroidx/lifecycle/p;
 
-.field public final synthetic c:Lef/m;
+.field public final synthetic c:Lgf/m;
 
-.field public final synthetic d:LNe/a;
+.field public final synthetic d:LPe/a;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/lifecycle/o;Landroidx/lifecycle/p;Lef/m;LNe/a;)V
+.method public constructor <init>(Landroidx/lifecycle/o;Landroidx/lifecycle/p;Lgf/m;LPe/a;)V
     .locals 0
 
     .line 1
@@ -34,11 +34,11 @@
 
     .line 7
     .line 8
-    iput-object p3, p0, Landroidx/lifecycle/g0;->c:Lef/m;
+    iput-object p3, p0, Landroidx/lifecycle/g0;->c:Lgf/m;
 
     .line 9
     .line 10
-    iput-object p4, p0, Landroidx/lifecycle/g0;->d:LNe/a;
+    iput-object p4, p0, Landroidx/lifecycle/g0;->d:LPe/a;
 
     .line 11
     .line 12
@@ -124,7 +124,7 @@
     .line 31
     .line 32
     :goto_0
-    iget-object v0, p0, Landroidx/lifecycle/g0;->c:Lef/m;
+    iget-object v0, p0, Landroidx/lifecycle/g0;->c:Lgf/m;
 
     .line 33
     .line 34
@@ -141,12 +141,12 @@
     .line 39
     .line 40
     .line 41
-    iget-object p1, p0, Landroidx/lifecycle/g0;->d:LNe/a;
+    iget-object p1, p0, Landroidx/lifecycle/g0;->d:LPe/a;
 
     .line 42
     .line 43
     :try_start_0
-    invoke-interface {p1}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p1}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 44
     .line 45
@@ -163,7 +163,7 @@
     move-exception p1
 
     .line 49
-    invoke-static {p1}, Lm5/b;->p(Ljava/lang/Throwable;)Lye/m;
+    invoke-static {p1}, LY4/b;->s(Ljava/lang/Throwable;)LAe/n;
 
     .line 50
     .line 51
@@ -172,7 +172,7 @@
 
     .line 53
     :goto_1
-    invoke-virtual {v0, p1}, Lef/m;->resumeWith(Ljava/lang/Object;)V
+    invoke-virtual {v0, p1}, Lgf/m;->resumeWith(Ljava/lang/Object;)V
 
     .line 54
     .line 55
@@ -206,7 +206,7 @@
     .line 68
     .line 69
     .line 70
-    invoke-static {p1}, Lm5/b;->p(Ljava/lang/Throwable;)Lye/m;
+    invoke-static {p1}, LY4/b;->s(Ljava/lang/Throwable;)LAe/n;
 
     .line 71
     .line 72
@@ -214,7 +214,7 @@
     move-result-object p1
 
     .line 74
-    invoke-virtual {v0, p1}, Lef/m;->resumeWith(Ljava/lang/Object;)V
+    invoke-virtual {v0, p1}, Lgf/m;->resumeWith(Ljava/lang/Object;)V
 
     .line 75
     .line 76

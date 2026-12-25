@@ -8,7 +8,7 @@ import android.content.pm.ResolveInfo;
 import android.text.TextUtils;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class j extends com.vivo.push.s {
     public j(com.vivo.push.v vVar) {
@@ -76,7 +76,7 @@ final class j extends com.vivo.push.s {
 
     @Override // com.vivo.push.s
     public final void a(com.vivo.push.v vVar) {
-        if (this.f30794a.getPackageName().equals(com.vivo.push.util.z.a(this.f30794a))) {
+        if (this.f30011a.getPackageName().equals(com.vivo.push.util.z.a(this.f30011a))) {
             return;
         }
         com.vivo.push.b.j jVar = (com.vivo.push.b.j) vVar;
@@ -84,11 +84,11 @@ final class j extends com.vivo.push.s {
         int iE = jVar.e();
         com.vivo.push.util.t.d("OnChangePushStatusTask", "OnChangePushStatusTask serviceStatus is " + iD + " ; receiverStatus is " + iE);
         if (iD == 2) {
-            b(this.f30794a);
+            b(this.f30011a);
         } else if (iD == 1) {
-            a(this.f30794a);
+            a(this.f30011a);
         } else if (iD == 0) {
-            Context context = this.f30794a;
+            Context context = this.f30011a;
             Intent intent = new Intent("com.vivo.pushservice.action.PUSH_SERVICE");
             intent.setPackage(context.getPackageName());
             List<ResolveInfo> listQueryIntentServices = context.getPackageManager().queryIntentServices(intent, 576);
@@ -106,7 +106,7 @@ final class j extends com.vivo.push.s {
             }
         }
         if (iE == 2) {
-            Context context2 = this.f30794a;
+            Context context2 = this.f30011a;
             List<ResolveInfo> listC = c(context2);
             if (listC != null && listC.size() > 0) {
                 String str = listC.get(0).activityInfo.name;
@@ -129,7 +129,7 @@ final class j extends com.vivo.push.s {
             return;
         }
         if (iE == 1) {
-            Context context3 = this.f30794a;
+            Context context3 = this.f30011a;
             List<ResolveInfo> listC2 = c(context3);
             if (listC2 != null && listC2.size() > 0) {
                 String str2 = listC2.get(0).activityInfo.name;
@@ -152,7 +152,7 @@ final class j extends com.vivo.push.s {
             return;
         }
         if (iE == 0) {
-            Context context4 = this.f30794a;
+            Context context4 = this.f30011a;
             List<ResolveInfo> listC3 = c(context4);
             if (listC3 != null && listC3.size() > 0) {
                 String str3 = listC3.get(0).activityInfo.name;

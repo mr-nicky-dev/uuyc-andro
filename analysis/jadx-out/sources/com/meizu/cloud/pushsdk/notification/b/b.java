@@ -18,13 +18,13 @@ public class b extends c {
     @Override // com.meizu.cloud.pushsdk.notification.a
     public void a(Notification notification, MessageV3 messageV3, PendingIntent pendingIntent) {
         if (MinSdkChecker.isSupportNotificationBuild()) {
-            RemoteViews remoteViews = new RemoteViews(this.f27046a.getPackageName(), com.meizu.cloud.pushsdk.notification.c.c.b(this.f27046a));
-            remoteViews.setTextViewText(com.meizu.cloud.pushsdk.notification.c.c.d(this.f27046a), messageV3.getTitle());
-            remoteViews.setLong(com.meizu.cloud.pushsdk.notification.c.c.f(this.f27046a), "setTime", System.currentTimeMillis());
+            RemoteViews remoteViews = new RemoteViews(this.f26275a.getPackageName(), com.meizu.cloud.pushsdk.notification.c.c.b(this.f26275a));
+            remoteViews.setTextViewText(com.meizu.cloud.pushsdk.notification.c.c.d(this.f26275a), messageV3.getTitle());
+            remoteViews.setLong(com.meizu.cloud.pushsdk.notification.c.c.f(this.f26275a), "setTime", System.currentTimeMillis());
             a(remoteViews, messageV3);
             if (messageV3.getNotificationStyle() != null && !TextUtils.isEmpty(messageV3.getNotificationStyle().getExpandableText())) {
-                remoteViews.setViewVisibility(com.meizu.cloud.pushsdk.notification.c.c.h(this.f27046a), 0);
-                remoteViews.setTextViewText(com.meizu.cloud.pushsdk.notification.c.c.h(this.f27046a), messageV3.getNotificationStyle().getExpandableText());
+                remoteViews.setViewVisibility(com.meizu.cloud.pushsdk.notification.c.c.h(this.f26275a), 0);
+                remoteViews.setTextViewText(com.meizu.cloud.pushsdk.notification.c.c.h(this.f26275a), messageV3.getNotificationStyle().getExpandableText());
             }
             notification.bigContentView = remoteViews;
         }

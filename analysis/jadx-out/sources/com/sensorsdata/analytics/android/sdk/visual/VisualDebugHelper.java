@@ -17,7 +17,7 @@ import java.util.concurrent.ExecutorService;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class VisualDebugHelper {
     private static final String TAG = "SA.VP.VisualDebugHelper";
@@ -89,12 +89,12 @@ public class VisualDebugHelper {
                                 }
                                 if (eventName != null && eventName.length() > 0) {
                                     synchronized (this.object) {
-                                        for (int i10 = 0; i10 < eventName.length(); i10++) {
+                                        for (int i7 = 0; i7 < eventName.length(); i7++) {
                                             try {
                                                 try {
                                                     JSONObject jSONObject3 = new JSONObject();
                                                     JSONUtils.mergeJSONObject(jSONObject, jSONObject3);
-                                                    jSONObject3.put(DbParams.KEY_CHANNEL_EVENT_NAME, eventName.optString(i10));
+                                                    jSONObject3.put(DbParams.KEY_CHANNEL_EVENT_NAME, eventName.optString(i7));
                                                     if (this.mJsonArray == null) {
                                                         this.mJsonArray = new JSONArray();
                                                     }
@@ -175,7 +175,7 @@ public class VisualDebugHelper {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class TrackEventAdapter implements SAEventListener {
         private TrackEventAdapter() {
         }

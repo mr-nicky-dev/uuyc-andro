@@ -1,24 +1,42 @@
 .class public final Le0/n0;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public a:Le0/y0;
+.field public a:J
 
-.field public b:LOe/s;
+.field public synthetic b:Ljava/lang/Object;
 
-.field public synthetic c:Ljava/lang/Object;
+.field public final synthetic c:Lr8/b;
 
 .field public d:I
 
 
-# virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
+# direct methods
+.method public constructor <init>(Lr8/b;LGe/c;)V
+    .locals 0
 
     .line 1
-    iput-object p1, p0, Le0/n0;->c:Ljava/lang/Object;
+    iput-object p1, p0, Le0/n0;->c:Lr8/b;
+
+    .line 2
+    .line 3
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
+
+    .line 4
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 6
+
+    .line 1
+    iput-object p1, p0, Le0/n0;->b:Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -37,20 +55,28 @@
 
     .line 9
     .line 10
-    const/4 p1, 0x0
+    const-wide/16 v1, 0x0
 
     .line 11
-    const-wide/16 v0, 0x0
-
     .line 12
-    .line 13
-    invoke-static {p1, v0, v1, p0}, Landroidx/compose/foundation/gestures/a;->a(Le0/y0;JLEe/c;)Ljava/lang/Object;
+    const-wide/16 v3, 0x0
 
+    .line 13
     .line 14
+    iget-object v0, p0, Le0/n0;->c:Lr8/b;
+
     .line 15
     .line 16
-    move-result-object p1
+    move-object v5, p0
 
     .line 17
+    invoke-virtual/range {v0 .. v5}, Lr8/b;->i(JJLEe/e;)Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object p1
+
+    .line 21
     return-object p1
 .end method

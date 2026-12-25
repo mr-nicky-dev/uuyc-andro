@@ -1,6 +1,6 @@
 package com.netease.ntunisdk.base;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.annotation.SuppressLint;
 import android.app.ActivityManager;
 import android.content.Context;
@@ -15,6 +15,7 @@ import android.util.DisplayMetrics;
 import android.util.Log;
 import android.view.WindowManager;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.ntunisdk.base.utils.CachedThreadPoolUtil;
 import com.netease.ntunisdk.base.utils.EmulatorDetector;
 import com.netease.ntunisdk.base.utils.GaidUtils;
@@ -30,45 +31,44 @@ import java.io.InputStreamReader;
 import java.util.Locale;
 import java.util.TimeZone;
 import java.util.regex.Pattern;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class UniSdkUtils {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static String f27859a = null;
+    private static String f27088a = null;
     public static int appVersionCode = -1;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static String f27862d = "default";
+    private static String f27091d = "default";
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static String f27863e = "default";
+    private static String f27092e = "default";
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static String f27864f = "default";
+    private static String f27093f = "default";
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private static String f27865g = "default";
+    private static String f27094g = "default";
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private static String f27866h = "default";
+    private static String f27095h = "default";
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private static String f27867i = "default";
+    private static String f27096i = "default";
     public static boolean isDebug = false;
     private static String j;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final Pattern f27860b = Pattern.compile("^(([01]?\\d\\d?|2[0-4]\\d|25[0-5])\\.){3}([01]?\\d\\d?|2[0-4]\\d|25[0-5])$");
+    private static final Pattern f27089b = Pattern.compile("^(([01]?\\d\\d?|2[0-4]\\d|25[0-5])\\.){3}([01]?\\d\\d?|2[0-4]\\d|25[0-5])$");
     private static int k = -1;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private static int f27868l = -1;
+    private static int f27097l = -1;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final LocationListener f27861c = new LocationListener() { // from class: com.netease.ntunisdk.base.UniSdkUtils.2
+    private static final LocationListener f27090c = new LocationListener() { // from class: com.netease.ntunisdk.base.UniSdkUtils.2
         @Override // android.location.LocationListener
         public final void onLocationChanged(Location location) {
             UniSdkUtils.d("UniSDK UniSdkUtils", "onLocationChanged: ".concat(String.valueOf(location)));
@@ -76,21 +76,21 @@ public class UniSdkUtils {
 
         @Override // android.location.LocationListener
         public final void onProviderDisabled(String str) {
-            c0.r(str, "onProviderDisabled: ", "UniSDK UniSdkUtils");
+            e.r(str, "onProviderDisabled: ", "UniSDK UniSdkUtils");
         }
 
         @Override // android.location.LocationListener
         public final void onProviderEnabled(String str) {
-            c0.r(str, "onProviderEnabled: ", "UniSDK UniSdkUtils");
+            e.r(str, "onProviderEnabled: ", "UniSDK UniSdkUtils");
         }
 
         @Override // android.location.LocationListener
-        public final void onStatusChanged(String str, int i10, Bundle bundle) {
-            UniSdkUtils.d("UniSDK UniSdkUtils", "onStatusChanged: " + str + "/" + i10);
+        public final void onStatusChanged(String str, int i7, Bundle bundle) {
+            UniSdkUtils.d("UniSDK UniSdkUtils", "onStatusChanged: " + str + "/" + i7);
         }
     };
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface GaidCallback extends GaidUtils.Callback {
     }
 
@@ -105,18 +105,18 @@ public class UniSdkUtils {
             /* JADX WARN: Code duplicated, block: B:19:? A[RETURN, SYNTHETIC] */
             @Override // java.lang.Runnable
             public final void run() {
-                int i10 = 0;
+                int i7 = 0;
                 Process processExec = null;
                 try {
                     processExec = Runtime.getRuntime().exec(new String[]{"/system/xbin/which", "su"});
                     if (new BufferedReader(new InputStreamReader(processExec.getInputStream())).readLine() != null) {
-                        i10 = 1;
+                        i7 = 1;
                     }
                 } catch (Exception unused) {
                     if (processExec != null) {
                     }
                     if (SdkMgr.getInst() != null) {
-                        SdkMgr.getInst().setPropInt(ConstProp.UNISDKUTILS_IS_DEVICEROOTED3, i10);
+                        SdkMgr.getInst().setPropInt(ConstProp.UNISDKUTILS_IS_DEVICEROOTED3, i7);
                     }
                 } catch (Throwable th) {
                     if (processExec != null) {
@@ -126,7 +126,7 @@ public class UniSdkUtils {
                 }
                 processExec.destroy();
                 if (SdkMgr.getInst() != null) {
-                    SdkMgr.getInst().setPropInt(ConstProp.UNISDKUTILS_IS_DEVICEROOTED3, i10);
+                    SdkMgr.getInst().setPropInt(ConstProp.UNISDKUTILS_IS_DEVICEROOTED3, i7);
                 }
             }
         });
@@ -740,17 +740,17 @@ public class UniSdkUtils {
             break;
         }
         String[] strArr = {"/system/app/Superuser.apk", "/sbin/su", "/system/bin/su", "/system/xbin/su", "/data/local/xbin/su", "/data/local/bin/su", "/system/sd/xbin/su", "/system/bin/failsafe/su", "/data/local/su"};
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
-            if (i10 >= 9) {
+            if (i7 >= 9) {
                 z = false;
                 break;
             }
-            if (AbstractC0978a.z(strArr[i10])) {
+            if (AbstractC0945a.x(strArr[i7])) {
                 z = true;
                 break;
             }
-            i10++;
+            i7++;
         }
         return z || (SdkMgr.getInst() != null && 1 == SdkMgr.getInst().getPropInt(ConstProp.UNISDKUTILS_IS_DEVICEROOTED3, 0));
     }
@@ -779,7 +779,7 @@ public class UniSdkUtils {
         if (TextUtils.isEmpty(str)) {
             return false;
         }
-        return f27860b.matcher(str).matches();
+        return f27089b.matcher(str).matches();
     }
 
     public static boolean isMuMu() {
@@ -949,13 +949,13 @@ public class UniSdkUtils {
         return (!TextUtils.isEmpty(strExtendFunc) || ModulesManager.getInst().hasModule("deviceInfo") || SdkMgr.getInst() == null) ? strExtendFunc : DeviceUtils.getDeviceUDID(context, z, false);
     }
 
-    public static synchronized String a(Context context, int i10, int i11) {
+    public static synchronized String a(Context context, int i7, int i10) {
         int iIntValue = 0;
         try {
             if (context != null) {
                 try {
-                    if (i10 == 0) {
-                        if (i11 == 0) {
+                    if (i7 == 0) {
+                        if (i10 == 0) {
                             if (-1 != k) {
                                 StringBuilder sb2 = new StringBuilder();
                                 sb2.append(k);
@@ -963,17 +963,17 @@ public class UniSdkUtils {
                             }
                             iIntValue = ((Integer) Class.forName("com.netease.ntunisdk.base.Checker").getDeclaredMethod("getRandom", Object.class, Integer.TYPE).invoke(null, context, 0)).intValue();
                             k = iIntValue;
-                        } else if (1 == i11) {
+                        } else if (1 == i10) {
                             iIntValue = ((Integer) Class.forName("com.netease.ntunisdk.base.Checker").getDeclaredMethod("getRandom", Object.class, Integer.TYPE).invoke(null, context, 1)).intValue();
                         }
-                    } else if (1 == i10) {
-                        if (-1 != f27868l) {
+                    } else if (1 == i7) {
+                        if (-1 != f27097l) {
                             StringBuilder sb3 = new StringBuilder();
-                            sb3.append(f27868l);
+                            sb3.append(f27097l);
                             return sb3.toString();
                         }
                         iIntValue = ((Integer) Class.forName("com.random.getrandom").getDeclaredMethod("getran", Context.class).invoke(null, context)).intValue();
-                        f27868l = iIntValue;
+                        f27097l = iIntValue;
                     }
                 } catch (Throwable th) {
                     w("UniSDK UniSdkUtils", "getSeed: " + th.getMessage());

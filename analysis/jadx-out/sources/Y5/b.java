@@ -1,28 +1,28 @@
 package Y5;
 
-import Oe.k;
-import p051d4.m;
-import p276t4.h;
+import Qe.k;
+import p050d4.m;
+import p278t4.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Object f16022a;
+    public final Object f16021a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final p065e4.a f16023b;
+    public final p066e4.a f16022b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final m f16024c;
+    public final m f16023c;
 
-    public b(m mVar, p065e4.a aVar, h hVar) {
+    public b(m mVar, p066e4.a aVar, h hVar) {
         k.e(aVar, "modelEqualityDelegate");
         k.e(mVar, "imageLoader");
-        this.f16022a = hVar;
-        this.f16023b = aVar;
-        this.f16024c = mVar;
+        this.f16021a = hVar;
+        this.f16022b = aVar;
+        this.f16023c = mVar;
     }
 
     public final boolean equals(Object obj) {
@@ -33,13 +33,13 @@ public final class b {
             return false;
         }
         b bVar = (b) obj;
-        p065e4.a aVar = bVar.f16023b;
-        p065e4.a aVar2 = this.f16023b;
-        return k.a(aVar2, aVar) && aVar2.a(this.f16022a, bVar.f16022a) && k.a(this.f16024c, bVar.f16024c);
+        p066e4.a aVar = bVar.f16022b;
+        p066e4.a aVar2 = this.f16022b;
+        return k.a(aVar2, aVar) && aVar2.a(this.f16021a, bVar.f16021a) && k.a(this.f16023c, bVar.f16023c);
     }
 
     public final int hashCode() {
-        p065e4.a aVar = this.f16023b;
-        return this.f16024c.hashCode() + ((aVar.b(this.f16022a) + (aVar.hashCode() * 31)) * 31);
+        p066e4.a aVar = this.f16022b;
+        return this.f16023c.hashCode() + ((aVar.b(this.f16021a) + (aVar.hashCode() * 31)) * 31);
     }
 }

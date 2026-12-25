@@ -5,9 +5,9 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.text.TextUtils;
 import com.meizu.cloud.pushinternal.DebugLogger;
+import com.meizu.cloud.pushsdk.handler.e;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class BrightRemindSetting implements Parcelable {
@@ -22,8 +22,8 @@ public class BrightRemindSetting implements Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public BrightRemindSetting[] newArray(int i10) {
-            return new BrightRemindSetting[i10];
+        public BrightRemindSetting[] newArray(int i7) {
+            return new BrightRemindSetting[i7];
         }
     };
     public static final String TAG = "BrightRemindSetting";
@@ -40,7 +40,7 @@ public class BrightRemindSetting implements Parcelable {
             try {
                 jSONObject = new JSONObject(str);
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse json string error "), TAG);
+                e.v(e5, new StringBuilder("parse json string error "), TAG);
                 jSONObject = null;
             }
         }
@@ -65,7 +65,7 @@ public class BrightRemindSetting implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         parcel.writeByte(this.isBrightRemind ? (byte) 1 : (byte) 0);
     }
 
@@ -83,7 +83,7 @@ public class BrightRemindSetting implements Parcelable {
                 brightRemindSetting.setIsBrightRemind(jSONObject.getInt(BRIGHT_REMIND) != 0);
                 return brightRemindSetting;
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse json obj error "), TAG);
+                e.v(e5, new StringBuilder("parse json obj error "), TAG);
                 return brightRemindSetting;
             }
         }

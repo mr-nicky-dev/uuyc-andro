@@ -6,11 +6,11 @@ import android.util.Log;
 import com.netease.ntunisdk.base.SdkApplication;
 import java.io.IOException;
 import java.io.InputStream;
-import p151k7.a;
-import p151k7.d;
-import p167l7.c;
+import p150k7.a;
+import p150k7.d;
+import p166l7.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ApplicationHuaweiPush extends SdkApplication {
     public ApplicationHuaweiPush(Context context) {
@@ -25,8 +25,8 @@ public class ApplicationHuaweiPush extends SdkApplication {
     @Override // com.netease.ntunisdk.base.SdkApplication
     public void handleOnApplicationAttachBaseContext(Context context, Application application) {
         Log.i("ApplicationHuaweiPush", "handleOnApplicationAttachBaseContext");
-        ((c) a.c(context)).f41074e = new d(context) { // from class: com.netease.ntunisdk.ApplicationHuaweiPush.1
-            @Override // p151k7.d
+        ((c) a.c(context)).f40801e = new d(context) { // from class: com.netease.ntunisdk.ApplicationHuaweiPush.1
+            @Override // p150k7.d
             public InputStream get(Context context2) {
                 try {
                     return context2.getAssets().open("agconnect-services.json");

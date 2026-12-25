@@ -3,16 +3,16 @@ package com.huawei.hms.android;
 import android.util.Log;
 import java.lang.reflect.InvocationTargetException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class HwBuildEx {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class VERSION {
         public static final int EMUI_SDK_INT = HwBuildEx.getSystemPropertiesInt("ro.build.hw_emui_api_level", 0);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class VersionCodes {
         public static final int CUR_DEVELOPMENT = 10000;
         public static final int EMUI_10_0 = 21;
@@ -36,13 +36,13 @@ public class HwBuildEx {
         public static final int UNKNOWN_EMUI = 0;
     }
 
-    public static int getSystemPropertiesInt(String str, int i10) {
+    public static int getSystemPropertiesInt(String str, int i7) {
         try {
             Class<?> cls = Class.forName("android.os.SystemProperties");
-            return ((Integer) cls.getDeclaredMethod("getInt", String.class, Integer.TYPE).invoke(cls, str, Integer.valueOf(i10))).intValue();
+            return ((Integer) cls.getDeclaredMethod("getInt", String.class, Integer.TYPE).invoke(cls, str, Integer.valueOf(i7))).intValue();
         } catch (ClassCastException | ClassNotFoundException | IllegalAccessException | IllegalArgumentException | NoSuchMethodException | InvocationTargetException unused) {
             Log.e("HwBuildEx", "An exception occurred while reading: EMUI_SDK_INT");
-            return i10;
+            return i7;
         }
     }
 }

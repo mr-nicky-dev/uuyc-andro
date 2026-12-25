@@ -32,78 +32,78 @@ import java.util.concurrent.atomic.AtomicReference;
 import java.util.regex.Pattern;
 import java.util.zip.GZIPOutputStream;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class bf {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final AtomicReference<a<bi>> f31061a = new AtomicReference<>(a());
+    private static final AtomicReference<a<bi>> f30278a = new AtomicReference<>(a());
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     public static final Pattern f130a = Pattern.compile("([^\\s;]+)(.*)");
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final Pattern f31062b = Pattern.compile("(.*?charset\\s*=[^a-zA-Z0-9]*)([-a-zA-Z0-9]+)(.*)", 2);
+    public static final Pattern f30279b = Pattern.compile("(.*?charset\\s*=[^a-zA-Z0-9]*)([-a-zA-Z0-9]+)(.*)", 2);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final Pattern f31063c = Pattern.compile("(\\<\\?xml\\s+.*?encoding\\s*=[^a-zA-Z0-9]*)([-a-zA-Z0-9]+)(.*)", 2);
+    public static final Pattern f30280c = Pattern.compile("(\\<\\?xml\\s+.*?encoding\\s*=[^a-zA-Z0-9]*)([-a-zA-Z0-9]+)(.*)", 2);
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a<T> extends FutureTask<T> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private long f31064a;
+        private long f30281a;
 
         public a(Callable<T> callable) {
             super(callable);
         }
 
         public boolean a() {
-            if (j.m671a(C1620r.m752a())) {
+            if (j.m670a(C1412r.m751a())) {
                 return true;
             }
-            return isDone() && Math.abs(SystemClock.elapsedRealtime() - this.f31064a) > 1800000;
+            return isDone() && Math.abs(SystemClock.elapsedRealtime() - this.f30281a) > 1800000;
         }
 
         @Override // java.util.concurrent.FutureTask, java.util.concurrent.RunnableFuture, java.lang.Runnable
         public void run() {
-            this.f31064a = SystemClock.elapsedRealtime();
+            this.f30281a = SystemClock.elapsedRealtime();
             super.run();
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class b extends FilterInputStream {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private boolean f31065a;
+        private boolean f30282a;
 
         public b(InputStream inputStream) {
             super(inputStream);
         }
 
         @Override // java.io.FilterInputStream, java.io.InputStream
-        public int read(byte[] bArr, int i10, int i11) {
-            int i12;
-            if (!this.f31065a && (i12 = super.read(bArr, i10, i11)) != -1) {
-                return i12;
+        public int read(byte[] bArr, int i7, int i10) {
+            int i11;
+            if (!this.f30282a && (i11 = super.read(bArr, i7, i10)) != -1) {
+                return i11;
             }
-            this.f31065a = true;
+            this.f30282a = true;
             return -1;
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class c {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public int f31066a;
+        public int f30283a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         public Map<String, String> f131a;
 
         public String toString() {
-            return String.format("resCode = %1$d, headers = %2$s", Integer.valueOf(this.f31066a), this.f131a.toString());
+            return String.format("resCode = %1$d, headers = %2$s", Integer.valueOf(this.f30283a), this.f131a.toString());
         }
     }
 
@@ -112,37 +112,37 @@ public class bf {
     }
 
     public static void b() {
-        f31061a.set(a());
+        f30278a.set(a());
     }
 
     public static boolean c(Context context) {
-        bi biVarM273a = m273a();
-        return biVarM273a != null && biVarM273a.m284a();
+        bi biVarM272a = m272a();
+        return biVarM272a != null && biVarM272a.m283a();
     }
 
     public static boolean d(Context context) {
-        bi biVarM273a = m273a();
-        return biVarM273a != null && 1 == biVarM273a.a();
+        bi biVarM272a = m272a();
+        return biVarM272a != null && 1 == biVarM272a.a();
     }
 
     public static boolean e(Context context) {
-        bi biVarM274a = m274a(context);
-        return biVarM274a != null && biVarM274a.a() == 0 && 20 == biVarM274a.b();
+        bi biVarM273a = m273a(context);
+        return biVarM273a != null && biVarM273a.a() == 0 && 20 == biVarM273a.b();
     }
 
     public static boolean f(Context context) {
-        bi biVarM274a = m274a(context);
-        return biVarM274a != null && biVarM274a.a() == 0 && 13 == biVarM274a.b();
+        bi biVarM273a = m273a(context);
+        return biVarM273a != null && biVarM273a.a() == 0 && 13 == biVarM273a.b();
     }
 
     public static boolean g(Context context) {
-        bi biVarM274a = m274a(context);
-        if (biVarM274a == null || biVarM274a.a() != 0) {
+        bi biVarM273a = m273a(context);
+        if (biVarM273a == null || biVarM273a.a() != 0) {
             return false;
         }
-        String strM285b = biVarM274a.m285b();
-        if (!"TD-SCDMA".equalsIgnoreCase(strM285b) && !"CDMA2000".equalsIgnoreCase(strM285b) && !"WCDMA".equalsIgnoreCase(strM285b)) {
-            switch (biVarM274a.b()) {
+        String strM284b = biVarM273a.m284b();
+        if (!"TD-SCDMA".equalsIgnoreCase(strM284b) && !"CDMA2000".equalsIgnoreCase(strM284b) && !"WCDMA".equalsIgnoreCase(strM284b)) {
+            switch (biVarM273a.b()) {
                 case 3:
                 case 5:
                 case 6:
@@ -165,16 +165,16 @@ public class bf {
     }
 
     public static boolean h(Context context) {
-        bi biVarM274a = m274a(context);
-        if (biVarM274a == null || biVarM274a.a() != 0) {
+        bi biVarM273a = m273a(context);
+        if (biVarM273a == null || biVarM273a.a() != 0) {
             return false;
         }
-        int iB = biVarM274a.b();
+        int iB = biVarM273a.b();
         return iB == 1 || iB == 2 || iB == 4 || iB == 7 || iB == 11;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static void m279a() {
+    public static void m278a() {
         b();
     }
 
@@ -199,12 +199,12 @@ public class bf {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static Object m275a(Context context) {
+    public static Object m274a(Context context) {
         if (context == null) {
-            context = C1620r.m752a();
+            context = C1412r.m751a();
         }
         bg bgVar = null;
-        if (context != null && !j.m671a(context)) {
+        if (context != null && !j.m670a(context)) {
             try {
                 ConnectivityManager connectivityManager = (ConnectivityManager) context.getSystemService("connectivity");
                 NetworkRequest networkRequestBuild = new NetworkRequest.Builder().build();
@@ -215,7 +215,7 @@ public class bf {
                 } catch (Throwable th) {
                     th = th;
                     bgVar = bgVar2;
-                    com.xiaomi.channel.commonutils.logger.b.m165a("exception occurred in adding network callback :" + th);
+                    com.xiaomi.channel.commonutils.logger.b.m164a("exception occurred in adding network callback :" + th);
                     return bgVar;
                 }
             } catch (Throwable th2) {
@@ -234,7 +234,7 @@ public class bf {
                 ((ConnectivityManager) context.getSystemService("connectivity")).unregisterNetworkCallback((ConnectivityManager.NetworkCallback) obj);
             }
         } catch (Throwable th) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("exception occurred in removing network callback :" + th);
+            com.xiaomi.channel.commonutils.logger.b.m164a("exception occurred in removing network callback :" + th);
         }
     }
 
@@ -243,8 +243,8 @@ public class bf {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static bi m273a() {
-        AtomicReference<a<bi>> atomicReference = f31061a;
+    public static bi m272a() {
+        AtomicReference<a<bi>> atomicReference = f30278a;
         a<bi> aVarA = atomicReference.get();
         if (aVarA == null) {
             return null;
@@ -271,39 +271,39 @@ public class bf {
             URL url2 = !z ? new URL(a(url.toString())) : url;
             try {
                 HttpURLConnection.setFollowRedirects(true);
-                HttpURLConnection httpURLConnectionM277a = m277a(context, url2);
-                httpURLConnectionM277a.setConnectTimeout(10000);
-                httpURLConnectionM277a.setReadTimeout(15000);
+                HttpURLConnection httpURLConnectionM276a = m276a(context, url2);
+                httpURLConnectionM276a.setConnectTimeout(10000);
+                httpURLConnectionM276a.setReadTimeout(15000);
                 if (!TextUtils.isEmpty(str)) {
-                    httpURLConnectionM277a.setRequestProperty("User-Agent", str);
+                    httpURLConnectionM276a.setRequestProperty("User-Agent", str);
                 }
                 if (str2 != null) {
-                    httpURLConnectionM277a.setRequestProperty("Cookie", str2);
+                    httpURLConnectionM276a.setRequestProperty("Cookie", str2);
                 }
                 if (map != null) {
                     for (String str3 : map.keySet()) {
-                        httpURLConnectionM277a.setRequestProperty(str3, map.get(str3));
+                        httpURLConnectionM276a.setRequestProperty(str3, map.get(str3));
                     }
                 }
                 if (cVar != null && (url.getProtocol().equals("http") || url.getProtocol().equals("https"))) {
-                    cVar.f31066a = httpURLConnectionM277a.getResponseCode();
+                    cVar.f30283a = httpURLConnectionM276a.getResponseCode();
                     if (cVar.f131a == null) {
                         cVar.f131a = new HashMap();
                     }
-                    int i10 = 0;
+                    int i7 = 0;
                     while (true) {
-                        String headerFieldKey = httpURLConnectionM277a.getHeaderFieldKey(i10);
-                        String headerField = httpURLConnectionM277a.getHeaderField(i10);
+                        String headerFieldKey = httpURLConnectionM276a.getHeaderFieldKey(i7);
+                        String headerField = httpURLConnectionM276a.getHeaderField(i7);
                         if (headerFieldKey == null && headerField == null) {
                             break;
                         }
                         if (!TextUtils.isEmpty(headerFieldKey) && !TextUtils.isEmpty(headerField)) {
                             cVar.f131a.put(headerFieldKey, headerField);
                         }
-                        i10++;
+                        i7++;
                     }
                 }
-                return new b(httpURLConnectionM277a.getInputStream());
+                return new b(httpURLConnectionM276a.getInputStream());
             } catch (IOException e5) {
                 throw new IOException("IOException:".concat(e5.getClass().getSimpleName()));
             } catch (Throwable th) {
@@ -326,9 +326,9 @@ public class bf {
                 BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(inputStreamA, str2));
                 char[] cArr = new char[4096];
                 while (true) {
-                    int i10 = bufferedReader.read(cArr);
-                    if (-1 != i10) {
-                        sb2.append(cArr, 0, i10);
+                    int i7 = bufferedReader.read(cArr);
+                    if (-1 != i7) {
+                        sb2.append(cArr, 0, i7);
                     } else {
                         x.a((Closeable) inputStreamA);
                         return sb2.toString();
@@ -384,11 +384,11 @@ public class bf {
                 try {
                     byte[] bArr = new byte[1024];
                     while (true) {
-                        int i10 = fileInputStream.read(bArr);
-                        if (i10 == -1) {
+                        int i7 = fileInputStream.read(bArr);
+                        if (i7 == -1) {
                             break;
                         }
-                        dataOutputStream.write(bArr, 0, i10);
+                        dataOutputStream.write(bArr, 0, i7);
                         dataOutputStream.flush();
                         throw new IOException("IOException:" + e.getClass().getSimpleName());
                     }
@@ -436,38 +436,38 @@ public class bf {
     }
 
     public static int a(Context context) {
-        bi biVarM273a = m273a();
-        if (biVarM273a == null) {
+        bi biVarM272a = m272a();
+        if (biVarM272a == null) {
             return -1;
         }
-        return biVarM273a.a();
+        return biVarM272a.a();
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static HttpURLConnection m277a(Context context, URL url) {
+    public static HttpURLConnection m276a(Context context, URL url) {
         return (HttpURLConnection) url.openConnection();
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m280a(Context context) {
+    public static boolean m279a(Context context) {
         return a(context) >= 0;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static bi m274a(Context context) {
-        return m273a();
+    public static bi m273a(Context context) {
+        return m272a();
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static String m276a(Context context) {
+    public static String m275a(Context context) {
         if (d(context)) {
             return "wifi";
         }
-        bi biVarM273a = m273a();
-        if (biVarM273a == null) {
+        bi biVarM272a = m272a();
+        if (biVarM272a == null) {
             return "";
         }
-        return (biVarM273a.m283a() + Constants.ACCEPT_TIME_SEPARATOR_SERVER + biVarM273a.m285b()).toLowerCase();
+        return (biVarM272a.m282a() + Constants.ACCEPT_TIME_SEPARATOR_SERVER + biVarM272a.m284b()).toLowerCase();
     }
 
     public static bd a(Context context, String str, Map<String, String> map) {
@@ -483,30 +483,30 @@ public class bf {
         try {
             try {
                 try {
-                    HttpURLConnection httpURLConnectionM277a = m277a(context, m278a(str));
-                    httpURLConnectionM277a.setConnectTimeout(10000);
-                    httpURLConnectionM277a.setReadTimeout(15000);
+                    HttpURLConnection httpURLConnectionM276a = m276a(context, m277a(str));
+                    httpURLConnectionM276a.setConnectTimeout(10000);
+                    httpURLConnectionM276a.setReadTimeout(15000);
                     String str4 = str2;
                     if (str2 == 0) {
                         str4 = "GET";
                     }
-                    httpURLConnectionM277a.setRequestMethod(str4);
-                    int i10 = 0;
+                    httpURLConnectionM276a.setRequestMethod(str4);
+                    int i7 = 0;
                     if (map != null) {
                         zEqualsIgnoreCase = "gzip".equalsIgnoreCase(map.get("Content-Encoding"));
                         for (String str5 : map.keySet()) {
-                            httpURLConnectionM277a.setRequestProperty(str5, map.get(str5));
+                            httpURLConnectionM276a.setRequestProperty(str5, map.get(str5));
                         }
                     } else {
                         zEqualsIgnoreCase = false;
                     }
                     if (!TextUtils.isEmpty(str3)) {
-                        httpURLConnectionM277a.setDoOutput(true);
+                        httpURLConnectionM276a.setDoOutput(true);
                         byte[] bytes = str3.getBytes();
                         if (zEqualsIgnoreCase) {
-                            outputStream = new GZIPOutputStream(httpURLConnectionM277a.getOutputStream());
+                            outputStream = new GZIPOutputStream(httpURLConnectionM276a.getOutputStream());
                         } else {
-                            outputStream = httpURLConnectionM277a.getOutputStream();
+                            outputStream = httpURLConnectionM276a.getOutputStream();
                         }
                         try {
                             outputStream.write(bytes, 0, bytes.length);
@@ -519,24 +519,24 @@ public class bf {
                             throw new IOException(th.getMessage());
                         }
                     }
-                    bdVar.f31060a = httpURLConnectionM277a.getResponseCode();
-                    com.xiaomi.channel.commonutils.logger.b.m165a("Http POST Response Code: " + bdVar.f31060a);
+                    bdVar.f30277a = httpURLConnectionM276a.getResponseCode();
+                    com.xiaomi.channel.commonutils.logger.b.m164a("Http POST Response Code: " + bdVar.f30277a);
                     while (true) {
-                        String headerFieldKey = httpURLConnectionM277a.getHeaderFieldKey(i10);
-                        String headerField = httpURLConnectionM277a.getHeaderField(i10);
+                        String headerFieldKey = httpURLConnectionM276a.getHeaderFieldKey(i7);
+                        String headerField = httpURLConnectionM276a.getHeaderField(i7);
                         if (headerFieldKey == null && headerField == null) {
                             try {
                                 break;
                             } catch (IOException unused) {
-                                bufferedReader = new BufferedReader(new InputStreamReader(new b(httpURLConnectionM277a.getErrorStream())));
+                                bufferedReader = new BufferedReader(new InputStreamReader(new b(httpURLConnectionM276a.getErrorStream())));
                             }
                         } else {
                             bdVar.f129a.put(headerFieldKey, headerField);
-                            i10 += 2;
+                            i7 += 2;
                         }
                         throw new IOException("err while request " + str + Constants.COLON_SEPARATOR + e.getClass().getSimpleName());
                     }
-                    bufferedReader = new BufferedReader(new InputStreamReader(new b(httpURLConnectionM277a.getInputStream())));
+                    bufferedReader = new BufferedReader(new InputStreamReader(new b(httpURLConnectionM276a.getInputStream())));
                     try {
                         StringBuffer stringBuffer = new StringBuffer();
                         String property = System.getProperty("line.separator");
@@ -581,8 +581,8 @@ public class bf {
                     stringBuffer.append(URLEncoder.encode(entry.getValue(), Base64Coder.CHARSET_UTF8));
                     stringBuffer.append(ContainerUtils.FIELD_DELIMITER);
                 } catch (UnsupportedEncodingException e5) {
-                    com.xiaomi.channel.commonutils.logger.b.m165a("Failed to convert from params map to string: " + e5);
-                    com.xiaomi.channel.commonutils.logger.b.m165a("map: " + map.toString());
+                    com.xiaomi.channel.commonutils.logger.b.m164a("Failed to convert from params map to string: " + e5);
+                    com.xiaomi.channel.commonutils.logger.b.m164a("map: " + map.toString());
                     return null;
                 }
             }
@@ -594,7 +594,7 @@ public class bf {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private static URL m278a(String str) {
+    private static URL m277a(String str) {
         return new URL(str);
     }
 }

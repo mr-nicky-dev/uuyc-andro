@@ -3,7 +3,7 @@ package com.netease.ntunisdk.base.model;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SdkState extends SdkModel {
     public int code;
@@ -27,9 +27,9 @@ public class SdkState extends SdkModel {
     public JSONObject toJson() {
         JSONObject jSONObject = new JSONObject();
         try {
-            int i10 = this.code;
-            if (i10 >= 0) {
-                jSONObject.putOpt("code", Integer.valueOf(i10));
+            int i7 = this.code;
+            if (i7 >= 0) {
+                jSONObject.putOpt("code", Integer.valueOf(i7));
             }
             jSONObject.putOpt("subcode", Integer.valueOf(this.subcode));
             jSONObject.putOpt("message", this.message);

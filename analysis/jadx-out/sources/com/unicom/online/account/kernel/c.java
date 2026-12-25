@@ -4,49 +4,49 @@ package com.unicom.online.account.kernel;
 public final class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f30425a;
+    public int f29642a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public long f30426b;
+    public long f29643b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public long f30427c;
+    public long f29644c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f30428d;
+    public int f29645d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public f f30429e;
+    public f f29646e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public f f30430f;
+    public f f29647f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public f f30431g;
+    public f f29648g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public f f30432h;
+    public f f29649h;
 
     public final void a(f fVar) {
-        int i10 = this.f30428d + 1;
-        this.f30428d = i10;
-        if (i10 == 1) {
-            this.f30429e = fVar;
+        int i7 = this.f29645d + 1;
+        this.f29645d = i7;
+        if (i7 == 1) {
+            this.f29646e = fVar;
             return;
         }
-        if (i10 == 2) {
-            this.f30430f = fVar;
-        } else if (i10 == 3) {
-            this.f30431g = fVar;
+        if (i7 == 2) {
+            this.f29647f = fVar;
+        } else if (i7 == 3) {
+            this.f29648g = fVar;
         } else {
-            if (i10 != 4) {
+            if (i7 != 4) {
                 return;
             }
-            this.f30432h = fVar;
+            this.f29649h = fVar;
         }
     }
 
     public final String toString() {
-        return "{ifProtal:" + this.f30425a + ", step1:" + this.f30429e + ", step2:" + this.f30430f + ", step3:" + this.f30431g + ", step4:" + this.f30432h + '}';
+        return "{ifProtal:" + this.f29642a + ", step1:" + this.f29646e + ", step2:" + this.f29647f + ", step3:" + this.f29648g + ", step4:" + this.f29649h + '}';
     }
 }

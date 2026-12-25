@@ -17,9 +17,9 @@ import java.util.Map;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p109h8.e;
+import p112h8.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class JsonUtil {
     protected static final int VAL_BYTE = 2;
@@ -56,15 +56,15 @@ public class JsonUtil {
                 if (!(objA instanceof JSONObject) || !((JSONObject) objA).has(VAL_TYPE)) {
                     return objA;
                 }
-                int i10 = ((JSONObject) objA).getInt(VAL_TYPE);
-                if (i10 != 1 && i10 != 0) {
-                    if (i10 == 2) {
+                int i7 = ((JSONObject) objA).getInt(VAL_TYPE);
+                if (i7 != 1 && i7 != 0) {
+                    if (i7 == 2) {
                         return a((JSONObject) objA);
                     }
-                    if (i10 == 3) {
+                    if (i7 == 3) {
                         return b(field.getGenericType(), (JSONObject) objA);
                     }
-                    HMSLog.e("JsonUtil", "cannot support type : " + i10);
+                    HMSLog.e("JsonUtil", "cannot support type : " + i7);
                 }
                 return a(field.getGenericType(), (JSONObject) objA);
             } catch (InstantiationException unused) {
@@ -170,11 +170,11 @@ public class JsonUtil {
         Class cls = (Class) ((ParameterizedType) type).getActualTypeArguments()[1];
         JSONArray jSONArray = new JSONArray(jSONObject.getString("_map_"));
         HashMap map = new HashMap();
-        for (int i10 = 0; i10 < jSONArray.length(); i10 += 2) {
+        for (int i7 = 0; i7 < jSONArray.length(); i7 += 2) {
             if (cls.newInstance() instanceof IMessageEntity) {
-                map.put(jSONArray.get(i10), jsonToEntity(jSONArray.getString(i10 + 1), (IMessageEntity) cls.newInstance()));
+                map.put(jSONArray.get(i7), jsonToEntity(jSONArray.getString(i7 + 1), (IMessageEntity) cls.newInstance()));
             } else {
-                map.put(jSONArray.get(i10), jSONArray.get(i10 + 1));
+                map.put(jSONArray.get(i7), jSONArray.get(i7 + 1));
             }
         }
         return map;
@@ -273,9 +273,9 @@ public class JsonUtil {
         JSONObject jSONObject2 = new JSONObject();
         jSONObject2.put(VAL_TYPE, 1);
         jSONObject2.put("_list_size_", list.size());
-        for (int i10 = 0; i10 < list.size(); i10++) {
-            a(e.i(i10, "_list_item_"), list.get(i10), jSONObject2);
-            if (list.get(i10) instanceof IMessageEntity) {
+        for (int i7 = 0; i7 < list.size(); i7++) {
+            a(e.i(i7, "_list_item_"), list.get(i7), jSONObject2);
+            if (list.get(i7) instanceof IMessageEntity) {
                 jSONObject2.put(VAL_TYPE, 0);
             }
         }
@@ -306,14 +306,14 @@ public class JsonUtil {
     }
 
     private static List<Object> a(Type type, JSONObject jSONObject) throws JSONException, IllegalAccessException, InstantiationException {
-        int i10 = jSONObject.getInt("_list_size_");
-        int i11 = jSONObject.getInt(VAL_TYPE);
-        ArrayList arrayList = new ArrayList(i10);
-        for (int i12 = 0; i12 < i10; i12++) {
-            Object obj = jSONObject.get("_list_item_" + i12);
-            if (i11 == 0) {
+        int i7 = jSONObject.getInt("_list_size_");
+        int i10 = jSONObject.getInt(VAL_TYPE);
+        ArrayList arrayList = new ArrayList(i7);
+        for (int i11 = 0; i11 < i7; i11++) {
+            Object obj = jSONObject.get("_list_item_" + i11);
+            if (i10 == 0) {
                 arrayList.add(jsonToEntity((String) obj, (IMessageEntity) ((Class) ((ParameterizedType) type).getActualTypeArguments()[0]).newInstance()));
-            } else if (i11 == 1) {
+            } else if (i10 == 1) {
                 arrayList.add(obj);
             }
         }

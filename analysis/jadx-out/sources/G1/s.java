@@ -1,51 +1,51 @@
 package G1;
 
-import B1.C0138g;
-import Z.AbstractC0978a;
+import B1.C0107g;
+import Z.AbstractC0945a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class s implements g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final C0138g f6259a;
+    public final C0107g f6858a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f6260b;
+    public final int f6859b;
 
-    public s(String str, int i10) {
-        this.f6259a = new C0138g(str);
-        this.f6260b = i10;
+    public s(String str, int i7) {
+        this.f6858a = new C0107g(str);
+        this.f6859b = i7;
     }
 
     @Override // G1.g
     public final void a(h hVar) {
-        int i10 = hVar.f6235d;
-        C0138g c0138g = this.f6259a;
-        if (i10 != -1) {
-            int i11 = hVar.f6236e;
-            String str = c0138g.f2141b;
-            String str2 = c0138g.f2141b;
-            hVar.d(i10, i11, str);
+        int i7 = hVar.f6834d;
+        C0107g c0107g = this.f6858a;
+        if (i7 != -1) {
+            int i10 = hVar.f6835e;
+            String str = c0107g.f2186b;
+            String str2 = c0107g.f2186b;
+            hVar.d(i7, i10, str);
             if (str2.length() > 0) {
-                hVar.e(i10, str2.length() + i10);
+                hVar.e(i7, str2.length() + i7);
             }
         } else {
-            int i12 = hVar.f6233b;
-            int i13 = hVar.f6234c;
-            String str3 = c0138g.f2141b;
-            String str4 = c0138g.f2141b;
-            hVar.d(i12, i13, str3);
+            int i11 = hVar.f6832b;
+            int i12 = hVar.f6833c;
+            String str3 = c0107g.f2186b;
+            String str4 = c0107g.f2186b;
+            hVar.d(i11, i12, str3);
             if (str4.length() > 0) {
-                hVar.e(i12, str4.length() + i12);
+                hVar.e(i11, str4.length() + i11);
             }
         }
-        int i14 = hVar.f6233b;
-        int i15 = hVar.f6234c;
-        int i16 = i14 == i15 ? i15 : -1;
-        int i17 = this.f6260b;
-        int iV = p277t5.a.v(i17 > 0 ? (i16 + i17) - 1 : (i16 + i17) - c0138g.f2141b.length(), 0, hVar.f6232a.b());
-        hVar.f(iV, iV);
+        int i13 = hVar.f6832b;
+        int i14 = hVar.f6833c;
+        int i15 = i13 == i14 ? i14 : -1;
+        int i16 = this.f6859b;
+        int iN = p321w7.c.n(i16 > 0 ? (i15 + i16) - 1 : (i15 + i16) - c0107g.f2186b.length(), 0, hVar.f6831a.b());
+        hVar.f(iN, iN);
     }
 
     public final boolean equals(Object obj) {
@@ -56,17 +56,17 @@ public final class s implements g {
             return false;
         }
         s sVar = (s) obj;
-        return Oe.k.a(this.f6259a.f2141b, sVar.f6259a.f2141b) && this.f6260b == sVar.f6260b;
+        return Qe.k.a(this.f6858a.f2186b, sVar.f6858a.f2186b) && this.f6859b == sVar.f6859b;
     }
 
     public final int hashCode() {
-        return (this.f6259a.f2141b.hashCode() * 31) + this.f6260b;
+        return (this.f6858a.f2186b.hashCode() * 31) + this.f6859b;
     }
 
     public final String toString() {
         StringBuilder sb2 = new StringBuilder("SetComposingTextCommand(text='");
-        sb2.append(this.f6259a.f2141b);
+        sb2.append(this.f6858a.f2186b);
         sb2.append("', newCursorPosition=");
-        return AbstractC0978a.n(sb2, this.f6260b, ')');
+        return AbstractC0945a.n(sb2, this.f6859b, ')');
     }
 }

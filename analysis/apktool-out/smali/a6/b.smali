@@ -1,6 +1,6 @@
 .class public final La6/b;
 .super LS0/o;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lq1/o;
@@ -12,9 +12,9 @@
 
 .field public p:La6/g;
 
-.field public final q:LGf/l;
+.field public final q:LIf/l;
 
-.field public final r:LGf/l;
+.field public final r:LIf/l;
 
 
 # direct methods
@@ -26,7 +26,7 @@
 
     .line 2
     .line 3
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -44,7 +44,7 @@
 
     .line 12
     .line 13
-    invoke-static {}, LZ0/I;->f()LGf/l;
+    invoke-static {}, LZ0/I;->f()LIf/l;
 
     .line 14
     .line 15
@@ -52,7 +52,7 @@
     move-result-object p1
 
     .line 17
-    iget-object p2, p1, LGf/l;->c:Ljava/lang/Object;
+    iget-object p2, p1, LIf/l;->c:Ljava/lang/Object;
 
     .line 18
     .line 19
@@ -68,11 +68,11 @@
     .line 23
     .line 24
     .line 25
-    iput-object p1, p0, La6/b;->q:LGf/l;
+    iput-object p1, p0, La6/b;->q:LIf/l;
 
     .line 26
     .line 27
-    invoke-static {}, LZ0/I;->f()LGf/l;
+    invoke-static {}, LZ0/I;->f()LIf/l;
 
     .line 28
     .line 29
@@ -80,12 +80,12 @@
     move-result-object p1
 
     .line 31
-    invoke-virtual {p1, v0}, LGf/l;->A(I)V
+    invoke-virtual {p1, v0}, LIf/l;->A(I)V
 
     .line 32
     .line 33
     .line 34
-    iput-object p1, p0, La6/b;->r:LGf/l;
+    iput-object p1, p0, La6/b;->r:LIf/l;
 
     .line 35
     .line 36
@@ -159,7 +159,7 @@
 
     .line 28
     .line 29
-    invoke-static {v3}, Landroid/support/v4/media/session/f;->R(Lg6/c;)LN1/k;
+    invoke-static {v3}, Lm5/c;->H(Lg6/c;)LN1/k;
 
     .line 30
     .line 31
@@ -181,11 +181,11 @@
     div-float/2addr v3, v5
 
     .line 39
-    iget-object v5, v0, La6/b;->q:LGf/l;
+    iget-object v5, v0, La6/b;->q:LIf/l;
 
     .line 40
     .line 41
-    invoke-virtual {v5, v3}, LGf/l;->q(F)V
+    invoke-virtual {v5, v3}, LIf/l;->q(F)V
 
     .line 42
     .line 43
@@ -276,7 +276,7 @@
 
     .line 83
     .line 84
-    iget-object v13, v0, La6/b;->q:LGf/l;
+    iget-object v13, v0, La6/b;->q:LIf/l;
 
     .line 85
     .line 86
@@ -288,7 +288,7 @@
 
     .line 89
     .line 90
-    invoke-interface/range {v3 .. v13}, LZ0/p;->r(LZ0/f;JJJJLGf/l;)V
+    invoke-interface/range {v3 .. v13}, LZ0/p;->q(LZ0/f;JJJJLIf/l;)V
 
     .line 91
     .line 92
@@ -354,7 +354,7 @@
     .line 119
     .line 120
     :goto_1
-    iget-object v3, v0, La6/b;->r:LGf/l;
+    iget-object v3, v0, La6/b;->r:LIf/l;
 
     .line 121
     .line 122
@@ -366,7 +366,7 @@
     move-result-wide v4
 
     .line 126
-    invoke-virtual {v3, v4, v5}, LGf/l;->s(J)V
+    invoke-virtual {v3, v4, v5}, LIf/l;->s(J)V
 
     .line 127
     .line 128
@@ -399,7 +399,7 @@
     int-to-float v5, v5
 
     .line 141
-    iget-object v6, v0, La6/b;->r:LGf/l;
+    iget-object v6, v0, La6/b;->r:LIf/l;
 
     .line 142
     .line 143
@@ -427,7 +427,7 @@
 
     .line 154
     .line 155
-    invoke-interface/range {v15 .. v20}, LZ0/p;->l(FFFFLGf/l;)V
+    invoke-interface/range {v15 .. v20}, LZ0/p;->j(FFFFLIf/l;)V
 
     .line 156
     .line 157
@@ -444,7 +444,7 @@
     return v1
 .end method
 
-.method public final s(Lq1/J;)V
+.method public final u(Lq1/J;)V
     .locals 11
 
     .line 1
@@ -742,7 +742,7 @@
 
     .line 142
     .line 143
-    invoke-virtual {p1}, Lq5/d;->k()LZ0/p;
+    invoke-virtual {p1}, Lq5/d;->j()LZ0/p;
 
     .line 144
     .line 145
@@ -750,7 +750,7 @@
     move-result-object p1
 
     .line 147
-    new-instance v8, LOe/t;
+    new-instance v8, LQe/t;
 
     .line 148
     .line 149
@@ -759,7 +759,7 @@
     .line 150
     .line 151
     .line 152
-    new-instance v5, LOe/t;
+    new-instance v5, LQe/t;
 
     .line 153
     .line 154
@@ -768,7 +768,7 @@
     .line 155
     .line 156
     .line 157
-    new-instance v6, LOe/t;
+    new-instance v6, LQe/t;
 
     .line 158
     .line 159
@@ -777,7 +777,7 @@
     .line 160
     .line 161
     .line 162
-    new-instance v7, LOe/t;
+    new-instance v7, LQe/t;
 
     .line 163
     .line 164
@@ -855,7 +855,7 @@
 
     .line 199
     .line 200
-    iget v3, v8, LOe/t;->a:I
+    iget v3, v8, LQe/t;->a:I
 
     .line 201
     .line 202
@@ -863,7 +863,7 @@
 
     .line 203
     .line 204
-    iput v3, v8, LOe/t;->a:I
+    iput v3, v8, LQe/t;->a:I
 
     .line 205
     .line 206
@@ -871,7 +871,7 @@
 
     .line 207
     :cond_6
-    sget-object v1, Lr1/h0;->h:LF0/T0;
+    sget-object v1, Lr1/g0;->h:LF0/S0;
 
     .line 208
     .line 209
@@ -902,11 +902,11 @@
     mul-float/2addr v1, v3
 
     .line 222
-    iget-object v3, p0, La6/b;->r:LGf/l;
+    iget-object v3, p0, La6/b;->r:LIf/l;
 
     .line 223
     .line 224
-    invoke-virtual {v3, v1}, LGf/l;->z(F)V
+    invoke-virtual {v3, v1}, LIf/l;->z(F)V
 
     .line 225
     .line 226
@@ -968,7 +968,7 @@
 
     .line 253
     .line 254
-    iget v9, v5, LOe/t;->a:I
+    iget v9, v5, LQe/t;->a:I
 
     .line 255
     .line 256
@@ -976,7 +976,7 @@
 
     .line 257
     .line 258
-    iput v9, v5, LOe/t;->a:I
+    iput v9, v5, LQe/t;->a:I
 
     .line 259
     .line 260
@@ -992,7 +992,7 @@
 
     .line 265
     .line 266
-    iget v3, v7, LOe/t;->a:I
+    iget v3, v7, LQe/t;->a:I
 
     .line 267
     .line 268
@@ -1000,7 +1000,7 @@
 
     .line 269
     .line 270
-    iput v3, v7, LOe/t;->a:I
+    iput v3, v7, LQe/t;->a:I
 
     .line 271
     .line 272
@@ -1008,7 +1008,7 @@
 
     .line 273
     :cond_8
-    iget v3, v6, LOe/t;->a:I
+    iget v3, v6, LQe/t;->a:I
 
     .line 274
     .line 275
@@ -1016,7 +1016,7 @@
 
     .line 276
     .line 277
-    iput v3, v6, LOe/t;->a:I
+    iput v3, v6, LQe/t;->a:I
 
     .line 278
     .line 279
@@ -1056,7 +1056,7 @@
 
     .line 295
     .line 296
-    invoke-virtual {p1, v0, v3}, Lg6/f;->a(Lg6/e;LNe/a;)V
+    invoke-virtual {p1, v0, v3}, Lg6/f;->a(Lg6/e;LPe/a;)V
 
     .line 297
     .line 298

@@ -11,7 +11,7 @@ import org.webrtc.ContextUtils;
 import org.webrtc.Logging;
 import org.webrtc.ThreadUtils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class WebRtcAudioTrack {
     private static final long AUDIO_TRACK_THREAD_JOIN_TIMEOUT_MS = 2000;
@@ -33,13 +33,13 @@ public class WebRtcAudioTrack {
     private final long nativeAudioTrack;
     private final ThreadUtils.ThreadChecker threadChecker;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum AudioTrackStartErrorCode {
         AUDIO_TRACK_START_EXCEPTION,
         AUDIO_TRACK_START_STATE_MISMATCH
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class AudioTrackThread extends Thread {
         private volatile boolean keepAlive;
 
@@ -90,7 +90,7 @@ public class WebRtcAudioTrack {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface ErrorCallback {
         void onWebRtcAudioTrackError(String str);
 
@@ -99,7 +99,7 @@ public class WebRtcAudioTrack {
         void onWebRtcAudioTrackStartError(AudioTrackStartErrorCode audioTrackStartErrorCode, String str);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @Deprecated
     public interface WebRtcAudioTrackErrorCallback {
         void onWebRtcAudioTrackError(String str);
@@ -125,21 +125,21 @@ public class WebRtcAudioTrack {
         }
     }
 
-    private int channelCountToConfiguration(int i10) {
-        return i10 == 1 ? 4 : 12;
+    private int channelCountToConfiguration(int i7) {
+        return i7 == 1 ? 4 : 12;
     }
 
-    private static AudioTrack createAudioTrack(int i10, int i11, int i12) {
+    private static AudioTrack createAudioTrack(int i7, int i10, int i11) {
         Logging.d(TAG, "createAudioTrack");
         int nativeOutputSampleRate = AudioTrack.getNativeOutputSampleRate(3);
         Logging.d(TAG, "nativeOutputSampleRate: " + nativeOutputSampleRate);
-        if (i10 != nativeOutputSampleRate) {
+        if (i7 != nativeOutputSampleRate) {
             Logging.w(TAG, "Unable to use fast mode since requested sample rate is not native");
         }
         if (usageAttribute != 1) {
             Logging.w(TAG, "A non default usage attribute is used: " + usageAttribute);
         }
-        return new AudioTrack(new AudioAttributes.Builder().setUsage(usageAttribute).setContentType(2).build(), new AudioFormat.Builder().setEncoding(2).setSampleRate(i10).setChannelMask(i11).build(), i12, 1, 0);
+        return new AudioTrack(new AudioAttributes.Builder().setUsage(usageAttribute).setContentType(2).build(), new AudioFormat.Builder().setEncoding(2).setSampleRate(i7).setChannelMask(i10).build(), i11, 1, 0);
     }
 
     private int getBufferSizeInFrames() {
@@ -160,17 +160,17 @@ public class WebRtcAudioTrack {
         return this.audioManager.getStreamVolume(3);
     }
 
-    private int initPlayout(int i10, int i11, double d9) {
+    private int initPlayout(int i7, int i10, double d9) {
         this.threadChecker.checkIsOnValidThread();
-        Logging.d(TAG, "initPlayout(sampleRate=" + i10 + ", channels=" + i11 + ", bufferSizeFactor=" + d9 + ")");
-        this.byteBuffer = ByteBuffer.allocateDirect((i10 / 100) * i11 * 2);
+        Logging.d(TAG, "initPlayout(sampleRate=" + i7 + ", channels=" + i10 + ", bufferSizeFactor=" + d9 + ")");
+        this.byteBuffer = ByteBuffer.allocateDirect((i7 / 100) * i10 * 2);
         StringBuilder sb2 = new StringBuilder("byteBuffer.capacity: ");
         sb2.append(this.byteBuffer.capacity());
         Logging.d(TAG, sb2.toString());
         this.emptyBytes = new byte[this.byteBuffer.capacity()];
         nativeCacheDirectBufferAddress(this.byteBuffer, this.nativeAudioTrack);
-        int iChannelCountToConfiguration = channelCountToConfiguration(i11);
-        int minBufferSize = (int) (((double) AudioTrack.getMinBufferSize(i10, iChannelCountToConfiguration, 2)) * d9);
+        int iChannelCountToConfiguration = channelCountToConfiguration(i10);
+        int minBufferSize = (int) (((double) AudioTrack.getMinBufferSize(i7, iChannelCountToConfiguration, 2)) * d9);
         Logging.d(TAG, "minBufferSizeInBytes: " + minBufferSize);
         if (minBufferSize < this.byteBuffer.capacity()) {
             reportWebRtcAudioTrackInitError("AudioTrack.getMinBufferSize returns an invalid value.");
@@ -181,7 +181,7 @@ public class WebRtcAudioTrack {
             return -1;
         }
         try {
-            AudioTrack audioTrackCreateAudioTrack = createAudioTrack(i10, iChannelCountToConfiguration, minBufferSize);
+            AudioTrack audioTrackCreateAudioTrack = createAudioTrack(i7, iChannelCountToConfiguration, minBufferSize);
             this.audioTrack = audioTrackCreateAudioTrack;
             if (audioTrackCreateAudioTrack == null || audioTrackCreateAudioTrack.getState() != 1) {
                 reportWebRtcAudioTrackInitError("Initialization of audio track failed.");
@@ -222,7 +222,7 @@ public class WebRtcAudioTrack {
     private native void nativeCacheDirectBufferAddress(ByteBuffer byteBuffer, long j);
 
     /* JADX INFO: Access modifiers changed from: private */
-    public native void nativeGetPlayoutData(int i10, long j);
+    public native void nativeGetPlayoutData(int i7, long j);
 
     private void releaseAudioResources() {
         Logging.d(TAG, "releaseAudioResources");
@@ -273,9 +273,9 @@ public class WebRtcAudioTrack {
         }
     }
 
-    public static synchronized void setAudioTrackUsageAttribute(int i10) {
-        Logging.w(TAG, "Default usage attribute is changed from: 1 to " + i10);
-        usageAttribute = i10;
+    public static synchronized void setAudioTrackUsageAttribute(int i7) {
+        Logging.w(TAG, "Default usage attribute is changed from: 1 to " + i7);
+        usageAttribute = i7;
     }
 
     @Deprecated
@@ -289,15 +289,15 @@ public class WebRtcAudioTrack {
         speakerMute = z;
     }
 
-    private boolean setStreamVolume(int i10) {
+    private boolean setStreamVolume(int i7) {
         this.threadChecker.checkIsOnValidThread();
-        Logging.d(TAG, "setStreamVolume(" + i10 + ")");
+        Logging.d(TAG, "setStreamVolume(" + i7 + ")");
         assertTrue(this.audioManager != null);
         if (this.audioManager.isVolumeFixed()) {
             Logging.e(TAG, "The device implements a fixed volume policy.");
             return false;
         }
-        this.audioManager.setStreamVolume(3, i10, 0);
+        this.audioManager.setStreamVolume(3, i7, 0);
         return true;
     }
 

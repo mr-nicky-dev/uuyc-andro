@@ -7,37 +7,37 @@ import android.view.inputmethod.InputConnection;
 import android.view.inputmethod.InputConnectionWrapper;
 import android.widget.EditText;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b extends InputConnectionWrapper {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final EditText f7857a;
+    public final EditText f8155a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final p226p8.d f7858b;
+    public final io.sentry.hints.i f8156b;
 
     public b(EditText editText, InputConnection inputConnection, EditorInfo editorInfo) {
-        p226p8.d dVar = new p226p8.d(6);
+        io.sentry.hints.i iVar = new io.sentry.hints.i();
         super(inputConnection, false);
-        this.f7857a = editText;
-        this.f7858b = dVar;
+        this.f8155a = editText;
+        this.f8156b = iVar;
         if (k.d()) {
             k.a().i(editorInfo);
         }
     }
 
     @Override // android.view.inputmethod.InputConnectionWrapper, android.view.inputmethod.InputConnection
-    public final boolean deleteSurroundingText(int i10, int i11) {
-        Editable editableText = this.f7857a.getEditableText();
-        this.f7858b.getClass();
-        return p226p8.d.m(this, editableText, i10, i11, false) || super.deleteSurroundingText(i10, i11);
+    public final boolean deleteSurroundingText(int i7, int i10) {
+        Editable editableText = this.f8155a.getEditableText();
+        this.f8156b.getClass();
+        return io.sentry.hints.i.n(this, editableText, i7, i10, false) || super.deleteSurroundingText(i7, i10);
     }
 
     @Override // android.view.inputmethod.InputConnectionWrapper, android.view.inputmethod.InputConnection
-    public final boolean deleteSurroundingTextInCodePoints(int i10, int i11) {
-        Editable editableText = this.f7857a.getEditableText();
-        this.f7858b.getClass();
-        return p226p8.d.m(this, editableText, i10, i11, true) || super.deleteSurroundingTextInCodePoints(i10, i11);
+    public final boolean deleteSurroundingTextInCodePoints(int i7, int i10) {
+        Editable editableText = this.f8155a.getEditableText();
+        this.f8156b.getClass();
+        return io.sentry.hints.i.n(this, editableText, i7, i10, true) || super.deleteSurroundingTextInCodePoints(i7, i10);
     }
 }

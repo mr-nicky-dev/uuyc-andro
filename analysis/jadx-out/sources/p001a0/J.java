@@ -1,25 +1,25 @@
 package p001a0;
 
-import D5.a;
+import F.h;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class J {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final J f16699a;
+    public static final J f17199a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final /* synthetic */ J[] f16700b;
+    public static final /* synthetic */ J[] f17200b;
 
     static {
         J j = new J("Default", 0);
-        f16699a = j;
+        f17199a = j;
         J[] jArr = {j, new J("UserInput", 1), new J("PreventUserInput", 2)};
-        f16700b = jArr;
-        a.A(jArr);
+        f17200b = jArr;
+        h.t(jArr);
     }
 
     public static J valueOf(String str) {
@@ -27,6 +27,6 @@ public final class J {
     }
 
     public static J[] values() {
-        return (J[]) f16700b.clone();
+        return (J[]) f17200b.clone();
     }
 }

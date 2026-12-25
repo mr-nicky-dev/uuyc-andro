@@ -1,6 +1,6 @@
 .class public final Lu/u;
 .super Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -92,7 +92,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lu/H;)V
+.method public constructor <init>(Lu/I;)V
     .locals 1
 
     const/4 v0, 0x2
@@ -288,7 +288,7 @@
 .end method
 
 .method public final onCaptureCompleted(Landroid/hardware/camera2/CameraCaptureSession;Landroid/hardware/camera2/CaptureRequest;Landroid/hardware/camera2/TotalCaptureResult;)V
-    .locals 3
+    .locals 2
 
     .line 1
     iget v0, p0, Lu/u;->a:I
@@ -304,11 +304,11 @@
 
     .line 7
     .line 8
-    check-cast p1, Lu/H;
+    check-cast p1, Lu/I;
 
     .line 9
     .line 10
-    iget-object v0, p1, Lu/H;->a:Ljava/lang/Object;
+    iget-object v0, p1, Lu/I;->a:Ljava/lang/Object;
 
     .line 11
     .line 12
@@ -320,11 +320,11 @@
 
     .line 14
     .line 15
-    check-cast p1, Lu/H;
+    check-cast p1, Lu/I;
 
     .line 16
     .line 17
-    iget-object p1, p1, Lu/H;->f:LD/u0;
+    iget-object p1, p1, Lu/I;->f:LD/u0;
 
     .line 18
     .line 19
@@ -358,7 +358,7 @@
 
     .line 30
     .line 31
-    invoke-static {p2, p3}, LY4/b;->n(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p2, p3}, Landroidx/leanback/widget/f0;->n(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 32
     .line 33
@@ -367,11 +367,11 @@
 
     .line 35
     .line 36
-    check-cast p2, Lu/H;
+    check-cast p2, Lu/I;
 
     .line 37
     .line 38
-    iget-object p3, p2, Lu/H;->n:Lm8/a;
+    iget-object p3, p2, Lu/I;->n:Lm8/a;
 
     .line 39
     .line 40
@@ -380,7 +380,7 @@
     .line 41
     .line 42
     .line 43
-    invoke-static {p1}, Lm8/a;->b(LD/G;)LD/G;
+    invoke-static {p1}, Lm8/a;->c(LD/G;)LD/G;
 
     .line 44
     .line 45
@@ -396,7 +396,7 @@
     move-result-object p1
 
     .line 51
-    invoke-virtual {p2, p1}, Lu/H;->h(Ljava/util/List;)V
+    invoke-virtual {p2, p1}, Lu/I;->h(Ljava/util/List;)V
 
     .line 52
     .line 53
@@ -443,7 +443,7 @@
 
     .line 70
     .line 71
-    invoke-static {v1, v0}, Lde/e;->f(Ljava/lang/String;Z)V
+    invoke-static {v1, v0}, LD5/h;->o(Ljava/lang/String;Z)V
 
     .line 72
     .line 73
@@ -477,81 +477,77 @@
     move-result p2
 
     .line 87
-    new-instance v1, Lt8/a;
+    new-instance v1, LU3/l;
 
     .line 88
     .line 89
-    const/16 v2, 0xd
+    invoke-direct {v1, p1, p3}, LU3/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 90
     .line 91
-    invoke-direct {v1, v2, p1, p3}, Lt8/a;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
     .line 92
-    .line 93
-    .line 94
     invoke-virtual {v0, p2, v1}, LD/j;->b(ILD/p;)V
 
+    .line 93
+    .line 94
     .line 95
-    .line 96
-    .line 97
     return-void
 
-    .line 98
+    .line 96
     :pswitch_1
     iget-object v0, p0, Lu/u;->b:Ljava/lang/Object;
 
+    .line 97
+    .line 98
+    check-cast v0, Ljava/util/ArrayList;
+
     .line 99
     .line 100
-    check-cast v0, Ljava/util/ArrayList;
+    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
     .line 101
     .line 102
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
     .line 103
-    .line 104
-    .line 105
     move-result-object v0
 
-    .line 106
+    .line 104
     :goto_3
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
+    .line 105
+    .line 106
     .line 107
-    .line 108
-    .line 109
     move-result v1
 
-    .line 110
+    .line 108
     if-eqz v1, :cond_2
+
+    .line 109
+    .line 110
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 111
     .line 112
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
     .line 113
-    .line 114
-    .line 115
     move-result-object v1
 
-    .line 116
+    .line 114
     check-cast v1, Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;
+
+    .line 115
+    .line 116
+    invoke-virtual {v1, p1, p2, p3}, Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;->onCaptureCompleted(Landroid/hardware/camera2/CameraCaptureSession;Landroid/hardware/camera2/CaptureRequest;Landroid/hardware/camera2/TotalCaptureResult;)V
 
     .line 117
     .line 118
-    invoke-virtual {v1, p1, p2, p3}, Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;->onCaptureCompleted(Landroid/hardware/camera2/CameraCaptureSession;Landroid/hardware/camera2/CaptureRequest;Landroid/hardware/camera2/TotalCaptureResult;)V
-
     .line 119
-    .line 120
-    .line 121
     goto :goto_3
 
-    .line 122
+    .line 120
     :cond_2
     return-void
 
-    .line 123
+    .line 121
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_1
@@ -590,95 +586,89 @@
 
     .line 14
     .line 15
-    const/4 p3, 0x3
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     .line 16
-    invoke-direct {p1, p3}, Lh8/h;-><init>(I)V
-
     .line 17
     .line 18
-    .line 19
     iget-object p3, p0, Lu/u;->b:Ljava/lang/Object;
 
+    .line 19
     .line 20
-    .line 21
     check-cast p3, LD/j;
 
+    .line 21
     .line 22
-    .line 23
     invoke-static {p2}, Lu/u;->a(Landroid/hardware/camera2/CaptureRequest;)I
 
+    .line 23
     .line 24
     .line 25
-    .line 26
     move-result p2
 
-    .line 27
+    .line 26
     invoke-virtual {p3, p2, p1}, LD/j;->c(ILh8/h;)V
 
+    .line 27
     .line 28
     .line 29
-    .line 30
     return-void
 
-    .line 31
+    .line 30
     :pswitch_1
     iget-object v0, p0, Lu/u;->b:Ljava/lang/Object;
 
+    .line 31
     .line 32
-    .line 33
     check-cast v0, Ljava/util/ArrayList;
 
+    .line 33
     .line 34
-    .line 35
     invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
 
+    .line 35
     .line 36
     .line 37
-    .line 38
     move-result-object v0
 
-    .line 39
+    .line 38
     :goto_0
     invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
 
+    .line 39
     .line 40
     .line 41
-    .line 42
     move-result v1
 
-    .line 43
+    .line 42
     if-eqz v1, :cond_0
 
+    .line 43
     .line 44
-    .line 45
     invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
+    .line 45
     .line 46
     .line 47
-    .line 48
     move-result-object v1
 
-    .line 49
+    .line 48
     check-cast v1, Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;
 
+    .line 49
     .line 50
-    .line 51
     invoke-virtual {v1, p1, p2, p3}, Landroid/hardware/camera2/CameraCaptureSession$CaptureCallback;->onCaptureFailed(Landroid/hardware/camera2/CameraCaptureSession;Landroid/hardware/camera2/CaptureRequest;Landroid/hardware/camera2/CaptureFailure;)V
 
+    .line 51
     .line 52
     .line 53
-    .line 54
     goto :goto_0
 
-    .line 55
+    .line 54
     :cond_0
     return-void
 
-    .line 56
-    nop
-
-    .line 57
+    .line 55
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_1

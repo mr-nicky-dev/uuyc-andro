@@ -1,36 +1,36 @@
 package C;
 
-import B.k0;
+import B.j0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class e implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f3087a;
+    public final /* synthetic */ int f2806a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ k0 f3088b;
+    public final /* synthetic */ j0 f2807b;
 
-    public /* synthetic */ e(k0 k0Var, int i10) {
-        this.f3087a = i10;
-        this.f3088b = k0Var;
+    public /* synthetic */ e(j0 j0Var, int i7) {
+        this.f2806a = i7;
+        this.f2807b = j0Var;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        switch (this.f3087a) {
+        switch (this.f2806a) {
             case 0:
-                this.f3088b.g();
+                this.f2807b.e();
                 break;
             case 1:
-                k0 k0Var = this.f3088b;
-                if (k0Var != null) {
-                    k0Var.g();
+                j0 j0Var = this.f2807b;
+                if (j0Var != null) {
+                    j0Var.e();
                 }
                 break;
             default:
-                this.f3088b.g();
+                this.f2807b.e();
                 break;
         }
     }

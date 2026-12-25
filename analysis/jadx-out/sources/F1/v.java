@@ -1,31 +1,21 @@
 package F1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class v extends i {
+public final class v extends B {
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final p279t8.b f5723f;
+    public final String f6407f;
 
-    public v(p279t8.b bVar) {
-        this.f5723f = bVar;
-    }
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public final String f6408g;
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj instanceof v) {
-            return this.f5723f.equals(((v) obj).f5723f);
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return this.f5723f.hashCode();
+    public v(String str, String str2) {
+        this.f6407f = str;
+        this.f6408g = str2;
     }
 
     public final String toString() {
-        return "LoadedFontFamily(typeface=" + this.f5723f + ')';
+        return this.f6408g;
     }
 }

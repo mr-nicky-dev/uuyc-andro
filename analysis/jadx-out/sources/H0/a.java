@@ -1,17 +1,17 @@
 package H0;
 
-import Oe.k;
+import Qe.k;
 import X.H;
 import X.K;
 import X.P;
 import java.util.NoSuchElementException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final K f6888a;
+    public final K f7363a;
 
     public static final Object a(K k) {
         Object objG = k.g(null);
@@ -26,14 +26,14 @@ public final class a {
         if (h5.g()) {
             throw new NoSuchElementException("List is empty.");
         }
-        int i10 = h5.f15041b - 1;
-        Object objE = h5.e(i10);
-        h5.j(i10);
+        int i7 = h5.f15300b - 1;
+        Object objE = h5.e(i7);
+        h5.j(i7);
         k.c(objE, "null cannot be cast to non-null type V of androidx.compose.runtime.collection.MultiValueMap");
         if (h5.g()) {
             k.k(null);
         }
-        if (h5.f15041b == 1) {
+        if (h5.f15300b == 1) {
             k.m(null, h5.d());
         }
         return objE;
@@ -44,39 +44,39 @@ public final class a {
     /* JADX WARN: Code duplicated, block: B:31:0x0088 A[EDGE_INSN: B:31:0x0088->B:29:0x0088 BREAK  A[LOOP:0: B:9:0x001e->B:28:0x0085], SYNTHETIC] */
     public static final H b(K k) {
         if (k.i()) {
-            H h5 = P.f15069b;
+            H h5 = P.f15328b;
             k.c(h5, "null cannot be cast to non-null type androidx.collection.ObjectList<E of androidx.collection.ObjectListKt.emptyObjectList>");
             return h5;
         }
         H h7 = new H();
-        Object[] objArr = k.f15055c;
-        long[] jArr = k.f15053a;
+        Object[] objArr = k.f15314c;
+        long[] jArr = k.f15312a;
         int length = jArr.length - 2;
         if (length >= 0) {
-            int i10 = 0;
+            int i7 = 0;
             while (true) {
-                long j = jArr[i10];
+                long j = jArr[i7];
                 if ((((~j) << 7) & j & (-9187201950435737472L)) == -9187201950435737472L) {
-                    if (i10 != length) {
+                    if (i7 != length) {
                         break;
                         break;
                     }
-                    i10++;
+                    i7++;
                 } else {
-                    int i11 = 8 - ((~(i10 - length)) >>> 31);
-                    for (int i12 = 0; i12 < i11; i12++) {
+                    int i10 = 8 - ((~(i7 - length)) >>> 31);
+                    for (int i11 = 0; i11 < i10; i11++) {
                         if ((255 & j) < 128) {
-                            Object obj = objArr[(i10 << 3) + i12];
+                            Object obj = objArr[(i7 << 3) + i11];
                             if (obj instanceof H) {
                                 H h10 = (H) obj;
                                 if (!h10.g()) {
-                                    int i13 = h7.f15041b + h10.f15041b;
-                                    Object[] objArr2 = h7.f15040a;
-                                    if (objArr2.length < i13) {
-                                        h7.l(i13, objArr2);
+                                    int i12 = h7.f15300b + h10.f15300b;
+                                    Object[] objArr2 = h7.f15299a;
+                                    if (objArr2.length < i12) {
+                                        h7.l(i12, objArr2);
                                     }
-                                    p370ze.k.P(h10.f15040a, h7.f15040a, h7.f15041b, 0, h10.f15041b);
-                                    h7.f15041b += h10.f15041b;
+                                    Be.k.a0(h10.f15299a, h7.f15299a, h7.f15300b, 0, h10.f15300b);
+                                    h7.f15300b += h10.f15300b;
                                 }
                             } else {
                                 k.c(obj, "null cannot be cast to non-null type V of androidx.compose.runtime.collection.MultiValueMap");
@@ -85,13 +85,13 @@ public final class a {
                         }
                         j >>= 8;
                     }
-                    if (i11 != 8) {
+                    if (i10 != 8) {
                         break;
                     }
-                    if (i10 != length) {
+                    if (i7 != length) {
                         break;
                     }
-                    i10++;
+                    i7++;
                 }
             }
         }
@@ -100,16 +100,16 @@ public final class a {
 
     public final boolean equals(Object obj) {
         if (obj instanceof a) {
-            return k.a(this.f6888a, ((a) obj).f6888a);
+            return k.a(this.f7363a, ((a) obj).f7363a);
         }
         return false;
     }
 
     public final int hashCode() {
-        return this.f6888a.hashCode();
+        return this.f7363a.hashCode();
     }
 
     public final String toString() {
-        return "MultiValueMap(map=" + this.f6888a + ')';
+        return "MultiValueMap(map=" + this.f7363a + ')';
     }
 }

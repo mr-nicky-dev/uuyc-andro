@@ -5,13 +5,13 @@ import android.os.Parcelable;
 import com.huawei.hms.common.internal.Objects;
 import com.huawei.hms.core.aidl.IMessageEntity;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Scope implements IMessageEntity, Parcelable {
     public static final Parcelable.Creator<Scope> CREATOR = new a();
     private String mScopeUri;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Parcelable.Creator<Scope> {
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
@@ -21,8 +21,8 @@ public class Scope implements IMessageEntity, Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public Scope[] newArray(int i10) {
-            return new Scope[i10];
+        public Scope[] newArray(int i7) {
+            return new Scope[i7];
         }
     }
 
@@ -64,7 +64,7 @@ public class Scope implements IMessageEntity, Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         parcel.writeString(this.mScopeUri);
     }
 

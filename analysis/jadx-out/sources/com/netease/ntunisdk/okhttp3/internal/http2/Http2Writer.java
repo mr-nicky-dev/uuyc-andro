@@ -29,20 +29,20 @@ final class Http2Writer implements Closeable {
         this.maxFrameSize = 16384;
     }
 
-    private void writeContinuationFrames(int i10, long j) throws IOException {
+    private void writeContinuationFrames(int i7, long j) throws IOException {
         while (j > 0) {
             int iMin = (int) Math.min(this.maxFrameSize, j);
             long j10 = iMin;
             j -= j10;
-            frameHeader(i10, iMin, (byte) 9, j == 0 ? (byte) 4 : (byte) 0);
+            frameHeader(i7, iMin, (byte) 9, j == 0 ? (byte) 4 : (byte) 0);
             this.sink.write(this.hpackBuffer, j10);
         }
     }
 
-    private static void writeMedium(BufferedSink bufferedSink, int i10) throws IOException {
-        bufferedSink.writeByte((i10 >>> 16) & 255);
-        bufferedSink.writeByte((i10 >>> 8) & 255);
-        bufferedSink.writeByte(i10 & 255);
+    private static void writeMedium(BufferedSink bufferedSink, int i7) throws IOException {
+        bufferedSink.writeByte((i7 >>> 16) & 255);
+        bufferedSink.writeByte((i7 >>> 8) & 255);
+        bufferedSink.writeByte(i7 & 255);
     }
 
     public synchronized void applyAndAckSettings(Settings settings) throws IOException {
@@ -85,17 +85,17 @@ final class Http2Writer implements Closeable {
         }
     }
 
-    public synchronized void data(boolean z, int i10, Buffer buffer, int i11) throws IOException {
+    public synchronized void data(boolean z, int i7, Buffer buffer, int i10) throws IOException {
         if (this.closed) {
             throw new IOException("closed");
         }
-        dataFrame(i10, z ? (byte) 1 : (byte) 0, buffer, i11);
+        dataFrame(i7, z ? (byte) 1 : (byte) 0, buffer, i10);
     }
 
-    public void dataFrame(int i10, byte b4, Buffer buffer, int i11) throws IOException {
-        frameHeader(i10, i11, (byte) 0, b4);
-        if (i11 > 0) {
-            this.sink.write(buffer, i11);
+    public void dataFrame(int i7, byte b4, Buffer buffer, int i10) throws IOException {
+        frameHeader(i7, i10, (byte) 0, b4);
+        if (i10 > 0) {
+            this.sink.write(buffer, i10);
         }
     }
 
@@ -106,25 +106,25 @@ final class Http2Writer implements Closeable {
         this.sink.flush();
     }
 
-    public void frameHeader(int i10, int i11, byte b4, byte b10) throws IOException {
+    public void frameHeader(int i7, int i10, byte b4, byte b10) throws IOException {
         Logger logger2 = logger;
         if (logger2.isLoggable(Level.FINE)) {
-            logger2.fine(Http2.frameLog(false, i10, i11, b4, b10));
+            logger2.fine(Http2.frameLog(false, i7, i10, b4, b10));
         }
-        int i12 = this.maxFrameSize;
-        if (i11 > i12) {
-            throw Http2.illegalArgument("FRAME_SIZE_ERROR length > %d: %d", Integer.valueOf(i12), Integer.valueOf(i11));
+        int i11 = this.maxFrameSize;
+        if (i10 > i11) {
+            throw Http2.illegalArgument("FRAME_SIZE_ERROR length > %d: %d", Integer.valueOf(i11), Integer.valueOf(i10));
         }
-        if ((Integer.MIN_VALUE & i10) != 0) {
-            throw Http2.illegalArgument("reserved bit set: %s", Integer.valueOf(i10));
+        if ((Integer.MIN_VALUE & i7) != 0) {
+            throw Http2.illegalArgument("reserved bit set: %s", Integer.valueOf(i7));
         }
-        writeMedium(this.sink, i11);
+        writeMedium(this.sink, i10);
         this.sink.writeByte(b4 & 255);
         this.sink.writeByte(b10 & 255);
-        this.sink.writeInt(i10 & NetworkUtil.UNAVAILABLE);
+        this.sink.writeInt(i7 & NetworkUtil.UNAVAILABLE);
     }
 
-    public synchronized void goAway(int i10, ErrorCode errorCode, byte[] bArr) throws IOException {
+    public synchronized void goAway(int i7, ErrorCode errorCode, byte[] bArr) throws IOException {
         try {
             if (this.closed) {
                 throw new IOException("closed");
@@ -133,7 +133,7 @@ final class Http2Writer implements Closeable {
                 throw Http2.illegalArgument("errorCode.httpCode == -1", new Object[0]);
             }
             frameHeader(0, bArr.length + 8, (byte) 7, (byte) 0);
-            this.sink.writeInt(i10);
+            this.sink.writeInt(i7);
             this.sink.writeInt(errorCode.httpCode);
             if (bArr.length > 0) {
                 this.sink.write(bArr);
@@ -144,28 +144,28 @@ final class Http2Writer implements Closeable {
         }
     }
 
-    public synchronized void headers(int i10, List<Header> list) throws IOException {
+    public synchronized void headers(int i7, List<Header> list) throws IOException {
         if (this.closed) {
             throw new IOException("closed");
         }
-        headers(false, i10, list);
+        headers(false, i7, list);
     }
 
     public int maxDataLength() {
         return this.maxFrameSize;
     }
 
-    public synchronized void ping(boolean z, int i10, int i11) throws IOException {
+    public synchronized void ping(boolean z, int i7, int i10) throws IOException {
         if (this.closed) {
             throw new IOException("closed");
         }
         frameHeader(0, 8, (byte) 6, z ? (byte) 1 : (byte) 0);
+        this.sink.writeInt(i7);
         this.sink.writeInt(i10);
-        this.sink.writeInt(i11);
         this.sink.flush();
     }
 
-    public synchronized void pushPromise(int i10, int i11, List<Header> list) throws IOException {
+    public synchronized void pushPromise(int i7, int i10, List<Header> list) throws IOException {
         if (this.closed) {
             throw new IOException("closed");
         }
@@ -173,45 +173,45 @@ final class Http2Writer implements Closeable {
         long size = this.hpackBuffer.size();
         int iMin = (int) Math.min(this.maxFrameSize - 4, size);
         long j = iMin;
-        frameHeader(i10, iMin + 4, (byte) 5, size == j ? (byte) 4 : (byte) 0);
-        this.sink.writeInt(i11 & NetworkUtil.UNAVAILABLE);
+        frameHeader(i7, iMin + 4, (byte) 5, size == j ? (byte) 4 : (byte) 0);
+        this.sink.writeInt(i10 & NetworkUtil.UNAVAILABLE);
         this.sink.write(this.hpackBuffer, j);
         if (size > j) {
-            writeContinuationFrames(i10, size - j);
+            writeContinuationFrames(i7, size - j);
         }
     }
 
-    public synchronized void rstStream(int i10, ErrorCode errorCode) throws IOException {
+    public synchronized void rstStream(int i7, ErrorCode errorCode) throws IOException {
         if (this.closed) {
             throw new IOException("closed");
         }
         if (errorCode.httpCode == -1) {
             throw new IllegalArgumentException();
         }
-        frameHeader(i10, 4, (byte) 3, (byte) 0);
+        frameHeader(i7, 4, (byte) 3, (byte) 0);
         this.sink.writeInt(errorCode.httpCode);
         this.sink.flush();
     }
 
     public synchronized void settings(Settings settings) throws IOException {
-        int i10;
+        int i7;
         try {
             if (this.closed) {
                 throw new IOException("closed");
             }
-            int i11 = 0;
+            int i10 = 0;
             frameHeader(0, settings.size() * 6, (byte) 4, (byte) 0);
-            while (i11 < 10) {
-                if (settings.isSet(i11)) {
-                    if (i11 == 4) {
-                        i10 = 3;
+            while (i10 < 10) {
+                if (settings.isSet(i10)) {
+                    if (i10 == 4) {
+                        i7 = 3;
                     } else {
-                        i10 = i11 == 7 ? 4 : i11;
+                        i7 = i10 == 7 ? 4 : i10;
                     }
-                    this.sink.writeShort(i10);
-                    this.sink.writeInt(settings.get(i11));
+                    this.sink.writeShort(i7);
+                    this.sink.writeInt(settings.get(i10));
                 }
-                i11++;
+                i10++;
             }
             this.sink.flush();
         } catch (Throwable th) {
@@ -219,33 +219,33 @@ final class Http2Writer implements Closeable {
         }
     }
 
-    public synchronized void synReply(boolean z, int i10, List<Header> list) throws IOException {
+    public synchronized void synReply(boolean z, int i7, List<Header> list) throws IOException {
         if (this.closed) {
             throw new IOException("closed");
         }
-        headers(z, i10, list);
+        headers(z, i7, list);
     }
 
-    public synchronized void synStream(boolean z, int i10, int i11, List<Header> list) throws IOException {
+    public synchronized void synStream(boolean z, int i7, int i10, List<Header> list) throws IOException {
         if (this.closed) {
             throw new IOException("closed");
         }
-        headers(z, i10, list);
+        headers(z, i7, list);
     }
 
-    public synchronized void windowUpdate(int i10, long j) throws IOException {
+    public synchronized void windowUpdate(int i7, long j) throws IOException {
         if (this.closed) {
             throw new IOException("closed");
         }
         if (j == 0 || j > 2147483647L) {
             throw Http2.illegalArgument("windowSizeIncrement == 0 || windowSizeIncrement > 0x7fffffffL: %s", Long.valueOf(j));
         }
-        frameHeader(i10, 4, (byte) 8, (byte) 0);
+        frameHeader(i7, 4, (byte) 8, (byte) 0);
         this.sink.writeInt((int) j);
         this.sink.flush();
     }
 
-    public void headers(boolean z, int i10, List<Header> list) throws IOException {
+    public void headers(boolean z, int i7, List<Header> list) throws IOException {
         if (this.closed) {
             throw new IOException("closed");
         }
@@ -257,10 +257,10 @@ final class Http2Writer implements Closeable {
         if (z) {
             b4 = (byte) (b4 | 1);
         }
-        frameHeader(i10, iMin, (byte) 1, b4);
+        frameHeader(i7, iMin, (byte) 1, b4);
         this.sink.write(this.hpackBuffer, j);
         if (size > j) {
-            writeContinuationFrames(i10, size - j);
+            writeContinuationFrames(i7, size - j);
         }
     }
 }

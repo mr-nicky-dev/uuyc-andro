@@ -1,45 +1,45 @@
 package com.remote.proto;
 
-import Uf.m;
-import p027bc.M3;
-import p027bc.U3;
-import p277t5.a;
+import Wf.m;
+import android.support.v4.media.session.f;
+import p057dc.M3;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class LaunchApp extends a {
+public final class LaunchApp extends f {
 
-    /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final String f29623l;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final String f28837b;
 
-    /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public String f29624m;
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public String f28838c;
 
-    /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public String f29625n;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public String f28839d;
 
-    /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public String f29626o;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public String f28840e;
 
     public LaunchApp(String str) {
-        this.f29623l = str;
+        this.f28837b = str;
     }
 
-    @Override // p277t5.a
-    public final U3 q() {
-        U3 u3Q = super.q();
-        String str = this.f29624m;
+    @Override // android.support.v4.media.session.f
+    public final U3 u() {
+        U3 u3U = super.u();
+        String str = this.f28838c;
         if (str == null) {
             str = "";
         }
-        String str2 = this.f29625n;
+        String str2 = this.f28839d;
         if (str2 == null) {
             str2 = "";
         }
-        String str3 = this.f29626o;
+        String str3 = this.f28840e;
         if (str3 == null) {
             str3 = "";
         }
-        return U3.c(u3Q, null, new M3(this.f29623l, str, str2, str3, "", m.f14340d), null, null, null, null, null, null, null, null, null, null, null, 536870903);
+        return U3.c(u3U, null, new M3(this.f28837b, str, str2, str3, "", m.f15221d), null, null, null, null, null, null, null, null, null, null, null, 536870903);
     }
 }

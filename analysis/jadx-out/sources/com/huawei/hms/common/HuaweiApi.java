@@ -44,83 +44,83 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import org.json.JSONObject;
 import p209o7.e;
 import p209o7.f;
-import p225p7.c;
+import p223p7.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class HuaweiApi<TOption extends Api.ApiOptions> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f25705a;
+    private Context f24937a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private TOption f25706b;
+    private TOption f24938b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private Context f25707c;
+    private Context f24939c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private AbstractClientBuilder<?, TOption> f25708d;
+    private AbstractClientBuilder<?, TOption> f24940d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private String f25709e;
+    private String f24941e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private String f25710f;
+    private String f24942f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private SubAppInfo f25711g;
+    private SubAppInfo f24943g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private WeakReference<Activity> f25712h;
+    private WeakReference<Activity> f24944h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private int f25713i;
+    private int f24945i;
     private int j = 1;
     private boolean k = false;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private String f25714l;
+    private String f24946l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private boolean f25715m;
+    private boolean f24947m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private RequestManager f25716n;
+    private RequestManager f24948n;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class RequestHandler<OptionsT extends Api.ApiOptions> implements BaseHmsClient.ConnectionCallbacks, BaseHmsClient.OnConnectionFailedListener {
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final AnyClient f25721b;
+        private final AnyClient f24953b;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private final HuaweiApi<OptionsT> f25723d;
+        private final HuaweiApi<OptionsT> f24955d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private ResolveClientBean f25724e;
+        private ResolveClientBean f24956e;
         public final Queue<TaskApiCallbackWrapper> callbackWaitQueue = new LinkedList();
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private final Queue<TaskApiCallbackWrapper> f25720a = new LinkedList();
+        private final Queue<TaskApiCallbackWrapper> f24952a = new LinkedList();
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private ConnectionResult f25722c = null;
+        private ConnectionResult f24954c = null;
 
         public RequestHandler(HuaweiApi<OptionsT> huaweiApi) {
-            this.f25723d = huaweiApi;
-            this.f25721b = huaweiApi.getClient(RequestManager.getHandler().getLooper(), this);
+            this.f24955d = huaweiApi;
+            this.f24953b = huaweiApi.getClient(RequestManager.getHandler().getLooper(), this);
         }
 
         public AnyClient getClient() {
-            return this.f25721b;
+            return this.f24953b;
         }
 
         @Override // com.huawei.hms.common.internal.BaseHmsClient.ConnectionCallbacks
         public void onConnected() {
             HMSLog.i("HuaweiApi", "onConnected");
-            BindResolveClients.getInstance().unRegister(this.f25724e);
-            this.f25724e = null;
+            BindResolveClients.getInstance().unRegister(this.f24956e);
+            this.f24956e = null;
             RequestManager.getHandler().post(new Runnable() { // from class: com.huawei.hms.common.HuaweiApi.RequestHandler.4
                 @Override // java.lang.Runnable
                 public void run() {
@@ -132,8 +132,8 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
         @Override // com.huawei.hms.common.internal.BaseHmsClient.OnConnectionFailedListener
         public void onConnectionFailed(final ConnectionResult connectionResult) {
             HMSLog.i("HuaweiApi", "onConnectionFailed");
-            BindResolveClients.getInstance().unRegister(this.f25724e);
-            this.f25724e = null;
+            BindResolveClients.getInstance().unRegister(this.f24956e);
+            this.f24956e = null;
             RequestManager.getHandler().post(new Runnable() { // from class: com.huawei.hms.common.HuaweiApi.RequestHandler.3
                 @Override // java.lang.Runnable
                 public void run() {
@@ -143,10 +143,10 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
         }
 
         @Override // com.huawei.hms.common.internal.BaseHmsClient.ConnectionCallbacks
-        public void onConnectionSuspended(int i10) {
+        public void onConnectionSuspended(int i7) {
             HMSLog.i("HuaweiApi", "onConnectionSuspended");
-            BindResolveClients.getInstance().unRegister(this.f25724e);
-            this.f25724e = null;
+            BindResolveClients.getInstance().unRegister(this.f24956e);
+            this.f24956e = null;
             RequestManager.getHandler().post(new Runnable() { // from class: com.huawei.hms.common.HuaweiApi.RequestHandler.5
                 @Override // java.lang.Runnable
                 public void run() {
@@ -157,25 +157,25 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
 
         public void postMessage(final TaskApiCallbackWrapper taskApiCallbackWrapper) {
             RequestManager.addToConnectedReqMap(taskApiCallbackWrapper.a().getTaskApiCall().getTransactionId(), this);
-            this.f25720a.add(taskApiCallbackWrapper);
+            this.f24952a.add(taskApiCallbackWrapper);
             String uri = taskApiCallbackWrapper.a().getTaskApiCall().getUri();
-            String packageName = (((HuaweiApi) this.f25723d).f25707c == null ? this.f25723d.getContext() : ((HuaweiApi) this.f25723d).f25707c).getPackageName();
-            if (((HuaweiApi) this.f25723d).f25707c != null) {
-                HuaweiApi<OptionsT> huaweiApi = this.f25723d;
-                huaweiApi.b(((HuaweiApi) huaweiApi).f25707c);
+            String packageName = (((HuaweiApi) this.f24955d).f24939c == null ? this.f24955d.getContext() : ((HuaweiApi) this.f24955d).f24939c).getPackageName();
+            if (((HuaweiApi) this.f24955d).f24939c != null) {
+                HuaweiApi<OptionsT> huaweiApi = this.f24955d;
+                huaweiApi.b(((HuaweiApi) huaweiApi).f24939c);
             }
             final RequestHeader requestHeader = new RequestHeader();
             requestHeader.setSrvName(uri.split("\\.")[0]);
             requestHeader.setApiName(uri);
-            requestHeader.setAppID(this.f25723d.getAppID() + "|" + this.f25723d.getSubAppID());
+            requestHeader.setAppID(this.f24955d.getAppID() + "|" + this.f24955d.getSubAppID());
             requestHeader.setPkgName(packageName);
-            requestHeader.setSessionId(this.f25721b.getSessionId());
+            requestHeader.setSessionId(this.f24953b.getSessionId());
             TaskApiCall taskApiCall = taskApiCallbackWrapper.a().getTaskApiCall();
             requestHeader.setTransactionId(a(taskApiCall.getTransactionId(), uri));
             requestHeader.setParcelable(taskApiCall.getParcelable());
-            requestHeader.setKitSdkVersion(this.f25723d.getKitSdkVersion());
-            requestHeader.setApiLevel(Math.max(this.f25723d.getApiLevel(), taskApiCall.getApiLevel()));
-            this.f25721b.post(requestHeader, taskApiCall.getRequestJson(), new AnyClient.CallBack() { // from class: com.huawei.hms.common.HuaweiApi.RequestHandler.2
+            requestHeader.setKitSdkVersion(this.f24955d.getKitSdkVersion());
+            requestHeader.setApiLevel(Math.max(this.f24955d.getApiLevel(), taskApiCall.getApiLevel()));
+            this.f24953b.post(requestHeader, taskApiCall.getRequestJson(), new AnyClient.CallBack() { // from class: com.huawei.hms.common.HuaweiApi.RequestHandler.2
                 @Override // com.huawei.hms.common.internal.AnyClient.CallBack
                 public void onCallback(IMessageEntity iMessageEntity, String str) {
                     AnyClient.CallBack callBackB = taskApiCallbackWrapper.b();
@@ -186,7 +186,7 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
                     RequestManager.getHandler().post(new Runnable() { // from class: com.huawei.hms.common.HuaweiApi.RequestHandler.2.1
                         @Override // java.lang.Runnable
                         public void run() {
-                            RequestHandler.this.f25720a.remove(taskApiCallbackWrapper);
+                            RequestHandler.this.f24952a.remove(taskApiCallbackWrapper);
                         }
                     });
                 }
@@ -197,7 +197,7 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
             return new TaskApiCallbackWrapper(taskApiCallWrapper, new AnyClient.CallBack() { // from class: com.huawei.hms.common.HuaweiApi.RequestHandler.1
 
                 /* JADX INFO: renamed from: a, reason: collision with root package name */
-                private AtomicBoolean f25725a = new AtomicBoolean(true);
+                private AtomicBoolean f24957a = new AtomicBoolean(true);
 
                 @Override // com.huawei.hms.common.internal.AnyClient.CallBack
                 public void onCallback(IMessageEntity iMessageEntity, String str) {
@@ -213,10 +213,10 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
                     if (!TextUtils.isEmpty(responseHeader.getResolution())) {
                         HMSLog.e("HuaweiApi", "Response has resolution: " + responseHeader.getResolution());
                     }
-                    if (this.f25725a.compareAndSet(true, false)) {
-                        HiAnalyticsInnerClient.reportEntryExit(RequestHandler.this.f25723d.getContext(), responseHeader, String.valueOf(RequestHandler.this.f25723d.getKitSdkVersion()));
+                    if (this.f24957a.compareAndSet(true, false)) {
+                        HiAnalyticsInnerClient.reportEntryExit(RequestHandler.this.f24955d.getContext(), responseHeader, String.valueOf(RequestHandler.this.f24955d.getKitSdkVersion()));
                     }
-                    taskApiCallWrapper.getTaskApiCall().onResponse(RequestHandler.this.f25721b, responseHeader, str, taskApiCallWrapper.getTaskCompletionSource());
+                    taskApiCallWrapper.getTaskApiCall().onResponse(RequestHandler.this.f24953b, responseHeader, str, taskApiCallWrapper.getTaskCompletionSource());
                 }
             });
         }
@@ -224,84 +224,84 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
         /* JADX INFO: Access modifiers changed from: private */
         public void c() {
             HMSLog.i("HuaweiApi", "wait queue size = " + this.callbackWaitQueue.size());
-            HMSLog.i("HuaweiApi", "run queue size = " + this.f25720a.size());
+            HMSLog.i("HuaweiApi", "run queue size = " + this.f24952a.size());
             Iterator<TaskApiCallbackWrapper> it = this.callbackWaitQueue.iterator();
             while (it.hasNext()) {
                 a(it.next());
             }
-            Iterator<TaskApiCallbackWrapper> it2 = this.f25720a.iterator();
+            Iterator<TaskApiCallbackWrapper> it2 = this.f24952a.iterator();
             while (it2.hasNext()) {
                 a(it2.next());
             }
             this.callbackWaitQueue.clear();
-            this.f25720a.clear();
-            this.f25722c = null;
-            this.f25721b.disconnect();
+            this.f24952a.clear();
+            this.f24954c = null;
+            this.f24953b.disconnect();
         }
 
         /* JADX INFO: Access modifiers changed from: private */
         public void b(ConnectionResult connectionResult) {
-            this.f25722c = connectionResult;
+            this.f24954c = connectionResult;
             Iterator<TaskApiCallbackWrapper> it = this.callbackWaitQueue.iterator();
             boolean z = true;
             while (it.hasNext()) {
                 TaskApiCallWrapper taskApiCallWrapperA = it.next().a();
                 ResponseHeader responseHeader = new ResponseHeader(1, CommonCode.ErrorCode.CLIENT_API_INVALID, "Connection Failed:" + a(connectionResult) + "(" + connectionResult.getErrorCode() + ")");
                 responseHeader.setTransactionId(taskApiCallWrapperA.getTaskApiCall().getTransactionId());
-                HiAnalyticsInnerClient.reportEntryExit(this.f25723d.getContext(), responseHeader, String.valueOf(this.f25723d.getKitSdkVersion()));
-                if (this.f25722c.getResolution() != null && z) {
-                    responseHeader.setParcelable(this.f25722c.getResolution());
-                    if (Util.isAvailableLibExist(this.f25723d.getContext()) && this.f25722c.getErrorCode() == 26) {
+                HiAnalyticsInnerClient.reportEntryExit(this.f24955d.getContext(), responseHeader, String.valueOf(this.f24955d.getKitSdkVersion()));
+                if (this.f24954c.getResolution() != null && z) {
+                    responseHeader.setParcelable(this.f24954c.getResolution());
+                    if (Util.isAvailableLibExist(this.f24955d.getContext()) && this.f24954c.getErrorCode() == 26) {
                         responseHeader.setResolution(CommonCode.Resolution.HAS_RESOLUTION);
                     }
                     z = false;
                 }
-                int errorCode = this.f25722c.getErrorCode();
+                int errorCode = this.f24954c.getErrorCode();
                 if (errorCode == 30 || errorCode == 31) {
                     responseHeader.setErrorCode(errorCode);
                 }
-                taskApiCallWrapperA.getTaskApiCall().onResponse(this.f25721b, responseHeader, null, taskApiCallWrapperA.getTaskCompletionSource());
+                taskApiCallWrapperA.getTaskApiCall().onResponse(this.f24953b, responseHeader, null, taskApiCallWrapperA.getTaskCompletionSource());
             }
             this.callbackWaitQueue.clear();
-            this.f25720a.clear();
-            this.f25722c = null;
-            this.f25721b.disconnect();
+            this.f24952a.clear();
+            this.f24954c = null;
+            this.f24953b.disconnect();
         }
 
         public void a(TaskApiCallWrapper taskApiCallWrapper) {
             HMSLog.i("HuaweiApi", "sendRequest");
             TaskApiCallbackWrapper taskApiCallbackWrapperB = b(taskApiCallWrapper);
-            if (HMSPackageManager.getInstance(this.f25723d.getContext()).isUpdateHmsForThirdPartyDevice()) {
-                this.f25721b.disconnect();
+            if (HMSPackageManager.getInstance(this.f24955d.getContext()).isUpdateHmsForThirdPartyDevice()) {
+                this.f24953b.disconnect();
             }
-            int hmsVersionCode = HMSPackageManager.getInstance(((HuaweiApi) this.f25723d).f25705a).getHmsVersionCode();
-            if (hmsVersionCode < 40000000 && hmsVersionCode > 0 && this.f25721b.isConnected() && !((HuaweiApi) this.f25723d).f25715m && ((BaseHmsClient) this.f25721b).getAdapter().getServiceAction().equals("com.huawei.hms.core.aidlservice")) {
-                int requestHmsVersionCode = this.f25721b.getRequestHmsVersionCode();
+            int hmsVersionCode = HMSPackageManager.getInstance(((HuaweiApi) this.f24955d).f24937a).getHmsVersionCode();
+            if (hmsVersionCode < 40000000 && hmsVersionCode > 0 && this.f24953b.isConnected() && !((HuaweiApi) this.f24955d).f24947m && ((BaseHmsClient) this.f24953b).getAdapter().getServiceAction().equals("com.huawei.hms.core.aidlservice")) {
+                int requestHmsVersionCode = this.f24953b.getRequestHmsVersionCode();
                 if (requestHmsVersionCode <= taskApiCallWrapper.getTaskApiCall().getMinApkVersion()) {
                     requestHmsVersionCode = taskApiCallWrapper.getTaskApiCall().getMinApkVersion();
                 }
                 if (requestHmsVersionCode > hmsVersionCode) {
-                    this.f25721b.disconnect();
+                    this.f24953b.disconnect();
                 }
             }
-            if (this.f25721b.isConnected()) {
+            if (this.f24953b.isConnected()) {
                 HMSLog.i("HuaweiApi", "isConnected:true.");
-                BinderAdapter adapter = ((BaseHmsClient) this.f25721b).getAdapter();
+                BinderAdapter adapter = ((BaseHmsClient) this.f24953b).getAdapter();
                 adapter.updateDelayTask();
-                ((HmsClient) this.f25721b).setService(IAIDLInvoke.Stub.asInterface(adapter.getServiceBinder()));
+                ((HmsClient) this.f24953b).setService(IAIDLInvoke.Stub.asInterface(adapter.getServiceBinder()));
                 postMessage(taskApiCallbackWrapperB);
                 return;
             }
             HMSLog.i("HuaweiApi", "isConnected:false.");
             this.callbackWaitQueue.add(taskApiCallbackWrapperB);
-            ConnectionResult connectionResult = this.f25722c;
+            ConnectionResult connectionResult = this.f24954c;
             if (connectionResult != null && connectionResult.getErrorCode() != 0) {
-                HMSLog.i("HuaweiApi", "onConnectionFailed, ErrorCode:" + this.f25722c.getErrorCode());
-                onConnectionFailed(this.f25722c);
+                HMSLog.i("HuaweiApi", "onConnectionFailed, ErrorCode:" + this.f24954c.getErrorCode());
+                onConnectionFailed(this.f24954c);
                 return;
             }
             RequestManager.addRequestToQueue(this);
-            Object obj = this.f25721b;
+            Object obj = this.f24953b;
             if (obj instanceof BaseHmsClient) {
                 ((BaseHmsClient) obj).setInternalRequest(this);
             }
@@ -310,8 +310,8 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
 
         /* JADX INFO: Access modifiers changed from: private */
         public void b() {
-            this.f25722c = null;
-            this.f25720a.clear();
+            this.f24954c = null;
+            this.f24952a.clear();
             Iterator<TaskApiCallbackWrapper> it = this.callbackWaitQueue.iterator();
             while (it.hasNext()) {
                 postMessage(it.next());
@@ -320,44 +320,44 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
         }
 
         private String a(String str, String str2) {
-            return TextUtils.isEmpty(str) ? TransactionIdCreater.getId(this.f25723d.getAppID(), str2) : str;
+            return TextUtils.isEmpty(str) ? TransactionIdCreater.getId(this.f24955d.getAppID(), str2) : str;
         }
 
-        public synchronized void a(int i10, TaskApiCallbackWrapper taskApiCallbackWrapper) {
-            if (this.f25721b.isConnected()) {
+        public synchronized void a(int i7, TaskApiCallbackWrapper taskApiCallbackWrapper) {
+            if (this.f24953b.isConnected()) {
                 HMSLog.d("HuaweiApi", "client is connected");
                 return;
             }
-            if (this.f25721b.isConnecting()) {
+            if (this.f24953b.isConnecting()) {
                 HMSLog.d("HuaweiApi", "client is isConnecting");
                 return;
             }
-            if (this.f25723d.getActivity() != null) {
-                if (this.f25724e == null) {
-                    this.f25724e = new ResolveClientBean(this.f25721b, i10);
+            if (this.f24955d.getActivity() != null) {
+                if (this.f24956e == null) {
+                    this.f24956e = new ResolveClientBean(this.f24953b, i7);
                 }
-                if (BindResolveClients.getInstance().isClientRegistered(this.f25724e)) {
+                if (BindResolveClients.getInstance().isClientRegistered(this.f24956e)) {
                     HMSLog.i("HuaweiApi", "mResolveClientBean has already register, return!");
                     return;
                 }
-                BindResolveClients.getInstance().register(this.f25724e);
+                BindResolveClients.getInstance().register(this.f24956e);
             }
-            this.f25721b.connect(i10);
+            this.f24953b.connect(i7);
         }
 
         public void a() {
-            this.f25721b.disconnect();
+            this.f24953b.disconnect();
         }
 
         private void a(TaskApiCallbackWrapper taskApiCallbackWrapper) {
             TaskApiCallWrapper taskApiCallWrapperA = taskApiCallbackWrapper.a();
             ResponseHeader responseHeader = new ResponseHeader(1, CommonCode.ErrorCode.CLIENT_API_INVALID, "Connection Suspended");
             responseHeader.setTransactionId(taskApiCallWrapperA.getTaskApiCall().getTransactionId());
-            taskApiCallWrapperA.getTaskApiCall().onResponse(this.f25721b, responseHeader, null, taskApiCallWrapperA.getTaskCompletionSource());
+            taskApiCallWrapperA.getTaskApiCall().onResponse(this.f24953b, responseHeader, null, taskApiCallWrapperA.getTaskCompletionSource());
         }
 
         private String a(ConnectionResult connectionResult) {
-            if (Util.isAvailableLibExist(this.f25723d.getContext())) {
+            if (Util.isAvailableLibExist(this.f24955d.getContext())) {
                 int errorCode = connectionResult.getErrorCode();
                 if (errorCode == -1) {
                     return "get update result, but has other error codes";
@@ -399,41 +399,41 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class TaskApiCallbackWrapper {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private final TaskApiCallWrapper f25736a;
+        private final TaskApiCallWrapper f24968a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final AnyClient.CallBack f25737b;
+        private final AnyClient.CallBack f24969b;
 
         public TaskApiCallbackWrapper(TaskApiCallWrapper taskApiCallWrapper, AnyClient.CallBack callBack) {
-            this.f25736a = taskApiCallWrapper;
-            this.f25737b = callBack;
+            this.f24968a = taskApiCallWrapper;
+            this.f24969b = callBack;
         }
 
         public TaskApiCallWrapper a() {
-            return this.f25736a;
+            return this.f24968a;
         }
 
         public AnyClient.CallBack b() {
-            return this.f25737b;
+            return this.f24969b;
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a<OptionsT extends Api.ApiOptions> implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private final HuaweiApi<OptionsT> f25738a;
+        private final HuaweiApi<OptionsT> f24970a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final TaskApiCallWrapper f25739b;
+        private final TaskApiCallWrapper f24971b;
 
         public a(HuaweiApi<OptionsT> huaweiApi, TaskApiCallWrapper taskApiCallWrapper) {
-            this.f25738a = huaweiApi;
-            this.f25739b = taskApiCallWrapper;
+            this.f24970a = huaweiApi;
+            this.f24971b = taskApiCallWrapper;
         }
 
         private void a(RequestHandler requestHandler, Throwable th) {
@@ -450,9 +450,9 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
                     try {
                         string = new JSONObject().toString();
                         try {
-                            taskCompletionSource = this.f25739b.getTaskCompletionSource();
+                            taskCompletionSource = this.f24971b.getTaskCompletionSource();
                             try {
-                                taskApiCall = this.f25739b.getTaskApiCall();
+                                taskApiCall = this.f24971b.getTaskApiCall();
                             } catch (Throwable th3) {
                                 th2 = th3;
                                 HMSLog.e("HuaweiApi", "<notifyCpException> " + th2.getMessage());
@@ -489,19 +489,19 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
 
         @Override // java.lang.Runnable
         public void run() {
-            RequestHandler requestHandler = new RequestHandler(this.f25738a);
+            RequestHandler requestHandler = new RequestHandler(this.f24970a);
             try {
-                requestHandler.a(this.f25739b);
+                requestHandler.a(this.f24971b);
             } catch (Throwable th) {
                 a(requestHandler, th);
             }
         }
     }
 
-    public HuaweiApi(Activity activity, Api<TOption> api, TOption toption, AbstractClientBuilder abstractClientBuilder, int i10) {
+    public HuaweiApi(Activity activity, Api<TOption> api, TOption toption, AbstractClientBuilder abstractClientBuilder, int i7) {
         Checker.checkNonNull(activity, "Null activity is not permitted.");
-        this.f25712h = new WeakReference<>(activity);
-        a(activity, api, toption, abstractClientBuilder, i10, null);
+        this.f24944h = new WeakReference<>(activity);
+        a(activity, api, toption, abstractClientBuilder, i7, null);
     }
 
     @Deprecated
@@ -514,27 +514,27 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
                 HuaweiApi.this.a((HuaweiApi<?>) this, fVar);
             }
         });
-        return fVar.f42772a;
+        return fVar.f43171a;
     }
 
     public <TResult, TClient extends AnyClient> e doWrite(TaskApiCall<TClient, TResult> taskApiCall) {
         this.k = true;
         if (taskApiCall != null) {
-            HiAnalyticsInnerClient.reportEntryClient(this.f25705a, taskApiCall.getUri(), TextUtils.isEmpty(this.f25711g.getSubAppID()) ? this.f25710f : this.f25711g.getSubAppID(), taskApiCall.getTransactionId(), String.valueOf(getKitSdkVersion()));
-            if (this.f25716n == null) {
-                this.f25716n = RequestManager.getInstance();
+            HiAnalyticsInnerClient.reportEntryClient(this.f24937a, taskApiCall.getUri(), TextUtils.isEmpty(this.f24943g.getSubAppID()) ? this.f24942f : this.f24943g.getSubAppID(), taskApiCall.getTransactionId(), String.valueOf(getKitSdkVersion()));
+            if (this.f24948n == null) {
+                this.f24948n = RequestManager.getInstance();
             }
             return a(taskApiCall);
         }
         HMSLog.e("HuaweiApi", "in doWrite:taskApiCall is null");
         c cVar = new c();
         ApiException apiException = new ApiException(Status.FAILURE);
-        synchronized (cVar.f43059a) {
+        synchronized (cVar.f43488a) {
             try {
-                if (!cVar.f43060b) {
-                    cVar.f43060b = true;
-                    cVar.f43062d = apiException;
-                    cVar.f43059a.notifyAll();
+                if (!cVar.f43489b) {
+                    cVar.f43489b = true;
+                    cVar.f43491d = apiException;
+                    cVar.f43488a.notifyAll();
                     cVar.e();
                 }
             } catch (Throwable th) {
@@ -545,7 +545,7 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
     }
 
     public Activity getActivity() {
-        WeakReference<Activity> weakReference = this.f25712h;
+        WeakReference<Activity> weakReference = this.f24944h;
         if (weakReference != null) {
             return weakReference.get();
         }
@@ -557,26 +557,26 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
     }
 
     public String getAppID() {
-        return this.f25710f;
+        return this.f24942f;
     }
 
     public AnyClient getClient(Looper looper, RequestHandler requestHandler) {
-        return this.f25708d.buildClient(this.f25705a, getClientSetting(), requestHandler, requestHandler);
+        return this.f24940d.buildClient(this.f24937a, getClientSetting(), requestHandler, requestHandler);
     }
 
     public ClientSettings getClientSetting() {
-        ClientSettings clientSettings = new ClientSettings(this.f25705a.getPackageName(), this.f25705a.getClass().getName(), getScopes(), this.f25709e, null, this.f25711g);
-        if (!this.f25715m) {
-            String hMSPackageNameForMultiService = HMSPackageManager.getInstance(this.f25705a).getHMSPackageNameForMultiService();
+        ClientSettings clientSettings = new ClientSettings(this.f24937a.getPackageName(), this.f24937a.getClass().getName(), getScopes(), this.f24941e, null, this.f24943g);
+        if (!this.f24947m) {
+            String hMSPackageNameForMultiService = HMSPackageManager.getInstance(this.f24937a).getHMSPackageNameForMultiService();
             if (TextUtils.isEmpty(hMSPackageNameForMultiService)) {
                 hMSPackageNameForMultiService = "com.huawei.hwid";
             }
-            this.f25714l = hMSPackageNameForMultiService;
-            HMSLog.i("HuaweiApi", "No setInnerHms, hms pkg name is " + this.f25714l);
+            this.f24946l = hMSPackageNameForMultiService;
+            HMSLog.i("HuaweiApi", "No setInnerHms, hms pkg name is " + this.f24946l);
         }
-        clientSettings.setInnerHmsPkg(this.f25714l);
-        clientSettings.setUseInnerHms(this.f25715m);
-        WeakReference<Activity> weakReference = this.f25712h;
+        clientSettings.setInnerHmsPkg(this.f24946l);
+        clientSettings.setUseInnerHms(this.f24947m);
+        WeakReference<Activity> weakReference = this.f24944h;
         if (weakReference != null) {
             clientSettings.setCpActivity(weakReference.get());
         }
@@ -584,15 +584,15 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
     }
 
     public Context getContext() {
-        return this.f25705a;
+        return this.f24937a;
     }
 
     public int getKitSdkVersion() {
-        return this.f25713i;
+        return this.f24945i;
     }
 
     public TOption getOption() {
-        return this.f25706b;
+        return this.f24938b;
     }
 
     public List<Scope> getScopes() {
@@ -600,25 +600,25 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
     }
 
     public String getSubAppID() {
-        return this.f25711g.getSubAppID();
+        return this.f24943g.getSubAppID();
     }
 
-    public void setApiLevel(int i10) {
-        this.j = i10;
+    public void setApiLevel(int i7) {
+        this.j = i7;
     }
 
     public void setHostContext(Context context) {
-        this.f25707c = context;
+        this.f24939c = context;
     }
 
     public void setInnerHms() {
-        this.f25714l = this.f25705a.getPackageName();
-        this.f25715m = true;
-        HMSLog.i("HuaweiApi", "<setInnerHms> init inner hms pkg info:" + this.f25714l);
+        this.f24946l = this.f24937a.getPackageName();
+        this.f24947m = true;
+        HMSLog.i("HuaweiApi", "<setInnerHms> init inner hms pkg info:" + this.f24946l);
     }
 
-    public void setKitSdkVersion(int i10) {
-        this.f25713i = i10;
+    public void setKitSdkVersion(int i7) {
+        this.f24945i = i7;
     }
 
     public void setSubAppId(String str) throws ApiException {
@@ -630,7 +630,7 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
     @Deprecated
     public boolean setSubAppInfo(SubAppInfo subAppInfo) {
         HMSLog.i("HuaweiApi", "Enter setSubAppInfo");
-        SubAppInfo subAppInfo2 = this.f25711g;
+        SubAppInfo subAppInfo2 = this.f24943g;
         if (subAppInfo2 != null && !TextUtils.isEmpty(subAppInfo2.getSubAppID())) {
             HMSLog.e("HuaweiApi", "subAppInfo is already set");
             return false;
@@ -644,7 +644,7 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
             HMSLog.e("HuaweiApi", "subAppId is empty");
             return false;
         }
-        if (subAppID.equals(this.f25709e)) {
+        if (subAppID.equals(this.f24941e)) {
             HMSLog.e("HuaweiApi", "subAppId is host appid");
             return false;
         }
@@ -652,30 +652,30 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
             HMSLog.e("HuaweiApi", "Client has sent request to Huawei Mobile Services, setting subAppId is not allowed");
             return false;
         }
-        this.f25711g = new SubAppInfo(subAppInfo);
+        this.f24943g = new SubAppInfo(subAppInfo);
         return true;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void b(Context context) {
         String appId = Util.getAppId(context);
-        this.f25709e = appId;
-        this.f25710f = appId;
+        this.f24941e = appId;
+        this.f24942f = appId;
     }
 
-    private void a(Context context, Api<TOption> api, TOption toption, AbstractClientBuilder abstractClientBuilder, int i10, String str) {
-        this.f25705a = context.getApplicationContext();
-        this.f25706b = toption;
-        this.f25708d = abstractClientBuilder;
+    private void a(Context context, Api<TOption> api, TOption toption, AbstractClientBuilder abstractClientBuilder, int i7, String str) {
+        this.f24937a = context.getApplicationContext();
+        this.f24938b = toption;
+        this.f24940d = abstractClientBuilder;
         b(context);
-        this.f25711g = new SubAppInfo("");
-        this.f25713i = i10;
+        this.f24943g = new SubAppInfo("");
+        this.f24945i = i7;
         if (!TextUtils.isEmpty(str)) {
-            if (str.equals(this.f25709e)) {
+            if (str.equals(this.f24941e)) {
                 HMSLog.e("HuaweiApi", "subAppId is host appid");
             } else {
                 HMSLog.i("HuaweiApi", "subAppId is ".concat(str));
-                this.f25711g = new SubAppInfo(str);
+                this.f24943g = new SubAppInfo(str);
             }
         }
         a(context);
@@ -684,15 +684,15 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
         }
     }
 
-    public HuaweiApi(Activity activity, Api<TOption> api, TOption toption, AbstractClientBuilder abstractClientBuilder, int i10, String str) {
+    public HuaweiApi(Activity activity, Api<TOption> api, TOption toption, AbstractClientBuilder abstractClientBuilder, int i7, String str) {
         Checker.checkNonNull(activity, "Null activity is not permitted.");
-        this.f25712h = new WeakReference<>(activity);
-        a(activity, api, toption, abstractClientBuilder, i10, str);
+        this.f24944h = new WeakReference<>(activity);
+        a(activity, api, toption, abstractClientBuilder, i7, str);
     }
 
     public HuaweiApi(Activity activity, Api<TOption> api, TOption toption, AbstractClientBuilder abstractClientBuilder) {
         Checker.checkNonNull(activity, "Null activity is not permitted.");
-        this.f25712h = new WeakReference<>(activity);
+        this.f24944h = new WeakReference<>(activity);
         a(activity, api, toption, abstractClientBuilder, 0, null);
     }
 
@@ -700,9 +700,9 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
         HMSBIInitializer.getInstance(context).initBI();
     }
 
-    public HuaweiApi(Context context, Api<TOption> api, TOption toption, AbstractClientBuilder abstractClientBuilder, int i10) {
+    public HuaweiApi(Context context, Api<TOption> api, TOption toption, AbstractClientBuilder abstractClientBuilder, int i7) {
         Checker.checkNonNull(context, "Null context is not permitted.");
-        a(context, api, toption, abstractClientBuilder, i10, null);
+        a(context, api, toption, abstractClientBuilder, i7, null);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -716,16 +716,16 @@ public class HuaweiApi<TOption extends Api.ApiOptions> {
         }
     }
 
-    public HuaweiApi(Context context, Api<TOption> api, TOption toption, AbstractClientBuilder abstractClientBuilder, int i10, String str) {
+    public HuaweiApi(Context context, Api<TOption> api, TOption toption, AbstractClientBuilder abstractClientBuilder, int i7, String str) {
         Checker.checkNonNull(context, "Null context is not permitted.");
-        a(context, api, toption, abstractClientBuilder, i10, str);
+        a(context, api, toption, abstractClientBuilder, i7, str);
     }
 
     private <TResult, TClient extends AnyClient> e a(TaskApiCall<TClient, TResult> taskApiCall) {
         taskApiCall.getToken();
         f fVar = new f();
         RequestManager.getHandler().post(new a(this, new TaskApiCallWrapper(taskApiCall, fVar)));
-        return fVar.f42772a;
+        return fVar.f43171a;
     }
 
     public HuaweiApi(Context context, Api<TOption> api, TOption toption, AbstractClientBuilder abstractClientBuilder) {

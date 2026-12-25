@@ -1,25 +1,25 @@
 package com.huawei.hms.opendevice;
 
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.text.TextUtils;
 import com.huawei.hms.aaid.encrypt.PushEncrypter;
 import com.huawei.hms.aaid.utils.PushPreferences;
 import java.util.Map;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class i extends PushPreferences {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final String f26156c = "i";
+    private static final String f25388c = "i";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Context f26157b;
+    private Context f25389b;
 
     private i(Context context) {
         super(context, "push_client_self_info");
-        this.f26157b = context;
+        this.f25389b = context;
     }
 
     public static i a(Context context) {
@@ -30,7 +30,7 @@ public class i extends PushPreferences {
         try {
             return TextUtils.isEmpty(str) ? a("token_info_v2") : a(str);
         } catch (Exception e5) {
-            c0.q(e5, new StringBuilder("getSecureData"), f26156c);
+            AbstractC0945a.u(e5, new StringBuilder("getSecureData"), f25388c);
             return "";
         }
     }
@@ -39,7 +39,7 @@ public class i extends PushPreferences {
         try {
             return TextUtils.isEmpty(str) ? removeKey("token_info_v2") : removeKey(str);
         } catch (Exception e5) {
-            c0.q(e5, new StringBuilder("removeToken"), f26156c);
+            AbstractC0945a.u(e5, new StringBuilder("removeToken"), f25388c);
             return false;
         }
     }
@@ -49,9 +49,9 @@ public class i extends PushPreferences {
             return "";
         }
         try {
-            return PushEncrypter.decrypter(this.f26157b, getString(str));
+            return PushEncrypter.decrypter(this.f25389b, getString(str));
         } catch (Exception e5) {
-            c0.q(e5, new StringBuilder("getSecureData"), f26156c);
+            AbstractC0945a.u(e5, new StringBuilder("getSecureData"), f25388c);
             return "";
         }
     }
@@ -61,9 +61,9 @@ public class i extends PushPreferences {
             return false;
         }
         try {
-            return saveString(str, PushEncrypter.encrypter(this.f26157b, str2));
+            return saveString(str, PushEncrypter.encrypter(this.f25389b, str2));
         } catch (Exception e5) {
-            c0.q(e5, new StringBuilder("saveSecureData"), f26156c);
+            AbstractC0945a.u(e5, new StringBuilder("saveSecureData"), f25388c);
             return false;
         }
     }
@@ -75,7 +75,7 @@ public class i extends PushPreferences {
             }
             return a(str, str2);
         } catch (Exception e5) {
-            c0.q(e5, new StringBuilder("saveSecureData"), f26156c);
+            AbstractC0945a.u(e5, new StringBuilder("saveSecureData"), f25388c);
             return false;
         }
     }

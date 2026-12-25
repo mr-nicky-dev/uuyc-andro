@@ -1,6 +1,6 @@
 .class public final LR4/c;
 .super Ljava/util/concurrent/ThreadPoolExecutor;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/AutoCloseable;
@@ -263,7 +263,7 @@
 
     .line 34
     .line 35
-    sget-object p1, LQ4/a;->c:Lio/sentry/hints/i;
+    sget-object p1, LQ4/a;->c:Lh8/h;
 
     .line 36
     .line 37
@@ -340,7 +340,7 @@
     move-result-object p2
 
     .line 76
-    invoke-static {p2}, LOf/d;->r([Ljava/lang/StackTraceElement;)Ljava/lang/String;
+    invoke-static {p2}, Lfb/a;->j([Ljava/lang/StackTraceElement;)Ljava/lang/String;
 
     .line 77
     .line 78
@@ -365,7 +365,7 @@
 
     .line 88
     .line 89
-    invoke-virtual {p1, v0, p2}, Lio/sentry/hints/i;->warning(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p1, v0, p2}, Lh8/h;->warning(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 90
     .line 91

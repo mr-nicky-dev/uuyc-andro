@@ -2,12 +2,12 @@ package com.xiaomi.push;
 
 import java.io.ByteArrayOutputStream;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class js {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private jx f31978a;
+    private jx f31198a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final ke f824a;
@@ -21,7 +21,7 @@ public class js {
 
     public byte[] a(jm jmVar) {
         this.f825a.reset();
-        jmVar.b(this.f31978a);
+        jmVar.b(this.f31198a);
         return this.f825a.toByteArray();
     }
 
@@ -30,6 +30,6 @@ public class js {
         this.f825a = byteArrayOutputStream;
         ke keVar = new ke(byteArrayOutputStream);
         this.f824a = keVar;
-        this.f31978a = jzVar.a(keVar);
+        this.f31198a = jzVar.a(keVar);
     }
 }

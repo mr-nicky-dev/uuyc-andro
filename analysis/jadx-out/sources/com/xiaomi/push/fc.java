@@ -7,12 +7,12 @@ import com.xiaomi.clientreport.data.EventClientReport;
 import com.xiaomi.clientreport.data.PerfClientReport;
 import com.xiaomi.clientreport.manager.ClientReportClient;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class fc {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile fc f31304a;
+    private static volatile fc f30521a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Context f334a;
@@ -22,18 +22,18 @@ public class fc {
     }
 
     public static fc a(Context context) {
-        if (f31304a == null) {
+        if (f30521a == null) {
             synchronized (fc.class) {
                 try {
-                    if (f31304a == null) {
-                        f31304a = new fc(context);
+                    if (f30521a == null) {
+                        f30521a = new fc(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f31304a;
+        return f30521a;
     }
 
     public void b(String str, String str2, String str3, String str4) {
@@ -44,25 +44,25 @@ public class fc {
         a(str, str2, str3, 4002, System.currentTimeMillis(), str4);
     }
 
-    public void a(String str, String str2, String str3, int i10, long j, String str4) {
+    public void a(String str, String str2, String str3, int i7, long j, String str4) {
         if (TextUtils.isEmpty(str2) || TextUtils.isEmpty(str3)) {
             return;
         }
-        EventClientReport eventClientReportA = fb.a(this.f334a, str2, str3, i10, j, str4);
+        EventClientReport eventClientReportA = fb.a(this.f334a, str2, str3, i7, j, str4);
         eventClientReportA.setAppPackageName(str);
         eventClientReportA.setSdkVersion(BuildConfig.VERSION_NAME);
         a(eventClientReportA);
     }
 
-    public void a(String str, String str2, String str3, int i10, String str4) {
-        a(str, str2, str3, i10, System.currentTimeMillis(), str4);
+    public void a(String str, String str2, String str3, int i7, String str4) {
+        a(str, str2, str3, i7, System.currentTimeMillis(), str4);
     }
 
-    public void a(String str, Intent intent, int i10, String str2) {
+    public void a(String str, Intent intent, int i7, String str2) {
         if (intent == null) {
             return;
         }
-        a(str, fb.m474a(intent.getIntExtra("eventMessageType", -1)), intent.getStringExtra("messageId"), i10, System.currentTimeMillis(), str2);
+        a(str, fb.m473a(intent.getIntExtra("eventMessageType", -1)), intent.getStringExtra("messageId"), i7, System.currentTimeMillis(), str2);
     }
 
     public void a(String str, String str2, String str3, String str4) {
@@ -73,14 +73,14 @@ public class fc {
         if (intent == null) {
             return;
         }
-        a(str, fb.m474a(intent.getIntExtra("eventMessageType", -1)), intent.getStringExtra("messageId"), 5001, System.currentTimeMillis(), str2);
+        a(str, fb.m473a(intent.getIntExtra("eventMessageType", -1)), intent.getStringExtra("messageId"), 5001, System.currentTimeMillis(), str2);
     }
 
-    public void a(String str, int i10, long j, long j10) {
-        if (i10 < 0 || j10 < 0 || j <= 0) {
+    public void a(String str, int i7, long j, long j10) {
+        if (i7 < 0 || j10 < 0 || j <= 0) {
             return;
         }
-        PerfClientReport perfClientReportA = fb.a(this.f334a, i10, j, j10);
+        PerfClientReport perfClientReportA = fb.a(this.f334a, i7, j, j10);
         perfClientReportA.setAppPackageName(str);
         perfClientReportA.setSdkVersion(BuildConfig.VERSION_NAME);
         a(perfClientReportA);

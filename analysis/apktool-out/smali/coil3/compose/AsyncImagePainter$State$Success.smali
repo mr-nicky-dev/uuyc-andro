@@ -1,19 +1,19 @@
 .class public final Lcoil3/compose/AsyncImagePainter$State$Success;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Le4/d;
 
 
 # instance fields
-.field public final a:Lt4/r;
+.field public final a:Lt4/q;
 
 .field private final painter:Ld1/a;
 
 
 # direct methods
-.method public constructor <init>(Ld1/a;Lt4/r;)V
+.method public constructor <init>(Ld1/a;Lt4/q;)V
     .locals 0
 
     .line 1
@@ -26,7 +26,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Lcoil3/compose/AsyncImagePainter$State$Success;->a:Lt4/r;
+    iput-object p2, p0, Lcoil3/compose/AsyncImagePainter$State$Success;->a:Lt4/q;
 
     .line 7
     .line 8
@@ -88,7 +88,7 @@
 
     .line 16
     .line 17
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
@@ -104,15 +104,15 @@
 
     .line 24
     :cond_2
-    iget-object v1, p0, Lcoil3/compose/AsyncImagePainter$State$Success;->a:Lt4/r;
+    iget-object v1, p0, Lcoil3/compose/AsyncImagePainter$State$Success;->a:Lt4/q;
 
     .line 25
     .line 26
-    iget-object p1, p1, Lcoil3/compose/AsyncImagePainter$State$Success;->a:Lt4/r;
+    iget-object p1, p1, Lcoil3/compose/AsyncImagePainter$State$Success;->a:Lt4/q;
 
     .line 27
     .line 28
-    invoke-static {v1, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 29
     .line 30
@@ -151,11 +151,11 @@
 
     .line 8
     .line 9
-    iget-object v1, p0, Lcoil3/compose/AsyncImagePainter$State$Success;->a:Lt4/r;
+    iget-object v1, p0, Lcoil3/compose/AsyncImagePainter$State$Success;->a:Lt4/q;
 
     .line 10
     .line 11
-    invoke-virtual {v1}, Lt4/r;->hashCode()I
+    invoke-virtual {v1}, Lt4/q;->hashCode()I
 
     .line 12
     .line 13
@@ -204,7 +204,7 @@
     .line 16
     .line 17
     .line 18
-    iget-object v0, p0, Lcoil3/compose/AsyncImagePainter$State$Success;->a:Lt4/r;
+    iget-object v0, p0, Lcoil3/compose/AsyncImagePainter$State$Success;->a:Lt4/q;
 
     .line 19
     .line 20

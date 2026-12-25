@@ -20,7 +20,7 @@ import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.concurrent.CopyOnWriteArraySet;
 import javax.net.ssl.SSLSocketFactory;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class o2 {
     static final U1 DEFAULT_DIAGNOSTIC_LEVEL = U1.DEBUG;
@@ -30,25 +30,25 @@ public class o2 {
     private boolean attachStacktrace;
     private boolean attachThreads;
     private io.sentry.backpressure.b backpressureMonitor;
-    private InterfaceC2056d2 beforeBreadcrumb;
-    private InterfaceC2060e2 beforeEnvelopeCallback;
-    private InterfaceC2064f2 beforeSend;
-    private InterfaceC2064f2 beforeSendFeedback;
-    private InterfaceC2068g2 beforeSendReplay;
-    private InterfaceC2072h2 beforeSendTransaction;
+    private InterfaceC2059d2 beforeBreadcrumb;
+    private InterfaceC2063e2 beforeEnvelopeCallback;
+    private InterfaceC2067f2 beforeSend;
+    private InterfaceC2067f2 beforeSendFeedback;
+    private InterfaceC2071g2 beforeSendReplay;
+    private InterfaceC2075h2 beforeSendTransaction;
     private String cacheDirPath;
     private boolean captureOpenTelemetryEvents;
     io.sentry.clientreport.f clientReportRecorder;
-    private InterfaceC2081k compositePerformanceCollector;
+    private InterfaceC2084k compositePerformanceCollector;
     private N connectionStatusProvider;
     private int connectionTimeoutMillis;
     private final List<String> contextTags;
     private O continuousProfiler;
-    private C2076i2 cron;
+    private C2079i2 cron;
     private final io.sentry.util.d dateProvider;
     private boolean debug;
     private io.sentry.internal.debugmeta.a debugMetaLoader;
-    private EnumC2119t1 defaultScopeType;
+    private EnumC2122t1 defaultScopeType;
     private final List<String> defaultTracePropagationTargets;
     private U1 diagnosticLevel;
     private String dist;
@@ -73,7 +73,7 @@ public class o2 {
     private io.sentry.cache.d envelopeDiskCache;
     private final io.sentry.util.d envelopeReader;
     private String environment;
-    private InterfaceC2050c0 executorService;
+    private InterfaceC2053c0 executorService;
     private final C experimental;
     private S fatalLogger;
     private P1 feedbackOptions;
@@ -87,37 +87,37 @@ public class o2 {
     private List<E> ignoredTransactions;
     private final List<String> inAppExcludes;
     private final List<String> inAppIncludes;
-    private EnumC2090m0 initPriority;
-    private EnumC2094n0 instrumenter;
+    private EnumC2093m0 initPriority;
+    private EnumC2097n0 instrumenter;
     private volatile I2 internalTracesSampler;
     protected final io.sentry.util.a lock;
     private S logger;
-    private C2080j2 logs;
+    private C2083j2 logs;
     private long maxAttachmentSize;
     private int maxBreadcrumbs;
     private int maxCacheItems;
     private int maxDepth;
     private int maxQueueSize;
-    private EnumC2092m2 maxRequestBodySize;
+    private EnumC2095m2 maxRequestBodySize;
     private int maxSpans;
     private long maxTraceFileSize;
     private io.sentry.internal.modules.a modulesLoader;
     private final List<Y> observers;
-    private EnumC2048b2 openTelemetryMode;
+    private EnumC2051b2 openTelemetryMode;
     private final List<T> optionsObservers;
     private final io.sentry.util.d parsedDsn;
     private final List<U> performanceCollectors;
     private boolean printUncaughtStackTrace;
-    private EnumC2063f1 profileLifecycle;
+    private EnumC2066f1 profileLifecycle;
     private Double profileSessionSampleRate;
     private Double profilesSampleRate;
-    private InterfaceC2084k2 profilesSampler;
+    private InterfaceC2087k2 profilesSampler;
     private int profilingTracesHz;
     private String proguardUuid;
-    private C2088l2 proxy;
+    private C2091l2 proxy;
     private int readTimeoutMillis;
     private String release;
-    private InterfaceC2079j1 replayController;
+    private InterfaceC2082j1 replayController;
     private Double sampleRate;
     private io.sentry.protocol.r sdkVersion;
     private boolean sendClientReports;
@@ -128,8 +128,8 @@ public class o2 {
     private String serverName;
     private s2 sessionReplay;
     private long sessionTrackingIntervalMillis;
-    private InterfaceC2062f0 socketTagger;
-    private InterfaceC2070h0 spanFactory;
+    private InterfaceC2065f0 socketTagger;
+    private InterfaceC2073h0 spanFactory;
     private String spotlightConnectionUrl;
     private SSLSocketFactory sslSocketFactory;
     private boolean startProfilerOnAppStart;
@@ -140,15 +140,15 @@ public class o2 {
     private boolean traceSampling;
     private Double tracesSampleRate;
     private n2 tracesSampler;
-    private InterfaceC2078j0 transactionProfiler;
-    private InterfaceC2082k0 transportFactory;
+    private InterfaceC2081j0 transactionProfiler;
+    private InterfaceC2085k0 transportFactory;
     private io.sentry.transport.h transportGate;
-    private InterfaceC2086l0 versionDetector;
+    private InterfaceC2089l0 versionDetector;
     private final List<ComposeViewHierarchyExporter> viewHierarchyExporters;
     private final List<B> eventProcessors = new CopyOnWriteArrayList();
     private final Set<Class<? extends Throwable>> ignoredExceptionsForType = new CopyOnWriteArraySet();
     private List<E> ignoredErrors = null;
-    private final List<InterfaceC2097o0> integrations = new CopyOnWriteArrayList();
+    private final List<InterfaceC2100o0> integrations = new CopyOnWriteArrayList();
     private final Set<String> bundleIds = new CopyOnWriteArraySet();
     private long shutdownTimeoutMillis = 2000;
     private long flushTimeoutMillis = 15000;
@@ -156,81 +156,81 @@ public class o2 {
 
     /* JADX WARN: Code duplicated, block: B:19:0x0239  */
     public o2(boolean z) {
-        InterfaceC2070h0 u10;
-        Class clsR;
-        final int i10 = 0;
+        InterfaceC2073h0 u10;
+        Class clsN;
+        final int i7 = 0;
         this.parsedDsn = new io.sentry.util.d(new io.sentry.util.c(this) { // from class: io.sentry.c2
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ o2 f38637b;
+            public final /* synthetic */ o2 f38929b;
 
             {
-                this.f38637b = this;
+                this.f38929b = this;
             }
 
             @Override // io.sentry.util.c
-            public final Object e() {
-                switch (i10) {
+            public final Object c() {
+                switch (i7) {
                     case 0:
-                        return o2.a(this.f38637b);
+                        return o2.a(this.f38929b);
                     case 1:
-                        o2 o2Var = this.f38637b;
+                        o2 o2Var = this.f38929b;
                         o2Var.getClass();
                         return new B0(o2Var);
                     default:
-                        return o2.b(this.f38637b);
+                        return o2.b(this.f38929b);
                 }
             }
         });
-        L0 l10 = L0.f37878a;
+        L0 l10 = L0.f38170a;
         this.logger = l10;
         this.fatalLogger = l10;
         this.diagnosticLevel = DEFAULT_DIAGNOSTIC_LEVEL;
-        final int i11 = 1;
+        final int i10 = 1;
         this.serializer = new io.sentry.util.d(new io.sentry.util.c(this) { // from class: io.sentry.c2
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ o2 f38637b;
+            public final /* synthetic */ o2 f38929b;
 
             {
-                this.f38637b = this;
+                this.f38929b = this;
             }
 
             @Override // io.sentry.util.c
-            public final Object e() {
-                switch (i11) {
+            public final Object c() {
+                switch (i10) {
                     case 0:
-                        return o2.a(this.f38637b);
+                        return o2.a(this.f38929b);
                     case 1:
-                        o2 o2Var = this.f38637b;
+                        o2 o2Var = this.f38929b;
                         o2Var.getClass();
                         return new B0(o2Var);
                     default:
-                        return o2.b(this.f38637b);
+                        return o2.b(this.f38929b);
                 }
             }
         });
-        final int i12 = 2;
+        final int i11 = 2;
         this.envelopeReader = new io.sentry.util.d(new io.sentry.util.c(this) { // from class: io.sentry.c2
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ o2 f38637b;
+            public final /* synthetic */ o2 f38929b;
 
             {
-                this.f38637b = this;
+                this.f38929b = this;
             }
 
             @Override // io.sentry.util.c
-            public final Object e() {
-                switch (i12) {
+            public final Object c() {
+                switch (i11) {
                     case 0:
-                        return o2.a(this.f38637b);
+                        return o2.a(this.f38929b);
                     case 1:
-                        o2 o2Var = this.f38637b;
+                        o2 o2Var = this.f38929b;
                         o2Var.getClass();
                         return new B0(o2Var);
                     default:
-                        return o2.b(this.f38637b);
+                        return o2.b(this.f38929b);
                 }
             }
         });
@@ -240,18 +240,18 @@ public class o2 {
         this.maxBreadcrumbs = 100;
         this.inAppExcludes = new CopyOnWriteArrayList();
         this.inAppIncludes = new CopyOnWriteArrayList();
-        this.transportFactory = W0.f37956a;
-        this.transportGate = io.sentry.transport.k.f39205a;
+        this.transportFactory = W0.f38248a;
+        this.transportGate = io.sentry.transport.k.f39494a;
         this.attachStacktrace = true;
         this.enableAutoSessionTracking = true;
         this.sessionTrackingIntervalMillis = 30000L;
         this.attachServerName = true;
         this.enableUncaughtExceptionHandler = true;
         this.printUncaughtStackTrace = false;
-        this.executorService = I0.f37841d;
+        this.executorService = I0.f38133d;
         this.connectionTimeoutMillis = 30000;
         this.readTimeoutMillis = 30000;
-        this.envelopeDiskCache = io.sentry.transport.i.f39203a;
+        this.envelopeDiskCache = io.sentry.transport.i.f39492a;
         this.sendDefaultPii = false;
         this.observers = new CopyOnWriteArrayList();
         this.optionsObservers = new CopyOnWriteArrayList();
@@ -260,31 +260,31 @@ public class o2 {
         this.enableDeduplication = true;
         this.maxSpans = 1000;
         this.enableShutdownHook = true;
-        this.maxRequestBodySize = EnumC2092m2.NONE;
+        this.maxRequestBodySize = EnumC2095m2.NONE;
         this.traceSampling = true;
         this.maxTraceFileSize = 5242880L;
-        this.transactionProfiler = I0.f37842e;
-        this.continuousProfiler = I0.f37838a;
+        this.transactionProfiler = I0.f38134e;
+        this.continuousProfiler = I0.f38130a;
         this.tracePropagationTargets = null;
         this.defaultTracePropagationTargets = Collections.singletonList(DEFAULT_PROPAGATION_TARGETS);
         this.idleTimeout = 3000L;
         this.contextTags = new CopyOnWriteArrayList();
         this.sendClientReports = true;
-        this.clientReportRecorder = new I7.g(this);
-        this.modulesLoader = io.sentry.internal.modules.e.f38823a;
-        this.debugMetaLoader = io.sentry.internal.debugmeta.b.f38806a;
+        this.clientReportRecorder = new A0.w(this);
+        this.modulesLoader = io.sentry.internal.modules.e.f39112a;
+        this.debugMetaLoader = io.sentry.internal.debugmeta.b.f39094a;
         this.enableUserInteractionTracing = false;
         this.enableUserInteractionBreadcrumbs = true;
-        this.instrumenter = EnumC2094n0.SENTRY;
+        this.instrumenter = EnumC2097n0.SENTRY;
         this.gestureTargetLocators = new ArrayList();
         this.viewHierarchyExporters = new ArrayList();
-        this.threadChecker = io.sentry.util.thread.b.f39249a;
+        this.threadChecker = io.sentry.util.thread.b.f39540a;
         this.traceOptionsRequests = true;
-        this.dateProvider = new io.sentry.util.d(new B1.T(28));
+        this.dateProvider = new io.sentry.util.d(new B1.S(28));
         this.performanceCollectors = new ArrayList();
-        this.compositePerformanceCollector = G0.f37825a;
+        this.compositePerformanceCollector = G0.f38117a;
         this.enableTimeToFullDisplayTracing = false;
-        this.fullyDisplayedReporter = F.f37806b;
+        this.fullyDisplayedReporter = F.f38098b;
         this.connectionStatusProvider = new H0();
         this.enabled = true;
         this.enablePrettySerializationOutput = true;
@@ -294,43 +294,43 @@ public class o2 {
         this.ignoredCheckIns = null;
         this.ignoredSpanOrigins = null;
         this.ignoredTransactions = null;
-        this.backpressureMonitor = io.sentry.backpressure.c.f38624a;
+        this.backpressureMonitor = io.sentry.backpressure.c.f38916a;
         this.enableBackpressureHandling = true;
         this.enableAppStartProfiling = false;
-        this.spanFactory = U0.f37943b;
+        this.spanFactory = U0.f38235b;
         this.profilingTracesHz = 101;
         this.cron = null;
-        this.replayController = I0.f37840c;
+        this.replayController = I0.f38132c;
         this.enableScreenTracking = true;
-        this.defaultScopeType = EnumC2119t1.ISOLATION;
-        this.initPriority = EnumC2090m0.MEDIUM;
+        this.defaultScopeType = EnumC2122t1.ISOLATION;
+        this.initPriority = EnumC2093m0.MEDIUM;
         this.forceInit = false;
         this.globalHubMode = null;
         this.lock = new io.sentry.util.a();
-        this.openTelemetryMode = EnumC2048b2.AUTO;
+        this.openTelemetryMode = EnumC2051b2.AUTO;
         this.captureOpenTelemetryEvents = false;
-        this.versionDetector = X0.f37964a;
-        this.profileLifecycle = EnumC2063f1.MANUAL;
+        this.versionDetector = X0.f38256a;
+        this.profileLifecycle = EnumC2066f1.MANUAL;
         this.startProfilerOnAppStart = false;
-        C2080j2 c2080j2 = new C2080j2();
-        c2080j2.f38827a = false;
-        this.logs = c2080j2;
-        this.socketTagger = S0.f37930a;
+        C2083j2 c2083j2 = new C2083j2();
+        c2083j2.f39116a = false;
+        this.logs = c2083j2;
+        this.socketTagger = S0.f38222a;
         io.sentry.protocol.r rVar = new io.sentry.protocol.r("sentry.java", "8.16.0");
-        rVar.f39036b = "8.16.0";
+        rVar.f39325b = "8.16.0";
         this.experimental = new C();
         s2 s2Var = new s2();
         CopyOnWriteArraySet copyOnWriteArraySet = new CopyOnWriteArraySet();
-        s2Var.f39171c = copyOnWriteArraySet;
+        s2Var.f39460c = copyOnWriteArraySet;
         CopyOnWriteArraySet copyOnWriteArraySet2 = new CopyOnWriteArraySet();
-        s2Var.f39172d = copyOnWriteArraySet2;
-        s2Var.f39173e = r2.MEDIUM;
-        s2Var.f39174f = 1;
-        s2Var.f39175g = 30000L;
-        s2Var.f39176h = com.heytap.mcssdk.constant.a.f25250r;
-        s2Var.f39177i = com.heytap.mcssdk.constant.a.f25239e;
+        s2Var.f39461d = copyOnWriteArraySet2;
+        s2Var.f39462e = r2.MEDIUM;
+        s2Var.f39463f = 1;
+        s2Var.f39464g = 30000L;
+        s2Var.f39465h = com.heytap.mcssdk.constant.a.f24483r;
+        s2Var.f39466i = com.heytap.mcssdk.constant.a.f24472e;
         s2Var.j = true;
-        s2Var.f39178l = false;
+        s2Var.f39467l = false;
         if (!z) {
             copyOnWriteArraySet.add("android.widget.TextView");
             copyOnWriteArraySet2.remove("android.widget.TextView");
@@ -345,37 +345,37 @@ public class o2 {
         }
         this.sessionReplay = s2Var;
         P1 p10 = new P1();
-        p10.f37920a = false;
-        p10.f37921b = true;
-        p10.f37922c = false;
-        p10.f37923d = true;
-        p10.f37924e = true;
-        p10.f37925f = true;
+        p10.f38212a = false;
+        p10.f38213b = true;
+        p10.f38214c = false;
+        p10.f38215d = true;
+        p10.f38216e = true;
+        p10.f38217f = true;
         this.feedbackOptions = p10;
         if (z) {
             return;
         }
-        if (io.sentry.util.f.f39240a || !p152k8.c.o(l10, "io.sentry.opentelemetry.OtelSpanFactory") || (clsR = p152k8.c.r(l10, "io.sentry.opentelemetry.OtelSpanFactory")) == null) {
+        if (io.sentry.util.f.f39531a || !p151k8.c.h(l10, "io.sentry.opentelemetry.OtelSpanFactory") || (clsN = p151k8.c.n(l10, "io.sentry.opentelemetry.OtelSpanFactory")) == null) {
             u10 = new U0(1);
         } else {
             try {
-                Object objNewInstance = clsR.getDeclaredConstructor(null).newInstance(null);
-                if (objNewInstance == null || !(objNewInstance instanceof InterfaceC2070h0)) {
+                Object objNewInstance = clsN.getDeclaredConstructor(null).newInstance(null);
+                if (objNewInstance == null || !(objNewInstance instanceof InterfaceC2073h0)) {
                     u10 = new U0(1);
                 } else {
-                    u10 = (InterfaceC2070h0) objNewInstance;
+                    u10 = (InterfaceC2073h0) objNewInstance;
                 }
             } catch (IllegalAccessException | InstantiationException | NoSuchMethodException | InvocationTargetException unused) {
             }
         }
         setSpanFactory(u10);
-        this.executorService = new io.sentry.internal.debugmeta.c(9);
+        this.executorService = new p037c5.a(9);
         this.integrations.add(new UncaughtExceptionHandlerIntegration());
         this.integrations.add(new ShutdownHookIntegration());
         this.integrations.add(new SpotlightIntegration());
         this.eventProcessors.add(new C0(this));
-        this.eventProcessors.add(new C2093n(this));
-        if (!io.sentry.util.f.f39240a) {
+        this.eventProcessors.add(new C2096n(this));
+        if (!io.sentry.util.f.f39531a) {
             this.eventProcessors.add(new t2());
         }
         setSentryClientName("sentry.java/8.16.0");
@@ -383,12 +383,12 @@ public class o2 {
         S1.d().b("maven:io.sentry:sentry", "8.16.0");
     }
 
-    public static /* synthetic */ C2132y a(o2 o2Var) {
-        return new C2132y(o2Var.dsn);
+    public static /* synthetic */ C2135y a(o2 o2Var) {
+        return new C2135y(o2Var.dsn);
     }
 
-    public static /* synthetic */ C2135z b(o2 o2Var) {
-        return new C2135z((InterfaceC2058e0) o2Var.serializer.a());
+    public static /* synthetic */ C2138z b(o2 o2Var) {
+        return new C2138z((InterfaceC2061e0) o2Var.serializer.a());
     }
 
     public static o2 empty() {
@@ -453,8 +453,8 @@ public class o2 {
         this.inAppIncludes.add(str);
     }
 
-    public void addIntegration(InterfaceC2097o0 interfaceC2097o0) {
-        this.integrations.add(interfaceC2097o0);
+    public void addIntegration(InterfaceC2100o0 interfaceC2100o0) {
+        this.integrations.add(interfaceC2100o0);
     }
 
     public void addOptionsObserver(T t10) {
@@ -486,27 +486,27 @@ public class o2 {
         return this.backpressureMonitor;
     }
 
-    public InterfaceC2056d2 getBeforeBreadcrumb() {
+    public InterfaceC2059d2 getBeforeBreadcrumb() {
         return null;
     }
 
-    public InterfaceC2060e2 getBeforeEnvelopeCallback() {
+    public InterfaceC2063e2 getBeforeEnvelopeCallback() {
         return this.beforeEnvelopeCallback;
     }
 
-    public InterfaceC2064f2 getBeforeSend() {
+    public InterfaceC2067f2 getBeforeSend() {
         return null;
     }
 
-    public InterfaceC2064f2 getBeforeSendFeedback() {
+    public InterfaceC2067f2 getBeforeSendFeedback() {
         return null;
     }
 
-    public InterfaceC2068g2 getBeforeSendReplay() {
+    public InterfaceC2071g2 getBeforeSendReplay() {
         return null;
     }
 
-    public InterfaceC2072h2 getBeforeSendTransaction() {
+    public InterfaceC2075h2 getBeforeSendTransaction() {
         return null;
     }
 
@@ -534,7 +534,7 @@ public class o2 {
         return this.clientReportRecorder;
     }
 
-    public InterfaceC2081k getCompositePerformanceCollector() {
+    public InterfaceC2084k getCompositePerformanceCollector() {
         return this.compositePerformanceCollector;
     }
 
@@ -554,7 +554,7 @@ public class o2 {
         return this.continuousProfiler;
     }
 
-    public C2076i2 getCron() {
+    public C2079i2 getCron() {
         return this.cron;
     }
 
@@ -566,7 +566,7 @@ public class o2 {
         return this.debugMetaLoader;
     }
 
-    public EnumC2119t1 getDefaultScopeType() {
+    public EnumC2122t1 getDefaultScopeType() {
         return this.defaultScopeType;
     }
 
@@ -603,7 +603,7 @@ public class o2 {
         return this.eventProcessors;
     }
 
-    public InterfaceC2050c0 getExecutorService() {
+    public InterfaceC2053c0 getExecutorService() {
         return this.executorService;
     }
 
@@ -663,29 +663,29 @@ public class o2 {
         return this.inAppIncludes;
     }
 
-    public EnumC2090m0 getInitPriority() {
+    public EnumC2093m0 getInitPriority() {
         return this.initPriority;
     }
 
-    public EnumC2094n0 getInstrumenter() {
+    public EnumC2097n0 getInstrumenter() {
         return this.instrumenter;
     }
 
-    public List<InterfaceC2097o0> getIntegrations() {
+    public List<InterfaceC2100o0> getIntegrations() {
         return this.integrations;
     }
 
     public I2 getInternalTracesSampler() {
         if (this.internalTracesSampler == null) {
-            C2109q c2109qA = this.lock.a();
+            C2112q c2112qA = this.lock.a();
             try {
                 if (this.internalTracesSampler == null) {
                     this.internalTracesSampler = new I2(this);
                 }
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th) {
                 try {
-                    c2109qA.close();
+                    c2112qA.close();
                 } catch (Throwable th2) {
                     th.addSuppressed(th2);
                 }
@@ -699,7 +699,7 @@ public class o2 {
         return this.logger;
     }
 
-    public C2080j2 getLogs() {
+    public C2083j2 getLogs() {
         return this.logs;
     }
 
@@ -723,7 +723,7 @@ public class o2 {
         return this.maxQueueSize;
     }
 
-    public EnumC2092m2 getMaxRequestBodySize() {
+    public EnumC2095m2 getMaxRequestBodySize() {
         return this.maxRequestBodySize;
     }
 
@@ -739,7 +739,7 @@ public class o2 {
         return this.modulesLoader;
     }
 
-    public EnumC2048b2 getOpenTelemetryMode() {
+    public EnumC2051b2 getOpenTelemetryMode() {
         return this.openTelemetryMode;
     }
 
@@ -759,7 +759,7 @@ public class o2 {
         return this.performanceCollectors;
     }
 
-    public EnumC2063f1 getProfileLifecycle() {
+    public EnumC2066f1 getProfileLifecycle() {
         return this.profileLifecycle;
     }
 
@@ -771,7 +771,7 @@ public class o2 {
         return this.profilesSampleRate;
     }
 
-    public InterfaceC2084k2 getProfilesSampler() {
+    public InterfaceC2087k2 getProfilesSampler() {
         return null;
     }
 
@@ -791,7 +791,7 @@ public class o2 {
         return this.proguardUuid;
     }
 
-    public C2088l2 getProxy() {
+    public C2091l2 getProxy() {
         return this.proxy;
     }
 
@@ -803,7 +803,7 @@ public class o2 {
         return this.release;
     }
 
-    public InterfaceC2079j1 getReplayController() {
+    public InterfaceC2082j1 getReplayController() {
         return this.replayController;
     }
 
@@ -823,8 +823,8 @@ public class o2 {
         return this.sentryClientName;
     }
 
-    public InterfaceC2058e0 getSerializer() {
-        return (InterfaceC2058e0) this.serializer.a();
+    public InterfaceC2061e0 getSerializer() {
+        return (InterfaceC2061e0) this.serializer.a();
     }
 
     public String getServerName() {
@@ -847,11 +847,11 @@ public class o2 {
         return this.shutdownTimeoutMillis;
     }
 
-    public InterfaceC2062f0 getSocketTagger() {
+    public InterfaceC2065f0 getSocketTagger() {
         return this.socketTagger;
     }
 
-    public InterfaceC2070h0 getSpanFactory() {
+    public InterfaceC2073h0 getSpanFactory() {
         return this.spanFactory;
     }
 
@@ -884,11 +884,11 @@ public class o2 {
         return null;
     }
 
-    public InterfaceC2078j0 getTransactionProfiler() {
+    public InterfaceC2081j0 getTransactionProfiler() {
         return this.transactionProfiler;
     }
 
-    public InterfaceC2082k0 getTransportFactory() {
+    public InterfaceC2085k0 getTransportFactory() {
         return this.transportFactory;
     }
 
@@ -896,7 +896,7 @@ public class o2 {
         return this.transportGate;
     }
 
-    public InterfaceC2086l0 getVersionDetector() {
+    public InterfaceC2089l0 getVersionDetector() {
         return this.versionDetector;
     }
 
@@ -1046,39 +1046,39 @@ public class o2 {
     }
 
     public void merge(D d9) {
-        String str = d9.f37766a;
+        String str = d9.f38058a;
         if (str != null) {
             setDsn(str);
         }
-        String str2 = d9.f37767b;
+        String str2 = d9.f38059b;
         if (str2 != null) {
             setEnvironment(str2);
         }
-        String str3 = d9.f37768c;
+        String str3 = d9.f38060c;
         if (str3 != null) {
             setRelease(str3);
         }
-        String str4 = d9.f37769d;
+        String str4 = d9.f38061d;
         if (str4 != null) {
             setDist(str4);
         }
-        String str5 = d9.f37770e;
+        String str5 = d9.f38062e;
         if (str5 != null) {
             setServerName(str5);
         }
-        C2088l2 c2088l2 = d9.f37776m;
-        if (c2088l2 != null) {
-            setProxy(c2088l2);
+        C2091l2 c2091l2 = d9.f38068m;
+        if (c2091l2 != null) {
+            setProxy(c2091l2);
         }
-        Boolean bool = d9.f37771f;
+        Boolean bool = d9.f38063f;
         if (bool != null) {
             setEnableUncaughtExceptionHandler(bool.booleanValue());
         }
-        Boolean bool2 = d9.f37785v;
+        Boolean bool2 = d9.f38077v;
         if (bool2 != null) {
             setPrintUncaughtStackTrace(bool2.booleanValue());
         }
-        Double d10 = d9.f37774i;
+        Double d10 = d9.f38066i;
         if (d10 != null) {
             setTracesSampleRate(d10);
         }
@@ -1086,15 +1086,15 @@ public class o2 {
         if (d11 != null) {
             setProfilesSampleRate(d11);
         }
-        Boolean bool3 = d9.f37772g;
+        Boolean bool3 = d9.f38064g;
         if (bool3 != null) {
             setDebug(bool3.booleanValue());
         }
-        Boolean bool4 = d9.f37773h;
+        Boolean bool4 = d9.f38065h;
         if (bool4 != null) {
             setEnableDeduplication(bool4.booleanValue());
         }
-        Boolean bool5 = d9.f37786w;
+        Boolean bool5 = d9.f38078w;
         if (bool5 != null) {
             setSendClientReports(bool5.booleanValue());
         }
@@ -1102,41 +1102,41 @@ public class o2 {
         if (bool6 != null) {
             setForceInit(bool6.booleanValue());
         }
-        for (Map.Entry entry : new HashMap(d9.f37775l).entrySet()) {
+        for (Map.Entry entry : new HashMap(d9.f38067l).entrySet()) {
             this.tags.put((String) entry.getKey(), (String) entry.getValue());
         }
-        Iterator it = new ArrayList(d9.f37778o).iterator();
+        Iterator it = new ArrayList(d9.f38070o).iterator();
         while (it.hasNext()) {
             addInAppInclude((String) it.next());
         }
-        Iterator it2 = new ArrayList(d9.f37777n).iterator();
+        Iterator it2 = new ArrayList(d9.f38069n).iterator();
         while (it2.hasNext()) {
             addInAppExclude((String) it2.next());
         }
-        Iterator it3 = new HashSet(d9.f37783t).iterator();
+        Iterator it3 = new HashSet(d9.f38075t).iterator();
         while (it3.hasNext()) {
             addIgnoredExceptionForType((Class) it3.next());
         }
-        if (d9.f37779p != null) {
-            setTracePropagationTargets(new ArrayList(d9.f37779p));
+        if (d9.f38071p != null) {
+            setTracePropagationTargets(new ArrayList(d9.f38071p));
         }
-        Iterator it4 = new ArrayList(d9.f37780q).iterator();
+        Iterator it4 = new ArrayList(d9.f38072q).iterator();
         while (it4.hasNext()) {
             addContextTag((String) it4.next());
         }
-        String str6 = d9.f37781r;
+        String str6 = d9.f38073r;
         if (str6 != null) {
             setProguardUuid(str6);
         }
-        Long l10 = d9.f37782s;
+        Long l10 = d9.f38074s;
         if (l10 != null) {
             setIdleTimeout(l10);
         }
-        Iterator it5 = d9.f37787x.iterator();
+        Iterator it5 = d9.f38079x.iterator();
         while (it5.hasNext()) {
             addBundleId((String) it5.next());
         }
-        Boolean bool7 = d9.f37788y;
+        Boolean bool7 = d9.f38080y;
         if (bool7 != null) {
             setEnabled(bool7.booleanValue());
         }
@@ -1144,75 +1144,75 @@ public class o2 {
         if (bool8 != null) {
             setEnablePrettySerializationOutput(bool8.booleanValue());
         }
-        Boolean bool9 = d9.f37760F;
+        Boolean bool9 = d9.f38052F;
         if (bool9 != null) {
             setSendModules(bool9.booleanValue());
         }
-        if (d9.f37758D != null) {
-            setIgnoredCheckIns(new ArrayList(d9.f37758D));
+        if (d9.f38050D != null) {
+            setIgnoredCheckIns(new ArrayList(d9.f38050D));
         }
-        if (d9.f37759E != null) {
-            setIgnoredTransactions(new ArrayList(d9.f37759E));
+        if (d9.f38051E != null) {
+            setIgnoredTransactions(new ArrayList(d9.f38051E));
         }
-        if (d9.f37784u != null) {
-            setIgnoredErrors(new ArrayList(d9.f37784u));
+        if (d9.f38076u != null) {
+            setIgnoredErrors(new ArrayList(d9.f38076u));
         }
-        Boolean bool10 = d9.f37762H;
+        Boolean bool10 = d9.f38054H;
         if (bool10 != null) {
             setEnableBackpressureHandling(bool10.booleanValue());
         }
-        EnumC2092m2 enumC2092m2 = d9.k;
-        if (enumC2092m2 != null) {
-            setMaxRequestBodySize(enumC2092m2);
+        EnumC2095m2 enumC2095m2 = d9.k;
+        if (enumC2095m2 != null) {
+            setMaxRequestBodySize(enumC2095m2);
         }
-        Boolean bool11 = d9.f37761G;
+        Boolean bool11 = d9.f38053G;
         if (bool11 != null) {
             setSendDefaultPii(bool11.booleanValue());
         }
-        Boolean bool12 = d9.f37764K;
+        Boolean bool12 = d9.f38056K;
         if (bool12 != null) {
             setCaptureOpenTelemetryEvents(bool12.booleanValue());
         }
-        Boolean bool13 = d9.f37755A;
+        Boolean bool13 = d9.f38047A;
         if (bool13 != null) {
             setEnableSpotlight(bool13.booleanValue());
         }
-        String str7 = d9.f37757C;
+        String str7 = d9.f38049C;
         if (str7 != null) {
             setSpotlightConnectionUrl(str7);
         }
-        Boolean bool14 = d9.f37763I;
+        Boolean bool14 = d9.f38055I;
         if (bool14 != null) {
             setGlobalHubMode(bool14);
         }
-        if (d9.f37765L != null) {
+        if (d9.f38057L != null) {
             if (getCron() == null) {
-                setCron(d9.f37765L);
+                setCron(d9.f38057L);
             } else {
-                if (d9.f37765L.f38780a != null) {
-                    getCron().f38780a = d9.f37765L.f38780a;
+                if (d9.f38057L.f39068a != null) {
+                    getCron().f39068a = d9.f38057L.f39068a;
                 }
-                if (d9.f37765L.f38781b != null) {
-                    getCron().f38781b = d9.f37765L.f38781b;
+                if (d9.f38057L.f39069b != null) {
+                    getCron().f39069b = d9.f38057L.f39069b;
                 }
-                if (d9.f37765L.f38782c != null) {
-                    getCron().f38782c = d9.f37765L.f38782c;
+                if (d9.f38057L.f39070c != null) {
+                    getCron().f39070c = d9.f38057L.f39070c;
                 }
-                if (d9.f37765L.f38783d != null) {
-                    getCron().f38783d = d9.f37765L.f38783d;
+                if (d9.f38057L.f39071d != null) {
+                    getCron().f39071d = d9.f38057L.f39071d;
                 }
-                if (d9.f37765L.f38784e != null) {
-                    getCron().f38784e = d9.f37765L.f38784e;
+                if (d9.f38057L.f39072e != null) {
+                    getCron().f39072e = d9.f38057L.f39072e;
                 }
             }
         }
-        if (d9.f37756B != null) {
-            getLogs().f38827a = d9.f37756B.booleanValue();
+        if (d9.f38048B != null) {
+            getLogs().f39116a = d9.f38048B.booleanValue();
         }
     }
 
-    public C2132y retrieveParsedDsn() throws IllegalArgumentException {
-        return (C2132y) this.parsedDsn.a();
+    public C2135y retrieveParsedDsn() throws IllegalArgumentException {
+        return (C2135y) this.parsedDsn.a();
     }
 
     public void setAttachServerName(boolean z) {
@@ -1231,8 +1231,8 @@ public class o2 {
         this.backpressureMonitor = bVar;
     }
 
-    public void setBeforeEnvelopeCallback(InterfaceC2060e2 interfaceC2060e2) {
-        this.beforeEnvelopeCallback = interfaceC2060e2;
+    public void setBeforeEnvelopeCallback(InterfaceC2063e2 interfaceC2063e2) {
+        this.beforeEnvelopeCallback = interfaceC2063e2;
     }
 
     public void setCacheDirPath(String str) {
@@ -1243,27 +1243,27 @@ public class o2 {
         this.captureOpenTelemetryEvents = z;
     }
 
-    public void setCompositePerformanceCollector(InterfaceC2081k interfaceC2081k) {
-        this.compositePerformanceCollector = interfaceC2081k;
+    public void setCompositePerformanceCollector(InterfaceC2084k interfaceC2084k) {
+        this.compositePerformanceCollector = interfaceC2084k;
     }
 
     public void setConnectionStatusProvider(N n4) {
         this.connectionStatusProvider = n4;
     }
 
-    public void setConnectionTimeoutMillis(int i10) {
-        this.connectionTimeoutMillis = i10;
+    public void setConnectionTimeoutMillis(int i7) {
+        this.connectionTimeoutMillis = i7;
     }
 
     public void setContinuousProfiler(O o5) {
-        if (this.continuousProfiler != I0.f37838a || o5 == null) {
+        if (this.continuousProfiler != I0.f38130a || o5 == null) {
             return;
         }
         this.continuousProfiler = o5;
     }
 
-    public void setCron(C2076i2 c2076i2) {
-        this.cron = c2076i2;
+    public void setCron(C2079i2 c2079i2) {
+        this.cron = c2079i2;
     }
 
     public void setDateProvider(H1 h5) {
@@ -1276,13 +1276,13 @@ public class o2 {
 
     public void setDebugMetaLoader(io.sentry.internal.debugmeta.a aVar) {
         if (aVar == null) {
-            aVar = io.sentry.internal.debugmeta.b.f38806a;
+            aVar = io.sentry.internal.debugmeta.b.f39094a;
         }
         this.debugMetaLoader = aVar;
     }
 
-    public void setDefaultScopeType(EnumC2119t1 enumC2119t1) {
-        this.defaultScopeType = enumC2119t1;
+    public void setDefaultScopeType(EnumC2122t1 enumC2122t1) {
+        this.defaultScopeType = enumC2122t1;
     }
 
     public void setDiagnosticLevel(U1 u10) {
@@ -1303,27 +1303,27 @@ public class o2 {
     public void setDsn(String str) {
         this.dsn = str;
         io.sentry.util.d dVar = this.parsedDsn;
-        C2109q c2109qA = dVar.f39237c.a();
+        C2112q c2112qA = dVar.f39528c.a();
         String string = null;
         try {
-            dVar.f39235a = null;
-            c2109qA.close();
+            dVar.f39526a = null;
+            c2112qA.close();
             String str2 = this.dsn;
             S s10 = this.logger;
-            Charset charset = io.sentry.util.j.f39246a;
+            Charset charset = io.sentry.util.j.f39537a;
             if (str2 != null && !str2.isEmpty()) {
                 try {
-                    string = new StringBuilder(new BigInteger(1, MessageDigest.getInstance("SHA-1").digest(str2.getBytes(io.sentry.util.j.f39246a))).toString(16)).toString();
+                    string = new StringBuilder(new BigInteger(1, MessageDigest.getInstance("SHA-1").digest(str2.getBytes(io.sentry.util.j.f39537a))).toString(16)).toString();
                 } catch (NoSuchAlgorithmException e5) {
-                    s10.h(U1.INFO, "SHA-1 isn't available to calculate the hash.", e5);
+                    s10.f(U1.INFO, "SHA-1 isn't available to calculate the hash.", e5);
                 } catch (Throwable th) {
-                    s10.l(U1.INFO, "string: %s could not calculate its hash", th, str2);
+                    s10.k(U1.INFO, "string: %s could not calculate its hash", th, str2);
                 }
             }
             this.dsnHash = string;
         } catch (Throwable th2) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th3) {
                 th2.addSuppressed(th3);
             }
@@ -1393,7 +1393,7 @@ public class o2 {
 
     public void setEnvelopeDiskCache(io.sentry.cache.d dVar) {
         if (dVar == null) {
-            dVar = io.sentry.transport.i.f39203a;
+            dVar = io.sentry.transport.i.f39492a;
         }
         this.envelopeDiskCache = dVar;
     }
@@ -1401,7 +1401,7 @@ public class o2 {
     public void setEnvelopeReader(P p10) {
         io.sentry.util.d dVar = this.envelopeReader;
         if (p10 == null) {
-            p10 = J0.f37858a;
+            p10 = J0.f38150a;
         }
         dVar.b(p10);
     }
@@ -1410,15 +1410,15 @@ public class o2 {
         this.environment = str;
     }
 
-    public void setExecutorService(InterfaceC2050c0 interfaceC2050c0) {
-        if (interfaceC2050c0 != null) {
-            this.executorService = interfaceC2050c0;
+    public void setExecutorService(InterfaceC2053c0 interfaceC2053c0) {
+        if (interfaceC2053c0 != null) {
+            this.executorService = interfaceC2053c0;
         }
     }
 
     public void setFatalLogger(S s10) {
         if (s10 == null) {
-            s10 = L0.f37878a;
+            s10 = L0.f38170a;
         }
         this.fatalLogger = s10;
     }
@@ -1508,51 +1508,57 @@ public class o2 {
         this.ignoredTransactions = arrayList;
     }
 
-    public void setInitPriority(EnumC2090m0 enumC2090m0) {
-        this.initPriority = enumC2090m0;
+    public void setInitPriority(EnumC2093m0 enumC2093m0) {
+        this.initPriority = enumC2093m0;
     }
 
     @Deprecated
-    public void setInstrumenter(EnumC2094n0 enumC2094n0) {
-        this.instrumenter = enumC2094n0;
+    public void setInstrumenter(EnumC2097n0 enumC2097n0) {
+        this.instrumenter = enumC2097n0;
     }
 
     public void setLogger(S s10) {
-        this.logger = s10 == null ? L0.f37878a : new p279t8.a(8, this, s10);
+        S cVar;
+        if (s10 == null) {
+            cVar = L0.f38170a;
+        } else {
+            cVar = new io.sentry.internal.debugmeta.c(this, s10, false, 8);
+        }
+        this.logger = cVar;
     }
 
-    public void setLogs(C2080j2 c2080j2) {
-        this.logs = c2080j2;
+    public void setLogs(C2083j2 c2083j2) {
+        this.logs = c2083j2;
     }
 
     public void setMaxAttachmentSize(long j) {
         this.maxAttachmentSize = j;
     }
 
-    public void setMaxBreadcrumbs(int i10) {
-        this.maxBreadcrumbs = i10;
+    public void setMaxBreadcrumbs(int i7) {
+        this.maxBreadcrumbs = i7;
     }
 
-    public void setMaxCacheItems(int i10) {
-        this.maxCacheItems = i10;
+    public void setMaxCacheItems(int i7) {
+        this.maxCacheItems = i7;
     }
 
-    public void setMaxDepth(int i10) {
-        this.maxDepth = i10;
+    public void setMaxDepth(int i7) {
+        this.maxDepth = i7;
     }
 
-    public void setMaxQueueSize(int i10) {
-        if (i10 > 0) {
-            this.maxQueueSize = i10;
+    public void setMaxQueueSize(int i7) {
+        if (i7 > 0) {
+            this.maxQueueSize = i7;
         }
     }
 
-    public void setMaxRequestBodySize(EnumC2092m2 enumC2092m2) {
-        this.maxRequestBodySize = enumC2092m2;
+    public void setMaxRequestBodySize(EnumC2095m2 enumC2095m2) {
+        this.maxRequestBodySize = enumC2095m2;
     }
 
-    public void setMaxSpans(int i10) {
-        this.maxSpans = i10;
+    public void setMaxSpans(int i7) {
+        this.maxSpans = i7;
     }
 
     public void setMaxTraceFileSize(long j) {
@@ -1561,29 +1567,29 @@ public class o2 {
 
     public void setModulesLoader(io.sentry.internal.modules.a aVar) {
         if (aVar == null) {
-            aVar = io.sentry.internal.modules.e.f38823a;
+            aVar = io.sentry.internal.modules.e.f39112a;
         }
         this.modulesLoader = aVar;
     }
 
-    public void setOpenTelemetryMode(EnumC2048b2 enumC2048b2) {
-        this.openTelemetryMode = enumC2048b2;
+    public void setOpenTelemetryMode(EnumC2051b2 enumC2051b2) {
+        this.openTelemetryMode = enumC2051b2;
     }
 
     public void setPrintUncaughtStackTrace(boolean z) {
         this.printUncaughtStackTrace = z;
     }
 
-    public void setProfileLifecycle(EnumC2063f1 enumC2063f1) {
-        this.profileLifecycle = enumC2063f1;
-        if (enumC2063f1 != EnumC2063f1.TRACE || isTracingEnabled()) {
+    public void setProfileLifecycle(EnumC2066f1 enumC2066f1) {
+        this.profileLifecycle = enumC2066f1;
+        if (enumC2066f1 != EnumC2066f1.TRACE || isTracingEnabled()) {
             return;
         }
-        this.logger.l(U1.WARNING, "Profiling lifecycle is set to TRACE but tracing is disabled. Profiling will not be started automatically.", new Object[0]);
+        this.logger.k(U1.WARNING, "Profiling lifecycle is set to TRACE but tracing is disabled. Profiling will not be started automatically.", new Object[0]);
     }
 
     public void setProfileSessionSampleRate(Double d9) {
-        if (android.support.v4.media.session.f.D(d9, true)) {
+        if (io.sentry.config.a.w(d9, true)) {
             this.profileSessionSampleRate = d9;
             return;
         }
@@ -1591,42 +1597,42 @@ public class o2 {
     }
 
     public void setProfilesSampleRate(Double d9) {
-        if (android.support.v4.media.session.f.D(d9, true)) {
+        if (io.sentry.config.a.w(d9, true)) {
             this.profilesSampleRate = d9;
             return;
         }
         throw new IllegalArgumentException("The value " + d9 + " is not valid. Use null to disable or values between 0.0 and 1.0.");
     }
 
-    public void setProfilingTracesHz(int i10) {
-        this.profilingTracesHz = i10;
+    public void setProfilingTracesHz(int i7) {
+        this.profilingTracesHz = i7;
     }
 
     public void setProguardUuid(String str) {
         this.proguardUuid = str;
     }
 
-    public void setProxy(C2088l2 c2088l2) {
-        this.proxy = c2088l2;
+    public void setProxy(C2091l2 c2091l2) {
+        this.proxy = c2091l2;
     }
 
-    public void setReadTimeoutMillis(int i10) {
-        this.readTimeoutMillis = i10;
+    public void setReadTimeoutMillis(int i7) {
+        this.readTimeoutMillis = i7;
     }
 
     public void setRelease(String str) {
         this.release = str;
     }
 
-    public void setReplayController(InterfaceC2079j1 interfaceC2079j1) {
-        if (interfaceC2079j1 == null) {
-            interfaceC2079j1 = I0.f37840c;
+    public void setReplayController(InterfaceC2082j1 interfaceC2082j1) {
+        if (interfaceC2082j1 == null) {
+            interfaceC2082j1 = I0.f38132c;
         }
-        this.replayController = interfaceC2079j1;
+        this.replayController = interfaceC2082j1;
     }
 
     public void setSampleRate(Double d9) {
-        if (android.support.v4.media.session.f.D(d9, true)) {
+        if (io.sentry.config.a.w(d9, true)) {
             this.sampleRate = d9;
             return;
         }
@@ -1645,7 +1651,7 @@ public class o2 {
     public void setSendClientReports(boolean z) {
         this.sendClientReports = z;
         if (z) {
-            this.clientReportRecorder = new I7.g(this);
+            this.clientReportRecorder = new A0.w(this);
         } else {
             this.clientReportRecorder = new Q4.a();
         }
@@ -1663,12 +1669,12 @@ public class o2 {
         this.sentryClientName = str;
     }
 
-    public void setSerializer(InterfaceC2058e0 interfaceC2058e0) {
+    public void setSerializer(InterfaceC2061e0 interfaceC2061e0) {
         io.sentry.util.d dVar = this.serializer;
-        if (interfaceC2058e0 == null) {
-            interfaceC2058e0 = R0.f37928a;
+        if (interfaceC2061e0 == null) {
+            interfaceC2061e0 = R0.f38220a;
         }
-        dVar.b(interfaceC2058e0);
+        dVar.b(interfaceC2061e0);
     }
 
     public void setServerName(String str) {
@@ -1691,15 +1697,15 @@ public class o2 {
         this.shutdownTimeoutMillis = j;
     }
 
-    public void setSocketTagger(InterfaceC2062f0 interfaceC2062f0) {
-        if (interfaceC2062f0 == null) {
-            interfaceC2062f0 = S0.f37930a;
+    public void setSocketTagger(InterfaceC2065f0 interfaceC2065f0) {
+        if (interfaceC2065f0 == null) {
+            interfaceC2065f0 = S0.f38222a;
         }
-        this.socketTagger = interfaceC2062f0;
+        this.socketTagger = interfaceC2065f0;
     }
 
-    public void setSpanFactory(InterfaceC2070h0 interfaceC2070h0) {
-        this.spanFactory = interfaceC2070h0;
+    public void setSpanFactory(InterfaceC2073h0 interfaceC2073h0) {
+        this.spanFactory = interfaceC2073h0;
     }
 
     public void setSpotlightConnectionUrl(String str) {
@@ -1753,36 +1759,36 @@ public class o2 {
     }
 
     public void setTracesSampleRate(Double d9) {
-        if (android.support.v4.media.session.f.D(d9, true)) {
+        if (io.sentry.config.a.w(d9, true)) {
             this.tracesSampleRate = d9;
             return;
         }
         throw new IllegalArgumentException("The value " + d9 + " is not valid. Use null to disable or values between 0.0 and 1.0.");
     }
 
-    public void setTransactionProfiler(InterfaceC2078j0 interfaceC2078j0) {
-        if (this.transactionProfiler != I0.f37842e || interfaceC2078j0 == null) {
+    public void setTransactionProfiler(InterfaceC2081j0 interfaceC2081j0) {
+        if (this.transactionProfiler != I0.f38134e || interfaceC2081j0 == null) {
             return;
         }
-        this.transactionProfiler = interfaceC2078j0;
+        this.transactionProfiler = interfaceC2081j0;
     }
 
-    public void setTransportFactory(InterfaceC2082k0 interfaceC2082k0) {
-        if (interfaceC2082k0 == null) {
-            interfaceC2082k0 = W0.f37956a;
+    public void setTransportFactory(InterfaceC2085k0 interfaceC2085k0) {
+        if (interfaceC2085k0 == null) {
+            interfaceC2085k0 = W0.f38248a;
         }
-        this.transportFactory = interfaceC2082k0;
+        this.transportFactory = interfaceC2085k0;
     }
 
     public void setTransportGate(io.sentry.transport.h hVar) {
         if (hVar == null) {
-            hVar = io.sentry.transport.k.f39205a;
+            hVar = io.sentry.transport.k.f39494a;
         }
         this.transportGate = hVar;
     }
 
-    public void setVersionDetector(InterfaceC2086l0 interfaceC2086l0) {
-        this.versionDetector = interfaceC2086l0;
+    public void setVersionDetector(InterfaceC2089l0 interfaceC2089l0) {
+        this.versionDetector = interfaceC2089l0;
     }
 
     public void setViewHierarchyExporters(List<ComposeViewHierarchyExporter> list) {
@@ -1790,22 +1796,22 @@ public class o2 {
         this.viewHierarchyExporters.addAll(list);
     }
 
-    public void setBeforeBreadcrumb(InterfaceC2056d2 interfaceC2056d2) {
+    public void setBeforeBreadcrumb(InterfaceC2059d2 interfaceC2059d2) {
     }
 
-    public void setBeforeSend(InterfaceC2064f2 interfaceC2064f2) {
+    public void setBeforeSend(InterfaceC2067f2 interfaceC2067f2) {
     }
 
-    public void setBeforeSendFeedback(InterfaceC2064f2 interfaceC2064f2) {
+    public void setBeforeSendFeedback(InterfaceC2067f2 interfaceC2067f2) {
     }
 
-    public void setBeforeSendReplay(InterfaceC2068g2 interfaceC2068g2) {
+    public void setBeforeSendReplay(InterfaceC2071g2 interfaceC2071g2) {
     }
 
-    public void setBeforeSendTransaction(InterfaceC2072h2 interfaceC2072h2) {
+    public void setBeforeSendTransaction(InterfaceC2075h2 interfaceC2075h2) {
     }
 
-    public void setProfilesSampler(InterfaceC2084k2 interfaceC2084k2) {
+    public void setProfilesSampler(InterfaceC2087k2 interfaceC2087k2) {
     }
 
     public void setTracesSampler(n2 n2Var) {

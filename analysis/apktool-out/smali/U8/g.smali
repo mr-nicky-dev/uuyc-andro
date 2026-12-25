@@ -1,10 +1,10 @@
 .class public final LU8/g;
-.super Lm5/d;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LF/h;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final a:LU8/g;
+.field public static final c:LU8/g;
 
 
 # direct methods
@@ -21,7 +21,7 @@
     .line 4
     .line 5
     .line 6
-    sput-object v0, LU8/g;->a:LU8/g;
+    sput-object v0, LU8/g;->c:LU8/g;
 
     .line 7
     .line 8

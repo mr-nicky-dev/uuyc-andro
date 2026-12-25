@@ -1,71 +1,79 @@
 package Of;
 
-import java.security.KeyStore;
-import java.security.KeyStoreException;
-import java.security.NoSuchAlgorithmException;
-import java.security.NoSuchProviderException;
-import java.security.Provider;
-import java.util.Arrays;
-import java.util.List;
-import javax.net.ssl.SSLContext;
-import javax.net.ssl.SSLSocket;
-import javax.net.ssl.TrustManager;
-import javax.net.ssl.TrustManagerFactory;
-import javax.net.ssl.X509TrustManager;
-import org.bouncycastle.jsse.provider.BouncyCastleJsseProvider;
+import Qe.k;
+import Wf.C0918j;
+import java.io.IOException;
+import java.net.ProtocolException;
+import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class e extends n {
+public final class e extends b {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final boolean f11165d;
+    public long f10780d;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Provider f11166c = new BouncyCastleJsseProvider();
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ h f10781e;
 
-    static {
-        boolean z = false;
-        try {
-            Class.forName("org.bouncycastle.jsse.provider.BouncyCastleJsseProvider", false, d.class.getClassLoader());
-            z = true;
-        } catch (ClassNotFoundException unused) {
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public e(h hVar, long j) {
+        super(hVar);
+        this.f10781e = hVar;
+        this.f10780d = j;
+        if (j == 0) {
+            c();
         }
-        f11165d = z;
     }
 
-    @Override // Of.n
-    public final void d(SSLSocket sSLSocket, String str, List list) {
-        Oe.k.e(list, "protocols");
-    }
-
-    @Override // Of.n
-    public final String f(SSLSocket sSLSocket) {
-        return null;
-    }
-
-    @Override // Of.n
-    public final SSLContext k() throws NoSuchAlgorithmException {
-        SSLContext sSLContext = SSLContext.getInstance("TLS", this.f11166c);
-        Oe.k.d(sSLContext, "getInstance(\"TLS\", provider)");
-        return sSLContext;
-    }
-
-    @Override // Of.n
-    public final X509TrustManager m() throws NoSuchAlgorithmException, KeyStoreException, NoSuchProviderException {
-        TrustManagerFactory trustManagerFactory = TrustManagerFactory.getInstance("PKIX", "BCJSSE");
-        trustManagerFactory.init((KeyStore) null);
-        TrustManager[] trustManagers = trustManagerFactory.getTrustManagers();
-        Oe.k.b(trustManagers);
-        if (trustManagers.length == 1) {
-            TrustManager trustManager = trustManagers[0];
-            if (trustManager instanceof X509TrustManager) {
-                Oe.k.c(trustManager, "null cannot be cast to non-null type javax.net.ssl.X509TrustManager");
-                return (X509TrustManager) trustManager;
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+        boolean zT;
+        if (this.f10771b) {
+            return;
+        }
+        if (this.f10780d != 0) {
+            TimeUnit timeUnit = TimeUnit.MILLISECONDS;
+            byte[] bArr = Jf.b.f8577a;
+            k.e(timeUnit, "timeUnit");
+            try {
+                zT = Jf.b.t(this, 100);
+            } catch (IOException unused) {
+                zT = false;
+            }
+            if (!zT) {
+                this.f10781e.f10788b.k();
+                c();
             }
         }
-        String string = Arrays.toString(trustManagers);
-        Oe.k.d(string, "toString(this)");
-        throw new IllegalStateException("Unexpected default trust managers: ".concat(string).toString());
+        this.f10771b = true;
+    }
+
+    @Override // Of.b, Wf.G
+    public final long f0(C0918j c0918j, long j) throws IOException {
+        k.e(c0918j, "sink");
+        if (j < 0) {
+            throw new IllegalArgumentException(H.b.f(j, "byteCount < 0: ").toString());
+        }
+        if (this.f10771b) {
+            throw new IllegalStateException("closed");
+        }
+        long j10 = this.f10780d;
+        if (j10 == 0) {
+            return -1L;
+        }
+        long jF0 = super.f0(c0918j, Math.min(j10, j));
+        if (jF0 == -1) {
+            this.f10781e.f10788b.k();
+            ProtocolException protocolException = new ProtocolException("unexpected end of stream");
+            c();
+            throw protocolException;
+        }
+        long j11 = this.f10780d - jF0;
+        this.f10780d = j11;
+        if (j11 == 0) {
+            c();
+        }
+        return jF0;
     }
 }

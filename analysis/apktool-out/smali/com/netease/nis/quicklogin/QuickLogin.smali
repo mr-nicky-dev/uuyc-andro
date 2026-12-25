@@ -1,6 +1,6 @@
 .class public Lcom/netease/nis/quicklogin/QuickLogin;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -126,39 +126,39 @@
     if-eqz v2, :cond_2
 
     .line 67
-    new-instance v3, LDc/a;
+    new-instance v3, LFc/a;
 
     .line 68
     invoke-direct {v3}, Ljava/lang/Object;-><init>()V
 
     .line 69
-    iput-boolean v0, v3, LDc/a;->d:Z
+    iput-boolean v0, v3, LFc/a;->d:Z
 
     .line 70
     iget-object v0, p0, Lcom/netease/nis/quicklogin/QuickLogin;->h:Ljava/lang/String;
 
     .line 71
-    iput-object v0, v3, LDc/a;->b:Ljava/lang/String;
+    iput-object v0, v3, LFc/a;->b:Ljava/lang/String;
 
     .line 72
     iget-object v0, p0, Lcom/netease/nis/quicklogin/QuickLogin;->i:Ljava/lang/String;
 
     .line 73
-    iput-object v0, v3, LDc/a;->a:Ljava/lang/String;
+    iput-object v0, v3, LFc/a;->a:Ljava/lang/String;
 
     .line 74
-    iput-object v1, v3, LDc/a;->e:Ljava/lang/Object;
+    iput-object v1, v3, LFc/a;->e:Ljava/lang/Object;
 
     .line 75
     iget p0, p0, Lcom/netease/nis/quicklogin/QuickLogin;->e:I
 
     .line 76
-    iput p0, v3, LDc/a;->c:I
+    iput p0, v3, LFc/a;->c:I
 
     .line 77
     new-instance p0, Lcom/netease/nis/quicklogin/d;
 
-    invoke-direct {p0, v2, v3}, Lcom/netease/nis/quicklogin/d;-><init>(Landroid/content/Context;LDc/a;)V
+    invoke-direct {p0, v2, v3}, Lcom/netease/nis/quicklogin/d;-><init>(Landroid/content/Context;LFc/a;)V
 
     return-object p0
 
@@ -253,26 +253,26 @@
     .line 53
     iget-object v0, v0, Ln8/f;->g:Ljava/lang/Object;
 
-    check-cast v0, LKf/o;
+    check-cast v0, LMf/n;
 
-    iput p1, v0, LKf/o;->a:I
+    iput p1, v0, LMf/n;->a:I
 
     .line 54
-    iput-object p2, v0, LKf/o;->d:Ljava/lang/Object;
+    iput-object p2, v0, LMf/n;->d:Ljava/lang/Object;
 
     .line 55
     const-string p1, ""
 
-    iput-object p1, v0, LKf/o;->b:Ljava/lang/Object;
+    iput-object p1, v0, LMf/n;->b:Ljava/lang/Object;
 
     .line 56
-    iput-object p1, v0, LKf/o;->c:Ljava/lang/Object;
+    iput-object p1, v0, LMf/n;->c:Ljava/lang/Object;
 
     .line 57
-    iput-object p1, v0, LKf/o;->e:Ljava/lang/Object;
+    iput-object p1, v0, LMf/n;->e:Ljava/lang/Object;
 
     .line 58
-    iput-object p1, v0, LKf/o;->f:Ljava/lang/Object;
+    iput-object p1, v0, LMf/n;->f:Ljava/lang/Object;
 
     .line 59
     invoke-static {}, Lg8/e;->c()Lg8/e;
@@ -1140,7 +1140,7 @@
 
     .line 15
     .line 16
-    new-instance v0, Lc5/a;
+    new-instance v0, LU3/l;
 
     .line 17
     .line 18
@@ -1149,11 +1149,11 @@
     .line 19
     .line 20
     .line 21
-    iput-object p0, v0, Lc5/a;->b:Ljava/lang/Object;
+    iput-object p0, v0, LU3/l;->b:Ljava/lang/Object;
 
     .line 22
     .line 23
-    iput-object p2, v0, Lc5/a;->a:Ljava/lang/Object;
+    iput-object p2, v0, LU3/l;->a:Ljava/lang/Object;
 
     .line 24
     .line 25
@@ -1847,91 +1847,99 @@
 
     .line 15
     .line 16
-    new-instance v0, LU3/l;
+    new-instance v0, LU3/e;
 
     .line 17
     .line 18
-    invoke-direct {v0, p0, p1}, LU3/l;-><init>(Lcom/netease/nis/quicklogin/QuickLogin;Lcom/netease/nis/quicklogin/listener/QuickLoginPreMobileListener;)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 19
     .line 20
     .line 21
-    const/4 v1, 0x0
+    iput-object p0, v0, LU3/e;->b:Ljava/lang/Object;
 
     .line 22
+    .line 23
+    iput-object p1, v0, LU3/e;->a:Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    const/4 v1, 0x0
+
+    .line 26
     invoke-virtual {p0, v1, p1, v0}, Lcom/netease/nis/quicklogin/QuickLogin;->a(Ljava/lang/String;Lcom/netease/nis/quicklogin/listener/QuickLoginListener;Lcom/netease/nis/quicklogin/b;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
-    .line 23
-    .line 24
-    .line 25
-    return-void
-
-    .line 26
-    :goto_1
-    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
-
     .line 27
     .line 28
     .line 29
-    iget-object v3, p0, Lcom/netease/nis/quicklogin/QuickLogin;->a:Ljava/lang/String;
+    return-void
 
     .line 30
-    .line 31
-    new-instance v0, Ljava/lang/StringBuilder;
+    :goto_1
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
 
+    .line 31
     .line 32
     .line 33
-    const-string v1, "json\u89e3\u6790\u5f02\u5e38\uff1a"
+    iget-object v3, p0, Lcom/netease/nis/quicklogin/QuickLogin;->a:Ljava/lang/String;
 
     .line 34
     .line 35
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 36
     .line 37
-    .line 38
-    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+    const-string v1, "json\u89e3\u6790\u5f02\u5e38\uff1a"
 
+    .line 38
     .line 39
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 40
     .line 41
-    move-result-object p1
-
     .line 42
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     .line 43
     .line 44
     .line 45
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object p1
 
     .line 46
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
     .line 47
     .line 48
-    move-result-object v5
-
     .line 49
-    const/4 v4, -0x2
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 50
-    const-string v6, ""
-
     .line 51
     .line 52
-    const-string v2, "JSON_ENCRYPT_ERROR"
+    move-result-object v5
 
     .line 53
+    const/4 v4, -0x2
+
     .line 54
-    move-object v1, p0
+    const-string v6, ""
 
     .line 55
-    invoke-virtual/range {v1 .. v6}, Lcom/netease/nis/quicklogin/QuickLogin;->a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
-
     .line 56
+    const-string v2, "JSON_ENCRYPT_ERROR"
+
     .line 57
     .line 58
+    move-object v1, p0
+
+    .line 59
+    invoke-virtual/range {v1 .. v6}, Lcom/netease/nis/quicklogin/QuickLogin;->a(Ljava/lang/String;Ljava/lang/String;ILjava/lang/String;Ljava/lang/String;)V
+
+    .line 60
+    .line 61
+    .line 62
     return-void
 .end method
 

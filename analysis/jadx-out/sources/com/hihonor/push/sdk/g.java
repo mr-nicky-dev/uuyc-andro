@@ -1,23 +1,23 @@
 package com.hihonor.push.sdk;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class g implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ HonorPushCallback f25435a;
+    public final /* synthetic */ HonorPushCallback f24668a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ l f25436b;
+    public final /* synthetic */ l f24669b;
 
     public g(l lVar, HonorPushCallback honorPushCallback) {
-        this.f25436b = lVar;
-        this.f25435a = honorPushCallback;
+        this.f24669b = lVar;
+        this.f24668a = honorPushCallback;
     }
 
     @Override // java.lang.Runnable
     public void run() {
-        s sVar = this.f25436b.f25457d;
-        sVar.a(new n(sVar), this.f25435a);
+        s sVar = this.f24669b.f24690d;
+        sVar.a(new n(sVar), this.f24668a);
     }
 }

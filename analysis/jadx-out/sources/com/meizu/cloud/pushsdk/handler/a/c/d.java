@@ -7,48 +7,48 @@ import com.meizu.cloud.pushsdk.constants.PushConstants;
 public class d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f27006a;
+    private String f26235a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f27007b;
+    private String f26236b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f27008c;
+    private String f26237c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private String f27009d;
+    private String f26238d;
 
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private String f27010a;
+        private String f26239a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private String f27011b;
+        private String f26240b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private String f27012c;
+        private String f26241c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private String f27013d;
+        private String f26242d;
 
         public a a(String str) {
-            this.f27010a = str;
+            this.f26239a = str;
             return this;
         }
 
         public a b(String str) {
-            this.f27011b = str;
+            this.f26240b = str;
             return this;
         }
 
         public a c(String str) {
-            this.f27012c = str;
+            this.f26241c = str;
             return this;
         }
 
         public a d(String str) {
-            this.f27013d = str;
+            this.f26242d = str;
             return this;
         }
 
@@ -66,33 +66,33 @@ public class d {
 
     public String b() {
         com.meizu.cloud.pushsdk.d.a.c cVar = new com.meizu.cloud.pushsdk.d.a.c();
-        cVar.a(PushConstants.TASK_ID, this.f27006a);
-        cVar.a(PushConstants.SEQ_ID, this.f27007b);
-        cVar.a(PushConstants.PUSH_TIMESTAMP, this.f27008c);
-        cVar.a(PushConstants.DEVICE_ID, this.f27009d);
+        cVar.a(PushConstants.TASK_ID, this.f26235a);
+        cVar.a(PushConstants.SEQ_ID, this.f26236b);
+        cVar.a(PushConstants.PUSH_TIMESTAMP, this.f26237c);
+        cVar.a(PushConstants.DEVICE_ID, this.f26238d);
         return cVar.toString();
     }
 
     public String c() {
-        return this.f27006a;
+        return this.f26235a;
     }
 
     public String d() {
-        return this.f27007b;
+        return this.f26236b;
     }
 
     public String e() {
-        return this.f27008c;
+        return this.f26237c;
     }
 
     public String f() {
-        return this.f27009d;
+        return this.f26238d;
     }
 
     public d(a aVar) {
-        this.f27006a = !TextUtils.isEmpty(aVar.f27010a) ? aVar.f27010a : "";
-        this.f27007b = !TextUtils.isEmpty(aVar.f27011b) ? aVar.f27011b : "";
-        this.f27008c = !TextUtils.isEmpty(aVar.f27012c) ? aVar.f27012c : "";
-        this.f27009d = TextUtils.isEmpty(aVar.f27013d) ? "" : aVar.f27013d;
+        this.f26235a = !TextUtils.isEmpty(aVar.f26239a) ? aVar.f26239a : "";
+        this.f26236b = !TextUtils.isEmpty(aVar.f26240b) ? aVar.f26240b : "";
+        this.f26237c = !TextUtils.isEmpty(aVar.f26241c) ? aVar.f26241c : "";
+        this.f26238d = TextUtils.isEmpty(aVar.f26242d) ? "" : aVar.f26242d;
     }
 }

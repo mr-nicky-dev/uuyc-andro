@@ -3,20 +3,20 @@ package android.support.v4.media.session;
 import android.os.Parcel;
 import android.os.Parcelable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class MediaSessionCompat$Token implements Parcelable {
-    public static final Parcelable.Creator<MediaSessionCompat$Token> CREATOR = new Gd.a(8);
+    public static final Parcelable.Creator<MediaSessionCompat$Token> CREATOR = new Id.a(8);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Object f17447a;
+    public final Object f17987a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public c f17448b;
+    public c f17988b;
 
     public MediaSessionCompat$Token(Object obj, c cVar) {
-        this.f17447a = obj;
-        this.f17448b = cVar;
+        this.f17987a = obj;
+        this.f17988b = cVar;
     }
 
     @Override // android.os.Parcelable
@@ -31,8 +31,8 @@ public final class MediaSessionCompat$Token implements Parcelable {
         if (!(obj instanceof MediaSessionCompat$Token)) {
             return false;
         }
-        Object obj2 = ((MediaSessionCompat$Token) obj).f17447a;
-        Object obj3 = this.f17447a;
+        Object obj2 = ((MediaSessionCompat$Token) obj).f17987a;
+        Object obj3 = this.f17987a;
         if (obj3 == null) {
             return obj2 == null;
         }
@@ -43,7 +43,7 @@ public final class MediaSessionCompat$Token implements Parcelable {
     }
 
     public final int hashCode() {
-        Object obj = this.f17447a;
+        Object obj = this.f17987a;
         if (obj == null) {
             return 0;
         }
@@ -51,7 +51,7 @@ public final class MediaSessionCompat$Token implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i10) {
-        parcel.writeParcelable((Parcelable) this.f17447a, i10);
+    public final void writeToParcel(Parcel parcel, int i7) {
+        parcel.writeParcelable((Parcelable) this.f17987a, i7);
     }
 }

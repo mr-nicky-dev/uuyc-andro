@@ -1,37 +1,37 @@
 package p032c0;
 
+import Ae.C;
 import F0.L0;
-import Ne.a;
+import Pe.a;
 import Y0.b;
-import p204o1.InterfaceC2258y;
-import p357ye.A;
+import p204o1.InterfaceC2284y;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class T implements a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f22018a;
+    public final /* synthetic */ int f21311a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ U f22019b;
+    public final /* synthetic */ U f21312b;
 
-    public /* synthetic */ T(U u10, int i10) {
-        this.f22018a = i10;
-        this.f22019b = u10;
+    public /* synthetic */ T(U u10, int i7) {
+        this.f21311a = i7;
+        this.f21312b = u10;
     }
 
-    @Override // Ne.a
+    @Override // Pe.a
     public final Object invoke() {
-        switch (this.f22018a) {
+        switch (this.f21311a) {
             case 0:
-                this.f22019b.U0();
-                return A.f48718a;
+                this.f21312b.U0();
+                return C.f1672a;
             case 1:
-                return new b(this.f22019b.f22028w);
+                return new b(this.f21312b.f21321w);
             default:
-                InterfaceC2258y interfaceC2258y = (InterfaceC2258y) ((L0) this.f22019b.f22026u).getValue();
-                return new b(interfaceC2258y != null ? interfaceC2258y.Q(0L) : 9205357640488583168L);
+                InterfaceC2284y interfaceC2284y = (InterfaceC2284y) ((L0) this.f21312b.f21319u).getValue();
+                return new b(interfaceC2284y != null ? interfaceC2284y.R(0L) : 9205357640488583168L);
         }
     }
 }

@@ -1,54 +1,56 @@
 package D;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+import androidx.leanback.widget.AbstractC1210f0;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class B implements B.j0 {
+public final class B implements B.i0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f3619b;
+    public final /* synthetic */ int f3982b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final B.j0 f3620c;
+    public final B.i0 f3983c;
 
-    public B(long j, int i10) {
-        this.f3619b = i10;
-        switch (i10) {
+    public B(long j, int i7) {
+        this.f3982b = i7;
+        switch (i7) {
             case 1:
-                this.f3620c = new A0(j, new A(j));
+                this.f3983c = new A0(j, new A(j));
                 break;
             default:
-                this.f3620c = new B(j, 1);
+                this.f3983c = new B(j, 1);
                 break;
         }
     }
 
-    @Override // B.j0
+    @Override // B.i0
     public final long a() {
-        switch (this.f3619b) {
+        switch (this.f3982b) {
             case 0:
-                return ((A0) ((B) this.f3620c).f3620c).f3617b;
+                return ((A0) ((B) this.f3983c).f3983c).f3980b;
             default:
-                return ((A0) this.f3620c).f3617b;
+                return ((A0) this.f3983c).f3980b;
         }
     }
 
-    @Override // B.j0
-    public final B.i0 b(C0317z c0317z) {
-        switch (this.f3619b) {
+    @Override // B.i0
+    public final B.h0 b(C0314z c0314z) {
+        switch (this.f3982b) {
             case 0:
-                if (((A0) ((B) this.f3620c).f3620c).b(c0317z).f1826b) {
-                    return B.i0.f1823e;
+                if (((A0) ((B) this.f3983c).f3983c).b(c0314z).f1867b) {
+                    return B.h0.f1864e;
                 }
-                Throwable th = (Throwable) c0317z.f3861d;
+                Throwable th = (Throwable) c0314z.f4224d;
                 if (th instanceof E) {
-                    Y4.b.p("CameraX", "The device might underreport the amount of the cameras. Finish the initialize task since we are already reaching the maximum number of retries.");
-                    if (((E) th).f3648a > 0) {
-                        return B.i0.f1824f;
+                    AbstractC1210f0.p("CameraX", "The device might underreport the amount of the cameras. Finish the initialize task since we are already reaching the maximum number of retries.");
+                    if (((E) th).f4011a > 0) {
+                        return B.h0.f1865f;
                     }
                 }
-                return B.i0.f1822d;
+                return B.h0.f1863d;
             default:
-                return ((A0) this.f3620c).b(c0317z);
+                return ((A0) this.f3983c).b(c0314z);
         }
     }
 }

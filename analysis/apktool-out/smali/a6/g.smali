@@ -1,6 +1,6 @@
 .class public final La6/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LF0/v0;
@@ -11,7 +11,7 @@
 
 .field public final b:Landroidx/lifecycle/p;
 
-.field public c:Lkf/d;
+.field public c:Lmf/d;
 
 .field public d:I
 
@@ -53,7 +53,7 @@
 
     .line 2
     .line 3
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -79,24 +79,24 @@
 
     .line 16
     .line 17
-    new-instance v3, Lio/sentry/hints/i;
+    new-instance v3, Lh8/h;
 
     .line 18
     .line 19
-    const/16 p2, 0xf
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
 
     .line 20
     .line 21
-    invoke-direct {v3, p2}, Lio/sentry/hints/i;-><init>(I)V
-
     .line 22
+    new-instance v4, Lt8/b;
+
     .line 23
     .line 24
-    new-instance v4, LI4/c;
+    const/16 p2, 0xd
 
     .line 25
     .line 26
-    invoke-direct {v4, p2, p0}, LI4/c;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v4, p2, p0}, Lt8/b;-><init>(ILjava/lang/Object;)V
 
     .line 27
     .line 28
@@ -125,7 +125,7 @@
     .line 39
     .line 40
     .line 41
-    invoke-direct/range {v1 .. v6}, Lf6/k;-><init>(Lg6/f;Lio/sentry/hints/i;LI4/c;La6/c;La6/c;)V
+    invoke-direct/range {v1 .. v6}, Lf6/k;-><init>(Lg6/f;Lh8/h;Lt8/b;La6/c;La6/c;)V
 
     .line 42
     .line 43
@@ -166,11 +166,11 @@
 
     .line 61
     .line 62
-    iget-object p1, v1, Lf6/k;->i:LU7/e;
+    iget-object p1, v1, Lf6/k;->i:Lbg/i;
 
     .line 63
     .line 64
-    iget-object p1, p1, LU7/e;->a:Ljava/lang/Object;
+    iget-object p1, p1, Lbg/i;->b:Ljava/lang/Object;
 
     .line 65
     .line 66
@@ -251,7 +251,7 @@
     .line 105
     .line 106
     .line 107
-    iget-object p2, v1, Lf6/k;->v:Lze/s;
+    iget-object p2, v1, Lf6/k;->v:LBe/t;
 
     .line 108
     .line 109
@@ -335,7 +335,7 @@
     move-result v0
 
     .line 149
-    invoke-static {v0}, Lze/x;->R(I)I
+    invoke-static {v0}, LBe/z;->D(I)I
 
     .line 150
     .line 151
@@ -519,7 +519,7 @@
 
     .line 238
     .line 239
-    invoke-static {p1}, Landroid/support/v4/media/session/f;->R(Lg6/c;)LN1/k;
+    invoke-static {p1}, Lm5/c;->H(Lg6/c;)LN1/k;
 
     .line 240
     .line 241
@@ -591,7 +591,7 @@
 
     .line 274
     .line 275
-    invoke-static {}, Lm5/a;->X()V
+    invoke-static {}, LSe/b;->p()V
 
     .line 276
     .line 277
@@ -600,7 +600,7 @@
 
     .line 279
     .line 280
-    invoke-static {v1, p2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, p2}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 281
     .line 282
@@ -630,7 +630,7 @@
 
     .line 294
     .line 295
-    iget-object p1, p1, Lf6/k;->f:Lkf/d;
+    iget-object p1, p1, Lf6/k;->f:Lmf/d;
 
     .line 296
     .line 297
@@ -697,7 +697,7 @@
 
     .line 13
     :cond_1
-    iget-object v0, p0, La6/g;->c:Lkf/d;
+    iget-object v0, p0, La6/g;->c:Lmf/d;
 
     .line 14
     .line 15
@@ -719,12 +719,12 @@
     .line 21
     .line 22
     .line 23
-    invoke-static {}, Lm5/a;->X()V
+    invoke-static {}, LSe/b;->p()V
 
     .line 24
     .line 25
     .line 26
-    iget-object v2, v1, Lf6/k;->f:Lkf/d;
+    iget-object v2, v1, Lf6/k;->f:Lmf/d;
 
     .line 27
     .line 28
@@ -771,12 +771,12 @@
     .line 47
     .line 48
     .line 49
-    invoke-static {v2, v3}, Lef/D;->l(Lef/B;Ljava/util/concurrent/CancellationException;)V
+    invoke-static {v2, v3}, Lgf/D;->l(Lgf/B;Ljava/util/concurrent/CancellationException;)V
 
     .line 50
     .line 51
     .line 52
-    iput-object v3, v1, Lf6/k;->f:Lkf/d;
+    iput-object v3, v1, Lf6/k;->f:Lmf/d;
 
     .line 53
     .line 54
@@ -785,7 +785,7 @@
 
     .line 55
     .line 56
-    invoke-static {v1, v3}, Lef/D;->a(Ljava/lang/String;Ljava/lang/Throwable;)Ljava/util/concurrent/CancellationException;
+    invoke-static {v1, v3}, Lgf/D;->a(Ljava/lang/String;Ljava/lang/Throwable;)Ljava/util/concurrent/CancellationException;
 
     .line 57
     .line 58
@@ -793,12 +793,12 @@
     move-result-object v1
 
     .line 60
-    invoke-static {v0, v1}, Lef/D;->l(Lef/B;Ljava/util/concurrent/CancellationException;)V
+    invoke-static {v0, v1}, Lgf/D;->l(Lgf/B;Ljava/util/concurrent/CancellationException;)V
 
     .line 61
     .line 62
     .line 63
-    iput-object v3, p0, La6/g;->c:Lkf/d;
+    iput-object v3, p0, La6/g;->c:Lmf/d;
 
     .line 64
     .line 65
@@ -831,15 +831,15 @@
 
     .line 10
     :cond_0
-    sget-object v0, Lef/O;->a:Lmf/e;
+    sget-object v0, Lgf/O;->a:Lof/e;
 
     .line 11
     .line 12
-    sget-object v0, Lkf/n;->a:Lff/d;
+    sget-object v0, Lmf/n;->a:Lhf/d;
 
     .line 13
     .line 14
-    invoke-static {v0}, Lef/D;->c(LCe/i;)Lkf/d;
+    invoke-static {v0}, Lgf/D;->c(LEe/j;)Lmf/d;
 
     .line 15
     .line 16
@@ -847,7 +847,7 @@
     move-result-object v2
 
     .line 18
-    iput-object v2, p0, La6/g;->c:Lkf/d;
+    iput-object v2, p0, La6/g;->c:Lmf/d;
 
     .line 19
     .line 20
@@ -860,12 +860,12 @@
     .line 23
     .line 24
     .line 25
-    invoke-static {}, Lm5/a;->X()V
+    invoke-static {}, LSe/b;->p()V
 
     .line 26
     .line 27
     .line 28
-    iget-object v3, v2, Lf6/k;->f:Lkf/d;
+    iget-object v3, v2, Lf6/k;->f:Lmf/d;
 
     .line 29
     .line 30
@@ -877,7 +877,7 @@
 
     .line 33
     :cond_1
-    invoke-static {v0}, Lef/D;->c(LCe/i;)Lkf/d;
+    invoke-static {v0}, Lgf/D;->c(LEe/j;)Lmf/d;
 
     .line 34
     .line 35
@@ -885,7 +885,7 @@
     move-result-object v0
 
     .line 37
-    iput-object v0, v2, Lf6/k;->f:Lkf/d;
+    iput-object v0, v2, Lf6/k;->f:Lmf/d;
 
     .line 38
     .line 39
@@ -899,7 +899,7 @@
     const/4 v5, 0x0
 
     .line 43
-    invoke-direct {v3, v2, v5, v4}, Lf6/j;-><init>(Lf6/k;LCe/d;I)V
+    invoke-direct {v3, v2, v5, v4}, Lf6/j;-><init>(Lf6/k;LEe/e;I)V
 
     .line 44
     .line 45
@@ -907,7 +907,7 @@
     const/4 v4, 0x3
 
     .line 47
-    invoke-static {v0, v5, v5, v3, v4}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {v0, v5, v5, v3, v4}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 48
     .line 49
@@ -916,12 +916,12 @@
 
     .line 51
     .line 52
-    invoke-direct {v3, v2, v5, v1}, Lf6/j;-><init>(Lf6/k;LCe/d;I)V
+    invoke-direct {v3, v2, v5, v1}, Lf6/j;-><init>(Lf6/k;LEe/e;I)V
 
     .line 53
     .line 54
     .line 55
-    invoke-static {v0, v5, v5, v3, v4}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {v0, v5, v5, v3, v4}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 56
     .line 57
@@ -933,12 +933,12 @@
     const/4 v3, 0x2
 
     .line 61
-    invoke-direct {v1, v2, v5, v3}, Lf6/j;-><init>(Lf6/k;LCe/d;I)V
+    invoke-direct {v1, v2, v5, v3}, Lf6/j;-><init>(Lf6/k;LEe/e;I)V
 
     .line 62
     .line 63
     .line 64
-    invoke-static {v0, v5, v5, v1, v4}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {v0, v5, v5, v1, v4}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 65
     .line 66
@@ -947,12 +947,12 @@
 
     .line 68
     .line 69
-    invoke-direct {v1, v2, v5, v4}, Lf6/j;-><init>(Lf6/k;LCe/d;I)V
+    invoke-direct {v1, v2, v5, v4}, Lf6/j;-><init>(Lf6/k;LEe/e;I)V
 
     .line 70
     .line 71
     .line 72
-    invoke-static {v0, v5, v5, v1, v4}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {v0, v5, v5, v1, v4}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 73
     .line 74
@@ -964,12 +964,12 @@
     const/4 v3, 0x4
 
     .line 78
-    invoke-direct {v1, v2, v5, v3}, Lf6/j;-><init>(Lf6/k;LCe/d;I)V
+    invoke-direct {v1, v2, v5, v3}, Lf6/j;-><init>(Lf6/k;LEe/e;I)V
 
     .line 79
     .line 80
     .line 81
-    invoke-static {v0, v5, v5, v1, v4}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    invoke-static {v0, v5, v5, v1, v4}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
 
     .line 82
     .line 83

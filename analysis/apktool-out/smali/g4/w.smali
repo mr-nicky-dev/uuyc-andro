@@ -1,6 +1,6 @@
 .class public final Lg4/w;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/graphics/ImageDecoder$OnHeaderDecodedListener;
@@ -9,13 +9,13 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:LOe/r;
+.field public final synthetic b:LQe/r;
 
 .field public final synthetic c:Lg4/k;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lg4/k;LOe/r;I)V
+.method public synthetic constructor <init>(Lg4/k;LQe/r;I)V
     .locals 0
 
     .line 1
@@ -27,7 +27,7 @@
 
     .line 4
     .line 5
-    iput-object p2, p0, Lg4/w;->b:LOe/r;
+    iput-object p2, p0, Lg4/w;->b:LQe/r;
 
     .line 6
     .line 7
@@ -54,7 +54,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-static {p2}, Lc;->l(Landroid/graphics/ImageDecoder$ImageInfo;)Landroid/util/Size;
+    invoke-static {p2}, Lc;->m(Landroid/graphics/ImageDecoder$ImageInfo;)Landroid/util/Size;
 
     .line 7
     .line 8
@@ -82,27 +82,27 @@
 
     .line 19
     .line 20
-    check-cast v0, Lj4/d;
+    check-cast v0, Lj4/e;
 
     .line 21
     .line 22
-    iget-object v0, v0, Lj4/d;->b:Lt4/p;
+    iget-object v0, v0, Lj4/e;->b:Lt4/o;
 
     .line 23
     .line 24
-    iget-object v1, v0, Lt4/p;->b:Lu4/i;
+    iget-object v1, v0, Lt4/o;->b:Lu4/i;
 
     .line 25
     .line 26
-    iget-object v2, v0, Lt4/p;->c:Lu4/g;
+    iget-object v2, v0, Lt4/o;->c:Lu4/g;
 
     .line 27
     .line 28
-    sget-object v3, Lt4/j;->b:Ld4/i;
+    sget-object v3, Lt4/i;->b:Ld4/i;
 
     .line 29
     .line 30
-    invoke-static {v0, v3}, Ld4/n;->f(Lt4/p;Ld4/i;)Ljava/lang/Object;
+    invoke-static {v0, v3}, Ld4/n;->f(Lt4/o;Ld4/i;)Ljava/lang/Object;
 
     .line 31
     .line 32
@@ -114,7 +114,7 @@
 
     .line 35
     .line 36
-    invoke-static {p3, p2, v1, v2, v0}, Lde/e;->o(IILu4/i;Lu4/g;Lu4/i;)J
+    invoke-static {p3, p2, v1, v2, v0}, LM3/u;->s(IILu4/i;Lu4/g;Lu4/i;)J
 
     .line 37
     .line 38
@@ -170,19 +170,19 @@
 
     .line 62
     .line 63
-    check-cast v3, Lj4/d;
+    check-cast v3, Lj4/e;
 
     .line 64
     .line 65
-    iget-object v3, v3, Lj4/d;->b:Lt4/p;
+    iget-object v3, v3, Lj4/e;->b:Lt4/o;
 
     .line 66
     .line 67
-    iget-object v3, v3, Lt4/p;->c:Lu4/g;
+    iget-object v3, v3, Lt4/o;->c:Lu4/g;
 
     .line 68
     .line 69
-    invoke-static {p3, p2, v2, v0, v3}, Lde/e;->p(IIIILu4/g;)D
+    invoke-static {p3, p2, v2, v0, v3}, LM3/u;->t(IIIILu4/g;)D
 
     .line 70
     .line 71
@@ -213,11 +213,11 @@
 
     .line 82
     :goto_0
-    iget-object v4, p0, Lg4/w;->b:LOe/r;
+    iget-object v4, p0, Lg4/w;->b:LQe/r;
 
     .line 83
     .line 84
-    iput-boolean v0, v4, LOe/r;->a:Z
+    iput-boolean v0, v4, LQe/r;->a:Z
 
     .line 85
     .line 86
@@ -229,15 +229,15 @@
 
     .line 89
     .line 90
-    check-cast v0, Lj4/d;
+    check-cast v0, Lj4/e;
 
     .line 91
     .line 92
-    iget-object v0, v0, Lj4/d;->b:Lt4/p;
+    iget-object v0, v0, Lj4/e;->b:Lt4/o;
 
     .line 93
     .line 94
-    iget-object v0, v0, Lt4/p;->d:Lu4/d;
+    iget-object v0, v0, Lt4/o;->d:Lu4/d;
 
     .line 95
     .line 96
@@ -256,7 +256,7 @@
     mul-double/2addr v4, v2
 
     .line 102
-    invoke-static {v4, v5}, LQe/b;->x(D)I
+    invoke-static {v4, v5}, LSe/b;->q(D)I
 
     .line 103
     .line 104
@@ -270,7 +270,7 @@
     mul-double/2addr v2, v4
 
     .line 108
-    invoke-static {v2, v3}, LQe/b;->x(D)I
+    invoke-static {v2, v3}, LSe/b;->q(D)I
 
     .line 109
     .line 110
@@ -288,15 +288,15 @@
 
     .line 116
     .line 117
-    check-cast p2, Lj4/d;
+    check-cast p2, Lj4/e;
 
     .line 118
     .line 119
-    iget-object p2, p2, Lj4/d;->b:Lt4/p;
+    iget-object p2, p2, Lj4/e;->b:Lt4/o;
 
     .line 120
     .line 121
-    invoke-static {p2}, Lt4/k;->a(Lt4/p;)Landroid/graphics/Bitmap$Config;
+    invoke-static {p2}, Lt4/j;->a(Lt4/o;)Landroid/graphics/Bitmap$Config;
 
     .line 122
     .line 123
@@ -304,7 +304,7 @@
     move-result-object p3
 
     .line 125
-    invoke-static {p3}, LY4/b;->y(Landroid/graphics/Bitmap$Config;)Z
+    invoke-static {p3}, Lm5/c;->x(Landroid/graphics/Bitmap$Config;)Z
 
     .line 126
     .line 127
@@ -332,11 +332,11 @@
     .line 135
     .line 136
     .line 137
-    sget-object p3, Lt4/k;->g:Ld4/i;
+    sget-object p3, Lt4/j;->g:Ld4/i;
 
     .line 138
     .line 139
-    invoke-static {p2, p3}, Ld4/n;->f(Lt4/p;Ld4/i;)Ljava/lang/Object;
+    invoke-static {p2, p3}, Ld4/n;->f(Lt4/o;Ld4/i;)Ljava/lang/Object;
 
     .line 140
     .line 141
@@ -359,16 +359,16 @@
     xor-int/2addr p3, v1
 
     .line 150
-    invoke-static {p1, p3}, Lc;->A(Landroid/graphics/ImageDecoder;I)V
+    invoke-static {p1, p3}, Lc;->z(Landroid/graphics/ImageDecoder;I)V
 
     .line 151
     .line 152
     .line 153
-    sget-object p3, Lt4/k;->c:Ld4/i;
+    sget-object p3, Lt4/j;->c:Ld4/i;
 
     .line 154
     .line 155
-    invoke-static {p2, p3}, Ld4/n;->f(Lt4/p;Ld4/i;)Ljava/lang/Object;
+    invoke-static {p2, p3}, Ld4/n;->f(Lt4/o;Ld4/i;)Ljava/lang/Object;
 
     .line 156
     .line 157
@@ -384,7 +384,7 @@
 
     .line 162
     .line 163
-    invoke-static {p2, p3}, Ld4/n;->f(Lt4/p;Ld4/i;)Ljava/lang/Object;
+    invoke-static {p2, p3}, Ld4/n;->f(Lt4/o;Ld4/i;)Ljava/lang/Object;
 
     .line 164
     .line 165
@@ -402,11 +402,11 @@
     .line 171
     .line 172
     :cond_5
-    sget-object p3, Lj4/h;->b:Ld4/i;
+    sget-object p3, Lj4/i;->b:Ld4/i;
 
     .line 173
     .line 174
-    invoke-static {p2, p3}, Ld4/n;->f(Lt4/p;Ld4/i;)Ljava/lang/Object;
+    invoke-static {p2, p3}, Ld4/n;->f(Lt4/o;Ld4/i;)Ljava/lang/Object;
 
     .line 175
     .line 176
@@ -418,7 +418,7 @@
 
     .line 179
     .line 180
-    invoke-static {p1}, Li7/a;->r(Landroid/graphics/ImageDecoder;)V
+    invoke-static {p1}, Lj4/a;->r(Landroid/graphics/ImageDecoder;)V
 
     .line 181
     .line 182
@@ -440,7 +440,7 @@
 
     .line 190
     :pswitch_0
-    invoke-static {p2}, Lc;->l(Landroid/graphics/ImageDecoder$ImageInfo;)Landroid/util/Size;
+    invoke-static {p2}, Lc;->m(Landroid/graphics/ImageDecoder$ImageInfo;)Landroid/util/Size;
 
     .line 191
     .line 192
@@ -472,23 +472,23 @@
 
     .line 205
     .line 206
-    iget-object v0, v0, Lg4/e;->b:Lt4/p;
+    iget-object v0, v0, Lg4/e;->b:Lt4/o;
 
     .line 207
     .line 208
-    iget-object v1, v0, Lt4/p;->b:Lu4/i;
+    iget-object v1, v0, Lt4/o;->b:Lu4/i;
 
     .line 209
     .line 210
-    iget-object v2, v0, Lt4/p;->c:Lu4/g;
+    iget-object v2, v0, Lt4/o;->c:Lu4/g;
 
     .line 211
     .line 212
-    sget-object v3, Lt4/j;->b:Ld4/i;
+    sget-object v3, Lt4/i;->b:Ld4/i;
 
     .line 213
     .line 214
-    invoke-static {v0, v3}, Ld4/n;->f(Lt4/p;Ld4/i;)Ljava/lang/Object;
+    invoke-static {v0, v3}, Ld4/n;->f(Lt4/o;Ld4/i;)Ljava/lang/Object;
 
     .line 215
     .line 216
@@ -500,7 +500,7 @@
 
     .line 219
     .line 220
-    invoke-static {p3, p2, v1, v2, v0}, Lde/e;->o(IILu4/i;Lu4/g;Lu4/i;)J
+    invoke-static {p3, p2, v1, v2, v0}, LM3/u;->s(IILu4/i;Lu4/g;Lu4/i;)J
 
     .line 221
     .line 222
@@ -560,15 +560,15 @@
 
     .line 248
     .line 249
-    iget-object v3, v3, Lg4/e;->b:Lt4/p;
+    iget-object v3, v3, Lg4/e;->b:Lt4/o;
 
     .line 250
     .line 251
-    iget-object v3, v3, Lt4/p;->c:Lu4/g;
+    iget-object v3, v3, Lt4/o;->c:Lu4/g;
 
     .line 252
     .line 253
-    invoke-static {p3, p2, v2, v0, v3}, Lde/e;->p(IIIILu4/g;)D
+    invoke-static {p3, p2, v2, v0, v3}, LM3/u;->t(IIIILu4/g;)D
 
     .line 254
     .line 255
@@ -599,11 +599,11 @@
 
     .line 266
     :goto_2
-    iget-object v4, p0, Lg4/w;->b:LOe/r;
+    iget-object v4, p0, Lg4/w;->b:LQe/r;
 
     .line 267
     .line 268
-    iput-boolean v0, v4, LOe/r;->a:Z
+    iput-boolean v0, v4, LQe/r;->a:Z
 
     .line 269
     .line 270
@@ -619,11 +619,11 @@
 
     .line 275
     .line 276
-    iget-object v0, v0, Lg4/e;->b:Lt4/p;
+    iget-object v0, v0, Lg4/e;->b:Lt4/o;
 
     .line 277
     .line 278
-    iget-object v0, v0, Lt4/p;->d:Lu4/d;
+    iget-object v0, v0, Lt4/o;->d:Lu4/d;
 
     .line 279
     .line 280
@@ -642,7 +642,7 @@
     mul-double/2addr v4, v2
 
     .line 286
-    invoke-static {v4, v5}, LQe/b;->x(D)I
+    invoke-static {v4, v5}, LSe/b;->q(D)I
 
     .line 287
     .line 288
@@ -656,7 +656,7 @@
     mul-double/2addr v2, v4
 
     .line 292
-    invoke-static {v2, v3}, LQe/b;->x(D)I
+    invoke-static {v2, v3}, LSe/b;->q(D)I
 
     .line 293
     .line 294
@@ -692,11 +692,11 @@
     .line 309
     .line 310
     .line 311
-    iget-object p2, p2, Lg4/e;->b:Lt4/p;
+    iget-object p2, p2, Lg4/e;->b:Lt4/o;
 
     .line 312
     .line 313
-    invoke-static {p2}, Lt4/k;->a(Lt4/p;)Landroid/graphics/Bitmap$Config;
+    invoke-static {p2}, Lt4/j;->a(Lt4/o;)Landroid/graphics/Bitmap$Config;
 
     .line 314
     .line 315
@@ -704,7 +704,7 @@
     move-result-object p3
 
     .line 317
-    invoke-static {p3}, LY4/b;->y(Landroid/graphics/Bitmap$Config;)Z
+    invoke-static {p3}, Lm5/c;->x(Landroid/graphics/Bitmap$Config;)Z
 
     .line 318
     .line 319
@@ -732,11 +732,11 @@
     .line 327
     .line 328
     .line 329
-    sget-object p3, Lt4/k;->g:Ld4/i;
+    sget-object p3, Lt4/j;->g:Ld4/i;
 
     .line 330
     .line 331
-    invoke-static {p2, p3}, Ld4/n;->f(Lt4/p;Ld4/i;)Ljava/lang/Object;
+    invoke-static {p2, p3}, Ld4/n;->f(Lt4/o;Ld4/i;)Ljava/lang/Object;
 
     .line 332
     .line 333
@@ -759,16 +759,16 @@
     xor-int/2addr p3, v1
 
     .line 342
-    invoke-static {p1, p3}, Lc;->A(Landroid/graphics/ImageDecoder;I)V
+    invoke-static {p1, p3}, Lc;->z(Landroid/graphics/ImageDecoder;I)V
 
     .line 343
     .line 344
     .line 345
-    sget-object p3, Lt4/k;->c:Ld4/i;
+    sget-object p3, Lt4/j;->c:Ld4/i;
 
     .line 346
     .line 347
-    invoke-static {p2, p3}, Ld4/n;->f(Lt4/p;Ld4/i;)Ljava/lang/Object;
+    invoke-static {p2, p3}, Ld4/n;->f(Lt4/o;Ld4/i;)Ljava/lang/Object;
 
     .line 348
     .line 349
@@ -784,7 +784,7 @@
 
     .line 354
     .line 355
-    invoke-static {p2, p3}, Ld4/n;->f(Lt4/p;Ld4/i;)Ljava/lang/Object;
+    invoke-static {p2, p3}, Ld4/n;->f(Lt4/o;Ld4/i;)Ljava/lang/Object;
 
     .line 356
     .line 357
@@ -802,11 +802,11 @@
     .line 363
     .line 364
     :cond_c
-    sget-object p3, Lt4/k;->d:Ld4/i;
+    sget-object p3, Lt4/j;->d:Ld4/i;
 
     .line 365
     .line 366
-    invoke-static {p2, p3}, Ld4/n;->f(Lt4/p;Ld4/i;)Ljava/lang/Object;
+    invoke-static {p2, p3}, Ld4/n;->f(Lt4/o;Ld4/i;)Ljava/lang/Object;
 
     .line 367
     .line 368

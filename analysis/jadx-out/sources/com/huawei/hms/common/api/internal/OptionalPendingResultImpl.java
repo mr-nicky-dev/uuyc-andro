@@ -7,21 +7,21 @@ import com.huawei.hms.support.api.client.Result;
 import com.huawei.hms.support.api.client.ResultCallback;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Deprecated
 public final class OptionalPendingResultImpl<R extends Result> extends OptionalPendingResult<R> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final PendingResult<R> f25740a;
+    private final PendingResult<R> f24972a;
 
     public OptionalPendingResultImpl(PendingResult<R> pendingResult) {
-        this.f25740a = pendingResult;
+        this.f24972a = pendingResult;
     }
 
     @Override // com.huawei.hms.support.api.client.PendingResult
     public final R await() {
-        return (R) this.f25740a.await();
+        return (R) this.f24972a.await();
     }
 
     @Override // com.huawei.hms.common.api.OptionalPendingResult
@@ -41,17 +41,17 @@ public final class OptionalPendingResultImpl<R extends Result> extends OptionalP
 
     @Override // com.huawei.hms.support.api.client.PendingResult
     public final void setResultCallback(ResultCallback<R> resultCallback) {
-        this.f25740a.setResultCallback(resultCallback);
+        this.f24972a.setResultCallback(resultCallback);
     }
 
     @Override // com.huawei.hms.support.api.client.PendingResult
     public final R await(long j, TimeUnit timeUnit) {
-        return (R) this.f25740a.await(j, timeUnit);
+        return (R) this.f24972a.await(j, timeUnit);
     }
 
     @Override // com.huawei.hms.support.api.client.PendingResult
     public void setResultCallback(Looper looper, ResultCallback<R> resultCallback) {
-        this.f25740a.setResultCallback(looper, resultCallback);
+        this.f24972a.setResultCallback(looper, resultCallback);
     }
 
     @Override // com.huawei.hms.support.api.client.PendingResult

@@ -80,13 +80,13 @@ public final class RealConnection extends Http2Connection.Listener implements Co
         this.route = route;
     }
 
-    private void connectSocket(int i10, int i11, Call call, EventListener eventListener) throws IOException {
+    private void connectSocket(int i7, int i10, Call call, EventListener eventListener) throws IOException {
         Proxy proxy = this.route.proxy();
         this.rawSocket = (proxy.type() == Proxy.Type.DIRECT || proxy.type() == Proxy.Type.HTTP) ? this.route.address().socketFactory().createSocket() : new Socket(proxy);
         eventListener.connectStart(call, this.route.socketAddress(), proxy);
-        this.rawSocket.setSoTimeout(i11);
+        this.rawSocket.setSoTimeout(i10);
         try {
-            Platform.get().connectSocket(this.rawSocket, this.route.socketAddress(), i10);
+            Platform.get().connectSocket(this.rawSocket, this.route.socketAddress(), i7);
             try {
                 this.source = Okio.buffer(Okio.source(this.rawSocket));
                 this.sink = Okio.buffer(Okio.sink(this.rawSocket));
@@ -163,12 +163,12 @@ public final class RealConnection extends Http2Connection.Listener implements Co
         }
     }
 
-    private void connectTunnel(int i10, int i11, int i12, Call call, EventListener eventListener) throws IOException {
+    private void connectTunnel(int i7, int i10, int i11, Call call, EventListener eventListener) throws IOException {
         Request requestCreateTunnelRequest = createTunnelRequest();
         HttpUrl httpUrlUrl = requestCreateTunnelRequest.url();
-        for (int i13 = 0; i13 < 21; i13++) {
-            connectSocket(i10, i11, call, eventListener);
-            requestCreateTunnelRequest = createTunnel(i11, i12, requestCreateTunnelRequest, httpUrlUrl);
+        for (int i12 = 0; i12 < 21; i12++) {
+            connectSocket(i7, i10, call, eventListener);
+            requestCreateTunnelRequest = createTunnel(i10, i11, requestCreateTunnelRequest, httpUrlUrl);
             if (requestCreateTunnelRequest == null) {
                 return;
             }
@@ -180,13 +180,13 @@ public final class RealConnection extends Http2Connection.Listener implements Co
         }
     }
 
-    private Request createTunnel(int i10, int i11, Request request, HttpUrl httpUrl) throws IOException {
+    private Request createTunnel(int i7, int i10, Request request, HttpUrl httpUrl) throws IOException {
         String str = "CONNECT " + Util.hostHeader(httpUrl, true) + " HTTP/1.1";
         while (true) {
             Http1Codec http1Codec = new Http1Codec(null, null, this.source, this.sink);
             TimeUnit timeUnit = TimeUnit.MILLISECONDS;
-            this.source.timeout().timeout(i10, timeUnit);
-            this.sink.timeout().timeout(i11, timeUnit);
+            this.source.timeout().timeout(i7, timeUnit);
+            this.sink.timeout().timeout(i10, timeUnit);
             http1Codec.writeRequest(request.headers(), str);
             http1Codec.finishRequest();
             Response responseBuild = http1Codec.readResponseHeaders(false).request(request).build();
@@ -224,13 +224,13 @@ public final class RealConnection extends Http2Connection.Listener implements Co
         return requestAuthenticate != null ? requestAuthenticate : requestBuild;
     }
 
-    private void establishProtocol(ConnectionSpecSelector connectionSpecSelector, int i10, Call call, EventListener eventListener) throws Throwable {
+    private void establishProtocol(ConnectionSpecSelector connectionSpecSelector, int i7, Call call, EventListener eventListener) throws Throwable {
         if (this.route.address().sslSocketFactory() != null) {
             eventListener.secureConnectStart(call);
             connectTls(connectionSpecSelector);
             eventListener.secureConnectEnd(call, this.handshake);
             if (this.protocol == Protocol.HTTP_2) {
-                startHttp2(i10);
+                startHttp2(i7);
                 return;
             }
             return;
@@ -243,13 +243,13 @@ public final class RealConnection extends Http2Connection.Listener implements Co
         } else {
             this.socket = this.rawSocket;
             this.protocol = protocol;
-            startHttp2(i10);
+            startHttp2(i7);
         }
     }
 
-    private void startHttp2(int i10) throws IOException {
+    private void startHttp2(int i7) throws IOException {
         this.socket.setSoTimeout(0);
-        Http2Connection http2ConnectionBuild = new Http2Connection.Builder(true).socket(this.socket, this.route.address().url().host(), this.source, this.sink).listener(this).pingIntervalMillis(i10).build();
+        Http2Connection http2ConnectionBuild = new Http2Connection.Builder(true).socket(this.socket, this.route.address().url().host(), this.source, this.sink).listener(this).pingIntervalMillis(i7).build();
         this.http2Connection = http2ConnectionBuild;
         http2ConnectionBuild.start();
     }
@@ -271,7 +271,7 @@ public final class RealConnection extends Http2Connection.Listener implements Co
     /* JADX WARN: Code duplicated, block: B:81:0x0132 A[SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:84:0x0132 A[SYNTHETIC] */
     /* JADX WARN: Code duplicated, block: B:85:? A[LOOP:0: B:79:0x0074->B:85:?, LOOP_END, SYNTHETIC] */
-    public void connect(int i10, int i11, int i12, int i13, boolean z, Call call, EventListener eventListener) throws Throwable {
+    public void connect(int i7, int i10, int i11, int i12, boolean z, Call call, EventListener eventListener) throws Throwable {
         Call call2;
         EventListener eventListener2;
         IOException iOException;
@@ -296,7 +296,7 @@ public final class RealConnection extends Http2Connection.Listener implements Co
             try {
                 if (this.route.requiresTunnel()) {
                     try {
-                        connectTunnel(i10, i11, i12, call, eventListener);
+                        connectTunnel(i7, i10, i11, call, eventListener);
                         call2 = call;
                         eventListener2 = eventListener;
                         try {
@@ -338,10 +338,10 @@ public final class RealConnection extends Http2Connection.Listener implements Co
                 } else {
                     call2 = call;
                     eventListener2 = eventListener;
-                    connectSocket(i10, i11, call2, eventListener2);
+                    connectSocket(i7, i10, call2, eventListener2);
                 }
                 try {
-                    establishProtocol(connectionSpecSelector, i13, call2, eventListener2);
+                    establishProtocol(connectionSpecSelector, i12, call2, eventListener2);
                     eventListener2.connectEnd(call2, this.route.socketAddress(), this.route.proxy(), this.protocol);
                     break;
                 } catch (IOException e10) {

@@ -13,7 +13,7 @@ import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStreamReader;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DeviceUtils {
     public static String exec(String str) {
@@ -94,10 +94,10 @@ public class DeviceUtils {
             int rotation = defaultDisplay.getRotation();
             Point point = new Point();
             defaultDisplay.getRealSize(point);
-            int i10 = point.x;
-            int i11 = point.y;
-            iArr[0] = getNaturalWidth(rotation, i10, i11);
-            iArr[1] = getNaturalHeight(rotation, i10, i11);
+            int i7 = point.x;
+            int i10 = point.y;
+            iArr[0] = getNaturalWidth(rotation, i7, i10);
+            iArr[1] = getNaturalHeight(rotation, i7, i10);
             return iArr;
         } catch (Exception unused) {
             if (context.getResources() != null) {
@@ -132,12 +132,12 @@ public class DeviceUtils {
         return TextUtils.isEmpty(str) ? GrsBaseInfo.CountryCodeSource.UNKNOWN : str.trim();
     }
 
-    private static int getNaturalHeight(int i10, int i11, int i12) {
-        return (i10 == 0 || i10 == 2) ? i12 : i11;
+    private static int getNaturalHeight(int i7, int i10, int i11) {
+        return (i7 == 0 || i7 == 2) ? i11 : i10;
     }
 
-    private static int getNaturalWidth(int i10, int i11, int i12) {
-        return (i10 == 0 || i10 == 2) ? i11 : i12;
+    private static int getNaturalWidth(int i7, int i10, int i11) {
+        return (i7 == 0 || i7 == 2) ? i10 : i11;
     }
 
     public static String getOS() {

@@ -1,6 +1,6 @@
 .class public final LZ0/r;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -446,7 +446,7 @@
     and-long/2addr p0, v0
 
     .line 16
-    invoke-static {p0, p1}, Lm5/c;->v0(J)D
+    invoke-static {p0, p1}, LZ4/a;->A(J)D
 
     .line 17
     .line 18
@@ -482,7 +482,7 @@
     and-long/2addr p0, v0
 
     .line 30
-    invoke-static {p0, p1}, Lm5/c;->v0(J)D
+    invoke-static {p0, p1}, LZ4/a;->A(J)D
 
     .line 31
     .line 32
@@ -538,7 +538,7 @@
     and-long/2addr p0, v0
 
     .line 16
-    invoke-static {p0, p1}, Lm5/c;->v0(J)D
+    invoke-static {p0, p1}, LZ4/a;->A(J)D
 
     .line 17
     .line 18
@@ -804,7 +804,7 @@
     and-long/2addr p0, v0
 
     .line 16
-    invoke-static {p0, p1}, Lm5/c;->v0(J)D
+    invoke-static {p0, p1}, LZ4/a;->A(J)D
 
     .line 17
     .line 18
@@ -1041,7 +1041,7 @@
     and-long/2addr p0, v0
 
     .line 16
-    invoke-static {p0, p1}, Lm5/c;->v0(J)D
+    invoke-static {p0, p1}, LZ4/a;->A(J)D
 
     .line 17
     .line 18

@@ -1,6 +1,6 @@
 .class public final Landroidx/compose/ui/platform/ComposeView;
 .super Landroidx/compose/ui/platform/AbstractComposeView;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -158,7 +158,7 @@
     move-result-object v0
 
     .line 42
-    check-cast v0, LNe/f;
+    check-cast v0, LPe/f;
 
     .line 43
     .line 44
@@ -204,7 +204,7 @@
     move-result-object v1
 
     .line 66
-    invoke-interface {v0, p2, v1}, LNe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, p2, v1}, LPe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 67
     .line 68
@@ -231,19 +231,19 @@
 
     .line 78
     .line 79
-    new-instance v0, LR1/t;
+    new-instance v0, LBg/o;
 
     .line 80
     .line 81
-    const/4 v1, 0x4
+    const/4 v1, 0x5
 
     .line 82
-    invoke-direct {v0, p0, p1, v1}, LR1/t;-><init>(Landroidx/compose/ui/platform/AbstractComposeView;II)V
+    invoke-direct {v0, p0, p1, v1}, LBg/o;-><init>(Landroidx/compose/ui/platform/AbstractComposeView;II)V
 
     .line 83
     .line 84
     .line 85
-    iput-object v0, p2, LF0/p0;->d:LNe/f;
+    iput-object v0, p2, LF0/p0;->d:LPe/f;
 
     .line 86
     .line 87
@@ -273,12 +273,12 @@
     return v0
 .end method
 
-.method public final setContent(LNe/f;)V
+.method public final setContent(LPe/f;)V
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/f;",
+            "LPe/f;",
             ")V"
         }
     .end annotation

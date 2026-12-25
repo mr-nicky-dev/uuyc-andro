@@ -6,7 +6,7 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class NetworkMonitor {
     private static final String TAG = "NetworkMonitor";
@@ -18,7 +18,7 @@ public class NetworkMonitor {
     private final ArrayList<NetworkObserver> networkObservers;
     private int numObservers;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class InstanceHolder {
         static final NetworkMonitor instance = new NetworkMonitor(0);
 
@@ -26,12 +26,12 @@ public class NetworkMonitor {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface NetworkObserver {
         void onConnectionTypeChanged(NetworkChangeDetector.ConnectionType connectionType);
     }
 
-    public /* synthetic */ NetworkMonitor(int i10) {
+    public /* synthetic */ NetworkMonitor(int i7) {
         this();
     }
 
@@ -81,8 +81,8 @@ public class NetworkMonitor {
             }
 
             @Override // org.webrtc.NetworkChangeDetector.Observer
-            public void onNetworkPreference(List<NetworkChangeDetector.ConnectionType> list, int i10) {
-                NetworkMonitor.this.notifyObserversOfNetworkPreference(list, i10);
+            public void onNetworkPreference(List<NetworkChangeDetector.ConnectionType> list, int i7) {
+                NetworkMonitor.this.notifyObserversOfNetworkPreference(list, i7);
             }
         }, context);
     }
@@ -116,7 +116,7 @@ public class NetworkMonitor {
 
     private native void nativeNotifyOfNetworkDisconnect(long j, long j10);
 
-    private native void nativeNotifyOfNetworkPreference(long j, NetworkChangeDetector.ConnectionType connectionType, int i10);
+    private native void nativeNotifyOfNetworkPreference(long j, NetworkChangeDetector.ConnectionType connectionType, int i7);
 
     @CalledByNative
     private boolean networkBindingSupported() {
@@ -164,12 +164,12 @@ public class NetworkMonitor {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void notifyObserversOfNetworkPreference(List<NetworkChangeDetector.ConnectionType> list, int i10) {
+    public void notifyObserversOfNetworkPreference(List<NetworkChangeDetector.ConnectionType> list, int i7) {
         List<Long> nativeNetworkObserversSync = getNativeNetworkObserversSync();
         for (NetworkChangeDetector.ConnectionType connectionType : list) {
             Iterator<Long> it = nativeNetworkObserversSync.iterator();
             while (it.hasNext()) {
-                nativeNotifyOfNetworkPreference(it.next().longValue(), connectionType, i10);
+                nativeNotifyOfNetworkPreference(it.next().longValue(), connectionType, i7);
             }
         }
     }
@@ -190,9 +190,9 @@ public class NetworkMonitor {
                     }
                     this.currentConnectionType = this.networkChangeDetector.getCurrentConnectionType();
                 } catch (Exception e5) {
-                    int i10 = this.numObservers - 1;
-                    this.numObservers = i10;
-                    if (i10 == 0 && (networkChangeDetector = this.networkChangeDetector) != null) {
+                    int i7 = this.numObservers - 1;
+                    this.numObservers = i7;
+                    if (i7 == 0 && (networkChangeDetector = this.networkChangeDetector) != null) {
                         try {
                             networkChangeDetector.destroy();
                         } catch (Exception e8) {
@@ -243,11 +243,11 @@ public class NetworkMonitor {
     }
 
     public int getNumObservers() {
-        int i10;
+        int i7;
         synchronized (this.networkChangeDetectorLock) {
-            i10 = this.numObservers;
+            i7 = this.numObservers;
         }
-        return i10;
+        return i7;
     }
 
     public void removeObserver(NetworkObserver networkObserver) {
@@ -268,14 +268,14 @@ public class NetworkMonitor {
     public void stopMonitoring() {
         synchronized (this.networkChangeDetectorLock) {
             try {
-                int i10 = this.numObservers;
-                if (i10 == 0) {
+                int i7 = this.numObservers;
+                if (i7 == 0) {
                     Logging.w(TAG, "Stop monitoring called with no active observers");
                     return;
                 }
-                int i11 = i10 - 1;
-                this.numObservers = i11;
-                if (i11 == 0) {
+                int i10 = i7 - 1;
+                this.numObservers = i10;
+                if (i10 == 0) {
                     NetworkChangeDetector networkChangeDetector = this.networkChangeDetector;
                     if (networkChangeDetector != null) {
                         networkChangeDetector.destroy();

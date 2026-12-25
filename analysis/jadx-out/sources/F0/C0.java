@@ -3,50 +3,50 @@ package F0;
 import java.util.ArrayList;
 import java.util.ConcurrentModificationException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class C0 {
-    public static final int a(int[] iArr, int i10) {
-        return iArr[(i10 * 5) + 3];
+    public static final int a(int[] iArr, int i7) {
+        return iArr[(i7 * 5) + 3];
     }
 
-    public static final int b(ArrayList arrayList, int i10, int i11) {
-        int iE = e(arrayList, i10, i11);
+    public static final int b(ArrayList arrayList, int i7, int i10) {
+        int iE = e(arrayList, i7, i10);
         return iE >= 0 ? iE : -(iE + 1);
     }
 
-    public static final int c(int[] iArr, int i10) {
-        int i11 = i10 * 5;
-        return Integer.bitCount(iArr[i11 + 1] >> 28) + iArr[i11 + 4];
+    public static final int c(int[] iArr, int i7) {
+        int i10 = i7 * 5;
+        return Integer.bitCount(iArr[i10 + 1] >> 28) + iArr[i10 + 4];
     }
 
-    public static final void d(int i10, int i11, int[] iArr) {
-        if (i11 >= 0) {
+    public static final void d(int i7, int i10, int[] iArr) {
+        if (i10 >= 0) {
         }
-        int i12 = (i10 * 5) + 1;
-        iArr[i12] = i11 | (iArr[i12] & (-67108864));
+        int i11 = (i7 * 5) + 1;
+        iArr[i11] = i10 | (iArr[i11] & (-67108864));
     }
 
-    public static final int e(ArrayList arrayList, int i10, int i11) {
+    public static final int e(ArrayList arrayList, int i7, int i10) {
         int size = arrayList.size() - 1;
-        int i12 = 0;
-        while (i12 <= size) {
-            int i13 = (i12 + size) >>> 1;
-            int i14 = ((C0425a) arrayList.get(i13)).f5434a;
-            if (i14 < 0) {
-                i14 += i11;
+        int i11 = 0;
+        while (i11 <= size) {
+            int i12 = (i11 + size) >>> 1;
+            int i13 = ((C0463a) arrayList.get(i12)).f6116a;
+            if (i13 < 0) {
+                i13 += i10;
             }
-            int iF = Oe.k.f(i14, i10);
+            int iF = Qe.k.f(i13, i7);
             if (iF < 0) {
-                i12 = i13 + 1;
+                i11 = i12 + 1;
             } else {
                 if (iF <= 0) {
-                    return i13;
+                    return i12;
                 }
-                size = i13 - 1;
+                size = i12 - 1;
             }
         }
-        return -(i12 + 1);
+        return -(i11 + 1);
     }
 
     public static final void f() {

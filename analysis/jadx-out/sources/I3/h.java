@@ -1,15 +1,16 @@
 package I3;
 
+import M3.u;
 import android.content.Context;
 import android.text.TextUtils;
 import androidx.window.sidecar.SidecarInterface;
 import androidx.window.sidecar.SidecarProvider;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class h {
     public static SidecarInterface a(Context context) {
-        Oe.k.e(context, "context");
+        Qe.k.e(context, "context");
         return SidecarProvider.getSidecarImpl(context.getApplicationContext());
     }
 
@@ -19,8 +20,8 @@ public abstract class h {
             if (TextUtils.isEmpty(apiVersion)) {
                 return null;
             }
-            E3.h hVar = E3.h.f5056f;
-            return io.sentry.config.a.n(apiVersion);
+            E3.h hVar = E3.h.f4999f;
+            return u.C(apiVersion);
         } catch (NoClassDefFoundError | UnsupportedOperationException unused) {
             return null;
         }

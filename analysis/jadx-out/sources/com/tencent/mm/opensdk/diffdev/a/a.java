@@ -13,26 +13,26 @@ import java.util.List;
 public final class a implements IDiffDevOAuth {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private d f30311d;
+    private d f29528d;
     private Handler handler = null;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private List<OAuthListener> f30310c = new ArrayList();
+    private List<OAuthListener> f29527c = new ArrayList();
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private OAuthListener f30312e = new b(this);
+    private OAuthListener f29529e = new b(this);
 
     public static /* synthetic */ d c(a aVar) {
-        aVar.f30311d = null;
+        aVar.f29528d = null;
         return null;
     }
 
     @Override // com.tencent.mm.opensdk.diffdev.IDiffDevOAuth
     public final void addListener(OAuthListener oAuthListener) {
-        if (this.f30310c.contains(oAuthListener)) {
+        if (this.f29527c.contains(oAuthListener)) {
             return;
         }
-        this.f30310c.add(oAuthListener);
+        this.f29527c.add(oAuthListener);
     }
 
     @Override // com.tencent.mm.opensdk.diffdev.IDiffDevOAuth
@@ -46,12 +46,12 @@ public final class a implements IDiffDevOAuth {
             this.handler = new Handler(Looper.getMainLooper());
         }
         addListener(oAuthListener);
-        if (this.f30311d != null) {
+        if (this.f29528d != null) {
             Log.d("MicroMsg.SDK.DiffDevOAuth", "auth, already running, no need to start auth again");
             return true;
         }
-        d dVar = new d(str, str2, str3, str4, str5, this.f30312e);
-        this.f30311d = dVar;
+        d dVar = new d(str, str2, str3, str4, str5, this.f29529e);
+        this.f29528d = dVar;
         dVar.executeOnExecutor(AsyncTask.THREAD_POOL_EXECUTOR, new Void[0]);
         return true;
     }
@@ -59,18 +59,18 @@ public final class a implements IDiffDevOAuth {
     @Override // com.tencent.mm.opensdk.diffdev.IDiffDevOAuth
     public final void detach() {
         Log.i("MicroMsg.SDK.DiffDevOAuth", "detach");
-        this.f30310c.clear();
+        this.f29527c.clear();
         stopAuth();
     }
 
     @Override // com.tencent.mm.opensdk.diffdev.IDiffDevOAuth
     public final void removeAllListeners() {
-        this.f30310c.clear();
+        this.f29527c.clear();
     }
 
     @Override // com.tencent.mm.opensdk.diffdev.IDiffDevOAuth
     public final void removeListener(OAuthListener oAuthListener) {
-        this.f30310c.remove(oAuthListener);
+        this.f29527c.remove(oAuthListener);
     }
 
     @Override // com.tencent.mm.opensdk.diffdev.IDiffDevOAuth
@@ -78,13 +78,13 @@ public final class a implements IDiffDevOAuth {
         boolean zA;
         Log.i("MicroMsg.SDK.DiffDevOAuth", "stopAuth");
         try {
-            d dVar = this.f30311d;
+            d dVar = this.f29528d;
             zA = dVar == null ? true : dVar.a();
         } catch (Exception e5) {
             Log.w("MicroMsg.SDK.DiffDevOAuth", "stopAuth fail, ex = " + e5.getMessage());
             zA = false;
         }
-        this.f30311d = null;
+        this.f29528d = null;
         return zA;
     }
 }

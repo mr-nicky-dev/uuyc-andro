@@ -4,29 +4,29 @@ import com.huawei.hms.push.notification.SubscribedItem;
 import com.huawei.hms.support.api.client.Result;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SubscribeResult extends Result {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f26226a;
+    private String f25458a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private List<SubscribedItem> f26227b;
+    private List<SubscribedItem> f25459b;
 
     public String getErrorMsg() {
-        return this.f26226a;
+        return this.f25458a;
     }
 
     public List<SubscribedItem> getSubscribedItems() {
-        return this.f26227b;
+        return this.f25459b;
     }
 
     public void setErrorMsg(String str) {
-        this.f26226a = str;
+        this.f25458a = str;
     }
 
     public void setSubscribedItems(List<SubscribedItem> list) {
-        this.f26227b = list;
+        this.f25459b = list;
     }
 }

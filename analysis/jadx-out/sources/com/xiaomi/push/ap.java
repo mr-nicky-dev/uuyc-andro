@@ -2,26 +2,26 @@ package com.xiaomi.push;
 
 import android.os.IBinder;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class ap implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ IBinder f31017a;
+    final /* synthetic */ IBinder f30234a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     final /* synthetic */ an.a f102a;
 
     public ap(an.a aVar, IBinder iBinder) {
         this.f102a = aVar;
-        this.f31017a = iBinder;
+        this.f30234a = iBinder;
     }
 
     @Override // java.lang.Runnable
     public void run() {
         try {
-            an.this.f100a = an.b.a(this.f31017a);
-            an.this.f101b = an.b.m253a(this.f31017a);
+            an.this.f100a = an.b.a(this.f30234a);
+            an.this.f101b = an.b.m252a(this.f30234a);
             an.this.b();
             an.this.f96a = 2;
             synchronized (an.this.f99a) {

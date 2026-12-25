@@ -108,10 +108,10 @@ public final class Http2Codec implements HttpCodec {
         }
         arrayList.add(new Header(Header.TARGET_SCHEME, request.url().scheme()));
         int size = headers.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            ByteString byteStringEncodeUtf8 = ByteString.encodeUtf8(headers.name(i10).toLowerCase(Locale.US));
+        for (int i7 = 0; i7 < size; i7++) {
+            ByteString byteStringEncodeUtf8 = ByteString.encodeUtf8(headers.name(i7).toLowerCase(Locale.US));
             if (!HTTP_2_SKIPPED_REQUEST_HEADERS.contains(byteStringEncodeUtf8.utf8())) {
-                arrayList.add(new Header(byteStringEncodeUtf8, headers.value(i10)));
+                arrayList.add(new Header(byteStringEncodeUtf8, headers.value(i7)));
             }
         }
         return arrayList;
@@ -121,9 +121,9 @@ public final class Http2Codec implements HttpCodec {
         Headers.Builder builder = new Headers.Builder();
         int size = headers.size();
         StatusLine statusLine = null;
-        for (int i10 = 0; i10 < size; i10++) {
-            String strName = headers.name(i10);
-            String strValue = headers.value(i10);
+        for (int i7 = 0; i7 < size; i7++) {
+            String strName = headers.name(i7);
+            String strValue = headers.value(i7);
             if (strName.equals(Header.RESPONSE_STATUS_UTF8)) {
                 statusLine = StatusLine.parse("HTTP/1.1 " + strValue);
             } else if (!HTTP_2_SKIPPED_RESPONSE_HEADERS.contains(strName)) {

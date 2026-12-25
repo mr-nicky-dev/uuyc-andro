@@ -115,12 +115,12 @@ public class MessageStat {
         this.mStatisticsExtra = str;
     }
 
-    public void setTaskID(int i10) {
-        this.mTaskID = b.e(i10, "");
+    public void setTaskID(int i7) {
+        this.mTaskID = b.e(i7, "");
     }
 
-    public void setType(int i10) {
-        this.mType = i10;
+    public void setType(int i7) {
+        this.mType = i7;
     }
 
     public String toJsonObject() {
@@ -151,18 +151,18 @@ public class MessageStat {
         return jSONObject.toString();
     }
 
-    public MessageStat(int i10, String str, String str2, String str3) {
-        this(i10, str, null, null, str2, str3);
+    public MessageStat(int i7, String str, String str2, String str3) {
+        this(i7, str, null, null, str2, str3);
     }
 
-    public MessageStat(int i10, String str, String str2, String str3, String str4, String str5) {
-        this(i10, str, str2, str3, str4, str5, "", "");
+    public MessageStat(int i7, String str, String str2, String str3, String str4, String str5) {
+        this(i7, str, str2, str3, str4, str5, "", "");
     }
 
-    public MessageStat(int i10, String str, String str2, String str3, String str4, String str5, String str6, String str7) {
+    public MessageStat(int i7, String str, String str2, String str3, String str4, String str5, String str6, String str7) {
         this.mType = 4096;
         this.mEventTime = System.currentTimeMillis();
-        setType(i10);
+        setType(i7);
         setAppPackage(str);
         setGlobalId(str2);
         setTaskID(str3);

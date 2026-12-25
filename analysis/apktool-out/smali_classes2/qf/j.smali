@@ -1,85 +1,160 @@
-.class public final synthetic Lqf/j;
-.super LOe/m;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public abstract Lqf/j;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final h:Lqf/j;
+.field public static final a:I
+
+.field public static final b:LEf/F;
+
+.field public static final c:LEf/F;
+
+.field public static final d:LEf/F;
+
+.field public static final e:LEf/F;
+
+.field public static final f:I
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 5
+    .locals 4
 
     .line 1
-    new-instance v0, Lqf/j;
+    const/16 v0, 0x64
 
     .line 2
     .line 3
-    const-string v1, "getDay()Ljava/lang/Integer;"
+    const/16 v1, 0xc
 
     .line 4
     .line 5
-    const/4 v2, 0x0
+    const-string v2, "kotlinx.coroutines.semaphore.maxSpinCycles"
 
     .line 6
-    const-class v3, Lqf/i;
-
     .line 7
-    .line 8
-    const-string v4, "day"
+    invoke-static {v0, v1, v2}, Lmf/b;->l(IILjava/lang/String;)I
 
+    .line 8
     .line 9
     .line 10
-    invoke-direct {v0, v3, v4, v1, v2}, LOe/m;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    move-result v0
 
     .line 11
+    sput v0, Lqf/j;->a:I
+
     .line 12
     .line 13
-    sput-object v0, Lqf/j;->h:Lqf/j;
+    new-instance v0, LEf/F;
 
     .line 14
     .line 15
+    const-string v2, "PERMIT"
+
+    .line 16
+    .line 17
+    const/4 v3, 0x2
+
+    .line 18
+    invoke-direct {v0, v2, v3}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 19
+    .line 20
+    .line 21
+    sput-object v0, Lqf/j;->b:LEf/F;
+
+    .line 22
+    .line 23
+    new-instance v0, LEf/F;
+
+    .line 24
+    .line 25
+    const-string v2, "TAKEN"
+
+    .line 26
+    .line 27
+    invoke-direct {v0, v2, v3}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 28
+    .line 29
+    .line 30
+    sput-object v0, Lqf/j;->c:LEf/F;
+
+    .line 31
+    .line 32
+    new-instance v0, LEf/F;
+
+    .line 33
+    .line 34
+    const-string v2, "BROKEN"
+
+    .line 35
+    .line 36
+    invoke-direct {v0, v2, v3}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 37
+    .line 38
+    .line 39
+    sput-object v0, Lqf/j;->d:LEf/F;
+
+    .line 40
+    .line 41
+    new-instance v0, LEf/F;
+
+    .line 42
+    .line 43
+    const-string v2, "CANCELLED"
+
+    .line 44
+    .line 45
+    invoke-direct {v0, v2, v3}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 46
+    .line 47
+    .line 48
+    sput-object v0, Lqf/j;->e:LEf/F;
+
+    .line 49
+    .line 50
+    const-string v0, "kotlinx.coroutines.semaphore.segmentSize"
+
+    .line 51
+    .line 52
+    const/16 v2, 0x10
+
+    .line 53
+    .line 54
+    invoke-static {v2, v1, v0}, Lmf/b;->l(IILjava/lang/String;)I
+
+    .line 55
+    .line 56
+    .line 57
+    move-result v0
+
+    .line 58
+    sput v0, Lqf/j;->f:I
+
+    .line 59
+    .line 60
     return-void
 .end method
 
-
-# virtual methods
-.method public final get(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 0
+.method public static final a(I)Lqf/i;
+    .locals 2
 
     .line 1
-    check-cast p1, Lqf/i;
+    new-instance v0, Lqf/i;
 
     .line 2
     .line 3
-    invoke-interface {p1}, Lqf/i;->r()Ljava/lang/Integer;
+    const/4 v1, 0x0
 
     .line 4
+    invoke-direct {v0, p0, v1}, Lqf/h;-><init>(II)V
+
     .line 5
     .line 6
-    move-result-object p1
-
     .line 7
-    return-object p1
-.end method
-
-.method public final l(Ljava/lang/Object;Ljava/lang/Object;)V
-    .locals 0
-
-    .line 1
-    check-cast p1, Lqf/i;
-
-    .line 2
-    .line 3
-    check-cast p2, Ljava/lang/Integer;
-
-    .line 4
-    .line 5
-    invoke-interface {p1, p2}, Lqf/i;->s(Ljava/lang/Integer;)V
-
-    .line 6
-    .line 7
-    .line 8
-    return-void
+    return-object v0
 .end method

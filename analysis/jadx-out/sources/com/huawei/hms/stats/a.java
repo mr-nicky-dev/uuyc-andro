@@ -8,30 +8,30 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class a {
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static final a f26300f = new a();
+    private static final a f25532f = new a();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final Object f26301a = new Object();
+    private final Object f25533a = new Object();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private boolean f26302b = false;
+    private boolean f25534b = false;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final List<Runnable> f26303c = new ArrayList();
+    private final List<Runnable> f25535c = new ArrayList();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final Handler f26304d = new Handler(Looper.getMainLooper());
+    private final Handler f25536d = new Handler(Looper.getMainLooper());
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private final Runnable f26305e = new RunnableC0016a();
+    private final Runnable f25537e = new RunnableC0016a();
 
     /* JADX INFO: renamed from: com.huawei.hms.stats.a$a, reason: collision with other inner class name */
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class RunnableC0016a implements Runnable {
         public RunnableC0016a() {
         }
@@ -51,24 +51,24 @@ public class a {
     }
 
     public static a c() {
-        return f26300f;
+        return f25532f;
     }
 
     public void a(Runnable runnable) {
-        synchronized (this.f26301a) {
+        synchronized (this.f25533a) {
             try {
                 if (runnable == null) {
                     return;
                 }
-                if (this.f26302b) {
+                if (this.f25534b) {
                     return;
                 }
-                if (this.f26303c.size() >= 60) {
+                if (this.f25535c.size() >= 60) {
                     return;
                 }
-                this.f26303c.add(runnable);
-                this.f26304d.removeCallbacks(this.f26305e);
-                this.f26304d.postDelayed(this.f26305e, com.heytap.mcssdk.constant.a.f25249q);
+                this.f25535c.add(runnable);
+                this.f25536d.removeCallbacks(this.f25537e);
+                this.f25536d.postDelayed(this.f25537e, com.heytap.mcssdk.constant.a.f24482q);
             } catch (Throwable th) {
                 throw th;
             }
@@ -76,11 +76,11 @@ public class a {
     }
 
     public void b() {
-        synchronized (this.f26301a) {
-            HMSLog.i("AnalyticsCacheManager", "execCacheBi: cache size: " + this.f26303c.size());
-            this.f26302b = true;
+        synchronized (this.f25533a) {
+            HMSLog.i("AnalyticsCacheManager", "execCacheBi: cache size: " + this.f25535c.size());
+            this.f25534b = true;
             try {
-                Iterator<Runnable> it = this.f26303c.iterator();
+                Iterator<Runnable> it = this.f25535c.iterator();
                 while (it.hasNext()) {
                     it.next().run();
                     it.remove();
@@ -89,14 +89,14 @@ public class a {
                 HMSLog.e("AnalyticsCacheManager", "<execCacheBi> failed. " + th.getMessage());
                 a();
             }
-            this.f26302b = false;
+            this.f25534b = false;
         }
     }
 
     public void a() {
-        synchronized (this.f26301a) {
+        synchronized (this.f25533a) {
             HMSLog.i("AnalyticsCacheManager", "clear AnalyticsCache.");
-            this.f26303c.clear();
+            this.f25535c.clear();
         }
     }
 }

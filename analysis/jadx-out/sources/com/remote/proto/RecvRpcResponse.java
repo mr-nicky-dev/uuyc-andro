@@ -1,35 +1,35 @@
 package com.remote.proto;
 
-import p012ac.k;
-import p027bc.C1266e6;
-import p027bc.C1320k6;
-import p027bc.U3;
+import p044cc.k;
+import p057dc.C1456e6;
+import p057dc.C1510k6;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class RecvRpcResponse extends k {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public long f29674c;
+    public long f28888c;
 
-    public /* synthetic */ RecvRpcResponse(int i10) {
+    public /* synthetic */ RecvRpcResponse(int i7) {
         this();
     }
 
-    @Override // p012ac.k
+    @Override // p044cc.k
     public final void a(U3 u10) {
         super.a(u10);
-        C1320k6 c1320k6 = u10.f21103y;
-        if (c1320k6 != null) {
-            C1266e6 c1266e6 = c1320k6.f21494d;
-            if (c1266e6 != null) {
-                this.f29674c = c1266e6.f21341d;
+        C1510k6 c1510k6 = u10.f32327y;
+        if (c1510k6 != null) {
+            C1456e6 c1456e6 = c1510k6.f32718d;
+            if (c1456e6 != null) {
+                this.f28888c = c1456e6.f32565d;
             }
-            b(c1320k6);
+            b(c1510k6);
         }
     }
 
-    public abstract void b(C1320k6 c1320k6);
+    public abstract void b(C1510k6 c1510k6);
 
     private RecvRpcResponse() {
     }

@@ -1,29 +1,29 @@
 package W2;
 
-import Ce.i;
-import Oe.k;
-import ef.B;
-import ef.D;
+import Ee.j;
+import Qe.k;
+import p104gf.B;
+import p104gf.D;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a implements AutoCloseable, B {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final i f14818a;
+    public final j f14217a;
 
-    public a(i iVar) {
-        k.e(iVar, "coroutineContext");
-        this.f14818a = iVar;
+    public a(j jVar) {
+        k.e(jVar, "coroutineContext");
+        this.f14217a = jVar;
     }
 
     @Override // java.lang.AutoCloseable
     public final void close() {
-        D.k(this.f14818a, null);
+        D.k(this.f14217a, null);
     }
 
-    @Override // ef.B
-    public final i getCoroutineContext() {
-        return this.f14818a;
+    @Override // p104gf.B
+    public final j getCoroutineContext() {
+        return this.f14217a;
     }
 }

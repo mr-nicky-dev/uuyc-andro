@@ -1,24 +1,25 @@
 package com.remote.streamer.push;
 
-import Af.C0087f;
-import Af.H;
-import Af.InterfaceC0106z;
-import Af.T;
-import Af.V;
-import Af.e0;
-import Af.i0;
-import Cf.q;
-import Oe.k;
-import p330wf.b;
-import p357ye.c;
-import p358yf.g;
-import p371zf.a;
-import p371zf.d;
+import Ae.InterfaceC0074c;
+import Af.g;
+import Bf.a;
+import Bf.c;
+import Bf.d;
+import Cf.C0263f;
+import Cf.H;
+import Cf.InterfaceC0282z;
+import Cf.T;
+import Cf.V;
+import Cf.e0;
+import Cf.i0;
+import Ef.q;
+import Qe.k;
+import p361yf.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@c
-public final /* synthetic */ class MemberInfoChanged$Data$$serializer implements InterfaceC0106z {
+@InterfaceC0074c
+public final /* synthetic */ class MemberInfoChanged$Data$$serializer implements InterfaceC0282z {
     public static final int $stable;
     public static final MemberInfoChanged$Data$$serializer INSTANCE;
     private static final g descriptor;
@@ -38,65 +39,65 @@ public final /* synthetic */ class MemberInfoChanged$Data$$serializer implements
     private MemberInfoChanged$Data$$serializer() {
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public final b[] childSerializers() {
-        H h5 = H.f1573a;
-        return new b[]{i0.f1636a, h5, h5, C0087f.f1624a};
+        H h5 = H.f3852a;
+        return new b[]{i0.f3915a, h5, h5, C0263f.f3903a};
     }
 
-    @Override // p330wf.a
-    public final MemberInfoChanged.Data deserialize(p371zf.c cVar) {
+    @Override // p361yf.a
+    public final MemberInfoChanged.Data deserialize(c cVar) {
         k.e(cVar, "decoder");
         g gVar = descriptor;
         a aVarB = cVar.b(gVar);
-        int i10 = 0;
-        int iD = 0;
-        int iD2 = 0;
+        int i7 = 0;
+        int iG = 0;
+        int iG2 = 0;
         boolean zQ = false;
-        String strU = null;
+        String strK = null;
         boolean z = true;
         while (z) {
-            int iK = aVarB.k(gVar);
-            if (iK == -1) {
+            int iU = aVarB.u(gVar);
+            if (iU == -1) {
                 z = false;
-            } else if (iK == 0) {
-                strU = aVarB.u(gVar, 0);
-                i10 |= 1;
-            } else if (iK == 1) {
-                iD = aVarB.d(gVar, 1);
-                i10 |= 2;
-            } else if (iK == 2) {
-                iD2 = aVarB.d(gVar, 2);
-                i10 |= 4;
+            } else if (iU == 0) {
+                strK = aVarB.k(gVar, 0);
+                i7 |= 1;
+            } else if (iU == 1) {
+                iG = aVarB.g(gVar, 1);
+                i7 |= 2;
+            } else if (iU == 2) {
+                iG2 = aVarB.g(gVar, 2);
+                i7 |= 4;
             } else {
-                if (iK != 3) {
-                    throw new q(iK);
+                if (iU != 3) {
+                    throw new q(iU);
                 }
                 zQ = aVarB.q(gVar, 3);
-                i10 |= 8;
+                i7 |= 8;
             }
         }
         aVarB.c(gVar);
-        return new MemberInfoChanged.Data(i10, strU, iD, iD2, zQ, (e0) null);
+        return new MemberInfoChanged.Data(i7, strK, iG, iG2, zQ, (e0) null);
     }
 
-    @Override // p330wf.a
+    @Override // p361yf.a
     public final g getDescriptor() {
         return descriptor;
     }
 
-    @Override // p330wf.b
+    @Override // p361yf.b
     public final void serialize(d dVar, MemberInfoChanged.Data data) {
         k.e(dVar, "encoder");
         k.e(data, "value");
         g gVar = descriptor;
-        p371zf.b bVarB = dVar.b(gVar);
+        Bf.b bVarB = dVar.b(gVar);
         MemberInfoChanged.Data.write$Self$api_streamer_phoneProductionRelease(data, bVarB, gVar);
         bVarB.c(gVar);
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public /* bridge */ b[] typeParametersSerializers() {
-        return T.f1593b;
+        return T.f3872b;
     }
 }

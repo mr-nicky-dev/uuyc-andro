@@ -1,6 +1,6 @@
 package com.xiaomi.clientreport.processor;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.text.TextUtils;
 import com.xiaomi.clientreport.data.PerfClientReport;
@@ -18,7 +18,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class e {
     public static void a(String str, com.xiaomi.clientreport.data.a[] aVarArr) {
@@ -31,22 +31,22 @@ public class e {
         try {
             try {
                 File file = new File(str + ".lock");
-                x.m879a(file);
+                x.m878a(file);
                 randomAccessFile = new RandomAccessFile(file, "rw");
                 try {
                     fileLockLock = randomAccessFile.getChannel().lock();
-                    HashMap<String, String> mapM179a = m179a(str);
+                    HashMap<String, String> mapM178a = m178a(str);
                     for (com.xiaomi.clientreport.data.a aVar : aVarArr) {
                         if (aVar != null) {
                             String strA = a((PerfClientReport) aVar);
                             long j = ((PerfClientReport) aVar).perfCounts;
                             long j10 = ((PerfClientReport) aVar).perfLatencies;
                             if (!TextUtils.isEmpty(strA) && j > 0 && j10 >= 0) {
-                                a(mapM179a, strA, j, j10);
+                                a(mapM178a, strA, j, j10);
                             }
                         }
                     }
-                    a(str, mapM179a);
+                    a(str, mapM178a);
                     if (fileLockLock != null && fileLockLock.isValid()) {
                         fileLockLock.release();
                     }
@@ -86,11 +86,11 @@ public class e {
             map.put(str, j + "#" + j10);
             return;
         }
-        long[] jArrM180a = m180a(str3);
-        if (jArrM180a != null) {
-            long j11 = jArrM180a[0];
+        long[] jArrM179a = m179a(str3);
+        if (jArrM179a != null) {
+            long j11 = jArrM179a[0];
             if (j11 > 0) {
-                long j12 = jArrM180a[1];
+                long j12 = jArrM179a[1];
                 if (j12 >= 0) {
                     str2 = (j + j11) + "#" + (j10 + j12);
                 } else {
@@ -106,7 +106,7 @@ public class e {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static long[] m180a(String str) {
+    public static long[] m179a(String str) {
         long[] jArr = new long[2];
         try {
             String[] strArrSplit = str.split("#");
@@ -163,9 +163,9 @@ public class e {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private static HashMap<String, String> m179a(String str) throws Throwable {
+    private static HashMap<String, String> m178a(String str) throws Throwable {
         HashMap<String, String> map = new HashMap<>();
-        if (TextUtils.isEmpty(str) || !AbstractC0978a.z(str)) {
+        if (TextUtils.isEmpty(str) || !AbstractC0945a.x(str)) {
             return map;
         }
         BufferedReader bufferedReader = null;
@@ -227,12 +227,12 @@ public class e {
         ?? bufferedReader;
         PerfClientReport perfClientReportA;
         ArrayList arrayList = new ArrayList();
-        if (!TextUtils.isEmpty(str) && AbstractC0978a.z(str)) {
+        if (!TextUtils.isEmpty(str) && AbstractC0945a.x(str)) {
             FileLock fileLock = null;
             try {
                 file = new File(str + ".lock");
                 try {
-                    x.m879a(file);
+                    x.m878a(file);
                     randomAccessFile = new RandomAccessFile(file, "rw");
                     try {
                         FileLock fileLockLock = randomAccessFile.getChannel().lock();
@@ -365,7 +365,7 @@ public class e {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private static String[] m181a(String str) {
+    private static String[] m180a(String str) {
         if (TextUtils.isEmpty(str)) {
             return null;
         }
@@ -375,15 +375,15 @@ public class e {
     private static PerfClientReport a(String str) {
         PerfClientReport blankInstance = null;
         try {
-            String[] strArrM181a = m181a(str);
-            if (strArrM181a == null || strArrM181a.length < 4 || TextUtils.isEmpty(strArrM181a[0]) || TextUtils.isEmpty(strArrM181a[1]) || TextUtils.isEmpty(strArrM181a[2]) || TextUtils.isEmpty(strArrM181a[3])) {
+            String[] strArrM180a = m180a(str);
+            if (strArrM180a == null || strArrM180a.length < 4 || TextUtils.isEmpty(strArrM180a[0]) || TextUtils.isEmpty(strArrM180a[1]) || TextUtils.isEmpty(strArrM180a[2]) || TextUtils.isEmpty(strArrM180a[3])) {
                 return null;
             }
             blankInstance = PerfClientReport.getBlankInstance();
-            blankInstance.production = Integer.parseInt(strArrM181a[0]);
-            blankInstance.clientInterfaceId = strArrM181a[1];
-            blankInstance.reportType = Integer.parseInt(strArrM181a[2]);
-            blankInstance.code = Integer.parseInt(strArrM181a[3]);
+            blankInstance.production = Integer.parseInt(strArrM180a[0]);
+            blankInstance.clientInterfaceId = strArrM180a[1];
+            blankInstance.reportType = Integer.parseInt(strArrM180a[2]);
+            blankInstance.code = Integer.parseInt(strArrM180a[3]);
             return blankInstance;
         } catch (Exception unused) {
             com.xiaomi.channel.commonutils.logger.b.c("parse per key error");
@@ -392,12 +392,12 @@ public class e {
     }
 
     private static PerfClientReport a(PerfClientReport perfClientReport, String str) {
-        long[] jArrM180a;
-        if (perfClientReport == null || (jArrM180a = m180a(str)) == null) {
+        long[] jArrM179a;
+        if (perfClientReport == null || (jArrM179a = m179a(str)) == null) {
             return null;
         }
-        perfClientReport.perfCounts = jArrM180a[0];
-        perfClientReport.perfLatencies = jArrM180a[1];
+        perfClientReport.perfCounts = jArrM179a[0];
+        perfClientReport.perfLatencies = jArrM179a[1];
         return perfClientReport;
     }
 

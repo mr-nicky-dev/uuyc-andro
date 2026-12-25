@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="ot">48dp</dimen>
+    <dimen name="t0">450dp</dimen>
+    <dimen name="dq">600dp</dimen>
+    <dimen name="qw">24dp</dimen>
+    <dimen name="rd">24dp</dimen>
+    <dimen name="sd">20dp</dimen>
+    <dimen name="c5">4dp</dimen>
+    <dimen name="aw">96dp</dimen>
+    <dimen name="fz">0dp</dimen>
+    <dimen name="q3">0dp</dimen>
+    <dimen name="vz">104dp</dimen>
+    <dimen name="b9">68dp</dimen>
+    <dimen name="bs">64dp</dimen>
+    <dimen name="jo">24dp</dimen>
+    <dimen name="t9">32dp</dimen>
+</resources>

@@ -1,61 +1,61 @@
 package p038c6;
 
-import Ce.d;
-import Ee.h;
-import Ne.f;
+import Ae.C;
+import Ee.e;
+import Ge.i;
+import Pe.f;
 import k1.F;
-import p357ye.A;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class a extends h implements f {
+public final class a extends i implements f {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f22363b;
+    public final /* synthetic */ int f21649b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f22364c;
+    public int f21650c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public /* synthetic */ Object f22365d;
+    public /* synthetic */ Object f21651d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ d f22366e;
+    public final /* synthetic */ d f21652e;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ a(d dVar, d dVar2, int i10) {
-        super(2, dVar2);
-        this.f22363b = i10;
-        this.f22366e = dVar;
+    public /* synthetic */ a(d dVar, e eVar, int i7) {
+        super(2, eVar);
+        this.f21649b = i7;
+        this.f21652e = dVar;
     }
 
-    @Override // Ee.a
-    public final d create(Object obj, d dVar) {
-        switch (this.f22363b) {
+    @Override // Ge.a
+    public final e create(Object obj, e eVar) {
+        switch (this.f21649b) {
             case 0:
-                a aVar = new a(this.f22366e, dVar, 0);
-                aVar.f22365d = obj;
+                a aVar = new a(this.f21652e, eVar, 0);
+                aVar.f21651d = obj;
                 return aVar;
             default:
-                a aVar2 = new a(this.f22366e, dVar, 1);
-                aVar2.f22365d = obj;
+                a aVar2 = new a(this.f21652e, eVar, 1);
+                aVar2.f21651d = obj;
                 return aVar2;
         }
     }
 
-    @Override // Ne.f
+    @Override // Pe.f
     public final Object invoke(Object obj, Object obj2) {
         F f10 = (F) obj;
-        d dVar = (d) obj2;
-        switch (this.f22363b) {
+        e eVar = (e) obj2;
+        switch (this.f21649b) {
             case 0:
-                ((a) create(f10, dVar)).invokeSuspend(A.f48718a);
+                ((a) create(f10, eVar)).invokeSuspend(C.f1672a);
                 break;
             default:
-                ((a) create(f10, dVar)).invokeSuspend(A.f48718a);
+                ((a) create(f10, eVar)).invokeSuspend(C.f1672a);
                 break;
         }
-        return De.a.f4909a;
+        return Fe.a.f6699a;
     }
 
     /* JADX WARN: Code duplicated, block: B:37:0x0102 A[RETURN] */
@@ -70,7 +70,7 @@ public final class a extends h implements f {
         	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
         	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
         */
-    @Override // Ee.a
+    @Override // Ge.a
     public final java.lang.Object invokeSuspend(java.lang.Object r12) {
         /*
             Method dump skipped, instruction units count: 288

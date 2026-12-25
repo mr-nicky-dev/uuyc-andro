@@ -1,6 +1,6 @@
 .class public final La0/S;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements La0/x;
@@ -55,11 +55,11 @@
 
 
 # virtual methods
-.method public final a(La0/n0;)La0/o0;
-    .locals 5
+.method public final a(La0/m0;)La0/o0;
+    .locals 3
 
     .line 1
-    new-instance v0, Lt8/b;
+    new-instance v0, Lm8/b;
 
     .line 2
     .line 3
@@ -78,11 +78,11 @@
 
     .line 9
     :cond_0
-    iget-object p1, p1, La0/n0;->a:LNe/d;
+    iget-object p1, p1, La0/m0;->a:LPe/d;
 
     .line 10
     .line 11
-    invoke-interface {p1, v1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 12
     .line 13
@@ -95,81 +95,19 @@
     .line 16
     .line 17
     :goto_0
-    sget-object v1, La0/p0;->a:[I
+    iget v1, p0, La0/S;->a:F
 
     .line 18
     .line 19
-    iget v1, p0, La0/S;->a:F
+    iget v2, p0, La0/S;->b:F
 
     .line 20
     .line 21
-    iget v2, p0, La0/S;->b:F
+    invoke-direct {v0, v1, v2, p1}, Lm8/b;-><init>(FFLa0/o;)V
 
     .line 22
     .line 23
-    if-eqz p1, :cond_1
-
     .line 24
-    .line 25
-    new-instance v3, LA0/C;
-
-    .line 26
-    .line 27
-    invoke-direct {v3, p1, v1, v2}, LA0/C;-><init>(La0/o;FF)V
-
-    .line 28
-    .line 29
-    .line 30
-    goto :goto_1
-
-    .line 31
-    :cond_1
-    new-instance v3, Lj8/c;
-
-    .line 32
-    .line 33
-    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
-
-    .line 34
-    .line 35
-    .line 36
-    new-instance p1, La0/A;
-
-    .line 37
-    .line 38
-    const v4, 0x3c23d70a    # 0.01f
-
-    .line 39
-    .line 40
-    .line 41
-    invoke-direct {p1, v1, v2, v4}, La0/A;-><init>(FFF)V
-
-    .line 42
-    .line 43
-    .line 44
-    iput-object p1, v3, Lj8/c;->a:Ljava/lang/Object;
-
-    .line 45
-    .line 46
-    :goto_1
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 47
-    .line 48
-    .line 49
-    new-instance p1, LU3/i;
-
-    .line 50
-    .line 51
-    invoke-direct {p1, v3}, LU3/i;-><init>(La0/p;)V
-
-    .line 52
-    .line 53
-    .line 54
-    iput-object p1, v0, Lt8/b;->a:Ljava/lang/Object;
-
-    .line 55
-    .line 56
     return-object v0
 .end method
 
@@ -232,7 +170,7 @@
 
     .line 27
     .line 28
-    invoke-static {p1, v0}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1, v0}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 29
     .line 30
@@ -293,7 +231,7 @@
 
     .line 15
     .line 16
-    invoke-static {v0, v2, v1}, LZ/a;->c(IFI)I
+    invoke-static {v0, v2, v1}, LZ/a;->d(IFI)I
 
     .line 17
     .line 18

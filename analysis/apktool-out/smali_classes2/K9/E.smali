@@ -1,39 +1,39 @@
 .class public final synthetic LK9/E;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/a;
 
 
 # instance fields
-.field public final synthetic a:F
+.field public final synthetic a:I
 
-.field public final synthetic b:F
+.field public final synthetic b:LF0/R0;
 
-.field public final synthetic c:F
+.field public final synthetic c:LF0/H0;
 
 
 # direct methods
-.method public synthetic constructor <init>(FFF)V
+.method public synthetic constructor <init>(LF0/b0;LF0/H0;I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p3, p0, LK9/E;->a:I
 
     .line 2
     .line 3
+    iput-object p1, p0, LK9/E;->b:LF0/R0;
+
     .line 4
-    iput p1, p0, LK9/E;->a:F
-
     .line 5
+    iput-object p2, p0, LK9/E;->c:LF0/H0;
+
     .line 6
-    iput p2, p0, LK9/E;->b:F
-
     .line 7
-    .line 8
-    iput p3, p0, LK9/E;->c:F
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 8
     .line 9
     .line 10
     return-void
@@ -41,65 +41,102 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final invoke()Ljava/lang/Object;
     .locals 2
 
     .line 1
-    check-cast p1, Ljava/lang/Float;
+    iget v0, p0, LK9/E;->a:I
 
     .line 2
     .line 3
-    invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    move-result p1
+    iget-object v0, p0, LK9/E;->b:LF0/R0;
 
     .line 7
-    iget v0, p0, LK9/E;->a:F
-
     .line 8
-    .line 9
-    iget v1, p0, LK9/E;->b:F
+    invoke-interface {v0}, LF0/R0;->getValue()Ljava/lang/Object;
 
+    .line 9
     .line 10
     .line 11
-    sub-float/2addr v0, v1
+    move-result-object v0
 
     .line 12
-    iget v1, p0, LK9/E;->c:F
+    check-cast v0, Ljava/lang/Number;
 
     .line 13
     .line 14
-    mul-float/2addr v1, p1
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
 
     .line 15
-    sub-float/2addr v0, v1
-
     .line 16
-    const/4 p1, 0x0
-
     .line 17
-    cmpg-float v1, v0, p1
+    move-result v0
 
     .line 18
+    iget-object v1, p0, LK9/E;->c:LF0/H0;
+
     .line 19
-    if-gez v1, :cond_0
-
     .line 20
+    invoke-virtual {v1, v0}, LF0/H0;->i(I)V
+
     .line 21
-    move v0, p1
-
     .line 22
-    :cond_0
-    invoke-static {v0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
-
     .line 23
+    :goto_0
+    sget-object v0, LAe/C;->a:LAe/C;
+
     .line 24
     .line 25
-    move-result-object p1
+    return-object v0
 
     .line 26
-    return-object p1
+    :pswitch_0
+    iget-object v0, p0, LK9/E;->b:LF0/R0;
+
+    .line 27
+    .line 28
+    invoke-interface {v0}, LF0/R0;->getValue()Ljava/lang/Object;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v0
+
+    .line 32
+    check-cast v0, Ljava/lang/Number;
+
+    .line 33
+    .line 34
+    invoke-virtual {v0}, Ljava/lang/Number;->intValue()I
+
+    .line 35
+    .line 36
+    .line 37
+    move-result v0
+
+    .line 38
+    iget-object v1, p0, LK9/E;->c:LF0/H0;
+
+    .line 39
+    .line 40
+    invoke-virtual {v1, v0}, LF0/H0;->i(I)V
+
+    .line 41
+    .line 42
+    .line 43
+    goto :goto_0
+
+    .line 44
+    nop
+
+    .line 45
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

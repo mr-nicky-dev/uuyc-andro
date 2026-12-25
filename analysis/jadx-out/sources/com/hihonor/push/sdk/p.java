@@ -2,20 +2,20 @@ package com.hihonor.push.sdk;
 
 import java.util.concurrent.Callable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class p implements Callable<Void> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ s f25469a;
+    public final /* synthetic */ s f24702a;
 
     public p(s sVar) {
-        this.f25469a = sVar;
+        this.f24702a = sVar;
     }
 
     @Override // java.util.concurrent.Callable
     public Void call() throws Exception {
-        this.f25469a.f25479b.a(true);
+        this.f24702a.f24712b.a(true);
         return null;
     }
 }

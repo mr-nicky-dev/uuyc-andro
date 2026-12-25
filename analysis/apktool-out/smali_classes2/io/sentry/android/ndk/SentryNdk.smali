@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/ndk/SentryNdk;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -248,7 +248,7 @@
 
     .line 40
     .line 41
-    invoke-static {v2, v0}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v0}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 42
     .line 43
@@ -273,7 +273,7 @@
 
     .line 53
     .line 54
-    invoke-static {v4, v0}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v0}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 55
     .line 56

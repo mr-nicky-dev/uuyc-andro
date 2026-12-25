@@ -15,7 +15,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class EditState extends UIThreadSet<Activity> {
     private static final String TAG = "SA.EditState";
@@ -23,7 +23,7 @@ public class EditState extends UIThreadSet<Activity> {
     private final Map<String, List<ViewVisitor>> mIntendedEdits = new HashMap();
     private final Map<Activity, Set<EditBinding>> mCurrentEdits = new HashMap();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class EditBinding implements ViewTreeObserver.OnGlobalLayoutListener, Runnable {
         private boolean mAlive = true;
         private volatile boolean mDying = false;
@@ -76,7 +76,7 @@ public class EditState extends UIThreadSet<Activity> {
                 }
                 this.mEdit.visit(view);
                 this.mHandler.removeCallbacks(this);
-                this.mHandler.postDelayed(this, a.f25250r);
+                this.mHandler.postDelayed(this, a.f24483r);
             }
         }
     }
@@ -88,8 +88,8 @@ public class EditState extends UIThreadSet<Activity> {
                     this.mCurrentEdits.put(activity, new HashSet());
                 }
                 int size = list.size();
-                for (int i10 = 0; i10 < size; i10++) {
-                    this.mCurrentEdits.get(activity).add(new EditBinding(view, list.get(i10), this.mUiThreadHandler));
+                for (int i7 = 0; i7 < size; i7++) {
+                    this.mCurrentEdits.get(activity).add(new EditBinding(view, list.get(i7), this.mUiThreadHandler));
                 }
             } catch (Throwable th) {
                 throw th;

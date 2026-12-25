@@ -1,39 +1,39 @@
 package com.vivo.push;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class n implements IPushActionListener {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ m.a f30707a;
+    final /* synthetic */ m.a f29924a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    final /* synthetic */ String f30708b;
+    final /* synthetic */ String f29925b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    final /* synthetic */ String f30709c;
+    final /* synthetic */ String f29926c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    final /* synthetic */ m f30710d;
+    final /* synthetic */ m f29927d;
 
     public n(m mVar, m.a aVar, String str, String str2) {
-        this.f30710d = mVar;
-        this.f30707a = aVar;
-        this.f30708b = str;
-        this.f30709c = str2;
+        this.f29927d = mVar;
+        this.f29924a = aVar;
+        this.f29925b = str;
+        this.f29926c = str2;
     }
 
     @Override // com.vivo.push.IPushActionListener
-    public final void onStateChanged(int i10) {
-        if (i10 != 0) {
+    public final void onStateChanged(int i7) {
+        if (i7 != 0) {
             com.vivo.push.restructure.a.a().h().a("");
             return;
         }
-        Object[] objArrB = this.f30707a.b();
+        Object[] objArrB = this.f29924a.b();
         if (objArrB == null || objArrB.length == 0) {
             com.vivo.push.util.t.a("PushClientManager", "bind app result is null");
         } else {
-            com.vivo.push.restructure.a.a().h().a((String) this.f30707a.b()[0], this.f30708b, this.f30709c);
+            com.vivo.push.restructure.a.a().h().a((String) this.f29924a.b()[0], this.f29925b, this.f29926c);
         }
     }
 }

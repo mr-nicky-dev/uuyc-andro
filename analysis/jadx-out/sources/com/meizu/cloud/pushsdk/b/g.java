@@ -9,29 +9,29 @@ import com.meizu.cloud.pushsdk.util.MzSystemUtils;
 public class g extends h<f> implements f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static g f26577a;
+    private static g f25806a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private boolean f26578b;
+    private boolean f25807b;
 
     private g(f fVar) {
         super(fVar);
-        this.f26578b = false;
+        this.f25807b = false;
     }
 
     public static g b() {
-        if (f26577a == null) {
+        if (f25806a == null) {
             synchronized (g.class) {
                 try {
-                    if (f26577a == null) {
-                        f26577a = new g(new b());
+                    if (f25806a == null) {
+                        f25806a = new g(new b());
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f26577a;
+        return f25806a;
     }
 
     public void a(Context context) {
@@ -50,10 +50,10 @@ public class g extends h<f> implements f {
 
     public void a(Context context, String str) {
         StringBuilder sb2;
-        if (this.f26578b) {
+        if (this.f25807b) {
             return;
         }
-        this.f26578b = true;
+        this.f25807b = true;
         b((context.getApplicationInfo().flags & 2) != 0);
         if (str == null) {
             if (Build.VERSION.SDK_INT >= 29) {

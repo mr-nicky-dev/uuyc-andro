@@ -9,7 +9,7 @@ import android.os.Bundle;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ActivityUtil {
     private static final int MAX_NUM = 20;
@@ -22,26 +22,26 @@ public class ActivityUtil {
 
         @Override // android.app.Application.ActivityLifecycleCallbacks
         public void onActivityStarted(Activity activity) {
-            int i10 = this.activityStartCount + 1;
-            this.activityStartCount = i10;
-            if (i10 == 1) {
+            int i7 = this.activityStartCount + 1;
+            this.activityStartCount = i7;
+            if (i7 == 1) {
                 ActivityUtil.this.isForeground = true;
                 Logger.d(ActivityUtil.TAG, "onActivityStarted");
-                for (int i11 = 0; i11 < ActivityUtil.this.onAppStatusListeners.size(); i11++) {
-                    ((OnAppStatusListener) ActivityUtil.this.onAppStatusListeners.get(i11)).onFront();
+                for (int i10 = 0; i10 < ActivityUtil.this.onAppStatusListeners.size(); i10++) {
+                    ((OnAppStatusListener) ActivityUtil.this.onAppStatusListeners.get(i10)).onFront();
                 }
             }
         }
 
         @Override // android.app.Application.ActivityLifecycleCallbacks
         public void onActivityStopped(Activity activity) {
-            int i10 = this.activityStartCount - 1;
-            this.activityStartCount = i10;
-            if (i10 == 0) {
+            int i7 = this.activityStartCount - 1;
+            this.activityStartCount = i7;
+            if (i7 == 0) {
                 Logger.d(ActivityUtil.TAG, "onActivityStopped");
                 ActivityUtil.this.isForeground = false;
-                for (int i11 = 0; i11 < ActivityUtil.this.onAppStatusListeners.size(); i11++) {
-                    ((OnAppStatusListener) ActivityUtil.this.onAppStatusListeners.get(i11)).onBack();
+                for (int i10 = 0; i10 < ActivityUtil.this.onAppStatusListeners.size(); i10++) {
+                    ((OnAppStatusListener) ActivityUtil.this.onAppStatusListeners.get(i10)).onBack();
                 }
             }
         }
@@ -67,7 +67,7 @@ public class ActivityUtil {
         }
     };
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface OnAppStatusListener {
         void onBack();
 
@@ -77,13 +77,13 @@ public class ActivityUtil {
     private ActivityUtil() {
     }
 
-    public static PendingIntent getActivities(Context context, int i10, Intent[] intentArr, int i11) {
+    public static PendingIntent getActivities(Context context, int i7, Intent[] intentArr, int i10) {
         if (context == null) {
             Logger.w(TAG, "context is null");
             return null;
         }
         try {
-            return PendingIntent.getActivities(context, i10, intentArr, i11);
+            return PendingIntent.getActivities(context, i7, intentArr, i10);
         } catch (RuntimeException e5) {
             Logger.e(TAG, "dealType rethrowFromSystemServer:", e5);
             return null;

@@ -7,91 +7,99 @@ import android.util.AttributeSet;
 import android.util.TypedValue;
 import android.view.ContextThemeWrapper;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class n {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public D5.a f9545a = new l();
+    public Z4.a f10047a = new l();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public D5.a f9546b = new l();
+    public Z4.a f10048b = new l();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public D5.a f9547c = new l();
+    public Z4.a f10049c = new l();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public D5.a f9548d = new l();
+    public Z4.a f10050d = new l();
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public d f9549e = new a(0.0f);
+    public d f10051e = new a(0.0f);
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public d f9550f = new a(0.0f);
+    public d f10052f = new a(0.0f);
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public d f9551g = new a(0.0f);
+    public d f10053g = new a(0.0f);
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public d f9552h = new a(0.0f);
+    public d f10054h = new a(0.0f);
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public f f9553i = new f();
-    public f j = new f();
-    public f k = new f();
+    public f f10055i;
+    public f j;
+    public f k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public f f9554l = new f();
+    public f f10056l;
 
-    public static I7.a a(Context context, int i10, int i11, a aVar) {
-        ContextThemeWrapper contextThemeWrapper = new ContextThemeWrapper(context, i10);
-        if (i11 != 0) {
-            contextThemeWrapper = new ContextThemeWrapper(contextThemeWrapper, i11);
+    public n() {
+        int i7 = 0;
+        this.f10055i = new f(i7);
+        this.j = new f(i7);
+        this.k = new f(i7);
+        this.f10056l = new f(i7);
+    }
+
+    public static I7.a a(Context context, int i7, int i10, a aVar) {
+        ContextThemeWrapper contextThemeWrapper = new ContextThemeWrapper(context, i7);
+        if (i10 != 0) {
+            contextThemeWrapper = new ContextThemeWrapper(contextThemeWrapper, i10);
         }
-        TypedArray typedArrayObtainStyledAttributes = contextThemeWrapper.obtainStyledAttributes(p150k6.a.f40066C);
+        TypedArray typedArrayObtainStyledAttributes = contextThemeWrapper.obtainStyledAttributes(p149k6.a.f40183C);
         try {
-            int i12 = typedArrayObtainStyledAttributes.getInt(0, 0);
-            int i13 = typedArrayObtainStyledAttributes.getInt(3, i12);
-            int i14 = typedArrayObtainStyledAttributes.getInt(4, i12);
-            int i15 = typedArrayObtainStyledAttributes.getInt(2, i12);
-            int i16 = typedArrayObtainStyledAttributes.getInt(1, i12);
+            int i11 = typedArrayObtainStyledAttributes.getInt(0, 0);
+            int i12 = typedArrayObtainStyledAttributes.getInt(3, i11);
+            int i13 = typedArrayObtainStyledAttributes.getInt(4, i11);
+            int i14 = typedArrayObtainStyledAttributes.getInt(2, i11);
+            int i15 = typedArrayObtainStyledAttributes.getInt(1, i11);
             d dVarC = c(typedArrayObtainStyledAttributes, 5, aVar);
             d dVarC2 = c(typedArrayObtainStyledAttributes, 8, dVarC);
             d dVarC3 = c(typedArrayObtainStyledAttributes, 9, dVarC);
             d dVarC4 = c(typedArrayObtainStyledAttributes, 7, dVarC);
             d dVarC5 = c(typedArrayObtainStyledAttributes, 6, dVarC);
             I7.a aVar2 = new I7.a();
-            aVar2.f7449a = D5.h.s(i13);
-            aVar2.f7453e = dVarC2;
-            aVar2.f7450b = D5.h.s(i14);
-            aVar2.f7454f = dVarC3;
-            aVar2.f7451c = D5.h.s(i15);
-            aVar2.f7455g = dVarC4;
-            aVar2.f7452d = D5.h.s(i16);
-            aVar2.f7456h = dVarC5;
+            aVar2.f7682a = Ye.k.j(i12);
+            aVar2.f7686e = dVarC2;
+            aVar2.f7683b = Ye.k.j(i13);
+            aVar2.f7687f = dVarC3;
+            aVar2.f7684c = Ye.k.j(i14);
+            aVar2.f7688g = dVarC4;
+            aVar2.f7685d = Ye.k.j(i15);
+            aVar2.f7689h = dVarC5;
             return aVar2;
         } finally {
             typedArrayObtainStyledAttributes.recycle();
         }
     }
 
-    public static I7.a b(Context context, AttributeSet attributeSet, int i10, int i11) {
+    public static I7.a b(Context context, AttributeSet attributeSet, int i7, int i10) {
         a aVar = new a(0);
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p150k6.a.f40093u, i10, i11);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p149k6.a.f40210u, i7, i10);
         int resourceId = typedArrayObtainStyledAttributes.getResourceId(0, 0);
         int resourceId2 = typedArrayObtainStyledAttributes.getResourceId(1, 0);
         typedArrayObtainStyledAttributes.recycle();
         return a(context, resourceId, resourceId2, aVar);
     }
 
-    public static d c(TypedArray typedArray, int i10, d dVar) {
-        TypedValue typedValuePeekValue = typedArray.peekValue(i10);
+    public static d c(TypedArray typedArray, int i7, d dVar) {
+        TypedValue typedValuePeekValue = typedArray.peekValue(i7);
         if (typedValuePeekValue != null) {
-            int i11 = typedValuePeekValue.type;
-            if (i11 == 5) {
+            int i10 = typedValuePeekValue.type;
+            if (i10 == 5) {
                 return new a(TypedValue.complexToDimensionPixelSize(typedValuePeekValue.data, typedArray.getResources().getDisplayMetrics()));
             }
-            if (i11 == 6) {
+            if (i10 == 6) {
                 return new k(typedValuePeekValue.getFraction(1.0f, 1.0f));
             }
         }
@@ -99,34 +107,34 @@ public final class n {
     }
 
     public final boolean d(RectF rectF) {
-        boolean z = this.f9554l.getClass().equals(f.class) && this.j.getClass().equals(f.class) && this.f9553i.getClass().equals(f.class) && this.k.getClass().equals(f.class);
-        float fA = this.f9549e.a(rectF);
-        return z && ((this.f9550f.a(rectF) > fA ? 1 : (this.f9550f.a(rectF) == fA ? 0 : -1)) == 0 && (this.f9552h.a(rectF) > fA ? 1 : (this.f9552h.a(rectF) == fA ? 0 : -1)) == 0 && (this.f9551g.a(rectF) > fA ? 1 : (this.f9551g.a(rectF) == fA ? 0 : -1)) == 0) && ((this.f9546b instanceof l) && (this.f9545a instanceof l) && (this.f9547c instanceof l) && (this.f9548d instanceof l));
+        boolean z = this.f10056l.getClass().equals(f.class) && this.j.getClass().equals(f.class) && this.f10055i.getClass().equals(f.class) && this.k.getClass().equals(f.class);
+        float fA = this.f10051e.a(rectF);
+        return z && ((this.f10052f.a(rectF) > fA ? 1 : (this.f10052f.a(rectF) == fA ? 0 : -1)) == 0 && (this.f10054h.a(rectF) > fA ? 1 : (this.f10054h.a(rectF) == fA ? 0 : -1)) == 0 && (this.f10053g.a(rectF) > fA ? 1 : (this.f10053g.a(rectF) == fA ? 0 : -1)) == 0) && ((this.f10048b instanceof l) && (this.f10047a instanceof l) && (this.f10049c instanceof l) && (this.f10050d instanceof l));
     }
 
     public final I7.a e() {
         I7.a aVar = new I7.a();
-        aVar.f7449a = this.f9545a;
-        aVar.f7450b = this.f9546b;
-        aVar.f7451c = this.f9547c;
-        aVar.f7452d = this.f9548d;
-        aVar.f7453e = this.f9549e;
-        aVar.f7454f = this.f9550f;
-        aVar.f7455g = this.f9551g;
-        aVar.f7456h = this.f9552h;
-        aVar.f7457i = this.f9553i;
+        aVar.f7682a = this.f10047a;
+        aVar.f7683b = this.f10048b;
+        aVar.f7684c = this.f10049c;
+        aVar.f7685d = this.f10050d;
+        aVar.f7686e = this.f10051e;
+        aVar.f7687f = this.f10052f;
+        aVar.f7688g = this.f10053g;
+        aVar.f7689h = this.f10054h;
+        aVar.f7690i = this.f10055i;
         aVar.j = this.j;
         aVar.k = this.k;
-        aVar.f7458l = this.f9554l;
+        aVar.f7691l = this.f10056l;
         return aVar;
     }
 
     public final n f(m mVar) {
         I7.a aVarE = e();
-        aVarE.f7453e = mVar.c(this.f9549e);
-        aVarE.f7454f = mVar.c(this.f9550f);
-        aVarE.f7456h = mVar.c(this.f9552h);
-        aVarE.f7455g = mVar.c(this.f9551g);
+        aVarE.f7686e = mVar.d(this.f10051e);
+        aVarE.f7687f = mVar.d(this.f10052f);
+        aVarE.f7689h = mVar.d(this.f10054h);
+        aVarE.f7688g = mVar.d(this.f10053g);
         return aVarE.a();
     }
 }

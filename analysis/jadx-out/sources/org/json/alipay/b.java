@@ -6,17 +6,17 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final Object f42952a = new a(0);
+    public static final Object f43379a = new a(0);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Map f42953b;
+    private Map f43380b;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class a {
         private a() {
         }
@@ -39,7 +39,7 @@ public class b {
     }
 
     public b() {
-        this.f42953b = new HashMap();
+        this.f43380b = new HashMap();
     }
 
     private static void b(Object obj) throws JSONException {
@@ -70,10 +70,10 @@ public class b {
         int length = str.length();
         StringBuffer stringBuffer = new StringBuffer(length + 4);
         stringBuffer.append('\"');
-        int i10 = 0;
+        int i7 = 0;
         char c10 = 0;
-        while (i10 < length) {
-            char cCharAt = str.charAt(i10);
+        while (i7 < length) {
+            char cCharAt = str.charAt(i7);
             if (cCharAt == '\f') {
                 str2 = "\\f";
             } else if (cCharAt != '\r') {
@@ -98,7 +98,7 @@ public class b {
                                 }
                                 break;
                         }
-                        i10++;
+                        i7++;
                         c10 = cCharAt;
                     } else {
                         stringBuffer.append('\\');
@@ -107,13 +107,13 @@ public class b {
                     stringBuffer.append('\\');
                 }
                 stringBuffer.append(cCharAt);
-                i10++;
+                i7++;
                 c10 = cCharAt;
             } else {
                 str2 = "\\r";
             }
             stringBuffer.append(str2);
-            i10++;
+            i7++;
             c10 = cCharAt;
         }
         stringBuffer.append('\"');
@@ -121,7 +121,7 @@ public class b {
     }
 
     public final Object a(String str) throws JSONException {
-        Object obj = str == null ? null : this.f42953b.get(str);
+        Object obj = str == null ? null : this.f43380b.get(str);
         if (obj != null) {
             return obj;
         }
@@ -139,7 +139,7 @@ public class b {
                 Object next = itA.next();
                 stringBuffer.append(c(next.toString()));
                 stringBuffer.append(':');
-                stringBuffer.append(a(this.f42953b.get(next)));
+                stringBuffer.append(a(this.f43380b.get(next)));
             }
             stringBuffer.append('}');
             return stringBuffer.toString();
@@ -181,15 +181,15 @@ public class b {
     }
 
     public final boolean b(String str) {
-        return this.f42953b.containsKey(str);
+        return this.f43380b.containsKey(str);
     }
 
     public b(Map map) {
-        this.f42953b = map == null ? new HashMap() : map;
+        this.f43380b = map == null ? new HashMap() : map;
     }
 
     public final Iterator a() {
-        return this.f42953b.keySet().iterator();
+        return this.f43380b.keySet().iterator();
     }
 
     public b(c cVar) throws JSONException {
@@ -221,9 +221,9 @@ public class b {
             }
             if (objD != null) {
                 b(objD);
-                this.f42953b.put(string, objD);
+                this.f43380b.put(string, objD);
             } else {
-                this.f42953b.remove(string);
+                this.f43380b.remove(string);
             }
             char c12 = cVar.c();
             if (c12 != ',' && c12 != ';') {

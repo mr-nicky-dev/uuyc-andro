@@ -3,7 +3,7 @@ package com.cmic.sso.sdk.a;
 import android.text.TextUtils;
 import com.cmic.sso.sdk.e.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class d {
     public static boolean a() {
@@ -50,11 +50,11 @@ public class d {
         return TextUtils.isEmpty(strA) ? str : strA;
     }
 
-    public static int b(int i10) {
-        return k.a("sso_config_xf", "pauseTime", i10);
+    public static int b(int i7) {
+        return k.a("sso_config_xf", "pauseTime", i7);
     }
 
-    public static int a(int i10) {
-        return k.a("sso_config_xf", "maxFailedLogTimes", i10);
+    public static int a(int i7) {
+        return k.a("sso_config_xf", "maxFailedLogTimes", i7);
     }
 }

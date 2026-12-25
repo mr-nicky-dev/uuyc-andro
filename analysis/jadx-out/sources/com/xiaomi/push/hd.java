@@ -8,12 +8,12 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class hd implements hh {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f31460a;
+    private String f30678a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private List<hd> f454a;
@@ -22,57 +22,57 @@ public class hd implements hh {
     private String[] f455a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f31461b;
+    private String f30679b;
 
     /* JADX INFO: renamed from: b, reason: collision with other field name */
     private String[] f456b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f31462c;
+    private String f30680c;
 
     public hd(String str, String str2, String[] strArr, String[] strArr2) {
         this.f454a = null;
-        this.f31460a = str;
-        this.f31461b = str2;
+        this.f30678a = str;
+        this.f30679b = str2;
         this.f455a = strArr;
         this.f456b = strArr2;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public String m552a() {
-        return this.f31460a;
+    public String m551a() {
+        return this.f30678a;
     }
 
     public String b() {
-        return this.f31461b;
+        return this.f30679b;
     }
 
     public String c() {
-        return !TextUtils.isEmpty(this.f31462c) ? hr.b(this.f31462c) : this.f31462c;
+        return !TextUtils.isEmpty(this.f30680c) ? hr.b(this.f30680c) : this.f30680c;
     }
 
     @Override // com.xiaomi.push.hh
     public String d() {
         StringBuilder sb2 = new StringBuilder("<");
-        sb2.append(this.f31460a);
-        if (!TextUtils.isEmpty(this.f31461b)) {
+        sb2.append(this.f30678a);
+        if (!TextUtils.isEmpty(this.f30679b)) {
             sb2.append(" xmlns=\"");
-            sb2.append(this.f31461b);
+            sb2.append(this.f30679b);
             sb2.append("\"");
         }
         String[] strArr = this.f455a;
         if (strArr != null && strArr.length > 0) {
-            for (int i10 = 0; i10 < this.f455a.length; i10++) {
-                if (!TextUtils.isEmpty(this.f456b[i10])) {
+            for (int i7 = 0; i7 < this.f455a.length; i7++) {
+                if (!TextUtils.isEmpty(this.f456b[i7])) {
                     sb2.append(" ");
-                    sb2.append(this.f455a[i10]);
+                    sb2.append(this.f455a[i7]);
                     sb2.append("=\"");
-                    sb2.append(hr.a(this.f456b[i10]));
+                    sb2.append(hr.a(this.f456b[i7]));
                     sb2.append("\"");
                 }
             }
         }
-        if (TextUtils.isEmpty(this.f31462c)) {
+        if (TextUtils.isEmpty(this.f30680c)) {
             List<hd> list = this.f454a;
             if (list == null || list.size() <= 0) {
                 sb2.append("/>");
@@ -83,14 +83,14 @@ public class hd implements hh {
                     sb2.append(it.next().d());
                 }
                 sb2.append("</");
-                sb2.append(this.f31460a);
+                sb2.append(this.f30678a);
                 sb2.append(">");
             }
         } else {
             sb2.append(">");
-            sb2.append(this.f31462c);
+            sb2.append(this.f30680c);
             sb2.append("</");
-            sb2.append(this.f31460a);
+            sb2.append(this.f30678a);
             sb2.append(">");
         }
         return sb2.toString();
@@ -102,20 +102,20 @@ public class hd implements hh {
 
     public Bundle a() {
         Bundle bundle = new Bundle();
-        bundle.putString("ext_ele_name", this.f31460a);
-        bundle.putString("ext_ns", this.f31461b);
-        bundle.putString("ext_text", this.f31462c);
+        bundle.putString("ext_ele_name", this.f30678a);
+        bundle.putString("ext_ns", this.f30679b);
+        bundle.putString("ext_text", this.f30680c);
         Bundle bundle2 = new Bundle();
         String[] strArr = this.f455a;
         if (strArr != null && strArr.length > 0) {
-            int i10 = 0;
+            int i7 = 0;
             while (true) {
                 String[] strArr2 = this.f455a;
-                if (i10 >= strArr2.length) {
+                if (i7 >= strArr2.length) {
                     break;
                 }
-                bundle2.putString(strArr2[i10], this.f456b[i10]);
-                i10++;
+                bundle2.putString(strArr2[i7], this.f456b[i7]);
+                i7++;
             }
         }
         bundle.putBundle("attributes", bundle2);
@@ -127,16 +127,16 @@ public class hd implements hh {
     }
 
     public hd(String str, String str2, String[] strArr, String[] strArr2, String str3, List<hd> list) {
-        this.f31460a = str;
-        this.f31461b = str2;
+        this.f30678a = str;
+        this.f30679b = str2;
         this.f455a = strArr;
         this.f456b = strArr2;
-        this.f31462c = str3;
+        this.f30680c = str3;
         this.f454a = list;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public Parcelable m551a() {
+    public Parcelable m550a() {
         return a();
     }
 
@@ -145,8 +145,8 @@ public class hd implements hh {
             return null;
         }
         Parcelable[] parcelableArr = new Parcelable[hdVarArr.length];
-        for (int i10 = 0; i10 < hdVarArr.length; i10++) {
-            parcelableArr[i10] = hdVarArr[i10].m551a();
+        for (int i7 = 0; i7 < hdVarArr.length; i7++) {
+            parcelableArr[i7] = hdVarArr[i7].m550a();
         }
         return parcelableArr;
     }
@@ -164,11 +164,11 @@ public class hd implements hh {
         Set<String> setKeySet = bundle2.keySet();
         String[] strArr = new String[setKeySet.size()];
         String[] strArr2 = new String[setKeySet.size()];
-        int i10 = 0;
+        int i7 = 0;
         for (String str : setKeySet) {
-            strArr[i10] = str;
-            strArr2[i10] = bundle2.getString(str);
-            i10++;
+            strArr[i7] = str;
+            strArr2[i7] = bundle2.getString(str);
+            i7++;
         }
         if (bundle.containsKey("children")) {
             Parcelable[] parcelableArray = bundle.getParcelableArray("children");
@@ -187,16 +187,16 @@ public class hd implements hh {
             if (this.f455a == null) {
                 return null;
             }
-            int i10 = 0;
+            int i7 = 0;
             while (true) {
                 String[] strArr = this.f455a;
-                if (i10 >= strArr.length) {
+                if (i7 >= strArr.length) {
                     return null;
                 }
-                if (str.equals(strArr[i10])) {
-                    return this.f456b[i10];
+                if (str.equals(strArr[i7])) {
+                    return this.f456b[i7];
                 }
-                i10++;
+                i7++;
             }
         } else {
             throw new IllegalArgumentException();
@@ -214,11 +214,11 @@ public class hd implements hh {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m553a(String str) {
+    public void m552a(String str) {
         if (!TextUtils.isEmpty(str)) {
-            this.f31462c = hr.a(str);
+            this.f30680c = hr.a(str);
         } else {
-            this.f31462c = str;
+            this.f30680c = str;
         }
     }
 }

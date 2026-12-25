@@ -1,8 +1,8 @@
 package com.netease.ntunisdk.base.utils;
 
 import A0.AbstractC0055b;
-import F.h;
 import H.b;
+import U3.f;
 import android.annotation.TargetApi;
 import android.app.Activity;
 import android.app.ActivityManager;
@@ -20,6 +20,7 @@ import android.view.ViewGroup;
 import android.webkit.WebView;
 import com.bun.miitmdid.core.Utils;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.ntunisdk.base.ConstProp;
 import com.netease.ntunisdk.base.GamerInterface;
 import com.netease.ntunisdk.base.SdkBase;
@@ -47,10 +48,9 @@ import javax.microedition.khronos.egl.EGLSurface;
 import javax.microedition.khronos.opengles.GL10;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class DeviceDataCenter {
     private static final String CACHE_FILE_NAME = "unisdk_devices_infos_file";
@@ -83,8 +83,8 @@ public class DeviceDataCenter {
             if (file != null && file.exists()) {
                 String name = file.getName();
                 if (!TextUtils.isEmpty(name) && name.startsWith("cpu")) {
-                    for (int i10 = 3; i10 < name.length(); i10++) {
-                        if (name.charAt(i10) < '0' || name.charAt(i10) > '9') {
+                    for (int i7 = 3; i7 < name.length(); i7++) {
+                        if (name.charAt(i7) < '0' || name.charAt(i7) > '9') {
                             return false;
                         }
                     }
@@ -98,11 +98,11 @@ public class DeviceDataCenter {
     private DeviceDataCenter() {
     }
 
-    private double formatDouble(double d9, int i10) {
+    private double formatDouble(double d9, int i7) {
         try {
-            return new BigDecimal(d9).setScale(i10, 4).doubleValue();
+            return new BigDecimal(d9).setScale(i7, 4).doubleValue();
         } catch (Exception e5) {
-            c0.w(e5, new StringBuilder("DataCenter [formatDouble] Exception="), TAG);
+            e.o(e5, new StringBuilder("DataCenter [formatDouble] Exception="), TAG);
             return -1.0d;
         }
     }
@@ -176,24 +176,29 @@ public class DeviceDataCenter {
             try {
                 int numberOfCPUCores = getNumberOfCPUCores();
                 if (numberOfCPUCores > 0) {
-                    for (int i10 = 0; i10 < numberOfCPUCores; i10++) {
-                        File file = new File("/sys/devices/system/cpu/cpu" + i10 + "/cpufreq/cpuinfo_max_freq");
+                    for (int i7 = 0; i7 < numberOfCPUCores; i7++) {
+                        File file = new File("/sys/devices/system/cpu/cpu" + i7 + "/cpufreq/cpuinfo_max_freq");
                         if (file.exists()) {
                             byte[] bArr = new byte[128];
-                            FileInputStream fileInputStreamF = h.f(file, new FileInputStream(file));
+                            FileInputStream fileInputStreamH = f.h(file, new FileInputStream(file));
                             try {
-                                fileInputStreamF.read(bArr);
-                                int i11 = 0;
-                                while (true) {
-                                    byte b4 = bArr[i11];
-                                    if (b4 < 48 || b4 > 57 || i11 >= 128) {
-                                        break;
+                                try {
+                                    fileInputStreamH.read(bArr);
+                                    int i10 = 0;
+                                    while (true) {
+                                        byte b4 = bArr[i10];
+                                        if (b4 < 48 || b4 > 57 || i10 >= 128) {
+                                            break;
+                                        }
+                                        i10++;
                                     }
-                                    i11++;
-                                }
-                                int i12 = Integer.parseInt(new String(bArr, 0, i11));
-                                if (i12 > intCacheInfo) {
-                                    intCacheInfo = i12;
+                                    int i11 = Integer.parseInt(new String(bArr, 0, i10));
+                                    if (i11 > intCacheInfo) {
+                                        intCacheInfo = i11;
+                                    }
+                                } catch (Throwable th) {
+                                    fileInputStreamH.close();
+                                    throw th;
                                 }
                             } catch (NumberFormatException e5) {
                                 UniSdkUtils.w(TAG, "DataCenter [getCPUMaxFreqKHz] NumberFormatException=" + e5.toString());
@@ -201,9 +206,8 @@ public class DeviceDataCenter {
                             } catch (Exception e8) {
                                 UniSdkUtils.w(TAG, "DataCenter [getCPUMaxFreqKHz] Exception=" + e8.toString());
                                 e8.printStackTrace();
-                            } finally {
-                                fileInputStreamF.close();
                             }
+                            fileInputStreamH.close();
                         }
                     }
                 }
@@ -212,7 +216,7 @@ public class DeviceDataCenter {
                 e10.printStackTrace();
                 intCacheInfo = -1;
             } catch (Exception e11) {
-                c0.w(e11, new StringBuilder("DataCenter [getCPUMaxFreqKHz] Exception2="), TAG);
+                e.o(e11, new StringBuilder("DataCenter [getCPUMaxFreqKHz] Exception2="), TAG);
                 intCacheInfo = -1;
             }
             if (-1 != intCacheInfo) {
@@ -229,24 +233,29 @@ public class DeviceDataCenter {
             try {
                 int numberOfCPUCores = getNumberOfCPUCores();
                 if (numberOfCPUCores > 0) {
-                    for (int i10 = 0; i10 < numberOfCPUCores; i10++) {
-                        File file = new File(SYM_DEVICES_SYSTEM_CPU + i10 + "/cpufreq/cpuinfo_min_freq");
+                    for (int i7 = 0; i7 < numberOfCPUCores; i7++) {
+                        File file = new File(SYM_DEVICES_SYSTEM_CPU + i7 + "/cpufreq/cpuinfo_min_freq");
                         if (file.exists()) {
                             byte[] bArr = new byte[128];
-                            FileInputStream fileInputStreamF = h.f(file, new FileInputStream(file));
+                            FileInputStream fileInputStreamH = f.h(file, new FileInputStream(file));
                             try {
-                                fileInputStreamF.read(bArr);
-                                int i11 = 0;
-                                while (true) {
-                                    byte b4 = bArr[i11];
-                                    if (b4 < 48 || b4 > 57 || i11 >= 128) {
-                                        break;
+                                try {
+                                    fileInputStreamH.read(bArr);
+                                    int i10 = 0;
+                                    while (true) {
+                                        byte b4 = bArr[i10];
+                                        if (b4 < 48 || b4 > 57 || i10 >= 128) {
+                                            break;
+                                        }
+                                        i10++;
                                     }
-                                    i11++;
-                                }
-                                int i12 = Integer.parseInt(new String(bArr, 0, i11));
-                                if (i12 > intCacheInfo) {
-                                    intCacheInfo = i12;
+                                    int i11 = Integer.parseInt(new String(bArr, 0, i10));
+                                    if (i11 > intCacheInfo) {
+                                        intCacheInfo = i11;
+                                    }
+                                } catch (Throwable th) {
+                                    fileInputStreamH.close();
+                                    throw th;
                                 }
                             } catch (NumberFormatException e5) {
                                 UniSdkUtils.w(TAG, "DataCenter [getCPUMinFreqKHz] NumberFormatException=" + e5.toString());
@@ -254,9 +263,8 @@ public class DeviceDataCenter {
                             } catch (Exception e8) {
                                 UniSdkUtils.w(TAG, "DataCenter [getCPUMinFreqKHz] Exception1=" + e8.toString());
                                 e8.printStackTrace();
-                            } finally {
-                                fileInputStreamF.close();
                             }
+                            fileInputStreamH.close();
                         }
                     }
                 }
@@ -265,7 +273,7 @@ public class DeviceDataCenter {
                 e10.printStackTrace();
                 intCacheInfo = -1;
             } catch (Exception e11) {
-                c0.w(e11, new StringBuilder("DataCenter [getCPUMinFreqKHz] Exception2="), TAG);
+                e.o(e11, new StringBuilder("DataCenter [getCPUMinFreqKHz] Exception2="), TAG);
                 intCacheInfo = -1;
             }
             if (-1 != intCacheInfo) {
@@ -355,7 +363,7 @@ public class DeviceDataCenter {
         } catch (Exception e8) {
             StringBuilder sb2 = new StringBuilder("DataCenter [getDeviceData] Exception =");
             str = TAG;
-            c0.w(e8, sb2, str);
+            e.o(e8, sb2, str);
         }
         UniSdkUtils.i(str, "DataCenter [getDeviceData] data=" + jSONObject.toString());
         return jSONObject;
@@ -476,7 +484,7 @@ public class DeviceDataCenter {
                 UniSdkUtils.w(TAG, "DataCenter [getNumberOfCPUCores] SecurityException=" + e8.toString());
                 e8.printStackTrace();
             } catch (Exception e10) {
-                c0.w(e10, new StringBuilder("DataCenter [getNumberOfCPUCores] Exception="), TAG);
+                e.o(e10, new StringBuilder("DataCenter [getNumberOfCPUCores] Exception="), TAG);
             }
             if (-1 != intCacheInfo) {
                 setIntCacheInfo(ConstProp.DEVICE_INFO_CPU_CORES_COUNT, intCacheInfo);
@@ -495,7 +503,7 @@ public class DeviceDataCenter {
                     stringCacheInfo = str;
                 }
             } catch (Exception e5) {
-                c0.w(e5, new StringBuilder("DataCenter [getPlatform] Exception="), TAG);
+                e.o(e5, new StringBuilder("DataCenter [getPlatform] Exception="), TAG);
             }
             if (!TextUtils.isEmpty(stringCacheInfo) && "unknow".equals(stringCacheInfo)) {
                 setStringCacheInfo(ConstProp.DEVICE_INFO_RO_BOARD_PLATFORM, stringCacheInfo);
@@ -533,9 +541,9 @@ public class DeviceDataCenter {
         }
         DisplayMetrics displayMetrics = new DisplayMetrics();
         ((Activity) context).getWindowManager().getDefaultDisplay().getMetrics(displayMetrics);
-        int i10 = displayMetrics.densityDpi;
-        setIntCacheInfo(ConstProp.DEVICE_INFO_SCREEN_DPI, i10);
-        return i10;
+        int i7 = displayMetrics.densityDpi;
+        setIntCacheInfo(ConstProp.DEVICE_INFO_SCREEN_DPI, i7);
+        return i7;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -554,17 +562,17 @@ public class DeviceDataCenter {
                     defaultDisplay.getMetrics(displayMetrics);
                     Point point = new Point();
                     defaultDisplay.getRealSize(point);
-                    int i10 = point.x;
-                    int i11 = point.y;
-                    if (i10 > 0) {
+                    int i7 = point.x;
+                    int i10 = point.y;
+                    if (i7 > 0) {
                         float f10 = displayMetrics.xdpi;
-                        if (f10 <= 0.0f || i11 <= 0) {
+                        if (f10 <= 0.0f || i10 <= 0) {
                             d9 = -1.0d;
                         } else {
                             float f11 = displayMetrics.ydpi;
                             if (f11 > 0.0f) {
-                                float f12 = i10;
-                                float f13 = i11;
+                                float f12 = i7;
+                                float f13 = i10;
                                 d9 = formatDouble(Math.sqrt(((f13 / f11) * (f13 / f11)) + ((f12 / f10) * (f12 / f10))), 1);
                             } else {
                                 d9 = -1.0d;
@@ -577,7 +585,7 @@ public class DeviceDataCenter {
                     d9 = -1.0d;
                 }
             } catch (Exception e5) {
-                c0.w(e5, new StringBuilder("DataCenter [getScreenInch] Exception="), TAG);
+                e.o(e5, new StringBuilder("DataCenter [getScreenInch] Exception="), TAG);
             }
             if (-1.0d != d9) {
                 stringCacheInfo = String.valueOf(d9);
@@ -597,8 +605,8 @@ public class DeviceDataCenter {
                 return "unknow";
             }
             DisplayMetrics displayMetrics = context.getResources().getDisplayMetrics();
-            int i10 = displayMetrics.widthPixels;
-            int i11 = displayMetrics.heightPixels;
+            int i7 = displayMetrics.widthPixels;
+            int i10 = displayMetrics.heightPixels;
             String screenInch = getScreenInch(context);
             if (TextUtils.isEmpty(screenInch)) {
                 d9 = -1.0d;
@@ -610,10 +618,10 @@ public class DeviceDataCenter {
                     d9 = -1.0d;
                 }
             }
-            if (i10 <= 0 || i11 <= 0 || d9 <= 0.0d) {
+            if (i7 <= 0 || i10 <= 0 || d9 <= 0.0d) {
                 dSqrt = -1.0d;
             } else {
-                dSqrt = Math.sqrt((i11 * i11) + (i10 * i10)) / d9;
+                dSqrt = Math.sqrt((i10 * i10) + (i7 * i7)) / d9;
             }
             if (-1.0d != dSqrt) {
                 stringCacheInfo = String.valueOf(dSqrt);
@@ -667,7 +675,7 @@ public class DeviceDataCenter {
                         }
                     }
                 } catch (Exception e5) {
-                    c0.w(e5, new StringBuilder("DataCenter [getSupported32Abis] Exception="), TAG);
+                    e.o(e5, new StringBuilder("DataCenter [getSupported32Abis] Exception="), TAG);
                 }
             }
             if (!TextUtils.isEmpty(stringCacheInfo)) {
@@ -690,7 +698,7 @@ public class DeviceDataCenter {
                     }
                 }
             } catch (Exception e5) {
-                c0.w(e5, new StringBuilder("DataCenter [getSupported64Abis] Exception="), TAG);
+                e.o(e5, new StringBuilder("DataCenter [getSupported64Abis] Exception="), TAG);
             }
             if (!TextUtils.isEmpty(stringCacheInfo)) {
                 setStringCacheInfo(ConstProp.DEVICE_INFO_SUPPORTED_64_BIT_ABIS, stringCacheInfo);
@@ -713,7 +721,7 @@ public class DeviceDataCenter {
                         }
                     }
                 } catch (Exception e5) {
-                    c0.w(e5, new StringBuilder("DataCenter [getSupportedAbis] Exception="), TAG);
+                    e.o(e5, new StringBuilder("DataCenter [getSupportedAbis] Exception="), TAG);
                 }
             }
             if (!TextUtils.isEmpty(stringCacheInfo)) {
@@ -728,7 +736,7 @@ public class DeviceDataCenter {
             Class<?> cls = Class.forName("android.os.SystemProperties");
             str2 = (String) cls.getMethod("get", String.class, String.class).invoke(cls, str, "");
         } catch (Exception e5) {
-            c0.w(e5, new StringBuilder("DataCenter [getSystemProperty] Exception="), TAG);
+            e.o(e5, new StringBuilder("DataCenter [getSystemProperty] Exception="), TAG);
         }
         UniSdkUtils.i(TAG, "DataCenter [getSystemProperty] " + str + " = " + str2);
         return str2;
@@ -786,7 +794,7 @@ public class DeviceDataCenter {
                         try {
                             bufferedReader.close();
                         } catch (Exception e10) {
-                            c0.w(e10, new StringBuilder("DataCenter [getTotalMemory] Exception2="), TAG);
+                            e.o(e10, new StringBuilder("DataCenter [getTotalMemory] Exception2="), TAG);
                         }
                     } catch (IOException e11) {
                         e8 = e11;
@@ -798,7 +806,7 @@ public class DeviceDataCenter {
                             } catch (Exception e12) {
                                 e = e12;
                                 sb2 = new StringBuilder("DataCenter [getTotalMemory] Exception2=");
-                                c0.w(e, sb2, TAG);
+                                e.o(e, sb2, TAG);
                                 jLongValue = -1;
                                 if (-1 != jLongValue) {
                                     stringCacheInfo = String.valueOf(jLongValue);
@@ -821,7 +829,7 @@ public class DeviceDataCenter {
                             } catch (Exception e14) {
                                 e = e14;
                                 sb2 = new StringBuilder("DataCenter [getTotalMemory] Exception2=");
-                                c0.w(e, sb2, TAG);
+                                e.o(e, sb2, TAG);
                                 jLongValue = -1;
                                 if (-1 != jLongValue) {
                                     stringCacheInfo = String.valueOf(jLongValue);
@@ -842,7 +850,7 @@ public class DeviceDataCenter {
                         try {
                             lineNumberReader.close();
                         } catch (Exception e15) {
-                            c0.w(e15, new StringBuilder("DataCenter [getTotalMemory] Exception2="), TAG);
+                            e.o(e15, new StringBuilder("DataCenter [getTotalMemory] Exception2="), TAG);
                         }
                     }
                     throw th;
@@ -945,12 +953,12 @@ public class DeviceDataCenter {
                 UniSdkUtils.i(TAG, "DataCenter [initGPUInfo] eglChooseConfig failed");
                 return;
             }
-            int i10 = iArr3[0];
-            if (i10 <= 0) {
+            int i7 = iArr3[0];
+            if (i7 <= 0) {
                 return;
             }
-            EGLConfig[] eGLConfigArr = new EGLConfig[i10];
-            if (!egl10.eglChooseConfig(eGLDisplayEglGetDisplay, iArr, eGLConfigArr, i10, iArr3)) {
+            EGLConfig[] eGLConfigArr = new EGLConfig[i7];
+            if (!egl10.eglChooseConfig(eGLDisplayEglGetDisplay, iArr, eGLConfigArr, i7, iArr3)) {
                 UniSdkUtils.i(TAG, "DataCenter [initGPUInfo] eglChooseConfig#2 failed");
                 return;
             }
@@ -1001,28 +1009,28 @@ public class DeviceDataCenter {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void initSuccessCallBack(int i10, String str) {
+    public void initSuccessCallBack(int i7, String str) {
         UniSdkUtils.w(TAG, "DataCenter [initCallBack]");
         GamerInterface inst = SdkMgr.getInst();
         if (inst == null) {
             UniSdkUtils.w(TAG, "DataCenter [initCallBack] param error");
             return;
         }
-        UniSdkUtils.i(TAG, "DataCenter [initCallBack] code=" + i10 + ", info=" + str);
+        UniSdkUtils.i(TAG, "DataCenter [initCallBack] code=" + i7 + ", info=" + str);
         try {
             JSONObject jSONObject = new JSONObject();
             jSONObject.put("methodId", "device_module_init");
-            jSONObject.put("code", i10);
+            jSONObject.put("code", i7);
             jSONObject.put("msg", str);
             ((SdkBase) inst).extendFuncCall(jSONObject.toString());
         } catch (Exception e5) {
-            c0.w(e5, new StringBuilder("DataCenter [initCallBack] Exception="), TAG);
+            e.o(e5, new StringBuilder("DataCenter [initCallBack] Exception="), TAG);
         }
-        if (i10 == 0) {
+        if (i7 == 0) {
             this.mInitSuccess = true;
         }
         UniSdkUtils.i(TAG, "DataCenter [initCallBack] mPostDataInInit=" + this.mPostDataInInit);
-        if (i10 == 0 && this.mPostDataInInit) {
+        if (i7 == 0 && this.mPostDataInInit) {
             UniSdkUtils.i(TAG, "DataCenter [initCallBack] call postDeviceData");
             postDeviceData();
         }
@@ -1031,16 +1039,16 @@ public class DeviceDataCenter {
     private boolean isCPUInfo64() {
         BufferedReader bufferedReader;
         Throwable th;
-        FileInputStream fileInputStreamF;
+        FileInputStream fileInputStreamH;
         StringBuilder sb2;
         File file = new File(PROC_CPU_INFO_PATH);
         if (!file.exists()) {
             return false;
         }
         try {
-            fileInputStreamF = h.f(file, new FileInputStream(file));
+            fileInputStreamH = f.h(file, new FileInputStream(file));
             try {
-                bufferedReader = new BufferedReader(new InputStreamReader(fileInputStreamF), WXMediaMessage.TITLE_LENGTH_LIMIT);
+                bufferedReader = new BufferedReader(new InputStreamReader(fileInputStreamH), WXMediaMessage.TITLE_LENGTH_LIMIT);
                 try {
                     String line = bufferedReader.readLine();
                     if (!TextUtils.isEmpty(line) && line.toLowerCase(Locale.US).contains("arch64")) {
@@ -1048,13 +1056,13 @@ public class DeviceDataCenter {
                         try {
                             bufferedReader.close();
                         } catch (Exception e5) {
-                            c0.w(e5, new StringBuilder("DataCenter [isCPUInfo64] Exception = "), TAG);
+                            e.o(e5, new StringBuilder("DataCenter [isCPUInfo64] Exception = "), TAG);
                         }
                         try {
-                            fileInputStreamF.close();
+                            fileInputStreamH.close();
                             return true;
                         } catch (Exception e8) {
-                            c0.w(e8, new StringBuilder("DataCenter [isCPUInfo64] Exception2 = "), TAG);
+                            e.o(e8, new StringBuilder("DataCenter [isCPUInfo64] Exception2 = "), TAG);
                             return true;
                         }
                     }
@@ -1062,15 +1070,15 @@ public class DeviceDataCenter {
                     try {
                         bufferedReader.close();
                     } catch (Exception e10) {
-                        c0.w(e10, new StringBuilder("DataCenter [isCPUInfo64] Exception = "), TAG);
+                        e.o(e10, new StringBuilder("DataCenter [isCPUInfo64] Exception = "), TAG);
                     }
                     try {
-                        fileInputStreamF.close();
+                        fileInputStreamH.close();
                         return false;
                     } catch (Exception e11) {
                         e = e11;
                         sb2 = new StringBuilder("DataCenter [isCPUInfo64] Exception2 = ");
-                        c0.w(e, sb2, TAG);
+                        e.o(e, sb2, TAG);
                         return false;
                     }
                 } catch (Throwable th2) {
@@ -1082,10 +1090,10 @@ public class DeviceDataCenter {
                             try {
                                 bufferedReader.close();
                             } catch (Exception e12) {
-                                c0.w(e12, new StringBuilder("DataCenter [isCPUInfo64] Exception = "), TAG);
+                                e.o(e12, new StringBuilder("DataCenter [isCPUInfo64] Exception = "), TAG);
                             }
                         }
-                        if (fileInputStreamF == null) {
+                        if (fileInputStreamH == null) {
                             return false;
                         }
                         try {
@@ -1093,7 +1101,7 @@ public class DeviceDataCenter {
                         } catch (Exception e13) {
                             e = e13;
                             sb2 = new StringBuilder("DataCenter [isCPUInfo64] Exception2 = ");
-                            c0.w(e, sb2, TAG);
+                            e.o(e, sb2, TAG);
                             return false;
                         }
                     } finally {
@@ -1101,14 +1109,14 @@ public class DeviceDataCenter {
                             try {
                                 bufferedReader.close();
                             } catch (Exception e14) {
-                                c0.w(e14, new StringBuilder("DataCenter [isCPUInfo64] Exception = "), TAG);
+                                e.o(e14, new StringBuilder("DataCenter [isCPUInfo64] Exception = "), TAG);
                             }
                         }
-                        if (fileInputStreamF != null) {
+                        if (fileInputStreamH != null) {
                             try {
-                                fileInputStreamF.close();
+                                fileInputStreamH.close();
                             } catch (Exception e15) {
-                                c0.w(e15, new StringBuilder("DataCenter [isCPUInfo64] Exception2 = "), TAG);
+                                e.o(e15, new StringBuilder("DataCenter [isCPUInfo64] Exception2 = "), TAG);
                             }
                         }
                     }
@@ -1120,7 +1128,7 @@ public class DeviceDataCenter {
         } catch (Throwable th4) {
             bufferedReader = null;
             th = th4;
-            fileInputStreamF = null;
+            fileInputStreamH = null;
         }
     }
 
@@ -1148,7 +1156,7 @@ public class DeviceDataCenter {
             try {
                 zExists = new File(SYSTEM_BIN_SU).exists();
             } catch (Exception e5) {
-                c0.w(e5, new StringBuilder("DataCenter [isRooted] Exception="), TAG);
+                e.o(e5, new StringBuilder("DataCenter [isRooted] Exception="), TAG);
                 zExists = false;
             }
             stringCacheInfo = String.valueOf(zExists);
@@ -1161,7 +1169,7 @@ public class DeviceDataCenter {
     public String isSupportAccelerometer() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_ACCELEROMETER);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(1, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(1, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_ACCELEROMETER, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1171,7 +1179,7 @@ public class DeviceDataCenter {
     public String isSupportAmbientTemperature() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_AMBIENT_TEMPERATURE);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(13, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(13, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_AMBIENT_TEMPERATURE, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1181,7 +1189,7 @@ public class DeviceDataCenter {
     public String isSupportGameRotationVector() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_GAME_ROTATION_VECTOR);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(15, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(15, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_GAME_ROTATION_VECTOR, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1191,7 +1199,7 @@ public class DeviceDataCenter {
     public String isSupportGeomagneticRotationVector() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_GEOMAGNETIC_ROTATION_VECTOR);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(20, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(20, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_GEOMAGNETIC_ROTATION_VECTOR, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1201,7 +1209,7 @@ public class DeviceDataCenter {
     public String isSupportGravity() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_GRAVITY);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(9, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(9, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_GRAVITY, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1211,7 +1219,7 @@ public class DeviceDataCenter {
     public String isSupportGyroscope() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_GYROSCOPE);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(4, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(4, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_GYROSCOPE, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1221,7 +1229,7 @@ public class DeviceDataCenter {
     public String isSupportGyroscopeUncalibrated() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_GYROSCOPE_UNCALIBRATED);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(16, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(16, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_GYROSCOPE_UNCALIBRATED, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1244,7 +1252,7 @@ public class DeviceDataCenter {
     public String isSupportHeartRate() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_HEART_RATE);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(21, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(21, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_HEART_RATE, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1254,7 +1262,7 @@ public class DeviceDataCenter {
     public String isSupportLight() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_LIGHT);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(5, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(5, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_LIGHT, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1264,7 +1272,7 @@ public class DeviceDataCenter {
     public String isSupportLinearAcceleration() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_LINEAR_ACCELERATION);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(10, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(10, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_LINEAR_ACCELERATION, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1274,7 +1282,7 @@ public class DeviceDataCenter {
     public String isSupportMagneticField() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_MAGNETIC_FIELD);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(2, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(2, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_MAGNETIC_FIELD, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1284,7 +1292,7 @@ public class DeviceDataCenter {
     public String isSupportMagneticFieldUncalibrated() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_MAGNETIC_FIELD_UNCALIBRATED);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(14, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(14, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_MAGNETIC_FIELD_UNCALIBRATED, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1307,7 +1315,7 @@ public class DeviceDataCenter {
     public String isSupportOrientation() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_ORIENTATION);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(3, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(3, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_ORIENTATION, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1317,7 +1325,7 @@ public class DeviceDataCenter {
     public String isSupportPickUpGesture() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_PICK_UP_GESTURE);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(25, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(25, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_PICK_UP_GESTURE, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1327,7 +1335,7 @@ public class DeviceDataCenter {
     public String isSupportPressure() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_PRESSURE);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(6, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(6, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_PRESSURE, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1337,7 +1345,7 @@ public class DeviceDataCenter {
     public String isSupportProximity() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_PROXIMITY);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(8, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(8, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_PROXIMITY, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1347,7 +1355,7 @@ public class DeviceDataCenter {
     public String isSupportRelativeHumidity() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_RELATIVE_HUMIDITY);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(12, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(12, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_RELATIVE_HUMIDITY, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1357,7 +1365,7 @@ public class DeviceDataCenter {
     public String isSupportRotationVector() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_ROTATION_VECTOR);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(11, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(11, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_ROTATION_VECTOR, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1367,7 +1375,7 @@ public class DeviceDataCenter {
     public String isSupportSignificantMotion() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_SIGNIFICANT_MOTION);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(17, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(17, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_SIGNIFICANT_MOTION, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1377,7 +1385,7 @@ public class DeviceDataCenter {
     public String isSupportStepCounter() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_STEP_COUNTER);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(19, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(19, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_STEP_COUNTER, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1387,7 +1395,7 @@ public class DeviceDataCenter {
     public String isSupportStepDetector() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_STEP_DETECTOR);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(18, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(18, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_STEP_DETECTOR, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1397,7 +1405,7 @@ public class DeviceDataCenter {
     public String isSupportTiltDetector() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_TILT_DETECTOR);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(22, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(22, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_TILT_DETECTOR, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1407,7 +1415,7 @@ public class DeviceDataCenter {
     public String isSupportWakeGesture() {
         String stringCacheInfo = getStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_WAKE_GESTURE);
         if (TextUtils.isEmpty(stringCacheInfo)) {
-            stringCacheInfo = c0.f(23, this.mSensorsInfoMap);
+            stringCacheInfo = e.f(23, this.mSensorsInfoMap);
             setStringCacheInfo(ConstProp.DEVICE_INFO_IS_SUPPORT_WAKE_GESTURE, stringCacheInfo);
         }
         return TextUtils.isEmpty(stringCacheInfo) ? "unknow" : stringCacheInfo;
@@ -1441,7 +1449,7 @@ public class DeviceDataCenter {
                                 jSONObject.put("result", str);
                                 ((SdkBase) inst).extendFuncCall(jSONObject.toString());
                             } catch (Exception e5) {
-                                c0.w(e5, new StringBuilder("DataCenter [postDeviceData] Exception="), DeviceDataCenter.TAG);
+                                e.o(e5, new StringBuilder("DataCenter [postDeviceData] Exception="), DeviceDataCenter.TAG);
                             }
                         }
                     }
@@ -1451,26 +1459,26 @@ public class DeviceDataCenter {
     }
 
     private byte[] readELFHeadrIndentArray(File file) {
-        FileInputStream fileInputStreamF;
+        FileInputStream fileInputStreamH;
         StringBuilder sb2;
         if (file != null && file.exists()) {
             try {
-                fileInputStreamF = h.f(file, new FileInputStream(file));
+                fileInputStreamH = f.h(file, new FileInputStream(file));
                 try {
                     byte[] bArr = new byte[16];
-                    int i10 = fileInputStreamF.read(bArr, 0, 16);
-                    if (i10 == 16) {
+                    int i7 = fileInputStreamH.read(bArr, 0, 16);
+                    if (i7 == 16) {
                         try {
-                            fileInputStreamF.close();
+                            fileInputStreamH.close();
                             return bArr;
                         } catch (Exception e5) {
-                            c0.w(e5, new StringBuilder("DataCenter [readELFHeadrIndentArray] Exception="), TAG);
+                            e.o(e5, new StringBuilder("DataCenter [readELFHeadrIndentArray] Exception="), TAG);
                             return bArr;
                         }
                     }
-                    UniSdkUtils.e(TAG, "DataCenter [readELFHeadrIndentArray] Error: e_indent lenght should be 16, but actual is ".concat(String.valueOf(i10)));
+                    UniSdkUtils.e(TAG, "DataCenter [readELFHeadrIndentArray] Error: e_indent lenght should be 16, but actual is ".concat(String.valueOf(i7)));
                     try {
-                        fileInputStreamF.close();
+                        fileInputStreamH.close();
                         return null;
                     } catch (Exception e8) {
                         e = e8;
@@ -1481,30 +1489,30 @@ public class DeviceDataCenter {
                     try {
                         UniSdkUtils.w(TAG, "DataCenter [readELFHeadrIndentArray] Throwable=" + th.toString());
                         th.printStackTrace();
-                        if (fileInputStreamF != null) {
+                        if (fileInputStreamH != null) {
                             try {
                             } catch (Exception e10) {
                                 e = e10;
                                 sb2 = new StringBuilder("DataCenter [readELFHeadrIndentArray] Exception=");
-                                c0.w(e, sb2, TAG);
+                                e.o(e, sb2, TAG);
                             }
                         }
                         return null;
                     } finally {
-                        if (fileInputStreamF != null) {
+                        if (fileInputStreamH != null) {
                             try {
-                                fileInputStreamF.close();
+                                fileInputStreamH.close();
                             } catch (Exception e11) {
-                                c0.w(e11, new StringBuilder("DataCenter [readELFHeadrIndentArray] Exception="), TAG);
+                                e.o(e11, new StringBuilder("DataCenter [readELFHeadrIndentArray] Exception="), TAG);
                             }
                         }
                     }
                 }
             } catch (Throwable th2) {
                 th = th2;
-                fileInputStreamF = null;
+                fileInputStreamH = null;
             }
-            c0.w(e, sb2, TAG);
+            e.o(e, sb2, TAG);
         }
         return null;
     }
@@ -1518,7 +1526,7 @@ public class DeviceDataCenter {
         editorEdit.commit();
     }
 
-    private void setIntCacheInfo(String str, int i10) {
+    private void setIntCacheInfo(String str, int i7) {
         if (this.sharedPreferences == null) {
             UniSdkUtils.w(TAG, "DataCenter [getDevicePerformanceScoreByCpuName] sharedPreferences == null");
         }
@@ -1526,7 +1534,7 @@ public class DeviceDataCenter {
             return;
         }
         SharedPreferences.Editor editorEdit = this.sharedPreferences.edit();
-        editorEdit.putInt(str, i10);
+        editorEdit.putInt(str, i7);
         editorEdit.commit();
     }
 
@@ -1601,7 +1609,7 @@ public class DeviceDataCenter {
                 inst.setPropStr(ConstProp.DEVICE_INFO_PERFORMANCE_SCORE_RANGE, String.valueOf(stringCacheInfo));
                 return;
             } catch (Exception e5) {
-                c0.w(e5, new StringBuilder("DataCenter [getDevicePerformanceScoreRange] Exception2="), TAG);
+                e.o(e5, new StringBuilder("DataCenter [getDevicePerformanceScoreRange] Exception2="), TAG);
                 return;
             }
         }
@@ -1651,7 +1659,7 @@ public class DeviceDataCenter {
                     }
                     ((SdkBase) inst).extendFuncCall(jSONObject3.toString());
                 } catch (Exception e10) {
-                    c0.w(e10, new StringBuilder("DataCenter [getDevicePerformanceScoreRange] Exception1="), DeviceDataCenter.TAG);
+                    e.o(e10, new StringBuilder("DataCenter [getDevicePerformanceScoreRange] Exception1="), DeviceDataCenter.TAG);
                 }
             }
         });
@@ -1899,7 +1907,7 @@ public class DeviceDataCenter {
                 if (!"unknow".equals(glVersion)) {
                     inst.setPropStr(ConstProp.DEVICE_INFO_GL_VERSION, glVersion);
                 }
-                StringBuilder sbI = AbstractC2594p.i("DataCenter [initDeviceInfos] glRenderer=", glRenderer, ", glVendor=", glVendor, ", glVersion=");
+                StringBuilder sbI = AbstractC2552p.i("DataCenter [initDeviceInfos] glRenderer=", glRenderer, ", glVendor=", glVendor, ", glVersion=");
                 sbI.append(glVersion);
                 UniSdkUtils.w(DeviceDataCenter.TAG, sbI.toString());
                 if (zDetect || !("unknow".equals(glRenderer) || "unknow".equals(glVendor) || "unknow".equals(glVersion))) {
@@ -1924,7 +1932,7 @@ public class DeviceDataCenter {
                     jSONObject.put("msg", "success");
                     ((SdkBase) inst).extendFuncCall(jSONObject.toString());
                 } catch (Exception e5) {
-                    c0.w(e5, new StringBuilder("DataCenter [getDevicePerformanceScore] Exception2="), DeviceDataCenter.TAG);
+                    e.o(e5, new StringBuilder("DataCenter [getDevicePerformanceScore] Exception2="), DeviceDataCenter.TAG);
                 }
             }
         });
@@ -1946,11 +1954,11 @@ public class DeviceDataCenter {
                 String stringCacheInfo = getStringCacheInfo("DEVICE_INFO_".concat(str));
                 String stringCacheInfo2 = getStringCacheInfo("DEVICE_INFO_RANGE");
                 String stringCacheInfo3 = getStringCacheInfo(ConstProp.DEVICE_INFO_CPU_NAME);
-                StringBuilder sbI = AbstractC2594p.i("DataCenter [getDevicePerformanceScore] get score from cache, score=", stringCacheInfo, ", scoreRange=", stringCacheInfo2, ", cpu=");
+                StringBuilder sbI = AbstractC2552p.i("DataCenter [getDevicePerformanceScore] get score from cache, score=", stringCacheInfo, ", scoreRange=", stringCacheInfo2, ", cpu=");
                 sbI.append(stringCacheInfo3);
                 UniSdkUtils.i(TAG, sbI.toString());
                 if (!TextUtils.isEmpty(stringCacheInfo) && !TextUtils.isEmpty(stringCacheInfo2) && !"-1".equals(stringCacheInfo) && !"unknow".equals(stringCacheInfo2)) {
-                    StringBuilder sbI2 = AbstractC2594p.i("DataCenter [getDevicePerformanceScore] cpu=", stringCacheInfo3, ", score=", stringCacheInfo, ", scoreRange=");
+                    StringBuilder sbI2 = AbstractC2552p.i("DataCenter [getDevicePerformanceScore] cpu=", stringCacheInfo3, ", score=", stringCacheInfo, ", scoreRange=");
                     sbI2.append(stringCacheInfo2);
                     UniSdkUtils.i(TAG, sbI2.toString());
                     try {
@@ -1970,7 +1978,7 @@ public class DeviceDataCenter {
                         inst.setPropStr(ConstProp.DEVICE_INFO_CPU_NAME, String.valueOf(stringCacheInfo3));
                         return;
                     } catch (Exception e5) {
-                        c0.w(e5, new StringBuilder("DataCenter [getDevicePerformanceScore] Exception2="), TAG);
+                        e.o(e5, new StringBuilder("DataCenter [getDevicePerformanceScore] Exception2="), TAG);
                         return;
                     }
                 }
@@ -2020,7 +2028,7 @@ public class DeviceDataCenter {
                                         str6 = str4;
                                         string2 = null;
                                         str8 = str5;
-                                        StringBuilder sbI3 = AbstractC2594p.i("DataCenter [getDevicePerformanceScore] cpu=", str8, ", score_result=", str6, ", score_range=");
+                                        StringBuilder sbI3 = AbstractC2552p.i("DataCenter [getDevicePerformanceScore] cpu=", str8, ", score_result=", str6, ", score_range=");
                                         sbI3.append(string2);
                                         UniSdkUtils.i(DeviceDataCenter.TAG, sbI3.toString());
                                         jSONObject2 = new JSONObject();
@@ -2066,7 +2074,7 @@ public class DeviceDataCenter {
                                 str5 = null;
                             }
                         }
-                        StringBuilder sbI4 = AbstractC2594p.i("DataCenter [getDevicePerformanceScore] cpu=", str8, ", score_result=", str6, ", score_range=");
+                        StringBuilder sbI4 = AbstractC2552p.i("DataCenter [getDevicePerformanceScore] cpu=", str8, ", score_result=", str6, ", score_range=");
                         sbI4.append(string2);
                         UniSdkUtils.i(DeviceDataCenter.TAG, sbI4.toString());
                         try {
@@ -2097,7 +2105,7 @@ public class DeviceDataCenter {
                             }
                             ((SdkBase) inst).extendFuncCall(jSONObject2.toString());
                         } catch (Exception e12) {
-                            c0.w(e12, new StringBuilder("DataCenter [getDevicePerformanceScore] Exception1="), DeviceDataCenter.TAG);
+                            e.o(e12, new StringBuilder("DataCenter [getDevicePerformanceScore] Exception1="), DeviceDataCenter.TAG);
                         }
                     }
                 });

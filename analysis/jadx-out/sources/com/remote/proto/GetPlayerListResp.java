@@ -1,38 +1,38 @@
 package com.remote.proto;
 
+import Be.t;
 import java.util.List;
-import p027bc.C1318k4;
-import p027bc.C1336m4;
-import p027bc.U3;
-import p370ze.s;
+import p057dc.C1508k4;
+import p057dc.C1526m4;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class GetPlayerListResp extends MuMuOperateResp {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f29619c;
+    public boolean f28833c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public List f29620d;
+    public List f28834d;
 
     public GetPlayerListResp() {
         super(0);
-        this.f29620d = s.f49141a;
+        this.f28834d = t.f2604a;
     }
 
-    @Override // p012ac.k
+    @Override // p044cc.k
     public final void a(U3 u10) {
         super.a(u10);
-        C1318k4 c1318k4 = u10.f21089i;
-        if (c1318k4 != null) {
-            C1336m4 c1336m4 = c1318k4.f21479d;
-            this.f29619c = c1336m4 != null ? c1336m4.f21556d : false;
-            List list = c1336m4 != null ? c1336m4.f21557e : null;
+        C1508k4 c1508k4 = u10.f32313i;
+        if (c1508k4 != null) {
+            C1526m4 c1526m4 = c1508k4.f32703d;
+            this.f28833c = c1526m4 != null ? c1526m4.f32780d : false;
+            List list = c1526m4 != null ? c1526m4.f32781e : null;
             if (list == null) {
-                list = s.f49141a;
+                list = t.f2604a;
             }
-            this.f29620d = list;
+            this.f28834d = list;
         }
     }
 }

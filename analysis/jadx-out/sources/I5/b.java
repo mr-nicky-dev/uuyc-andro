@@ -6,14 +6,14 @@ import java.nio.ByteBuffer;
 public final class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final ByteBuffer f7446a;
+    public final ByteBuffer f7679a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Long f7447b;
+    public final Long f7680b;
 
     public b(ByteBuffer byteBuffer, Long l10) {
-        this.f7446a = byteBuffer;
-        this.f7447b = l10;
+        this.f7679a = byteBuffer;
+        this.f7680b = l10;
     }
 
     public final boolean equals(Object obj) {
@@ -24,10 +24,10 @@ public final class b {
             return false;
         }
         b bVar = (b) obj;
-        return this.f7446a.equals(bVar.f7446a) && this.f7447b.equals(bVar.f7447b);
+        return this.f7679a.equals(bVar.f7679a) && this.f7680b.equals(bVar.f7680b);
     }
 
     public final int hashCode() {
-        return this.f7447b.hashCode() + ((this.f7446a.hashCode() + 31) * 31);
+        return this.f7680b.hashCode() + ((this.f7679a.hashCode() + 31) * 31);
     }
 }

@@ -1,11 +1,11 @@
 package com.tencent.mm.opensdk.modelbiz;
 
 import android.os.Bundle;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.tencent.mm.opensdk.modelbase.BaseReq;
 import com.tencent.mm.opensdk.modelbase.BaseResp;
 import com.tencent.mm.opensdk.utils.Log;
 import com.tencent.mm.opensdk.utils.d;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes2.dex */
 public class WXChannelShareVideo {
@@ -46,7 +46,7 @@ public class WXChannelShareVideo {
                     this.jumpInfo = iWXChannelJumpInfo;
                     iWXChannelJumpInfo.unserialize(bundle);
                 } catch (Exception e5) {
-                    c0.y(e5, c0.k("get WXChannelJumpInfo from bundle failed: unknown ident ", string, ", ex = "), TAG);
+                    e.y(e5, e.j("get WXChannelJumpInfo from bundle failed: unknown ident ", string, ", ex = "), TAG);
                 }
             }
         }

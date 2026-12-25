@@ -3,57 +3,57 @@ package androidx.compose.ui.viewinterop;
 import P0.e;
 import P0.f;
 import Q1.b;
-import Q1.i;
+import Q1.h;
 import android.content.Context;
 import android.os.Parcelable;
 import android.util.SparseArray;
 import android.view.View;
 import androidx.compose.ui.node.Owner;
 import androidx.compose.ui.platform.AbstractComposeView;
-import p133j1.d;
+import p132j1.d;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewFactoryHolder<T extends View> extends AndroidViewHolder {
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    public final View f18643A;
+    public final View f19183A;
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    public final d f18644B;
+    public final d f19184B;
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    public e f18645C;
+    public e f19185C;
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    public Ne.d f18646D;
+    public Pe.d f19186D;
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    public Ne.d f18647E;
+    public Pe.d f19187E;
 
     /* JADX INFO: renamed from: F, reason: collision with root package name */
-    public Ne.d f18648F;
+    public Pe.d f19188F;
 
-    public ViewFactoryHolder(Context context, Ne.d dVar, androidx.compose.runtime.a aVar, f fVar, int i10, Owner owner) {
-        View view = (View) dVar.e(context);
+    public ViewFactoryHolder(Context context, Pe.d dVar, androidx.compose.runtime.a aVar, f fVar, int i7, Owner owner) {
+        View view = (View) dVar.f(context);
         d dVar2 = new d();
-        super(context, aVar, i10, dVar2, view, owner);
-        this.f18643A = view;
-        this.f18644B = dVar2;
+        super(context, aVar, i7, dVar2, view, owner);
+        this.f19183A = view;
+        this.f19184B = dVar2;
         setClipChildren(false);
-        String strValueOf = String.valueOf(i10);
+        String strValueOf = String.valueOf(i7);
         Object objD = fVar != null ? fVar.d(strValueOf) : null;
         SparseArray<Parcelable> sparseArray = objD instanceof SparseArray ? (SparseArray) objD : null;
         if (sparseArray != null) {
             view.restoreHierarchyState(sparseArray);
         }
         if (fVar != null) {
-            setSavableRegistryEntry(fVar.e(strValueOf, new i(this, 2)));
+            setSavableRegistryEntry(fVar.e(strValueOf, new h(this, 2)));
         }
-        b bVar = b.f11506f;
-        this.f18646D = bVar;
-        this.f18647E = bVar;
-        this.f18648F = bVar;
+        b bVar = b.f11527f;
+        this.f19186D = bVar;
+        this.f19187E = bVar;
+        this.f19188F = bVar;
     }
 
     public static final void m(ViewFactoryHolder viewFactoryHolder) {
@@ -61,46 +61,46 @@ public final class ViewFactoryHolder<T extends View> extends AndroidViewHolder {
     }
 
     private final void setSavableRegistryEntry(e eVar) {
-        e eVar2 = this.f18645C;
+        e eVar2 = this.f19185C;
         if (eVar2 != null) {
-            ((p239q5.d) eVar2).z();
+            ((p237q5.d) eVar2).y();
         }
-        this.f18645C = eVar;
+        this.f19185C = eVar;
     }
 
     public final d getDispatcher() {
-        return this.f18644B;
+        return this.f19184B;
     }
 
-    public final Ne.d getReleaseBlock() {
-        return this.f18648F;
+    public final Pe.d getReleaseBlock() {
+        return this.f19188F;
     }
 
-    public final Ne.d getResetBlock() {
-        return this.f18647E;
+    public final Pe.d getResetBlock() {
+        return this.f19187E;
     }
 
     public /* bridge */ /* synthetic */ AbstractComposeView getSubCompositionView() {
         return null;
     }
 
-    public final Ne.d getUpdateBlock() {
-        return this.f18646D;
+    public final Pe.d getUpdateBlock() {
+        return this.f19186D;
     }
 
-    public final void setReleaseBlock(Ne.d dVar) {
-        this.f18648F = dVar;
-        setRelease(new i(this, 3));
+    public final void setReleaseBlock(Pe.d dVar) {
+        this.f19188F = dVar;
+        setRelease(new h(this, 3));
     }
 
-    public final void setResetBlock(Ne.d dVar) {
-        this.f18647E = dVar;
-        setReset(new i(this, 4));
+    public final void setResetBlock(Pe.d dVar) {
+        this.f19187E = dVar;
+        setReset(new h(this, 4));
     }
 
-    public final void setUpdateBlock(Ne.d dVar) {
-        this.f18646D = dVar;
-        setUpdate(new i(this, 5));
+    public final void setUpdateBlock(Pe.d dVar) {
+        this.f19186D = dVar;
+        setUpdate(new h(this, 5));
     }
 
     public View getViewRoot() {

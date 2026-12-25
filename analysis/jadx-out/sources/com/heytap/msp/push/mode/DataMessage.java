@@ -173,20 +173,20 @@ public class DataMessage extends BaseMode {
         this.mMessageID = str;
     }
 
-    public void setMessageType(int i10) {
-        this.mMessageType = i10;
+    public void setMessageType(int i7) {
+        this.mMessageType = i7;
     }
 
     public void setMiniProgramPkg(String str) {
         this.mMiniProgramPkg = str;
     }
 
-    public void setMsgCommand(int i10) {
-        this.mMsgCommand = i10;
+    public void setMsgCommand(int i7) {
+        this.mMsgCommand = i7;
     }
 
-    public void setNotifyID(int i10) {
-        this.mNotifyID = i10;
+    public void setNotifyID(int i7) {
+        this.mNotifyID = i7;
     }
 
     public void setRule(String str) {
@@ -201,8 +201,8 @@ public class DataMessage extends BaseMode {
         this.mStatisticsExtra = str;
     }
 
-    public void setTaskID(int i10) {
-        this.mTaskID = b.e(i10, "");
+    public void setTaskID(int i7) {
+        this.mTaskID = b.e(i7, "");
     }
 
     public void setTimeRanges(String str) {

@@ -1,40 +1,43 @@
 package H2;
 
-import A0.AbstractC0055b;
-import android.text.TextUtils;
+import java.nio.ByteBuffer;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class s implements q, p302uf.g {
+public final class s {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f6947a;
+    public int f7416a = 1;
 
-    public /* synthetic */ s(String str, boolean z) {
-        this.f6947a = str;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final v f7417b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public v f7418c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public v f7419d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public int f7420e;
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public int f7421f;
+
+    public s(v vVar) {
+        this.f7417b = vVar;
+        this.f7418c = vVar;
     }
 
-    @Override // p302uf.g
-    public String a() {
-        return AbstractC0055b.m(new StringBuilder("expected '"), this.f6947a, '\'');
+    public final void a() {
+        this.f7416a = 1;
+        this.f7418c = this.f7417b;
+        this.f7421f = 0;
     }
 
-    @Override // H2.q
-    public boolean h(CharSequence charSequence, int i10, int i11, z zVar) {
-        if (!TextUtils.equals(charSequence.subSequence(i10, i11), this.f6947a)) {
-            return true;
-        }
-        zVar.f6972c = (zVar.f6972c & 3) | 4;
-        return false;
-    }
-
-    public s(String str) {
-        Oe.k.e(str, "expected");
-        this.f6947a = str;
-    }
-
-    @Override // H2.q
-    public Object c() {
-        return this;
+    public final boolean b() {
+        I2.a aVarB = this.f7418c.f7432b.b();
+        int iA = aVarB.a(6);
+        return !(iA == 0 || ((ByteBuffer) aVarB.f3818d).get(iA + aVarB.f3815a) == 0) || this.f7420e == 65039;
     }
 }

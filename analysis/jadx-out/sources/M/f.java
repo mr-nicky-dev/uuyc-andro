@@ -1,86 +1,87 @@
 package M;
 
-import B1.AbstractC0149s;
-import B1.C0138g;
-import B1.a0;
-import D.InterfaceC0316y;
-import F1.h;
+import B1.AbstractC0118s;
+import B1.C0107g;
+import B1.Z;
+import Be.t;
+import D.InterfaceC0313y;
+import F1.i;
 import L.l;
 import N1.m;
-import Q0.C0690b;
+import Q0.C0711b;
 import Q0.g;
+import Q0.n;
 import android.os.Trace;
 import java.util.List;
 import java.util.Map;
-import p370ze.s;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class f implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f9022a;
+    public final /* synthetic */ int f9279a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Object f9023b;
+    public final /* synthetic */ Object f9280b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ Object f9024c;
+    public final /* synthetic */ Object f9281c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ Object f9025d;
+    public final /* synthetic */ Object f9282d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ Object f9026e;
+    public final /* synthetic */ Object f9283e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final /* synthetic */ Object f9027f;
+    public final /* synthetic */ Object f9284f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final /* synthetic */ Object f9028g;
+    public final /* synthetic */ Object f9285g;
 
-    public /* synthetic */ f(Object obj, Object obj2, Object obj3, Object obj4, Object obj5, Object obj6, int i10) {
-        this.f9022a = i10;
-        this.f9023b = obj;
-        this.f9024c = obj2;
-        this.f9025d = obj3;
-        this.f9026e = obj4;
-        this.f9027f = obj5;
-        this.f9028g = obj6;
+    public /* synthetic */ f(Object obj, Object obj2, Object obj3, Object obj4, Object obj5, Object obj6, int i7) {
+        this.f9279a = i7;
+        this.f9280b = obj;
+        this.f9281c = obj2;
+        this.f9282d = obj3;
+        this.f9283e = obj4;
+        this.f9284f = obj5;
+        this.f9285g = obj6;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        C0690b c0690bC;
-        switch (this.f9022a) {
+        C0711b c0711bC;
+        switch (this.f9279a) {
             case 0:
-                ((p295u8.a) this.f9023b).A((InterfaceC0316y) this.f9024c, (InterfaceC0316y) this.f9025d, (l) this.f9026e, (l) this.f9027f, (Map.Entry) this.f9028g);
+                ((p296u8.a) this.f9280b).A((InterfaceC0313y) this.f9281c, (InterfaceC0313y) this.f9282d, (l) this.f9283e, (l) this.f9284f, (Map.Entry) this.f9285g);
                 return;
             default:
-                a0 a0Var = (a0) this.f9023b;
-                m mVar = (m) this.f9024c;
-                List list = (List) this.f9025d;
-                C0138g c0138g = (C0138g) this.f9026e;
-                N1.c cVar = (N1.c) this.f9027f;
-                h hVar = (h) this.f9028g;
+                Z z = (Z) this.f9280b;
+                m mVar = (m) this.f9281c;
+                List list = (List) this.f9282d;
+                C0107g c0107g = (C0107g) this.f9283e;
+                N1.c cVar = (N1.c) this.f9284f;
+                i iVar = (i) this.f9285g;
                 Trace.beginSection("BackgroundTextMeasurement");
                 try {
-                    g gVarK = Q0.m.k();
-                    C0690b c0690b = gVarK instanceof C0690b ? (C0690b) gVarK : null;
-                    if (c0690b == null || (c0690bC = c0690b.C(null, null)) == null) {
+                    g gVarK = n.k();
+                    C0711b c0711b = gVarK instanceof C0711b ? (C0711b) gVarK : null;
+                    if (c0711b == null || (c0711bC = c0711b.C(null, null)) == null) {
                         throw new IllegalStateException("Cannot create a mutable snapshot of an read-only snapshot");
                     }
                     try {
-                        g gVarJ = c0690bC.j();
+                        g gVarJ = c0711bC.j();
                         try {
-                            a0 a0VarJ = AbstractC0149s.j(a0Var, mVar);
+                            Z zJ = AbstractC0118s.j(z, mVar);
                             if (list == null) {
-                                list = s.f49141a;
+                                list = t.f2604a;
                             }
-                            new p295u8.a(c0138g, a0VarJ, list, cVar, hVar).h();
+                            new p296u8.a(c0107g, zJ, list, cVar, iVar).g();
                             g.q(gVarJ);
-                            c0690bC.w().d();
-                            c0690bC.c();
+                            c0711bC.w().d();
+                            c0711bC.c();
                             Trace.endSection();
                             return;
                         } catch (Throwable th) {
@@ -91,7 +92,7 @@ public final /* synthetic */ class f implements Runnable {
                         try {
                             throw th2;
                         } catch (Throwable th3) {
-                            c0690bC.c();
+                            c0711bC.c();
                             throw th3;
                         }
                     }

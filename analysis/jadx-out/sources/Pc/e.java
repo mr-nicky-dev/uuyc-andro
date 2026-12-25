@@ -1,94 +1,140 @@
 package Pc;
 
-import Nc.h;
-import p357ye.p;
+import Ae.q;
+import Df.A;
+import Df.m;
+import Df.z;
+import E9.N;
+import J9.C0573m;
+import Qc.p;
+import Qe.k;
+import Qe.w;
+import Ze.n;
+import com.huawei.hms.common.data.DataHolder;
+import com.meizu.cloud.pushsdk.constants.PushConstants;
+import com.netease.push.utils.PushConstantsImpl;
+import com.remote.app.BlinkApplication;
+import com.xiaomi.mipush.sdk.PushMessageHelper;
+import java.util.LinkedHashMap;
+import java.util.Map;
+import p104gf.C1936c0;
+import p104gf.C1961s;
+import p104gf.D;
+import p140ja.i;
+import p354y8.r;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class e implements h {
+public abstract class e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final e f11356a = new e();
+    public static W7.c f11260a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final p f11357b = p179m5.a.K(new La.e(28));
+    public static p224p8.d f11261b;
 
-    /* JADX WARN: Code restructure failed: missing block: B:11:0x0029, code lost:
-    
-        r6 = (Bf.m) r6.get("data");
-     */
-    @Override // Nc.h
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public final boolean a(Bf.z r5, java.lang.String r6) {
-        /*
-            r4 = this;
-            java.lang.String r0 = "event"
-            Oe.k.e(r6, r0)
-            Oc.i r0 = Oc.i._AppViewScreen
-            java.lang.String r0 = r0.b()
-            boolean r6 = r6.equals(r0)
-            r0 = 0
-            if (r6 == 0) goto L7a
-            if (r5 != 0) goto L15
-            goto L7a
-        L15:
-            Oc.o r6 = Oc.o._title
-            java.lang.String r6 = "$title"
-            r1 = 0
-            java.lang.String r5 = p179m5.a.S(r5, r6, r1)
-            if (r5 != 0) goto L21
-            goto L7a
-        L21:
-            kc.a r6 = p156kc.a.f40688c
-            Bf.z r6 = p156kc.i.f(r6)
-            if (r6 == 0) goto L4f
-            java.lang.String r2 = "data"
-            java.lang.Object r6 = r6.get(r2)
-            Bf.m r6 = (Bf.m) r6
-            if (r6 == 0) goto L4f
-            Bf.s r2 = da.h.f32575a     // Catch: java.lang.Exception -> L45
-            r2.getClass()     // Catch: java.lang.Exception -> L45
-            Bf.y r3 = Bf.z.Companion     // Catch: java.lang.Exception -> L45
-            wf.b r3 = r3.serializer()     // Catch: java.lang.Exception -> L45
-            wf.a r3 = (p330wf.a) r3     // Catch: java.lang.Exception -> L45
-            java.lang.Object r6 = r2.a(r3, r6)     // Catch: java.lang.Exception -> L45
-            goto L50
-        L45:
-            r2 = move-exception
-            java.lang.String r3 = "JsonIO"
-            java.lang.String r6 = r6.toString()
-            p257rb.a.c(r3, r6, r2)
-        L4f:
-            r6 = r1
-        L50:
-            Bf.z r6 = (Bf.z) r6
-            if (r6 != 0) goto L5c
-            ye.p r6 = Pc.e.f11357b
-            java.lang.Object r6 = r6.getValue()
-            Bf.z r6 = (Bf.z) r6
-        L5c:
-            int r6 = p179m5.a.O(r0, r6, r5)
-            if (r6 != 0) goto L64
-            r5 = 1
-            return r5
-        L64:
-            if (r6 >= 0) goto L67
-            goto L7a
-        L67:
-            ie.a r0 = hc.b.f37040a
-            java.lang.String r2 = "key_page_view_log_record"
-            java.lang.String r0 = r0.b(r2, r1)
-            P0.k r1 = new P0.k
-            r2 = 2
-            r1.<init>(r2)
-            boolean r5 = p059de.e.S(r0, r5, r6, r1)
-            return r5
-        L7a:
-            return r0
-        */
-        throw new UnsupportedOperationException("Method not decompiled: Pc.e.a(Bf.z, java.lang.String):boolean");
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public static String f11262c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public static final C1961s f11263d = D.b();
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public static final q f11264e = U3.f.J(new C0573m(23));
+
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public static final q f11265f = U3.f.J(new C0573m(24));
+
+    public static void a(z zVar, String str) {
+        z zVarF;
+        k.e(str, "name");
+        String strS0 = n.S0(str, "$");
+        String strK = null;
+        if (zVar == null) {
+            zVarF = null;
+        } else {
+            LinkedHashMap linkedHashMap = new LinkedHashMap();
+            for (Map.Entry entry : zVar.f4861a.entrySet()) {
+                String str2 = (String) entry.getKey();
+                m mVar = (m) entry.getValue();
+                String strS1 = n.S0(str2, "$");
+                k.e(mVar, "element");
+            }
+            z zVar2 = new z(linkedHashMap);
+            int iHashCode = str.hashCode();
+            if (iHashCode != -438795693) {
+                zVar2 = iHashCode != 1346192529 ? p221p4.g.F(p221p4.g.F(p221p4.g.F(p221p4.g.F(p221p4.g.F(zVar2, PushConstants.DEVICE_ID, "controlled_device_id"), "type_num", "errorcode"), DataHolder.TYPE_STRING, PushMessageHelper.ERROR_TYPE), "state_string", "streamer_version"), "content_string", "source_id") : p221p4.g.F(p221p4.g.F(p221p4.g.F(p221p4.g.F(p221p4.g.F(zVar2, PushConstants.DEVICE_ID, "controlled_device_id"), "type_num", "errorcode"), DataHolder.TYPE_STRING, PushMessageHelper.ERROR_TYPE), "state_string", "streamer_version"), "content_string", "source_id");
+            } else if (str.equals("event_controlled")) {
+                zVar2 = p221p4.g.F(zVar2, "state_string", "control_type");
+            }
+            zVarF = p221p4.g.F(zVar2, "source", "nrd_source");
+        }
+        A a10 = new A(0);
+        if (zVarF != null) {
+            for (Map.Entry entry2 : zVarF.f4861a.entrySet()) {
+                a10.b((m) entry2.getValue(), (String) entry2.getKey());
+            }
+        }
+        for (Map.Entry entry3 : ((Map) f11264e.getValue()).entrySet()) {
+            String str3 = (String) entry3.getKey();
+            Object value = entry3.getValue();
+            if (value instanceof Integer) {
+                p179m5.d.a0(a10, str3, (Number) value);
+            } else {
+                p179m5.d.b0(a10, str3, value.toString());
+            }
+        }
+        p296u8.a aVar = lg.a.f41117b;
+        if (aVar == null) {
+            throw new IllegalStateException("KoinApplication has not been started");
+        }
+        p179m5.d.b0(a10, "nrd_user_id", ((K8.c) ((ug.a) aVar.f47156d).f47605d.c(w.a(K8.c.class), null, null)).b());
+        p179m5.d.b0(a10, "nrd_device_id", i.b());
+        p179m5.d.b0(a10, "nrd_oaid", i.c());
+        p296u8.a aVar2 = lg.a.f41117b;
+        if (aVar2 == null) {
+            throw new IllegalStateException("KoinApplication has not been started");
+        }
+        p296u8.a aVar3 = lg.a.f41117b;
+        if (aVar3 == null) {
+            throw new IllegalStateException("KoinApplication has not been started");
+        }
+        r rVar = (r) ((p322w8.a) ((ug.a) aVar3.f47156d).f47605d.c(w.a(p322w8.a.class), null, null)).f().f6592b.getValue();
+        int i7 = rVar != null ? rVar.f48962f : 0;
+        String str4 = PushConstantsImpl.NONE;
+        p179m5.d.b0(a10, "vip_status", i7 > 0 ? "formal" : PushConstantsImpl.NONE);
+        if (i7 == 1) {
+            str4 = "personal_vip";
+        } else if (i7 == 2) {
+            str4 = "global_vip";
+        }
+        p179m5.d.b0(a10, "vip_level", str4);
+        z zVarA = a10.a();
+        boolean zEquals = str.equals(Qc.i._AppViewScreen.b());
+        q qVar = f11265f;
+        if (!zEquals) {
+            k.e("event, " + strS0 + " -> " + zVarA, "message");
+            ((W7.b) qVar.getValue()).a(strS0, zVarA);
+            return;
+        }
+        if (zVar != null) {
+            p pVar = p._title;
+            strK = og.c.K(zVar, "$title", null);
+        }
+        if (strK == null || strK.length() == 0) {
+            return;
+        }
+        k.e("pageView(" + strK + ") -> " + zVarA, "message");
+        ((W7.b) qVar.getValue()).b(strK, zVarA);
+    }
+
+    public static void b(z zVar, String str) {
+        k.e(str, "name");
+        if (f11260a != null) {
+            a(zVar, str);
+            return;
+        }
+        BlinkApplication blinkApplication = p140ja.f.f39818a;
+        D.F(C1936c0.f36839a, null, null, new N(str, zVar, (Ee.e) null, 25), 3);
     }
 }

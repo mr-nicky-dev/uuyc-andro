@@ -1,14 +1,14 @@
 .class public final Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;
 .super Lcom/remote/provider/BlinkFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final synthetic i:[LVe/e;
+.field public static final synthetic i:[LXe/e;
 
 
 # instance fields
-.field public final g:LI7/g;
+.field public final g:Lio/sentry/internal/debugmeta/c;
 
 .field public final h:Landroid/animation/AnimatorSet;
 
@@ -18,7 +18,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, LOe/p;
+    new-instance v0, LQe/p;
 
     .line 2
     .line 3
@@ -37,12 +37,12 @@
     const/4 v4, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LOe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2, v3, v4}, LQe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v1, LOe/w;->a:LOe/x;
+    sget-object v1, LQe/w;->a:LQe/x;
 
     .line 14
     .line 15
@@ -54,7 +54,7 @@
     const/4 v1, 0x1
 
     .line 19
-    new-array v1, v1, [LVe/e;
+    new-array v1, v1, [LXe/e;
 
     .line 20
     .line 21
@@ -62,7 +62,7 @@
 
     .line 22
     .line 23
-    sput-object v1, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->i:[LVe/e;
+    sput-object v1, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->i:[LXe/e;
 
     .line 24
     .line 25
@@ -78,11 +78,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, LC9/h;->i:LC9/h;
+    sget-object v0, LD9/h;->i:LD9/h;
 
     .line 5
     .line 6
-    invoke-static {p0, v0}, Lp4/g;->i(Landroidx/fragment/app/Fragment;LNe/d;)LI7/g;
+    invoke-static {p0, v0}, LE/e;->m(Landroidx/fragment/app/Fragment;LPe/d;)Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
@@ -90,7 +90,7 @@
     move-result-object v0
 
     .line 10
-    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->g:LI7/g;
+    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->g:Lio/sentry/internal/debugmeta/c;
 
     .line 11
     .line 12
@@ -112,16 +112,16 @@
 
 
 # virtual methods
-.method public final l()V
+.method public final k()V
     .locals 7
 
     .line 1
-    invoke-super {p0}, Lcom/remote/provider/BlinkFragment;->l()V
+    invoke-super {p0}, Lcom/remote/provider/BlinkFragment;->k()V
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->m()LO8/m;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->l()LO8/m;
 
     .line 5
     .line 6
@@ -307,7 +307,7 @@
     .line 92
     .line 93
     .line 94
-    invoke-static {v2}, Lm5/e;->Q(I)I
+    invoke-static {v2}, LD5/a;->X(I)I
 
     .line 95
     .line 96
@@ -383,11 +383,11 @@
     throw v0
 .end method
 
-.method public final m()LO8/m;
+.method public final l()LO8/m;
     .locals 2
 
     .line 1
-    sget-object v0, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->i:[LVe/e;
+    sget-object v0, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->i:[LXe/e;
 
     .line 2
     .line 3
@@ -398,11 +398,11 @@
 
     .line 5
     .line 6
-    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->g:LI7/g;
+    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->g:Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v1, p0, v0}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
+    invoke-virtual {v1, p0, v0}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
 
     .line 9
     .line 10
@@ -425,12 +425,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->m()LO8/m;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->l()LO8/m;
 
     .line 7
     .line 8
@@ -446,7 +446,7 @@
 
     .line 13
     .line 14
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -483,7 +483,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -493,7 +493,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->m()LO8/m;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->l()LO8/m;
 
     .line 10
     .line 11
@@ -505,19 +505,19 @@
 
     .line 14
     .line 15
-    new-instance v0, LC9/g;
+    new-instance v0, LD9/g;
 
     .line 16
     .line 17
     const/4 v1, 0x0
 
     .line 18
-    invoke-direct {v0, p0, v1}, LC9/g;-><init>(Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;I)V
+    invoke-direct {v0, p0, v1}, LD9/g;-><init>(Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;I)V
 
     .line 19
     .line 20
     .line 21
-    invoke-static {p2, v0}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p2, v0}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 22
     .line 23
@@ -526,19 +526,19 @@
 
     .line 25
     .line 26
-    new-instance p2, LC9/g;
+    new-instance p2, LD9/g;
 
     .line 27
     .line 28
     const/4 v0, 0x1
 
     .line 29
-    invoke-direct {p2, p0, v0}, LC9/g;-><init>(Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;I)V
+    invoke-direct {p2, p0, v0}, LD9/g;-><init>(Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;I)V
 
     .line 30
     .line 31
     .line 32
-    invoke-static {p1, p2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p1, p2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 33
     .line 34
@@ -592,7 +592,7 @@
     .line 60
     .line 61
     .line 62
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->m()LO8/m;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->l()LO8/m;
 
     .line 63
     .line 64
@@ -609,7 +609,7 @@
     .line 69
     .line 70
     .line 71
-    invoke-static {p2}, Lm5/e;->Q(I)I
+    invoke-static {p2}, LD5/a;->X(I)I
 
     .line 72
     .line 73
@@ -662,7 +662,7 @@
     .line 94
     .line 95
     .line 96
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->m()LO8/m;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/guide/GestureGuideSecondFragment;->l()LO8/m;
 
     .line 97
     .line 98

@@ -10,7 +10,7 @@ import com.netease.push.utils.PushSetting;
 import com.netease.push.utils.VersionManager;
 import com.sensorsdata.analytics.android.sdk.aop.push.PushAutoTrackHelper;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class TimeTickReceiver extends BroadcastReceiver {
     private static final String TAG = "NGPush_TimeTickReceiver";
@@ -42,13 +42,13 @@ public class TimeTickReceiver extends BroadcastReceiver {
         PushLog.d(str, "startService");
         PushLog.d(str, "intent action:" + intentCreateServiceIntent.getAction());
         PushLog.d(str, "intent package:" + intentCreateServiceIntent.getPackage());
-        int i10 = 0;
+        int i7 = 0;
         try {
-            i10 = context.getPackageManager().getPackageInfo(context.getPackageName(), 0).applicationInfo.targetSdkVersion;
+            i7 = context.getPackageManager().getPackageInfo(context.getPackageName(), 0).applicationInfo.targetSdkVersion;
         } catch (PackageManager.NameNotFoundException e5) {
             PushLog.e(TAG, "PackageManager.NameNotFoundException:" + e5.toString());
         }
-        if (i10 >= 26) {
+        if (i7 >= 26) {
             context.startForegroundService(intentCreateServiceIntent);
         } else {
             context.startService(intentCreateServiceIntent);

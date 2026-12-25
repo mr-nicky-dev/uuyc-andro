@@ -10,7 +10,7 @@ import java.io.InputStream;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class SHA256 {
     public static byte[] digest(byte[] bArr) {
@@ -31,16 +31,16 @@ public abstract class SHA256 {
                 bufferedInputStream = new BufferedInputStream(new FileInputStream(file));
                 try {
                     byte[] bArr = new byte[4096];
-                    int i10 = 0;
+                    int i7 = 0;
                     while (true) {
-                        int i11 = bufferedInputStream.read(bArr);
-                        if (i11 == -1) {
+                        int i10 = bufferedInputStream.read(bArr);
+                        if (i10 == -1) {
                             break;
                         }
-                        i10 += i11;
-                        messageDigest.update(bArr, 0, i11);
+                        i7 += i10;
+                        messageDigest.update(bArr, 0, i10);
                     }
-                    if (i10 > 0) {
+                    if (i7 > 0) {
                         byte[] bArrDigest = messageDigest.digest();
                         IOUtils.closeQuietly((InputStream) bufferedInputStream);
                         return bArrDigest;

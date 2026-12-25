@@ -6,58 +6,58 @@ import android.text.method.MetaKeyKeyListener;
 import android.view.KeyEvent;
 import android.view.View;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e implements KeyListener {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final KeyListener f7863a;
+    public final KeyListener f8161a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final w5.a f7864b;
+    public final p151k8.c f8162b;
 
     public e(KeyListener keyListener) {
-        w5.a aVar = new w5.a();
-        this.f7863a = keyListener;
-        this.f7864b = aVar;
+        p151k8.c cVar = new p151k8.c(6);
+        this.f8161a = keyListener;
+        this.f8162b = cVar;
     }
 
     @Override // android.text.method.KeyListener
-    public final void clearMetaKeyState(View view, Editable editable, int i10) {
-        this.f7863a.clearMetaKeyState(view, editable, i10);
+    public final void clearMetaKeyState(View view, Editable editable, int i7) {
+        this.f8161a.clearMetaKeyState(view, editable, i7);
     }
 
     @Override // android.text.method.KeyListener
     public final int getInputType() {
-        return this.f7863a.getInputType();
+        return this.f8161a.getInputType();
     }
 
     @Override // android.text.method.KeyListener
-    public final boolean onKeyDown(View view, Editable editable, int i10, KeyEvent keyEvent) {
-        boolean zH;
+    public final boolean onKeyDown(View view, Editable editable, int i7, KeyEvent keyEvent) {
+        boolean zG;
         boolean z;
-        this.f7864b.getClass();
-        if (i10 != 67) {
-            zH = i10 != 112 ? false : p239q5.d.h(editable, keyEvent, true);
+        this.f8162b.getClass();
+        if (i7 != 67) {
+            zG = i7 != 112 ? false : p237q5.d.g(editable, keyEvent, true);
         } else {
-            zH = p239q5.d.h(editable, keyEvent, false);
+            zG = p237q5.d.g(editable, keyEvent, false);
         }
-        if (zH) {
+        if (zG) {
             MetaKeyKeyListener.adjustMetaAfterKeypress(editable);
             z = true;
         } else {
             z = false;
         }
-        return z || this.f7863a.onKeyDown(view, editable, i10, keyEvent);
+        return z || this.f8161a.onKeyDown(view, editable, i7, keyEvent);
     }
 
     @Override // android.text.method.KeyListener
     public final boolean onKeyOther(View view, Editable editable, KeyEvent keyEvent) {
-        return this.f7863a.onKeyOther(view, editable, keyEvent);
+        return this.f8161a.onKeyOther(view, editable, keyEvent);
     }
 
     @Override // android.text.method.KeyListener
-    public final boolean onKeyUp(View view, Editable editable, int i10, KeyEvent keyEvent) {
-        return this.f7863a.onKeyUp(view, editable, i10, keyEvent);
+    public final boolean onKeyUp(View view, Editable editable, int i7, KeyEvent keyEvent) {
+        return this.f8161a.onKeyUp(view, editable, i7, keyEvent);
     }
 }

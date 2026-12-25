@@ -1,22 +1,22 @@
 package com.remote.streamer.push;
 
 import A0.AbstractC0055b;
-import Af.C0084c;
-import Af.T;
-import Af.e0;
-import Af.i0;
-import Oe.f;
-import Oe.k;
+import Ae.i;
+import Ae.j;
+import Af.g;
+import Be.t;
+import Cf.C0260c;
+import Cf.T;
+import Cf.e0;
+import Cf.i0;
+import Qe.f;
+import Qe.k;
+import com.meizu.cloud.pushsdk.handler.e;
 import java.util.List;
-import p032c0.c0;
-import p179m5.a;
-import p330wf.b;
-import p330wf.h;
-import p357ye.i;
-import p358yf.g;
-import p370ze.s;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class TerminalUpgrade extends PushMsg {
@@ -24,7 +24,7 @@ public final class TerminalUpgrade extends PushMsg {
     public static final Companion Companion = new Companion(null);
     public static final int $stable = 8;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -38,7 +38,7 @@ public final class TerminalUpgrade extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class SilentUpgradeParticipantInfo {
         public static final int $stable = 0;
@@ -46,7 +46,7 @@ public final class TerminalUpgrade extends PushMsg {
         private final String deviceId;
         private final int platform;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -65,24 +65,24 @@ public final class TerminalUpgrade extends PushMsg {
             this((String) null, 0, 3, (f) (0 == true ? 1 : 0));
         }
 
-        public static /* synthetic */ SilentUpgradeParticipantInfo copy$default(SilentUpgradeParticipantInfo silentUpgradeParticipantInfo, String str, int i10, int i11, Object obj) {
-            if ((i11 & 1) != 0) {
+        public static /* synthetic */ SilentUpgradeParticipantInfo copy$default(SilentUpgradeParticipantInfo silentUpgradeParticipantInfo, String str, int i7, int i10, Object obj) {
+            if ((i10 & 1) != 0) {
                 str = silentUpgradeParticipantInfo.deviceId;
             }
-            if ((i11 & 2) != 0) {
-                i10 = silentUpgradeParticipantInfo.platform;
+            if ((i10 & 2) != 0) {
+                i7 = silentUpgradeParticipantInfo.platform;
             }
-            return silentUpgradeParticipantInfo.copy(str, i10);
+            return silentUpgradeParticipantInfo.copy(str, i7);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(SilentUpgradeParticipantInfo silentUpgradeParticipantInfo, p371zf.b bVar, g gVar) {
-            if (bVar.g(gVar) || silentUpgradeParticipantInfo.deviceId != null) {
-                bVar.p(gVar, 0, i0.f1636a, silentUpgradeParticipantInfo.deviceId);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(SilentUpgradeParticipantInfo silentUpgradeParticipantInfo, Bf.b bVar, g gVar) {
+            if (bVar.p(gVar) || silentUpgradeParticipantInfo.deviceId != null) {
+                bVar.A(gVar, 0, i0.f3915a, silentUpgradeParticipantInfo.deviceId);
             }
-            if (!bVar.g(gVar) && silentUpgradeParticipantInfo.platform == 0) {
+            if (!bVar.p(gVar) && silentUpgradeParticipantInfo.platform == 0) {
                 return;
             }
-            bVar.w(1, silentUpgradeParticipantInfo.platform, gVar);
+            bVar.C(1, silentUpgradeParticipantInfo.platform, gVar);
         }
 
         public final String component1() {
@@ -93,8 +93,8 @@ public final class TerminalUpgrade extends PushMsg {
             return this.platform;
         }
 
-        public final SilentUpgradeParticipantInfo copy(String str, int i10) {
-            return new SilentUpgradeParticipantInfo(str, i10);
+        public final SilentUpgradeParticipantInfo copy(String str, int i7) {
+            return new SilentUpgradeParticipantInfo(str, i7);
         }
 
         public boolean equals(Object obj) {
@@ -125,22 +125,22 @@ public final class TerminalUpgrade extends PushMsg {
             return "SilentUpgradeParticipantInfo(deviceId=" + this.deviceId + ", platform=" + this.platform + ")";
         }
 
-        public /* synthetic */ SilentUpgradeParticipantInfo(int i10, String str, int i11, e0 e0Var) {
-            this.deviceId = (i10 & 1) == 0 ? null : str;
-            if ((i10 & 2) == 0) {
+        public /* synthetic */ SilentUpgradeParticipantInfo(int i7, String str, int i10, e0 e0Var) {
+            this.deviceId = (i7 & 1) == 0 ? null : str;
+            if ((i7 & 2) == 0) {
                 this.platform = 0;
             } else {
-                this.platform = i11;
+                this.platform = i10;
             }
         }
 
-        public SilentUpgradeParticipantInfo(String str, int i10) {
+        public SilentUpgradeParticipantInfo(String str, int i7) {
             this.deviceId = str;
-            this.platform = i10;
+            this.platform = i7;
         }
 
-        public /* synthetic */ SilentUpgradeParticipantInfo(String str, int i10, int i11, f fVar) {
-            this((i11 & 1) != 0 ? null : str, (i11 & 2) != 0 ? 0 : i10);
+        public /* synthetic */ SilentUpgradeParticipantInfo(String str, int i7, int i10, f fVar) {
+            this((i10 & 1) != 0 ? null : str, (i10 & 2) != 0 ? 0 : i7);
         }
 
         public static /* synthetic */ void getDeviceId$annotations() {
@@ -150,7 +150,7 @@ public final class TerminalUpgrade extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class TerminalUpgradeData {
         private final List<SilentUpgradeParticipantInfo> participants;
@@ -158,9 +158,9 @@ public final class TerminalUpgrade extends PushMsg {
         private final String type;
         public static final Companion Companion = new Companion(null);
         public static final int $stable = 8;
-        private static final p357ye.h[] $childSerializers = {null, a.J(i.f48729b, new p010aa.f(6)), null};
+        private static final i[] $childSerializers = {null, U3.f.I(j.f1683b, new p042ca.b(9)), null};
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -180,35 +180,35 @@ public final class TerminalUpgrade extends PushMsg {
 
         /* JADX INFO: Access modifiers changed from: private */
         public static final /* synthetic */ b _childSerializers$_anonymous_() {
-            return new C0084c(TerminalUpgrade$SilentUpgradeParticipantInfo$$serializer.INSTANCE);
+            return new C0260c(TerminalUpgrade$SilentUpgradeParticipantInfo$$serializer.INSTANCE);
         }
 
         /* JADX WARN: Multi-variable type inference failed */
-        public static /* synthetic */ TerminalUpgradeData copy$default(TerminalUpgradeData terminalUpgradeData, String str, List list, int i10, int i11, Object obj) {
-            if ((i11 & 1) != 0) {
+        public static /* synthetic */ TerminalUpgradeData copy$default(TerminalUpgradeData terminalUpgradeData, String str, List list, int i7, int i10, Object obj) {
+            if ((i10 & 1) != 0) {
                 str = terminalUpgradeData.type;
             }
-            if ((i11 & 2) != 0) {
+            if ((i10 & 2) != 0) {
                 list = terminalUpgradeData.participants;
             }
-            if ((i11 & 4) != 0) {
-                i10 = terminalUpgradeData.result;
+            if ((i10 & 4) != 0) {
+                i7 = terminalUpgradeData.result;
             }
-            return terminalUpgradeData.copy(str, list, i10);
+            return terminalUpgradeData.copy(str, list, i7);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(TerminalUpgradeData terminalUpgradeData, p371zf.b bVar, g gVar) {
-            p357ye.h[] hVarArr = $childSerializers;
-            if (bVar.g(gVar) || terminalUpgradeData.type != null) {
-                bVar.p(gVar, 0, i0.f1636a, terminalUpgradeData.type);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(TerminalUpgradeData terminalUpgradeData, Bf.b bVar, g gVar) {
+            i[] iVarArr = $childSerializers;
+            if (bVar.p(gVar) || terminalUpgradeData.type != null) {
+                bVar.A(gVar, 0, i0.f3915a, terminalUpgradeData.type);
             }
-            if (bVar.g(gVar) || !k.a(terminalUpgradeData.participants, s.f49141a)) {
-                bVar.D(gVar, 1, (b) hVarArr[1].getValue(), terminalUpgradeData.participants);
+            if (bVar.p(gVar) || !k.a(terminalUpgradeData.participants, t.f2604a)) {
+                bVar.r(gVar, 1, (b) iVarArr[1].getValue(), terminalUpgradeData.participants);
             }
-            if (!bVar.g(gVar) && terminalUpgradeData.result == 0) {
+            if (!bVar.p(gVar) && terminalUpgradeData.result == 0) {
                 return;
             }
-            bVar.w(2, terminalUpgradeData.result, gVar);
+            bVar.C(2, terminalUpgradeData.result, gVar);
         }
 
         public final String component1() {
@@ -223,9 +223,9 @@ public final class TerminalUpgrade extends PushMsg {
             return this.result;
         }
 
-        public final TerminalUpgradeData copy(String str, List<SilentUpgradeParticipantInfo> list, int i10) {
+        public final TerminalUpgradeData copy(String str, List<SilentUpgradeParticipantInfo> list, int i7) {
             k.e(list, "participants");
-            return new TerminalUpgradeData(str, list, i10);
+            return new TerminalUpgradeData(str, list, i7);
         }
 
         public boolean equals(Object obj) {
@@ -253,44 +253,44 @@ public final class TerminalUpgrade extends PushMsg {
 
         public int hashCode() {
             String str = this.type;
-            return Integer.hashCode(this.result) + c0.b((str == null ? 0 : str.hashCode()) * 31, 31, this.participants);
+            return Integer.hashCode(this.result) + e.a((str == null ? 0 : str.hashCode()) * 31, 31, this.participants);
         }
 
         public String toString() {
             String str = this.type;
             List<SilentUpgradeParticipantInfo> list = this.participants;
-            int i10 = this.result;
+            int i7 = this.result;
             StringBuilder sb2 = new StringBuilder("TerminalUpgradeData(type=");
             sb2.append(str);
             sb2.append(", participants=");
             sb2.append(list);
             sb2.append(", result=");
-            return AbstractC0055b.n(sb2, ")", i10);
+            return AbstractC0055b.n(sb2, ")", i7);
         }
 
-        public /* synthetic */ TerminalUpgradeData(int i10, String str, List list, int i11, e0 e0Var) {
-            this.type = (i10 & 1) == 0 ? null : str;
-            if ((i10 & 2) == 0) {
-                this.participants = s.f49141a;
+        public /* synthetic */ TerminalUpgradeData(int i7, String str, List list, int i10, e0 e0Var) {
+            this.type = (i7 & 1) == 0 ? null : str;
+            if ((i7 & 2) == 0) {
+                this.participants = t.f2604a;
             } else {
                 this.participants = list;
             }
-            if ((i10 & 4) == 0) {
+            if ((i7 & 4) == 0) {
                 this.result = 0;
             } else {
-                this.result = i11;
+                this.result = i10;
             }
         }
 
-        public TerminalUpgradeData(String str, List<SilentUpgradeParticipantInfo> list, int i10) {
+        public TerminalUpgradeData(String str, List<SilentUpgradeParticipantInfo> list, int i7) {
             k.e(list, "participants");
             this.type = str;
             this.participants = list;
-            this.result = i10;
+            this.result = i7;
         }
 
-        public /* synthetic */ TerminalUpgradeData(String str, List list, int i10, int i11, f fVar) {
-            this((i11 & 1) != 0 ? null : str, (i11 & 2) != 0 ? s.f49141a : list, (i11 & 4) != 0 ? 0 : i10);
+        public /* synthetic */ TerminalUpgradeData(String str, List list, int i7, int i10, f fVar) {
+            this((i10 & 1) != 0 ? null : str, (i10 & 2) != 0 ? t.f2604a : list, (i10 & 4) != 0 ? 0 : i7);
         }
 
         public static /* synthetic */ void getParticipants$annotations() {
@@ -304,25 +304,25 @@ public final class TerminalUpgrade extends PushMsg {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ TerminalUpgrade(int i10, TerminalUpgradeData terminalUpgradeData, e0 e0Var) {
-        super(i10, e0Var);
-        if (1 != (i10 & 1)) {
-            T.g(i10, 1, TerminalUpgrade$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ TerminalUpgrade(int i7, TerminalUpgradeData terminalUpgradeData, e0 e0Var) {
+        super(i7, e0Var);
+        if (1 != (i7 & 1)) {
+            T.g(i7, 1, TerminalUpgrade$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
         this.data = terminalUpgradeData;
     }
 
-    public static /* synthetic */ TerminalUpgrade copy$default(TerminalUpgrade terminalUpgrade, TerminalUpgradeData terminalUpgradeData, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ TerminalUpgrade copy$default(TerminalUpgrade terminalUpgrade, TerminalUpgradeData terminalUpgradeData, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             terminalUpgradeData = terminalUpgrade.data;
         }
         return terminalUpgrade.copy(terminalUpgradeData);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(TerminalUpgrade terminalUpgrade, p371zf.b bVar, g gVar) {
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(TerminalUpgrade terminalUpgrade, Bf.b bVar, g gVar) {
         PushMsg.write$Self(terminalUpgrade, bVar, gVar);
-        bVar.D(gVar, 0, TerminalUpgrade$TerminalUpgradeData$$serializer.INSTANCE, terminalUpgrade.data);
+        bVar.r(gVar, 0, TerminalUpgrade$TerminalUpgradeData$$serializer.INSTANCE, terminalUpgrade.data);
     }
 
     public final TerminalUpgradeData component1() {

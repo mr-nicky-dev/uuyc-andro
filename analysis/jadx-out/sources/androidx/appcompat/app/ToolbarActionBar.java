@@ -14,7 +14,7 @@ import android.view.Window;
 import android.widget.SpinnerAdapter;
 import androidx.appcompat.widget.ActionMenuView;
 import androidx.appcompat.widget.AppCompatSpinner;
-import androidx.appcompat.widget.C1101l;
+import androidx.appcompat.widget.C1133l;
 import androidx.appcompat.widget.S0;
 import androidx.appcompat.widget.Toolbar;
 import androidx.appcompat.widget.U0;
@@ -22,9 +22,8 @@ import androidx.appcompat.widget.Y;
 import androidx.appcompat.widget.Y0;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
-import p306v2.Q;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 class ToolbarActionBar extends ActionBar {
     final Y mDecorToolbar;
@@ -34,7 +33,7 @@ class ToolbarActionBar extends ActionBar {
     private final U0 mMenuClicker;
     boolean mToolbarMenuPrepared;
     final Window.Callback mWindowCallback;
-    private ArrayList<InterfaceC1064b> mMenuVisibilityListeners = new ArrayList<>();
+    private ArrayList<InterfaceC1096b> mMenuVisibilityListeners = new ArrayList<>();
     private final Runnable mMenuInvalidator = new r(2, this);
 
     public ToolbarActionBar(Toolbar toolbar, CharSequence charSequence, Window.Callback callback) {
@@ -45,18 +44,18 @@ class ToolbarActionBar extends ActionBar {
         this.mDecorToolbar = y6;
         callback.getClass();
         this.mWindowCallback = callback;
-        y6.f18017m = callback;
+        y6.f18556m = callback;
         toolbar.setOnMenuItemClickListener(j);
-        if (!y6.f18015i) {
+        if (!y6.f18554i) {
             y6.j = charSequence;
-            if ((y6.f18008b & 8) != 0) {
+            if ((y6.f18547b & 8) != 0) {
                 toolbar.setTitle(charSequence);
-                if (y6.f18015i) {
-                    Q.o(toolbar.getRootView(), charSequence);
+                if (y6.f18554i) {
+                    p305v2.O.o(toolbar.getRootView(), charSequence);
                 }
             }
         }
-        this.mMenuCallback = new p109h8.h(16);
+        this.mMenuCallback = new p151k8.c(15);
     }
 
     private Menu getMenu() {
@@ -64,45 +63,45 @@ class ToolbarActionBar extends ActionBar {
             Y y6 = this.mDecorToolbar;
             K k = new K(this);
             J j = new J(this);
-            Toolbar toolbar = ((Y0) y6).f18007a;
-            toolbar.f17955N = k;
-            toolbar.f17956O = j;
-            ActionMenuView actionMenuView = toolbar.f17961a;
+            Toolbar toolbar = ((Y0) y6).f18546a;
+            toolbar.f18495N = k;
+            toolbar.f18496O = j;
+            ActionMenuView actionMenuView = toolbar.f18502a;
             if (actionMenuView != null) {
-                actionMenuView.f17767u = k;
-                actionMenuView.f17768v = j;
+                actionMenuView.f18307u = k;
+                actionMenuView.f18308v = j;
             }
             this.mMenuCallbackSet = true;
         }
-        return ((Y0) this.mDecorToolbar).f18007a.getMenu();
+        return ((Y0) this.mDecorToolbar).f18546a.getMenu();
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void addOnMenuVisibilityListener(InterfaceC1064b interfaceC1064b) {
-        this.mMenuVisibilityListeners.add(interfaceC1064b);
+    public void addOnMenuVisibilityListener(InterfaceC1096b interfaceC1096b) {
+        this.mMenuVisibilityListeners.add(interfaceC1096b);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void addTab(AbstractC1066d abstractC1066d) {
+    public void addTab(AbstractC1098d abstractC1098d) {
         throw new UnsupportedOperationException("Tabs are not supported in toolbar action bars");
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public boolean closeOptionsMenu() {
-        C1101l c1101l;
-        ActionMenuView actionMenuView = ((Y0) this.mDecorToolbar).f18007a.f17961a;
-        return (actionMenuView == null || (c1101l = actionMenuView.f17766t) == null || !c1101l.c()) ? false : true;
+        C1133l c1133l;
+        ActionMenuView actionMenuView = ((Y0) this.mDecorToolbar).f18546a.f18502a;
+        return (actionMenuView == null || (c1133l = actionMenuView.f18306t) == null || !c1133l.c()) ? false : true;
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public boolean collapseActionView() {
         Y y6 = this.mDecorToolbar;
-        S0 s1 = ((Y0) y6).f18007a.f17954M;
-        if (s1 == null || s1.f17917b == null) {
+        S0 s1 = ((Y0) y6).f18546a.f18494M;
+        if (s1 == null || s1.f18457b == null) {
             return false;
         }
-        S0 s10 = ((Y0) y6).f18007a.f17954M;
-        p188n.n nVar = s10 == null ? null : s10.f17917b;
+        S0 s10 = ((Y0) y6).f18546a.f18494M;
+        p190n.n nVar = s10 == null ? null : s10.f18457b;
         if (nVar == null) {
             return true;
         }
@@ -125,24 +124,24 @@ class ToolbarActionBar extends ActionBar {
 
     @Override // androidx.appcompat.app.ActionBar
     public View getCustomView() {
-        return ((Y0) this.mDecorToolbar).f18011e;
+        return ((Y0) this.mDecorToolbar).f18550e;
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public int getDisplayOptions() {
-        return ((Y0) this.mDecorToolbar).f18008b;
+        return ((Y0) this.mDecorToolbar).f18547b;
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public float getElevation() {
-        Toolbar toolbar = ((Y0) this.mDecorToolbar).f18007a;
-        WeakHashMap weakHashMap = Q.f47586a;
-        return p306v2.H.e(toolbar);
+        Toolbar toolbar = ((Y0) this.mDecorToolbar).f18546a;
+        WeakHashMap weakHashMap = p305v2.O.f47660a;
+        return p305v2.F.e(toolbar);
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public int getHeight() {
-        return ((Y0) this.mDecorToolbar).f18007a.getHeight();
+        return ((Y0) this.mDecorToolbar).f18546a.getHeight();
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -161,17 +160,17 @@ class ToolbarActionBar extends ActionBar {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public AbstractC1066d getSelectedTab() {
+    public AbstractC1098d getSelectedTab() {
         throw new UnsupportedOperationException("Tabs are not supported in toolbar action bars");
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public CharSequence getSubtitle() {
-        return ((Y0) this.mDecorToolbar).f18007a.getSubtitle();
+        return ((Y0) this.mDecorToolbar).f18546a.getSubtitle();
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public AbstractC1066d getTabAt(int i10) {
+    public AbstractC1098d getTabAt(int i7) {
         throw new UnsupportedOperationException("Tabs are not supported in toolbar action bars");
     }
 
@@ -182,32 +181,32 @@ class ToolbarActionBar extends ActionBar {
 
     @Override // androidx.appcompat.app.ActionBar
     public Context getThemedContext() {
-        return ((Y0) this.mDecorToolbar).f18007a.getContext();
+        return ((Y0) this.mDecorToolbar).f18546a.getContext();
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public CharSequence getTitle() {
-        return ((Y0) this.mDecorToolbar).f18007a.getTitle();
+        return ((Y0) this.mDecorToolbar).f18546a.getTitle();
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public void hide() {
-        ((Y0) this.mDecorToolbar).f18007a.setVisibility(8);
+        ((Y0) this.mDecorToolbar).f18546a.setVisibility(8);
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public boolean invalidateOptionsMenu() {
-        ((Y0) this.mDecorToolbar).f18007a.removeCallbacks(this.mMenuInvalidator);
-        Toolbar toolbar = ((Y0) this.mDecorToolbar).f18007a;
+        ((Y0) this.mDecorToolbar).f18546a.removeCallbacks(this.mMenuInvalidator);
+        Toolbar toolbar = ((Y0) this.mDecorToolbar).f18546a;
         Runnable runnable = this.mMenuInvalidator;
-        WeakHashMap weakHashMap = Q.f47586a;
+        WeakHashMap weakHashMap = p305v2.O.f47660a;
         toolbar.postOnAnimation(runnable);
         return true;
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public boolean isShowing() {
-        return ((Y0) this.mDecorToolbar).f18007a.getVisibility() == 0;
+        return ((Y0) this.mDecorToolbar).f18546a.getVisibility() == 0;
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -216,7 +215,7 @@ class ToolbarActionBar extends ActionBar {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public AbstractC1066d newTab() {
+    public AbstractC1098d newTab() {
         throw new UnsupportedOperationException("Tabs are not supported in toolbar action bars");
     }
 
@@ -227,17 +226,17 @@ class ToolbarActionBar extends ActionBar {
 
     @Override // androidx.appcompat.app.ActionBar
     public void onDestroy() {
-        ((Y0) this.mDecorToolbar).f18007a.removeCallbacks(this.mMenuInvalidator);
+        ((Y0) this.mDecorToolbar).f18546a.removeCallbacks(this.mMenuInvalidator);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public boolean onKeyShortcut(int i10, KeyEvent keyEvent) {
+    public boolean onKeyShortcut(int i7, KeyEvent keyEvent) {
         Menu menu = getMenu();
         if (menu == null) {
             return false;
         }
         menu.setQwertyMode(KeyCharacterMap.load(keyEvent != null ? keyEvent.getDeviceId() : -1).getKeyboardType() != 1);
-        return menu.performShortcut(i10, keyEvent, 0);
+        return menu.performShortcut(i7, keyEvent, 0);
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -250,12 +249,12 @@ class ToolbarActionBar extends ActionBar {
 
     @Override // androidx.appcompat.app.ActionBar
     public boolean openOptionsMenu() {
-        return ((Y0) this.mDecorToolbar).f18007a.x();
+        return ((Y0) this.mDecorToolbar).f18546a.x();
     }
 
     public void populateOptionsMenu() {
         Menu menu = getMenu();
-        p188n.l lVar = menu instanceof p188n.l ? (p188n.l) menu : null;
+        p190n.l lVar = menu instanceof p190n.l ? (p190n.l) menu : null;
         if (lVar != null) {
             lVar.w();
         }
@@ -277,23 +276,23 @@ class ToolbarActionBar extends ActionBar {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void removeOnMenuVisibilityListener(InterfaceC1064b interfaceC1064b) {
-        this.mMenuVisibilityListeners.remove(interfaceC1064b);
+    public void removeOnMenuVisibilityListener(InterfaceC1096b interfaceC1096b) {
+        this.mMenuVisibilityListeners.remove(interfaceC1096b);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void removeTab(AbstractC1066d abstractC1066d) {
+    public void removeTab(AbstractC1098d abstractC1098d) {
         throw new UnsupportedOperationException("Tabs are not supported in toolbar action bars");
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void removeTabAt(int i10) {
+    public void removeTabAt(int i7) {
         throw new UnsupportedOperationException("Tabs are not supported in toolbar action bars");
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public boolean requestFocus() {
-        Toolbar toolbar = ((Y0) this.mDecorToolbar).f18007a;
+        Toolbar toolbar = ((Y0) this.mDecorToolbar).f18546a;
         if (toolbar == null || toolbar.hasFocus()) {
             return false;
         }
@@ -302,18 +301,18 @@ class ToolbarActionBar extends ActionBar {
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void selectTab(AbstractC1066d abstractC1066d) {
+    public void selectTab(AbstractC1098d abstractC1098d) {
         throw new UnsupportedOperationException("Tabs are not supported in toolbar action bars");
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public void setBackgroundDrawable(Drawable drawable) {
-        ((Y0) this.mDecorToolbar).f18007a.setBackground(drawable);
+        ((Y0) this.mDecorToolbar).f18546a.setBackground(drawable);
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public void setCustomView(View view) {
-        setCustomView(view, new C1063a());
+        setCustomView(view, new C1095a());
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -323,8 +322,8 @@ class ToolbarActionBar extends ActionBar {
 
     @Override // androidx.appcompat.app.ActionBar
     @SuppressLint({"WrongConstant"})
-    public void setDisplayOptions(int i10) {
-        setDisplayOptions(i10, -1);
+    public void setDisplayOptions(int i7) {
+        setDisplayOptions(i7, -1);
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -349,72 +348,72 @@ class ToolbarActionBar extends ActionBar {
 
     @Override // androidx.appcompat.app.ActionBar
     public void setElevation(float f10) {
-        Toolbar toolbar = ((Y0) this.mDecorToolbar).f18007a;
-        WeakHashMap weakHashMap = Q.f47586a;
-        p306v2.H.k(toolbar, f10);
+        Toolbar toolbar = ((Y0) this.mDecorToolbar).f18546a;
+        WeakHashMap weakHashMap = p305v2.O.f47660a;
+        p305v2.F.k(toolbar, f10);
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public void setHomeActionContentDescription(CharSequence charSequence) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        y6.f18016l = charSequence;
+        y6.f18555l = charSequence;
         y6.j();
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public void setHomeAsUpIndicator(Drawable drawable) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        y6.f18014h = drawable;
-        Toolbar toolbar = y6.f18007a;
-        if ((y6.f18008b & 4) == 0) {
+        y6.f18553h = drawable;
+        Toolbar toolbar = y6.f18546a;
+        if ((y6.f18547b & 4) == 0) {
             toolbar.setNavigationIcon((Drawable) null);
             return;
         }
         if (drawable == null) {
-            drawable = y6.f18022r;
+            drawable = y6.f18561r;
         }
         toolbar.setNavigationIcon(drawable);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setIcon(int i10) {
-        ((Y0) this.mDecorToolbar).e(i10);
+    public void setIcon(int i7) {
+        ((Y0) this.mDecorToolbar).e(i7);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setListNavigationCallbacks(SpinnerAdapter spinnerAdapter, InterfaceC1065c interfaceC1065c) {
+    public void setListNavigationCallbacks(SpinnerAdapter spinnerAdapter, InterfaceC1097c interfaceC1097c) {
         Y y6 = this.mDecorToolbar;
-        I i10 = new I();
+        I i7 = new I();
         Y0 y10 = (Y0) y6;
         y10.a();
-        y10.f18010d.setAdapter(spinnerAdapter);
-        y10.f18010d.setOnItemSelectedListener(i10);
+        y10.f18549d.setAdapter(spinnerAdapter);
+        y10.f18549d.setOnItemSelectedListener(i7);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setLogo(int i10) {
-        ((Y0) this.mDecorToolbar).f(i10);
+    public void setLogo(int i7) {
+        ((Y0) this.mDecorToolbar).f(i7);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setNavigationMode(int i10) {
-        if (i10 == 2) {
+    public void setNavigationMode(int i7) {
+        if (i7 == 2) {
             throw new IllegalArgumentException("Tabs not supported in this configuration");
         }
-        ((Y0) this.mDecorToolbar).h(i10);
+        ((Y0) this.mDecorToolbar).h(i7);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setSelectedNavigationItem(int i10) {
+    public void setSelectedNavigationItem(int i7) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        if (y6.f18020p != 1) {
+        if (y6.f18559p != 1) {
             throw new IllegalStateException("setSelectedNavigationIndex not valid for current navigation mode");
         }
-        AppCompatSpinner appCompatSpinner = y6.f18010d;
+        AppCompatSpinner appCompatSpinner = y6.f18549d;
         if (appCompatSpinner == null) {
             throw new IllegalStateException("Can't set dropdown selected position without an adapter");
         }
-        appCompatSpinner.setSelection(i10);
+        appCompatSpinner.setSelection(i7);
     }
 
     @Override // androidx.appcompat.app.ActionBar
@@ -425,13 +424,13 @@ class ToolbarActionBar extends ActionBar {
     @Override // androidx.appcompat.app.ActionBar
     public void setTitle(CharSequence charSequence) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        y6.f18015i = true;
-        Toolbar toolbar = y6.f18007a;
+        y6.f18554i = true;
+        Toolbar toolbar = y6.f18546a;
         y6.j = charSequence;
-        if ((y6.f18008b & 8) != 0) {
+        if ((y6.f18547b & 8) != 0) {
             toolbar.setTitle(charSequence);
-            if (y6.f18015i) {
-                Q.o(toolbar.getRootView(), charSequence);
+            if (y6.f18554i) {
+                p305v2.O.o(toolbar.getRootView(), charSequence);
             }
         }
     }
@@ -439,112 +438,112 @@ class ToolbarActionBar extends ActionBar {
     @Override // androidx.appcompat.app.ActionBar
     public void setWindowTitle(CharSequence charSequence) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        if (y6.f18015i) {
+        if (y6.f18554i) {
             return;
         }
-        Toolbar toolbar = y6.f18007a;
+        Toolbar toolbar = y6.f18546a;
         y6.j = charSequence;
-        if ((y6.f18008b & 8) != 0) {
+        if ((y6.f18547b & 8) != 0) {
             toolbar.setTitle(charSequence);
-            if (y6.f18015i) {
-                Q.o(toolbar.getRootView(), charSequence);
+            if (y6.f18554i) {
+                p305v2.O.o(toolbar.getRootView(), charSequence);
             }
         }
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public void show() {
-        ((Y0) this.mDecorToolbar).f18007a.setVisibility(0);
+        ((Y0) this.mDecorToolbar).f18546a.setVisibility(0);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void addTab(AbstractC1066d abstractC1066d, boolean z) {
+    public void addTab(AbstractC1098d abstractC1098d, boolean z) {
         throw new UnsupportedOperationException("Tabs are not supported in toolbar action bars");
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setCustomView(View view, C1063a c1063a) {
+    public void setCustomView(View view, C1095a c1095a) {
         if (view != null) {
-            view.setLayoutParams(c1063a);
+            view.setLayoutParams(c1095a);
         }
         ((Y0) this.mDecorToolbar).b(view);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setDisplayOptions(int i10, int i11) {
+    public void setDisplayOptions(int i7, int i10) {
         Y y6 = this.mDecorToolbar;
-        int i12 = ((Y0) y6).f18008b;
-        ((Y0) y6).c((i10 & i11) | ((~i11) & i12));
+        int i11 = ((Y0) y6).f18547b;
+        ((Y0) y6).c((i7 & i10) | ((~i10) & i11));
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public void setIcon(Drawable drawable) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        y6.f18012f = drawable;
+        y6.f18551f = drawable;
         y6.k();
     }
 
     @Override // androidx.appcompat.app.ActionBar
     public void setLogo(Drawable drawable) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        y6.f18013g = drawable;
+        y6.f18552g = drawable;
         y6.k();
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setSubtitle(int i10) {
+    public void setSubtitle(int i7) {
         Y y6 = this.mDecorToolbar;
-        ((Y0) y6).i(i10 != 0 ? ((Y0) y6).f18007a.getContext().getText(i10) : null);
+        ((Y0) y6).i(i7 != 0 ? ((Y0) y6).f18546a.getContext().getText(i7) : null);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void addTab(AbstractC1066d abstractC1066d, int i10) {
+    public void addTab(AbstractC1098d abstractC1098d, int i7) {
         throw new UnsupportedOperationException("Tabs are not supported in toolbar action bars");
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void addTab(AbstractC1066d abstractC1066d, int i10, boolean z) {
+    public void addTab(AbstractC1098d abstractC1098d, int i7, boolean z) {
         throw new UnsupportedOperationException("Tabs are not supported in toolbar action bars");
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setCustomView(int i10) {
-        setCustomView(LayoutInflater.from(((Y0) this.mDecorToolbar).f18007a.getContext()).inflate(i10, (ViewGroup) ((Y0) this.mDecorToolbar).f18007a, false));
+    public void setCustomView(int i7) {
+        setCustomView(LayoutInflater.from(((Y0) this.mDecorToolbar).f18546a.getContext()).inflate(i7, (ViewGroup) ((Y0) this.mDecorToolbar).f18546a, false));
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setHomeActionContentDescription(int i10) {
-        ((Y0) this.mDecorToolbar).g(i10);
+    public void setHomeActionContentDescription(int i7) {
+        ((Y0) this.mDecorToolbar).g(i7);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setHomeAsUpIndicator(int i10) {
+    public void setHomeAsUpIndicator(int i7) {
         Y0 y6 = (Y0) this.mDecorToolbar;
-        Toolbar toolbar = y6.f18007a;
-        Drawable drawableW = i10 != 0 ? p020b5.b.w(toolbar.getContext(), i10) : null;
-        y6.f18014h = drawableW;
-        if ((y6.f18008b & 4) == 0) {
+        Toolbar toolbar = y6.f18546a;
+        Drawable drawableO = i7 != 0 ? p179m5.a.o(toolbar.getContext(), i7) : null;
+        y6.f18553h = drawableO;
+        if ((y6.f18547b & 4) == 0) {
             toolbar.setNavigationIcon((Drawable) null);
             return;
         }
-        if (drawableW == null) {
-            drawableW = y6.f18022r;
+        if (drawableO == null) {
+            drawableO = y6.f18561r;
         }
-        toolbar.setNavigationIcon(drawableW);
+        toolbar.setNavigationIcon(drawableO);
     }
 
     @Override // androidx.appcompat.app.ActionBar
-    public void setTitle(int i10) {
+    public void setTitle(int i7) {
         Y y6 = this.mDecorToolbar;
-        CharSequence text = i10 != 0 ? ((Y0) y6).f18007a.getContext().getText(i10) : null;
+        CharSequence text = i7 != 0 ? ((Y0) y6).f18546a.getContext().getText(i7) : null;
         Y0 y10 = (Y0) y6;
-        y10.f18015i = true;
-        Toolbar toolbar = y10.f18007a;
+        y10.f18554i = true;
+        Toolbar toolbar = y10.f18546a;
         y10.j = text;
-        if ((y10.f18008b & 8) != 0) {
+        if ((y10.f18547b & 8) != 0) {
             toolbar.setTitle(text);
-            if (y10.f18015i) {
-                Q.o(toolbar.getRootView(), text);
+            if (y10.f18554i) {
+                p305v2.O.o(toolbar.getRootView(), text);
             }
         }
     }

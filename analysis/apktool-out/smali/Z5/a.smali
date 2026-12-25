@@ -1,6 +1,6 @@
 .class public final LZ5/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lo1/P;
@@ -41,7 +41,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -50,7 +50,7 @@
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -71,24 +71,24 @@
     move-result p3
 
     .line 19
-    new-instance p4, LVc/p;
+    new-instance p4, LXc/k;
 
     .line 20
     .line 21
-    const/16 v0, 0x1c
+    const/16 v0, 0x10
 
     .line 22
     .line 23
-    invoke-direct {p4, v0}, LVc/p;-><init>(I)V
+    invoke-direct {p4, v0}, LXc/k;-><init>(I)V
 
     .line 24
     .line 25
     .line 26
-    sget-object v0, Lze/t;->a:Lze/t;
+    sget-object v0, LBe/u;->a:LBe/u;
 
     .line 27
     .line 28
-    invoke-interface {p1, p2, p3, v0, p4}, Lo1/S;->F(IILjava/util/Map;LNe/d;)Lo1/Q;
+    invoke-interface {p1, p2, p3, v0, p4}, Lo1/S;->I(IILjava/util/Map;LPe/d;)Lo1/Q;
 
     .line 29
     .line 30

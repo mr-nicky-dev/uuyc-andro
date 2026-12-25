@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/ActivityLifecycleIntegration;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/o0;
@@ -41,7 +41,7 @@
 
 .field public final p:Ljava/util/WeakHashMap;
 
-.field public final q:Lu/M;
+.field public final q:Lu/N;
 
 .field public final r:Lio/sentry/util/a;
 
@@ -49,7 +49,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroid/app/Application;Lio/sentry/android/core/F;Lu/M;)V
+.method public constructor <init>(Landroid/app/Application;Lio/sentry/android/core/F;Lu/N;)V
     .locals 5
 
     .line 1
@@ -196,7 +196,7 @@
 
     .line 75
     .line 76
-    iput-object p3, p0, Lio/sentry/android/core/ActivityLifecycleIntegration;->q:Lu/M;
+    iput-object p3, p0, Lio/sentry/android/core/ActivityLifecycleIntegration;->q:Lu/N;
 
     .line 77
     .line 78
@@ -604,17 +604,17 @@
 
     .line 20
     .line 21
-    invoke-interface {v0, v1, v3, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, v3, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 22
     .line 23
     .line 24
     :cond_0
-    iget-object v0, p0, Lio/sentry/android/core/ActivityLifecycleIntegration;->q:Lu/M;
+    iget-object v0, p0, Lio/sentry/android/core/ActivityLifecycleIntegration;->q:Lu/N;
 
     .line 25
     .line 26
-    iget-object v1, v0, Lu/M;->f:Ljava/lang/Object;
+    iget-object v1, v0, Lu/N;->f:Ljava/lang/Object;
 
     .line 27
     .line 28
@@ -631,7 +631,7 @@
 
     .line 34
     :try_start_0
-    invoke-virtual {v0}, Lu/M;->j()Z
+    invoke-virtual {v0}, Lu/N;->j()Z
 
     .line 35
     .line 36
@@ -643,7 +643,7 @@
 
     .line 39
     .line 40
-    new-instance v2, LVb/b;
+    new-instance v2, LXb/b;
 
     .line 41
     .line 42
@@ -651,7 +651,7 @@
 
     .line 43
     .line 44
-    invoke-direct {v2, v3, v0}, LVb/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v3, v0}, LXb/b;-><init>(ILjava/lang/Object;)V
 
     .line 45
     .line 46
@@ -660,12 +660,12 @@
 
     .line 48
     .line 49
-    invoke-virtual {v0, v2, v3}, Lu/M;->k(Ljava/lang/Runnable;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v3}, Lu/N;->k(Ljava/lang/Runnable;Ljava/lang/String;)V
 
     .line 50
     .line 51
     .line 52
-    iget-object v2, v0, Lu/M;->a:Ljava/lang/Object;
+    iget-object v2, v0, Lu/N;->a:Ljava/lang/Object;
 
     .line 53
     .line 54
@@ -705,7 +705,7 @@
     .line 69
     :cond_1
     :goto_0
-    iget-object v0, v0, Lu/M;->c:Ljava/lang/Object;
+    iget-object v0, v0, Lu/N;->c:Ljava/lang/Object;
 
     .line 70
     .line 71
@@ -881,7 +881,7 @@
     return-void
 .end method
 
-.method public final i(Lio/sentry/g0;Lio/sentry/g0;)V
+.method public final h(Lio/sentry/g0;Lio/sentry/g0;)V
     .locals 6
 
     .line 1
@@ -1017,7 +1017,7 @@
     move-result-object v0
 
     .line 66
-    invoke-interface {v0}, Lio/sentry/H1;->c()Lio/sentry/G1;
+    invoke-interface {v0}, Lio/sentry/H1;->b()Lio/sentry/G1;
 
     .line 67
     .line 68
@@ -1151,7 +1151,7 @@
     throw p2
 .end method
 
-.method public final j(Lio/sentry/o2;)V
+.method public final i(Lio/sentry/o2;)V
     .locals 3
 
     .line 1
@@ -1179,7 +1179,7 @@
 
     .line 10
     .line 11
-    invoke-static {p1, v0}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 12
     .line 13
@@ -1303,7 +1303,7 @@
 
     .line 70
     .line 71
-    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 72
     .line 73
@@ -1312,7 +1312,7 @@
 
     .line 75
     .line 76
-    invoke-static {p1}, LZ4/a;->p(Ljava/lang/String;)V
+    invoke-static {p1}, Lfb/a;->e(Ljava/lang/String;)V
 
     .line 77
     .line 78
@@ -1320,7 +1320,7 @@
     return-void
 .end method
 
-.method public final k(Landroid/app/Activity;)V
+.method public final j(Landroid/app/Activity;)V
     .locals 22
 
     .line 1
@@ -2206,7 +2206,7 @@
 
     .line 421
     .line 422
-    invoke-interface {v4, v5, v6, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v4, v5, v6, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 423
     .line 424
@@ -2315,7 +2315,7 @@
 
     .line 27
     .line 28
-    invoke-static {p1}, Lt5/a;->A(Landroid/view/KeyEvent$Callback;)Ljava/lang/String;
+    invoke-static {p1}, LF/h;->w(Landroid/view/KeyEvent$Callback;)Ljava/lang/String;
 
     .line 29
     .line 30
@@ -2361,7 +2361,7 @@
     .line 49
     :cond_1
     :goto_0
-    invoke-virtual {p0, p1}, Lio/sentry/android/core/ActivityLifecycleIntegration;->k(Landroid/app/Activity;)V
+    invoke-virtual {p0, p1}, Lio/sentry/android/core/ActivityLifecycleIntegration;->j(Landroid/app/Activity;)V
 
     .line 50
     .line 51
@@ -3608,7 +3608,7 @@
     move-result-object p1
 
     .line 36
-    invoke-interface {p1}, Lio/sentry/H1;->c()Lio/sentry/G1;
+    invoke-interface {p1}, Lio/sentry/H1;->b()Lio/sentry/G1;
 
     .line 37
     .line 38
@@ -3685,7 +3685,7 @@
     move-result-object p1
 
     .line 16
-    invoke-interface {p1}, Lio/sentry/H1;->c()Lio/sentry/G1;
+    invoke-interface {p1}, Lio/sentry/H1;->b()Lio/sentry/G1;
 
     .line 17
     .line 18
@@ -3763,7 +3763,7 @@
     move-result-object v0
 
     .line 19
-    invoke-interface {v0}, Lio/sentry/H1;->c()Lio/sentry/G1;
+    invoke-interface {v0}, Lio/sentry/H1;->b()Lio/sentry/G1;
 
     .line 20
     .line 21
@@ -4057,11 +4057,11 @@
 
     .line 24
     .line 25
-    iget-object v1, p0, Lio/sentry/android/core/ActivityLifecycleIntegration;->q:Lu/M;
+    iget-object v1, p0, Lio/sentry/android/core/ActivityLifecycleIntegration;->q:Lu/N;
 
     .line 26
     .line 27
-    invoke-virtual {v1, p1}, Lu/M;->a(Landroid/app/Activity;)V
+    invoke-virtual {v1, p1}, Lu/N;->a(Landroid/app/Activity;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

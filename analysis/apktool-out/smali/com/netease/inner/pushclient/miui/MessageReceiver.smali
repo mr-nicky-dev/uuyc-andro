@@ -1,6 +1,6 @@
 .class public Lcom/netease/inner/pushclient/miui/MessageReceiver;
 .super Lcom/xiaomi/mipush/sdk/PushMessageReceiver;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -2179,7 +2179,7 @@
 
     .line 438
     .line 439
-    invoke-static {p2, v0, p1, v1}, Lc0/c0;->l(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {p2, v0, p1, v1}, Lcom/meizu/cloud/pushsdk/handler/e;->k(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 440
     .line 441
@@ -2650,7 +2650,7 @@
 
     .line 94
     .line 95
-    invoke-static {v15, v13, v14}, Lc0/c0;->k(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v15, v13, v14}, Lcom/meizu/cloud/pushsdk/handler/e;->j(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 96
     .line 97

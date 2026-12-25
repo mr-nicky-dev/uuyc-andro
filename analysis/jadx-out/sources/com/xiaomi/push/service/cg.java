@@ -2,54 +2,54 @@ package com.xiaomi.push.service;
 
 import com.xiaomi.push.ib;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 /* synthetic */ class cg {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    static final /* synthetic */ int[] f32199a;
+    static final /* synthetic */ int[] f31419a;
 
     static {
         int[] iArr = new int[ib.values().length];
-        f32199a = iArr;
+        f31419a = iArr;
         try {
             iArr[ib.Registration.ordinal()] = 1;
         } catch (NoSuchFieldError unused) {
         }
         try {
-            f32199a[ib.UnRegistration.ordinal()] = 2;
+            f31419a[ib.UnRegistration.ordinal()] = 2;
         } catch (NoSuchFieldError unused2) {
         }
         try {
-            f32199a[ib.Subscription.ordinal()] = 3;
+            f31419a[ib.Subscription.ordinal()] = 3;
         } catch (NoSuchFieldError unused3) {
         }
         try {
-            f32199a[ib.UnSubscription.ordinal()] = 4;
+            f31419a[ib.UnSubscription.ordinal()] = 4;
         } catch (NoSuchFieldError unused4) {
         }
         try {
-            f32199a[ib.SendMessage.ordinal()] = 5;
+            f31419a[ib.SendMessage.ordinal()] = 5;
         } catch (NoSuchFieldError unused5) {
         }
         try {
-            f32199a[ib.AckMessage.ordinal()] = 6;
+            f31419a[ib.AckMessage.ordinal()] = 6;
         } catch (NoSuchFieldError unused6) {
         }
         try {
-            f32199a[ib.SetConfig.ordinal()] = 7;
+            f31419a[ib.SetConfig.ordinal()] = 7;
         } catch (NoSuchFieldError unused7) {
         }
         try {
-            f32199a[ib.ReportFeedback.ordinal()] = 8;
+            f31419a[ib.ReportFeedback.ordinal()] = 8;
         } catch (NoSuchFieldError unused8) {
         }
         try {
-            f32199a[ib.Notification.ordinal()] = 9;
+            f31419a[ib.Notification.ordinal()] = 9;
         } catch (NoSuchFieldError unused9) {
         }
         try {
-            f32199a[ib.Command.ordinal()] = 10;
+            f31419a[ib.Command.ordinal()] = 10;
         } catch (NoSuchFieldError unused10) {
         }
     }

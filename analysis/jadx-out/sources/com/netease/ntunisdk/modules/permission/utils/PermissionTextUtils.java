@@ -6,7 +6,7 @@ import android.content.res.Resources;
 import java.util.HashMap;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PermissionTextUtils {
     private static final HashMap<String, Resources> sCachedRes = new HashMap<>();
@@ -26,11 +26,11 @@ public class PermissionTextUtils {
         return language == null ? Locale.getDefault() : new Locale(language, region);
     }
 
-    public static String getString(Context context, int i10) {
-        return language == null ? context.getResources().getString(i10) : getStringByLocale(context, i10);
+    public static String getString(Context context, int i7) {
+        return language == null ? context.getResources().getString(i7) : getStringByLocale(context, i7);
     }
 
-    public static String getStringByLocale(Context context, int i10) {
+    public static String getStringByLocale(Context context, int i7) {
         Resources resources;
         String key = getKey();
         if (language == null) {
@@ -47,7 +47,7 @@ public class PermissionTextUtils {
                 map.put(key, resources);
             }
         }
-        return resources.getString(i10);
+        return resources.getString(i7);
     }
 
     public static void setLanguageAndRegion(String str, String str2) {

@@ -1,20 +1,20 @@
 .class public final Lcom/remote/proto/EnterSuperScreenReq;
 .super Lcom/remote/proto/SendRpcRequest;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final n:Lbc/d2;
+.field public final d:Ldc/d2;
 
-.field public final o:Lbc/q6;
+.field public final e:Ldc/q6;
 
-.field public final p:Ljava/lang/Integer;
+.field public final f:Ljava/lang/Integer;
 
-.field public final q:Z
+.field public final g:Z
 
 
 # direct methods
-.method public constructor <init>(Lbc/d2;Lbc/q6;Ljava/lang/Integer;)V
+.method public constructor <init>(Ldc/d2;Ldc/q6;Ljava/lang/Integer;)V
     .locals 1
 
     .line 1
@@ -26,22 +26,22 @@
     .line 3
     .line 4
     .line 5
-    iput-object p1, p0, Lcom/remote/proto/EnterSuperScreenReq;->n:Lbc/d2;
+    iput-object p1, p0, Lcom/remote/proto/EnterSuperScreenReq;->d:Ldc/d2;
 
     .line 6
     .line 7
-    iput-object p2, p0, Lcom/remote/proto/EnterSuperScreenReq;->o:Lbc/q6;
+    iput-object p2, p0, Lcom/remote/proto/EnterSuperScreenReq;->e:Ldc/q6;
 
     .line 8
     .line 9
-    iput-object p3, p0, Lcom/remote/proto/EnterSuperScreenReq;->p:Ljava/lang/Integer;
+    iput-object p3, p0, Lcom/remote/proto/EnterSuperScreenReq;->f:Ljava/lang/Integer;
 
     .line 10
     .line 11
     const/4 p1, 0x1
 
     .line 12
-    iput-boolean p1, p0, Lcom/remote/proto/EnterSuperScreenReq;->q:Z
+    iput-boolean p1, p0, Lcom/remote/proto/EnterSuperScreenReq;->g:Z
 
     .line 13
     .line 14
@@ -50,7 +50,7 @@
 
 
 # virtual methods
-.method public final Q()Lbc/i6;
+.method public final K0()Ldc/i6;
     .locals 33
 
     .line 1
@@ -58,7 +58,7 @@
 
     .line 2
     .line 3
-    iget-object v1, v0, Lcom/remote/proto/EnterSuperScreenReq;->p:Ljava/lang/Integer;
+    iget-object v1, v0, Lcom/remote/proto/EnterSuperScreenReq;->f:Ljava/lang/Integer;
 
     .line 4
     .line 5
@@ -74,15 +74,15 @@
     move-result v1
 
     .line 11
-    new-instance v2, Lbc/a2;
+    new-instance v2, Ldc/a2;
 
     .line 12
     .line 13
-    sget-object v3, LUf/m;->d:LUf/m;
+    sget-object v3, LWf/m;->d:LWf/m;
 
     .line 14
     .line 15
-    invoke-direct {v2, v1, v3}, Lbc/a2;-><init>(ILUf/m;)V
+    invoke-direct {v2, v1, v3}, Ldc/a2;-><init>(ILWf/m;)V
 
     .line 16
     .line 17
@@ -102,31 +102,31 @@
 
     .line 22
     :goto_1
-    new-instance v3, Lbc/e2;
+    new-instance v3, Ldc/e2;
 
     .line 23
     .line 24
-    sget-object v8, LUf/m;->d:LUf/m;
+    sget-object v8, LWf/m;->d:LWf/m;
 
     .line 25
     .line 26
-    iget-object v4, v0, Lcom/remote/proto/EnterSuperScreenReq;->n:Lbc/d2;
+    iget-object v4, v0, Lcom/remote/proto/EnterSuperScreenReq;->d:Ldc/d2;
 
     .line 27
     .line 28
-    iget-object v5, v0, Lcom/remote/proto/EnterSuperScreenReq;->o:Lbc/q6;
+    iget-object v5, v0, Lcom/remote/proto/EnterSuperScreenReq;->e:Ldc/q6;
 
     .line 29
     .line 30
     const/4 v6, 0x0
 
     .line 31
-    invoke-direct/range {v3 .. v8}, Lbc/e2;-><init>(Lbc/d2;Lbc/q6;ILbc/a2;LUf/m;)V
+    invoke-direct/range {v3 .. v8}, Ldc/e2;-><init>(Ldc/d2;Ldc/q6;ILdc/a2;LWf/m;)V
 
     .line 32
     .line 33
     .line 34
-    new-instance v8, Lbc/i6;
+    new-instance v8, Ldc/i6;
 
     .line 35
     .line 36
@@ -220,7 +220,7 @@
 
     .line 77
     .line 78
-    invoke-direct/range {v8 .. v32}, Lbc/i6;-><init>(Lbc/D;Lbc/O4;Lbc/o3;Lbc/M0;Lbc/Q7;Lbc/y5;Lbc/W4;Lbc/s7;Lbc/W6;Lbc/I7;Lbc/y6;Lbc/s5;Lbc/e5;Lbc/w7;Lbc/e2;Lbc/M1;Lbc/J;Lbc/M5;Lbc/A7;Lbc/o5;Lbc/q1;Lbc/Q3;II)V
+    invoke-direct/range {v8 .. v32}, Ldc/i6;-><init>(Ldc/D;Ldc/O4;Ldc/o3;Ldc/M0;Ldc/Q7;Ldc/y5;Ldc/W4;Ldc/s7;Ldc/W6;Ldc/I7;Ldc/y6;Ldc/s5;Ldc/e5;Ldc/w7;Ldc/e2;Ldc/M1;Ldc/J;Ldc/M5;Ldc/A7;Ldc/o5;Ldc/q1;Ldc/Q3;II)V
 
     .line 79
     .line 80
@@ -228,7 +228,7 @@
     return-object v8
 .end method
 
-.method public final S(Lic/f;)Z
+.method public final M0(Lkc/f;)Z
     .locals 2
 
     .line 1
@@ -236,12 +236,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lcom/remote/proto/EnterSuperScreenReq;->n:Lbc/d2;
+    iget-object v0, p0, Lcom/remote/proto/EnterSuperScreenReq;->d:Ldc/d2;
 
     .line 7
     .line 8
@@ -274,11 +274,11 @@
 
     .line 20
     :cond_0
-    sget-object v0, Lic/a;->X:Lic/a;
+    sget-object v0, Lkc/a;->X:Lkc/a;
 
     .line 21
     .line 22
-    invoke-static {p1, v0}, Lm5/a;->H(Lic/f;Lic/a;)Z
+    invoke-static {p1, v0}, LU3/f;->G(Lkc/f;Lkc/a;)Z
 
     .line 23
     .line 24
@@ -290,11 +290,11 @@
 
     .line 27
     :cond_1
-    sget-object v0, Lic/a;->W:Lic/a;
+    sget-object v0, Lkc/a;->W:Lkc/a;
 
     .line 28
     .line 29
-    invoke-static {p1, v0}, Lm5/a;->H(Lic/f;Lic/a;)Z
+    invoke-static {p1, v0}, LU3/f;->G(Lkc/f;Lkc/a;)Z
 
     .line 30
     .line 31
@@ -305,11 +305,11 @@
     return p1
 .end method
 
-.method public final T()Z
+.method public final N0()Z
     .locals 1
 
     .line 1
-    iget-boolean v0, p0, Lcom/remote/proto/EnterSuperScreenReq;->q:Z
+    iget-boolean v0, p0, Lcom/remote/proto/EnterSuperScreenReq;->g:Z
 
     .line 2
     .line 3

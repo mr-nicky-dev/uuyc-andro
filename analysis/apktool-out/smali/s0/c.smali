@@ -1,9 +1,9 @@
 .class public final synthetic Ls0/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/d;
 
 
 # instance fields
@@ -53,7 +53,7 @@
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
+.method public final f(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 7
 
     .line 1
@@ -73,7 +73,7 @@
     move-result-object v4
 
     .line 9
-    new-instance v6, LB1/Z;
+    new-instance v6, LB1/Y;
 
     .line 10
     .line 11
@@ -81,7 +81,7 @@
 
     .line 12
     .line 13
-    invoke-direct {v6, v0, v1}, LB1/Z;-><init>(J)V
+    invoke-direct {v6, v0, v1}, LB1/Y;-><init>(J)V
 
     .line 14
     .line 15
@@ -102,7 +102,7 @@
 
     .line 23
     .line 24
-    invoke-virtual/range {v1 .. v6}, Ls0/a;->k(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual/range {v1 .. v6}, Ls0/a;->j(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -112,7 +112,7 @@
     .line 28
     .line 29
     .line 30
-    sget-object p1, Lye/A;->a:Lye/A;
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 31
     .line 32

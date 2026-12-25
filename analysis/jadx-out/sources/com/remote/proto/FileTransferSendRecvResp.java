@@ -1,64 +1,65 @@
 package com.remote.proto;
 
-import H.b;
-import Oe.k;
-import Uf.AbstractC0877b;
-import Uf.C0885j;
-import Uf.m;
-import Uf.u;
+import Ae.n;
+import Ae.o;
+import Be.t;
+import Qe.k;
+import Se.b;
+import Wf.AbstractC0910b;
+import Wf.C0918j;
+import Wf.m;
+import Wf.u;
 import com.tencent.mars.xlog.Log;
-import io.sentry.config.a;
 import java.util.List;
 import java.util.zip.Inflater;
-import p027bc.A3;
-import p027bc.C1371q3;
-import p027bc.EnumC1335m3;
-import p027bc.P2;
-import p027bc.Q2;
-import p357ye.n;
-import p370ze.s;
+import p057dc.A3;
+import p057dc.C1561q3;
+import p057dc.EnumC1525m3;
+import p057dc.P2;
+import p057dc.Q2;
+import p284tb.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class FileTransferSendRecvResp extends FileTransferFtpRecvResp {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public List f29613e;
+    public List f28827e;
 
     public FileTransferSendRecvResp() {
         super(0);
-        this.f29613e = s.f49141a;
+        this.f28827e = t.f2604a;
     }
 
     /* JADX WARN: Code duplicated, block: B:11:0x0027  */
     @Override // com.remote.proto.FileTransferFtpRecvResp
-    public final void c(C1371q3 c1371q3) {
+    public final void c(C1561q3 c1561q3) {
         List list;
-        Object objP;
+        Object objS;
         Throwable th;
         byte[] byteArray;
-        k.e(c1371q3, "fileTransferFtpResponse");
-        A3 a10 = c1371q3.f21661e;
+        k.e(c1561q3, "fileTransferFtpResponse");
+        A3 a10 = c1561q3.f32885e;
         if (a10 != null) {
-            m mVar = a10.f20656g;
-            EnumC1335m3 enumC1335m3 = a10.f20654e;
-            d(enumC1335m3);
-            if (enumC1335m3 != EnumC1335m3.FT_SUCCEEDED) {
+            m mVar = a10.f31880g;
+            EnumC1525m3 enumC1525m3 = a10.f31878e;
+            d(enumC1525m3);
+            if (enumC1525m3 != EnumC1525m3.FT_SUCCEEDED) {
                 return;
             }
-            if (k.a(mVar, m.f14340d)) {
-                list = a10.f20657h;
+            if (k.a(mVar, m.f15221d)) {
+                list = a10.f31881h;
             } else {
-                P2 p10 = Q2.f20975e;
+                P2 p10 = Q2.f32199e;
                 if (mVar.d() == 0) {
-                    objP = null;
+                    objS = null;
                 } else {
                     try {
-                        C0885j c0885j = new C0885j();
-                        c0885j.C(mVar);
-                        u uVar = new u(AbstractC0877b.c(c0885j), new Inflater());
+                        C0918j c0918j = new C0918j();
+                        c0918j.K(mVar);
+                        u uVar = new u(AbstractC0910b.c(c0918j), new Inflater());
                         try {
-                            byteArray = AbstractC0877b.c(uVar).readByteArray();
+                            byteArray = AbstractC0910b.c(uVar).readByteArray();
                             try {
                                 uVar.close();
                                 th = null;
@@ -69,7 +70,7 @@ public final class FileTransferSendRecvResp extends FileTransferFtpRecvResp {
                             try {
                                 uVar.close();
                             } catch (Throwable th4) {
-                                a.b(th3, th4);
+                                b.c(th3, th4);
                             }
                             th = th3;
                             byteArray = null;
@@ -77,25 +78,25 @@ public final class FileTransferSendRecvResp extends FileTransferFtpRecvResp {
                         if (th != null) {
                             throw th;
                         }
-                        objP = (Q2) p10.e(byteArray);
-                        Throwable thA = n.a(objP);
+                        objS = (Q2) p10.e(byteArray);
+                        Throwable thA = o.a(objS);
                         if (thA != null) {
-                            Log.e(b.h("[", p257rb.a.f44651b, "]"), a.s(thA));
+                            Log.e(H.b.h("[", a.f46656b, "]"), b.t(thA));
                         }
-                        if (objP instanceof p357ye.m) {
-                            objP = null;
+                        if (objS instanceof n) {
+                            objS = null;
                         }
                     } catch (Throwable th5) {
-                        objP = p179m5.b.p(th5);
+                        objS = Y4.b.s(th5);
                     }
                 }
-                Q2 q2 = (Q2) objP;
-                list = q2 != null ? q2.f20976d : null;
+                Q2 q2 = (Q2) objS;
+                list = q2 != null ? q2.f32200d : null;
                 if (list == null) {
-                    list = s.f49141a;
+                    list = t.f2604a;
                 }
             }
-            this.f29613e = list;
+            this.f28827e = list;
         }
     }
 }

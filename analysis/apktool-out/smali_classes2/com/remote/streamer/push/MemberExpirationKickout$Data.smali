@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/push/MemberExpirationKickout$Data;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -20,7 +20,7 @@
     }
 .end annotation
 
-.annotation runtime Lwf/h;
+.annotation runtime Lyf/h;
 .end annotation
 
 
@@ -50,7 +50,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/remote/streamer/push/MemberExpirationKickout$Data$Companion;-><init>(LOe/f;)V
+    invoke-direct {v0, v1}, Lcom/remote/streamer/push/MemberExpirationKickout$Data$Companion;-><init>(LQe/f;)V
 
     .line 5
     .line 6
@@ -78,12 +78,12 @@
 
     move-object v0, p0
 
-    invoke-direct/range {v0 .. v6}, Lcom/remote/streamer/push/MemberExpirationKickout$Data;-><init>(IIJILOe/f;)V
+    invoke-direct/range {v0 .. v6}, Lcom/remote/streamer/push/MemberExpirationKickout$Data;-><init>(IIJILQe/f;)V
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(IIIJLAf/e0;)V
+.method public synthetic constructor <init>(IIIJLCf/e0;)V
     .locals 1
 
     .line 2
@@ -149,7 +149,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(IIJILOe/f;)V
+.method public synthetic constructor <init>(IIJILQe/f;)V
     .locals 1
 
     and-int/lit8 p6, p5, 0x1
@@ -256,11 +256,11 @@
     return-void
 .end method
 
-.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/MemberExpirationKickout$Data;Lzf/b;Lyf/g;)V
+.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/MemberExpirationKickout$Data;LBf/b;LAf/g;)V
     .locals 4
 
     .line 1
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 2
     .line 3
@@ -292,13 +292,13 @@
     const/4 v1, 0x0
 
     .line 15
-    invoke-interface {p1, v1, v0, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v1, v0, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 16
     .line 17
     .line 18
     :cond_1
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 19
     .line 20
@@ -330,13 +330,13 @@
     const/4 v1, 0x1
 
     .line 32
-    invoke-interface {p1, v1, v0, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v1, v0, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 33
     .line 34
     .line 35
     :cond_3
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 36
     .line 37
@@ -376,7 +376,7 @@
     const/4 p0, 0x2
 
     .line 53
-    invoke-interface {p1, p2, p0, v0, v1}, Lzf/b;->f(Lyf/g;IJ)V
+    invoke-interface {p1, p2, p0, v0, v1}, LBf/b;->s(LAf/g;IJ)V
 
     .line 54
     .line 55

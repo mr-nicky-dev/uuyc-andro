@@ -1,40 +1,40 @@
 package V0;
 
-import A0.C;
-import Oe.r;
+import Bg.D;
+import Qe.r;
 import S0.o;
-import X.C0892b;
-import X.C0897g;
+import X.C0920b;
+import X.C0925g;
 import android.view.DragEvent;
 import android.view.View;
 import androidx.compose.ui.draganddrop.AndroidDragAndDropManager$modifier$1;
-import p236q1.AbstractC2278a0;
-import p236q1.AbstractC2284f;
-import p236q1.y0;
+import p234q1.AbstractC2287a0;
+import p234q1.AbstractC2293f;
+import p234q1.y0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a implements View.OnDragListener, b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final e f14385a;
+    public final e f14009a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final C0897g f14386b;
+    public final C0925g f14010b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final AndroidDragAndDropManager$modifier$1 f14387c;
+    public final AndroidDragAndDropManager$modifier$1 f14011c;
 
     /* JADX WARN: Type inference failed for: r0v2, types: [androidx.compose.ui.draganddrop.AndroidDragAndDropManager$modifier$1] */
     public a() {
         e eVar = new e();
-        eVar.f14393q = 0L;
-        this.f14385a = eVar;
-        this.f14386b = new C0897g(0);
-        this.f14387c = new AbstractC2278a0() { // from class: androidx.compose.ui.draganddrop.AndroidDragAndDropManager$modifier$1
-            @Override // p236q1.AbstractC2278a0
+        eVar.f14017q = 0L;
+        this.f14009a = eVar;
+        this.f14010b = new C0925g(0);
+        this.f14011c = new AbstractC2287a0() { // from class: androidx.compose.ui.draganddrop.AndroidDragAndDropManager$modifier$1
+            @Override // p234q1.AbstractC2287a0
             public final o create() {
-                return this.f18432b.f14385a;
+                return this.f18971b.f14009a;
             }
 
             public final boolean equals(Object obj) {
@@ -42,10 +42,10 @@ public final class a implements View.OnDragListener, b {
             }
 
             public final int hashCode() {
-                return this.f18432b.f14385a.hashCode();
+                return this.f18971b.f14009a.hashCode();
             }
 
-            @Override // p236q1.AbstractC2278a0
+            @Override // p234q1.AbstractC2287a0
             public final /* bridge */ /* synthetic */ void update(o oVar) {
             }
         };
@@ -53,41 +53,41 @@ public final class a implements View.OnDragListener, b {
 
     @Override // android.view.View.OnDragListener
     public final boolean onDrag(View view, DragEvent dragEvent) {
-        C c10 = new C(5, dragEvent);
+        j8.c cVar = new j8.c(12, dragEvent);
         int action = dragEvent.getAction();
-        C0897g c0897g = this.f14386b;
-        e eVar = this.f14385a;
+        C0925g c0925g = this.f14010b;
+        e eVar = this.f14009a;
         switch (action) {
             case 1:
                 r rVar = new r();
-                d dVar = new d(c10, eVar, rVar);
-                if (dVar.e(eVar) == y0.f43443a) {
-                    AbstractC2284f.A(eVar, dVar);
+                d dVar = new d(cVar, eVar, rVar);
+                if (dVar.f(eVar) == y0.f43916a) {
+                    AbstractC2293f.A(eVar, dVar);
                 }
-                boolean z = rVar.f11152a;
-                c0897g.getClass();
-                C0892b c0892b = new C0892b(c0897g);
-                while (c0892b.hasNext()) {
-                    ((e) c0892b.next()).W0(c10);
+                boolean z = rVar.f12322a;
+                c0925g.getClass();
+                C0920b c0920b = new C0920b(c0925g);
+                while (c0920b.hasNext()) {
+                    ((e) c0920b.next()).W0(cVar);
                 }
                 return z;
             case 2:
-                eVar.V0(c10);
+                eVar.V0(cVar);
                 return false;
             case 3:
-                return eVar.S0(c10);
+                return eVar.S0(cVar);
             case 4:
-                Q.d dVar2 = new Q.d(5, c10);
-                if (dVar2.e(eVar) == y0.f43443a) {
-                    AbstractC2284f.A(eVar, dVar2);
+                D d9 = new D(6, cVar);
+                if (d9.f(eVar) == y0.f43916a) {
+                    AbstractC2293f.A(eVar, d9);
                 }
-                c0897g.clear();
+                c0925g.clear();
                 return false;
             case 5:
-                eVar.T0(c10);
+                eVar.T0(cVar);
                 return false;
             case 6:
-                eVar.U0(c10);
+                eVar.U0(cVar);
                 return false;
             default:
                 return false;

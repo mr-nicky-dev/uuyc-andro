@@ -20,112 +20,112 @@ import com.netease.uuremote.R;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.WeakHashMap;
-import p306v2.Q;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 class ClockHandView extends View {
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public static final /* synthetic */ int f24217v = 0;
+    public static final /* synthetic */ int f23449v = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f24218a;
+    public final int f23450a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final TimeInterpolator f24219b;
+    public final TimeInterpolator f23451b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final ValueAnimator f24220c;
+    public final ValueAnimator f23452c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public boolean f24221d;
+    public boolean f23453d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public float f24222e;
+    public float f23454e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public float f24223f;
+    public float f23455f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public boolean f24224g;
+    public boolean f23456g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final int f24225h;
+    public final int f23457h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public boolean f24226i;
+    public boolean f23458i;
     public final ArrayList j;
     public final int k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final float f24227l;
+    public final float f23459l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final Paint f24228m;
+    public final Paint f23460m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final RectF f24229n;
+    public final RectF f23461n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final int f24230o;
+    public final int f23462o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public float f24231p;
+    public float f23463p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public boolean f24232q;
+    public boolean f23464q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public l f24233r;
+    public l f23465r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public double f24234s;
+    public double f23466s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public int f24235t;
+    public int f23467t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public int f24236u;
+    public int f23468u;
 
     public ClockHandView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, R.attr.materialClockStyle);
-        this.f24220c = new ValueAnimator();
+        this.f23452c = new ValueAnimator();
         this.j = new ArrayList();
         Paint paint = new Paint();
-        this.f24228m = paint;
-        this.f24229n = new RectF();
-        this.f24236u = 1;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p150k6.a.f40081g, R.attr.materialClockStyle, R.style.Widget_MaterialComponents_TimePicker_Clock);
-        this.f24218a = Yf.a.A(context, R.attr.motionDurationLong2, PadEvent.KEYCODE_LEFT_STICK);
-        this.f24219b = Yf.a.B(context, R.attr.motionEasingEmphasizedInterpolator, p166l6.a.f41051b);
-        this.f24235t = typedArrayObtainStyledAttributes.getDimensionPixelSize(1, 0);
+        this.f23460m = paint;
+        this.f23461n = new RectF();
+        this.f23468u = 1;
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p149k6.a.f40198g, R.attr.materialClockStyle, R.style.Widget_MaterialComponents_TimePicker_Clock);
+        this.f23450a = p179m5.b.O(context, R.attr.motionDurationLong2, PadEvent.KEYCODE_LEFT_STICK);
+        this.f23451b = p179m5.b.P(context, R.attr.motionEasingEmphasizedInterpolator, p165l6.a.f40778b);
+        this.f23467t = typedArrayObtainStyledAttributes.getDimensionPixelSize(1, 0);
         this.k = typedArrayObtainStyledAttributes.getDimensionPixelSize(2, 0);
         Resources resources = getResources();
-        this.f24230o = resources.getDimensionPixelSize(R.dimen.f28350p5);
-        this.f24227l = resources.getDimensionPixelSize(R.dimen.go);
+        this.f23462o = resources.getDimensionPixelSize(R.dimen.p5);
+        this.f23459l = resources.getDimensionPixelSize(R.dimen.go);
         int color = typedArrayObtainStyledAttributes.getColor(0, 0);
         paint.setAntiAlias(true);
         paint.setColor(color);
         c(0.0f, false);
-        this.f24225h = ViewConfiguration.get(context).getScaledTouchSlop();
-        WeakHashMap weakHashMap = Q.f47586a;
+        this.f23457h = ViewConfiguration.get(context).getScaledTouchSlop();
+        WeakHashMap weakHashMap = O.f47660a;
         setImportantForAccessibility(2);
         typedArrayObtainStyledAttributes.recycle();
     }
 
     public final int a(float f10, float f11) {
         int degrees = (int) Math.toDegrees(Math.atan2(f11 - (getHeight() / 2), f10 - (getWidth() / 2)));
-        int i10 = degrees + 90;
-        return i10 < 0 ? degrees + 450 : i10;
+        int i7 = degrees + 90;
+        return i7 < 0 ? degrees + 450 : i7;
     }
 
-    public final int b(int i10) {
-        return i10 == 2 ? Math.round(this.f24235t * 0.66f) : this.f24235t;
+    public final int b(int i7) {
+        return i7 == 2 ? Math.round(this.f23467t * 0.66f) : this.f23467t;
     }
 
     public final void c(float f10, boolean z) {
-        ValueAnimator valueAnimator = this.f24220c;
+        ValueAnimator valueAnimator = this.f23452c;
         if (valueAnimator != null) {
             valueAnimator.cancel();
         }
@@ -133,7 +133,7 @@ class ClockHandView extends View {
             d(f10, false);
             return;
         }
-        float f11 = this.f24231p;
+        float f11 = this.f23463p;
         if (Math.abs(f11 - f10) > 180.0f) {
             if (f11 > 180.0f && f10 < 180.0f) {
                 f10 += 360.0f;
@@ -144,13 +144,13 @@ class ClockHandView extends View {
         }
         Pair pair = new Pair(Float.valueOf(f11), Float.valueOf(f10));
         valueAnimator.setFloatValues(((Float) pair.first).floatValue(), ((Float) pair.second).floatValue());
-        valueAnimator.setDuration(this.f24218a);
-        valueAnimator.setInterpolator(this.f24219b);
+        valueAnimator.setDuration(this.f23450a);
+        valueAnimator.setInterpolator(this.f23451b);
         valueAnimator.addUpdateListener(new ValueAnimator.AnimatorUpdateListener() { // from class: com.google.android.material.timepicker.d
             @Override // android.animation.ValueAnimator.AnimatorUpdateListener
             public final void onAnimationUpdate(ValueAnimator valueAnimator2) {
-                int i10 = ClockHandView.f24217v;
-                ClockHandView clockHandView = this.f24278a;
+                int i7 = ClockHandView.f23449v;
+                ClockHandView clockHandView = this.f23510a;
                 clockHandView.getClass();
                 clockHandView.d(((Float) valueAnimator2.getAnimatedValue()).floatValue(), true);
             }
@@ -161,15 +161,15 @@ class ClockHandView extends View {
 
     public final void d(float f10, boolean z) {
         float f11 = f10 % 360.0f;
-        this.f24231p = f11;
-        this.f24234s = Math.toRadians(f11 - 90.0f);
+        this.f23463p = f11;
+        this.f23466s = Math.toRadians(f11 - 90.0f);
         int height = getHeight() / 2;
         int width = getWidth() / 2;
-        float fB = b(this.f24236u);
-        float fCos = (((float) Math.cos(this.f24234s)) * fB) + width;
-        float fSin = (fB * ((float) Math.sin(this.f24234s))) + height;
+        float fB = b(this.f23468u);
+        float fCos = (((float) Math.cos(this.f23466s)) * fB) + width;
+        float fSin = (fB * ((float) Math.sin(this.f23466s))) + height;
         float f12 = this.k;
-        this.f24229n.set(fCos - f12, fSin - f12, fCos + f12, fSin + f12);
+        this.f23461n.set(fCos - f12, fSin - f12, fCos + f12, fSin + f12);
         Iterator it = this.j.iterator();
         while (it.hasNext()) {
             ((f) it.next()).a(f11, z);
@@ -182,30 +182,30 @@ class ClockHandView extends View {
         super.onDraw(canvas);
         int height = getHeight() / 2;
         int width = getWidth() / 2;
-        int iB = b(this.f24236u);
+        int iB = b(this.f23468u);
         float f10 = width;
         float f11 = iB;
-        float fCos = (((float) Math.cos(this.f24234s)) * f11) + f10;
+        float fCos = (((float) Math.cos(this.f23466s)) * f11) + f10;
         float f12 = height;
-        float fSin = (f11 * ((float) Math.sin(this.f24234s))) + f12;
-        Paint paint = this.f24228m;
+        float fSin = (f11 * ((float) Math.sin(this.f23466s))) + f12;
+        Paint paint = this.f23460m;
         paint.setStrokeWidth(0.0f);
-        int i10 = this.k;
-        canvas.drawCircle(fCos, fSin, i10, paint);
-        double dSin = Math.sin(this.f24234s);
-        double d9 = iB - i10;
-        paint.setStrokeWidth(this.f24230o);
-        canvas.drawLine(f10, f12, width + ((int) (Math.cos(this.f24234s) * d9)), height + ((int) (d9 * dSin)), paint);
-        canvas.drawCircle(f10, f12, this.f24227l, paint);
+        int i7 = this.k;
+        canvas.drawCircle(fCos, fSin, i7, paint);
+        double dSin = Math.sin(this.f23466s);
+        double d9 = iB - i7;
+        paint.setStrokeWidth(this.f23462o);
+        canvas.drawLine(f10, f12, width + ((int) (Math.cos(this.f23466s) * d9)), height + ((int) (d9 * dSin)), paint);
+        canvas.drawCircle(f10, f12, this.f23459l, paint);
     }
 
     @Override // android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
-        super.onLayout(z, i10, i11, i12, i13);
-        if (this.f24220c.isRunning()) {
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
+        super.onLayout(z, i7, i10, i11, i12);
+        if (this.f23452c.isRunning()) {
             return;
         }
-        c(this.f24231p, false);
+        c(this.f23463p, false);
     }
 
     @Override // android.view.View
@@ -220,13 +220,13 @@ class ClockHandView extends View {
         float y6 = motionEvent.getY();
         if (actionMasked != 0) {
             if (actionMasked == 1 || actionMasked == 2) {
-                int i10 = (int) (x10 - this.f24222e);
-                int i11 = (int) (y6 - this.f24223f);
-                this.f24224g = (i11 * i11) + (i10 * i10) > this.f24225h;
-                z10 = this.f24232q;
+                int i7 = (int) (x10 - this.f23454e);
+                int i10 = (int) (y6 - this.f23455f);
+                this.f23456g = (i10 * i10) + (i7 * i7) > this.f23457h;
+                z10 = this.f23464q;
                 z2 = actionMasked == 1;
-                if (this.f24226i) {
-                    this.f24236u = ((float) Math.hypot((double) (x10 - ((float) (getWidth() / 2))), (double) (y6 - ((float) (getHeight() / 2))))) > ((float) b(2)) + F6.k.d(getContext(), 12) ? 1 : 2;
+                if (this.f23458i) {
+                    this.f23468u = ((float) Math.hypot((double) (x10 - ((float) (getWidth() / 2))), (double) (y6 - ((float) (getHeight() / 2))))) > ((float) b(2)) + F6.k.d(getContext(), 12) ? 1 : 2;
                 }
                 z = false;
             } else {
@@ -235,37 +235,37 @@ class ClockHandView extends View {
                 z10 = false;
             }
         } else {
-            this.f24222e = x10;
-            this.f24223f = y6;
-            this.f24224g = true;
-            this.f24232q = false;
+            this.f23454e = x10;
+            this.f23455f = y6;
+            this.f23456g = true;
+            this.f23464q = false;
             z = true;
             z2 = false;
             z10 = false;
         }
-        boolean z12 = this.f24232q;
+        boolean z12 = this.f23464q;
         float fA = a(x10, y6);
-        boolean z13 = this.f24231p != fA;
+        boolean z13 = this.f23463p != fA;
         if (z && z13) {
             z11 = true;
         } else if (z13 || z10) {
-            c(fA, z2 && this.f24221d);
+            c(fA, z2 && this.f23453d);
             z11 = true;
         } else {
             z11 = false;
         }
         boolean z14 = z11 | z12;
-        this.f24232q = z14;
-        if (z14 && z2 && (lVar = this.f24233r) != null) {
-            TimeModel timeModel = lVar.f24290b;
-            TimePickerView timePickerView = lVar.f24289a;
+        this.f23464q = z14;
+        if (z14 && z2 && (lVar = this.f23465r) != null) {
+            TimeModel timeModel = lVar.f23522b;
+            TimePickerView timePickerView = lVar.f23521a;
             float fA2 = a(x10, y6);
-            boolean z15 = this.f24224g;
-            lVar.f24293e = true;
-            int i12 = timeModel.f24264e;
-            int i13 = timeModel.f24263d;
-            if (timeModel.f24265f == 10) {
-                timePickerView.f24270u.c(lVar.f24292d, false);
+            boolean z15 = this.f23456g;
+            lVar.f23525e = true;
+            int i11 = timeModel.f23496e;
+            int i12 = timeModel.f23495d;
+            if (timeModel.f23497f == 10) {
+                timePickerView.f23502u.c(lVar.f23524d, false);
                 AccessibilityManager accessibilityManager = (AccessibilityManager) ContextCompat.getSystemService(timePickerView.getContext(), AccessibilityManager.class);
                 if (accessibilityManager == null || !accessibilityManager.isTouchExplorationEnabled()) {
                     lVar.b(12, true);
@@ -273,15 +273,15 @@ class ClockHandView extends View {
             } else {
                 int iRound = Math.round(fA2);
                 if (!z15) {
-                    int i14 = (((iRound + 15) / 30) * 5) % 60;
-                    timeModel.f24264e = i14;
-                    lVar.f24291c = i14 * 6;
+                    int i13 = (((iRound + 15) / 30) * 5) % 60;
+                    timeModel.f23496e = i13;
+                    lVar.f23523c = i13 * 6;
                 }
-                timePickerView.f24270u.c(lVar.f24291c, z15);
+                timePickerView.f23502u.c(lVar.f23523c, z15);
             }
-            lVar.f24293e = false;
+            lVar.f23525e = false;
             lVar.e();
-            if (timeModel.f24264e != i12 || timeModel.f24263d != i13) {
+            if (timeModel.f23496e != i11 || timeModel.f23495d != i12) {
                 timePickerView.performHapticFeedback(4);
             }
         }

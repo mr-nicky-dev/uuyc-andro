@@ -1,6 +1,6 @@
 .class public final Lio/sentry/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/q0;
@@ -67,7 +67,7 @@
 
     .line 14
     :goto_0
-    invoke-virtual {p0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {p0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     .line 15
     .line 16
@@ -83,7 +83,7 @@
 
     .line 21
     .line 22
-    invoke-virtual {p0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {p0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     .line 23
     .line 24
@@ -379,7 +379,7 @@
     .line 149
     .line 150
     :cond_9
-    invoke-virtual {p0, p1, v3, v10}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {p0, p1, v3, v10}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
     .line 151
     .line 152
@@ -393,7 +393,7 @@
 
     .line 156
     .line 157
-    invoke-virtual {p0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {p0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     .line 158
     .line 159
@@ -411,7 +411,7 @@
     .line 165
     .line 166
     :pswitch_1
-    invoke-virtual {p0}, Lio/sentry/z0;->e0()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/z0;->i0()Ljava/lang/Object;
 
     .line 167
     .line 168
@@ -423,7 +423,7 @@
 
     .line 171
     .line 172
-    invoke-static {v8}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v8}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 173
     .line 174
@@ -436,7 +436,7 @@
     .line 177
     .line 178
     :pswitch_2
-    invoke-virtual {p0}, Lio/sentry/z0;->e0()Ljava/lang/Object;
+    invoke-virtual {p0}, Lio/sentry/z0;->i0()Ljava/lang/Object;
 
     .line 179
     .line 180
@@ -453,7 +453,7 @@
     .line 185
     .line 186
     :pswitch_3
-    invoke-virtual {p0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {p0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     .line 187
     .line 188
@@ -479,7 +479,7 @@
     .line 197
     .line 198
     .line 199
-    invoke-virtual {p0, p1, v6}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, v6}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     .line 200
     .line 201
@@ -496,7 +496,7 @@
     .line 206
     .line 207
     :pswitch_5
-    invoke-virtual {p0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {p0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     .line 208
     .line 209
@@ -509,7 +509,7 @@
     .line 212
     .line 213
     :pswitch_6
-    invoke-virtual {p0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {p0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     .line 214
     .line 215
@@ -535,7 +535,7 @@
     .line 224
     .line 225
     .line 226
-    invoke-virtual {p0, p1, v4}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, v4}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     .line 227
     .line 228
@@ -556,7 +556,7 @@
 
     .line 235
     .line 236
-    invoke-virtual {p0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {p0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     .line 237
     .line 238
@@ -660,7 +660,7 @@
 
     .line 286
     .line 287
-    invoke-interface {p1, v1, v0, p0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {p1, v1, v0, p0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 288
     .line 289
@@ -686,7 +686,7 @@
 
     .line 299
     .line 300
-    invoke-interface {p1, v1, v0, p0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {p1, v1, v0, p0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 301
     .line 302
@@ -771,7 +771,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-static {}, Lm5/d;->n()Ljava/util/Date;
+    invoke-static {}, LB/e;->J()Ljava/util/Date;
 
     .line 5
     .line 6
@@ -808,7 +808,7 @@
     .line 19
     :cond_0
     :goto_0
-    invoke-virtual {p1}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {p1}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     .line 20
     .line 21
@@ -824,7 +824,7 @@
 
     .line 26
     .line 27
-    invoke-virtual {p1}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {p1}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     .line 28
     .line 29
@@ -1065,7 +1065,7 @@
     .line 129
     .line 130
     :cond_8
-    invoke-virtual {p1, p2, v7, v8}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {p1, p2, v7, v8}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
     .line 131
     .line 132
@@ -1074,7 +1074,7 @@
 
     .line 134
     :pswitch_0
-    invoke-virtual {p1}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {p1}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     .line 135
     .line 136
@@ -1087,7 +1087,7 @@
     .line 139
     :pswitch_1
     :try_start_0
-    invoke-virtual {p1}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {p1}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     .line 140
     .line 141
@@ -1137,7 +1137,7 @@
 
     .line 161
     .line 162
-    invoke-interface {p2, v9, v8, v11, v10}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p2, v9, v8, v11, v10}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 163
     .line 164
@@ -1147,7 +1147,7 @@
     .line 166
     .line 167
     :pswitch_2
-    invoke-virtual {p1, p2}, Lio/sentry/z0;->k(Lio/sentry/S;)Ljava/util/Date;
+    invoke-virtual {p1, p2}, Lio/sentry/z0;->x(Lio/sentry/S;)Ljava/util/Date;
 
     .line 168
     .line 169
@@ -1167,7 +1167,7 @@
     .line 175
     .line 176
     :pswitch_3
-    invoke-virtual {p1}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {p1}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     .line 177
     .line 178
@@ -1180,7 +1180,7 @@
     .line 181
     .line 182
     :pswitch_4
-    invoke-virtual {p1}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {p1}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     .line 183
     .line 184
@@ -1193,7 +1193,7 @@
     .line 187
     .line 188
     :pswitch_5
-    invoke-virtual {p1}, Lio/sentry/z0;->e0()Ljava/lang/Object;
+    invoke-virtual {p1}, Lio/sentry/z0;->i0()Ljava/lang/Object;
 
     .line 189
     .line 190
@@ -1205,7 +1205,7 @@
 
     .line 193
     .line 194
-    invoke-static {v8}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v8}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 195
     .line 196
@@ -1225,7 +1225,7 @@
     .line 202
     .line 203
     :pswitch_6
-    invoke-virtual {p1}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {p1}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     .line 204
     .line 205
@@ -1372,7 +1372,7 @@
 
     .line 15
     .line 16
-    invoke-interface {p0, v1, p1, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {p0, v1, p1, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 17
     .line 18
@@ -1413,7 +1413,7 @@
 
     .line 15
     .line 16
-    invoke-interface {p0, v1, p1, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {p0, v1, p1, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 17
     .line 18
@@ -1454,9 +1454,9 @@
 
     const/4 v14, 0x4
 
-    const/16 v19, -0x1
-
     const/4 v6, 0x3
+
+    const/16 v20, -0x1
 
     const/4 v13, 0x2
 
@@ -1479,7 +1479,7 @@
 
     .line 2
     :goto_0
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v10
 
@@ -1488,7 +1488,7 @@
     if-ne v10, v11, :cond_5
 
     .line 3
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v10
 
@@ -1502,7 +1502,7 @@
     sparse-switch v11, :sswitch_data_0
 
     :goto_1
-    move/from16 v11, v19
+    move/from16 v11, v20
 
     goto :goto_2
 
@@ -1580,7 +1580,7 @@
 
     .line 6
     :cond_4
-    invoke-virtual {v0, v2, v9, v10}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v9, v10}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -1588,7 +1588,7 @@
     :pswitch_0
     new-instance v3, Lio/sentry/protocol/t;
 
-    invoke-virtual {v0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     move-result-object v10
 
@@ -1598,7 +1598,7 @@
 
     .line 8
     :pswitch_1
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v7
 
@@ -1606,7 +1606,7 @@
 
     .line 9
     :pswitch_2
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v4
 
@@ -1614,7 +1614,7 @@
 
     .line 10
     :pswitch_3
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v8
 
@@ -1647,7 +1647,7 @@
     .line 15
     sget-object v4, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
 
-    invoke-interface {v2, v4, v3, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v2, v4, v3, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 16
     throw v0
@@ -1676,13 +1676,13 @@
 
     const/16 v18, 0x0
 
-    const/16 v20, 0x0
+    const/16 v19, 0x0
 
     const/16 v21, 0x0
 
     .line 18
     :goto_3
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v11
 
@@ -1691,7 +1691,7 @@
     if-ne v11, v5, :cond_12
 
     .line 19
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v5
 
@@ -1705,7 +1705,7 @@
     sparse-switch v11, :sswitch_data_1
 
     :goto_4
-    move/from16 v11, v19
+    move/from16 v11, v20
 
     goto/16 :goto_5
 
@@ -1873,13 +1873,13 @@
 
     .line 22
     :cond_11
-    invoke-virtual {v0, v2, v1, v5}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v1, v5}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
     goto/16 :goto_3
 
     .line 23
     :pswitch_5
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v5
 
@@ -1889,7 +1889,7 @@
 
     .line 24
     :pswitch_6
-    invoke-virtual {v0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     move-result-object v5
 
@@ -1899,7 +1899,7 @@
 
     .line 25
     :pswitch_7
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v5
 
@@ -1911,7 +1911,7 @@
     :pswitch_8
     new-instance v5, Lio/sentry/protocol/t;
 
-    invoke-virtual {v0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     move-result-object v6
 
@@ -1923,7 +1923,7 @@
 
     .line 27
     :pswitch_9
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -1931,7 +1931,7 @@
 
     .line 28
     :pswitch_a
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v5
 
@@ -1941,7 +1941,7 @@
 
     .line 29
     :pswitch_b
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v5
 
@@ -1951,7 +1951,7 @@
 
     .line 30
     :pswitch_c
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v5
 
@@ -1961,11 +1961,11 @@
 
     .line 31
     :pswitch_d
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v5
 
-    move-object/from16 v20, v5
+    move-object/from16 v19, v5
 
     goto/16 :goto_3
 
@@ -1973,7 +1973,7 @@
     :pswitch_e
     new-instance v5, Lio/sentry/protocol/t;
 
-    invoke-virtual {v0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     move-result-object v11
 
@@ -1995,7 +1995,7 @@
 
     move-object/from16 v11, v18
 
-    move-object/from16 v10, v20
+    move-object/from16 v10, v19
 
     move-object/from16 v7, v21
 
@@ -2029,7 +2029,7 @@
 
     .line 38
     :pswitch_f
-    invoke-virtual {v0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     move-result-object v0
 
@@ -2049,7 +2049,7 @@
     :pswitch_10
     new-instance v1, Lio/sentry/D2;
 
-    invoke-virtual {v0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     move-result-object v0
 
@@ -2106,9 +2106,8 @@
     const/16 v40, 0x0
 
     .line 42
-    :cond_15
     :goto_6
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v9
 
@@ -2117,7 +2116,7 @@
     if-ne v9, v10, :cond_3a
 
     .line 43
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v9
 
@@ -2131,7 +2130,7 @@
     sparse-switch v10, :sswitch_data_2
 
     :goto_7
-    move/from16 v10, v19
+    move/from16 v10, v20
 
     goto/16 :goto_8
 
@@ -2142,11 +2141,11 @@
 
     move-result v10
 
-    if-nez v10, :cond_16
+    if-nez v10, :cond_15
 
     goto :goto_7
 
-    :cond_16
+    :cond_15
     move v10, v3
 
     goto/16 :goto_8
@@ -2158,11 +2157,11 @@
 
     move-result v10
 
-    if-nez v10, :cond_17
+    if-nez v10, :cond_16
 
     goto :goto_7
 
-    :cond_17
+    :cond_16
     const/16 v10, 0x9
 
     goto/16 :goto_8
@@ -2172,11 +2171,11 @@
 
     move-result v10
 
-    if-nez v10, :cond_18
+    if-nez v10, :cond_17
 
     goto :goto_7
 
-    :cond_18
+    :cond_17
     const/16 v10, 0x8
 
     goto/16 :goto_8
@@ -2188,11 +2187,11 @@
 
     move-result v10
 
-    if-nez v10, :cond_19
+    if-nez v10, :cond_18
 
     goto :goto_7
 
-    :cond_19
+    :cond_18
     const/4 v10, 0x7
 
     goto :goto_8
@@ -2204,11 +2203,11 @@
 
     move-result v10
 
-    if-nez v10, :cond_1a
+    if-nez v10, :cond_19
 
     goto :goto_7
 
-    :cond_1a
+    :cond_19
     move/from16 v10, v16
 
     goto :goto_8
@@ -2220,11 +2219,11 @@
 
     move-result v10
 
-    if-nez v10, :cond_1b
+    if-nez v10, :cond_1a
 
     goto :goto_7
 
-    :cond_1b
+    :cond_1a
     move/from16 v10, v17
 
     goto :goto_8
@@ -2236,11 +2235,11 @@
 
     move-result v10
 
-    if-nez v10, :cond_1c
+    if-nez v10, :cond_1b
 
     goto :goto_7
 
-    :cond_1c
+    :cond_1b
     const/4 v10, 0x4
 
     goto :goto_8
@@ -2252,11 +2251,11 @@
 
     move-result v10
 
-    if-nez v10, :cond_1d
+    if-nez v10, :cond_1c
 
     goto :goto_7
 
-    :cond_1d
+    :cond_1c
     move v10, v4
 
     goto :goto_8
@@ -2268,11 +2267,11 @@
 
     move-result v10
 
-    if-nez v10, :cond_1e
+    if-nez v10, :cond_1d
 
     goto :goto_7
 
-    :cond_1e
+    :cond_1d
     const/4 v10, 0x2
 
     goto :goto_8
@@ -2284,11 +2283,11 @@
 
     move-result v10
 
-    if-nez v10, :cond_1f
+    if-nez v10, :cond_1e
 
     goto :goto_7
 
-    :cond_1f
+    :cond_1e
     const/4 v10, 0x1
 
     goto :goto_8
@@ -2300,37 +2299,39 @@
 
     move-result v10
 
-    if-nez v10, :cond_20
+    if-nez v10, :cond_1f
 
     goto :goto_7
 
-    :cond_20
+    :cond_1f
     const/4 v10, 0x0
 
     :goto_8
     packed-switch v10, :pswitch_data_3
 
-    if-nez v5, :cond_21
+    if-nez v6, :cond_20
 
     .line 45
-    new-instance v5, Ljava/util/concurrent/ConcurrentHashMap;
+    new-instance v6, Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-direct {v5}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+    invoke-direct {v6}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
 
     .line 46
-    :cond_21
-    invoke-virtual {v0, v2, v5, v9}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    :cond_20
+    invoke-virtual {v0, v2, v6, v9}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
     :goto_9
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
-    goto/16 :goto_6
+    goto/16 :goto_19
 
     .line 47
     :pswitch_13
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v9
 
@@ -2344,16 +2345,16 @@
 
     .line 49
     :goto_a
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v9
 
     sget-object v10, Lio/sentry/vendor/gson/stream/b;->NAME:Lio/sentry/vendor/gson/stream/b;
 
-    if-ne v9, v10, :cond_37
+    if-ne v9, v10, :cond_36
 
     .line 50
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v9
 
@@ -2367,7 +2368,7 @@
     sparse-switch v10, :sswitch_data_3
 
     :goto_b
-    move/from16 v9, v19
+    move/from16 v9, v20
 
     goto :goto_c
 
@@ -2378,11 +2379,11 @@
 
     move-result v9
 
-    if-nez v9, :cond_22
+    if-nez v9, :cond_21
 
     goto :goto_b
 
-    :cond_22
+    :cond_21
     move v9, v4
 
     goto :goto_c
@@ -2394,11 +2395,11 @@
 
     move-result v9
 
-    if-nez v9, :cond_23
+    if-nez v9, :cond_22
 
     goto :goto_b
 
-    :cond_23
+    :cond_22
     const/4 v9, 0x2
 
     goto :goto_c
@@ -2408,11 +2409,11 @@
 
     move-result v9
 
-    if-nez v9, :cond_24
+    if-nez v9, :cond_23
 
     goto :goto_b
 
-    :cond_24
+    :cond_23
     const/4 v9, 0x1
 
     goto :goto_c
@@ -2422,11 +2423,11 @@
 
     move-result v9
 
-    if-nez v9, :cond_25
+    if-nez v9, :cond_24
 
     goto :goto_b
 
-    :cond_25
+    :cond_24
     const/4 v9, 0x0
 
     :goto_c
@@ -2437,11 +2438,13 @@
 
     packed-switch v9, :pswitch_data_5
 
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
-    goto :goto_a
+    goto/16 :goto_18
 
     .line 53
     :pswitch_15
@@ -2452,49 +2455,51 @@
     const/4 v10, 0x0
 
     .line 54
-    :cond_26
+    :goto_d
     iget v11, v9, Lio/sentry/vendor/gson/stream/a;->h:I
 
-    if-nez v11, :cond_27
+    if-nez v11, :cond_25
 
     .line 55
     invoke-virtual {v9}, Lio/sentry/vendor/gson/stream/a;->j()I
 
     move-result v11
 
-    :cond_27
-    if-ne v11, v4, :cond_28
+    :cond_25
+    if-ne v11, v4, :cond_26
 
     const/4 v13, 0x1
 
     .line 56
-    invoke-virtual {v9, v13}, Lio/sentry/vendor/gson/stream/a;->m0(I)V
-
-    :goto_d
-    add-int/lit8 v10, v10, 0x1
+    invoke-virtual {v9, v13}, Lio/sentry/vendor/gson/stream/a;->n0(I)V
 
     :goto_e
-    const/4 v11, 0x0
+    add-int/lit8 v10, v10, 0x1
 
     :goto_f
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
+
+    :goto_10
     const/16 v22, 0x9
 
-    goto/16 :goto_16
+    goto/16 :goto_17
 
-    :cond_28
+    :cond_26
     const/4 v13, 0x1
 
-    if-ne v11, v13, :cond_29
+    if-ne v11, v13, :cond_27
 
     .line 57
-    invoke-virtual {v9, v4}, Lio/sentry/vendor/gson/stream/a;->m0(I)V
+    invoke-virtual {v9, v4}, Lio/sentry/vendor/gson/stream/a;->n0(I)V
 
-    goto :goto_d
+    goto :goto_e
 
-    :cond_29
+    :cond_27
     const/4 v14, 0x4
 
-    if-ne v11, v14, :cond_2a
+    if-ne v11, v14, :cond_28
 
     .line 58
     iget v11, v9, Lio/sentry/vendor/gson/stream/a;->m:I
@@ -2505,12 +2510,12 @@
 
     add-int/lit8 v10, v10, -0x1
 
-    goto :goto_e
+    goto :goto_f
 
-    :cond_2a
+    :cond_28
     const/4 v14, 0x2
 
-    if-ne v11, v14, :cond_2b
+    if-ne v11, v14, :cond_29
 
     .line 59
     iget v11, v9, Lio/sentry/vendor/gson/stream/a;->m:I
@@ -2521,45 +2526,45 @@
 
     add-int/lit8 v10, v10, -0x1
 
-    const/4 v11, 0x0
+    const/4 v4, 0x0
 
     const/4 v13, 0x1
 
-    goto :goto_f
+    goto :goto_10
 
-    :cond_2b
+    :cond_29
     const/16 v13, 0xc
 
-    if-eq v11, v1, :cond_32
+    if-eq v11, v1, :cond_30
 
-    if-ne v11, v3, :cond_2c
+    if-ne v11, v3, :cond_2a
+
+    goto :goto_14
+
+    :cond_2a
+    const/16 v15, 0x8
+
+    if-eq v11, v15, :cond_2f
+
+    if-ne v11, v13, :cond_2b
 
     goto :goto_13
 
-    :cond_2c
-    const/16 v15, 0x8
-
-    if-eq v11, v15, :cond_31
-
-    if-ne v11, v13, :cond_2d
-
-    goto :goto_12
-
-    :cond_2d
+    :cond_2b
     const/16 v13, 0x9
 
-    if-eq v11, v13, :cond_30
+    if-eq v11, v13, :cond_2e
 
     const/16 v13, 0xd
 
-    if-ne v11, v13, :cond_2e
+    if-ne v11, v13, :cond_2c
 
-    goto :goto_11
+    goto :goto_12
 
-    :cond_2e
+    :cond_2c
     const/16 v13, 0x10
 
-    if-ne v11, v13, :cond_2f
+    if-ne v11, v13, :cond_2d
 
     .line 60
     iget v11, v9, Lio/sentry/vendor/gson/stream/a;->d:I
@@ -2570,130 +2575,130 @@
 
     iput v11, v9, Lio/sentry/vendor/gson/stream/a;->d:I
 
-    :cond_2f
-    :goto_10
+    :cond_2d
+    :goto_11
     const/4 v13, 0x1
 
     const/16 v22, 0x9
 
-    goto/16 :goto_15
+    goto/16 :goto_16
 
-    :cond_30
-    :goto_11
+    :cond_2e
+    :goto_12
     const/16 v11, 0x22
 
     .line 61
-    invoke-virtual {v9, v11}, Lio/sentry/vendor/gson/stream/a;->o0(C)V
+    invoke-virtual {v9, v11}, Lio/sentry/vendor/gson/stream/a;->p0(C)V
 
-    goto :goto_10
+    goto :goto_11
 
-    :cond_31
-    :goto_12
+    :cond_2f
+    :goto_13
     const/16 v11, 0x27
 
     .line 62
-    invoke-virtual {v9, v11}, Lio/sentry/vendor/gson/stream/a;->o0(C)V
+    invoke-virtual {v9, v11}, Lio/sentry/vendor/gson/stream/a;->p0(C)V
 
-    goto :goto_10
+    goto :goto_11
 
-    :cond_32
-    :goto_13
+    :cond_30
+    :goto_14
     const/4 v11, 0x0
 
     .line 63
-    :goto_14
+    :goto_15
     iget v15, v9, Lio/sentry/vendor/gson/stream/a;->d:I
 
     add-int/2addr v15, v11
 
-    iget v14, v9, Lio/sentry/vendor/gson/stream/a;->e:I
+    iget v4, v9, Lio/sentry/vendor/gson/stream/a;->e:I
 
-    if-ge v15, v14, :cond_35
+    if-ge v15, v4, :cond_33
 
     .line 64
-    iget-object v14, v9, Lio/sentry/vendor/gson/stream/a;->c:[C
+    iget-object v4, v9, Lio/sentry/vendor/gson/stream/a;->c:[C
 
-    aget-char v14, v14, v15
+    aget-char v4, v4, v15
 
     const/16 v15, 0x9
 
-    if-eq v14, v15, :cond_34
+    if-eq v4, v15, :cond_32
 
-    if-eq v14, v3, :cond_34
+    if-eq v4, v3, :cond_32
 
-    if-eq v14, v13, :cond_34
+    if-eq v4, v13, :cond_32
 
     const/16 v13, 0xd
 
-    if-eq v14, v13, :cond_34
+    if-eq v4, v13, :cond_32
 
     const/16 v13, 0x20
 
-    if-eq v14, v13, :cond_34
+    if-eq v4, v13, :cond_32
 
     const/16 v13, 0x23
 
-    if-eq v14, v13, :cond_33
+    if-eq v4, v13, :cond_31
 
     const/16 v13, 0x2c
 
-    if-eq v14, v13, :cond_34
+    if-eq v4, v13, :cond_32
 
     const/16 v13, 0x2f
 
-    if-eq v14, v13, :cond_33
+    if-eq v4, v13, :cond_31
 
     const/16 v13, 0x3d
 
-    if-eq v14, v13, :cond_33
+    if-eq v4, v13, :cond_31
 
     const/16 v13, 0x7b
 
-    if-eq v14, v13, :cond_34
+    if-eq v4, v13, :cond_32
 
     const/16 v13, 0x7d
 
-    if-eq v14, v13, :cond_34
+    if-eq v4, v13, :cond_32
 
     const/16 v13, 0x3a
 
-    if-eq v14, v13, :cond_34
+    if-eq v4, v13, :cond_32
 
     const/16 v13, 0x3b
 
-    if-eq v14, v13, :cond_33
+    if-eq v4, v13, :cond_31
 
-    packed-switch v14, :pswitch_data_6
+    packed-switch v4, :pswitch_data_6
 
     add-int/lit8 v11, v11, 0x1
 
+    const/4 v4, 0x3
+
     const/16 v13, 0xc
 
-    const/4 v14, 0x2
-
-    goto :goto_14
+    goto :goto_15
 
     .line 65
-    :cond_33
+    :cond_31
     :pswitch_16
     invoke-virtual {v9}, Lio/sentry/vendor/gson/stream/a;->g()V
 
     .line 66
-    :cond_34
+    :cond_32
     :pswitch_17
-    iget v13, v9, Lio/sentry/vendor/gson/stream/a;->d:I
+    iget v4, v9, Lio/sentry/vendor/gson/stream/a;->d:I
 
-    add-int/2addr v13, v11
+    add-int/2addr v4, v11
 
-    iput v13, v9, Lio/sentry/vendor/gson/stream/a;->d:I
+    iput v4, v9, Lio/sentry/vendor/gson/stream/a;->d:I
 
     move/from16 v22, v15
 
     const/4 v13, 0x1
 
-    goto :goto_15
+    goto :goto_16
 
-    :cond_35
+    :cond_33
     const/16 v22, 0x9
 
     .line 67
@@ -2702,132 +2707,154 @@
     const/4 v13, 0x1
 
     .line 68
-    invoke-virtual {v9, v13}, Lio/sentry/vendor/gson/stream/a;->w(I)Z
+    invoke-virtual {v9, v13}, Lio/sentry/vendor/gson/stream/a;->D(I)Z
 
-    move-result v11
+    move-result v4
 
-    if-nez v11, :cond_36
+    if-nez v4, :cond_35
 
-    :goto_15
-    const/4 v11, 0x0
+    :goto_16
+    const/4 v4, 0x0
 
     .line 69
-    :goto_16
-    iput v11, v9, Lio/sentry/vendor/gson/stream/a;->h:I
+    :goto_17
+    iput v4, v9, Lio/sentry/vendor/gson/stream/a;->h:I
 
-    if-nez v10, :cond_26
+    if-nez v10, :cond_34
 
     .line 70
     iget-object v10, v9, Lio/sentry/vendor/gson/stream/a;->o:[I
 
-    iget v14, v9, Lio/sentry/vendor/gson/stream/a;->m:I
+    iget v11, v9, Lio/sentry/vendor/gson/stream/a;->m:I
 
-    sub-int/2addr v14, v13
+    sub-int/2addr v11, v13
 
-    aget v15, v10, v14
+    aget v15, v10, v11
 
     add-int/2addr v15, v13
 
-    aput v15, v10, v14
+    aput v15, v10, v11
 
     .line 71
     iget-object v9, v9, Lio/sentry/vendor/gson/stream/a;->n:[Ljava/lang/String;
 
     const-string v10, "null"
 
-    aput-object v10, v9, v14
+    aput-object v10, v9, v11
 
-    goto/16 :goto_a
+    goto :goto_18
 
-    :cond_36
+    :cond_34
+    const/4 v4, 0x3
+
+    goto/16 :goto_d
+
+    :cond_35
+    const/4 v4, 0x3
+
     const/16 v13, 0xc
 
-    const/4 v14, 0x2
-
-    goto :goto_13
+    goto :goto_14
 
     :pswitch_18
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
     .line 72
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v9
 
     move-object/from16 v37, v9
 
-    goto/16 :goto_a
+    goto :goto_18
 
     :pswitch_19
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
     .line 73
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v9
 
     move-object/from16 v36, v9
 
-    goto/16 :goto_a
+    goto :goto_18
 
     :pswitch_1a
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
     .line 74
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v9
 
     move-object/from16 v39, v9
 
-    goto/16 :goto_a
+    goto :goto_18
 
     :pswitch_1b
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
     .line 75
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v9
 
     move-object/from16 v38, v9
 
+    :goto_18
+    const/4 v4, 0x3
+
     goto/16 :goto_a
 
-    :cond_37
-    const/4 v11, 0x0
+    :cond_36
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
     .line 76
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
 
-    goto/16 :goto_6
+    goto/16 :goto_19
 
     :pswitch_1c
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
     .line 77
-    invoke-virtual/range {p1 .. p2}, Lio/sentry/z0;->k(Lio/sentry/S;)Ljava/util/Date;
+    invoke-virtual/range {p1 .. p2}, Lio/sentry/z0;->x(Lio/sentry/S;)Ljava/util/Date;
 
     move-result-object v9
 
     move-object/from16 v29, v9
 
-    goto/16 :goto_6
+    goto/16 :goto_19
 
     :pswitch_1d
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
@@ -2838,91 +2865,99 @@
 
     move-object/from16 v33, v9
 
-    goto/16 :goto_6
+    goto/16 :goto_19
 
     :pswitch_1e
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
     .line 79
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v9
 
-    if-eqz v9, :cond_39
+    if-eqz v9, :cond_38
 
     .line 80
     invoke-virtual {v9}, Ljava/lang/String;->length()I
 
     move-result v10
 
-    const/16 v13, 0x24
+    const/16 v11, 0x24
 
-    if-eq v10, v13, :cond_38
+    if-eq v10, v11, :cond_37
 
     invoke-virtual {v9}, Ljava/lang/String;->length()I
 
     move-result v10
 
-    const/16 v13, 0x20
+    const/16 v11, 0x20
 
-    if-ne v10, v13, :cond_39
+    if-ne v10, v11, :cond_38
 
-    :cond_38
+    :cond_37
     move-object/from16 v32, v9
 
-    goto/16 :goto_6
+    goto :goto_19
 
     .line 81
-    :cond_39
+    :cond_38
     sget-object v10, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
 
-    const-string v13, "%s sid is not valid."
+    const-string v11, "%s sid is not valid."
 
     filled-new-array {v9}, [Ljava/lang/Object;
 
     move-result-object v9
 
-    invoke-interface {v2, v10, v13, v9}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v2, v10, v11, v9}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_6
+    goto :goto_19
 
     :pswitch_1f
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
     .line 82
-    invoke-virtual {v0}, Lio/sentry/z0;->O()Ljava/lang/Long;
+    invoke-virtual {v0}, Lio/sentry/z0;->a0()Ljava/lang/Long;
 
     move-result-object v9
 
     move-object/from16 v34, v9
 
-    goto/16 :goto_6
+    goto :goto_19
 
     :pswitch_20
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
     .line 83
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v9
 
     move-object/from16 v31, v9
 
-    goto/16 :goto_6
+    goto :goto_19
 
     :pswitch_21
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
     .line 84
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v9
 
@@ -2930,7 +2965,7 @@
 
     move-result-object v9
 
-    if-eqz v9, :cond_15
+    if-eqz v9, :cond_39
 
     .line 85
     invoke-static {v9}, Lio/sentry/x2;->valueOf(Ljava/lang/String;)Lio/sentry/x2;
@@ -2939,45 +2974,55 @@
 
     move-object/from16 v27, v9
 
-    goto/16 :goto_6
+    goto :goto_19
 
     :pswitch_22
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
     .line 86
-    invoke-virtual {v0}, Lio/sentry/z0;->D()Ljava/lang/Integer;
+    invoke-virtual {v0}, Lio/sentry/z0;->P()Ljava/lang/Integer;
 
-    move-result-object v6
+    move-result-object v5
 
-    goto/16 :goto_6
+    goto :goto_19
 
     :pswitch_23
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
     .line 87
-    invoke-virtual/range {p1 .. p2}, Lio/sentry/z0;->k(Lio/sentry/S;)Ljava/util/Date;
+    invoke-virtual/range {p1 .. p2}, Lio/sentry/z0;->x(Lio/sentry/S;)Ljava/util/Date;
 
     move-result-object v9
 
     move-object/from16 v28, v9
 
-    goto/16 :goto_6
+    goto :goto_19
 
     :pswitch_24
-    const/4 v11, 0x0
+    const/4 v4, 0x0
+
+    const/4 v14, 0x2
 
     const/16 v22, 0x9
 
     .line 88
-    invoke-virtual {v0}, Lio/sentry/z0;->w()Ljava/lang/Double;
+    invoke-virtual {v0}, Lio/sentry/z0;->D()Ljava/lang/Double;
 
     move-result-object v9
 
     move-object/from16 v35, v9
+
+    :cond_39
+    :goto_19
+    const/4 v4, 0x3
 
     goto/16 :goto_6
 
@@ -2986,7 +3031,7 @@
 
     if-eqz v28, :cond_3d
 
-    if-eqz v6, :cond_3c
+    if-eqz v5, :cond_3c
 
     if-eqz v39, :cond_3b
 
@@ -2994,7 +3039,7 @@
     new-instance v26, Lio/sentry/y2;
 
     .line 90
-    invoke-virtual {v6}, Ljava/lang/Integer;->intValue()I
+    invoke-virtual {v5}, Ljava/lang/Integer;->intValue()I
 
     move-result v30
 
@@ -3003,7 +3048,7 @@
     move-object/from16 v1, v26
 
     .line 91
-    iput-object v5, v1, Lio/sentry/y2;->p:Ljava/util/concurrent/ConcurrentHashMap;
+    iput-object v6, v1, Lio/sentry/y2;->p:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 92
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
@@ -3050,7 +3095,7 @@
 
     .line 97
     :pswitch_25
-    invoke-virtual {v0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     move-result-object v0
 
@@ -3067,9 +3112,9 @@
     return-object v0
 
     :pswitch_26
-    move v4, v6
+    move v14, v13
 
-    move v11, v15
+    move v4, v15
 
     .line 98
     new-instance v1, Lio/sentry/q2;
@@ -3091,26 +3136,26 @@
 
     const/4 v10, 0x0
 
-    const/4 v13, 0x0
+    const/4 v11, 0x0
 
-    const/4 v14, 0x0
+    const/4 v13, 0x0
 
     const/4 v15, 0x0
 
     const/16 v21, 0x0
 
     .line 100
-    :goto_17
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    :goto_1a
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
-    move-result-object v4
+    move-result-object v14
 
-    sget-object v11, Lio/sentry/vendor/gson/stream/b;->NAME:Lio/sentry/vendor/gson/stream/b;
+    sget-object v4, Lio/sentry/vendor/gson/stream/b;->NAME:Lio/sentry/vendor/gson/stream/b;
 
-    if-ne v4, v11, :cond_4a
+    if-ne v14, v4, :cond_4a
 
     .line 101
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v4
 
@@ -3119,162 +3164,162 @@
 
     invoke-virtual {v4}, Ljava/lang/String;->hashCode()I
 
-    move-result v11
+    move-result v14
 
-    sparse-switch v11, :sswitch_data_4
+    sparse-switch v14, :sswitch_data_4
 
-    :goto_18
-    move/from16 v11, v19
+    :goto_1b
+    move/from16 v14, v20
 
-    goto/16 :goto_19
+    goto/16 :goto_1c
 
     :sswitch_1d
-    const-string v11, "segment_id"
+    const-string v14, "segment_id"
 
-    invoke-virtual {v4, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v14}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v11
+    move-result v14
 
-    if-nez v11, :cond_3f
+    if-nez v14, :cond_3f
 
-    goto :goto_18
+    goto :goto_1b
 
     :cond_3f
-    const/16 v11, 0x8
+    const/16 v14, 0x8
 
-    goto/16 :goto_19
+    goto/16 :goto_1c
 
     :sswitch_1e
-    const-string v11, "replay_type"
+    const-string v14, "replay_type"
 
-    invoke-virtual {v4, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v14}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v11
+    move-result v14
 
-    if-nez v11, :cond_40
+    if-nez v14, :cond_40
 
-    goto :goto_18
+    goto :goto_1b
 
     :cond_40
-    const/4 v11, 0x7
+    const/4 v14, 0x7
 
-    goto :goto_19
+    goto :goto_1c
 
     :sswitch_1f
-    const-string v11, "trace_ids"
+    const-string v14, "trace_ids"
 
-    invoke-virtual {v4, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v14}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v11
+    move-result v14
 
-    if-nez v11, :cond_41
+    if-nez v14, :cond_41
 
-    goto :goto_18
+    goto :goto_1b
 
     :cond_41
-    move/from16 v11, v16
+    move/from16 v14, v16
 
-    goto :goto_19
+    goto :goto_1c
 
     :sswitch_20
-    const-string v11, "error_ids"
+    const-string v14, "error_ids"
 
-    invoke-virtual {v4, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v14}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v11
+    move-result v14
 
-    if-nez v11, :cond_42
+    if-nez v14, :cond_42
 
-    goto :goto_18
+    goto :goto_1b
 
     :cond_42
-    move/from16 v11, v17
+    move/from16 v14, v17
 
-    goto :goto_19
+    goto :goto_1c
 
     :sswitch_21
     invoke-virtual {v4, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v11
+    move-result v14
 
-    if-nez v11, :cond_43
+    if-nez v14, :cond_43
 
-    goto :goto_18
+    goto :goto_1b
 
     :cond_43
-    const/4 v11, 0x4
+    const/4 v14, 0x4
 
-    goto :goto_19
+    goto :goto_1c
 
     :sswitch_22
-    const-string v11, "urls"
+    const-string v14, "urls"
 
-    invoke-virtual {v4, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v14}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v11
+    move-result v14
 
-    if-nez v11, :cond_44
+    if-nez v14, :cond_44
 
-    goto :goto_18
+    goto :goto_1b
 
     :cond_44
-    const/4 v11, 0x3
+    const/4 v14, 0x3
 
-    goto :goto_19
+    goto :goto_1c
 
     :sswitch_23
     invoke-virtual {v4, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v11
+    move-result v14
 
-    if-nez v11, :cond_45
+    if-nez v14, :cond_45
 
-    goto :goto_18
+    goto :goto_1b
 
     :cond_45
-    const/4 v11, 0x2
+    const/4 v14, 0x2
 
-    goto :goto_19
+    goto :goto_1c
 
     :sswitch_24
-    const-string v11, "replay_start_timestamp"
+    const-string v14, "replay_start_timestamp"
 
-    invoke-virtual {v4, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v14}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v11
+    move-result v14
 
-    if-nez v11, :cond_46
+    if-nez v14, :cond_46
 
-    goto :goto_18
+    goto :goto_1b
 
     :cond_46
-    const/4 v11, 0x1
+    const/4 v14, 0x1
 
-    goto :goto_19
+    goto :goto_1c
 
     :sswitch_25
-    const-string v11, "replay_id"
+    const-string v14, "replay_id"
 
-    invoke-virtual {v4, v11}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v14}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v11
+    move-result v14
 
-    if-nez v11, :cond_47
+    if-nez v14, :cond_47
 
-    goto :goto_18
+    goto :goto_1b
 
     :cond_47
-    const/4 v11, 0x0
+    const/4 v14, 0x0
 
-    :goto_19
-    packed-switch v11, :pswitch_data_7
+    :goto_1c
+    packed-switch v14, :pswitch_data_7
 
     .line 103
-    invoke-static {v1, v4, v0, v2}, Lm5/e;->A(Lio/sentry/D1;Ljava/lang/String;Lio/sentry/z0;Lio/sentry/S;)Z
+    invoke-static {v1, v4, v0, v2}, LD5/a;->y(Lio/sentry/D1;Ljava/lang/String;Lio/sentry/z0;Lio/sentry/S;)Z
 
-    move-result v11
+    move-result v14
 
-    if-nez v11, :cond_49
+    if-nez v14, :cond_49
 
     if-nez v7, :cond_48
 
@@ -3285,19 +3330,19 @@
 
     .line 105
     :cond_48
-    invoke-virtual {v0, v2, v7, v4}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v7, v4}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
-    goto :goto_1a
+    goto :goto_1d
 
     .line 106
     :pswitch_27
-    invoke-virtual {v0}, Lio/sentry/z0;->D()Ljava/lang/Integer;
+    invoke-virtual {v0}, Lio/sentry/z0;->P()Ljava/lang/Integer;
 
     move-result-object v4
 
     move-object/from16 v21, v4
 
-    goto :goto_1a
+    goto :goto_1d
 
     .line 107
     :pswitch_28
@@ -3309,17 +3354,17 @@
     invoke-direct {v3, v4}, Lio/sentry/d;-><init>(I)V
 
     .line 109
-    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     move-result-object v3
 
     check-cast v3, Lio/sentry/p2;
 
-    goto :goto_1a
+    goto :goto_1d
 
     .line 110
     :pswitch_29
-    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/Object;
+    invoke-virtual {v0}, Lio/sentry/z0;->i0()Ljava/lang/Object;
 
     move-result-object v4
 
@@ -3327,33 +3372,11 @@
 
     move-object v15, v4
 
-    goto :goto_1a
+    goto :goto_1d
 
     .line 111
     :pswitch_2a
-    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/Object;
-
-    move-result-object v4
-
-    check-cast v4, Ljava/util/List;
-
-    move-object v14, v4
-
-    goto :goto_1a
-
-    .line 112
-    :pswitch_2b
-    invoke-virtual/range {p1 .. p2}, Lio/sentry/z0;->k(Lio/sentry/S;)Ljava/util/Date;
-
-    move-result-object v4
-
-    move-object v5, v4
-
-    goto :goto_1a
-
-    .line 113
-    :pswitch_2c
-    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/Object;
+    invoke-virtual {v0}, Lio/sentry/z0;->i0()Ljava/lang/Object;
 
     move-result-object v4
 
@@ -3361,27 +3384,49 @@
 
     move-object v13, v4
 
-    goto :goto_1a
+    goto :goto_1d
 
-    .line 114
-    :pswitch_2d
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    .line 112
+    :pswitch_2b
+    invoke-virtual/range {p1 .. p2}, Lio/sentry/z0;->x(Lio/sentry/S;)Ljava/util/Date;
 
     move-result-object v4
 
     move-object v6, v4
 
-    goto :goto_1a
+    goto :goto_1d
+
+    .line 113
+    :pswitch_2c
+    invoke-virtual {v0}, Lio/sentry/z0;->i0()Ljava/lang/Object;
+
+    move-result-object v4
+
+    check-cast v4, Ljava/util/List;
+
+    move-object v11, v4
+
+    goto :goto_1d
+
+    .line 114
+    :pswitch_2d
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
+
+    move-result-object v4
+
+    move-object v5, v4
+
+    goto :goto_1d
 
     .line 115
     :pswitch_2e
-    invoke-virtual/range {p1 .. p2}, Lio/sentry/z0;->k(Lio/sentry/S;)Ljava/util/Date;
+    invoke-virtual/range {p1 .. p2}, Lio/sentry/z0;->x(Lio/sentry/S;)Ljava/util/Date;
 
     move-result-object v4
 
     move-object v10, v4
 
-    goto :goto_1a
+    goto :goto_1d
 
     .line 116
     :pswitch_2f
@@ -3393,7 +3438,7 @@
     invoke-direct {v4, v8}, Lio/sentry/clientreport/a;-><init>(I)V
 
     .line 118
-    invoke-virtual {v0, v2, v4}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v4}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     move-result-object v4
 
@@ -3402,19 +3447,19 @@
     move-object v8, v4
 
     :cond_49
-    :goto_1a
-    const/4 v11, 0x0
+    :goto_1d
+    const/4 v4, 0x0
 
-    goto/16 :goto_17
+    goto/16 :goto_1a
 
     .line 119
     :cond_4a
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
 
-    if-eqz v6, :cond_4b
+    if-eqz v5, :cond_4b
 
     .line 120
-    iput-object v6, v1, Lio/sentry/q2;->q:Ljava/lang/String;
+    iput-object v5, v1, Lio/sentry/q2;->q:Ljava/lang/String;
 
     :cond_4b
     if-eqz v3, :cond_4c
@@ -3434,10 +3479,10 @@
     iput v0, v1, Lio/sentry/q2;->t:I
 
     :cond_4d
-    if-eqz v5, :cond_4e
+    if-eqz v6, :cond_4e
 
     .line 124
-    iput-object v5, v1, Lio/sentry/q2;->u:Ljava/util/Date;
+    iput-object v6, v1, Lio/sentry/q2;->u:Ljava/util/Date;
 
     .line 125
     :cond_4e
@@ -3447,10 +3492,10 @@
     iput-object v10, v1, Lio/sentry/q2;->v:Ljava/util/Date;
 
     .line 127
-    iput-object v13, v1, Lio/sentry/q2;->w:Ljava/util/List;
+    iput-object v11, v1, Lio/sentry/q2;->w:Ljava/util/List;
 
     .line 128
-    iput-object v14, v1, Lio/sentry/q2;->x:Ljava/util/List;
+    iput-object v13, v1, Lio/sentry/q2;->x:Ljava/util/List;
 
     .line 129
     iput-object v15, v1, Lio/sentry/q2;->y:Ljava/util/List;
@@ -3462,7 +3507,7 @@
 
     .line 131
     :pswitch_30
-    invoke-virtual {v0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     move-result-object v0
 
@@ -3484,11 +3529,11 @@
 
     const/4 v1, 0x0
 
-    const/4 v6, 0x0
+    const/4 v5, 0x0
 
     .line 133
-    :goto_1b
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    :goto_1e
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v3
 
@@ -3497,7 +3542,7 @@
     if-ne v3, v4, :cond_51
 
     .line 134
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -3521,11 +3566,11 @@
 
     .line 137
     :cond_4f
-    invoke-virtual {v0, v2, v1, v3}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v1, v3}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
     const/16 v13, 0xd
 
-    goto :goto_1b
+    goto :goto_1e
 
     .line 138
     :cond_50
@@ -3537,26 +3582,26 @@
     invoke-direct {v3, v13}, Lio/sentry/d;-><init>(I)V
 
     .line 140
-    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->H(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/ArrayList;
+    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->Y(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/ArrayList;
 
     move-result-object v3
 
-    move-object v6, v3
+    move-object v5, v3
 
-    goto :goto_1b
+    goto :goto_1e
 
     .line 141
     :cond_51
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
 
-    if-eqz v6, :cond_52
+    if-eqz v5, :cond_52
 
     .line 142
     new-instance v0, Lio/sentry/X1;
 
-    const/4 v11, 0x0
+    const/4 v4, 0x0
 
-    invoke-direct {v0, v11, v6}, Lio/sentry/X1;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v4, v5}, Lio/sentry/X1;-><init>(ILjava/lang/Object;)V
 
     .line 143
     iput-object v1, v0, Lio/sentry/X1;->c:Ljava/util/AbstractMap;
@@ -3574,7 +3619,7 @@
     .line 145
     sget-object v3, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
 
-    invoke-interface {v2, v3, v1, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v2, v3, v1, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 146
     throw v0
@@ -3587,20 +3632,20 @@
 
     const/4 v3, 0x0
 
-    const/4 v6, 0x0
+    const/4 v5, 0x0
 
     .line 148
-    :goto_1c
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    :goto_1f
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v4
 
-    sget-object v5, Lio/sentry/vendor/gson/stream/b;->NAME:Lio/sentry/vendor/gson/stream/b;
+    sget-object v6, Lio/sentry/vendor/gson/stream/b;->NAME:Lio/sentry/vendor/gson/stream/b;
 
-    if-ne v4, v5, :cond_56
+    if-ne v4, v6, :cond_56
 
     .line 149
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v4
 
@@ -3609,17 +3654,17 @@
 
     invoke-virtual {v4, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_55
+    if-nez v6, :cond_55
 
-    const-string v5, "value"
+    const-string v6, "value"
 
-    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_54
+    if-nez v6, :cond_54
 
     if-nez v3, :cond_53
 
@@ -3630,33 +3675,33 @@
 
     .line 152
     :cond_53
-    invoke-virtual {v0, v2, v3, v4}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v3, v4}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
-    goto :goto_1c
+    goto :goto_1f
 
     .line 153
     :cond_54
-    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/Object;
+    invoke-virtual {v0}, Lio/sentry/z0;->i0()Ljava/lang/Object;
 
     move-result-object v1
 
-    goto :goto_1c
+    goto :goto_1f
 
     .line 154
     :cond_55
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v4
 
-    move-object v6, v4
+    move-object v5, v4
 
-    goto :goto_1c
+    goto :goto_1f
 
     .line 155
     :cond_56
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
 
-    if-eqz v6, :cond_58
+    if-eqz v5, :cond_58
 
     .line 156
     new-instance v0, Lio/sentry/protocol/j;
@@ -3665,14 +3710,14 @@
     invoke-direct {v0}, Lio/sentry/protocol/j;-><init>()V
 
     .line 158
-    iput-object v6, v0, Lio/sentry/protocol/j;->b:Ljava/lang/String;
+    iput-object v5, v0, Lio/sentry/protocol/j;->b:Ljava/lang/String;
 
     if-eqz v1, :cond_57
 
     .line 159
     const-string v2, "string"
 
-    invoke-virtual {v6, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v5, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v2
 
@@ -3685,14 +3730,14 @@
 
     iput-object v1, v0, Lio/sentry/protocol/j;->c:Ljava/lang/Object;
 
-    goto :goto_1d
+    goto :goto_20
 
     .line 161
     :cond_57
     iput-object v1, v0, Lio/sentry/protocol/j;->c:Ljava/lang/Object;
 
     .line 162
-    :goto_1d
+    :goto_20
     iput-object v3, v0, Lio/sentry/protocol/j;->d:Ljava/util/AbstractMap;
 
     return-object v0
@@ -3708,7 +3753,7 @@
     .line 164
     sget-object v3, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
 
-    invoke-interface {v2, v3, v1, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v2, v3, v1, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 165
     throw v0
@@ -3734,8 +3779,8 @@
     const/4 v9, 0x0
 
     .line 167
-    :goto_1e
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    :goto_21
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v11
 
@@ -3744,7 +3789,7 @@
     if-ne v11, v13, :cond_60
 
     .line 168
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v11
 
@@ -3757,10 +3802,10 @@
 
     sparse-switch v13, :sswitch_data_5
 
-    :goto_1f
-    move/from16 v13, v19
+    :goto_22
+    move/from16 v13, v20
 
-    goto :goto_20
+    goto :goto_23
 
     :sswitch_26
     invoke-virtual {v11, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -3769,12 +3814,12 @@
 
     if-nez v13, :cond_59
 
-    goto :goto_1f
+    goto :goto_22
 
     :cond_59
     move/from16 v13, v17
 
-    goto :goto_20
+    goto :goto_23
 
     :sswitch_27
     const-string v13, "attributes"
@@ -3785,12 +3830,12 @@
 
     if-nez v13, :cond_5a
 
-    goto :goto_1f
+    goto :goto_22
 
     :cond_5a
     const/4 v13, 0x4
 
-    goto :goto_20
+    goto :goto_23
 
     :sswitch_28
     const-string v13, "level"
@@ -3801,12 +3846,12 @@
 
     if-nez v13, :cond_5b
 
-    goto :goto_1f
+    goto :goto_22
 
     :cond_5b
     const/4 v13, 0x3
 
-    goto :goto_20
+    goto :goto_23
 
     :sswitch_29
     invoke-virtual {v11, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -3815,12 +3860,12 @@
 
     if-nez v13, :cond_5c
 
-    goto :goto_1f
+    goto :goto_22
 
     :cond_5c
     const/4 v13, 0x2
 
-    goto :goto_20
+    goto :goto_23
 
     :sswitch_2a
     const-string v13, "body"
@@ -3831,12 +3876,12 @@
 
     if-nez v13, :cond_5d
 
-    goto :goto_1f
+    goto :goto_22
 
     :cond_5d
     const/4 v13, 0x1
 
-    goto :goto_20
+    goto :goto_23
 
     :sswitch_2b
     const-string v13, "severity_number"
@@ -3847,44 +3892,44 @@
 
     if-nez v13, :cond_5e
 
-    goto :goto_1f
+    goto :goto_22
 
     :cond_5e
     const/4 v13, 0x0
 
-    :goto_20
+    :goto_23
     packed-switch v13, :pswitch_data_8
 
-    if-nez v5, :cond_5f
+    if-nez v6, :cond_5f
 
     .line 170
-    new-instance v5, Ljava/util/HashMap;
+    new-instance v6, Ljava/util/HashMap;
 
-    invoke-direct {v5}, Ljava/util/HashMap;-><init>()V
+    invoke-direct {v6}, Ljava/util/HashMap;-><init>()V
 
     .line 171
     :cond_5f
-    invoke-virtual {v0, v2, v5, v11}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v6, v11}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
-    goto :goto_1e
+    goto :goto_21
 
     .line 172
     :pswitch_34
-    new-instance v6, Lio/sentry/clientreport/a;
+    new-instance v5, Lio/sentry/clientreport/a;
 
     const/16 v11, 0x16
 
     .line 173
-    invoke-direct {v6, v11}, Lio/sentry/clientreport/a;-><init>(I)V
+    invoke-direct {v5, v11}, Lio/sentry/clientreport/a;-><init>(I)V
 
     .line 174
-    invoke-virtual {v0, v2, v6}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v5}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v5
 
-    check-cast v6, Lio/sentry/protocol/t;
+    check-cast v5, Lio/sentry/protocol/t;
 
-    goto :goto_1e
+    goto :goto_21
 
     .line 175
     :pswitch_35
@@ -3894,11 +3939,11 @@
     invoke-direct {v8, v1}, Lio/sentry/d;-><init>(I)V
 
     .line 177
-    invoke-virtual {v0, v2, v8}, Lio/sentry/z0;->a0(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/HashMap;
+    invoke-virtual {v0, v2, v8}, Lio/sentry/z0;->b0(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/HashMap;
 
     move-result-object v8
 
-    goto :goto_1e
+    goto :goto_21
 
     .line 178
     :pswitch_36
@@ -3910,43 +3955,43 @@
     invoke-direct {v7, v13}, Lio/sentry/d;-><init>(I)V
 
     .line 180
-    invoke-virtual {v0, v2, v7}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v7}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     move-result-object v7
 
     check-cast v7, Lio/sentry/Y1;
 
-    goto/16 :goto_1e
+    goto/16 :goto_21
 
     .line 181
     :pswitch_37
-    invoke-virtual {v0}, Lio/sentry/z0;->w()Ljava/lang/Double;
+    invoke-virtual {v0}, Lio/sentry/z0;->D()Ljava/lang/Double;
 
     move-result-object v3
 
-    goto/16 :goto_1e
+    goto/16 :goto_21
 
     .line 182
     :pswitch_38
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v4
 
-    goto/16 :goto_1e
+    goto/16 :goto_21
 
     .line 183
     :pswitch_39
-    invoke-virtual {v0}, Lio/sentry/z0;->D()Ljava/lang/Integer;
+    invoke-virtual {v0}, Lio/sentry/z0;->P()Ljava/lang/Integer;
 
     move-result-object v9
 
-    goto/16 :goto_1e
+    goto/16 :goto_21
 
     .line 184
     :cond_60
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
 
-    if-eqz v6, :cond_64
+    if-eqz v5, :cond_64
 
     if-eqz v3, :cond_63
 
@@ -3961,7 +4006,7 @@
     invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 187
-    iput-object v6, v0, Lio/sentry/W1;->a:Lio/sentry/protocol/t;
+    iput-object v5, v0, Lio/sentry/W1;->a:Lio/sentry/protocol/t;
 
     .line 188
     iput-object v3, v0, Lio/sentry/W1;->b:Ljava/lang/Double;
@@ -3979,7 +4024,7 @@
     iput-object v9, v0, Lio/sentry/W1;->e:Ljava/lang/Integer;
 
     .line 193
-    iput-object v5, v0, Lio/sentry/W1;->g:Ljava/util/HashMap;
+    iput-object v6, v0, Lio/sentry/W1;->g:Ljava/util/HashMap;
 
     return-object v0
 
@@ -3994,7 +4039,7 @@
     .line 195
     sget-object v3, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
 
-    invoke-interface {v2, v3, v1, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v2, v3, v1, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 196
     throw v0
@@ -4010,7 +4055,7 @@
     .line 198
     sget-object v3, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
 
-    invoke-interface {v2, v3, v1, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v2, v3, v1, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 199
     throw v0
@@ -4026,7 +4071,7 @@
     .line 201
     sget-object v3, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
 
-    invoke-interface {v2, v3, v1, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v2, v3, v1, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 202
     throw v0
@@ -4042,7 +4087,7 @@
     .line 204
     sget-object v3, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
 
-    invoke-interface {v2, v3, v1, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v2, v3, v1, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 205
     throw v0
@@ -4057,11 +4102,11 @@
     .line 208
     invoke-virtual {v0}, Lio/sentry/z0;->e()V
 
-    const/4 v6, 0x0
+    const/4 v5, 0x0
 
     .line 209
-    :goto_21
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    :goto_24
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v3
 
@@ -4070,7 +4115,7 @@
     if-ne v3, v4, :cond_6b
 
     .line 210
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -4083,10 +4128,10 @@
 
     sparse-switch v4, :sswitch_data_6
 
-    :goto_22
-    move/from16 v4, v19
+    :goto_25
+    move/from16 v4, v20
 
-    goto :goto_23
+    goto :goto_26
 
     :sswitch_2c
     invoke-virtual {v3, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -4095,12 +4140,12 @@
 
     if-nez v4, :cond_65
 
-    goto :goto_22
+    goto :goto_25
 
     :cond_65
     const/4 v4, 0x4
 
-    goto :goto_23
+    goto :goto_26
 
     :sswitch_2d
     const-string v4, "class_name"
@@ -4111,12 +4156,12 @@
 
     if-nez v4, :cond_66
 
-    goto :goto_22
+    goto :goto_25
 
     :cond_66
     const/4 v4, 0x3
 
-    goto :goto_23
+    goto :goto_26
 
     :sswitch_2e
     const-string v4, "address"
@@ -4127,12 +4172,12 @@
 
     if-nez v4, :cond_67
 
-    goto :goto_22
+    goto :goto_25
 
     :cond_67
     const/4 v4, 0x2
 
-    goto :goto_23
+    goto :goto_26
 
     :sswitch_2f
     const-string v4, "thread_id"
@@ -4143,12 +4188,12 @@
 
     if-nez v4, :cond_68
 
-    goto :goto_22
+    goto :goto_25
 
     :cond_68
     const/4 v4, 0x1
 
-    goto :goto_23
+    goto :goto_26
 
     :sswitch_30
     const-string v4, "package_name"
@@ -4159,85 +4204,85 @@
 
     if-nez v4, :cond_69
 
-    goto :goto_22
+    goto :goto_25
 
     :cond_69
     const/4 v4, 0x0
 
-    :goto_23
+    :goto_26
     packed-switch v4, :pswitch_data_9
 
-    if-nez v6, :cond_6a
+    if-nez v5, :cond_6a
 
     .line 212
-    new-instance v6, Ljava/util/concurrent/ConcurrentHashMap;
+    new-instance v5, Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-direct {v6}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+    invoke-direct {v5}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
 
     .line 213
     :cond_6a
-    invoke-virtual {v0, v2, v6, v3}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v5, v3}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
-    goto :goto_21
+    goto :goto_24
 
     .line 214
     :pswitch_3b
-    invoke-virtual {v0}, Lio/sentry/z0;->C()I
+    invoke-virtual {v0}, Lio/sentry/z0;->L()I
 
     move-result v3
 
     .line 215
     iput v3, v1, Lio/sentry/V1;->a:I
 
-    goto :goto_21
+    goto :goto_24
 
     .line 216
     :pswitch_3c
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
     .line 217
     iput-object v3, v1, Lio/sentry/V1;->d:Ljava/lang/String;
 
-    goto :goto_21
+    goto :goto_24
 
     .line 218
     :pswitch_3d
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
     .line 219
     iput-object v3, v1, Lio/sentry/V1;->b:Ljava/lang/String;
 
-    goto :goto_21
+    goto :goto_24
 
     .line 220
     :pswitch_3e
-    invoke-virtual {v0}, Lio/sentry/z0;->O()Ljava/lang/Long;
+    invoke-virtual {v0}, Lio/sentry/z0;->a0()Ljava/lang/Long;
 
     move-result-object v3
 
     .line 221
     iput-object v3, v1, Lio/sentry/V1;->e:Ljava/lang/Long;
 
-    goto :goto_21
+    goto :goto_24
 
     .line 222
     :pswitch_3f
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
     .line 223
     iput-object v3, v1, Lio/sentry/V1;->c:Ljava/lang/String;
 
-    goto :goto_21
+    goto :goto_24
 
     .line 224
     :cond_6b
-    iput-object v6, v1, Lio/sentry/V1;->f:Ljava/util/concurrent/ConcurrentHashMap;
+    iput-object v5, v1, Lio/sentry/V1;->f:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 225
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
@@ -4246,7 +4291,7 @@
 
     .line 226
     :pswitch_40
-    invoke-virtual {v0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     move-result-object v0
 
@@ -4264,7 +4309,7 @@
 
     .line 227
     :pswitch_41
-    invoke-virtual {v0}, Lio/sentry/z0;->k0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
 
     move-result-object v0
 
@@ -4289,12 +4334,12 @@
 
     invoke-direct {v1}, Lio/sentry/O1;-><init>()V
 
-    const/4 v6, 0x0
+    const/4 v5, 0x0
 
     .line 230
     :cond_6c
-    :goto_24
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    :goto_27
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v3
 
@@ -4303,7 +4348,7 @@
     if-ne v3, v4, :cond_78
 
     .line 231
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -4316,10 +4361,10 @@
 
     sparse-switch v4, :sswitch_data_7
 
-    :goto_25
-    move/from16 v4, v19
+    :goto_28
+    move/from16 v4, v20
 
-    goto/16 :goto_26
+    goto/16 :goto_29
 
     :sswitch_31
     const-string v4, "transaction"
@@ -4330,12 +4375,12 @@
 
     if-nez v4, :cond_6d
 
-    goto :goto_25
+    goto :goto_28
 
     :cond_6d
     const/16 v4, 0x8
 
-    goto/16 :goto_26
+    goto/16 :goto_29
 
     :sswitch_32
     const-string v4, "exception"
@@ -4346,12 +4391,12 @@
 
     if-nez v4, :cond_6e
 
-    goto :goto_25
+    goto :goto_28
 
     :cond_6e
     const/4 v4, 0x7
 
-    goto :goto_26
+    goto :goto_29
 
     :sswitch_33
     const-string v4, "modules"
@@ -4362,12 +4407,12 @@
 
     if-nez v4, :cond_6f
 
-    goto :goto_25
+    goto :goto_28
 
     :cond_6f
     move/from16 v4, v16
 
-    goto :goto_26
+    goto :goto_29
 
     :sswitch_34
     const-string v4, "message"
@@ -4378,12 +4423,12 @@
 
     if-nez v4, :cond_70
 
-    goto :goto_25
+    goto :goto_28
 
     :cond_70
     move/from16 v4, v17
 
-    goto :goto_26
+    goto :goto_29
 
     :sswitch_35
     const-string v4, "level"
@@ -4394,12 +4439,12 @@
 
     if-nez v4, :cond_71
 
-    goto :goto_25
+    goto :goto_28
 
     :cond_71
     const/4 v4, 0x4
 
-    goto :goto_26
+    goto :goto_29
 
     :sswitch_36
     invoke-virtual {v3, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -4408,12 +4453,12 @@
 
     if-nez v4, :cond_72
 
-    goto :goto_25
+    goto :goto_28
 
     :cond_72
     const/4 v4, 0x3
 
-    goto :goto_26
+    goto :goto_29
 
     :sswitch_37
     const-string v4, "logger"
@@ -4424,12 +4469,12 @@
 
     if-nez v4, :cond_73
 
-    goto :goto_25
+    goto :goto_28
 
     :cond_73
     const/4 v4, 0x2
 
-    goto :goto_26
+    goto :goto_29
 
     :sswitch_38
     const-string v4, "threads"
@@ -4440,12 +4485,12 @@
 
     if-nez v4, :cond_74
 
-    goto :goto_25
+    goto :goto_28
 
     :cond_74
     const/4 v4, 0x1
 
-    goto :goto_26
+    goto :goto_29
 
     :sswitch_39
     const-string v4, "fingerprint"
@@ -4456,100 +4501,98 @@
 
     if-nez v4, :cond_75
 
-    goto :goto_25
+    goto :goto_28
 
     :cond_75
     const/4 v4, 0x0
 
-    :goto_26
+    :goto_29
     packed-switch v4, :pswitch_data_a
 
     .line 233
-    invoke-static {v1, v3, v0, v2}, Lm5/e;->A(Lio/sentry/D1;Ljava/lang/String;Lio/sentry/z0;Lio/sentry/S;)Z
+    invoke-static {v1, v3, v0, v2}, LD5/a;->y(Lio/sentry/D1;Ljava/lang/String;Lio/sentry/z0;Lio/sentry/S;)Z
 
     move-result v4
 
     if-nez v4, :cond_77
 
-    if-nez v6, :cond_76
+    if-nez v5, :cond_76
 
     .line 234
-    new-instance v6, Ljava/util/concurrent/ConcurrentHashMap;
+    new-instance v5, Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-direct {v6}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+    invoke-direct {v5}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
 
     .line 235
     :cond_76
-    invoke-virtual {v0, v2, v6, v3}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v5, v3}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
     :cond_77
-    :goto_27
+    :goto_2a
     const/16 v4, 0x10
 
-    goto/16 :goto_24
+    goto/16 :goto_27
 
     .line 236
     :pswitch_43
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
     .line 237
     iput-object v3, v1, Lio/sentry/O1;->v:Ljava/lang/String;
 
-    goto :goto_27
+    goto :goto_2a
 
     .line 238
     :pswitch_44
     invoke-virtual {v0}, Lio/sentry/z0;->e()V
 
     .line 239
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     .line 240
-    new-instance v3, LD/l0;
+    new-instance v3, LL7/f;
 
     new-instance v4, Lio/sentry/clientreport/a;
 
-    const/16 v5, 0x15
+    const/16 v6, 0x15
 
     .line 241
-    invoke-direct {v4, v5}, Lio/sentry/clientreport/a;-><init>(I)V
+    invoke-direct {v4, v6}, Lio/sentry/clientreport/a;-><init>(I)V
 
     .line 242
-    invoke-virtual {v0, v2, v4}, Lio/sentry/z0;->H(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/ArrayList;
+    invoke-virtual {v0, v2, v4}, Lio/sentry/z0;->Y(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/ArrayList;
 
     move-result-object v4
 
-    const/4 v5, 0x3
-
-    invoke-direct {v3, v5, v4}, LD/l0;-><init>(ILjava/util/List;)V
+    invoke-direct {v3, v4}, LL7/f;-><init>(Ljava/util/List;)V
 
     .line 243
-    iput-object v3, v1, Lio/sentry/O1;->t:LD/l0;
+    iput-object v3, v1, Lio/sentry/O1;->t:LL7/f;
 
     .line 244
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
 
-    goto :goto_27
+    goto :goto_2a
 
     .line 245
     :pswitch_45
-    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/Object;
+    invoke-virtual {v0}, Lio/sentry/z0;->i0()Ljava/lang/Object;
 
     move-result-object v3
 
     check-cast v3, Ljava/util/Map;
 
     .line 246
-    invoke-static {v3}, LOf/l;->U(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
+    invoke-static {v3}, La/a;->G(Ljava/util/Map;)Ljava/util/concurrent/ConcurrentHashMap;
 
     move-result-object v3
 
     .line 247
     iput-object v3, v1, Lio/sentry/O1;->y:Ljava/util/AbstractMap;
 
-    goto :goto_27
+    goto :goto_2a
 
     .line 248
     :pswitch_46
@@ -4561,7 +4604,7 @@
     invoke-direct {v3, v4}, Lio/sentry/clientreport/a;-><init>(I)V
 
     .line 250
-    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -4570,7 +4613,7 @@
     .line 251
     iput-object v3, v1, Lio/sentry/O1;->q:Lio/sentry/protocol/l;
 
-    goto/16 :goto_24
+    goto/16 :goto_27
 
     :pswitch_47
     const/16 v4, 0x10
@@ -4578,13 +4621,13 @@
     .line 252
     new-instance v3, Lio/sentry/d;
 
-    const/16 v5, 0xb
+    const/16 v6, 0xb
 
     .line 253
-    invoke-direct {v3, v5}, Lio/sentry/d;-><init>(I)V
+    invoke-direct {v3, v6}, Lio/sentry/d;-><init>(I)V
 
     .line 254
-    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -4593,13 +4636,13 @@
     .line 255
     iput-object v3, v1, Lio/sentry/O1;->u:Lio/sentry/U1;
 
-    goto/16 :goto_24
+    goto/16 :goto_27
 
     :pswitch_48
     const/16 v4, 0x10
 
     .line 256
-    invoke-virtual/range {p1 .. p2}, Lio/sentry/z0;->k(Lio/sentry/S;)Ljava/util/Date;
+    invoke-virtual/range {p1 .. p2}, Lio/sentry/z0;->x(Lio/sentry/S;)Ljava/util/Date;
 
     move-result-object v3
 
@@ -4608,20 +4651,20 @@
     .line 257
     iput-object v3, v1, Lio/sentry/O1;->p:Ljava/util/Date;
 
-    goto/16 :goto_24
+    goto/16 :goto_27
 
     :pswitch_49
     const/16 v4, 0x10
 
     .line 258
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
     .line 259
     iput-object v3, v1, Lio/sentry/O1;->r:Ljava/lang/String;
 
-    goto/16 :goto_24
+    goto/16 :goto_27
 
     :pswitch_4a
     const/16 v4, 0x10
@@ -4630,40 +4673,38 @@
     invoke-virtual {v0}, Lio/sentry/z0;->e()V
 
     .line 261
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     .line 262
-    new-instance v3, LD/l0;
+    new-instance v3, LL7/f;
 
-    new-instance v5, Lio/sentry/clientreport/a;
+    new-instance v6, Lio/sentry/clientreport/a;
 
     const/16 v7, 0x1c
 
     .line 263
-    invoke-direct {v5, v7}, Lio/sentry/clientreport/a;-><init>(I)V
+    invoke-direct {v6, v7}, Lio/sentry/clientreport/a;-><init>(I)V
 
     .line 264
-    invoke-virtual {v0, v2, v5}, Lio/sentry/z0;->H(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/ArrayList;
+    invoke-virtual {v0, v2, v6}, Lio/sentry/z0;->Y(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/ArrayList;
 
-    move-result-object v5
+    move-result-object v6
 
-    const/4 v7, 0x3
-
-    invoke-direct {v3, v7, v5}, LD/l0;-><init>(ILjava/util/List;)V
+    invoke-direct {v3, v6}, LL7/f;-><init>(Ljava/util/List;)V
 
     .line 265
-    iput-object v3, v1, Lio/sentry/O1;->s:LD/l0;
+    iput-object v3, v1, Lio/sentry/O1;->s:LL7/f;
 
     .line 266
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
 
-    goto/16 :goto_24
+    goto/16 :goto_27
 
     :pswitch_4b
     const/16 v4, 0x10
 
     .line 267
-    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/Object;
+    invoke-virtual {v0}, Lio/sentry/z0;->i0()Ljava/lang/Object;
 
     move-result-object v3
 
@@ -4674,11 +4715,11 @@
     .line 268
     iput-object v3, v1, Lio/sentry/O1;->w:Ljava/util/List;
 
-    goto/16 :goto_24
+    goto/16 :goto_27
 
     .line 269
     :cond_78
-    iput-object v6, v1, Lio/sentry/O1;->x:Ljava/util/concurrent/ConcurrentHashMap;
+    iput-object v5, v1, Lio/sentry/O1;->x:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 270
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
@@ -4691,7 +4732,7 @@
     .line 271
     invoke-virtual {v0}, Lio/sentry/z0;->e()V
 
-    const/4 v6, 0x0
+    const/4 v5, 0x0
 
     const/16 v28, 0x0
 
@@ -4708,8 +4749,8 @@
     const/16 v34, 0x0
 
     .line 272
-    :goto_28
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    :goto_2b
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v1
 
@@ -4718,7 +4759,7 @@
     if-ne v1, v4, :cond_81
 
     .line 273
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v1
 
@@ -4731,10 +4772,10 @@
 
     sparse-switch v4, :sswitch_data_8
 
-    :goto_29
-    move/from16 v4, v19
+    :goto_2c
+    move/from16 v4, v20
 
-    goto :goto_2a
+    goto :goto_2d
 
     :sswitch_3a
     const-string v4, "platform"
@@ -4745,12 +4786,12 @@
 
     if-nez v4, :cond_79
 
-    goto :goto_29
+    goto :goto_2c
 
     :cond_79
     move/from16 v4, v16
 
-    goto :goto_2a
+    goto :goto_2d
 
     :sswitch_3b
     const-string v4, "content_type"
@@ -4761,12 +4802,12 @@
 
     if-nez v4, :cond_7a
 
-    goto :goto_29
+    goto :goto_2c
 
     :cond_7a
     move/from16 v4, v17
 
-    goto :goto_2a
+    goto :goto_2d
 
     :sswitch_3c
     invoke-virtual {v1, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -4775,12 +4816,12 @@
 
     if-nez v4, :cond_7b
 
-    goto :goto_29
+    goto :goto_2c
 
     :cond_7b
     const/4 v4, 0x4
 
-    goto :goto_2a
+    goto :goto_2d
 
     :sswitch_3d
     const-string v4, "attachment_type"
@@ -4791,12 +4832,12 @@
 
     if-nez v4, :cond_7c
 
-    goto :goto_29
+    goto :goto_2c
 
     :cond_7c
     const/4 v4, 0x3
 
-    goto :goto_2a
+    goto :goto_2d
 
     :sswitch_3e
     const-string v4, "filename"
@@ -4807,12 +4848,12 @@
 
     if-nez v4, :cond_7d
 
-    goto :goto_29
+    goto :goto_2c
 
     :cond_7d
     const/4 v4, 0x2
 
-    goto :goto_2a
+    goto :goto_2d
 
     :sswitch_3f
     const-string v4, "length"
@@ -4823,12 +4864,12 @@
 
     if-nez v4, :cond_7e
 
-    goto :goto_29
+    goto :goto_2c
 
     :cond_7e
     const/4 v4, 0x1
 
-    goto :goto_2a
+    goto :goto_2d
 
     :sswitch_40
     const-string v4, "item_count"
@@ -4839,46 +4880,46 @@
 
     if-nez v4, :cond_7f
 
-    goto :goto_29
+    goto :goto_2c
 
     :cond_7f
     const/4 v4, 0x0
 
-    :goto_2a
+    :goto_2d
     packed-switch v4, :pswitch_data_b
 
-    if-nez v6, :cond_80
+    if-nez v5, :cond_80
 
     .line 275
-    new-instance v6, Ljava/util/HashMap;
+    new-instance v5, Ljava/util/HashMap;
 
-    invoke-direct {v6}, Ljava/util/HashMap;-><init>()V
+    invoke-direct {v5}, Ljava/util/HashMap;-><init>()V
 
     .line 276
     :cond_80
-    invoke-virtual {v0, v2, v6, v1}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v5, v1}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
-    goto :goto_28
+    goto :goto_2b
 
     .line 277
     :pswitch_4d
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v1
 
     move-object/from16 v33, v1
 
-    goto :goto_28
+    goto :goto_2b
 
     .line 278
     :pswitch_4e
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v1
 
     move-object/from16 v30, v1
 
-    goto/16 :goto_28
+    goto/16 :goto_2b
 
     .line 279
     :pswitch_4f
@@ -4888,7 +4929,7 @@
     invoke-direct {v1, v3}, Lio/sentry/d;-><init>(I)V
 
     .line 281
-    invoke-virtual {v0, v2, v1}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v1}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -4896,47 +4937,47 @@
 
     move-object/from16 v28, v1
 
-    goto/16 :goto_28
+    goto/16 :goto_2b
 
     .line 282
     :pswitch_50
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v1
 
     move-object/from16 v32, v1
 
-    goto/16 :goto_28
+    goto/16 :goto_2b
 
     .line 283
     :pswitch_51
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v1
 
     move-object/from16 v31, v1
 
-    goto/16 :goto_28
+    goto/16 :goto_2b
 
     .line 284
     :pswitch_52
-    invoke-virtual {v0}, Lio/sentry/z0;->C()I
+    invoke-virtual {v0}, Lio/sentry/z0;->L()I
 
     move-result v1
 
     move/from16 v29, v1
 
-    goto/16 :goto_28
+    goto/16 :goto_2b
 
     .line 285
     :pswitch_53
-    invoke-virtual {v0}, Lio/sentry/z0;->D()Ljava/lang/Integer;
+    invoke-virtual {v0}, Lio/sentry/z0;->P()Ljava/lang/Integer;
 
     move-result-object v1
 
     move-object/from16 v34, v1
 
-    goto/16 :goto_28
+    goto/16 :goto_2b
 
     :cond_81
     if-eqz v28, :cond_82
@@ -4949,7 +4990,7 @@
     move-object/from16 v1, v27
 
     .line 287
-    iput-object v6, v1, Lio/sentry/N1;->i:Ljava/util/HashMap;
+    iput-object v5, v1, Lio/sentry/N1;->i:Ljava/util/HashMap;
 
     .line 288
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
@@ -4967,7 +5008,7 @@
     .line 290
     sget-object v3, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
 
-    invoke-interface {v2, v3, v1, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v2, v3, v1, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 291
     throw v0
@@ -4987,8 +5028,8 @@
     const/4 v6, 0x0
 
     .line 293
-    :goto_2b
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    :goto_2e
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v7
 
@@ -4997,7 +5038,7 @@
     if-ne v7, v8, :cond_88
 
     .line 294
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v7
 
@@ -5010,10 +5051,10 @@
 
     sparse-switch v8, :sswitch_data_9
 
-    :goto_2c
-    move/from16 v8, v19
+    :goto_2f
+    move/from16 v8, v20
 
-    goto :goto_2d
+    goto :goto_30
 
     :sswitch_41
     const-string v8, "sent_at"
@@ -5024,12 +5065,12 @@
 
     if-nez v8, :cond_83
 
-    goto :goto_2c
+    goto :goto_2f
 
     :cond_83
     const/4 v8, 0x3
 
-    goto :goto_2d
+    goto :goto_30
 
     :sswitch_42
     const-string v8, "event_id"
@@ -5040,12 +5081,12 @@
 
     if-nez v8, :cond_84
 
-    goto :goto_2c
+    goto :goto_2f
 
     :cond_84
     const/4 v8, 0x2
 
-    goto :goto_2d
+    goto :goto_30
 
     :sswitch_43
     const-string v8, "trace"
@@ -5056,12 +5097,12 @@
 
     if-nez v8, :cond_85
 
-    goto :goto_2c
+    goto :goto_2f
 
     :cond_85
     const/4 v8, 0x1
 
-    goto :goto_2d
+    goto :goto_30
 
     :sswitch_44
     const-string v8, "sdk"
@@ -5072,52 +5113,52 @@
 
     if-nez v8, :cond_86
 
-    goto :goto_2c
+    goto :goto_2f
 
     :cond_86
     const/4 v8, 0x0
 
-    :goto_2d
+    :goto_30
     packed-switch v8, :pswitch_data_c
 
-    if-nez v5, :cond_87
+    if-nez v6, :cond_87
 
     .line 296
-    new-instance v5, Ljava/util/HashMap;
+    new-instance v6, Ljava/util/HashMap;
 
-    invoke-direct {v5}, Ljava/util/HashMap;-><init>()V
+    invoke-direct {v6}, Ljava/util/HashMap;-><init>()V
 
     .line 297
     :cond_87
-    invoke-virtual {v0, v2, v5, v7}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v6, v7}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
-    goto :goto_2b
+    goto :goto_2e
 
     .line 298
     :pswitch_55
-    invoke-virtual/range {p1 .. p2}, Lio/sentry/z0;->k(Lio/sentry/S;)Ljava/util/Date;
+    invoke-virtual/range {p1 .. p2}, Lio/sentry/z0;->x(Lio/sentry/S;)Ljava/util/Date;
 
     move-result-object v4
 
-    goto :goto_2b
+    goto :goto_2e
 
     .line 299
     :pswitch_56
-    new-instance v6, Lio/sentry/clientreport/a;
+    new-instance v5, Lio/sentry/clientreport/a;
 
     const/16 v8, 0x16
 
     .line 300
-    invoke-direct {v6, v8}, Lio/sentry/clientreport/a;-><init>(I)V
+    invoke-direct {v5, v8}, Lio/sentry/clientreport/a;-><init>(I)V
 
     .line 301
-    invoke-virtual {v0, v2, v6}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v5}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
-    move-result-object v6
+    move-result-object v5
 
-    check-cast v6, Lio/sentry/protocol/t;
+    check-cast v5, Lio/sentry/protocol/t;
 
-    goto :goto_2b
+    goto :goto_2e
 
     .line 302
     :pswitch_57
@@ -5129,13 +5170,13 @@
     invoke-direct {v3, v7}, Lio/sentry/d;-><init>(I)V
 
     .line 304
-    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     move-result-object v3
 
     check-cast v3, Lio/sentry/H2;
 
-    goto :goto_2b
+    goto :goto_2e
 
     .line 305
     :pswitch_58
@@ -5147,25 +5188,25 @@
     invoke-direct {v1, v7}, Lio/sentry/clientreport/a;-><init>(I)V
 
     .line 307
-    invoke-virtual {v0, v2, v1}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v1}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     move-result-object v1
 
     check-cast v1, Lio/sentry/protocol/r;
 
-    goto/16 :goto_2b
+    goto/16 :goto_2e
 
     .line 308
     :cond_88
     new-instance v2, Lio/sentry/I1;
 
-    invoke-direct {v2, v6, v1, v3}, Lio/sentry/I1;-><init>(Lio/sentry/protocol/t;Lio/sentry/protocol/r;Lio/sentry/H2;)V
+    invoke-direct {v2, v5, v1, v3}, Lio/sentry/I1;-><init>(Lio/sentry/protocol/t;Lio/sentry/protocol/r;Lio/sentry/H2;)V
 
     .line 309
     iput-object v4, v2, Lio/sentry/I1;->d:Ljava/util/Date;
 
     .line 310
-    iput-object v5, v2, Lio/sentry/I1;->e:Ljava/util/HashMap;
+    iput-object v6, v2, Lio/sentry/I1;->e:Ljava/util/HashMap;
 
     .line 311
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
@@ -5186,41 +5227,41 @@
     .line 314
     invoke-direct {v1}, Ljava/lang/Object;-><init>()V
 
-    const/4 v11, 0x0
-
-    .line 315
-    iput-boolean v11, v1, Lio/sentry/B1;->c:Z
-
     const/4 v4, 0x0
 
+    .line 315
+    iput-boolean v4, v1, Lio/sentry/B1;->c:Z
+
+    const/4 v5, 0x0
+
     .line 316
-    iput-object v4, v1, Lio/sentry/B1;->d:Ljava/lang/Double;
+    iput-object v5, v1, Lio/sentry/B1;->d:Ljava/lang/Double;
 
     .line 317
-    iput-boolean v11, v1, Lio/sentry/B1;->a:Z
+    iput-boolean v4, v1, Lio/sentry/B1;->a:Z
 
     .line 318
-    iput-object v4, v1, Lio/sentry/B1;->b:Ljava/lang/Double;
+    iput-object v5, v1, Lio/sentry/B1;->b:Ljava/lang/Double;
 
     .line 319
-    iput-boolean v11, v1, Lio/sentry/B1;->i:Z
+    iput-boolean v4, v1, Lio/sentry/B1;->i:Z
 
     .line 320
-    iput-object v4, v1, Lio/sentry/B1;->e:Ljava/lang/String;
+    iput-object v5, v1, Lio/sentry/B1;->e:Ljava/lang/String;
 
     .line 321
-    iput-boolean v11, v1, Lio/sentry/B1;->f:Z
+    iput-boolean v4, v1, Lio/sentry/B1;->f:Z
 
     .line 322
-    iput-boolean v11, v1, Lio/sentry/B1;->g:Z
+    iput-boolean v4, v1, Lio/sentry/B1;->g:Z
 
     .line 323
-    sget-object v4, Lio/sentry/f1;->MANUAL:Lio/sentry/f1;
+    sget-object v5, Lio/sentry/f1;->MANUAL:Lio/sentry/f1;
 
-    iput-object v4, v1, Lio/sentry/B1;->l:Lio/sentry/f1;
+    iput-object v5, v1, Lio/sentry/B1;->l:Lio/sentry/f1;
 
     .line 324
-    iput v11, v1, Lio/sentry/B1;->h:I
+    iput v4, v1, Lio/sentry/B1;->h:I
 
     const/4 v13, 0x1
 
@@ -5228,23 +5269,23 @@
     iput-boolean v13, v1, Lio/sentry/B1;->j:Z
 
     .line 326
-    iput-boolean v11, v1, Lio/sentry/B1;->k:Z
+    iput-boolean v4, v1, Lio/sentry/B1;->k:Z
 
-    const/4 v6, 0x0
+    const/4 v5, 0x0
 
     .line 327
     :cond_89
-    :goto_2e
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    :goto_31
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v4
 
-    sget-object v5, Lio/sentry/vendor/gson/stream/b;->NAME:Lio/sentry/vendor/gson/stream/b;
+    sget-object v6, Lio/sentry/vendor/gson/stream/b;->NAME:Lio/sentry/vendor/gson/stream/b;
 
-    if-ne v4, v5, :cond_97
+    if-ne v4, v6, :cond_97
 
     .line 328
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v4
 
@@ -5253,224 +5294,224 @@
 
     invoke-virtual {v4}, Ljava/lang/String;->hashCode()I
 
-    move-result v5
+    move-result v6
 
-    sparse-switch v5, :sswitch_data_a
+    sparse-switch v6, :sswitch_data_a
 
-    :goto_2f
-    move/from16 v5, v19
+    :goto_32
+    move/from16 v6, v20
 
-    goto/16 :goto_30
+    goto/16 :goto_33
 
     :sswitch_45
-    const-string v5, "profile_sample_rate"
+    const-string v6, "profile_sample_rate"
 
-    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_8a
+    if-nez v6, :cond_8a
 
-    goto :goto_2f
+    goto :goto_32
 
     :cond_8a
-    const/16 v5, 0xb
+    const/16 v6, 0xb
 
-    goto/16 :goto_30
+    goto/16 :goto_33
 
     :sswitch_46
-    const-string v5, "trace_sample_rate"
+    const-string v6, "trace_sample_rate"
 
-    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_8b
+    if-nez v6, :cond_8b
 
-    goto :goto_2f
+    goto :goto_32
 
     :cond_8b
-    move v5, v3
+    move v6, v3
 
-    goto/16 :goto_30
+    goto/16 :goto_33
 
     :sswitch_47
-    const-string v5, "profiling_traces_hz"
+    const-string v6, "profiling_traces_hz"
 
-    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_8c
+    if-nez v6, :cond_8c
 
-    goto :goto_2f
+    goto :goto_32
 
     :cond_8c
-    move/from16 v5, v22
+    move/from16 v6, v22
 
-    goto/16 :goto_30
+    goto/16 :goto_33
 
     :sswitch_48
-    const-string v5, "continuous_profile_sampled"
+    const-string v6, "continuous_profile_sampled"
 
-    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_8d
+    if-nez v6, :cond_8d
 
-    goto :goto_2f
+    goto :goto_32
 
     :cond_8d
-    const/16 v5, 0x8
+    const/16 v6, 0x8
 
-    goto/16 :goto_30
+    goto/16 :goto_33
 
     :sswitch_49
-    const-string v5, "profile_lifecycle"
+    const-string v6, "profile_lifecycle"
 
-    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_8e
+    if-nez v6, :cond_8e
 
-    goto :goto_2f
+    goto :goto_32
 
     :cond_8e
-    const/4 v5, 0x7
+    const/4 v6, 0x7
 
-    goto :goto_30
+    goto :goto_33
 
     :sswitch_4a
-    const-string v5, "profile_sampled"
+    const-string v6, "profile_sampled"
 
-    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_8f
+    if-nez v6, :cond_8f
 
-    goto :goto_2f
+    goto :goto_32
 
     :cond_8f
-    move/from16 v5, v16
+    move/from16 v6, v16
 
-    goto :goto_30
+    goto :goto_33
 
     :sswitch_4b
-    const-string v5, "is_start_profiler_on_app_start"
+    const-string v6, "is_start_profiler_on_app_start"
 
-    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_90
+    if-nez v6, :cond_90
 
-    goto :goto_2f
+    goto :goto_32
 
     :cond_90
-    move/from16 v5, v17
+    move/from16 v6, v17
 
-    goto :goto_30
+    goto :goto_33
 
     :sswitch_4c
-    const-string v5, "is_profiling_enabled"
+    const-string v6, "is_profiling_enabled"
 
-    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_91
+    if-nez v6, :cond_91
 
-    goto :goto_2f
+    goto :goto_32
 
     :cond_91
-    const/4 v5, 0x4
+    const/4 v6, 0x4
 
-    goto :goto_30
+    goto :goto_33
 
     :sswitch_4d
-    const-string v5, "is_continuous_profiling_enabled"
+    const-string v6, "is_continuous_profiling_enabled"
 
-    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_92
+    if-nez v6, :cond_92
 
-    goto :goto_2f
+    goto :goto_32
 
     :cond_92
-    const/4 v5, 0x3
+    const/4 v6, 0x3
 
-    goto :goto_30
+    goto :goto_33
 
     :sswitch_4e
-    const-string v5, "profiling_traces_dir_path"
+    const-string v6, "profiling_traces_dir_path"
 
-    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_93
+    if-nez v6, :cond_93
 
-    goto :goto_2f
+    goto :goto_32
 
     :cond_93
-    const/4 v5, 0x2
+    const/4 v6, 0x2
 
-    goto :goto_30
+    goto :goto_33
 
     :sswitch_4f
-    const-string v5, "trace_sampled"
+    const-string v6, "trace_sampled"
 
-    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_94
+    if-nez v6, :cond_94
 
-    goto/16 :goto_2f
+    goto/16 :goto_32
 
     :cond_94
-    const/4 v5, 0x1
+    const/4 v6, 0x1
 
-    goto :goto_30
+    goto :goto_33
 
     :sswitch_50
-    const-string v5, "is_enable_app_start_profiling"
+    const-string v6, "is_enable_app_start_profiling"
 
-    invoke-virtual {v4, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v6
 
-    if-nez v5, :cond_95
+    if-nez v6, :cond_95
 
-    goto/16 :goto_2f
+    goto/16 :goto_32
 
     :cond_95
-    const/4 v5, 0x0
+    const/4 v6, 0x0
 
-    :goto_30
-    packed-switch v5, :pswitch_data_d
+    :goto_33
+    packed-switch v6, :pswitch_data_d
 
-    if-nez v6, :cond_96
+    if-nez v5, :cond_96
 
     .line 330
-    new-instance v6, Ljava/util/concurrent/ConcurrentHashMap;
+    new-instance v5, Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-direct {v6}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+    invoke-direct {v5}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
 
     .line 331
     :cond_96
-    invoke-virtual {v0, v2, v6, v4}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v5, v4}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
-    goto/16 :goto_2e
+    goto/16 :goto_31
 
     .line 332
     :pswitch_5a
-    invoke-virtual {v0}, Lio/sentry/z0;->w()Ljava/lang/Double;
+    invoke-virtual {v0}, Lio/sentry/z0;->D()Ljava/lang/Double;
 
     move-result-object v4
 
@@ -5479,11 +5520,11 @@
     .line 333
     iput-object v4, v1, Lio/sentry/B1;->b:Ljava/lang/Double;
 
-    goto/16 :goto_2e
+    goto/16 :goto_31
 
     .line 334
     :pswitch_5b
-    invoke-virtual {v0}, Lio/sentry/z0;->w()Ljava/lang/Double;
+    invoke-virtual {v0}, Lio/sentry/z0;->D()Ljava/lang/Double;
 
     move-result-object v4
 
@@ -5492,11 +5533,11 @@
     .line 335
     iput-object v4, v1, Lio/sentry/B1;->d:Ljava/lang/Double;
 
-    goto/16 :goto_2e
+    goto/16 :goto_31
 
     .line 336
     :pswitch_5c
-    invoke-virtual {v0}, Lio/sentry/z0;->D()Ljava/lang/Integer;
+    invoke-virtual {v0}, Lio/sentry/z0;->P()Ljava/lang/Integer;
 
     move-result-object v4
 
@@ -5509,7 +5550,7 @@
 
     iput v4, v1, Lio/sentry/B1;->h:I
 
-    goto/16 :goto_2e
+    goto/16 :goto_31
 
     .line 338
     :pswitch_5d
@@ -5526,11 +5567,11 @@
 
     iput-boolean v4, v1, Lio/sentry/B1;->i:Z
 
-    goto/16 :goto_2e
+    goto/16 :goto_31
 
     .line 340
     :pswitch_5e
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v4
 
@@ -5540,17 +5581,17 @@
     :try_start_0
     invoke-static {v4}, Lio/sentry/f1;->valueOf(Ljava/lang/String;)Lio/sentry/f1;
 
-    move-result-object v5
+    move-result-object v6
 
-    iput-object v5, v1, Lio/sentry/B1;->l:Lio/sentry/f1;
+    iput-object v6, v1, Lio/sentry/B1;->l:Lio/sentry/f1;
     :try_end_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_0
 
-    goto/16 :goto_2e
+    goto/16 :goto_31
 
     .line 342
     :catch_0
-    sget-object v5, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
+    sget-object v6, Lio/sentry/U1;->ERROR:Lio/sentry/U1;
 
     const-string v7, "Error when deserializing ProfileLifecycle: "
 
@@ -5558,13 +5599,13 @@
 
     move-result-object v4
 
-    const/4 v11, 0x0
+    const/4 v7, 0x0
 
-    new-array v7, v11, [Ljava/lang/Object;
+    new-array v8, v7, [Ljava/lang/Object;
 
-    invoke-interface {v2, v5, v4, v7}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v2, v6, v4, v8}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_2e
+    goto/16 :goto_31
 
     .line 343
     :pswitch_5f
@@ -5581,7 +5622,7 @@
 
     iput-boolean v4, v1, Lio/sentry/B1;->a:Z
 
-    goto/16 :goto_2e
+    goto/16 :goto_31
 
     .line 345
     :pswitch_60
@@ -5598,7 +5639,7 @@
 
     iput-boolean v4, v1, Lio/sentry/B1;->k:Z
 
-    goto/16 :goto_2e
+    goto/16 :goto_31
 
     .line 347
     :pswitch_61
@@ -5615,7 +5656,7 @@
 
     iput-boolean v4, v1, Lio/sentry/B1;->f:Z
 
-    goto/16 :goto_2e
+    goto/16 :goto_31
 
     .line 349
     :pswitch_62
@@ -5632,11 +5673,11 @@
 
     iput-boolean v4, v1, Lio/sentry/B1;->g:Z
 
-    goto/16 :goto_2e
+    goto/16 :goto_31
 
     .line 351
     :pswitch_63
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v4
 
@@ -5645,7 +5686,7 @@
     .line 352
     iput-object v4, v1, Lio/sentry/B1;->e:Ljava/lang/String;
 
-    goto/16 :goto_2e
+    goto/16 :goto_31
 
     .line 353
     :pswitch_64
@@ -5662,7 +5703,7 @@
 
     iput-boolean v4, v1, Lio/sentry/B1;->c:Z
 
-    goto/16 :goto_2e
+    goto/16 :goto_31
 
     .line 355
     :pswitch_65
@@ -5679,11 +5720,11 @@
 
     iput-boolean v4, v1, Lio/sentry/B1;->j:Z
 
-    goto/16 :goto_2e
+    goto/16 :goto_31
 
     .line 357
     :cond_97
-    iput-object v6, v1, Lio/sentry/B1;->m:Ljava/util/concurrent/ConcurrentHashMap;
+    iput-object v5, v1, Lio/sentry/B1;->m:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 358
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
@@ -5702,54 +5743,54 @@
 
     const/4 v3, 0x0
 
-    const/4 v4, 0x0
+    const/4 v5, 0x0
 
     .line 362
-    :goto_31
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    :goto_34
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
-    move-result-object v5
+    move-result-object v4
 
     sget-object v6, Lio/sentry/vendor/gson/stream/b;->NAME:Lio/sentry/vendor/gson/stream/b;
 
-    if-ne v5, v6, :cond_9a
+    if-ne v4, v6, :cond_9a
 
     .line 363
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
-    move-result-object v5
+    move-result-object v4
 
     .line 364
-    invoke-virtual {v5}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-virtual {v4}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     const-string v6, "segment_id"
 
-    invoke-virtual {v5, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v4, v6}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
     move-result v6
 
     if-nez v6, :cond_99
 
-    if-nez v4, :cond_98
+    if-nez v5, :cond_98
 
     .line 365
-    new-instance v4, Ljava/util/HashMap;
+    new-instance v5, Ljava/util/HashMap;
 
-    invoke-direct {v4}, Ljava/util/HashMap;-><init>()V
+    invoke-direct {v5}, Ljava/util/HashMap;-><init>()V
 
     .line 366
     :cond_98
-    invoke-virtual {v0, v2, v4, v5}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v5, v4}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
-    goto :goto_31
+    goto :goto_34
 
     .line 367
     :cond_99
-    invoke-virtual {v0}, Lio/sentry/z0;->D()Ljava/lang/Integer;
+    invoke-virtual {v0}, Lio/sentry/z0;->P()Ljava/lang/Integer;
 
     move-result-object v3
 
-    goto :goto_31
+    goto :goto_34
 
     .line 368
     :cond_9a
@@ -5758,93 +5799,93 @@
     const/4 v13, 0x1
 
     .line 369
-    invoke-virtual {v0, v13}, Lio/sentry/z0;->p0(Z)V
+    invoke-virtual {v0, v13}, Lio/sentry/z0;->q0(Z)V
 
     .line 370
-    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/Object;
+    invoke-virtual {v0}, Lio/sentry/z0;->i0()Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v4
 
-    check-cast v5, Ljava/util/List;
+    check-cast v4, Ljava/util/List;
 
-    const/4 v11, 0x0
+    const/4 v6, 0x0
 
     .line 371
-    invoke-virtual {v0, v11}, Lio/sentry/z0;->p0(Z)V
+    invoke-virtual {v0, v6}, Lio/sentry/z0;->q0(Z)V
 
-    if-eqz v5, :cond_a8
+    if-eqz v4, :cond_a8
 
     .line 372
-    new-instance v6, Ljava/util/ArrayList;
+    new-instance v0, Ljava/util/ArrayList;
 
-    invoke-interface {v5}, Ljava/util/List;->size()I
+    invoke-interface {v4}, Ljava/util/List;->size()I
 
-    move-result v0
+    move-result v7
 
-    invoke-direct {v6, v0}, Ljava/util/ArrayList;-><init>(I)V
+    invoke-direct {v0, v7}, Ljava/util/ArrayList;-><init>(I)V
 
     .line 373
-    invoke-interface {v5}, Ljava/util/List;->iterator()Ljava/util/Iterator;
+    invoke-interface {v4}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
-    move-result-object v0
+    move-result-object v4
 
-    :goto_32
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+    :goto_35
+    invoke-interface {v4}, Ljava/util/Iterator;->hasNext()Z
 
-    move-result v5
+    move-result v7
 
-    if-eqz v5, :cond_a9
+    if-eqz v7, :cond_a9
 
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v4}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
-    move-result-object v5
+    move-result-object v7
 
     .line 374
-    instance-of v7, v5, Ljava/util/Map;
+    instance-of v8, v7, Ljava/util/Map;
 
-    if-eqz v7, :cond_a7
+    if-eqz v8, :cond_a7
 
     .line 375
-    check-cast v5, Ljava/util/Map;
+    check-cast v7, Ljava/util/Map;
 
     .line 376
-    new-instance v7, Lio/sentry/z0;
+    new-instance v8, Lio/sentry/z0;
 
-    invoke-direct {v7, v5}, Lio/sentry/z0;-><init>(Ljava/util/Map;)V
+    invoke-direct {v8, v7}, Lio/sentry/z0;-><init>(Ljava/util/Map;)V
 
     .line 377
-    invoke-interface {v5}, Ljava/util/Map;->entrySet()Ljava/util/Set;
-
-    move-result-object v8
-
-    invoke-interface {v8}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
-
-    move-result-object v8
-
-    :goto_33
-    invoke-interface {v8}, Ljava/util/Iterator;->hasNext()Z
-
-    move-result v10
-
-    if-eqz v10, :cond_a7
-
-    invoke-interface {v8}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    invoke-interface {v7}, Ljava/util/Map;->entrySet()Ljava/util/Set;
 
     move-result-object v10
 
-    check-cast v10, Ljava/util/Map$Entry;
+    invoke-interface {v10}, Ljava/util/Set;->iterator()Ljava/util/Iterator;
+
+    move-result-object v10
+
+    :goto_36
+    invoke-interface {v10}, Ljava/util/Iterator;->hasNext()Z
+
+    move-result v11
+
+    if-eqz v11, :cond_a7
+
+    invoke-interface {v10}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    move-result-object v11
+
+    check-cast v11, Ljava/util/Map$Entry;
 
     .line 378
-    invoke-interface {v10}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    invoke-interface {v11}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
     move-result-object v12
 
     check-cast v12, Ljava/lang/String;
 
     .line 379
-    invoke-interface {v10}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+    invoke-interface {v11}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
 
-    move-result-object v10
+    move-result-object v11
 
     .line 380
     invoke-virtual {v12, v9}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -5858,18 +5899,18 @@
 
     move-result-object v12
 
-    check-cast v10, Ljava/lang/Integer;
+    check-cast v11, Ljava/lang/Integer;
 
-    invoke-virtual {v10}, Ljava/lang/Integer;->intValue()I
+    invoke-virtual {v11}, Ljava/lang/Integer;->intValue()I
 
-    move-result v10
+    move-result v11
 
-    aget-object v10, v12, v10
+    aget-object v11, v12, v11
 
     .line 382
     sget-object v12, Lio/sentry/k1;->b:[I
 
-    invoke-virtual {v10}, Ljava/lang/Enum;->ordinal()I
+    invoke-virtual {v11}, Ljava/lang/Enum;->ordinal()I
 
     move-result v13
 
@@ -5894,21 +5935,21 @@
     .line 383
     sget-object v12, Lio/sentry/U1;->DEBUG:Lio/sentry/U1;
 
-    filled-new-array {v10}, [Ljava/lang/Object;
+    filled-new-array {v11}, [Ljava/lang/Object;
 
-    move-result-object v10
+    move-result-object v11
 
-    invoke-interface {v2, v12, v14, v10}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v2, v12, v14, v11}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     :cond_9b
-    :goto_34
+    :goto_37
     const/4 v14, 0x1
 
-    goto :goto_33
+    goto :goto_36
 
     .line 384
     :cond_9c
-    invoke-interface {v5, v13}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v7, v13}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v12
 
@@ -5938,10 +5979,10 @@
 
     sparse-switch v13, :sswitch_data_b
 
-    :goto_35
-    move/from16 v12, v19
+    :goto_38
+    move/from16 v23, v20
 
-    goto :goto_36
+    goto :goto_39
 
     :sswitch_51
     const-string v13, "breadcrumb"
@@ -5952,12 +5993,12 @@
 
     if-nez v12, :cond_9e
 
-    goto :goto_35
+    goto :goto_38
 
     :cond_9e
-    const/4 v12, 0x2
+    const/16 v23, 0x2
 
-    goto :goto_36
+    goto :goto_39
 
     :sswitch_52
     const-string v13, "video"
@@ -5968,12 +6009,12 @@
 
     if-nez v12, :cond_9f
 
-    goto :goto_35
+    goto :goto_38
 
     :cond_9f
-    const/4 v12, 0x1
+    const/16 v23, 0x1
 
-    goto :goto_36
+    goto :goto_39
 
     :sswitch_53
     const-string v13, "performanceSpan"
@@ -5984,114 +6025,114 @@
 
     if-nez v12, :cond_a0
 
-    goto :goto_35
+    goto :goto_38
 
     :cond_a0
-    move v12, v11
+    move/from16 v23, v6
 
-    :goto_36
-    packed-switch v12, :pswitch_data_e
+    :goto_39
+    packed-switch v23, :pswitch_data_e
 
     .line 388
     sget-object v12, Lio/sentry/U1;->DEBUG:Lio/sentry/U1;
 
-    filled-new-array {v10}, [Ljava/lang/Object;
+    filled-new-array {v11}, [Ljava/lang/Object;
 
-    move-result-object v10
+    move-result-object v11
 
-    invoke-interface {v2, v12, v14, v10}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v2, v12, v14, v11}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto :goto_34
+    goto :goto_37
 
     .line 389
     :pswitch_67
-    invoke-static {v7, v2}, Lio/sentry/protocol/D;->b(Lio/sentry/z0;Lio/sentry/S;)Lio/sentry/rrweb/a;
+    invoke-static {v8, v2}, Lio/sentry/protocol/D;->b(Lio/sentry/z0;Lio/sentry/S;)Lio/sentry/rrweb/a;
 
-    move-result-object v10
+    move-result-object v11
 
     .line 390
-    invoke-virtual {v6, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_34
+    goto :goto_37
 
     .line 391
     :pswitch_68
-    invoke-static {v7, v2}, Lio/sentry/protocol/D;->g(Lio/sentry/z0;Lio/sentry/S;)Lio/sentry/rrweb/m;
+    invoke-static {v8, v2}, Lio/sentry/protocol/D;->g(Lio/sentry/z0;Lio/sentry/S;)Lio/sentry/rrweb/m;
 
-    move-result-object v10
+    move-result-object v11
 
     .line 392
-    invoke-virtual {v6, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_34
+    goto :goto_37
 
     .line 393
     :pswitch_69
-    invoke-static {v7, v2}, Lio/sentry/protocol/D;->f(Lio/sentry/z0;Lio/sentry/S;)Lio/sentry/rrweb/l;
+    invoke-static {v8, v2}, Lio/sentry/protocol/D;->f(Lio/sentry/z0;Lio/sentry/S;)Lio/sentry/rrweb/l;
 
-    move-result-object v10
+    move-result-object v11
 
     .line 394
-    invoke-virtual {v6, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_34
+    goto :goto_37
 
     :cond_a1
     const/4 v15, 0x3
 
     .line 395
-    invoke-static {v7, v2}, Lio/sentry/protocol/D;->e(Lio/sentry/z0;Lio/sentry/S;)Lio/sentry/rrweb/j;
+    invoke-static {v8, v2}, Lio/sentry/protocol/D;->e(Lio/sentry/z0;Lio/sentry/S;)Lio/sentry/rrweb/j;
 
-    move-result-object v10
+    move-result-object v11
 
     .line 396
-    invoke-virtual {v6, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto :goto_34
+    goto :goto_37
 
     :cond_a2
     const/4 v15, 0x3
 
     .line 397
-    invoke-interface {v5, v13}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v7, v13}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v10
+    move-result-object v11
 
-    check-cast v10, Ljava/util/Map;
+    check-cast v11, Ljava/util/Map;
 
-    if-nez v10, :cond_a3
+    if-nez v11, :cond_a3
 
     .line 398
-    sget-object v10, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
+    sget-object v11, Ljava/util/Collections;->EMPTY_MAP:Ljava/util/Map;
 
     .line 399
     :cond_a3
     const-string v12, "source"
 
     .line 400
-    invoke-interface {v10, v12}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v11, v12}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
-    move-result-object v10
+    move-result-object v11
 
-    check-cast v10, Ljava/lang/Integer;
+    check-cast v11, Ljava/lang/Integer;
 
-    if-eqz v10, :cond_9b
+    if-eqz v11, :cond_9b
 
     .line 401
     invoke-static {}, Lio/sentry/rrweb/d;->values()[Lio/sentry/rrweb/d;
 
     move-result-object v12
 
-    invoke-virtual {v10}, Ljava/lang/Integer;->intValue()I
+    invoke-virtual {v11}, Ljava/lang/Integer;->intValue()I
 
-    move-result v10
+    move-result v11
 
-    aget-object v10, v12, v10
+    aget-object v11, v12, v11
 
     .line 402
     sget-object v12, Lio/sentry/k1;->a:[I
 
-    invoke-virtual {v10}, Ljava/lang/Enum;->ordinal()I
+    invoke-virtual {v11}, Ljava/lang/Enum;->ordinal()I
 
     move-result v13
 
@@ -6110,71 +6151,73 @@
 
     const-string v13, "Unsupported rrweb incremental snapshot type %s"
 
-    filled-new-array {v10}, [Ljava/lang/Object;
+    filled-new-array {v11}, [Ljava/lang/Object;
 
-    move-result-object v10
+    move-result-object v11
 
-    invoke-interface {v2, v12, v13, v10}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v2, v12, v13, v11}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
-    goto/16 :goto_33
+    goto/16 :goto_36
 
     .line 404
     :cond_a4
-    invoke-static {v7, v2}, Lio/sentry/protocol/D;->d(Lio/sentry/z0;Lio/sentry/S;)Lio/sentry/rrweb/i;
+    invoke-static {v8, v2}, Lio/sentry/protocol/D;->d(Lio/sentry/z0;Lio/sentry/S;)Lio/sentry/rrweb/i;
 
-    move-result-object v10
+    move-result-object v11
 
     .line 405
-    invoke-virtual {v6, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_33
+    goto/16 :goto_36
 
     .line 406
     :cond_a5
-    invoke-static {v7, v2}, Lio/sentry/protocol/D;->c(Lio/sentry/z0;Lio/sentry/S;)Lio/sentry/rrweb/g;
+    invoke-static {v8, v2}, Lio/sentry/protocol/D;->c(Lio/sentry/z0;Lio/sentry/S;)Lio/sentry/rrweb/g;
 
-    move-result-object v10
+    move-result-object v11
 
     .line 407
-    invoke-virtual {v6, v10}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+    invoke-virtual {v0, v11}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    goto/16 :goto_33
+    goto/16 :goto_36
 
     :cond_a6
     const/4 v14, 0x1
 
     const/4 v15, 0x3
 
-    goto/16 :goto_33
+    goto/16 :goto_36
 
     :cond_a7
     const/4 v14, 0x1
 
     const/4 v15, 0x3
 
-    goto/16 :goto_32
+    goto/16 :goto_35
 
     :cond_a8
-    const/4 v6, 0x0
+    const/4 v0, 0x0
 
     .line 408
     :cond_a9
     iput-object v3, v1, Lio/sentry/l1;->a:Ljava/lang/Integer;
 
     .line 409
-    iput-object v6, v1, Lio/sentry/l1;->b:Ljava/util/List;
+    iput-object v0, v1, Lio/sentry/l1;->b:Ljava/util/List;
 
     .line 410
-    iput-object v4, v1, Lio/sentry/l1;->c:Ljava/util/HashMap;
+    iput-object v5, v1, Lio/sentry/l1;->c:Ljava/util/HashMap;
 
     return-object v1
 
     :pswitch_6a
-    move v11, v15
-
-    const/4 v14, 0x1
+    move v14, v15
 
     move v15, v6
+
+    move v6, v14
+
+    const/4 v14, 0x1
 
     .line 411
     invoke-virtual {v0}, Lio/sentry/z0;->e()V
@@ -6193,12 +6236,12 @@
 
     invoke-direct {v1, v4, v3, v3}, Lio/sentry/h1;-><init>(Lio/sentry/i0;Ljava/lang/Long;Ljava/lang/Long;)V
 
-    const/4 v6, 0x0
+    const/4 v5, 0x0
 
     .line 414
     :cond_aa
-    :goto_37
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    :goto_3a
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v3
 
@@ -6207,7 +6250,7 @@
     if-ne v3, v4, :cond_b3
 
     .line 415
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -6220,10 +6263,10 @@
 
     sparse-switch v4, :sswitch_data_c
 
-    :goto_38
-    move/from16 v4, v19
+    :goto_3b
+    move/from16 v23, v20
 
-    goto :goto_39
+    goto :goto_3c
 
     :sswitch_54
     const-string v4, "relative_cpu_start_ms"
@@ -6234,12 +6277,12 @@
 
     if-nez v4, :cond_ab
 
-    goto :goto_38
+    goto :goto_3b
 
     :cond_ab
-    move/from16 v4, v16
+    move/from16 v23, v16
 
-    goto :goto_39
+    goto :goto_3c
 
     :sswitch_55
     const-string v4, "relative_cpu_end_ms"
@@ -6250,12 +6293,12 @@
 
     if-nez v4, :cond_ac
 
-    goto :goto_38
+    goto :goto_3b
 
     :cond_ac
-    move/from16 v4, v17
+    move/from16 v23, v17
 
-    goto :goto_39
+    goto :goto_3c
 
     :sswitch_56
     invoke-virtual {v3, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -6264,12 +6307,12 @@
 
     if-nez v4, :cond_ad
 
-    goto :goto_38
+    goto :goto_3b
 
     :cond_ad
-    const/4 v4, 0x4
+    const/16 v23, 0x4
 
-    goto :goto_39
+    goto :goto_3c
 
     :sswitch_57
     const-string v4, "name"
@@ -6280,12 +6323,12 @@
 
     if-nez v4, :cond_ae
 
-    goto :goto_38
+    goto :goto_3b
 
     :cond_ae
-    move v4, v15
+    move/from16 v23, v15
 
-    goto :goto_39
+    goto :goto_3c
 
     :sswitch_58
     const-string v4, "id"
@@ -6296,12 +6339,12 @@
 
     if-nez v4, :cond_af
 
-    goto :goto_38
+    goto :goto_3b
 
     :cond_af
-    const/4 v4, 0x2
+    const/16 v23, 0x2
 
-    goto :goto_39
+    goto :goto_3c
 
     :sswitch_59
     const-string v4, "relative_end_ns"
@@ -6312,12 +6355,12 @@
 
     if-nez v4, :cond_b0
 
-    goto :goto_38
+    goto :goto_3b
 
     :cond_b0
-    move v4, v14
+    move/from16 v23, v14
 
-    goto :goto_39
+    goto :goto_3c
 
     :sswitch_5a
     const-string v4, "relative_start_ns"
@@ -6328,30 +6371,30 @@
 
     if-nez v4, :cond_b1
 
-    goto :goto_38
+    goto :goto_3b
 
     :cond_b1
-    move v4, v11
+    move/from16 v23, v6
 
-    :goto_39
-    packed-switch v4, :pswitch_data_f
+    :goto_3c
+    packed-switch v23, :pswitch_data_f
 
-    if-nez v6, :cond_b2
+    if-nez v5, :cond_b2
 
     .line 417
-    new-instance v6, Ljava/util/concurrent/ConcurrentHashMap;
+    new-instance v5, Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-direct {v6}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+    invoke-direct {v5}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
 
     .line 418
     :cond_b2
-    invoke-virtual {v0, v2, v6, v3}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v5, v3}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
-    goto :goto_37
+    goto :goto_3a
 
     .line 419
     :pswitch_6b
-    invoke-virtual {v0}, Lio/sentry/z0;->O()Ljava/lang/Long;
+    invoke-virtual {v0}, Lio/sentry/z0;->a0()Ljava/lang/Long;
 
     move-result-object v3
 
@@ -6360,11 +6403,11 @@
     .line 420
     iput-object v3, v1, Lio/sentry/h1;->f:Ljava/lang/Long;
 
-    goto :goto_37
+    goto/16 :goto_3a
 
     .line 421
     :pswitch_6c
-    invoke-virtual {v0}, Lio/sentry/z0;->O()Ljava/lang/Long;
+    invoke-virtual {v0}, Lio/sentry/z0;->a0()Ljava/lang/Long;
 
     move-result-object v3
 
@@ -6373,11 +6416,11 @@
     .line 422
     iput-object v3, v1, Lio/sentry/h1;->g:Ljava/lang/Long;
 
-    goto/16 :goto_37
+    goto/16 :goto_3a
 
     .line 423
     :pswitch_6d
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -6386,11 +6429,11 @@
     .line 424
     iput-object v3, v1, Lio/sentry/h1;->b:Ljava/lang/String;
 
-    goto/16 :goto_37
+    goto/16 :goto_3a
 
     .line 425
     :pswitch_6e
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -6399,11 +6442,11 @@
     .line 426
     iput-object v3, v1, Lio/sentry/h1;->c:Ljava/lang/String;
 
-    goto/16 :goto_37
+    goto/16 :goto_3a
 
     .line 427
     :pswitch_6f
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -6412,11 +6455,11 @@
     .line 428
     iput-object v3, v1, Lio/sentry/h1;->a:Ljava/lang/String;
 
-    goto/16 :goto_37
+    goto/16 :goto_3a
 
     .line 429
     :pswitch_70
-    invoke-virtual {v0}, Lio/sentry/z0;->O()Ljava/lang/Long;
+    invoke-virtual {v0}, Lio/sentry/z0;->a0()Ljava/lang/Long;
 
     move-result-object v3
 
@@ -6425,11 +6468,11 @@
     .line 430
     iput-object v3, v1, Lio/sentry/h1;->e:Ljava/lang/Long;
 
-    goto/16 :goto_37
+    goto/16 :goto_3a
 
     .line 431
     :pswitch_71
-    invoke-virtual {v0}, Lio/sentry/z0;->O()Ljava/lang/Long;
+    invoke-virtual {v0}, Lio/sentry/z0;->a0()Ljava/lang/Long;
 
     move-result-object v3
 
@@ -6438,11 +6481,11 @@
     .line 432
     iput-object v3, v1, Lio/sentry/h1;->d:Ljava/lang/Long;
 
-    goto/16 :goto_37
+    goto/16 :goto_3a
 
     .line 433
     :cond_b3
-    iput-object v6, v1, Lio/sentry/h1;->h:Ljava/util/concurrent/ConcurrentHashMap;
+    iput-object v5, v1, Lio/sentry/h1;->h:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 434
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
@@ -6450,11 +6493,15 @@
     return-object v1
 
     :pswitch_72
+    move v1, v15
+
+    move v15, v6
+
+    move v6, v1
+
     move v1, v4
 
     move v3, v11
-
-    move v11, v15
 
     const/16 v4, 0x10
 
@@ -6463,8 +6510,6 @@
     const/4 v14, 0x1
 
     const/16 v22, 0x9
-
-    move v15, v6
 
     .line 435
     invoke-virtual {v0}, Lio/sentry/z0;->e()V
@@ -6475,12 +6520,12 @@
     .line 437
     new-instance v5, Ljava/io/File;
 
-    const-string v6, "dummy"
+    const-string v7, "dummy"
 
-    invoke-direct {v5, v6}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+    invoke-direct {v5, v7}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
     .line 438
-    invoke-static {}, Lm5/d;->n()Ljava/util/Date;
+    invoke-static {}, LB/e;->J()Ljava/util/Date;
 
     move-result-object v27
 
@@ -6489,26 +6534,26 @@
     invoke-direct/range {v28 .. v28}, Ljava/util/ArrayList;-><init>()V
 
     .line 439
-    sget-object v6, Lio/sentry/protocol/t;->b:Lio/sentry/protocol/t;
+    sget-object v7, Lio/sentry/protocol/t;->b:Lio/sentry/protocol/t;
 
     .line 440
-    invoke-virtual {v6}, Lio/sentry/protocol/t;->toString()Ljava/lang/String;
+    invoke-virtual {v7}, Lio/sentry/protocol/t;->toString()Ljava/lang/String;
 
     move-result-object v30
 
     .line 441
-    new-instance v7, Lio/sentry/A2;
+    new-instance v9, Lio/sentry/A2;
 
-    sget-object v9, Lio/sentry/D2;->b:Lio/sentry/D2;
+    sget-object v11, Lio/sentry/D2;->b:Lio/sentry/D2;
 
     const-string v1, "op"
 
     const/4 v3, 0x0
 
-    invoke-direct {v7, v6, v9, v1, v3}, Lio/sentry/A2;-><init>(Lio/sentry/protocol/t;Lio/sentry/D2;Ljava/lang/String;Lio/sentry/D2;)V
+    invoke-direct {v9, v7, v11, v1, v3}, Lio/sentry/A2;-><init>(Lio/sentry/protocol/t;Lio/sentry/D2;Ljava/lang/String;Lio/sentry/D2;)V
 
     .line 442
-    iget-object v1, v7, Lio/sentry/A2;->a:Lio/sentry/protocol/t;
+    iget-object v1, v9, Lio/sentry/A2;->a:Lio/sentry/protocol/t;
 
     .line 443
     invoke-virtual {v1}, Lio/sentry/protocol/t;->toString()Ljava/lang/String;
@@ -6517,9 +6562,9 @@
 
     new-instance v1, Lio/sentry/H;
 
-    const/4 v6, 0x2
+    const/4 v7, 0x2
 
-    invoke-direct {v1, v6}, Lio/sentry/H;-><init>(I)V
+    invoke-direct {v1, v7}, Lio/sentry/H;-><init>(I)V
 
     new-instance v45, Ljava/util/HashMap;
 
@@ -6560,21 +6605,21 @@
 
     move-object/from16 v1, v25
 
-    move-object v6, v3
+    move-object v5, v3
 
     .line 445
     :cond_b4
-    :goto_3a
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    :goto_3d
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v3
 
-    sget-object v5, Lio/sentry/vendor/gson/stream/b;->NAME:Lio/sentry/vendor/gson/stream/b;
+    sget-object v7, Lio/sentry/vendor/gson/stream/b;->NAME:Lio/sentry/vendor/gson/stream/b;
 
-    if-ne v3, v5, :cond_d0
+    if-ne v3, v7, :cond_d0
 
     .line 446
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -6583,452 +6628,452 @@
 
     invoke-virtual {v3}, Ljava/lang/String;->hashCode()I
 
-    move-result v5
+    move-result v7
 
-    sparse-switch v5, :sswitch_data_d
+    sparse-switch v7, :sswitch_data_d
 
-    :goto_3b
-    move/from16 v5, v19
+    :goto_3e
+    move/from16 v7, v20
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_5b
-    const-string v5, "transactions"
+    const-string v7, "transactions"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_b5
+    if-nez v7, :cond_b5
 
-    goto :goto_3b
+    goto :goto_3e
 
     :cond_b5
-    const/16 v5, 0x19
+    const/16 v7, 0x19
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_5c
-    const-string v5, "sampled_profile"
+    const-string v7, "sampled_profile"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_b6
+    if-nez v7, :cond_b6
 
-    goto :goto_3b
+    goto :goto_3e
 
     :cond_b6
-    const/16 v5, 0x18
+    const/16 v7, 0x18
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_5d
-    const-string v5, "platform"
+    const-string v7, "platform"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_b7
+    if-nez v7, :cond_b7
 
-    goto :goto_3b
+    goto :goto_3e
 
     :cond_b7
-    const/16 v5, 0x17
+    const/16 v7, 0x17
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_5e
     invoke-virtual {v3, v10}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_b8
+    if-nez v7, :cond_b8
 
-    goto :goto_3b
+    goto :goto_3e
 
     :cond_b8
-    const/16 v5, 0x16
+    const/16 v7, 0x16
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_5f
-    const-string v5, "truncation_reason"
+    const-string v7, "truncation_reason"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_b9
+    if-nez v7, :cond_b9
 
-    goto :goto_3b
+    goto :goto_3e
 
     :cond_b9
-    const/16 v5, 0x15
+    const/16 v7, 0x15
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_60
-    const-string v5, "device_os_version"
+    const-string v7, "device_os_version"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_ba
+    if-nez v7, :cond_ba
 
-    goto :goto_3b
+    goto :goto_3e
 
     :cond_ba
-    const/16 v5, 0x14
+    const/16 v7, 0x14
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_61
-    const-string v5, "transaction_id"
+    const-string v7, "transaction_id"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_bb
+    if-nez v7, :cond_bb
 
-    goto :goto_3b
+    goto :goto_3e
 
     :cond_bb
-    const/16 v5, 0x13
+    const/16 v7, 0x13
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_62
-    const-string v5, "architecture"
+    const-string v7, "architecture"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_bc
+    if-nez v7, :cond_bc
 
-    goto :goto_3b
+    goto :goto_3e
 
     :cond_bc
-    const/16 v5, 0x12
+    const/16 v7, 0x12
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_63
-    const-string v5, "device_os_name"
+    const-string v7, "device_os_name"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_bd
+    if-nez v7, :cond_bd
 
-    goto :goto_3b
+    goto :goto_3e
 
     :cond_bd
-    const/16 v5, 0x11
+    const/16 v7, 0x11
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_64
-    const-string v5, "transaction_name"
+    const-string v7, "transaction_name"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_be
+    if-nez v7, :cond_be
 
-    goto :goto_3b
+    goto :goto_3e
 
     :cond_be
-    move v5, v4
+    move v7, v4
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_65
     invoke-virtual {v3, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_bf
+    if-nez v7, :cond_bf
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_bf
-    const/16 v5, 0xf
+    const/16 v7, 0xf
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_66
     invoke-virtual {v3, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_c0
+    if-nez v7, :cond_c0
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_c0
-    const/16 v5, 0xe
+    const/16 v7, 0xe
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_67
-    const-string v5, "version_name"
+    const-string v7, "version_name"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_c1
+    if-nez v7, :cond_c1
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_c1
-    move v5, v13
+    move v7, v13
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_68
-    const-string v5, "version_code"
+    const-string v7, "version_code"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_c2
+    if-nez v7, :cond_c2
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_c2
-    const/16 v5, 0xc
+    const/16 v7, 0xc
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_69
-    const-string v5, "device_cpu_frequencies"
+    const-string v7, "device_cpu_frequencies"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_c3
+    if-nez v7, :cond_c3
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_c3
-    const/16 v5, 0xb
+    const/16 v7, 0xb
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_6a
-    const-string v5, "device_physical_memory_bytes"
+    const-string v7, "device_physical_memory_bytes"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_c4
+    if-nez v7, :cond_c4
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_c4
-    const/16 v5, 0xa
+    const/16 v7, 0xa
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_6b
-    const-string v5, "measurements"
+    const-string v7, "measurements"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_c5
+    if-nez v7, :cond_c5
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_c5
-    move/from16 v5, v22
+    move/from16 v7, v22
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_6c
-    const-string v5, "duration_ns"
+    const-string v7, "duration_ns"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_c6
+    if-nez v7, :cond_c6
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_c6
-    const/16 v5, 0x8
+    const/16 v7, 0x8
 
-    goto/16 :goto_3c
+    goto/16 :goto_3f
 
     :sswitch_6d
-    const-string v5, "device_is_emulator"
+    const-string v7, "device_is_emulator"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_c7
+    if-nez v7, :cond_c7
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_c7
-    const/4 v5, 0x7
+    const/4 v7, 0x7
 
-    goto :goto_3c
+    goto :goto_3f
 
     :sswitch_6e
-    const-string v5, "device_model"
+    const-string v7, "device_model"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_c8
+    if-nez v7, :cond_c8
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_c8
-    move/from16 v5, v16
+    move/from16 v7, v16
 
-    goto :goto_3c
+    goto :goto_3f
 
     :sswitch_6f
-    const-string v5, "device_os_build_number"
+    const-string v7, "device_os_build_number"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_c9
+    if-nez v7, :cond_c9
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_c9
-    move/from16 v5, v17
+    move/from16 v7, v17
 
-    goto :goto_3c
+    goto :goto_3f
 
     :sswitch_70
-    const-string v5, "profile_id"
+    const-string v7, "profile_id"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_ca
+    if-nez v7, :cond_ca
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_ca
-    const/4 v5, 0x4
+    const/4 v7, 0x4
 
-    goto :goto_3c
+    goto :goto_3f
 
     :sswitch_71
-    const-string v5, "device_locale"
+    const-string v7, "device_locale"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_cb
+    if-nez v7, :cond_cb
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_cb
-    move v5, v15
+    move v7, v15
 
-    goto :goto_3c
+    goto :goto_3f
 
     :sswitch_72
-    const-string v5, "build_id"
+    const-string v7, "build_id"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_cc
+    if-nez v7, :cond_cc
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_cc
-    const/4 v5, 0x2
+    const/4 v7, 0x2
 
-    goto :goto_3c
+    goto :goto_3f
 
     :sswitch_73
-    const-string v5, "android_api_level"
+    const-string v7, "android_api_level"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_cd
+    if-nez v7, :cond_cd
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_cd
-    move v5, v14
+    move v7, v14
 
-    goto :goto_3c
+    goto :goto_3f
 
     :sswitch_74
-    const-string v5, "device_manufacturer"
+    const-string v7, "device_manufacturer"
 
-    invoke-virtual {v3, v5}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+    invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
-    move-result v5
+    move-result v7
 
-    if-nez v5, :cond_ce
+    if-nez v7, :cond_ce
 
-    goto/16 :goto_3b
+    goto/16 :goto_3e
 
     :cond_ce
-    move v5, v11
+    move v7, v6
 
-    :goto_3c
-    packed-switch v5, :pswitch_data_10
+    :goto_3f
+    packed-switch v7, :pswitch_data_10
 
-    if-nez v6, :cond_cf
+    if-nez v5, :cond_cf
 
     .line 448
-    new-instance v6, Ljava/util/concurrent/ConcurrentHashMap;
+    new-instance v5, Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-direct {v6}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+    invoke-direct {v5}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
 
     .line 449
     :cond_cf
-    invoke-virtual {v0, v2, v6, v3}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v5, v3}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     .line 450
     :pswitch_73
     new-instance v3, Lio/sentry/d;
 
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 451
-    invoke-direct {v3, v5}, Lio/sentry/d;-><init>(I)V
+    invoke-direct {v3, v9}, Lio/sentry/d;-><init>(I)V
 
     .line 452
-    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->H(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/ArrayList;
+    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->Y(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/ArrayList;
 
     move-result-object v3
 
@@ -7040,13 +7085,13 @@
     .line 454
     invoke-virtual {v7, v3}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_74
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 455
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7055,13 +7100,13 @@
     .line 456
     iput-object v3, v1, Lio/sentry/g1;->B:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_75
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 457
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7070,13 +7115,13 @@
     .line 458
     iput-object v3, v1, Lio/sentry/g1;->n:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_76
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 459
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7085,13 +7130,13 @@
     .line 460
     iput-object v3, v1, Lio/sentry/g1;->v:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_77
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 461
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7100,13 +7145,13 @@
     .line 462
     iput-object v3, v1, Lio/sentry/g1;->y:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_78
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 463
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7115,13 +7160,13 @@
     .line 464
     iput-object v3, v1, Lio/sentry/g1;->i:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_79
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 465
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7130,13 +7175,13 @@
     .line 466
     iput-object v3, v1, Lio/sentry/g1;->u:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_7a
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 467
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7145,13 +7190,13 @@
     .line 468
     iput-object v3, v1, Lio/sentry/g1;->k:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_7b
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 469
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7160,13 +7205,13 @@
     .line 470
     iput-object v3, v1, Lio/sentry/g1;->h:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_7c
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 471
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7175,13 +7220,13 @@
     .line 472
     iput-object v3, v1, Lio/sentry/g1;->q:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_7d
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 473
-    invoke-virtual/range {p1 .. p2}, Lio/sentry/z0;->k(Lio/sentry/S;)Ljava/util/Date;
+    invoke-virtual/range {p1 .. p2}, Lio/sentry/z0;->x(Lio/sentry/S;)Ljava/util/Date;
 
     move-result-object v3
 
@@ -7190,13 +7235,13 @@
     .line 474
     iput-object v3, v1, Lio/sentry/g1;->z:Ljava/util/Date;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_7e
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 475
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7205,13 +7250,13 @@
     .line 476
     iput-object v3, v1, Lio/sentry/g1;->x:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_7f
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 477
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7220,13 +7265,13 @@
     .line 478
     iput-object v3, v1, Lio/sentry/g1;->t:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_80
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 479
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7235,13 +7280,13 @@
     .line 480
     iput-object v3, v1, Lio/sentry/g1;->s:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_81
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 481
-    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/Object;
+    invoke-virtual {v0}, Lio/sentry/z0;->i0()Ljava/lang/Object;
 
     move-result-object v3
 
@@ -7252,13 +7297,13 @@
     .line 482
     iput-object v3, v1, Lio/sentry/g1;->l:Ljava/util/List;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_82
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 483
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7267,10 +7312,10 @@
     .line 484
     iput-object v3, v1, Lio/sentry/g1;->m:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_83
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 485
     new-instance v3, Lio/sentry/clientreport/a;
@@ -7281,7 +7326,7 @@
     invoke-direct {v3, v7}, Lio/sentry/clientreport/a;-><init>(I)V
 
     .line 487
-    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->a0(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/HashMap;
+    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->b0(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/HashMap;
 
     move-result-object v3
 
@@ -7293,13 +7338,13 @@
     .line 489
     invoke-interface {v7, v3}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_84
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 490
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7308,10 +7353,10 @@
     .line 491
     iput-object v3, v1, Lio/sentry/g1;->r:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_85
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 492
     invoke-virtual {v0}, Lio/sentry/z0;->j()Ljava/lang/Boolean;
@@ -7328,13 +7373,13 @@
     .line 494
     iput-boolean v3, v1, Lio/sentry/g1;->j:Z
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_86
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 495
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7343,13 +7388,13 @@
     .line 496
     iput-object v3, v1, Lio/sentry/g1;->f:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_87
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 497
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7358,13 +7403,13 @@
     .line 498
     iput-object v3, v1, Lio/sentry/g1;->g:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_88
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 499
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7373,13 +7418,13 @@
     .line 500
     iput-object v3, v1, Lio/sentry/g1;->w:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_89
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 501
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7388,13 +7433,13 @@
     .line 502
     iput-object v3, v1, Lio/sentry/g1;->d:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_8a
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 503
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7403,13 +7448,13 @@
     .line 504
     iput-object v3, v1, Lio/sentry/g1;->o:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_8b
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 505
-    invoke-virtual {v0}, Lio/sentry/z0;->D()Ljava/lang/Integer;
+    invoke-virtual {v0}, Lio/sentry/z0;->P()Ljava/lang/Integer;
 
     move-result-object v3
 
@@ -7423,13 +7468,13 @@
     .line 507
     iput v3, v1, Lio/sentry/g1;->c:I
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     :pswitch_8c
-    const/4 v5, 0x4
+    const/4 v9, 0x4
 
     .line 508
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7438,11 +7483,11 @@
     .line 509
     iput-object v3, v1, Lio/sentry/g1;->e:Ljava/lang/String;
 
-    goto/16 :goto_3a
+    goto/16 :goto_3d
 
     .line 510
     :cond_d0
-    iput-object v6, v1, Lio/sentry/g1;->C:Ljava/util/concurrent/ConcurrentHashMap;
+    iput-object v5, v1, Lio/sentry/g1;->C:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 511
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
@@ -7463,12 +7508,12 @@
 
     invoke-direct {v1, v4}, Lio/sentry/e1;-><init>(Lio/sentry/protocol/t;)V
 
-    move-object v6, v3
+    move-object v5, v3
 
     .line 515
     :cond_d1
-    :goto_3d
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    :goto_40
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v3
 
@@ -7477,7 +7522,7 @@
     if-ne v3, v4, :cond_d4
 
     .line 516
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7492,18 +7537,18 @@
 
     if-nez v4, :cond_d3
 
-    if-nez v6, :cond_d2
+    if-nez v5, :cond_d2
 
     .line 518
-    new-instance v6, Ljava/util/concurrent/ConcurrentHashMap;
+    new-instance v5, Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-direct {v6}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+    invoke-direct {v5}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
 
     .line 519
     :cond_d2
-    invoke-virtual {v0, v2, v6, v3}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v5, v3}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
-    goto :goto_3d
+    goto :goto_40
 
     .line 520
     :cond_d3
@@ -7515,7 +7560,7 @@
     invoke-direct {v3, v8}, Lio/sentry/clientreport/a;-><init>(I)V
 
     .line 522
-    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -7526,11 +7571,11 @@
     .line 523
     iput-object v3, v1, Lio/sentry/e1;->a:Lio/sentry/protocol/t;
 
-    goto :goto_3d
+    goto :goto_40
 
     .line 524
     :cond_d4
-    iput-object v6, v1, Lio/sentry/e1;->b:Ljava/util/concurrent/ConcurrentHashMap;
+    iput-object v5, v1, Lio/sentry/e1;->b:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 525
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
@@ -7538,9 +7583,13 @@
     return-object v1
 
     :pswitch_8e
-    move v5, v14
+    move v3, v15
 
-    move v11, v15
+    move v15, v6
+
+    move v6, v3
+
+    move v9, v14
 
     const/4 v3, 0x0
 
@@ -7548,16 +7597,14 @@
 
     const/16 v22, 0x9
 
-    move v15, v6
-
     .line 526
     invoke-virtual {v0}, Lio/sentry/z0;->e()V
 
     .line 527
-    new-instance v23, Lio/sentry/d1;
+    new-instance v24, Lio/sentry/d1;
 
     .line 528
-    sget-object v24, Lio/sentry/protocol/t;->b:Lio/sentry/protocol/t;
+    sget-object v25, Lio/sentry/protocol/t;->b:Lio/sentry/protocol/t;
 
     new-instance v1, Ljava/io/File;
 
@@ -7565,37 +7612,37 @@
 
     invoke-direct {v1, v4}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    new-instance v27, Ljava/util/HashMap;
+    new-instance v28, Ljava/util/HashMap;
 
-    invoke-direct/range {v27 .. v27}, Ljava/util/HashMap;-><init>()V
+    invoke-direct/range {v28 .. v28}, Ljava/util/HashMap;-><init>()V
 
-    const-wide/16 v9, 0x0
+    const-wide/16 v4, 0x0
 
     .line 529
-    invoke-static {v9, v10}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
+    invoke-static {v4, v5}, Ljava/lang/Double;->valueOf(D)Ljava/lang/Double;
 
-    move-result-object v28
+    move-result-object v29
 
     .line 530
     invoke-static {}, Lio/sentry/o2;->empty()Lio/sentry/o2;
 
-    move-result-object v29
+    move-result-object v30
 
-    move-object/from16 v25, v24
+    move-object/from16 v26, v25
 
-    move-object/from16 v26, v1
+    move-object/from16 v27, v1
 
     .line 531
-    invoke-direct/range {v23 .. v29}, Lio/sentry/d1;-><init>(Lio/sentry/protocol/t;Lio/sentry/protocol/t;Ljava/io/File;Ljava/util/Map;Ljava/lang/Double;Lio/sentry/o2;)V
+    invoke-direct/range {v24 .. v30}, Lio/sentry/d1;-><init>(Lio/sentry/protocol/t;Lio/sentry/protocol/t;Ljava/io/File;Ljava/util/Map;Ljava/lang/Double;Lio/sentry/o2;)V
 
-    move-object/from16 v1, v23
+    move-object/from16 v1, v24
 
-    move-object v6, v3
+    move-object v5, v3
 
     .line 532
     :cond_d5
-    :goto_3e
-    invoke-virtual {v0}, Lio/sentry/z0;->o0()Lio/sentry/vendor/gson/stream/b;
+    :goto_41
+    invoke-virtual {v0}, Lio/sentry/z0;->p0()Lio/sentry/vendor/gson/stream/b;
 
     move-result-object v3
 
@@ -7604,7 +7651,7 @@
     if-ne v3, v4, :cond_e5
 
     .line 533
-    invoke-virtual {v0}, Lio/sentry/z0;->d0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->e0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7617,10 +7664,10 @@
 
     sparse-switch v4, :sswitch_data_e
 
-    :goto_3f
-    move/from16 v4, v19
+    :goto_42
+    move/from16 v23, v20
 
-    goto/16 :goto_40
+    goto/16 :goto_43
 
     :sswitch_75
     const-string v4, "chunk_id"
@@ -7631,12 +7678,12 @@
 
     if-nez v4, :cond_d6
 
-    goto :goto_3f
+    goto :goto_42
 
     :cond_d6
-    const/16 v4, 0xa
+    const/16 v23, 0xa
 
-    goto/16 :goto_40
+    goto/16 :goto_43
 
     :sswitch_76
     const-string v4, "sampled_profile"
@@ -7647,12 +7694,12 @@
 
     if-nez v4, :cond_d7
 
-    goto :goto_3f
+    goto :goto_42
 
     :cond_d7
-    move/from16 v4, v22
+    move/from16 v23, v22
 
-    goto/16 :goto_40
+    goto/16 :goto_43
 
     :sswitch_77
     const-string v4, "platform"
@@ -7663,12 +7710,12 @@
 
     if-nez v4, :cond_d8
 
-    goto :goto_3f
+    goto :goto_42
 
     :cond_d8
-    const/16 v4, 0x8
+    const/16 v23, 0x8
 
-    goto/16 :goto_40
+    goto/16 :goto_43
 
     :sswitch_78
     const-string v4, "client_sdk"
@@ -7679,12 +7726,12 @@
 
     if-nez v4, :cond_d9
 
-    goto :goto_3f
+    goto :goto_42
 
     :cond_d9
-    const/4 v4, 0x7
+    const/16 v23, 0x7
 
-    goto :goto_40
+    goto :goto_43
 
     :sswitch_79
     invoke-virtual {v3, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -7693,12 +7740,12 @@
 
     if-nez v4, :cond_da
 
-    goto :goto_3f
+    goto :goto_42
 
     :cond_da
-    move/from16 v4, v16
+    move/from16 v23, v16
 
-    goto :goto_40
+    goto :goto_43
 
     :sswitch_7a
     const-string v4, "version"
@@ -7709,12 +7756,12 @@
 
     if-nez v4, :cond_db
 
-    goto :goto_3f
+    goto :goto_42
 
     :cond_db
-    move/from16 v4, v17
+    move/from16 v23, v17
 
-    goto :goto_40
+    goto :goto_43
 
     :sswitch_7b
     const-string v4, "profiler_id"
@@ -7725,12 +7772,12 @@
 
     if-nez v4, :cond_dc
 
-    goto :goto_3f
+    goto :goto_42
 
     :cond_dc
-    move v4, v5
+    move/from16 v23, v9
 
-    goto :goto_40
+    goto :goto_43
 
     :sswitch_7c
     invoke-virtual {v3, v12}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -7739,12 +7786,12 @@
 
     if-nez v4, :cond_dd
 
-    goto :goto_3f
+    goto :goto_42
 
     :cond_dd
-    move v4, v15
+    move/from16 v23, v15
 
-    goto :goto_40
+    goto :goto_43
 
     :sswitch_7d
     invoke-virtual {v3, v8}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
@@ -7753,12 +7800,12 @@
 
     if-nez v4, :cond_de
 
-    goto :goto_3f
+    goto :goto_42
 
     :cond_de
-    const/4 v4, 0x2
+    const/16 v23, 0x2
 
-    goto :goto_40
+    goto :goto_43
 
     :sswitch_7e
     const-string v4, "measurements"
@@ -7769,12 +7816,12 @@
 
     if-nez v4, :cond_df
 
-    goto :goto_3f
+    goto :goto_42
 
     :cond_df
-    move v4, v14
+    move/from16 v23, v14
 
-    goto :goto_40
+    goto :goto_43
 
     :sswitch_7f
     const-string v4, "debug_meta"
@@ -7785,38 +7832,38 @@
 
     if-nez v4, :cond_e0
 
-    goto :goto_3f
+    goto/16 :goto_42
 
     :cond_e0
-    move v4, v11
+    move/from16 v23, v6
 
-    :goto_40
-    packed-switch v4, :pswitch_data_11
+    :goto_43
+    packed-switch v23, :pswitch_data_11
 
-    if-nez v6, :cond_e1
+    if-nez v5, :cond_e1
 
     .line 535
-    new-instance v6, Ljava/util/concurrent/ConcurrentHashMap;
+    new-instance v5, Ljava/util/concurrent/ConcurrentHashMap;
 
-    invoke-direct {v6}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
+    invoke-direct {v5}, Ljava/util/concurrent/ConcurrentHashMap;-><init>()V
 
     .line 536
     :cond_e1
-    invoke-virtual {v0, v2, v6, v3}, Lio/sentry/z0;->m0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
+    invoke-virtual {v0, v2, v5, v3}, Lio/sentry/z0;->n0(Lio/sentry/S;Ljava/util/AbstractMap;Ljava/lang/String;)V
 
-    goto :goto_41
+    goto :goto_44
 
     .line 537
     :pswitch_8f
     new-instance v3, Lio/sentry/clientreport/a;
 
-    const/16 v4, 0x16
+    const/16 v11, 0x16
 
     .line 538
-    invoke-direct {v3, v4}, Lio/sentry/clientreport/a;-><init>(I)V
+    invoke-direct {v3, v11}, Lio/sentry/clientreport/a;-><init>(I)V
 
     .line 539
-    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -7828,20 +7875,19 @@
     iput-object v3, v1, Lio/sentry/d1;->c:Lio/sentry/protocol/t;
 
     :cond_e2
-    :goto_41
-    const/16 v4, 0x16
+    :goto_44
+    const/16 v4, 0x8
 
-    :cond_e3
-    :goto_42
-    const/16 v9, 0x8
+    const/16 v11, 0x16
 
+    :goto_45
     const/4 v13, 0x2
 
-    goto/16 :goto_3e
+    goto/16 :goto_41
 
     .line 541
     :pswitch_90
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7850,11 +7896,11 @@
     .line 542
     iput-object v3, v1, Lio/sentry/d1;->l:Ljava/lang/String;
 
-    goto :goto_41
+    goto :goto_44
 
     .line 543
     :pswitch_91
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7863,7 +7909,7 @@
     .line 544
     iput-object v3, v1, Lio/sentry/d1;->f:Ljava/lang/String;
 
-    goto :goto_41
+    goto :goto_44
 
     .line 545
     :pswitch_92
@@ -7875,7 +7921,7 @@
     invoke-direct {v3, v4}, Lio/sentry/clientreport/a;-><init>(I)V
 
     .line 547
-    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -7886,11 +7932,11 @@
     .line 548
     iput-object v3, v1, Lio/sentry/d1;->d:Lio/sentry/protocol/r;
 
-    goto :goto_41
+    goto :goto_44
 
     .line 549
     :pswitch_93
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7899,11 +7945,11 @@
     .line 550
     iput-object v3, v1, Lio/sentry/d1;->g:Ljava/lang/String;
 
-    goto :goto_41
+    goto :goto_44
 
     .line 551
     :pswitch_94
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7912,19 +7958,19 @@
     .line 552
     iput-object v3, v1, Lio/sentry/d1;->i:Ljava/lang/String;
 
-    goto :goto_41
+    goto :goto_44
 
     .line 553
     :pswitch_95
     new-instance v3, Lio/sentry/clientreport/a;
 
-    const/16 v4, 0x16
+    const/16 v11, 0x16
 
     .line 554
-    invoke-direct {v3, v4}, Lio/sentry/clientreport/a;-><init>(I)V
+    invoke-direct {v3, v11}, Lio/sentry/clientreport/a;-><init>(I)V
 
     .line 555
-    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -7935,13 +7981,17 @@
     .line 556
     iput-object v3, v1, Lio/sentry/d1;->b:Lio/sentry/protocol/t;
 
-    goto :goto_42
+    :cond_e3
+    :goto_46
+    const/16 v4, 0x8
+
+    goto :goto_45
 
     :pswitch_96
-    const/16 v4, 0x16
+    const/16 v11, 0x16
 
     .line 557
-    invoke-virtual {v0}, Lio/sentry/z0;->w()Ljava/lang/Double;
+    invoke-virtual {v0}, Lio/sentry/z0;->D()Ljava/lang/Double;
 
     move-result-object v3
 
@@ -7950,18 +8000,18 @@
     .line 558
     invoke-virtual {v3}, Ljava/lang/Double;->doubleValue()D
 
-    move-result-wide v9
+    move-result-wide v3
 
     .line 559
-    iput-wide v9, v1, Lio/sentry/d1;->j:D
+    iput-wide v3, v1, Lio/sentry/d1;->j:D
 
-    goto :goto_42
+    goto :goto_46
 
     :pswitch_97
-    const/16 v4, 0x16
+    const/16 v11, 0x16
 
     .line 560
-    invoke-virtual {v0}, Lio/sentry/z0;->l0()Ljava/lang/String;
+    invoke-virtual {v0}, Lio/sentry/z0;->m0()Ljava/lang/String;
 
     move-result-object v3
 
@@ -7970,10 +8020,10 @@
     .line 561
     iput-object v3, v1, Lio/sentry/d1;->h:Ljava/lang/String;
 
-    goto :goto_42
+    goto :goto_46
 
     :pswitch_98
-    const/16 v4, 0x16
+    const/16 v11, 0x16
 
     .line 562
     new-instance v3, Lio/sentry/clientreport/a;
@@ -7984,38 +8034,38 @@
     invoke-direct {v3, v13}, Lio/sentry/clientreport/a;-><init>(I)V
 
     .line 564
-    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->a0(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/HashMap;
+    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->b0(Lio/sentry/S;Lio/sentry/q0;)Ljava/util/HashMap;
 
     move-result-object v3
 
     if-eqz v3, :cond_e4
 
     .line 565
-    iget-object v9, v1, Lio/sentry/d1;->e:Ljava/util/Map;
+    iget-object v4, v1, Lio/sentry/d1;->e:Ljava/util/Map;
 
     .line 566
-    invoke-interface {v9, v3}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
+    invoke-interface {v4, v3}, Ljava/util/Map;->putAll(Ljava/util/Map;)V
 
     :cond_e4
-    const/16 v9, 0x8
+    const/16 v4, 0x8
 
-    goto/16 :goto_3e
+    goto/16 :goto_41
 
     :pswitch_99
-    const/16 v4, 0x16
+    const/16 v11, 0x16
 
     const/4 v13, 0x2
 
     .line 567
     new-instance v3, Lio/sentry/clientreport/a;
 
-    const/16 v9, 0x8
+    const/16 v4, 0x8
 
     .line 568
-    invoke-direct {v3, v9}, Lio/sentry/clientreport/a;-><init>(I)V
+    invoke-direct {v3, v4}, Lio/sentry/clientreport/a;-><init>(I)V
 
     .line 569
-    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->f0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
+    invoke-virtual {v0, v2, v3}, Lio/sentry/z0;->k0(Lio/sentry/S;Lio/sentry/q0;)Ljava/lang/Object;
 
     move-result-object v3
 
@@ -8026,11 +8076,11 @@
     .line 570
     iput-object v3, v1, Lio/sentry/d1;->a:Lio/sentry/protocol/d;
 
-    goto/16 :goto_3e
+    goto/16 :goto_41
 
     .line 571
     :cond_e5
-    iput-object v6, v1, Lio/sentry/d1;->m:Ljava/util/concurrent/ConcurrentHashMap;
+    iput-object v5, v1, Lio/sentry/d1;->m:Ljava/util/concurrent/ConcurrentHashMap;
 
     .line 572
     invoke-virtual {v0}, Lio/sentry/z0;->g()V
@@ -8044,8 +8094,6 @@
     move-result-object v0
 
     return-object v0
-
-    nop
 
     :pswitch_data_0
     .packed-switch 0x0

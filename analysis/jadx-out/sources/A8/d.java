@@ -1,21 +1,21 @@
 package A8;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d extends c {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ int f1264c;
+    public final /* synthetic */ int f1263c;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ d(String str, int i10) {
+    public /* synthetic */ d(String str, int i7) {
         super(str, 0);
-        this.f1264c = i10;
+        this.f1263c = i7;
     }
 
     @Override // A8.c
     public final Object c(String str) {
-        switch (this.f1264c) {
+        switch (this.f1263c) {
             case 0:
                 if (str != null) {
                     return Float.valueOf(Float.parseFloat(str));
@@ -38,7 +38,7 @@ public final class d extends c {
 
     @Override // A8.c
     public final String d(Object obj) {
-        switch (this.f1264c) {
+        switch (this.f1263c) {
             case 0:
                 Float f10 = (Float) obj;
                 if (f10 != null) {

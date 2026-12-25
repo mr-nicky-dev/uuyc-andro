@@ -1,6 +1,6 @@
 .class public final Li0/i;
 .super LS0/o;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lq1/x;
@@ -383,7 +383,7 @@
     return-wide p1
 .end method
 
-.method public final b(Lo1/S;Lo1/O;J)Lo1/Q;
+.method public final a(Lo1/S;Lo1/O;J)Lo1/Q;
     .locals 7
 
     .line 1
@@ -885,7 +885,7 @@
 
     .line 231
     :cond_13
-    invoke-interface {p2, p3, p4}, Lo1/O;->B(J)Lo1/c0;
+    invoke-interface {p2, p3, p4}, Lo1/O;->w(J)Lo1/c0;
 
     .line 232
     .line 233
@@ -913,11 +913,11 @@
     .line 243
     .line 244
     .line 245
-    sget-object p2, Lze/t;->a:Lze/t;
+    sget-object p2, LBe/u;->a:LBe/u;
 
     .line 246
     .line 247
-    invoke-interface {p1, p3, p4, p2, v0}, Lo1/S;->F(IILjava/util/Map;LNe/d;)Lo1/Q;
+    invoke-interface {p1, p3, p4, p2, v0}, Lo1/S;->I(IILjava/util/Map;LPe/d;)Lo1/Q;
 
     .line 248
     .line 249
@@ -963,7 +963,7 @@
 
     .line 15
     :cond_0
-    invoke-interface {p2, p3}, Lo1/O;->u(I)I
+    invoke-interface {p2, p3}, Lo1/O;->q(I)I
 
     .line 16
     .line 17
@@ -974,7 +974,7 @@
     return p1
 .end method
 
-.method public final g(Lq1/P;Lo1/O;I)I
+.method public final h(Lq1/P;Lo1/O;I)I
     .locals 0
 
     .line 1
@@ -1055,7 +1055,7 @@
 
     .line 15
     :cond_0
-    invoke-interface {p2, p3}, Lo1/O;->s(I)I
+    invoke-interface {p2, p3}, Lo1/O;->n(I)I
 
     .line 16
     .line 17
@@ -1066,7 +1066,7 @@
     return p1
 .end method
 
-.method public final w(Lq1/P;Lo1/O;I)I
+.method public final y(Lq1/P;Lo1/O;I)I
     .locals 0
 
     .line 1

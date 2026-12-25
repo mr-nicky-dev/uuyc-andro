@@ -1,66 +1,66 @@
 package F0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class D extends Q0.A {
+public final class D extends Q0.B {
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public static final Object f5327h = new Object();
+    public static final Object f6018h = new Object();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public long f5328c;
+    public long f6019c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f5329d;
+    public int f6020d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public X.G f5330e;
+    public X.G f6021e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public Object f5331f;
+    public Object f6022f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public int f5332g;
+    public int f6023g;
 
     public D(long j) {
         super(j);
-        X.G g10 = X.O.f15067a;
-        Oe.k.c(g10, "null cannot be cast to non-null type androidx.collection.ObjectIntMap<K of androidx.collection.ObjectIntMapKt.emptyObjectIntMap>");
-        this.f5330e = g10;
-        this.f5331f = f5327h;
+        X.G g10 = X.O.f15326a;
+        Qe.k.c(g10, "null cannot be cast to non-null type androidx.collection.ObjectIntMap<K of androidx.collection.ObjectIntMapKt.emptyObjectIntMap>");
+        this.f6021e = g10;
+        this.f6022f = f6018h;
     }
 
-    @Override // Q0.A
-    public final void a(Q0.A a10) {
-        Oe.k.c(a10, "null cannot be cast to non-null type androidx.compose.runtime.DerivedSnapshotState.ResultRecord<T of androidx.compose.runtime.DerivedSnapshotState.ResultRecord>");
-        D d9 = (D) a10;
-        this.f5330e = d9.f5330e;
-        this.f5331f = d9.f5331f;
-        this.f5332g = d9.f5332g;
+    @Override // Q0.B
+    public final void a(Q0.B b4) {
+        Qe.k.c(b4, "null cannot be cast to non-null type androidx.compose.runtime.DerivedSnapshotState.ResultRecord<T of androidx.compose.runtime.DerivedSnapshotState.ResultRecord>");
+        D d9 = (D) b4;
+        this.f6021e = d9.f6021e;
+        this.f6022f = d9.f6022f;
+        this.f6023g = d9.f6023g;
     }
 
-    @Override // Q0.A
-    public final Q0.A b(long j) {
+    @Override // Q0.B
+    public final Q0.B b(long j) {
         return new D(j);
     }
 
     public final boolean c(E e5, Q0.g gVar) {
         boolean z;
         boolean z2;
-        Object obj = Q0.m.f11452c;
+        Object obj = Q0.n.f11474c;
         synchronized (obj) {
             z = true;
-            z2 = (this.f5328c == gVar.g() && this.f5329d == gVar.h()) ? false : true;
+            z2 = (this.f6019c == gVar.g() && this.f6020d == gVar.h()) ? false : true;
         }
-        if (this.f5331f == f5327h || (z2 && this.f5332g != d(e5, gVar))) {
+        if (this.f6022f == f6018h || (z2 && this.f6023g != d(e5, gVar))) {
             z = false;
         }
         if (!z || !z2) {
             return z;
         }
         synchronized (obj) {
-            this.f5328c = gVar.g();
-            this.f5329d = gVar.h();
+            this.f6019c = gVar.g();
+            this.f6020d = gVar.h();
         }
         return z;
     }
@@ -70,106 +70,106 @@ public final class D extends Q0.A {
         X.G g10;
         int iIdentityHashCode;
         Object[] objArr;
+        int i7;
         int i10;
-        int i11;
         long[] jArr;
+        int i11;
         int i12;
         int i13;
-        int i14;
-        Q0.A aG;
-        synchronized (Q0.m.f11452c) {
-            g10 = this.f5330e;
+        Q0.B bG;
+        synchronized (Q0.n.f11474c) {
+            g10 = this.f6021e;
         }
-        int i15 = 7;
-        if (g10.f15038e == 0) {
+        int i14 = 7;
+        if (g10.f15297e == 0) {
             return 7;
         }
         H0.e eVarC = androidx.compose.runtime.d.c();
-        Object[] objArr2 = eVarC.f6898a;
-        int i16 = eVarC.f6900c;
-        for (int i17 = 0; i17 < i16; i17++) {
-            ((C0455p) objArr2[i17]).b();
+        Object[] objArr2 = eVarC.f7373a;
+        int i15 = eVarC.f7375c;
+        for (int i16 = 0; i16 < i15; i16++) {
+            ((C0493p) objArr2[i16]).b();
         }
         try {
-            Object[] objArr3 = g10.f15035b;
-            int[] iArr = g10.f15036c;
-            long[] jArr2 = g10.f15034a;
+            Object[] objArr3 = g10.f15294b;
+            int[] iArr = g10.f15295c;
+            long[] jArr2 = g10.f15293a;
             int length = jArr2.length - 2;
             if (length >= 0) {
                 iIdentityHashCode = 7;
-                int i18 = 0;
+                int i17 = 0;
                 while (true) {
-                    long j = jArr2[i18];
-                    if ((((~j) << i15) & j & (-9187201950435737472L)) != -9187201950435737472L) {
-                        int i19 = 8;
-                        int i20 = 8 - ((~(i18 - length)) >>> 31);
-                        int i21 = 0;
-                        while (i21 < i20) {
+                    long j = jArr2[i17];
+                    if ((((~j) << i14) & j & (-9187201950435737472L)) != -9187201950435737472L) {
+                        int i18 = 8;
+                        int i19 = 8 - ((~(i17 - length)) >>> 31);
+                        int i20 = 0;
+                        while (i20 < i19) {
                             if ((j & 255) < 128) {
-                                int i22 = (i18 << 3) + i21;
-                                Object obj = objArr3[i22];
-                                i13 = i15;
-                                int i23 = iArr[i22];
-                                i14 = i19;
-                                Q0.y yVar = (Q0.y) obj;
-                                if (i23 == 1) {
-                                    if (yVar instanceof E) {
+                                int i21 = (i17 << 3) + i20;
+                                Object obj = objArr3[i21];
+                                i12 = i14;
+                                int i22 = iArr[i21];
+                                i13 = i18;
+                                Q0.z zVar = (Q0.z) obj;
+                                if (i22 == 1) {
+                                    if (zVar instanceof E) {
                                         try {
-                                            E e8 = (E) yVar;
-                                            aG = e8.g((D) Q0.m.j(e8.f5357d, gVar), gVar, false, e8.f5355b);
+                                            E e8 = (E) zVar;
+                                            bG = e8.g((D) Q0.n.j(e8.f6048d, gVar), gVar, false, e8.f6046b);
                                         } catch (Throwable th) {
                                             th = th;
-                                            Object[] objArr4 = eVarC.f6898a;
-                                            int i24 = eVarC.f6900c;
-                                            for (int i25 = 0; i25 < i24; i25++) {
-                                                ((C0455p) objArr4[i25]).a();
+                                            Object[] objArr4 = eVarC.f7373a;
+                                            int i23 = eVarC.f7375c;
+                                            for (int i24 = 0; i24 < i23; i24++) {
+                                                ((C0493p) objArr4[i24]).a();
                                             }
                                             throw th;
                                         }
                                     } else {
-                                        aG = Q0.m.j(yVar.a(), gVar);
+                                        bG = Q0.n.j(zVar.a(), gVar);
                                     }
-                                    iIdentityHashCode = (((iIdentityHashCode * 31) + System.identityHashCode(aG)) * 31) + Long.hashCode(aG.f11395a);
+                                    iIdentityHashCode = (((iIdentityHashCode * 31) + System.identityHashCode(bG)) * 31) + Long.hashCode(bG.f11419a);
                                 }
                             } else {
-                                i13 = i15;
-                                i14 = i19;
+                                i12 = i14;
+                                i13 = i18;
                             }
-                            j >>= i14;
-                            i21++;
-                            i15 = i13;
+                            j >>= i13;
+                            i20++;
+                            i14 = i12;
                             jArr2 = jArr2;
-                            i19 = i14;
+                            i18 = i13;
                         }
                         jArr = jArr2;
-                        i12 = i15;
-                        if (i20 != i19) {
+                        i11 = i14;
+                        if (i19 != i18) {
                             break;
                         }
                     } else {
                         jArr = jArr2;
-                        i12 = i15;
+                        i11 = i14;
                     }
-                    if (i18 != length) {
-                        i18++;
-                        i15 = i12;
+                    if (i17 != length) {
+                        i17++;
+                        i14 = i11;
                         jArr2 = jArr;
                     } else {
-                        i15 = iIdentityHashCode;
+                        i14 = iIdentityHashCode;
                     }
                 }
-                objArr = eVarC.f6898a;
-                i10 = eVarC.f6900c;
-                for (i11 = 0; i11 < i10; i11++) {
-                    ((C0455p) objArr[i11]).a();
+                objArr = eVarC.f7373a;
+                i7 = eVarC.f7375c;
+                for (i10 = 0; i10 < i7; i10++) {
+                    ((C0493p) objArr[i10]).a();
                 }
                 return iIdentityHashCode;
             }
-            iIdentityHashCode = i15;
-            objArr = eVarC.f6898a;
-            i10 = eVarC.f6900c;
-            while (i11 < i10) {
-                ((C0455p) objArr[i11]).a();
+            iIdentityHashCode = i14;
+            objArr = eVarC.f7373a;
+            i7 = eVarC.f7375c;
+            while (i10 < i7) {
+                ((C0493p) objArr[i10]).a();
             }
             return iIdentityHashCode;
         } catch (Throwable th2) {

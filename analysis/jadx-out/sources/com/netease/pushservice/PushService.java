@@ -16,7 +16,7 @@ import com.netease.push.utils.PushLog;
 import com.netease.push.utils.PushSetting;
 import com.sensorsdata.analytics.android.sdk.aop.push.PushAutoTrackHelper;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PushService extends Service {
     private static final String TAG = "NGPush_PushService";
@@ -94,8 +94,8 @@ public class PushService extends Service {
     }
 
     @Override // android.app.Service
-    public int onStartCommand(Intent intent, int i10, int i11) {
-        PushAutoTrackHelper.onServiceStartCommand(this, intent, i10, i11);
+    public int onStartCommand(Intent intent, int i7, int i10) {
+        PushAutoTrackHelper.onServiceStartCommand(this, intent, i7, i10);
         String stringExtra = intent.getStringExtra(IdCache.androidIdTag);
         String stringExtra2 = intent.getStringExtra(IdCache.transIdTag);
         String str = TAG;
@@ -124,8 +124,8 @@ public class PushService extends Service {
             }
             PushLog.e(str, "onStartCommand");
             PushLog.d(str, "intent:" + intent);
-            PushLog.d(str, "flags:" + i10);
-            PushLog.d(str, "startId:" + i11);
+            PushLog.d(str, "flags:" + i7);
+            PushLog.d(str, "startId:" + i10);
             PushLog.d(str, "package name:" + getApplicationContext().getPackageName());
             PushLog.d(str, "processCommand:");
             PushServiceHelper.getInstance().processCommand(this, intent);

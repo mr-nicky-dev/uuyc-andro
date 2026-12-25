@@ -1,87 +1,214 @@
-.class public final LK9/c;
+.class public final synthetic LK9/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Landroidx/compose/ui/input/pointer/PointerInputEventHandler;
+.implements LPe/f;
 
 
-# static fields
-.field public static final a:LK9/c;
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:LS8/d;
+
+.field public final synthetic c:Z
+
+.field public final synthetic d:LPe/a;
+
+.field public final synthetic e:LPe/a;
+
+.field public final synthetic f:I
+
+.field public final synthetic g:I
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public synthetic constructor <init>(LS8/d;ZLPe/a;LPe/a;III)V
+    .locals 0
 
     .line 1
-    new-instance v0, LK9/c;
+    iput p7, p0, LK9/c;->a:I
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, LK9/c;->b:LS8/d;
 
     .line 4
     .line 5
-    .line 6
-    sput-object v0, LK9/c;->a:LK9/c;
+    iput-boolean p2, p0, LK9/c;->c:Z
 
+    .line 6
     .line 7
+    iput-object p3, p0, LK9/c;->d:LPe/a;
+
     .line 8
+    .line 9
+    iput-object p4, p0, LK9/c;->e:LPe/a;
+
+    .line 10
+    .line 11
+    iput p5, p0, LK9/c;->f:I
+
+    .line 12
+    .line 13
+    iput p6, p0, LK9/c;->g:I
+
+    .line 14
+    .line 15
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 16
+    .line 17
+    .line 18
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke(Lk1/w;LCe/d;)Ljava/lang/Object;
-    .locals 4
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 8
 
     .line 1
-    new-instance v0, LC9/c;
+    iget v0, p0, LK9/c;->a:I
 
     .line 2
     .line 3
-    const/4 v1, 0x2
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    const/4 v2, 0x5
-
     .line 5
-    const/4 v3, 0x0
-
     .line 6
-    invoke-direct {v0, v1, v3, v2}, LC9/c;-><init>(ILCe/d;I)V
+    move-object v5, p1
 
     .line 7
+    check-cast v5, LF0/q;
+
     .line 8
     .line 9
-    check-cast p1, Lk1/G;
+    check-cast p2, Ljava/lang/Integer;
 
     .line 10
     .line 11
-    invoke-virtual {p1, v0, p2}, Lk1/G;->S0(LNe/f;LCe/d;)Ljava/lang/Object;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 12
     .line 13
     .line 14
-    move-result-object p1
+    iget p1, p0, LK9/c;->f:I
 
     .line 15
-    sget-object p2, LDe/a;->a:LDe/a;
-
     .line 16
+    or-int/lit8 p1, p1, 0x1
+
     .line 17
-    if-ne p1, p2, :cond_0
-
     .line 18
+    invoke-static {p1}, LF0/b;->t(I)I
+
     .line 19
-    return-object p1
-
     .line 20
-    :cond_0
-    sget-object p1, Lye/A;->a:Lye/A;
-
     .line 21
+    move-result v6
+
     .line 22
+    iget-object v1, p0, LK9/c;->b:LS8/d;
+
+    .line 23
+    .line 24
+    iget-boolean v2, p0, LK9/c;->c:Z
+
+    .line 25
+    .line 26
+    iget-object v3, p0, LK9/c;->d:LPe/a;
+
+    .line 27
+    .line 28
+    iget-object v4, p0, LK9/c;->e:LPe/a;
+
+    .line 29
+    .line 30
+    iget v7, p0, LK9/c;->g:I
+
+    .line 31
+    .line 32
+    invoke-static/range {v1 .. v7}, Lp4/g;->a(LS8/d;ZLPe/a;LPe/a;LF0/q;II)V
+
+    .line 33
+    .line 34
+    .line 35
+    :goto_0
+    sget-object p1, LAe/C;->a:LAe/C;
+
+    .line 36
+    .line 37
     return-object p1
+
+    .line 38
+    :pswitch_0
+    move-object v4, p1
+
+    .line 39
+    check-cast v4, LF0/q;
+
+    .line 40
+    .line 41
+    check-cast p2, Ljava/lang/Integer;
+
+    .line 42
+    .line 43
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 44
+    .line 45
+    .line 46
+    iget p1, p0, LK9/c;->f:I
+
+    .line 47
+    .line 48
+    or-int/lit8 p1, p1, 0x1
+
+    .line 49
+    .line 50
+    invoke-static {p1}, LF0/b;->t(I)I
+
+    .line 51
+    .line 52
+    .line 53
+    move-result v5
+
+    .line 54
+    iget-object v0, p0, LK9/c;->b:LS8/d;
+
+    .line 55
+    .line 56
+    iget-boolean v1, p0, LK9/c;->c:Z
+
+    .line 57
+    .line 58
+    iget-object v2, p0, LK9/c;->d:LPe/a;
+
+    .line 59
+    .line 60
+    iget-object v3, p0, LK9/c;->e:LPe/a;
+
+    .line 61
+    .line 62
+    iget v6, p0, LK9/c;->g:I
+
+    .line 63
+    .line 64
+    invoke-static/range {v0 .. v6}, Lp4/g;->a(LS8/d;ZLPe/a;LPe/a;LF0/q;II)V
+
+    .line 65
+    .line 66
+    .line 67
+    goto :goto_0
+
+    .line 68
+    nop
+
+    .line 69
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

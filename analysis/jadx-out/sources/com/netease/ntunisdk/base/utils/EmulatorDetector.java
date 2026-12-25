@@ -1,8 +1,8 @@
 package com.netease.ntunisdk.base.utils;
 
 import A0.AbstractC0055b;
-import F.h;
-import Z.AbstractC0978a;
+import U3.f;
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.os.Build;
 import android.os.Environment;
@@ -11,7 +11,7 @@ import java.io.File;
 import java.io.FileInputStream;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class EmulatorDetector {
     private static final String[] EXT_FILES;
@@ -89,12 +89,12 @@ public final class EmulatorDetector {
 
     private static boolean checkDefaultInstallApk(Context context, String[] strArr) {
         int length = strArr.length;
-        int i10 = 0;
+        int i7 = 0;
         boolean z = false;
-        while (i10 < length) {
+        while (i7 < length) {
             try {
-                UniSdkUtils.d(TAG, "checkDefaultInstallApk packageInfo:".concat(String.valueOf(context.getPackageManager().getPackageInfo(strArr[i10], 0))));
-                i10++;
+                UniSdkUtils.d(TAG, "checkDefaultInstallApk packageInfo:".concat(String.valueOf(context.getPackageManager().getPackageInfo(strArr[i7], 0))));
+                i7++;
                 z = true;
             } catch (Exception e5) {
                 UniSdkUtils.d(TAG, "checkDefaultInstallApk exception:" + e5.getMessage());
@@ -106,7 +106,7 @@ public final class EmulatorDetector {
 
     private static boolean checkFiles(String[] strArr, String str) {
         for (String str2 : strArr) {
-            if (AbstractC0978a.z(str2)) {
+            if (AbstractC0945a.x(str2)) {
                 UniSdkUtils.d(TAG, "Check " + str + " is detected");
                 return true;
             }
@@ -124,14 +124,14 @@ public final class EmulatorDetector {
 
     private static boolean checkQEmuDrivers() {
         File[] fileArr = {new File("/proc/tty/drivers"), new File("/proc/cpuinfo")};
-        for (int i10 = 0; i10 < 2; i10++) {
-            File file = fileArr[i10];
+        for (int i7 = 0; i7 < 2; i7++) {
+            File file = fileArr[i7];
             if (file.exists() && file.canRead()) {
                 byte[] bArr = new byte[1024];
                 try {
-                    FileInputStream fileInputStreamF = h.f(file, new FileInputStream(file));
-                    fileInputStreamF.read(bArr);
-                    fileInputStreamF.close();
+                    FileInputStream fileInputStreamH = f.h(file, new FileInputStream(file));
+                    fileInputStreamH.read(bArr);
+                    fileInputStreamH.close();
                 } catch (Exception e5) {
                     e5.printStackTrace();
                 }
@@ -148,18 +148,18 @@ public final class EmulatorDetector {
     }
 
     private static boolean checkQEmuProps(Context context) {
-        int i10 = 0;
+        int i7 = 0;
         for (Property property : PROPERTIES) {
             String prop = getProp(context, property.name);
             String str = property.seek_value;
             if (str == null && prop != null) {
-                i10++;
+                i7++;
             }
             if (str != null && prop != null && prop.contains(str)) {
-                i10++;
+                i7++;
             }
         }
-        if (i10 < 5) {
+        if (i7 < 5) {
             return false;
         }
         UniSdkUtils.d(TAG, "Check QEmuProps is detected");

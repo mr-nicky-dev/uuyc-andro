@@ -1,6 +1,6 @@
 .class public abstract Lk1/r;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -501,7 +501,7 @@
     return-wide v0
 .end method
 
-.method public static final g(Lk1/k;JLNe/d;Z)V
+.method public static final g(Lk1/k;JLPe/d;Z)V
     .locals 4
 
     .line 1
@@ -521,7 +521,7 @@
 
     .line 8
     .line 9
-    iget-object p0, p0, Lio/sentry/internal/debugmeta/c;->b:Ljava/lang/Object;
+    iget-object p0, p0, Lio/sentry/internal/debugmeta/c;->c:Ljava/lang/Object;
 
     .line 10
     .line 11
@@ -613,7 +613,7 @@
     .line 50
     .line 51
     .line 52
-    invoke-interface {p3, p0}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, p0}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 53
     .line 54

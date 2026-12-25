@@ -15,56 +15,56 @@ import java.net.InetAddress;
 public class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f22695a = "c";
+    private static final String f21926a = "c";
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static Handler f22696b = new Handler(Looper.getMainLooper());
+    private static Handler f21927b = new Handler(Looper.getMainLooper());
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private boolean f22697c;
+    private boolean f21928c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private Context f22698d;
+    private Context f21929d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private ConnectivityManager.NetworkCallback f22699e;
+    private ConnectivityManager.NetworkCallback f21930e;
 
     public c(Context context) {
-        this.f22698d = context;
+        this.f21929d = context;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public int c(String str) {
         try {
             Class<?> cls = Class.forName("android.net.ConnectivityManager");
-            ConnectivityManager connectivityManager = (ConnectivityManager) this.f22698d.getSystemService("connectivity");
+            ConnectivityManager connectivityManager = (ConnectivityManager) this.f21929d.getSystemService("connectivity");
             int iCompareTo = connectivityManager.getNetworkInfo(5).getState().compareTo(NetworkInfo.State.CONNECTED);
             Class cls2 = Integer.TYPE;
             if (iCompareTo != 0) {
                 cls.getMethod("startUsingNetworkFeature", cls2, String.class).invoke(connectivityManager, 0, "enableHIPRI");
-                for (int i10 = 0; i10 < 5; i10++) {
+                for (int i7 = 0; i7 < 5; i7++) {
                     try {
                         if (connectivityManager.getNetworkInfo(5).getState().compareTo(NetworkInfo.State.CONNECTED) == 0) {
                             break;
                         }
                         Thread.sleep(500L);
                     } catch (Throwable th) {
-                        CtAuth.warn(f22695a, "STMN_V4", th);
+                        CtAuth.warn(f21926a, "STMN_V4", th);
                     }
                 }
             }
             boolean zBooleanValue = ((Boolean) cls.getMethod("requestRouteToHost", cls2, cls2).invoke(connectivityManager, 5, Integer.valueOf(a(b(str))))).booleanValue();
-            CtAuth.info(f22695a, "STMN_V4 ：" + zBooleanValue);
+            CtAuth.info(f21926a, "STMN_V4 ：" + zBooleanValue);
             return zBooleanValue ? 0 : -2;
         } catch (Throwable th2) {
-            CtAuth.warn(f22695a, "STMN_V4_T", th2);
+            CtAuth.warn(f21926a, "STMN_V4_T", th2);
             return -1;
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public synchronized boolean d() {
-        return this.f22697c;
+        return this.f21928c;
     }
 
     public static int a(String str) {
@@ -72,7 +72,7 @@ public class c {
             byte[] address = InetAddress.getByName(str).getAddress();
             return (address[0] & 255) | ((address[3] & 255) << 24) | ((address[2] & 255) << 16) | ((address[1] & 255) << 8);
         } catch (Throwable th) {
-            CtAuth.warn(f22695a, "When InetAddress.getByName(),throws exception", th);
+            CtAuth.warn(f21926a, "When InetAddress.getByName(),throws exception", th);
             return -1;
         }
     }
@@ -96,11 +96,11 @@ public class c {
 
     /* JADX INFO: Access modifiers changed from: private */
     public synchronized void c() {
-        this.f22697c = true;
+        this.f21928c = true;
     }
 
     private void b(final b bVar) {
-        f22696b.postDelayed(new Runnable() { // from class: cn.com.chinatelecom.account.api.b.c.1
+        f21927b.postDelayed(new Runnable() { // from class: cn.com.chinatelecom.account.api.b.c.1
             @Override // java.lang.Runnable
             public void run() {
                 if (c.this.d() || bVar == null) {
@@ -115,9 +115,9 @@ public class c {
     @TargetApi(21)
     public void a() {
         try {
-            if (this.f22699e != null) {
-                ((ConnectivityManager) this.f22698d.getSystemService("connectivity")).unregisterNetworkCallback(this.f22699e);
-                this.f22699e = null;
+            if (this.f21930e != null) {
+                ((ConnectivityManager) this.f21929d.getSystemService("connectivity")).unregisterNetworkCallback(this.f21930e);
+                this.f21930e = null;
             }
         } catch (Throwable th) {
             th.printStackTrace();
@@ -129,7 +129,7 @@ public class c {
         final long jCurrentTimeMillis = System.currentTimeMillis();
         try {
             b(bVar);
-            ConnectivityManager connectivityManager = (ConnectivityManager) this.f22698d.getSystemService("connectivity");
+            ConnectivityManager connectivityManager = (ConnectivityManager) this.f21929d.getSystemService("connectivity");
             NetworkRequest.Builder builder = new NetworkRequest.Builder();
             builder.addCapability(12);
             builder.addTransportType(0);
@@ -144,7 +144,7 @@ public class c {
                     bVar.a(network, System.currentTimeMillis() - jCurrentTimeMillis);
                 }
             };
-            this.f22699e = networkCallback;
+            this.f21930e = networkCallback;
             connectivityManager.requestNetwork(networkRequestBuild, networkCallback);
         } catch (Throwable unused) {
             if (d() || bVar == null) {
@@ -163,14 +163,14 @@ public class c {
                 if (iC == 0) {
                     bVar.a(null, System.currentTimeMillis() - jCurrentTimeMillis);
                 } else if (iC == -1) {
-                    c.f22696b.post(new Runnable() { // from class: cn.com.chinatelecom.account.api.b.c.3.1
+                    c.f21927b.post(new Runnable() { // from class: cn.com.chinatelecom.account.api.b.c.3.1
                         @Override // java.lang.Runnable
                         public void run() {
                             bVar.a(System.currentTimeMillis() - jCurrentTimeMillis);
                         }
                     });
                 } else {
-                    c.f22696b.post(new Runnable() { // from class: cn.com.chinatelecom.account.api.b.c.3.2
+                    c.f21927b.post(new Runnable() { // from class: cn.com.chinatelecom.account.api.b.c.3.2
                         @Override // java.lang.Runnable
                         public void run() {
                             bVar.a();

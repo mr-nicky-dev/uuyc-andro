@@ -1,129 +1,209 @@
 .class public final LDe/b;
-.super LEe/g;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# static fields
+.field public static final b:LDe/b;
+
+.field public static final c:LDe/b;
 
 
 # instance fields
-.field public a:I
-
-.field public final synthetic b:LNe/f;
-
-.field public final synthetic c:LCe/d;
+.field public final synthetic a:I
 
 
 # direct methods
-.method public constructor <init>(LCe/d;LCe/d;LNe/f;)V
-    .locals 0
+.method static synthetic constructor <clinit>()V
+    .locals 2
 
     .line 1
-    iput-object p3, p0, LDe/b;->b:LNe/f;
+    new-instance v0, LDe/b;
 
     .line 2
     .line 3
-    iput-object p2, p0, LDe/b;->c:LCe/d;
+    const/4 v1, 0x0
+
+    .line 4
+    invoke-direct {v0, v1}, LDe/b;-><init>(I)V
+
+    .line 5
+    .line 6
+    .line 7
+    sput-object v0, LDe/b;->b:LDe/b;
+
+    .line 8
+    .line 9
+    new-instance v0, LDe/b;
+
+    .line 10
+    .line 11
+    const/4 v1, 0x1
+
+    .line 12
+    invoke-direct {v0, v1}, LDe/b;-><init>(I)V
+
+    .line 13
+    .line 14
+    .line 15
+    sput-object v0, LDe/b;->c:LDe/b;
+
+    .line 16
+    .line 17
+    return-void
+.end method
+
+.method public synthetic constructor <init>(I)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, LDe/b;->a:I
+
+    .line 2
+    .line 3
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {p0, p1}, LEe/g;-><init>(LCe/d;)V
-
     .line 6
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 3
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 1
 
     .line 1
     iget v0, p0, LDe/b;->a:I
 
     .line 2
     .line 3
-    const/4 v1, 0x2
+    packed-switch v0, :pswitch_data_0
 
     .line 4
-    const/4 v2, 0x1
-
     .line 5
-    if-eqz v0, :cond_1
-
     .line 6
+    check-cast p1, Ljava/lang/Comparable;
+
     .line 7
-    if-ne v0, v2, :cond_0
-
     .line 8
+    check-cast p2, Ljava/lang/Comparable;
+
     .line 9
-    iput v1, p0, LDe/b;->a:I
-
     .line 10
-    .line 11
-    invoke-static {p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    const-string v0, "a"
 
+    .line 11
     .line 12
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 13
     .line 14
-    return-object p1
-
     .line 15
-    :cond_0
-    new-instance p1, Ljava/lang/IllegalStateException;
+    const-string v0, "b"
 
     .line 16
     .line 17
-    const-string v0, "This coroutine had already completed"
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
     .line 19
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
     .line 20
+    invoke-interface {p2, p1}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
+
     .line 21
     .line 22
-    throw p1
-
     .line 23
-    :cond_1
-    iput v2, p0, LDe/b;->a:I
+    move-result p1
 
     .line 24
+    return p1
+
     .line 25
-    invoke-static {p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    :pswitch_0
+    check-cast p1, Ljava/lang/Comparable;
 
     .line 26
     .line 27
+    check-cast p2, Ljava/lang/Comparable;
+
     .line 28
-    const-string p1, "null cannot be cast to non-null type kotlin.Function2<R of kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsJvmKt.createCoroutineUnintercepted, kotlin.coroutines.Continuation<T of kotlin.coroutines.intrinsics.IntrinsicsKt__IntrinsicsJvmKt.createCoroutineUnintercepted>, kotlin.Any?>"
-
     .line 29
+    const-string v0, "a"
+
     .line 30
-    iget-object v0, p0, LDe/b;->b:LNe/f;
-
     .line 31
-    .line 32
-    invoke-static {v0, p1}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 32
     .line 33
     .line 34
-    .line 35
-    invoke-static {v1, v0}, LOe/y;->c(ILjava/lang/Object;)V
+    const-string v0, "b"
 
+    .line 35
     .line 36
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 37
     .line 38
-    iget-object p1, p0, LDe/b;->c:LCe/d;
-
     .line 39
-    .line 40
-    invoke-interface {v0, p1, p0}, LNe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, p2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
+    .line 40
     .line 41
     .line 42
+    move-result p1
+
     .line 43
-    move-result-object p1
+    return p1
 
     .line 44
-    return-object p1
+    nop
+
+    .line 45
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final reversed()Ljava/util/Comparator;
+    .locals 1
+
+    .line 1
+    iget v0, p0, LDe/b;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    sget-object v0, LDe/b;->b:LDe/b;
+
+    .line 7
+    .line 8
+    return-object v0
+
+    .line 9
+    :pswitch_0
+    sget-object v0, LDe/b;->c:LDe/b;
+
+    .line 10
+    .line 11
+    return-object v0
+
+    .line 12
+    nop
+
+    .line 13
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

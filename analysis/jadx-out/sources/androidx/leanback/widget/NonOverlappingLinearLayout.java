@@ -6,29 +6,29 @@ import android.view.View;
 import android.widget.LinearLayout;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NonOverlappingLinearLayout extends LinearLayout {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public boolean f19547a;
+    public boolean f20095a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f19548b;
+    public boolean f20096b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final ArrayList f19549c;
+    public final ArrayList f20097c;
 
     public NonOverlappingLinearLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
-        this.f19547a = false;
-        this.f19549c = new ArrayList();
+        this.f20095a = false;
+        this.f20097c = new ArrayList();
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final void focusableViewAvailable(View view) {
         int iIndexOfChild;
-        if (!this.f19548b) {
+        if (!this.f20096b) {
             super.focusableViewAvailable(view);
             return;
         }
@@ -46,7 +46,7 @@ public class NonOverlappingLinearLayout extends LinearLayout {
             }
         }
         if (iIndexOfChild != -1) {
-            ((ArrayList) this.f19549c.get(iIndexOfChild)).add(view);
+            ((ArrayList) this.f20097c.get(iIndexOfChild)).add(view);
         }
     }
 
@@ -69,18 +69,18 @@ public class NonOverlappingLinearLayout extends LinearLayout {
     /* JADX WARN: Code duplicated, block: B:51:0x00a7 A[LOOP:2: B:49:0x00a1->B:51:0x00a7, LOOP_END] */
     /* JADX WARN: Code duplicated, block: B:52:0x00b3  */
     @Override // android.widget.LinearLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) throws Throwable {
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) throws Throwable {
         NonOverlappingLinearLayout nonOverlappingLinearLayout;
         Throwable th;
         boolean z2;
+        int i13;
         int i14;
-        int i15;
-        ArrayList arrayList = this.f19549c;
-        int i16 = 0;
+        ArrayList arrayList = this.f20097c;
+        int i15 = 0;
         try {
-            if (!this.f19547a) {
+            if (!this.f20095a) {
                 z2 = false;
-                this.f19548b = z2;
+                this.f20096b = z2;
                 if (z2) {
                     while (arrayList.size() > getChildCount()) {
                         arrayList.remove(arrayList.size() - 1);
@@ -90,19 +90,19 @@ public class NonOverlappingLinearLayout extends LinearLayout {
                     }
                 }
                 nonOverlappingLinearLayout = this;
-                super.onLayout(z, i10, i11, i12, i13);
-                if (nonOverlappingLinearLayout.f19548b) {
-                    for (i14 = 0; i14 < arrayList.size(); i14++) {
-                        for (i15 = 0; i15 < ((ArrayList) arrayList.get(i14)).size(); i15++) {
-                            super.focusableViewAvailable((View) ((ArrayList) arrayList.get(i14)).get(i15));
+                super.onLayout(z, i7, i10, i11, i12);
+                if (nonOverlappingLinearLayout.f20096b) {
+                    for (i13 = 0; i13 < arrayList.size(); i13++) {
+                        for (i14 = 0; i14 < ((ArrayList) arrayList.get(i13)).size(); i14++) {
+                            super.focusableViewAvailable((View) ((ArrayList) arrayList.get(i13)).get(i14));
                         }
                     }
                 }
-                if (nonOverlappingLinearLayout.f19548b) {
-                    nonOverlappingLinearLayout.f19548b = false;
-                    while (i16 < arrayList.size()) {
-                        ((ArrayList) arrayList.get(i16)).clear();
-                        i16++;
+                if (nonOverlappingLinearLayout.f20096b) {
+                    nonOverlappingLinearLayout.f20096b = false;
+                    while (i15 < arrayList.size()) {
+                        ((ArrayList) arrayList.get(i15)).clear();
+                        i15++;
                     }
                     return;
                 }
@@ -114,7 +114,7 @@ public class NonOverlappingLinearLayout extends LinearLayout {
                 } else {
                     z2 = false;
                 }
-                this.f19548b = z2;
+                this.f20096b = z2;
                 if (z2) {
                     while (arrayList.size() > getChildCount()) {
                         arrayList.remove(arrayList.size() - 1);
@@ -125,19 +125,19 @@ public class NonOverlappingLinearLayout extends LinearLayout {
                 }
                 nonOverlappingLinearLayout = this;
                 try {
-                    super.onLayout(z, i10, i11, i12, i13);
-                    if (nonOverlappingLinearLayout.f19548b) {
-                        while (i14 < arrayList.size()) {
-                            while (i15 < ((ArrayList) arrayList.get(i14)).size()) {
-                                super.focusableViewAvailable((View) ((ArrayList) arrayList.get(i14)).get(i15));
+                    super.onLayout(z, i7, i10, i11, i12);
+                    if (nonOverlappingLinearLayout.f20096b) {
+                        while (i13 < arrayList.size()) {
+                            while (i14 < ((ArrayList) arrayList.get(i13)).size()) {
+                                super.focusableViewAvailable((View) ((ArrayList) arrayList.get(i13)).get(i14));
                             }
                         }
                     }
-                    if (nonOverlappingLinearLayout.f19548b) {
-                        nonOverlappingLinearLayout.f19548b = false;
-                        while (i16 < arrayList.size()) {
-                            ((ArrayList) arrayList.get(i16)).clear();
-                            i16++;
+                    if (nonOverlappingLinearLayout.f20096b) {
+                        nonOverlappingLinearLayout.f20096b = false;
+                        while (i15 < arrayList.size()) {
+                            ((ArrayList) arrayList.get(i15)).clear();
+                            i15++;
                         }
                         return;
                     }
@@ -145,13 +145,13 @@ public class NonOverlappingLinearLayout extends LinearLayout {
                 } catch (Throwable th2) {
                     th = th2;
                     th = th;
-                    if (nonOverlappingLinearLayout.f19548b) {
+                    if (nonOverlappingLinearLayout.f20096b) {
                         throw th;
                     }
-                    nonOverlappingLinearLayout.f19548b = false;
-                    while (i16 < arrayList.size()) {
-                        ((ArrayList) arrayList.get(i16)).clear();
-                        i16++;
+                    nonOverlappingLinearLayout.f20096b = false;
+                    while (i15 < arrayList.size()) {
+                        ((ArrayList) arrayList.get(i15)).clear();
+                        i15++;
                     }
                     throw th;
                 }
@@ -163,18 +163,18 @@ public class NonOverlappingLinearLayout extends LinearLayout {
             th = th4;
             nonOverlappingLinearLayout = this;
         }
-        if (nonOverlappingLinearLayout.f19548b) {
+        if (nonOverlappingLinearLayout.f20096b) {
             throw th;
         }
-        nonOverlappingLinearLayout.f19548b = false;
-        while (i16 < arrayList.size()) {
-            ((ArrayList) arrayList.get(i16)).clear();
-            i16++;
+        nonOverlappingLinearLayout.f20096b = false;
+        while (i15 < arrayList.size()) {
+            ((ArrayList) arrayList.get(i15)).clear();
+            i15++;
         }
         throw th;
     }
 
     public void setFocusableViewAvailableFixEnabled(boolean z) {
-        this.f19547a = z;
+        this.f20095a = z;
     }
 }

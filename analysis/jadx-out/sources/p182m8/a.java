@@ -1,10 +1,11 @@
 package p182m8;
 
-import B.k0;
-import D.C0289b0;
-import D.C0299g0;
+import B.j0;
+import D.C0286b0;
+import D.C0296g0;
 import D.G;
 import D.L;
+import K8.b;
 import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
@@ -21,52 +22,53 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashSet;
 import java.util.Iterator;
-import p291u4.i;
-import p350y4.c;
+import p179m5.f;
+import p292u4.i;
+import p351y4.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a implements Y4.a, c {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static a f41596b;
+    public static a f41413b;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public boolean f41597a;
+    public boolean f41414a;
 
     public a(boolean z) {
-        this.f41597a = z;
+        this.f41414a = z;
     }
 
-    public static G b(G g10) {
-        k0 k0Var = new k0();
-        k0Var.f1832a = g10.f3661c;
-        Iterator it = Collections.unmodifiableList(g10.f3659a).iterator();
+    public static G c(G g10) {
+        j0 j0Var = new j0();
+        j0Var.f1876a = g10.f4024c;
+        Iterator it = Collections.unmodifiableList(g10.f4022a).iterator();
         while (it.hasNext()) {
-            ((HashSet) k0Var.f1834c).add((L) it.next());
+            ((HashSet) j0Var.f1878c).add((L) it.next());
         }
-        k0Var.d(g10.f3660b);
-        C0289b0 c0289b0M = C0289b0.m();
-        c0289b0M.q(p272t.a.a0(CaptureRequest.FLASH_MODE), 0);
-        k0Var.d(new p272t.a(C0299g0.k(c0289b0M)));
-        return k0Var.f();
+        j0Var.c(g10.f4023b);
+        C0286b0 c0286b0K = C0286b0.k();
+        c0286b0K.p(p274t.a.V(CaptureRequest.FLASH_MODE), 0);
+        j0Var.c(new p274t.a(C0296g0.j(c0286b0K)));
+        return j0Var.d();
     }
 
-    public static a c() {
-        if (f41596b == null) {
+    public static a d() {
+        if (f41413b == null) {
             synchronized (a.class) {
                 try {
-                    if (f41596b == null) {
+                    if (f41413b == null) {
                         a aVar = new a();
-                        aVar.f41597a = false;
-                        f41596b = aVar;
+                        aVar.f41414a = false;
+                        f41413b = aVar;
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f41596b;
+        return f41413b;
     }
 
     @Override // Y4.a
@@ -74,8 +76,8 @@ public final class a implements Y4.a, c {
         if (context == null) {
             return null;
         }
-        if (!this.f41597a) {
-            p295u8.a aVar = W4.a.f14827a;
+        if (!this.f41414a) {
+            p296u8.a aVar = W4.a.f14226a;
             Context applicationContext = context.getApplicationContext();
             aVar.getClass();
             boolean z = false;
@@ -87,28 +89,28 @@ public final class a implements Y4.a, c {
             } catch (PackageManager.NameNotFoundException e5) {
                 e5.printStackTrace();
             }
-            Z4.a.f16580b = z;
-            Z4.a.f16579a = true;
-            this.f41597a = true;
+            f.f41390b = z;
+            f.f41389a = true;
+            this.f41414a = true;
         }
-        boolean z2 = Z4.a.f16579a;
+        boolean z2 = f.f41389a;
         if (!z2) {
             throw new RuntimeException("SDK Need Init First!");
         }
-        if (!Z4.a.f16580b) {
+        if (!f.f41390b) {
             return null;
         }
         if (!z2) {
             throw new RuntimeException("SDK Need Init First!");
         }
-        p295u8.a aVar2 = W4.a.f14827a;
+        p296u8.a aVar2 = W4.a.f14226a;
         Context applicationContext2 = context.getApplicationContext();
         synchronized (aVar2) {
             try {
                 if (Looper.myLooper() == Looper.getMainLooper()) {
                     throw new IllegalStateException("Cannot run on MainThread");
                 }
-                if (((U4.c) aVar2.f46996b) != null) {
+                if (((U4.c) aVar2.f47154b) != null) {
                     try {
                         return aVar2.t(applicationContext2);
                     } catch (RemoteException e8) {
@@ -119,16 +121,16 @@ public final class a implements Y4.a, c {
                 Intent intent = new Intent();
                 intent.setComponent(new ComponentName("com.heytap.openid", "com.heytap.openid.IdentifyService"));
                 intent.setAction("action.com.heytap.openid.OPEN_ID_SERVICE");
-                if (applicationContext2.bindService(intent, (K8.c) aVar2.f47000f, 1)) {
-                    synchronized (aVar2.f46999e) {
+                if (applicationContext2.bindService(intent, (b) aVar2.f47158f, 1)) {
+                    synchronized (aVar2.f47157e) {
                         try {
-                            aVar2.f46999e.wait(3000L);
+                            aVar2.f47157e.wait(3000L);
                         } catch (InterruptedException e10) {
                             e10.printStackTrace();
                         }
                     }
                 }
-                if (((U4.c) aVar2.f46996b) == null) {
+                if (((U4.c) aVar2.f47154b) == null) {
                     return "";
                 }
                 try {
@@ -144,8 +146,13 @@ public final class a implements Y4.a, c {
         }
     }
 
-    public boolean d(ArrayList arrayList, boolean z) {
-        if (!this.f41597a || !z) {
+    @Override // p351y4.c
+    public boolean b() {
+        return this.f41414a;
+    }
+
+    public boolean e(ArrayList arrayList, boolean z) {
+        if (!this.f41414a || !z) {
             return false;
         }
         Iterator it = arrayList.iterator();
@@ -158,8 +165,8 @@ public final class a implements Y4.a, c {
         return false;
     }
 
-    public boolean e(ArrayList arrayList, boolean z) {
-        if (!this.f41597a || !z) {
+    public boolean f(ArrayList arrayList, boolean z) {
+        if (!this.f41414a || !z) {
             return false;
         }
         Iterator it = arrayList.iterator();
@@ -172,27 +179,22 @@ public final class a implements Y4.a, c {
         return false;
     }
 
-    @Override // p350y4.c
-    public boolean i(i iVar) {
-        return this.f41597a;
-    }
-
-    @Override // p350y4.c
-    public boolean k() {
-        return this.f41597a;
-    }
-
-    public a(int i10) {
-        switch (i10) {
+    public a(int i7) {
+        switch (i7) {
             case 4:
-                this.f41597a = ((StillCaptureFlashStopRepeatingQuirk) p331x.a.f48108a.d(StillCaptureFlashStopRepeatingQuirk.class)) != null;
+                this.f41414a = ((StillCaptureFlashStopRepeatingQuirk) p330x.a.f48558a.c(StillCaptureFlashStopRepeatingQuirk.class)) != null;
                 break;
             case 5:
-                this.f41597a = p331x.a.f48108a.d(TorchIsClosedAfterImageCapturingQuirk.class) != null;
+                this.f41414a = p330x.a.f48558a.c(TorchIsClosedAfterImageCapturingQuirk.class) != null;
                 break;
             default:
-                this.f41597a = I.a.f7401a.d(SurfaceOrderQuirk.class) != null;
+                this.f41414a = I.a.f7637a.c(SurfaceOrderQuirk.class) != null;
                 break;
         }
+    }
+
+    @Override // p351y4.c
+    public boolean a(i iVar) {
+        return this.f41414a;
     }
 }

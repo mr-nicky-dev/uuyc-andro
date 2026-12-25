@@ -1,6 +1,6 @@
 package io.sentry.android.core;
 
-import B.RunnableC0109c;
+import B.RunnableC0078c;
 import android.app.Activity;
 import android.app.Application;
 import android.os.Build;
@@ -12,16 +12,16 @@ import android.util.SparseIntArray;
 import androidx.core.app.FrameMetricsAggregator;
 import io.sentry.A1;
 import io.sentry.C2;
-import io.sentry.C2019a2;
-import io.sentry.C2109q;
-import io.sentry.C2125v1;
+import io.sentry.C2022a2;
+import io.sentry.C2112q;
+import io.sentry.C2128v1;
 import io.sentry.D0;
 import io.sentry.E2;
-import io.sentry.EnumC2094n0;
+import io.sentry.EnumC2097n0;
 import io.sentry.G1;
-import io.sentry.InterfaceC2066g0;
-import io.sentry.InterfaceC2074i0;
-import io.sentry.InterfaceC2097o0;
+import io.sentry.InterfaceC2069g0;
+import io.sentry.InterfaceC2077i0;
+import io.sentry.InterfaceC2100o0;
 import io.sentry.J2;
 import io.sentry.K2;
 import io.sentry.U1;
@@ -39,107 +39,107 @@ import java.util.concurrent.Future;
 import java.util.concurrent.RejectedExecutionException;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class ActivityLifecycleIntegration implements InterfaceC2097o0, Closeable, Application.ActivityLifecycleCallbacks {
+public final class ActivityLifecycleIntegration implements InterfaceC2100o0, Closeable, Application.ActivityLifecycleCallbacks {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Application f37993a;
+    public final Application f38285a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final F f37994b;
+    public final F f38286b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public C2125v1 f37995c;
+    public C2128v1 f38287c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public SentryAndroidOptions f37996d;
+    public SentryAndroidOptions f38288d;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final boolean f37999g;
-    public InterfaceC2066g0 j;
+    public final boolean f38291g;
+    public InterfaceC2069g0 j;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public final p286u.M f38007q;
+    public final p287u.N f38299q;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public boolean f37997e = false;
+    public boolean f38289e = false;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f37998f = false;
+    public boolean f38290f = false;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public boolean f38000h = false;
+    public boolean f38292h = false;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public io.sentry.F f38001i = null;
+    public io.sentry.F f38293i = null;
     public final WeakHashMap k = new WeakHashMap();
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final WeakHashMap f38002l = new WeakHashMap();
+    public final WeakHashMap f38294l = new WeakHashMap();
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final WeakHashMap f38003m = new WeakHashMap();
+    public final WeakHashMap f38295m = new WeakHashMap();
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public G1 f38004n = new C2019a2(new Date(0), 0);
+    public G1 f38296n = new C2022a2(new Date(0), 0);
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public Future f38005o = null;
+    public Future f38297o = null;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public final WeakHashMap f38006p = new WeakHashMap();
+    public final WeakHashMap f38298p = new WeakHashMap();
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public final io.sentry.util.a f38008r = new io.sentry.util.a();
+    public final io.sentry.util.a f38300r = new io.sentry.util.a();
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public final io.sentry.util.a f38009s = new io.sentry.util.a();
+    public final io.sentry.util.a f38301s = new io.sentry.util.a();
 
-    public ActivityLifecycleIntegration(Application application, F f10, p286u.M m4) {
-        this.f37993a = application;
-        this.f37994b = f10;
-        this.f38007q = m4;
+    public ActivityLifecycleIntegration(Application application, F f10, p287u.N n4) {
+        this.f38285a = application;
+        this.f38286b = f10;
+        this.f38299q = n4;
         if (Build.VERSION.SDK_INT >= 29) {
-            this.f37999g = true;
+            this.f38291g = true;
         }
     }
 
-    public static void d(InterfaceC2066g0 interfaceC2066g0, InterfaceC2066g0 interfaceC2066g1) {
-        if (interfaceC2066g0 == null || interfaceC2066g0.d()) {
+    public static void d(InterfaceC2069g0 interfaceC2069g0, InterfaceC2069g0 interfaceC2069g1) {
+        if (interfaceC2069g0 == null || interfaceC2069g0.d()) {
             return;
         }
-        String description = interfaceC2066g0.getDescription();
+        String description = interfaceC2069g0.getDescription();
         if (description == null || !description.endsWith(" - Deadline Exceeded")) {
-            description = interfaceC2066g0.getDescription() + " - Deadline Exceeded";
+            description = interfaceC2069g0.getDescription() + " - Deadline Exceeded";
         }
-        interfaceC2066g0.l(description);
-        G1 g1T = interfaceC2066g1 != null ? interfaceC2066g1.t() : null;
+        interfaceC2069g0.l(description);
+        G1 g1T = interfaceC2069g1 != null ? interfaceC2069g1.t() : null;
         if (g1T == null) {
-            g1T = interfaceC2066g0.x();
+            g1T = interfaceC2069g0.x();
         }
-        e(interfaceC2066g0, g1T, E2.DEADLINE_EXCEEDED);
+        e(interfaceC2069g0, g1T, E2.DEADLINE_EXCEEDED);
     }
 
-    public static void e(InterfaceC2066g0 interfaceC2066g0, G1 g10, E2 e5) {
-        if (interfaceC2066g0 == null || interfaceC2066g0.d()) {
+    public static void e(InterfaceC2069g0 interfaceC2069g0, G1 g10, E2 e5) {
+        if (interfaceC2069g0 == null || interfaceC2069g0.d()) {
             return;
         }
         if (e5 == null) {
-            e5 = interfaceC2066g0.s() != null ? interfaceC2066g0.s() : E2.OK;
+            e5 = interfaceC2069g0.s() != null ? interfaceC2069g0.s() : E2.OK;
         }
-        interfaceC2066g0.v(e5, g10);
+        interfaceC2069g0.v(e5, g10);
     }
 
     public final void c() {
         Z1 z2;
-        io.sentry.android.core.performance.g gVarA = io.sentry.android.core.performance.f.b().a(this.f37996d);
-        if (gVarA.f38359d != 0) {
-            z2 = new Z1((gVarA.b() ? gVarA.f38357b + gVarA.a() : 0L) * 1000000);
+        io.sentry.android.core.performance.g gVarA = io.sentry.android.core.performance.f.b().a(this.f38288d);
+        if (gVarA.f38651d != 0) {
+            z2 = new Z1((gVarA.b() ? gVarA.f38649b + gVarA.a() : 0L) * 1000000);
         } else {
             z2 = null;
         }
-        if (!this.f37997e || z2 == null) {
+        if (!this.f38289e || z2 == null) {
             return;
         }
         e(this.j, z2, null);
@@ -147,25 +147,25 @@ public final class ActivityLifecycleIntegration implements InterfaceC2097o0, Clo
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
     public final void close() {
-        this.f37993a.unregisterActivityLifecycleCallbacks(this);
-        SentryAndroidOptions sentryAndroidOptions = this.f37996d;
+        this.f38285a.unregisterActivityLifecycleCallbacks(this);
+        SentryAndroidOptions sentryAndroidOptions = this.f38288d;
         if (sentryAndroidOptions != null) {
-            sentryAndroidOptions.getLogger().l(U1.DEBUG, "ActivityLifecycleIntegration removed.", new Object[0]);
+            sentryAndroidOptions.getLogger().k(U1.DEBUG, "ActivityLifecycleIntegration removed.", new Object[0]);
         }
-        p286u.M m4 = this.f38007q;
-        C2109q c2109qA = ((io.sentry.util.a) m4.f46656f).a();
+        p287u.N n4 = this.f38299q;
+        C2112q c2112qA = ((io.sentry.util.a) n4.f46812f).a();
         try {
-            if (m4.j()) {
-                m4.k(new Vb.b(10, m4), "FrameMetricsAggregator.stop");
-                Q4.b bVar = ((FrameMetricsAggregator) m4.f46651a).f18793a;
-                Object obj = bVar.f11589b;
-                bVar.f11589b = new SparseIntArray[9];
+            if (n4.j()) {
+                n4.k(new Xb.b(10, n4), "FrameMetricsAggregator.stop");
+                Q4.b bVar = ((FrameMetricsAggregator) n4.f46807a).f19333a;
+                Object obj = bVar.f11607b;
+                bVar.f11607b = new SparseIntArray[9];
             }
-            ((ConcurrentHashMap) m4.f46653c).clear();
-            c2109qA.close();
+            ((ConcurrentHashMap) n4.f46809c).clear();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -173,55 +173,55 @@ public final class ActivityLifecycleIntegration implements InterfaceC2097o0, Clo
         }
     }
 
-    public final void g(InterfaceC2074i0 interfaceC2074i0, InterfaceC2066g0 interfaceC2066g0, InterfaceC2066g0 interfaceC2066g1) {
-        if (interfaceC2074i0 == null || interfaceC2074i0.d()) {
+    public final void g(InterfaceC2077i0 interfaceC2077i0, InterfaceC2069g0 interfaceC2069g0, InterfaceC2069g0 interfaceC2069g1) {
+        if (interfaceC2077i0 == null || interfaceC2077i0.d()) {
             return;
         }
         E2 e5 = E2.DEADLINE_EXCEEDED;
-        if (interfaceC2066g0 != null && !interfaceC2066g0.d()) {
-            interfaceC2066g0.f(e5);
+        if (interfaceC2069g0 != null && !interfaceC2069g0.d()) {
+            interfaceC2069g0.f(e5);
         }
-        d(interfaceC2066g1, interfaceC2066g0);
-        Future future = this.f38005o;
+        d(interfaceC2069g1, interfaceC2069g0);
+        Future future = this.f38297o;
         if (future != null) {
             future.cancel(false);
-            this.f38005o = null;
+            this.f38297o = null;
         }
-        E2 e2S = interfaceC2074i0.s();
+        E2 e2S = interfaceC2077i0.s();
         if (e2S == null) {
             e2S = E2.OK;
         }
-        interfaceC2074i0.f(e2S);
-        if (this.f37995c != null) {
-            A1.c(new B.C(this, interfaceC2074i0));
+        interfaceC2077i0.f(e2S);
+        if (this.f38287c != null) {
+            A1.c(new B.C(this, interfaceC2077i0));
         }
     }
 
-    public final void i(InterfaceC2066g0 interfaceC2066g0, InterfaceC2066g0 interfaceC2066g1) {
+    public final void h(InterfaceC2069g0 interfaceC2069g0, InterfaceC2069g0 interfaceC2069g1) {
         io.sentry.android.core.performance.f fVarB = io.sentry.android.core.performance.f.b();
-        io.sentry.android.core.performance.g gVar = fVarB.f38346c;
-        io.sentry.android.core.performance.g gVar2 = fVarB.f38347d;
-        if (gVar.b() && gVar.f38359d == 0) {
-            gVar.f38359d = SystemClock.uptimeMillis();
+        io.sentry.android.core.performance.g gVar = fVarB.f38638c;
+        io.sentry.android.core.performance.g gVar2 = fVarB.f38639d;
+        if (gVar.b() && gVar.f38651d == 0) {
+            gVar.f38651d = SystemClock.uptimeMillis();
         }
-        if (gVar2.b() && gVar2.f38359d == 0) {
-            gVar2.f38359d = SystemClock.uptimeMillis();
+        if (gVar2.b() && gVar2.f38651d == 0) {
+            gVar2.f38651d = SystemClock.uptimeMillis();
         }
         c();
-        C2109q c2109qA = this.f38009s.a();
+        C2112q c2112qA = this.f38301s.a();
         try {
-            SentryAndroidOptions sentryAndroidOptions = this.f37996d;
-            if (sentryAndroidOptions != null && interfaceC2066g1 != null) {
-                G1 g1C = sentryAndroidOptions.getDateProvider().c();
-                interfaceC2066g1.q("time_to_initial_display", Long.valueOf(TimeUnit.NANOSECONDS.toMillis(g1C.b(interfaceC2066g1.x()))), D0.MILLISECOND);
-                e(interfaceC2066g1, g1C, null);
-            } else if (interfaceC2066g1 != null && !interfaceC2066g1.d()) {
-                interfaceC2066g1.g();
+            SentryAndroidOptions sentryAndroidOptions = this.f38288d;
+            if (sentryAndroidOptions != null && interfaceC2069g1 != null) {
+                G1 g1B = sentryAndroidOptions.getDateProvider().b();
+                interfaceC2069g1.q("time_to_initial_display", Long.valueOf(TimeUnit.NANOSECONDS.toMillis(g1B.b(interfaceC2069g1.x()))), D0.MILLISECOND);
+                e(interfaceC2069g1, g1B, null);
+            } else if (interfaceC2069g1 != null && !interfaceC2069g1.d()) {
+                interfaceC2069g1.g();
             }
-            c2109qA.close();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -229,38 +229,38 @@ public final class ActivityLifecycleIntegration implements InterfaceC2097o0, Clo
         }
     }
 
-    @Override // io.sentry.InterfaceC2097o0
-    public final void j(o2 o2Var) {
+    @Override // io.sentry.InterfaceC2100o0
+    public final void i(o2 o2Var) {
         SentryAndroidOptions sentryAndroidOptions = o2Var instanceof SentryAndroidOptions ? (SentryAndroidOptions) o2Var : null;
-        p000a.a.y(sentryAndroidOptions, "SentryAndroidOptions is required");
-        this.f37996d = sentryAndroidOptions;
-        this.f37995c = C2125v1.f39257a;
-        this.f37997e = sentryAndroidOptions.isTracingEnabled() && sentryAndroidOptions.isEnableAutoActivityLifecycleTracing();
-        this.f38001i = this.f37996d.getFullyDisplayedReporter();
-        this.f37998f = this.f37996d.isEnableTimeToFullDisplayTracing();
-        this.f37993a.registerActivityLifecycleCallbacks(this);
-        this.f37996d.getLogger().l(U1.DEBUG, "ActivityLifecycleIntegration installed.", new Object[0]);
-        Z4.a.p("ActivityLifecycle");
+        p121i1.c.R(sentryAndroidOptions, "SentryAndroidOptions is required");
+        this.f38288d = sentryAndroidOptions;
+        this.f38287c = C2128v1.f39548a;
+        this.f38289e = sentryAndroidOptions.isTracingEnabled() && sentryAndroidOptions.isEnableAutoActivityLifecycleTracing();
+        this.f38293i = this.f38288d.getFullyDisplayedReporter();
+        this.f38290f = this.f38288d.isEnableTimeToFullDisplayTracing();
+        this.f38285a.registerActivityLifecycleCallbacks(this);
+        this.f38288d.getLogger().k(U1.DEBUG, "ActivityLifecycleIntegration installed.", new Object[0]);
+        p086fb.a.e("ActivityLifecycle");
     }
 
-    public final void k(Activity activity) {
+    public final void j(Activity activity) {
         WeakHashMap weakHashMap;
         WeakHashMap weakHashMap2;
         Boolean boolValueOf;
         Z1 z2;
         G1 g10;
         F0.T t10;
-        InterfaceC2074i0 interfaceC2074i0;
+        InterfaceC2077i0 interfaceC2077i0;
         WeakReference weakReference = new WeakReference(activity);
-        if (this.f37995c != null) {
-            WeakHashMap weakHashMap3 = this.f38006p;
+        if (this.f38287c != null) {
+            WeakHashMap weakHashMap3 = this.f38298p;
             if (weakHashMap3.containsKey(activity)) {
                 return;
             }
-            if (!this.f37997e) {
-                weakHashMap3.put(activity, V0.f37949a);
-                if (this.f37996d.isEnableAutoTraceIdGeneration()) {
-                    this.f37995c.u(new C2020a(12));
+            if (!this.f38289e) {
+                weakHashMap3.put(activity, V0.f38241a);
+                if (this.f38288d.isEnableAutoTraceIdGeneration()) {
+                    this.f38287c.u(new C2023a(12));
                     return;
                 }
                 return;
@@ -268,78 +268,78 @@ public final class ActivityLifecycleIntegration implements InterfaceC2097o0, Clo
             Iterator it = weakHashMap3.entrySet().iterator();
             while (true) {
                 boolean zHasNext = it.hasNext();
-                weakHashMap = this.f38002l;
+                weakHashMap = this.f38294l;
                 weakHashMap2 = this.k;
                 if (!zHasNext) {
                     break;
                 }
                 Map.Entry entry = (Map.Entry) it.next();
-                g((InterfaceC2074i0) entry.getValue(), (InterfaceC2066g0) weakHashMap2.get(entry.getKey()), (InterfaceC2066g0) weakHashMap.get(entry.getKey()));
+                g((InterfaceC2077i0) entry.getValue(), (InterfaceC2069g0) weakHashMap2.get(entry.getKey()), (InterfaceC2069g0) weakHashMap.get(entry.getKey()));
             }
             String simpleName = activity.getClass().getSimpleName();
-            io.sentry.android.core.performance.g gVarA = io.sentry.android.core.performance.f.b().a(this.f37996d);
-            p295u8.a aVar = null;
-            if (((Boolean) E.f38037a.a()).booleanValue() && gVarA.b()) {
-                Z1 z10 = gVarA.b() ? new Z1(gVarA.f38357b * 1000000) : null;
-                boolValueOf = Boolean.valueOf(io.sentry.android.core.performance.f.b().f38344a == io.sentry.android.core.performance.e.COLD);
+            io.sentry.android.core.performance.g gVarA = io.sentry.android.core.performance.f.b().a(this.f38288d);
+            p296u8.a aVar = null;
+            if (((Boolean) E.f38329a.a()).booleanValue() && gVarA.b()) {
+                Z1 z10 = gVarA.b() ? new Z1(gVarA.f38649b * 1000000) : null;
+                boolValueOf = Boolean.valueOf(io.sentry.android.core.performance.f.b().f38636a == io.sentry.android.core.performance.e.COLD);
                 z2 = z10;
             } else {
                 boolValueOf = null;
                 z2 = null;
             }
             K2 k10 = new K2();
-            k10.f37876h = 30000L;
-            if (this.f37996d.isEnableActivityLifecycleTracingAutoFinish()) {
-                k10.f37875g = this.f37996d.getIdleTimeout();
-                k10.f5416a = true;
+            k10.f38168h = 30000L;
+            if (this.f38288d.isEnableActivityLifecycleTracingAutoFinish()) {
+                k10.f38167g = this.f38288d.getIdleTimeout();
+                k10.f6098a = true;
             }
-            k10.f37874f = true;
-            k10.f37877i = new C2025f(this, weakReference, simpleName);
-            if (this.f38000h || z2 == null || boolValueOf == null) {
-                g10 = this.f38004n;
+            k10.f38166f = true;
+            k10.f38169i = new C2028f(this, weakReference, simpleName);
+            if (this.f38292h || z2 == null || boolValueOf == null) {
+                g10 = this.f38296n;
             } else {
-                p295u8.a aVar2 = io.sentry.android.core.performance.f.b().j;
+                p296u8.a aVar2 = io.sentry.android.core.performance.f.b().j;
                 io.sentry.android.core.performance.f.b().j = null;
                 aVar = aVar2;
                 g10 = z2;
             }
-            k10.f5417b = g10;
-            k10.f37873e = aVar != null;
-            k10.f5419d = "auto.ui.activity";
-            InterfaceC2074i0 interfaceC2074i0S = this.f37995c.s(new J2(simpleName, io.sentry.protocol.C.COMPONENT, "ui.load", aVar), k10);
+            k10.f6099b = g10;
+            k10.f38165e = aVar != null;
+            k10.f6101d = "auto.ui.activity";
+            InterfaceC2077i0 interfaceC2077i0S = this.f38287c.s(new J2(simpleName, io.sentry.protocol.C.COMPONENT, "ui.load", aVar), k10);
             F0.T t11 = new F0.T(4, false);
-            t11.f5419d = "auto.ui.activity";
-            if (this.f38000h || z2 == null || boolValueOf == null) {
+            t11.f6101d = "auto.ui.activity";
+            if (this.f38292h || z2 == null || boolValueOf == null) {
                 t10 = t11;
             } else {
-                InterfaceC2066g0 interfaceC2066g0K = interfaceC2074i0S.k(boolValueOf.booleanValue() ? "app.start.cold" : "app.start.warm", boolValueOf.booleanValue() ? "Cold Start" : "Warm Start", z2, EnumC2094n0.SENTRY, t11);
-                interfaceC2074i0S = interfaceC2074i0S;
+                InterfaceC2069g0 interfaceC2069g0K = interfaceC2077i0S.k(boolValueOf.booleanValue() ? "app.start.cold" : "app.start.warm", boolValueOf.booleanValue() ? "Cold Start" : "Warm Start", z2, EnumC2097n0.SENTRY, t11);
+                interfaceC2077i0S = interfaceC2077i0S;
                 t10 = t11;
-                this.j = interfaceC2066g0K;
+                this.j = interfaceC2069g0K;
                 c();
             }
             String strConcat = simpleName.concat(" initial display");
-            EnumC2094n0 enumC2094n0 = EnumC2094n0.SENTRY;
+            EnumC2097n0 enumC2097n0 = EnumC2097n0.SENTRY;
             G1 g11 = g10;
-            InterfaceC2066g0 interfaceC2066g0K2 = interfaceC2074i0S.k("ui.load.initial_display", strConcat, g11, enumC2094n0, t10);
-            weakHashMap2.put(activity, interfaceC2066g0K2);
-            if (!this.f37998f || this.f38001i == null || this.f37996d == null) {
-                interfaceC2074i0 = interfaceC2074i0S;
+            InterfaceC2069g0 interfaceC2069g0K2 = interfaceC2077i0S.k("ui.load.initial_display", strConcat, g11, enumC2097n0, t10);
+            weakHashMap2.put(activity, interfaceC2069g0K2);
+            if (!this.f38290f || this.f38293i == null || this.f38288d == null) {
+                interfaceC2077i0 = interfaceC2077i0S;
             } else {
-                InterfaceC2066g0 interfaceC2066g0K3 = interfaceC2074i0S.k("ui.load.full_display", simpleName.concat(" full display"), g11, enumC2094n0, t10);
-                interfaceC2074i0 = interfaceC2074i0S;
+                InterfaceC2069g0 interfaceC2069g0K3 = interfaceC2077i0S.k("ui.load.full_display", simpleName.concat(" full display"), g11, enumC2097n0, t10);
+                interfaceC2077i0 = interfaceC2077i0S;
                 try {
-                    weakHashMap.put(activity, interfaceC2066g0K3);
-                    this.f38005o = this.f37996d.getExecutorService().q(new RunnableC0109c(this, interfaceC2066g0K3, interfaceC2066g0K2), 25000L);
+                    weakHashMap.put(activity, interfaceC2069g0K3);
+                    this.f38297o = this.f38288d.getExecutorService().q(new RunnableC0078c(this, interfaceC2069g0K3, interfaceC2069g0K2), 25000L);
                 } catch (RejectedExecutionException e5) {
-                    this.f37996d.getLogger().h(U1.ERROR, "Failed to call the executor. Time to full display span will not be finished automatically. Did you call Sentry.close()?", e5);
+                    this.f38288d.getLogger().f(U1.ERROR, "Failed to call the executor. Time to full display span will not be finished automatically. Did you call Sentry.close()?", e5);
                 }
             }
-            C2125v1 c2125v1 = this.f37995c;
-            A.f fVar = new A.f(16, this, interfaceC2074i0);
-            c2125v1.getClass();
+            C2128v1 c2128v1 = this.f38287c;
+            A.f fVar = new A.f(16, this, interfaceC2077i0);
+            c2128v1.getClass();
             A1.c(fVar);
-            weakHashMap3.put(activity, interfaceC2074i0);
+            weakHashMap3.put(activity, interfaceC2077i0);
         }
     }
 
@@ -347,29 +347,29 @@ public final class ActivityLifecycleIntegration implements InterfaceC2097o0, Clo
     public final void onActivityCreated(Activity activity, Bundle bundle) {
         io.sentry.F f10;
         SentryAndroidOptions sentryAndroidOptions;
-        if (!this.f37999g) {
+        if (!this.f38291g) {
             onActivityPreCreated(activity, bundle);
         }
-        C2109q c2109qA = this.f38008r.a();
+        C2112q c2112qA = this.f38300r.a();
         try {
-            if (this.f37995c != null && (sentryAndroidOptions = this.f37996d) != null && sentryAndroidOptions.isEnableScreenTracking()) {
-                String strA = p277t5.a.A(activity);
-                C2125v1 c2125v1 = this.f37995c;
-                C2 c10 = new C2(strA, 1);
-                c2125v1.getClass();
+            if (this.f38287c != null && (sentryAndroidOptions = this.f38288d) != null && sentryAndroidOptions.isEnableScreenTracking()) {
+                String strW = F.h.w(activity);
+                C2128v1 c2128v1 = this.f38287c;
+                C2 c10 = new C2(strW, 1);
+                c2128v1.getClass();
                 A1.c(c10);
             }
-            k(activity);
-            InterfaceC2066g0 interfaceC2066g0 = (InterfaceC2066g0) this.k.get(activity);
-            InterfaceC2066g0 interfaceC2066g1 = (InterfaceC2066g0) this.f38002l.get(activity);
-            this.f38000h = true;
-            if (this.f37997e && interfaceC2066g0 != null && interfaceC2066g1 != null && (f10 = this.f38001i) != null) {
-                f10.f37807a.add(new C2020a(1));
+            j(activity);
+            InterfaceC2069g0 interfaceC2069g0 = (InterfaceC2069g0) this.k.get(activity);
+            InterfaceC2069g0 interfaceC2069g1 = (InterfaceC2069g0) this.f38294l.get(activity);
+            this.f38292h = true;
+            if (this.f38289e && interfaceC2069g0 != null && interfaceC2069g1 != null && (f10 = this.f38293i) != null) {
+                f10.f38099a.add(new C2023a(1));
             }
-            c2109qA.close();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -379,46 +379,46 @@ public final class ActivityLifecycleIntegration implements InterfaceC2097o0, Clo
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityDestroyed(Activity activity) {
-        WeakHashMap weakHashMap = this.f38002l;
+        WeakHashMap weakHashMap = this.f38294l;
         WeakHashMap weakHashMap2 = this.k;
-        WeakHashMap weakHashMap3 = this.f38003m;
-        C2109q c2109qA = this.f38008r.a();
+        WeakHashMap weakHashMap3 = this.f38295m;
+        C2112q c2112qA = this.f38300r.a();
         try {
             io.sentry.android.core.performance.b bVar = (io.sentry.android.core.performance.b) weakHashMap3.remove(activity);
             if (bVar != null) {
-                InterfaceC2066g0 interfaceC2066g0 = bVar.f38335d;
-                if (interfaceC2066g0 != null && !interfaceC2066g0.d()) {
-                    bVar.f38335d.f(E2.CANCELLED);
+                InterfaceC2069g0 interfaceC2069g0 = bVar.f38627d;
+                if (interfaceC2069g0 != null && !interfaceC2069g0.d()) {
+                    bVar.f38627d.f(E2.CANCELLED);
                 }
-                bVar.f38335d = null;
-                InterfaceC2066g0 interfaceC2066g1 = bVar.f38336e;
-                if (interfaceC2066g1 != null && !interfaceC2066g1.d()) {
-                    bVar.f38336e.f(E2.CANCELLED);
+                bVar.f38627d = null;
+                InterfaceC2069g0 interfaceC2069g1 = bVar.f38628e;
+                if (interfaceC2069g1 != null && !interfaceC2069g1.d()) {
+                    bVar.f38628e.f(E2.CANCELLED);
                 }
-                bVar.f38336e = null;
+                bVar.f38628e = null;
             }
-            boolean z = this.f37997e;
-            WeakHashMap weakHashMap4 = this.f38006p;
+            boolean z = this.f38289e;
+            WeakHashMap weakHashMap4 = this.f38298p;
             if (z) {
-                InterfaceC2066g0 interfaceC2066g2 = this.j;
+                InterfaceC2069g0 interfaceC2069g2 = this.j;
                 E2 e5 = E2.CANCELLED;
-                if (interfaceC2066g2 != null && !interfaceC2066g2.d()) {
-                    interfaceC2066g2.f(e5);
+                if (interfaceC2069g2 != null && !interfaceC2069g2.d()) {
+                    interfaceC2069g2.f(e5);
                 }
-                InterfaceC2066g0 interfaceC2066g3 = (InterfaceC2066g0) weakHashMap2.get(activity);
-                InterfaceC2066g0 interfaceC2066g4 = (InterfaceC2066g0) weakHashMap.get(activity);
+                InterfaceC2069g0 interfaceC2069g3 = (InterfaceC2069g0) weakHashMap2.get(activity);
+                InterfaceC2069g0 interfaceC2069g4 = (InterfaceC2069g0) weakHashMap.get(activity);
                 E2 e8 = E2.DEADLINE_EXCEEDED;
-                if (interfaceC2066g3 != null && !interfaceC2066g3.d()) {
-                    interfaceC2066g3.f(e8);
+                if (interfaceC2069g3 != null && !interfaceC2069g3.d()) {
+                    interfaceC2069g3.f(e8);
                 }
-                d(interfaceC2066g4, interfaceC2066g3);
-                Future future = this.f38005o;
+                d(interfaceC2069g4, interfaceC2069g3);
+                Future future = this.f38297o;
                 if (future != null) {
                     future.cancel(false);
-                    this.f38005o = null;
+                    this.f38297o = null;
                 }
-                if (this.f37997e) {
-                    g((InterfaceC2074i0) weakHashMap4.get(activity), null, null);
+                if (this.f38289e) {
+                    g((InterfaceC2077i0) weakHashMap4.get(activity), null, null);
                 }
                 this.j = null;
                 weakHashMap2.remove(activity);
@@ -426,14 +426,14 @@ public final class ActivityLifecycleIntegration implements InterfaceC2097o0, Clo
             }
             weakHashMap4.remove(activity);
             if (weakHashMap4.isEmpty() && !activity.isChangingConfigurations()) {
-                this.f38000h = false;
-                this.f38004n = new C2019a2(new Date(0L), 0L);
+                this.f38292h = false;
+                this.f38296n = new C2022a2(new Date(0L), 0L);
                 weakHashMap3.clear();
             }
-            c2109qA.close();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -443,15 +443,15 @@ public final class ActivityLifecycleIntegration implements InterfaceC2097o0, Clo
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityPaused(Activity activity) {
-        C2109q c2109qA = this.f38008r.a();
+        C2112q c2112qA = this.f38300r.a();
         try {
-            if (!this.f37999g) {
+            if (!this.f38291g) {
                 onActivityPrePaused(activity);
             }
-            c2109qA.close();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -461,181 +461,181 @@ public final class ActivityLifecycleIntegration implements InterfaceC2097o0, Clo
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityPostCreated(Activity activity, Bundle bundle) {
-        io.sentry.android.core.performance.b bVar = (io.sentry.android.core.performance.b) this.f38003m.get(activity);
+        io.sentry.android.core.performance.b bVar = (io.sentry.android.core.performance.b) this.f38295m.get(activity);
         if (bVar != null) {
-            InterfaceC2066g0 interfaceC2066g0 = this.j;
-            if (interfaceC2066g0 == null) {
-                interfaceC2066g0 = (InterfaceC2066g0) this.f38006p.get(activity);
+            InterfaceC2069g0 interfaceC2069g0 = this.j;
+            if (interfaceC2069g0 == null) {
+                interfaceC2069g0 = (InterfaceC2069g0) this.f38298p.get(activity);
             }
-            if (bVar.f38333b == null || interfaceC2066g0 == null) {
+            if (bVar.f38625b == null || interfaceC2069g0 == null) {
                 return;
             }
-            InterfaceC2066g0 interfaceC2066g0A = io.sentry.android.core.performance.b.a(interfaceC2066g0, bVar.f38332a.concat(".onCreate"), bVar.f38333b);
-            bVar.f38335d = interfaceC2066g0A;
-            interfaceC2066g0A.g();
+            InterfaceC2069g0 interfaceC2069g0A = io.sentry.android.core.performance.b.a(interfaceC2069g0, bVar.f38624a.concat(".onCreate"), bVar.f38625b);
+            bVar.f38627d = interfaceC2069g0A;
+            interfaceC2069g0A.g();
         }
     }
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityPostStarted(Activity activity) {
-        io.sentry.android.core.performance.b bVar = (io.sentry.android.core.performance.b) this.f38003m.get(activity);
+        io.sentry.android.core.performance.b bVar = (io.sentry.android.core.performance.b) this.f38295m.get(activity);
         if (bVar != null) {
-            InterfaceC2066g0 interfaceC2066g0 = this.j;
-            if (interfaceC2066g0 == null) {
-                interfaceC2066g0 = (InterfaceC2066g0) this.f38006p.get(activity);
+            InterfaceC2069g0 interfaceC2069g0 = this.j;
+            if (interfaceC2069g0 == null) {
+                interfaceC2069g0 = (InterfaceC2069g0) this.f38298p.get(activity);
             }
-            if (bVar.f38334c != null && interfaceC2066g0 != null) {
-                InterfaceC2066g0 interfaceC2066g0A = io.sentry.android.core.performance.b.a(interfaceC2066g0, bVar.f38332a.concat(".onStart"), bVar.f38334c);
-                bVar.f38336e = interfaceC2066g0A;
-                interfaceC2066g0A.g();
+            if (bVar.f38626c != null && interfaceC2069g0 != null) {
+                InterfaceC2069g0 interfaceC2069g0A = io.sentry.android.core.performance.b.a(interfaceC2069g0, bVar.f38624a.concat(".onStart"), bVar.f38626c);
+                bVar.f38628e = interfaceC2069g0A;
+                interfaceC2069g0A.g();
             }
-            InterfaceC2066g0 interfaceC2066g1 = bVar.f38335d;
-            if (interfaceC2066g1 == null || bVar.f38336e == null) {
+            InterfaceC2069g0 interfaceC2069g1 = bVar.f38627d;
+            if (interfaceC2069g1 == null || bVar.f38628e == null) {
                 return;
             }
-            G1 g1T = interfaceC2066g1.t();
-            G1 g1T2 = bVar.f38336e.t();
+            G1 g1T = interfaceC2069g1.t();
+            G1 g1T2 = bVar.f38628e.t();
             if (g1T == null || g1T2 == null) {
                 return;
             }
             long jUptimeMillis = SystemClock.uptimeMillis();
-            AbstractC2029j.f38322a.getClass();
-            C2019a2 c2019a2 = new C2019a2();
+            AbstractC2032j.f38614a.getClass();
+            C2022a2 c2022a2 = new C2022a2();
             TimeUnit timeUnit = TimeUnit.NANOSECONDS;
-            long millis = timeUnit.toMillis(c2019a2.b(bVar.f38335d.x()));
-            long millis2 = timeUnit.toMillis(c2019a2.b(g1T));
-            long millis3 = timeUnit.toMillis(c2019a2.b(bVar.f38336e.x()));
-            long millis4 = timeUnit.toMillis(c2019a2.b(g1T2));
+            long millis = timeUnit.toMillis(c2022a2.b(bVar.f38627d.x()));
+            long millis2 = timeUnit.toMillis(c2022a2.b(g1T));
+            long millis3 = timeUnit.toMillis(c2022a2.b(bVar.f38628e.x()));
+            long millis4 = timeUnit.toMillis(c2022a2.b(g1T2));
             io.sentry.android.core.performance.c cVar = new io.sentry.android.core.performance.c();
-            String description = bVar.f38335d.getDescription();
-            long millis5 = timeUnit.toMillis(bVar.f38335d.x().d());
-            io.sentry.android.core.performance.g gVar = cVar.f38337a;
-            gVar.f38356a = description;
-            gVar.f38357b = millis5;
-            gVar.f38358c = jUptimeMillis - millis;
-            gVar.f38359d = jUptimeMillis - millis2;
-            String description2 = bVar.f38336e.getDescription();
-            long millis6 = timeUnit.toMillis(bVar.f38336e.x().d());
-            io.sentry.android.core.performance.g gVar2 = cVar.f38338b;
-            gVar2.f38356a = description2;
-            gVar2.f38357b = millis6;
-            gVar2.f38358c = jUptimeMillis - millis3;
-            gVar2.f38359d = jUptimeMillis - millis4;
-            io.sentry.android.core.performance.f.b().f38350g.add(cVar);
+            String description = bVar.f38627d.getDescription();
+            long millis5 = timeUnit.toMillis(bVar.f38627d.x().d());
+            io.sentry.android.core.performance.g gVar = cVar.f38629a;
+            gVar.f38648a = description;
+            gVar.f38649b = millis5;
+            gVar.f38650c = jUptimeMillis - millis;
+            gVar.f38651d = jUptimeMillis - millis2;
+            String description2 = bVar.f38628e.getDescription();
+            long millis6 = timeUnit.toMillis(bVar.f38628e.x().d());
+            io.sentry.android.core.performance.g gVar2 = cVar.f38630b;
+            gVar2.f38648a = description2;
+            gVar2.f38649b = millis6;
+            gVar2.f38650c = jUptimeMillis - millis3;
+            gVar2.f38651d = jUptimeMillis - millis4;
+            io.sentry.android.core.performance.f.b().f38642g.add(cVar);
         }
     }
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityPreCreated(Activity activity, Bundle bundle) {
-        G1 c2019a2;
+        G1 c2022a2;
         io.sentry.android.core.performance.b bVar = new io.sentry.android.core.performance.b(activity.getClass().getName());
-        this.f38003m.put(activity, bVar);
-        if (this.f38000h) {
+        this.f38295m.put(activity, bVar);
+        if (this.f38292h) {
             return;
         }
-        C2125v1 c2125v1 = this.f37995c;
-        if (c2125v1 != null) {
-            c2019a2 = c2125v1.h().getDateProvider().c();
+        C2128v1 c2128v1 = this.f38287c;
+        if (c2128v1 != null) {
+            c2022a2 = c2128v1.h().getDateProvider().b();
         } else {
-            AbstractC2029j.f38322a.getClass();
-            c2019a2 = new C2019a2();
+            AbstractC2032j.f38614a.getClass();
+            c2022a2 = new C2022a2();
         }
-        this.f38004n = c2019a2;
-        bVar.f38333b = c2019a2;
+        this.f38296n = c2022a2;
+        bVar.f38625b = c2022a2;
     }
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityPrePaused(Activity activity) {
-        G1 c2019a2;
-        this.f38000h = true;
-        C2125v1 c2125v1 = this.f37995c;
-        if (c2125v1 != null) {
-            c2019a2 = c2125v1.h().getDateProvider().c();
+        G1 c2022a2;
+        this.f38292h = true;
+        C2128v1 c2128v1 = this.f38287c;
+        if (c2128v1 != null) {
+            c2022a2 = c2128v1.h().getDateProvider().b();
         } else {
-            AbstractC2029j.f38322a.getClass();
-            c2019a2 = new C2019a2();
+            AbstractC2032j.f38614a.getClass();
+            c2022a2 = new C2022a2();
         }
-        this.f38004n = c2019a2;
+        this.f38296n = c2022a2;
     }
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityPreStarted(Activity activity) {
-        G1 c2019a2;
-        io.sentry.android.core.performance.b bVar = (io.sentry.android.core.performance.b) this.f38003m.get(activity);
+        G1 c2022a2;
+        io.sentry.android.core.performance.b bVar = (io.sentry.android.core.performance.b) this.f38295m.get(activity);
         if (bVar != null) {
-            SentryAndroidOptions sentryAndroidOptions = this.f37996d;
+            SentryAndroidOptions sentryAndroidOptions = this.f38288d;
             if (sentryAndroidOptions != null) {
-                c2019a2 = sentryAndroidOptions.getDateProvider().c();
+                c2022a2 = sentryAndroidOptions.getDateProvider().b();
             } else {
-                AbstractC2029j.f38322a.getClass();
-                c2019a2 = new C2019a2();
+                AbstractC2032j.f38614a.getClass();
+                c2022a2 = new C2022a2();
             }
-            bVar.f38334c = c2019a2;
+            bVar.f38626c = c2022a2;
         }
     }
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityResumed(Activity activity) {
-        C2109q c2109qA = this.f38008r.a();
+        C2112q c2112qA = this.f38300r.a();
         try {
-            if (!this.f37999g) {
+            if (!this.f38291g) {
                 onActivityPostStarted(activity);
             }
-            if (this.f37997e) {
-                final InterfaceC2066g0 interfaceC2066g0 = (InterfaceC2066g0) this.k.get(activity);
-                final InterfaceC2066g0 interfaceC2066g1 = (InterfaceC2066g0) this.f38002l.get(activity);
+            if (this.f38289e) {
+                final InterfaceC2069g0 interfaceC2069g0 = (InterfaceC2069g0) this.k.get(activity);
+                final InterfaceC2069g0 interfaceC2069g1 = (InterfaceC2069g0) this.f38294l.get(activity);
                 if (activity.getWindow() != null) {
-                    final int i10 = 0;
+                    final int i7 = 0;
                     io.sentry.android.core.internal.util.g.a(activity, new Runnable(this) { // from class: io.sentry.android.core.e
 
                         /* JADX INFO: renamed from: b, reason: collision with root package name */
-                        public final /* synthetic */ ActivityLifecycleIntegration f38193b;
+                        public final /* synthetic */ ActivityLifecycleIntegration f38485b;
 
                         {
-                            this.f38193b = this;
+                            this.f38485b = this;
+                        }
+
+                        @Override // java.lang.Runnable
+                        public final void run() {
+                            switch (i7) {
+                                case 0:
+                                    this.f38485b.h(interfaceC2069g1, interfaceC2069g0);
+                                    break;
+                                default:
+                                    this.f38485b.h(interfaceC2069g1, interfaceC2069g0);
+                                    break;
+                            }
+                        }
+                    }, this.f38286b);
+                } else {
+                    final int i10 = 1;
+                    new Handler(Looper.getMainLooper()).post(new Runnable(this) { // from class: io.sentry.android.core.e
+
+                        /* JADX INFO: renamed from: b, reason: collision with root package name */
+                        public final /* synthetic */ ActivityLifecycleIntegration f38485b;
+
+                        {
+                            this.f38485b = this;
                         }
 
                         @Override // java.lang.Runnable
                         public final void run() {
                             switch (i10) {
                                 case 0:
-                                    this.f38193b.i(interfaceC2066g1, interfaceC2066g0);
+                                    this.f38485b.h(interfaceC2069g1, interfaceC2069g0);
                                     break;
                                 default:
-                                    this.f38193b.i(interfaceC2066g1, interfaceC2066g0);
-                                    break;
-                            }
-                        }
-                    }, this.f37994b);
-                } else {
-                    final int i11 = 1;
-                    new Handler(Looper.getMainLooper()).post(new Runnable(this) { // from class: io.sentry.android.core.e
-
-                        /* JADX INFO: renamed from: b, reason: collision with root package name */
-                        public final /* synthetic */ ActivityLifecycleIntegration f38193b;
-
-                        {
-                            this.f38193b = this;
-                        }
-
-                        @Override // java.lang.Runnable
-                        public final void run() {
-                            switch (i11) {
-                                case 0:
-                                    this.f38193b.i(interfaceC2066g1, interfaceC2066g0);
-                                    break;
-                                default:
-                                    this.f38193b.i(interfaceC2066g1, interfaceC2066g0);
+                                    this.f38485b.h(interfaceC2069g1, interfaceC2069g0);
                                     break;
                             }
                         }
                     });
                 }
             }
-            c2109qA.close();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }
@@ -645,19 +645,19 @@ public final class ActivityLifecycleIntegration implements InterfaceC2097o0, Clo
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityStarted(Activity activity) {
-        C2109q c2109qA = this.f38008r.a();
+        C2112q c2112qA = this.f38300r.a();
         try {
-            if (!this.f37999g) {
+            if (!this.f38291g) {
                 onActivityPostCreated(activity, null);
                 onActivityPreStarted(activity);
             }
-            if (this.f37997e) {
-                this.f38007q.a(activity);
+            if (this.f38289e) {
+                this.f38299q.a(activity);
             }
-            c2109qA.close();
+            c2112qA.close();
         } catch (Throwable th) {
             try {
-                c2109qA.close();
+                c2112qA.close();
             } catch (Throwable th2) {
                 th.addSuppressed(th2);
             }

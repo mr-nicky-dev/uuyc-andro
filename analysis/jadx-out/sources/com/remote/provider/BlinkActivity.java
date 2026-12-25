@@ -1,9 +1,8 @@
 package com.remote.provider;
 
-import A0.C;
-import F.h;
-import Oe.k;
-import Y4.b;
+import Ae.q;
+import D5.h;
+import Qe.k;
 import android.content.res.Configuration;
 import android.os.Build;
 import android.os.Bundle;
@@ -14,75 +13,73 @@ import p031c.A;
 import p031c.m;
 import p031c.n;
 import p031c.o;
-import p031c.q;
-import p044cc.a;
-import p059de.e;
-import p111ha.i;
-import p111ha.s;
-import p306v2.H;
-import p306v2.Q;
-import p357ye.p;
+import p031c.p;
+import p072ec.a;
+import p140ja.i;
+import p179m5.c;
+import p305v2.F;
+import p305v2.O;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class BlinkActivity extends BaseActivity {
 
     /* JADX INFO: renamed from: G, reason: collision with root package name */
-    public boolean f29743G;
+    public boolean f28957G;
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    public final String f29739C = "";
+    public final String f28953C = "";
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    public final boolean f29740D = true;
+    public final boolean f28954D = true;
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    public final boolean f29741E = true;
+    public final boolean f28955E = true;
 
     /* JADX INFO: renamed from: F, reason: collision with root package name */
-    public final boolean f29742F = true;
+    public final boolean f28956F = true;
 
     /* JADX INFO: renamed from: H, reason: collision with root package name */
-    public final Configuration f29744H = new Configuration();
+    public final Configuration f28958H = new Configuration();
 
     public boolean J() {
-        return this.f29742F;
+        return this.f28956F;
     }
 
     public boolean K() {
-        return this.f29741E;
+        return this.f28955E;
     }
 
     public boolean L() {
-        return this.f29740D;
+        return this.f28954D;
     }
 
     public int M() {
-        p pVar = s.f37025a;
-        return (s.b(this) || i.e()) ? -1 : 1;
+        q qVar = p140ja.q.f39844a;
+        return (p140ja.q.b(this) || i.e()) ? -1 : 1;
     }
 
     public String N() {
-        return this.f29739C;
+        return this.f28953C;
     }
 
     @Override // androidx.appcompat.app.AppCompatActivity, p031c.k, android.app.Activity, android.content.ComponentCallbacks
     public void onConfigurationChanged(Configuration configuration) {
         k.e(configuration, "newConfig");
         super.onConfigurationChanged(configuration);
-        Configuration configuration2 = this.f29744H;
-        if (e.F(configuration2, configuration)) {
-            p pVar = s.f37025a;
-            if (s.b(this)) {
+        Configuration configuration2 = this.f28958H;
+        if (c.v(configuration2, configuration)) {
+            q qVar = p140ja.q.f39844a;
+            if (p140ja.q.b(this)) {
                 View decorView = getWindow().getDecorView();
                 k.d(decorView, "getDecorView(...)");
                 decorView.addOnLayoutChangeListener(new a(this, 0));
-            } else if (this.f29743G) {
+            } else if (this.f28957G) {
                 D();
             }
         }
-        p pVar2 = s.f37025a;
-        this.f29743G = s.b(this);
+        q qVar2 = p140ja.q.f39844a;
+        this.f28957G = p140ja.q.b(this);
         configuration2.updateFrom(configuration);
     }
 
@@ -91,22 +88,22 @@ public class BlinkActivity extends BaseActivity {
         n oVar;
         setRequestedOrientation(M());
         if (bundle != null && Build.VERSION.SDK_INT >= 35) {
-            h.p(getWindow(), false);
+            Z4.a.x(getWindow(), false);
         }
         A a10 = new A(0);
         A a11 = new A(-16777216);
-        int i10 = m.f21935a;
+        int i7 = m.f21228a;
         View decorView = getWindow().getDecorView();
         k.d(decorView, "window.decorView");
         k.d(decorView.getResources(), "view.resources");
         k.d(decorView.getResources(), "view.resources");
-        int i11 = Build.VERSION.SDK_INT;
-        if (i11 >= 30) {
-            oVar = new q();
-        } else if (i11 >= 29) {
-            oVar = new p031c.p();
+        int i10 = Build.VERSION.SDK_INT;
+        if (i10 >= 30) {
+            oVar = new p031c.q();
+        } else if (i10 >= 29) {
+            oVar = new p();
         } else {
-            oVar = i11 >= 28 ? new o() : new n();
+            oVar = i10 >= 28 ? new o() : new n();
         }
         n nVar = oVar;
         Window window = getWindow();
@@ -116,15 +113,15 @@ public class BlinkActivity extends BaseActivity {
         k.d(window2, "window");
         nVar.a(window2);
         super.onCreate(bundle);
-        p pVar = s.f37025a;
-        this.f29743G = s.b(this);
-        this.f29744H.updateFrom(getResources().getConfiguration());
+        q qVar = p140ja.q.f39844a;
+        this.f28957G = p140ja.q.b(this);
+        this.f28958H.updateFrom(getResources().getConfiguration());
         View decorView2 = getWindow().getDecorView();
         k.d(decorView2, "getDecorView(...)");
-        C c10 = new C(9, this);
-        WeakHashMap weakHashMap = Q.f47586a;
-        H.m(decorView2, c10);
-        if (this.f29743G) {
+        j8.c cVar = new j8.c(17, this);
+        WeakHashMap weakHashMap = O.f47660a;
+        F.m(decorView2, cVar);
+        if (this.f28957G) {
             View decorView3 = getWindow().getDecorView();
             k.d(decorView3, "getDecorView(...)");
             if (!decorView3.isLaidOut() || decorView3.isLayoutRequested()) {
@@ -139,7 +136,7 @@ public class BlinkActivity extends BaseActivity {
     public void onResume() {
         super.onResume();
         if (L()) {
-            b.F(N());
+            h.M(N());
         }
     }
 

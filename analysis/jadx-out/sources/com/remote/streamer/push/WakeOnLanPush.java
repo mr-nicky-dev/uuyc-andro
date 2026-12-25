@@ -1,16 +1,16 @@
 package com.remote.streamer.push;
 
 import A0.AbstractC0055b;
-import Af.T;
-import Af.e0;
-import Oe.f;
-import Oe.k;
-import p286u.AbstractC2594p;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.T;
+import Cf.e0;
+import Qe.f;
+import Qe.k;
+import p287u.AbstractC2552p;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class WakeOnLanPush extends PushMsg {
@@ -18,7 +18,7 @@ public final class WakeOnLanPush extends PushMsg {
     public static final Companion Companion = new Companion(null);
     private final Data data;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -32,14 +32,14 @@ public final class WakeOnLanPush extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class Data {
         public static final int $stable = 0;
         public static final Companion Companion = new Companion(null);
         private final TargetDevice targetDevice;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -53,17 +53,17 @@ public final class WakeOnLanPush extends PushMsg {
             }
         }
 
-        public /* synthetic */ Data(int i10, TargetDevice targetDevice, e0 e0Var) {
-            if (1 == (i10 & 1)) {
+        public /* synthetic */ Data(int i7, TargetDevice targetDevice, e0 e0Var) {
+            if (1 == (i7 & 1)) {
                 this.targetDevice = targetDevice;
             } else {
-                T.g(i10, 1, WakeOnLanPush$Data$$serializer.INSTANCE.getDescriptor());
+                T.g(i7, 1, WakeOnLanPush$Data$$serializer.INSTANCE.getDescriptor());
                 throw null;
             }
         }
 
-        public static /* synthetic */ Data copy$default(Data data, TargetDevice targetDevice, int i10, Object obj) {
-            if ((i10 & 1) != 0) {
+        public static /* synthetic */ Data copy$default(Data data, TargetDevice targetDevice, int i7, Object obj) {
+            if ((i7 & 1) != 0) {
                 targetDevice = data.targetDevice;
             }
             return data.copy(targetDevice);
@@ -106,7 +106,7 @@ public final class WakeOnLanPush extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class TargetDevice {
         public static final int $stable = 0;
@@ -115,7 +115,7 @@ public final class WakeOnLanPush extends PushMsg {
         private final String mac;
         private final String subnetMask;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -133,30 +133,30 @@ public final class WakeOnLanPush extends PushMsg {
             this((String) null, (String) null, (String) null, 7, (f) null);
         }
 
-        public static /* synthetic */ TargetDevice copy$default(TargetDevice targetDevice, String str, String str2, String str3, int i10, Object obj) {
-            if ((i10 & 1) != 0) {
+        public static /* synthetic */ TargetDevice copy$default(TargetDevice targetDevice, String str, String str2, String str3, int i7, Object obj) {
+            if ((i7 & 1) != 0) {
                 str = targetDevice.innerIp;
             }
-            if ((i10 & 2) != 0) {
+            if ((i7 & 2) != 0) {
                 str2 = targetDevice.subnetMask;
             }
-            if ((i10 & 4) != 0) {
+            if ((i7 & 4) != 0) {
                 str3 = targetDevice.mac;
             }
             return targetDevice.copy(str, str2, str3);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(TargetDevice targetDevice, p371zf.b bVar, g gVar) {
-            if (bVar.g(gVar) || !k.a(targetDevice.innerIp, "")) {
-                bVar.m(gVar, 0, targetDevice.innerIp);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(TargetDevice targetDevice, Bf.b bVar, g gVar) {
+            if (bVar.p(gVar) || !k.a(targetDevice.innerIp, "")) {
+                bVar.k(gVar, 0, targetDevice.innerIp);
             }
-            if (bVar.g(gVar) || !k.a(targetDevice.subnetMask, "")) {
-                bVar.m(gVar, 1, targetDevice.subnetMask);
+            if (bVar.p(gVar) || !k.a(targetDevice.subnetMask, "")) {
+                bVar.k(gVar, 1, targetDevice.subnetMask);
             }
-            if (!bVar.g(gVar) && k.a(targetDevice.mac, "")) {
+            if (!bVar.p(gVar) && k.a(targetDevice.mac, "")) {
                 return;
             }
-            bVar.m(gVar, 2, targetDevice.mac);
+            bVar.k(gVar, 2, targetDevice.mac);
         }
 
         public final String component1() {
@@ -208,21 +208,21 @@ public final class WakeOnLanPush extends PushMsg {
         public String toString() {
             String str = this.innerIp;
             String str2 = this.subnetMask;
-            return AbstractC0055b.o(AbstractC2594p.i("TargetDevice(innerIp=", str, ", subnetMask=", str2, ", mac="), this.mac, ")");
+            return AbstractC0055b.o(AbstractC2552p.i("TargetDevice(innerIp=", str, ", subnetMask=", str2, ", mac="), this.mac, ")");
         }
 
-        public /* synthetic */ TargetDevice(int i10, String str, String str2, String str3, e0 e0Var) {
-            if ((i10 & 1) == 0) {
+        public /* synthetic */ TargetDevice(int i7, String str, String str2, String str3, e0 e0Var) {
+            if ((i7 & 1) == 0) {
                 this.innerIp = "";
             } else {
                 this.innerIp = str;
             }
-            if ((i10 & 2) == 0) {
+            if ((i7 & 2) == 0) {
                 this.subnetMask = "";
             } else {
                 this.subnetMask = str2;
             }
-            if ((i10 & 4) == 0) {
+            if ((i7 & 4) == 0) {
                 this.mac = "";
             } else {
                 this.mac = str3;
@@ -238,8 +238,8 @@ public final class WakeOnLanPush extends PushMsg {
             this.mac = str3;
         }
 
-        public /* synthetic */ TargetDevice(String str, String str2, String str3, int i10, f fVar) {
-            this((i10 & 1) != 0 ? "" : str, (i10 & 2) != 0 ? "" : str2, (i10 & 4) != 0 ? "" : str3);
+        public /* synthetic */ TargetDevice(String str, String str2, String str3, int i7, f fVar) {
+            this((i7 & 1) != 0 ? "" : str, (i7 & 2) != 0 ? "" : str2, (i7 & 4) != 0 ? "" : str3);
         }
 
         public static /* synthetic */ void getInnerIp$annotations() {
@@ -257,19 +257,19 @@ public final class WakeOnLanPush extends PushMsg {
         this((Data) null, 1, (f) (0 == true ? 1 : 0));
     }
 
-    public static /* synthetic */ WakeOnLanPush copy$default(WakeOnLanPush wakeOnLanPush, Data data, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ WakeOnLanPush copy$default(WakeOnLanPush wakeOnLanPush, Data data, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             data = wakeOnLanPush.data;
         }
         return wakeOnLanPush.copy(data);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(WakeOnLanPush wakeOnLanPush, p371zf.b bVar, g gVar) {
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(WakeOnLanPush wakeOnLanPush, Bf.b bVar, g gVar) {
         PushMsg.write$Self(wakeOnLanPush, bVar, gVar);
-        if (!bVar.g(gVar) && wakeOnLanPush.data == null) {
+        if (!bVar.p(gVar) && wakeOnLanPush.data == null) {
             return;
         }
-        bVar.p(gVar, 0, WakeOnLanPush$Data$$serializer.INSTANCE, wakeOnLanPush.data);
+        bVar.A(gVar, 0, WakeOnLanPush$Data$$serializer.INSTANCE, wakeOnLanPush.data);
     }
 
     public final Data component1() {
@@ -303,9 +303,9 @@ public final class WakeOnLanPush extends PushMsg {
         return "WakeOnLanPush(data=" + this.data + ")";
     }
 
-    public /* synthetic */ WakeOnLanPush(int i10, Data data, e0 e0Var) {
-        super(i10, e0Var);
-        if ((i10 & 1) == 0) {
+    public /* synthetic */ WakeOnLanPush(int i7, Data data, e0 e0Var) {
+        super(i7, e0Var);
+        if ((i7 & 1) == 0) {
             this.data = null;
         } else {
             this.data = data;
@@ -317,8 +317,8 @@ public final class WakeOnLanPush extends PushMsg {
         this.data = data;
     }
 
-    public /* synthetic */ WakeOnLanPush(Data data, int i10, f fVar) {
-        this((i10 & 1) != 0 ? null : data);
+    public /* synthetic */ WakeOnLanPush(Data data, int i7, f fVar) {
+        this((i7 & 1) != 0 ? null : data);
     }
 
     public static /* synthetic */ void getData$annotations() {

@@ -3,16 +3,16 @@ package com.google.android.material.datepicker;
 import android.os.Parcel;
 import android.os.Parcelable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class k implements Parcelable.Creator {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f23771a;
+    public final /* synthetic */ int f23002a;
 
     @Override // android.os.Parcelable.Creator
     public final Object createFromParcel(Parcel parcel) {
-        switch (this.f23771a) {
+        switch (this.f23002a) {
             case 0:
                 return Month.a(parcel.readInt(), parcel.readInt());
             default:
@@ -21,12 +21,12 @@ public final class k implements Parcelable.Creator {
     }
 
     @Override // android.os.Parcelable.Creator
-    public final Object[] newArray(int i10) {
-        switch (this.f23771a) {
+    public final Object[] newArray(int i7) {
+        switch (this.f23002a) {
             case 0:
-                return new Month[i10];
+                return new Month[i7];
             default:
-                return new DateValidatorPointForward[i10];
+                return new DateValidatorPointForward[i7];
         }
     }
 }

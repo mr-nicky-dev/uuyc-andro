@@ -1,6 +1,6 @@
 .class public final Lio/sentry/cache/tape/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/Iterator;
@@ -198,7 +198,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {v1, v2, v3}, Lio/sentry/cache/tape/h;->x(J)Lio/sentry/cache/tape/f;
+    invoke-virtual {v1, v2, v3}, Lio/sentry/cache/tape/h;->D(J)Lio/sentry/cache/tape/f;
 
     .line 26
     .line 27
@@ -225,7 +225,7 @@
     add-long/2addr v4, v6
 
     .line 38
-    invoke-virtual {v1, v4, v5}, Lio/sentry/cache/tape/h;->d0(J)J
+    invoke-virtual {v1, v4, v5}, Lio/sentry/cache/tape/h;->b0(J)J
 
     .line 39
     .line 40
@@ -237,7 +237,7 @@
 
     .line 43
     .line 44
-    invoke-virtual {v1, v3, v6, v7, v2}, Lio/sentry/cache/tape/h;->O(IJ[B)Z
+    invoke-virtual {v1, v3, v6, v7, v2}, Lio/sentry/cache/tape/h;->Z(IJ[B)Z
 
     .line 45
     .line 46
@@ -274,7 +274,7 @@
     add-long/2addr v4, v6
 
     .line 59
-    invoke-virtual {v1, v4, v5}, Lio/sentry/cache/tape/h;->d0(J)J
+    invoke-virtual {v1, v4, v5}, Lio/sentry/cache/tape/h;->b0(J)J
 
     .line 60
     .line 61
@@ -305,7 +305,7 @@
 
     .line 72
     :catch_1
-    invoke-virtual {v1}, Lio/sentry/cache/tape/h;->L()V
+    invoke-virtual {v1}, Lio/sentry/cache/tape/h;->Y()V
 
     .line 73
     .line 74
@@ -420,7 +420,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {v0, v2}, Lio/sentry/cache/tape/h;->H(I)V
+    invoke-virtual {v0, v2}, Lio/sentry/cache/tape/h;->P(I)V
 
     .line 19
     .line 20

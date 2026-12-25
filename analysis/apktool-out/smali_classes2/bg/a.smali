@@ -1,181 +1,319 @@
-.class public final enum Lbg/a;
-.super Ljava/lang/Enum;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final Lbg/a;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements Ljava/lang/Runnable;
 
 
-# static fields
-.field public static final enum a:Lbg/a;
+# instance fields
+.field public final a:LA0/w;
 
-.field public static final synthetic b:[Lbg/a;
+.field public final b:Lbg/d;
+
+.field public volatile c:Z
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 8
+.method public constructor <init>(Lbg/d;)V
+    .locals 2
 
     .line 1
-    new-instance v0, Lbg/a;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "LDPI"
-
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    iput-object p1, p0, Lbg/a;->b:Lbg/d;
 
+    .line 5
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    new-instance p1, LA0/w;
 
     .line 7
     .line 8
+    const/4 v0, 0x7
+
     .line 9
-    new-instance v1, Lbg/a;
+    const/4 v1, 0x0
+
+    .line 10
+    invoke-direct {p1, v0, v1}, LA0/w;-><init>(IZ)V
+
+    .line 11
+    .line 12
+    .line 13
+    iput-object p1, p0, Lbg/a;->a:LA0/w;
+
+    .line 14
+    .line 15
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 6
+
+    .line 1
+    :goto_0
+    const/4 v0, 0x0
+
+    .line 2
+    :try_start_0
+    iget-object v1, p0, Lbg/a;->a:LA0/w;
+
+    .line 3
+    .line 4
+    monitor-enter v1
+    :try_end_0
+    .catch Ljava/lang/InterruptedException; {:try_start_0 .. :try_end_0} :catch_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_2
+
+    .line 5
+    :try_start_1
+    iget-object v2, v1, LA0/w;->b:Ljava/lang/Object;
+
+    .line 6
+    .line 7
+    check-cast v2, Lbg/j;
+
+    .line 8
+    .line 9
+    if-nez v2, :cond_0
 
     .line 10
     .line 11
-    const-string v2, "MDPI"
+    const/16 v2, 0x3e8
 
     .line 12
     .line 13
-    const/4 v3, 0x1
+    int-to-long v2, v2
 
     .line 14
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    invoke-virtual {v1, v2, v3}, Ljava/lang/Object;->wait(J)V
 
     .line 15
     .line 16
     .line 17
-    new-instance v2, Lbg/a;
+    goto :goto_1
 
     .line 18
+    :catchall_0
+    move-exception v2
+
     .line 19
-    const-string v3, "HDPI"
+    goto :goto_4
 
     .line 20
+    :cond_0
+    :goto_1
+    invoke-virtual {v1}, LA0/w;->p()Lbg/j;
+
     .line 21
-    const/4 v4, 0x2
-
     .line 22
-    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
     .line 23
+    move-result-object v2
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
     .line 24
+    :try_start_2
+    monitor-exit v1
+
     .line 25
-    new-instance v3, Lbg/a;
+    if-nez v2, :cond_2
 
     .line 26
     .line 27
-    const-string v4, "XHDPI"
+    monitor-enter p0
+    :try_end_2
+    .catch Ljava/lang/InterruptedException; {:try_start_2 .. :try_end_2} :catch_0
+    .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
     .line 28
-    .line 29
-    const/4 v5, 0x3
+    :try_start_3
+    iget-object v1, p0, Lbg/a;->a:LA0/w;
 
+    .line 29
     .line 30
-    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    invoke-virtual {v1}, LA0/w;->p()Lbg/j;
 
     .line 31
     .line 32
     .line 33
-    new-instance v4, Lbg/a;
+    move-result-object v2
 
     .line 34
+    if-nez v2, :cond_1
+
     .line 35
-    const-string v5, "XXHDPI"
-
     .line 36
-    .line 37
-    const/4 v6, 0x4
+    iput-boolean v0, p0, Lbg/a;->c:Z
 
+    .line 37
     .line 38
-    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    monitor-exit p0
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
     .line 39
+    iput-boolean v0, p0, Lbg/a;->c:Z
+
     .line 40
     .line 41
-    sput-object v4, Lbg/a;->a:Lbg/a;
+    return-void
 
     .line 42
+    :catchall_1
+    move-exception v1
+
     .line 43
-    new-instance v5, Lbg/a;
+    goto :goto_2
 
     .line 44
+    :cond_1
+    :try_start_4
+    monitor-exit p0
+
     .line 45
-    const-string v6, "XXXHDPI"
+    goto :goto_3
 
     .line 46
+    :goto_2
+    monitor-exit p0
+    :try_end_4
+    .catchall {:try_start_4 .. :try_end_4} :catchall_1
+
     .line 47
-    const/4 v7, 0x5
+    :try_start_5
+    throw v1
 
     .line 48
-    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    :catchall_2
+    move-exception v1
 
     .line 49
+    goto :goto_6
+
     .line 50
+    :catch_0
+    move-exception v1
+
     .line 51
-    filled-new-array/range {v0 .. v5}, [Lbg/a;
+    goto :goto_5
 
     .line 52
+    :cond_2
+    :goto_3
+    iget-object v1, p0, Lbg/a;->b:Lbg/d;
+
     .line 53
     .line 54
-    move-result-object v0
+    invoke-virtual {v1, v2}, Lbg/d;->b(Lbg/j;)V
+    :try_end_5
+    .catch Ljava/lang/InterruptedException; {:try_start_5 .. :try_end_5} :catch_0
+    .catchall {:try_start_5 .. :try_end_5} :catchall_2
 
     .line 55
-    sput-object v0, Lbg/a;->b:[Lbg/a;
-
     .line 56
     .line 57
-    invoke-static {v0}, LD5/a;->A([Ljava/lang/Enum;)LFe/b;
+    goto :goto_0
 
     .line 58
+    :goto_4
+    :try_start_6
+    monitor-exit v1
+    :try_end_6
+    .catchall {:try_start_6 .. :try_end_6} :catchall_0
+
     .line 59
+    :try_start_7
+    throw v2
+    :try_end_7
+    .catch Ljava/lang/InterruptedException; {:try_start_7 .. :try_end_7} :catch_0
+    .catchall {:try_start_7 .. :try_end_7} :catchall_2
+
     .line 60
+    :goto_5
+    :try_start_8
+    iget-object v2, p0, Lbg/a;->b:Lbg/d;
+
+    .line 61
+    .line 62
+    iget-object v2, v2, Lbg/d;->p:Lbg/h;
+
+    .line 63
+    .line 64
+    sget-object v3, Ljava/util/logging/Level;->WARNING:Ljava/util/logging/Level;
+
+    .line 65
+    .line 66
+    new-instance v4, Ljava/lang/StringBuilder;
+
+    .line 67
+    .line 68
+    invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 69
+    .line 70
+    .line 71
+    invoke-static {}, Ljava/lang/Thread;->currentThread()Ljava/lang/Thread;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object v5
+
+    .line 75
+    invoke-virtual {v5}, Ljava/lang/Thread;->getName()Ljava/lang/String;
+
+    .line 76
+    .line 77
+    .line 78
+    move-result-object v5
+
+    .line 79
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 80
+    .line 81
+    .line 82
+    const-string v5, " was interruppted"
+
+    .line 83
+    .line 84
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 85
+    .line 86
+    .line 87
+    invoke-virtual {v4}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 88
+    .line 89
+    .line 90
+    move-result-object v4
+
+    .line 91
+    invoke-interface {v2, v3, v4, v1}, Lbg/h;->l(Ljava/util/logging/Level;Ljava/lang/String;Ljava/lang/Throwable;)V
+    :try_end_8
+    .catchall {:try_start_8 .. :try_end_8} :catchall_2
+
+    .line 92
+    .line 93
+    .line 94
+    iput-boolean v0, p0, Lbg/a;->c:Z
+
+    .line 95
+    .line 96
     return-void
-.end method
 
-.method public static valueOf(Ljava/lang/String;)Lbg/a;
-    .locals 1
+    .line 97
+    :goto_6
+    iput-boolean v0, p0, Lbg/a;->c:Z
 
-    .line 1
-    const-class v0, Lbg/a;
-
-    .line 2
-    .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, Lbg/a;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[Lbg/a;
-    .locals 1
-
-    .line 1
-    sget-object v0, Lbg/a;->b:[Lbg/a;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [Lbg/a;
-
-    .line 8
-    .line 9
-    return-object v0
+    .line 98
+    .line 99
+    throw v1
 .end method

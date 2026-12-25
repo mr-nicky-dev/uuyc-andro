@@ -7,13 +7,14 @@ import android.view.ViewGroup;
 import androidx.compose.ui.platform.ComposeView;
 import androidx.lifecycle.S;
 import com.remote.provider.BlinkActivity;
+import p179m5.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final ViewGroup.LayoutParams f32354a = new ViewGroup.LayoutParams(-2, -2);
+    public static final ViewGroup.LayoutParams f31574a = new ViewGroup.LayoutParams(-2, -2);
 
     public static void a(BlinkActivity blinkActivity, e eVar) {
         View childAt = ((ViewGroup) blinkActivity.getWindow().getDecorView().findViewById(R.id.content)).getChildAt(0);
@@ -33,9 +34,9 @@ public abstract class f {
         if (S.h(decorView) == null) {
             S.o(decorView, blinkActivity);
         }
-        if (p059de.e.z(decorView) == null) {
-            p059de.e.a0(decorView, blinkActivity);
+        if (c.u(decorView) == null) {
+            c.D(decorView, blinkActivity);
         }
-        blinkActivity.setContentView(composeView2, f32354a);
+        blinkActivity.setContentView(composeView2, f31574a);
     }
 }

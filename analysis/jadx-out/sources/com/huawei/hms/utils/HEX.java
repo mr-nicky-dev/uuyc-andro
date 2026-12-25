@@ -1,14 +1,14 @@
 package com.huawei.hms.utils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class HEX {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final char[] f26415a = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'};
+    private static final char[] f25644a = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', 'd', 'e', 'f'};
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final char[] f26416b = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'A', 'B', 'C', 'D', 'E', 'F'};
+    private static final char[] f25645b = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'A', 'B', 'C', 'D', 'E', 'F'};
 
     private HEX() {
     }
@@ -18,12 +18,12 @@ public final class HEX {
             return new char[0];
         }
         char[] cArr2 = new char[bArr.length << 1];
-        int i10 = 0;
+        int i7 = 0;
         for (byte b4 : bArr) {
-            int i11 = i10 + 1;
-            cArr2[i10] = cArr[(b4 & 240) >>> 4];
-            i10 += 2;
-            cArr2[i11] = cArr[b4 & 15];
+            int i10 = i7 + 1;
+            cArr2[i7] = cArr[(b4 & 240) >>> 4];
+            i7 += 2;
+            cArr2[i10] = cArr[b4 & 15];
         }
         return cArr2;
     }
@@ -37,6 +37,6 @@ public final class HEX {
     }
 
     public static char[] encodeHex(byte[] bArr, boolean z) {
-        return a(bArr, z ? f26416b : f26415a);
+        return a(bArr, z ? f25645b : f25644a);
     }
 }

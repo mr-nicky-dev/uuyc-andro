@@ -1,5 +1,6 @@
 package com.huawei.hms.adapter.ui;
 
+import Z.AbstractC0945a;
 import android.app.Activity;
 import android.content.ComponentName;
 import android.content.Context;
@@ -19,27 +20,26 @@ import com.huawei.hms.utils.HMSPackageManager;
 import com.huawei.hms.utils.PackageManagerHelper;
 import com.netease.push.utils.PushConstantsImpl;
 import java.lang.ref.WeakReference;
-import p032c0.c0;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class UpdateAdapter implements IBridgeActivityDelegate {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private WeakReference<Activity> f25616a;
+    private WeakReference<Activity> f24848a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Context f25617b;
+    private Context f24849b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private int f25618c;
+    private int f24850c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private UpdateBean f25619d;
+    private UpdateBean f24851d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private boolean f25620e = false;
+    private boolean f24852e = false;
 
     private static Object a(String str, String str2, Object[] objArr) throws Throwable {
         if (TextUtils.isEmpty(str)) {
@@ -55,20 +55,20 @@ public class UpdateAdapter implements IBridgeActivityDelegate {
             return null;
         }
         Class<?>[] clsArr = new Class[objArr.length];
-        for (int i10 = 0; i10 < objArr.length; i10++) {
-            Object obj = objArr[i10];
+        for (int i7 = 0; i7 < objArr.length; i7++) {
+            Object obj = objArr[i7];
             if (obj instanceof Activity) {
-                clsArr[i10] = Activity.class;
+                clsArr[i7] = Activity.class;
             } else if (obj instanceof Context) {
-                clsArr[i10] = Context.class;
+                clsArr[i7] = Context.class;
             } else if (obj instanceof UpdateBean) {
-                clsArr[i10] = UpdateBean.class;
+                clsArr[i7] = UpdateBean.class;
             } else if (obj instanceof Integer) {
-                clsArr[i10] = Integer.TYPE;
+                clsArr[i7] = Integer.TYPE;
             } else if (obj instanceof Boolean) {
-                clsArr[i10] = Boolean.TYPE;
+                clsArr[i7] = Boolean.TYPE;
             } else {
-                HMSLog.e("UpdateAdapter", "not set args[" + i10 + "] type");
+                HMSLog.e("UpdateAdapter", "not set args[" + i7 + "] type");
             }
         }
         Class<?> cls = Class.forName(str);
@@ -76,7 +76,7 @@ public class UpdateAdapter implements IBridgeActivityDelegate {
     }
 
     private Activity b() {
-        WeakReference<Activity> weakReference = this.f25616a;
+        WeakReference<Activity> weakReference = this.f24848a;
         if (weakReference == null) {
             return null;
         }
@@ -92,7 +92,7 @@ public class UpdateAdapter implements IBridgeActivityDelegate {
         try {
             return a(str, str2, objArr);
         } catch (Throwable th) {
-            StringBuilder sbI = AbstractC2594p.i("invoke ", str, PushConstantsImpl.KEY_SEPARATOR, str2, " fail. ");
+            StringBuilder sbI = AbstractC2552p.i("invoke ", str, PushConstantsImpl.KEY_SEPARATOR, str2, " fail. ");
             sbI.append(th.getMessage());
             HMSLog.e("UpdateAdapter", sbI.toString());
             return null;
@@ -116,35 +116,35 @@ public class UpdateAdapter implements IBridgeActivityDelegate {
             c();
             return;
         }
-        this.f25617b = activity.getApplicationContext();
-        this.f25616a = new WeakReference<>(activity);
-        if (c.f25681b.a(b())) {
+        this.f24849b = activity.getApplicationContext();
+        this.f24848a = new WeakReference<>(activity);
+        if (c.f24913b.a(b())) {
             Intent intent = activity.getIntent();
             if (intent == null) {
                 c();
                 return;
             }
             try {
-                this.f25618c = intent.getIntExtra(CommonCode.MapKey.UPDATE_VERSION, 0);
+                this.f24850c = intent.getIntExtra(CommonCode.MapKey.UPDATE_VERSION, 0);
             } catch (Throwable th) {
                 HMSLog.e("UpdateAdapter", "get update_version:" + th.getMessage());
             }
-            if (this.f25618c == 0) {
+            if (this.f24850c == 0) {
                 c();
                 return;
             }
             if (intent.hasExtra("installHMS")) {
-                this.f25620e = true;
+                this.f24852e = true;
             }
             if (a(intent, activity)) {
                 return;
             }
             try {
-                if (AvailableUtil.isInstallerLibExist(this.f25617b)) {
-                    UpdateBean updateBean = (UpdateBean) a("com.huawei.hms.adapter.ui.InstallerAdapter", "setUpdateBean", new Object[]{activity, Integer.valueOf(this.f25618c), Boolean.valueOf(this.f25620e)});
-                    this.f25619d = updateBean;
+                if (AvailableUtil.isInstallerLibExist(this.f24849b)) {
+                    UpdateBean updateBean = (UpdateBean) a("com.huawei.hms.adapter.ui.InstallerAdapter", "setUpdateBean", new Object[]{activity, Integer.valueOf(this.f24850c), Boolean.valueOf(this.f24852e)});
+                    this.f24851d = updateBean;
                     a("com.huawei.hms.adapter.ui.InstallerAdapter", "startUpdateHms", new Object[]{activity, updateBean, 1001});
-                    this.f25619d = null;
+                    this.f24851d = null;
                 }
             } catch (Throwable th2) {
                 HMSLog.e("UpdateAdapter", "InstallerAdapter.startUpdateHms is failed. message：" + th2.getMessage());
@@ -156,30 +156,30 @@ public class UpdateAdapter implements IBridgeActivityDelegate {
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
     public void onBridgeActivityDestroy() {
         HMSLog.i("UpdateAdapter", "onBridgeActivityDestroy");
-        c.f25681b.b(b());
-        this.f25616a = null;
+        c.f24913b.b(b());
+        this.f24848a = null;
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public boolean onBridgeActivityResult(int i10, int i11, Intent intent) {
+    public boolean onBridgeActivityResult(int i7, int i10, Intent intent) {
         int intExtra;
-        if (i10 != getRequestCode()) {
-            this.f25619d = null;
+        if (i7 != getRequestCode()) {
+            this.f24851d = null;
             return false;
         }
-        c0.n(i11, "onBridgeActivityResult ", "UpdateAdapter");
-        if (AvailableUtil.isInstallerLibExist(this.f25617b) && i11 == 1214) {
+        AbstractC0945a.s(i10, "onBridgeActivityResult ", "UpdateAdapter");
+        if (AvailableUtil.isInstallerLibExist(this.f24849b) && i10 == 1214) {
             HMSLog.i("UpdateAdapter", "Enter update escape route");
             Activity activityB = b();
             if (activityB == null) {
                 HMSLog.e("UpdateAdapter", "bridgeActivity is null, update escape failed ");
-                this.f25619d = null;
+                this.f24851d = null;
                 return true;
             }
-            invokeMethod("com.huawei.hms.update.manager.UpdateManager", "startUpdate", new Object[]{activityB, 1001, this.f25619d});
-            this.f25619d = null;
+            invokeMethod("com.huawei.hms.update.manager.UpdateManager", "startUpdate", new Object[]{activityB, 1001, this.f24851d});
+            this.f24851d = null;
         }
-        if (i11 == -1) {
+        if (i10 == -1) {
             if (intent != null) {
                 try {
                     intExtra = intent.getIntExtra(KpmsConstant.KIT_UPDATE_RESULT, 0);
@@ -190,15 +190,15 @@ public class UpdateAdapter implements IBridgeActivityDelegate {
                 if (intExtra == 1) {
                     HMSLog.i("UpdateAdapter", "new framework update process,Error resolved successfully!");
                     SystemManager.getInstance().notifyUpdateResult(0);
-                    this.f25619d = null;
+                    this.f24851d = null;
                     a();
                     return true;
                 }
                 a(intent);
             }
-        } else if (i11 == 0) {
+        } else if (i10 == 0) {
             HMSLog.i("UpdateAdapter", "Activity.RESULT_CANCELED");
-            this.f25619d = null;
+            this.f24851d = null;
             Activity activityB2 = b();
             if (activityB2 == null) {
                 return true;
@@ -207,13 +207,13 @@ public class UpdateAdapter implements IBridgeActivityDelegate {
             if (TextUtils.isEmpty(hMSPackageName)) {
                 hMSPackageName = "com.huawei.hwid";
             }
-            if (this.f25620e || a(activityB2, hMSPackageName, this.f25618c)) {
+            if (this.f24852e || a(activityB2, hMSPackageName, this.f24850c)) {
                 HMSLog.i("UpdateAdapter", "Resolve error, process canceled by user clicking back button!");
                 SystemManager.getInstance().notifyUpdateResult(13);
             } else {
                 SystemManager.getInstance().notifyUpdateResult(0);
             }
-        } else if (i11 == 1) {
+        } else if (i10 == 1) {
             SystemManager.getInstance().notifyUpdateResult(28);
         }
         a();
@@ -226,7 +226,7 @@ public class UpdateAdapter implements IBridgeActivityDelegate {
     }
 
     @Override // com.huawei.hms.activity.IBridgeActivityDelegate
-    public void onKeyUp(int i10, KeyEvent keyEvent) {
+    public void onKeyUp(int i7, KeyEvent keyEvent) {
         HMSLog.i("UpdateAdapter", "On key up when resolve conn error");
     }
 
@@ -280,10 +280,10 @@ public class UpdateAdapter implements IBridgeActivityDelegate {
         activityB.finish();
     }
 
-    private boolean a(Context context, String str, int i10) {
-        if (context != null && !TextUtils.isEmpty(str) && i10 != 0) {
+    private boolean a(Context context, String str, int i7) {
+        if (context != null && !TextUtils.isEmpty(str) && i7 != 0) {
             PackageManagerHelper packageManagerHelper = new PackageManagerHelper(context);
-            return PackageManagerHelper.PackageStates.NOT_INSTALLED.equals(packageManagerHelper.getPackageStates(str)) || packageManagerHelper.getPackageVersionCode(str) < i10;
+            return PackageManagerHelper.PackageStates.NOT_INSTALLED.equals(packageManagerHelper.getPackageStates(str)) || packageManagerHelper.getPackageVersionCode(str) < i7;
         }
         HMSLog.w("UpdateAdapter", "Please check your params, one of params is invalid.");
         return false;

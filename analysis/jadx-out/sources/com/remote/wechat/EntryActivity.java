@@ -1,8 +1,9 @@
 package com.remote.wechat;
 
 import A0.AbstractC0055b;
-import Oe.k;
-import Sd.d;
+import Ae.q;
+import Qe.k;
+import Ud.d;
 import android.app.Activity;
 import android.content.Intent;
 import android.os.Bundle;
@@ -11,16 +12,15 @@ import com.tencent.mars.xlog.Log;
 import com.tencent.mm.opensdk.modelbase.BaseReq;
 import com.tencent.mm.opensdk.modelbase.BaseResp;
 import com.tencent.mm.opensdk.openapi.IWXAPIEventHandler;
-import p257rb.a;
-import p357ye.p;
+import p284tb.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class EntryActivity extends Activity implements IWXAPIEventHandler {
     @Override // android.app.Activity
     public final void onCreate(Bundle bundle) {
         super.onCreate(bundle);
-        p pVar = d.f12887a;
+        q qVar = d.f13999a;
         d.b();
         d.a().handleIntent(getIntent(), this);
     }
@@ -30,7 +30,7 @@ public final class EntryActivity extends Activity implements IWXAPIEventHandler 
         PushAutoTrackHelper.onNewIntent(this, intent);
         super.onNewIntent(intent);
         setIntent(intent);
-        p pVar = d.f12887a;
+        q qVar = d.f13999a;
         d.a().handleIntent(intent, this);
     }
 
@@ -38,9 +38,9 @@ public final class EntryActivity extends Activity implements IWXAPIEventHandler 
     public final void onReq(BaseReq baseReq) {
         String str = "onReq: " + baseReq;
         k.e(str, "message");
-        AbstractC0055b.u("[", a.f44651b, "][EntryActivity]", str);
+        AbstractC0055b.u("[", a.f46656b, "][EntryActivity]", str);
         if (baseReq != null) {
-            d.f12888b.f(baseReq);
+            d.f14000b.g(baseReq);
         }
         finish();
     }
@@ -49,7 +49,7 @@ public final class EntryActivity extends Activity implements IWXAPIEventHandler 
     public final void onResp(BaseResp baseResp) {
         String str = "onResp: " + baseResp;
         k.e(str, "message");
-        Log.i("[" + a.f44651b + "][EntryActivity]", str);
+        Log.i("[" + a.f46656b + "][EntryActivity]", str);
         finish();
     }
 }

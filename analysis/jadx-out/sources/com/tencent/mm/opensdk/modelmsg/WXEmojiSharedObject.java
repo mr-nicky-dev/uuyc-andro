@@ -45,9 +45,9 @@ public class WXEmojiSharedObject implements WXMediaMessage.IMediaObject {
         this.url = bundle.getString("_wxwebpageobject_url");
     }
 
-    public WXEmojiSharedObject(String str, int i10, String str2, String str3) {
+    public WXEmojiSharedObject(String str, int i7, String str2, String str3) {
         this.thumburl = str;
-        this.packageflag = i10;
+        this.packageflag = i7;
         this.packageid = str2;
         this.url = str3;
     }

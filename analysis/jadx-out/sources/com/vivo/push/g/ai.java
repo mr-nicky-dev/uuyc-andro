@@ -3,7 +3,7 @@ package com.vivo.push.g;
 import android.content.Context;
 import com.heytap.msp.push.callback.INotificationPermissionCallback;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class ai extends com.vivo.push.s {
     public ai(com.vivo.push.v vVar) {
@@ -12,7 +12,7 @@ final class ai extends com.vivo.push.s {
 
     @Override // com.vivo.push.s
     public final void a(com.vivo.push.v vVar) {
-        Context context = this.f30794a;
+        Context context = this.f30011a;
         if (context == null) {
             com.vivo.push.util.t.d("SendCommandTask", "SendCommandTask " + vVar + " ; mContext is Null");
             return;
@@ -49,9 +49,9 @@ final class ai extends com.vivo.push.s {
             com.vivo.push.m.a();
             com.vivo.push.restructure.a.a().e().e();
             com.vivo.push.util.c cVar2 = new com.vivo.push.util.c();
-            cVar2.a(this.f30794a, "com.vivo.push_preferences.hybridapptoken_v1");
+            cVar2.a(this.f30011a, "com.vivo.push_preferences.hybridapptoken_v1");
             cVar2.b();
-            new com.vivo.push.util.y(this.f30794a).b();
+            new com.vivo.push.util.y(this.f30011a).b();
         }
         if (aVarA == null) {
             com.vivo.push.util.t.d("SendCommandTask", "SendCommandTask " + vVar + " ; pushPkgInfo is Null");
@@ -67,6 +67,6 @@ final class ai extends com.vivo.push.s {
             vVar = new com.vivo.push.b.e();
             com.vivo.push.util.t.d("SendCommandTask", "SendCommandTask " + vVar + " ; pkgName is InBlackList ");
         }
-        com.vivo.push.a.a.a(this.f30794a, strA, vVar);
+        com.vivo.push.a.a.a(this.f30011a, strA, vVar);
     }
 }

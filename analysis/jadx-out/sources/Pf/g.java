@@ -1,18 +1,10 @@
 package Pf;
 
-import javax.net.ssl.SSLSocket;
-
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class g implements k {
-    @Override // Pf.k
-    public final boolean a(SSLSocket sSLSocket) {
-        boolean z = Of.e.f11165d;
-        return false;
-    }
-
-    @Override // Pf.k
-    public final m b(SSLSocket sSLSocket) {
-        return new h();
+public final class g extends h {
+    @Override // Pf.h
+    public final void b(v vVar) {
+        vVar.c(8, null);
     }
 }

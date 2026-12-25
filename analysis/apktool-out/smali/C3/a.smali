@@ -1,6 +1,6 @@
 .class public abstract LC3/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -13,7 +13,7 @@
 
     .line 1
     :try_start_0
-    invoke-static {}, Lp4/g;->s()Ljava/lang/reflect/InvocationHandler;
+    invoke-static {}, LQf/d;->l()Ljava/lang/reflect/InvocationHandler;
 
     .line 2
     .line 3
@@ -26,7 +26,7 @@
     .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 5
-    new-instance v1, LU7/e;
+    new-instance v1, Lt8/b;
 
     .line 6
     .line 7
@@ -41,7 +41,7 @@
 
     .line 11
     :cond_0
-    const-class v2, LYf/a;
+    const-class v2, Lag/a;
 
     .line 12
     .line 13
@@ -86,44 +86,50 @@
 
     .line 32
     .line 33
-    invoke-direct {v1, v0}, LU7/e;-><init>(Ljava/lang/Object;)V
+    const/4 v2, 0x2
 
     .line 34
+    invoke-direct {v1, v2, v0}, Lt8/b;-><init>(ILjava/lang/Object;)V
+
     .line 35
     .line 36
+    .line 37
     goto :goto_1
 
-    .line 37
-    :catch_0
-    new-instance v1, LN6/f;
-
     .line 38
-    .line 39
-    invoke-direct {v1}, Ljava/lang/Object;-><init>()V
+    :catch_0
+    new-instance v1, Lk8/c;
 
+    .line 39
     .line 40
+    const/4 v0, 0x2
+
     .line 41
+    invoke-direct {v1, v0}, Lk8/c;-><init>(I)V
+
     .line 42
+    .line 43
+    .line 44
     :goto_1
     sput-object v1, LC3/a;->a:LC3/b;
 
-    .line 43
-    .line 44
+    .line 45
+    .line 46
     return-void
 
-    .line 45
+    .line 47
     :catch_1
     move-exception v0
 
-    .line 46
-    new-instance v1, Ljava/lang/RuntimeException;
-
-    .line 47
     .line 48
-    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+    new-instance v1, Ljava/lang/RuntimeException;
 
     .line 49
     .line 50
+    invoke-direct {v1, v0}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
     .line 51
+    .line 52
+    .line 53
     throw v1
 .end method

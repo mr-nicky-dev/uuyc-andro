@@ -1,6 +1,6 @@
 .class public final Lcom/remote/widget/view/AutoResizeMaxLinesTextView;
 .super Landroidx/appcompat/widget/AppCompatTextView;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -20,7 +20,7 @@
     .line 1
     const-string v0, "context"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     const/4 v0, 0x4
 
@@ -385,7 +385,7 @@
 
     .line 149
     .line 150
-    invoke-static {v11, v12}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v11, v12}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 151
     .line 152

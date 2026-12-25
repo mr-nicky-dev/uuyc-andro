@@ -1,39 +1,39 @@
 package androidx.compose.foundation.text.contextmenu.modifier;
 
-import C0.X;
-import C0.Y;
-import C0.Z;
+import C0.c0;
+import C0.d0;
+import C0.e0;
 import S0.o;
-import p236q1.AbstractC2278a0;
-import p254r8.b;
-import p332x0.f;
+import p234q1.AbstractC2287a0;
+import p331x0.g;
+import p331x0.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class TextContextMenuToolbarHandlerElement extends AbstractC2278a0 {
+final class TextContextMenuToolbarHandlerElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final b f18358b;
+    public final h f18897b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Y f18359c;
+    public final d0 f18898c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final Z f18360d;
+    public final e0 f18899d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final X f18361e;
+    public final c0 f18900e;
 
-    public TextContextMenuToolbarHandlerElement(b bVar, Y y6, Z z, X x10) {
-        this.f18358b = bVar;
-        this.f18359c = y6;
-        this.f18360d = z;
-        this.f18361e = x10;
+    public TextContextMenuToolbarHandlerElement(h hVar, d0 d0Var, e0 e0Var, c0 c0Var) {
+        this.f18897b = hVar;
+        this.f18898c = d0Var;
+        this.f18899d = e0Var;
+        this.f18900e = c0Var;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        return new f(this.f18358b, this.f18359c, this.f18360d, this.f18361e);
+        return new g(this.f18897b, this.f18898c, this.f18899d, this.f18900e);
     }
 
     public final boolean equals(Object obj) {
@@ -44,22 +44,22 @@ final class TextContextMenuToolbarHandlerElement extends AbstractC2278a0 {
             return false;
         }
         TextContextMenuToolbarHandlerElement textContextMenuToolbarHandlerElement = (TextContextMenuToolbarHandlerElement) obj;
-        return this.f18358b == textContextMenuToolbarHandlerElement.f18358b && this.f18359c == textContextMenuToolbarHandlerElement.f18359c && this.f18360d == textContextMenuToolbarHandlerElement.f18360d && this.f18361e == textContextMenuToolbarHandlerElement.f18361e;
+        return this.f18897b == textContextMenuToolbarHandlerElement.f18897b && this.f18898c == textContextMenuToolbarHandlerElement.f18898c && this.f18899d == textContextMenuToolbarHandlerElement.f18899d && this.f18900e == textContextMenuToolbarHandlerElement.f18900e;
     }
 
     public final int hashCode() {
-        return this.f18361e.hashCode() + ((this.f18360d.hashCode() + ((this.f18359c.hashCode() + (this.f18358b.hashCode() * 31)) * 31)) * 31);
+        return this.f18900e.hashCode() + ((this.f18899d.hashCode() + ((this.f18898c.hashCode() + (this.f18897b.hashCode() * 31)) * 31)) * 31);
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        f fVar = (f) oVar;
-        fVar.f48116q.f44605a = null;
-        b bVar = this.f18358b;
-        fVar.f48116q = bVar;
-        bVar.f44605a = fVar;
-        fVar.f48117r = this.f18359c;
-        fVar.f48118s = this.f18360d;
-        fVar.f48119t = this.f18361e;
+        g gVar = (g) oVar;
+        gVar.f48571q.f48578a = null;
+        h hVar = this.f18897b;
+        gVar.f48571q = hVar;
+        hVar.f48578a = gVar;
+        gVar.f48572r = this.f18898c;
+        gVar.f48573s = this.f18899d;
+        gVar.f48574t = this.f18900e;
     }
 }

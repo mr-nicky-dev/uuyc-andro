@@ -1,6 +1,6 @@
 .class public final LZ0/G;
 .super LZ0/K;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -86,7 +86,7 @@
 
     .line 26
     .line 27
-    invoke-static/range {p1 .. p2}, LD5/a;->C(J)J
+    invoke-static/range {p1 .. p2}, LQf/d;->q(J)J
 
     .line 28
     .line 29
@@ -532,7 +532,7 @@
 
     .line 18
     .line 19
-    invoke-static {v0, v1, v3}, LZ/a;->c(IFI)I
+    invoke-static {v0, v1, v3}, LZ/a;->d(IFI)I
 
     .line 20
     .line 21

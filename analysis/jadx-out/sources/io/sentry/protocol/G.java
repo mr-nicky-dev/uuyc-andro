@@ -8,97 +8,97 @@ import java.io.IOException;
 import java.util.HashMap;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class G implements A0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public String f38908a;
+    public String f39197a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public String f38909b;
+    public String f39198b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public String f38910c;
+    public String f39199c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public String f38911d;
+    public String f39200d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public Double f38912e;
+    public Double f39201e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public Double f38913f;
+    public Double f39202f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public Double f38914g;
+    public Double f39203g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public Double f38915h;
+    public Double f39204h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public String f38916i;
+    public String f39205i;
     public Double j;
     public List k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public HashMap f38917l;
+    public HashMap f39206l;
 
     @Override // io.sentry.A0
     public final void serialize(Y0 y6, S s10) throws IOException {
-        A0.w wVar = (A0.w) y6;
-        wVar.b();
-        if (this.f38908a != null) {
-            wVar.f("rendering_system");
-            wVar.q(this.f38908a);
+        p281t8.a aVar = (p281t8.a) y6;
+        aVar.h();
+        if (this.f39197a != null) {
+            aVar.q("rendering_system");
+            aVar.z(this.f39197a);
         }
-        if (this.f38909b != null) {
-            wVar.f(com.heytap.mcssdk.constant.b.f25274b);
-            wVar.q(this.f38909b);
+        if (this.f39198b != null) {
+            aVar.q(com.heytap.mcssdk.constant.b.f24507b);
+            aVar.z(this.f39198b);
         }
-        if (this.f38910c != null) {
-            wVar.f("identifier");
-            wVar.q(this.f38910c);
+        if (this.f39199c != null) {
+            aVar.q("identifier");
+            aVar.z(this.f39199c);
         }
-        if (this.f38911d != null) {
-            wVar.f(RemoteMessageConst.Notification.TAG);
-            wVar.q(this.f38911d);
+        if (this.f39200d != null) {
+            aVar.q(RemoteMessageConst.Notification.TAG);
+            aVar.z(this.f39200d);
         }
-        if (this.f38912e != null) {
-            wVar.f("width");
-            wVar.p(this.f38912e);
+        if (this.f39201e != null) {
+            aVar.q("width");
+            aVar.y(this.f39201e);
         }
-        if (this.f38913f != null) {
-            wVar.f("height");
-            wVar.p(this.f38913f);
+        if (this.f39202f != null) {
+            aVar.q("height");
+            aVar.y(this.f39202f);
         }
-        if (this.f38914g != null) {
-            wVar.f("x");
-            wVar.p(this.f38914g);
+        if (this.f39203g != null) {
+            aVar.q("x");
+            aVar.y(this.f39203g);
         }
-        if (this.f38915h != null) {
-            wVar.f("y");
-            wVar.p(this.f38915h);
+        if (this.f39204h != null) {
+            aVar.q("y");
+            aVar.y(this.f39204h);
         }
-        if (this.f38916i != null) {
-            wVar.f(RemoteMessageConst.Notification.VISIBILITY);
-            wVar.q(this.f38916i);
+        if (this.f39205i != null) {
+            aVar.q(RemoteMessageConst.Notification.VISIBILITY);
+            aVar.z(this.f39205i);
         }
         if (this.j != null) {
-            wVar.f("alpha");
-            wVar.p(this.j);
+            aVar.q("alpha");
+            aVar.y(this.j);
         }
         List list = this.k;
         if (list != null && !list.isEmpty()) {
-            wVar.f("children");
-            wVar.m(s10, this.k);
+            aVar.q("children");
+            aVar.w(s10, this.k);
         }
-        HashMap map = this.f38917l;
+        HashMap map = this.f39206l;
         if (map != null) {
             for (String str : map.keySet()) {
-                p109h8.e.m(this.f38917l, str, wVar, str, s10);
+                p112h8.e.m(this.f39206l, str, aVar, str, s10);
             }
         }
-        wVar.c();
+        aVar.k();
     }
 }

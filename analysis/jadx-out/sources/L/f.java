@@ -1,29 +1,29 @@
 package L;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class f implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f8656a;
+    public final /* synthetic */ int f8928a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ l f8657b;
+    public final /* synthetic */ l f8929b;
 
-    public /* synthetic */ f(l lVar, int i10) {
-        this.f8656a = i10;
-        this.f8657b = lVar;
+    public /* synthetic */ f(l lVar, int i7) {
+        this.f8928a = i7;
+        this.f8929b = lVar;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        switch (this.f8656a) {
+        switch (this.f8928a) {
             case 0:
-                p179m5.b.N().execute(new f(this.f8657b, 1));
+                Qf.l.p().execute(new f(this.f8929b, 1));
                 break;
             default:
-                l lVar = this.f8657b;
-                if (!lVar.f8685n) {
+                l lVar = this.f8929b;
+                if (!lVar.f8957n) {
                     lVar.d();
                 }
                 break;

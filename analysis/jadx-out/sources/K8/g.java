@@ -1,71 +1,55 @@
 package K8;
 
-import ef.B;
-import p357ye.A;
+import A0.AbstractC0055b;
+import Ae.C;
+import Ae.n;
+import android.content.Intent;
+import android.net.Uri;
+import com.remote.app.BlinkApplication;
+import com.remote.deeplink.ui.DeepLinkActivity;
+import org.json.JSONObject;
+import p158kf.InterfaceC2155h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class g extends Ee.i implements Ne.f {
-
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f8234a;
+public final class g implements InterfaceC2155h {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f8235b;
+    public static final g f8738b = new g(0);
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ k f8236c;
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final /* synthetic */ int f8739a;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ g(k kVar, Ce.d dVar, int i10) {
-        super(2, dVar);
-        this.f8234a = i10;
-        this.f8236c = kVar;
+    public /* synthetic */ g(int i7) {
+        this.f8739a = i7;
     }
 
-    @Override // Ee.a
-    public final Ce.d create(Object obj, Ce.d dVar) {
-        switch (this.f8234a) {
+    @Override // p158kf.InterfaceC2155h
+    public final Object b(Object obj, Ee.e eVar) {
+        Object objS;
+        int i7 = this.f8739a;
+        C c10 = C.f1672a;
+        switch (i7) {
             case 0:
-                return new g(this.f8236c, dVar, 0);
-            case 1:
-                return new g(this.f8236c, dVar, 1);
-            case 2:
-                return new g(this.f8236c, dVar, 2);
+                ((p228pc.a) obj).c(new p323w9.d());
+                break;
             default:
-                return new g(this.f8236c, dVar, 3);
+                String str = (String) obj;
+                AbstractC0055b.u("[", p284tb.a.f46656b, "][UIApplication]", AbstractC0055b.l("wechat extInfo: ", str, "message"));
+                try {
+                    String strA = p055da.a.a(new JSONObject(str), "deeplink");
+                    objS = strA != null ? Uri.parse(strA) : null;
+                } catch (Throwable th) {
+                    objS = Y4.b.s(th);
+                }
+                Object obj2 = objS instanceof n ? null : objS;
+                BlinkApplication blinkApplication = p140ja.f.f39818a;
+                Intent intent = new Intent(p140ja.f.a(), (Class<?>) DeepLinkActivity.class);
+                intent.setData((Uri) obj2);
+                intent.addFlags(872415232);
+                p140ja.f.d(intent, p140ja.f.a());
+                break;
         }
-    }
-
-    @Override // Ne.f
-    public final Object invoke(Object obj, Object obj2) {
-        B b4 = (B) obj;
-        Ce.d dVar = (Ce.d) obj2;
-        switch (this.f8234a) {
-            case 0:
-                break;
-            case 1:
-                break;
-            case 2:
-                break;
-        }
-        return ((g) create(b4, dVar)).invokeSuspend(A.f48718a);
-    }
-
-    /* JADX WARN: Code restructure failed: missing block: B:66:0x014f, code lost:
-    
-        if (ef.D.p(1000, r13) == r0) goto L67;
-     */
-    @Override // Ee.a
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public final java.lang.Object invokeSuspend(java.lang.Object r14) {
-        /*
-            Method dump skipped, instruction units count: 414
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: K8.g.invokeSuspend(java.lang.Object):java.lang.Object");
+        return c10;
     }
 }

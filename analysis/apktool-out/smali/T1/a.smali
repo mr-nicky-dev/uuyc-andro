@@ -1,6 +1,6 @@
 .class public final LT1/a;
 .super LF4/f;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -49,7 +49,7 @@
 
 
 # virtual methods
-.method public final u(LVe/e;Ljava/lang/Object;Ljava/lang/Object;)V
+.method public final u(LXe/e;Ljava/lang/Object;Ljava/lang/Object;)V
     .locals 6
 
     .line 1
@@ -78,11 +78,11 @@
 
     .line 13
     .line 14
-    check-cast p1, LOe/c;
+    check-cast p1, LQe/c;
 
     .line 15
     .line 16
-    iget-object p1, p1, LOe/c;->d:Ljava/lang/String;
+    iget-object p1, p1, LQe/c;->d:Ljava/lang/String;
 
     .line 17
     .line 18
@@ -130,7 +130,7 @@
     int-to-long v1, p3
 
     .line 40
-    invoke-virtual {v0, v1, v2}, LX1/c;->m(J)V
+    invoke-virtual {v0, v1, v2}, LX1/c;->l(J)V
 
     .line 41
     .line 42
@@ -160,11 +160,11 @@
 
     .line 54
     .line 55
-    check-cast p1, LOe/c;
+    check-cast p1, LQe/c;
 
     .line 56
     .line 57
-    iget-object p1, p1, LOe/c;->d:Ljava/lang/String;
+    iget-object p1, p1, LQe/c;->d:Ljava/lang/String;
 
     .line 58
     .line 59
@@ -176,7 +176,7 @@
 
     .line 62
     .line 63
-    iget-object v2, v1, Lio/sentry/internal/debugmeta/c;->a:Ljava/lang/Object;
+    iget-object v2, v1, Lio/sentry/internal/debugmeta/c;->b:Ljava/lang/Object;
 
     .line 64
     .line 65
@@ -188,7 +188,7 @@
 
     .line 68
     .line 69
-    iget-object v3, p3, Lio/sentry/internal/debugmeta/c;->a:Ljava/lang/Object;
+    iget-object v3, p3, Lio/sentry/internal/debugmeta/c;->b:Ljava/lang/Object;
 
     .line 70
     .line 71
@@ -204,7 +204,7 @@
 
     .line 76
     .line 77
-    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->g()LX1/c;
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->a()LX1/c;
 
     .line 78
     .line 79
@@ -244,7 +244,7 @@
 
     .line 94
     .line 95
-    invoke-virtual {p3}, Lio/sentry/internal/debugmeta/c;->g()LX1/c;
+    invoke-virtual {p3}, Lio/sentry/internal/debugmeta/c;->a()LX1/c;
 
     .line 96
     .line 97
@@ -270,7 +270,7 @@
 
     .line 106
     .line 107
-    invoke-virtual {v1}, Lio/sentry/internal/debugmeta/c;->g()LX1/c;
+    invoke-virtual {v1}, Lio/sentry/internal/debugmeta/c;->a()LX1/c;
 
     .line 108
     .line 109
@@ -288,7 +288,7 @@
 
     .line 115
     .line 116
-    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->g()LX1/c;
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->a()LX1/c;
 
     .line 117
     .line 118

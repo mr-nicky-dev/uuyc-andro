@@ -1,6 +1,6 @@
 package com.xiaomi.push;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.annotation.TargetApi;
 import android.content.BroadcastReceiver;
 import android.content.ComponentName;
@@ -28,12 +28,12 @@ import java.io.IOException;
 import java.util.HashSet;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class i {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static String f31550a = null;
+    private static String f30768a = null;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static final Set<String> f490a;
@@ -42,19 +42,19 @@ public class i {
     private static boolean f491a = false;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static String f31551b = null;
+    private static String f30769b = null;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static String f31552c = "";
+    private static String f30770c = "";
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static String f31553d;
+    private static String f30771d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static String f31554e;
+    private static String f30772e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static final String f31555f = String.valueOf((char) 2);
+    private static final String f30773f = String.valueOf((char) 2);
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static final String[] f492a = {"--", "a-", "u-", "v-", "o-", "g-", "d-"};
@@ -69,13 +69,13 @@ public class i {
     }
 
     private static double a(double d9) {
-        int i10 = 1;
+        int i7 = 1;
         while (true) {
-            double d10 = i10;
+            double d10 = i7;
             if (d10 >= d9) {
                 return d10;
             }
-            i10 <<= 1;
+            i7 <<= 1;
         }
     }
 
@@ -83,8 +83,8 @@ public class i {
         Throwable th;
         BufferedReader bufferedReader;
         String[] strArrSplit;
-        int i10 = 0;
-        if (AbstractC0978a.z("/proc/meminfo")) {
+        int i7 = 0;
+        if (AbstractC0945a.x("/proc/meminfo")) {
             BufferedReader bufferedReader2 = null;
             try {
                 try {
@@ -92,7 +92,7 @@ public class i {
                     try {
                         String line = bufferedReader.readLine();
                         if (!TextUtils.isEmpty(line) && (strArrSplit = line.split("\\s+")) != null && strArrSplit.length >= 2 && TextUtils.isDigitsOnly(strArrSplit[1])) {
-                            i10 = Integer.parseInt(strArrSplit[1]);
+                            i7 = Integer.parseInt(strArrSplit[1]);
                         }
                         bufferedReader.close();
                     } catch (Exception unused) {
@@ -100,7 +100,7 @@ public class i {
                         if (bufferedReader2 != null) {
                             bufferedReader2.close();
                         }
-                        return i10;
+                        return i7;
                     } catch (Throwable th2) {
                         th = th2;
                         if (bufferedReader != null) {
@@ -119,7 +119,7 @@ public class i {
                 bufferedReader = null;
             }
         }
-        return i10;
+        return i7;
     }
 
     @Deprecated
@@ -143,12 +143,12 @@ public class i {
     }
 
     public static synchronized String g(Context context) {
-        String str = f31554e;
+        String str = f30772e;
         if (str != null) {
             return str;
         }
         String strB = bo.b(b(context) + a(context));
-        f31554e = strB;
+        f30772e = strB;
         return strB;
     }
 
@@ -178,7 +178,7 @@ public class i {
     private static String l(Context context) {
         String str = Build.BRAND;
         String str2 = Build.MODEL;
-        int i10 = Build.VERSION.SDK_INT;
+        int i7 = Build.VERSION.SDK_INT;
         String str3 = Build.VERSION.RELEASE;
         String str4 = Build.VERSION.INCREMENTAL;
         int iA = a();
@@ -190,8 +190,8 @@ public class i {
         sb2.append("_");
         sb2.append(str2);
         sb2.append("_");
-        sb2.append(i10);
-        AbstractC0978a.w(sb2, "_", str3, "_", str4);
+        sb2.append(i7);
+        AbstractC0945a.v(sb2, "_", str3, "_", str4);
         sb2.append("_");
         sb2.append(iA);
         sb2.append("_");
@@ -212,22 +212,22 @@ public class i {
 
     public static String d() {
         long jA = a(Environment.getDataDirectory());
-        return AbstractC0978a.k(jA / ConstantsAPI.AppSupportContentFlag.MMAPP_SUPPORT_XLS, "KB", new StringBuilder());
+        return AbstractC0945a.k(jA / ConstantsAPI.AppSupportContentFlag.MMAPP_SUPPORT_XLS, "KB", new StringBuilder());
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private static String m576a(int i10) {
-        if (i10 > 0) {
+    private static String m575a(int i7) {
+        if (i7 > 0) {
             String[] strArr = f492a;
-            if (i10 < strArr.length) {
-                return strArr[i10];
+            if (i7 < strArr.length) {
+                return strArr[i7];
             }
         }
         return f492a[0];
     }
 
     /* JADX INFO: renamed from: c, reason: collision with other method in class */
-    private static boolean m582c(Context context) {
+    private static boolean m581c(Context context) {
         Bundle bundle;
         ApplicationInfo applicationInfo;
         Bundle bundle2;
@@ -238,7 +238,7 @@ public class i {
             PackageInfo packageInfo = context.getPackageManager().getPackageInfo(context.getPackageName(), 128);
             if (packageInfo != null && (applicationInfo = packageInfo.applicationInfo) != null && (bundle2 = applicationInfo.metaData) != null && bundle2.containsKey("supportGetAndroidID")) {
                 boolean z = packageInfo.applicationInfo.metaData.getBoolean("supportGetAndroidID", true);
-                com.xiaomi.channel.commonutils.logger.b.m170b("DeviceInfo", "Get supportGetAndroidID from app metaData: " + z);
+                com.xiaomi.channel.commonutils.logger.b.m169b("DeviceInfo", "Get supportGetAndroidID from app metaData: " + z);
                 return z;
             }
         } catch (Exception e5) {
@@ -250,13 +250,13 @@ public class i {
             intent.setComponent(componentName);
             ServiceInfo serviceInfo = context.getPackageManager().getServiceInfo(componentName, 128);
             if (serviceInfo != null && (bundle = serviceInfo.metaData) != null && bundle.containsKey("supportGetAndroidID")) {
-                com.xiaomi.channel.commonutils.logger.b.m170b("DeviceInfo", "The metaData of XMPushService contains key supportGetAndroidID,so return false.");
+                com.xiaomi.channel.commonutils.logger.b.m169b("DeviceInfo", "The metaData of XMPushService contains key supportGetAndroidID,so return false.");
                 return false;
             }
         } catch (Exception e8) {
             com.xiaomi.channel.commonutils.logger.b.c("DeviceInfo", "Check supportGetAndroidID from XMPushService metaData error: " + e8.getMessage());
         }
-        com.xiaomi.channel.commonutils.logger.b.m170b("DeviceInfo", "Not configure the metaData key of supportGetAndroidID，return true by default.");
+        com.xiaomi.channel.commonutils.logger.b.m169b("DeviceInfo", "Not configure the metaData key of supportGetAndroidID，return true by default.");
         return true;
     }
 
@@ -264,26 +264,26 @@ public class i {
         if (TextUtils.isEmpty(str)) {
             return false;
         }
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
             String[] strArr = f492a;
-            if (i10 >= strArr.length) {
+            if (i7 >= strArr.length) {
                 return false;
             }
-            if (str.startsWith(strArr[i10])) {
+            if (str.startsWith(strArr[i7])) {
                 return true;
             }
-            i10++;
+            i7++;
         }
     }
 
     public static synchronized String a(Context context, boolean z) {
-        int i10;
+        int i7;
         try {
-            if (f31553d == null) {
+            if (f30771d == null) {
                 String strB = b(context);
                 String strC = "";
-                if (!j.m676d()) {
+                if (!j.m675d()) {
                     strC = z ? c(context) : j(context);
                 }
                 String strA = a(context);
@@ -291,34 +291,34 @@ public class i {
                     String strB2 = aw.a(context).b();
                     if (!TextUtils.isEmpty(strB2)) {
                         strB = strB2 + strB;
-                        i10 = 2;
+                        i7 = 2;
                     } else {
-                        String strMo251a = aw.a(context).mo251a();
-                        if (!TextUtils.isEmpty(strMo251a) && !strMo251a.startsWith("00000000-0000-0000-0000-000000000000")) {
-                            i10 = 4;
-                            strB = strMo251a;
+                        String strMo250a = aw.a(context).mo250a();
+                        if (!TextUtils.isEmpty(strMo250a) && !strMo250a.startsWith("00000000-0000-0000-0000-000000000000")) {
+                            i7 = 4;
+                            strB = strMo250a;
                         } else if (TextUtils.isEmpty(strB)) {
                             strB = k(context);
-                            i10 = 6;
+                            i7 = 6;
                         } else {
-                            i10 = 5;
+                            i7 = 5;
                         }
                     }
                 } else {
                     strB = strC + strB + strA;
-                    i10 = 1;
+                    i7 = 1;
                 }
-                com.xiaomi.channel.commonutils.logger.b.b("devid rule select:" + i10);
-                if (i10 == 3) {
-                    f31553d = strB;
+                com.xiaomi.channel.commonutils.logger.b.b("devid rule select:" + i7);
+                if (i7 == 3) {
+                    f30771d = strB;
                 } else {
-                    f31553d = m576a(i10) + bo.b(strB);
+                    f30771d = m575a(i7) + bo.b(strB);
                 }
             }
         } catch (Throwable th) {
             throw th;
         }
-        return f31553d;
+        return f30771d;
     }
 
     private static boolean b(String str) {
@@ -330,25 +330,25 @@ public class i {
     }
 
     public static String b(Context context) {
-        String str = f31551b;
+        String str = f30769b;
         if (str != null || !f491a) {
             return str;
         }
-        boolean zM582c = m582c(context);
-        f491a = zM582c;
-        if (!zM582c) {
+        boolean zM581c = m581c(context);
+        f491a = zM581c;
+        if (!zM581c) {
             return null;
         }
         try {
-            f31551b = Settings.Secure.getString(context.getContentResolver(), "android_id");
+            f30769b = Settings.Secure.getString(context.getContentResolver(), "android_id");
         } catch (Throwable th) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("failure to get androidId: " + th);
+            com.xiaomi.channel.commonutils.logger.b.m164a("failure to get androidId: " + th);
         }
-        return f31551b;
+        return f30769b;
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public static String m580b() {
+    public static String m579b() {
         return a(((a(Environment.getDataDirectory()) / 1024.0d) / 1024.0d) / 1024.0d) + "GB";
     }
 
@@ -362,18 +362,18 @@ public class i {
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public static boolean m581b(Context context) {
+    public static boolean m580b(Context context) {
         PowerManager powerManager = (PowerManager) context.getSystemService("power");
         return powerManager == null || powerManager.isScreenOn();
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static String m575a() {
+    public static String m574a() {
         return H.b.i(new StringBuilder(), a(b()), "GB");
     }
 
-    private static float a(int i10) {
-        float f10 = (((((i10 + 102400) / 524288) + 1) * 524288) / 1024.0f) / 1024.0f;
+    private static float a(int i7) {
+        float f10 = (((((i7 + 102400) / 524288) + 1) * 524288) / 1024.0f) / 1024.0f;
         double d9 = f10;
         return d9 > 0.5d ? (float) Math.ceil(d9) : f10;
     }
@@ -384,7 +384,7 @@ public class i {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m578a(Context context) {
+    public static boolean m577a(Context context) {
         Intent intentA = l.a(context, (BroadcastReceiver) null, new IntentFilter("android.intent.action.BATTERY_CHANGED"), (String) null, (Handler) null);
         if (intentA == null) {
             return false;
@@ -394,12 +394,12 @@ public class i {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m577a() {
+    public static boolean m576a() {
         return a() <= 0;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m579a(Context context, String str) {
+    public static boolean m578a(Context context, String str) {
         ApplicationInfo applicationInfo;
         PackageInfo packageInfo = (PackageInfo) bj.a((Object) context.getPackageManager(), "getPackageInfoAsUser", str, 0, 999);
         return packageInfo == null || (applicationInfo = packageInfo.applicationInfo) == null || (applicationInfo.flags & 8388608) != 8388608;
@@ -410,7 +410,7 @@ public class i {
         if (TextUtils.isEmpty(sharedPreferences.getString("default_id", null))) {
             sharedPreferences.edit().putString("default_id", str).apply();
         } else {
-            com.xiaomi.channel.commonutils.logger.b.m165a("default_id exist,do not change it.");
+            com.xiaomi.channel.commonutils.logger.b.m164a("default_id exist,do not change it.");
         }
     }
 }

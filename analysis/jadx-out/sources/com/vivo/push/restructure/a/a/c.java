@@ -12,12 +12,12 @@ import com.vivo.push.util.z;
 import java.util.Arrays;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class c extends a<com.vivo.push.restructure.a.a> {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final List<Integer> f30736b = Arrays.asList(3);
+    private static final List<Integer> f29953b = Arrays.asList(3);
 
     public c(com.vivo.push.restructure.a.a aVar, i iVar) {
         super("CheckNode", aVar, iVar);
@@ -45,11 +45,11 @@ final class c extends a<com.vivo.push.restructure.a.a> {
             String packageName = contextB.getPackageName();
             String stringExtra = intentB.getStringExtra("command_type");
             if (!TextUtils.isEmpty(stringExtra) && stringExtra.equals("reflect_receiver")) {
-                int intExtra = intentB.getIntExtra(com.heytap.mcssdk.constant.b.f25295y, -1);
+                int intExtra = intentB.getIntExtra(com.heytap.mcssdk.constant.b.f24528y, -1);
                 if (intExtra < 0) {
                     intExtra = intentB.getIntExtra("method", -1);
                 }
-                if (f30736b.contains(Integer.valueOf(intExtra)) && z.c(contextB, packageName) && !z.b(contextB)) {
+                if (f29953b.contains(Integer.valueOf(intExtra)) && z.c(contextB, packageName) && !z.b(contextB)) {
                     t.a("CheckNode", "METHOD_ON_MESSAGE is not support");
                     return 2803;
                 }
@@ -127,7 +127,7 @@ final class c extends a<com.vivo.push.restructure.a.a> {
             t.a("CheckNode", "!decrypt.equals, so securityContent == " + stringExtra + " or publickKey isempty ");
             return false;
         } catch (Exception e5) {
-            p109h8.e.o(e5, new StringBuilder("checkIntentIsSecurity Exception: "), "CheckNode");
+            p112h8.e.o(e5, new StringBuilder("checkIntentIsSecurity Exception: "), "CheckNode");
             return true;
         }
     }

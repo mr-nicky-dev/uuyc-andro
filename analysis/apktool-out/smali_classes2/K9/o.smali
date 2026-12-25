@@ -1,165 +1,120 @@
 .class public final synthetic LK9/o;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/d;
+.implements LPe/f;
 
 
 # instance fields
-.field public final synthetic a:LRa/i;
+.field public final synthetic a:I
 
-.field public final synthetic b:F
-
-.field public final synthetic c:F
-
-.field public final synthetic d:F
-
-.field public final synthetic e:F
+.field public final synthetic b:Li9/e;
 
 
 # direct methods
-.method public synthetic constructor <init>(LRa/i;FFFF)V
+.method public synthetic constructor <init>(Li9/e;II)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p3, p0, LK9/o;->a:I
 
     .line 2
     .line 3
+    iput-object p1, p0, LK9/o;->b:Li9/e;
+
     .line 4
-    iput-object p1, p0, LK9/o;->a:LRa/i;
-
     .line 5
-    .line 6
-    iput p2, p0, LK9/o;->b:F
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
+    .line 6
     .line 7
     .line 8
-    iput p3, p0, LK9/o;->c:F
-
-    .line 9
-    .line 10
-    iput p4, p0, LK9/o;->d:F
-
-    .line 11
-    .line 12
-    iput p5, p0, LK9/o;->e:F
-
-    .line 13
-    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 6
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
 
     .line 1
-    check-cast p1, LN1/c;
+    iget v0, p0, LK9/o;->a:I
 
     .line 2
     .line 3
-    const-string v0, "$this$offset"
+    check-cast p1, LF0/q;
 
     .line 4
     .line 5
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    check-cast p2, Ljava/lang/Integer;
 
     .line 6
     .line 7
-    .line 8
-    iget-object p1, p0, LK9/o;->a:LRa/i;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
+    .line 8
     .line 9
     .line 10
-    iget v0, p1, LRa/i;->a:F
+    packed-switch v0, :pswitch_data_0
 
     .line 11
     .line 12
-    iget v1, p0, LK9/o;->b:F
-
     .line 13
+    const/4 p2, 0x1
+
     .line 14
-    iget v2, p0, LK9/o;->c:F
+    invoke-static {p2}, LF0/b;->t(I)I
 
     .line 15
     .line 16
-    mul-float/2addr v1, v2
-
     .line 17
-    sub-float/2addr v0, v1
+    move-result p2
 
     .line 18
-    invoke-static {v0}, LQe/b;->y(F)I
+    iget-object v0, p0, LK9/o;->b:Li9/e;
 
     .line 19
     .line 20
+    invoke-static {v0, p1, p2}, LB/e;->a(Li9/e;LF0/q;I)V
+
     .line 21
-    move-result v0
-
     .line 22
-    iget p1, p1, LRa/i;->b:F
-
     .line 23
-    .line 24
-    iget v1, p0, LK9/o;->d:F
+    :goto_0
+    sget-object p1, LAe/C;->a:LAe/C;
 
+    .line 24
     .line 25
+    return-object p1
+
     .line 26
-    iget v2, p0, LK9/o;->e:F
+    :pswitch_0
+    const/4 p2, 0x1
 
     .line 27
+    invoke-static {p2}, LF0/b;->t(I)I
+
     .line 28
-    mul-float/2addr v1, v2
-
     .line 29
-    sub-float/2addr p1, v1
-
     .line 30
-    invoke-static {p1}, LQe/b;->y(F)I
+    move-result p2
 
     .line 31
+    iget-object v0, p0, LK9/o;->b:Li9/e;
+
     .line 32
     .line 33
-    move-result p1
+    invoke-static {v0, p1, p2}, LB/e;->a(Li9/e;LF0/q;I)V
 
     .line 34
-    int-to-long v0, v0
-
     .line 35
-    const/16 v2, 0x20
-
     .line 36
+    goto :goto_0
+
     .line 37
-    shl-long/2addr v0, v2
-
-    .line 38
-    int-to-long v2, p1
-
-    .line 39
-    const-wide v4, 0xffffffffL
-
-    .line 40
-    .line 41
-    .line 42
-    .line 43
-    .line 44
-    and-long/2addr v2, v4
-
-    .line 45
-    or-long/2addr v0, v2
-
-    .line 46
-    new-instance p1, LN1/j;
-
-    .line 47
-    .line 48
-    invoke-direct {p1, v0, v1}, LN1/j;-><init>(J)V
-
-    .line 49
-    .line 50
-    .line 51
-    return-object p1
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

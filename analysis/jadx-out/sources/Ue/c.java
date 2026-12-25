@@ -1,46 +1,16 @@
 package Ue;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+import java.io.Serializable;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class c extends a implements e {
-    static {
-        new c((char) 1, (char) 0);
-    }
+public final class c implements Serializable {
 
-    @Override // Ue.e
-    public final Comparable a() {
-        return Character.valueOf(this.f14264a);
-    }
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public static final c f14002a = new c();
+    private static final long serialVersionUID = 0;
 
-    @Override // Ue.e
-    public final Comparable b() {
-        return Character.valueOf(this.f14265b);
-    }
-
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof c)) {
-            return false;
-        }
-        if (isEmpty() && ((c) obj).isEmpty()) {
-            return true;
-        }
-        c cVar = (c) obj;
-        return this.f14264a == cVar.f14264a && this.f14265b == cVar.f14265b;
-    }
-
-    public final int hashCode() {
-        if (isEmpty()) {
-            return -1;
-        }
-        return (this.f14264a * 31) + this.f14265b;
-    }
-
-    @Override // Ue.e
-    public final boolean isEmpty() {
-        return Oe.k.f(this.f14264a, this.f14265b) > 0;
-    }
-
-    public final String toString() {
-        return this.f14264a + ".." + this.f14265b;
+    private final Object readResolve() {
+        return e.f14003a;
     }
 }

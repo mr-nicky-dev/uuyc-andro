@@ -11,7 +11,7 @@ import com.vivo.push.model.UPSNotificationMessage;
 import com.vivo.push.util.NotifyAdapterUtil;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class d extends aa {
     public d(com.vivo.push.v vVar) {
@@ -32,9 +32,9 @@ public final class d extends aa {
             return;
         }
         UPSNotificationMessage uPSNotificationMessageA = com.vivo.push.util.u.a(insideNotificationItemF);
-        boolean zEquals = this.f30794a.getPackageName().equals(pVar.d());
+        boolean zEquals = this.f30011a.getPackageName().equals(pVar.d());
         if (zEquals) {
-            NotifyAdapterUtil.cancelNotify(this.f30794a);
+            NotifyAdapterUtil.cancelNotify(this.f30011a);
         }
         if (!zEquals) {
             com.vivo.push.util.t.a("NotifyInnerClientTask", "notify is " + uPSNotificationMessageA + " ; isMatch is " + zEquals);
@@ -42,9 +42,9 @@ public final class d extends aa {
         }
         com.vivo.push.b.x xVar = new com.vivo.push.b.x(1030L);
         HashMap<String, String> map = new HashMap<>();
-        map.put(com.heytap.mcssdk.constant.b.f25274b, "2");
-        map.put(com.heytap.mcssdk.constant.b.f25275c, String.valueOf(pVar.e()));
-        map.put("platform", this.f30794a.getPackageName());
+        map.put(com.heytap.mcssdk.constant.b.f24507b, "2");
+        map.put(com.heytap.mcssdk.constant.b.f24508c, String.valueOf(pVar.e()));
+        map.put("platform", this.f30011a.getPackageName());
         String strA = com.vivo.push.restructure.a.a().e().a();
         if (!TextUtils.isEmpty(strA)) {
             map.put("remoteAppId", strA);
@@ -71,23 +71,23 @@ public final class d extends aa {
                     intent.setComponent(new ComponentName(pVar.h(), pVar.i()));
                 }
                 String packageName = intent.getComponent() == null ? null : intent.getComponent().getPackageName();
-                if (!TextUtils.isEmpty(packageName) && !this.f30794a.getPackageName().equals(packageName)) {
-                    com.vivo.push.util.t.a("NotifyInnerClientTask", "inner activity component error : local pkgName is " + this.f30794a.getPackageName() + "; but remote pkgName is " + packageName);
+                if (!TextUtils.isEmpty(packageName) && !this.f30011a.getPackageName().equals(packageName)) {
+                    com.vivo.push.util.t.a("NotifyInnerClientTask", "inner activity component error : local pkgName is " + this.f30011a.getPackageName() + "; but remote pkgName is " + packageName);
                     return;
                 }
                 if (pVar.j() != null) {
                     intent.setData(pVar.j());
                 }
                 intent.setSelector(null);
-                intent.setPackage(this.f30794a.getPackageName());
+                intent.setPackage(this.f30011a.getPackageName());
                 intent.addFlags(335544320);
-                ActivityInfo activityInfoResolveActivityInfo = intent.resolveActivityInfo(this.f30794a.getPackageManager(), WXMediaMessage.THUMB_LENGTH_LIMIT);
+                ActivityInfo activityInfoResolveActivityInfo = intent.resolveActivityInfo(this.f30011a.getPackageManager(), WXMediaMessage.THUMB_LENGTH_LIMIT);
                 if (activityInfoResolveActivityInfo != null && !activityInfoResolveActivityInfo.exported) {
                     com.vivo.push.util.t.d("NotifyInnerClientTask", "activity is not exported : " + activityInfoResolveActivityInfo.toString());
                 }
             }
             intent.putExtras(pVar.k());
-            this.f30794a.startActivity(intent);
+            this.f30011a.startActivity(intent);
         } catch (Exception e5) {
             e5.printStackTrace();
         }

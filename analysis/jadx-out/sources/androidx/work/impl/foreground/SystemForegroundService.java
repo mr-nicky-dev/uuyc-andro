@@ -1,44 +1,44 @@
 package androidx.work.impl.foreground;
 
-import F3.i;
+import Bg.C0160n;
 import G.h;
 import L3.q;
-import M3.u;
-import Oe.k;
+import M3.s;
+import Qe.k;
 import T3.a;
-import Y4.b;
 import android.app.NotificationManager;
 import android.content.Intent;
 import android.os.Build;
 import android.text.TextUtils;
+import androidx.leanback.transition.e;
 import androidx.lifecycle.LifecycleService;
 import com.huawei.hms.push.constant.RemoteMessageConst;
 import java.util.UUID;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SystemForegroundService extends LifecycleService {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final String f20286e = q.f("SystemFgService");
+    public static final String f20837e = q.f("SystemFgService");
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f20287b;
+    public boolean f20838b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public a f20288c;
+    public a f20839c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public NotificationManager f20289d;
+    public NotificationManager f20840d;
 
     public final void a() {
-        this.f20289d = (NotificationManager) getApplicationContext().getSystemService(RemoteMessageConst.NOTIFICATION);
+        this.f20840d = (NotificationManager) getApplicationContext().getSystemService(RemoteMessageConst.NOTIFICATION);
         a aVar = new a(getApplicationContext());
-        this.f20288c = aVar;
-        if (aVar.f12992i != null) {
+        this.f20839c = aVar;
+        if (aVar.f13492i != null) {
             q.d().b(a.j, "A callback already exists.");
         } else {
-            aVar.f12992i = this;
+            aVar.f13492i = this;
         }
     }
 
@@ -51,30 +51,30 @@ public class SystemForegroundService extends LifecycleService {
     @Override // androidx.lifecycle.LifecycleService, android.app.Service
     public final void onDestroy() {
         super.onDestroy();
-        this.f20288c.d();
+        this.f20839c.d();
     }
 
     @Override // android.app.Service
-    public final int onStartCommand(Intent intent, int i10, int i11) {
-        super.onStartCommand(intent, i10, i11);
-        boolean z = this.f20287b;
-        String str = f20286e;
+    public final int onStartCommand(Intent intent, int i7, int i10) {
+        super.onStartCommand(intent, i7, i10);
+        boolean z = this.f20838b;
+        String str = f20837e;
         if (z) {
             q.d().e(str, "Re-initializing SystemForegroundService after a request to shut-down.");
-            this.f20288c.d();
+            this.f20839c.d();
             a();
-            this.f20287b = false;
+            this.f20838b = false;
         }
         if (intent == null) {
             return 3;
         }
-        a aVar = this.f20288c;
+        a aVar = this.f20839c;
         aVar.getClass();
         String str2 = a.j;
         String action = intent.getAction();
         if ("ACTION_START_FOREGROUND".equals(action)) {
             q.d().e(str2, "Started foreground service " + intent);
-            aVar.f12985b.a(new h(aVar, intent.getStringExtra("KEY_WORKSPEC_ID"), false, 8));
+            aVar.f13485b.a(new h(aVar, intent.getStringExtra("KEY_WORKSPEC_ID"), false, 8));
             aVar.c(intent);
             return 3;
         }
@@ -87,11 +87,11 @@ public class SystemForegroundService extends LifecycleService {
                 return 3;
             }
             q.d().e(str2, "Stopping foreground service");
-            SystemForegroundService systemForegroundService = aVar.f12992i;
+            SystemForegroundService systemForegroundService = aVar.f13492i;
             if (systemForegroundService == null) {
                 return 3;
             }
-            systemForegroundService.f20287b = true;
+            systemForegroundService.f20838b = true;
             q.d().a(str, "Shutting down.");
             systemForegroundService.stopForeground(true);
             systemForegroundService.stopSelf();
@@ -102,26 +102,26 @@ public class SystemForegroundService extends LifecycleService {
         if (stringExtra == null || TextUtils.isEmpty(stringExtra)) {
             return 3;
         }
-        u uVar = aVar.f12984a;
+        s sVar = aVar.f13484a;
         UUID uuidFromString = UUID.fromString(stringExtra);
-        uVar.getClass();
+        sVar.getClass();
         k.e(uuidFromString, "id");
-        L3.h hVar = uVar.f9165b.f8739m;
-        V3.h hVar2 = uVar.f9167d.f14823a;
+        L3.h hVar = sVar.f9414b.f9011m;
+        V3.h hVar2 = sVar.f9416d.f14222a;
         k.d(hVar2, "workManagerImpl.workTask…ecutor.serialTaskExecutor");
-        b.D(hVar, "CancelWorkById", hVar2, new i(3, uVar, uuidFromString));
+        e.B(hVar, "CancelWorkById", hVar2, new C0160n(6, sVar, uuidFromString));
         return 3;
     }
 
     @Override // android.app.Service
-    public final void onTimeout(int i10) {
+    public final void onTimeout(int i7) {
         if (Build.VERSION.SDK_INT >= 35) {
             return;
         }
-        this.f20288c.f(2048);
+        this.f20839c.f(2048);
     }
 
-    public final void onTimeout(int i10, int i11) {
-        this.f20288c.f(i11);
+    public final void onTimeout(int i7, int i10) {
+        this.f20839c.f(i10);
     }
 }

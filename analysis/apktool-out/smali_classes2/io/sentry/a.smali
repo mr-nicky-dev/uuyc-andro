@@ -1,6 +1,6 @@
 .class public final Lio/sentry/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -8,7 +8,7 @@
 
 .field public final b:Lio/sentry/protocol/F;
 
-.field public final c:LM3/E;
+.field public final c:LM3/D;
 
 .field public final d:Ljava/lang/String;
 
@@ -20,7 +20,7 @@
 
 
 # direct methods
-.method public constructor <init>(LM3/E;)V
+.method public constructor <init>(LM3/D;)V
     .locals 1
 
     .line 15
@@ -35,7 +35,7 @@
     iput-object v0, p0, Lio/sentry/a;->b:Lio/sentry/protocol/F;
 
     .line 18
-    iput-object p1, p0, Lio/sentry/a;->c:LM3/E;
+    iput-object p1, p0, Lio/sentry/a;->c:LM3/D;
 
     .line 19
     const-string p1, "screenshot.png"
@@ -70,7 +70,7 @@
     iput-object p1, p0, Lio/sentry/a;->b:Lio/sentry/protocol/F;
 
     .line 11
-    iput-object v0, p0, Lio/sentry/a;->c:LM3/E;
+    iput-object v0, p0, Lio/sentry/a;->c:LM3/D;
 
     .line 12
     const-string p1, "view-hierarchy.json"
@@ -128,7 +128,7 @@
     iput-object p1, p0, Lio/sentry/a;->b:Lio/sentry/protocol/F;
 
     .line 28
-    iput-object p1, p0, Lio/sentry/a;->c:LM3/E;
+    iput-object p1, p0, Lio/sentry/a;->c:LM3/D;
 
     .line 29
     iput-object p3, p0, Lio/sentry/a;->f:Ljava/lang/String;
@@ -156,7 +156,7 @@
     iput-object p1, p0, Lio/sentry/a;->b:Lio/sentry/protocol/F;
 
     .line 4
-    iput-object p1, p0, Lio/sentry/a;->c:LM3/E;
+    iput-object p1, p0, Lio/sentry/a;->c:LM3/D;
 
     .line 5
     const-string p1, "thread-dump.txt"

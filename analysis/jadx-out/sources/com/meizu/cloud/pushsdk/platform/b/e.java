@@ -13,29 +13,29 @@ import java.util.concurrent.ScheduledExecutorService;
 public class e extends c<SubTagsStatus> {
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private String f27113h;
+    private String f26342h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private int f27114i;
+    private int f26343i;
     private String j;
 
     public e(Context context, com.meizu.cloud.pushsdk.platform.a.a aVar, ScheduledExecutorService scheduledExecutorService) {
         this(context, null, null, null, aVar, scheduledExecutorService);
     }
 
-    public void a(int i10) {
-        this.f27114i = i10;
+    public void a(int i7) {
+        this.f26343i = i7;
     }
 
     @Override // com.meizu.cloud.pushsdk.platform.b.c
     public Intent c() {
         Intent intent = new Intent();
-        intent.putExtra("app_id", this.f27102b);
-        intent.putExtra("app_key", this.f27103c);
-        intent.putExtra("strategy_package_name", this.f27101a.getPackageName());
-        intent.putExtra(PushConstants.REGISTER_STATUS_PUSH_ID, this.f27113h);
+        intent.putExtra("app_id", this.f26331b);
+        intent.putExtra("app_key", this.f26332c);
+        intent.putExtra("strategy_package_name", this.f26330a.getPackageName());
+        intent.putExtra(PushConstants.REGISTER_STATUS_PUSH_ID, this.f26342h);
         intent.putExtra("strategy_type", g());
-        intent.putExtra("strategy_child_type", this.f27114i);
+        intent.putExtra("strategy_child_type", this.f26343i);
         intent.putExtra("strategy_params", this.j);
         return intent;
     }
@@ -51,12 +51,12 @@ public class e extends c<SubTagsStatus> {
         String str;
         SubTagsStatus subTagsStatus = new SubTagsStatus();
         subTagsStatus.setCode("20001");
-        if (TextUtils.isEmpty(this.f27102b)) {
+        if (TextUtils.isEmpty(this.f26331b)) {
             str = "appId not empty";
-        } else if (TextUtils.isEmpty(this.f27103c)) {
+        } else if (TextUtils.isEmpty(this.f26332c)) {
             str = "appKey not empty";
         } else {
-            if (!TextUtils.isEmpty(this.f27113h)) {
+            if (!TextUtils.isEmpty(this.f26342h)) {
                 return subTagsStatus;
             }
             str = "pushId not empty";
@@ -71,15 +71,15 @@ public class e extends c<SubTagsStatus> {
         com.meizu.cloud.pushsdk.c.a.c cVarA;
         StringBuilder sb2;
         SubTagsStatus subTagsStatus = new SubTagsStatus();
-        int i10 = this.f27114i;
-        if (i10 == 0) {
-            cVarA = this.f27105e.a(this.f27102b, this.f27103c, this.f27113h, this.j);
-        } else if (i10 == 1) {
-            cVarA = this.f27105e.b(this.f27102b, this.f27103c, this.f27113h, this.j);
-        } else if (i10 != 2) {
-            cVarA = i10 != 3 ? null : this.f27105e.e(this.f27102b, this.f27103c, this.f27113h);
+        int i7 = this.f26343i;
+        if (i7 == 0) {
+            cVarA = this.f26334e.a(this.f26331b, this.f26332c, this.f26342h, this.j);
+        } else if (i7 == 1) {
+            cVarA = this.f26334e.b(this.f26331b, this.f26332c, this.f26342h, this.j);
+        } else if (i7 != 2) {
+            cVarA = i7 != 3 ? null : this.f26334e.e(this.f26331b, this.f26332c, this.f26342h);
         } else {
-            cVarA = this.f27105e.d(this.f27102b, this.f27103c, this.f27113h);
+            cVarA = this.f26334e.d(this.f26331b, this.f26332c, this.f26342h);
         }
         if (cVarA == null) {
             DebugLogger.e("Strategy", "network anResponse is null");
@@ -110,26 +110,26 @@ public class e extends c<SubTagsStatus> {
 
     public e(Context context, com.meizu.cloud.pushsdk.platform.a.a aVar, ScheduledExecutorService scheduledExecutorService, boolean z) {
         this(context, aVar, scheduledExecutorService);
-        this.f27107g = z;
+        this.f26336g = z;
     }
 
     public void e(String str) {
-        this.f27113h = str;
+        this.f26342h = str;
     }
 
     public e(Context context, String str, String str2, com.meizu.cloud.pushsdk.platform.a.a aVar, ScheduledExecutorService scheduledExecutorService) {
         super(context, str, str2, aVar, scheduledExecutorService);
-        this.f27114i = 3;
+        this.f26343i = 3;
     }
 
     @Override // com.meizu.cloud.pushsdk.platform.b.c
     public void a(SubTagsStatus subTagsStatus) {
-        PlatformMessageSender.a(this.f27101a, !TextUtils.isEmpty(this.f27104d) ? this.f27104d : this.f27101a.getPackageName(), subTagsStatus);
+        PlatformMessageSender.a(this.f26330a, !TextUtils.isEmpty(this.f26333d) ? this.f26333d : this.f26330a.getPackageName(), subTagsStatus);
     }
 
     public e(Context context, String str, String str2, String str3, com.meizu.cloud.pushsdk.platform.a.a aVar, ScheduledExecutorService scheduledExecutorService) {
         this(context, str, str2, aVar, scheduledExecutorService);
-        this.f27113h = str3;
+        this.f26342h = str3;
     }
 
     public void a(String str) {
@@ -138,6 +138,6 @@ public class e extends c<SubTagsStatus> {
 
     @Override // com.meizu.cloud.pushsdk.platform.b.c
     public boolean a() {
-        return (TextUtils.isEmpty(this.f27102b) || TextUtils.isEmpty(this.f27103c) || TextUtils.isEmpty(this.f27113h)) ? false : true;
+        return (TextUtils.isEmpty(this.f26331b) || TextUtils.isEmpty(this.f26332c) || TextUtils.isEmpty(this.f26342h)) ? false : true;
     }
 }

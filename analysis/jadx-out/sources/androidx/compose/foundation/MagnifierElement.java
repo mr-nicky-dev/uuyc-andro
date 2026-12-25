@@ -1,42 +1,42 @@
 package androidx.compose.foundation;
 
 import A0.AbstractC0055b;
-import C0.n0;
-import C0.o0;
+import C0.t0;
+import C0.u0;
 import N1.f;
-import Oe.k;
+import Qe.k;
 import S0.o;
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.view.View;
 import p032c0.U;
 import p032c0.V;
-import p032c0.i0;
-import p236q1.AbstractC2278a0;
-import p236q1.AbstractC2284f;
-import p347y1.t;
+import p032c0.f0;
+import p234q1.AbstractC2287a0;
+import p234q1.AbstractC2293f;
+import p348y1.t;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class MagnifierElement extends AbstractC2278a0 {
+public final class MagnifierElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final o0 f18251b;
+    public final u0 f18790b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final n0 f18252c;
+    public final t0 f18791c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final i0 f18253d;
+    public final f0 f18792d;
 
-    public MagnifierElement(o0 o0Var, n0 n0Var, i0 i0Var) {
-        this.f18251b = o0Var;
-        this.f18252c = n0Var;
-        this.f18253d = i0Var;
+    public MagnifierElement(u0 u0Var, t0 t0Var, f0 f0Var) {
+        this.f18790b = u0Var;
+        this.f18791c = t0Var;
+        this.f18792d = f0Var;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        return new U(this.f18251b, this.f18252c, this.f18253d);
+        return new U(this.f18790b, this.f18791c, this.f18792d);
     }
 
     public final boolean equals(Object obj) {
@@ -44,25 +44,25 @@ public final class MagnifierElement extends AbstractC2278a0 {
     }
 
     public final int hashCode() {
-        return this.f18253d.hashCode() + ((this.f18252c.hashCode() + AbstractC0055b.e(AbstractC0978a.c(AbstractC0978a.c(AbstractC0055b.c(AbstractC0055b.e(AbstractC0978a.c(this.f18251b.hashCode() * 961, Float.NaN, 31), 31, true), 31, 9205357640488583168L), Float.NaN, 31), Float.NaN, 31), 31, true)) * 31);
+        return this.f18792d.hashCode() + ((this.f18791c.hashCode() + AbstractC0055b.e(AbstractC0945a.d(AbstractC0945a.d(AbstractC0055b.c(AbstractC0055b.e(AbstractC0945a.d(this.f18790b.hashCode() * 961, Float.NaN, 31), 31, true), 31, 9205357640488583168L), Float.NaN, 31), Float.NaN, 31), 31, true)) * 31);
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
         U u10 = (U) oVar;
         u10.getClass();
-        i0 i0Var = u10.f22022q;
-        View view = u10.f22023r;
-        N1.c cVar = u10.f22024s;
-        u10.f22020o = this.f18251b;
-        u10.f22021p = this.f18252c;
-        i0 i0Var2 = this.f18253d;
-        u10.f22022q = i0Var2;
-        View viewX = AbstractC2284f.x(u10);
-        N1.c cVar2 = AbstractC2284f.v(u10).f43204x;
-        if (u10.f22025t != null) {
-            t tVar = V.f22031a;
-            if (((!Float.isNaN(Float.NaN) || !Float.isNaN(Float.NaN)) && !i0Var2.a()) || !f.a(Float.NaN, Float.NaN) || !f.a(Float.NaN, Float.NaN) || !i0Var2.equals(i0Var) || !viewX.equals(view) || !k.a(cVar2, cVar)) {
+        f0 f0Var = u10.f21315q;
+        View view = u10.f21316r;
+        N1.c cVar = u10.f21317s;
+        u10.f21313o = this.f18790b;
+        u10.f21314p = this.f18791c;
+        f0 f0Var2 = this.f18792d;
+        u10.f21315q = f0Var2;
+        View viewX = AbstractC2293f.x(u10);
+        N1.c cVar2 = AbstractC2293f.v(u10).f43677x;
+        if (u10.f21318t != null) {
+            t tVar = V.f21324a;
+            if (((!Float.isNaN(Float.NaN) || !Float.isNaN(Float.NaN)) && !f0Var2.a()) || !f.a(Float.NaN, Float.NaN) || !f.a(Float.NaN, Float.NaN) || !f0Var2.equals(f0Var) || !viewX.equals(view) || !k.a(cVar2, cVar)) {
                 u10.T0();
             }
         }

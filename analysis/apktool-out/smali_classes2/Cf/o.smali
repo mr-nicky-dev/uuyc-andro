@@ -1,81 +1,109 @@
 .class public final LCf/o;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LCf/X;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:LAf/s;
+.field public a:[D
 
-.field public b:Z
+.field public b:I
 
 
-# direct methods
-.method public constructor <init>(Lyf/g;)V
-    .locals 10
+# virtual methods
+.method public final a()Ljava/lang/Object;
+    .locals 2
 
     .line 1
-    const-string v0, "descriptor"
+    iget-object v0, p0, LCf/o;->a:[D
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iget v1, p0, LCf/o;->b:I
 
     .line 4
     .line 5
-    .line 6
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-static {v0, v1}, Ljava/util/Arrays;->copyOf([DI)[D
 
+    .line 6
     .line 7
     .line 8
+    move-result-object v0
+
     .line 9
-    new-instance v0, LAf/s;
+    const-string v1, "copyOf(...)"
 
     .line 10
     .line 11
-    new-instance v1, LB9/Z0;
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 12
     .line 13
-    const/4 v8, 0x0
-
     .line 14
-    const/4 v9, 0x2
+    return-object v0
+.end method
 
+.method public final b(I)V
+    .locals 2
+
+    .line 1
+    iget-object v0, p0, LCf/o;->a:[D
+
+    .line 2
+    .line 3
+    array-length v1, v0
+
+    .line 4
+    if-ge v1, p1, :cond_1
+
+    .line 5
+    .line 6
+    array-length v1, v0
+
+    .line 7
+    mul-int/lit8 v1, v1, 0x2
+
+    .line 8
+    .line 9
+    if-ge p1, v1, :cond_0
+
+    .line 10
+    .line 11
+    move p1, v1
+
+    .line 12
+    :cond_0
+    invoke-static {v0, p1}, Ljava/util/Arrays;->copyOf([DI)[D
+
+    .line 13
+    .line 14
     .line 15
-    const/4 v2, 0x2
+    move-result-object p1
 
     .line 16
-    const-class v4, LCf/o;
+    const-string v0, "copyOf(...)"
 
     .line 17
     .line 18
-    const-string v5, "readIfAbsent"
+    invoke-static {p1, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 19
     .line 20
-    const-string v6, "readIfAbsent(Lkotlinx/serialization/descriptors/SerialDescriptor;I)Z"
-
     .line 21
+    iput-object p1, p0, LCf/o;->a:[D
+
     .line 22
-    const/4 v7, 0x0
-
     .line 23
-    move-object v3, p0
-
-    .line 24
-    invoke-direct/range {v1 .. v9}, LB9/Z0;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;III)V
-
-    .line 25
-    .line 26
-    .line 27
-    invoke-direct {v0, p1, v1}, LAf/s;-><init>(Lyf/g;LB9/Z0;)V
-
-    .line 28
-    .line 29
-    .line 30
-    iput-object v0, v3, LCf/o;->a:LAf/s;
-
-    .line 31
-    .line 32
+    :cond_1
     return-void
+.end method
+
+.method public final d()I
+    .locals 1
+
+    .line 1
+    iget v0, p0, LCf/o;->b:I
+
+    .line 2
+    .line 3
+    return v0
 .end method

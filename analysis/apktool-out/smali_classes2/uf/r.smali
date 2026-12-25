@@ -1,95 +1,103 @@
-.class public final synthetic Luf/r;
+.class public final Luf/r;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements Lwf/a;
 
 
 # instance fields
-.field public final synthetic a:Luf/s;
+.field public final a:LQe/m;
 
-.field public final synthetic b:C
+.field public final b:Ljava/lang/String;
 
 
 # direct methods
-.method public synthetic constructor <init>(Luf/s;C)V
-    .locals 0
+.method public constructor <init>(LQe/m;)V
+    .locals 1
+
+    .line 4
+    move-object v0, p1
+
+    check-cast v0, LQe/c;
+
+    .line 5
+    iget-object v0, v0, LQe/c;->d:Ljava/lang/String;
+
+    .line 6
+    invoke-direct {p0, p1, v0}, Luf/r;-><init>(LQe/m;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(LQe/m;Ljava/lang/String;)V
+    .locals 1
+
+    const-string v0, "property"
+
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
+    iput-object p1, p0, Luf/r;->a:LQe/m;
+
     .line 3
-    .line 4
-    iput-object p1, p0, Luf/r;->a:Luf/s;
+    iput-object p2, p0, Luf/r;->b:Ljava/lang/String;
 
-    .line 5
-    .line 6
-    iput-char p2, p0, Luf/r;->b:C
-
-    .line 7
-    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 2
+.method public final e(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    iget-object v0, p0, Luf/r;->a:LQe/m;
 
     .line 2
     .line 3
-    const-string v1, "Expected "
+    invoke-interface {v0, p1}, LXe/d;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
     .line 6
+    move-result-object v1
+
     .line 7
+    const/4 v2, 0x0
+
     .line 8
-    iget-object v1, p0, Luf/r;->a:Luf/s;
+    if-nez v1, :cond_0
 
     .line 9
     .line 10
-    iget-object v1, v1, Luf/s;->b:Ljava/lang/String;
+    invoke-virtual {v0, p1, p2}, LQe/m;->l(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 11
     .line 12
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 13
-    .line 14
-    .line 15
-    const-string v1, " but got "
+    return-object v2
 
+    .line 14
+    :cond_0
+    invoke-virtual {v1, p2}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
+
+    .line 15
     .line 16
     .line 17
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    move-result p1
 
     .line 18
+    if-eqz p1, :cond_1
+
     .line 19
     .line 20
-    iget-char v1, p0, Luf/r;->b:C
+    return-object v2
 
     .line 21
-    .line 22
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 23
-    .line 24
-    .line 25
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 26
-    .line 27
-    .line 28
-    move-result-object v0
-
-    .line 29
-    return-object v0
+    :cond_1
+    return-object v1
 .end method

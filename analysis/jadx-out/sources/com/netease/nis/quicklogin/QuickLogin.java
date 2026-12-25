@@ -1,6 +1,6 @@
 package com.netease.nis.quicklogin;
 
-import Kf.o;
+import Mf.n;
 import U3.l;
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -24,10 +24,10 @@ import javax.crypto.spec.GCMParameterSpec;
 import javax.crypto.spec.SecretKeySpec;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p097g8.e;
-import p195n8.f;
+import p098g8.e;
+import p197n8.f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class QuickLogin {
     public static boolean DEBUG = false;
@@ -40,57 +40,57 @@ public class QuickLogin {
     public static final String publicKey = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAjZBIRMtccHrq2VXapzir50diR1uZrR/SHc/mHMvW7sCZ7Bw/VfJkgdYCaNyyLLiIuOGw/OxHiocw95qPayfiMJkkKSR+XUc5KKWQuFSHmw2LNmq9YPdVtsqAjAQ4Qe3XcN1WQnrSpLsLer0WFSI+h0riBnvR9y9kn25RlC/uCvEo0//4r340RgOC1XLr3OPE1Nxc4WbrTN8uEB0hZ6PtWAY0ZQ6X8G+EXecbWHIhgBi9LhKhsZmIx3u/O+z+Jqx54nGgNhxVawsHtUBblT/oUAJzO0NkvYU0zFZ2ses9VnXXo/QwoYqcwnLIcf7zrQg5nVLTNyVpPZAFNdF/WsYJLQIDAQAB";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public String f27208a;
+    public String f26437a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Context f27209b;
+    public Context f26438b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public d f27210c;
+    public d f26439c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public String f27211d;
+    public String f26440d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f27212e;
+    public int f26441e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public String f27213f;
+    public String f26442f;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public String f27215h;
+    public String f26444h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public String f27216i;
+    public String f26445i;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public long f27218m;
+    public long f26447m;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public String f27214g = null;
+    public String f26443g = null;
     public JSONObject j = null;
     public boolean k = false;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public boolean f27217l = false;
+    public boolean f26446l = false;
 
     public static QuickLogin getInstance(Context context, String str) throws Throwable {
-        QuickLogin quickLogin = c.f27226a;
+        QuickLogin quickLogin = c.f26455a;
         quickLogin.init(context, str);
         return quickLogin;
     }
 
     public final void a(String str, QuickLoginListener quickLoginListener, b bVar) throws JSONException {
         String strEncodeToString;
-        this.f27212e = p097g8.a.a(this.f27209b);
-        Logger.d("networkType:" + this.f27212e);
-        int i10 = this.f27212e;
-        if (i10 == 5) {
+        this.f26441e = p098g8.a.a(this.f26438b);
+        Logger.d("networkType:" + this.f26441e);
+        int i7 = this.f26441e;
+        if (i7 == 5) {
             a(-5, "无法判断网络类型");
             a(quickLoginListener, "无法判断网络类型");
             return;
         }
-        if (i10 == 4) {
+        if (i7 == 4) {
             a(-4, "当前仅wifi联网");
             a(quickLoginListener, "当前仅wifi联网，请连接数据流量");
             return;
@@ -102,9 +102,9 @@ public class QuickLogin {
         String randomString = EncryptUtil.getRandomString(16);
         String randomString2 = EncryptUtil.getRandomString(12);
         JSONObject jSONObject = new JSONObject();
-        jSONObject.put("businessId", this.f27211d);
+        jSONObject.put("businessId", this.f26440d);
         if (this.k) {
-            jSONObject.put("operatorType", this.f27212e);
+            jSONObject.put("operatorType", this.f26441e);
         } else {
             jSONObject.put("phone", str);
         }
@@ -120,7 +120,7 @@ public class QuickLogin {
         } catch (Exception e5) {
             Logger.e(e5.getMessage());
             a(quickLoginListener, e5.toString());
-            a("AES_ENCRYPT_ERROR", this.f27208a, -1, "AES加密异常：" + e5.getMessage(), jSONObject.toString());
+            a("AES_ENCRYPT_ERROR", this.f26437a, -1, "AES加密异常：" + e5.getMessage(), jSONObject.toString());
             strEncodeToString = null;
         }
         String strRSAEncrypt = EncryptUtil.RSAEncrypt(randomString2 + randomString, publicKey);
@@ -137,12 +137,12 @@ public class QuickLogin {
         map2.put("version", SDK_VERSION);
         map2.put("model", Build.MODEL);
         map2.put("osVersion", Build.VERSION.RELEASE);
-        HttpUtil.doPostRequestByForm(this.f27208a, map, map2, new a(this, System.currentTimeMillis(), quickLoginListener, randomString, randomString2, bVar, map));
+        HttpUtil.doPostRequestByForm(this.f26437a, map, map2, new a(this, System.currentTimeMillis(), quickLoginListener, randomString, randomString2, bVar, map));
     }
 
     public int checkNetWork(Context context) {
         try {
-            return p097g8.a.a(context);
+            return p098g8.a.a(context);
         } catch (JSONException e5) {
             Logger.e(e5.getMessage());
             return 5;
@@ -191,17 +191,17 @@ public class QuickLogin {
 
     public void getToken(String str, QuickLoginTokenListener quickLoginTokenListener) {
         try {
-            if (!this.f27217l) {
-                this.f27208a = "https://ye.dun.163yun.com/v1/preCheck";
+            if (!this.f26446l) {
+                this.f26437a = "https://ye.dun.163yun.com/v1/preCheck";
             }
             this.k = false;
-            p037c5.a aVar = new p037c5.a();
-            aVar.f22362b = this;
-            aVar.f22361a = quickLoginTokenListener;
-            a(str, quickLoginTokenListener, aVar);
+            l lVar = new l();
+            lVar.f13758b = this;
+            lVar.f13757a = quickLoginTokenListener;
+            a(str, quickLoginTokenListener, lVar);
         } catch (Exception e5) {
             e5.printStackTrace();
-            a("JSON_ENCRYPT_ERROR", this.f27208a, -2, "json解析异常：" + e5.getMessage(), "");
+            a("JSON_ENCRYPT_ERROR", this.f26437a, -2, "json解析异常：" + e5.getMessage(), "");
         }
     }
 
@@ -222,12 +222,12 @@ public class QuickLogin {
         } catch (ClassNotFoundException | IllegalAccessException | NoSuchFieldException unused2) {
         }
         Context applicationContext = context.getApplicationContext();
-        this.f27209b = applicationContext;
-        this.f27211d = str;
-        p097g8.c cVar = p097g8.b.f36252a;
+        this.f26438b = applicationContext;
+        this.f26440d = str;
+        p098g8.c cVar = p098g8.b.f36473a;
         cVar.getClass();
-        if (!p097g8.c.f36253i) {
-            cVar.f36254f = str;
+        if (!p098g8.c.f36474i) {
+            cVar.f36475f = str;
             SharedPreferences defaultSharedPreferences = PreferenceManager.getDefaultSharedPreferences(applicationContext);
             if (defaultSharedPreferences.contains("uuid")) {
                 string = defaultSharedPreferences.getString("uuid", "");
@@ -236,8 +236,8 @@ public class QuickLogin {
                 defaultSharedPreferences.edit().putString("uuid", string2).apply();
                 string = string2;
             }
-            cVar.f36255g = string;
-            cVar.f36256h = System.currentTimeMillis();
+            cVar.f36476g = string;
+            cVar.f36477h = System.currentTimeMillis();
             try {
                 cVar.allowStartUpload(false);
                 if (applicationContext.getExternalFilesDir("qCrash") != null) {
@@ -248,27 +248,27 @@ public class QuickLogin {
             } catch (Exception e5) {
                 e5.printStackTrace();
             }
-            p097g8.c.f36253i = true;
+            p098g8.c.f36474i = true;
         }
-        e.c().f36258a.f42280a = this.f27211d;
+        e.c().f36479a.f42503a = this.f26440d;
     }
 
     public boolean isPreLoginResultValid() {
-        return System.currentTimeMillis() - this.f27218m <= 102000;
+        return System.currentTimeMillis() - this.f26447m <= 102000;
     }
 
     public void onePass(QuickLoginTokenListener quickLoginTokenListener) {
         try {
-            d dVar = this.f27210c;
+            d dVar = this.f26439c;
             if (dVar == null) {
                 Logger.e("预取号异常，请查看预取号对应的错误回调");
                 return;
             }
             try {
-                dVar.a().d(dVar.f27229c, quickLoginTokenListener);
+                dVar.a().d(dVar.f26458c, quickLoginTokenListener);
             } catch (Exception e5) {
                 e5.printStackTrace();
-                quickLoginTokenListener.onGetTokenError(dVar.f27229c, e5.toString());
+                quickLoginTokenListener.onGetTokenError(dVar.f26458c, e5.toString());
             }
         } catch (Exception e8) {
             e8.printStackTrace();
@@ -277,14 +277,17 @@ public class QuickLogin {
 
     public void prefetchMobileNumber(QuickLoginPreMobileListener quickLoginPreMobileListener) {
         try {
-            if (!this.f27217l) {
-                this.f27208a = "https://ye.dun.163yun.com/v1/oneclick/preCheck";
+            if (!this.f26446l) {
+                this.f26437a = "https://ye.dun.163yun.com/v1/oneclick/preCheck";
             }
             this.k = true;
-            a(null, quickLoginPreMobileListener, new l(this, quickLoginPreMobileListener));
+            U3.e eVar = new U3.e();
+            eVar.f13742b = this;
+            eVar.f13741a = quickLoginPreMobileListener;
+            a(null, quickLoginPreMobileListener, eVar);
         } catch (Exception e5) {
             e5.printStackTrace();
-            a("JSON_ENCRYPT_ERROR", this.f27208a, -2, "json解析异常：" + e5.getMessage(), "");
+            a("JSON_ENCRYPT_ERROR", this.f26437a, -2, "json解析异常：" + e5.getMessage(), "");
         }
     }
 
@@ -304,62 +307,62 @@ public class QuickLogin {
         this.j = jSONObject;
     }
 
-    public void setFetchNumberTimeout(int i10) {
-        fetchNumberTimeout = i10;
+    public void setFetchNumberTimeout(int i7) {
+        fetchNumberTimeout = i7;
     }
 
     public void setPreCheckUrl(String str) {
-        this.f27217l = true;
-        this.f27208a = str;
+        this.f26446l = true;
+        this.f26437a = str;
     }
 
-    public void setPrefetchNumberTimeout(int i10) {
-        prefetchNumberTimeout = i10;
+    public void setPrefetchNumberTimeout(int i7) {
+        prefetchNumberTimeout = i7;
     }
 
     public static QuickLogin getInstance() {
-        return c.f27226a;
+        return c.f26455a;
     }
 
-    public final void a(int i10, String str) {
+    public final void a(int i7, String str) {
         e eVarC = e.c();
-        f fVar = eVarC.f36258a;
-        fVar.f42282c = SDK_VERSION;
-        fVar.f42281b = String.valueOf(System.currentTimeMillis());
-        fVar.f42284e = Build.MODEL;
-        fVar.f42285f = Build.VERSION.RELEASE;
-        f fVar2 = eVarC.f36258a;
-        fVar2.f42283d = "userErr";
-        o oVar = (o) fVar2.f42286g;
-        oVar.f8624a = i10;
-        oVar.f8627d = str;
-        oVar.f8625b = "";
-        oVar.f8626c = "";
-        oVar.f8628e = "";
-        oVar.f8629f = "";
+        f fVar = eVarC.f36479a;
+        fVar.f42505c = SDK_VERSION;
+        fVar.f42504b = String.valueOf(System.currentTimeMillis());
+        fVar.f42507e = Build.MODEL;
+        fVar.f42508f = Build.VERSION.RELEASE;
+        f fVar2 = eVarC.f36479a;
+        fVar2.f42506d = "userErr";
+        n nVar = (n) fVar2.f42509g;
+        nVar.f9871a = i7;
+        nVar.f9874d = str;
+        nVar.f9872b = "";
+        nVar.f9873c = "";
+        nVar.f9875e = "";
+        nVar.f9876f = "";
         e.c().d();
     }
 
-    public final void a(String str, String str2, int i10, String str3, String str4) {
-        e.c().b("parseErr", str, str2, i10, str3, str4, "");
+    public final void a(String str, String str2, int i7, String str3, String str4) {
+        e.c().b("parseErr", str, str2, i7, str3, str4, "");
         e.c().d();
     }
 
     public static d a(QuickLogin quickLogin) {
         boolean z = quickLogin.k;
-        if (z && (quickLogin.f27216i == null || quickLogin.f27215h == null)) {
+        if (z && (quickLogin.f26445i == null || quickLogin.f26444h == null)) {
             throw new RuntimeException("appKey,appId is not allowed to be null");
         }
-        String str = quickLogin.f27214g;
+        String str = quickLogin.f26443g;
         if (str != null) {
-            Context context = quickLogin.f27209b;
+            Context context = quickLogin.f26438b;
             if (context != null) {
-                Dc.a aVar = new Dc.a();
-                aVar.f4895d = z;
-                aVar.f4893b = quickLogin.f27215h;
-                aVar.f4892a = quickLogin.f27216i;
-                aVar.f4896e = str;
-                aVar.f4894c = quickLogin.f27212e;
+                Fc.a aVar = new Fc.a();
+                aVar.f6687d = z;
+                aVar.f6685b = quickLogin.f26444h;
+                aVar.f6684a = quickLogin.f26445i;
+                aVar.f6688e = str;
+                aVar.f6686c = quickLogin.f26441e;
                 return new d(context, aVar);
             }
             throw new RuntimeException("mContext is not allowed to be null");
@@ -369,10 +372,10 @@ public class QuickLogin {
 
     public final void a(QuickLoginListener quickLoginListener, String str) {
         if (quickLoginListener instanceof QuickLoginPreMobileListener) {
-            String str2 = this.f27214g;
+            String str2 = this.f26443g;
             quickLoginListener.onGetMobileNumberError(str2 != null ? str2 : "易盾token为空", str);
         } else if (quickLoginListener instanceof QuickLoginTokenListener) {
-            String str3 = this.f27214g;
+            String str3 = this.f26443g;
             quickLoginListener.onGetTokenError(str3 != null ? str3 : "易盾token为空", str);
         }
     }

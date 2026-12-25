@@ -7,7 +7,7 @@ import com.heytap.mcssdk.constant.b;
 import java.lang.ref.WeakReference;
 import java.util.HashSet;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ApiRecorder {
     private static final String TAG = "ApiRecorder";
@@ -15,14 +15,14 @@ public class ApiRecorder {
     static final HashSet<Type> apis = new HashSet<>();
     static final HashSet<Stage> stages = new HashSet<>();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum Stage {
         enterGame,
         createRole,
         levelUp
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum Type {
         init,
         login,
@@ -62,20 +62,20 @@ public class ApiRecorder {
     }
 
     public static void init(SharedPreferences sharedPreferences) {
+        int i7;
         int i10;
-        int i11;
         spRef = new WeakReference<>(sharedPreferences);
-        String string = sharedPreferences.getString(b.f25274b, null);
+        String string = sharedPreferences.getString(b.f24507b, null);
         if (!TextUtils.isEmpty(string)) {
             Type[] typeArrValues = Type.values();
             for (String str : string.split(",")) {
                 try {
-                    i11 = Integer.parseInt(str);
+                    i10 = Integer.parseInt(str);
                 } catch (Exception unused) {
-                    i11 = -1;
+                    i10 = -1;
                 }
-                if (i11 >= 0) {
-                    apis.add(typeArrValues[i11]);
+                if (i10 >= 0) {
+                    apis.add(typeArrValues[i10]);
                 }
             }
         }
@@ -86,12 +86,12 @@ public class ApiRecorder {
         Stage[] stageArrValues = Stage.values();
         for (String str2 : string2.split(",")) {
             try {
-                i10 = Integer.parseInt(str2);
+                i7 = Integer.parseInt(str2);
             } catch (Exception unused2) {
-                i10 = -1;
+                i7 = -1;
             }
-            if (i10 >= 0) {
-                stages.add(stageArrValues[i10]);
+            if (i7 >= 0) {
+                stages.add(stageArrValues[i7]);
             }
         }
     }
@@ -106,7 +106,7 @@ public class ApiRecorder {
                 sb2.append(type.ordinal());
             }
         }
-        sharedPreferences.edit().putString(b.f25274b, sb2.toString()).commit();
+        sharedPreferences.edit().putString(b.f24507b, sb2.toString()).commit();
         StringBuilder sb3 = new StringBuilder();
         for (Stage stage : Stage.values()) {
             if (stages.contains(stage)) {

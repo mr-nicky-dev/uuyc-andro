@@ -12,44 +12,44 @@ import java.util.HashMap;
 import java.util.Locale;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class j {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile int f31847a = 0;
+    private static volatile int f31067a = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static Map<String, m> f664a = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static int f31848b = -1;
+    private static int f31068b = -1;
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m670a() {
+    public static boolean m669a() {
         return a() == 1;
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public static boolean m674b() {
+    public static boolean m673b() {
         return a() == 2;
     }
 
     /* JADX INFO: renamed from: c, reason: collision with other method in class */
-    public static boolean m675c() {
-        if (f31848b < 0) {
-            f31848b = !m677e() ? 1 : 0;
+    public static boolean m674c() {
+        if (f31068b < 0) {
+            f31068b = !m676e() ? 1 : 0;
         }
-        return f31848b > 0;
+        return f31068b > 0;
     }
 
     /* JADX INFO: renamed from: d, reason: collision with other method in class */
-    public static boolean m676d() {
+    public static boolean m675d() {
         return !m.China.name().equalsIgnoreCase(a(b()).name());
     }
 
     /* JADX INFO: renamed from: e, reason: collision with other method in class */
-    public static boolean m677e() {
+    public static boolean m676e() {
         String strA = "";
         try {
             strA = q.a("ro.miui.ui.version.code", "");
@@ -59,16 +59,16 @@ public class j {
     }
 
     public static int a() {
-        if (f31847a == 0) {
+        if (f31067a == 0) {
             try {
-                f31847a = (TextUtils.isEmpty(m668a("ro.miui.ui.version.code")) && TextUtils.isEmpty(m668a("ro.miui.ui.version.name"))) ? 2 : 1;
+                f31067a = (TextUtils.isEmpty(m667a("ro.miui.ui.version.code")) && TextUtils.isEmpty(m667a("ro.miui.ui.version.name"))) ? 2 : 1;
             } catch (Throwable th) {
                 com.xiaomi.channel.commonutils.logger.b.a("get isMIUI failed", th);
-                f31847a = 0;
+                f31067a = 0;
             }
-            com.xiaomi.channel.commonutils.logger.b.b("isMIUI's value is: " + f31847a);
+            com.xiaomi.channel.commonutils.logger.b.b("isMIUI's value is: " + f31067a);
         }
-        return f31847a;
+        return f31067a;
     }
 
     public static String b() {
@@ -89,7 +89,7 @@ public class j {
             strA = q.a("ro.csc.countryiso_code", "");
         }
         if (TextUtils.isEmpty(strA)) {
-            strA = m673b(q.a("ro.product.country.region", ""));
+            strA = m672b(q.a("ro.product.country.region", ""));
         }
         if (TextUtils.isEmpty(strA)) {
             strA = q.a("gsm.vivo.countrycode", "");
@@ -104,32 +104,32 @@ public class j {
             strA = q.a("persist.sys.country", "");
         }
         if (!TextUtils.isEmpty(strA)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("get region from system, region = " + strA);
+            com.xiaomi.channel.commonutils.logger.b.m164a("get region from system, region = " + strA);
         }
         if (!TextUtils.isEmpty(strA)) {
             return strA;
         }
         String country = Locale.getDefault().getCountry();
-        com.xiaomi.channel.commonutils.logger.b.m165a("locale.default.country = " + country);
+        com.xiaomi.channel.commonutils.logger.b.m164a("locale.default.country = " + country);
         return country;
     }
 
     public static String d() {
-        return m668a("ro.build.characteristics");
+        return m667a("ro.build.characteristics");
     }
 
     public static String e() {
-        return m668a("ro.product.manufacturer");
+        return m667a("ro.product.manufacturer");
     }
 
     public static String c() {
-        return m668a("ro.miui.ui.version.name");
+        return m667a("ro.miui.ui.version.name");
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static String m667a() {
-        int iA = C1620r.a();
-        if (!m670a() || iA <= 0) {
+    public static String m666a() {
+        int iA = C1412r.a();
+        if (!m669a() || iA <= 0) {
             return "";
         }
         if (iA < 2) {
@@ -142,7 +142,7 @@ public class j {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static String m668a(String str) {
+    public static String m667a(String str) {
         try {
             try {
                 return (String) bj.a("android.os.SystemProperties", "get", str, "");
@@ -156,12 +156,12 @@ public class j {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m671a(Context context) {
-        return context != null && m672a(context.getPackageName());
+    public static boolean m670a(Context context) {
+        return context != null && m671a(context.getPackageName());
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m672a(String str) {
+    public static boolean m671a(String str) {
         return "com.xiaomi.xmsf".equals(str);
     }
 
@@ -171,7 +171,7 @@ public class j {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private static void m669a() {
+    private static void m668a() {
         if (f664a != null) {
             return;
         }
@@ -228,7 +228,7 @@ public class j {
     }
 
     private static m b(String str) {
-        m669a();
+        m668a();
         return f664a.get(str.toUpperCase());
     }
 
@@ -241,7 +241,7 @@ public class j {
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    private static String m673b(String str) {
+    private static String m672b(String str) {
         if (TextUtils.isEmpty(str)) {
             return str;
         }
@@ -250,11 +250,11 @@ public class j {
     }
 
     public static int a(Context context) {
-        String strM668a = m668a("ro.miui.ui.version.code");
-        if (TextUtils.isEmpty(strM668a) || !TextUtils.isDigitsOnly(strM668a)) {
+        String strM667a = m667a("ro.miui.ui.version.code");
+        if (TextUtils.isEmpty(strM667a) || !TextUtils.isDigitsOnly(strM667a)) {
             return 0;
         }
-        return Integer.parseInt(strM668a);
+        return Integer.parseInt(strM667a);
     }
 
     public static String a(Intent intent) {

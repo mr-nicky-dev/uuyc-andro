@@ -9,12 +9,12 @@ import java.util.Collections;
 import java.util.HashSet;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class t {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final Set<String> f32263a = Collections.synchronizedSet(new HashSet());
+    private static final Set<String> f31483a = Collections.synchronizedSet(new HashSet());
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Context f1028a;
@@ -40,7 +40,7 @@ public final class t {
             file2.getParentFile().mkdirs();
             file2.createNewFile();
         }
-        if (!f32263a.add(str)) {
+        if (!f31483a.add(str)) {
             throw new IOException("abtain lock failure");
         }
         t tVar = new t(context);
@@ -63,7 +63,7 @@ public final class t {
                 if (randomAccessFile3 != null) {
                     x.a(randomAccessFile3);
                 }
-                f32263a.remove(tVar.f1030a);
+                f31483a.remove(tVar.f1030a);
             }
         }
     }
@@ -82,6 +82,6 @@ public final class t {
         if (randomAccessFile != null) {
             x.a(randomAccessFile);
         }
-        f32263a.remove(this.f1030a);
+        f31483a.remove(this.f1030a);
     }
 }

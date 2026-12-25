@@ -6,26 +6,26 @@ import java.sql.Timestamp;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ResolutionFlagUtil {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile ResolutionFlagUtil f26461a;
+    private static volatile ResolutionFlagUtil f25690a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static final Map<String, Long> f26462b = new ConcurrentHashMap();
+    private static final Map<String, Long> f25691b = new ConcurrentHashMap();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static final Object f26463c = new Object();
+    private static final Object f25692c = new Object();
 
     private ResolutionFlagUtil() {
     }
 
     private void a() {
         long time = new Timestamp(System.currentTimeMillis()).getTime() - 10800000;
-        for (String str : f26462b.keySet()) {
-            Map<String, Long> map = f26462b;
+        for (String str : f25691b.keySet()) {
+            Map<String, Long> map = f25691b;
             Long l10 = map.get(str);
             if (l10 == null || l10.longValue() == 0) {
                 map.remove(str);
@@ -38,19 +38,19 @@ public class ResolutionFlagUtil {
     }
 
     public static ResolutionFlagUtil getInstance() {
-        if (f26461a != null) {
-            return f26461a;
+        if (f25690a != null) {
+            return f25690a;
         }
-        synchronized (f26463c) {
+        synchronized (f25692c) {
             try {
-                if (f26461a == null) {
-                    f26461a = new ResolutionFlagUtil();
+                if (f25690a == null) {
+                    f25690a = new ResolutionFlagUtil();
                 }
             } catch (Throwable th) {
                 throw th;
             }
         }
-        return f26461a;
+        return f25690a;
     }
 
     public long getResolutionFlag(String str) {
@@ -58,7 +58,7 @@ public class ResolutionFlagUtil {
             HMSLog.e("ResolutionFlagUtil", "transactionId is null");
             return 0L;
         }
-        Map<String, Long> map = f26462b;
+        Map<String, Long> map = f25691b;
         if (map.get(str) != null) {
             return map.get(str).longValue();
         }
@@ -69,7 +69,7 @@ public class ResolutionFlagUtil {
         if (str == null) {
             HMSLog.e("ResolutionFlagUtil", "transactionId is null");
         } else {
-            f26462b.remove(str);
+            f25691b.remove(str);
             HMSLog.i("ResolutionFlagUtil", "remove resolution flag");
         }
     }
@@ -83,7 +83,7 @@ public class ResolutionFlagUtil {
     }
 
     private void a(String str, long j) {
-        Map<String, Long> map = f26462b;
+        Map<String, Long> map = f25691b;
         synchronized (map) {
             a();
             map.put(str, Long.valueOf(j));

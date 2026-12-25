@@ -1,6 +1,5 @@
 package androidx.compose.ui.node;
 
-import F1.g;
 import F1.h;
 import N1.c;
 import N1.m;
@@ -10,25 +9,25 @@ import T0.j;
 import V0.b;
 import Z0.v;
 import k1.q;
-import p091g1.a;
+import p092g1.a;
 import p204o1.b0;
-import p236q1.H;
-import p236q1.J;
-import p236q1.l0;
-import p236q1.o0;
-import p250r1.B0;
-import p250r1.D0;
-import p250r1.I0;
-import p250r1.InterfaceC2376d0;
-import p250r1.InterfaceC2377e;
-import p250r1.InterfaceC2378e0;
-import p250r1.J0;
-import p347y1.n;
+import p234q1.H;
+import p234q1.J;
+import p234q1.l0;
+import p234q1.o0;
+import p249r1.B0;
+import p249r1.D0;
+import p249r1.I0;
+import p249r1.InterfaceC2351c0;
+import p249r1.InterfaceC2353d0;
+import p249r1.InterfaceC2354e;
+import p249r1.J0;
+import p348y1.n;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface Owner {
-    InterfaceC2377e getAccessibilityManager();
+    InterfaceC2354e getAccessibilityManager();
 
     f getAutofill();
 
@@ -36,11 +35,11 @@ public interface Owner {
 
     j getAutofillTree();
 
-    InterfaceC2376d0 getClipboard();
+    InterfaceC2351c0 getClipboard();
 
-    InterfaceC2378e0 getClipboardManager();
+    InterfaceC2353d0 getClipboardManager();
 
-    Ce.i getCoroutineContext();
+    Ee.j getCoroutineContext();
 
     c getDensity();
 
@@ -48,19 +47,19 @@ public interface Owner {
 
     X0.i getFocusOwner();
 
-    h getFontFamilyResolver();
+    F1.i getFontFamilyResolver();
 
-    g getFontLoader();
+    h getFontLoader();
 
     v getGraphicsContext();
 
     a getHapticFeedBack();
 
-    p104h1.b getInputModeManager();
+    p107h1.b getInputModeManager();
 
     m getLayoutDirection();
 
-    p220p1.c getModifierLocalManager();
+    p218p1.c getModifierLocalManager();
 
     l0 getOutOfFrameExecutor();
 
@@ -68,7 +67,7 @@ public interface Owner {
 
     q getPointerIconService();
 
-    p360z1.a getRectManager();
+    p363z1.a getRectManager();
 
     H getRoot();
 

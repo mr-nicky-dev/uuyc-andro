@@ -1,34 +1,71 @@
 .class public final LQ9/t;
-.super LQ9/x;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+
+
+# instance fields
+.field public synthetic a:Ljava/lang/Object;
+
+.field public b:I
+
+.field public final synthetic c:LAd/f;
 
 
 # direct methods
-.method public constructor <init>()V
-    .locals 4
+.method public constructor <init>(LAd/f;LEe/e;)V
+    .locals 0
 
     .line 1
-    const/4 v0, 0x0
+    iput-object p1, p0, LQ9/t;->c:LAd/f;
 
     .line 2
-    const/16 v1, 0x7c
-
     .line 3
-    .line 4
-    const v2, 0x7f140325
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
+    .line 4
     .line 5
     .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iput-object p1, p0, LQ9/t;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    iget p1, p0, LQ9/t;->b:I
+
+    .line 4
+    .line 5
+    const/high16 v0, -0x80000000
+
+    .line 6
     .line 7
-    const v3, 0x7f0802d8
+    or-int/2addr p1, v0
 
     .line 8
+    iput p1, p0, LQ9/t;->b:I
+
     .line 9
     .line 10
-    invoke-direct {p0, v2, v3, v1, v0}, LQ9/x;-><init>(IIILjava/lang/Integer;)V
+    iget-object p1, p0, LQ9/t;->c:LAd/f;
 
     .line 11
     .line 12
+    const/4 v0, 0x0
+
     .line 13
-    return-void
+    invoke-virtual {p1, v0, p0}, LAd/f;->b(Ljava/lang/Object;LEe/e;)Ljava/lang/Object;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    return-object p1
 .end method

@@ -3,16 +3,16 @@ package com.vivo.push.util;
 import android.content.Context;
 import android.text.TextUtils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class y extends c {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Context f30892b;
+    private Context f30109b;
 
     public y(Context context) {
         if (context != null) {
-            this.f30892b = context;
+            this.f30109b = context;
             a(context);
         }
     }
@@ -23,7 +23,7 @@ public final class y extends c {
 
     public final String c() {
         String string;
-        Context context = this.f30892b;
+        Context context = this.f30109b;
         String packageName = context.getPackageName();
         Object objA = ag.a(context, packageName, "com.vivo.push.app_id");
         if (objA != null) {
@@ -37,7 +37,7 @@ public final class y extends c {
 
     public final String d() {
         String string;
-        Context context = this.f30892b;
+        Context context = this.f30109b;
         String packageName = context.getPackageName();
         Object objA = ag.a(context, packageName, "com.vivo.push.api_key");
         if (objA != null) {

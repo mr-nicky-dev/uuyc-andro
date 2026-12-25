@@ -1,6 +1,6 @@
 .class public abstract Lb8/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -10,11 +10,11 @@
 
 .field public static c:Ljava/lang/String;
 
-.field public static d:Lio/sentry/hints/i;
+.field public static d:Lp8/d;
 
-.field public static e:LLa/e;
+.field public static e:LJ9/m;
 
-.field public static f:LLa/e;
+.field public static f:LJ9/m;
 
 .field public static g:Z
 

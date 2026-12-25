@@ -15,42 +15,42 @@ import com.huawei.hms.api.BindingFailedResolution;
 import com.huawei.hms.support.log.HMSLog;
 import com.huawei.hms.utils.Util;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BinderAdapter implements ServiceConnection {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final Context f25587a;
+    private final Context f24819a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final String f25588b;
+    private final String f24820b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final String f25589c;
+    private final String f24821c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private BinderCallBack f25590d;
+    private BinderCallBack f24822d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private IBinder f25591e;
+    private IBinder f24823e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private final Object f25592f = new Object();
+    private final Object f24824f = new Object();
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private boolean f25593g = false;
+    private boolean f24825g = false;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private Handler f25594h = null;
+    private Handler f24826h = null;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private Handler f25595i = null;
+    private Handler f24827i = null;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface BinderCallBack {
-        void onBinderFailed(int i10);
+        void onBinderFailed(int i7);
 
-        void onBinderFailed(int i10, Intent intent);
+        void onBinderFailed(int i7, Intent intent);
 
         void onNullBinding(ComponentName componentName);
 
@@ -62,18 +62,18 @@ public class BinderAdapter implements ServiceConnection {
     }
 
     public BinderAdapter(Context context, String str, String str2) {
-        this.f25587a = context;
-        this.f25588b = str;
-        this.f25589c = str2;
+        this.f24819a = context;
+        this.f24820b = str;
+        this.f24821c = str2;
     }
 
     private void c() {
-        synchronized (this.f25592f) {
+        synchronized (this.f24824f) {
             try {
-                Handler handler = this.f25594h;
+                Handler handler = this.f24826h;
                 if (handler != null) {
                     handler.removeMessages(getConnTimeOut());
-                    this.f25594h = null;
+                    this.f24826h = null;
                 }
             } catch (Throwable th) {
                 throw th;
@@ -98,14 +98,14 @@ public class BinderAdapter implements ServiceConnection {
                 return true;
             }
         });
-        this.f25595i = handler;
+        this.f24827i = handler;
         handler.sendEmptyMessageDelayed(getMsgDelayDisconnect(), 1800000L);
     }
 
     private void e() {
         HMSLog.e("BinderAdapter", "In connect, bind core service fail");
         try {
-            ComponentName componentName = new ComponentName(this.f25587a.getApplicationInfo().packageName, "com.huawei.hms.activity.BridgeActivity");
+            ComponentName componentName = new ComponentName(this.f24819a.getApplicationInfo().packageName, "com.huawei.hms.activity.BridgeActivity");
             Intent intent = new Intent();
             intent.setComponent(componentName);
             intent.putExtra(BridgeActivity.EXTRA_DELEGATE_CLASS_NAME, BindingFailedResolution.class.getName());
@@ -120,15 +120,15 @@ public class BinderAdapter implements ServiceConnection {
 
     /* JADX INFO: Access modifiers changed from: private */
     public BinderCallBack f() {
-        return this.f25590d;
+        return this.f24822d;
     }
 
     private void g() {
-        Handler handler = this.f25594h;
+        Handler handler = this.f24826h;
         if (handler != null) {
             handler.removeMessages(getConnTimeOut());
         } else {
-            this.f25594h = new Handler(Looper.getMainLooper(), new Handler.Callback() { // from class: com.huawei.hms.adapter.BinderAdapter.1
+            this.f24826h = new Handler(Looper.getMainLooper(), new Handler.Callback() { // from class: com.huawei.hms.adapter.BinderAdapter.1
                 @Override // android.os.Handler.Callback
                 public boolean handleMessage(Message message) {
                     if (message == null || message.what != BinderAdapter.this.getConnTimeOut()) {
@@ -140,14 +140,14 @@ public class BinderAdapter implements ServiceConnection {
                 }
             });
         }
-        this.f25594h.sendEmptyMessageDelayed(getConnTimeOut(), a.f25249q);
+        this.f24826h.sendEmptyMessageDelayed(getConnTimeOut(), a.f24482q);
     }
 
     private void h() {
         HMSLog.d("BinderAdapter", "removeDelayDisconnectTask.");
         synchronized (BinderAdapter.class) {
             try {
-                Handler handler = this.f25595i;
+                Handler handler = this.f24827i;
                 if (handler != null) {
                     handler.removeMessages(getMsgDelayDisconnect());
                 }
@@ -161,7 +161,7 @@ public class BinderAdapter implements ServiceConnection {
         if (binderCallBack == null) {
             return;
         }
-        this.f25590d = binderCallBack;
+        this.f24822d = binderCallBack;
         a();
     }
 
@@ -174,18 +174,18 @@ public class BinderAdapter implements ServiceConnection {
     }
 
     public String getServiceAction() {
-        return this.f25588b;
+        return this.f24820b;
     }
 
     public IBinder getServiceBinder() {
-        return this.f25591e;
+        return this.f24823e;
     }
 
     @Override // android.content.ServiceConnection
     public void onNullBinding(ComponentName componentName) {
         HMSLog.e("BinderAdapter", "Enter onNullBinding, than unBind.");
-        if (this.f25593g) {
-            this.f25593g = false;
+        if (this.f24825g) {
+            this.f24825g = false;
             return;
         }
         unBind();
@@ -199,7 +199,7 @@ public class BinderAdapter implements ServiceConnection {
     @Override // android.content.ServiceConnection
     public void onServiceConnected(ComponentName componentName, IBinder iBinder) {
         HMSLog.i("BinderAdapter", "BinderAdapter Enter onServiceConnected.");
-        this.f25591e = iBinder;
+        this.f24823e = iBinder;
         c();
         BinderCallBack binderCallBackF = f();
         if (binderCallBackF != null) {
@@ -219,17 +219,17 @@ public class BinderAdapter implements ServiceConnection {
     }
 
     public void unBind() {
-        Util.unBindServiceCatchException(this.f25587a, this);
+        Util.unBindServiceCatchException(this.f24819a, this);
     }
 
     public void updateDelayTask() {
         HMSLog.d("BinderAdapter", "updateDelayTask.");
         synchronized (BinderAdapter.class) {
             try {
-                Handler handler = this.f25595i;
+                Handler handler = this.f24827i;
                 if (handler != null) {
                     handler.removeMessages(getMsgDelayDisconnect());
-                    this.f25595i.sendEmptyMessageDelayed(getMsgDelayDisconnect(), 1800000L);
+                    this.f24827i.sendEmptyMessageDelayed(getMsgDelayDisconnect(), 1800000L);
                 }
             } catch (Throwable th) {
                 throw th;
@@ -238,22 +238,22 @@ public class BinderAdapter implements ServiceConnection {
     }
 
     private void a() {
-        if (TextUtils.isEmpty(this.f25588b) || TextUtils.isEmpty(this.f25589c)) {
+        if (TextUtils.isEmpty(this.f24820b) || TextUtils.isEmpty(this.f24821c)) {
             e();
         }
-        Intent intent = new Intent(this.f25588b);
+        Intent intent = new Intent(this.f24820b);
         try {
-            intent.setPackage(this.f25589c);
+            intent.setPackage(this.f24821c);
         } catch (IllegalArgumentException unused) {
             HMSLog.e("BinderAdapter", "IllegalArgumentException when bindCoreService intent.setPackage");
             e();
         }
-        synchronized (this.f25592f) {
+        synchronized (this.f24824f) {
             try {
-                if (this.f25587a.bindService(intent, this, 1)) {
+                if (this.f24819a.bindService(intent, this, 1)) {
                     g();
                 } else {
-                    this.f25593g = true;
+                    this.f24825g = true;
                     e();
                 }
             } catch (Throwable th) {

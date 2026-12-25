@@ -14,10 +14,10 @@ import java.util.Map;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class i {
-    public static void a(final SdkBase sdkBase, Map<String, String> map, final int i10) {
+    public static void a(final SdkBase sdkBase, Map<String, String> map, final int i7) {
         final JSONObject jSONObject = new JSONObject();
         try {
             jSONObject.putOpt("gameid", sdkBase.getPropStr(ConstProp.JF_GAMEID));
@@ -73,7 +73,7 @@ public final class i {
                             JSONObject jSONObject3 = new JSONObject(str);
                             jSONObject2.putOpt("response", jSONObject3);
                             if (200 == jSONObject3.optInt("code")) {
-                                j.a(sdkBase, i10);
+                                j.a(sdkBase, i7);
                                 sdkBase.saveClientLog(null, jSONObject2.toString());
                                 return false;
                             }

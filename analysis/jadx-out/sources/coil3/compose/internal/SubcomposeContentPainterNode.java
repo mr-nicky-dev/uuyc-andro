@@ -1,20 +1,20 @@
 package coil3.compose.internal;
 
 import S0.d;
-import p078f4.a;
-import p204o1.InterfaceC2245k;
+import p080f4.a;
+import p204o1.InterfaceC2271k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class SubcomposeContentPainterNode extends a {
     private p049d1.a painter;
 
-    public SubcomposeContentPainterNode(p049d1.a aVar, d dVar, InterfaceC2245k interfaceC2245k, float f10, boolean z, String str) {
-        super(dVar, interfaceC2245k, f10, z, str, null);
+    public SubcomposeContentPainterNode(p049d1.a aVar, d dVar, InterfaceC2271k interfaceC2271k, float f10, boolean z, String str) {
+        super(dVar, interfaceC2271k, f10, z, str, null);
         this.painter = aVar;
     }
 
-    @Override // p078f4.a
+    @Override // p080f4.a
     public final p049d1.a T0() {
         return this.painter;
     }

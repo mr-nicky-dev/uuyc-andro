@@ -2,37 +2,37 @@ package J6;
 
 import android.graphics.Typeface;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class a extends p056db.a {
+public final class a extends p121i1.c {
 
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Typeface f7937a;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final Typeface f8235d;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final j8.c f7938b;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final p182m8.b f8236e;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f7939c;
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public boolean f8237f;
 
-    public a(j8.c cVar, Typeface typeface) {
-        this.f7937a = typeface;
-        this.f7938b = cVar;
+    public a(p182m8.b bVar, Typeface typeface) {
+        this.f8235d = typeface;
+        this.f8236e = bVar;
     }
 
-    @Override // p056db.a
-    public final void G(int i10) {
-        if (this.f7939c) {
+    @Override // p121i1.c
+    public final void N(int i7) {
+        if (this.f8237f) {
             return;
         }
-        this.f7938b.j(this.f7937a);
+        this.f8236e.A(this.f8235d);
     }
 
-    @Override // p056db.a
-    public final void H(Typeface typeface, boolean z) {
-        if (this.f7939c) {
+    @Override // p121i1.c
+    public final void O(Typeface typeface, boolean z) {
+        if (this.f8237f) {
             return;
         }
-        this.f7938b.j(typeface);
+        this.f8236e.A(typeface);
     }
 }

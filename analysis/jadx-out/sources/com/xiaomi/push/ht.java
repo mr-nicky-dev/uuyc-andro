@@ -1,18 +1,18 @@
 package com.xiaomi.push;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 final class ht extends aj.b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ Runnable f31540a;
+    final /* synthetic */ Runnable f30758a;
 
     public ht(Runnable runnable) {
-        this.f31540a = runnable;
+        this.f30758a = runnable;
     }
 
     @Override // com.xiaomi.push.aj.b
     public void b() {
-        this.f31540a.run();
+        this.f30758a.run();
     }
 }

@@ -1,6 +1,6 @@
 .class public final Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;
 .super Lcom/google/protobuf/N1;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotificationOrBuilder;
@@ -386,7 +386,7 @@
     .line 5
     iget-object v1, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;->pushIds_:Lcom/google/protobuf/s2;
 
-    invoke-interface {v1}, Lcom/google/protobuf/s2;->k()Lcom/google/protobuf/s2;
+    invoke-interface {v1}, Lcom/google/protobuf/s2;->j()Lcom/google/protobuf/s2;
 
     move-result-object v1
 
@@ -780,7 +780,7 @@
     .line 2
     iget-object v0, p0, Lcom/netease/push/proto/nano/ClientSdkgate$AckReceiveNotification$Builder;->pushIds_:Lcom/google/protobuf/s2;
 
-    invoke-interface {v0}, Lcom/google/protobuf/s2;->k()Lcom/google/protobuf/s2;
+    invoke-interface {v0}, Lcom/google/protobuf/s2;->j()Lcom/google/protobuf/s2;
 
     move-result-object v0
 

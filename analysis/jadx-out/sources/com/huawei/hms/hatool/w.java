@@ -18,11 +18,11 @@ import javax.net.ssl.HttpsURLConnection;
 import javax.net.ssl.SSLHandshakeException;
 import javax.net.ssl.SSLPeerUnverifiedException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class w {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a extends Exception {
         public a(String str) {
             super(str);
@@ -363,7 +363,7 @@ public abstract class w {
         }
     }
 
-    private static HttpURLConnection a(String str, int i10, Map<String, String> map, String str2) throws ProtocolException, a {
+    private static HttpURLConnection a(String str, int i7, Map<String, String> map, String str2) throws ProtocolException, a {
         if (TextUtils.isEmpty(str)) {
             v.b("hmsSdk", "CreateConnection: invalid urlPath.");
             return null;
@@ -375,7 +375,7 @@ public abstract class w {
         httpURLConnection.setReadTimeout(15000);
         httpURLConnection.setDoOutput(true);
         httpURLConnection.setRequestProperty("Content-Type", "application/json; charset=UTF-8");
-        httpURLConnection.setRequestProperty("Content-Length", String.valueOf(i10));
+        httpURLConnection.setRequestProperty("Content-Length", String.valueOf(i7));
         httpURLConnection.setRequestProperty("Connection", "close");
         if (map != null && map.size() >= 1) {
             for (Map.Entry<String, String> entry : map.entrySet()) {
@@ -390,11 +390,11 @@ public abstract class w {
 
     private static void a(HttpURLConnection httpURLConnection) throws a {
         String str;
-        p294u7.a aVarA;
+        p295u7.a aVarA;
         if (httpURLConnection instanceof HttpsURLConnection) {
             HttpsURLConnection httpsURLConnection = (HttpsURLConnection) httpURLConnection;
             try {
-                aVarA = p294u7.a.a(q0.i());
+                aVarA = p295u7.a.a(q0.i());
             } catch (IOException unused) {
                 str = "getSocketFactory(): IO Exception!";
                 v.f("hmsSdk", str);

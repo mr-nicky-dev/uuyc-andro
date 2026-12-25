@@ -9,52 +9,52 @@ import android.os.RemoteException;
 import android.util.Log;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f19972a;
+    public final /* synthetic */ int f20522a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ p182m8.b f19973b;
+    public final /* synthetic */ I4.c f20523b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ String f19974c;
+    public final /* synthetic */ String f20524c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ int f19975d;
+    public final /* synthetic */ int f20525d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ int f19976e;
+    public final /* synthetic */ int f20526e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final /* synthetic */ j8.c f19977f;
+    public final /* synthetic */ p281t8.b f20527f;
 
-    public /* synthetic */ d(j8.c cVar, p182m8.b bVar, String str, int i10, int i11, Bundle bundle, int i12) {
-        this.f19972a = i12;
-        this.f19977f = cVar;
-        this.f19973b = bVar;
-        this.f19974c = str;
-        this.f19975d = i10;
-        this.f19976e = i11;
+    public /* synthetic */ d(p281t8.b bVar, I4.c cVar, String str, int i7, int i10, Bundle bundle, int i11) {
+        this.f20522a = i11;
+        this.f20527f = bVar;
+        this.f20523b = cVar;
+        this.f20524c = str;
+        this.f20525d = i7;
+        this.f20526e = i10;
     }
 
     @Override // java.lang.Runnable
     public final void run() {
-        switch (this.f19972a) {
+        switch (this.f20522a) {
             case 0:
-                Messenger messenger = (Messenger) this.f19973b.f41600b;
+                Messenger messenger = (Messenger) this.f20523b.f7674b;
                 IBinder binder = messenger.getBinder();
-                j8.c cVar = this.f19977f;
-                ((MediaBrowserServiceCompat) cVar.f39509a).f19964b.remove(binder);
+                p281t8.b bVar = this.f20527f;
+                ((MediaBrowserServiceCompat) bVar.f45647b).f20514b.remove(binder);
                 new HashMap();
-                int i10 = Build.VERSION.SDK_INT;
-                String str = this.f19974c;
-                if (i10 >= 28) {
-                    defpackage.c.j(this.f19975d, this.f19976e, str);
+                int i7 = Build.VERSION.SDK_INT;
+                String str = this.f20524c;
+                if (i7 >= 28) {
+                    defpackage.c.k(this.f20525d, this.f20526e, str);
                 }
-                ((MediaBrowserServiceCompat) cVar.f39509a).a();
+                ((MediaBrowserServiceCompat) bVar.f45647b).a();
                 Log.i("MBServiceCompat", "No root for client " + str + " from service " + d.class.getName());
                 try {
                     Message messageObtain = Message.obtain();
@@ -68,13 +68,13 @@ public final class d implements Runnable {
                 }
                 break;
             default:
-                p182m8.b bVar = this.f19973b;
-                IBinder binder2 = ((Messenger) bVar.f41600b).getBinder();
-                j8.c cVar2 = this.f19977f;
-                ((MediaBrowserServiceCompat) cVar2.f39509a).f19964b.remove(binder2);
-                MediaBrowserServiceCompat mediaBrowserServiceCompat = (MediaBrowserServiceCompat) cVar2.f39509a;
-                a aVar = new a(mediaBrowserServiceCompat, this.f19974c, this.f19975d, this.f19976e, bVar);
-                mediaBrowserServiceCompat.f19964b.put(binder2, aVar);
+                I4.c cVar = this.f20523b;
+                IBinder binder2 = ((Messenger) cVar.f7674b).getBinder();
+                p281t8.b bVar2 = this.f20527f;
+                ((MediaBrowserServiceCompat) bVar2.f45647b).f20514b.remove(binder2);
+                MediaBrowserServiceCompat mediaBrowserServiceCompat = (MediaBrowserServiceCompat) bVar2.f45647b;
+                a aVar = new a(mediaBrowserServiceCompat, this.f20524c, this.f20525d, this.f20526e, cVar);
+                mediaBrowserServiceCompat.f20514b.put(binder2, aVar);
                 try {
                     binder2.linkToDeath(aVar, 0);
                 } catch (RemoteException unused2) {

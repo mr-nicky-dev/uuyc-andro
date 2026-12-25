@@ -1,21 +1,21 @@
 package U3;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class j {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f13263a;
+    public final String f13752a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final int f13264b;
+    public final int f13753b;
 
-    public j(String str, int i10) {
-        Oe.k.e(str, "workSpecId");
-        this.f13263a = str;
-        this.f13264b = i10;
+    public j(String str, int i7) {
+        Qe.k.e(str, "workSpecId");
+        this.f13752a = str;
+        this.f13753b = i7;
     }
 
     public final boolean equals(Object obj) {
@@ -26,17 +26,17 @@ public final class j {
             return false;
         }
         j jVar = (j) obj;
-        return Oe.k.a(this.f13263a, jVar.f13263a) && this.f13264b == jVar.f13264b;
+        return Qe.k.a(this.f13752a, jVar.f13752a) && this.f13753b == jVar.f13753b;
     }
 
     public final int hashCode() {
-        return Integer.hashCode(this.f13264b) + (this.f13263a.hashCode() * 31);
+        return Integer.hashCode(this.f13753b) + (this.f13752a.hashCode() * 31);
     }
 
     public final String toString() {
         StringBuilder sb2 = new StringBuilder("WorkGenerationalId(workSpecId=");
-        sb2.append(this.f13263a);
+        sb2.append(this.f13752a);
         sb2.append(", generation=");
-        return AbstractC0978a.n(sb2, this.f13264b, ')');
+        return AbstractC0945a.n(sb2, this.f13753b, ')');
     }
 }

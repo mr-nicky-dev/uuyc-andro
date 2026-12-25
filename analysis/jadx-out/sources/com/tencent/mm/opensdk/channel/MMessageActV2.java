@@ -60,11 +60,11 @@ public class MMessageActV2 {
         intent.putExtra(ConstantsAPI.CONTENT, args.content);
         intent.putExtra(ConstantsAPI.CHECK_SUM, b.a(args.content, Build.SDK_INT, packageName));
         intent.putExtra(ConstantsAPI.TOKEN, args.token);
-        int i10 = args.flags;
-        if (i10 == -1) {
+        int i7 = args.flags;
+        if (i7 == -1) {
             intent.addFlags(268435456).addFlags(134217728);
         } else {
-            intent.setFlags(i10);
+            intent.setFlags(i7);
         }
         try {
             if (android.os.Build.VERSION.SDK_INT < 29 || args.launchMode != 2) {
@@ -119,8 +119,8 @@ public class MMessageActV2 {
             try {
                 activity.send(context3, 4, null, new PendingIntent.OnFinished() { // from class: com.tencent.mm.opensdk.channel.MMessageActV2.1
                     @Override // android.app.PendingIntent.OnFinished
-                    public final void onSendFinished(PendingIntent pendingIntent, Intent intent3, int i10, String str, Bundle bundle2) {
-                        Log.i(MMessageActV2.TAG, "sendUsingPendingIntent onSendFinished resultCode: " + i10 + ", resultData: " + str);
+                    public final void onSendFinished(PendingIntent pendingIntent, Intent intent3, int i7, String str, Bundle bundle2) {
+                        Log.i(MMessageActV2.TAG, "sendUsingPendingIntent onSendFinished resultCode: " + i7 + ", resultData: " + str);
                     }
                 }, null);
             } catch (Exception e10) {

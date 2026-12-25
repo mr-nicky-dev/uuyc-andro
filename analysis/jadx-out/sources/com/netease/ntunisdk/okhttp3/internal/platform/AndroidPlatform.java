@@ -266,9 +266,9 @@ class AndroidPlatform extends Platform {
     }
 
     @Override // com.netease.ntunisdk.okhttp3.internal.platform.Platform
-    public void connectSocket(Socket socket, InetSocketAddress inetSocketAddress, int i10) throws IOException {
+    public void connectSocket(Socket socket, InetSocketAddress inetSocketAddress, int i7) throws IOException {
         try {
-            socket.connect(inetSocketAddress, i10);
+            socket.connect(inetSocketAddress, i7);
         } catch (AssertionError e5) {
             if (!Util.isAndroidGetsocknameError(e5)) {
                 throw e5;
@@ -333,29 +333,29 @@ class AndroidPlatform extends Platform {
     }
 
     @Override // com.netease.ntunisdk.okhttp3.internal.platform.Platform
-    public void log(int i10, String str, @Nullable Throwable th) {
+    public void log(int i7, String str, @Nullable Throwable th) {
         int iMin;
-        int i11 = i10 != 5 ? 3 : 5;
+        int i10 = i7 != 5 ? 3 : 5;
         if (th != null) {
             str = str + '\n' + Log.getStackTraceString(th);
         }
         int length = str.length();
-        int i12 = 0;
-        while (i12 < length) {
-            int iIndexOf = str.indexOf(10, i12);
+        int i11 = 0;
+        while (i11 < length) {
+            int iIndexOf = str.indexOf(10, i11);
             if (iIndexOf == -1) {
                 iIndexOf = length;
             }
             while (true) {
-                iMin = Math.min(iIndexOf, i12 + MAX_LOG_LENGTH);
-                Log.println(i11, "OkHttp", str.substring(i12, iMin));
+                iMin = Math.min(iIndexOf, i11 + MAX_LOG_LENGTH);
+                Log.println(i10, "OkHttp", str.substring(i11, iMin));
                 if (iMin >= iIndexOf) {
                     break;
                 } else {
-                    i12 = iMin;
+                    i11 = iMin;
                 }
             }
-            i12 = iMin + 1;
+            i11 = iMin + 1;
         }
     }
 

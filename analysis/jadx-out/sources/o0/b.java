@@ -1,11 +1,11 @@
 package o0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final H0.e f42544a = new H0.e(new c[16]);
+    public final H0.e f42942a = new H0.e(new c[16]);
 
     /* JADX WARN: Code duplicated, block: B:16:0x004a  */
     /* JADX WARN: Code duplicated, block: B:18:0x0065 A[RETURN] */
@@ -17,35 +17,35 @@ public final class b {
         	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
         	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
         */
-    public final java.lang.Object a(Y0.c r10, Ee.c r11) {
+    public final java.lang.Object a(Y0.c r10, Ge.c r11) {
         /*
             r9 = this;
             boolean r0 = r11 instanceof o0.a
             if (r0 == 0) goto L13
             r0 = r11
             o0.a r0 = (o0.a) r0
-            int r1 = r0.f42543g
+            int r1 = r0.f42941g
             r2 = -2147483648(0xffffffff80000000, float:-0.0)
             r3 = r1 & r2
             if (r3 == 0) goto L13
             int r1 = r1 - r2
-            r0.f42543g = r1
+            r0.f42941g = r1
             goto L18
         L13:
             o0.a r0 = new o0.a
             r0.<init>(r9, r11)
         L18:
-            java.lang.Object r11 = r0.f42541e
-            De.a r1 = De.a.f4909a
-            int r2 = r0.f42543g
+            java.lang.Object r11 = r0.f42939e
+            Fe.a r1 = Fe.a.f6699a
+            int r2 = r0.f42941g
             r3 = 1
             if (r2 == 0) goto L38
             if (r2 != r3) goto L30
-            int r10 = r0.f42540d
-            int r2 = r0.f42539c
-            java.lang.Object[] r4 = r0.f42538b
-            Y0.c r5 = r0.f42537a
-            p179m5.b.R(r11)
+            int r10 = r0.f42938d
+            int r2 = r0.f42937c
+            java.lang.Object[] r4 = r0.f42936b
+            Y0.c r5 = r0.f42935a
+            Y4.b.P(r11)
             r11 = r5
             goto L66
         L30:
@@ -54,10 +54,10 @@ public final class b {
             r10.<init>(r11)
             throw r10
         L38:
-            p179m5.b.R(r11)
-            H0.e r11 = r9.f42544a
-            java.lang.Object[] r2 = r11.f6898a
-            int r11 = r11.f6900c
+            Y4.b.P(r11)
+            H0.e r11 = r9.f42942a
+            java.lang.Object[] r2 = r11.f7373a
+            int r11 = r11.f7375c
             r4 = 0
             r8 = r11
             r11 = r10
@@ -69,24 +69,24 @@ public final class b {
             if (r2 >= r10) goto L68
             r5 = r4[r2]
             o0.c r5 = (o0.c) r5
-            gg.d r6 = new gg.d
-            r7 = 9
+            g9.J r6 = new g9.J
+            r7 = 14
             r6.<init>(r7, r11)
-            r0.f42537a = r11
-            r0.f42538b = r4
-            r0.f42539c = r2
-            r0.f42540d = r10
-            r0.f42543g = r3
-            java.lang.Object r5 = B.AbstractC0111e.j(r5, r6, r0)
+            r0.f42935a = r11
+            r0.f42936b = r4
+            r0.f42937c = r2
+            r0.f42938d = r10
+            r0.f42941g = r3
+            java.lang.Object r5 = Qf.l.g(r5, r6, r0)
             if (r5 != r1) goto L66
             return r1
         L66:
             int r2 = r2 + r3
             goto L48
         L68:
-            ye.A r10 = p357ye.A.f48718a
+            Ae.C r10 = Ae.C.f1672a
             return r10
         */
-        throw new UnsupportedOperationException("Method not decompiled: o0.b.a(Y0.c, Ee.c):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: o0.b.a(Y0.c, Ge.c):java.lang.Object");
     }
 }

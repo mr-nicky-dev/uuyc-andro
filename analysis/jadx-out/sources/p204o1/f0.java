@@ -1,42 +1,42 @@
 package p204o1;
 
+import Be.u;
 import N1.a;
 import N1.b;
+import R1.k;
 import R1.l;
-import R1.m;
 import java.util.ArrayList;
 import java.util.List;
-import p236q1.E;
-import p370ze.t;
+import p234q1.E;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class f0 extends E {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final f0 f42631b = new f0("Undefined intrinsics block and it is required");
+    public static final f0 f43029b = new f0("Undefined intrinsics block and it is required");
 
     @Override // p204o1.P
     public final Q d(S s10, List list, long j) {
         int size = list.size();
-        t tVar = t.f49142a;
+        u uVar = u.f2605a;
         if (size == 0) {
-            return s10.F(a.j(j), a.i(j), tVar, d0.f42623d);
+            return s10.I(a.j(j), a.i(j), uVar, d0.f43021d);
         }
         if (size == 1) {
-            c0 c0VarB = ((O) list.get(0)).B(j);
-            return s10.F(b.g(c0VarB.f42617a, j), b.f(c0VarB.f42618b, j), tVar, new l(c0VarB, 5));
+            c0 c0VarW = ((O) list.get(0)).w(j);
+            return s10.I(b.g(c0VarW.f43015a, j), b.f(c0VarW.f43016b, j), uVar, new k(c0VarW, 5));
         }
         ArrayList arrayList = new ArrayList(list.size());
         int size2 = list.size();
         int iMax = 0;
         int iMax2 = 0;
-        for (int i10 = 0; i10 < size2; i10++) {
-            c0 c0VarB2 = ((O) list.get(i10)).B(j);
-            iMax = Math.max(c0VarB2.f42617a, iMax);
-            iMax2 = Math.max(c0VarB2.f42618b, iMax2);
-            arrayList.add(c0VarB2);
+        for (int i7 = 0; i7 < size2; i7++) {
+            c0 c0VarW2 = ((O) list.get(i7)).w(j);
+            iMax = Math.max(c0VarW2.f43015a, iMax);
+            iMax2 = Math.max(c0VarW2.f43016b, iMax2);
+            arrayList.add(c0VarW2);
         }
-        return s10.F(b.g(iMax, j), b.f(iMax2, j), tVar, new m(2, arrayList));
+        return s10.I(b.g(iMax, j), b.f(iMax2, j), uVar, new l(2, arrayList));
     }
 }

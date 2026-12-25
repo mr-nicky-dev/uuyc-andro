@@ -7,19 +7,19 @@ import java.lang.reflect.Type;
 import java.util.Arrays;
 import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b implements ParameterizedType, Serializable {
     private static final long serialVersionUID = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Type f15245a;
+    public final Type f15504a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Type f15246b;
+    public final Type f15505b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Type[] f15247c;
+    public final Type[] f15506c;
 
     public b(Type type, Type type2, Type... typeArr) {
         Objects.requireNonNull(type2);
@@ -32,16 +32,16 @@ public final class b implements ParameterizedType, Serializable {
             }
             d.b(z);
         }
-        this.f15245a = type == null ? null : d.a(type);
-        this.f15246b = d.a(type2);
+        this.f15504a = type == null ? null : d.a(type);
+        this.f15505b = d.a(type2);
         Type[] typeArr2 = (Type[]) typeArr.clone();
-        this.f15247c = typeArr2;
+        this.f15506c = typeArr2;
         int length = typeArr2.length;
-        for (int i10 = 0; i10 < length; i10++) {
-            Objects.requireNonNull(this.f15247c[i10]);
-            d.c(this.f15247c[i10]);
-            Type[] typeArr3 = this.f15247c;
-            typeArr3[i10] = d.a(typeArr3[i10]);
+        for (int i7 = 0; i7 < length; i7++) {
+            Objects.requireNonNull(this.f15506c[i7]);
+            d.c(this.f15506c[i7]);
+            Type[] typeArr3 = this.f15506c;
+            typeArr3[i7] = d.a(typeArr3[i7]);
         }
     }
 
@@ -51,29 +51,29 @@ public final class b implements ParameterizedType, Serializable {
 
     @Override // java.lang.reflect.ParameterizedType
     public final Type[] getActualTypeArguments() {
-        return (Type[]) this.f15247c.clone();
+        return (Type[]) this.f15506c.clone();
     }
 
     @Override // java.lang.reflect.ParameterizedType
     public final Type getOwnerType() {
-        return this.f15245a;
+        return this.f15504a;
     }
 
     @Override // java.lang.reflect.ParameterizedType
     public final Type getRawType() {
-        return this.f15246b;
+        return this.f15505b;
     }
 
     public final int hashCode() {
-        int iHashCode = Arrays.hashCode(this.f15247c) ^ this.f15246b.hashCode();
-        Type type = this.f15245a;
+        int iHashCode = Arrays.hashCode(this.f15506c) ^ this.f15505b.hashCode();
+        Type type = this.f15504a;
         return iHashCode ^ (type != null ? type.hashCode() : 0);
     }
 
     public final String toString() {
-        Type[] typeArr = this.f15247c;
+        Type[] typeArr = this.f15506c;
         int length = typeArr.length;
-        Type type = this.f15246b;
+        Type type = this.f15505b;
         if (length == 0) {
             return d.j(type);
         }
@@ -81,9 +81,9 @@ public final class b implements ParameterizedType, Serializable {
         sb2.append(d.j(type));
         sb2.append("<");
         sb2.append(d.j(typeArr[0]));
-        for (int i10 = 1; i10 < length; i10++) {
+        for (int i7 = 1; i7 < length; i7++) {
             sb2.append(", ");
-            sb2.append(d.j(typeArr[i10]));
+            sb2.append(d.j(typeArr[i7]));
         }
         sb2.append(">");
         return sb2.toString();

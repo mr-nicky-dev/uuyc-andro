@@ -1,17 +1,18 @@
 package com.game.platform.code.models;
 
-import Fe.a;
-import Oe.f;
-import Oe.k;
+import Be.n;
+import Be.z;
+import F.h;
+import He.a;
+import Qe.f;
+import Qe.k;
 import com.tencent.mm.opensdk.modelmsg.WXMediaMessage;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Set;
-import p370ze.m;
-import p370ze.x;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public enum BarcodeFormat {
     NONE(0),
@@ -38,17 +39,17 @@ public enum BarcodeFormat {
 
     private static final Map<Integer, BarcodeFormat> bitMap;
     private final int bit;
-    private static final /* synthetic */ a $ENTRIES = D5.a.A(values());
+    private static final /* synthetic */ a $ENTRIES = h.t(values());
     public static final Companion Companion = new Companion(null);
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
         }
 
-        public final BarcodeFormat fromBit(int i10) {
-            BarcodeFormat barcodeFormat = (BarcodeFormat) BarcodeFormat.bitMap.get(Integer.valueOf(i10));
+        public final BarcodeFormat fromBit(int i7) {
+            BarcodeFormat barcodeFormat = (BarcodeFormat) BarcodeFormat.bitMap.get(Integer.valueOf(i7));
             return barcodeFormat == null ? BarcodeFormat.NONE : barcodeFormat;
         }
 
@@ -68,16 +69,16 @@ public enum BarcodeFormat {
 
     static {
         a entries = getEntries();
-        int iR = x.R(m.Y(entries, 10));
-        LinkedHashMap linkedHashMap = new LinkedHashMap(iR >= 16 ? iR : 16);
+        int iD = z.D(n.h0(entries, 10));
+        LinkedHashMap linkedHashMap = new LinkedHashMap(iD >= 16 ? iD : 16);
         for (Object obj : entries) {
             linkedHashMap.put(Integer.valueOf(((BarcodeFormat) obj).bit), obj);
         }
         bitMap = linkedHashMap;
     }
 
-    BarcodeFormat(int i10) {
-        this.bit = i10;
+    BarcodeFormat(int i7) {
+        this.bit = i7;
     }
 
     public static a getEntries() {

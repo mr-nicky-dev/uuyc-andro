@@ -1,5 +1,6 @@
 package com.huawei.secure.android.common.webview;
 
+import B.AbstractC0080e;
 import android.annotation.TargetApi;
 import android.net.Uri;
 import android.text.TextUtils;
@@ -11,24 +12,24 @@ import com.netease.push.utils.PushConstantsImpl;
 import java.util.Arrays;
 import java.util.Map;
 import java.util.regex.Pattern;
-import p339x7.a;
-import p352y7.b;
+import p338x7.a;
+import p353y7.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SafeWebView extends WebView {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public String f26471a;
+    public String f25700a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public String[] f26472b;
+    public String[] f25701b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public String[] f26473c;
+    public String[] f25702c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public String[] f26474d;
+    public String[] f25703d;
 
     /* JADX WARN: Code duplicated, block: B:148:0x01e2 A[LOOP:2: B:108:0x0137->B:148:0x01e2, LOOP_END] */
     /* JADX WARN: Code duplicated, block: B:158:0x01e0 A[SYNTHETIC] */
@@ -78,22 +79,22 @@ public class SafeWebView extends WebView {
                         a.b("UriUtil", "whitelist is null");
                         return false;
                     }
-                    for (String strA : whitelistNotMatchSubDomain) {
-                        if (TextUtils.isEmpty(str) || TextUtils.isEmpty(strA)) {
+                    for (String strN : whitelistNotMatchSubDomain) {
+                        if (TextUtils.isEmpty(str) || TextUtils.isEmpty(strN)) {
                             Log.e("UriUtil", "isUrlHostSameWhitelist: url or host is null");
                             zEquals = false;
                         } else {
-                            String strA2 = p056db.a.A(str);
-                            if (TextUtils.isEmpty(strA)) {
-                                Pattern pattern = a.f48172a;
+                            String strN2 = AbstractC0080e.N(str);
+                            if (TextUtils.isEmpty(strN)) {
+                                Pattern pattern = a.f48625a;
                                 if (!TextUtils.isEmpty("whiteListUrl is null")) {
                                     Log.i("UriUtil", a.a("whiteListUrl is null"));
                                 }
-                                strA = null;
-                            } else if (URLUtil.isNetworkUrl(strA)) {
-                                strA = p056db.a.A(strA);
+                                strN = null;
+                            } else if (URLUtil.isNetworkUrl(strN)) {
+                                strN = AbstractC0080e.N(strN);
                             }
-                            zEquals = TextUtils.equals(strA2, strA);
+                            zEquals = TextUtils.equals(strN2, strN);
                         }
                         if (!zEquals) {
                         }
@@ -105,29 +106,29 @@ public class SafeWebView extends WebView {
                     return false;
                 }
                 int length = whitelist.length;
-                for (int i10 = 0; i10 < length; i10++) {
-                    String strA3 = whitelist[i10];
-                    String strA4 = p056db.a.A(str);
-                    if (TextUtils.isEmpty(strA4) || TextUtils.isEmpty(strA3)) {
+                for (int i7 = 0; i7 < length; i7++) {
+                    String strN3 = whitelist[i7];
+                    String strN4 = AbstractC0080e.N(str);
+                    if (TextUtils.isEmpty(strN4) || TextUtils.isEmpty(strN3)) {
                         a.b("UriUtil", "url or whitelist is null");
                     } else {
-                        if (TextUtils.isEmpty(strA3)) {
-                            Pattern pattern2 = a.f48172a;
+                        if (TextUtils.isEmpty(strN3)) {
+                            Pattern pattern2 = a.f48625a;
                             if (!TextUtils.isEmpty("whiteListUrl is null")) {
                                 Log.i("UriUtil", a.a("whiteListUrl is null"));
                             }
-                            strA3 = null;
-                        } else if (URLUtil.isNetworkUrl(strA3)) {
-                            strA3 = p056db.a.A(strA3);
+                            strN3 = null;
+                        } else if (URLUtil.isNetworkUrl(strN3)) {
+                            strN3 = AbstractC0080e.N(strN3);
                         }
-                        if (TextUtils.isEmpty(strA3)) {
+                        if (TextUtils.isEmpty(strN3)) {
                             Log.e("UriUtil", "whitelist host is null");
                         } else {
-                            if (strA3.equals(strA4)) {
+                            if (strN3.equals(strN4)) {
                                 zMatches = true;
-                            } else if (strA4.endsWith(strA3)) {
+                            } else if (strN4.endsWith(strN3)) {
                                 try {
-                                    String strSubstring = strA4.substring(0, strA4.length() - strA3.length());
+                                    String strSubstring = strN4.substring(0, strN4.length() - strN3.length());
                                     if (strSubstring.endsWith(PushConstantsImpl.KEY_SEPARATOR)) {
                                         zMatches = strSubstring.matches("^[A-Za-z0-9.-]+$");
                                     }
@@ -154,7 +155,7 @@ public class SafeWebView extends WebView {
     }
 
     public String getDefaultErrorPage() {
-        return this.f26471a;
+        return this.f25700a;
     }
 
     public b getWebViewLoadCallBack() {
@@ -164,7 +165,7 @@ public class SafeWebView extends WebView {
     @TargetApi(9)
     @Deprecated
     public String[] getWhitelist() {
-        String[] strArr = this.f26472b;
+        String[] strArr = this.f25701b;
         if (strArr == null) {
             return null;
         }
@@ -172,7 +173,7 @@ public class SafeWebView extends WebView {
     }
 
     public String[] getWhitelistNotMatchSubDomain() {
-        String[] strArr = this.f26473c;
+        String[] strArr = this.f25702c;
         if (strArr == null) {
             return null;
         }
@@ -181,7 +182,7 @@ public class SafeWebView extends WebView {
 
     @Deprecated
     public String[] getWhitelistNotMathcSubDomain() {
-        String[] strArr = this.f26473c;
+        String[] strArr = this.f25702c;
         if (strArr == null) {
             return null;
         }
@@ -190,7 +191,7 @@ public class SafeWebView extends WebView {
 
     @TargetApi(9)
     public String[] getWhitelistWithPath() {
-        String[] strArr = this.f26474d;
+        String[] strArr = this.f25703d;
         if (strArr == null) {
             return null;
         }
@@ -204,10 +205,10 @@ public class SafeWebView extends WebView {
             return;
         }
         Log.e("SafeWebView", "loadDataWithBaseURL: http url , not safe");
-        if (TextUtils.isEmpty(this.f26471a)) {
+        if (TextUtils.isEmpty(this.f25700a)) {
             getWebViewLoadCallBack();
         } else {
-            super.loadDataWithBaseURL(this.f26471a, str2, str3, str4, str5);
+            super.loadDataWithBaseURL(this.f25700a, str2, str3, str4, str5);
         }
     }
 
@@ -218,10 +219,10 @@ public class SafeWebView extends WebView {
             return;
         }
         Log.e("SafeWebView", "loadUrl: url is not in white list or http url not safe");
-        if (TextUtils.isEmpty(this.f26471a)) {
+        if (TextUtils.isEmpty(this.f25700a)) {
             getWebViewLoadCallBack();
         } else {
-            super.loadUrl(this.f26471a);
+            super.loadUrl(this.f25700a);
         }
     }
 
@@ -232,40 +233,40 @@ public class SafeWebView extends WebView {
             return;
         }
         Log.e("SafeWebView", "postUrl: url is not in white list or http url not safe");
-        if (TextUtils.isEmpty(this.f26471a)) {
+        if (TextUtils.isEmpty(this.f25700a)) {
             getWebViewLoadCallBack();
         } else {
-            super.postUrl(this.f26471a, bArr);
+            super.postUrl(this.f25700a, bArr);
         }
     }
 
     public void setDefaultErrorPage(String str) {
-        this.f26471a = str;
+        this.f25700a = str;
     }
 
     @Override // android.webkit.WebView
     public void setWebViewClient(WebViewClient webViewClient) {
-        super.setWebViewClient(new p352y7.a(this, webViewClient));
+        super.setWebViewClient(new p353y7.a(this, webViewClient));
     }
 
     @TargetApi(9)
     @Deprecated
     public void setWhitelist(String[] strArr) {
-        this.f26472b = strArr == null ? null : (String[]) Arrays.copyOf(strArr, strArr.length);
+        this.f25701b = strArr == null ? null : (String[]) Arrays.copyOf(strArr, strArr.length);
     }
 
     public void setWhitelistNotMatchSubDomain(String[] strArr) {
-        this.f26473c = strArr == null ? null : (String[]) Arrays.copyOf(strArr, strArr.length);
+        this.f25702c = strArr == null ? null : (String[]) Arrays.copyOf(strArr, strArr.length);
     }
 
     @Deprecated
     public void setWhitelistNotMathcSubDomain(String[] strArr) {
-        this.f26473c = strArr == null ? null : (String[]) Arrays.copyOf(strArr, strArr.length);
+        this.f25702c = strArr == null ? null : (String[]) Arrays.copyOf(strArr, strArr.length);
     }
 
     @TargetApi(9)
     public void setWhitelistWithPath(String[] strArr) {
-        this.f26474d = strArr == null ? null : (String[]) Arrays.copyOf(strArr, strArr.length);
+        this.f25703d = strArr == null ? null : (String[]) Arrays.copyOf(strArr, strArr.length);
     }
 
     @Override // android.webkit.WebView
@@ -275,8 +276,8 @@ public class SafeWebView extends WebView {
             return;
         }
         Log.e("SafeWebView", "loadUrl: url is not in white list or http url not safe");
-        if (!TextUtils.isEmpty(this.f26471a)) {
-            super.loadUrl(this.f26471a, map);
+        if (!TextUtils.isEmpty(this.f25700a)) {
+            super.loadUrl(this.f25700a, map);
         } else {
             getWebViewLoadCallBack();
         }

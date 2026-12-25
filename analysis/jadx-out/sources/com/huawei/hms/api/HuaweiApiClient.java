@@ -26,12 +26,12 @@ import java.util.List;
 import java.util.Map;
 import java.util.concurrent.TimeUnit;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Deprecated
 public abstract class HuaweiApiClient implements AidlApiClient {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface ConnectionCallbacks {
         public static final int CAUSE_API_CLIENT_EXPIRED = 3;
         public static final int CAUSE_NETWORK_LOST = 2;
@@ -39,17 +39,17 @@ public abstract class HuaweiApiClient implements AidlApiClient {
 
         void onConnected();
 
-        void onConnectionSuspended(int i10);
+        void onConnectionSuspended(int i7);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface OnConnectionFailedListener {
         void onConnectionFailed(ConnectionResult connectionResult);
     }
 
     public abstract void checkUpdate(Activity activity, CheckUpdatelistener checkUpdatelistener);
 
-    public void connect(int i10) {
+    public void connect(int i7) {
         throw new UnsupportedOperationException();
     }
 
@@ -106,38 +106,38 @@ public abstract class HuaweiApiClient implements AidlApiClient {
 
     public abstract boolean setSubAppInfo(SubAppInfo subAppInfo);
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Builder {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private final Context f25630a;
+        private final Context f24862a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final List<Scope> f25631b = new ArrayList();
+        private final List<Scope> f24863b = new ArrayList();
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private final List<PermissionInfo> f25632c = new ArrayList();
+        private final List<PermissionInfo> f24864c = new ArrayList();
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private final Map<Api<?>, Api.ApiOptions> f25633d = new HashMap();
+        private final Map<Api<?>, Api.ApiOptions> f24865d = new HashMap();
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private OnConnectionFailedListener f25634e;
+        private OnConnectionFailedListener f24866e;
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private ConnectionCallbacks f25635f;
+        private ConnectionCallbacks f24867f;
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        private int f25636g;
+        private int f24868g;
 
         /* JADX INFO: renamed from: h, reason: collision with root package name */
-        private Activity f25637h;
+        private Activity f24869h;
 
         public Builder(Context context) throws NullPointerException {
             Checker.checkNonNull(context, "context must not be null.");
             Context applicationContext = context.getApplicationContext();
-            this.f25630a = applicationContext;
-            this.f25636g = -1;
+            this.f24862a = applicationContext;
+            this.f24868g = -1;
             ResourceLoaderUtil.setmContext(applicationContext);
             a(context);
         }
@@ -147,9 +147,9 @@ public abstract class HuaweiApiClient implements AidlApiClient {
         }
 
         public Builder addApi(Api<? extends Api.ApiOptions.NotRequiredOptions> api) {
-            this.f25633d.put(api, null);
+            this.f24865d.put(api, null);
             if (HuaweiApiAvailability.HMS_API_NAME_GAME.equals(api.getApiName())) {
-                HiAnalyticsUtil.getInstance().onEvent(this.f25630a.getApplicationContext(), HiAnalyticsConstant.KeyAndValue.GAME_INIT_KEY, "|" + System.currentTimeMillis());
+                HiAnalyticsUtil.getInstance().onEvent(this.f24862a.getApplicationContext(), HiAnalyticsConstant.KeyAndValue.GAME_INIT_KEY, "|" + System.currentTimeMillis());
             }
             return this;
         }
@@ -157,55 +157,55 @@ public abstract class HuaweiApiClient implements AidlApiClient {
         public Builder addApiWithScope(Api<? extends Api.ApiOptions.NotRequiredOptions> api, Scope... scopeArr) {
             Checker.checkNonNull(api, "Api must not be null");
             Checker.checkNonNull(scopeArr, "Scopes must not be null");
-            this.f25633d.put(api, null);
-            this.f25631b.addAll(new ArrayList(Arrays.asList(scopeArr)));
+            this.f24865d.put(api, null);
+            this.f24863b.addAll(new ArrayList(Arrays.asList(scopeArr)));
             return this;
         }
 
         public Builder addConnectionCallbacks(ConnectionCallbacks connectionCallbacks) {
             Checker.checkNonNull(connectionCallbacks, "listener must not be null.");
-            this.f25635f = connectionCallbacks;
+            this.f24867f = connectionCallbacks;
             return this;
         }
 
         public Builder addOnConnectionFailedListener(OnConnectionFailedListener onConnectionFailedListener) {
             Checker.checkNonNull(onConnectionFailedListener, "listener must not be null.");
-            this.f25634e = onConnectionFailedListener;
+            this.f24866e = onConnectionFailedListener;
             return this;
         }
 
         public Builder addScope(Scope scope) {
             Checker.checkNonNull(scope, "scope must not be null.");
-            this.f25631b.add(scope);
+            this.f24863b.add(scope);
             return this;
         }
 
-        public Builder allowLifeCycleManagement(Activity activity, int i10, OnConnectionFailedListener onConnectionFailedListener) {
-            if (i10 < 0) {
+        public Builder allowLifeCycleManagement(Activity activity, int i7, OnConnectionFailedListener onConnectionFailedListener) {
+            if (i7 < 0) {
                 throw new IllegalArgumentException("allowLifeCycleManagement id should be positive");
             }
-            this.f25636g = i10;
-            this.f25637h = (Activity) Preconditions.checkNotNull(activity, "activity must not be Null.");
+            this.f24868g = i7;
+            this.f24869h = (Activity) Preconditions.checkNotNull(activity, "activity must not be Null.");
             return this;
         }
 
         public HuaweiApiClient build() {
             addApi(new Api<>("Core.API"));
-            HuaweiApiClientImpl huaweiApiClientImpl = new HuaweiApiClientImpl(this.f25630a);
-            huaweiApiClientImpl.setScopes(this.f25631b);
-            huaweiApiClientImpl.setPermissionInfos(this.f25632c);
-            huaweiApiClientImpl.setApiMap(this.f25633d);
-            huaweiApiClientImpl.setConnectionCallbacks(this.f25635f);
-            huaweiApiClientImpl.setConnectionFailedListener(this.f25634e);
-            huaweiApiClientImpl.setAutoLifecycleClientId(this.f25636g);
-            if (this.f25636g >= 0) {
+            HuaweiApiClientImpl huaweiApiClientImpl = new HuaweiApiClientImpl(this.f24862a);
+            huaweiApiClientImpl.setScopes(this.f24863b);
+            huaweiApiClientImpl.setPermissionInfos(this.f24864c);
+            huaweiApiClientImpl.setApiMap(this.f24865d);
+            huaweiApiClientImpl.setConnectionCallbacks(this.f24867f);
+            huaweiApiClientImpl.setConnectionFailedListener(this.f24866e);
+            huaweiApiClientImpl.setAutoLifecycleClientId(this.f24868g);
+            if (this.f24868g >= 0) {
                 a(huaweiApiClientImpl);
             }
             return huaweiApiClientImpl;
         }
 
         private void a(HuaweiApiClient huaweiApiClient) {
-            AutoLifecycleFragment.getInstance(this.f25637h).startAutoMange(this.f25636g, huaweiApiClient);
+            AutoLifecycleFragment.getInstance(this.f24869h).startAutoMange(this.f24868g, huaweiApiClient);
         }
 
         public Builder allowLifeCycleManagement(Activity activity, OnConnectionFailedListener onConnectionFailedListener) {
@@ -216,22 +216,22 @@ public abstract class HuaweiApiClient implements AidlApiClient {
             Checker.checkNonNull(api, "Api must not be null");
             Checker.checkNonNull(o5, "Null options are not permitted for this Api");
             Checker.checkNonNull(scopeArr, "Scopes must not be null");
-            this.f25633d.put(api, o5);
+            this.f24865d.put(api, o5);
             if (api.getOptions() != null) {
-                this.f25631b.addAll(api.getOptions().getScopeList(o5));
-                this.f25632c.addAll(api.getOptions().getPermissionInfoList(o5));
+                this.f24863b.addAll(api.getOptions().getScopeList(o5));
+                this.f24864c.addAll(api.getOptions().getPermissionInfoList(o5));
             }
-            this.f25631b.addAll(new ArrayList(Arrays.asList(scopeArr)));
+            this.f24863b.addAll(new ArrayList(Arrays.asList(scopeArr)));
             return this;
         }
 
         public <O extends Api.ApiOptions.HasOptions> Builder addApi(Api<O> api, O o5) {
             Checker.checkNonNull(api, "Api must not be null");
             Checker.checkNonNull(o5, "Null options are not permitted for this Api");
-            this.f25633d.put(api, o5);
+            this.f24865d.put(api, o5);
             if (api.getOptions() != null) {
-                this.f25631b.addAll(api.getOptions().getScopeList(o5));
-                this.f25632c.addAll(api.getOptions().getPermissionInfoList(o5));
+                this.f24863b.addAll(api.getOptions().getScopeList(o5));
+                this.f24864c.addAll(api.getOptions().getPermissionInfoList(o5));
             }
             return this;
         }
@@ -248,7 +248,7 @@ public abstract class HuaweiApiClient implements AidlApiClient {
             return this;
         }
 
-        public Builder setPopupsGravity(int i10) {
+        public Builder setPopupsGravity(int i7) {
             return this;
         }
 

@@ -1,6 +1,6 @@
 .class public final LB1/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/Comparator;
@@ -74,7 +74,7 @@
     move-result-object p2
 
     .line 22
-    invoke-static {p1, p2}, Lb5/b;->k(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
+    invoke-static {p1, p2}, Lm5/c;->p(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
 
     .line 23
     .line 24
@@ -118,7 +118,7 @@
     move-result-object p2
 
     .line 43
-    invoke-static {p1, p2}, Lb5/b;->k(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
+    invoke-static {p1, p2}, Lm5/c;->p(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
 
     .line 44
     .line 45

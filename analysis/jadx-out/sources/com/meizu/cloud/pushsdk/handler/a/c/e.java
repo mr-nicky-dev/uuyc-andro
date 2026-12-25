@@ -1,6 +1,7 @@
 package com.meizu.cloud.pushsdk.handler.a.c;
 
 import A0.AbstractC0055b;
+import Z.AbstractC0945a;
 import android.text.TextUtils;
 import com.meizu.cloud.pushinternal.DebugLogger;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
@@ -8,39 +9,38 @@ import com.meizu.cloud.pushsdk.handler.MessageV3;
 import com.meizu.cloud.pushsdk.handler.MzPushMessage;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f27014a;
+    private int f26243a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f27015b = String.valueOf(-1);
+    private String f26244b = String.valueOf(-1);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f27016c = "";
+    private String f26245c = "";
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private String f27017d = "";
+    private String f26246d = "";
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private int f27018e = -1;
+    private int f26247e = -1;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private String f27019f = "";
+    private String f26248f = "";
 
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public String f27020a;
+        public String f26249a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public String f27021b;
+        public String f26250b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        String f27022c;
+        String f26251c;
 
         public a(String str) {
             if (TextUtils.isEmpty(str)) {
@@ -59,73 +59,73 @@ public class e {
                 }
                 c(jSONObject.getString("value"));
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("covert json error "), "SecurityMessage");
+                com.meizu.cloud.pushsdk.handler.e.v(e5, new StringBuilder("covert json error "), "SecurityMessage");
             }
         }
 
         public String a() {
-            return this.f27022c;
+            return this.f26251c;
         }
 
         public void b(String str) {
-            this.f27021b = str;
+            this.f26250b = str;
         }
 
         public void c(String str) {
-            this.f27022c = str;
+            this.f26251c = str;
         }
 
         public String toString() {
             StringBuilder sb2 = new StringBuilder("PublicKeyStatus{code='");
-            sb2.append(this.f27020a);
+            sb2.append(this.f26249a);
             sb2.append("', message='");
-            sb2.append(this.f27021b);
+            sb2.append(this.f26250b);
             sb2.append("', publicKey='");
-            return AbstractC0055b.o(sb2, this.f27022c, "'}");
+            return AbstractC0055b.o(sb2, this.f26251c, "'}");
         }
 
         public void a(String str) {
-            this.f27020a = str;
+            this.f26249a = str;
         }
     }
 
     public int a() {
-        return this.f27014a;
+        return this.f26243a;
     }
 
     public String b() {
-        return this.f27015b;
+        return this.f26244b;
     }
 
     public String c() {
-        return this.f27016c;
+        return this.f26245c;
     }
 
     public String d() {
-        return this.f27017d;
+        return this.f26246d;
     }
 
     public int e() {
-        return this.f27018e;
+        return this.f26247e;
     }
 
     public String f() {
-        return this.f27019f;
+        return this.f26248f;
     }
 
     public String toString() {
         StringBuilder sb2 = new StringBuilder("SecurityMessage{timestamp=");
-        sb2.append(this.f27014a);
+        sb2.append(this.f26243a);
         sb2.append(", taskId='");
-        sb2.append(this.f27015b);
+        sb2.append(this.f26244b);
         sb2.append("', title='");
-        sb2.append(this.f27016c);
+        sb2.append(this.f26245c);
         sb2.append("', content='");
-        sb2.append(this.f27017d);
+        sb2.append(this.f26246d);
         sb2.append("', clickType=");
-        sb2.append(this.f27018e);
+        sb2.append(this.f26247e);
         sb2.append(", params='");
-        return AbstractC0055b.o(sb2, this.f27019f, "'}");
+        return AbstractC0055b.o(sb2, this.f26248f, "'}");
     }
 
     public static String a(MessageV3 messageV3) {
@@ -194,33 +194,33 @@ public class e {
             }
             return eVar;
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("parse decryptSign error "), "SecurityMessage");
+            AbstractC0945a.y(e5, new StringBuilder("parse decryptSign error "), "SecurityMessage");
             return eVar;
         }
     }
 
-    public void b(int i10) {
-        this.f27018e = i10;
+    public void b(int i7) {
+        this.f26247e = i7;
     }
 
     public void c(String str) {
-        this.f27017d = str;
+        this.f26246d = str;
     }
 
     public void d(String str) {
-        this.f27019f = str;
+        this.f26248f = str;
     }
 
-    public void a(int i10) {
-        this.f27014a = i10;
+    public void a(int i7) {
+        this.f26243a = i7;
     }
 
     public void b(String str) {
-        this.f27016c = str;
+        this.f26245c = str;
     }
 
     public void a(String str) {
-        this.f27015b = str;
+        this.f26244b = str;
     }
 
     public static boolean a(String str, MessageV3 messageV3) {

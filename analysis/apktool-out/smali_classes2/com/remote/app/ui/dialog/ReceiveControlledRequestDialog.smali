@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/dialog/ReceiveControlledRequestDialog;
 .super Lcom/remote/widget/dialog/BaseBottomDialog;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -42,7 +42,7 @@
 
     .line 8
     .line 9
-    invoke-static {p1, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -92,15 +92,15 @@
     .line 32
     .line 33
     :cond_1
-    new-instance v1, Lsd/n;
+    new-instance v1, Lud/o;
 
     .line 34
     .line 35
-    const/16 v2, 0xe
+    const/16 v2, 0xd
 
     .line 36
     .line 37
-    invoke-direct {v1, v2, p0, p1}, Lsd/n;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v1, v2, p0, p1}, Lud/o;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 38
     .line 39
@@ -122,7 +122,7 @@
     .line 47
     .line 48
     .line 49
-    invoke-virtual {v0, p1}, Landroidx/compose/ui/platform/ComposeView;->setContent(LNe/f;)V
+    invoke-virtual {v0, p1}, Landroidx/compose/ui/platform/ComposeView;->setContent(LPe/f;)V
 
     .line 50
     .line 51
@@ -130,7 +130,7 @@
     return-object v0
 .end method
 
-.method public final C(Ljava/lang/String;LS0/p;LNe/a;LF0/q;I)V
+.method public final C(Ljava/lang/String;LS0/p;LPe/a;LF0/q;I)V
     .locals 27
 
     .line 1
@@ -333,7 +333,7 @@
     move-result-object v4
 
     .line 90
-    invoke-static {v1, v4}, LQe/b;->m(LS0/p;LZ0/M;)LS0/p;
+    invoke-static {v1, v4}, Lm5/b;->s(LS0/p;LZ0/M;)LS0/p;
 
     .line 91
     .line 92
@@ -346,7 +346,7 @@
     .line 95
     .line 96
     .line 97
-    invoke-static {v4, v11}, Lde/e;->n(ILF0/q;)J
+    invoke-static {v4, v11}, Lio/sentry/config/a;->e(ILF0/q;)J
 
     .line 98
     .line 99
@@ -381,11 +381,11 @@
     move-result-wide v5
 
     .line 116
-    new-instance v1, LUd/q0;
+    new-instance v1, LWd/q0;
 
     .line 117
     .line 118
-    invoke-direct {v1, v5, v6}, LUd/q0;-><init>(J)V
+    invoke-direct {v1, v5, v6}, LWd/q0;-><init>(J)V
 
     .line 119
     .line 120
@@ -407,7 +407,7 @@
     move-object v6, v1
 
     .line 128
-    invoke-static/range {v4 .. v12}, LUd/z;->N(LS0/p;Lg0/i;Lc0/N;JZLNe/a;LF0/q;I)LS0/p;
+    invoke-static/range {v4 .. v12}, LWd/z;->N(LS0/p;Lg0/i;Lc0/N;JZLPe/a;LF0/q;I)LS0/p;
 
     .line 129
     .line 130
@@ -481,7 +481,7 @@
 
     .line 165
     .line 166
-    invoke-virtual {v11, v7}, LF0/q;->k(LNe/a;)V
+    invoke-virtual {v11, v7}, LF0/q;->k(LPe/a;)V
 
     .line 167
     .line 168
@@ -500,7 +500,7 @@
 
     .line 174
     .line 175
-    invoke-static {v11, v7, v4}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v11, v7, v4}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 176
     .line 177
@@ -509,7 +509,7 @@
 
     .line 179
     .line 180
-    invoke-static {v11, v4, v6}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v11, v4, v6}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 181
     .line 182
@@ -542,7 +542,7 @@
     move-result-object v7
 
     .line 197
-    invoke-static {v6, v7}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v6, v7}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 198
     .line 199
@@ -565,12 +565,12 @@
 
     .line 207
     .line 208
-    invoke-static {v11, v4, v1}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v11, v4, v1}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 209
     .line 210
     .line 211
-    invoke-static {v13}, Lw7/c;->E(I)J
+    invoke-static {v13}, LU3/f;->t(I)J
 
     .line 212
     .line 213
@@ -582,7 +582,7 @@
 
     .line 216
     .line 217
-    invoke-static {v1, v11}, Lde/e;->n(ILF0/q;)J
+    invoke-static {v1, v11}, Lio/sentry/config/a;->e(ILF0/q;)J
 
     .line 218
     .line 219
@@ -665,7 +665,7 @@
     move-object v4, v2
 
     .line 256
-    invoke-static/range {v4 .. v26}, LD0/k0;->b(Ljava/lang/String;LS0/p;JJLF1/s;JLM1/l;LM1/k;JIZIILNe/d;LB1/a0;LF0/q;III)V
+    invoke-static/range {v4 .. v26}, LD0/k0;->b(Ljava/lang/String;LS0/p;JJLF1/t;JLM1/l;LM1/k;JIZIILPe/d;LB1/Z;LF0/q;III)V
 
     .line 257
     .line 258
@@ -701,11 +701,11 @@
 
     .line 273
     .line 274
-    new-instance v0, LD9/W;
+    new-instance v0, LE9/U;
 
     .line 275
     .line 276
-    const/16 v6, 0x18
+    const/16 v6, 0x19
 
     .line 277
     .line 278
@@ -725,12 +725,12 @@
 
     .line 285
     .line 286
-    invoke-direct/range {v0 .. v6}, LD9/W;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;LNe/a;II)V
+    invoke-direct/range {v0 .. v6}, LE9/U;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;LPe/a;II)V
 
     .line 287
     .line 288
     .line 289
-    iput-object v0, v7, LF0/p0;->d:LNe/f;
+    iput-object v0, v7, LF0/p0;->d:LPe/f;
 
     .line 290
     .line 291
@@ -738,7 +738,7 @@
     return-void
 .end method
 
-.method public final D(Ljava/lang/String;LS0/p;LNe/a;LF0/q;I)V
+.method public final D(Ljava/lang/String;LS0/p;LPe/a;LF0/q;I)V
     .locals 27
 
     .line 1
@@ -953,7 +953,7 @@
     move-result-object v5
 
     .line 95
-    invoke-static {v4, v5}, LQe/b;->m(LS0/p;LZ0/M;)LS0/p;
+    invoke-static {v4, v5}, Lm5/b;->s(LS0/p;LZ0/M;)LS0/p;
 
     .line 96
     .line 97
@@ -965,7 +965,7 @@
 
     .line 100
     .line 101
-    invoke-static {v5, v11}, Lde/e;->n(ILF0/q;)J
+    invoke-static {v5, v11}, Lio/sentry/config/a;->e(ILF0/q;)J
 
     .line 102
     .line 103
@@ -990,7 +990,7 @@
     .line 112
     .line 113
     .line 114
-    invoke-static {v5, v11}, Lde/e;->n(ILF0/q;)J
+    invoke-static {v5, v11}, Lio/sentry/config/a;->e(ILF0/q;)J
 
     .line 115
     .line 116
@@ -998,11 +998,11 @@
     move-result-wide v5
 
     .line 118
-    new-instance v7, LUd/q0;
+    new-instance v7, LWd/q0;
 
     .line 119
     .line 120
-    invoke-direct {v7, v5, v6}, LUd/q0;-><init>(J)V
+    invoke-direct {v7, v5, v6}, LWd/q0;-><init>(J)V
 
     .line 121
     .line 122
@@ -1024,7 +1024,7 @@
 
     .line 129
     .line 130
-    invoke-static/range {v4 .. v12}, LUd/z;->N(LS0/p;Lg0/i;Lc0/N;JZLNe/a;LF0/q;I)LS0/p;
+    invoke-static/range {v4 .. v12}, LWd/z;->N(LS0/p;Lg0/i;Lc0/N;JZLPe/a;LF0/q;I)LS0/p;
 
     .line 131
     .line 132
@@ -1098,7 +1098,7 @@
 
     .line 167
     .line 168
-    invoke-virtual {v11, v8}, LF0/q;->k(LNe/a;)V
+    invoke-virtual {v11, v8}, LF0/q;->k(LPe/a;)V
 
     .line 169
     .line 170
@@ -1117,7 +1117,7 @@
 
     .line 176
     .line 177
-    invoke-static {v11, v8, v5}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v11, v8, v5}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 178
     .line 179
@@ -1126,7 +1126,7 @@
 
     .line 181
     .line 182
-    invoke-static {v11, v5, v7}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v11, v5, v7}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 183
     .line 184
@@ -1159,7 +1159,7 @@
     move-result-object v8
 
     .line 199
-    invoke-static {v7, v8}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v7, v8}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 200
     .line 201
@@ -1182,12 +1182,12 @@
 
     .line 209
     .line 210
-    invoke-static {v11, v5, v4}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v11, v5, v4}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 211
     .line 212
     .line 213
-    invoke-static {v13}, Lw7/c;->E(I)J
+    invoke-static {v13}, LU3/f;->t(I)J
 
     .line 214
     .line 215
@@ -1200,7 +1200,7 @@
     .line 218
     .line 219
     .line 220
-    invoke-static {v4, v11}, Lde/e;->n(ILF0/q;)J
+    invoke-static {v4, v11}, Lio/sentry/config/a;->e(ILF0/q;)J
 
     .line 221
     .line 222
@@ -1286,7 +1286,7 @@
     move-object v4, v2
 
     .line 260
-    invoke-static/range {v4 .. v26}, LD0/k0;->b(Ljava/lang/String;LS0/p;JJLF1/s;JLM1/l;LM1/k;JIZIILNe/d;LB1/a0;LF0/q;III)V
+    invoke-static/range {v4 .. v26}, LD0/k0;->b(Ljava/lang/String;LS0/p;JJLF1/t;JLM1/l;LM1/k;JIZIILPe/d;LB1/Z;LF0/q;III)V
 
     .line 261
     .line 262
@@ -1342,12 +1342,12 @@
 
     .line 287
     .line 288
-    invoke-direct/range {v0 .. v5}, LH8/b;-><init>(Lcom/remote/app/ui/dialog/ReceiveControlledRequestDialog;Ljava/lang/String;LS0/p;LNe/a;I)V
+    invoke-direct/range {v0 .. v5}, LH8/b;-><init>(Lcom/remote/app/ui/dialog/ReceiveControlledRequestDialog;Ljava/lang/String;LS0/p;LPe/a;I)V
 
     .line 289
     .line 290
     .line 291
-    iput-object v0, v6, LF0/p0;->d:LNe/f;
+    iput-object v0, v6, LF0/p0;->d:LPe/f;
 
     .line 292
     .line 293
@@ -1355,7 +1355,7 @@
     return-void
 .end method
 
-.method public final E(Ljava/lang/String;LNe/a;LNe/a;LF0/q;I)V
+.method public final E(Ljava/lang/String;LPe/a;LPe/a;LF0/q;I)V
     .locals 36
 
     .line 1
@@ -1581,7 +1581,7 @@
     move-result-object v14
 
     .line 101
-    invoke-static {v13, v14}, LQe/b;->m(LS0/p;LZ0/M;)LS0/p;
+    invoke-static {v13, v14}, Lm5/b;->s(LS0/p;LZ0/M;)LS0/p;
 
     .line 102
     .line 103
@@ -1594,7 +1594,7 @@
     .line 106
     .line 107
     .line 108
-    invoke-static {v14, v4}, Lde/e;->n(ILF0/q;)J
+    invoke-static {v14, v4}, Lio/sentry/config/a;->e(ILF0/q;)J
 
     .line 109
     .line 110
@@ -1614,7 +1614,7 @@
     move-result-object v1
 
     .line 118
-    invoke-static {v4, v1}, LUd/X0;->e(LF0/q;LS0/p;)LS0/p;
+    invoke-static {v4, v1}, LWd/X0;->e(LF0/q;LS0/p;)LS0/p;
 
     .line 119
     .line 120
@@ -1696,7 +1696,7 @@
 
     .line 159
     .line 160
-    invoke-virtual {v4, v11}, LF0/q;->k(LNe/a;)V
+    invoke-virtual {v4, v11}, LF0/q;->k(LPe/a;)V
 
     .line 161
     .line 162
@@ -1715,7 +1715,7 @@
 
     .line 168
     .line 169
-    invoke-static {v4, v12, v2}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v4, v12, v2}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 170
     .line 171
@@ -1724,7 +1724,7 @@
 
     .line 173
     .line 174
-    invoke-static {v4, v2, v8}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v4, v2, v8}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 175
     .line 176
@@ -1757,7 +1757,7 @@
     move-result-object v6
 
     .line 191
-    invoke-static {v15, v6}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v15, v6}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 192
     .line 193
@@ -1780,7 +1780,7 @@
 
     .line 201
     .line 202
-    invoke-static {v4, v6, v1}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v4, v6, v1}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 203
     .line 204
@@ -1861,7 +1861,7 @@
 
     .line 242
     .line 243
-    invoke-virtual {v4, v11}, LF0/q;->k(LNe/a;)V
+    invoke-virtual {v4, v11}, LF0/q;->k(LPe/a;)V
 
     .line 244
     .line 245
@@ -1876,12 +1876,12 @@
     .line 249
     .line 250
     :goto_6
-    invoke-static {v4, v12, v10}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v4, v12, v10}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 251
     .line 252
     .line 253
-    invoke-static {v4, v2, v14}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v4, v2, v14}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 254
     .line 255
@@ -1910,7 +1910,7 @@
     move-result-object v10
 
     .line 268
-    invoke-static {v2, v10}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v2, v10}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 269
     .line 270
@@ -1929,7 +1929,7 @@
     .line 276
     .line 277
     :cond_a
-    invoke-static {v4, v6, v1}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v4, v6, v1}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 278
     .line 279
@@ -1939,7 +1939,7 @@
     .line 281
     .line 282
     .line 283
-    invoke-static {v1}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {v1}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 284
     .line 285
@@ -1951,7 +1951,7 @@
 
     .line 288
     .line 289
-    invoke-static {v2}, Lw7/c;->E(I)J
+    invoke-static {v2}, LU3/f;->t(I)J
 
     .line 290
     .line 291
@@ -1963,7 +1963,7 @@
 
     .line 294
     .line 295
-    invoke-static {v2}, Lw7/c;->E(I)J
+    invoke-static {v2}, LU3/f;->t(I)J
 
     .line 296
     .line 297
@@ -1971,7 +1971,7 @@
     move-result-wide v12
 
     .line 299
-    sget-object v6, LF1/s;->j:LF1/s;
+    sget-object v6, LF1/t;->j:LF1/t;
 
     .line 300
     .line 301
@@ -1983,7 +1983,7 @@
     move v8, v2
 
     .line 305
-    invoke-static {v8, v4}, Lde/e;->n(ILF0/q;)J
+    invoke-static {v8, v4}, Lio/sentry/config/a;->e(ILF0/q;)J
 
     .line 306
     .line 307
@@ -2107,7 +2107,7 @@
 
     .line 362
     .line 363
-    invoke-static/range {v0 .. v22}, LD0/k0;->b(Ljava/lang/String;LS0/p;JJLF1/s;JLM1/l;LM1/k;JIZIILNe/d;LB1/a0;LF0/q;III)V
+    invoke-static/range {v0 .. v22}, LD0/k0;->b(Ljava/lang/String;LS0/p;JJLF1/t;JLM1/l;LM1/k;JIZIILPe/d;LB1/Z;LF0/q;III)V
 
     .line 364
     .line 365
@@ -2154,7 +2154,7 @@
     .line 384
     .line 385
     .line 386
-    invoke-static {v0}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {v0}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 387
     .line 388
@@ -2166,7 +2166,7 @@
 
     .line 391
     .line 392
-    invoke-static {v2}, Lw7/c;->E(I)J
+    invoke-static {v2}, LU3/f;->t(I)J
 
     .line 393
     .line 394
@@ -2178,7 +2178,7 @@
 
     .line 397
     .line 398
-    invoke-static {v5}, Lw7/c;->E(I)J
+    invoke-static {v5}, LU3/f;->t(I)J
 
     .line 399
     .line 400
@@ -2191,7 +2191,7 @@
     .line 403
     .line 404
     .line 405
-    invoke-static {v5, v4}, Lde/e;->n(ILF0/q;)J
+    invoke-static {v5, v4}, Lio/sentry/config/a;->e(ILF0/q;)J
 
     .line 406
     .line 407
@@ -2263,7 +2263,7 @@
 
     .line 438
     .line 439
-    invoke-static/range {v0 .. v22}, LD0/k0;->b(Ljava/lang/String;LS0/p;JJLF1/s;JLM1/l;LM1/k;JIZIILNe/d;LB1/a0;LF0/q;III)V
+    invoke-static/range {v0 .. v22}, LD0/k0;->b(Ljava/lang/String;LS0/p;JJLF1/t;JLM1/l;LM1/k;JIZIILPe/d;LB1/Z;LF0/q;III)V
 
     .line 440
     .line 441
@@ -2280,7 +2280,7 @@
     .line 446
     .line 447
     .line 448
-    invoke-static {v4}, LUd/z;->t(LF0/q;)F
+    invoke-static {v4}, LWd/z;->t(LF0/q;)F
 
     .line 449
     .line 450
@@ -2363,7 +2363,7 @@
     .line 487
     .line 488
     :cond_b
-    new-instance v3, LF9/b;
+    new-instance v3, LG8/g;
 
     .line 489
     .line 490
@@ -2371,7 +2371,7 @@
 
     .line 491
     .line 492
-    invoke-direct {v3, v2, v0}, LF9/b;-><init>(IF)V
+    invoke-direct {v3, v2, v0}, LG8/g;-><init>(IF)V
 
     .line 493
     .line 494
@@ -2382,11 +2382,11 @@
     .line 497
     .line 498
     :cond_c
-    check-cast v3, LNe/d;
+    check-cast v3, LPe/d;
 
     .line 499
     .line 500
-    invoke-static {v1, v3}, Landroidx/compose/ui/graphics/a;->a(LS0/p;LNe/d;)LS0/p;
+    invoke-static {v1, v3}, Landroidx/compose/ui/graphics/a;->a(LS0/p;LPe/d;)LS0/p;
 
     .line 501
     .line 502
@@ -2402,7 +2402,7 @@
     const/4 v1, 0x0
 
     .line 508
-    invoke-static {v0, v4, v1}, Lhe/c;->Q(ILF0/q;I)Ld1/a;
+    invoke-static {v0, v4, v1}, Lje/c;->R(ILF0/q;I)Ld1/a;
 
     .line 509
     .line 510
@@ -2437,7 +2437,7 @@
 
     .line 522
     .line 523
-    invoke-static/range {v0 .. v9}, LY4/b;->e(Ld1/a;Ljava/lang/String;LS0/p;LS0/d;Lo1/k;FLZ0/l;LF0/q;II)V
+    invoke-static/range {v0 .. v9}, LF/h;->f(Ld1/a;Ljava/lang/String;LS0/p;LS0/d;Lo1/k;FLZ0/l;LF0/q;II)V
 
     .line 524
     .line 525
@@ -2493,7 +2493,7 @@
     move-result-object v2
 
     .line 551
-    invoke-static {v0, v2}, Lm5/e;->S(I[Ljava/lang/Object;)Ljava/lang/String;
+    invoke-static {v0, v2}, LD5/a;->Z(I[Ljava/lang/Object;)Ljava/lang/String;
 
     .line 552
     .line 553
@@ -2505,7 +2505,7 @@
 
     .line 556
     .line 557
-    invoke-static {v2}, Lw7/c;->E(I)J
+    invoke-static {v2}, LU3/f;->t(I)J
 
     .line 558
     .line 559
@@ -2517,7 +2517,7 @@
 
     .line 562
     .line 563
-    invoke-static {v5}, Lw7/c;->E(I)J
+    invoke-static {v5}, LU3/f;->t(I)J
 
     .line 564
     .line 565
@@ -2530,7 +2530,7 @@
     .line 568
     .line 569
     .line 570
-    invoke-static {v8, v4}, Lde/e;->n(ILF0/q;)J
+    invoke-static {v8, v4}, Lio/sentry/config/a;->e(ILF0/q;)J
 
     .line 571
     .line 572
@@ -2613,7 +2613,7 @@
 
     .line 608
     .line 609
-    invoke-static/range {v0 .. v22}, LD0/k0;->b(Ljava/lang/String;LS0/p;JJLF1/s;JLM1/l;LM1/k;JIZIILNe/d;LB1/a0;LF0/q;III)V
+    invoke-static/range {v0 .. v22}, LD0/k0;->b(Ljava/lang/String;LS0/p;JJLF1/t;JLM1/l;LM1/k;JIZIILPe/d;LB1/Z;LF0/q;III)V
 
     .line 610
     .line 611
@@ -2623,7 +2623,7 @@
     .line 613
     .line 614
     .line 615
-    invoke-static {v0}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {v0}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 616
     .line 617
@@ -2698,7 +2698,7 @@
 
     .line 651
     .line 652
-    invoke-virtual/range {v0 .. v5}, Lcom/remote/app/ui/dialog/ReceiveControlledRequestDialog;->D(Ljava/lang/String;LS0/p;LNe/a;LF0/q;I)V
+    invoke-virtual/range {v0 .. v5}, Lcom/remote/app/ui/dialog/ReceiveControlledRequestDialog;->D(Ljava/lang/String;LS0/p;LPe/a;LF0/q;I)V
 
     .line 653
     .line 654
@@ -2708,7 +2708,7 @@
     .line 656
     .line 657
     .line 658
-    invoke-static {v0}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {v0}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 659
     .line 660
@@ -2736,7 +2736,7 @@
 
     .line 671
     .line 672
-    invoke-virtual/range {v0 .. v5}, Lcom/remote/app/ui/dialog/ReceiveControlledRequestDialog;->C(Ljava/lang/String;LS0/p;LNe/a;LF0/q;I)V
+    invoke-virtual/range {v0 .. v5}, Lcom/remote/app/ui/dialog/ReceiveControlledRequestDialog;->C(Ljava/lang/String;LS0/p;LPe/a;LF0/q;I)V
 
     .line 673
     .line 674
@@ -2771,11 +2771,11 @@
 
     .line 688
     .line 689
-    new-instance v1, LD9/W;
+    new-instance v1, LE9/U;
 
     .line 690
     .line 691
-    const/16 v7, 0x17
+    const/16 v7, 0x18
 
     .line 692
     .line 693
@@ -2799,12 +2799,12 @@
 
     .line 702
     .line 703
-    invoke-direct/range {v1 .. v7}, LD9/W;-><init>(Ljava/lang/Object;Ljava/lang/Object;LNe/a;LNe/a;II)V
+    invoke-direct/range {v1 .. v7}, LE9/U;-><init>(Ljava/lang/Object;Ljava/lang/Object;LPe/a;LPe/a;II)V
 
     .line 704
     .line 705
     .line 706
-    iput-object v1, v0, LF0/p0;->d:LNe/f;
+    iput-object v1, v0, LF0/p0;->d:LPe/f;
 
     .line 707
     .line 708
@@ -2812,11 +2812,34 @@
     return-void
 .end method
 
-.method public final m()V
+.method public final l()V
     .locals 0
 
     .line 1
     return-void
+.end method
+
+.method public final n(Landroid/os/Bundle;)Landroid/app/Dialog;
+    .locals 1
+
+    .line 1
+    invoke-super {p0, p1}, Lcom/remote/widget/dialog/BaseBottomDialog;->n(Landroid/os/Bundle;)Landroid/app/Dialog;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    const/4 v0, 0x0
+
+    .line 6
+    invoke-virtual {p1, v0}, Landroid/app/Dialog;->setCanceledOnTouchOutside(Z)V
+
+    .line 7
+    .line 8
+    .line 9
+    return-object p1
 .end method
 
 .method public final onDismiss(Landroid/content/DialogInterface;)V
@@ -2827,7 +2850,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -2854,29 +2877,6 @@
     .line 15
     .line 16
     return-void
-.end method
-
-.method public final q(Landroid/os/Bundle;)Landroid/app/Dialog;
-    .locals 1
-
-    .line 1
-    invoke-super {p0, p1}, Lcom/remote/widget/dialog/BaseBottomDialog;->q(Landroid/os/Bundle;)Landroid/app/Dialog;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p1
-
-    .line 5
-    const/4 v0, 0x0
-
-    .line 6
-    invoke-virtual {p1, v0}, Landroid/app/Dialog;->setCanceledOnTouchOutside(Z)V
-
-    .line 7
-    .line 8
-    .line 9
-    return-object p1
 .end method
 
 .method public final x()Z

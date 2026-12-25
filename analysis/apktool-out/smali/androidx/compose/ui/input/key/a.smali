@@ -1,10 +1,10 @@
 .class public abstract Landroidx/compose/ui/input/key/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method public static final a(LNe/d;)LS0/p;
+.method public static final a(LPe/d;)LS0/p;
     .locals 2
 
     .line 1
@@ -15,7 +15,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, p0, v1}, Landroidx/compose/ui/input/key/KeyInputElement;-><init>(LNe/d;LNe/d;)V
+    invoke-direct {v0, p0, v1}, Landroidx/compose/ui/input/key/KeyInputElement;-><init>(LPe/d;LPe/d;)V
 
     .line 5
     .line 6
@@ -23,7 +23,7 @@
     return-object v0
 .end method
 
-.method public static final b(LS0/p;LNe/d;)LS0/p;
+.method public static final b(LS0/p;LPe/d;)LS0/p;
     .locals 2
 
     .line 1
@@ -34,7 +34,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1, p1}, Landroidx/compose/ui/input/key/KeyInputElement;-><init>(LNe/d;LNe/d;)V
+    invoke-direct {v0, v1, p1}, Landroidx/compose/ui/input/key/KeyInputElement;-><init>(LPe/d;LPe/d;)V
 
     .line 5
     .line 6

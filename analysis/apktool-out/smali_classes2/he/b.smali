@@ -1,80 +1,86 @@
-.class public final synthetic Lhe/b;
-.super LOe/i;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements LNe/d;
+.class public final Lhe/b;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final i:Lhe/b;
+.field public static final a:Ljava/util/ArrayList;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 6
+    .locals 2
 
     .line 1
-    new-instance v0, Lhe/b;
+    new-instance v0, Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    const-string v4, "sanitize(Ljava/lang/String;)Ljava/lang/String;"
+    const/4 v1, 0x5
 
     .line 4
+    invoke-direct {v0, v1}, Ljava/util/ArrayList;-><init>(I)V
+
     .line 5
-    const/4 v5, 0x1
-
     .line 6
-    const/4 v1, 0x1
-
     .line 7
-    const-class v2, Lhe/c;
+    sput-object v0, Lhe/b;->a:Ljava/util/ArrayList;
 
     .line 8
     .line 9
-    const-string v3, "sanitize"
+    sget-object v1, Lhe/c;->a:Lk8/c;
 
     .line 10
     .line 11
-    invoke-direct/range {v0 .. v5}, LOe/i;-><init>(ILjava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 12
     .line 13
     .line 14
-    sput-object v0, Lhe/b;->i:Lhe/b;
+    sget-object v1, Lhe/a;->d:LN6/f;
 
     .line 15
     .line 16
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 17
+    .line 18
+    .line 19
+    sget-object v1, Lhe/a;->e:LQ4/a;
+
+    .line 20
+    .line 21
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 22
+    .line 23
+    .line 24
+    sget-object v1, Lhe/a;->b:Lp8/d;
+
+    .line 25
+    .line 26
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 27
+    .line 28
+    .line 29
+    sget-object v1, Lhe/a;->f:Lio/sentry/hints/i;
+
+    .line 30
+    .line 31
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 32
+    .line 33
+    .line 34
+    sget-object v1, Lhe/a;->c:Lw5/a;
+
+    .line 35
+    .line 36
+    invoke-virtual {v0, v1}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
+
+    .line 37
+    .line 38
+    .line 39
     return-void
-.end method
-
-
-# virtual methods
-.method public final e(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    check-cast p1, Ljava/lang/String;
-
-    .line 2
-    .line 3
-    const-string v0, "p0"
-
-    .line 4
-    .line 5
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    invoke-static {p1}, Landroidx/leanback/widget/f0;->y(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 9
-    .line 10
-    .line 11
-    move-result-object p1
-
-    .line 12
-    return-object p1
 .end method

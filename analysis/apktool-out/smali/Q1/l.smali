@@ -1,580 +1,141 @@
 .class public final LQ1/l;
-.super LOe/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/f;
-
-
-# static fields
-.field public static final c:LQ1/l;
-
-.field public static final d:LQ1/l;
-
-.field public static final e:LQ1/l;
-
-.field public static final f:LQ1/l;
-
-.field public static final g:LQ1/l;
-
-.field public static final h:LQ1/l;
-
-.field public static final i:LQ1/l;
-
-.field public static final j:LQ1/l;
-
-.field public static final k:LQ1/l;
-
-.field public static final l:LQ1/l;
+.implements LPe/f;
 
 
 # instance fields
-.field public final synthetic b:I
+.field public final synthetic b:LPe/d;
+
+.field public final synthetic c:LS0/p;
+
+.field public final synthetic d:LPe/d;
+
+.field public final synthetic e:LPe/d;
+
+.field public final synthetic f:LPe/d;
+
+.field public final synthetic g:I
+
+.field public final synthetic h:I
 
 
 # direct methods
-.method static synthetic constructor <clinit>()V
-    .locals 3
-
-    .line 1
-    new-instance v0, LQ1/l;
-
-    .line 2
-    .line 3
-    const/4 v1, 0x2
-
-    .line 4
-    const/4 v2, 0x0
-
-    .line 5
-    invoke-direct {v0, v1, v2}, LQ1/l;-><init>(II)V
-
-    .line 6
-    .line 7
-    .line 8
-    sput-object v0, LQ1/l;->c:LQ1/l;
-
-    .line 9
-    .line 10
-    new-instance v0, LQ1/l;
-
-    .line 11
-    .line 12
-    const/4 v2, 0x1
-
-    .line 13
-    invoke-direct {v0, v1, v2}, LQ1/l;-><init>(II)V
-
-    .line 14
-    .line 15
-    .line 16
-    sput-object v0, LQ1/l;->d:LQ1/l;
-
-    .line 17
-    .line 18
-    new-instance v0, LQ1/l;
-
-    .line 19
-    .line 20
-    const/4 v2, 0x2
-
-    .line 21
-    invoke-direct {v0, v1, v2}, LQ1/l;-><init>(II)V
-
-    .line 22
-    .line 23
-    .line 24
-    sput-object v0, LQ1/l;->e:LQ1/l;
-
-    .line 25
-    .line 26
-    new-instance v0, LQ1/l;
-
-    .line 27
-    .line 28
-    const/4 v2, 0x3
-
-    .line 29
-    invoke-direct {v0, v1, v2}, LQ1/l;-><init>(II)V
-
-    .line 30
-    .line 31
-    .line 32
-    sput-object v0, LQ1/l;->f:LQ1/l;
-
-    .line 33
-    .line 34
-    new-instance v0, LQ1/l;
-
-    .line 35
-    .line 36
-    const/4 v2, 0x4
-
-    .line 37
-    invoke-direct {v0, v1, v2}, LQ1/l;-><init>(II)V
-
-    .line 38
-    .line 39
-    .line 40
-    sput-object v0, LQ1/l;->g:LQ1/l;
-
-    .line 41
-    .line 42
-    new-instance v0, LQ1/l;
-
-    .line 43
-    .line 44
-    const/4 v2, 0x5
-
-    .line 45
-    invoke-direct {v0, v1, v2}, LQ1/l;-><init>(II)V
-
-    .line 46
-    .line 47
-    .line 48
-    sput-object v0, LQ1/l;->h:LQ1/l;
-
-    .line 49
-    .line 50
-    new-instance v0, LQ1/l;
-
-    .line 51
-    .line 52
-    const/4 v2, 0x6
-
-    .line 53
-    invoke-direct {v0, v1, v2}, LQ1/l;-><init>(II)V
-
-    .line 54
-    .line 55
-    .line 56
-    sput-object v0, LQ1/l;->i:LQ1/l;
-
-    .line 57
-    .line 58
-    new-instance v0, LQ1/l;
-
-    .line 59
-    .line 60
-    const/4 v2, 0x7
-
-    .line 61
-    invoke-direct {v0, v1, v2}, LQ1/l;-><init>(II)V
-
-    .line 62
-    .line 63
-    .line 64
-    sput-object v0, LQ1/l;->j:LQ1/l;
-
-    .line 65
-    .line 66
-    new-instance v0, LQ1/l;
-
-    .line 67
-    .line 68
-    const/16 v2, 0x8
-
-    .line 69
-    .line 70
-    invoke-direct {v0, v1, v2}, LQ1/l;-><init>(II)V
-
-    .line 71
-    .line 72
-    .line 73
-    sput-object v0, LQ1/l;->k:LQ1/l;
-
-    .line 74
-    .line 75
-    new-instance v0, LQ1/l;
-
-    .line 76
-    .line 77
-    const/16 v2, 0x9
-
-    .line 78
-    .line 79
-    invoke-direct {v0, v1, v2}, LQ1/l;-><init>(II)V
-
-    .line 80
-    .line 81
-    .line 82
-    sput-object v0, LQ1/l;->l:LQ1/l;
-
-    .line 83
-    .line 84
-    return-void
-.end method
-
-.method public synthetic constructor <init>(II)V
+.method public constructor <init>(LPe/d;LS0/p;LPe/d;LPe/d;LPe/d;II)V
     .locals 0
 
     .line 1
-    iput p2, p0, LQ1/l;->b:I
+    iput-object p1, p0, LQ1/l;->b:LPe/d;
 
     .line 2
     .line 3
-    invoke-direct {p0, p1}, LOe/l;-><init>(I)V
+    iput-object p2, p0, LQ1/l;->c:LS0/p;
 
     .line 4
     .line 5
+    iput-object p3, p0, LQ1/l;->d:LPe/d;
+
     .line 6
+    .line 7
+    iput-object p4, p0, LQ1/l;->e:LPe/d;
+
+    .line 8
+    .line 9
+    iput-object p5, p0, LQ1/l;->f:LPe/d;
+
+    .line 10
+    .line 11
+    iput p6, p0, LQ1/l;->g:I
+
+    .line 12
+    .line 13
+    iput p7, p0, LQ1/l;->h:I
+
+    .line 14
+    .line 15
+    const/4 p1, 0x2
+
+    .line 16
+    invoke-direct {p0, p1}, LQe/l;-><init>(I)V
+
+    .line 17
+    .line 18
+    .line 19
     return-void
 .end method
 
 
 # virtual methods
 .method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+    .locals 8
 
     .line 1
-    iget v0, p0, LQ1/l;->b:I
+    move-object v5, p1
 
     .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
+    check-cast v5, LF0/q;
 
+    .line 3
     .line 4
+    check-cast p2, Ljava/lang/Number;
+
     .line 5
     .line 6
-    check-cast p1, Lq1/H;
+    invoke-virtual {p2}, Ljava/lang/Number;->intValue()I
 
     .line 7
     .line 8
-    check-cast p2, LN1/m;
-
     .line 9
-    .line 10
-    invoke-static {p1}, Landroidx/compose/ui/viewinterop/a;->c(Lq1/H;)Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
+    iget p1, p0, LQ1/l;->g:I
 
+    .line 10
     .line 11
+    or-int/lit8 p1, p1, 0x1
+
     .line 12
     .line 13
-    move-result-object p1
+    invoke-static {p1}, LF0/b;->t(I)I
 
     .line 14
-    invoke-virtual {p2}, Ljava/lang/Enum;->ordinal()I
-
     .line 15
     .line 16
+    move-result v6
+
     .line 17
-    move-result p2
+    iget v7, p0, LQ1/l;->h:I
 
     .line 18
-    if-eqz p2, :cond_1
-
     .line 19
-    .line 20
-    const/4 v0, 0x1
+    iget-object v0, p0, LQ1/l;->b:LPe/d;
 
+    .line 20
     .line 21
-    if-ne p2, v0, :cond_0
+    iget-object v1, p0, LQ1/l;->c:LS0/p;
 
     .line 22
     .line 23
-    goto :goto_0
+    iget-object v2, p0, LQ1/l;->d:LPe/d;
 
     .line 24
-    :cond_0
-    new-instance p1, LK4/a;
-
     .line 25
-    .line 26
-    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
+    iget-object v3, p0, LQ1/l;->e:LPe/d;
 
+    .line 26
     .line 27
+    iget-object v4, p0, LQ1/l;->f:LPe/d;
+
     .line 28
     .line 29
-    throw p1
+    invoke-static/range {v0 .. v7}, Landroidx/compose/ui/viewinterop/a;->b(LPe/d;LS0/p;LPe/d;LPe/d;LPe/d;LF0/q;II)V
 
     .line 30
-    :cond_1
-    const/4 v0, 0x0
-
     .line 31
-    :goto_0
-    invoke-virtual {p1, v0}, Landroid/view/View;->setLayoutDirection(I)V
-
     .line 32
+    sget-object p1, LAe/C;->a:LAe/C;
+
     .line 33
     .line 34
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 35
-    .line 36
     return-object p1
-
-    .line 37
-    :pswitch_0
-    check-cast p1, Lq1/H;
-
-    .line 38
-    .line 39
-    check-cast p2, Lj3/g;
-
-    .line 40
-    .line 41
-    invoke-static {p1}, Landroidx/compose/ui/viewinterop/a;->c(Lq1/H;)Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object p1
-
-    .line 45
-    invoke-virtual {p1, p2}, Landroidx/compose/ui/viewinterop/AndroidViewHolder;->setSavedStateRegistryOwner(Lj3/g;)V
-
-    .line 46
-    .line 47
-    .line 48
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 49
-    .line 50
-    return-object p1
-
-    .line 51
-    :pswitch_1
-    check-cast p1, Lq1/H;
-
-    .line 52
-    .line 53
-    check-cast p2, Landroidx/lifecycle/v;
-
-    .line 54
-    .line 55
-    invoke-static {p1}, Landroidx/compose/ui/viewinterop/a;->c(Lq1/H;)Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object p1
-
-    .line 59
-    invoke-virtual {p1, p2}, Landroidx/compose/ui/viewinterop/AndroidViewHolder;->setLifecycleOwner(Landroidx/lifecycle/v;)V
-
-    .line 60
-    .line 61
-    .line 62
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 63
-    .line 64
-    return-object p1
-
-    .line 65
-    :pswitch_2
-    check-cast p1, Lq1/H;
-
-    .line 66
-    .line 67
-    check-cast p2, LN1/c;
-
-    .line 68
-    .line 69
-    invoke-static {p1}, Landroidx/compose/ui/viewinterop/a;->c(Lq1/H;)Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
-
-    .line 70
-    .line 71
-    .line 72
-    move-result-object p1
-
-    .line 73
-    invoke-virtual {p1, p2}, Landroidx/compose/ui/viewinterop/AndroidViewHolder;->setDensity(LN1/c;)V
-
-    .line 74
-    .line 75
-    .line 76
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 77
-    .line 78
-    return-object p1
-
-    .line 79
-    :pswitch_3
-    check-cast p1, Lq1/H;
-
-    .line 80
-    .line 81
-    check-cast p2, LS0/p;
-
-    .line 82
-    .line 83
-    invoke-static {p1}, Landroidx/compose/ui/viewinterop/a;->c(Lq1/H;)Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
-
-    .line 84
-    .line 85
-    .line 86
-    move-result-object p1
-
-    .line 87
-    invoke-virtual {p1, p2}, Landroidx/compose/ui/viewinterop/AndroidViewHolder;->setModifier(LS0/p;)V
-
-    .line 88
-    .line 89
-    .line 90
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 91
-    .line 92
-    return-object p1
-
-    .line 93
-    :pswitch_4
-    check-cast p1, Lq1/H;
-
-    .line 94
-    .line 95
-    check-cast p2, LNe/d;
-
-    .line 96
-    .line 97
-    invoke-static {p1}, Landroidx/compose/ui/viewinterop/a;->c(Lq1/H;)Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
-
-    .line 98
-    .line 99
-    .line 100
-    move-result-object p1
-
-    .line 101
-    invoke-virtual {p1, p2}, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;->setReleaseBlock(LNe/d;)V
-
-    .line 102
-    .line 103
-    .line 104
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 105
-    .line 106
-    return-object p1
-
-    .line 107
-    :pswitch_5
-    check-cast p1, Lq1/H;
-
-    .line 108
-    .line 109
-    check-cast p2, LNe/d;
-
-    .line 110
-    .line 111
-    invoke-static {p1}, Landroidx/compose/ui/viewinterop/a;->c(Lq1/H;)Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
-
-    .line 112
-    .line 113
-    .line 114
-    move-result-object p1
-
-    .line 115
-    invoke-virtual {p1, p2}, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;->setUpdateBlock(LNe/d;)V
-
-    .line 116
-    .line 117
-    .line 118
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 119
-    .line 120
-    return-object p1
-
-    .line 121
-    :pswitch_6
-    check-cast p1, Lq1/H;
-
-    .line 122
-    .line 123
-    check-cast p2, LNe/d;
-
-    .line 124
-    .line 125
-    invoke-static {p1}, Landroidx/compose/ui/viewinterop/a;->c(Lq1/H;)Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
-
-    .line 126
-    .line 127
-    .line 128
-    move-result-object p1
-
-    .line 129
-    invoke-virtual {p1, p2}, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;->setReleaseBlock(LNe/d;)V
-
-    .line 130
-    .line 131
-    .line 132
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 133
-    .line 134
-    return-object p1
-
-    .line 135
-    :pswitch_7
-    check-cast p1, Lq1/H;
-
-    .line 136
-    .line 137
-    check-cast p2, LNe/d;
-
-    .line 138
-    .line 139
-    invoke-static {p1}, Landroidx/compose/ui/viewinterop/a;->c(Lq1/H;)Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
-
-    .line 140
-    .line 141
-    .line 142
-    move-result-object p1
-
-    .line 143
-    invoke-virtual {p1, p2}, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;->setUpdateBlock(LNe/d;)V
-
-    .line 144
-    .line 145
-    .line 146
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 147
-    .line 148
-    return-object p1
-
-    .line 149
-    :pswitch_8
-    check-cast p1, Lq1/H;
-
-    .line 150
-    .line 151
-    check-cast p2, LNe/d;
-
-    .line 152
-    .line 153
-    invoke-static {p1}, Landroidx/compose/ui/viewinterop/a;->c(Lq1/H;)Landroidx/compose/ui/viewinterop/ViewFactoryHolder;
-
-    .line 154
-    .line 155
-    .line 156
-    move-result-object p1
-
-    .line 157
-    invoke-virtual {p1, p2}, Landroidx/compose/ui/viewinterop/ViewFactoryHolder;->setResetBlock(LNe/d;)V
-
-    .line 158
-    .line 159
-    .line 160
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 161
-    .line 162
-    return-object p1
-
-    .line 163
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_8
-        :pswitch_7
-        :pswitch_6
-        :pswitch_5
-        :pswitch_4
-        :pswitch_3
-        :pswitch_2
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method

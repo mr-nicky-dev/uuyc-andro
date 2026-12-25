@@ -1,6 +1,6 @@
 .class public final LR4/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Thread$UncaughtExceptionHandler;
@@ -11,7 +11,7 @@
     .locals 3
 
     .line 1
-    sget-object v0, LQ4/a;->c:Lio/sentry/hints/i;
+    sget-object v0, LQ4/a;->c:Lh8/h;
 
     .line 2
     .line 3
@@ -84,7 +84,7 @@
 
     .line 39
     .line 40
-    invoke-virtual {v0, p2, p1}, Lio/sentry/hints/i;->info(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, p2, p1}, Lh8/h;->info(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 41
     .line 42

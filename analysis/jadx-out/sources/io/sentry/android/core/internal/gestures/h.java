@@ -7,12 +7,12 @@ import io.sentry.android.core.SentryAndroidOptions;
 import java.util.LinkedList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class h {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final int[] f38258a = new int[2];
+    public static final int[] f38550a = new int[2];
 
     public static io.sentry.internal.gestures.c a(SentryAndroidOptions sentryAndroidOptions, View view, float f10, float f11, io.sentry.internal.gestures.b bVar) {
         List<io.sentry.internal.gestures.a> gestureTargetLocators = sentryAndroidOptions.getGestureTargetLocators();
@@ -22,21 +22,21 @@ public abstract class h {
         while (linkedList.size() > 0) {
             View view2 = (View) linkedList.poll();
             if (view2 != null) {
-                int[] iArr = f38258a;
+                int[] iArr = f38550a;
                 view2.getLocationOnScreen(iArr);
-                int i10 = iArr[0];
-                int i11 = iArr[1];
+                int i7 = iArr[0];
+                int i10 = iArr[1];
                 int width = view2.getWidth();
                 int height = view2.getHeight();
-                if (f10 >= i10 && f10 <= i10 + width && f11 >= i11 && f11 <= i11 + height) {
+                if (f10 >= i7 && f10 <= i7 + width && f11 >= i10 && f11 <= i10 + height) {
                     if (view2 instanceof ViewGroup) {
                         ViewGroup viewGroup = (ViewGroup) view2;
-                        for (int i12 = 0; i12 < viewGroup.getChildCount(); i12++) {
-                            linkedList.add(viewGroup.getChildAt(i12));
+                        for (int i11 = 0; i11 < viewGroup.getChildCount(); i11++) {
+                            linkedList.add(viewGroup.getChildAt(i11));
                         }
                     }
-                    for (int i13 = 0; i13 < gestureTargetLocators.size(); i13++) {
-                        io.sentry.internal.gestures.c cVarA = gestureTargetLocators.get(i13).a(view2, f10, f11, bVar);
+                    for (int i12 = 0; i12 < gestureTargetLocators.size(); i12++) {
+                        io.sentry.internal.gestures.c cVarA = gestureTargetLocators.get(i12).a(view2, f10, f11, bVar);
                         if (cVarA != null) {
                             if (bVar == io.sentry.internal.gestures.b.CLICKABLE) {
                                 cVar = cVarA;
@@ -52,11 +52,11 @@ public abstract class h {
     }
 
     public static String b(View view) {
-        int id2 = view.getId();
-        if (id2 == -1 || (((-16777216) & id2) == 0 && (16777215 & id2) != 0)) {
+        int id = view.getId();
+        if (id == -1 || (((-16777216) & id) == 0 && (16777215 & id) != 0)) {
             throw new Resources.NotFoundException();
         }
         Resources resources = view.getContext().getResources();
-        return resources != null ? resources.getResourceEntryName(id2) : "";
+        return resources != null ? resources.getResourceEntryName(id) : "";
     }
 }

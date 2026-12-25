@@ -1,158 +1,277 @@
 package io.sentry.hints;
 
-import Gf.t;
-import Gf.v;
-import Gf.w;
+import Be.n;
+import Ef.w;
+import If.v;
+import Qf.l;
+import Wf.C0911c;
+import Wf.C0914f;
+import Wf.C0918j;
+import Wf.y;
 import X6.m;
-import Ya.G;
-import Z.AbstractC0978a;
+import Ze.u;
 import android.content.Context;
+import android.content.Intent;
 import android.net.NetworkInfo;
-import android.os.Bundle;
-import android.text.TextUtils;
-import android.util.Base64;
-import android.util.Log;
-import androidx.lifecycle.EnumC1212o;
-import com.alibaba.android.arouter.facade.template.ILogger;
-import com.bun.supplier.IIdentifierListener;
-import com.bun.supplier.IdSupplier;
-import com.netease.ntunisdk.okhttp3.Call;
-import com.netease.ntunisdk.okhttp3.Callback;
-import com.netease.ntunisdk.okhttp3.Response;
-import ef.C1872m;
-import java.io.BufferedReader;
-import java.io.IOException;
-import java.io.InputStream;
-import java.io.InputStreamReader;
+import android.os.IBinder;
+import android.os.Parcel;
+import android.text.Editable;
+import android.text.Selection;
+import android.view.View;
+import androidx.fragment.app.G;
+import androidx.lifecycle.S;
+import com.remote.provider.BlinkActivity;
+import com.remote.web.api.AndroidWebParams;
 import java.util.ArrayList;
-import java.util.HashMap;
+import java.util.Arrays;
 import java.util.Iterator;
-import java.util.LinkedHashSet;
 import java.util.List;
-import java.util.Map;
-import java.util.UUID;
+import java.util.WeakHashMap;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.ConcurrentSkipListMap;
 import java.util.concurrent.TimeUnit;
-import org.json.JSONArray;
-import org.json.JSONException;
-import org.json.JSONObject;
-import p004a3.C1053j;
-import p004a3.C1060q;
-import p004a3.y;
-import p108h6.o;
-import p188n.u;
-import p286u.AbstractC2594p;
-import p370ze.l;
-import p370ze.x;
+import p009a9.z;
+import p104gf.D;
+import p111h6.o;
+import p158kf.N;
+import p287u.AbstractC2552p;
+import p325wb.F;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class i implements E5.a, Ye.a, Callback, ILogger, m, u, o, IIdentifierListener, h, p210o8.b {
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static i f38772b = null;
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static boolean f38773c = false;
-
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static boolean f38774d = false;
+public final class i implements p045ce.b, m, Y4.a, d3.d, o, h, p224p8.c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f38775a;
+    public static i f39063a;
 
-    public /* synthetic */ i(int i10) {
-        this.f38775a = i10;
+    public static final void c(C0914f c0914f) {
+        w wVar = C0914f.f15205h;
+        if (C0914f.f15206i == null) {
+            C0914f.f15206i = new C0914f();
+            C0911c c0911c = new C0911c("Okio Watchdog");
+            c0911c.setDaemon(true);
+            c0911c.start();
+        }
+        long jNanoTime = System.nanoTime();
+        long j = c0914f.f15191c;
+        boolean z = c0914f.f15189a;
+        if (j != 0 && z) {
+            c0914f.f15211g = Math.min(j, c0914f.c() - jNanoTime) + jNanoTime;
+        } else if (j != 0) {
+            c0914f.f15211g = jNanoTime + j;
+        } else {
+            if (!z) {
+                throw new AssertionError();
+            }
+            c0914f.f15211g = c0914f.c();
+        }
+        w wVar2 = C0914f.f15205h;
+        int i7 = wVar2.f5965b + 1;
+        wVar2.f5965b = i7;
+        C0914f[] c0914fArr = (C0914f[]) wVar2.f5966c;
+        if (i7 == c0914fArr.length) {
+            C0914f[] c0914fArr2 = new C0914f[i7 * 2];
+            Be.k.d0(c0914fArr, c0914fArr2, 0, 0, 14);
+            wVar2.f5966c = c0914fArr2;
+        }
+        wVar2.k(i7, c0914f);
+        if (c0914f.f15210f == 1) {
+            C0914f.k.signal();
+        }
     }
 
-    public static void f(String str) {
-        List listO0;
-        synchronized (p055d8.a.f32564c) {
-            p055d8.a.f32566e = true;
-            p055d8.a.f32567f = str;
-            ArrayList arrayList = p055d8.a.f32565d;
-            listO0 = l.O0(arrayList);
-            arrayList.clear();
+    public static final boolean d(y yVar) {
+        y yVar2 = Xf.f.f15842f;
+        return !u.p0(yVar.b(), ".class", true);
+    }
+
+    public static final float e(float f10, float[] fArr, float[] fArr2) {
+        float f11;
+        float f12;
+        float f13;
+        float f14;
+        float fAbs = Math.abs(f10);
+        float fSignum = Math.signum(f10);
+        int iBinarySearch = Arrays.binarySearch(fArr, fAbs);
+        if (iBinarySearch >= 0) {
+            return fSignum * fArr2[iBinarySearch];
         }
-        Iterator it = listO0.iterator();
+        int i7 = -(iBinarySearch + 1);
+        int i10 = i7 - 1;
+        if (i10 >= fArr.length - 1) {
+            float f15 = fArr[fArr.length - 1];
+            float f16 = fArr2[fArr.length - 1];
+            if (f15 == 0.0f) {
+                return 0.0f;
+            }
+            return (f16 / f15) * f10;
+        }
+        if (i10 == -1) {
+            float f17 = fArr[0];
+            f13 = fArr2[0];
+            f14 = f17;
+            f12 = 0.0f;
+            f11 = 0.0f;
+        } else {
+            float f18 = fArr[i10];
+            float f19 = fArr[i7];
+            f11 = fArr2[i10];
+            f12 = f18;
+            f13 = fArr2[i7];
+            f14 = f19;
+        }
+        return (((f13 - f11) * Math.max(0.0f, Math.min(1.0f, f12 == f14 ? 0.0f : (fAbs - f12) / (f14 - f12)))) + f11) * fSignum;
+    }
+
+    public static ArrayList f(List list) {
+        Qe.k.e(list, "protocols");
+        ArrayList arrayList = new ArrayList();
+        for (Object obj : list) {
+            if (((v) obj) != v.HTTP_1_0) {
+                arrayList.add(obj);
+            }
+        }
+        ArrayList arrayList2 = new ArrayList(n.h0(arrayList, 10));
+        Iterator it = arrayList.iterator();
         while (it.hasNext()) {
-            ((p111ha.h) it.next()).getClass();
-            p111ha.h.a(str);
+            arrayList2.add(((v) it.next()).f8067a);
         }
+        return arrayList2;
     }
 
-    public static C1053j g(Context context, y yVar, Bundle bundle, EnumC1212o enumC1212o, C1060q c1060q) {
-        String string = UUID.randomUUID().toString();
-        Oe.k.d(string, "randomUUID().toString()");
-        Oe.k.e(yVar, "destination");
-        Oe.k.e(enumC1212o, "hostLifecycleState");
-        return new C1053j(context, yVar, bundle, enumC1212o, c1060q, string, null);
+    public static C0914f g() throws InterruptedException {
+        w wVar = C0914f.f15205h;
+        C0914f c0914f = ((C0914f[]) wVar.f5966c)[1];
+        if (c0914f == null) {
+            long jNanoTime = System.nanoTime();
+            C0914f.k.await(C0914f.f15207l, TimeUnit.MILLISECONDS);
+            if (((C0914f[]) wVar.f5966c)[1] != null || System.nanoTime() - jNanoTime < C0914f.f15208m) {
+                return null;
+            }
+            return C0914f.f15206i;
+        }
+        long jNanoTime2 = c0914f.f15211g - System.nanoTime();
+        if (jNanoTime2 > 0) {
+            C0914f.k.await(jNanoTime2, TimeUnit.NANOSECONDS);
+            return null;
+        }
+        wVar.q(c0914f);
+        c0914f.f15209e = 2;
+        return c0914f;
     }
 
-    public static int h(Context context) {
-        int i10;
+    public static l h(Context context, F f10, z zVar, int i7) {
+        WeakHashMap weakHashMap = p009a9.n.f17788a;
+        if ((i7 & 8) != 0) {
+            zVar = new z(false, 15);
+        }
+        G g10 = context instanceof G ? (G) context : null;
+        if (g10 != null) {
+            WeakHashMap weakHashMap2 = p009a9.n.f17788a;
+            Object lVar = weakHashMap2.get(g10);
+            if (lVar == null) {
+                lVar = new p009a9.l();
+                weakHashMap2.put(g10, lVar);
+            }
+        } else {
+            N.c(null);
+            N.c(Boolean.FALSE);
+            N.c(null);
+        }
+        return p009a9.l.b(f10, null, zVar);
+    }
+
+    public static l k(Context context, F f10, Object obj, Pe.d dVar, z zVar) {
+        G g10 = context instanceof G ? (G) context : null;
+        if (g10 != null) {
+            WeakHashMap weakHashMap = p009a9.n.f17788a;
+            Object lVar = weakHashMap.get(g10);
+            if (lVar == null) {
+                lVar = new p009a9.l();
+                weakHashMap.put(g10, lVar);
+            }
+        } else {
+            N.c(null);
+            N.c(Boolean.FALSE);
+            N.c(null);
+        }
+        return p009a9.l.d(f10, obj, dVar, zVar);
+    }
+
+    public static byte[] l(List list) {
+        Qe.k.e(list, "protocols");
+        C0918j c0918j = new C0918j();
+        for (String str : f(list)) {
+            c0918j.L(str.length());
+            c0918j.e0(str);
+        }
+        return c0918j.readByteArray(c0918j.f15220b);
+    }
+
+    public static int m(Context context) {
+        int i7;
         try {
-            ConcurrentHashMap concurrentHashMap = E5.b.f5096a;
+            ConcurrentHashMap concurrentHashMap = E5.b.f5036a;
             Context applicationContext = context == null ? null : context.getApplicationContext();
             TimeUnit timeUnit = TimeUnit.SECONDS;
-            NetworkInfo networkInfo = (NetworkInfo) E5.b.b(2, 10L, timeUnit, new Q4.a(), new E5.c(1, applicationContext), false, 10L, timeUnit, null, false);
+            NetworkInfo networkInfo = (NetworkInfo) E5.b.b(2, 10L, timeUnit, new N6.f(4), new E5.c(1, applicationContext), false, 10L, timeUnit, null, false);
             if (networkInfo != null && networkInfo.getType() == 0) {
                 int subtype = networkInfo.getSubtype();
-                for (int i11 : AbstractC2594p.o(16)) {
-                    switch (i11) {
+                for (int i10 : AbstractC2552p.o(16)) {
+                    switch (i10) {
                         case 1:
-                            i10 = 0;
+                            i7 = 0;
                             break;
                         case 2:
-                            i10 = 1;
+                            i7 = 1;
                             break;
                         case 3:
-                            i10 = 2;
+                            i7 = 2;
                             break;
                         case 4:
-                            i10 = 4;
+                            i7 = 4;
                             break;
                         case 5:
-                            i10 = 5;
+                            i7 = 5;
                             break;
                         case 6:
-                            i10 = 6;
+                            i7 = 6;
                             break;
                         case 7:
-                            i10 = 12;
+                            i7 = 12;
                             break;
                         case 8:
-                            i10 = 8;
+                            i7 = 8;
                             break;
                         case 9:
-                            i10 = 3;
+                            i7 = 3;
                             break;
                         case 10:
-                            i10 = 13;
+                            i7 = 13;
                             break;
                         case 11:
-                            i10 = 11;
+                            i7 = 11;
                             break;
                         case 12:
-                            i10 = 9;
+                            i7 = 9;
                             break;
                         case 13:
-                            i10 = 10;
+                            i7 = 10;
                             break;
                         case 14:
-                            i10 = 15;
+                            i7 = 15;
                             break;
                         case 15:
-                            i10 = 20;
+                            i7 = 20;
                             break;
                         case 16:
-                            i10 = -1;
+                            i7 = -1;
                             break;
                         default:
                             throw null;
                     }
-                    if (i10 == subtype) {
-                        return i11;
+                    if (i7 == subtype) {
+                        return i10;
                     }
                 }
             } else if (networkInfo != null && networkInfo.getType() == 1) {
@@ -163,312 +282,201 @@ public final class i implements E5.a, Ye.a, Callback, ILogger, m, u, o, IIdentif
         return 16;
     }
 
-    public static String i(StackTraceElement stackTraceElement) {
-        StringBuilder sb2 = new StringBuilder("[");
-        if (f38774d) {
-            String name = Thread.currentThread().getName();
-            String fileName = stackTraceElement.getFileName();
-            String className = stackTraceElement.getClassName();
-            String methodName = stackTraceElement.getMethodName();
-            long id2 = Thread.currentThread().getId();
-            int lineNumber = stackTraceElement.getLineNumber();
-            sb2.append("ThreadId=");
-            sb2.append(id2);
-            AbstractC0978a.w(sb2, " & ThreadName=", name, " & FileName=", fileName);
-            AbstractC0978a.w(sb2, " & ClassName=", className, " & MethodName=", methodName);
-            sb2.append(" & LineNumber=");
-            sb2.append(lineNumber);
+    public static boolean n(J2.b bVar, Editable editable, int i7, int i10, boolean z) {
+        int iMin;
+        if (editable != null && i7 >= 0 && i10 >= 0) {
+            int selectionStart = Selection.getSelectionStart(editable);
+            int selectionEnd = Selection.getSelectionEnd(editable);
+            if (selectionStart != -1 && selectionEnd != -1 && selectionStart == selectionEnd) {
+                if (z) {
+                    int iMax = Math.max(i7, 0);
+                    int length = editable.length();
+                    if (selectionStart >= 0 && length >= selectionStart && iMax >= 0) {
+                        loop0: while (true) {
+                            boolean z2 = false;
+                            while (true) {
+                                if (iMax == 0) {
+                                    break loop0;
+                                }
+                                selectionStart--;
+                                if (selectionStart < 0) {
+                                    if (!z2) {
+                                        selectionStart = 0;
+                                        break loop0;
+                                    }
+                                    break loop0;
+                                }
+                                char cCharAt = editable.charAt(selectionStart);
+                                if (z2) {
+                                    if (Character.isHighSurrogate(cCharAt)) {
+                                        iMax--;
+                                    }
+                                } else if (!Character.isSurrogate(cCharAt)) {
+                                    iMax--;
+                                } else if (!Character.isHighSurrogate(cCharAt)) {
+                                    z2 = true;
+                                }
+                                selectionStart = -1;
+                                break loop0;
+                            }
+                        }
+                    }
+                    selectionStart = -1;
+                    break loop0;
+                    int iMax2 = Math.max(i10, 0);
+                    iMin = editable.length();
+                    if (selectionEnd >= 0 && iMin >= selectionEnd && iMax2 >= 0) {
+                        loop2: while (true) {
+                            boolean z10 = false;
+                            while (true) {
+                                if (iMax2 != 0) {
+                                    if (selectionEnd >= iMin) {
+                                        if (!z10) {
+                                            break loop2;
+                                        }
+                                        break loop2;
+                                    }
+                                    char cCharAt2 = editable.charAt(selectionEnd);
+                                    if (z10) {
+                                        if (Character.isLowSurrogate(cCharAt2)) {
+                                            iMax2--;
+                                            selectionEnd++;
+                                        }
+                                    } else if (!Character.isSurrogate(cCharAt2)) {
+                                        iMax2--;
+                                        selectionEnd++;
+                                    } else if (!Character.isLowSurrogate(cCharAt2)) {
+                                        selectionEnd++;
+                                        z10 = true;
+                                    }
+                                    iMin = -1;
+                                    break loop2;
+                                }
+                                iMin = selectionEnd;
+                                break loop2;
+                            }
+                        }
+                    }
+                    iMin = -1;
+                    break loop2;
+                    if (selectionStart != -1 && iMin != -1) {
+                    }
+                } else {
+                    selectionStart = Math.max(selectionStart - i7, 0);
+                    iMin = Math.min(selectionEnd + i10, editable.length());
+                }
+                H2.z[] zVarArr = (H2.z[]) editable.getSpans(selectionStart, iMin, H2.z.class);
+                if (zVarArr != null && zVarArr.length > 0) {
+                    for (H2.z zVar : zVarArr) {
+                        int spanStart = editable.getSpanStart(zVar);
+                        int spanEnd = editable.getSpanEnd(zVar);
+                        selectionStart = Math.min(spanStart, selectionStart);
+                        iMin = Math.max(spanEnd, iMin);
+                    }
+                    int iMax3 = Math.max(selectionStart, 0);
+                    int iMin2 = Math.min(iMin, editable.length());
+                    bVar.beginBatchEdit();
+                    editable.delete(iMax3, iMin2);
+                    bVar.endBatchEdit();
+                    return true;
+                }
+            }
         }
-        sb2.append(" ] ");
-        return sb2.toString();
+        return false;
+    }
+
+    public static void o(Context context, l lVar, p009a9.i iVar) {
+        WeakHashMap weakHashMap = p009a9.n.f17788a;
+        Wc.d dVar = new Wc.d(28);
+        G g10 = context instanceof G ? (G) context : null;
+        if (g10 == null) {
+            return;
+        }
+        D.F(S.j(g10), null, null, new A0.g(g10, lVar, iVar, dVar, (Ee.e) null, 16), 3);
+    }
+
+    public static boolean p() {
+        return "Dalvik".equals(System.getProperty("java.vm.name"));
+    }
+
+    public static boolean q(Context context) {
+        p009a9.l lVar;
+        G g10 = context instanceof G ? (G) context : null;
+        return (g10 == null || (lVar = (p009a9.l) p009a9.n.f17788a.get(g10)) == null || lVar.f17779a.getValue() == null) ? false : true;
+    }
+
+    public static void r(BlinkActivity blinkActivity, Pe.a aVar, Pe.f fVar) {
+        D.F(S.j(blinkActivity), null, null, new A0.f(blinkActivity, fVar, aVar, (Ee.e) null), 3);
     }
 
     @Override // X6.m
-    public Object C() {
-        switch (this.f38775a) {
-            case 12:
-                return new LinkedHashSet();
-            default:
-                return new X6.l(true);
-        }
+    public Object B() {
+        return new ConcurrentSkipListMap();
     }
 
-    @Override // com.bun.supplier.IIdentifierListener
-    public void OnSupport(boolean z, IdSupplier idSupplier) {
-        String str = null;
-        if (!z || idSupplier == null || !idSupplier.isSupported()) {
-            f(null);
-            return;
+    @Override // Y4.a
+    public String a(Context context) {
+        p006a5.a aVar = new p006a5.a(0);
+        Intent intent = new Intent("com.uodis.opendevice.OPENIDS_SERVICE");
+        intent.setPackage("com.huawei.hwid");
+        if (context.bindService(intent, aVar, 1)) {
+            try {
+                IBinder iBinderA = aVar.a();
+                Parcel parcelObtain = Parcel.obtain();
+                Parcel parcelObtain2 = Parcel.obtain();
+                try {
+                    parcelObtain.writeInterfaceToken("com.uodis.opendevice.aidl.OpenDeviceIdentifierService");
+                    iBinderA.transact(1, parcelObtain, parcelObtain2, 0);
+                    parcelObtain2.readException();
+                    String string = parcelObtain2.readString();
+                    parcelObtain2.recycle();
+                    parcelObtain.recycle();
+                    context.unbindService(aVar);
+                    return string;
+                } catch (Throwable th) {
+                    parcelObtain2.recycle();
+                    parcelObtain.recycle();
+                    throw th;
+                }
+            } catch (Exception unused) {
+                context.unbindService(aVar);
+            } catch (Throwable th2) {
+                context.unbindService(aVar);
+                throw th2;
+            }
         }
-        String oaid = idSupplier.getOAID();
-        if (oaid != null && !Xe.o.v0(oaid)) {
-            str = oaid;
-        }
-        f(str);
+        return null;
     }
 
-    @Override // E5.a
-    public Boolean a(Object obj) {
-        return Boolean.valueOf((obj instanceof String) || obj == null);
+    @Override // p045ce.b
+    public void b(View view, String str) {
+        Qe.k.e(str, "url");
+        p296u8.a aVar = lg.a.f41117b;
+        if (aVar == null) {
+            throw new IllegalStateException("KoinApplication has not been started");
+        }
+        ((Hd.a) ((ug.a) aVar.f47156d).f47605d.c(Qe.w.a(Hd.a.class), null, null)).i(new AndroidWebParams(1022, str, null, null, null, false, false));
     }
 
-    @Override // p108h6.o
-    public float b(float f10) {
+    @Override // p224p8.c
+    public void s(p127i8.a aVar) {
+        F.h.z("LocationHunter 回调结果=" + aVar.toString());
+        if (H7.d.f7560c == null) {
+            H7.d.f7560c = new H7.d();
+        }
+        H7.d.f7560c.f7561a.add(aVar);
+    }
+
+    @Override // p111h6.o
+    public float a(float f10) {
         return 1.0f;
     }
 
-    @Override // Ye.a
-    public Ye.e c() {
-        Ye.e eVar = Ye.e.f16222c;
-        long jCurrentTimeMillis = System.currentTimeMillis();
-        long j = jCurrentTimeMillis / 1000;
-        if ((jCurrentTimeMillis ^ 1000) < 0 && j * 1000 != jCurrentTimeMillis) {
-            j--;
-        }
-        long j10 = jCurrentTimeMillis % 1000;
-        int i10 = (int) ((j10 + (1000 & (((j10 ^ 1000) & ((-j10) | j10)) >> 63))) * ((long) 1000000));
-        if (j < -31557014167219200L) {
-            return Ye.e.f16222c;
-        }
-        return j > 31556889864403199L ? Ye.e.f16223d : Ye.g.i(i10, j);
+    @Override // d3.d
+    public void i() {
     }
 
-    @Override // p210o8.b
-    public void d(Map map, HashMap map2) {
-        String str = (String) map2.get("url");
-        List<String> list = (List) map.get("ETag");
-        StringBuilder sb2 = new StringBuilder();
-        if (list != null) {
-            for (String str2 : list) {
-                if (sb2.length() > 0) {
-                    sb2.append(" ");
-                }
-                sb2.append(str2);
-            }
-        }
-        String string = sb2.toString();
-        p118i1.c.L("RegionConfigCore [dealer] [processHeader]etag:" + string);
-        p295u8.b.g().r(str, string);
-    }
-
-    @Override // com.alibaba.android.arouter.facade.template.ILogger
-    public void debug(String str, String str2) {
-        if (f38773c) {
-            StackTraceElement stackTraceElement = Thread.currentThread().getStackTrace()[3];
-            if (TextUtils.isEmpty(str)) {
-                str = ILogger.defaultTag;
-            }
-            StringBuilder sbO = H.b.o(str2);
-            sbO.append(i(stackTraceElement));
-            Log.d(str, sbO.toString());
-        }
-    }
-
-    @Override // p188n.u
-    public boolean e(p188n.l lVar) {
-        return false;
-    }
-
-    @Override // com.alibaba.android.arouter.facade.template.ILogger
-    public void error(String str, String str2) {
-        if (f38773c) {
-            StackTraceElement stackTraceElement = Thread.currentThread().getStackTrace()[3];
-            if (TextUtils.isEmpty(str)) {
-                str = ILogger.defaultTag;
-            }
-            StringBuilder sbO = H.b.o(str2);
-            sbO.append(i(stackTraceElement));
-            Log.e(str, sbO.toString());
-        }
-    }
-
-    @Override // com.alibaba.android.arouter.facade.template.ILogger
-    public String getDefaultTag() {
-        return ILogger.defaultTag;
-    }
-
-    @Override // com.alibaba.android.arouter.facade.template.ILogger
-    public void info(String str, String str2) {
-        if (f38773c) {
-            StackTraceElement stackTraceElement = Thread.currentThread().getStackTrace()[3];
-            if (TextUtils.isEmpty(str)) {
-                str = ILogger.defaultTag;
-            }
-            StringBuilder sbO = H.b.o(str2);
-            sbO.append(i(stackTraceElement));
-            Log.i(str, sbO.toString());
-        }
-    }
-
-    @Override // com.alibaba.android.arouter.facade.template.ILogger
-    public boolean isMonitorMode() {
-        return false;
-    }
-
-    public Object j(String str, Map map, byte[] bArr, Ee.c cVar) {
-        C1872m c1872m = new C1872m(1, Yf.a.q(cVar));
-        c1872m.s();
-        p295u8.a aVar = new p295u8.a(8);
-        aVar.h0(str);
-        aVar.f46998d = p056db.a.D(x.V(Nc.d.f10010a, map)).f();
-        int length = bArr.length;
-        Hf.b.c(bArr.length, 0, length);
-        aVar.T("POST", new Gf.y(null, length, bArr));
-        w wVarX = aVar.x();
-        t tVarA = G.f16125a.f16141a.a();
-        tVarA.c(D5.a.N(v.HTTP_2, v.HTTP_1_1));
-        tVarA.b(D5.a.M(Gf.j.f6711e));
-        TimeUnit timeUnit = TimeUnit.MILLISECONDS;
-        tVarA.a(12000L, timeUnit);
-        tVarA.d(12000L, timeUnit);
-        Kf.i iVarB = new Gf.u(tVarA).b(wVarX);
-        c1872m.u(new Nc.c(iVarB, 0));
-        iVarB.d(new I4.d(11, c1872m));
-        Object objR = c1872m.r();
-        De.a aVar2 = De.a.f4909a;
-        return objR;
-    }
-
-    @Override // com.netease.ntunisdk.okhttp3.Callback
-    public void onFailure(Call call, IOException iOException) {
-        U7.b.s("ServicesNodeCore [okhttpCallback] [onFailure] start");
-    }
-
-    @Override // com.netease.ntunisdk.okhttp3.Callback
-    public void onResponse(Call call, Response response) {
-        boolean z;
-        U7.b.s("ServicesNodeCore [okhttpCallback] [onResponse] start");
-        if (call == null || response == null) {
-            return;
-        }
-        U7.b.l("ServicesNodeCore [okhttpCallback] [onResponse] Call Header=" + call.request().headers().toMultimap().toString() + ", request = " + call.request().toString());
-        U7.b.l("ServicesNodeCore [okhttpCallback] [onResponse] Response Header=" + response.headers().toMultimap().toString() + ", hashCode=" + response.code() + ", resUrl=" + response.request().url() + ", protocol=" + response.protocol() + ", " + response.request().toString());
-        BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(response.body().byteStream(), "utf-8"));
-        StringBuffer stringBuffer = new StringBuffer();
-        while (true) {
-            try {
-                String line = bufferedReader.readLine();
-                if (line == null) {
-                    break;
-                } else {
-                    stringBuffer.append(line);
-                }
-            } catch (IOException e5) {
-                e5.printStackTrace();
-            }
-        }
-        String str = new String(Base64.decode(stringBuffer.toString().getBytes(), 0));
-        U7.b.l("Httpdns环节--请求SA自建的Httpdns服务器，获取结果 = ".concat(str));
-        B4.c cVarF = B4.c.f();
-        String string = str.toString();
-        ArrayList arrayList = cVarF.f2216a;
-        U7.b.s("Httpdns环节--请求SA自建的Httpdns服务器ip，结果参数解析器，初始化数据");
-        if (TextUtils.isEmpty(string)) {
-            U7.b.l("Httpdns环节--请求SA自建的Httpdns服务器ip，结果参数解析器，数据为空");
-            return;
-        }
-        try {
-            JSONObject jSONObject = new JSONObject(string);
-            Iterator<String> itKeys = jSONObject.keys();
-            while (itKeys.hasNext()) {
-                String next = itKeys.next();
-                ArrayList arrayList2 = new ArrayList();
-                if (arrayList == null || arrayList.size() <= 0) {
-                    z = false;
-                } else {
-                    Iterator it = arrayList.iterator();
-                    z = false;
-                    while (it.hasNext()) {
-                        if (((L7.e) it.next()).f8831a.equals(next)) {
-                            z = true;
-                        }
-                    }
-                }
-                if (!z) {
-                    JSONArray jSONArray = jSONObject.getJSONArray(next);
-                    for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                        arrayList2.add(jSONArray.getString(i10));
-                    }
-                    L7.e eVar = new L7.e();
-                    eVar.f8831a = next;
-                    eVar.f8832b = arrayList2;
-                    arrayList.add(eVar);
-                }
-            }
-            U7.b.l("Httpdns环节--请求SA自建的Httpdns服务器ip，结果参数解析器 , 解析结果=" + arrayList.toString());
-        } catch (JSONException e8) {
-            e8.printStackTrace();
-        }
-    }
-
-    @Override // com.alibaba.android.arouter.facade.template.ILogger
-    public void showLog(boolean z) {
-        f38773c = z;
-    }
-
-    @Override // com.alibaba.android.arouter.facade.template.ILogger
-    public void showStackTrace(boolean z) {
-        f38774d = z;
-    }
-
-    @Override // p210o8.b
-    public Integer u(InputStream inputStream, int i10, HashMap map) throws IOException {
-        int i11;
-        p118i1.c.L("RegionConfigCore [dealer] [processContent] 链路探测模块---下载配置文件---解析内容");
-        BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(inputStream));
-        StringBuilder sb2 = new StringBuilder();
-        while (true) {
-            String line = bufferedReader.readLine();
-            if (line == null) {
-                break;
-            }
-            sb2.append(line);
-        }
-        String string = sb2.toString();
-        if (TextUtils.isEmpty(string)) {
-            i11 = 11;
-        } else {
-            Context context = p109h8.g.c().f36920a;
-            if (context != null) {
-                p295u8.c.j(sb2.toString(), context.getFileStreamPath("last_region_local_config.txt"));
-                p295u8.b.g().p((String) map.get("url"), p295u8.c.e(context, "last_region_local_config.txt"));
-            }
-            i11 = 0;
-        }
-        p118i1.c.B("RegionConfigCore [dealer] [processContent]  链路探测模块---下载配置文件---解析结果=" + string);
-        I7.g.x().A(string);
-        I7.g.x().D();
-        return Integer.valueOf(i11);
-    }
-
-    @Override // com.alibaba.android.arouter.facade.template.ILogger
-    public void warning(String str, String str2) {
-        if (f38773c) {
-            StackTraceElement stackTraceElement = Thread.currentThread().getStackTrace()[3];
-            if (TextUtils.isEmpty(str)) {
-                str = ILogger.defaultTag;
-            }
-            StringBuilder sbO = H.b.o(str2);
-            sbO.append(i(stackTraceElement));
-            Log.w(str, sbO.toString());
-        }
-    }
-
-    @Override // p188n.u
-    public void a(p188n.l lVar, boolean z) {
-    }
-
-    @Override // com.alibaba.android.arouter.facade.template.ILogger
-    public void error(String str, String str2, Throwable th) {
-        if (f38773c) {
-            if (TextUtils.isEmpty(str)) {
-                str = ILogger.defaultTag;
-            }
-            Log.e(str, str2, th);
-        }
-    }
-
-    @Override // com.alibaba.android.arouter.facade.template.ILogger
-    public void monitor(String str) {
+    @Override // d3.d
+    public void j(int i7, Object obj) {
     }
 }

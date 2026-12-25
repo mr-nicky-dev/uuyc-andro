@@ -1,164 +1,135 @@
-.class public final Lg9/G;
-.super LEe/i;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final synthetic Lg9/G;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/i;
+.implements LPe/a;
 
 
 # instance fields
-.field public synthetic a:Z
+.field public final synthetic a:I
 
-.field public synthetic b:Lg9/B0;
+.field public final synthetic b:Lg9/H;
 
-.field public synthetic c:Lg9/l;
 
-.field public synthetic d:Lg9/b;
+# direct methods
+.method public synthetic constructor <init>(Lg9/H;I)V
+    .locals 0
+
+    .line 1
+    iput p2, p0, Lg9/G;->a:I
+
+    .line 2
+    .line 3
+    packed-switch p2, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    :pswitch_0
+    sget-object p2, LLb/a;->a:LLb/a;
+
+    .line 7
+    .line 8
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 9
+    .line 10
+    .line 11
+    iput-object p1, p0, Lg9/G;->b:Lg9/H;
+
+    .line 12
+    .line 13
+    return-void
+
+    .line 14
+    nop
+
+    .line 15
+    :pswitch_data_0
+    .packed-switch 0x1
+        :pswitch_0
+    .end packed-switch
+.end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 5
+.method public final invoke()Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    iget-boolean v0, p0, Lg9/G;->a:Z
+    iget v0, p0, Lg9/G;->a:I
 
     .line 2
     .line 3
-    iget-object v1, p0, Lg9/G;->b:Lg9/B0;
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
-    iget-object v2, p0, Lg9/G;->c:Lg9/l;
-
     .line 6
+    sget-object v0, LLb/a;->b:LLb/a;
+
     .line 7
-    iget-object v3, p0, Lg9/G;->d:Lg9/b;
-
     .line 8
+    iget-object v1, p0, Lg9/G;->b:Lg9/H;
+
     .line 9
-    sget-object v4, LDe/a;->a:LDe/a;
-
     .line 10
-    .line 11
-    invoke-static {p1}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-virtual {v1}, Lg9/H;->l()LNb/d;
 
+    .line 11
     .line 12
     .line 13
+    move-result-object v1
+
     .line 14
-    if-nez v0, :cond_0
+    invoke-virtual {v1, v0}, LNb/d;->f(LLb/a;)V
 
     .line 15
     .line 16
-    if-nez v1, :cond_0
-
     .line 17
-    .line 18
-    if-nez v2, :cond_0
-
-    .line 19
-    .line 20
-    sget-object p1, Lg9/b;->d:Lg9/b;
-
-    .line 21
-    .line 22
-    if-eq v3, p1, :cond_0
-
-    .line 23
-    .line 24
-    const/4 p1, 0x1
-
-    .line 25
-    goto :goto_0
-
-    .line 26
-    :cond_0
-    const/4 p1, 0x0
-
-    .line 27
     :goto_0
-    invoke-static {p1}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-object p1
-
-    .line 31
-    return-object p1
-.end method
-
-.method public final k(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 2
-
-    .line 1
-    check-cast p1, Ljava/lang/Boolean;
-
-    .line 2
-    .line 3
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result p1
-
-    .line 7
-    check-cast p2, Lg9/B0;
-
-    .line 8
-    .line 9
-    check-cast p3, Lg9/l;
-
-    .line 10
-    .line 11
-    check-cast p4, Lg9/b;
-
-    .line 12
-    .line 13
-    check-cast p5, LCe/d;
-
-    .line 14
-    .line 15
-    new-instance v0, Lg9/G;
-
-    .line 16
-    .line 17
-    const/4 v1, 0x5
+    sget-object v0, LAe/C;->a:LAe/C;
 
     .line 18
-    invoke-direct {v0, v1, p5}, LEe/i;-><init>(ILCe/d;)V
-
     .line 19
-    .line 20
-    .line 21
-    iput-boolean p1, v0, Lg9/G;->a:Z
+    return-object v0
 
+    .line 20
+    :pswitch_0
+    sget-object v0, LLb/a;->b:LLb/a;
+
+    .line 21
     .line 22
+    const/4 v1, 0x1
+
     .line 23
-    iput-object p2, v0, Lg9/G;->b:Lg9/B0;
+    iget-object v2, p0, Lg9/G;->b:Lg9/H;
 
     .line 24
     .line 25
-    iput-object p3, v0, Lg9/G;->c:Lg9/l;
+    iput-boolean v1, v2, Lg9/H;->f:Z
 
     .line 26
     .line 27
-    iput-object p4, v0, Lg9/G;->d:Lg9/b;
+    invoke-virtual {v2}, Lg9/H;->l()LNb/d;
 
     .line 28
     .line 29
-    sget-object p1, Lye/A;->a:Lye/A;
-
     .line 30
+    move-result-object v1
+
     .line 31
-    invoke-virtual {v0, p1}, Lg9/G;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v1, v0}, LNb/d;->e(LLb/a;)V
 
     .line 32
     .line 33
     .line 34
-    move-result-object p1
+    goto :goto_0
 
     .line 35
-    return-object p1
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

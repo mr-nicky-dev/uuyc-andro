@@ -1,6 +1,6 @@
 .class public final Ld8/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -16,7 +16,7 @@
 
 .field public static f:Ljava/lang/String;
 
-.field public static final g:Lio/sentry/hints/i;
+.field public static final g:LQ4/a;
 
 .field public static h:Z
 
@@ -25,7 +25,7 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 1
 
     .line 1
     new-instance v0, Ld8/a;
@@ -67,22 +67,18 @@
 
     .line 21
     .line 22
-    new-instance v0, Lio/sentry/hints/i;
+    new-instance v0, LQ4/a;
 
     .line 23
     .line 24
-    const/16 v1, 0x19
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 25
     .line 26
-    invoke-direct {v0, v1}, Lio/sentry/hints/i;-><init>(I)V
-
     .line 27
+    sput-object v0, Ld8/a;->g:LQ4/a;
+
     .line 28
     .line 29
-    sput-object v0, Ld8/a;->g:Lio/sentry/hints/i;
-
-    .line 30
-    .line 31
     return-void
 .end method

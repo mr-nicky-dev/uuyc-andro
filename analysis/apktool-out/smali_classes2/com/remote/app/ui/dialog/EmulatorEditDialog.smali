@@ -1,32 +1,32 @@
 .class public final Lcom/remote/app/ui/dialog/EmulatorEditDialog;
 .super Lcom/remote/widget/dialog/BaseBottomDialog;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
 .field public static final F:Ln8/d;
 
-.field public static final synthetic G:[LVe/e;
+.field public static final synthetic G:[LXe/e;
 
 
 # instance fields
-.field public A:LB9/B0;
+.field public A:LC9/u0;
 
-.field public B:LB9/z0;
+.field public B:LC9/s0;
 
-.field public C:LB9/B0;
+.field public C:LC9/u0;
 
-.field public D:LB9/C0;
+.field public D:LC9/v0;
 
-.field public E:LB9/C0;
+.field public E:LC9/v0;
 
-.field public final w:LI7/g;
+.field public final w:Lio/sentry/internal/debugmeta/c;
 
 .field public x:Lcom/remote/app/model/emulator/MuMuEmulator;
 
-.field public y:LB9/B0;
+.field public y:LC9/u0;
 
-.field public z:LB9/B0;
+.field public z:LC9/u0;
 
 
 # direct methods
@@ -34,7 +34,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, LOe/p;
+    new-instance v0, LQe/p;
 
     .line 2
     .line 3
@@ -53,12 +53,12 @@
     const/4 v4, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LOe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2, v3, v4}, LQe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v1, LOe/w;->a:LOe/x;
+    sget-object v1, LQe/w;->a:LQe/x;
 
     .line 14
     .line 15
@@ -70,7 +70,7 @@
     const/4 v1, 0x1
 
     .line 19
-    new-array v1, v1, [LVe/e;
+    new-array v1, v1, [LXe/e;
 
     .line 20
     .line 21
@@ -78,7 +78,7 @@
 
     .line 22
     .line 23
-    sput-object v1, Lcom/remote/app/ui/dialog/EmulatorEditDialog;->G:[LVe/e;
+    sput-object v1, Lcom/remote/app/ui/dialog/EmulatorEditDialog;->G:[LXe/e;
 
     .line 24
     .line 25
@@ -107,11 +107,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lw9/i;->i:Lw9/i;
+    sget-object v0, Lx9/h;->i:Lx9/h;
 
     .line 5
     .line 6
-    invoke-static {p0, v0}, Lp4/g;->i(Landroidx/fragment/app/Fragment;LNe/d;)LI7/g;
+    invoke-static {p0, v0}, LE/e;->m(Landroidx/fragment/app/Fragment;LPe/d;)Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
@@ -119,7 +119,7 @@
     move-result-object v0
 
     .line 10
-    iput-object v0, p0, Lcom/remote/app/ui/dialog/EmulatorEditDialog;->w:LI7/g;
+    iput-object v0, p0, Lcom/remote/app/ui/dialog/EmulatorEditDialog;->w:Lio/sentry/internal/debugmeta/c;
 
     .line 11
     .line 12
@@ -148,7 +148,7 @@
 
     .line 8
     .line 9
-    invoke-static {p1, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
@@ -225,7 +225,7 @@
     .line 34
     .line 35
     .line 36
-    invoke-static {v4}, Lm5/e;->D(F)I
+    invoke-static {v4}, LD5/a;->C(F)I
 
     .line 37
     .line 38
@@ -258,7 +258,7 @@
 
     .line 52
     .line 53
-    invoke-static {v4}, Lm5/e;->D(F)I
+    invoke-static {v4}, LD5/a;->C(F)I
 
     .line 54
     .line 55
@@ -308,7 +308,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lcom/remote/app/ui/dialog/EmulatorEditDialog;->G:[LVe/e;
+    sget-object v0, Lcom/remote/app/ui/dialog/EmulatorEditDialog;->G:[LXe/e;
 
     .line 2
     .line 3
@@ -319,11 +319,11 @@
 
     .line 5
     .line 6
-    iget-object v1, p0, Lcom/remote/app/ui/dialog/EmulatorEditDialog;->w:LI7/g;
+    iget-object v1, p0, Lcom/remote/app/ui/dialog/EmulatorEditDialog;->w:Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v1, p0, v0}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
+    invoke-virtual {v1, p0, v0}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
 
     .line 9
     .line 10
@@ -346,7 +346,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -356,7 +356,7 @@
     .line 7
     .line 8
     .line 9
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseBottomDialog;->w()V
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseBottomDialog;->v()V
 
     .line 10
     .line 11
@@ -381,7 +381,7 @@
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p0, p1, v0}, Landroidx/fragment/app/DialogFragment;->t(II)V
+    invoke-virtual {p0, p1, v0}, Landroidx/fragment/app/DialogFragment;->q(II)V
 
     .line 9
     .line 10
@@ -406,7 +406,7 @@
 
     .line 20
     .line 21
-    invoke-static {p1, v0, v1}, Lio/sentry/config/a;->i(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {p1, v0, v1}, LD5/h;->E(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     .line 22
     .line 23
@@ -449,7 +449,7 @@
 
     .line 6
     .line 7
-    invoke-static {v2, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 8
     .line 9
@@ -483,12 +483,12 @@
 
     .line 24
     .line 25
-    invoke-static {v2, v3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 26
     .line 27
     .line 28
-    new-instance v4, Lnb/a;
+    new-instance v4, Lo3/i;
 
     .line 29
     .line 30
@@ -497,11 +497,11 @@
     .line 31
     .line 32
     .line 33
-    sget-object v5, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v5, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 34
     .line 35
-    invoke-static {v2, v4}, Lv2/H;->m(Landroid/view/View;Lv2/r;)V
+    invoke-static {v2, v4}, Lv2/F;->m(Landroid/view/View;Lv2/q;)V
 
     .line 36
     .line 37
@@ -705,12 +705,12 @@
 
     .line 145
     .line 146
-    invoke-static {v2}, Lba/n;->e(Landroid/view/View;)V
+    invoke-static {v2}, Lda/o;->e(Landroid/view/View;)V
 
     .line 147
     .line 148
     .line 149
-    invoke-static {v15}, Lba/n;->e(Landroid/view/View;)V
+    invoke-static {v15}, Lda/o;->e(Landroid/view/View;)V
 
     .line 150
     .line 151
@@ -744,12 +744,12 @@
 
     .line 168
     .line 169
-    invoke-static {v2}, Lba/n;->e(Landroid/view/View;)V
+    invoke-static {v2}, Lda/o;->e(Landroid/view/View;)V
 
     .line 170
     .line 171
     .line 172
-    invoke-static {v11}, Lba/n;->e(Landroid/view/View;)V
+    invoke-static {v11}, Lda/o;->e(Landroid/view/View;)V
 
     .line 173
     .line 174
@@ -771,19 +771,19 @@
 
     .line 181
     .line 182
-    new-instance v4, Lw9/h;
+    new-instance v4, Lx9/g;
 
     .line 183
     .line 184
     const/4 v5, 0x0
 
     .line 185
-    invoke-direct {v4, v0, v5}, Lw9/h;-><init>(Lcom/remote/app/ui/dialog/EmulatorEditDialog;I)V
+    invoke-direct {v4, v0, v5}, Lx9/g;-><init>(Lcom/remote/app/ui/dialog/EmulatorEditDialog;I)V
 
     .line 186
     .line 187
     .line 188
-    invoke-static {v2, v4}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {v2, v4}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 189
     .line 190
@@ -792,19 +792,19 @@
 
     .line 192
     .line 193
-    new-instance v4, Lw9/h;
+    new-instance v4, Lx9/g;
 
     .line 194
     .line 195
     const/4 v5, 0x1
 
     .line 196
-    invoke-direct {v4, v0, v5}, Lw9/h;-><init>(Lcom/remote/app/ui/dialog/EmulatorEditDialog;I)V
+    invoke-direct {v4, v0, v5}, Lx9/g;-><init>(Lcom/remote/app/ui/dialog/EmulatorEditDialog;I)V
 
     .line 197
     .line 198
     .line 199
-    invoke-static {v2, v4}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {v2, v4}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 200
     .line 201
@@ -813,19 +813,19 @@
 
     .line 203
     .line 204
-    new-instance v4, Lw9/h;
+    new-instance v4, Lx9/g;
 
     .line 205
     .line 206
     const/4 v5, 0x2
 
     .line 207
-    invoke-direct {v4, v0, v5}, Lw9/h;-><init>(Lcom/remote/app/ui/dialog/EmulatorEditDialog;I)V
+    invoke-direct {v4, v0, v5}, Lx9/g;-><init>(Lcom/remote/app/ui/dialog/EmulatorEditDialog;I)V
 
     .line 208
     .line 209
     .line 210
-    invoke-static {v2, v4}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {v2, v4}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 211
     .line 212
@@ -838,19 +838,19 @@
 
     .line 216
     .line 217
-    new-instance v4, Lw9/h;
+    new-instance v4, Lx9/g;
 
     .line 218
     .line 219
     const/4 v5, 0x3
 
     .line 220
-    invoke-direct {v4, v0, v5}, Lw9/h;-><init>(Lcom/remote/app/ui/dialog/EmulatorEditDialog;I)V
+    invoke-direct {v4, v0, v5}, Lx9/g;-><init>(Lcom/remote/app/ui/dialog/EmulatorEditDialog;I)V
 
     .line 221
     .line 222
     .line 223
-    invoke-static {v2, v4}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {v2, v4}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 224
     .line 225
@@ -863,19 +863,19 @@
 
     .line 229
     .line 230
-    new-instance v2, Lw9/h;
+    new-instance v2, Lx9/g;
 
     .line 231
     .line 232
     const/4 v4, 0x4
 
     .line 233
-    invoke-direct {v2, v0, v4}, Lw9/h;-><init>(Lcom/remote/app/ui/dialog/EmulatorEditDialog;I)V
+    invoke-direct {v2, v0, v4}, Lx9/g;-><init>(Lcom/remote/app/ui/dialog/EmulatorEditDialog;I)V
 
     .line 234
     .line 235
     .line 236
-    invoke-static {v1, v2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {v1, v2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 237
     .line 238
@@ -884,19 +884,19 @@
 
     .line 240
     .line 241
-    new-instance v2, Lw9/h;
+    new-instance v2, Lx9/g;
 
     .line 242
     .line 243
     const/4 v4, 0x5
 
     .line 244
-    invoke-direct {v2, v0, v4}, Lw9/h;-><init>(Lcom/remote/app/ui/dialog/EmulatorEditDialog;I)V
+    invoke-direct {v2, v0, v4}, Lx9/g;-><init>(Lcom/remote/app/ui/dialog/EmulatorEditDialog;I)V
 
     .line 245
     .line 246
     .line 247
-    invoke-static {v1, v2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {v1, v2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 248
     .line 249
@@ -957,29 +957,29 @@
 
     .line 279
     .line 280
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 281
     .line 282
     .line 283
-    new-instance v2, Lw9/h;
+    new-instance v2, Lx9/g;
 
     .line 284
     .line 285
     const/4 v3, 0x6
 
     .line 286
-    invoke-direct {v2, v0, v3}, Lw9/h;-><init>(Lcom/remote/app/ui/dialog/EmulatorEditDialog;I)V
+    invoke-direct {v2, v0, v3}, Lx9/g;-><init>(Lcom/remote/app/ui/dialog/EmulatorEditDialog;I)V
 
     .line 287
     .line 288
     .line 289
-    invoke-static {v1, v2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {v1, v2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 290
     .line 291
     .line 292
-    invoke-virtual {v0}, Lcom/remote/widget/dialog/BaseBottomDialog;->w()V
+    invoke-virtual {v0}, Lcom/remote/widget/dialog/BaseBottomDialog;->v()V
 
     .line 293
     .line 294

@@ -32,47 +32,47 @@ public final class Http2 {
     static final String[] BINARY = new String[256];
 
     static {
+        int i7 = 0;
         int i10 = 0;
-        int i11 = 0;
         while (true) {
             String[] strArr = BINARY;
-            if (i11 >= strArr.length) {
+            if (i10 >= strArr.length) {
                 break;
             }
-            strArr[i11] = Util.format("%8s", Integer.toBinaryString(i11)).replace(' ', '0');
-            i11++;
+            strArr[i10] = Util.format("%8s", Integer.toBinaryString(i10)).replace(' ', '0');
+            i10++;
         }
         String[] strArr2 = FLAGS;
         strArr2[0] = "";
         strArr2[1] = "END_STREAM";
         int[] iArr = {1};
         strArr2[8] = "PADDED";
-        int i12 = iArr[0];
-        strArr2[i12 | 8] = AbstractC0055b.o(new StringBuilder(), strArr2[i12], "|PADDED");
+        int i11 = iArr[0];
+        strArr2[i11 | 8] = AbstractC0055b.o(new StringBuilder(), strArr2[i11], "|PADDED");
         strArr2[4] = "END_HEADERS";
         strArr2[32] = "PRIORITY";
         strArr2[36] = "END_HEADERS|PRIORITY";
         int[] iArr2 = {4, 32, 36};
-        for (int i13 = 0; i13 < 3; i13++) {
-            int i14 = iArr2[i13];
-            int i15 = iArr[0];
+        for (int i12 = 0; i12 < 3; i12++) {
+            int i13 = iArr2[i12];
+            int i14 = iArr[0];
             String[] strArr3 = FLAGS;
-            int i16 = i15 | i14;
-            strArr3[i16] = strArr3[i15] + '|' + strArr3[i14];
+            int i15 = i14 | i13;
+            strArr3[i15] = strArr3[i14] + '|' + strArr3[i13];
             StringBuilder sb2 = new StringBuilder();
-            sb2.append(strArr3[i15]);
+            sb2.append(strArr3[i14]);
             sb2.append('|');
-            strArr3[i16 | 8] = AbstractC0055b.o(sb2, strArr3[i14], "|PADDED");
+            strArr3[i15 | 8] = AbstractC0055b.o(sb2, strArr3[i13], "|PADDED");
         }
         while (true) {
             String[] strArr4 = FLAGS;
-            if (i10 >= strArr4.length) {
+            if (i7 >= strArr4.length) {
                 return;
             }
-            if (strArr4[i10] == null) {
-                strArr4[i10] = BINARY[i10];
+            if (strArr4[i7] == null) {
+                strArr4[i7] = BINARY[i7];
             }
-            i10++;
+            i7++;
         }
     }
 
@@ -99,9 +99,9 @@ public final class Http2 {
         return BINARY[b10];
     }
 
-    public static String frameLog(boolean z, int i10, int i11, byte b4, byte b10) {
+    public static String frameLog(boolean z, int i7, int i10, byte b4, byte b10) {
         String[] strArr = FRAME_NAMES;
-        return Util.format("%s 0x%08x %5d %-13s %s", z ? "<<" : ">>", Integer.valueOf(i10), Integer.valueOf(i11), b4 < strArr.length ? strArr[b4] : Util.format("0x%02x", Byte.valueOf(b4)), formatFlags(b4, b10));
+        return Util.format("%s 0x%08x %5d %-13s %s", z ? "<<" : ">>", Integer.valueOf(i7), Integer.valueOf(i10), b4 < strArr.length ? strArr[b4] : Util.format("0x%02x", Byte.valueOf(b4)), formatFlags(b4, b10));
     }
 
     public static IllegalArgumentException illegalArgument(String str, Object... objArr) {

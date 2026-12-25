@@ -89,11 +89,11 @@
 
     .line 30
     .line 31
-    new-instance p1, LI4/c;
+    new-instance p1, LI4/d;
 
     .line 32
     .line 33
-    invoke-direct {p1, p2, v0}, LI4/c;-><init>(Ljava/io/InputStream;Ljava/lang/String;)V
+    invoke-direct {p1, p2, v0}, LI4/d;-><init>(Ljava/io/InputStream;Ljava/lang/String;)V
 
     .line 34
     .line 35
@@ -193,7 +193,7 @@
     move-result-object p2
 
     .line 81
-    invoke-static {p1, p2}, La/a;->s(Ljava/lang/String;Ljava/lang/String;)Lj7/b;
+    invoke-static {p1, p2}, Lio/sentry/config/a;->p(Ljava/lang/String;Ljava/lang/String;)Lj7/b;
 
     .line 82
     .line 83
@@ -267,7 +267,7 @@
 
     .line 117
     .line 118
-    invoke-static {v0}, La/a;->n(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Lio/sentry/config/a;->j(Ljava/lang/String;)Ljava/lang/String;
 
     .line 119
     .line 120
@@ -512,7 +512,7 @@
 
     .line 5
     :cond_0
-    invoke-static {p1}, La/a;->n(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1}, Lio/sentry/config/a;->j(Ljava/lang/String;)Ljava/lang/String;
 
     .line 6
     .line 7

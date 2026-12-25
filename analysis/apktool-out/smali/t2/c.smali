@@ -1,6 +1,6 @@
 .class public final Lt2/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -21,28 +21,28 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 13
-    invoke-static {p1}, Li7/a;->l(Landroid/text/PrecomputedText$Params;)Landroid/text/TextPaint;
+    invoke-static {p1}, Lj4/a;->k(Landroid/text/PrecomputedText$Params;)Landroid/text/TextPaint;
 
     move-result-object v0
 
     iput-object v0, p0, Lt2/c;->a:Landroid/text/TextPaint;
 
     .line 14
-    invoke-static {p1}, Li7/a;->k(Landroid/text/PrecomputedText$Params;)Landroid/text/TextDirectionHeuristic;
+    invoke-static {p1}, Lj4/a;->j(Landroid/text/PrecomputedText$Params;)Landroid/text/TextDirectionHeuristic;
 
     move-result-object v0
 
     iput-object v0, p0, Lt2/c;->b:Landroid/text/TextDirectionHeuristic;
 
     .line 15
-    invoke-static {p1}, Li7/a;->a(Landroid/text/PrecomputedText$Params;)I
+    invoke-static {p1}, Lj4/a;->a(Landroid/text/PrecomputedText$Params;)I
 
     move-result v0
 
     iput v0, p0, Lt2/c;->c:I
 
     .line 16
-    invoke-static {p1}, Li7/a;->B(Landroid/text/PrecomputedText$Params;)I
+    invoke-static {p1}, Lj4/a;->B(Landroid/text/PrecomputedText$Params;)I
 
     move-result p1
 
@@ -65,27 +65,27 @@
     if-lt v0, v1, :cond_0
 
     .line 3
-    invoke-static {p1}, Li7/a;->j(Landroid/text/TextPaint;)Landroid/text/PrecomputedText$Params$Builder;
+    invoke-static {p1}, Lj4/a;->i(Landroid/text/TextPaint;)Landroid/text/PrecomputedText$Params$Builder;
 
     move-result-object v0
 
     .line 4
-    invoke-static {v0, p3}, Li7/a;->h(Landroid/text/PrecomputedText$Params$Builder;I)Landroid/text/PrecomputedText$Params$Builder;
+    invoke-static {v0, p3}, Lj4/a;->g(Landroid/text/PrecomputedText$Params$Builder;I)Landroid/text/PrecomputedText$Params$Builder;
 
     move-result-object v0
 
     .line 5
-    invoke-static {v0, p4}, Li7/a;->C(Landroid/text/PrecomputedText$Params$Builder;I)Landroid/text/PrecomputedText$Params$Builder;
+    invoke-static {v0, p4}, Lj4/a;->C(Landroid/text/PrecomputedText$Params$Builder;I)Landroid/text/PrecomputedText$Params$Builder;
 
     move-result-object v0
 
     .line 6
-    invoke-static {v0, p2}, Li7/a;->i(Landroid/text/PrecomputedText$Params$Builder;Landroid/text/TextDirectionHeuristic;)Landroid/text/PrecomputedText$Params$Builder;
+    invoke-static {v0, p2}, Lj4/a;->h(Landroid/text/PrecomputedText$Params$Builder;Landroid/text/TextDirectionHeuristic;)Landroid/text/PrecomputedText$Params$Builder;
 
     move-result-object v0
 
     .line 7
-    invoke-static {v0}, Li7/a;->u(Landroid/text/PrecomputedText$Params$Builder;)V
+    invoke-static {v0}, Lj4/a;->u(Landroid/text/PrecomputedText$Params$Builder;)V
 
     .line 8
     :cond_0

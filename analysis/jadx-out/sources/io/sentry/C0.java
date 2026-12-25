@@ -1,6 +1,7 @@
 package io.sentry;
 
-import io.sentry.protocol.C2105d;
+import androidx.leanback.widget.AbstractC1210f0;
+import io.sentry.protocol.C2108d;
 import java.io.Closeable;
 import java.util.AbstractMap;
 import java.util.ArrayDeque;
@@ -10,39 +11,39 @@ import java.util.HashSet;
 import java.util.Map;
 import java.util.concurrent.atomic.AtomicInteger;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C0 implements B, Closeable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final o2 f37748a;
+    public final o2 f38040a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final p279t8.a f37749b;
+    public final io.sentry.internal.debugmeta.c f38041b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final p182m8.b f37750c;
+    public final I4.c f38042c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public volatile J f37751d = null;
+    public volatile J f38043d = null;
 
     public C0(o2 o2Var) {
-        this.f37748a = o2Var;
-        C2114s c2114s = new C2114s(o2Var);
-        this.f37750c = new p182m8.b(24, c2114s);
-        this.f37749b = new p279t8.a(9, c2114s, o2Var);
+        this.f38040a = o2Var;
+        C2117s c2117s = new C2117s(o2Var);
+        this.f38042c = new I4.c(22, c2117s);
+        this.f38041b = new io.sentry.internal.debugmeta.c(9, c2117s, o2Var);
     }
 
     @Override // io.sentry.B
     public final q2 c(q2 q2Var, G g10) {
-        if (q2Var.f37796h == null) {
-            q2Var.f37796h = "java";
+        if (q2Var.f38088h == null) {
+            q2Var.f38088h = "java";
         }
-        if (i(q2Var, g10)) {
+        if (h(q2Var, g10)) {
             g(q2Var);
-            io.sentry.protocol.r rVar = this.f37748a.getSessionReplay().k;
+            io.sentry.protocol.r rVar = this.f38040a.getSessionReplay().k;
             if (rVar != null) {
-                q2Var.f37791c = rVar;
+                q2Var.f38083c = rVar;
             }
         }
         return q2Var;
@@ -50,8 +51,8 @@ public final class C0 implements B, Closeable {
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
     public final void close() {
-        if (this.f37751d != null) {
-            this.f37751d.f37857f.shutdown();
+        if (this.f38043d != null) {
+            this.f38043d.f38149f.shutdown();
         }
     }
 
@@ -68,66 +69,66 @@ public final class C0 implements B, Closeable {
     @Override // io.sentry.B
     public final O1 d(O1 o5, G g10) {
         ArrayList arrayList;
-        if (o5.f37796h == null) {
-            o5.f37796h = "java";
+        if (o5.f38088h == null) {
+            o5.f38088h = "java";
         }
         io.sentry.exception.a aVar = o5.j;
         if (aVar != null) {
-            p182m8.b bVar = this.f37750c;
-            bVar.getClass();
+            I4.c cVar = this.f38042c;
+            cVar.getClass();
             AtomicInteger atomicInteger = new AtomicInteger(-1);
             HashSet hashSet = new HashSet();
             ArrayDeque arrayDeque = new ArrayDeque();
-            bVar.s(aVar, atomicInteger, hashSet, arrayDeque, null);
-            o5.f37913t = new D.l0(3, new ArrayList(arrayDeque));
+            cVar.h(aVar, atomicInteger, hashSet, arrayDeque, null);
+            o5.f38205t = new L7.f(new ArrayList(arrayDeque));
         }
-        C2105d c2105d = o5.f37800n;
-        o2 o2Var = this.f37748a;
-        C2105d c2105dA = C2105d.a(c2105d, o2Var);
-        if (c2105dA != null) {
-            o5.f37800n = c2105dA;
+        C2108d c2108d = o5.f38092n;
+        o2 o2Var = this.f38040a;
+        C2108d c2108dA = C2108d.a(c2108d, o2Var);
+        if (c2108dA != null) {
+            o5.f38092n = c2108dA;
         }
         Map mapA = o2Var.getModulesLoader().a();
         if (mapA != null) {
-            AbstractMap abstractMap = o5.f37918y;
+            AbstractMap abstractMap = o5.f38210y;
             if (abstractMap == null) {
-                o5.f37918y = new HashMap(mapA);
+                o5.f38210y = new HashMap(mapA);
             } else {
                 abstractMap.putAll(mapA);
             }
         }
-        if (i(o5, g10)) {
+        if (h(o5, g10)) {
             g(o5);
-            D.l0 l0Var = o5.f37912s;
-            if ((l0Var != null ? l0Var.f3777a : null) == null) {
-                D.l0 l0Var2 = o5.f37913t;
-                ArrayList<io.sentry.protocol.s> arrayList2 = l0Var2 == null ? null : l0Var2.f3777a;
+            L7.f fVar = o5.f38204s;
+            if ((fVar != null ? fVar.f9106a : null) == null) {
+                L7.f fVar2 = o5.f38205t;
+                ArrayList<io.sentry.protocol.s> arrayList2 = fVar2 == null ? null : fVar2.f9106a;
                 if (arrayList2 == null || arrayList2.isEmpty()) {
                     arrayList = null;
                 } else {
                     arrayList = null;
                     for (io.sentry.protocol.s sVar : arrayList2) {
-                        if (sVar.f39045f != null && sVar.f39043d != null) {
+                        if (sVar.f39334f != null && sVar.f39332d != null) {
                             if (arrayList == null) {
                                 arrayList = new ArrayList();
                             }
-                            arrayList.add(sVar.f39043d);
+                            arrayList.add(sVar.f39332d);
                         }
                     }
                 }
                 boolean zIsAttachThreads = o2Var.isAttachThreads();
-                p279t8.a aVar2 = this.f37749b;
-                if (zIsAttachThreads || io.sentry.hints.a.class.isInstance(Y4.b.t(g10))) {
-                    Object objT = Y4.b.t(g10);
-                    boolean zC = objT instanceof io.sentry.hints.a ? ((io.sentry.hints.a) objT).c() : false;
-                    aVar2.getClass();
-                    o5.f37912s = new D.l0(3, aVar2.u(Thread.getAllStackTraces(), arrayList, zC));
-                } else if (o2Var.isAttachStacktrace() && ((arrayList2 == null || arrayList2.isEmpty()) && !io.sentry.hints.d.class.isInstance(Y4.b.t(g10)))) {
-                    aVar2.getClass();
+                io.sentry.internal.debugmeta.c cVar2 = this.f38041b;
+                if (zIsAttachThreads || io.sentry.hints.a.class.isInstance(AbstractC1210f0.u(g10))) {
+                    Object objU = AbstractC1210f0.u(g10);
+                    boolean zC = objU instanceof io.sentry.hints.a ? ((io.sentry.hints.a) objU).c() : false;
+                    cVar2.getClass();
+                    o5.f38204s = new L7.f(cVar2.j(Thread.getAllStackTraces(), arrayList, zC));
+                } else if (o2Var.isAttachStacktrace() && ((arrayList2 == null || arrayList2.isEmpty()) && !io.sentry.hints.d.class.isInstance(AbstractC1210f0.u(g10)))) {
+                    cVar2.getClass();
                     HashMap map = new HashMap();
                     Thread threadCurrentThread = Thread.currentThread();
                     map.put(threadCurrentThread, threadCurrentThread.getStackTrace());
-                    o5.f37912s = new D.l0(3, aVar2.u(map, null, false));
+                    o5.f38204s = new L7.f(cVar2.j(map, null, false));
                     return o5;
                 }
             }
@@ -137,88 +138,88 @@ public final class C0 implements B, Closeable {
 
     @Override // io.sentry.B
     public final io.sentry.protocol.A e(io.sentry.protocol.A a10, G g10) {
-        if (a10.f37796h == null) {
-            a10.f37796h = "java";
+        if (a10.f38088h == null) {
+            a10.f38088h = "java";
         }
-        C2105d c2105dA = C2105d.a(a10.f37800n, this.f37748a);
-        if (c2105dA != null) {
-            a10.f37800n = c2105dA;
+        C2108d c2108dA = C2108d.a(a10.f38092n, this.f38040a);
+        if (c2108dA != null) {
+            a10.f38092n = c2108dA;
         }
-        if (i(a10, g10)) {
+        if (h(a10, g10)) {
             g(a10);
         }
         return a10;
     }
 
     public final void g(D1 d9) {
-        if (d9.f37794f == null) {
-            d9.f37794f = this.f37748a.getRelease();
+        if (d9.f38086f == null) {
+            d9.f38086f = this.f38040a.getRelease();
         }
-        if (d9.f37795g == null) {
-            d9.f37795g = this.f37748a.getEnvironment();
+        if (d9.f38087g == null) {
+            d9.f38087g = this.f38040a.getEnvironment();
         }
         if (d9.k == null) {
-            d9.k = this.f37748a.getServerName();
+            d9.k = this.f38040a.getServerName();
         }
-        if (this.f37748a.isAttachServerName() && d9.k == null) {
-            if (this.f37751d == null) {
-                if (J.f37851i == null) {
-                    C2109q c2109qA = J.j.a();
+        if (this.f38040a.isAttachServerName() && d9.k == null) {
+            if (this.f38043d == null) {
+                if (J.f38143i == null) {
+                    C2112q c2112qA = J.j.a();
                     try {
-                        if (J.f37851i == null) {
-                            J.f37851i = new J();
+                        if (J.f38143i == null) {
+                            J.f38143i = new J();
                         }
-                        c2109qA.close();
+                        c2112qA.close();
                     } catch (Throwable th) {
                         try {
-                            c2109qA.close();
+                            c2112qA.close();
                         } catch (Throwable th2) {
                             th.addSuppressed(th2);
                         }
                         throw th;
                     }
                 }
-                this.f37751d = J.f37851i;
+                this.f38043d = J.f38143i;
             }
-            if (this.f37751d != null) {
-                J j = this.f37751d;
-                if (j.f37854c < System.currentTimeMillis() && j.f37855d.compareAndSet(false, true)) {
+            if (this.f38043d != null) {
+                J j = this.f38043d;
+                if (j.f38146c < System.currentTimeMillis() && j.f38147d.compareAndSet(false, true)) {
                     j.a();
                 }
-                d9.k = j.f37853b;
+                d9.k = j.f38145b;
             }
         }
-        if (d9.f37798l == null) {
-            d9.f37798l = this.f37748a.getDist();
+        if (d9.f38090l == null) {
+            d9.f38090l = this.f38040a.getDist();
         }
-        if (d9.f37791c == null) {
-            d9.f37791c = this.f37748a.getSdkVersion();
+        if (d9.f38083c == null) {
+            d9.f38083c = this.f38040a.getSdkVersion();
         }
-        o2 o2Var = this.f37748a;
-        if (d9.f37793e == null) {
+        o2 o2Var = this.f38040a;
+        if (d9.f38085e == null) {
             d9.c(new HashMap(o2Var.getTags()));
         } else {
             for (Map.Entry<String, String> entry : o2Var.getTags().entrySet()) {
-                if (!d9.f37793e.containsKey(entry.getKey())) {
+                if (!d9.f38085e.containsKey(entry.getKey())) {
                     d9.b(entry.getKey(), entry.getValue());
                 }
             }
         }
-        io.sentry.protocol.E e5 = d9.f37797i;
+        io.sentry.protocol.E e5 = d9.f38089i;
         if (e5 == null) {
             e5 = new io.sentry.protocol.E();
-            d9.f37797i = e5;
+            d9.f38089i = e5;
         }
-        if (e5.f38900d == null && this.f37748a.isSendDefaultPii()) {
-            e5.f38900d = "{{auto}}";
+        if (e5.f39189d == null && this.f38040a.isSendDefaultPii()) {
+            e5.f39189d = "{{auto}}";
         }
     }
 
-    public final boolean i(D1 d9, G g10) {
-        if (Y4.b.K(g10)) {
+    public final boolean h(D1 d9, G g10) {
+        if (AbstractC1210f0.R(g10)) {
             return true;
         }
-        this.f37748a.getLogger().l(U1.DEBUG, "Event was cached so not applying data relevant to the current app execution/version: %s", d9.f37789a);
+        this.f38040a.getLogger().k(U1.DEBUG, "Event was cached so not applying data relevant to the current app execution/version: %s", d9.f38081a);
         return false;
     }
 }

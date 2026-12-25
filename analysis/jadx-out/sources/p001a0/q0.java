@@ -1,14 +1,14 @@
 package p001a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface q0 extends r0 {
     @Override // p001a0.o0
-    default long a(AbstractC1033o abstractC1033o, AbstractC1033o abstractC1033o2, AbstractC1033o abstractC1033o3) {
-        return ((long) (r() + q())) * 1000000;
+    default long b(AbstractC1050o abstractC1050o, AbstractC1050o abstractC1050o2, AbstractC1050o abstractC1050o3) {
+        return ((long) (s() + r())) * 1000000;
     }
 
-    int q();
-
     int r();
+
+    int s();
 }

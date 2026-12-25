@@ -1,6 +1,6 @@
 .class public final synthetic Lio/sentry/J1;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/concurrent/Callable;
@@ -124,7 +124,7 @@
     move-result-object v6
 
     .line 30
-    invoke-static {v3, v4, v6}, LU3/f;->a0(JLjava/lang/String;)[B
+    invoke-static {v3, v4, v6}, Landroid/support/v4/media/session/f;->y0(JLjava/lang/String;)[B
 
     .line 31
     .line 32
@@ -683,7 +683,7 @@
 
     .line 260
     .line 261
-    invoke-interface {v2, v1, v5, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v2, v1, v5, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 262
     .line 263
@@ -719,7 +719,7 @@
 
     .line 276
     .line 277
-    invoke-static {v3, v4, v0}, LU3/f;->a0(JLjava/lang/String;)[B
+    invoke-static {v3, v4, v0}, Landroid/support/v4/media/session/f;->y0(JLjava/lang/String;)[B
 
     .line 278
     .line 279
@@ -731,7 +731,7 @@
 
     .line 282
     :cond_4
-    iget-object v0, v5, Lio/sentry/a;->c:LM3/E;
+    iget-object v0, v5, Lio/sentry/a;->c:LM3/D;
 
     .line 283
     .line 284
@@ -739,7 +739,7 @@
 
     .line 285
     .line 286
-    invoke-virtual {v0}, LM3/E;->call()Ljava/lang/Object;
+    invoke-virtual {v0}, LM3/D;->call()Ljava/lang/Object;
 
     .line 287
     .line 288

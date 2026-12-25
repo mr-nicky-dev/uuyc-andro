@@ -4,26 +4,26 @@ import android.content.Context;
 import android.os.Process;
 import android.util.Log;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class r implements s {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f30887a = "(" + Process.myPid() + ")";
+    private static final String f30104a = "(" + Process.myPid() + ")";
 
     @Override // com.vivo.push.util.s
     public final int a(String str, String str2) {
-        return Log.e("VivoPush.Client.".concat(String.valueOf(str)), f30887a + str2);
+        return Log.e("VivoPush.Client.".concat(String.valueOf(str)), f30104a + str2);
     }
 
     @Override // com.vivo.push.util.s
     public final int b(String str, String str2) {
-        return Log.w("VivoPush.Client.".concat(String.valueOf(str)), f30887a + str2);
+        return Log.w("VivoPush.Client.".concat(String.valueOf(str)), f30104a + str2);
     }
 
     @Override // com.vivo.push.util.s
     public final int c(String str, String str2) {
-        return Log.d("VivoPush.Client.".concat(String.valueOf(str)), f30887a + str2);
+        return Log.d("VivoPush.Client.".concat(String.valueOf(str)), f30104a + str2);
     }
 
     @Override // com.vivo.push.util.s
@@ -31,7 +31,7 @@ public final class r implements s {
         if (!t.a()) {
             return -1;
         }
-        return Log.i("VivoPush.Client.".concat(String.valueOf(str)), f30887a + str2);
+        return Log.i("VivoPush.Client.".concat(String.valueOf(str)), f30104a + str2);
     }
 
     @Override // com.vivo.push.util.s
@@ -39,7 +39,7 @@ public final class r implements s {
         if (!t.a()) {
             return -1;
         }
-        return Log.v("VivoPush.Client.".concat(String.valueOf(str)), f30887a + str2);
+        return Log.v("VivoPush.Client.".concat(String.valueOf(str)), f30104a + str2);
     }
 
     @Override // com.vivo.push.util.s
@@ -52,7 +52,7 @@ public final class r implements s {
         if (!t.a()) {
             return -1;
         }
-        return Log.i("VivoPush.Client.".concat(String.valueOf(str)), f30887a + str2, th);
+        return Log.i("VivoPush.Client.".concat(String.valueOf(str)), f30104a + str2, th);
     }
 
     @Override // com.vivo.push.util.s
@@ -71,7 +71,7 @@ public final class r implements s {
 
     @Override // com.vivo.push.util.s
     public final int a(String str, String str2, Throwable th) {
-        return Log.e("VivoPush.Client.".concat(String.valueOf(str)), f30887a + str2, th);
+        return Log.e("VivoPush.Client.".concat(String.valueOf(str)), f30104a + str2, th);
     }
 
     @Override // com.vivo.push.util.s
@@ -81,11 +81,11 @@ public final class r implements s {
         }
     }
 
-    private void a(Context context, String str, int i10) {
+    private void a(Context context, String str, int i7) {
         com.vivo.push.b.n nVar = new com.vivo.push.b.n();
         nVar.b(str);
-        nVar.a(i10);
-        if (i10 > 0) {
+        nVar.a(i7);
+        if (i7 > 0) {
             d("LogController", str);
         }
         nVar.g();

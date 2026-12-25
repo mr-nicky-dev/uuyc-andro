@@ -1,6 +1,6 @@
 .class public abstract Landroidx/work/impl/WorkDatabase;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -10,7 +10,7 @@
 
 .field public c:Ln3/d;
 
-.field public final d:Lg3/i;
+.field public final d:Lg3/j;
 
 .field public e:Z
 
@@ -37,7 +37,7 @@
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Landroidx/work/impl/WorkDatabase;->d()Lg3/i;
+    invoke-virtual {p0}, Landroidx/work/impl/WorkDatabase;->d()Lg3/j;
 
     .line 5
     .line 6
@@ -45,7 +45,7 @@
     move-result-object v0
 
     .line 8
-    iput-object v0, p0, Landroidx/work/impl/WorkDatabase;->d:Lg3/i;
+    iput-object v0, p0, Landroidx/work/impl/WorkDatabase;->d:Lg3/j;
 
     .line 9
     .line 10
@@ -109,7 +109,7 @@
 
     .line 41
     .line 42
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 43
     .line 44
@@ -154,7 +154,7 @@
 
     .line 8
     :cond_0
-    instance-of v0, p1, Lg3/c;
+    instance-of v0, p1, Lg3/d;
 
     .line 9
     .line 10
@@ -162,11 +162,11 @@
 
     .line 11
     .line 12
-    check-cast p1, Lg3/c;
+    check-cast p1, Lg3/d;
 
     .line 13
     .line 14
-    invoke-interface {p1}, Lg3/c;->c()Ln3/d;
+    invoke-interface {p1}, Lg3/d;->c()Ln3/d;
 
     .line 15
     .line 16
@@ -270,7 +270,7 @@
     move-result-object v0
 
     .line 5
-    invoke-interface {v0}, Ln3/d;->P()Ln3/a;
+    invoke-interface {v0}, Ln3/d;->H()Ln3/a;
 
     .line 6
     .line 7
@@ -278,7 +278,7 @@
     move-result-object v0
 
     .line 9
-    invoke-interface {v0}, Ln3/a;->X()Z
+    invoke-interface {v0}, Ln3/a;->T()Z
 
     .line 10
     .line 11
@@ -353,7 +353,7 @@
     move-result-object v0
 
     .line 11
-    invoke-interface {v0}, Ln3/d;->P()Ln3/a;
+    invoke-interface {v0}, Ln3/d;->H()Ln3/a;
 
     .line 12
     .line 13
@@ -361,16 +361,16 @@
     move-result-object v0
 
     .line 15
-    iget-object v1, p0, Landroidx/work/impl/WorkDatabase;->d:Lg3/i;
+    iget-object v1, p0, Landroidx/work/impl/WorkDatabase;->d:Lg3/j;
 
     .line 16
     .line 17
-    invoke-virtual {v1, v0}, Lg3/i;->d(Ln3/a;)V
+    invoke-virtual {v1, v0}, Lg3/j;->d(Ln3/a;)V
 
     .line 18
     .line 19
     .line 20
-    invoke-interface {v0}, Ln3/a;->b0()Z
+    invoke-interface {v0}, Ln3/a;->W()Z
 
     .line 21
     .line 22
@@ -382,7 +382,7 @@
 
     .line 25
     .line 26
-    invoke-interface {v0}, Ln3/a;->J()V
+    invoke-interface {v0}, Ln3/a;->C()V
 
     .line 27
     .line 28
@@ -399,10 +399,10 @@
     return-void
 .end method
 
-.method public abstract d()Lg3/i;
+.method public abstract d()Lg3/j;
 .end method
 
-.method public abstract e(Lg3/b;)Ln3/d;
+.method public abstract e(Lg3/c;)Ln3/d;
 .end method
 
 .method public abstract f()LU3/c;
@@ -416,12 +416,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    sget-object p1, Lze/s;->a:Lze/s;
+    sget-object p1, LBe/t;->a:LBe/t;
 
     .line 7
     .line 8
@@ -448,7 +448,7 @@
 
     .line 7
     .line 8
-    invoke-static {v0}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v0}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 9
     .line 10
@@ -463,7 +463,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lze/u;->a:Lze/u;
+    sget-object v0, LBe/v;->a:LBe/v;
 
     .line 2
     .line 3
@@ -474,7 +474,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lze/t;->a:Lze/t;
+    sget-object v0, LBe/u;->a:LBe/u;
 
     .line 2
     .line 3
@@ -493,7 +493,7 @@
     move-result-object v0
 
     .line 5
-    invoke-interface {v0}, Ln3/d;->P()Ln3/a;
+    invoke-interface {v0}, Ln3/d;->H()Ln3/a;
 
     .line 6
     .line 7
@@ -501,7 +501,7 @@
     move-result-object v0
 
     .line 9
-    invoke-interface {v0}, Ln3/a;->R()V
+    invoke-interface {v0}, Ln3/a;->M()V
 
     .line 10
     .line 11
@@ -514,7 +514,7 @@
     move-result-object v0
 
     .line 16
-    invoke-interface {v0}, Ln3/d;->P()Ln3/a;
+    invoke-interface {v0}, Ln3/d;->H()Ln3/a;
 
     .line 17
     .line 18
@@ -522,7 +522,7 @@
     move-result-object v0
 
     .line 20
-    invoke-interface {v0}, Ln3/a;->X()Z
+    invoke-interface {v0}, Ln3/a;->T()Z
 
     .line 21
     .line 22
@@ -534,11 +534,11 @@
 
     .line 25
     .line 26
-    iget-object v0, p0, Landroidx/work/impl/WorkDatabase;->d:Lg3/i;
+    iget-object v0, p0, Landroidx/work/impl/WorkDatabase;->d:Lg3/j;
 
     .line 27
     .line 28
-    iget-object v1, v0, Lg3/i;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
+    iget-object v1, v0, Lg3/j;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 29
     .line 30
@@ -560,7 +560,7 @@
 
     .line 37
     .line 38
-    iget-object v1, v0, Lg3/i;->a:Landroidx/work/impl/WorkDatabase_Impl;
+    iget-object v1, v0, Lg3/j;->a:Landroidx/work/impl/WorkDatabase_Impl;
 
     .line 39
     .line 40
@@ -572,7 +572,7 @@
 
     .line 43
     .line 44
-    iget-object v0, v0, Lg3/i;->m:LA2/b;
+    iget-object v0, v0, Lg3/j;->m:LA2/b;
 
     .line 45
     .line 46
@@ -589,7 +589,7 @@
 
     .line 51
     .line 52
-    invoke-static {v0}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v0}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 53
     .line 54
@@ -629,7 +629,7 @@
     move-result-object v0
 
     .line 11
-    invoke-interface {v0}, Ln3/d;->P()Ln3/a;
+    invoke-interface {v0}, Ln3/d;->H()Ln3/a;
 
     .line 12
     .line 13
@@ -747,7 +747,7 @@
     move-result-object v0
 
     .line 5
-    invoke-interface {v0}, Ln3/d;->P()Ln3/a;
+    invoke-interface {v0}, Ln3/d;->H()Ln3/a;
 
     .line 6
     .line 7
@@ -755,7 +755,7 @@
     move-result-object v0
 
     .line 9
-    invoke-interface {v0}, Ln3/a;->G()V
+    invoke-interface {v0}, Ln3/a;->B()V
 
     .line 10
     .line 11

@@ -4,12 +4,12 @@ import android.content.Context;
 import java.io.File;
 import java.io.IOException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class u implements Runnable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f32264a;
+    private Context f31484a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private File f1032a;
@@ -32,14 +32,14 @@ public abstract class u implements Runnable {
         t tVarA = null;
         try {
             if (this.f1032a == null) {
-                this.f1032a = new File(this.f32264a.getFilesDir(), "default_locker");
+                this.f1032a = new File(this.f31484a.getFilesDir(), "default_locker");
             }
-            tVarA = t.a(this.f32264a, this.f1032a);
+            tVarA = t.a(this.f31484a, this.f1032a);
             Runnable runnable = this.f1033a;
             if (runnable != null) {
                 runnable.run();
             }
-            a(this.f32264a);
+            a(this.f31484a);
         } catch (IOException e5) {
             e5.printStackTrace();
         } finally {
@@ -50,7 +50,7 @@ public abstract class u implements Runnable {
     }
 
     private u(Context context, File file) {
-        this.f32264a = context;
+        this.f31484a = context;
         this.f1032a = file;
     }
 }

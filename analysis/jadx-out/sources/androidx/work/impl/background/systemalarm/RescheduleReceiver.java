@@ -1,41 +1,41 @@
 package androidx.work.impl.background.systemalarm;
 
 import L3.q;
-import M3.u;
+import M3.s;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class RescheduleReceiver extends BroadcastReceiver {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final String f20275a = q.f("RescheduleReceiver");
+    public static final String f20826a = q.f("RescheduleReceiver");
 
     @Override // android.content.BroadcastReceiver
     public final void onReceive(Context context, Intent intent) {
-        q.d().a(f20275a, "Received intent " + intent);
+        q.d().a(f20826a, "Received intent " + intent);
         try {
-            u uVarB = u.b(context);
+            s sVarB = s.b(context);
             BroadcastReceiver.PendingResult pendingResultGoAsync = goAsync();
-            synchronized (u.f9163m) {
+            synchronized (s.f9412m) {
                 try {
-                    BroadcastReceiver.PendingResult pendingResult = uVarB.f9172i;
+                    BroadcastReceiver.PendingResult pendingResult = sVarB.f9421i;
                     if (pendingResult != null) {
                         pendingResult.finish();
                     }
-                    uVarB.f9172i = pendingResultGoAsync;
-                    if (uVarB.f9171h) {
+                    sVarB.f9421i = pendingResultGoAsync;
+                    if (sVarB.f9420h) {
                         pendingResultGoAsync.finish();
-                        uVarB.f9172i = null;
+                        sVarB.f9421i = null;
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         } catch (IllegalStateException e5) {
-            q.d().c(f20275a, "Cannot reschedule jobs. WorkManager needs to be initialized via a ContentProvider#onCreate() or an Application#onCreate().", e5);
+            q.d().c(f20826a, "Cannot reschedule jobs. WorkManager needs to be initialized via a ContentProvider#onCreate() or an Application#onCreate().", e5);
         }
     }
 }

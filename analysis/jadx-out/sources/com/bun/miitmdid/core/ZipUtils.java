@@ -5,7 +5,7 @@ import java.io.IOException;
 import java.io.RandomAccessFile;
 import java.util.zip.CRC32;
 import java.util.zip.ZipException;
-import p102h.a;
+import p105h.a;
 
 /* JADX INFO: loaded from: classes.dex */
 @a
@@ -26,10 +26,10 @@ public class ZipUtils {
         int iMin = (int) Math.min(16384L, j);
         byte[] bArr = new byte[BUFFER_SIZE];
         while (true) {
-            int i10 = randomAccessFile.read(bArr, 0, iMin);
-            if (i10 != -1) {
-                crc32.update(bArr, 0, i10);
-                j -= (long) i10;
+            int i7 = randomAccessFile.read(bArr, 0, iMin);
+            if (i7 != -1) {
+                crc32.update(bArr, 0, i7);
+                j -= (long) i7;
                 if (j == 0) {
                     break;
                 }

@@ -5,9 +5,9 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.text.TextUtils;
 import com.meizu.cloud.pushinternal.DebugLogger;
+import com.meizu.cloud.pushsdk.handler.e;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class ActVideoSetting implements Parcelable {
@@ -22,8 +22,8 @@ public class ActVideoSetting implements Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public ActVideoSetting[] newArray(int i10) {
-            return new ActVideoSetting[i10];
+        public ActVideoSetting[] newArray(int i7) {
+            return new ActVideoSetting[i7];
         }
     };
     public static final String TAG = "ActVideoSetting";
@@ -42,7 +42,7 @@ public class ActVideoSetting implements Parcelable {
             try {
                 jSONObject = new JSONObject(str);
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse json string error "), TAG);
+                e.v(e5, new StringBuilder("parse json string error "), TAG);
                 jSONObject = null;
             }
         }
@@ -78,7 +78,7 @@ public class ActVideoSetting implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         parcel.writeByte(this.wifiDisplay ? (byte) 1 : (byte) 0);
         parcel.writeString(this.actUrl);
     }
@@ -100,7 +100,7 @@ public class ActVideoSetting implements Parcelable {
                 }
                 return actVideoSetting;
             } catch (JSONException e5) {
-                c0.t(e5, new StringBuilder("parse json obj error "), TAG);
+                e.v(e5, new StringBuilder("parse json obj error "), TAG);
                 return actVideoSetting;
             }
         }

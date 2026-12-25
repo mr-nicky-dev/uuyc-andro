@@ -8,7 +8,7 @@ import java.io.RandomAccessFile;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class FileUtil {
     public static final String LOCAL_REPORT_FILE = "hms/HwMobileServiceReport.txt";
@@ -16,34 +16,34 @@ public abstract class FileUtil {
     public static final long LOCAL_REPORT_FILE_MAX_SIZE = 10240;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static boolean f26410a = false;
+    private static boolean f25639a = false;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static ScheduledExecutorService f26411b = Executors.newSingleThreadScheduledExecutor();
+    private static ScheduledExecutorService f25640b = Executors.newSingleThreadScheduledExecutor();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ File f26412a;
+        final /* synthetic */ File f25641a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final /* synthetic */ long f26413b;
+        final /* synthetic */ long f25642b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        final /* synthetic */ String f26414c;
+        final /* synthetic */ String f25643c;
 
         public a(File file, long j, String str) {
-            this.f26412a = file;
-            this.f26413b = j;
-            this.f26414c = str;
+            this.f25641a = file;
+            this.f25642b = j;
+            this.f25643c = str;
         }
 
         @Override // java.lang.Runnable
         public void run() throws Throwable {
             RandomAccessFile randomAccessFile;
             Throwable th;
-            File file = this.f26412a;
+            File file = this.f25641a;
             if (file == null) {
                 HMSLog.e("FileUtil", "In writeFile Failed to get local file.");
                 return;
@@ -56,15 +56,15 @@ public abstract class FileUtil {
             RandomAccessFile randomAccessFile2 = null;
             try {
                 try {
-                    long length = this.f26412a.length();
-                    if (length > this.f26413b) {
-                        String canonicalPath = this.f26412a.getCanonicalPath();
-                        if (!this.f26412a.delete()) {
+                    long length = this.f25641a.length();
+                    if (length > this.f25642b) {
+                        String canonicalPath = this.f25641a.getCanonicalPath();
+                        if (!this.f25641a.delete()) {
                             HMSLog.e("FileUtil", "last file delete failed.");
                         }
                         randomAccessFile2 = new RandomAccessFile(new File(canonicalPath), "rw");
                     } else {
-                        randomAccessFile = new RandomAccessFile(this.f26412a, "rw");
+                        randomAccessFile = new RandomAccessFile(this.f25641a, "rw");
                         try {
                             randomAccessFile.seek(length);
                             randomAccessFile2 = randomAccessFile;
@@ -78,7 +78,7 @@ public abstract class FileUtil {
                             throw th;
                         }
                     }
-                    randomAccessFile2.writeBytes(this.f26414c + System.getProperty("line.separator"));
+                    randomAccessFile2.writeBytes(this.f25643c + System.getProperty("line.separator"));
                 } catch (Throwable th3) {
                     randomAccessFile = null;
                     th = th3;
@@ -96,18 +96,18 @@ public abstract class FileUtil {
     }
 
     public static void writeFile(File file, String str, long j) {
-        f26411b.execute(new a(file, j, str));
+        f25640b.execute(new a(file, j, str));
     }
 
-    public static void writeFileReport(Context context, File file, File file2, String str, long j, int i10) {
+    public static void writeFileReport(Context context, File file, File file2, String str, long j, int i7) {
         if (file != null && file.isFile() && file.exists()) {
-            if (!f26410a) {
+            if (!f25639a) {
                 if (file2 != null && file2.exists() && !file2.delete()) {
                     HMSLog.e("FileUtil", "file delete failed.");
                 }
-                f26410a = true;
+                f25639a = true;
             }
-            writeFile(file2, str + "|" + j + "|" + i10, LOCAL_REPORT_FILE_MAX_SIZE);
+            writeFile(file2, str + "|" + j + "|" + i7, LOCAL_REPORT_FILE_MAX_SIZE);
         }
     }
 }

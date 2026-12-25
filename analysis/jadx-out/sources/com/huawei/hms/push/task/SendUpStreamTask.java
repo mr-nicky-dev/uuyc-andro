@@ -13,28 +13,28 @@ import com.huawei.hms.support.api.client.Status;
 import com.huawei.hms.support.log.HMSLog;
 import p209o7.f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SendUpStreamTask extends TaskApiCall<PushClient, BaseVoidTask> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f26283a;
+    private String f25515a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f26284b;
+    private String f25516b;
 
     public SendUpStreamTask(String str, String str2, String str3, String str4, String str5) {
         super(str, str2, str3);
-        this.f26283a = str4;
-        this.f26284b = str5;
+        this.f25515a = str4;
+        this.f25516b = str5;
     }
 
     private void a(PushClient pushClient, ResponseErrorCode responseErrorCode) {
-        HMSLog.i("SendUpStreamTask", "receive upstream, msgId :" + this.f26284b + " , packageName = " + this.f26283a + " , errorCode = " + responseErrorCode.getErrorCode());
+        HMSLog.i("SendUpStreamTask", "receive upstream, msgId :" + this.f25516b + " , packageName = " + this.f25515a + " , errorCode = " + responseErrorCode.getErrorCode());
         Intent intent = new Intent("com.huawei.push.action.MESSAGING_EVENT");
-        intent.setPackage(this.f26283a);
+        intent.setPackage(this.f25515a);
         Bundle bundle = new Bundle();
-        bundle.putString("message_id", this.f26284b);
+        bundle.putString("message_id", this.f25516b);
         bundle.putInt("error", responseErrorCode.getErrorCode());
         if (ErrorEnum.SUCCESS.getInternalCode() == responseErrorCode.getErrorCode()) {
             bundle.putString("message_type", "sent_message");

@@ -1,29 +1,29 @@
 package N;
 
-import B.C0129x;
+import B.C0098x;
 import android.opengl.GLES20;
 import java.nio.Buffer;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class h extends g {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final int f9400e;
+    public final int f9900e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final int f9401f;
+    public final int f9901f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final int f9402g;
+    public final int f9902g;
 
     /* JADX WARN: Illegal instructions before constructor call */
-    public h(C0129x c0129x, d dVar) {
+    public h(C0098x c0098x, d dVar) {
         String str;
-        String str2 = c0129x.a() ? i.f9406d : i.f9405c;
+        String str2 = c0098x.a() ? i.f9906d : i.f9905c;
         try {
-            switch (dVar.f9391a) {
+            switch (dVar.f9891a) {
                 case 0:
                     Locale locale = Locale.US;
                     str = "#extension GL_OES_EGL_image_external : require\nprecision mediump float;\nvarying vec2 vTextureCoord;\nuniform samplerExternalOES sTexture;\nuniform float uAlphaScale;\nvoid main() {\n    vec4 src = texture2D(sTexture, vTextureCoord);\n    gl_FragColor = vec4(src.rgb, src.a * uAlphaScale);\n}\n";
@@ -41,19 +41,19 @@ public final class h extends g {
                 throw new IllegalArgumentException("Invalid fragment shader");
             }
             super(str2, str);
-            this.f9400e = -1;
-            this.f9401f = -1;
-            this.f9402g = -1;
+            this.f9900e = -1;
+            this.f9901f = -1;
+            this.f9902g = -1;
             a();
-            int i10 = this.f9396a;
-            int iGlGetUniformLocation = GLES20.glGetUniformLocation(i10, "sTexture");
-            this.f9400e = iGlGetUniformLocation;
+            int i7 = this.f9896a;
+            int iGlGetUniformLocation = GLES20.glGetUniformLocation(i7, "sTexture");
+            this.f9900e = iGlGetUniformLocation;
             i.e(iGlGetUniformLocation, "sTexture");
-            int iGlGetAttribLocation = GLES20.glGetAttribLocation(i10, "aTextureCoord");
-            this.f9402g = iGlGetAttribLocation;
+            int iGlGetAttribLocation = GLES20.glGetAttribLocation(i7, "aTextureCoord");
+            this.f9902g = iGlGetAttribLocation;
             i.e(iGlGetAttribLocation, "aTextureCoord");
-            int iGlGetUniformLocation2 = GLES20.glGetUniformLocation(i10, "uTexMatrix");
-            this.f9401f = iGlGetUniformLocation2;
+            int iGlGetUniformLocation2 = GLES20.glGetUniformLocation(i7, "uTexMatrix");
+            this.f9901f = iGlGetUniformLocation2;
             i.e(iGlGetUniformLocation2, "uTexMatrix");
         } catch (Throwable th) {
             if (!(th instanceof IllegalArgumentException)) {
@@ -66,26 +66,26 @@ public final class h extends g {
     @Override // N.g
     public final void b() {
         super.b();
-        GLES20.glUniform1i(this.f9400e, 0);
-        GLES20.glEnableVertexAttribArray(this.f9402g);
+        GLES20.glUniform1i(this.f9900e, 0);
+        GLES20.glEnableVertexAttribArray(this.f9902g);
         i.b("glEnableVertexAttribArray");
-        GLES20.glVertexAttribPointer(this.f9402g, 2, 5126, false, 0, (Buffer) i.f9411i);
+        GLES20.glVertexAttribPointer(this.f9902g, 2, 5126, false, 0, (Buffer) i.f9911i);
         i.b("glVertexAttribPointer");
     }
 
     /* JADX WARN: Illegal instructions before constructor call */
-    public h(C0129x c0129x, f fVar) {
+    public h(C0098x c0098x, f fVar) {
         d dVar;
-        if (c0129x.a()) {
-            p059de.e.f("No default sampler shader available for" + fVar, fVar != f.f9392a);
-            if (fVar == f.f9394c) {
-                dVar = i.f9409g;
+        if (c0098x.a()) {
+            D5.h.o("No default sampler shader available for" + fVar, fVar != f.f9892a);
+            if (fVar == f.f9894c) {
+                dVar = i.f9909g;
             } else {
-                dVar = i.f9408f;
+                dVar = i.f9908f;
             }
         } else {
-            dVar = i.f9407e;
+            dVar = i.f9907e;
         }
-        this(c0129x, dVar);
+        this(c0098x, dVar);
     }
 }

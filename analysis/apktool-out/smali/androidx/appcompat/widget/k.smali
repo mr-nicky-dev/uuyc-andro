@@ -1,6 +1,6 @@
 .class public Landroidx/appcompat/widget/k;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ln/u;
@@ -273,43 +273,7 @@
     return v0
 .end method
 
-.method public c(I)V
-    .locals 0
-
-    .line 1
-    return-void
-.end method
-
-.method public d(Ln/l;)V
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, Landroidx/appcompat/widget/k;->a:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    check-cast v0, Landroidx/appcompat/widget/ActionMenuView;
-
-    .line 4
-    .line 5
-    iget-object v0, v0, Landroidx/appcompat/widget/ActionMenuView;->v:Ln/j;
-
-    .line 6
-    .line 7
-    if-eqz v0, :cond_0
-
-    .line 8
-    .line 9
-    invoke-interface {v0, p1}, Ln/j;->d(Ln/l;)V
-
-    .line 10
-    .line 11
-    .line 12
-    :cond_0
-    return-void
-.end method
-
-.method public e(Ln/l;)Z
+.method public c(Ln/l;)Z
     .locals 3
 
     .line 1
@@ -365,7 +329,7 @@
 
     .line 25
     .line 26
-    invoke-interface {v0, p1}, Ln/u;->e(Ln/l;)Z
+    invoke-interface {v0, p1}, Ln/u;->c(Ln/l;)Z
 
     .line 27
     .line 28
@@ -378,6 +342,42 @@
     .line 31
     :cond_1
     return v2
+.end method
+
+.method public d(I)V
+    .locals 0
+
+    .line 1
+    return-void
+.end method
+
+.method public e(Ln/l;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Landroidx/appcompat/widget/k;->a:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Landroidx/appcompat/widget/ActionMenuView;
+
+    .line 4
+    .line 5
+    iget-object v0, v0, Landroidx/appcompat/widget/ActionMenuView;->v:Ln/j;
+
+    .line 6
+    .line 7
+    if-eqz v0, :cond_0
+
+    .line 8
+    .line 9
+    invoke-interface {v0, p1}, Ln/j;->e(Ln/l;)V
+
+    .line 10
+    .line 11
+    .line 12
+    :cond_0
+    return-void
 .end method
 
 .method public f(I)V

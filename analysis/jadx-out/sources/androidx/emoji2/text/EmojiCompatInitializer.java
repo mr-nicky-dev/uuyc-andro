@@ -1,39 +1,37 @@
 package androidx.emoji2.text;
 
+import F1.C0509a;
 import H2.k;
 import H2.l;
-import H2.n;
-import H2.v;
+import H2.u;
 import android.content.Context;
-import androidx.lifecycle.AbstractC1213p;
-import androidx.lifecycle.InterfaceC1218v;
+import androidx.lifecycle.AbstractC1245p;
+import androidx.lifecycle.InterfaceC1250v;
 import androidx.lifecycle.ProcessLifecycleInitializer;
 import java.util.Collections;
 import java.util.HashSet;
 import java.util.List;
-import p237q3.a;
-import p237q3.b;
+import p235q3.a;
+import p235q3.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class EmojiCompatInitializer implements b {
-    @Override // p237q3.b
+    @Override // p235q3.b
     public final List a() {
         return Collections.singletonList(ProcessLifecycleInitializer.class);
     }
 
-    @Override // p237q3.b
+    @Override // p235q3.b
     public final Object b(Context context) {
         Object objB;
-        n nVar = new n();
-        nVar.f6942a = context.getApplicationContext();
-        v vVar = new v(nVar);
-        vVar.f6926a = 1;
+        u uVar = new u(new C0509a(context, 1));
+        uVar.f7396a = 1;
         if (k.k == null) {
             synchronized (k.j) {
                 try {
                     if (k.k == null) {
-                        k.k = new k(vVar);
+                        k.k = new k(uVar);
                     }
                 } catch (Throwable th) {
                     throw th;
@@ -42,9 +40,9 @@ public class EmojiCompatInitializer implements b {
         }
         a aVarC = a.c(context);
         aVarC.getClass();
-        synchronized (a.f43451e) {
+        synchronized (a.f43924e) {
             try {
-                objB = aVarC.f43452a.get(ProcessLifecycleInitializer.class);
+                objB = aVarC.f43925a.get(ProcessLifecycleInitializer.class);
                 if (objB == null) {
                     objB = aVarC.b(ProcessLifecycleInitializer.class, new HashSet());
                 }
@@ -52,7 +50,7 @@ public class EmojiCompatInitializer implements b {
                 throw th2;
             }
         }
-        AbstractC1213p lifecycle = ((InterfaceC1218v) objB).getLifecycle();
+        AbstractC1245p lifecycle = ((InterfaceC1250v) objB).getLifecycle();
         lifecycle.a(new l(this, lifecycle));
         return Boolean.TRUE;
     }

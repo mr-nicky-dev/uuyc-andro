@@ -1,7 +1,11 @@
 package androidx.work.impl;
 
-import Oe.k;
+import Be.t;
+import Be.u;
+import Be.v;
+import Qe.k;
 import U3.e;
+import U3.i;
 import U3.l;
 import U3.m;
 import U3.p;
@@ -16,48 +20,44 @@ import java.util.Set;
 import java.util.concurrent.Callable;
 import java.util.concurrent.Executor;
 import java.util.concurrent.locks.ReentrantReadWriteLock;
-import p093g3.b;
-import p093g3.c;
-import p093g3.i;
-import p192n3.a;
-import p192n3.d;
-import p192n3.f;
-import p370ze.s;
-import p370ze.t;
-import p370ze.u;
+import p094g3.c;
+import p094g3.j;
+import p194n3.a;
+import p194n3.d;
+import p194n3.f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class WorkDatabase {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public volatile a f20258a;
+    public volatile a f20809a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Executor f20259b;
+    public Executor f20810b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public d f20260c;
+    public d f20811c;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public boolean f20262e;
+    public boolean f20813e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public List f20263f;
+    public List f20814f;
     public final Map j;
     public final LinkedHashMap k;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final i f20261d = d();
+    public final j f20812d = d();
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final LinkedHashMap f20264g = new LinkedHashMap();
+    public final LinkedHashMap f20815g = new LinkedHashMap();
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final ReentrantReadWriteLock f20265h = new ReentrantReadWriteLock();
+    public final ReentrantReadWriteLock f20816h = new ReentrantReadWriteLock();
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final ThreadLocal f20266i = new ThreadLocal();
+    public final ThreadLocal f20817i = new ThreadLocal();
 
     public WorkDatabase() {
         Map mapSynchronizedMap = Collections.synchronizedMap(new LinkedHashMap());
@@ -70,20 +70,20 @@ public abstract class WorkDatabase {
         if (cls.isInstance(dVar)) {
             return dVar;
         }
-        if (dVar instanceof c) {
-            return r(cls, ((c) dVar).c());
+        if (dVar instanceof p094g3.d) {
+            return r(cls, ((p094g3.d) dVar).c());
         }
         return null;
     }
 
     public final void a() {
-        if (!this.f20262e && Looper.getMainLooper().getThread() == Thread.currentThread()) {
+        if (!this.f20813e && Looper.getMainLooper().getThread() == Thread.currentThread()) {
             throw new IllegalStateException("Cannot access database on the main thread since it may potentially lock the UI for a long period of time.");
         }
     }
 
     public final void b() {
-        if (!h().P().X() && this.f20266i.get() != null) {
+        if (!h().H().T() && this.f20817i.get() != null) {
             throw new IllegalStateException("Cannot access database on a different coroutine context inherited from a suspending transaction.");
         }
     }
@@ -91,28 +91,28 @@ public abstract class WorkDatabase {
     public final void c() {
         a();
         a();
-        a aVarP = h().P();
-        this.f20261d.d(aVarP);
-        if (aVarP.b0()) {
-            aVarP.J();
+        a aVarH = h().H();
+        this.f20812d.d(aVarH);
+        if (aVarH.W()) {
+            aVarH.C();
         } else {
-            aVarP.p();
+            aVarH.p();
         }
     }
 
-    public abstract i d();
+    public abstract j d();
 
-    public abstract d e(b bVar);
+    public abstract d e(c cVar);
 
     public abstract U3.c f();
 
     public List g(Map map) {
         k.e(map, "autoMigrationSpecs");
-        return s.f49141a;
+        return t.f2604a;
     }
 
     public final d h() {
-        d dVar = this.f20260c;
+        d dVar = this.f20811c;
         if (dVar != null) {
             return dVar;
         }
@@ -121,23 +121,23 @@ public abstract class WorkDatabase {
     }
 
     public Set i() {
-        return u.f49143a;
+        return v.f2606a;
     }
 
     public Map j() {
-        return t.f49142a;
+        return u.f2605a;
     }
 
     public final void k() {
-        h().P().R();
-        if (h().P().X()) {
+        h().H().M();
+        if (h().H().T()) {
             return;
         }
-        i iVar = this.f20261d;
-        if (iVar.f36097f.compareAndSet(false, true)) {
-            Executor executor = iVar.f36092a.f20259b;
+        j jVar = this.f20812d;
+        if (jVar.f36318f.compareAndSet(false, true)) {
+            Executor executor = jVar.f36313a.f20810b;
             if (executor != null) {
-                executor.execute(iVar.f36102m);
+                executor.execute(jVar.f36323m);
             } else {
                 k.k("internalQueryExecutor");
                 throw null;
@@ -150,7 +150,7 @@ public abstract class WorkDatabase {
     public final Cursor m(f fVar) {
         a();
         b();
-        return h().P().j0(fVar);
+        return h().H().j0(fVar);
     }
 
     public final Object n(Callable callable) {
@@ -175,10 +175,10 @@ public abstract class WorkDatabase {
     }
 
     public final void p() {
-        h().P().G();
+        h().H().B();
     }
 
-    public abstract U3.i q();
+    public abstract i q();
 
     public abstract l s();
 

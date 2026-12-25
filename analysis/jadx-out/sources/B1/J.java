@@ -1,319 +1,301 @@
 package B1;
 
 import D0.k0;
-import F0.C0427b;
-import F0.C0449m;
-import F0.C0457q;
-import F0.InterfaceC0446k0;
-import Z.AbstractC0978a;
+import E9.AbstractC0447z;
+import F0.C0465b;
+import F0.C0487m;
+import F0.C0495q;
+import F0.InterfaceC0484k0;
+import Z.AbstractC0945a;
 import androidx.compose.ui.input.pointer.PointerInputEventHandler;
 import com.netease.ntunisdk.base.ConstProp;
 import com.netease.uuremote.R;
+import com.remote.app.ui.fragment.screen.toolbar.ToolbarSelectorFragment;
+import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;
-import p117i0.AbstractC1998h;
-import p117i0.AbstractC2003m;
-import p117i0.AbstractC2007q;
-import p236q1.C2286h;
-import p236q1.C2287i;
-import p236q1.InterfaceC2288j;
+import org.xmlpull.v1.XmlPullParserException;
+import p120i0.AbstractC2001h;
+import p120i0.AbstractC2006m;
+import p120i0.AbstractC2010q;
+import p234q1.C2295h;
+import p234q1.C2296i;
+import p234q1.InterfaceC2297j;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class J implements Ne.f {
+public final /* synthetic */ class J implements Pe.f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f2043a;
+    public final /* synthetic */ int f2089a;
 
-    public /* synthetic */ J(int i10) {
-        this.f2043a = i10;
+    public /* synthetic */ J(int i7) {
+        this.f2089a = i7;
     }
 
-    @Override // Ne.f
-    public final Object invoke(Object obj, Object obj2) {
-        EnumC0142k enumC0142k;
+    @Override // Pe.f
+    public final Object invoke(Object obj, Object obj2) throws XmlPullParserException, IOException {
+        EnumC0111k enumC0111k;
         Object objA;
-        Ce.c cVar;
-        int i10 = this.f2043a;
-        p357ye.A a10 = p357ye.A.f48718a;
-        switch (i10) {
+        int i7 = this.f2089a;
+        Ae.C c10 = Ae.C.f1672a;
+        switch (i7) {
             case 0:
-                C0138g c0138g = (C0138g) obj2;
-                return D5.a.p(c0138g.f2141b, N.a(c0138g.f2140a, N.f2048a, (P0.b) obj));
+                C0107g c0107g = (C0107g) obj2;
+                return p143je.c.k(c0107g.f2186b, N.a(c0107g.f2185a, N.f2094a, (P0.b) obj));
             case 1:
-                return Integer.valueOf(((M1.l) obj2).f9053a);
+                return Integer.valueOf(((M1.l) obj2).f9310a);
             case 2:
                 M1.p pVar = (M1.p) obj2;
-                return D5.a.p(Float.valueOf(pVar.f9057a), Float.valueOf(pVar.f9058b));
+                return p143je.c.k(Float.valueOf(pVar.f9314a), Float.valueOf(pVar.f9315b));
             case 3:
                 P0.b bVar = (P0.b) obj;
                 M1.q qVar = (M1.q) obj2;
-                N1.o oVar = new N1.o(qVar.f9060a);
-                M m4 = N.f2062q;
-                return D5.a.p(N.a(oVar, m4, bVar), N.a(new N1.o(qVar.f9061b), m4, bVar));
+                N1.o oVar = new N1.o(qVar.f9317a);
+                M m4 = N.f2108q;
+                return p143je.c.k(N.a(oVar, m4, bVar), N.a(new N1.o(qVar.f9318b), m4, bVar));
             case 4:
-                return Integer.valueOf(((F1.s) obj2).f5719a);
+                return Integer.valueOf(((F1.t) obj2).f6405a);
             case 5:
-                C0151u c0151u = (C0151u) obj2;
-                return D5.a.p(c0151u.f2177a, N.a(c0151u.f2178b, N.f2056i, (P0.b) obj));
+                C0120u c0120u = (C0120u) obj2;
+                return p143je.c.k(c0120u.f2222a, N.a(c0120u.f2223b, N.f2102i, (P0.b) obj));
             case 6:
-                return Float.valueOf(((M1.a) obj2).f9031a);
+                return Float.valueOf(((M1.a) obj2).f9288a);
             case 7:
                 P0.b bVar2 = (P0.b) obj;
                 List list = (List) obj2;
                 ArrayList arrayList = new ArrayList(list.size());
                 int size = list.size();
-                for (int i11 = 0; i11 < size; i11++) {
-                    arrayList.add(N.a((C0136e) list.get(i11), N.f2049b, bVar2));
+                for (int i10 = 0; i10 < size; i10++) {
+                    arrayList.add(N.a((C0105e) list.get(i10), N.f2095b, bVar2));
                 }
                 return arrayList;
             case 8:
-                Z z = (Z) obj2;
-                return D5.a.p(Integer.valueOf((int) (z.f2114a >> 32)), Integer.valueOf((int) (4294967295L & z.f2114a)));
+                Y y6 = (Y) obj2;
+                return p143je.c.k(Integer.valueOf((int) (y6.f2159a >> 32)), Integer.valueOf((int) (4294967295L & y6.f2159a)));
             case 9:
                 P0.b bVar3 = (P0.b) obj;
                 Z0.L l10 = (Z0.L) obj2;
-                return D5.a.p(N.a(new Z0.r(l10.f16455a), N.f2061p, bVar3), N.a(new Y0.b(l10.f16456b), N.f2063r, bVar3), Float.valueOf(l10.f16457c));
+                return p143je.c.k(N.a(new Z0.r(l10.f16464a), N.f2107p, bVar3), N.a(new Y0.b(l10.f16465b), N.f2109r, bVar3), Float.valueOf(l10.f16466c));
             case 10:
                 N1.o oVar2 = (N1.o) obj2;
-                return oVar2 != null ? N1.o.a(oVar2.f9468a, N1.o.f9467c) : false ? Boolean.FALSE : D5.a.p(Float.valueOf(N1.o.c(oVar2.f9468a)), new N1.p(N1.o.b(oVar2.f9468a)));
+                return oVar2 != null ? N1.o.a(oVar2.f9968a, N1.o.f9967c) : false ? Boolean.FALSE : p143je.c.k(Float.valueOf(N1.o.c(oVar2.f9968a)), new N1.p(N1.o.b(oVar2.f9968a)));
             case 11:
                 Y0.b bVar4 = (Y0.b) obj2;
-                return bVar4 != null ? Y0.b.c(bVar4.f15891a, 9205357640488583168L) : false ? Boolean.FALSE : D5.a.p(Float.valueOf(Float.intBitsToFloat((int) (bVar4.f15891a >> 32))), Float.valueOf(Float.intBitsToFloat((int) (4294967295L & bVar4.f15891a))));
+                return bVar4 != null ? Y0.b.c(bVar4.f15885a, 9205357640488583168L) : false ? Boolean.FALSE : p143je.c.k(Float.valueOf(Float.intBitsToFloat((int) (bVar4.f15885a >> 32))), Float.valueOf(Float.intBitsToFloat((int) (4294967295L & bVar4.f15885a))));
             case 12:
                 P0.b bVar5 = (P0.b) obj;
-                List list2 = ((I1.b) obj2).f7407a;
+                List list2 = ((I1.b) obj2).f7643a;
                 ArrayList arrayList2 = new ArrayList(list2.size());
                 int size2 = list2.size();
-                for (int i12 = 0; i12 < size2; i12++) {
-                    arrayList2.add(N.a((I1.a) list2.get(i12), N.f2065t, bVar5));
+                for (int i11 = 0; i11 < size2; i11++) {
+                    arrayList2.add(N.a((I1.a) list2.get(i11), N.f2111t, bVar5));
                 }
                 return arrayList2;
             case 13:
-                return ((I1.a) obj2).f7405a.toLanguageTag();
+                return ((I1.a) obj2).f7641a.toLanguageTag();
             case 14:
                 M1.i iVar = (M1.i) obj2;
-                return D5.a.p(new M1.f(iVar.f9044a), new M1.h(iVar.f9045b), new M1.g());
+                return p143je.c.k(new M1.f(iVar.f9301a), new M1.h(iVar.f9302b), new M1.g());
             case 15:
                 P0.b bVar6 = (P0.b) obj;
-                C0136e c0136e = (C0136e) obj2;
-                Object obj3 = c0136e.f2134a;
+                C0105e c0105e = (C0105e) obj2;
+                Object obj3 = c0105e.f2179a;
                 if (obj3 instanceof E) {
-                    enumC0142k = EnumC0142k.f2151a;
-                } else if (obj3 instanceof P) {
-                    enumC0142k = EnumC0142k.f2152b;
-                } else if (obj3 instanceof c0) {
-                    enumC0142k = EnumC0142k.f2153c;
+                    enumC0111k = EnumC0111k.f2196a;
+                } else if (obj3 instanceof O) {
+                    enumC0111k = EnumC0111k.f2197b;
                 } else if (obj3 instanceof b0) {
-                    enumC0142k = EnumC0142k.f2154d;
-                } else if (obj3 instanceof C0151u) {
-                    enumC0142k = EnumC0142k.f2155e;
-                } else if (obj3 instanceof C0150t) {
-                    enumC0142k = EnumC0142k.f2156f;
+                    enumC0111k = EnumC0111k.f2198c;
+                } else if (obj3 instanceof a0) {
+                    enumC0111k = EnumC0111k.f2199d;
+                } else if (obj3 instanceof C0120u) {
+                    enumC0111k = EnumC0111k.f2200e;
+                } else if (obj3 instanceof C0119t) {
+                    enumC0111k = EnumC0111k.f2201f;
                 } else {
-                    if (!(obj3 instanceof S)) {
+                    if (!(obj3 instanceof Q)) {
                         throw new UnsupportedOperationException();
                     }
-                    enumC0142k = EnumC0142k.f2157g;
+                    enumC0111k = EnumC0111k.f2202g;
                 }
-                switch (enumC0142k.ordinal()) {
+                switch (enumC0111k.ordinal()) {
                     case 0:
-                        Oe.k.c(obj3, "null cannot be cast to non-null type androidx.compose.ui.text.ParagraphStyle");
-                        objA = N.a((E) obj3, N.f2054g, bVar6);
+                        Qe.k.c(obj3, "null cannot be cast to non-null type androidx.compose.ui.text.ParagraphStyle");
+                        objA = N.a((E) obj3, N.f2100g, bVar6);
                         break;
                     case 1:
-                        Oe.k.c(obj3, "null cannot be cast to non-null type androidx.compose.ui.text.SpanStyle");
-                        objA = N.a((P) obj3, N.f2055h, bVar6);
+                        Qe.k.c(obj3, "null cannot be cast to non-null type androidx.compose.ui.text.SpanStyle");
+                        objA = N.a((O) obj3, N.f2101h, bVar6);
                         break;
                     case 2:
-                        Oe.k.c(obj3, "null cannot be cast to non-null type androidx.compose.ui.text.VerbatimTtsAnnotation");
-                        objA = N.a((c0) obj3, N.f2050c, bVar6);
+                        Qe.k.c(obj3, "null cannot be cast to non-null type androidx.compose.ui.text.VerbatimTtsAnnotation");
+                        objA = N.a((b0) obj3, N.f2096c, bVar6);
                         break;
                     case 3:
-                        Oe.k.c(obj3, "null cannot be cast to non-null type androidx.compose.ui.text.UrlAnnotation");
-                        objA = N.a((b0) obj3, N.f2051d, bVar6);
+                        Qe.k.c(obj3, "null cannot be cast to non-null type androidx.compose.ui.text.UrlAnnotation");
+                        objA = N.a((a0) obj3, N.f2097d, bVar6);
                         break;
                     case 4:
-                        Oe.k.c(obj3, "null cannot be cast to non-null type androidx.compose.ui.text.LinkAnnotation.Url");
-                        objA = N.a((C0151u) obj3, N.f2052e, bVar6);
+                        Qe.k.c(obj3, "null cannot be cast to non-null type androidx.compose.ui.text.LinkAnnotation.Url");
+                        objA = N.a((C0120u) obj3, N.f2098e, bVar6);
                         break;
                     case 5:
-                        Oe.k.c(obj3, "null cannot be cast to non-null type androidx.compose.ui.text.LinkAnnotation.Clickable");
-                        objA = N.a((C0150t) obj3, N.f2053f, bVar6);
+                        Qe.k.c(obj3, "null cannot be cast to non-null type androidx.compose.ui.text.LinkAnnotation.Clickable");
+                        objA = N.a((C0119t) obj3, N.f2099f, bVar6);
                         break;
                     case 6:
-                        Oe.k.c(obj3, "null cannot be cast to non-null type androidx.compose.ui.text.StringAnnotation");
-                        objA = ((S) obj3).f2085a;
+                        Qe.k.c(obj3, "null cannot be cast to non-null type androidx.compose.ui.text.StringAnnotation");
+                        objA = ((Q) obj3).f2130a;
                         break;
                     default:
-                        throw new K4.a();
+                        throw new Ae.g();
                 }
-                return D5.a.p(enumC0142k, objA, Integer.valueOf(c0136e.f2135b), Integer.valueOf(c0136e.f2136c), c0136e.f2137d);
+                return p143je.c.k(enumC0111k, objA, Integer.valueOf(c0105e.f2180b), Integer.valueOf(c0105e.f2181c), c0105e.f2182d);
             case 16:
-                C0150t c0150t = (C0150t) obj2;
-                return D5.a.p(c0150t.f2174a, N.a(c0150t.f2175b, N.f2056i, (P0.b) obj));
+                C0119t c0119t = (C0119t) obj2;
+                return p143je.c.k(c0119t.f2219a, N.a(c0119t.f2220b, N.f2102i, (P0.b) obj));
             case 17:
-                return ((c0) obj2).f2130a;
+                return ((b0) obj2).f2171a;
             case 18:
-                return ((b0) obj2).f2125a;
+                return ((a0) obj2).f2170a;
             case 19:
                 P0.b bVar7 = (P0.b) obj;
                 E e5 = (E) obj2;
-                M1.k kVar = new M1.k(e5.f2028a);
-                M1.m mVar = new M1.m(e5.f2029b);
-                Object objA2 = N.a(new N1.o(e5.f2030c), N.f2062q, bVar7);
-                M1.q qVar2 = e5.f2031d;
-                M1.q qVar3 = M1.q.f9059c;
-                Object objA3 = N.a(qVar2, N.f2057l, bVar7);
-                Object objA4 = N.a(e5.f2032e, AbstractC0149s.f2171b, bVar7);
-                M1.i iVar2 = e5.f2033f;
-                M1.i iVar3 = M1.i.f9043c;
-                return D5.a.p(kVar, mVar, objA2, objA3, objA4, N.a(iVar2, N.f2066u, bVar7), N.a(new M1.e(e5.f2034g), AbstractC0149s.f2172c, bVar7), new M1.d(e5.f2035h), N.a(e5.f2036i, AbstractC0149s.f2173d, bVar7));
+                M1.k kVar = new M1.k(e5.f2074a);
+                M1.m mVar = new M1.m(e5.f2075b);
+                Object objA2 = N.a(new N1.o(e5.f2076c), N.f2108q, bVar7);
+                M1.q qVar2 = e5.f2077d;
+                M1.q qVar3 = M1.q.f9316c;
+                Object objA3 = N.a(qVar2, N.f2103l, bVar7);
+                Object objA4 = N.a(e5.f2078e, AbstractC0118s.f2216b, bVar7);
+                M1.i iVar2 = e5.f2079f;
+                M1.i iVar3 = M1.i.f9300c;
+                return p143je.c.k(kVar, mVar, objA2, objA3, objA4, N.a(iVar2, N.f2112u, bVar7), N.a(new M1.e(e5.f2080g), AbstractC0118s.f2217c, bVar7), new M1.d(e5.f2081h), N.a(e5.f2082i, AbstractC0118s.f2218d, bVar7));
             case 20:
                 P0.b bVar8 = (P0.b) obj;
-                P p10 = (P) obj2;
-                Z0.r rVar = new Z0.r(p10.f2068a.b());
-                M m10 = N.f2061p;
+                O o5 = (O) obj2;
+                Z0.r rVar = new Z0.r(o5.f2113a.b());
+                M m10 = N.f2107p;
                 Object objA5 = N.a(rVar, m10, bVar8);
-                N1.o oVar3 = new N1.o(p10.f2069b);
-                M m11 = N.f2062q;
+                N1.o oVar3 = new N1.o(o5.f2114b);
+                M m11 = N.f2108q;
                 Object objA6 = N.a(oVar3, m11, bVar8);
-                F1.s sVar = p10.f2070c;
-                F1.s sVar2 = F1.s.f5711b;
-                Object objA7 = N.a(sVar, N.f2058m, bVar8);
-                F1.o oVar4 = p10.f2071d;
-                F1.p pVar2 = p10.f2072e;
-                String str = p10.f2074g;
-                Object objA8 = N.a(new N1.o(p10.f2075h), m11, bVar8);
-                Object objA9 = N.a(p10.f2076i, N.f2059n, bVar8);
-                Object objA10 = N.a(p10.j, N.k, bVar8);
-                I1.b bVar9 = p10.k;
-                I1.b bVar10 = I1.b.f7406c;
-                Object objA11 = N.a(bVar9, N.f2064s, bVar8);
-                Object objA12 = N.a(new Z0.r(p10.f2077l), m10, bVar8);
-                Object objA13 = N.a(p10.f2078m, N.j, bVar8);
-                Z0.L l11 = p10.f2079n;
-                Z0.L l12 = Z0.L.f16454d;
-                return D5.a.p(objA5, objA6, objA7, oVar4, pVar2, -1, str, objA8, objA9, objA10, objA11, objA12, objA13, N.a(l11, N.f2060o, bVar8));
+                F1.t tVar = o5.f2115c;
+                F1.t tVar2 = F1.t.f6397b;
+                Object objA7 = N.a(tVar, N.f2104m, bVar8);
+                F1.p pVar2 = o5.f2116d;
+                F1.q qVar4 = o5.f2117e;
+                String str = o5.f2119g;
+                Object objA8 = N.a(new N1.o(o5.f2120h), m11, bVar8);
+                Object objA9 = N.a(o5.f2121i, N.f2105n, bVar8);
+                Object objA10 = N.a(o5.j, N.k, bVar8);
+                I1.b bVar9 = o5.k;
+                I1.b bVar10 = I1.b.f7642c;
+                Object objA11 = N.a(bVar9, N.f2110s, bVar8);
+                Object objA12 = N.a(new Z0.r(o5.f2122l), m10, bVar8);
+                Object objA13 = N.a(o5.f2123m, N.j, bVar8);
+                Z0.L l11 = o5.f2124n;
+                Z0.L l12 = Z0.L.f16463d;
+                return p143je.c.k(objA5, objA6, objA7, pVar2, qVar4, -1, str, objA8, objA9, objA10, objA11, objA12, objA13, N.a(l11, N.f2106o, bVar8));
             case 21:
                 P0.b bVar11 = (P0.b) obj;
-                X x10 = (X) obj2;
-                P p11 = x10.f2104a;
-                p037c5.a aVar = N.f2055h;
-                return D5.a.p(N.a(p11, aVar, bVar11), N.a(x10.f2105b, aVar, bVar11), N.a(x10.f2106c, aVar, bVar11), N.a(x10.f2107d, aVar, bVar11));
+                W w4 = (W) obj2;
+                O o10 = w4.f2149a;
+                p037c5.a aVar = N.f2101h;
+                return p143je.c.k(N.a(o10, aVar, bVar11), N.a(w4.f2150b, aVar, bVar11), N.a(w4.f2151c, aVar, bVar11), N.a(w4.f2152d, aVar, bVar11));
             case 22:
-                Boolean boolValueOf = Boolean.valueOf(((H) obj2).f2041a);
-                p037c5.a aVar2 = N.f2048a;
-                return D5.a.p(boolValueOf, new C0147p());
+                Boolean boolValueOf = Boolean.valueOf(((H) obj2).f2087a);
+                p037c5.a aVar2 = N.f2094a;
+                return p143je.c.k(boolValueOf, new C0116p());
             case 23:
-                return Integer.valueOf(((M1.e) obj2).f9037a);
+                return Integer.valueOf(((M1.e) obj2).f9294a);
             case 24:
-                M1.s sVar3 = (M1.s) obj2;
-                M1.r rVar2 = new M1.r(sVar3.f9065a);
-                p037c5.a aVar3 = N.f2048a;
-                return D5.a.p(rVar2, Boolean.valueOf(sVar3.f9066b));
+                M1.s sVar = (M1.s) obj2;
+                M1.r rVar2 = new M1.r(sVar.f9322a);
+                p037c5.a aVar3 = N.f2094a;
+                return p143je.c.k(rVar2, Boolean.valueOf(sVar.f9323b));
             case 25:
-                C0457q c0457q = (C0457q) obj;
+                C0495q c0495q = (C0495q) obj;
                 int iIntValue = ((Integer) obj2).intValue();
-                if (c0457q.P(iIntValue & 1, (iIntValue & 3) != 2)) {
-                    S0.m mVar2 = S0.m.f12599b;
-                    S0.p pVarB = androidx.compose.foundation.a.b(androidx.compose.foundation.layout.d.b(mVar2, 1.0f), p059de.e.n(R.color.black_alpha_85, c0457q), Z0.I.f16429a);
-                    Object objM = c0457q.M();
-                    if (objM == C0449m.f5495a) {
-                        objM = C9.d.f3464a;
-                        c0457q.i0(objM);
+                if (c0495q.P(iIntValue & 1, (iIntValue & 3) != 2)) {
+                    S0.m mVar2 = S0.m.f12646b;
+                    S0.p pVarB = androidx.compose.foundation.a.b(androidx.compose.foundation.layout.d.b(mVar2, 1.0f), io.sentry.config.a.e(R.color.black_alpha_85, c0495q), Z0.I.f16438a);
+                    Object objM = c0495q.M();
+                    if (objM == C0487m.f6177a) {
+                        objM = D9.d.f4585a;
+                        c0495q.i0(objM);
                     }
-                    S0.p pVarB2 = k1.C.b(pVarB, a10, (PointerInputEventHandler) objM);
-                    p204o1.P pD = AbstractC2003m.d(S0.c.f12575a, false);
-                    int iHashCode = Long.hashCode(c0457q.f5537T);
-                    InterfaceC0446k0 interfaceC0446k0L = c0457q.l();
-                    S0.p pVarC = S0.a.c(c0457q, pVarB2);
-                    InterfaceC2288j.f43396K0.getClass();
-                    p236q1.A a11 = C2287i.f43391b;
-                    c0457q.b0();
-                    if (c0457q.S) {
-                        c0457q.k(a11);
+                    S0.p pVarB2 = k1.C.b(pVarB, c10, (PointerInputEventHandler) objM);
+                    p204o1.P pD = AbstractC2006m.d(S0.c.f12622a, false);
+                    int iHashCode = Long.hashCode(c0495q.f6220T);
+                    InterfaceC0484k0 interfaceC0484k0L = c0495q.l();
+                    S0.p pVarC = S0.a.c(c0495q, pVarB2);
+                    InterfaceC2297j.f43869K0.getClass();
+                    p234q1.A a10 = C2296i.f43864b;
+                    c0495q.b0();
+                    if (c0495q.f6219S) {
+                        c0495q.k(a10);
                     } else {
-                        c0457q.l0();
+                        c0495q.l0();
                     }
-                    C2286h c2286h = C2287i.f43394e;
-                    C0427b.r(c0457q, c2286h, pD);
-                    C2286h c2286h2 = C2287i.f43393d;
-                    C0427b.r(c0457q, c2286h2, interfaceC0446k0L);
-                    C2286h c2286h3 = C2287i.f43395f;
-                    if (c0457q.S || !Oe.k.a(c0457q.M(), Integer.valueOf(iHashCode))) {
-                        AbstractC0978a.r(iHashCode, c0457q, iHashCode, c2286h3);
+                    C2295h c2295h = C2296i.f43867e;
+                    C0465b.r(c0495q, c2295h, pD);
+                    C2295h c2295h2 = C2296i.f43866d;
+                    C0465b.r(c0495q, c2295h2, interfaceC0484k0L);
+                    C2295h c2295h3 = C2296i.f43868f;
+                    if (c0495q.f6219S || !Qe.k.a(c0495q.M(), Integer.valueOf(iHashCode))) {
+                        AbstractC0945a.r(iHashCode, c0495q, iHashCode, c2295h3);
                     }
-                    C2286h c2286h4 = C2287i.f43392c;
-                    C0427b.r(c0457q, c2286h4, pVarC);
-                    S0.p pVarA = androidx.compose.foundation.layout.b.f18303a.a(mVar2, S0.c.f12579e);
-                    p117i0.r rVarA = AbstractC2007q.a(AbstractC1998h.g(12), S0.c.f12586n, c0457q, 54);
-                    int iHashCode2 = Long.hashCode(c0457q.f5537T);
-                    InterfaceC0446k0 interfaceC0446k0L2 = c0457q.l();
-                    S0.p pVarC2 = S0.a.c(c0457q, pVarA);
-                    c0457q.b0();
-                    if (c0457q.S) {
-                        c0457q.k(a11);
+                    C2295h c2295h4 = C2296i.f43865c;
+                    C0465b.r(c0495q, c2295h4, pVarC);
+                    S0.p pVarA = androidx.compose.foundation.layout.b.f18842a.a(mVar2, S0.c.f12626e);
+                    p120i0.r rVarA = AbstractC2010q.a(AbstractC2001h.g(12), S0.c.f12633n, c0495q, 54);
+                    int iHashCode2 = Long.hashCode(c0495q.f6220T);
+                    InterfaceC0484k0 interfaceC0484k0L2 = c0495q.l();
+                    S0.p pVarC2 = S0.a.c(c0495q, pVarA);
+                    c0495q.b0();
+                    if (c0495q.f6219S) {
+                        c0495q.k(a10);
                     } else {
-                        c0457q.l0();
+                        c0495q.l0();
                     }
-                    C0427b.r(c0457q, c2286h, rVarA);
-                    C0427b.r(c0457q, c2286h2, interfaceC0446k0L2);
-                    if (c0457q.S || !Oe.k.a(c0457q.M(), Integer.valueOf(iHashCode2))) {
-                        AbstractC0978a.r(iHashCode2, c0457q, iHashCode2, c2286h3);
+                    C0465b.r(c0495q, c2295h, rVarA);
+                    C0465b.r(c0495q, c2295h2, interfaceC0484k0L2);
+                    if (c0495q.f6219S || !Qe.k.a(c0495q.M(), Integer.valueOf(iHashCode2))) {
+                        AbstractC0945a.r(iHashCode2, c0495q, iHashCode2, c2295h3);
                     }
-                    C0427b.r(c0457q, c2286h4, pVarC2);
-                    Y4.b.e(p114he.c.Q(R.drawable.rm, c0457q, 0), null, androidx.compose.foundation.layout.d.j(mVar2, 72), null, null, 0.0f, null, c0457q, 432, ConstProp.NT_SHARE_TYPE_WHATSAPP);
-                    k0.b(p118i1.c.M(R.string.float_window_enter_guide_tip, c0457q), null, Z0.r.f16501c, p322w7.c.E(16), null, 0L, null, null, p322w7.c.E(20), 0, false, 0, 0, null, null, c0457q, 3456, 6, 130034);
-                    c0457q.p(true);
-                    c0457q.p(true);
+                    C0465b.r(c0495q, c2295h4, pVarC2);
+                    F.h.f(p143je.c.R(R.drawable.rm, c0495q, 0), null, androidx.compose.foundation.layout.d.j(mVar2, 72), null, null, 0.0f, null, c0495q, 432, ConstProp.NT_SHARE_TYPE_WHATSAPP);
+                    k0.b(p179m5.a.u(R.string.float_window_enter_guide_tip, c0495q), null, Z0.r.f16510c, U3.f.t(16), null, 0L, null, null, U3.f.t(20), 0, false, 0, 0, null, null, c0495q, 3456, 6, 130034);
+                    c0495q.p(true);
+                    c0495q.p(true);
                 } else {
-                    c0457q.S();
+                    c0495q.S();
                 }
-                return a10;
+                return c10;
             case 26:
-                String str2 = (String) obj;
-                Ce.g gVar = (Ce.g) obj2;
-                Oe.k.e(str2, "acc");
-                Oe.k.e(gVar, "element");
-                if (str2.length() == 0) {
-                    return gVar.toString();
-                }
-                return str2 + ", " + gVar;
+                ((Integer) obj2).getClass();
+                AbstractC0447z.z(C0465b.t(1), (C0495q) obj);
+                return c10;
             case 27:
-                Ce.i iVar4 = (Ce.i) obj;
-                Ce.g gVar2 = (Ce.g) obj2;
-                Oe.k.e(iVar4, "acc");
-                Oe.k.e(gVar2, "element");
-                Ce.i iVarO = iVar4.O(gVar2.getKey());
-                Ce.j jVar = Ce.j.f3513a;
-                if (iVarO == jVar) {
-                    return gVar2;
-                }
-                Ce.e eVar = Ce.e.f3512a;
-                Ce.f fVar = (Ce.f) iVarO.e0(eVar);
-                if (fVar == null) {
-                    cVar = new Ce.c(gVar2, iVarO);
-                } else {
-                    Ce.i iVarO2 = iVarO.O(eVar);
-                    if (iVarO2 == jVar) {
-                        return new Ce.c(fVar, gVar2);
-                    }
-                    cVar = new Ce.c(fVar, new Ce.c(gVar2, iVarO2));
-                }
-                return cVar;
+                ((Integer) obj2).getClass();
+                AbstractC0447z.K(C0465b.t(1), (C0495q) obj);
+                return c10;
             case 28:
                 ((Integer) obj2).getClass();
-                D9.B.z(C0427b.t(1), (C0457q) obj);
-                return a10;
+                AbstractC0447z.t(C0465b.t(1), (C0495q) obj);
+                return c10;
             default:
-                ((Integer) obj2).getClass();
-                D9.B.K(C0427b.t(1), (C0457q) obj);
-                return a10;
+                ((Integer) obj).intValue();
+                String str2 = (String) obj2;
+                int i12 = ToolbarSelectorFragment.j;
+                Qe.k.e(str2, "j");
+                return str2;
         }
     }
 
-    public /* synthetic */ J(int i10, int i11) {
-        this.f2043a = i11;
+    public /* synthetic */ J(int i7, int i10) {
+        this.f2089a = i10;
     }
 }

@@ -1,56 +1,56 @@
 package com.huawei.hms.hatool;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class v {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static m0 f26129a = new m0();
+    private static m0 f25361a = new m0();
 
-    public static void a(int i10) {
-        f26129a.a(i10);
+    public static void a(int i7) {
+        f25361a.a(i7);
     }
 
     public static void b(String str, String str2) {
         if (!b() || str == null || str2 == null) {
             return;
         }
-        f26129a.b(6, str, str2);
+        f25361a.b(6, str, str2);
     }
 
     public static void c(String str, String str2) {
         if (!c() || str == null || str2 == null) {
             return;
         }
-        f26129a.b(4, str, str2);
+        f25361a.b(4, str, str2);
     }
 
     public static void d(String str, String str2) {
         if (str == null || str2 == null) {
             return;
         }
-        f26129a.b(4, str, str2);
+        f25361a.b(4, str, str2);
     }
 
     public static void e(String str, String str2) {
         if (str == null || str2 == null) {
             return;
         }
-        f26129a.b(5, str, str2);
+        f25361a.b(5, str, str2);
     }
 
     public static void f(String str, String str2) {
         if (!d() || str == null || str2 == null) {
             return;
         }
-        f26129a.b(5, str, str2);
+        f25361a.b(5, str, str2);
     }
 
     public static void a(String str, String str2) {
         if (!a() || str == null || str2 == null) {
             return;
         }
-        f26129a.b(3, str, str2);
+        f25361a.b(3, str, str2);
     }
 
     public static void b(String str, String str2, Object... objArr) {
@@ -58,25 +58,25 @@ public class v {
     }
 
     private static boolean c() {
-        return f26129a.b(4);
+        return f25361a.b(4);
     }
 
     private static boolean d() {
-        return f26129a.b(5);
+        return f25361a.b(5);
     }
 
     public static void a(String str, String str2, Object... objArr) {
         if (!c() || str == null || str2 == null) {
             return;
         }
-        f26129a.b(4, str, String.format(str2, objArr));
+        f25361a.b(4, str, String.format(str2, objArr));
     }
 
     private static boolean b() {
-        return f26129a.b(6);
+        return f25361a.b(6);
     }
 
     private static boolean a() {
-        return f26129a.b(3);
+        return f25361a.b(3);
     }
 }

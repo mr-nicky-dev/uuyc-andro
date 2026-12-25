@@ -2,35 +2,35 @@ package androidx.window.layout.adapter.sidecar;
 
 import I3.b;
 import I3.g;
-import Oe.k;
+import Qe.k;
 import android.os.IBinder;
 import androidx.window.sidecar.SidecarDeviceState;
 import androidx.window.sidecar.SidecarInterface;
 import androidx.window.sidecar.SidecarWindowLayoutInfo;
 import java.util.WeakHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class DistinctElementSidecarCallback implements SidecarInterface.SidecarCallback {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public SidecarDeviceState f20246b;
+    public SidecarDeviceState f20797b;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final g f20248d;
+    public final g f20799d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final SidecarInterface.SidecarCallback f20249e;
+    public final SidecarInterface.SidecarCallback f20800e;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Object f20245a = new Object();
+    public final Object f20796a = new Object();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final WeakHashMap f20247c = new WeakHashMap();
+    public final WeakHashMap f20798c = new WeakHashMap();
 
     public DistinctElementSidecarCallback(g gVar, SidecarInterface.SidecarCallback sidecarCallback) {
-        this.f20248d = gVar;
-        this.f20249e = sidecarCallback;
+        this.f20799d = gVar;
+        this.f20800e = sidecarCallback;
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:12:0x001f, code lost:
@@ -47,12 +47,12 @@ public class DistinctElementSidecarCallback implements SidecarInterface.SidecarC
             if (r4 != 0) goto L3
             return
         L3:
-            java.lang.Object r0 = r3.f20245a
+            java.lang.Object r0 = r3.f20796a
             monitor-enter(r0)
-            I3.g r1 = r3.f20248d     // Catch: java.lang.Throwable -> L23
-            androidx.window.sidecar.SidecarDeviceState r2 = r3.f20246b     // Catch: java.lang.Throwable -> L23
+            I3.g r1 = r3.f20799d     // Catch: java.lang.Throwable -> L23
+            androidx.window.sidecar.SidecarDeviceState r2 = r3.f20797b     // Catch: java.lang.Throwable -> L23
             r1.getClass()     // Catch: java.lang.Throwable -> L23
-            boolean r1 = Oe.k.a(r2, r4)     // Catch: java.lang.Throwable -> L23
+            boolean r1 = Qe.k.a(r2, r4)     // Catch: java.lang.Throwable -> L23
             if (r1 == 0) goto L14
             goto L21
         L14:
@@ -69,8 +69,8 @@ public class DistinctElementSidecarCallback implements SidecarInterface.SidecarC
             r4 = move-exception
             goto L2e
         L25:
-            r3.f20246b = r4     // Catch: java.lang.Throwable -> L23
-            androidx.window.sidecar.SidecarInterface$SidecarCallback r1 = r3.f20249e     // Catch: java.lang.Throwable -> L23
+            r3.f20797b = r4     // Catch: java.lang.Throwable -> L23
+            androidx.window.sidecar.SidecarInterface$SidecarCallback r1 = r3.f20800e     // Catch: java.lang.Throwable -> L23
             r1.onDeviceStateChanged(r4)     // Catch: java.lang.Throwable -> L23
             monitor-exit(r0)     // Catch: java.lang.Throwable -> L23
             return
@@ -83,10 +83,10 @@ public class DistinctElementSidecarCallback implements SidecarInterface.SidecarC
 
     public void onWindowLayoutChanged(IBinder iBinder, SidecarWindowLayoutInfo sidecarWindowLayoutInfo) {
         boolean zB;
-        synchronized (this.f20245a) {
+        synchronized (this.f20796a) {
             try {
-                SidecarWindowLayoutInfo sidecarWindowLayoutInfo2 = (SidecarWindowLayoutInfo) this.f20247c.get(iBinder);
-                this.f20248d.getClass();
+                SidecarWindowLayoutInfo sidecarWindowLayoutInfo2 = (SidecarWindowLayoutInfo) this.f20798c.get(iBinder);
+                this.f20799d.getClass();
                 if (k.a(sidecarWindowLayoutInfo2, sidecarWindowLayoutInfo)) {
                     zB = true;
                 } else {
@@ -95,8 +95,8 @@ public class DistinctElementSidecarCallback implements SidecarInterface.SidecarC
                 if (zB) {
                     return;
                 }
-                this.f20247c.put(iBinder, sidecarWindowLayoutInfo);
-                this.f20249e.onWindowLayoutChanged(iBinder, sidecarWindowLayoutInfo);
+                this.f20798c.put(iBinder, sidecarWindowLayoutInfo);
+                this.f20800e.onWindowLayoutChanged(iBinder, sidecarWindowLayoutInfo);
             } catch (Throwable th) {
                 throw th;
             }

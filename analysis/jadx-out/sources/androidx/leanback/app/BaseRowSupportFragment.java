@@ -5,86 +5,93 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.fragment.app.Fragment;
-import androidx.leanback.widget.C1184l;
+import androidx.leanback.widget.C1216l;
 import androidx.leanback.widget.V;
 import androidx.leanback.widget.VerticalGridView;
 import androidx.leanback.widget.X;
 import java.util.ArrayList;
-import p077f3.b0;
+import p079f3.b0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 abstract class BaseRowSupportFragment extends Fragment {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public p254r8.d f19202b;
+    public p253r8.c f19742b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public VerticalGridView f19203c;
+    public VerticalGridView f19743c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public C1184l f19204d;
+    public C1216l f19744d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final V f19205e;
+    public final V f19745e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public int f19206f;
+    public int f19746f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public boolean f19207g;
+    public boolean f19747g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final C1159b f19208h;
+    public final C1191b f19748h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final C1158a f19209i;
+    public final C1190a f19749i;
 
     public BaseRowSupportFragment() {
         V v5 = new V();
-        v5.f19685i = new ArrayList();
+        v5.f20233i = new ArrayList();
         v5.j = new F(1, v5);
-        this.f19205e = v5;
-        this.f19206f = -1;
-        this.f19208h = new C1159b(this);
-        this.f19209i = new C1158a(this);
+        this.f19745e = v5;
+        this.f19746f = -1;
+        this.f19748h = new C1191b(this);
+        this.f19749i = new C1190a(this);
     }
 
-    public VerticalGridView h(View view) {
+    public VerticalGridView g(View view) {
         return (VerticalGridView) view;
     }
 
-    public abstract int i();
+    public abstract int h();
 
-    public void l() {
-        VerticalGridView verticalGridView = this.f19203c;
+    public void k() {
+        VerticalGridView verticalGridView = this.f19743c;
         if (verticalGridView != null) {
             verticalGridView.setLayoutFrozen(false);
-            this.f19203c.setAnimateChildLayout(true);
-            this.f19203c.setPruneChild(true);
-            this.f19203c.setFocusSearchDisabled(false);
-            this.f19203c.setScrollEnabled(true);
+            this.f19743c.setAnimateChildLayout(true);
+            this.f19743c.setPruneChild(true);
+            this.f19743c.setFocusSearchDisabled(false);
+            this.f19743c.setScrollEnabled(true);
         }
     }
 
-    public boolean m() {
-        VerticalGridView verticalGridView = this.f19203c;
+    public boolean l() {
+        VerticalGridView verticalGridView = this.f19743c;
         if (verticalGridView == null) {
-            this.f19207g = true;
+            this.f19747g = true;
             return false;
         }
         verticalGridView.setAnimateChildLayout(false);
-        this.f19203c.setScrollEnabled(false);
+        this.f19743c.setScrollEnabled(false);
         return true;
+    }
+
+    public final void n(p253r8.c cVar) {
+        if (this.f19742b != cVar) {
+            this.f19742b = cVar;
+            q();
+        }
     }
 
     @Override // androidx.fragment.app.Fragment
     public View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        View viewInflate = layoutInflater.inflate(i(), viewGroup, false);
-        this.f19203c = h(viewInflate);
-        if (this.f19207g) {
-            this.f19207g = false;
-            m();
+        View viewInflate = layoutInflater.inflate(h(), viewGroup, false);
+        this.f19743c = g(viewInflate);
+        if (this.f19747g) {
+            this.f19747g = false;
+            l();
         }
         return viewInflate;
     }
@@ -92,94 +99,87 @@ abstract class BaseRowSupportFragment extends Fragment {
     @Override // androidx.fragment.app.Fragment
     public void onDestroyView() {
         super.onDestroyView();
-        C1159b c1159b = this.f19208h;
-        if (c1159b.f19366a) {
-            c1159b.f19366a = false;
-            c1159b.f19367b.f19205e.f35233a.unregisterObserver(c1159b);
+        C1191b c1191b = this.f19748h;
+        if (c1191b.f19907a) {
+            c1191b.f19907a = false;
+            c1191b.f19908b.f19745e.f34289a.unregisterObserver(c1191b);
         }
-        VerticalGridView verticalGridView = this.f19203c;
+        VerticalGridView verticalGridView = this.f19743c;
         if (verticalGridView != null) {
             verticalGridView.setLayoutFrozen(false);
             verticalGridView.l0(null, true);
             verticalGridView.a0(true);
             verticalGridView.requestLayout();
-            this.f19203c = null;
+            this.f19743c = null;
         }
     }
 
     @Override // androidx.fragment.app.Fragment
     public void onSaveInstanceState(Bundle bundle) {
         super.onSaveInstanceState(bundle);
-        bundle.putInt("currentSelectedPosition", this.f19206f);
+        bundle.putInt("currentSelectedPosition", this.f19746f);
     }
 
     @Override // androidx.fragment.app.Fragment
     public void onViewCreated(View view, Bundle bundle) {
         if (bundle != null) {
-            this.f19206f = bundle.getInt("currentSelectedPosition", -1);
+            this.f19746f = bundle.getInt("currentSelectedPosition", -1);
         }
-        r();
-        this.f19203c.setOnChildViewHolderSelectedListener(this.f19209i);
+        p();
+        this.f19743c.setOnChildViewHolderSelectedListener(this.f19749i);
     }
 
-    public final void q(p254r8.d dVar) {
-        if (this.f19202b != dVar) {
-            this.f19202b = dVar;
-            t();
-        }
-    }
-
-    public final void r() {
-        if (this.f19202b == null) {
+    public final void p() {
+        if (this.f19742b == null) {
             return;
         }
-        p077f3.D adapter = this.f19203c.getAdapter();
-        V v5 = this.f19205e;
+        p079f3.D adapter = this.f19743c.getAdapter();
+        V v5 = this.f19745e;
         if (adapter != v5) {
-            this.f19203c.setAdapter(v5);
+            this.f19743c.setAdapter(v5);
         }
-        if (v5.c() == 0 && this.f19206f >= 0) {
-            C1159b c1159b = this.f19208h;
-            c1159b.f19366a = true;
-            c1159b.f19367b.f19205e.t(c1159b);
+        if (v5.a() == 0 && this.f19746f >= 0) {
+            C1191b c1191b = this.f19748h;
+            c1191b.f19907a = true;
+            c1191b.f19908b.f19745e.t(c1191b);
         } else {
-            int i10 = this.f19206f;
-            if (i10 >= 0) {
-                this.f19203c.setSelectedPosition(i10);
+            int i7 = this.f19746f;
+            if (i7 >= 0) {
+                this.f19743c.setSelectedPosition(i7);
             }
         }
     }
 
-    public void t() {
-        p254r8.d dVar = this.f19202b;
-        V v5 = this.f19205e;
+    public void q() {
+        p253r8.c cVar = this.f19742b;
+        V v5 = this.f19745e;
         F f10 = v5.j;
-        p254r8.d dVar2 = v5.f19680d;
-        if (dVar != dVar2) {
-            if (dVar2 != null) {
-                ((X) dVar2.f44611a).unregisterObserver(f10);
+        p253r8.c cVar2 = v5.f20228d;
+        if (cVar != cVar2) {
+            if (cVar2 != null) {
+                ((X) cVar2.f44865b).unregisterObserver(f10);
             }
-            v5.f19680d = dVar;
-            if (dVar == null) {
+            v5.f20228d = cVar;
+            if (cVar == null) {
                 v5.g();
             } else {
-                ((X) dVar.f44611a).registerObserver(f10);
-                boolean z = v5.f35234b;
-                v5.f19680d.getClass();
+                ((X) cVar.f44865b).registerObserver(f10);
+                boolean z = v5.f34290b;
+                v5.f20228d.getClass();
                 if (z) {
-                    v5.f19680d.getClass();
+                    v5.f20228d.getClass();
                     v5.u(false);
                 }
                 v5.g();
             }
         }
-        v5.f19682f = this.f19204d;
+        v5.f20230f = this.f19744d;
         v5.g();
-        if (this.f19203c != null) {
-            r();
+        if (this.f19743c != null) {
+            p();
         }
     }
 
-    public void k(b0 b0Var, int i10, int i11) {
+    public void j(b0 b0Var, int i7, int i10) {
     }
 }

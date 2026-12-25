@@ -1,6 +1,6 @@
 .class public Lnet/zetetic/database/sqlcipher/SQLiteCursor;
 .super Landroid/database/AbstractWindowedCursor;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -192,7 +192,7 @@
     int-to-long v3, v4
 
     .line 36
-    invoke-static {v3, v4, v2}, Li7/a;->c(JLjava/lang/String;)Landroid/database/CursorWindow;
+    invoke-static {v3, v4, v2}, Lj4/a;->c(JLjava/lang/String;)Landroid/database/CursorWindow;
 
     .line 37
     .line 38
@@ -348,7 +348,7 @@
 
     .line 108
     .line 109
-    invoke-virtual {v1, v3, v2, p1, v6}, Lnet/zetetic/database/sqlcipher/SQLiteQuery;->j(Landroid/database/CursorWindow;IIZ)I
+    invoke-virtual {v1, v3, v2, p1, v6}, Lnet/zetetic/database/sqlcipher/SQLiteQuery;->i(Landroid/database/CursorWindow;IIZ)I
 
     .line 110
     .line 111
@@ -453,7 +453,7 @@
 
     .line 159
     .line 160
-    invoke-virtual {v1, v2, v0, p1, v5}, Lnet/zetetic/database/sqlcipher/SQLiteQuery;->j(Landroid/database/CursorWindow;IIZ)I
+    invoke-virtual {v1, v2, v0, p1, v5}, Lnet/zetetic/database/sqlcipher/SQLiteQuery;->i(Landroid/database/CursorWindow;IIZ)I
     :try_end_1
     .catch Ljava/lang/RuntimeException; {:try_start_1 .. :try_end_1} :catch_1
 

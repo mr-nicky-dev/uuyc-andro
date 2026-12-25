@@ -1,34 +1,29 @@
 package A0;
 
-import Aa.C0075p;
-import Af.C0084c;
-import Af.L;
-import Af.i0;
-import E8.C0422c;
-import E8.C0424e;
-import F0.C0463t0;
-import F0.EnumC0458q0;
-import F0.InterfaceC0428b0;
+import Ca.C0256l;
+import Cf.C0260c;
+import Cf.L;
+import Cf.T;
+import Cf.i0;
+import E8.C0372b;
+import F0.C0501t0;
+import F0.EnumC0496q0;
+import F0.InterfaceC0466b0;
 import F0.L0;
-import H9.C0509a0;
-import H9.C0510b;
-import H9.J;
-import H9.V;
-import H9.q0;
-import O8.O;
-import X9.I;
-import X9.Z;
+import J9.C0554b;
+import J9.C0559d0;
+import Z9.I;
+import Z9.Z;
 import android.app.NotificationManager;
+import android.media.projection.MediaProjection;
 import android.view.View;
 import android.view.inputmethod.BaseInputConnection;
 import android.view.inputmethod.InputMethodManager;
 import androidx.camera.view.PreviewView;
-import androidx.compose.ui.platform.ComposeView;
-import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.fragment.app.FragmentContainerView;
 import androidx.fragment.app.G;
+import androidx.lifecycle.F;
 import androidx.lifecycle.S;
-import androidx.navigation.fragment.NavHostFragment;
 import com.huawei.hms.push.constant.RemoteMessageConst;
 import com.netease.uuremote.R;
 import com.remote.app.ui.activity.ScreenActivity;
@@ -40,68 +35,121 @@ import com.remote.app.ui.fragment.screen.ScreenVirtualKeyFragment;
 import com.remote.app.ui.fragment.screen.toolbar.DebugMenuFragment;
 import com.remote.app.ui.fragment.screen.toolbar.PrivacyScreenFragment;
 import com.remote.device.service.wol.WolForegroundService;
+import com.remote.room.service.ControlledForegroundService;
 import com.remote.scan.ui.ScanCodeActivity;
-import ef.C1872m;
-import ef.InterfaceC1870l;
 import java.util.HashMap;
-import p068e9.T4;
-import p236q1.AbstractC2284f;
+import p085f9.V4;
+import p104gf.C1955m;
+import p104gf.InterfaceC1953l;
+import p234q1.AbstractC2293f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class v implements Ne.a {
+public final /* synthetic */ class v implements Pe.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f1143a;
+    public final /* synthetic */ int f1141a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Object f1144b;
+    public final /* synthetic */ Object f1142b;
 
-    public /* synthetic */ v(int i10, Object obj) {
-        this.f1143a = i10;
-        this.f1144b = obj;
+    public /* synthetic */ v(int i7, Object obj) {
+        this.f1141a = i7;
+        this.f1142b = obj;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r0v39, types: [java.lang.Object, ye.h] */
-    /* JADX WARN: Type inference failed for: r0v66, types: [java.lang.Object, ye.h] */
-    /* JADX WARN: Type inference failed for: r3v0, types: [Ce.d] */
+    /* JADX WARN: Type inference failed for: r0v47, types: [Ae.i, java.lang.Object] */
+    /* JADX WARN: Type inference failed for: r0v85, types: [Ae.i, java.lang.Object] */
+    /* JADX WARN: Type inference failed for: r3v0, types: [Ee.e, java.lang.String] */
+    /* JADX WARN: Type inference failed for: r3v13 */
     /* JADX WARN: Type inference failed for: r3v14 */
-    /* JADX WARN: Type inference failed for: r3v15 */
-    /* JADX WARN: Type inference failed for: r3v3 */
-    @Override // Ne.a
+    /* JADX WARN: Type inference failed for: r3v6 */
+    @Override // Pe.a
     public final Object invoke() {
-        InterfaceC1870l interfaceC1870lW;
+        InterfaceC1953l interfaceC1953lW;
         ?? B10 = 0;
         B10 = 0;
-        switch (this.f1143a) {
+        switch (this.f1141a) {
             case 0:
-                Object systemService = ((View) ((w) this.f1144b).f1146b).getContext().getSystemService("input_method");
-                Oe.k.c(systemService, "null cannot be cast to non-null type android.view.inputmethod.InputMethodManager");
+                Object systemService = ((View) ((w) this.f1142b).f1145b).getContext().getSystemService("input_method");
+                Qe.k.c(systemService, "null cannot be cast to non-null type android.view.inputmethod.InputMethodManager");
                 return (InputMethodManager) systemService;
             case 1:
-                return new BaseInputConnection(((D) this.f1144b).f1062a, false);
+                return new BaseInputConnection(((C) this.f1142b).f1060a, false);
             case 2:
-                ((T4) this.f1144b).f33934f.invoke();
-                return p357ye.A.f48718a;
+                Ac.x xVar = (Ac.x) this.f1142b;
+                p311vc.g gVar = new p311vc.g(p140ja.i.b());
+                xVar.p(gVar);
+                return gVar;
             case 3:
-                Z4.b.j((RemoteExplorerComposeFragment) this.f1144b).s(R.id.emptyFragment, false);
-                return p357ye.A.f48718a;
+                ControlledForegroundService controlledForegroundService = (ControlledForegroundService) this.f1142b;
+                MediaProjection mediaProjection = ControlledForegroundService.f28968c;
+                Object systemService2 = controlledForegroundService.getSystemService(RemoteMessageConst.NOTIFICATION);
+                Qe.k.c(systemService2, "null cannot be cast to non-null type android.app.NotificationManager");
+                return (NotificationManager) systemService2;
             case 4:
-                F8.q qVar = (F8.q) ((p366z8.a) ((C0075p) this.f1144b).f1472g.getValue());
-                String str = (String) qVar.f5966V.b(qVar, F8.q.f5943P0[50]);
+                Af.h hVar = (Af.h) this.f1142b;
+                return Integer.valueOf(T.d(hVar, hVar.k));
+            case 5:
+                B0.i iVar = (B0.i) this.f1142b;
+                iVar.f2033D = null;
+                AbstractC2293f.n(iVar);
+                AbstractC2293f.m(iVar);
+                AbstractC2293f.l(iVar);
+                return Boolean.TRUE;
+            case 6:
+                B0.l lVar = (B0.l) this.f1142b;
+                lVar.z = null;
+                AbstractC2293f.n(lVar);
+                AbstractC2293f.m(lVar);
+                AbstractC2293f.l(lVar);
+                return Boolean.TRUE;
+            case 7:
+                ((V4) this.f1142b).f35400f.invoke();
+                return Ae.C.f1672a;
+            case 8:
+                Qf.d.m((RemoteExplorerComposeFragment) this.f1142b).s(R.id.emptyFragment, false);
+                return Ae.C.f1672a;
+            case 9:
+                return Qe.k.i((Object[]) this.f1142b);
+            case 10:
+                return ((Iterable) this.f1142b).iterator();
+            case 11:
+                ScreenDrawFragment screenDrawFragment = (ScreenDrawFragment) this.f1142b;
+                Xe.e[] eVarArr = ScreenDrawFragment.f28440n;
+                screenDrawFragment.l().o();
+                screenDrawFragment.l().f();
+                return Ae.C.f1672a;
+            case 12:
+                ScreenGuideFragment screenGuideFragment = (ScreenGuideFragment) this.f1142b;
+                Xe.e[] eVarArr2 = ScreenGuideFragment.j;
+                FragmentContainerView fragmentContainerView = ((O8.v) screenGuideFragment.f28459g.v(screenGuideFragment, ScreenGuideFragment.j[0])).f10637b;
+                G gRequireActivity = screenGuideFragment.requireActivity();
+                Qe.k.c(gRequireActivity, "null cannot be cast to non-null type com.remote.app.ui.activity.ScreenActivity");
+                return new C0559d0(fragmentContainerView, (ScreenActivity) gRequireActivity, (Z) screenGuideFragment.f28460h.getValue());
+            case 13:
+                ScreenToolbarFragment screenToolbarFragment = (ScreenToolbarFragment) this.f1142b;
+                Xe.e[] eVarArr3 = ScreenToolbarFragment.f28516n;
+                screenToolbarFragment.D(true);
+                return Ae.C.f1672a;
+            case 14:
+                return p086fb.a.v(((ScreenVirtualKeyFragment) this.f1142b).h().Y());
+            case 15:
+                F8.q qVar = (F8.q) ((p369z8.a) ((C0256l) this.f1142b).f3726g.getValue());
+                String str = (String) qVar.f6649V.b(qVar, F8.q.f6625P0[50]);
                 if (str != null) {
-                    Bf.s sVar = da.h.f32575a;
+                    Df.s sVar = fa.h.f36221a;
                     try {
                         if (str.length() != 0) {
-                            Bf.s sVar2 = da.h.f32575a;
+                            Df.s sVar2 = fa.h.f36221a;
                             sVar2.getClass();
-                            i0 i0Var = i0.f1636a;
-                            B10 = sVar2.b(Of.l.K(new Af.B(new C0084c(L.f1579a), 0)), str);
+                            i0 i0Var = i0.f3915a;
+                            B10 = sVar2.b(Y4.b.A(new Cf.B(new C0260c(L.f3858a), 0)), str);
                             break;
                         }
                     } catch (Exception e5) {
-                        p257rb.a.c("JsonIO", str, e5);
+                        p284tb.a.c("JsonIO", str, e5);
                     }
                     HashMap map = (HashMap) B10;
                     if (map != null) {
@@ -109,146 +157,82 @@ public final /* synthetic */ class v implements Ne.a {
                     }
                 }
                 return new HashMap();
-            case 5:
-                B0.i iVar = (B0.i) this.f1144b;
-                iVar.f1987D = null;
-                AbstractC2284f.n(iVar);
-                AbstractC2284f.m(iVar);
-                AbstractC2284f.l(iVar);
-                return Boolean.TRUE;
-            case 6:
-                B0.l lVar = (B0.l) this.f1144b;
-                lVar.z = null;
-                AbstractC2284f.n(lVar);
-                AbstractC2284f.m(lVar);
-                AbstractC2284f.l(lVar);
-                return Boolean.TRUE;
-            case 7:
-                ScreenDrawFragment screenDrawFragment = (ScreenDrawFragment) this.f1144b;
-                Ve.e[] eVarArr = ScreenDrawFragment.f29224n;
-                screenDrawFragment.m().o();
-                screenDrawFragment.m().f();
-                return p357ye.A.f48718a;
-            case 8:
-                ScreenGuideFragment screenGuideFragment = (ScreenGuideFragment) this.f1144b;
-                Ve.e[] eVarArr2 = ScreenGuideFragment.j;
-                FragmentContainerView fragmentContainerView = ((O8.v) screenGuideFragment.f29243g.z(screenGuideFragment, ScreenGuideFragment.j[0])).f10559b;
-                G gRequireActivity = screenGuideFragment.requireActivity();
-                Oe.k.c(gRequireActivity, "null cannot be cast to non-null type com.remote.app.ui.activity.ScreenActivity");
-                return new C0509a0(fragmentContainerView, (ScreenActivity) gRequireActivity, (Z) screenGuideFragment.f29244h.getValue());
-            case 9:
-                ScreenToolbarFragment screenToolbarFragment = (ScreenToolbarFragment) this.f1144b;
-                Ve.e[] eVarArr3 = ScreenToolbarFragment.f29300n;
-                screenToolbarFragment.D(true);
-                return p357ye.A.f48718a;
-            case 10:
-                return p118i1.c.F(((ScreenVirtualKeyFragment) this.f1144b).i().Y());
-            case 11:
-                WolForegroundService wolForegroundService = (WolForegroundService) this.f1144b;
-                boolean z = WolForegroundService.f29473e;
-                Object systemService2 = wolForegroundService.getSystemService(RemoteMessageConst.NOTIFICATION);
-                Oe.k.c(systemService2, "null cannot be cast to non-null type android.app.NotificationManager");
-                return (NotificationManager) systemService2;
-            case 12:
-                ScanCodeActivity scanCodeActivity = (ScanCodeActivity) this.f1144b;
-                int i10 = ScanCodeActivity.f29758T;
+            case 16:
+                WolForegroundService wolForegroundService = (WolForegroundService) this.f1142b;
+                boolean z = WolForegroundService.f28689e;
+                Object systemService3 = wolForegroundService.getSystemService(RemoteMessageConst.NOTIFICATION);
+                Qe.k.c(systemService3, "null cannot be cast to non-null type android.app.NotificationManager");
+                return (NotificationManager) systemService3;
+            case 17:
+                ScanCodeActivity scanCodeActivity = (ScanCodeActivity) this.f1142b;
+                int i7 = ScanCodeActivity.f28972T;
                 return new S5.b(scanCodeActivity);
-            case 13:
-                return (PreviewView) this.f1144b;
-            case 14:
-                Ac.e eVar = (Ac.e) this.f1144b;
-                p295u8.a aVar = jg.a.f39813b;
+            case 18:
+                return (PreviewView) this.f1142b;
+            case 19:
+                InterfaceC0466b0 interfaceC0466b0 = ((E0.a) this.f1142b).f4878h;
+                ((L0) interfaceC0466b0).setValue(Boolean.valueOf(true ^ ((Boolean) ((L0) interfaceC0466b0).getValue()).booleanValue()));
+                return Ae.C.f1672a;
+            case 20:
+                AbstractC2293f.l((E0.b) this.f1142b);
+                return Ae.C.f1672a;
+            case 21:
+                Z z2 = (Z) ((DebugMenuFragment) this.f1142b).j.getValue();
+                if (!z2.Y().b()) {
+                    p179m5.d.X(S.l(z2), new I(z2, B10, 5));
+                }
+                return Ae.C.f1672a;
+            case 22:
+                return Integer.valueOf(((p074ef.a) this.f1142b).size());
+            case 23:
+                PrivacyScreenFragment privacyScreenFragment = (PrivacyScreenFragment) this.f1142b;
+                int i10 = PrivacyScreenFragment.k;
+                if (U3.f.G(privacyScreenFragment.x().Y(), p155kc.a.f40345T)) {
+                    p129ic.a.f37939a.d(new S8.A());
+                } else {
+                    AbstractC0055b.s(p129ic.a.f37939a);
+                }
+                return Ae.C.f1672a;
+            case 24:
+                Cc.e eVar = (Cc.e) this.f1142b;
+                p296u8.a aVar = lg.a.f41117b;
                 if (aVar == null) {
                     throw new IllegalStateException("KoinApplication has not been started");
                 }
-                ((Fd.a) ((sg.a) aVar.f46998d).f46145d.c(Oe.w.a(Fd.a.class), null, null)).j(new G7.e(eVar.f1510a, null, null, 30));
-                return p357ye.A.f48718a;
-            case 15:
-                Z z2 = (Z) ((DebugMenuFragment) this.f1144b).j.getValue();
-                if (!z2.Y().b()) {
-                    p114he.c.I(S.l(z2), new I(z2, B10, 5));
-                }
-                return p357ye.A.f48718a;
-            case 16:
-                return Integer.valueOf(((p046cf.a) this.f1144b).size());
-            case 17:
-                PrivacyScreenFragment privacyScreenFragment = (PrivacyScreenFragment) this.f1144b;
-                int i11 = PrivacyScreenFragment.k;
-                if (p179m5.a.H(privacyScreenFragment.x().Y(), p129ic.a.f37659T)) {
-                    p099gc.a.f36689a.d(new S8.A());
-                } else {
-                    AbstractC0055b.s(p099gc.a.f36689a);
-                }
-                return p357ye.A.f48718a;
-            case 18:
-                InterfaceC0428b0 interfaceC0428b0 = ((E0.a) this.f1144b).f4935h;
-                ((L0) interfaceC0428b0).setValue(Boolean.valueOf(true ^ ((Boolean) ((L0) interfaceC0428b0).getValue()).booleanValue()));
-                return p357ye.A.f48718a;
-            case 19:
-                AbstractC2284f.l((E0.b) this.f1144b);
-                return p357ye.A.f48718a;
-            case 20:
-                C0463t0 c0463t0 = (C0463t0) this.f1144b;
-                synchronized (c0463t0.f5595b) {
-                    interfaceC1870lW = c0463t0.w();
-                    if (((EnumC0458q0) c0463t0.f5611t.getValue()).compareTo(EnumC0458q0.f5563b) <= 0) {
-                        throw ef.D.a("Recomposer shutdown; frame clock awaiter will never resume", c0463t0.f5597d);
+                ((Hd.a) ((ug.a) aVar.f47156d).f47605d.c(Qe.w.a(Hd.a.class), null, null)).i(new G7.e(eVar.f3789a, B10, B10, 30));
+                return Ae.C.f1672a;
+            case 25:
+                C0501t0 c0501t0 = (C0501t0) this.f1142b;
+                synchronized (c0501t0.f6278b) {
+                    interfaceC1953lW = c0501t0.w();
+                    if (((EnumC0496q0) c0501t0.f6294t.getValue()).compareTo(EnumC0496q0.f6246b) <= 0) {
+                        throw p104gf.D.a("Recomposer shutdown; frame clock awaiter will never resume", c0501t0.f6280d);
                     }
                 }
-                if (interfaceC1870lW != null) {
-                    ((C1872m) interfaceC1870lW).resumeWith(p357ye.A.f48718a);
+                if (interfaceC1953lW != null) {
+                    ((C1955m) interfaceC1953lW).resumeWith(Ae.C.f1672a);
                 }
-                return p357ye.A.f48718a;
-            case 21:
-                C0424e c0424e = (C0424e) this.f1144b;
-                p179m5.b.L(c0424e.f16613c, new C0422c(c0424e, B10, 2));
-                return p357ye.A.f48718a;
-            case 22:
-                ((p047d.i) this.f1144b).a(Yf.a.d(p089g.e.f36063a));
-                return p357ye.A.f48718a;
-            case 23:
-                p353y8.o oVar = (p353y8.o) this.f1144b;
-                return AbstractC0055b.k(oVar.f48434e, oVar.f48435f);
-            case 24:
-                C0510b c0510b = (C0510b) this.f1144b;
-                androidx.lifecycle.F f10 = c0510b.f7229e.f15501h1;
-                Oe.k.c(f10, "null cannot be cast to non-null type androidx.lifecycle.MutableLiveData<kotlin.Boolean>");
-                f10.k(Boolean.FALSE);
-                com.remote.app.ui.view.c cVar = c0510b.f7230f;
-                if (cVar != null) {
-                    cVar.a();
-                }
-                return p357ye.A.f48718a;
-            case 25:
-                J j = (J) this.f1144b;
-                Cc.d dVar = j.f7163e;
-                ConstraintLayout constraintLayout = dVar.f3499b;
-                ConstraintLayout constraintLayout2 = (ConstraintLayout) dVar.f3502e;
-                boolean z10 = constraintLayout.getVisibility() == 0 && constraintLayout2.getVisibility() == 0;
-                p025ba.n.n(dVar.f3499b);
-                p025ba.n.n(constraintLayout2);
-                if (z10) {
-                    T9.k kVarB0 = j.f7164f.b0();
-                    kVarB0.getClass();
-                    kVarB0.f13116f = System.currentTimeMillis();
-                    kVarB0.f13115e = -1L;
-                }
-                return p357ye.A.f48718a;
+                return Ae.C.f1672a;
             case 26:
-                return new p309v8.b(((H9.L) this.f1144b).f7171d);
+                E8.c cVar = (E8.c) this.f1142b;
+                p221p4.g.y(cVar.f21129c, new C0372b(cVar, B10, 2));
+                return Ae.C.f1672a;
             case 27:
-                View viewInflate = ((V) this.f1144b).f7201e.inflate();
-                ComposeView composeView = (ComposeView) p179m5.a.u(viewInflate, R.id.composeView);
-                if (composeView != null) {
-                    return new O((ConstraintLayout) viewInflate, composeView);
-                }
-                throw new NullPointerException("Missing required view with ID: ".concat(viewInflate.getResources().getResourceName(R.id.composeView)));
+                p354y8.o oVar = (p354y8.o) this.f1142b;
+                return AbstractC0055b.k(oVar.f48954e, oVar.f48955f);
             case 28:
-                return ((NavHostFragment) ((C0509a0) this.f1144b).f7224d.getFragment()).h();
+                ((p047d.i) this.f1142b).a(p086fb.a.b(p090g.e.f36278a));
+                return Ae.C.f1672a;
             default:
-                q0 q0Var = (q0) this.f1144b;
-                q0Var.f7310f.startAnimation(q0Var.f7316n);
-                return p357ye.A.f48718a;
+                C0554b c0554b = (C0554b) this.f1142b;
+                F f10 = c0554b.f8412e.f16796h1;
+                Qe.k.c(f10, "null cannot be cast to non-null type androidx.lifecycle.MutableLiveData<kotlin.Boolean>");
+                f10.k(Boolean.FALSE);
+                com.remote.app.ui.view.c cVar2 = c0554b.f8413f;
+                if (cVar2 != null) {
+                    cVar2.a();
+                }
+                return Ae.C.f1672a;
         }
     }
 }

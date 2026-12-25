@@ -1,6 +1,6 @@
 package A2;
 
-import B.RunnableC0126u;
+import B.RunnableC0095u;
 import android.app.Application;
 import android.app.job.JobParameters;
 import android.content.Context;
@@ -17,7 +17,7 @@ import androidx.appcompat.widget.AppCompatTextView;
 import java.util.List;
 import java.util.concurrent.Executor;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class i {
     public static Handler a(Looper looper) {
@@ -46,7 +46,7 @@ public abstract class i {
 
     public static String g() {
         String processName = Application.getProcessName();
-        Oe.k.d(processName, "getProcessName()");
+        Qe.k.d(processName, "getProcessName()");
         return processName;
     }
 
@@ -82,12 +82,12 @@ public abstract class i {
         return ((Icon) obj).getUri();
     }
 
-    public static boolean p(Handler handler, RunnableC0126u runnableC0126u, long j) {
-        return handler.postDelayed(runnableC0126u, "retry_token", j);
+    public static boolean p(Handler handler, RunnableC0095u runnableC0095u, long j) {
+        return handler.postDelayed(runnableC0095u, "retry_token", j);
     }
 
-    public static void q(TextView textView, int i10) {
-        textView.setFirstBaselineToTopHeight(i10);
+    public static void q(TextView textView, int i7) {
+        textView.setFirstBaselineToTopHeight(i7);
     }
 
     public static boolean r(ViewConfiguration viewConfiguration) {

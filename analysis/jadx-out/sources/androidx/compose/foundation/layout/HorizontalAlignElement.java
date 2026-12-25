@@ -2,25 +2,25 @@ package androidx.compose.foundation.layout;
 
 import S0.f;
 import S0.o;
-import p117i0.C2015z;
-import p236q1.AbstractC2278a0;
+import p120i0.C2018z;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class HorizontalAlignElement extends AbstractC2278a0 {
+public final class HorizontalAlignElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final f f18282b;
+    public final f f18821b;
 
     public HorizontalAlignElement(f fVar) {
-        this.f18282b = fVar;
+        this.f18821b = fVar;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        C2015z c2015z = new C2015z();
-        c2015z.f37368o = this.f18282b;
-        return c2015z;
+        C2018z c2018z = new C2018z();
+        c2018z.f37652o = this.f18821b;
+        return c2018z;
     }
 
     public final boolean equals(Object obj) {
@@ -31,15 +31,15 @@ public final class HorizontalAlignElement extends AbstractC2278a0 {
         if (horizontalAlignElement == null) {
             return false;
         }
-        return this.f18282b.equals(horizontalAlignElement.f18282b);
+        return this.f18821b.equals(horizontalAlignElement.f18821b);
     }
 
     public final int hashCode() {
-        return Float.hashCode(this.f18282b.f12590a);
+        return Float.hashCode(this.f18821b.f12637a);
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        ((C2015z) oVar).f37368o = this.f18282b;
+        ((C2018z) oVar).f37652o = this.f18821b;
     }
 }

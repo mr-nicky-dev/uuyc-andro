@@ -9,14 +9,14 @@ import java.util.Set;
 import java.util.TreeMap;
 import java.util.TreeSet;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class jn {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final Comparator f31976a = new a();
+    private static final Comparator f31196a = new a();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a implements Comparator {
         private a() {
         }
@@ -52,11 +52,11 @@ public final class jn {
         return b10 < b4 ? 1 : 0;
     }
 
-    public static int a(int i10, int i11) {
-        if (i10 < i11) {
+    public static int a(int i7, int i10) {
+        if (i7 < i10) {
             return -1;
         }
-        return i11 < i10 ? 1 : 0;
+        return i10 < i7 ? 1 : 0;
     }
 
     public static int a(long j, long j10) {
@@ -86,8 +86,8 @@ public final class jn {
         if (iA != 0) {
             return iA;
         }
-        for (int i10 = 0; i10 < bArr.length; i10++) {
-            int iA2 = a(bArr[i10], bArr2[i10]);
+        for (int i7 = 0; i7 < bArr.length; i7++) {
+            int iA2 = a(bArr[i7], bArr2[i7]);
             if (iA2 != 0) {
                 return iA2;
             }
@@ -104,8 +104,8 @@ public final class jn {
         if (iA != 0) {
             return iA;
         }
-        for (int i10 = 0; i10 < list.size(); i10++) {
-            int iCompare = f31976a.compare(list.get(i10), list2.get(i10));
+        for (int i7 = 0; i7 < list.size(); i7++) {
+            int iCompare = f31196a.compare(list.get(i7), list2.get(i7));
             if (iCompare != 0) {
                 return iCompare;
             }
@@ -118,7 +118,7 @@ public final class jn {
         if (iA != 0) {
             return iA;
         }
-        Comparator comparator = f31976a;
+        Comparator comparator = f31196a;
         TreeSet treeSet = new TreeSet(comparator);
         treeSet.addAll(set);
         TreeSet treeSet2 = new TreeSet(comparator);
@@ -126,7 +126,7 @@ public final class jn {
         Iterator it = treeSet.iterator();
         Iterator it2 = treeSet2.iterator();
         while (it.hasNext() && it2.hasNext()) {
-            int iCompare = f31976a.compare(it.next(), it2.next());
+            int iCompare = f31196a.compare(it.next(), it2.next());
             if (iCompare != 0) {
                 return iCompare;
             }
@@ -139,7 +139,7 @@ public final class jn {
         if (iA != 0) {
             return iA;
         }
-        Comparator comparator = f31976a;
+        Comparator comparator = f31196a;
         TreeMap treeMap = new TreeMap(comparator);
         treeMap.putAll(map);
         Iterator it = treeMap.entrySet().iterator();
@@ -149,7 +149,7 @@ public final class jn {
         while (it.hasNext() && it2.hasNext()) {
             Map.Entry entry = (Map.Entry) it.next();
             Map.Entry entry2 = (Map.Entry) it2.next();
-            Comparator comparator2 = f31976a;
+            Comparator comparator2 = f31196a;
             int iCompare = comparator2.compare(entry.getKey(), entry2.getKey());
             if (iCompare != 0) {
                 return iCompare;
@@ -166,14 +166,14 @@ public final class jn {
         byte[] bArrArray = byteBuffer.array();
         int iArrayOffset = byteBuffer.arrayOffset();
         int iLimit = byteBuffer.limit();
-        int i10 = iLimit - iArrayOffset > 128 ? iArrayOffset + 128 : iLimit;
-        for (int i11 = iArrayOffset; i11 < i10; i11++) {
-            if (i11 > iArrayOffset) {
+        int i7 = iLimit - iArrayOffset > 128 ? iArrayOffset + 128 : iLimit;
+        for (int i10 = iArrayOffset; i10 < i7; i10++) {
+            if (i10 > iArrayOffset) {
                 sb2.append(" ");
             }
-            sb2.append(a(bArrArray[i11]));
+            sb2.append(a(bArrArray[i10]));
         }
-        if (iLimit != i10) {
+        if (iLimit != i7) {
             sb2.append("...");
         }
     }
@@ -183,8 +183,8 @@ public final class jn {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static byte[] m732a(ByteBuffer byteBuffer) {
-        if (m731a(byteBuffer)) {
+    public static byte[] m731a(ByteBuffer byteBuffer) {
+        if (m730a(byteBuffer)) {
             return byteBuffer.array();
         }
         byte[] bArr = new byte[byteBuffer.remaining()];
@@ -193,17 +193,17 @@ public final class jn {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m731a(ByteBuffer byteBuffer) {
+    public static boolean m730a(ByteBuffer byteBuffer) {
         return byteBuffer.hasArray() && byteBuffer.position() == 0 && byteBuffer.arrayOffset() == 0 && byteBuffer.remaining() == byteBuffer.capacity();
     }
 
-    public static int a(ByteBuffer byteBuffer, byte[] bArr, int i10) {
+    public static int a(ByteBuffer byteBuffer, byte[] bArr, int i7) {
         int iRemaining = byteBuffer.remaining();
-        System.arraycopy(byteBuffer.array(), byteBuffer.position() + byteBuffer.arrayOffset(), bArr, i10, iRemaining);
+        System.arraycopy(byteBuffer.array(), byteBuffer.position() + byteBuffer.arrayOffset(), bArr, i7, iRemaining);
         return iRemaining;
     }
 
     public static ByteBuffer a(ByteBuffer byteBuffer) {
-        return m731a(byteBuffer) ? byteBuffer : ByteBuffer.wrap(m732a(byteBuffer));
+        return m730a(byteBuffer) ? byteBuffer : ByteBuffer.wrap(m731a(byteBuffer));
     }
 }

@@ -1,12 +1,11 @@
 package com.meizu.cloud.pushsdk.handler.a.c;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.os.Parcel;
 import android.os.Parcelable;
 import com.meizu.cloud.pushinternal.DebugLogger;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class a implements Parcelable {
@@ -19,33 +18,33 @@ public class a implements Parcelable {
 
         @Override // android.os.Parcelable.Creator
         /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-        public a[] newArray(int i10) {
-            return new a[i10];
+        public a[] newArray(int i7) {
+            return new a[i7];
         }
     };
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f26996a;
+    private int f26225a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private int f26997b;
+    private int f26226b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private int f26998c;
+    private int f26227c;
 
     public a() {
     }
 
     public int a() {
-        return this.f26996a;
+        return this.f26225a;
     }
 
-    public void b(int i10) {
-        this.f26997b = i10;
+    public void b(int i7) {
+        this.f26226b = i7;
     }
 
-    public void c(int i10) {
-        this.f26998c = i10;
+    public void c(int i7) {
+        this.f26227c = i7;
     }
 
     @Override // android.os.Parcelable
@@ -55,24 +54,24 @@ public class a implements Parcelable {
 
     public String toString() {
         StringBuilder sb2 = new StringBuilder("Control{pushType=");
-        sb2.append(this.f26996a);
+        sb2.append(this.f26225a);
         sb2.append(", cached=");
-        sb2.append(this.f26997b);
+        sb2.append(this.f26226b);
         sb2.append(", cacheNum=");
-        return AbstractC0978a.n(sb2, this.f26998c, '}');
+        return AbstractC0945a.n(sb2, this.f26227c, '}');
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
-        parcel.writeInt(this.f26996a);
-        parcel.writeInt(this.f26997b);
-        parcel.writeInt(this.f26998c);
+    public void writeToParcel(Parcel parcel, int i7) {
+        parcel.writeInt(this.f26225a);
+        parcel.writeInt(this.f26226b);
+        parcel.writeInt(this.f26227c);
     }
 
     public a(Parcel parcel) {
-        this.f26996a = parcel.readInt();
-        this.f26997b = parcel.readInt();
-        this.f26998c = parcel.readInt();
+        this.f26225a = parcel.readInt();
+        this.f26226b = parcel.readInt();
+        this.f26227c = parcel.readInt();
     }
 
     public static a a(JSONObject jSONObject) {
@@ -93,12 +92,12 @@ public class a implements Parcelable {
             }
             return aVar;
         } catch (JSONException e5) {
-            c0.t(e5, new StringBuilder(" parse control message error "), "ctl");
+            com.meizu.cloud.pushsdk.handler.e.v(e5, new StringBuilder(" parse control message error "), "ctl");
             return aVar;
         }
     }
 
-    public void a(int i10) {
-        this.f26996a = i10;
+    public void a(int i7) {
+        this.f26225a = i7;
     }
 }

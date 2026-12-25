@@ -2,39 +2,39 @@ package com.xiaomi.push;
 
 import A0.AbstractC0055b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class kh {
     public int a() {
         return 0;
     }
 
-    public abstract int a(byte[] bArr, int i10, int i11);
+    public abstract int a(byte[] bArr, int i7, int i10);
 
     /* JADX INFO: renamed from: a */
-    public abstract void mo749a(byte[] bArr, int i10, int i11);
+    public abstract void mo748a(byte[] bArr, int i7, int i10);
 
     public int b() {
         return -1;
     }
 
-    public void a(int i10) {
+    public void a(int i7) {
     }
 
-    public int b(byte[] bArr, int i10, int i11) throws ki {
-        int i12 = 0;
-        while (i12 < i11) {
-            int iA = a(bArr, i10 + i12, i11 - i12);
+    public int b(byte[] bArr, int i7, int i10) throws ki {
+        int i11 = 0;
+        while (i11 < i10) {
+            int iA = a(bArr, i7 + i11, i10 - i11);
             if (iA <= 0) {
-                throw new ki(AbstractC0055b.j(i11, i12, "Cannot read. Remote side has closed. Tried to read ", " bytes, but only got ", " bytes."));
+                throw new ki(AbstractC0055b.j(i10, i11, "Cannot read. Remote side has closed. Tried to read ", " bytes, but only got ", " bytes."));
             }
-            i12 += iA;
+            i11 += iA;
         }
-        return i12;
+        return i11;
     }
 
     /* JADX INFO: renamed from: a */
-    public byte[] mo750a() {
+    public byte[] mo749a() {
         return null;
     }
 }

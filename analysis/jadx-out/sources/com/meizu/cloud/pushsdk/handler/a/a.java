@@ -17,47 +17,47 @@ import org.json.JSONObject;
 public abstract class a<T> implements com.meizu.cloud.pushsdk.handler.c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private com.meizu.cloud.pushsdk.handler.a f26987a;
+    private com.meizu.cloud.pushsdk.handler.a f26216a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Context f26988b;
+    private Context f26217b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private SparseArray<String> f26989c;
+    private SparseArray<String> f26218c;
 
     public a(Context context, com.meizu.cloud.pushsdk.handler.a aVar) {
         if (context == null) {
             throw new IllegalArgumentException("Context must not be null.");
         }
-        this.f26988b = context.getApplicationContext();
-        this.f26987a = aVar;
+        this.f26217b = context.getApplicationContext();
+        this.f26216a = aVar;
         SparseArray<String> sparseArray = new SparseArray<>();
-        this.f26989c = sparseArray;
+        this.f26218c = sparseArray;
         sparseArray.put(2, "MESSAGE_TYPE_PUSH_SERVICE_V2");
-        this.f26989c.put(4, "MESSAGE_TYPE_PUSH_SERVICE_V3");
-        this.f26989c.put(16, "MESSAGE_TYPE_REGISTER");
-        this.f26989c.put(32, "MESSAGE_TYPE_UNREGISTER");
-        this.f26989c.put(8, "MESSAGE_TYPE_THROUGH");
-        this.f26989c.put(64, "MESSAGE_TYPE_NOTIFICATION_CLICK");
-        this.f26989c.put(128, "MESSAGE_TYPE_NOTIFICATION_DELETE");
-        this.f26989c.put(256, "MESSAGE_TYPE_PUSH_SWITCH_STATUS");
-        this.f26989c.put(WXMediaMessage.TITLE_LENGTH_LIMIT, "MESSAGE_TYPE_PUSH_REGISTER_STATUS");
-        this.f26989c.put(2048, "MESSAGE_TYPE_PUSH_SUBTAGS_STATUS");
-        this.f26989c.put(1024, "MESSAGE_TYPE_PUSH_UNREGISTER_STATUS");
-        this.f26989c.put(4096, "MESSAGE_TYPE_PUSH_SUBALIAS_STATUS");
-        this.f26989c.put(8192, "MESSAGE_TYPE_SCHEDULE_NOTIFICATION");
-        this.f26989c.put(16384, "MESSAGE_TYPE_RECEIVE_NOTIFY_MESSAGE");
-        this.f26989c.put(32768, "MESSAGE_TYPE_NOTIFICATION_STATE");
-        this.f26989c.put(WXMediaMessage.THUMB_LENGTH_LIMIT, "MESSAGE_TYPE_UPLOAD_FILE_LOG");
-        this.f26989c.put(WXMediaMessage.MINI_PROGRAM__THUMB_LENGHT, "MESSAGE_TYPE_NOTIFICATION_ARRIVED");
-        this.f26989c.put(WXMediaMessage.NATIVE_GAME__THUMB_LIMIT, "MESSAGE_TYPE_NOTIFICATION_WITHDRAW");
-        this.f26989c.put(524288, "MESSAGE_TYPE_BRIGHT_NOTIFICATION");
-        this.f26989c.put(1048576, "MESSAGE_TYPE_NOTIFICATION_CLOSE");
+        this.f26218c.put(4, "MESSAGE_TYPE_PUSH_SERVICE_V3");
+        this.f26218c.put(16, "MESSAGE_TYPE_REGISTER");
+        this.f26218c.put(32, "MESSAGE_TYPE_UNREGISTER");
+        this.f26218c.put(8, "MESSAGE_TYPE_THROUGH");
+        this.f26218c.put(64, "MESSAGE_TYPE_NOTIFICATION_CLICK");
+        this.f26218c.put(128, "MESSAGE_TYPE_NOTIFICATION_DELETE");
+        this.f26218c.put(256, "MESSAGE_TYPE_PUSH_SWITCH_STATUS");
+        this.f26218c.put(WXMediaMessage.TITLE_LENGTH_LIMIT, "MESSAGE_TYPE_PUSH_REGISTER_STATUS");
+        this.f26218c.put(2048, "MESSAGE_TYPE_PUSH_SUBTAGS_STATUS");
+        this.f26218c.put(1024, "MESSAGE_TYPE_PUSH_UNREGISTER_STATUS");
+        this.f26218c.put(4096, "MESSAGE_TYPE_PUSH_SUBALIAS_STATUS");
+        this.f26218c.put(8192, "MESSAGE_TYPE_SCHEDULE_NOTIFICATION");
+        this.f26218c.put(16384, "MESSAGE_TYPE_RECEIVE_NOTIFY_MESSAGE");
+        this.f26218c.put(32768, "MESSAGE_TYPE_NOTIFICATION_STATE");
+        this.f26218c.put(WXMediaMessage.THUMB_LENGTH_LIMIT, "MESSAGE_TYPE_UPLOAD_FILE_LOG");
+        this.f26218c.put(WXMediaMessage.MINI_PROGRAM__THUMB_LENGHT, "MESSAGE_TYPE_NOTIFICATION_ARRIVED");
+        this.f26218c.put(WXMediaMessage.NATIVE_GAME__THUMB_LIMIT, "MESSAGE_TYPE_NOTIFICATION_WITHDRAW");
+        this.f26218c.put(524288, "MESSAGE_TYPE_BRIGHT_NOTIFICATION");
+        this.f26218c.put(1048576, "MESSAGE_TYPE_NOTIFICATION_CLOSE");
     }
 
     private String e() {
         String strB = null;
-        for (int i10 = 0; i10 < 2; i10++) {
+        for (int i7 = 0; i7 < 2; i7++) {
             strB = b();
             if (!TextUtils.isEmpty(strB)) {
                 return strB;
@@ -77,7 +77,7 @@ public abstract class a<T> implements com.meizu.cloud.pushsdk.handler.c {
     }
 
     public com.meizu.cloud.pushsdk.handler.a c() {
-        return this.f26987a;
+        return this.f26216a;
     }
 
     public abstract T c(Intent intent);
@@ -117,8 +117,8 @@ public abstract class a<T> implements com.meizu.cloud.pushsdk.handler.c {
         return intent.getStringExtra("method");
     }
 
-    private String a(int i10) {
-        return this.f26989c.get(i10);
+    private String a(int i7) {
+        return this.f26218c.get(i7);
     }
 
     public String b(String str) {
@@ -144,7 +144,7 @@ public abstract class a<T> implements com.meizu.cloud.pushsdk.handler.c {
     }
 
     public Context d() {
-        return this.f26988b;
+        return this.f26217b;
     }
 
     public String e(Intent intent) {
@@ -208,7 +208,7 @@ public abstract class a<T> implements com.meizu.cloud.pushsdk.handler.c {
             if (MzSystemUtils.isRunningProcess(d(), messageV3.getUploadDataPackageName())) {
                 DebugLogger.i("AbstractMessageHandler", "send notification arrived message to " + messageV3.getUploadDataPackageName());
                 Intent intent = new Intent();
-                if (MinSdkChecker.isSupportTransmitMessageValue(this.f26988b, messageV3.getUploadDataPackageName())) {
+                if (MinSdkChecker.isSupportTransmitMessageValue(this.f26217b, messageV3.getUploadDataPackageName())) {
                     intent.putExtra(PushConstants.MZ_MESSAGE_VALUE, com.meizu.cloud.pushsdk.handler.d.a(messageV3));
                 } else {
                     intent.putExtra(PushConstants.MZ_PUSH_PRIVATE_MESSAGE, messageV3);
@@ -222,18 +222,18 @@ public abstract class a<T> implements com.meizu.cloud.pushsdk.handler.c {
     public void b(T t10) {
     }
 
-    public boolean a(int i10, String str) {
+    public boolean a(int i7, String str) {
         boolean zH;
-        if (i10 == 0) {
+        if (i7 == 0) {
             zH = com.meizu.cloud.pushsdk.util.b.e(d(), str);
         } else {
             zH = true;
-            if (i10 == 1) {
+            if (i7 == 1) {
                 zH = com.meizu.cloud.pushsdk.util.b.h(d(), str);
             }
         }
         StringBuilder sbO = H.b.o(str);
-        sbO.append(i10 == 0 ? " canNotificationMessage " : " canThroughMessage ");
+        sbO.append(i7 == 0 ? " canNotificationMessage " : " canThroughMessage ");
         sbO.append(zH);
         DebugLogger.i("AbstractMessageHandler", sbO.toString());
         return zH;

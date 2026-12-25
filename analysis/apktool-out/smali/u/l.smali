@@ -1,6 +1,6 @@
 .class public final synthetic Lu/l;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LS1/j;
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public o(LS1/i;)Ljava/lang/Object;
+.method public j(LS1/i;)Ljava/lang/Object;
     .locals 5
 
     .line 1
@@ -61,7 +61,7 @@
 
     .line 11
     .line 12
-    const/16 v3, 0x18
+    const/16 v3, 0x17
 
     .line 13
     .line 14
@@ -117,7 +117,7 @@
 
     .line 37
     .line 38
-    invoke-virtual {v1}, Lio/sentry/internal/debugmeta/c;->h()LD/t0;
+    invoke-virtual {v1}, Lio/sentry/internal/debugmeta/c;->g()LD/t0;
 
     .line 39
     .line 40
@@ -146,15 +146,15 @@
     .line 51
     .line 52
     .line 53
-    iget-object v1, v0, Lu/r;->x:Lu/M;
+    iget-object v1, v0, Lu/r;->x:Lu/N;
 
     .line 54
     .line 55
-    iget-object v1, v1, Lu/M;->f:Ljava/lang/Object;
+    iget-object v1, v1, Lu/N;->f:Ljava/lang/Object;
 
     .line 56
     .line 57
-    check-cast v1, Lu/C;
+    check-cast v1, Lu/B;
 
     .line 58
     .line 59
@@ -177,7 +177,7 @@
     .line 68
     .line 69
     .line 70
-    iget-object v1, v0, Lu/r;->b:Lv/q;
+    iget-object v1, v0, Lu/r;->b:Lv/r;
 
     .line 71
     .line 72
@@ -193,7 +193,7 @@
 
     .line 77
     .line 78
-    invoke-static {v2}, Landroid/support/v4/media/session/f;->p(Ljava/util/ArrayList;)Landroid/hardware/camera2/CameraDevice$StateCallback;
+    invoke-static {v2}, Lt5/a;->p(Ljava/util/ArrayList;)Landroid/hardware/camera2/CameraDevice$StateCallback;
 
     .line 79
     .line 80
@@ -201,11 +201,11 @@
     move-result-object v2
 
     .line 82
-    iget-object v1, v1, Lv/q;->a:LU3/c;
+    iget-object v1, v1, Lv/r;->a:LI7/g;
 
     .line 83
     .line 84
-    invoke-virtual {v1, v3, v4, v2}, LU3/c;->m(Ljava/lang/String;Ljava/util/concurrent/Executor;Landroid/hardware/camera2/CameraDevice$StateCallback;)V
+    invoke-virtual {v1, v3, v4, v2}, LI7/g;->u(Ljava/lang/String;Ljava/util/concurrent/Executor;Landroid/hardware/camera2/CameraDevice$StateCallback;)V
     :try_end_1
     .catch Lv/a; {:try_start_1 .. :try_end_1} :catch_2
     .catch Ljava/lang/SecurityException; {:try_start_1 .. :try_end_1} :catch_1

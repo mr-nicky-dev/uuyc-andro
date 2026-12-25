@@ -45,9 +45,9 @@ public final class CacheStrategy {
                 this.receivedResponseMillis = response.receivedResponseAtMillis();
                 Headers headers = response.headers();
                 int size = headers.size();
-                for (int i10 = 0; i10 < size; i10++) {
-                    String strName = headers.name(i10);
-                    String strValue = headers.value(i10);
+                for (int i7 = 0; i7 < size; i7++) {
+                    String strName = headers.name(i7);
+                    String strValue = headers.value(i7);
                     if ("Date".equalsIgnoreCase(strName)) {
                         this.servedDate = HttpDate.parse(strValue);
                         this.servedDateString = strValue;
@@ -68,9 +68,9 @@ public final class CacheStrategy {
         private long cacheResponseAge() {
             Date date = this.servedDate;
             long jMax = date != null ? Math.max(0L, this.receivedResponseMillis - date.getTime()) : 0L;
-            int i10 = this.ageSeconds;
-            if (i10 != -1) {
-                jMax = Math.max(jMax, TimeUnit.SECONDS.toMillis(i10));
+            int i7 = this.ageSeconds;
+            if (i7 != -1) {
+                jMax = Math.max(jMax, TimeUnit.SECONDS.toMillis(i7));
             }
             long j = this.receivedResponseMillis;
             return jMax + (j - this.sentRequestMillis) + (this.nowMillis - j);
@@ -132,7 +132,7 @@ public final class CacheStrategy {
                     if (j >= jComputeFreshnessLifetime) {
                         builderNewBuilder.addHeader("Warning", "110 HttpURLConnection \"Response is stale\"");
                     }
-                    if (jCacheResponseAge > a.f25240f && isFreshnessLifetimeHeuristic()) {
+                    if (jCacheResponseAge > a.f24473f && isFreshnessLifetimeHeuristic()) {
                         builderNewBuilder.addHeader("Warning", "113 HttpURLConnection \"Heuristic expiration\"");
                     }
                     return new CacheStrategy(null, builderNewBuilder.build());

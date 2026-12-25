@@ -16,7 +16,7 @@ import java.util.HashMap;
 public class b implements c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final int f25324a = 1;
+    private static final int f24557a = 1;
 
     private void b(Context context, DataMessage dataMessage) {
         HashMap map = new HashMap();

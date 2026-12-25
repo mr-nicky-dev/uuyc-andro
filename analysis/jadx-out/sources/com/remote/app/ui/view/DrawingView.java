@@ -1,11 +1,12 @@
 package com.remote.app.ui.view;
 
-import Ne.d;
-import Ne.f;
-import Oe.k;
-import Q9.C0702d;
-import Q9.EnumC0701c;
-import Q9.EnumC0703e;
+import Ae.g;
+import Pe.d;
+import Pe.f;
+import Qe.k;
+import S9.C0751d;
+import S9.EnumC0750c;
+import S9.EnumC0752e;
 import android.content.Context;
 import android.content.res.Resources;
 import android.graphics.Canvas;
@@ -19,50 +20,50 @@ import android.view.MotionEvent;
 import android.view.View;
 import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class DrawingView extends View {
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public static final /* synthetic */ int f29376o = 0;
+    public static final /* synthetic */ int f28592o = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public Ne.a f29377a;
+    public Pe.a f28593a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public f f29378b;
+    public f f28594b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public f f29379c;
+    public f f28595c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public d f29380d;
+    public d f28596d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public boolean f29381e;
+    public boolean f28597e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public boolean f29382f;
+    public boolean f28598f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final Path f29383g;
+    public final Path f28599g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final LinkedHashMap f29384h;
+    public final LinkedHashMap f28600h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final PointF f29385i;
+    public final PointF f28601i;
     public final PointF j;
     public final PointF k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final Paint f29386l;
+    public final Paint f28602l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public EnumC0703e f29387m;
+    public EnumC0752e f28603m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public MotionEvent f29388n;
+    public MotionEvent f28604n;
 
     /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
     public DrawingView(Context context, AttributeSet attributeSet) {
@@ -71,24 +72,24 @@ public final class DrawingView extends View {
     }
 
     public final void a() {
-        this.f29383g.reset();
-        this.f29384h.clear();
+        this.f28599g.reset();
+        this.f28600h.clear();
         c();
-        this.f29387m = EnumC0703e.f11769a;
+        this.f28603m = EnumC0752e.f12842a;
         invalidate();
     }
 
     public final void b(MotionEvent motionEvent) {
         int actionMasked = motionEvent.getActionMasked();
-        Path path = this.f29383g;
-        PointF pointF = this.f29385i;
+        Path path = this.f28599g;
+        PointF pointF = this.f28601i;
         if (actionMasked != 1) {
             if (actionMasked == 2) {
                 float x10 = motionEvent.getX();
                 float y6 = motionEvent.getY();
                 PointF pointF2 = this.j;
                 pointF2.set(x10, y6);
-                if (Xa.a.c(pointF, pointF2)) {
+                if (Za.a.c(pointF, pointF2)) {
                     return;
                 }
                 d(motionEvent.getX(), motionEvent.getY(), false);
@@ -100,44 +101,44 @@ public final class DrawingView extends View {
                 }
                 float f10 = pointF.x;
                 float f11 = pointF.y;
-                if (this.f29381e) {
+                if (this.f28597e) {
                     path.lineTo(f10, f11);
                     invalidate();
                 }
-                f fVar = this.f29379c;
+                f fVar = this.f28595c;
                 if (fVar != null) {
                     fVar.invoke(Float.valueOf(f10), Float.valueOf(f11));
                 }
-                this.f29387m = EnumC0703e.f11769a;
+                this.f28603m = EnumC0752e.f12842a;
                 return;
             }
         }
         boolean z = motionEvent.getActionMasked() == 1;
         float x11 = z ? motionEvent.getX() : pointF.x;
         float y10 = z ? motionEvent.getY() : pointF.y;
-        if (this.f29381e) {
+        if (this.f28597e) {
             path.lineTo(x11, y10);
             invalidate();
         }
-        f fVar2 = this.f29379c;
+        f fVar2 = this.f28595c;
         if (fVar2 != null) {
             fVar2.invoke(Float.valueOf(x11), Float.valueOf(y10));
         }
-        this.f29387m = EnumC0703e.f11769a;
+        this.f28603m = EnumC0752e.f12842a;
     }
 
     public final void c() {
-        MotionEvent motionEvent = this.f29388n;
+        MotionEvent motionEvent = this.f28604n;
         if (motionEvent != null) {
             motionEvent.recycle();
         }
-        this.f29388n = null;
+        this.f28604n = null;
     }
 
     public final void d(float f10, float f11, boolean z) {
-        this.f29385i.set(f10, f11);
-        if (this.f29381e) {
-            Path path = this.f29383g;
+        this.f28601i.set(f10, f11);
+        if (this.f28597e) {
+            Path path = this.f28599g;
             if (z) {
                 path.moveTo(f10, f11);
             } else {
@@ -145,69 +146,69 @@ public final class DrawingView extends View {
             }
             invalidate();
         }
-        f fVar = this.f29378b;
+        f fVar = this.f28594b;
         if (fVar != null) {
             fVar.invoke(Float.valueOf(f10), Float.valueOf(f11));
         }
     }
 
     public final boolean getEnableDrawing() {
-        return this.f29382f;
+        return this.f28598f;
     }
 
     public final boolean getLocalDrawingEnabled() {
-        return this.f29381e;
+        return this.f28597e;
     }
 
     public final f getOnDrawingFinished() {
-        return this.f29379c;
+        return this.f28595c;
     }
 
-    public final Ne.a getOnDrawingStarted() {
-        return this.f29377a;
+    public final Pe.a getOnDrawingStarted() {
+        return this.f28593a;
     }
 
     public final f getOnDrawingUpdate() {
-        return this.f29378b;
+        return this.f28594b;
     }
 
     public final d getOnTouchEventRedirected() {
-        return this.f29380d;
+        return this.f28596d;
     }
 
     @Override // android.view.View
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
         c();
-        this.f29387m = EnumC0703e.f11769a;
+        this.f28603m = EnumC0752e.f12842a;
     }
 
     @Override // android.view.View
     public final void onDraw(Canvas canvas) {
         k.e(canvas, "canvas");
         super.onDraw(canvas);
-        for (C0702d c0702d : this.f29384h.values()) {
-            canvas.drawPath(c0702d.f11767a, c0702d.f11768b);
+        for (C0751d c0751d : this.f28600h.values()) {
+            canvas.drawPath(c0751d.f12840a, c0751d.f12841b);
         }
-        if (this.f29382f) {
-            canvas.drawPath(this.f29383g, this.f29386l);
+        if (this.f28598f) {
+            canvas.drawPath(this.f28599g, this.f28602l);
         }
     }
 
     @Override // android.view.View
     public final boolean onTouchEvent(MotionEvent motionEvent) {
-        EnumC0701c enumC0701c;
+        EnumC0750c enumC0750c;
         k.e(motionEvent, "event");
-        if (!this.f29382f) {
+        if (!this.f28598f) {
             return false;
         }
-        int iOrdinal = this.f29387m.ordinal();
-        Path path = this.f29383g;
+        int iOrdinal = this.f28603m.ordinal();
+        Path path = this.f28599g;
         if (iOrdinal != 0) {
             if (iOrdinal == 1) {
-                MotionEvent motionEvent2 = this.f29388n;
+                MotionEvent motionEvent2 = this.f28604n;
                 if (motionEvent2 == null) {
-                    this.f29387m = EnumC0703e.f11769a;
+                    this.f28603m = EnumC0752e.f12842a;
                     return true;
                 }
                 motionEvent.getEventTime();
@@ -223,40 +224,40 @@ public final class DrawingView extends View {
                     float y10 = motionEvent.getY();
                     PointF pointF2 = this.j;
                     pointF2.set(x11, y10);
-                    enumC0701c = (Xa.a.c(pointF, pointF2) && Xa.a.e(eventTime)) ? EnumC0701c.f11764c : EnumC0701c.f11765d;
+                    enumC0750c = (Za.a.c(pointF, pointF2) && Za.a.e(eventTime)) ? EnumC0750c.f12837c : EnumC0750c.f12838d;
                 } else if (actionMasked != 3) {
-                    enumC0701c = (actionMasked == 5 && Xa.a.e(eventTime)) ? EnumC0701c.f11762a : EnumC0701c.f11765d;
+                    enumC0750c = (actionMasked == 5 && Za.a.e(eventTime)) ? EnumC0750c.f12835a : EnumC0750c.f12838d;
                 } else {
-                    enumC0701c = EnumC0701c.f11763b;
+                    enumC0750c = EnumC0750c.f12836b;
                 }
-                int iOrdinal2 = enumC0701c.ordinal();
+                int iOrdinal2 = enumC0750c.ordinal();
                 if (iOrdinal2 == 0) {
-                    this.f29387m = EnumC0703e.f11772d;
-                    d dVar = this.f29380d;
+                    this.f28603m = EnumC0752e.f12845d;
+                    d dVar = this.f28596d;
                     if (dVar != null) {
-                        dVar.e(motionEvent2);
+                        dVar.f(motionEvent2);
                     }
-                    d dVar2 = this.f29380d;
+                    d dVar2 = this.f28596d;
                     if (dVar2 != null) {
-                        dVar2.e(motionEvent);
+                        dVar2.f(motionEvent);
                     }
                     c();
                     return true;
                 }
                 if (iOrdinal2 == 1) {
                     c();
-                    this.f29387m = EnumC0703e.f11769a;
+                    this.f28603m = EnumC0752e.f12842a;
                     return true;
                 }
                 if (iOrdinal2 != 2) {
                     if (iOrdinal2 != 3) {
-                        throw new K4.a();
+                        throw new g();
                     }
                     float x12 = motionEvent2.getX();
                     float y11 = motionEvent2.getY();
-                    this.f29387m = EnumC0703e.f11771c;
+                    this.f28603m = EnumC0752e.f12844c;
                     path.reset();
-                    Ne.a aVar = this.f29377a;
+                    Pe.a aVar = this.f28593a;
                     if (aVar != null) {
                         aVar.invoke();
                     }
@@ -271,28 +272,28 @@ public final class DrawingView extends View {
                     return true;
                 }
                 if (iOrdinal != 3) {
-                    throw new K4.a();
+                    throw new g();
                 }
-                d dVar3 = this.f29380d;
+                d dVar3 = this.f28596d;
                 if (dVar3 != null) {
-                    dVar3.e(motionEvent);
+                    dVar3.f(motionEvent);
                 }
                 if (motionEvent.getActionMasked() == 1 || motionEvent.getActionMasked() == 3) {
-                    this.f29387m = EnumC0703e.f11769a;
+                    this.f28603m = EnumC0752e.f12842a;
                     return true;
                 }
             }
         } else if (motionEvent.getActionMasked() == 0) {
-            if (this.f29380d != null) {
-                this.f29388n = MotionEvent.obtain(motionEvent);
-                this.f29387m = EnumC0703e.f11770b;
+            if (this.f28596d != null) {
+                this.f28604n = MotionEvent.obtain(motionEvent);
+                this.f28603m = EnumC0752e.f12843b;
                 return true;
             }
             float x13 = motionEvent.getX();
             float y12 = motionEvent.getY();
-            this.f29387m = EnumC0703e.f11771c;
+            this.f28603m = EnumC0752e.f12844c;
             path.reset();
-            Ne.a aVar2 = this.f29377a;
+            Pe.a aVar2 = this.f28593a;
             if (aVar2 != null) {
                 aVar2.invoke();
             }
@@ -303,45 +304,45 @@ public final class DrawingView extends View {
     }
 
     public final void setEnableDrawing(boolean z) {
-        if (this.f29382f == z) {
+        if (this.f28598f == z) {
             return;
         }
         if (!z) {
-            this.f29383g.reset();
+            this.f28599g.reset();
             c();
-            this.f29387m = EnumC0703e.f11769a;
+            this.f28603m = EnumC0752e.f12842a;
             invalidate();
         }
-        this.f29382f = z;
+        this.f28598f = z;
     }
 
     public final void setLocalDrawingEnabled(boolean z) {
-        this.f29381e = z;
+        this.f28597e = z;
     }
 
     public final void setOnDrawingFinished(f fVar) {
-        this.f29379c = fVar;
+        this.f28595c = fVar;
     }
 
-    public final void setOnDrawingStarted(Ne.a aVar) {
-        this.f29377a = aVar;
+    public final void setOnDrawingStarted(Pe.a aVar) {
+        this.f28593a = aVar;
     }
 
     public final void setOnDrawingUpdate(f fVar) {
-        this.f29378b = fVar;
+        this.f28594b = fVar;
     }
 
     public final void setOnTouchEventRedirected(d dVar) {
-        this.f29380d = dVar;
+        this.f28596d = dVar;
     }
 
-    public DrawingView(Context context, AttributeSet attributeSet, int i10) {
-        super(context, (i10 & 2) != 0 ? null : attributeSet, 0);
-        this.f29381e = true;
-        this.f29382f = true;
-        this.f29383g = new Path();
-        this.f29384h = new LinkedHashMap();
-        this.f29385i = new PointF();
+    public DrawingView(Context context, AttributeSet attributeSet, int i7) {
+        super(context, (i7 & 2) != 0 ? null : attributeSet, 0);
+        this.f28597e = true;
+        this.f28598f = true;
+        this.f28599g = new Path();
+        this.f28600h = new LinkedHashMap();
+        this.f28601i = new PointF();
         this.j = new PointF();
         this.k = new PointF();
         Paint paint = new Paint();
@@ -353,7 +354,7 @@ public final class DrawingView extends View {
         paint.setStrokeCap(Paint.Cap.ROUND);
         paint.setStrokeJoin(Paint.Join.ROUND);
         paint.setAntiAlias(true);
-        this.f29386l = paint;
-        this.f29387m = EnumC0703e.f11769a;
+        this.f28602l = paint;
+        this.f28603m = EnumC0752e.f12842a;
     }
 }

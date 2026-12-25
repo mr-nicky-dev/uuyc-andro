@@ -12,7 +12,7 @@ import java.io.RandomAccessFile;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipFile;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ApkChanneling {
     private static final String LEGACY_PATTERN = "NETEASE";
@@ -71,15 +71,15 @@ public class ApkChanneling {
                     strTrim = null;
                 } else {
                     int iIndexOf = str.indexOf(LEGACY_PATTERN);
-                    int i10 = iIndexOf - 2;
+                    int i7 = iIndexOf - 2;
                     int iIndexOf2 = str.indexOf(LEGACY_PATTERN);
-                    if (i10 > 0) {
-                        byte[] bytes = str.substring(i10, iIndexOf).getBytes(Base64Coder.CHARSET_UTF8);
+                    if (i7 > 0) {
+                        byte[] bytes = str.substring(i7, iIndexOf).getBytes(Base64Coder.CHARSET_UTF8);
                         short sA = a.a(bytes[0], bytes[1]);
                         if (sA >= 0) {
-                            int i11 = iIndexOf2 - 119;
-                            if (i11 + sA < i10) {
-                                strTrim = str.substring(i11, i10 - sA);
+                            int i10 = iIndexOf2 - 119;
+                            if (i10 + sA < i7) {
+                                strTrim = str.substring(i10, i7 - sA);
                             } else {
                                 strTrim = null;
                             }
@@ -178,7 +178,7 @@ public class ApkChanneling {
 
     private static long getECDRHead(File file) throws IOException {
         RandomAccessFile randomAccessFile = new RandomAccessFile(file, "r");
-        int i10 = 4;
+        int i7 = 4;
         byte[] bArr = {80, 75, 5, 6};
         long length = file.length();
         int iMin = (int) Math.min(ConstantsAPI.AppSupportContentFlag.MMAPP_SUPPORT_XLS, length);
@@ -189,24 +189,24 @@ public class ApkChanneling {
         while (true) {
             randomAccessFile.seek(j10);
             randomAccessFile.readFully(bArr2);
-            int i11 = 0;
+            int i10 = 0;
             boolean z = false;
-            while (i11 != iMin - 4) {
-                int i12 = 0;
+            while (i10 != iMin - 4) {
+                int i11 = 0;
                 while (true) {
-                    if (i12 == i10) {
-                        j11 = ((long) i11) + j10;
+                    if (i11 == i7) {
+                        j11 = ((long) i10) + j10;
                         z = true;
                         break;
                     }
-                    if (bArr2[i11 + i12] != bArr[i12]) {
+                    if (bArr2[i10 + i11] != bArr[i11]) {
                         break;
                     }
-                    i12++;
-                    i10 = 4;
+                    i11++;
+                    i7 = 4;
                 }
-                i11++;
-                i10 = 4;
+                i10++;
+                i7 = 4;
             }
             if (z || 0 == j10) {
                 break;
@@ -218,7 +218,7 @@ public class ApkChanneling {
             if (j10 < 0) {
                 break;
             }
-            i10 = 4;
+            i7 = 4;
         }
         randomAccessFile.close();
         return j11;

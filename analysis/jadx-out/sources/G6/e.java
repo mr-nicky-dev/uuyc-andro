@@ -2,42 +2,42 @@ package G6;
 
 import android.window.BackEvent;
 import android.window.OnBackAnimationCallback;
-import p031c.C1455a;
+import p031c.C1255a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class e implements OnBackAnimationCallback {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ b f6413a;
+    public final /* synthetic */ b f7012a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ f f6414b;
+    public final /* synthetic */ f f7013b;
 
     public e(f fVar, b bVar) {
-        this.f6414b = fVar;
-        this.f6413a = bVar;
+        this.f7013b = fVar;
+        this.f7012a = bVar;
     }
 
     public final void onBackCancelled() {
-        if (this.f6414b.f6412a != null) {
-            this.f6413a.d();
+        if (this.f7013b.f7011a != null) {
+            this.f7012a.d();
         }
     }
 
     public final void onBackInvoked() {
-        this.f6413a.b();
+        this.f7012a.b();
     }
 
     public final void onBackProgressed(BackEvent backEvent) {
-        if (this.f6414b.f6412a != null) {
-            this.f6413a.c(new C1455a(backEvent));
+        if (this.f7013b.f7011a != null) {
+            this.f7012a.c(new C1255a(backEvent));
         }
     }
 
     public final void onBackStarted(BackEvent backEvent) {
-        if (this.f6414b.f6412a != null) {
-            this.f6413a.a(new C1455a(backEvent));
+        if (this.f7013b.f7011a != null) {
+            this.f7012a.a(new C1255a(backEvent));
         }
     }
 }

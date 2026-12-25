@@ -1,0 +1,16 @@
+package Z0;
+
+import android.graphics.DashPathEffect;
+
+/* JADX INFO: renamed from: Z0.i, reason: case insensitive filesystem */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
+/* JADX INFO: loaded from: classes.dex */
+public final class C0978i {
+
+    /* JADX INFO: renamed from: a, reason: collision with root package name */
+    public final DashPathEffect f16501a;
+
+    public C0978i(DashPathEffect dashPathEffect) {
+        this.f16501a = dashPathEffect;
+    }
+}

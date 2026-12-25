@@ -21,27 +21,27 @@ import java.util.Collection;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ag {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static String[] f30833b;
+    private static String[] f30050b;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static String[] f30832a = {"com.vivo.push.sdk.RegistrationReceiver", "com.vivo.push.sdk.service.PushService", "com.vivo.push.sdk.service.CommonJobService"};
+    private static String[] f30049a = {"com.vivo.push.sdk.RegistrationReceiver", "com.vivo.push.sdk.service.PushService", "com.vivo.push.sdk.service.CommonJobService"};
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static String[] f30834c = {"com.vivo.push.sdk.service.CommandService", "com.vivo.push.sdk.service.CommonJobService"};
+    private static String[] f30051c = {"com.vivo.push.sdk.service.CommandService", "com.vivo.push.sdk.service.CommonJobService"};
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static String[] f30835d = {"com.vivo.push.sdk.RegistrationReceiver"};
+    private static String[] f30052d = {"com.vivo.push.sdk.RegistrationReceiver"};
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private static String[] f30836e = new String[0];
+    private static String[] f30053e = new String[0];
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private static Map<String, Bundle> f30837f = new ConcurrentHashMap();
+    private static Map<String, Bundle> f30054f = new ConcurrentHashMap();
 
     public static long a(Context context) {
         String strA = z.a(context);
@@ -72,7 +72,7 @@ public final class ag {
         try {
             try {
                 ContentResolver contentResolver = context.getContentResolver();
-                Uri uri = com.vivo.push.x.f30897a;
+                Uri uri = com.vivo.push.x.f30114a;
                 contentProviderClientAcquireUnstableContentProviderClient = contentResolver.acquireUnstableContentProviderClient(uri);
                 if (contentProviderClientAcquireUnstableContentProviderClient != null) {
                     try {
@@ -203,7 +203,7 @@ public final class ag {
             if (serviceInfoArr == null) {
                 throw new VivoPushException("serviceInfos is null");
             }
-            for (String str2 : f30834c) {
+            for (String str2 : f30051c) {
                 a(str2, serviceInfoArr, str);
             }
         } catch (Exception e5) {
@@ -212,7 +212,7 @@ public final class ag {
     }
 
     private static void e(Context context, String str) throws VivoPushException {
-        if (f30836e.length <= 0) {
+        if (f30053e.length <= 0) {
             return;
         }
         try {
@@ -223,7 +223,7 @@ public final class ag {
             if (activityInfoArr == null) {
                 throw new VivoPushException("activityInfos is null");
             }
-            for (String str2 : f30836e) {
+            for (String str2 : f30053e) {
                 a(str2, activityInfoArr, str);
             }
         } catch (Exception e5) {
@@ -240,7 +240,7 @@ public final class ag {
             if (activityInfoArr == null) {
                 throw new VivoPushException("receivers is null");
             }
-            for (String str2 : f30835d) {
+            for (String str2 : f30052d) {
                 a(str2, activityInfoArr, str);
             }
         } catch (Exception e5) {
@@ -289,7 +289,7 @@ public final class ag {
 
     public static void b(Context context) throws VivoPushException {
         String string;
-        int i10;
+        int i7;
         t.d("Utility", "check PushService AndroidManifest declearation !");
         String strA = z.a(context);
         boolean zD = z.d(context, context.getPackageName());
@@ -298,16 +298,16 @@ public final class ag {
             throw new VivoPushException("AndroidManifest.xml中receiver配置项错误，详见接入文档");
         }
         if (zC) {
-            f30834c = new String[]{"com.vivo.push.sdk.service.CommandClientService"};
+            f30051c = new String[]{"com.vivo.push.sdk.service.CommandClientService"};
         } else {
-            f30834c = new String[]{"com.vivo.push.sdk.service.CommandService"};
+            f30051c = new String[]{"com.vivo.push.sdk.service.CommandService"};
         }
-        f30835d = new String[0];
-        f30832a = new String[0];
+        f30052d = new String[0];
+        f30049a = new String[0];
         if (zD) {
-            f30833b = new String[]{"android.permission.INTERNET", PermissionConstant.PERMISSION_WRITE_SETTINGS};
+            f30050b = new String[]{"android.permission.INTERNET", PermissionConstant.PERMISSION_WRITE_SETTINGS};
         } else {
-            f30833b = new String[]{"android.permission.INTERNET"};
+            f30050b = new String[]{"android.permission.INTERNET"};
         }
         if (zD) {
             long jA = a(context, context.getPackageName());
@@ -319,7 +319,7 @@ public final class ag {
                 throw new VivoPushException("AndroidManifest.xml中sdk_version配置项错误，请配置当前sdk_version版本为:".concat(String.valueOf(j)));
             }
         }
-        String[] strArr = f30833b;
+        String[] strArr = f30050b;
         if (strArr != null && strArr.length > 0) {
             try {
                 PackageManager packageManager = context.getPackageManager();
@@ -331,8 +331,8 @@ public final class ag {
                     for (String str : strArr) {
                         int length = strArr2.length;
                         while (true) {
-                            if (i10 < length) {
-                                i10 = str.equals(strArr2[i10]) ? 0 : i10 + 1;
+                            if (i7 < length) {
+                                i7 = str.equals(strArr2[i7]) ? 0 : i7 + 1;
                             } else {
                                 throw new VivoPushException("permission : " + str + "  check fail : " + Arrays.toString(strArr2));
                             }
@@ -431,14 +431,14 @@ public final class ag {
                         return false;
                     }
                     String packageName = context.getPackageName();
-                    int i10 = context.getPackageManager().getPackageInfo(packageName, 0).versionCode;
+                    int i7 = context.getPackageManager().getPackageInfo(packageName, 0).versionCode;
                     ContentResolver contentResolver = context.getContentResolver();
-                    Uri uri = com.vivo.push.x.f30898b;
+                    Uri uri = com.vivo.push.x.f30115b;
                     contentProviderClientAcquireUnstableContentProviderClient = contentResolver.acquireUnstableContentProviderClient(uri);
                     if (contentProviderClientAcquireUnstableContentProviderClient != null) {
                         try {
                             t.a("Utility", "client is null");
-                            cursorQuery = contentProviderClientAcquireUnstableContentProviderClient.query(uri, null, "pushVersion = ? and appPkgName = ? and appCode = ? ", new String[]{"354", packageName, String.valueOf(i10)}, null);
+                            cursorQuery = contentProviderClientAcquireUnstableContentProviderClient.query(uri, null, "pushVersion = ? and appPkgName = ? and appCode = ? ", new String[]{"354", packageName, String.valueOf(i7)}, null);
                         } catch (Exception e5) {
                             e = e5;
                             contentProviderClientAcquireUnstableContentProviderClient = contentProviderClientAcquireUnstableContentProviderClient;
@@ -472,7 +472,7 @@ public final class ag {
                     }
                     if (cursorQuery == null) {
                         try {
-                            cursorQuery = context.getContentResolver().query(uri, null, "pushVersion = ? and appPkgName = ? and appCode = ? ", new String[]{"354", packageName, String.valueOf(i10)}, null);
+                            cursorQuery = context.getContentResolver().query(uri, null, "pushVersion = ? and appPkgName = ? and appCode = ? ", new String[]{"354", packageName, String.valueOf(i7)}, null);
                         } catch (Exception e10) {
                             e = e10;
                             exc = e;
@@ -545,8 +545,8 @@ public final class ag {
         Bundle bundle2 = null;
         if (context != null && str2 != null && !TextUtils.isEmpty(str)) {
             try {
-                Map<String, Bundle> map = f30837f;
-                Object obj = (map == null || map.size() <= 0 || (bundle = f30837f.get(str)) == null) ? null : bundle.get(str2);
+                Map<String, Bundle> map = f30054f;
+                Object obj = (map == null || map.size() <= 0 || (bundle = f30054f.get(str)) == null) ? null : bundle.get(str2);
                 if (obj != null) {
                     return obj;
                 }
@@ -555,10 +555,10 @@ public final class ag {
                     bundle2 = applicationInfo != null ? applicationInfo.metaData : null;
                     Object obj2 = bundle2 != null ? bundle2.get(str2) : obj;
                     try {
-                        if (f30837f.size() > 300) {
+                        if (f30054f.size() > 300) {
                             return obj2;
                         }
-                        f30837f.put(str, bundle2);
+                        f30054f.put(str, bundle2);
                         return obj2;
                     } catch (Exception e5) {
                         bundle2 = obj2;
@@ -608,7 +608,7 @@ public final class ag {
         if (componentInfo.applicationInfo.packageName.equals(str)) {
             return;
         }
-        for (String str2 : f30832a) {
+        for (String str2 : f30049a) {
             if (str2.equals(componentInfo.name) && !componentInfo.processName.contains(":pushservice")) {
                 StringBuilder sb2 = new StringBuilder("module : ");
                 sb2.append(componentInfo.name);
@@ -639,7 +639,7 @@ public final class ag {
                         return false;
                     }
                     ContentResolver contentResolver = context.getContentResolver();
-                    Uri uri = com.vivo.push.x.f30899c;
+                    Uri uri = com.vivo.push.x.f30116c;
                     contentProviderClientAcquireUnstableContentProviderClient = contentResolver.acquireUnstableContentProviderClient(uri);
                     if (contentProviderClientAcquireUnstableContentProviderClient != null) {
                         try {
@@ -764,7 +764,7 @@ public final class ag {
         Cursor cursorA = null;
         try {
             try {
-                cursorA = a(com.vivo.push.x.f30901e, "appPkgName = ? and agreePrivacyStatement = ? ", new String[]{str, z ? "1" : "0"}, context);
+                cursorA = a(com.vivo.push.x.f30118e, "appPkgName = ? and agreePrivacyStatement = ? ", new String[]{str, z ? "1" : "0"}, context);
                 if (cursorA == null) {
                     t.a("Utility", "cursor is null");
                     if (cursorA != null) {

@@ -4,38 +4,38 @@ import android.graphics.Matrix;
 import android.graphics.drawable.Drawable;
 import android.widget.ImageView;
 import androidx.appcompat.widget.AppCompatImageView;
-import p020b5.b;
+import p179m5.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ImageFilterView extends AppCompatImageView {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public Drawable f18713d;
+    public Drawable f19253d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public float f18714e;
+    public float f19254e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public float f18715f;
+    public float f19255f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public float f18716g;
+    public float f19256g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public float f18717h;
+    public float f19257h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public float f18718i;
+    public float f19258i;
     public float j;
     public float k;
 
     public final void a() {
-        if (Float.isNaN(this.f18717h) && Float.isNaN(this.f18718i) && Float.isNaN(this.j) && Float.isNaN(this.k)) {
+        if (Float.isNaN(this.f19257h) && Float.isNaN(this.f19258i) && Float.isNaN(this.j) && Float.isNaN(this.k)) {
             return;
         }
-        float f10 = Float.isNaN(this.f18717h) ? 0.0f : this.f18717h;
-        float f11 = Float.isNaN(this.f18718i) ? 0.0f : this.f18718i;
+        float f10 = Float.isNaN(this.f19257h) ? 0.0f : this.f19257h;
+        float f11 = Float.isNaN(this.f19258i) ? 0.0f : this.f19258i;
         float f12 = Float.isNaN(this.j) ? 1.0f : this.j;
         float f13 = Float.isNaN(this.k) ? 0.0f : this.k;
         Matrix matrix = new Matrix();
@@ -55,7 +55,7 @@ public class ImageFilterView extends AppCompatImageView {
     }
 
     public final void d() {
-        if (Float.isNaN(this.f18717h) && Float.isNaN(this.f18718i) && Float.isNaN(this.j) && Float.isNaN(this.k)) {
+        if (Float.isNaN(this.f19257h) && Float.isNaN(this.f19258i) && Float.isNaN(this.j) && Float.isNaN(this.k)) {
             setScaleType(ImageView.ScaleType.FIT_CENTER);
         } else {
             a();
@@ -71,15 +71,15 @@ public class ImageFilterView extends AppCompatImageView {
     }
 
     public float getCrossfade() {
-        return this.f18714e;
+        return this.f19254e;
     }
 
     public float getImagePanX() {
-        return this.f18717h;
+        return this.f19257h;
     }
 
     public float getImagePanY() {
-        return this.f18718i;
+        return this.f19258i;
     }
 
     public float getImageRotate() {
@@ -91,11 +91,11 @@ public class ImageFilterView extends AppCompatImageView {
     }
 
     public float getRound() {
-        return this.f18716g;
+        return this.f19256g;
     }
 
     public float getRoundPercent() {
-        return this.f18715f;
+        return this.f19255f;
     }
 
     public float getSaturation() {
@@ -107,13 +107,13 @@ public class ImageFilterView extends AppCompatImageView {
     }
 
     @Override // android.view.View
-    public final void layout(int i10, int i11, int i12, int i13) {
-        super.layout(i10, i11, i12, i13);
+    public final void layout(int i7, int i10, int i11, int i12) {
+        super.layout(i7, i10, i11, i12);
         a();
     }
 
-    public void setAltImageResource(int i10) {
-        this.f18713d = b.w(getContext(), i10).mutate();
+    public void setAltImageResource(int i7) {
+        this.f19253d = a.o(getContext(), i7).mutate();
         throw null;
     }
 
@@ -126,12 +126,12 @@ public class ImageFilterView extends AppCompatImageView {
     }
 
     public void setCrossfade(float f10) {
-        this.f18714e = f10;
+        this.f19254e = f10;
     }
 
     @Override // androidx.appcompat.widget.AppCompatImageView, android.widget.ImageView
     public void setImageDrawable(Drawable drawable) {
-        if (this.f18713d == null || drawable == null) {
+        if (this.f19253d == null || drawable == null) {
             super.setImageDrawable(drawable);
         } else {
             drawable.mutate();
@@ -140,21 +140,21 @@ public class ImageFilterView extends AppCompatImageView {
     }
 
     public void setImagePanX(float f10) {
-        this.f18717h = f10;
+        this.f19257h = f10;
         d();
     }
 
     public void setImagePanY(float f10) {
-        this.f18718i = f10;
+        this.f19258i = f10;
         d();
     }
 
     @Override // androidx.appcompat.widget.AppCompatImageView, android.widget.ImageView
-    public void setImageResource(int i10) {
-        if (this.f18713d == null) {
-            super.setImageResource(i10);
+    public void setImageResource(int i7) {
+        if (this.f19253d == null) {
+            super.setImageResource(i7);
         } else {
-            b.w(getContext(), i10).mutate();
+            a.o(getContext(), i7).mutate();
             throw null;
         }
     }
@@ -171,14 +171,14 @@ public class ImageFilterView extends AppCompatImageView {
 
     public void setRound(float f10) {
         if (Float.isNaN(f10)) {
-            this.f18716g = f10;
-            float f11 = this.f18715f;
-            this.f18715f = -1.0f;
+            this.f19256g = f10;
+            float f11 = this.f19255f;
+            this.f19255f = -1.0f;
             setRoundPercent(f11);
             return;
         }
-        boolean z = this.f18716g != f10;
-        this.f18716g = f10;
+        boolean z = this.f19256g != f10;
+        this.f19256g = f10;
         if (f10 != 0.0f) {
             setClipToOutline(true);
             getWidth();
@@ -192,8 +192,8 @@ public class ImageFilterView extends AppCompatImageView {
     }
 
     public void setRoundPercent(float f10) {
-        boolean z = this.f18715f != f10;
-        this.f18715f = f10;
+        boolean z = this.f19255f != f10;
+        this.f19255f = f10;
         if (f10 != 0.0f) {
             setClipToOutline(true);
             Math.min(getWidth(), getHeight());

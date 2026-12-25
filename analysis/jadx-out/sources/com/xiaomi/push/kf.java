@@ -2,31 +2,31 @@ package com.xiaomi.push;
 
 import java.io.IOException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class kf extends kh {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f32004a;
+    private int f31224a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private jp f838a;
 
-    public kf(int i10) {
-        this.f838a = new jp(i10);
+    public kf(int i7) {
+        this.f838a = new jp(i7);
     }
 
     @Override // com.xiaomi.push.kh
-    public int a(byte[] bArr, int i10, int i11) {
-        byte[] bArrM733a = this.f838a.m733a();
-        if (i11 > this.f838a.a() - this.f32004a) {
-            i11 = this.f838a.a() - this.f32004a;
+    public int a(byte[] bArr, int i7, int i10) {
+        byte[] bArrM732a = this.f838a.m732a();
+        if (i10 > this.f838a.a() - this.f31224a) {
+            i10 = this.f838a.a() - this.f31224a;
         }
-        if (i11 > 0) {
-            System.arraycopy(bArrM733a, this.f32004a, bArr, i10, i11);
-            this.f32004a += i11;
+        if (i10 > 0) {
+            System.arraycopy(bArrM732a, this.f31224a, bArr, i7, i10);
+            this.f31224a += i10;
         }
-        return i11;
+        return i10;
     }
 
     public int a_() {
@@ -35,7 +35,7 @@ public class kf extends kh {
 
     @Override // com.xiaomi.push.kh
     /* JADX INFO: renamed from: a */
-    public void mo749a(byte[] bArr, int i10, int i11) throws IOException {
-        this.f838a.write(bArr, i10, i11);
+    public void mo748a(byte[] bArr, int i7, int i10) throws IOException {
+        this.f838a.write(bArr, i7, i10);
     }
 }

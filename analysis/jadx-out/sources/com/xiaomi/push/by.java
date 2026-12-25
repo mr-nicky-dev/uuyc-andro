@@ -2,20 +2,20 @@ package com.xiaomi.push;
 
 import android.content.Context;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class by extends ag.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f31094a;
+    private Context f30311a;
 
     public by(Context context) {
-        this.f31094a = context;
+        this.f30311a = context;
     }
 
     @Override // com.xiaomi.push.ag.a
     /* JADX INFO: renamed from: a */
-    public String mo298a() {
+    public String mo297a() {
         return "100887";
     }
 
@@ -23,8 +23,8 @@ public class by extends ag.a {
     public void run() {
         try {
             if (a()) {
-                com.xiaomi.clientreport.manager.a.a(this.f31094a).c();
-                com.xiaomi.channel.commonutils.logger.b.c(this.f31094a.getPackageName() + " perf begin upload");
+                com.xiaomi.clientreport.manager.a.a(this.f30311a).c();
+                com.xiaomi.channel.commonutils.logger.b.c(this.f30311a.getPackageName() + " perf begin upload");
             }
         } catch (Exception e5) {
             com.xiaomi.channel.commonutils.logger.b.d("fail to send perf data. " + e5);
@@ -32,6 +32,6 @@ public class by extends ag.a {
     }
 
     private boolean a() {
-        return com.xiaomi.clientreport.manager.a.a(this.f31094a).m174a().isPerfUploadSwitchOpen();
+        return com.xiaomi.clientreport.manager.a.a(this.f30311a).m173a().isPerfUploadSwitchOpen();
     }
 }

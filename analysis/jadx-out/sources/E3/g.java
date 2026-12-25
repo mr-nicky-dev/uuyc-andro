@@ -1,36 +1,36 @@
 package E3;
 
-import Oe.k;
+import Qe.k;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class g extends p118i1.c {
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Object f5053b;
+public final class g extends F.h {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final int f5054c;
+    public final Object f4996c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final a f5055d;
+    public final int f4997d;
 
-    public g(Object obj, int i10, a aVar) {
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final a f4998e;
+
+    public g(Object obj, int i7, a aVar) {
         k.e(obj, "value");
-        H.b.s(i10, "verificationMode");
-        this.f5053b = obj;
-        this.f5054c = i10;
-        this.f5055d = aVar;
+        H.b.s(i7, "verificationMode");
+        this.f4996c = obj;
+        this.f4997d = i7;
+        this.f4998e = aVar;
     }
 
-    @Override // p118i1.c
-    public final p118i1.c J(String str, Ne.d dVar) {
-        Object obj = this.f5053b;
-        return ((Boolean) dVar.e(obj)).booleanValue() ? this : new f(obj, str, this.f5055d, this.f5054c);
+    @Override // F.h
+    public final F.h E(String str, Pe.d dVar) {
+        Object obj = this.f4996c;
+        return ((Boolean) dVar.f(obj)).booleanValue() ? this : new f(obj, str, this.f4998e, this.f4997d);
     }
 
-    @Override // p118i1.c
-    public final Object l() {
-        return this.f5053b;
+    @Override // F.h
+    public final Object o() {
+        return this.f4996c;
     }
 }

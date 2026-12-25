@@ -10,12 +10,12 @@ import android.os.Handler;
 import android.view.Window;
 import android.view.WindowManager;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class NotificationClickedActivity extends Activity {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private BroadcastReceiver f30935a;
+    private BroadcastReceiver f30152a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Handler f35a;
@@ -33,7 +33,7 @@ public final class NotificationClickedActivity extends Activity {
             }
             intent2.setComponent(new ComponentName(getPackageName(), "com.xiaomi.mipush.sdk.PushMessageHandler"));
             intent2.putExtra("is_clicked_activity_call", true);
-            com.xiaomi.channel.commonutils.logger.b.m166a("PushClickedActivity", "clicked activity start service.");
+            com.xiaomi.channel.commonutils.logger.b.m165a("PushClickedActivity", "clicked activity start service.");
             startService(intent2);
         } catch (Exception e5) {
             com.xiaomi.channel.commonutils.logger.b.a(e5);
@@ -55,7 +55,7 @@ public final class NotificationClickedActivity extends Activity {
         IntentFilter intentFilter = new IntentFilter();
         intentFilter.addAction("action_clicked_activity_finish");
         z zVar = new z(this);
-        this.f30935a = zVar;
+        this.f30152a = zVar;
         try {
             com.xiaomi.push.l.a(this, zVar, intentFilter, c.a(this), null, 4);
         } catch (Exception unused) {
@@ -67,7 +67,7 @@ public final class NotificationClickedActivity extends Activity {
         super.onDestroy();
         this.f35a.removeCallbacksAndMessages(null);
         try {
-            unregisterReceiver(this.f30935a);
+            unregisterReceiver(this.f30152a);
         } catch (Exception unused) {
         }
     }

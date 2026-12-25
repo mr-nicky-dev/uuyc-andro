@@ -1,47 +1,47 @@
 package io.sentry.android.replay.util;
 
-import Oe.k;
+import Be.t;
+import Qe.k;
 import android.graphics.Canvas;
 import android.graphics.Color;
 import android.graphics.ColorFilter;
 import android.graphics.Paint;
 import android.graphics.Rect;
 import android.graphics.drawable.Drawable;
-import p370ze.s;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class a extends Drawable {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final int f38566d = Color.argb(32, 255, 20, 20);
+    public static final int f38858d = Color.argb(32, 255, 20, 20);
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final int f38567e = Color.argb(128, 255, 20, 20);
+    public static final int f38859e = Color.argb(128, 255, 20, 20);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Paint f38568a = new Paint(1);
+    public final Paint f38860a = new Paint(1);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Rect f38569b = new Rect();
+    public final Rect f38861b = new Rect();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Object f38570c = s.f49141a;
+    public final Object f38862c = t.f2604a;
 
     /* JADX WARN: Type inference failed for: r2v1, types: [java.lang.Object, java.util.List] */
     @Override // android.graphics.drawable.Drawable
     public final void draw(Canvas canvas) {
         k.e(canvas, "canvas");
-        Paint paint = this.f38568a;
+        Paint paint = this.f38860a;
         paint.setTextSize(32.0f);
         paint.setColor(-16777216);
         paint.setStrokeWidth(6.0f);
-        for (Rect rect : this.f38570c) {
-            paint.setColor(f38566d);
+        for (Rect rect : this.f38862c) {
+            paint.setColor(f38858d);
             Paint.Style style = Paint.Style.FILL;
             paint.setStyle(style);
             canvas.drawRect(rect, paint);
-            paint.setColor(f38567e);
+            paint.setColor(f38859e);
             Paint.Style style2 = Paint.Style.STROKE;
             paint.setStyle(style2);
             canvas.drawRect(rect, paint);
@@ -51,7 +51,7 @@ public final class a extends Drawable {
             sb2.append(rect.top);
             String string = sb2.toString();
             int length = string.length();
-            Rect rect2 = this.f38569b;
+            Rect rect2 = this.f38861b;
             paint.getTextBounds(string, 0, length, rect2);
             float f10 = rect.left;
             float f11 = rect.top;
@@ -84,7 +84,7 @@ public final class a extends Drawable {
     }
 
     @Override // android.graphics.drawable.Drawable
-    public final void setAlpha(int i10) {
+    public final void setAlpha(int i7) {
     }
 
     @Override // android.graphics.drawable.Drawable

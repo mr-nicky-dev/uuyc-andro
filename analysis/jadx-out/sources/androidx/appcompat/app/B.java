@@ -4,51 +4,51 @@ import android.os.Bundle;
 import android.view.View;
 import android.view.ViewGroup;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class B {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f17491a;
+    public int f18030a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f17492b;
+    public int f18031b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f17493c;
+    public int f18032c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f17494d;
+    public int f18033d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public ViewGroup f17495e;
+    public ViewGroup f18034e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public View f17496f;
+    public View f18035f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public View f17497g;
+    public View f18036g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public p188n.l f17498h;
+    public p190n.l f18037h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public p188n.h f17499i;
+    public p190n.h f18038i;
     public p174m.d j;
     public boolean k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public boolean f17500l;
+    public boolean f18039l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public boolean f17501m;
+    public boolean f18040m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public boolean f17502n;
+    public boolean f18041n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public boolean f17503o;
+    public boolean f18042o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public Bundle f17504p;
+    public Bundle f18043p;
 }

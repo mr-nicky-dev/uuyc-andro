@@ -1,13 +1,12 @@
 package com.remote.widget.dialog;
 
-import I7.g;
-import Ne.d;
-import Oe.k;
-import Oe.p;
-import Oe.w;
-import Vd.a;
-import Ve.e;
-import Wd.j;
+import Ae.C;
+import Pe.d;
+import Qe.p;
+import Qe.w;
+import Xd.a;
+import Xe.e;
+import Yd.k;
 import android.app.Dialog;
 import android.content.DialogInterface;
 import android.os.Bundle;
@@ -16,133 +15,133 @@ import android.view.View;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import com.meizu.cloud.pushsdk.notification.model.AdvanceSetting;
 import com.remote.widget.dialog.BottomMessageConfirmDialog;
-import p025ba.n;
-import p357ye.A;
+import io.sentry.internal.debugmeta.c;
+import p055da.o;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class BottomMessageConfirmDialog extends BaseBottomDialog {
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public static final /* synthetic */ e[] f30093y;
+    public static final /* synthetic */ e[] f29311y;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public final g f30094w = p223p4.g.i(this, j.f14968i);
+    public final c f29312w = E.e.m(this, k.f16216i);
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public Boolean f30095x;
+    public Boolean f29313x;
 
     static {
         p pVar = new p(BottomMessageConfirmDialog.class, "binding", "getBinding()Lcom/remote/widget/databinding/DialogBottomMessageConfirmBinding;", 0);
-        w.f11157a.getClass();
-        f30093y = new e[]{pVar};
+        w.f12327a.getClass();
+        f29311y = new e[]{pVar};
     }
 
     @Override // com.remote.widget.dialog.BaseBottomDialog
     public final View A(LayoutInflater layoutInflater) {
-        ConstraintLayout constraintLayout = C().f14715a;
-        k.d(constraintLayout, "getRoot(...)");
+        ConstraintLayout constraintLayout = C().f15798a;
+        Qe.k.d(constraintLayout, "getRoot(...)");
         return constraintLayout;
     }
 
     public final a C() {
-        return (a) this.f30094w.z(this, f30093y[0]);
+        return (a) this.f29312w.v(this, f29311y[0]);
+    }
+
+    @Override // com.remote.widget.dialog.BaseBottomDialog, com.google.android.material.bottomsheet.BottomSheetDialogFragment, androidx.appcompat.app.AppCompatDialogFragment, androidx.fragment.app.DialogFragment
+    public final Dialog n(Bundle bundle) {
+        Dialog dialogN = super.n(bundle);
+        dialogN.setCanceledOnTouchOutside(false);
+        return dialogN;
     }
 
     @Override // com.remote.widget.dialog.BaseBottomDialog, androidx.fragment.app.DialogFragment, android.content.DialogInterface.OnDismissListener
     public final void onDismiss(DialogInterface dialogInterface) {
-        k.e(dialogInterface, "dialog");
+        Qe.k.e(dialogInterface, "dialog");
         super.onDismiss(dialogInterface);
     }
 
     @Override // com.remote.widget.dialog.BaseBottomDialog, androidx.fragment.app.Fragment
     public void onViewCreated(View view, Bundle bundle) {
-        k.e(view, "view");
+        Qe.k.e(view, "view");
         super.onViewCreated(view, bundle);
-        n.n(C().f14720f);
-        n.n(C().f14719e);
-        final int i10 = 0;
-        n.r(C().f14716b, new d(this) { // from class: Wd.i
+        o.n(C().f15803f);
+        o.n(C().f15802e);
+        final int i7 = 0;
+        o.r(C().f15799b, new d(this) { // from class: Yd.j
 
             /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ BottomMessageConfirmDialog f14967b;
+            public final /* synthetic */ BottomMessageConfirmDialog f16215b;
 
             {
-                this.f14967b = this;
+                this.f16215b = this;
             }
 
-            @Override // Ne.d
-            public final Object e(Object obj) {
+            @Override // Pe.d
+            public final Object f(Object obj) {
+                int i10 = i7;
+                C c10 = C.f1672a;
+                BottomMessageConfirmDialog bottomMessageConfirmDialog = this.f16215b;
+                View view2 = (View) obj;
+                switch (i10) {
+                    case 0:
+                        Xe.e[] eVarArr = BottomMessageConfirmDialog.f29311y;
+                        Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                        bottomMessageConfirmDialog.getClass();
+                        bottomMessageConfirmDialog.j();
+                        break;
+                    default:
+                        Xe.e[] eVarArr2 = BottomMessageConfirmDialog.f29311y;
+                        Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                        bottomMessageConfirmDialog.C().f15800c.setSelected(!bottomMessageConfirmDialog.C().f15800c.isSelected());
+                        bottomMessageConfirmDialog.f29313x = Boolean.valueOf(bottomMessageConfirmDialog.C().f15800c.isSelected());
+                        break;
+                }
+                return c10;
+            }
+        });
+        final int i10 = 1;
+        o.r(C().f15800c, new d(this) { // from class: Yd.j
+
+            /* JADX INFO: renamed from: b, reason: collision with root package name */
+            public final /* synthetic */ BottomMessageConfirmDialog f16215b;
+
+            {
+                this.f16215b = this;
+            }
+
+            @Override // Pe.d
+            public final Object f(Object obj) {
                 int i11 = i10;
-                A a10 = A.f48718a;
-                BottomMessageConfirmDialog bottomMessageConfirmDialog = this.f14967b;
+                C c10 = C.f1672a;
+                BottomMessageConfirmDialog bottomMessageConfirmDialog = this.f16215b;
                 View view2 = (View) obj;
                 switch (i11) {
                     case 0:
-                        Ve.e[] eVarArr = BottomMessageConfirmDialog.f30093y;
-                        Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                        Xe.e[] eVarArr = BottomMessageConfirmDialog.f29311y;
+                        Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
                         bottomMessageConfirmDialog.getClass();
-                        bottomMessageConfirmDialog.k();
+                        bottomMessageConfirmDialog.j();
                         break;
                     default:
-                        Ve.e[] eVarArr2 = BottomMessageConfirmDialog.f30093y;
-                        Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                        bottomMessageConfirmDialog.C().f14717c.setSelected(!bottomMessageConfirmDialog.C().f14717c.isSelected());
-                        bottomMessageConfirmDialog.f30095x = Boolean.valueOf(bottomMessageConfirmDialog.C().f14717c.isSelected());
+                        Xe.e[] eVarArr2 = BottomMessageConfirmDialog.f29311y;
+                        Qe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
+                        bottomMessageConfirmDialog.C().f15800c.setSelected(!bottomMessageConfirmDialog.C().f15800c.isSelected());
+                        bottomMessageConfirmDialog.f29313x = Boolean.valueOf(bottomMessageConfirmDialog.C().f15800c.isSelected());
                         break;
                 }
-                return a10;
+                return c10;
             }
         });
-        final int i11 = 1;
-        n.r(C().f14717c, new d(this) { // from class: Wd.i
-
-            /* JADX INFO: renamed from: b, reason: collision with root package name */
-            public final /* synthetic */ BottomMessageConfirmDialog f14967b;
-
-            {
-                this.f14967b = this;
-            }
-
-            @Override // Ne.d
-            public final Object e(Object obj) {
-                int i12 = i11;
-                A a10 = A.f48718a;
-                BottomMessageConfirmDialog bottomMessageConfirmDialog = this.f14967b;
-                View view2 = (View) obj;
-                switch (i12) {
-                    case 0:
-                        Ve.e[] eVarArr = BottomMessageConfirmDialog.f30093y;
-                        Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                        bottomMessageConfirmDialog.getClass();
-                        bottomMessageConfirmDialog.k();
-                        break;
-                    default:
-                        Ve.e[] eVarArr2 = BottomMessageConfirmDialog.f30093y;
-                        Oe.k.e(view2, AdvanceSetting.NETWORK_TYPE);
-                        bottomMessageConfirmDialog.C().f14717c.setSelected(!bottomMessageConfirmDialog.C().f14717c.isSelected());
-                        bottomMessageConfirmDialog.f30095x = Boolean.valueOf(bottomMessageConfirmDialog.C().f14717c.isSelected());
-                        break;
-                }
-                return a10;
-            }
-        });
-        Boolean bool = this.f30095x;
+        Boolean bool = this.f29313x;
         if (bool != null) {
             boolean zBooleanValue = bool.booleanValue();
-            C().f14718d.setVisibility(0);
-            C().f14717c.setSelected(zBooleanValue);
+            C().f15801d.setVisibility(0);
+            C().f15800c.setSelected(zBooleanValue);
         }
     }
 
-    @Override // com.remote.widget.dialog.BaseBottomDialog, com.google.android.material.bottomsheet.BottomSheetDialogFragment, androidx.appcompat.app.AppCompatDialogFragment, androidx.fragment.app.DialogFragment
-    public final Dialog q(Bundle bundle) {
-        Dialog dialogQ = super.q(bundle);
-        dialogQ.setCanceledOnTouchOutside(false);
-        return dialogQ;
-    }
-
     @Override // androidx.fragment.app.DialogFragment
-    public final void m() {
+    public final void l() {
     }
 }

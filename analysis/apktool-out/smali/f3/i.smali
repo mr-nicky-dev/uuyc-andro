@@ -1,6 +1,6 @@
 .class public final Lf3/i;
 .super Lf3/I;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -97,15 +97,15 @@
 
 
 # virtual methods
-.method public final a(Lf3/b0;Lf3/b0;La3/E;La3/E;)Z
+.method public final a(Lf3/b0;Lf3/b0;La3/D;La3/D;)Z
     .locals 9
 
     .line 1
-    iget v2, p3, La3/E;->a:I
+    iget v2, p3, La3/D;->a:I
 
     .line 2
     .line 3
-    iget v3, p3, La3/E;->b:I
+    iget v3, p3, La3/D;->b:I
 
     .line 4
     .line 5
@@ -121,11 +121,11 @@
 
     .line 10
     .line 11
-    iget p4, p3, La3/E;->a:I
+    iget p4, p3, La3/D;->a:I
 
     .line 12
     .line 13
-    iget p3, p3, La3/E;->b:I
+    iget p3, p3, La3/D;->b:I
 
     .line 14
     .line 15
@@ -139,11 +139,11 @@
 
     .line 18
     :cond_0
-    iget p3, p4, La3/E;->a:I
+    iget p3, p4, La3/D;->a:I
 
     .line 19
     .line 20
-    iget p4, p4, La3/E;->b:I
+    iget p4, p4, La3/D;->b:I
 
     .line 21
     .line 22

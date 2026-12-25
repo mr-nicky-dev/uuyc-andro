@@ -1,22 +1,22 @@
 .class public final Lcom/remote/virtual_key/ui/fragment/VKPickFragment;
 .super Lcom/remote/provider/BlinkFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final synthetic q:[LVe/e;
+.field public static final synthetic q:[LXe/e;
 
 
 # instance fields
-.field public final g:LI7/g;
+.field public final g:Lio/sentry/internal/debugmeta/c;
 
 .field public final h:Ljava/lang/Object;
 
 .field public final i:Ljava/lang/Object;
 
-.field public final j:Laa/l;
+.field public final j:Lca/l;
 
-.field public k:LUe/h;
+.field public k:LWe/h;
 
 .field public l:Ljava/lang/String;
 
@@ -34,7 +34,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, LOe/p;
+    new-instance v0, LQe/p;
 
     .line 2
     .line 3
@@ -53,12 +53,12 @@
     const/4 v4, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LOe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2, v3, v4}, LQe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v1, LOe/w;->a:LOe/x;
+    sget-object v1, LQe/w;->a:LQe/x;
 
     .line 14
     .line 15
@@ -70,7 +70,7 @@
     const/4 v1, 0x1
 
     .line 19
-    new-array v1, v1, [LVe/e;
+    new-array v1, v1, [LXe/e;
 
     .line 20
     .line 21
@@ -78,7 +78,7 @@
 
     .line 22
     .line 23
-    sput-object v1, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->q:[LVe/e;
+    sput-object v1, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->q:[LXe/e;
 
     .line 24
     .line 25
@@ -94,11 +94,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lsd/c0;->i:Lsd/c0;
+    sget-object v0, Lud/b0;->i:Lud/b0;
 
     .line 5
     .line 6
-    invoke-static {p0, v0}, Lp4/g;->i(Landroidx/fragment/app/Fragment;LNe/d;)LI7/g;
+    invoke-static {p0, v0}, LE/e;->m(Landroidx/fragment/app/Fragment;LPe/d;)Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
@@ -106,40 +106,40 @@
     move-result-object v0
 
     .line 10
-    iput-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->g:LI7/g;
+    iput-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->g:Lio/sentry/internal/debugmeta/c;
 
     .line 11
     .line 12
-    new-instance v0, Lsd/a0;
+    new-instance v0, Lud/Z;
 
     .line 13
     .line 14
     const/4 v1, 0x0
 
     .line 15
-    invoke-direct {v0, p0, v1}, Lsd/a0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPickFragment;I)V
+    invoke-direct {v0, p0, v1}, Lud/Z;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPickFragment;I)V
 
     .line 16
     .line 17
     .line 18
-    sget-object v1, Lye/i;->c:Lye/i;
+    sget-object v1, LAe/j;->c:LAe/j;
 
     .line 19
     .line 20
-    new-instance v2, Lsd/k;
+    new-instance v2, Lud/k;
 
     .line 21
     .line 22
-    const/16 v3, 0x8
+    const/16 v3, 0x9
 
     .line 23
     .line 24
-    invoke-direct {v2, p0, v0, v3}, Lsd/k;-><init>(Landroidx/fragment/app/Fragment;LNe/a;I)V
+    invoke-direct {v2, p0, v0, v3}, Lud/k;-><init>(Landroidx/fragment/app/Fragment;LPe/a;I)V
 
     .line 25
     .line 26
     .line 27
-    invoke-static {v1, v2}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v1, v2}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 28
     .line 29
@@ -151,32 +151,32 @@
 
     .line 32
     .line 33
-    new-instance v0, Lsd/a0;
+    new-instance v0, Lud/Z;
 
     .line 34
     .line 35
     const/4 v2, 0x1
 
     .line 36
-    invoke-direct {v0, p0, v2}, Lsd/a0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPickFragment;I)V
+    invoke-direct {v0, p0, v2}, Lud/Z;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPickFragment;I)V
 
     .line 37
     .line 38
     .line 39
-    new-instance v2, Lsd/k;
+    new-instance v2, Lud/k;
 
     .line 40
     .line 41
-    const/16 v3, 0x9
+    const/16 v3, 0xa
 
     .line 42
     .line 43
-    invoke-direct {v2, p0, v0, v3}, Lsd/k;-><init>(Landroidx/fragment/app/Fragment;LNe/a;I)V
+    invoke-direct {v2, p0, v0, v3}, Lud/k;-><init>(Landroidx/fragment/app/Fragment;LPe/a;I)V
 
     .line 44
     .line 45
     .line 46
-    invoke-static {v1, v2}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v1, v2}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 47
     .line 48
@@ -188,7 +188,7 @@
 
     .line 51
     .line 52
-    new-instance v0, Laa/l;
+    new-instance v0, Lca/l;
 
     .line 53
     .line 54
@@ -197,23 +197,23 @@
     .line 55
     .line 56
     .line 57
-    iput-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->j:Laa/l;
+    iput-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->j:Lca/l;
 
     .line 58
     .line 59
-    new-instance v0, LUe/h;
+    new-instance v0, LWe/h;
 
     .line 60
     .line 61
     const/4 v1, 0x1
 
     .line 62
-    invoke-direct {v0, v1, v1, v1}, LUe/f;-><init>(III)V
+    invoke-direct {v0, v1, v1, v1}, LWe/f;-><init>(III)V
 
     .line 63
     .line 64
     .line 65
-    iput-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->k:LUe/h;
+    iput-object v0, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->k:LWe/h;
 
     .line 66
     .line 67
@@ -230,11 +230,11 @@
 
 
 # virtual methods
-.method public final m()Lld/i;
+.method public final l()Lnd/i;
     .locals 2
 
     .line 1
-    sget-object v0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->q:[LVe/e;
+    sget-object v0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->q:[LXe/e;
 
     .line 2
     .line 3
@@ -245,11 +245,11 @@
 
     .line 5
     .line 6
-    iget-object v1, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->g:LI7/g;
+    iget-object v1, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->g:Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v1, p0, v0}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
+    invoke-virtual {v1, p0, v0}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
 
     .line 9
     .line 10
@@ -257,7 +257,7 @@
     move-result-object v0
 
     .line 12
-    check-cast v0, Lld/i;
+    check-cast v0, Lnd/i;
 
     .line 13
     .line 14
@@ -272,12 +272,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->m()Lld/i;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->l()Lnd/i;
 
     .line 7
     .line 8
@@ -285,7 +285,7 @@
     move-result-object p1
 
     .line 10
-    iget-object p1, p1, Lld/i;->a:Landroid/widget/LinearLayout;
+    iget-object p1, p1, Lnd/i;->a:Landroid/widget/LinearLayout;
 
     .line 11
     .line 12
@@ -293,7 +293,7 @@
 
     .line 13
     .line 14
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 15
     .line 16
@@ -309,7 +309,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -395,7 +395,7 @@
     move-result-object v4
 
     .line 45
-    invoke-static {v4, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 46
     .line 47
@@ -465,7 +465,7 @@
     .line 79
     .line 80
     :cond_0
-    new-instance v4, LUe/h;
+    new-instance v4, LWe/h;
 
     .line 81
     .line 82
@@ -477,12 +477,12 @@
 
     .line 85
     .line 86
-    invoke-direct {v4, v5, p1, v3}, LUe/f;-><init>(III)V
+    invoke-direct {v4, v5, p1, v3}, LWe/f;-><init>(III)V
 
     .line 87
     .line 88
     .line 89
-    iput-object v4, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->k:LUe/h;
+    iput-object v4, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->k:LWe/h;
 
     .line 90
     .line 91
@@ -492,7 +492,7 @@
     .line 93
     .line 94
     :cond_1
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->m()Lld/i;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->l()Lnd/i;
 
     .line 95
     .line 96
@@ -500,20 +500,20 @@
     move-result-object p1
 
     .line 98
-    iget-object v4, p1, Lld/i;->b:Landroid/widget/ImageView;
+    iget-object v4, p1, Lnd/i;->b:Landroid/widget/ImageView;
 
     .line 99
     .line 100
-    new-instance v5, Lsd/b0;
+    new-instance v5, Lud/a0;
 
     .line 101
     .line 102
-    invoke-direct {v5, p0, p2}, Lsd/b0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPickFragment;I)V
+    invoke-direct {v5, p0, p2}, Lud/a0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPickFragment;I)V
 
     .line 103
     .line 104
     .line 105
-    invoke-static {v4, v5}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {v4, v5}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 106
     .line 107
@@ -598,7 +598,7 @@
 
     .line 149
     .line 150
-    invoke-static {v7, v8}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v7, v8}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 151
     .line 152
@@ -642,12 +642,12 @@
     move-result-object v7
 
     .line 172
-    invoke-static {v7, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 173
     .line 174
     .line 175
-    invoke-static {v5, v7, v1, v9}, Lmg/c;->n(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Landroid/text/style/ForegroundColorSpan;I)V
+    invoke-static {v5, v7, v1, v9}, LD5/h;->i(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Landroid/text/style/ForegroundColorSpan;I)V
 
     .line 176
     .line 177
@@ -660,7 +660,7 @@
 
     .line 180
     .line 181
-    invoke-static {v7, v11}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v7, v11}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 182
     .line 183
@@ -676,7 +676,7 @@
 
     .line 188
     .line 189
-    invoke-static {v7, v10}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v7, v10}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 190
     .line 191
@@ -710,12 +710,12 @@
     move-result-object v7
 
     .line 206
-    invoke-static {v7, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 207
     .line 208
     .line 209
-    invoke-static {v5, v7, v1, v9}, Lmg/c;->n(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Landroid/text/style/ForegroundColorSpan;I)V
+    invoke-static {v5, v7, v1, v9}, LD5/h;->i(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Landroid/text/style/ForegroundColorSpan;I)V
 
     .line 210
     .line 211
@@ -743,7 +743,7 @@
 
     .line 222
     .line 223
-    invoke-static {p2, v11}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p2, v11}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 224
     .line 225
@@ -759,7 +759,7 @@
 
     .line 230
     .line 231
-    invoke-static {v5, p2, v1, v9}, Lmg/c;->n(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Landroid/text/style/ForegroundColorSpan;I)V
+    invoke-static {v5, p2, v1, v9}, LD5/h;->i(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Landroid/text/style/ForegroundColorSpan;I)V
 
     .line 232
     .line 233
@@ -794,11 +794,11 @@
     .line 248
     .line 249
     .line 250
-    iget-object v6, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->k:LUe/h;
+    iget-object v6, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->k:LWe/h;
 
     .line 251
     .line 252
-    iget v6, v6, LUe/f;->a:I
+    iget v6, v6, LWe/f;->a:I
 
     .line 253
     .line 254
@@ -816,11 +816,11 @@
     .line 260
     .line 261
     .line 262
-    iget-object v6, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->k:LUe/h;
+    iget-object v6, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->k:LWe/h;
 
     .line 263
     .line 264
-    iget v6, v6, LUe/f;->b:I
+    iget v6, v6, LWe/f;->b:I
 
     .line 265
     .line 266
@@ -836,7 +836,7 @@
     move-result-object v4
 
     .line 272
-    invoke-static {v5, v4, v1, v9}, Lmg/c;->n(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Landroid/text/style/ForegroundColorSpan;I)V
+    invoke-static {v5, v4, v1, v9}, LD5/h;->i(Landroid/text/SpannableStringBuilder;Ljava/lang/String;Landroid/text/style/ForegroundColorSpan;I)V
 
     .line 273
     .line 274
@@ -855,7 +855,7 @@
     .line 281
     .line 282
     :cond_5
-    iget-object p2, p1, Lld/i;->e:Landroid/widget/TextView;
+    iget-object p2, p1, Lnd/i;->e:Landroid/widget/TextView;
 
     .line 283
     .line 284
@@ -864,23 +864,23 @@
     .line 285
     .line 286
     .line 287
-    iget-object p1, p1, Lld/i;->d:Landroid/widget/TextView;
+    iget-object p1, p1, Lnd/i;->d:Landroid/widget/TextView;
 
     .line 288
     .line 289
-    iget-object p2, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->k:LUe/h;
+    iget-object p2, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->k:LWe/h;
 
     .line 290
     .line 291
-    iget v0, p2, LUe/f;->a:I
+    iget v0, p2, LWe/f;->a:I
 
     .line 292
     .line 293
-    iget p2, p2, LUe/f;->b:I
+    iget p2, p2, LWe/f;->b:I
 
     .line 294
     .line 295
-    iget-object v4, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->j:Laa/l;
+    iget-object v4, p0, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->j:Lca/l;
 
     .line 296
     .line 297
@@ -1000,7 +1000,7 @@
     .line 350
     .line 351
     .line 352
-    invoke-static {p2}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {p2}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 353
     .line 354
@@ -1033,7 +1033,7 @@
     .line 365
     .line 366
     .line 367
-    invoke-static {p2}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {p2}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 368
     .line 369
@@ -1071,7 +1071,7 @@
     .line 381
     .line 382
     .line 383
-    invoke-static {p2}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {p2}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 384
     .line 385
@@ -1085,16 +1085,16 @@
     .line 388
     .line 389
     .line 390
-    new-instance p2, Lsd/b0;
+    new-instance p2, Lud/a0;
 
     .line 391
     .line 392
-    invoke-direct {p2, p0, p1}, Lsd/b0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPickFragment;Landroid/widget/TextView;)V
+    invoke-direct {p2, p0, p1}, Lud/a0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPickFragment;Landroid/widget/TextView;)V
 
     .line 393
     .line 394
     .line 395
-    invoke-static {p1, p2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p1, p2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 396
     .line 397
@@ -1115,16 +1115,16 @@
     move-result-object p1
 
     .line 406
-    new-instance p2, Lsd/b0;
+    new-instance p2, Lud/a0;
 
     .line 407
     .line 408
-    invoke-direct {p2, p0, v2}, Lsd/b0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPickFragment;I)V
+    invoke-direct {p2, p0, v2}, Lud/a0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPickFragment;I)V
 
     .line 409
     .line 410
     .line 411
-    invoke-static {p1, p0, p2}, LO4/c;->R(Lc/y;Landroidx/lifecycle/v;LNe/d;)V
+    invoke-static {p1, p0, p2}, Lw7/c;->f(Lc/y;Landroidx/lifecycle/v;LPe/d;)V
 
     .line 412
     .line 413
@@ -1141,21 +1141,21 @@
 
     .line 419
     .line 420
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 421
     .line 422
     .line 423
-    new-instance p2, Lsd/b0;
+    new-instance p2, Lud/a0;
 
     .line 424
     .line 425
-    invoke-direct {p2, p0, v3}, Lsd/b0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPickFragment;I)V
+    invoke-direct {p2, p0, v3}, Lud/a0;-><init>(Lcom/remote/virtual_key/ui/fragment/VKPickFragment;I)V
 
     .line 426
     .line 427
     .line 428
-    new-instance v0, LD9/j0;
+    new-instance v0, LE9/i0;
 
     .line 429
     .line 430
@@ -1163,12 +1163,12 @@
 
     .line 431
     .line 432
-    invoke-direct {v0, v5, p2}, LD9/j0;-><init>(ILNe/d;)V
+    invoke-direct {v0, v5, p2}, LE9/i0;-><init>(ILPe/d;)V
 
     .line 433
     .line 434
     .line 435
-    invoke-virtual {v4, p1, v0}, Laa/l;->e(Landroidx/lifecycle/v;Landroidx/lifecycle/G;)V
+    invoke-virtual {v4, p1, v0}, Lca/l;->e(Landroidx/lifecycle/v;Landroidx/lifecycle/G;)V
 
     .line 436
     .line 437
@@ -1197,7 +1197,7 @@
 
     .line 449
     :cond_e
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->m()Lld/i;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->l()Lnd/i;
 
     .line 450
     .line 451
@@ -1205,7 +1205,7 @@
     move-result-object p1
 
     .line 453
-    iget-object p1, p1, Lld/i;->c:Landroid/widget/FrameLayout;
+    iget-object p1, p1, Lnd/i;->c:Landroid/widget/FrameLayout;
 
     .line 454
     .line 455
@@ -1220,7 +1220,7 @@
 
     .line 459
     .line 460
-    invoke-interface {p1}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {p1}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 461
     .line 462
@@ -1228,11 +1228,11 @@
     move-result-object p1
 
     .line 464
-    check-cast p1, Lxd/b;
+    check-cast p1, Lzd/c;
 
     .line 465
     .line 466
-    iget-object p1, p1, Lxd/b;->c:Ljava/util/ArrayList;
+    iget-object p1, p1, Lzd/c;->c:Ljava/util/ArrayList;
 
     .line 467
     .line 468
@@ -1266,7 +1266,7 @@
     move-result-object p2
 
     .line 482
-    check-cast p2, Lod/H;
+    check-cast p2, Lqd/H;
 
     .line 483
     .line 484
@@ -1278,7 +1278,7 @@
 
     .line 487
     .line 488
-    iget-object v5, p2, Lod/H;->a:Ljava/lang/String;
+    iget-object v5, p2, Lqd/H;->a:Ljava/lang/String;
 
     .line 489
     .line 490
@@ -1294,11 +1294,11 @@
 
     .line 495
     .line 496
-    sget-object v0, Lwd/b;->a:Ljava/lang/Object;
+    sget-object v0, Lyd/c;->a:Ljava/lang/Object;
 
     .line 497
     .line 498
-    invoke-static {p2}, Lwd/b;->j(Lod/H;)LBd/o;
+    invoke-static {p2}, Lyd/c;->j(Lqd/H;)LDd/o;
 
     .line 499
     .line 500
@@ -1306,15 +1306,15 @@
     move-result-object v0
 
     .line 502
-    iget-object v6, v0, LBd/o;->c:Ljava/lang/String;
+    iget-object v6, v0, LDd/o;->c:Ljava/lang/String;
 
     .line 503
     .line 504
-    iget-object v7, v0, LBd/o;->e:Ljava/lang/String;
+    iget-object v7, v0, LDd/o;->e:Ljava/lang/String;
 
     .line 505
     .line 506
-    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->m()Lld/i;
+    invoke-virtual {p0}, Lcom/remote/virtual_key/ui/fragment/VKPickFragment;->l()Lnd/i;
 
     .line 507
     .line 508
@@ -1329,7 +1329,7 @@
 
     .line 512
     .line 513
-    invoke-static {v10}, Lm5/e;->G(I)F
+    invoke-static {v10}, LD5/a;->F(I)F
 
     .line 514
     .line 515
@@ -1337,7 +1337,7 @@
     move-result v10
 
     .line 517
-    invoke-static {v2}, Lha/s;->f(Z)Laa/h;
+    invoke-static {v2}, Lja/q;->f(Z)Lca/h;
 
     .line 518
     .line 519
@@ -1345,7 +1345,7 @@
     move-result-object v11
 
     .line 521
-    iget v11, v11, Laa/h;->b:I
+    iget v11, v11, Lca/h;->b:I
 
     .line 522
     .line 523
@@ -1358,7 +1358,7 @@
     sub-float/2addr v9, v10
 
     .line 526
-    instance-of v10, p2, Lod/F;
+    instance-of v10, p2, Lqd/F;
 
     .line 527
     .line 528
@@ -1386,7 +1386,7 @@
     move-result-object v10
 
     .line 540
-    invoke-static {v10, v12}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v10, v12}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 541
     .line 542
@@ -1396,7 +1396,7 @@
     .line 544
     .line 545
     .line 546
-    invoke-interface {v11}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v11}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 547
     .line 548
@@ -1404,15 +1404,15 @@
     move-result-object v10
 
     .line 550
-    check-cast v10, Lxd/d;
+    check-cast v10, Lzd/e;
 
     .line 551
     .line 552
-    iget-object v10, v10, Lxd/d;->b:Lic/f;
+    iget-object v10, v10, Lzd/e;->b:Lkc/f;
 
     .line 553
     .line 554
-    invoke-static {v10, v7}, Lwd/b;->b(Lic/f;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v10, v7}, Lyd/c;->b(Lkc/f;Ljava/lang/String;)Ljava/lang/String;
 
     .line 555
     .line 556
@@ -1429,7 +1429,7 @@
 
     .line 562
     :cond_11
-    instance-of v10, p2, Lod/y;
+    instance-of v10, p2, Lqd/y;
 
     .line 563
     .line 564
@@ -1449,7 +1449,7 @@
     move-result-object v10
 
     .line 572
-    invoke-static {v10, v12}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v10, v12}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 573
     .line 574
@@ -1464,7 +1464,7 @@
     .line 579
     .line 580
     .line 581
-    invoke-interface {v11}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v11}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 582
     .line 583
@@ -1472,15 +1472,15 @@
     move-result-object v6
 
     .line 585
-    check-cast v6, Lxd/d;
+    check-cast v6, Lzd/e;
 
     .line 586
     .line 587
-    iget-object v6, v6, Lxd/d;->b:Lic/f;
+    iget-object v6, v6, Lzd/e;->b:Lkc/f;
 
     .line 588
     .line 589
-    invoke-static {v6, v7}, Lwd/b;->a(Lic/f;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v6, v7}, Lyd/c;->a(Lkc/f;Ljava/lang/String;)Ljava/lang/String;
 
     .line 590
     .line 591
@@ -1497,7 +1497,7 @@
 
     .line 597
     :cond_12
-    instance-of v6, p2, Lod/E;
+    instance-of v6, p2, Lqd/E;
 
     .line 598
     .line 599
@@ -1505,7 +1505,7 @@
 
     .line 600
     .line 601
-    instance-of p2, p2, Lod/b;
+    instance-of p2, p2, Lqd/b;
 
     .line 602
     .line 603
@@ -1537,7 +1537,7 @@
     move-result-object v6
 
     .line 614
-    invoke-static {v6, v12}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, v12}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 615
     .line 616
@@ -1547,7 +1547,7 @@
     .line 618
     .line 619
     .line 620
-    invoke-virtual {v0}, LBd/o;->a()Ljava/lang/String;
+    invoke-virtual {v0}, LDd/o;->a()Ljava/lang/String;
 
     .line 621
     .line 622
@@ -1574,11 +1574,11 @@
 
     .line 633
     .line 634
-    sget-object v7, LAd/b;->d:LAd/b;
+    sget-object v7, LCd/b;->d:LCd/b;
 
     .line 635
     .line 636
-    invoke-virtual {p2, v6, v7}, Lcom/remote/virtual_key/ui/view/VKWidget;->v(Ljava/lang/String;LAd/b;)V
+    invoke-virtual {p2, v6, v7}, Lcom/remote/virtual_key/ui/view/VKWidget;->v(Ljava/lang/String;LCd/b;)V
 
     .line 637
     .line 638
@@ -1588,7 +1588,7 @@
     .line 640
     .line 641
     .line 642
-    invoke-virtual {v0}, LBd/o;->c()F
+    invoke-virtual {v0}, LDd/o;->c()F
 
     .line 643
     .line 644
@@ -1596,7 +1596,7 @@
     move-result v6
 
     .line 646
-    invoke-virtual {v0}, LBd/o;->d()F
+    invoke-virtual {v0}, LDd/o;->d()F
 
     .line 647
     .line 648
@@ -1604,11 +1604,11 @@
     move-result v7
 
     .line 650
-    iget-object v0, v0, LBd/o;->f:LBd/l;
+    iget-object v0, v0, LDd/o;->f:LDd/l;
 
     .line 651
     .line 652
-    iget v0, v0, LBd/l;->b:F
+    iget v0, v0, LDd/l;->b:F
 
     .line 653
     .line 654
@@ -1617,20 +1617,20 @@
     .line 655
     .line 656
     .line 657
-    new-instance v0, Ls9/B1;
+    new-instance v0, Lt9/z1;
 
     .line 658
     .line 659
-    const/16 v6, 0x9
+    const/16 v6, 0xb
 
     .line 660
     .line 661
-    invoke-direct {v0, v6, p0}, Ls9/B1;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v6, p0}, Lt9/z1;-><init>(ILjava/lang/Object;)V
 
     .line 662
     .line 663
     .line 664
-    iput-object v0, p2, Lcom/remote/virtual_key/ui/view/VKWidget;->m:LNe/f;
+    iput-object v0, p2, Lcom/remote/virtual_key/ui/view/VKWidget;->m:LPe/f;
 
     .line 665
     .line 666
@@ -1671,7 +1671,7 @@
     .line 681
     .line 682
     .line 683
-    iget-object v0, v8, Lld/i;->c:Landroid/widget/FrameLayout;
+    iget-object v0, v8, Lnd/i;->c:Landroid/widget/FrameLayout;
 
     .line 684
     .line 685
@@ -1705,7 +1705,7 @@
 
     .line 699
     .line 700
-    invoke-static {p2}, Lba/n;->f(Landroid/view/View;)V
+    invoke-static {p2}, Lda/o;->f(Landroid/view/View;)V
 
     .line 701
     .line 702
@@ -1715,28 +1715,24 @@
     .line 704
     .line 705
     :cond_17
-    new-instance v0, La0/Y;
+    new-instance v0, Lda/h;
 
     .line 706
     .line 707
-    const/16 v5, 0x18
+    invoke-direct {v0, v2}, Lda/h;-><init>(I)V
 
     .line 708
     .line 709
-    invoke-direct {v0, v5}, La0/Y;-><init>(I)V
-
     .line 710
+    invoke-static {p2, v0}, Lda/o;->c(Landroid/view/View;LPe/d;)V
+
     .line 711
     .line 712
-    invoke-static {p2, v0}, Lba/n;->c(Landroid/view/View;LNe/d;)V
-
     .line 713
-    .line 714
-    .line 715
     goto/16 :goto_6
 
-    .line 716
-    .line 717
+    .line 714
+    .line 715
     :cond_18
     return-void
 .end method

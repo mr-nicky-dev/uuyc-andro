@@ -1,10 +1,10 @@
 .class public abstract Lcom/remote/proto/FileTransferFtpSendReq;
 .super Lcom/remote/proto/SendRpcRequest;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final n:J
+.field public final d:J
 
 
 # direct methods
@@ -19,7 +19,7 @@
     const-wide/32 v0, 0xea60
 
     .line 3
-    iput-wide v0, p0, Lcom/remote/proto/FileTransferFtpSendReq;->n:J
+    iput-wide v0, p0, Lcom/remote/proto/FileTransferFtpSendReq;->d:J
 
     return-void
 .end method
@@ -35,18 +35,18 @@
 
 
 # virtual methods
-.method public final R()J
+.method public final L0()J
     .locals 2
 
     .line 1
-    iget-wide v0, p0, Lcom/remote/proto/FileTransferFtpSendReq;->n:J
+    iget-wide v0, p0, Lcom/remote/proto/FileTransferFtpSendReq;->d:J
 
     .line 2
     .line 3
     return-wide v0
 .end method
 
-.method public final S(Lic/f;)Z
+.method public final M0(Lkc/f;)Z
     .locals 1
 
     .line 1
@@ -54,12 +54,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    invoke-static {p1}, Lm5/a;->x(Lic/f;)Z
+    invoke-static {p1}, LU3/f;->v(Lkc/f;)Z
 
     .line 7
     .line 8

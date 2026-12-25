@@ -1,18 +1,18 @@
 package com.remote.streamer.push;
 
 import A0.AbstractC0055b;
-import Af.T;
-import Af.e0;
-import Af.i0;
-import Oe.f;
-import Oe.k;
-import Z.AbstractC0978a;
-import p286u.AbstractC2594p;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.T;
+import Cf.e0;
+import Cf.i0;
+import Qe.f;
+import Qe.k;
+import Z.AbstractC0945a;
+import p287u.AbstractC2552p;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class CloudPcDeviceShutDown extends PushMsg {
@@ -20,7 +20,7 @@ public final class CloudPcDeviceShutDown extends PushMsg {
     public static final Companion Companion = new Companion(null);
     private final ShutDownTips data;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -34,7 +34,7 @@ public final class CloudPcDeviceShutDown extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class ShutDownTips {
         public static final int $stable = 0;
@@ -44,7 +44,7 @@ public final class CloudPcDeviceShutDown extends PushMsg {
         private final String msg;
         private final String title;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -58,57 +58,57 @@ public final class CloudPcDeviceShutDown extends PushMsg {
             }
         }
 
-        public /* synthetic */ ShutDownTips(int i10, String str, String str2, String str3, String str4, e0 e0Var) {
-            if (1 != (i10 & 1)) {
-                T.g(i10, 1, CloudPcDeviceShutDown$ShutDownTips$$serializer.INSTANCE.getDescriptor());
+        public /* synthetic */ ShutDownTips(int i7, String str, String str2, String str3, String str4, e0 e0Var) {
+            if (1 != (i7 & 1)) {
+                T.g(i7, 1, CloudPcDeviceShutDown$ShutDownTips$$serializer.INSTANCE.getDescriptor());
                 throw null;
             }
             this.deviceId = str;
-            if ((i10 & 2) == 0) {
+            if ((i7 & 2) == 0) {
                 this.deviceName = "";
             } else {
                 this.deviceName = str2;
             }
-            if ((i10 & 4) == 0) {
+            if ((i7 & 4) == 0) {
                 this.title = "";
             } else {
                 this.title = str3;
             }
-            if ((i10 & 8) == 0) {
+            if ((i7 & 8) == 0) {
                 this.msg = "";
             } else {
                 this.msg = str4;
             }
         }
 
-        public static /* synthetic */ ShutDownTips copy$default(ShutDownTips shutDownTips, String str, String str2, String str3, String str4, int i10, Object obj) {
-            if ((i10 & 1) != 0) {
+        public static /* synthetic */ ShutDownTips copy$default(ShutDownTips shutDownTips, String str, String str2, String str3, String str4, int i7, Object obj) {
+            if ((i7 & 1) != 0) {
                 str = shutDownTips.deviceId;
             }
-            if ((i10 & 2) != 0) {
+            if ((i7 & 2) != 0) {
                 str2 = shutDownTips.deviceName;
             }
-            if ((i10 & 4) != 0) {
+            if ((i7 & 4) != 0) {
                 str3 = shutDownTips.title;
             }
-            if ((i10 & 8) != 0) {
+            if ((i7 & 8) != 0) {
                 str4 = shutDownTips.msg;
             }
             return shutDownTips.copy(str, str2, str3, str4);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(ShutDownTips shutDownTips, p371zf.b bVar, g gVar) {
-            bVar.m(gVar, 0, shutDownTips.deviceId);
-            if (bVar.g(gVar) || !k.a(shutDownTips.deviceName, "")) {
-                bVar.m(gVar, 1, shutDownTips.deviceName);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(ShutDownTips shutDownTips, Bf.b bVar, g gVar) {
+            bVar.k(gVar, 0, shutDownTips.deviceId);
+            if (bVar.p(gVar) || !k.a(shutDownTips.deviceName, "")) {
+                bVar.k(gVar, 1, shutDownTips.deviceName);
             }
-            if (bVar.g(gVar) || !k.a(shutDownTips.title, "")) {
-                bVar.p(gVar, 2, i0.f1636a, shutDownTips.title);
+            if (bVar.p(gVar) || !k.a(shutDownTips.title, "")) {
+                bVar.A(gVar, 2, i0.f3915a, shutDownTips.title);
             }
-            if (!bVar.g(gVar) && k.a(shutDownTips.msg, "")) {
+            if (!bVar.p(gVar) && k.a(shutDownTips.msg, "")) {
                 return;
             }
-            bVar.p(gVar, 3, i0.f1636a, shutDownTips.msg);
+            bVar.A(gVar, 3, i0.f3915a, shutDownTips.msg);
         }
 
         public final String component1() {
@@ -171,7 +171,7 @@ public final class CloudPcDeviceShutDown extends PushMsg {
         public String toString() {
             String str = this.deviceId;
             String str2 = this.deviceName;
-            return AbstractC0978a.o(AbstractC2594p.i("ShutDownTips(deviceId=", str, ", deviceName=", str2, ", title="), this.title, ", msg=", this.msg, ")");
+            return AbstractC0945a.o(AbstractC2552p.i("ShutDownTips(deviceId=", str, ", deviceName=", str2, ", title="), this.title, ", msg=", this.msg, ")");
         }
 
         public ShutDownTips(String str, String str2, String str3, String str4) {
@@ -183,8 +183,8 @@ public final class CloudPcDeviceShutDown extends PushMsg {
             this.msg = str4;
         }
 
-        public /* synthetic */ ShutDownTips(String str, String str2, String str3, String str4, int i10, f fVar) {
-            this(str, (i10 & 2) != 0 ? "" : str2, (i10 & 4) != 0 ? "" : str3, (i10 & 8) != 0 ? "" : str4);
+        public /* synthetic */ ShutDownTips(String str, String str2, String str3, String str4, int i7, f fVar) {
+            this(str, (i7 & 2) != 0 ? "" : str2, (i7 & 4) != 0 ? "" : str3, (i7 & 8) != 0 ? "" : str4);
         }
 
         public static /* synthetic */ void getDeviceId$annotations() {
@@ -201,25 +201,25 @@ public final class CloudPcDeviceShutDown extends PushMsg {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ CloudPcDeviceShutDown(int i10, ShutDownTips shutDownTips, e0 e0Var) {
-        super(i10, e0Var);
-        if (1 != (i10 & 1)) {
-            T.g(i10, 1, CloudPcDeviceShutDown$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ CloudPcDeviceShutDown(int i7, ShutDownTips shutDownTips, e0 e0Var) {
+        super(i7, e0Var);
+        if (1 != (i7 & 1)) {
+            T.g(i7, 1, CloudPcDeviceShutDown$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
         this.data = shutDownTips;
     }
 
-    public static /* synthetic */ CloudPcDeviceShutDown copy$default(CloudPcDeviceShutDown cloudPcDeviceShutDown, ShutDownTips shutDownTips, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ CloudPcDeviceShutDown copy$default(CloudPcDeviceShutDown cloudPcDeviceShutDown, ShutDownTips shutDownTips, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             shutDownTips = cloudPcDeviceShutDown.data;
         }
         return cloudPcDeviceShutDown.copy(shutDownTips);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(CloudPcDeviceShutDown cloudPcDeviceShutDown, p371zf.b bVar, g gVar) {
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(CloudPcDeviceShutDown cloudPcDeviceShutDown, Bf.b bVar, g gVar) {
         PushMsg.write$Self(cloudPcDeviceShutDown, bVar, gVar);
-        bVar.D(gVar, 0, CloudPcDeviceShutDown$ShutDownTips$$serializer.INSTANCE, cloudPcDeviceShutDown.data);
+        bVar.r(gVar, 0, CloudPcDeviceShutDown$ShutDownTips$$serializer.INSTANCE, cloudPcDeviceShutDown.data);
     }
 
     public final ShutDownTips component1() {

@@ -1,46 +1,192 @@
-.class public final Lt9/d;
+.class public final synthetic Lt9/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Loc/d;
+.implements LPe/a;
 
 
 # instance fields
-.field public final synthetic a:Lcom/remote/app/ui/activity/AiChatActivity;
+.field public final synthetic a:I
+
+.field public final synthetic b:Lf9/d;
 
 
 # direct methods
-.method public constructor <init>(Lcom/remote/app/ui/activity/AiChatActivity;)V
+.method public synthetic constructor <init>(Lf9/d;I)V
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, Lt9/d;->a:I
 
     .line 2
     .line 3
-    .line 4
-    iput-object p1, p0, Lt9/d;->a:Lcom/remote/app/ui/activity/AiChatActivity;
+    iput-object p1, p0, Lt9/d;->b:Lf9/d;
 
+    .line 4
     .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
     .line 6
+    .line 7
+    .line 8
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 1
+.method public final invoke()Ljava/lang/Object;
+    .locals 7
 
     .line 1
-    iget-object v0, p0, Lt9/d;->a:Lcom/remote/app/ui/activity/AiChatActivity;
+    iget v0, p0, Lt9/d;->a:I
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lcom/remote/app/ui/activity/AiChatActivity;->finish()V
+    packed-switch v0, :pswitch_data_0
 
     .line 4
     .line 5
     .line 6
-    return-void
+    iget-object v0, p0, Lt9/d;->b:Lf9/d;
+
+    .line 7
+    .line 8
+    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 9
+    .line 10
+    .line 11
+    new-instance v1, LQc/e;
+
+    .line 12
+    .line 13
+    sget-object v2, LQc/i;->V:LQc/i;
+
+    .line 14
+    .line 15
+    invoke-direct {v1, v2}, LQc/m;-><init>(LQc/i;)V
+
+    .line 16
+    .line 17
+    .line 18
+    invoke-virtual {v1}, LQc/m;->a()V
+
+    .line 19
+    .line 20
+    .line 21
+    iget-object v0, v0, Lf9/d;->d:LAe/q;
+
+    .line 22
+    .line 23
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
+
+    .line 24
+    .line 25
+    .line 26
+    move-result-object v0
+
+    .line 27
+    move-object v1, v0
+
+    .line 28
+    check-cast v1, LK8/a;
+
+    .line 29
+    .line 30
+    sget-object v2, LZb/b0;->D:LZb/b0;
+
+    .line 31
+    .line 32
+    sget-object v4, LZb/c0;->a:LZb/c0;
+
+    .line 33
+    .line 34
+    sget-object v5, LZb/c0;->c:LZb/c0;
+
+    .line 35
+    .line 36
+    const/16 v6, 0x12
+
+    .line 37
+    .line 38
+    const/4 v3, 0x0
+
+    .line 39
+    invoke-static/range {v1 .. v6}, LK8/a;->j(LK8/a;LZb/b0;Ljava/lang/String;LZb/c0;LZb/c0;I)V
+
+    .line 40
+    .line 41
+    .line 42
+    :goto_0
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 43
+    .line 44
+    return-object v0
+
+    .line 45
+    :pswitch_0
+    iget-object v0, p0, Lt9/d;->b:Lf9/d;
+
+    .line 46
+    .line 47
+    iget-object v0, v0, Lf9/d;->d:LAe/q;
+
+    .line 48
+    .line 49
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
+
+    .line 50
+    .line 51
+    .line 52
+    move-result-object v0
+
+    .line 53
+    check-cast v0, LK8/a;
+
+    .line 54
+    .line 55
+    invoke-static {v0}, LK8/a;->h(LK8/a;)V
+
+    .line 56
+    .line 57
+    .line 58
+    goto :goto_0
+
+    .line 59
+    :pswitch_1
+    iget-object v0, p0, Lt9/d;->b:Lf9/d;
+
+    .line 60
+    .line 61
+    iget-object v0, v0, Lf9/d;->d:LAe/q;
+
+    .line 62
+    .line 63
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object v0
+
+    .line 67
+    check-cast v0, LK8/a;
+
+    .line 68
+    .line 69
+    invoke-static {v0}, LK8/a;->h(LK8/a;)V
+
+    .line 70
+    .line 71
+    .line 72
+    goto :goto_0
+
+    .line 73
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

@@ -12,7 +12,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DbAdapter {
     private static DbAdapter instance;
@@ -67,9 +67,9 @@ public class DbAdapter {
         return this.mTrackEventOperation.queryDataCount(this.mDbParams.getEventUri(), z ? 1 : 0);
     }
 
-    public void commitActivityCount(int i10) {
+    public void commitActivityCount(int i7) {
         try {
-            this.mPersistentOperation.insertData(this.mDbParams.getActivityStartCountUri(), new JSONObject().put("value", i10));
+            this.mPersistentOperation.insertData(this.mDbParams.getActivityStartCountUri(), new JSONObject().put("value", i7));
         } catch (JSONException e5) {
             SALog.printStackTrace(e5);
         }
@@ -129,9 +129,9 @@ public class DbAdapter {
         }
     }
 
-    public void commitSessionIntervalTime(int i10) {
+    public void commitSessionIntervalTime(int i7) {
         try {
-            this.mPersistentOperation.insertData(this.mDbParams.getSessionTimeUri(), new JSONObject().put("value", i10));
+            this.mPersistentOperation.insertData(this.mDbParams.getSessionTimeUri(), new JSONObject().put("value", i7));
         } catch (JSONException e5) {
             SALog.printStackTrace(e5);
         }
@@ -149,9 +149,9 @@ public class DbAdapter {
         this.mTrackEventOperation.deleteData(this.mDbParams.getEventUri(), "DB_DELETE_ALL");
     }
 
-    public String[] generateDataString(String str, int i10, boolean z) {
+    public String[] generateDataString(String str, int i7, boolean z) {
         try {
-            return this.mTrackEventOperation.queryData(this.mDbParams.getEventUri(), z, i10);
+            return this.mTrackEventOperation.queryData(this.mDbParams.getEventUri(), z, i7);
         } catch (Exception e5) {
             SALog.printStackTrace(e5);
             return null;

@@ -6,15 +6,15 @@ import android.widget.AbsListView;
 import android.widget.ScrollView;
 import androidx.core.view.ScrollingView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class a implements io.sentry.internal.gestures.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final boolean f38240a;
+    public final boolean f38532a;
 
     public a(boolean z) {
-        this.f38240a = z;
+        this.f38532a = z;
     }
 
     @Override // io.sentry.internal.gestures.a
@@ -22,19 +22,19 @@ public final class a implements io.sentry.internal.gestures.a {
         if (view != null) {
             if (bVar == io.sentry.internal.gestures.b.CLICKABLE && view.isClickable() && view.getVisibility() == 0) {
                 try {
-                    return new io.sentry.internal.gestures.c(view, p277t5.a.A(view), h.b(view), null, "old_view_system");
+                    return new io.sentry.internal.gestures.c(view, F.h.w(view), h.b(view), null, "old_view_system");
                 } catch (Resources.NotFoundException unused) {
                     return null;
                 }
             }
             if (bVar == io.sentry.internal.gestures.b.SCROLLABLE) {
                 boolean z = false;
-                if (((!this.f38240a ? false : ScrollingView.class.isAssignableFrom(view.getClass())) || AbsListView.class.isAssignableFrom(view.getClass()) || ScrollView.class.isAssignableFrom(view.getClass())) && view.getVisibility() == 0) {
+                if (((!this.f38532a ? false : ScrollingView.class.isAssignableFrom(view.getClass())) || AbsListView.class.isAssignableFrom(view.getClass()) || ScrollView.class.isAssignableFrom(view.getClass())) && view.getVisibility() == 0) {
                     z = true;
                 }
                 if (z) {
                     try {
-                        return new io.sentry.internal.gestures.c(view, p277t5.a.A(view), h.b(view), null, "old_view_system");
+                        return new io.sentry.internal.gestures.c(view, F.h.w(view), h.b(view), null, "old_view_system");
                     } catch (Resources.NotFoundException unused2) {
                     }
                 }

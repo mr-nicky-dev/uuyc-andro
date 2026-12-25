@@ -1,5 +1,6 @@
 package com.huawei.hms.api;
 
+import Z.AbstractC0945a;
 import android.app.Activity;
 import android.app.AlertDialog;
 import android.app.Dialog;
@@ -37,38 +38,37 @@ import com.huawei.hms.utils.PackageManagerHelper;
 import com.huawei.hms.utils.ResourceLoaderUtil;
 import com.huawei.hms.utils.UIUtil;
 import com.huawei.hms.utils.Util;
-import p032c0.c0;
 import p209o7.e;
 import p209o7.f;
-import p225p7.c;
+import p223p7.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class HuaweiApiAvailabilityImpl extends HuaweiApiAvailability {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final HuaweiApiAvailabilityImpl f25627a = new HuaweiApiAvailabilityImpl();
+    private static final HuaweiApiAvailabilityImpl f24859a = new HuaweiApiAvailabilityImpl();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements BusResponseCallback {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ f[] f25628a;
+        final /* synthetic */ f[] f24860a;
 
         public a(f[] fVarArr) {
-            this.f25628a = fVarArr;
+            this.f24860a = fVarArr;
         }
 
         @Override // com.huawei.hms.activity.internal.BusResponseCallback
-        public BusResponseResult innerError(Activity activity, int i10, String str) {
-            HMSLog.e("HuaweiApiAvailabilityImpl", "Test foreground bus error: resultCode " + i10 + ", errMessage" + str);
-            this.f25628a[0].a(new AvailabilityException());
+        public BusResponseResult innerError(Activity activity, int i7, String str) {
+            HMSLog.e("HuaweiApiAvailabilityImpl", "Test foreground bus error: resultCode " + i7 + ", errMessage" + str);
+            this.f24860a[0].a(new AvailabilityException());
             return null;
         }
 
         @Override // com.huawei.hms.activity.internal.BusResponseCallback
-        public BusResponseResult succeedReturn(Activity activity, int i10, Intent intent) {
-            HMSLog.i("HuaweiApiAvailabilityImpl", "Test foreground bus success: resultCode " + i10 + ", data" + intent);
+        public BusResponseResult succeedReturn(Activity activity, int i7, Intent intent) {
+            HMSLog.i("HuaweiApiAvailabilityImpl", "Test foreground bus success: resultCode " + i7 + ", data" + intent);
             return null;
         }
     }
@@ -81,7 +81,7 @@ final class HuaweiApiAvailabilityImpl extends HuaweiApiAvailability {
     }
 
     public static HuaweiApiAvailabilityImpl getInstance() {
-        return f25627a;
+        return f24859a;
     }
 
     /* JADX WARN: Code duplicated, block: B:10:0x0013 A[Catch: AvailabilityException -> 0x000b, TRY_LEAVE, TryCatch #0 {AvailabilityException -> 0x000b, blocks: (B:4:0x0007, B:8:0x000f, B:10:0x0013), top: B:14:0x0007 }] */
@@ -89,7 +89,7 @@ final class HuaweiApiAvailabilityImpl extends HuaweiApiAvailability {
     /* JADX WARN: Instruction removed from duplicated block: B:8:0x000f, please report this as an issue */
     @Override // com.huawei.hms.api.HuaweiApiAvailability
     public e checkApiAccessible(HuaweiApi<?> huaweiApi, HuaweiApi<?>... huaweiApiArr) {
-        int i10;
+        int i7;
         c cVar = new c();
         if (huaweiApi != null) {
             try {
@@ -103,7 +103,7 @@ final class HuaweiApiAvailabilityImpl extends HuaweiApiAvailability {
                 HMSLog.i("HuaweiApiAvailabilityImpl", "checkApi has AvailabilityException " + e5.getMessage());
             }
         } else if (huaweiApiArr != null) {
-            while (i10 < r4) {
+            while (i7 < r4) {
                 a(huaweiApi2);
             }
         }
@@ -118,23 +118,23 @@ final class HuaweiApiAvailabilityImpl extends HuaweiApiAvailability {
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public Dialog getErrorDialog(Activity activity, int i10, int i11) {
+    public Dialog getErrorDialog(Activity activity, int i7, int i10) {
         Checker.checkNonNull(activity, "activity must not be null.");
-        HMSLog.i("HuaweiApiAvailabilityImpl", "Enter getErrorDialog, errorCode: " + i10);
-        return getErrorDialog(activity, i10, i11, null);
+        HMSLog.i("HuaweiApiAvailabilityImpl", "Enter getErrorDialog, errorCode: " + i7);
+        return getErrorDialog(activity, i7, i10, null);
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public String getErrorString(int i10) {
-        HMSLog.i("HuaweiApiAvailabilityImpl", "Enter getErrorString, errorCode: " + i10);
-        return ConnectionResult.getErrorString(i10);
+    public String getErrorString(int i7) {
+        HMSLog.i("HuaweiApiAvailabilityImpl", "Enter getErrorString, errorCode: " + i7);
+        return ConnectionResult.getErrorString(i7);
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
     public e getHuaweiServicesReady(Activity activity) {
         Preconditions.checkNotNull(activity);
         f[] fVarArr = {new f()};
-        c cVar = fVarArr[0].f42772a;
+        c cVar = fVarArr[0].f43171a;
         int iIsHuaweiMobileServicesAvailable = isHuaweiMobileServicesAvailable(activity.getApplicationContext(), 30000000);
         Intent resolveErrorIntent = getResolveErrorIntent(activity, iIsHuaweiMobileServicesAvailable);
         Intent intentStartBridgeActivity = BridgeActivity.getIntentStartBridgeActivity(activity, ResolutionDelegate.class.getName());
@@ -162,27 +162,27 @@ final class HuaweiApiAvailabilityImpl extends HuaweiApiAvailability {
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public Intent getResolveErrorIntent(Activity activity, int i10) {
-        c0.n(i10, "Enter getResolveErrorIntent, errorCode: ", "HuaweiApiAvailabilityImpl");
+    public Intent getResolveErrorIntent(Activity activity, int i7) {
+        AbstractC0945a.s(i7, "Enter getResolveErrorIntent, errorCode: ", "HuaweiApiAvailabilityImpl");
         if (activity == null) {
             return null;
         }
-        if (i10 == 1 || i10 == 2) {
+        if (i7 == 1 || i7 == 2) {
             return (Util.isAvailableLibExist(activity) && AvailableUtil.isInstallerLibExist(activity)) ? (Intent) UpdateAdapter.invokeMethod("com.huawei.hms.update.manager.UpdateManager", "getStartUpdateIntent", new Object[]{activity, a(activity.getApplicationContext())}) : a(activity, NotInstalledHmsResolution.class.getName());
         }
-        if (i10 == 6) {
+        if (i7 == 6) {
             return a(activity, BindingFailedResolution.class.getName());
         }
-        if (i10 == 9 && Util.isAvailableLibExist(activity)) {
+        if (i7 == 9 && Util.isAvailableLibExist(activity)) {
             return a(activity, AppSpoofResolution.class.getName());
         }
         return null;
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public PendingIntent getResolveErrorPendingIntent(Activity activity, int i10) {
-        c0.n(i10, "Enter getResolveErrorPendingIntent, errorCode: ", "HuaweiApiAvailabilityImpl");
-        Intent resolveErrorIntent = getResolveErrorIntent(activity, i10);
+    public PendingIntent getResolveErrorPendingIntent(Activity activity, int i7) {
+        AbstractC0945a.s(i7, "Enter getResolveErrorPendingIntent, errorCode: ", "HuaweiApiAvailabilityImpl");
+        Intent resolveErrorIntent = getResolveErrorIntent(activity, i7);
         if (resolveErrorIntent != null) {
             return PendingIntent.getActivity(activity, 0, resolveErrorIntent, 67108864);
         }
@@ -212,11 +212,11 @@ final class HuaweiApiAvailabilityImpl extends HuaweiApiAvailability {
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public boolean isUserResolvableError(int i10, PendingIntent pendingIntent) {
-        if (i10 == 0) {
+    public boolean isUserResolvableError(int i7, PendingIntent pendingIntent) {
+        if (i7 == 0) {
             return false;
         }
-        return pendingIntent != null || i10 == 1 || i10 == 2 || i10 == 6 || i10 == 9;
+        return pendingIntent != null || i7 == 1 || i7 == 2 || i7 == 6 || i7 == 9;
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
@@ -227,24 +227,24 @@ final class HuaweiApiAvailabilityImpl extends HuaweiApiAvailability {
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public void resolveError(Activity activity, int i10, int i11) {
-        resolveError(activity, i10, i11, null);
+    public void resolveError(Activity activity, int i7, int i10) {
+        resolveError(activity, i7, i10, null);
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public boolean showErrorDialogFragment(Activity activity, int i10, int i11) {
-        return showErrorDialogFragment(activity, i10, i11, null);
+    public boolean showErrorDialogFragment(Activity activity, int i7, int i10) {
+        return showErrorDialogFragment(activity, i7, i10, null);
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public void showErrorNotification(Context context, int i10) {
+    public void showErrorNotification(Context context, int i7) {
         Checker.checkNonNull(context, "context must not be null.");
-        HMSLog.i("HuaweiApiAvailabilityImpl", "Enter showErrorNotification, errorCode: " + i10);
+        HMSLog.i("HuaweiApiAvailabilityImpl", "Enter showErrorNotification, errorCode: " + i7);
         if (!(context instanceof Activity)) {
             HMSLog.i("HuaweiApiAvailabilityImpl", "context not instanceof Activity");
             return;
         }
-        Dialog errorDialog = getErrorDialog((Activity) context, i10, 0);
+        Dialog errorDialog = getErrorDialog((Activity) context, i7, 0);
         if (errorDialog == null) {
             HMSLog.i("HuaweiApiAvailabilityImpl", "showErrorNotification errorDialog can not be null");
         } else {
@@ -257,32 +257,32 @@ final class HuaweiApiAvailabilityImpl extends HuaweiApiAvailability {
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public boolean isUserResolvableError(int i10) {
-        return isUserResolvableError(i10, null);
+    public boolean isUserResolvableError(int i7) {
+        return isUserResolvableError(i7, null);
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public void resolveError(Activity activity, int i10, int i11, PendingIntent pendingIntent) {
+    public void resolveError(Activity activity, int i7, int i10, PendingIntent pendingIntent) {
         Checker.checkNonNull(activity, "activity must not be null.");
         if (pendingIntent != null) {
-            c0.n(i10, "Enter resolveError, param pendingIntent is not null. and.errorCode: ", "HuaweiApiAvailabilityImpl");
+            AbstractC0945a.s(i7, "Enter resolveError, param pendingIntent is not null. and.errorCode: ", "HuaweiApiAvailabilityImpl");
         } else {
-            c0.n(i10, "Enter resolveError, param pendingIntent is  null. get pendingIntent from error code.and.errorCode: ", "HuaweiApiAvailabilityImpl");
-            pendingIntent = getResolveErrorPendingIntent(activity, i10);
+            AbstractC0945a.s(i7, "Enter resolveError, param pendingIntent is  null. get pendingIntent from error code.and.errorCode: ", "HuaweiApiAvailabilityImpl");
+            pendingIntent = getResolveErrorPendingIntent(activity, i7);
         }
         if (pendingIntent != null) {
-            c0.n(i10, "In resolveError, start pendingIntent.errorCode: ", "HuaweiApiAvailabilityImpl");
+            AbstractC0945a.s(i7, "In resolveError, start pendingIntent.errorCode: ", "HuaweiApiAvailabilityImpl");
             try {
-                activity.startIntentSenderForResult(pendingIntent.getIntentSender(), i11, null, 0, 0, 0);
+                activity.startIntentSenderForResult(pendingIntent.getIntentSender(), i10, null, 0, 0, 0);
             } catch (IntentSender.SendIntentException unused) {
-                HMSLog.e("HuaweiApiAvailabilityImpl", "Enter resolveError, start pendingIntent failed.errorCode: " + i10);
+                HMSLog.e("HuaweiApiAvailabilityImpl", "Enter resolveError, start pendingIntent failed.errorCode: " + i7);
             }
         }
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public boolean showErrorDialogFragment(Activity activity, int i10, int i11, DialogInterface.OnCancelListener onCancelListener) {
-        Dialog errorDialog = getErrorDialog(activity, i10, i11, onCancelListener);
+    public boolean showErrorDialogFragment(Activity activity, int i7, int i10, DialogInterface.OnCancelListener onCancelListener) {
+        Dialog errorDialog = getErrorDialog(activity, i7, i10, onCancelListener);
         if (errorDialog == null) {
             return false;
         }
@@ -306,35 +306,35 @@ final class HuaweiApiAvailabilityImpl extends HuaweiApiAvailability {
             updateBean.setClientAppName(ResourceLoaderUtil.getString("hms_update_title"));
             return updateBean;
         } catch (Exception e5) {
-            c0.q(e5, new StringBuilder("getString has Exception:"), "HuaweiApiAvailabilityImpl");
+            AbstractC0945a.u(e5, new StringBuilder("getString has Exception:"), "HuaweiApiAvailabilityImpl");
             return updateBean;
         }
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public Dialog getErrorDialog(Activity activity, int i10, int i11, DialogInterface.OnCancelListener onCancelListener) {
+    public Dialog getErrorDialog(Activity activity, int i7, int i10, DialogInterface.OnCancelListener onCancelListener) {
         Checker.checkNonNull(activity, "activity must not be null.");
-        HMSLog.i("HuaweiApiAvailabilityImpl", "Enter getErrorDialog, errorCode: " + i10);
-        return a(activity, i10, DialogRedirect.getInstance(activity, a(activity, i10), i11), onCancelListener);
+        HMSLog.i("HuaweiApiAvailabilityImpl", "Enter getErrorDialog, errorCode: " + i7);
+        return a(activity, i7, DialogRedirect.getInstance(activity, a(activity, i7), i10), onCancelListener);
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public int isHuaweiMobileServicesAvailable(Context context, int i10) {
+    public int isHuaweiMobileServicesAvailable(Context context, int i7) {
         Checker.checkNonNull(context, "context must not be null.");
-        return HuaweiMobileServicesUtil.isHuaweiMobileServicesAvailable(context, i10);
+        return HuaweiMobileServicesUtil.isHuaweiMobileServicesAvailable(context, i7);
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public boolean showErrorDialogFragment(Activity activity, int i10, Fragment fragment, int i11, DialogInterface.OnCancelListener onCancelListener) {
-        return showErrorDialogFragment(activity, i10, i11, onCancelListener);
+    public boolean showErrorDialogFragment(Activity activity, int i7, Fragment fragment, int i10, DialogInterface.OnCancelListener onCancelListener) {
+        return showErrorDialogFragment(activity, i7, i10, onCancelListener);
     }
 
     @Override // com.huawei.hms.api.HuaweiApiAvailability
-    public PendingIntent getErrPendingIntent(Context context, int i10, int i11) {
-        HMSLog.i("HuaweiApiAvailabilityImpl", "Enter getResolveErrorPendingIntent, errorCode: " + i10 + " requestCode: " + i11);
-        Intent resolveErrorIntent = getResolveErrorIntent(context, i10);
+    public PendingIntent getErrPendingIntent(Context context, int i7, int i10) {
+        HMSLog.i("HuaweiApiAvailabilityImpl", "Enter getResolveErrorPendingIntent, errorCode: " + i7 + " requestCode: " + i10);
+        Intent resolveErrorIntent = getResolveErrorIntent(context, i7);
         if (resolveErrorIntent != null) {
-            return PendingIntent.getActivity(context, i11, resolveErrorIntent, 67108864);
+            return PendingIntent.getActivity(context, i10, resolveErrorIntent, 67108864);
         }
         return null;
     }
@@ -344,7 +344,7 @@ final class HuaweiApiAvailabilityImpl extends HuaweiApiAvailability {
     /* JADX WARN: Instruction removed from duplicated block: B:8:0x000f, please report this as an issue */
     @Override // com.huawei.hms.api.HuaweiApiAvailability
     public e checkApiAccessible(HuaweiApiCallable huaweiApiCallable, HuaweiApiCallable... huaweiApiCallableArr) {
-        int i10;
+        int i7;
         c cVar = new c();
         if (huaweiApiCallable != null) {
             try {
@@ -358,32 +358,32 @@ final class HuaweiApiAvailabilityImpl extends HuaweiApiAvailability {
                 HMSLog.i("HuaweiApiAvailabilityImpl", "HuaweiApiCallable checkApi has AvailabilityException " + e5.getMessage());
             }
         } else if (huaweiApiCallableArr != null) {
-            while (i10 < r4) {
+            while (i7 < r4) {
                 a(huaweiApiCallable2);
             }
         }
         return cVar;
     }
 
-    public PendingIntent getResolveErrorPendingIntent(Context context, int i10) {
-        c0.n(i10, "Enter getResolveErrorPendingIntent, errorCode: ", "HuaweiApiAvailabilityImpl");
-        Intent resolveErrorIntent = getResolveErrorIntent(context, i10);
+    public PendingIntent getResolveErrorPendingIntent(Context context, int i7) {
+        AbstractC0945a.s(i7, "Enter getResolveErrorPendingIntent, errorCode: ", "HuaweiApiAvailabilityImpl");
+        Intent resolveErrorIntent = getResolveErrorIntent(context, i7);
         if (resolveErrorIntent != null) {
             return PendingIntent.getActivity(context, 0, resolveErrorIntent, 67108864);
         }
         return null;
     }
 
-    public Intent getResolveErrorIntent(Context context, int i10) {
-        c0.n(i10, "Enter getResolveErrorIntent, errorCode: ", "HuaweiApiAvailabilityImpl");
-        if (i10 == 1 || i10 == 2) {
+    public Intent getResolveErrorIntent(Context context, int i7) {
+        AbstractC0945a.s(i7, "Enter getResolveErrorIntent, errorCode: ", "HuaweiApiAvailabilityImpl");
+        if (i7 == 1 || i7 == 2) {
             if (Util.isAvailableLibExist(context) && AvailableUtil.isInstallerLibExist(context)) {
                 return (Intent) UpdateAdapter.invokeMethod("com.huawei.hms.update.manager.UpdateManager", "getStartUpdateIntent", new Object[]{context, a(context.getApplicationContext())});
             }
             return a(context, NotInstalledHmsResolution.class.getName());
         }
-        if (i10 != 6) {
-            if (i10 == 9 && Util.isAvailableLibExist(context)) {
+        if (i7 != 6) {
+            if (i7 == 9 && Util.isAvailableLibExist(context)) {
                 return a(context, AppSpoofResolution.class.getName());
             }
             return null;
@@ -391,16 +391,16 @@ final class HuaweiApiAvailabilityImpl extends HuaweiApiAvailability {
         return a(context, BindingFailedResolution.class.getName());
     }
 
-    private Intent a(Activity activity, int i10) {
-        c0.n(i10, "getErrorResolutionIntent, errorCode: ", "HuaweiApiAvailabilityImpl");
-        if (i10 == 1 || i10 == 2) {
+    private Intent a(Activity activity, int i7) {
+        AbstractC0945a.s(i7, "getErrorResolutionIntent, errorCode: ", "HuaweiApiAvailabilityImpl");
+        if (i7 == 1 || i7 == 2) {
             if (Util.isAvailableLibExist(activity) && AvailableUtil.isInstallerLibExist(activity)) {
                 return (Intent) UpdateAdapter.invokeMethod("com.huawei.hms.update.manager.UpdateManager", "startUpdateIntent", new Object[]{activity});
             }
             return BridgeActivity.getIntentStartBridgeActivity(activity, DoNothingResolution.class.getName());
         }
-        if (i10 != 6) {
-            if (i10 == 9 && Util.isAvailableLibExist(activity)) {
+        if (i7 != 6) {
+            if (i7 == 9 && Util.isAvailableLibExist(activity)) {
                 return BridgeActivity.getIntentStartBridgeActivity(activity, AppSpoofResolution.class.getName());
             }
             return null;
@@ -408,23 +408,23 @@ final class HuaweiApiAvailabilityImpl extends HuaweiApiAvailability {
         return BridgeActivity.getIntentStartBridgeActivity(activity, BindingFailedResolution.class.getName());
     }
 
-    private static Dialog a(Activity activity, int i10, DialogRedirect dialogRedirect, DialogInterface.OnCancelListener onCancelListener) {
-        if (i10 == 0) {
+    private static Dialog a(Activity activity, int i7, DialogRedirect dialogRedirect, DialogInterface.OnCancelListener onCancelListener) {
+        if (i7 == 0) {
             return null;
         }
         AlertDialog.Builder builder = new AlertDialog.Builder(activity, UIUtil.getDialogThemeId(activity));
-        builder.setMessage(ConnectionErrorMessages.getErrorMessage(activity, i10));
+        builder.setMessage(ConnectionErrorMessages.getErrorMessage(activity, i7));
         if (onCancelListener != null) {
             builder.setOnCancelListener(onCancelListener);
         }
-        builder.setPositiveButton(ConnectionErrorMessages.getErrorDialogButtonMessage(activity, i10), dialogRedirect);
+        builder.setPositiveButton(ConnectionErrorMessages.getErrorDialogButtonMessage(activity, i7), dialogRedirect);
         if (Util.isAvailableLibExist(activity) && AvailableUtil.isInstallerLibExist(activity)) {
-            String errorTitle = ConnectionErrorMessages.getErrorTitle(activity, i10);
+            String errorTitle = ConnectionErrorMessages.getErrorTitle(activity, i7);
             if (errorTitle != null) {
                 builder.setTitle(errorTitle);
             }
         } else {
-            String errorTitle2 = ConnectionErrorMessages.getErrorTitle(activity, i10);
+            String errorTitle2 = ConnectionErrorMessages.getErrorTitle(activity, i7);
             if (errorTitle2 != null) {
                 builder.setTitle(errorTitle2);
             }

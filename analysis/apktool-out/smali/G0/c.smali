@@ -1,12 +1,12 @@
 .class public final LG0/c;
-.super LF/h;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Landroidx/leanback/widget/f0;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final c:LG0/L;
+.field public final b:LG0/L;
 
-.field public final d:LG0/L;
+.field public final c:LG0/L;
 
 
 # direct methods
@@ -28,7 +28,7 @@
     .line 7
     .line 8
     .line 9
-    iput-object v0, p0, LG0/c;->c:LG0/L;
+    iput-object v0, p0, LG0/c;->b:LG0/L;
 
     .line 10
     .line 11
@@ -41,7 +41,7 @@
     .line 14
     .line 15
     .line 16
-    iput-object v0, p0, LG0/c;->d:LG0/L;
+    iput-object v0, p0, LG0/c;->c:LG0/L;
 
     .line 17
     .line 18

@@ -1,20 +1,21 @@
 package H0;
 
-import Oe.j;
+import Qe.j;
 import X.L;
+import Ye.k;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class h implements Set, Pe.a {
+public final class h implements Set, Re.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final L f6910a;
+    public final L f7385a;
 
     public h(L l10) {
-        this.f6910a = l10;
+        this.f7385a = l10;
     }
 
     @Override // java.util.Set, java.util.Collection
@@ -34,7 +35,7 @@ public final class h implements Set, Pe.a {
 
     @Override // java.util.Set, java.util.Collection
     public final boolean contains(Object obj) {
-        return this.f6910a.c(obj);
+        return this.f7385a.c(obj);
     }
 
     @Override // java.util.Set, java.util.Collection
@@ -45,7 +46,7 @@ public final class h implements Set, Pe.a {
         }
         Iterator it = collection2.iterator();
         while (it.hasNext()) {
-            if (!this.f6910a.c(it.next())) {
+            if (!this.f7385a.c(it.next())) {
                 return false;
             }
         }
@@ -54,12 +55,12 @@ public final class h implements Set, Pe.a {
 
     @Override // java.util.Set, java.util.Collection
     public final boolean isEmpty() {
-        return this.f6910a.g();
+        return this.f7385a.g();
     }
 
     @Override // java.util.Set, java.util.Collection, java.lang.Iterable
     public final Iterator iterator() {
-        return p000a.a.w(new g(this, null, 0));
+        return k.w(new g(this, null, 0));
     }
 
     @Override // java.util.Set, java.util.Collection
@@ -79,7 +80,7 @@ public final class h implements Set, Pe.a {
 
     @Override // java.util.Set, java.util.Collection
     public final int size() {
-        return this.f6910a.f15062d;
+        return this.f7385a.f15321d;
     }
 
     @Override // java.util.Set, java.util.Collection

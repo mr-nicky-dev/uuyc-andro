@@ -1,13 +1,13 @@
 package io.sentry;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface O {
     void a(boolean z);
 
-    void j(EnumC2063f1 enumC2063f1);
+    void j(EnumC2066f1 enumC2066f1);
 
-    void k(EnumC2063f1 enumC2063f1, I2 i10);
+    void l(EnumC2066f1 enumC2066f1, I2 i7);
 
     void p();
 

@@ -1,6 +1,6 @@
 .class public Lorg/greenrobot/eventbus/android/AndroidComponentsImpl;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -8,9 +8,9 @@
 
 
 # instance fields
-.field public final a:LN6/f;
+.field public final a:LQ4/a;
 
-.field public final b:LQ4/a;
+.field public final b:Lh8/h;
 
 
 # direct methods
@@ -18,7 +18,7 @@
     .locals 2
 
     .line 1
-    invoke-static {}, LB/e;->u()Z
+    invoke-static {}, Landroidx/leanback/transition/e;->z()Z
 
     .line 2
     .line 3
@@ -76,7 +76,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, LN6/f;
+    new-instance v0, LQ4/a;
 
     .line 2
     .line 3
@@ -85,7 +85,7 @@
     .line 4
     .line 5
     .line 6
-    new-instance v1, LQ4/a;
+    new-instance v1, Lh8/h;
 
     .line 7
     .line 8
@@ -99,11 +99,11 @@
     .line 12
     .line 13
     .line 14
-    iput-object v0, p0, Lorg/greenrobot/eventbus/android/AndroidComponentsImpl;->a:LN6/f;
+    iput-object v0, p0, Lorg/greenrobot/eventbus/android/AndroidComponentsImpl;->a:LQ4/a;
 
     .line 15
     .line 16
-    iput-object v1, p0, Lorg/greenrobot/eventbus/android/AndroidComponentsImpl;->b:LQ4/a;
+    iput-object v1, p0, Lorg/greenrobot/eventbus/android/AndroidComponentsImpl;->b:Lh8/h;
 
     .line 17
     .line 18

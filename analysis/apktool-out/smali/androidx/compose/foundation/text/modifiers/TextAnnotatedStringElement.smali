@@ -1,6 +1,6 @@
 .class public final Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -14,13 +14,13 @@
 # instance fields
 .field public final b:LB1/g;
 
-.field public final c:LB1/a0;
+.field public final c:LB1/Z;
 
 .field private final color:LZ0/s;
 
-.field public final d:LF1/h;
+.field public final d:LF1/i;
 
-.field public final e:LNe/d;
+.field public final e:LPe/d;
 
 .field public final f:I
 
@@ -32,13 +32,13 @@
 
 .field public final j:Ljava/util/List;
 
-.field public final k:LNe/d;
+.field public final k:LPe/d;
 
-.field public final l:LNe/d;
+.field public final l:LPe/d;
 
 
 # direct methods
-.method public constructor <init>(LB1/g;LB1/a0;LF1/h;LNe/d;IZIILjava/util/List;LNe/d;LZ0/s;LNe/d;)V
+.method public constructor <init>(LB1/g;LB1/Z;LF1/i;LPe/d;IZIILjava/util/List;LPe/d;LZ0/s;LPe/d;)V
     .locals 0
 
     .line 1
@@ -51,15 +51,15 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->c:LB1/a0;
+    iput-object p2, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->c:LB1/Z;
 
     .line 7
     .line 8
-    iput-object p3, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->d:LF1/h;
+    iput-object p3, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->d:LF1/i;
 
     .line 9
     .line 10
-    iput-object p4, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->e:LNe/d;
+    iput-object p4, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->e:LPe/d;
 
     .line 11
     .line 12
@@ -83,7 +83,7 @@
 
     .line 21
     .line 22
-    iput-object p10, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->k:LNe/d;
+    iput-object p10, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->k:LPe/d;
 
     .line 23
     .line 24
@@ -91,7 +91,7 @@
 
     .line 25
     .line 26
-    iput-object p12, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->l:LNe/d;
+    iput-object p12, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->l:LPe/d;
 
     .line 27
     .line 28
@@ -125,27 +125,27 @@
 
     .line 11
     .line 12
-    iget-object v2, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->c:LB1/a0;
+    iget-object v2, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->c:LB1/Z;
 
     .line 13
     .line 14
-    iput-object v2, v0, LB0/i;->p:LB1/a0;
+    iput-object v2, v0, LB0/i;->p:LB1/Z;
 
     .line 15
     .line 16
-    iget-object v2, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->d:LF1/h;
+    iget-object v2, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->d:LF1/i;
 
     .line 17
     .line 18
-    iput-object v2, v0, LB0/i;->q:LF1/h;
+    iput-object v2, v0, LB0/i;->q:LF1/i;
 
     .line 19
     .line 20
-    iget-object v2, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->e:LNe/d;
+    iget-object v2, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->e:LPe/d;
 
     .line 21
     .line 22
-    iput-object v2, v0, LB0/i;->r:LNe/d;
+    iput-object v2, v0, LB0/i;->r:LPe/d;
 
     .line 23
     .line 24
@@ -189,11 +189,11 @@
 
     .line 43
     .line 44
-    iget-object v2, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->k:LNe/d;
+    iget-object v2, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->k:LPe/d;
 
     .line 45
     .line 46
-    iput-object v2, v0, LB0/i;->x:LNe/d;
+    iput-object v2, v0, LB0/i;->x:LPe/d;
 
     .line 47
     .line 48
@@ -201,11 +201,11 @@
 
     .line 49
     .line 50
-    iget-object v1, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->l:LNe/d;
+    iget-object v1, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->l:LPe/d;
 
     .line 51
     .line 52
-    iput-object v1, v0, LB0/i;->z:LNe/d;
+    iput-object v1, v0, LB0/i;->z:LPe/d;
 
     .line 53
     .line 54
@@ -250,7 +250,7 @@
 
     .line 16
     .line 17
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
@@ -275,7 +275,7 @@
 
     .line 28
     .line 29
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 30
     .line 31
@@ -291,15 +291,15 @@
 
     .line 36
     :cond_3
-    iget-object v0, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->c:LB1/a0;
+    iget-object v0, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->c:LB1/Z;
 
     .line 37
     .line 38
-    iget-object v1, p1, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->c:LB1/a0;
+    iget-object v1, p1, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->c:LB1/Z;
 
     .line 39
     .line 40
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 41
     .line 42
@@ -323,7 +323,7 @@
 
     .line 50
     .line 51
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 52
     .line 53
@@ -339,15 +339,15 @@
 
     .line 58
     :cond_5
-    iget-object v0, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->d:LF1/h;
+    iget-object v0, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->d:LF1/i;
 
     .line 59
     .line 60
-    iget-object v1, p1, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->d:LF1/h;
+    iget-object v1, p1, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->d:LF1/i;
 
     .line 61
     .line 62
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 63
     .line 64
@@ -363,11 +363,11 @@
 
     .line 69
     :cond_6
-    iget-object v0, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->e:LNe/d;
+    iget-object v0, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->e:LPe/d;
 
     .line 70
     .line 71
-    iget-object v1, p1, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->e:LNe/d;
+    iget-object v1, p1, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->e:LPe/d;
 
     .line 72
     .line 73
@@ -379,11 +379,11 @@
 
     .line 76
     :cond_7
-    iget-object v0, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->l:LNe/d;
+    iget-object v0, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->l:LPe/d;
 
     .line 77
     .line 78
-    iget-object v1, p1, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->l:LNe/d;
+    iget-object v1, p1, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->l:LPe/d;
 
     .line 79
     .line 80
@@ -455,11 +455,11 @@
 
     .line 110
     :cond_b
-    iget-object v0, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->k:LNe/d;
+    iget-object v0, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->k:LPe/d;
 
     .line 111
     .line 112
-    iget-object p1, p1, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->k:LNe/d;
+    iget-object p1, p1, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->k:LPe/d;
 
     .line 113
     .line 114
@@ -509,11 +509,11 @@
     mul-int/2addr v0, v1
 
     .line 10
-    iget-object v2, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->c:LB1/a0;
+    iget-object v2, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->c:LB1/Z;
 
     .line 11
     .line 12
-    invoke-virtual {v2}, LB1/a0;->hashCode()I
+    invoke-virtual {v2}, LB1/Z;->hashCode()I
 
     .line 13
     .line 14
@@ -527,7 +527,7 @@
     mul-int/2addr v2, v1
 
     .line 18
-    iget-object v0, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->d:LF1/h;
+    iget-object v0, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->d:LF1/i;
 
     .line 19
     .line 20
@@ -548,7 +548,7 @@
     const/4 v2, 0x0
 
     .line 27
-    iget-object v3, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->e:LNe/d;
+    iget-object v3, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->e:LPe/d;
 
     .line 28
     .line 29
@@ -652,7 +652,7 @@
     mul-int/2addr v0, v1
 
     .line 71
-    iget-object v3, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->k:LNe/d;
+    iget-object v3, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->k:LPe/d;
 
     .line 72
     .line 73
@@ -713,7 +713,7 @@
     mul-int/2addr v0, v1
 
     .line 96
-    iget-object v1, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->l:LNe/d;
+    iget-object v1, p0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->l:LPe/d;
 
     .line 97
     .line 98
@@ -760,7 +760,7 @@
 
     .line 10
     .line 11
-    invoke-static {v2, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v2, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 12
     .line 13
@@ -776,11 +776,11 @@
 
     .line 18
     .line 19
-    iget-object v2, v1, LB0/i;->p:LB1/a0;
+    iget-object v2, v1, LB0/i;->p:LB1/Z;
 
     .line 20
     .line 21
-    iget-object v3, v0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->c:LB1/a0;
+    iget-object v3, v0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->c:LB1/Z;
 
     .line 22
     .line 23
@@ -788,15 +788,15 @@
 
     .line 24
     .line 25
-    iget-object v3, v3, LB1/a0;->a:LB1/P;
+    iget-object v3, v3, LB1/Z;->a:LB1/O;
 
     .line 26
     .line 27
-    iget-object v2, v2, LB1/a0;->a:LB1/P;
+    iget-object v2, v2, LB1/Z;->a:LB1/O;
 
     .line 28
     .line 29
-    invoke-virtual {v3, v2}, LB1/P;->b(LB1/P;)Z
+    invoke-virtual {v3, v2}, LB1/O;->b(LB1/O;)Z
 
     .line 30
     .line 31
@@ -845,7 +845,7 @@
 
     .line 49
     .line 50
-    invoke-static {v3, v5}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v3, v5}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 51
     .line 52
@@ -865,7 +865,7 @@
 
     .line 59
     .line 60
-    invoke-static {v5, v6}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v5, v6}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 61
     .line 62
@@ -918,15 +918,15 @@
     .line 80
     .line 81
     :cond_5
-    iget-object v3, v1, LB0/i;->p:LB1/a0;
+    iget-object v3, v1, LB0/i;->p:LB1/Z;
 
     .line 82
     .line 83
-    iget-object v4, v0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->c:LB1/a0;
+    iget-object v4, v0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->c:LB1/Z;
 
     .line 84
     .line 85
-    invoke-virtual {v3, v4}, LB1/a0;->c(LB1/a0;)Z
+    invoke-virtual {v3, v4}, LB1/Z;->c(LB1/Z;)Z
 
     .line 86
     .line 87
@@ -940,7 +940,7 @@
     xor-int/2addr v3, v6
 
     .line 91
-    iput-object v4, v1, LB0/i;->p:LB1/a0;
+    iput-object v4, v1, LB0/i;->p:LB1/Z;
 
     .line 92
     .line 93
@@ -952,7 +952,7 @@
 
     .line 96
     .line 97
-    invoke-static {v4, v7}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v4, v7}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 98
     .line 99
@@ -1032,15 +1032,15 @@
 
     .line 133
     :cond_9
-    iget-object v4, v1, LB0/i;->q:LF1/h;
+    iget-object v4, v1, LB0/i;->q:LF1/i;
 
     .line 134
     .line 135
-    iget-object v7, v0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->d:LF1/h;
+    iget-object v7, v0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->d:LF1/i;
 
     .line 136
     .line 137
-    invoke-static {v4, v7}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v4, v7}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 138
     .line 139
@@ -1052,7 +1052,7 @@
 
     .line 142
     .line 143
-    iput-object v7, v1, LB0/i;->q:LF1/h;
+    iput-object v7, v1, LB0/i;->q:LF1/i;
 
     .line 144
     .line 145
@@ -1084,11 +1084,11 @@
     .line 155
     .line 156
     :goto_4
-    iget-object v3, v1, LB0/i;->r:LNe/d;
+    iget-object v3, v1, LB0/i;->r:LPe/d;
 
     .line 157
     .line 158
-    iget-object v4, v0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->e:LNe/d;
+    iget-object v4, v0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->e:LPe/d;
 
     .line 159
     .line 160
@@ -1099,7 +1099,7 @@
 
     .line 162
     .line 163
-    iput-object v4, v1, LB0/i;->r:LNe/d;
+    iput-object v4, v1, LB0/i;->r:LPe/d;
 
     .line 164
     .line 165
@@ -1114,11 +1114,11 @@
 
     .line 168
     :goto_5
-    iget-object v4, v1, LB0/i;->x:LNe/d;
+    iget-object v4, v1, LB0/i;->x:LPe/d;
 
     .line 169
     .line 170
-    iget-object v8, v0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->k:LNe/d;
+    iget-object v8, v0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->k:LPe/d;
 
     .line 171
     .line 172
@@ -1126,7 +1126,7 @@
 
     .line 173
     .line 174
-    iput-object v8, v1, LB0/i;->x:LNe/d;
+    iput-object v8, v1, LB0/i;->x:LPe/d;
 
     .line 175
     .line 176
@@ -1134,11 +1134,11 @@
 
     .line 177
     :cond_d
-    iget-object v4, v1, LB0/i;->z:LNe/d;
+    iget-object v4, v1, LB0/i;->z:LPe/d;
 
     .line 178
     .line 179
-    iget-object v8, v0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->l:LNe/d;
+    iget-object v8, v0, Landroidx/compose/foundation/text/modifiers/TextAnnotatedStringElement;->l:LPe/d;
 
     .line 180
     .line 181
@@ -1146,7 +1146,7 @@
 
     .line 182
     .line 183
-    iput-object v8, v1, LB0/i;->z:LNe/d;
+    iput-object v8, v1, LB0/i;->z:LPe/d;
 
     .line 184
     .line 185
@@ -1183,11 +1183,11 @@
 
     .line 198
     .line 199
-    iget-object v8, v1, LB0/i;->p:LB1/a0;
+    iget-object v8, v1, LB0/i;->p:LB1/Z;
 
     .line 200
     .line 201
-    iget-object v9, v1, LB0/i;->q:LF1/h;
+    iget-object v9, v1, LB0/i;->q:LF1/i;
 
     .line 202
     .line 203
@@ -1215,11 +1215,11 @@
 
     .line 214
     .line 215
-    iget-object v4, v3, LB0/d;->k:LB1/a0;
+    iget-object v4, v3, LB0/d;->k:LB1/Z;
 
     .line 216
     .line 217
-    invoke-virtual {v8, v4}, LB1/a0;->c(LB1/a0;)Z
+    invoke-virtual {v8, v4}, LB1/Z;->c(LB1/Z;)Z
 
     .line 218
     .line 219
@@ -1227,7 +1227,7 @@
     move-result v4
 
     .line 221
-    iput-object v8, v3, LB0/d;->k:LB1/a0;
+    iput-object v8, v3, LB0/d;->k:LB1/Z;
 
     .line 222
     .line 223
@@ -1261,7 +1261,7 @@
 
     .line 236
     .line 237
-    iput-object v15, v3, LB0/d;->n:LB1/W;
+    iput-object v15, v3, LB0/d;->n:LB1/V;
 
     .line 238
     .line 239
@@ -1284,7 +1284,7 @@
 
     .line 246
     :goto_7
-    iput-object v4, v3, LB0/d;->b:LF1/h;
+    iput-object v4, v3, LB0/d;->b:LF1/i;
 
     .line 247
     .line 248
@@ -1331,7 +1331,7 @@
 
     .line 268
     .line 269
-    iput-object v15, v3, LB0/d;->n:LB1/W;
+    iput-object v15, v3, LB0/d;->n:LB1/V;
 
     .line 270
     .line 271

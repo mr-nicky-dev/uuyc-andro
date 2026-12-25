@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/push/CoinBalanceAlert$Data;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -20,7 +20,7 @@
     }
 .end annotation
 
-.annotation runtime Lwf/h;
+.annotation runtime Lyf/h;
 .end annotation
 
 
@@ -46,7 +46,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/remote/streamer/push/CoinBalanceAlert$Data$Companion;-><init>(LOe/f;)V
+    invoke-direct {v0, v1}, Lcom/remote/streamer/push/CoinBalanceAlert$Data$Companion;-><init>(LQe/f;)V
 
     .line 5
     .line 6
@@ -70,7 +70,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(IILAf/e0;)V
+.method public synthetic constructor <init>(IILCf/e0;)V
     .locals 1
 
     and-int/lit8 p3, p1, 0x1
@@ -89,11 +89,11 @@
     :cond_0
     sget-object p2, Lcom/remote/streamer/push/CoinBalanceAlert$Data$$serializer;->INSTANCE:Lcom/remote/streamer/push/CoinBalanceAlert$Data$$serializer;
 
-    invoke-virtual {p2}, Lcom/remote/streamer/push/CoinBalanceAlert$Data$$serializer;->getDescriptor()Lyf/g;
+    invoke-virtual {p2}, Lcom/remote/streamer/push/CoinBalanceAlert$Data$$serializer;->getDescriptor()LAf/g;
 
     move-result-object p2
 
-    invoke-static {p1, v0, p2}, LAf/T;->g(IILyf/g;)V
+    invoke-static {p1, v0, p2}, LCf/T;->g(IILAf/g;)V
 
     const/4 p1, 0x0
 
@@ -135,7 +135,7 @@
     return-void
 .end method
 
-.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/CoinBalanceAlert$Data;Lzf/b;Lyf/g;)V
+.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/CoinBalanceAlert$Data;LBf/b;LAf/g;)V
     .locals 1
 
     .line 1
@@ -146,7 +146,7 @@
 
     .line 3
     .line 4
-    invoke-interface {p1, v0, p0, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v0, p0, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 5
     .line 6

@@ -1,37 +1,36 @@
-.class public interface abstract Lqf/d;
+.class public abstract Lqf/d;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Lqf/c;
-.implements Lqf/f;
-.implements Lqf/w;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# virtual methods
-.method public b(Lsf/k;)V
-    .locals 0
+# static fields
+.field public static final a:LEf/F;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 3
 
     .line 1
-    invoke-interface {p0, p1}, Lqf/d;->r(Lsf/k;)V
+    new-instance v0, LEf/F;
 
     .line 2
     .line 3
+    const-string v1, "NO_OWNER"
+
     .line 4
+    .line 5
+    const/4 v2, 0x2
+
+    .line 6
+    invoke-direct {v0, v1, v2}, LEf/F;-><init>(Ljava/lang/String;I)V
+
+    .line 7
+    .line 8
+    .line 9
+    sput-object v0, Lqf/d;->a:LEf/F;
+
+    .line 10
+    .line 11
     return-void
-.end method
-
-.method public e(Lsf/k;)V
-    .locals 0
-
-    .line 1
-    invoke-interface {p0, p1}, Lqf/d;->r(Lsf/k;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public abstract r(Lsf/k;)V
 .end method

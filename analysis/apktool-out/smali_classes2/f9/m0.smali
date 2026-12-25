@@ -1,43 +1,14 @@
 .class public final Lf9/m0;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-
-# annotations
-.annotation runtime Lwf/h;
-.end annotation
-
-
-# static fields
-.field public static final Companion:Lf9/l0;
+.super Lm5/d;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:J
+.field public final c:Ljava/util/ArrayList;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 1
-
-    .line 1
-    new-instance v0, Lf9/l0;
-
-    .line 2
-    .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    sput-object v0, Lf9/m0;->Companion:Lf9/l0;
-
-    .line 7
-    .line 8
-    return-void
-.end method
-
-.method public synthetic constructor <init>(IJ)V
+.method public constructor <init>(Ljava/util/ArrayList;)V
     .locals 0
 
     .line 1
@@ -46,101 +17,87 @@
     .line 2
     .line 3
     .line 4
-    and-int/lit8 p1, p1, 0x1
+    iput-object p1, p0, Lf9/m0;->c:Ljava/util/ArrayList;
 
     .line 5
     .line 6
-    if-nez p1, :cond_0
-
-    .line 7
-    .line 8
-    const-wide/16 p1, 0x78
-
-    .line 9
-    .line 10
-    iput-wide p1, p0, Lf9/m0;->a:J
-
-    .line 11
-    .line 12
-    return-void
-
-    .line 13
-    :cond_0
-    iput-wide p2, p0, Lf9/m0;->a:J
-
-    .line 14
-    .line 15
     return-void
 .end method
 
 
 # virtual methods
 .method public final equals(Ljava/lang/Object;)Z
-    .locals 7
+    .locals 1
 
     .line 1
-    const/4 v0, 0x1
-
-    .line 2
     if-ne p0, p1, :cond_0
 
+    .line 2
     .line 3
+    goto :goto_1
+
     .line 4
-    return v0
+    :cond_0
+    instance-of v0, p1, Lf9/m0;
 
     .line 5
-    :cond_0
-    instance-of v1, p1, Lf9/m0;
-
     .line 6
-    .line 7
-    const/4 v2, 0x0
+    if-nez v0, :cond_1
 
+    .line 7
     .line 8
-    if-nez v1, :cond_1
+    goto :goto_0
 
     .line 9
-    .line 10
-    return v2
-
-    .line 11
     :cond_1
     check-cast p1, Lf9/m0;
 
+    .line 10
+    .line 11
+    iget-object v0, p0, Lf9/m0;->c:Ljava/util/ArrayList;
+
     .line 12
     .line 13
-    iget-wide v3, p0, Lf9/m0;->a:J
+    iget-object p1, p1, Lf9/m0;->c:Ljava/util/ArrayList;
 
     .line 14
     .line 15
-    iget-wide v5, p1, Lf9/m0;->a:J
+    invoke-virtual {v0, p1}, Ljava/lang/Object;->equals(Ljava/lang/Object;)Z
 
     .line 16
     .line 17
-    cmp-long p1, v3, v5
-
     .line 18
+    move-result p1
+
     .line 19
-    if-eqz p1, :cond_2
+    if-nez p1, :cond_2
 
     .line 20
     .line 21
-    return v2
+    :goto_0
+    const/4 p1, 0x0
 
     .line 22
+    return p1
+
+    .line 23
     :cond_2
-    return v0
+    :goto_1
+    const/4 p1, 0x1
+
+    .line 24
+    return p1
 .end method
 
 .method public final hashCode()I
-    .locals 2
+    .locals 1
 
     .line 1
-    iget-wide v0, p0, Lf9/m0;->a:J
+    iget-object v0, p0, Lf9/m0;->c:Ljava/util/ArrayList;
 
     .line 2
     .line 3
-    invoke-static {v0, v1}, Ljava/lang/Long;->hashCode(J)I
+    invoke-virtual {v0}, Ljava/lang/Object;->hashCode()I
 
     .line 4
     .line 5
@@ -152,14 +109,14 @@
 .end method
 
 .method public final toString()Ljava/lang/String;
-    .locals 3
+    .locals 2
 
     .line 1
     new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    const-string v1, "CtrlUpdateDelayConfig(delaySec="
+    const-string v1, "ExpiredDisk(disks="
 
     .line 4
     .line 5
@@ -168,11 +125,11 @@
     .line 6
     .line 7
     .line 8
-    iget-wide v1, p0, Lf9/m0;->a:J
+    iget-object v1, p0, Lf9/m0;->c:Ljava/util/ArrayList;
 
     .line 9
     .line 10
-    invoke-virtual {v0, v1, v2}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 11
     .line 12

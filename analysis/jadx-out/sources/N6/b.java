@@ -3,28 +3,28 @@ package N6;
 import android.graphics.RectF;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b implements d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final d f9503a;
+    public final d f10003a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final float f9504b;
+    public final float f10004b;
 
     public b(float f10, d dVar) {
         while (dVar instanceof b) {
-            dVar = ((b) dVar).f9503a;
-            f10 += ((b) dVar).f9504b;
+            dVar = ((b) dVar).f10003a;
+            f10 += ((b) dVar).f10004b;
         }
-        this.f9503a = dVar;
-        this.f9504b = f10;
+        this.f10003a = dVar;
+        this.f10004b = f10;
     }
 
     @Override // N6.d
     public final float a(RectF rectF) {
-        return Math.max(0.0f, this.f9503a.a(rectF) + this.f9504b);
+        return Math.max(0.0f, this.f10003a.a(rectF) + this.f10004b);
     }
 
     public final boolean equals(Object obj) {
@@ -35,10 +35,10 @@ public final class b implements d {
             return false;
         }
         b bVar = (b) obj;
-        return this.f9503a.equals(bVar.f9503a) && this.f9504b == bVar.f9504b;
+        return this.f10003a.equals(bVar.f10003a) && this.f10004b == bVar.f10004b;
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f9503a, Float.valueOf(this.f9504b)});
+        return Arrays.hashCode(new Object[]{this.f10003a, Float.valueOf(this.f10004b)});
     }
 }

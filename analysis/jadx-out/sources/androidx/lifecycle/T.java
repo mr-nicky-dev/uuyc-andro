@@ -4,61 +4,61 @@ import android.os.Bundle;
 import java.util.Arrays;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class T implements p135j3.d {
+public final class T implements p134j3.d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final p135j3.e f19890a;
+    public final p134j3.e f20440a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f19891b;
+    public boolean f20441b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Bundle f19892c;
+    public Bundle f20442c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final p357ye.p f19893d;
+    public final Ae.q f20443d;
 
-    public T(p135j3.e eVar, e0 e0Var) {
-        Oe.k.e(eVar, "savedStateRegistry");
-        this.f19890a = eVar;
-        this.f19893d = p179m5.a.K(new Vf.f(7, e0Var));
+    public T(p134j3.e eVar, e0 e0Var) {
+        Qe.k.e(eVar, "savedStateRegistry");
+        this.f20440a = eVar;
+        this.f20443d = U3.f.J(new W9.r(11, e0Var));
     }
 
-    @Override // p135j3.d
+    @Override // p134j3.d
     public final Bundle a() {
-        Bundle bundleJ = p179m5.a.j((p357ye.k[]) Arrays.copyOf(new p357ye.k[0], 0));
-        Bundle bundle = this.f19892c;
+        Bundle bundleO = E.e.o((Ae.l[]) Arrays.copyOf(new Ae.l[0], 0));
+        Bundle bundle = this.f20442c;
         if (bundle != null) {
-            bundleJ.putAll(bundle);
+            bundleO.putAll(bundle);
         }
-        for (Map.Entry entry : ((U) this.f19893d.getValue()).f19894b.entrySet()) {
+        for (Map.Entry entry : ((U) this.f20443d.getValue()).f20444b.entrySet()) {
             String str = (String) entry.getKey();
-            Bundle bundleA = ((U2.a) ((O) entry.getValue()).f19872b.f47000f).a();
+            Bundle bundleA = ((U2.a) ((O) entry.getValue()).f20422b.f47158f).a();
             if (!bundleA.isEmpty()) {
-                Oe.k.e(str, "key");
-                bundleJ.putBundle(str, bundleA);
+                Qe.k.e(str, "key");
+                bundleO.putBundle(str, bundleA);
             }
         }
-        this.f19891b = false;
-        return bundleJ;
+        this.f20441b = false;
+        return bundleO;
     }
 
     public final void b() {
-        if (this.f19891b) {
+        if (this.f20441b) {
             return;
         }
-        Bundle bundleA = this.f19890a.a("androidx.lifecycle.internal.SavedStateHandlesProvider");
-        Bundle bundleJ = p179m5.a.j((p357ye.k[]) Arrays.copyOf(new p357ye.k[0], 0));
-        Bundle bundle = this.f19892c;
+        Bundle bundleA = this.f20440a.a("androidx.lifecycle.internal.SavedStateHandlesProvider");
+        Bundle bundleO = E.e.o((Ae.l[]) Arrays.copyOf(new Ae.l[0], 0));
+        Bundle bundle = this.f20442c;
         if (bundle != null) {
-            bundleJ.putAll(bundle);
+            bundleO.putAll(bundle);
         }
         if (bundleA != null) {
-            bundleJ.putAll(bundleA);
+            bundleO.putAll(bundleA);
         }
-        this.f19892c = bundleJ;
-        this.f19891b = true;
+        this.f20442c = bundleO;
+        this.f20441b = true;
     }
 }

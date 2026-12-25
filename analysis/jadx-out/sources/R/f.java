@@ -4,63 +4,63 @@ import android.hardware.display.DisplayManager;
 import android.view.Display;
 import androidx.camera.view.PreviewView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class f implements DisplayManager.DisplayListener {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f12350a;
+    public final /* synthetic */ int f12377a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Object f12351b;
+    public final /* synthetic */ Object f12378b;
 
-    public /* synthetic */ f(int i10, Object obj) {
-        this.f12350a = i10;
-        this.f12351b = obj;
+    public /* synthetic */ f(int i7, Object obj) {
+        this.f12377a = i7;
+        this.f12378b = obj;
     }
 
     @Override // android.hardware.display.DisplayManager.DisplayListener
-    public final void onDisplayAdded(int i10) {
-        switch (this.f12350a) {
+    public final void onDisplayAdded(int i7) {
+        switch (this.f12377a) {
             case 0:
                 break;
             default:
-                ((p327wc.k) this.f12351b).j();
+                ((p358yc.k) this.f12378b).j();
                 break;
         }
     }
 
     @Override // android.hardware.display.DisplayManager.DisplayListener
-    public final void onDisplayChanged(int i10) {
-        switch (this.f12350a) {
+    public final void onDisplayChanged(int i7) {
+        switch (this.f12377a) {
             case 0:
-                PreviewView previewView = (PreviewView) this.f12351b;
+                PreviewView previewView = (PreviewView) this.f12378b;
                 Display display = previewView.getDisplay();
-                if (display != null && display.getDisplayId() == i10) {
+                if (display != null && display.getDisplayId() == i7) {
                     previewView.a();
                     break;
                 }
                 break;
             default:
-                ((p327wc.k) this.f12351b).j();
+                ((p358yc.k) this.f12378b).j();
                 break;
         }
     }
 
     @Override // android.hardware.display.DisplayManager.DisplayListener
-    public final void onDisplayRemoved(int i10) {
-        switch (this.f12350a) {
+    public final void onDisplayRemoved(int i7) {
+        switch (this.f12377a) {
             case 0:
                 break;
             default:
-                ((p327wc.k) this.f12351b).j();
+                ((p358yc.k) this.f12378b).j();
                 break;
         }
     }
 
-    private final void a(int i10) {
+    private final void a(int i7) {
     }
 
-    private final void b(int i10) {
+    private final void b(int i7) {
     }
 }

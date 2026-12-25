@@ -6,9 +6,9 @@ import android.graphics.RectF;
 import android.util.AttributeSet;
 import android.view.View;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
-import p105h2.e;
+import p108h2.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Deprecated
 public abstract class FabTransformationBehavior extends ExpandableTransformationBehavior {
@@ -18,7 +18,7 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
         new RectF();
     }
 
-    @Override // com.google.android.material.transformation.ExpandableBehavior, p105h2.b
+    @Override // com.google.android.material.transformation.ExpandableBehavior, p108h2.b
     public final boolean f(View view, View view2) {
         if (view.getVisibility() == 8) {
             throw new IllegalStateException("This behavior cannot be attached to a GONE view. Set the view to INVISIBLE instead.");
@@ -30,10 +30,10 @@ public abstract class FabTransformationBehavior extends ExpandableTransformation
         return expandedComponentIdHint == 0 || expandedComponentIdHint == view.getId();
     }
 
-    @Override // p105h2.b
+    @Override // p108h2.b
     public final void g(e eVar) {
-        if (eVar.f36824h == 0) {
-            eVar.f36824h = 80;
+        if (eVar.f36922h == 0) {
+            eVar.f36922h = 80;
         }
     }
 

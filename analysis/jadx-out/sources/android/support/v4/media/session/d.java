@@ -7,31 +7,31 @@ import android.os.Parcel;
 import android.support.v4.media.MediaMetadataCompat;
 import java.lang.ref.WeakReference;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d extends Binder implements IInterface {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final WeakReference f17469a;
+    public final WeakReference f18009a;
 
     public d() {
         attachInterface(this, "android.support.v4.media.session.IMediaControllerCallback");
-        this.f17469a = new WeakReference(null);
+        this.f18009a = new WeakReference(null);
     }
 
     @Override // android.os.Binder
-    public final boolean onTransact(int i10, Parcel parcel, Parcel parcel2, int i11) {
-        if (i10 == 1598968902) {
+    public final boolean onTransact(int i7, Parcel parcel, Parcel parcel2, int i10) {
+        if (i7 == 1598968902) {
             parcel2.writeString("android.support.v4.media.session.IMediaControllerCallback");
             return true;
         }
-        switch (i10) {
+        switch (i7) {
             case 1:
                 parcel.enforceInterface("android.support.v4.media.session.IMediaControllerCallback");
                 parcel.readString();
                 if (parcel.readInt() != 0) {
                 }
-                if (this.f17469a.get() != null) {
+                if (this.f18009a.get() != null) {
                     throw new ClassCastException();
                 }
                 return true;
@@ -43,7 +43,7 @@ public final class d extends Binder implements IInterface {
                 if (parcel.readInt() != 0) {
                     PlaybackStateCompat.CREATOR.createFromParcel(parcel);
                 }
-                if (this.f17469a.get() != null) {
+                if (this.f18009a.get() != null) {
                     throw new ClassCastException();
                 }
                 return true;
@@ -76,7 +76,7 @@ public final class d extends Binder implements IInterface {
             case 9:
                 parcel.enforceInterface("android.support.v4.media.session.IMediaControllerCallback");
                 parcel.readInt();
-                if (this.f17469a.get() != null) {
+                if (this.f18009a.get() != null) {
                     throw new ClassCastException();
                 }
                 return true;
@@ -87,25 +87,25 @@ public final class d extends Binder implements IInterface {
             case 11:
                 parcel.enforceInterface("android.support.v4.media.session.IMediaControllerCallback");
                 parcel.readInt();
-                if (this.f17469a.get() != null) {
+                if (this.f18009a.get() != null) {
                     throw new ClassCastException();
                 }
                 return true;
             case 12:
                 parcel.enforceInterface("android.support.v4.media.session.IMediaControllerCallback");
                 parcel.readInt();
-                if (this.f17469a.get() != null) {
+                if (this.f18009a.get() != null) {
                     throw new ClassCastException();
                 }
                 return true;
             case 13:
                 parcel.enforceInterface("android.support.v4.media.session.IMediaControllerCallback");
-                if (this.f17469a.get() != null) {
+                if (this.f18009a.get() != null) {
                     throw new ClassCastException();
                 }
                 return true;
             default:
-                return super.onTransact(i10, parcel, parcel2, i11);
+                return super.onTransact(i7, parcel, parcel2, i10);
         }
     }
 

@@ -53,7 +53,7 @@ interface b {
 
     void register(Context context, String str, String str2, JSONObject jSONObject, ICallBackResultService iCallBackResultService);
 
-    void requestNotificationAdvance(Activity activity, INotificationPermissionCallback iNotificationPermissionCallback, int i10);
+    void requestNotificationAdvance(Activity activity, INotificationPermissionCallback iNotificationPermissionCallback, int i7);
 
     void requestNotificationPermission();
 
@@ -62,14 +62,14 @@ interface b {
     void resumePush(JSONObject jSONObject);
 
     @Deprecated
-    void setNotificationType(int i10);
+    void setNotificationType(int i7);
 
     @Deprecated
-    void setNotificationType(int i10, JSONObject jSONObject);
+    void setNotificationType(int i7, JSONObject jSONObject);
 
-    void setPushTime(List<Integer> list, int i10, int i11, int i12, int i13);
+    void setPushTime(List<Integer> list, int i7, int i10, int i11, int i12);
 
-    void setPushTime(List<Integer> list, int i10, int i11, int i12, int i13, JSONObject jSONObject);
+    void setPushTime(List<Integer> list, int i7, int i10, int i11, int i12, JSONObject jSONObject);
 
     void setRegisterID(String str);
 

@@ -1,6 +1,6 @@
 .class public Lcom/remote/widget/floatwindow/FullScreenFloatingView;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -40,14 +40,14 @@
 
     .line 6
     .line 7
-    sget-object v0, Lha/s;->a:Lye/p;
+    sget-object v0, Lja/q;->a:LAe/q;
 
     .line 8
     .line 9
     const/4 v0, 0x1
 
     .line 10
-    invoke-static {v0}, Lha/s;->f(Z)Laa/h;
+    invoke-static {v0}, Lja/q;->f(Z)Lca/h;
 
     .line 11
     .line 12
@@ -55,7 +55,7 @@
     move-result-object v0
 
     .line 14
-    iget v1, v0, Laa/h;->a:I
+    iget v1, v0, Lca/h;->a:I
 
     .line 15
     .line 16
@@ -63,7 +63,7 @@
 
     .line 17
     .line 18
-    iget v0, v0, Laa/h;->b:I
+    iget v0, v0, Lca/h;->b:I
 
     .line 19
     .line 20
@@ -84,7 +84,7 @@
     .line 27
     .line 28
     :cond_0
-    invoke-static {p0, p1}, LYd/c;->a(Landroid/widget/FrameLayout;Landroid/view/WindowManager$LayoutParams;)V
+    invoke-static {p0, p1}, Lae/b;->a(Landroid/widget/FrameLayout;Landroid/view/WindowManager$LayoutParams;)V
 
     .line 29
     .line 30
@@ -110,7 +110,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -168,14 +168,14 @@
 
     .line 30
     :cond_1
-    sget-object v0, Lha/s;->a:Lye/p;
+    sget-object v0, Lja/q;->a:LAe/q;
 
     .line 31
     .line 32
     const/4 v0, 0x1
 
     .line 33
-    invoke-static {v0}, Lha/s;->f(Z)Laa/h;
+    invoke-static {v0}, Lja/q;->f(Z)Lca/h;
 
     .line 34
     .line 35
@@ -183,7 +183,7 @@
     move-result-object v0
 
     .line 37
-    iget v1, v0, Laa/h;->a:I
+    iget v1, v0, Lca/h;->a:I
 
     .line 38
     .line 39
@@ -191,7 +191,7 @@
 
     .line 40
     .line 41
-    iget v0, v0, Laa/h;->b:I
+    iget v0, v0, Lca/h;->b:I
 
     .line 42
     .line 43
@@ -199,7 +199,7 @@
 
     .line 44
     .line 45
-    invoke-static {p0, p1}, LYd/c;->e(Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
+    invoke-static {p0, p1}, Lae/b;->e(Landroid/view/View;Landroid/view/WindowManager$LayoutParams;)V
 
     .line 46
     .line 47

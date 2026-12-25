@@ -3,26 +3,26 @@ package androidx.lifecycle;
 import android.app.Application;
 import java.lang.reflect.InvocationTargetException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Z extends b0 {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static Z f19907c;
+    public static Z f20457c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final N6.f f19908d = new N6.f();
+    public static final p112h8.h f20458d = new p112h8.h();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Application f19909b;
+    public final Application f20459b;
 
     public Z(Application application) {
-        this.f19909b = application;
+        this.f20459b = application;
     }
 
     @Override // androidx.lifecycle.b0, androidx.lifecycle.a0
     public final Y a(Class cls) {
-        Application application = this.f19909b;
+        Application application = this.f20459b;
         if (application != null) {
             return d(cls, application);
         }
@@ -31,26 +31,26 @@ public final class Z extends b0 {
 
     @Override // androidx.lifecycle.b0, androidx.lifecycle.a0
     public final Y b(Class cls, V2.d dVar) {
-        if (this.f19909b != null) {
+        if (this.f20459b != null) {
             return a(cls);
         }
-        Application application = (Application) dVar.f14399a.get(f19908d);
+        Application application = (Application) dVar.f14023a.get(f20458d);
         if (application != null) {
             return d(cls, application);
         }
-        if (AbstractC1198a.class.isAssignableFrom(cls)) {
+        if (AbstractC1230a.class.isAssignableFrom(cls)) {
             throw new IllegalArgumentException("CreationExtras must have an application by `APPLICATION_KEY`");
         }
-        return Yf.a.i(cls);
+        return p179m5.e.P(cls);
     }
 
     public final Y d(Class cls, Application application) {
-        if (!AbstractC1198a.class.isAssignableFrom(cls)) {
-            return Yf.a.i(cls);
+        if (!AbstractC1230a.class.isAssignableFrom(cls)) {
+            return p179m5.e.P(cls);
         }
         try {
             Y y6 = (Y) cls.getConstructor(Application.class).newInstance(application);
-            Oe.k.b(y6);
+            Qe.k.b(y6);
             return y6;
         } catch (IllegalAccessException e5) {
             throw new RuntimeException("Cannot create an instance of " + cls, e5);

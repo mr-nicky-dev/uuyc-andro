@@ -1,9 +1,8 @@
 package com.remote.virtual_key.ui.view;
 
-import B.AbstractC0111e;
-import Ne.f;
-import Oe.k;
-import Q9.m;
+import Pe.f;
+import Qe.k;
+import S9.m;
 import android.animation.ValueAnimator;
 import android.content.Context;
 import android.text.TextUtils;
@@ -14,85 +13,87 @@ import android.widget.FrameLayout;
 import android.widget.ImageView;
 import android.widget.TextView;
 import com.netease.uuremote.R;
-import ef.B0;
-import ef.D;
-import ef.O;
-import ef.z0;
 import java.util.ArrayList;
-import p098g9.C1960w;
-import p159kf.d;
-import p159kf.n;
-import p179m5.e;
+import p055da.o;
+import p104gf.B0;
+import p104gf.D;
+import p104gf.O;
+import p104gf.z0;
+import p113h9.C1990w;
+import p189mf.d;
+import p189mf.n;
+import p215of.e;
+import p297u9.C2573l;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class MacroSequenceVKView extends VKWidget {
 
     /* JADX INFO: renamed from: Q, reason: collision with root package name */
-    public static final /* synthetic */ int f30008Q = 0;
+    public static final /* synthetic */ int f29225Q = 0;
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    public final boolean f30009E;
+    public final boolean f29226E;
 
     /* JADX INFO: renamed from: F, reason: collision with root package name */
-    public final int f30010F;
+    public final int f29227F;
 
     /* JADX INFO: renamed from: G, reason: collision with root package name */
-    public final MacroProgressView f30011G;
+    public final MacroProgressView f29228G;
 
     /* JADX INFO: renamed from: H, reason: collision with root package name */
-    public TextView f30012H;
+    public TextView f29229H;
 
     /* JADX INFO: renamed from: I, reason: collision with root package name */
-    public ImageView f30013I;
+    public ImageView f29230I;
     public final ArrayList J;
 
     /* JADX INFO: renamed from: K, reason: collision with root package name */
-    public final d f30014K;
+    public final d f29231K;
 
     /* JADX INFO: renamed from: L, reason: collision with root package name */
-    public z0 f30015L;
+    public z0 f29232L;
 
     /* JADX INFO: renamed from: M, reason: collision with root package name */
-    public Ne.a f30016M;
+    public Pe.a f29233M;
 
     /* JADX INFO: renamed from: N, reason: collision with root package name */
-    public f f30017N;
+    public f f29234N;
 
     /* JADX INFO: renamed from: O, reason: collision with root package name */
-    public final ValueAnimator f30018O;
+    public final ValueAnimator f29235O;
 
     /* JADX INFO: renamed from: P, reason: collision with root package name */
-    public boolean f30019P;
+    public boolean f29236P;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public MacroSequenceVKView(Context context, int i10) {
+    public MacroSequenceVKView(Context context, int i7) {
         super(context, null, 0);
-        boolean z = (i10 & 8) == 0;
-        this.f30009E = z;
-        int iE = e.E(5);
-        this.f30010F = iE;
+        boolean z = (i7 & 8) == 0;
+        this.f29226E = z;
+        int iD = D5.a.D(5);
+        this.f29227F = iD;
         this.J = new ArrayList();
         B0 b0F = D.f();
-        p187mf.e eVar = O.f34832a;
-        this.f30014K = D.c(AbstractC0111e.B(b0F, n.f40813a));
+        e eVar = O.f36813a;
+        this.f29231K = D.c(Qf.d.x(b0F, n.f42119a));
         setLayoutParams(new ViewGroup.LayoutParams(getCurrentSize(), getCurrentSize()));
-        setBackgroundResource(R.drawable.f28517qb);
+        setBackgroundResource(R.drawable.qb);
         if (z) {
             Context context2 = getContext();
             k.d(context2, "getContext(...)");
             MacroProgressView macroProgressView = new MacroProgressView(context2);
             macroProgressView.setVisibility(8);
-            int i11 = iE * 2;
-            FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(getCurrentSize() - i11, getCurrentSize() - i11);
+            int i10 = iD * 2;
+            FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(getCurrentSize() - i10, getCurrentSize() - i10);
             layoutParams.gravity = 17;
             addView(macroProgressView, layoutParams);
-            this.f30011G = macroProgressView;
+            this.f29228G = macroProgressView;
         }
         ImageView imageView = new ImageView(getContext());
         imageView.setScaleType(ImageView.ScaleType.FIT_XY);
         imageView.setImageResource(R.drawable.gq);
-        this.f30013I = imageView;
+        this.f29230I = imageView;
         FrameLayout.LayoutParams layoutParams2 = new FrameLayout.LayoutParams(getCurrentTitleIconSize(), getCurrentTitleIconSize());
         layoutParams2.gravity = 17;
         addView(imageView, layoutParams2);
@@ -100,7 +101,7 @@ public final class MacroSequenceVKView extends VKWidget {
         valueAnimatorOfInt.setInterpolator(new LinearInterpolator());
         valueAnimatorOfInt.setRepeatCount(0);
         valueAnimatorOfInt.addUpdateListener(new m(4, this));
-        this.f30018O = valueAnimatorOfInt;
+        this.f29235O = valueAnimatorOfInt;
     }
 
     private final int getCurrentTitleIconSize() {
@@ -113,15 +114,15 @@ public final class MacroSequenceVKView extends VKWidget {
         if (isSelected()) {
             return;
         }
-        MacroProgressView macroProgressView = this.f30011G;
+        MacroProgressView macroProgressView = this.f29228G;
         if (macroProgressView != null) {
             macroProgressView.setVisibility(8);
         }
-        this.f30018O.cancel();
+        this.f29235O.cancel();
     }
 
     public final boolean getCreateLottie() {
-        return this.f30009E;
+        return this.f29226E;
     }
 
     @Override // com.remote.virtual_key.ui.view.VKWidget
@@ -141,11 +142,11 @@ public final class MacroSequenceVKView extends VKWidget {
 
     @Override // com.remote.virtual_key.ui.view.VKWidget, android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
-        z0 z0Var = this.f30015L;
+        z0 z0Var = this.f29232L;
         if (z0Var != null) {
             z0Var.d(null);
         }
-        this.f30015L = null;
+        this.f29232L = null;
         setSelected(false);
         super.onDetachedFromWindow();
     }
@@ -176,14 +177,14 @@ public final class MacroSequenceVKView extends VKWidget {
             if (r(motionEvent.getX(motionEvent.getActionIndex()), motionEvent.getY(motionEvent.getActionIndex()))) {
                 arrayList.add(Integer.valueOf(motionEvent.getPointerId(motionEvent.getActionIndex())));
                 if (zIsEmpty && !isSelected()) {
-                    z0Var = this.f30015L;
+                    z0Var = this.f29232L;
                     if (z0Var != null) {
                         z0Var.d(null);
                     }
-                    this.f30015L = null;
+                    this.f29232L = null;
                     setSelected(true);
-                    this.f30015L = D.F(this.f30014K, null, null, new C1960w(this, new p296u9.m(5, this), null), 3);
-                    this.f30019P = true;
+                    this.f29232L = D.F(this.f29231K, null, null, new C1990w(this, new C2573l(16, this), null), 3);
+                    this.f29236P = true;
                 }
                 return true;
             }
@@ -194,10 +195,10 @@ public final class MacroSequenceVKView extends VKWidget {
                 arrayList.clear();
             }
             if (!zIsEmpty2 && arrayList.isEmpty()) {
-                if (!this.f30019P) {
+                if (!this.f29236P) {
                     isSelected();
                 }
-                this.f30019P = false;
+                this.f29236P = false;
             }
         } else if (actionMasked == 2) {
             arrayList.contains(Integer.valueOf(motionEvent.getPointerId(motionEvent.getActionIndex())));
@@ -210,24 +211,24 @@ public final class MacroSequenceVKView extends VKWidget {
                 arrayList.clear();
             }
             if (!zIsEmpty2) {
-                if (!this.f30019P) {
+                if (!this.f29236P) {
                     isSelected();
                 }
-                this.f30019P = false;
+                this.f29236P = false;
             }
         } else if (actionMasked == 5) {
             zIsEmpty = arrayList.isEmpty();
             if (r(motionEvent.getX(motionEvent.getActionIndex()), motionEvent.getY(motionEvent.getActionIndex()))) {
                 arrayList.add(Integer.valueOf(motionEvent.getPointerId(motionEvent.getActionIndex())));
                 if (zIsEmpty) {
-                    z0Var = this.f30015L;
+                    z0Var = this.f29232L;
                     if (z0Var != null) {
                         z0Var.d(null);
                     }
-                    this.f30015L = null;
+                    this.f29232L = null;
                     setSelected(true);
-                    this.f30015L = D.F(this.f30014K, null, null, new C1960w(this, new p296u9.m(5, this), null), 3);
-                    this.f30019P = true;
+                    this.f29232L = D.F(this.f29231K, null, null, new C1990w(this, new C2573l(16, this), null), 3);
+                    this.f29236P = true;
                 }
                 return true;
             }
@@ -240,10 +241,10 @@ public final class MacroSequenceVKView extends VKWidget {
                 arrayList.clear();
             }
             if (!zIsEmpty2) {
-                if (!this.f30019P) {
+                if (!this.f29236P) {
                     isSelected();
                 }
-                this.f30019P = false;
+                this.f29236P = false;
             }
         }
         return super.onTouchEvent(motionEvent);
@@ -251,17 +252,17 @@ public final class MacroSequenceVKView extends VKWidget {
 
     public final void setKeyFireListener(f fVar) {
         k.e(fVar, "listener");
-        this.f30017N = fVar;
+        this.f29234N = fVar;
     }
 
     public final void setKeyTitle(String str) {
         k.e(str, "title");
         if (str.length() > 0) {
-            ImageView imageView = this.f30013I;
+            ImageView imageView = this.f29230I;
             if (imageView != null) {
-                p025ba.n.t(imageView);
+                o.t(imageView);
             }
-            this.f30013I = null;
+            this.f29230I = null;
             TextView textView = new TextView(getContext());
             textView.setText(str);
             textView.setMaxLines(2);
@@ -270,21 +271,21 @@ public final class MacroSequenceVKView extends VKWidget {
             textView.setTextSize(getCurrentTitleTextSize());
             textView.setGravity(17);
             textView.setLineSpacing(0.0f, 0.8f);
-            this.f30012H = textView;
+            this.f29229H = textView;
             FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams((int) (getCurrentSize() * 0.7f), -2);
             layoutParams.gravity = 17;
             addView(textView, layoutParams);
         }
     }
 
-    public final void setMacroSequenceLoader(Ne.a aVar) {
+    public final void setMacroSequenceLoader(Pe.a aVar) {
         k.e(aVar, "loader");
-        this.f30016M = aVar;
+        this.f29233M = aVar;
     }
 
     @Override // com.remote.virtual_key.ui.view.VKWidget
     public final void u() {
-        MacroProgressView macroProgressView = this.f30011G;
+        MacroProgressView macroProgressView = this.f29228G;
         if (macroProgressView != null) {
             ViewGroup.LayoutParams layoutParams = macroProgressView.getLayoutParams();
             if (layoutParams == null) {
@@ -292,16 +293,16 @@ public final class MacroSequenceVKView extends VKWidget {
             }
             FrameLayout.LayoutParams layoutParams2 = (FrameLayout.LayoutParams) layoutParams;
             int currentSize = getCurrentSize();
-            int i10 = this.f30010F * 2;
-            layoutParams2.width = currentSize - i10;
-            layoutParams2.height = getCurrentSize() - i10;
+            int i7 = this.f29227F * 2;
+            layoutParams2.width = currentSize - i7;
+            layoutParams2.height = getCurrentSize() - i7;
             macroProgressView.setLayoutParams(layoutParams2);
         }
-        TextView textView = this.f30012H;
+        TextView textView = this.f29229H;
         if (textView != null) {
             textView.setTextSize(getCurrentTitleTextSize());
         }
-        TextView textView2 = this.f30012H;
+        TextView textView2 = this.f29229H;
         if (textView2 != null) {
             ViewGroup.LayoutParams layoutParams3 = textView2.getLayoutParams();
             if (layoutParams3 == null) {
@@ -312,7 +313,7 @@ public final class MacroSequenceVKView extends VKWidget {
             layoutParams4.height = -2;
             textView2.setLayoutParams(layoutParams4);
         }
-        ImageView imageView = this.f30013I;
+        ImageView imageView = this.f29230I;
         if (imageView != null) {
             ViewGroup.LayoutParams layoutParams5 = imageView.getLayoutParams();
             if (layoutParams5 == null) {

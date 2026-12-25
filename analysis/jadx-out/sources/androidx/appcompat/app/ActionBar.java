@@ -7,7 +7,7 @@ import android.view.KeyEvent;
 import android.view.View;
 import android.widget.SpinnerAdapter;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class ActionBar {
     public static final int DISPLAY_HOME_AS_UP = 4;
@@ -25,19 +25,19 @@ public abstract class ActionBar {
     @Deprecated
     public static final int NAVIGATION_MODE_TABS = 2;
 
-    public abstract void addOnMenuVisibilityListener(InterfaceC1064b interfaceC1064b);
+    public abstract void addOnMenuVisibilityListener(InterfaceC1096b interfaceC1096b);
 
     @Deprecated
-    public abstract void addTab(AbstractC1066d abstractC1066d);
+    public abstract void addTab(AbstractC1098d abstractC1098d);
 
     @Deprecated
-    public abstract void addTab(AbstractC1066d abstractC1066d, int i10);
+    public abstract void addTab(AbstractC1098d abstractC1098d, int i7);
 
     @Deprecated
-    public abstract void addTab(AbstractC1066d abstractC1066d, int i10, boolean z);
+    public abstract void addTab(AbstractC1098d abstractC1098d, int i7, boolean z);
 
     @Deprecated
-    public abstract void addTab(AbstractC1066d abstractC1066d, boolean z);
+    public abstract void addTab(AbstractC1098d abstractC1098d, boolean z);
 
     public boolean closeOptionsMenu() {
         return false;
@@ -71,12 +71,12 @@ public abstract class ActionBar {
     public abstract int getSelectedNavigationIndex();
 
     @Deprecated
-    public abstract AbstractC1066d getSelectedTab();
+    public abstract AbstractC1098d getSelectedTab();
 
     public abstract CharSequence getSubtitle();
 
     @Deprecated
-    public abstract AbstractC1066d getTabAt(int i10);
+    public abstract AbstractC1098d getTabAt(int i7);
 
     @Deprecated
     public abstract int getTabCount();
@@ -104,9 +104,9 @@ public abstract class ActionBar {
     }
 
     @Deprecated
-    public abstract AbstractC1066d newTab();
+    public abstract AbstractC1098d newTab();
 
-    public boolean onKeyShortcut(int i10, KeyEvent keyEvent) {
+    public boolean onKeyShortcut(int i7, KeyEvent keyEvent) {
         return false;
     }
 
@@ -121,34 +121,34 @@ public abstract class ActionBar {
     @Deprecated
     public abstract void removeAllTabs();
 
-    public abstract void removeOnMenuVisibilityListener(InterfaceC1064b interfaceC1064b);
+    public abstract void removeOnMenuVisibilityListener(InterfaceC1096b interfaceC1096b);
 
     @Deprecated
-    public abstract void removeTab(AbstractC1066d abstractC1066d);
+    public abstract void removeTab(AbstractC1098d abstractC1098d);
 
     @Deprecated
-    public abstract void removeTabAt(int i10);
+    public abstract void removeTabAt(int i7);
 
     public boolean requestFocus() {
         return false;
     }
 
     @Deprecated
-    public abstract void selectTab(AbstractC1066d abstractC1066d);
+    public abstract void selectTab(AbstractC1098d abstractC1098d);
 
     public abstract void setBackgroundDrawable(Drawable drawable);
 
-    public abstract void setCustomView(int i10);
+    public abstract void setCustomView(int i7);
 
     public abstract void setCustomView(View view);
 
-    public abstract void setCustomView(View view, C1063a c1063a);
+    public abstract void setCustomView(View view, C1095a c1095a);
 
     public abstract void setDisplayHomeAsUpEnabled(boolean z);
 
-    public abstract void setDisplayOptions(int i10);
+    public abstract void setDisplayOptions(int i7);
 
-    public abstract void setDisplayOptions(int i10, int i11);
+    public abstract void setDisplayOptions(int i7, int i10);
 
     public abstract void setDisplayShowCustomEnabled(boolean z);
 
@@ -164,8 +164,8 @@ public abstract class ActionBar {
         }
     }
 
-    public void setHideOffset(int i10) {
-        if (i10 != 0) {
+    public void setHideOffset(int i7) {
+        if (i7 != 0) {
             throw new UnsupportedOperationException("Setting an explicit action bar hide offset is not supported in this action bar configuration.");
         }
     }
@@ -176,34 +176,34 @@ public abstract class ActionBar {
         }
     }
 
-    public void setHomeActionContentDescription(int i10) {
+    public void setHomeActionContentDescription(int i7) {
     }
 
-    public void setHomeAsUpIndicator(int i10) {
+    public void setHomeAsUpIndicator(int i7) {
     }
 
-    public abstract void setIcon(int i10);
+    public abstract void setIcon(int i7);
 
     public abstract void setIcon(Drawable drawable);
 
     @Deprecated
-    public abstract void setListNavigationCallbacks(SpinnerAdapter spinnerAdapter, InterfaceC1065c interfaceC1065c);
+    public abstract void setListNavigationCallbacks(SpinnerAdapter spinnerAdapter, InterfaceC1097c interfaceC1097c);
 
-    public abstract void setLogo(int i10);
+    public abstract void setLogo(int i7);
 
     public abstract void setLogo(Drawable drawable);
 
     @Deprecated
-    public abstract void setNavigationMode(int i10);
+    public abstract void setNavigationMode(int i7);
 
     @Deprecated
-    public abstract void setSelectedNavigationItem(int i10);
+    public abstract void setSelectedNavigationItem(int i7);
 
-    public abstract void setSubtitle(int i10);
+    public abstract void setSubtitle(int i7);
 
     public abstract void setSubtitle(CharSequence charSequence);
 
-    public abstract void setTitle(int i10);
+    public abstract void setTitle(int i7);
 
     public abstract void setTitle(CharSequence charSequence);
 

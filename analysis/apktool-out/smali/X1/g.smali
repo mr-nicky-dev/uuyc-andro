@@ -1,6 +1,6 @@
 .class public final LX1/g;
 .super LX1/b;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/lang/Iterable;
@@ -11,7 +11,7 @@
     .locals 1
 
     .line 1
-    invoke-super {p0}, LX1/b;->o()LX1/b;
+    invoke-super {p0}, LX1/b;->n()LX1/b;
 
     .line 2
     .line 3
@@ -45,7 +45,7 @@
     .locals 1
 
     .line 1
-    invoke-super {p0}, LX1/b;->o()LX1/b;
+    invoke-super {p0}, LX1/b;->n()LX1/b;
 
     .line 2
     .line 3
@@ -87,7 +87,7 @@
     return-object v0
 .end method
 
-.method public final bridge synthetic o()LX1/b;
+.method public final bridge synthetic n()LX1/b;
     .locals 1
 
     .line 1

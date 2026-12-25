@@ -1,71 +1,311 @@
-.class public final LVd/c;
+.class public abstract LVd/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Lw3/a;
 
 
-# instance fields
-.field public final a:Lcom/remote/widget/view/RoundCornerConstraintLayout;
+# static fields
+.field public static final a:[I
 
-.field public final b:Landroid/widget/TextView;
+.field public static final b:[I
 
-.field public final c:Landroid/widget/ImageView;
+.field public static final c:[I
 
-.field public final d:Landroidx/constraintlayout/widget/Group;
+.field public static final d:[I
 
-.field public final e:Landroid/widget/TextView;
+.field public static final e:[I
 
-.field public final f:Landroid/widget/TextView;
+.field public static final f:[I
+
+.field public static final g:[I
+
+.field public static final h:[I
+
+.field public static final i:[I
 
 
 # direct methods
-.method public constructor <init>(Lcom/remote/widget/view/RoundCornerConstraintLayout;Landroid/widget/TextView;Landroid/widget/ImageView;Landroidx/constraintlayout/widget/Group;Landroid/widget/TextView;Landroid/widget/TextView;)V
-    .locals 0
+.method public static constructor <clinit>()V
+    .locals 5
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v0, 0x6
 
     .line 2
+    new-array v0, v0, [I
+
     .line 3
     .line 4
-    iput-object p1, p0, LVd/c;->a:Lcom/remote/widget/view/RoundCornerConstraintLayout;
+    fill-array-data v0, :array_0
 
     .line 5
     .line 6
-    iput-object p2, p0, LVd/c;->b:Landroid/widget/TextView;
-
     .line 7
+    sput-object v0, LVd/c;->a:[I
+
     .line 8
-    iput-object p3, p0, LVd/c;->c:Landroid/widget/ImageView;
-
     .line 9
+    const/16 v0, 0xc
+
     .line 10
-    iput-object p4, p0, LVd/c;->d:Landroidx/constraintlayout/widget/Group;
-
     .line 11
+    new-array v0, v0, [I
+
     .line 12
-    iput-object p5, p0, LVd/c;->e:Landroid/widget/TextView;
-
     .line 13
-    .line 14
-    iput-object p6, p0, LVd/c;->f:Landroid/widget/TextView;
+    fill-array-data v0, :array_1
 
+    .line 14
     .line 15
     .line 16
+    sput-object v0, LVd/c;->b:[I
+
+    .line 17
+    .line 18
+    const/16 v0, 0xa
+
+    .line 19
+    .line 20
+    new-array v0, v0, [I
+
+    .line 21
+    .line 22
+    fill-array-data v0, :array_2
+
+    .line 23
+    .line 24
+    .line 25
+    sput-object v0, LVd/c;->c:[I
+
+    .line 26
+    .line 27
+    const v0, 0x7f04040f
+
+    .line 28
+    .line 29
+    .line 30
+    const v1, 0x7f0404fd
+
+    .line 31
+    .line 32
+    .line 33
+    filled-new-array {v0, v1}, [I
+
+    .line 34
+    .line 35
+    .line 36
+    move-result-object v0
+
+    .line 37
+    sput-object v0, LVd/c;->d:[I
+
+    .line 38
+    .line 39
+    const v0, 0x7f040530
+
+    .line 40
+    .line 41
+    .line 42
+    filled-new-array {v0}, [I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result-object v0
+
+    .line 46
+    sput-object v0, LVd/c;->e:[I
+
+    .line 47
+    .line 48
+    const v0, 0x7f040049
+
+    .line 49
+    .line 50
+    .line 51
+    const v1, 0x7f0404b5
+
+    .line 52
+    .line 53
+    .line 54
+    filled-new-array {v0, v1}, [I
+
+    .line 55
+    .line 56
+    .line 57
+    move-result-object v0
+
+    .line 58
+    sput-object v0, LVd/c;->f:[I
+
+    .line 59
+    .line 60
+    const v0, 0x7f040180
+
+    .line 61
+    .line 62
+    .line 63
+    const v1, 0x7f040181
+
+    .line 64
+    .line 65
+    .line 66
+    filled-new-array {v0, v1}, [I
+
+    .line 67
+    .line 68
+    .line 69
+    move-result-object v0
+
+    .line 70
+    sput-object v0, LVd/c;->g:[I
+
+    .line 71
+    .line 72
+    const v0, 0x7f040302
+
+    .line 73
+    .line 74
+    .line 75
+    const v1, 0x7f040351
+
+    .line 76
+    .line 77
+    .line 78
+    filled-new-array {v0, v1}, [I
+
+    .line 79
+    .line 80
+    .line 81
+    move-result-object v0
+
+    .line 82
+    sput-object v0, LVd/c;->h:[I
+
+    .line 83
+    .line 84
+    const v0, 0x7f040568
+
+    .line 85
+    .line 86
+    .line 87
+    const v1, 0x7f040569
+
+    .line 88
+    .line 89
+    .line 90
+    const v2, 0x7f040565
+
+    .line 91
+    .line 92
+    .line 93
+    const v3, 0x7f040566
+
+    .line 94
+    .line 95
+    .line 96
+    const v4, 0x7f040567
+
+    .line 97
+    .line 98
+    .line 99
+    filled-new-array {v2, v3, v4, v0, v1}, [I
+
+    .line 100
+    .line 101
+    .line 102
+    move-result-object v0
+
+    .line 103
+    sput-object v0, LVd/c;->i:[I
+
+    .line 104
+    .line 105
     return-void
-.end method
 
+    .line 106
+    nop
 
-# virtual methods
-.method public final getRoot()Landroid/view/View;
-    .locals 1
+    .line 107
+    :array_0
+    .array-data 4
+        0x7f040180
+        0x7f040181
+        0x7f04035d
+        0x7f04035e
+        0x7f0404a0
+        0x7f0404a1
+    .end array-data
 
-    .line 1
-    iget-object v0, p0, LVd/c;->a:Lcom/remote/widget/view/RoundCornerConstraintLayout;
+    .line 108
+    .line 109
+    .line 110
+    .line 111
+    .line 112
+    .line 113
+    .line 114
+    .line 115
+    .line 116
+    .line 117
+    .line 118
+    .line 119
+    .line 120
+    .line 121
+    .line 122
+    .line 123
+    :array_1
+    .array-data 4
+        0x10100af
+        0x7f04022b
+        0x7f04022c
+        0x7f04022d
+        0x7f04022e
+        0x7f04022f
+        0x7f040230
+        0x7f040231
+        0x7f040232
+        0x7f040233
+        0x7f0402f9
+        0x7f040364
+    .end array-data
 
-    .line 2
-    .line 3
-    return-object v0
+    .line 124
+    .line 125
+    .line 126
+    .line 127
+    .line 128
+    .line 129
+    .line 130
+    .line 131
+    .line 132
+    .line 133
+    .line 134
+    .line 135
+    .line 136
+    .line 137
+    .line 138
+    .line 139
+    .line 140
+    .line 141
+    .line 142
+    .line 143
+    .line 144
+    .line 145
+    .line 146
+    .line 147
+    .line 148
+    .line 149
+    .line 150
+    .line 151
+    :array_2
+    .array-data 4
+        0x7f040083
+        0x7f040084
+        0x7f0401b2
+        0x7f0401b3
+        0x7f0401b4
+        0x7f0401b5
+        0x7f0401b6
+        0x7f0405bc
+        0x7f0405f6
+        0x7f0405f7
+    .end array-data
 .end method

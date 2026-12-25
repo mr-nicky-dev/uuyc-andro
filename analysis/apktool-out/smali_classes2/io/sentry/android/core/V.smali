@@ -1,13 +1,13 @@
 .class public final Lio/sentry/android/core/V;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/B;
 
 
 # instance fields
-.field public final a:Lu/M;
+.field public final a:Lu/N;
 
 .field public final b:Lio/sentry/android/core/SentryAndroidOptions;
 
@@ -15,7 +15,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lio/sentry/android/core/SentryAndroidOptions;Lu/M;)V
+.method public constructor <init>(Lio/sentry/android/core/SentryAndroidOptions;Lu/N;)V
     .locals 1
 
     .line 1
@@ -41,7 +41,7 @@
 
     .line 12
     .line 13
-    invoke-static {p1, v0}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 14
     .line 15
@@ -50,7 +50,7 @@
 
     .line 17
     .line 18
-    iput-object p2, p0, Lio/sentry/android/core/V;->a:Lu/M;
+    iput-object p2, p0, Lio/sentry/android/core/V;->a:Lu/N;
 
     .line 19
     .line 20
@@ -1532,11 +1532,11 @@
 
     .line 153
     .line 154
-    iget-object v1, p0, Lio/sentry/android/core/V;->a:Lu/M;
+    iget-object v1, p0, Lio/sentry/android/core/V;->a:Lu/N;
 
     .line 155
     .line 156
-    iget-object v2, v1, Lu/M;->c:Ljava/lang/Object;
+    iget-object v2, v1, Lu/N;->c:Ljava/lang/Object;
 
     .line 157
     .line 158
@@ -1544,7 +1544,7 @@
 
     .line 159
     .line 160
-    iget-object v4, v1, Lu/M;->f:Ljava/lang/Object;
+    iget-object v4, v1, Lu/N;->f:Ljava/lang/Object;
 
     .line 161
     .line 162
@@ -1563,7 +1563,7 @@
 
     .line 168
     :try_start_3
-    invoke-virtual {v1}, Lu/M;->j()Z
+    invoke-virtual {v1}, Lu/N;->j()Z
 
     .line 169
     .line 170

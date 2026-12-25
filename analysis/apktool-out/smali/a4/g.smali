@@ -1,6 +1,6 @@
 .class public final La4/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/io/Closeable;
@@ -11,7 +11,7 @@
 
 .field public final b:Ljava/lang/ThreadLocal;
 
-.field public final c:Lye/p;
+.field public final c:LAe/q;
 
 .field public final d:La4/f;
 
@@ -19,7 +19,7 @@
 
 
 # direct methods
-.method public constructor <init>(LZ3/e;Landroid/app/Application;Ljava/lang/String;Lnet/zetetic/database/sqlcipher/SupportOpenHelperFactory;LVc/w;I)V
+.method public constructor <init>(LZ3/e;Landroid/app/Application;Ljava/lang/String;Lnet/zetetic/database/sqlcipher/SupportOpenHelperFactory;LXc/u;I)V
     .locals 6
 
     and-int/lit8 v0, p6, 0x8
@@ -27,7 +27,7 @@
     if-eqz v0, :cond_0
 
     .line 11
-    new-instance p4, Lo3/h;
+    new-instance p4, Lo3/i;
 
     .line 12
     invoke-direct {p4}, Ljava/lang/Object;-><init>()V
@@ -60,7 +60,7 @@
 
     move-object v2, p3
 
-    invoke-direct/range {v0 .. v5}, Ln3/b;-><init>(Landroid/content/Context;Ljava/lang/String;LD9/L;ZZ)V
+    invoke-direct/range {v0 .. v5}, Ln3/b;-><init>(Landroid/content/Context;Ljava/lang/String;LE9/J;ZZ)V
 
     .line 15
     invoke-interface {p4, v0}, Ln3/c;->a(Ln3/b;)Ln3/d;
@@ -130,17 +130,17 @@
     iput-object p1, p0, La4/g;->b:Ljava/lang/ThreadLocal;
 
     .line 5
-    new-instance p1, LJ9/e;
+    new-instance p1, LL9/e;
 
-    const/16 v0, 0x12
+    const/16 v0, 0x11
 
-    invoke-direct {p1, v0, p0, p2}, LJ9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p1, v0, p0, p2}, LL9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
-    invoke-static {p1}, Lm5/a;->K(LNe/a;)Lye/p;
+    invoke-static {p1}, LU3/f;->J(LPe/a;)LAe/q;
 
     move-result-object p1
 
-    iput-object p1, p0, La4/g;->c:Lye/p;
+    iput-object p1, p0, La4/g;->c:LAe/q;
 
     .line 6
     new-instance p1, La4/f;
@@ -173,7 +173,7 @@
 
 
 # virtual methods
-.method public final c(Ljava/lang/Integer;Ljava/lang/String;LNe/d;)LZ3/c;
+.method public final c(Ljava/lang/Integer;Ljava/lang/String;LPe/d;)LZ3/c;
     .locals 2
 
     .line 1
@@ -181,38 +181,38 @@
 
     .line 2
     .line 3
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    new-instance v0, LJ9/e;
+    new-instance v0, LL9/e;
 
     .line 7
     .line 8
-    const/16 v1, 0x13
+    const/16 v1, 0x12
 
     .line 9
     .line 10
-    invoke-direct {v0, v1, p0, p2}, LJ9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v1, p0, p2}, LL9/e;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 11
     .line 12
     .line 13
-    new-instance p2, La0/Y;
+    new-instance p2, La0/n0;
 
     .line 14
     .line 15
-    const/16 v1, 0x14
+    const/16 v1, 0xa
 
     .line 16
     .line 17
-    invoke-direct {p2, v1}, La0/Y;-><init>(I)V
+    invoke-direct {p2, v1}, La0/n0;-><init>(I)V
 
     .line 18
     .line 19
     .line 20
-    invoke-virtual {p0, p1, v0, p3, p2}, La4/g;->d(Ljava/lang/Integer;LNe/a;LNe/d;LNe/d;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, v0, p3, p2}, La4/g;->d(Ljava/lang/Integer;LPe/a;LPe/d;LPe/d;)Ljava/lang/Object;
 
     .line 21
     .line 22
@@ -278,7 +278,7 @@
     return-void
 .end method
 
-.method public final d(Ljava/lang/Integer;LNe/a;LNe/d;LNe/d;)Ljava/lang/Object;
+.method public final d(Ljava/lang/Integer;LPe/a;LPe/d;LPe/d;)Ljava/lang/Object;
     .locals 2
 
     .line 1
@@ -314,7 +314,7 @@
 
     .line 14
     .line 15
-    invoke-interface {p2}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {p2}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 16
     .line 17
@@ -335,7 +335,7 @@
     .line 23
     .line 24
     :try_start_0
-    invoke-interface {p3, v1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p3, v1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -352,7 +352,7 @@
     .line 30
     :cond_2
     :goto_1
-    invoke-interface {p4, v1}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p4, v1}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 31
     .line 32
@@ -440,7 +440,7 @@
     throw p2
 .end method
 
-.method public final e(Ljava/lang/Integer;Ljava/lang/String;LNe/d;ILNe/d;)LZ3/c;
+.method public final e(Ljava/lang/Integer;Ljava/lang/String;LPe/d;ILPe/d;)LZ3/c;
     .locals 2
 
     .line 1
@@ -448,7 +448,7 @@
 
     .line 2
     .line 3
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -457,24 +457,24 @@
 
     .line 7
     .line 8
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
     .line 10
     .line 11
-    new-instance v0, LAf/t;
+    new-instance v0, LCf/t;
 
     .line 12
     .line 13
     const/4 v1, 0x4
 
     .line 14
-    invoke-direct {v0, p2, p0, p4, v1}, LAf/t;-><init>(Ljava/lang/Object;Ljava/lang/Object;II)V
+    invoke-direct {v0, p2, p0, p4, v1}, LCf/t;-><init>(Ljava/lang/Object;Ljava/lang/Object;II)V
 
     .line 15
     .line 16
     .line 17
-    new-instance p2, LD9/q0;
+    new-instance p2, LE9/o0;
 
     .line 18
     .line 19
@@ -482,12 +482,12 @@
 
     .line 20
     .line 21
-    invoke-direct {p2, p4, p3}, LD9/q0;-><init>(ILNe/d;)V
+    invoke-direct {p2, p4, p3}, LE9/o0;-><init>(ILPe/d;)V
 
     .line 22
     .line 23
     .line 24
-    invoke-virtual {p0, p1, v0, p5, p2}, La4/g;->d(Ljava/lang/Integer;LNe/a;LNe/d;LNe/d;)Ljava/lang/Object;
+    invoke-virtual {p0, p1, v0, p5, p2}, La4/g;->d(Ljava/lang/Integer;LPe/a;LPe/d;LPe/d;)Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -511,11 +511,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, La4/g;->c:Lye/p;
+    iget-object v0, p0, La4/g;->c:LAe/q;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, Lye/p;->getValue()Ljava/lang/Object;
+    invoke-virtual {v0}, LAe/q;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -530,7 +530,7 @@
     return-object v0
 .end method
 
-.method public final varargs i([Ljava/lang/String;)V
+.method public final varargs h([Ljava/lang/String;)V
     .locals 6
 
     .line 1
@@ -538,7 +538,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5

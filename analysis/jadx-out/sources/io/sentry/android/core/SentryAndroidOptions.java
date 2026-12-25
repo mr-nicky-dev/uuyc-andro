@@ -3,7 +3,7 @@ package io.sentry.android.core;
 import io.sentry.S1;
 import io.sentry.o2;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class SentryAndroidOptions extends o2 {
     private boolean anrEnabled;
@@ -39,7 +39,7 @@ public final class SentryAndroidOptions extends o2 {
     public SentryAndroidOptions() {
         super(false);
         this.anrEnabled = true;
-        this.anrTimeoutIntervalMillis = com.heytap.mcssdk.constant.a.f25250r;
+        this.anrTimeoutIntervalMillis = com.heytap.mcssdk.constant.a.f24483r;
         this.anrReportInDebug = false;
         this.enableActivityLifecycleBreadcrumbs = true;
         this.enableAppLifecycleBreadcrumbs = true;
@@ -48,9 +48,9 @@ public final class SentryAndroidOptions extends o2 {
         this.enableNetworkEventBreadcrumbs = true;
         this.enableAutoActivityLifecycleTracing = true;
         this.enableActivityLifecycleTracingAutoFinish = true;
-        this.debugImagesLoader = r.f38375c;
+        this.debugImagesLoader = r.f38667c;
         this.collectAdditionalContext = true;
-        this.startupCrashFlushTimeoutMillis = com.heytap.mcssdk.constant.a.f25250r;
+        this.startupCrashFlushTimeoutMillis = com.heytap.mcssdk.constant.a.f24483r;
         this.startupCrashDurationThresholdMillis = 2000L;
         this.enableFramesTracking = true;
         this.nativeSdkName = null;
@@ -72,8 +72,8 @@ public final class SentryAndroidOptions extends o2 {
         if (sdkVersion == null) {
             sdkVersion = new io.sentry.protocol.r("sentry.java.android", "8.16.0");
         } else {
-            sdkVersion.f39035a = "sentry.java.android";
-            sdkVersion.f39036b = "8.16.0";
+            sdkVersion.f39324a = "sentry.java.android";
+            sdkVersion.f39325b = "8.16.0";
         }
         S1.d().b("maven:io.sentry:sentry-android-core", "8.16.0");
         return sdkVersion;
@@ -234,7 +234,7 @@ public final class SentryAndroidOptions extends o2 {
 
     public void setDebugImagesLoader(M m4) {
         if (m4 == null) {
-            m4 = r.f38375c;
+            m4 = r.f38667c;
         }
         this.debugImagesLoader = m4;
     }

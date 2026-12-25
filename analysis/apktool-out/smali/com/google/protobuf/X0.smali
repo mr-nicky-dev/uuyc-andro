@@ -1,6 +1,6 @@
 .class public final Lcom/google/protobuf/X0;
 .super Lcom/google/protobuf/a2;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/google/protobuf/Q2;
@@ -126,7 +126,7 @@
 
     .line 11
     .line 12
-    invoke-virtual {v0}, Lcom/google/protobuf/o;->r()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/google/protobuf/o;->q()Ljava/lang/String;
 
     .line 13
     .line 14
@@ -134,7 +134,7 @@
     move-result-object v1
 
     .line 16
-    invoke-virtual {v0}, Lcom/google/protobuf/o;->m()Z
+    invoke-virtual {v0}, Lcom/google/protobuf/o;->l()Z
 
     .line 17
     .line 18
@@ -622,7 +622,7 @@
     const/4 v1, 0x1
 
     .line 25
-    invoke-static {v0, v3, v1, v2}, LZ/a;->d(IIII)I
+    invoke-static {v0, v3, v1, v2}, LZ/a;->e(IIII)I
 
     .line 26
     .line 27
@@ -665,7 +665,7 @@
     const/4 v1, 0x2
 
     .line 45
-    invoke-static {v0, v3, v1, v2}, LZ/a;->d(IIII)I
+    invoke-static {v0, v3, v1, v2}, LZ/a;->e(IIII)I
 
     .line 46
     .line 47

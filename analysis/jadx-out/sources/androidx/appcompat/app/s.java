@@ -16,53 +16,53 @@ import androidx.core.content.ContextCompat;
 import com.netease.uuremote.R;
 import java.lang.reflect.Method;
 import java.util.WeakHashMap;
-import p306v2.Q;
-import p306v2.f0;
-import p306v2.g0;
-import p306v2.h0;
-import p306v2.i0;
-import p306v2.j0;
-import p306v2.t0;
+import p305v2.InterfaceC2643q;
+import p305v2.d0;
+import p305v2.e0;
+import p305v2.f0;
+import p305v2.g0;
+import p305v2.h0;
+import p305v2.r0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class s implements p306v2.r, W, p188n.u {
+public final class s implements InterfaceC2643q, W, p190n.u {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f17660a;
+    public final /* synthetic */ int f18200a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ C f17661b;
+    public final /* synthetic */ C f18201b;
 
-    public /* synthetic */ s(C c10, int i10) {
-        this.f17660a = i10;
-        this.f17661b = c10;
+    public /* synthetic */ s(C c10, int i7) {
+        this.f18200a = i7;
+        this.f18201b = c10;
     }
 
-    @Override // p188n.u
-    public void a(p188n.l lVar, boolean z) {
+    @Override // p190n.u
+    public void a(p190n.l lVar, boolean z) {
         B b4;
-        switch (this.f17660a) {
+        switch (this.f18200a) {
             case 2:
-                this.f17661b.q(lVar);
+                this.f18201b.q(lVar);
                 break;
             default:
-                p188n.l lVarK = lVar.k();
-                int i10 = 0;
+                p190n.l lVarK = lVar.k();
+                int i7 = 0;
                 boolean z2 = lVarK != lVar;
                 if (z2) {
                     lVar = lVarK;
                 }
-                C c10 = this.f17661b;
-                B[] bArr = c10.f17518L;
+                C c10 = this.f18201b;
+                B[] bArr = c10.f18057L;
                 int length = bArr != null ? bArr.length : 0;
                 while (true) {
-                    if (i10 >= length) {
+                    if (i7 >= length) {
                         b4 = null;
                     } else {
-                        b4 = bArr[i10];
-                        if (b4 == null || b4.f17498h != lVar) {
-                            i10++;
+                        b4 = bArr[i7];
+                        if (b4 == null || b4.f18037h != lVar) {
+                            i7++;
                         }
                     }
                 }
@@ -70,7 +70,7 @@ public final class s implements p306v2.r, W, p188n.u {
                     if (!z2) {
                         c10.r(b4, z);
                     } else {
-                        c10.p(b4.f17491a, b4, lVarK);
+                        c10.p(b4.f18030a, b4, lVarK);
                         c10.r(b4, true);
                     }
                 }
@@ -78,20 +78,20 @@ public final class s implements p306v2.r, W, p188n.u {
         }
     }
 
-    @Override // p188n.u
-    public boolean e(p188n.l lVar) {
+    @Override // p190n.u
+    public boolean c(p190n.l lVar) {
         Window.Callback callback;
-        switch (this.f17660a) {
+        switch (this.f18200a) {
             case 2:
-                Window.Callback callback2 = this.f17661b.f17538l.getCallback();
+                Window.Callback callback2 = this.f18201b.f18078l.getCallback();
                 if (callback2 != null) {
                     callback2.onMenuOpened(108, lVar);
                 }
                 break;
             default:
                 if (lVar == lVar.k()) {
-                    C c10 = this.f17661b;
-                    if (c10.f17513F && (callback = c10.f17538l.getCallback()) != null && !c10.f17527Q) {
+                    C c10 = this.f18201b;
+                    if (c10.f18052F && (callback = c10.f18078l.getCallback()) != null && !c10.f18066Q) {
                         callback.onMenuOpened(108, lVar);
                         break;
                     }
@@ -101,50 +101,50 @@ public final class s implements p306v2.r, W, p188n.u {
         return true;
     }
 
-    @Override // p306v2.r
-    public t0 n(View view, t0 t0Var) {
-        int i10;
+    @Override // p305v2.InterfaceC2643q
+    public r0 u(View view, r0 r0Var) {
+        int i7;
         boolean z;
-        t0 t0VarB;
-        j0 g0Var;
+        r0 r0VarB;
+        h0 e0Var;
         boolean z2;
-        int iD = t0Var.d();
-        C c10 = this.f17661b;
+        int iD = r0Var.d();
+        C c10 = this.f18201b;
         Context context = c10.k;
-        int iD2 = t0Var.d();
-        ActionBarContextView actionBarContextView = c10.f17548v;
+        int iD2 = r0Var.d();
+        ActionBarContextView actionBarContextView = c10.f18088v;
         if (actionBarContextView == null || !(actionBarContextView.getLayoutParams() instanceof ViewGroup.MarginLayoutParams)) {
-            i10 = 0;
+            i7 = 0;
             z = false;
         } else {
-            ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) c10.f17548v.getLayoutParams();
+            ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) c10.f18088v.getLayoutParams();
             boolean z10 = true;
-            if (c10.f17548v.isShown()) {
-                if (c10.f17523N0 == null) {
-                    c10.f17523N0 = new Rect();
+            if (c10.f18088v.isShown()) {
+                if (c10.f18062N0 == null) {
+                    c10.f18062N0 = new Rect();
                     c10.O0 = new Rect();
                 }
-                Rect rect = c10.f17523N0;
+                Rect rect = c10.f18062N0;
                 Rect rect2 = c10.O0;
-                rect.set(t0Var.b(), t0Var.d(), t0Var.c(), t0Var.a());
-                ViewGroup viewGroup = c10.f17508A;
+                rect.set(r0Var.b(), r0Var.d(), r0Var.c(), r0Var.a());
+                ViewGroup viewGroup = c10.f18047A;
                 if (Build.VERSION.SDK_INT >= 29) {
-                    boolean z11 = d1.f18046a;
+                    boolean z11 = d1.f18585a;
                     c1.a(viewGroup, rect, rect2);
                 } else {
-                    if (!d1.f18046a) {
-                        d1.f18046a = true;
+                    if (!d1.f18585a) {
+                        d1.f18585a = true;
                         try {
                             Method declaredMethod = View.class.getDeclaredMethod("computeFitSystemWindows", Rect.class, Rect.class);
-                            d1.f18047b = declaredMethod;
+                            d1.f18586b = declaredMethod;
                             if (!declaredMethod.isAccessible()) {
-                                d1.f18047b.setAccessible(true);
+                                d1.f18586b.setAccessible(true);
                             }
                         } catch (NoSuchMethodException unused) {
                             Log.d("ViewUtils", "Could not find method computeFitSystemWindows. Oh well.");
                         }
                     }
-                    Method method = d1.f18047b;
+                    Method method = d1.f18586b;
                     if (method != null) {
                         try {
                             method.invoke(viewGroup, rect, rect2);
@@ -153,58 +153,58 @@ public final class s implements p306v2.r, W, p188n.u {
                         }
                     }
                 }
-                int i11 = rect.top;
-                int i12 = rect.left;
-                int i13 = rect.right;
-                ViewGroup viewGroup2 = c10.f17508A;
-                WeakHashMap weakHashMap = Q.f47586a;
-                t0 t0VarA = p306v2.I.a(viewGroup2);
-                int iB = t0VarA == null ? 0 : t0VarA.b();
-                int iC = t0VarA == null ? 0 : t0VarA.c();
-                if (marginLayoutParams.topMargin == i11 && marginLayoutParams.leftMargin == i12 && marginLayoutParams.rightMargin == i13) {
+                int i10 = rect.top;
+                int i11 = rect.left;
+                int i12 = rect.right;
+                ViewGroup viewGroup2 = c10.f18047A;
+                WeakHashMap weakHashMap = p305v2.O.f47660a;
+                r0 r0VarA = p305v2.G.a(viewGroup2);
+                int iB = r0VarA == null ? 0 : r0VarA.b();
+                int iC = r0VarA == null ? 0 : r0VarA.c();
+                if (marginLayoutParams.topMargin == i10 && marginLayoutParams.leftMargin == i11 && marginLayoutParams.rightMargin == i12) {
                     z2 = false;
                 } else {
-                    marginLayoutParams.topMargin = i11;
-                    marginLayoutParams.leftMargin = i12;
-                    marginLayoutParams.rightMargin = i13;
+                    marginLayoutParams.topMargin = i10;
+                    marginLayoutParams.leftMargin = i11;
+                    marginLayoutParams.rightMargin = i12;
                     z2 = true;
                 }
-                if (i11 <= 0 || c10.f17510C != null) {
-                    View view2 = c10.f17510C;
+                if (i10 <= 0 || c10.f18049C != null) {
+                    View view2 = c10.f18049C;
                     if (view2 != null) {
                         ViewGroup.MarginLayoutParams marginLayoutParams2 = (ViewGroup.MarginLayoutParams) view2.getLayoutParams();
-                        int i14 = marginLayoutParams2.height;
-                        int i15 = marginLayoutParams.topMargin;
-                        if (i14 != i15 || marginLayoutParams2.leftMargin != iB || marginLayoutParams2.rightMargin != iC) {
-                            marginLayoutParams2.height = i15;
+                        int i13 = marginLayoutParams2.height;
+                        int i14 = marginLayoutParams.topMargin;
+                        if (i13 != i14 || marginLayoutParams2.leftMargin != iB || marginLayoutParams2.rightMargin != iC) {
+                            marginLayoutParams2.height = i14;
                             marginLayoutParams2.leftMargin = iB;
                             marginLayoutParams2.rightMargin = iC;
-                            c10.f17510C.setLayoutParams(marginLayoutParams2);
+                            c10.f18049C.setLayoutParams(marginLayoutParams2);
                         }
                     }
                 } else {
                     View view3 = new View(context);
-                    c10.f17510C = view3;
+                    c10.f18049C = view3;
                     view3.setVisibility(8);
                     FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(-1, marginLayoutParams.topMargin, 51);
                     layoutParams.leftMargin = iB;
                     layoutParams.rightMargin = iC;
-                    c10.f17508A.addView(c10.f17510C, -1, layoutParams);
+                    c10.f18047A.addView(c10.f18049C, -1, layoutParams);
                 }
-                View view4 = c10.f17510C;
+                View view4 = c10.f18049C;
                 z10 = view4 != null;
                 if (z10 && view4.getVisibility() != 0) {
-                    View view5 = c10.f17510C;
+                    View view5 = c10.f18049C;
                     view5.setBackgroundColor((view5.getWindowSystemUiVisibility() & 8192) != 0 ? ContextCompat.getColor(context, R.color.abc_decor_view_status_guard_light) : ContextCompat.getColor(context, R.color.abc_decor_view_status_guard));
                 }
-                if (!c10.f17515H && z10) {
+                if (!c10.f18054H && z10) {
                     iD2 = 0;
                 }
                 z = z10;
-                i10 = 0;
+                i7 = 0;
                 z10 = z2;
             } else {
-                i10 = 0;
+                i7 = 0;
                 if (marginLayoutParams.topMargin != 0) {
                     marginLayoutParams.topMargin = 0;
                     z = false;
@@ -214,30 +214,30 @@ public final class s implements p306v2.r, W, p188n.u {
                 }
             }
             if (z10) {
-                c10.f17548v.setLayoutParams(marginLayoutParams);
+                c10.f18088v.setLayoutParams(marginLayoutParams);
             }
         }
-        View view6 = c10.f17510C;
+        View view6 = c10.f18049C;
         if (view6 != null) {
-            view6.setVisibility(z ? i10 : 8);
+            view6.setVisibility(z ? i7 : 8);
         }
         if (iD != iD2) {
-            int iB2 = t0Var.b();
-            int iC2 = t0Var.c();
-            int iA = t0Var.a();
-            int i16 = Build.VERSION.SDK_INT;
-            if (i16 >= 34) {
-                g0Var = new i0(t0Var);
-            } else if (i16 >= 30) {
-                g0Var = new h0(t0Var);
+            int iB2 = r0Var.b();
+            int iC2 = r0Var.c();
+            int iA = r0Var.a();
+            int i15 = Build.VERSION.SDK_INT;
+            if (i15 >= 34) {
+                e0Var = new g0(r0Var);
+            } else if (i15 >= 30) {
+                e0Var = new f0(r0Var);
             } else {
-                g0Var = i16 >= 29 ? new g0(t0Var) : new f0(t0Var);
+                e0Var = i15 >= 29 ? new e0(r0Var) : new d0(r0Var);
             }
-            g0Var.g(p191n2.b.c(iB2, iD2, iC2, iA));
-            t0VarB = g0Var.b();
+            e0Var.g(p193n2.b.c(iB2, iD2, iC2, iA));
+            r0VarB = e0Var.b();
         } else {
-            t0VarB = t0Var;
+            r0VarB = r0Var;
         }
-        return Q.i(view, t0VarB);
+        return p305v2.O.i(view, r0VarB);
     }
 }

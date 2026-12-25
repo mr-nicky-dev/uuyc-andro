@@ -7,32 +7,27 @@ import java.util.List;
 import java.util.concurrent.Future;
 import java.util.concurrent.FutureTask;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class I0 implements O, InterfaceC2075i1, InterfaceC2079j1, InterfaceC2050c0, InterfaceC2078j0, InterfaceC2082k0, S {
+public final class I0 implements O, InterfaceC2078i1, InterfaceC2082j1, InterfaceC2053c0, InterfaceC2081j0, InterfaceC2085k0, S {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final I0 f37838a = new I0();
+    public static final I0 f38130a = new I0();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final I0 f37839b = new I0();
+    public static final I0 f38131b = new I0();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final I0 f37840c = new I0();
+    public static final I0 f38132c = new I0();
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final I0 f37841d = new I0();
+    public static final I0 f38133d = new I0();
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final I0 f37842e = new I0();
-
-    @Override // io.sentry.InterfaceC2079j1
-    public io.sentry.protocol.t e() {
-        return io.sentry.protocol.t.f39047b;
-    }
+    public static final I0 f38134e = new I0();
 
     @Override // io.sentry.S
-    public void f(U1 u10, Throwable th, String str, Object... objArr) {
+    public void d(U1 u10, Throwable th, String str, Object... objArr) {
         PrintStream printStream = System.out;
         String str2 = String.format(str, objArr);
         String string = th.toString();
@@ -41,10 +36,15 @@ public final class I0 implements O, InterfaceC2075i1, InterfaceC2079j1, Interfac
         printStream.println(u10 + ": " + str2 + " \n " + string + "\n" + stringWriter.toString());
     }
 
+    @Override // io.sentry.InterfaceC2082j1
+    public io.sentry.protocol.t e() {
+        return io.sentry.protocol.t.f39336b;
+    }
+
     @Override // io.sentry.S
-    public void h(U1 u10, String str, Throwable th) {
+    public void f(U1 u10, String str, Throwable th) {
         if (th == null) {
-            l(u10, str, new Object[0]);
+            k(u10, str, new Object[0]);
             return;
         }
         PrintStream printStream = System.out;
@@ -54,66 +54,66 @@ public final class I0 implements O, InterfaceC2075i1, InterfaceC2079j1, Interfac
         printStream.println(u10 + ": " + str2 + "\n" + stringWriter.toString());
     }
 
-    @Override // io.sentry.InterfaceC2078j0
-    public C2067g1 i(w2 w2Var, List list, o2 o2Var) {
+    @Override // io.sentry.InterfaceC2081j0
+    public C2070g1 i(w2 w2Var, List list, o2 o2Var) {
         return null;
     }
 
-    @Override // io.sentry.InterfaceC2050c0
+    @Override // io.sentry.InterfaceC2053c0
     public boolean isClosed() {
         return false;
     }
 
-    @Override // io.sentry.InterfaceC2078j0
+    @Override // io.sentry.InterfaceC2081j0
     public boolean isRunning() {
         return false;
     }
 
     @Override // io.sentry.S
-    public void l(U1 u10, String str, Object... objArr) {
+    public void k(U1 u10, String str, Object... objArr) {
         System.out.println(u10 + ": " + String.format(str, objArr));
     }
 
+    @Override // io.sentry.InterfaceC2085k0
+    public io.sentry.transport.g m(o2 o2Var, A0.w wVar) {
+        return new io.sentry.transport.c(o2Var, new io.sentry.transport.p(o2Var), o2Var.getTransportGate(), wVar);
+    }
+
     @Override // io.sentry.S
-    public boolean m(U1 u10) {
+    public boolean n(U1 u10) {
         return true;
     }
 
-    @Override // io.sentry.InterfaceC2075i1
-    public io.sentry.rrweb.b n(C2057e c2057e) {
+    @Override // io.sentry.InterfaceC2078i1
+    public io.sentry.rrweb.b o(C2060e c2060e) {
         return null;
     }
 
-    @Override // io.sentry.InterfaceC2082k0
-    public io.sentry.transport.g o(o2 o2Var, I7.g gVar) {
-        return new io.sentry.transport.c(o2Var, new io.sentry.transport.p(o2Var), o2Var.getTransportGate(), gVar);
-    }
-
-    @Override // io.sentry.InterfaceC2050c0
+    @Override // io.sentry.InterfaceC2053c0
     public Future q(Runnable runnable, long j) {
         return new FutureTask(new H(1));
     }
 
     @Override // io.sentry.O
     public io.sentry.protocol.t r() {
-        return io.sentry.protocol.t.f39047b;
+        return io.sentry.protocol.t.f39336b;
     }
 
-    @Override // io.sentry.InterfaceC2050c0
+    @Override // io.sentry.InterfaceC2053c0
     public Future submit(Runnable runnable) {
         return new FutureTask(new H(1));
     }
 
-    @Override // io.sentry.InterfaceC2079j1
-    public InterfaceC2075i1 w() {
-        return f37839b;
+    @Override // io.sentry.InterfaceC2082j1
+    public InterfaceC2078i1 y() {
+        return f38131b;
     }
 
-    @Override // io.sentry.InterfaceC2078j0
+    @Override // io.sentry.InterfaceC2081j0
     public void close() {
     }
 
-    @Override // io.sentry.InterfaceC2079j1
+    @Override // io.sentry.InterfaceC2082j1
     public void g() {
     }
 
@@ -121,43 +121,43 @@ public final class I0 implements O, InterfaceC2075i1, InterfaceC2079j1, Interfac
     public void p() {
     }
 
-    @Override // io.sentry.InterfaceC2079j1
+    @Override // io.sentry.InterfaceC2082j1
     public void pause() {
     }
 
-    @Override // io.sentry.InterfaceC2078j0
+    @Override // io.sentry.InterfaceC2081j0
     public void start() {
     }
 
-    @Override // io.sentry.InterfaceC2079j1
+    @Override // io.sentry.InterfaceC2082j1
     public void stop() {
     }
 
-    @Override // io.sentry.InterfaceC2079j1
-    public void v() {
+    @Override // io.sentry.InterfaceC2082j1
+    public void x() {
     }
 
     @Override // io.sentry.O
     public void a(boolean z) {
     }
 
-    @Override // io.sentry.InterfaceC2050c0
+    @Override // io.sentry.InterfaceC2053c0
     public void b(long j) {
     }
 
-    @Override // io.sentry.InterfaceC2079j1
+    @Override // io.sentry.InterfaceC2082j1
     public void c(Boolean bool) {
     }
 
-    @Override // io.sentry.InterfaceC2078j0
-    public void d(InterfaceC2074i0 interfaceC2074i0) {
+    @Override // io.sentry.InterfaceC2081j0
+    public void h(InterfaceC2077i0 interfaceC2077i0) {
     }
 
     @Override // io.sentry.O
-    public void j(EnumC2063f1 enumC2063f1) {
+    public void j(EnumC2066f1 enumC2066f1) {
     }
 
     @Override // io.sentry.O
-    public void k(EnumC2063f1 enumC2063f1, I2 i10) {
+    public void l(EnumC2066f1 enumC2066f1, I2 i7) {
     }
 }

@@ -1,21 +1,21 @@
 package com.remote.proto;
 
-import Uf.m;
-import p027bc.C1247c5;
-import p027bc.EnumC1238b5;
-import p027bc.U3;
-import p152k8.c;
-import p277t5.a;
+import Wf.m;
+import android.support.v4.media.session.f;
+import p057dc.C1437c5;
+import p057dc.EnumC1428b5;
+import p057dc.U3;
+import p151k8.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class QuerySystemStateReq extends a {
+public final class QuerySystemStateReq extends f {
     public QuerySystemStateReq() {
-        c cVar = EnumC1238b5.f21252b;
+        c cVar = EnumC1428b5.f32476b;
     }
 
-    @Override // p277t5.a
-    public final U3 q() {
-        return U3.c(super.q(), null, null, null, null, null, null, null, null, new C1247c5(EnumC1238b5.SS_ID_SECURE_DESKTOP_STATE, m.f14340d), null, null, null, null, 536838143);
+    @Override // android.support.v4.media.session.f
+    public final U3 u() {
+        return U3.c(super.u(), null, null, null, null, null, null, null, null, new C1437c5(EnumC1428b5.SS_ID_SECURE_DESKTOP_STATE, m.f15221d), null, null, null, null, 536838143);
     }
 }

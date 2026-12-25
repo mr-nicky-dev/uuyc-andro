@@ -1,6 +1,6 @@
 .class public final Lk1/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -783,7 +783,7 @@
 
     .line 321
     .line 322
-    invoke-static {v1, v12}, Lcom/huawei/hms/framework/common/a;->a(Landroid/view/MotionEvent;I)F
+    invoke-static {v1, v12}, Ldb/a;->a(Landroid/view/MotionEvent;I)F
 
     .line 323
     .line 324
@@ -791,7 +791,7 @@
     move-result v8
 
     .line 326
-    invoke-static {v1, v12}, Lcom/huawei/hms/framework/common/a;->A(Landroid/view/MotionEvent;I)F
+    invoke-static {v1, v12}, Ldb/a;->C(Landroid/view/MotionEvent;I)F
 
     .line 327
     .line 328
@@ -1521,27 +1521,31 @@
     .line 661
     .line 662
     .line 663
-    invoke-direct {v2, v15, v1}, Lio/sentry/internal/debugmeta/c;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    const/16 v3, 0xa
 
     .line 664
     .line 665
+    invoke-direct {v2, v3, v15, v1}, Lio/sentry/internal/debugmeta/c;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
     .line 666
+    .line 667
+    .line 668
     return-object v2
 
-    .line 667
+    .line 669
     :cond_20
     invoke-virtual {v4}, Landroid/util/SparseLongArray;->clear()V
 
-    .line 668
-    .line 669
     .line 670
-    invoke-virtual {v5}, Landroid/util/SparseBooleanArray;->clear()V
-
     .line 671
     .line 672
+    invoke-virtual {v5}, Landroid/util/SparseBooleanArray;->clear()V
+
     .line 673
+    .line 674
+    .line 675
     const/4 v1, 0x0
 
-    .line 674
+    .line 676
     return-object v1
 .end method

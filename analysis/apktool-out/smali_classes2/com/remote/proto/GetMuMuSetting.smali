@@ -1,10 +1,10 @@
 .class public final Lcom/remote/proto/GetMuMuSetting;
 .super Lcom/remote/proto/MuMuOperateReq;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final l:I
+.field public final b:I
 
 
 # direct methods
@@ -20,7 +20,7 @@
     .line 3
     .line 4
     .line 5
-    iput p1, p0, Lcom/remote/proto/GetMuMuSetting;->l:I
+    iput p1, p0, Lcom/remote/proto/GetMuMuSetting;->b:I
 
     .line 6
     .line 7
@@ -29,11 +29,11 @@
 
 
 # virtual methods
-.method public final q()Lbc/U3;
+.method public final u()Ldc/U3;
     .locals 15
 
     .line 1
-    invoke-super {p0}, Lt5/a;->q()Lbc/U3;
+    invoke-super {p0}, Landroid/support/v4/media/session/f;->u()Ldc/U3;
 
     .line 2
     .line 3
@@ -44,7 +44,7 @@
     const/4 v1, 0x0
 
     .line 6
-    iget v2, p0, Lcom/remote/proto/GetMuMuSetting;->l:I
+    iget v2, p0, Lcom/remote/proto/GetMuMuSetting;->b:I
 
     .line 7
     .line 8
@@ -52,7 +52,7 @@
 
     .line 9
     .line 10
-    new-instance v3, Lbc/k4;
+    new-instance v3, Ldc/k4;
 
     .line 11
     .line 12
@@ -64,7 +64,7 @@
     move-result-object v2
 
     .line 16
-    invoke-static {v2}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v2}, Lje/c;->M(Ljava/lang/Object;)Ljava/util/List;
 
     .line 17
     .line 18
@@ -72,11 +72,11 @@
     move-result-object v5
 
     .line 20
-    sget-object v2, Lbc/p4;->b:LN6/f;
+    sget-object v2, Ldc/p4;->b:LN6/f;
 
     .line 21
     .line 22
-    new-instance v6, Lye/k;
+    new-instance v6, LAe/l;
 
     .line 23
     .line 24
@@ -88,12 +88,12 @@
 
     .line 27
     .line 28
-    invoke-direct {v6, v2, v4}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v6, v2, v4}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 29
     .line 30
     .line 31
-    new-instance v7, Lye/k;
+    new-instance v7, LAe/l;
 
     .line 32
     .line 33
@@ -101,12 +101,12 @@
 
     .line 34
     .line 35
-    invoke-direct {v7, v2, v4}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v7, v2, v4}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 36
     .line 37
     .line 38
-    new-instance v8, Lye/k;
+    new-instance v8, LAe/l;
 
     .line 39
     .line 40
@@ -114,12 +114,12 @@
 
     .line 41
     .line 42
-    invoke-direct {v8, v2, v4}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v8, v2, v4}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 43
     .line 44
     .line 45
-    new-instance v9, Lye/k;
+    new-instance v9, LAe/l;
 
     .line 46
     .line 47
@@ -127,12 +127,12 @@
 
     .line 48
     .line 49
-    invoke-direct {v9, v2, v4}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v9, v2, v4}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 50
     .line 51
     .line 52
-    new-instance v10, Lye/k;
+    new-instance v10, LAe/l;
 
     .line 53
     .line 54
@@ -140,12 +140,12 @@
 
     .line 55
     .line 56
-    invoke-direct {v10, v2, v4}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v10, v2, v4}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 57
     .line 58
     .line 59
-    new-instance v11, Lye/k;
+    new-instance v11, LAe/l;
 
     .line 60
     .line 61
@@ -153,12 +153,12 @@
 
     .line 62
     .line 63
-    invoke-direct {v11, v2, v4}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v11, v2, v4}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 64
     .line 65
     .line 66
-    new-instance v12, Lye/k;
+    new-instance v12, LAe/l;
 
     .line 67
     .line 68
@@ -166,12 +166,12 @@
 
     .line 69
     .line 70
-    invoke-direct {v12, v2, v4}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v12, v2, v4}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 71
     .line 72
     .line 73
-    filled-new-array/range {v6 .. v12}, [Lye/k;
+    filled-new-array/range {v6 .. v12}, [LAe/l;
 
     .line 74
     .line 75
@@ -179,7 +179,7 @@
     move-result-object v2
 
     .line 77
-    invoke-static {v2}, Lze/x;->T([Lye/k;)Ljava/util/Map;
+    invoke-static {v2}, LBe/z;->F([LAe/l;)Ljava/util/Map;
 
     .line 78
     .line 79
@@ -187,7 +187,7 @@
     move-result-object v7
 
     .line 81
-    new-instance v8, Lbc/s4;
+    new-instance v8, Ldc/s4;
 
     .line 82
     .line 83
@@ -195,11 +195,11 @@
 
     .line 84
     .line 85
-    sget-object v14, LUf/m;->d:LUf/m;
+    sget-object v14, LWf/m;->d:LWf/m;
 
     .line 86
     .line 87
-    iget v9, p0, Lcom/remote/proto/GetMuMuSetting;->l:I
+    iget v9, p0, Lcom/remote/proto/GetMuMuSetting;->b:I
 
     .line 88
     .line 89
@@ -212,12 +212,12 @@
     const/4 v13, 0x0
 
     .line 92
-    invoke-direct/range {v8 .. v14}, Lbc/s4;-><init>(ILjava/lang/String;Lbc/u4;Lbc/M6;Lbc/O6;LUf/m;)V
+    invoke-direct/range {v8 .. v14}, Ldc/s4;-><init>(ILjava/lang/String;Ldc/u4;Ldc/M6;Ldc/O6;LWf/m;)V
 
     .line 93
     .line 94
     .line 95
-    new-instance v4, Lbc/q4;
+    new-instance v4, Ldc/q4;
 
     .line 96
     .line 97
@@ -234,7 +234,7 @@
     const/4 v6, 0x0
 
     .line 102
-    invoke-direct/range {v4 .. v10}, Lbc/q4;-><init>(Ljava/util/List;ZLjava/util/Map;ZLbc/s4;I)V
+    invoke-direct/range {v4 .. v10}, Ldc/q4;-><init>(Ljava/util/List;ZLjava/util/Map;ZLdc/s4;I)V
 
     .line 103
     .line 104
@@ -243,7 +243,7 @@
 
     .line 106
     .line 107
-    invoke-direct {v3, v1, v1, v4, v2}, Lbc/k4;-><init>(Lbc/m4;Lbc/a4;Lbc/q4;I)V
+    invoke-direct {v3, v1, v1, v4, v2}, Ldc/k4;-><init>(Ldc/m4;Ldc/a4;Ldc/q4;I)V
 
     .line 108
     .line 109
@@ -252,7 +252,7 @@
 
     .line 111
     :cond_0
-    new-instance v3, Lbc/k4;
+    new-instance v3, Ldc/k4;
 
     .line 112
     .line 113
@@ -260,7 +260,7 @@
 
     .line 114
     .line 115
-    invoke-direct {v3, v1, v1, v1, v2}, Lbc/k4;-><init>(Lbc/m4;Lbc/a4;Lbc/q4;I)V
+    invoke-direct {v3, v1, v1, v1, v2}, Ldc/k4;-><init>(Ldc/m4;Ldc/a4;Ldc/q4;I)V
 
     .line 116
     .line 117
@@ -307,7 +307,7 @@
     const/4 v12, 0x0
 
     .line 133
-    invoke-static/range {v0 .. v14}, Lbc/U3;->c(Lbc/U3;Lbc/U6;Lbc/M3;Lbc/k4;Lbc/s6;Lbc/g6;Lbc/E6;Lbc/c7;Lbc/g7;Lbc/c5;Lbc/I3;Lbc/i6;Lbc/k6;Lbc/O3;I)Lbc/U3;
+    invoke-static/range {v0 .. v14}, Ldc/U3;->c(Ldc/U3;Ldc/U6;Ldc/M3;Ldc/k4;Ldc/s6;Ldc/g6;Ldc/E6;Ldc/c7;Ldc/g7;Ldc/c5;Ldc/I3;Ldc/i6;Ldc/k6;Ldc/O3;I)Ldc/U3;
 
     .line 134
     .line 135

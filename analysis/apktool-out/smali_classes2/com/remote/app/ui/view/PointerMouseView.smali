@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/view/PointerMouseView;
 .super Landroidx/appcompat/widget/AppCompatImageView;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -12,9 +12,9 @@
 
 .field public g:F
 
-.field public h:LNe/a;
+.field public h:LPe/a;
 
-.field public i:LWa/a;
+.field public i:LYa/a;
 
 .field public final j:Landroid/graphics/PointF;
 
@@ -28,7 +28,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -78,7 +78,7 @@
 
     .line 28
     .line 29
-    invoke-static {p1, p2}, Lde/e;->C(J)I
+    invoke-static {p1, p2}, Li1/c;->G(J)I
 
     .line 30
     .line 31
@@ -158,7 +158,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/PointerMouseView;->i:LWa/a;
+    iget-object v0, p0, Lcom/remote/app/ui/view/PointerMouseView;->i:LYa/a;
 
     .line 2
     .line 3
@@ -169,11 +169,11 @@
     move-object v1, v0
 
     .line 6
-    check-cast v1, LU3/l;
+    check-cast v1, Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v1}, LU3/l;->n()I
+    invoke-virtual {v1}, Lio/sentry/internal/debugmeta/c;->s()I
 
     .line 9
     .line 10
@@ -185,7 +185,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {v1}, LU3/l;->i()I
+    invoke-virtual {v1}, Lio/sentry/internal/debugmeta/c;->m()I
 
     .line 15
     .line 16
@@ -200,11 +200,11 @@
 
     .line 20
     :cond_0
-    check-cast v0, LU3/l;
+    check-cast v0, Lio/sentry/internal/debugmeta/c;
 
     .line 21
     .line 22
-    invoke-virtual {v0}, LU3/l;->n()I
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->s()I
 
     .line 23
     .line 24
@@ -223,7 +223,7 @@
 
     .line 30
     :cond_1
-    invoke-virtual {v0}, LU3/l;->i()I
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->m()I
 
     .line 31
     .line 32
@@ -231,7 +231,7 @@
     move-result v2
 
     .line 34
-    invoke-virtual {v0}, LU3/l;->n()I
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->s()I
 
     .line 35
     .line 36
@@ -252,7 +252,7 @@
     div-float/2addr v2, v3
 
     .line 43
-    invoke-virtual {v0}, LU3/l;->l()F
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->q()F
 
     .line 44
     .line 45
@@ -264,7 +264,7 @@
 
     .line 48
     :goto_0
-    invoke-virtual {v1}, LU3/l;->n()I
+    invoke-virtual {v1}, Lio/sentry/internal/debugmeta/c;->s()I
 
     .line 49
     .line 50
@@ -298,7 +298,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/PointerMouseView;->i:LWa/a;
+    iget-object v0, p0, Lcom/remote/app/ui/view/PointerMouseView;->i:LYa/a;
 
     .line 2
     .line 3
@@ -309,11 +309,11 @@
 
     .line 5
     .line 6
-    check-cast v0, LU3/l;
+    check-cast v0, Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v0}, LU3/l;->o()I
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->t()I
 
     .line 9
     .line 10
@@ -329,7 +329,7 @@
 
     .line 15
     :cond_0
-    invoke-virtual {v0}, LU3/l;->m()I
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->r()I
 
     .line 16
     .line 17
@@ -337,7 +337,7 @@
     move-result v1
 
     .line 19
-    invoke-virtual {v0}, LU3/l;->o()I
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->t()I
 
     .line 20
     .line 21
@@ -358,7 +358,7 @@
     div-float/2addr v1, v2
 
     .line 28
-    invoke-virtual {v0}, LU3/l;->k()F
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->p()F
 
     .line 29
     .line 30
@@ -378,7 +378,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/PointerMouseView;->i:LWa/a;
+    iget-object v0, p0, Lcom/remote/app/ui/view/PointerMouseView;->i:LYa/a;
 
     .line 2
     .line 3
@@ -389,11 +389,11 @@
     move-object v1, v0
 
     .line 6
-    check-cast v1, LU3/l;
+    check-cast v1, Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v1}, LU3/l;->o()I
+    invoke-virtual {v1}, Lio/sentry/internal/debugmeta/c;->t()I
 
     .line 9
     .line 10
@@ -405,7 +405,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {v1}, LU3/l;->m()I
+    invoke-virtual {v1}, Lio/sentry/internal/debugmeta/c;->r()I
 
     .line 15
     .line 16
@@ -420,11 +420,11 @@
 
     .line 20
     :cond_0
-    check-cast v0, LU3/l;
+    check-cast v0, Lio/sentry/internal/debugmeta/c;
 
     .line 21
     .line 22
-    invoke-virtual {v0}, LU3/l;->o()I
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->t()I
 
     .line 23
     .line 24
@@ -443,7 +443,7 @@
 
     .line 30
     :cond_1
-    invoke-virtual {v0}, LU3/l;->m()I
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->r()I
 
     .line 31
     .line 32
@@ -451,7 +451,7 @@
     move-result v2
 
     .line 34
-    invoke-virtual {v0}, LU3/l;->o()I
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->t()I
 
     .line 35
     .line 36
@@ -472,7 +472,7 @@
     div-float/2addr v2, v3
 
     .line 43
-    invoke-virtual {v0}, LU3/l;->k()F
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->p()F
 
     .line 44
     .line 45
@@ -484,7 +484,7 @@
 
     .line 48
     :goto_0
-    invoke-virtual {v1}, LU3/l;->o()I
+    invoke-virtual {v1}, Lio/sentry/internal/debugmeta/c;->t()I
 
     .line 49
     .line 50
@@ -518,7 +518,7 @@
     .locals 3
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/PointerMouseView;->i:LWa/a;
+    iget-object v0, p0, Lcom/remote/app/ui/view/PointerMouseView;->i:LYa/a;
 
     .line 2
     .line 3
@@ -529,11 +529,11 @@
 
     .line 5
     .line 6
-    check-cast v0, LU3/l;
+    check-cast v0, Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v0}, LU3/l;->n()I
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->s()I
 
     .line 9
     .line 10
@@ -549,7 +549,7 @@
 
     .line 15
     :cond_0
-    invoke-virtual {v0}, LU3/l;->i()I
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->m()I
 
     .line 16
     .line 17
@@ -557,7 +557,7 @@
     move-result v1
 
     .line 19
-    invoke-virtual {v0}, LU3/l;->n()I
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->s()I
 
     .line 20
     .line 21
@@ -578,7 +578,7 @@
     div-float/2addr v1, v2
 
     .line 28
-    invoke-virtual {v0}, LU3/l;->l()F
+    invoke-virtual {v0}, Lio/sentry/internal/debugmeta/c;->q()F
 
     .line 29
     .line 30
@@ -844,7 +844,7 @@
     return v0
 .end method
 
-.method public static l(FF)Lye/k;
+.method public static l(FF)LAe/l;
     .locals 1
 
     .line 1
@@ -872,11 +872,11 @@
     move-result-object p1
 
     .line 13
-    new-instance v0, Lye/k;
+    new-instance v0, LAe/l;
 
     .line 14
     .line 15
-    invoke-direct {v0, p0, p1}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, p0, p1}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 16
     .line 17
@@ -911,11 +911,11 @@
     move-result-object p0
 
     .line 31
-    new-instance v0, Lye/k;
+    new-instance v0, LAe/l;
 
     .line 32
     .line 33
-    invoke-direct {v0, p1, p0}, Lye/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, p1, p0}, LAe/l;-><init>(Ljava/lang/Object;Ljava/lang/Object;)V
 
     .line 34
     .line 35
@@ -1096,17 +1096,17 @@
     return-object v0
 .end method
 
-.method public final getMoveInsetProvider()LNe/a;
+.method public final getMoveInsetProvider()LPe/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/a;"
+            "LPe/a;"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/PointerMouseView;->h:LNe/a;
+    iget-object v0, p0, Lcom/remote/app/ui/view/PointerMouseView;->h:LPe/a;
 
     .line 2
     .line 3
@@ -1117,7 +1117,7 @@
     .locals 1
 
     .line 1
-    invoke-static {p1, p2}, Lde/e;->C(J)I
+    invoke-static {p1, p2}, Li1/c;->G(J)I
 
     .line 2
     .line 3
@@ -1146,7 +1146,7 @@
 
     .line 15
     .line 16
-    invoke-static {p2}, Lm5/e;->E(I)I
+    invoke-static {p2}, LD5/a;->D(I)I
 
     .line 17
     .line 18
@@ -1158,7 +1158,7 @@
 
     .line 21
     .line 22
-    invoke-static {p2}, Lm5/e;->E(I)I
+    invoke-static {p2}, LD5/a;->D(I)I
 
     .line 23
     .line 24
@@ -1241,7 +1241,7 @@
     move-result v2
 
     .line 26
-    invoke-static {v1, p1, v2}, Lt5/a;->u(FFF)F
+    invoke-static {v1, p1, v2}, Lw7/c;->m(FFF)F
 
     .line 27
     .line 28
@@ -1272,7 +1272,7 @@
     move-result v1
 
     .line 41
-    invoke-static {v0, p2, v1}, Lt5/a;->u(FFF)F
+    invoke-static {v0, p2, v1}, Lw7/c;->m(FFF)F
 
     .line 42
     .line 43
@@ -1304,7 +1304,7 @@
 
     .line 6
     .line 7
-    iget-object v3, v0, Lcom/remote/app/ui/view/PointerMouseView;->i:LWa/a;
+    iget-object v3, v0, Lcom/remote/app/ui/view/PointerMouseView;->i:LYa/a;
 
     .line 8
     .line 9
@@ -1315,11 +1315,11 @@
 
     .line 11
     .line 12
-    check-cast v3, LU3/l;
+    check-cast v3, Lio/sentry/internal/debugmeta/c;
 
     .line 13
     .line 14
-    iget-object v3, v3, LU3/l;->c:Ljava/lang/Object;
+    iget-object v3, v3, Lio/sentry/internal/debugmeta/c;->c:Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -1375,7 +1375,7 @@
 
     .line 39
     .line 40
-    invoke-virtual {v3}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->q()I
+    invoke-virtual {v3}, Lcom/remote/app/ui/fragment/screen/ScreenKeyboardFragment;->n()I
 
     .line 41
     .line 42
@@ -1459,7 +1459,7 @@
 
     .line 74
     :goto_4
-    iget-object v6, v0, Lcom/remote/app/ui/view/PointerMouseView;->h:LNe/a;
+    iget-object v6, v0, Lcom/remote/app/ui/view/PointerMouseView;->h:LPe/a;
 
     .line 75
     .line 76
@@ -1467,7 +1467,7 @@
 
     .line 77
     .line 78
-    invoke-interface {v6}, LNe/a;->invoke()Ljava/lang/Object;
+    invoke-interface {v6}, LPe/a;->invoke()Ljava/lang/Object;
 
     .line 79
     .line 80
@@ -1620,7 +1620,7 @@
 
     .line 139
     .line 140
-    invoke-static {v4}, Lm5/e;->E(I)I
+    invoke-static {v4}, LD5/a;->D(I)I
 
     .line 141
     .line 142
@@ -1639,7 +1639,7 @@
 
     .line 148
     .line 149
-    invoke-static {v10, v11}, Lcom/remote/app/ui/view/PointerMouseView;->l(FF)Lye/k;
+    invoke-static {v10, v11}, Lcom/remote/app/ui/view/PointerMouseView;->l(FF)LAe/l;
 
     .line 150
     .line 151
@@ -1647,7 +1647,7 @@
     move-result-object v10
 
     .line 153
-    iget-object v11, v10, Lye/k;->a:Ljava/lang/Object;
+    iget-object v11, v10, LAe/l;->a:Ljava/lang/Object;
 
     .line 154
     .line 155
@@ -1663,7 +1663,7 @@
     move-result v11
 
     .line 161
-    iget-object v10, v10, Lye/k;->b:Ljava/lang/Object;
+    iget-object v10, v10, LAe/l;->b:Ljava/lang/Object;
 
     .line 162
     .line 163
@@ -1687,7 +1687,7 @@
 
     .line 172
     .line 173
-    invoke-static {v12, v4}, Lcom/remote/app/ui/view/PointerMouseView;->l(FF)Lye/k;
+    invoke-static {v12, v4}, Lcom/remote/app/ui/view/PointerMouseView;->l(FF)LAe/l;
 
     .line 174
     .line 175
@@ -1695,7 +1695,7 @@
     move-result-object v4
 
     .line 177
-    iget-object v12, v4, Lye/k;->a:Ljava/lang/Object;
+    iget-object v12, v4, LAe/l;->a:Ljava/lang/Object;
 
     .line 178
     .line 179
@@ -1711,7 +1711,7 @@
     move-result v12
 
     .line 185
-    iget-object v4, v4, Lye/k;->b:Ljava/lang/Object;
+    iget-object v4, v4, LAe/l;->b:Ljava/lang/Object;
 
     .line 186
     .line 187
@@ -1978,7 +1978,7 @@
 
     .line 306
     :cond_12
-    invoke-static {v11, v10}, Lcom/remote/app/ui/view/PointerMouseView;->l(FF)Lye/k;
+    invoke-static {v11, v10}, Lcom/remote/app/ui/view/PointerMouseView;->l(FF)LAe/l;
 
     .line 307
     .line 308
@@ -1986,7 +1986,7 @@
     move-result-object v13
 
     .line 310
-    iget-object v14, v13, Lye/k;->a:Ljava/lang/Object;
+    iget-object v14, v13, LAe/l;->a:Ljava/lang/Object;
 
     .line 311
     .line 312
@@ -2002,7 +2002,7 @@
     move-result v14
 
     .line 318
-    iget-object v13, v13, Lye/k;->b:Ljava/lang/Object;
+    iget-object v13, v13, LAe/l;->b:Ljava/lang/Object;
 
     .line 319
     .line 320
@@ -2018,7 +2018,7 @@
     move-result v13
 
     .line 326
-    invoke-static {v12, v4}, Lcom/remote/app/ui/view/PointerMouseView;->l(FF)Lye/k;
+    invoke-static {v12, v4}, Lcom/remote/app/ui/view/PointerMouseView;->l(FF)LAe/l;
 
     .line 327
     .line 328
@@ -2030,7 +2030,7 @@
 
     .line 331
     .line 332
-    iget-object v5, v15, Lye/k;->a:Ljava/lang/Object;
+    iget-object v5, v15, LAe/l;->a:Ljava/lang/Object;
 
     .line 333
     .line 334
@@ -2046,7 +2046,7 @@
     move-result v5
 
     .line 340
-    iget-object v15, v15, Lye/k;->b:Ljava/lang/Object;
+    iget-object v15, v15, LAe/l;->b:Ljava/lang/Object;
 
     .line 341
     .line 342
@@ -2062,7 +2062,7 @@
     move-result v15
 
     .line 348
-    invoke-static {v1, v14, v13}, Lt5/a;->u(FFF)F
+    invoke-static {v1, v14, v13}, Lw7/c;->m(FFF)F
 
     .line 349
     .line 350
@@ -2098,7 +2098,7 @@
 
     .line 363
     :cond_14
-    invoke-static {v2, v5, v3}, Lt5/a;->u(FFF)F
+    invoke-static {v2, v5, v3}, Lw7/c;->m(FFF)F
 
     .line 364
     .line 365
@@ -2374,7 +2374,7 @@
 
     .line 480
     :cond_21
-    sget-object v1, Lgc/a;->a:LZf/d;
+    sget-object v1, Lic/a;->a:Lbg/d;
 
     .line 481
     .line 482
@@ -2391,7 +2391,7 @@
     .line 487
     .line 488
     .line 489
-    invoke-virtual {v1, v2}, LZf/d;->d(Ljava/lang/Object;)V
+    invoke-virtual {v1, v2}, Lbg/d;->d(Ljava/lang/Object;)V
 
     .line 490
     .line 491
@@ -2425,7 +2425,7 @@
     move-result v1
 
     .line 9
-    invoke-static {p1, v0, v1}, Lt5/a;->u(FFF)F
+    invoke-static {p1, v0, v1}, Lw7/c;->m(FFF)F
 
     .line 10
     .line 11
@@ -2449,7 +2449,7 @@
     move-result v1
 
     .line 21
-    invoke-static {p2, v0, v1}, Lt5/a;->u(FFF)F
+    invoke-static {p2, v0, v1}, Lw7/c;->m(FFF)F
 
     .line 22
     .line 23
@@ -2576,14 +2576,14 @@
 
     .line 51
     :cond_0
-    new-instance v0, LB9/S0;
+    new-instance v0, LC9/K0;
 
     .line 52
     .line 53
     const/4 v1, 0x2
 
     .line 54
-    invoke-direct {v0, v1, p0}, LB9/S0;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LC9/K0;-><init>(ILjava/lang/Object;)V
 
     .line 55
     .line 56
@@ -2664,7 +2664,7 @@
     sub-float/2addr v1, v2
 
     .line 30
-    invoke-static {v0, p1, v1}, Lt5/a;->u(FFF)F
+    invoke-static {v0, p1, v1}, Lw7/c;->m(FFF)F
 
     .line 31
     .line 32
@@ -2718,7 +2718,7 @@
     sub-float/2addr v0, v1
 
     .line 56
-    invoke-static {p1, p2, v0}, Lt5/a;->u(FFF)F
+    invoke-static {p1, p2, v0}, Lw7/c;->m(FFF)F
 
     .line 57
     .line 58
@@ -2772,7 +2772,7 @@
 
     .line 15
     .line 16
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 17
     .line 18
@@ -2797,29 +2797,29 @@
     return-void
 .end method
 
-.method public final setGestureHelper(LWa/a;)V
+.method public final setGestureHelper(LYa/a;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/view/PointerMouseView;->i:LWa/a;
+    iput-object p1, p0, Lcom/remote/app/ui/view/PointerMouseView;->i:LYa/a;
 
     .line 2
     .line 3
     return-void
 .end method
 
-.method public final setMoveInsetProvider(LNe/a;)V
+.method public final setMoveInsetProvider(LPe/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/a;",
+            "LPe/a;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/view/PointerMouseView;->h:LNe/a;
+    iput-object p1, p0, Lcom/remote/app/ui/view/PointerMouseView;->h:LPe/a;
 
     .line 2
     .line 3

@@ -1,61 +1,53 @@
 package K9;
 
-import F0.F0;
-import F0.InterfaceC0428b0;
+import A0.AbstractC0055b;
+import S8.C0747o;
+import android.view.SurfaceHolder;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class A implements Ne.d {
+public final class A implements SurfaceHolder.Callback {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f8245a;
+    public final /* synthetic */ p113h9.D f8745a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ float f8246b;
+    public final /* synthetic */ C0586a f8746b;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ float f8247c;
-
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ float f8248d;
-
-    /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ InterfaceC0428b0 f8249e;
-
-    /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final /* synthetic */ InterfaceC0428b0 f8250f;
-
-    /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final /* synthetic */ InterfaceC0428b0 f8251g;
-
-    public /* synthetic */ A(float f10, float f11, float f12, InterfaceC0428b0 interfaceC0428b0, InterfaceC0428b0 interfaceC0428b1, InterfaceC0428b0 interfaceC0428b2, int i10) {
-        this.f8245a = i10;
-        this.f8246b = f10;
-        this.f8247c = f11;
-        this.f8248d = f12;
-        this.f8249e = interfaceC0428b0;
-        this.f8250f = interfaceC0428b1;
-        this.f8251g = interfaceC0428b2;
+    public A(p113h9.D d9, C0586a c0586a) {
+        this.f8745a = d9;
+        this.f8746b = c0586a;
     }
 
-    @Override // Ne.d
-    public final Object e(Object obj) {
-        switch (this.f8245a) {
-            case 0:
-                Oe.k.e((N1.c) obj, "$this$offset");
-                float fS = E.e.s(this.f8249e);
-                InterfaceC0428b0 interfaceC0428b0 = this.f8250f;
-                float fQ = (E.e.q(interfaceC0428b0) * this.f8246b) + fS;
-                float f10 = this.f8247c;
-                return new N1.j((((long) Qe.b.y(fQ - f10)) << 32) | (((long) Qe.b.y(((((Number) interfaceC0428b0.getValue()).floatValue() * this.f8248d) + E.e.t(this.f8251g)) - f10)) & 4294967295L));
-            default:
-                F0 f11 = (F0) this.f8249e;
-                F0 f12 = (F0) this.f8250f;
-                F0 f13 = (F0) this.f8251g;
-                Oe.k.e((N1.c) obj, "$this$offset");
-                float fG = (f12.g() * this.f8246b) + f11.g();
-                float f14 = this.f8247c;
-                return new N1.j((((long) Qe.b.y(fG - f14)) << 32) | (((long) Qe.b.y(((f12.g() * this.f8248d) + f13.g()) - f14)) & 4294967295L));
-        }
+    @Override // android.view.SurfaceHolder.Callback
+    public final void surfaceChanged(SurfaceHolder surfaceHolder, int i7, int i10, int i11) {
+        Qe.k.e(surfaceHolder, "holder");
+        p113h9.D d9 = this.f8745a;
+        d9.getClass();
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][RenderPresenter]", "onSurfaceChanged");
+        p221p4.g.m(d9.f21129c, new p113h9.C(d9, null, 5));
+    }
+
+    @Override // android.view.SurfaceHolder.Callback
+    public final void surfaceCreated(SurfaceHolder surfaceHolder) {
+        Qe.k.e(surfaceHolder, "holder");
+        p113h9.D d9 = this.f8745a;
+        d9.getClass();
+        C0586a c0586a = this.f8746b;
+        Qe.k.e(c0586a, "delegate");
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][RenderPresenter]", "onSurfaceCreated");
+        d9.f37063i = c0586a;
+        p221p4.g.m(d9.f21129c, new p113h9.C(d9, null, 6));
+    }
+
+    @Override // android.view.SurfaceHolder.Callback
+    public final void surfaceDestroyed(SurfaceHolder surfaceHolder) {
+        Qe.k.e(surfaceHolder, "holder");
+        p113h9.D d9 = this.f8745a;
+        d9.getClass();
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][RenderPresenter]", "onSurfaceDestroyed");
+        d9.p(false);
+        d9.f37063i = null;
+        p102gc.a.a(new C0747o(true));
     }
 }

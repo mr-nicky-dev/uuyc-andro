@@ -1,367 +1,278 @@
-.class public final Lf9/F;
-.super LZd/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final enum Lf9/F;
+.super Ljava/lang/Enum;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final d:Lg9/b0;
+# static fields
+.field public static final enum a:Lf9/F;
 
-.field public final e:Lg9/d0;
+.field public static final enum b:Lf9/F;
 
-.field public final f:Lhf/Z;
+.field public static final enum c:Lf9/F;
 
-.field public final g:Lhf/I;
+.field public static final enum d:Lf9/F;
 
-.field public final h:Lhf/Z;
+.field public static final enum e:Lf9/F;
 
-.field public final i:Lhf/I;
+.field public static final enum f:Lf9/F;
 
-.field public final j:Lhf/Z;
+.field public static final enum g:Lf9/F;
 
-.field public final k:Lhf/I;
+.field public static final enum h:Lf9/F;
 
-.field public final l:Lhf/Z;
+.field public static final enum i:Lf9/F;
 
-.field public final m:Lhf/I;
-
-.field public n:Z
-
-.field public o:Ljava/lang/Boolean;
-
-.field public p:Z
+.field public static final synthetic j:[Lf9/F;
 
 
 # direct methods
-.method public constructor <init>(Lg9/b0;Lg9/d0;)V
-    .locals 1
+.method static constructor <clinit>()V
+    .locals 11
 
     .line 1
-    const-string v0, "session"
+    new-instance v0, Lf9/F;
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v1, "Preparing"
 
     .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    const-string v0, "stats"
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 9
+    sput-object v0, Lf9/F;->a:Lf9/F;
+
     .line 10
     .line 11
-    invoke-direct {p0}, LZd/a;-><init>()V
+    new-instance v1, Lf9/F;
 
     .line 12
     .line 13
-    .line 14
-    iput-object p1, p0, Lf9/F;->d:Lg9/b0;
+    const-string v2, "WaitingFileTransferConfirmation"
 
+    .line 14
     .line 15
+    const/4 v3, 0x1
+
     .line 16
-    iput-object p2, p0, Lf9/F;->e:Lg9/d0;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 17
     .line 18
-    sget-object p1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
     .line 19
-    .line 20
-    invoke-static {p1}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
+    sput-object v1, Lf9/F;->b:Lf9/F;
 
+    .line 20
     .line 21
+    new-instance v2, Lf9/F;
+
     .line 22
     .line 23
-    move-result-object p2
+    const-string v3, "RequestingControlMode"
 
     .line 24
-    iput-object p2, p0, Lf9/F;->f:Lhf/Z;
-
     .line 25
+    const/4 v4, 0x2
+
     .line 26
-    new-instance v0, Lhf/I;
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 27
     .line 28
-    invoke-direct {v0, p2}, Lhf/I;-><init>(Lhf/G;)V
-
     .line 29
+    sput-object v2, Lf9/F;->c:Lf9/F;
+
     .line 30
     .line 31
-    iput-object v0, p0, Lf9/F;->g:Lhf/I;
+    new-instance v3, Lf9/F;
 
     .line 32
     .line 33
-    sget-object p2, Lze/s;->a:Lze/s;
+    const-string v4, "WaitingVerificationCode"
 
     .line 34
     .line 35
-    invoke-static {p2}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
+    const/4 v5, 0x3
 
     .line 36
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 37
     .line 38
-    move-result-object p2
-
     .line 39
-    iput-object p2, p0, Lf9/F;->h:Lhf/Z;
+    sput-object v3, Lf9/F;->d:Lf9/F;
 
     .line 40
     .line 41
-    new-instance v0, Lhf/I;
+    new-instance v4, Lf9/F;
 
     .line 42
     .line 43
-    invoke-direct {v0, p2}, Lhf/I;-><init>(Lhf/G;)V
+    const-string v5, "JoiningRoom"
 
     .line 44
     .line 45
+    const/4 v6, 0x4
+
     .line 46
-    iput-object v0, p0, Lf9/F;->i:Lhf/I;
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 47
     .line 48
-    const/4 p2, 0x0
-
     .line 49
-    invoke-static {p2}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
+    sput-object v4, Lf9/F;->e:Lf9/F;
 
     .line 50
     .line 51
-    .line 52
-    move-result-object p2
+    new-instance v5, Lf9/F;
 
+    .line 52
     .line 53
-    iput-object p2, p0, Lf9/F;->j:Lhf/Z;
+    const-string v6, "WaitingConfirmation"
 
     .line 54
     .line 55
-    new-instance v0, Lhf/I;
+    const/4 v7, 0x5
 
     .line 56
-    .line 57
-    invoke-direct {v0, p2}, Lhf/I;-><init>(Lhf/G;)V
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 57
     .line 58
     .line 59
+    sput-object v5, Lf9/F;->f:Lf9/F;
+
     .line 60
-    iput-object v0, p0, Lf9/F;->k:Lhf/I;
-
     .line 61
-    .line 62
-    invoke-static {p1}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
+    new-instance v6, Lf9/F;
 
+    .line 62
     .line 63
+    const-string v7, "Success"
+
     .line 64
     .line 65
-    move-result-object p1
+    const/4 v8, 0x6
 
     .line 66
-    iput-object p1, p0, Lf9/F;->l:Lhf/Z;
+    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 67
     .line 68
-    new-instance p2, Lhf/I;
-
     .line 69
-    .line 70
-    invoke-direct {p2, p1}, Lhf/I;-><init>(Lhf/G;)V
+    sput-object v6, Lf9/F;->g:Lf9/F;
 
+    .line 70
     .line 71
+    new-instance v7, Lf9/F;
+
     .line 72
     .line 73
-    iput-object p2, p0, Lf9/F;->m:Lhf/I;
+    const-string v8, "Error"
 
     .line 74
     .line 75
-    const/4 p1, 0x1
+    const/4 v9, 0x7
 
     .line 76
-    iput-boolean p1, p0, Lf9/F;->p:Z
+    invoke-direct {v7, v8, v9}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 77
     .line 78
+    .line 79
+    sput-object v7, Lf9/F;->h:Lf9/F;
+
+    .line 80
+    .line 81
+    new-instance v8, Lf9/F;
+
+    .line 82
+    .line 83
+    const-string v9, "Cancelled"
+
+    .line 84
+    .line 85
+    const/16 v10, 0x8
+
+    .line 86
+    .line 87
+    invoke-direct {v8, v9, v10}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
+    .line 88
+    .line 89
+    .line 90
+    sput-object v8, Lf9/F;->i:Lf9/F;
+
+    .line 91
+    .line 92
+    filled-new-array/range {v0 .. v8}, [Lf9/F;
+
+    .line 93
+    .line 94
+    .line 95
+    move-result-object v0
+
+    .line 96
+    sput-object v0, Lf9/F;->j:[Lf9/F;
+
+    .line 97
+    .line 98
+    invoke-static {v0}, LF/h;->t([Ljava/lang/Enum;)LHe/b;
+
+    .line 99
+    .line 100
+    .line 101
     return-void
 .end method
 
-.method public static m(Lbc/E7;)Ljava/lang/String;
+.method public static valueOf(Ljava/lang/String;)Lf9/F;
     .locals 1
 
     .line 1
-    invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
+    const-class v0, Lf9/F;
 
     .line 2
     .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
+
     .line 4
-    move-result p0
-
     .line 5
-    const/4 v0, 0x1
-
     .line 6
-    if-eq p0, v0, :cond_3
+    move-result-object p0
 
     .line 7
+    check-cast p0, Lf9/F;
+
     .line 8
-    const/4 v0, 0x2
-
     .line 9
-    if-eq p0, v0, :cond_2
-
-    .line 10
-    .line 11
-    const/4 v0, 0x3
-
-    .line 12
-    if-eq p0, v0, :cond_1
-
-    .line 13
-    .line 14
-    const/4 v0, 0x4
-
-    .line 15
-    if-eq p0, v0, :cond_0
-
-    .line 16
-    .line 17
-    const-string p0, "\u2014\u2014"
-
-    .line 18
-    .line 19
-    return-object p0
-
-    .line 20
-    :cond_0
-    const-string p0, "4K"
-
-    .line 21
-    .line 22
-    return-object p0
-
-    .line 23
-    :cond_1
-    const-string p0, "2K"
-
-    .line 24
-    .line 25
-    return-object p0
-
-    .line 26
-    :cond_2
-    const-string p0, "1080P"
-
-    .line 27
-    .line 28
-    return-object p0
-
-    .line 29
-    :cond_3
-    const-string p0, "480P"
-
-    .line 30
-    .line 31
     return-object p0
 .end method
 
-
-# virtual methods
-.method public final e()V
-    .locals 6
+.method public static values()[Lf9/F;
+    .locals 1
 
     .line 1
-    invoke-super {p0}, LZd/a;->e()V
+    sget-object v0, Lf9/F;->j:[Lf9/F;
 
     .line 2
     .line 3
-    .line 4
-    iget-object v0, p0, LZd/a;->c:Landroidx/lifecycle/x;
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
+    .line 4
     .line 5
     .line 6
-    invoke-static {v0}, Landroidx/lifecycle/S;->i(Landroidx/lifecycle/p;)Landroidx/lifecycle/q;
-
-    .line 7
-    .line 8
-    .line 9
-    move-result-object v1
-
-    .line 10
-    new-instance v2, Lf9/D;
-
-    .line 11
-    .line 12
-    const/4 v3, 0x0
-
-    .line 13
-    const/4 v4, 0x0
-
-    .line 14
-    invoke-direct {v2, p0, v4, v3}, Lf9/D;-><init>(Lf9/F;LCe/d;I)V
-
-    .line 15
-    .line 16
-    .line 17
-    const/4 v3, 0x3
-
-    .line 18
-    invoke-static {v1, v4, v4, v2, v3}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
-
-    .line 19
-    .line 20
-    .line 21
-    invoke-static {v0}, Landroidx/lifecycle/S;->i(Landroidx/lifecycle/p;)Landroidx/lifecycle/q;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v1
-
-    .line 25
-    new-instance v2, Lf9/D;
-
-    .line 26
-    .line 27
-    const/4 v5, 0x1
-
-    .line 28
-    invoke-direct {v2, p0, v4, v5}, Lf9/D;-><init>(Lf9/F;LCe/d;I)V
-
-    .line 29
-    .line 30
-    .line 31
-    invoke-static {v1, v4, v4, v2, v3}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
-
-    .line 32
-    .line 33
-    .line 34
-    invoke-static {v0}, Landroidx/lifecycle/S;->i(Landroidx/lifecycle/p;)Landroidx/lifecycle/q;
-
-    .line 35
-    .line 36
-    .line 37
     move-result-object v0
 
-    .line 38
-    new-instance v1, Lf9/D;
+    .line 7
+    check-cast v0, [Lf9/F;
 
-    .line 39
-    .line 40
-    const/4 v2, 0x2
-
-    .line 41
-    invoke-direct {v1, p0, v4, v2}, Lf9/D;-><init>(Lf9/F;LCe/d;I)V
-
-    .line 42
-    .line 43
-    .line 44
-    invoke-static {v0, v4, v4, v1, v3}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
-
-    .line 45
-    .line 46
-    .line 47
-    return-void
+    .line 8
+    .line 9
+    return-object v0
 .end method

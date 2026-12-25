@@ -1,14 +1,14 @@
 package p204o1;
 
-import Ne.d;
+import Pe.d;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public interface S extends InterfaceC2253t {
-    default Q F(int i10, int i11, Map map, d dVar) {
-        return Y(i10, i11, map, null, dVar);
-    }
+public interface S extends InterfaceC2279t {
+    Q A(int i7, int i10, Map map, d dVar, d dVar2);
 
-    Q Y(int i10, int i11, Map map, d dVar, d dVar2);
+    default Q I(int i7, int i10, Map map, d dVar) {
+        return A(i7, i10, map, null, dVar);
+    }
 }

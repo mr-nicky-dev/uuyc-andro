@@ -1,15 +1,15 @@
 .class public abstract Lr0/L;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final a:LU7/e;
+.field public static final a:Lj8/c;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 3
 
     .line 1
     sget v0, Lr0/K;->h:I
@@ -28,18 +28,22 @@
     .line 7
     .line 8
     .line 9
-    new-instance v1, LU7/e;
+    new-instance v1, Lj8/c;
 
     .line 10
     .line 11
-    invoke-direct {v1, v0}, LU7/e;-><init>(Ljava/lang/Object;)V
+    const/16 v2, 0x1a
 
     .line 12
     .line 13
-    .line 14
-    sput-object v1, Lr0/L;->a:LU7/e;
+    invoke-direct {v1, v2, v0}, Lj8/c;-><init>(ILjava/lang/Object;)V
 
+    .line 14
     .line 15
     .line 16
+    sput-object v1, Lr0/L;->a:Lj8/c;
+
+    .line 17
+    .line 18
     return-void
 .end method

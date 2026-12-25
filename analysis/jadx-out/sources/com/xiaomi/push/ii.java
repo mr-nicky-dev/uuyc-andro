@@ -1,6 +1,6 @@
 package com.xiaomi.push;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum ii {
     INT(1),
@@ -12,21 +12,21 @@ public enum ii {
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final int f519a;
 
-    ii(int i10) {
-        this.f519a = i10;
+    ii(int i7) {
+        this.f519a = i7;
     }
 
-    public static ii a(int i10) {
-        if (i10 == 1) {
+    public static ii a(int i7) {
+        if (i7 == 1) {
             return INT;
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             return LONG;
         }
-        if (i10 == 3) {
+        if (i7 == 3) {
             return STRING;
         }
-        if (i10 != 4) {
+        if (i7 != 4) {
             return null;
         }
         return BOOLEAN;

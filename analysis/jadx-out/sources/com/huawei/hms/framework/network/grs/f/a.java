@@ -18,24 +18,24 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    protected com.huawei.hms.framework.network.grs.local.model.a f25861a;
+    protected com.huawei.hms.framework.network.grs.local.model.a f25093a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    protected List<com.huawei.hms.framework.network.grs.local.model.b> f25862b;
+    protected List<com.huawei.hms.framework.network.grs.local.model.b> f25094b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    protected boolean f25863c = false;
+    protected boolean f25095c = false;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    protected boolean f25864d = false;
+    protected boolean f25096d = false;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    protected Set<String> f25865e = new HashSet(16);
+    protected Set<String> f25097e = new HashSet(16);
 
     private int b(String str, Context context) {
         if (g(com.huawei.hms.framework.network.grs.h.c.a(str, context)) != 0) {
@@ -50,7 +50,7 @@ public abstract class a {
         if (TextUtils.isEmpty(str)) {
             return -1;
         }
-        if (this.f25864d && (iC = c(str)) != 0) {
+        if (this.f25096d && (iC = c(str)) != 0) {
             return iC;
         }
         int iB = b(str);
@@ -63,7 +63,7 @@ public abstract class a {
         if (TextUtils.isEmpty(str)) {
             return -1;
         }
-        return (!this.f25864d || !((list = this.f25862b) == null || list.isEmpty()) || (iD = d(str)) == 0) ? e(str) : iD;
+        return (!this.f25096d || !((list = this.f25094b) == null || list.isEmpty()) || (iD = d(str)) == 0) ? e(str) : iD;
     }
 
     public int a(String str, Context context) {
@@ -78,12 +78,12 @@ public abstract class a {
     public abstract int c(String str);
 
     public boolean c() {
-        return this.f25863c;
+        return this.f25095c;
     }
 
     public int d(String str) {
         JSONArray jSONArray;
-        this.f25862b = new ArrayList(16);
+        this.f25094b = new ArrayList(16);
         try {
             JSONObject jSONObject = new JSONObject(str);
             if (jSONObject.has("countryOrAreaGroups")) {
@@ -97,7 +97,7 @@ public abstract class a {
             if (jSONArray == null) {
                 return -1;
             }
-            this.f25862b.addAll(a(jSONArray));
+            this.f25094b.addAll(a(jSONArray));
             return 0;
         } catch (JSONException e5) {
             Logger.w("AbstractLocalManager", "parse countrygroup failed maybe json style is wrong. %s", StringUtils.anonymizeMessage(e5.getMessage()));
@@ -118,11 +118,11 @@ public abstract class a {
     public abstract int f(String str);
 
     public com.huawei.hms.framework.network.grs.local.model.a a() {
-        return this.f25861a;
+        return this.f25093a;
     }
 
     public Set<String> b() {
-        return this.f25865e;
+        return this.f25097e;
     }
 
     public String a(Context context, com.huawei.hms.framework.network.grs.e.a aVar, GrsBaseInfo grsBaseInfo, String str, String str2, boolean z) {
@@ -154,18 +154,18 @@ public abstract class a {
         if (jSONArray == null || jSONArray.length() == 0) {
             return;
         }
-        for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-            JSONObject jSONObject = jSONArray.getJSONObject(i10);
+        for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+            JSONObject jSONObject = jSONArray.getJSONObject(i7);
             com.huawei.hms.framework.network.grs.local.model.c cVar = new com.huawei.hms.framework.network.grs.local.model.c();
             String string2 = jSONObject.getString("name");
             cVar.b(string2);
-            if (!this.f25865e.contains(string2)) {
-                this.f25865e.add(string2);
-                if (this.f25864d) {
+            if (!this.f25097e.contains(string2)) {
+                this.f25097e.add(string2);
+                if (this.f25096d) {
                     cVar.c(jSONObject.getString("routeBy"));
                     JSONArray jSONArray2 = jSONObject.getJSONArray("servings");
-                    for (int i11 = 0; i11 < jSONArray2.length(); i11++) {
-                        JSONObject jSONObject2 = (JSONObject) jSONArray2.get(i11);
+                    for (int i10 = 0; i10 < jSONArray2.length(); i10++) {
+                        JSONObject jSONObject2 = (JSONObject) jSONArray2.get(i10);
                         com.huawei.hms.framework.network.grs.local.model.d dVar = new com.huawei.hms.framework.network.grs.local.model.d();
                         String str = "countryOrAreaGroup";
                         if (jSONObject2.has("countryOrAreaGroup")) {
@@ -206,10 +206,10 @@ public abstract class a {
                         }
                     }
                     cVar.a(listA);
-                    if (this.f25861a == null) {
-                        this.f25861a = new com.huawei.hms.framework.network.grs.local.model.a();
+                    if (this.f25093a == null) {
+                        this.f25093a = new com.huawei.hms.framework.network.grs.local.model.a();
                     }
-                    this.f25861a.a(string2, cVar);
+                    this.f25093a.a(string2, cVar);
                 }
             }
         }
@@ -222,9 +222,9 @@ public abstract class a {
         if ("no_route_country".equals(str)) {
             return "no-country";
         }
-        List<com.huawei.hms.framework.network.grs.local.model.b> list = this.f25862b;
+        List<com.huawei.hms.framework.network.grs.local.model.b> list = this.f25094b;
         if (list != null && !list.isEmpty()) {
-            for (com.huawei.hms.framework.network.grs.local.model.b bVar : this.f25862b) {
+            for (com.huawei.hms.framework.network.grs.local.model.b bVar : this.f25094b) {
                 if (bVar.a().contains(str)) {
                     return bVar.b();
                 }
@@ -240,12 +240,12 @@ public abstract class a {
         }
         try {
             ArrayList arrayList = new ArrayList(16);
-            for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                JSONObject jSONObject = jSONArray.getJSONObject(i10);
+            for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                JSONObject jSONObject = jSONArray.getJSONObject(i7);
                 com.huawei.hms.framework.network.grs.local.model.b bVar = new com.huawei.hms.framework.network.grs.local.model.b();
                 bVar.b(jSONObject.getString("id"));
                 bVar.c(jSONObject.getString("name"));
-                bVar.a(jSONObject.getString(com.heytap.mcssdk.constant.b.f25281i));
+                bVar.a(jSONObject.getString(com.heytap.mcssdk.constant.b.f24514i));
                 if (jSONObject.has("countriesOrAreas")) {
                     jSONArray2 = jSONObject.getJSONArray("countriesOrAreas");
                 } else if (jSONObject.has("countries")) {
@@ -256,8 +256,8 @@ public abstract class a {
                 }
                 HashSet hashSet = new HashSet(16);
                 if (jSONArray2 != null && jSONArray2.length() != 0) {
-                    for (int i11 = 0; i11 < jSONArray2.length(); i11++) {
-                        hashSet.add((String) jSONArray2.get(i11));
+                    for (int i10 = 0; i10 < jSONArray2.length(); i10++) {
+                        hashSet.add((String) jSONArray2.get(i10));
                     }
                     bVar.a(hashSet);
                     arrayList.add(bVar);
@@ -272,7 +272,7 @@ public abstract class a {
     }
 
     public Map<String, String> a(Context context, com.huawei.hms.framework.network.grs.e.a aVar, GrsBaseInfo grsBaseInfo, String str, boolean z) {
-        com.huawei.hms.framework.network.grs.local.model.a aVar2 = this.f25861a;
+        com.huawei.hms.framework.network.grs.local.model.a aVar2 = this.f25093a;
         if (aVar2 == null) {
             Logger.w("AbstractLocalManager", "application data is null.");
             return null;

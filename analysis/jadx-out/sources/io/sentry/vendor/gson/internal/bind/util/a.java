@@ -7,23 +7,23 @@ import java.text.ParsePosition;
 import java.util.Date;
 import java.util.GregorianCalendar;
 import java.util.TimeZone;
-import p109h8.e;
-import p286u.AbstractC2594p;
+import p112h8.e;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final TimeZone f39262a = TimeZone.getTimeZone("UTC");
+    public static final TimeZone f39553a = TimeZone.getTimeZone("UTC");
 
-    public static boolean a(String str, int i10, char c10) {
-        return i10 < str.length() && str.charAt(i10) == c10;
+    public static boolean a(String str, int i7, char c10) {
+        return i7 < str.length() && str.charAt(i7) == c10;
     }
 
-    public static void b(StringBuilder sb2, int i10, int i11) {
-        String string = Integer.toString(i10);
-        for (int length = i11 - string.length(); length > 0; length--) {
+    public static void b(StringBuilder sb2, int i7, int i10) {
+        String string = Integer.toString(i7);
+        for (int length = i10 - string.length(); length > 0; length--) {
             sb2.append('0');
         }
         sb2.append(string);
@@ -44,8 +44,8 @@ public abstract class a {
     public static Date c(String str, ParsePosition parsePosition) throws ParseException {
         String strH;
         String message;
+        int i7;
         int i10;
-        int i11;
         int iD;
         int iD2;
         char cCharAt;
@@ -53,104 +53,104 @@ public abstract class a {
         String strSubstring;
         int length;
         String str2;
-        String id2;
+        String id;
         char cCharAt2;
         int length2;
         try {
             int index = parsePosition.getIndex();
-            int i12 = index + 4;
-            int iD3 = d(index, i12, str);
+            int i11 = index + 4;
+            int iD3 = d(index, i11, str);
+            if (a(str, i11, '-')) {
+                i11 = index + 5;
+            }
+            int i12 = i11 + 2;
+            int iD4 = d(i11, i12, str);
             if (a(str, i12, '-')) {
-                i12 = index + 5;
+                i12 = i11 + 3;
             }
             int i13 = i12 + 2;
-            int iD4 = d(i12, i13, str);
-            if (a(str, i13, '-')) {
-                i13 = i12 + 3;
-            }
-            int i14 = i13 + 2;
-            int iD5 = d(i13, i14, str);
-            boolean zA = a(str, i14, 'T');
-            if (!zA && str.length() <= i14) {
+            int iD5 = d(i12, i13, str);
+            boolean zA = a(str, i13, 'T');
+            if (!zA && str.length() <= i13) {
                 GregorianCalendar gregorianCalendar = new GregorianCalendar(iD3, iD4 - 1, iD5);
-                parsePosition.setIndex(i14);
+                parsePosition.setIndex(i13);
                 return gregorianCalendar.getTime();
             }
             if (zA) {
-                int i15 = i13 + 5;
-                int iD6 = d(i13 + 3, i15, str);
+                int i14 = i12 + 5;
+                int iD6 = d(i12 + 3, i14, str);
+                if (a(str, i14, ':')) {
+                    i14 = i12 + 6;
+                }
+                int i15 = i14 + 2;
+                int iD7 = d(i14, i15, str);
                 if (a(str, i15, ':')) {
-                    i15 = i13 + 6;
+                    i15 = i14 + 3;
                 }
-                int i16 = i15 + 2;
-                int iD7 = d(i15, i16, str);
-                if (a(str, i16, ':')) {
-                    i16 = i15 + 3;
-                }
-                if (str.length() <= i16 || (cCharAt2 = str.charAt(i16)) == 'Z' || cCharAt2 == '+' || cCharAt2 == '-') {
-                    i14 = i16;
-                    i10 = iD6;
-                    i11 = iD7;
+                if (str.length() <= i15 || (cCharAt2 = str.charAt(i15)) == 'Z' || cCharAt2 == '+' || cCharAt2 == '-') {
+                    i13 = i15;
+                    i7 = iD6;
+                    i10 = iD7;
                 } else {
-                    int i17 = i16 + 2;
-                    iD2 = d(i16, i17, str);
+                    int i16 = i15 + 2;
+                    iD2 = d(i15, i16, str);
                     if (iD2 > 59 && iD2 < 63) {
                         iD2 = 59;
                     }
-                    if (a(str, i17, '.')) {
-                        int i18 = i16 + 3;
-                        int i19 = i16 + 4;
+                    if (a(str, i16, '.')) {
+                        int i17 = i15 + 3;
+                        int i18 = i15 + 4;
                         while (true) {
-                            if (i19 >= str.length()) {
+                            if (i18 >= str.length()) {
                                 length2 = str.length();
                                 break;
                             }
-                            char cCharAt3 = str.charAt(i19);
+                            char cCharAt3 = str.charAt(i18);
                             if (cCharAt3 >= '0' && cCharAt3 <= '9') {
-                                i19++;
+                                i18++;
                             }
-                            length2 = i19;
+                            length2 = i18;
                             break;
                         }
-                        int iMin = Math.min(length2, i16 + 6);
-                        iD = d(i18, iMin, str);
-                        int i20 = iMin - i18;
-                        if (i20 == 1) {
+                        int iMin = Math.min(length2, i15 + 6);
+                        iD = d(i17, iMin, str);
+                        int i19 = iMin - i17;
+                        if (i19 == 1) {
                             iD *= 100;
-                        } else if (i20 == 2) {
+                        } else if (i19 == 2) {
                             iD *= 10;
                         }
-                        i10 = iD6;
-                        i14 = length2;
-                        i11 = iD7;
+                        i7 = iD6;
+                        i13 = length2;
+                        i10 = iD7;
                     } else {
-                        i10 = iD6;
-                        i14 = i17;
-                        i11 = iD7;
+                        i7 = iD6;
+                        i13 = i16;
+                        i10 = iD7;
                         iD = 0;
                     }
                 }
-                if (str.length() > i14) {
+                if (str.length() > i13) {
                     throw new IllegalArgumentException("No time zone indicator");
                 }
-                cCharAt = str.charAt(i14);
-                timeZone = f39262a;
+                cCharAt = str.charAt(i13);
+                timeZone = f39553a;
                 if (cCharAt == 'Z') {
-                    length = i14 + 1;
+                    length = i13 + 1;
                 } else {
                     if (cCharAt == '+' && cCharAt != '-') {
                         throw new IndexOutOfBoundsException("Invalid time zone indicator '" + cCharAt + "'");
                     }
-                    strSubstring = str.substring(i14);
+                    strSubstring = str.substring(i13);
                     if (strSubstring.length() >= 5) {
                         strSubstring = strSubstring + ConstProp.ITEM_TYPE_CONSUMABLE;
                     }
-                    length = i14 + strSubstring.length();
+                    length = i13 + strSubstring.length();
                     if (!"+0000".equals(strSubstring) && !"+00:00".equals(strSubstring)) {
                         str2 = "GMT" + strSubstring;
                         timeZone = TimeZone.getTimeZone(str2);
-                        id2 = timeZone.getID();
-                        if (!id2.equals(str2) && !id2.replace(Constants.COLON_SEPARATOR, "").equals(str2)) {
+                        id = timeZone.getID();
+                        if (!id.equals(str2) && !id.replace(Constants.COLON_SEPARATOR, "").equals(str2)) {
                             throw new IndexOutOfBoundsException("Mismatching time zone indicator: " + str2 + " given, resolves to " + timeZone.getID());
                         }
                     }
@@ -160,37 +160,37 @@ public abstract class a {
                 gregorianCalendar2.set(1, iD3);
                 gregorianCalendar2.set(2, iD4 - 1);
                 gregorianCalendar2.set(5, iD5);
-                gregorianCalendar2.set(11, i10);
-                gregorianCalendar2.set(12, i11);
+                gregorianCalendar2.set(11, i7);
+                gregorianCalendar2.set(12, i10);
                 gregorianCalendar2.set(13, iD2);
                 gregorianCalendar2.set(14, iD);
                 parsePosition.setIndex(length);
                 return gregorianCalendar2.getTime();
             }
+            i7 = 0;
             i10 = 0;
-            i11 = 0;
             iD = 0;
             iD2 = 0;
-            if (str.length() > i14) {
+            if (str.length() > i13) {
                 throw new IllegalArgumentException("No time zone indicator");
             }
-            cCharAt = str.charAt(i14);
-            timeZone = f39262a;
+            cCharAt = str.charAt(i13);
+            timeZone = f39553a;
             if (cCharAt == 'Z') {
-                length = i14 + 1;
+                length = i13 + 1;
             } else {
                 if (cCharAt == '+') {
                 }
-                strSubstring = str.substring(i14);
+                strSubstring = str.substring(i13);
                 if (strSubstring.length() >= 5) {
                     strSubstring = strSubstring + ConstProp.ITEM_TYPE_CONSUMABLE;
                 }
-                length = i14 + strSubstring.length();
+                length = i13 + strSubstring.length();
                 if (!"+0000".equals(strSubstring)) {
                     str2 = "GMT" + strSubstring;
                     timeZone = TimeZone.getTimeZone(str2);
-                    id2 = timeZone.getID();
-                    if (!id2.equals(str2)) {
+                    id = timeZone.getID();
+                    if (!id.equals(str2)) {
                         throw new IndexOutOfBoundsException("Mismatching time zone indicator: " + str2 + " given, resolves to " + timeZone.getID());
                     }
                 }
@@ -200,8 +200,8 @@ public abstract class a {
             gregorianCalendar3.set(1, iD3);
             gregorianCalendar3.set(2, iD4 - 1);
             gregorianCalendar3.set(5, iD5);
-            gregorianCalendar3.set(11, i10);
-            gregorianCalendar3.set(12, i11);
+            gregorianCalendar3.set(11, i7);
+            gregorianCalendar3.set(12, i10);
             gregorianCalendar3.set(13, iD2);
             gregorianCalendar3.set(14, iD);
             parsePosition.setIndex(length);
@@ -217,7 +217,7 @@ public abstract class a {
             if (message != null || message.isEmpty()) {
                 message = "(" + e.getClass().getName() + ")";
             }
-            ParseException parseException = new ParseException(AbstractC2594p.e("Failed to parse date [", strH, "]: ", message), parsePosition.getIndex());
+            ParseException parseException = new ParseException(AbstractC2552p.e("Failed to parse date [", strH, "]: ", message), parsePosition.getIndex());
             parseException.initCause(e);
             throw parseException;
         } catch (IndexOutOfBoundsException e8) {
@@ -233,7 +233,7 @@ public abstract class a {
             } else {
                 message = "(" + e.getClass().getName() + ")";
             }
-            ParseException parseException2 = new ParseException(AbstractC2594p.e("Failed to parse date [", strH, "]: ", message), parsePosition.getIndex());
+            ParseException parseException2 = new ParseException(AbstractC2552p.e("Failed to parse date [", strH, "]: ", message), parsePosition.getIndex());
             parseException2.initCause(e);
             throw parseException2;
         } catch (NumberFormatException e10) {
@@ -249,38 +249,38 @@ public abstract class a {
             } else {
                 message = "(" + e.getClass().getName() + ")";
             }
-            ParseException parseException3 = new ParseException(AbstractC2594p.e("Failed to parse date [", strH, "]: ", message), parsePosition.getIndex());
+            ParseException parseException3 = new ParseException(AbstractC2552p.e("Failed to parse date [", strH, "]: ", message), parsePosition.getIndex());
             parseException3.initCause(e);
             throw parseException3;
         }
     }
 
-    public static int d(int i10, int i11, String str) {
+    public static int d(int i7, int i10, String str) {
+        int i11;
         int i12;
-        int i13;
-        if (i10 < 0 || i11 > str.length() || i10 > i11) {
+        if (i7 < 0 || i10 > str.length() || i7 > i10) {
             throw new NumberFormatException(str);
         }
-        if (i10 < i11) {
-            i13 = i10 + 1;
-            int iDigit = Character.digit(str.charAt(i10), 10);
+        if (i7 < i10) {
+            i12 = i7 + 1;
+            int iDigit = Character.digit(str.charAt(i7), 10);
             if (iDigit < 0) {
-                throw new NumberFormatException("Invalid number: " + str.substring(i10, i11));
+                throw new NumberFormatException("Invalid number: " + str.substring(i7, i10));
             }
-            i12 = -iDigit;
+            i11 = -iDigit;
         } else {
-            i12 = 0;
-            i13 = i10;
+            i11 = 0;
+            i12 = i7;
         }
-        while (i13 < i11) {
-            int i14 = i13 + 1;
-            int iDigit2 = Character.digit(str.charAt(i13), 10);
+        while (i12 < i10) {
+            int i13 = i12 + 1;
+            int iDigit2 = Character.digit(str.charAt(i12), 10);
             if (iDigit2 < 0) {
-                throw new NumberFormatException("Invalid number: " + str.substring(i10, i11));
+                throw new NumberFormatException("Invalid number: " + str.substring(i7, i10));
             }
-            i12 = (i12 * 10) - iDigit2;
-            i13 = i14;
+            i11 = (i11 * 10) - iDigit2;
+            i12 = i13;
         }
-        return -i12;
+        return -i11;
     }
 }

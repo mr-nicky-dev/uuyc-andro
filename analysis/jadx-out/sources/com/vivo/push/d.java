@@ -6,23 +6,23 @@ import android.text.TextUtils;
 import java.io.Serializable;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Bundle f30582a;
+    private Bundle f29799a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f30583b;
+    private String f29800b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f30584c;
+    private String f29801c;
 
     public d(String str, String str2, Bundle bundle) {
-        this.f30583b = str;
-        this.f30584c = str2;
-        this.f30582a = bundle;
+        this.f29800b = str;
+        this.f29801c = str2;
+        this.f29799a = bundle;
     }
 
     /* JADX WARN: Code duplicated, block: B:11:0x001e  */
@@ -55,13 +55,13 @@ public final class d {
         return new d(string, str, extras);
     }
 
-    public final int b(String str, int i10) {
-        Bundle bundle = this.f30582a;
-        return bundle == null ? i10 : bundle.getInt(str, i10);
+    public final int b(String str, int i7) {
+        Bundle bundle = this.f29799a;
+        return bundle == null ? i7 : bundle.getInt(str, i7);
     }
 
     public final ArrayList<String> c(String str) {
-        Bundle bundle = this.f30582a;
+        Bundle bundle = this.f29799a;
         if (bundle == null) {
             return null;
         }
@@ -69,7 +69,7 @@ public final class d {
     }
 
     public final Serializable d(String str) {
-        Bundle bundle = this.f30582a;
+        Bundle bundle = this.f29799a;
         if (bundle == null) {
             return null;
         }
@@ -77,7 +77,7 @@ public final class d {
     }
 
     public final boolean e(String str) {
-        Bundle bundle = this.f30582a;
+        Bundle bundle = this.f29799a;
         if (bundle == null) {
             return false;
         }
@@ -85,7 +85,7 @@ public final class d {
     }
 
     public final byte[] b(String str) {
-        Bundle bundle = this.f30582a;
+        Bundle bundle = this.f29799a;
         if (bundle == null) {
             return null;
         }
@@ -93,65 +93,65 @@ public final class d {
     }
 
     public final long b(String str, long j) {
-        Bundle bundle = this.f30582a;
+        Bundle bundle = this.f29799a;
         return bundle == null ? j : bundle.getLong(str, j);
     }
 
     public final Bundle b() {
-        return this.f30582a;
+        return this.f29799a;
     }
 
-    public final void a(String str, int i10) {
-        if (this.f30582a == null) {
-            this.f30582a = new Bundle();
+    public final void a(String str, int i7) {
+        if (this.f29799a == null) {
+            this.f29799a = new Bundle();
         }
-        this.f30582a.putInt(str, i10);
+        this.f29799a.putInt(str, i7);
     }
 
     public final void a(String str, long j) {
-        if (this.f30582a == null) {
-            this.f30582a = new Bundle();
+        if (this.f29799a == null) {
+            this.f29799a = new Bundle();
         }
-        this.f30582a.putLong(str, j);
+        this.f29799a.putLong(str, j);
     }
 
     public final void a(String str, String str2) {
-        if (this.f30582a == null) {
-            this.f30582a = new Bundle();
+        if (this.f29799a == null) {
+            this.f29799a = new Bundle();
         }
-        this.f30582a.putString(str, str2);
+        this.f29799a.putString(str, str2);
     }
 
     public final void a(String str, byte[] bArr) {
-        if (this.f30582a == null) {
-            this.f30582a = new Bundle();
+        if (this.f29799a == null) {
+            this.f29799a = new Bundle();
         }
-        this.f30582a.putByteArray(str, bArr);
+        this.f29799a.putByteArray(str, bArr);
     }
 
     public final void a(String str, Serializable serializable) {
-        if (this.f30582a == null) {
-            this.f30582a = new Bundle();
+        if (this.f29799a == null) {
+            this.f29799a = new Bundle();
         }
-        this.f30582a.putSerializable(str, serializable);
+        this.f29799a.putSerializable(str, serializable);
     }
 
     public final void a(String str, boolean z) {
-        if (this.f30582a == null) {
-            this.f30582a = new Bundle();
+        if (this.f29799a == null) {
+            this.f29799a = new Bundle();
         }
-        this.f30582a.putBoolean(str, z);
+        this.f29799a.putBoolean(str, z);
     }
 
     public final void a(String str, ArrayList<String> arrayList) {
-        if (this.f30582a == null) {
-            this.f30582a = new Bundle();
+        if (this.f29799a == null) {
+            this.f29799a = new Bundle();
         }
-        this.f30582a.putStringArrayList(str, arrayList);
+        this.f29799a.putStringArrayList(str, arrayList);
     }
 
     public final String a(String str) {
-        Bundle bundle = this.f30582a;
+        Bundle bundle = this.f29799a;
         if (bundle == null) {
             return null;
         }
@@ -159,6 +159,6 @@ public final class d {
     }
 
     public final String a() {
-        return this.f30583b;
+        return this.f29800b;
     }
 }

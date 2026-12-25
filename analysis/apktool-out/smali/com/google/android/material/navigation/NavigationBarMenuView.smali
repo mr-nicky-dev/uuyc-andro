@@ -1,6 +1,6 @@
 .class public abstract Lcom/google/android/material/navigation/NavigationBarMenuView;
 .super Landroid/view/ViewGroup;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ln/x;
@@ -390,7 +390,7 @@
     const/4 v1, 0x1
 
     .line 15
-    invoke-static {v1, v0, v1}, LQ6/e;->a(III)LQ6/e;
+    invoke-static {v1, v0, v1}, Lt8/b;->H(III)Lt8/b;
 
     .line 16
     .line 17
@@ -398,7 +398,7 @@
     move-result-object v0
 
     .line 19
-    iget-object v0, v0, LQ6/e;->a:Ljava/lang/Object;
+    iget-object v0, v0, Lt8/b;->b:Ljava/lang/Object;
 
     .line 20
     .line 21

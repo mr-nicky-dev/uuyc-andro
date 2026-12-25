@@ -1,29 +1,29 @@
 package com.remote.proto;
 
 import java.util.ArrayList;
-import p012ac.k;
-import p027bc.C1391s6;
-import p027bc.U3;
+import p044cc.k;
+import p057dc.C1581s6;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class RecvScreenSources extends k {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f29675c = -1;
+    public int f28889c = -1;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final ArrayList f29676d = new ArrayList();
+    public final ArrayList f28890d = new ArrayList();
 
-    @Override // p012ac.k
+    @Override // p044cc.k
     public final void a(U3 u10) {
         super.a(u10);
-        C1391s6 c1391s6 = u10.j;
-        if (c1391s6 != null) {
-            this.f29675c = c1391s6.f21720d;
-            ArrayList arrayList = this.f29676d;
+        C1581s6 c1581s6 = u10.j;
+        if (c1581s6 != null) {
+            this.f28889c = c1581s6.f32944d;
+            ArrayList arrayList = this.f28890d;
             arrayList.clear();
-            arrayList.addAll(c1391s6.f21721e);
+            arrayList.addAll(c1581s6.f32945e);
         }
     }
 }

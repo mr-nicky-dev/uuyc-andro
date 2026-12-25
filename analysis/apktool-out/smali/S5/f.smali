@@ -1,10 +1,10 @@
 .class public abstract LS5/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method public static a(LS5/b;Lcom/remote/scan/ui/ScanCodeActivity;LA0/v;LBc/d;)Lef/H;
+.method public static a(LS5/b;Lcom/remote/scan/ui/ScanCodeActivity;LA0/v;LDc/d;)Lgf/H;
     .locals 27
 
     .line 1
@@ -41,7 +41,7 @@
     move-result-object v0
 
     .line 18
-    invoke-static {v0}, Lze/k;->n0([Ljava/lang/Object;)Ljava/util/Set;
+    invoke-static {v0}, LBe/k;->y0([Ljava/lang/Object;)Ljava/util/Set;
 
     .line 19
     .line 20
@@ -118,7 +118,7 @@
 
     .line 52
     .line 53
-    invoke-direct/range {v6 .. v26}, Lcom/game/platform/code/models/ReaderOptions;-><init>(Ljava/util/Set;ZZZZZLcom/game/platform/code/models/ReaderOptions$Binarizer;IIIIZZZZZLcom/game/platform/code/models/ReaderOptions$EanAddOnSymbol;Lcom/game/platform/code/models/ReaderOptions$TextMode;ILOe/f;)V
+    invoke-direct/range {v6 .. v26}, Lcom/game/platform/code/models/ReaderOptions;-><init>(Ljava/util/Set;ZZZZZLcom/game/platform/code/models/ReaderOptions$Binarizer;IIIIZZZZZLcom/game/platform/code/models/ReaderOptions$EanAddOnSymbol;Lcom/game/platform/code/models/ReaderOptions$TextMode;ILQe/f;)V
 
     .line 54
     .line 55
@@ -131,7 +131,7 @@
 
     .line 59
     .line 60
-    invoke-static {v4, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 61
     .line 62
@@ -148,7 +148,7 @@
 
     .line 68
     .line 69
-    invoke-static {v7, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v7, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 70
     .line 71
@@ -161,7 +161,7 @@
 
     .line 75
     .line 76
-    invoke-static {v2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 77
     .line 78
@@ -174,15 +174,15 @@
     move-result-object v10
 
     .line 83
-    sget-object v0, Lef/O;->a:Lmf/e;
+    sget-object v0, Lgf/O;->a:Lof/e;
 
     .line 84
     .line 85
-    sget-object v11, Lkf/n;->a:Lff/d;
+    sget-object v11, Lmf/n;->a:Lhf/d;
 
     .line 86
     .line 87
-    new-instance v0, LAa/l;
+    new-instance v0, LCa/h;
 
     .line 88
     .line 89
@@ -201,7 +201,7 @@
 
     .line 95
     .line 96
-    invoke-direct/range {v0 .. v9}, LAa/l;-><init>(LA0/v;LS5/b;Lcom/remote/scan/ui/ScanCodeActivity;LB/s;Lcom/game/platform/code/BarcodeReader;Lcom/game/platform/code/models/ReaderOptions;Ljava/util/concurrent/ExecutorService;LBc/d;LCe/d;)V
+    invoke-direct/range {v0 .. v9}, LCa/h;-><init>(LA0/v;LS5/b;Lcom/remote/scan/ui/ScanCodeActivity;LB/s;Lcom/game/platform/code/BarcodeReader;Lcom/game/platform/code/models/ReaderOptions;Ljava/util/concurrent/ExecutorService;LDc/d;LEe/e;)V
 
     .line 97
     .line 98
@@ -209,7 +209,7 @@
     const/4 v1, 0x2
 
     .line 100
-    invoke-static {v10, v11, v0, v1}, Lef/D;->h(Lef/B;LCe/i;LNe/f;I)Lef/H;
+    invoke-static {v10, v11, v0, v1}, Lgf/D;->h(Lgf/B;LEe/j;LPe/f;I)Lgf/H;
 
     .line 101
     .line 102
@@ -228,7 +228,7 @@
 
     .line 2
     .line 3
-    invoke-static {p0, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p0, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -261,7 +261,7 @@
 
     .line 19
     .line 20
-    invoke-static {v2, v1}, Lde/e;->f(Ljava/lang/String;Z)V
+    invoke-static {v2, v1}, LD5/h;->o(Ljava/lang/String;Z)V
 
     .line 21
     .line 22
@@ -278,7 +278,7 @@
 
     .line 28
     .line 29
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 30
     .line 31
@@ -324,7 +324,7 @@
     move-result-object v1
 
     .line 51
-    invoke-static {v1}, LD5/a;->N([Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v1}, Lje/c;->N([Ljava/lang/Object;)Ljava/util/List;
 
     .line 52
     .line 53
@@ -344,11 +344,11 @@
 
     .line 60
     .line 61
-    iget-object v0, v0, Lu/t;->b:Lv/j;
+    iget-object v0, v0, Lu/t;->b:Lv/k;
 
     .line 62
     .line 63
-    invoke-virtual {v0, v2}, Lv/j;->a(Landroid/hardware/camera2/CameraCharacteristics$Key;)Ljava/lang/Object;
+    invoke-virtual {v0, v2}, Lv/k;->a(Landroid/hardware/camera2/CameraCharacteristics$Key;)Ljava/lang/Object;
 
     .line 64
     .line 65
@@ -418,7 +418,7 @@
     move-result v7
 
     .line 96
-    invoke-static {v0, v7}, Lze/k;->J([II)Z
+    invoke-static {v0, v7}, LBe/k;->U([II)Z
 
     .line 97
     .line 98
@@ -515,7 +515,7 @@
 
     .line 138
     .line 139
-    invoke-static {v1, v0}, Lde/e;->f(Ljava/lang/String;Z)V
+    invoke-static {v1, v0}, LD5/h;->o(Ljava/lang/String;Z)V
 
     .line 140
     .line 141
@@ -528,7 +528,7 @@
 
     .line 145
     .line 146
-    invoke-static {}, LD/b0;->m()LD/b0;
+    invoke-static {}, LD/b0;->k()LD/b0;
 
     .line 147
     .line 148
@@ -540,7 +540,7 @@
 
     .line 151
     .line 152
-    invoke-static {v1}, Lt/a;->a0(Landroid/hardware/camera2/CaptureRequest$Key;)LD/c;
+    invoke-static {v1}, Lt/a;->V(Landroid/hardware/camera2/CaptureRequest$Key;)LD/c;
 
     .line 153
     .line 154
@@ -548,7 +548,7 @@
     move-result-object v1
 
     .line 156
-    invoke-virtual {v0, v1, v4}, LD/b0;->q(LD/c;Ljava/lang/Object;)V
+    invoke-virtual {v0, v1, v4}, LD/b0;->p(LD/c;Ljava/lang/Object;)V
 
     .line 157
     .line 158
@@ -565,7 +565,7 @@
     move-result-object v3
 
     .line 165
-    invoke-static {v1}, Lt/a;->a0(Landroid/hardware/camera2/CaptureRequest$Key;)LD/c;
+    invoke-static {v1}, Lt/a;->V(Landroid/hardware/camera2/CaptureRequest$Key;)LD/c;
 
     .line 166
     .line 167
@@ -573,7 +573,7 @@
     move-result-object v1
 
     .line 169
-    invoke-virtual {v0, v1, v3}, LD/b0;->q(LD/c;Ljava/lang/Object;)V
+    invoke-virtual {v0, v1, v3}, LD/b0;->p(LD/c;Ljava/lang/Object;)V
 
     .line 170
     .line 171
@@ -582,7 +582,7 @@
 
     .line 173
     .line 174
-    invoke-static {v1}, Lt/a;->a0(Landroid/hardware/camera2/CaptureRequest$Key;)LD/c;
+    invoke-static {v1}, Lt/a;->V(Landroid/hardware/camera2/CaptureRequest$Key;)LD/c;
 
     .line 175
     .line 176
@@ -590,7 +590,7 @@
     move-result-object v1
 
     .line 178
-    invoke-virtual {v0, v1, v4}, LD/b0;->q(LD/c;Ljava/lang/Object;)V
+    invoke-virtual {v0, v1, v4}, LD/b0;->p(LD/c;Ljava/lang/Object;)V
 
     .line 179
     .line 180
@@ -599,7 +599,7 @@
 
     .line 182
     .line 183
-    invoke-static {v1}, Lt/a;->a0(Landroid/hardware/camera2/CaptureRequest$Key;)LD/c;
+    invoke-static {v1}, Lt/a;->V(Landroid/hardware/camera2/CaptureRequest$Key;)LD/c;
 
     .line 184
     .line 185
@@ -607,7 +607,7 @@
     move-result-object v1
 
     .line 187
-    invoke-virtual {v0, v1, v4}, LD/b0;->q(LD/c;Ljava/lang/Object;)V
+    invoke-virtual {v0, v1, v4}, LD/b0;->p(LD/c;Ljava/lang/Object;)V
 
     .line 188
     .line 189
@@ -624,7 +624,7 @@
     move-result-object v2
 
     .line 196
-    invoke-static {v1}, Lt/a;->a0(Landroid/hardware/camera2/CaptureRequest$Key;)LD/c;
+    invoke-static {v1}, Lt/a;->V(Landroid/hardware/camera2/CaptureRequest$Key;)LD/c;
 
     .line 197
     .line 198
@@ -632,12 +632,12 @@
     move-result-object v1
 
     .line 200
-    invoke-virtual {v0, v1, v2}, LD/b0;->q(LD/c;Ljava/lang/Object;)V
+    invoke-virtual {v0, v1, v2}, LD/b0;->p(LD/c;Ljava/lang/Object;)V
 
     .line 201
     .line 202
     .line 203
-    invoke-static {v0}, LD/g0;->k(LD/I;)LD/g0;
+    invoke-static {v0}, LD/g0;->j(LD/I;)LD/g0;
 
     .line 204
     .line 205
@@ -653,19 +653,19 @@
 
     .line 210
     :try_start_0
-    new-instance v2, LB/e0;
+    new-instance v2, LB/d0;
 
     .line 211
     .line 212
     const/4 v3, 0x1
 
     .line 213
-    invoke-direct {v2, v3}, LB/e0;-><init>(I)V
+    invoke-direct {v2, v3}, LB/d0;-><init>(I)V
 
     .line 214
     .line 215
     .line 216
-    iput-object v2, p0, LA/e;->f:LB/e0;
+    iput-object v2, p0, LA/e;->f:LB/d0;
 
     .line 217
     .line 218
@@ -682,7 +682,7 @@
 
     .line 222
     :try_start_1
-    iget-object v1, p0, LA/e;->f:LB/e0;
+    iget-object v1, p0, LA/e;->f:LB/d0;
 
     .line 223
     .line 224
@@ -736,7 +736,7 @@
 
     .line 248
     .line 249
-    iget-object v6, v1, LB/e0;->b:LD/b0;
+    iget-object v6, v1, LB/d0;->b:LD/b0;
 
     .line 250
     .line 251
@@ -774,7 +774,7 @@
     .line 264
     .line 265
     .line 266
-    invoke-static {v0}, LE/e;->F(LS1/j;)LS1/l;
+    invoke-static {v0}, Lag/a;->k(LS1/j;)LS1/l;
 
     .line 267
     .line 268

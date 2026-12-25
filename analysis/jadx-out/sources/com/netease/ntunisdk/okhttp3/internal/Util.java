@@ -204,8 +204,8 @@ public final class Util {
     }
 
     private static boolean containsInvalidHostnameAsciiCodes(String str) {
-        for (int i10 = 0; i10 < str.length(); i10++) {
-            char cCharAt = str.charAt(i10);
+        for (int i7 = 0; i7 < str.length(); i7++) {
+            char cCharAt = str.charAt(i7);
             if (cCharAt <= 31 || cCharAt >= 127 || " #%/:?@[\\]".indexOf(cCharAt) != -1) {
                 return true;
             }
@@ -226,120 +226,120 @@ public final class Util {
         return c10 - '7';
     }
 
-    private static boolean decodeIpv4Suffix(String str, int i10, int i11, byte[] bArr, int i12) {
-        int i13 = i12;
-        while (i10 < i11) {
-            if (i13 == bArr.length) {
+    private static boolean decodeIpv4Suffix(String str, int i7, int i10, byte[] bArr, int i11) {
+        int i12 = i11;
+        while (i7 < i10) {
+            if (i12 == bArr.length) {
                 return false;
             }
-            if (i13 != i12) {
-                if (str.charAt(i10) != '.') {
+            if (i12 != i11) {
+                if (str.charAt(i7) != '.') {
                     return false;
                 }
-                i10++;
+                i7++;
             }
-            int i14 = i10;
-            int i15 = 0;
-            while (i14 < i11) {
-                char cCharAt = str.charAt(i14);
+            int i13 = i7;
+            int i14 = 0;
+            while (i13 < i10) {
+                char cCharAt = str.charAt(i13);
                 if (cCharAt < '0' || cCharAt > '9') {
                     break;
                 }
-                if ((i15 == 0 && i10 != i14) || (i15 = ((i15 * 10) + cCharAt) - 48) > 255) {
+                if ((i14 == 0 && i7 != i13) || (i14 = ((i14 * 10) + cCharAt) - 48) > 255) {
                     return false;
                 }
-                i14++;
+                i13++;
             }
-            if (i14 - i10 == 0) {
+            if (i13 - i7 == 0) {
                 return false;
             }
-            bArr[i13] = (byte) i15;
-            i13++;
-            i10 = i14;
+            bArr[i12] = (byte) i14;
+            i12++;
+            i7 = i13;
         }
-        return i13 == i12 + 4;
+        return i12 == i11 + 4;
     }
 
     /* JADX WARN: Code duplicated, block: B:31:0x004f  */
     /* JADX WARN: Code duplicated, block: B:34:0x005a A[LOOP:1: B:30:0x004d->B:34:0x005a, LOOP_END] */
     /* JADX WARN: Code duplicated, block: B:59:0x0060 A[EDGE_INSN: B:59:0x0060->B:35:0x0060 BREAK  A[LOOP:1: B:30:0x004d->B:34:0x005a], SYNTHETIC] */
     @Nullable
-    private static InetAddress decodeIpv6(String str, int i10, int i11) {
+    private static InetAddress decodeIpv6(String str, int i7, int i10) {
+        int i11;
         int i12;
-        int i13;
         int iDecodeHexDigit;
         byte[] bArr = new byte[16];
-        int i14 = 0;
+        int i13 = 0;
+        int i14 = -1;
         int i15 = -1;
-        int i16 = -1;
-        while (i10 < i11) {
-            if (i14 == 16) {
+        while (i7 < i10) {
+            if (i13 == 16) {
                 return null;
             }
-            int i17 = i10 + 2;
-            if (i17 <= i11 && str.regionMatches(i10, "::", 0, 2)) {
-                if (i15 != -1) {
+            int i16 = i7 + 2;
+            if (i16 <= i10 && str.regionMatches(i7, "::", 0, 2)) {
+                if (i14 != -1) {
                     return null;
                 }
-                i14 += 2;
-                i15 = i14;
-                if (i17 == i11) {
+                i13 += 2;
+                i14 = i13;
+                if (i16 == i10) {
                     break;
                 }
-                i16 = i17;
-                i12 = 0;
-                i10 = i16;
-                while (i10 < i11) {
-                    iDecodeHexDigit = decodeHexDigit(str.charAt(i10));
+                i15 = i16;
+                i11 = 0;
+                i7 = i15;
+                while (i7 < i10) {
+                    iDecodeHexDigit = decodeHexDigit(str.charAt(i7));
                     if (iDecodeHexDigit == -1) {
                         break;
                         break;
                     }
-                    i12 = (i12 << 4) + iDecodeHexDigit;
-                    i10++;
+                    i11 = (i11 << 4) + iDecodeHexDigit;
+                    i7++;
                 }
-                i13 = i10 - i16;
-                if (i13 != 0) {
+                i12 = i7 - i15;
+                if (i12 != 0) {
                 }
                 return null;
             }
-            if (i14 != 0) {
-                if (!str.regionMatches(i10, Constants.COLON_SEPARATOR, 0, 1)) {
-                    if (!str.regionMatches(i10, PushConstantsImpl.KEY_SEPARATOR, 0, 1) || !decodeIpv4Suffix(str, i16, i11, bArr, i14 - 2)) {
+            if (i13 != 0) {
+                if (!str.regionMatches(i7, Constants.COLON_SEPARATOR, 0, 1)) {
+                    if (!str.regionMatches(i7, PushConstantsImpl.KEY_SEPARATOR, 0, 1) || !decodeIpv4Suffix(str, i15, i10, bArr, i13 - 2)) {
                         return null;
                     }
-                    i14 += 2;
+                    i13 += 2;
                     break;
                 }
-                i10++;
+                i7++;
             }
-            i16 = i10;
-            i12 = 0;
-            i10 = i16;
-            while (i10 < i11) {
-                iDecodeHexDigit = decodeHexDigit(str.charAt(i10));
+            i15 = i7;
+            i11 = 0;
+            i7 = i15;
+            while (i7 < i10) {
+                iDecodeHexDigit = decodeHexDigit(str.charAt(i7));
                 if (iDecodeHexDigit == -1) {
                     break;
                 }
-                i12 = (i12 << 4) + iDecodeHexDigit;
-                i10++;
+                i11 = (i11 << 4) + iDecodeHexDigit;
+                i7++;
             }
-            i13 = i10 - i16;
-            if (i13 != 0 || i13 > 4) {
+            i12 = i7 - i15;
+            if (i12 != 0 || i12 > 4) {
                 return null;
             }
-            int i18 = i14 + 1;
-            bArr[i14] = (byte) ((i12 >>> 8) & 255);
-            i14 += 2;
-            bArr[i18] = (byte) (i12 & 255);
+            int i17 = i13 + 1;
+            bArr[i13] = (byte) ((i11 >>> 8) & 255);
+            i13 += 2;
+            bArr[i17] = (byte) (i11 & 255);
         }
-        if (i14 != 16) {
-            if (i15 == -1) {
+        if (i13 != 16) {
+            if (i14 == -1) {
                 return null;
             }
-            int i19 = i14 - i15;
-            System.arraycopy(bArr, i15, bArr, 16 - i19, i19);
-            Arrays.fill(bArr, i15, (16 - i14) + i15, (byte) 0);
+            int i18 = i13 - i14;
+            System.arraycopy(bArr, i14, bArr, 16 - i18, i18);
+            Arrays.fill(bArr, i14, (16 - i13) + i14, (byte) 0);
         }
         try {
             return InetAddress.getByAddress(bArr);
@@ -348,19 +348,19 @@ public final class Util {
         }
     }
 
-    public static int delimiterOffset(String str, int i10, int i11, char c10) {
-        while (i10 < i11) {
-            if (str.charAt(i10) == c10) {
-                return i10;
+    public static int delimiterOffset(String str, int i7, int i10, char c10) {
+        while (i7 < i10) {
+            if (str.charAt(i7) == c10) {
+                return i7;
             }
-            i10++;
+            i7++;
         }
-        return i11;
+        return i10;
     }
 
-    public static boolean discard(Source source, int i10, TimeUnit timeUnit) {
+    public static boolean discard(Source source, int i7, TimeUnit timeUnit) {
         try {
-            return skipAll(source, i10, timeUnit);
+            return skipAll(source, i7, timeUnit);
         } catch (IOException unused) {
             return false;
         }
@@ -402,9 +402,9 @@ public final class Util {
 
     public static int indexOf(Comparator<String> comparator, String[] strArr, String str) {
         int length = strArr.length;
-        for (int i10 = 0; i10 < length; i10++) {
-            if (comparator.compare(strArr[i10], str) == 0) {
-                return i10;
+        for (int i7 = 0; i7 < length; i7++) {
+            if (comparator.compare(strArr[i7], str) == 0) {
+                return i7;
             }
         }
         return -1;
@@ -412,46 +412,46 @@ public final class Util {
 
     public static int indexOfControlOrNonAscii(String str) {
         int length = str.length();
-        for (int i10 = 0; i10 < length; i10++) {
-            char cCharAt = str.charAt(i10);
+        for (int i7 = 0; i7 < length; i7++) {
+            char cCharAt = str.charAt(i7);
             if (cCharAt <= 31 || cCharAt >= 127) {
-                return i10;
+                return i7;
             }
         }
         return -1;
     }
 
     private static String inet6AddressToAscii(byte[] bArr) {
-        int i10 = -1;
+        int i7 = -1;
+        int i10 = 0;
         int i11 = 0;
         int i12 = 0;
-        int i13 = 0;
-        while (i12 < bArr.length) {
-            int i14 = i12;
-            while (i14 < 16 && bArr[i14] == 0 && bArr[i14 + 1] == 0) {
-                i14 += 2;
+        while (i11 < bArr.length) {
+            int i13 = i11;
+            while (i13 < 16 && bArr[i13] == 0 && bArr[i13 + 1] == 0) {
+                i13 += 2;
             }
-            int i15 = i14 - i12;
-            if (i15 > i13 && i15 >= 4) {
-                i10 = i12;
-                i13 = i15;
+            int i14 = i13 - i11;
+            if (i14 > i12 && i14 >= 4) {
+                i7 = i11;
+                i12 = i14;
             }
-            i12 = i14 + 2;
+            i11 = i13 + 2;
         }
         Buffer buffer = new Buffer();
-        while (i11 < bArr.length) {
-            if (i11 == i10) {
+        while (i10 < bArr.length) {
+            if (i10 == i7) {
                 buffer.writeByte(58);
-                i11 += i13;
-                if (i11 == 16) {
+                i10 += i12;
+                if (i10 == 16) {
                     buffer.writeByte(58);
                 }
             } else {
-                if (i11 > 0) {
+                if (i10 > 0) {
                     buffer.writeByte(58);
                 }
-                buffer.writeHexadecimalUnsignedLong(((bArr[i11] & 255) << 8) | (bArr[i11 + 1] & 255));
-                i11 += 2;
+                buffer.writeHexadecimalUnsignedLong(((bArr[i10] & 255) << 8) | (bArr[i10 + 1] & 255));
+                i10 += 2;
             }
         }
         return buffer.readUtf8();
@@ -504,10 +504,10 @@ public final class Util {
         }
     }
 
-    public static boolean skipAll(Source source, int i10, TimeUnit timeUnit) throws IOException {
+    public static boolean skipAll(Source source, int i7, TimeUnit timeUnit) throws IOException {
         long jNanoTime = System.nanoTime();
         long jDeadlineNanoTime = source.timeout().hasDeadline() ? source.timeout().deadlineNanoTime() - jNanoTime : Long.MAX_VALUE;
-        source.timeout().deadlineNanoTime(Math.min(jDeadlineNanoTime, timeUnit.toNanos(i10)) + jNanoTime);
+        source.timeout().deadlineNanoTime(Math.min(jDeadlineNanoTime, timeUnit.toNanos(i7)) + jNanoTime);
         try {
             Buffer buffer = new Buffer();
             while (source.read(buffer, 8192L) != -1) {
@@ -539,25 +539,25 @@ public final class Util {
         }
     }
 
-    public static int skipLeadingAsciiWhitespace(String str, int i10, int i11) {
-        while (i10 < i11) {
-            char cCharAt = str.charAt(i10);
+    public static int skipLeadingAsciiWhitespace(String str, int i7, int i10) {
+        while (i7 < i10) {
+            char cCharAt = str.charAt(i7);
             if (cCharAt != '\t' && cCharAt != '\n' && cCharAt != '\f' && cCharAt != '\r' && cCharAt != ' ') {
-                return i10;
+                return i7;
             }
-            i10++;
-        }
-        return i11;
-    }
-
-    public static int skipTrailingAsciiWhitespace(String str, int i10, int i11) {
-        for (int i12 = i11 - 1; i12 >= i10; i12--) {
-            char cCharAt = str.charAt(i12);
-            if (cCharAt != '\t' && cCharAt != '\n' && cCharAt != '\f' && cCharAt != '\r' && cCharAt != ' ') {
-                return i12 + 1;
-            }
+            i7++;
         }
         return i10;
+    }
+
+    public static int skipTrailingAsciiWhitespace(String str, int i7, int i10) {
+        for (int i11 = i10 - 1; i11 >= i7; i11--) {
+            char cCharAt = str.charAt(i11);
+            if (cCharAt != '\t' && cCharAt != '\n' && cCharAt != '\f' && cCharAt != '\r' && cCharAt != ' ') {
+                return i11 + 1;
+            }
+        }
+        return i7;
     }
 
     public static ThreadFactory threadFactory(final String str, final boolean z) {
@@ -579,9 +579,9 @@ public final class Util {
         return builder.build();
     }
 
-    public static String trimSubstring(String str, int i10, int i11) {
-        int iSkipLeadingAsciiWhitespace = skipLeadingAsciiWhitespace(str, i10, i11);
-        return str.substring(iSkipLeadingAsciiWhitespace, skipTrailingAsciiWhitespace(str, iSkipLeadingAsciiWhitespace, i11));
+    public static String trimSubstring(String str, int i7, int i10) {
+        int iSkipLeadingAsciiWhitespace = skipLeadingAsciiWhitespace(str, i7, i10);
+        return str.substring(iSkipLeadingAsciiWhitespace, skipTrailingAsciiWhitespace(str, iSkipLeadingAsciiWhitespace, i10));
     }
 
     public static boolean verifyAsIpAddress(String str) {
@@ -599,14 +599,14 @@ public final class Util {
         }
     }
 
-    public static int delimiterOffset(String str, int i10, int i11, String str2) {
-        while (i10 < i11) {
-            if (str2.indexOf(str.charAt(i10)) != -1) {
-                return i10;
+    public static int delimiterOffset(String str, int i7, int i10, String str2) {
+        while (i7 < i10) {
+            if (str2.indexOf(str.charAt(i7)) != -1) {
+                return i7;
             }
-            i10++;
+            i7++;
         }
-        return i11;
+        return i10;
     }
 
     public static <T> List<T> immutableList(T... tArr) {

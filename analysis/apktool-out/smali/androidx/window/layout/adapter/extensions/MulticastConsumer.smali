@@ -1,6 +1,6 @@
 .class public final Landroidx/window/layout/adapter/extensions/MulticastConsumer;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lu2/a;
@@ -24,7 +24,7 @@
 
 .field public final b:Ljava/util/concurrent/locks/ReentrantLock;
 
-.field public c:LF3/k;
+.field public c:LF3/j;
 
 .field public final d:Ljava/util/LinkedHashSet;
 
@@ -88,7 +88,7 @@
     .line 5
     .line 6
     :try_start_0
-    iget-object v1, p0, Landroidx/window/layout/adapter/extensions/MulticastConsumer;->c:LF3/k;
+    iget-object v1, p0, Landroidx/window/layout/adapter/extensions/MulticastConsumer;->c:LF3/j;
 
     .line 7
     .line 8
@@ -146,7 +146,7 @@
 
     const-string v0, "value"
 
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 2
     iget-object v0, p0, Landroidx/window/layout/adapter/extensions/MulticastConsumer;->b:Ljava/util/concurrent/locks/ReentrantLock;
@@ -157,12 +157,12 @@
     :try_start_0
     iget-object v1, p0, Landroidx/window/layout/adapter/extensions/MulticastConsumer;->a:Landroid/content/Context;
 
-    invoke-static {v1, p1}, LH3/e;->c(Landroid/content/Context;Landroidx/window/extensions/layout/WindowLayoutInfo;)LF3/k;
+    invoke-static {v1, p1}, LH3/e;->c(Landroid/content/Context;Landroidx/window/extensions/layout/WindowLayoutInfo;)LF3/j;
 
     move-result-object p1
 
     .line 4
-    iput-object p1, p0, Landroidx/window/layout/adapter/extensions/MulticastConsumer;->c:LF3/k;
+    iput-object p1, p0, Landroidx/window/layout/adapter/extensions/MulticastConsumer;->c:LF3/j;
 
     .line 5
     iget-object v1, p0, Landroidx/window/layout/adapter/extensions/MulticastConsumer;->d:Ljava/util/LinkedHashSet;

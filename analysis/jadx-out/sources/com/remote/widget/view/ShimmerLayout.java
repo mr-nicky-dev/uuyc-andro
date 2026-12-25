@@ -1,7 +1,7 @@
 package com.remote.widget.view;
 
-import Oe.k;
-import Td.c;
+import Qe.k;
+import Vd.c;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.util.AttributeSet;
@@ -11,30 +11,30 @@ import android.widget.FrameLayout;
 import androidx.appcompat.widget.LinearLayoutCompat;
 import com.facebook.shimmer.ShimmerFrameLayout;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ShimmerLayout extends ShimmerFrameLayout {
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public ShimmerLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
         k.e(context, "context");
-        TypedArray typedArrayObtainStyledAttributes = context.getTheme().obtainStyledAttributes(attributeSet, c.f13156h, 0, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.getTheme().obtainStyledAttributes(attributeSet, c.f14187h, 0, 0);
         k.d(typedArrayObtainStyledAttributes, "obtainStyledAttributes(...)");
-        int i10 = 1;
+        int i7 = 1;
         int resourceId = typedArrayObtainStyledAttributes.getResourceId(1, -1);
-        int i11 = typedArrayObtainStyledAttributes.getInt(0, 1);
+        int i10 = typedArrayObtainStyledAttributes.getInt(0, 1);
         typedArrayObtainStyledAttributes.recycle();
         if (resourceId != -1) {
             LinearLayoutCompat linearLayoutCompat = new LinearLayoutCompat(getContext(), null);
             linearLayoutCompat.setLayoutParams(new FrameLayout.LayoutParams(-1, -2));
             linearLayoutCompat.setOrientation(1);
-            if (1 <= i11) {
+            if (1 <= i10) {
                 while (true) {
                     linearLayoutCompat.addView(LayoutInflater.from(getContext()).inflate(resourceId, (ViewGroup) linearLayoutCompat, false));
-                    if (i10 == i11) {
+                    if (i7 == i10) {
                         break;
                     } else {
-                        i10++;
+                        i7++;
                     }
                 }
             }

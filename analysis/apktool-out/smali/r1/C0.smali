@@ -1,6 +1,6 @@
 .class public final Lr1/C0;
 .super LS0/o;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lq1/u0;
@@ -19,7 +19,7 @@
 
     .line 2
     .line 3
-    sget-object v1, Ly1/s;->a:[LVe/e;
+    sget-object v1, Ly1/s;->a:[LXe/e;
 
     .line 4
     .line 5
@@ -27,7 +27,7 @@
 
     .line 6
     .line 7
-    sget-object v2, Ly1/s;->a:[LVe/e;
+    sget-object v2, Ly1/s;->a:[LXe/e;
 
     .line 8
     .line 9

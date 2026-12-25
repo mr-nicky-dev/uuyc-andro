@@ -2,28 +2,28 @@ package M8;
 
 import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final LinkedHashMap f9238a = new LinkedHashMap();
+    public final LinkedHashMap f9491a = new LinkedHashMap();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public float f9239b;
+    public float f9492b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public float f9240c;
+    public float f9493c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public float f9241d;
+    public float f9494d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public float f9242e;
+    public float f9495e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public float f9243f;
+    public float f9496f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public float f9244g;
+    public float f9497g;
 }

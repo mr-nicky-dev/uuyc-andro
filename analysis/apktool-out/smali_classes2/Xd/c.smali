@@ -1,123 +1,71 @@
-.class public final enum LXd/c;
-.super Ljava/lang/Enum;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final LXd/c;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements Lw3/a;
 
 
-# static fields
-.field public static final enum a:LXd/c;
+# instance fields
+.field public final a:Lcom/remote/widget/view/RoundCornerConstraintLayout;
 
-.field public static final enum b:LXd/c;
+.field public final b:Landroid/widget/TextView;
 
-.field public static final synthetic c:[LXd/c;
+.field public final c:Landroid/widget/ImageView;
+
+.field public final d:Landroidx/constraintlayout/widget/Group;
+
+.field public final e:Landroid/widget/TextView;
+
+.field public final f:Landroid/widget/TextView;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 4
+.method public constructor <init>(Lcom/remote/widget/view/RoundCornerConstraintLayout;Landroid/widget/TextView;Landroid/widget/ImageView;Landroidx/constraintlayout/widget/Group;Landroid/widget/TextView;Landroid/widget/TextView;)V
+    .locals 0
 
     .line 1
-    new-instance v0, LXd/c;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    const-string v1, "SHORT"
-
     .line 4
-    .line 5
-    const/4 v2, 0x0
+    iput-object p1, p0, LXd/c;->a:Lcom/remote/widget/view/RoundCornerConstraintLayout;
 
+    .line 5
     .line 6
-    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+    iput-object p2, p0, LXd/c;->b:Landroid/widget/TextView;
 
     .line 7
     .line 8
+    iput-object p3, p0, LXd/c;->c:Landroid/widget/ImageView;
+
     .line 9
-    sput-object v0, LXd/c;->a:LXd/c;
-
     .line 10
+    iput-object p4, p0, LXd/c;->d:Landroidx/constraintlayout/widget/Group;
+
     .line 11
-    new-instance v1, LXd/c;
-
     .line 12
+    iput-object p5, p0, LXd/c;->e:Landroid/widget/TextView;
+
     .line 13
-    const-string v2, "LONG"
-
     .line 14
+    iput-object p6, p0, LXd/c;->f:Landroid/widget/TextView;
+
     .line 15
-    const/4 v3, 0x1
-
     .line 16
-    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
-
-    .line 17
-    .line 18
-    .line 19
-    sput-object v1, LXd/c;->b:LXd/c;
-
-    .line 20
-    .line 21
-    filled-new-array {v0, v1}, [LXd/c;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v0
-
-    .line 25
-    sput-object v0, LXd/c;->c:[LXd/c;
-
-    .line 26
-    .line 27
-    invoke-static {v0}, LD5/a;->A([Ljava/lang/Enum;)LFe/b;
-
-    .line 28
-    .line 29
-    .line 30
     return-void
 .end method
 
-.method public static valueOf(Ljava/lang/String;)LXd/c;
+
+# virtual methods
+.method public final getRoot()Landroid/view/View;
     .locals 1
 
     .line 1
-    const-class v0, LXd/c;
+    iget-object v0, p0, LXd/c;->a:Lcom/remote/widget/view/RoundCornerConstraintLayout;
 
     .line 2
     .line 3
-    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object p0
-
-    .line 7
-    check-cast p0, LXd/c;
-
-    .line 8
-    .line 9
-    return-object p0
-.end method
-
-.method public static values()[LXd/c;
-    .locals 1
-
-    .line 1
-    sget-object v0, LXd/c;->c:[LXd/c;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, [LXd/c;
-
-    .line 8
-    .line 9
     return-object v0
 .end method

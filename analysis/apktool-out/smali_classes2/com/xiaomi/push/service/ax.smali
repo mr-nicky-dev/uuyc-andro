@@ -1,6 +1,6 @@
 .class public Lcom/xiaomi/push/service/ax;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -1097,7 +1097,7 @@
     if-lt v2, v3, :cond_0
 
     .line 87
-    invoke-static {v1, v0, p1, p2}, Lcom/huawei/hms/framework/common/a;->n(Landroid/app/NotificationManager;Ljava/lang/String;ILandroid/app/Notification;)V
+    invoke-static {v1, v0, p1, p2}, Lc1/f;->n(Landroid/app/NotificationManager;Ljava/lang/String;ILandroid/app/Notification;)V
 
     return-void
 

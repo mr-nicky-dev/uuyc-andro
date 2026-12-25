@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/sidesheet/SideSheetBehavior;
 .super Lh2/b;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LG6/b;
@@ -25,7 +25,7 @@
 
 
 # instance fields
-.field public a:LOf/l;
+.field public a:Lm5/b;
 
 .field public final b:LN6/j;
 
@@ -191,7 +191,7 @@
     if-eqz v6, :cond_0
 
     .line 19
-    invoke-static {p1, v3, v5}, Lb5/b;->u(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
+    invoke-static {p1, v3, v5}, Lfb/b;->w(Landroid/content/Context;Landroid/content/res/TypedArray;I)Landroid/content/res/ColorStateList;
 
     move-result-object v5
 
@@ -265,7 +265,7 @@
     if-eq p2, v2, :cond_3
 
     .line 30
-    sget-object p2, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object p2, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 31
     invoke-virtual {v1}, Landroid/view/View;->isLaidOut()Z
@@ -408,7 +408,7 @@
 
     .line 16
     .line 17
-    invoke-static {v0, v1}, Lv2/Q;->k(Landroid/view/View;I)V
+    invoke-static {v0, v1}, Lv2/O;->k(Landroid/view/View;I)V
 
     .line 18
     .line 19
@@ -416,7 +416,7 @@
     const/4 v1, 0x0
 
     .line 21
-    invoke-static {v0, v1}, Lv2/Q;->h(Landroid/view/View;I)V
+    invoke-static {v0, v1}, Lv2/O;->h(Landroid/view/View;I)V
 
     .line 22
     .line 23
@@ -425,12 +425,12 @@
 
     .line 25
     .line 26
-    invoke-static {v0, v2}, Lv2/Q;->k(Landroid/view/View;I)V
+    invoke-static {v0, v2}, Lv2/O;->k(Landroid/view/View;I)V
 
     .line 27
     .line 28
     .line 29
-    invoke-static {v0, v1}, Lv2/Q;->h(Landroid/view/View;I)V
+    invoke-static {v0, v1}, Lv2/O;->h(Landroid/view/View;I)V
 
     .line 30
     .line 31
@@ -459,7 +459,7 @@
     .line 42
     .line 43
     .line 44
-    invoke-static {v0, v1, v3}, Lv2/Q;->l(Landroid/view/View;Lw2/e;Lw2/o;)V
+    invoke-static {v0, v1, v3}, Lv2/O;->l(Landroid/view/View;Lw2/e;Lw2/o;)V
 
     .line 45
     .line 46
@@ -489,7 +489,7 @@
     .line 57
     .line 58
     .line 59
-    invoke-static {v0, v1, v3}, Lv2/Q;->l(Landroid/view/View;Lw2/e;Lw2/o;)V
+    invoke-static {v0, v1, v3}, Lv2/O;->l(Landroid/view/View;Lw2/e;Lw2/o;)V
 
     .line 60
     .line 61
@@ -573,7 +573,7 @@
     .line 21
     .line 22
     :cond_1
-    iget-object v4, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v4, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 23
     .line 24
@@ -584,7 +584,7 @@
 
     .line 26
     .line 27
-    invoke-virtual {v4}, LOf/l;->O()I
+    invoke-virtual {v4}, Lm5/b;->G()I
 
     .line 28
     .line 29
@@ -673,11 +673,11 @@
 
     .line 65
     :cond_6
-    iget-object v2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 66
     .line 67
-    invoke-virtual {v2, v8}, LOf/l;->E(Landroid/view/ViewGroup$MarginLayoutParams;)I
+    invoke-virtual {v2, v8}, Lm5/b;->x(Landroid/view/ViewGroup$MarginLayoutParams;)I
 
     .line 68
     .line 69
@@ -724,7 +724,7 @@
 
     .line 87
     :goto_3
-    sget-object v10, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v10, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 88
     .line 89
@@ -968,7 +968,7 @@
     .line 6
     .line 7
     :cond_0
-    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v1, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 8
     .line 9
@@ -976,7 +976,7 @@
 
     .line 10
     .line 11
-    invoke-virtual {v1}, LOf/l;->O()I
+    invoke-virtual {v1}, Lm5/b;->G()I
 
     .line 12
     .line 13
@@ -1198,11 +1198,11 @@
     float-to-int p1, p1
 
     .line 107
-    iget-object v2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 108
     .line 109
-    invoke-virtual {v2, v1, p1}, LOf/l;->c0(Landroid/view/ViewGroup$MarginLayoutParams;I)V
+    invoke-virtual {v2, v1, p1}, Lm5/b;->V(Landroid/view/ViewGroup$MarginLayoutParams;I)V
 
     .line 110
     .line 111
@@ -1521,7 +1521,7 @@
 
     .line 8
     .line 9
-    invoke-static {p2}, Lv2/Q;->e(Landroid/view/View;)Ljava/lang/CharSequence;
+    invoke-static {p2}, Lv2/O;->e(Landroid/view/View;)Ljava/lang/CharSequence;
 
     .line 10
     .line 11
@@ -1704,7 +1704,7 @@
     .locals 10
 
     .line 1
-    sget-object v0, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 2
     .line 3
@@ -1810,7 +1810,7 @@
 
     .line 53
     .line 54
-    invoke-static {p2}, Lv2/H;->e(Landroid/view/View;)F
+    invoke-static {p2}, Lv2/F;->e(Landroid/view/View;)F
 
     .line 55
     .line 56
@@ -1836,7 +1836,7 @@
 
     .line 65
     .line 66
-    invoke-static {p2, v0}, Lv2/H;->i(Landroid/view/View;Landroid/content/res/ColorStateList;)V
+    invoke-static {p2, v0}, Lv2/F;->i(Landroid/view/View;Landroid/content/res/ColorStateList;)V
 
     .line 67
     .line 68
@@ -1903,7 +1903,7 @@
     .line 96
     .line 97
     :cond_6
-    invoke-static {p2}, Lv2/Q;->e(Landroid/view/View;)Ljava/lang/CharSequence;
+    invoke-static {p2}, Lv2/O;->e(Landroid/view/View;)Ljava/lang/CharSequence;
 
     .line 98
     .line 99
@@ -1936,7 +1936,7 @@
     move-result-object v0
 
     .line 114
-    invoke-static {p2, v0}, Lv2/Q;->o(Landroid/view/View;Ljava/lang/CharSequence;)V
+    invoke-static {p2, v0}, Lv2/O;->o(Landroid/view/View;Ljava/lang/CharSequence;)V
 
     .line 115
     .line 116
@@ -1984,7 +1984,7 @@
 
     .line 135
     :goto_2
-    iget-object v6, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v6, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 136
     .line 137
@@ -1992,7 +1992,7 @@
 
     .line 138
     .line 139
-    invoke-virtual {v6}, LOf/l;->O()I
+    invoke-virtual {v6}, Lm5/b;->G()I
 
     .line 140
     .line 141
@@ -2028,7 +2028,7 @@
     .line 154
     .line 155
     .line 156
-    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 157
     .line 158
@@ -2176,7 +2176,7 @@
     .line 227
     .line 228
     .line 229
-    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iput-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 230
     .line 231
@@ -2333,7 +2333,7 @@
 
     .line 305
     .line 306
-    invoke-direct {v0, v2, p1, v6}, LE2/e;-><init>(Landroid/content/Context;Landroid/view/ViewGroup;Lhe/c;)V
+    invoke-direct {v0, v2, p1, v6}, LE2/e;-><init>(Landroid/content/Context;Landroid/view/ViewGroup;LE/e;)V
 
     .line 307
     .line 308
@@ -2343,11 +2343,11 @@
     .line 310
     .line 311
     :cond_10
-    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 312
     .line 313
-    invoke-virtual {v0, p2}, LOf/l;->L(Landroid/view/View;)I
+    invoke-virtual {v0, p2}, Lm5/b;->D(Landroid/view/View;)I
 
     .line 314
     .line 315
@@ -2372,11 +2372,11 @@
 
     .line 325
     .line 326
-    iget-object p3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object p3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 327
     .line 328
-    invoke-virtual {p3, p1}, LOf/l;->M(Landroidx/coordinatorlayout/widget/CoordinatorLayout;)I
+    invoke-virtual {p3, p1}, Lm5/b;->E(Landroidx/coordinatorlayout/widget/CoordinatorLayout;)I
 
     .line 329
     .line 330
@@ -2416,11 +2416,11 @@
 
     .line 347
     .line 348
-    iget-object v2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v2, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 349
     .line 350
-    invoke-virtual {v2, p3}, LOf/l;->z(Landroid/view/ViewGroup$MarginLayoutParams;)I
+    invoke-virtual {v2, p3}, Lm5/b;->q(Landroid/view/ViewGroup$MarginLayoutParams;)I
 
     .line 351
     .line 352
@@ -2463,11 +2463,11 @@
 
     .line 368
     .line 369
-    iget-object p3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object p3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 370
     .line 371
-    invoke-virtual {p3}, LOf/l;->H()I
+    invoke-virtual {p3}, Lm5/b;->z()I
 
     .line 372
     .line 373
@@ -2522,11 +2522,11 @@
 
     .line 398
     :cond_13
-    iget-object p3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object p3, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 399
     .line 400
-    invoke-virtual {p3, p2}, LOf/l;->L(Landroid/view/View;)I
+    invoke-virtual {p3, p2}, Lm5/b;->D(Landroid/view/View;)I
 
     .line 401
     .line 402
@@ -3197,7 +3197,7 @@
 
     .line 43
     .line 44
-    sget-object p1, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object p1, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 45
     .line 46
@@ -3496,11 +3496,11 @@
 
     .line 6
     .line 7
-    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 8
     .line 9
-    invoke-virtual {v0}, LOf/l;->H()I
+    invoke-virtual {v0}, Lm5/b;->z()I
 
     .line 10
     .line 11
@@ -3537,11 +3537,11 @@
 
     .line 26
     :cond_1
-    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:LOf/l;
+    iget-object v0, p0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->a:Lm5/b;
 
     .line 27
     .line 28
-    invoke-virtual {v0}, LOf/l;->F()I
+    invoke-virtual {v0}, Lm5/b;->y()I
 
     .line 29
     .line 30

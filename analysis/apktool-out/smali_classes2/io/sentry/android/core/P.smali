@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/P;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroidx/lifecycle/DefaultLifecycleObserver;
@@ -296,7 +296,7 @@
 
     .line 14
     .line 15
-    const/16 v2, 0x11
+    const/16 v2, 0x10
 
     .line 16
     .line 17
@@ -389,7 +389,7 @@
     move-result-object v3
 
     .line 62
-    invoke-interface {v3}, Lio/sentry/j1;->v()V
+    invoke-interface {v3}, Lio/sentry/j1;->x()V
 
     .line 63
     .line 64

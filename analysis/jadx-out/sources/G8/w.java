@@ -1,53 +1,36 @@
 package G8;
 
-import F0.C0427b;
-import F0.C0457q;
-import Ud.AbstractC0874z;
-import p267s9.D2;
-import p267s9.F0;
-
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class w implements Ne.f {
+public final /* synthetic */ class w implements Pe.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f6602a;
+    public final /* synthetic */ int f7201a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ boolean f6603b;
+    public final /* synthetic */ E8.u f7202b;
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ Ne.a f6604c;
-
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ int f6605d;
-
-    public /* synthetic */ w(int i10, int i11, Ne.a aVar, boolean z) {
-        this.f6602a = i11;
-        this.f6603b = z;
-        this.f6604c = aVar;
-        this.f6605d = i10;
+    public /* synthetic */ w(E8.u uVar, int i7) {
+        this.f7201a = i7;
+        this.f7202b = uVar;
     }
 
-    @Override // Ne.f
-    public final Object invoke(Object obj, Object obj2) {
-        int i10 = this.f6602a;
-        C0457q c0457q = (C0457q) obj;
-        ((Integer) obj2).getClass();
-        switch (i10) {
+    @Override // Pe.a
+    public final Object invoke() {
+        switch (this.f7201a) {
             case 0:
-                AbstractC0493a.k(this.f6603b, this.f6604c, c0457q, C0427b.t(this.f6605d | 1));
+                E8.u uVar = this.f7202b;
+                p221p4.g.y(uVar.f21129c, new E8.r(uVar, null, 0));
                 break;
             case 1:
-                AbstractC0874z.e(this.f6603b, this.f6604c, c0457q, C0427b.t(this.f6605d | 1));
-                break;
-            case 2:
-                F0.d1(this.f6603b, this.f6604c, c0457q, C0427b.t(this.f6605d | 1));
+                E8.u uVar2 = this.f7202b;
+                p221p4.g.y(uVar2.f21129c, new E8.r(uVar2, null, 0));
                 break;
             default:
-                D2.h(this.f6603b, this.f6604c, c0457q, C0427b.t(this.f6605d | 1));
+                E8.u uVar3 = this.f7202b;
+                p221p4.g.y(uVar3.f21129c, new E8.r(uVar3, null, 0));
                 break;
         }
-        return p357ye.A.f48718a;
+        return Ae.C.f1672a;
     }
 }

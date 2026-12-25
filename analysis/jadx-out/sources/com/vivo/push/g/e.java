@@ -11,7 +11,7 @@ import com.vivo.push.util.NotifyAdapterUtil;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class e extends aa {
     public e(com.vivo.push.v vVar) {
@@ -39,16 +39,16 @@ public final class e extends aa {
             return;
         }
         UPSNotificationMessage uPSNotificationMessageA = com.vivo.push.util.u.a(insideNotificationItemF);
-        boolean zEquals = this.f30794a.getPackageName().equals(pVar.d());
+        boolean zEquals = this.f30011a.getPackageName().equals(pVar.d());
         if (zEquals) {
-            NotifyAdapterUtil.cancelNotify(this.f30794a);
+            NotifyAdapterUtil.cancelNotify(this.f30011a);
         }
         if (zEquals) {
             com.vivo.push.b.x xVar = new com.vivo.push.b.x(1030L);
             HashMap<String, String> map = new HashMap<>();
-            map.put(com.heytap.mcssdk.constant.b.f25274b, "2");
-            map.put(com.heytap.mcssdk.constant.b.f25275c, String.valueOf(pVar.e()));
-            map.put("platform", this.f30794a.getPackageName());
+            map.put(com.heytap.mcssdk.constant.b.f24507b, "2");
+            map.put(com.heytap.mcssdk.constant.b.f24508c, String.valueOf(pVar.e()));
+            map.put("platform", this.f30011a.getPackageName());
             String strA = com.vivo.push.restructure.a.a().e().a();
             if (!TextUtils.isEmpty(strA)) {
                 map.put("remoteAppId", strA);
@@ -58,7 +58,7 @@ public final class e extends aa {
             com.vivo.push.util.t.d("NotifyOpenClientTask", "notification is clicked by skip type[" + uPSNotificationMessageA.getSkipType() + "]");
             int skipType = uPSNotificationMessageA.getSkipType();
             if (skipType == 1) {
-                new Thread(new f(this, this.f30794a, uPSNotificationMessageA.getParams())).start();
+                new Thread(new f(this, this.f30011a, uPSNotificationMessageA.getParams())).start();
                 a(uPSNotificationMessageA);
                 return;
             }
@@ -72,7 +72,7 @@ public final class e extends aa {
                     intent.setFlags(268435456);
                     b(intent, uPSNotificationMessageA.getParams());
                     try {
-                        this.f30794a.startActivity(intent);
+                        this.f30011a.startActivity(intent);
                     } catch (Exception unused) {
                         com.vivo.push.util.t.a("NotifyOpenClientTask", "startActivity error : ".concat(String.valueOf(uri)));
                     }
@@ -92,24 +92,24 @@ public final class e extends aa {
             try {
                 Intent uri2 = Intent.parseUri(skipContent2, 1);
                 String str = uri2.getPackage();
-                if (!TextUtils.isEmpty(str) && !this.f30794a.getPackageName().equals(str)) {
-                    com.vivo.push.util.t.a("NotifyOpenClientTask", "open activity error : local pkgName is " + this.f30794a.getPackageName() + "; but remote pkgName is " + uri2.getPackage());
+                if (!TextUtils.isEmpty(str) && !this.f30011a.getPackageName().equals(str)) {
+                    com.vivo.push.util.t.a("NotifyOpenClientTask", "open activity error : local pkgName is " + this.f30011a.getPackageName() + "; but remote pkgName is " + uri2.getPackage());
                     return;
                 }
                 String packageName = uri2.getComponent() == null ? null : uri2.getComponent().getPackageName();
-                if (!TextUtils.isEmpty(packageName) && !this.f30794a.getPackageName().equals(packageName)) {
-                    com.vivo.push.util.t.a("NotifyOpenClientTask", "open activity component error : local pkgName is " + this.f30794a.getPackageName() + "; but remote pkgName is " + uri2.getPackage());
+                if (!TextUtils.isEmpty(packageName) && !this.f30011a.getPackageName().equals(packageName)) {
+                    com.vivo.push.util.t.a("NotifyOpenClientTask", "open activity component error : local pkgName is " + this.f30011a.getPackageName() + "; but remote pkgName is " + uri2.getPackage());
                     return;
                 }
                 uri2.setSelector(null);
-                uri2.setPackage(this.f30794a.getPackageName());
+                uri2.setPackage(this.f30011a.getPackageName());
                 uri2.addFlags(335544320);
                 b(uri2, uPSNotificationMessageA.getParams());
-                ActivityInfo activityInfoResolveActivityInfo = uri2.resolveActivityInfo(this.f30794a.getPackageManager(), WXMediaMessage.THUMB_LENGTH_LIMIT);
+                ActivityInfo activityInfoResolveActivityInfo = uri2.resolveActivityInfo(this.f30011a.getPackageManager(), WXMediaMessage.THUMB_LENGTH_LIMIT);
                 if (activityInfoResolveActivityInfo != null && !activityInfoResolveActivityInfo.exported) {
                     com.vivo.push.util.t.a("NotifyOpenClientTask", "activity is not exported : " + activityInfoResolveActivityInfo.toString());
                 } else {
-                    this.f30794a.startActivity(uri2);
+                    this.f30011a.startActivity(uri2);
                     a(uPSNotificationMessageA);
                 }
             } catch (Exception e5) {

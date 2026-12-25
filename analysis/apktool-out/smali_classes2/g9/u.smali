@@ -1,377 +1,301 @@
-.class public final Lg9/u;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-# interfaces
-.implements Lhf/h;
+.class public final enum Lg9/u;
+.super Ljava/lang/Enum;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# instance fields
-.field public final synthetic a:I
+# static fields
+.field public static final enum a:Lg9/u;
 
-.field public final synthetic b:Lg9/A;
+.field public static final enum b:Lg9/u;
+
+.field public static final enum c:Lg9/u;
+
+.field public static final enum d:Lg9/u;
+
+.field public static final enum e:Lg9/u;
+
+.field public static final enum f:Lg9/u;
+
+.field public static final enum g:Lg9/u;
+
+.field public static final enum h:Lg9/u;
+
+.field public static final enum i:Lg9/u;
+
+.field public static final enum j:Lg9/u;
+
+.field public static final synthetic k:[Lg9/u;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lg9/A;I)V
-    .locals 0
+.method static constructor <clinit>()V
+    .locals 12
 
     .line 1
-    iput p2, p0, Lg9/u;->a:I
+    new-instance v0, Lg9/u;
 
     .line 2
     .line 3
-    iput-object p1, p0, Lg9/u;->b:Lg9/A;
+    const-string v1, "NONE"
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 v2, 0x0
 
     .line 6
-    .line 7
-    .line 8
-    return-void
-.end method
-
-
-# virtual methods
-.method public final b(Ljava/lang/Object;LCe/d;)Ljava/lang/Object;
-    .locals 3
-
-    .line 1
-    iget p2, p0, Lg9/u;->a:I
-
-    .line 2
-    .line 3
-    packed-switch p2, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    check-cast p1, Ljava/lang/Boolean;
+    invoke-direct {v0, v1, v2}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 7
     .line 8
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
-
     .line 9
+    sput-object v0, Lg9/u;->a:Lg9/u;
+
     .line 10
     .line 11
-    move-result p1
+    new-instance v1, Lg9/u;
 
     .line 12
-    const/4 p2, 0x0
-
     .line 13
-    if-nez p1, :cond_0
+    const-string v2, "NETWORK_SHOULD_BE_CHANGE"
 
     .line 14
     .line 15
-    iget-object p1, p0, Lg9/u;->b:Lg9/A;
+    const/4 v3, 0x1
 
     .line 16
-    .line 17
-    iget-object v0, p1, Lg9/A;->d:Lg9/J;
+    invoke-direct {v1, v2, v3}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 17
     .line 18
     .line 19
-    iget-boolean v0, v0, Lg9/J;->e:Z
+    sput-object v1, Lg9/u;->b:Lg9/u;
 
     .line 20
     .line 21
-    if-nez v0, :cond_1
+    new-instance v2, Lg9/u;
 
     .line 22
     .line 23
-    iget-object p1, p1, Lg9/A;->i:Lhf/Z;
+    const-string v3, "NETWORK_LOWER_SCREEN_FPS"
 
     .line 24
     .line 25
-    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    const/4 v4, 0x2
 
     .line 26
-    .line 27
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    invoke-direct {v2, v3, v4}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
+    .line 27
     .line 28
     .line 29
-    .line 30
-    invoke-virtual {p1, p2, v0}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
+    sput-object v2, Lg9/u;->c:Lg9/u;
 
+    .line 30
     .line 31
+    new-instance v3, Lg9/u;
+
     .line 32
     .line 33
-    goto :goto_0
+    const-string v4, "NETWORK_LOWER_SCREEN_CONFIG"
 
     .line 34
-    :cond_0
-    iget-object p1, p0, Lg9/u;->b:Lg9/A;
-
     .line 35
+    const/4 v5, 0x3
+
     .line 36
-    iget-object p1, p1, Lg9/A;->i:Lhf/Z;
+    invoke-direct {v3, v4, v5}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 37
     .line 38
-    invoke-virtual {p1}, Lhf/Z;->getValue()Ljava/lang/Object;
-
     .line 39
+    sput-object v3, Lg9/u;->d:Lg9/u;
+
     .line 40
     .line 41
-    move-result-object p1
+    new-instance v4, Lg9/u;
 
     .line 42
-    check-cast p1, Ljava/lang/Boolean;
-
     .line 43
+    const-string v5, "DEVICE_UPGRADE_DRIVER"
+
     .line 44
-    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
-
     .line 45
+    const/4 v6, 0x4
+
     .line 46
+    invoke-direct {v4, v5, v6}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 47
-    move-result p1
-
     .line 48
-    if-nez p1, :cond_1
-
     .line 49
+    sput-object v4, Lg9/u;->e:Lg9/u;
+
     .line 50
-    iget-object p1, p0, Lg9/u;->b:Lg9/A;
-
     .line 51
+    new-instance v5, Lg9/u;
+
     .line 52
-    iget-object p1, p1, Lg9/A;->g:Lhf/Z;
-
     .line 53
+    const-string v6, "DEVICE_CONTROLLED_RESOURCE_LIMIT"
+
     .line 54
-    invoke-virtual {p1}, Lhf/Z;->getValue()Ljava/lang/Object;
-
     .line 55
+    const/4 v7, 0x5
+
     .line 56
+    invoke-direct {v5, v6, v7}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
+
     .line 57
-    move-result-object p1
-
     .line 58
-    sget-object v0, Lkb/Z;->a:Lkb/Z;
-
     .line 59
+    sput-object v5, Lg9/u;->f:Lg9/u;
+
     .line 60
-    if-eq p1, v0, :cond_1
-
     .line 61
+    new-instance v6, Lg9/u;
+
     .line 62
-    iget-object p1, p0, Lg9/u;->b:Lg9/A;
-
     .line 63
-    .line 64
-    iget-object p1, p1, Lg9/A;->g:Lhf/Z;
+    const-string v7, "DEVICE_CONTROLLER_RESOURCE_LIMIT"
 
+    .line 64
     .line 65
+    const/4 v8, 0x6
+
     .line 66
-    sget-object v0, Lkb/Z;->b:Lkb/Z;
+    invoke-direct {v6, v7, v8}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 67
     .line 68
-    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
     .line 69
+    sput-object v6, Lg9/u;->g:Lg9/u;
+
     .line 70
     .line 71
-    invoke-virtual {p1, p2, v0}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
+    new-instance v7, Lg9/u;
 
     .line 72
     .line 73
-    .line 74
-    iget-object p1, p0, Lg9/u;->b:Lg9/A;
+    const-string v8, "DEVICE_LOWER_SCREEN_FPS"
 
+    .line 74
     .line 75
+    const/4 v9, 0x7
+
     .line 76
-    iput-object v0, p1, Lg9/A;->x:Lkb/Z;
+    invoke-direct {v7, v8, v9}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 77
     .line 78
-    :cond_1
-    :goto_0
-    sget-object p1, Lye/A;->a:Lye/A;
-
     .line 79
-    .line 80
-    return-object p1
+    sput-object v7, Lg9/u;->h:Lg9/u;
 
+    .line 80
     .line 81
-    :pswitch_0
-    iget-object p2, p0, Lg9/u;->b:Lg9/A;
+    new-instance v8, Lg9/u;
 
     .line 82
     .line 83
-    check-cast p1, Lfc/b;
+    const-string v9, "DEVICE_LOWER_SCREEN_QUALITY"
 
     .line 84
     .line 85
-    iget-boolean v0, p1, Lfc/b;->a:Z
+    const/16 v10, 0x8
 
     .line 86
     .line 87
-    if-eqz v0, :cond_4
+    invoke-direct {v8, v9, v10}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 88
     .line 89
-    iget-object p1, p1, Lfc/b;->b:Ljava/lang/String;
-
     .line 90
+    sput-object v8, Lg9/u;->i:Lg9/u;
+
     .line 91
-    iget-object v0, p2, Lg9/A;->e:Lhf/Z;
-
     .line 92
+    new-instance v9, Lg9/u;
+
     .line 93
-    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
     .line 94
-    .line 95
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    const-string v10, "DEVICE_LOWER_SCREEN_CONFIG"
 
+    .line 95
     .line 96
+    const/16 v11, 0x9
+
     .line 97
     .line 98
-    const/4 v2, 0x0
+    invoke-direct {v9, v10, v11}, Ljava/lang/Enum;-><init>(Ljava/lang/String;I)V
 
     .line 99
-    invoke-virtual {v0, v2, v1}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
-
     .line 100
     .line 101
+    sput-object v9, Lg9/u;->j:Lg9/u;
+
     .line 102
-    iget-object v0, p2, Lg9/A;->i:Lhf/Z;
-
     .line 103
-    .line 104
-    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+    filled-new-array/range {v0 .. v9}, [Lg9/u;
 
+    .line 104
     .line 105
     .line 106
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    move-result-object v0
 
     .line 107
+    sput-object v0, Lg9/u;->k:[Lg9/u;
+
     .line 108
     .line 109
-    invoke-virtual {v0, v2, v1}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0}, LF/h;->t([Ljava/lang/Enum;)LHe/b;
 
     .line 110
     .line 111
     .line 112
-    iget-object v0, p2, Lg9/A;->g:Lhf/Z;
+    return-void
+.end method
 
-    .line 113
-    .line 114
-    sget-object v1, Lkb/Z;->a:Lkb/Z;
+.method public static valueOf(Ljava/lang/String;)Lg9/u;
+    .locals 1
 
-    .line 115
-    .line 116
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 1
+    const-class v0, Lg9/u;
 
-    .line 117
-    .line 118
-    .line 119
-    invoke-virtual {v0, v2, v1}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
+    .line 2
+    .line 3
+    invoke-static {v0, p0}, Ljava/lang/Enum;->valueOf(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;
 
-    .line 120
-    .line 121
-    .line 122
-    new-instance v0, LOc/p;
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
 
-    .line 123
-    .line 124
-    iget-object p2, p2, Lg9/A;->d:Lg9/J;
+    .line 7
+    check-cast p0, Lg9/u;
 
-    .line 125
-    .line 126
-    iget-object p2, p2, Lg9/J;->j:Lhf/I;
+    .line 8
+    .line 9
+    return-object p0
+.end method
 
-    .line 127
-    .line 128
-    iget-object p2, p2, Lhf/I;->a:Lhf/X;
+.method public static values()[Lg9/u;
+    .locals 1
 
-    .line 129
-    .line 130
-    invoke-interface {p2}, Lhf/X;->getValue()Ljava/lang/Object;
+    .line 1
+    sget-object v0, Lg9/u;->k:[Lg9/u;
 
-    .line 131
-    .line 132
-    .line 133
-    move-result-object p2
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Object;->clone()Ljava/lang/Object;
 
-    .line 134
-    check-cast p2, Ljava/lang/Boolean;
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
 
-    .line 135
-    .line 136
-    invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
+    .line 7
+    check-cast v0, [Lg9/u;
 
-    .line 137
-    .line 138
-    .line 139
-    move-result p2
-
-    .line 140
-    if-eqz p2, :cond_2
-
-    .line 141
-    .line 142
-    const-string p2, "landscape"
-
-    .line 143
-    .line 144
-    goto :goto_1
-
-    .line 145
-    :cond_2
-    const-string p2, "portrait"
-
-    .line 146
-    .line 147
-    :goto_1
-    if-nez p1, :cond_3
-
-    .line 148
-    .line 149
-    const-string p1, ""
-
-    .line 150
-    .line 151
-    :cond_3
-    invoke-direct {v0, p2, p1}, LOc/p;-><init>(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 152
-    .line 153
-    .line 154
-    invoke-virtual {v0}, LOc/l;->a()V
-
-    .line 155
-    .line 156
-    .line 157
-    goto :goto_2
-
-    .line 158
-    :cond_4
-    invoke-virtual {p2}, Lg9/A;->s()V
-
-    .line 159
-    .line 160
-    .line 161
-    :goto_2
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 162
-    .line 163
-    return-object p1
-
-    .line 164
-    nop
-
-    .line 165
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
+    .line 8
+    .line 9
+    return-object v0
 .end method

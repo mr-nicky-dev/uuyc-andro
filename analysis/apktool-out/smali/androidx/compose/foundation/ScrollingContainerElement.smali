@@ -1,6 +1,6 @@
 .class final Landroidx/compose/foundation/ScrollingContainerElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -12,9 +12,9 @@
 
 
 # instance fields
-.field public final b:Le0/s0;
+.field public final b:Le0/r0;
 
-.field public final c:Le0/b0;
+.field public final c:Le0/a0;
 
 .field public final d:Z
 
@@ -30,7 +30,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lc0/i;Le0/c;Le0/M;Le0/b0;Le0/s0;Lg0/i;ZZ)V
+.method public constructor <init>(Lc0/i;Le0/c;Le0/M;Le0/a0;Le0/r0;Lg0/i;ZZ)V
     .locals 0
 
     .line 1
@@ -39,11 +39,11 @@
     .line 2
     .line 3
     .line 4
-    iput-object p5, p0, Landroidx/compose/foundation/ScrollingContainerElement;->b:Le0/s0;
+    iput-object p5, p0, Landroidx/compose/foundation/ScrollingContainerElement;->b:Le0/r0;
 
     .line 5
     .line 6
-    iput-object p4, p0, Landroidx/compose/foundation/ScrollingContainerElement;->c:Le0/b0;
+    iput-object p4, p0, Landroidx/compose/foundation/ScrollingContainerElement;->c:Le0/a0;
 
     .line 7
     .line 8
@@ -80,7 +80,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Lc0/q0;
+    new-instance v0, Lc0/n0;
 
     .line 2
     .line 3
@@ -89,19 +89,19 @@
     .line 4
     .line 5
     .line 6
-    iget-object v1, p0, Landroidx/compose/foundation/ScrollingContainerElement;->b:Le0/s0;
+    iget-object v1, p0, Landroidx/compose/foundation/ScrollingContainerElement;->b:Le0/r0;
 
     .line 7
     .line 8
-    iput-object v1, v0, Lc0/q0;->q:Le0/s0;
+    iput-object v1, v0, Lc0/n0;->q:Le0/r0;
 
     .line 9
     .line 10
-    iget-object v1, p0, Landroidx/compose/foundation/ScrollingContainerElement;->c:Le0/b0;
+    iget-object v1, p0, Landroidx/compose/foundation/ScrollingContainerElement;->c:Le0/a0;
 
     .line 11
     .line 12
-    iput-object v1, v0, Lc0/q0;->r:Le0/b0;
+    iput-object v1, v0, Lc0/n0;->r:Le0/a0;
 
     .line 13
     .line 14
@@ -109,7 +109,7 @@
 
     .line 15
     .line 16
-    iput-boolean v1, v0, Lc0/q0;->s:Z
+    iput-boolean v1, v0, Lc0/n0;->s:Z
 
     .line 17
     .line 18
@@ -117,7 +117,7 @@
 
     .line 19
     .line 20
-    iput-object v1, v0, Lc0/q0;->t:Le0/M;
+    iput-object v1, v0, Lc0/n0;->t:Le0/M;
 
     .line 21
     .line 22
@@ -125,7 +125,7 @@
 
     .line 23
     .line 24
-    iput-object v1, v0, Lc0/q0;->u:Lg0/i;
+    iput-object v1, v0, Lc0/n0;->u:Lg0/i;
 
     .line 25
     .line 26
@@ -133,7 +133,7 @@
 
     .line 27
     .line 28
-    iput-object v1, v0, Lc0/q0;->v:Le0/c;
+    iput-object v1, v0, Lc0/n0;->v:Le0/c;
 
     .line 29
     .line 30
@@ -141,7 +141,7 @@
 
     .line 31
     .line 32
-    iput-boolean v1, v0, Lc0/q0;->w:Z
+    iput-boolean v1, v0, Lc0/n0;->w:Z
 
     .line 33
     .line 34
@@ -149,7 +149,7 @@
 
     .line 35
     .line 36
-    iput-object v1, v0, Lc0/q0;->x:Lc0/i;
+    iput-object v1, v0, Lc0/n0;->x:Lc0/i;
 
     .line 37
     .line 38
@@ -196,15 +196,15 @@
 
     .line 16
     .line 17
-    iget-object v0, p0, Landroidx/compose/foundation/ScrollingContainerElement;->b:Le0/s0;
+    iget-object v0, p0, Landroidx/compose/foundation/ScrollingContainerElement;->b:Le0/r0;
 
     .line 18
     .line 19
-    iget-object v1, p1, Landroidx/compose/foundation/ScrollingContainerElement;->b:Le0/s0;
+    iget-object v1, p1, Landroidx/compose/foundation/ScrollingContainerElement;->b:Le0/r0;
 
     .line 20
     .line 21
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 22
     .line 23
@@ -220,11 +220,11 @@
 
     .line 28
     :cond_2
-    iget-object v0, p0, Landroidx/compose/foundation/ScrollingContainerElement;->c:Le0/b0;
+    iget-object v0, p0, Landroidx/compose/foundation/ScrollingContainerElement;->c:Le0/a0;
 
     .line 29
     .line 30
-    iget-object v1, p1, Landroidx/compose/foundation/ScrollingContainerElement;->c:Le0/b0;
+    iget-object v1, p1, Landroidx/compose/foundation/ScrollingContainerElement;->c:Le0/a0;
 
     .line 31
     .line 32
@@ -260,7 +260,7 @@
 
     .line 45
     .line 46
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 47
     .line 48
@@ -284,7 +284,7 @@
 
     .line 56
     .line 57
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 58
     .line 59
@@ -308,7 +308,7 @@
 
     .line 67
     .line 68
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 69
     .line 70
@@ -348,7 +348,7 @@
 
     .line 85
     .line 86
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 87
     .line 88
@@ -383,7 +383,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/foundation/ScrollingContainerElement;->b:Le0/s0;
+    iget-object v0, p0, Landroidx/compose/foundation/ScrollingContainerElement;->b:Le0/r0;
 
     .line 2
     .line 3
@@ -402,7 +402,7 @@
     mul-int/2addr v0, v1
 
     .line 10
-    iget-object v2, p0, Landroidx/compose/foundation/ScrollingContainerElement;->c:Le0/b0;
+    iget-object v2, p0, Landroidx/compose/foundation/ScrollingContainerElement;->c:Le0/a0;
 
     .line 11
     .line 12
@@ -575,7 +575,7 @@
     move-object v0, p1
 
     .line 2
-    check-cast v0, Lc0/q0;
+    check-cast v0, Lc0/n0;
 
     .line 3
     .line 4
@@ -595,11 +595,11 @@
 
     .line 11
     .line 12
-    iget-object v4, p0, Landroidx/compose/foundation/ScrollingContainerElement;->c:Le0/b0;
+    iget-object v4, p0, Landroidx/compose/foundation/ScrollingContainerElement;->c:Le0/a0;
 
     .line 13
     .line 14
-    iget-object v5, p0, Landroidx/compose/foundation/ScrollingContainerElement;->b:Le0/s0;
+    iget-object v5, p0, Landroidx/compose/foundation/ScrollingContainerElement;->b:Le0/r0;
 
     .line 15
     .line 16
@@ -611,7 +611,7 @@
 
     .line 19
     .line 20
-    invoke-virtual/range {v0 .. v8}, Lc0/q0;->X0(Lc0/i;Le0/c;Le0/M;Le0/b0;Le0/s0;Lg0/i;ZZ)V
+    invoke-virtual/range {v0 .. v8}, Lc0/n0;->X0(Lc0/i;Le0/c;Le0/M;Le0/a0;Le0/r0;Lg0/i;ZZ)V
 
     .line 21
     .line 22

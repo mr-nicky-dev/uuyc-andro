@@ -1,5 +1,6 @@
 package com.huawei.hms.adapter;
 
+import Z.AbstractC0945a;
 import android.app.Activity;
 import android.app.PendingIntent;
 import android.content.Context;
@@ -35,67 +36,67 @@ import com.huawei.hms.utils.IntentUtil;
 import com.huawei.hms.utils.JsonUtil;
 import com.huawei.hms.utils.ResolutionFlagUtil;
 import com.huawei.hms.utils.Util;
+import com.meizu.cloud.pushsdk.handler.e;
 import java.lang.ref.WeakReference;
 import java.sql.Timestamp;
 import java.util.Map;
 import java.util.concurrent.atomic.AtomicBoolean;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class BaseAdapter {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private WeakReference<ApiClient> f25570a;
+    private WeakReference<ApiClient> f24802a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private WeakReference<Activity> f25571b;
+    private WeakReference<Activity> f24803b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private BaseCallBack f25572c;
+    private BaseCallBack f24804c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private String f25573d;
+    private String f24805d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private String f25574e;
+    private String f24806e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private Parcelable f25575f;
+    private Parcelable f24807f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private BaseCallBack f25576g;
+    private BaseCallBack f24808g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private String f25577h;
+    private String f24809h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private Context f25578i;
+    private Context f24810i;
     private RequestHeader j = new RequestHeader();
     private ResponseHeader k = new ResponseHeader();
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private SystemObserver f25579l;
+    private SystemObserver f24811l;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface BaseCallBack {
         void onComplete(String str, String str2, Parcelable parcelable);
 
         void onError(String str);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class BaseRequestResultCallback implements ResultCallback<ResolveResult<CoreBaseResponse>> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private AtomicBoolean f25583a = new AtomicBoolean(true);
+        private AtomicBoolean f24815a = new AtomicBoolean(true);
 
         public BaseRequestResultCallback() {
         }
 
-        private void a(String str, BaseCallBack baseCallBack, CoreBaseResponse coreBaseResponse, int i10) {
+        private void a(String str, BaseCallBack baseCallBack, CoreBaseResponse coreBaseResponse, int i7) {
             if (!CommonCode.Resolution.HAS_RESOLUTION_FROM_APK.equals(str)) {
                 if (!"installHMS".equals(str)) {
                     BaseAdapter.this.a(baseCallBack, coreBaseResponse);
@@ -115,7 +116,7 @@ public class BaseAdapter {
             }
             PendingIntent pendingIntent = coreBaseResponse.getPendingIntent();
             if (pendingIntent != null) {
-                if (Util.isAvailableLibExist(BaseAdapter.this.f25578i)) {
+                if (Util.isAvailableLibExist(BaseAdapter.this.f24810i)) {
                     BaseAdapter.this.a(activityC, pendingIntent, coreBaseResponse);
                     return;
                 } else {
@@ -125,7 +126,7 @@ public class BaseAdapter {
             }
             Intent intent = coreBaseResponse.getIntent();
             if (intent != null) {
-                if (Util.isAvailableLibExist(BaseAdapter.this.f25578i)) {
+                if (Util.isAvailableLibExist(BaseAdapter.this.f24810i)) {
                     BaseAdapter.this.a(activityC, intent, coreBaseResponse);
                     return;
                 } else {
@@ -133,7 +134,7 @@ public class BaseAdapter {
                     return;
                 }
             }
-            if (i10 == 2) {
+            if (i7 == 2) {
                 BaseAdapter baseAdapter = BaseAdapter.this;
                 baseCallBack.onError(baseAdapter.b(baseAdapter.k.getErrorCode()));
             } else {
@@ -167,9 +168,9 @@ public class BaseAdapter {
                 return;
             }
             JsonUtil.jsonToEntity(value.getJsonHeader(), BaseAdapter.this.k);
-            if (this.f25583a.compareAndSet(true, false)) {
+            if (this.f24815a.compareAndSet(true, false)) {
                 BaseAdapter baseAdapter = BaseAdapter.this;
-                baseAdapter.a(baseAdapter.f25578i, BaseAdapter.this.k);
+                baseAdapter.a(baseAdapter.f24810i, BaseAdapter.this.k);
             }
             String resolution = BaseAdapter.this.k.getResolution();
             int statusCode = BaseAdapter.this.k.getStatusCode();
@@ -178,7 +179,7 @@ public class BaseAdapter {
         }
 
         private void a(final BaseCallBack baseCallBack, CoreBaseResponse coreBaseResponse) {
-            if (Util.isAvailableLibExist(BaseAdapter.this.f25578i)) {
+            if (Util.isAvailableLibExist(BaseAdapter.this.f24810i)) {
                 Activity activityC = BaseAdapter.this.c();
                 if (activityC != null && !activityC.isFinishing()) {
                     HMSLog.i("BaseAdapter", "start handleSolutionForHMS");
@@ -186,13 +187,13 @@ public class BaseAdapter {
                     availableAdapter.setCalledBySolutionInstallHms(true);
                     availableAdapter.startResolution(activityC, new AvailableAdapter.AvailableCallBack() { // from class: com.huawei.hms.adapter.BaseAdapter.BaseRequestResultCallback.1
                         @Override // com.huawei.hms.adapter.AvailableAdapter.AvailableCallBack
-                        public void onComplete(int i10) {
-                            c0.n(i10, "complete handleSolutionForHMS, result: ", "BaseAdapter");
-                            if (i10 != 0) {
+                        public void onComplete(int i7) {
+                            AbstractC0945a.s(i7, "complete handleSolutionForHMS, result: ", "BaseAdapter");
+                            if (i7 != 0) {
                                 BaseAdapter baseAdapter = BaseAdapter.this;
-                                baseCallBack.onError(baseAdapter.a(i10, baseAdapter.a(i10)).toJson());
+                                baseCallBack.onError(baseAdapter.a(i7, baseAdapter.a(i7)).toJson());
                             } else {
-                                HMSPackageManager.getInstance(BaseAdapter.this.f25578i).resetMultiServiceState();
+                                HMSPackageManager.getInstance(BaseAdapter.this.f24810i).resetMultiServiceState();
                                 BaseAdapter baseAdapter2 = BaseAdapter.this;
                                 baseCallBack.onError(baseAdapter2.a(11, baseAdapter2.a(11)).toJson());
                                 BaseAdapter.this.i();
@@ -203,9 +204,9 @@ public class BaseAdapter {
                 }
                 HMSLog.e("BaseAdapter", "activity is null");
                 try {
-                    if (BaseAdapter.this.f25578i != null && AvailableUtil.isInstallerLibExist(BaseAdapter.this.f25578i)) {
+                    if (BaseAdapter.this.f24810i != null && AvailableUtil.isInstallerLibExist(BaseAdapter.this.f24810i)) {
                         HMSLog.i("BaseAdapter", "pass installHMS intent");
-                        Intent intentStartBridgeActivity = BridgeActivity.getIntentStartBridgeActivity(BaseAdapter.this.f25578i, UpdateAdapter.class.getName());
+                        Intent intentStartBridgeActivity = BridgeActivity.getIntentStartBridgeActivity(BaseAdapter.this.f24810i, UpdateAdapter.class.getName());
                         intentStartBridgeActivity.putExtra(com.huawei.hms.adapter.internal.CommonCode.MapKey.UPDATE_VERSION, ExceptionCode.CRASH_EXCEPTION);
                         intentStartBridgeActivity.putExtra("installHMS", "installHMS");
                         coreBaseResponse.setIntent(intentStartBridgeActivity);
@@ -226,7 +227,7 @@ public class BaseAdapter {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a extends PendingResultImpl<ResolveResult<CoreBaseResponse>, CoreBaseResponse> {
         public a(ApiClient apiClient, String str, IMessageEntity iMessageEntity) {
             super(apiClient, str, iMessageEntity);
@@ -242,17 +243,17 @@ public class BaseAdapter {
     }
 
     public BaseAdapter(ApiClient apiClient) {
-        this.f25570a = new WeakReference<>(apiClient);
+        this.f24802a = new WeakReference<>(apiClient);
         if (apiClient == null) {
             HMSLog.w("BaseAdapter", "BaseAdapter constructor client is null");
             return;
         }
-        this.f25578i = apiClient.getContext().getApplicationContext();
-        HMSLog.i("BaseAdapter", "In constructor, WeakReference is " + this.f25570a);
+        this.f24810i = apiClient.getContext().getApplicationContext();
+        HMSLog.i("BaseAdapter", "In constructor, WeakReference is " + this.f24802a);
     }
 
     private void h() {
-        if (this.f25573d == null || this.f25576g == null) {
+        if (this.f24805d == null || this.f24808g == null) {
             return;
         }
         this.k = null;
@@ -262,14 +263,14 @@ public class BaseAdapter {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void i() {
-        if (this.f25578i == null) {
+        if (this.f24810i == null) {
             HMSLog.e("BaseAdapter", "sendBroadcastAfterResolutionHms, context is null");
             return;
         }
         Intent intent = new Intent("com.huawei.hms.core.action.SESSION_INVALID");
         try {
-            intent.setPackage(this.f25578i.getPackageName());
-            this.f25578i.sendBroadcast(intent);
+            intent.setPackage(this.f24810i.getPackageName());
+            this.f24810i.sendBroadcast(intent);
         } catch (IllegalArgumentException unused) {
             HMSLog.e("BaseAdapter", "IllegalArgumentException when sendBroadcastAfterResolutionHms intent.setPackage");
         }
@@ -277,12 +278,12 @@ public class BaseAdapter {
 
     public void baseRequest(String str, String str2, Parcelable parcelable, BaseCallBack baseCallBack) {
         a(str, str2, parcelable, baseCallBack);
-        if (this.f25570a == null) {
+        if (this.f24802a == null) {
             HMSLog.e("BaseAdapter", "client is null");
             baseCallBack.onError(b(-2));
             return;
         }
-        this.f25572c = baseCallBack;
+        this.f24804c = baseCallBack;
         JsonUtil.jsonToEntity(str, this.j);
         CoreBaseRequest coreBaseRequest = new CoreBaseRequest();
         coreBaseRequest.setJsonObject(str2);
@@ -295,35 +296,35 @@ public class BaseAdapter {
             return;
         }
         String transactionId = this.j.getTransactionId();
-        this.f25577h = transactionId;
+        this.f24809h = transactionId;
         if (TextUtils.isEmpty(transactionId)) {
             HMSLog.e("BaseAdapter", "get transactionId null");
             baseCallBack.onError(b(-6));
             return;
         }
-        StringBuilder sbK = c0.k("in baseRequest + uri is :", apiName, ", transactionId is : ");
-        sbK.append(this.f25577h);
-        HMSLog.i("BaseAdapter", sbK.toString());
-        a(this.f25578i, this.j);
-        a(this.f25570a.get(), apiName, coreBaseRequest).setResultCallback(new BaseRequestResultCallback());
+        StringBuilder sbJ = e.j("in baseRequest + uri is :", apiName, ", transactionId is : ");
+        sbJ.append(this.f24809h);
+        HMSLog.i("BaseAdapter", sbJ.toString());
+        a(this.f24810i, this.j);
+        a(this.f24802a.get(), apiName, coreBaseRequest).setResultCallback(new BaseRequestResultCallback());
     }
 
     private String d() {
-        return this.f25573d;
+        return this.f24805d;
     }
 
     private String e() {
-        return this.f25574e;
+        return this.f24806e;
     }
 
     private Parcelable f() {
-        return this.f25575f;
+        return this.f24807f;
     }
 
     private void g() {
-        this.f25579l = new SystemObserver() { // from class: com.huawei.hms.adapter.BaseAdapter.2
+        this.f24811l = new SystemObserver() { // from class: com.huawei.hms.adapter.BaseAdapter.2
             @Override // com.huawei.hms.adapter.sysobs.SystemObserver
-            public boolean onNoticeResult(int i10) {
+            public boolean onNoticeResult(int i7) {
                 return false;
             }
 
@@ -339,7 +340,7 @@ public class BaseAdapter {
                     baseCallBackB.onError(BaseAdapter.this.b(-6));
                     return true;
                 }
-                if (!str.equals(BaseAdapter.this.f25577h)) {
+                if (!str.equals(BaseAdapter.this.f24809h)) {
                     return false;
                 }
                 HMSLog.i("BaseAdapter", "onSolutionResult + id is :".concat(str));
@@ -352,7 +353,7 @@ public class BaseAdapter {
                     HMSLog.e("BaseAdapter", "onSolutionResult but data is null");
                     String strB = BaseAdapter.this.b(-7);
                     BaseAdapter baseAdapter = BaseAdapter.this;
-                    baseAdapter.a(baseAdapter.f25578i, BaseAdapter.this.k, 0L);
+                    baseAdapter.a(baseAdapter.f24810i, BaseAdapter.this.k, 0L);
                     baseCallBackB2.onError(strB);
                     return true;
                 }
@@ -365,7 +366,7 @@ public class BaseAdapter {
             }
 
             @Override // com.huawei.hms.adapter.sysobs.SystemObserver
-            public boolean onUpdateResult(int i10) {
+            public boolean onUpdateResult(int i7) {
                 return false;
             }
         };
@@ -373,22 +374,22 @@ public class BaseAdapter {
 
     /* JADX INFO: Access modifiers changed from: private */
     public Activity c() {
-        if (this.f25571b == null) {
-            HMSLog.i("BaseAdapter", "activityWeakReference is " + this.f25571b);
+        if (this.f24803b == null) {
+            HMSLog.i("BaseAdapter", "activityWeakReference is " + this.f24803b);
             return null;
         }
-        ApiClient apiClient = this.f25570a.get();
+        ApiClient apiClient = this.f24802a.get();
         if (apiClient == null) {
             HMSLog.i("BaseAdapter", "tmpApi is null");
             return null;
         }
-        HMSLog.i("BaseAdapter", "activityWeakReference has " + this.f25571b.get());
-        return Util.getActiveActivity(this.f25571b.get(), apiClient.getContext());
+        HMSLog.i("BaseAdapter", "activityWeakReference has " + this.f24803b.get());
+        return Util.getActiveActivity(this.f24803b.get(), apiClient.getContext());
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public BaseCallBack b() {
-        BaseCallBack baseCallBack = this.f25572c;
+        BaseCallBack baseCallBack = this.f24804c;
         if (baseCallBack != null) {
             return baseCallBack;
         }
@@ -405,28 +406,28 @@ public class BaseAdapter {
     }
 
     public BaseAdapter(ApiClient apiClient, Activity activity) {
-        this.f25570a = new WeakReference<>(apiClient);
-        this.f25571b = new WeakReference<>(activity);
+        this.f24802a = new WeakReference<>(apiClient);
+        this.f24803b = new WeakReference<>(activity);
         if (activity == null) {
             HMSLog.w("BaseAdapter", "BaseAdapter constructor activity is null");
             return;
         }
-        this.f25578i = activity.getApplicationContext();
-        HMSLog.i("BaseAdapter", "In constructor, activityWeakReference is " + this.f25571b + ", activity is " + this.f25571b.get());
+        this.f24810i = activity.getApplicationContext();
+        HMSLog.i("BaseAdapter", "In constructor, activityWeakReference is " + this.f24803b + ", activity is " + this.f24803b.get());
     }
 
     private PendingResult<ResolveResult<CoreBaseResponse>> a(ApiClient apiClient, String str, CoreBaseRequest coreBaseRequest) {
         return new a(apiClient, str, coreBaseRequest);
     }
 
-    private void c(int i10) {
+    private void c(int i7) {
         this.k.setTransactionId(this.j.getTransactionId());
         this.k.setAppID(this.j.getAppID());
         this.k.setApiName(this.j.getApiName());
         this.k.setSrvName(this.j.getSrvName());
         this.k.setPkgName(this.j.getPkgName());
         this.k.setStatusCode(1);
-        this.k.setErrorCode(i10);
+        this.k.setErrorCode(i7);
         this.k.setErrorReason("Core error");
     }
 
@@ -447,13 +448,13 @@ public class BaseAdapter {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public String b(int i10) {
-        c(i10);
+    public String b(int i7) {
+        c(i7);
         return this.k.toJson();
     }
 
     private void b(String str) {
-        this.f25574e = str;
+        this.f24806e = str;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -462,7 +463,7 @@ public class BaseAdapter {
             return false;
         }
         int intExtra = intent.getIntExtra(KpmsConstant.KIT_UPDATE_RESULT, 0);
-        c0.n(intExtra, "kit_update_result is ", "BaseAdapter");
+        AbstractC0945a.s(intExtra, "kit_update_result is ", "BaseAdapter");
         if (intExtra == 1) {
             HMSLog.e("BaseAdapter", "kit update success,replay request");
             h();
@@ -478,12 +479,12 @@ public class BaseAdapter {
         HMSLog.i("BaseAdapter", "startResolution");
         RequestHeader requestHeader = this.j;
         if (requestHeader != null) {
-            b(this.f25578i, requestHeader);
+            b(this.f24810i, requestHeader);
         }
-        if (this.f25579l == null) {
+        if (this.f24811l == null) {
             g();
         }
-        SystemManager.getSystemNotifier().registerObserver(this.f25579l);
+        SystemManager.getSystemNotifier().registerObserver(this.f24811l);
         if (Build.VERSION.SDK_INT >= 29) {
             a(coreBaseResponse);
         }
@@ -491,10 +492,10 @@ public class BaseAdapter {
         Bundle bundle = new Bundle();
         bundle.putParcelable(com.huawei.hms.adapter.internal.CommonCode.MapKey.HAS_RESOLUTION, parcelable);
         intentStartBridgeActivity.putExtras(bundle);
-        intentStartBridgeActivity.putExtra(com.huawei.hms.adapter.internal.CommonCode.MapKey.TRANSACTION_ID, this.f25577h);
+        intentStartBridgeActivity.putExtra(com.huawei.hms.adapter.internal.CommonCode.MapKey.TRANSACTION_ID, this.f24809h);
         long time = new Timestamp(System.currentTimeMillis()).getTime();
         intentStartBridgeActivity.putExtra(com.huawei.hms.adapter.internal.CommonCode.MapKey.RESOLUTION_FLAG, time);
-        ResolutionFlagUtil.getInstance().saveResolutionFlag(this.f25577h, time);
+        ResolutionFlagUtil.getInstance().saveResolutionFlag(this.f24809h, time);
         activity.startActivity(intentStartBridgeActivity);
     }
 
@@ -520,22 +521,22 @@ public class BaseAdapter {
             int iIntValue = ((Integer) infoFromJsonobject).intValue();
             b(((Integer) infoFromJsonobject2).intValue());
             this.k.setStatusCode(iIntValue);
-            a(this.f25578i, this.k, jLongValue);
+            a(this.f24810i, this.k, jLongValue);
         } else {
             b(-8);
-            a(this.f25578i, this.k, jLongValue);
+            a(this.f24810i, this.k, jLongValue);
         }
         baseCallBack.onComplete(stringExtra, stringExtra2, null);
     }
 
     private void a(final CoreBaseResponse coreBaseResponse) {
         HMSLog.i("BaseAdapter", "postResolutionTimeoutHandle");
-        ApkResolutionFailedManager.getInstance().postTask(this.f25577h, new Runnable() { // from class: com.huawei.hms.adapter.BaseAdapter.1
+        ApkResolutionFailedManager.getInstance().postTask(this.f24809h, new Runnable() { // from class: com.huawei.hms.adapter.BaseAdapter.1
             @Override // java.lang.Runnable
             public void run() {
                 HMSLog.i("BaseAdapter", "postResolutionTimeoutHandle handle");
-                SystemManager.getSystemNotifier().unRegisterObserver(BaseAdapter.this.f25579l);
-                ApkResolutionFailedManager.getInstance().removeValueOnly(BaseAdapter.this.f25577h);
+                SystemManager.getSystemNotifier().unRegisterObserver(BaseAdapter.this.f24811l);
+                ApkResolutionFailedManager.getInstance().removeValueOnly(BaseAdapter.this.f24809h);
                 BaseCallBack baseCallBackB = BaseAdapter.this.b();
                 if (baseCallBackB == null) {
                     HMSLog.e("BaseAdapter", "timeoutRunnable callBack is null");
@@ -576,18 +577,18 @@ public class BaseAdapter {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public ResponseWrap a(int i10, String str) {
-        c(i10);
+    public ResponseWrap a(int i7, String str) {
+        c(i7);
         ResponseWrap responseWrap = new ResponseWrap(this.k);
         responseWrap.setBody(str);
         return responseWrap;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public String a(int i10) {
+    public String a(int i7) {
         JSONObject jSONObject = new JSONObject();
         try {
-            jSONObject.put("errorCode", i10);
+            jSONObject.put("errorCode", i7);
         } catch (JSONException e5) {
             HMSLog.e("BaseAdapter", "buildBodyStr failed: " + e5.getMessage());
         }
@@ -595,19 +596,19 @@ public class BaseAdapter {
     }
 
     private void a(String str) {
-        this.f25573d = str;
+        this.f24805d = str;
     }
 
     private void a(Parcelable parcelable) {
-        this.f25575f = parcelable;
+        this.f24807f = parcelable;
     }
 
     private BaseCallBack a() {
-        return this.f25576g;
+        return this.f24808g;
     }
 
     private void a(BaseCallBack baseCallBack) {
-        this.f25576g = baseCallBack;
+        this.f24808g = baseCallBack;
     }
 
     private void a(String str, String str2, Parcelable parcelable, BaseCallBack baseCallBack) {
@@ -628,7 +629,7 @@ public class BaseAdapter {
             h();
             return true;
         }
-        c0.n(intExtra, "privacy_statement_confirm_result rejected: ", "BaseAdapter");
+        AbstractC0945a.s(intExtra, "privacy_statement_confirm_result rejected: ", "BaseAdapter");
         baseCallBack.onError(a(com.huawei.hms.adapter.internal.CommonCode.BusInterceptor.PRIVACY_CNCEL_ERROR_CODE, a(com.huawei.hms.adapter.internal.CommonCode.BusInterceptor.PRIVACY_CNCEL_ERROR_CODE)).toJson());
         return true;
     }

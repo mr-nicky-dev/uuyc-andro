@@ -14,7 +14,7 @@ import com.netease.pushservice.PushService;
 import com.netease.pushservice.PushServiceHelper;
 import com.netease.pushservice.PushServiceReceiver;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class PushManager {
     private static final String TAG = "NGPush_PushManager_inner";
@@ -156,13 +156,13 @@ public final class PushManager {
         PushSetting.setRegistrationID(context, str, str2);
     }
 
-    public boolean setRepeatProtectInterval(Context context, int i10) {
-        PushLog.i(TAG, "setRepeatProtectInterval, ctx:" + context + ", interval:" + i10);
-        PushSetting.setRepeatProtectInterval(context, i10);
+    public boolean setRepeatProtectInterval(Context context, int i7) {
+        PushLog.i(TAG, "setRepeatProtectInterval, ctx:" + context + ", interval:" + i7);
+        PushSetting.setRepeatProtectInterval(context, i7);
         Intent intentCreateMethodIntent = PushServiceHelper.createMethodIntent();
         intentCreateMethodIntent.putExtra("method", PushConstantsImpl.SERVICE_METHOD_REPEATPROTECT_INTERVAL);
         intentCreateMethodIntent.putExtra("package", context.getPackageName());
-        intentCreateMethodIntent.putExtra(PushConstantsImpl.INTENT_NO_REPEAT_INTERVAL_NAME, i10);
+        intentCreateMethodIntent.putExtra(PushConstantsImpl.INTENT_NO_REPEAT_INTERVAL_NAME, i7);
         intentCreateMethodIntent.setPackage(PushSetting.getCurPkg(context));
         context.sendBroadcast(intentCreateMethodIntent, context.getPackageName() + ".permission.ngpush");
         return true;

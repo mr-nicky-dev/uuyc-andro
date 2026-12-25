@@ -1,70 +1,29 @@
 .class public abstract Lv2/I;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method public static a(Landroid/view/View;)Lv2/t0;
-    .locals 2
+.method public static a(Landroid/view/View;)I
+    .locals 0
 
     .line 1
-    invoke-virtual {p0}, Landroid/view/View;->getRootWindowInsets()Landroid/view/WindowInsets;
+    invoke-virtual {p0}, Landroid/view/View;->getImportantForAutofill()I
 
     .line 2
     .line 3
     .line 4
-    move-result-object v0
+    move-result p0
 
     .line 5
-    const/4 v1, 0x0
-
-    .line 6
-    if-nez v0, :cond_0
-
-    .line 7
-    .line 8
-    return-object v1
-
-    .line 9
-    :cond_0
-    invoke-static {v1, v0}, Lv2/t0;->g(Landroid/view/View;Landroid/view/WindowInsets;)Lv2/t0;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object v0
-
-    .line 13
-    iget-object v1, v0, Lv2/t0;->a:Lv2/q0;
-
-    .line 14
-    .line 15
-    invoke-virtual {v1, v0}, Lv2/q0;->t(Lv2/t0;)V
-
-    .line 16
-    .line 17
-    .line 18
-    invoke-virtual {p0}, Landroid/view/View;->getRootView()Landroid/view/View;
-
-    .line 19
-    .line 20
-    .line 21
-    move-result-object p0
-
-    .line 22
-    invoke-virtual {v1, p0}, Lv2/q0;->d(Landroid/view/View;)V
-
-    .line 23
-    .line 24
-    .line 25
-    return-object v0
+    return p0
 .end method
 
-.method public static b(Landroid/view/View;II)V
+.method public static b(Landroid/view/View;I)V
     .locals 0
 
     .line 1
-    invoke-virtual {p0, p1, p2}, Landroid/view/View;->setScrollIndicators(II)V
+    invoke-virtual {p0, p1}, Landroid/view/View;->setImportantForAutofill(I)V
 
     .line 2
     .line 3

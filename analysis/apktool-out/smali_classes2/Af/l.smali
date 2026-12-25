@@ -1,14 +1,20 @@
 .class public final LAf/l;
-.super LAf/Z;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LAf/m;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
+.field public static final b:LAf/l;
+
+.field public static final c:LAf/l;
+
 .field public static final d:LAf/l;
+
+.field public static final e:LAf/l;
 
 
 # direct methods
-.method static constructor <clinit>()V
+.method static synthetic constructor <clinit>()V
     .locals 2
 
     .line 1
@@ -16,221 +22,56 @@
 
     .line 2
     .line 3
-    sget-object v1, LAf/m;->a:LAf/m;
+    const/4 v1, 0x1
 
     .line 4
-    .line 5
-    invoke-direct {v0, v1}, LAf/Z;-><init>(Lwf/b;)V
+    invoke-direct {v0, v1}, Lag/a;-><init>(I)V
 
+    .line 5
     .line 6
     .line 7
-    .line 8
-    sput-object v0, LAf/l;->d:LAf/l;
+    sput-object v0, LAf/l;->b:LAf/l;
 
+    .line 8
     .line 9
+    new-instance v0, LAf/l;
+
     .line 10
-    return-void
-.end method
-
-
-# virtual methods
-.method public final d(Ljava/lang/Object;)I
-    .locals 1
-
-    .line 1
-    check-cast p1, [C
-
-    .line 2
-    .line 3
-    const-string v0, "<this>"
-
-    .line 4
-    .line 5
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    array-length p1, p1
-
-    .line 9
-    return p1
-.end method
-
-.method public final g(Lzf/a;ILjava/lang/Object;)V
-    .locals 2
-
-    .line 1
-    check-cast p3, LAf/k;
-
-    .line 2
-    .line 3
-    const-string v0, "builder"
-
-    .line 4
-    .line 5
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v0, p0, LAf/Z;->c:LAf/Y;
-
-    .line 9
-    .line 10
-    invoke-interface {p1, v0, p2}, Lzf/a;->D(LAf/Y;I)C
-
     .line 11
+    invoke-direct {v0, v1}, Lag/a;-><init>(I)V
+
     .line 12
     .line 13
-    move-result p1
-
     .line 14
-    invoke-static {p3}, LAf/X;->c(LAf/X;)V
+    sput-object v0, LAf/l;->c:LAf/l;
 
     .line 15
     .line 16
+    new-instance v0, LAf/l;
+
     .line 17
-    iget-object p2, p3, LAf/k;->a:[C
-
     .line 18
-    .line 19
-    iget v0, p3, LAf/k;->b:I
+    invoke-direct {v0, v1}, Lag/a;-><init>(I)V
 
+    .line 19
     .line 20
     .line 21
-    add-int/lit8 v1, v0, 0x1
+    sput-object v0, LAf/l;->d:LAf/l;
 
     .line 22
     .line 23
-    iput v1, p3, LAf/k;->b:I
+    new-instance v0, LAf/l;
 
     .line 24
     .line 25
-    aput-char p1, p2, v0
+    invoke-direct {v0, v1}, Lag/a;-><init>(I)V
 
     .line 26
     .line 27
-    return-void
-.end method
+    .line 28
+    sput-object v0, LAf/l;->e:LAf/l;
 
-.method public final h(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    check-cast p1, [C
-
-    .line 2
-    .line 3
-    const-string v0, "<this>"
-
-    .line 4
-    .line 5
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    new-instance v0, LAf/k;
-
-    .line 9
-    .line 10
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
-
-    .line 11
-    .line 12
-    .line 13
-    iput-object p1, v0, LAf/k;->a:[C
-
-    .line 14
-    .line 15
-    array-length p1, p1
-
-    .line 16
-    iput p1, v0, LAf/k;->b:I
-
-    .line 17
-    .line 18
-    const/16 p1, 0xa
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, p1}, LAf/k;->b(I)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-object v0
-.end method
-
-.method public final j()Ljava/lang/Object;
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    new-array v0, v0, [C
-
-    .line 3
-    .line 4
-    return-object v0
-.end method
-
-.method public final k(Lzf/b;Ljava/lang/Object;I)V
-    .locals 3
-
-    .line 1
-    check-cast p2, [C
-
-    .line 2
-    .line 3
-    const-string v0, "encoder"
-
-    .line 4
-    .line 5
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    const-string v0, "content"
-
-    .line 9
-    .line 10
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 11
-    .line 12
-    .line 13
-    const/4 v0, 0x0
-
-    .line 14
-    :goto_0
-    if-ge v0, p3, :cond_0
-
-    .line 15
-    .line 16
-    iget-object v1, p0, LAf/Z;->c:LAf/Y;
-
-    .line 17
-    .line 18
-    aget-char v2, p2, v0
-
-    .line 19
-    .line 20
-    invoke-interface {p1, v1, v0, v2}, Lzf/b;->o(LAf/Y;IC)V
-
-    .line 21
-    .line 22
-    .line 23
-    add-int/lit8 v0, v0, 0x1
-
-    .line 24
-    .line 25
-    goto :goto_0
-
-    .line 26
-    :cond_0
+    .line 29
+    .line 30
     return-void
 .end method

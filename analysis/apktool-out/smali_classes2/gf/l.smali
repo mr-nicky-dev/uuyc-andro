@@ -1,28 +1,20 @@
 .class public interface abstract Lgf/l;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lgf/y;
-.implements Lgf/x;
+.implements LEe/e;
 
 
-# static fields
-.field public static final H0:Lgf/k;
+# virtual methods
+.method public abstract a(Ljava/lang/Object;LPe/g;)V
+.end method
 
+.method public abstract k(Ljava/lang/Object;LPe/g;)LEf/F;
+.end method
 
-# direct methods
-.method static constructor <clinit>()V
-    .locals 1
+.method public abstract q(Ljava/lang/Throwable;)Z
+.end method
 
-    .line 1
-    sget-object v0, Lgf/k;->a:Lgf/k;
-
-    .line 2
-    .line 3
-    sput-object v0, Lgf/l;->H0:Lgf/k;
-
-    .line 4
-    .line 5
-    return-void
+.method public abstract r(Ljava/lang/Object;)V
 .end method

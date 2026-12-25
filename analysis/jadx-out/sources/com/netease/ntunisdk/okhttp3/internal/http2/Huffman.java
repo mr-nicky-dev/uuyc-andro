@@ -24,11 +24,11 @@ class Huffman {
             this.terminalBits = 0;
         }
 
-        public Node(int i10, int i11) {
+        public Node(int i7, int i10) {
             this.children = null;
-            this.symbol = i10;
-            int i12 = i11 & 7;
-            this.terminalBits = i12 == 0 ? 8 : i12;
+            this.symbol = i7;
+            int i11 = i10 & 7;
+            this.terminalBits = i11 == 0 ? 8 : i11;
         }
     }
 
@@ -36,38 +36,38 @@ class Huffman {
         buildTree();
     }
 
-    private void addCode(int i10, int i11, byte b4) {
-        Node node = new Node(i10, b4);
+    private void addCode(int i7, int i10, byte b4) {
+        Node node = new Node(i7, b4);
         Node node2 = this.root;
         while (b4 > 8) {
             b4 = (byte) (b4 - 8);
-            int i12 = (i11 >>> b4) & 255;
+            int i11 = (i10 >>> b4) & 255;
             Node[] nodeArr = node2.children;
             if (nodeArr == null) {
                 throw new IllegalStateException("invalid dictionary: prefix not unique");
             }
-            if (nodeArr[i12] == null) {
-                nodeArr[i12] = new Node();
+            if (nodeArr[i11] == null) {
+                nodeArr[i11] = new Node();
             }
-            node2 = node2.children[i12];
+            node2 = node2.children[i11];
         }
-        int i13 = 8 - b4;
-        int i14 = (i11 << i13) & 255;
-        int i15 = 1 << i13;
-        for (int i16 = i14; i16 < i14 + i15; i16++) {
-            node2.children[i16] = node;
+        int i12 = 8 - b4;
+        int i13 = (i10 << i12) & 255;
+        int i14 = 1 << i12;
+        for (int i15 = i13; i15 < i13 + i14; i15++) {
+            node2.children[i15] = node;
         }
     }
 
     private void buildTree() {
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
             byte[] bArr = CODE_LENGTHS;
-            if (i10 >= bArr.length) {
+            if (i7 >= bArr.length) {
                 return;
             }
-            addCode(i10, CODES[i10], bArr[i10]);
-            i10++;
+            addCode(i7, CODES[i7], bArr[i7]);
+            i7++;
         }
     }
 
@@ -78,29 +78,29 @@ class Huffman {
     public byte[] decode(byte[] bArr) {
         ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
         Node node = this.root;
+        int i7 = 0;
         int i10 = 0;
-        int i11 = 0;
         for (byte b4 : bArr) {
-            i10 = (i10 << 8) | (b4 & 255);
-            i11 += 8;
-            while (i11 >= 8) {
-                node = node.children[(i10 >>> (i11 - 8)) & 255];
+            i7 = (i7 << 8) | (b4 & 255);
+            i10 += 8;
+            while (i10 >= 8) {
+                node = node.children[(i7 >>> (i10 - 8)) & 255];
                 if (node.children == null) {
                     byteArrayOutputStream.write(node.symbol);
-                    i11 -= node.terminalBits;
+                    i10 -= node.terminalBits;
                     node = this.root;
                 } else {
-                    i11 -= 8;
+                    i10 -= 8;
                 }
             }
         }
-        while (i11 > 0) {
-            Node node2 = node.children[(i10 << (8 - i11)) & 255];
-            if (node2.children != null || node2.terminalBits > i11) {
+        while (i10 > 0) {
+            Node node2 = node.children[(i7 << (8 - i10)) & 255];
+            if (node2.children != null || node2.terminalBits > i10) {
                 break;
             }
             byteArrayOutputStream.write(node2.symbol);
-            i11 -= node2.terminalBits;
+            i10 -= node2.terminalBits;
             node = this.root;
         }
         return byteArrayOutputStream.toByteArray();
@@ -108,27 +108,27 @@ class Huffman {
 
     public void encode(ByteString byteString, BufferedSink bufferedSink) throws IOException {
         long j = 0;
-        int i10 = 0;
-        for (int i11 = 0; i11 < byteString.size(); i11++) {
-            int i12 = byteString.getByte(i11) & 255;
-            int i13 = CODES[i12];
-            byte b4 = CODE_LENGTHS[i12];
-            j = (j << b4) | ((long) i13);
-            i10 += b4;
-            while (i10 >= 8) {
-                i10 -= 8;
-                bufferedSink.writeByte((int) (j >> i10));
+        int i7 = 0;
+        for (int i10 = 0; i10 < byteString.size(); i10++) {
+            int i11 = byteString.getByte(i10) & 255;
+            int i12 = CODES[i11];
+            byte b4 = CODE_LENGTHS[i11];
+            j = (j << b4) | ((long) i12);
+            i7 += b4;
+            while (i7 >= 8) {
+                i7 -= 8;
+                bufferedSink.writeByte((int) (j >> i7));
             }
         }
-        if (i10 > 0) {
-            bufferedSink.writeByte((int) ((j << (8 - i10)) | ((long) (255 >>> i10))));
+        if (i7 > 0) {
+            bufferedSink.writeByte((int) ((j << (8 - i7)) | ((long) (255 >>> i7))));
         }
     }
 
     public int encodedLength(ByteString byteString) {
         long j = 0;
-        for (int i10 = 0; i10 < byteString.size(); i10++) {
-            j += (long) CODE_LENGTHS[byteString.getByte(i10) & 255];
+        for (int i7 = 0; i7 < byteString.size(); i7++) {
+            j += (long) CODE_LENGTHS[byteString.getByte(i7) & 255];
         }
         return (int) ((j + 7) >> 3);
     }

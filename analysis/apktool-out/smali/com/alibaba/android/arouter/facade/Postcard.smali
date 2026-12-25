@@ -1,6 +1,6 @@
 .class public final Lcom/alibaba/android/arouter/facade/Postcard;
 .super Lcom/alibaba/android/arouter/facade/model/RouteMeta;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -296,7 +296,7 @@
     .locals 1
 
     .line 3
-    invoke-static {}, LQ4/a;->u()LQ4/a;
+    invoke-static {}, LQ4/a;->x()LQ4/a;
 
     move-result-object v0
 
@@ -304,7 +304,7 @@
 
     const/4 v0, -0x1
 
-    invoke-static {p1, p0, v0, p2}, LQ4/a;->z(Landroid/content/Context;Lcom/alibaba/android/arouter/facade/Postcard;ILcom/alibaba/android/arouter/facade/callback/NavigationCallback;)Ljava/lang/Object;
+    invoke-static {p1, p0, v0, p2}, LQ4/a;->G(Landroid/content/Context;Lcom/alibaba/android/arouter/facade/Postcard;ILcom/alibaba/android/arouter/facade/callback/NavigationCallback;)Ljava/lang/Object;
 
     move-result-object p1
 
@@ -326,13 +326,13 @@
     .locals 1
 
     .line 5
-    invoke-static {}, LQ4/a;->u()LQ4/a;
+    invoke-static {}, LQ4/a;->x()LQ4/a;
 
     move-result-object v0
 
     invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p1, p0, p2, p3}, LQ4/a;->z(Landroid/content/Context;Lcom/alibaba/android/arouter/facade/Postcard;ILcom/alibaba/android/arouter/facade/callback/NavigationCallback;)Ljava/lang/Object;
+    invoke-static {p1, p0, p2, p3}, LQ4/a;->G(Landroid/content/Context;Lcom/alibaba/android/arouter/facade/Postcard;ILcom/alibaba/android/arouter/facade/callback/NavigationCallback;)Ljava/lang/Object;
 
     return-void
 .end method
@@ -915,7 +915,7 @@
     .locals 2
 
     .line 1
-    invoke-static {}, LQ4/a;->u()LQ4/a;
+    invoke-static {}, LQ4/a;->x()LQ4/a;
 
     .line 2
     .line 3
@@ -932,7 +932,7 @@
 
     .line 9
     .line 10
-    invoke-static {v0}, LQ4/a;->y(Ljava/lang/Class;)Lcom/alibaba/android/arouter/facade/template/IProvider;
+    invoke-static {v0}, LQ4/a;->F(Ljava/lang/Class;)Lcom/alibaba/android/arouter/facade/template/IProvider;
 
     .line 11
     .line 12

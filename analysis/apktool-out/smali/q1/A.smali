@@ -1,9 +1,9 @@
 .class public final Lq1/A;
-.super LOe/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LQe/l;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements LPe/a;
 
 
 # static fields
@@ -22,7 +22,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, LOe/l;-><init>(I)V
+    invoke-direct {v0, v1}, LQe/l;-><init>(I)V
 
     .line 5
     .line 6

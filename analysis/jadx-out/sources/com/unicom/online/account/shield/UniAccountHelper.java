@@ -51,42 +51,42 @@ public class UniAccountHelper {
         return 0;
     }
 
-    private void cuGetTokenLoop(int i10, int i11, int i12, ResultListener resultListener) {
+    private void cuGetTokenLoop(int i7, int i10, int i11, ResultListener resultListener) {
         a.a("cuGetTokenLoop ---> " + System.currentTimeMillis());
         if (isInUaidLoop()) {
-            initFail(i11, resultListener, "GetUaid中,稍后再试");
+            initFail(i10, resultListener, "GetUaid中,稍后再试");
             return;
         }
         if (isInTokenLoop()) {
-            initFail(i11, resultListener, "GetToken中,稍后再试");
+            initFail(i10, resultListener, "GetToken中,稍后再试");
             return;
         }
         setLoopTypeFlag(1);
-        int iLoopNumAdd = loopNumToken + loopNumAdd(i10);
+        int iLoopNumAdd = loopNumToken + loopNumAdd(i7);
         loopNumToken = iLoopNumAdd;
         loopNumCommon = iLoopNumAdd;
-        cuGetTokenUaidLoopCommon(0, i11, i12, resultListener);
+        cuGetTokenUaidLoopCommon(0, i10, i11, resultListener);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void cuGetTokenUaidLoopCommon(final int i10, final int i11, final int i12, final ResultListener resultListener) {
+    public void cuGetTokenUaidLoopCommon(final int i7, final int i10, final int i11, final ResultListener resultListener) {
         if (loopNumCommon == 0) {
             cuResetLoopSrc();
-        } else if (i10 != 1) {
-            cuPreGetToken(i12, i11, "cuPreGetToken", new ResultListener() { // from class: com.unicom.online.account.shield.UniAccountHelper.1
+        } else if (i7 != 1) {
+            cuPreGetToken(i11, i10, "cuPreGetToken", new ResultListener() { // from class: com.unicom.online.account.shield.UniAccountHelper.1
                 @Override // com.unicom.online.account.shield.ResultListener
                 public void onResult(String str) {
                     try {
                         UniAccountHelper.this.loopNumCommonMinus();
                         JSONObject jSONObject = new JSONObject(str);
                         b.d(jSONObject.optString("seq"));
-                        int i13 = jSONObject.getInt("resultCode");
-                        jSONObject.put(com.heytap.mcssdk.constant.b.f25274b, i11);
-                        if (i13 == 100 || UniAccountHelper.loopNumCommon == 0) {
+                        int i12 = jSONObject.getInt("resultCode");
+                        jSONObject.put(com.heytap.mcssdk.constant.b.f24507b, i10);
+                        if (i12 == 100 || UniAccountHelper.loopNumCommon == 0) {
                             UniAccountHelper.cuResetLoopSrc();
                             resultListener.onResult(str);
                         } else if (UniAccountHelper.loopNumCommon > 0) {
-                            UniAccountHelper.this.cuGetTokenUaidLoopCommon(i10, i11, i12, resultListener);
+                            UniAccountHelper.this.cuGetTokenUaidLoopCommon(i7, i10, i11, resultListener);
                         }
                     } catch (JSONException e5) {
                         e5.printStackTrace();
@@ -94,19 +94,19 @@ public class UniAccountHelper {
                 }
             });
         } else {
-            cuPreGetToken(i12, i11, "cuPreGetToken", new ResultListener() { // from class: com.unicom.online.account.shield.UniAccountHelper.2
+            cuPreGetToken(i11, i10, "cuPreGetToken", new ResultListener() { // from class: com.unicom.online.account.shield.UniAccountHelper.2
                 @Override // com.unicom.online.account.shield.ResultListener
                 public void onResult(String str) {
                     try {
                         UniAccountHelper.this.loopNumCommonMinus();
                         JSONObject jSONObject = new JSONObject(str);
                         b.d(jSONObject.optString("seq"));
-                        jSONObject.put(com.heytap.mcssdk.constant.b.f25274b, i11);
+                        jSONObject.put(com.heytap.mcssdk.constant.b.f24507b, i10);
                         resultListener.onResult(str);
                         if (UniAccountHelper.loopNumCommon == 0) {
                             UniAccountHelper.cuResetLoopSrc();
                         } else if (UniAccountHelper.loopNumCommon > 0) {
-                            UniAccountHelper.this.cuGetTokenUaidLoopCommon(i10, i11, i12, resultListener);
+                            UniAccountHelper.this.cuGetTokenUaidLoopCommon(i7, i10, i11, resultListener);
                         }
                     } catch (JSONException e5) {
                         e5.printStackTrace();
@@ -116,36 +116,36 @@ public class UniAccountHelper {
         }
     }
 
-    private void cuGetUaid(int i10, ResultListener resultListener) {
-        cuGetUaidLoop(1, i10, resultListener);
+    private void cuGetUaid(int i7, ResultListener resultListener) {
+        cuGetUaidLoop(1, i7, resultListener);
     }
 
-    private void cuGetUaidLoop(int i10, int i11, int i12, ResultListener resultListener) {
+    private void cuGetUaidLoop(int i7, int i10, int i11, ResultListener resultListener) {
         a.a("cuGetUaidLoop ---> " + System.currentTimeMillis());
         if (isInTokenLoop()) {
-            initFail(i11, resultListener, "GetToken中,稍后再试");
+            initFail(i10, resultListener, "GetToken中,稍后再试");
             return;
         }
         if (isInUaidLoop()) {
-            initFail(i11, resultListener, "GetUaid中,稍后再试");
+            initFail(i10, resultListener, "GetUaid中,稍后再试");
             return;
         }
         setLoopTypeFlag(2);
-        int iLoopNumAdd = loopNumUaid + loopNumAdd(i10);
+        int iLoopNumAdd = loopNumUaid + loopNumAdd(i7);
         loopNumUaid = iLoopNumAdd;
         loopNumCommon = iLoopNumAdd;
-        cuGetTokenUaidLoopCommon(0, i11, i12, resultListener);
+        cuGetTokenUaidLoopCommon(0, i10, i11, resultListener);
     }
 
-    public static boolean cuIsToken(int i10) {
-        return z.a(i10);
+    public static boolean cuIsToken(int i7) {
+        return z.a(i7);
     }
 
-    public static boolean cuIsUaid(int i10) {
-        return z.b(i10);
+    public static boolean cuIsUaid(int i7) {
+        return z.b(i7);
     }
 
-    private void cuPreGetToken(int i10, final int i11, final String str, final ResultListener resultListener) {
+    private void cuPreGetToken(int i7, final int i10, final String str, final ResultListener resultListener) {
         String str2;
         Context context = this.mContext;
         if (context == null) {
@@ -153,21 +153,21 @@ public class UniAccountHelper {
         } else if (h.d(context.getApplicationContext())) {
             if (getUseCacheFlag()) {
                 h.a();
-                String strA = h.a(this.mContext, com.heytap.mcssdk.constant.b.f25274b.concat(String.valueOf(i11)), str);
+                String strA = h.a(this.mContext, com.heytap.mcssdk.constant.b.f24507b.concat(String.valueOf(i10)), str);
                 if (b.e(strA).booleanValue()) {
                     try {
                         JSONObject jSONObject = new JSONObject(strA);
-                        int i12 = jSONObject.getInt("resultCode");
-                        int i13 = jSONObject.getInt(com.heytap.mcssdk.constant.b.f25274b);
-                        if (cuIsToken(i13)) {
+                        int i11 = jSONObject.getInt("resultCode");
+                        int i12 = jSONObject.getInt(com.heytap.mcssdk.constant.b.f24507b);
+                        if (cuIsToken(i12)) {
                             long j = jSONObject.getJSONObject("resultData").getLong("exp");
-                            if (i12 == 100 && j > System.currentTimeMillis()) {
+                            if (i11 == 100 && j > System.currentTimeMillis()) {
                                 resultListener.onResult(strA);
                                 return;
                             }
-                        } else if (cuIsUaid(i13)) {
+                        } else if (cuIsUaid(i12)) {
                             long j10 = jSONObject.getLong("exp");
-                            if (i12 == 100 && j10 > System.currentTimeMillis()) {
+                            if (i11 == 100 && j10 > System.currentTimeMillis()) {
                                 resultListener.onResult(strA);
                                 return;
                             }
@@ -184,7 +184,7 @@ public class UniAccountHelper {
             } else if (!str.equals("cuPreGetToken")) {
                 str2 = "sdk参数错误";
             } else {
-                if (i11 == 24 || i11 == 25) {
+                if (i10 == 24 || i10 == 25) {
                     h hVarA = h.a();
                     g gVar = new g() { // from class: com.unicom.online.account.shield.UniAccountHelper.3
                         @Override // com.unicom.online.account.kernel.g
@@ -197,7 +197,7 @@ public class UniAccountHelper {
                                         h.a();
                                         h.e(UniAccountHelper.this.mContext);
                                         h.a();
-                                        h.a(UniAccountHelper.this.mContext, com.heytap.mcssdk.constant.b.f25274b + i11, str, jSONObject2.toString());
+                                        h.a(UniAccountHelper.this.mContext, com.heytap.mcssdk.constant.b.f24507b + i10, str, jSONObject2.toString());
                                     }
                                     h.a();
                                     h.b(UniAccountHelper.this.mContext);
@@ -217,13 +217,13 @@ public class UniAccountHelper {
                             }
                         }
                     };
-                    if (hVarA.a("cuPreGetUAID", i10, i11, gVar)) {
-                        new u().a(hVarA.f30449a, i10, i11, gVar);
+                    if (hVarA.a("cuPreGetUAID", i7, i10, gVar)) {
+                        new u().a(hVarA.f29666a, i7, i10, gVar);
                         return;
                     }
                     return;
                 }
-                if (i11 == 2 || i11 == 3 || i11 == 4 || i11 == 5) {
+                if (i10 == 2 || i10 == 3 || i10 == 4 || i10 == 5) {
                     h hVarA2 = h.a();
                     g gVar2 = new g() { // from class: com.unicom.online.account.shield.UniAccountHelper.4
                         @Override // com.unicom.online.account.kernel.g
@@ -233,9 +233,9 @@ public class UniAccountHelper {
                             try {
                                 final JSONObject jSONObject2 = new JSONObject(str3);
                                 b.d(jSONObject2.optString("seq"));
-                                int i14 = jSONObject2.getInt("resultCode");
+                                int i13 = jSONObject2.getInt("resultCode");
                                 jSONObject2.getString("resultMsg");
-                                if (i14 == 100) {
+                                if (i13 == 100) {
                                     JSONObject jSONObject3 = jSONObject2.getJSONObject("resultData");
                                     b.b(jSONObject3.optString("fakeMobile"));
                                     b.c(jSONObject3.optString("accessCode"));
@@ -245,15 +245,15 @@ public class UniAccountHelper {
                                     if (!TextUtils.isEmpty(strOptString)) {
                                         b.a(strOptString);
                                     }
-                                    int i15 = i11;
-                                    if (4 == i15 || 5 == i15) {
+                                    int i14 = i10;
+                                    if (4 == i14 || 5 == i14) {
                                         jSONObject3.put("fakeMobile", (Object) null);
                                     }
                                     if (UniAccountHelper.this.getUseCacheFlag()) {
                                         h.a();
                                         h.e(UniAccountHelper.this.mContext);
                                         h.a();
-                                        h.a(UniAccountHelper.this.mContext, com.heytap.mcssdk.constant.b.f25274b + i11, str, jSONObject2.toString());
+                                        h.a(UniAccountHelper.this.mContext, com.heytap.mcssdk.constant.b.f24507b + i10, str, jSONObject2.toString());
                                     }
                                     h.a();
                                     h.b(UniAccountHelper.this.mContext);
@@ -284,8 +284,8 @@ public class UniAccountHelper {
                             }
                         }
                     };
-                    if (hVarA2.a("cuPreGetToken", i10, i11, gVar2)) {
-                        new u().a(hVarA2.f30449a, i10, i11, gVar2);
+                    if (hVarA2.a("cuPreGetToken", i7, i10, gVar2)) {
+                        new u().a(hVarA2.f29666a, i7, i10, gVar2);
                         return;
                     }
                     return;
@@ -295,7 +295,7 @@ public class UniAccountHelper {
         } else {
             str2 = "数据网络未开启";
         }
-        initFail(i11, resultListener, str2);
+        initFail(i10, resultListener, str2);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -307,7 +307,7 @@ public class UniAccountHelper {
     }
 
     public static String getCertFingerType() {
-        return z.f30514e;
+        return z.f29731e;
     }
 
     private String getHostName() {
@@ -334,8 +334,8 @@ public class UniAccountHelper {
         return LoopTypeFlag;
     }
 
-    private void initFail(int i10, ResultListener resultListener, String str) {
-        a.b("type:" + i10 + "\nmsg:" + str);
+    private void initFail(int i7, ResultListener resultListener, String str) {
+        a.b("type:" + i7 + "\nmsg:" + str);
         try {
             JSONObject jSONObject = new JSONObject();
             jSONObject.put("resultCode", 410021);
@@ -365,32 +365,32 @@ public class UniAccountHelper {
         return (LoopTypeFlag & 2) != 0;
     }
 
-    private int loopNumAdd(int i10) {
-        if (i10 >= 5) {
+    private int loopNumAdd(int i7) {
+        if (i7 >= 5) {
             return 5;
         }
-        if (i10 <= 1) {
+        if (i7 <= 1) {
             return 1;
         }
-        return i10;
+        return i7;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void loopNumCommonMinus() {
-        int i10;
-        int i11 = loopNumCommon;
-        if (i11 > 5) {
-            i10 = 4;
+        int i7;
+        int i10 = loopNumCommon;
+        if (i10 > 5) {
+            i7 = 4;
         } else {
-            i10 = i11 > 0 ? i11 - 1 : 0;
+            i7 = i10 > 0 ? i10 - 1 : 0;
         }
-        loopNumCommon = i10;
+        loopNumCommon = i7;
     }
 
-    private static int setLoopTypeFlag(int i10) {
-        int i11 = i10 | LoopTypeFlag;
-        LoopTypeFlag = i11;
-        return i11;
+    private static int setLoopTypeFlag(int i7) {
+        int i10 = i7 | LoopTypeFlag;
+        LoopTypeFlag = i10;
+        return i10;
     }
 
     public UniAccountHelper clearCache() {
@@ -404,12 +404,12 @@ public class UniAccountHelper {
         return this.mContext == null ? "sdk 未初始化, context 为空" : h.a().a(str);
     }
 
-    public void cuGetToken(int i10, ResultListener resultListener) {
-        cuPreGetToken(i10, z.f30510a ? 3 : 2, "cuPreGetToken", resultListener);
+    public void cuGetToken(int i7, ResultListener resultListener) {
+        cuPreGetToken(i7, z.f29727a ? 3 : 2, "cuPreGetToken", resultListener);
     }
 
-    public void cuMobileAuth(int i10, ResultListener resultListener) {
-        cuPreGetToken(i10, z.f30510a ? 5 : 4, "cuPreGetToken", resultListener);
+    public void cuMobileAuth(int i7, ResultListener resultListener) {
+        cuPreGetToken(i7, z.f29727a ? 5 : 4, "cuPreGetToken", resultListener);
     }
 
     public String getSdkVersion() {
@@ -418,7 +418,7 @@ public class UniAccountHelper {
     }
 
     public boolean getUseCacheFlag() {
-        return z.f30513d;
+        return z.f29730d;
     }
 
     public UniAccountHelper init(Context context, String str) {
@@ -434,12 +434,12 @@ public class UniAccountHelper {
         if (!str.equalsIgnoreCase(HashUtil.Algorithm.MD5) && !str.equalsIgnoreCase(HashUtil.Algorithm.SHA1) && !str.equalsIgnoreCase(HashUtil.Algorithm.SHA256) && !str.equalsIgnoreCase("sm3")) {
             return null;
         }
-        z.f30514e = str.toLowerCase();
+        z.f29731e = str.toLowerCase();
         return s_instance;
     }
 
     public UniAccountHelper setCryptoGM(boolean z) {
-        z.f30510a = z;
+        z.f29727a = z;
         return s_instance;
     }
 
@@ -450,16 +450,16 @@ public class UniAccountHelper {
     }
 
     public UniAccountHelper setUseCacheFlag(boolean z) {
-        z.f30513d = z;
+        z.f29730d = z;
         return s_instance;
     }
 
-    private void cuGetUaidLoop(int i10, int i11, ResultListener resultListener) {
-        cuGetUaidLoop(i10, z.f30510a ? 25 : 24, i11, resultListener);
+    private void cuGetUaidLoop(int i7, int i10, ResultListener resultListener) {
+        cuGetUaidLoop(i7, z.f29727a ? 25 : 24, i10, resultListener);
     }
 
-    public void cuGetTokenLoop(int i10, int i11, ResultListener resultListener) {
-        cuGetTokenLoop(i10, z.f30510a ? 3 : 2, i11, resultListener);
+    public void cuGetTokenLoop(int i7, int i10, ResultListener resultListener) {
+        cuGetTokenLoop(i7, z.f29727a ? 3 : 2, i10, resultListener);
     }
 
     public UniAccountHelper init(Context context, String str, boolean z) {
@@ -480,17 +480,17 @@ public class UniAccountHelper {
             if (TextUtils.isEmpty(str) || TextUtils.isEmpty(str)) {
                 af.d("初始化参数不能为空");
             } else if (TextUtils.isEmpty(ag.b())) {
-                z.f30512c = true;
-                z.f30510a = z;
-                z.f30513d = true;
+                z.f29729c = true;
+                z.f29727a = z;
+                z.f29730d = true;
                 if (z) {
                     af.b(" MyApplication.enableGuoMi  ");
                 }
-                hVarA.f30449a = context.getApplicationContext();
+                hVarA.f29666a = context.getApplicationContext();
                 ag.c(str);
                 ag.d(str);
-                ag.g(ah.c(hVarA.f30449a));
-                Context context2 = hVarA.f30449a;
+                ag.g(ah.c(hVarA.f29666a));
+                Context context2 = hVarA.f29666a;
                 String strA = ai.a(context2, "auth02");
                 if (TextUtils.isEmpty(strA)) {
                     strA = ah.b(UUID.randomUUID().toString().replace(Constants.ACCEPT_TIME_SEPARATOR_SERVER, "") + System.currentTimeMillis());
@@ -504,7 +504,7 @@ public class UniAccountHelper {
                 }
                 ag.h(strA);
                 ag.d();
-                af.b("backupIp=" + ag.f30406a);
+                af.b("backupIp=" + ag.f29623a);
                 h.b("msv6.wosms.cn");
                 h.i();
                 h.c();
@@ -514,7 +514,7 @@ public class UniAccountHelper {
         } catch (Exception e8) {
             e8.printStackTrace();
         }
-        b.f30418a = str;
+        b.f29635a = str;
         this.mainHandler = new Handler(Looper.getMainLooper());
         return s_instance;
     }

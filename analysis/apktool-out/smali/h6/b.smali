@@ -1,6 +1,6 @@
 .class public final Lh6/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -143,7 +143,7 @@
     mul-float/2addr p3, p1
 
     .line 44
-    invoke-static {p2}, LQe/b;->y(F)I
+    invoke-static {p2}, LSe/b;->r(F)I
 
     .line 45
     .line 46
@@ -151,7 +151,7 @@
     move-result p1
 
     .line 48
-    invoke-static {p3}, LQe/b;->y(F)I
+    invoke-static {p3}, LSe/b;->r(F)I
 
     .line 49
     .line 50
@@ -159,7 +159,7 @@
     move-result p2
 
     .line 52
-    invoke-static {p1, p2}, Lm5/c;->b(II)J
+    invoke-static {p1, p2}, LY4/b;->h(II)J
 
     .line 53
     .line 54

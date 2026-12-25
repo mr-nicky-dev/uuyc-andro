@@ -87,15 +87,15 @@ public abstract class RequestBody {
         return create(mediaType, bArr, 0, bArr.length);
     }
 
-    public static RequestBody create(@Nullable final MediaType mediaType, final byte[] bArr, final int i10, final int i11) {
+    public static RequestBody create(@Nullable final MediaType mediaType, final byte[] bArr, final int i7, final int i10) {
         if (bArr == null) {
             throw new NullPointerException("content == null");
         }
-        Util.checkOffsetAndCount(bArr.length, i10, i11);
+        Util.checkOffsetAndCount(bArr.length, i7, i10);
         return new RequestBody() { // from class: com.netease.ntunisdk.okhttp3.RequestBody.2
             @Override // com.netease.ntunisdk.okhttp3.RequestBody
             public long contentLength() {
-                return i11;
+                return i10;
             }
 
             @Override // com.netease.ntunisdk.okhttp3.RequestBody
@@ -106,7 +106,7 @@ public abstract class RequestBody {
 
             @Override // com.netease.ntunisdk.okhttp3.RequestBody
             public void writeTo(BufferedSink bufferedSink) throws IOException {
-                bufferedSink.write(bArr, i10, i11);
+                bufferedSink.write(bArr, i7, i10);
             }
         };
     }

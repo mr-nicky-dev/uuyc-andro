@@ -7,12 +7,12 @@ import android.text.TextUtils;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class n {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile n f32015a;
+    private static volatile n f31235a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Context f842a;
@@ -44,22 +44,22 @@ public class n {
     }
 
     public static n a(Context context) {
-        if (f32015a == null) {
+        if (f31235a == null) {
             synchronized (n.class) {
                 try {
-                    if (f32015a == null) {
-                        f32015a = new n(context);
+                    if (f31235a == null) {
+                        f31235a = new n(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f32015a;
+        return f31235a;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public synchronized void m751a(String str, String str2, String str3) {
+    public synchronized void m750a(String str, String str2, String str3) {
         b(str, str2, str3);
         this.f843a.post(new o(this, str, str2, str3));
     }

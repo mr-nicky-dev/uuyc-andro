@@ -8,18 +8,18 @@ import java.io.File;
 import java.lang.reflect.InvocationTargetException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final Object f26229a = new Object();
+    private static final Object f25461a = new Object();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static int f26230b = -1;
+    private static int f25462b = -1;
 
     private static boolean a(Context context) {
-        HMSLog.d("CommFun", "existFrameworkPush:" + f26230b);
+        HMSLog.d("CommFun", "existFrameworkPush:" + f25462b);
         try {
             File file = new File("/system/framework/hwpush.jar");
             if (!a() && !file.isFile()) {
@@ -47,19 +47,19 @@ public abstract class d {
     }
 
     public static boolean d(Context context) {
-        HMSLog.d("CommFun", "existFrameworkPush:" + f26230b);
-        synchronized (f26229a) {
+        HMSLog.d("CommFun", "existFrameworkPush:" + f25462b);
+        synchronized (f25461a) {
             try {
-                int i10 = f26230b;
-                if (-1 != i10) {
-                    return 1 == i10;
+                int i7 = f25462b;
+                if (-1 != i7) {
+                    return 1 == i7;
                 }
                 if (a(context)) {
-                    f26230b = 1;
+                    f25462b = 1;
                 } else {
-                    f26230b = 0;
+                    f25462b = 0;
                 }
-                return 1 == f26230b;
+                return 1 == f25462b;
             } catch (Throwable th) {
                 throw th;
             }
@@ -67,7 +67,7 @@ public abstract class d {
     }
 
     public static String c(Context context) {
-        return ((p167l7.c) p151k7.a.c(context)).getString("client/project_id");
+        return ((p166l7.c) p150k7.a.c(context)).getString("client/project_id");
     }
 
     public static boolean b() {

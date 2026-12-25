@@ -5,7 +5,7 @@ import android.content.pm.PackageManager;
 import com.netease.ntunisdk.modules.base.utils.LogModule;
 import com.netease.push.utils.PushConstantsImpl;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 class Utils {
     private static final String TAG = "UNISDK DeviceUtils";
@@ -29,7 +29,7 @@ class Utils {
         }
     }
 
-    public static String intToIp(int i10) {
-        return (i10 & 255) + PushConstantsImpl.KEY_SEPARATOR + ((i10 >> 8) & 255) + PushConstantsImpl.KEY_SEPARATOR + ((i10 >> 16) & 255) + PushConstantsImpl.KEY_SEPARATOR + ((i10 >> 24) & 255);
+    public static String intToIp(int i7) {
+        return (i7 & 255) + PushConstantsImpl.KEY_SEPARATOR + ((i7 >> 8) & 255) + PushConstantsImpl.KEY_SEPARATOR + ((i7 >> 16) & 255) + PushConstantsImpl.KEY_SEPARATOR + ((i7 >> 24) & 255);
     }
 }

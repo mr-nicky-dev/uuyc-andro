@@ -1,6 +1,6 @@
 .class public final LW0/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LN1/c;
@@ -9,7 +9,7 @@
 # instance fields
 .field public a:LW0/a;
 
-.field public b:Lt8/b;
+.field public b:LI4/c;
 
 
 # direct methods
@@ -35,27 +35,34 @@
 
 
 # virtual methods
-.method public final a(LNe/d;)Lt8/b;
-    .locals 1
+.method public final a(LPe/d;)LI4/c;
+    .locals 3
 
     .line 1
-    new-instance v0, Lt8/b;
+    new-instance v0, LI4/c;
 
     .line 2
     .line 3
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/16 v1, 0xd
 
     .line 4
     .line 5
+    const/4 v2, 0x0
+
     .line 6
-    iput-object p1, v0, Lt8/b;->a:Ljava/lang/Object;
+    invoke-direct {v0, v1, v2}, LI4/c;-><init>(IZ)V
 
     .line 7
     .line 8
-    iput-object v0, p0, LW0/c;->b:Lt8/b;
-
     .line 9
+    iput-object p1, v0, LI4/c;->b:Ljava/lang/Object;
+
     .line 10
+    .line 11
+    iput-object v0, p0, LW0/c;->b:LI4/c;
+
+    .line 12
+    .line 13
     return-object v0
 .end method
 

@@ -23,7 +23,7 @@ import com.sensorsdata.analytics.android.autotrack.aop.SensorsDataAutoTrackHelpe
 import com.sensorsdata.analytics.android.sdk.SensorsDataInstrumented;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @SuppressLint({"NewApi"})
 public class CommonSdkProxyActivity extends Activity implements View.OnClickListener, TextView.OnEditorActionListener, CompoundButton.OnCheckedChangeListener {
@@ -40,25 +40,25 @@ public class CommonSdkProxyActivity extends Activity implements View.OnClickList
     private String extras;
     private int type;
 
-    public static void apis(Activity activity, int i10, String str) {
-        open(activity, i10, 5, str);
+    public static void apis(Activity activity, int i7, String str) {
+        open(activity, i7, 5, str);
     }
 
-    public static void exit(Activity activity, int i10) {
-        open(activity, i10, 4, null);
+    public static void exit(Activity activity, int i7) {
+        open(activity, i7, 4, null);
     }
 
-    private void finishWithResult(int i10, String str) {
+    private void finishWithResult(int i7, String str) {
         Intent intent = new Intent();
         intent.putExtra("extras", str);
-        setResult(i10, intent);
+        setResult(i7, intent);
         finish();
     }
 
     private void init() {
         String str;
-        int i10 = this.type;
-        if (i10 == 0) {
+        int i7 = this.type;
+        if (i7 == 0) {
             getWindow().setSoftInputMode(20);
             View viewFindViewById = findViewById(ResUtils.getResId(this, "uni_comm_ic_cancel_login", "id"));
             viewFindViewById.setTag("login_cancel");
@@ -79,7 +79,7 @@ public class CommonSdkProxyActivity extends Activity implements View.OnClickList
             ((CheckBox) findViewById(ResUtils.getResId(this, "uni_comm_ic_psw_right", "id"))).setOnCheckedChangeListener(this);
             return;
         }
-        if (i10 == 1) {
+        if (i7 == 1) {
             View viewFindViewById4 = findViewById(ResUtils.getResId(this, "uni_comm_ic_cancel_pay", "id"));
             viewFindViewById4.setTag("pay_cancel");
             viewFindViewById4.setOnClickListener(this);
@@ -98,7 +98,7 @@ public class CommonSdkProxyActivity extends Activity implements View.OnClickList
             viewFindViewById7.setOnClickListener(this);
             return;
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             View viewFindViewById8 = findViewById(ResUtils.getResId(this, "uni_comm_id_logout", "id"));
             viewFindViewById8.setTag("logout");
             viewFindViewById8.setOnClickListener(this);
@@ -113,7 +113,7 @@ public class CommonSdkProxyActivity extends Activity implements View.OnClickList
             viewFindViewById11.setOnClickListener(this);
             return;
         }
-        if (i10 == 3) {
+        if (i7 == 3) {
             boolean zEquals = TextUtils.equals(this.extras, "1");
             View viewFindViewById12 = findViewById(ResUtils.getResId(this, "uni_comm_btn_protocol_agree", "id"));
             viewFindViewById12.setTag("protocol_agree");
@@ -133,7 +133,7 @@ public class CommonSdkProxyActivity extends Activity implements View.OnClickList
             viewFindViewById15.setOnClickListener(this);
             return;
         }
-        if (i10 == 4) {
+        if (i7 == 4) {
             View viewFindViewById16 = findViewById(ResUtils.getResId(this, "uni_comm_ibtn_cancel_exit", "id"));
             viewFindViewById16.setTag("exit_close");
             viewFindViewById16.setOnClickListener(this);
@@ -142,8 +142,8 @@ public class CommonSdkProxyActivity extends Activity implements View.OnClickList
             viewFindViewById17.setOnClickListener(this);
             return;
         }
-        if (i10 != 6) {
-            if (i10 != 7) {
+        if (i7 != 6) {
+            if (i7 != 7) {
                 View viewFindViewById18 = findViewById(ResUtils.getResId(this, "uni_comm_ibtn_cancel_apis", "id"));
                 viewFindViewById18.setTag("apis_close");
                 viewFindViewById18.setOnClickListener(this);
@@ -187,42 +187,42 @@ public class CommonSdkProxyActivity extends Activity implements View.OnClickList
         viewFindViewById20.setOnClickListener(this);
     }
 
-    public static void login(Activity activity, int i10, String str) {
-        open(activity, i10, 0, str);
+    public static void login(Activity activity, int i7, String str) {
+        open(activity, i7, 0, str);
     }
 
-    public static void manager(Activity activity, int i10, String str) {
-        open(activity, i10, 2, str);
+    public static void manager(Activity activity, int i7, String str) {
+        open(activity, i7, 2, str);
     }
 
-    private static void open(Activity activity, int i10, int i11, String str) {
+    private static void open(Activity activity, int i7, int i10, String str) {
         Intent intent = new Intent(activity, (Class<?>) CommonSdkProxyActivity.class);
-        intent.putExtra(b.f25274b, i11);
+        intent.putExtra(b.f24507b, i10);
         intent.putExtra("extras", str);
-        activity.startActivityForResult(intent, i10);
+        activity.startActivityForResult(intent, i7);
     }
 
-    public static void orderinfo(Activity activity, int i10, String str) {
-        open(activity, i10, 7, str);
+    public static void orderinfo(Activity activity, int i7, String str) {
+        open(activity, i7, 7, str);
     }
 
-    public static void pay(Activity activity, int i10, String str) {
-        open(activity, i10, 1, str);
+    public static void pay(Activity activity, int i7, String str) {
+        open(activity, i7, 1, str);
     }
 
-    public static void protocol(Activity activity, int i10, boolean z) {
-        open(activity, i10, 3, z ? "1" : "0");
+    public static void protocol(Activity activity, int i7, boolean z) {
+        open(activity, i7, 3, z ? "1" : "0");
     }
 
-    public static void userinfo(Activity activity, int i10, String str) {
-        open(activity, i10, 6, str);
+    public static void userinfo(Activity activity, int i7, String str) {
+        open(activity, i7, 6, str);
     }
 
     @Override // android.app.Activity
-    public void onActivityResult(int i10, int i11, Intent intent) {
-        super.onActivityResult(i10, i11, intent);
-        if (110 == i10 && -1 == i11) {
-            setResult(i11, intent);
+    public void onActivityResult(int i7, int i10, Intent intent) {
+        super.onActivityResult(i7, i10, intent);
+        if (110 == i7 && -1 == i10) {
+            setResult(i10, intent);
             finish();
         }
     }
@@ -270,19 +270,19 @@ public class CommonSdkProxyActivity extends Activity implements View.OnClickList
     public void onCreate(Bundle bundle) {
         int resId;
         super.onCreate(bundle);
-        this.type = getIntent().getIntExtra(b.f25274b, 5);
+        this.type = getIntent().getIntExtra(b.f24507b, 5);
         this.extras = getIntent().getStringExtra("extras");
-        int i10 = this.type;
-        if (i10 == 0) {
+        int i7 = this.type;
+        if (i7 == 0) {
             resId = ResUtils.getResId(this, "uni_comm_login", "layout");
-        } else if (i10 == 1) {
+        } else if (i7 == 1) {
             resId = ResUtils.getResId(this, "uni_comm_pay", "layout");
-        } else if (i10 == 2) {
+        } else if (i7 == 2) {
             resId = ResUtils.getResId(this, "uni_comm_manager", "layout");
-        } else if (i10 == 3) {
+        } else if (i7 == 3) {
             resId = ResUtils.getResId(this, "uni_comm_protocol", "layout");
-        } else if (i10 != 4) {
-            resId = (i10 == 6 || i10 == 7) ? ResUtils.getResId(this, "uni_comm_uerinfo", "layout") : ResUtils.getResId(this, "uni_comm_apis", "layout");
+        } else if (i7 != 4) {
+            resId = (i7 == 6 || i7 == 7) ? ResUtils.getResId(this, "uni_comm_uerinfo", "layout") : ResUtils.getResId(this, "uni_comm_apis", "layout");
         } else {
             resId = ResUtils.getResId(this, "uni_comm_exit", "layout");
         }
@@ -291,8 +291,8 @@ public class CommonSdkProxyActivity extends Activity implements View.OnClickList
     }
 
     @Override // android.widget.TextView.OnEditorActionListener
-    public boolean onEditorAction(TextView textView, int i10, KeyEvent keyEvent) {
-        if (6 != i10) {
+    public boolean onEditorAction(TextView textView, int i7, KeyEvent keyEvent) {
+        if (6 != i7) {
             return true;
         }
         login();

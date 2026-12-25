@@ -15,58 +15,58 @@ import android.widget.AdapterView;
 import android.widget.Filterable;
 import android.widget.ListAdapter;
 import androidx.appcompat.widget.AppCompatAutoCompleteTextView;
-import androidx.appcompat.widget.C1117t0;
+import androidx.appcompat.widget.C1149t0;
 import com.netease.uuremote.R;
 import java.util.Locale;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MaterialAutoCompleteTextView extends AppCompatAutoCompleteTextView {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final C1117t0 f24073e;
+    public final C1149t0 f23304e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final AccessibilityManager f24074f;
+    public final AccessibilityManager f23305f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final Rect f24075g;
+    public final Rect f23306g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final int f24076h;
+    public final int f23307h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final float f24077i;
+    public final float f23308i;
     public ColorStateList j;
     public int k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public ColorStateList f24078l;
+    public ColorStateList f23309l;
 
     public MaterialAutoCompleteTextView(Context context, AttributeSet attributeSet) {
         super(U6.a.a(context, attributeSet, R.attr.autoCompleteTextViewStyle, 0), attributeSet);
-        this.f24075g = new Rect();
+        this.f23306g = new Rect();
         Context context2 = getContext();
-        TypedArray typedArrayG = F6.k.g(context2, attributeSet, p150k6.a.f40085m, R.attr.autoCompleteTextViewStyle, R.style.Widget_AppCompat_AutoCompleteTextView, new int[0]);
+        TypedArray typedArrayG = F6.k.g(context2, attributeSet, p149k6.a.f40202m, R.attr.autoCompleteTextViewStyle, R.style.Widget_AppCompat_AutoCompleteTextView, new int[0]);
         if (typedArrayG.hasValue(0) && typedArrayG.getInt(0, 0) == 0) {
             setKeyListener(null);
         }
-        this.f24076h = typedArrayG.getResourceId(3, R.layout.fp);
-        this.f24077i = typedArrayG.getDimensionPixelOffset(1, R.dimen.ed);
+        this.f23307h = typedArrayG.getResourceId(3, R.layout.fp);
+        this.f23308i = typedArrayG.getDimensionPixelOffset(1, R.dimen.ed);
         if (typedArrayG.hasValue(2)) {
             this.j = ColorStateList.valueOf(typedArrayG.getColor(2, 0));
         }
         this.k = typedArrayG.getColor(4, 0);
-        this.f24078l = p020b5.b.u(context2, typedArrayG, 5);
-        this.f24074f = (AccessibilityManager) context2.getSystemService("accessibility");
-        C1117t0 c1117t0 = new C1117t0(context2, null, R.attr.listPopupWindowStyle, 0);
-        this.f24073e = c1117t0;
-        c1117t0.f18135y = true;
-        c1117t0.z.setFocusable(true);
-        c1117t0.f18125o = this;
-        c1117t0.z.setInputMethodMode(2);
-        c1117t0.q(getAdapter());
-        c1117t0.f18126p = new T6.i(this);
+        this.f23309l = p086fb.b.w(context2, typedArrayG, 5);
+        this.f23305f = (AccessibilityManager) context2.getSystemService("accessibility");
+        C1149t0 c1149t0 = new C1149t0(context2, null, R.attr.listPopupWindowStyle, 0);
+        this.f23304e = c1149t0;
+        c1149t0.f18674y = true;
+        c1149t0.z.setFocusable(true);
+        c1149t0.f18664o = this;
+        c1149t0.z.setInputMethodMode(2);
+        c1149t0.p(getAdapter());
+        c1149t0.f18665p = new T6.i(this);
         if (typedArrayG.hasValue(6)) {
             setSimpleItems(typedArrayG.getResourceId(6, 0));
         }
@@ -88,11 +88,11 @@ public class MaterialAutoCompleteTextView extends AppCompatAutoCompleteTextView 
 
     @Override // android.widget.AutoCompleteTextView
     public final void dismissDropDown() {
-        AccessibilityManager accessibilityManager = this.f24074f;
+        AccessibilityManager accessibilityManager = this.f23305f;
         if (accessibilityManager == null || !accessibilityManager.isTouchExplorationEnabled()) {
             super.dismissDropDown();
         } else {
-            this.f24073e.dismiss();
+            this.f23304e.dismiss();
         }
     }
 
@@ -103,11 +103,11 @@ public class MaterialAutoCompleteTextView extends AppCompatAutoCompleteTextView 
     @Override // android.widget.TextView
     public CharSequence getHint() {
         TextInputLayout textInputLayoutB = b();
-        return (textInputLayoutB == null || !textInputLayoutB.f24095E) ? super.getHint() : textInputLayoutB.getHint();
+        return (textInputLayoutB == null || !textInputLayoutB.f23326E) ? super.getHint() : textInputLayoutB.getHint();
     }
 
     public float getPopupElevation() {
-        return this.f24077i;
+        return this.f23308i;
     }
 
     public int getSimpleItemSelectedColor() {
@@ -115,14 +115,14 @@ public class MaterialAutoCompleteTextView extends AppCompatAutoCompleteTextView 
     }
 
     public ColorStateList getSimpleItemSelectedRippleColor() {
-        return this.f24078l;
+        return this.f23309l;
     }
 
     @Override // android.widget.AutoCompleteTextView, android.widget.TextView, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
         TextInputLayout textInputLayoutB = b();
-        if (textInputLayoutB != null && textInputLayoutB.f24095E && super.getHint() == null) {
+        if (textInputLayoutB != null && textInputLayoutB.f23326E && super.getHint() == null) {
             String str = Build.MANUFACTURER;
             if ((str != null ? str.toLowerCase(Locale.ENGLISH) : "").equals("meizu")) {
                 setHint("");
@@ -133,13 +133,13 @@ public class MaterialAutoCompleteTextView extends AppCompatAutoCompleteTextView 
     @Override // android.widget.AutoCompleteTextView, android.view.View
     public final void onDetachedFromWindow() {
         super.onDetachedFromWindow();
-        this.f24073e.dismiss();
+        this.f23304e.dismiss();
     }
 
     @Override // android.widget.TextView, android.view.View
-    public final void onMeasure(int i10, int i11) {
-        super.onMeasure(i10, i11);
-        if (View.MeasureSpec.getMode(i10) == Integer.MIN_VALUE) {
+    public final void onMeasure(int i7, int i10) {
+        super.onMeasure(i7, i10);
+        if (View.MeasureSpec.getMode(i7) == Integer.MIN_VALUE) {
             int measuredWidth = getMeasuredWidth();
             ListAdapter adapter = getAdapter();
             TextInputLayout textInputLayoutB = b();
@@ -147,8 +147,8 @@ public class MaterialAutoCompleteTextView extends AppCompatAutoCompleteTextView 
             if (adapter != null && textInputLayoutB != null) {
                 int iMakeMeasureSpec = View.MeasureSpec.makeMeasureSpec(getMeasuredWidth(), 0);
                 int iMakeMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(getMeasuredHeight(), 0);
-                C1117t0 c1117t0 = this.f24073e;
-                int iMin = Math.min(adapter.getCount(), Math.max(0, !c1117t0.z.isShowing() ? -1 : c1117t0.f18115c.getSelectedItemPosition()) + 15);
+                C1149t0 c1149t0 = this.f23304e;
+                int iMin = Math.min(adapter.getCount(), Math.max(0, !c1149t0.z.isShowing() ? -1 : c1149t0.f18654c.getSelectedItemPosition()) + 15);
                 View view = null;
                 int iMax = 0;
                 for (int iMax2 = Math.max(0, iMin - 15); iMax2 < iMin; iMax2++) {
@@ -164,21 +164,21 @@ public class MaterialAutoCompleteTextView extends AppCompatAutoCompleteTextView 
                     view.measure(iMakeMeasureSpec, iMakeMeasureSpec2);
                     iMax = Math.max(iMax, view.getMeasuredWidth());
                 }
-                Drawable background = c1117t0.z.getBackground();
+                Drawable background = c1149t0.z.getBackground();
                 if (background != null) {
-                    Rect rect = this.f24075g;
+                    Rect rect = this.f23306g;
                     background.getPadding(rect);
                     iMax += rect.left + rect.right;
                 }
                 measuredWidth2 = textInputLayoutB.getEndIconView().getMeasuredWidth() + iMax;
             }
-            setMeasuredDimension(Math.min(Math.max(measuredWidth, measuredWidth2), View.MeasureSpec.getSize(i10)), getMeasuredHeight());
+            setMeasuredDimension(Math.min(Math.max(measuredWidth, measuredWidth2), View.MeasureSpec.getSize(i7)), getMeasuredHeight());
         }
     }
 
     @Override // android.widget.AutoCompleteTextView, android.widget.TextView, android.view.View
     public final void onWindowFocusChanged(boolean z) {
-        AccessibilityManager accessibilityManager = this.f24074f;
+        AccessibilityManager accessibilityManager = this.f23305f;
         if (accessibilityManager == null || !accessibilityManager.isTouchExplorationEnabled()) {
             super.onWindowFocusChanged(z);
         }
@@ -187,20 +187,20 @@ public class MaterialAutoCompleteTextView extends AppCompatAutoCompleteTextView 
     @Override // android.widget.AutoCompleteTextView
     public <T extends ListAdapter & Filterable> void setAdapter(T t10) {
         super.setAdapter(t10);
-        this.f24073e.q(getAdapter());
+        this.f23304e.p(getAdapter());
     }
 
     @Override // android.widget.AutoCompleteTextView
     public void setDropDownBackgroundDrawable(Drawable drawable) {
         super.setDropDownBackgroundDrawable(drawable);
-        C1117t0 c1117t0 = this.f24073e;
-        if (c1117t0 != null) {
-            c1117t0.k(drawable);
+        C1149t0 c1149t0 = this.f23304e;
+        if (c1149t0 != null) {
+            c1149t0.k(drawable);
         }
     }
 
-    public void setDropDownBackgroundTint(int i10) {
-        setDropDownBackgroundTintList(ColorStateList.valueOf(i10));
+    public void setDropDownBackgroundTint(int i7) {
+        setDropDownBackgroundTintList(ColorStateList.valueOf(i7));
     }
 
     public void setDropDownBackgroundTintList(ColorStateList colorStateList) {
@@ -214,47 +214,47 @@ public class MaterialAutoCompleteTextView extends AppCompatAutoCompleteTextView 
     @Override // android.widget.AutoCompleteTextView
     public void setOnItemSelectedListener(AdapterView.OnItemSelectedListener onItemSelectedListener) {
         super.setOnItemSelectedListener(onItemSelectedListener);
-        this.f24073e.f18127q = getOnItemSelectedListener();
+        this.f23304e.f18666q = getOnItemSelectedListener();
     }
 
     @Override // android.widget.TextView
-    public void setRawInputType(int i10) {
-        super.setRawInputType(i10);
+    public void setRawInputType(int i7) {
+        super.setRawInputType(i7);
         TextInputLayout textInputLayoutB = b();
         if (textInputLayoutB != null) {
             textInputLayoutB.s();
         }
     }
 
-    public void setSimpleItemSelectedColor(int i10) {
-        this.k = i10;
+    public void setSimpleItemSelectedColor(int i7) {
+        this.k = i7;
         if (getAdapter() instanceof T6.j) {
             ((T6.j) getAdapter()).a();
         }
     }
 
     public void setSimpleItemSelectedRippleColor(ColorStateList colorStateList) {
-        this.f24078l = colorStateList;
+        this.f23309l = colorStateList;
         if (getAdapter() instanceof T6.j) {
             ((T6.j) getAdapter()).a();
         }
     }
 
-    public void setSimpleItems(int i10) {
-        setSimpleItems(getResources().getStringArray(i10));
+    public void setSimpleItems(int i7) {
+        setSimpleItems(getResources().getStringArray(i7));
     }
 
     @Override // android.widget.AutoCompleteTextView
     public final void showDropDown() {
-        AccessibilityManager accessibilityManager = this.f24074f;
+        AccessibilityManager accessibilityManager = this.f23305f;
         if (accessibilityManager == null || !accessibilityManager.isTouchExplorationEnabled()) {
             super.showDropDown();
         } else {
-            this.f24073e.c();
+            this.f23304e.c();
         }
     }
 
     public void setSimpleItems(String[] strArr) {
-        setAdapter(new T6.j(this, getContext(), this.f24076h, strArr));
+        setAdapter(new T6.j(this, getContext(), this.f23307h, strArr));
     }
 }

@@ -1,6 +1,6 @@
 package com.netease.ntunisdk.base;
 
-import B.C0110d;
+import B.C0079d;
 import I7.g;
 import N7.a;
 import android.content.Context;
@@ -10,26 +10,26 @@ import java.lang.reflect.Method;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SdkDownload {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static Class f27783c;
+    private static Class f27012c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private static Method f27784d;
+    private static Method f27013d;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f27785a = null;
+    private Context f27014a = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private a f27786b = null;
+    private a f27015b = null;
 
     public SdkDownload() {
-        if (f27783c == null) {
+        if (f27012c == null) {
             try {
-                f27783c = Class.forName("com.netease.ntunisdk.orbitv3.compat.DownloadCompat");
+                f27012c = Class.forName("com.netease.ntunisdk.orbitv3.compat.DownloadCompat");
                 UniSdkUtils.i("SdkDownload", "orbit v3");
             } catch (ClassNotFoundException unused) {
                 UniSdkUtils.i("SdkDownload", "orbit v2");
@@ -57,15 +57,15 @@ public class SdkDownload {
 
     public void extendFunc(String str) {
         JSONArray jSONArrayOptJSONArray;
-        Class cls = f27783c;
+        Class cls = f27012c;
         if (cls != null) {
             try {
-                if (f27784d == null) {
+                if (f27013d == null) {
                     Method declaredMethod = cls.getDeclaredMethod("extendFunc", String.class, a.class);
-                    f27784d = declaredMethod;
+                    f27013d = declaredMethod;
                     declaredMethod.setAccessible(true);
                 }
-                f27784d.invoke(null, str, this.f27786b);
+                f27013d.invoke(null, str, this.f27015b);
                 return;
             } catch (IllegalAccessException e5) {
                 e5.printStackTrace();
@@ -76,7 +76,7 @@ public class SdkDownload {
             }
         }
         UniSdkUtils.i("SdkDownload", "downloadFunc..., param json:".concat(String.valueOf(str)));
-        if (this.f27785a == null) {
+        if (this.f27014a == null) {
             UniSdkUtils.i("SdkDownload", "SdkDownload Context is null");
             return;
         }
@@ -116,26 +116,26 @@ public class SdkDownload {
             UniSdkUtils.i("SdkDownload", "Downloader version =".concat(String.valueOf(sDKVersion)));
             if (!sDKVersion.startsWith("1.1.8")) {
                 UniSdkUtils.i("SdkDownload", "Downloader new func downloadFunc");
-                g.v().s(this.f27785a, jSONObject, this.f27786b);
+                g.o().k(this.f27014a, jSONObject, this.f27015b);
                 return;
             }
             if ("download".equals(string)) {
                 UniSdkUtils.i("SdkDownload", "Downloader old func asyncDownloadArray");
-                g.v().m(this.f27785a, jSONObject, this.f27786b);
+                g.o().h(this.f27014a, jSONObject, this.f27015b);
                 return;
             }
             if ("downloadcancel".equals(string)) {
-                g.H();
+                g.x();
                 return;
             }
             if (!"cleancache".equals(string) || !jSONObject.has("downloadid") || (jSONArrayOptJSONArray = jSONObject.optJSONArray("downloadid")) == null || jSONArrayOptJSONArray.length() <= 0) {
                 return;
             }
-            for (int i10 = 0; i10 < jSONArrayOptJSONArray.length(); i10++) {
-                String strOptString = jSONArrayOptJSONArray.optString(i10);
+            for (int i7 = 0; i7 < jSONArrayOptJSONArray.length(); i7++) {
+                String strOptString = jSONArrayOptJSONArray.optString(i7);
                 if (!TextUtils.isEmpty(strOptString)) {
                     UniSdkUtils.i("SdkDownload", "downloadid=".concat(String.valueOf(strOptString)));
-                    g.p(this.f27785a, strOptString);
+                    g.i(this.f27014a, strOptString);
                 }
             }
         } catch (Exception e12) {
@@ -144,7 +144,7 @@ public class SdkDownload {
     }
 
     public String getDownloadSDKVersion() {
-        Class cls = f27783c;
+        Class cls = f27012c;
         if (cls == null) {
             return "2.8.2";
         }
@@ -165,7 +165,7 @@ public class SdkDownload {
     }
 
     public String getOrbitSessionId() {
-        Class cls = f27783c;
+        Class cls = f27012c;
         String str = null;
         if (cls != null) {
             try {
@@ -181,7 +181,7 @@ public class SdkDownload {
             }
         }
         try {
-            str = C0110d.L().M().f7577y;
+            str = C0079d.L().M().f7810y;
         } catch (Throwable th) {
             th.printStackTrace();
             UniSdkUtils.w("SdkDownload", "SdkDownload [getOrbitSessionId] Exception=" + th.toString());
@@ -190,8 +190,8 @@ public class SdkDownload {
     }
 
     public void setContext(Context context) {
-        this.f27785a = context;
-        Class cls = f27783c;
+        this.f27014a = context;
+        Class cls = f27012c;
         if (cls != null) {
             try {
                 Method declaredMethod = cls.getDeclaredMethod("setContext", Context.class);
@@ -208,6 +208,6 @@ public class SdkDownload {
     }
 
     public void setDownloadCallback(a aVar) {
-        this.f27786b = aVar;
+        this.f27015b = aVar;
     }
 }

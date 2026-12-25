@@ -4,7 +4,7 @@ import H.b;
 import com.sensorsdata.analytics.android.sdk.util.Base64Coder;
 import java.nio.charset.Charset;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class Util {
     public static final Charset UTF_8 = Charset.forName(Base64Coder.CHARSET_UTF8);
@@ -12,9 +12,9 @@ final class Util {
     private Util() {
     }
 
-    public static boolean arrayRangeEquals(byte[] bArr, int i10, byte[] bArr2, int i11, int i12) {
-        for (int i13 = 0; i13 < i12; i13++) {
-            if (bArr[i13 + i10] != bArr2[i13 + i11]) {
+    public static boolean arrayRangeEquals(byte[] bArr, int i7, byte[] bArr2, int i10, int i11) {
+        for (int i12 = 0; i12 < i11; i12++) {
+            if (bArr[i12 + i7] != bArr2[i12 + i10]) {
                 return false;
             }
         }
@@ -31,8 +31,8 @@ final class Util {
         }
     }
 
-    public static int reverseBytesInt(int i10) {
-        return ((i10 & 255) << 24) | (((-16777216) & i10) >>> 24) | ((16711680 & i10) >>> 8) | ((65280 & i10) << 8);
+    public static int reverseBytesInt(int i7) {
+        return ((i7 & 255) << 24) | (((-16777216) & i7) >>> 24) | ((16711680 & i7) >>> 8) | ((65280 & i7) << 8);
     }
 
     public static long reverseBytesLong(long j) {

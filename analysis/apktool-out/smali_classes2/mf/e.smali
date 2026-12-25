@@ -1,123 +1,106 @@
-.class public final Lmf/e;
-.super Lmf/h;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public abstract Lmf/e;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final d:Lmf/e;
+.field public static final a:Ljava/util/Collection;
 
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 7
+    .locals 3
 
     .line 1
-    new-instance v0, Lmf/e;
+    :try_start_0
+    new-instance v0, Lhf/b;
 
     .line 2
     .line 3
-    sget v5, Lmf/k;->c:I
+    invoke-direct {v0}, Lhf/b;-><init>()V
 
     .line 4
     .line 5
-    sget v6, Lmf/k;->d:I
-
     .line 6
+    const/4 v1, 0x1
+
     .line 7
-    sget-wide v2, Lmf/k;->e:J
+    new-array v1, v1, [Lgf/z;
 
     .line 8
     .line 9
-    sget-object v4, Lmf/k;->a:Ljava/lang/String;
+    const/4 v2, 0x0
 
     .line 10
-    .line 11
-    invoke-direct {v0}, Lef/x;-><init>()V
+    aput-object v0, v1, v2
 
+    .line 11
     .line 12
+    invoke-static {v1}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
     .line 13
     .line 14
-    new-instance v1, Lmf/c;
-
     .line 15
+    move-result-object v0
+
     .line 16
-    invoke-direct/range {v1 .. v6}, Lmf/c;-><init>(JLjava/lang/String;II)V
+    invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
     .line 17
     .line 18
     .line 19
-    iput-object v1, v0, Lmf/h;->c:Lmf/c;
+    move-result-object v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     .line 20
-    .line 21
-    sput-object v0, Lmf/e;->d:Lmf/e;
+    invoke-static {v0}, LYe/j;->I(Ljava/util/Iterator;)LYe/h;
 
+    .line 21
     .line 22
     .line 23
+    move-result-object v0
+
+    .line 24
+    invoke-static {v0}, LYe/j;->N(LYe/h;)Ljava/util/List;
+
+    .line 25
+    .line 26
+    .line 27
+    move-result-object v0
+
+    .line 28
+    check-cast v0, Ljava/util/Collection;
+
+    .line 29
+    .line 30
+    sput-object v0, Lmf/e;->a:Ljava/util/Collection;
+
+    .line 31
+    .line 32
     return-void
-.end method
 
+    .line 33
+    :catchall_0
+    move-exception v0
 
-# virtual methods
-.method public final close()V
-    .locals 2
+    .line 34
+    new-instance v1, Ljava/util/ServiceConfigurationError;
 
-    .line 1
-    new-instance v0, Ljava/lang/UnsupportedOperationException;
+    .line 35
+    .line 36
+    invoke-virtual {v0}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
-    .line 2
-    .line 3
-    const-string v1, "Dispatchers.Default cannot be closed"
+    .line 37
+    .line 38
+    .line 39
+    move-result-object v2
 
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/UnsupportedOperationException;-><init>(Ljava/lang/String;)V
+    .line 40
+    invoke-direct {v1, v2, v0}, Ljava/util/ServiceConfigurationError;-><init>(Ljava/lang/String;Ljava/lang/Throwable;)V
 
-    .line 6
-    .line 7
-    .line 8
-    throw v0
-.end method
-
-.method public final n0(I)Lef/x;
-    .locals 1
-
-    .line 1
-    invoke-static {p1}, Lkf/b;->a(I)V
-
-    .line 2
-    .line 3
-    .line 4
-    sget v0, Lmf/k;->c:I
-
-    .line 5
-    .line 6
-    if-lt p1, v0, :cond_0
-
-    .line 7
-    .line 8
-    return-object p0
-
-    .line 9
-    :cond_0
-    invoke-super {p0, p1}, Lef/x;->n0(I)Lef/x;
-
-    .line 10
-    .line 11
-    .line 12
-    move-result-object p1
-
-    .line 13
-    return-object p1
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 1
-
-    .line 1
-    const-string v0, "Dispatchers.Default"
-
-    .line 2
-    .line 3
-    return-object v0
+    .line 41
+    .line 42
+    .line 43
+    throw v1
 .end method

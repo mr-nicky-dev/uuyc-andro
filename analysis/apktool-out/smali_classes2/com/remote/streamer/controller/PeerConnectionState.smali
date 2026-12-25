@@ -1,6 +1,6 @@
 .class public final enum Lcom/remote/streamer/controller/PeerConnectionState;
 .super Ljava/lang/Enum;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -14,7 +14,7 @@
 
 
 # static fields
-.field private static final synthetic $ENTRIES:LFe/a;
+.field private static final synthetic $ENTRIES:LHe/a;
 
 .field private static final synthetic $VALUES:[Lcom/remote/streamer/controller/PeerConnectionState;
 
@@ -259,7 +259,7 @@
 
     .line 86
     .line 87
-    invoke-static {v0}, LD5/a;->A([Ljava/lang/Enum;)LFe/b;
+    invoke-static {v0}, LF/h;->t([Ljava/lang/Enum;)LHe/b;
 
     .line 88
     .line 89
@@ -267,7 +267,7 @@
     move-result-object v0
 
     .line 91
-    sput-object v0, Lcom/remote/streamer/controller/PeerConnectionState;->$ENTRIES:LFe/a;
+    sput-object v0, Lcom/remote/streamer/controller/PeerConnectionState;->$ENTRIES:LHe/a;
 
     .line 92
     .line 93
@@ -291,17 +291,17 @@
     return-void
 .end method
 
-.method public static getEntries()LFe/a;
+.method public static getEntries()LHe/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LFe/a;"
+            "LHe/a;"
         }
     .end annotation
 
     .line 1
-    sget-object v0, Lcom/remote/streamer/controller/PeerConnectionState;->$ENTRIES:LFe/a;
+    sget-object v0, Lcom/remote/streamer/controller/PeerConnectionState;->$ENTRIES:LHe/a;
 
     .line 2
     .line 3

@@ -1,16 +1,16 @@
 .class public final Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;
 .super Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final synthetic m:[LVe/e;
+.field public static final synthetic m:[LXe/e;
 
 
 # instance fields
-.field public final j:LI7/g;
+.field public final j:Lio/sentry/internal/debugmeta/c;
 
-.field public k:Lu9/t;
+.field public k:Lv9/s;
 
 .field public final l:Ljava/lang/Object;
 
@@ -20,7 +20,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, LOe/p;
+    new-instance v0, LQe/p;
 
     .line 2
     .line 3
@@ -39,12 +39,12 @@
     const/4 v4, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LOe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2, v3, v4}, LQe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v1, LOe/w;->a:LOe/x;
+    sget-object v1, LQe/w;->a:LQe/x;
 
     .line 14
     .line 15
@@ -56,7 +56,7 @@
     const/4 v1, 0x1
 
     .line 19
-    new-array v1, v1, [LVe/e;
+    new-array v1, v1, [LXe/e;
 
     .line 20
     .line 21
@@ -64,7 +64,7 @@
 
     .line 22
     .line 23
-    sput-object v1, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->m:[LVe/e;
+    sput-object v1, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->m:[LXe/e;
 
     .line 24
     .line 25
@@ -80,11 +80,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, LD9/i0;->i:LD9/i0;
+    sget-object v0, LE9/h0;->i:LE9/h0;
 
     .line 5
     .line 6
-    invoke-static {p0, v0}, Lp4/g;->i(Landroidx/fragment/app/Fragment;LNe/d;)LI7/g;
+    invoke-static {p0, v0}, LE/e;->m(Landroidx/fragment/app/Fragment;LPe/d;)Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
@@ -92,40 +92,40 @@
     move-result-object v0
 
     .line 10
-    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->j:LI7/g;
+    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->j:Lio/sentry/internal/debugmeta/c;
 
     .line 11
     .line 12
-    new-instance v0, LB9/H;
+    new-instance v0, LA9/c;
 
     .line 13
     .line 14
-    const/16 v1, 0xe
+    const/16 v1, 0xf
 
     .line 15
     .line 16
-    invoke-direct {v0, v1, p0}, LB9/H;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LA9/c;-><init>(ILjava/lang/Object;)V
 
     .line 17
     .line 18
     .line 19
-    sget-object v1, Lye/i;->c:Lye/i;
+    sget-object v1, LAe/j;->c:LAe/j;
 
     .line 20
     .line 21
-    new-instance v2, LD9/k0;
+    new-instance v2, LE9/c0;
 
     .line 22
     .line 23
-    const/4 v3, 0x0
+    const/4 v3, 0x1
 
     .line 24
-    invoke-direct {v2, v3, p0, v0}, LD9/k0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, p0, v0}, LE9/c0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 25
     .line 26
     .line 27
-    invoke-static {v1, v2}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v1, v2}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 28
     .line 29
@@ -142,16 +142,16 @@
 
 
 # virtual methods
-.method public final l()V
+.method public final k()V
     .locals 8
 
     .line 1
-    invoke-super {p0}, Lcom/remote/provider/BlinkFragment;->l()V
+    invoke-super {p0}, Lcom/remote/provider/BlinkFragment;->k()V
 
     .line 2
     .line 3
     .line 4
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->w()LO8/k;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->v()LO8/k;
 
     .line 5
     .line 6
@@ -159,7 +159,7 @@
     move-result-object v0
 
     .line 8
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->r()Z
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->p()Z
 
     .line 9
     .line 10
@@ -175,7 +175,7 @@
 
     .line 15
     .line 16
-    invoke-static {v1}, Lm5/e;->E(I)I
+    invoke-static {v1}, LD5/a;->D(I)I
 
     .line 17
     .line 18
@@ -260,7 +260,7 @@
     const/4 v4, 0x0
 
     .line 53
-    invoke-static/range {v2 .. v7}, Lba/n;->G(Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;I)V
+    invoke-static/range {v2 .. v7}, Lda/o;->G(Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;I)V
 
     .line 54
     .line 55
@@ -276,7 +276,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -295,15 +295,15 @@
     .line 12
     .line 13
     .line 14
-    new-instance v0, Lbe/e;
+    new-instance v0, Lde/e;
 
     .line 15
     .line 16
-    sget-object v1, Lbe/d;->a:Lbe/d;
+    sget-object v1, Lde/d;->a:Lde/d;
 
     .line 17
     .line 18
-    invoke-direct {v0, p1}, Lbe/e;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, p1}, Lde/e;-><init>(Landroid/view/View;)V
 
     .line 19
     .line 20
@@ -327,7 +327,7 @@
     .line 30
     .line 31
     .line 32
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->w()LO8/k;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->v()LO8/k;
 
     .line 33
     .line 34
@@ -343,17 +343,17 @@
 
     .line 39
     .line 40
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 41
     .line 42
     .line 43
-    invoke-virtual {p0, p1}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->v(Landroid/view/ViewGroup;)V
+    invoke-virtual {p0, p1}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->t(Landroid/view/ViewGroup;)V
 
     .line 44
     .line 45
     .line 46
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->w()LO8/k;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->v()LO8/k;
 
     .line 47
     .line 48
@@ -361,7 +361,7 @@
     move-result-object p1
 
     .line 50
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->w()LO8/k;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->v()LO8/k;
 
     .line 51
     .line 52
@@ -391,7 +391,7 @@
     .line 64
     .line 65
     .line 66
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->w()LO8/k;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->v()LO8/k;
 
     .line 67
     .line 68
@@ -411,19 +411,19 @@
 
     .line 75
     .line 76
-    new-instance v0, LD9/h0;
+    new-instance v0, LE9/g0;
 
     .line 77
     .line 78
     const/4 v1, 0x0
 
     .line 79
-    invoke-direct {v0, p0, v1}, LD9/h0;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;I)V
+    invoke-direct {v0, p0, v1}, LE9/g0;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;I)V
 
     .line 80
     .line 81
     .line 82
-    invoke-static {p2, v0}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p2, v0}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 83
     .line 84
@@ -432,14 +432,14 @@
 
     .line 86
     .line 87
-    new-instance v0, LD9/F;
+    new-instance v0, LE9/D;
 
     .line 88
     .line 89
     const/4 v2, 0x1
 
     .line 90
-    invoke-direct {v0, v2, p1, p0}, LD9/F;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v0, v2, p1, p0}, LE9/D;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 91
     .line 92
@@ -449,7 +449,7 @@
     .line 94
     .line 95
     .line 96
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->w()LO8/k;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->v()LO8/k;
 
     .line 97
     .line 98
@@ -480,7 +480,7 @@
     .line 111
     .line 112
     .line 113
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->w()LO8/k;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->v()LO8/k;
 
     .line 114
     .line 115
@@ -492,16 +492,16 @@
 
     .line 118
     .line 119
-    new-instance p2, Lu9/t;
+    new-instance p2, Lv9/s;
 
     .line 120
     .line 121
-    invoke-direct {p2}, Lu9/t;-><init>()V
+    invoke-direct {p2}, Lv9/s;-><init>()V
 
     .line 122
     .line 123
     .line 124
-    iput-object p2, p0, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->k:Lu9/t;
+    iput-object p2, p0, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->k:Lv9/s;
 
     .line 125
     .line 126
@@ -510,7 +510,7 @@
     .line 127
     .line 128
     .line 129
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->w()LO8/k;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->v()LO8/k;
 
     .line 130
     .line 131
@@ -527,7 +527,7 @@
     .line 136
     .line 137
     .line 138
-    invoke-static {p2}, Lm5/e;->R(I)Ljava/lang/String;
+    invoke-static {p2}, LD5/a;->Y(I)Ljava/lang/String;
 
     .line 139
     .line 140
@@ -548,11 +548,11 @@
     .line 147
     .line 148
     .line 149
-    sget p1, Lae/c;->e:I
+    sget p1, Lce/c;->e:I
 
     .line 150
     .line 151
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->w()LO8/k;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->v()LO8/k;
 
     .line 152
     .line 153
@@ -569,7 +569,7 @@
     .line 158
     .line 159
     .line 160
-    invoke-static {p2}, Lm5/e;->O(I)I
+    invoke-static {p2}, LD5/a;->V(I)I
 
     .line 161
     .line 162
@@ -582,7 +582,7 @@
     .line 165
     .line 166
     .line 167
-    invoke-static {v0}, Lm5/e;->O(I)I
+    invoke-static {v0}, LD5/a;->V(I)I
 
     .line 168
     .line 169
@@ -590,254 +590,251 @@
     move-result v0
 
     .line 171
-    new-instance v3, Lk8/c;
+    new-instance v3, Lio/sentry/hints/i;
 
     .line 172
     .line 173
-    const/4 v4, 0x3
+    invoke-direct {v3}, Ljava/lang/Object;-><init>()V
 
     .line 174
-    invoke-direct {v3, v4}, Lk8/c;-><init>(I)V
-
     .line 175
     .line 176
-    .line 177
     invoke-virtual {p1}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
 
+    .line 177
     .line 178
     .line 179
-    .line 180
     move-result-object v4
 
-    .line 181
+    .line 180
     invoke-static {v4}, Landroid/text/SpannableString;->valueOf(Ljava/lang/CharSequence;)Landroid/text/SpannableString;
 
+    .line 181
     .line 182
     .line 183
-    .line 184
     move-result-object v4
 
-    .line 185
+    .line 184
     invoke-virtual {v4}, Landroid/text/SpannableString;->length()I
 
+    .line 185
     .line 186
     .line 187
-    .line 188
     move-result v5
 
-    .line 189
+    .line 188
     const-class v6, Landroid/text/style/URLSpan;
 
+    .line 189
     .line 190
-    .line 191
     invoke-virtual {v4, v1, v5, v6}, Landroid/text/SpannableString;->getSpans(IILjava/lang/Class;)[Ljava/lang/Object;
 
+    .line 191
     .line 192
     .line 193
-    .line 194
     move-result-object v5
 
-    .line 195
+    .line 194
     check-cast v5, [Landroid/text/style/URLSpan;
 
+    .line 195
     .line 196
-    .line 197
-    invoke-static {v5}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {v5}, LQe/k;->b(Ljava/lang/Object;)V
 
+    .line 197
     .line 198
     .line 199
-    .line 200
     array-length v6, v5
 
-    .line 201
+    .line 200
     if-nez v6, :cond_0
 
+    .line 201
     .line 202
-    .line 203
     goto :goto_1
 
-    .line 204
+    .line 203
     :cond_0
     array-length v6, v5
 
-    .line 205
+    .line 204
     move v7, v1
 
-    .line 206
+    .line 205
     :goto_0
     if-ge v7, v6, :cond_1
 
+    .line 206
     .line 207
-    .line 208
     aget-object v8, v5, v7
 
+    .line 208
     .line 209
-    .line 210
-    new-instance v9, Lae/c;
+    new-instance v9, Lce/c;
 
+    .line 210
     .line 211
-    .line 212
     invoke-virtual {v8}, Landroid/text/style/URLSpan;->getURL()Ljava/lang/String;
 
+    .line 212
     .line 213
     .line 214
-    .line 215
     move-result-object v10
 
-    .line 216
+    .line 215
     const-string v11, "getURL(...)"
 
+    .line 216
     .line 217
-    .line 218
-    invoke-static {v10, v11}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v10, v11}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 218
     .line 219
     .line 220
-    .line 221
-    invoke-direct {v9, v10, p2, v3}, Lae/c;-><init>(Ljava/lang/String;ILae/b;)V
+    invoke-direct {v9, v10, p2, v3}, Lce/c;-><init>(Ljava/lang/String;ILce/b;)V
 
+    .line 221
     .line 222
     .line 223
-    .line 224
     invoke-virtual {v4, v8}, Landroid/text/SpannableString;->getSpanStart(Ljava/lang/Object;)I
 
+    .line 224
     .line 225
     .line 226
-    .line 227
     move-result v10
 
-    .line 228
+    .line 227
     invoke-virtual {v4, v8}, Landroid/text/SpannableString;->getSpanEnd(Ljava/lang/Object;)I
 
+    .line 228
     .line 229
     .line 230
-    .line 231
     move-result v11
 
-    .line 232
+    .line 231
     const/16 v12, 0x21
 
+    .line 232
     .line 233
-    .line 234
     invoke-virtual {v4, v9, v10, v11, v12}, Landroid/text/SpannableString;->setSpan(Ljava/lang/Object;III)V
 
+    .line 234
     .line 235
     .line 236
-    .line 237
     invoke-virtual {v4, v8}, Landroid/text/SpannableString;->removeSpan(Ljava/lang/Object;)V
 
+    .line 237
     .line 238
     .line 239
-    .line 240
     add-int/lit8 v7, v7, 0x1
 
+    .line 240
     .line 241
-    .line 242
     goto :goto_0
 
-    .line 243
+    .line 242
     :cond_1
     :goto_1
     invoke-virtual {p1, v1}, Landroid/widget/TextView;->setHighlightColor(I)V
 
+    .line 243
     .line 244
     .line 245
-    .line 246
     invoke-virtual {p1}, Landroid/widget/TextView;->getMovementMethod()Landroid/text/method/MovementMethod;
 
+    .line 246
     .line 247
     .line 248
-    .line 249
     move-result-object p2
 
-    .line 250
-    instance-of p2, p2, LTd/a;
+    .line 249
+    instance-of p2, p2, LVd/a;
 
+    .line 250
     .line 251
-    .line 252
     if-nez p2, :cond_2
 
+    .line 252
     .line 253
+    new-instance p2, LVd/a;
+
     .line 254
-    new-instance p2, LTd/a;
-
     .line 255
-    .line 256
-    invoke-direct {p2, v0}, LTd/a;-><init>(I)V
+    invoke-direct {p2, v0}, LVd/a;-><init>(I)V
 
+    .line 256
     .line 257
     .line 258
-    .line 259
     invoke-virtual {p1, p2}, Landroid/widget/TextView;->setMovementMethod(Landroid/text/method/MovementMethod;)V
 
+    .line 259
     .line 260
     .line 261
-    .line 262
     :cond_2
     invoke-virtual {p1, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
+    .line 262
     .line 263
     .line 264
-    .line 265
     iget-object p1, p0, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->l:Ljava/lang/Object;
 
+    .line 265
     .line 266
-    .line 267
-    invoke-interface {p1}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {p1}, LAe/i;->getValue()Ljava/lang/Object;
 
+    .line 267
     .line 268
     .line 269
-    .line 270
     move-result-object p1
 
+    .line 270
+    check-cast p1, LZ9/Z;
+
     .line 271
-    check-cast p1, LX9/Z;
-
     .line 272
-    .line 273
-    iget-object p1, p1, LX9/Z;->G:Landroidx/lifecycle/F;
+    iget-object p1, p1, LZ9/Z;->G:Landroidx/lifecycle/F;
 
+    .line 273
     .line 274
-    .line 275
     invoke-virtual {p0}, Landroidx/fragment/app/Fragment;->getViewLifecycleOwner()Landroidx/lifecycle/v;
 
+    .line 275
     .line 276
     .line 277
-    .line 278
     move-result-object p2
 
+    .line 278
+    new-instance v0, LE9/g0;
+
     .line 279
-    new-instance v0, LD9/h0;
-
     .line 280
-    .line 281
-    invoke-direct {v0, p0, v2}, LD9/h0;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;I)V
+    invoke-direct {v0, p0, v2}, LE9/g0;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;I)V
 
+    .line 281
     .line 282
     .line 283
+    new-instance v2, LE9/i0;
+
     .line 284
-    new-instance v2, LD9/j0;
-
     .line 285
-    .line 286
-    invoke-direct {v2, v1, v0}, LD9/j0;-><init>(ILNe/d;)V
+    invoke-direct {v2, v1, v0}, LE9/i0;-><init>(ILPe/d;)V
 
+    .line 286
     .line 287
     .line 288
-    .line 289
     invoke-virtual {p1, p2, v2}, Landroidx/lifecycle/C;->e(Landroidx/lifecycle/v;Landroidx/lifecycle/G;)V
 
+    .line 289
     .line 290
     .line 291
-    .line 292
     return-void
 .end method
 
-.method public final w()LO8/k;
+.method public final v()LO8/k;
     .locals 2
 
     .line 1
-    sget-object v0, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->m:[LVe/e;
+    sget-object v0, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->m:[LXe/e;
 
     .line 2
     .line 3
@@ -848,11 +845,11 @@
 
     .line 5
     .line 6
-    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->j:LI7/g;
+    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/toolbar/GamepadManagerFragment;->j:Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v1, p0, v0}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
+    invoke-virtual {v1, p0, v0}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
 
     .line 9
     .line 10

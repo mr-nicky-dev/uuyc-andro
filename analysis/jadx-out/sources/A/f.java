@@ -1,42 +1,44 @@
 package A;
 
-import B.C;
-import B.C0118l;
-import B.C0127v;
-import B.C0129x;
-import B.RunnableC0126u;
-import B.k0;
-import B.q0;
+import Ae.C;
+import B.C0087l;
+import B.C0096v;
+import B.C0098x;
+import B.RunnableC0095u;
+import B.j0;
+import B.p0;
+import B.r0;
 import B.s0;
-import B.t0;
-import B9.G0;
-import B9.RunnableC0182i0;
-import D.InterfaceC0314w;
+import Bg.D;
+import C9.C0244z0;
+import C9.RunnableC0200d0;
+import D.InterfaceC0311w;
 import D.K;
 import D.L;
 import D.M;
 import D.V;
 import D.W;
-import D.l0;
 import G.h;
 import G.i;
 import G.k;
-import Oe.l;
+import Qf.l;
 import R.r;
 import S1.j;
+import U3.m;
 import android.content.Context;
 import android.os.SystemClock;
 import android.view.Surface;
-import io.sentry.C2049c;
-import io.sentry.C2136z0;
-import io.sentry.InterfaceC2074i0;
-import io.sentry.InterfaceC2091m1;
-import io.sentry.InterfaceC2098o1;
-import io.sentry.InterfaceC2113r1;
-import io.sentry.InterfaceC2118t0;
+import androidx.leanback.widget.AbstractC1210f0;
+import io.sentry.C2052c;
+import io.sentry.C2139z0;
+import io.sentry.InterfaceC2077i0;
+import io.sentry.InterfaceC2094m1;
+import io.sentry.InterfaceC2101o1;
+import io.sentry.InterfaceC2116r1;
+import io.sentry.InterfaceC2121t0;
 import io.sentry.X;
 import io.sentry.android.core.ActivityLifecycleIntegration;
-import io.sentry.android.core.C2025f;
+import io.sentry.android.core.C2028f;
 import io.sentry.o2;
 import io.sentry.protocol.t;
 import io.sentry.w2;
@@ -49,12 +51,11 @@ import java.util.concurrent.Executor;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicReference;
-import p286u.H;
-import p357ye.A;
+import p287u.I;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class f implements j, V, s0, InterfaceC2118t0, InterfaceC2098o1, InterfaceC2113r1, io.sentry.instrumentation.file.a, InterfaceC2091m1, G.a {
+public final /* synthetic */ class f implements j, V, r0, InterfaceC2121t0, InterfaceC2101o1, InterfaceC2116r1, io.sentry.instrumentation.file.a, InterfaceC2094m1, G.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
     public final /* synthetic */ int f1054a;
@@ -65,8 +66,8 @@ public final /* synthetic */ class f implements j, V, s0, InterfaceC2118t0, Inte
     /* JADX INFO: renamed from: c, reason: collision with root package name */
     public final /* synthetic */ Object f1056c;
 
-    public /* synthetic */ f(int i10, Object obj, Object obj2) {
-        this.f1054a = i10;
+    public /* synthetic */ f(int i7, Object obj, Object obj2) {
+        this.f1054a = i7;
         this.f1055b = obj;
         this.f1056c = obj2;
     }
@@ -75,16 +76,16 @@ public final /* synthetic */ class f implements j, V, s0, InterfaceC2118t0, Inte
     public void a(W w4) {
         switch (this.f1054a) {
             case 2:
-                k0 k0Var = (k0) this.f1055b;
+                j0 j0Var = (j0) this.f1055b;
                 V v5 = (V) this.f1056c;
-                k0Var.getClass();
-                v5.a(k0Var);
+                j0Var.getClass();
+                v5.a(j0Var);
                 break;
             default:
-                I4.d dVar = (I4.d) this.f1055b;
+                p182m8.b bVar = (p182m8.b) this.f1055b;
                 V v10 = (V) this.f1056c;
-                dVar.getClass();
-                v10.a(dVar);
+                bVar.getClass();
+                v10.a(bVar);
                 break;
         }
     }
@@ -93,16 +94,16 @@ public final /* synthetic */ class f implements j, V, s0, InterfaceC2118t0, Inte
     public V6.a apply(Object obj) {
         switch (this.f1054a) {
             case 26:
-                H h5 = (H) this.f1055b;
-                q0 q0Var = (q0) this.f1056c;
-                h5.a();
-                q0Var.a();
-                return h5.k();
+                I i7 = (I) this.f1055b;
+                p0 p0Var = (p0) this.f1056c;
+                i7.a();
+                p0Var.a();
+                return i7.k();
             default:
-                p286u.V v5 = (p286u.V) this.f1055b;
+                p287u.W w4 = (p287u.W) this.f1055b;
                 ArrayList arrayList = (ArrayList) this.f1056c;
                 List list = (List) obj;
-                Y4.b.n("SyncCaptureSessionBase", "[" + v5 + "] getSurface done with results: " + list);
+                AbstractC1210f0.n("SyncCaptureSessionBase", "[" + w4 + "] getSurface done with results: " + list);
                 if (list.isEmpty()) {
                     return new k(1, new IllegalArgumentException("Unable to open capture session without surfaces"));
                 }
@@ -110,46 +111,18 @@ public final /* synthetic */ class f implements j, V, s0, InterfaceC2118t0, Inte
         }
     }
 
-    @Override // B.s0
-    public void b(C0118l c0118l) {
+    @Override // B.r0
+    public void c(C0087l c0087l) {
         L.c cVar = (L.c) this.f1055b;
-        t0 t0Var = (t0) this.f1056c;
+        s0 s0Var = (s0) this.f1056c;
         cVar.getClass();
-        N.f fVar = (t0Var.f1874c.a() && c0118l.f1842d) ? N.f.f9394c : N.f.f9393b;
-        L.e eVar = cVar.f8634a;
-        N.i.d((AtomicBoolean) eVar.f8647c, true);
-        N.i.c((Thread) eVar.f8649e);
-        if (((N.f) eVar.f8655m) != fVar) {
-            eVar.f8655m = fVar;
-            eVar.u(eVar.f8645a);
-        }
-    }
-
-    @Override // io.sentry.InterfaceC2098o1
-    public void c(InterfaceC2074i0 interfaceC2074i0) {
-        switch (this.f1054a) {
-            case 14:
-                w2 w2Var = (w2) this.f1055b;
-                X x10 = (X) this.f1056c;
-                w2Var.getClass();
-                if (interfaceC2074i0 == w2Var) {
-                    x10.p();
-                }
-                break;
-            case 15:
-                InterfaceC2074i0 interfaceC2074i1 = (InterfaceC2074i0) this.f1055b;
-                X x11 = (X) this.f1056c;
-                if (interfaceC2074i0 == interfaceC2074i1) {
-                    x11.p();
-                }
-                break;
-            default:
-                io.sentry.android.core.internal.gestures.f fVar = (io.sentry.android.core.internal.gestures.f) this.f1055b;
-                X x12 = (X) this.f1056c;
-                if (interfaceC2074i0 == fVar.f38250e) {
-                    x12.p();
-                }
-                break;
+        N.f fVar = (s0Var.f1920c.a() && c0087l.f1893d) ? N.f.f9894c : N.f.f9893b;
+        L.e eVar = cVar.f8906a;
+        N.i.d((AtomicBoolean) eVar.f8919c, true);
+        N.i.c((Thread) eVar.f8921e);
+        if (((N.f) eVar.f8927m) != fVar) {
+            eVar.f8927m = fVar;
+            eVar.u(eVar.f8917a);
         }
     }
 
@@ -157,82 +130,110 @@ public final /* synthetic */ class f implements j, V, s0, InterfaceC2118t0, Inte
     public Object call() throws IOException {
         switch (this.f1054a) {
             case 21:
-                return Integer.valueOf(((io.sentry.instrumentation.file.e) this.f1055b).f38798a.read((byte[]) this.f1056c));
+                return Integer.valueOf(((io.sentry.instrumentation.file.e) this.f1055b).f39086a.read((byte[]) this.f1056c));
             case 22:
                 io.sentry.instrumentation.file.e eVar = (io.sentry.instrumentation.file.e) this.f1055b;
                 AtomicInteger atomicInteger = (AtomicInteger) this.f1056c;
-                int i10 = eVar.f38798a.read();
-                atomicInteger.set(i10);
-                return Integer.valueOf(i10 != -1 ? 1 : 0);
+                int i7 = eVar.f39086a.read();
+                atomicInteger.set(i7);
+                return Integer.valueOf(i7 != -1 ? 1 : 0);
             default:
                 io.sentry.instrumentation.file.f fVar = (io.sentry.instrumentation.file.f) this.f1055b;
                 byte[] bArr = (byte[]) this.f1056c;
-                fVar.f38800a.write(bArr);
+                fVar.f39088a.write(bArr);
                 return Integer.valueOf(bArr.length);
         }
     }
 
-    @Override // io.sentry.InterfaceC2118t0
-    public Object d() {
-        l0 l0Var = (l0) this.f1055b;
-        C2136z0 c2136z0 = (C2136z0) this.f1056c;
-        l0Var.getClass();
-        try {
-            try {
-                return Integer.valueOf(((io.sentry.vendor.gson.stream.a) c2136z0.f39330b).H());
-            } catch (Exception unused) {
-                return Double.valueOf(((io.sentry.vendor.gson.stream.a) c2136z0.f39330b).D());
-            }
-        } catch (Exception unused2) {
-            return Long.valueOf(((io.sentry.vendor.gson.stream.a) c2136z0.f39330b).L());
-        }
-    }
-
-    @Override // io.sentry.InterfaceC2091m1
-    public void f(p239q5.d dVar) {
-        X x10 = (X) this.f1055b;
-        o2 o2Var = (o2) this.f1056c;
-        C2049c c2049c = (C2049c) dVar.f43498d;
-        if (c2049c.f38630e) {
-            p239q5.d dVarT = x10.t();
-            t tVarE = x10.e();
-            c2049c.b("sentry-trace_id", ((t) dVarT.f43496b).toString());
-            c2049c.b("sentry-public_key", o2Var.retrieveParsedDsn().f39308b);
-            c2049c.b("sentry-release", o2Var.getRelease());
-            c2049c.b("sentry-environment", o2Var.getEnvironment());
-            if (!t.f39047b.equals(tVarE)) {
-                c2049c.b("sentry-replay_id", tVarE.toString());
-            }
-            c2049c.b("sentry-transaction", null);
-            if (c2049c.f38630e) {
-                c2049c.f38628c = null;
-            }
-            c2049c.b("sentry-sampled", null);
-            c2049c.f38630e = false;
-        }
-    }
-
-    @Override // io.sentry.InterfaceC2113r1
-    public void g(X x10) {
+    @Override // io.sentry.InterfaceC2101o1
+    public void d(InterfaceC2077i0 interfaceC2077i0) {
         switch (this.f1054a) {
-            case 16:
-                x10.F(new C2025f((ActivityLifecycleIntegration) this.f1055b, x10, (InterfaceC2074i0) this.f1056c));
+            case 14:
+                w2 w2Var = (w2) this.f1055b;
+                X x10 = (X) this.f1056c;
+                w2Var.getClass();
+                if (interfaceC2077i0 == w2Var) {
+                    x10.p();
+                }
+                break;
+            case 15:
+                InterfaceC2077i0 interfaceC2077i1 = (InterfaceC2077i0) this.f1055b;
+                X x11 = (X) this.f1056c;
+                if (interfaceC2077i0 == interfaceC2077i1) {
+                    x11.p();
+                }
                 break;
             default:
-                x10.F(new M((io.sentry.android.core.internal.gestures.f) this.f1055b, x10, (InterfaceC2074i0) this.f1056c, 8));
+                io.sentry.android.core.internal.gestures.f fVar = (io.sentry.android.core.internal.gestures.f) this.f1055b;
+                X x12 = (X) this.f1056c;
+                if (interfaceC2077i0 == fVar.f38542e) {
+                    x12.p();
+                }
                 break;
         }
     }
 
-    /* JADX WARN: Type inference failed for: r1v9, types: [Ne.a, Oe.l] */
+    @Override // io.sentry.InterfaceC2121t0
+    public Object e() {
+        L7.f fVar = (L7.f) this.f1055b;
+        C2139z0 c2139z0 = (C2139z0) this.f1056c;
+        fVar.getClass();
+        try {
+            try {
+                return Integer.valueOf(((io.sentry.vendor.gson.stream.a) c2139z0.f39621b).Y());
+            } catch (Exception unused) {
+                return Double.valueOf(((io.sentry.vendor.gson.stream.a) c2139z0.f39621b).P());
+            }
+        } catch (Exception unused2) {
+            return Long.valueOf(((io.sentry.vendor.gson.stream.a) c2139z0.f39621b).Z());
+        }
+    }
+
+    @Override // io.sentry.InterfaceC2116r1
+    public void f(X x10) {
+        switch (this.f1054a) {
+            case 16:
+                x10.F(new C2028f((ActivityLifecycleIntegration) this.f1055b, x10, (InterfaceC2077i0) this.f1056c));
+                break;
+            default:
+                x10.F(new M((io.sentry.android.core.internal.gestures.f) this.f1055b, x10, (InterfaceC2077i0) this.f1056c, 8));
+                break;
+        }
+    }
+
+    @Override // io.sentry.InterfaceC2094m1
+    public void g(m mVar) {
+        X x10 = (X) this.f1055b;
+        o2 o2Var = (o2) this.f1056c;
+        C2052c c2052c = (C2052c) mVar.f13762d;
+        if (c2052c.f38922e) {
+            m mVarT = x10.t();
+            t tVarE = x10.e();
+            c2052c.b("sentry-trace_id", ((t) mVarT.f13760b).toString());
+            c2052c.b("sentry-public_key", o2Var.retrieveParsedDsn().f39599b);
+            c2052c.b("sentry-release", o2Var.getRelease());
+            c2052c.b("sentry-environment", o2Var.getEnvironment());
+            if (!t.f39336b.equals(tVarE)) {
+                c2052c.b("sentry-replay_id", tVarE.toString());
+            }
+            c2052c.b("sentry-transaction", null);
+            if (c2052c.f38922e) {
+                c2052c.f38920c = null;
+            }
+            c2052c.b("sentry-sampled", null);
+            c2052c.f38922e = false;
+        }
+    }
+
+    /* JADX WARN: Type inference failed for: r1v9, types: [Pe.a, Qe.l] */
     @Override // S1.j
-    public Object o(S1.i iVar) {
+    public Object j(S1.i iVar) {
         switch (this.f1054a) {
             case 1:
-                C0127v c0127v = (C0127v) this.f1055b;
+                C0096v c0096v = (C0096v) this.f1055b;
                 Context context = (Context) this.f1056c;
-                Executor executor = c0127v.f1896d;
-                executor.execute(new RunnableC0126u(c0127v, context, executor, 1, iVar, SystemClock.elapsedRealtime()));
+                Executor executor = c0096v.f1954d;
+                executor.execute(new RunnableC0095u(c0096v, context, executor, 1, iVar, SystemClock.elapsedRealtime()));
                 return "CameraX initInternal";
             case 2:
             case 4:
@@ -240,49 +241,49 @@ public final /* synthetic */ class f implements j, V, s0, InterfaceC2118t0, Inte
             default:
                 r rVar = (r) this.f1055b;
                 Surface surface = (Surface) this.f1056c;
-                Y4.b.n("TextureViewImpl", "Surface set on Preview.");
-                rVar.f12388h.a(surface, p179m5.b.u(), new C.d(4, iVar));
-                return "provideSurface[request=" + rVar.f12388h + " surface=" + surface + "]";
+                AbstractC1210f0.n("TextureViewImpl", "Surface set on Preview.");
+                rVar.f12415h.a(surface, l.j(), new C.d(4, iVar));
+                return "provideSurface[request=" + rVar.f12415h + " surface=" + surface + "]";
             case 3:
-                t0 t0Var = (t0) this.f1055b;
+                s0 s0Var = (s0) this.f1055b;
                 ((AtomicReference) this.f1056c).set(iVar);
-                return "SurfaceRequest-surface-recreation(" + t0Var.hashCode() + ")";
+                return "SurfaceRequest-surface-recreation(" + s0Var.hashCode() + ")";
             case 5:
                 L.c cVar = (L.c) this.f1055b;
-                C0129x c0129x = (C0129x) this.f1056c;
+                C0098x c0098x = (C0098x) this.f1056c;
                 Map map = Collections.EMPTY_MAP;
-                cVar.d(new RunnableC0182i0(cVar, c0129x, iVar), new io.sentry.android.core.internal.util.c(3));
+                cVar.d(new RunnableC0200d0(cVar, c0098x, iVar), new io.sentry.android.core.internal.util.c(3));
                 return "Init GlRenderer";
             case 7:
                 Executor executor2 = (Executor) this.f1055b;
-                G0 g10 = (G0) this.f1056c;
+                C0244z0 c0244z0 = (C0244z0) this.f1056c;
                 final AtomicBoolean atomicBoolean = new AtomicBoolean(false);
-                final int i10 = 0;
+                final int i7 = 0;
+                iVar.a(new Runnable() { // from class: L3.l
+                    @Override // java.lang.Runnable
+                    public final void run() {
+                        switch (i7) {
+                            case 0:
+                                atomicBoolean.set(true);
+                                break;
+                            default:
+                                atomicBoolean.set(true);
+                                break;
+                        }
+                    }
+                }, L3.i.f9033a);
+                executor2.execute(new RunnableC0200d0(atomicBoolean, iVar, c0244z0, 6));
+                return "setForegroundAsync";
+            case 8:
+                Executor executor3 = (Executor) this.f1055b;
+                ?? r4 = (Qe.l) this.f1056c;
+                final AtomicBoolean atomicBoolean2 = new AtomicBoolean(false);
+                final int i10 = 1;
                 iVar.a(new Runnable() { // from class: L3.l
                     @Override // java.lang.Runnable
                     public final void run() {
                         switch (i10) {
                             case 0:
-                                atomicBoolean.set(true);
-                                break;
-                            default:
-                                atomicBoolean.set(true);
-                                break;
-                        }
-                    }
-                }, L3.i.f8761a);
-                executor2.execute(new RunnableC0182i0(atomicBoolean, iVar, g10, 6));
-                return "setForegroundAsync";
-            case 8:
-                Executor executor3 = (Executor) this.f1055b;
-                ?? r4 = (l) this.f1056c;
-                final AtomicBoolean atomicBoolean2 = new AtomicBoolean(false);
-                final int i11 = 1;
-                iVar.a(new Runnable() { // from class: L3.l
-                    @Override // java.lang.Runnable
-                    public final void run() {
-                        switch (i11) {
-                            case 0:
                                 atomicBoolean2.set(true);
                                 break;
                             default:
@@ -290,58 +291,58 @@ public final /* synthetic */ class f implements j, V, s0, InterfaceC2118t0, Inte
                                 break;
                         }
                     }
-                }, L3.i.f8761a);
-                executor3.execute(new RunnableC0182i0(atomicBoolean2, iVar, (Ne.a) r4));
-                return A.f48718a;
+                }, L3.i.f9033a);
+                executor3.execute(new RunnableC0200d0(atomicBoolean2, iVar, (Pe.a) r4));
+                return C.f1672a;
             case 9:
                 M.e eVar = (M.e) this.f1055b;
-                C0129x c0129x2 = (C0129x) this.f1056c;
+                C0098x c0098x2 = (C0098x) this.f1056c;
                 Map map2 = Collections.EMPTY_MAP;
-                eVar.d(new RunnableC0182i0(eVar, c0129x2, iVar), new io.sentry.android.core.internal.util.c(3));
+                eVar.d(new RunnableC0200d0(eVar, c0098x2, iVar), new io.sentry.android.core.internal.util.c(3));
                 return "Init GlRenderer";
             case 10:
-                Q.e eVar2 = (Q.e) this.f1055b;
-                C0127v c0127v2 = (C0127v) this.f1056c;
-                Oe.k.e(eVar2, "this$0");
-                synchronized (eVar2.f11389a) {
-                    G.b bVarF = i.f(G.d.b(k.f6128c), new C(8, new Q.d(1, c0127v2)), p179m5.b.u());
-                    bVarF.a(new h(0, bVarF, new io.sentry.internal.debugmeta.c(iVar, c0127v2)), p179m5.b.u());
+                Q.d dVar = (Q.d) this.f1055b;
+                C0096v c0096v2 = (C0096v) this.f1056c;
+                Qe.k.e(dVar, "this$0");
+                synchronized (dVar.f11412a) {
+                    G.b bVarF = i.f(G.d.b(k.f6727c), new B.C(8, new D(2, c0096v2)), l.j());
+                    bVarF.a(new h(0, bVarF, new io.sentry.internal.debugmeta.c(4, iVar, c0096v2)), l.j());
                 }
                 return "ProcessCameraProvider-initializeCameraX";
             case 11:
-                InterfaceC0314w interfaceC0314w = (InterfaceC0314w) this.f1055b;
+                InterfaceC0311w interfaceC0311w = (InterfaceC0311w) this.f1055b;
                 ArrayList arrayList = (ArrayList) this.f1056c;
-                R.c cVar2 = new R.c(iVar, interfaceC0314w);
+                R.c cVar2 = new R.c(iVar, interfaceC0311w);
                 arrayList.add(cVar2);
-                interfaceC0314w.c(p179m5.b.u(), cVar2);
+                interfaceC0311w.c(l.j(), cVar2);
                 return "waitForCaptureResult";
         }
     }
 
-    public /* synthetic */ f(InterfaceC0314w interfaceC0314w, R.d dVar, ArrayList arrayList) {
+    public /* synthetic */ f(InterfaceC0311w interfaceC0311w, R.d dVar, ArrayList arrayList) {
         this.f1054a = 11;
-        this.f1055b = interfaceC0314w;
+        this.f1055b = interfaceC0311w;
         this.f1056c = arrayList;
     }
 
-    public /* synthetic */ f(L.c cVar, C0129x c0129x) {
+    public /* synthetic */ f(L.c cVar, C0098x c0098x) {
         this.f1054a = 5;
         Map map = Collections.EMPTY_MAP;
         this.f1055b = cVar;
-        this.f1056c = c0129x;
+        this.f1056c = c0098x;
     }
 
-    public /* synthetic */ f(M.e eVar, C0129x c0129x) {
+    public /* synthetic */ f(M.e eVar, C0098x c0098x) {
         this.f1054a = 9;
         Map map = Collections.EMPTY_MAP;
         this.f1055b = eVar;
-        this.f1056c = c0129x;
+        this.f1056c = c0098x;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public /* synthetic */ f(Executor executor, Ne.a aVar) {
+    public /* synthetic */ f(Executor executor, Pe.a aVar) {
         this.f1054a = 8;
         this.f1055b = executor;
-        this.f1056c = (l) aVar;
+        this.f1056c = (Qe.l) aVar;
     }
 }

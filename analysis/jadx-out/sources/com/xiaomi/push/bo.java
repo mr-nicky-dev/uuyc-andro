@@ -11,7 +11,7 @@ import java.util.Collection;
 import java.util.Iterator;
 import java.util.Random;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class bo {
     public static String a(Object[] objArr, String str) {
@@ -27,31 +27,31 @@ public class bo {
         }
         try {
             MessageDigest messageDigest = MessageDigest.getInstance(HashUtil.Algorithm.SHA1);
-            messageDigest.update(m293a(str));
+            messageDigest.update(m292a(str));
             return String.format("%1$032X", new BigInteger(1, messageDigest.digest()));
         } catch (NoSuchAlgorithmException unused) {
             return str;
         }
     }
 
-    public static String a(Object[] objArr, String str, int i10, int i11) {
+    public static String a(Object[] objArr, String str, int i7, int i10) {
         if (objArr == null) {
             return null;
         }
         if (str == null) {
             str = "";
         }
-        int i12 = i11 - i10;
-        if (i12 <= 0) {
+        int i11 = i10 - i7;
+        if (i11 <= 0) {
             return "";
         }
-        Object obj = objArr[i10];
-        StringBuffer stringBuffer = new StringBuffer((str.length() + (obj == null ? 16 : obj.toString().length())) * i12);
-        for (int i13 = i10; i13 < i11; i13++) {
-            if (i13 > i10) {
+        Object obj = objArr[i7];
+        StringBuffer stringBuffer = new StringBuffer((str.length() + (obj == null ? 16 : obj.toString().length())) * i11);
+        for (int i12 = i7; i12 < i10; i12++) {
+            if (i12 > i7) {
                 stringBuffer.append(str);
             }
-            Object obj2 = objArr[i13];
+            Object obj2 = objArr[i12];
             if (obj2 != null) {
                 stringBuffer.append(obj2);
             }
@@ -104,10 +104,10 @@ public class bo {
         return a(collection.iterator(), str);
     }
 
-    public static String a(int i10) {
+    public static String a(int i7) {
         Random random = new Random();
         StringBuffer stringBuffer = new StringBuffer();
-        for (int i11 = 0; i11 < i10; i11++) {
+        for (int i10 = 0; i10 < i7; i10++) {
             stringBuffer.append("ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789".charAt(random.nextInt(62)));
         }
         return stringBuffer.toString();
@@ -117,7 +117,7 @@ public class bo {
         if (!TextUtils.isEmpty(str)) {
             try {
                 MessageDigest messageDigest = MessageDigest.getInstance(HashUtil.Algorithm.MD5);
-                messageDigest.update(m293a(str));
+                messageDigest.update(m292a(str));
                 return String.format("%1$032X", new BigInteger(1, messageDigest.digest()));
             } catch (NoSuchAlgorithmException unused) {
                 return str;
@@ -139,7 +139,7 @@ public class bo {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static byte[] m293a(String str) {
+    public static byte[] m292a(String str) {
         try {
             return str.getBytes(Base64Coder.CHARSET_UTF8);
         } catch (UnsupportedEncodingException unused) {
@@ -148,12 +148,12 @@ public class bo {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m292a(String str) {
+    public static boolean m291a(String str) {
         if (str == null) {
             return true;
         }
-        for (int i10 = 0; i10 < str.length(); i10++) {
-            char cCharAt = str.charAt(i10);
+        for (int i7 = 0; i7 < str.length(); i7++) {
+            char cCharAt = str.charAt(i7);
             if (cCharAt < 0 || cCharAt > 127) {
                 return false;
             }
@@ -161,30 +161,30 @@ public class bo {
         return true;
     }
 
-    public static String a(String str, int i10) {
+    public static String a(String str, int i7) {
         if (TextUtils.isEmpty(str)) {
             return "";
         }
         StringBuilder sb2 = new StringBuilder();
         int length = str.length();
-        if (i10 <= 0 || length < i10) {
-            i10 = length / 3;
-            if (i10 <= 1) {
-                i10 = 1;
+        if (i7 <= 0 || length < i7) {
+            i7 = length / 3;
+            if (i7 <= 1) {
+                i7 = 1;
             }
-            if (i10 > 3) {
-                i10 = 3;
+            if (i7 > 3) {
+                i7 = 3;
             }
         }
-        int i11 = 0;
-        while (i11 < length) {
-            int i12 = i11 + 1;
-            if (i12 % i10 == 0) {
+        int i10 = 0;
+        while (i10 < length) {
+            int i11 = i10 + 1;
+            if (i11 % i7 == 0) {
                 sb2.append("*");
             } else {
-                sb2.append(str.charAt(i11));
+                sb2.append(str.charAt(i10));
             }
-            i11 = i12;
+            i10 = i11;
         }
         return sb2.toString();
     }

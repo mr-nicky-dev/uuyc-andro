@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;
 .super Lcom/remote/widget/dialog/BaseBottomDialog;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -54,7 +54,7 @@
     .line 11
     .line 12
     .line 13
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 14
     .line 15
@@ -78,7 +78,7 @@
     .line 23
     .line 24
     .line 25
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 26
     .line 27
@@ -102,7 +102,7 @@
     .line 35
     .line 36
     .line 37
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 38
     .line 39
@@ -126,7 +126,7 @@
     .line 47
     .line 48
     .line 49
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 50
     .line 51
@@ -143,7 +143,7 @@
     .line 56
     .line 57
     .line 58
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 59
     .line 60
@@ -167,7 +167,7 @@
     .line 68
     .line 69
     .line 70
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 71
     .line 72
@@ -191,7 +191,7 @@
     .line 80
     .line 81
     .line 82
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 83
     .line 84
@@ -212,7 +212,7 @@
     .line 91
     .line 92
     .line 93
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 94
     .line 95
@@ -236,7 +236,7 @@
     .line 103
     .line 104
     .line 105
-    invoke-static {p1, v0}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {p1, v0}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 106
     .line 107
@@ -354,7 +354,7 @@
 
     .line 164
     :cond_0
-    invoke-static {v3}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v3}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 165
     .line 166
@@ -363,7 +363,7 @@
 
     .line 168
     :cond_1
-    invoke-static {v3}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v3}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 169
     .line 170
@@ -424,7 +424,7 @@
 
     .line 198
     .line 199
-    invoke-static {v0, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 200
     .line 201
@@ -480,14 +480,14 @@
 
     .line 228
     .line 229
-    new-instance v0, Lw9/b;
+    new-instance v0, Lx9/b;
 
     .line 230
     .line 231
     const/4 v2, 0x0
 
     .line 232
-    invoke-direct {v0, p0, v2}, Lw9/b;-><init>(Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;I)V
+    invoke-direct {v0, p0, v2}, Lx9/b;-><init>(Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;I)V
 
     .line 233
     .line 234
@@ -513,14 +513,14 @@
 
     .line 245
     .line 246
-    new-instance v0, Lw9/b;
+    new-instance v0, Lx9/b;
 
     .line 247
     .line 248
     const/4 v2, 0x1
 
     .line 249
-    invoke-direct {v0, p0, v2}, Lw9/b;-><init>(Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;I)V
+    invoke-direct {v0, p0, v2}, Lx9/b;-><init>(Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;I)V
 
     .line 250
     .line 251
@@ -579,19 +579,19 @@
 
     .line 279
     .line 280
-    new-instance v0, Lw9/a;
+    new-instance v0, Lx9/a;
 
     .line 281
     .line 282
     const/4 v2, 0x1
 
     .line 283
-    invoke-direct {v0, p0, v2}, Lw9/a;-><init>(Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;I)V
+    invoke-direct {v0, p0, v2}, Lx9/a;-><init>(Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;I)V
 
     .line 284
     .line 285
     .line 286
-    invoke-static {p1, v0}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p1, v0}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 287
     .line 288
@@ -623,7 +623,7 @@
 
     .line 301
     .line 302
-    invoke-static {p1, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 303
     .line 304
@@ -632,7 +632,7 @@
 
     .line 306
     :cond_3
-    invoke-static {v3}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v3}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 307
     .line 308
@@ -641,7 +641,7 @@
 
     .line 310
     :cond_4
-    invoke-static {v3}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v3}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 311
     .line 312
@@ -650,7 +650,7 @@
 
     .line 314
     :cond_5
-    invoke-static {v3}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v3}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 315
     .line 316
@@ -659,7 +659,7 @@
 
     .line 318
     :cond_6
-    invoke-static {v3}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v3}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 319
     .line 320
@@ -668,7 +668,7 @@
 
     .line 322
     :cond_7
-    invoke-static {v3}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v3}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 323
     .line 324
@@ -677,7 +677,7 @@
 
     .line 326
     :cond_8
-    invoke-static {v3}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v3}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 327
     .line 328
@@ -686,7 +686,7 @@
 
     .line 330
     :cond_9
-    invoke-static {v3}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v3}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 331
     .line 332
@@ -957,7 +957,7 @@
 
     .line 105
     .line 106
-    invoke-static {v1}, LXe/o;->v0(Ljava/lang/CharSequence;)Z
+    invoke-static {v1}, LZe/n;->M0(Ljava/lang/CharSequence;)Z
 
     .line 107
     .line 108
@@ -993,7 +993,7 @@
     move-result-object v2
 
     .line 123
-    invoke-static {v1, v2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v2}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 124
     .line 125
@@ -1033,7 +1033,7 @@
 
     .line 141
     :cond_7
-    invoke-static {v1}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v1}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 142
     .line 143
@@ -1042,7 +1042,7 @@
 
     .line 145
     :cond_8
-    invoke-static {v1}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v1}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 146
     .line 147
@@ -1115,7 +1115,7 @@
 
     .line 27
     .line 28
-    invoke-static {v0}, LXe/o;->v0(Ljava/lang/CharSequence;)Z
+    invoke-static {v0}, LZe/n;->M0(Ljava/lang/CharSequence;)Z
 
     .line 29
     .line 30
@@ -1184,7 +1184,7 @@
 
     .line 58
     .line 59
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 60
     .line 61
@@ -1193,7 +1193,7 @@
 
     .line 63
     .line 64
-    invoke-static {v0}, LXe/o;->v0(Ljava/lang/CharSequence;)Z
+    invoke-static {v0}, LZe/n;->M0(Ljava/lang/CharSequence;)Z
 
     .line 65
     .line 66
@@ -1236,7 +1236,7 @@
 
     .line 81
     :cond_6
-    invoke-static {v1}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v1}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 82
     .line 83
@@ -1245,7 +1245,7 @@
 
     .line 85
     :cond_7
-    invoke-static {v1}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v1}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 86
     .line 87
@@ -1254,7 +1254,7 @@
 
     .line 89
     :cond_8
-    invoke-static {v1}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {v1}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 90
     .line 91
@@ -1262,11 +1262,61 @@
     throw v2
 .end method
 
-.method public final m()V
+.method public final l()V
     .locals 0
 
     .line 1
     return-void
+.end method
+
+.method public final n(Landroid/os/Bundle;)Landroid/app/Dialog;
+    .locals 3
+
+    .line 1
+    invoke-super {p0, p1}, Lcom/remote/widget/dialog/BaseBottomDialog;->n(Landroid/os/Bundle;)Landroid/app/Dialog;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    invoke-virtual {p1}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object v0
+
+    .line 9
+    const/4 v1, 0x0
+
+    .line 10
+    if-eqz v0, :cond_0
+
+    .line 11
+    .line 12
+    invoke-static {v0, v1}, LZ4/a;->x(Landroid/view/Window;Z)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/16 v2, 0x10
+
+    .line 16
+    .line 17
+    invoke-virtual {v0, v2}, Landroid/view/Window;->setSoftInputMode(I)V
+
+    .line 18
+    .line 19
+    .line 20
+    :cond_0
+    invoke-virtual {p1, v1}, Landroid/app/Dialog;->setCanceledOnTouchOutside(Z)V
+
+    .line 21
+    .line 22
+    .line 23
+    return-object p1
 .end method
 
 .method public final onDestroyView()V
@@ -1296,7 +1346,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1317,7 +1367,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -1327,7 +1377,7 @@
     .line 7
     .line 8
     .line 9
-    new-instance p1, Lha/n;
+    new-instance p1, Lja/n;
 
     .line 10
     .line 11
@@ -1351,7 +1401,7 @@
 
     .line 20
     .line 21
-    invoke-static {p2, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 22
     .line 23
@@ -1375,24 +1425,24 @@
     const/4 v1, 0x0
 
     .line 33
-    invoke-direct {p1, p2, v0, v1}, Lha/n;-><init>(Landroid/view/View;Landroidx/lifecycle/p;Z)V
+    invoke-direct {p1, p2, v0, v1}, Lja/n;-><init>(Landroid/view/View;Landroidx/lifecycle/p;Z)V
 
     .line 34
     .line 35
     .line 36
-    new-instance p2, Lw9/a;
+    new-instance p2, Lx9/a;
 
     .line 37
     .line 38
     const/4 v0, 0x0
 
     .line 39
-    invoke-direct {p2, p0, v0}, Lw9/a;-><init>(Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;I)V
+    invoke-direct {p2, p0, v0}, Lx9/a;-><init>(Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;I)V
 
     .line 40
     .line 41
     .line 42
-    iput-object p2, p1, Lha/n;->e:LNe/d;
+    iput-object p2, p1, Lja/n;->e:LPe/d;
 
     .line 43
     .line 44
@@ -1404,7 +1454,7 @@
 
     .line 46
     .line 47
-    invoke-static {p1}, LOe/k;->k(Ljava/lang/String;)V
+    invoke-static {p1}, LQe/k;->k(Ljava/lang/String;)V
 
     .line 48
     .line 49
@@ -1413,54 +1463,4 @@
 
     .line 51
     throw p1
-.end method
-
-.method public final q(Landroid/os/Bundle;)Landroid/app/Dialog;
-    .locals 3
-
-    .line 1
-    invoke-super {p0, p1}, Lcom/remote/widget/dialog/BaseBottomDialog;->q(Landroid/os/Bundle;)Landroid/app/Dialog;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object p1
-
-    .line 5
-    invoke-virtual {p1}, Landroid/app/Dialog;->getWindow()Landroid/view/Window;
-
-    .line 6
-    .line 7
-    .line 8
-    move-result-object v0
-
-    .line 9
-    const/4 v1, 0x0
-
-    .line 10
-    if-eqz v0, :cond_0
-
-    .line 11
-    .line 12
-    invoke-static {v0, v1}, LF/h;->p(Landroid/view/Window;Z)V
-
-    .line 13
-    .line 14
-    .line 15
-    const/16 v2, 0x10
-
-    .line 16
-    .line 17
-    invoke-virtual {v0, v2}, Landroid/view/Window;->setSoftInputMode(I)V
-
-    .line 18
-    .line 19
-    .line 20
-    :cond_0
-    invoke-virtual {p1, v1}, Landroid/app/Dialog;->setCanceledOnTouchOutside(Z)V
-
-    .line 21
-    .line 22
-    .line 23
-    return-object p1
 .end method

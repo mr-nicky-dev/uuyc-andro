@@ -13,36 +13,36 @@ import android.widget.ListView;
 import android.widget.ProgressBar;
 import android.widget.TextView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ListFragment extends Fragment {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Handler f18984b = new Handler();
+    public final Handler f19524b = new Handler();
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final RunnableC1147o f18985c = new RunnableC1147o(3, this);
+    public final RunnableC1179o f19525c = new RunnableC1179o(3, this);
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final w0 f18986d = new w0(this);
+    public final w0 f19526d = new w0(this);
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public ListView f18987e;
+    public ListView f19527e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public View f18988f;
+    public View f19528f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public View f18989g;
+    public View f19529g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public View f18990h;
+    public View f19530h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public boolean f18991i;
+    public boolean f19531i;
 
-    public final void h() {
-        if (this.f18987e != null) {
+    public final void g() {
+        if (this.f19527e != null) {
             return;
         }
         View view = getView();
@@ -50,16 +50,16 @@ public class ListFragment extends Fragment {
             throw new IllegalStateException("Content view not yet created");
         }
         if (view instanceof ListView) {
-            this.f18987e = (ListView) view;
+            this.f19527e = (ListView) view;
         } else {
             TextView textView = (TextView) view.findViewById(16711681);
             if (textView == null) {
-                this.f18988f = view.findViewById(R.id.empty);
+                this.f19528f = view.findViewById(R.id.empty);
             } else {
                 textView.setVisibility(8);
             }
-            this.f18989g = view.findViewById(16711682);
-            this.f18990h = view.findViewById(16711683);
+            this.f19529g = view.findViewById(16711682);
+            this.f19530h = view.findViewById(16711683);
             View viewFindViewById = view.findViewById(R.id.list);
             if (!(viewFindViewById instanceof ListView)) {
                 if (viewFindViewById != null) {
@@ -68,29 +68,29 @@ public class ListFragment extends Fragment {
                 throw new RuntimeException("Your content must have a ListView whose id attribute is 'android.R.id.list'");
             }
             ListView listView = (ListView) viewFindViewById;
-            this.f18987e = listView;
-            View view2 = this.f18988f;
+            this.f19527e = listView;
+            View view2 = this.f19528f;
             if (view2 != null) {
                 listView.setEmptyView(view2);
             }
         }
-        this.f18991i = true;
-        this.f18987e.setOnItemClickListener(this.f18986d);
-        if (this.f18989g != null) {
-            h();
-            View view3 = this.f18989g;
+        this.f19531i = true;
+        this.f19527e.setOnItemClickListener(this.f19526d);
+        if (this.f19529g != null) {
+            g();
+            View view3 = this.f19529g;
             if (view3 == null) {
                 throw new IllegalStateException("Can't be used with a custom content view");
             }
-            if (this.f18991i) {
-                this.f18991i = false;
+            if (this.f19531i) {
+                this.f19531i = false;
                 view3.clearAnimation();
-                this.f18990h.clearAnimation();
-                this.f18989g.setVisibility(0);
-                this.f18990h.setVisibility(8);
+                this.f19530h.clearAnimation();
+                this.f19529g.setVisibility(0);
+                this.f19530h.setVisibility(8);
             }
         }
-        this.f18984b.post(this.f18985c);
+        this.f19524b.post(this.f19525c);
     }
 
     @Override // androidx.fragment.app.Fragment
@@ -121,18 +121,18 @@ public class ListFragment extends Fragment {
 
     @Override // androidx.fragment.app.Fragment
     public final void onDestroyView() {
-        this.f18984b.removeCallbacks(this.f18985c);
-        this.f18987e = null;
-        this.f18991i = false;
-        this.f18990h = null;
-        this.f18989g = null;
-        this.f18988f = null;
+        this.f19524b.removeCallbacks(this.f19525c);
+        this.f19527e = null;
+        this.f19531i = false;
+        this.f19530h = null;
+        this.f19529g = null;
+        this.f19528f = null;
         super.onDestroyView();
     }
 
     @Override // androidx.fragment.app.Fragment
     public void onViewCreated(View view, Bundle bundle) {
         super.onViewCreated(view, bundle);
-        h();
+        g();
     }
 }

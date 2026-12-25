@@ -1,9 +1,10 @@
 package com.huawei.hms.framework.common;
 
-import U3.f;
 import android.annotation.SuppressLint;
+import p179m5.c;
+import t7.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SecurityRandomHelper {
 
@@ -18,7 +19,7 @@ public class SecurityRandomHelper {
             synchronized (SecurityRandomHelper.class) {
                 try {
                     if (instance == null) {
-                        f.A("EncryptUtil", "setBouncycastleFlag: true");
+                        c.j("EncryptUtil", "setBouncycastleFlag: true");
                         instance = new SecurityRandomHelper();
                     }
                 } catch (Throwable th) {
@@ -29,11 +30,11 @@ public class SecurityRandomHelper {
         return instance;
     }
 
-    public byte[] generateSecureRandom(int i10) {
-        return t7.a.b(i10);
+    public byte[] generateSecureRandom(int i7) {
+        return a.b(i7);
     }
 
-    public String generateSecureRandomStr(int i10) {
-        return t7.a.c(i10);
+    public String generateSecureRandomStr(int i7) {
+        return a.c(i7);
     }
 }

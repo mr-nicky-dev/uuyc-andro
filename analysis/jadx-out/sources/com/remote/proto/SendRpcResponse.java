@@ -1,26 +1,26 @@
 package com.remote.proto;
 
-import Uf.m;
-import p027bc.C1266e6;
-import p027bc.C1320k6;
-import p027bc.U3;
-import p277t5.a;
+import Wf.m;
+import android.support.v4.media.session.f;
+import p057dc.C1456e6;
+import p057dc.C1510k6;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class SendRpcResponse extends a {
+public abstract class SendRpcResponse extends f {
 
-    /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final long f29700l;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final long f28914b;
 
     public SendRpcResponse(long j) {
-        this.f29700l = j;
+        this.f28914b = j;
     }
 
-    public abstract C1320k6 Q();
+    public abstract C1510k6 K0();
 
-    @Override // p277t5.a
-    public final U3 q() {
-        return U3.c(super.q(), null, null, null, null, null, null, null, null, null, null, null, C1320k6.c(Q(), new C1266e6(this.f29700l, m.f14340d), null, null, 1073741822), null, 534773759);
+    @Override // android.support.v4.media.session.f
+    public final U3 u() {
+        return U3.c(super.u(), null, null, null, null, null, null, null, null, null, null, null, C1510k6.c(K0(), new C1456e6(this.f28914b, m.f15221d), null, null, 1073741822), null, 534773759);
     }
 }

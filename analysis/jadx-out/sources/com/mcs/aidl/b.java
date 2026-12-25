@@ -6,5 +6,5 @@ import android.os.Binder;
 public abstract class b extends Binder implements c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final /* synthetic */ int f26476a = 0;
+    public static final /* synthetic */ int f25705a = 0;
 }

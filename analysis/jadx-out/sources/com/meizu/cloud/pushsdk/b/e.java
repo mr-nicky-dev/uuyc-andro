@@ -16,13 +16,13 @@ import java.util.Date;
 class e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final SimpleDateFormat f26572a = new SimpleDateFormat("yyyy-MM-dd");
+    private final SimpleDateFormat f25801a = new SimpleDateFormat("yyyy-MM-dd");
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final d f26573b = new d("lo");
+    private final d f25802b = new d("lo");
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private BufferedWriter f26574c;
+    private BufferedWriter f25803c;
 
     public class a implements Comparator<File> {
         public a() {
@@ -40,11 +40,11 @@ class e {
     }
 
     public void a() throws IOException {
-        BufferedWriter bufferedWriter = this.f26574c;
+        BufferedWriter bufferedWriter = this.f25803c;
         if (bufferedWriter != null) {
             bufferedWriter.flush();
-            this.f26574c.close();
-            this.f26574c = null;
+            this.f25803c.close();
+            this.f25803c = null;
         }
     }
 
@@ -58,8 +58,8 @@ class e {
         if (fileArrListFiles != null) {
             if (fileArrListFiles.length > 7) {
                 Arrays.sort(fileArrListFiles, new a());
-                for (int i10 = 7; i10 < fileArrListFiles.length; i10++) {
-                    fileArrListFiles[i10].delete();
+                for (int i7 = 7; i7 < fileArrListFiles.length; i7++) {
+                    fileArrListFiles[i7].delete();
                 }
             }
         }
@@ -70,7 +70,7 @@ class e {
         if (!file.exists() && !file.mkdirs()) {
             throw new IOException(H.b.h("create ", str, " dir failed!!!"));
         }
-        String str2 = this.f26572a.format(new Date());
+        String str2 = this.f25801a.format(new Date());
         File file2 = new File(str, AbstractC0055b.k(str2, ".log.txt"));
         if (!file2.exists()) {
             if (file2.createNewFile()) {
@@ -79,13 +79,13 @@ class e {
                 Log.e("EncryptionWriter", "create new file " + str2 + " failed !!!");
             }
         }
-        this.f26574c = new BufferedWriter(new FileWriter(file2, true));
+        this.f25803c = new BufferedWriter(new FileWriter(file2, true));
     }
 
     public void a(String str, String str2, String str3) throws IOException {
-        if (this.f26574c != null) {
-            this.f26574c.write(this.f26573b.a((str + str2 + " " + str3).getBytes()));
-            this.f26574c.write("\r\n");
+        if (this.f25803c != null) {
+            this.f25803c.write(this.f25802b.a((str + str2 + " " + str3).getBytes()));
+            this.f25803c.write("\r\n");
         }
     }
 }

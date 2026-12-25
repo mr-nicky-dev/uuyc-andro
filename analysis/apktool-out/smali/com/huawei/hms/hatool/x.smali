@@ -1,6 +1,6 @@
 .class public Lcom/huawei/hms/hatool/x;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -181,19 +181,19 @@
     .locals 5
 
     .line 9
-    invoke-static {p1}, LQe/b;->s(Ljava/lang/String;)[B
+    invoke-static {p1}, Lm5/b;->H(Ljava/lang/String;)[B
 
     move-result-object p1
 
-    invoke-static {p2}, LQe/b;->s(Ljava/lang/String;)[B
+    invoke-static {p2}, Lm5/b;->H(Ljava/lang/String;)[B
 
     move-result-object p2
 
-    invoke-static {p3}, LQe/b;->s(Ljava/lang/String;)[B
+    invoke-static {p3}, Lm5/b;->H(Ljava/lang/String;)[B
 
     move-result-object p3
 
-    invoke-static {p4}, LQe/b;->s(Ljava/lang/String;)[B
+    invoke-static {p4}, Lm5/b;->H(Ljava/lang/String;)[B
 
     move-result-object p4
 
@@ -636,7 +636,7 @@
 
     move-result-object v0
 
-    invoke-static {v1}, LQe/b;->s(Ljava/lang/String;)[B
+    invoke-static {v1}, Lm5/b;->H(Ljava/lang/String;)[B
 
     move-result-object v1
 
@@ -650,7 +650,7 @@
     move-result-object v0
 
     .line 11
-    invoke-static {v0}, LQe/b;->k([B)Ljava/lang/String;
+    invoke-static {v0}, Lm5/b;->o([B)Ljava/lang/String;
 
     move-result-object v0
 

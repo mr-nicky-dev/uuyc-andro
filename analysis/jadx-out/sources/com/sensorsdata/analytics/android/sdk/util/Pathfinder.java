@@ -7,34 +7,34 @@ import java.util.List;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class Pathfinder {
     private static final String TAG = "SA.PathFinder";
     private final IntStack mIndexStack = new IntStack();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface Accumulator {
         void accumulate(View view);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class IntStack {
         private static final int MAX_INDEX_STACK_SIZE = 256;
         private final int[] mStack = new int[MAX_INDEX_STACK_SIZE];
         private int mStackSize = 0;
 
         public int alloc() {
-            int i10 = this.mStackSize;
-            this.mStackSize = i10 + 1;
-            this.mStack[i10] = 0;
-            return i10;
+            int i7 = this.mStackSize;
+            this.mStackSize = i7 + 1;
+            this.mStack[i7] = 0;
+            return i7;
         }
 
         public void free() {
-            int i10 = this.mStackSize - 1;
-            this.mStackSize = i10;
-            if (i10 < 0) {
+            int i7 = this.mStackSize - 1;
+            this.mStackSize = i7;
+            if (i7 < 0) {
                 throw new ArrayIndexOutOfBoundsException(this.mStackSize);
             }
         }
@@ -43,17 +43,17 @@ public class Pathfinder {
             return this.mStack.length == this.mStackSize;
         }
 
-        public void increment(int i10) {
+        public void increment(int i7) {
             int[] iArr = this.mStack;
-            iArr[i10] = iArr[i10] + 1;
+            iArr[i7] = iArr[i7] + 1;
         }
 
-        public int read(int i10) {
-            return this.mStack[i10];
+        public int read(int i7) {
+            return this.mStack[i7];
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class PathElement {
         public static final int SHORTEST_PREFIX = 1;
         public static final int ZERO_LENGTH_PREFIX = 0;
@@ -62,11 +62,11 @@ public class Pathfinder {
         public final String viewClassName;
         public final int viewId;
 
-        public PathElement(int i10, String str, int i11, int i12) {
-            this.prefix = i10;
+        public PathElement(int i7, String str, int i10, int i11) {
+            this.prefix = i7;
             this.viewClassName = str;
-            this.index = i11;
-            this.viewId = i12;
+            this.index = i10;
+            this.viewId = i11;
         }
 
         public String toString() {
@@ -79,13 +79,13 @@ public class Pathfinder {
                 if (str != null) {
                     jSONObject.put("view_class", str);
                 }
-                int i10 = this.index;
-                if (i10 > -1) {
-                    jSONObject.put("index", i10);
+                int i7 = this.index;
+                if (i7 > -1) {
+                    jSONObject.put("index", i7);
                 }
-                int i11 = this.viewId;
-                if (i11 > -1) {
-                    jSONObject.put("id", i11);
+                int i10 = this.viewId;
+                if (i10 > -1) {
+                    jSONObject.put("id", i10);
                 }
                 return jSONObject.toString();
             } catch (JSONException e5) {
@@ -94,13 +94,13 @@ public class Pathfinder {
         }
     }
 
-    private View findPrefixedMatch(PathElement pathElement, View view, int i10) {
+    private View findPrefixedMatch(PathElement pathElement, View view, int i7) {
         View viewFindPrefixedMatch;
-        int i11 = this.mIndexStack.read(i10);
+        int i10 = this.mIndexStack.read(i7);
         if (matches(pathElement, view)) {
-            this.mIndexStack.increment(i10);
-            int i12 = pathElement.index;
-            if (i12 == -1 || i12 == i11) {
+            this.mIndexStack.increment(i7);
+            int i11 = pathElement.index;
+            if (i11 == -1 || i11 == i10) {
                 return view;
             }
         }
@@ -109,9 +109,9 @@ public class Pathfinder {
         }
         ViewGroup viewGroup = (ViewGroup) view;
         int childCount = viewGroup.getChildCount();
-        for (int i13 = 0; i13 < childCount; i13++) {
-            View childAt = viewGroup.getChildAt(i13);
-            if (childAt != null && (viewFindPrefixedMatch = findPrefixedMatch(pathElement, childAt, i10)) != null) {
+        for (int i12 = 0; i12 < childCount; i12++) {
+            View childAt = viewGroup.getChildAt(i12);
+            if (childAt != null && (viewFindPrefixedMatch = findPrefixedMatch(pathElement, childAt, i7)) != null) {
                 return viewFindPrefixedMatch;
             }
         }
@@ -133,8 +133,8 @@ public class Pathfinder {
             List<PathElement> listSubList = list.subList(1, list.size());
             int childCount = viewGroup.getChildCount();
             int iAlloc = this.mIndexStack.alloc();
-            for (int i10 = 0; i10 < childCount; i10++) {
-                View viewFindPrefixedMatch = findPrefixedMatch(pathElement, viewGroup.getChildAt(i10), iAlloc);
+            for (int i7 = 0; i7 < childCount; i7++) {
+                View viewFindPrefixedMatch = findPrefixedMatch(pathElement, viewGroup.getChildAt(i7), iAlloc);
                 if (viewFindPrefixedMatch != null) {
                     findTargetsInMatchedView(viewFindPrefixedMatch, listSubList, accumulator);
                 }

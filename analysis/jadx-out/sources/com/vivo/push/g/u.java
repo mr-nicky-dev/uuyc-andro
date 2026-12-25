@@ -5,11 +5,11 @@ import android.text.TextUtils;
 import com.vivo.push.model.InsideNotificationItem;
 import java.util.HashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class u extends aa {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface a {
         void a();
 
@@ -27,26 +27,26 @@ public final class u extends aa {
             return;
         }
         com.vivo.push.b.q qVar = (com.vivo.push.b.q) vVar;
-        Context context = this.f30794a;
+        Context context = this.f30011a;
         boolean zD = com.vivo.push.util.z.d(context, context.getPackageName());
         if (!zD && !qVar.f()) {
             com.vivo.push.b.x xVar = new com.vivo.push.b.x(2101L);
             HashMap<String, String> map = new HashMap<>();
-            map.put(com.heytap.mcssdk.constant.b.f25275c, String.valueOf(qVar.g()));
+            map.put(com.heytap.mcssdk.constant.b.f24508c, String.valueOf(qVar.g()));
             String strA = com.vivo.push.restructure.a.a().e().a();
             if (!TextUtils.isEmpty(strA)) {
                 map.put("remoteAppId", strA);
             }
             xVar.a(map);
             com.vivo.push.m.a().a(xVar);
-            com.vivo.push.util.t.d("OnNotificationArrivedTask", "PushMessageReceiver " + this.f30794a.getPackageName() + " isMsgNoShowOnForeground :" + qVar.g());
+            com.vivo.push.util.t.d("OnNotificationArrivedTask", "PushMessageReceiver " + this.f30011a.getPackageName() + " isMsgNoShowOnForeground :" + qVar.g());
             return;
         }
         com.vivo.push.m.a().a(new com.vivo.push.b.h(String.valueOf(qVar.g())));
-        if (com.vivo.push.m.a().g() && !a(com.vivo.push.util.ag.c(this.f30794a), qVar.e(), qVar.j())) {
+        if (com.vivo.push.m.a().g() && !a(com.vivo.push.util.ag.c(this.f30011a), qVar.e(), qVar.j())) {
             com.vivo.push.b.x xVar2 = new com.vivo.push.b.x(1021L);
             HashMap<String, String> map2 = new HashMap<>();
-            map2.put(com.heytap.mcssdk.constant.b.f25275c, String.valueOf(qVar.g()));
+            map2.put(com.heytap.mcssdk.constant.b.f24508c, String.valueOf(qVar.g()));
             String strA2 = com.vivo.push.restructure.a.a().e().a();
             if (!TextUtils.isEmpty(strA2)) {
                 map2.put("remoteAppId", strA2);
@@ -59,7 +59,7 @@ public final class u extends aa {
         InsideNotificationItem insideNotificationItemD = qVar.d();
         if (insideNotificationItemD == null) {
             com.vivo.push.util.t.a("OnNotificationArrivedTask", "notify is null");
-            com.vivo.push.util.t.c(this.f30794a, "通知内容为空，" + qVar.g());
+            com.vivo.push.util.t.c(this.f30011a, "通知内容为空，" + qVar.g());
             com.vivo.push.util.f.a(qVar.g(), 1027L);
             return;
         }

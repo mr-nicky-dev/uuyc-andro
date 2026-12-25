@@ -1,31 +1,31 @@
 package p002a1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class j {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final s f16942a = new s(0.31006f, 0.31616f);
+    public static final s f17442a = new s(0.31006f, 0.31616f);
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final s f16943b = new s(0.34567f, 0.3585f);
+    public static final s f17443b = new s(0.34567f, 0.3585f);
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final s f16944c = new s(0.32168f, 0.33767f);
+    public static final s f17444c = new s(0.32168f, 0.33767f);
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final s f16945d = new s(0.31271f, 0.32902f);
+    public static final s f17445d = new s(0.31271f, 0.32902f);
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final float[] f16946e = {0.964212f, 1.0f, 0.825188f};
+    public static final float[] f17446e = {0.964212f, 1.0f, 0.825188f};
 
     public static c a(c cVar) {
-        if (b.a(cVar.f16909b, b.f16903a)) {
+        if (b.a(cVar.f17409b, b.f17403a)) {
             q qVar = (q) cVar;
-            s sVar = qVar.f16961d;
-            s sVar2 = f16943b;
+            s sVar = qVar.f17461d;
+            s sVar2 = f17443b;
             if (!d(sVar, sVar2)) {
-                return new q(qVar.f16908a, qVar.f16965h, sVar2, g(c(a.f16901b.f16902a, sVar.a(), sVar2.a()), qVar.f16966i), qVar.k, qVar.f16969n, qVar.f16962e, qVar.f16963f, qVar.f16964g, -1);
+                return new q(qVar.f17408a, qVar.f17465h, sVar2, g(c(a.f17401b.f17402a, sVar.a(), sVar2.a()), qVar.f17466i), qVar.k, qVar.f17469n, qVar.f17462e, qVar.f17463f, qVar.f17464g, -1);
             }
         }
         return cVar;
@@ -62,16 +62,16 @@ public abstract class j {
         if (sVar == sVar2) {
             return true;
         }
-        return Math.abs(sVar.f16980a - sVar2.f16980a) < 0.001f && Math.abs(sVar.f16981b - sVar2.f16981b) < 0.001f;
+        return Math.abs(sVar.f17480a - sVar2.f17480a) < 0.001f && Math.abs(sVar.f17481b - sVar2.f17481b) < 0.001f;
     }
 
     public static final g e(c cVar, c cVar2) {
         if (cVar == cVar2) {
             return new e(cVar, cVar, 1);
         }
-        long j = cVar.f16909b;
-        long j10 = b.f16903a;
-        return (b.a(j, j10) && b.a(cVar2.f16909b, j10)) ? new f((q) cVar, (q) cVar2) : new g(cVar, cVar2, 0);
+        long j = cVar.f17409b;
+        long j10 = b.f17403a;
+        return (b.a(j, j10) && b.a(cVar2.f17409b, j10)) ? new f((q) cVar, (q) cVar2) : new g(cVar, cVar2, 0);
     }
 
     public static final float[] f(float[] fArr) {

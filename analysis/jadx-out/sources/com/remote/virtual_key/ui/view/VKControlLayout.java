@@ -1,10 +1,10 @@
 package com.remote.virtual_key.ui.view;
 
-import B7.b;
-import Bd.C0232o;
-import Ne.f;
-import Oe.k;
-import Oe.y;
+import Ae.t;
+import Dd.C0354o;
+import Pe.f;
+import Qe.k;
+import Qe.y;
 import X.F;
 import android.content.Context;
 import android.graphics.Rect;
@@ -17,94 +17,95 @@ import com.netease.uuremote.R;
 import java.util.LinkedHashSet;
 import java.util.Map;
 import java.util.Set;
-import p025ba.n;
-import p267s9.C2477p1;
+import p055da.o;
+import p179m5.b;
+import p282t9.C2493m1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class VKControlLayout extends FrameLayout {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public f f30032a;
+    public f f29249a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f30033b;
+    public int f29250b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f30034c;
+    public int f29251c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public boolean f30035d;
+    public boolean f29252d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final LinkedHashSet f30036e;
+    public final LinkedHashSet f29253e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public String f30037f;
+    public String f29254f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public String f30038g;
+    public String f29255g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final LinkedHashSet f30039h;
+    public final LinkedHashSet f29256h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final LinkedHashSet f30040i;
+    public final LinkedHashSet f29257i;
     public final F j;
     public final F k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public C2477p1 f30041l;
+    public C2493m1 f29258l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public C2477p1 f30042m;
+    public C2493m1 f29259m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final Rect f30043n;
+    public final Rect f29260n;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
     public VKControlLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
         k.e(context, "context");
-        this.f30036e = new LinkedHashSet();
-        this.f30039h = new LinkedHashSet();
-        this.f30040i = new LinkedHashSet();
-        this.j = p056db.a.g();
-        this.k = p056db.a.g();
-        this.f30043n = new Rect();
+        this.f29253e = new LinkedHashSet();
+        this.f29256h = new LinkedHashSet();
+        this.f29257i = new LinkedHashSet();
+        this.j = b.m();
+        this.k = b.m();
+        this.f29260n = new Rect();
     }
 
     private final void setVKVisibility(View view) {
         Object tag = view.getTag();
-        C0232o c0232o = tag instanceof C0232o ? (C0232o) tag : null;
-        if (c0232o == null) {
+        C0354o c0354o = tag instanceof C0354o ? (C0354o) tag : null;
+        if (c0354o == null) {
             return;
         }
-        if (this.f30036e.contains(c0232o.f3001a)) {
-            n.p(view);
+        if (this.f29253e.contains(c0354o.f4786a)) {
+            o.p(view);
             return;
         }
         if (view instanceof VKWidget) {
-            if (k.a(c0232o.a(), "visibility_switch")) {
-                n.A(view);
-            } else if (this.f30035d) {
-                n.A(view);
+            if (k.a(c0354o.a(), "visibility_switch")) {
+                o.A(view);
+            } else if (this.f29252d) {
+                o.A(view);
             } else {
-                n.p(view);
+                o.p(view);
             }
         }
     }
 
     public final void a() {
-        b bVar = new b(3, this);
-        while (bVar.hasNext()) {
-            setVKVisibility((View) bVar.next());
+        t tVar = new t(9, this);
+        while (tVar.hasNext()) {
+            setVKVisibility((View) tVar.next());
         }
     }
 
     @Override // android.view.ViewGroup
-    public final void addView(View view, int i10, ViewGroup.LayoutParams layoutParams) {
-        super.addView(view, i10, layoutParams);
+    public final void addView(View view, int i7, ViewGroup.LayoutParams layoutParams) {
+        super.addView(view, i7, layoutParams);
         if (view != null) {
             setVKVisibility(view);
         }
@@ -112,20 +113,20 @@ public final class VKControlLayout extends FrameLayout {
 
     public final void b(String str) {
         k.e(str, "vkId");
-        if (k.a(this.f30037f, str)) {
-            this.f30037f = null;
-            this.f30041l = null;
-            this.f30039h.clear();
+        if (k.a(this.f29254f, str)) {
+            this.f29254f = null;
+            this.f29258l = null;
+            this.f29256h.clear();
             F f10 = this.j;
             for (Map.Entry entry : f10.a()) {
                 ((View) entry.getKey()).setAlpha(((Number) entry.getValue()).floatValue());
             }
             f10.clear();
         }
-        if (k.a(this.f30038g, str)) {
-            this.f30038g = null;
-            this.f30042m = null;
-            this.f30040i.clear();
+        if (k.a(this.f29255g, str)) {
+            this.f29255g = null;
+            this.f29259m = null;
+            this.f29257i.clear();
             F f11 = this.k;
             for (Map.Entry entry2 : f11.a()) {
                 ((View) entry2.getKey()).setAlpha(((Number) entry2.getValue()).floatValue());
@@ -141,29 +142,29 @@ public final class VKControlLayout extends FrameLayout {
         }
         if (motionEvent.getActionMasked() == 0 || motionEvent.getActionMasked() == 5) {
             float x10 = motionEvent.getX(motionEvent.getActionIndex());
-            String str = this.f30037f;
+            String str = this.f29254f;
             boolean z = false;
             boolean z2 = (str == null || str.length() == 0 || x10 >= ((float) getWidth()) / 2.0f) ? false : true;
-            String str2 = this.f30038g;
+            String str2 = this.f29255g;
             if (str2 != null && str2.length() != 0 && x10 > getWidth() / 2.0f) {
                 z = true;
             }
             if (z2 || z) {
-                LinkedHashSet<View> linkedHashSet = z2 ? this.f30039h : this.f30040i;
-                C2477p1 c2477p1 = z2 ? this.f30041l : this.f30042m;
+                LinkedHashSet<View> linkedHashSet = z2 ? this.f29256h : this.f29257i;
+                C2493m1 c2493m1 = z2 ? this.f29258l : this.f29259m;
                 int actionIndex = motionEvent.getActionIndex();
                 int x11 = (int) motionEvent.getX(actionIndex);
                 int y6 = (int) motionEvent.getY(actionIndex);
                 if (linkedHashSet == null || !linkedHashSet.isEmpty()) {
                     for (View view : linkedHashSet) {
-                        Rect rect = this.f30043n;
+                        Rect rect = this.f29260n;
                         view.getHitRect(rect);
                         if (rect.contains(x11, y6)) {
                         }
                     }
                 }
-                if (c2477p1 != null) {
-                    c2477p1.invoke();
+                if (c2493m1 != null) {
+                    c2493m1.invoke();
                 }
                 return true;
             }
@@ -172,36 +173,36 @@ public final class VKControlLayout extends FrameLayout {
     }
 
     public final Set<String> getHideKeys() {
-        return this.f30036e;
+        return this.f29253e;
     }
 
     public final f getOnSizeChanged() {
-        return this.f30032a;
+        return this.f29249a;
     }
 
     public final boolean getVkVisibility() {
-        return this.f30035d;
+        return this.f29252d;
     }
 
     @Override // android.view.View
-    public final void onSizeChanged(int i10, int i11, int i12, int i13) {
-        super.onSizeChanged(i10, i11, i12, i13);
-        if (this.f30033b == i10 && this.f30034c == i11) {
+    public final void onSizeChanged(int i7, int i10, int i11, int i12) {
+        super.onSizeChanged(i7, i10, i11, i12);
+        if (this.f29250b == i7 && this.f29251c == i10) {
             return;
         }
-        f fVar = this.f30032a;
+        f fVar = this.f29249a;
         if (fVar != null) {
-            fVar.invoke(Integer.valueOf(i10), Integer.valueOf(i11));
+            fVar.invoke(Integer.valueOf(i7), Integer.valueOf(i10));
         }
-        this.f30033b = i10;
-        this.f30034c = i11;
+        this.f29250b = i7;
+        this.f29251c = i10;
     }
 
     public final void setHideKeys(Set<String> set) {
         k.e(set, "hideKeys");
-        LinkedHashSet linkedHashSet = this.f30036e;
+        LinkedHashSet linkedHashSet = this.f29253e;
         k.c(linkedHashSet, "null cannot be cast to non-null type kotlin.collections.MutableSet<kotlin.String>");
-        if ((linkedHashSet instanceof Pe.a) && !(linkedHashSet instanceof Pe.f)) {
+        if ((linkedHashSet instanceof Re.a) && !(linkedHashSet instanceof Re.f)) {
             y.h(linkedHashSet, "kotlin.collections.MutableSet");
             throw null;
         }
@@ -210,33 +211,33 @@ public final class VKControlLayout extends FrameLayout {
     }
 
     public final void setOnSizeChanged(f fVar) {
-        this.f30032a = fVar;
+        this.f29249a = fVar;
     }
 
     public final void setVkVisibility(boolean z) {
-        this.f30035d = z;
-        int i10 = 0;
+        this.f29252d = z;
+        int i7 = 0;
         while (true) {
-            if (!(i10 < getChildCount())) {
+            if (!(i7 < getChildCount())) {
                 return;
             }
-            int i11 = i10 + 1;
-            View childAt = getChildAt(i10);
+            int i10 = i7 + 1;
+            View childAt = getChildAt(i7);
             if (childAt == null) {
                 throw new IndexOutOfBoundsException();
             }
             Object tag = childAt.getTag();
-            C0232o c0232o = tag instanceof C0232o ? (C0232o) tag : null;
-            if (c0232o != null) {
-                if (k.a(c0232o.a(), "visibility_switch")) {
+            C0354o c0354o = tag instanceof C0354o ? (C0354o) tag : null;
+            if (c0354o != null) {
+                if (k.a(c0354o.a(), "visibility_switch")) {
                     SingleVKView singleVKView = childAt instanceof SingleVKView ? (SingleVKView) childAt : null;
                     if (singleVKView != null) {
-                        singleVKView.setIconDrawable(n.k(this, z ? R.drawable.do_res_0x7f0801e7 : R.drawable.f28583dc));
+                        singleVKView.setIconDrawable(o.k(this, z ? R.drawable.do_res_0x7f0801e7 : R.drawable.dc));
                     }
                 }
                 setVKVisibility(childAt);
             }
-            i10 = i11;
+            i7 = i10;
         }
     }
 }

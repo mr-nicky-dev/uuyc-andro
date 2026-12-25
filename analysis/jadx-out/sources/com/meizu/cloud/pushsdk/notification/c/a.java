@@ -1,13 +1,13 @@
 package com.meizu.cloud.pushsdk.notification.c;
 
 import A0.AbstractC0055b;
+import Z.AbstractC0945a;
 import android.text.TextUtils;
 import com.xiaomi.mipush.sdk.Constants;
 import java.io.File;
 import java.io.FileFilter;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class a {
@@ -22,11 +22,11 @@ public class a {
                     FileOutputStream fileOutputStream = new FileOutputStream(str2 + "/" + file.getName());
                     byte[] bArr = new byte[5120];
                     while (true) {
-                        int i10 = fileInputStream.read(bArr);
-                        if (i10 == -1) {
+                        int i7 = fileInputStream.read(bArr);
+                        if (i7 == -1) {
                             break;
                         } else {
-                            fileOutputStream.write(bArr, 0, i10);
+                            fileOutputStream.write(bArr, 0, i7);
                         }
                     }
                     fileOutputStream.flush();
@@ -92,7 +92,7 @@ public class a {
                 try {
                     return Long.valueOf(str2).longValue() > Long.valueOf(file2.getName().split(Constants.ACCEPT_TIME_SEPARATOR_SERVER)[1]).longValue();
                 } catch (Exception e5) {
-                    c0.u(e5, new StringBuilder("filters file error "), "FileUtil");
+                    AbstractC0945a.y(e5, new StringBuilder("filters file error "), "FileUtil");
                     return true;
                 }
             }

@@ -1,51 +1,51 @@
 package io.sentry;
 
-import io.sentry.protocol.C2108g;
+import io.sentry.protocol.C2111g;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class K0 implements Q {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final K0 f37869b = new K0();
+    public static final K0 f38161b = new K0();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final o2 f37870a = o2.empty();
+    public final o2 f38162a = o2.empty();
 
     @Override // io.sentry.Z
     public final Z A(String str) {
-        return N0.f37897b;
+        return N0.f38189b;
     }
 
     @Override // io.sentry.Z
-    public final io.sentry.protocol.t B(C2108g c2108g) {
-        return io.sentry.protocol.t.f39047b;
+    public final io.sentry.protocol.t B(C2111g c2111g) {
+        return io.sentry.protocol.t.f39336b;
     }
 
     @Override // io.sentry.Z
     public final io.sentry.protocol.t C(O1 o5, G g10) {
-        return io.sentry.protocol.t.f39047b;
+        return io.sentry.protocol.t.f39336b;
     }
 
     @Override // io.sentry.Z
-    public final InterfaceC2066g0 b() {
+    public final InterfaceC2069g0 b() {
         return null;
     }
 
     @Override // io.sentry.Z
     /* JADX INFO: renamed from: clone */
-    public final Q m886clone() {
-        return f37869b;
+    public final Q m885clone() {
+        return f38161b;
     }
 
     @Override // io.sentry.Z
     public final X e() {
-        return M0.f37886b;
+        return M0.f38178b;
     }
 
     @Override // io.sentry.Z
     public final o2 h() {
-        return this.f37870a;
+        return this.f38162a;
     }
 
     @Override // io.sentry.Z
@@ -54,7 +54,7 @@ public final class K0 implements Q {
     }
 
     @Override // io.sentry.Z
-    public final InterfaceC2074i0 j() {
+    public final InterfaceC2077i0 j() {
         return null;
     }
 
@@ -69,23 +69,23 @@ public final class K0 implements Q {
     }
 
     @Override // io.sentry.Z
-    public final io.sentry.protocol.t p(U3.l lVar, G g10) {
-        return io.sentry.protocol.t.f39047b;
+    public final io.sentry.protocol.t p(U3.e eVar, G g10) {
+        return io.sentry.protocol.t.f39336b;
     }
 
     @Override // io.sentry.Z
-    public final io.sentry.protocol.t q(C2055d1 c2055d1) {
-        return io.sentry.protocol.t.f39047b;
+    public final io.sentry.protocol.t q(C2058d1 c2058d1) {
+        return io.sentry.protocol.t.f39336b;
     }
 
     @Override // io.sentry.Z
-    public final InterfaceC2074i0 s(J2 j10, K2 k10) {
-        return V0.f37949a;
+    public final InterfaceC2077i0 s(J2 j10, K2 k10) {
+        return V0.f38241a;
     }
 
     @Override // io.sentry.Z
     public final io.sentry.protocol.t t(String str, U1 u10, B.C c10) {
-        return io.sentry.protocol.t.f39047b;
+        return io.sentry.protocol.t.f39336b;
     }
 
     @Override // io.sentry.Z
@@ -100,17 +100,17 @@ public final class K0 implements Q {
 
     @Override // io.sentry.Z
     public final io.sentry.protocol.t y(q2 q2Var, G g10) {
-        return io.sentry.protocol.t.f39047b;
+        return io.sentry.protocol.t.f39336b;
     }
 
     @Override // io.sentry.Z
-    public final io.sentry.protocol.t z(io.sentry.protocol.A a10, H2 h5, G g10, C2067g1 c2067g1) {
-        return io.sentry.protocol.t.f39047b;
+    public final io.sentry.protocol.t z(io.sentry.protocol.A a10, H2 h5, G g10, C2070g1 c2070g1) {
+        return io.sentry.protocol.t.f39336b;
     }
 
     /* JADX INFO: renamed from: clone, reason: collision with other method in class */
-    public final Object m882clone() {
-        return f37869b;
+    public final Object m881clone() {
+        return f38161b;
     }
 
     @Override // io.sentry.Z
@@ -130,11 +130,11 @@ public final class K0 implements Q {
     }
 
     @Override // io.sentry.Z
-    public final void u(InterfaceC2113r1 interfaceC2113r1) {
+    public final void u(InterfaceC2116r1 interfaceC2116r1) {
     }
 
     @Override // io.sentry.Z
-    public final void d(C2057e c2057e, G g10) {
+    public final void d(C2060e c2060e, G g10) {
     }
 
     @Override // io.sentry.Z

@@ -1,6 +1,6 @@
 .class public final Lio/sentry/cache/tape/h;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/io/Closeable;
@@ -93,7 +93,7 @@
 
     .line 18
     .line 19
-    invoke-virtual {p0}, Lio/sentry/cache/tape/h;->y()V
+    invoke-virtual {p0}, Lio/sentry/cache/tape/h;->J()V
 
     .line 20
     .line 21
@@ -101,7 +101,7 @@
     return-void
 .end method
 
-.method public static C(I[B)I
+.method public static K(I[B)I
     .locals 2
 
     .line 1
@@ -173,7 +173,7 @@
     return v0
 .end method
 
-.method public static D(I[B)J
+.method public static L(I[B)J
     .locals 7
 
     .line 1
@@ -362,7 +362,183 @@
     return-wide v0
 .end method
 
-.method public static f0([BII)V
+.method public static h(Ljava/io/File;)Ljava/io/RandomAccessFile;
+    .locals 7
+
+    .line 1
+    invoke-virtual {p0}, Ljava/io/File;->exists()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    const-string v1, "rwd"
+
+    .line 6
+    .line 7
+    if-nez v0, :cond_1
+
+    .line 8
+    .line 9
+    new-instance v0, Ljava/io/File;
+
+    .line 10
+    .line 11
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    .line 12
+    .line 13
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
+    invoke-virtual {p0}, Ljava/io/File;->getPath()Ljava/lang/String;
+
+    .line 17
+    .line 18
+    .line 19
+    move-result-object v3
+
+    .line 20
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v3, ".tmp"
+
+    .line 24
+    .line 25
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 29
+    .line 30
+    .line 31
+    move-result-object v2
+
+    .line 32
+    invoke-direct {v0, v2}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+
+    .line 33
+    .line 34
+    .line 35
+    new-instance v2, Ljava/io/RandomAccessFile;
+
+    .line 36
+    .line 37
+    invoke-direct {v2, v0, v1}, Ljava/io/RandomAccessFile;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    .line 38
+    .line 39
+    .line 40
+    const-wide/16 v3, 0x1000
+
+    .line 41
+    .line 42
+    :try_start_0
+    invoke-virtual {v2, v3, v4}, Ljava/io/RandomAccessFile;->setLength(J)V
+
+    .line 43
+    .line 44
+    .line 45
+    const-wide/16 v5, 0x0
+
+    .line 46
+    .line 47
+    invoke-virtual {v2, v5, v6}, Ljava/io/RandomAccessFile;->seek(J)V
+
+    .line 48
+    .line 49
+    .line 50
+    const v5, -0x7fffffff
+
+    .line 51
+    .line 52
+    .line 53
+    invoke-virtual {v2, v5}, Ljava/io/RandomAccessFile;->writeInt(I)V
+
+    .line 54
+    .line 55
+    .line 56
+    invoke-virtual {v2, v3, v4}, Ljava/io/RandomAccessFile;->writeLong(J)V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 57
+    .line 58
+    .line 59
+    invoke-virtual {v2}, Ljava/io/RandomAccessFile;->close()V
+
+    .line 60
+    .line 61
+    .line 62
+    invoke-virtual {v0, p0}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
+
+    .line 63
+    .line 64
+    .line 65
+    move-result v0
+
+    .line 66
+    if-eqz v0, :cond_0
+
+    .line 67
+    .line 68
+    goto :goto_0
+
+    .line 69
+    :cond_0
+    new-instance p0, Ljava/io/IOException;
+
+    .line 70
+    .line 71
+    const-string v0, "Rename failed!"
+
+    .line 72
+    .line 73
+    invoke-direct {p0, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    .line 74
+    .line 75
+    .line 76
+    throw p0
+
+    .line 77
+    :catchall_0
+    move-exception p0
+
+    .line 78
+    invoke-virtual {v2}, Ljava/io/RandomAccessFile;->close()V
+
+    .line 79
+    .line 80
+    .line 81
+    throw p0
+
+    .line 82
+    :cond_1
+    :goto_0
+    new-instance v0, Ljava/io/RandomAccessFile;
+
+    .line 83
+    .line 84
+    invoke-direct {v0, p0, v1}, Ljava/io/RandomAccessFile;-><init>(Ljava/io/File;Ljava/lang/String;)V
+
+    .line 85
+    .line 86
+    .line 87
+    return-object v0
+.end method
+
+.method public static i0([BII)V
     .locals 2
 
     .line 1
@@ -592,185 +768,343 @@
     return-void
 .end method
 
-.method public static w(Ljava/io/File;)Ljava/io/RandomAccessFile;
-    .locals 7
+
+# virtual methods
+.method public final D(J)Lio/sentry/cache/tape/f;
+    .locals 2
 
     .line 1
-    invoke-virtual {p0}, Ljava/io/File;->exists()Z
+    const-wide/16 v0, 0x0
 
     .line 2
     .line 3
-    .line 4
-    move-result v0
+    cmp-long v0, p1, v0
 
+    .line 4
     .line 5
-    const-string v1, "rwd"
+    if-nez v0, :cond_0
 
     .line 6
     .line 7
-    if-nez v0, :cond_1
+    goto :goto_0
 
     .line 8
+    :cond_0
+    const/4 v0, 0x4
+
     .line 9
-    new-instance v0, Ljava/io/File;
+    iget-object v1, p0, Lio/sentry/cache/tape/h;->g:[B
 
     .line 10
     .line 11
-    new-instance v2, Ljava/lang/StringBuilder;
+    invoke-virtual {p0, v0, p1, p2, v1}, Lio/sentry/cache/tape/h;->Z(IJ[B)Z
 
     .line 12
     .line 13
-    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+    .line 14
+    move-result v0
 
+    .line 15
+    if-nez v0, :cond_1
+
+    .line 16
+    .line 17
+    :goto_0
+    sget-object p1, Lio/sentry/cache/tape/f;->c:Lio/sentry/cache/tape/f;
+
+    .line 18
+    .line 19
+    return-object p1
+
+    .line 20
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 21
+    invoke-static {v0, v1}, Lio/sentry/cache/tape/h;->K(I[B)I
+
+    .line 22
+    .line 23
+    .line 24
+    move-result v0
+
+    .line 25
+    new-instance v1, Lio/sentry/cache/tape/f;
+
+    .line 26
+    .line 27
+    invoke-direct {v1, p1, p2, v0}, Lio/sentry/cache/tape/f;-><init>(JI)V
+
+    .line 28
+    .line 29
+    .line 30
+    return-object v1
+.end method
+
+.method public final J()V
+    .locals 8
+
+    .line 1
+    iget-object v0, p0, Lio/sentry/cache/tape/h;->a:Ljava/io/RandomAccessFile;
+
+    .line 2
+    .line 3
+    const-wide/16 v1, 0x0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, v1, v2}, Ljava/io/RandomAccessFile;->seek(J)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v0, p0, Lio/sentry/cache/tape/h;->a:Ljava/io/RandomAccessFile;
+
+    .line 9
+    .line 10
+    iget-object v1, p0, Lio/sentry/cache/tape/h;->g:[B
+
+    .line 11
+    .line 12
+    invoke-virtual {v0, v1}, Ljava/io/RandomAccessFile;->readFully([B)V
+
+    .line 13
     .line 14
     .line 15
+    const/4 v0, 0x4
+
     .line 16
-    invoke-virtual {p0}, Ljava/io/File;->getPath()Ljava/lang/String;
+    invoke-static {v0, v1}, Lio/sentry/cache/tape/h;->L(I[B)J
 
     .line 17
     .line 18
     .line 19
-    move-result-object v3
+    move-result-wide v2
 
     .line 20
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    iput-wide v2, p0, Lio/sentry/cache/tape/h;->c:J
 
     .line 21
     .line 22
+    const/16 v0, 0xc
+
     .line 23
-    const-string v3, ".tmp"
-
     .line 24
-    .line 25
-    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-static {v0, v1}, Lio/sentry/cache/tape/h;->K(I[B)I
 
+    .line 25
     .line 26
     .line 27
+    move-result v0
+
     .line 28
-    invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iput v0, p0, Lio/sentry/cache/tape/h;->d:I
 
     .line 29
     .line 30
-    .line 31
-    move-result-object v2
+    const/16 v0, 0x10
 
+    .line 31
     .line 32
-    invoke-direct {v0, v2}, Ljava/io/File;-><init>(Ljava/lang/String;)V
+    invoke-static {v0, v1}, Lio/sentry/cache/tape/h;->L(I[B)J
 
     .line 33
     .line 34
     .line 35
-    new-instance v2, Ljava/io/RandomAccessFile;
+    move-result-wide v2
 
     .line 36
-    .line 37
-    invoke-direct {v2, v0, v1}, Ljava/io/RandomAccessFile;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    const/16 v0, 0x18
 
+    .line 37
     .line 38
+    invoke-static {v0, v1}, Lio/sentry/cache/tape/h;->L(I[B)J
+
     .line 39
     .line 40
-    const-wide/16 v3, 0x1000
-
     .line 41
+    move-result-wide v0
+
     .line 42
-    :try_start_0
-    invoke-virtual {v2, v3, v4}, Ljava/io/RandomAccessFile;->setLength(J)V
+    iget-wide v4, p0, Lio/sentry/cache/tape/h;->c:J
 
     .line 43
     .line 44
+    iget-object v6, p0, Lio/sentry/cache/tape/h;->a:Ljava/io/RandomAccessFile;
+
     .line 45
-    const-wide/16 v5, 0x0
-
     .line 46
-    .line 47
-    invoke-virtual {v2, v5, v6}, Ljava/io/RandomAccessFile;->seek(J)V
+    invoke-virtual {v6}, Ljava/io/RandomAccessFile;->length()J
 
+    .line 47
     .line 48
     .line 49
+    move-result-wide v6
+
     .line 50
-    const v5, -0x7fffffff
+    cmp-long v4, v4, v6
 
     .line 51
     .line 52
-    .line 53
-    invoke-virtual {v2, v5}, Ljava/io/RandomAccessFile;->writeInt(I)V
+    if-gtz v4, :cond_1
 
+    .line 53
     .line 54
+    iget-wide v4, p0, Lio/sentry/cache/tape/h;->c:J
+
     .line 55
     .line 56
-    invoke-virtual {v2, v3, v4}, Ljava/io/RandomAccessFile;->writeLong(J)V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    const-wide/16 v6, 0x20
 
     .line 57
     .line 58
-    .line 59
-    invoke-virtual {v2}, Ljava/io/RandomAccessFile;->close()V
+    cmp-long v4, v4, v6
 
+    .line 59
     .line 60
+    if-lez v4, :cond_0
+
     .line 61
     .line 62
-    invoke-virtual {v0, p0}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
+    invoke-virtual {p0, v2, v3}, Lio/sentry/cache/tape/h;->D(J)Lio/sentry/cache/tape/f;
 
     .line 63
     .line 64
     .line 65
-    move-result v0
+    move-result-object v2
 
     .line 66
-    if-eqz v0, :cond_0
+    iput-object v2, p0, Lio/sentry/cache/tape/h;->e:Lio/sentry/cache/tape/f;
 
     .line 67
     .line 68
-    goto :goto_0
+    invoke-virtual {p0, v0, v1}, Lio/sentry/cache/tape/h;->D(J)Lio/sentry/cache/tape/f;
 
     .line 69
-    :cond_0
-    new-instance p0, Ljava/io/IOException;
-
     .line 70
     .line 71
-    const-string v0, "Rename failed!"
+    move-result-object v0
 
     .line 72
+    iput-object v0, p0, Lio/sentry/cache/tape/h;->f:Lio/sentry/cache/tape/f;
+
     .line 73
-    invoke-direct {p0, v0}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
     .line 74
-    .line 75
-    .line 76
-    throw p0
+    return-void
 
+    .line 75
+    :cond_0
+    new-instance v0, Ljava/io/IOException;
+
+    .line 76
     .line 77
-    :catchall_0
-    move-exception p0
+    new-instance v1, Ljava/lang/StringBuilder;
 
     .line 78
-    invoke-virtual {v2}, Ljava/io/RandomAccessFile;->close()V
-
     .line 79
+    const-string v2, "File is corrupt; length stored in header ("
+
     .line 80
     .line 81
-    throw p0
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 82
-    :cond_1
-    :goto_0
-    new-instance v0, Ljava/io/RandomAccessFile;
-
     .line 83
     .line 84
-    invoke-direct {v0, p0, v1}, Ljava/io/RandomAccessFile;-><init>(Ljava/io/File;Ljava/lang/String;)V
+    iget-wide v2, p0, Lio/sentry/cache/tape/h;->c:J
 
     .line 85
     .line 86
+    const-string v4, ") is invalid."
+
     .line 87
-    return-object v0
+    .line 88
+    invoke-static {v2, v3, v4, v1}, LZ/a;->k(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
+
+    .line 89
+    .line 90
+    .line 91
+    move-result-object v1
+
+    .line 92
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    .line 93
+    .line 94
+    .line 95
+    throw v0
+
+    .line 96
+    :cond_1
+    new-instance v0, Ljava/io/IOException;
+
+    .line 97
+    .line 98
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    .line 99
+    .line 100
+    const-string v2, "File is truncated. Expected length: "
+
+    .line 101
+    .line 102
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 103
+    .line 104
+    .line 105
+    iget-wide v2, p0, Lio/sentry/cache/tape/h;->c:J
+
+    .line 106
+    .line 107
+    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 108
+    .line 109
+    .line 110
+    const-string v2, ", Actual length: "
+
+    .line 111
+    .line 112
+    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 113
+    .line 114
+    .line 115
+    iget-object v2, p0, Lio/sentry/cache/tape/h;->a:Ljava/io/RandomAccessFile;
+
+    .line 116
+    .line 117
+    invoke-virtual {v2}, Ljava/io/RandomAccessFile;->length()J
+
+    .line 118
+    .line 119
+    .line 120
+    move-result-wide v2
+
+    .line 121
+    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
+
+    .line 122
+    .line 123
+    .line 124
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 125
+    .line 126
+    .line 127
+    move-result-object v1
+
+    .line 128
+    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
+
+    .line 129
+    .line 130
+    .line 131
+    throw v0
 .end method
 
-
-# virtual methods
-.method public final H(I)V
+.method public final P(I)V
     .locals 16
 
     .line 1
@@ -879,7 +1213,7 @@
     add-long/2addr v3, v5
 
     .line 47
-    invoke-virtual {v0, v3, v4}, Lio/sentry/cache/tape/h;->d0(J)J
+    invoke-virtual {v0, v3, v4}, Lio/sentry/cache/tape/h;->b0(J)J
 
     .line 48
     .line 49
@@ -894,7 +1228,7 @@
 
     .line 53
     .line 54
-    invoke-virtual {v0, v5, v3, v4, v6}, Lio/sentry/cache/tape/h;->O(IJ[B)Z
+    invoke-virtual {v0, v5, v3, v4, v6}, Lio/sentry/cache/tape/h;->Z(IJ[B)Z
 
     .line 55
     .line 56
@@ -910,7 +1244,7 @@
 
     .line 61
     :cond_2
-    invoke-static {v2, v6}, Lio/sentry/cache/tape/h;->C(I[B)I
+    invoke-static {v2, v6}, Lio/sentry/cache/tape/h;->K(I[B)I
 
     .line 62
     .line 63
@@ -1126,7 +1460,7 @@
     throw v1
 .end method
 
-.method public final L()V
+.method public final Y()V
     .locals 1
 
     .line 1
@@ -1148,7 +1482,7 @@
     .line 9
     .line 10
     .line 11
-    invoke-static {v0}, Lio/sentry/cache/tape/h;->w(Ljava/io/File;)Ljava/io/RandomAccessFile;
+    invoke-static {v0}, Lio/sentry/cache/tape/h;->h(Ljava/io/File;)Ljava/io/RandomAccessFile;
 
     .line 12
     .line 13
@@ -1160,7 +1494,7 @@
 
     .line 16
     .line 17
-    invoke-virtual {p0}, Lio/sentry/cache/tape/h;->y()V
+    invoke-virtual {p0}, Lio/sentry/cache/tape/h;->J()V
 
     .line 18
     .line 19
@@ -1168,7 +1502,7 @@
     return-void
 .end method
 
-.method public final O(IJ[B)Z
+.method public final Z(IJ[B)Z
     .locals 5
 
     .line 1
@@ -1176,7 +1510,7 @@
 
     .line 2
     :try_start_0
-    invoke-virtual {p0, p2, p3}, Lio/sentry/cache/tape/h;->d0(J)J
+    invoke-virtual {p0, p2, p3}, Lio/sentry/cache/tape/h;->b0(J)J
 
     .line 3
     .line 4
@@ -1292,7 +1626,7 @@
 
     .line 54
     :catchall_0
-    invoke-virtual {p0}, Lio/sentry/cache/tape/h;->L()V
+    invoke-virtual {p0}, Lio/sentry/cache/tape/h;->Y()V
 
     .line 55
     .line 56
@@ -1305,7 +1639,7 @@
 
     .line 59
     :catch_1
-    invoke-virtual {p0}, Lio/sentry/cache/tape/h;->L()V
+    invoke-virtual {p0}, Lio/sentry/cache/tape/h;->Y()V
 
     .line 60
     .line 61
@@ -1318,7 +1652,7 @@
     .locals 4
 
     .line 1
-    invoke-virtual {p0, p2, p3}, Lio/sentry/cache/tape/h;->d0(J)J
+    invoke-virtual {p0, p2, p3}, Lio/sentry/cache/tape/h;->b0(J)J
 
     .line 2
     .line 3
@@ -1419,6 +1753,39 @@
     .line 49
     .line 50
     return-void
+.end method
+
+.method public final b0(J)J
+    .locals 4
+
+    .line 1
+    iget-wide v0, p0, Lio/sentry/cache/tape/h;->c:J
+
+    .line 2
+    .line 3
+    cmp-long v2, p1, v0
+
+    .line 4
+    .line 5
+    if-gez v2, :cond_0
+
+    .line 6
+    .line 7
+    return-wide p1
+
+    .line 8
+    :cond_0
+    const-wide/16 v2, 0x20
+
+    .line 9
+    .line 10
+    add-long/2addr p1, v2
+
+    .line 11
+    sub-long/2addr p1, v0
+
+    .line 12
+    return-wide p1
 .end method
 
 .method public final clear()V
@@ -1612,39 +1979,6 @@
     return-void
 .end method
 
-.method public final d0(J)J
-    .locals 4
-
-    .line 1
-    iget-wide v0, p0, Lio/sentry/cache/tape/h;->c:J
-
-    .line 2
-    .line 3
-    cmp-long v2, p1, v0
-
-    .line 4
-    .line 5
-    if-gez v2, :cond_0
-
-    .line 6
-    .line 7
-    return-wide p1
-
-    .line 8
-    :cond_0
-    const-wide/16 v2, 0x20
-
-    .line 9
-    .line 10
-    add-long/2addr p1, v2
-
-    .line 11
-    sub-long/2addr p1, v0
-
-    .line 12
-    return-wide p1
-.end method
-
 .method public final e0(JJIJ)V
     .locals 3
 
@@ -1674,7 +2008,7 @@
     const/4 v2, 0x0
 
     .line 14
-    invoke-static {v1, v2, v0}, Lio/sentry/cache/tape/h;->f0([BII)V
+    invoke-static {v1, v2, v0}, Lio/sentry/cache/tape/h;->i0([BII)V
 
     .line 15
     .line 16
@@ -1691,7 +2025,7 @@
 
     .line 22
     .line 23
-    invoke-static {v1, p1, p5}, Lio/sentry/cache/tape/h;->f0([BII)V
+    invoke-static {v1, p1, p5}, Lio/sentry/cache/tape/h;->i0([BII)V
 
     .line 24
     .line 25
@@ -1862,338 +2196,4 @@
 
     .line 62
     return-object v0
-.end method
-
-.method public final x(J)Lio/sentry/cache/tape/f;
-    .locals 2
-
-    .line 1
-    const-wide/16 v0, 0x0
-
-    .line 2
-    .line 3
-    cmp-long v0, p1, v0
-
-    .line 4
-    .line 5
-    if-nez v0, :cond_0
-
-    .line 6
-    .line 7
-    goto :goto_0
-
-    .line 8
-    :cond_0
-    const/4 v0, 0x4
-
-    .line 9
-    iget-object v1, p0, Lio/sentry/cache/tape/h;->g:[B
-
-    .line 10
-    .line 11
-    invoke-virtual {p0, v0, p1, p2, v1}, Lio/sentry/cache/tape/h;->O(IJ[B)Z
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v0
-
-    .line 15
-    if-nez v0, :cond_1
-
-    .line 16
-    .line 17
-    :goto_0
-    sget-object p1, Lio/sentry/cache/tape/f;->c:Lio/sentry/cache/tape/f;
-
-    .line 18
-    .line 19
-    return-object p1
-
-    .line 20
-    :cond_1
-    const/4 v0, 0x0
-
-    .line 21
-    invoke-static {v0, v1}, Lio/sentry/cache/tape/h;->C(I[B)I
-
-    .line 22
-    .line 23
-    .line 24
-    move-result v0
-
-    .line 25
-    new-instance v1, Lio/sentry/cache/tape/f;
-
-    .line 26
-    .line 27
-    invoke-direct {v1, p1, p2, v0}, Lio/sentry/cache/tape/f;-><init>(JI)V
-
-    .line 28
-    .line 29
-    .line 30
-    return-object v1
-.end method
-
-.method public final y()V
-    .locals 8
-
-    .line 1
-    iget-object v0, p0, Lio/sentry/cache/tape/h;->a:Ljava/io/RandomAccessFile;
-
-    .line 2
-    .line 3
-    const-wide/16 v1, 0x0
-
-    .line 4
-    .line 5
-    invoke-virtual {v0, v1, v2}, Ljava/io/RandomAccessFile;->seek(J)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v0, p0, Lio/sentry/cache/tape/h;->a:Ljava/io/RandomAccessFile;
-
-    .line 9
-    .line 10
-    iget-object v1, p0, Lio/sentry/cache/tape/h;->g:[B
-
-    .line 11
-    .line 12
-    invoke-virtual {v0, v1}, Ljava/io/RandomAccessFile;->readFully([B)V
-
-    .line 13
-    .line 14
-    .line 15
-    const/4 v0, 0x4
-
-    .line 16
-    invoke-static {v0, v1}, Lio/sentry/cache/tape/h;->D(I[B)J
-
-    .line 17
-    .line 18
-    .line 19
-    move-result-wide v2
-
-    .line 20
-    iput-wide v2, p0, Lio/sentry/cache/tape/h;->c:J
-
-    .line 21
-    .line 22
-    const/16 v0, 0xc
-
-    .line 23
-    .line 24
-    invoke-static {v0, v1}, Lio/sentry/cache/tape/h;->C(I[B)I
-
-    .line 25
-    .line 26
-    .line 27
-    move-result v0
-
-    .line 28
-    iput v0, p0, Lio/sentry/cache/tape/h;->d:I
-
-    .line 29
-    .line 30
-    const/16 v0, 0x10
-
-    .line 31
-    .line 32
-    invoke-static {v0, v1}, Lio/sentry/cache/tape/h;->D(I[B)J
-
-    .line 33
-    .line 34
-    .line 35
-    move-result-wide v2
-
-    .line 36
-    const/16 v0, 0x18
-
-    .line 37
-    .line 38
-    invoke-static {v0, v1}, Lio/sentry/cache/tape/h;->D(I[B)J
-
-    .line 39
-    .line 40
-    .line 41
-    move-result-wide v0
-
-    .line 42
-    iget-wide v4, p0, Lio/sentry/cache/tape/h;->c:J
-
-    .line 43
-    .line 44
-    iget-object v6, p0, Lio/sentry/cache/tape/h;->a:Ljava/io/RandomAccessFile;
-
-    .line 45
-    .line 46
-    invoke-virtual {v6}, Ljava/io/RandomAccessFile;->length()J
-
-    .line 47
-    .line 48
-    .line 49
-    move-result-wide v6
-
-    .line 50
-    cmp-long v4, v4, v6
-
-    .line 51
-    .line 52
-    if-gtz v4, :cond_1
-
-    .line 53
-    .line 54
-    iget-wide v4, p0, Lio/sentry/cache/tape/h;->c:J
-
-    .line 55
-    .line 56
-    const-wide/16 v6, 0x20
-
-    .line 57
-    .line 58
-    cmp-long v4, v4, v6
-
-    .line 59
-    .line 60
-    if-lez v4, :cond_0
-
-    .line 61
-    .line 62
-    invoke-virtual {p0, v2, v3}, Lio/sentry/cache/tape/h;->x(J)Lio/sentry/cache/tape/f;
-
-    .line 63
-    .line 64
-    .line 65
-    move-result-object v2
-
-    .line 66
-    iput-object v2, p0, Lio/sentry/cache/tape/h;->e:Lio/sentry/cache/tape/f;
-
-    .line 67
-    .line 68
-    invoke-virtual {p0, v0, v1}, Lio/sentry/cache/tape/h;->x(J)Lio/sentry/cache/tape/f;
-
-    .line 69
-    .line 70
-    .line 71
-    move-result-object v0
-
-    .line 72
-    iput-object v0, p0, Lio/sentry/cache/tape/h;->f:Lio/sentry/cache/tape/f;
-
-    .line 73
-    .line 74
-    return-void
-
-    .line 75
-    :cond_0
-    new-instance v0, Ljava/io/IOException;
-
-    .line 76
-    .line 77
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 78
-    .line 79
-    const-string v2, "File is corrupt; length stored in header ("
-
-    .line 80
-    .line 81
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 82
-    .line 83
-    .line 84
-    iget-wide v2, p0, Lio/sentry/cache/tape/h;->c:J
-
-    .line 85
-    .line 86
-    const-string v4, ") is invalid."
-
-    .line 87
-    .line 88
-    invoke-static {v2, v3, v4, v1}, LZ/a;->k(JLjava/lang/String;Ljava/lang/StringBuilder;)Ljava/lang/String;
-
-    .line 89
-    .line 90
-    .line 91
-    move-result-object v1
-
-    .line 92
-    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    .line 93
-    .line 94
-    .line 95
-    throw v0
-
-    .line 96
-    :cond_1
-    new-instance v0, Ljava/io/IOException;
-
-    .line 97
-    .line 98
-    new-instance v1, Ljava/lang/StringBuilder;
-
-    .line 99
-    .line 100
-    const-string v2, "File is truncated. Expected length: "
-
-    .line 101
-    .line 102
-    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 103
-    .line 104
-    .line 105
-    iget-wide v2, p0, Lio/sentry/cache/tape/h;->c:J
-
-    .line 106
-    .line 107
-    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 108
-    .line 109
-    .line 110
-    const-string v2, ", Actual length: "
-
-    .line 111
-    .line 112
-    invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 113
-    .line 114
-    .line 115
-    iget-object v2, p0, Lio/sentry/cache/tape/h;->a:Ljava/io/RandomAccessFile;
-
-    .line 116
-    .line 117
-    invoke-virtual {v2}, Ljava/io/RandomAccessFile;->length()J
-
-    .line 118
-    .line 119
-    .line 120
-    move-result-wide v2
-
-    .line 121
-    invoke-virtual {v1, v2, v3}, Ljava/lang/StringBuilder;->append(J)Ljava/lang/StringBuilder;
-
-    .line 122
-    .line 123
-    .line 124
-    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 125
-    .line 126
-    .line 127
-    move-result-object v1
-
-    .line 128
-    invoke-direct {v0, v1}, Ljava/io/IOException;-><init>(Ljava/lang/String;)V
-
-    .line 129
-    .line 130
-    .line 131
-    throw v0
 .end method

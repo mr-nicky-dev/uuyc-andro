@@ -1,6 +1,6 @@
 .class public final Lw6/c;
 .super LN6/j;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/graphics/drawable/Drawable$Callback;
@@ -2528,7 +2528,7 @@
 
     .line 234
     .line 235
-    iget-object v4, v0, LN6/j;->q:LI4/c;
+    iget-object v4, v0, LN6/j;->q:LU7/e;
 
     .line 236
     .line 237
@@ -2552,7 +2552,7 @@
 
     .line 246
     .line 247
-    invoke-virtual/range {v13 .. v18}, LN6/p;->a(LN6/n;FLandroid/graphics/RectF;LI4/c;Landroid/graphics/Path;)V
+    invoke-virtual/range {v13 .. v18}, LN6/p;->a(LN6/n;FLandroid/graphics/RectF;LU7/e;Landroid/graphics/Path;)V
 
     .line 248
     .line 249
@@ -3097,7 +3097,7 @@
 
     .line 504
     .line 505
-    invoke-virtual {v3, v14, v6, v5}, LJ6/d;->e(Landroid/content/Context;Landroid/text/TextPaint;Ldb/a;)V
+    invoke-virtual {v3, v14, v6, v5}, LJ6/d;->e(Landroid/content/Context;Landroid/text/TextPaint;Li1/c;)V
 
     .line 506
     .line 507

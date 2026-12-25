@@ -1,10 +1,10 @@
 .class public final Lp1/b;
-.super LE/e;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Li1/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final b:Lp1/b;
+.field public static final d:Lp1/b;
 
 
 # direct methods
@@ -21,7 +21,7 @@
     .line 4
     .line 5
     .line 6
-    sput-object v0, Lp1/b;->b:Lp1/b;
+    sput-object v0, Lp1/b;->d:Lp1/b;
 
     .line 7
     .line 8
@@ -30,17 +30,7 @@
 
 
 # virtual methods
-.method public final B(Lp1/f;)Z
-    .locals 0
-
-    .line 1
-    const/4 p1, 0x0
-
-    .line 2
-    return p1
-.end method
-
-.method public final E(Lp1/f;)Ljava/lang/Object;
+.method public final D(Lp1/f;)Ljava/lang/Object;
     .locals 1
 
     .line 1
@@ -58,4 +48,14 @@
     .line 7
     .line 8
     throw p1
+.end method
+
+.method public final s(Lp1/f;)Z
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    return p1
 .end method

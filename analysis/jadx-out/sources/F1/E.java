@@ -1,27 +1,25 @@
 package F1;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+import F0.R0;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class E implements F {
+public final class E implements G, R0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Object f5673a;
+    public final C0512d f6357a;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final boolean f5674b;
-
-    public E(Object obj, boolean z) {
-        this.f5673a = obj;
-        this.f5674b = z;
+    public E(C0512d c0512d) {
+        this.f6357a = c0512d;
     }
 
-    @Override // F1.F
+    @Override // F1.G
     public final boolean b() {
-        return this.f5674b;
+        return this.f6357a.f6373e;
     }
 
-    @Override // F0.S0
+    @Override // F0.R0
     public final Object getValue() {
-        return this.f5673a;
+        return this.f6357a.getValue();
     }
 }

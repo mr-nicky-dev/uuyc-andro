@@ -1,6 +1,6 @@
 .class public abstract synthetic LC1/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -233,19 +233,7 @@
     return-void
 .end method
 
-.method public static bridge synthetic n(Lcom/remote/widget/floatwindow/FloatingEdgeView;Ljava/util/List;)V
-    .locals 0
-
-    .line 1
-    invoke-virtual {p0, p1}, Landroid/widget/FrameLayout;->setSystemGestureExclusionRects(Ljava/util/List;)V
-
-    .line 2
-    .line 3
-    .line 4
-    return-void
-.end method
-
-.method public static bridge synthetic o(Landroid/view/InputDevice;)Z
+.method public static bridge synthetic n(Landroid/view/InputDevice;)Z
     .locals 0
 
     .line 1
@@ -260,7 +248,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic p(Landroid/text/TextPaint;Ljava/lang/CharSequence;II)I
+.method public static bridge synthetic o(Landroid/text/TextPaint;Ljava/lang/CharSequence;II)I
     .locals 7
 
     .line 1
@@ -296,7 +284,7 @@
     return p0
 .end method
 
-.method public static bridge synthetic q()Landroid/graphics/BlendMode;
+.method public static bridge synthetic p()Landroid/graphics/BlendMode;
     .locals 1
 
     .line 1
@@ -307,7 +295,7 @@
     return-object v0
 .end method
 
-.method public static bridge synthetic r()Landroid/graphics/BlendMode;
+.method public static bridge synthetic q()Landroid/graphics/BlendMode;
     .locals 1
 
     .line 1
@@ -318,7 +306,7 @@
     return-object v0
 .end method
 
-.method public static bridge synthetic s()Landroid/graphics/BlendMode;
+.method public static bridge synthetic r()Landroid/graphics/BlendMode;
     .locals 1
 
     .line 1
@@ -329,7 +317,7 @@
     return-object v0
 .end method
 
-.method public static bridge synthetic t()Landroid/graphics/BlendMode;
+.method public static bridge synthetic s()Landroid/graphics/BlendMode;
     .locals 1
 
     .line 1
@@ -340,7 +328,7 @@
     return-object v0
 .end method
 
-.method public static bridge synthetic u()Landroid/graphics/BlendMode;
+.method public static bridge synthetic t()Landroid/graphics/BlendMode;
     .locals 1
 
     .line 1
@@ -351,11 +339,22 @@
     return-object v0
 .end method
 
-.method public static bridge synthetic v()Landroid/graphics/BlendMode;
+.method public static bridge synthetic u()Landroid/graphics/BlendMode;
     .locals 1
 
     .line 1
     sget-object v0, Landroid/graphics/BlendMode;->DST:Landroid/graphics/BlendMode;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public static bridge synthetic v()Landroid/graphics/BlendMode;
+    .locals 1
+
+    .line 1
+    sget-object v0, Landroid/graphics/BlendMode;->DST_OVER:Landroid/graphics/BlendMode;
 
     .line 2
     .line 3

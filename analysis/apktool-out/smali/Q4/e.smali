@@ -1,10 +1,10 @@
 .class public final LQ4/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final a:Lio/sentry/hints/i;
+.field public static final a:Lh8/h;
 
 .field public static volatile b:LQ4/e; = null
 
@@ -21,38 +21,34 @@
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 2
+    .locals 1
 
     .line 1
-    new-instance v0, Lio/sentry/hints/i;
+    new-instance v0, Lh8/h;
 
     .line 2
     .line 3
-    const/16 v1, 0xa
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lio/sentry/hints/i;-><init>(I)V
-
     .line 6
+    sput-object v0, LQ4/e;->a:Lh8/h;
+
     .line 7
     .line 8
-    sput-object v0, LQ4/e;->a:Lio/sentry/hints/i;
+    invoke-static {}, LR4/c;->c()LR4/c;
 
     .line 9
     .line 10
-    invoke-static {}, LR4/c;->c()LR4/c;
-
     .line 11
-    .line 12
-    .line 13
     move-result-object v0
 
-    .line 14
+    .line 12
     sput-object v0, LQ4/e;->d:LR4/c;
 
-    .line 15
-    .line 16
+    .line 13
+    .line 14
     return-void
 .end method
 
@@ -142,7 +138,7 @@
 
     .line 33
     :cond_2
-    new-instance v0, LK4/a;
+    new-instance v0, LAe/g;
 
     .line 34
     .line 35
@@ -361,7 +357,7 @@
     move-result-object p1
 
     .line 90
-    invoke-static {p1}, LOf/d;->r([Ljava/lang/StackTraceElement;)Ljava/lang/String;
+    invoke-static {p1}, Lfb/a;->j([Ljava/lang/StackTraceElement;)Ljava/lang/String;
 
     .line 91
     .line 92
@@ -382,7 +378,7 @@
     move-result-object p1
 
     .line 101
-    sget-object p2, LQ4/e;->a:Lio/sentry/hints/i;
+    sget-object p2, LQ4/e;->a:Lh8/h;
 
     .line 102
     .line 103
@@ -390,7 +386,7 @@
 
     .line 104
     .line 105
-    invoke-virtual {p2, p3, p1}, Lio/sentry/hints/i;->error(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p2, p3, p1}, Lh8/h;->error(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 106
     .line 107
@@ -485,7 +481,7 @@
     move-result-object v0
 
     .line 152
-    invoke-static {v0}, LOf/d;->w(Ljava/lang/String;)Z
+    invoke-static {v0}, Lfb/a;->t(Ljava/lang/String;)Z
 
     .line 153
     .line 154

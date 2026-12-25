@@ -11,58 +11,58 @@ import android.view.View;
 import android.view.ViewGroup;
 import com.netease.uuremote.R;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 abstract class AbsActionBarView extends ViewGroup {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final C1079a f17705a;
+    public final C1111a f18245a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Context f17706b;
+    public final Context f18246b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public ActionMenuView f17707c;
+    public ActionMenuView f18247c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public C1101l f17708d;
+    public C1133l f18248d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f17709e;
+    public int f18249e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public p306v2.U f17710f;
+    public p305v2.S f18250f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public boolean f17711g;
+    public boolean f18251g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public boolean f17712h;
+    public boolean f18252h;
 
     public AbsActionBarView(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, R.attr.actionModeStyle);
-        this.f17705a = new C1079a(this);
+        this.f18245a = new C1111a(this);
         TypedValue typedValue = new TypedValue();
         if (!context.getTheme().resolveAttribute(R.attr.actionBarPopupTheme, typedValue, true) || typedValue.resourceId == 0) {
-            this.f17706b = context;
+            this.f18246b = context;
         } else {
-            this.f17706b = new ContextThemeWrapper(context, typedValue.resourceId);
+            this.f18246b = new ContextThemeWrapper(context, typedValue.resourceId);
         }
     }
 
-    public static int c(View view, int i10, int i11) {
-        view.measure(View.MeasureSpec.makeMeasureSpec(i10, Integer.MIN_VALUE), i11);
-        return Math.max(0, i10 - view.getMeasuredWidth());
+    public static int c(View view, int i7, int i10) {
+        view.measure(View.MeasureSpec.makeMeasureSpec(i7, Integer.MIN_VALUE), i10);
+        return Math.max(0, i7 - view.getMeasuredWidth());
     }
 
-    public static int d(int i10, int i11, int i12, View view, boolean z) {
+    public static int d(int i7, int i10, int i11, View view, boolean z) {
         int measuredWidth = view.getMeasuredWidth();
         int measuredHeight = view.getMeasuredHeight();
-        int i13 = ((i12 - measuredHeight) / 2) + i11;
+        int i12 = ((i11 - measuredHeight) / 2) + i10;
         if (z) {
-            view.layout(i10 - measuredWidth, i13, i10, measuredHeight + i13);
+            view.layout(i7 - measuredWidth, i12, i7, measuredHeight + i12);
         } else {
-            view.layout(i10, i13, i10 + measuredWidth, measuredHeight + i13);
+            view.layout(i7, i12, i7 + measuredWidth, measuredHeight + i12);
         }
         return z ? -measuredWidth : measuredWidth;
     }
@@ -70,13 +70,13 @@ abstract class AbsActionBarView extends ViewGroup {
     @Override // android.view.View
     public final void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
-        TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(null, p116i.a.f37212a, R.attr.actionBarStyle, 0);
+        TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(null, p119i.a.f37493a, R.attr.actionBarStyle, 0);
         setContentHeight(typedArrayObtainStyledAttributes.getLayoutDimension(13, 0));
         typedArrayObtainStyledAttributes.recycle();
-        C1101l c1101l = this.f17708d;
-        if (c1101l != null) {
-            c1101l.f18085p = p279t8.b.s(c1101l.f18073b).t();
-            p188n.l lVar = c1101l.f18074c;
+        C1133l c1133l = this.f18248d;
+        if (c1133l != null) {
+            c1133l.f18624p = I4.c.j(c1133l.f18612b).n();
+            p190n.l lVar = c1133l.f18613c;
             if (lVar != null) {
                 lVar.p(true);
             }
@@ -87,18 +87,18 @@ abstract class AbsActionBarView extends ViewGroup {
     public boolean onHoverEvent(MotionEvent motionEvent) {
         int actionMasked = motionEvent.getActionMasked();
         if (actionMasked == 9) {
-            this.f17712h = false;
+            this.f18252h = false;
         }
-        if (!this.f17712h) {
+        if (!this.f18252h) {
             boolean zOnHoverEvent = super.onHoverEvent(motionEvent);
             if (actionMasked == 9 && !zOnHoverEvent) {
-                this.f17712h = true;
+                this.f18252h = true;
             }
         }
         if (actionMasked != 10 && actionMasked != 3) {
             return true;
         }
-        this.f17712h = false;
+        this.f18252h = false;
         return true;
     }
 
@@ -106,31 +106,31 @@ abstract class AbsActionBarView extends ViewGroup {
     public boolean onTouchEvent(MotionEvent motionEvent) {
         int actionMasked = motionEvent.getActionMasked();
         if (actionMasked == 0) {
-            this.f17711g = false;
+            this.f18251g = false;
         }
-        if (!this.f17711g) {
+        if (!this.f18251g) {
             boolean zOnTouchEvent = super.onTouchEvent(motionEvent);
             if (actionMasked == 0 && !zOnTouchEvent) {
-                this.f17711g = true;
+                this.f18251g = true;
             }
         }
         if (actionMasked != 1 && actionMasked != 3) {
             return true;
         }
-        this.f17711g = false;
+        this.f18251g = false;
         return true;
     }
 
-    public abstract void setContentHeight(int i10);
+    public abstract void setContentHeight(int i7);
 
     @Override // android.view.View
-    public void setVisibility(int i10) {
-        if (i10 != getVisibility()) {
-            p306v2.U u10 = this.f17710f;
-            if (u10 != null) {
-                u10.b();
+    public void setVisibility(int i7) {
+        if (i7 != getVisibility()) {
+            p305v2.S s10 = this.f18250f;
+            if (s10 != null) {
+                s10.b();
             }
-            super.setVisibility(i10);
+            super.setVisibility(i7);
         }
     }
 }

@@ -32,8 +32,8 @@ public class RegisterStatus extends BasicPushStatus {
         setExpireTime(jSONObject.getInt("expireTime"));
     }
 
-    public void setExpireTime(int i10) {
-        this.expireTime = i10;
+    public void setExpireTime(int i7) {
+        this.expireTime = i7;
     }
 
     public void setPushId(String str) {

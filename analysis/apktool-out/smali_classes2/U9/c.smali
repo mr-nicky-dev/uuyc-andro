@@ -1,507 +1,631 @@
-.class public final LU9/c;
-.super LL3/z;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final synthetic LU9/c;
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/a;
 
 
-# virtual methods
-.method public final w(Lua/b0;LNe/a;LNe/a;LCe/d;)Ljava/lang/Object;
-    .locals 11
+# instance fields
+.field public final synthetic a:I
+
+.field public final synthetic b:Ljava/util/List;
+
+
+# direct methods
+.method public synthetic constructor <init>(ILjava/util/List;)V
+    .locals 0
 
     .line 1
-    instance-of v0, p4, LU9/a;
+    iput p1, p0, LU9/c;->a:I
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
+    iput-object p2, p0, LU9/c;->b:Ljava/util/List;
 
     .line 4
     .line 5
-    move-object v0, p4
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    check-cast v0, LU9/a;
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke()Ljava/lang/Object;
+    .locals 8
+
+    .line 1
+    iget v0, p0, LU9/c;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, LU9/c;->b:Ljava/util/List;
 
     .line 7
     .line 8
-    iget v1, v0, LU9/a;->f:I
+    const/4 v1, 0x2
 
     .line 9
-    .line 10
-    const/high16 v2, -0x80000000
+    invoke-interface {v0, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
+    .line 10
     .line 11
     .line 12
-    and-int v3, v1, v2
+    move-result-object v0
 
     .line 13
+    const-string v1, "null cannot be cast to non-null type kotlin.Int"
+
     .line 14
-    if-eqz v3, :cond_0
-
     .line 15
+    invoke-static {v0, v1}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+
     .line 16
-    sub-int/2addr v1, v2
-
     .line 17
-    iput v1, v0, LU9/a;->f:I
-
     .line 18
-    .line 19
-    goto :goto_0
+    check-cast v0, Ljava/lang/Integer;
 
+    .line 19
     .line 20
-    :cond_0
-    new-instance v0, LU9/a;
+    return-object v0
 
     .line 21
-    .line 22
-    invoke-direct {v0, p0, p4}, LU9/a;-><init>(LU9/c;LCe/d;)V
+    :pswitch_0
+    iget-object v0, p0, LU9/c;->b:Ljava/util/List;
 
+    .line 22
     .line 23
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
     .line 24
     .line 25
-    :goto_0
-    iget-object p4, v0, LU9/a;->d:Ljava/lang/Object;
-
     .line 26
+    move-result v0
+
     .line 27
-    sget-object v1, LDe/a;->a:LDe/a;
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
     .line 28
     .line 29
-    iget v2, v0, LU9/a;->f:I
-
     .line 30
+    move-result-object v0
+
     .line 31
-    const/4 v3, 0x3
+    return-object v0
 
     .line 32
-    sget-object v4, Lye/A;->a:Lye/A;
+    :pswitch_1
+    iget-object v0, p0, LU9/c;->b:Ljava/util/List;
 
     .line 33
     .line 34
-    const/4 v5, 0x1
+    move-object v1, v0
 
     .line 35
-    const/4 v6, 0x2
+    check-cast v1, Ljava/lang/Iterable;
 
     .line 36
-    const/4 v7, 0x0
-
     .line 37
-    if-eqz v2, :cond_4
+    instance-of v2, v1, Ljava/util/Collection;
 
     .line 38
     .line 39
-    if-eq v2, v5, :cond_3
+    const/4 v3, 0x0
 
     .line 40
+    const/4 v4, 0x0
+
     .line 41
-    if-eq v2, v6, :cond_2
+    if-eqz v2, :cond_0
 
     .line 42
     .line 43
-    if-ne v2, v3, :cond_1
+    move-object v5, v1
 
     .line 44
+    check-cast v5, Ljava/util/Collection;
+
     .line 45
-    iget-object p1, v0, LU9/a;->b:LNe/a;
-
     .line 46
-    .line 47
-    invoke-static {p4}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-interface {v5}, Ljava/util/Collection;->isEmpty()Z
 
+    .line 47
     .line 48
     .line 49
+    move-result v5
+
     .line 50
-    goto/16 :goto_4
+    if-eqz v5, :cond_0
 
     .line 51
     .line 52
-    :cond_1
-    new-instance p1, Ljava/lang/IllegalStateException;
+    move v6, v4
 
     .line 53
+    goto :goto_1
+
     .line 54
-    const-string p2, "call to \'resume\' before \'invoke\' with coroutine"
+    :cond_0
+    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     .line 55
     .line 56
-    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
     .line 57
+    move-result-object v5
+
     .line 58
+    move v6, v4
+
     .line 59
-    throw p1
+    :cond_1
+    :goto_0
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
 
     .line 60
-    :cond_2
-    iget-object p1, v0, LU9/a;->c:LNe/a;
-
     .line 61
     .line 62
-    iget-object p2, v0, LU9/a;->b:LNe/a;
+    move-result v7
 
     .line 63
+    if-eqz v7, :cond_3
+
     .line 64
-    iget-object p3, v0, LU9/a;->a:Lua/b0;
-
     .line 65
-    .line 66
-    invoke-static {p4}, Lm5/b;->R(Ljava/lang/Object;)V
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
+    .line 66
     .line 67
     .line 68
+    move-result-object v7
+
     .line 69
-    move-object v10, p3
+    check-cast v7, Lwa/i0;
 
     .line 70
-    move-object p3, p1
-
     .line 71
-    move-object p1, p2
+    invoke-virtual {v7}, Lwa/i0;->d()Z
 
     .line 72
-    move-object p2, v10
-
     .line 73
-    goto :goto_2
-
     .line 74
-    :cond_3
-    iget-object p3, v0, LU9/a;->c:LNe/a;
+    move-result v7
 
     .line 75
+    if-nez v7, :cond_1
+
     .line 76
-    iget-object p2, v0, LU9/a;->b:LNe/a;
-
     .line 77
+    add-int/lit8 v6, v6, 0x1
+
     .line 78
-    iget-object p1, v0, LU9/a;->a:Lua/b0;
-
     .line 79
+    if-ltz v6, :cond_2
+
     .line 80
-    invoke-static {p4}, Lm5/b;->R(Ljava/lang/Object;)V
-
     .line 81
+    goto :goto_0
+
     .line 82
+    :cond_2
+    invoke-static {}, Lje/c;->Y()V
+
     .line 83
-    goto :goto_1
-
     .line 84
-    :cond_4
-    invoke-static {p4}, Lm5/b;->R(Ljava/lang/Object;)V
-
     .line 85
-    .line 86
-    .line 87
-    new-instance p4, LU9/q;
+    throw v3
 
+    .line 86
+    :cond_3
+    :goto_1
+    if-eqz v2, :cond_4
+
+    .line 87
     .line 88
+    move-object v2, v1
+
     .line 89
-    new-instance v2, LU9/b;
+    check-cast v2, Ljava/util/Collection;
 
     .line 90
     .line 91
-    const/4 v8, 0x0
+    invoke-interface {v2}, Ljava/util/Collection;->isEmpty()Z
 
     .line 92
-    invoke-direct {v2, p0, v7, v8}, LU9/b;-><init>(LU9/c;LCe/d;I)V
-
     .line 93
     .line 94
+    move-result v2
+
     .line 95
-    invoke-direct {p4, v2}, LU9/q;-><init>(LNe/d;)V
+    if-eqz v2, :cond_4
 
     .line 96
     .line 97
+    goto :goto_3
+
     .line 98
-    new-instance v2, LU9/A;
+    :cond_4
+    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     .line 99
     .line 100
-    new-instance v9, LU9/b;
-
     .line 101
+    move-result-object v1
+
     .line 102
-    invoke-direct {v9, p0, v7, v5}, LU9/b;-><init>(LU9/c;LCe/d;I)V
+    :cond_5
+    :goto_2
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
     .line 103
     .line 104
     .line 105
-    invoke-direct {v2, p1, v9}, LU9/A;-><init>(Lua/b0;LNe/d;)V
+    move-result v2
 
     .line 106
+    if-eqz v2, :cond_7
+
     .line 107
     .line 108
-    new-array v9, v6, [LU9/E;
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 109
     .line 110
-    aput-object p4, v9, v8
-
     .line 111
+    move-result-object v2
+
     .line 112
-    aput-object v2, v9, v5
+    check-cast v2, Lwa/i0;
 
     .line 113
     .line 114
-    invoke-static {v9}, LD5/a;->N([Ljava/lang/Object;)Ljava/util/List;
+    invoke-virtual {v2}, Lwa/i0;->d()Z
 
     .line 115
     .line 116
     .line 117
-    move-result-object p4
+    move-result v2
 
     .line 118
-    iput-object p1, v0, LU9/a;->a:Lua/b0;
+    if-eqz v2, :cond_5
 
     .line 119
     .line 120
-    iput-object p2, v0, LU9/a;->b:LNe/a;
+    add-int/lit8 v4, v4, 0x1
 
     .line 121
     .line 122
-    iput-object p3, v0, LU9/a;->c:LNe/a;
+    if-ltz v4, :cond_6
 
     .line 123
     .line 124
-    iput v5, v0, LU9/a;->f:I
+    goto :goto_2
 
     .line 125
-    .line 126
-    invoke-static {p4, v0}, Lm5/e;->x(Ljava/util/List;LEe/c;)Ljava/lang/Object;
+    :cond_6
+    invoke-static {}, Lje/c;->Y()V
 
+    .line 126
     .line 127
     .line 128
+    throw v3
+
     .line 129
-    move-result-object p4
+    :cond_7
+    :goto_3
+    new-instance v1, LQc/d;
 
     .line 130
-    if-ne p4, v1, :cond_5
-
     .line 131
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
     .line 132
-    goto :goto_3
-
     .line 133
-    :cond_5
-    :goto_1
-    check-cast p4, LU9/E;
-
     .line 134
+    move-result v0
+
     .line 135
-    if-eqz p4, :cond_6
+    invoke-direct {v1, v0, v6, v4}, LQc/d;-><init>(III)V
 
     .line 136
     .line 137
-    goto :goto_5
-
     .line 138
-    :cond_6
-    invoke-virtual {p1}, Lua/b0;->e()Z
+    invoke-virtual {v1}, LQc/m;->a()V
 
     .line 139
     .line 140
     .line 141
-    move-result p4
+    sget-object v0, LAe/C;->a:LAe/C;
 
     .line 142
-    if-nez p4, :cond_7
-
     .line 143
+    return-object v0
+
     .line 144
-    invoke-interface {p2}, LNe/a;->invoke()Ljava/lang/Object;
+    :pswitch_2
+    iget-object v0, p0, LU9/c;->b:Ljava/util/List;
 
     .line 145
     .line 146
+    move-object v1, v0
+
     .line 147
-    return-object v4
+    check-cast v1, Ljava/lang/Iterable;
 
     .line 148
-    :cond_7
-    new-instance p4, LU9/Q;
-
     .line 149
-    .line 150
-    iget-object v2, p1, Lua/b0;->c:Ljava/lang/String;
+    instance-of v2, v1, Ljava/util/Collection;
 
+    .line 150
     .line 151
+    const/4 v3, 0x0
+
     .line 152
-    invoke-direct {p4, v2}, LU9/Q;-><init>(Ljava/lang/String;)V
+    const/4 v4, 0x0
 
     .line 153
+    if-eqz v2, :cond_8
+
     .line 154
     .line 155
-    iput-object p1, v0, LU9/a;->a:Lua/b0;
+    move-object v5, v1
 
     .line 156
+    check-cast v5, Ljava/util/Collection;
+
     .line 157
-    iput-object p2, v0, LU9/a;->b:LNe/a;
-
     .line 158
-    .line 159
-    iput-object p3, v0, LU9/a;->c:LNe/a;
+    invoke-interface {v5}, Ljava/util/Collection;->isEmpty()Z
 
+    .line 159
     .line 160
     .line 161
-    iput v6, v0, LU9/a;->f:I
+    move-result v5
 
     .line 162
-    .line 163
-    invoke-virtual {p0, p4, v0}, LL3/z;->q(LU9/Y;LEe/c;)Ljava/lang/Object;
+    if-eqz v5, :cond_8
 
+    .line 163
     .line 164
+    move v6, v4
+
     .line 165
+    goto :goto_5
+
     .line 166
-    move-result-object p4
+    :cond_8
+    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     .line 167
-    if-ne p4, v1, :cond_8
-
     .line 168
     .line 169
-    goto :goto_3
+    move-result-object v5
 
     .line 170
-    :cond_8
-    move-object v10, p2
+    move v6, v4
 
     .line 171
-    move-object p2, p1
+    :cond_9
+    :goto_4
+    invoke-interface {v5}, Ljava/util/Iterator;->hasNext()Z
 
     .line 172
-    move-object p1, v10
-
     .line 173
-    :goto_2
-    check-cast p4, LU9/Z;
-
     .line 174
+    move-result v7
+
     .line 175
-    invoke-virtual {p4}, Ljava/lang/Enum;->ordinal()I
+    if-eqz v7, :cond_b
 
     .line 176
     .line 177
+    invoke-interface {v5}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
     .line 178
-    move-result p4
-
     .line 179
-    if-eqz p4, :cond_b
-
     .line 180
+    move-result-object v7
+
     .line 181
-    if-eq p4, v5, :cond_a
+    check-cast v7, Lwa/i0;
 
     .line 182
     .line 183
-    if-ne p4, v6, :cond_9
+    invoke-virtual {v7}, Lwa/i0;->d()Z
 
     .line 184
     .line 185
-    goto :goto_5
-
     .line 186
-    :cond_9
-    new-instance p1, LK4/a;
+    move-result v7
 
     .line 187
-    .line 188
-    invoke-direct {p1}, Ljava/lang/RuntimeException;-><init>()V
+    if-nez v7, :cond_9
 
+    .line 188
     .line 189
+    add-int/lit8 v6, v6, 0x1
+
     .line 190
     .line 191
-    throw p1
+    if-ltz v6, :cond_a
 
     .line 192
-    :cond_a
-    invoke-interface {p3}, LNe/a;->invoke()Ljava/lang/Object;
-
     .line 193
+    goto :goto_4
+
     .line 194
+    :cond_a
+    invoke-static {}, Lje/c;->Y()V
+
     .line 195
-    return-object v4
-
     .line 196
-    :cond_b
-    new-instance p3, LU9/L;
-
     .line 197
+    throw v3
+
     .line 198
-    new-instance p4, LIa/a;
+    :cond_b
+    :goto_5
+    if-eqz v2, :cond_c
 
     .line 199
     .line 200
-    const/16 v2, 0x8
+    move-object v2, v1
 
     .line 201
-    .line 202
-    invoke-direct {p4, v6, v7, v2}, LIa/a;-><init>(ILCe/d;I)V
+    check-cast v2, Ljava/util/Collection;
 
+    .line 202
     .line 203
+    invoke-interface {v2}, Ljava/util/Collection;->isEmpty()Z
+
     .line 204
     .line 205
-    invoke-direct {p3, p2, p4}, LU9/L;-><init>(Lua/b0;LNe/f;)V
-
     .line 206
-    .line 207
-    .line 208
-    iput-object v7, v0, LU9/a;->a:Lua/b0;
+    move-result v2
 
+    .line 207
+    if-eqz v2, :cond_c
+
+    .line 208
     .line 209
+    goto :goto_7
+
     .line 210
-    iput-object p1, v0, LU9/a;->b:LNe/a;
+    :cond_c
+    invoke-interface {v1}, Ljava/lang/Iterable;->iterator()Ljava/util/Iterator;
 
     .line 211
     .line 212
-    iput-object v7, v0, LU9/a;->c:LNe/a;
-
     .line 213
+    move-result-object v1
+
     .line 214
-    iput v3, v0, LU9/a;->f:I
+    :cond_d
+    :goto_6
+    invoke-interface {v1}, Ljava/util/Iterator;->hasNext()Z
 
     .line 215
     .line 216
-    invoke-virtual {p3, v0}, LU9/L;->a(LCe/d;)Ljava/lang/Object;
-
     .line 217
-    .line 218
-    .line 219
-    move-result-object p4
+    move-result v2
 
+    .line 218
+    if-eqz v2, :cond_f
+
+    .line 219
     .line 220
-    if-ne p4, v1, :cond_c
+    invoke-interface {v1}, Ljava/util/Iterator;->next()Ljava/lang/Object;
 
     .line 221
     .line 222
-    :goto_3
-    return-object v1
-
     .line 223
-    :cond_c
-    :goto_4
-    check-cast p4, Ljava/lang/Boolean;
+    move-result-object v2
 
     .line 224
-    .line 225
-    invoke-virtual {p4}, Ljava/lang/Boolean;->booleanValue()Z
+    check-cast v2, Lwa/i0;
 
+    .line 225
     .line 226
+    invoke-virtual {v2}, Lwa/i0;->d()Z
+
     .line 227
     .line 228
-    move-result p2
-
     .line 229
-    if-eqz p2, :cond_d
+    move-result v2
 
     .line 230
-    .line 231
-    invoke-interface {p1}, LNe/a;->invoke()Ljava/lang/Object;
+    if-eqz v2, :cond_d
 
+    .line 231
     .line 232
+    add-int/lit8 v4, v4, 0x1
+
     .line 233
     .line 234
-    :cond_d
-    :goto_5
-    return-object v4
+    if-ltz v4, :cond_e
+
+    .line 235
+    .line 236
+    goto :goto_6
+
+    .line 237
+    :cond_e
+    invoke-static {}, Lje/c;->Y()V
+
+    .line 238
+    .line 239
+    .line 240
+    throw v3
+
+    .line 241
+    :cond_f
+    :goto_7
+    new-instance v1, LQc/d;
+
+    .line 242
+    .line 243
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    .line 244
+    .line 245
+    .line 246
+    move-result v0
+
+    .line 247
+    invoke-direct {v1, v0, v6, v4}, LQc/d;-><init>(III)V
+
+    .line 248
+    .line 249
+    .line 250
+    invoke-virtual {v1}, LQc/m;->a()V
+
+    .line 251
+    .line 252
+    .line 253
+    sget-object v0, LAe/C;->a:LAe/C;
+
+    .line 254
+    .line 255
+    return-object v0
+
+    .line 256
+    :pswitch_3
+    iget-object v0, p0, LU9/c;->b:Ljava/util/List;
+
+    .line 257
+    .line 258
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    .line 259
+    .line 260
+    .line 261
+    move-result v0
+
+    .line 262
+    invoke-static {v0}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 263
+    .line 264
+    .line 265
+    move-result-object v0
+
+    .line 266
+    return-object v0
+
+    .line 267
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

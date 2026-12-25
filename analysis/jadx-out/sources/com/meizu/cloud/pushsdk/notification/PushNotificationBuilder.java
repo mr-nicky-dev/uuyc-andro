@@ -75,24 +75,24 @@ public class PushNotificationBuilder {
         this.context = context;
     }
 
-    public void setLargeIcon(int i10) {
-        this.mLargeIcon = i10;
+    public void setLargeIcon(int i7) {
+        this.mLargeIcon = i7;
     }
 
-    public void setNotificationDefaults(int i10) {
-        this.mNotificationDefaults = i10;
+    public void setNotificationDefaults(int i7) {
+        this.mNotificationDefaults = i7;
     }
 
-    public void setNotificationFlags(int i10) {
-        this.mNotificationFlags = i10;
+    public void setNotificationFlags(int i7) {
+        this.mNotificationFlags = i7;
     }
 
     public void setNotificationSound(String str) {
         this.mNotificationSound = str;
     }
 
-    public void setStatusBarIcon(int i10) {
-        this.mStatusBarIcon = i10;
+    public void setStatusBarIcon(int i7) {
+        this.mStatusBarIcon = i7;
     }
 
     public void setVibratePattern(long[] jArr) {

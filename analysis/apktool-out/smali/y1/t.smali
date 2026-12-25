@@ -1,12 +1,12 @@
 .class public final Ly1/t;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public final a:Ljava/lang/String;
 
-.field public final b:LNe/f;
+.field public final b:LPe/f;
 
 .field public final c:Z
 
@@ -19,7 +19,7 @@
     sget-object v0, Ly1/p;->s:Ly1/p;
 
     .line 5
-    invoke-direct {p0, p1, v0}, Ly1/t;-><init>(Ljava/lang/String;LNe/f;)V
+    invoke-direct {p0, p1, v0}, Ly1/t;-><init>(Ljava/lang/String;LPe/f;)V
 
     return-void
 .end method
@@ -38,7 +38,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;LNe/f;)V
+.method public constructor <init>(Ljava/lang/String;LPe/f;)V
     .locals 0
 
     .line 1
@@ -48,16 +48,16 @@
     iput-object p1, p0, Ly1/t;->a:Ljava/lang/String;
 
     .line 3
-    iput-object p2, p0, Ly1/t;->b:LNe/f;
+    iput-object p2, p0, Ly1/t;->b:LPe/f;
 
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;ZLNe/f;)V
+.method public constructor <init>(Ljava/lang/String;ZLPe/f;)V
     .locals 0
 
     .line 8
-    invoke-direct {p0, p1, p3}, Ly1/t;-><init>(Ljava/lang/String;LNe/f;)V
+    invoke-direct {p0, p1, p3}, Ly1/t;-><init>(Ljava/lang/String;LPe/f;)V
 
     .line 9
     iput-boolean p2, p0, Ly1/t;->c:Z

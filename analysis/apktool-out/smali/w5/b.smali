@@ -1,6 +1,6 @@
 .class public final Lw5/b;
 .super Landroid/database/ContentObserver;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -26,7 +26,7 @@
 
     .line 6
     .line 7
-    invoke-static {p1}, Lw5/a;->e(I)V
+    invoke-static {p1}, Lw5/a;->g(I)V
 
     .line 8
     .line 9

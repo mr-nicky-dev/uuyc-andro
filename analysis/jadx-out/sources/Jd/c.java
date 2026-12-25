@@ -1,47 +1,34 @@
 package Jd;
 
-import Af.T;
-import Bf.z;
-import Oe.k;
-import p330wf.h;
-
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@h
-public final class c {
-    public static final b Companion = new b();
+public final class c extends Ge.c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f8052a;
+    public String f8565a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final z f8053b;
+    public String f8566b;
 
-    public /* synthetic */ c(int i10, z zVar, String str) {
-        if (3 != (i10 & 3)) {
-            T.g(i10, 3, a.f8051a.getDescriptor());
-            throw null;
-        }
-        this.f8052a = str;
-        this.f8053b = zVar;
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public /* synthetic */ Object f8567c;
+
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final /* synthetic */ a f8568d;
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public int f8569e;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public c(a aVar, Ge.c cVar) {
+        super(cVar);
+        this.f8568d = aVar;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof c)) {
-            return false;
-        }
-        c cVar = (c) obj;
-        return k.a(this.f8052a, cVar.f8052a) && k.a(this.f8053b, cVar.f8053b);
-    }
-
-    public final int hashCode() {
-        return this.f8053b.f3075a.hashCode() + (this.f8052a.hashCode() * 31);
-    }
-
-    public final String toString() {
-        return "UUYCContract(method=" + this.f8052a + ", params=" + this.f8053b + ")";
+    @Override // Ge.a
+    public final Object invokeSuspend(Object obj) {
+        this.f8567c = obj;
+        this.f8569e |= Integer.MIN_VALUE;
+        return this.f8568d.a(null, null, this);
     }
 }

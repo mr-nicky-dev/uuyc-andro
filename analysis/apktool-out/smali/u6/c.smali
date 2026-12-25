@@ -1,6 +1,6 @@
 .class public final Lu6/c;
-.super LD9/L;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LE9/J;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -30,7 +30,7 @@
     const/4 p1, 0x1
 
     .line 9
-    invoke-direct {p0, p1}, LD9/L;-><init>(I)V
+    invoke-direct {p0, p1}, LE9/J;-><init>(I)V
 
     .line 10
     .line 11
@@ -46,7 +46,7 @@
     const/4 p1, 0x0
 
     .line 16
-    invoke-direct {p0, p1}, LD9/L;-><init>(I)V
+    invoke-direct {p0, p1}, LE9/J;-><init>(I)V
 
     .line 17
     .line 18

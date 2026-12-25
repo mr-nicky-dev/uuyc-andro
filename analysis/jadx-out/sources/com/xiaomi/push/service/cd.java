@@ -10,15 +10,15 @@ import com.xiaomi.push.fe;
 import java.util.List;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class cd {
     /* JADX INFO: Access modifiers changed from: private */
     @TargetApi(19)
-    public static void c(Context context, String str, int i10, String str2, Notification notification) {
+    public static void c(Context context, String str, int i7, String str2, Notification notification) {
         ax axVarA;
         Notification notificationA;
-        if (context == null || TextUtils.isEmpty(str) || TextUtils.isEmpty(str2) || (notificationA = a(notification, i10, str2, (axVarA = ax.a(context, str)))) == null) {
+        if (context == null || TextUtils.isEmpty(str) || TextUtils.isEmpty(str2) || (notificationA = a(notification, i7, str2, (axVarA = ax.a(context, str)))) == null) {
             return;
         }
         boolean z = notification != null;
@@ -27,22 +27,22 @@ public class cd {
         }
         long jCurrentTimeMillis = System.currentTimeMillis();
         long j = notificationA.extras.getLong("mipush_org_when", 0L);
-        int i11 = notificationA.extras.getInt("mipush_n_top_fre", 0);
+        int i10 = notificationA.extras.getInt("mipush_n_top_fre", 0);
         int iMin = notificationA.extras.getInt("mipush_n_top_prd", 0);
-        if (iMin <= 0 || iMin < i11) {
+        if (iMin <= 0 || iMin < i10) {
             return;
         }
         long j10 = j + ((long) (iMin * 1000));
         if (j >= jCurrentTimeMillis || jCurrentTimeMillis >= j10) {
             iMin = 0;
-        } else if (i11 > 0) {
-            iMin = (int) Math.min((j10 - jCurrentTimeMillis) / 1000, i11);
+        } else if (i10 > 0) {
+            iMin = (int) Math.min((j10 - jCurrentTimeMillis) / 1000, i10);
         }
         if (!z) {
             if (iMin > 0) {
                 notificationA.when = jCurrentTimeMillis;
-                com.xiaomi.channel.commonutils.logger.b.m165a("update top notification: " + str2);
-                axVarA.a(i10, notificationA);
+                com.xiaomi.channel.commonutils.logger.b.m164a("update top notification: " + str2);
+                axVarA.a(i7, notificationA);
             } else {
                 Notification.Builder builderRecoverBuilder = Notification.Builder.recoverBuilder(context, notificationA);
                 builderRecoverBuilder.setPriority(0);
@@ -55,19 +55,19 @@ public class cd {
                     extras.remove("mipush_n_top_prd");
                     builderRecoverBuilder.setExtras(extras);
                 }
-                com.xiaomi.channel.commonutils.logger.b.m165a("update top notification to common: " + str2);
-                axVarA.a(i10, builderRecoverBuilder.build());
+                com.xiaomi.channel.commonutils.logger.b.m164a("update top notification to common: " + str2);
+                axVarA.a(i7, builderRecoverBuilder.build());
             }
         }
         if (iMin > 0) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("schedule top notification next update delay: " + iMin);
-            com.xiaomi.push.ag.a(context).m246a(b(i10, str2));
-            com.xiaomi.push.ag.a(context).b(a(context, str, i10, str2, (Notification) null), iMin);
+            com.xiaomi.channel.commonutils.logger.b.m164a("schedule top notification next update delay: " + iMin);
+            com.xiaomi.push.ag.a(context).m245a(b(i7, str2));
+            com.xiaomi.push.ag.a(context).b(a(context, str, i7, str2, (Notification) null), iMin);
         }
     }
 
     public static void a(Context context, Map<String, String> map, fe feVar, long j) {
-        if (map == null || feVar == null || !com.xiaomi.push.j.m671a(context) || !m844a(map)) {
+        if (map == null || feVar == null || !com.xiaomi.push.j.m670a(context) || !m843a(map)) {
             return;
         }
         int iA = a(map);
@@ -92,20 +92,20 @@ public class cd {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static String b(int i10, String str) {
-        return "n_top_update_" + i10 + "_" + str;
+    public static String b(int i7, String str) {
+        return "n_top_update_" + i7 + "_" + str;
     }
 
     @TargetApi(19)
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static void m843a(Context context, String str, int i10, String str2, Notification notification) {
-        if (com.xiaomi.push.j.m671a(context) && notification != null && notification.extras.getBoolean("mipush_n_top_flag", false)) {
-            c(context, str, i10, str2, notification);
+    public static void m842a(Context context, String str, int i7, String str2, Notification notification) {
+        if (com.xiaomi.push.j.m670a(context) && notification != null && notification.extras.getBoolean("mipush_n_top_flag", false)) {
+            c(context, str, i7, str2, notification);
         }
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private static boolean m844a(Map<String, String> map) {
+    private static boolean m843a(Map<String, String> map) {
         String str = map.get("notification_top_repeat");
         if (TextUtils.isEmpty(str)) {
             return false;
@@ -120,28 +120,28 @@ public class cd {
     }
 
     @TargetApi(19)
-    private static Notification a(Notification notification, int i10, String str, ax axVar) {
+    private static Notification a(Notification notification, int i7, String str, ax axVar) {
         if (notification != null) {
             if (str.equals(notification.extras.getString("message_id"))) {
                 return notification;
             }
             return null;
         }
-        List<StatusBarNotification> listM817b = axVar.m817b();
-        if (listM817b == null) {
+        List<StatusBarNotification> listM816b = axVar.m816b();
+        if (listM816b == null) {
             return null;
         }
-        for (StatusBarNotification statusBarNotification : listM817b) {
+        for (StatusBarNotification statusBarNotification : listM816b) {
             Notification notification2 = statusBarNotification.getNotification();
             String string = notification2.extras.getString("message_id");
-            if (i10 == statusBarNotification.getId() && str.equals(string)) {
+            if (i7 == statusBarNotification.getId() && str.equals(string)) {
                 return notification2;
             }
         }
         return null;
     }
 
-    private static com.xiaomi.push.ag.a a(Context context, String str, int i10, String str2, Notification notification) {
-        return new ce(i10, str2, context, str, notification);
+    private static com.xiaomi.push.ag.a a(Context context, String str, int i7, String str2, Notification notification) {
+        return new ce(i7, str2, context, str, notification);
     }
 }

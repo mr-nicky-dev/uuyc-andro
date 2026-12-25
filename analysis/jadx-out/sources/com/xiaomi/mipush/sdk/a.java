@@ -12,13 +12,13 @@ import com.xiaomi.push.fc;
 import java.util.HashSet;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @TargetApi(14)
 public class a implements Application.ActivityLifecycleCallbacks {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Set<String> f30938a = new HashSet();
+    private Set<String> f30155a = new HashSet();
 
     public static void a(Context context) {
         a((Application) context.getApplicationContext());
@@ -33,14 +33,14 @@ public class a implements Application.ActivityLifecycleCallbacks {
             }
             String stringExtra = intent.getStringExtra("messageId");
             int intExtra = intent.getIntExtra("eventMessageType", -1);
-            if (TextUtils.isEmpty(stringExtra) || intExtra <= 0 || this.f30938a.contains(stringExtra)) {
+            if (TextUtils.isEmpty(stringExtra) || intExtra <= 0 || this.f30155a.contains(stringExtra)) {
                 return;
             }
-            this.f30938a.add(stringExtra);
+            this.f30155a.add(stringExtra);
             if (intExtra == 3000) {
-                fc.a(activity.getApplicationContext()).a(activity.getPackageName(), fb.m474a(intExtra), stringExtra, 3008, null);
+                fc.a(activity.getApplicationContext()).a(activity.getPackageName(), fb.m473a(intExtra), stringExtra, 3008, null);
             } else if (intExtra == 1000) {
-                fc.a(activity.getApplicationContext()).a(activity.getPackageName(), fb.m474a(intExtra), stringExtra, 1008, null);
+                fc.a(activity.getApplicationContext()).a(activity.getPackageName(), fb.m473a(intExtra), stringExtra, 1008, null);
             }
         } catch (Throwable th) {
             com.xiaomi.channel.commonutils.logger.b.d("An error occurred in onActivityResumed method: " + th);

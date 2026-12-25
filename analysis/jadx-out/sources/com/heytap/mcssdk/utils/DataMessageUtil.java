@@ -14,8 +14,8 @@ public class DataMessageUtil {
             Intent intent = new Intent();
             intent.setAction(PushService.getInstance().getReceiveSdkAction(context));
             intent.setPackage(PushService.getInstance().getMcsPackageName(context));
-            intent.putExtra(com.heytap.mcssdk.constant.b.f25277e, context.getPackageName());
-            intent.putExtra(com.heytap.mcssdk.constant.b.f25275c, str);
+            intent.putExtra(com.heytap.mcssdk.constant.b.f24510e, context.getPackageName());
+            intent.putExtra(com.heytap.mcssdk.constant.b.f24508c, str);
             intent.putExtra("type", MessageConstant.CommandId.COMMAND_SEND_INSTANT_ACK);
             context.startService(intent);
         } catch (Exception e5) {

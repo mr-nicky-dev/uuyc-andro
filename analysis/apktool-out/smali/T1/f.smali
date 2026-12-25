@@ -1,6 +1,6 @@
 .class public final LT1/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lo1/A;
@@ -9,13 +9,13 @@
 # instance fields
 .field public final a:LT1/c;
 
-.field public final b:LNe/d;
+.field public final b:LPe/d;
 
 .field public final c:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(LT1/c;LNe/d;)V
+.method public constructor <init>(LT1/c;LPe/d;)V
     .locals 0
 
     .line 1
@@ -28,7 +28,7 @@
 
     .line 5
     .line 6
-    iput-object p2, p0, LT1/f;->b:LNe/d;
+    iput-object p2, p0, LT1/f;->b:LPe/d;
 
     .line 7
     .line 8
@@ -77,7 +77,7 @@
 
     .line 14
     .line 15
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 16
     .line 17
@@ -89,11 +89,11 @@
 
     .line 20
     .line 21
-    iget-object v0, p0, LT1/f;->b:LNe/d;
+    iget-object v0, p0, LT1/f;->b:LPe/d;
 
     .line 22
     .line 23
-    iget-object p1, p1, LT1/f;->b:LNe/d;
+    iget-object p1, p1, LT1/f;->b:LPe/d;
 
     .line 24
     .line 25
@@ -138,7 +138,7 @@
 
     .line 10
     .line 11
-    iget-object v1, p0, LT1/f;->b:LNe/d;
+    iget-object v1, p0, LT1/f;->b:LPe/d;
 
     .line 12
     .line 13
@@ -156,7 +156,7 @@
     return v1
 .end method
 
-.method public final p()Ljava/lang/Object;
+.method public final q()Ljava/lang/Object;
     .locals 1
 
     .line 1

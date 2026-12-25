@@ -19,13 +19,13 @@ import java.util.List;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MessageReceiver extends CompatibleDataMessageCallbackService {
     private static final String TAG = "NGPush_OPPO_MessageReceiver";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final /* synthetic */ int f27139a = 0;
+    public static final /* synthetic */ int f26368a = 0;
     private String mRegId;
 
     private void broadcastRegid(Context context, String str) {
@@ -107,7 +107,7 @@ public class MessageReceiver extends CompatibleDataMessageCallbackService {
                 handleSptMsg(context, content);
                 return;
             }
-            if (!content.startsWith(b.f25295y)) {
+            if (!content.startsWith(b.f24528y)) {
                 PushLog.d(TAG, "unknow command:".concat(content));
             } else {
                 PushLog.d(TAG, "run command:".concat(content));

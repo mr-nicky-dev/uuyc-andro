@@ -1,6 +1,7 @@
 package com.alibaba.android.arouter.core;
 
-import C0.C0259l;
+import Ae.g;
+import C0.C0176l;
 import G.h;
 import O4.c;
 import O4.d;
@@ -13,7 +14,7 @@ import com.alibaba.android.arouter.facade.service.InterceptorService;
 import com.alibaba.android.arouter.facade.template.IInterceptor;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @Route(path = "/arouter/service/interceptor")
 public class InterceptorServiceImpl implements InterceptorService {
@@ -21,10 +22,10 @@ public class InterceptorServiceImpl implements InterceptorService {
     private static final Object interceptorInitLock = new Object();
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static void _execute(int i10, a aVar, Postcard postcard) {
-        ArrayList arrayList = d.f10234f;
-        if (i10 < arrayList.size()) {
-            ((IInterceptor) arrayList.get(i10)).process(postcard, new C0259l(aVar, i10, postcard, 5));
+    public static void _execute(int i7, a aVar, Postcard postcard) {
+        ArrayList arrayList = d.f10312f;
+        if (i7 < arrayList.size()) {
+            ((IInterceptor) arrayList.get(i7)).process(postcard, new C0176l(aVar, i7, postcard, 5));
         }
     }
 
@@ -32,9 +33,9 @@ public class InterceptorServiceImpl implements InterceptorService {
         synchronized (interceptorInitLock) {
             while (!interceptorHasInit) {
                 try {
-                    interceptorInitLock.wait(com.heytap.mcssdk.constant.a.f25249q);
+                    interceptorInitLock.wait(com.heytap.mcssdk.constant.a.f24482q);
                 } catch (InterruptedException e5) {
-                    throw new K4.a("ARouter::Interceptor init cost too much time error! reason = [" + e5.getMessage() + "]");
+                    throw new g("ARouter::Interceptor init cost too much time error! reason = [" + e5.getMessage() + "]");
                 }
             }
         }
@@ -42,21 +43,21 @@ public class InterceptorServiceImpl implements InterceptorService {
 
     @Override // com.alibaba.android.arouter.facade.service.InterceptorService
     public void doInterceptions(Postcard postcard, InterceptorCallback interceptorCallback) {
-        N4.a aVar = d.f10233e;
+        N4.a aVar = d.f10311e;
         if (aVar == null || aVar.isEmpty()) {
             interceptorCallback.onContinue(postcard);
             return;
         }
         checkInterceptorsInitStatus();
         if (interceptorHasInit) {
-            c.f10221b.execute(new h(6, postcard, interceptorCallback));
+            c.f10303b.execute(new h(6, postcard, interceptorCallback));
         } else {
-            interceptorCallback.onInterrupt(new K4.a("Interceptors initialization takes too much time."));
+            interceptorCallback.onInterrupt(new g("Interceptors initialization takes too much time."));
         }
     }
 
     @Override // com.alibaba.android.arouter.facade.template.IProvider
     public void init(Context context) {
-        c.f10221b.execute(new O4.a(context, 0));
+        c.f10303b.execute(new O4.a(context, 0));
     }
 }

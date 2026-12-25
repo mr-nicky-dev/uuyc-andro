@@ -1,38 +1,38 @@
 package io.sentry.android.replay;
 
 import android.view.View;
-import io.sentry.C2109q;
+import io.sentry.C2112q;
 import java.util.concurrent.CopyOnWriteArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class p extends CopyOnWriteArrayList {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ q f38540a;
+    public final /* synthetic */ q f38832a;
 
     public p(q qVar) {
-        this.f38540a = qVar;
+        this.f38832a = qVar;
     }
 
     @Override // java.util.concurrent.CopyOnWriteArrayList, java.util.List, java.util.Collection
     public final boolean add(Object obj) throws Exception {
         f fVar = (f) obj;
-        q qVar = this.f38540a;
-        C2109q c2109qA = qVar.f38542b.a();
+        q qVar = this.f38832a;
+        C2112q c2112qA = qVar.f38834b.a();
         try {
-            for (View view : qVar.f38544d) {
+            for (View view : qVar.f38836d) {
                 if (fVar != null) {
                     fVar.c(view, true);
                 }
             }
-            p020b5.b.j(c2109qA, null);
+            p121i1.c.r(c2112qA, null);
             return super.add(fVar);
         } catch (Throwable th) {
             try {
                 throw th;
             } catch (Throwable th2) {
-                p020b5.b.j(c2109qA, th);
+                p121i1.c.r(c2112qA, th);
                 throw th2;
             }
         }

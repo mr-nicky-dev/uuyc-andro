@@ -1,6 +1,6 @@
 .class public final Lz4/s;
 .super Landroid/graphics/drawable/Drawable;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/graphics/drawable/Drawable$Callback;
@@ -36,7 +36,7 @@
 
 .field public final K:Ljava/util/concurrent/Semaphore;
 
-.field public final L:Lt9/u;
+.field public final L:Lu/F;
 
 .field public M:F
 
@@ -290,14 +290,14 @@
 
     .line 52
     .line 53
-    new-instance v2, LQ9/m;
+    new-instance v2, LS9/m;
 
     .line 54
     .line 55
     const/4 v3, 0x5
 
     .line 56
-    invoke-direct {v2, v3, p0}, LQ9/m;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v3, p0}, LS9/m;-><init>(ILjava/lang/Object;)V
 
     .line 57
     .line 58
@@ -315,7 +315,7 @@
 
     .line 65
     .line 66
-    new-instance v1, Lt9/u;
+    new-instance v1, Lu/F;
 
     .line 67
     .line 68
@@ -323,12 +323,12 @@
 
     .line 69
     .line 70
-    invoke-direct {v1, v3, p0}, Lt9/u;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v3, p0}, Lu/F;-><init>(ILjava/lang/Object;)V
 
     .line 71
     .line 72
     .line 73
-    iput-object v1, p0, Lz4/s;->L:Lt9/u;
+    iput-object v1, p0, Lz4/s;->L:Lu/F;
 
     .line 74
     .line 75
@@ -694,7 +694,7 @@
 
     .line 9
     .line 10
-    sget-object v2, LJ4/r;->a:Lt8/a;
+    sget-object v2, LJ4/r;->a:Lio/sentry/internal/debugmeta/c;
 
     .line 11
     .line 12
@@ -853,7 +853,7 @@
 
     .line 82
     .line 83
-    invoke-direct/range {v1 .. v28}, LH4/e;-><init>(Ljava/util/List;Lz4/g;Ljava/lang/String;JIJLjava/lang/String;Ljava/util/List;LF4/d;IIIFFFFLF4/a;Lr8/a;Ljava/util/List;ILF4/b;ZLj8/c;Lu8/a;I)V
+    invoke-direct/range {v1 .. v28}, LH4/e;-><init>(Ljava/util/List;Lz4/g;Ljava/lang/String;JIJLjava/lang/String;Ljava/util/List;LF4/d;IIIFFFFLF4/a;LU3/i;Ljava/util/List;ILF4/b;ZLm8/b;Lu8/a;I)V
 
     .line 84
     .line 85
@@ -1056,7 +1056,7 @@
 
     .line 22
     :goto_1
-    iget-object v2, p0, Lz4/s;->L:Lt9/u;
+    iget-object v2, p0, Lz4/s;->L:Lu/F;
 
     .line 23
     .line 24

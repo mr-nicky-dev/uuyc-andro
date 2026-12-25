@@ -6,29 +6,29 @@ import com.tencent.mm.opensdk.diffdev.OAuthErrCode;
 import com.tencent.mm.opensdk.diffdev.OAuthListener;
 import com.tencent.mm.opensdk.utils.Log;
 import org.json.JSONObject;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes2.dex */
 final class f extends AsyncTask<Void, Void, a> {
     private OAuthListener k;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private String f30325n;
+    private String f29542n;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    private int f30326t;
+    private int f29543t;
     private String url;
 
     public static class a {
 
         /* JADX INFO: renamed from: m, reason: collision with root package name */
-        public OAuthErrCode f30327m;
+        public OAuthErrCode f29544m;
 
         /* JADX INFO: renamed from: u, reason: collision with root package name */
-        public String f30328u;
+        public String f29545u;
 
         /* JADX INFO: renamed from: v, reason: collision with root package name */
-        public int f30329v;
+        public int f29546v;
 
         /* JADX WARN: Code duplicated, block: B:13:0x0045 A[Catch: Exception -> 0x004a, TryCatch #1 {Exception -> 0x004a, blocks: (B:8:0x001a, B:12:0x0042, B:18:0x004c, B:21:0x005c, B:14:0x0047, B:22:0x005f, B:13:0x0045, B:20:0x0059), top: B:33:0x001a }] */
         /* JADX WARN: Code duplicated, block: B:20:0x0059 A[Catch: Exception -> 0x004a, TryCatch #1 {Exception -> 0x004a, blocks: (B:8:0x001a, B:12:0x0042, B:18:0x004c, B:21:0x005c, B:14:0x0047, B:22:0x005f, B:13:0x0045, B:20:0x0059), top: B:33:0x001a }] */
@@ -46,14 +46,14 @@ final class f extends AsyncTask<Void, Void, a> {
                 try {
                     try {
                         JSONObject jSONObject = new JSONObject(new String(bArr, "utf-8"));
-                        int i10 = jSONObject.getInt("wx_errcode");
-                        aVar.f30329v = i10;
-                        Log.d("MicroMsg.SDK.NoopingResult", String.format("nooping uuidStatusCode = %d", Integer.valueOf(i10)));
-                        int i11 = aVar.f30329v;
-                        if (i11 == 408) {
+                        int i7 = jSONObject.getInt("wx_errcode");
+                        aVar.f29546v = i7;
+                        Log.d("MicroMsg.SDK.NoopingResult", String.format("nooping uuidStatusCode = %d", Integer.valueOf(i7)));
+                        int i10 = aVar.f29546v;
+                        if (i10 == 408) {
                             oAuthErrCode2 = OAuthErrCode.WechatAuth_Err_OK;
-                        } else if (i11 != 500) {
-                            switch (i11) {
+                        } else if (i10 != 500) {
+                            switch (i10) {
                                 case 402:
                                     oAuthErrCode2 = OAuthErrCode.WechatAuth_Err_Timeout;
                                     break;
@@ -64,8 +64,8 @@ final class f extends AsyncTask<Void, Void, a> {
                                     oAuthErrCode2 = OAuthErrCode.WechatAuth_Err_OK;
                                     break;
                                 case 405:
-                                    aVar.f30327m = OAuthErrCode.WechatAuth_Err_OK;
-                                    aVar.f30328u = jSONObject.getString("wx_code");
+                                    aVar.f29544m = OAuthErrCode.WechatAuth_Err_OK;
+                                    aVar.f29545u = jSONObject.getString("wx_code");
                                     return aVar;
                                 default:
                                     oAuthErrCode2 = OAuthErrCode.WechatAuth_Err_NormalErr;
@@ -74,7 +74,7 @@ final class f extends AsyncTask<Void, Void, a> {
                         } else {
                             oAuthErrCode2 = OAuthErrCode.WechatAuth_Err_NormalErr;
                         }
-                        aVar.f30327m = oAuthErrCode2;
+                        aVar.f29544m = oAuthErrCode2;
                         return aVar;
                     } catch (Exception e5) {
                         message = e5.getMessage();
@@ -82,7 +82,7 @@ final class f extends AsyncTask<Void, Void, a> {
                         sb2.append(message);
                         Log.e("MicroMsg.SDK.NoopingResult", sb2.toString());
                         oAuthErrCode = OAuthErrCode.WechatAuth_Err_NormalErr;
-                        aVar.f30327m = oAuthErrCode;
+                        aVar.f29544m = oAuthErrCode;
                         return aVar;
                     }
                 } catch (Exception e8) {
@@ -90,15 +90,15 @@ final class f extends AsyncTask<Void, Void, a> {
                     sb2 = new StringBuilder("parse fail, build String fail, ex = ");
                 }
             }
-            aVar.f30327m = oAuthErrCode;
+            aVar.f29544m = oAuthErrCode;
             return aVar;
         }
     }
 
     public f(String str, OAuthListener oAuthListener) {
-        this.f30325n = str;
+        this.f29542n = str;
         this.k = oAuthListener;
-        this.url = AbstractC2594p.d("https://long.open.weixin.qq.com/connect/l/qrconnect?f=json&uuid=", str);
+        this.url = AbstractC2552p.d("https://long.open.weixin.qq.com/connect/l/qrconnect?f=json&uuid=", str);
     }
 
     @Override // android.os.AsyncTask
@@ -107,7 +107,7 @@ final class f extends AsyncTask<Void, Void, a> {
         OAuthErrCode oAuthErrCode;
         String str;
         Thread.currentThread().setName("OpenSdkNoopingTask");
-        String str2 = this.f30325n;
+        String str2 = this.f29542n;
         if (str2 == null || str2.length() == 0) {
             Log.e("MicroMsg.SDK.NoopingTask", "run fail, uuid is null");
             aVar = new a();
@@ -117,10 +117,10 @@ final class f extends AsyncTask<Void, Void, a> {
             while (!isCancelled()) {
                 StringBuilder sb2 = new StringBuilder();
                 sb2.append(this.url);
-                if (this.f30326t == 0) {
+                if (this.f29543t == 0) {
                     str = "";
                 } else {
-                    str = "&last=" + this.f30326t;
+                    str = "&last=" + this.f29543t;
                 }
                 sb2.append(str);
                 String string = sb2.toString();
@@ -128,23 +128,23 @@ final class f extends AsyncTask<Void, Void, a> {
                 byte[] bArrA = e.a(string);
                 long jCurrentTimeMillis2 = System.currentTimeMillis();
                 a aVarB = a.b(bArrA);
-                Log.d("MicroMsg.SDK.NoopingTask", String.format("nooping, url = %s, errCode = %s, uuidStatusCode = %d, time consumed = %d(ms)", string, aVarB.f30327m.toString(), Integer.valueOf(aVarB.f30329v), Long.valueOf(jCurrentTimeMillis2 - jCurrentTimeMillis)));
-                OAuthErrCode oAuthErrCode2 = aVarB.f30327m;
+                Log.d("MicroMsg.SDK.NoopingTask", String.format("nooping, url = %s, errCode = %s, uuidStatusCode = %d, time consumed = %d(ms)", string, aVarB.f29544m.toString(), Integer.valueOf(aVarB.f29546v), Long.valueOf(jCurrentTimeMillis2 - jCurrentTimeMillis)));
+                OAuthErrCode oAuthErrCode2 = aVarB.f29544m;
                 if (oAuthErrCode2 != OAuthErrCode.WechatAuth_Err_OK) {
-                    Log.e("MicroMsg.SDK.NoopingTask", String.format("nooping fail, errCode = %s, uuidStatusCode = %d", oAuthErrCode2.toString(), Integer.valueOf(aVarB.f30329v)));
+                    Log.e("MicroMsg.SDK.NoopingTask", String.format("nooping fail, errCode = %s, uuidStatusCode = %d", oAuthErrCode2.toString(), Integer.valueOf(aVarB.f29546v)));
                     return aVarB;
                 }
-                int i10 = aVarB.f30329v;
-                this.f30326t = i10;
-                if (i10 == g.UUID_SCANED.getCode()) {
+                int i7 = aVarB.f29546v;
+                this.f29543t = i7;
+                if (i7 == g.UUID_SCANED.getCode()) {
                     this.k.onQrcodeScanned();
-                } else if (aVarB.f30329v != g.UUID_KEEP_CONNECT.getCode() && aVarB.f30329v == g.UUID_CONFIRM.getCode()) {
-                    String str3 = aVarB.f30328u;
+                } else if (aVarB.f29546v != g.UUID_KEEP_CONNECT.getCode() && aVarB.f29546v == g.UUID_CONFIRM.getCode()) {
+                    String str3 = aVarB.f29545u;
                     if (str3 != null && str3.length() != 0) {
                         return aVarB;
                     }
                     Log.e("MicroMsg.SDK.NoopingTask", "nooping fail, confirm with an empty code!!!");
-                    aVarB.f30327m = OAuthErrCode.WechatAuth_Err_NormalErr;
+                    aVarB.f29544m = OAuthErrCode.WechatAuth_Err_NormalErr;
                     return aVarB;
                 }
             }
@@ -152,13 +152,13 @@ final class f extends AsyncTask<Void, Void, a> {
             aVar = new a();
             oAuthErrCode = OAuthErrCode.WechatAuth_Err_Auth_Stopped;
         }
-        aVar.f30327m = oAuthErrCode;
+        aVar.f29544m = oAuthErrCode;
         return aVar;
     }
 
     @Override // android.os.AsyncTask
     public final /* synthetic */ void onPostExecute(a aVar) {
         a aVar2 = aVar;
-        this.k.onAuthFinish(aVar2.f30327m, aVar2.f30328u);
+        this.k.onAuthFinish(aVar2.f29544m, aVar2.f29545u);
     }
 }

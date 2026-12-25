@@ -1,6 +1,6 @@
 .class public final Lio/sentry/s;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/l0;
@@ -145,7 +145,7 @@
     .line 53
     .line 54
     .line 55
-    invoke-virtual {p0, v4}, Lio/sentry/s;->b(Ljava/lang/String;)Ljava/lang/Boolean;
+    invoke-virtual {p0, v4}, Lio/sentry/s;->c(Ljava/lang/String;)Ljava/lang/Boolean;
 
     .line 56
     .line 57
@@ -288,7 +288,42 @@
     return-object p1
 .end method
 
-.method public b(Ljava/lang/String;)Ljava/lang/Boolean;
+.method public b()Z
+    .locals 2
+
+    .line 1
+    invoke-static {}, Lio/sentry/S1;->d()Lio/sentry/S1;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object v0
+
+    .line 5
+    iget-object v1, p0, Lio/sentry/s;->a:Lio/sentry/o2;
+
+    .line 6
+    .line 7
+    invoke-virtual {v1}, Lio/sentry/o2;->getFatalLogger()Lio/sentry/S;
+
+    .line 8
+    .line 9
+    .line 10
+    move-result-object v1
+
+    .line 11
+    invoke-virtual {v0, v1}, Lio/sentry/S1;->c(Lio/sentry/S;)Z
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v0
+
+    .line 15
+    return v0
+.end method
+
+.method public c(Ljava/lang/String;)Ljava/lang/Boolean;
     .locals 3
 
     .line 1
@@ -451,39 +486,4 @@
     .line 73
     .line 74
     return-object p1
-.end method
-
-.method public k()Z
-    .locals 2
-
-    .line 1
-    invoke-static {}, Lio/sentry/S1;->d()Lio/sentry/S1;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    iget-object v1, p0, Lio/sentry/s;->a:Lio/sentry/o2;
-
-    .line 6
-    .line 7
-    invoke-virtual {v1}, Lio/sentry/o2;->getFatalLogger()Lio/sentry/S;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v1
-
-    .line 11
-    invoke-virtual {v0, v1}, Lio/sentry/S1;->c(Lio/sentry/S;)Z
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v0
-
-    .line 15
-    return v0
 .end method

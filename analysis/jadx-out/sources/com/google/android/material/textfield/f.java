@@ -2,36 +2,36 @@ package com.google.android.material.textfield;
 
 import android.widget.EditText;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ EndCompoundLayout f24184a;
+    public final /* synthetic */ EndCompoundLayout f23416a;
 
     public f(EndCompoundLayout endCompoundLayout) {
-        this.f24184a = endCompoundLayout;
+        this.f23416a = endCompoundLayout;
     }
 
     public final void a(TextInputLayout textInputLayout) {
-        EndCompoundLayout endCompoundLayout = this.f24184a;
-        e eVar = endCompoundLayout.f24072v;
-        if (endCompoundLayout.f24069s == textInputLayout.getEditText()) {
+        EndCompoundLayout endCompoundLayout = this.f23416a;
+        e eVar = endCompoundLayout.f23303v;
+        if (endCompoundLayout.f23300s == textInputLayout.getEditText()) {
             return;
         }
-        EditText editText = endCompoundLayout.f24069s;
+        EditText editText = endCompoundLayout.f23300s;
         if (editText != null) {
             editText.removeTextChangedListener(eVar);
-            if (endCompoundLayout.f24069s.getOnFocusChangeListener() == endCompoundLayout.b().e()) {
-                endCompoundLayout.f24069s.setOnFocusChangeListener(null);
+            if (endCompoundLayout.f23300s.getOnFocusChangeListener() == endCompoundLayout.b().e()) {
+                endCompoundLayout.f23300s.setOnFocusChangeListener(null);
             }
         }
         EditText editText2 = textInputLayout.getEditText();
-        endCompoundLayout.f24069s = editText2;
+        endCompoundLayout.f23300s = editText2;
         if (editText2 != null) {
             editText2.addTextChangedListener(eVar);
         }
-        endCompoundLayout.b().l(endCompoundLayout.f24069s);
+        endCompoundLayout.b().l(endCompoundLayout.f23300s);
         endCompoundLayout.j(endCompoundLayout.b());
     }
 }

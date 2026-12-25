@@ -29,7 +29,7 @@ import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PermissionModule extends BaseModules implements PermissionContext {
     private static final String TAG = "PermissionModule";
@@ -38,7 +38,7 @@ public class PermissionModule extends BaseModules implements PermissionContext {
     private final List<PermissionTask> permissionHandlerList;
     private final Map<String, PermissionHandler> permissionHandlerMap;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class OtherPermissionContext implements PermissionContext {
         Context context;
 
@@ -127,8 +127,8 @@ public class PermissionModule extends BaseModules implements PermissionContext {
             @Override // com.netease.ntunisdk.modules.permission.core.PermissionListener
             public void onPermissionResult(String str3, int[] iArr, PermissionHandler permissionHandler, PermissionFragment permissionFragment) {
                 LogModule.d(PermissionModule.TAG, "permission onPermissionResult callback:" + jSONObject);
-                for (int i10 : iArr) {
-                    if (i10 < -1) {
+                for (int i7 : iArr) {
+                    if (i7 < -1) {
                         permissionFragment.goToSetting(permissionHandler);
                         return;
                     }
@@ -182,8 +182,8 @@ public class PermissionModule extends BaseModules implements PermissionContext {
     }
 
     private void showToast(int[] iArr, String str) {
-        for (int i10 : iArr) {
-            if (i10 < 0) {
+        for (int i7 : iArr) {
+            if (i7 < 0) {
                 if (!TextUtils.isEmpty(str)) {
                     PermissionToast.show(this.context, str, 0);
                     return;
@@ -234,14 +234,14 @@ public class PermissionModule extends BaseModules implements PermissionContext {
             } else {
                 Objects.requireNonNull(strOptString2);
                 String[] strArrSplit = strOptString2.split(",");
-                for (int i10 = 0; i10 < strArrSplit.length; i10++) {
-                    LogModule.d(TAG, "permissionName " + strArrSplit[i10]);
+                for (int i7 = 0; i7 < strArrSplit.length; i7++) {
+                    LogModule.d(TAG, "permissionName " + strArrSplit[i7]);
                     Context context = this.context;
                     if ((context instanceof Activity) && context.checkSelfPermission(strOptString2) == 0) {
                         PermissionUtils.putBoolean(this.context, PermissionConstant.PERMISSION_NEVER_AGAIN + strOptString2, false);
                     } else {
-                        if (PermissionUtils.getBoolean(this.context, PermissionConstant.PERMISSION_NEVER_AGAIN + strArrSplit[i10], false)) {
-                            iArr[i10] = -2;
+                        if (PermissionUtils.getBoolean(this.context, PermissionConstant.PERMISSION_NEVER_AGAIN + strArrSplit[i7], false)) {
+                            iArr[i7] = -2;
                         }
                     }
                 }

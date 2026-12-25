@@ -1,6 +1,6 @@
 .class public Lcom/google/android/material/carousel/CarouselLayoutManager;
 .super Lf3/L;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lf3/W;
@@ -25,7 +25,7 @@
 
 .field public x:Ljava/util/HashMap;
 
-.field public y:LD9/L;
+.field public y:LE9/J;
 
 
 # direct methods
@@ -123,7 +123,7 @@
     return-void
 .end method
 
-.method public static c1(Ljava/util/List;FZ)LA0/w;
+.method public static c1(Ljava/util/List;FZ)Lc5/a;
     .locals 13
 
     .line 1
@@ -321,7 +321,7 @@
 
     .line 83
     :cond_7
-    new-instance p1, LA0/w;
+    new-instance p1, Lc5/a;
 
     .line 84
     .line 85
@@ -349,11 +349,51 @@
 
     .line 96
     .line 97
-    invoke-direct {p1, p2, p0}, LA0/w;-><init>(Lu6/e;Lu6/e;)V
+    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
 
     .line 98
     .line 99
     .line 100
+    iget v0, p2, Lu6/e;->a:F
+
+    .line 101
+    .line 102
+    iget v1, p0, Lu6/e;->a:F
+
+    .line 103
+    .line 104
+    cmpg-float v0, v0, v1
+
+    .line 105
+    .line 106
+    if-gtz v0, :cond_8
+
+    .line 107
+    .line 108
+    const/4 v0, 0x1
+
+    .line 109
+    goto :goto_2
+
+    .line 110
+    :cond_8
+    const/4 v0, 0x0
+
+    .line 111
+    :goto_2
+    invoke-static {v0}, LD5/h;->p(Z)V
+
+    .line 112
+    .line 113
+    .line 114
+    iput-object p2, p1, Lc5/a;->a:Ljava/lang/Object;
+
+    .line 115
+    .line 116
+    iput-object p0, p1, Lc5/a;->b:Ljava/lang/Object;
+
+    .line 117
+    .line 118
     return-object p1
 .end method
 
@@ -390,7 +430,7 @@
     const/4 v1, 0x1
 
     .line 14
-    invoke-static {v0, p1, v1}, Lcom/google/android/material/carousel/CarouselLayoutManager;->c1(Ljava/util/List;FZ)LA0/w;
+    invoke-static {v0, p1, v1}, Lcom/google/android/material/carousel/CarouselLayoutManager;->c1(Ljava/util/List;FZ)Lc5/a;
 
     .line 15
     .line 16
@@ -398,7 +438,7 @@
     move-result-object v0
 
     .line 18
-    iget-object v1, v0, LA0/w;->b:Ljava/lang/Object;
+    iget-object v1, v0, Lc5/a;->a:Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -410,7 +450,7 @@
 
     .line 23
     .line 24
-    iget-object v0, v0, LA0/w;->c:Ljava/lang/Object;
+    iget-object v0, v0, Lc5/a;->b:Ljava/lang/Object;
 
     .line 25
     .line 26
@@ -676,7 +716,7 @@
     move-result v0
 
     .line 27
-    invoke-static {p1, v1, v0}, Landroid/support/v4/media/session/f;->o(III)I
+    invoke-static {p1, v1, v0}, Log/c;->u(III)I
 
     .line 28
     .line 29
@@ -739,7 +779,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, LE9/a;
+    new-instance v0, LF9/a;
 
     .line 2
     .line 3
@@ -754,7 +794,7 @@
     const/4 v1, 0x2
 
     .line 8
-    invoke-direct {v0, p0, p1, v1}, LE9/a;-><init>(Ljava/lang/Object;Landroid/content/Context;I)V
+    invoke-direct {v0, p0, p1, v1}, LF9/a;-><init>(Ljava/lang/Object;Landroid/content/Context;I)V
 
     .line 9
     .line 10
@@ -815,11 +855,11 @@
     float-to-int p2, p2
 
     .line 19
-    iget-object v0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 20
     .line 21
-    invoke-virtual {v0, p1, v1, p2}, LD9/L;->l(Landroid/view/View;II)V
+    invoke-virtual {v0, p1, v1, p2}, LE9/J;->l(Landroid/view/View;II)V
 
     .line 22
     .line 23
@@ -832,11 +872,11 @@
 
     .line 27
     .line 28
-    check-cast p3, LA0/w;
+    check-cast p3, Lc5/a;
 
     .line 29
     .line 30
-    invoke-virtual {p0, p1, p2, p3}, Lcom/google/android/material/carousel/CarouselLayoutManager;->l1(Landroid/view/View;FLA0/w;)V
+    invoke-virtual {p0, p1, p2, p3}, Lcom/google/android/material/carousel/CarouselLayoutManager;->l1(Landroid/view/View;FLc5/a;)V
 
     .line 31
     .line 32
@@ -913,7 +953,7 @@
 
     .line 17
     .line 18
-    check-cast v2, LA0/w;
+    check-cast v2, Lc5/a;
 
     .line 19
     .line 20
@@ -921,7 +961,7 @@
 
     .line 21
     .line 22
-    invoke-virtual {p0, v3, v2}, Lcom/google/android/material/carousel/CarouselLayoutManager;->f1(FLA0/w;)Z
+    invoke-virtual {p0, v3, v2}, Lcom/google/android/material/carousel/CarouselLayoutManager;->f1(FLc5/a;)Z
 
     .line 23
     .line 24
@@ -956,7 +996,7 @@
     move-result v0
 
     .line 38
-    invoke-virtual {p0, v3, v2}, Lcom/google/android/material/carousel/CarouselLayoutManager;->g1(FLA0/w;)Z
+    invoke-virtual {p0, v3, v2}, Lcom/google/android/material/carousel/CarouselLayoutManager;->g1(FLc5/a;)Z
 
     .line 39
     .line 40
@@ -1033,7 +1073,7 @@
 
     .line 13
     .line 14
-    check-cast v2, LA0/w;
+    check-cast v2, Lc5/a;
 
     .line 15
     .line 16
@@ -1041,7 +1081,7 @@
 
     .line 17
     .line 18
-    invoke-virtual {p0, v3, v2}, Lcom/google/android/material/carousel/CarouselLayoutManager;->g1(FLA0/w;)Z
+    invoke-virtual {p0, v3, v2}, Lcom/google/android/material/carousel/CarouselLayoutManager;->g1(FLc5/a;)Z
 
     .line 19
     .line 20
@@ -1091,7 +1131,7 @@
 
     .line 39
     :goto_1
-    invoke-virtual {p0, v3, v2}, Lcom/google/android/material/carousel/CarouselLayoutManager;->f1(FLA0/w;)Z
+    invoke-virtual {p0, v3, v2}, Lcom/google/android/material/carousel/CarouselLayoutManager;->f1(FLc5/a;)Z
 
     .line 40
     .line 41
@@ -1136,11 +1176,11 @@
     return-void
 .end method
 
-.method public final X0(Landroid/view/View;FLA0/w;)F
+.method public final X0(Landroid/view/View;FLc5/a;)F
     .locals 5
 
     .line 1
-    iget-object v0, p3, LA0/w;->b:Ljava/lang/Object;
+    iget-object v0, p3, Lc5/a;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -1152,7 +1192,7 @@
 
     .line 6
     .line 7
-    iget-object p3, p3, LA0/w;->c:Ljava/lang/Object;
+    iget-object p3, p3, Lc5/a;->b:Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -1233,11 +1273,11 @@
 
     .line 44
     .line 45
-    iget-object v0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 46
     .line 47
-    invoke-virtual {v0, p1}, LD9/L;->d(Lf3/M;)F
+    invoke-virtual {v0, p1}, LE9/J;->d(Lf3/M;)F
 
     .line 48
     .line 49
@@ -1286,11 +1326,11 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, LD9/L;->j()I
+    invoke-virtual {v0}, LE9/J;->j()I
 
     .line 4
     .line 5
@@ -1403,7 +1443,7 @@
 
     .line 29
     .line 30
-    invoke-static {v4, v3, v2}, Lcom/google/android/material/carousel/CarouselLayoutManager;->c1(Ljava/util/List;FZ)LA0/w;
+    invoke-static {v4, v3, v2}, Lcom/google/android/material/carousel/CarouselLayoutManager;->c1(Ljava/util/List;FZ)Lc5/a;
 
     .line 31
     .line 32
@@ -1411,7 +1451,7 @@
     move-result-object v4
 
     .line 34
-    invoke-virtual {p0, v3, v4}, Lcom/google/android/material/carousel/CarouselLayoutManager;->g1(FLA0/w;)Z
+    invoke-virtual {p0, v3, v4}, Lcom/google/android/material/carousel/CarouselLayoutManager;->g1(FLc5/a;)Z
 
     .line 35
     .line 36
@@ -1500,7 +1540,7 @@
 
     .line 76
     .line 77
-    invoke-static {v4, v3, v2}, Lcom/google/android/material/carousel/CarouselLayoutManager;->c1(Ljava/util/List;FZ)LA0/w;
+    invoke-static {v4, v3, v2}, Lcom/google/android/material/carousel/CarouselLayoutManager;->c1(Ljava/util/List;FZ)Lc5/a;
 
     .line 78
     .line 79
@@ -1508,7 +1548,7 @@
     move-result-object v4
 
     .line 81
-    invoke-virtual {p0, v3, v4}, Lcom/google/android/material/carousel/CarouselLayoutManager;->f1(FLA0/w;)Z
+    invoke-virtual {p0, v3, v4}, Lcom/google/android/material/carousel/CarouselLayoutManager;->f1(FLc5/a;)Z
 
     .line 82
     .line 83
@@ -1751,7 +1791,7 @@
     move-result v1
 
     .line 16
-    invoke-static {p1, v2, v1}, Landroid/support/v4/media/session/f;->o(III)I
+    invoke-static {p1, v2, v1}, Log/c;->u(III)I
 
     .line 17
     .line 18
@@ -2018,11 +2058,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v0, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 2
     .line 3
-    iget v0, v0, LD9/L;->a:I
+    iget v0, v0, LE9/J;->a:I
 
     .line 4
     .line 5
@@ -2122,11 +2162,11 @@
     return v0
 .end method
 
-.method public final f1(FLA0/w;)Z
+.method public final f1(FLc5/a;)Z
     .locals 3
 
     .line 1
-    iget-object v0, p2, LA0/w;->b:Ljava/lang/Object;
+    iget-object v0, p2, Lc5/a;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -2138,7 +2178,7 @@
 
     .line 6
     .line 7
-    iget-object p2, p2, LA0/w;->c:Ljava/lang/Object;
+    iget-object p2, p2, Lc5/a;->b:Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -2265,11 +2305,11 @@
     return p1
 .end method
 
-.method public final g1(FLA0/w;)Z
+.method public final g1(FLc5/a;)Z
     .locals 3
 
     .line 1
-    iget-object v0, p2, LA0/w;->b:Ljava/lang/Object;
+    iget-object v0, p2, Lc5/a;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -2281,7 +2321,7 @@
 
     .line 6
     .line 7
-    iget-object p2, p2, LA0/w;->c:Ljava/lang/Object;
+    iget-object p2, p2, Lc5/a;->b:Ljava/lang/Object;
 
     .line 8
     .line 9
@@ -2453,7 +2493,7 @@
     const/4 v0, 0x0
 
     .line 27
-    invoke-static {p3, p2, v0}, Lcom/google/android/material/carousel/CarouselLayoutManager;->c1(Ljava/util/List;FZ)LA0/w;
+    invoke-static {p3, p2, v0}, Lcom/google/android/material/carousel/CarouselLayoutManager;->c1(Ljava/util/List;FZ)Lc5/a;
 
     .line 28
     .line 29
@@ -2461,7 +2501,7 @@
     move-result-object p3
 
     .line 31
-    invoke-virtual {p0, p1, p2, p3}, Lcom/google/android/material/carousel/CarouselLayoutManager;->X0(Landroid/view/View;FLA0/w;)F
+    invoke-virtual {p0, p1, p2, p3}, Lcom/google/android/material/carousel/CarouselLayoutManager;->X0(Landroid/view/View;FLc5/a;)F
 
     .line 32
     .line 33
@@ -2565,11 +2605,11 @@
 
     .line 32
     .line 33
-    iget-object v4, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v4, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 34
     .line 35
-    iget v4, v4, LD9/L;->a:I
+    iget v4, v4, LE9/J;->a:I
 
     .line 36
     .line 37
@@ -2605,11 +2645,11 @@
 
     .line 50
     .line 51
-    iget-object v5, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v5, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 52
     .line 53
-    iget v5, v5, LD9/L;->a:I
+    iget v5, v5, LE9/J;->a:I
 
     .line 54
     .line 55
@@ -2972,7 +3012,7 @@
     int-to-float v6, v6
 
     .line 81
-    invoke-static {v7, v6, v1}, Lcom/google/android/material/carousel/CarouselLayoutManager;->c1(Ljava/util/List;FZ)LA0/w;
+    invoke-static {v7, v6, v1}, Lcom/google/android/material/carousel/CarouselLayoutManager;->c1(Ljava/util/List;FZ)Lc5/a;
 
     .line 82
     .line 83
@@ -2980,7 +3020,7 @@
     move-result-object v7
 
     .line 85
-    invoke-virtual {p0, v5, v6, v7}, Lcom/google/android/material/carousel/CarouselLayoutManager;->X0(Landroid/view/View;FLA0/w;)F
+    invoke-virtual {p0, v5, v6, v7}, Lcom/google/android/material/carousel/CarouselLayoutManager;->X0(Landroid/view/View;FLc5/a;)F
 
     .line 86
     .line 87
@@ -2993,16 +3033,16 @@
     .line 90
     .line 91
     .line 92
-    invoke-virtual {p0, v5, v6, v7}, Lcom/google/android/material/carousel/CarouselLayoutManager;->l1(Landroid/view/View;FLA0/w;)V
+    invoke-virtual {p0, v5, v6, v7}, Lcom/google/android/material/carousel/CarouselLayoutManager;->l1(Landroid/view/View;FLc5/a;)V
 
     .line 93
     .line 94
     .line 95
-    iget-object v6, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v6, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 96
     .line 97
-    invoke-virtual {v6, v5, v3, v0, v8}, LD9/L;->n(Landroid/view/View;Landroid/graphics/Rect;FF)V
+    invoke-virtual {v6, v5, v3, v0, v8}, LE9/J;->n(Landroid/view/View;Landroid/graphics/Rect;FF)V
 
     .line 98
     .line 99
@@ -3126,7 +3166,7 @@
     .line 21
     .line 22
     .line 23
-    iget-object v2, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v2, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 24
     .line 25
@@ -3134,7 +3174,7 @@
 
     .line 26
     .line 27
-    iget v2, v2, LD9/L;->a:I
+    iget v2, v2, LE9/J;->a:I
 
     .line 28
     .line 29
@@ -3205,7 +3245,7 @@
     .line 57
     .line 58
     :goto_2
-    iput-object p1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iput-object p1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 59
     .line 60
@@ -3232,7 +3272,7 @@
     return p1
 .end method
 
-.method public final l1(Landroid/view/View;FLA0/w;)V
+.method public final l1(Landroid/view/View;FLc5/a;)V
     .locals 8
 
     .line 1
@@ -3248,7 +3288,7 @@
 
     .line 6
     :cond_0
-    iget-object v0, p3, LA0/w;->b:Ljava/lang/Object;
+    iget-object v0, p3, Lc5/a;->a:Ljava/lang/Object;
 
     .line 7
     .line 8
@@ -3260,7 +3300,7 @@
 
     .line 11
     .line 12
-    iget-object v2, p3, LA0/w;->c:Ljava/lang/Object;
+    iget-object v2, p3, Lc5/a;->b:Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -3345,11 +3385,11 @@
     move-result v0
 
     .line 53
-    iget-object v5, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v5, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 54
     .line 55
-    invoke-virtual {v5, v1, v2, v0, v4}, LD9/L;->e(FFFF)Landroid/graphics/RectF;
+    invoke-virtual {v5, v1, v2, v0, v4}, LE9/J;->e(FFFF)Landroid/graphics/RectF;
 
     .line 56
     .line 57
@@ -3357,7 +3397,7 @@
     move-result-object v0
 
     .line 59
-    invoke-virtual {p0, p1, p2, p3}, Lcom/google/android/material/carousel/CarouselLayoutManager;->X0(Landroid/view/View;FLA0/w;)F
+    invoke-virtual {p0, p1, p2, p3}, Lcom/google/android/material/carousel/CarouselLayoutManager;->X0(Landroid/view/View;FLc5/a;)F
 
     .line 60
     .line 61
@@ -3436,11 +3476,11 @@
 
     .line 95
     .line 96
-    iget-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 97
     .line 98
-    invoke-virtual {v1}, LD9/L;->h()I
+    invoke-virtual {v1}, LE9/J;->h()I
 
     .line 99
     .line 100
@@ -3451,11 +3491,11 @@
     int-to-float v1, v1
 
     .line 103
-    iget-object v2, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v2, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 104
     .line 105
-    invoke-virtual {v2}, LD9/L;->k()I
+    invoke-virtual {v2}, LE9/J;->k()I
 
     .line 106
     .line 107
@@ -3466,11 +3506,11 @@
     int-to-float v2, v2
 
     .line 110
-    iget-object v3, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v3, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 111
     .line 112
-    invoke-virtual {v3}, LD9/L;->i()I
+    invoke-virtual {v3}, LE9/J;->i()I
 
     .line 113
     .line 114
@@ -3481,11 +3521,11 @@
     int-to-float v3, v3
 
     .line 117
-    iget-object v4, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v4, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 118
     .line 119
-    invoke-virtual {v4}, LD9/L;->f()I
+    invoke-virtual {v4}, LE9/J;->f()I
 
     .line 120
     .line 121
@@ -3510,20 +3550,20 @@
     .line 130
     .line 131
     .line 132
-    iget-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 133
     .line 134
-    invoke-virtual {v1, v0, p2, p3}, LD9/L;->a(Landroid/graphics/RectF;Landroid/graphics/RectF;Landroid/graphics/RectF;)V
+    invoke-virtual {v1, v0, p2, p3}, LE9/J;->a(Landroid/graphics/RectF;Landroid/graphics/RectF;Landroid/graphics/RectF;)V
 
     .line 135
     .line 136
     .line 137
-    iget-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v1, p0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 138
     .line 139
-    invoke-virtual {v1, v0, p2, p3}, LD9/L;->m(Landroid/graphics/RectF;Landroid/graphics/RectF;Landroid/graphics/RectF;)V
+    invoke-virtual {v1, v0, p2, p3}, LE9/J;->m(Landroid/graphics/RectF;Landroid/graphics/RectF;Landroid/graphics/RectF;)V
 
     .line 140
     .line 141
@@ -4601,7 +4641,7 @@
 
     .line 168
     .line 169
-    invoke-static {v13, v5, v12}, Landroid/support/v4/media/session/f;->n(FFF)F
+    invoke-static {v13, v5, v12}, Log/c;->t(FFF)F
 
     .line 170
     .line 171
@@ -6587,7 +6627,7 @@
 
     .line 1072
     .line 1073
-    sget-object v5, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v5, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 1074
     .line 1075
@@ -6669,11 +6709,11 @@
 
     .line 1105
     :goto_22
-    iget-object v1, v0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v1, v0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 1106
     .line 1107
-    invoke-virtual {v1}, LD9/L;->j()I
+    invoke-virtual {v1}, LE9/J;->j()I
 
     .line 1108
     .line 1109
@@ -6817,7 +6857,7 @@
 
     .line 1170
     .line 1171
-    sget-object v6, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v6, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 1172
     .line 1173
@@ -6867,11 +6907,11 @@
 
     .line 1190
     .line 1191
-    iget-object v3, v0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v3, v0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 1192
     .line 1193
-    invoke-virtual {v3}, LD9/L;->j()I
+    invoke-virtual {v3}, LE9/J;->j()I
 
     .line 1194
     .line 1195
@@ -6885,11 +6925,11 @@
     sub-float/2addr v2, v3
 
     .line 1199
-    iget-object v3, v0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LD9/L;
+    iget-object v3, v0, Lcom/google/android/material/carousel/CarouselLayoutManager;->y:LE9/J;
 
     .line 1200
     .line 1201
-    invoke-virtual {v3}, LD9/L;->g()I
+    invoke-virtual {v3}, LE9/J;->g()I
 
     .line 1202
     .line 1203
@@ -7189,7 +7229,7 @@
     const/4 v14, 0x0
 
     .line 1331
-    invoke-static {v12, v14, v5}, Landroid/support/v4/media/session/f;->o(III)I
+    invoke-static {v12, v14, v5}, Log/c;->u(III)I
 
     .line 1332
     .line 1333
@@ -7360,7 +7400,7 @@
     const/4 v5, 0x0
 
     .line 1404
-    invoke-static {v8, v5, v12}, Landroid/support/v4/media/session/f;->o(III)I
+    invoke-static {v8, v5, v12}, Log/c;->u(III)I
 
     .line 1405
     .line 1406
@@ -7463,7 +7503,7 @@
     const/4 v5, 0x0
 
     .line 1450
-    invoke-static {v1, v5, v2}, Landroid/support/v4/media/session/f;->o(III)I
+    invoke-static {v1, v5, v2}, Log/c;->u(III)I
 
     .line 1451
     .line 1452

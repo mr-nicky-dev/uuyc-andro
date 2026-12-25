@@ -1,21 +1,27 @@
 package M3;
 
-import java.util.concurrent.TimeUnit;
+import E9.J;
+import android.content.Context;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class p {
+public final /* synthetic */ class p implements p194n3.c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final String f9147a;
+    public final /* synthetic */ Context f9407a;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final long f9148b;
+    public /* synthetic */ p(Context context) {
+        this.f9407a = context;
+    }
 
-    static {
-        String strF = L3.q.f("UnfinishedWorkListener");
-        Oe.k.d(strF, "tagWithPrefix(\"UnfinishedWorkListener\")");
-        f9147a = strF;
-        f9148b = TimeUnit.HOURS.toMillis(1L);
+    @Override // p194n3.c
+    public p194n3.d a(p194n3.b bVar) {
+        String str = bVar.f42450b;
+        J j = bVar.f42451c;
+        Qe.k.e(j, "callback");
+        if (str == null || str.length() == 0) {
+            throw new IllegalArgumentException("Must set a non-null database name to a configuration that uses the no backup directory.");
+        }
+        return new p206o3.h(this.f9407a, str, j, true, true);
     }
 }

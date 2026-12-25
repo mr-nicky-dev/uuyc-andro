@@ -4,90 +4,90 @@ import java.util.Arrays;
 import java.util.ConcurrentModificationException;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class U {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int[] f15073a;
+    public int[] f15332a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Object[] f15074b;
+    public Object[] f15333b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f15075c;
+    public int f15334c;
 
-    public U(int i10) {
-        this.f15073a = i10 == 0 ? Y.a.f15883a : new int[i10];
-        this.f15074b = i10 == 0 ? Y.a.f15885c : new Object[i10 << 1];
+    public U(int i7) {
+        this.f15332a = i7 == 0 ? Y.a.f15877a : new int[i7];
+        this.f15333b = i7 == 0 ? Y.a.f15879c : new Object[i7 << 1];
     }
 
     public final int a(Object obj) {
-        int i10 = this.f15075c * 2;
-        Object[] objArr = this.f15074b;
+        int i7 = this.f15334c * 2;
+        Object[] objArr = this.f15333b;
         if (obj == null) {
-            for (int i11 = 1; i11 < i10; i11 += 2) {
-                if (objArr[i11] == null) {
-                    return i11 >> 1;
+            for (int i10 = 1; i10 < i7; i10 += 2) {
+                if (objArr[i10] == null) {
+                    return i10 >> 1;
                 }
             }
             return -1;
         }
-        for (int i12 = 1; i12 < i10; i12 += 2) {
-            if (obj.equals(objArr[i12])) {
-                return i12 >> 1;
+        for (int i11 = 1; i11 < i7; i11 += 2) {
+            if (obj.equals(objArr[i11])) {
+                return i11 >> 1;
             }
         }
         return -1;
     }
 
-    public final void b(int i10) {
-        int i11 = this.f15075c;
-        int[] iArr = this.f15073a;
-        if (iArr.length < i10) {
-            int[] iArrCopyOf = Arrays.copyOf(iArr, i10);
-            Oe.k.d(iArrCopyOf, "copyOf(...)");
-            this.f15073a = iArrCopyOf;
-            Object[] objArrCopyOf = Arrays.copyOf(this.f15074b, i10 * 2);
-            Oe.k.d(objArrCopyOf, "copyOf(...)");
-            this.f15074b = objArrCopyOf;
+    public final void b(int i7) {
+        int i10 = this.f15334c;
+        int[] iArr = this.f15332a;
+        if (iArr.length < i7) {
+            int[] iArrCopyOf = Arrays.copyOf(iArr, i7);
+            Qe.k.d(iArrCopyOf, "copyOf(...)");
+            this.f15332a = iArrCopyOf;
+            Object[] objArrCopyOf = Arrays.copyOf(this.f15333b, i7 * 2);
+            Qe.k.d(objArrCopyOf, "copyOf(...)");
+            this.f15333b = objArrCopyOf;
         }
-        if (this.f15075c != i11) {
+        if (this.f15334c != i10) {
             throw new ConcurrentModificationException();
         }
     }
 
-    public final int c(int i10, Object obj) {
-        int i11 = this.f15075c;
-        if (i11 == 0) {
+    public final int c(int i7, Object obj) {
+        int i10 = this.f15334c;
+        if (i10 == 0) {
             return -1;
         }
-        int iA = Y.a.a(i11, i10, this.f15073a);
-        if (iA < 0 || Oe.k.a(obj, this.f15074b[iA << 1])) {
+        int iA = Y.a.a(i10, i7, this.f15332a);
+        if (iA < 0 || Qe.k.a(obj, this.f15333b[iA << 1])) {
             return iA;
         }
-        int i12 = iA + 1;
-        while (i12 < i11 && this.f15073a[i12] == i10) {
-            if (Oe.k.a(obj, this.f15074b[i12 << 1])) {
+        int i11 = iA + 1;
+        while (i11 < i10 && this.f15332a[i11] == i7) {
+            if (Qe.k.a(obj, this.f15333b[i11 << 1])) {
+                return i11;
+            }
+            i11++;
+        }
+        for (int i12 = iA - 1; i12 >= 0 && this.f15332a[i12] == i7; i12--) {
+            if (Qe.k.a(obj, this.f15333b[i12 << 1])) {
                 return i12;
             }
-            i12++;
         }
-        for (int i13 = iA - 1; i13 >= 0 && this.f15073a[i13] == i10; i13--) {
-            if (Oe.k.a(obj, this.f15074b[i13 << 1])) {
-                return i13;
-            }
-        }
-        return ~i12;
+        return ~i11;
     }
 
     public final void clear() {
-        if (this.f15075c > 0) {
-            this.f15073a = Y.a.f15883a;
-            this.f15074b = Y.a.f15885c;
-            this.f15075c = 0;
+        if (this.f15334c > 0) {
+            this.f15332a = Y.a.f15877a;
+            this.f15333b = Y.a.f15879c;
+            this.f15334c = 0;
         }
-        if (this.f15075c > 0) {
+        if (this.f15334c > 0) {
             throw new ConcurrentModificationException();
         }
     }
@@ -105,27 +105,27 @@ public class U {
     }
 
     public final int e() {
-        int i10 = this.f15075c;
-        if (i10 == 0) {
+        int i7 = this.f15334c;
+        if (i7 == 0) {
             return -1;
         }
-        int iA = Y.a.a(i10, 0, this.f15073a);
-        if (iA < 0 || this.f15074b[iA << 1] == null) {
+        int iA = Y.a.a(i7, 0, this.f15332a);
+        if (iA < 0 || this.f15333b[iA << 1] == null) {
             return iA;
         }
-        int i11 = iA + 1;
-        while (i11 < i10 && this.f15073a[i11] == 0) {
-            if (this.f15074b[i11 << 1] == null) {
+        int i10 = iA + 1;
+        while (i10 < i7 && this.f15332a[i10] == 0) {
+            if (this.f15333b[i10 << 1] == null) {
+                return i10;
+            }
+            i10++;
+        }
+        for (int i11 = iA - 1; i11 >= 0 && this.f15332a[i11] == 0; i11--) {
+            if (this.f15333b[i11 << 1] == null) {
                 return i11;
             }
-            i11++;
         }
-        for (int i12 = iA - 1; i12 >= 0 && this.f15073a[i12] == 0; i12--) {
-            if (this.f15074b[i12 << 1] == null) {
-                return i12;
-            }
-        }
-        return ~i11;
+        return ~i10;
     }
 
     public final boolean equals(Object obj) {
@@ -134,14 +134,14 @@ public class U {
         }
         try {
             if (obj instanceof U) {
-                int i10 = this.f15075c;
-                if (i10 != ((U) obj).f15075c) {
+                int i7 = this.f15334c;
+                if (i7 != ((U) obj).f15334c) {
                     return false;
                 }
                 U u10 = (U) obj;
-                for (int i11 = 0; i11 < i10; i11++) {
-                    Object objF = f(i11);
-                    Object objI = i(i11);
+                for (int i10 = 0; i10 < i7; i10++) {
+                    Object objF = f(i10);
+                    Object objI = i(i10);
                     Object obj2 = u10.get(objF);
                     if (objI == null) {
                         if (obj2 != null || !u10.containsKey(objF)) {
@@ -153,13 +153,13 @@ public class U {
                 }
                 return true;
             }
-            if (!(obj instanceof Map) || this.f15075c != ((Map) obj).size()) {
+            if (!(obj instanceof Map) || this.f15334c != ((Map) obj).size()) {
                 return false;
             }
-            int i12 = this.f15075c;
-            for (int i13 = 0; i13 < i12; i13++) {
-                Object objF2 = f(i13);
-                Object objI2 = i(i13);
+            int i11 = this.f15334c;
+            for (int i12 = 0; i12 < i11; i12++) {
+                Object objF2 = f(i12);
+                Object objI2 = i(i12);
                 Object obj3 = ((Map) obj).get(objF2);
                 if (objI2 == null) {
                     if (obj3 != null || !((Map) obj).containsKey(objF2)) {
@@ -175,180 +175,180 @@ public class U {
         return false;
     }
 
-    public final Object f(int i10) {
+    public final Object f(int i7) {
         boolean z = false;
-        if (i10 >= 0 && i10 < this.f15075c) {
+        if (i7 >= 0 && i7 < this.f15334c) {
             z = true;
         }
         if (z) {
-            return this.f15074b[i10 << 1];
+            return this.f15333b[i7 << 1];
         }
-        Y.a.c("Expected index to be within 0..size()-1, but was " + i10);
+        Y.a.c("Expected index to be within 0..size()-1, but was " + i7);
         throw null;
     }
 
-    public final Object g(int i10) {
-        int i11;
-        if (i10 < 0 || i10 >= (i11 = this.f15075c)) {
-            Y.a.c("Expected index to be within 0..size()-1, but was " + i10);
+    public final Object g(int i7) {
+        int i10;
+        if (i7 < 0 || i7 >= (i10 = this.f15334c)) {
+            Y.a.c("Expected index to be within 0..size()-1, but was " + i7);
             throw null;
         }
-        Object[] objArr = this.f15074b;
-        int i12 = i10 << 1;
-        Object obj = objArr[i12 + 1];
-        if (i11 <= 1) {
+        Object[] objArr = this.f15333b;
+        int i11 = i7 << 1;
+        Object obj = objArr[i11 + 1];
+        if (i10 <= 1) {
             clear();
             return obj;
         }
-        int i13 = i11 - 1;
-        int[] iArr = this.f15073a;
-        if (iArr.length <= 8 || i11 >= iArr.length / 3) {
-            if (i10 < i13) {
-                int i14 = i10 + 1;
-                p370ze.k.N(iArr, i10, i14, iArr, i11);
-                Object[] objArr2 = this.f15074b;
-                p370ze.k.P(objArr2, objArr2, i12, i14 << 1, i11 << 1);
+        int i12 = i10 - 1;
+        int[] iArr = this.f15332a;
+        if (iArr.length <= 8 || i10 >= iArr.length / 3) {
+            if (i7 < i12) {
+                int i13 = i7 + 1;
+                Be.k.Y(iArr, i7, i13, iArr, i10);
+                Object[] objArr2 = this.f15333b;
+                Be.k.a0(objArr2, objArr2, i11, i13 << 1, i10 << 1);
             }
-            Object[] objArr3 = this.f15074b;
-            int i15 = i13 << 1;
-            objArr3[i15] = null;
-            objArr3[i15 + 1] = null;
+            Object[] objArr3 = this.f15333b;
+            int i14 = i12 << 1;
+            objArr3[i14] = null;
+            objArr3[i14 + 1] = null;
         } else {
-            int i16 = i11 > 8 ? i11 + (i11 >> 1) : 8;
-            int[] iArrCopyOf = Arrays.copyOf(iArr, i16);
-            Oe.k.d(iArrCopyOf, "copyOf(...)");
-            this.f15073a = iArrCopyOf;
-            Object[] objArrCopyOf = Arrays.copyOf(this.f15074b, i16 << 1);
-            Oe.k.d(objArrCopyOf, "copyOf(...)");
-            this.f15074b = objArrCopyOf;
-            if (i11 != this.f15075c) {
+            int i15 = i10 > 8 ? i10 + (i10 >> 1) : 8;
+            int[] iArrCopyOf = Arrays.copyOf(iArr, i15);
+            Qe.k.d(iArrCopyOf, "copyOf(...)");
+            this.f15332a = iArrCopyOf;
+            Object[] objArrCopyOf = Arrays.copyOf(this.f15333b, i15 << 1);
+            Qe.k.d(objArrCopyOf, "copyOf(...)");
+            this.f15333b = objArrCopyOf;
+            if (i10 != this.f15334c) {
                 throw new ConcurrentModificationException();
             }
-            if (i10 > 0) {
-                p370ze.k.N(iArr, 0, 0, this.f15073a, i10);
-                p370ze.k.P(objArr, this.f15074b, 0, 0, i12);
+            if (i7 > 0) {
+                Be.k.Y(iArr, 0, 0, this.f15332a, i7);
+                Be.k.a0(objArr, this.f15333b, 0, 0, i11);
             }
-            if (i10 < i13) {
-                int i17 = i10 + 1;
-                p370ze.k.N(iArr, i10, i17, this.f15073a, i11);
-                p370ze.k.P(objArr, this.f15074b, i12, i17 << 1, i11 << 1);
+            if (i7 < i12) {
+                int i16 = i7 + 1;
+                Be.k.Y(iArr, i7, i16, this.f15332a, i10);
+                Be.k.a0(objArr, this.f15333b, i11, i16 << 1, i10 << 1);
             }
         }
-        if (i11 != this.f15075c) {
+        if (i10 != this.f15334c) {
             throw new ConcurrentModificationException();
         }
-        this.f15075c = i13;
+        this.f15334c = i12;
         return obj;
     }
 
     public Object get(Object obj) {
         int iD = d(obj);
         if (iD >= 0) {
-            return this.f15074b[(iD << 1) + 1];
+            return this.f15333b[(iD << 1) + 1];
         }
         return null;
     }
 
     public final Object getOrDefault(Object obj, Object obj2) {
         int iD = d(obj);
-        return iD >= 0 ? this.f15074b[(iD << 1) + 1] : obj2;
+        return iD >= 0 ? this.f15333b[(iD << 1) + 1] : obj2;
     }
 
-    public final Object h(int i10, Object obj) {
+    public final Object h(int i7, Object obj) {
         boolean z = false;
-        if (i10 >= 0 && i10 < this.f15075c) {
+        if (i7 >= 0 && i7 < this.f15334c) {
             z = true;
         }
         if (!z) {
-            Y.a.c("Expected index to be within 0..size()-1, but was " + i10);
+            Y.a.c("Expected index to be within 0..size()-1, but was " + i7);
             throw null;
         }
-        int i11 = (i10 << 1) + 1;
-        Object[] objArr = this.f15074b;
-        Object obj2 = objArr[i11];
-        objArr[i11] = obj;
+        int i10 = (i7 << 1) + 1;
+        Object[] objArr = this.f15333b;
+        Object obj2 = objArr[i10];
+        objArr[i10] = obj;
         return obj2;
     }
 
     public final int hashCode() {
-        int[] iArr = this.f15073a;
-        Object[] objArr = this.f15074b;
-        int i10 = this.f15075c;
-        int i11 = 1;
-        int i12 = 0;
+        int[] iArr = this.f15332a;
+        Object[] objArr = this.f15333b;
+        int i7 = this.f15334c;
+        int i10 = 1;
+        int i11 = 0;
         int iHashCode = 0;
-        while (i12 < i10) {
-            Object obj = objArr[i11];
-            iHashCode += (obj != null ? obj.hashCode() : 0) ^ iArr[i12];
-            i12++;
-            i11 += 2;
+        while (i11 < i7) {
+            Object obj = objArr[i10];
+            iHashCode += (obj != null ? obj.hashCode() : 0) ^ iArr[i11];
+            i11++;
+            i10 += 2;
         }
         return iHashCode;
     }
 
-    public final Object i(int i10) {
+    public final Object i(int i7) {
         boolean z = false;
-        if (i10 >= 0 && i10 < this.f15075c) {
+        if (i7 >= 0 && i7 < this.f15334c) {
             z = true;
         }
         if (z) {
-            return this.f15074b[(i10 << 1) + 1];
+            return this.f15333b[(i7 << 1) + 1];
         }
-        Y.a.c("Expected index to be within 0..size()-1, but was " + i10);
+        Y.a.c("Expected index to be within 0..size()-1, but was " + i7);
         throw null;
     }
 
     public final boolean isEmpty() {
-        return this.f15075c <= 0;
+        return this.f15334c <= 0;
     }
 
     public final Object put(Object obj, Object obj2) {
-        int i10 = this.f15075c;
+        int i7 = this.f15334c;
         int iHashCode = obj != null ? obj.hashCode() : 0;
         int iC = obj != null ? c(iHashCode, obj) : e();
         if (iC >= 0) {
-            int i11 = (iC << 1) + 1;
-            Object[] objArr = this.f15074b;
-            Object obj3 = objArr[i11];
-            objArr[i11] = obj2;
+            int i10 = (iC << 1) + 1;
+            Object[] objArr = this.f15333b;
+            Object obj3 = objArr[i10];
+            objArr[i10] = obj2;
             return obj3;
         }
-        int i12 = ~iC;
-        int[] iArr = this.f15073a;
-        if (i10 >= iArr.length) {
-            int i13 = 8;
-            if (i10 >= 8) {
-                i13 = (i10 >> 1) + i10;
-            } else if (i10 < 4) {
-                i13 = 4;
+        int i11 = ~iC;
+        int[] iArr = this.f15332a;
+        if (i7 >= iArr.length) {
+            int i12 = 8;
+            if (i7 >= 8) {
+                i12 = (i7 >> 1) + i7;
+            } else if (i7 < 4) {
+                i12 = 4;
             }
-            int[] iArrCopyOf = Arrays.copyOf(iArr, i13);
-            Oe.k.d(iArrCopyOf, "copyOf(...)");
-            this.f15073a = iArrCopyOf;
-            Object[] objArrCopyOf = Arrays.copyOf(this.f15074b, i13 << 1);
-            Oe.k.d(objArrCopyOf, "copyOf(...)");
-            this.f15074b = objArrCopyOf;
-            if (i10 != this.f15075c) {
+            int[] iArrCopyOf = Arrays.copyOf(iArr, i12);
+            Qe.k.d(iArrCopyOf, "copyOf(...)");
+            this.f15332a = iArrCopyOf;
+            Object[] objArrCopyOf = Arrays.copyOf(this.f15333b, i12 << 1);
+            Qe.k.d(objArrCopyOf, "copyOf(...)");
+            this.f15333b = objArrCopyOf;
+            if (i7 != this.f15334c) {
                 throw new ConcurrentModificationException();
             }
         }
-        if (i12 < i10) {
-            int[] iArr2 = this.f15073a;
-            int i14 = i12 + 1;
-            p370ze.k.N(iArr2, i14, i12, iArr2, i10);
-            Object[] objArr2 = this.f15074b;
-            p370ze.k.P(objArr2, objArr2, i14 << 1, i12 << 1, this.f15075c << 1);
+        if (i11 < i7) {
+            int[] iArr2 = this.f15332a;
+            int i13 = i11 + 1;
+            Be.k.Y(iArr2, i13, i11, iArr2, i7);
+            Object[] objArr2 = this.f15333b;
+            Be.k.a0(objArr2, objArr2, i13 << 1, i11 << 1, this.f15334c << 1);
         }
-        int i15 = this.f15075c;
-        if (i10 == i15) {
-            int[] iArr3 = this.f15073a;
-            if (i12 < iArr3.length) {
-                iArr3[i12] = iHashCode;
-                Object[] objArr3 = this.f15074b;
-                int i16 = i12 << 1;
-                objArr3[i16] = obj;
-                objArr3[i16 + 1] = obj2;
-                this.f15075c = i15 + 1;
+        int i14 = this.f15334c;
+        if (i7 == i14) {
+            int[] iArr3 = this.f15332a;
+            if (i11 < iArr3.length) {
+                iArr3[i11] = iHashCode;
+                Object[] objArr3 = this.f15333b;
+                int i15 = i11 << 1;
+                objArr3[i15] = obj;
+                objArr3[i15 + 1] = obj2;
+                this.f15334c = i14 + 1;
                 return null;
             }
         }
@@ -377,28 +377,28 @@ public class U {
     }
 
     public final int size() {
-        return this.f15075c;
+        return this.f15334c;
     }
 
     public final String toString() {
         if (isEmpty()) {
             return "{}";
         }
-        StringBuilder sb2 = new StringBuilder(this.f15075c * 28);
+        StringBuilder sb2 = new StringBuilder(this.f15334c * 28);
         sb2.append('{');
-        int i10 = this.f15075c;
-        for (int i11 = 0; i11 < i10; i11++) {
-            if (i11 > 0) {
+        int i7 = this.f15334c;
+        for (int i10 = 0; i10 < i7; i10++) {
+            if (i10 > 0) {
                 sb2.append(", ");
             }
-            Object objF = f(i11);
+            Object objF = f(i10);
             if (objF != sb2) {
                 sb2.append(objF);
             } else {
                 sb2.append("(this Map)");
             }
             sb2.append('=');
-            Object objI = i(i11);
+            Object objI = i(i10);
             if (objI != sb2) {
                 sb2.append(objI);
             } else {
@@ -407,13 +407,13 @@ public class U {
         }
         sb2.append('}');
         String string = sb2.toString();
-        Oe.k.d(string, "toString(...)");
+        Qe.k.d(string, "toString(...)");
         return string;
     }
 
     public final boolean remove(Object obj, Object obj2) {
         int iD = d(obj);
-        if (iD < 0 || !Oe.k.a(obj2, i(iD))) {
+        if (iD < 0 || !Qe.k.a(obj2, i(iD))) {
             return false;
         }
         g(iD);
@@ -422,7 +422,7 @@ public class U {
 
     public final boolean replace(Object obj, Object obj2, Object obj3) {
         int iD = d(obj);
-        if (iD < 0 || !Oe.k.a(obj2, i(iD))) {
+        if (iD < 0 || !Qe.k.a(obj2, i(iD))) {
             return false;
         }
         h(iD, obj3);

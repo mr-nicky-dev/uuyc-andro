@@ -16,25 +16,25 @@ import java.util.TreeMap;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class w {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static v f32255a;
+    private static v f31475a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static a f1022a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface a {
         void a();
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static synchronized v m871a(Context context) {
+    public static synchronized v m870a(Context context) {
         try {
-            v vVar = f32255a;
+            v vVar = f31475a;
             if (vVar != null) {
                 return vVar;
             }
@@ -46,7 +46,7 @@ public class w {
             String string5 = sharedPreferences.getString("app_token", null);
             String string6 = sharedPreferences.getString("package_name", null);
             String string7 = sharedPreferences.getString(PushConstants.DEVICE_ID, null);
-            int i10 = sharedPreferences.getInt("env_type", 1);
+            int i7 = sharedPreferences.getInt("env_type", 1);
             if (!TextUtils.isEmpty(string7) && com.xiaomi.push.i.a(string7)) {
                 string7 = com.xiaomi.push.i.g(context);
                 sharedPreferences.edit().putString(PushConstants.DEVICE_ID, string7).commit();
@@ -56,10 +56,10 @@ public class w {
             }
             String strG = com.xiaomi.push.i.g(context);
             if (!"com.xiaomi.xmsf".equals(context.getPackageName()) && !TextUtils.isEmpty(strG) && !TextUtils.isEmpty(string7) && !string7.equals(strG)) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("read_phone_state permission changes.");
+                com.xiaomi.channel.commonutils.logger.b.m164a("read_phone_state permission changes.");
             }
-            v vVar2 = new v(string, string2, string3, string4, string5, string6, i10);
-            f32255a = vVar2;
+            v vVar2 = new v(string, string2, string3, string4, string5, string6, i7);
+            f31475a = vVar2;
             return vVar2;
         } catch (Throwable th) {
             throw th;
@@ -89,22 +89,22 @@ public class w {
         try {
             TreeMap treeMap = new TreeMap();
             treeMap.put(PushConstantsImpl.INTENT_DEVID_NAME, com.xiaomi.push.i.a(context, false));
-            v vVar = f32255a;
+            v vVar = f31475a;
             if (vVar == null || TextUtils.isEmpty(vVar.f1021a)) {
                 strSubstring = null;
             } else {
-                treeMap.put("uuid", f32255a.f1021a);
-                int iLastIndexOf = f32255a.f1021a.lastIndexOf("/");
+                treeMap.put("uuid", f31475a.f1021a);
+                int iLastIndexOf = f31475a.f1021a.lastIndexOf("/");
                 if (iLastIndexOf != -1) {
-                    strSubstring = f32255a.f1021a.substring(iLastIndexOf + 1);
+                    strSubstring = f31475a.f1021a.substring(iLastIndexOf + 1);
                 } else {
                     strSubstring = null;
                 }
             }
             com.xiaomi.push.aw.a(context).a(treeMap);
-            String str4 = m874a(context) ? "1000271" : str2;
-            String str5 = m874a(context) ? "420100086271" : str3;
-            String str6 = m874a(context) ? "com.xiaomi.xmsf" : str;
+            String str4 = m873a(context) ? "1000271" : str2;
+            String str5 = m873a(context) ? "420100086271" : str3;
+            String str6 = m873a(context) ? "com.xiaomi.xmsf" : str;
             treeMap.put(HiAnalyticsConstant.HaKey.BI_KEY_APPID, str4);
             treeMap.put("apptoken", str5);
             try {
@@ -118,7 +118,7 @@ public class w {
             treeMap.put("packagename", str6);
             treeMap.put("model", Build.MODEL);
             treeMap.put("board", Build.BOARD);
-            if (!com.xiaomi.push.j.m676d()) {
+            if (!com.xiaomi.push.j.m675d()) {
                 String strC = com.xiaomi.push.i.c(context);
                 String str7 = TextUtils.isEmpty(strC) ? "" : "" + com.xiaomi.push.bo.a(strC);
                 String strE = com.xiaomi.push.i.e(context);
@@ -135,8 +135,8 @@ public class w {
                 treeMap.put("space_id", Integer.toString(iA));
             }
             treeMap.put(Constants.PHONE_BRAND, Build.BRAND + "");
-            treeMap.put("ram", com.xiaomi.push.i.m575a());
-            treeMap.put("rom", com.xiaomi.push.i.m580b());
+            treeMap.put("ram", com.xiaomi.push.i.m574a());
+            treeMap.put("rom", com.xiaomi.push.i.m579b());
             JSONObject jSONObject = new JSONObject();
             for (Map.Entry entry : treeMap.entrySet()) {
                 try {
@@ -152,7 +152,7 @@ public class w {
             if (a(context) >= 2 || TextUtils.isEmpty(strA)) {
                 z = false;
             } else {
-                com.xiaomi.channel.commonutils.logger.b.m165a("r.data = " + strA);
+                com.xiaomi.channel.commonutils.logger.b.m164a("r.data = " + strA);
                 z = true;
             }
             String strA2 = a(context, z);
@@ -168,7 +168,7 @@ public class w {
                 com.xiaomi.channel.commonutils.logger.b.d("device registration request failed. " + e10);
                 bdVarA = null;
             }
-            if (bdVarA == null || bdVarA.f31060a != 200) {
+            if (bdVarA == null || bdVarA.f30277a != 200) {
                 r4 = z;
             } else {
                 String strA3 = bdVarA.a();
@@ -189,14 +189,14 @@ public class w {
                                 }
                                 v vVar2 = new v(string3 + "@xiaomi.com/" + strSubstring, string2, string, str4, str5, str6, com.xiaomi.push.z.a());
                                 a(context, vVar2);
-                                f32255a = vVar2;
+                                f31475a = vVar2;
                                 a(context, 0);
-                                com.xiaomi.channel.commonutils.logger.b.m165a("device registration is successful. " + string3);
+                                com.xiaomi.channel.commonutils.logger.b.m164a("device registration is successful. " + string3);
                                 return vVar2;
                             }
                             r4 = z;
-                            z.a(context, jSONObject2.getInt("code"), jSONObject2.optString(com.heytap.mcssdk.constant.b.f25281i));
-                            com.xiaomi.channel.commonutils.logger.b.m165a("device registration resp: " + strA3);
+                            z.a(context, jSONObject2.getInt("code"), jSONObject2.optString(com.heytap.mcssdk.constant.b.f24514i));
+                            com.xiaomi.channel.commonutils.logger.b.m164a("device registration resp: " + strA3);
                         } catch (JSONException e11) {
                             e = e11;
                             com.xiaomi.channel.commonutils.logger.b.d("failed to parse respone json data. " + e);
@@ -220,7 +220,7 @@ public class w {
             if (r4 != 0 && com.xiaomi.push.bf.b(context)) {
                 a(context, a(context) + 1);
             }
-            com.xiaomi.channel.commonutils.logger.b.m165a("fail to register push account. meet error.");
+            com.xiaomi.channel.commonutils.logger.b.m164a("fail to register push account. meet error.");
             return null;
         } catch (Throwable th3) {
             throw th3;
@@ -240,13 +240,13 @@ public class w {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private static boolean m874a(Context context) {
+    private static boolean m873a(Context context) {
         return context.getPackageName().equals("com.xiaomi.xmsf");
     }
 
-    private static void a(Context context, int i10) {
+    private static void a(Context context, int i7) {
         SharedPreferences.Editor editorEdit = context.getSharedPreferences("mipush_account", 0).edit();
-        editorEdit.putInt("enc_req_fail_count", i10);
+        editorEdit.putInt("enc_req_fail_count", i7);
         editorEdit.commit();
     }
 
@@ -257,21 +257,21 @@ public class w {
     public static void a(Context context, v vVar) {
         SharedPreferences.Editor editorEdit = context.getSharedPreferences("mipush_account", 0).edit();
         editorEdit.putString("uuid", vVar.f1021a);
-        editorEdit.putString("security", vVar.f32251c);
-        editorEdit.putString("token", vVar.f32250b);
-        editorEdit.putString("app_id", vVar.f32252d);
-        editorEdit.putString("package_name", vVar.f32254f);
-        editorEdit.putString("app_token", vVar.f32253e);
+        editorEdit.putString("security", vVar.f31471c);
+        editorEdit.putString("token", vVar.f31470b);
+        editorEdit.putString("app_id", vVar.f31472d);
+        editorEdit.putString("package_name", vVar.f31474f);
+        editorEdit.putString("app_token", vVar.f31473e);
         editorEdit.putString(PushConstants.DEVICE_ID, com.xiaomi.push.i.g(context));
-        editorEdit.putInt("env_type", vVar.f32249a);
+        editorEdit.putInt("env_type", vVar.f31469a);
         editorEdit.commit();
         a();
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static void m873a(Context context) {
+    public static void m872a(Context context) {
         context.getSharedPreferences("mipush_account", 0).edit().clear().commit();
-        f32255a = null;
+        f31475a = null;
         a();
     }
 
@@ -287,12 +287,12 @@ public class w {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static String m872a(Context context) {
-        v vVarM871a = m871a(context);
-        if (vVarM871a == null || TextUtils.isEmpty(vVarM871a.f1021a)) {
+    public static String m871a(Context context) {
+        v vVarM870a = m870a(context);
+        if (vVarM870a == null || TextUtils.isEmpty(vVarM870a.f1021a)) {
             return null;
         }
-        String[] strArrSplit = vVarM871a.f1021a.split("@");
+        String[] strArrSplit = vVarM870a.f1021a.split("@");
         if (strArrSplit.length > 0) {
             return strArrSplit[0];
         }

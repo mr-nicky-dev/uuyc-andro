@@ -1,229 +1,117 @@
-.class public final Lt9/N;
+.class public final synthetic Lt9/N;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements LPe/f;
 
 
 # instance fields
-.field public final synthetic a:I
+.field public final synthetic a:Ljava/lang/String;
 
-.field public final synthetic b:Lcom/remote/app/ui/activity/ScreenActivity;
+.field public final synthetic b:F
+
+.field public final synthetic c:LPe/a;
+
+.field public final synthetic d:Z
+
+.field public final synthetic e:LPe/a;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/remote/app/ui/activity/ScreenActivity;I)V
+.method public synthetic constructor <init>(Ljava/lang/String;FLPe/a;ZLPe/a;I)V
     .locals 0
 
     .line 1
-    iput p2, p0, Lt9/N;->a:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    iput-object p1, p0, Lt9/N;->b:Lcom/remote/app/ui/activity/ScreenActivity;
-
     .line 4
-    .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p1, p0, Lt9/N;->a:Ljava/lang/String;
 
+    .line 5
     .line 6
+    iput p2, p0, Lt9/N;->b:F
+
     .line 7
     .line 8
+    iput-object p3, p0, Lt9/N;->c:LPe/a;
+
+    .line 9
+    .line 10
+    iput-boolean p4, p0, Lt9/N;->d:Z
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Lt9/N;->e:LPe/a;
+
+    .line 13
+    .line 14
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 7
 
     .line 1
-    iget v0, p0, Lt9/N;->a:I
+    move-object v5, p1
 
     .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
+    check-cast v5, LF0/q;
 
+    .line 3
     .line 4
+    check-cast p2, Ljava/lang/Integer;
+
     .line 5
     .line 6
-    iget-object v0, p0, Lt9/N;->b:Lcom/remote/app/ui/activity/ScreenActivity;
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 7
     .line 8
-    invoke-virtual {v0}, Lc/k;->getViewModelStore()Landroidx/lifecycle/d0;
-
     .line 9
+    const/4 p1, 0x1
+
     .line 10
+    invoke-static {p1}, LF0/b;->t(I)I
+
     .line 11
-    move-result-object v2
-
     .line 12
-    invoke-virtual {v0}, Lc/k;->getDefaultViewModelCreationExtras()LV2/b;
-
     .line 13
-    .line 14
-    .line 15
-    move-result-object v3
+    move-result v6
 
+    .line 14
+    iget-object v0, p0, Lt9/N;->a:Ljava/lang/String;
+
+    .line 15
     .line 16
-    invoke-static {v0}, Li1/c;->x(Landroid/content/ComponentCallbacks;)Lug/a;
+    iget v1, p0, Lt9/N;->b:F
 
     .line 17
     .line 18
-    .line 19
-    move-result-object v5
+    iget-object v2, p0, Lt9/N;->c:LPe/a;
 
+    .line 19
     .line 20
-    const-class v0, LW9/i;
+    iget-boolean v3, p0, Lt9/N;->d:Z
 
     .line 21
     .line 22
-    invoke-static {v0}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
+    iget-object v4, p0, Lt9/N;->e:LPe/a;
 
     .line 23
     .line 24
+    invoke-static/range {v0 .. v6}, Lt9/r0;->o0(Ljava/lang/String;FLPe/a;ZLPe/a;LF0/q;I)V
+
     .line 25
-    move-result-object v1
-
     .line 26
-    const/4 v4, 0x0
-
     .line 27
-    const/4 v6, 0x0
+    sget-object p1, LAe/C;->a:LAe/C;
 
     .line 28
-    invoke-static/range {v1 .. v6}, LD5/a;->T(LOe/e;Landroidx/lifecycle/d0;LV2/b;Lrg/a;Lug/a;LNe/a;)Landroidx/lifecycle/Y;
-
     .line 29
-    .line 30
-    .line 31
-    move-result-object v0
-
-    .line 32
-    return-object v0
-
-    .line 33
-    :pswitch_0
-    iget-object v0, p0, Lt9/N;->b:Lcom/remote/app/ui/activity/ScreenActivity;
-
-    .line 34
-    .line 35
-    invoke-virtual {v0}, Lc/k;->getViewModelStore()Landroidx/lifecycle/d0;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object v2
-
-    .line 39
-    invoke-virtual {v0}, Lc/k;->getDefaultViewModelCreationExtras()LV2/b;
-
-    .line 40
-    .line 41
-    .line 42
-    move-result-object v3
-
-    .line 43
-    invoke-static {v0}, Li1/c;->x(Landroid/content/ComponentCallbacks;)Lug/a;
-
-    .line 44
-    .line 45
-    .line 46
-    move-result-object v5
-
-    .line 47
-    const-class v0, LW9/s;
-
-    .line 48
-    .line 49
-    invoke-static {v0}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
-
-    .line 50
-    .line 51
-    .line 52
-    move-result-object v1
-
-    .line 53
-    const/4 v4, 0x0
-
-    .line 54
-    const/4 v6, 0x0
-
-    .line 55
-    invoke-static/range {v1 .. v6}, LD5/a;->T(LOe/e;Landroidx/lifecycle/d0;LV2/b;Lrg/a;Lug/a;LNe/a;)Landroidx/lifecycle/Y;
-
-    .line 56
-    .line 57
-    .line 58
-    move-result-object v0
-
-    .line 59
-    return-object v0
-
-    .line 60
-    :pswitch_1
-    iget-object v0, p0, Lt9/N;->b:Lcom/remote/app/ui/activity/ScreenActivity;
-
-    .line 61
-    .line 62
-    invoke-virtual {v0}, Lc/k;->getViewModelStore()Landroidx/lifecycle/d0;
-
-    .line 63
-    .line 64
-    .line 65
-    move-result-object v2
-
-    .line 66
-    invoke-virtual {v0}, Lc/k;->getDefaultViewModelCreationExtras()LV2/b;
-
-    .line 67
-    .line 68
-    .line 69
-    move-result-object v3
-
-    .line 70
-    invoke-static {v0}, Li1/c;->x(Landroid/content/ComponentCallbacks;)Lug/a;
-
-    .line 71
-    .line 72
-    .line 73
-    move-result-object v5
-
-    .line 74
-    const-class v0, LX9/Z;
-
-    .line 75
-    .line 76
-    invoke-static {v0}, LOe/w;->a(Ljava/lang/Class;)LOe/e;
-
-    .line 77
-    .line 78
-    .line 79
-    move-result-object v1
-
-    .line 80
-    const/4 v4, 0x0
-
-    .line 81
-    const/4 v6, 0x0
-
-    .line 82
-    invoke-static/range {v1 .. v6}, LD5/a;->T(LOe/e;Landroidx/lifecycle/d0;LV2/b;Lrg/a;Lug/a;LNe/a;)Landroidx/lifecycle/Y;
-
-    .line 83
-    .line 84
-    .line 85
-    move-result-object v0
-
-    .line 86
-    return-object v0
-
-    .line 87
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    return-object p1
 .end method

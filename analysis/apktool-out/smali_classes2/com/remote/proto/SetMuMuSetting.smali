@@ -1,12 +1,12 @@
 .class public final Lcom/remote/proto/SetMuMuSetting;
 .super Lcom/remote/proto/MuMuOperateReq;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final l:I
+.field public final b:I
 
-.field public final m:Ljava/util/LinkedHashMap;
+.field public final c:Ljava/util/LinkedHashMap;
 
 
 # direct methods
@@ -22,7 +22,7 @@
     .line 3
     .line 4
     .line 5
-    iput p1, p0, Lcom/remote/proto/SetMuMuSetting;->l:I
+    iput p1, p0, Lcom/remote/proto/SetMuMuSetting;->b:I
 
     .line 6
     .line 7
@@ -35,7 +35,7 @@
     .line 10
     .line 11
     .line 12
-    iput-object p1, p0, Lcom/remote/proto/SetMuMuSetting;->m:Ljava/util/LinkedHashMap;
+    iput-object p1, p0, Lcom/remote/proto/SetMuMuSetting;->c:Ljava/util/LinkedHashMap;
 
     .line 13
     .line 14
@@ -44,11 +44,11 @@
 
 
 # virtual methods
-.method public final q()Lbc/U3;
+.method public final u()Ldc/U3;
     .locals 15
 
     .line 1
-    invoke-super {p0}, Lt5/a;->q()Lbc/U3;
+    invoke-super {p0}, Landroid/support/v4/media/session/f;->u()Ldc/U3;
 
     .line 2
     .line 3
@@ -59,7 +59,7 @@
     const/4 v1, 0x0
 
     .line 6
-    iget v2, p0, Lcom/remote/proto/SetMuMuSetting;->l:I
+    iget v2, p0, Lcom/remote/proto/SetMuMuSetting;->b:I
 
     .line 7
     .line 8
@@ -67,7 +67,7 @@
 
     .line 9
     .line 10
-    new-instance v3, Lbc/k4;
+    new-instance v3, Ldc/k4;
 
     .line 11
     .line 12
@@ -79,7 +79,7 @@
     move-result-object v2
 
     .line 16
-    invoke-static {v2}, LD5/a;->M(Ljava/lang/Object;)Ljava/util/List;
+    invoke-static {v2}, Lje/c;->M(Ljava/lang/Object;)Ljava/util/List;
 
     .line 17
     .line 18
@@ -87,15 +87,15 @@
     move-result-object v5
 
     .line 20
-    sget-object v2, Lbc/p4;->b:LN6/f;
+    sget-object v2, Ldc/p4;->b:LN6/f;
 
     .line 21
     .line 22
-    iget-object v2, p0, Lcom/remote/proto/SetMuMuSetting;->m:Ljava/util/LinkedHashMap;
+    iget-object v2, p0, Lcom/remote/proto/SetMuMuSetting;->c:Ljava/util/LinkedHashMap;
 
     .line 23
     .line 24
-    invoke-static {v2}, Lze/x;->Z(Ljava/util/Map;)Ljava/util/Map;
+    invoke-static {v2}, LBe/z;->L(Ljava/util/Map;)Ljava/util/Map;
 
     .line 25
     .line 26
@@ -103,7 +103,7 @@
     move-result-object v7
 
     .line 28
-    new-instance v4, Lbc/q4;
+    new-instance v4, Ldc/q4;
 
     .line 29
     .line 30
@@ -120,7 +120,7 @@
     const/4 v8, 0x0
 
     .line 35
-    invoke-direct/range {v4 .. v10}, Lbc/q4;-><init>(Ljava/util/List;ZLjava/util/Map;ZLbc/s4;I)V
+    invoke-direct/range {v4 .. v10}, Ldc/q4;-><init>(Ljava/util/List;ZLjava/util/Map;ZLdc/s4;I)V
 
     .line 36
     .line 37
@@ -129,7 +129,7 @@
 
     .line 39
     .line 40
-    invoke-direct {v3, v1, v1, v4, v2}, Lbc/k4;-><init>(Lbc/m4;Lbc/a4;Lbc/q4;I)V
+    invoke-direct {v3, v1, v1, v4, v2}, Ldc/k4;-><init>(Ldc/m4;Ldc/a4;Ldc/q4;I)V
 
     .line 41
     .line 42
@@ -138,7 +138,7 @@
 
     .line 44
     :cond_0
-    new-instance v3, Lbc/k4;
+    new-instance v3, Ldc/k4;
 
     .line 45
     .line 46
@@ -146,7 +146,7 @@
 
     .line 47
     .line 48
-    invoke-direct {v3, v1, v1, v1, v2}, Lbc/k4;-><init>(Lbc/m4;Lbc/a4;Lbc/q4;I)V
+    invoke-direct {v3, v1, v1, v1, v2}, Ldc/k4;-><init>(Ldc/m4;Ldc/a4;Ldc/q4;I)V
 
     .line 49
     .line 50
@@ -193,7 +193,7 @@
     const/4 v12, 0x0
 
     .line 66
-    invoke-static/range {v0 .. v14}, Lbc/U3;->c(Lbc/U3;Lbc/U6;Lbc/M3;Lbc/k4;Lbc/s6;Lbc/g6;Lbc/E6;Lbc/c7;Lbc/g7;Lbc/c5;Lbc/I3;Lbc/i6;Lbc/k6;Lbc/O3;I)Lbc/U3;
+    invoke-static/range {v0 .. v14}, Ldc/U3;->c(Ldc/U3;Ldc/U6;Ldc/M3;Ldc/k4;Ldc/s6;Ldc/g6;Ldc/E6;Ldc/c7;Ldc/g7;Ldc/c5;Ldc/I3;Ldc/i6;Ldc/k6;Ldc/O3;I)Ldc/U3;
 
     .line 67
     .line 68

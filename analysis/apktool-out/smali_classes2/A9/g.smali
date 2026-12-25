@@ -1,42 +1,66 @@
-.class public final LA9/g;
+.class public final synthetic LA9/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements LPe/f;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/remote/app/ui/fragment/file/FileTransferComposeFragment;
+.field public final synthetic b:Ljava/util/List;
+
+.field public final synthetic c:Ljava/lang/String;
+
+.field public final synthetic d:LPe/d;
+
+.field public final synthetic e:LPe/a;
+
+.field public final synthetic f:LPe/a;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/remote/app/ui/fragment/file/FileTransferComposeFragment;I)V
+.method public synthetic constructor <init>(Ljava/util/List;Ljava/lang/String;LPe/d;LPe/a;LPe/a;II)V
     .locals 0
 
     .line 1
-    iput p2, p0, LA9/g;->a:I
+    iput p7, p0, LA9/g;->a:I
 
     .line 2
     .line 3
-    iput-object p1, p0, LA9/g;->b:Lcom/remote/app/ui/fragment/file/FileTransferComposeFragment;
+    iput-object p1, p0, LA9/g;->b:Ljava/util/List;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput-object p2, p0, LA9/g;->c:Ljava/lang/String;
 
     .line 6
     .line 7
+    iput-object p3, p0, LA9/g;->d:LPe/d;
+
     .line 8
+    .line 9
+    iput-object p4, p0, LA9/g;->e:LPe/a;
+
+    .line 10
+    .line 11
+    iput-object p5, p0, LA9/g;->f:LPe/a;
+
+    .line 12
+    .line 13
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 14
+    .line 15
+    .line 16
     return-void
 .end method
 
 
 # virtual methods
-.method public final invoke()Ljava/lang/Object;
-    .locals 5
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 8
 
     .line 1
     iget v0, p0, LA9/g;->a:I
@@ -48,124 +72,127 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, LA9/g;->b:Lcom/remote/app/ui/fragment/file/FileTransferComposeFragment;
+    move-object v6, p1
 
     .line 7
-    .line 8
-    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->requireActivity()Landroidx/fragment/app/G;
+    check-cast v6, LF0/q;
 
+    .line 8
     .line 9
+    check-cast p2, Ljava/lang/Integer;
+
     .line 10
     .line 11
-    move-result-object v0
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     .line 12
-    return-object v0
-
     .line 13
-    :pswitch_0
-    iget-object v0, p0, LA9/g;->b:Lcom/remote/app/ui/fragment/file/FileTransferComposeFragment;
-
     .line 14
+    const/4 p1, 0x1
+
     .line 15
-    invoke-static {v0}, LZ4/b;->j(Landroidx/fragment/app/Fragment;)La3/C;
+    invoke-static {p1}, LF0/b;->t(I)I
 
     .line 16
     .line 17
     .line 18
-    move-result-object v0
+    move-result v7
 
     .line 19
-    const/4 v1, 0x0
+    iget-object v1, p0, LA9/g;->b:Ljava/util/List;
 
     .line 20
-    const/16 v2, 0xe
-
     .line 21
-    .line 22
-    const v3, 0x7f0b004f
+    iget-object v2, p0, LA9/g;->c:Ljava/lang/String;
 
+    .line 22
     .line 23
+    iget-object v3, p0, LA9/g;->d:LPe/d;
+
     .line 24
     .line 25
-    invoke-static {v0, v3, v1, v1, v2}, Lio/sentry/config/a;->q(La3/C;ILandroid/os/Bundle;La3/F;I)V
+    iget-object v4, p0, LA9/g;->e:LPe/a;
 
     .line 26
     .line 27
+    iget-object v5, p0, LA9/g;->f:LPe/a;
+
     .line 28
-    sget-object v0, Lye/A;->a:Lye/A;
-
     .line 29
+    invoke-static/range {v1 .. v7}, Lt9/r0;->C(Ljava/util/List;Ljava/lang/String;LPe/d;LPe/a;LPe/a;LF0/q;I)V
+
     .line 30
-    return-object v0
-
     .line 31
-    :pswitch_1
-    iget-object v0, p0, LA9/g;->b:Lcom/remote/app/ui/fragment/file/FileTransferComposeFragment;
-
     .line 32
-    .line 33
-    invoke-virtual {v0}, Landroidx/fragment/app/Fragment;->getViewLifecycleOwner()Landroidx/lifecycle/v;
+    :goto_0
+    sget-object p1, LAe/C;->a:LAe/C;
 
+    .line 33
     .line 34
+    return-object p1
+
     .line 35
+    :pswitch_0
+    move-object v5, p1
+
     .line 36
-    move-result-object v1
+    check-cast v5, LF0/q;
 
     .line 37
-    const-string v2, "getViewLifecycleOwner(...)"
-
     .line 38
-    .line 39
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    check-cast p2, Ljava/lang/Integer;
 
+    .line 39
     .line 40
+    invoke-virtual {p2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
     .line 41
     .line 42
-    invoke-static {v1}, Landroidx/lifecycle/S;->j(Landroidx/lifecycle/v;)Landroidx/lifecycle/q;
-
     .line 43
+    const/4 p1, 0x1
+
     .line 44
+    invoke-static {p1}, LF0/b;->t(I)I
+
     .line 45
-    move-result-object v1
-
     .line 46
-    new-instance v2, LA9/l;
-
     .line 47
+    move-result v6
+
     .line 48
-    const/4 v3, 0x0
+    iget-object v0, p0, LA9/g;->b:Ljava/util/List;
 
     .line 49
-    const/4 v4, 0x0
-
     .line 50
-    invoke-direct {v2, v0, v4, v3}, LA9/l;-><init>(Ljava/lang/Object;LCe/d;I)V
+    iget-object v1, p0, LA9/g;->c:Ljava/lang/String;
 
     .line 51
     .line 52
-    .line 53
-    const/4 v0, 0x3
+    iget-object v2, p0, LA9/g;->d:LPe/d;
 
+    .line 53
     .line 54
-    invoke-static {v1, v4, v4, v2, v0}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
+    iget-object v3, p0, LA9/g;->e:LPe/a;
 
     .line 55
     .line 56
+    iget-object v4, p0, LA9/g;->f:LPe/a;
+
     .line 57
-    sget-object v0, Lye/A;->a:Lye/A;
-
     .line 58
-    .line 59
-    return-object v0
+    invoke-static/range {v0 .. v6}, LA9/p;->d(Ljava/util/List;Ljava/lang/String;LPe/d;LPe/a;LPe/a;LF0/q;I)V
 
+    .line 59
     .line 60
+    .line 61
+    goto :goto_0
+
+    .line 62
     nop
 
-    .line 61
+    .line 63
     :pswitch_data_0
     .packed-switch 0x0
-        :pswitch_1
         :pswitch_0
     .end packed-switch
 .end method

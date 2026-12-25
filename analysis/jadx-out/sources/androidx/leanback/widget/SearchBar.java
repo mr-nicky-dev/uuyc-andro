@@ -17,89 +17,89 @@ import android.widget.ImageView;
 import android.widget.RelativeLayout;
 import com.netease.uuremote.R;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SearchBar extends RelativeLayout {
     public static final /* synthetic */ int z = 0;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public n0 f19597a;
+    public n0 f20145a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public SearchEditText f19598b;
+    public SearchEditText f20146b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public SpeechOrbView f19599c;
+    public SpeechOrbView f20147c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public ImageView f19600d;
+    public ImageView f20148d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public String f19601e;
+    public String f20149e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public String f19602f;
+    public String f20150f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public String f19603g;
+    public String f20151g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public Drawable f19604h;
+    public Drawable f20152h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final Handler f19605i;
+    public final Handler f20153i;
     public final InputMethodManager j;
     public boolean k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public Drawable f19606l;
+    public Drawable f20154l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final int f19607m;
+    public final int f20155m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final int f19608n;
+    public final int f20156n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final int f19609o;
+    public final int f20157o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public final int f19610p;
+    public final int f20158p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public final int f19611q;
+    public final int f20159q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public final int f19612r;
+    public final int f20160r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public SpeechRecognizer f19613s;
+    public SpeechRecognizer f20161s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public boolean f19614t;
+    public boolean f20162t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public SoundPool f19615u;
+    public SoundPool f20163u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public final SparseIntArray f19616v;
+    public final SparseIntArray f20164v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public boolean f19617w;
+    public boolean f20165w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public final Context f19618x;
+    public final Context f20166x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public o0 f19619y;
+    public o0 f20167y;
 
     public SearchBar(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
-        this.f19605i = new Handler();
+        this.f20153i = new Handler();
         this.k = false;
-        this.f19616v = new SparseIntArray();
-        this.f19617w = false;
-        this.f19618x = context;
+        this.f20164v = new SparseIntArray();
+        this.f20165w = false;
+        this.f20166x = context;
         Resources resources = getResources();
         LayoutInflater.from(getContext()).inflate(R.layout.z, (ViewGroup) this, true);
         RelativeLayout.LayoutParams layoutParams = new RelativeLayout.LayoutParams(-1, getResources().getDimensionPixelSize(R.dimen.um));
@@ -107,74 +107,74 @@ public class SearchBar extends RelativeLayout {
         setLayoutParams(layoutParams);
         setBackgroundColor(0);
         setClipChildren(false);
-        this.f19601e = "";
+        this.f20149e = "";
         this.j = (InputMethodManager) context.getSystemService("input_method");
-        this.f19608n = resources.getColor(R.color.lb_search_bar_text_speech_mode);
-        this.f19607m = resources.getColor(R.color.lb_search_bar_text);
-        this.f19612r = resources.getInteger(R.integer.f28795ae);
-        this.f19611q = resources.getInteger(R.integer.ai);
-        this.f19610p = resources.getColor(R.color.lb_search_bar_hint_speech_mode);
-        this.f19609o = resources.getColor(R.color.lb_search_bar_hint);
+        this.f20156n = resources.getColor(R.color.lb_search_bar_text_speech_mode);
+        this.f20155m = resources.getColor(R.color.lb_search_bar_text);
+        this.f20160r = resources.getInteger(R.integer.ae);
+        this.f20159q = resources.getInteger(R.integer.ai);
+        this.f20158p = resources.getColor(R.color.lb_search_bar_hint_speech_mode);
+        this.f20157o = resources.getColor(R.color.lb_search_bar_hint);
     }
 
     public final void a() {
-        this.j.hideSoftInputFromWindow(this.f19598b.getWindowToken(), 0);
+        this.j.hideSoftInputFromWindow(this.f20146b.getWindowToken(), 0);
     }
 
     public final void b() {
-        if (this.f19617w) {
+        if (this.f20165w) {
             return;
         }
         if (!hasFocus()) {
             requestFocus();
         }
-        if (this.f19613s == null) {
+        if (this.f20161s == null) {
             return;
         }
         if (getContext().checkCallingOrSelfPermission("android.permission.RECORD_AUDIO") != 0) {
-            o0 o0Var = this.f19619y;
+            o0 o0Var = this.f20167y;
             if (o0Var == null) {
                 throw new IllegalStateException("android.permission.RECORD_AUDIO required for search");
             }
-            ((androidx.leanback.app.H) o0Var).f19295a.requestPermissions(new String[]{"android.permission.RECORD_AUDIO"}, 0);
+            ((androidx.leanback.app.H) o0Var).f19836a.requestPermissions(new String[]{"android.permission.RECORD_AUDIO"}, 0);
             return;
         }
-        this.f19617w = true;
-        this.f19598b.setText("");
+        this.f20165w = true;
+        this.f20146b.setText("");
         Intent intent = new Intent("android.speech.action.RECOGNIZE_SPEECH");
         intent.putExtra("android.speech.extra.LANGUAGE_MODEL", "free_form");
         intent.putExtra("android.speech.extra.PARTIAL_RESULTS", true);
-        this.f19613s.setRecognitionListener(new m0(this));
-        this.f19614t = true;
-        this.f19613s.startListening(intent);
+        this.f20161s.setRecognitionListener(new m0(this));
+        this.f20162t = true;
+        this.f20161s.startListening(intent);
     }
 
     public final void c() {
-        if (this.f19617w) {
-            this.f19598b.setText(this.f19601e);
-            this.f19598b.setHint(this.f19602f);
-            this.f19617w = false;
-            if (this.f19613s == null) {
+        if (this.f20165w) {
+            this.f20146b.setText(this.f20149e);
+            this.f20146b.setHint(this.f20150f);
+            this.f20165w = false;
+            if (this.f20161s == null) {
                 return;
             }
-            this.f19599c.c();
-            if (this.f19614t) {
-                this.f19613s.cancel();
-                this.f19614t = false;
+            this.f20147c.c();
+            if (this.f20162t) {
+                this.f20161s.cancel();
+                this.f20162t = false;
             }
-            this.f19613s.setRecognitionListener(null);
+            this.f20161s.setRecognitionListener(null);
         }
     }
 
     public final void d() {
         String string = getResources().getString(R.string.lb_search_bar_hint);
-        if (!TextUtils.isEmpty(this.f19603g)) {
-            string = this.f19599c.isFocused() ? getResources().getString(R.string.lb_search_bar_hint_with_title_speech, this.f19603g) : getResources().getString(R.string.lb_search_bar_hint_with_title, this.f19603g);
-        } else if (this.f19599c.isFocused()) {
+        if (!TextUtils.isEmpty(this.f20151g)) {
+            string = this.f20147c.isFocused() ? getResources().getString(R.string.lb_search_bar_hint_with_title_speech, this.f20151g) : getResources().getString(R.string.lb_search_bar_hint_with_title, this.f20151g);
+        } else if (this.f20147c.isFocused()) {
             string = getResources().getString(R.string.lb_search_bar_hint_speech);
         }
-        this.f19602f = string;
-        SearchEditText searchEditText = this.f19598b;
+        this.f20150f = string;
+        SearchEditText searchEditText = this.f20146b;
         if (searchEditText != null) {
             searchEditText.setHint(string);
         }
@@ -182,148 +182,148 @@ public class SearchBar extends RelativeLayout {
 
     public final void e(boolean z2) {
         if (z2) {
-            this.f19606l.setAlpha(this.f19612r);
-            boolean zIsFocused = this.f19599c.isFocused();
-            int i10 = this.f19610p;
+            this.f20154l.setAlpha(this.f20160r);
+            boolean zIsFocused = this.f20147c.isFocused();
+            int i7 = this.f20158p;
             if (zIsFocused) {
-                this.f19598b.setTextColor(i10);
-                this.f19598b.setHintTextColor(i10);
+                this.f20146b.setTextColor(i7);
+                this.f20146b.setHintTextColor(i7);
             } else {
-                this.f19598b.setTextColor(this.f19608n);
-                this.f19598b.setHintTextColor(i10);
+                this.f20146b.setTextColor(this.f20156n);
+                this.f20146b.setHintTextColor(i7);
             }
         } else {
-            this.f19606l.setAlpha(this.f19611q);
-            this.f19598b.setTextColor(this.f19607m);
-            this.f19598b.setHintTextColor(this.f19609o);
+            this.f20154l.setAlpha(this.f20159q);
+            this.f20146b.setTextColor(this.f20155m);
+            this.f20146b.setHintTextColor(this.f20157o);
         }
         d();
     }
 
     public Drawable getBadgeDrawable() {
-        return this.f19604h;
+        return this.f20152h;
     }
 
     public CharSequence getHint() {
-        return this.f19602f;
+        return this.f20150f;
     }
 
     public String getTitle() {
-        return this.f19603g;
+        return this.f20151g;
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        this.f19615u = new SoundPool(2, 1, 0);
+        this.f20163u = new SoundPool(2, 1, 0);
         int[] iArr = {R.raw.lb_voice_failure, R.raw.lb_voice_open, R.raw.lb_voice_no_input, R.raw.lb_voice_success};
-        for (int i10 = 0; i10 < 4; i10++) {
-            int i11 = iArr[i10];
-            this.f19616v.put(i11, this.f19615u.load(this.f19618x, i11, 1));
+        for (int i7 = 0; i7 < 4; i7++) {
+            int i10 = iArr[i7];
+            this.f20164v.put(i10, this.f20163u.load(this.f20166x, i10, 1));
         }
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
         c();
-        this.f19615u.release();
+        this.f20163u.release();
         super.onDetachedFromWindow();
     }
 
     @Override // android.view.View
     public final void onFinishInflate() {
         super.onFinishInflate();
-        this.f19606l = ((RelativeLayout) findViewById(R.id.lb_search_bar_items)).getBackground();
-        this.f19598b = (SearchEditText) findViewById(R.id.lb_search_text_editor);
+        this.f20154l = ((RelativeLayout) findViewById(R.id.lb_search_bar_items)).getBackground();
+        this.f20146b = (SearchEditText) findViewById(R.id.lb_search_text_editor);
         ImageView imageView = (ImageView) findViewById(R.id.lb_search_bar_badge);
-        this.f19600d = imageView;
-        Drawable drawable = this.f19604h;
+        this.f20148d = imageView;
+        Drawable drawable = this.f20152h;
         if (drawable != null) {
             imageView.setImageDrawable(drawable);
         }
-        this.f19598b.setOnFocusChangeListener(new i0(this, 0));
-        this.f19598b.addTextChangedListener(new k0(this, new j0(this, 0)));
-        this.f19598b.setOnKeyboardDismissListener(new C1191t(this));
-        int i10 = 1;
-        this.f19598b.setOnEditorActionListener(new C(i10, this));
-        this.f19598b.setPrivateImeOptions("escapeNorth,voiceDismiss");
+        this.f20146b.setOnFocusChangeListener(new i0(this, 0));
+        this.f20146b.addTextChangedListener(new k0(this, new j0(this, 0)));
+        this.f20146b.setOnKeyboardDismissListener(new C1223t(this));
+        int i7 = 1;
+        this.f20146b.setOnEditorActionListener(new C(i7, this));
+        this.f20146b.setPrivateImeOptions("escapeNorth,voiceDismiss");
         SpeechOrbView speechOrbView = (SpeechOrbView) findViewById(R.id.lb_search_bar_speech_orb);
-        this.f19599c = speechOrbView;
-        speechOrbView.setOnOrbClickedListener(new A(i10, this));
-        this.f19599c.setOnFocusChangeListener(new i0(this, 1));
+        this.f20147c = speechOrbView;
+        speechOrbView.setOnOrbClickedListener(new A(i7, this));
+        this.f20147c.setOnFocusChangeListener(new i0(this, 1));
         e(hasFocus());
         d();
     }
 
     public void setBadgeDrawable(Drawable drawable) {
-        this.f19604h = drawable;
-        ImageView imageView = this.f19600d;
+        this.f20152h = drawable;
+        ImageView imageView = this.f20148d;
         if (imageView != null) {
             imageView.setImageDrawable(drawable);
             if (drawable != null) {
-                this.f19600d.setVisibility(0);
+                this.f20148d.setVisibility(0);
             } else {
-                this.f19600d.setVisibility(8);
+                this.f20148d.setVisibility(8);
             }
         }
     }
 
     @Override // android.view.View
-    public void setNextFocusDownId(int i10) {
-        this.f19599c.setNextFocusDownId(i10);
-        this.f19598b.setNextFocusDownId(i10);
+    public void setNextFocusDownId(int i7) {
+        this.f20147c.setNextFocusDownId(i7);
+        this.f20146b.setNextFocusDownId(i7);
     }
 
     public void setPermissionListener(o0 o0Var) {
-        this.f19619y = o0Var;
+        this.f20167y = o0Var;
     }
 
     public void setSearchAffordanceColors(r0 r0Var) {
-        SpeechOrbView speechOrbView = this.f19599c;
+        SpeechOrbView speechOrbView = this.f20147c;
         if (speechOrbView != null) {
             speechOrbView.setNotListeningOrbColors(r0Var);
         }
     }
 
     public void setSearchAffordanceColorsInListening(r0 r0Var) {
-        SpeechOrbView speechOrbView = this.f19599c;
+        SpeechOrbView speechOrbView = this.f20147c;
         if (speechOrbView != null) {
             speechOrbView.setListeningOrbColors(r0Var);
         }
     }
 
     public void setSearchBarListener(n0 n0Var) {
-        this.f19597a = n0Var;
+        this.f20145a = n0Var;
     }
 
     public void setSearchQuery(String str) {
         c();
-        this.f19598b.setText(str);
+        this.f20146b.setText(str);
         setSearchQueryInternal(str);
     }
 
     public void setSearchQueryInternal(String str) {
-        if (TextUtils.equals(this.f19601e, str)) {
+        if (TextUtils.equals(this.f20149e, str)) {
             return;
         }
-        this.f19601e = str;
+        this.f20149e = str;
     }
 
     public void setSpeechRecognizer(SpeechRecognizer speechRecognizer) {
         c();
-        SpeechRecognizer speechRecognizer2 = this.f19613s;
+        SpeechRecognizer speechRecognizer2 = this.f20161s;
         if (speechRecognizer2 != null) {
             speechRecognizer2.setRecognitionListener(null);
-            if (this.f19614t) {
-                this.f19613s.cancel();
-                this.f19614t = false;
+            if (this.f20162t) {
+                this.f20161s.cancel();
+                this.f20162t = false;
             }
         }
-        this.f19613s = speechRecognizer;
+        this.f20161s = speechRecognizer;
     }
 
     public void setTitle(String str) {
-        this.f19603g = str;
+        this.f20151g = str;
         d();
     }
 

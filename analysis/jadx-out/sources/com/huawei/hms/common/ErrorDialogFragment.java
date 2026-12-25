@@ -7,15 +7,15 @@ import android.content.DialogInterface;
 import android.os.Bundle;
 import com.huawei.hms.common.internal.Preconditions;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ErrorDialogFragment extends DialogFragment {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Dialog f25701a = null;
+    private Dialog f24933a = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private DialogInterface.OnCancelListener f25702b = null;
+    private DialogInterface.OnCancelListener f24934b = null;
 
     public static ErrorDialogFragment newInstance(Dialog dialog) {
         return newInstance(dialog, null);
@@ -23,7 +23,7 @@ public class ErrorDialogFragment extends DialogFragment {
 
     @Override // android.app.DialogFragment, android.content.DialogInterface.OnCancelListener
     public void onCancel(DialogInterface dialogInterface) {
-        DialogInterface.OnCancelListener onCancelListener = this.f25702b;
+        DialogInterface.OnCancelListener onCancelListener = this.f24934b;
         if (onCancelListener != null) {
             onCancelListener.onCancel(dialogInterface);
         }
@@ -31,10 +31,10 @@ public class ErrorDialogFragment extends DialogFragment {
 
     @Override // android.app.DialogFragment
     public Dialog onCreateDialog(Bundle bundle) {
-        if (this.f25701a == null) {
+        if (this.f24933a == null) {
             setShowsDialog(false);
         }
-        return this.f25701a;
+        return this.f24933a;
     }
 
     @Override // android.app.DialogFragment
@@ -46,11 +46,11 @@ public class ErrorDialogFragment extends DialogFragment {
     public static ErrorDialogFragment newInstance(Dialog dialog, DialogInterface.OnCancelListener onCancelListener) {
         Preconditions.checkNotNull(dialog, "Dialog cannot be null!");
         ErrorDialogFragment errorDialogFragment = new ErrorDialogFragment();
-        errorDialogFragment.f25701a = dialog;
+        errorDialogFragment.f24933a = dialog;
         dialog.setOnCancelListener(null);
-        errorDialogFragment.f25701a.setOnDismissListener(null);
+        errorDialogFragment.f24933a.setOnDismissListener(null);
         if (onCancelListener != null) {
-            errorDialogFragment.f25702b = onCancelListener;
+            errorDialogFragment.f24934b = onCancelListener;
         }
         return errorDialogFragment;
     }

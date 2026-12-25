@@ -1,6 +1,6 @@
 .class public final LA3/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ljava/util/Comparator;
@@ -248,7 +248,7 @@
     move-result-object p2
 
     .line 97
-    invoke-static {p1, p2}, Lb5/b;->k(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
+    invoke-static {p1, p2}, Lm5/c;->p(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
 
     .line 98
     .line 99
@@ -292,7 +292,7 @@
     move-result-object p2
 
     .line 118
-    invoke-static {p1, p2}, Lb5/b;->k(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
+    invoke-static {p1, p2}, Lm5/c;->p(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
 
     .line 119
     .line 120
@@ -312,11 +312,11 @@
 
     .line 126
     .line 127
-    sget-object v0, Lv2/Q;->a:Ljava/util/WeakHashMap;
+    sget-object v0, Lv2/O;->a:Ljava/util/WeakHashMap;
 
     .line 128
     .line 129
-    invoke-static {p1}, Lv2/H;->g(Landroid/view/View;)F
+    invoke-static {p1}, Lv2/F;->g(Landroid/view/View;)F
 
     .line 130
     .line 131
@@ -324,7 +324,7 @@
     move-result p1
 
     .line 133
-    invoke-static {p2}, Lv2/H;->g(Landroid/view/View;)F
+    invoke-static {p2}, Lv2/F;->g(Landroid/view/View;)F
 
     .line 134
     .line 135
@@ -525,43 +525,43 @@
 
     .line 214
     :pswitch_7
-    check-cast p1, Ljava/lang/Comparable;
+    check-cast p1, LXf/h;
 
     .line 215
     .line 216
-    check-cast p2, Ljava/lang/Comparable;
+    iget-object p1, p1, LXf/h;->a:LWf/y;
 
     .line 217
     .line 218
-    invoke-interface {p1, p2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
+    check-cast p2, LXf/h;
 
     .line 219
     .line 220
-    .line 221
-    move-result p1
+    iget-object p2, p2, LXf/h;->a:LWf/y;
 
+    .line 221
     .line 222
-    return p1
+    invoke-static {p1, p2}, Lm5/c;->p(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
 
     .line 223
-    :pswitch_8
-    check-cast p1, LVf/i;
-
     .line 224
     .line 225
-    iget-object p1, p1, LVf/i;->a:LUf/y;
+    move-result p1
 
     .line 226
+    return p1
+
     .line 227
-    check-cast p2, LVf/i;
+    :pswitch_8
+    check-cast p1, Ljava/lang/Comparable;
 
     .line 228
     .line 229
-    iget-object p2, p2, LVf/i;->a:LUf/y;
+    check-cast p2, Ljava/lang/Comparable;
 
     .line 230
     .line 231
-    invoke-static {p1, p2}, Lb5/b;->k(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
+    invoke-interface {p1, p2}, Ljava/lang/Comparable;->compareTo(Ljava/lang/Object;)I
 
     .line 232
     .line 233
@@ -573,87 +573,87 @@
 
     .line 236
     :pswitch_9
-    check-cast p1, LU1/f;
+    check-cast p1, Ljava/lang/Long;
 
     .line 237
     .line 238
-    check-cast p2, LU1/f;
+    check-cast p2, Ljava/lang/Long;
 
     .line 239
     .line 240
-    iget p1, p1, LU1/f;->b:I
+    invoke-static {p1, p2}, Lm5/c;->p(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
 
     .line 241
     .line 242
-    iget p2, p2, LU1/f;->b:I
-
     .line 243
-    .line 244
-    sub-int/2addr p1, p2
-
-    .line 245
-    return p1
-
-    .line 246
-    :pswitch_a
-    check-cast p1, Ljava/lang/Long;
-
-    .line 247
-    .line 248
-    check-cast p2, Ljava/lang/Long;
-
-    .line 249
-    .line 250
-    invoke-static {p1, p2}, Lb5/b;->k(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
-
-    .line 251
-    .line 252
-    .line 253
     move-result p1
 
-    .line 254
+    .line 244
     return p1
 
-    .line 255
-    :pswitch_b
+    .line 245
+    :pswitch_a
     check-cast p1, Ljava/util/Map$Entry;
+
+    .line 246
+    .line 247
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    .line 248
+    .line 249
+    .line 250
+    move-result-object p1
+
+    .line 251
+    check-cast p1, Ljava/lang/Long;
+
+    .line 252
+    .line 253
+    check-cast p2, Ljava/util/Map$Entry;
+
+    .line 254
+    .line 255
+    invoke-interface {p2}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
 
     .line 256
     .line 257
-    invoke-interface {p1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
     .line 258
-    .line 259
-    .line 260
-    move-result-object p1
+    move-result-object p2
 
+    .line 259
+    check-cast p2, Ljava/lang/Long;
+
+    .line 260
     .line 261
-    check-cast p1, Ljava/lang/Long;
+    invoke-static {p1, p2}, Lm5/c;->p(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
 
     .line 262
     .line 263
-    check-cast p2, Ljava/util/Map$Entry;
-
     .line 264
+    move-result p1
+
     .line 265
-    invoke-interface {p2}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    return p1
 
     .line 266
+    :pswitch_b
+    check-cast p1, LU1/f;
+
     .line 267
     .line 268
-    move-result-object p2
+    check-cast p2, LU1/f;
 
     .line 269
-    check-cast p2, Ljava/lang/Long;
-
     .line 270
-    .line 271
-    invoke-static {p1, p2}, Lb5/b;->k(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
+    iget p1, p1, LU1/f;->b:I
 
+    .line 271
     .line 272
+    iget p2, p2, LU1/f;->b:I
+
     .line 273
     .line 274
-    move-result p1
+    sub-int/2addr p1, p2
 
     .line 275
     return p1
@@ -737,7 +737,7 @@
     move-result-object p2
 
     .line 312
-    invoke-static {p1, p2}, Lb5/b;->k(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
+    invoke-static {p1, p2}, Lm5/c;->p(Ljava/lang/Comparable;Ljava/lang/Comparable;)I
 
     .line 313
     .line 314

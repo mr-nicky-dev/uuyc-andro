@@ -1,6 +1,6 @@
 .class final Landroidx/compose/ui/draw/PainterNode;
 .super LS0/o;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lq1/x;
@@ -952,7 +952,7 @@
     return-void
 .end method
 
-.method public final b(Lo1/S;Lo1/O;J)Lo1/Q;
+.method public final a(Lo1/S;Lo1/O;J)Lo1/Q;
     .locals 2
 
     .line 1
@@ -964,7 +964,7 @@
     move-result-wide p3
 
     .line 5
-    invoke-interface {p2, p3, p4}, Lo1/O;->B(J)Lo1/c0;
+    invoke-interface {p2, p3, p4}, Lo1/O;->w(J)Lo1/c0;
 
     .line 6
     .line 7
@@ -980,23 +980,23 @@
 
     .line 12
     .line 13
-    new-instance v0, LR1/l;
+    new-instance v0, LR1/k;
 
     .line 14
     .line 15
     const/4 v1, 0x1
 
     .line 16
-    invoke-direct {v0, p2, v1}, LR1/l;-><init>(Lo1/c0;I)V
+    invoke-direct {v0, p2, v1}, LR1/k;-><init>(Lo1/c0;I)V
 
     .line 17
     .line 18
     .line 19
-    sget-object p2, Lze/t;->a:Lze/t;
+    sget-object p2, LBe/u;->a:LBe/u;
 
     .line 20
     .line 21
-    invoke-interface {p1, p3, p4, p2, v0}, Lo1/S;->F(IILjava/util/Map;LNe/d;)Lo1/Q;
+    invoke-interface {p1, p3, p4, p2, v0}, Lo1/S;->I(IILjava/util/Map;LPe/d;)Lo1/Q;
 
     .line 22
     .line 23
@@ -1045,7 +1045,7 @@
     move-result-wide v0
 
     .line 17
-    invoke-interface {p2, p3}, Lo1/O;->u(I)I
+    invoke-interface {p2, p3}, Lo1/O;->q(I)I
 
     .line 18
     .line 19
@@ -1073,7 +1073,7 @@
 
     .line 30
     :cond_0
-    invoke-interface {p2, p3}, Lo1/O;->u(I)I
+    invoke-interface {p2, p3}, Lo1/O;->q(I)I
 
     .line 31
     .line 32
@@ -1084,7 +1084,7 @@
     return p1
 .end method
 
-.method public final g(Lq1/P;Lo1/O;I)I
+.method public final h(Lq1/P;Lo1/O;I)I
     .locals 2
 
     .line 1
@@ -1200,7 +1200,7 @@
     move-result-wide v0
 
     .line 17
-    invoke-interface {p2, p3}, Lo1/O;->s(I)I
+    invoke-interface {p2, p3}, Lo1/O;->n(I)I
 
     .line 18
     .line 19
@@ -1228,7 +1228,7 @@
 
     .line 30
     :cond_0
-    invoke-interface {p2, p3}, Lo1/O;->s(I)I
+    invoke-interface {p2, p3}, Lo1/O;->n(I)I
 
     .line 31
     .line 32
@@ -1239,7 +1239,107 @@
     return p1
 .end method
 
-.method public final s(Lq1/J;)V
+.method public final toString()Ljava/lang/String;
+    .locals 2
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "PainterModifier(painter="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v1, p0, Landroidx/compose/ui/draw/PainterNode;->painter:Ld1/a;
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", sizeToIntrinsics=true, alignment="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-object v1, p0, Landroidx/compose/ui/draw/PainterNode;->o:LS0/d;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, ", alpha="
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    iget v1, p0, Landroidx/compose/ui/draw/PainterNode;->q:F
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    const-string v1, ", colorFilter="
+
+    .line 34
+    .line 35
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 36
+    .line 37
+    .line 38
+    iget-object v1, p0, Landroidx/compose/ui/draw/PainterNode;->r:LZ0/l;
+
+    .line 39
+    .line 40
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 41
+    .line 42
+    .line 43
+    const/16 v1, 0x29
+
+    .line 44
+    .line 45
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 46
+    .line 47
+    .line 48
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v0
+
+    .line 52
+    return-object v0
+.end method
+
+.method public final u(Lq1/J;)V
     .locals 17
 
     .line 1
@@ -1702,15 +1802,15 @@
 
     .line 207
     .line 208
-    iget-object v0, v0, Lq5/d;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lq5/d;->a:Ljava/lang/Object;
 
     .line 209
     .line 210
-    check-cast v0, LI4/c;
+    check-cast v0, LU7/e;
 
     .line 211
     .line 212
-    invoke-virtual {v0, v11, v9}, LI4/c;->G(FF)V
+    invoke-virtual {v0, v11, v9}, LU7/e;->S(FF)V
 
     .line 213
     .line 214
@@ -1739,11 +1839,11 @@
 
     .line 225
     .line 226
-    iget-object v0, v0, Lq5/d;->b:Ljava/lang/Object;
+    iget-object v0, v0, Lq5/d;->a:Ljava/lang/Object;
 
     .line 227
     .line 228
-    check-cast v0, LI4/c;
+    check-cast v0, LU7/e;
 
     .line 229
     .line 230
@@ -1753,7 +1853,7 @@
     neg-float v3, v9
 
     .line 232
-    invoke-virtual {v0, v2, v3}, LI4/c;->G(FF)V
+    invoke-virtual {v0, v2, v3}, LU7/e;->S(FF)V
 
     .line 233
     .line 234
@@ -1774,11 +1874,11 @@
 
     .line 241
     .line 242
-    iget-object v2, v2, Lq5/d;->b:Ljava/lang/Object;
+    iget-object v2, v2, Lq5/d;->a:Ljava/lang/Object;
 
     .line 243
     .line 244
-    check-cast v2, LI4/c;
+    check-cast v2, LU7/e;
 
     .line 245
     .line 246
@@ -1788,7 +1888,7 @@
     neg-float v4, v9
 
     .line 248
-    invoke-virtual {v2, v3, v4}, LI4/c;->G(FF)V
+    invoke-virtual {v2, v3, v4}, LU7/e;->S(FF)V
 
     .line 249
     .line 250
@@ -1796,107 +1896,7 @@
     throw v0
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "PainterModifier(painter="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, Landroidx/compose/ui/draw/PainterNode;->painter:Ld1/a;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", sizeToIntrinsics=true, alignment="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
-    .line 17
-    .line 18
-    iget-object v1, p0, Landroidx/compose/ui/draw/PainterNode;->o:LS0/d;
-
-    .line 19
-    .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 21
-    .line 22
-    .line 23
-    const-string v1, ", alpha="
-
-    .line 24
-    .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 26
-    .line 27
-    .line 28
-    iget v1, p0, Landroidx/compose/ui/draw/PainterNode;->q:F
-
-    .line 29
-    .line 30
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    .line 31
-    .line 32
-    .line 33
-    const-string v1, ", colorFilter="
-
-    .line 34
-    .line 35
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 36
-    .line 37
-    .line 38
-    iget-object v1, p0, Landroidx/compose/ui/draw/PainterNode;->r:LZ0/l;
-
-    .line 39
-    .line 40
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
-    .line 41
-    .line 42
-    .line 43
-    const/16 v1, 0x29
-
-    .line 44
-    .line 45
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
-
-    .line 46
-    .line 47
-    .line 48
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
-
-    .line 49
-    .line 50
-    .line 51
-    move-result-object v0
-
-    .line 52
-    return-object v0
-.end method
-
-.method public final w(Lq1/P;Lo1/O;I)I
+.method public final y(Lq1/P;Lo1/O;I)I
     .locals 2
 
     .line 1

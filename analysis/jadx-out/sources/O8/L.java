@@ -7,55 +7,55 @@ import androidx.constraintlayout.widget.ConstraintLayout;
 import com.remote.app.ui.view.ScrollRollerView;
 import com.remote.widget.view.DragConstraintLayout;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class L implements p320w3.a {
+public final class L implements p319w3.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f10321a = 1;
+    public final /* synthetic */ int f10399a = 1;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final ConstraintLayout f10322b;
+    public final ConstraintLayout f10400b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final ImageView f10323c;
+    public final ImageView f10401c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final View f10324d;
+    public final View f10402d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final View f10325e;
+    public final View f10403e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final View f10326f;
+    public final View f10404f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final View f10327g;
+    public final View f10405g;
 
     public L(ConstraintLayout constraintLayout, ImageView imageView, TextView textView, TextView textView2, TextView textView3, TextView textView4) {
-        this.f10322b = constraintLayout;
-        this.f10323c = imageView;
-        this.f10324d = textView;
-        this.f10325e = textView2;
-        this.f10326f = textView3;
-        this.f10327g = textView4;
+        this.f10400b = constraintLayout;
+        this.f10401c = imageView;
+        this.f10402d = textView;
+        this.f10403e = textView2;
+        this.f10404f = textView3;
+        this.f10405g = textView4;
     }
 
-    @Override // p320w3.a
+    @Override // p319w3.a
     public final View getRoot() {
-        switch (this.f10321a) {
+        switch (this.f10399a) {
             case 0:
                 break;
         }
-        return this.f10322b;
+        return this.f10400b;
     }
 
     public L(ConstraintLayout constraintLayout, DragConstraintLayout dragConstraintLayout, ImageView imageView, ImageView imageView2, ImageView imageView3, ScrollRollerView scrollRollerView, View view) {
-        this.f10322b = constraintLayout;
-        this.f10324d = dragConstraintLayout;
-        this.f10323c = imageView;
-        this.f10325e = imageView2;
-        this.f10326f = imageView3;
-        this.f10327g = scrollRollerView;
+        this.f10400b = constraintLayout;
+        this.f10402d = dragConstraintLayout;
+        this.f10401c = imageView;
+        this.f10403e = imageView2;
+        this.f10404f = imageView3;
+        this.f10405g = scrollRollerView;
     }
 }

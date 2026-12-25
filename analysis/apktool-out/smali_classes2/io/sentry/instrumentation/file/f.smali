@@ -1,6 +1,6 @@
 .class public final Lio/sentry/instrumentation/file/f;
 .super Ljava/io/FileOutputStream;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -14,7 +14,7 @@
     .locals 4
 
     .line 1
-    iget-object v0, p1, Lr8/a;->d:Ljava/lang/Object;
+    iget-object v0, p1, Lr8/a;->c:Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -42,7 +42,7 @@
 
     .line 13
     .line 14
-    iget-object v2, p1, Lr8/a;->c:Ljava/lang/Object;
+    iget-object v2, p1, Lr8/a;->b:Ljava/lang/Object;
 
     .line 15
     .line 16
@@ -50,7 +50,7 @@
 
     .line 17
     .line 18
-    iget-object v3, p1, Lr8/a;->b:Ljava/lang/Object;
+    iget-object v3, p1, Lr8/a;->a:Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -58,7 +58,7 @@
 
     .line 21
     .line 22
-    iget-object p1, p1, Lr8/a;->e:Ljava/lang/Object;
+    iget-object p1, p1, Lr8/a;->d:Ljava/lang/Object;
 
     .line 23
     .line 24
@@ -100,7 +100,7 @@
 .end method
 
 .method public static c(Ljava/io/File;Ljava/io/FileOutputStream;Z)Lr8/a;
-    .locals 7
+    .locals 2
 
     .line 1
     sget-boolean v0, Lio/sentry/util/f;->a:Z
@@ -164,70 +164,70 @@
     move-result-object v0
 
     .line 30
-    :goto_1
-    move-object v3, v0
+    goto :goto_1
 
     .line 31
-    goto :goto_2
-
-    .line 32
     :cond_1
     const/4 v0, 0x0
 
-    .line 33
-    goto :goto_1
-
-    .line 34
-    :goto_2
+    .line 32
+    :goto_1
     if-nez p1, :cond_2
+
+    .line 33
+    .line 34
+    new-instance p1, Ljava/io/FileOutputStream;
 
     .line 35
     .line 36
-    new-instance p1, Ljava/io/FileOutputStream;
+    invoke-direct {p1, p0, p2}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;Z)V
 
     .line 37
     .line 38
-    invoke-direct {p1, p0, p2}, Ljava/io/FileOutputStream;-><init>(Ljava/io/File;Z)V
-
     .line 39
+    :cond_2
+    new-instance p2, Lr8/a;
+
     .line 40
     .line 41
-    :cond_2
-    move-object v4, p1
-
-    .line 42
-    new-instance v1, Lr8/a;
-
-    .line 43
-    .line 44
     invoke-static {}, Lio/sentry/A1;->e()Lio/sentry/Z;
 
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v1
+
     .line 45
+    invoke-interface {v1}, Lio/sentry/Z;->h()Lio/sentry/o2;
+
     .line 46
     .line 47
-    move-result-object p1
-
     .line 48
-    invoke-interface {p1}, Lio/sentry/Z;->h()Lio/sentry/o2;
+    move-result-object v1
 
     .line 49
+    invoke-direct {p2}, Ljava/lang/Object;-><init>()V
+
     .line 50
     .line 51
-    move-result-object v5
-
     .line 52
-    const/4 v6, 0x6
+    iput-object p0, p2, Lr8/a;->a:Ljava/lang/Object;
 
     .line 53
-    move-object v2, p0
-
     .line 54
-    invoke-direct/range {v1 .. v6}, Lr8/a;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    iput-object v0, p2, Lr8/a;->b:Ljava/lang/Object;
 
     .line 55
     .line 56
+    iput-object p1, p2, Lr8/a;->c:Ljava/lang/Object;
+
     .line 57
-    return-object v1
+    .line 58
+    iput-object v1, p2, Lr8/a;->d:Ljava/lang/Object;
+
+    .line 59
+    .line 60
+    return-object p2
 .end method
 
 

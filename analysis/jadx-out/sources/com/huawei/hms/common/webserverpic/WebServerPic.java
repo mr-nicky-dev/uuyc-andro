@@ -6,60 +6,60 @@ import android.os.Parcelable;
 import com.huawei.hms.common.internal.Preconditions;
 import com.huawei.hms.common.internal.safeparcel.SafeParcelWriter;
 import java.util.Locale;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class WebServerPic {
     public static final Parcelable.Creator<WebServerPic> CREATOR = new WebServerPicCreator();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final Uri f25810a;
+    private final Uri f25042a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final int f25811b;
+    private final int f25043b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final int f25812c;
+    private final int f25044c;
 
-    public WebServerPic(Uri uri, int i10, int i11) throws IllegalArgumentException {
-        this.f25810a = uri;
-        this.f25811b = i10;
-        this.f25812c = i11;
+    public WebServerPic(Uri uri, int i7, int i10) throws IllegalArgumentException {
+        this.f25042a = uri;
+        this.f25043b = i7;
+        this.f25044c = i10;
         if (uri == null) {
             throw new IllegalArgumentException("url is not able to be null");
         }
-        if (i10 < 0 || i11 < 0) {
+        if (i7 < 0 || i10 < 0) {
             throw new IllegalArgumentException("width and height should be positive or 0");
         }
     }
 
     public final int getHeight() {
-        return this.f25812c;
+        return this.f25044c;
     }
 
     public final Uri getUrl() {
-        return this.f25810a;
+        return this.f25042a;
     }
 
     public final int getWidth() {
-        return this.f25811b;
+        return this.f25043b;
     }
 
     public final String toString() {
         Locale locale = Locale.ENGLISH;
-        int i10 = this.f25811b;
-        int i11 = this.f25812c;
-        String string = this.f25810a.toString();
-        StringBuilder sbH = AbstractC2594p.h(i10, i11, "Image ", "x", " ");
+        int i7 = this.f25043b;
+        int i10 = this.f25044c;
+        String string = this.f25042a.toString();
+        StringBuilder sbH = AbstractC2552p.h(i7, i10, "Image ", "x", " ");
         sbH.append(string);
         return sbH.toString();
     }
 
-    public final void writeToParcel(Parcel parcel, int i10) {
+    public final void writeToParcel(Parcel parcel, int i7) {
         Preconditions.checkNotNull(parcel);
         int iBeginObjectHeader = SafeParcelWriter.beginObjectHeader(parcel);
-        SafeParcelWriter.writeParcelable(parcel, 1, getUrl(), i10, false);
+        SafeParcelWriter.writeParcelable(parcel, 1, getUrl(), i7, false);
         SafeParcelWriter.writeInt(parcel, 2, getWidth());
         SafeParcelWriter.writeInt(parcel, 3, getHeight());
         SafeParcelWriter.finishObjectHeader(parcel, iBeginObjectHeader);

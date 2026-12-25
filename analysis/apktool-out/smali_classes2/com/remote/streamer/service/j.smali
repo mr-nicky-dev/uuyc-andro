@@ -1,9 +1,9 @@
 .class public final synthetic Lcom/remote/streamer/service/j;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/a;
+.implements LPe/a;
 
 
 # instance fields
@@ -82,7 +82,7 @@
 
     .line 11
     .line 12
-    invoke-static {v0, v2, v3, v1}, Lcom/remote/streamer/service/ControllerService$delegateImpl$1;->c(IJLcom/remote/streamer/service/ControllerService;)Lye/A;
+    invoke-static {v0, v2, v3, v1}, Lcom/remote/streamer/service/ControllerService$delegateImpl$1;->c(IJLcom/remote/streamer/service/ControllerService;)LAe/C;
 
     .line 13
     .line 14
@@ -106,7 +106,7 @@
 
     .line 22
     .line 23
-    invoke-static {v3, v0, v1, v2}, Lcom/remote/streamer/service/ControllerService$delegateImpl$1;->k(IJLcom/remote/streamer/service/ControllerService;)Lye/A;
+    invoke-static {v3, v0, v1, v2}, Lcom/remote/streamer/service/ControllerService$delegateImpl$1;->k(IJLcom/remote/streamer/service/ControllerService;)LAe/C;
 
     .line 24
     .line 25

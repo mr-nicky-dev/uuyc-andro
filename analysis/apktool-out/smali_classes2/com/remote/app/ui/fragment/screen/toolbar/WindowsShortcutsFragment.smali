@@ -1,14 +1,14 @@
 .class public final Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;
 .super Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final synthetic l:[LVe/e;
+.field public static final synthetic l:[LXe/e;
 
 
 # instance fields
-.field public final j:LI7/g;
+.field public final j:Lio/sentry/internal/debugmeta/c;
 
 .field public final k:Ljava/lang/Object;
 
@@ -18,7 +18,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, LOe/p;
+    new-instance v0, LQe/p;
 
     .line 2
     .line 3
@@ -37,12 +37,12 @@
     const/4 v4, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LOe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2, v3, v4}, LQe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v1, LOe/w;->a:LOe/x;
+    sget-object v1, LQe/w;->a:LQe/x;
 
     .line 14
     .line 15
@@ -54,7 +54,7 @@
     const/4 v1, 0x1
 
     .line 19
-    new-array v1, v1, [LVe/e;
+    new-array v1, v1, [LXe/e;
 
     .line 20
     .line 21
@@ -62,7 +62,7 @@
 
     .line 22
     .line 23
-    sput-object v1, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->l:[LVe/e;
+    sput-object v1, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->l:[LXe/e;
 
     .line 24
     .line 25
@@ -78,11 +78,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, LD9/u2;->i:LD9/u2;
+    sget-object v0, LE9/r2;->i:LE9/r2;
 
     .line 5
     .line 6
-    invoke-static {p0, v0}, Lp4/g;->i(Landroidx/fragment/app/Fragment;LNe/d;)LI7/g;
+    invoke-static {p0, v0}, LE/e;->m(Landroidx/fragment/app/Fragment;LPe/d;)Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
@@ -90,41 +90,41 @@
     move-result-object v0
 
     .line 10
-    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->j:LI7/g;
+    iput-object v0, p0, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->j:Lio/sentry/internal/debugmeta/c;
 
     .line 11
     .line 12
-    new-instance v0, LB9/H;
+    new-instance v0, LA9/c;
 
     .line 13
     .line 14
-    const/16 v1, 0x19
+    const/16 v1, 0x1a
 
     .line 15
     .line 16
-    invoke-direct {v0, v1, p0}, LB9/H;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, LA9/c;-><init>(ILjava/lang/Object;)V
 
     .line 17
     .line 18
     .line 19
-    sget-object v1, Lye/i;->c:Lye/i;
+    sget-object v1, LAe/j;->c:LAe/j;
 
     .line 20
     .line 21
-    new-instance v2, LD9/k0;
+    new-instance v2, LE9/c0;
 
     .line 22
     .line 23
-    const/16 v3, 0x14
+    const/16 v3, 0x15
 
     .line 24
     .line 25
-    invoke-direct {v2, v3, p0, v0}, LD9/k0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, p0, v0}, LE9/c0;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 26
     .line 27
     .line 28
-    invoke-static {v1, v2}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v1, v2}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 29
     .line 30
@@ -141,11 +141,11 @@
 
 
 # virtual methods
-.method public final l()V
+.method public final k()V
     .locals 8
 
     .line 1
-    invoke-super {p0}, Lcom/remote/provider/BlinkFragment;->l()V
+    invoke-super {p0}, Lcom/remote/provider/BlinkFragment;->k()V
 
     .line 2
     .line 3
@@ -158,7 +158,7 @@
     move-result-object v0
 
     .line 8
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->r()Z
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->p()Z
 
     .line 9
     .line 10
@@ -174,7 +174,7 @@
 
     .line 15
     .line 16
-    invoke-static {v1}, Lm5/e;->E(I)I
+    invoke-static {v1}, LD5/a;->D(I)I
 
     .line 17
     .line 18
@@ -259,7 +259,7 @@
     const/4 v4, 0x0
 
     .line 53
-    invoke-static/range {v2 .. v7}, Lba/n;->G(Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;I)V
+    invoke-static/range {v2 .. v7}, Lda/o;->G(Landroid/view/View;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;Ljava/lang/Integer;I)V
 
     .line 54
     .line 55
@@ -268,14 +268,14 @@
 .end method
 
 .method public onViewCreated(Landroid/view/View;Landroid/os/Bundle;)V
-    .locals 13
+    .locals 12
 
     .line 1
     const-string v0, "view"
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -294,15 +294,15 @@
     .line 12
     .line 13
     .line 14
-    new-instance v0, Lbe/e;
+    new-instance v0, Lde/e;
 
     .line 15
     .line 16
-    sget-object v1, Lbe/d;->a:Lbe/d;
+    sget-object v1, Lde/d;->a:Lde/d;
 
     .line 17
     .line 18
-    invoke-direct {v0, p1}, Lbe/e;-><init>(Landroid/view/View;)V
+    invoke-direct {v0, p1}, Lde/e;-><init>(Landroid/view/View;)V
 
     .line 19
     .line 20
@@ -335,11 +335,11 @@
     .line 35
     .line 36
     .line 37
-    new-instance v2, Lbe/c;
+    new-instance v2, Lde/c;
 
     .line 38
     .line 39
-    invoke-direct {v2, p1}, Lbe/c;-><init>(Landroid/view/View;)V
+    invoke-direct {v2, p1}, Lde/c;-><init>(Landroid/view/View;)V
 
     .line 40
     .line 41
@@ -375,12 +375,12 @@
 
     .line 58
     .line 59
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 60
     .line 61
     .line 62
-    invoke-virtual {p0, p1}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->v(Landroid/view/ViewGroup;)V
+    invoke-virtual {p0, p1}, Lcom/remote/app/ui/fragment/screen/toolbar/ToolbarBaseFragment;->t(Landroid/view/ViewGroup;)V
 
     .line 63
     .line 64
@@ -443,19 +443,19 @@
 
     .line 94
     .line 95
-    new-instance v0, LD9/s2;
+    new-instance v0, LE9/p2;
 
     .line 96
     .line 97
     const/4 v1, 0x0
 
     .line 98
-    invoke-direct {v0, p0, v1}, LD9/s2;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;I)V
+    invoke-direct {v0, p0, v1}, LE9/p2;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;I)V
 
     .line 99
     .line 100
     .line 101
-    invoke-static {p2, v0}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p2, v0}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 102
     .line 103
@@ -480,7 +480,7 @@
 
     .line 113
     .line 114
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->w()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->v()LZ9/Z;
 
     .line 115
     .line 116
@@ -488,7 +488,7 @@
     move-result-object v5
 
     .line 118
-    invoke-virtual {v5}, LX9/Z;->Y()Lic/f;
+    invoke-virtual {v5}, LZ9/Z;->Y()Lkc/f;
 
     .line 119
     .line 120
@@ -496,11 +496,11 @@
     move-result-object v5
 
     .line 122
-    sget-object v6, Lic/a;->x:Lic/a;
+    sget-object v6, Lkc/a;->x:Lkc/a;
 
     .line 123
     .line 124
-    invoke-static {v5, v6}, Lm5/a;->H(Lic/f;Lic/a;)Z
+    invoke-static {v5, v6}, LU3/f;->G(Lkc/f;Lkc/a;)Z
 
     .line 125
     .line 126
@@ -532,7 +532,7 @@
     .line 136
     .line 137
     .line 138
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->w()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->v()LZ9/Z;
 
     .line 139
     .line 140
@@ -540,7 +540,7 @@
     move-result-object p2
 
     .line 142
-    invoke-virtual {p2}, LX9/Z;->Y()Lic/f;
+    invoke-virtual {p2}, LZ9/Z;->Y()Lkc/f;
 
     .line 143
     .line 144
@@ -548,11 +548,11 @@
     move-result-object p2
 
     .line 146
-    sget-object v5, Lic/a;->y:Lic/a;
+    sget-object v5, Lkc/a;->y:Lkc/a;
 
     .line 147
     .line 148
-    invoke-static {p2, v5}, Lm5/a;->H(Lic/f;Lic/a;)Z
+    invoke-static {p2, v5}, LU3/f;->G(Lkc/f;Lkc/a;)Z
 
     .line 149
     .line 150
@@ -580,7 +580,7 @@
     .line 158
     .line 159
     .line 160
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->w()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->v()LZ9/Z;
 
     .line 161
     .line 162
@@ -588,7 +588,7 @@
     move-result-object p2
 
     .line 164
-    invoke-virtual {p2}, LX9/Z;->Y()Lic/f;
+    invoke-virtual {p2}, LZ9/Z;->Y()Lkc/f;
 
     .line 165
     .line 166
@@ -596,11 +596,11 @@
     move-result-object p2
 
     .line 168
-    sget-object v5, Lic/a;->z:Lic/a;
+    sget-object v5, Lkc/a;->z:Lkc/a;
 
     .line 169
     .line 170
-    invoke-static {p2, v5}, Lm5/a;->H(Lic/f;Lic/a;)Z
+    invoke-static {p2, v5}, LU3/f;->G(Lkc/f;Lkc/a;)Z
 
     .line 171
     .line 172
@@ -628,32 +628,32 @@
     .line 180
     .line 181
     .line 182
-    new-instance p2, LJe/b;
+    new-instance p2, LBe/l;
 
     .line 183
     .line 184
-    const/4 v5, 0x3
+    const/4 v5, 0x5
 
     .line 185
-    invoke-direct {p2, v5, v4}, LJe/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {p2, v5, v4}, LBe/l;-><init>(ILjava/lang/Object;)V
 
     .line 186
     .line 187
     .line 188
-    new-instance v7, LC0/O;
+    new-instance v5, LDa/a;
 
     .line 189
     .line 190
-    const/16 v8, 0x9
+    const/16 v7, 0xa
 
     .line 191
     .line 192
-    invoke-direct {v7, v8}, LC0/O;-><init>(I)V
+    invoke-direct {v5, v7}, LDa/a;-><init>(I)V
 
     .line 193
     .line 194
     .line 195
-    invoke-static {p2, v7}, LWe/k;->F(LJe/b;LNe/d;)LWe/g;
+    invoke-static {p2, v5}, LYe/j;->J(LBe/l;LPe/d;)LYe/f;
 
     .line 196
     .line 197
@@ -661,7 +661,7 @@
     move-result-object p2
 
     .line 199
-    invoke-static {p2}, LWe/k;->J(LWe/i;)Ljava/util/List;
+    invoke-static {p2}, LYe/j;->N(LYe/h;)Ljava/util/List;
 
     .line 200
     .line 201
@@ -681,7 +681,7 @@
     move-result-object p2
 
     .line 209
-    move v7, v1
+    move v5, v1
 
     .line 210
     :goto_3
@@ -690,13 +690,13 @@
     .line 211
     .line 212
     .line 213
-    move-result v8
+    move-result v7
 
     .line 214
-    const/4 v9, 0x1
+    const/4 v8, 0x1
 
     .line 215
-    if-eqz v8, :cond_5
+    if-eqz v7, :cond_5
 
     .line 216
     .line 217
@@ -705,26 +705,26 @@
     .line 218
     .line 219
     .line 220
-    move-result-object v8
+    move-result-object v7
 
     .line 221
-    add-int/lit8 v10, v7, 0x1
+    add-int/lit8 v9, v5, 0x1
 
     .line 222
     .line 223
-    if-ltz v7, :cond_4
+    if-ltz v5, :cond_4
 
     .line 224
     .line 225
-    check-cast v8, Landroid/view/View;
+    check-cast v7, Landroid/view/View;
 
     .line 226
     .line 227
-    if-eqz v7, :cond_3
+    if-eqz v5, :cond_3
 
     .line 228
     .line 229
-    new-instance v7, Landroid/view/View;
+    new-instance v5, Landroid/view/View;
 
     .line 230
     .line 231
@@ -733,100 +733,100 @@
     .line 232
     .line 233
     .line 234
-    move-result-object v11
+    move-result-object v10
 
     .line 235
-    invoke-direct {v7, v11}, Landroid/view/View;-><init>(Landroid/content/Context;)V
+    invoke-direct {v5, v10}, Landroid/view/View;-><init>(Landroid/content/Context;)V
 
     .line 236
     .line 237
     .line 238
-    const v11, 0x4d86898e
+    const v10, 0x4d86898e
 
     .line 239
     .line 240
     .line 241
-    invoke-virtual {v7, v11}, Landroid/view/View;->setBackgroundColor(I)V
+    invoke-virtual {v5, v10}, Landroid/view/View;->setBackgroundColor(I)V
 
     .line 242
     .line 243
     .line 244
-    new-instance v11, Lf2/c;
+    new-instance v10, Lf2/c;
 
     .line 245
     .line 246
-    const/4 v12, -0x1
+    const/4 v11, -0x1
 
     .line 247
-    invoke-static {v9}, Lm5/e;->E(I)I
+    invoke-static {v8}, LD5/a;->D(I)I
 
     .line 248
     .line 249
     .line 250
-    move-result v9
+    move-result v8
 
     .line 251
-    invoke-direct {v11, v12, v9}, Lf2/c;-><init>(II)V
+    invoke-direct {v10, v11, v8}, Lf2/c;-><init>(II)V
 
     .line 252
     .line 253
     .line 254
-    invoke-virtual {v8}, Landroid/view/View;->getId()I
+    invoke-virtual {v7}, Landroid/view/View;->getId()I
 
     .line 255
     .line 256
     .line 257
-    move-result v8
+    move-result v7
 
     .line 258
-    iput v8, v11, Lf2/c;->i:I
+    iput v7, v10, Lf2/c;->i:I
 
     .line 259
     .line 260
-    const/16 v8, 0xc
+    const/16 v7, 0xc
 
     .line 261
     .line 262
-    invoke-static {v8}, Lm5/e;->E(I)I
+    invoke-static {v7}, LD5/a;->D(I)I
 
     .line 263
     .line 264
     .line 265
-    move-result v9
+    move-result v8
 
     .line 266
-    invoke-virtual {v11, v9}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginEnd(I)V
+    invoke-virtual {v10, v8}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginEnd(I)V
 
     .line 267
     .line 268
     .line 269
-    invoke-static {v8}, Lm5/e;->E(I)I
+    invoke-static {v7}, LD5/a;->D(I)I
 
     .line 270
     .line 271
     .line 272
-    move-result v8
+    move-result v7
 
     .line 273
-    invoke-virtual {v11, v8}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
+    invoke-virtual {v10, v7}, Landroid/view/ViewGroup$MarginLayoutParams;->setMarginStart(I)V
 
     .line 274
     .line 275
     .line 276
-    invoke-virtual {v4, v7, v11}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+    invoke-virtual {v4, v5, v10}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
     .line 277
     .line 278
     .line 279
     :cond_3
-    move v7, v10
+    move v5, v9
 
     .line 280
     goto :goto_3
 
     .line 281
     :cond_4
-    invoke-static {}, LD5/a;->X()V
+    invoke-static {}, Lje/c;->Z()V
 
     .line 282
     .line 283
@@ -838,7 +838,7 @@
 
     .line 286
     :cond_5
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->w()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->v()LZ9/Z;
 
     .line 287
     .line 288
@@ -846,7 +846,7 @@
     move-result-object p2
 
     .line 290
-    invoke-virtual {p2}, LX9/Z;->Y()Lic/f;
+    invoke-virtual {p2}, LZ9/Z;->Y()Lkc/f;
 
     .line 291
     .line 292
@@ -854,27 +854,27 @@
     move-result-object p2
 
     .line 294
-    sget-object v7, Lic/a;->x:Lic/a;
+    sget-object v5, Lkc/a;->x:Lkc/a;
 
     .line 295
     .line 296
-    sget-object v8, Lic/a;->y:Lic/a;
+    sget-object v7, Lkc/a;->y:Lkc/a;
 
     .line 297
     .line 298
-    sget-object v10, Lic/a;->z:Lic/a;
+    sget-object v9, Lkc/a;->z:Lkc/a;
 
     .line 299
     .line 300
-    filled-new-array {v7, v8, v10}, [Lic/a;
+    filled-new-array {v5, v7, v9}, [Lkc/a;
 
     .line 301
     .line 302
     .line 303
-    move-result-object v7
+    move-result-object v5
 
     .line 304
-    invoke-static {p2, v7}, Lm5/a;->b0(Lic/f;[Lic/a;)Z
+    invoke-static {p2, v5}, LU3/f;->W(Lkc/f;[Lkc/a;)Z
 
     .line 305
     .line 306
@@ -902,7 +902,7 @@
     .line 314
     .line 315
     .line 316
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->w()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->v()LZ9/Z;
 
     .line 317
     .line 318
@@ -910,7 +910,7 @@
     move-result-object p2
 
     .line 320
-    invoke-virtual {p2}, LX9/Z;->Y()Lic/f;
+    invoke-virtual {p2}, LZ9/Z;->Y()Lkc/f;
 
     .line 321
     .line 322
@@ -918,11 +918,11 @@
     move-result-object p2
 
     .line 324
-    sget-object v4, Lic/a;->A:Lic/a;
+    sget-object v4, Lkc/a;->A:Lkc/a;
 
     .line 325
     .line 326
-    invoke-static {p2, v4}, Lm5/a;->H(Lic/f;Lic/a;)Z
+    invoke-static {p2, v4}, LU3/f;->G(Lkc/f;Lkc/a;)Z
 
     .line 327
     .line 328
@@ -954,23 +954,23 @@
 
     .line 339
     .line 340
-    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->w()LX9/Z;
+    invoke-virtual {p0}, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->v()LZ9/Z;
 
     .line 341
     .line 342
     .line 343
-    move-result-object v7
+    move-result-object v5
 
     .line 344
-    invoke-virtual {v7}, LX9/Z;->Y()Lic/f;
+    invoke-virtual {v5}, LZ9/Z;->Y()Lkc/f;
 
     .line 345
     .line 346
     .line 347
-    move-result-object v7
+    move-result-object v5
 
     .line 348
-    filled-new-array {v4}, [Lic/a;
+    filled-new-array {v4}, [Lkc/a;
 
     .line 349
     .line 350
@@ -978,7 +978,7 @@
     move-result-object v4
 
     .line 352
-    invoke-static {v7, v4}, Lm5/a;->b0(Lic/f;[Lic/a;)Z
+    invoke-static {v5, v4}, LU3/f;->W(Lkc/f;[Lkc/a;)Z
 
     .line 353
     .line 354
@@ -1007,93 +1007,96 @@
 
     .line 364
     .line 365
-    new-instance v1, LD9/s2;
+    new-instance v1, LE9/p2;
 
     .line 366
     .line 367
-    invoke-direct {v1, p0, v9}, LD9/s2;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;I)V
+    invoke-direct {v1, p0, v8}, LE9/p2;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;I)V
 
     .line 368
     .line 369
     .line 370
-    invoke-static {p2, v1}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {p2, v1}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 371
     .line 372
     .line 373
-    new-instance p2, LD9/s2;
+    new-instance p2, LE9/p2;
 
     .line 374
     .line 375
     const/4 v1, 0x2
 
     .line 376
-    invoke-direct {p2, p0, v1}, LD9/s2;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;I)V
+    invoke-direct {p2, p0, v1}, LE9/p2;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;I)V
 
     .line 377
     .line 378
     .line 379
-    invoke-static {v3, p2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {v3, p2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 380
     .line 381
     .line 382
-    new-instance p2, LD9/s2;
+    new-instance p2, LE9/p2;
 
     .line 383
     .line 384
-    invoke-direct {p2, p0, v5}, LD9/s2;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;I)V
+    const/4 v1, 0x3
 
     .line 385
+    invoke-direct {p2, p0, v1}, LE9/p2;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;I)V
+
     .line 386
     .line 387
-    invoke-static {v2, p2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
-
     .line 388
+    invoke-static {v2, p2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
+
     .line 389
     .line 390
-    new-instance p2, LD9/s2;
-
     .line 391
+    new-instance p2, LE9/p2;
+
     .line 392
+    .line 393
     const/4 v1, 0x4
 
-    .line 393
-    invoke-direct {p2, p0, v1}, LD9/s2;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;I)V
-
     .line 394
+    invoke-direct {p2, p0, v1}, LE9/p2;-><init>(Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;I)V
+
     .line 395
     .line 396
-    invoke-static {v0, p2}, Lba/n;->r(Landroid/view/View;LNe/d;)V
-
     .line 397
+    invoke-static {v0, p2}, Lda/o;->r(Landroid/view/View;LPe/d;)V
+
     .line 398
     .line 399
+    .line 400
     iget-object p2, p1, LO8/D;->c:Landroidx/core/widget/NestedScrollView;
 
-    .line 400
     .line 401
-    new-instance v0, LD9/F;
-
     .line 402
+    new-instance v0, LE9/D;
+
     .line 403
+    .line 404
     const/4 v1, 0x6
 
-    .line 404
-    invoke-direct {v0, v1, p1, p0}, LD9/F;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
     .line 405
+    invoke-direct {v0, v1, p1, p0}, LE9/D;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+
     .line 406
     .line 407
+    .line 408
     invoke-virtual {p2, v0}, Landroid/view/View;->setOnScrollChangeListener(Landroid/view/View$OnScrollChangeListener;)V
 
-    .line 408
     .line 409
     .line 410
+    .line 411
     return-void
 .end method
 
-.method public final w()LX9/Z;
+.method public final v()LZ9/Z;
     .locals 1
 
     .line 1
@@ -1101,7 +1104,7 @@
 
     .line 2
     .line 3
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 4
     .line 5
@@ -1109,7 +1112,7 @@
     move-result-object v0
 
     .line 7
-    check-cast v0, LX9/Z;
+    check-cast v0, LZ9/Z;
 
     .line 8
     .line 9
@@ -1120,7 +1123,7 @@
     .locals 2
 
     .line 1
-    sget-object v0, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->l:[LVe/e;
+    sget-object v0, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->l:[LXe/e;
 
     .line 2
     .line 3
@@ -1131,11 +1134,11 @@
 
     .line 5
     .line 6
-    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->j:LI7/g;
+    iget-object v1, p0, Lcom/remote/app/ui/fragment/screen/toolbar/WindowsShortcutsFragment;->j:Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
-    invoke-virtual {v1, p0, v0}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
+    invoke-virtual {v1, p0, v0}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
 
     .line 9
     .line 10

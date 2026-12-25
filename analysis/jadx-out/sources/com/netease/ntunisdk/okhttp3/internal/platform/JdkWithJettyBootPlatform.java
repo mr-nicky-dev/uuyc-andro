@@ -50,9 +50,9 @@ class JdkWithJettyBootPlatform extends Platform {
                 if (obj3 instanceof List) {
                     List list = (List) obj3;
                     int size = list.size();
-                    for (int i10 = 0; i10 < size; i10++) {
-                        if (this.protocols.contains(list.get(i10))) {
-                            obj2 = list.get(i10);
+                    for (int i7 = 0; i7 < size; i7++) {
+                        if (this.protocols.contains(list.get(i7))) {
+                            obj2 = list.get(i7);
                             String str = (String) obj2;
                             this.selected = str;
                             return str;

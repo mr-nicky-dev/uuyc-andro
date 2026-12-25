@@ -26,7 +26,7 @@ import java.net.HttpURLConnection;
 import java.net.URL;
 import java.util.Random;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Notifier {
     private static final String TAG = "NGPush_Notifier";
@@ -70,7 +70,7 @@ public class Notifier {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void sendBigImageNotify(NotifyMessageImpl notifyMessageImpl, int i10, PendingIntent pendingIntent, AppInfo appInfo) {
+    public void sendBigImageNotify(NotifyMessageImpl notifyMessageImpl, int i7, PendingIntent pendingIntent, AppInfo appInfo) {
         int identifier;
         PushLog.d(TAG, "sendBigImageNotify");
         Notification.Builder builder = new Notification.Builder(this.context);
@@ -88,33 +88,33 @@ public class Notifier {
         builder.setGroup(notifyMessageImpl.getGroupId());
         builder.setContentTitle(notifyMessageImpl.getTitle());
         builder.setContentText(notifyMessageImpl.getMsg());
-        int i11 = 0;
+        int i10 = 0;
         if (appInfo.mbEnableSound) {
             if (TextUtils.isEmpty(notifyMessageImpl.getSound()) || (identifier = this.context.getResources().getIdentifier(notifyMessageImpl.getSound(), "raw", this.context.getPackageName())) == 0) {
-                i11 = 1;
+                i10 = 1;
             } else {
                 builder.setSound(Uri.parse("android.resource://" + this.context.getPackageName() + "/" + identifier));
             }
         }
         if (appInfo.mbEnableVibrate) {
-            i11 |= 2;
+            i10 |= 2;
         }
         if (appInfo.mbEnableLight) {
-            i11 |= 4;
+            i10 |= 4;
         }
-        builder.setDefaults(i11);
+        builder.setDefaults(i10);
         builder.setAutoCancel(true);
         builder.setTicker(notifyMessageImpl.getMsg());
         builder.setContentIntent(pendingIntent);
         NotificationManager notificationManager = this.notificationManager;
         Notification notificationBuild = builder.build();
-        notificationManager.notify(i10, notificationBuild);
-        PushAutoTrackHelper.onNotify(notificationManager, i10, notificationBuild);
+        notificationManager.notify(i7, notificationBuild);
+        PushAutoTrackHelper.onNotify(notificationManager, i7, notificationBuild);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     @TargetApi(26)
-    public void sendBigImageNotifyAndroidO(NotifyMessageImpl notifyMessageImpl, int i10, PendingIntent pendingIntent, AppInfo appInfo) {
+    public void sendBigImageNotifyAndroidO(NotifyMessageImpl notifyMessageImpl, int i7, PendingIntent pendingIntent, AppInfo appInfo) {
         String str = TAG;
         PushLog.d(str, "sendBigImageNotifyAndroidO");
         String channelId = notifyMessageImpl.getChannelId();
@@ -143,27 +143,27 @@ public class Notifier {
         builder.setContentIntent(pendingIntent);
         createChannelId(channelId, notifyMessageImpl, appInfo).setShowBadge(true);
         builder.setGroup(notifyMessageImpl.getGroupId());
-        int i11 = (appInfo.mbEnableSound && TextUtils.isEmpty(notifyMessageImpl.getSound())) ? 1 : 0;
+        int i10 = (appInfo.mbEnableSound && TextUtils.isEmpty(notifyMessageImpl.getSound())) ? 1 : 0;
         if (appInfo.mbEnableSound && !TextUtils.isEmpty(notifyMessageImpl.getSound()) && this.context.getResources().getIdentifier(notifyMessageImpl.getSound(), "raw", this.context.getPackageName()) == 0) {
-            i11 = 1;
+            i10 = 1;
         }
         if (appInfo.mbEnableVibrate) {
-            i11 |= 2;
+            i10 |= 2;
         }
         if (appInfo.mbEnableLight) {
-            i11 |= 4;
+            i10 |= 4;
         }
-        builder.setDefaults(i11);
+        builder.setDefaults(i10);
         builder.setAutoCancel(true);
         NotificationManager notificationManager = this.notificationManager;
         Notification notificationBuild = builder.build();
-        notificationManager.notify(i10, notificationBuild);
-        PushAutoTrackHelper.onNotify(notificationManager, i10, notificationBuild);
+        notificationManager.notify(i7, notificationBuild);
+        PushAutoTrackHelper.onNotify(notificationManager, i7, notificationBuild);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     @SuppressLint({"NewApi"})
-    public void sendNotification(NotifyMessageImpl notifyMessageImpl, int i10, PendingIntent pendingIntent, AppInfo appInfo) {
+    public void sendNotification(NotifyMessageImpl notifyMessageImpl, int i7, PendingIntent pendingIntent, AppInfo appInfo) {
         int identifier;
         PushLog.d(TAG, "sendNotification");
         Notification.Builder builder = new Notification.Builder(this.context);
@@ -179,21 +179,21 @@ public class Notifier {
         }
         builder.setContentTitle(notifyMessageImpl.getTitle());
         builder.setContentText(notifyMessageImpl.getMsg());
-        int i11 = 0;
+        int i10 = 0;
         if (appInfo.mbEnableSound) {
             if (TextUtils.isEmpty(notifyMessageImpl.getSound()) || (identifier = this.context.getResources().getIdentifier(notifyMessageImpl.getSound(), "raw", this.context.getPackageName())) == 0) {
-                i11 = 1;
+                i10 = 1;
             } else {
                 builder.setSound(Uri.parse("android.resource://" + this.context.getPackageName() + "/" + identifier));
             }
         }
         if (appInfo.mbEnableVibrate) {
-            i11 |= 2;
+            i10 |= 2;
         }
         if (appInfo.mbEnableLight) {
-            i11 |= 4;
+            i10 |= 4;
         }
-        builder.setDefaults(i11);
+        builder.setDefaults(i10);
         builder.setAutoCancel(true);
         builder.setTicker(notifyMessageImpl.getMsg());
         Notification.BigTextStyle bigTextStyle = new Notification.BigTextStyle();
@@ -202,13 +202,13 @@ public class Notifier {
         builder.setContentIntent(pendingIntent);
         NotificationManager notificationManager = this.notificationManager;
         Notification notificationBuild = builder.build();
-        notificationManager.notify(i10, notificationBuild);
-        PushAutoTrackHelper.onNotify(notificationManager, i10, notificationBuild);
+        notificationManager.notify(i7, notificationBuild);
+        PushAutoTrackHelper.onNotify(notificationManager, i7, notificationBuild);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     @TargetApi(26)
-    public void sendNotificationAndroidO(NotifyMessageImpl notifyMessageImpl, int i10, PendingIntent pendingIntent, AppInfo appInfo) {
+    public void sendNotificationAndroidO(NotifyMessageImpl notifyMessageImpl, int i7, PendingIntent pendingIntent, AppInfo appInfo) {
         String channelId = notifyMessageImpl.getChannelId();
         if ("channel_unisdk_ngpush_id".equalsIgnoreCase(notifyMessageImpl.getChannelId())) {
             StringBuilder sbO = b.o(channelId);
@@ -232,30 +232,30 @@ public class Notifier {
         builder.setContentIntent(pendingIntent);
         createChannelId(channelId, notifyMessageImpl, appInfo).setShowBadge(true);
         builder.setGroup(notifyMessageImpl.getGroupId());
-        int i11 = (appInfo.mbEnableSound && TextUtils.isEmpty(notifyMessageImpl.getSound())) ? 1 : 0;
+        int i10 = (appInfo.mbEnableSound && TextUtils.isEmpty(notifyMessageImpl.getSound())) ? 1 : 0;
         if (appInfo.mbEnableSound && !TextUtils.isEmpty(notifyMessageImpl.getSound()) && this.context.getResources().getIdentifier(notifyMessageImpl.getSound(), "raw", this.context.getPackageName()) == 0) {
-            i11 = 1;
+            i10 = 1;
         }
         if (appInfo.mbEnableVibrate) {
-            i11 |= 2;
+            i10 |= 2;
         }
         if (appInfo.mbEnableLight) {
-            i11 |= 4;
+            i10 |= 4;
         }
-        builder.setDefaults(i11);
+        builder.setDefaults(i10);
         builder.setAutoCancel(true);
         NotificationManager notificationManager = this.notificationManager;
         Notification notificationBuild = builder.build();
-        notificationManager.notify(i10, notificationBuild);
-        PushAutoTrackHelper.onNotify(notificationManager, i10, notificationBuild);
+        notificationManager.notify(i7, notificationBuild);
+        PushAutoTrackHelper.onNotify(notificationManager, i7, notificationBuild);
     }
 
-    public void getBitmap(String str, String str2, NotifyMessageImpl notifyMessageImpl, int i10, PendingIntent pendingIntent, AppInfo appInfo, boolean z) {
+    public void getBitmap(String str, String str2, NotifyMessageImpl notifyMessageImpl, int i7, PendingIntent pendingIntent, AppInfo appInfo, boolean z) {
         PushLog.d(TAG, "getBitmap");
         this.bmpUrl = str;
         this.smallbmpUrl = str2;
         this.notifyMessage = notifyMessageImpl;
-        this.notifyid = i10;
+        this.notifyid = i7;
         this.contentIntent = pendingIntent;
         this.appInfo = appInfo;
         this.isAndroidO = z;
@@ -328,8 +328,8 @@ public class Notifier {
         if (notifyid <= 0) {
             notifyid = -notifyid;
         }
-        int i10 = notifyid;
-        PushLog.d(str, "notifyid2:" + i10);
+        int i7 = notifyid;
+        PushLog.d(str, "notifyid2:" + i7);
         PushLog.d(str, "ActionType:" + notifyMessageImpl.getActionType());
         Intent intent3 = new Intent();
         String notifyActivityName = "";
@@ -352,7 +352,7 @@ public class Notifier {
                     intent2.putExtra("title", notifyMessageImpl.getTitle());
                     intent2.putExtra("msg", notifyMessageImpl.getMsg());
                     intent2.putExtra("ext", notifyMessageImpl.getExt());
-                    intent2.putExtra("notify_id", i10);
+                    intent2.putExtra("notify_id", i7);
                     intent2.putExtra("reqid", notifyMessageImpl.getReqid());
                     intent2.putExtra("service_type", notifyMessageImpl.getServiceType());
                     intent2.putExtra("service_type", notifyMessageImpl.getServiceType());
@@ -379,7 +379,7 @@ public class Notifier {
             intent.putExtra("title", notifyMessageImpl.getTitle());
             intent.putExtra("msg", notifyMessageImpl.getMsg());
             intent.putExtra("ext", notifyMessageImpl.getExt());
-            intent.putExtra("notify_id", i10);
+            intent.putExtra("notify_id", i7);
             intent.putExtra("reqid", notifyMessageImpl.getReqid());
             intent.putExtra("service_type", notifyMessageImpl.getServiceType());
             intent.putExtra("passJsonString", notifyMessageImpl.getPassJsonString());
@@ -395,7 +395,7 @@ public class Notifier {
             intent.putExtra("title", notifyMessageImpl.getTitle());
             intent.putExtra("msg", notifyMessageImpl.getMsg());
             intent.putExtra("ext", notifyMessageImpl.getExt());
-            intent.putExtra("notify_id", i10);
+            intent.putExtra("notify_id", i7);
             intent.putExtra("reqid", notifyMessageImpl.getReqid());
             intent.putExtra("service_type", notifyMessageImpl.getServiceType());
             intent.putExtra("passJsonString", notifyMessageImpl.getPassJsonString());
@@ -412,7 +412,7 @@ public class Notifier {
                     intent2.putExtra("title", notifyMessageImpl.getTitle());
                     intent2.putExtra("msg", notifyMessageImpl.getMsg());
                     intent2.putExtra("ext", notifyMessageImpl.getExt());
-                    intent2.putExtra("notify_id", i10);
+                    intent2.putExtra("notify_id", i7);
                     intent2.putExtra("reqid", notifyMessageImpl.getReqid());
                     intent2.putExtra("service_type", notifyMessageImpl.getServiceType());
                     intent2.putExtra("service_type", notifyMessageImpl.getServiceType());
@@ -439,7 +439,7 @@ public class Notifier {
             intent.putExtra("title", notifyMessageImpl.getTitle());
             intent.putExtra("msg", notifyMessageImpl.getMsg());
             intent.putExtra("ext", notifyMessageImpl.getExt());
-            intent.putExtra("notify_id", i10);
+            intent.putExtra("notify_id", i7);
             intent.putExtra("reqid", notifyMessageImpl.getReqid());
             intent.putExtra("service_type", notifyMessageImpl.getServiceType());
             intent.putExtra("passJsonString", notifyMessageImpl.getPassJsonString());
@@ -451,17 +451,17 @@ public class Notifier {
             PushLog.i(TAG, "onNewIntent intent:" + intent);
         }
         Context context = this.context;
-        PushAutoTrackHelper.hookIntentGetActivity(context, i10, intent, 67108864);
-        PendingIntent activity = PendingIntent.getActivity(context, i10, intent, 67108864);
-        PushAutoTrackHelper.hookPendingIntentGetActivity(activity, context, i10, intent, 67108864);
+        PushAutoTrackHelper.hookIntentGetActivity(context, i7, intent, 67108864);
+        PendingIntent activity = PendingIntent.getActivity(context, i7, intent, 67108864);
+        PushAutoTrackHelper.hookPendingIntentGetActivity(activity, context, i7, intent, 67108864);
         String str2 = TAG;
         PushLog.d(str2, "context.getApplicationInfo().icon:" + this.context.getApplicationInfo().icon);
         PushLog.d(str2, "sendNotificationAndroidO");
         PushLog.d(str2, "getSmall_image_url：" + notifyMessageImpl.getSmall_image_url());
         if (TextUtils.isEmpty(notifyMessageImpl.getBig_image_url()) && TextUtils.isEmpty(notifyMessageImpl.getSmall_image_url())) {
-            sendNotificationAndroidO(notifyMessageImpl, i10, activity, appInfo);
+            sendNotificationAndroidO(notifyMessageImpl, i7, activity, appInfo);
         } else {
-            getBitmap(notifyMessageImpl.getBig_image_url(), notifyMessageImpl.getSmall_image_url(), notifyMessageImpl, i10, activity, appInfo, true);
+            getBitmap(notifyMessageImpl.getBig_image_url(), notifyMessageImpl.getSmall_image_url(), notifyMessageImpl, i7, activity, appInfo, true);
         }
         PushLog.d(str2, "notificationManager.notify finish");
     }

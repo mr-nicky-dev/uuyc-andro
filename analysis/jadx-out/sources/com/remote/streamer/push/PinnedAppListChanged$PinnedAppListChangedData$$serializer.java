@@ -1,22 +1,23 @@
 package com.remote.streamer.push;
 
-import Af.InterfaceC0106z;
-import Af.T;
-import Af.V;
-import Af.i0;
-import Cf.q;
-import Oe.k;
+import Ae.InterfaceC0074c;
+import Af.g;
+import Bf.a;
+import Bf.c;
+import Bf.d;
+import Cf.InterfaceC0282z;
+import Cf.T;
+import Cf.V;
+import Cf.i0;
+import Ef.q;
+import Qe.k;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
-import p330wf.b;
-import p357ye.c;
-import p358yf.g;
-import p371zf.a;
-import p371zf.d;
+import p361yf.b;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-@c
-public final /* synthetic */ class PinnedAppListChanged$PinnedAppListChangedData$$serializer implements InterfaceC0106z {
+@InterfaceC0074c
+public final /* synthetic */ class PinnedAppListChanged$PinnedAppListChangedData$$serializer implements InterfaceC0282z {
     public static final int $stable;
     public static final PinnedAppListChanged$PinnedAppListChangedData$$serializer INSTANCE;
     private static final g descriptor;
@@ -33,52 +34,52 @@ public final /* synthetic */ class PinnedAppListChanged$PinnedAppListChangedData
     private PinnedAppListChanged$PinnedAppListChangedData$$serializer() {
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public final b[] childSerializers() {
-        return new b[]{i0.f1636a};
+        return new b[]{i0.f3915a};
     }
 
-    @Override // p330wf.a
-    public final PinnedAppListChanged.PinnedAppListChangedData deserialize(p371zf.c cVar) {
+    @Override // p361yf.a
+    public final PinnedAppListChanged.PinnedAppListChangedData deserialize(c cVar) {
         k.e(cVar, "decoder");
         g gVar = descriptor;
         a aVarB = cVar.b(gVar);
         boolean z = true;
-        int i10 = 0;
-        String strU = null;
+        int i7 = 0;
+        String strK = null;
         while (z) {
-            int iK = aVarB.k(gVar);
-            if (iK == -1) {
+            int iU = aVarB.u(gVar);
+            if (iU == -1) {
                 z = false;
             } else {
-                if (iK != 0) {
-                    throw new q(iK);
+                if (iU != 0) {
+                    throw new q(iU);
                 }
-                strU = aVarB.u(gVar, 0);
-                i10 = 1;
+                strK = aVarB.k(gVar, 0);
+                i7 = 1;
             }
         }
         aVarB.c(gVar);
-        return new PinnedAppListChanged.PinnedAppListChangedData(i10, strU, null);
+        return new PinnedAppListChanged.PinnedAppListChangedData(i7, strK, null);
     }
 
-    @Override // p330wf.a
+    @Override // p361yf.a
     public final g getDescriptor() {
         return descriptor;
     }
 
-    @Override // p330wf.b
+    @Override // p361yf.b
     public final void serialize(d dVar, PinnedAppListChanged.PinnedAppListChangedData pinnedAppListChangedData) {
         k.e(dVar, "encoder");
         k.e(pinnedAppListChangedData, "value");
         g gVar = descriptor;
-        p371zf.b bVarB = dVar.b(gVar);
-        bVarB.m(gVar, 0, pinnedAppListChangedData.deviceId);
+        Bf.b bVarB = dVar.b(gVar);
+        bVarB.k(gVar, 0, pinnedAppListChangedData.deviceId);
         bVarB.c(gVar);
     }
 
-    @Override // Af.InterfaceC0106z
+    @Override // Cf.InterfaceC0282z
     public /* bridge */ b[] typeParametersSerializers() {
-        return T.f1593b;
+        return T.f3872b;
     }
 }

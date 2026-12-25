@@ -1,6 +1,6 @@
 .class public final Lcom/remote/app/ui/view/RemoteAuthenticateView;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -16,11 +16,11 @@
 
 .field public d:I
 
-.field public e:LNe/a;
+.field public e:LPe/a;
 
-.field public f:LNe/a;
+.field public f:LPe/a;
 
-.field public g:LNe/a;
+.field public g:LPe/a;
 
 
 # direct methods
@@ -32,7 +32,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -79,7 +79,7 @@
     .line 26
     .line 27
     .line 28
-    sget v1, Lba/n;->a:I
+    sget v1, Lda/o;->a:I
 
     .line 29
     .line 30
@@ -95,7 +95,7 @@
 
     .line 35
     .line 36
-    invoke-static {v1, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 37
     .line 38
@@ -104,7 +104,7 @@
 
     .line 40
     .line 41
-    invoke-static {v1, v3}, Lm5/e;->B(Landroid/content/res/Resources;F)I
+    invoke-static {v1, v3}, LD5/a;->A(Landroid/content/res/Resources;F)I
 
     .line 42
     .line 43
@@ -120,12 +120,12 @@
     move-result-object v4
 
     .line 49
-    invoke-static {v4, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v4, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 50
     .line 51
     .line 52
-    invoke-static {v4, v3}, Lm5/e;->B(Landroid/content/res/Resources;F)I
+    invoke-static {v4, v3}, LD5/a;->A(Landroid/content/res/Resources;F)I
 
     .line 53
     .line 54
@@ -141,12 +141,12 @@
     move-result-object v5
 
     .line 60
-    invoke-static {v5, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v5, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 61
     .line 62
     .line 63
-    invoke-static {v5, v3}, Lm5/e;->B(Landroid/content/res/Resources;F)I
+    invoke-static {v5, v3}, LD5/a;->A(Landroid/content/res/Resources;F)I
 
     .line 64
     .line 65
@@ -162,12 +162,12 @@
     move-result-object v6
 
     .line 71
-    invoke-static {v6, v2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v6, v2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 72
     .line 73
     .line 74
-    invoke-static {v6, v3}, Lm5/e;->B(Landroid/content/res/Resources;F)I
+    invoke-static {v6, v3}, LD5/a;->A(Landroid/content/res/Resources;F)I
 
     .line 75
     .line 76
@@ -198,7 +198,7 @@
     .line 89
     .line 90
     .line 91
-    invoke-static {v3, p1}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {v3, p1}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 92
     .line 93
@@ -222,7 +222,7 @@
     .line 101
     .line 102
     .line 103
-    invoke-static {v3, p1}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {v3, p1}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 104
     .line 105
@@ -239,7 +239,7 @@
     .line 110
     .line 111
     .line 112
-    invoke-static {v3, p1}, Lm5/a;->u(Landroid/view/View;I)Landroid/view/View;
+    invoke-static {v3, p1}, Lm5/c;->t(Landroid/view/View;I)Landroid/view/View;
 
     .line 113
     .line 114
@@ -274,40 +274,40 @@
 
     .line 128
     .line 129
-    invoke-static {v6}, Lba/n;->d(Landroid/widget/TextView;)V
+    invoke-static {v6}, Lda/o;->d(Landroid/widget/TextView;)V
 
     .line 130
     .line 131
     .line 132
-    invoke-static {v4}, Lba/n;->d(Landroid/widget/TextView;)V
+    invoke-static {v4}, Lda/o;->d(Landroid/widget/TextView;)V
 
     .line 133
     .line 134
     .line 135
-    new-instance p1, LQ9/l;
+    new-instance p1, LS9/l;
 
     .line 136
     .line 137
-    invoke-direct {p1, p0, v0}, LQ9/l;-><init>(Lcom/remote/app/ui/view/RemoteAuthenticateView;I)V
+    invoke-direct {p1, p0, v0}, LS9/l;-><init>(Lcom/remote/app/ui/view/RemoteAuthenticateView;I)V
 
     .line 138
     .line 139
     .line 140
-    invoke-static {v6, p1}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {v6, p1}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 141
     .line 142
     .line 143
-    new-instance p1, LQ9/l;
+    new-instance p1, LS9/l;
 
     .line 144
     .line 145
-    invoke-direct {p1, p0, p2}, LQ9/l;-><init>(Lcom/remote/app/ui/view/RemoteAuthenticateView;I)V
+    invoke-direct {p1, p0, p2}, LS9/l;-><init>(Lcom/remote/app/ui/view/RemoteAuthenticateView;I)V
 
     .line 146
     .line 147
     .line 148
-    invoke-static {v4, p1}, Lba/n;->r(Landroid/view/View;LNe/d;)V
+    invoke-static {v4, p1}, Lda/o;->r(Landroid/view/View;LPe/d;)V
 
     .line 149
     .line 150
@@ -433,7 +433,7 @@
     .line 21
     .line 22
     .line 23
-    invoke-static {p2, v0}, Lba/n;->D(Landroid/widget/TextView;I)V
+    invoke-static {p2, v0}, Lda/o;->D(Landroid/widget/TextView;I)V
 
     .line 24
     .line 25
@@ -442,7 +442,7 @@
 
     .line 27
     .line 28
-    invoke-static {p2}, Lba/n;->n(Landroid/view/View;)V
+    invoke-static {p2}, Lda/o;->n(Landroid/view/View;)V
 
     .line 29
     .line 30
@@ -455,7 +455,7 @@
 
     .line 34
     .line 35
-    invoke-static {p1}, Lba/n;->n(Landroid/view/View;)V
+    invoke-static {p1}, Lda/o;->n(Landroid/view/View;)V
 
     .line 36
     .line 37
@@ -489,7 +489,7 @@
     .line 50
     .line 51
     .line 52
-    invoke-static {v0, v3}, Lba/n;->D(Landroid/widget/TextView;I)V
+    invoke-static {v0, v3}, Lda/o;->D(Landroid/widget/TextView;I)V
 
     .line 53
     .line 54
@@ -528,12 +528,12 @@
     .line 70
     .line 71
     .line 72
-    invoke-static {p1}, Lba/n;->A(Landroid/view/View;)V
+    invoke-static {p1}, Lda/o;->A(Landroid/view/View;)V
 
     .line 73
     .line 74
     .line 75
-    invoke-static {v2}, Lba/n;->A(Landroid/view/View;)V
+    invoke-static {v2}, Lda/o;->A(Landroid/view/View;)V
 
     .line 76
     .line 77
@@ -547,12 +547,12 @@
     .line 80
     .line 81
     .line 82
-    invoke-static {p1}, Lba/n;->n(Landroid/view/View;)V
+    invoke-static {p1}, Lda/o;->n(Landroid/view/View;)V
 
     .line 83
     .line 84
     .line 85
-    invoke-static {v2}, Lba/n;->n(Landroid/view/View;)V
+    invoke-static {v2}, Lda/o;->n(Landroid/view/View;)V
 
     .line 86
     .line 87
@@ -566,12 +566,12 @@
     .line 90
     .line 91
     .line 92
-    invoke-static {p1}, Lba/n;->n(Landroid/view/View;)V
+    invoke-static {p1}, Lda/o;->n(Landroid/view/View;)V
 
     .line 93
     .line 94
     .line 95
-    invoke-static {v2}, Lba/n;->n(Landroid/view/View;)V
+    invoke-static {v2}, Lda/o;->n(Landroid/view/View;)V
 
     .line 96
     .line 97
@@ -590,51 +590,51 @@
     return v0
 .end method
 
-.method public final getOnClickAction()LNe/a;
+.method public final getOnClickAction()LPe/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/a;"
+            "LPe/a;"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/RemoteAuthenticateView;->e:LNe/a;
+    iget-object v0, p0, Lcom/remote/app/ui/view/RemoteAuthenticateView;->e:LPe/a;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final getOnClickCancel()LNe/a;
+.method public final getOnClickCancel()LPe/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/a;"
+            "LPe/a;"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/RemoteAuthenticateView;->g:LNe/a;
+    iget-object v0, p0, Lcom/remote/app/ui/view/RemoteAuthenticateView;->g:LPe/a;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final getOnClickEdit()LNe/a;
+.method public final getOnClickEdit()LPe/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LNe/a;"
+            "LPe/a;"
         }
     .end annotation
 
     .line 1
-    iget-object v0, p0, Lcom/remote/app/ui/view/RemoteAuthenticateView;->f:LNe/a;
+    iget-object v0, p0, Lcom/remote/app/ui/view/RemoteAuthenticateView;->f:LPe/a;
 
     .line 2
     .line 3
@@ -706,54 +706,54 @@
     return-void
 .end method
 
-.method public final setOnClickAction(LNe/a;)V
+.method public final setOnClickAction(LPe/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/a;",
+            "LPe/a;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/view/RemoteAuthenticateView;->e:LNe/a;
+    iput-object p1, p0, Lcom/remote/app/ui/view/RemoteAuthenticateView;->e:LPe/a;
 
     .line 2
     .line 3
     return-void
 .end method
 
-.method public final setOnClickCancel(LNe/a;)V
+.method public final setOnClickCancel(LPe/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/a;",
+            "LPe/a;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/view/RemoteAuthenticateView;->g:LNe/a;
+    iput-object p1, p0, Lcom/remote/app/ui/view/RemoteAuthenticateView;->g:LPe/a;
 
     .line 2
     .line 3
     return-void
 .end method
 
-.method public final setOnClickEdit(LNe/a;)V
+.method public final setOnClickEdit(LPe/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "LNe/a;",
+            "LPe/a;",
             ")V"
         }
     .end annotation
 
     .line 1
-    iput-object p1, p0, Lcom/remote/app/ui/view/RemoteAuthenticateView;->f:LNe/a;
+    iput-object p1, p0, Lcom/remote/app/ui/view/RemoteAuthenticateView;->f:LPe/a;
 
     .line 2
     .line 3

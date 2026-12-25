@@ -1,6 +1,6 @@
 .class public final LC4/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LC4/b;
@@ -212,7 +212,7 @@
     return-object p1
 .end method
 
-.method public final c(F)Z
+.method public final f(F)Z
     .locals 2
 
     .line 1
@@ -261,7 +261,7 @@
     return p1
 .end method
 
-.method public final d()LM4/a;
+.method public final g()LM4/a;
     .locals 1
 
     .line 1
@@ -272,7 +272,7 @@
     return-object v0
 .end method
 
-.method public final f(F)Z
+.method public final h(F)Z
     .locals 3
 
     .line 1
@@ -349,17 +349,7 @@
     return v2
 .end method
 
-.method public final isEmpty()Z
-    .locals 1
-
-    .line 1
-    const/4 v0, 0x0
-
-    .line 2
-    return v0
-.end method
-
-.method public final j()F
+.method public final i()F
     .locals 2
 
     .line 1
@@ -393,7 +383,17 @@
     return v0
 .end method
 
-.method public final k()F
+.method public final isEmpty()Z
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return v0
+.end method
+
+.method public final j()F
     .locals 2
 
     .line 1

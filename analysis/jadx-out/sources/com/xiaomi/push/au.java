@@ -3,12 +3,12 @@ package com.xiaomi.push;
 import android.content.Context;
 import java.lang.reflect.Method;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class au implements aq {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f31030a;
+    private Context f30247a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Class<?> f113a;
@@ -20,25 +20,25 @@ class au implements aq {
     private Method f115a = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Method f31031b = null;
+    private Method f30248b = null;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private Method f31032c = null;
+    private Method f30249c = null;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private Method f31033d = null;
+    private Method f30250d = null;
 
     public au(Context context) {
-        this.f31030a = context;
+        this.f30247a = context;
         a(context);
     }
 
     private void a(Context context) {
         try {
-            Class<?> clsA = C1620r.a(context, "com.android.id.impl.IdProviderImpl");
+            Class<?> clsA = C1412r.a(context, "com.android.id.impl.IdProviderImpl");
             this.f113a = clsA;
             this.f114a = clsA.newInstance();
-            this.f31031b = this.f113a.getMethod("getOAID", Context.class);
+            this.f30248b = this.f113a.getMethod("getOAID", Context.class);
         } catch (Exception e5) {
             com.xiaomi.channel.commonutils.logger.b.a("miui load class error", e5);
         }
@@ -46,14 +46,14 @@ class au implements aq {
 
     @Override // com.xiaomi.push.aq
     /* JADX INFO: renamed from: a */
-    public boolean mo252a() {
+    public boolean mo251a() {
         return (this.f113a == null || this.f114a == null) ? false : true;
     }
 
     @Override // com.xiaomi.push.aq
     /* JADX INFO: renamed from: a */
-    public String mo251a() {
-        return a(this.f31030a, this.f31031b);
+    public String mo250a() {
+        return a(this.f30247a, this.f30248b);
     }
 
     private String a(Context context, Method method) {

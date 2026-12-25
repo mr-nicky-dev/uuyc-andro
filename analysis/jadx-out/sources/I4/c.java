@@ -1,139 +1,90 @@
 package I4;
 
 import A0.AbstractC0055b;
-import B.C0110d;
-import C0.O;
-import F0.InterfaceC0428b0;
+import C9.C0238w0;
+import F.h;
 import F0.L0;
-import F0.S0;
-import F1.B;
-import F1.z;
-import M3.w;
-import N1.e;
-import N1.l;
-import Oe.k;
-import S1.i;
+import G.i;
+import If.A;
+import If.e;
+import N1.p;
+import Qe.t;
+import U3.f;
 import X6.m;
-import Z.AbstractC0980c;
-import Z.U;
-import Z.V;
-import Z.b0;
-import Z0.InterfaceC1018p;
-import Z0.y;
-import a6.g;
-import android.content.ClipData;
+import Z0.r;
 import android.content.Context;
-import android.graphics.Paint;
-import android.graphics.Typeface;
-import android.net.Uri;
-import android.os.Build;
-import android.os.Bundle;
-import android.text.TextUtils;
-import android.util.Log;
-import android.view.ContentInfo;
+import android.content.res.Configuration;
+import android.content.res.Resources;
+import android.content.res.TypedArray;
+import android.media.Image;
+import android.os.Parcel;
+import android.util.Base64;
 import android.view.View;
-import android.view.ViewGroup;
-import androidx.leanback.widget.F;
-import com.alipay.sdk.app.PayTask;
+import com.google.android.material.behavior.SwipeDismissBehavior;
 import com.google.gson.n;
-import com.huawei.hms.framework.common.hianalytics.CrashHianalyticsData;
 import com.netease.ntunisdk.base.utils.HashUtil;
 import com.netease.ntunisdk.okhttp3.Call;
 import com.netease.ntunisdk.okhttp3.Callback;
-import com.netease.ntunisdk.okhttp3.Response;
+import com.netease.push.utils.PushConstantsImpl;
 import com.netease.uuremote.R;
-import java.io.BufferedInputStream;
+import com.xiaomi.mipush.sdk.Constants;
+import io.sentry.C2117s;
+import io.sentry.android.core.C2023a;
+import io.sentry.protocol.k;
+import io.sentry.protocol.s;
+import io.sentry.protocol.y;
 import java.io.BufferedReader;
 import java.io.File;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
-import java.io.RandomAccessFile;
-import java.math.BigDecimal;
+import java.lang.reflect.ParameterizedType;
+import java.lang.reflect.Type;
+import java.nio.ByteBuffer;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
+import java.util.ArrayDeque;
 import java.util.ArrayList;
+import java.util.EnumMap;
 import java.util.HashMap;
-import java.util.Iterator;
-import java.util.LinkedHashMap;
-import java.util.LinkedHashSet;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
-import java.util.concurrent.CountDownLatch;
-import org.json.JSONArray;
-import org.json.JSONException;
-import org.json.JSONObject;
-import p001a0.InterfaceC1043z;
-import p038c6.s;
-import p059de.f;
-import p077f3.InterfaceC1910z;
-import p077f3.L;
-import p077f3.M;
-import p077f3.i0;
-import p175m0.C2213h;
-import p269sd.C2526j;
-import p286u.AbstractC2594p;
-import p297ua.C2627y;
-import p306v2.C2660g;
-import p306v2.InterfaceC2657d;
-import p306v2.r;
-import p306v2.t0;
+import java.util.WeakHashMap;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.atomic.AtomicInteger;
+import p001a0.AbstractC1038c;
+import p001a0.S;
+import p062e0.InterfaceC1660h0;
+import p076f0.l;
+import p104gf.C1955m;
+import p112h8.g;
+import p160l0.v;
+import p175m0.K;
+import p305v2.InterfaceC2643q;
+import p305v2.O;
+import p305v2.r0;
+import p318w2.o;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class c implements G.c, f, Callback, D5.f, r, m, InterfaceC1043z, InterfaceC1910z, i0, p151k7.c, p209o7.c, p209o7.d, p210o8.b, InterfaceC2657d {
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static c f7437c;
+public final class c implements G.c, InterfaceC2643q, G.a, Callback, m, e, p188me.d, p076f0.b, o, p210o8.b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f7438a;
+    public final /* synthetic */ int f7673a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Object f7439b;
+    public Object f7674b;
 
-    public /* synthetic */ c(int i10, Object obj) {
-        this.f7438a = i10;
-        this.f7439b = obj;
+    public /* synthetic */ c(int i7, Object obj) {
+        this.f7673a = i7;
+        this.f7674b = obj;
     }
 
-    public static void q(String str, Object obj, JSONObject jSONObject) throws JSONException {
-        if (str == null || obj == null || jSONObject == null) {
-            return;
-        }
-        if (!(obj instanceof JSONObject)) {
-            jSONObject.put(str, obj);
-            return;
-        }
-        JSONObject jSONObject2 = (JSONObject) obj;
-        Iterator<String> itKeys = jSONObject2.keys();
-        while (itKeys.hasNext()) {
-            String next = itKeys.next();
-            q(next, jSONObject2.get(next), jSONObject.getJSONObject(str));
-        }
-    }
-
-    public static List s(List list, Map map) {
-        if (list.isEmpty()) {
-            return list;
-        }
-        List<C2627y> list2 = list;
-        ArrayList arrayList = new ArrayList(p370ze.m.Y(list2, 10));
-        for (C2627y c2627yA : list2) {
-            String str = c2627yA.f47180q;
-            String str2 = str != null ? (String) map.get(str) : null;
-            if (!k.a(c2627yA.f47179p, str2)) {
-                c2627yA = C2627y.a(c2627yA, str2);
-            }
-            arrayList.add(c2627yA);
-        }
-        return arrayList;
-    }
-
-    public static String w(String str, b bVar, boolean z) {
-        String strConcat = bVar.f7436a;
+    public static String i(String str, b bVar, boolean z) {
+        String strConcat = bVar.f7672a;
         if (z) {
             strConcat = ".temp".concat(strConcat);
         }
@@ -154,50 +105,372 @@ public final class c implements G.c, f, Callback, D5.f, r, m, InterfaceC1043z, I
         return H.b.h("lottie_cache_", strReplaceAll, strConcat);
     }
 
-    public Typeface A(z zVar) {
-        String strA;
-        Context context = (Context) this.f7439b;
-        if (!(zVar instanceof z)) {
-            return null;
-        }
-        Typeface typefaceB = p177m2.k.b(context, R.font.f28774a);
-        k.b(typefaceB);
-        F1.r rVar = zVar.f5726b;
-        int i10 = Build.VERSION.SDK_INT;
-        ThreadLocal threadLocal = B.f5666a;
-        if (typefaceB == null) {
-            return null;
-        }
-        ArrayList arrayList = rVar.f5710a;
-        if (arrayList.isEmpty()) {
-            return typefaceB;
-        }
-        ThreadLocal threadLocal2 = B.f5666a;
-        Paint paint = (Paint) threadLocal2.get();
-        if (paint == null) {
-            paint = new Paint();
-            threadLocal2.set(paint);
-        }
-        paint.setFontVariationSettings(null);
-        paint.setTypeface(typefaceB);
-        e eVarA = p179m5.c.a(context);
-        int i11 = (i10 < 31 || context.getResources().getConfiguration().fontWeightAdjustment == Integer.MAX_VALUE) ? 0 : context.getResources().getConfiguration().fontWeightAdjustment;
-        if (i11 == 0) {
-            strA = P1.a.a(arrayList, null, new O(eVarA), 31);
-        } else {
-            if (arrayList.size() > 0) {
-                arrayList.get(0).getClass();
-                throw new ClassCastException();
-            }
-            float fU = p277t5.a.u(i11 + 400.0f, 1.0f, 1000.0f);
-            strA = (!arrayList.isEmpty() ? "," : "") + "'wght' " + fU;
-        }
-        paint.setFontVariationSettings(strA);
-        return paint.getTypeface();
+    public static c j(Context context) {
+        c cVar = new c(25, false);
+        cVar.f7674b = context;
+        return cVar;
     }
 
-    public File B() {
-        File file = new File(((M3.r) this.f7439b).f9158a.getCacheDir(), "lottie_network_cache");
+    public static s r(Throwable th, k kVar, Long l10, List list, boolean z) {
+        Package r4 = th.getClass().getPackage();
+        String name = th.getClass().getName();
+        s sVar = new s();
+        String message = th.getMessage();
+        if (r4 != null) {
+            name = name.replace(r4.getName() + PushConstantsImpl.KEY_SEPARATOR, "");
+        }
+        String name2 = r4 != null ? r4.getName() : null;
+        if (list != null && !list.isEmpty()) {
+            y yVar = new y(list);
+            if (z) {
+                yVar.f39377c = Boolean.TRUE;
+            }
+            sVar.f39333e = yVar;
+        }
+        sVar.f39332d = l10;
+        sVar.f39329a = name;
+        sVar.f39334f = kVar;
+        sVar.f39331c = name2;
+        sVar.f39330b = message;
+        return sVar;
+    }
+
+    @Override // X6.m
+    public Object B() {
+        Type type = (Type) this.f7674b;
+        if (!(type instanceof ParameterizedType)) {
+            throw new n("Invalid EnumMap type: " + type.toString());
+        }
+        Type type2 = ((ParameterizedType) type).getActualTypeArguments()[0];
+        if (type2 instanceof Class) {
+            return new EnumMap((Class) type2);
+        }
+        throw new n("Invalid EnumMap type: " + type.toString());
+    }
+
+    @Override // p210o8.b
+    public Integer C(InputStream inputStream, int i7, HashMap map) throws IOException {
+        h.H("HighSpeedListCore 获取高速列表---解析内容");
+        long jCurrentTimeMillis = System.currentTimeMillis();
+        BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(inputStream, StandardCharsets.UTF_8));
+        ArrayList arrayList = new ArrayList();
+        String str = g.c().f37028g;
+        StringBuilder sb2 = new StringBuilder();
+        while (true) {
+            String line = bufferedReader.readLine();
+            if (line == null) {
+                break;
+            }
+            sb2.append(line);
+            sb2.append("\n");
+            arrayList.add(line);
+            if (str == null || !line.startsWith(str)) {
+                arrayList.add(line);
+            } else {
+                p253r8.c.T().a(line);
+            }
+        }
+        Context context = g.c().f37022a;
+        if (context != null) {
+            p296u8.c.j(sb2.toString(), context.getFileStreamPath("last_lighten_local_config.txt"));
+            p296u8.b.h().p((String) map.get("url"), p296u8.c.e(context, "last_lighten_local_config.txt"));
+        }
+        p253r8.c.T().N(arrayList);
+        Q4.b bVar = (Q4.b) this.f7674b;
+        bVar.f11606a = 1;
+        int iC = bVar.c();
+        h.H("HighSpeedListCore [parse#1 cost]:" + (System.currentTimeMillis() - jCurrentTimeMillis));
+        return Integer.valueOf(iC);
+    }
+
+    public void a(String str, String str2) {
+        Qe.k.e(str, "name");
+        Qe.k.e(str2, "value");
+        ArrayList arrayList = (ArrayList) this.f7674b;
+        arrayList.add(str);
+        arrayList.add(Ze.n.m1(str2).toString());
+    }
+
+    @Override // G.a
+    public V6.a apply(Object obj) {
+        return i.c(((p232q.a) this.f7674b).mo0apply(obj));
+    }
+
+    @Override // p076f0.b
+    public Object b(InterfaceC1660h0 interfaceC1660h0, Float f10, Float f11, Pe.d dVar, p076f0.g gVar) {
+        float fFloatValue = f10.floatValue();
+        float fFloatValue2 = f11.floatValue();
+        Object objB = l.b(interfaceC1660h0, Math.signum(fFloatValue2) * Math.abs(fFloatValue), fFloatValue, AbstractC1038c.b(0.0f, fFloatValue2, 28), (S) this.f7674b, dVar, gVar);
+        return objB == Fe.a.f6699a ? objB : (p076f0.a) objB;
+    }
+
+    public If.o c() {
+        return new If.o((String[]) ((ArrayList) this.f7674b).toArray(new String[0]));
+    }
+
+    @Override // p318w2.o
+    public boolean d(View view) {
+        SwipeDismissBehavior swipeDismissBehavior = (SwipeDismissBehavior) this.f7674b;
+        if (!swipeDismissBehavior.w(view)) {
+            return false;
+        }
+        WeakHashMap weakHashMap = O.f47660a;
+        boolean z = view.getLayoutDirection() == 1;
+        int i7 = swipeDismissBehavior.f22772d;
+        view.offsetLeftAndRight((!(i7 == 0 && z) && (i7 != 1 || z)) ? view.getWidth() : -view.getWidth());
+        view.setAlpha(0.0f);
+        return true;
+    }
+
+    @Override // If.e
+    public void e(Mf.i iVar, A a10) {
+        ((C1955m) this.f7674b).resumeWith(a10);
+    }
+
+    public long f() {
+        int i7 = r.f16515h;
+        long j = ((Parcel) this.f7674b).readLong();
+        long j10 = 63 & j;
+        return j10 < 16 ? j : (j & (-64)) | (j10 + 1);
+    }
+
+    public long g() {
+        long j;
+        Parcel parcel = (Parcel) this.f7674b;
+        byte b4 = parcel.readByte();
+        if (b4 == 1) {
+            j = 4294967296L;
+        } else {
+            j = b4 == 2 ? 8589934592L : 0L;
+        }
+        return p.a(j, 0L) ? N1.o.f9967c : f.N(parcel.readFloat(), j);
+    }
+
+    public void h(Throwable th, AtomicInteger atomicInteger, HashSet hashSet, ArrayDeque arrayDeque, String str) {
+        Thread threadCurrentThread;
+        k kVar;
+        boolean z;
+        int iIncrementAndGet = atomicInteger.get();
+        while (th != null && hashSet.add(th)) {
+            if (str == null) {
+                str = "chained";
+            }
+            if (th instanceof io.sentry.exception.a) {
+                io.sentry.exception.a aVar = (io.sentry.exception.a) th;
+                k kVar2 = aVar.f39012a;
+                Throwable th2 = aVar.f39013b;
+                threadCurrentThread = aVar.f39014c;
+                z = aVar.f39015d;
+                th = th2;
+                kVar = kVar2;
+            } else {
+                k kVar3 = new k();
+                threadCurrentThread = Thread.currentThread();
+                kVar = kVar3;
+                z = false;
+            }
+            arrayDeque.addFirst(r(th, kVar, Long.valueOf(threadCurrentThread.getId()), ((C2117s) this.f7674b).a(th.getStackTrace(), Boolean.FALSE.equals(kVar.f39286d)), z));
+            if (kVar.f39283a == null) {
+                kVar.f39283a = str;
+            }
+            if (atomicInteger.get() >= 0) {
+                kVar.f39291i = Integer.valueOf(iIncrementAndGet);
+            }
+            iIncrementAndGet = atomicInteger.incrementAndGet();
+            kVar.f39290h = Integer.valueOf(iIncrementAndGet);
+            Throwable[] suppressed = th.getSuppressed();
+            if (suppressed != null && suppressed.length > 0) {
+                for (Throwable th3 : suppressed) {
+                    h(th3, atomicInteger, hashSet, arrayDeque, "suppressed");
+                }
+            }
+            th = th.getCause();
+            str = null;
+            atomicInteger = atomicInteger;
+            hashSet = hashSet;
+            arrayDeque = arrayDeque;
+        }
+    }
+
+    @Override // p210o8.b
+    public void k(Map map, HashMap map2) {
+        String str = (String) map2.get("url");
+        List<String> list = (List) map.get("ETag");
+        StringBuilder sb2 = new StringBuilder();
+        if (list != null) {
+            for (String str2 : list) {
+                if (sb2.length() > 0) {
+                    sb2.append(" ");
+                }
+                sb2.append(str2);
+            }
+        }
+        p296u8.b.h().r(str, sb2.toString());
+    }
+
+    public ByteBuffer l() {
+        return ((Image.Plane) this.f7674b).getBuffer();
+    }
+
+    public File m(String str) {
+        File file = new File(v(), i(str, b.JSON, false));
+        if (file.exists()) {
+            return file;
+        }
+        File file2 = new File(v(), i(str, b.ZIP, false));
+        if (file2.exists()) {
+            return file2;
+        }
+        File file3 = new File(v(), i(str, b.GZIP, false));
+        if (file3.exists()) {
+            return file3;
+        }
+        return null;
+    }
+
+    public int n() {
+        Configuration configuration = ((Context) this.f7674b).getResources().getConfiguration();
+        int i7 = configuration.screenWidthDp;
+        int i10 = configuration.screenHeightDp;
+        if (configuration.smallestScreenWidthDp > 600 || i7 > 600) {
+            return 5;
+        }
+        if (i7 > 960 && i10 > 720) {
+            return 5;
+        }
+        if (i7 > 720 && i10 > 960) {
+            return 5;
+        }
+        if (i7 >= 500) {
+            return 4;
+        }
+        if (i7 > 640 && i10 > 480) {
+            return 4;
+        }
+        if (i7 <= 480 || i10 <= 640) {
+            return i7 >= 360 ? 3 : 2;
+        }
+        return 4;
+    }
+
+    public int o() {
+        return ((Image.Plane) this.f7674b).getPixelStride();
+    }
+
+    @Override // com.netease.ntunisdk.okhttp3.Callback
+    public void onFailure(Call call, IOException iOException) {
+        switch (this.f7673a) {
+            case 9:
+                StringBuilder sb2 = new StringBuilder("DownloadPartCore [okhttpCallback] [onFailure] 分片=");
+                J7.c cVar = (J7.c) this.f7674b;
+                sb2.append(cVar.f8274a.f7705l);
+                sb2.append(", start");
+                U7.b.s(sb2.toString());
+                if (call != null) {
+                    U7.b.l("DownloadPartCore [okhttpCallback] [onFailure] 分片=" + cVar.f8274a.f7705l + ", Call Header=" + call.request().headers().toMultimap().toString() + ", request = " + call.request().toString());
+                    Object objTag = call.request().tag();
+                    int iIntValue = objTag != null ? ((Integer) objTag).intValue() : 1;
+                    String string = call.request().url().toString();
+                    StringBuilder sb3 = new StringBuilder("DownloadPartCore [okhttpCallback] [onFailure] 分片=");
+                    H.b.w(sb3, cVar.f8274a.f7705l, ", Code=", iIntValue, ", resUrl=");
+                    sb3.append(string);
+                    U7.b.l(sb3.toString());
+                    U7.b.h(string);
+                    HashMap map = K7.b.f8732b;
+                    if (map.get(cVar.f8274a.f7712s) != null) {
+                        I7.h hVar = (I7.h) map.get(cVar.f8274a.f7712s);
+                        if (hVar.f7742d == null) {
+                            hVar.f7742d = new ConcurrentHashMap();
+                        }
+                        hVar.f7742d.put(U7.b.f(cVar.f8274a.d()) + "retcode", Integer.valueOf(iIntValue));
+                    }
+                    U7.b.l("[ORBIT] (" + Thread.currentThread().getId() + ") Download Params=\"" + cVar.f8274a.f7701f + "\" Filepath=\"" + cVar.f8274a.f7703h + "\" Segment=" + cVar.f8274a.f7705l + " Host=\"" + cVar.f8278e + "\" IP=" + cVar.f8277d + " Range=[" + cVar.f8274a.f7707n + Constants.ACCEPT_TIME_SEPARATOR_SERVER + cVar.f8274a.f7708o + "] Status=" + iIntValue);
+                    break;
+                }
+                break;
+            default:
+                U7.b.s("PatchListCore [okhttpCallback] [onFailure] start");
+                break;
+        }
+    }
+
+    /*  JADX ERROR: JadxRuntimeException in pass: RegionMakerVisitor
+        jadx.core.utils.exceptions.JadxRuntimeException: Not found exit edge by exit block: B:71:0x0446
+        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.checkLoopExits(LoopRegionMaker.java:272)
+        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.makeLoopRegion(LoopRegionMaker.java:237)
+        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.process(LoopRegionMaker.java:80)
+        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:92)
+        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
+        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.makeEndlessLoop(LoopRegionMaker.java:590)
+        	at jadx.core.dex.visitors.regions.maker.LoopRegionMaker.process(LoopRegionMaker.java:82)
+        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:92)
+        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
+        	at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:111)
+        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
+        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
+        	at jadx.core.dex.visitors.regions.maker.IfRegionMaker.process(IfRegionMaker.java:117)
+        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:109)
+        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
+        	at jadx.core.dex.visitors.regions.maker.SwitchRegionMaker.addCases(SwitchRegionMaker.java:127)
+        	at jadx.core.dex.visitors.regions.maker.SwitchRegionMaker.process(SwitchRegionMaker.java:75)
+        	at jadx.core.dex.visitors.regions.maker.RegionMaker.traverse(RegionMaker.java:115)
+        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeRegion(RegionMaker.java:69)
+        	at jadx.core.dex.visitors.regions.maker.RegionMaker.makeMthRegion(RegionMaker.java:49)
+        	at jadx.core.dex.visitors.regions.RegionMakerVisitor.visit(RegionMakerVisitor.java:25)
+        */
+    @Override // com.netease.ntunisdk.okhttp3.Callback
+    public void onResponse(com.netease.ntunisdk.okhttp3.Call r35, com.netease.ntunisdk.okhttp3.Response r36) {
+        /*
+            Method dump skipped, instruction units count: 2040
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: I4.c.onResponse(com.netease.ntunisdk.okhttp3.Call, com.netease.ntunisdk.okhttp3.Response):void");
+    }
+
+    @Override // G.c
+    public void onSuccess(Object obj) {
+        ((L.f) this.f7674b).run();
+    }
+
+    public int p() {
+        return ((Image.Plane) this.f7674b).getRowStride();
+    }
+
+    @Override // If.e
+    public void q(Mf.i iVar, IOException iOException) {
+        ((C1955m) this.f7674b).resumeWith(Y4.b.s(iOException));
+    }
+
+    public int s() {
+        Context context = (Context) this.f7674b;
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(null, p119i.a.f37493a, R.attr.actionBarStyle, 0);
+        int layoutDimension = typedArrayObtainStyledAttributes.getLayoutDimension(13, 0);
+        Resources resources = context.getResources();
+        if (!context.getResources().getBoolean(R.bool.abc_action_bar_embed_tabs)) {
+            layoutDimension = Math.min(layoutDimension, resources.getDimensionPixelSize(R.dimen.va));
+        }
+        typedArrayObtainStyledAttributes.recycle();
+        return layoutDimension;
+    }
+
+    public void t(String str) {
+        if (str == null) {
+            str = "";
+        }
+        AbstractC0055b.u("[", p284tb.a.f46656b, "][TerminalPresenter.TerminalView]", str);
+    }
+
+    @Override // p305v2.InterfaceC2643q
+    public r0 u(View view, r0 r0Var) {
+        Qe.k.e(view, "view");
+        p193n2.b bVarG = r0Var.f47742a.g(128);
+        Qe.k.d(bVarG, "getInsets(...)");
+        p055da.o.x((View) this.f7674b, Integer.valueOf(bVarG.f42430a), Integer.valueOf(bVarG.f42432c), null, 10);
+        return r0Var;
+    }
+
+    public File v() {
+        File file = new File(((M3.p) this.f7674b).f9407a.getCacheDir(), "lottie_network_cache");
         if (file.isFile()) {
             file.delete();
         }
@@ -207,84 +480,74 @@ public final class c implements G.c, f, Callback, D5.f, r, m, InterfaceC1043z, I
         return file;
     }
 
-    @Override // X6.m
-    public Object C() {
-        throw new n((String) this.f7439b);
-    }
-
-    public Bf.m D(Bf.m mVar, String str) {
-        k.e(str, "key");
-        k.e(mVar, "element");
-        return (Bf.m) ((LinkedHashMap) this.f7439b).put(str, mVar);
-    }
-
-    public void E(float f10, float f11, long j) {
-        InterfaceC1018p interfaceC1018pK = ((p239q5.d) this.f7439b).k();
-        int i10 = (int) (j >> 32);
-        int i11 = (int) (j & 4294967295L);
-        interfaceC1018pK.n(Float.intBitsToFloat(i10), Float.intBitsToFloat(i11));
-        interfaceC1018pK.a(f10, f11);
-        interfaceC1018pK.n(-Float.intBitsToFloat(i10), -Float.intBitsToFloat(i11));
-    }
-
-    public void F(long j) {
-        s sVar = ((g) this.f7439b).f17225a;
-        long jU = android.support.v4.media.session.f.U(j);
-        ((L0) sVar.f22462f).setValue(new l(jU));
-        p123i6.s sVar2 = sVar.f22459c;
-        long jP = android.support.v4.media.session.f.P(jU);
-        sVar2.getClass();
-        p179m5.a.X();
-        if (p095g6.d.a(sVar2.f37566f, jP)) {
-            return;
+    public void w(String str) {
+        ArrayList arrayList = (ArrayList) this.f7674b;
+        int i7 = 0;
+        while (i7 < arrayList.size()) {
+            if (str.equalsIgnoreCase((String) arrayList.get(i7))) {
+                arrayList.remove(i7);
+                arrayList.remove(i7);
+                i7 -= 2;
+            }
+            i7 += 2;
         }
-        sVar2.f37566f = jP;
-        p095g6.f fVar = sVar2.f37561a;
-        fVar.getClass();
-        p095g6.e eVar = p095g6.e.f36195b;
-        if (eVar.compareTo(fVar.f36201c) >= 0) {
-            fVar.f36200b.a(eVar, fVar.f36199a, AbstractC2594p.d("ZoomableState. contentOriginSize=", p095g6.d.b(jP)));
-        }
-        p123i6.s.e(sVar2, "contentOriginSizeChanged");
     }
 
-    public void G(float f10, float f11) {
-        ((p239q5.d) this.f7439b).k().n(f10, f11);
-    }
-
-    public void H(Uf.m mVar) {
-        k.e(mVar, "value");
-        ((Uf.k) this.f7439b).Z(mVar);
-    }
-
-    public void I(int i10, p100ge.f fVar) {
-        k.e(fVar, "fieldEncoding");
-        L((i10 << 3) | fVar.f36708a);
-    }
-
-    @Override // G.c
-    public void J(Throwable th) {
-        ((i) this.f7439b).c(th);
-    }
-
-    public File K(String str, InputStream inputStream, b bVar) {
-        File file = new File(B(), w(str, bVar, true));
+    public ArrayList x(int i7) {
+        ArrayList arrayList = new ArrayList();
+        v vVar = (v) this.f7674b;
+        Q0.g gVarC = N6.f.c();
+        Pe.d dVarE = gVarC != null ? gVarC.e() : null;
+        Q0.g gVarD = N6.f.d(gVarC);
         try {
-            FileOutputStream fileOutputStreamV = w.V(new FileOutputStream(file), file);
+            p160l0.m mVar = vVar.f40665b ? vVar.f40666c : (p160l0.m) ((L0) vVar.f40668e).getValue();
+            if (mVar != null) {
+                t tVar = new t();
+                tVar.f12324a = 1;
+                List list = (List) mVar.k.f(Integer.valueOf(i7));
+                int size = list.size();
+                for (int i10 = 0; i10 < size; i10++) {
+                    Ae.l lVar = (Ae.l) list.get(i10);
+                    K k = vVar.f40676o;
+                    int iIntValue = ((Number) lVar.f1686a).intValue();
+                    long j = ((N1.a) lVar.f1687b).f9946a;
+                    p037c5.a aVar = v.f40663w;
+                    tVar = tVar;
+                    arrayList.add(k.a(iIntValue, j, false, new C0238w0((ArrayList) null, tVar, list, i7, mVar)));
+                }
+            }
+            return arrayList;
+        } finally {
+            N6.f.f(gVarC, gVarD, dVarE);
+        }
+    }
+
+    public void y(String str, String str2) {
+        Qe.k.e(str2, "value");
+        Y4.b.n(str);
+        Y4.b.o(str2, str);
+        w(str);
+        a(str, str2);
+    }
+
+    public File z(String str, InputStream inputStream, b bVar) throws IOException {
+        File file = new File(v(), i(str, bVar, true));
+        try {
+            FileOutputStream fileOutputStreamQ = Y4.b.q(new FileOutputStream(file), file);
             try {
                 byte[] bArr = new byte[1024];
                 while (true) {
-                    int i10 = inputStream.read(bArr);
-                    if (i10 == -1) {
-                        fileOutputStreamV.flush();
-                        fileOutputStreamV.close();
+                    int i7 = inputStream.read(bArr);
+                    if (i7 == -1) {
+                        fileOutputStreamQ.flush();
+                        fileOutputStreamQ.close();
                         inputStream.close();
                         return file;
                     }
-                    fileOutputStreamV.write(bArr, 0, i10);
+                    fileOutputStreamQ.write(bArr, 0, i7);
                 }
             } catch (Throwable th) {
-                fileOutputStreamV.close();
+                fileOutputStreamQ.close();
                 throw th;
             }
         } catch (Throwable th2) {
@@ -293,492 +556,32 @@ public final class c implements G.c, f, Callback, D5.f, r, m, InterfaceC1043z, I
         }
     }
 
-    public void L(int i10) {
-        Uf.k kVar = (Uf.k) this.f7439b;
-        while ((i10 & (-128)) != 0) {
-            kVar.writeByte((i10 & 127) | 128);
-            i10 >>>= 7;
+    public /* synthetic */ c(int i7, boolean z) {
+        this.f7673a = i7;
+    }
+
+    public c(int i7) {
+        this.f7673a = i7;
+        switch (i7) {
+            case 23:
+                this.f7674b = new io.sentry.util.d(new C2023a(10));
+                break;
+            default:
+                this.f7674b = new ArrayList(20);
+                break;
         }
-        kVar.writeByte(i10);
     }
 
-    public void M(long j) {
-        Uf.k kVar = (Uf.k) this.f7439b;
-        while (((-128) & j) != 0) {
-            kVar.writeByte((((int) j) & 127) | 128);
-            j >>>= 7;
-        }
-        kVar.writeByte((int) j);
-    }
-
-    @Override // D5.f
-    public void a() {
-        ((PayTask) this.f7439b).dismissLoading();
-    }
-
-    @Override // p077f3.InterfaceC1910z
-    public void b(int i10, int i11) {
-        ((F) this.f7439b).f35233a.c(i10, i11);
-    }
-
-    @Override // p306v2.InterfaceC2657d
-    public C2660g build() {
-        return new C2660g(new C2526j(((ContentInfo.Builder) this.f7439b).build()));
-    }
-
-    @Override // p001a0.InterfaceC1043z
-    public float c() {
-        return 0.0f;
-    }
-
-    @Override // p077f3.InterfaceC1910z
-    public void e(int i10, int i11) {
-        ((F) this.f7439b).f35233a.e(i10, i11);
-    }
-
-    @Override // p077f3.i0
-    public int f(View view) {
-        return ((L) this.f7439b).C(view) - ((ViewGroup.MarginLayoutParams) ((M) view.getLayoutParams())).leftMargin;
-    }
-
-    @Override // p306v2.InterfaceC2657d
-    public void g(Uri uri) {
-        ((ContentInfo.Builder) this.f7439b).setLinkUri(uri);
-    }
-
-    @Override // p151k7.c
-    public String getString(String str, String str2) {
-        if (!str.endsWith("/")) {
-            String[] strArrSplit = str.split("/");
-            try {
-                JSONObject jSONObject = (JSONObject) this.f7439b;
-                for (int i10 = 1; i10 < strArrSplit.length; i10++) {
-                    if (i10 == strArrSplit.length - 1) {
-                        str = jSONObject.get(strArrSplit[i10]).toString();
-                        return str;
-                    }
-                    jSONObject = jSONObject.getJSONObject(strArrSplit[i10]);
-                }
-            } catch (JSONException unused) {
-                Log.w("InputStreamReader", "JSONException when reading 'path': ".concat(str));
-                return str2;
-            }
-        }
-        return str2;
-    }
-
-    @Override // p001a0.InterfaceC1043z
-    public float h(float f10, long j) {
-        long j10 = j / 1000000;
-        U uA = ((G2.d) this.f7439b).a(f10);
-        long j11 = uA.f16310c;
-        return (((Math.signum(uA.f16308a) * AbstractC0980c.a(j11 > 0 ? j10 / j11 : 1.0f).f16321b) * uA.f16309b) / j11) * 1000.0f;
-    }
-
-    @Override // p001a0.InterfaceC1043z
-    public float i(float f10, float f11, long j) {
-        long j10 = j / 1000000;
-        U uA = ((G2.d) this.f7439b).a(f11);
-        long j11 = uA.f16310c;
-        return (Math.signum(uA.f16308a) * uA.f16309b * AbstractC0980c.a(j11 > 0 ? j10 / j11 : 1.0f).f16320a) + f10;
-    }
-
-    @Override // p077f3.i0
-    public int j() {
-        return ((L) this.f7439b).J();
-    }
-
-    @Override // p306v2.InterfaceC2657d
-    public void k(int i10) {
-        ((ContentInfo.Builder) this.f7439b).setFlags(i10);
-    }
-
-    @Override // p077f3.InterfaceC1910z
-    public void l(int i10, int i11) {
-        ((F) this.f7439b).f35233a.f(i10, i11);
-    }
-
-    @Override // p001a0.InterfaceC1043z
-    public long m(float f10) {
-        return ((long) (Math.exp(((G2.d) this.f7439b).b(f10) / (((double) V.f16311a) - 1.0d)) * 1000.0d)) * 1000000;
-    }
-
-    @Override // p306v2.r
-    public t0 n(View view, t0 t0Var) {
-        k.e(view, "view");
-        p025ba.n.a((View) this.f7439b, t0Var);
-        return t0Var;
-    }
-
-    @Override // p001a0.InterfaceC1043z
-    public float o(float f10, float f11) {
-        G2.d dVar = (G2.d) this.f7439b;
-        double dB = dVar.b(f11);
-        double d9 = V.f16311a;
-        return (Math.signum(f11) * ((float) (Math.exp((d9 / (d9 - 1.0d)) * dB) * ((double) (dVar.f6296a * dVar.f6297b))))) + f10;
-    }
-
-    @Override // p209o7.c
-    public void onFailure(Exception exc) {
-        ((CountDownLatch) this.f7439b).countDown();
-    }
-
-    @Override // com.netease.ntunisdk.okhttp3.Callback
-    public void onResponse(Call call, Response response) throws IOException {
-        Q7.b bVar = (Q7.b) this.f7439b;
-        U7.b.s("DownloadOtherCore [okhttpCallback] [onResponse] start");
-        if (call == null || response == null) {
-            return;
-        }
-        U7.b.l("DownloadOtherCore [okhttpCallback] [onResponse] Call Header=" + call.request().headers().toMultimap().toString() + ", request = " + call.request().toString());
-        U7.b.l("DownloadOtherCore [okhttpCallback] [onResponse] Response Header=" + response.headers().toMultimap().toString() + ", hashCode=" + response.code() + ", resUrl=" + response.request().url() + ", protocol=" + response.protocol() + ", " + response.request().toString());
-        String str = bVar.f11652a.f7470h;
-        StringBuilder sb2 = new StringBuilder("DownloadOtherCore [processContent] 文件存储路径=");
-        sb2.append(str);
-        U7.b.l(sb2.toString());
-        boolean z = bVar.f11652a.f7478r;
-        StringBuilder sb3 = new StringBuilder("DownloadOtherCore [processContent] writeToExistFile=");
-        sb3.append(z);
-        U7.b.l(sb3.toString());
-        if (z) {
-            U7.b.l("DownloadOtherCore [processContent] write to exist file");
-            File file = new File(str);
-            if (!file.exists()) {
-                return;
-            }
-            long length = file.length();
-            I7.c cVar = bVar.f11652a;
-            long j = cVar.f7474n;
-            long j10 = cVar.f7475o;
-            long j11 = cVar.j;
-            long j12 = cVar.f7476p;
-            if (j12 < 0) {
-                j12 = 0;
-            }
-            StringBuilder sbN = H.b.n(length, "DownloadOtherCore [processContent] fileSize=", ", segmentStart=");
-            sbN.append(j);
-            H.b.x(sbN, ", segmentEnd=", j10, ", segmentSize=");
-            sbN.append(j11);
-            U7.b.l(sbN.toString());
-            if (j < 0 || j > j10) {
-                U7.b.l("DownloadOtherCore [processContent] size error");
-                return;
-            }
-            RandomAccessFile randomAccessFile = new RandomAccessFile(str, "rwd");
-            randomAccessFile.seek(j12);
-            BufferedInputStream bufferedInputStream = new BufferedInputStream(response.body().byteStream());
-            byte[] bArr = new byte[8192];
-            while (true) {
-                int i10 = bufferedInputStream.read(bArr);
-                if (i10 == -1) {
-                    randomAccessFile.close();
-                    return;
-                }
-                randomAccessFile.write(bArr, 0, i10);
-            }
-        } else {
-            U7.b.l("DownloadOtherCore [processContent] write to new file");
-            File file2 = new File(AbstractC0055b.k(str, ".tmp"));
-            if (!file2.getParentFile().exists()) {
-                file2.getParentFile().mkdirs();
-            }
-            if (!file2.exists()) {
-                try {
-                    file2.createNewFile();
-                } catch (IOException e5) {
-                    e5.printStackTrace();
-                }
-            }
-            String strK = AbstractC0055b.k(str, ".tmp");
-            FileOutputStream fileOutputStreamW = w.W(new FileOutputStream(strK), strK);
-            byte[] bArr2 = new byte[1024];
-            BufferedInputStream bufferedInputStream2 = new BufferedInputStream(response.body().byteStream());
-            while (true) {
-                int i11 = bufferedInputStream2.read(bArr2);
-                if (i11 == -1) {
-                    fileOutputStreamW.flush();
-                    bufferedInputStream2.close();
-                    fileOutputStreamW.close();
-                    return;
-                } else {
-                    N7.b.c();
-                    F5.b bVarA = N7.b.a();
-                    long j13 = C0110d.L().M().f7572t;
-                    bVarA.h(str, str, C0110d.L().M().f7576x, C0110d.L().M().z, i11);
-                    fileOutputStreamW.write(bArr2, 0, i11);
-                }
-            }
-        }
+    public c(String str) {
+        this.f7673a = 21;
+        Parcel parcelObtain = Parcel.obtain();
+        this.f7674b = parcelObtain;
+        byte[] bArrDecode = Base64.decode(str, 0);
+        parcelObtain.unmarshall(bArrDecode, 0, bArrDecode.length);
+        parcelObtain.setDataPosition(0);
     }
 
     @Override // G.c
-    public void onSuccess(Object obj) {
-        switch (this.f7438a) {
-            case 5:
-                i iVar = (i) this.f7439b;
-                try {
-                    iVar.b(obj);
-                } catch (Throwable th) {
-                    iVar.c(th);
-                    return;
-                }
-                break;
-            default:
-                ((CountDownLatch) this.f7439b).countDown();
-                break;
-        }
-    }
-
-    @Override // p077f3.i0
-    public int p() {
-        L l10 = (L) this.f7439b;
-        return l10.f35257n - l10.K();
-    }
-
-    @Override // p077f3.i0
-    public View r(int i10) {
-        return ((L) this.f7439b).w(i10);
-    }
-
-    @Override // p306v2.InterfaceC2657d
-    public void setExtras(Bundle bundle) {
-        ((ContentInfo.Builder) this.f7439b).setExtras(bundle);
-    }
-
-    @Override // p077f3.i0
-    public int t(View view) {
-        return ((L) this.f7439b).F(view) + ((ViewGroup.MarginLayoutParams) ((M) view.getLayoutParams())).rightMargin;
-    }
-
-    public String toString() {
-        switch (this.f7438a) {
-            case 21:
-                return "InputStreamReader{config=" + ((JSONObject) this.f7439b).toString().hashCode() + '}';
-            default:
-                return super.toString();
-        }
-    }
-
-    @Override // p210o8.b
-    public Integer u(InputStream inputStream, int i10, HashMap map) throws IOException {
-        int i11;
-        JSONObject jSONObjectOptJSONObject;
-        p093g3.b bVar = (p093g3.b) this.f7439b;
-        JSONObject jSONObject = (JSONObject) bVar.f36082g;
-        p118i1.c.L("发起 QOS 加速---解析内容");
-        BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(inputStream, StandardCharsets.UTF_8));
-        StringBuilder sb2 = new StringBuilder();
-        while (true) {
-            String line = bufferedReader.readLine();
-            if (line == null) {
-                break;
-            }
-            sb2.append(line);
-        }
-        p118i1.c.L("发起 QOS 加速---解析内容=" + ((Object) sb2));
-        if (TextUtils.isEmpty(sb2.toString())) {
-            i11 = 11;
-        } else {
-            try {
-                JSONObject jSONObject2 = new JSONObject(sb2.toString());
-                int iOptInt = jSONObject2.has("resend_flag") ? jSONObject2.optInt("resend_flag") : -1;
-                String strOptString = null;
-                String strOptString2 = jSONObject2.has("code") ? jSONObject2.optString("code") : null;
-                if (jSONObject2.has("data") && (jSONObjectOptJSONObject = jSONObject2.optJSONObject("data")) != null && jSONObjectOptJSONObject.has(CrashHianalyticsData.TIME)) {
-                    strOptString = jSONObjectOptJSONObject.optString(CrashHianalyticsData.TIME);
-                }
-                if (iOptInt == 1) {
-                    jSONObject.put("rap_qos_status", "11");
-                } else if (!TextUtils.isEmpty(strOptString2)) {
-                    jSONObject.put("rap_qos_status", strOptString2);
-                }
-                if (!TextUtils.isEmpty(strOptString)) {
-                    jSONObject.put("rap_qos_expire", strOptString);
-                }
-                bVar.f36080e = 1;
-                p118i1.c.B("发起 QOS 加速---最终输出结果  mResult=" + jSONObject.toString());
-                i11 = 0;
-            } catch (JSONException e5) {
-                p118i1.c.O("发起 QOS 加速---解析内容  JSONException=" + e5);
-                i11 = 11;
-            }
-        }
-        bVar.f36080e = 1;
-        return Integer.valueOf(i11);
-    }
-
-    public Bf.z v() {
-        return new Bf.z((LinkedHashMap) this.f7439b);
-    }
-
-    public File x(String str) {
-        File file = new File(B(), w(str, b.JSON, false));
-        if (file.exists()) {
-            return file;
-        }
-        File file2 = new File(B(), w(str, b.ZIP, false));
-        if (file2.exists()) {
-            return file2;
-        }
-        File file3 = new File(B(), w(str, b.GZIP, false));
-        if (file3.exists()) {
-            return file3;
-        }
-        return null;
-    }
-
-    public S0 y() {
-        H2.k kVarA = H2.k.a();
-        if (kVarA.c() == 1) {
-            return new J1.k(true);
-        }
-        InterfaceC0428b0 interfaceC0428b0J = androidx.compose.runtime.d.j(Boolean.FALSE);
-        kVarA.h(new J1.g(interfaceC0428b0J, this));
-        return interfaceC0428b0J;
-    }
-
-    public void z(float f10, float f11, float f12, float f13) {
-        p239q5.d dVar = (p239q5.d) this.f7439b;
-        InterfaceC1018p interfaceC1018pK = dVar.k();
-        float fIntBitsToFloat = Float.intBitsToFloat((int) (dVar.p() >> 32)) - (f12 + f10);
-        long jFloatToRawIntBits = (((long) Float.floatToRawIntBits(Float.intBitsToFloat((int) (dVar.p() & 4294967295L)) - (f13 + f11))) & 4294967295L) | (((long) Float.floatToRawIntBits(fIntBitsToFloat)) << 32);
-        if (!(Float.intBitsToFloat((int) (jFloatToRawIntBits >> 32)) >= 0.0f && Float.intBitsToFloat((int) (jFloatToRawIntBits & 4294967295L)) >= 0.0f)) {
-            y.a("Width and height must be greater than or equal to zero");
-        }
-        dVar.y(jFloatToRawIntBits);
-        interfaceC1018pK.n(f10, f11);
-    }
-
-    public /* synthetic */ c(int i10, boolean z) {
-        this.f7438a = i10;
-    }
-
-    @Override // p077f3.InterfaceC1910z
-    public void a(int i10, Object obj, int i11) {
-        ((F) this.f7439b).f35233a.d(i10, obj, i11);
-    }
-
-    @Override // com.netease.ntunisdk.okhttp3.Callback
-    public void onFailure(Call call, IOException iOException) {
-        U7.b.s("DownloadOtherCore [okhttpCallback] [onFailure] start");
-    }
-
-    public c(InputStream inputStream, String str) {
-        String str2;
-        JSONObject jSONObject;
-        JSONObject jSONObject2;
-        this.f7438a = 21;
-        if (inputStream != null) {
-            try {
-                jSONObject = new JSONObject(p000a.a.C(inputStream));
-            } catch (IOException unused) {
-                str2 = "IOException when reading the 'Config' from InputStream.";
-                Log.e("InputStreamReader", str2);
-                jSONObject = new JSONObject();
-            } catch (JSONException unused2) {
-                str2 = "JSONException when reading the 'Config' from InputStream.";
-                Log.e("InputStreamReader", str2);
-                jSONObject = new JSONObject();
-            }
-        } else {
-            jSONObject = new JSONObject();
-        }
-        this.f7439b = jSONObject;
-        try {
-            JSONArray jSONArray = jSONObject.getJSONArray("appInfos");
-            int i10 = 0;
-            while (true) {
-                if (i10 >= jSONArray.length()) {
-                    jSONObject2 = null;
-                    break;
-                }
-                jSONObject2 = jSONArray.getJSONObject(i10);
-                if (jSONObject2.getString("package_name").equals(str)) {
-                    break;
-                } else {
-                    i10++;
-                }
-            }
-            if (jSONObject2 == null) {
-                return;
-            }
-            String string = getString("/configuration_version", "");
-            BigDecimal bigDecimal = new BigDecimal("0.0");
-            try {
-                bigDecimal = BigDecimal.valueOf(Double.parseDouble(string));
-            } catch (NumberFormatException unused3) {
-                Log.d("InputStreamReader", "configuration_version to double error");
-            }
-            if (bigDecimal.compareTo(new BigDecimal("2.0")) == 0) {
-                jSONObject.getJSONObject("client").put("app_id", jSONObject2.getString("app_id"));
-                return;
-            }
-            if (bigDecimal.compareTo(new BigDecimal("3.0")) >= 0) {
-                Iterator<String> itKeys = jSONObject2.keys();
-                while (itKeys.hasNext()) {
-                    String next = itKeys.next();
-                    if (!"package_name".equals(next)) {
-                        q(next, jSONObject2.get(next), jSONObject);
-                    }
-                }
-            }
-        } catch (JSONException unused4) {
-            Log.d("InputStreamReader", "JSONException when reading the 'appInfos' from InputStream.");
-        }
-    }
-
-    public c(N1.c cVar) {
-        this.f7438a = 14;
-        float f10 = b0.f16322a;
-        G2.d dVar = new G2.d();
-        dVar.f6296a = f10;
-        float density = cVar.getDensity();
-        float f11 = V.f16311a;
-        dVar.f6297b = density * 386.0878f * 160.0f * 0.84f;
-        this.f7439b = dVar;
-    }
-
-    public c(Context context) {
-        this.f7438a = 4;
-        this.f7439b = context.getApplicationContext();
-    }
-
-    public c(Uf.k kVar) {
-        this.f7438a = 19;
-        k.e(kVar, "sink");
-        this.f7439b = kVar;
-    }
-
-    public c(int i10) {
-        this.f7438a = i10;
-        switch (i10) {
-            case 3:
-                this.f7439b = new LinkedHashMap();
-                break;
-            case 8:
-                this.f7439b = new LinkedHashSet();
-                break;
-            case 20:
-                this.f7439b = new p226p8.d(this);
-                break;
-            case 22:
-                this.f7439b = new H0.e(new C2213h[16]);
-                break;
-            case 24:
-                this.f7439b = new CountDownLatch(1);
-                break;
-            default:
-                this.f7439b = new p036c4.b();
-                break;
-        }
-    }
-
-    public c(ClipData clipData, int i10) {
-        this.f7438a = 29;
-        this.f7439b = r6.a.e(clipData, i10);
-    }
-
-    @Override // p210o8.b
-    public void d(Map map, HashMap map2) {
+    public void J(Throwable th) {
     }
 }

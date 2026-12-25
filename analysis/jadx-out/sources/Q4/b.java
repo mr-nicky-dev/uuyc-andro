@@ -1,6 +1,7 @@
 package Q4;
 
-import Ce.i;
+import Ee.j;
+import F.h;
 import android.content.Context;
 import android.content.SharedPreferences;
 import android.graphics.PointF;
@@ -20,48 +21,47 @@ import java.util.HashMap;
 import java.util.List;
 import org.json.JSONArray;
 import org.json.JSONObject;
-import p077f3.T;
-import p109h8.g;
-import p109h8.h;
-import p115hf.InterfaceC1972g;
-import p134j2.k;
-import p186md.o;
-import p313vd.p;
+import p079f3.T;
+import p112h8.g;
+import p133j2.k;
+import p158kf.InterfaceC2154g;
+import p214od.o;
+import p343xd.q;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class b implements InterceptorCallback, p {
+public final class b implements InterceptorCallback, q {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static HandlerThread f11586e;
+    public static HandlerThread f11604e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static Handler f11587f;
+    public static Handler f11605f;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f11588a;
+    public int f11606a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Object f11589b;
+    public Object f11607b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Object f11590c;
+    public Object f11608c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final Object f11591d;
+    public final Object f11609d;
 
     public b() {
-        this.f11589b = null;
-        this.f11588a = 0;
-        this.f11590c = null;
-        this.f11591d = new p254r8.b(this);
+        this.f11607b = null;
+        this.f11606a = 0;
+        this.f11608c = null;
+        this.f11609d = new I4.c(28, this);
     }
 
     public static void b(SparseIntArray sparseIntArray, long j) {
         if (sparseIntArray != null) {
-            int i10 = (int) ((500000 + j) / 1000000);
+            int i7 = (int) ((500000 + j) / 1000000);
             if (j >= 0) {
-                sparseIntArray.put(i10, sparseIntArray.get(i10) + 1);
+                sparseIntArray.put(i7, sparseIntArray.get(i7) + 1);
             }
         }
     }
@@ -72,7 +72,7 @@ public final class b implements InterceptorCallback, p {
     /* JADX WARN: Code duplicated, block: B:28:0x009a  */
     /* JADX WARN: Code duplicated, block: B:30:0x00a0  */
     /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
-    @Override // p313vd.p
+    @Override // p343xd.q
     public void a(PointF pointF) {
         int viewRadius;
         float f10;
@@ -80,16 +80,16 @@ public final class b implements InterceptorCallback, p {
         float f12;
         float fSin;
         int iO;
-        VKControlFragment vKControlFragment = (VKControlFragment) this.f11590c;
-        String str = (String) this.f11589b;
+        VKControlFragment vKControlFragment = (VKControlFragment) this.f11608c;
+        String str = (String) this.f11607b;
         switch (str.hashCode()) {
             case -1743787529:
                 if (!str.equals("gamepad_joystick_right")) {
                 }
-                Ve.e[] eVarArr = VKControlFragment.f29861m;
-                p343xd.a aVarT = vKControlFragment.t();
-                viewRadius = ((WheelVKView) this.f11591d).getViewRadius();
-                aVarT.getClass();
+                Xe.e[] eVarArr = VKControlFragment.f29075m;
+                p372zd.a aVarQ = vKControlFragment.q();
+                viewRadius = ((WheelVKView) this.f11609d).getViewRadius();
+                aVarQ.getClass();
                 f10 = pointF.x;
                 float f13 = viewRadius;
                 f11 = f10 / f13;
@@ -102,18 +102,18 @@ public final class b implements InterceptorCallback, p {
                     f11 = fCos;
                 }
                 if (str.equals("gamepad_joystick_left")) {
-                    p099gc.a.f36689a.d(new o(Q5.a.f11622t, f11, fSin));
+                    p129ic.a.f37939a.d(new o(Q5.a.f11640t, f11, fSin));
                 } else if (str.equals("gamepad_joystick_right")) {
-                    p099gc.a.f36689a.d(new o(Q5.a.f11623u, f11, fSin));
+                    p129ic.a.f37939a.d(new o(Q5.a.f11641u, f11, fSin));
                 }
                 break;
             case -749170484:
                 if (!str.equals("gamepad_joystick_left")) {
                 }
-                Ve.e[] eVarArr2 = VKControlFragment.f29861m;
-                p343xd.a aVarT2 = vKControlFragment.t();
-                viewRadius = ((WheelVKView) this.f11591d).getViewRadius();
-                aVarT2.getClass();
+                Xe.e[] eVarArr2 = VKControlFragment.f29075m;
+                p372zd.a aVarQ2 = vKControlFragment.q();
+                viewRadius = ((WheelVKView) this.f11609d).getViewRadius();
+                aVarQ2.getClass();
                 f10 = pointF.x;
                 float f14 = viewRadius;
                 f11 = f10 / f14;
@@ -126,31 +126,31 @@ public final class b implements InterceptorCallback, p {
                     f11 = fCos2;
                 }
                 if (str.equals("gamepad_joystick_left")) {
-                    p099gc.a.f36689a.d(new o(Q5.a.f11622t, f11, fSin));
+                    p129ic.a.f37939a.d(new o(Q5.a.f11640t, f11, fSin));
                 } else if (str.equals("gamepad_joystick_right")) {
-                    p099gc.a.f36689a.d(new o(Q5.a.f11623u, f11, fSin));
+                    p129ic.a.f37939a.d(new o(Q5.a.f11641u, f11, fSin));
                 }
                 break;
             case 1195853454:
                 if (!str.equals("W+A+S+D")) {
                 }
-                Object obj = p328wd.b.f48076a;
-                iO = p328wd.b.o(pointF);
-                if (iO != this.f11588a) {
-                    Ve.e[] eVarArr3 = VKControlFragment.f29861m;
-                    vKControlFragment.t().y(this.f11588a, iO, str);
-                    this.f11588a = iO;
+                Object obj = p359yd.c.f49027a;
+                iO = p359yd.c.o(pointF);
+                if (iO != this.f11606a) {
+                    Xe.e[] eVarArr3 = VKControlFragment.f29075m;
+                    vKControlFragment.q().y(this.f11606a, iO, str);
+                    this.f11606a = iO;
                 }
                 break;
             case 1474558009:
                 if (!str.equals("DPAD_UP+DPAD_LEFT+DPAD_DOWN+DPAD_RIGHT")) {
                 }
-                Object obj2 = p328wd.b.f48076a;
-                iO = p328wd.b.o(pointF);
-                if (iO != this.f11588a) {
-                    Ve.e[] eVarArr4 = VKControlFragment.f29861m;
-                    vKControlFragment.t().y(this.f11588a, iO, str);
-                    this.f11588a = iO;
+                Object obj2 = p359yd.c.f49027a;
+                iO = p359yd.c.o(pointF);
+                if (iO != this.f11606a) {
+                    Xe.e[] eVarArr4 = VKControlFragment.f29075m;
+                    vKControlFragment.q().y(this.f11606a, iO, str);
+                    this.f11606a = iO;
                 }
                 break;
         }
@@ -174,205 +174,205 @@ public final class b implements InterceptorCallback, p {
     /* JADX WARN: Code duplicated, block: B:78:0x0258  */
     public synchronized int d() {
         int iC;
-        int i10;
+        int i7;
         boolean z;
-        p118i1.c.B("HighSpeedListCore [harbor模块] [start] start");
+        h.z("HighSpeedListCore [harbor模块] [start] start");
         long jCurrentTimeMillis = System.currentTimeMillis();
-        p118i1.c.B("HighSpeedListCore [harbor模块] [start] start mStatus=" + this.f11588a);
-        if (this.f11588a == 2) {
-            p118i1.c.B("HighSpeedListCore [harbor模块] [start] already start");
+        h.z("HighSpeedListCore [harbor模块] [start] start mStatus=" + this.f11606a);
+        if (this.f11606a == 2) {
+            h.z("HighSpeedListCore [harbor模块] [start] already start");
             return 0;
         }
-        String str = g.c().f36926g;
-        JSONArray jSONArray = g.c().f36928i;
-        p118i1.c.B("HighSpeedListCore [harbor模块] [start] 获取高速列表  ip=" + str);
+        String str = g.c().f37028g;
+        JSONArray jSONArray = g.c().f37030i;
+        h.z("HighSpeedListCore [harbor模块] [start] 获取高速列表  ip=" + str);
         if (jSONArray == null) {
-            String str2 = g.c().f36927h;
-            p118i1.c.B("HighSpeedListCore [harbor模块] [start] 获取高速列表 端口列表=" + str2);
-            this.f11590c = new T(str, str2);
+            String str2 = g.c().f37029h;
+            h.z("HighSpeedListCore [harbor模块] [start] 获取高速列表 端口列表=" + str2);
+            this.f11608c = new T(str, str2);
         } else {
-            p118i1.c.B("HighSpeedListCore [harbor模块] [start] 获取高速列表 端口列表=" + jSONArray);
-            this.f11590c = new T(str, jSONArray);
+            h.z("HighSpeedListCore [harbor模块] [start] 获取高速列表 端口列表=" + jSONArray);
+            this.f11608c = new T(str, jSONArray);
         }
-        p118i1.c.B("HighSpeedListCore [harbor模块] [start] mStatus=" + this.f11588a);
-        int i11 = this.f11588a;
-        if (i11 == 1 || i11 == -1) {
-            p118i1.c.B("HighSpeedListCore [start] 获取过高速列表");
+        h.z("HighSpeedListCore [harbor模块] [start] mStatus=" + this.f11606a);
+        int i10 = this.f11606a;
+        if (i10 == 1 || i10 == -1) {
+            h.z("HighSpeedListCore [start] 获取过高速列表");
             iC = c();
-            p118i1.c.L("HighSpeedListCore [parse cost]:" + (System.currentTimeMillis() - jCurrentTimeMillis));
+            h.H("HighSpeedListCore [parse cost]:" + (System.currentTimeMillis() - jCurrentTimeMillis));
             if (iC != 0) {
-                p118i1.c.B("HighSpeedListCore [start] 获取高速列表失败，即将重新下载列表");
-                this.f11588a = 0;
-                p254r8.d.i().e();
+                h.z("HighSpeedListCore [start] 获取高速列表失败，即将重新下载列表");
+                this.f11606a = 0;
+                p253r8.c.T().P();
             } else {
-                this.f11588a = 1;
+                this.f11606a = 1;
             }
         } else {
             iC = 11;
         }
-        if (this.f11588a == 0) {
-            this.f11588a = 2;
+        if (this.f11606a == 0) {
+            this.f11606a = 2;
             String str3 = g.c().j;
-            p118i1.c.B("HighSpeedListCore [harbor模块] [start] param ip=" + str + ", url=" + str3);
-            String str4 = g.c().f36921b;
+            h.z("HighSpeedListCore [harbor模块] [start] param ip=" + str + ", url=" + str3);
+            String str4 = g.c().f37023b;
             String strD = j8.a.b().d();
             if (TextUtils.isEmpty(str3)) {
                 if (!TextUtils.isEmpty(str4) && !TextUtils.isEmpty(strD)) {
-                    h hVarO = h.o();
-                    hVarO.getClass();
-                    this.f11589b = String.format(TextUtils.isEmpty(null) ? "https://" + hVarO.k() + "/lighten/%s/%s.txt" : null, str4, strD);
+                    p112h8.h hVarH = p112h8.h.h();
+                    hVarH.getClass();
+                    this.f11607b = String.format(TextUtils.isEmpty(null) ? "https://" + hVarH.g() + "/lighten/%s/%s.txt" : null, str4, strD);
                 }
-                p118i1.c.B("获取高速列表 [start] param error : projectId=" + str4 + ", region=" + strD);
+                h.z("获取高速列表 [start] param error : projectId=" + str4 + ", region=" + strD);
                 return 14;
             }
-            this.f11589b = str3;
+            this.f11607b = str3;
             try {
-                String strF = p295u8.b.g().f((String) this.f11589b);
+                String strF = p296u8.b.h().f((String) this.f11607b);
                 boolean zIsEmpty = TextUtils.isEmpty(strF);
                 if (zIsEmpty) {
                     z = zIsEmpty;
                 } else {
-                    String strE = p295u8.c.e(g.c().f36920a, "last_lighten_local_config.txt");
+                    String strE = p296u8.c.e(g.c().f37022a, "last_lighten_local_config.txt");
                     z = TextUtils.isEmpty(strE) || !TextUtils.equals(strF, strE);
                 }
             } catch (Throwable th) {
                 th.printStackTrace();
             }
             if (z) {
-                p118i1.c.B("HighSpeedListCore [start] 还没有获取过高速列表");
-                p295u8.b.g().a((String) this.f11589b);
-                p295u8.b bVarG = p295u8.b.g();
-                String str5 = (String) this.f11589b;
-                bVarG.n();
-                if (bVarG.f47004a) {
-                    SharedPreferences sharedPreferences = (SharedPreferences) bVarG.f47005b;
+                h.z("HighSpeedListCore [start] 还没有获取过高速列表");
+                p296u8.b.h().a((String) this.f11607b);
+                p296u8.b bVarH = p296u8.b.h();
+                String str5 = (String) this.f11607b;
+                bVarH.n();
+                if (bVarH.f47162a) {
+                    SharedPreferences sharedPreferences = (SharedPreferences) bVarH.f47163b;
                     if (sharedPreferences == null) {
-                        bVarG.f47004a = false;
+                        bVarH.f47162a = false;
                     }
                     SharedPreferences.Editor editorEdit = sharedPreferences.edit();
                     editorEdit.remove(str5 + "_hash");
                     editorEdit.apply();
                 }
             }
-            p118i1.c.L("HighSpeedListCore [start] 获取高速列表 ===> " + ((String) this.f11589b));
-            int iE = e((String) this.f11589b);
-            p118i1.c.B("获取高速列表 普通请求结果=" + iE);
+            h.H("HighSpeedListCore [start] 获取高速列表 ===> " + ((String) this.f11607b));
+            int iE = e((String) this.f11607b);
+            h.z("获取高速列表 普通请求结果=" + iE);
             if (iE == 0 && z) {
-                i10 = iE;
+                i7 = iE;
             } else {
-                p118i1.c.L("HighSpeedListCore [start] 获取本地高速列表");
-                Context context = g.c().f36920a;
+                h.H("HighSpeedListCore [start] 获取本地高速列表");
+                Context context = g.c().f37022a;
                 if (context != null) {
-                    ArrayList<String> arrayListC = p295u8.c.c(context.getFileStreamPath("last_lighten_local_config.txt"));
+                    ArrayList<String> arrayListC = p296u8.c.c(context.getFileStreamPath("last_lighten_local_config.txt"));
                     try {
                         ArrayList arrayList = new ArrayList();
                         for (String str6 : arrayListC) {
                             if (str == null || !str6.startsWith(str)) {
                                 arrayList.add(str6);
                             } else {
-                                p254r8.d.i().a(str6);
+                                p253r8.c.T().a(str6);
                             }
                         }
-                        p254r8.d.i().b(arrayList);
-                        this.f11588a = 1;
+                        p253r8.c.T().N(arrayList);
+                        this.f11606a = 1;
                         int iC2 = c();
-                        p118i1.c.L("HighSpeedListCore [parse ]:");
-                        i10 = iC2;
+                        h.H("HighSpeedListCore [parse ]:");
+                        i7 = iC2;
                     } catch (Exception unused) {
-                        i10 = 11;
+                        i7 = 11;
                     }
                 } else {
-                    i10 = iE;
+                    i7 = iE;
                 }
             }
         } else {
-            i10 = iC;
+            i7 = iC;
         }
-        p118i1.c.B("查询高速列表 code结果=" + i10);
-        if (i10 != 0) {
-            p118i1.c.B("HighSpeedListCore [start] 请求高速列表失败，直接返回高速列表基础结果");
-            p109h8.c cVar = g.c().f36925f;
+        h.z("查询高速列表 code结果=" + i7);
+        if (i7 != 0) {
+            h.z("HighSpeedListCore [start] 请求高速列表失败，直接返回高速列表基础结果");
+            p112h8.c cVar = g.c().f37027f;
             if (cVar != null) {
-                JSONObject jSONObjectF = p254r8.a.e().f(i10);
-                cVar.onResult(jSONObjectF);
-                cVar.onPharosServer(jSONObjectF);
+                JSONObject jSONObjectK = p253r8.a.j().k(i7);
+                cVar.onResult(jSONObjectK);
+                cVar.onPharosServer(jSONObjectK);
             }
         }
-        p118i1.c.L("HighSpeedListCore [finish cost]:" + (System.currentTimeMillis() - jCurrentTimeMillis));
-        p118i1.c.B("HighSpeedListCore [clean] start");
-        this.f11588a = 0;
-        return i10;
+        h.H("HighSpeedListCore [finish cost]:" + (System.currentTimeMillis() - jCurrentTimeMillis));
+        h.z("HighSpeedListCore [clean] start");
+        this.f11606a = 0;
+        return i7;
     }
 
     public int e(String str) {
-        p118i1.c.L("HighSpeedListCore [start] 获取高速列表");
+        h.H("HighSpeedListCore [start] 获取高速列表");
         long jCurrentTimeMillis = System.currentTimeMillis();
         HashMap map = new HashMap();
         if (!TextUtils.isEmpty(null)) {
             map.put("Host", null);
         }
-        String strM = p295u8.b.g().m(str);
+        String strM = p296u8.b.h().m(str);
         if (!TextUtils.isEmpty(strM)) {
             map.put("If-None-Match", strM);
-            p118i1.c.L("HighSpeedListCore [header] etag:" + strM);
+            h.H("HighSpeedListCore [header] etag:" + strM);
         }
         int iIntValue = 11;
         if (!TextUtils.isEmpty(str)) {
             try {
-                iIntValue = ((Integer) p322w7.c.x(str, null, "GET", map, (p254r8.b) this.f11591d)).intValue();
+                iIntValue = ((Integer) p086fb.b.l(str, null, "GET", map, (I4.c) this.f11609d)).intValue();
             } catch (IOException e5) {
-                p118i1.c.O("HighSpeedListCore [start] IOException=" + e5);
+                h.I("HighSpeedListCore [start] IOException=" + e5);
             }
-            p118i1.c.L("HighSpeedListCore [http parse cost]:" + (System.currentTimeMillis() - jCurrentTimeMillis));
+            h.H("HighSpeedListCore [http parse cost]:" + (System.currentTimeMillis() - jCurrentTimeMillis));
         }
-        p118i1.c.O("HighSpeedListCore [start] 获取高速列表---结果=" + iIntValue);
+        h.I("HighSpeedListCore [start] 获取高速列表---结果=" + iIntValue);
         if (iIntValue != 0) {
-            p118i1.c.O("HighSpeedListCore [start] 获取高速列表失败 设为失败状态");
-            this.f11588a = -1;
+            h.I("HighSpeedListCore [start] 获取高速列表失败 设为失败状态");
+            this.f11606a = -1;
         }
         return iIntValue;
     }
 
     @Override // com.alibaba.android.arouter.facade.callback.InterceptorCallback
     public void onContinue(Postcard postcard) {
-        ((e) this.f11591d).a(postcard, this.f11588a, (NavigationCallback) this.f11589b);
+        ((e) this.f11609d).a(postcard, this.f11606a, (NavigationCallback) this.f11607b);
     }
 
     @Override // com.alibaba.android.arouter.facade.callback.InterceptorCallback
     public void onInterrupt(Throwable th) {
-        NavigationCallback navigationCallback = (NavigationCallback) this.f11589b;
+        NavigationCallback navigationCallback = (NavigationCallback) this.f11607b;
         if (navigationCallback != null) {
-            navigationCallback.onInterrupt((Postcard) this.f11590c);
+            navigationCallback.onInterrupt((Postcard) this.f11608c);
         }
-        e.f11599a.info(ILogger.defaultTag, "Navigation failed, termination by interceptor : " + th.getMessage());
+        e.f11617a.info(ILogger.defaultTag, "Navigation failed, termination by interceptor : " + th.getMessage());
     }
 
-    public b(int i10, i iVar, p101gf.a aVar, InterfaceC1972g interfaceC1972g) {
-        this.f11589b = interfaceC1972g;
-        this.f11588a = i10;
-        this.f11590c = aVar;
-        this.f11591d = iVar;
+    public b(int i7, j jVar, p144jf.a aVar, InterfaceC2154g interfaceC2154g) {
+        this.f11607b = interfaceC2154g;
+        this.f11606a = i7;
+        this.f11608c = aVar;
+        this.f11609d = jVar;
     }
 
-    public b(int i10) {
-        this.f11589b = new SparseIntArray[9];
-        this.f11590c = new ArrayList();
-        this.f11591d = new k(this);
-        this.f11588a = i10;
+    public b(int i7) {
+        this.f11607b = new SparseIntArray[9];
+        this.f11608c = new ArrayList();
+        this.f11609d = new k(this);
+        this.f11606a = i7;
     }
 
-    public b(e eVar, int i10, NavigationCallback navigationCallback, Postcard postcard) {
-        this.f11591d = eVar;
-        this.f11588a = i10;
-        this.f11589b = navigationCallback;
-        this.f11590c = postcard;
+    public b(e eVar, int i7, NavigationCallback navigationCallback, Postcard postcard) {
+        this.f11609d = eVar;
+        this.f11606a = i7;
+        this.f11607b = navigationCallback;
+        this.f11608c = postcard;
     }
 
     public b(String str, VKControlFragment vKControlFragment, WheelVKView wheelVKView) {
-        this.f11589b = str;
-        this.f11590c = vKControlFragment;
-        this.f11591d = wheelVKView;
-        List list = Ad.a.f1511a;
-        this.f11588a = 0;
+        this.f11607b = str;
+        this.f11608c = vKControlFragment;
+        this.f11609d = wheelVKView;
+        List list = Cd.a.f3790a;
+        this.f11606a = 0;
     }
 }

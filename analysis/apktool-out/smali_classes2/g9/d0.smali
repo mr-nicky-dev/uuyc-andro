@@ -1,709 +1,1999 @@
 .class public final Lg9/d0;
-.super LZd/a;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Loc/d;
+.implements LPe/a;
 
 
 # instance fields
-.field public final d:Ljava/lang/String;
-
-.field public final e:Ljava/lang/Object;
-
-.field public final f:Lhf/Z;
-
-.field public final g:Lhf/I;
-
-.field public final h:Lhf/Z;
-
-.field public final i:Lhf/I;
-
-.field public final j:Lhf/Z;
-
-.field public final k:Lhf/I;
-
-.field public final l:Lhf/Z;
-
-.field public final m:Lhf/I;
-
-.field public final n:Lhf/Z;
-
-.field public final o:Lhf/I;
-
-.field public final p:Lhf/Z;
-
-.field public q:J
+.field public final synthetic a:I
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;)V
-    .locals 4
+.method public synthetic constructor <init>(I)V
+    .locals 0
 
     .line 1
-    const-string v0, "deviceId"
+    iput p1, p0, Lg9/d0;->a:I
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
     .line 5
     .line 6
-    invoke-direct {p0}, LZd/a;-><init>()V
-
-    .line 7
-    .line 8
-    .line 9
-    iput-object p1, p0, Lg9/d0;->d:Ljava/lang/String;
-
-    .line 10
-    .line 11
-    sget-object p1, Lye/i;->a:Lye/i;
-
-    .line 12
-    .line 13
-    new-instance v0, Lg9/I;
-
-    .line 14
-    .line 15
-    const/16 v1, 0xb
-
-    .line 16
-    .line 17
-    invoke-direct {v0, v1}, Lg9/I;-><init>(I)V
-
-    .line 18
-    .line 19
-    .line 20
-    invoke-static {p1, v0}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object p1
-
-    .line 24
-    iput-object p1, p0, Lg9/d0;->e:Ljava/lang/Object;
-
-    .line 25
-    .line 26
-    const/4 p1, 0x0
-
-    .line 27
-    invoke-static {p1}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
-
-    .line 28
-    .line 29
-    .line 30
-    move-result-object v0
-
-    .line 31
-    iput-object v0, p0, Lg9/d0;->f:Lhf/Z;
-
-    .line 32
-    .line 33
-    sget-object v1, Laa/b;->a:Lye/p;
-
-    .line 34
-    .line 35
-    new-instance v1, Lhf/I;
-
-    .line 36
-    .line 37
-    invoke-direct {v1, v0}, Lhf/I;-><init>(Lhf/G;)V
-
-    .line 38
-    .line 39
-    .line 40
-    iput-object v1, p0, Lg9/d0;->g:Lhf/I;
-
-    .line 41
-    .line 42
-    invoke-static {p1}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v0
-
-    .line 46
-    iput-object v0, p0, Lg9/d0;->h:Lhf/Z;
-
-    .line 47
-    .line 48
-    new-instance v1, Lhf/I;
-
-    .line 49
-    .line 50
-    invoke-direct {v1, v0}, Lhf/I;-><init>(Lhf/G;)V
-
-    .line 51
-    .line 52
-    .line 53
-    iput-object v1, p0, Lg9/d0;->i:Lhf/I;
-
-    .line 54
-    .line 55
-    const-wide/16 v0, -0x1
-
-    .line 56
-    .line 57
-    invoke-static {v0, v1}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 58
-    .line 59
-    .line 60
-    move-result-object v2
-
-    .line 61
-    invoke-static {v2}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
-
-    .line 62
-    .line 63
-    .line 64
-    move-result-object v2
-
-    .line 65
-    iput-object v2, p0, Lg9/d0;->j:Lhf/Z;
-
-    .line 66
-    .line 67
-    new-instance v3, Lhf/I;
-
-    .line 68
-    .line 69
-    invoke-direct {v3, v2}, Lhf/I;-><init>(Lhf/G;)V
-
-    .line 70
-    .line 71
-    .line 72
-    iput-object v3, p0, Lg9/d0;->k:Lhf/I;
-
-    .line 73
-    .line 74
-    const-wide/16 v2, 0x0
-
-    .line 75
-    .line 76
-    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 77
-    .line 78
-    .line 79
-    move-result-object v2
-
-    .line 80
-    invoke-static {v2}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
-
-    .line 81
-    .line 82
-    .line 83
-    move-result-object v2
-
-    .line 84
-    iput-object v2, p0, Lg9/d0;->l:Lhf/Z;
-
-    .line 85
-    .line 86
-    new-instance v3, Lhf/I;
-
-    .line 87
-    .line 88
-    invoke-direct {v3, v2}, Lhf/I;-><init>(Lhf/G;)V
-
-    .line 89
-    .line 90
-    .line 91
-    iput-object v3, p0, Lg9/d0;->m:Lhf/I;
-
-    .line 92
-    .line 93
-    invoke-static {p1}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
-
-    .line 94
-    .line 95
-    .line 96
-    move-result-object p1
-
-    .line 97
-    iput-object p1, p0, Lg9/d0;->n:Lhf/Z;
-
-    .line 98
-    .line 99
-    new-instance v2, Lhf/I;
-
-    .line 100
-    .line 101
-    invoke-direct {v2, p1}, Lhf/I;-><init>(Lhf/G;)V
-
-    .line 102
-    .line 103
-    .line 104
-    iput-object v2, p0, Lg9/d0;->o:Lhf/I;
-
-    .line 105
-    .line 106
-    const-wide/16 v2, 0x7d0
-
-    .line 107
-    .line 108
-    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
-
-    .line 109
-    .line 110
-    .line 111
-    move-result-object p1
-
-    .line 112
-    invoke-static {p1}, Lhf/N;->c(Ljava/lang/Object;)Lhf/Z;
-
-    .line 113
-    .line 114
-    .line 115
-    move-result-object p1
-
-    .line 116
-    iput-object p1, p0, Lg9/d0;->p:Lhf/Z;
-
-    .line 117
-    .line 118
-    iput-wide v0, p0, Lg9/d0;->q:J
-
-    .line 119
-    .line 120
     return-void
 .end method
 
 
 # virtual methods
-.method public final e()V
-    .locals 5
+.method public final invoke()Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    invoke-super {p0}, LZd/a;->e()V
+    iget v0, p0, Lg9/d0;->a:I
 
     .line 2
     .line 3
-    .line 4
-    iget-object v0, p0, Lg9/d0;->e:Ljava/lang/Object;
+    packed-switch v0, :pswitch_data_0
 
+    .line 4
     .line 5
     .line 6
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
+    sget-object v0, Llg/a;->b:Lu8/a;
 
     .line 7
     .line 8
-    .line 9
-    move-result-object v0
+    if-eqz v0, :cond_0
 
+    .line 9
     .line 10
-    check-cast v0, Llc/a;
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
 
     .line 11
     .line 12
-    iget-object v0, v0, Llc/a;->a:Lyc/m;
+    check-cast v0, Lug/a;
 
     .line 13
     .line 14
-    iget-object v1, p0, Lg9/d0;->d:Ljava/lang/String;
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
 
     .line 15
     .line 16
-    invoke-virtual {v0, v1}, Lyc/m;->a(Ljava/lang/String;)Luc/p;
+    const-class v1, Lcom/remote/streamer/api/IPluginStreamer;
 
     .line 17
     .line 18
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
     .line 19
-    move-result-object v0
-
     .line 20
-    if-eqz v0, :cond_0
-
     .line 21
-    .line 22
-    invoke-virtual {v0, p0}, Luc/p;->d(Loc/d;)V
-
-    .line 23
-    .line 24
-    .line 25
-    :cond_0
-    iget-object v0, p0, LZd/a;->c:Landroidx/lifecycle/x;
-
-    .line 26
-    .line 27
-    invoke-static {v0}, Landroidx/lifecycle/S;->i(Landroidx/lifecycle/p;)Landroidx/lifecycle/q;
-
-    .line 28
-    .line 29
-    .line 30
     move-result-object v1
 
-    .line 31
-    new-instance v2, Lg9/c0;
-
-    .line 32
-    .line 33
-    const/4 v3, 0x0
-
-    .line 34
-    const/4 v4, 0x0
-
-    .line 35
-    invoke-direct {v2, p0, v4, v3}, Lg9/c0;-><init>(Lg9/d0;LCe/d;I)V
-
-    .line 36
-    .line 37
-    .line 38
-    const/4 v3, 0x3
-
-    .line 39
-    invoke-static {v1, v4, v4, v2, v3}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
-
-    .line 40
-    .line 41
-    .line 42
-    invoke-static {v0}, Landroidx/lifecycle/S;->i(Landroidx/lifecycle/p;)Landroidx/lifecycle/q;
-
-    .line 43
-    .line 44
-    .line 45
-    move-result-object v0
-
-    .line 46
-    new-instance v1, Lg9/c0;
-
-    .line 47
-    .line 48
-    const/4 v2, 0x1
-
-    .line 49
-    invoke-direct {v1, p0, v4, v2}, Lg9/c0;-><init>(Lg9/d0;LCe/d;I)V
-
-    .line 50
-    .line 51
-    .line 52
-    invoke-static {v0, v4, v4, v1, v3}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
-
-    .line 53
-    .line 54
-    .line 55
-    return-void
-.end method
-
-.method public final h()V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, Lg9/d0;->e:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    check-cast v0, Llc/a;
-
-    .line 8
-    .line 9
-    iget-object v0, v0, Llc/a;->a:Lyc/m;
-
-    .line 10
-    .line 11
-    iget-object v1, p0, Lg9/d0;->d:Ljava/lang/String;
-
-    .line 12
-    .line 13
-    invoke-virtual {v0, v1}, Lyc/m;->a(Ljava/lang/String;)Luc/p;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v0
-
-    .line 17
-    if-eqz v0, :cond_0
-
-    .line 18
-    .line 19
-    invoke-virtual {v0, p0}, Luc/p;->w(Loc/d;)V
-
-    .line 20
-    .line 21
     .line 22
-    :cond_0
-    invoke-super {p0}, LZd/a;->h()V
+    const/4 v2, 0x0
 
     .line 23
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
     .line 24
     .line 25
-    return-void
-.end method
-
-.method public final onConnectionState(Lcom/remote/streamer/controller/PeerConnectionState;Lcom/remote/streamer/controller/PeerUnavailableReason;)V
-    .locals 1
-
-    .line 1
-    const-string v0, "state"
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    const-string v0, "reason"
-
-    .line 7
-    .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 9
-    .line 10
-    .line 11
-    sget-object p2, Lcom/remote/streamer/controller/PeerConnectionState;->kPeerConnected:Lcom/remote/streamer/controller/PeerConnectionState;
-
-    .line 12
-    .line 13
-    if-ne p1, p2, :cond_0
-
-    .line 14
-    .line 15
-    sget-object p1, LYe/f;->a:LYe/a;
-
-    .line 16
-    .line 17
-    invoke-static {p1}, Lc0/c0;->c(LYe/a;)J
-
-    .line 18
-    .line 19
-    .line 20
-    move-result-wide p1
-
-    .line 21
-    iput-wide p1, p0, Lg9/d0;->q:J
-
-    .line 22
-    .line 23
-    :cond_0
-    return-void
-.end method
-
-.method public final onQosStats(Lcom/remote/streamer/StatsInfo;)V
-    .locals 8
-
-    .line 1
-    const-string v0, "statsInfo"
-
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
-    .line 4
-    .line 5
-    .line 6
-    invoke-virtual {p1}, Lcom/remote/streamer/StatsInfo;->isInvalid()Z
-
-    .line 7
-    .line 8
-    .line 9
-    move-result v0
-
-    .line 10
-    if-eqz v0, :cond_0
-
-    .line 11
-    .line 12
-    goto :goto_0
-
-    .line 13
-    :cond_0
-    iget-object v0, p0, Lg9/d0;->f:Lhf/Z;
-
-    .line 14
-    .line 15
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
-
-    .line 16
-    .line 17
-    .line 18
-    const/4 v1, 0x0
-
-    .line 19
-    invoke-virtual {v0, v1, p1}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 20
-    .line 21
-    .line 22
-    invoke-virtual {p1}, Lcom/remote/streamer/StatsInfo;->isWifiNetwork()Z
-
-    .line 23
-    .line 24
-    .line 25
-    move-result v0
-
     .line 26
-    if-nez v0, :cond_1
+    move-result-object v0
 
     .line 27
+    return-object v0
+
     .line 28
-    iget-object v0, p0, Lg9/d0;->l:Lhf/Z;
+    :cond_0
+    new-instance v0, Ljava/lang/IllegalStateException;
 
     .line 29
     .line 30
-    invoke-virtual {v0}, Lhf/Z;->getValue()Ljava/lang/Object;
+    const-string v1, "KoinApplication has not been started"
 
     .line 31
     .line 32
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
     .line 33
-    move-result-object v2
-
     .line 34
-    check-cast v2, Ljava/lang/Number;
-
     .line 35
+    throw v0
+
     .line 36
-    invoke-virtual {v2}, Ljava/lang/Number;->longValue()J
+    :pswitch_0
+    sget-object v0, Llg/a;->b:Lu8/a;
 
     .line 37
     .line 38
-    .line 39
-    move-result-wide v2
+    if-eqz v0, :cond_1
 
+    .line 39
     .line 40
-    invoke-virtual {p1}, Lcom/remote/streamer/StatsInfo;->getDefaultStreamStatsInfo()Lcom/remote/streamer/StreamStatsInfo;
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
 
     .line 41
     .line 42
-    .line 43
-    move-result-object p1
+    check-cast v0, Lug/a;
 
+    .line 43
     .line 44
-    invoke-virtual {p1}, Lcom/remote/streamer/StreamStatsInfo;->getBandWidth()D
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
 
     .line 45
     .line 46
-    .line 47
-    move-result-wide v4
+    const-class v1, Lcom/remote/streamer/api/IPluginStreamer;
 
+    .line 47
     .line 48
-    const-wide/high16 v6, 0x3fe0000000000000L    # 0.5
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
     .line 49
     .line 50
-    mul-double/2addr v4, v6
-
     .line 51
-    double-to-long v4, v4
+    move-result-object v1
 
     .line 52
-    add-long/2addr v2, v4
+    const/4 v2, 0x0
 
     .line 53
-    invoke-static {v2, v3}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
 
     .line 54
     .line 55
     .line 56
-    move-result-object p1
+    move-result-object v0
 
     .line 57
-    invoke-virtual {v0, v1, p1}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
+    return-object v0
 
     .line 58
+    :cond_1
+    new-instance v0, Ljava/lang/IllegalStateException;
+
     .line 59
     .line 60
-    :cond_1
-    :goto_0
-    return-void
-.end method
+    const-string v1, "KoinApplication has not been started"
 
-.method public final onReceiveControlData(Lac/k;)V
-    .locals 2
+    .line 61
+    .line 62
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    .line 1
-    const-string v0, "data"
+    .line 63
+    .line 64
+    .line 65
+    throw v0
 
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 66
+    :pswitch_1
+    sget-object v0, Llg/a;->b:Lu8/a;
 
-    .line 4
-    .line 5
-    .line 6
-    instance-of v0, p1, Lcom/remote/proto/ReportQosStatsNotify;
+    .line 67
+    .line 68
+    if-eqz v0, :cond_2
 
-    .line 7
-    .line 8
-    if-eqz v0, :cond_0
+    .line 69
+    .line 70
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
 
-    .line 9
-    .line 10
-    iget-object v0, p0, Lg9/d0;->n:Lhf/Z;
+    .line 71
+    .line 72
+    check-cast v0, Lug/a;
 
-    .line 11
-    .line 12
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 73
+    .line 74
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
 
-    .line 13
-    .line 14
-    .line 15
-    const/4 v1, 0x0
+    .line 75
+    .line 76
+    const-class v1, LHb/a;
 
-    .line 16
-    invoke-virtual {v0, v1, p1}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
+    .line 77
+    .line 78
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
 
-    .line 17
-    .line 18
-    .line 19
-    :cond_0
-    return-void
-.end method
+    .line 79
+    .line 80
+    .line 81
+    move-result-object v1
 
-.method public final onReceiveTextData(Lac/k;)V
-    .locals 2
+    .line 82
+    const/4 v2, 0x0
 
-    .line 1
-    const-string v0, "data"
+    .line 83
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
 
-    .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    .line 84
+    .line 85
+    .line 86
+    move-result-object v0
 
-    .line 4
-    .line 5
-    .line 6
-    instance-of v0, p1, Lcom/remote/proto/ReportQosStatsNotify;
+    .line 87
+    return-object v0
 
-    .line 7
-    .line 8
-    if-eqz v0, :cond_0
+    .line 88
+    :cond_2
+    new-instance v0, Ljava/lang/IllegalStateException;
 
-    .line 9
-    .line 10
-    iget-object v0, p0, Lg9/d0;->n:Lhf/Z;
+    .line 89
+    .line 90
+    const-string v1, "KoinApplication has not been started"
 
-    .line 11
-    .line 12
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    .line 91
+    .line 92
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
 
-    .line 13
-    .line 14
-    .line 15
-    const/4 v1, 0x0
+    .line 93
+    .line 94
+    .line 95
+    throw v0
 
-    .line 16
-    invoke-virtual {v0, v1, p1}, Lhf/Z;->m(Ljava/lang/Object;Ljava/lang/Object;)Z
+    .line 96
+    :pswitch_2
+    sget-object v0, Llg/a;->b:Lu8/a;
 
-    .line 17
-    .line 18
-    .line 19
-    :cond_0
-    return-void
+    .line 97
+    .line 98
+    if-eqz v0, :cond_3
+
+    .line 99
+    .line 100
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 101
+    .line 102
+    check-cast v0, Lug/a;
+
+    .line 103
+    .line 104
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 105
+    .line 106
+    const-class v1, Lcom/remote/streamer/api/IPluginStreamer;
+
+    .line 107
+    .line 108
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 109
+    .line 110
+    .line 111
+    move-result-object v1
+
+    .line 112
+    const/4 v2, 0x0
+
+    .line 113
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 114
+    .line 115
+    .line 116
+    move-result-object v0
+
+    .line 117
+    return-object v0
+
+    .line 118
+    :cond_3
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 119
+    .line 120
+    const-string v1, "KoinApplication has not been started"
+
+    .line 121
+    .line 122
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 123
+    .line 124
+    .line 125
+    throw v0
+
+    .line 126
+    :pswitch_3
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 127
+    .line 128
+    if-eqz v0, :cond_4
+
+    .line 129
+    .line 130
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 131
+    .line 132
+    check-cast v0, Lug/a;
+
+    .line 133
+    .line 134
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 135
+    .line 136
+    const-class v1, Lta/c;
+
+    .line 137
+    .line 138
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 139
+    .line 140
+    .line 141
+    move-result-object v1
+
+    .line 142
+    const/4 v2, 0x0
+
+    .line 143
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 144
+    .line 145
+    .line 146
+    move-result-object v0
+
+    .line 147
+    return-object v0
+
+    .line 148
+    :cond_4
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 149
+    .line 150
+    const-string v1, "KoinApplication has not been started"
+
+    .line 151
+    .line 152
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 153
+    .line 154
+    .line 155
+    throw v0
+
+    .line 156
+    :pswitch_4
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 157
+    .line 158
+    if-eqz v0, :cond_5
+
+    .line 159
+    .line 160
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 161
+    .line 162
+    check-cast v0, Lug/a;
+
+    .line 163
+    .line 164
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 165
+    .line 166
+    const-class v1, Lw8/a;
+
+    .line 167
+    .line 168
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 169
+    .line 170
+    .line 171
+    move-result-object v1
+
+    .line 172
+    const/4 v2, 0x0
+
+    .line 173
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 174
+    .line 175
+    .line 176
+    move-result-object v0
+
+    .line 177
+    return-object v0
+
+    .line 178
+    :cond_5
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 179
+    .line 180
+    const-string v1, "KoinApplication has not been started"
+
+    .line 181
+    .line 182
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 183
+    .line 184
+    .line 185
+    throw v0
+
+    .line 186
+    :pswitch_5
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 187
+    .line 188
+    if-eqz v0, :cond_6
+
+    .line 189
+    .line 190
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 191
+    .line 192
+    check-cast v0, Lug/a;
+
+    .line 193
+    .line 194
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 195
+    .line 196
+    const-class v1, LKc/a;
+
+    .line 197
+    .line 198
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 199
+    .line 200
+    .line 201
+    move-result-object v1
+
+    .line 202
+    const/4 v2, 0x0
+
+    .line 203
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 204
+    .line 205
+    .line 206
+    move-result-object v0
+
+    .line 207
+    return-object v0
+
+    .line 208
+    :cond_6
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 209
+    .line 210
+    const-string v1, "KoinApplication has not been started"
+
+    .line 211
+    .line 212
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 213
+    .line 214
+    .line 215
+    throw v0
+
+    .line 216
+    :pswitch_6
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 217
+    .line 218
+    if-eqz v0, :cond_7
+
+    .line 219
+    .line 220
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 221
+    .line 222
+    check-cast v0, Lug/a;
+
+    .line 223
+    .line 224
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 225
+    .line 226
+    const-class v1, Lta/c;
+
+    .line 227
+    .line 228
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 229
+    .line 230
+    .line 231
+    move-result-object v1
+
+    .line 232
+    const/4 v2, 0x0
+
+    .line 233
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 234
+    .line 235
+    .line 236
+    move-result-object v0
+
+    .line 237
+    return-object v0
+
+    .line 238
+    :cond_7
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 239
+    .line 240
+    const-string v1, "KoinApplication has not been started"
+
+    .line 241
+    .line 242
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 243
+    .line 244
+    .line 245
+    throw v0
+
+    .line 246
+    :pswitch_7
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 247
+    .line 248
+    if-eqz v0, :cond_8
+
+    .line 249
+    .line 250
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 251
+    .line 252
+    check-cast v0, Lug/a;
+
+    .line 253
+    .line 254
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 255
+    .line 256
+    const-class v1, Lka/l;
+
+    .line 257
+    .line 258
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 259
+    .line 260
+    .line 261
+    move-result-object v1
+
+    .line 262
+    const/4 v2, 0x0
+
+    .line 263
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 264
+    .line 265
+    .line 266
+    move-result-object v0
+
+    .line 267
+    return-object v0
+
+    .line 268
+    :cond_8
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 269
+    .line 270
+    const-string v1, "KoinApplication has not been started"
+
+    .line 271
+    .line 272
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 273
+    .line 274
+    .line 275
+    throw v0
+
+    .line 276
+    :pswitch_8
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 277
+    .line 278
+    if-eqz v0, :cond_9
+
+    .line 279
+    .line 280
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 281
+    .line 282
+    check-cast v0, Lug/a;
+
+    .line 283
+    .line 284
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 285
+    .line 286
+    const-class v1, Lw8/a;
+
+    .line 287
+    .line 288
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 289
+    .line 290
+    .line 291
+    move-result-object v1
+
+    .line 292
+    const/4 v2, 0x0
+
+    .line 293
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 294
+    .line 295
+    .line 296
+    move-result-object v0
+
+    .line 297
+    return-object v0
+
+    .line 298
+    :cond_9
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 299
+    .line 300
+    const-string v1, "KoinApplication has not been started"
+
+    .line 301
+    .line 302
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 303
+    .line 304
+    .line 305
+    throw v0
+
+    .line 306
+    :pswitch_9
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 307
+    .line 308
+    if-eqz v0, :cond_a
+
+    .line 309
+    .line 310
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 311
+    .line 312
+    check-cast v0, Lug/a;
+
+    .line 313
+    .line 314
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 315
+    .line 316
+    const-class v1, Lnc/a;
+
+    .line 317
+    .line 318
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 319
+    .line 320
+    .line 321
+    move-result-object v1
+
+    .line 322
+    const/4 v2, 0x0
+
+    .line 323
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 324
+    .line 325
+    .line 326
+    move-result-object v0
+
+    .line 327
+    return-object v0
+
+    .line 328
+    :cond_a
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 329
+    .line 330
+    const-string v1, "KoinApplication has not been started"
+
+    .line 331
+    .line 332
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 333
+    .line 334
+    .line 335
+    throw v0
+
+    .line 336
+    :pswitch_a
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 337
+    .line 338
+    if-eqz v0, :cond_b
+
+    .line 339
+    .line 340
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 341
+    .line 342
+    check-cast v0, Lug/a;
+
+    .line 343
+    .line 344
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 345
+    .line 346
+    const-class v1, Lnc/a;
+
+    .line 347
+    .line 348
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 349
+    .line 350
+    .line 351
+    move-result-object v1
+
+    .line 352
+    const/4 v2, 0x0
+
+    .line 353
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 354
+    .line 355
+    .line 356
+    move-result-object v0
+
+    .line 357
+    return-object v0
+
+    .line 358
+    :cond_b
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 359
+    .line 360
+    const-string v1, "KoinApplication has not been started"
+
+    .line 361
+    .line 362
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 363
+    .line 364
+    .line 365
+    throw v0
+
+    .line 366
+    :pswitch_b
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 367
+    .line 368
+    if-eqz v0, :cond_c
+
+    .line 369
+    .line 370
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 371
+    .line 372
+    check-cast v0, Lug/a;
+
+    .line 373
+    .line 374
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 375
+    .line 376
+    const-class v1, Lw8/a;
+
+    .line 377
+    .line 378
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 379
+    .line 380
+    .line 381
+    move-result-object v1
+
+    .line 382
+    const/4 v2, 0x0
+
+    .line 383
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 384
+    .line 385
+    .line 386
+    move-result-object v0
+
+    .line 387
+    return-object v0
+
+    .line 388
+    :cond_c
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 389
+    .line 390
+    const-string v1, "KoinApplication has not been started"
+
+    .line 391
+    .line 392
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 393
+    .line 394
+    .line 395
+    throw v0
+
+    .line 396
+    :pswitch_c
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 397
+    .line 398
+    if-eqz v0, :cond_d
+
+    .line 399
+    .line 400
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 401
+    .line 402
+    check-cast v0, Lug/a;
+
+    .line 403
+    .line 404
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 405
+    .line 406
+    const-class v1, Lnc/a;
+
+    .line 407
+    .line 408
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 409
+    .line 410
+    .line 411
+    move-result-object v1
+
+    .line 412
+    const/4 v2, 0x0
+
+    .line 413
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 414
+    .line 415
+    .line 416
+    move-result-object v0
+
+    .line 417
+    return-object v0
+
+    .line 418
+    :cond_d
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 419
+    .line 420
+    const-string v1, "KoinApplication has not been started"
+
+    .line 421
+    .line 422
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 423
+    .line 424
+    .line 425
+    throw v0
+
+    .line 426
+    :pswitch_d
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 427
+    .line 428
+    if-eqz v0, :cond_e
+
+    .line 429
+    .line 430
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 431
+    .line 432
+    check-cast v0, Lug/a;
+
+    .line 433
+    .line 434
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 435
+    .line 436
+    const-class v1, Lnc/a;
+
+    .line 437
+    .line 438
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 439
+    .line 440
+    .line 441
+    move-result-object v1
+
+    .line 442
+    const/4 v2, 0x0
+
+    .line 443
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 444
+    .line 445
+    .line 446
+    move-result-object v0
+
+    .line 447
+    return-object v0
+
+    .line 448
+    :cond_e
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 449
+    .line 450
+    const-string v1, "KoinApplication has not been started"
+
+    .line 451
+    .line 452
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 453
+    .line 454
+    .line 455
+    throw v0
+
+    .line 456
+    :pswitch_e
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 457
+    .line 458
+    if-eqz v0, :cond_f
+
+    .line 459
+    .line 460
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 461
+    .line 462
+    check-cast v0, Lug/a;
+
+    .line 463
+    .line 464
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 465
+    .line 466
+    const-class v1, Llb/a;
+
+    .line 467
+    .line 468
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 469
+    .line 470
+    .line 471
+    move-result-object v1
+
+    .line 472
+    const/4 v2, 0x0
+
+    .line 473
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 474
+    .line 475
+    .line 476
+    move-result-object v0
+
+    .line 477
+    return-object v0
+
+    .line 478
+    :cond_f
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 479
+    .line 480
+    const-string v1, "KoinApplication has not been started"
+
+    .line 481
+    .line 482
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 483
+    .line 484
+    .line 485
+    throw v0
+
+    .line 486
+    :pswitch_f
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 487
+    .line 488
+    if-eqz v0, :cond_10
+
+    .line 489
+    .line 490
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 491
+    .line 492
+    check-cast v0, Lug/a;
+
+    .line 493
+    .line 494
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 495
+    .line 496
+    const-class v1, LHb/a;
+
+    .line 497
+    .line 498
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 499
+    .line 500
+    .line 501
+    move-result-object v1
+
+    .line 502
+    const/4 v2, 0x0
+
+    .line 503
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 504
+    .line 505
+    .line 506
+    move-result-object v0
+
+    .line 507
+    return-object v0
+
+    .line 508
+    :cond_10
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 509
+    .line 510
+    const-string v1, "KoinApplication has not been started"
+
+    .line 511
+    .line 512
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 513
+    .line 514
+    .line 515
+    throw v0
+
+    .line 516
+    :pswitch_10
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 517
+    .line 518
+    if-eqz v0, :cond_11
+
+    .line 519
+    .line 520
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 521
+    .line 522
+    check-cast v0, Lug/a;
+
+    .line 523
+    .line 524
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 525
+    .line 526
+    const-class v1, Lcom/remote/streamer/api/IPluginStreamer;
+
+    .line 527
+    .line 528
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 529
+    .line 530
+    .line 531
+    move-result-object v1
+
+    .line 532
+    const/4 v2, 0x0
+
+    .line 533
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 534
+    .line 535
+    .line 536
+    move-result-object v0
+
+    .line 537
+    return-object v0
+
+    .line 538
+    :cond_11
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 539
+    .line 540
+    const-string v1, "KoinApplication has not been started"
+
+    .line 541
+    .line 542
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 543
+    .line 544
+    .line 545
+    throw v0
+
+    .line 546
+    :pswitch_11
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 547
+    .line 548
+    if-eqz v0, :cond_12
+
+    .line 549
+    .line 550
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 551
+    .line 552
+    check-cast v0, Lug/a;
+
+    .line 553
+    .line 554
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 555
+    .line 556
+    const-class v1, Lw8/a;
+
+    .line 557
+    .line 558
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 559
+    .line 560
+    .line 561
+    move-result-object v1
+
+    .line 562
+    const/4 v2, 0x0
+
+    .line 563
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 564
+    .line 565
+    .line 566
+    move-result-object v0
+
+    .line 567
+    return-object v0
+
+    .line 568
+    :cond_12
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 569
+    .line 570
+    const-string v1, "KoinApplication has not been started"
+
+    .line 571
+    .line 572
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 573
+    .line 574
+    .line 575
+    throw v0
+
+    .line 576
+    :pswitch_12
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 577
+    .line 578
+    if-eqz v0, :cond_13
+
+    .line 579
+    .line 580
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 581
+    .line 582
+    check-cast v0, Lug/a;
+
+    .line 583
+    .line 584
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 585
+    .line 586
+    const-class v1, LKc/a;
+
+    .line 587
+    .line 588
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 589
+    .line 590
+    .line 591
+    move-result-object v1
+
+    .line 592
+    const/4 v2, 0x0
+
+    .line 593
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 594
+    .line 595
+    .line 596
+    move-result-object v0
+
+    .line 597
+    return-object v0
+
+    .line 598
+    :cond_13
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 599
+    .line 600
+    const-string v1, "KoinApplication has not been started"
+
+    .line 601
+    .line 602
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 603
+    .line 604
+    .line 605
+    throw v0
+
+    .line 606
+    :pswitch_13
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 607
+    .line 608
+    if-eqz v0, :cond_14
+
+    .line 609
+    .line 610
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 611
+    .line 612
+    check-cast v0, Lug/a;
+
+    .line 613
+    .line 614
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 615
+    .line 616
+    const-class v1, Lta/c;
+
+    .line 617
+    .line 618
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 619
+    .line 620
+    .line 621
+    move-result-object v1
+
+    .line 622
+    const/4 v2, 0x0
+
+    .line 623
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 624
+    .line 625
+    .line 626
+    move-result-object v0
+
+    .line 627
+    return-object v0
+
+    .line 628
+    :cond_14
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 629
+    .line 630
+    const-string v1, "KoinApplication has not been started"
+
+    .line 631
+    .line 632
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 633
+    .line 634
+    .line 635
+    throw v0
+
+    .line 636
+    :pswitch_14
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 637
+    .line 638
+    if-eqz v0, :cond_15
+
+    .line 639
+    .line 640
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 641
+    .line 642
+    check-cast v0, Lug/a;
+
+    .line 643
+    .line 644
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 645
+    .line 646
+    const-class v1, LV9/h;
+
+    .line 647
+    .line 648
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 649
+    .line 650
+    .line 651
+    move-result-object v1
+
+    .line 652
+    const/4 v2, 0x0
+
+    .line 653
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 654
+    .line 655
+    .line 656
+    move-result-object v0
+
+    .line 657
+    return-object v0
+
+    .line 658
+    :cond_15
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 659
+    .line 660
+    const-string v1, "KoinApplication has not been started"
+
+    .line 661
+    .line 662
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 663
+    .line 664
+    .line 665
+    throw v0
+
+    .line 666
+    :pswitch_15
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 667
+    .line 668
+    if-eqz v0, :cond_16
+
+    .line 669
+    .line 670
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 671
+    .line 672
+    check-cast v0, Lug/a;
+
+    .line 673
+    .line 674
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 675
+    .line 676
+    const-class v1, Lka/l;
+
+    .line 677
+    .line 678
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 679
+    .line 680
+    .line 681
+    move-result-object v1
+
+    .line 682
+    const/4 v2, 0x0
+
+    .line 683
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 684
+    .line 685
+    .line 686
+    move-result-object v0
+
+    .line 687
+    return-object v0
+
+    .line 688
+    :cond_16
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 689
+    .line 690
+    const-string v1, "KoinApplication has not been started"
+
+    .line 691
+    .line 692
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 693
+    .line 694
+    .line 695
+    throw v0
+
+    .line 696
+    :pswitch_16
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 697
+    .line 698
+    if-eqz v0, :cond_17
+
+    .line 699
+    .line 700
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 701
+    .line 702
+    check-cast v0, Lug/a;
+
+    .line 703
+    .line 704
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 705
+    .line 706
+    const-class v1, Lnc/a;
+
+    .line 707
+    .line 708
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 709
+    .line 710
+    .line 711
+    move-result-object v1
+
+    .line 712
+    const/4 v2, 0x0
+
+    .line 713
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 714
+    .line 715
+    .line 716
+    move-result-object v0
+
+    .line 717
+    return-object v0
+
+    .line 718
+    :cond_17
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 719
+    .line 720
+    const-string v1, "KoinApplication has not been started"
+
+    .line 721
+    .line 722
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 723
+    .line 724
+    .line 725
+    throw v0
+
+    .line 726
+    :pswitch_17
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 727
+    .line 728
+    if-eqz v0, :cond_18
+
+    .line 729
+    .line 730
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 731
+    .line 732
+    check-cast v0, Lug/a;
+
+    .line 733
+    .line 734
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 735
+    .line 736
+    const-class v1, Lw8/a;
+
+    .line 737
+    .line 738
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 739
+    .line 740
+    .line 741
+    move-result-object v1
+
+    .line 742
+    const/4 v2, 0x0
+
+    .line 743
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 744
+    .line 745
+    .line 746
+    move-result-object v0
+
+    .line 747
+    return-object v0
+
+    .line 748
+    :cond_18
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 749
+    .line 750
+    const-string v1, "KoinApplication has not been started"
+
+    .line 751
+    .line 752
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 753
+    .line 754
+    .line 755
+    throw v0
+
+    .line 756
+    :pswitch_18
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 757
+    .line 758
+    if-eqz v0, :cond_19
+
+    .line 759
+    .line 760
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 761
+    .line 762
+    check-cast v0, Lug/a;
+
+    .line 763
+    .line 764
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 765
+    .line 766
+    const-class v1, Lnc/a;
+
+    .line 767
+    .line 768
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 769
+    .line 770
+    .line 771
+    move-result-object v1
+
+    .line 772
+    const/4 v2, 0x0
+
+    .line 773
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 774
+    .line 775
+    .line 776
+    move-result-object v0
+
+    .line 777
+    return-object v0
+
+    .line 778
+    :cond_19
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 779
+    .line 780
+    const-string v1, "KoinApplication has not been started"
+
+    .line 781
+    .line 782
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 783
+    .line 784
+    .line 785
+    throw v0
+
+    .line 786
+    :pswitch_19
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 787
+    .line 788
+    if-eqz v0, :cond_1a
+
+    .line 789
+    .line 790
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 791
+    .line 792
+    check-cast v0, Lug/a;
+
+    .line 793
+    .line 794
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 795
+    .line 796
+    const-class v1, LK8/a;
+
+    .line 797
+    .line 798
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 799
+    .line 800
+    .line 801
+    move-result-object v1
+
+    .line 802
+    const/4 v2, 0x0
+
+    .line 803
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 804
+    .line 805
+    .line 806
+    move-result-object v0
+
+    .line 807
+    return-object v0
+
+    .line 808
+    :cond_1a
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 809
+    .line 810
+    const-string v1, "KoinApplication has not been started"
+
+    .line 811
+    .line 812
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 813
+    .line 814
+    .line 815
+    throw v0
+
+    .line 816
+    :pswitch_1a
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 817
+    .line 818
+    if-eqz v0, :cond_1b
+
+    .line 819
+    .line 820
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 821
+    .line 822
+    check-cast v0, Lug/a;
+
+    .line 823
+    .line 824
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 825
+    .line 826
+    const-class v1, Lnc/a;
+
+    .line 827
+    .line 828
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 829
+    .line 830
+    .line 831
+    move-result-object v1
+
+    .line 832
+    const/4 v2, 0x0
+
+    .line 833
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 834
+    .line 835
+    .line 836
+    move-result-object v0
+
+    .line 837
+    return-object v0
+
+    .line 838
+    :cond_1b
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 839
+    .line 840
+    const-string v1, "KoinApplication has not been started"
+
+    .line 841
+    .line 842
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 843
+    .line 844
+    .line 845
+    throw v0
+
+    .line 846
+    :pswitch_1b
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 847
+    .line 848
+    if-eqz v0, :cond_1c
+
+    .line 849
+    .line 850
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 851
+    .line 852
+    check-cast v0, Lug/a;
+
+    .line 853
+    .line 854
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 855
+    .line 856
+    const-class v1, Lka/l;
+
+    .line 857
+    .line 858
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 859
+    .line 860
+    .line 861
+    move-result-object v1
+
+    .line 862
+    const/4 v2, 0x0
+
+    .line 863
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 864
+    .line 865
+    .line 866
+    move-result-object v0
+
+    .line 867
+    return-object v0
+
+    .line 868
+    :cond_1c
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 869
+    .line 870
+    const-string v1, "KoinApplication has not been started"
+
+    .line 871
+    .line 872
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 873
+    .line 874
+    .line 875
+    throw v0
+
+    .line 876
+    :pswitch_1c
+    sget-object v0, Llg/a;->b:Lu8/a;
+
+    .line 877
+    .line 878
+    if-eqz v0, :cond_1d
+
+    .line 879
+    .line 880
+    iget-object v0, v0, Lu8/a;->d:Ljava/lang/Object;
+
+    .line 881
+    .line 882
+    check-cast v0, Lug/a;
+
+    .line 883
+    .line 884
+    iget-object v0, v0, Lug/a;->d:Lwg/a;
+
+    .line 885
+    .line 886
+    const-class v1, Lnc/a;
+
+    .line 887
+    .line 888
+    invoke-static {v1}, LQe/w;->a(Ljava/lang/Class;)LQe/e;
+
+    .line 889
+    .line 890
+    .line 891
+    move-result-object v1
+
+    .line 892
+    const/4 v2, 0x0
+
+    .line 893
+    invoke-virtual {v0, v1, v2, v2}, Lwg/a;->c(LQe/e;Lsg/a;Ltg/a;)Ljava/lang/Object;
+
+    .line 894
+    .line 895
+    .line 896
+    move-result-object v0
+
+    .line 897
+    return-object v0
+
+    .line 898
+    :cond_1d
+    new-instance v0, Ljava/lang/IllegalStateException;
+
+    .line 899
+    .line 900
+    const-string v1, "KoinApplication has not been started"
+
+    .line 901
+    .line 902
+    invoke-direct {v0, v1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 903
+    .line 904
+    .line 905
+    throw v0
+
+    .line 906
+    nop
+
+    .line 907
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_1c
+        :pswitch_1b
+        :pswitch_1a
+        :pswitch_19
+        :pswitch_18
+        :pswitch_17
+        :pswitch_16
+        :pswitch_15
+        :pswitch_14
+        :pswitch_13
+        :pswitch_12
+        :pswitch_11
+        :pswitch_10
+        :pswitch_f
+        :pswitch_e
+        :pswitch_d
+        :pswitch_c
+        :pswitch_b
+        :pswitch_a
+        :pswitch_9
+        :pswitch_8
+        :pswitch_7
+        :pswitch_6
+        :pswitch_5
+        :pswitch_4
+        :pswitch_3
+        :pswitch_2
+        :pswitch_1
+        :pswitch_0
+    .end packed-switch
 .end method

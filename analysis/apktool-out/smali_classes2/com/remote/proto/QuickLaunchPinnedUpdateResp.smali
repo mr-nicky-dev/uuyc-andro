@@ -1,6 +1,6 @@
 .class public final Lcom/remote/proto/QuickLaunchPinnedUpdateResp;
 .super Lcom/remote/proto/RecvRpcResponse;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final b(Lbc/k6;)V
+.method public final b(Ldc/k6;)V
     .locals 1
 
     .line 1
@@ -43,12 +43,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object p1, p1, Lbc/k6;->D:Lbc/q5;
+    iget-object p1, p1, Ldc/k6;->D:Ldc/q5;
 
     .line 7
     .line 8
@@ -56,7 +56,7 @@
 
     .line 9
     .line 10
-    iget v0, p1, Lbc/q5;->d:I
+    iget v0, p1, Ldc/q5;->d:I
 
     .line 11
     .line 12
@@ -64,7 +64,7 @@
 
     .line 13
     .line 14
-    iget-object p1, p1, Lbc/q5;->e:Ljava/lang/String;
+    iget-object p1, p1, Ldc/q5;->e:Ljava/lang/String;
 
     .line 15
     .line 16

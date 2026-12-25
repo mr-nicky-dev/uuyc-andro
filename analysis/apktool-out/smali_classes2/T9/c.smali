@@ -1,221 +1,442 @@
 .class public final LT9/c;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/j;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LPe/f;
 
 
 # instance fields
-.field public final a:Ljava/lang/String;
+.field public final synthetic a:I
 
-.field public final b:Lkc/j;
+.field public final synthetic b:F
+
+.field public synthetic c:Ljava/lang/Object;
+
+.field public final synthetic d:Ljava/lang/Object;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Lkc/j;)V
+.method public constructor <init>(LO8/G;Landroid/graphics/Bitmap;FLEe/e;)V
     .locals 1
 
+    const/4 v0, 0x0
+
+    iput v0, p0, LT9/c;->a:I
+
     .line 1
-    const-string v0, "deviceId"
+    iput-object p1, p0, LT9/c;->c:Ljava/lang/Object;
+
+    iput-object p2, p0, LT9/c;->d:Ljava/lang/Object;
+
+    iput p3, p0, LT9/c;->b:F
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p4}, LGe/j;-><init>(ILEe/e;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(LQe/s;FLEe/e;)V
+    .locals 1
+
+    const/4 v0, 0x1
+
+    iput v0, p0, LT9/c;->a:I
 
     .line 2
-    .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    iput-object p1, p0, LT9/c;->d:Ljava/lang/Object;
 
-    .line 4
-    .line 5
-    .line 6
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    iput p2, p0, LT9/c;->b:F
 
-    .line 7
-    .line 8
-    .line 9
-    iput-object p1, p0, LT9/c;->a:Ljava/lang/String;
+    const/4 p1, 0x2
 
-    .line 10
-    .line 11
-    iput-object p2, p0, LT9/c;->b:Lkc/j;
+    invoke-direct {p0, p1, p3}, LGe/j;-><init>(ILEe/e;)V
 
-    .line 12
-    .line 13
     return-void
 .end method
 
 
 # virtual methods
-.method public final equals(Ljava/lang/Object;)Z
-    .locals 4
+.method public final create(Ljava/lang/Object;LEe/e;)LEe/e;
+    .locals 3
 
     .line 1
-    const/4 v0, 0x1
+    iget v0, p0, LT9/c;->a:I
 
     .line 2
-    if-ne p0, p1, :cond_0
-
     .line 3
+    packed-switch v0, :pswitch_data_0
+
     .line 4
-    return v0
-
     .line 5
-    :cond_0
-    instance-of v1, p1, LT9/c;
-
     .line 6
-    .line 7
-    const/4 v2, 0x0
+    new-instance v0, LT9/c;
 
+    .line 7
     .line 8
-    if-nez v1, :cond_1
+    iget-object v1, p0, LT9/c;->d:Ljava/lang/Object;
 
     .line 9
     .line 10
-    return v2
+    check-cast v1, LQe/s;
 
     .line 11
-    :cond_1
+    .line 12
+    iget v2, p0, LT9/c;->b:F
+
+    .line 13
+    .line 14
+    invoke-direct {v0, v1, v2, p2}, LT9/c;-><init>(LQe/s;FLEe/e;)V
+
+    .line 15
+    .line 16
+    .line 17
+    iput-object p1, v0, LT9/c;->c:Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    return-object v0
+
+    .line 20
+    :pswitch_0
+    new-instance p1, LT9/c;
+
+    .line 21
+    .line 22
+    iget-object v0, p0, LT9/c;->c:Ljava/lang/Object;
+
+    .line 23
+    .line 24
+    check-cast v0, LO8/G;
+
+    .line 25
+    .line 26
+    iget-object v1, p0, LT9/c;->d:Ljava/lang/Object;
+
+    .line 27
+    .line 28
+    check-cast v1, Landroid/graphics/Bitmap;
+
+    .line 29
+    .line 30
+    iget v2, p0, LT9/c;->b:F
+
+    .line 31
+    .line 32
+    invoke-direct {p1, v0, v1, v2, p2}, LT9/c;-><init>(LO8/G;Landroid/graphics/Bitmap;FLEe/e;)V
+
+    .line 33
+    .line 34
+    .line 35
+    return-object p1
+
+    .line 36
+    nop
+
+    .line 37
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, LT9/c;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    check-cast p1, Le0/h0;
+
+    .line 7
+    .line 8
+    check-cast p2, LEe/e;
+
+    .line 9
+    .line 10
+    invoke-virtual {p0, p1, p2}, LT9/c;->create(Ljava/lang/Object;LEe/e;)LEe/e;
+
+    .line 11
+    .line 12
+    .line 13
+    move-result-object p1
+
+    .line 14
     check-cast p1, LT9/c;
 
-    .line 12
-    .line 13
-    iget-object v1, p0, LT9/c;->a:Ljava/lang/String;
-
-    .line 14
     .line 15
-    iget-object v3, p1, LT9/c;->a:Ljava/lang/String;
-
     .line 16
-    .line 17
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    sget-object p2, LAe/C;->a:LAe/C;
 
-    .line 18
-    .line 19
-    .line 20
-    move-result v1
-
-    .line 21
-    if-nez v1, :cond_2
-
-    .line 22
-    .line 23
-    return v2
-
-    .line 24
-    :cond_2
-    iget-object v1, p0, LT9/c;->b:Lkc/j;
-
-    .line 25
-    .line 26
-    iget-object p1, p1, LT9/c;->b:Lkc/j;
-
-    .line 27
-    .line 28
-    if-eq v1, p1, :cond_3
-
-    .line 29
-    .line 30
-    return v2
-
-    .line 31
-    :cond_3
-    return v0
-.end method
-
-.method public final hashCode()I
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, LT9/c;->a:Ljava/lang/String;
-
-    .line 2
-    .line 3
-    invoke-virtual {v0}, Ljava/lang/String;->hashCode()I
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    mul-int/lit8 v0, v0, 0x1f
-
-    .line 8
-    .line 9
-    iget-object v1, p0, LT9/c;->b:Lkc/j;
-
-    .line 10
-    .line 11
-    invoke-virtual {v1}, Ljava/lang/Object;->hashCode()I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v1
-
-    .line 15
-    add-int/2addr v1, v0
-
-    .line 16
-    return v1
-.end method
-
-.method public final toString()Ljava/lang/String;
-    .locals 2
-
-    .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
-
-    .line 2
-    .line 3
-    const-string v1, "Key(deviceId="
-
-    .line 4
-    .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
-    .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, LT9/c;->a:Ljava/lang/String;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 11
-    .line 12
-    .line 13
-    const-string v1, ", scene="
-
-    .line 14
-    .line 15
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    .line 16
     .line 17
     .line 18
-    iget-object v1, p0, LT9/c;->b:Lkc/j;
+    invoke-virtual {p1, p2}, LT9/c;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 19
     .line 20
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
-
     .line 21
+    return-object p2
+
+    .line 22
+    :pswitch_0
+    check-cast p1, Lgf/B;
+
+    .line 23
+    .line 24
+    check-cast p2, LEe/e;
+
+    .line 25
+    .line 26
+    invoke-virtual {p0, p1, p2}, LT9/c;->create(Ljava/lang/Object;LEe/e;)LEe/e;
+
+    .line 27
+    .line 28
+    .line 29
+    move-result-object p1
+
+    .line 30
+    check-cast p1, LT9/c;
+
+    .line 31
+    .line 32
+    sget-object p2, LAe/C;->a:LAe/C;
+
+    .line 33
+    .line 34
+    invoke-virtual {p1, p2}, LT9/c;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 35
+    .line 36
+    .line 37
+    return-object p2
+
+    .line 38
+    nop
+
+    .line 39
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 7
+
+    .line 1
+    iget v0, p0, LT9/c;->a:I
+
+    .line 2
+    .line 3
+    sget-object v1, LAe/C;->a:LAe/C;
+
+    .line 4
+    .line 5
+    iget v2, p0, LT9/c;->b:F
+
+    .line 6
+    .line 7
+    iget-object v3, p0, LT9/c;->d:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    packed-switch v0, :pswitch_data_0
+
+    .line 10
+    .line 11
+    .line 12
+    sget-object v0, LFe/a;->a:LFe/a;
+
+    .line 13
+    .line 14
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 15
+    .line 16
+    .line 17
+    iget-object p1, p0, LT9/c;->c:Ljava/lang/Object;
+
+    .line 18
+    .line 19
+    check-cast p1, Le0/h0;
+
+    .line 20
+    .line 21
+    check-cast v3, LQe/s;
+
     .line 22
     .line 23
-    const-string v1, ")"
+    invoke-interface {p1, v2}, Le0/h0;->a(F)F
 
     .line 24
     .line 25
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
     .line 26
-    .line 27
-    .line 28
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result p1
 
+    .line 27
+    iput p1, v3, LQe/s;->a:F
+
+    .line 28
     .line 29
+    return-object v1
+
     .line 30
+    :pswitch_0
+    sget-object v0, LFe/a;->a:LFe/a;
+
     .line 31
+    .line 32
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 33
+    .line 34
+    .line 35
+    iget-object p1, p0, LT9/c;->c:Ljava/lang/Object;
+
+    .line 36
+    .line 37
+    check-cast p1, LO8/G;
+
+    .line 38
+    .line 39
+    iget-object v0, p1, LO8/G;->k:Landroidx/appcompat/widget/AppCompatImageView;
+
+    .line 40
+    .line 41
+    const-string v4, "wallpaperIv"
+
+    .line 42
+    .line 43
+    invoke-static {v0, v4}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 44
+    .line 45
+    .line 46
+    invoke-static {v0}, Lda/o;->A(Landroid/view/View;)V
+
+    .line 47
+    .line 48
+    .line 49
+    iget-object v0, p1, LO8/G;->k:Landroidx/appcompat/widget/AppCompatImageView;
+
+    .line 50
+    .line 51
+    check-cast v3, Landroid/graphics/Bitmap;
+
+    .line 52
+    .line 53
+    invoke-virtual {v0, v3}, Landroidx/appcompat/widget/AppCompatImageView;->setImageBitmap(Landroid/graphics/Bitmap;)V
+
+    .line 54
+    .line 55
+    .line 56
+    float-to-double v3, v2
+
+    .line 57
+    const-wide v5, 0x3ffc72b020c49ba6L    # 1.778
+
+    .line 58
+    .line 59
+    .line 60
+    .line 61
+    .line 62
+    cmpl-double v0, v3, v5
+
+    .line 63
+    .line 64
+    if-lez v0, :cond_0
+
+    .line 65
+    .line 66
+    iget-object v0, p1, LO8/G;->k:Landroidx/appcompat/widget/AppCompatImageView;
+
+    .line 67
+    .line 68
+    invoke-virtual {v0}, Landroid/widget/ImageView;->getScaleType()Landroid/widget/ImageView$ScaleType;
+
+    .line 69
+    .line 70
+    .line 71
     move-result-object v0
 
-    .line 32
-    return-object v0
+    .line 72
+    sget-object v3, Landroid/widget/ImageView$ScaleType;->CENTER_CROP:Landroid/widget/ImageView$ScaleType;
+
+    .line 73
+    .line 74
+    if-eq v0, v3, :cond_0
+
+    .line 75
+    .line 76
+    iget-object p1, p1, LO8/G;->k:Landroidx/appcompat/widget/AppCompatImageView;
+
+    .line 77
+    .line 78
+    invoke-virtual {p1, v3}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
+
+    .line 79
+    .line 80
+    .line 81
+    goto :goto_0
+
+    .line 82
+    :cond_0
+    float-to-double v2, v2
+
+    .line 83
+    cmpg-double v0, v2, v5
+
+    .line 84
+    .line 85
+    if-gtz v0, :cond_1
+
+    .line 86
+    .line 87
+    iget-object v0, p1, LO8/G;->k:Landroidx/appcompat/widget/AppCompatImageView;
+
+    .line 88
+    .line 89
+    invoke-virtual {v0}, Landroid/widget/ImageView;->getScaleType()Landroid/widget/ImageView$ScaleType;
+
+    .line 90
+    .line 91
+    .line 92
+    move-result-object v0
+
+    .line 93
+    sget-object v2, Landroid/widget/ImageView$ScaleType;->FIT_CENTER:Landroid/widget/ImageView$ScaleType;
+
+    .line 94
+    .line 95
+    if-eq v0, v2, :cond_1
+
+    .line 96
+    .line 97
+    iget-object p1, p1, LO8/G;->k:Landroidx/appcompat/widget/AppCompatImageView;
+
+    .line 98
+    .line 99
+    invoke-virtual {p1, v2}, Landroid/widget/ImageView;->setScaleType(Landroid/widget/ImageView$ScaleType;)V
+
+    .line 100
+    .line 101
+    .line 102
+    :cond_1
+    :goto_0
+    return-object v1
+
+    .line 103
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
 .end method

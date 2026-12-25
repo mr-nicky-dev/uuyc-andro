@@ -4,33 +4,33 @@ import android.os.Bundle;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class he extends hg {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private a f31463a;
+    private a f30681a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private final Map<String, String> f457a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final a f31464a = new a("get");
+        public static final a f30682a = new a("get");
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final a f31465b = new a("set");
+        public static final a f30683b = new a("set");
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public static final a f31466c = new a("result");
+        public static final a f30684c = new a("result");
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public static final a f31467d = new a("error");
+        public static final a f30685d = new a("error");
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public static final a f31468e = new a(com.heytap.mcssdk.constant.b.f25295y);
+        public static final a f30686e = new a(com.heytap.mcssdk.constant.b.f24528y);
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private String f458a;
@@ -44,23 +44,23 @@ public class he extends hg {
                 return null;
             }
             String lowerCase = str.toLowerCase();
-            a aVar = f31464a;
+            a aVar = f30682a;
             if (aVar.toString().equals(lowerCase)) {
                 return aVar;
             }
-            a aVar2 = f31465b;
+            a aVar2 = f30683b;
             if (aVar2.toString().equals(lowerCase)) {
                 return aVar2;
             }
-            a aVar3 = f31467d;
+            a aVar3 = f30685d;
             if (aVar3.toString().equals(lowerCase)) {
                 return aVar3;
             }
-            a aVar4 = f31466c;
+            a aVar4 = f30684c;
             if (aVar4.toString().equals(lowerCase)) {
                 return aVar4;
             }
-            a aVar5 = f31468e;
+            a aVar5 = f30686e;
             if (aVar5.toString().equals(lowerCase)) {
                 return aVar5;
             }
@@ -73,7 +73,7 @@ public class he extends hg {
     }
 
     public he() {
-        this.f31463a = a.f31464a;
+        this.f30681a = a.f30682a;
         this.f457a = new HashMap();
     }
 
@@ -86,31 +86,31 @@ public class he extends hg {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public a m554a() {
-        return this.f31463a;
+    public a m553a() {
+        return this.f30681a;
     }
 
     public he(Bundle bundle) {
         super(bundle);
-        this.f31463a = a.f31464a;
+        this.f30681a = a.f30682a;
         this.f457a = new HashMap();
         if (bundle.containsKey("ext_iq_type")) {
-            this.f31463a = a.a(bundle.getString("ext_iq_type"));
+            this.f30681a = a.a(bundle.getString("ext_iq_type"));
         }
     }
 
     public void a(a aVar) {
         if (aVar == null) {
-            this.f31463a = a.f31464a;
+            this.f30681a = a.f30682a;
         } else {
-            this.f31463a = aVar;
+            this.f30681a = aVar;
         }
     }
 
     @Override // com.xiaomi.push.hg
     public Bundle a() {
         Bundle bundleA = super.a();
-        a aVar = this.f31463a;
+        a aVar = this.f30681a;
         if (aVar != null) {
             bundleA.putString("ext_iq_type", aVar.toString());
         }
@@ -119,7 +119,7 @@ public class he extends hg {
 
     @Override // com.xiaomi.push.hg
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public String mo555a() {
+    public String mo554a() {
         StringBuilder sb2 = new StringBuilder("<iq ");
         if (j() != null) {
             sb2.append("id=\"" + j() + "\" ");
@@ -145,11 +145,11 @@ public class he extends hg {
             sb2.append(hr.a(entry.getValue()));
             sb2.append("\" ");
         }
-        if (this.f31463a == null) {
+        if (this.f30681a == null) {
             sb2.append("type=\"get\">");
         } else {
             sb2.append("type=\"");
-            sb2.append(m554a());
+            sb2.append(m553a());
             sb2.append("\">");
         }
         String strB = b();
@@ -157,9 +157,9 @@ public class he extends hg {
             sb2.append(strB);
         }
         sb2.append(o());
-        hk hkVarM556a = m556a();
-        if (hkVarM556a != null) {
-            sb2.append(hkVarM556a.m559a());
+        hk hkVarM555a = m555a();
+        if (hkVarM555a != null) {
+            sb2.append(hkVarM555a.m558a());
         }
         sb2.append("</iq>");
         return sb2.toString();

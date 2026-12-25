@@ -7,25 +7,25 @@ import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class f implements z, Cloneable {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final f f15256c;
+    public static final f f15515c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public List f15257a;
+    public List f15516a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public List f15258b;
+    public List f15517b;
 
     static {
         f fVar = new f();
         List list = Collections.EMPTY_LIST;
-        fVar.f15257a = list;
-        fVar.f15258b = list;
-        f15256c = fVar;
+        fVar.f15516a = list;
+        fVar.f15517b = list;
+        f15515c = fVar;
     }
 
     public static boolean c(Class cls) {
@@ -36,10 +36,10 @@ public final class f implements z, Cloneable {
     }
 
     @Override // com.google.gson.z
-    public final y a(p295u8.a aVar, p039c7.a aVar2) {
+    public final y a(p296u8.a aVar, p039c7.a aVar2) {
         boolean z;
         boolean z2;
-        boolean zC = c(aVar2.f22480a);
+        boolean zC = c(aVar2.f21766a);
         if (zC) {
             z = true;
         } else {
@@ -59,7 +59,7 @@ public final class f implements z, Cloneable {
     }
 
     public final void b(boolean z) {
-        Iterator it = (z ? this.f15257a : this.f15258b).iterator();
+        Iterator it = (z ? this.f15516a : this.f15517b).iterator();
         if (it.hasNext()) {
             throw AbstractC0055b.h(it);
         }

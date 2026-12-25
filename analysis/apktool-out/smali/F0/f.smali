@@ -1,9 +1,9 @@
 .class public final LF0/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LCe/g;
+.implements LEe/h;
 
 
 # static fields
@@ -36,11 +36,11 @@
 
 
 # virtual methods
-.method public final O(LCe/h;)LCe/i;
+.method public final Z(LEe/j;)LEe/j;
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, LB/e;->x(LCe/g;LCe/h;)LCe/i;
+    invoke-static {p0, p1}, LQf/d;->x(LEe/h;LEe/j;)LEe/j;
 
     .line 2
     .line 3
@@ -51,11 +51,11 @@
     return-object p1
 .end method
 
-.method public final e0(LCe/h;)LCe/g;
+.method public final b0(LPe/f;Ljava/lang/Object;)Ljava/lang/Object;
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, LB/e;->m(LCe/g;LCe/h;)LCe/g;
+    invoke-interface {p1, p2, p0}, LPe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 2
     .line 3
@@ -66,7 +66,7 @@
     return-object p1
 .end method
 
-.method public final getKey()LCe/h;
+.method public final getKey()LEe/i;
     .locals 1
 
     .line 1
@@ -77,11 +77,11 @@
     return-object v0
 .end method
 
-.method public final x(LCe/i;)LCe/i;
+.method public final h(LEe/i;)LEe/j;
     .locals 0
 
     .line 1
-    invoke-static {p0, p1}, LB/e;->B(LCe/g;LCe/i;)LCe/i;
+    invoke-static {p0, p1}, LQf/d;->w(LEe/h;LEe/i;)LEe/j;
 
     .line 2
     .line 3
@@ -92,11 +92,11 @@
     return-object p1
 .end method
 
-.method public final y(LNe/f;Ljava/lang/Object;)Ljava/lang/Object;
+.method public final i0(LEe/i;)LEe/h;
     .locals 0
 
     .line 1
-    invoke-interface {p1, p2, p0}, LNe/f;->invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-static {p0, p1}, LQf/d;->p(LEe/h;LEe/i;)LEe/h;
 
     .line 2
     .line 3

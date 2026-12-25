@@ -6,36 +6,36 @@ import android.view.View;
 import com.google.android.material.datepicker.MaterialCalendar;
 import com.sensorsdata.analytics.android.autotrack.aop.SensorsDataAutoTrackHelper;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class i implements View.OnClickListener {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f5789a;
+    public final /* synthetic */ int f6470a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Object f5790b;
+    public final /* synthetic */ Object f6471b;
 
-    public /* synthetic */ i(int i10, Object obj) {
-        this.f5789a = i10;
-        this.f5790b = obj;
+    public /* synthetic */ i(int i7, Object obj) {
+        this.f6470a = i7;
+        this.f6471b = obj;
     }
 
     @Override // android.view.View.OnClickListener
     public final void onClick(View view) {
-        switch (this.f5789a) {
+        switch (this.f6470a) {
             case 0:
-                p pVar = ((com.alipay.sdk.m.y.e) this.f5790b).f23066i;
+                p pVar = ((com.alipay.sdk.m.y.e) this.f6471b).f22296i;
                 if (pVar != null) {
                     view.setEnabled(false);
                     com.alipay.sdk.m.y.e.k.postDelayed(new A2.b(8, view), 256L);
-                    com.alipay.sdk.m.y.e eVar = (com.alipay.sdk.m.y.e) this.f5790b;
-                    if (view == eVar.f23058a) {
+                    com.alipay.sdk.m.y.e eVar = (com.alipay.sdk.m.y.e) this.f6471b;
+                    if (view == eVar.f22288a) {
                         com.alipay.sdk.m.y.d dVar = (com.alipay.sdk.m.y.d) pVar;
                         synchronized (dVar) {
                             dVar.i();
                         }
-                    } else if (view == eVar.f23060c) {
+                    } else if (view == eVar.f22290c) {
                         synchronized (((com.alipay.sdk.m.y.d) pVar)) {
                             eVar.getWebView().reload();
                             eVar.getRefreshButton().setVisibility(4);
@@ -45,28 +45,28 @@ public final class i implements View.OnClickListener {
                 SensorsDataAutoTrackHelper.trackViewOnClick(view);
                 return;
             case 1:
-                MaterialCalendar materialCalendar = (MaterialCalendar) this.f5790b;
-                int i10 = materialCalendar.f23720f;
-                if (i10 == 2) {
-                    materialCalendar.i(1);
+                MaterialCalendar materialCalendar = (MaterialCalendar) this.f6471b;
+                int i7 = materialCalendar.f22951f;
+                if (i7 == 2) {
+                    materialCalendar.h(1);
                     return;
                 } else {
-                    if (i10 == 1) {
-                        materialCalendar.i(2);
+                    if (i7 == 1) {
+                        materialCalendar.h(2);
                         return;
                     }
                     return;
                 }
             default:
-                r6.d dVar2 = (r6.d) this.f5790b;
-                if (dVar2.f44589e && dVar2.isShowing()) {
-                    if (!dVar2.f44591g) {
+                r6.d dVar2 = (r6.d) this.f6471b;
+                if (dVar2.f44843e && dVar2.isShowing()) {
+                    if (!dVar2.f44845g) {
                         TypedArray typedArrayObtainStyledAttributes = dVar2.getContext().obtainStyledAttributes(new int[]{R.attr.windowCloseOnTouchOutside});
-                        dVar2.f44590f = typedArrayObtainStyledAttributes.getBoolean(0, true);
+                        dVar2.f44844f = typedArrayObtainStyledAttributes.getBoolean(0, true);
                         typedArrayObtainStyledAttributes.recycle();
-                        dVar2.f44591g = true;
+                        dVar2.f44845g = true;
                     }
-                    if (dVar2.f44590f) {
+                    if (dVar2.f44844f) {
                         dVar2.cancel();
                         return;
                     }

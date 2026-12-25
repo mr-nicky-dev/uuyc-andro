@@ -1,6 +1,6 @@
 package com.huawei.hms.push;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class SendException extends BaseException {
     public static final int ERROR_INVALID_PARAMETERS = 907122042;
@@ -14,7 +14,7 @@ public final class SendException extends BaseException {
     public static final int ERROR_TTL_EXCEEDED = 907122044;
     public static final int ERROR_UNKNOWN = 907122045;
 
-    public SendException(int i10) {
-        super(i10);
+    public SendException(int i7) {
+        super(i7);
     }
 }

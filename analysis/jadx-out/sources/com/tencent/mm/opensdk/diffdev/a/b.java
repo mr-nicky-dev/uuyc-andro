@@ -10,18 +10,18 @@ import java.util.Iterator;
 final class b implements OAuthListener {
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    final /* synthetic */ a f30313f;
+    final /* synthetic */ a f29530f;
 
     public b(a aVar) {
-        this.f30313f = aVar;
+        this.f29530f = aVar;
     }
 
     @Override // com.tencent.mm.opensdk.diffdev.OAuthListener
     public final void onAuthFinish(OAuthErrCode oAuthErrCode, String str) {
         Log.d("MicroMsg.SDK.ListenerWrapper", "onAuthFinish, errCode = " + oAuthErrCode.toString() + ", authCode = " + str);
-        a.c(this.f30313f);
+        a.c(this.f29530f);
         ArrayList arrayList = new ArrayList();
-        arrayList.addAll(this.f30313f.f30310c);
+        arrayList.addAll(this.f29530f.f29527c);
         Iterator it = arrayList.iterator();
         while (it.hasNext()) {
             ((OAuthListener) it.next()).onAuthFinish(oAuthErrCode, str);
@@ -32,7 +32,7 @@ final class b implements OAuthListener {
     public final void onAuthGotQrcode(String str, byte[] bArr) {
         Log.d("MicroMsg.SDK.ListenerWrapper", "onAuthGotQrcode, qrcodeImgPath = ".concat(String.valueOf(str)));
         ArrayList arrayList = new ArrayList();
-        arrayList.addAll(this.f30313f.f30310c);
+        arrayList.addAll(this.f29530f.f29527c);
         Iterator it = arrayList.iterator();
         while (it.hasNext()) {
             ((OAuthListener) it.next()).onAuthGotQrcode(str, bArr);
@@ -42,8 +42,8 @@ final class b implements OAuthListener {
     @Override // com.tencent.mm.opensdk.diffdev.OAuthListener
     public final void onQrcodeScanned() {
         Log.d("MicroMsg.SDK.ListenerWrapper", "onQrcodeScanned");
-        if (this.f30313f.handler != null) {
-            this.f30313f.handler.post(new c(this));
+        if (this.f29530f.handler != null) {
+            this.f29530f.handler.post(new c(this));
         }
     }
 }

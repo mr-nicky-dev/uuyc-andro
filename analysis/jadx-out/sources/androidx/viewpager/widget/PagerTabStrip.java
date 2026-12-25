@@ -5,24 +5,24 @@ import android.graphics.drawable.Drawable;
 import android.view.MotionEvent;
 import androidx.core.content.ContextCompat;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class PagerTabStrip extends PagerTitleStrip {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public int f20193c;
+    public int f20744c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public boolean f20194d;
+    public boolean f20745d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public boolean f20195e;
+    public boolean f20746e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public float f20196f;
+    public float f20747f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public float f20197g;
+    public float f20748g;
 
     @Override // androidx.viewpager.widget.PagerTitleStrip
     public final void a(float f10) {
@@ -31,7 +31,7 @@ public class PagerTabStrip extends PagerTitleStrip {
     }
 
     public boolean getDrawFullUnderline() {
-        return this.f20194d;
+        return this.f20745d;
     }
 
     @Override // androidx.viewpager.widget.PagerTitleStrip
@@ -40,7 +40,7 @@ public class PagerTabStrip extends PagerTitleStrip {
     }
 
     public int getTabIndicatorColor() {
-        return this.f20193c;
+        return this.f20744c;
     }
 
     @Override // android.view.View
@@ -53,15 +53,15 @@ public class PagerTabStrip extends PagerTitleStrip {
     @Override // android.view.View
     public final boolean onTouchEvent(MotionEvent motionEvent) {
         int action = motionEvent.getAction();
-        if (action != 0 && this.f20195e) {
+        if (action != 0 && this.f20746e) {
             return false;
         }
         float x10 = motionEvent.getX();
         float y6 = motionEvent.getY();
         if (action == 0) {
-            this.f20196f = x10;
-            this.f20197g = y6;
-            this.f20195e = false;
+            this.f20747f = x10;
+            this.f20748g = y6;
+            this.f20746e = false;
             return true;
         }
         if (action == 1) {
@@ -69,8 +69,8 @@ public class PagerTabStrip extends PagerTitleStrip {
         }
         if (action == 2) {
             float f10 = 0;
-            if (Math.abs(x10 - this.f20196f) > f10 || Math.abs(y6 - this.f20197g) > f10) {
-                this.f20195e = true;
+            if (Math.abs(x10 - this.f20747f) > f10 || Math.abs(y6 - this.f20748g) > f10) {
+                this.f20746e = true;
                 return true;
             }
         }
@@ -78,8 +78,8 @@ public class PagerTabStrip extends PagerTitleStrip {
     }
 
     @Override // android.view.View
-    public void setBackgroundColor(int i10) {
-        super.setBackgroundColor(i10);
+    public void setBackgroundColor(int i7) {
+        super.setBackgroundColor(i7);
     }
 
     @Override // android.view.View
@@ -88,37 +88,37 @@ public class PagerTabStrip extends PagerTitleStrip {
     }
 
     @Override // android.view.View
-    public void setBackgroundResource(int i10) {
-        super.setBackgroundResource(i10);
+    public void setBackgroundResource(int i7) {
+        super.setBackgroundResource(i7);
     }
 
     public void setDrawFullUnderline(boolean z) {
-        this.f20194d = z;
+        this.f20745d = z;
         invalidate();
     }
 
     @Override // android.view.View
-    public final void setPadding(int i10, int i11, int i12, int i13) {
-        if (i13 < 0) {
-            i13 = 0;
+    public final void setPadding(int i7, int i10, int i11, int i12) {
+        if (i12 < 0) {
+            i12 = 0;
         }
-        super.setPadding(i10, i11, i12, i13);
+        super.setPadding(i7, i10, i11, i12);
     }
 
-    public void setTabIndicatorColor(int i10) {
-        this.f20193c = i10;
+    public void setTabIndicatorColor(int i7) {
+        this.f20744c = i7;
         throw null;
     }
 
-    public void setTabIndicatorColorResource(int i10) {
-        setTabIndicatorColor(ContextCompat.getColor(getContext(), i10));
+    public void setTabIndicatorColorResource(int i7) {
+        setTabIndicatorColor(ContextCompat.getColor(getContext(), i7));
     }
 
     @Override // androidx.viewpager.widget.PagerTitleStrip
-    public void setTextSpacing(int i10) {
-        if (i10 < 0) {
-            i10 = 0;
+    public void setTextSpacing(int i7) {
+        if (i7 < 0) {
+            i7 = 0;
         }
-        super.setTextSpacing(i10);
+        super.setTextSpacing(i7);
     }
 }

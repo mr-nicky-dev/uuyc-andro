@@ -16,11 +16,11 @@ public final class a {
     public static class C0048a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public String f30308a;
+        public String f29525a;
         public String action;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public long f30309b;
+        public long f29526b;
         public Bundle bundle;
         public String content;
     }
@@ -31,7 +31,7 @@ public final class a {
             str = "send fail, invalid argument";
         } else {
             if (!d.b(c0048a.action)) {
-                String strO = !d.b(c0048a.f30308a) ? AbstractC0055b.o(new StringBuilder(), c0048a.f30308a, ".permission.MM_MESSAGE") : null;
+                String strO = !d.b(c0048a.f29525a) ? AbstractC0055b.o(new StringBuilder(), c0048a.f29525a, ".permission.MM_MESSAGE") : null;
                 Intent intent = new Intent(c0048a.action);
                 Bundle bundle = c0048a.bundle;
                 if (bundle != null) {
@@ -41,7 +41,7 @@ public final class a {
                 intent.putExtra(ConstantsAPI.SDK_VERSION, Build.SDK_INT);
                 intent.putExtra(ConstantsAPI.APP_PACKAGE, packageName);
                 intent.putExtra(ConstantsAPI.CONTENT, c0048a.content);
-                intent.putExtra(ConstantsAPI.APP_SUPORT_CONTENT_TYPE, c0048a.f30309b);
+                intent.putExtra(ConstantsAPI.APP_SUPORT_CONTENT_TYPE, c0048a.f29526b);
                 intent.putExtra(ConstantsAPI.CHECK_SUM, b.a(c0048a.content, Build.SDK_INT, packageName));
                 context.sendBroadcast(intent, strO);
                 Log.d("MicroMsg.SDK.MMessage", "send mm message, intent=" + intent + ", perm=" + strO);

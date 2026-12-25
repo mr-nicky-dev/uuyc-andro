@@ -10,17 +10,17 @@ import com.xiaomi.push.service.ServiceClient;
 import com.xiaomi.push.service.XMPushService;
 import com.xiaomi.push.service.bk;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PingReceiver extends BroadcastReceiver {
     @Override // android.content.BroadcastReceiver
     public void onReceive(Context context, Intent intent) {
         b.c(intent.getPackage() + " is the package name");
-        if (XMPushService.m770e()) {
+        if (XMPushService.m769e()) {
             return;
         }
-        if (!bk.f32153q.equals(intent.getAction())) {
-            b.m165a("cancel the old ping timer");
+        if (!bk.f31373q.equals(intent.getAction())) {
+            b.m164a("cancel the old ping timer");
             fi.a();
         } else if (TextUtils.equals(context.getPackageName(), intent.getPackage())) {
             b.c("Ping XMChannelService on timer");

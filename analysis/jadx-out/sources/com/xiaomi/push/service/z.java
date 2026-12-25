@@ -8,7 +8,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class z {
 
@@ -16,22 +16,22 @@ public class z {
     private static final Map<String, byte[]> f1027a = new HashMap();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static ArrayList<Pair<String, byte[]>> f32262a = new ArrayList<>();
+    private static ArrayList<Pair<String, byte[]>> f31482a = new ArrayList<>();
 
     public static void a(String str, byte[] bArr) {
         Map<String, byte[]> map = f1027a;
         synchronized (map) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("pending registration request. " + str);
+            com.xiaomi.channel.commonutils.logger.b.m164a("pending registration request. " + str);
             map.put(str, bArr);
         }
     }
 
     public static void b(String str, byte[] bArr) {
-        synchronized (f32262a) {
+        synchronized (f31482a) {
             try {
-                f32262a.add(new Pair<>(str, bArr));
-                if (f32262a.size() > 50) {
-                    f32262a.remove(0);
+                f31482a.add(new Pair<>(str, bArr));
+                if (f31482a.size() > 50) {
+                    f31482a.remove(0);
                 }
             } catch (Throwable th) {
                 throw th;
@@ -45,7 +45,7 @@ public class z {
             synchronized (map) {
                 try {
                     for (String str : map.keySet()) {
-                        com.xiaomi.channel.commonutils.logger.b.m165a("processing pending registration request. " + str);
+                        com.xiaomi.channel.commonutils.logger.b.m164a("processing pending registration request. " + str);
                         aj.a(xMPushService, str, f1027a.get(str));
                         if (z && !com.xiaomi.push.s.a()) {
                             try {
@@ -65,13 +65,13 @@ public class z {
         }
     }
 
-    public static void a(Context context, int i10, String str) {
+    public static void a(Context context, int i7, String str) {
         Map<String, byte[]> map = f1027a;
         synchronized (map) {
             try {
                 for (String str2 : map.keySet()) {
-                    com.xiaomi.channel.commonutils.logger.b.m165a("notify registration error. " + str2);
-                    a(context, str2, f1027a.get(str2), i10, str);
+                    com.xiaomi.channel.commonutils.logger.b.m164a("notify registration error. " + str2);
+                    a(context, str2, f1027a.get(str2), i7, str);
                 }
                 f1027a.clear();
             } catch (Throwable th) {
@@ -83,9 +83,9 @@ public class z {
     public static void a(XMPushService xMPushService) {
         ArrayList<Pair<String, byte[]>> arrayList;
         try {
-            synchronized (f32262a) {
-                arrayList = f32262a;
-                f32262a = new ArrayList<>();
+            synchronized (f31482a) {
+                arrayList = f31482a;
+                f31482a = new ArrayList<>();
             }
             boolean zA = com.xiaomi.push.s.a();
             for (Pair<String, byte[]> pair : arrayList) {
@@ -103,11 +103,11 @@ public class z {
         }
     }
 
-    public static void a(Context context, String str, byte[] bArr, int i10, String str2) {
+    public static void a(Context context, String str, byte[] bArr, int i7, String str2) {
         Intent intent = new Intent("com.xiaomi.mipush.ERROR");
         intent.setPackage(str);
         intent.putExtra("mipush_payload", bArr);
-        intent.putExtra("mipush_error_code", i10);
+        intent.putExtra("mipush_error_code", i7);
         intent.putExtra("mipush_error_msg", str2);
         context.sendBroadcast(intent, aj.a(str));
     }

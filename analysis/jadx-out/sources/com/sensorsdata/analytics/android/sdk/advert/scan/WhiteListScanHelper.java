@@ -17,7 +17,7 @@ import com.sensorsdata.analytics.android.sdk.util.SADisplayUtil;
 import com.sensorsdata.analytics.android.sdk.util.ToastUtil;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class WhiteListScanHelper implements IAdvertScanListener {
     private static void updateWhitelist(final Activity activity, final String str, final String str2, final String str3) {
@@ -40,7 +40,7 @@ public class WhiteListScanHelper implements IAdvertScanListener {
                         }
 
                         @Override // com.sensorsdata.analytics.android.sdk.network.HttpCallback
-                        public void onFailure(int i10, String str4) {
+                        public void onFailure(int i7, String str4) {
                             Activity activity2 = activity;
                             ToastUtil.showLong(activity2, SADisplayUtil.getStringResource(activity2, R.string.sensors_analytics_ad_whitelist_request_falied));
                         }

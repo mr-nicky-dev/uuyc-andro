@@ -3,7 +3,7 @@ package com.huawei.hms.hatool;
 import android.content.Context;
 import java.util.LinkedHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class HmsHiAnalyticsUtils {
     public static void enableLog() {
@@ -26,11 +26,11 @@ public class HmsHiAnalyticsUtils {
         a.c();
     }
 
-    public static void onStreamEvent(int i10, String str, LinkedHashMap<String, String> linkedHashMap) {
-        a.b(i10, str, linkedHashMap);
+    public static void onStreamEvent(int i7, String str, LinkedHashMap<String, String> linkedHashMap) {
+        a.b(i7, str, linkedHashMap);
     }
 
-    public static void onEvent(int i10, String str, LinkedHashMap<String, String> linkedHashMap) {
-        a.a(i10, str, linkedHashMap);
+    public static void onEvent(int i7, String str, LinkedHashMap<String, String> linkedHashMap) {
+        a.a(i7, str, linkedHashMap);
     }
 }

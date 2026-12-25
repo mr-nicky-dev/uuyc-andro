@@ -12,60 +12,60 @@ import com.remote.virtual_key.ui.view.CollectionTableView;
 import com.remote.widget.view.RefreshView;
 import com.remote.widget.view.ToolbarView;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class M implements p320w3.a {
+public final class M implements p319w3.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f10328a;
+    public final /* synthetic */ int f10406a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final View f10329b;
+    public final View f10407b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final View f10330c;
+    public final View f10408c;
 
-    public /* synthetic */ M(View view, View view2, int i10) {
-        this.f10328a = i10;
-        this.f10329b = view;
-        this.f10330c = view2;
+    public /* synthetic */ M(View view, View view2, int i7) {
+        this.f10406a = i7;
+        this.f10407b = view;
+        this.f10408c = view2;
     }
 
-    @Override // p320w3.a
+    @Override // p319w3.a
     public final View getRoot() {
-        switch (this.f10328a) {
+        switch (this.f10406a) {
             case 0:
-                return (ConstraintLayout) this.f10329b;
+                return (ConstraintLayout) this.f10407b;
             case 1:
-                return (ConstraintLayout) this.f10329b;
+                return (ConstraintLayout) this.f10407b;
             case 2:
-                return (ScrollRollerView) this.f10329b;
+                return (ScrollRollerView) this.f10407b;
             case 3:
-                return (FrameLayout) this.f10329b;
+                return (FrameLayout) this.f10407b;
             case 4:
-                return (ConstraintLayout) this.f10329b;
+                return (ConstraintLayout) this.f10407b;
             case 5:
-                return (RefreshView) this.f10329b;
+                return (RefreshView) this.f10407b;
             case 6:
-                return (ToolbarView) this.f10329b;
+                return (ToolbarView) this.f10407b;
             case 7:
-                return (ConstraintLayout) this.f10329b;
+                return (ConstraintLayout) this.f10407b;
             case 8:
-                return (TextView) this.f10329b;
+                return (TextView) this.f10407b;
             default:
-                return (CollectionTableView) this.f10329b;
+                return (CollectionTableView) this.f10407b;
         }
     }
 
     public M(ToolbarView toolbarView, ImageView imageView, TextView textView, TextView textView2, AppCompatTextView appCompatTextView) {
-        this.f10328a = 6;
-        this.f10329b = toolbarView;
-        this.f10330c = appCompatTextView;
+        this.f10406a = 6;
+        this.f10407b = toolbarView;
+        this.f10408c = appCompatTextView;
     }
 
     public M(FrameLayout frameLayout, H h5, H h7, LinearLayout linearLayout) {
-        this.f10328a = 3;
-        this.f10329b = frameLayout;
-        this.f10330c = linearLayout;
+        this.f10406a = 3;
+        this.f10407b = frameLayout;
+        this.f10408c = linearLayout;
     }
 }

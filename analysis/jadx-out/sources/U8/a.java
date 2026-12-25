@@ -1,142 +1,142 @@
 package U8;
 
-import Ua.AbstractC0814o;
-import Ua.C0800a;
-import Ua.C0801b;
-import Ua.C0802c;
-import Ua.C0823y;
-import Ua.C0824z;
-import Ua.D;
-import Ua.M;
-import Ua.P;
-import Ua.Q;
-import Ua.S;
-import Ua.T;
+import Wa.AbstractC0847o;
+import Wa.C0833a;
+import Wa.C0834b;
+import Wa.C0835c;
+import Wa.C0856y;
+import Wa.C0857z;
+import Wa.D;
+import Wa.M;
+import Wa.P;
+import Wa.Q;
+import Wa.S;
+import Wa.T;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public boolean f13347a;
+    public boolean f13836a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public boolean f13348b;
+    public boolean f13837b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f13349c;
+    public boolean f13838c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public boolean f13350d;
+    public boolean f13839d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public boolean f13351e;
+    public boolean f13840e;
 
-    public final p179m5.d a(AbstractC0814o abstractC0814o) {
-        boolean z = abstractC0814o instanceof C0823y;
-        g gVar = g.f13376a;
+    public final F.h a(AbstractC0847o abstractC0847o) {
+        boolean z = abstractC0847o instanceof C0856y;
+        g gVar = g.f13865c;
         if (z) {
-            C0823y c0823y = (C0823y) abstractC0814o;
-            boolean z2 = c0823y.f13582a;
+            C0856y c0856y = (C0856y) abstractC0847o;
+            boolean z2 = c0856y.f14462a;
             if (!z2) {
-                if (!this.f13351e) {
+                if (!this.f13840e) {
                     return new h("pointer move is not active, event cancel");
                 }
-                this.f13351e = false;
+                this.f13840e = false;
                 return gVar;
             }
-            if (this.f13348b || this.f13350d) {
+            if (this.f13837b || this.f13839d) {
                 return new h("long press drag or scroll is active, event cancel");
             }
-            if (z2 && c0823y.f13587f == 0.0f && c0823y.f13588g == 0.0f) {
-                this.f13351e = true;
+            if (z2 && c0856y.f14467f == 0.0f && c0856y.f14468g == 0.0f) {
+                this.f13840e = true;
                 return gVar;
             }
-        } else if (abstractC0814o instanceof C0800a) {
-            if (this.f13350d) {
+        } else if (abstractC0847o instanceof C0833a) {
+            if (this.f13839d) {
                 return new h("scroll is active, event cancel");
             }
-        } else if (abstractC0814o instanceof C0801b) {
-            if (this.f13350d) {
+        } else if (abstractC0847o instanceof C0834b) {
+            if (this.f13839d) {
                 return new h("scroll is active, event cancel");
             }
-        } else if (abstractC0814o instanceof C0802c) {
-            C0802c c0802c = (C0802c) abstractC0814o;
-            boolean z10 = c0802c.f13538a;
+        } else if (abstractC0847o instanceof C0835c) {
+            C0835c c0835c = (C0835c) abstractC0847o;
+            boolean z10 = c0835c.f14418a;
             if (!z10) {
-                if (!this.f13348b) {
+                if (!this.f13837b) {
                     return new h("long press drag is not active, event cancel");
                 }
-                this.f13348b = false;
+                this.f13837b = false;
                 return gVar;
             }
-            if (z10 && c0802c.f13543f == 0.0f && c0802c.f13544g == 0.0f) {
-                if (this.f13350d || this.f13349c) {
+            if (z10 && c0835c.f14423f == 0.0f && c0835c.f14424g == 0.0f) {
+                if (this.f13839d || this.f13838c) {
                     return new h("scroll or scale is active, event cancel");
                 }
-                this.f13348b = true;
+                this.f13837b = true;
                 return gVar;
             }
-            if (!this.f13348b) {
+            if (!this.f13837b) {
                 return new h("long press drag is not active, event cancel");
             }
         } else {
-            if (abstractC0814o instanceof C0824z) {
-                if (!((C0824z) abstractC0814o).f13589a) {
-                    if (!this.f13347a) {
+            if (abstractC0847o instanceof C0857z) {
+                if (!((C0857z) abstractC0847o).f14469a) {
+                    if (!this.f13836a) {
                         return new h("touch move is not active, event cancel");
                     }
-                    this.f13347a = false;
+                    this.f13836a = false;
                     return gVar;
                 }
-                if (this.f13350d || this.f13348b || this.f13349c) {
+                if (this.f13839d || this.f13837b || this.f13838c) {
                     return new h("scroll, long press drag or scale is active, event cancel");
                 }
-                this.f13347a = true;
+                this.f13836a = true;
                 return gVar;
             }
-            if (abstractC0814o instanceof S) {
-                if (!((S) abstractC0814o).f13522a) {
-                    if (!this.f13350d) {
+            if (abstractC0847o instanceof S) {
+                if (!((S) abstractC0847o).f14402a) {
+                    if (!this.f13839d) {
                         return new h("scroll is not active, event cancel");
                     }
-                    this.f13350d = false;
+                    this.f13839d = false;
                     return gVar;
                 }
-                if (this.f13349c || this.f13348b) {
+                if (this.f13838c || this.f13837b) {
                     return new h("scale or long press drag is active, event cancel");
                 }
-                this.f13350d = true;
+                this.f13839d = true;
                 return gVar;
             }
-            if (abstractC0814o instanceof M) {
-                if (!this.f13350d) {
+            if (abstractC0847o instanceof M) {
+                if (!this.f13839d) {
                     return new h("scroll is not active, event cancel");
                 }
             } else {
-                if (abstractC0814o instanceof Q) {
-                    if (!((Q) abstractC0814o).f13521a) {
-                        if (!this.f13349c) {
+                if (abstractC0847o instanceof Q) {
+                    if (!((Q) abstractC0847o).f14401a) {
+                        if (!this.f13838c) {
                             return new h("scale is not active, event cancel");
                         }
-                        this.f13349c = false;
+                        this.f13838c = false;
                         return gVar;
                     }
-                    if (this.f13350d || this.f13348b) {
+                    if (this.f13839d || this.f13837b) {
                         return new h("scroll or long press drag is active, event cancel");
                     }
-                    this.f13349c = true;
+                    this.f13838c = true;
                     return gVar;
                 }
-                if (abstractC0814o instanceof T) {
-                    if (!this.f13349c) {
+                if (abstractC0847o instanceof T) {
+                    if (!this.f13838c) {
                         return new h("scale is not active, event cancel");
                     }
-                } else if (abstractC0814o instanceof P) {
-                    if (!this.f13349c) {
+                } else if (abstractC0847o instanceof P) {
+                    if (!this.f13838c) {
                         return new h("scale is not active, event cancel");
                     }
-                } else if ((abstractC0814o instanceof D) && this.f13349c) {
+                } else if ((abstractC0847o instanceof D) && this.f13838c) {
                     return new h("scale is active, event cancel");
                 }
             }
@@ -145,11 +145,11 @@ public final class a {
     }
 
     public final String toString() {
-        boolean z = this.f13351e;
-        boolean z2 = this.f13347a;
-        boolean z10 = this.f13348b;
-        boolean z11 = this.f13349c;
-        boolean z12 = this.f13350d;
+        boolean z = this.f13840e;
+        boolean z2 = this.f13836a;
+        boolean z10 = this.f13837b;
+        boolean z11 = this.f13838c;
+        boolean z12 = this.f13839d;
         StringBuilder sbQ = H.b.q("pointer move active: ", ", touch move active: ", ", long press drag active: ", z, z2);
         H.b.y(sbQ, z10, ", scale active: ", z11, ", scroll active: ");
         sbQ.append(z12);

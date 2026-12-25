@@ -1,59 +1,59 @@
 package N1;
 
 import A0.AbstractC0055b;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class b {
-    public static final long a(int i10, int i11, int i12, int i13) {
-        if (!((i12 >= 0) & (i11 >= i10) & (i13 >= i12) & (i10 >= 0))) {
+    public static final long a(int i7, int i10, int i11, int i12) {
+        if (!((i11 >= 0) & (i10 >= i7) & (i12 >= i11) & (i7 >= 0))) {
             i.a("maxWidth must be >= than minWidth,\nmaxHeight must be >= than minHeight,\nminWidth and minHeight must be >= 0");
         }
-        return h(i10, i11, i12, i13);
+        return h(i7, i10, i11, i12);
     }
 
-    public static /* synthetic */ long b(int i10, int i11, int i12) {
-        if ((i12 & 2) != 0) {
+    public static /* synthetic */ long b(int i7, int i10, int i11) {
+        if ((i11 & 2) != 0) {
+            i7 = Integer.MAX_VALUE;
+        }
+        if ((i11 & 8) != 0) {
             i10 = Integer.MAX_VALUE;
         }
-        if ((i12 & 8) != 0) {
-            i11 = Integer.MAX_VALUE;
-        }
-        return a(0, i10, 0, i11);
+        return a(0, i7, 0, i10);
     }
 
-    public static final int c(int i10) {
-        if (i10 < 8191) {
+    public static final int c(int i7) {
+        if (i7 < 8191) {
             return 13;
         }
-        if (i10 < 32767) {
+        if (i7 < 32767) {
             return 15;
         }
-        if (i10 < 65535) {
+        if (i7 < 65535) {
             return 16;
         }
-        return i10 < 262143 ? 18 : 255;
+        return i7 < 262143 ? 18 : 255;
     }
 
     public static final long d(long j, long j10) {
-        int i10 = (int) (j10 >> 32);
+        int i7 = (int) (j10 >> 32);
         int iJ = a.j(j);
         int iH = a.h(j);
-        if (i10 < iJ) {
-            i10 = iJ;
+        if (i7 < iJ) {
+            i7 = iJ;
         }
-        if (i10 <= iH) {
-            iH = i10;
+        if (i7 <= iH) {
+            iH = i7;
         }
-        int i11 = (int) (j10 & 4294967295L);
-        int i12 = a.i(j);
+        int i10 = (int) (j10 & 4294967295L);
+        int i11 = a.i(j);
         int iG = a.g(j);
-        if (i11 < i12) {
-            i11 = i12;
+        if (i10 < i11) {
+            i10 = i11;
         }
-        if (i11 <= iG) {
-            iG = i11;
+        if (i10 <= iG) {
+            iG = i10;
         }
         return (((long) iH) << 32) | (((long) iG) & 4294967295L);
     }
@@ -61,7 +61,7 @@ public abstract class b {
     public static final long e(long j, long j10) {
         int iJ = a.j(j);
         int iH = a.h(j);
-        int i10 = a.i(j);
+        int i7 = a.i(j);
         int iG = a.g(j);
         int iJ2 = a.j(j10);
         if (iJ2 < iJ) {
@@ -77,77 +77,77 @@ public abstract class b {
         if (iJ <= iH) {
             iH = iJ;
         }
-        int i11 = a.i(j10);
-        if (i11 < i10) {
-            i11 = i10;
+        int i10 = a.i(j10);
+        if (i10 < i7) {
+            i10 = i7;
         }
-        if (i11 > iG) {
-            i11 = iG;
+        if (i10 > iG) {
+            i10 = iG;
         }
         int iG2 = a.g(j10);
-        if (iG2 >= i10) {
-            i10 = iG2;
+        if (iG2 >= i7) {
+            i7 = iG2;
         }
-        if (i10 <= iG) {
-            iG = i10;
+        if (i7 <= iG) {
+            iG = i7;
         }
-        return a(iJ2, iH, i11, iG);
+        return a(iJ2, iH, i10, iG);
     }
 
-    public static final int f(int i10, long j) {
-        int i11 = a.i(j);
+    public static final int f(int i7, long j) {
+        int i10 = a.i(j);
         int iG = a.g(j);
-        if (i10 < i11) {
-            i10 = i11;
+        if (i7 < i10) {
+            i7 = i10;
         }
-        return i10 > iG ? iG : i10;
+        return i7 > iG ? iG : i7;
     }
 
-    public static final int g(int i10, long j) {
+    public static final int g(int i7, long j) {
         int iJ = a.j(j);
         int iH = a.h(j);
-        if (i10 < iJ) {
-            i10 = iJ;
+        if (i7 < iJ) {
+            i7 = iJ;
         }
-        return i10 > iH ? iH : i10;
+        return i7 > iH ? iH : i7;
     }
 
-    public static final long h(int i10, int i11, int i12, int i13) {
-        int i14 = i13 == Integer.MAX_VALUE ? i12 : i13;
-        int iC = c(i14);
-        int i15 = i11 == Integer.MAX_VALUE ? i10 : i11;
-        int iC2 = c(i15);
+    public static final long h(int i7, int i10, int i11, int i12) {
+        int i13 = i12 == Integer.MAX_VALUE ? i11 : i12;
+        int iC = c(i13);
+        int i14 = i10 == Integer.MAX_VALUE ? i7 : i10;
+        int iC2 = c(i14);
         if (iC + iC2 > 31) {
-            j(i15, i14);
+            j(i14, i13);
         }
-        int i16 = i11 + 1;
-        int i17 = i13 + 1;
-        int i18 = iC2 - 13;
-        return (((long) (i16 & (~(i16 >> 31)))) << 33) | ((long) ((i18 >> 1) + (i18 & 1))) | (((long) i10) << 2) | (((long) i12) << (iC2 + 2)) | (((long) (i17 & (~(i17 >> 31)))) << (iC2 + 33));
+        int i15 = i10 + 1;
+        int i16 = i12 + 1;
+        int i17 = iC2 - 13;
+        return (((long) (i15 & (~(i15 >> 31)))) << 33) | ((long) ((i17 >> 1) + (i17 & 1))) | (((long) i7) << 2) | (((long) i11) << (iC2 + 2)) | (((long) (i16 & (~(i16 >> 31)))) << (iC2 + 33));
     }
 
-    public static final long i(int i10, int i11, long j) {
-        int iJ = a.j(j) + i10;
+    public static final long i(int i7, int i10, long j) {
+        int iJ = a.j(j) + i7;
         if (iJ < 0) {
             iJ = 0;
         }
         int iH = a.h(j);
-        if (iH != Integer.MAX_VALUE && (iH = iH + i10) < 0) {
+        if (iH != Integer.MAX_VALUE && (iH = iH + i7) < 0) {
             iH = 0;
         }
-        int i12 = a.i(j) + i11;
-        if (i12 < 0) {
-            i12 = 0;
+        int i11 = a.i(j) + i10;
+        if (i11 < 0) {
+            i11 = 0;
         }
         int iG = a.g(j);
-        return a(iJ, iH, i12, (iG == Integer.MAX_VALUE || (iG = iG + i11) >= 0) ? iG : 0);
+        return a(iJ, iH, i11, (iG == Integer.MAX_VALUE || (iG = iG + i10) >= 0) ? iG : 0);
     }
 
-    public static final void j(int i10, int i11) {
-        throw new IllegalArgumentException(AbstractC0055b.j(i10, i11, "Can't represent a width of ", " and height of ", " in Constraints"));
+    public static final void j(int i7, int i10) {
+        throw new IllegalArgumentException(AbstractC0055b.j(i7, i10, "Can't represent a width of ", " and height of ", " in Constraints"));
     }
 
-    public static final Void k(int i10) {
-        throw new IllegalArgumentException(AbstractC2594p.c(i10, "Can't represent a size of ", " in Constraints"));
+    public static final Void k(int i7) {
+        throw new IllegalArgumentException(AbstractC2552p.c(i7, "Can't represent a size of ", " in Constraints"));
     }
 }

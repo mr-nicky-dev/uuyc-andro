@@ -1,17 +1,16 @@
 package com.remote.widget.floatwindow;
 
-import Oe.k;
-import Yd.c;
+import Ae.q;
+import Qe.k;
 import android.app.Application;
 import android.content.res.Configuration;
 import android.view.ViewGroup;
 import android.view.WindowManager;
 import android.widget.FrameLayout;
-import p010aa.h;
-import p111ha.s;
-import p357ye.p;
+import p013ae.b;
+import p042ca.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FullScreenFloatingView extends FrameLayout {
     public FullScreenFloatingView(Application application) {
@@ -20,13 +19,13 @@ public class FullScreenFloatingView extends FrameLayout {
 
     public final void a(WindowManager.LayoutParams layoutParams) {
         if (getFitFullScreen()) {
-            p pVar = s.f37025a;
-            h hVarF = s.f(true);
-            layoutParams.width = hVarF.f17344a;
-            layoutParams.height = hVarF.f17345b;
+            q qVar = p140ja.q.f39844a;
+            h hVarF = p140ja.q.f(true);
+            layoutParams.width = hVarF.f21804a;
+            layoutParams.height = hVarF.f21805b;
             layoutParams.flags |= 768;
         }
-        c.a(this, layoutParams);
+        b.a(this, layoutParams);
     }
 
     public boolean getFitFullScreen() {
@@ -43,11 +42,11 @@ public class FullScreenFloatingView extends FrameLayout {
             if (layoutParams2 == null) {
                 return;
             }
-            p pVar = s.f37025a;
-            h hVarF = s.f(true);
-            layoutParams2.width = hVarF.f17344a;
-            layoutParams2.height = hVarF.f17345b;
-            c.e(this, layoutParams2);
+            q qVar = p140ja.q.f39844a;
+            h hVarF = p140ja.q.f(true);
+            layoutParams2.width = hVarF.f21804a;
+            layoutParams2.height = hVarF.f21805b;
+            b.e(this, layoutParams2);
         }
     }
 }

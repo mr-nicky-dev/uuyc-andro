@@ -9,7 +9,7 @@ import java.io.OutputStream;
 import java.io.Reader;
 import java.io.Writer;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class IoUtils {
     private static final int BUFF_SIZE = 4096;
@@ -33,15 +33,15 @@ public class IoUtils {
         byte[] bArr = new byte[4096];
         long j = 0;
         while (true) {
-            int i10 = inputStream.read(bArr);
-            if (-1 == i10) {
+            int i7 = inputStream.read(bArr);
+            if (-1 == i7) {
                 return j;
             }
             if (j > 16777216 && !"com.huawei.health".equals(packageName)) {
                 throw new IOException("input data too large for byte.");
             }
-            outputStream.write(bArr, 0, i10);
-            j += (long) i10;
+            outputStream.write(bArr, 0, i7);
+            j += (long) i7;
         }
     }
 

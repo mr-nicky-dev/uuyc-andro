@@ -1,290 +1,316 @@
 .class public final LCe/k;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LCe/d;
-.implements LEe/d;
+.implements Ljava/io/Externalizable;
 
 
 # static fields
-.field public static final b:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+.field private static final serialVersionUID:J
 
 
 # instance fields
-.field public final a:LCe/d;
-
-.field private volatile result:Ljava/lang/Object;
+.field public a:LCe/g;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 3
-
-    .line 1
-    const-class v0, Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    const-string v1, "result"
-
-    .line 4
-    .line 5
-    const-class v2, LCe/k;
-
-    .line 6
-    .line 7
-    invoke-static {v2, v0, v1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 8
-    .line 9
-    .line 10
-    move-result-object v0
-
-    .line 11
-    sput-object v0, LCe/k;->b:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 12
-    .line 13
-    return-void
-.end method
-
-.method public constructor <init>(LCe/d;)V
+.method private final readResolve()Ljava/lang/Object;
     .locals 1
 
     .line 1
-    sget-object v0, LDe/a;->a:LDe/a;
+    iget-object v0, p0, LCe/k;->a:LCe/g;
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 4
-    .line 5
-    .line 6
-    iput-object p1, p0, LCe/k;->a:LCe/d;
-
-    .line 7
-    .line 8
-    iput-object v0, p0, LCe/k;->result:Ljava/lang/Object;
-
-    .line 9
-    .line 10
-    return-void
+    return-object v0
 .end method
 
 
 # virtual methods
-.method public final getCallerFrame()LEe/d;
-    .locals 2
+.method public final readExternal(Ljava/io/ObjectInput;)V
+    .locals 5
 
     .line 1
-    iget-object v0, p0, LCe/k;->a:LCe/d;
+    const-string v0, "input"
 
     .line 2
     .line 3
-    instance-of v1, v0, LEe/d;
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
-    if-eqz v1, :cond_0
-
     .line 6
-    .line 7
-    check-cast v0, LEe/d;
+    invoke-interface {p1}, Ljava/io/DataInput;->readByte()B
 
+    .line 7
     .line 8
     .line 9
-    return-object v0
-
-    .line 10
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 11
-    return-object v0
-.end method
-
-.method public final getContext()LCe/i;
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, LCe/k;->a:LCe/d;
-
-    .line 2
-    .line 3
-    invoke-interface {v0}, LCe/d;->getContext()LCe/i;
-
-    .line 4
-    .line 5
-    .line 6
-    move-result-object v0
-
-    .line 7
-    return-object v0
-.end method
-
-.method public final resumeWith(Ljava/lang/Object;)V
-    .locals 4
-
-    .line 1
-    :goto_0
-    iget-object v0, p0, LCe/k;->result:Ljava/lang/Object;
-
-    .line 2
-    .line 3
-    sget-object v1, LDe/a;->b:LDe/a;
-
-    .line 4
-    .line 5
-    if-ne v0, v1, :cond_2
-
-    .line 6
-    .line 7
-    sget-object v2, LCe/k;->b:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
-
-    .line 8
-    .line 9
-    :cond_0
-    invoke-virtual {v2, p0, v1, p1}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Z
-
-    .line 10
-    .line 11
-    .line 12
     move-result v0
 
-    .line 13
-    if-eqz v0, :cond_1
+    .line 10
+    if-nez v0, :cond_2
 
+    .line 11
+    .line 12
+    invoke-interface {p1}, Ljava/io/DataInput;->readInt()I
+
+    .line 13
     .line 14
     .line 15
-    return-void
+    move-result v0
 
     .line 16
-    :cond_1
-    invoke-virtual {v2, p0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    if-ltz v0, :cond_1
 
     .line 17
     .line 18
-    .line 19
-    move-result-object v0
+    new-instance v1, LCe/g;
 
+    .line 19
     .line 20
-    if-eq v0, v1, :cond_0
+    invoke-direct {v1, v0}, LCe/g;-><init>(I)V
 
     .line 21
     .line 22
-    goto :goto_0
-
     .line 23
-    :cond_2
-    sget-object v1, LDe/a;->a:LDe/a;
+    const/4 v2, 0x0
 
     .line 24
+    :goto_0
+    if-ge v2, v0, :cond_0
+
     .line 25
-    if-ne v0, v1, :cond_5
-
     .line 26
-    .line 27
-    sget-object v0, LCe/k;->b:Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;
+    invoke-interface {p1}, Ljava/io/ObjectInput;->readObject()Ljava/lang/Object;
 
+    .line 27
     .line 28
     .line 29
-    sget-object v2, LDe/a;->c:LDe/a;
+    move-result-object v3
 
     .line 30
-    .line 31
-    :cond_3
-    invoke-virtual {v0, p0, v1, v2}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->compareAndSet(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-interface {p1}, Ljava/io/ObjectInput;->readObject()Ljava/lang/Object;
 
+    .line 31
     .line 32
     .line 33
+    move-result-object v4
+
     .line 34
-    move-result v3
+    invoke-virtual {v1, v3, v4}, LCe/g;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 35
-    if-eqz v3, :cond_4
-
     .line 36
     .line 37
-    iget-object v0, p0, LCe/k;->a:LCe/d;
+    add-int/lit8 v2, v2, 0x1
 
     .line 38
     .line 39
-    invoke-interface {v0, p1}, LCe/d;->resumeWith(Ljava/lang/Object;)V
+    goto :goto_0
 
     .line 40
+    :cond_0
+    invoke-virtual {v1}, LCe/g;->b()LCe/g;
+
     .line 41
     .line 42
-    return-void
-
     .line 43
-    :cond_4
-    invoke-virtual {v0, p0}, Ljava/util/concurrent/atomic/AtomicReferenceFieldUpdater;->get(Ljava/lang/Object;)Ljava/lang/Object;
+    move-result-object p1
 
     .line 44
+    iput-object p1, p0, LCe/k;->a:LCe/g;
+
     .line 45
     .line 46
-    move-result-object v3
+    return-void
 
     .line 47
-    if-eq v3, v1, :cond_3
+    :cond_1
+    new-instance p1, Ljava/io/InvalidObjectException;
 
     .line 48
     .line 49
-    goto :goto_0
+    new-instance v1, Ljava/lang/StringBuilder;
 
     .line 50
-    :cond_5
-    new-instance p1, Ljava/lang/IllegalStateException;
-
     .line 51
+    const-string v2, "Illegal size value: "
+
     .line 52
-    const-string v0, "Already resumed"
-
     .line 53
-    .line 54
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
+    .line 54
     .line 55
     .line 56
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
     .line 57
+    .line 58
+    .line 59
+    const/16 v0, 0x2e
+
+    .line 60
+    .line 61
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 62
+    .line 63
+    .line 64
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 65
+    .line 66
+    .line 67
+    move-result-object v0
+
+    .line 68
+    invoke-direct {p1, v0}, Ljava/io/InvalidObjectException;-><init>(Ljava/lang/String;)V
+
+    .line 69
+    .line 70
+    .line 71
+    throw p1
+
+    .line 72
+    :cond_2
+    new-instance p1, Ljava/io/InvalidObjectException;
+
+    .line 73
+    .line 74
+    const-string v1, "Unsupported flags value: "
+
+    .line 75
+    .line 76
+    invoke-static {v0, v1}, Lh8/e;->i(ILjava/lang/String;)Ljava/lang/String;
+
+    .line 77
+    .line 78
+    .line 79
+    move-result-object v0
+
+    .line 80
+    invoke-direct {p1, v0}, Ljava/io/InvalidObjectException;-><init>(Ljava/lang/String;)V
+
+    .line 81
+    .line 82
+    .line 83
     throw p1
 .end method
 
-.method public final toString()Ljava/lang/String;
-    .locals 2
+.method public final writeExternal(Ljava/io/ObjectOutput;)V
+    .locals 3
 
     .line 1
-    new-instance v0, Ljava/lang/StringBuilder;
+    const-string v0, "output"
 
     .line 2
     .line 3
-    const-string v1, "SafeContinuation for "
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
-
     .line 6
-    .line 7
-    .line 8
-    iget-object v1, p0, LCe/k;->a:LCe/d;
+    const/4 v0, 0x0
 
+    .line 7
+    invoke-interface {p1, v0}, Ljava/io/DataOutput;->writeByte(I)V
+
+    .line 8
     .line 9
     .line 10
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    iget-object v0, p0, LCe/k;->a:LCe/g;
 
     .line 11
     .line 12
-    .line 13
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    iget v0, v0, LCe/g;->i:I
 
+    .line 13
     .line 14
+    invoke-interface {p1, v0}, Ljava/io/DataOutput;->writeInt(I)V
+
     .line 15
     .line 16
+    .line 17
+    iget-object v0, p0, LCe/k;->a:LCe/g;
+
+    .line 18
+    .line 19
+    invoke-virtual {v0}, LCe/g;->entrySet()Ljava/util/Set;
+
+    .line 20
+    .line 21
+    .line 22
     move-result-object v0
 
-    .line 17
-    return-object v0
+    .line 23
+    check-cast v0, LCe/h;
+
+    .line 24
+    .line 25
+    invoke-virtual {v0}, LCe/h;->iterator()Ljava/util/Iterator;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object v0
+
+    .line 29
+    :goto_0
+    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+
+    .line 30
+    .line 31
+    .line 32
+    move-result v1
+
+    .line 33
+    if-eqz v1, :cond_0
+
+    .line 34
+    .line 35
+    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+
+    .line 36
+    .line 37
+    .line 38
+    move-result-object v1
+
+    .line 39
+    check-cast v1, Ljava/util/Map$Entry;
+
+    .line 40
+    .line 41
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
+    .line 42
+    .line 43
+    .line 44
+    move-result-object v2
+
+    .line 45
+    invoke-interface {p1, v2}, Ljava/io/ObjectOutput;->writeObject(Ljava/lang/Object;)V
+
+    .line 46
+    .line 47
+    .line 48
+    invoke-interface {v1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v1
+
+    .line 52
+    invoke-interface {p1, v1}, Ljava/io/ObjectOutput;->writeObject(Ljava/lang/Object;)V
+
+    .line 53
+    .line 54
+    .line 55
+    goto :goto_0
+
+    .line 56
+    :cond_0
+    return-void
 .end method

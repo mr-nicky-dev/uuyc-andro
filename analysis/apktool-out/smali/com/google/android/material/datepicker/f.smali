@@ -1,6 +1,6 @@
 .class public final Lcom/google/android/material/datepicker/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/view/View$OnClickListener;
@@ -98,7 +98,7 @@
     move-result-object v1
 
     .line 28
-    invoke-virtual {v1}, Lf3/D;->c()I
+    invoke-virtual {v1}, Lf3/D;->a()I
 
     .line 29
     .line 30
@@ -151,7 +151,7 @@
     .line 53
     .line 54
     .line 55
-    invoke-virtual {p1, v0}, Lcom/google/android/material/datepicker/MaterialCalendar;->h(Lcom/google/android/material/datepicker/Month;)V
+    invoke-virtual {p1, v0}, Lcom/google/android/material/datepicker/MaterialCalendar;->g(Lcom/google/android/material/datepicker/Month;)V
 
     .line 56
     .line 57
@@ -238,7 +238,7 @@
     .line 96
     .line 97
     .line 98
-    invoke-virtual {p1, v0}, Lcom/google/android/material/datepicker/MaterialCalendar;->h(Lcom/google/android/material/datepicker/Month;)V
+    invoke-virtual {p1, v0}, Lcom/google/android/material/datepicker/MaterialCalendar;->g(Lcom/google/android/material/datepicker/Month;)V
 
     .line 99
     .line 100

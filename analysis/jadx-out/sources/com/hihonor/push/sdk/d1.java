@@ -4,7 +4,7 @@ import com.hihonor.push.framework.aidl.IMessageEntity;
 import com.hihonor.push.sdk.common.data.ApiException;
 import com.hihonor.push.sdk.internal.HonorPushErrorEnum;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class d1 extends f1<Void> {
     public d1(String str, IMessageEntity iMessageEntity) {
@@ -17,10 +17,10 @@ public class d1 extends f1<Void> {
             apiException = HonorPushErrorEnum.ERROR_UNKNOWN.toApiException();
         }
         if (apiException.getErrorCode() == HonorPushErrorEnum.SUCCESS.getErrorCode()) {
-            this.f25430a.a((Object) null);
+            this.f24663a.a((Object) null);
         } else {
             apiException.getErrorCode();
-            this.f25430a.a((Exception) apiException);
+            this.f24663a.a((Exception) apiException);
         }
     }
 }

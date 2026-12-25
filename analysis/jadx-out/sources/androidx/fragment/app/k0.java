@@ -1,7 +1,7 @@
 package androidx.fragment.app;
 
 import A0.AbstractC0055b;
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.content.res.Resources;
 import android.os.BadParcelableException;
 import android.os.Bundle;
@@ -16,49 +16,49 @@ import androidx.appcompat.app.AppCompatActivity;
 import com.netease.uuremote.R;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class k0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final H f19108a;
+    public final H f19648a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final l0 f19109b;
+    public final l0 f19649b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Fragment f19110c;
+    public final Fragment f19650c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public boolean f19111d = false;
+    public boolean f19651d = false;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f19112e = -1;
+    public int f19652e = -1;
 
     public k0(H h5, l0 l0Var, Fragment fragment) {
-        this.f19108a = h5;
-        this.f19109b = l0Var;
-        this.f19110c = fragment;
+        this.f19648a = h5;
+        this.f19649b = l0Var;
+        this.f19650c = fragment;
     }
 
     public final void a() {
         boolean zM = e0.M(3);
-        Fragment fragment = this.f19110c;
+        Fragment fragment = this.f19650c;
         if (zM) {
             Log.d("FragmentManager", "moveto ACTIVITY_CREATED: " + fragment);
         }
         Bundle bundle = fragment.mSavedFragmentState;
         fragment.performActivityCreated(bundle != null ? bundle.getBundle("savedInstanceState") : null);
-        this.f19108a.a(fragment, false);
+        this.f19648a.a(fragment, false);
     }
 
     public final void b() {
         Fragment fragment;
         View view;
         View view2;
-        Fragment fragment2 = this.f19110c;
+        Fragment fragment2 = this.f19650c;
         View view3 = fragment2.mContainer;
         while (true) {
             fragment = null;
@@ -77,23 +77,23 @@ public final class k0 {
         }
         Fragment parentFragment = fragment2.getParentFragment();
         if (fragment != null && !fragment.equals(parentFragment)) {
-            int i10 = fragment2.mContainerId;
-            M2.b bVar = M2.c.f9068a;
+            int i7 = fragment2.mContainerId;
+            M2.b bVar = M2.c.f9325a;
             StringBuilder sb2 = new StringBuilder("Attempting to nest fragment ");
             sb2.append(fragment2);
             sb2.append(" within the view of parent fragment ");
             sb2.append(fragment);
             sb2.append(" via container with ID ");
-            M2.c.b(new M2.a(fragment2, AbstractC0055b.n(sb2, " without using parent's childFragmentManager", i10)));
+            M2.c.b(new M2.a(fragment2, AbstractC0055b.n(sb2, " without using parent's childFragmentManager", i7)));
             M2.c.a(fragment2).getClass();
         }
-        ArrayList arrayList = this.f19109b.f19126a;
+        ArrayList arrayList = this.f19649b.f19666a;
         ViewGroup viewGroup = fragment2.mContainer;
         int iIndexOfChild = -1;
         if (viewGroup != null) {
             int iIndexOf = arrayList.indexOf(fragment2);
-            for (int i11 = iIndexOf - 1; i11 >= 0; i11--) {
-                Fragment fragment4 = (Fragment) arrayList.get(i11);
+            for (int i10 = iIndexOf - 1; i10 >= 0; i10--) {
+                Fragment fragment4 = (Fragment) arrayList.get(i10);
                 if (fragment4.mContainer == viewGroup && (view2 = fragment4.mView) != null) {
                     iIndexOfChild = viewGroup.indexOfChild(view2) + 1;
                 }
@@ -115,15 +115,15 @@ public final class k0 {
 
     public final void c() {
         boolean zM = e0.M(3);
-        Fragment fragment = this.f19110c;
+        Fragment fragment = this.f19650c;
         if (zM) {
             Log.d("FragmentManager", "moveto ATTACHED: " + fragment);
         }
         Fragment fragment2 = fragment.mTarget;
         k0 k0Var = null;
-        l0 l0Var = this.f19109b;
+        l0 l0Var = this.f19649b;
         if (fragment2 != null) {
-            k0 k0Var2 = (k0) l0Var.f19127b.get(fragment2.mWho);
+            k0 k0Var2 = (k0) l0Var.f19667b.get(fragment2.mWho);
             if (k0Var2 == null) {
                 throw new IllegalStateException("Fragment " + fragment + " declared target fragment " + fragment.mTarget + " that does not belong to this FragmentManager!");
             }
@@ -132,7 +132,7 @@ public final class k0 {
             k0Var = k0Var2;
         } else {
             String str = fragment.mTargetWho;
-            if (str != null && (k0Var = (k0) l0Var.f19127b.get(str)) == null) {
+            if (str != null && (k0Var = (k0) l0Var.f19667b.get(str)) == null) {
                 StringBuilder sb2 = new StringBuilder("Fragment ");
                 sb2.append(fragment);
                 sb2.append(" declared target fragment ");
@@ -143,22 +143,22 @@ public final class k0 {
             k0Var.k();
         }
         e0 e0Var = fragment.mFragmentManager;
-        fragment.mHost = e0Var.f19085x;
+        fragment.mHost = e0Var.f19625x;
         fragment.mParentFragment = e0Var.z;
-        H h5 = this.f19108a;
+        H h5 = this.f19648a;
         h5.g(fragment, false);
         fragment.performAttach();
         h5.b(fragment, false);
     }
 
     public final int d() {
-        Fragment fragment = this.f19110c;
+        Fragment fragment = this.f19650c;
         if (fragment.mFragmentManager == null) {
             return fragment.mState;
         }
-        int iMin = this.f19112e;
+        int iMin = this.f19652e;
         int iOrdinal = fragment.mMaxState.ordinal();
-        int i10 = 0;
+        int i7 = 0;
         if (iOrdinal == 1) {
             iMin = Math.min(iMin, 0);
         } else if (iOrdinal == 2) {
@@ -170,13 +170,13 @@ public final class k0 {
         }
         if (fragment.mFromLayout) {
             if (fragment.mInLayout) {
-                iMin = Math.max(this.f19112e, 2);
+                iMin = Math.max(this.f19652e, 2);
                 View view = fragment.mView;
                 if (view != null && view.getParent() == null) {
                     iMin = Math.min(iMin, 2);
                 }
             } else {
-                iMin = this.f19112e < 4 ? Math.min(iMin, fragment.mState) : Math.min(iMin, 1);
+                iMin = this.f19652e < 4 ? Math.min(iMin, fragment.mState) : Math.min(iMin, 1);
             }
         }
         if (fragment.mInDynamicContainer && fragment.mContainer == null) {
@@ -187,19 +187,19 @@ public final class k0 {
         }
         ViewGroup viewGroup = fragment.mContainer;
         if (viewGroup != null) {
-            C1146n c1146nJ = C1146n.j(viewGroup, fragment.getParentFragmentManager());
-            A0 a0G = c1146nJ.g(fragment);
-            int i11 = a0G != null ? a0G.f18892b : 0;
-            A0 a0H = c1146nJ.h(fragment);
-            i10 = a0H != null ? a0H.f18892b : 0;
-            int i12 = i11 == 0 ? -1 : B0.f18901a[AbstractC2594p.l(i11)];
-            if (i12 != -1 && i12 != 1) {
-                i10 = i11;
+            C1178n c1178nJ = C1178n.j(viewGroup, fragment.getParentFragmentManager());
+            A0 a0G = c1178nJ.g(fragment);
+            int i10 = a0G != null ? a0G.f19432b : 0;
+            A0 a0H = c1178nJ.h(fragment);
+            i7 = a0H != null ? a0H.f19432b : 0;
+            int i11 = i10 == 0 ? -1 : B0.f19441a[AbstractC2552p.l(i10)];
+            if (i11 != -1 && i11 != 1) {
+                i7 = i10;
             }
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             iMin = Math.min(iMin, 6);
-        } else if (i10 == 3) {
+        } else if (i7 == 3) {
             iMin = Math.max(iMin, 3);
         } else if (fragment.mRemoving) {
             iMin = fragment.isInBackStack() ? Math.min(iMin, 1) : Math.min(iMin, -1);
@@ -218,7 +218,7 @@ public final class k0 {
 
     public final void e() {
         boolean zM = e0.M(3);
-        Fragment fragment = this.f19110c;
+        Fragment fragment = this.f19650c;
         if (zM) {
             Log.d("FragmentManager", "moveto CREATED: " + fragment);
         }
@@ -228,7 +228,7 @@ public final class k0 {
             fragment.mState = 1;
             fragment.restoreChildFragmentState();
         } else {
-            H h5 = this.f19108a;
+            H h5 = this.f19648a;
             h5.h(fragment, false);
             fragment.performCreate(bundle2);
             h5.c(fragment, false);
@@ -237,7 +237,7 @@ public final class k0 {
 
     public final void f() {
         String resourceName;
-        Fragment fragment = this.f19110c;
+        Fragment fragment = this.f19650c;
         if (fragment.mFromLayout) {
             return;
         }
@@ -252,12 +252,12 @@ public final class k0 {
         if (viewGroup2 != null) {
             viewGroup = viewGroup2;
         } else {
-            int i10 = fragment.mContainerId;
-            if (i10 != 0) {
-                if (i10 == -1) {
-                    throw new IllegalArgumentException(AbstractC0978a.l("Cannot create fragment ", fragment, " for a container view with no id"));
+            int i7 = fragment.mContainerId;
+            if (i7 != 0) {
+                if (i7 == -1) {
+                    throw new IllegalArgumentException(AbstractC0945a.l("Cannot create fragment ", fragment, " for a container view with no id"));
                 }
-                viewGroup = (ViewGroup) fragment.mFragmentManager.f19086y.b(i10);
+                viewGroup = (ViewGroup) fragment.mFragmentManager.f19626y.b(i7);
                 if (viewGroup == null) {
                     if (!fragment.mRestored && !fragment.mInDynamicContainer) {
                         try {
@@ -268,7 +268,7 @@ public final class k0 {
                         throw new IllegalArgumentException("No view found for id 0x" + Integer.toHexString(fragment.mContainerId) + " (" + resourceName + ") for fragment " + fragment);
                     }
                 } else if (!(viewGroup instanceof FragmentContainerView)) {
-                    M2.b bVar = M2.c.f9068a;
+                    M2.b bVar = M2.c.f9325a;
                     M2.c.b(new M2.a(fragment, "Attempting to add fragment " + fragment + " to container " + viewGroup + " which is not a FragmentContainerView"));
                     M2.c.a(fragment).getClass();
                 }
@@ -290,14 +290,14 @@ public final class k0 {
             }
             if (fragment.mView.isAttachedToWindow()) {
                 View view = fragment.mView;
-                WeakHashMap weakHashMap = p306v2.Q.f47586a;
-                p306v2.F.c(view);
+                WeakHashMap weakHashMap = p305v2.O.f47660a;
+                p305v2.D.c(view);
             } else {
                 View view2 = fragment.mView;
                 view2.addOnAttachStateChangeListener(new j0(view2));
             }
             fragment.performViewCreated();
-            this.f19108a.m(fragment, fragment.mView, bundle2, false);
+            this.f19648a.m(fragment, fragment.mView, bundle2, false);
             int visibility = fragment.mView.getVisibility();
             fragment.setPostOnViewCreatedAlpha(fragment.mView.getAlpha());
             if (fragment.mContainer != null && visibility == 0) {
@@ -317,19 +317,19 @@ public final class k0 {
     public final void g() {
         Fragment fragmentB;
         boolean zM = e0.M(3);
-        Fragment fragment = this.f19110c;
+        Fragment fragment = this.f19650c;
         if (zM) {
             Log.d("FragmentManager", "movefrom CREATED: " + fragment);
         }
         boolean zIsChangingConfigurations = true;
         boolean z = fragment.mRemoving && !fragment.isInBackStack();
-        l0 l0Var = this.f19109b;
+        l0 l0Var = this.f19649b;
         if (z && !fragment.mBeingSaved) {
             l0Var.i(null, fragment.mWho);
         }
         if (!z) {
-            h0 h0Var = l0Var.f19129d;
-            if (!((h0Var.f19096b.containsKey(fragment.mWho) && h0Var.f19099e) ? h0Var.f19100f : true)) {
+            h0 h0Var = l0Var.f19669d;
+            if (!((h0Var.f19636b.containsKey(fragment.mWho) && h0Var.f19639e) ? h0Var.f19640f : true)) {
                 String str = fragment.mTargetWho;
                 if (str != null && (fragmentB = l0Var.b(str)) != null && fragmentB.mRetainInstance) {
                     fragment.mTarget = fragmentB;
@@ -340,21 +340,21 @@ public final class k0 {
         }
         K k = fragment.mHost;
         if (k instanceof androidx.lifecycle.e0) {
-            zIsChangingConfigurations = l0Var.f19129d.f19100f;
+            zIsChangingConfigurations = l0Var.f19669d.f19640f;
         } else {
-            AppCompatActivity appCompatActivity = k.f18979b;
+            AppCompatActivity appCompatActivity = k.f19519b;
             if (appCompatActivity != null) {
                 zIsChangingConfigurations = true ^ appCompatActivity.isChangingConfigurations();
             }
         }
         if ((z && !fragment.mBeingSaved) || zIsChangingConfigurations) {
-            l0Var.f19129d.z(fragment, false);
+            l0Var.f19669d.z(fragment, false);
         }
         fragment.performDestroy();
-        this.f19108a.d(fragment, false);
+        this.f19648a.d(fragment, false);
         for (k0 k0Var : l0Var.d()) {
             if (k0Var != null) {
-                Fragment fragment2 = k0Var.f19110c;
+                Fragment fragment2 = k0Var.f19650c;
                 if (fragment.mWho.equals(fragment2.mTargetWho)) {
                     fragment2.mTarget = fragment;
                     fragment2.mTargetWho = null;
@@ -371,7 +371,7 @@ public final class k0 {
     public final void h() {
         View view;
         boolean zM = e0.M(3);
-        Fragment fragment = this.f19110c;
+        Fragment fragment = this.f19650c;
         if (zM) {
             Log.d("FragmentManager", "movefrom CREATE_VIEW: " + fragment);
         }
@@ -380,7 +380,7 @@ public final class k0 {
             viewGroup.removeView(view);
         }
         fragment.performDestroyView();
-        this.f19108a.n(fragment, false);
+        this.f19648a.n(fragment, false);
         fragment.mContainer = null;
         fragment.mView = null;
         fragment.mViewLifecycleOwner = null;
@@ -390,19 +390,19 @@ public final class k0 {
 
     public final void i() {
         boolean zM = e0.M(3);
-        Fragment fragment = this.f19110c;
+        Fragment fragment = this.f19650c;
         if (zM) {
             Log.d("FragmentManager", "movefrom ATTACHED: " + fragment);
         }
         fragment.performDetach();
-        this.f19108a.e(fragment, false);
+        this.f19648a.e(fragment, false);
         fragment.mState = -1;
         fragment.mHost = null;
         fragment.mParentFragment = null;
         fragment.mFragmentManager = null;
         if (!fragment.mRemoving || fragment.isInBackStack()) {
-            h0 h0Var = this.f19109b.f19129d;
-            if (!((h0Var.f19096b.containsKey(fragment.mWho) && h0Var.f19099e) ? h0Var.f19100f : true)) {
+            h0 h0Var = this.f19649b.f19669d;
+            if (!((h0Var.f19636b.containsKey(fragment.mWho) && h0Var.f19639e) ? h0Var.f19640f : true)) {
                 return;
             }
         }
@@ -413,7 +413,7 @@ public final class k0 {
     }
 
     public final void j() {
-        Fragment fragment = this.f19110c;
+        Fragment fragment = this.f19650c;
         if (fragment.mFromLayout && fragment.mInLayout && !fragment.mPerformedCreateView) {
             if (e0.M(3)) {
                 Log.d("FragmentManager", "moveto CREATE_VIEW: " + fragment);
@@ -429,7 +429,7 @@ public final class k0 {
                     fragment.mView.setVisibility(8);
                 }
                 fragment.performViewCreated();
-                this.f19108a.m(fragment, fragment.mView, bundle2, false);
+                this.f19648a.m(fragment, fragment.mView, bundle2, false);
                 fragment.mState = 2;
             }
         }
@@ -439,8 +439,8 @@ public final class k0 {
         ViewGroup viewGroup;
         ViewGroup viewGroup2;
         ViewGroup viewGroup3;
-        boolean z = this.f19111d;
-        Fragment fragment = this.f19110c;
+        boolean z = this.f19651d;
+        Fragment fragment = this.f19650c;
         if (z) {
             if (e0.M(2)) {
                 Log.v("FragmentManager", "Ignoring re-entrant call to moveToExpectedState() for " + fragment);
@@ -449,19 +449,19 @@ public final class k0 {
             return;
         }
         try {
-            this.f19111d = true;
+            this.f19651d = true;
             boolean z2 = false;
             while (true) {
                 int iD = d();
-                int i10 = fragment.mState;
-                int i11 = 3;
-                l0 l0Var = this.f19109b;
-                if (iD == i10) {
-                    if (!z2 && i10 == -1 && fragment.mRemoving && !fragment.isInBackStack() && !fragment.mBeingSaved) {
+                int i7 = fragment.mState;
+                int i10 = 3;
+                l0 l0Var = this.f19649b;
+                if (iD == i7) {
+                    if (!z2 && i7 == -1 && fragment.mRemoving && !fragment.isInBackStack() && !fragment.mBeingSaved) {
                         if (e0.M(3)) {
                             Log.d("FragmentManager", "Cleaning up state of never attached fragment: " + fragment);
                         }
-                        l0Var.f19129d.z(fragment, true);
+                        l0Var.f19669d.z(fragment, true);
                         l0Var.h(this);
                         if (e0.M(3)) {
                             Log.d("FragmentManager", "initState called for fragment: " + fragment);
@@ -470,39 +470,39 @@ public final class k0 {
                     }
                     if (fragment.mHiddenChanged) {
                         if (fragment.mView != null && (viewGroup = fragment.mContainer) != null) {
-                            C1146n c1146nJ = C1146n.j(viewGroup, fragment.getParentFragmentManager());
+                            C1178n c1178nJ = C1178n.j(viewGroup, fragment.getParentFragmentManager());
                             if (fragment.mHidden) {
                                 if (e0.M(2)) {
                                     Log.v("FragmentManager", "SpecialEffectsController: Enqueuing hide operation for fragment " + fragment);
                                 }
-                                c1146nJ.d(3, 1, this);
+                                c1178nJ.d(3, 1, this);
                             } else {
                                 if (e0.M(2)) {
                                     Log.v("FragmentManager", "SpecialEffectsController: Enqueuing show operation for fragment " + fragment);
                                 }
-                                c1146nJ.d(2, 1, this);
+                                c1178nJ.d(2, 1, this);
                             }
                         }
                         e0 e0Var = fragment.mFragmentManager;
                         if (e0Var != null && fragment.mAdded && e0.N(fragment)) {
-                            e0Var.f19055H = true;
+                            e0Var.f19595H = true;
                         }
                         fragment.mHiddenChanged = false;
                         fragment.onHiddenChanged(fragment.mHidden);
                         fragment.mChildFragmentManager.o();
                     }
-                    this.f19111d = false;
+                    this.f19651d = false;
                     return;
                 }
-                H h5 = this.f19108a;
-                if (iD <= i10) {
-                    switch (i10 - 1) {
+                H h5 = this.f19648a;
+                if (iD <= i7) {
+                    switch (i7 - 1) {
                         case -1:
                             i();
                             break;
                         case 0:
                             if (fragment.mBeingSaved) {
-                                if (((Bundle) l0Var.f19128c.get(fragment.mWho)) == null) {
+                                if (((Bundle) l0Var.f19668c.get(fragment.mWho)) == null) {
                                     l0Var.i(n(), fragment.mWho);
                                 }
                             }
@@ -526,11 +526,11 @@ public final class k0 {
                                 o();
                             }
                             if (fragment.mView != null && (viewGroup2 = fragment.mContainer) != null) {
-                                C1146n c1146nJ2 = C1146n.j(viewGroup2, fragment.getParentFragmentManager());
+                                C1178n c1178nJ2 = C1178n.j(viewGroup2, fragment.getParentFragmentManager());
                                 if (e0.M(2)) {
                                     Log.v("FragmentManager", "SpecialEffectsController: Enqueuing remove operation for fragment " + fragment);
                                 }
-                                c1146nJ2.d(1, 3, this);
+                                c1178nJ2.d(1, 3, this);
                             }
                             fragment.mState = 3;
                             break;
@@ -553,7 +553,7 @@ public final class k0 {
                             break;
                     }
                 } else {
-                    switch (i10 + 1) {
+                    switch (i7 + 1) {
                         case 0:
                             c();
                             break;
@@ -569,20 +569,20 @@ public final class k0 {
                             break;
                         case 4:
                             if (fragment.mView != null && (viewGroup3 = fragment.mContainer) != null) {
-                                C1146n c1146nJ3 = C1146n.j(viewGroup3, fragment.getParentFragmentManager());
+                                C1178n c1178nJ3 = C1178n.j(viewGroup3, fragment.getParentFragmentManager());
                                 int visibility = fragment.mView.getVisibility();
                                 if (visibility == 0) {
-                                    i11 = 2;
+                                    i10 = 2;
                                 } else if (visibility == 4) {
-                                    i11 = 4;
+                                    i10 = 4;
                                 } else if (visibility != 8) {
                                     throw new IllegalArgumentException("Unknown visibility " + visibility);
                                 }
-                                H.b.s(i11, "finalState");
+                                H.b.s(i10, "finalState");
                                 if (e0.M(2)) {
                                     Log.v("FragmentManager", "SpecialEffectsController: Enqueuing add operation for fragment " + fragment);
                                 }
-                                c1146nJ3.d(i11, 2, this);
+                                c1178nJ3.d(i10, 2, this);
                             }
                             fragment.mState = 4;
                             break;
@@ -604,13 +604,13 @@ public final class k0 {
                 z2 = true;
             }
         } catch (Throwable th) {
-            this.f19111d = false;
+            this.f19651d = false;
             throw th;
         }
     }
 
     public final void l(ClassLoader classLoader) {
-        Fragment fragment = this.f19110c;
+        Fragment fragment = this.f19650c;
         Bundle bundle = fragment.mSavedFragmentState;
         if (bundle == null) {
             return;
@@ -624,14 +624,14 @@ public final class k0 {
             fragment.mSavedViewRegistryState = fragment.mSavedFragmentState.getBundle("viewRegistryState");
             FragmentState fragmentState = (FragmentState) fragment.mSavedFragmentState.getParcelable("state");
             if (fragmentState != null) {
-                fragment.mTargetWho = fragmentState.f18961m;
-                fragment.mTargetRequestCode = fragmentState.f18962n;
+                fragment.mTargetWho = fragmentState.f19501m;
+                fragment.mTargetRequestCode = fragmentState.f19502n;
                 Boolean bool = fragment.mSavedUserVisibleHint;
                 if (bool != null) {
                     fragment.mUserVisibleHint = bool.booleanValue();
                     fragment.mSavedUserVisibleHint = null;
                 } else {
-                    fragment.mUserVisibleHint = fragmentState.f18963o;
+                    fragment.mUserVisibleHint = fragmentState.f19503o;
                 }
             }
             if (fragment.mUserVisibleHint) {
@@ -650,7 +650,7 @@ public final class k0 {
         boolean zRequestFocus;
         String str;
         boolean zM = e0.M(3);
-        Fragment fragment = this.f19110c;
+        Fragment fragment = this.f19650c;
         if (zM) {
             Log.d("FragmentManager", "moveto RESUMED: " + fragment);
         }
@@ -706,8 +706,8 @@ public final class k0 {
         }
         fragment.setFocusedView(null);
         fragment.performResume();
-        this.f19108a.i(fragment, false);
-        this.f19109b.i(null, fragment.mWho);
+        this.f19648a.i(fragment, false);
+        this.f19649b.i(null, fragment.mWho);
         fragment.mSavedFragmentState = null;
         fragment.mSavedViewState = null;
         fragment.mSavedViewRegistryState = null;
@@ -716,7 +716,7 @@ public final class k0 {
     public final Bundle n() {
         Bundle bundle;
         Bundle bundle2 = new Bundle();
-        Fragment fragment = this.f19110c;
+        Fragment fragment = this.f19650c;
         if (fragment.mState == -1 && (bundle = fragment.mSavedFragmentState) != null) {
             bundle2.putAll(bundle);
         }
@@ -727,7 +727,7 @@ public final class k0 {
             if (!bundle3.isEmpty()) {
                 bundle2.putBundle("savedInstanceState", bundle3);
             }
-            this.f19108a.j(fragment, bundle3, false);
+            this.f19648a.j(fragment, bundle3, false);
             Bundle bundle4 = new Bundle();
             fragment.mSavedStateRegistryController.c(bundle4);
             if (!bundle4.isEmpty()) {
@@ -757,7 +757,7 @@ public final class k0 {
     }
 
     public final void o() {
-        Fragment fragment = this.f19110c;
+        Fragment fragment = this.f19650c;
         if (fragment.mView == null) {
             return;
         }
@@ -770,7 +770,7 @@ public final class k0 {
             fragment.mSavedViewState = sparseArray;
         }
         Bundle bundle = new Bundle();
-        fragment.mViewLifecycleOwner.f19175e.c(bundle);
+        fragment.mViewLifecycleOwner.f19715e.c(bundle);
         if (bundle.isEmpty()) {
             return;
         }
@@ -778,10 +778,10 @@ public final class k0 {
     }
 
     public k0(H h5, l0 l0Var, ClassLoader classLoader, T t10, Bundle bundle) {
-        this.f19108a = h5;
-        this.f19109b = l0Var;
+        this.f19648a = h5;
+        this.f19649b = l0Var;
         Fragment fragmentA = ((FragmentState) bundle.getParcelable("state")).a(t10);
-        this.f19110c = fragmentA;
+        this.f19650c = fragmentA;
         fragmentA.mSavedFragmentState = bundle;
         Bundle bundle2 = bundle.getBundle("arguments");
         if (bundle2 != null) {
@@ -794,9 +794,9 @@ public final class k0 {
     }
 
     public k0(H h5, l0 l0Var, Fragment fragment, Bundle bundle) {
-        this.f19108a = h5;
-        this.f19109b = l0Var;
-        this.f19110c = fragment;
+        this.f19648a = h5;
+        this.f19649b = l0Var;
+        this.f19650c = fragment;
         fragment.mSavedViewState = null;
         fragment.mSavedViewRegistryState = null;
         fragment.mBackStackNesting = 0;

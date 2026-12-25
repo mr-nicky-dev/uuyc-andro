@@ -1,20 +1,19 @@
 package com.remote.app.ui.activity;
 
-import Bf.s;
-import K8.b;
-import Oe.k;
-import Oe.w;
-import Of.l;
-import Xb.a0;
-import Xb.b0;
+import Df.s;
+import Qe.k;
+import Qe.w;
+import Y4.b;
+import Zb.a0;
+import Zb.b0;
 import android.content.Intent;
 import com.alibaba.android.arouter.facade.annotation.Route;
 import com.huawei.hms.support.api.entity.core.CommonCode;
 import com.remote.provider.BlinkActivity;
-import da.h;
-import p257rb.a;
+import fa.h;
+import p284tb.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Route(path = "/app/ComposeMainActivity")
 public final class ComposeMainActivity extends BlinkActivity {
@@ -59,14 +58,14 @@ public final class ComposeMainActivity extends BlinkActivity {
         setIntent(intent);
         String stringExtra = intent.getStringExtra("main_ui_param");
         if (stringExtra != null) {
-            s sVar = h.f32575a;
+            s sVar = h.f36221a;
             try {
                 if (stringExtra.length() == 0) {
                     objB = null;
                 } else {
-                    s sVar2 = h.f32575a;
+                    s sVar2 = h.f36221a;
                     sVar2.getClass();
-                    objB = sVar2.b(l.K(a0.Companion.serializer()), stringExtra);
+                    objB = sVar2.b(b.A(a0.Companion.serializer()), stringExtra);
                 }
             } catch (Exception e5) {
                 a.c("JsonIO", stringExtra, e5);
@@ -75,13 +74,13 @@ public final class ComposeMainActivity extends BlinkActivity {
         } else {
             a0Var = null;
         }
-        String str = a0Var != null ? a0Var.f15728a : null;
+        String str = a0Var != null ? a0Var.f17015a : null;
         if (str != null) {
-            p295u8.a aVar = jg.a.f39813b;
+            p296u8.a aVar = lg.a.f41117b;
             if (aVar == null) {
                 throw new IllegalStateException("KoinApplication has not been started");
             }
-            ((b) ((sg.a) aVar.f46998d).f46145d.c(w.a(b.class), null, null)).k(b0.valueOf(str), a0Var.f15729b);
+            ((K8.a) ((ug.a) aVar.f47156d).f47605d.c(w.a(K8.a.class), null, null)).k(b0.valueOf(str), a0Var.f17016b);
         }
     }
 }

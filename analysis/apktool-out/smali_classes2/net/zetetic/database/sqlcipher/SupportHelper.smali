@@ -1,6 +1,6 @@
 .class public Lnet/zetetic/database/sqlcipher/SupportHelper;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Ln3/d;
@@ -45,9 +45,9 @@
 
     iget-object v2, p1, Ln3/b;->b:Ljava/lang/String;
 
-    iget-object v3, p1, Ln3/b;->c:LD9/L;
+    iget-object v3, p1, Ln3/b;->c:LE9/J;
 
-    iget v4, v3, LD9/L;->a:I
+    iget v4, v3, LE9/J;->a:I
 
     move-object v8, p1
 
@@ -68,7 +68,7 @@
 
 
 # virtual methods
-.method public final P()Ln3/a;
+.method public final H()Ln3/a;
     .locals 2
 
     .line 1

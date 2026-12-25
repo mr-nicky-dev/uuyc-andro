@@ -15,9 +15,9 @@ public final class CipherSuite {
         @Override // java.util.Comparator
         public int compare(String str, String str2) {
             int iMin = Math.min(str.length(), str2.length());
-            for (int i10 = 4; i10 < iMin; i10++) {
-                char cCharAt = str.charAt(i10);
-                char cCharAt2 = str2.charAt(i10);
+            for (int i7 = 4; i7 < iMin; i7++) {
+                char cCharAt = str.charAt(i7);
+                char cCharAt2 = str2.charAt(i7);
                 if (cCharAt != cCharAt2) {
                     return cCharAt < cCharAt2 ? -1 : 1;
                 }
@@ -182,7 +182,7 @@ public final class CipherSuite {
         return Collections.unmodifiableList(arrayList);
     }
 
-    private static CipherSuite init(String str, int i10) {
+    private static CipherSuite init(String str, int i7) {
         CipherSuite cipherSuite = new CipherSuite(str);
         INSTANCES.put(str, cipherSuite);
         return cipherSuite;

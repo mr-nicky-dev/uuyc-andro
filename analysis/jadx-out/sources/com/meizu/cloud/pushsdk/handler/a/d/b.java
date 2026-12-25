@@ -1,5 +1,6 @@
 package com.meizu.cloud.pushsdk.handler.a.d;
 
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
@@ -10,17 +11,16 @@ import com.meizu.cloud.pushsdk.handler.MessageV3;
 import com.meizu.cloud.pushsdk.handler.MzPushMessage;
 import com.meizu.cloud.pushsdk.notification.MPushMessage;
 import java.util.Map;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class b extends com.meizu.cloud.pushsdk.handler.a.a<MessageV3> {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private Context f27036a;
+    private Context f26265a;
 
     public b(Context context, com.meizu.cloud.pushsdk.handler.a aVar) {
         super(context, aVar);
-        this.f27036a = context;
+        this.f26265a = context;
     }
 
     private Intent b(Context context, MessageV3 messageV3) {
@@ -84,7 +84,7 @@ public class b extends com.meizu.cloud.pushsdk.handler.a.a<MessageV3> {
             try {
                 d().startActivity(intentB);
             } catch (Exception e5) {
-                c0.u(e5, new StringBuilder("Click message StartActivity error "), "AbstractMessageHandler");
+                AbstractC0945a.y(e5, new StringBuilder("Click message StartActivity error "), "AbstractMessageHandler");
             }
         }
     }
@@ -139,7 +139,7 @@ public class b extends com.meizu.cloud.pushsdk.handler.a.a<MessageV3> {
             c().a(d(), MzPushMessage.fromMessageV3(messageV3));
         }
         b(messageV3);
-        a(this.f27036a, messageV3);
+        a(this.f26265a, messageV3);
     }
 
     @Override // com.meizu.cloud.pushsdk.handler.a.a

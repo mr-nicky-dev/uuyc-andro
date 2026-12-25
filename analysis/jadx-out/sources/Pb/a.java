@@ -1,27 +1,31 @@
 package Pb;
 
+import Qe.k;
+import android.os.Bundle;
+
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class a extends Ee.c {
+public final class a extends e {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public /* synthetic */ Object f11333a;
+    public final Bundle f11238a;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f11334b;
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ b f11335c;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public a(b bVar, Ce.d dVar) {
-        super(dVar);
-        this.f11335c = bVar;
+    public a(Bundle bundle) {
+        this.f11238a = bundle;
     }
 
-    @Override // Ee.a
-    public final Object invokeSuspend(Object obj) {
-        this.f11333a = obj;
-        this.f11334b |= Integer.MIN_VALUE;
-        return this.f11335c.b(null, this);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof a) && k.a(this.f11238a, ((a) obj).f11238a);
+    }
+
+    public final int hashCode() {
+        return this.f11238a.hashCode();
+    }
+
+    public final String toString() {
+        return "Cancel(srcData=" + this.f11238a + ')';
     }
 }

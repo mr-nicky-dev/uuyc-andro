@@ -1,39 +1,39 @@
 package F8;
 
 import A0.AbstractC0055b;
-import p115hf.InterfaceC1973h;
-import p357ye.A;
+import Ae.C;
+import p158kf.InterfaceC2155h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class b implements InterfaceC1973h {
+public final class b implements InterfaceC2155h {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f5895a;
+    public final /* synthetic */ int f6577a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ f f5896b;
+    public final /* synthetic */ f f6578b;
 
-    public /* synthetic */ b(f fVar, int i10) {
-        this.f5895a = i10;
-        this.f5896b = fVar;
+    public /* synthetic */ b(f fVar, int i7) {
+        this.f6577a = i7;
+        this.f6578b = fVar;
     }
 
-    @Override // p115hf.InterfaceC1973h
-    public final Object b(Object obj, Ce.d dVar) {
-        switch (this.f5895a) {
+    @Override // p158kf.InterfaceC2155h
+    public final Object b(Object obj, Ee.e eVar) {
+        switch (this.f6577a) {
             case 0:
-                String str = "payment success, source=" + ((Gd.b) obj).f6631a + ", refresh user info";
-                Oe.k.e(str, "message");
-                AbstractC0055b.u("[", p257rb.a.f44651b, "][AccountService]", str);
-                this.f5896b.b();
+                String str = "payment success, source=" + ((Id.b) obj).f7879a + ", refresh user info";
+                Qe.k.e(str, "message");
+                AbstractC0055b.u("[", p284tb.a.f46656b, "][AccountService]", str);
+                this.f6578b.b();
                 break;
             default:
                 if (((Boolean) obj).booleanValue()) {
-                    this.f5896b.b();
+                    this.f6578b.b();
                 }
                 break;
         }
-        return A.f48718a;
+        return C.f1672a;
     }
 }

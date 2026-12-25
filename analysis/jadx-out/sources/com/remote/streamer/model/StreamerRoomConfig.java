@@ -1,12 +1,12 @@
 package com.remote.streamer.model;
 
-import Oe.f;
-import Oe.k;
+import Be.t;
+import Qe.f;
+import Qe.k;
 import com.tencent.mm.opensdk.modelmsg.WXMediaMessage;
 import java.util.List;
-import p370ze.s;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class StreamerRoomConfig {
     private final String appData;
@@ -20,7 +20,7 @@ public final class StreamerRoomConfig {
     private final int timeout;
     private final String token;
 
-    public StreamerRoomConfig(String str, List<String> list, int i10, int i11, String str2, String str3, String str4, String str5, List<String> list2, String str6) {
+    public StreamerRoomConfig(String str, List<String> list, int i7, int i10, String str2, String str3, String str4, String str5, List<String> list2, String str6) {
         k.e(str, "token");
         k.e(list, "signalServers");
         k.e(str2, "reportToken");
@@ -31,8 +31,8 @@ public final class StreamerRoomConfig {
         k.e(str6, "streamerConfig");
         this.token = str;
         this.signalServers = list;
-        this.timeout = i10;
-        this.signalReconnectDelay = i11;
+        this.timeout = i7;
+        this.signalReconnectDelay = i10;
         this.reportToken = str2;
         this.reportUrl = str3;
         this.reportServerAddress = str4;
@@ -85,7 +85,7 @@ public final class StreamerRoomConfig {
         return "token:" + this.token + ", signalServers:" + this.signalServers + ",appData:" + this.appData;
     }
 
-    public /* synthetic */ StreamerRoomConfig(String str, List list, int i10, int i11, String str2, String str3, String str4, String str5, List list2, String str6, int i12, f fVar) {
-        this(str, list, i10, i11, str2, str3, (i12 & 64) != 0 ? "" : str4, (i12 & 128) != 0 ? "{}" : str5, (i12 & 256) != 0 ? s.f49141a : list2, (i12 & WXMediaMessage.TITLE_LENGTH_LIMIT) != 0 ? "" : str6);
+    public /* synthetic */ StreamerRoomConfig(String str, List list, int i7, int i10, String str2, String str3, String str4, String str5, List list2, String str6, int i11, f fVar) {
+        this(str, list, i7, i10, str2, str3, (i11 & 64) != 0 ? "" : str4, (i11 & 128) != 0 ? "{}" : str5, (i11 & 256) != 0 ? t.f2604a : list2, (i11 & WXMediaMessage.TITLE_LENGTH_LIMIT) != 0 ? "" : str6);
     }
 }

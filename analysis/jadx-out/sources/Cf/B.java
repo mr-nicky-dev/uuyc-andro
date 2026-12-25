@@ -1,68 +1,133 @@
 package Cf;
 
-import p357ye.C2681b;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.LinkedHashMap;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class B extends Ee.h implements Ne.g {
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f3517b;
+public final class B extends AbstractC0271n {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public /* synthetic */ C2681b f3518c;
+    public final /* synthetic */ int f3843c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ D f3519d;
+    public final A f3844d;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public B(D d9, Ce.d dVar) {
-        super(3, dVar);
-        this.f3519d = d9;
-    }
-
-    @Override // Ne.g
-    public final Object a(Object obj, Object obj2, Object obj3) {
-        B b4 = new B(this.f3519d, (Ce.d) obj3);
-        b4.f3518c = (C2681b) obj;
-        return b4.invokeSuspend(p357ye.A.f48718a);
-    }
-
-    @Override // Ee.a
-    public final Object invokeSuspend(Object obj) {
-        D d9 = this.f3519d;
-        AbstractC0273a abstractC0273a = d9.f3528a;
-        C2681b c2681b = this.f3518c;
-        De.a aVar = De.a.f4909a;
-        int i10 = this.f3517b;
-        if (i10 == 0) {
-            p179m5.b.R(obj);
-            byte bV = abstractC0273a.v();
-            if (bV == 1) {
-                return d9.d(true);
-            }
-            if (bV == 0) {
-                return d9.d(false);
-            }
-            if (bV != 6) {
-                if (bV == 8) {
-                    return d9.c();
-                }
-                AbstractC0273a.q(abstractC0273a, "Can't begin reading element, unexpected token", 0, null, 6);
-                throw null;
-            }
-            this.f3518c = null;
-            this.f3517b = 1;
-            obj = D.a(d9, c2681b, this);
-            if (obj == aVar) {
-                return aVar;
-            }
-        } else {
-            if (i10 != 1) {
-                throw new IllegalStateException("call to 'resume' before 'invoke' with coroutine");
-            }
-            p179m5.b.R(obj);
+    public B(p361yf.b bVar, int i7) {
+        super(bVar, 1);
+        this.f3843c = i7;
+        switch (i7) {
+            case 1:
+                i0 i0Var = i0.f3915a;
+                super(bVar, 1);
+                a0 a0Var = i0.f3916b;
+                Af.g descriptor = bVar.getDescriptor();
+                Qe.k.e(a0Var, "keyDesc");
+                Qe.k.e(descriptor, "valueDesc");
+                this.f3844d = new A("kotlin.collections.LinkedHashMap", a0Var, descriptor);
+                break;
+            default:
+                i0 i0Var2 = i0.f3915a;
+                a0 a0Var2 = i0.f3916b;
+                Af.g descriptor2 = bVar.getDescriptor();
+                Qe.k.e(a0Var2, "keyDesc");
+                Qe.k.e(descriptor2, "valueDesc");
+                this.f3844d = new A("kotlin.collections.HashMap", a0Var2, descriptor2);
+                break;
         }
-        return (Bf.m) obj;
+    }
+
+    @Override // Cf.AbstractC0271n
+    public final Object a() {
+        switch (this.f3843c) {
+            case 0:
+                return new HashMap();
+            default:
+                return new LinkedHashMap();
+        }
+    }
+
+    @Override // Cf.AbstractC0271n
+    public final int b(Object obj) {
+        int size;
+        switch (this.f3843c) {
+            case 0:
+                HashMap map = (HashMap) obj;
+                Qe.k.e(map, "<this>");
+                size = map.size();
+                break;
+            default:
+                LinkedHashMap linkedHashMap = (LinkedHashMap) obj;
+                Qe.k.e(linkedHashMap, "<this>");
+                size = linkedHashMap.size();
+                break;
+        }
+        return size * 2;
+    }
+
+    @Override // Cf.AbstractC0271n
+    public final Iterator c(Object obj) {
+        switch (this.f3843c) {
+            case 0:
+                Map map = (Map) obj;
+                Qe.k.e(map, "<this>");
+                return map.entrySet().iterator();
+            default:
+                Map map2 = (Map) obj;
+                Qe.k.e(map2, "<this>");
+                return map2.entrySet().iterator();
+        }
+    }
+
+    @Override // Cf.AbstractC0271n
+    public final int d(Object obj) {
+        switch (this.f3843c) {
+            case 0:
+                Map map = (Map) obj;
+                Qe.k.e(map, "<this>");
+                return map.size();
+            default:
+                Map map2 = (Map) obj;
+                Qe.k.e(map2, "<this>");
+                return map2.size();
+        }
+    }
+
+    @Override // p361yf.a
+    public final Af.g getDescriptor() {
+        switch (this.f3843c) {
+            case 0:
+                break;
+        }
+        return this.f3844d;
+    }
+
+    @Override // Cf.AbstractC0271n
+    public final Object h(Object obj) {
+        switch (this.f3843c) {
+            case 0:
+                Qe.k.e(null, "<this>");
+                return new HashMap((Map) null);
+            default:
+                Qe.k.e(null, "<this>");
+                return new LinkedHashMap((Map) null);
+        }
+    }
+
+    @Override // Cf.AbstractC0271n
+    public final Object i(Object obj) {
+        switch (this.f3843c) {
+            case 0:
+                HashMap map = (HashMap) obj;
+                Qe.k.e(map, "<this>");
+                return map;
+            default:
+                LinkedHashMap linkedHashMap = (LinkedHashMap) obj;
+                Qe.k.e(linkedHashMap, "<this>");
+                return linkedHashMap;
+        }
     }
 }

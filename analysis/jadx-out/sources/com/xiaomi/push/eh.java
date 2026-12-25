@@ -4,12 +4,12 @@ import com.xiaomi.push.eg.c;
 import java.io.File;
 import java.util.Date;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class eh extends eg.b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ int f31220a;
+    final /* synthetic */ int f30437a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     final /* synthetic */ eg f242a;
@@ -27,20 +27,20 @@ class eh extends eg.b {
     final /* synthetic */ boolean f246a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    final /* synthetic */ String f31221b;
+    final /* synthetic */ String f30438b;
 
     /* JADX INFO: renamed from: b, reason: collision with other field name */
     final /* synthetic */ Date f247b;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public eh(eg egVar, int i10, Date date, Date date2, String str, String str2, boolean z) {
+    public eh(eg egVar, int i7, Date date, Date date2, String str, String str2, boolean z) {
         super();
         this.f242a = egVar;
-        this.f31220a = i10;
+        this.f30437a = i7;
         this.f245a = date;
         this.f247b = date2;
         this.f244a = str;
-        this.f31221b = str2;
+        this.f30438b = str2;
         this.f246a = z;
     }
 
@@ -48,11 +48,11 @@ class eh extends eg.b {
     public void b() {
         try {
             File file = new File(this.f242a.f235a.getFilesDir() + "/.logcache");
-            if (w.m878a(file)) {
+            if (w.m877a(file)) {
                 file.mkdirs();
                 if (file.isDirectory()) {
                     ef efVar = new ef();
-                    efVar.a(this.f31220a);
+                    efVar.a(this.f30437a);
                     this.f243a = efVar.a(this.f242a.f235a, this.f245a, this.f247b, file);
                 }
             }
@@ -62,10 +62,10 @@ class eh extends eg.b {
 
     @Override // com.xiaomi.push.aj.b
     /* JADX INFO: renamed from: c */
-    public void mo382c() {
+    public void mo381c() {
         File file = this.f243a;
         if (file != null && file.exists()) {
-            this.f242a.f236a.add(this.f242a.new c(this.f244a, this.f31221b, this.f243a, this.f246a));
+            this.f242a.f236a.add(this.f242a.new c(this.f244a, this.f30438b, this.f243a, this.f246a));
         }
         this.f242a.a(0L);
     }

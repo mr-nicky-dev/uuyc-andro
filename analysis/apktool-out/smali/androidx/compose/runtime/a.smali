@@ -1,6 +1,6 @@
 .class public final Landroidx/compose/runtime/a;
 .super LF0/t;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -20,7 +20,7 @@
 
 
 # direct methods
-.method public constructor <init>(LF0/q;JZZLm8/b;)V
+.method public constructor <init>(LF0/q;JZZLt8/b;)V
     .locals 0
 
     .line 1
@@ -84,7 +84,7 @@
 
 
 # virtual methods
-.method public final a(LF0/w;LNe/f;)V
+.method public final a(LF0/w;LPe/f;)V
     .locals 1
 
     .line 1
@@ -96,7 +96,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1, p2}, LF0/t;->a(LF0/w;LNe/f;)V
+    invoke-virtual {v0, p1, p2}, LF0/t;->a(LF0/w;LPe/f;)V
 
     .line 6
     .line 7
@@ -104,7 +104,7 @@
     return-void
 .end method
 
-.method public final b(LF0/w;Lio/sentry/android/core/a;LNe/f;)LX/L;
+.method public final b(LF0/w;Lio/sentry/android/core/a;LPe/f;)LX/L;
     .locals 1
 
     .line 1
@@ -116,7 +116,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0, p1, p2, p3}, LF0/t;->b(LF0/w;Lio/sentry/android/core/a;LNe/f;)LX/L;
+    invoke-virtual {v0, p1, p2, p3}, LF0/t;->b(LF0/w;Lio/sentry/android/core/a;LPe/f;)LX/L;
 
     .line 6
     .line 7
@@ -248,7 +248,7 @@
     return-object v0
 .end method
 
-.method public final j()LCe/i;
+.method public final j()LEe/j;
     .locals 1
 
     .line 1
@@ -260,7 +260,7 @@
 
     .line 4
     .line 5
-    invoke-virtual {v0}, LF0/t;->j()LCe/i;
+    invoke-virtual {v0}, LF0/t;->j()LEe/j;
 
     .line 6
     .line 7
@@ -512,7 +512,7 @@
 
     .line 22
     .line 23
-    invoke-static {p1, v2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 24
     .line 25
@@ -534,7 +534,7 @@
 
     .line 33
     .line 34
-    invoke-static {v0}, LOe/y;->a(Ljava/lang/Object;)Ljava/util/Collection;
+    invoke-static {v0}, LQe/y;->a(Ljava/lang/Object;)Ljava/util/Collection;
 
     .line 35
     .line 36

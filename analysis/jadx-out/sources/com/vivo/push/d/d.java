@@ -7,10 +7,10 @@ import com.vivo.push.util.t;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class d implements a {
-    public static /* synthetic */ void a(d dVar, String str, IPushRequestCallback iPushRequestCallback, int i10) {
+    public static /* synthetic */ void a(d dVar, String str, IPushRequestCallback iPushRequestCallback, int i7) {
         if (com.vivo.push.restructure.a.a().g().b() != 0) {
             t.b("core not support sync profileInfo");
             if (iPushRequestCallback != null) {
@@ -23,7 +23,7 @@ public final class d implements a {
         if (!TextUtils.isEmpty(str)) {
             arrayList.add(new b(str));
         }
-        com.vivo.push.restructure.request.d.a().a(new com.vivo.push.restructure.request.b(new com.vivo.push.d.a.a(new com.vivo.push.d.a.b(contextB.getPackageName(), arrayList, i10)), new j(dVar, iPushRequestCallback, i10), (byte) 0));
+        com.vivo.push.restructure.request.d.a().a(new com.vivo.push.restructure.request.b(new com.vivo.push.d.a.a(new com.vivo.push.d.a.b(contextB.getPackageName(), arrayList, i7)), new j(dVar, iPushRequestCallback, i7), (byte) 0));
     }
 
     @Override // com.vivo.push.d.a

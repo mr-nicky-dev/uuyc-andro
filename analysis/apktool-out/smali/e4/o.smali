@@ -1,35 +1,33 @@
 .class public final synthetic Le4/o;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LNe/f;
+.implements LPe/f;
 
 
 # instance fields
-.field public final synthetic a:Lf4/b;
+.field public final synthetic a:Le4/m;
 
-.field public final synthetic b:Ljava/lang/String;
+.field public final synthetic b:LS0/p;
 
-.field public final synthetic c:LS0/p;
+.field public final synthetic c:Ld1/a;
 
-.field public final synthetic d:LNe/d;
+.field public final synthetic d:Ljava/lang/String;
 
-.field public final synthetic e:LNe/d;
+.field public final synthetic e:LS0/d;
 
-.field public final synthetic f:LS0/d;
+.field public final synthetic f:Lo1/k;
 
-.field public final synthetic g:Lo1/k;
+.field public final synthetic g:F
 
-.field public final synthetic h:LN0/e;
+.field public final synthetic h:Z
 
 .field public final synthetic i:I
 
-.field public final synthetic j:I
-
 
 # direct methods
-.method public synthetic constructor <init>(Lf4/b;Ljava/lang/String;LS0/p;LNe/d;LNe/d;LS0/d;Lo1/k;LN0/e;II)V
+.method public synthetic constructor <init>(Le4/m;LS0/p;Ld1/a;Ljava/lang/String;LS0/d;Lo1/k;FZI)V
     .locals 0
 
     .line 1
@@ -38,35 +36,35 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Le4/o;->a:Lf4/b;
+    iput-object p1, p0, Le4/o;->a:Le4/m;
 
     .line 5
     .line 6
-    iput-object p2, p0, Le4/o;->b:Ljava/lang/String;
+    iput-object p2, p0, Le4/o;->b:LS0/p;
 
     .line 7
     .line 8
-    iput-object p3, p0, Le4/o;->c:LS0/p;
+    iput-object p3, p0, Le4/o;->c:Ld1/a;
 
     .line 9
     .line 10
-    iput-object p4, p0, Le4/o;->d:LNe/d;
+    iput-object p4, p0, Le4/o;->d:Ljava/lang/String;
 
     .line 11
     .line 12
-    iput-object p5, p0, Le4/o;->e:LNe/d;
+    iput-object p5, p0, Le4/o;->e:LS0/d;
 
     .line 13
     .line 14
-    iput-object p6, p0, Le4/o;->f:LS0/d;
+    iput-object p6, p0, Le4/o;->f:Lo1/k;
 
     .line 15
     .line 16
-    iput-object p7, p0, Le4/o;->g:Lo1/k;
+    iput p7, p0, Le4/o;->g:F
 
     .line 17
     .line 18
-    iput-object p8, p0, Le4/o;->h:LN0/e;
+    iput-boolean p8, p0, Le4/o;->h:Z
 
     .line 19
     .line 20
@@ -74,17 +72,13 @@
 
     .line 21
     .line 22
-    iput p10, p0, Le4/o;->j:I
-
-    .line 23
-    .line 24
     return-void
 .end method
 
 
 # virtual methods
 .method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 11
+    .locals 10
 
     .line 1
     move-object v8, p1
@@ -119,58 +113,46 @@
     move-result v9
 
     .line 17
-    iget p1, p0, Le4/o;->j:I
+    iget-object v0, p0, Le4/o;->a:Le4/m;
 
     .line 18
     .line 19
-    invoke-static {p1}, LF0/b;->t(I)I
+    iget-object v1, p0, Le4/o;->b:LS0/p;
 
     .line 20
     .line 21
-    .line 22
-    move-result v10
+    iget-object v2, p0, Le4/o;->c:Ld1/a;
 
+    .line 22
     .line 23
-    iget-object v0, p0, Le4/o;->a:Lf4/b;
+    iget-object v3, p0, Le4/o;->d:Ljava/lang/String;
 
     .line 24
     .line 25
-    iget-object v1, p0, Le4/o;->b:Ljava/lang/String;
+    iget-object v4, p0, Le4/o;->e:LS0/d;
 
     .line 26
     .line 27
-    iget-object v2, p0, Le4/o;->c:LS0/p;
+    iget-object v5, p0, Le4/o;->f:Lo1/k;
 
     .line 28
     .line 29
-    iget-object v3, p0, Le4/o;->d:LNe/d;
+    iget v6, p0, Le4/o;->g:F
 
     .line 30
     .line 31
-    iget-object v4, p0, Le4/o;->e:LNe/d;
+    iget-boolean v7, p0, Le4/o;->h:Z
 
     .line 32
     .line 33
-    iget-object v5, p0, Le4/o;->f:LS0/d;
+    invoke-static/range {v0 .. v9}, Le4/f;->f(Le4/m;LS0/p;Ld1/a;Ljava/lang/String;LS0/d;Lo1/k;FZLF0/q;I)V
 
     .line 34
     .line 35
-    iget-object v6, p0, Le4/o;->g:Lo1/k;
-
     .line 36
+    sget-object p1, LAe/C;->a:LAe/C;
+
     .line 37
-    iget-object v7, p0, Le4/o;->h:LN0/e;
-
     .line 38
-    .line 39
-    invoke-static/range {v0 .. v10}, Le4/f;->d(Lf4/b;Ljava/lang/String;LS0/p;LNe/d;LNe/d;LS0/d;Lo1/k;LN0/e;LF0/q;II)V
-
-    .line 40
-    .line 41
-    .line 42
-    sget-object p1, Lye/A;->a:Lye/A;
-
-    .line 43
-    .line 44
     return-object p1
 .end method

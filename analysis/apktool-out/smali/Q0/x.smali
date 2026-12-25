@@ -1,385 +1,168 @@
 .class public final LQ0/x;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Ljava/util/Iterator;
-.implements LPe/a;
+.implements Ljava/util/Map$Entry;
+.implements LRe/d;
 
 
 # instance fields
-.field public final a:LQ0/s;
+.field public final a:Ljava/lang/Object;
 
-.field public final b:Ljava/util/Iterator;
+.field public b:Ljava/lang/Object;
 
-.field public c:I
-
-.field public d:Ljava/util/Map$Entry;
-
-.field public e:Ljava/util/Map$Entry;
-
-.field public final synthetic f:I
+.field public final synthetic c:LQ0/y;
 
 
 # direct methods
-.method public constructor <init>(LQ0/s;Ljava/util/Iterator;I)V
-    .locals 0
+.method public constructor <init>(LQ0/y;)V
+    .locals 1
 
     .line 1
-    iput p3, p0, LQ0/x;->f:I
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
     .line 4
+    iput-object p1, p0, LQ0/x;->c:LQ0/y;
+
     .line 5
     .line 6
-    iput-object p1, p0, LQ0/x;->a:LQ0/s;
+    iget-object v0, p1, LQ0/y;->d:Ljava/util/Map$Entry;
 
     .line 7
     .line 8
-    iput-object p2, p0, LQ0/x;->b:Ljava/util/Iterator;
+    invoke-static {v0}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 9
     .line 10
-    invoke-virtual {p1}, LQ0/s;->c()LQ0/r;
-
     .line 11
+    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+
     .line 12
     .line 13
-    move-result-object p1
-
     .line 14
-    iget p1, p1, LQ0/r;->d:I
+    move-result-object v0
 
     .line 15
+    iput-object v0, p0, LQ0/x;->a:Ljava/lang/Object;
+
     .line 16
-    iput p1, p0, LQ0/x;->c:I
-
     .line 17
-    .line 18
-    invoke-virtual {p0}, LQ0/x;->a()V
+    iget-object p1, p1, LQ0/y;->d:Ljava/util/Map$Entry;
 
+    .line 18
     .line 19
+    invoke-static {p1}, LQe/k;->b(Ljava/lang/Object;)V
+
     .line 20
     .line 21
+    .line 22
+    invoke-interface {p1}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
+
+    .line 23
+    .line 24
+    .line 25
+    move-result-object p1
+
+    .line 26
+    iput-object p1, p0, LQ0/x;->b:Ljava/lang/Object;
+
+    .line 27
+    .line 28
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()V
-    .locals 2
-
-    .line 1
-    iget-object v0, p0, LQ0/x;->e:Ljava/util/Map$Entry;
-
-    .line 2
-    .line 3
-    iput-object v0, p0, LQ0/x;->d:Ljava/util/Map$Entry;
-
-    .line 4
-    .line 5
-    iget-object v0, p0, LQ0/x;->b:Ljava/util/Iterator;
-
-    .line 6
-    .line 7
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 8
-    .line 9
-    .line 10
-    move-result v1
-
-    .line 11
-    if-eqz v1, :cond_0
-
-    .line 12
-    .line 13
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v0
-
-    .line 17
-    check-cast v0, Ljava/util/Map$Entry;
-
-    .line 18
-    .line 19
-    goto :goto_0
-
-    .line 20
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 21
-    :goto_0
-    iput-object v0, p0, LQ0/x;->e:Ljava/util/Map$Entry;
-
-    .line 22
-    .line 23
-    return-void
-.end method
-
-.method public final hasNext()Z
+.method public final getKey()Ljava/lang/Object;
     .locals 1
 
     .line 1
-    iget-object v0, p0, LQ0/x;->e:Ljava/util/Map$Entry;
+    iget-object v0, p0, LQ0/x;->a:Ljava/lang/Object;
 
     .line 2
     .line 3
-    if-eqz v0, :cond_0
-
-    .line 4
-    .line 5
-    const/4 v0, 0x1
-
-    .line 6
-    return v0
-
-    .line 7
-    :cond_0
-    const/4 v0, 0x0
-
-    .line 8
-    return v0
+    return-object v0
 .end method
 
-.method public final next()Ljava/lang/Object;
+.method public final getValue()Ljava/lang/Object;
     .locals 1
 
     .line 1
-    iget v0, p0, LQ0/x;->f:I
+    iget-object v0, p0, LQ0/x;->b:Ljava/lang/Object;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, LQ0/x;->e:Ljava/util/Map$Entry;
-
-    .line 7
-    .line 8
-    if-eqz v0, :cond_0
-
-    .line 9
-    .line 10
-    invoke-virtual {p0}, LQ0/x;->a()V
-
-    .line 11
-    .line 12
-    .line 13
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getValue()Ljava/lang/Object;
-
-    .line 14
-    .line 15
-    .line 16
-    move-result-object v0
-
-    .line 17
     return-object v0
-
-    .line 18
-    :cond_0
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    .line 19
-    .line 20
-    invoke-direct {v0}, Ljava/lang/IllegalStateException;-><init>()V
-
-    .line 21
-    .line 22
-    .line 23
-    throw v0
-
-    .line 24
-    :pswitch_0
-    iget-object v0, p0, LQ0/x;->e:Ljava/util/Map$Entry;
-
-    .line 25
-    .line 26
-    if-eqz v0, :cond_1
-
-    .line 27
-    .line 28
-    invoke-virtual {p0}, LQ0/x;->a()V
-
-    .line 29
-    .line 30
-    .line 31
-    invoke-interface {v0}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
-
-    .line 32
-    .line 33
-    .line 34
-    move-result-object v0
-
-    .line 35
-    return-object v0
-
-    .line 36
-    :cond_1
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    .line 37
-    .line 38
-    invoke-direct {v0}, Ljava/lang/IllegalStateException;-><init>()V
-
-    .line 39
-    .line 40
-    .line 41
-    throw v0
-
-    .line 42
-    :pswitch_1
-    invoke-virtual {p0}, LQ0/x;->a()V
-
-    .line 43
-    .line 44
-    .line 45
-    iget-object v0, p0, LQ0/x;->d:Ljava/util/Map$Entry;
-
-    .line 46
-    .line 47
-    if-eqz v0, :cond_2
-
-    .line 48
-    .line 49
-    new-instance v0, LQ0/w;
-
-    .line 50
-    .line 51
-    invoke-direct {v0, p0}, LQ0/w;-><init>(LQ0/x;)V
-
-    .line 52
-    .line 53
-    .line 54
-    return-object v0
-
-    .line 55
-    :cond_2
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    .line 56
-    .line 57
-    invoke-direct {v0}, Ljava/lang/IllegalStateException;-><init>()V
-
-    .line 58
-    .line 59
-    .line 60
-    throw v0
-
-    .line 61
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method
 
-.method public final remove()V
+.method public final setValue(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 3
 
     .line 1
-    iget-object v0, p0, LQ0/x;->a:LQ0/s;
+    iget-object v0, p0, LQ0/x;->c:LQ0/y;
 
     .line 2
     .line 3
-    invoke-virtual {v0}, LQ0/s;->c()LQ0/r;
+    iget-object v1, v0, LQ0/y;->a:LQ0/t;
 
     .line 4
     .line 5
+    invoke-virtual {v1}, LQ0/t;->c()LQ0/s;
+
     .line 6
+    .line 7
+    .line 8
     move-result-object v1
 
-    .line 7
-    iget v1, v1, LQ0/r;->d:I
-
-    .line 8
     .line 9
-    iget v2, p0, LQ0/x;->c:I
+    iget v1, v1, LQ0/s;->d:I
 
     .line 10
     .line 11
-    if-ne v1, v2, :cond_1
+    iget v2, v0, LQ0/y;->c:I
 
     .line 12
     .line 13
-    iget-object v1, p0, LQ0/x;->d:Ljava/util/Map$Entry;
+    if-ne v1, v2, :cond_0
 
     .line 14
     .line 15
-    if-eqz v1, :cond_0
+    iget-object v1, p0, LQ0/x;->b:Ljava/lang/Object;
 
     .line 16
     .line 17
-    invoke-interface {v1}, Ljava/util/Map$Entry;->getKey()Ljava/lang/Object;
+    iget-object v0, v0, LQ0/y;->a:LQ0/t;
 
     .line 18
     .line 19
-    .line 20
-    move-result-object v1
+    iget-object v2, p0, LQ0/x;->a:Ljava/lang/Object;
 
+    .line 20
     .line 21
-    invoke-virtual {v0, v1}, LQ0/s;->remove(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {v0, v2, p1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 22
     .line 23
     .line 24
-    const/4 v1, 0x0
+    iput-object p1, p0, LQ0/x;->b:Ljava/lang/Object;
 
     .line 25
-    iput-object v1, p0, LQ0/x;->d:Ljava/util/Map$Entry;
-
     .line 26
+    return-object v1
+
     .line 27
-    invoke-virtual {v0}, LQ0/s;->c()LQ0/r;
+    :cond_0
+    new-instance p1, Ljava/util/ConcurrentModificationException;
 
     .line 28
     .line 29
+    invoke-direct {p1}, Ljava/util/ConcurrentModificationException;-><init>()V
+
     .line 30
-    move-result-object v0
-
     .line 31
-    iget v0, v0, LQ0/r;->d:I
-
     .line 32
-    .line 33
-    iput v0, p0, LQ0/x;->c:I
-
-    .line 34
-    .line 35
-    return-void
-
-    .line 36
-    :cond_0
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    .line 37
-    .line 38
-    invoke-direct {v0}, Ljava/lang/IllegalStateException;-><init>()V
-
-    .line 39
-    .line 40
-    .line 41
-    throw v0
-
-    .line 42
-    :cond_1
-    new-instance v0, Ljava/util/ConcurrentModificationException;
-
-    .line 43
-    .line 44
-    invoke-direct {v0}, Ljava/util/ConcurrentModificationException;-><init>()V
-
-    .line 45
-    .line 46
-    .line 47
-    throw v0
+    throw p1
 .end method

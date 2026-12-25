@@ -1,6 +1,6 @@
 .class final Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -12,11 +12,11 @@
 
 
 # instance fields
-.field public final b:LNe/a;
+.field public final b:LPe/a;
 
 
 # direct methods
-.method public constructor <init>(LNe/a;)V
+.method public constructor <init>(LPe/a;)V
     .locals 0
 
     .line 1
@@ -25,7 +25,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;->b:LNe/a;
+    iput-object p1, p0, Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;->b:LPe/a;
 
     .line 5
     .line 6
@@ -42,11 +42,11 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;->b:LNe/a;
+    iget-object v1, p0, Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;->b:LPe/a;
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, Lz0/a;-><init>(LNe/a;)V
+    invoke-direct {v0, v1}, Lz0/a;-><init>(LPe/a;)V
 
     .line 6
     .line 7
@@ -88,11 +88,11 @@
 
     .line 12
     .line 13
-    iget-object p1, p1, Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;->b:LNe/a;
+    iget-object p1, p1, Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;->b:LPe/a;
 
     .line 14
     .line 15
-    iget-object v1, p0, Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;->b:LNe/a;
+    iget-object v1, p0, Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;->b:LPe/a;
 
     .line 16
     .line 17
@@ -111,7 +111,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;->b:LNe/a;
+    iget-object v0, p0, Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;->b:LPe/a;
 
     .line 2
     .line 3
@@ -134,11 +134,11 @@
 
     .line 2
     .line 3
-    iget-object v0, p0, Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;->b:LNe/a;
+    iget-object v0, p0, Landroidx/compose/foundation/text/handwriting/StylusHandwritingElement;->b:LPe/a;
 
     .line 4
     .line 5
-    iput-object v0, p1, Lz0/a;->q:LNe/a;
+    iput-object v0, p1, Lz0/a;->q:LPe/a;
 
     .line 6
     .line 7

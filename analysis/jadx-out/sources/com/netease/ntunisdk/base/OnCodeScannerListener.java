@@ -1,6 +1,6 @@
 package com.netease.ntunisdk.base;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface OnCodeScannerListener {
     public static final int CHANNEL_NOT_SUPPORT = 31;
@@ -15,5 +15,5 @@ public interface OnCodeScannerListener {
     public static final int SUCCESS = 0;
     public static final int UID_MISMATCH = 2;
 
-    void codeScannerFinish(int i10, String str);
+    void codeScannerFinish(int i7, String str);
 }

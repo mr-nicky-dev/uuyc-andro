@@ -1,9 +1,12 @@
 package com.remote.app.ui.fragment.screen;
 
-import A9.m;
-import B9.H;
+import A9.b;
+import A9.c;
+import A9.d;
+import Ae.j;
 import N0.e;
-import Oe.k;
+import Qe.k;
+import U3.f;
 import android.content.Context;
 import android.os.Bundle;
 import android.view.LayoutInflater;
@@ -11,15 +14,13 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.compose.ui.platform.ComposeView;
 import com.remote.provider.BaseFragment;
-import p179m5.a;
-import p357ye.i;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ScreenKeyboardIMEFragment extends BaseFragment {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final Object f29273d = a.J(i.f48730c, new m(this, new H(3, this), 11));
+    public final Object f28489d = f.I(j.f1684c, new d(this, new c(4, this), 12));
 
     @Override // androidx.fragment.app.Fragment
     public final View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
@@ -33,6 +34,6 @@ public final class ScreenKeyboardIMEFragment extends BaseFragment {
     public void onViewCreated(View view, Bundle bundle) {
         k.e(view, "view");
         super.onViewCreated(view, bundle);
-        ((ComposeView) view).setContent(new e(755395535, new A9.a(6, this), true));
+        ((ComposeView) view).setContent(new e(755395535, new b(7, this), true));
     }
 }

@@ -3,14 +3,14 @@ package com.sensorsdata.analytics.android.sdk;
 import android.content.Context;
 import android.view.OrientationEventListener;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SensorsDataScreenOrientationDetector extends OrientationEventListener {
     private int mCurrentOrientation;
     private boolean mEnableState;
 
-    public SensorsDataScreenOrientationDetector(Context context, int i10) {
-        super(context, i10);
+    public SensorsDataScreenOrientationDetector(Context context, int i7) {
+        super(context, i7);
         this.mEnableState = true;
     }
 
@@ -18,11 +18,11 @@ public class SensorsDataScreenOrientationDetector extends OrientationEventListen
         if (!this.mEnableState) {
             return null;
         }
-        int i10 = this.mCurrentOrientation;
-        if (i10 == 0 || i10 == 180) {
+        int i7 = this.mCurrentOrientation;
+        if (i7 == 0 || i7 == 180) {
             return "portrait";
         }
-        if (i10 == 90 || i10 == 270) {
+        if (i7 == 90 || i7 == 270) {
             return "landscape";
         }
         return null;
@@ -33,22 +33,22 @@ public class SensorsDataScreenOrientationDetector extends OrientationEventListen
     }
 
     @Override // android.view.OrientationEventListener
-    public void onOrientationChanged(int i10) {
-        if (i10 == -1) {
+    public void onOrientationChanged(int i7) {
+        if (i7 == -1) {
             return;
         }
-        if (i10 < 45 || i10 > 315) {
+        if (i7 < 45 || i7 > 315) {
             this.mCurrentOrientation = 0;
             return;
         }
-        if (i10 > 45 && i10 < 135) {
+        if (i7 > 45 && i7 < 135) {
             this.mCurrentOrientation = 90;
             return;
         }
-        if (i10 > 135 && i10 < 225) {
+        if (i7 > 135 && i7 < 225) {
             this.mCurrentOrientation = 180;
         } else {
-            if (i10 <= 225 || i10 >= 315) {
+            if (i7 <= 225 || i7 >= 315) {
                 return;
             }
             this.mCurrentOrientation = 270;

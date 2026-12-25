@@ -1,6 +1,6 @@
 .class public abstract Lt4/j;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -12,17 +12,23 @@
 
 .field public static final d:Ld4/i;
 
+.field public static final e:Ld4/i;
+
+.field public static final f:Ld4/i;
+
+.field public static final g:Ld4/i;
+
 
 # direct methods
 .method static constructor <clinit>()V
-    .locals 5
+    .locals 3
 
     .line 1
     new-instance v0, Ld4/i;
 
     .line 2
     .line 3
-    sget-object v1, Lze/s;->a:Lze/s;
+    sget-object v1, Lx4/f;->a:Lx4/d;
 
     .line 4
     .line 5
@@ -39,89 +45,140 @@
 
     .line 11
     .line 12
-    new-instance v1, Lu4/i;
+    sget-object v1, Ly4/l;->b:Landroid/graphics/Bitmap$Config;
 
     .line 13
     .line 14
-    const/16 v2, 0x1000
+    invoke-direct {v0, v1}, Ld4/i;-><init>(Ljava/lang/Object;)V
 
     .line 15
     .line 16
-    invoke-static {v2}, Lhe/c;->a(I)V
-
     .line 17
+    sput-object v0, Lt4/j;->b:Ld4/i;
+
     .line 18
     .line 19
-    new-instance v3, Lu4/a;
+    new-instance v0, Ld4/i;
 
     .line 20
     .line 21
-    invoke-direct {v3, v2}, Lu4/a;-><init>(I)V
+    const/4 v1, 0x0
 
     .line 22
+    invoke-direct {v0, v1}, Ld4/i;-><init>(Ljava/lang/Object;)V
+
     .line 23
     .line 24
-    invoke-static {v2}, Lhe/c;->a(I)V
-
     .line 25
+    sput-object v0, Lt4/j;->c:Ld4/i;
+
     .line 26
     .line 27
-    new-instance v4, Lu4/a;
+    new-instance v0, Ld4/i;
 
     .line 28
     .line 29
-    invoke-direct {v4, v2}, Lu4/a;-><init>(I)V
+    sget-object v2, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
     .line 30
     .line 31
-    .line 32
-    invoke-direct {v1, v3, v4}, Lu4/i;-><init>(Lu4/c;Lu4/c;)V
+    invoke-direct {v0, v2}, Ld4/i;-><init>(Ljava/lang/Object;)V
 
+    .line 32
     .line 33
     .line 34
-    .line 35
-    invoke-direct {v0, v1}, Ld4/i;-><init>(Ljava/lang/Object;)V
+    sput-object v0, Lt4/j;->d:Ld4/i;
 
+    .line 35
     .line 36
+    new-instance v0, Ld4/i;
+
     .line 37
     .line 38
-    sput-object v0, Lt4/j;->b:Ld4/i;
+    invoke-direct {v0, v1}, Ld4/i;-><init>(Ljava/lang/Object;)V
 
     .line 39
     .line 40
+    .line 41
+    sput-object v0, Lt4/j;->e:Ld4/i;
+
+    .line 42
+    .line 43
     new-instance v0, Ld4/i;
 
-    .line 41
-    .line 42
-    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
-
-    .line 43
     .line 44
-    invoke-direct {v0, v1}, Ld4/i;-><init>(Ljava/lang/Object;)V
-
     .line 45
+    invoke-direct {v0, v2}, Ld4/i;-><init>(Ljava/lang/Object;)V
+
     .line 46
     .line 47
-    sput-object v0, Lt4/j;->c:Ld4/i;
-
     .line 48
+    sput-object v0, Lt4/j;->f:Ld4/i;
+
     .line 49
+    .line 50
     new-instance v0, Ld4/i;
 
-    .line 50
     .line 51
-    sget-object v1, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
-
     .line 52
+    sget-object v1, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
     .line 53
+    .line 54
     invoke-direct {v0, v1}, Ld4/i;-><init>(Ljava/lang/Object;)V
 
-    .line 54
     .line 55
     .line 56
-    sput-object v0, Lt4/j;->d:Ld4/i;
-
     .line 57
+    sput-object v0, Lt4/j;->g:Ld4/i;
+
     .line 58
+    .line 59
     return-void
+.end method
+
+.method public static final a(Lt4/o;)Landroid/graphics/Bitmap$Config;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lt4/j;->b:Ld4/i;
+
+    .line 2
+    .line 3
+    invoke-static {p0, v0}, Ld4/n;->f(Lt4/o;Ld4/i;)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Landroid/graphics/Bitmap$Config;
+
+    .line 8
+    .line 9
+    return-object p0
+.end method
+
+.method public static final b(Lt4/o;)Landroid/graphics/ColorSpace;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lt4/j;->c:Ld4/i;
+
+    .line 2
+    .line 3
+    invoke-static {p0, v0}, Ld4/n;->f(Lt4/o;Ld4/i;)Ljava/lang/Object;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p0
+
+    .line 7
+    check-cast p0, Landroid/graphics/ColorSpace;
+
+    .line 8
+    .line 9
+    return-object p0
 .end method

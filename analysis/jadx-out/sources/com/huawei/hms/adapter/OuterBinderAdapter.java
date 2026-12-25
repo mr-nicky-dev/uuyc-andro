@@ -4,17 +4,17 @@ import android.content.Context;
 import com.huawei.hms.common.internal.Objects;
 import com.huawei.hms.support.log.HMSLog;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class OuterBinderAdapter extends BinderAdapter {
     private static final Object j = new Object();
     private static BinderAdapter k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private static String f25598l;
+    private static String f24830l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private static String f25599m;
+    private static String f24831m;
 
     private OuterBinderAdapter(Context context, String str, String str2) {
         super(context, str, str2);
@@ -26,13 +26,13 @@ public class OuterBinderAdapter extends BinderAdapter {
         synchronized (j) {
             try {
                 if (k == null) {
-                    f25598l = str;
-                    f25599m = str2;
+                    f24830l = str;
+                    f24831m = str2;
                     k = new OuterBinderAdapter(context, str, str2);
-                } else if (!Objects.equal(f25598l, str) || !Objects.equal(f25599m, str2)) {
+                } else if (!Objects.equal(f24830l, str) || !Objects.equal(f24831m, str2)) {
                     HMSLog.i("OuterBinderAdapter", "OuterBinderAdapter getInstance refresh adapter");
-                    f25598l = str;
-                    f25599m = str2;
+                    f24830l = str;
+                    f24831m = str2;
                     k.unBind();
                     k = new OuterBinderAdapter(context, str, str2);
                 }

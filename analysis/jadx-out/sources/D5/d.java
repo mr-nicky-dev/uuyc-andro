@@ -10,15 +10,15 @@ import android.text.TextUtils;
 import com.alipay.android.app.IRemoteServiceCallback;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d extends IRemoteServiceCallback.Stub {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ g f4148a;
+    public final /* synthetic */ g f4505a;
 
     public d(g gVar) {
-        this.f4148a = gVar;
+        this.f4505a = gVar;
     }
 
     @Override // com.alipay.android.app.IRemoteServiceCallback
@@ -33,42 +33,42 @@ public final class d extends IRemoteServiceCallback.Stub {
 
     @Override // com.alipay.android.app.IRemoteServiceCallback
     public final void r03(String str, String str2, Map map) {
-        g gVar = this.f4148a;
-        B5.b bVar = gVar.f4154e;
-        p179m5.e.s(bVar, "wlt", str, str2);
+        g gVar = this.f4505a;
+        B5.b bVar = gVar.f4511e;
+        p179m5.f.k(bVar, "wlt", str, str2);
         if (TextUtils.equals(str2, "ActivityStartSuccess")) {
-            f fVar = gVar.f4153d;
+            f fVar = gVar.f4510d;
             if (fVar != null) {
                 fVar.a();
             }
-            bVar.f2344i = true;
+            bVar.f2387i = true;
         }
     }
 
     @Override // com.alipay.android.app.IRemoteServiceCallback
-    public final void startActivity(String str, String str2, int i10, Bundle bundle) {
-        g gVar = this.f4148a;
+    public final void startActivity(String str, String str2, int i7, Bundle bundle) {
+        g gVar = this.f4505a;
         Intent intent = new Intent("android.intent.action.MAIN", (Uri) null);
         if (bundle == null) {
             bundle = new Bundle();
         }
         try {
-            bundle.putInt("CallingPid", i10);
+            bundle.putInt("CallingPid", i7);
             intent.putExtras(bundle);
         } catch (Exception e5) {
-            p179m5.e.t(gVar.f4154e, "biz", "ErrIntentEx", e5);
+            p179m5.f.l(gVar.f4511e, "biz", "ErrIntentEx", e5);
         }
         intent.setClassName(str, str2);
         try {
             ActivityManager.RunningAppProcessInfo runningAppProcessInfo = new ActivityManager.RunningAppProcessInfo();
             ActivityManager.getMyMemoryState(runningAppProcessInfo);
-            p179m5.e.s(gVar.f4154e, "biz", "isFg", runningAppProcessInfo.processName + "|" + runningAppProcessInfo.importance + "|");
+            p179m5.f.k(gVar.f4511e, "biz", "isFg", runningAppProcessInfo.processName + "|" + runningAppProcessInfo.importance + "|");
         } catch (Throwable unused) {
         }
         try {
-            if (gVar.f4150a == null) {
-                p179m5.e.w(gVar.f4154e, "biz", "ErrActNull", "");
-                Context context = gVar.f4154e.f2338c;
+            if (gVar.f4507a == null) {
+                p179m5.f.q(gVar.f4511e, "biz", "ErrActNull", "");
+                Context context = gVar.f4511e.f2381c;
                 if (context != null) {
                     context.startActivity(intent);
                     return;
@@ -76,10 +76,10 @@ public final class d extends IRemoteServiceCallback.Stub {
                 return;
             }
             long jElapsedRealtime = SystemClock.elapsedRealtime();
-            gVar.f4150a.startActivity(intent);
-            p179m5.e.s(gVar.f4154e, "biz", "stAct2", "" + (SystemClock.elapsedRealtime() - jElapsedRealtime));
+            gVar.f4507a.startActivity(intent);
+            p179m5.f.k(gVar.f4511e, "biz", "stAct2", "" + (SystemClock.elapsedRealtime() - jElapsedRealtime));
         } catch (Throwable th) {
-            p179m5.e.t(gVar.f4154e, "biz", "ErrActEx", th);
+            p179m5.f.l(gVar.f4511e, "biz", "ErrActEx", th);
             throw th;
         }
     }

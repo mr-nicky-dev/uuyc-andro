@@ -1,71 +1,71 @@
 package L8;
 
-import Af.InterfaceC0106z;
-import Af.V;
-import Af.i0;
+import Cf.InterfaceC0282z;
+import Cf.V;
+import Cf.i0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class A implements InterfaceC0106z {
+public final /* synthetic */ class A implements InterfaceC0282z {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final A f8833a;
-    private static final p358yf.g descriptor;
+    public static final A f9107a;
+    private static final Af.g descriptor;
 
     static {
         A a10 = new A();
-        f8833a = a10;
+        f9107a = a10;
         V v5 = new V("com.remote.app.api.ScreensaverData.PresetItem", a10, 2);
         v5.l("preset_id", false);
         v5.l("locales", false);
         descriptor = v5;
     }
 
-    @Override // Af.InterfaceC0106z
-    public final p330wf.b[] childSerializers() {
-        return new p330wf.b[]{i0.f1636a, x.f8886a};
+    @Override // Cf.InterfaceC0282z
+    public final p361yf.b[] childSerializers() {
+        return new p361yf.b[]{i0.f3915a, x.f9160a};
     }
 
-    @Override // p330wf.a
-    public final Object deserialize(p371zf.c cVar) {
-        p358yf.g gVar = descriptor;
-        p371zf.a aVarB = cVar.b(gVar);
-        String strU = null;
+    @Override // p361yf.a
+    public final Object deserialize(Bf.c cVar) {
+        Af.g gVar = descriptor;
+        Bf.a aVarB = cVar.b(gVar);
+        String strK = null;
         boolean z = true;
-        int i10 = 0;
+        int i7 = 0;
         z zVar = null;
         while (z) {
-            int iK = aVarB.k(gVar);
-            if (iK == -1) {
+            int iU = aVarB.u(gVar);
+            if (iU == -1) {
                 z = false;
-            } else if (iK == 0) {
-                strU = aVarB.u(gVar, 0);
-                i10 |= 1;
+            } else if (iU == 0) {
+                strK = aVarB.k(gVar, 0);
+                i7 |= 1;
             } else {
-                if (iK != 1) {
-                    throw new Cf.q(iK);
+                if (iU != 1) {
+                    throw new Ef.q(iU);
                 }
-                zVar = (z) aVarB.i(gVar, 1, x.f8886a, zVar);
-                i10 |= 2;
+                zVar = (z) aVarB.A(gVar, 1, x.f9160a, zVar);
+                i7 |= 2;
             }
         }
         aVarB.c(gVar);
-        return new C(i10, strU, zVar);
+        return new C(i7, strK, zVar);
     }
 
-    @Override // p330wf.a
-    public final p358yf.g getDescriptor() {
+    @Override // p361yf.a
+    public final Af.g getDescriptor() {
         return descriptor;
     }
 
-    @Override // p330wf.b
-    public final void serialize(p371zf.d dVar, Object obj) {
+    @Override // p361yf.b
+    public final void serialize(Bf.d dVar, Object obj) {
         C c10 = (C) obj;
-        Oe.k.e(c10, "value");
-        p358yf.g gVar = descriptor;
-        p371zf.b bVarB = dVar.b(gVar);
-        bVarB.m(gVar, 0, c10.f8834a);
-        bVarB.D(gVar, 1, x.f8886a, c10.f8835b);
+        Qe.k.e(c10, "value");
+        Af.g gVar = descriptor;
+        Bf.b bVarB = dVar.b(gVar);
+        bVarB.k(gVar, 0, c10.f9108a);
+        bVarB.r(gVar, 1, x.f9160a, c10.f9109b);
         bVarB.c(gVar);
     }
 }

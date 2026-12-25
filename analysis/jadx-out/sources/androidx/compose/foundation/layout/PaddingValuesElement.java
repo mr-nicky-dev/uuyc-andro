@@ -1,27 +1,27 @@
 package androidx.compose.foundation.layout;
 
-import Oe.k;
+import Qe.k;
 import S0.o;
-import p117i0.L;
-import p117i0.M;
-import p236q1.AbstractC2278a0;
+import p120i0.M;
+import p120i0.N;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class PaddingValuesElement extends AbstractC2278a0 {
+final class PaddingValuesElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final L f18292b;
+    public final M f18831b;
 
-    public PaddingValuesElement(L l10) {
-        this.f18292b = l10;
+    public PaddingValuesElement(M m4) {
+        this.f18831b = m4;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        M m4 = new M();
-        m4.f37273o = this.f18292b;
-        return m4;
+        N n4 = new N();
+        n4.f37557o = this.f18831b;
+        return n4;
     }
 
     public final boolean equals(Object obj) {
@@ -29,15 +29,15 @@ final class PaddingValuesElement extends AbstractC2278a0 {
         if (paddingValuesElement == null) {
             return false;
         }
-        return k.a(this.f18292b, paddingValuesElement.f18292b);
+        return k.a(this.f18831b, paddingValuesElement.f18831b);
     }
 
     public final int hashCode() {
-        return this.f18292b.hashCode();
+        return this.f18831b.hashCode();
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        ((M) oVar).f37273o = this.f18292b;
+        ((N) oVar).f37557o = this.f18831b;
     }
 }

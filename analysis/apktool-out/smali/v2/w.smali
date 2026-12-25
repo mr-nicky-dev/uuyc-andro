@@ -1,15 +1,18 @@
-.class public final Lv2/w;
+.class public final synthetic Lv2/w;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements Landroid/view/WindowInsetsController$OnControllableInsetsChangedListener;
 
 
 # instance fields
-.field public final a:Lv2/v;
+.field public final synthetic a:Ljava/util/concurrent/atomic/AtomicBoolean;
 
 
 # direct methods
-.method public constructor <init>(Landroidx/core/widget/NestedScrollView;)V
-    .locals 2
+.method public synthetic constructor <init>(Ljava/util/concurrent/atomic/AtomicBoolean;)V
+    .locals 0
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -17,47 +20,46 @@
     .line 2
     .line 3
     .line 4
-    sget v0, Landroid/os/Build$VERSION;->SDK_INT:I
+    iput-object p1, p0, Lv2/w;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
 
     .line 5
     .line 6
-    const/16 v1, 0x23
+    return-void
+.end method
 
+
+# virtual methods
+.method public final onControllableInsetsChanged(Landroid/view/WindowInsetsController;I)V
+    .locals 0
+
+    .line 1
+    iget-object p1, p0, Lv2/w;->a:Ljava/util/concurrent/atomic/AtomicBoolean;
+
+    .line 2
+    .line 3
+    and-int/lit8 p2, p2, 0x8
+
+    .line 4
+    .line 5
+    if-eqz p2, :cond_0
+
+    .line 6
     .line 7
+    const/4 p2, 0x1
+
     .line 8
-    if-lt v0, v1, :cond_0
+    goto :goto_0
 
     .line 9
+    :cond_0
+    const/4 p2, 0x0
+
     .line 10
-    new-instance v0, Lv2/u;
+    :goto_0
+    invoke-virtual {p1, p2}, Ljava/util/concurrent/atomic/AtomicBoolean;->set(Z)V
 
     .line 11
     .line 12
-    invoke-direct {v0, p1}, Lv2/u;-><init>(Landroidx/core/widget/NestedScrollView;)V
-
     .line 13
-    .line 14
-    .line 15
-    iput-object v0, p0, Lv2/w;->a:Lv2/v;
-
-    .line 16
-    .line 17
-    return-void
-
-    .line 18
-    :cond_0
-    new-instance p1, Lqe/b;
-
-    .line 19
-    .line 20
-    invoke-direct {p1}, Ljava/lang/Object;-><init>()V
-
-    .line 21
-    .line 22
-    .line 23
-    iput-object p1, p0, Lv2/w;->a:Lv2/v;
-
-    .line 24
-    .line 25
     return-void
 .end method

@@ -1,6 +1,6 @@
 .class public final Lf8/f;
 .super Lf8/b;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -19,7 +19,7 @@
 
 # direct methods
 .method public constructor <init>(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Z)V
-    .locals 1
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -39,29 +39,33 @@
     move-result-object p4
 
     .line 10
-    new-instance v0, LN6/f;
+    new-instance v0, Lw5/a;
 
     .line 11
     .line 12
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    const/16 v1, 0x19
 
     .line 13
     .line 14
-    .line 15
-    invoke-virtual {p4, p1, p2, p3, v0}, Lcn/com/chinatelecom/account/api/CtAuth;->init(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Lcn/com/chinatelecom/account/api/TraceLogger;)V
+    invoke-direct {v0, v1}, Lw5/a;-><init>(I)V
 
+    .line 15
     .line 16
     .line 17
+    invoke-virtual {p4, p1, p2, p3, v0}, Lcn/com/chinatelecom/account/api/CtAuth;->init(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Lcn/com/chinatelecom/account/api/TraceLogger;)V
+
     .line 18
+    .line 19
+    .line 20
     :cond_0
     iput-object p1, p0, Lf8/f;->e:Landroid/content/Context;
 
-    .line 19
-    .line 20
-    iput-object p3, p0, Lf8/f;->f:Ljava/lang/String;
-
     .line 21
     .line 22
+    iput-object p3, p0, Lf8/f;->f:Ljava/lang/String;
+
+    .line 23
+    .line 24
     return-void
 .end method
 

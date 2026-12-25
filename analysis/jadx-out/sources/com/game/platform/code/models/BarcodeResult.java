@@ -1,15 +1,16 @@
 package com.game.platform.code.models;
 
 import A0.AbstractC0055b;
-import Fe.a;
-import Oe.f;
-import Oe.k;
-import Z.AbstractC0978a;
+import F.h;
+import He.a;
+import Qe.f;
+import Qe.k;
+import Z.AbstractC0945a;
 import com.heytap.mcssdk.constant.b;
 import com.tencent.mm.opensdk.modelmsg.WXMediaMessage;
 import java.util.Arrays;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class BarcodeResult {
     private final byte[] bytes;
@@ -27,23 +28,23 @@ public final class BarcodeResult {
     private final String symbologyIdentifier;
     private final String text;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Error {
         private final String message;
         private final ErrorType type;
 
         public Error(ErrorType errorType, String str) {
-            k.e(errorType, b.f25274b);
+            k.e(errorType, b.f24507b);
             k.e(str, "message");
             this.type = errorType;
             this.message = str;
         }
 
-        public static /* synthetic */ Error copy$default(Error error, ErrorType errorType, String str, int i10, Object obj) {
-            if ((i10 & 1) != 0) {
+        public static /* synthetic */ Error copy$default(Error error, ErrorType errorType, String str, int i7, Object obj) {
+            if ((i7 & 1) != 0) {
                 errorType = error.type;
             }
-            if ((i10 & 2) != 0) {
+            if ((i7 & 2) != 0) {
                 str = error.message;
             }
             return error.copy(errorType, str);
@@ -58,7 +59,7 @@ public final class BarcodeResult {
         }
 
         public final Error copy(ErrorType errorType, String str) {
-            k.e(errorType, b.f25274b);
+            k.e(errorType, b.f24507b);
             k.e(str, "message");
             return new Error(errorType, str);
         }
@@ -91,20 +92,20 @@ public final class BarcodeResult {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum ErrorType {
         FORMAT,
         CHECKSUM,
         UNSUPPORTED;
 
-        private static final /* synthetic */ a $ENTRIES = D5.a.A(values());
+        private static final /* synthetic */ a $ENTRIES = h.t(values());
 
         public static a getEntries() {
             return $ENTRIES;
         }
     }
 
-    public BarcodeResult(BarcodeFormat barcodeFormat, byte[] bArr, String str, ReaderOptions.ContentType contentType, BarcodePosition barcodePosition, int i10, String str2, String str3, int i11, int i12, String str4, boolean z, int i13, Error error) {
+    public BarcodeResult(BarcodeFormat barcodeFormat, byte[] bArr, String str, ReaderOptions.ContentType contentType, BarcodePosition barcodePosition, int i7, String str2, String str3, int i10, int i11, String str4, boolean z, int i12, Error error) {
         k.e(barcodeFormat, "format");
         k.e(contentType, "contentType");
         k.e(barcodePosition, "position");
@@ -113,14 +114,14 @@ public final class BarcodeResult {
         this.text = str;
         this.contentType = contentType;
         this.position = barcodePosition;
-        this.orientation = i10;
+        this.orientation = i7;
         this.ecLevel = str2;
         this.symbologyIdentifier = str3;
-        this.sequenceSize = i11;
-        this.sequenceIndex = i12;
+        this.sequenceSize = i10;
+        this.sequenceIndex = i11;
         this.sequenceId = str4;
         this.readerInit = z;
-        this.lineCount = i13;
+        this.lineCount = i12;
         this.error = error;
     }
 
@@ -180,11 +181,11 @@ public final class BarcodeResult {
         return this.sequenceSize;
     }
 
-    public final BarcodeResult copy(BarcodeFormat barcodeFormat, byte[] bArr, String str, ReaderOptions.ContentType contentType, BarcodePosition barcodePosition, int i10, String str2, String str3, int i11, int i12, String str4, boolean z, int i13, Error error) {
+    public final BarcodeResult copy(BarcodeFormat barcodeFormat, byte[] bArr, String str, ReaderOptions.ContentType contentType, BarcodePosition barcodePosition, int i7, String str2, String str3, int i10, int i11, String str4, boolean z, int i12, Error error) {
         k.e(barcodeFormat, "format");
         k.e(contentType, "contentType");
         k.e(barcodePosition, "position");
-        return new BarcodeResult(barcodeFormat, bArr, str, contentType, barcodePosition, i10, str2, str3, i11, i12, str4, z, i13, error);
+        return new BarcodeResult(barcodeFormat, bArr, str, contentType, barcodePosition, i7, str2, str3, i10, i11, str4, z, i12, error);
     }
 
     public boolean equals(Object obj) {
@@ -276,14 +277,14 @@ public final class BarcodeResult {
         String str = this.text;
         ReaderOptions.ContentType contentType = this.contentType;
         BarcodePosition barcodePosition = this.position;
-        int i10 = this.orientation;
+        int i7 = this.orientation;
         String str2 = this.ecLevel;
         String str3 = this.symbologyIdentifier;
-        int i11 = this.sequenceSize;
-        int i12 = this.sequenceIndex;
+        int i10 = this.sequenceSize;
+        int i11 = this.sequenceIndex;
         String str4 = this.sequenceId;
         boolean z = this.readerInit;
-        int i13 = this.lineCount;
+        int i12 = this.lineCount;
         Error error = this.error;
         StringBuilder sb2 = new StringBuilder("BarcodeResult(format=");
         sb2.append(barcodeFormat);
@@ -296,22 +297,22 @@ public final class BarcodeResult {
         sb2.append(", position=");
         sb2.append(barcodePosition);
         sb2.append(", orientation=");
-        sb2.append(i10);
+        sb2.append(i7);
         sb2.append(", ecLevel=");
-        AbstractC0978a.w(sb2, str2, ", symbologyIdentifier=", str3, ", sequenceSize=");
-        H.b.w(sb2, i11, ", sequenceIndex=", i12, ", sequenceId=");
+        AbstractC0945a.v(sb2, str2, ", symbologyIdentifier=", str3, ", sequenceSize=");
+        H.b.w(sb2, i10, ", sequenceIndex=", i11, ", sequenceId=");
         sb2.append(str4);
         sb2.append(", readerInit=");
         sb2.append(z);
         sb2.append(", lineCount=");
-        sb2.append(i13);
+        sb2.append(i12);
         sb2.append(", error=");
         sb2.append(error);
         sb2.append(")");
         return sb2.toString();
     }
 
-    public /* synthetic */ BarcodeResult(BarcodeFormat barcodeFormat, byte[] bArr, String str, ReaderOptions.ContentType contentType, BarcodePosition barcodePosition, int i10, String str2, String str3, int i11, int i12, String str4, boolean z, int i13, Error error, int i14, f fVar) {
-        this(barcodeFormat, bArr, str, contentType, barcodePosition, i10, str2, str3, (i14 & 256) != 0 ? 0 : i11, (i14 & WXMediaMessage.TITLE_LENGTH_LIMIT) != 0 ? 0 : i12, (i14 & 1024) != 0 ? null : str4, (i14 & 2048) != 0 ? false : z, (i14 & 4096) != 0 ? 0 : i13, (i14 & 8192) != 0 ? null : error);
+    public /* synthetic */ BarcodeResult(BarcodeFormat barcodeFormat, byte[] bArr, String str, ReaderOptions.ContentType contentType, BarcodePosition barcodePosition, int i7, String str2, String str3, int i10, int i11, String str4, boolean z, int i12, Error error, int i13, f fVar) {
+        this(barcodeFormat, bArr, str, contentType, barcodePosition, i7, str2, str3, (i13 & 256) != 0 ? 0 : i10, (i13 & WXMediaMessage.TITLE_LENGTH_LIMIT) != 0 ? 0 : i11, (i13 & 1024) != 0 ? null : str4, (i13 & 2048) != 0 ? false : z, (i13 & 4096) != 0 ? 0 : i12, (i13 & 8192) != 0 ? null : error);
     }
 }

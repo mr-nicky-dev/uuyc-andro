@@ -1,6 +1,6 @@
 .class public final Lio/sentry/compose/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -30,7 +30,7 @@
 
     .line 5
     .line 6
-    invoke-static {p1, v0}, Lh8/h;->f(Lio/sentry/S;Ljava/lang/String;)Ljava/lang/reflect/Field;
+    invoke-static {p1, v0}, Lh8/h;->b(Lio/sentry/S;Ljava/lang/String;)Ljava/lang/reflect/Field;
 
     .line 7
     .line 8
@@ -46,7 +46,7 @@
 
     .line 13
     .line 14
-    invoke-static {p1, v0}, Lh8/h;->f(Lio/sentry/S;Ljava/lang/String;)Ljava/lang/reflect/Field;
+    invoke-static {p1, v0}, Lh8/h;->b(Lio/sentry/S;Ljava/lang/String;)Ljava/lang/reflect/Field;
 
     .line 15
     .line 16
@@ -71,7 +71,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -205,11 +205,11 @@
 
     .line 66
     .line 67
-    iget-object p1, p1, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LNe/d;
+    iget-object p1, p1, Landroidx/compose/ui/semantics/AppendedSemanticsElement;->c:LPe/d;
 
     .line 68
     .line 69
-    invoke-interface {p1, v0}, LNe/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0}, LPe/d;->f(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 70
     .line 71

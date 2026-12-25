@@ -1,7 +1,7 @@
 package p031c;
 
-import Oe.k;
-import Vb.b;
+import Qe.k;
+import Xb.b;
 import android.app.Dialog;
 import android.content.Context;
 import android.os.Build;
@@ -10,30 +10,31 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.Window;
 import android.window.OnBackInvokedDispatcher;
-import androidx.lifecycle.AbstractC1213p;
-import androidx.lifecycle.C1220x;
-import androidx.lifecycle.EnumC1211n;
-import androidx.lifecycle.InterfaceC1218v;
+import androidx.lifecycle.AbstractC1245p;
+import androidx.lifecycle.C1252x;
+import androidx.lifecycle.EnumC1243n;
+import androidx.lifecycle.InterfaceC1250v;
 import androidx.lifecycle.S;
 import com.netease.uuremote.R;
-import gg.d;
-import p135j3.e;
-import p135j3.f;
-import p135j3.g;
-import p164l3.a;
+import p099g9.J;
+import p134j3.e;
+import p134j3.f;
+import p134j3.g;
+import p163l3.a;
+import p179m5.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class l extends Dialog implements InterfaceC1218v, z, g {
-    private C1220x _lifecycleRegistry;
+public class l extends Dialog implements InterfaceC1250v, z, g {
+    private C1252x _lifecycleRegistry;
     private final y onBackPressedDispatcher;
     private final f savedStateRegistryController;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public l(Context context, int i10) {
-        super(context, i10);
+    public l(Context context, int i7) {
+        super(context, i7);
         k.e(context, "context");
-        this.savedStateRegistryController = new f(new a(this, new d(3, this)));
+        this.savedStateRegistryController = new f(new a(this, new J(7, this)));
         this.onBackPressedDispatcher = new y(new b(6, this));
     }
 
@@ -48,15 +49,15 @@ public class l extends Dialog implements InterfaceC1218v, z, g {
         super.addContentView(view, layoutParams);
     }
 
-    @Override // androidx.lifecycle.InterfaceC1218v
-    public AbstractC1213p getLifecycle() {
-        C1220x c1220x = this._lifecycleRegistry;
-        if (c1220x != null) {
-            return c1220x;
+    @Override // androidx.lifecycle.InterfaceC1250v
+    public AbstractC1245p getLifecycle() {
+        C1252x c1252x = this._lifecycleRegistry;
+        if (c1252x != null) {
+            return c1252x;
         }
-        C1220x c1220x2 = new C1220x(this);
-        this._lifecycleRegistry = c1220x2;
-        return c1220x2;
+        C1252x c1252x2 = new C1252x(this);
+        this._lifecycleRegistry = c1252x2;
+        return c1252x2;
     }
 
     @Override // p031c.z
@@ -64,9 +65,9 @@ public class l extends Dialog implements InterfaceC1218v, z, g {
         return this.onBackPressedDispatcher;
     }
 
-    @Override // p135j3.g
+    @Override // p134j3.g
     public e getSavedStateRegistry() {
-        return this.savedStateRegistryController.f39414b;
+        return this.savedStateRegistryController.f39705b;
     }
 
     public void initializeViewTreeOwners() {
@@ -84,7 +85,7 @@ public class l extends Dialog implements InterfaceC1218v, z, g {
         k.b(window3);
         View decorView3 = window3.getDecorView();
         k.d(decorView3, "window!!.decorView");
-        p059de.e.a0(decorView3, this);
+        c.D(decorView3, this);
     }
 
     @Override // android.app.Dialog
@@ -99,16 +100,16 @@ public class l extends Dialog implements InterfaceC1218v, z, g {
             y yVar = this.onBackPressedDispatcher;
             OnBackInvokedDispatcher onBackInvokedDispatcher = getOnBackInvokedDispatcher();
             k.d(onBackInvokedDispatcher, "onBackInvokedDispatcher");
-            yVar.f21961e = onBackInvokedDispatcher;
-            yVar.e(yVar.f21963g);
+            yVar.f21254e = onBackInvokedDispatcher;
+            yVar.e(yVar.f21256g);
         }
         this.savedStateRegistryController.b(bundle);
-        C1220x c1220x = this._lifecycleRegistry;
-        if (c1220x == null) {
-            c1220x = new C1220x(this);
-            this._lifecycleRegistry = c1220x;
+        C1252x c1252x = this._lifecycleRegistry;
+        if (c1252x == null) {
+            c1252x = new C1252x(this);
+            this._lifecycleRegistry = c1252x;
         }
-        c1220x.e(EnumC1211n.ON_CREATE);
+        c1252x.e(EnumC1243n.ON_CREATE);
     }
 
     @Override // android.app.Dialog
@@ -122,30 +123,30 @@ public class l extends Dialog implements InterfaceC1218v, z, g {
     @Override // android.app.Dialog
     public void onStart() {
         super.onStart();
-        C1220x c1220x = this._lifecycleRegistry;
-        if (c1220x == null) {
-            c1220x = new C1220x(this);
-            this._lifecycleRegistry = c1220x;
+        C1252x c1252x = this._lifecycleRegistry;
+        if (c1252x == null) {
+            c1252x = new C1252x(this);
+            this._lifecycleRegistry = c1252x;
         }
-        c1220x.e(EnumC1211n.ON_RESUME);
+        c1252x.e(EnumC1243n.ON_RESUME);
     }
 
     @Override // android.app.Dialog
     public void onStop() {
-        C1220x c1220x = this._lifecycleRegistry;
-        if (c1220x == null) {
-            c1220x = new C1220x(this);
-            this._lifecycleRegistry = c1220x;
+        C1252x c1252x = this._lifecycleRegistry;
+        if (c1252x == null) {
+            c1252x = new C1252x(this);
+            this._lifecycleRegistry = c1252x;
         }
-        c1220x.e(EnumC1211n.ON_DESTROY);
+        c1252x.e(EnumC1243n.ON_DESTROY);
         this._lifecycleRegistry = null;
         super.onStop();
     }
 
     @Override // android.app.Dialog
-    public void setContentView(int i10) {
+    public void setContentView(int i7) {
         initializeViewTreeOwners();
-        super.setContentView(i10);
+        super.setContentView(i7);
     }
 
     @Override // android.app.Dialog

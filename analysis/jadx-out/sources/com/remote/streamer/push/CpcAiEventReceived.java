@@ -1,19 +1,19 @@
 package com.remote.streamer.push;
 
 import A0.AbstractC0055b;
-import Af.T;
-import Af.e0;
-import Bf.B;
-import Bf.z;
-import Oe.f;
-import Oe.k;
-import Z.AbstractC0978a;
-import p286u.AbstractC2594p;
-import p330wf.b;
-import p330wf.h;
-import p358yf.g;
+import Af.g;
+import Cf.T;
+import Cf.e0;
+import Df.C;
+import Df.z;
+import Qe.f;
+import Qe.k;
+import Z.AbstractC0945a;
+import p287u.AbstractC2552p;
+import p361yf.b;
+import p361yf.h;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @h
 public final class CpcAiEventReceived extends PushMsg {
@@ -21,7 +21,7 @@ public final class CpcAiEventReceived extends PushMsg {
     public static final Companion Companion = new Companion(null);
     public static final int $stable = 8;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class Companion {
         public /* synthetic */ Companion(f fVar) {
             this();
@@ -35,7 +35,7 @@ public final class CpcAiEventReceived extends PushMsg {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @h
     public static final class Data {
         private final String deviceId;
@@ -47,7 +47,7 @@ public final class CpcAiEventReceived extends PushMsg {
         public static final Companion Companion = new Companion(null);
         public static final int $stable = 8;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public static final class Companion {
             public /* synthetic */ Companion(f fVar) {
                 this();
@@ -61,56 +61,56 @@ public final class CpcAiEventReceived extends PushMsg {
             }
         }
 
-        public /* synthetic */ Data(int i10, String str, String str2, String str3, String str4, String str5, z zVar, e0 e0Var) {
-            if (1 != (i10 & 1)) {
-                T.g(i10, 1, CpcAiEventReceived$Data$$serializer.INSTANCE.getDescriptor());
+        public /* synthetic */ Data(int i7, String str, String str2, String str3, String str4, String str5, z zVar, e0 e0Var) {
+            if (1 != (i7 & 1)) {
+                T.g(i7, 1, CpcAiEventReceived$Data$$serializer.INSTANCE.getDescriptor());
                 throw null;
             }
             this.deviceId = str;
-            if ((i10 & 2) == 0) {
+            if ((i7 & 2) == 0) {
                 this.deviceName = "";
             } else {
                 this.deviceName = str2;
             }
-            if ((i10 & 4) == 0) {
+            if ((i7 & 4) == 0) {
                 this.event = "";
             } else {
                 this.event = str3;
             }
-            if ((i10 & 8) == 0) {
+            if ((i7 & 8) == 0) {
                 this.title = "";
             } else {
                 this.title = str4;
             }
-            if ((i10 & 16) == 0) {
+            if ((i7 & 16) == 0) {
                 this.msg = "";
             } else {
                 this.msg = str5;
             }
-            if ((i10 & 32) == 0) {
+            if ((i7 & 32) == 0) {
                 this.extra = null;
             } else {
                 this.extra = zVar;
             }
         }
 
-        public static /* synthetic */ Data copy$default(Data data, String str, String str2, String str3, String str4, String str5, z zVar, int i10, Object obj) {
-            if ((i10 & 1) != 0) {
+        public static /* synthetic */ Data copy$default(Data data, String str, String str2, String str3, String str4, String str5, z zVar, int i7, Object obj) {
+            if ((i7 & 1) != 0) {
                 str = data.deviceId;
             }
-            if ((i10 & 2) != 0) {
+            if ((i7 & 2) != 0) {
                 str2 = data.deviceName;
             }
-            if ((i10 & 4) != 0) {
+            if ((i7 & 4) != 0) {
                 str3 = data.event;
             }
-            if ((i10 & 8) != 0) {
+            if ((i7 & 8) != 0) {
                 str4 = data.title;
             }
-            if ((i10 & 16) != 0) {
+            if ((i7 & 16) != 0) {
                 str5 = data.msg;
             }
-            if ((i10 & 32) != 0) {
+            if ((i7 & 32) != 0) {
                 zVar = data.extra;
             }
             String str6 = str5;
@@ -118,24 +118,24 @@ public final class CpcAiEventReceived extends PushMsg {
             return data.copy(str, str2, str3, str4, str6, zVar2);
         }
 
-        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, p371zf.b bVar, g gVar) {
-            bVar.m(gVar, 0, data.deviceId);
-            if (bVar.g(gVar) || !k.a(data.deviceName, "")) {
-                bVar.m(gVar, 1, data.deviceName);
+        public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(Data data, Bf.b bVar, g gVar) {
+            bVar.k(gVar, 0, data.deviceId);
+            if (bVar.p(gVar) || !k.a(data.deviceName, "")) {
+                bVar.k(gVar, 1, data.deviceName);
             }
-            if (bVar.g(gVar) || !k.a(data.event, "")) {
-                bVar.m(gVar, 2, data.event);
+            if (bVar.p(gVar) || !k.a(data.event, "")) {
+                bVar.k(gVar, 2, data.event);
             }
-            if (bVar.g(gVar) || !k.a(data.title, "")) {
-                bVar.m(gVar, 3, data.title);
+            if (bVar.p(gVar) || !k.a(data.title, "")) {
+                bVar.k(gVar, 3, data.title);
             }
-            if (bVar.g(gVar) || !k.a(data.msg, "")) {
-                bVar.m(gVar, 4, data.msg);
+            if (bVar.p(gVar) || !k.a(data.msg, "")) {
+                bVar.k(gVar, 4, data.msg);
             }
-            if (!bVar.g(gVar) && data.extra == null) {
+            if (!bVar.p(gVar) && data.extra == null) {
                 return;
             }
-            bVar.p(gVar, 5, B.f3032a, data.extra);
+            bVar.A(gVar, 5, C.f4818a, data.extra);
         }
 
         public final String component1() {
@@ -209,7 +209,7 @@ public final class CpcAiEventReceived extends PushMsg {
         public int hashCode() {
             int iD = AbstractC0055b.d(AbstractC0055b.d(AbstractC0055b.d(AbstractC0055b.d(this.deviceId.hashCode() * 31, 31, this.deviceName), 31, this.event), 31, this.title), 31, this.msg);
             z zVar = this.extra;
-            return iD + (zVar == null ? 0 : zVar.f3075a.hashCode());
+            return iD + (zVar == null ? 0 : zVar.f4861a.hashCode());
         }
 
         public String toString() {
@@ -219,8 +219,8 @@ public final class CpcAiEventReceived extends PushMsg {
             String str4 = this.title;
             String str5 = this.msg;
             z zVar = this.extra;
-            StringBuilder sbI = AbstractC2594p.i("Data(deviceId=", str, ", deviceName=", str2, ", event=");
-            AbstractC0978a.w(sbI, str3, ", title=", str4, ", msg=");
+            StringBuilder sbI = AbstractC2552p.i("Data(deviceId=", str, ", deviceName=", str2, ", event=");
+            AbstractC0945a.v(sbI, str3, ", title=", str4, ", msg=");
             sbI.append(str5);
             sbI.append(", extra=");
             sbI.append(zVar);
@@ -242,8 +242,8 @@ public final class CpcAiEventReceived extends PushMsg {
             this.extra = zVar;
         }
 
-        public /* synthetic */ Data(String str, String str2, String str3, String str4, String str5, z zVar, int i10, f fVar) {
-            this(str, (i10 & 2) != 0 ? "" : str2, (i10 & 4) != 0 ? "" : str3, (i10 & 8) != 0 ? "" : str4, (i10 & 16) != 0 ? "" : str5, (i10 & 32) != 0 ? null : zVar);
+        public /* synthetic */ Data(String str, String str2, String str3, String str4, String str5, z zVar, int i7, f fVar) {
+            this(str, (i7 & 2) != 0 ? "" : str2, (i7 & 4) != 0 ? "" : str3, (i7 & 8) != 0 ? "" : str4, (i7 & 16) != 0 ? "" : str5, (i7 & 32) != 0 ? null : zVar);
         }
 
         public static /* synthetic */ void getDeviceId$annotations() {
@@ -266,25 +266,25 @@ public final class CpcAiEventReceived extends PushMsg {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ CpcAiEventReceived(int i10, Data data, e0 e0Var) {
-        super(i10, e0Var);
-        if (1 != (i10 & 1)) {
-            T.g(i10, 1, CpcAiEventReceived$$serializer.INSTANCE.getDescriptor());
+    public /* synthetic */ CpcAiEventReceived(int i7, Data data, e0 e0Var) {
+        super(i7, e0Var);
+        if (1 != (i7 & 1)) {
+            T.g(i7, 1, CpcAiEventReceived$$serializer.INSTANCE.getDescriptor());
             throw null;
         }
         this.data = data;
     }
 
-    public static /* synthetic */ CpcAiEventReceived copy$default(CpcAiEventReceived cpcAiEventReceived, Data data, int i10, Object obj) {
-        if ((i10 & 1) != 0) {
+    public static /* synthetic */ CpcAiEventReceived copy$default(CpcAiEventReceived cpcAiEventReceived, Data data, int i7, Object obj) {
+        if ((i7 & 1) != 0) {
             data = cpcAiEventReceived.data;
         }
         return cpcAiEventReceived.copy(data);
     }
 
-    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(CpcAiEventReceived cpcAiEventReceived, p371zf.b bVar, g gVar) {
+    public static final /* synthetic */ void write$Self$api_streamer_phoneProductionRelease(CpcAiEventReceived cpcAiEventReceived, Bf.b bVar, g gVar) {
         PushMsg.write$Self(cpcAiEventReceived, bVar, gVar);
-        bVar.D(gVar, 0, CpcAiEventReceived$Data$$serializer.INSTANCE, cpcAiEventReceived.data);
+        bVar.r(gVar, 0, CpcAiEventReceived$Data$$serializer.INSTANCE, cpcAiEventReceived.data);
     }
 
     public final Data component1() {

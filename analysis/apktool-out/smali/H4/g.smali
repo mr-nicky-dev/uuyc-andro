@@ -1,10 +1,10 @@
 .class public final LH4/g;
 .super LH4/b;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final C:LB4/e;
+.field public final C:LB4/d;
 
 .field public final D:LH4/c;
 
@@ -43,16 +43,16 @@
     .line 14
     .line 15
     .line 16
-    new-instance p2, LB4/e;
+    new-instance p2, LB4/d;
 
     .line 17
     .line 18
-    invoke-direct {p2, p1, p0, p3, p4}, LB4/e;-><init>(Lz4/s;LH4/b;LG4/m;Lz4/g;)V
+    invoke-direct {p2, p1, p0, p3, p4}, LB4/d;-><init>(Lz4/s;LH4/b;LG4/m;Lz4/g;)V
 
     .line 19
     .line 20
     .line 21
-    iput-object p2, p0, LH4/g;->C:LB4/e;
+    iput-object p2, p0, LH4/g;->C:LB4/d;
 
     .line 22
     .line 23
@@ -60,7 +60,7 @@
 
     .line 24
     .line 25
-    invoke-virtual {p2, p1, p1}, LB4/e;->b(Ljava/util/List;Ljava/util/List;)V
+    invoke-virtual {p2, p1, p1}, LB4/d;->b(Ljava/util/List;Ljava/util/List;)V
 
     .line 26
     .line 27
@@ -79,7 +79,7 @@
     .line 2
     .line 3
     .line 4
-    iget-object p2, p0, LH4/g;->C:LB4/e;
+    iget-object p2, p0, LH4/g;->C:LB4/d;
 
     .line 5
     .line 6
@@ -87,7 +87,7 @@
 
     .line 7
     .line 8
-    invoke-virtual {p2, p1, v0, p3}, LB4/e;->c(Landroid/graphics/RectF;Landroid/graphics/Matrix;Z)V
+    invoke-virtual {p2, p1, v0, p3}, LB4/d;->c(Landroid/graphics/RectF;Landroid/graphics/Matrix;Z)V
 
     .line 9
     .line 10
@@ -99,11 +99,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, LH4/g;->C:LB4/e;
+    iget-object v0, p0, LH4/g;->C:LB4/d;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1, p2, p3}, LB4/e;->e(Landroid/graphics/Canvas;Landroid/graphics/Matrix;I)V
+    invoke-virtual {v0, p1, p2, p3}, LB4/d;->e(Landroid/graphics/Canvas;Landroid/graphics/Matrix;I)V
 
     .line 4
     .line 5
@@ -111,7 +111,7 @@
     return-void
 .end method
 
-.method public final k()Lj8/c;
+.method public final k()Lm8/b;
     .locals 1
 
     .line 1
@@ -119,7 +119,7 @@
 
     .line 2
     .line 3
-    iget-object v0, v0, LH4/e;->w:Lj8/c;
+    iget-object v0, v0, LH4/e;->w:Lm8/b;
 
     .line 4
     .line 5
@@ -139,7 +139,7 @@
 
     .line 11
     .line 12
-    iget-object v0, v0, LH4/e;->w:Lj8/c;
+    iget-object v0, v0, LH4/e;->w:Lm8/b;
 
     .line 13
     .line 14
@@ -185,11 +185,11 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, LH4/g;->C:LB4/e;
+    iget-object v0, p0, LH4/g;->C:LB4/d;
 
     .line 2
     .line 3
-    invoke-virtual {v0, p1, p2, p3, p4}, LB4/e;->f(LE4/e;ILjava/util/ArrayList;LE4/e;)V
+    invoke-virtual {v0, p1, p2, p3, p4}, LB4/d;->f(LE4/e;ILjava/util/ArrayList;LE4/e;)V
 
     .line 4
     .line 5

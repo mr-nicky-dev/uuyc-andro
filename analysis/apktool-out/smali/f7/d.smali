@@ -1,14 +1,14 @@
 .class public final Lf7/d;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LGe/c;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public a:Landroid/net/Uri;
 
-.field public b:Le7/j;
+.field public b:Le7/i;
 
-.field public c:LOe/v;
+.field public c:LQe/v;
 
 .field public d:Ljava/io/InputStream;
 
@@ -20,7 +20,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lf7/g;LCe/d;)V
+.method public constructor <init>(Lf7/g;LEe/e;)V
     .locals 0
 
     .line 1
@@ -28,7 +28,7 @@
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
+    invoke-direct {p0, p2}, LGe/c;-><init>(LEe/e;)V
 
     .line 4
     .line 5
@@ -83,7 +83,7 @@
     move-object v6, p0
 
     .line 18
-    invoke-virtual/range {v0 .. v6}, Lf7/g;->b(Landroid/content/Context;Landroid/net/Uri;Le7/d;Le7/i;Le7/j;LCe/d;)Ljava/lang/Object;
+    invoke-virtual/range {v0 .. v6}, Lf7/g;->b(Landroid/content/Context;Landroid/net/Uri;Le7/d;LAd/i;Le7/i;LEe/e;)Ljava/lang/Object;
 
     .line 19
     .line 20

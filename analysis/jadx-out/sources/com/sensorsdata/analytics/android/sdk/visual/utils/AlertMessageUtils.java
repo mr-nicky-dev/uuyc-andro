@@ -15,15 +15,15 @@ import com.sensorsdata.analytics.android.sdk.visual.model.WebNodeInfo;
 import java.io.IOException;
 import java.io.OutputStream;
 import java.util.List;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class AlertMessageUtils {
     private static final String TAG = "SA.AlertMessageUtils";
 
     /* JADX INFO: renamed from: com.sensorsdata.analytics.android.sdk.visual.utils.AlertMessageUtils$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static /* synthetic */ class AnonymousClass1 {
         static final /* synthetic */ int[] $SwitchMap$com$sensorsdata$analytics$android$sdk$visual$utils$AlertMessageUtils$AlertRunnable$AlertType;
 
@@ -41,12 +41,12 @@ public class AlertMessageUtils {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class AlertRunnable implements Runnable {
         private final AlertType alertType;
         private final String unique;
 
-        /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+        /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
         public enum AlertType {
             H5,
             FLUTTER
@@ -59,11 +59,11 @@ public class AlertMessageUtils {
 
         @Override // java.lang.Runnable
         public void run() {
-            int i10 = AnonymousClass1.$SwitchMap$com$sensorsdata$analytics$android$sdk$visual$utils$AlertMessageUtils$AlertRunnable$AlertType[this.alertType.ordinal()];
-            if (i10 == 1) {
+            int i7 = AnonymousClass1.$SwitchMap$com$sensorsdata$analytics$android$sdk$visual$utils$AlertMessageUtils$AlertRunnable$AlertType[this.alertType.ordinal()];
+            if (i7 == 1) {
                 AlertMessageUtils.h5AlertHandlerFailure(this.unique);
             } else {
-                if (i10 != 2) {
+                if (i7 != 2) {
                     return;
                 }
                 AlertMessageUtils.flutterAlertHandlerFailure(this.unique);
@@ -78,11 +78,11 @@ public class AlertMessageUtils {
         outputStream.write(",\"app_alert_infos\":".getBytes());
         outputStream.flush();
         outputStream.write("[".getBytes());
-        for (int i10 = 0; i10 < list.size(); i10++) {
-            if (i10 > 0) {
+        for (int i7 = 0; i7 < list.size(); i7++) {
+            if (i7 > 0) {
                 outputStream.write(",".getBytes());
             }
-            NodeInfo.AlertInfo alertInfo = list.get(i10);
+            NodeInfo.AlertInfo alertInfo = list.get(i7);
             if (alertInfo != null) {
                 if (TextUtils.equals(AbstractViewCrawler.TYPE_HEAT_MAP, str)) {
                     alertInfo.title = alertInfo.title.replace(SADisplayUtil.getStringResource(context, R.string.sensors_analytics_visual), SADisplayUtil.getStringResource(context, R.string.sensors_analytics_heatmap));
@@ -132,7 +132,7 @@ public class AlertMessageUtils {
         Context context = SensorsDataAPI.sharedInstance().getSAContextManager().getContext();
         String stringResource = SADisplayUtil.getStringResource(context, R.string.sensors_analytics_visual_sa_h5);
         String stringResource2 = SADisplayUtil.getStringResource(context, R.string.sensors_analytics_visual_sa_flutter_error);
-        NodesProcess.getInstance().getFlutterNodesManager().handlerFailure(str, AbstractC0055b.o(AbstractC2594p.i("{\"callType\":\"app_alert\",\"data\":[{\"title\":\"", stringResource, "\",\"message\":\"", stringResource2, "\",\"link_text\":\""), SADisplayUtil.getStringResource(context, R.string.sensors_analytics_visual_sa_h5_error_link), "\",\"link_url\":\"https://manual.sensorsdata.cn/sa/latest/flutter-22257963.html\"}]}"));
+        NodesProcess.getInstance().getFlutterNodesManager().handlerFailure(str, AbstractC0055b.o(AbstractC2552p.i("{\"callType\":\"app_alert\",\"data\":[{\"title\":\"", stringResource, "\",\"message\":\"", stringResource2, "\",\"link_text\":\""), SADisplayUtil.getStringResource(context, R.string.sensors_analytics_visual_sa_h5_error_link), "\",\"link_url\":\"https://manual.sensorsdata.cn/sa/latest/flutter-22257963.html\"}]}"));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -144,6 +144,6 @@ public class AlertMessageUtils {
         Context context = SensorsDataAPI.sharedInstance().getSAContextManager().getContext();
         String stringResource = SADisplayUtil.getStringResource(context, R.string.sensors_analytics_visual_sa_h5);
         String stringResource2 = SADisplayUtil.getStringResource(context, R.string.sensors_analytics_visual_sa_h5_error);
-        NodesProcess.getInstance().getWebNodesManager().handlerFailure(str, AbstractC0055b.o(AbstractC2594p.i("{\"callType\":\"app_alert\",\"data\":[{\"title\":\"", stringResource, "\",\"message\":\"", stringResource2, "\",\"link_text\":\""), SADisplayUtil.getStringResource(context, R.string.sensors_analytics_visual_sa_h5_error_link), "\",\"link_url\":\"https://manual.sensorsdata.cn/sa/latest/tech_sdk_client_web_use-7545346.html\"}]}"));
+        NodesProcess.getInstance().getWebNodesManager().handlerFailure(str, AbstractC0055b.o(AbstractC2552p.i("{\"callType\":\"app_alert\",\"data\":[{\"title\":\"", stringResource, "\",\"message\":\"", stringResource2, "\",\"link_text\":\""), SADisplayUtil.getStringResource(context, R.string.sensors_analytics_visual_sa_h5_error_link), "\",\"link_url\":\"https://manual.sensorsdata.cn/sa/latest/tech_sdk_client_web_use-7545346.html\"}]}"));
     }
 }

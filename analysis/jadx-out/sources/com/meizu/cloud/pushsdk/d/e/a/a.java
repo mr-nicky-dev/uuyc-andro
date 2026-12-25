@@ -9,10 +9,10 @@ import java.util.concurrent.ScheduledExecutorService;
 public class a extends com.meizu.cloud.pushsdk.d.e.a {
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private static final String f26957n = "a";
+    private static final String f26186n = "a";
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    private static ScheduledExecutorService f26958o;
+    private static ScheduledExecutorService f26187o;
 
     public a(com.meizu.cloud.pushsdk.d.e.a.C0024a c0024a) {
         super(c0024a);
@@ -31,11 +31,11 @@ public class a extends com.meizu.cloud.pushsdk.d.e.a {
     }
 
     public void c() {
-        if (f26958o == null && this.f26943i) {
-            c.b(f26957n, "Session checking has been resumed.", new Object[0]);
-            final com.meizu.cloud.pushsdk.d.e.b bVar = this.f26938d;
+        if (f26187o == null && this.f26172i) {
+            c.b(f26186n, "Session checking has been resumed.", new Object[0]);
+            final com.meizu.cloud.pushsdk.d.e.b bVar = this.f26167d;
             ScheduledExecutorService scheduledExecutorServiceNewSingleThreadScheduledExecutor = Executors.newSingleThreadScheduledExecutor();
-            f26958o = scheduledExecutorServiceNewSingleThreadScheduledExecutor;
+            f26187o = scheduledExecutorServiceNewSingleThreadScheduledExecutor;
             Runnable runnable = new Runnable() { // from class: com.meizu.cloud.pushsdk.d.e.a.a.1
                 @Override // java.lang.Runnable
                 public void run() {
@@ -43,7 +43,7 @@ public class a extends com.meizu.cloud.pushsdk.d.e.a {
                 }
             };
             long j = this.j;
-            scheduledExecutorServiceNewSingleThreadScheduledExecutor.scheduleAtFixedRate(runnable, j, j, this.f26944l);
+            scheduledExecutorServiceNewSingleThreadScheduledExecutor.scheduleAtFixedRate(runnable, j, j, this.f26173l);
         }
     }
 }

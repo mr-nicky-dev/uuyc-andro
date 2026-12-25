@@ -1,20 +1,20 @@
 package com.xiaomi.push;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class gb extends com.xiaomi.push.service.bw.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ ga f31410a;
+    final /* synthetic */ ga f30628a;
 
     public gb(ga gaVar) {
-        this.f31410a = gaVar;
+        this.f30628a = gaVar;
     }
 
     @Override // com.xiaomi.push.service.bw.a
     public void a(ey.b bVar) {
-        if (bVar.m418e()) {
-            ga.m506a().m510a(bVar.e());
+        if (bVar.m417e()) {
+            ga.m505a().m509a(bVar.e());
         }
     }
 }

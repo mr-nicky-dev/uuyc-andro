@@ -1,6 +1,6 @@
 .class public final La0/U;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements La0/o0;
@@ -35,7 +35,26 @@
 
 
 # virtual methods
-.method public final a(La0/o;La0/o;La0/o;)J
+.method public final a()Z
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, La0/U;->a:La0/o0;
+
+    .line 2
+    .line 3
+    invoke-interface {v0}, La0/o0;->a()Z
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final b(La0/o;La0/o;La0/o;)J
     .locals 2
 
     .line 1
@@ -43,7 +62,7 @@
 
     .line 2
     .line 3
-    invoke-interface {v0, p1, p2, p3}, La0/o0;->a(La0/o;La0/o;La0/o;)J
+    invoke-interface {v0, p1, p2, p3}, La0/o0;->b(La0/o;La0/o;La0/o;)J
 
     .line 4
     .line 5
@@ -59,25 +78,6 @@
 
     .line 10
     return-wide p1
-.end method
-
-.method public final b()Z
-    .locals 1
-
-    .line 1
-    iget-object v0, p0, La0/U;->a:La0/o0;
-
-    .line 2
-    .line 3
-    invoke-interface {v0}, La0/o0;->b()Z
-
-    .line 4
-    .line 5
-    .line 6
-    move-result v0
-
-    .line 7
-    return v0
 .end method
 
 .method public final e(JLa0/o;La0/o;La0/o;)La0/o;
@@ -175,7 +175,7 @@
 
     .line 20
     .line 21
-    invoke-static {p1, v0}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p1, v0}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 22
     .line 23
@@ -235,7 +235,7 @@
     return v1
 .end method
 
-.method public final m(JLa0/o;La0/o;La0/o;)La0/o;
+.method public final p(JLa0/o;La0/o;La0/o;)La0/o;
     .locals 9
 
     .line 1
@@ -272,7 +272,7 @@
     move-object v8, p5
 
     .line 15
-    invoke-interface/range {v3 .. v8}, La0/o0;->m(JLa0/o;La0/o;La0/o;)La0/o;
+    invoke-interface/range {v3 .. v8}, La0/o0;->p(JLa0/o;La0/o;La0/o;)La0/o;
 
     .line 16
     .line 17

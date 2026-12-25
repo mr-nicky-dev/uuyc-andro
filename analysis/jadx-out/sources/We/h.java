@@ -1,54 +1,49 @@
 package We;
 
-import java.util.ArrayList;
-import java.util.Comparator;
-import java.util.Iterator;
-import p370ze.p;
-
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class h implements i {
+public final class h extends f implements e {
 
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ int f14994a;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public static final h f15161d = new h(1, 0, 1);
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Object f14995b;
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Object f14996c;
-
-    public /* synthetic */ h(int i10, Object obj, Object obj2) {
-        this.f14994a = i10;
-        this.f14995b = obj;
-        this.f14996c = obj2;
+    @Override // We.e
+    public final Comparable a() {
+        return Integer.valueOf(this.f15154a);
     }
 
-    @Override // We.i
-    public final Iterator iterator() {
-        switch (this.f14994a) {
-            case 0:
-                return new L0.c(this);
-            case 1:
-                i iVar = (i) this.f14995b;
-                ArrayList arrayList = new ArrayList();
-                Iterator it = iVar.iterator();
-                while (it.hasNext()) {
-                    arrayList.add(it.next());
-                }
-                p.a0(arrayList, (Comparator) this.f14996c);
-                return arrayList.iterator();
-            case 2:
-                return new f(this);
-            default:
-                return new n(this);
+    @Override // We.e
+    public final Comparable b() {
+        return Integer.valueOf(this.f15155b);
+    }
+
+    @Override // We.f
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof h)) {
+            return false;
         }
+        if (isEmpty() && ((h) obj).isEmpty()) {
+            return true;
+        }
+        h hVar = (h) obj;
+        return this.f15154a == hVar.f15154a && this.f15155b == hVar.f15155b;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    public h(i iVar, Ne.d dVar) {
-        this.f14994a = 2;
-        this.f14995b = iVar;
-        this.f14996c = (Oe.l) dVar;
+    @Override // We.f
+    public final int hashCode() {
+        if (isEmpty()) {
+            return -1;
+        }
+        return (this.f15154a * 31) + this.f15155b;
+    }
+
+    @Override // We.f, We.e
+    public final boolean isEmpty() {
+        return this.f15154a > this.f15155b;
+    }
+
+    @Override // We.f
+    public final String toString() {
+        return this.f15154a + ".." + this.f15155b;
     }
 }

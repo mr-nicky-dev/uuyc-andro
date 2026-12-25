@@ -1,42 +1,47 @@
-.class public final synthetic Lw9/b;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.class public final Lw9/b;
+.super LGe/j;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Landroid/view/View$OnClickListener;
+.implements LPe/f;
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;
+.field public synthetic b:Z
+
+.field public final synthetic c:Lw9/d;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;I)V
+.method public synthetic constructor <init>(Lw9/d;LEe/e;I)V
     .locals 0
 
     .line 1
-    iput p2, p0, Lw9/b;->a:I
+    iput p3, p0, Lw9/b;->a:I
 
     .line 2
     .line 3
-    iput-object p1, p0, Lw9/b;->b:Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;
+    iput-object p1, p0, Lw9/b;->c:Lw9/d;
 
     .line 4
     .line 5
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    const/4 p1, 0x2
 
     .line 6
+    invoke-direct {p0, p1, p2}, LGe/j;-><init>(ILEe/e;)V
+
     .line 7
     .line 8
+    .line 9
     return-void
 .end method
 
 
 # virtual methods
-.method public final onClick(Landroid/view/View;)V
-    .locals 1
+.method public final create(Ljava/lang/Object;LEe/e;)LEe/e;
+    .locals 3
 
     .line 1
     iget v0, p0, Lw9/b;->a:I
@@ -48,97 +53,253 @@
     .line 4
     .line 5
     .line 6
-    iget-object v0, p0, Lw9/b;->b:Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;
+    new-instance v0, Lw9/b;
 
     .line 7
     .line 8
-    invoke-virtual {v0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+    iget-object v1, p0, Lw9/b;->c:Lw9/d;
 
     .line 9
     .line 10
+    const/4 v2, 0x1
+
     .line 11
-    iget-object v0, v0, Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;->w:LO8/d;
+    invoke-direct {v0, v1, p2, v2}, Lw9/b;-><init>(Lw9/d;LEe/e;I)V
 
     .line 12
     .line 13
-    if-eqz v0, :cond_0
+    .line 14
+    check-cast p1, Ljava/lang/Boolean;
+
+    .line 15
+    .line 16
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 17
+    .line 18
+    .line 19
+    move-result p1
+
+    .line 20
+    iput-boolean p1, v0, Lw9/b;->b:Z
+
+    .line 21
+    .line 22
+    return-object v0
+
+    .line 23
+    :pswitch_0
+    new-instance v0, Lw9/b;
+
+    .line 24
+    .line 25
+    iget-object v1, p0, Lw9/b;->c:Lw9/d;
+
+    .line 26
+    .line 27
+    const/4 v2, 0x0
+
+    .line 28
+    invoke-direct {v0, v1, p2, v2}, Lw9/b;-><init>(Lw9/d;LEe/e;I)V
+
+    .line 29
+    .line 30
+    .line 31
+    check-cast p1, Ljava/lang/Boolean;
+
+    .line 32
+    .line 33
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 34
+    .line 35
+    .line 36
+    move-result p1
+
+    .line 37
+    iput-boolean p1, v0, Lw9/b;->b:Z
+
+    .line 38
+    .line 39
+    return-object v0
+
+    .line 40
+    nop
+
+    .line 41
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lw9/b;->a:I
+
+    .line 2
+    .line 3
+    check-cast p1, Ljava/lang/Boolean;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
+
+    .line 6
+    .line 7
+    .line 8
+    check-cast p2, LEe/e;
+
+    .line 9
+    .line 10
+    packed-switch v0, :pswitch_data_0
+
+    .line 11
+    .line 12
+    .line 13
+    invoke-virtual {p0, p1, p2}, Lw9/b;->create(Ljava/lang/Object;LEe/e;)LEe/e;
 
     .line 14
     .line 15
-    iget-object v0, v0, LO8/d;->h:Ljava/lang/Object;
-
     .line 16
+    move-result-object p1
+
     .line 17
-    check-cast v0, Landroid/widget/EditText;
+    check-cast p1, Lw9/b;
 
     .line 18
     .line 19
-    invoke-virtual {v0}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+    sget-object p2, LAe/C;->a:LAe/C;
+
+    .line 20
+    .line 21
+    invoke-virtual {p1, p2}, Lw9/b;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    .line 24
+    return-object p2
+
+    .line 25
+    :pswitch_0
+    invoke-virtual {p0, p1, p2}, Lw9/b;->create(Ljava/lang/Object;LEe/e;)LEe/e;
+
+    .line 26
+    .line 27
+    .line 28
+    move-result-object p1
+
+    .line 29
+    check-cast p1, Lw9/b;
+
+    .line 30
+    .line 31
+    sget-object p2, LAe/C;->a:LAe/C;
+
+    .line 32
+    .line 33
+    invoke-virtual {p1, p2}, Lw9/b;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 34
+    .line 35
+    .line 36
+    return-object p2
+
+    .line 37
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
+
+    .line 1
+    iget v0, p0, Lw9/b;->a:I
+
+    .line 2
+    .line 3
+    sget-object v1, LAe/C;->a:LAe/C;
+
+    .line 4
+    .line 5
+    iget-object v2, p0, Lw9/b;->c:Lw9/d;
+
+    .line 6
+    .line 7
+    packed-switch v0, :pswitch_data_0
+
+    .line 8
+    .line 9
+    .line 10
+    iget-boolean v0, p0, Lw9/b;->b:Z
+
+    .line 11
+    .line 12
+    sget-object v3, LFe/a;->a:LFe/a;
+
+    .line 13
+    .line 14
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
+
+    .line 15
+    .line 16
+    .line 17
+    if-eqz v0, :cond_0
+
+    .line 18
+    .line 19
+    invoke-virtual {v2}, Lw9/d;->g()V
 
     .line 20
     .line 21
     .line 22
-    move-result-object v0
+    :cond_0
+    return-object v1
 
     .line 23
-    invoke-virtual {v0}, Ljava/lang/Object;->toString()Ljava/lang/String;
+    :pswitch_0
+    iget-boolean v0, p0, Lw9/b;->b:Z
 
     .line 24
     .line 25
-    .line 26
-    move-result-object v0
+    sget-object v3, LFe/a;->a:LFe/a;
 
+    .line 26
     .line 27
-    invoke-static {v0}, LXe/o;->v0(Ljava/lang/CharSequence;)Z
+    invoke-static {p1}, LY4/b;->P(Ljava/lang/Object;)V
 
     .line 28
     .line 29
     .line 30
-    invoke-static {p1}, Lcom/sensorsdata/analytics/android/autotrack/aop/SensorsDataAutoTrackHelper;->trackViewOnClick(Landroid/view/View;)V
+    if-eqz v0, :cond_1
 
     .line 31
     .line 32
+    invoke-virtual {v2}, Lw9/d;->g()V
+
     .line 33
-    return-void
-
     .line 34
-    :cond_0
-    const-string p1, "binding"
-
     .line 35
+    goto :goto_0
+
     .line 36
-    invoke-static {p1}, LOe/k;->k(Ljava/lang/String;)V
+    :cond_1
+    invoke-static {}, Lw9/d;->h()V
 
     .line 37
     .line 38
     .line 39
-    const/4 p1, 0x0
+    :goto_0
+    return-object v1
 
     .line 40
-    throw p1
-
-    .line 41
-    :pswitch_0
-    iget-object v0, p0, Lw9/b;->b:Lcom/remote/app/ui/dialog/AssistanceVerificationInputDialog;
-
-    .line 42
-    .line 43
-    invoke-virtual {v0}, Lcom/google/android/material/bottomsheet/BottomSheetDialogFragment;->i()V
-
-    .line 44
-    .line 45
-    .line 46
-    invoke-static {p1}, Lcom/sensorsdata/analytics/android/autotrack/aop/SensorsDataAutoTrackHelper;->trackViewOnClick(Landroid/view/View;)V
-
-    .line 47
-    .line 48
-    .line 49
-    return-void
-
-    .line 50
     nop
 
-    .line 51
+    .line 41
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

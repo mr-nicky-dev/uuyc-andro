@@ -1,8 +1,7 @@
 package io.sentry.profilemeasurements;
 
-import A0.w;
 import io.sentry.A0;
-import io.sentry.C2019a2;
+import io.sentry.C2022a2;
 import io.sentry.S;
 import io.sentry.Y0;
 import java.io.IOException;
@@ -10,28 +9,29 @@ import java.math.BigDecimal;
 import java.math.RoundingMode;
 import java.util.Arrays;
 import java.util.concurrent.ConcurrentHashMap;
-import p109h8.e;
+import p112h8.e;
+import p121i1.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class b implements A0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public ConcurrentHashMap f38883a;
+    public ConcurrentHashMap f39172a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Double f38884b;
+    public Double f39173b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public String f38885c;
+    public String f39174c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public double f38886d;
+    public double f39175d;
 
-    public b(Long l10, Number number, C2019a2 c2019a2) {
-        this.f38885c = l10.toString();
-        this.f38886d = number.doubleValue();
-        this.f38884b = Double.valueOf(c2019a2.d() / 1.0E9d);
+    public b(Long l10, Number number, C2022a2 c2022a2) {
+        this.f39174c = l10.toString();
+        this.f39175d = number.doubleValue();
+        this.f39173b = Double.valueOf(c2022a2.d() / 1.0E9d);
     }
 
     public final boolean equals(Object obj) {
@@ -42,31 +42,31 @@ public final class b implements A0 {
             return false;
         }
         b bVar = (b) obj;
-        return p000a.a.l(this.f38883a, bVar.f38883a) && this.f38885c.equals(bVar.f38885c) && this.f38886d == bVar.f38886d && p000a.a.l(this.f38884b, bVar.f38884b);
+        return c.z(this.f39172a, bVar.f39172a) && this.f39174c.equals(bVar.f39174c) && this.f39175d == bVar.f39175d && c.z(this.f39173b, bVar.f39173b);
     }
 
     public final int hashCode() {
-        return Arrays.hashCode(new Object[]{this.f38883a, this.f38885c, Double.valueOf(this.f38886d)});
+        return Arrays.hashCode(new Object[]{this.f39172a, this.f39174c, Double.valueOf(this.f39175d)});
     }
 
     @Override // io.sentry.A0
     public final void serialize(Y0 y6, S s10) throws IOException {
-        w wVar = (w) y6;
-        wVar.b();
-        wVar.f("value");
-        wVar.m(s10, Double.valueOf(this.f38886d));
-        wVar.f("elapsed_since_start_ns");
-        wVar.m(s10, this.f38885c);
-        if (this.f38884b != null) {
-            wVar.f("timestamp");
-            wVar.m(s10, BigDecimal.valueOf(this.f38884b.doubleValue()).setScale(6, RoundingMode.DOWN));
+        p281t8.a aVar = (p281t8.a) y6;
+        aVar.h();
+        aVar.q("value");
+        aVar.w(s10, Double.valueOf(this.f39175d));
+        aVar.q("elapsed_since_start_ns");
+        aVar.w(s10, this.f39174c);
+        if (this.f39173b != null) {
+            aVar.q("timestamp");
+            aVar.w(s10, BigDecimal.valueOf(this.f39173b.doubleValue()).setScale(6, RoundingMode.DOWN));
         }
-        ConcurrentHashMap concurrentHashMap = this.f38883a;
+        ConcurrentHashMap concurrentHashMap = this.f39172a;
         if (concurrentHashMap != null) {
             for (String str : concurrentHashMap.keySet()) {
-                e.n(this.f38883a, str, wVar, str, s10);
+                e.n(this.f39172a, str, aVar, str, s10);
             }
         }
-        wVar.c();
+        aVar.k();
     }
 }

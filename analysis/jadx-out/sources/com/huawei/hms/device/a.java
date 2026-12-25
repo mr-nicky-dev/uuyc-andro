@@ -1,5 +1,6 @@
 package com.huawei.hms.device;
 
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.text.TextUtils;
 import com.huawei.hms.framework.common.ContainerUtils;
@@ -32,9 +33,8 @@ import java.util.List;
 import java.util.Locale;
 import org.json.JSONArray;
 import org.json.JSONException;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class a {
     public static boolean a(X509Certificate x509Certificate, List<X509Certificate> list) {
@@ -77,8 +77,8 @@ public class a {
                 return Collections.EMPTY_LIST;
             }
             ArrayList arrayList = new ArrayList(jSONArray.length());
-            for (int i10 = 0; i10 < jSONArray.length(); i10++) {
-                arrayList.add(jSONArray.getString(i10));
+            for (int i7 = 0; i7 < jSONArray.length(); i7++) {
+                arrayList.add(jSONArray.getString(i7));
             }
             return arrayList;
         } catch (JSONException e5) {
@@ -147,8 +147,8 @@ public class a {
     }
 
     public static boolean a(List<X509Certificate> list) {
-        for (int i10 = 0; i10 < list.size() - 1; i10++) {
-            if (!a(list.get(i10))) {
+        for (int i7 = 0; i7 < list.size() - 1; i7++) {
+            if (!a(list.get(i7))) {
                 return false;
             }
         }
@@ -163,7 +163,7 @@ public class a {
         try {
             return a(x509Certificate, str.getBytes(Base64Coder.CHARSET_UTF8), Base64.decode(str2));
         } catch (UnsupportedEncodingException | IllegalArgumentException e5) {
-            c0.q(e5, new StringBuilder(" plainText exception: "), "X509CertUtil");
+            AbstractC0945a.u(e5, new StringBuilder(" plainText exception: "), "X509CertUtil");
             return false;
         }
     }

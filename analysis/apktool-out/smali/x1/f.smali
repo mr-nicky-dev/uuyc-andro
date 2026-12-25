@@ -1,72 +1,145 @@
 .class public final Lx1/f;
-.super LEe/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public synthetic a:Ljava/lang/Object;
+.field public final a:Ly1/l;
 
-.field public final synthetic b:LC1/e;
+.field public final b:I
 
-.field public c:I
+.field public final c:LN1/k;
+
+.field public final d:Lq1/e0;
 
 
 # direct methods
-.method public constructor <init>(LC1/e;LEe/c;)V
+.method public constructor <init>(Ly1/l;ILN1/k;Lq1/e0;)V
     .locals 0
 
     .line 1
-    iput-object p1, p0, Lx1/f;->b:LC1/e;
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
     .line 3
-    invoke-direct {p0, p2}, LEe/c;-><init>(LCe/d;)V
-
     .line 4
+    iput-object p1, p0, Lx1/f;->a:Ly1/l;
+
     .line 5
     .line 6
+    iput p2, p0, Lx1/f;->b:I
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lx1/f;->c:LN1/k;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lx1/f;->d:Lq1/e0;
+
+    .line 11
+    .line 12
     return-void
 .end method
 
 
 # virtual methods
-.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
-    .locals 1
+.method public final toString()Ljava/lang/String;
+    .locals 2
 
     .line 1
-    iput-object p1, p0, Lx1/f;->a:Ljava/lang/Object;
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 2
     .line 3
-    iget p1, p0, Lx1/f;->c:I
+    const-string v1, "ScrollCaptureCandidate(node="
 
     .line 4
     .line 5
-    const/high16 v0, -0x80000000
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 6
     .line 7
-    or-int/2addr p1, v0
-
     .line 8
-    iput p1, p0, Lx1/f;->c:I
+    iget-object v1, p0, Lx1/f;->a:Ly1/l;
 
     .line 9
     .line 10
-    iget-object p1, p0, Lx1/f;->b:LC1/e;
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
 
     .line 11
     .line 12
-    const/4 v0, 0x0
-
     .line 13
-    invoke-virtual {p1, v0, p0}, LC1/e;->b(FLEe/c;)Ljava/lang/Object;
+    const-string v1, ", depth="
 
     .line 14
     .line 15
-    .line 16
-    move-result-object p1
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
+    .line 16
     .line 17
-    return-object p1
+    .line 18
+    iget v1, p0, Lx1/f;->b:I
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, ", viewportBoundsInWindow="
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    iget-object v1, p0, Lx1/f;->c:LN1/k;
+
+    .line 29
+    .line 30
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 31
+    .line 32
+    .line 33
+    const-string v1, ", coordinates="
+
+    .line 34
+    .line 35
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 36
+    .line 37
+    .line 38
+    iget-object v1, p0, Lx1/f;->d:Lq1/e0;
+
+    .line 39
+    .line 40
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 41
+    .line 42
+    .line 43
+    const/16 v1, 0x29
+
+    .line 44
+    .line 45
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
+
+    .line 46
+    .line 47
+    .line 48
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 49
+    .line 50
+    .line 51
+    move-result-object v0
+
+    .line 52
+    return-object v0
 .end method

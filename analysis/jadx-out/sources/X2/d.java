@@ -1,24 +1,25 @@
 package X2;
 
-import Oe.e;
-import Oe.k;
-import Oe.w;
-import androidx.lifecycle.InterfaceC1218v;
+import Qe.e;
+import Qe.k;
+import Qe.w;
+import U3.i;
+import androidx.lifecycle.InterfaceC1250v;
 import androidx.lifecycle.d0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d extends a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Object f15238a;
+    public final Object f15497a;
 
-    public d(InterfaceC1218v interfaceC1218v, d0 d0Var) {
-        this.f15238a = interfaceC1218v;
+    public d(InterfaceC1250v interfaceC1250v, d0 d0Var) {
+        this.f15497a = interfaceC1250v;
         k.e(d0Var, "store");
-        V2.a aVar = V2.a.f14398b;
+        V2.a aVar = V2.a.f14022b;
         k.e(aVar, "defaultCreationExtras");
-        p254r8.a aVar2 = new p254r8.a(d0Var, c.f15236c, aVar);
+        i iVar = new i(d0Var, c.f15495c, aVar);
         e eVarA = w.a(c.class);
         String strB = eVarA.b();
         if (strB == null) {
@@ -32,7 +33,7 @@ public final class d extends a {
         sb2.append("LoaderManager{");
         sb2.append(Integer.toHexString(System.identityHashCode(this)));
         sb2.append(" in ");
-        Object obj = this.f15238a;
+        Object obj = this.f15497a;
         String simpleName = obj.getClass().getSimpleName();
         if (simpleName.length() <= 0 && (iLastIndexOf = (simpleName = obj.getClass().getName()).lastIndexOf(46)) > 0) {
             simpleName = simpleName.substring(iLastIndexOf + 1);

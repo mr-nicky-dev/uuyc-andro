@@ -9,11 +9,11 @@ import android.content.pm.ResolveInfo;
 import android.content.pm.ServiceInfo;
 import android.support.v4.media.c;
 import android.util.Log;
+import com.meizu.cloud.pushsdk.handler.e;
 import java.util.List;
-import p032c0.c0;
-import p137j5.a;
+import p136j5.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MediaButtonReceiver extends BroadcastReceiver {
     public static ComponentName a(Context context, String str) {
@@ -28,9 +28,9 @@ public class MediaButtonReceiver extends BroadcastReceiver {
         if (listQueryIntentServices.isEmpty()) {
             return null;
         }
-        StringBuilder sbK = c0.k("Expected 1 service that handles ", str, ", found ");
-        sbK.append(listQueryIntentServices.size());
-        throw new IllegalStateException(sbK.toString());
+        StringBuilder sbJ = e.j("Expected 1 service that handles ", str, ", found ");
+        sbJ.append(listQueryIntentServices.size());
+        throw new IllegalStateException(sbJ.toString());
     }
 
     @Override // android.content.BroadcastReceiver
@@ -53,7 +53,7 @@ public class MediaButtonReceiver extends BroadcastReceiver {
         Context applicationContext = context.getApplicationContext();
         a aVar = new a(applicationContext, intent, pendingResultGoAsync);
         c cVar = new c(applicationContext, componentNameA2, aVar);
-        aVar.f39469f = cVar;
-        cVar.f17441a.f17433b.connect();
+        aVar.f39760f = cVar;
+        cVar.f17981a.f17973b.connect();
     }
 }

@@ -1,10 +1,10 @@
 .class public final Lcom/remote/proto/VirtualMouseSwitchResp;
 .super Lcom/remote/proto/RecvRpcResponse;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public d:Lac/m;
+.field public d:Lcc/m;
 
 
 # direct methods
@@ -20,11 +20,11 @@
     .line 3
     .line 4
     .line 5
-    sget-object v0, Lac/m;->b:Lac/m;
+    sget-object v0, Lcc/m;->b:Lcc/m;
 
     .line 6
     .line 7
-    iput-object v0, p0, Lcom/remote/proto/VirtualMouseSwitchResp;->d:Lac/m;
+    iput-object v0, p0, Lcom/remote/proto/VirtualMouseSwitchResp;->d:Lcc/m;
 
     .line 8
     .line 9
@@ -33,7 +33,7 @@
 
 
 # virtual methods
-.method public final b(Lbc/k6;)V
+.method public final b(Ldc/k6;)V
     .locals 4
 
     .line 1
@@ -41,12 +41,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object p1, p1, Lbc/k6;->j:Lbc/S7;
+    iget-object p1, p1, Ldc/k6;->j:Ldc/S7;
 
     .line 7
     .line 8
@@ -54,7 +54,7 @@
 
     .line 9
     .line 10
-    sget-object v0, Lac/m;->e:LFe/b;
+    sget-object v0, Lcc/m;->e:LHe/b;
 
     .line 11
     .line 12
@@ -63,84 +63,83 @@
     .line 13
     .line 14
     .line 15
-    new-instance v1, LB7/b;
+    new-instance v1, LAe/t;
 
     .line 16
     .line 17
-    const/16 v2, 0x9
+    const/4 v2, 0x6
 
     .line 18
-    .line 19
-    invoke-direct {v1, v2, v0}, LB7/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v1, v2, v0}, LAe/t;-><init>(ILjava/lang/Object;)V
 
+    .line 19
     .line 20
     .line 21
-    .line 22
     :cond_0
-    invoke-virtual {v1}, LB7/b;->hasNext()Z
+    invoke-virtual {v1}, LAe/t;->hasNext()Z
 
+    .line 22
     .line 23
     .line 24
-    .line 25
     move-result v0
 
-    .line 26
+    .line 25
     if-eqz v0, :cond_1
 
+    .line 26
     .line 27
-    .line 28
-    invoke-virtual {v1}, LB7/b;->next()Ljava/lang/Object;
+    invoke-virtual {v1}, LAe/t;->next()Ljava/lang/Object;
 
+    .line 28
     .line 29
     .line 30
-    .line 31
     move-result-object v0
 
-    .line 32
+    .line 31
     move-object v2, v0
 
+    .line 32
+    check-cast v2, Lcc/m;
+
     .line 33
-    check-cast v2, Lac/m;
-
     .line 34
+    iget v2, v2, Lcc/m;->a:I
+
     .line 35
-    iget v2, v2, Lac/m;->a:I
-
     .line 36
-    .line 37
-    iget v3, p1, Lbc/S7;->d:I
+    iget v3, p1, Ldc/S7;->d:I
 
+    .line 37
     .line 38
-    .line 39
     if-ne v2, v3, :cond_0
 
+    .line 39
     .line 40
-    .line 41
     goto :goto_0
 
-    .line 42
+    .line 41
     :cond_1
     const/4 v0, 0x0
 
-    .line 43
+    .line 42
     :goto_0
-    check-cast v0, Lac/m;
+    check-cast v0, Lcc/m;
 
+    .line 43
     .line 44
-    .line 45
     if-nez v0, :cond_2
 
+    .line 45
     .line 46
+    sget-object v0, Lcc/m;->b:Lcc/m;
+
     .line 47
-    sget-object v0, Lac/m;->b:Lac/m;
-
     .line 48
-    .line 49
     :cond_2
-    iput-object v0, p0, Lcom/remote/proto/VirtualMouseSwitchResp;->d:Lac/m;
+    iput-object v0, p0, Lcom/remote/proto/VirtualMouseSwitchResp;->d:Lcc/m;
 
+    .line 49
     .line 50
-    .line 51
     :cond_3
     return-void
 .end method

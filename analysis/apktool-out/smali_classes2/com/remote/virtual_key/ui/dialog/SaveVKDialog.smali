@@ -1,24 +1,24 @@
 .class public final Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;
 .super Lcom/remote/widget/dialog/AnimationDialog;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field public static final A:Lo3/h;
+.field public static final B:Ln8/d;
 
-.field public static final synthetic B:[LVe/e;
+.field public static final synthetic C:[LXe/e;
 
 
 # instance fields
-.field public final v:LI7/g;
+.field public A:Lt9/D2;
 
-.field public w:Ljava/lang/String;
+.field public final w:Lio/sentry/internal/debugmeta/c;
 
-.field public x:Ljava/lang/Object;
+.field public x:Ljava/lang/String;
 
-.field public y:Lsd/D;
+.field public y:Ljava/lang/Object;
 
-.field public z:Lqf/v0;
+.field public z:Lud/n;
 
 
 # direct methods
@@ -26,7 +26,7 @@
     .locals 5
 
     .line 1
-    new-instance v0, LOe/p;
+    new-instance v0, LQe/p;
 
     .line 2
     .line 3
@@ -45,12 +45,12 @@
     const/4 v4, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3, v4}, LOe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+    invoke-direct {v0, v1, v2, v3, v4}, LQe/p;-><init>(Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
 
     .line 11
     .line 12
     .line 13
-    sget-object v1, LOe/w;->a:LOe/x;
+    sget-object v1, LQe/w;->a:LQe/x;
 
     .line 14
     .line 15
@@ -62,7 +62,7 @@
     const/4 v1, 0x1
 
     .line 19
-    new-array v1, v1, [LVe/e;
+    new-array v1, v1, [LXe/e;
 
     .line 20
     .line 21
@@ -70,11 +70,11 @@
 
     .line 22
     .line 23
-    sput-object v1, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->B:[LVe/e;
+    sput-object v1, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->C:[LXe/e;
 
     .line 24
     .line 25
-    new-instance v0, Lo3/h;
+    new-instance v0, Ln8/d;
 
     .line 26
     .line 27
@@ -83,7 +83,7 @@
     .line 28
     .line 29
     .line 30
-    sput-object v0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->A:Lo3/h;
+    sput-object v0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->B:Ln8/d;
 
     .line 31
     .line 32
@@ -99,11 +99,11 @@
     .line 2
     .line 3
     .line 4
-    sget-object v0, Lrd/a;->i:Lrd/a;
+    sget-object v0, Ltd/a;->i:Ltd/a;
 
     .line 5
     .line 6
-    invoke-static {p0, v0}, Lp4/g;->i(Landroidx/fragment/app/Fragment;LNe/d;)LI7/g;
+    invoke-static {p0, v0}, LE/e;->m(Landroidx/fragment/app/Fragment;LPe/d;)Lio/sentry/internal/debugmeta/c;
 
     .line 7
     .line 8
@@ -111,7 +111,7 @@
     move-result-object v0
 
     .line 10
-    iput-object v0, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->v:LI7/g;
+    iput-object v0, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->w:Lio/sentry/internal/debugmeta/c;
 
     .line 11
     .line 12
@@ -119,15 +119,15 @@
 
     .line 13
     .line 14
-    iput-object v0, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->w:Ljava/lang/String;
+    iput-object v0, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->x:Ljava/lang/String;
 
     .line 15
     .line 16
-    sget-object v0, Lze/s;->a:Lze/s;
+    sget-object v0, LBe/t;->a:LBe/t;
 
     .line 17
     .line 18
-    iput-object v0, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->x:Ljava/lang/Object;
+    iput-object v0, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->y:Ljava/lang/Object;
 
     .line 19
     .line 20
@@ -153,7 +153,7 @@
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p0, p1, v0}, Landroidx/fragment/app/DialogFragment;->t(II)V
+    invoke-virtual {p0, p1, v0}, Landroidx/fragment/app/DialogFragment;->q(II)V
 
     .line 9
     .line 10
@@ -169,12 +169,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, p2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    sget-object p1, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->B:[LVe/e;
+    sget-object p1, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->C:[LXe/e;
 
     .line 7
     .line 8
@@ -185,11 +185,11 @@
 
     .line 10
     .line 11
-    iget-object p2, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->v:LI7/g;
+    iget-object p2, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->w:Lio/sentry/internal/debugmeta/c;
 
     .line 12
     .line 13
-    invoke-virtual {p2, p0, p1}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
+    invoke-virtual {p2, p0, p1}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
 
     .line 14
     .line 15
@@ -197,11 +197,11 @@
     move-result-object p1
 
     .line 17
-    check-cast p1, Lld/a;
+    check-cast p1, Lnd/a;
 
     .line 18
     .line 19
-    iget-object p1, p1, Lld/a;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
+    iget-object p1, p1, Lnd/a;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
 
     .line 20
     .line 21
@@ -209,7 +209,7 @@
 
     .line 22
     .line 23
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 24
     .line 25
@@ -225,7 +225,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -235,7 +235,7 @@
     .line 7
     .line 8
     .line 9
-    sget-object p1, Lha/s;->a:Lye/p;
+    sget-object p1, Lja/q;->a:LAe/q;
 
     .line 10
     .line 11
@@ -251,12 +251,12 @@
 
     .line 16
     .line 17
-    invoke-static {p1, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
     .line 19
     .line 20
-    invoke-static {p1}, Lha/s;->h(Landroid/content/Context;)I
+    invoke-static {p1}, Lja/q;->h(Landroid/content/Context;)I
 
     .line 21
     .line 22
@@ -272,7 +272,7 @@
     move-result-object v0
 
     .line 28
-    invoke-static {v0, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 29
     .line 30
@@ -317,7 +317,7 @@
 
     .line 50
     .line 51
-    invoke-static {p2, v0}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 52
     .line 53
@@ -326,7 +326,7 @@
 
     .line 55
     .line 56
-    invoke-static {p2, v0}, Lm5/e;->C(Landroid/content/res/Resources;I)I
+    invoke-static {p2, v0}, LD5/a;->B(Landroid/content/res/Resources;I)I
 
     .line 57
     .line 58
@@ -361,7 +361,7 @@
 
     .line 72
     .line 73
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->w()Z
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->v()Z
 
     .line 74
     .line 75
@@ -377,7 +377,7 @@
 
     .line 80
     .line 81
-    invoke-static {p1}, Lm5/e;->E(I)I
+    invoke-static {p1}, LD5/a;->D(I)I
 
     .line 82
     .line 83
@@ -403,7 +403,7 @@
     .line 91
     .line 92
     .line 93
-    sget-object p2, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->B:[LVe/e;
+    sget-object p2, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->C:[LXe/e;
 
     .line 94
     .line 95
@@ -411,11 +411,11 @@
 
     .line 96
     .line 97
-    iget-object p2, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->v:LI7/g;
+    iget-object p2, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->w:Lio/sentry/internal/debugmeta/c;
 
     .line 98
     .line 99
-    invoke-virtual {p2, p0, p1}, LI7/g;->z(Landroidx/fragment/app/Fragment;LVe/e;)Lw3/a;
+    invoke-virtual {p2, p0, p1}, Lio/sentry/internal/debugmeta/c;->v(Landroidx/fragment/app/Fragment;LXe/e;)Lw3/a;
 
     .line 100
     .line 101
@@ -423,15 +423,15 @@
     move-result-object p1
 
     .line 103
-    check-cast p1, Lld/a;
+    check-cast p1, Lnd/a;
 
     .line 104
     .line 105
-    iget-object p2, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->w:Ljava/lang/String;
+    iget-object p2, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->x:Ljava/lang/String;
 
     .line 106
     .line 107
-    invoke-static {p2}, LXe/o;->v0(Ljava/lang/CharSequence;)Z
+    invoke-static {p2}, LZe/n;->M0(Ljava/lang/CharSequence;)Z
 
     .line 108
     .line 109
@@ -446,7 +446,7 @@
 
     .line 113
     .line 114
-    iget-object p2, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->w:Ljava/lang/String;
+    iget-object p2, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->x:Ljava/lang/String;
 
     .line 115
     .line 116
@@ -463,7 +463,7 @@
     move-result-object v1
 
     .line 123
-    invoke-static {p2, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {p2, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 124
     .line 125
@@ -479,7 +479,7 @@
 
     .line 130
     :cond_2
-    iget-object p2, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->w:Ljava/lang/String;
+    iget-object p2, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->x:Ljava/lang/String;
 
     .line 131
     .line 132
@@ -488,7 +488,7 @@
     .line 133
     :cond_3
     :goto_0
-    iget-object p2, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->x:Ljava/lang/Object;
+    iget-object p2, p0, Lcom/remote/virtual_key/ui/dialog/SaveVKDialog;->y:Ljava/lang/Object;
 
     .line 134
     .line 135
@@ -533,12 +533,12 @@
 
     .line 155
     :goto_1
-    invoke-static {p2}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 156
     .line 157
     .line 158
-    iget-object v1, p1, Lld/a;->c:Landroid/widget/EditText;
+    iget-object v1, p1, Lnd/a;->c:Landroid/widget/EditText;
 
     .line 159
     .line 160
@@ -547,7 +547,7 @@
     .line 161
     .line 162
     .line 163
-    iget-object p2, p1, Lld/a;->c:Landroid/widget/EditText;
+    iget-object p2, p1, Lnd/a;->c:Landroid/widget/EditText;
 
     .line 164
     .line 165
@@ -565,49 +565,45 @@
     .line 171
     .line 172
     .line 173
-    iget-object p2, p1, Lld/a;->b:Landroid/widget/TextView;
+    iget-object p2, p1, Lnd/a;->b:Landroid/widget/TextView;
 
     .line 174
     .line 175
-    new-instance v0, Lha/r;
+    new-instance v1, Lt9/d2;
 
     .line 176
     .line 177
-    const/16 v1, 0xe
+    invoke-direct {v1, v0, p0}, Lt9/d2;-><init>(ILjava/lang/Object;)V
 
     .line 178
     .line 179
-    invoke-direct {v0, v1, p0}, Lha/r;-><init>(ILjava/lang/Object;)V
-
     .line 180
+    invoke-static {p2, v1}, Lda/o;->r(Landroid/view/View;LPe/d;)V
+
     .line 181
     .line 182
-    invoke-static {p2, v0}, Lba/n;->r(Landroid/view/View;LNe/d;)V
-
     .line 183
+    iget-object p2, p1, Lnd/a;->d:Landroid/widget/TextView;
+
     .line 184
     .line 185
-    iget-object p2, p1, Lld/a;->d:Landroid/widget/TextView;
+    new-instance v0, Li0/J;
 
     .line 186
     .line 187
-    new-instance v0, Lha/o;
+    const/16 v1, 0x1a
 
     .line 188
     .line 189
-    const/16 v1, 0x12
+    invoke-direct {v0, v1, p0, p1}, Li0/J;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 190
     .line 191
-    invoke-direct {v0, v1, p0, p1}, Lha/o;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
-
     .line 192
+    invoke-static {p2, v0}, Lda/o;->r(Landroid/view/View;LPe/d;)V
+
     .line 193
     .line 194
-    invoke-static {p2, v0}, Lba/n;->r(Landroid/view/View;LNe/d;)V
-
     .line 195
-    .line 196
-    .line 197
     return-void
 .end method

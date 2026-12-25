@@ -19,10 +19,10 @@ import com.huawei.hms.framework.common.hianalytics.CrashHianalyticsData;
 import com.huawei.hms.framework.common.hianalytics.HianalyticsBaseData;
 import com.huawei.hms.support.hianalytics.HiAnalyticsConstant;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.ntunisdk.base.function.ExtendFunc;
 import com.netease.ntunisdk.base.function.c;
 import com.netease.ntunisdk.base.function.d;
-import com.netease.ntunisdk.base.function.e;
 import com.netease.ntunisdk.base.function.g;
 import com.netease.ntunisdk.base.function.h;
 import com.netease.ntunisdk.base.function.i;
@@ -69,9 +69,8 @@ import java.util.concurrent.LinkedBlockingQueue;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface {
     public static final int DRPF_ERR_INVALID_INPUT_JSON = 5;
@@ -84,131 +83,131 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     protected static String IMEI = null;
 
     /* JADX INFO: renamed from: L, reason: collision with root package name */
-    private static int f27367L = 0;
+    private static int f26596L = 0;
     protected static final String ORDERS_CREATED_PREFIX = "OrdersCreated_";
     protected static final String ORDERS_ENCRYPTED_PREFIX = "OrdersEncrypted_";
     protected static final long ORDER_TTL = 604800;
 
     /* JADX INFO: renamed from: P, reason: collision with root package name */
-    private static String f27368P = "为支持计费系统的支付对账, UniSDK会上传首次打开游戏日志和充值成功日志到计费 \n游戏需要在UniPack项目参数中配置计费相关参数或者在母包里面SdkMgr.init()之后，SdkMgr.getInst().ntInit()之前调用下面的接口： \nSdkMgr.getInst().setPropStr(ConstProp.JF_GAMEID, \"从计费Jelly获取的gameid\"); \nSdkMgr.getInst().setPropStr(ConstProp.JF_LOG_KEY, \"从计费Jelly获取的log_key\"); \n";
+    private static String f26597P = "为支持计费系统的支付对账, UniSDK会上传首次打开游戏日志和充值成功日志到计费 \n游戏需要在UniPack项目参数中配置计费相关参数或者在母包里面SdkMgr.init()之后，SdkMgr.getInst().ntInit()之前调用下面的接口： \nSdkMgr.getInst().setPropStr(ConstProp.JF_GAMEID, \"从计费Jelly获取的gameid\"); \nSdkMgr.getInst().setPropStr(ConstProp.JF_LOG_KEY, \"从计费Jelly获取的log_key\"); \n";
     protected static final int SDK_MODE_GAMESERVER = 0;
     protected static final int SDK_MODE_NO_GAMESERVER = 1;
     protected static final String UNISDK_FIRST_OPEN = "UniSDK_FirstOpen";
     public static boolean hasChangeLocation = false;
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    private String f27369A;
+    private String f26598A;
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    private long f27371C;
+    private long f26600C;
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    private long f27372D;
+    private long f26601D;
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    private long f27373E;
+    private long f26602E;
 
     /* JADX INFO: renamed from: F, reason: collision with root package name */
-    private long f27374F;
+    private long f26603F;
 
     /* JADX INFO: renamed from: G, reason: collision with root package name */
-    private long f27375G;
+    private long f26604G;
 
     /* JADX INFO: renamed from: H, reason: collision with root package name */
-    private long f27376H;
+    private long f26605H;
 
     /* JADX INFO: renamed from: K, reason: collision with root package name */
-    private PayChannelManager f27378K;
+    private PayChannelManager f26607K;
     protected Context myCtx = null;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private OnStartupListener f27382a = null;
+    private OnStartupListener f26611a = null;
     private OnLoginDoneListener loginListener = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private OnLoginDoneListener f27383b = null;
+    private OnLoginDoneListener f26612b = null;
     private OnOrderCheckListener orderListener = null;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private OnOrderCheckListener f27384c = null;
+    private OnOrderCheckListener f26613c = null;
     private OnLogoutDoneListener logoutListener = null;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private OnLeaveSdkListener f27385d = null;
+    private OnLeaveSdkListener f26614d = null;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private OnContinueListener f27386e = null;
+    private OnContinueListener f26615e = null;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private OnReceiveMsgListener f27387f = null;
+    private OnReceiveMsgListener f26616f = null;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private OnExitListener f27388g = null;
+    private OnExitListener f26617g = null;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private QueryFriendListener f27389h = null;
+    private QueryFriendListener f26618h = null;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private QueryRankListener f27390i = null;
+    private QueryRankListener f26619i = null;
     private OnQuestListener j = null;
     private OnShareListener k = null;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private OnPushListener f27391l = null;
+    private OnPushListener f26620l = null;
     private OnQuerySkuDetailsListener querySkuDetailsListener = null;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private OnControllerListener f27392m = null;
+    private OnControllerListener f26621m = null;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private OnShowViewListener f27393n = null;
+    private OnShowViewListener f26622n = null;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    private OnConnectListener f27394o = null;
+    private OnConnectListener f26623o = null;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private OnVerifyListener f27395p = null;
+    private OnVerifyListener f26624p = null;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    private OnCodeScannerListener f27396q = null;
+    private OnCodeScannerListener f26625q = null;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    private OnQRCodeListener f27397r = null;
+    private OnQRCodeListener f26626r = null;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    private OnExtendFuncListener f27398s = null;
+    private OnExtendFuncListener f26627s = null;
     protected long uiThreadId = 0;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    private GLSurfaceView f27399t = null;
+    private GLSurfaceView f26628t = null;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    private BlockingQueue<Runnable> f27400u = new LinkedBlockingQueue();
+    private BlockingQueue<Runnable> f26629u = new LinkedBlockingQueue();
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    private boolean f27401v = false;
+    private boolean f26630v = false;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    private Map<String, String> f27402w = new HashMap();
+    private Map<String, String> f26631w = new HashMap();
     protected Map<String, SdkBase> sdkInstMap = new HashMap();
     protected Map<String, SdkBase> loginSdkInstMap = new HashMap();
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    private List<String> f27403x = new ArrayList();
+    private List<String> f26632x = new ArrayList();
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    private Map<String, String> f27404y = new HashMap();
+    private Map<String, String> f26633y = new HashMap();
     private Map<String, String> z = new HashMap();
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    private OnProtocolFinishListener f27370B = null;
+    private OnProtocolFinishListener f26599B = null;
 
     /* JADX INFO: renamed from: I, reason: collision with root package name */
-    private boolean f27377I = false;
+    private boolean f26606I = false;
     private List<String> J = new ArrayList();
 
     /* JADX INFO: renamed from: M, reason: collision with root package name */
-    private HTTPCallback f27379M = new HTTPCallback() { // from class: com.netease.ntunisdk.base.SdkBase.81
+    private HTTPCallback f26608M = new HTTPCallback() { // from class: com.netease.ntunisdk.base.SdkBase.81
         @Override // com.netease.ntunisdk.base.utils.HTTPCallback
         public final boolean processResult(String str, String str2) {
             UniSdkUtils.i("UniSDK Base", "processResult result=" + str + ", transParam=" + str2);
@@ -224,13 +223,13 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     };
 
     /* JADX INFO: renamed from: N, reason: collision with root package name */
-    private Hashtable<String, String> f27380N = new Hashtable<>();
+    private Hashtable<String, String> f26609N = new Hashtable<>();
     protected boolean hasInit = false;
 
     /* JADX INFO: renamed from: O, reason: collision with root package name */
-    private Hashtable<String, String> f27381O = new Hashtable<>();
+    private Hashtable<String, String> f26610O = new Hashtable<>();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements HTTPCallback {
         public a() {
         }
@@ -459,9 +458,9 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         if (SdkMgr.getInst().hasFeature(ConstProp.UNISDK_JF_GAS3) || SdkMgr.getInst().hasFeature(ConstProp.UNISDK_JF_GAS3_WEB)) {
             new JfGas(sdkBase).queryProduct(null);
         }
-        if (sdkBase.sdkInstMap.get("allysdk") != null && sdkBase.f27378K == null) {
+        if (sdkBase.sdkInstMap.get("allysdk") != null && sdkBase.f26607K == null) {
             PayChannelManager payChannelManager = new PayChannelManager(sdkBase);
-            sdkBase.f27378K = payChannelManager;
+            sdkBase.f26607K = payChannelManager;
             payChannelManager.initAsync();
         }
         Iterator<String> it = sdkBase.sdkInstMap.keySet().iterator();
@@ -479,7 +478,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             jSONObject.putOpt(ConstProp.UNISDK_LOGIN_JSON, propStr);
             jSONObject.putOpt("step", "ntGameLoginSuccess_sauthCallback");
         } catch (JSONException e5) {
-            c0.v(e5, new StringBuilder("extraJson:"), "UniSDK Base");
+            e.z(e5, new StringBuilder("extraJson:"), "UniSDK Base");
         }
         sdkBase.saveClientLog(null, jSONObject.toString());
     }
@@ -534,7 +533,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             return 2;
         }
         try {
-            string3 = jSONObject.getString(b.f25274b);
+            string3 = jSONObject.getString(b.f24507b);
             z2 = z;
             if (TextUtils.isEmpty(string3)) {
                 z2 = 3;
@@ -549,48 +548,48 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public void anonymousLogin() {
-        this.f27373E = System.currentTimeMillis();
+        this.f26602E = System.currentTimeMillis();
     }
 
     public void applyFriendFinished(final boolean z) {
-        if (this.f27389h == null) {
+        if (this.f26618h == null) {
             UniSdkUtils.e("UniSDK Base", "QueryFriendListener not set");
         } else if (getPropInt(ConstProp.FRIEND_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.111
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onQueryFriendListFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onApplyFriendFinished(z);
+                    e.u(new StringBuilder("onQueryFriendListFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onApplyFriendFinished(z);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.112
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onQueryFriendListFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onApplyFriendFinished(z);
+                    e.u(new StringBuilder("onQueryFriendListFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onApplyFriendFinished(z);
                 }
             });
         }
     }
 
     public void cancelLocalPushFinished(final boolean z) {
-        if (this.f27391l == null) {
+        if (this.f26620l == null) {
             UniSdkUtils.e("UniSDK Base", "pushListener not set");
         } else if (getPropInt(ConstProp.PUSH_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.155
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onCancelLocalPushFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27391l.onCancelLocalPushFinished(z);
+                    e.u(new StringBuilder("onCancelLocalPushFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26620l.onCancelLocalPushFinished(z);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.156
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onCancelLocalPushFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27391l.onCancelLocalPushFinished(z);
+                    e.u(new StringBuilder("onCancelLocalPushFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26620l.onCancelLocalPushFinished(z);
                 }
             });
         }
@@ -606,12 +605,12 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         if (SdkMgr.getInst().hasFeature(ConstProp.SHOW_ORDER_LOADING)) {
             LoadingDialog.getInstance((Activity) this.myCtx).dismissAndRemoveMessage();
         }
-        this.f27376H = System.currentTimeMillis();
+        this.f26605H = System.currentTimeMillis();
         JSONObject jSONObject = new JSONObject();
         try {
             jSONObject.putOpt("step", "checkOrderDone_call");
         } catch (JSONException e5) {
-            c0.v(e5, new StringBuilder("extraJson:"), "UniSDK Base");
+            e.z(e5, new StringBuilder("extraJson:"), "UniSDK Base");
         }
         saveClientLog(orderInfo, jSONObject.toString());
         int orderStatus = orderInfo.getOrderStatus();
@@ -629,7 +628,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         innerOrderCallback(orderInfo);
     }
 
-    public void checkRealName(int i10) {
+    public void checkRealName(int i7) {
     }
 
     public String choosePayChannel(Map<String, String> map) {
@@ -644,19 +643,19 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             return channel;
         }
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
-        int i10 = 0;
+        int i7 = 0;
         while (it.hasNext()) {
             if (isTelecomChannel(it.next())) {
-                i10++;
+                i7++;
             }
         }
         if (isTelecomChannel(getChannel())) {
-            i10++;
+            i7++;
         }
-        UniSdkUtils.i("UniSDK Base", "telecomInstCnt: ".concat(String.valueOf(i10)));
+        UniSdkUtils.i("UniSDK Base", "telecomInstCnt: ".concat(String.valueOf(i7)));
         for (String str : map.keySet()) {
             SdkBase sdkBase = this.sdkInstMap.get(str);
-            if (sdkBase != null && (!isTelecomChannel(str) || i10 == 1 || isValidTelecomChannel(str) || sdkBase.getPropInt(ConstProp.HAS_3N, 0) == 1)) {
+            if (sdkBase != null && (!isTelecomChannel(str) || i7 == 1 || isValidTelecomChannel(str) || sdkBase.getPropInt(ConstProp.HAS_3N, 0) == 1)) {
                 UniSdkUtils.i("UniSDK Base", "choose payChannel: ".concat(String.valueOf(str)));
                 return str;
             }
@@ -665,45 +664,45 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         return channel;
     }
 
-    public void codeScannerDone(final int i10, final String str) {
-        if (this.f27396q == null) {
+    public void codeScannerDone(final int i7, final String str) {
+        if (this.f26625q == null) {
             UniSdkUtils.e("UniSDK Base", "OnCodeScannerListener not set");
         } else if (getPropInt(ConstProp.CODESCANNER_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.53
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("codeScannerDone, current thread="), "UniSDK Base");
-                    SdkBase.this.f27396q.codeScannerFinish(i10, str);
+                    e.u(new StringBuilder("codeScannerDone, current thread="), "UniSDK Base");
+                    SdkBase.this.f26625q.codeScannerFinish(i7, str);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.54
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("codeScannerDone, current thread="), "UniSDK Base");
-                    SdkBase.this.f27396q.codeScannerFinish(i10, str);
+                    e.u(new StringBuilder("codeScannerDone, current thread="), "UniSDK Base");
+                    SdkBase.this.f26625q.codeScannerFinish(i7, str);
                 }
             });
         }
     }
 
-    public void connectToChannelFinished(final int i10) {
-        if (this.f27394o == null) {
+    public void connectToChannelFinished(final int i7) {
+        if (this.f26623o == null) {
             UniSdkUtils.e("UniSDK Base", "connectListener not set");
         } else if (getPropInt(ConstProp.PUSH_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.158
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onConnectToChannelFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27394o.onConnectToChannelFinished(i10);
+                    e.u(new StringBuilder("onConnectToChannelFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26623o.onConnectToChannelFinished(i7);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.159
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onConnectToChannelFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27394o.onConnectToChannelFinished(i10);
+                    e.u(new StringBuilder("onConnectToChannelFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26623o.onConnectToChannelFinished(i7);
                 }
             });
         }
@@ -725,17 +724,17 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public void continueDone() {
-        if (this.f27386e == null) {
+        if (this.f26615e == null) {
             UniSdkUtils.e("UniSDK Base", "continueListener not set");
         } else if (getPropInt(ConstProp.CONTINUE_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.88
                 @Override // java.lang.Runnable
                 public final void run() {
-                    SdkBase.this.f27386e.continueGame();
+                    SdkBase.this.f26615e.continueGame();
                 }
             });
         } else {
-            this.f27386e.continueGame();
+            this.f26615e.continueGame();
         }
     }
 
@@ -744,7 +743,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             LoadingDialog.getInstance((Activity) this.myCtx).show(SdkMgr.getInst().getPropStr(ConstProp.CHECK_ORDER_INTERVAL, "0"));
         }
         if (useNewSdkProcedure()) {
-            e.a((SdkBase) SdkMgr.getInst(), orderInfo);
+            com.netease.ntunisdk.base.function.e.a((SdkBase) SdkMgr.getInst(), orderInfo);
             return;
         }
         if (!OrderInfo.hasProduct(orderInfo)) {
@@ -774,48 +773,48 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         }
     }
 
-    public void createQRCode(String str, int i10, int i11, String str2) {
+    public void createQRCode(String str, int i7, int i10, String str2) {
     }
 
     public void createQRCodeDone(final String str) {
-        if (this.f27397r == null) {
+        if (this.f26626r == null) {
             UniSdkUtils.e("UniSDK Base", "OnQRCodeListener not set");
         } else if (getPropInt(ConstProp.CODESCANNER_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.55
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("createQRCodeDone, current thread="), "UniSDK Base");
-                    SdkBase.this.f27397r.createQRCodeDone(str);
+                    e.u(new StringBuilder("createQRCodeDone, current thread="), "UniSDK Base");
+                    SdkBase.this.f26626r.createQRCodeDone(str);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.56
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("createQRCodeDone, current thread="), "UniSDK Base");
-                    SdkBase.this.f27397r.createQRCodeDone(str);
+                    e.u(new StringBuilder("createQRCodeDone, current thread="), "UniSDK Base");
+                    SdkBase.this.f26626r.createQRCodeDone(str);
                 }
             });
         }
     }
 
-    public void disConnectToChannelFinished(final int i10) {
-        if (this.f27394o == null) {
+    public void disConnectToChannelFinished(final int i7) {
+        if (this.f26623o == null) {
             UniSdkUtils.e("UniSDK Base", "connectListener not set");
         } else if (getPropInt(ConstProp.PUSH_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.160
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onDisConnectToChannelFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27394o.onDisConnectToChannelFinished(i10);
+                    e.u(new StringBuilder("onDisConnectToChannelFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26623o.onDisConnectToChannelFinished(i7);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.161
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onDisConnectToChannelFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27394o.onDisConnectToChannelFinished(i10);
+                    e.u(new StringBuilder("onDisConnectToChannelFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26623o.onDisConnectToChannelFinished(i7);
                 }
             });
         }
@@ -826,7 +825,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         try {
             jSONObject.putOpt("project", propStr);
             jSONObject.putOpt("source", "sdk_p1");
-            jSONObject.putOpt(b.f25274b, str);
+            jSONObject.putOpt(b.f24507b, str);
         } catch (JSONException unused) {
         }
         dispatchDrpf(jSONObject, propStr, "sdk_p1", str);
@@ -848,17 +847,17 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public void exitDone() {
-        if (this.f27388g == null) {
+        if (this.f26617g == null) {
             UniSdkUtils.e("UniSDK Base", "exitViewListener not set");
         } else if (getPropInt(ConstProp.EXIT_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.89
                 @Override // java.lang.Runnable
                 public final void run() {
-                    SdkBase.this.f27388g.exitApp();
+                    SdkBase.this.f26617g.exitApp();
                 }
             });
         } else {
-            this.f27388g.exitApp();
+            this.f26617g.exitApp();
         }
     }
 
@@ -866,12 +865,12 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public void extendFuncCall(final String str) {
-        if (!this.f27377I) {
+        if (!this.f26606I) {
             synchronized (this.J) {
                 this.J.add(str);
             }
         } else {
-            if (this.f27398s == null) {
+            if (this.f26627s == null) {
                 UniSdkUtils.e2("UniSDK Base", "extendFuncListener is null");
                 return;
             }
@@ -880,17 +879,17 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                     @Override // java.lang.Runnable
                     public final void run() {
                         UniSdkUtils.d2("UniSDK Base", "runOnGLThread, onExtendFuncCall: json=" + str + ", current thread=" + Thread.currentThread().getId());
-                        if (SdkBase.this.f27398s != null) {
-                            SdkBase.this.f27398s.onExtendFuncCall(str);
+                        if (SdkBase.this.f26627s != null) {
+                            SdkBase.this.f26627s.onExtendFuncCall(str);
                         }
                     }
                 });
                 return;
             }
-            StringBuilder sbK = c0.k("runOnUIThread/runOnCallerThread, onExtendFuncCall: json=", str, ", current thread=");
-            sbK.append(Thread.currentThread().getId());
-            UniSdkUtils.d2("UniSDK Base", sbK.toString());
-            OnExtendFuncListener onExtendFuncListener = this.f27398s;
+            StringBuilder sbJ = e.j("runOnUIThread/runOnCallerThread, onExtendFuncCall: json=", str, ", current thread=");
+            sbJ.append(Thread.currentThread().getId());
+            UniSdkUtils.d2("UniSDK Base", sbJ.toString());
+            OnExtendFuncListener onExtendFuncListener = this.f26627s;
             if (onExtendFuncListener != null) {
                 onExtendFuncListener.onExtendFuncCall(str);
             }
@@ -966,7 +965,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             return cCTypeByImsi.equals(ConstProp.CCTYPE_CTCC) ? "play_telecom" : ConstProp.CHANNEL_UNKNOW;
         }
         if (c()) {
-            return this.f27369A;
+            return this.f26598A;
         }
         if (this.sdkInstMap.containsKey("mm_10086") || getChannel().equals("mm_10086")) {
             return "mm_10086";
@@ -983,7 +982,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     /* JADX WARN: Code duplicated, block: B:21:0x0064 A[Catch: JSONException -> 0x0031, TryCatch #0 {JSONException -> 0x0031, blocks: (B:22:0x0069, B:24:0x00ab, B:25:0x00b5, B:27:0x00dd, B:28:0x00e6, B:14:0x002b, B:15:0x002f, B:19:0x004d, B:18:0x0034, B:20:0x0052, B:21:0x0064), top: B:33:0x0019 }] */
-    public String getDetectData(int i10, int i11, String str) {
+    public String getDetectData(int i7, int i10, String str) {
         long j;
         long j10;
         long j11;
@@ -993,21 +992,21 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         }
         JSONObject jSONObject = new JSONObject();
         try {
-            if (i10 == 7) {
-                j = this.f27372D;
-                j10 = this.f27371C;
+            if (i7 == 7) {
+                j = this.f26601D;
+                j10 = this.f26600C;
                 j11 = j - j10;
             } else {
-                if (i10 != 8) {
-                    if (i10 != 9) {
-                        switch (i10) {
+                if (i7 != 8) {
+                    if (i7 != 9) {
+                        switch (i7) {
                             case 37:
-                                j = this.f27372D;
-                                j10 = this.f27371C;
+                                j = this.f26601D;
+                                j10 = this.f26600C;
                                 break;
                             case 38:
-                                j = this.f27374F;
-                                j10 = this.f27373E;
+                                j = this.f26603F;
+                                j10 = this.f26602E;
                                 break;
                             case 39:
                                 break;
@@ -1016,18 +1015,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                                 break;
                         }
                     } else {
-                        jSONObject.put("error_log", "SDK Pay failed. errorCode: " + i11 + ", reason: " + str);
+                        jSONObject.put("error_log", "SDK Pay failed. errorCode: " + i10 + ", reason: " + str);
                     }
-                    j = this.f27376H;
-                    j10 = this.f27375G;
+                    j = this.f26605H;
+                    j10 = this.f26604G;
                 } else {
-                    jSONObject.put("error_log", "SDK Login failed. STATE : ".concat(String.valueOf(i11)));
-                    j = this.f27374F;
-                    j10 = this.f27373E;
+                    jSONObject.put("error_log", "SDK Login failed. STATE : ".concat(String.valueOf(i10)));
+                    j = this.f26603F;
+                    j10 = this.f26602E;
                 }
                 j11 = j - j10;
             }
-            jSONObject.put("collect_condition", String.valueOf(i10));
+            jSONObject.put("collect_condition", String.valueOf(i7));
             jSONObject.put("transid", UniSdkUtils.getTransid(this.myCtx));
             jSONObject.put("user_name", SdkMgr.getInst().getPropStr(ConstProp.USERINFO_NAME));
             jSONObject.put("user_id", SdkMgr.getInst().getPropStr(ConstProp.UID));
@@ -1040,7 +1039,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             sb2.append(System.currentTimeMillis() / 1000);
             jSONObject.put("push_time", sb2.toString());
             jSONObject.put("data_source", "unisdk");
-            if (i10 != 60) {
+            if (i7 != 60) {
                 jSONObject.put("time_cost", String.valueOf(j11));
             }
             jSONObject.put("os", "Android");
@@ -1071,7 +1070,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public GLSurfaceView getGlView() {
-        return this.f27399t;
+        return this.f26628t;
     }
 
     public String getInnerGameId() {
@@ -1080,7 +1079,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public Map<String, String> getJfPaylMap(OrderInfo orderInfo) {
-        return this.f27404y;
+        return this.f26633y;
     }
 
     public Map<String, String> getJfQueryOrderlMap(OrderInfo orderInfo) {
@@ -1108,17 +1107,17 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public void getNoticeMsgDone(final String str) {
-        if (this.f27382a == null) {
+        if (this.f26611a == null) {
             UniSdkUtils.e("UniSDK Base", "startupListener not set");
         } else if (getPropInt(ConstProp.CONTINUE_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.59
                 @Override // java.lang.Runnable
                 public final void run() {
-                    SdkBase.this.f27382a.getNoticeMsgDone(str);
+                    SdkBase.this.f26611a.getNoticeMsgDone(str);
                 }
             });
         } else {
-            this.f27382a.getNoticeMsgDone(str);
+            this.f26611a.getNoticeMsgDone(str);
         }
     }
 
@@ -1131,7 +1130,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         if (hasFeature("VIRTUAL_ORDER")) {
             return "basechannel";
         }
-        PayChannelManager payChannelManager = this.f27378K;
+        PayChannelManager payChannelManager = this.f26607K;
         if (payChannelManager != null && payChannelManager.allyPayEnabled()) {
             return "allysdk";
         }
@@ -1154,7 +1153,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         if (hasFeature("VIRTUAL_ORDER")) {
             return "basechannel";
         }
-        PayChannelManager payChannelManager = this.f27378K;
+        PayChannelManager payChannelManager = this.f26607K;
         if (payChannelManager != null && payChannelManager.allyPayEnabled()) {
             return "allysdk";
         }
@@ -1163,13 +1162,13 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         }
         String orderChannel = new OrderInfo(str).getOrderChannel();
         if (c()) {
-            return (orderChannel.equals("g_10086") || orderChannel.equals("mm_10086")) ? this.f27369A : orderChannel;
+            return (orderChannel.equals("g_10086") || orderChannel.equals("mm_10086")) ? this.f26598A : orderChannel;
         }
         return orderChannel;
     }
 
     public PayChannelManager getPayChannelManager() {
-        return this.f27378K;
+        return this.f26607K;
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
@@ -1178,15 +1177,15 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public int getPropInt(String str, int i10) {
+    public int getPropInt(String str, int i7) {
         String propStr = getPropStr(str);
         if (propStr == null) {
-            return i10;
+            return i7;
         }
         try {
             return Integer.parseInt(propStr);
         } catch (Exception unused) {
-            return i10;
+            return i7;
         }
     }
 
@@ -1268,13 +1267,13 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             }
             return ConstProp.SDC_LOG_CPU_CURFREQ.equals(strB) ? UniSdkUtils.getCurCpuFreq() : "";
         }
-        String str2 = (this.f27380N.containsKey(ConstProp.ENABLE_CLIENT_CHECK_REALNAME) && "1".equals(this.f27380N.get(ConstProp.ENABLE_CLIENT_CHECK_REALNAME))) ? "sdk_token" : "gas_token";
-        if (ConstProp.SAUTH_STR.equals(strB) && this.f27380N.containsKey(strB)) {
-            String str3 = this.f27380N.get(strB) + "&step=" + UniSdkUtils.a(this.myCtx, 0, 0) + "&step2=" + UniSdkUtils.a(this.myCtx, 1, 0);
-            if (!this.f27380N.containsKey(ConstProp.UNISDK_JF_GAS_TOKEN)) {
+        String str2 = (this.f26609N.containsKey(ConstProp.ENABLE_CLIENT_CHECK_REALNAME) && "1".equals(this.f26609N.get(ConstProp.ENABLE_CLIENT_CHECK_REALNAME))) ? "sdk_token" : "gas_token";
+        if (ConstProp.SAUTH_STR.equals(strB) && this.f26609N.containsKey(strB)) {
+            String str3 = this.f26609N.get(strB) + "&step=" + UniSdkUtils.a(this.myCtx, 0, 0) + "&step2=" + UniSdkUtils.a(this.myCtx, 1, 0);
+            if (!this.f26609N.containsKey(ConstProp.UNISDK_JF_GAS_TOKEN)) {
                 return str3;
             }
-            String strEncode = this.f27380N.get(ConstProp.UNISDK_JF_GAS_TOKEN);
+            String strEncode = this.f26609N.get(ConstProp.UNISDK_JF_GAS_TOKEN);
             if (TextUtils.isEmpty(strEncode)) {
                 return str3;
             }
@@ -1285,8 +1284,8 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             }
             return str3 + ContainerUtils.FIELD_DELIMITER + str2 + ContainerUtils.KEY_VALUE_DELIMITER + strEncode;
         }
-        if (ConstProp.SAUTH_JSON.equals(strB) && this.f27380N.containsKey(strB)) {
-            String str4 = this.f27380N.get(ConstProp.UNISDK_JF_GAS_TOKEN);
+        if (ConstProp.SAUTH_JSON.equals(strB) && this.f26609N.containsKey(strB)) {
+            String str4 = this.f26609N.get(ConstProp.UNISDK_JF_GAS_TOKEN);
             if (TextUtils.isEmpty(str4)) {
                 strArr = new String[]{"step", "step2"};
                 strArr2 = new String[]{UniSdkUtils.a(this.myCtx, 0, 0), UniSdkUtils.a(this.myCtx, 1, 0)};
@@ -1294,7 +1293,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                 strArr = new String[]{"step", "step2", str2};
                 strArr2 = new String[]{UniSdkUtils.a(this.myCtx, 0, 0), UniSdkUtils.a(this.myCtx, 1, 0), str4};
             }
-            return StrUtil.getAppendedJsonStr(this.f27380N.get(strB), strArr, strArr2);
+            return StrUtil.getAppendedJsonStr(this.f26609N.get(strB), strArr, strArr2);
         }
         if (!"DCTOOL_DEVICEINFO".equals(strB)) {
             if (ConstProp.UDID.equals(strB)) {
@@ -1312,8 +1311,8 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             if (ConstProp.OAID.equals(strB)) {
                 return UniSdkUtils.getOAID(this.myCtx);
             }
-            if (this.f27380N.containsKey(strB)) {
-                return this.f27380N.get(strB);
+            if (this.f26609N.containsKey(strB)) {
+                return this.f26609N.get(strB);
             }
             if (ConstProp.TRANS_ID.equals(strB)) {
                 return UniSdkUtils.getTransid(this.myCtx);
@@ -1390,22 +1389,22 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public void getUserPushFinished(final boolean z) {
-        if (this.f27391l == null) {
+        if (this.f26620l == null) {
             UniSdkUtils.e("UniSDK Base", "pushListener not set");
         } else if (getPropInt(ConstProp.PUSH_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.153
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onGetUserPushFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27391l.onGetUserPushFinished(z);
+                    e.u(new StringBuilder("onGetUserPushFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26620l.onGetUserPushFinished(z);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.154
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onGetUserPushFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27391l.onGetUserPushFinished(z);
+                    e.u(new StringBuilder("onGetUserPushFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26620l.onGetUserPushFinished(z);
                 }
             });
         }
@@ -1416,26 +1415,26 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void handleOnActivityResult(int i10, int i11, Intent intent) {
+    public void handleOnActivityResult(int i7, int i10, Intent intent) {
         try {
             Iterator<String> it = this.sdkInstMap.keySet().iterator();
             while (it.hasNext()) {
                 SdkBase sdkBase = this.sdkInstMap.get(it.next());
-                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
-                    sdkBase.sdkOnActivityResult(i10, i11, intent);
+                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
+                    sdkBase.sdkOnActivityResult(i7, i10, intent);
                 }
             }
             Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
             while (it2.hasNext()) {
                 SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
-                    sdkBase2.sdkOnActivityResult(i10, i11, intent);
+                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
+                    sdkBase2.sdkOnActivityResult(i7, i10, intent);
                 }
             }
-            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
-                sdkOnActivityResult(i10, i11, intent);
+            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
+                sdkOnActivityResult(i7, i10, intent);
             }
-            ModulesManager.getInst().onActivityResult(i10, i11, intent);
+            ModulesManager.getInst().onActivityResult(i7, i10, intent);
         } catch (ConcurrentModificationException unused) {
         }
     }
@@ -1446,18 +1445,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             Iterator<String> it = this.sdkInstMap.keySet().iterator();
             while (it.hasNext()) {
                 SdkBase sdkBase = this.sdkInstMap.get(it.next());
-                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
+                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
                     sdkBase.sdkOnBackPressed();
                 }
             }
             Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
             while (it2.hasNext()) {
                 SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
+                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
                     sdkBase2.sdkOnBackPressed();
                 }
             }
-            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
+            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
                 sdkOnBackPressed();
             }
             ModulesManager.getInst().onBackPressed();
@@ -1471,18 +1470,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
             SdkBase sdkBase = this.sdkInstMap.get(it.next());
-            if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
+            if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
                 sdkBase.sdkOnConfigurationChanged(configuration);
             }
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
             SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-            if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
+            if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
                 sdkBase2.sdkOnConfigurationChanged(configuration);
             }
         }
-        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
+        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
             sdkOnConfigurationChanged(configuration);
         }
         WebViewProxy.getInstance().onConfigChange(configuration);
@@ -1494,27 +1493,27 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
             SdkBase sdkBase = this.sdkInstMap.get(it.next());
-            if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
+            if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
                 sdkBase.sdkOnCreate(bundle);
             }
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
             SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-            if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
+            if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
                 sdkBase2.sdkOnCreate(bundle);
             }
         }
-        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
+        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
             sdkOnCreate(bundle);
         }
         ModulesManager.getInst().onCreate(bundle);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public boolean handleOnKeyDown(int i10, KeyEvent keyEvent) {
-        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
-            return sdkOnKeyDown(i10, keyEvent);
+    public boolean handleOnKeyDown(int i7, KeyEvent keyEvent) {
+        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
+            return sdkOnKeyDown(i7, keyEvent);
         }
         return false;
     }
@@ -1524,18 +1523,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
             SdkBase sdkBase = this.sdkInstMap.get(it.next());
-            if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
+            if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
                 sdkBase.sdkOnLowMemory();
             }
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
             SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-            if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
+            if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
                 sdkBase2.sdkOnLowMemory();
             }
         }
-        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
+        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
             sdkOnLowMemory();
         }
         ModulesManager.getInst().onLowMemory();
@@ -1546,18 +1545,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
             SdkBase sdkBase = this.sdkInstMap.get(it.next());
-            if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
+            if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
                 sdkBase.sdkOnNewIntent(intent);
             }
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
             SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-            if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
+            if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
                 sdkBase2.sdkOnNewIntent(intent);
             }
         }
-        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
+        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
             sdkOnNewIntent(intent);
         }
         ModulesManager.getInst().onNewIntent(intent);
@@ -1569,18 +1568,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             Iterator<String> it = this.sdkInstMap.keySet().iterator();
             while (it.hasNext()) {
                 SdkBase sdkBase = this.sdkInstMap.get(it.next());
-                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
+                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
                     sdkBase.sdkOnPause();
                 }
             }
             Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
             while (it2.hasNext()) {
                 SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
+                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
                     sdkBase2.sdkOnPause();
                 }
             }
-            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
+            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
                 sdkOnPause();
             }
             ModulesManager.getInst().onPause();
@@ -1590,26 +1589,26 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void handleOnRequestPermissionsResult(int i10, String[] strArr, int[] iArr) {
+    public void handleOnRequestPermissionsResult(int i7, String[] strArr, int[] iArr) {
         try {
             Iterator<String> it = this.sdkInstMap.keySet().iterator();
             while (it.hasNext()) {
                 SdkBase sdkBase = this.sdkInstMap.get(it.next());
-                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
-                    sdkBase.sdkOnRequestPermissionsResult(i10, strArr, iArr);
+                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
+                    sdkBase.sdkOnRequestPermissionsResult(i7, strArr, iArr);
                 }
             }
             Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
             while (it2.hasNext()) {
                 SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
-                    sdkBase2.sdkOnRequestPermissionsResult(i10, strArr, iArr);
+                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
+                    sdkBase2.sdkOnRequestPermissionsResult(i7, strArr, iArr);
                 }
             }
-            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
-                sdkOnRequestPermissionsResult(i10, strArr, iArr);
+            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
+                sdkOnRequestPermissionsResult(i7, strArr, iArr);
             }
-            ModulesManager.getInst().onRequestPermissionsResult(i10, strArr, iArr);
+            ModulesManager.getInst().onRequestPermissionsResult(i7, strArr, iArr);
         } catch (ConcurrentModificationException unused) {
         }
     }
@@ -1620,18 +1619,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             Iterator<String> it = this.sdkInstMap.keySet().iterator();
             while (it.hasNext()) {
                 SdkBase sdkBase = this.sdkInstMap.get(it.next());
-                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
+                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
                     sdkBase.sdkOnRestart();
                 }
             }
             Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
             while (it2.hasNext()) {
                 SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
+                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
                     sdkBase2.sdkOnRestart();
                 }
             }
-            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
+            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
                 sdkOnRestart();
             }
             ModulesManager.getInst().onRestart();
@@ -1643,18 +1642,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
             SdkBase sdkBase = this.sdkInstMap.get(it.next());
-            if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
+            if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
                 sdkBase.sdkOnRestoreInstanceState(bundle);
             }
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
             SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-            if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
+            if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
                 sdkBase2.sdkOnRestoreInstanceState(bundle);
             }
         }
-        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
+        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
             sdkOnRestoreInstanceState(bundle);
         }
         ModulesManager.getInst().onRestoreInstanceState(bundle);
@@ -1666,7 +1665,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             Iterator<String> it = this.sdkInstMap.keySet().iterator();
             while (it.hasNext()) {
                 SdkBase sdkBase = this.sdkInstMap.get(it.next());
-                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
+                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
                     sdkBase.sdkOnResume();
                     sdkBase.e();
                 }
@@ -1674,12 +1673,12 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
             while (it2.hasNext()) {
                 SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
+                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
                     sdkBase2.sdkOnResume();
                     sdkBase2.e();
                 }
             }
-            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
+            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
                 sdkOnResume();
                 e();
             }
@@ -1697,18 +1696,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
             SdkBase sdkBase = this.sdkInstMap.get(it.next());
-            if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
+            if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
                 sdkBase.sdkOnSaveInstanceState(bundle);
             }
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
             SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-            if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
+            if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
                 sdkBase2.sdkOnSaveInstanceState(bundle);
             }
         }
-        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
+        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
             sdkOnSaveInstanceState(bundle);
         }
         ModulesManager.getInst().onSaveInstanceState(bundle);
@@ -1720,18 +1719,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             Iterator<String> it = this.sdkInstMap.keySet().iterator();
             while (it.hasNext()) {
                 SdkBase sdkBase = this.sdkInstMap.get(it.next());
-                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
+                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
                     sdkBase.sdkOnStart();
                 }
             }
             Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
             while (it2.hasNext()) {
                 SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
+                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
                     sdkBase2.sdkOnStart();
                 }
             }
-            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
+            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
                 sdkOnStart();
             }
             ModulesManager.getInst().onStart();
@@ -1745,18 +1744,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             Iterator<String> it = this.sdkInstMap.keySet().iterator();
             while (it.hasNext()) {
                 SdkBase sdkBase = this.sdkInstMap.get(it.next());
-                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
+                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
                     sdkBase.sdkOnStop();
                 }
             }
             Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
             while (it2.hasNext()) {
                 SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
+                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
                     sdkBase2.sdkOnStop();
                 }
             }
-            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
+            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
                 sdkOnStop();
             }
             ModulesManager.getInst().onStop();
@@ -1773,18 +1772,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             Iterator<String> it = this.sdkInstMap.keySet().iterator();
             while (it.hasNext()) {
                 SdkBase sdkBase = this.sdkInstMap.get(it.next());
-                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
+                if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
                     sdkBase.sdkOnUserLeaveHint();
                 }
             }
             Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
             while (it2.hasNext()) {
                 SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
+                if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
                     sdkBase2.sdkOnUserLeaveHint();
                 }
             }
-            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
+            if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
                 sdkOnUserLeaveHint();
             }
             ModulesManager.getInst().onUserLeaveHint();
@@ -1798,18 +1797,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
             SdkBase sdkBase = this.sdkInstMap.get(it.next());
-            if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase.getChannel())) {
+            if (sdkBase.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase.getChannel())) {
                 sdkBase.sdkOnWindowFocusChanged(z);
             }
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
             SdkBase sdkBase2 = this.loginSdkInstMap.get(it2.next());
-            if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(sdkBase2.getChannel())) {
+            if (sdkBase2.getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(sdkBase2.getChannel())) {
                 sdkBase2.sdkOnWindowFocusChanged(z);
             }
         }
-        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f27403x.contains(getChannel())) {
+        if (getPropInt(ConstProp.CALL_LIFECYCLE_AFTER_INIT, 0) == 0 || this.f26632x.contains(getChannel())) {
             sdkOnWindowFocusChanged(z);
         }
         ModulesManager.getInst().onWindowFocusChanged(z);
@@ -1854,16 +1853,16 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     public abstract void init(OnFinishInitListener onFinishInitListener);
 
     public void innerOrderCallback(final OrderInfo orderInfo) {
-        if (this.f27384c != null) {
+        if (this.f26613c != null) {
             if (getPropInt(ConstProp.ORDER_CALLER_THREAD, 1) == 2) {
                 runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.77
                     @Override // java.lang.Runnable
                     public final void run() {
-                        SdkBase.this.f27384c.orderCheckDone(orderInfo);
+                        SdkBase.this.f26613c.orderCheckDone(orderInfo);
                     }
                 });
             } else {
-                this.f27384c.orderCheckDone(orderInfo);
+                this.f26613c.orderCheckDone(orderInfo);
             }
         }
         if (this.orderListener == null) {
@@ -1881,44 +1880,44 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public void inviteFriendListFinished(final List<String> list) {
-        if (this.f27389h == null) {
+        if (this.f26618h == null) {
             UniSdkUtils.e("UniSDK Base", "QueryFriendListener not set");
         } else if (getPropInt(ConstProp.FRIEND_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.29
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onInviteFriendListFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onInviteFriendListFinished(list);
+                    e.u(new StringBuilder("onInviteFriendListFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onInviteFriendListFinished(list);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.30
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onInviteFriendListFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onInviteFriendListFinished(list);
+                    e.u(new StringBuilder("onInviteFriendListFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onInviteFriendListFinished(list);
                 }
             });
         }
     }
 
     public void inviterListFinished(final List<AccountInfo> list) {
-        if (this.f27389h == null) {
+        if (this.f26618h == null) {
             UniSdkUtils.e("UniSDK Base", "QueryFriendListener not set");
         } else if (getPropInt(ConstProp.FRIEND_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.32
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onInviterListFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onInviterListFinished(list);
+                    e.u(new StringBuilder("onInviterListFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onInviterListFinished(list);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.33
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onInviterListFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onInviterListFinished(list);
+                    e.u(new StringBuilder("onInviterListFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onInviterListFinished(list);
                 }
             });
         }
@@ -1940,22 +1939,22 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public void isDarenUpdatedFinished(final boolean z) {
-        if (this.f27389h == null) {
+        if (this.f26618h == null) {
             UniSdkUtils.e("UniSDK Base", "QueryFriendListener not set");
         } else if (getPropInt(ConstProp.FRIEND_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.144
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("isDarenUpdateFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onIsDarenUpdated(z);
+                    e.u(new StringBuilder("isDarenUpdateFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onIsDarenUpdated(z);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.145
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("isDarenUpdateFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onIsDarenUpdated(z);
+                    e.u(new StringBuilder("isDarenUpdateFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onIsDarenUpdated(z);
                 }
             });
         }
@@ -1984,21 +1983,21 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         return "g_10086".equals(str) && "mm_10086".equals(channelByImsi);
     }
 
-    public void jfCheckRealNameDone(final int i10) {
+    public void jfCheckRealNameDone(final int i7) {
         Context context = this.myCtx;
         if (context != null) {
             ((Activity) context).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.146
                 @Override // java.lang.Runnable
                 public final void run() {
-                    if (d.a(SdkBase.this, i10)) {
+                    if (d.a(SdkBase.this, i7)) {
                         return;
                     }
-                    int i11 = i10;
-                    if (i11 == 17) {
+                    int i10 = i7;
+                    if (i10 == 17) {
                         LoadingDialog.getInstance((Activity) SdkBase.this.myCtx).dismiss();
-                        SdkBase.this.logoutDone(i10);
+                        SdkBase.this.logoutDone(i7);
                     } else {
-                        SdkBase.this.b(i11);
+                        SdkBase.this.b(i10);
                     }
                     if (SdkBase.this.getPropInt(ConstProp.ENABLE_CLIENT_SAUTH, 0) != 0) {
                         SdkMgr.getInst().ntGameLoginSuccess();
@@ -2008,38 +2007,38 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         }
     }
 
-    public void leaveSdk(final int i10) {
-        if (this.f27385d == null) {
+    public void leaveSdk(final int i7) {
+        if (this.f26614d == null) {
             UniSdkUtils.e("UniSDK Base", "OnLeaveSdkListener not set");
         } else if (getPropInt(ConstProp.LEAVE_SDK_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.92
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("leave sdk : current thread:"), "UniSDK Base");
-                    SdkBase.this.f27385d.leaveSdk(i10);
+                    e.u(new StringBuilder("leave sdk : current thread:"), "UniSDK Base");
+                    SdkBase.this.f26614d.leaveSdk(i7);
                 }
             });
         } else {
-            c0.s(new StringBuilder("leave sdk : current thread:"), "UniSDK Base");
-            this.f27385d.leaveSdk(i10);
+            e.u(new StringBuilder("leave sdk : current thread:"), "UniSDK Base");
+            this.f26614d.leaveSdk(i7);
         }
     }
 
     public abstract void login();
 
-    public void loginDone(final int i10) throws Throwable {
+    public void loginDone(final int i7) throws Throwable {
         String string = "";
-        if (1 != i10) {
+        if (1 != i7) {
             setPropStr(ConstProp.UNISDK_JF_GAS_TOKEN, "");
         }
         setPropInt(ConstProp.SDK_LOGINING, 0);
         LoadingDialog.getInstance((Activity) this.myCtx).show();
-        if (1 != getPropInt(ConstProp.UNISDK_JF_GET_SDKUID, 0) || (i10 != 0 && 13 != i10 && 130 != i10)) {
-            a(i10);
+        if (1 != getPropInt(ConstProp.UNISDK_JF_GET_SDKUID, 0) || (i7 != 0 && 13 != i7 && 130 != i7)) {
+            a(i7);
             return;
         }
         if (!"0".equalsIgnoreCase(getPropStr(ConstProp.UID)) && !TextUtils.isEmpty(getPropStr(ConstProp.UID))) {
-            a(i10);
+            a(i7);
             return;
         }
         String propStr = SdkMgr.getInst().getPropStr(ConstProp.UNISDK_JF_GAS3_URL);
@@ -2111,7 +2110,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                                     }
                                 }
                                 AnonymousClass157 anonymousClass157 = AnonymousClass157.this;
-                                SdkBase.this.a(i10);
+                                SdkBase.this.a(i7);
                                 return;
                             } catch (Exception e5) {
                                 UniSdkUtils.d("UniSDK Base", "channelSpecialParams exception:" + e5.getMessage());
@@ -2140,7 +2139,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
 
     public abstract void logout();
 
-    public void logoutDone(final int i10) {
+    public void logoutDone(final int i7) {
         setPropStr(ConstProp.UNISDK_JF_GAS_TOKEN, "");
         if (this.logoutListener == null) {
             UniSdkUtils.e("UniSDK Base", "OnLogoutDoneListener not set");
@@ -2148,11 +2147,11 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.83
                 @Override // java.lang.Runnable
                 public final void run() {
-                    SdkBase.this.logoutListener.logoutDone(i10);
+                    SdkBase.this.logoutListener.logoutDone(i7);
                 }
             });
         } else {
-            this.logoutListener.logoutDone(i10);
+            this.logoutListener.logoutDone(i7);
         }
         if (useNewSdkProcedure()) {
             g.e();
@@ -2242,11 +2241,11 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void ntCancelLocalNotification(final int i10) {
+    public void ntCancelLocalNotification(final int i7) {
         ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.38
             @Override // java.lang.Runnable
             public final void run() {
-                SdkBase.this.cancelLocalNotification(i10);
+                SdkBase.this.cancelLocalNotification(i7);
             }
         });
     }
@@ -2282,7 +2281,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                 orderInfo.setJfExtInfo(getPropStr(ConstProp.UNISDK_EXT_INFO));
             }
         }
-        PayChannelManager payChannelManager = this.f27378K;
+        PayChannelManager payChannelManager = this.f26607K;
         if (payChannelManager != null && payChannelManager.allyPayEnabled()) {
             orderInfo.setOrderChannel("allysdk");
         }
@@ -2293,7 +2292,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         try {
             jSONObject.putOpt("step", "ntCheckOrder_call");
         } catch (JSONException e5) {
-            c0.v(e5, new StringBuilder("extraJson:"), "UniSDK Base");
+            e.z(e5, new StringBuilder("extraJson:"), "UniSDK Base");
         }
         saveClientLog(orderInfo, jSONObject.toString());
         a(orderInfo, true);
@@ -2352,17 +2351,17 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void ntCreateQRCode(final String str, final int i10, final int i11, final String str2) {
-        final long id2 = Thread.currentThread().getId();
+    public void ntCreateQRCode(final String str, final int i7, final int i10, final String str2) {
+        final long id = Thread.currentThread().getId();
         ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.170
             @Override // java.lang.Runnable
             public final void run() {
-                UniSdkUtils.d("UniSDK Base", "cur thread:" + id2 + ",ui thread:" + Thread.currentThread().getId());
+                UniSdkUtils.d("UniSDK Base", "cur thread:" + id + ",ui thread:" + Thread.currentThread().getId());
                 Iterator<String> it = SdkBase.this.sdkInstMap.keySet().iterator();
                 while (it.hasNext()) {
-                    SdkBase.this.sdkInstMap.get(it.next()).createQRCode(str, i10, i11, str2);
+                    SdkBase.this.sdkInstMap.get(it.next()).createQRCode(str, i7, i10, str2);
                 }
-                SdkBase.this.createQRCode(str, i10, i11, str2);
+                SdkBase.this.createQRCode(str, i7, i10, str2);
             }
         });
     }
@@ -2462,11 +2461,11 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             if (!TextUtils.isEmpty(strOptString2)) {
                 try {
                     if (ModulesManager.getInst().hasModule(strOptString2)) {
-                        final long id2 = Thread.currentThread().getId();
+                        final long id = Thread.currentThread().getId();
                         ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.73
                             @Override // java.lang.Runnable
                             public final void run() {
-                                UniSdkUtils.d("UniSDK Base", "cur thread:" + id2 + ",ui thread:" + Thread.currentThread().getId());
+                                UniSdkUtils.d("UniSDK Base", "cur thread:" + id + ",ui thread:" + Thread.currentThread().getId());
                                 UniSdkUtils.d("UniSDK Base", "call ModulesManager extendFunc");
                                 SdkBase.a(SdkBase.this, jSONObject, ModulesManager.getInst().extendFunc(ConstProp.UNISDKBASE, strOptString2, str));
                             }
@@ -2475,18 +2474,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                     }
                 } catch (JSONException e5) {
                     e = e5;
-                    c0.v(e, new StringBuilder("ntExtendFunc JSONException:"), "UniSDK Base");
+                    e.z(e, new StringBuilder("ntExtendFunc JSONException:"), "UniSDK Base");
                     return;
                 }
             }
             boolean zOptBoolean = jSONObject.optBoolean("notMainThread", false);
             UniSdkUtils.d("UniSDK Base", "ntExtendFunc methodId:".concat(String.valueOf(strOptString)));
-            final long id3 = Thread.currentThread().getId();
+            final long id2 = Thread.currentThread().getId();
             if (!zOptBoolean) {
                 ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.74
                     @Override // java.lang.Runnable
                     public final void run() {
-                        UniSdkUtils.d("UniSDK Base", "cur thread:" + id3 + ",ui thread:" + Thread.currentThread().getId());
+                        UniSdkUtils.d("UniSDK Base", "cur thread:" + id2 + ",ui thread:" + Thread.currentThread().getId());
                         if (SdkBase.this.a(strOptString, jSONObject)) {
                             return;
                         }
@@ -2495,7 +2494,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                 });
                 return;
             }
-            UniSdkUtils.d("UniSDK Base", "cur thread:".concat(String.valueOf(id3)));
+            UniSdkUtils.d("UniSDK Base", "cur thread:".concat(String.valueOf(id2)));
             if (a(strOptString, jSONObject)) {
                 return;
             }
@@ -2672,27 +2671,27 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             }
             return;
         }
-        this.f27371C = System.currentTimeMillis();
+        this.f26600C = System.currentTimeMillis();
         UniSdkUtils.a();
         CachedThreadPoolUtil.getInstance().exec(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.80
             @Override // java.lang.Runnable
             public final void run() {
-                SdkBase.this.f27380N.put("APP_PACKAGE_NAME", UniSdkUtils.getAppPackageName(SdkBase.this.myCtx));
-                Hashtable hashtable = SdkBase.this.f27380N;
+                SdkBase.this.f26609N.put("APP_PACKAGE_NAME", UniSdkUtils.getAppPackageName(SdkBase.this.myCtx));
+                Hashtable hashtable = SdkBase.this.f26609N;
                 StringBuilder sb2 = new StringBuilder();
                 sb2.append(UniSdkUtils.getAppVersionCode(SdkBase.this.myCtx));
                 hashtable.put("APP_VERSION_CODE", sb2.toString());
-                SdkBase.this.f27380N.put("APP_VERSION_NAME", UniSdkUtils.getAppVersionName(SdkBase.this.myCtx));
-                SdkBase.this.f27380N.put("IS_EMULATOR", UniSdkUtils.isEmulator(SdkBase.this.myCtx) ? "1" : "0");
-                SdkBase.this.f27380N.put("IS_MUMU", UniSdkUtils.isMuMu() ? "1" : "0");
-                SdkBase.this.f27380N.put("IS_DSEMULATOR", UniSdkUtils.isDsEmulator() ? "1" : "0");
-                SdkBase.this.f27380N.put("IS_DEVICE_ROOTED", UniSdkUtils.isDeviceRooted() ? "1" : "0");
+                SdkBase.this.f26609N.put("APP_VERSION_NAME", UniSdkUtils.getAppVersionName(SdkBase.this.myCtx));
+                SdkBase.this.f26609N.put("IS_EMULATOR", UniSdkUtils.isEmulator(SdkBase.this.myCtx) ? "1" : "0");
+                SdkBase.this.f26609N.put("IS_MUMU", UniSdkUtils.isMuMu() ? "1" : "0");
+                SdkBase.this.f26609N.put("IS_DSEMULATOR", UniSdkUtils.isDsEmulator() ? "1" : "0");
+                SdkBase.this.f26609N.put("IS_DEVICE_ROOTED", UniSdkUtils.isDeviceRooted() ? "1" : "0");
             }
         });
         ModulesManager.getInst().addModuleCallback(ConstProp.UNISDKBASE, new ModulesCallback() { // from class: com.netease.ntunisdk.base.SdkBase.98
             @Override // com.netease.ntunisdk.modules.api.ModulesCallback
             public final void extendFuncCallback(String str, String str2, final String str3) {
-                c0.r(str3, "ModulesManager extendFuncCallback:", "UniSDK Base");
+                e.r(str3, "ModulesManager extendFuncCallback:", "UniSDK Base");
                 ((Activity) SdkBase.this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.98.1
                     @Override // java.lang.Runnable
                     public final void run() {
@@ -2731,7 +2730,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             jSONObject.put("tzid", timeZone.getID());
             jSONObject.put("country", UniSdkUtils.getSimCountryIso());
         } catch (JSONException e5) {
-            c0.v(e5, new StringBuilder("get timeZone exception:"), "UniSDK Base");
+            e.z(e5, new StringBuilder("get timeZone exception:"), "UniSDK Base");
         }
         setPropStr(ConstProp.JF_AIM_INFO, jSONObject.toString());
         CachedThreadPoolUtil.getInstance().exec(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.101
@@ -2773,7 +2772,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                             SdkBase.this.dispatchDrpf(g.b(), "Activation");
                         }
                     } catch (JSONException e10) {
-                        c0.v(e10, new StringBuilder("sauth aim info exception:"), "UniSDK Base");
+                        e.z(e10, new StringBuilder("sauth aim info exception:"), "UniSDK Base");
                     }
                 }
                 UniSdkUtils.d("UniSDK Base", "get aimInfoJson from who url is:" + SdkBase.this.getPropStr(ConstProp.JF_AIM_INFO));
@@ -2830,11 +2829,11 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                 }
             }
         }, this.myCtx);
-        HTTPQueue.getInstance("UniSDK").init(this.myCtx, this.f27379M);
+        HTTPQueue.getInstance("UniSDK").init(this.myCtx, this.f26608M);
         HTTPQueue.getInstance(HTTPQueue.HTTPQUEUE_PAY).init(this.myCtx, null);
         UniSdkUtils.d("UniSDK Base", "needCheckChannelRemote()=" + c());
         if (c()) {
-            this.f27369A = getPropStr(ConstProp.DEFAULT_CMCC_PAYTYPE, "mm_10086");
+            this.f26598A = getPropStr(ConstProp.DEFAULT_CMCC_PAYTYPE, "mm_10086");
             queryCmccPaytype();
         }
         a(0, onFinishInitListener);
@@ -2900,12 +2899,12 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         if (useNewSdkProcedure()) {
             dispatchDrpf(g.a(), "LoginUI");
         }
-        final long id2 = Thread.currentThread().getId();
+        final long id = Thread.currentThread().getId();
         ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.113
             @Override // java.lang.Runnable
             public final void run() {
-                UniSdkUtils.d("UniSDK Base", "cur thread:" + id2 + ",ui thread:" + Thread.currentThread().getId());
-                SdkBase.this.f27373E = System.currentTimeMillis();
+                UniSdkUtils.d("UniSDK Base", "cur thread:" + id + ",ui thread:" + Thread.currentThread().getId());
+                SdkBase.this.f26602E = System.currentTimeMillis();
                 if (SdkBase.this.hasGuestLogined()) {
                     SdkBase.this.sdkInstMap.get("ngguest").login();
                 } else {
@@ -3216,11 +3215,11 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
 
     @Override // com.netease.ntunisdk.base.GamerInterface
     public void ntRemoveCheckedOrders(final String str) {
-        final long id2 = Thread.currentThread().getId();
+        final long id = Thread.currentThread().getId();
         ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.169
             @Override // java.lang.Runnable
             public final void run() {
-                UniSdkUtils.d("UniSDK Base", "cur thread:" + id2 + ",ui thread:" + Thread.currentThread().getId());
+                UniSdkUtils.d("UniSDK Base", "cur thread:" + id + ",ui thread:" + Thread.currentThread().getId());
                 Iterator<String> it = SdkBase.this.sdkInstMap.keySet().iterator();
                 while (it.hasNext()) {
                     SdkBase.this.sdkInstMap.get(it.next()).removeCheckedOrders(str);
@@ -3232,11 +3231,11 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
 
     @Override // com.netease.ntunisdk.base.GamerInterface
     public void ntScannerQRCode(final String str) {
-        final long id2 = Thread.currentThread().getId();
+        final long id = Thread.currentThread().getId();
         ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.172
             @Override // java.lang.Runnable
             public final void run() {
-                UniSdkUtils.d("UniSDK Base", "cur thread:" + id2 + ",ui thread:" + Thread.currentThread().getId());
+                UniSdkUtils.d("UniSDK Base", "cur thread:" + id + ",ui thread:" + Thread.currentThread().getId());
                 Iterator<String> it = SdkBase.this.sdkInstMap.keySet().iterator();
                 while (it.hasNext()) {
                     SdkBase.this.sdkInstMap.get(it.next()).scannerQRCode(str);
@@ -3247,8 +3246,8 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void ntSelectChannelOption(int i10) {
-        selectChannelOption(i10);
+    public void ntSelectChannelOption(int i7) {
+        selectChannelOption(i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
@@ -3547,7 +3546,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void ntUpdateAchievement(final String str, final int i10) {
+    public void ntUpdateAchievement(final String str, final int i7) {
         if (d("ntUpdateAchievement")) {
             return;
         }
@@ -3556,9 +3555,9 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             public final void run() {
                 Iterator<String> it = SdkBase.this.sdkInstMap.keySet().iterator();
                 while (it.hasNext()) {
-                    SdkBase.this.sdkInstMap.get(it.next()).updateAchievement(str, i10);
+                    SdkBase.this.sdkInstMap.get(it.next()).updateAchievement(str, i7);
                 }
-                SdkBase.this.updateAchievement(str, i10);
+                SdkBase.this.updateAchievement(str, i7);
             }
         });
     }
@@ -3577,7 +3576,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void ntUpdateEvent(final String str, final int i10) {
+    public void ntUpdateEvent(final String str, final int i7) {
         if (d("ntUpdateEvent")) {
             return;
         }
@@ -3586,9 +3585,9 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             public final void run() {
                 Iterator<String> it = SdkBase.this.sdkInstMap.keySet().iterator();
                 while (it.hasNext()) {
-                    SdkBase.this.sdkInstMap.get(it.next()).updateEvent(str, i10);
+                    SdkBase.this.sdkInstMap.get(it.next()).updateEvent(str, i7);
                 }
-                SdkBase.this.updateEvent(str, i10);
+                SdkBase.this.updateEvent(str, i7);
             }
         });
     }
@@ -3611,7 +3610,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void ntVerifyMobile(final int i10) {
+    public void ntVerifyMobile(final int i7) {
         if (d("ntVerifyMobile")) {
             return;
         }
@@ -3620,13 +3619,13 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             public final void run() {
                 Iterator<String> it = SdkBase.this.sdkInstMap.keySet().iterator();
                 while (it.hasNext()) {
-                    SdkBase.this.sdkInstMap.get(it.next()).verifyMobile(i10);
+                    SdkBase.this.sdkInstMap.get(it.next()).verifyMobile(i7);
                 }
                 Iterator<String> it2 = SdkBase.this.loginSdkInstMap.keySet().iterator();
                 while (it2.hasNext()) {
-                    SdkBase.this.loginSdkInstMap.get(it2.next()).verifyMobile(i10);
+                    SdkBase.this.loginSdkInstMap.get(it2.next()).verifyMobile(i7);
                 }
-                SdkBase.this.verifyMobile(i10);
+                SdkBase.this.verifyMobile(i7);
             }
         });
     }
@@ -3680,12 +3679,12 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                     return;
                 }
                 TreeMap treeMap2 = new TreeMap();
-                int i10 = f27367L + 1;
-                f27367L = i10;
-                if (i10 >= 1000) {
-                    f27367L = 0;
+                int i7 = f26596L + 1;
+                f26596L = i7;
+                if (i7 >= 1000) {
+                    f26596L = 0;
                 }
-                String str2 = System.currentTimeMillis() + "_" + String.format("%03d", Integer.valueOf(f27367L));
+                String str2 = System.currentTimeMillis() + "_" + String.format("%03d", Integer.valueOf(f26596L));
                 treeMap2.put("roleid", propStr2);
                 treeMap2.put("orderinfo", string3);
                 treeMap2.put("encrypted", string4);
@@ -3712,124 +3711,124 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public void onClickSplashDone() {
-        if (this.f27382a == null) {
+        if (this.f26611a == null) {
             UniSdkUtils.e("UniSDK Base", "startupListener not set");
         } else if (getPropInt(ConstProp.CONTINUE_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.102
                 @Override // java.lang.Runnable
                 public final void run() {
-                    SdkBase.this.f27382a.onClickSplash();
+                    SdkBase.this.f26611a.onClickSplash();
                 }
             });
         } else {
-            this.f27382a.onClickSplash();
+            this.f26611a.onClickSplash();
         }
     }
 
     public void onEnterGameDone(final String str, final String str2) {
         UniSdkUtils.d("UniSDK Base", "onEnterGameDone");
-        if (this.f27387f == null) {
+        if (this.f26616f == null) {
             UniSdkUtils.e("UniSDK Base", "receiveMsgListener null");
         } else if (getPropInt(ConstProp.CONTINUE_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.86
                 @Override // java.lang.Runnable
                 public final void run() {
-                    SdkBase.this.f27387f.onEnterGame(str, str2);
+                    SdkBase.this.f26616f.onEnterGame(str, str2);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.87
                 @Override // java.lang.Runnable
                 public final void run() {
-                    SdkBase.this.f27387f.onEnterGame(str, str2);
+                    SdkBase.this.f26616f.onEnterGame(str, str2);
                 }
             });
         }
     }
 
-    public void onKeyDown(final int i10, final PadEvent padEvent) {
-        if (this.f27392m == null) {
+    public void onKeyDown(final int i7, final PadEvent padEvent) {
+        if (this.f26621m == null) {
             UniSdkUtils.e("UniSDK Base", "OnControllerListener not set");
         } else if (getPropInt(ConstProp.CONTROLLER_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.7
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onKeyDown, current thread="), "UniSDK Base");
-                    SdkBase.this.f27392m.onKeyDown(i10, padEvent);
+                    e.u(new StringBuilder("onKeyDown, current thread="), "UniSDK Base");
+                    SdkBase.this.f26621m.onKeyDown(i7, padEvent);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.8
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onKeyDown, current thread="), "UniSDK Base");
-                    SdkBase.this.f27392m.onKeyDown(i10, padEvent);
+                    e.u(new StringBuilder("onKeyDown, current thread="), "UniSDK Base");
+                    SdkBase.this.f26621m.onKeyDown(i7, padEvent);
                 }
             });
         }
     }
 
-    public void onKeyPressure(final int i10, final float f10, final PadEvent padEvent) {
-        if (this.f27392m == null) {
+    public void onKeyPressure(final int i7, final float f10, final PadEvent padEvent) {
+        if (this.f26621m == null) {
             UniSdkUtils.e("UniSDK Base", "OnControllerListener not set");
         } else if (getPropInt(ConstProp.CONTROLLER_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.11
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onKeyPressure, current thread="), "UniSDK Base");
-                    SdkBase.this.f27392m.onKeyPressure(i10, f10, padEvent);
+                    e.u(new StringBuilder("onKeyPressure, current thread="), "UniSDK Base");
+                    SdkBase.this.f26621m.onKeyPressure(i7, f10, padEvent);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.12
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onKeyPressure, current thread="), "UniSDK Base");
-                    SdkBase.this.f27392m.onKeyPressure(i10, f10, padEvent);
+                    e.u(new StringBuilder("onKeyPressure, current thread="), "UniSDK Base");
+                    SdkBase.this.f26621m.onKeyPressure(i7, f10, padEvent);
                 }
             });
         }
     }
 
-    public void onKeyUp(final int i10, final PadEvent padEvent) {
-        if (this.f27392m == null) {
+    public void onKeyUp(final int i7, final PadEvent padEvent) {
+        if (this.f26621m == null) {
             UniSdkUtils.e("UniSDK Base", "OnControllerListener not set");
         } else if (getPropInt(ConstProp.CONTROLLER_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.9
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onKeyUp, current thread="), "UniSDK Base");
-                    SdkBase.this.f27392m.onKeyUp(i10, padEvent);
+                    e.u(new StringBuilder("onKeyUp, current thread="), "UniSDK Base");
+                    SdkBase.this.f26621m.onKeyUp(i7, padEvent);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.10
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onKeyUp, current thread="), "UniSDK Base");
-                    SdkBase.this.f27392m.onKeyUp(i10, padEvent);
+                    e.u(new StringBuilder("onKeyUp, current thread="), "UniSDK Base");
+                    SdkBase.this.f26621m.onKeyUp(i7, padEvent);
                 }
             });
         }
     }
 
     public void onLeftStick(final float f10, final float f11, final PadEvent padEvent) {
-        if (this.f27392m == null) {
+        if (this.f26621m == null) {
             UniSdkUtils.e("UniSDK Base", "OnControllerListener not set");
         } else if (getPropInt(ConstProp.CONTROLLER_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.14
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onLeftStick, current thread="), "UniSDK Base");
-                    SdkBase.this.f27392m.onLeftStick(f10, f11, padEvent);
+                    e.u(new StringBuilder("onLeftStick, current thread="), "UniSDK Base");
+                    SdkBase.this.f26621m.onLeftStick(f10, f11, padEvent);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.15
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onLeftStick, current thread="), "UniSDK Base");
-                    SdkBase.this.f27392m.onLeftStick(f10, f11, padEvent);
+                    e.u(new StringBuilder("onLeftStick, current thread="), "UniSDK Base");
+                    SdkBase.this.f26621m.onLeftStick(f10, f11, padEvent);
                 }
             });
         }
@@ -3842,7 +3841,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.136
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onQuestCompleted, current thread="), "UniSDK Base");
+                    e.u(new StringBuilder("onQuestCompleted, current thread="), "UniSDK Base");
                     SdkBase.this.j.onQuestCompleted(str);
                 }
             });
@@ -3850,7 +3849,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.137
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onQuestCompleted, current thread="), "UniSDK Base");
+                    e.u(new StringBuilder("onQuestCompleted, current thread="), "UniSDK Base");
                     SdkBase.this.j.onQuestCompleted(str);
                 }
             });
@@ -3859,64 +3858,64 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
 
     public void onReceivedNotificationDone() {
         UniSdkUtils.d("UniSDK Base", "onReceivedNotificationDone");
-        if (this.f27387f == null) {
+        if (this.f26616f == null) {
             UniSdkUtils.d("UniSDK Base", "receiveMsgListener null");
         } else if (getPropInt(ConstProp.CONTINUE_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.84
                 @Override // java.lang.Runnable
                 public final void run() {
-                    SdkBase.this.f27387f.onReceivedNotification();
+                    SdkBase.this.f26616f.onReceivedNotification();
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.85
                 @Override // java.lang.Runnable
                 public final void run() {
-                    SdkBase.this.f27387f.onReceivedNotification();
+                    SdkBase.this.f26616f.onReceivedNotification();
                 }
             });
         }
     }
 
     public void onRightStick(final float f10, final float f11, final PadEvent padEvent) {
-        if (this.f27392m == null) {
+        if (this.f26621m == null) {
             UniSdkUtils.e("UniSDK Base", "OnControllerListener not set");
         } else if (getPropInt(ConstProp.CONTROLLER_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.16
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onRightStick, current thread="), "UniSDK Base");
-                    SdkBase.this.f27392m.onRightStick(f10, f11, padEvent);
+                    e.u(new StringBuilder("onRightStick, current thread="), "UniSDK Base");
+                    SdkBase.this.f26621m.onRightStick(f10, f11, padEvent);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.17
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onRightStick, current thread="), "UniSDK Base");
-                    SdkBase.this.f27392m.onRightStick(f10, f11, padEvent);
+                    e.u(new StringBuilder("onRightStick, current thread="), "UniSDK Base");
+                    SdkBase.this.f26621m.onRightStick(f10, f11, padEvent);
                 }
             });
         }
     }
 
     public void onStateEvent(final PadEvent padEvent) {
-        if (this.f27392m == null) {
+        if (this.f26621m == null) {
             UniSdkUtils.e("UniSDK Base", "OnControllerListener not set");
         } else if (getPropInt(ConstProp.CONTROLLER_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.18
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onStateEvent, current thread="), "UniSDK Base");
-                    SdkBase.this.f27392m.onStateEvent(padEvent);
+                    e.u(new StringBuilder("onStateEvent, current thread="), "UniSDK Base");
+                    SdkBase.this.f26621m.onStateEvent(padEvent);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.19
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onStateEvent, current thread="), "UniSDK Base");
-                    SdkBase.this.f27392m.onStateEvent(padEvent);
+                    e.u(new StringBuilder("onStateEvent, current thread="), "UniSDK Base");
+                    SdkBase.this.f26621m.onStateEvent(padEvent);
                 }
             });
         }
@@ -3927,17 +3926,17 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public void openExitViewFailed() {
-        if (this.f27388g == null) {
+        if (this.f26617g == null) {
             UniSdkUtils.e("UniSDK Base", "exitViewListener not set");
         } else if (getPropInt(ConstProp.EXIT_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.90
                 @Override // java.lang.Runnable
                 public final void run() {
-                    SdkBase.this.f27388g.onOpenExitViewFailed();
+                    SdkBase.this.f26617g.onOpenExitViewFailed();
                 }
             });
         } else {
-            this.f27388g.onOpenExitViewFailed();
+            this.f26617g.onOpenExitViewFailed();
         }
     }
 
@@ -3946,40 +3945,40 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     public void presentQRCodeScanner() {
     }
 
-    public void protocolFinish(final int i10) {
-        if (this.f27370B == null) {
+    public void protocolFinish(final int i7) {
+        if (this.f26599B == null) {
             UniSdkUtils.e("UniSDK Base", "OnProtocolFinishListener not set");
         } else if (getPropInt(ConstProp.PROTOCOL_FINISH_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.173
                 @Override // java.lang.Runnable
                 public final void run() {
-                    UniSdkUtils.i("UniSDK Base", "runOnGLThread, protocolFinish: code=" + i10 + ", current thread=" + Thread.currentThread().getId());
-                    SdkBase.this.f27370B.onProtocolFinish(i10);
+                    UniSdkUtils.i("UniSDK Base", "runOnGLThread, protocolFinish: code=" + i7 + ", current thread=" + Thread.currentThread().getId());
+                    SdkBase.this.f26599B.onProtocolFinish(i7);
                 }
             });
         } else {
-            c0.s(H.b.l(i10, "runOnUIThread, protocolFinish: code=", ", current thread="), "UniSDK Base");
-            this.f27370B.onProtocolFinish(i10);
+            e.u(H.b.l(i7, "runOnUIThread, protocolFinish: code=", ", current thread="), "UniSDK Base");
+            this.f26599B.onProtocolFinish(i7);
         }
     }
 
     public void queryAvailablesInviteesFinished(final List<AccountInfo> list) {
-        if (this.f27389h == null) {
+        if (this.f26618h == null) {
             UniSdkUtils.e("UniSDK Base", "QueryFriendListener not set");
         } else if (getPropInt(ConstProp.FRIEND_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.121
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onQueryAvailablesInviteesFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onQueryAvailablesInviteesFinished(list);
+                    e.u(new StringBuilder("onQueryAvailablesInviteesFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onQueryAvailablesInviteesFinished(list);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.122
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onQueryAvailablesInviteesFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onQueryAvailablesInviteesFinished(list);
+                    e.u(new StringBuilder("onQueryAvailablesInviteesFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onQueryAvailablesInviteesFinished(list);
                 }
             });
         }
@@ -4003,20 +4002,20 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                             try {
                                 if (TextUtils.isEmpty(str2)) {
                                     SdkBase sdkBase = SdkBase.this;
-                                    sdkBase.f27369A = sharedPreferences.getString("CMCC_PAYTYPE", sdkBase.f27369A);
+                                    sdkBase.f26598A = sharedPreferences.getString("CMCC_PAYTYPE", sdkBase.f26598A);
                                 } else {
                                     JSONObject jSONObject = new JSONObject(str2);
                                     if ("S_OK".equals(jSONObject.getString("code"))) {
-                                        SdkBase.this.f27369A = jSONObject.getString("data");
+                                        SdkBase.this.f26598A = jSONObject.getString("data");
                                         SharedPreferences.Editor editorEdit = sharedPreferences.edit();
-                                        editorEdit.putString("CMCC_PAYTYPE", SdkBase.this.f27369A);
+                                        editorEdit.putString("CMCC_PAYTYPE", SdkBase.this.f26598A);
                                         editorEdit.commit();
                                     } else {
                                         SdkBase sdkBase2 = SdkBase.this;
-                                        sdkBase2.f27369A = sharedPreferences.getString("CMCC_PAYTYPE", sdkBase2.f27369A);
+                                        sdkBase2.f26598A = sharedPreferences.getString("CMCC_PAYTYPE", sdkBase2.f26598A);
                                     }
                                 }
-                                UniSdkUtils.d("UniSDK Base", "cmcc_paytype:" + SdkBase.this.f27369A);
+                                UniSdkUtils.d("UniSDK Base", "cmcc_paytype:" + SdkBase.this.f26598A);
                             } catch (JSONException e5) {
                                 e5.printStackTrace();
                                 UniSdkUtils.e("UniSDK Base", "queryCmccPaytype parse json error");
@@ -4026,96 +4025,96 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                 } else {
                     UniSdkUtils.e("UniSDK Base", "CMCC_PAYTYPE_URL is null");
                     SdkBase sdkBase = SdkBase.this;
-                    sdkBase.f27369A = sharedPreferences.getString("CMCC_PAYTYPE", sdkBase.f27369A);
-                    UniSdkUtils.d("UniSDK Base", "cmcc_paytype:" + SdkBase.this.f27369A);
+                    sdkBase.f26598A = sharedPreferences.getString("CMCC_PAYTYPE", sdkBase.f26598A);
+                    UniSdkUtils.d("UniSDK Base", "cmcc_paytype:" + SdkBase.this.f26598A);
                 }
             }
         });
     }
 
     public void queryFriendListFinished(final List<AccountInfo> list) {
-        if (this.f27389h == null) {
+        if (this.f26618h == null) {
             UniSdkUtils.e("UniSDK Base", "QueryFriendListener not set");
         } else if (getPropInt(ConstProp.FRIEND_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.118
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onQueryFriendListFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onQueryFriendListFinished(list);
+                    e.u(new StringBuilder("onQueryFriendListFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onQueryFriendListFinished(list);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.119
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onQueryFriendListFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onQueryFriendListFinished(list);
+                    e.u(new StringBuilder("onQueryFriendListFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onQueryFriendListFinished(list);
                 }
             });
         }
     }
 
     public void queryFriendListInGameFinished(final List<AccountInfo> list) {
-        if (this.f27389h == null) {
+        if (this.f26618h == null) {
             UniSdkUtils.e("UniSDK Base", "QueryFriendListener not set");
         } else if (getPropInt(ConstProp.FRIEND_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.116
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onQueryFriendListInGameFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onQueryFriendListInGameFinished(list);
+                    e.u(new StringBuilder("onQueryFriendListInGameFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onQueryFriendListInGameFinished(list);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.117
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onQueryFriendListInGameFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onQueryFriendListInGameFinished(list);
+                    e.u(new StringBuilder("onQueryFriendListInGameFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onQueryFriendListInGameFinished(list);
                 }
             });
         }
     }
 
     public void queryMyAccountFinished(final AccountInfo accountInfo) {
-        if (this.f27389h == null) {
+        if (this.f26618h == null) {
             UniSdkUtils.e("UniSDK Base", "QueryFriendListener not set");
         } else if (getPropInt(ConstProp.FRIEND_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.125
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onQueryMyAccountFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onQueryMyAccountFinished(accountInfo);
+                    e.u(new StringBuilder("onQueryMyAccountFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onQueryMyAccountFinished(accountInfo);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.126
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onQueryMyAccountFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27389h.onQueryMyAccountFinished(accountInfo);
+                    e.u(new StringBuilder("onQueryMyAccountFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26618h.onQueryMyAccountFinished(accountInfo);
                 }
             });
         }
     }
 
     public void queryRankFinished(final List<AccountInfo> list) {
-        if (this.f27390i == null) {
+        if (this.f26619i == null) {
             UniSdkUtils.e("UniSDK Base", "QueryRankListener not set");
         } else if (getPropInt(ConstProp.RANK_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.128
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("queryRankFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27390i.onQueryRankFinished(list);
+                    e.u(new StringBuilder("queryRankFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26619i.onQueryRankFinished(list);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.129
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("queryRankFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27390i.onQueryRankFinished(list);
+                    e.u(new StringBuilder("queryRankFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26619i.onQueryRankFinished(list);
                 }
             });
         }
@@ -4153,45 +4152,45 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         try {
             jSONObject.putOpt("step", "resetCommonProp");
         } catch (JSONException e5) {
-            c0.v(e5, new StringBuilder("extraJson:"), "UniSDK Base");
+            e.z(e5, new StringBuilder("extraJson:"), "UniSDK Base");
         }
         saveClientLog(null, jSONObject.toString());
     }
 
     public void resetFields() {
         this.hasInit = false;
-        this.f27401v = false;
+        this.f26630v = false;
         this.uiThreadId = 0L;
         this.myCtx = null;
         this.loginListener = null;
         this.orderListener = null;
         this.logoutListener = null;
-        this.f27385d = null;
-        this.f27386e = null;
-        this.f27388g = null;
-        this.f27392m = null;
-        this.f27389h = null;
+        this.f26614d = null;
+        this.f26615e = null;
+        this.f26617g = null;
+        this.f26621m = null;
+        this.f26618h = null;
         this.querySkuDetailsListener = null;
         this.k = null;
-        this.f27391l = null;
-        this.f27390i = null;
+        this.f26620l = null;
+        this.f26619i = null;
         this.j = null;
-        this.f27395p = null;
-        this.f27398s = null;
-        this.f27399t = null;
-        BlockingQueue<Runnable> blockingQueue = this.f27400u;
+        this.f26624p = null;
+        this.f26627s = null;
+        this.f26628t = null;
+        BlockingQueue<Runnable> blockingQueue = this.f26629u;
         if (blockingQueue != null) {
             blockingQueue.clear();
         }
-        Hashtable<String, String> hashtable = this.f27380N;
+        Hashtable<String, String> hashtable = this.f26609N;
         if (hashtable != null) {
             hashtable.clear();
         }
-        Hashtable<String, String> hashtable2 = this.f27381O;
+        Hashtable<String, String> hashtable2 = this.f26610O;
         if (hashtable2 != null) {
             hashtable2.clear();
         }
-        Map<String, String> map = this.f27402w;
+        Map<String, String> map = this.f26631w;
         if (map != null) {
             map.clear();
         }
@@ -4206,10 +4205,10 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public void runOnGLThread(Runnable runnable) {
-        if (this.f27401v) {
-            this.f27399t.queueEvent(runnable);
+        if (this.f26630v) {
+            this.f26628t.queueEvent(runnable);
         } else {
-            this.f27400u.add(runnable);
+            this.f26629u.add(runnable);
         }
     }
 
@@ -4358,7 +4357,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             return;
         }
         String string = StrUtil.mapToJson(map).toString();
-        c0.r(string, "saveLogToJF, strJson=", "UniSDK Base");
+        e.r(string, "saveLogToJF, strJson=", "UniSDK Base");
         try {
             String strEncodeToString = Base64.encodeToString(Crypto.aesEncrypt(string.getBytes(Base64Coder.CHARSET_UTF8), Base64.encodeToString(propStr.getBytes(Base64Coder.CHARSET_UTF8), 0)), 0);
             TreeMap treeMap = new TreeMap();
@@ -4465,83 +4464,83 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         }
     }
 
-    public void sdkCheckRealNameDone(int i10) {
-        i.a(this, this.z, i10);
+    public void sdkCheckRealNameDone(int i7) {
+        i.a(this, this.z, i7);
     }
 
-    public boolean sdkOnKeyDown(int i10, KeyEvent keyEvent) {
+    public boolean sdkOnKeyDown(int i7, KeyEvent keyEvent) {
         return false;
     }
 
     public void selectChannelOptionFinished(final boolean z) {
-        if (this.f27394o == null) {
+        if (this.f26623o == null) {
             UniSdkUtils.e("UniSDK Base", "connectListener not set");
         } else if (getPropInt(ConstProp.PUSH_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.162
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onDisConnectToChannelFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27394o.onSelectChannelOptionFinished(z);
+                    e.u(new StringBuilder("onDisConnectToChannelFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26623o.onSelectChannelOptionFinished(z);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.163
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onDisConnectToChannelFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27394o.onSelectChannelOptionFinished(z);
+                    e.u(new StringBuilder("onDisConnectToChannelFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26623o.onSelectChannelOptionFinished(z);
                 }
             });
         }
     }
 
-    public void sendLocalNotificationFinished(final int i10) {
-        if (this.f27391l == null) {
+    public void sendLocalNotificationFinished(final int i7) {
+        if (this.f26620l == null) {
             UniSdkUtils.e("UniSDK Base", "pushListener not set");
         } else if (getPropInt(ConstProp.PUSH_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.151
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onSendLocalNotificationFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27391l.onSendLocalNotificationFinished(i10);
+                    e.u(new StringBuilder("onSendLocalNotificationFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26620l.onSendLocalNotificationFinished(i7);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.152
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onSendLocalNotificationFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27391l.onSendLocalNotificationFinished(i10);
+                    e.u(new StringBuilder("onSendLocalNotificationFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26620l.onSendLocalNotificationFinished(i7);
                 }
             });
         }
     }
 
     public void sendPushNotificationFinished(final boolean z) {
-        if (this.f27391l == null) {
+        if (this.f26620l == null) {
             UniSdkUtils.e("UniSDK Base", "pushListener not set");
         } else if (getPropInt(ConstProp.PUSH_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.149
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onSendPushNotificationFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27391l.onSendPushNotificationFinished(z);
+                    e.u(new StringBuilder("onSendPushNotificationFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26620l.onSendPushNotificationFinished(z);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.150
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onSendPushNotificationFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27391l.onSendPushNotificationFinished(z);
+                    e.u(new StringBuilder("onSendPushNotificationFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26620l.onSendPushNotificationFinished(z);
                 }
             });
         }
     }
 
     public void setBackSauthLoginJson(String str) {
-        int i10;
-        c0.r(str, "loginJsonB64 = ", "UniSDK Base");
+        int i7;
+        e.r(str, "loginJsonB64 = ", "UniSDK Base");
         try {
             try {
                 if (TextUtils.isEmpty(str)) {
@@ -4592,18 +4591,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                     String strOptString9 = jSONObjectOptJSONObject.optString("realname_status");
                     String strOptString10 = jSONObjectOptJSONObject.optString("is_adult");
                     if (!"1".equals(strOptString9)) {
-                        i10 = "0".equals(strOptString9) ? 0 : -99;
+                        i7 = "0".equals(strOptString9) ? 0 : -99;
                     } else if ("0".equals(strOptString10)) {
-                        i10 = 1;
+                        i7 = 1;
                     } else {
-                        i10 = "1".equals(strOptString10) ? 2 : 3;
+                        i7 = "1".equals(strOptString10) ? 2 : 3;
                     }
-                    if (i10 >= 0) {
-                        SdkMgr.getInst().setPropInt(ConstProp.REAL_NAME_VERIFIED, i10);
+                    if (i7 >= 0) {
+                        SdkMgr.getInst().setPropInt(ConstProp.REAL_NAME_VERIFIED, i7);
                         JSONObject jSONObject2 = new JSONObject();
                         try {
                             jSONObject2.put("methodId", "getRealnameStatus");
-                            jSONObject2.put("status", i10);
+                            jSONObject2.put("status", i7);
                             extendFuncCall(jSONObject2.toString());
                         } catch (JSONException e5) {
                             e5.printStackTrace();
@@ -4642,57 +4641,57 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setCodeScannerListener(OnCodeScannerListener onCodeScannerListener, int i10) {
+    public void setCodeScannerListener(OnCodeScannerListener onCodeScannerListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.sdkInstMap.get(it.next()).setCodeScannerListener(onCodeScannerListener, i10);
+            this.sdkInstMap.get(it.next()).setCodeScannerListener(onCodeScannerListener, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setCodeScannerListener(onCodeScannerListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setCodeScannerListener(onCodeScannerListener, i7);
         }
-        this.f27396q = onCodeScannerListener;
-        setPropInt(ConstProp.CODESCANNER_CALLER_THREAD, i10);
+        this.f26625q = onCodeScannerListener;
+        setPropInt(ConstProp.CODESCANNER_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setConnectListener(OnConnectListener onConnectListener, int i10) {
+    public void setConnectListener(OnConnectListener onConnectListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
             SdkBase sdkBase = this.sdkInstMap.get(it.next());
-            sdkBase.setConnectListener(onConnectListener, i10);
-            sdkBase.setPropInt(ConstProp.PUSH_CALLER_THREAD, i10);
+            sdkBase.setConnectListener(onConnectListener, i7);
+            sdkBase.setPropInt(ConstProp.PUSH_CALLER_THREAD, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setConnectListener(onConnectListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setConnectListener(onConnectListener, i7);
         }
-        this.f27394o = onConnectListener;
-        setPropInt(ConstProp.PUSH_CALLER_THREAD, i10);
+        this.f26623o = onConnectListener;
+        setPropInt(ConstProp.PUSH_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setContinueListener(OnContinueListener onContinueListener, int i10) {
+    public void setContinueListener(OnContinueListener onContinueListener, int i7) {
         Iterator<String> it = this.loginSdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.loginSdkInstMap.get(it.next()).setContinueListener(onContinueListener, i10);
+            this.loginSdkInstMap.get(it.next()).setContinueListener(onContinueListener, i7);
         }
-        this.f27386e = onContinueListener;
-        setPropInt(ConstProp.CONTINUE_CALLER_THREAD, i10);
+        this.f26615e = onContinueListener;
+        setPropInt(ConstProp.CONTINUE_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setControllerListener(OnControllerListener onControllerListener, int i10) {
+    public void setControllerListener(OnControllerListener onControllerListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.sdkInstMap.get(it.next()).setControllerListener(onControllerListener, i10);
+            this.sdkInstMap.get(it.next()).setControllerListener(onControllerListener, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setControllerListener(onControllerListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setControllerListener(onControllerListener, i7);
         }
-        this.f27392m = onControllerListener;
-        setPropInt(ConstProp.CONTROLLER_CALLER_THREAD, i10);
+        this.f26621m = onControllerListener;
+        setPropInt(ConstProp.CONTROLLER_CALLER_THREAD, i7);
     }
 
     /* JADX WARN: Unreachable blocks removed: 1, instructions: 2 */
@@ -4745,31 +4744,31 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         */
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setExitListener(OnExitListener onExitListener, int i10) {
+    public void setExitListener(OnExitListener onExitListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.sdkInstMap.get(it.next()).setExitListener(onExitListener, i10);
+            this.sdkInstMap.get(it.next()).setExitListener(onExitListener, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setExitListener(onExitListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setExitListener(onExitListener, i7);
         }
-        this.f27388g = onExitListener;
-        setPropInt(ConstProp.EXIT_CALLER_THREAD, i10);
+        this.f26617g = onExitListener;
+        setPropInt(ConstProp.EXIT_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setExtendFuncListener(OnExtendFuncListener onExtendFuncListener, int i10) {
+    public void setExtendFuncListener(OnExtendFuncListener onExtendFuncListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.sdkInstMap.get(it.next()).setExtendFuncListener(onExtendFuncListener, i10);
+            this.sdkInstMap.get(it.next()).setExtendFuncListener(onExtendFuncListener, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setExtendFuncListener(onExtendFuncListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setExtendFuncListener(onExtendFuncListener, i7);
         }
-        this.f27398s = onExtendFuncListener;
-        setPropInt(ConstProp.EXTEND_FUNC_CALLER_THREAD, i10);
+        this.f26627s = onExtendFuncListener;
+        setPropInt(ConstProp.EXTEND_FUNC_CALLER_THREAD, i7);
     }
 
     public void setFeature(String str, boolean z) {
@@ -4786,31 +4785,31 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         while (it2.hasNext()) {
             this.loginSdkInstMap.get(it2.next()).setGlView(gLSurfaceView);
         }
-        this.f27399t = gLSurfaceView;
+        this.f26628t = gLSurfaceView;
         gLSurfaceView.getHolder().addCallback(this);
     }
 
     public void setJFPayMap(String str, String str2, boolean z) {
-        this.f27404y.put(str, str2);
+        this.f26633y.put(str, str2);
     }
 
     public void setJFSauth(String str, String str2, boolean z) {
         this.z.put(str, str2);
     }
 
-    public void setLeaveSdkListener(OnLeaveSdkListener onLeaveSdkListener, int i10) {
+    public void setLeaveSdkListener(OnLeaveSdkListener onLeaveSdkListener, int i7) {
         Iterator<String> it = this.loginSdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.loginSdkInstMap.get(it.next()).setLeaveSdkListener(onLeaveSdkListener, i10);
+            this.loginSdkInstMap.get(it.next()).setLeaveSdkListener(onLeaveSdkListener, i7);
         }
-        this.f27385d = onLeaveSdkListener;
-        setPropInt(ConstProp.LEAVE_SDK_CALLER_THREAD, i10);
+        this.f26614d = onLeaveSdkListener;
+        setPropInt(ConstProp.LEAVE_SDK_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setLoginListener(OnLoginDoneListener onLoginDoneListener, int i10) {
+    public void setLoginListener(OnLoginDoneListener onLoginDoneListener, int i7) {
         this.loginListener = onLoginDoneListener;
-        setPropInt(ConstProp.LOGIN_CALLER_THREAD, i10);
+        setPropInt(ConstProp.LOGIN_CALLER_THREAD, i7);
     }
 
     public void setLoginSauthInfo() {
@@ -4821,43 +4820,43 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         setPropStr(ConstProp.SAUTH_JSON, getJFSauthJson());
     }
 
-    public void setLoginStat(int i10) {
-        setPropInt(ConstProp.LOGIN_STAT, i10);
+    public void setLoginStat(int i7) {
+        setPropInt(ConstProp.LOGIN_STAT, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setLogoutListener(OnLogoutDoneListener onLogoutDoneListener, int i10) {
+    public void setLogoutListener(OnLogoutDoneListener onLogoutDoneListener, int i7) {
         Iterator<String> it = this.loginSdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.loginSdkInstMap.get(it.next()).setLogoutListener(onLogoutDoneListener, i10);
+            this.loginSdkInstMap.get(it.next()).setLogoutListener(onLogoutDoneListener, i7);
         }
         this.logoutListener = onLogoutDoneListener;
-        setPropInt(ConstProp.LOGOUT_CALLER_THREAD, i10);
+        setPropInt(ConstProp.LOGOUT_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setOnProtocolFinishListener(OnProtocolFinishListener onProtocolFinishListener, int i10) {
-        this.f27370B = onProtocolFinishListener;
-        setPropInt(ConstProp.PROTOCOL_FINISH_CALLER_THREAD, i10);
+    public void setOnProtocolFinishListener(OnProtocolFinishListener onProtocolFinishListener, int i7) {
+        this.f26599B = onProtocolFinishListener;
+        setPropInt(ConstProp.PROTOCOL_FINISH_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setOrderListener(OnOrderCheckListener onOrderCheckListener, int i10) {
+    public void setOrderListener(OnOrderCheckListener onOrderCheckListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.sdkInstMap.get(it.next()).setOrderListener(onOrderCheckListener, i10);
+            this.sdkInstMap.get(it.next()).setOrderListener(onOrderCheckListener, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setOrderListener(onOrderCheckListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setOrderListener(onOrderCheckListener, i7);
         }
         this.orderListener = onOrderCheckListener;
-        setPropInt(ConstProp.ORDER_CALLER_THREAD, i10);
+        setPropInt(ConstProp.ORDER_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setPropInt(String str, int i10) {
-        setPropStr(str, Integer.toString(i10));
+    public void setPropInt(String str, int i7) {
+        setPropStr(str, Integer.toString(i7));
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
@@ -4865,16 +4864,16 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         String strB = b(str);
         UniSdkUtils.d("UniSDK Base", "key:" + strB + ",val:" + str2);
         if (str2 == null) {
-            this.f27380N.remove(strB);
+            this.f26609N.remove(strB);
         } else {
             if (ConstProp.FULL_UID.equals(strB)) {
                 setPropStr(ConstProp.UID, str2.substring(0, str2.lastIndexOf("@")));
             } else if ("ENABLE_FAKE_ABOUT_ID".equals(strB)) {
                 ModulesManager.getInst().extendFunc(ConstProp.UNISDKBASE, "deviceInfo", "{\"methodId\":\"setFake\",\"isFake\":" + "1".equals(str2) + "}");
             }
-            this.f27380N.put(strB, str2);
+            this.f26609N.put(strB, str2);
             if (!"".equals(str2) && ConstProp.UID.equals(strB)) {
-                this.f27380N.put(ConstProp.GAS3_UID, str2);
+                this.f26609N.put(ConstProp.GAS3_UID, str2);
             }
             if (ConstProp.UNISDK_LOGIN_JSON.equals(strB)) {
                 try {
@@ -4906,146 +4905,146 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                     jSONObject.putOpt(strB, str2);
                 }
             } catch (JSONException e11) {
-                c0.v(e11, new StringBuilder("extraJson:"), "UniSDK Base");
+                e.z(e11, new StringBuilder("extraJson:"), "UniSDK Base");
             }
             saveClientLog(null, jSONObject.toString());
         }
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setPushListener(OnPushListener onPushListener, int i10) {
+    public void setPushListener(OnPushListener onPushListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
             SdkBase sdkBase = this.sdkInstMap.get(it.next());
-            sdkBase.setPushListener(onPushListener, i10);
-            sdkBase.setPropInt(ConstProp.PUSH_CALLER_THREAD, i10);
+            sdkBase.setPushListener(onPushListener, i7);
+            sdkBase.setPropInt(ConstProp.PUSH_CALLER_THREAD, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setPushListener(onPushListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setPushListener(onPushListener, i7);
         }
-        this.f27391l = onPushListener;
-        setPropInt(ConstProp.PUSH_CALLER_THREAD, i10);
+        this.f26620l = onPushListener;
+        setPropInt(ConstProp.PUSH_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setQRCodeListener(OnQRCodeListener onQRCodeListener, int i10) {
+    public void setQRCodeListener(OnQRCodeListener onQRCodeListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.sdkInstMap.get(it.next()).setQRCodeListener(onQRCodeListener, i10);
+            this.sdkInstMap.get(it.next()).setQRCodeListener(onQRCodeListener, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setQRCodeListener(onQRCodeListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setQRCodeListener(onQRCodeListener, i7);
         }
-        this.f27397r = onQRCodeListener;
-        setPropInt(ConstProp.QRCODE_CALLER_THREAD, i10);
+        this.f26626r = onQRCodeListener;
+        setPropInt(ConstProp.QRCODE_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setQueryFriendListener(QueryFriendListener queryFriendListener, int i10) {
+    public void setQueryFriendListener(QueryFriendListener queryFriendListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.sdkInstMap.get(it.next()).setQueryFriendListener(queryFriendListener, i10);
+            this.sdkInstMap.get(it.next()).setQueryFriendListener(queryFriendListener, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setQueryFriendListener(queryFriendListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setQueryFriendListener(queryFriendListener, i7);
         }
-        this.f27389h = queryFriendListener;
-        setPropInt(ConstProp.FRIEND_CALLER_THREAD, i10);
+        this.f26618h = queryFriendListener;
+        setPropInt(ConstProp.FRIEND_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setQueryRankListener(QueryRankListener queryRankListener, int i10) {
+    public void setQueryRankListener(QueryRankListener queryRankListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.sdkInstMap.get(it.next()).setQueryRankListener(queryRankListener, i10);
+            this.sdkInstMap.get(it.next()).setQueryRankListener(queryRankListener, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setQueryRankListener(queryRankListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setQueryRankListener(queryRankListener, i7);
         }
-        this.f27390i = queryRankListener;
-        setPropInt(ConstProp.RANK_CALLER_THREAD, i10);
+        this.f26619i = queryRankListener;
+        setPropInt(ConstProp.RANK_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setQuerySkuDetailsListener(OnQuerySkuDetailsListener onQuerySkuDetailsListener, int i10) {
+    public void setQuerySkuDetailsListener(OnQuerySkuDetailsListener onQuerySkuDetailsListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.sdkInstMap.get(it.next()).setQuerySkuDetailsListener(onQuerySkuDetailsListener, i10);
+            this.sdkInstMap.get(it.next()).setQuerySkuDetailsListener(onQuerySkuDetailsListener, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setQuerySkuDetailsListener(onQuerySkuDetailsListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setQuerySkuDetailsListener(onQuerySkuDetailsListener, i7);
         }
         this.querySkuDetailsListener = onQuerySkuDetailsListener;
-        setPropInt(ConstProp.QUERYSKUDETAILS_CALLER_THREAD, i10);
+        setPropInt(ConstProp.QUERYSKUDETAILS_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setQuestListener(OnQuestListener onQuestListener, int i10) {
+    public void setQuestListener(OnQuestListener onQuestListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.sdkInstMap.get(it.next()).setQuestListener(onQuestListener, i10);
+            this.sdkInstMap.get(it.next()).setQuestListener(onQuestListener, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setQuestListener(onQuestListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setQuestListener(onQuestListener, i7);
         }
         this.j = onQuestListener;
-        setPropInt(ConstProp.QUEST_CALLER_THREAD, i10);
+        setPropInt(ConstProp.QUEST_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setReceiveMsgListener(OnReceiveMsgListener onReceiveMsgListener, int i10) {
+    public void setReceiveMsgListener(OnReceiveMsgListener onReceiveMsgListener, int i7) {
         Iterator<String> it = this.loginSdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.loginSdkInstMap.get(it.next()).setReceiveMsgListener(onReceiveMsgListener, i10);
+            this.loginSdkInstMap.get(it.next()).setReceiveMsgListener(onReceiveMsgListener, i7);
         }
-        this.f27387f = onReceiveMsgListener;
-        setPropInt(ConstProp.CONTINUE_CALLER_THREAD, i10);
+        this.f26616f = onReceiveMsgListener;
+        setPropInt(ConstProp.CONTINUE_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setShareListener(OnShareListener onShareListener, int i10) {
+    public void setShareListener(OnShareListener onShareListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.sdkInstMap.get(it.next()).setShareListener(onShareListener, i10);
+            this.sdkInstMap.get(it.next()).setShareListener(onShareListener, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setShareListener(onShareListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setShareListener(onShareListener, i7);
         }
         this.k = onShareListener;
-        setPropInt(ConstProp.SHARE_CALLER_THREAD, i10);
+        setPropInt(ConstProp.SHARE_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setShowViewListener(OnShowViewListener onShowViewListener, int i10) {
+    public void setShowViewListener(OnShowViewListener onShowViewListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
             SdkBase sdkBase = this.sdkInstMap.get(it.next());
-            sdkBase.setShowViewListener(onShowViewListener, i10);
-            sdkBase.setPropInt(ConstProp.SHOW_VIEW_THREAD, i10);
+            sdkBase.setShowViewListener(onShowViewListener, i7);
+            sdkBase.setPropInt(ConstProp.SHOW_VIEW_THREAD, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setShowViewListener(onShowViewListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setShowViewListener(onShowViewListener, i7);
         }
-        this.f27393n = onShowViewListener;
-        setPropInt(ConstProp.SHOW_VIEW_THREAD, i10);
+        this.f26622n = onShowViewListener;
+        setPropInt(ConstProp.SHOW_VIEW_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setStartupListener(OnStartupListener onStartupListener, int i10) {
+    public void setStartupListener(OnStartupListener onStartupListener, int i7) {
         Iterator<String> it = this.loginSdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.loginSdkInstMap.get(it.next()).setStartupListener(onStartupListener, i10);
+            this.loginSdkInstMap.get(it.next()).setStartupListener(onStartupListener, i7);
         }
-        this.f27382a = onStartupListener;
-        setPropInt(ConstProp.LOGIN_CALLER_THREAD, i10);
+        this.f26611a = onStartupListener;
+        setPropInt(ConstProp.LOGIN_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
@@ -5054,67 +5053,67 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public void setUserPushFinished(final boolean z) {
-        if (this.f27391l == null) {
+        if (this.f26620l == null) {
             UniSdkUtils.e("UniSDK Base", "pushListener not set");
         } else if (getPropInt(ConstProp.SHOW_VIEW_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.166
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onSetUserPushFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27391l.onSetUserPushFinished(z);
+                    e.u(new StringBuilder("onSetUserPushFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26620l.onSetUserPushFinished(z);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.167
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("onSetUserPushFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27391l.onSetUserPushFinished(z);
+                    e.u(new StringBuilder("onSetUserPushFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26620l.onSetUserPushFinished(z);
                 }
             });
         }
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setVerifyListener(OnVerifyListener onVerifyListener, int i10) {
+    public void setVerifyListener(OnVerifyListener onVerifyListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.sdkInstMap.get(it.next()).setVerifyListener(onVerifyListener, i10);
+            this.sdkInstMap.get(it.next()).setVerifyListener(onVerifyListener, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setVerifyListener(onVerifyListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setVerifyListener(onVerifyListener, i7);
         }
-        this.f27395p = onVerifyListener;
-        setPropInt(ConstProp.VERIFY_CALLER_THREAD, i10);
+        this.f26624p = onVerifyListener;
+        setPropInt(ConstProp.VERIFY_CALLER_THREAD, i7);
     }
 
-    public void setWebLoginByCodeScannerListener(OnLoginDoneListener onLoginDoneListener, int i10) {
+    public void setWebLoginByCodeScannerListener(OnLoginDoneListener onLoginDoneListener, int i7) {
         Iterator<String> it = this.loginSdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.loginSdkInstMap.get(it.next()).setWebLoginByCodeScannerListener(onLoginDoneListener, i10);
+            this.loginSdkInstMap.get(it.next()).setWebLoginByCodeScannerListener(onLoginDoneListener, i7);
         }
-        this.f27383b = onLoginDoneListener;
-        setPropInt(ConstProp.WEB_LOGIN_CALLER_THREAD, i10);
+        this.f26612b = onLoginDoneListener;
+        setPropInt(ConstProp.WEB_LOGIN_CALLER_THREAD, i7);
     }
 
-    public void setWebOrderByCodeScannerListener(OnOrderCheckListener onOrderCheckListener, int i10) {
+    public void setWebOrderByCodeScannerListener(OnOrderCheckListener onOrderCheckListener, int i7) {
         Iterator<String> it = this.sdkInstMap.keySet().iterator();
         while (it.hasNext()) {
-            this.sdkInstMap.get(it.next()).setWebOrderByCodeScannerListener(onOrderCheckListener, i10);
+            this.sdkInstMap.get(it.next()).setWebOrderByCodeScannerListener(onOrderCheckListener, i7);
         }
         Iterator<String> it2 = this.loginSdkInstMap.keySet().iterator();
         while (it2.hasNext()) {
-            this.loginSdkInstMap.get(it2.next()).setWebOrderByCodeScannerListener(onOrderCheckListener, i10);
+            this.loginSdkInstMap.get(it2.next()).setWebOrderByCodeScannerListener(onOrderCheckListener, i7);
         }
-        this.f27384c = onOrderCheckListener;
-        setPropInt(ConstProp.ORDER_CALLER_THREAD, i10);
+        this.f26613c = onOrderCheckListener;
+        setPropInt(ConstProp.ORDER_CALLER_THREAD, i7);
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void setWebViewListener(OnWebViewListener onWebViewListener, int i10) {
+    public void setWebViewListener(OnWebViewListener onWebViewListener, int i7) {
         WebViewProxy.getInstance().setWebViewListener(onWebViewListener);
-        setPropInt(ConstProp.WEBVIEW_CALLER_THREAD, i10);
+        setPropInt(ConstProp.WEBVIEW_CALLER_THREAD, i7);
     }
 
     public void shareFinished(final boolean z) {
@@ -5124,7 +5123,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.147
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("shareFinished, current thread="), "UniSDK Base");
+                    e.u(new StringBuilder("shareFinished, current thread="), "UniSDK Base");
                     SdkBase.this.k.onShareFinished(z);
                 }
             });
@@ -5132,7 +5131,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.148
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("shareFinished, current thread="), "UniSDK Base");
+                    e.u(new StringBuilder("shareFinished, current thread="), "UniSDK Base");
                     SdkBase.this.k.onShareFinished(z);
                 }
             });
@@ -5144,24 +5143,24 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public void showViewFinished(final String str) {
-        if (this.f27393n == null) {
+        if (this.f26622n == null) {
             UniSdkUtils.e("UniSDK Base", "showViewListener not set");
         } else if (getPropInt(ConstProp.SHOW_VIEW_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.164
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("showViewFinished, current thread="), "UniSDK Base");
+                    e.u(new StringBuilder("showViewFinished, current thread="), "UniSDK Base");
                     if ("onRewarded()".equals(str)) {
-                        SdkBase.this.f27393n.onRewarded();
+                        SdkBase.this.f26622n.onRewarded();
                     }
                     if ("onOpened()".equals(str)) {
-                        SdkBase.this.f27393n.onOpened();
+                        SdkBase.this.f26622n.onOpened();
                     }
                     if ("onFailed()".equals(str)) {
-                        SdkBase.this.f27393n.onFailed();
+                        SdkBase.this.f26622n.onFailed();
                     }
                     if ("onClosed()".equals(str)) {
-                        SdkBase.this.f27393n.onClosed();
+                        SdkBase.this.f26622n.onClosed();
                     }
                 }
             });
@@ -5169,18 +5168,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.165
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("showViewListener, current thread="), "UniSDK Base");
+                    e.u(new StringBuilder("showViewListener, current thread="), "UniSDK Base");
                     if ("onRewarded()".equals(str)) {
-                        SdkBase.this.f27393n.onRewarded();
+                        SdkBase.this.f26622n.onRewarded();
                     }
                     if ("onOpened()".equals(str)) {
-                        SdkBase.this.f27393n.onOpened();
+                        SdkBase.this.f26622n.onOpened();
                     }
                     if ("onFailed()".equals(str)) {
-                        SdkBase.this.f27393n.onFailed();
+                        SdkBase.this.f26622n.onFailed();
                     }
                     if ("onClosed()".equals(str)) {
-                        SdkBase.this.f27393n.onClosed();
+                        SdkBase.this.f26622n.onClosed();
                     }
                 }
             });
@@ -5192,82 +5191,82 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     public void startupDone() {
-        if (this.f27382a == null) {
+        if (this.f26611a == null) {
             UniSdkUtils.e("UniSDK Base", "startupListener not set");
         } else if (getPropInt(ConstProp.CONTINUE_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.91
                 @Override // java.lang.Runnable
                 public final void run() {
-                    SdkBase.this.f27382a.startupDone();
+                    SdkBase.this.f26611a.startupDone();
                 }
             });
         } else {
-            this.f27382a.startupDone();
+            this.f26611a.startupDone();
         }
     }
 
     @Override // android.view.SurfaceHolder.Callback
-    public void surfaceChanged(SurfaceHolder surfaceHolder, int i10, int i11, int i12) {
-        if (this.f27401v) {
-            Iterator<Runnable> it = this.f27400u.iterator();
+    public void surfaceChanged(SurfaceHolder surfaceHolder, int i7, int i10, int i11) {
+        if (this.f26630v) {
+            Iterator<Runnable> it = this.f26629u.iterator();
             while (it.hasNext()) {
-                this.f27399t.queueEvent(it.next());
+                this.f26628t.queueEvent(it.next());
             }
-            this.f27400u.clear();
+            this.f26629u.clear();
         }
     }
 
     @Override // android.view.SurfaceHolder.Callback
     public void surfaceCreated(SurfaceHolder surfaceHolder) {
-        this.f27401v = true;
+        this.f26630v = true;
     }
 
     @Override // android.view.SurfaceHolder.Callback
     public void surfaceDestroyed(SurfaceHolder surfaceHolder) {
-        this.f27401v = false;
+        this.f26630v = false;
     }
 
     public abstract void upLoadUserInfo();
 
     public void updateAchievementFinished(final boolean z) {
-        if (this.f27390i == null) {
+        if (this.f26619i == null) {
             UniSdkUtils.e("UniSDK Base", "QueryRankListener not set");
         } else if (getPropInt(ConstProp.RANK_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.133
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("updateAchievementFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27390i.onUpdateAchievement(z);
+                    e.u(new StringBuilder("updateAchievementFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26619i.onUpdateAchievement(z);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.134
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("updateAchievementFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27390i.onUpdateAchievement(z);
+                    e.u(new StringBuilder("updateAchievementFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26619i.onUpdateAchievement(z);
                 }
             });
         }
     }
 
     public void updateRankFinished(final boolean z) {
-        if (this.f27390i == null) {
+        if (this.f26619i == null) {
             UniSdkUtils.e("UniSDK Base", "QueryRankListener not set");
         } else if (getPropInt(ConstProp.RANK_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.131
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("updateRankFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27390i.onUpdateRankFinished(z);
+                    e.u(new StringBuilder("updateRankFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26619i.onUpdateRankFinished(z);
                 }
             });
         } else {
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.132
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("updateRankFinished, current thread="), "UniSDK Base");
-                    SdkBase.this.f27390i.onUpdateRankFinished(z);
+                    e.u(new StringBuilder("updateRankFinished, current thread="), "UniSDK Base");
+                    SdkBase.this.f26619i.onUpdateRankFinished(z);
                 }
             });
         }
@@ -5277,18 +5276,18 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         return 1 == getPropInt(ConstProp.ENABLE_CLIENT_CHECK_REALNAME, 0);
     }
 
-    public void verifyDone(final boolean z, final int i10, final String str) {
-        if (this.f27395p == null) {
+    public void verifyDone(final boolean z, final int i7, final String str) {
+        if (this.f26624p == null) {
             UniSdkUtils.e("UniSDK Base", "OnVerifyListener not set");
         } else if (getPropInt(ConstProp.VERIFY_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.69
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("verifyDone, current thread="), "UniSDK Base");
+                    e.u(new StringBuilder("verifyDone, current thread="), "UniSDK Base");
                     if (z) {
-                        SdkBase.this.f27395p.onSuccess(i10, str);
+                        SdkBase.this.f26624p.onSuccess(i7, str);
                     } else {
-                        SdkBase.this.f27395p.onFailure(i10, str);
+                        SdkBase.this.f26624p.onFailure(i7, str);
                     }
                 }
             });
@@ -5296,11 +5295,11 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.70
                 @Override // java.lang.Runnable
                 public final void run() {
-                    c0.s(new StringBuilder("verifyDone, current thread="), "UniSDK Base");
+                    e.u(new StringBuilder("verifyDone, current thread="), "UniSDK Base");
                     if (z) {
-                        SdkBase.this.f27395p.onSuccess(i10, str);
+                        SdkBase.this.f26624p.onSuccess(i7, str);
                     } else {
-                        SdkBase.this.f27395p.onFailure(i10, str);
+                        SdkBase.this.f26624p.onFailure(i7, str);
                     }
                 }
             });
@@ -5311,26 +5310,26 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         webLoginByCodeScannerDone(0);
     }
 
-    public void webLoginByCodeScannerDone(final int i10) {
-        this.f27373E = System.currentTimeMillis();
-        if (this.f27383b == null) {
+    public void webLoginByCodeScannerDone(final int i7) {
+        this.f26602E = System.currentTimeMillis();
+        if (this.f26612b == null) {
             UniSdkUtils.e("UniSDK Base", "OnWebLoginDoneListener not set");
             return;
         }
-        if (i10 == 0) {
+        if (i7 == 0) {
             SdkMgr.getInst().setPropStr(ConstProp.WEB_LOGIN_STATUS, "1");
         }
         if (getPropInt(ConstProp.WEB_LOGIN_CALLER_THREAD, 1) == 2) {
             runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.2
                 @Override // java.lang.Runnable
                 public final void run() {
-                    UniSdkUtils.i("UniSDK Base", "runOnGLThread, web loginDone: code=" + i10 + ", current thread=" + Thread.currentThread().getId());
-                    SdkBase.this.f27383b.loginDone(i10);
+                    UniSdkUtils.i("UniSDK Base", "runOnGLThread, web loginDone: code=" + i7 + ", current thread=" + Thread.currentThread().getId());
+                    SdkBase.this.f26612b.loginDone(i7);
                 }
             });
         } else {
-            c0.s(H.b.l(i10, "runOnUIThread, web loginDone: code=", ", current thread="), "UniSDK Base");
-            this.f27383b.loginDone(i10);
+            e.u(H.b.l(i7, "runOnUIThread, web loginDone: code=", ", current thread="), "UniSDK Base");
+            this.f26612b.loginDone(i7);
         }
     }
 
@@ -5410,10 +5409,10 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     private void e() {
-        if (this.f27377I) {
+        if (this.f26606I) {
             return;
         }
-        this.f27377I = true;
+        this.f26606I = true;
         synchronized (this.J) {
             try {
                 Iterator<String> it = this.J.iterator();
@@ -5434,7 +5433,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         try {
             jSONObject.put("project", "unisdk");
             jSONObject.put("source", "unisdk");
-            jSONObject.put(b.f25274b, "device_info");
+            jSONObject.put(b.f24507b, "device_info");
             jSONObject.put("device_model", UniSdkUtils.getMobileModel());
             jSONObject.put("udid", SdkMgr.getInst().getUdid());
             jSONObject.put("imei", UniSdkUtils.getMobileIMEI(this.myCtx));
@@ -5497,11 +5496,11 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             return;
         }
         if (TextUtils.isEmpty(SdkMgr.getInst().getPropStr(ConstProp.JF_GAMEID))) {
-            StrUtil.showAlertDialog((Activity) this.myCtx, "", "no JF_GAMEID \n" + f27368P);
+            StrUtil.showAlertDialog((Activity) this.myCtx, "", "no JF_GAMEID \n" + f26597P);
             return;
         }
         if (TextUtils.isEmpty(SdkMgr.getInst().getPropStr(ConstProp.JF_LOG_KEY))) {
-            StrUtil.showAlertDialog((Activity) this.myCtx, "", "no JF_LOG_KEY \n" + f27368P);
+            StrUtil.showAlertDialog((Activity) this.myCtx, "", "no JF_LOG_KEY \n" + f26597P);
         }
     }
 
@@ -5519,7 +5518,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         RealNameUpdate.b(this, realNameUpdateListener);
     }
 
-    public void createQRCode(String str, int i10, int i11, String str2, String str3) {
+    public void createQRCode(String str, int i7, int i10, String str2, String str3) {
     }
 
     public void doConfigVal(JSONObject jSONObject, String str, boolean z) {
@@ -5528,7 +5527,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             try {
                 strValidate = jSONObject.getString(str);
             } catch (JSONException unused) {
-                c0.r(str, "no tag:", "UniSDK Base");
+                e.r(str, "no tag:", "UniSDK Base");
                 strValidate = null;
             }
             if (strValidate == null || getPropStr(str) != null) {
@@ -5539,7 +5538,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                 strValidate = StrUtil.validate(strValidate);
             }
             if (ConstProp.APP_CHANNEL.equalsIgnoreCase(str)) {
-                this.f27380N.put(ConstProp.APP_CHANNEL, strValidate);
+                this.f26609N.put(ConstProp.APP_CHANNEL, strValidate);
             } else {
                 setPropStr(str, strValidate);
             }
@@ -5578,7 +5577,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         return sb2.toString();
     }
 
-    public void presentQRCodeScanner(String str, int i10) {
+    public void presentQRCodeScanner(String str, int i7) {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -5608,23 +5607,23 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void ntCreateQRCode(final String str, final int i10, final int i11, final String str2, final String str3) {
-        final long id2 = Thread.currentThread().getId();
+    public void ntCreateQRCode(final String str, final int i7, final int i10, final String str2, final String str3) {
+        final long id = Thread.currentThread().getId();
         ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.171
             @Override // java.lang.Runnable
             public final void run() {
-                UniSdkUtils.d("UniSDK Base", "cur thread:" + id2 + ",ui thread:" + Thread.currentThread().getId());
+                UniSdkUtils.d("UniSDK Base", "cur thread:" + id + ",ui thread:" + Thread.currentThread().getId());
                 Iterator<String> it = SdkBase.this.sdkInstMap.keySet().iterator();
                 while (it.hasNext()) {
-                    SdkBase.this.sdkInstMap.get(it.next()).createQRCode(str, i10, i11, str2, str3);
+                    SdkBase.this.sdkInstMap.get(it.next()).createQRCode(str, i7, i10, str2, str3);
                 }
-                SdkBase.this.createQRCode(str, i10, i11, str2, str3);
+                SdkBase.this.createQRCode(str, i7, i10, str2, str3);
             }
         });
     }
 
     @Override // com.netease.ntunisdk.base.GamerInterface
-    public void ntPresentQRCodeScanner(final String str, final int i10) {
+    public void ntPresentQRCodeScanner(final String str, final int i7) {
         if (d("ntPresentQRCodeScanner")) {
             return;
         }
@@ -5635,10 +5634,10 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                 while (it.hasNext()) {
                     SdkBase sdkBase = SdkBase.this.sdkInstMap.get(it.next());
                     sdkBase.presentQRCodeScanner();
-                    sdkBase.presentQRCodeScanner(str, i10);
+                    sdkBase.presentQRCodeScanner(str, i7);
                 }
                 SdkBase.this.presentQRCodeScanner();
-                SdkBase.this.presentQRCodeScanner(str, i10);
+                SdkBase.this.presentQRCodeScanner(str, i7);
             }
         });
     }
@@ -5663,8 +5662,8 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void b(final int i10) {
-        if (i10 == 0 || 13 == i10 || 130 == i10) {
+    public void b(final int i7) {
+        if (i7 == 0 || 13 == i7 || 130 == i7) {
             SdkMgr.getInst().setPropStr(ConstProp.UNISDK_LOGIN_ERR_MSG, "");
         }
         LoadingDialog.getInstance((Activity) this.myCtx).dismiss();
@@ -5673,13 +5672,13 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                 runOnGLThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.124
                     @Override // java.lang.Runnable
                     public final void run() {
-                        UniSdkUtils.i("UniSDK Base", "runOnGLThread, loginDone: code=" + i10 + ", current thread=" + Thread.currentThread().getId());
-                        SdkBase.this.loginListener.loginDone(i10);
+                        UniSdkUtils.i("UniSDK Base", "runOnGLThread, loginDone: code=" + i7 + ", current thread=" + Thread.currentThread().getId());
+                        SdkBase.this.loginListener.loginDone(i7);
                     }
                 });
             } else {
-                c0.s(H.b.l(i10, "runOnUIThread, loginDone: code=", ", current thread="), "UniSDK Base");
-                this.loginListener.loginDone(i10);
+                e.u(H.b.l(i7, "runOnUIThread, loginDone: code=", ", current thread="), "UniSDK Base");
+                this.loginListener.loginDone(i7);
             }
         } else {
             UniSdkUtils.e("UniSDK Base", "OnLoginDoneListener not set");
@@ -5690,14 +5689,14 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                 jSONObject.putOpt(ConstProp.SAUTH_JSON, new JSONObject(getPropStr(ConstProp.SAUTH_JSON)));
             }
             jSONObject.putOpt("step", "loginDone_base");
-            jSONObject.putOpt("unisdk_code", String.valueOf(i10));
+            jSONObject.putOpt("unisdk_code", String.valueOf(i7));
         } catch (JSONException e5) {
-            c0.v(e5, new StringBuilder("extraJson:"), "UniSDK Base");
+            e.z(e5, new StringBuilder("extraJson:"), "UniSDK Base");
         }
         saveClientLog(null, jSONObject.toString());
     }
 
-    private void c(final int i10) {
+    private void c(final int i7) {
         JSONObject jSONObject;
         UniSdkUtils.d("UniSDK Base", "clientSauth");
         String propStr = SdkMgr.getInst().getPropStr(ConstProp.UNISDK_JF_GAS3_URL);
@@ -5758,7 +5757,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                                 @Override // java.lang.Runnable
                                 public final void run() {
                                     AnonymousClass135 anonymousClass135 = AnonymousClass135.this;
-                                    SdkBase.this.b(i10);
+                                    SdkBase.this.b(i7);
                                     SdkMgr.getInst().ntGameLoginSuccess();
                                 }
                             });
@@ -5768,7 +5767,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                         }
                         return false;
                     } catch (JSONException e10) {
-                        c0.v(e10, new StringBuilder("clientSauth processResult exception:"), "UniSDK Base");
+                        e.z(e10, new StringBuilder("clientSauth processResult exception:"), "UniSDK Base");
                     }
                 }
                 SdkBase.this.b(10);
@@ -5800,23 +5799,23 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void a(int i10) {
-        this.f27374F = System.currentTimeMillis();
-        if (i10 != 0) {
-            if (i10 == 13) {
-                c(getDetectData(38, i10, ""));
+    public void a(int i7) {
+        this.f26603F = System.currentTimeMillis();
+        if (i7 != 0) {
+            if (i7 == 13) {
+                c(getDetectData(38, i7, ""));
             } else {
-                c(getDetectData(8, i10, ""));
+                c(getDetectData(8, i7, ""));
             }
         }
-        if (10 == i10 && TextUtils.isEmpty(SdkMgr.getInst().getPropStr(ConstProp.UNISDK_LOGIN_ERR_MSG))) {
+        if (10 == i7 && TextUtils.isEmpty(SdkMgr.getInst().getPropStr(ConstProp.UNISDK_LOGIN_ERR_MSG))) {
             SdkMgr.getInst().setPropStr(ConstProp.UNISDK_LOGIN_ERR_MSG, "sdk login error");
         }
         genClientLoginSn();
         SdkMgr.getInst().setPropStr(ConstProp.WEB_LOGIN_STATUS, "0");
         setLoginSauthInfo();
         boolean z = true;
-        boolean z2 = i10 == 0 || i10 == 13 || i10 == 130;
+        boolean z2 = i7 == 0 || i7 == 13 || i7 == 130;
         boolean zUseNewSdkProcedure = useNewSdkProcedure();
         boolean zHasFeature = hasFeature(ConstProp.UNI_SAUTH_FALLBACK);
         boolean z10 = 1 == getPropInt(ConstProp.ENABLE_CLIENT_SAUTH, 0);
@@ -5830,11 +5829,11 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         UniSdkUtils.i("UniSDK Base", sbQ.toString());
         UniSdkUtils.i("UniSDK Base", "should UniSauth: ".concat(String.valueOf(z)));
         if (!z2 || (!z && !z10)) {
-            b(i10);
+            b(i7);
         } else if (z) {
-            h.a(this.myCtx, this, i10);
+            h.a(this.myCtx, this, i7);
         } else {
-            c(i10);
+            c(i7);
         }
     }
 
@@ -5959,11 +5958,11 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             if (!TextUtils.isEmpty(strOptString2)) {
                 try {
                     if (ModulesManager.getInst().hasModule(strOptString2)) {
-                        final long id2 = Thread.currentThread().getId();
+                        final long id = Thread.currentThread().getId();
                         ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.75
                             @Override // java.lang.Runnable
                             public final void run() {
-                                UniSdkUtils.d("UniSDK Base", "cur thread:" + id2 + ",ui thread:" + Thread.currentThread().getId());
+                                UniSdkUtils.d("UniSDK Base", "cur thread:" + id + ",ui thread:" + Thread.currentThread().getId());
                                 UniSdkUtils.d("UniSDK Base", "call ModulesManager extendFunc");
                                 SdkBase.a(SdkBase.this, jSONObject, ModulesManager.getInst().extendFunc(ConstProp.UNISDKBASE, strOptString2, str, objArr));
                             }
@@ -5972,15 +5971,15 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                     }
                 } catch (JSONException e5) {
                     e = e5;
-                    c0.v(e, new StringBuilder("ntExtendFunc JSONException:"), "UniSDK Base");
+                    e.z(e, new StringBuilder("ntExtendFunc JSONException:"), "UniSDK Base");
                     return;
                 }
             }
             boolean zOptBoolean = jSONObject.optBoolean("notMainThread", false);
             UniSdkUtils.d("UniSDK Base", "ntExtendFunc methodId:".concat(String.valueOf(strOptString)));
-            final long id3 = Thread.currentThread().getId();
+            final long id2 = Thread.currentThread().getId();
             if (zOptBoolean) {
-                UniSdkUtils.d("UniSDK Base", "cur thread:".concat(String.valueOf(id3)));
+                UniSdkUtils.d("UniSDK Base", "cur thread:".concat(String.valueOf(id2)));
                 if (a(strOptString, jSONObject, objArr)) {
                     return;
                 }
@@ -5990,7 +5989,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.76
                 @Override // java.lang.Runnable
                 public final void run() {
-                    UniSdkUtils.d("UniSDK Base", "cur thread:" + id3 + ",ui thread:" + Thread.currentThread().getId());
+                    UniSdkUtils.d("UniSDK Base", "cur thread:" + id2 + ",ui thread:" + Thread.currentThread().getId());
                     if (SdkBase.this.a(strOptString, jSONObject, objArr)) {
                         return;
                     }
@@ -6014,7 +6013,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     public void callbackSuccess(String str) {
     }
 
-    public void cancelLocalNotification(int i10) {
+    public void cancelLocalNotification(int i7) {
     }
 
     public void channelSpecialParams(String str) {
@@ -6072,7 +6071,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     public void sdkOnWindowFocusChanged(boolean z) {
     }
 
-    public void selectChannelOption(int i10) {
+    public void selectChannelOption(int i7) {
     }
 
     public void sendLocalNotification(String str) {
@@ -6106,17 +6105,17 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     public void showWeb(String str) {
     }
 
-    public void verifyMobile(int i10) {
+    public void verifyMobile(int i7) {
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void a(final OrderInfo orderInfo, final boolean z) {
-        final long id2 = Thread.currentThread().getId();
+        final long id = Thread.currentThread().getId();
         ((Activity) this.myCtx).runOnUiThread(new Runnable() { // from class: com.netease.ntunisdk.base.SdkBase.24
             @Override // java.lang.Runnable
             public final void run() throws Throwable {
-                UniSdkUtils.d("UniSDK Base", "cur thread:" + id2 + ",ui thread:" + SdkBase.this.uiThreadId);
-                if (SdkBase.this.f27378K != null && SdkBase.this.f27378K.payDisabled()) {
+                UniSdkUtils.d("UniSDK Base", "cur thread:" + id + ",ui thread:" + SdkBase.this.uiThreadId);
+                if (SdkBase.this.f26607K != null && SdkBase.this.f26607K.payDisabled()) {
                     UniSdkUtils.e("UniSDK Base", "get_ff_channel error");
                     orderInfo.setOrderStatus(OrderInfo.S_SDK_NO_CHANNEL);
                     SdkBase.this.checkOrderDone(orderInfo);
@@ -6151,13 +6150,13 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                 String str3;
                 String str4;
                 String str5;
-                if (SdkBase.this.f27402w.containsKey(orderInfo.getOrderId())) {
+                if (SdkBase.this.f26631w.containsKey(orderInfo.getOrderId())) {
                     UniSdkUtils.e("UniSDK Base", "repeated orderId");
                     orderInfo.setOrderErrReason("repeated orderId");
                     SdkBase.this.checkOrderDone(orderInfo);
                     return;
                 }
-                SdkBase.this.f27402w.put(orderInfo.getOrderId(), new SimpleDateFormat("yyyyMMddHHmmss", Locale.US).format(new Date()));
+                SdkBase.this.f26631w.put(orderInfo.getOrderId(), new SimpleDateFormat("yyyyMMddHHmmss", Locale.US).format(new Date()));
                 if (TextUtils.isEmpty(orderInfo.getOrderId())) {
                     orderInfo.setOrderStatus(8);
                     orderInfo.setOrderErrReason("订单号为空");
@@ -6174,10 +6173,10 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                 if (TextUtils.isEmpty(curOrderChannel)) {
                     curOrderChannel = orderInfo.getOrderChannel();
                     if (SdkBase.this.c() && (curOrderChannel.equals("g_10086") || curOrderChannel.equals("mm_10086"))) {
-                        curOrderChannel = SdkBase.this.f27369A;
+                        curOrderChannel = SdkBase.this.f26598A;
                     }
                 }
-                if (SdkBase.this.f27378K != null && SdkBase.this.f27378K.allyPayEnabled()) {
+                if (SdkBase.this.f26607K != null && SdkBase.this.f26607K.allyPayEnabled()) {
                     orderInfo.setOrderChannel("allysdk");
                     curOrderChannel = "allysdk";
                 }
@@ -6206,7 +6205,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                     str3 = propStr;
                     str4 = propStr2;
                 } else {
-                    c0.r(qrCodeParams, "qrCodeParams=", "UniSDK Base");
+                    e.r(qrCodeParams, "qrCodeParams=", "UniSDK Base");
                     try {
                         JSONObject jSONObject = new JSONObject(qrCodeParams);
                         String strOptString = jSONObject.optString(ConstProp.USERINFO_HOSTID);
@@ -6277,12 +6276,12 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                 sb2.append(", orderId=");
                 sb2.append(orderInfo.getOrderId());
                 UniSdkUtils.i(str, sb2.toString());
-                SdkBase.this.f27375G = System.currentTimeMillis();
+                SdkBase.this.f26604G = System.currentTimeMillis();
                 JSONObject jSONObject2 = new JSONObject();
                 try {
                     jSONObject2.putOpt("step", "checkOrder_call");
                 } catch (JSONException e13) {
-                    c0.v(e13, new StringBuilder("extraJson:"), str);
+                    e.z(e13, new StringBuilder("extraJson:"), str);
                 }
                 SdkBase.this.saveClientLog(orderInfo, jSONObject2.toString());
                 if (SdkMgr.getInst().hasFeature(ConstProp.SHOW_ORDER_LOADING)) {
@@ -6339,7 +6338,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         String propStr4 = SdkMgr.getInst().getPropStr(ConstProp.USERINFO_UID);
         String qrCodeParams = orderInfo.getQrCodeParams();
         if (orderInfo.isWebPayment() && !TextUtils.isEmpty(qrCodeParams)) {
-            c0.r(qrCodeParams, "qrCodeParams=", "UniSDK Base");
+            e.r(qrCodeParams, "qrCodeParams=", "UniSDK Base");
             try {
                 JSONObject jSONObject = new JSONObject(qrCodeParams);
                 uid = jSONObject.optString(ConstProp.UID);
@@ -6499,9 +6498,9 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void a(final int i10, final OnFinishInitListener onFinishInitListener) {
+    public void a(final int i7, final OnFinishInitListener onFinishInitListener) {
         SdkBase sdkBase;
-        if (i10 >= this.loginSdkInstMap.size() + this.sdkInstMap.size()) {
+        if (i7 >= this.loginSdkInstMap.size() + this.sdkInstMap.size()) {
             if (1 == getPropInt(ConstProp.DEBUG_MODE, 0)) {
                 setDebugMode(true);
             } else {
@@ -6512,10 +6511,10 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             if (1 == propInt) {
                 init(new OnFinishInitListener() { // from class: com.netease.ntunisdk.base.SdkBase.103
                     @Override // com.netease.ntunisdk.base.OnFinishInitListener
-                    public final void finishInit(int i11) throws Throwable {
-                        SdkBase.this.f27372D = System.currentTimeMillis();
-                        UniSdkUtils.d("UniSDK Base", " ntInit code: ".concat(String.valueOf(i11)));
-                        if (i11 == 0 || i11 == 2) {
+                    public final void finishInit(int i10) throws Throwable {
+                        SdkBase.this.f26601D = System.currentTimeMillis();
+                        UniSdkUtils.d("UniSDK Base", " ntInit code: ".concat(String.valueOf(i10)));
+                        if (i10 == 0 || i10 == 2) {
                             UniSdkUtils.d("UniSDK Base", "StartupDialog.popStartupSecond");
                             StartupDialog.popStartupSecond(SdkBase.this.myCtx, new StartupDialog.OnClickSplashFinishListener() { // from class: com.netease.ntunisdk.base.SdkBase.103.1
                                 @Override // com.netease.ntunisdk.base.StartupDialog.OnClickSplashFinishListener
@@ -6523,33 +6522,33 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                                     SdkBase.this.onClickSplashDone();
                                 }
                             });
-                            SdkBase.c(SdkBase.this.getDetectData(37, i11, ""));
+                            SdkBase.c(SdkBase.this.getDetectData(37, i10, ""));
                         } else {
-                            SdkBase.c(SdkBase.this.getDetectData(7, i11, ""));
+                            SdkBase.c(SdkBase.this.getDetectData(7, i10, ""));
                         }
                         SdkBase sdkBase2 = SdkBase.this;
                         sdkBase2.hasInit = true;
-                        SdkBase.a(sdkBase2, onFinishInitListener, i11);
+                        SdkBase.a(sdkBase2, onFinishInitListener, i10);
                     }
                 });
             } else {
                 init(new OnFinishInitListener() { // from class: com.netease.ntunisdk.base.SdkBase.104
                     @Override // com.netease.ntunisdk.base.OnFinishInitListener
-                    public final void finishInit(int i11) throws Throwable {
-                        SdkBase.this.f27372D = System.currentTimeMillis();
-                        UniSdkUtils.d("UniSDK Base", " ntInit code: ".concat(String.valueOf(i11)));
-                        if (i11 == 0 || i11 == 2) {
-                            SdkBase.c(SdkBase.this.getDetectData(37, i11, ""));
+                    public final void finishInit(int i10) throws Throwable {
+                        SdkBase.this.f26601D = System.currentTimeMillis();
+                        UniSdkUtils.d("UniSDK Base", " ntInit code: ".concat(String.valueOf(i10)));
+                        if (i10 == 0 || i10 == 2) {
+                            SdkBase.c(SdkBase.this.getDetectData(37, i10, ""));
                         } else {
-                            SdkBase.c(SdkBase.this.getDetectData(7, i11, ""));
+                            SdkBase.c(SdkBase.this.getDetectData(7, i10, ""));
                         }
                         SdkBase sdkBase2 = SdkBase.this;
                         sdkBase2.hasInit = true;
-                        SdkBase.a(sdkBase2, onFinishInitListener, i11);
+                        SdkBase.a(sdkBase2, onFinishInitListener, i10);
                     }
                 });
             }
-            this.f27403x.add(getChannel());
+            this.f26632x.add(getChannel());
             g();
             if (SdkMgr.getInst().hasFeature(ConstProp.ENABLE_CHANGE_LOCATION) || this.myCtx == null || !getSharedPref().getBoolean(UNISDK_FIRST_OPEN, true)) {
                 return;
@@ -6558,12 +6557,12 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             getSharedPref().edit().putBoolean(UNISDK_FIRST_OPEN, false).commit();
             return;
         }
-        if (i10 < this.loginSdkInstMap.size()) {
+        if (i7 < this.loginSdkInstMap.size()) {
             Map<String, SdkBase> map = this.loginSdkInstMap;
-            sdkBase = map.get(map.keySet().toArray()[i10]);
+            sdkBase = map.get(map.keySet().toArray()[i7]);
         } else {
             Map<String, SdkBase> map2 = this.sdkInstMap;
-            sdkBase = map2.get(map2.keySet().toArray()[i10 - this.loginSdkInstMap.size()]);
+            sdkBase = map2.get(map2.keySet().toArray()[i7 - this.loginSdkInstMap.size()]);
         }
         if (1 == sdkBase.getPropInt(ConstProp.DEBUG_MODE, 0)) {
             sdkBase.setDebugMode(true);
@@ -6574,16 +6573,16 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         if (sdkBase.getPropInt(ConstProp.INNER_MODE_SECOND_CHANNEL_NO_INIT, 0) == 0) {
             sdkBase.init(new OnFinishInitListener() { // from class: com.netease.ntunisdk.base.SdkBase.105
                 @Override // com.netease.ntunisdk.base.OnFinishInitListener
-                public final void finishInit(int i11) {
-                    UniSdkUtils.d("UniSDK Base", " ntInit code: ".concat(String.valueOf(i11)));
-                    SdkBase.this.a(i10 + 1, onFinishInitListener);
+                public final void finishInit(int i10) {
+                    UniSdkUtils.d("UniSDK Base", " ntInit code: ".concat(String.valueOf(i10)));
+                    SdkBase.this.a(i7 + 1, onFinishInitListener);
                 }
             });
         } else {
             UniSdkUtils.d("UniSDK Base", "ship init:" + sdkBase.getChannel());
-            a(i10 + 1, onFinishInitListener);
+            a(i7 + 1, onFinishInitListener);
         }
-        this.f27403x.add(sdkBase.getChannel());
+        this.f26632x.add(sdkBase.getChannel());
     }
 
     /* JADX WARN: Code duplicated, block: B:101:0x0383  */
@@ -6683,7 +6682,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             serverId = propStr4;
             str2 = propStr5;
         } else {
-            c0.r(qrCodeParams, "qrCodeParams=", "UniSDK Base");
+            e.r(qrCodeParams, "qrCodeParams=", "UniSDK Base");
             try {
                 JSONObject jSONObject = new JSONObject(qrCodeParams);
                 uid = jSONObject.optString(ConstProp.UID);
@@ -6757,7 +6756,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                             treeMap = new TreeMap();
                             payChannelByPid = getPayChannelByPid(orderInfo.getProductId());
                             str3 = str;
-                            payChannelManager = this.f27378K;
+                            payChannelManager = this.f26607K;
                             if (payChannelManager != null) {
                                 payChannelByPid = "allysdk";
                                 orderInfo.setOrderChannel("allysdk");
@@ -6766,7 +6765,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                                 payChannelByPid = "basechannel";
                                 orderInfo.setOrderChannel("basechannel");
                             }
-                            c0.r(payChannelByPid, "paychannel=", "UniSDK Base");
+                            e.r(payChannelByPid, "paychannel=", "UniSDK Base");
                             treeMap.put("paychannel", payChannelByPid);
                             treeMap.put("uid", uid);
                             treeMap.put("loginchannel", a());
@@ -6925,11 +6924,11 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                                             JSONArray jSONArrayOptJSONArray = jSONObject2.optJSONArray("aas_version");
                                             if (jSONArrayOptJSONArray != null) {
                                                 StringBuilder sb5 = new StringBuilder();
-                                                for (int i10 = 0; i10 < jSONArrayOptJSONArray.length(); i10++) {
-                                                    if (i10 == jSONArrayOptJSONArray.length() - 1) {
-                                                        sb5.append(jSONArrayOptJSONArray.optString(i10));
+                                                for (int i7 = 0; i7 < jSONArrayOptJSONArray.length(); i7++) {
+                                                    if (i7 == jSONArrayOptJSONArray.length() - 1) {
+                                                        sb5.append(jSONArrayOptJSONArray.optString(i7));
                                                     } else {
-                                                        sb5.append(jSONArrayOptJSONArray.optString(i10));
+                                                        sb5.append(jSONArrayOptJSONArray.optString(i7));
                                                         sb5.append(",");
                                                     }
                                                 }
@@ -7031,7 +7030,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                         treeMap = new TreeMap();
                         payChannelByPid = getPayChannelByPid(orderInfo.getProductId());
                         str3 = str;
-                        payChannelManager = this.f27378K;
+                        payChannelManager = this.f26607K;
                         if (payChannelManager != null) {
                             payChannelByPid = "allysdk";
                             orderInfo.setOrderChannel("allysdk");
@@ -7040,7 +7039,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                             payChannelByPid = "basechannel";
                             orderInfo.setOrderChannel("basechannel");
                         }
-                        c0.r(payChannelByPid, "paychannel=", "UniSDK Base");
+                        e.r(payChannelByPid, "paychannel=", "UniSDK Base");
                         treeMap.put("paychannel", payChannelByPid);
                         treeMap.put("uid", uid);
                         treeMap.put("loginchannel", a());
@@ -7196,11 +7195,11 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                                         JSONArray jSONArrayOptJSONArray = jSONObject2.optJSONArray("aas_version");
                                         if (jSONArrayOptJSONArray != null) {
                                             StringBuilder sb7 = new StringBuilder();
-                                            for (int i10 = 0; i10 < jSONArrayOptJSONArray.length(); i10++) {
-                                                if (i10 == jSONArrayOptJSONArray.length() - 1) {
-                                                    sb7.append(jSONArrayOptJSONArray.optString(i10));
+                                            for (int i7 = 0; i7 < jSONArrayOptJSONArray.length(); i7++) {
+                                                if (i7 == jSONArrayOptJSONArray.length() - 1) {
+                                                    sb7.append(jSONArrayOptJSONArray.optString(i7));
                                                 } else {
-                                                    sb7.append(jSONArrayOptJSONArray.optString(i10));
+                                                    sb7.append(jSONArrayOptJSONArray.optString(i7));
                                                     sb7.append(",");
                                                 }
                                             }
@@ -7297,7 +7296,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         treeMap = new TreeMap();
         payChannelByPid = getPayChannelByPid(orderInfo.getProductId());
         str3 = str;
-        payChannelManager = this.f27378K;
+        payChannelManager = this.f26607K;
         if (payChannelManager != null && payChannelManager.allyPayEnabled()) {
             payChannelByPid = "allysdk";
             orderInfo.setOrderChannel("allysdk");
@@ -7306,7 +7305,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             payChannelByPid = "basechannel";
             orderInfo.setOrderChannel("basechannel");
         }
-        c0.r(payChannelByPid, "paychannel=", "UniSDK Base");
+        e.r(payChannelByPid, "paychannel=", "UniSDK Base");
         treeMap.put("paychannel", payChannelByPid);
         treeMap.put("uid", uid);
         treeMap.put("loginchannel", a());
@@ -7462,11 +7461,11 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
                         JSONArray jSONArrayOptJSONArray = jSONObject2.optJSONArray("aas_version");
                         if (jSONArrayOptJSONArray != null) {
                             StringBuilder sb9 = new StringBuilder();
-                            for (int i10 = 0; i10 < jSONArrayOptJSONArray.length(); i10++) {
-                                if (i10 == jSONArrayOptJSONArray.length() - 1) {
-                                    sb9.append(jSONArrayOptJSONArray.optString(i10));
+                            for (int i7 = 0; i7 < jSONArrayOptJSONArray.length(); i7++) {
+                                if (i7 == jSONArrayOptJSONArray.length() - 1) {
+                                    sb9.append(jSONArrayOptJSONArray.optString(i7));
                                 } else {
-                                    sb9.append(jSONArrayOptJSONArray.optString(i10));
+                                    sb9.append(jSONArrayOptJSONArray.optString(i7));
                                     sb9.append(",");
                                 }
                             }
@@ -7543,13 +7542,13 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
     public void trackCustomEvent(String str, String str2) {
     }
 
-    public void updateAchievement(String str, int i10) {
+    public void updateAchievement(String str, int i7) {
     }
 
     public void updateApi(String str, String str2) {
     }
 
-    public void updateEvent(String str, int i10) {
+    public void updateEvent(String str, int i7) {
     }
 
     public void updateRank(String str, double d9) {
@@ -7688,10 +7687,10 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         }
     }
 
-    public void sdkOnActivityResult(int i10, int i11, Intent intent) {
+    public void sdkOnActivityResult(int i7, int i10, Intent intent) {
     }
 
-    public void sdkOnRequestPermissionsResult(int i10, String[] strArr, int[] iArr) {
+    public void sdkOnRequestPermissionsResult(int i7, String[] strArr, int[] iArr) {
     }
 
     public void showBoard(String str, String str2, String str3) {
@@ -7801,7 +7800,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
 
     public static /* synthetic */ void b(SdkBase sdkBase, JSONObject jSONObject, String str, String str2, String str3) throws Throwable {
         String strOptString = jSONObject.optString("drpf_headers");
-        c0.r(strOptString, "drpf_headers=", "UniSDK Base");
+        e.r(strOptString, "drpf_headers=", "UniSDK Base");
         String strA = sdkBase.a(jSONObject, str, str2, str3);
         UniSdkUtils.d("UniSDK Base", "jsonToSend=".concat(String.valueOf(strA)));
         if (TextUtils.isEmpty(strA)) {
@@ -7853,14 +7852,14 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             }
         }
         for (String str3 : this.loginSdkInstMap.keySet()) {
-            c0.r(str3, "ntExtendFunc key1=", "UniSDK Base");
+            e.r(str3, "ntExtendFunc key1=", "UniSDK Base");
             SdkBase sdkBase = this.loginSdkInstMap.get(str3);
             if (inst == null || !inst.contains(sdkBase)) {
                 sdkBase.extendFunc(str2);
             }
         }
         for (String str4 : this.sdkInstMap.keySet()) {
-            c0.r(str4, "ntExtendFunc key2=", "UniSDK Base");
+            e.r(str4, "ntExtendFunc key2=", "UniSDK Base");
             SdkBase sdkBase2 = this.sdkInstMap.get(str4);
             if (inst == null || !inst.contains(sdkBase2)) {
                 sdkBase2.extendFunc(str2);
@@ -7909,14 +7908,14 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
             }
         }
         for (String str3 : this.loginSdkInstMap.keySet()) {
-            c0.r(str3, "ntExtendFunc key1=", "UniSDK Base");
+            e.r(str3, "ntExtendFunc key1=", "UniSDK Base");
             SdkBase sdkBase = this.loginSdkInstMap.get(str3);
             if (inst == null || !inst.contains(sdkBase)) {
                 sdkBase.extendFunc(str2, objArr);
             }
         }
         for (String str4 : this.sdkInstMap.keySet()) {
-            c0.r(str4, "ntExtendFunc key2=", "UniSDK Base");
+            e.r(str4, "ntExtendFunc key2=", "UniSDK Base");
             SdkBase sdkBase2 = this.sdkInstMap.get(str4);
             if (inst == null || !inst.contains(sdkBase2)) {
                 sdkBase2.extendFunc(str2, objArr);
@@ -7927,12 +7926,12 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         }
     }
 
-    public static /* synthetic */ void a(SdkBase sdkBase, OnFinishInitListener onFinishInitListener, int i10) throws Throwable {
-        onFinishInitListener.finishInit(i10);
+    public static /* synthetic */ void a(SdkBase sdkBase, OnFinishInitListener onFinishInitListener, int i7) throws Throwable {
+        onFinishInitListener.finishInit(i7);
         try {
             JSONObject jSONObject = new JSONObject();
             jSONObject.putOpt("methodId", "sdkInitFinish");
-            jSONObject.putOpt("code", Integer.valueOf(i10));
+            jSONObject.putOpt("code", Integer.valueOf(i7));
             SdkMgr.getInst().ntExtendFunc(jSONObject.toString());
         } catch (Exception unused) {
         }
@@ -7946,7 +7945,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
 
     public static /* synthetic */ void a(SdkBase sdkBase, JSONObject jSONObject, String str, String str2, String str3) throws Throwable {
         String strOptString = jSONObject.optString("drpf_headers");
-        c0.r(strOptString, "drpf_headers=", "UniSDK Base");
+        e.r(strOptString, "drpf_headers=", "UniSDK Base");
         String strA = sdkBase.a(jSONObject, str, str2, str3);
         UniSdkUtils.d("UniSDK Base", "jsonToSend=".concat(String.valueOf(strA)));
         if (TextUtils.isEmpty(strA)) {
@@ -7984,7 +7983,7 @@ public abstract class SdkBase implements SurfaceHolder.Callback, GamerInterface 
         if (TextUtils.isEmpty(str)) {
             return;
         }
-        c0.r(str, "modulesManager extendFunc sync callback：", "UniSDK Base");
+        e.r(str, "modulesManager extendFunc sync callback：", "UniSDK Base");
         try {
             try {
                 new JSONObject(str);

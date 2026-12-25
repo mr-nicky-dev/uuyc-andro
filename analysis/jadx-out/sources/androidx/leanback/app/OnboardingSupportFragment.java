@@ -21,69 +21,69 @@ import androidx.leanback.widget.PagingIndicator;
 import com.netease.uuremote.R;
 import java.util.ArrayList;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class OnboardingSupportFragment extends Fragment {
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public static int f19303o;
+    public static int f19844o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public static final DecelerateInterpolator f19304p = new DecelerateInterpolator();
+    public static final DecelerateInterpolator f19845p = new DecelerateInterpolator();
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public static final AccelerateInterpolator f19305q = new AccelerateInterpolator();
+    public static final AccelerateInterpolator f19846q = new AccelerateInterpolator();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public ContextThemeWrapper f19306b;
+    public ContextThemeWrapper f19847b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public PagingIndicator f19307c;
+    public PagingIndicator f19848c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public View f19308d;
+    public View f19849d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public ImageView f19309e;
+    public ImageView f19850e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public TextView f19310f;
+    public TextView f19851f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public TextView f19311g;
+    public TextView f19852g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public boolean f19312h;
+    public boolean f19853h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public boolean f19313i;
+    public boolean f19854i;
     public boolean j;
     public int k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public AnimatorSet f19314l;
+    public AnimatorSet f19855l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final u f19315m = new u(this);
+    public final u f19856m = new u(this);
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final v f19316n = new v(this);
+    public final v f19857n = new v(this);
 
-    public final AnimatorSet h(View view, boolean z, int i10, long j) {
+    public final AnimatorSet g(View view, boolean z, int i7, long j) {
         ObjectAnimator objectAnimatorOfFloat;
         ObjectAnimator objectAnimatorOfFloat2;
         boolean z2 = getView().getLayoutDirection() == 0;
-        boolean z10 = (z2 && i10 == 8388613) || (!z2 && i10 == 8388611) || i10 == 5;
+        boolean z10 = (z2 && i7 == 8388613) || (!z2 && i7 == 8388611) || i7 == 5;
         if (z) {
             objectAnimatorOfFloat = ObjectAnimator.ofFloat(view, (Property<View, Float>) View.ALPHA, 0.0f, 1.0f);
-            objectAnimatorOfFloat2 = ObjectAnimator.ofFloat(view, (Property<View, Float>) View.TRANSLATION_X, z10 ? f19303o : -f19303o, 0.0f);
-            DecelerateInterpolator decelerateInterpolator = f19304p;
+            objectAnimatorOfFloat2 = ObjectAnimator.ofFloat(view, (Property<View, Float>) View.TRANSLATION_X, z10 ? f19844o : -f19844o, 0.0f);
+            DecelerateInterpolator decelerateInterpolator = f19845p;
             objectAnimatorOfFloat.setInterpolator(decelerateInterpolator);
             objectAnimatorOfFloat2.setInterpolator(decelerateInterpolator);
         } else {
             objectAnimatorOfFloat = ObjectAnimator.ofFloat(view, (Property<View, Float>) View.ALPHA, 1.0f, 0.0f);
-            objectAnimatorOfFloat2 = ObjectAnimator.ofFloat(view, (Property<View, Float>) View.TRANSLATION_X, 0.0f, z10 ? f19303o : -f19303o);
-            AccelerateInterpolator accelerateInterpolator = f19305q;
+            objectAnimatorOfFloat2 = ObjectAnimator.ofFloat(view, (Property<View, Float>) View.TRANSLATION_X, 0.0f, z10 ? f19844o : -f19844o);
+            AccelerateInterpolator accelerateInterpolator = f19846q;
             objectAnimatorOfFloat.setInterpolator(accelerateInterpolator);
             objectAnimatorOfFloat2.setInterpolator(accelerateInterpolator);
         }
@@ -99,17 +99,25 @@ public abstract class OnboardingSupportFragment extends Fragment {
         return animatorSet;
     }
 
-    public abstract int i();
+    public abstract int h();
+
+    public abstract CharSequence j();
 
     public abstract CharSequence k();
 
-    public abstract CharSequence l();
+    public final void l() {
+        if (this.f19854i && this.k < h() - 1) {
+            int i7 = this.k;
+            this.k = i7 + 1;
+            v(i7);
+        }
+    }
 
-    public final void m() {
-        if (this.f19313i && this.k < i() - 1) {
-            int i10 = this.k;
-            this.k = i10 + 1;
-            w(i10);
+    public final void n() {
+        int i7;
+        if (this.f19854i && (i7 = this.k) > 0) {
+            this.k = i7 - 1;
+            v(i7);
         }
     }
 
@@ -118,31 +126,31 @@ public abstract class OnboardingSupportFragment extends Fragment {
         Context context = getContext();
         TypedValue typedValue = new TypedValue();
         if (context.getTheme().resolveAttribute(R.attr.onboardingTheme, typedValue, true)) {
-            this.f19306b = new ContextThemeWrapper(context, typedValue.resourceId);
+            this.f19847b = new ContextThemeWrapper(context, typedValue.resourceId);
         }
-        ContextThemeWrapper contextThemeWrapper = this.f19306b;
+        ContextThemeWrapper contextThemeWrapper = this.f19847b;
         if (contextThemeWrapper != null) {
             layoutInflater = layoutInflater.cloneInContext(contextThemeWrapper);
         }
-        ViewGroup viewGroup2 = (ViewGroup) layoutInflater.inflate(R.layout.f28893x, viewGroup, false);
-        this.f19312h = getResources().getConfiguration().getLayoutDirection() == 0;
+        ViewGroup viewGroup2 = (ViewGroup) layoutInflater.inflate(R.layout.x, viewGroup, false);
+        this.f19853h = getResources().getConfiguration().getLayoutDirection() == 0;
         PagingIndicator pagingIndicator = (PagingIndicator) viewGroup2.findViewById(R.id.page_indicator);
-        this.f19307c = pagingIndicator;
-        u uVar = this.f19315m;
+        this.f19848c = pagingIndicator;
+        u uVar = this.f19856m;
         pagingIndicator.setOnClickListener(uVar);
-        PagingIndicator pagingIndicator2 = this.f19307c;
-        v vVar = this.f19316n;
+        PagingIndicator pagingIndicator2 = this.f19848c;
+        v vVar = this.f19857n;
         pagingIndicator2.setOnKeyListener(vVar);
         View viewFindViewById = viewGroup2.findViewById(R.id.button_start);
-        this.f19308d = viewFindViewById;
+        this.f19849d = viewFindViewById;
         viewFindViewById.setOnClickListener(uVar);
-        this.f19308d.setOnKeyListener(vVar);
-        this.f19309e = (ImageView) viewGroup2.findViewById(R.id.logo);
-        this.f19310f = (TextView) viewGroup2.findViewById(R.id.title);
-        this.f19311g = (TextView) viewGroup2.findViewById(R.id.description);
+        this.f19849d.setOnKeyListener(vVar);
+        this.f19850e = (ImageView) viewGroup2.findViewById(R.id.logo);
+        this.f19851f = (TextView) viewGroup2.findViewById(R.id.title);
+        this.f19852g = (TextView) viewGroup2.findViewById(R.id.description);
         Context context2 = getContext();
-        if (f19303o == 0) {
-            f19303o = (int) (context2.getResources().getDisplayMetrics().scaledDensity * 60.0f);
+        if (f19844o == 0) {
+            f19844o = (int) (context2.getResources().getDisplayMetrics().scaledDensity * 60.0f);
         }
         viewGroup2.requestFocus();
         return viewGroup2;
@@ -152,7 +160,7 @@ public abstract class OnboardingSupportFragment extends Fragment {
     public final void onSaveInstanceState(Bundle bundle) {
         super.onSaveInstanceState(bundle);
         bundle.putInt("leanback.onboarding.current_page_index", this.k);
-        bundle.putBoolean("leanback.onboarding.logo_animation_finished", this.f19313i);
+        bundle.putBoolean("leanback.onboarding.logo_animation_finished", this.f19854i);
         bundle.putBoolean("leanback.onboarding.enter_animation_finished", this.j);
     }
 
@@ -161,157 +169,149 @@ public abstract class OnboardingSupportFragment extends Fragment {
         super.onViewCreated(view, bundle);
         if (bundle == null) {
             this.k = 0;
-            this.f19313i = false;
+            this.f19854i = false;
             this.j = false;
-            this.f19307c.e(0, false);
+            this.f19848c.e(0, false);
             view.getViewTreeObserver().addOnPreDrawListener(new w(this));
             return;
         }
         this.k = bundle.getInt("leanback.onboarding.current_page_index");
-        this.f19313i = bundle.getBoolean("leanback.onboarding.logo_animation_finished");
+        this.f19854i = bundle.getBoolean("leanback.onboarding.logo_animation_finished");
         this.j = bundle.getBoolean("leanback.onboarding.enter_animation_finished");
-        if (this.f19313i) {
-            v();
+        if (this.f19854i) {
+            t();
             return;
         }
         getContext();
-        this.f19313i = true;
-        v();
+        this.f19854i = true;
+        t();
     }
 
-    public final void q() {
-        int i10;
-        if (this.f19313i && (i10 = this.k) > 0) {
-            this.k = i10 - 1;
-            w(i10);
-        }
-    }
+    public abstract View p();
 
-    public abstract View r();
+    public abstract View q();
 
-    public abstract View t();
+    public abstract View s();
 
-    public abstract View u();
-
-    public final void v() {
+    public final void t() {
         Context context = getContext();
         if (context == null) {
             return;
         }
-        this.f19309e.setVisibility(8);
+        this.f19850e.setVisibility(8);
         View view = getView();
         LayoutInflater layoutInflaterFrom = LayoutInflater.from(getContext());
-        ContextThemeWrapper contextThemeWrapper = this.f19306b;
+        ContextThemeWrapper contextThemeWrapper = this.f19847b;
         if (contextThemeWrapper != null) {
             layoutInflaterFrom.cloneInContext(contextThemeWrapper);
         }
         ViewGroup viewGroup = (ViewGroup) view.findViewById(R.id.background_container);
-        View viewR = r();
-        if (viewR != null) {
+        View viewP = p();
+        if (viewP != null) {
             viewGroup.setVisibility(0);
-            viewGroup.addView(viewR);
+            viewGroup.addView(viewP);
         }
         ViewGroup viewGroup2 = (ViewGroup) view.findViewById(R.id.content_container);
-        View viewT = t();
-        if (viewT != null) {
+        View viewQ = q();
+        if (viewQ != null) {
             viewGroup2.setVisibility(0);
-            viewGroup2.addView(viewT);
+            viewGroup2.addView(viewQ);
         }
         ViewGroup viewGroup3 = (ViewGroup) view.findViewById(R.id.foreground_container);
-        View viewU = u();
-        if (viewU != null) {
+        View viewS = s();
+        if (viewS != null) {
             viewGroup3.setVisibility(0);
-            viewGroup3.addView(viewU);
+            viewGroup3.addView(viewS);
         }
         view.findViewById(R.id.page_container).setVisibility(0);
         view.findViewById(R.id.content_container).setVisibility(0);
-        if (i() > 1) {
-            this.f19307c.setPageCount(i());
-            this.f19307c.e(this.k, false);
+        if (h() > 1) {
+            this.f19848c.setPageCount(h());
+            this.f19848c.e(this.k, false);
         }
-        if (this.k == i() - 1) {
-            this.f19308d.setVisibility(0);
+        if (this.k == h() - 1) {
+            this.f19849d.setVisibility(0);
         } else {
-            this.f19307c.setVisibility(0);
+            this.f19848c.setVisibility(0);
         }
-        this.f19310f.setText(l());
-        this.f19311g.setText(k());
+        this.f19851f.setText(k());
+        this.f19852g.setText(j());
         if (this.j) {
             return;
         }
         ArrayList arrayList = new ArrayList();
-        Animator animatorLoadAnimator = AnimatorInflater.loadAnimator(context, R.animator.f28063h);
-        animatorLoadAnimator.setTarget(i() <= 1 ? this.f19308d : this.f19307c);
+        Animator animatorLoadAnimator = AnimatorInflater.loadAnimator(context, R.animator.h);
+        animatorLoadAnimator.setTarget(h() <= 1 ? this.f19849d : this.f19848c);
         arrayList.add(animatorLoadAnimator);
         Animator animatorLoadAnimator2 = AnimatorInflater.loadAnimator(getContext(), R.animator.aq);
         if (animatorLoadAnimator2 != null) {
-            animatorLoadAnimator2.setTarget(this.f19310f);
+            animatorLoadAnimator2.setTarget(this.f19851f);
             arrayList.add(animatorLoadAnimator2);
         }
-        Animator animatorLoadAnimator3 = AnimatorInflater.loadAnimator(getContext(), R.animator.f28062r);
+        Animator animatorLoadAnimator3 = AnimatorInflater.loadAnimator(getContext(), R.animator.r);
         if (animatorLoadAnimator3 != null) {
-            animatorLoadAnimator3.setTarget(this.f19311g);
+            animatorLoadAnimator3.setTarget(this.f19852g);
             arrayList.add(animatorLoadAnimator3);
         }
         if (arrayList.isEmpty()) {
             return;
         }
         AnimatorSet animatorSet = new AnimatorSet();
-        this.f19314l = animatorSet;
+        this.f19855l = animatorSet;
         animatorSet.playTogether(arrayList);
-        this.f19314l.start();
-        this.f19314l.addListener(new x(this, 0, (byte) 0));
+        this.f19855l.start();
+        this.f19855l.addListener(new x(this, 0, (byte) 0));
         getView().requestFocus();
     }
 
-    public final void w(int i10) {
+    public final void v(int i7) {
         OnboardingSupportFragment onboardingSupportFragment;
-        AnimatorSet animatorSetH;
-        AnimatorSet animatorSet = this.f19314l;
+        AnimatorSet animatorSetG;
+        AnimatorSet animatorSet = this.f19855l;
         if (animatorSet != null) {
             animatorSet.end();
         }
-        this.f19307c.e(this.k, true);
+        this.f19848c.e(this.k, true);
         ArrayList arrayList = new ArrayList();
-        if (i10 < this.k) {
+        if (i7 < this.k) {
             onboardingSupportFragment = this;
-            arrayList.add(onboardingSupportFragment.h(this.f19310f, false, 8388611, 0L));
-            animatorSetH = onboardingSupportFragment.h(onboardingSupportFragment.f19311g, false, 8388611, 33L);
-            arrayList.add(animatorSetH);
-            arrayList.add(onboardingSupportFragment.h(onboardingSupportFragment.f19310f, true, 8388613, 500L));
-            arrayList.add(onboardingSupportFragment.h(onboardingSupportFragment.f19311g, true, 8388613, 533L));
+            arrayList.add(onboardingSupportFragment.g(this.f19851f, false, 8388611, 0L));
+            animatorSetG = onboardingSupportFragment.g(onboardingSupportFragment.f19852g, false, 8388611, 33L);
+            arrayList.add(animatorSetG);
+            arrayList.add(onboardingSupportFragment.g(onboardingSupportFragment.f19851f, true, 8388613, 500L));
+            arrayList.add(onboardingSupportFragment.g(onboardingSupportFragment.f19852g, true, 8388613, 533L));
         } else {
             onboardingSupportFragment = this;
-            arrayList.add(onboardingSupportFragment.h(onboardingSupportFragment.f19310f, false, 8388613, 0L));
-            animatorSetH = onboardingSupportFragment.h(onboardingSupportFragment.f19311g, false, 8388613, 33L);
-            arrayList.add(animatorSetH);
-            arrayList.add(onboardingSupportFragment.h(onboardingSupportFragment.f19310f, true, 8388611, 500L));
-            arrayList.add(onboardingSupportFragment.h(onboardingSupportFragment.f19311g, true, 8388611, 533L));
+            arrayList.add(onboardingSupportFragment.g(onboardingSupportFragment.f19851f, false, 8388613, 0L));
+            animatorSetG = onboardingSupportFragment.g(onboardingSupportFragment.f19852g, false, 8388613, 33L);
+            arrayList.add(animatorSetG);
+            arrayList.add(onboardingSupportFragment.g(onboardingSupportFragment.f19851f, true, 8388611, 500L));
+            arrayList.add(onboardingSupportFragment.g(onboardingSupportFragment.f19852g, true, 8388611, 533L));
         }
-        animatorSetH.addListener(new x(this, onboardingSupportFragment.k));
+        animatorSetG.addListener(new x(this, onboardingSupportFragment.k));
         Context context = getContext();
-        if (onboardingSupportFragment.k == i() - 1) {
-            onboardingSupportFragment.f19308d.setVisibility(0);
-            Animator animatorLoadAnimator = AnimatorInflater.loadAnimator(context, R.animator.f28065y);
-            animatorLoadAnimator.setTarget(onboardingSupportFragment.f19307c);
+        if (onboardingSupportFragment.k == h() - 1) {
+            onboardingSupportFragment.f19849d.setVisibility(0);
+            Animator animatorLoadAnimator = AnimatorInflater.loadAnimator(context, R.animator.y);
+            animatorLoadAnimator.setTarget(onboardingSupportFragment.f19848c);
             animatorLoadAnimator.addListener(new x(this, 2, (byte) 0));
             arrayList.add(animatorLoadAnimator);
-            Animator animatorLoadAnimator2 = AnimatorInflater.loadAnimator(context, R.animator.f28066aa);
-            animatorLoadAnimator2.setTarget(onboardingSupportFragment.f19308d);
+            Animator animatorLoadAnimator2 = AnimatorInflater.loadAnimator(context, R.animator.aa);
+            animatorLoadAnimator2.setTarget(onboardingSupportFragment.f19849d);
             arrayList.add(animatorLoadAnimator2);
-        } else if (i10 == i() - 1) {
-            onboardingSupportFragment.f19307c.setVisibility(0);
-            Animator animatorLoadAnimator3 = AnimatorInflater.loadAnimator(context, R.animator.f28064u);
-            animatorLoadAnimator3.setTarget(onboardingSupportFragment.f19307c);
+        } else if (i7 == h() - 1) {
+            onboardingSupportFragment.f19848c.setVisibility(0);
+            Animator animatorLoadAnimator3 = AnimatorInflater.loadAnimator(context, R.animator.u);
+            animatorLoadAnimator3.setTarget(onboardingSupportFragment.f19848c);
             arrayList.add(animatorLoadAnimator3);
-            Animator animatorLoadAnimator4 = AnimatorInflater.loadAnimator(context, R.animator.f28067i);
-            animatorLoadAnimator4.setTarget(onboardingSupportFragment.f19308d);
+            Animator animatorLoadAnimator4 = AnimatorInflater.loadAnimator(context, R.animator.i);
+            animatorLoadAnimator4.setTarget(onboardingSupportFragment.f19849d);
             animatorLoadAnimator4.addListener(new x(this, 3, (byte) 0));
             arrayList.add(animatorLoadAnimator4);
         }
         AnimatorSet animatorSet2 = new AnimatorSet();
-        onboardingSupportFragment.f19314l = animatorSet2;
+        onboardingSupportFragment.f19855l = animatorSet2;
         animatorSet2.playTogether(arrayList);
-        onboardingSupportFragment.f19314l.start();
+        onboardingSupportFragment.f19855l.start();
     }
 }

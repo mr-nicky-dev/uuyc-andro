@@ -1,26 +1,26 @@
 .class public interface abstract La0/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
-.method public abstract b()Z
+.method public abstract a()Z
 .end method
 
-.method public abstract c()J
+.method public abstract b()J
 .end method
 
-.method public abstract d()La0/n0;
+.method public abstract c()La0/m0;
 .end method
 
-.method public abstract e(J)La0/o;
+.method public abstract d(J)La0/o;
 .end method
 
-.method public f(J)Z
+.method public e(J)Z
     .locals 2
 
     .line 1
-    invoke-interface {p0}, La0/e;->c()J
+    invoke-interface {p0}, La0/e;->b()J
 
     .line 2
     .line 3
@@ -49,8 +49,8 @@
     return p1
 .end method
 
-.method public abstract g(J)Ljava/lang/Object;
+.method public abstract f(J)Ljava/lang/Object;
 .end method
 
-.method public abstract h()Ljava/lang/Object;
+.method public abstract g()Ljava/lang/Object;
 .end method

@@ -1,6 +1,6 @@
 .class public final La3/L;
-.super La3/O;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super La3/N;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -9,111 +9,160 @@
 
 # direct methods
 .method public constructor <init>(Ljava/lang/Class;)V
-    .locals 1
+    .locals 2
 
     .line 1
-    const/4 v0, 0x1
+    const-string v0, "[L"
 
     .line 2
-    invoke-direct {p0, v0}, La3/O;-><init>(Z)V
-
     .line 3
-    .line 4
-    .line 5
-    const-class v0, Landroid/os/Parcelable;
+    const/4 v1, 0x1
 
+    .line 4
+    invoke-direct {p0, v1}, La3/N;-><init>(Z)V
+
+    .line 5
     .line 6
     .line 7
-    invoke-virtual {v0, p1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+    const-class v1, Ljava/io/Serializable;
 
     .line 8
     .line 9
+    invoke-virtual {v1, p1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+
     .line 10
-    move-result v0
-
     .line 11
-    if-nez v0, :cond_1
-
     .line 12
+    move-result v1
+
     .line 13
-    const-class v0, Ljava/io/Serializable;
+    if-eqz v1, :cond_0
 
     .line 14
     .line 15
-    invoke-virtual {v0, p1}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
+    :try_start_0
+    new-instance v1, Ljava/lang/StringBuilder;
 
     .line 16
     .line 17
+    invoke-direct {v1, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
     .line 18
-    move-result v0
-
     .line 19
-    if-eqz v0, :cond_0
-
     .line 20
+    invoke-virtual {p1}, Ljava/lang/Class;->getName()Ljava/lang/String;
+
     .line 21
-    goto :goto_0
-
     .line 22
-    :cond_0
-    new-instance v0, Ljava/lang/StringBuilder;
-
     .line 23
+    move-result-object p1
+
     .line 24
-    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 25
     .line 26
     .line 27
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+    const/16 p1, 0x3b
 
     .line 28
     .line 29
-    .line 30
-    const-string p1, " does not implement Parcelable or Serializable."
+    invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(C)Ljava/lang/StringBuilder;
 
+    .line 30
     .line 31
     .line 32
-    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 33
     .line 34
     .line 35
-    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+    move-result-object p1
 
     .line 36
+    invoke-static {p1}, Ljava/lang/Class;->forName(Ljava/lang/String;)Ljava/lang/Class;
+
     .line 37
     .line 38
-    move-result-object p1
-
     .line 39
-    new-instance v0, Ljava/lang/IllegalArgumentException;
+    move-result-object p1
+    :try_end_0
+    .catch Ljava/lang/ClassNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
     .line 40
-    .line 41
-    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
-
-    .line 42
-    .line 43
-    .line 44
-    move-result-object p1
-
-    .line 45
-    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
-
-    .line 46
-    .line 47
-    .line 48
-    throw v0
-
-    .line 49
-    :cond_1
-    :goto_0
     iput-object p1, p0, La3/L;->r:Ljava/lang/Class;
 
-    .line 50
-    .line 51
+    .line 41
+    .line 42
     return-void
+
+    .line 43
+    :catch_0
+    move-exception p1
+
+    .line 44
+    new-instance v0, Ljava/lang/RuntimeException;
+
+    .line 45
+    .line 46
+    invoke-direct {v0, p1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/Throwable;)V
+
+    .line 47
+    .line 48
+    .line 49
+    throw v0
+
+    .line 50
+    :cond_0
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 51
+    .line 52
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    .line 53
+    .line 54
+    .line 55
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 56
+    .line 57
+    .line 58
+    const-string p1, " does not implement Serializable."
+
+    .line 59
+    .line 60
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 61
+    .line 62
+    .line 63
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 64
+    .line 65
+    .line 66
+    move-result-object p1
+
+    .line 67
+    new-instance v0, Ljava/lang/IllegalArgumentException;
+
+    .line 68
+    .line 69
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    .line 70
+    .line 71
+    .line 72
+    move-result-object p1
+
+    .line 73
+    invoke-direct {v0, p1}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    .line 74
+    .line 75
+    .line 76
+    throw v0
 .end method
 
 
@@ -130,7 +179,7 @@
 
     .line 4
     .line 5
-    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->j(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
+    invoke-static {p1, v0, p2, v1, p2}, LZ/a;->i(Landroid/os/Bundle;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Ljava/lang/Object;
 
     .line 6
     .line 7
@@ -138,6 +187,10 @@
     move-result-object p1
 
     .line 9
+    check-cast p1, [Ljava/io/Serializable;
+
+    .line 10
+    .line 11
     return-object p1
 .end method
 
@@ -168,7 +221,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -177,7 +230,7 @@
 
     .line 7
     .line 8
-    const-string v0, "Parcelables don\'t support default values."
+    const-string v0, "Arrays don\'t support default values."
 
     .line 9
     .line 10
@@ -193,72 +246,33 @@
     .locals 1
 
     .line 1
-    const-string v0, "key"
+    check-cast p3, [Ljava/io/Serializable;
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    const-string v0, "key"
 
     .line 4
     .line 5
-    .line 6
-    iget-object v0, p0, La3/L;->r:Ljava/lang/Class;
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
+    .line 6
     .line 7
     .line 8
-    invoke-virtual {v0, p3}, Ljava/lang/Class;->cast(Ljava/lang/Object;)Ljava/lang/Object;
+    iget-object v0, p0, La3/L;->r:Ljava/lang/Class;
 
     .line 9
     .line 10
-    .line 11
-    if-eqz p3, :cond_2
+    invoke-virtual {v0, p3}, Ljava/lang/Class;->cast(Ljava/lang/Object;)Ljava/lang/Object;
 
+    .line 11
     .line 12
     .line 13
-    instance-of v0, p3, Landroid/os/Parcelable;
+    invoke-virtual {p2, p1, p3}, Landroid/os/Bundle;->putSerializable(Ljava/lang/String;Ljava/io/Serializable;)V
 
     .line 14
     .line 15
-    if-eqz v0, :cond_0
-
     .line 16
-    .line 17
-    goto :goto_0
-
-    .line 18
-    :cond_0
-    instance-of v0, p3, Ljava/io/Serializable;
-
-    .line 19
-    .line 20
-    if-eqz v0, :cond_1
-
-    .line 21
-    .line 22
-    check-cast p3, Ljava/io/Serializable;
-
-    .line 23
-    .line 24
-    invoke-virtual {p2, p1, p3}, Landroid/os/Bundle;->putSerializable(Ljava/lang/String;Ljava/io/Serializable;)V
-
-    .line 25
-    .line 26
-    .line 27
-    :cond_1
-    return-void
-
-    .line 28
-    :cond_2
-    :goto_0
-    check-cast p3, Landroid/os/Parcelable;
-
-    .line 29
-    .line 30
-    invoke-virtual {p2, p1, p3}, Landroid/os/Bundle;->putParcelable(Ljava/lang/String;Landroid/os/Parcelable;)V
-
-    .line 31
-    .line 32
-    .line 33
     return-void
 .end method
 
@@ -321,7 +335,7 @@
 
     .line 25
     .line 26
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 27
     .line 28

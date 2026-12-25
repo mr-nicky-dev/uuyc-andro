@@ -1,38 +1,38 @@
 package p040c8;
 
-import N9.C0645v;
-import Oe.k;
+import Ee.e;
+import P9.C0693q;
+import Qe.k;
 import U3.m;
-import W9.n;
+import Z9.K;
 import android.app.Activity;
 import android.app.Application;
 import android.os.Bundle;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
-import ef.D;
-import ef.O;
-import ef.z0;
-import p000a.a;
-import p014af.d;
-import p023b8.i;
-import p187mf.e;
+import og.c;
+import p024b8.i;
+import p046cf.d;
+import p104gf.D;
+import p104gf.O;
+import p104gf.z0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class f implements Application.ActivityLifecycleCallbacks {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Application f22487a;
+    public final Application f21773a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final m f22488b;
+    public final m f21774b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f22489c;
+    public boolean f21775c;
 
-    public f(Application application, m mVar, C0645v c0645v) {
+    public f(Application application, m mVar, C0693q c0693q) {
         k.e(mVar, "sessionController");
-        this.f22487a = application;
-        this.f22488b = mVar;
+        this.f21773a = application;
+        this.f21774b = mVar;
     }
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
@@ -48,13 +48,13 @@ public final class f implements Application.ActivityLifecycleCallbacks {
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityPaused(Activity activity) {
         k.e(activity, PushConstants.INTENT_ACTIVITY_NAME);
-        this.f22489c = false;
+        this.f21775c = false;
     }
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityResumed(Activity activity) {
         k.e(activity, PushConstants.INTENT_ACTIVITY_NAME);
-        this.f22489c = true;
+        this.f21775c = true;
     }
 
     @Override // android.app.Application.ActivityLifecycleCallbacks
@@ -66,15 +66,15 @@ public final class f implements Application.ActivityLifecycleCallbacks {
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityStarted(Activity activity) {
         k.e(activity, PushConstants.INTENT_ACTIVITY_NAME);
-        m mVar = this.f22488b;
-        synchronized (mVar.f13273c) {
+        m mVar = this.f21774b;
+        synchronized (mVar.f13761c) {
             try {
-                z0 z0Var = (z0) mVar.f13274d;
+                z0 z0Var = (z0) mVar.f13762d;
                 if (z0Var != null) {
                     z0Var.d(null);
                 }
-                if (((CharSequence) ((d) mVar.f13272b).f17415a).length() == 0) {
-                    ((d) mVar.f13272b).f17415a = a.x().toString();
+                if (((CharSequence) ((d) mVar.f13760b).f21875a).length() == 0) {
+                    ((d) mVar.f13760b).f21875a = c.M().toString();
                 }
             } catch (Throwable th) {
                 throw th;
@@ -85,20 +85,20 @@ public final class f implements Application.ActivityLifecycleCallbacks {
     @Override // android.app.Application.ActivityLifecycleCallbacks
     public final void onActivityStopped(Activity activity) {
         k.e(activity, PushConstants.INTENT_ACTIVITY_NAME);
-        if (this.f22489c) {
+        if (this.f21775c) {
             return;
         }
-        m mVar = this.f22488b;
-        synchronized (mVar.f13273c) {
+        m mVar = this.f21774b;
+        synchronized (mVar.f13761c) {
             try {
-                z0 z0Var = (z0) mVar.f13274d;
-                Ce.d dVar = null;
+                z0 z0Var = (z0) mVar.f13762d;
+                e eVar = null;
                 if (z0Var != null) {
                     z0Var.d(null);
                 }
-                i iVar = i.f20558a;
-                e eVar = O.f34832a;
-                mVar.f13274d = D.F(iVar, p187mf.d.f41895c, null, new n(mVar, dVar, 27), 2);
+                i iVar = i.f21105a;
+                p215of.e eVar2 = O.f36813a;
+                mVar.f13762d = D.F(iVar, p215of.d.f43341c, null, new K(mVar, eVar, 16), 2);
             } catch (Throwable th) {
                 throw th;
             }

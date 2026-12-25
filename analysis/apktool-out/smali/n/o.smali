@@ -1,13 +1,13 @@
 .class public final Ln/o;
 .super Lv2/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/view/ActionProvider$VisibilityListener;
 
 
 # instance fields
-.field public a:Lt8/b;
+.field public a:LI4/c;
 
 .field public final b:Landroid/view/ActionProvider;
 
@@ -35,7 +35,7 @@
     .locals 1
 
     .line 1
-    iget-object p1, p0, Ln/o;->a:Lt8/b;
+    iget-object p1, p0, Ln/o;->a:LI4/c;
 
     .line 2
     .line 3
@@ -43,7 +43,7 @@
 
     .line 4
     .line 5
-    iget-object p1, p1, Lt8/b;->a:Ljava/lang/Object;
+    iget-object p1, p1, LI4/c;->b:Ljava/lang/Object;
 
     .line 6
     .line 7

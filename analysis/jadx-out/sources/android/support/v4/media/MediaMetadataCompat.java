@@ -1,57 +1,57 @@
 package android.support.v4.media;
 
-import X.C0896f;
+import X.C0924f;
 import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
 import android.support.v4.media.session.f;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class MediaMetadataCompat implements Parcelable {
     public static final Parcelable.Creator<MediaMetadataCompat> CREATOR;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Bundle f17427a;
+    public final Bundle f17967a;
 
     static {
-        C0896f c0896f = new C0896f(0);
-        c0896f.put("android.media.metadata.TITLE", 1);
-        c0896f.put("android.media.metadata.ARTIST", 1);
-        c0896f.put("android.media.metadata.DURATION", 0);
-        c0896f.put("android.media.metadata.ALBUM", 1);
-        c0896f.put("android.media.metadata.AUTHOR", 1);
-        c0896f.put("android.media.metadata.WRITER", 1);
-        c0896f.put("android.media.metadata.COMPOSER", 1);
-        c0896f.put("android.media.metadata.COMPILATION", 1);
-        c0896f.put("android.media.metadata.DATE", 1);
-        c0896f.put("android.media.metadata.YEAR", 0);
-        c0896f.put("android.media.metadata.GENRE", 1);
-        c0896f.put("android.media.metadata.TRACK_NUMBER", 0);
-        c0896f.put("android.media.metadata.NUM_TRACKS", 0);
-        c0896f.put("android.media.metadata.DISC_NUMBER", 0);
-        c0896f.put("android.media.metadata.ALBUM_ARTIST", 1);
-        c0896f.put("android.media.metadata.ART", 2);
-        c0896f.put("android.media.metadata.ART_URI", 1);
-        c0896f.put("android.media.metadata.ALBUM_ART", 2);
-        c0896f.put("android.media.metadata.ALBUM_ART_URI", 1);
-        c0896f.put("android.media.metadata.USER_RATING", 3);
-        c0896f.put("android.media.metadata.RATING", 3);
-        c0896f.put("android.media.metadata.DISPLAY_TITLE", 1);
-        c0896f.put("android.media.metadata.DISPLAY_SUBTITLE", 1);
-        c0896f.put("android.media.metadata.DISPLAY_DESCRIPTION", 1);
-        c0896f.put("android.media.metadata.DISPLAY_ICON", 2);
-        c0896f.put("android.media.metadata.DISPLAY_ICON_URI", 1);
-        c0896f.put("android.media.metadata.MEDIA_ID", 1);
-        c0896f.put("android.media.metadata.BT_FOLDER_TYPE", 0);
-        c0896f.put("android.media.metadata.MEDIA_URI", 1);
-        c0896f.put("android.media.metadata.ADVERTISEMENT", 0);
-        c0896f.put("android.media.metadata.DOWNLOAD_STATUS", 0);
-        CREATOR = new Gd.a(4);
+        C0924f c0924f = new C0924f(0);
+        c0924f.put("android.media.metadata.TITLE", 1);
+        c0924f.put("android.media.metadata.ARTIST", 1);
+        c0924f.put("android.media.metadata.DURATION", 0);
+        c0924f.put("android.media.metadata.ALBUM", 1);
+        c0924f.put("android.media.metadata.AUTHOR", 1);
+        c0924f.put("android.media.metadata.WRITER", 1);
+        c0924f.put("android.media.metadata.COMPOSER", 1);
+        c0924f.put("android.media.metadata.COMPILATION", 1);
+        c0924f.put("android.media.metadata.DATE", 1);
+        c0924f.put("android.media.metadata.YEAR", 0);
+        c0924f.put("android.media.metadata.GENRE", 1);
+        c0924f.put("android.media.metadata.TRACK_NUMBER", 0);
+        c0924f.put("android.media.metadata.NUM_TRACKS", 0);
+        c0924f.put("android.media.metadata.DISC_NUMBER", 0);
+        c0924f.put("android.media.metadata.ALBUM_ARTIST", 1);
+        c0924f.put("android.media.metadata.ART", 2);
+        c0924f.put("android.media.metadata.ART_URI", 1);
+        c0924f.put("android.media.metadata.ALBUM_ART", 2);
+        c0924f.put("android.media.metadata.ALBUM_ART_URI", 1);
+        c0924f.put("android.media.metadata.USER_RATING", 3);
+        c0924f.put("android.media.metadata.RATING", 3);
+        c0924f.put("android.media.metadata.DISPLAY_TITLE", 1);
+        c0924f.put("android.media.metadata.DISPLAY_SUBTITLE", 1);
+        c0924f.put("android.media.metadata.DISPLAY_DESCRIPTION", 1);
+        c0924f.put("android.media.metadata.DISPLAY_ICON", 2);
+        c0924f.put("android.media.metadata.DISPLAY_ICON_URI", 1);
+        c0924f.put("android.media.metadata.MEDIA_ID", 1);
+        c0924f.put("android.media.metadata.BT_FOLDER_TYPE", 0);
+        c0924f.put("android.media.metadata.MEDIA_URI", 1);
+        c0924f.put("android.media.metadata.ADVERTISEMENT", 0);
+        c0924f.put("android.media.metadata.DOWNLOAD_STATUS", 0);
+        CREATOR = new Id.a(4);
     }
 
     public MediaMetadataCompat(Parcel parcel) {
-        this.f17427a = parcel.readBundle(f.class.getClassLoader());
+        this.f17967a = parcel.readBundle(f.class.getClassLoader());
     }
 
     @Override // android.os.Parcelable
@@ -60,7 +60,7 @@ public final class MediaMetadataCompat implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public final void writeToParcel(Parcel parcel, int i10) {
-        parcel.writeBundle(this.f17427a);
+    public final void writeToParcel(Parcel parcel, int i7) {
+        parcel.writeBundle(this.f17967a);
     }
 }

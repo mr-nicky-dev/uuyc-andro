@@ -1,65 +1,265 @@
 .class public final Lef/e;
-.super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
-
-
-# static fields
-.field public static final synthetic b:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
+.super LJ0/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:[Lef/G;
+.field public final d:[Ljava/lang/Object;
 
-.field private volatile synthetic notCompletedCount$volatile:I
+.field public final e:Lef/h;
 
 
 # direct methods
-.method static constructor <clinit>()V
-    .locals 2
+.method public constructor <init>([Ljava/lang/Object;[Ljava/lang/Object;III)V
+    .locals 1
 
     .line 1
-    const-class v0, Lef/e;
+    const-string v0, "root"
 
     .line 2
     .line 3
-    const-string v1, "notCompletedCount$volatile"
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
-    invoke-static {v0, v1}, Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;->newUpdater(Ljava/lang/Class;Ljava/lang/String;)Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
     .line 6
+    const-string v0, "tail"
+
     .line 7
     .line 8
-    move-result-object v0
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 9
-    sput-object v0, Lef/e;->b:Ljava/util/concurrent/atomic/AtomicIntegerFieldUpdater;
-
     .line 10
     .line 11
+    const/4 v0, 0x1
+
+    .line 12
+    invoke-direct {p0, p3, p4, v0}, LJ0/a;-><init>(III)V
+
+    .line 13
+    .line 14
+    .line 15
+    iput-object p2, p0, Lef/e;->d:[Ljava/lang/Object;
+
+    .line 16
+    .line 17
+    add-int/lit8 p4, p4, -0x1
+
+    .line 18
+    .line 19
+    and-int/lit8 p2, p4, -0x20
+
+    .line 20
+    .line 21
+    if-le p3, p2, :cond_0
+
+    .line 22
+    .line 23
+    move p3, p2
+
+    .line 24
+    :cond_0
+    new-instance p4, Lef/h;
+
+    .line 25
+    .line 26
+    invoke-direct {p4, p1, p3, p2, p5}, Lef/h;-><init>([Ljava/lang/Object;III)V
+
+    .line 27
+    .line 28
+    .line 29
+    iput-object p4, p0, Lef/e;->e:Lef/h;
+
+    .line 30
+    .line 31
     return-void
 .end method
 
-.method public constructor <init>([Lef/G;)V
-    .locals 0
+
+# virtual methods
+.method public final next()Ljava/lang/Object;
+    .locals 3
 
     .line 1
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+    invoke-virtual {p0}, LJ0/a;->hasNext()Z
 
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Lef/e;->a:[Lef/G;
+    move-result v0
 
     .line 5
-    .line 6
-    array-length p1, p1
+    if-eqz v0, :cond_1
 
+    .line 6
     .line 7
-    iput p1, p0, Lef/e;->notCompletedCount$volatile:I
+    iget-object v0, p0, Lef/e;->e:Lef/h;
 
     .line 8
     .line 9
-    return-void
+    invoke-virtual {v0}, LJ0/a;->hasNext()Z
+
+    .line 10
+    .line 11
+    .line 12
+    move-result v1
+
+    .line 13
+    if-eqz v1, :cond_0
+
+    .line 14
+    .line 15
+    iget v1, p0, LJ0/a;->b:I
+
+    .line 16
+    .line 17
+    add-int/lit8 v1, v1, 0x1
+
+    .line 18
+    .line 19
+    iput v1, p0, LJ0/a;->b:I
+
+    .line 20
+    .line 21
+    invoke-virtual {v0}, Lef/h;->next()Ljava/lang/Object;
+
+    .line 22
+    .line 23
+    .line 24
+    move-result-object v0
+
+    .line 25
+    return-object v0
+
+    .line 26
+    :cond_0
+    iget v1, p0, LJ0/a;->b:I
+
+    .line 27
+    .line 28
+    add-int/lit8 v2, v1, 0x1
+
+    .line 29
+    .line 30
+    iput v2, p0, LJ0/a;->b:I
+
+    .line 31
+    .line 32
+    iget v0, v0, LJ0/a;->c:I
+
+    .line 33
+    .line 34
+    sub-int/2addr v1, v0
+
+    .line 35
+    iget-object v0, p0, Lef/e;->d:[Ljava/lang/Object;
+
+    .line 36
+    .line 37
+    aget-object v0, v0, v1
+
+    .line 38
+    .line 39
+    return-object v0
+
+    .line 40
+    :cond_1
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    .line 41
+    .line 42
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    .line 43
+    .line 44
+    .line 45
+    throw v0
+.end method
+
+.method public final previous()Ljava/lang/Object;
+    .locals 3
+
+    .line 1
+    invoke-virtual {p0}, LJ0/a;->hasPrevious()Z
+
+    .line 2
+    .line 3
+    .line 4
+    move-result v0
+
+    .line 5
+    if-eqz v0, :cond_1
+
+    .line 6
+    .line 7
+    iget v0, p0, LJ0/a;->b:I
+
+    .line 8
+    .line 9
+    iget-object v1, p0, Lef/e;->e:Lef/h;
+
+    .line 10
+    .line 11
+    iget v2, v1, LJ0/a;->c:I
+
+    .line 12
+    .line 13
+    if-le v0, v2, :cond_0
+
+    .line 14
+    .line 15
+    add-int/lit8 v0, v0, -0x1
+
+    .line 16
+    .line 17
+    iput v0, p0, LJ0/a;->b:I
+
+    .line 18
+    .line 19
+    sub-int/2addr v0, v2
+
+    .line 20
+    iget-object v1, p0, Lef/e;->d:[Ljava/lang/Object;
+
+    .line 21
+    .line 22
+    aget-object v0, v1, v0
+
+    .line 23
+    .line 24
+    return-object v0
+
+    .line 25
+    :cond_0
+    add-int/lit8 v0, v0, -0x1
+
+    .line 26
+    .line 27
+    iput v0, p0, LJ0/a;->b:I
+
+    .line 28
+    .line 29
+    invoke-virtual {v1}, Lef/h;->previous()Ljava/lang/Object;
+
+    .line 30
+    .line 31
+    .line 32
+    move-result-object v0
+
+    .line 33
+    return-object v0
+
+    .line 34
+    :cond_1
+    new-instance v0, Ljava/util/NoSuchElementException;
+
+    .line 35
+    .line 36
+    invoke-direct {v0}, Ljava/util/NoSuchElementException;-><init>()V
+
+    .line 37
+    .line 38
+    .line 39
+    throw v0
 .end method

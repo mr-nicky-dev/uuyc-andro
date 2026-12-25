@@ -111,15 +111,15 @@
 
     .line 45
     :cond_1
-    new-instance v0, LI4/c;
+    new-instance v0, LU7/e;
 
     .line 46
     .line 47
-    const/16 v1, 0x18
+    const/16 v1, 0x19
 
     .line 48
     .line 49
-    invoke-direct {v0, v1}, LI4/c;-><init>(I)V
+    invoke-direct {v0, v1}, LU7/e;-><init>(I)V
 
     .line 50
     .line 51
@@ -171,7 +171,7 @@
     .line 75
     .line 76
     .line 77
-    iget-object v0, v0, LI4/c;->b:Ljava/lang/Object;
+    iget-object v0, v0, LU7/e;->a:Ljava/lang/Object;
 
     .line 78
     .line 79

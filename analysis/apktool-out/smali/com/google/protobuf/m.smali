@@ -1,6 +1,6 @@
 .class public final Lcom/google/protobuf/m;
 .super Lcom/google/protobuf/n;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -172,7 +172,7 @@
     return p1
 .end method
 
-.method public final l(I)B
+.method public final k(I)B
     .locals 1
 
     .line 1
@@ -194,22 +194,22 @@
     return p1
 .end method
 
-.method public final size()I
+.method public final s()I
     .locals 1
 
     .line 1
-    iget v0, p0, Lcom/google/protobuf/m;->f:I
+    iget v0, p0, Lcom/google/protobuf/m;->e:I
 
     .line 2
     .line 3
     return v0
 .end method
 
-.method public final t()I
+.method public final size()I
     .locals 1
 
     .line 1
-    iget v0, p0, Lcom/google/protobuf/m;->e:I
+    iget v0, p0, Lcom/google/protobuf/m;->f:I
 
     .line 2
     .line 3

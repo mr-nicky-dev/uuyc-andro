@@ -1,29 +1,29 @@
 package X6;
 
-import B.C0110d;
+import B.C0079d;
 import java.lang.reflect.Method;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class n extends r {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Method f15286b;
+    public final /* synthetic */ Method f15545b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ Object f15287c;
+    public final /* synthetic */ Object f15546c;
 
     public n(Object obj, Method method) {
-        this.f15286b = method;
-        this.f15287c = obj;
+        this.f15545b = method;
+        this.f15546c = obj;
     }
 
     @Override // X6.r
     public final Object a(Class cls) {
-        String strE = C0110d.E(cls);
+        String strE = C0079d.E(cls);
         if (strE != null) {
             throw new AssertionError("UnsafeAllocator is used for non-instantiable type: ".concat(strE));
         }
-        return this.f15286b.invoke(this.f15287c, cls);
+        return this.f15545b.invoke(this.f15546c, cls);
     }
 }

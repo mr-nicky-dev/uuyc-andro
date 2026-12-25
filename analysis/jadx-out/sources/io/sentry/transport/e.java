@@ -1,9 +1,10 @@
 package io.sentry.transport;
 
+import A0.w;
 import com.sensorsdata.analytics.android.sdk.util.Base64Coder;
 import com.xiaomi.mipush.sdk.Constants;
-import io.sentry.C2088l2;
-import io.sentry.EnumC2089m;
+import io.sentry.C2091l2;
+import io.sentry.EnumC2092m;
 import io.sentry.S;
 import io.sentry.U1;
 import io.sentry.o2;
@@ -25,48 +26,48 @@ import java.util.zip.GZIPOutputStream;
 import javax.net.ssl.HttpsURLConnection;
 import javax.net.ssl.SSLSocketFactory;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class e {
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final Charset f39198e = Charset.forName(Base64Coder.CHARSET_UTF8);
+    public static final Charset f39487e = Charset.forName(Base64Coder.CHARSET_UTF8);
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final Proxy f39199a;
+    public final Proxy f39488a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final I7.g f39200b;
+    public final w f39489b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final o2 f39201c;
+    public final o2 f39490c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final p f39202d;
+    public final p f39491d;
 
-    public e(o2 o2Var, I7.g gVar, p pVar) {
+    public e(o2 o2Var, w wVar, p pVar) {
         Proxy proxy;
-        this.f39200b = gVar;
-        this.f39201c = o2Var;
-        this.f39202d = pVar;
-        C2088l2 proxy2 = o2Var.getProxy();
+        this.f39489b = wVar;
+        this.f39490c = o2Var;
+        this.f39491d = pVar;
+        C2091l2 proxy2 = o2Var.getProxy();
         if (proxy2 != null) {
-            String str = proxy2.f38836b;
+            String str = proxy2.f39125b;
             try {
-                proxy = new Proxy(Proxy.Type.HTTP, new InetSocketAddress(proxy2.f38835a, Integer.parseInt(str)));
+                proxy = new Proxy(Proxy.Type.HTTP, new InetSocketAddress(proxy2.f39124a, Integer.parseInt(str)));
             } catch (NumberFormatException e5) {
-                this.f39201c.getLogger().f(U1.ERROR, e5, H.b.h("Failed to parse Sentry Proxy port: ", str, ". Proxy is ignored"), new Object[0]);
+                this.f39490c.getLogger().d(U1.ERROR, e5, H.b.h("Failed to parse Sentry Proxy port: ", str, ". Proxy is ignored"), new Object[0]);
                 proxy = null;
             }
         } else {
             proxy = null;
         }
-        this.f39199a = proxy;
+        this.f39488a = proxy;
         if (proxy == null || o2Var.getProxy() == null) {
             return;
         }
-        String str2 = o2Var.getProxy().f38837c;
-        String str3 = o2Var.getProxy().f38838d;
+        String str2 = o2Var.getProxy().f39126c;
+        String str3 = o2Var.getProxy().f39127d;
         if (str2 == null || str3 == null) {
             return;
         }
@@ -87,7 +88,7 @@ public final class e {
         try {
             InputStream errorStream = httpURLConnection.getErrorStream();
             try {
-                BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(errorStream, f39198e));
+                BufferedReader bufferedReader = new BufferedReader(new InputStreamReader(errorStream, f39487e));
                 try {
                     StringBuilder sb2 = new StringBuilder();
                     boolean z = true;
@@ -135,38 +136,38 @@ public final class e {
         }
     }
 
-    public final O4.c c(HttpURLConnection httpURLConnection) {
-        o2 o2Var = this.f39201c;
+    public final Z4.a c(HttpURLConnection httpURLConnection) {
+        o2 o2Var = this.f39490c;
         try {
             int responseCode = httpURLConnection.getResponseCode();
             e(httpURLConnection, responseCode);
             if (responseCode == 200) {
-                o2Var.getLogger().l(U1.DEBUG, "Envelope sent successfully.", new Object[0]);
-                return s.j;
+                o2Var.getLogger().k(U1.DEBUG, "Envelope sent successfully.", new Object[0]);
+                return s.f39510b;
             }
             S logger = o2Var.getLogger();
             U1 u10 = U1.ERROR;
-            logger.l(u10, "Request failed, API returned %s", Integer.valueOf(responseCode));
+            logger.k(u10, "Request failed, API returned %s", Integer.valueOf(responseCode));
             if (o2Var.isDebug()) {
-                o2Var.getLogger().l(u10, "%s", b(httpURLConnection));
+                o2Var.getLogger().k(u10, "%s", b(httpURLConnection));
             }
             return new r(responseCode);
         } catch (IOException e5) {
-            o2Var.getLogger().f(U1.ERROR, e5, "Error reading and logging the response stream", new Object[0]);
+            o2Var.getLogger().d(U1.ERROR, e5, "Error reading and logging the response stream", new Object[0]);
             return new r(-1);
         } finally {
             a(httpURLConnection);
         }
     }
 
-    public final O4.c d(U3.l lVar) {
-        o2 o2Var = this.f39201c;
+    public final Z4.a d(U3.e eVar) {
+        o2 o2Var = this.f39490c;
         o2Var.getSocketTagger().b();
-        I7.g gVar = this.f39200b;
-        URL url = (URL) gVar.f7505b;
-        Proxy proxy = this.f39199a;
+        w wVar = this.f39489b;
+        URL url = (URL) wVar.f1145b;
+        Proxy proxy = this.f39488a;
         HttpURLConnection httpURLConnection = (HttpURLConnection) (proxy == null ? url.openConnection() : url.openConnection(proxy));
-        for (Map.Entry entry : ((HashMap) gVar.f7506c).entrySet()) {
+        for (Map.Entry entry : ((HashMap) wVar.f1146c).entrySet()) {
             httpURLConnection.setRequestProperty((String) entry.getKey(), (String) entry.getValue());
         }
         httpURLConnection.setRequestMethod("POST");
@@ -187,7 +188,7 @@ public final class e {
             try {
                 GZIPOutputStream gZIPOutputStream = new GZIPOutputStream(outputStream);
                 try {
-                    o2Var.getSerializer().d(lVar, gZIPOutputStream);
+                    o2Var.getSerializer().c(eVar, gZIPOutputStream);
                     gZIPOutputStream.close();
                     if (outputStream != null) {
                         outputStream.close();
@@ -212,7 +213,7 @@ public final class e {
             }
         } catch (Throwable th5) {
             try {
-                o2Var.getLogger().f(U1.ERROR, th5, "An exception occurred while submitting the envelope to the Sentry server.", new Object[0]);
+                o2Var.getLogger().d(U1.ERROR, th5, "An exception occurred while submitting the envelope to the Sentry server.", new Object[0]);
             } finally {
                 c(httpURLConnection);
                 o2Var.getSocketTagger().a();
@@ -221,7 +222,7 @@ public final class e {
         return c(httpURLConnection);
     }
 
-    public final void e(HttpURLConnection httpURLConnection, int i10) {
+    public final void e(HttpURLConnection httpURLConnection, int i7) {
         long j;
         String[] strArr;
         long j10;
@@ -229,44 +230,44 @@ public final class e {
         String string;
         String headerField = httpURLConnection.getHeaderField("Retry-After");
         String headerField2 = httpURLConnection.getHeaderField("X-Sentry-Rate-Limits");
-        p pVar = this.f39202d;
-        o2 o2Var = pVar.f39214b;
-        d dVar = pVar.f39213a;
+        p pVar = this.f39491d;
+        o2 o2Var = pVar.f39503b;
+        d dVar = pVar.f39502a;
         double d9 = 1000.0d;
         if (headerField2 == null) {
-            if (i10 == 429) {
+            if (i7 == 429) {
                 if (headerField != null) {
                     try {
                         j = (long) (Double.parseDouble(headerField) * 1000.0d);
                     } catch (NumberFormatException unused) {
-                        j = com.heytap.mcssdk.constant.a.f25238d;
+                        j = com.heytap.mcssdk.constant.a.f24471d;
                     }
                 } else {
-                    j = com.heytap.mcssdk.constant.a.f25238d;
+                    j = com.heytap.mcssdk.constant.a.f24471d;
                 }
                 dVar.getClass();
-                pVar.c(EnumC2089m.All, new Date(System.currentTimeMillis() + j));
+                pVar.c(EnumC2092m.All, new Date(System.currentTimeMillis() + j));
                 return;
             }
             return;
         }
-        int i11 = -1;
+        int i10 = -1;
         String[] strArrSplit = headerField2.split(",", -1);
         int length = strArrSplit.length;
+        int i11 = 0;
         int i12 = 0;
-        int i13 = 0;
-        while (i13 < length) {
-            String[] strArrSplit2 = strArrSplit[i13].replace(" ", "").split(Constants.COLON_SEPARATOR, i11);
+        while (i12 < length) {
+            String[] strArrSplit2 = strArrSplit[i12].replace(" ", "").split(Constants.COLON_SEPARATOR, i10);
             if (strArrSplit2.length > 0) {
-                String str = strArrSplit2[i12];
+                String str = strArrSplit2[i11];
                 if (str != null) {
                     try {
                         j10 = (long) (Double.parseDouble(str) * d9);
                     } catch (NumberFormatException unused2) {
-                        j10 = com.heytap.mcssdk.constant.a.f25238d;
+                        j10 = com.heytap.mcssdk.constant.a.f24471d;
                     }
                 } else {
-                    j10 = com.heytap.mcssdk.constant.a.f25238d;
+                    j10 = com.heytap.mcssdk.constant.a.f24471d;
                 }
                 if (strArrSplit2.length > 1) {
                     String str2 = strArrSplit2[1];
@@ -274,20 +275,20 @@ public final class e {
                     Date date = new Date(System.currentTimeMillis() + j10);
                     if (str2 == null || str2.isEmpty()) {
                         strArr = strArrSplit;
-                        pVar.c(EnumC2089m.All, date);
+                        pVar.c(EnumC2092m.All, date);
                     } else {
-                        String[] strArrSplit3 = str2.split(";", i11);
+                        String[] strArrSplit3 = str2.split(";", i10);
                         int length2 = strArrSplit3.length;
-                        int i14 = i12;
-                        while (i14 < length2) {
-                            String str3 = strArrSplit3[i14];
-                            EnumC2089m enumC2089mValueOf = EnumC2089m.Unknown;
+                        int i13 = i11;
+                        while (i13 < length2) {
+                            String str3 = strArrSplit3[i13];
+                            EnumC2092m enumC2092mValueOf = EnumC2092m.Unknown;
                             try {
-                                Charset charset = io.sentry.util.j.f39246a;
+                                Charset charset = io.sentry.util.j.f39537a;
                                 if (str3 == null || str3.isEmpty()) {
                                     string = str3;
                                 } else {
-                                    String[] strArrSplit4 = io.sentry.util.j.f39247b.split(str3, i11);
+                                    String[] strArrSplit4 = io.sentry.util.j.f39538b.split(str3, i10);
                                     StringBuilder sb2 = new StringBuilder();
                                     for (String str4 : strArrSplit4) {
                                         sb2.append(io.sentry.util.j.b(str4));
@@ -295,27 +296,27 @@ public final class e {
                                     string = sb2.toString();
                                 }
                                 if (string != null) {
-                                    enumC2089mValueOf = EnumC2089m.valueOf(string);
+                                    enumC2092mValueOf = EnumC2092m.valueOf(string);
                                     strArr2 = strArrSplit;
                                 } else {
                                     strArr2 = strArrSplit;
                                     try {
-                                        o2Var.getLogger().l(U1.ERROR, "Couldn't capitalize: %s", str3);
+                                        o2Var.getLogger().k(U1.ERROR, "Couldn't capitalize: %s", str3);
                                     } catch (IllegalArgumentException e5) {
                                         e = e5;
-                                        o2Var.getLogger().f(U1.INFO, e, "Unknown category: %s", str3);
+                                        o2Var.getLogger().d(U1.INFO, e, "Unknown category: %s", str3);
                                     }
                                 }
                             } catch (IllegalArgumentException e8) {
                                 e = e8;
                                 strArr2 = strArrSplit;
                             }
-                            if (!EnumC2089m.Unknown.equals(enumC2089mValueOf)) {
-                                pVar.c(enumC2089mValueOf, date);
+                            if (!EnumC2092m.Unknown.equals(enumC2092mValueOf)) {
+                                pVar.c(enumC2092mValueOf, date);
                             }
-                            i14++;
+                            i13++;
                             strArrSplit = strArr2;
-                            i11 = -1;
+                            i10 = -1;
                         }
                         strArr = strArrSplit;
                     }
@@ -326,11 +327,11 @@ public final class e {
                 strArr = strArrSplit;
                 d9 = d9;
             }
-            i13++;
+            i12++;
             d9 = d9;
             strArrSplit = strArr;
-            i11 = -1;
-            i12 = 0;
+            i10 = -1;
+            i11 = 0;
         }
     }
 }

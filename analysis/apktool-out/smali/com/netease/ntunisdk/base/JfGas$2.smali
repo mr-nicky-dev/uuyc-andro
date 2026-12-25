@@ -1,6 +1,6 @@
 .class final Lcom/netease/ntunisdk/base/JfGas$2;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lcom/netease/ntunisdk/base/utils/HTTPCallback;
@@ -132,7 +132,7 @@
     .line 33
     .line 34
     .line 35
-    invoke-static {v0, v6, v4}, Lc0/c0;->v(Lorg/json/JSONException;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {v0, v6, v4}, Lcom/meizu/cloud/pushsdk/handler/e;->z(Lorg/json/JSONException;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     .line 36
     .line 37

@@ -1,6 +1,6 @@
 .class public Lcom/remote/provider/BlinkFragment;
 .super Lcom/remote/provider/BaseFragment;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -54,7 +54,7 @@
 
 
 # virtual methods
-.method public i()Ljava/lang/String;
+.method public h()Ljava/lang/String;
     .locals 1
 
     .line 1
@@ -65,11 +65,11 @@
     return-object v0
 .end method
 
-.method public final k()Z
+.method public final j()Z
     .locals 2
 
     .line 1
-    sget-object v0, Lha/s;->a:Lye/p;
+    sget-object v0, Lja/q;->a:LAe/q;
 
     .line 2
     .line 3
@@ -85,12 +85,12 @@
 
     .line 8
     .line 9
-    invoke-static {v0, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 10
     .line 11
     .line 12
-    invoke-static {v0}, Lha/s;->b(Landroid/content/Context;)Z
+    invoke-static {v0}, Lja/q;->b(Landroid/content/Context;)Z
 
     .line 13
     .line 14
@@ -101,7 +101,7 @@
     return v0
 .end method
 
-.method public l()V
+.method public k()V
     .locals 2
 
     .line 1
@@ -140,7 +140,7 @@
 
     .line 19
     .line 20
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 21
     .line 22
@@ -156,7 +156,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -170,7 +170,7 @@
 
     .line 10
     .line 11
-    invoke-static {v0, p1}, Lde/e;->F(Landroid/content/res/Configuration;Landroid/content/res/Configuration;)Z
+    invoke-static {v0, p1}, Lm5/c;->v(Landroid/content/res/Configuration;Landroid/content/res/Configuration;)Z
 
     .line 12
     .line 13
@@ -194,14 +194,14 @@
 
     .line 22
     .line 23
-    new-instance v2, Lcc/b;
+    new-instance v2, Lec/b;
 
     .line 24
     .line 25
     const/4 v3, 0x0
 
     .line 26
-    invoke-direct {v2, p0, v3}, Lcc/b;-><init>(Lcom/remote/provider/BlinkFragment;I)V
+    invoke-direct {v2, p0, v3}, Lec/b;-><init>(Lcom/remote/provider/BlinkFragment;I)V
 
     .line 27
     .line 28
@@ -264,12 +264,12 @@
 
     .line 22
     .line 23
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 24
     .line 25
     .line 26
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 27
     .line 28
@@ -333,12 +333,12 @@
 
     .line 22
     .line 23
-    invoke-static {v0, v1}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v1}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 24
     .line 25
     .line 26
-    sget-object v1, Lrb/a;->b:Ljava/lang/String;
+    sget-object v1, Ltb/a;->b:Ljava/lang/String;
 
     .line 27
     .line 28
@@ -363,7 +363,7 @@
 
     .line 38
     .line 39
-    invoke-virtual {p0}, Lcom/remote/provider/BlinkFragment;->i()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/remote/provider/BlinkFragment;->h()Ljava/lang/String;
 
     .line 40
     .line 41
@@ -371,7 +371,7 @@
     move-result-object v0
 
     .line 43
-    invoke-static {v0}, LY4/b;->F(Ljava/lang/String;)V
+    invoke-static {v0}, LD5/h;->M(Ljava/lang/String;)V
 
     .line 44
     .line 45
@@ -388,7 +388,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -447,7 +447,7 @@
 
     .line 33
     .line 34
-    invoke-virtual {p0}, Lcom/remote/provider/BlinkFragment;->k()Z
+    invoke-virtual {p0}, Lcom/remote/provider/BlinkFragment;->j()Z
 
     .line 35
     .line 36
@@ -459,7 +459,7 @@
 
     .line 39
     .line 40
-    invoke-virtual {p0}, Lcom/remote/provider/BlinkFragment;->l()V
+    invoke-virtual {p0}, Lcom/remote/provider/BlinkFragment;->k()V
 
     .line 41
     .line 42
@@ -469,14 +469,14 @@
 
     .line 44
     :cond_1
-    new-instance p2, Lcc/b;
+    new-instance p2, Lec/b;
 
     .line 45
     .line 46
     const/4 v0, 0x1
 
     .line 47
-    invoke-direct {p2, p0, v0}, Lcc/b;-><init>(Lcom/remote/provider/BlinkFragment;I)V
+    invoke-direct {p2, p0, v0}, Lec/b;-><init>(Lcom/remote/provider/BlinkFragment;I)V
 
     .line 48
     .line 49

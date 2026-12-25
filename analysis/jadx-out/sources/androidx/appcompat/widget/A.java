@@ -6,32 +6,32 @@ import android.util.Log;
 import android.widget.ListAdapter;
 import android.widget.ListView;
 import androidx.appcompat.app.AlertDialog;
-import androidx.appcompat.app.C1069g;
-import androidx.appcompat.app.C1072j;
+import androidx.appcompat.app.C1101g;
+import androidx.appcompat.app.C1104j;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class A implements G, DialogInterface.OnClickListener {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public AlertDialog f17701a;
+    public AlertDialog f18241a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public B f17702b;
+    public B f18242b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public CharSequence f17703c;
+    public CharSequence f18243c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ AppCompatSpinner f17704d;
+    public final /* synthetic */ AppCompatSpinner f18244d;
 
     public A(AppCompatSpinner appCompatSpinner) {
-        this.f17704d = appCompatSpinner;
+        this.f18244d = appCompatSpinner;
     }
 
     @Override // androidx.appcompat.widget.G
     public final boolean b() {
-        AlertDialog alertDialog = this.f17701a;
+        AlertDialog alertDialog = this.f18241a;
         if (alertDialog != null) {
             return alertDialog.isShowing();
         }
@@ -45,21 +45,21 @@ public final class A implements G, DialogInterface.OnClickListener {
 
     @Override // androidx.appcompat.widget.G
     public final void dismiss() {
-        AlertDialog alertDialog = this.f17701a;
+        AlertDialog alertDialog = this.f18241a;
         if (alertDialog != null) {
             alertDialog.dismiss();
-            this.f17701a = null;
+            this.f18241a = null;
         }
     }
 
     @Override // androidx.appcompat.widget.G
-    public final void f(int i10) {
+    public final void f(int i7) {
         Log.e("AppCompatSpinner", "Cannot set horizontal offset for MODE_DIALOG, ignoring");
     }
 
     @Override // androidx.appcompat.widget.G
     public final CharSequence g() {
-        return this.f17703c;
+        return this.f18243c;
     }
 
     @Override // androidx.appcompat.widget.G
@@ -69,7 +69,7 @@ public final class A implements G, DialogInterface.OnClickListener {
 
     @Override // androidx.appcompat.widget.G
     public final void j(CharSequence charSequence) {
-        this.f17703c = charSequence;
+        this.f18243c = charSequence;
     }
 
     @Override // androidx.appcompat.widget.G
@@ -78,39 +78,39 @@ public final class A implements G, DialogInterface.OnClickListener {
     }
 
     @Override // androidx.appcompat.widget.G
-    public final void l(int i10) {
+    public final void l(int i7) {
         Log.e("AppCompatSpinner", "Cannot set vertical offset for MODE_DIALOG, ignoring");
     }
 
     @Override // androidx.appcompat.widget.G
-    public final void m(int i10) {
+    public final void m(int i7) {
         Log.e("AppCompatSpinner", "Cannot set horizontal (original) offset for MODE_DIALOG, ignoring");
     }
 
     @Override // androidx.appcompat.widget.G
-    public final void n(int i10, int i11) {
-        if (this.f17702b == null) {
+    public final void n(int i7, int i10) {
+        if (this.f18242b == null) {
             return;
         }
-        AppCompatSpinner appCompatSpinner = this.f17704d;
-        C1072j c1072j = new C1072j(appCompatSpinner.getPopupContext());
-        CharSequence charSequence = this.f17703c;
-        C1069g c1069g = c1072j.f17643a;
+        AppCompatSpinner appCompatSpinner = this.f18244d;
+        C1104j c1104j = new C1104j(appCompatSpinner.getPopupContext());
+        CharSequence charSequence = this.f18243c;
+        C1101g c1101g = c1104j.f18183a;
         if (charSequence != null) {
-            c1069g.f17590d = charSequence;
+            c1101g.f18130d = charSequence;
         }
-        B b4 = this.f17702b;
+        B b4 = this.f18242b;
         int selectedItemPosition = appCompatSpinner.getSelectedItemPosition();
-        c1069g.f17599o = b4;
-        c1069g.f17600p = this;
-        c1069g.f17603s = selectedItemPosition;
-        c1069g.f17602r = true;
-        AlertDialog alertDialogA = c1072j.a();
-        this.f17701a = alertDialogA;
+        c1101g.f18139o = b4;
+        c1101g.f18140p = this;
+        c1101g.f18143s = selectedItemPosition;
+        c1101g.f18142r = true;
+        AlertDialog alertDialogA = c1104j.a();
+        this.f18241a = alertDialogA;
         ListView listView = alertDialogA.getListView();
-        listView.setTextDirection(i10);
-        listView.setTextAlignment(i11);
-        this.f17701a.show();
+        listView.setTextDirection(i7);
+        listView.setTextAlignment(i10);
+        this.f18241a.show();
     }
 
     @Override // androidx.appcompat.widget.G
@@ -119,17 +119,17 @@ public final class A implements G, DialogInterface.OnClickListener {
     }
 
     @Override // android.content.DialogInterface.OnClickListener
-    public final void onClick(DialogInterface dialogInterface, int i10) {
-        AppCompatSpinner appCompatSpinner = this.f17704d;
-        appCompatSpinner.setSelection(i10);
+    public final void onClick(DialogInterface dialogInterface, int i7) {
+        AppCompatSpinner appCompatSpinner = this.f18244d;
+        appCompatSpinner.setSelection(i7);
         if (appCompatSpinner.getOnItemClickListener() != null) {
-            appCompatSpinner.performItemClick(null, i10, this.f17702b.getItemId(i10));
+            appCompatSpinner.performItemClick(null, i7, this.f18242b.getItemId(i7));
         }
         dismiss();
     }
 
     @Override // androidx.appcompat.widget.G
-    public final void q(ListAdapter listAdapter) {
-        this.f17702b = (B) listAdapter;
+    public final void p(ListAdapter listAdapter) {
+        this.f18242b = (B) listAdapter;
     }
 }

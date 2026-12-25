@@ -2,7 +2,7 @@ package com.netease.ntunisdk.okio;
 
 import javax.annotation.Nullable;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 final class Segment {
     static final int SHARE_MINIMUM = 1024;
@@ -27,11 +27,11 @@ final class Segment {
             throw new IllegalStateException();
         }
         if (segment.owner) {
-            int i10 = this.limit - this.pos;
-            if (i10 > (8192 - segment.limit) + (segment.shared ? 0 : segment.pos)) {
+            int i7 = this.limit - this.pos;
+            if (i7 > (8192 - segment.limit) + (segment.shared ? 0 : segment.pos)) {
                 return;
             }
-            writeTo(segment, i10);
+            writeTo(segment, i7);
             pop();
             SegmentPool.recycle(this);
         }
@@ -62,19 +62,19 @@ final class Segment {
         return new Segment(this.data, this.pos, this.limit, true, false);
     }
 
-    public final Segment split(int i10) {
+    public final Segment split(int i7) {
         Segment segmentTake;
-        if (i10 <= 0 || i10 > this.limit - this.pos) {
+        if (i7 <= 0 || i7 > this.limit - this.pos) {
             throw new IllegalArgumentException();
         }
-        if (i10 >= 1024) {
+        if (i7 >= 1024) {
             segmentTake = sharedCopy();
         } else {
             segmentTake = SegmentPool.take();
-            System.arraycopy(this.data, this.pos, segmentTake.data, 0, i10);
+            System.arraycopy(this.data, this.pos, segmentTake.data, 0, i7);
         }
-        segmentTake.limit = segmentTake.pos + i10;
-        this.pos += i10;
+        segmentTake.limit = segmentTake.pos + i7;
+        this.pos += i7;
         this.prev.push(segmentTake);
         return segmentTake;
     }
@@ -83,33 +83,33 @@ final class Segment {
         return new Segment((byte[]) this.data.clone(), this.pos, this.limit, false, true);
     }
 
-    public final void writeTo(Segment segment, int i10) {
+    public final void writeTo(Segment segment, int i7) {
         if (!segment.owner) {
             throw new IllegalArgumentException();
         }
-        int i11 = segment.limit;
-        if (i11 + i10 > SIZE) {
+        int i10 = segment.limit;
+        if (i10 + i7 > SIZE) {
             if (segment.shared) {
                 throw new IllegalArgumentException();
             }
-            int i12 = segment.pos;
-            if ((i11 + i10) - i12 > SIZE) {
+            int i11 = segment.pos;
+            if ((i10 + i7) - i11 > SIZE) {
                 throw new IllegalArgumentException();
             }
             byte[] bArr = segment.data;
-            System.arraycopy(bArr, i12, bArr, 0, i11 - i12);
+            System.arraycopy(bArr, i11, bArr, 0, i10 - i11);
             segment.limit -= segment.pos;
             segment.pos = 0;
         }
-        System.arraycopy(this.data, this.pos, segment.data, segment.limit, i10);
-        segment.limit += i10;
-        this.pos += i10;
+        System.arraycopy(this.data, this.pos, segment.data, segment.limit, i7);
+        segment.limit += i7;
+        this.pos += i7;
     }
 
-    public Segment(byte[] bArr, int i10, int i11, boolean z, boolean z2) {
+    public Segment(byte[] bArr, int i7, int i10, boolean z, boolean z2) {
         this.data = bArr;
-        this.pos = i10;
-        this.limit = i11;
+        this.pos = i7;
+        this.limit = i10;
         this.shared = z;
         this.owner = z2;
     }

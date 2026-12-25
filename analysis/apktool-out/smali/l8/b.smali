@@ -1,6 +1,6 @@
 .class public final Ll8/b;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -465,7 +465,7 @@
 
     .line 106
     .line 107
-    check-cast v2, Lg3/b;
+    check-cast v2, Lg3/c;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -483,7 +483,7 @@
     .line 113
     .line 114
     :try_start_1
-    iget-object v2, v2, Lg3/b;->g:Ljava/lang/Object;
+    iget-object v2, v2, Lg3/c;->g:Ljava/lang/Object;
 
     .line 115
     .line 116

@@ -1,6 +1,6 @@
 .class public final Li0/x;
 .super LS0/o;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lq1/x;
@@ -13,7 +13,7 @@
 
 
 # virtual methods
-.method public final b(Lo1/S;Lo1/O;J)Lo1/Q;
+.method public final a(Lo1/S;Lo1/O;J)Lo1/Q;
     .locals 4
 
     .line 1
@@ -251,7 +251,7 @@
     move-result-wide p3
 
     .line 105
-    invoke-interface {p2, p3, p4}, Lo1/O;->B(J)Lo1/c0;
+    invoke-interface {p2, p3, p4}, Lo1/O;->w(J)Lo1/c0;
 
     .line 106
     .line 107
@@ -279,11 +279,11 @@
     .line 117
     .line 118
     .line 119
-    sget-object p2, Lze/t;->a:Lze/t;
+    sget-object p2, LBe/u;->a:LBe/u;
 
     .line 120
     .line 121
-    invoke-interface {p1, p3, p4, p2, v0}, Lo1/S;->F(IILjava/util/Map;LNe/d;)Lo1/Q;
+    invoke-interface {p1, p3, p4, p2, v0}, Lo1/S;->I(IILjava/util/Map;LPe/d;)Lo1/Q;
 
     .line 122
     .line 123

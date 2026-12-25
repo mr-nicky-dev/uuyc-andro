@@ -1,705 +1,704 @@
 package J4;
 
 import android.graphics.Path;
-import java.io.EOFException;
 import java.util.ArrayList;
 import java.util.Collections;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final p279t8.a f7895a = p279t8.a.A("ty", "d");
+    public static final io.sentry.internal.debugmeta.c f8193a = io.sentry.internal.debugmeta.c.x("ty", "d");
 
     /* JADX WARN: Can't fix incorrect switch cases order, some code will duplicate */
     /* JADX WARN: Code duplicated, block: B:124:0x01e0  */
     /* JADX WARN: Code duplicated, block: B:16:0x0041  */
     /* JADX WARN: Code duplicated, block: B:445:0x0774 A[LOOP:1: B:443:0x076e->B:445:0x0774, LOOP_END] */
-    public static G4.b a(K4.d dVar, p362z4.g gVar) throws EOFException, K4.b {
-        String strY;
+    public static G4.b a(K4.c cVar, p365z4.g gVar) {
+        String strK;
         G4.b aVar;
         G4.b lVar;
         G4.b mVar;
         G4.b eVar;
+        int i7;
         int i10;
-        int i11;
-        dVar.e();
-        int iX = 2;
+        cVar.e();
+        int iJ = 2;
         while (true) {
-            if (!dVar.k()) {
-                strY = null;
+            if (!cVar.x()) {
+                strK = null;
                 break;
             }
-            int iH = dVar.H(f7895a);
-            if (iH == 0) {
-                strY = dVar.y();
+            int iY = cVar.Y(f8193a);
+            if (iY == 0) {
+                strK = cVar.K();
                 break;
             }
-            if (iH != 1) {
-                dVar.L();
-                dVar.O();
+            if (iY != 1) {
+                cVar.Z();
+                cVar.a0();
             } else {
-                iX = dVar.x();
+                iJ = cVar.J();
             }
         }
-        if (strY == null) {
+        if (strK == null) {
             return null;
         }
-        boolean zV = false;
-        boolean zV2 = false;
-        int i12 = 0;
-        int i13 = 3;
-        switch (strY) {
+        boolean zY = false;
+        boolean zY2 = false;
+        int i11 = 0;
+        int i12 = 3;
+        switch (strK) {
             case "el":
-                p279t8.a aVar2 = AbstractC0555e.f7887a;
-                boolean z = iX == 3;
-                boolean zV3 = false;
-                String strY2 = null;
+                io.sentry.internal.debugmeta.c cVar2 = AbstractC0551e.f8185a;
+                boolean z = iJ == 3;
+                boolean zY3 = false;
+                String strK2 = null;
                 F4.e eVarB = null;
-                F4.a aVarI = null;
-                while (dVar.k()) {
-                    int iH2 = dVar.H(AbstractC0555e.f7887a);
-                    if (iH2 == 0) {
-                        strY2 = dVar.y();
-                    } else if (iH2 == 1) {
-                        eVarB = AbstractC0551a.b(dVar, gVar);
-                    } else if (iH2 == 2) {
-                        aVarI = android.support.v4.media.session.f.I(dVar, gVar);
-                    } else if (iH2 == 3) {
-                        zV3 = dVar.v();
-                    } else if (iH2 != 4) {
-                        dVar.L();
-                        dVar.O();
+                F4.a aVarH = null;
+                while (cVar.x()) {
+                    int iY2 = cVar.Y(AbstractC0551e.f8185a);
+                    if (iY2 == 0) {
+                        strK2 = cVar.K();
+                    } else if (iY2 == 1) {
+                        eVarB = AbstractC0547a.b(cVar, gVar);
+                    } else if (iY2 == 2) {
+                        aVarH = androidx.leanback.transition.e.H(cVar, gVar);
+                    } else if (iY2 == 3) {
+                        zY3 = cVar.y();
+                    } else if (iY2 != 4) {
+                        cVar.Z();
+                        cVar.a0();
                     } else {
-                        z = dVar.x() == 3;
+                        z = cVar.J() == 3;
                     }
                 }
-                aVar = new G4.a(strY2, eVarB, aVarI, z, zV3);
+                aVar = new G4.a(strK2, eVarB, aVarH, z, zY3);
                 lVar = aVar;
-                while (dVar.k()) {
-                    dVar.O();
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
             case "fl":
-                p279t8.a aVar3 = z.f7935a;
-                int iX2 = 1;
-                boolean zV4 = false;
-                boolean zV5 = false;
-                F4.a aVar4 = null;
-                String strY3 = null;
-                F4.a aVarE = null;
-                while (dVar.k()) {
-                    int iH3 = dVar.H(z.f7935a);
-                    if (iH3 == 0) {
-                        strY3 = dVar.y();
-                    } else if (iH3 == 1) {
-                        aVarE = android.support.v4.media.session.f.E(dVar, gVar);
-                    } else if (iH3 == 2) {
-                        aVar4 = android.support.v4.media.session.f.H(dVar, gVar);
-                    } else if (iH3 == 3) {
-                        zV4 = dVar.v();
-                    } else if (iH3 == 4) {
-                        iX2 = dVar.x();
-                    } else if (iH3 != 5) {
-                        dVar.L();
-                        dVar.O();
+                io.sentry.internal.debugmeta.c cVar3 = z.f8233a;
+                int iJ2 = 1;
+                boolean zY4 = false;
+                boolean zY5 = false;
+                F4.a aVar2 = null;
+                String strK3 = null;
+                F4.a aVarD = null;
+                while (cVar.x()) {
+                    int iY3 = cVar.Y(z.f8233a);
+                    if (iY3 == 0) {
+                        strK3 = cVar.K();
+                    } else if (iY3 == 1) {
+                        aVarD = androidx.leanback.transition.e.D(cVar, gVar);
+                    } else if (iY3 == 2) {
+                        aVar2 = androidx.leanback.transition.e.G(cVar, gVar);
+                    } else if (iY3 == 3) {
+                        zY4 = cVar.y();
+                    } else if (iY3 == 4) {
+                        iJ2 = cVar.J();
+                    } else if (iY3 != 5) {
+                        cVar.Z();
+                        cVar.a0();
                     } else {
-                        zV5 = dVar.v();
+                        zY5 = cVar.y();
                     }
                 }
-                if (aVar4 == null) {
-                    aVar4 = new F4.a(2, Collections.singletonList(new M4.a(100)));
+                if (aVar2 == null) {
+                    aVar2 = new F4.a(2, Collections.singletonList(new M4.a(100)));
                 }
-                lVar = new G4.l(strY3, zV4, iX2 == 1 ? Path.FillType.WINDING : Path.FillType.EVEN_ODD, aVarE, aVar4, zV5);
-                while (dVar.k()) {
-                    dVar.O();
+                lVar = new G4.l(strK3, zY4, iJ2 == 1 ? Path.FillType.WINDING : Path.FillType.EVEN_ODD, aVarD, aVar2, zY5);
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
             case "gf":
-                p279t8.a aVar5 = m.f7911a;
+                io.sentry.internal.debugmeta.c cVar4 = m.f8209a;
                 Path.FillType fillType = Path.FillType.WINDING;
-                int i14 = 0;
-                boolean zV6 = false;
-                F4.a aVar6 = null;
-                String strY4 = null;
-                F4.a aVarG = null;
-                F4.a aVarI2 = null;
-                F4.a aVarI3 = null;
-                while (dVar.k()) {
-                    switch (dVar.H(m.f7911a)) {
+                int i13 = 0;
+                boolean zY6 = false;
+                F4.a aVar3 = null;
+                String strK4 = null;
+                F4.a aVarF = null;
+                F4.a aVarH2 = null;
+                F4.a aVarH3 = null;
+                while (cVar.x()) {
+                    switch (cVar.Y(m.f8209a)) {
                         case 0:
-                            strY4 = dVar.y();
+                            strK4 = cVar.K();
                             break;
                         case 1:
-                            dVar.e();
-                            int iX3 = -1;
-                            while (dVar.k()) {
-                                int iH4 = dVar.H(m.f7912b);
-                                if (iH4 == 0) {
-                                    iX3 = dVar.x();
-                                } else if (iH4 != 1) {
-                                    dVar.L();
-                                    dVar.O();
+                            cVar.e();
+                            int iJ3 = -1;
+                            while (cVar.x()) {
+                                int iY4 = cVar.Y(m.f8210b);
+                                if (iY4 == 0) {
+                                    iJ3 = cVar.J();
+                                } else if (iY4 != 1) {
+                                    cVar.Z();
+                                    cVar.a0();
                                 } else {
-                                    aVarG = android.support.v4.media.session.f.G(dVar, gVar, iX3);
+                                    aVarF = androidx.leanback.transition.e.F(cVar, gVar, iJ3);
                                 }
                             }
-                            dVar.j();
+                            cVar.j();
                             break;
                         case 2:
-                            aVar6 = android.support.v4.media.session.f.H(dVar, gVar);
+                            aVar3 = androidx.leanback.transition.e.G(cVar, gVar);
                             break;
                         case 3:
-                            i14 = dVar.x() != 1 ? 2 : 1;
+                            i13 = cVar.J() != 1 ? 2 : 1;
                             break;
                         case 4:
-                            aVarI2 = android.support.v4.media.session.f.I(dVar, gVar);
+                            aVarH2 = androidx.leanback.transition.e.H(cVar, gVar);
                             break;
                         case 5:
-                            aVarI3 = android.support.v4.media.session.f.I(dVar, gVar);
+                            aVarH3 = androidx.leanback.transition.e.H(cVar, gVar);
                             break;
                         case 6:
-                            fillType = dVar.x() == 1 ? Path.FillType.WINDING : Path.FillType.EVEN_ODD;
+                            fillType = cVar.J() == 1 ? Path.FillType.WINDING : Path.FillType.EVEN_ODD;
                             break;
                         case 7:
-                            zV6 = dVar.v();
+                            zY6 = cVar.y();
                             break;
                         default:
-                            dVar.L();
-                            dVar.O();
+                            cVar.Z();
+                            cVar.a0();
                             break;
                     }
                 }
-                if (aVar6 == null) {
-                    aVar6 = new F4.a(2, Collections.singletonList(new M4.a(100)));
+                if (aVar3 == null) {
+                    aVar3 = new F4.a(2, Collections.singletonList(new M4.a(100)));
                 }
-                lVar = new G4.d(strY4, i14, fillType, aVarG, aVar6, aVarI2, aVarI3, zV6);
-                while (dVar.k()) {
-                    dVar.O();
+                lVar = new G4.d(strK4, i13, fillType, aVarF, aVar3, aVarH2, aVarH3, zY6);
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
             case "gr":
-                p279t8.a aVar7 = A.f7875a;
+                io.sentry.internal.debugmeta.c cVar5 = A.f8173a;
                 ArrayList arrayList = new ArrayList();
-                String strY5 = null;
-                while (dVar.k()) {
-                    int iH5 = dVar.H(A.f7875a);
-                    if (iH5 == 0) {
-                        strY5 = dVar.y();
-                    } else if (iH5 == 1) {
-                        zV = dVar.v();
-                    } else if (iH5 != 2) {
-                        dVar.O();
+                String strK5 = null;
+                while (cVar.x()) {
+                    int iY5 = cVar.Y(A.f8173a);
+                    if (iY5 == 0) {
+                        strK5 = cVar.K();
+                    } else if (iY5 == 1) {
+                        zY = cVar.y();
+                    } else if (iY5 != 2) {
+                        cVar.a0();
                     } else {
-                        dVar.c();
-                        while (dVar.k()) {
-                            G4.b bVarA = a(dVar, gVar);
+                        cVar.c();
+                        while (cVar.x()) {
+                            G4.b bVarA = a(cVar, gVar);
                             if (bVarA != null) {
                                 arrayList.add(bVarA);
                             }
                         }
-                        dVar.g();
+                        cVar.g();
                     }
                 }
-                mVar = new G4.m(strY5, arrayList, zV);
+                mVar = new G4.m(strK5, arrayList, zY);
                 lVar = mVar;
-                while (dVar.k()) {
-                    dVar.O();
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
             case "gs":
-                p279t8.a aVar8 = n.f7913a;
+                io.sentry.internal.debugmeta.c cVar6 = n.f8211a;
                 ArrayList arrayList2 = new ArrayList();
+                int i14 = 0;
                 int i15 = 0;
                 int i16 = 0;
-                int i17 = 0;
-                boolean zV7 = false;
-                F4.a aVar9 = null;
-                String strY6 = null;
-                F4.a aVarG2 = null;
-                F4.a aVarI4 = null;
-                F4.a aVarI5 = null;
-                F4.b bVarF = null;
+                boolean zY7 = false;
+                F4.a aVar4 = null;
+                String strK6 = null;
+                F4.a aVarF2 = null;
+                F4.a aVarH4 = null;
+                F4.a aVarH5 = null;
+                F4.b bVarE = null;
                 F4.b bVar = null;
-                float fW = 0.0f;
-                while (dVar.k()) {
-                    switch (dVar.H(n.f7913a)) {
+                float fD = 0.0f;
+                while (cVar.x()) {
+                    switch (cVar.Y(n.f8211a)) {
                         case 0:
-                            strY6 = dVar.y();
+                            strK6 = cVar.K();
                             break;
                         case 1:
-                            dVar.e();
-                            int iX4 = -1;
-                            while (dVar.k()) {
-                                int iH6 = dVar.H(n.f7914b);
-                                if (iH6 == 0) {
-                                    iX4 = dVar.x();
-                                } else if (iH6 != 1) {
-                                    dVar.L();
-                                    dVar.O();
+                            cVar.e();
+                            int iJ4 = -1;
+                            while (cVar.x()) {
+                                int iY6 = cVar.Y(n.f8212b);
+                                if (iY6 == 0) {
+                                    iJ4 = cVar.J();
+                                } else if (iY6 != 1) {
+                                    cVar.Z();
+                                    cVar.a0();
                                 } else {
-                                    aVarG2 = android.support.v4.media.session.f.G(dVar, gVar, iX4);
+                                    aVarF2 = androidx.leanback.transition.e.F(cVar, gVar, iJ4);
                                 }
                             }
-                            dVar.j();
+                            cVar.j();
                             break;
                         case 2:
-                            aVar9 = android.support.v4.media.session.f.H(dVar, gVar);
+                            aVar4 = androidx.leanback.transition.e.G(cVar, gVar);
                             break;
                         case 3:
-                            i15 = dVar.x() != 1 ? 2 : 1;
+                            i14 = cVar.J() != 1 ? 2 : 1;
                             break;
                         case 4:
-                            aVarI4 = android.support.v4.media.session.f.I(dVar, gVar);
+                            aVarH4 = androidx.leanback.transition.e.H(cVar, gVar);
                             break;
                         case 5:
-                            aVarI5 = android.support.v4.media.session.f.I(dVar, gVar);
+                            aVarH5 = androidx.leanback.transition.e.H(cVar, gVar);
                             break;
                         case 6:
-                            bVarF = android.support.v4.media.session.f.F(dVar, gVar, true);
+                            bVarE = androidx.leanback.transition.e.E(cVar, gVar, true);
                             break;
                         case 7:
-                            i16 = AbstractC2594p.o(3)[dVar.x() - 1];
+                            i15 = AbstractC2552p.o(3)[cVar.J() - 1];
                             break;
                         case 8:
-                            i17 = AbstractC2594p.o(3)[dVar.x() - 1];
+                            i16 = AbstractC2552p.o(3)[cVar.J() - 1];
                             break;
                         case 9:
-                            fW = (float) dVar.w();
+                            fD = (float) cVar.D();
                             break;
                         case 10:
-                            zV7 = dVar.v();
+                            zY7 = cVar.y();
                             break;
                         case 11:
-                            dVar.c();
-                            while (dVar.k()) {
-                                dVar.e();
-                                String strY7 = null;
-                                F4.b bVarF2 = null;
-                                while (dVar.k()) {
-                                    int iH7 = dVar.H(n.f7915c);
-                                    if (iH7 == 0) {
-                                        strY7 = dVar.y();
-                                    } else if (iH7 != 1) {
-                                        dVar.L();
-                                        dVar.O();
+                            cVar.c();
+                            while (cVar.x()) {
+                                cVar.e();
+                                String strK7 = null;
+                                F4.b bVarE2 = null;
+                                while (cVar.x()) {
+                                    int iY7 = cVar.Y(n.f8213c);
+                                    if (iY7 == 0) {
+                                        strK7 = cVar.K();
+                                    } else if (iY7 != 1) {
+                                        cVar.Z();
+                                        cVar.a0();
                                     } else {
-                                        bVarF2 = android.support.v4.media.session.f.F(dVar, gVar, true);
+                                        bVarE2 = androidx.leanback.transition.e.E(cVar, gVar, true);
                                     }
                                 }
-                                dVar.j();
-                                if (strY7.equals("o")) {
-                                    bVar = bVarF2;
-                                } else if (strY7.equals("d") || strY7.equals("g")) {
-                                    gVar.f48848o = true;
-                                    arrayList2.add(bVarF2);
+                                cVar.j();
+                                if (strK7.equals("o")) {
+                                    bVar = bVarE2;
+                                } else if (strK7.equals("d") || strK7.equals("g")) {
+                                    gVar.f49116o = true;
+                                    arrayList2.add(bVarE2);
                                 }
                             }
-                            dVar.g();
+                            cVar.g();
                             if (arrayList2.size() == 1) {
                                 arrayList2.add((F4.b) arrayList2.get(0));
                             }
                             break;
                         default:
-                            dVar.L();
-                            dVar.O();
+                            cVar.Z();
+                            cVar.a0();
                             break;
                     }
                 }
-                if (aVar9 == null) {
-                    aVar9 = new F4.a(2, Collections.singletonList(new M4.a(100)));
+                if (aVar4 == null) {
+                    aVar4 = new F4.a(2, Collections.singletonList(new M4.a(100)));
                 }
-                eVar = new G4.e(strY6, i15, aVarG2, aVar9, aVarI4, aVarI5, bVarF, i16, i17, fW, arrayList2, bVar, zV7);
+                eVar = new G4.e(strK6, i14, aVarF2, aVar4, aVarH4, aVarH5, bVarE, i15, i16, fD, arrayList2, bVar, zY7);
                 lVar = eVar;
-                while (dVar.k()) {
-                    dVar.O();
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
             case "mm":
-                p279t8.a aVar10 = t.f7928a;
-                boolean zV8 = false;
-                String strY8 = null;
-                while (dVar.k()) {
-                    int iH8 = dVar.H(t.f7928a);
-                    if (iH8 == 0) {
-                        strY8 = dVar.y();
-                    } else if (iH8 == 1) {
-                        int iX5 = dVar.x();
-                        if (iX5 != 1) {
-                            if (iX5 == 2) {
-                                i12 = 2;
-                            } else if (iX5 == 3) {
-                                i12 = 3;
-                            } else if (iX5 == 4) {
-                                i12 = 4;
-                            } else if (iX5 == 5) {
-                                i12 = 5;
+                io.sentry.internal.debugmeta.c cVar7 = t.f8226a;
+                boolean zY8 = false;
+                String strK8 = null;
+                while (cVar.x()) {
+                    int iY8 = cVar.Y(t.f8226a);
+                    if (iY8 == 0) {
+                        strK8 = cVar.K();
+                    } else if (iY8 == 1) {
+                        int iJ5 = cVar.J();
+                        if (iJ5 != 1) {
+                            if (iJ5 == 2) {
+                                i11 = 2;
+                            } else if (iJ5 == 3) {
+                                i11 = 3;
+                            } else if (iJ5 == 4) {
+                                i11 = 4;
+                            } else if (iJ5 == 5) {
+                                i11 = 5;
                             }
                         }
-                        i12 = 1;
-                    } else if (iH8 != 2) {
-                        dVar.L();
-                        dVar.O();
+                        i11 = 1;
+                    } else if (iY8 != 2) {
+                        cVar.Z();
+                        cVar.a0();
                     } else {
-                        zV8 = dVar.v();
+                        zY8 = cVar.y();
                     }
                 }
-                G4.g gVar2 = new G4.g(strY8, i12, zV8);
+                G4.g gVar2 = new G4.g(strK8, i11, zY8);
                 gVar.a("Animation contains merge paths. Merge paths are only supported on KitKat+ and must be manually enabled by calling enableMergePathsForKitKatAndAbove().");
                 lVar = gVar2;
-                while (dVar.k()) {
-                    dVar.O();
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
             case "rc":
-                p279t8.a aVar11 = v.f7930a;
-                boolean zV9 = false;
-                String strY9 = null;
+                io.sentry.internal.debugmeta.c cVar8 = v.f8228a;
+                boolean zY9 = false;
+                String strK9 = null;
                 F4.e eVarB2 = null;
-                F4.a aVarI6 = null;
-                F4.b bVarF3 = null;
-                while (dVar.k()) {
-                    int iH9 = dVar.H(v.f7930a);
-                    if (iH9 == 0) {
-                        strY9 = dVar.y();
-                    } else if (iH9 == 1) {
-                        eVarB2 = AbstractC0551a.b(dVar, gVar);
-                    } else if (iH9 == 2) {
-                        aVarI6 = android.support.v4.media.session.f.I(dVar, gVar);
-                    } else if (iH9 == 3) {
-                        bVarF3 = android.support.v4.media.session.f.F(dVar, gVar, true);
-                    } else if (iH9 != 4) {
-                        dVar.O();
+                F4.a aVarH6 = null;
+                F4.b bVarE3 = null;
+                while (cVar.x()) {
+                    int iY9 = cVar.Y(v.f8228a);
+                    if (iY9 == 0) {
+                        strK9 = cVar.K();
+                    } else if (iY9 == 1) {
+                        eVarB2 = AbstractC0547a.b(cVar, gVar);
+                    } else if (iY9 == 2) {
+                        aVarH6 = androidx.leanback.transition.e.H(cVar, gVar);
+                    } else if (iY9 == 3) {
+                        bVarE3 = androidx.leanback.transition.e.E(cVar, gVar, true);
+                    } else if (iY9 != 4) {
+                        cVar.a0();
                     } else {
-                        zV9 = dVar.v();
+                        zY9 = cVar.y();
                     }
                 }
-                eVar = new G4.i(strY9, eVarB2, aVarI6, bVarF3, zV9);
+                eVar = new G4.i(strK9, eVarB2, aVarH6, bVarE3, zY9);
                 lVar = eVar;
-                while (dVar.k()) {
-                    dVar.O();
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
             case "rd":
-                p279t8.a aVar12 = x.f7932a;
-                String strY10 = null;
-                F4.b bVarF4 = null;
-                while (dVar.k()) {
-                    int iH10 = dVar.H(x.f7932a);
-                    if (iH10 == 0) {
-                        strY10 = dVar.y();
-                    } else if (iH10 == 1) {
-                        bVarF4 = android.support.v4.media.session.f.F(dVar, gVar, true);
-                    } else if (iH10 != 2) {
-                        dVar.O();
+                io.sentry.internal.debugmeta.c cVar9 = x.f8230a;
+                String strK10 = null;
+                F4.b bVarE4 = null;
+                while (cVar.x()) {
+                    int iY10 = cVar.Y(x.f8230a);
+                    if (iY10 == 0) {
+                        strK10 = cVar.K();
+                    } else if (iY10 == 1) {
+                        bVarE4 = androidx.leanback.transition.e.E(cVar, gVar, true);
+                    } else if (iY10 != 2) {
+                        cVar.a0();
                     } else {
-                        zV2 = dVar.v();
+                        zY2 = cVar.y();
                     }
                 }
-                lVar = zV2 ? null : new G4.j(strY10, bVarF4);
-                while (dVar.k()) {
-                    dVar.O();
+                lVar = zY2 ? null : new G4.j(strK10, bVarE4);
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
             case "rp":
-                p279t8.a aVar13 = w.f7931a;
-                boolean zV10 = false;
-                String strY11 = null;
-                F4.b bVarF5 = null;
-                F4.b bVarF6 = null;
+                io.sentry.internal.debugmeta.c cVar10 = w.f8229a;
+                boolean zY10 = false;
+                String strK11 = null;
+                F4.b bVarE5 = null;
+                F4.b bVarE6 = null;
                 F4.d dVarA = null;
-                while (dVar.k()) {
-                    int iH11 = dVar.H(w.f7931a);
-                    if (iH11 == 0) {
-                        strY11 = dVar.y();
-                    } else if (iH11 == 1) {
-                        bVarF5 = android.support.v4.media.session.f.F(dVar, gVar, false);
-                    } else if (iH11 == 2) {
-                        bVarF6 = android.support.v4.media.session.f.F(dVar, gVar, false);
-                    } else if (iH11 == 3) {
-                        dVarA = AbstractC0553c.a(dVar, gVar);
-                    } else if (iH11 != 4) {
-                        dVar.O();
+                while (cVar.x()) {
+                    int iY11 = cVar.Y(w.f8229a);
+                    if (iY11 == 0) {
+                        strK11 = cVar.K();
+                    } else if (iY11 == 1) {
+                        bVarE5 = androidx.leanback.transition.e.E(cVar, gVar, false);
+                    } else if (iY11 == 2) {
+                        bVarE6 = androidx.leanback.transition.e.E(cVar, gVar, false);
+                    } else if (iY11 == 3) {
+                        dVarA = AbstractC0549c.a(cVar, gVar);
+                    } else if (iY11 != 4) {
+                        cVar.a0();
                     } else {
-                        zV10 = dVar.v();
+                        zY10 = cVar.y();
                     }
                 }
-                eVar = new G4.i(strY11, bVarF5, bVarF6, dVarA, zV10);
+                eVar = new G4.i(strK11, bVarE5, bVarE6, dVarA, zY10);
                 lVar = eVar;
-                while (dVar.k()) {
-                    dVar.O();
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
             case "sh":
-                p279t8.a aVar14 = B.f7876a;
-                int iX6 = 0;
-                boolean zV11 = false;
-                F4.a aVar15 = null;
-                String strY12 = null;
-                while (dVar.k()) {
-                    int iH12 = dVar.H(B.f7876a);
-                    if (iH12 == 0) {
-                        strY12 = dVar.y();
-                    } else if (iH12 == 1) {
-                        iX6 = dVar.x();
-                    } else if (iH12 == 2) {
-                        aVar15 = new F4.a(5, q.a(dVar, gVar, L4.g.c(), y.f7933a, false));
-                    } else if (iH12 != 3) {
-                        dVar.O();
+                io.sentry.internal.debugmeta.c cVar11 = B.f8174a;
+                int iJ6 = 0;
+                boolean zY11 = false;
+                F4.a aVar5 = null;
+                String strK12 = null;
+                while (cVar.x()) {
+                    int iY12 = cVar.Y(B.f8174a);
+                    if (iY12 == 0) {
+                        strK12 = cVar.K();
+                    } else if (iY12 == 1) {
+                        iJ6 = cVar.J();
+                    } else if (iY12 == 2) {
+                        aVar5 = new F4.a(5, q.a(cVar, gVar, L4.g.c(), y.f8231a, false));
+                    } else if (iY12 != 3) {
+                        cVar.a0();
                     } else {
-                        zV11 = dVar.v();
+                        zY11 = cVar.y();
                     }
                 }
-                mVar = new G4.n(strY12, iX6, aVar15, zV11);
+                mVar = new G4.n(strK12, iJ6, aVar5, zY11);
                 lVar = mVar;
-                while (dVar.k()) {
-                    dVar.O();
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
             case "sr":
-                p279t8.a aVar16 = u.f7929a;
-                boolean z2 = iX == 3;
-                int i18 = 0;
-                boolean zV12 = false;
-                String strY13 = null;
-                F4.b bVarF7 = null;
+                io.sentry.internal.debugmeta.c cVar12 = u.f8227a;
+                boolean z2 = iJ == 3;
+                int i17 = 0;
+                boolean zY12 = false;
+                String strK13 = null;
+                F4.b bVarE7 = null;
                 F4.e eVarB3 = null;
-                F4.b bVarF8 = null;
-                F4.b bVarF9 = null;
-                F4.b bVarF10 = null;
-                F4.b bVarF11 = null;
-                F4.b bVarF12 = null;
-                while (dVar.k()) {
-                    switch (dVar.H(u.f7929a)) {
+                F4.b bVarE8 = null;
+                F4.b bVarE9 = null;
+                F4.b bVarE10 = null;
+                F4.b bVarE11 = null;
+                F4.b bVarE12 = null;
+                while (cVar.x()) {
+                    switch (cVar.Y(u.f8227a)) {
                         case 0:
-                            strY13 = dVar.y();
+                            strK13 = cVar.K();
                             break;
                         case 1:
-                            int iX7 = dVar.x();
-                            int[] iArrO = AbstractC2594p.o(2);
+                            int iJ7 = cVar.J();
+                            int[] iArrO = AbstractC2552p.o(2);
                             int length = iArrO.length;
-                            int i19 = 0;
+                            int i18 = 0;
                             while (true) {
-                                if (i19 >= length) {
-                                    i18 = 0;
+                                if (i18 >= length) {
+                                    i17 = 0;
                                 }
-                                int i20 = iArrO[i19];
-                                if (i20 == 1) {
-                                    i10 = 1;
+                                int i19 = iArrO[i18];
+                                if (i19 == 1) {
+                                    i7 = 1;
                                 } else {
-                                    if (i20 != 2) {
+                                    if (i19 != 2) {
                                         throw null;
                                     }
-                                    i10 = 2;
+                                    i7 = 2;
                                 }
-                                if (i10 == iX7) {
-                                    i18 = i20;
+                                if (i7 == iJ7) {
+                                    i17 = i19;
                                 }
-                                i19++;
+                                i18++;
                                 break;
                                 break;
                             }
                             break;
                         case 2:
-                            bVarF7 = android.support.v4.media.session.f.F(dVar, gVar, false);
+                            bVarE7 = androidx.leanback.transition.e.E(cVar, gVar, false);
                             break;
                         case 3:
-                            eVarB3 = AbstractC0551a.b(dVar, gVar);
+                            eVarB3 = AbstractC0547a.b(cVar, gVar);
                             break;
                         case 4:
-                            bVarF8 = android.support.v4.media.session.f.F(dVar, gVar, false);
+                            bVarE8 = androidx.leanback.transition.e.E(cVar, gVar, false);
                             break;
                         case 5:
-                            bVarF10 = android.support.v4.media.session.f.F(dVar, gVar, true);
+                            bVarE10 = androidx.leanback.transition.e.E(cVar, gVar, true);
                             break;
                         case 6:
-                            bVarF12 = android.support.v4.media.session.f.F(dVar, gVar, false);
+                            bVarE12 = androidx.leanback.transition.e.E(cVar, gVar, false);
                             break;
                         case 7:
-                            bVarF9 = android.support.v4.media.session.f.F(dVar, gVar, true);
+                            bVarE9 = androidx.leanback.transition.e.E(cVar, gVar, true);
                             break;
                         case 8:
-                            bVarF11 = android.support.v4.media.session.f.F(dVar, gVar, false);
+                            bVarE11 = androidx.leanback.transition.e.E(cVar, gVar, false);
                             break;
                         case 9:
-                            zV12 = dVar.v();
+                            zY12 = cVar.y();
                             break;
                         case 10:
-                            z2 = dVar.x() == 3;
+                            z2 = cVar.J() == 3;
                             break;
                         default:
-                            dVar.L();
-                            dVar.O();
+                            cVar.Z();
+                            cVar.a0();
                             break;
                     }
                 }
-                eVar = new G4.h(strY13, i18, bVarF7, eVarB3, bVarF8, bVarF9, bVarF10, bVarF11, bVarF12, zV12, z2);
+                eVar = new G4.h(strK13, i17, bVarE7, eVarB3, bVarE8, bVarE9, bVarE10, bVarE11, bVarE12, zY12, z2);
                 lVar = eVar;
-                while (dVar.k()) {
-                    dVar.O();
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
             case "st":
-                p279t8.a aVar17 = C.f7877a;
+                io.sentry.internal.debugmeta.c cVar13 = C.f8175a;
                 ArrayList arrayList3 = new ArrayList();
+                int i20 = 0;
                 int i21 = 0;
-                int i22 = 0;
-                boolean zV13 = false;
-                F4.a aVar18 = null;
-                String strY14 = null;
+                boolean zY13 = false;
+                F4.a aVar6 = null;
+                String strK14 = null;
                 F4.b bVar2 = null;
-                F4.a aVarE2 = null;
-                F4.b bVarF13 = null;
-                float fW2 = 0.0f;
-                while (dVar.k()) {
-                    switch (dVar.H(C.f7877a)) {
+                F4.a aVarD2 = null;
+                F4.b bVarE13 = null;
+                float fD2 = 0.0f;
+                while (cVar.x()) {
+                    switch (cVar.Y(C.f8175a)) {
                         case 0:
-                            strY14 = dVar.y();
+                            strK14 = cVar.K();
                             continue;
                         case 1:
-                            aVarE2 = android.support.v4.media.session.f.E(dVar, gVar);
+                            aVarD2 = androidx.leanback.transition.e.D(cVar, gVar);
                             continue;
                         case 2:
-                            bVarF13 = android.support.v4.media.session.f.F(dVar, gVar, true);
+                            bVarE13 = androidx.leanback.transition.e.E(cVar, gVar, true);
                             continue;
                         case 3:
-                            aVar18 = android.support.v4.media.session.f.H(dVar, gVar);
+                            aVar6 = androidx.leanback.transition.e.G(cVar, gVar);
                             continue;
                         case 4:
-                            i21 = AbstractC2594p.o(i13)[dVar.x() - 1];
+                            i20 = AbstractC2552p.o(i12)[cVar.J() - 1];
                             continue;
                         case 5:
-                            i22 = AbstractC2594p.o(i13)[dVar.x() - 1];
+                            i21 = AbstractC2552p.o(i12)[cVar.J() - 1];
                             continue;
                         case 6:
-                            i11 = i13;
-                            fW2 = (float) dVar.w();
+                            i10 = i12;
+                            fD2 = (float) cVar.D();
                             break;
                         case 7:
-                            zV13 = dVar.v();
+                            zY13 = cVar.y();
                             continue;
                         case 8:
-                            dVar.c();
-                            while (dVar.k()) {
-                                dVar.e();
-                                F4.b bVarF14 = null;
-                                String strY15 = null;
-                                while (dVar.k()) {
-                                    int i23 = i13;
-                                    int iH13 = dVar.H(C.f7878b);
-                                    if (iH13 == 0) {
-                                        strY15 = dVar.y();
-                                    } else if (iH13 != 1) {
-                                        dVar.L();
-                                        dVar.O();
+                            cVar.c();
+                            while (cVar.x()) {
+                                cVar.e();
+                                F4.b bVarE14 = null;
+                                String strK15 = null;
+                                while (cVar.x()) {
+                                    int i22 = i12;
+                                    int iY13 = cVar.Y(C.f8176b);
+                                    if (iY13 == 0) {
+                                        strK15 = cVar.K();
+                                    } else if (iY13 != 1) {
+                                        cVar.Z();
+                                        cVar.a0();
                                     } else {
-                                        bVarF14 = android.support.v4.media.session.f.F(dVar, gVar, true);
+                                        bVarE14 = androidx.leanback.transition.e.E(cVar, gVar, true);
                                     }
-                                    i13 = i23;
+                                    i12 = i22;
                                 }
-                                int i24 = i13;
-                                dVar.j();
-                                strY15.getClass();
-                                switch (strY15) {
+                                int i23 = i12;
+                                cVar.j();
+                                strK15.getClass();
+                                switch (strK15) {
                                     case "d":
                                     case "g":
-                                        gVar.f48848o = true;
-                                        arrayList3.add(bVarF14);
+                                        gVar.f49116o = true;
+                                        arrayList3.add(bVarE14);
                                         break;
                                     case "o":
-                                        bVar2 = bVarF14;
+                                        bVar2 = bVarE14;
                                         break;
                                 }
-                                i13 = i24;
+                                i12 = i23;
                             }
-                            i11 = i13;
-                            dVar.g();
+                            i10 = i12;
+                            cVar.g();
                             if (arrayList3.size() == 1) {
                                 arrayList3.add((F4.b) arrayList3.get(0));
                             }
                             break;
                         default:
-                            dVar.O();
+                            cVar.a0();
                             continue;
                     }
-                    i13 = i11;
+                    i12 = i10;
                 }
-                if (aVar18 == null) {
-                    aVar18 = new F4.a(2, Collections.singletonList(new M4.a(100)));
+                if (aVar6 == null) {
+                    aVar6 = new F4.a(2, Collections.singletonList(new M4.a(100)));
                 }
-                lVar = new G4.o(strY14, bVar2, arrayList3, aVarE2, aVar18, bVarF13, i21 == 0 ? 1 : i21, i22 == 0 ? 1 : i22, fW2, zV13);
-                while (dVar.k()) {
-                    dVar.O();
+                lVar = new G4.o(strK14, bVar2, arrayList3, aVarD2, aVar6, bVarE13, i20 == 0 ? 1 : i20, i21 == 0 ? 1 : i21, fD2, zY13);
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
             case "tm":
-                p279t8.a aVar19 = D.f7879a;
-                int i25 = 0;
-                boolean zV14 = false;
-                String strY16 = null;
-                F4.b bVarF15 = null;
-                F4.b bVarF16 = null;
-                F4.b bVarF17 = null;
-                while (dVar.k()) {
-                    int iH14 = dVar.H(D.f7879a);
-                    if (iH14 == 0) {
-                        bVarF15 = android.support.v4.media.session.f.F(dVar, gVar, false);
-                    } else if (iH14 == 1) {
-                        bVarF16 = android.support.v4.media.session.f.F(dVar, gVar, false);
-                    } else if (iH14 == 2) {
-                        bVarF17 = android.support.v4.media.session.f.F(dVar, gVar, false);
-                    } else if (iH14 == 3) {
-                        strY16 = dVar.y();
-                    } else if (iH14 == 4) {
-                        int iX8 = dVar.x();
-                        if (iX8 == 1) {
-                            i25 = 1;
+                io.sentry.internal.debugmeta.c cVar14 = D.f8177a;
+                int i24 = 0;
+                boolean zY14 = false;
+                String strK16 = null;
+                F4.b bVarE15 = null;
+                F4.b bVarE16 = null;
+                F4.b bVarE17 = null;
+                while (cVar.x()) {
+                    int iY14 = cVar.Y(D.f8177a);
+                    if (iY14 == 0) {
+                        bVarE15 = androidx.leanback.transition.e.E(cVar, gVar, false);
+                    } else if (iY14 == 1) {
+                        bVarE16 = androidx.leanback.transition.e.E(cVar, gVar, false);
+                    } else if (iY14 == 2) {
+                        bVarE17 = androidx.leanback.transition.e.E(cVar, gVar, false);
+                    } else if (iY14 == 3) {
+                        strK16 = cVar.K();
+                    } else if (iY14 == 4) {
+                        int iJ8 = cVar.J();
+                        if (iJ8 == 1) {
+                            i24 = 1;
                         } else {
-                            if (iX8 != 2) {
-                                throw new IllegalArgumentException(p109h8.e.i(iX8, "Unknown trim path type "));
+                            if (iJ8 != 2) {
+                                throw new IllegalArgumentException(p112h8.e.i(iJ8, "Unknown trim path type "));
                             }
-                            i25 = 2;
+                            i24 = 2;
                         }
-                    } else if (iH14 != 5) {
-                        dVar.O();
+                    } else if (iY14 != 5) {
+                        cVar.a0();
                     } else {
-                        zV14 = dVar.v();
+                        zY14 = cVar.y();
                     }
                 }
-                aVar = new G4.p(strY16, i25, bVarF15, bVarF16, bVarF17, zV14);
+                aVar = new G4.p(strK16, i24, bVarE15, bVarE16, bVarE17, zY14);
                 lVar = aVar;
-                while (dVar.k()) {
-                    dVar.O();
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
             case "tr":
-                lVar = AbstractC0553c.a(dVar, gVar);
-                while (dVar.k()) {
-                    dVar.O();
+                lVar = AbstractC0549c.a(cVar, gVar);
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
             default:
-                L4.b.b("Unknown shape type ".concat(strY));
-                while (dVar.k()) {
-                    dVar.O();
+                L4.b.b("Unknown shape type ".concat(strK));
+                while (cVar.x()) {
+                    cVar.a0();
                 }
-                dVar.j();
+                cVar.j();
                 return lVar;
         }
     }

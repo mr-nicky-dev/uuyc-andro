@@ -13,6 +13,7 @@ import android.os.Build;
 import android.os.Bundle;
 import com.heytap.msp.push.mode.ErrorCode;
 import com.meizu.cloud.pushsdk.constants.PushConstants;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.sensorsdata.analytics.android.sdk.aop.push.PushAutoTrackHelper;
 import com.tencent.mm.opensdk.channel.MMessageActV2;
 import com.tencent.mm.opensdk.channel.a.a;
@@ -75,7 +76,6 @@ import java.util.HashMap;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.TimeUnit;
 import org.json.JSONObject;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes2.dex */
 class BaseWXApiImplV10 implements IWXAPI {
@@ -89,16 +89,16 @@ class BaseWXApiImplV10 implements IWXAPI {
     private WXAPiSecurityHelper securityHelper;
     private int wxSdkVersion;
 
-    public BaseWXApiImplV10(Context context, String str, boolean z, int i10) {
+    public BaseWXApiImplV10(Context context, String str, boolean z, int i7) {
         this.checkSignature = false;
         this.launchMode = 2;
-        Log.d(TAG, "<init>, appId = " + str + ", checkSignature = " + z + ", launchMode = " + i10);
+        Log.d(TAG, "<init>, appId = " + str + ", checkSignature = " + z + ", launchMode = " + i7);
         this.context = context;
         this.appId = str;
         this.checkSignature = z;
-        this.launchMode = i10;
+        this.launchMode = i7;
         context = context.getApplicationContext() != null ? context.getApplicationContext() : context;
-        d.f30336D = context;
+        d.f29553D = context;
         this.securityHelper = new WXAPiSecurityHelper(context);
     }
 
@@ -115,8 +115,8 @@ class BaseWXApiImplV10 implements IWXAPI {
             str = "checkSumConsistent fail, invalid arguments";
         } else {
             if (bArr.length == bArr2.length) {
-                for (int i10 = 0; i10 < bArr.length; i10++) {
-                    if (bArr[i10] != bArr2[i10]) {
+                for (int i7 = 0; i7 < bArr.length; i7++) {
+                    if (bArr[i7] != bArr2[i7]) {
                         return false;
                     }
                 }
@@ -264,7 +264,7 @@ class BaseWXApiImplV10 implements IWXAPI {
             iWXAPIEventHandler.onResp(resp5);
             return true;
         } catch (Exception e5) {
-            c0.y(e5, new StringBuilder("handleWxInternalRespType fail, ex = "), TAG);
+            e.y(e5, new StringBuilder("handleWxInternalRespType fail, ex = "), TAG);
         }
     }
 
@@ -317,12 +317,12 @@ class BaseWXApiImplV10 implements IWXAPI {
             }
             activity.send(this.context, 2, null, new PendingIntent.OnFinished() { // from class: com.tencent.mm.opensdk.openapi.BaseWXApiImplV10.3
                 @Override // android.app.PendingIntent.OnFinished
-                public void onSendFinished(PendingIntent pendingIntent, Intent intent, int i10, String str, Bundle bundle2) {
-                    Log.d(BaseWXApiImplV10.TAG, "onSendFinished resultCode: " + i10 + ", resultData: " + str);
+                public void onSendFinished(PendingIntent pendingIntent, Intent intent, int i7, String str, Bundle bundle2) {
+                    Log.d(BaseWXApiImplV10.TAG, "onSendFinished resultCode: " + i7 + ", resultData: " + str);
                 }
             }, null);
         } catch (Exception e5) {
-            c0.y(e5, new StringBuilder("launchWXUsingPendingIntent pendingIntent send failed: "), TAG);
+            e.y(e5, new StringBuilder("launchWXUsingPendingIntent pendingIntent send failed: "), TAG);
             openWXApp();
         }
     }
@@ -595,7 +595,7 @@ class BaseWXApiImplV10 implements IWXAPI {
                 try {
                     wxappPayEntryClassname = context.getPackageManager().getApplicationInfo("com.tencent.mm", 128).metaData.getString("com.tencent.mm.BuildInfo.OPEN_SDK_PAY_ENTRY_CLASSNAME", null);
                 } catch (Exception e5) {
-                    c0.y(e5, new StringBuilder("get from metaData failed : "), TAG);
+                    e.y(e5, new StringBuilder("get from metaData failed : "), TAG);
                 }
             }
             if (wxappPayEntryClassname == null) {
@@ -713,7 +713,7 @@ class BaseWXApiImplV10 implements IWXAPI {
             this.wxSdkVersion = this.context.getPackageManager().getApplicationInfo("com.tencent.mm", 128).metaData.getInt("com.tencent.mm.BuildInfo.OPEN_SDK_VERSION", 0);
             Log.d(TAG, "OPEN_SDK_VERSION = " + this.wxSdkVersion);
         } catch (Exception e5) {
-            c0.y(e5, new StringBuilder("get from metaData failed : "), TAG);
+            e.y(e5, new StringBuilder("get from metaData failed : "), TAG);
         }
         if (this.wxSdkVersion == 0) {
             final CountDownLatch countDownLatch = new CountDownLatch(1);
@@ -788,7 +788,7 @@ class BaseWXApiImplV10 implements IWXAPI {
                                     }
                                     resp.resultInfo = uri.getQueryParameter("resultInfo");
                                     resp.errStr = uri.getQueryParameter("errmsg");
-                                    String queryParameter2 = uri.getQueryParameter(com.heytap.mcssdk.constant.b.f25274b);
+                                    String queryParameter2 = uri.getQueryParameter(com.heytap.mcssdk.constant.b.f24507b);
                                     if (queryParameter2 != null && queryParameter2.length() > 0) {
                                         resp.businessType = d.c(queryParameter2);
                                     }
@@ -905,7 +905,7 @@ class BaseWXApiImplV10 implements IWXAPI {
             Log.e(TAG, "invalid argument");
             return false;
         } catch (Exception e8) {
-            c0.y(e8, new StringBuilder("handleIntent fail, ex = "), TAG);
+            e.y(e8, new StringBuilder("handleIntent fail, ex = "), TAG);
         }
     }
 
@@ -941,7 +941,7 @@ class BaseWXApiImplV10 implements IWXAPI {
             context.startActivity(context.getPackageManager().getLaunchIntentForPackage("com.tencent.mm"));
             return true;
         } catch (Exception e5) {
-            c0.y(e5, new StringBuilder("startActivity fail, exception = "), TAG);
+            e.y(e5, new StringBuilder("startActivity fail, exception = "), TAG);
             return false;
         }
     }
@@ -1011,7 +1011,7 @@ class BaseWXApiImplV10 implements IWXAPI {
         }
         Log.d(TAG, "unregister app " + this.context.getPackageName());
         a.C0048a c0048a = new a.C0048a();
-        c0048a.f30308a = "com.tencent.mm";
+        c0048a.f29525a = "com.tencent.mm";
         c0048a.action = ConstantsAPI.ACTION_HANDLE_APP_UNREGISTER;
         c0048a.content = "weixin://unregisterapp?appid=" + this.appId;
         a.a(this.context, c0048a);
@@ -1036,10 +1036,10 @@ class BaseWXApiImplV10 implements IWXAPI {
         }
         Log.d(TAG, "register app " + this.context.getPackageName());
         a.C0048a c0048a = new a.C0048a();
-        c0048a.f30308a = "com.tencent.mm";
+        c0048a.f29525a = "com.tencent.mm";
         c0048a.action = ConstantsAPI.ACTION_HANDLE_APP_REGISTER;
         c0048a.content = "weixin://registerapp?appid=" + this.appId;
-        c0048a.f30309b = j;
+        c0048a.f29526b = j;
         return a.a(this.context, c0048a);
     }
 
@@ -1188,8 +1188,8 @@ class BaseWXApiImplV10 implements IWXAPI {
                     }
                     wXMiniProgramObject.path = strO;
                 }
-                int i10 = req2.scene;
-                if (i10 != 3 && i10 != 1) {
+                int i7 = req2.scene;
+                if (i7 != 3 && i7 != 1) {
                     req2.scene = 0;
                 }
                 baseReq.toBundle(bundle);

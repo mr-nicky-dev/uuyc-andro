@@ -1,50 +1,48 @@
 package Q1;
 
-import F0.C0427b;
-import F0.C0457q;
-import p357ye.A;
+import android.content.Context;
+import android.view.KeyEvent;
+import android.view.View;
+import androidx.compose.ui.node.Owner;
+import androidx.compose.ui.viewinterop.ViewFactoryHolder;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class m extends Oe.l implements Ne.f {
+public final class m extends Qe.l implements Pe.a {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ Ne.d f11544b;
+    public final /* synthetic */ Context f11568b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ S0.p f11545c;
+    public final /* synthetic */ Pe.d f11569c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ Ne.d f11546d;
+    public final /* synthetic */ androidx.compose.runtime.a f11570d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final /* synthetic */ Ne.d f11547e;
+    public final /* synthetic */ P0.f f11571e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final /* synthetic */ Ne.d f11548f;
+    public final /* synthetic */ int f11572f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final /* synthetic */ int f11549g;
-
-    /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public final /* synthetic */ int f11550h;
+    public final /* synthetic */ View f11573g;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public m(Ne.d dVar, S0.p pVar, Ne.d dVar2, Ne.d dVar3, Ne.d dVar4, int i10, int i11) {
-        super(2);
-        this.f11544b = dVar;
-        this.f11545c = pVar;
-        this.f11546d = dVar2;
-        this.f11547e = dVar3;
-        this.f11548f = dVar4;
-        this.f11549g = i10;
-        this.f11550h = i11;
+    public m(Context context, Pe.d dVar, androidx.compose.runtime.a aVar, P0.f fVar, int i7, View view) {
+        super(0);
+        this.f11568b = context;
+        this.f11569c = dVar;
+        this.f11570d = aVar;
+        this.f11571e = fVar;
+        this.f11572f = i7;
+        this.f11573g = view;
     }
 
-    @Override // Ne.f
-    public final Object invoke(Object obj, Object obj2) {
-        ((Number) obj2).intValue();
-        androidx.compose.ui.viewinterop.a.b(this.f11544b, this.f11545c, this.f11546d, this.f11547e, this.f11548f, (C0457q) obj, C0427b.t(this.f11549g | 1), this.f11550h);
-        return A.f48718a;
+    @Override // Pe.a
+    public final Object invoke() {
+        KeyEvent.Callback callback = this.f11573g;
+        Qe.k.c(callback, "null cannot be cast to non-null type androidx.compose.ui.node.Owner");
+        return new ViewFactoryHolder(this.f11568b, this.f11569c, this.f11570d, this.f11571e, this.f11572f, (Owner) callback).getLayoutNode();
     }
 }

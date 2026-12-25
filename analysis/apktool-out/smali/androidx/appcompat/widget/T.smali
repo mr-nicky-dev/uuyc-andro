@@ -1,6 +1,6 @@
 .class public final Landroidx/appcompat/widget/T;
 .super Landroidx/appcompat/widget/S;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
@@ -22,7 +22,7 @@
     .locals 0
 
     .line 1
-    invoke-static {p2}, LZ0/a;->g(Landroid/widget/TextView;)Landroid/text/TextDirectionHeuristic;
+    invoke-static {p2}, LZ0/a;->f(Landroid/widget/TextView;)Landroid/text/TextDirectionHeuristic;
 
     .line 2
     .line 3

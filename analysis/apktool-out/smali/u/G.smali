@@ -1,6 +1,12 @@
 .class public final Lu/G;
-.super Lu/S;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+# interfaces
+.implements LG/c;
+.implements Lwf/a;
+.implements Lv2/f;
+.implements Lae/d;
 
 
 # instance fields
@@ -10,1676 +16,471 @@
 
 
 # direct methods
-.method public constructor <init>(ILjava/util/List;)V
+.method public constructor <init>()V
     .locals 1
 
-    iput p1, p0, Lu/G;->a:I
-
-    packed-switch p1, :pswitch_data_0
-
-    .line 1
-    invoke-interface {p2}, Ljava/util/List;->isEmpty()Z
-
-    move-result p1
-
-    if-eqz p1, :cond_0
-
-    .line 2
-    new-instance p1, Lu/B;
-
-    .line 3
-    invoke-direct {p1}, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;-><init>()V
-
-    goto :goto_0
-
-    .line 4
-    :cond_0
-    invoke-interface {p2}, Ljava/util/List;->size()I
-
-    move-result p1
-
-    const/4 v0, 0x1
-
-    if-ne p1, v0, :cond_1
-
-    const/4 p1, 0x0
-
-    .line 5
-    invoke-interface {p2, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object p1
-
-    check-cast p1, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;
-
-    goto :goto_0
-
-    .line 6
-    :cond_1
-    new-instance p1, Lu/A;
-
-    invoke-direct {p1, p2}, Lu/A;-><init>(Ljava/util/List;)V
-
-    .line 7
-    :goto_0
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 8
-    iput-object p1, p0, Lu/G;->b:Ljava/lang/Object;
-
-    return-void
-
-    .line 9
-    :pswitch_0
-    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
-
-    .line 10
-    new-instance p1, Ljava/util/ArrayList;
-
-    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
-
-    iput-object p1, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 11
-    invoke-virtual {p1, p2}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
-
-    return-void
-
-    nop
-
-    :pswitch_data_0
-    .packed-switch 0x2
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public constructor <init>(Lu/H;)V
-    .locals 1
-
-    const/4 v0, 0x0
+    const/4 v0, 0x4
 
     iput v0, p0, Lu/G;->a:I
 
-    .line 12
+    .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    .line 13
+    .line 6
+    sget-object v0, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
+
+    invoke-static {v0}, Landroidx/compose/runtime/d;->j(Ljava/lang/Object;)LF0/b0;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lu/G;->b:Ljava/lang/Object;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(ILjava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    iput p1, p0, Lu/G;->a:I
+
+    iput-object p2, p0, Lu/G;->b:Ljava/lang/Object;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public constructor <init>(LD/l0;)V
+    .locals 1
+
+    const/4 v0, 0x5
+
+    iput v0, p0, Lu/G;->a:I
+
+    .line 2
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 3
+    const-class v0, Landroidx/camera/camera2/internal/compat/quirk/CaptureSessionOnClosedNotCalledQuirk;
+
+    .line 4
+    invoke-virtual {p1, v0}, LD/l0;->c(Ljava/lang/Class;)LD/i0;
+
+    move-result-object p1
+
+    check-cast p1, Landroidx/camera/camera2/internal/compat/quirk/CaptureSessionOnClosedNotCalledQuirk;
+
     iput-object p1, p0, Lu/G;->b:Ljava/lang/Object;
 
     return-void
 .end method
 
-.method private final i(Lu/V;)V
-    .locals 0
+.method public constructor <init>(Landroid/view/ContentInfo;)V
+    .locals 1
 
-    .line 1
+    const/4 v0, 0x3
+
+    iput v0, p0, Lu/G;->a:I
+
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 9
+    invoke-static {p1}, Lr6/a;->g(Ljava/lang/Object;)Landroid/view/ContentInfo;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lu/G;->b:Ljava/lang/Object;
+
     return-void
 .end method
 
 
 # virtual methods
-.method public a(Lu/V;)V
-    .locals 2
+.method public J(Ljava/lang/Throwable;)V
+    .locals 4
 
     .line 1
-    iget v0, p0, Lu/G;->a:I
+    const-string v0, "Opening session with fail "
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-
-    .line 7
-    :pswitch_0
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    check-cast v0, Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v1
-
-    .line 19
-    if-eqz v1, :cond_0
-
-    .line 20
-    .line 21
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v1
-
-    .line 25
-    check-cast v1, Lu/S;
-
-    .line 26
-    .line 27
-    invoke-virtual {v1, p1}, Lu/S;->a(Lu/V;)V
-
-    .line 28
-    .line 29
-    .line 30
-    goto :goto_0
-
-    .line 31
-    :cond_0
-    return-void
-
-    .line 32
-    :pswitch_1
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 33
-    .line 34
-    check-cast v0, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;
-
-    .line 35
-    .line 36
-    invoke-virtual {p1}, Lu/V;->r()LA0/C;
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-object p1
-
-    .line 40
-    iget-object p1, p1, LA0/C;->b:Ljava/lang/Object;
-
-    .line 41
-    .line 42
-    check-cast p1, LI7/g;
-
-    .line 43
-    .line 44
-    iget-object p1, p1, LI7/g;->b:Ljava/lang/Object;
-
-    .line 45
-    .line 46
-    check-cast p1, Landroid/hardware/camera2/CameraCaptureSession;
-
-    .line 47
-    .line 48
-    invoke-virtual {v0, p1}, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;->onActive(Landroid/hardware/camera2/CameraCaptureSession;)V
-
-    .line 49
-    .line 50
-    .line 51
-    return-void
-
-    .line 52
-    nop
-
-    .line 53
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public b(Lu/V;)V
-    .locals 2
-
-    .line 1
-    iget v0, p0, Lu/G;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-
-    .line 7
-    :pswitch_0
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    check-cast v0, Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v1
-
-    .line 19
-    if-eqz v1, :cond_0
-
-    .line 20
-    .line 21
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v1
-
-    .line 25
-    check-cast v1, Lu/S;
-
-    .line 26
-    .line 27
-    invoke-virtual {v1, p1}, Lu/S;->b(Lu/V;)V
-
-    .line 28
-    .line 29
-    .line 30
-    goto :goto_0
-
-    .line 31
-    :cond_0
-    return-void
-
-    .line 32
-    :pswitch_1
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 33
-    .line 34
-    check-cast v0, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;
-
-    .line 35
-    .line 36
-    invoke-virtual {p1}, Lu/V;->r()LA0/C;
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-object p1
-
-    .line 40
-    iget-object p1, p1, LA0/C;->b:Ljava/lang/Object;
-
-    .line 41
-    .line 42
-    check-cast p1, LI7/g;
-
-    .line 43
-    .line 44
-    iget-object p1, p1, LI7/g;->b:Ljava/lang/Object;
-
-    .line 45
-    .line 46
-    check-cast p1, Landroid/hardware/camera2/CameraCaptureSession;
-
-    .line 47
-    .line 48
-    invoke-virtual {v0, p1}, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;->onCaptureQueueEmpty(Landroid/hardware/camera2/CameraCaptureSession;)V
-
-    .line 49
-    .line 50
-    .line 51
-    return-void
-
-    .line 52
-    nop
-
-    .line 53
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public c(Lu/V;)V
-    .locals 2
-
-    .line 1
-    iget v0, p0, Lu/G;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    return-void
-
-    .line 7
-    :pswitch_0
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 8
-    .line 9
-    check-cast v0, Ljava/util/ArrayList;
-
-    .line 10
-    .line 11
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    .line 12
-    .line 13
-    .line 14
-    move-result-object v0
-
-    .line 15
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 16
-    .line 17
-    .line 18
-    move-result v1
-
-    .line 19
-    if-eqz v1, :cond_0
-
-    .line 20
-    .line 21
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 22
-    .line 23
-    .line 24
-    move-result-object v1
-
-    .line 25
-    check-cast v1, Lu/S;
-
-    .line 26
-    .line 27
-    invoke-virtual {v1, p1}, Lu/S;->c(Lu/V;)V
-
-    .line 28
-    .line 29
-    .line 30
-    goto :goto_0
-
-    .line 31
-    :cond_0
-    return-void
-
-    .line 32
-    :pswitch_1
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 33
-    .line 34
-    check-cast v0, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;
-
-    .line 35
-    .line 36
-    invoke-virtual {p1}, Lu/V;->r()LA0/C;
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-object p1
-
-    .line 40
-    iget-object p1, p1, LA0/C;->b:Ljava/lang/Object;
-
-    .line 41
-    .line 42
-    check-cast p1, LI7/g;
-
-    .line 43
-    .line 44
-    iget-object p1, p1, LI7/g;->b:Ljava/lang/Object;
-
-    .line 45
-    .line 46
-    check-cast p1, Landroid/hardware/camera2/CameraCaptureSession;
-
-    .line 47
-    .line 48
-    invoke-virtual {v0, p1}, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;->onClosed(Landroid/hardware/camera2/CameraCaptureSession;)V
-
-    .line 49
-    .line 50
-    .line 51
-    return-void
-
-    .line 52
-    nop
-
-    .line 53
-    :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final d(Lu/V;)V
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lu/G;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    check-cast v0, Ljava/util/ArrayList;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v0
-
-    .line 14
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 15
-    .line 16
-    .line 17
-    move-result v1
-
-    .line 18
-    if-eqz v1, :cond_0
-
-    .line 19
-    .line 20
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v1
-
-    .line 24
-    check-cast v1, Lu/S;
-
-    .line 25
-    .line 26
-    invoke-virtual {v1, p1}, Lu/S;->d(Lu/V;)V
-
-    .line 27
-    .line 28
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_0
-    return-void
-
-    .line 31
-    :pswitch_0
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 32
-    .line 33
-    check-cast v0, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;
-
-    .line 34
-    .line 35
-    invoke-virtual {p1}, Lu/V;->r()LA0/C;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object p1
-
-    .line 39
-    iget-object p1, p1, LA0/C;->b:Ljava/lang/Object;
-
-    .line 40
-    .line 41
-    check-cast p1, LI7/g;
-
-    .line 42
-    .line 43
-    iget-object p1, p1, LI7/g;->b:Ljava/lang/Object;
-
-    .line 44
-    .line 45
-    check-cast p1, Landroid/hardware/camera2/CameraCaptureSession;
-
-    .line 46
-    .line 47
-    invoke-virtual {v0, p1}, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;->onConfigureFailed(Landroid/hardware/camera2/CameraCaptureSession;)V
-
-    .line 48
-    .line 49
-    .line 50
-    return-void
-
-    .line 51
-    :pswitch_1
-    const-string p1, "onConfigureFailed() should not be possible in state: "
-
-    .line 52
-    .line 53
-    const-string v0, "CameraCaptureSession.onConfigureFailed() "
-
-    .line 54
-    .line 55
     iget-object v1, p0, Lu/G;->b:Ljava/lang/Object;
 
-    .line 56
-    .line 57
-    check-cast v1, Lu/H;
-
-    .line 58
-    .line 59
-    iget-object v1, v1, Lu/H;->a:Ljava/lang/Object;
-
-    .line 60
-    .line 61
-    monitor-enter v1
-
-    .line 62
-    :try_start_0
-    iget-object v2, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 63
-    .line 64
-    check-cast v2, Lu/H;
-
-    .line 65
-    .line 66
-    iget v2, v2, Lu/H;->i:I
-
-    .line 67
-    .line 68
-    invoke-static {v2}, Lu/p;->l(I)I
-
-    .line 69
-    .line 70
-    .line 71
-    move-result v2
-
-    .line 72
-    packed-switch v2, :pswitch_data_1
-
-    .line 73
-    .line 74
-    .line 75
-    goto :goto_1
-
-    .line 76
-    :pswitch_2
-    const-string p1, "CaptureSession"
-
-    .line 77
-    .line 78
-    const-string v2, "ConfigureFailed callback after change to RELEASED state"
-
-    .line 79
-    .line 80
-    invoke-static {p1, v2}, LY4/b;->n(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 81
-    .line 82
-    .line 83
-    goto :goto_1
-
-    .line 84
-    :catchall_0
-    move-exception p1
-
-    .line 85
-    goto :goto_2
-
-    .line 86
-    :pswitch_3
-    iget-object p1, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 87
-    .line 88
-    check-cast p1, Lu/H;
-
-    .line 89
-    .line 90
-    invoke-virtual {p1}, Lu/H;->c()V
-
-    .line 91
-    .line 92
-    .line 93
-    :goto_1
-    const-string p1, "CaptureSession"
-
-    .line 94
-    .line 95
-    iget-object v2, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 96
-    .line 97
-    check-cast v2, Lu/H;
-
-    .line 98
-    .line 99
-    iget v2, v2, Lu/H;->i:I
-
-    .line 100
-    .line 101
-    invoke-static {v2}, Lu/p;->n(I)Ljava/lang/String;
-
-    .line 102
-    .line 103
-    .line 104
-    move-result-object v2
-
-    .line 105
-    invoke-virtual {v0, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 106
-    .line 107
-    .line 108
-    move-result-object v0
-
-    .line 109
-    invoke-static {p1, v0}, LY4/b;->p(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 110
-    .line 111
-    .line 112
-    monitor-exit v1
-
-    .line 113
-    return-void
-
-    .line 114
-    :pswitch_4
-    new-instance v0, Ljava/lang/IllegalStateException;
-
-    .line 115
-    .line 116
-    iget-object v2, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 117
-    .line 118
-    check-cast v2, Lu/H;
-
-    .line 119
-    .line 120
-    iget v2, v2, Lu/H;->i:I
-
-    .line 121
-    .line 122
-    invoke-static {v2}, Lu/p;->n(I)Ljava/lang/String;
-
-    .line 123
-    .line 124
-    .line 125
-    move-result-object v2
-
-    .line 126
-    invoke-virtual {p1, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 127
-    .line 128
-    .line 129
-    move-result-object p1
-
-    .line 130
-    invoke-direct {v0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 131
-    .line 132
-    .line 133
-    throw v0
-
-    .line 134
-    :goto_2
-    monitor-exit v1
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 135
-    throw p1
-
-    .line 136
-    nop
-
-    .line 137
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-
-    .line 138
-    .line 139
-    .line 140
-    .line 141
-    .line 142
-    .line 143
-    .line 144
-    .line 145
-    :pswitch_data_1
-    .packed-switch 0x0
-        :pswitch_4
-        :pswitch_4
-        :pswitch_4
-        :pswitch_3
-        :pswitch_4
-        :pswitch_3
-        :pswitch_3
-        :pswitch_2
-    .end packed-switch
-.end method
-
-.method public final e(Lu/V;)V
-    .locals 5
-
-    .line 1
-    iget v0, p0, Lu/G;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
     .line 4
     .line 5
+    check-cast v1, Lu/I;
+
     .line 6
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
     .line 7
-    .line 8
-    check-cast v0, Ljava/util/ArrayList;
+    iget-object v1, v1, Lu/I;->a:Ljava/lang/Object;
 
+    .line 8
     .line 9
+    monitor-enter v1
+
     .line 10
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    :try_start_0
+    iget-object v2, p0, Lu/G;->b:Ljava/lang/Object;
 
     .line 11
     .line 12
-    .line 13
-    move-result-object v0
+    check-cast v2, Lu/I;
 
+    .line 13
     .line 14
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+    iget-object v2, v2, Lu/I;->d:Lu/W;
 
     .line 15
     .line 16
+    invoke-virtual {v2}, Lu/W;->q()Z
+
     .line 17
-    move-result v1
-
     .line 18
-    if-eqz v1, :cond_0
-
     .line 19
-    .line 20
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v1
-
-    .line 24
-    check-cast v1, Lu/S;
-
-    .line 25
-    .line 26
-    invoke-virtual {v1, p1}, Lu/S;->e(Lu/V;)V
-
-    .line 27
-    .line 28
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_0
-    return-void
-
-    .line 31
-    :pswitch_0
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 32
-    .line 33
-    check-cast v0, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;
-
-    .line 34
-    .line 35
-    invoke-virtual {p1}, Lu/V;->r()LA0/C;
-
-    .line 36
-    .line 37
-    .line 38
-    move-result-object p1
-
-    .line 39
-    iget-object p1, p1, LA0/C;->b:Ljava/lang/Object;
-
-    .line 40
-    .line 41
-    check-cast p1, LI7/g;
-
-    .line 42
-    .line 43
-    iget-object p1, p1, LI7/g;->b:Ljava/lang/Object;
-
-    .line 44
-    .line 45
-    check-cast p1, Landroid/hardware/camera2/CameraCaptureSession;
-
-    .line 46
-    .line 47
-    invoke-virtual {v0, p1}, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;->onConfigured(Landroid/hardware/camera2/CameraCaptureSession;)V
-
-    .line 48
-    .line 49
-    .line 50
-    return-void
-
-    .line 51
-    :pswitch_1
-    const-string v0, "onConfigured() should not be possible in state: "
-
-    .line 52
-    .line 53
-    const-string v1, "CameraCaptureSession.onConfigured() mState="
-
-    .line 54
-    .line 55
     iget-object v2, p0, Lu/G;->b:Ljava/lang/Object;
 
-    .line 56
-    .line 57
-    check-cast v2, Lu/H;
+    .line 20
+    .line 21
+    check-cast v2, Lu/I;
 
-    .line 58
-    .line 59
-    iget-object v2, v2, Lu/H;->a:Ljava/lang/Object;
+    .line 22
+    .line 23
+    iget v2, v2, Lu/I;->i:I
 
-    .line 60
-    .line 61
-    monitor-enter v2
+    .line 24
+    .line 25
+    invoke-static {v2}, Lu/p;->l(I)I
 
-    .line 62
-    :try_start_0
-    iget-object v3, p0, Lu/G;->b:Ljava/lang/Object;
+    .line 26
+    .line 27
+    .line 28
+    move-result v2
 
-    .line 63
-    .line 64
-    check-cast v3, Lu/H;
+    .line 29
+    const/4 v3, 0x3
 
-    .line 65
-    .line 66
-    iget v3, v3, Lu/H;->i:I
+    .line 30
+    if-eq v2, v3, :cond_0
 
-    .line 67
-    .line 68
-    invoke-static {v3}, Lu/p;->l(I)I
-
-    .line 69
-    .line 70
-    .line 71
-    move-result v3
-
-    .line 72
-    packed-switch v3, :pswitch_data_1
-
-    .line 73
-    .line 74
-    .line 75
-    goto :goto_1
-
-    .line 76
-    :pswitch_2
-    invoke-virtual {p1}, Lu/V;->j()V
-
-    .line 77
-    .line 78
-    .line 79
-    goto :goto_1
-
-    .line 80
-    :catchall_0
-    move-exception p1
-
-    .line 81
-    goto :goto_2
-
-    .line 82
-    :pswitch_3
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 83
-    .line 84
-    check-cast v0, Lu/H;
-
-    .line 85
-    .line 86
-    iput-object p1, v0, Lu/H;->e:Lu/V;
-
-    .line 87
-    .line 88
-    goto :goto_1
-
-    .line 89
-    :pswitch_4
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 90
-    .line 91
-    check-cast v0, Lu/H;
-
-    .line 92
-    .line 93
+    .line 31
+    .line 32
     const/4 v3, 0x5
 
-    .line 94
-    iput v3, v0, Lu/H;->i:I
-
-    .line 95
-    .line 96
-    iput-object p1, v0, Lu/H;->e:Lu/V;
-
-    .line 97
-    .line 98
-    const-string p1, "CaptureSession"
-
-    .line 99
-    .line 100
-    const-string v0, "Attempting to send capture request onConfigured"
-
-    .line 101
-    .line 102
-    invoke-static {p1, v0}, LY4/b;->n(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 103
-    .line 104
-    .line 105
-    iget-object p1, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 106
-    .line 107
-    check-cast p1, Lu/H;
-
-    .line 108
-    .line 109
-    iget-object v0, p1, Lu/H;->f:LD/u0;
-
-    .line 110
-    .line 111
-    invoke-virtual {p1, v0}, Lu/H;->i(LD/u0;)V
-
-    .line 112
-    .line 113
-    .line 114
-    iget-object p1, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 115
-    .line 116
-    check-cast p1, Lu/H;
-
-    .line 117
-    .line 118
-    iget-object v0, p1, Lu/H;->o:Lu8/b;
-
-    .line 119
-    .line 120
-    invoke-virtual {v0}, Lu8/b;->l()LV6/a;
-
-    .line 121
-    .line 122
-    .line 123
-    move-result-object v0
-
-    .line 124
-    new-instance v3, Lt9/u;
-
-    .line 125
-    .line 126
-    const/4 v4, 0x4
-
-    .line 127
-    invoke-direct {v3, v4, p1}, Lt9/u;-><init>(ILjava/lang/Object;)V
-
-    .line 128
-    .line 129
-    .line 130
-    invoke-static {}, Lm5/b;->u()LF/a;
-
-    .line 131
-    .line 132
-    .line 133
-    move-result-object p1
-
-    .line 134
-    invoke-interface {v0, v3, p1}, LV6/a;->a(Ljava/lang/Runnable;Ljava/util/concurrent/Executor;)V
-
-    .line 135
-    .line 136
-    .line 137
-    :goto_1
-    const-string p1, "CaptureSession"
-
-    .line 138
-    .line 139
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 140
-    .line 141
-    check-cast v0, Lu/H;
-
-    .line 142
-    .line 143
-    iget v0, v0, Lu/H;->i:I
-
-    .line 144
-    .line 145
-    invoke-static {v0}, Lu/p;->n(I)Ljava/lang/String;
-
-    .line 146
-    .line 147
-    .line 148
-    move-result-object v0
-
-    .line 149
-    invoke-virtual {v1, v0}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 150
-    .line 151
-    .line 152
-    move-result-object v0
-
-    .line 153
-    invoke-static {p1, v0}, LY4/b;->n(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 154
-    .line 155
-    .line 156
-    monitor-exit v2
-
-    .line 157
-    return-void
-
-    .line 158
-    :pswitch_5
-    new-instance p1, Ljava/lang/IllegalStateException;
-
-    .line 159
-    .line 160
-    iget-object v1, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 161
-    .line 162
-    check-cast v1, Lu/H;
-
-    .line 163
-    .line 164
-    iget v1, v1, Lu/H;->i:I
-
-    .line 165
-    .line 166
-    invoke-static {v1}, Lu/p;->n(I)Ljava/lang/String;
-
-    .line 167
-    .line 168
-    .line 169
-    move-result-object v1
-
-    .line 170
-    invoke-virtual {v0, v1}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 171
-    .line 172
-    .line 173
-    move-result-object v0
-
-    .line 174
-    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 175
-    .line 176
-    .line 177
-    throw p1
-
-    .line 178
-    :goto_2
-    monitor-exit v2
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 179
-    throw p1
-
-    .line 180
-    nop
-
-    .line 181
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
-
-    .line 182
-    .line 183
-    .line 184
-    .line 185
-    .line 186
-    .line 187
-    .line 188
-    .line 189
-    :pswitch_data_1
-    .packed-switch 0x0
-        :pswitch_5
-        :pswitch_5
-        :pswitch_5
-        :pswitch_4
-        :pswitch_5
-        :pswitch_3
-        :pswitch_2
-        :pswitch_5
-    .end packed-switch
-.end method
-
-.method public final f(Lu/V;)V
-    .locals 3
-
-    .line 1
-    iget v0, p0, Lu/G;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 7
-    .line 8
-    check-cast v0, Ljava/util/ArrayList;
-
-    .line 9
-    .line 10
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
-
-    .line 11
-    .line 12
-    .line 13
-    move-result-object v0
-
-    .line 14
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
-
-    .line 15
-    .line 16
-    .line 17
-    move-result v1
-
-    .line 18
-    if-eqz v1, :cond_0
-
-    .line 19
-    .line 20
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
-    .line 21
-    .line 22
-    .line 23
-    move-result-object v1
-
-    .line 24
-    check-cast v1, Lu/S;
-
-    .line 25
-    .line 26
-    invoke-virtual {v1, p1}, Lu/S;->f(Lu/V;)V
-
-    .line 27
-    .line 28
-    .line 29
-    goto :goto_0
-
-    .line 30
-    :cond_0
-    return-void
-
-    .line 31
-    :pswitch_0
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 32
     .line 33
-    check-cast v0, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;
+    if-eq v2, v3, :cond_0
 
     .line 34
     .line 35
-    invoke-virtual {p1}, Lu/V;->r()LA0/C;
+    const/4 v3, 0x6
 
     .line 36
+    if-eq v2, v3, :cond_0
+
     .line 37
     .line 38
-    move-result-object p1
+    goto :goto_0
 
     .line 39
-    iget-object p1, p1, LA0/C;->b:Ljava/lang/Object;
+    :cond_0
+    instance-of v2, p1, Ljava/util/concurrent/CancellationException;
 
     .line 40
     .line 41
-    check-cast p1, LI7/g;
+    if-nez v2, :cond_1
 
     .line 42
     .line 43
-    iget-object p1, p1, LI7/g;->b:Ljava/lang/Object;
+    const-string v2, "CaptureSession"
 
     .line 44
     .line 45
-    check-cast p1, Landroid/hardware/camera2/CameraCaptureSession;
+    iget-object v3, p0, Lu/G;->b:Ljava/lang/Object;
 
     .line 46
     .line 47
-    invoke-virtual {v0, p1}, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;->onReady(Landroid/hardware/camera2/CameraCaptureSession;)V
+    check-cast v3, Lu/I;
 
     .line 48
     .line 49
-    .line 50
-    return-void
+    iget v3, v3, Lu/I;->i:I
 
+    .line 50
     .line 51
-    :pswitch_1
-    const-string p1, "onReady() should not be possible in state: "
+    invoke-static {v3}, Lu/p;->n(I)Ljava/lang/String;
 
     .line 52
     .line 53
-    const-string v0, "CameraCaptureSession.onReady() "
-
     .line 54
+    move-result-object v3
+
     .line 55
-    iget-object v1, p0, Lu/G;->b:Ljava/lang/Object;
+    invoke-virtual {v0, v3}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
 
     .line 56
     .line 57
-    check-cast v1, Lu/H;
-
     .line 58
+    move-result-object v0
+
     .line 59
-    iget-object v1, v1, Lu/H;->a:Ljava/lang/Object;
+    invoke-static {v2, v0, p1}, Landroidx/leanback/widget/f0;->U(Ljava/lang/String;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 60
     .line 61
-    monitor-enter v1
-
     .line 62
-    :try_start_0
-    iget-object v2, p0, Lu/G;->b:Ljava/lang/Object;
+    iget-object p1, p0, Lu/G;->b:Ljava/lang/Object;
 
     .line 63
     .line 64
-    check-cast v2, Lu/H;
+    check-cast p1, Lu/I;
 
     .line 65
     .line 66
-    iget v2, v2, Lu/H;->i:I
+    invoke-virtual {p1}, Lu/I;->c()V
 
     .line 67
     .line 68
-    invoke-static {v2}, Lu/p;->l(I)I
-
     .line 69
+    goto :goto_0
+
     .line 70
-    .line 71
-    move-result v2
-
-    .line 72
-    if-eqz v2, :cond_1
-
-    .line 73
-    .line 74
-    const-string p1, "CaptureSession"
-
-    .line 75
-    .line 76
-    iget-object v2, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 77
-    .line 78
-    check-cast v2, Lu/H;
-
-    .line 79
-    .line 80
-    iget v2, v2, Lu/H;->i:I
-
-    .line 81
-    .line 82
-    invoke-static {v2}, Lu/p;->n(I)Ljava/lang/String;
-
-    .line 83
-    .line 84
-    .line 85
-    move-result-object v2
-
-    .line 86
-    invoke-virtual {v0, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 87
-    .line 88
-    .line 89
-    move-result-object v0
-
-    .line 90
-    invoke-static {p1, v0}, LY4/b;->n(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 91
-    .line 92
-    .line 93
-    monitor-exit v1
-
-    .line 94
-    return-void
-
-    .line 95
     :catchall_0
     move-exception p1
 
-    .line 96
+    .line 71
     goto :goto_1
 
-    .line 97
+    .line 72
     :cond_1
-    new-instance v0, Ljava/lang/IllegalStateException;
+    :goto_0
+    monitor-exit v1
 
-    .line 98
-    .line 99
-    iget-object v2, p0, Lu/G;->b:Ljava/lang/Object;
+    .line 73
+    return-void
 
-    .line 100
-    .line 101
-    check-cast v2, Lu/H;
-
-    .line 102
-    .line 103
-    iget v2, v2, Lu/H;->i:I
-
-    .line 104
-    .line 105
-    invoke-static {v2}, Lu/p;->n(I)Ljava/lang/String;
-
-    .line 106
-    .line 107
-    .line 108
-    move-result-object v2
-
-    .line 109
-    invoke-virtual {p1, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 110
-    .line 111
-    .line 112
-    move-result-object p1
-
-    .line 113
-    invoke-direct {v0, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
-
-    .line 114
-    .line 115
-    .line 116
-    throw v0
-
-    .line 117
+    .line 74
     :goto_1
     monitor-exit v1
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 118
+    .line 75
     throw p1
-
-    .line 119
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
 .end method
 
-.method public final g(Lu/V;)V
-    .locals 3
+.method public a()Landroid/content/ClipData;
+    .locals 1
 
     .line 1
-    iget v0, p0, Lu/G;->a:I
+    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
 
     .line 2
     .line 3
-    packed-switch v0, :pswitch_data_0
+    check-cast v0, Landroid/view/ContentInfo;
 
     .line 4
     .line 5
-    .line 6
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
+    invoke-static {v0}, Lr6/a;->d(Landroid/view/ContentInfo;)Landroid/content/ClipData;
 
+    .line 6
     .line 7
     .line 8
-    check-cast v0, Ljava/util/ArrayList;
+    move-result-object v0
+
+    .line 9
+    return-object v0
+.end method
+
+.method public b()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Landroid/view/ContentInfo;
+
+    .line 4
+    .line 5
+    invoke-static {v0}, Lr6/a;->b(Landroid/view/ContentInfo;)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+.end method
+
+.method public c()Landroid/view/ContentInfo;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Landroid/view/ContentInfo;
+
+    .line 4
+    .line 5
+    return-object v0
+.end method
+
+.method public d()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
+
+    .line 2
+    .line 3
+    check-cast v0, Landroid/view/ContentInfo;
+
+    .line 4
+    .line 5
+    invoke-static {v0}, Lr6/a;->q(Landroid/view/ContentInfo;)I
+
+    .line 6
+    .line 7
+    .line 8
+    move-result v0
+
+    .line 9
+    return v0
+.end method
+
+.method public e(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 4
+
+    .line 1
+    check-cast p2, Ljava/lang/String;
+
+    .line 2
+    .line 3
+    const-string v0, "newValue"
+
+    .line 4
+    .line 5
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
 
     .line 9
     .line 10
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    check-cast v0, Luf/m;
 
     .line 11
     .line 12
-    .line 13
-    move-result-object v0
+    iget-object v1, v0, Luf/m;->a:Luf/u;
 
+    .line 13
     .line 14
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+    iget-object v2, v1, Luf/u;->a:Luf/r;
 
     .line 15
     .line 16
-    .line 17
-    move-result v1
+    iget-object v0, v0, Luf/m;->b:Ljava/util/List;
 
+    .line 17
     .line 18
-    if-eqz v1, :cond_0
+    invoke-interface {v0, p2}, Ljava/util/List;->indexOf(Ljava/lang/Object;)I
 
     .line 19
     .line 20
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
-
     .line 21
-    .line 22
-    .line 23
-    move-result-object v1
+    move-result p2
 
+    .line 22
+    iget v3, v1, Luf/u;->b:I
+
+    .line 23
     .line 24
-    check-cast v1, Lu/S;
+    add-int/2addr p2, v3
 
     .line 25
-    .line 26
-    invoke-virtual {v1, p1}, Lu/S;->g(Lu/V;)V
+    invoke-static {p2}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
+    .line 26
     .line 27
     .line 28
+    move-result-object p2
+
     .line 29
-    goto :goto_0
+    invoke-virtual {v2, p1, p2}, Luf/r;->e(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 30
-    :cond_0
-    :pswitch_0
-    return-void
-
     .line 31
-    :pswitch_1
-    const-string p1, "onSessionFinished() should not be possible in state: "
-
     .line 32
+    move-result-object p1
+
     .line 33
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
+    check-cast p1, Ljava/lang/Integer;
 
     .line 34
     .line 35
-    check-cast v0, Lu/H;
+    if-eqz p1, :cond_0
 
     .line 36
     .line 37
-    iget-object v0, v0, Lu/H;->a:Ljava/lang/Object;
+    invoke-virtual {p1}, Ljava/lang/Number;->intValue()I
 
     .line 38
     .line 39
-    monitor-enter v0
-
     .line 40
-    :try_start_0
-    iget-object v1, p0, Lu/G;->b:Ljava/lang/Object;
+    move-result p1
 
     .line 41
-    .line 42
-    check-cast v1, Lu/H;
+    iget p2, v1, Luf/u;->b:I
 
+    .line 42
     .line 43
+    sub-int/2addr p1, p2
+
     .line 44
-    iget v1, v1, Lu/H;->i:I
+    invoke-interface {v0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     .line 45
     .line 46
-    const/4 v2, 0x1
-
     .line 47
-    if-eq v1, v2, :cond_1
-
-    .line 48
-    .line 49
-    const-string p1, "CaptureSession"
-
-    .line 50
-    .line 51
-    const-string v1, "onSessionFinished()"
-
-    .line 52
-    .line 53
-    invoke-static {p1, v1}, LY4/b;->n(Ljava/lang/String;Ljava/lang/String;)V
-
-    .line 54
-    .line 55
-    .line 56
-    iget-object p1, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 57
-    .line 58
-    check-cast p1, Lu/H;
-
-    .line 59
-    .line 60
-    invoke-virtual {p1}, Lu/H;->c()V
-
-    .line 61
-    .line 62
-    .line 63
-    monitor-exit v0
-
-    .line 64
-    return-void
-
-    .line 65
-    :catchall_0
-    move-exception p1
-
-    .line 66
-    goto :goto_1
-
-    .line 67
-    :cond_1
-    new-instance v1, Ljava/lang/IllegalStateException;
-
-    .line 68
-    .line 69
-    iget-object v2, p0, Lu/G;->b:Ljava/lang/Object;
-
-    .line 70
-    .line 71
-    check-cast v2, Lu/H;
-
-    .line 72
-    .line 73
-    iget v2, v2, Lu/H;->i:I
-
-    .line 74
-    .line 75
-    invoke-static {v2}, Lu/p;->n(I)Ljava/lang/String;
-
-    .line 76
-    .line 77
-    .line 78
-    move-result-object v2
-
-    .line 79
-    invoke-virtual {p1, v2}, Ljava/lang/String;->concat(Ljava/lang/String;)Ljava/lang/String;
-
-    .line 80
-    .line 81
-    .line 82
     move-result-object p1
 
-    .line 83
-    invoke-direct {v1, p1}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+    .line 48
+    check-cast p1, Ljava/lang/String;
 
-    .line 84
-    .line 85
-    .line 86
-    throw v1
+    .line 49
+    .line 50
+    return-object p1
 
-    .line 87
-    :goto_1
-    monitor-exit v0
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+    .line 51
+    :cond_0
+    const/4 p1, 0x0
 
-    .line 88
-    throw p1
-
-    .line 89
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_1
-        :pswitch_0
-    .end packed-switch
+    .line 52
+    return-object p1
 .end method
 
-.method public h(Lu/V;Landroid/view/Surface;)V
+.method public bridge synthetic onSuccess(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Ljava/lang/Void;
+
+    .line 2
+    .line 3
+    return-void
+.end method
+
+.method public toString()Ljava/lang/String;
     .locals 2
 
     .line 1
@@ -1692,110 +493,66 @@
     .line 4
     .line 5
     .line 6
-    return-void
+    invoke-super {p0}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     .line 7
-    :pswitch_0
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
     .line 8
     .line 9
-    check-cast v0, Ljava/util/ArrayList;
+    move-result-object v0
 
     .line 10
+    return-object v0
+
     .line 11
-    invoke-virtual {v0}, Ljava/util/ArrayList;->iterator()Ljava/util/Iterator;
+    :pswitch_0
+    new-instance v0, Ljava/lang/StringBuilder;
 
     .line 12
     .line 13
-    .line 14
-    move-result-object v0
+    const-string v1, "ContentInfoCompat{"
 
+    .line 14
     .line 15
-    :goto_0
-    invoke-interface {v0}, Ljava/util/Iterator;->hasNext()Z
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
 
     .line 16
     .line 17
     .line 18
-    move-result v1
+    iget-object v1, p0, Lu/G;->b:Ljava/lang/Object;
 
     .line 19
-    if-eqz v1, :cond_0
-
     .line 20
-    .line 21
-    invoke-interface {v0}, Ljava/util/Iterator;->next()Ljava/lang/Object;
+    check-cast v1, Landroid/view/ContentInfo;
 
+    .line 21
     .line 22
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
     .line 23
     .line 24
-    move-result-object v1
-
     .line 25
-    check-cast v1, Lu/S;
+    const-string v1, "}"
 
     .line 26
     .line 27
-    invoke-virtual {v1, p1, p2}, Lu/S;->h(Lu/V;Landroid/view/Surface;)V
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 28
     .line 29
     .line 30
-    goto :goto_0
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     .line 31
-    :cond_0
-    return-void
-
     .line 32
-    :pswitch_1
-    iget-object v0, p0, Lu/G;->b:Ljava/lang/Object;
-
     .line 33
+    move-result-object v0
+
     .line 34
-    check-cast v0, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;
+    return-object v0
 
     .line 35
-    .line 36
-    invoke-virtual {p1}, Lu/V;->r()LA0/C;
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-object p1
-
-    .line 40
-    iget-object p1, p1, LA0/C;->b:Ljava/lang/Object;
-
-    .line 41
-    .line 42
-    check-cast p1, LI7/g;
-
-    .line 43
-    .line 44
-    iget-object p1, p1, LI7/g;->b:Ljava/lang/Object;
-
-    .line 45
-    .line 46
-    check-cast p1, Landroid/hardware/camera2/CameraCaptureSession;
-
-    .line 47
-    .line 48
-    invoke-virtual {v0, p1, p2}, Landroid/hardware/camera2/CameraCaptureSession$StateCallback;->onSurfacePrepared(Landroid/hardware/camera2/CameraCaptureSession;Landroid/view/Surface;)V
-
-    .line 49
-    .line 50
-    .line 51
-    return-void
-
-    .line 52
-    nop
-
-    .line 53
     :pswitch_data_0
-    .packed-switch 0x1
-        :pswitch_1
+    .packed-switch 0x3
         :pswitch_0
     .end packed-switch
 .end method

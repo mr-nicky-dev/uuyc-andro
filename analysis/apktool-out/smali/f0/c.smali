@@ -1,12 +1,12 @@
 .class public final Lf0/c;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:Le0/s0;
+.field public final synthetic b:Le0/r0;
 
 .field public final synthetic c:Ljava/lang/Object;
 
@@ -23,14 +23,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
-    iput-object p1, p0, Lf0/c;->b:Le0/s0;
+    iput-object p1, p0, Lf0/c;->b:Le0/r0;
 
     iput-object p2, p0, Lf0/c;->c:Ljava/lang/Object;
 
     return-void
 .end method
 
-.method public constructor <init>(Ln0/v;LD9/j2;Ln0/q;)V
+.method public constructor <init>(Ln0/v;LE9/g2;Ln0/q;)V
     .locals 0
 
     const/4 p3, 0x1
@@ -41,7 +41,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p1, p0, Lf0/c;->b:Le0/s0;
+    iput-object p1, p0, Lf0/c;->b:Le0/r0;
 
     iput-object p2, p0, Lf0/c;->c:Ljava/lang/Object;
 

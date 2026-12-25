@@ -21,7 +21,7 @@ import javax.crypto.KeyGenerator;
 import javax.crypto.spec.IvParameterSpec;
 import javax.crypto.spec.SecretKeySpec;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class Crypto {
     public static final String RSA_PUBLIC_KEY = "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAv18+t+6aTdcLH3PaWco5oYofBANFCKmf+z84SXo1vv4Hr+FEBAY2cJsmT/DlrFPYi6N37fgDhV9FRUB+Eo83b58UkLUAfs3XDNwAExcoZy79WhHyOMfzGmAa05wyz7GiqiBjVx9YAm0NkSnJ71Yeled7gdS6/wfRZZIBPUPCJ/rCH8cdNiALiXN/ySy9AAj7leYkR7apV2UDOyYx8dntooLGfsNQgTc3Ok0n8dcrxyj8j8/u+c9BXKdAeBpPNIGCw6gJjP3uXuDY8HXgALcCk6Cou2VPCOy50gTZC4hQ0wwDWMf3/BWtoBPquDErYLfR1umJabmJE+F19Q3ssAfpwwIDAQAB";
@@ -56,28 +56,28 @@ public class Crypto {
 
     private static byte[] append(byte[] bArr, byte[] bArr2) {
         byte[] bArr3 = new byte[bArr.length + bArr2.length];
-        for (int i10 = 0; i10 < bArr.length; i10++) {
-            bArr3[i10] = bArr[i10];
+        for (int i7 = 0; i7 < bArr.length; i7++) {
+            bArr3[i7] = bArr[i7];
         }
-        for (int i11 = 0; i11 < bArr2.length; i11++) {
-            bArr3[bArr.length + i11] = bArr2[i11];
+        for (int i10 = 0; i10 < bArr2.length; i10++) {
+            bArr3[bArr.length + i10] = bArr2[i10];
         }
         return bArr3;
     }
 
     @SuppressLint({"NewApi"})
-    private static byte[] blockCipher(Cipher cipher, byte[] bArr, int i10) throws BadPaddingException, IllegalBlockSizeException {
-        int i11 = 0;
+    private static byte[] blockCipher(Cipher cipher, byte[] bArr, int i7) throws BadPaddingException, IllegalBlockSizeException {
+        int i10 = 0;
         byte[] bArrAppend = new byte[0];
         int blockSize = cipher.getBlockSize();
         int length = bArr.length;
-        while (i11 < length) {
-            int i12 = i11 + blockSize;
-            if (i12 > length) {
-                i12 = length;
+        while (i10 < length) {
+            int i11 = i10 + blockSize;
+            if (i11 > length) {
+                i11 = length;
             }
-            bArrAppend = append(bArrAppend, cipher.doFinal(Arrays.copyOfRange(bArr, i11, i12)));
-            i11 = i12;
+            bArrAppend = append(bArrAppend, cipher.doFinal(Arrays.copyOfRange(bArr, i10, i11)));
+            i10 = i11;
         }
         return bArrAppend;
     }
@@ -104,8 +104,8 @@ public class Crypto {
                 string = "0" + string;
             }
             int iCharAt = 0;
-            for (int i10 = 0; i10 < string.length(); i10++) {
-                iCharAt += string.charAt(i10);
+            for (int i7 = 0; i7 < string.length(); i7++) {
+                iCharAt += string.charAt(i7);
             }
             return iHashCode + iCharAt;
         } catch (Exception e5) {

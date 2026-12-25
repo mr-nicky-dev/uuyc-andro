@@ -1,77 +1,77 @@
 package H0;
 
-import We.j;
-import X.C0899i;
+import Ae.C;
+import Ge.i;
+import X.C0927i;
 import X.X;
-import p357ye.A;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class g extends Ee.h implements Ne.f {
+public final class g extends i implements Pe.f {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final /* synthetic */ int f6901b;
+    public final /* synthetic */ int f7376b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public long[] f6902c;
+    public long[] f7377c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f6903d;
+    public int f7378d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public int f6904e;
+    public int f7379e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public int f6905f;
+    public int f7380f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public int f6906g;
+    public int f7381g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public long f6907h;
+    public long f7382h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public int f6908i;
+    public int f7383i;
     public /* synthetic */ Object j;
     public Object k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public final /* synthetic */ Object f6909l;
+    public final /* synthetic */ Object f7384l;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ g(Object obj, Ce.d dVar, int i10) {
-        super(2, dVar);
-        this.f6901b = i10;
-        this.f6909l = obj;
+    public /* synthetic */ g(Object obj, Ee.e eVar, int i7) {
+        super(2, eVar);
+        this.f7376b = i7;
+        this.f7384l = obj;
     }
 
-    @Override // Ee.a
-    public final Ce.d create(Object obj, Ce.d dVar) {
-        switch (this.f6901b) {
+    @Override // Ge.a
+    public final Ee.e create(Object obj, Ee.e eVar) {
+        switch (this.f7376b) {
             case 0:
-                g gVar = new g((h) this.f6909l, dVar, 0);
+                g gVar = new g((h) this.f7384l, eVar, 0);
                 gVar.j = obj;
                 return gVar;
             case 1:
-                g gVar2 = new g((C0899i) this.f6909l, dVar, 1);
+                g gVar2 = new g((C0927i) this.f7384l, eVar, 1);
                 gVar2.j = obj;
                 return gVar2;
             case 2:
-                g gVar3 = new g((C0899i) this.f6909l, dVar, 2);
+                g gVar3 = new g((C0927i) this.f7384l, eVar, 2);
                 gVar3.j = obj;
                 return gVar3;
             default:
-                g gVar4 = new g((X) this.f6909l, dVar, 3);
+                g gVar4 = new g((X) this.f7384l, eVar, 3);
                 gVar4.j = obj;
                 return gVar4;
         }
     }
 
-    @Override // Ne.f
+    @Override // Pe.f
     public final Object invoke(Object obj, Object obj2) {
-        j jVar = (j) obj;
-        Ce.d dVar = (Ce.d) obj2;
-        switch (this.f6901b) {
+        Ye.i iVar = (Ye.i) obj;
+        Ee.e eVar = (Ee.e) obj2;
+        switch (this.f7376b) {
             case 0:
                 break;
             case 1:
@@ -79,7 +79,7 @@ public final class g extends Ee.h implements Ne.f {
             case 2:
                 break;
         }
-        return ((g) create(jVar, dVar)).invokeSuspend(A.f48718a);
+        return ((g) create(iVar, eVar)).invokeSuspend(C.f1672a);
     }
 
     /* JADX WARN: Code duplicated, block: B:84:0x0257  */
@@ -103,7 +103,7 @@ public final class g extends Ee.h implements Ne.f {
         	at jadx.core.utils.ErrorsCounter.error(ErrorsCounter.java:31)
         	at jadx.core.dex.attributes.nodes.NotificationAttrNode.addError(NotificationAttrNode.java:19)
         */
-    @Override // Ee.a
+    @Override // Ge.a
     public final java.lang.Object invokeSuspend(java.lang.Object r27) {
         /*
             Method dump skipped, instruction units count: 684

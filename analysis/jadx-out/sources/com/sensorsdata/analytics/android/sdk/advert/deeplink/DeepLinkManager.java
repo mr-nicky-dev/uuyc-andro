@@ -32,7 +32,7 @@ import java.util.Set;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DeepLinkManager {
     public static final String IS_ANALYTICS_DEEPLINK = "is_analytics_deeplink";
@@ -43,13 +43,13 @@ public class DeepLinkManager {
     private static boolean mEnableDeepLinkInstallSource = false;
     private static boolean mIsDeepLink = false;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum DeepLinkType {
         CHANNEL,
         SENSORSDATA
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface OnDeepLinkParseFinishCallback {
         void onFinish(DeepLinkType deepLinkType, String str, JSONObject jSONObject, boolean z, long j);
     }

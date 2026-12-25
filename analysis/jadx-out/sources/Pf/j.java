@@ -1,42 +1,66 @@
 package Pf;
 
-import java.util.List;
-import javax.net.ssl.SSLSocket;
-import org.conscrypt.Conscrypt;
+import com.huawei.hms.support.hianalytics.HiAnalyticsConstant;
+import java.io.IOException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class j implements m {
+public final class j extends Lf.a {
 
-    /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final i f11375a = new i();
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ int f11313e;
 
-    @Override // Pf.m
-    public final boolean a(SSLSocket sSLSocket) {
-        return Conscrypt.isConscrypt(sSLSocket);
+    /* JADX INFO: renamed from: f, reason: collision with root package name */
+    public final /* synthetic */ n f11314f;
+
+    /* JADX INFO: renamed from: g, reason: collision with root package name */
+    public final /* synthetic */ int f11315g;
+
+    /* JADX INFO: renamed from: h, reason: collision with root package name */
+    public final /* synthetic */ int f11316h;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ j(String str, n nVar, int i7, int i10, int i11) {
+        super(str, true);
+        this.f11313e = i11;
+        this.f11314f = nVar;
+        this.f11315g = i7;
+        this.f11316h = i10;
     }
 
-    @Override // Pf.m
-    public final String b(SSLSocket sSLSocket) {
-        if (a(sSLSocket)) {
-            return Conscrypt.getApplicationProtocol(sSLSocket);
+    @Override // Lf.a
+    public final long a() {
+        switch (this.f11313e) {
+            case 0:
+                n nVar = this.f11314f;
+                try {
+                    nVar.f11347w.i(true, this.f11315g, this.f11316h);
+                    return -1L;
+                } catch (IOException e5) {
+                    nVar.c(2, 2, e5);
+                    return -1L;
+                }
+            case 1:
+                y yVar = this.f11314f.k;
+                int i7 = this.f11316h;
+                yVar.getClass();
+                H.b.s(i7, "errorCode");
+                synchronized (this.f11314f) {
+                    this.f11314f.f11349y.remove(Integer.valueOf(this.f11315g));
+                }
+                return -1L;
+            default:
+                n nVar2 = this.f11314f;
+                try {
+                    int i10 = this.f11315g;
+                    int i11 = this.f11316h;
+                    H.b.s(i11, HiAnalyticsConstant.HaKey.BI_KEY_RESULT);
+                    nVar2.f11347w.j(i10, i11);
+                    return -1L;
+                } catch (IOException e8) {
+                    nVar2.c(2, 2, e8);
+                    return -1L;
+                }
         }
-        return null;
-    }
-
-    @Override // Pf.m
-    public final void c(SSLSocket sSLSocket, String str, List list) {
-        Oe.k.e(list, "protocols");
-        if (a(sSLSocket)) {
-            Conscrypt.setUseSessionTickets(sSLSocket, true);
-            Of.n nVar = Of.n.f11181a;
-            Conscrypt.setApplicationProtocols(sSLSocket, (String[]) w5.a.h(list).toArray(new String[0]));
-        }
-    }
-
-    @Override // Pf.m
-    public final boolean isSupported() {
-        boolean z = Of.h.f11168d;
-        return Of.h.f11168d;
     }
 }

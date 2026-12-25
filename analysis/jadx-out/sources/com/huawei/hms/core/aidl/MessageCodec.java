@@ -11,7 +11,7 @@ import java.lang.reflect.Type;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class MessageCodec {
     protected static final int VAL_ENTITY = 0;
@@ -80,11 +80,11 @@ public class MessageCodec {
                 arrayList.add(obj);
             } else if (obj instanceof Bundle) {
                 Bundle bundle3 = (Bundle) obj;
-                int i10 = bundle3.getInt(VAL_TYPE, -1);
-                if (i10 == 1) {
+                int i7 = bundle3.getInt(VAL_TYPE, -1);
+                if (i7 == 1) {
                     throw new InstantiationException("Nested List can not be supported");
                 }
-                if (i10 != 0) {
+                if (i7 != 0) {
                     throw new InstantiationException("Unknown type can not be supported");
                 }
                 arrayList.add(decode(bundle3, (IMessageEntity) ((Class) ((ParameterizedType) type).getActualTypeArguments()[0]).newInstance()));
@@ -146,11 +146,11 @@ public class MessageCodec {
         if (obj instanceof Bundle) {
             try {
                 Bundle bundle2 = (Bundle) obj;
-                int i10 = bundle2.getInt(VAL_TYPE, -1);
-                if (i10 == 1) {
+                int i7 = bundle2.getInt(VAL_TYPE, -1);
+                if (i7 == 1) {
                     return readList(field.getGenericType(), bundle2);
                 }
-                if (i10 == 0) {
+                if (i7 == 0) {
                     return decode((Bundle) obj, (IMessageEntity) field.getType().newInstance());
                 }
             } catch (Exception unused) {

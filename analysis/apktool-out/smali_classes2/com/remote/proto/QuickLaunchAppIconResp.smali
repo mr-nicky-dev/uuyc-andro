@@ -1,12 +1,12 @@
 .class public final Lcom/remote/proto/QuickLaunchAppIconResp;
 .super Lcom/remote/proto/RecvRpcResponse;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public d:Ljava/lang/String;
 
-.field public e:LUf/m;
+.field public e:LWf/m;
 
 
 # direct methods
@@ -30,11 +30,11 @@
 
     .line 8
     .line 9
-    sget-object v0, LUf/m;->d:LUf/m;
+    sget-object v0, LWf/m;->d:LWf/m;
 
     .line 10
     .line 11
-    iput-object v0, p0, Lcom/remote/proto/QuickLaunchAppIconResp;->e:LUf/m;
+    iput-object v0, p0, Lcom/remote/proto/QuickLaunchAppIconResp;->e:LWf/m;
 
     .line 12
     .line 13
@@ -43,7 +43,7 @@
 
 
 # virtual methods
-.method public final b(Lbc/k6;)V
+.method public final b(Ldc/k6;)V
     .locals 1
 
     .line 1
@@ -51,12 +51,12 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
     .line 6
-    iget-object p1, p1, Lbc/k6;->w:Lbc/g5;
+    iget-object p1, p1, Ldc/k6;->w:Ldc/g5;
 
     .line 7
     .line 8
@@ -64,7 +64,7 @@
 
     .line 9
     .line 10
-    iget-object v0, p1, Lbc/g5;->f:Ljava/lang/String;
+    iget-object v0, p1, Ldc/g5;->f:Ljava/lang/String;
 
     .line 11
     .line 12
@@ -72,11 +72,11 @@
 
     .line 13
     .line 14
-    iget-object p1, p1, Lbc/g5;->g:LUf/m;
+    iget-object p1, p1, Ldc/g5;->g:LWf/m;
 
     .line 15
     .line 16
-    iput-object p1, p0, Lcom/remote/proto/QuickLaunchAppIconResp;->e:LUf/m;
+    iput-object p1, p0, Lcom/remote/proto/QuickLaunchAppIconResp;->e:LWf/m;
 
     .line 17
     .line 18

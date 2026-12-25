@@ -1,6 +1,6 @@
 .class public abstract Lr0/a0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -20,7 +20,7 @@
 
     .line 4
     .line 5
-    invoke-static {v1, v0}, LXe/v;->c0(ILjava/lang/String;)Ljava/lang/String;
+    invoke-static {v1, v0}, LZe/u;->t0(ILjava/lang/String;)Ljava/lang/String;
 
     .line 6
     .line 7
@@ -35,7 +35,7 @@
     return-void
 .end method
 
-.method public static final a(LB1/a0;LN1/c;LF1/h;Ljava/lang/String;I)J
+.method public static final a(LB1/Z;LN1/c;LF1/i;Ljava/lang/String;I)J
     .locals 10
 
     .line 1
@@ -73,7 +73,7 @@
     move v8, p4
 
     .line 15
-    invoke-static/range {v2 .. v9}, LB1/s;->a(Ljava/lang/String;LB1/a0;JLN1/c;LF1/h;II)LB1/a;
+    invoke-static/range {v2 .. v9}, LB1/s;->a(Ljava/lang/String;LB1/Z;JLN1/c;LF1/i;II)LB1/a;
 
     .line 16
     .line 17
@@ -81,11 +81,11 @@
     move-result-object p0
 
     .line 19
-    iget-object p1, p0, LB1/a;->a:LJ1/c;
+    iget-object p1, p0, LB1/a;->a:LJ1/d;
 
     .line 20
     .line 21
-    invoke-virtual {p1}, LJ1/c;->c()F
+    invoke-virtual {p1}, LJ1/d;->c()F
 
     .line 22
     .line 23
@@ -147,7 +147,7 @@
     return-wide p0
 .end method
 
-.method public static synthetic b(LB1/a0;LN1/c;LF1/h;)J
+.method public static synthetic b(LB1/Z;LN1/c;LF1/i;)J
     .locals 2
 
     .line 1
@@ -158,7 +158,7 @@
     const/4 v1, 0x1
 
     .line 4
-    invoke-static {p0, p1, p2, v0, v1}, Lr0/a0;->a(LB1/a0;LN1/c;LF1/h;Ljava/lang/String;I)J
+    invoke-static {p0, p1, p2, v0, v1}, Lr0/a0;->a(LB1/Z;LN1/c;LF1/i;Ljava/lang/String;I)J
 
     .line 5
     .line 6

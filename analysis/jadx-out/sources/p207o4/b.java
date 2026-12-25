@@ -1,22 +1,22 @@
 package p207o4;
 
-import Yf.a;
 import java.util.Map;
-import p051d4.k;
+import p050d4.k;
+import p179m5.d;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final k f42758a;
+    public final k f43157a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final Map f42759b;
+    public final Map f43158b;
 
     public b(k kVar, Map map) {
-        this.f42758a = kVar;
-        this.f42759b = a.F(map);
+        this.f43157a = kVar;
+        this.f43158b = d.l0(map);
     }
 
     public final boolean equals(Object obj) {
@@ -27,14 +27,14 @@ public final class b {
             return false;
         }
         b bVar = (b) obj;
-        return Oe.k.a(this.f42758a, bVar.f42758a) && Oe.k.a(this.f42759b, bVar.f42759b);
+        return Qe.k.a(this.f43157a, bVar.f43157a) && Qe.k.a(this.f43158b, bVar.f43158b);
     }
 
     public final int hashCode() {
-        return this.f42759b.hashCode() + (this.f42758a.hashCode() * 31);
+        return this.f43158b.hashCode() + (this.f43157a.hashCode() * 31);
     }
 
     public final String toString() {
-        return "Value(image=" + this.f42758a + ", extras=" + this.f42759b + ")";
+        return "Value(image=" + this.f43157a + ", extras=" + this.f43158b + ")";
     }
 }

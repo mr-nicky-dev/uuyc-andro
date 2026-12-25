@@ -20,9 +20,9 @@ import java.util.Arrays;
 import javax.annotation.Nullable;
 import javax.crypto.Mac;
 import javax.crypto.spec.SecretKeySpec;
-import p109h8.e;
+import p112h8.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ByteString implements Serializable, Comparable<ByteString> {
     private static final long serialVersionUID = 1;
@@ -36,19 +36,19 @@ public class ByteString implements Serializable, Comparable<ByteString> {
         this.data = bArr;
     }
 
-    public static int codePointIndexToCharIndex(String str, int i10) {
+    public static int codePointIndexToCharIndex(String str, int i7) {
         int length = str.length();
         int iCharCount = 0;
-        int i11 = 0;
+        int i10 = 0;
         while (iCharCount < length) {
-            if (i11 == i10) {
+            if (i10 == i7) {
                 return iCharCount;
             }
             int iCodePointAt = str.codePointAt(iCharCount);
             if ((Character.isISOControl(iCodePointAt) && iCodePointAt != 10 && iCodePointAt != 13) || iCodePointAt == 65533) {
                 return -1;
             }
-            i11++;
+            i10++;
             iCharCount += Character.charCount(iCodePointAt);
         }
         return str.length();
@@ -75,9 +75,9 @@ public class ByteString implements Serializable, Comparable<ByteString> {
         }
         int length = str.length() / 2;
         byte[] bArr = new byte[length];
-        for (int i10 = 0; i10 < length; i10++) {
-            int i11 = i10 * 2;
-            bArr[i10] = (byte) ((decodeHexDigit(str.charAt(i11)) << 4) + decodeHexDigit(str.charAt(i11 + 1)));
+        for (int i7 = 0; i7 < length; i7++) {
+            int i10 = i7 * 2;
+            bArr[i7] = (byte) ((decodeHexDigit(str.charAt(i10)) << 4) + decodeHexDigit(str.charAt(i10 + 1)));
         }
         return of(bArr);
     }
@@ -141,21 +141,21 @@ public class ByteString implements Serializable, Comparable<ByteString> {
         throw new IllegalArgumentException("data == null");
     }
 
-    public static ByteString read(InputStream inputStream, int i10) throws IOException {
+    public static ByteString read(InputStream inputStream, int i7) throws IOException {
         if (inputStream == null) {
             throw new IllegalArgumentException("in == null");
         }
-        if (i10 < 0) {
-            throw new IllegalArgumentException(e.i(i10, "byteCount < 0: "));
+        if (i7 < 0) {
+            throw new IllegalArgumentException(e.i(i7, "byteCount < 0: "));
         }
-        byte[] bArr = new byte[i10];
-        int i11 = 0;
-        while (i11 < i10) {
-            int i12 = inputStream.read(bArr, i11, i10 - i11);
-            if (i12 == -1) {
+        byte[] bArr = new byte[i7];
+        int i10 = 0;
+        while (i10 < i7) {
+            int i11 = inputStream.read(bArr, i10, i7 - i10);
+            if (i11 == -1) {
                 throw new EOFException();
             }
-            i11 += i12;
+            i10 += i11;
         }
         return new ByteString(bArr);
     }
@@ -209,14 +209,14 @@ public class ByteString implements Serializable, Comparable<ByteString> {
         return false;
     }
 
-    public byte getByte(int i10) {
-        return this.data[i10];
+    public byte getByte(int i7) {
+        return this.data[i7];
     }
 
     public int hashCode() {
-        int i10 = this.hashCode;
-        if (i10 != 0) {
-            return i10;
+        int i7 = this.hashCode;
+        if (i7 != 0) {
+            return i7;
         }
         int iHashCode = Arrays.hashCode(this.data);
         this.hashCode = iHashCode;
@@ -226,13 +226,13 @@ public class ByteString implements Serializable, Comparable<ByteString> {
     public String hex() {
         byte[] bArr = this.data;
         char[] cArr = new char[bArr.length * 2];
-        int i10 = 0;
+        int i7 = 0;
         for (byte b4 : bArr) {
-            int i11 = i10 + 1;
+            int i10 = i7 + 1;
             char[] cArr2 = HEX_DIGITS;
-            cArr[i10] = cArr2[(b4 >> 4) & 15];
-            i10 += 2;
-            cArr[i11] = cArr2[b4 & 15];
+            cArr[i7] = cArr2[(b4 >> 4) & 15];
+            i7 += 2;
+            cArr[i10] = cArr2[b4 & 15];
         }
         return new String(cArr);
     }
@@ -265,8 +265,8 @@ public class ByteString implements Serializable, Comparable<ByteString> {
         return digest(HashUtil.Algorithm.MD5);
     }
 
-    public boolean rangeEquals(int i10, ByteString byteString, int i11, int i12) {
-        return byteString.rangeEquals(i11, this.data, i10, i12);
+    public boolean rangeEquals(int i7, ByteString byteString, int i10, int i11) {
+        return byteString.rangeEquals(i10, this.data, i7, i11);
     }
 
     public ByteString sha1() {
@@ -296,53 +296,53 @@ public class ByteString implements Serializable, Comparable<ByteString> {
         throw new IllegalArgumentException("charset == null");
     }
 
-    public ByteString substring(int i10) {
-        return substring(i10, this.data.length);
+    public ByteString substring(int i7) {
+        return substring(i7, this.data.length);
     }
 
     public ByteString toAsciiLowercase() {
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
             byte[] bArr = this.data;
-            if (i10 >= bArr.length) {
+            if (i7 >= bArr.length) {
                 return this;
             }
-            byte b4 = bArr[i10];
+            byte b4 = bArr[i7];
             if (b4 >= 65 && b4 <= 90) {
                 byte[] bArr2 = (byte[]) bArr.clone();
-                bArr2[i10] = (byte) (b4 + 32);
-                for (int i11 = i10 + 1; i11 < bArr2.length; i11++) {
-                    byte b10 = bArr2[i11];
+                bArr2[i7] = (byte) (b4 + 32);
+                for (int i10 = i7 + 1; i10 < bArr2.length; i10++) {
+                    byte b10 = bArr2[i10];
                     if (b10 >= 65 && b10 <= 90) {
-                        bArr2[i11] = (byte) (b10 + 32);
+                        bArr2[i10] = (byte) (b10 + 32);
                     }
                 }
                 return new ByteString(bArr2);
             }
-            i10++;
+            i7++;
         }
     }
 
     public ByteString toAsciiUppercase() {
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
             byte[] bArr = this.data;
-            if (i10 >= bArr.length) {
+            if (i7 >= bArr.length) {
                 return this;
             }
-            byte b4 = bArr[i10];
+            byte b4 = bArr[i7];
             if (b4 >= 97 && b4 <= 122) {
                 byte[] bArr2 = (byte[]) bArr.clone();
-                bArr2[i10] = (byte) (b4 - 32);
-                for (int i11 = i10 + 1; i11 < bArr2.length; i11++) {
-                    byte b10 = bArr2[i11];
+                bArr2[i7] = (byte) (b4 - 32);
+                for (int i10 = i7 + 1; i10 < bArr2.length; i10++) {
+                    byte b10 = bArr2[i10];
                     if (b10 >= 97 && b10 <= 122) {
-                        bArr2[i11] = (byte) (b10 - 32);
+                        bArr2[i10] = (byte) (b10 - 32);
                     }
                 }
                 return new ByteString(bArr2);
             }
-            i10++;
+            i7++;
         }
     }
 
@@ -391,11 +391,11 @@ public class ByteString implements Serializable, Comparable<ByteString> {
         int size = size();
         int size2 = byteString.size();
         int iMin = Math.min(size, size2);
-        for (int i10 = 0; i10 < iMin; i10++) {
-            int i11 = getByte(i10) & 255;
-            int i12 = byteString.getByte(i10) & 255;
-            if (i11 != i12) {
-                return i11 < i12 ? -1 : 1;
+        for (int i7 = 0; i7 < iMin; i7++) {
+            int i10 = getByte(i7) & 255;
+            int i11 = byteString.getByte(i7) & 255;
+            if (i10 != i11) {
+                return i10 < i11 ? -1 : 1;
             }
         }
         if (size == size2) {
@@ -408,51 +408,51 @@ public class ByteString implements Serializable, Comparable<ByteString> {
         return rangeEquals(size() - bArr.length, bArr, 0, bArr.length);
     }
 
-    public final int indexOf(ByteString byteString, int i10) {
-        return indexOf(byteString.internalArray(), i10);
+    public final int indexOf(ByteString byteString, int i7) {
+        return indexOf(byteString.internalArray(), i7);
     }
 
-    public final int lastIndexOf(ByteString byteString, int i10) {
-        return lastIndexOf(byteString.internalArray(), i10);
+    public final int lastIndexOf(ByteString byteString, int i7) {
+        return lastIndexOf(byteString.internalArray(), i7);
     }
 
-    public boolean rangeEquals(int i10, byte[] bArr, int i11, int i12) {
-        if (i10 < 0) {
+    public boolean rangeEquals(int i7, byte[] bArr, int i10, int i11) {
+        if (i7 < 0) {
             return false;
         }
         byte[] bArr2 = this.data;
-        return i10 <= bArr2.length - i12 && i11 >= 0 && i11 <= bArr.length - i12 && Util.arrayRangeEquals(bArr2, i10, bArr, i11, i12);
+        return i7 <= bArr2.length - i11 && i10 >= 0 && i10 <= bArr.length - i11 && Util.arrayRangeEquals(bArr2, i7, bArr, i10, i11);
     }
 
     public final boolean startsWith(byte[] bArr) {
         return rangeEquals(0, bArr, 0, bArr.length);
     }
 
-    public ByteString substring(int i10, int i11) {
-        if (i10 < 0) {
+    public ByteString substring(int i7, int i10) {
+        if (i7 < 0) {
             throw new IllegalArgumentException("beginIndex < 0");
         }
         byte[] bArr = this.data;
-        if (i11 > bArr.length) {
+        if (i10 > bArr.length) {
             throw new IllegalArgumentException(AbstractC0055b.n(new StringBuilder("endIndex > length("), ")", this.data.length));
         }
-        int i12 = i11 - i10;
-        if (i12 < 0) {
+        int i11 = i10 - i7;
+        if (i11 < 0) {
             throw new IllegalArgumentException("endIndex < beginIndex");
         }
-        if (i10 == 0 && i11 == bArr.length) {
+        if (i7 == 0 && i10 == bArr.length) {
             return this;
         }
-        byte[] bArr2 = new byte[i12];
-        System.arraycopy(bArr, i10, bArr2, 0, i12);
+        byte[] bArr2 = new byte[i11];
+        System.arraycopy(bArr, i7, bArr2, 0, i11);
         return new ByteString(bArr2);
     }
 
-    public static ByteString of(byte[] bArr, int i10, int i11) {
+    public static ByteString of(byte[] bArr, int i7, int i10) {
         if (bArr != null) {
-            Util.checkOffsetAndCount(bArr.length, i10, i11);
-            byte[] bArr2 = new byte[i11];
-            System.arraycopy(bArr, i10, bArr2, 0, i11);
+            Util.checkOffsetAndCount(bArr.length, i7, i10);
+            byte[] bArr2 = new byte[i10];
+            System.arraycopy(bArr, i7, bArr2, 0, i10);
             return new ByteString(bArr2);
         }
         throw new IllegalArgumentException("data == null");
@@ -471,9 +471,9 @@ public class ByteString implements Serializable, Comparable<ByteString> {
         buffer.write(bArr, 0, bArr.length);
     }
 
-    public int indexOf(byte[] bArr, int i10) {
+    public int indexOf(byte[] bArr, int i7) {
         int length = this.data.length - bArr.length;
-        for (int iMax = Math.max(i10, 0); iMax <= length; iMax++) {
+        for (int iMax = Math.max(i7, 0); iMax <= length; iMax++) {
             if (Util.arrayRangeEquals(this.data, iMax, bArr, 0, bArr.length)) {
                 return iMax;
             }
@@ -481,8 +481,8 @@ public class ByteString implements Serializable, Comparable<ByteString> {
         return -1;
     }
 
-    public int lastIndexOf(byte[] bArr, int i10) {
-        for (int iMin = Math.min(i10, this.data.length - bArr.length); iMin >= 0; iMin--) {
+    public int lastIndexOf(byte[] bArr, int i7) {
+        for (int iMin = Math.min(i7, this.data.length - bArr.length); iMin >= 0; iMin--) {
             if (Util.arrayRangeEquals(this.data, iMin, bArr, 0, bArr.length)) {
                 return iMin;
             }

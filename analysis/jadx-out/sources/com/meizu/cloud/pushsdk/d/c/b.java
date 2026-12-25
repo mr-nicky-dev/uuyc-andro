@@ -8,103 +8,103 @@ import com.meizu.cloud.pushsdk.notification.model.BrightRemindSetting;
 public class b extends com.meizu.cloud.pushsdk.d.c.a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private final String f26904a;
+    private final String f26133a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private final String f26905b;
+    private final String f26134b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private final String f26906c;
+    private final String f26135c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private final String f26907d;
+    private final String f26136d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private final String f26908e;
+    private final String f26137e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private final String f26909f;
+    private final String f26138f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private final String f26910g;
+    private final String f26139g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private final String f26911h;
+    private final String f26140h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private final int f26912i;
+    private final int f26141i;
 
     public static abstract class a<T extends a<T>> extends com.meizu.cloud.pushsdk.d.c.a.AbstractC0022a<T> {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private String f26913a;
+        private String f26142a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private String f26914b;
+        private String f26143b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        private String f26915c;
+        private String f26144c;
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        private String f26916d;
+        private String f26145d;
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        private String f26917e;
+        private String f26146e;
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        private String f26918f;
+        private String f26147f;
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        private String f26919g;
+        private String f26148g;
 
         /* JADX INFO: renamed from: h, reason: collision with root package name */
-        private String f26920h;
+        private String f26149h;
 
         /* JADX INFO: renamed from: i, reason: collision with root package name */
-        private int f26921i = 0;
+        private int f26150i = 0;
 
-        public T a(int i10) {
-            this.f26921i = i10;
+        public T a(int i7) {
+            this.f26150i = i7;
             return a();
         }
 
         public T b(String str) {
-            this.f26914b = str;
+            this.f26143b = str;
             return a();
         }
 
         public T c(String str) {
-            this.f26915c = str;
+            this.f26144c = str;
             return a();
         }
 
         public T d(String str) {
-            this.f26916d = str;
+            this.f26145d = str;
             return a();
         }
 
         public T e(String str) {
-            this.f26917e = str;
+            this.f26146e = str;
             return a();
         }
 
         public T f(String str) {
-            this.f26918f = str;
+            this.f26147f = str;
             return a();
         }
 
         public T g(String str) {
-            this.f26919g = str;
+            this.f26148g = str;
             return a();
         }
 
         public T h(String str) {
-            this.f26920h = str;
+            this.f26149h = str;
             return a();
         }
 
         public T a(String str) {
-            this.f26913a = str;
+            this.f26142a = str;
             return a();
         }
 
@@ -115,15 +115,15 @@ public class b extends com.meizu.cloud.pushsdk.d.c.a {
 
     public b(a<?> aVar) {
         super(aVar);
-        this.f26905b = ((a) aVar).f26914b;
-        this.f26906c = ((a) aVar).f26915c;
-        this.f26904a = ((a) aVar).f26913a;
-        this.f26907d = ((a) aVar).f26916d;
-        this.f26908e = ((a) aVar).f26917e;
-        this.f26909f = ((a) aVar).f26918f;
-        this.f26910g = ((a) aVar).f26919g;
-        this.f26911h = ((a) aVar).f26920h;
-        this.f26912i = ((a) aVar).f26921i;
+        this.f26134b = ((a) aVar).f26143b;
+        this.f26135c = ((a) aVar).f26144c;
+        this.f26133a = ((a) aVar).f26142a;
+        this.f26136d = ((a) aVar).f26145d;
+        this.f26137e = ((a) aVar).f26146e;
+        this.f26138f = ((a) aVar).f26147f;
+        this.f26139g = ((a) aVar).f26148g;
+        this.f26140h = ((a) aVar).f26149h;
+        this.f26141i = ((a) aVar).f26150i;
     }
 
     public static a<?> d() {
@@ -132,15 +132,15 @@ public class b extends com.meizu.cloud.pushsdk.d.c.a {
 
     public c e() {
         c cVar = new c();
-        cVar.a("en", this.f26904a);
-        cVar.a("ti", this.f26905b);
-        cVar.a(AppIconSetting.DEFAULT_LARGE_ICON, this.f26906c);
-        cVar.a("pv", this.f26907d);
-        cVar.a("pn", this.f26908e);
-        cVar.a("si", this.f26909f);
-        cVar.a("ms", this.f26910g);
-        cVar.a("ect", this.f26911h);
-        cVar.a(BrightRemindSetting.BRIGHT_REMIND, Integer.valueOf(this.f26912i));
+        cVar.a("en", this.f26133a);
+        cVar.a("ti", this.f26134b);
+        cVar.a(AppIconSetting.DEFAULT_LARGE_ICON, this.f26135c);
+        cVar.a("pv", this.f26136d);
+        cVar.a("pn", this.f26137e);
+        cVar.a("si", this.f26138f);
+        cVar.a("ms", this.f26139g);
+        cVar.a("ect", this.f26140h);
+        cVar.a(BrightRemindSetting.BRIGHT_REMIND, Integer.valueOf(this.f26141i));
         return a(cVar);
     }
 

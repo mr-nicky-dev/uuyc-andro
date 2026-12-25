@@ -1,16 +1,16 @@
 .class public final LZ/a0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public final a:LOe/l;
+.field public final a:LQe/l;
 
 .field public final b:La0/x;
 
 
 # direct methods
-.method public constructor <init>(LNe/d;La0/x;)V
+.method public constructor <init>(LPe/d;La0/x;)V
     .locals 0
 
     .line 1
@@ -19,11 +19,11 @@
     .line 2
     .line 3
     .line 4
-    check-cast p1, LOe/l;
+    check-cast p1, LQe/l;
 
     .line 5
     .line 6
-    iput-object p1, p0, LZ/a0;->a:LOe/l;
+    iput-object p1, p0, LZ/a0;->a:LQe/l;
 
     .line 7
     .line 8
@@ -64,11 +64,11 @@
 
     .line 10
     .line 11
-    iget-object v0, p0, LZ/a0;->a:LOe/l;
+    iget-object v0, p0, LZ/a0;->a:LQe/l;
 
     .line 12
     .line 13
-    iget-object v1, p1, LZ/a0;->a:LOe/l;
+    iget-object v1, p1, LZ/a0;->a:LQe/l;
 
     .line 14
     .line 15
@@ -127,7 +127,7 @@
     .locals 2
 
     .line 1
-    iget-object v0, p0, LZ/a0;->a:LOe/l;
+    iget-object v0, p0, LZ/a0;->a:LQe/l;
 
     .line 2
     .line 3
@@ -178,7 +178,7 @@
     .line 6
     .line 7
     .line 8
-    iget-object v1, p0, LZ/a0;->a:LOe/l;
+    iget-object v1, p0, LZ/a0;->a:LQe/l;
 
     .line 9
     .line 10

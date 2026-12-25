@@ -1,80 +1,40 @@
 package F1;
 
-import Z.AbstractC0978a;
-import com.netease.ntunisdk.base.PadEvent;
+import A0.AbstractC0055b;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class s implements Comparable {
-
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final s f5711b;
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public static final s f5712c;
-
-    /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public static final s f5713d;
-
-    /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public static final s f5714e;
-
-    /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static final s f5715f;
-
-    /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public static final s f5716g;
-
-    /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public static final s f5717h;
-
-    /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public static final s f5718i;
-    public static final s j;
-    public static final s k;
+public final class s {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f5719a;
+    public final ArrayList f6396a;
 
-    static {
-        s sVar = new s(100);
-        s sVar2 = new s(PadEvent.KEYCODE_LEFT_STICK);
-        s sVar3 = new s(300);
-        f5711b = sVar3;
-        s sVar4 = new s(400);
-        f5712c = sVar4;
-        s sVar5 = new s(500);
-        f5713d = sVar5;
-        s sVar6 = new s(600);
-        f5714e = sVar6;
-        s sVar7 = new s(700);
-        f5715f = sVar7;
-        s sVar8 = new s(800);
-        s sVar9 = new s(900);
-        f5716g = sVar3;
-        f5717h = sVar4;
-        f5718i = sVar5;
-        j = sVar6;
-        k = sVar7;
-        D5.a.N(sVar, sVar2, sVar3, sVar4, sVar5, sVar6, sVar7, sVar8, sVar9);
-    }
-
-    public s(int i10) {
-        this.f5719a = i10;
-        boolean z = false;
-        if (1 <= i10 && i10 < 1001) {
-            z = true;
+    public s(r... rVarArr) {
+        LinkedHashMap linkedHashMap = new LinkedHashMap();
+        if (rVarArr.length > 0) {
+            r rVar = rVarArr[0];
+            throw null;
         }
-        if (z) {
+        ArrayList arrayList = new ArrayList();
+        for (Map.Entry entry : linkedHashMap.entrySet()) {
+            String str = (String) entry.getKey();
+            List list = (List) entry.getValue();
+            if (list.size() != 1) {
+                throw new IllegalArgumentException(AbstractC0055b.m(com.meizu.cloud.pushsdk.handler.e.j("'", str, "' must be unique. Actual [ ["), Be.m.D0(list, null, null, null, null, 63), ']').toString());
+            }
+            Be.r.k0(list, arrayList);
+        }
+        ArrayList arrayList2 = new ArrayList(arrayList);
+        this.f6396a = arrayList2;
+        if (arrayList2.size() <= 0) {
             return;
         }
-        H1.a.a("Font weight can be in range [1, 1000]. Current value: " + i10);
-    }
-
-    @Override // java.lang.Comparable
-    /* JADX INFO: renamed from: a, reason: merged with bridge method [inline-methods] */
-    public final int compareTo(s sVar) {
-        return Oe.k.f(this.f5719a, sVar.f5719a);
+        arrayList2.get(0).getClass();
+        throw new ClassCastException();
     }
 
     public final boolean equals(Object obj) {
@@ -82,16 +42,12 @@ public final class s implements Comparable {
             return true;
         }
         if (obj instanceof s) {
-            return this.f5719a == ((s) obj).f5719a;
+            return Qe.k.a(this.f6396a, ((s) obj).f6396a);
         }
         return false;
     }
 
     public final int hashCode() {
-        return this.f5719a;
-    }
-
-    public final String toString() {
-        return AbstractC0978a.n(new StringBuilder("FontWeight(weight="), this.f5719a, ')');
+        return this.f6396a.hashCode();
     }
 }

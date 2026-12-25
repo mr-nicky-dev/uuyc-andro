@@ -1,6 +1,6 @@
 .class public final Lio/sentry/transport/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -10,7 +10,7 @@
 # instance fields
 .field public final a:Ljava/net/Proxy;
 
-.field public final b:LI7/g;
+.field public final b:LA0/w;
 
 .field public final c:Lio/sentry/o2;
 
@@ -41,7 +41,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lio/sentry/o2;LI7/g;Lio/sentry/transport/p;)V
+.method public constructor <init>(Lio/sentry/o2;LA0/w;Lio/sentry/transport/p;)V
     .locals 4
 
     .line 1
@@ -50,7 +50,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p2, p0, Lio/sentry/transport/e;->b:LI7/g;
+    iput-object p2, p0, Lio/sentry/transport/e;->b:LA0/w;
 
     .line 5
     .line 6
@@ -161,7 +161,7 @@
 
     .line 56
     .line 57
-    invoke-interface {v0, v1, p2, p3, v2}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, p2, p3, v2}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 58
     .line 59
@@ -506,7 +506,7 @@
 
 
 # virtual methods
-.method public final c(Ljava/net/HttpURLConnection;)LO4/c;
+.method public final c(Ljava/net/HttpURLConnection;)LZ4/a;
     .locals 7
 
     .line 1
@@ -559,12 +559,12 @@
 
     .line 24
     .line 25
-    invoke-interface {v2, v3, v4, v5}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v2, v3, v4, v5}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 26
     .line 27
     .line 28
-    sget-object v0, Lio/sentry/transport/s;->j:Lio/sentry/transport/s;
+    sget-object v0, Lio/sentry/transport/s;->b:Lio/sentry/transport/s;
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
@@ -627,7 +627,7 @@
     move-result-object v6
 
     .line 54
-    invoke-interface {v3, v4, v5, v6}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v3, v4, v5, v6}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 55
     .line 56
@@ -672,7 +672,7 @@
     move-result-object v3
 
     .line 77
-    invoke-interface {v5, v4, v6, v3}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v5, v4, v6, v3}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 78
     .line 79
@@ -720,7 +720,7 @@
 
     .line 98
     .line 99
-    invoke-interface {v0, v3, v2, v4, v1}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v3, v2, v4, v1}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_0
 
@@ -756,7 +756,7 @@
     throw v0
 .end method
 
-.method public final d(LU3/l;)LO4/c;
+.method public final d(LU3/e;)LZ4/a;
     .locals 6
 
     .line 1
@@ -777,11 +777,11 @@
     .line 8
     .line 9
     .line 10
-    iget-object v1, p0, Lio/sentry/transport/e;->b:LI7/g;
+    iget-object v1, p0, Lio/sentry/transport/e;->b:LA0/w;
 
     .line 11
     .line 12
-    iget-object v2, v1, LI7/g;->b:Ljava/lang/Object;
+    iget-object v2, v1, LA0/w;->b:Ljava/lang/Object;
 
     .line 13
     .line 14
@@ -822,7 +822,7 @@
 
     .line 30
     .line 31
-    iget-object v1, v1, LI7/g;->c:Ljava/lang/Object;
+    iget-object v1, v1, LA0/w;->c:Ljava/lang/Object;
 
     .line 32
     .line 33
@@ -1069,7 +1069,7 @@
     move-result-object v4
 
     .line 154
-    invoke-interface {v4, p1, v3}, Lio/sentry/e0;->d(LU3/l;Ljava/io/OutputStream;)V
+    invoke-interface {v4, p1, v3}, Lio/sentry/e0;->c(LU3/e;Ljava/io/OutputStream;)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
@@ -1108,7 +1108,7 @@
     .line 168
     :cond_3
     :goto_2
-    invoke-virtual {p0, v2}, Lio/sentry/transport/e;->c(Ljava/net/HttpURLConnection;)LO4/c;
+    invoke-virtual {p0, v2}, Lio/sentry/transport/e;->c(Ljava/net/HttpURLConnection;)LZ4/a;
 
     .line 169
     .line 170
@@ -1228,7 +1228,7 @@
 
     .line 213
     .line 214
-    invoke-interface {v1, v3, p1, v4, v5}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v3, p1, v4, v5}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_9
     .catchall {:try_start_9 .. :try_end_9} :catchall_5
 
@@ -1242,7 +1242,7 @@
     move-exception p1
 
     .line 219
-    invoke-virtual {p0, v2}, Lio/sentry/transport/e;->c(Ljava/net/HttpURLConnection;)LO4/c;
+    invoke-virtual {p0, v2}, Lio/sentry/transport/e;->c(Ljava/net/HttpURLConnection;)LZ4/a;
 
     .line 220
     .line 221
@@ -1690,7 +1690,7 @@
     move-result-object v1
 
     .line 196
-    invoke-interface {v0, v10, v12, v1}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v10, v12, v1}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
     :try_end_2
     .catch Ljava/lang/IllegalArgumentException; {:try_start_2 .. :try_end_2} :catch_2
 
@@ -1729,7 +1729,7 @@
     move-result-object v8
 
     .line 213
-    invoke-interface {v1, v10, v0, v12, v8}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v1, v10, v0, v12, v8}, Lio/sentry/S;->d(Lio/sentry/U1;Ljava/lang/Throwable;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 214
     .line 215

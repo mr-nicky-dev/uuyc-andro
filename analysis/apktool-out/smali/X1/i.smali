@@ -1,10 +1,10 @@
 .class public final LX1/i;
 .super LX1/c;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # direct methods
-.method public static n(Ljava/lang/String;)LX1/i;
+.method public static m(Ljava/lang/String;)LX1/i;
     .locals 3
 
     .line 1
@@ -48,7 +48,7 @@
     int-to-long v1, p0
 
     .line 21
-    invoke-virtual {v0, v1, v2}, LX1/c;->m(J)V
+    invoke-virtual {v0, v1, v2}, LX1/c;->l(J)V
 
     .line 22
     .line 23

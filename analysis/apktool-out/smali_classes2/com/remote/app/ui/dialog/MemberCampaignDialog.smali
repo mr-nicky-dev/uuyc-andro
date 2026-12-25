@@ -1,10 +1,10 @@
 .class public final Lcom/remote/app/ui/dialog/MemberCampaignDialog;
 .super Lcom/remote/widget/dialog/BaseDialog;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
-.field public u:La9/e;
+.field public v:La9/f;
 
 
 # direct methods
@@ -39,7 +39,7 @@
     .line 6
     .line 7
     .line 8
-    invoke-virtual {p0, p1, v0}, Landroidx/fragment/app/DialogFragment;->t(II)V
+    invoke-virtual {p0, p1, v0}, Landroidx/fragment/app/DialogFragment;->q(II)V
 
     .line 9
     .line 10
@@ -55,7 +55,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -81,7 +81,7 @@
 
     .line 16
     .line 17
-    invoke-static {p1, p3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 18
     .line 19
@@ -108,7 +108,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -118,7 +118,7 @@
     .line 7
     .line 8
     .line 9
-    iget-object p1, p0, Lcom/remote/app/ui/dialog/MemberCampaignDialog;->u:La9/e;
+    iget-object p1, p0, Lcom/remote/app/ui/dialog/MemberCampaignDialog;->v:La9/f;
 
     .line 10
     .line 11
@@ -126,14 +126,14 @@
 
     .line 12
     .line 13
-    iget-object p1, p1, La9/e;->a:Lhf/Z;
+    iget-object p1, p1, La9/f;->a:Lkf/Z;
 
     .line 14
     .line 15
     const/4 v0, 0x0
 
     .line 16
-    invoke-virtual {p1, v0}, Lhf/Z;->l(Ljava/lang/Object;)V
+    invoke-virtual {p1, v0}, Lkf/Z;->l(Ljava/lang/Object;)V
 
     .line 17
     .line 18
@@ -150,7 +150,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -160,7 +160,7 @@
     .line 7
     .line 8
     .line 9
-    iget-object p2, p0, Lcom/remote/app/ui/dialog/MemberCampaignDialog;->u:La9/e;
+    iget-object p2, p0, Lcom/remote/app/ui/dialog/MemberCampaignDialog;->v:La9/f;
 
     .line 10
     .line 11
@@ -171,7 +171,7 @@
 
     .line 13
     .line 14
-    iget-object v1, p2, La9/e;->b:Lhf/I;
+    iget-object v1, p2, La9/f;->b:Lkf/I;
 
     .line 15
     .line 16
@@ -179,11 +179,11 @@
 
     .line 17
     .line 18
-    iget-object v1, v1, Lhf/I;->a:Lhf/X;
+    iget-object v1, v1, Lkf/I;->a:Lkf/X;
 
     .line 19
     .line 20
-    invoke-interface {v1}, Lhf/X;->getValue()Ljava/lang/Object;
+    invoke-interface {v1}, Lkf/X;->getValue()Ljava/lang/Object;
 
     .line 21
     .line 22
@@ -191,7 +191,7 @@
     move-result-object v1
 
     .line 24
-    check-cast v1, Lub/h;
+    check-cast v1, Lwb/h;
 
     .line 25
     .line 26
@@ -219,15 +219,15 @@
 
     .line 34
     .line 35
-    new-instance v2, Lsd/n;
+    new-instance v2, Lud/o;
 
     .line 36
     .line 37
-    const/16 v3, 0xc
+    const/16 v3, 0xb
 
     .line 38
     .line 39
-    invoke-direct {v2, v3, v1, p2}, Lsd/n;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {v2, v3, v1, p2}, Lud/o;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 40
     .line 41
@@ -249,7 +249,7 @@
     .line 49
     .line 50
     .line 51
-    invoke-virtual {p1, v1}, Landroidx/compose/ui/platform/ComposeView;->setContent(LNe/f;)V
+    invoke-virtual {p1, v1}, Landroidx/compose/ui/platform/ComposeView;->setContent(LPe/f;)V
 
     .line 52
     .line 53
@@ -266,7 +266,7 @@
 
     .line 59
     .line 60
-    invoke-static {p1, v1}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v1}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 61
     .line 62
@@ -279,35 +279,36 @@
     move-result-object p1
 
     .line 67
-    new-instance v1, Luc/n;
+    new-instance v1, Lr9/k;
 
     .line 68
     .line 69
-    const/4 v2, 0x4
+    const/16 v2, 0x1a
 
     .line 70
-    invoke-direct {v1, p2, p0, v0, v2}, Luc/n;-><init>(Ljava/lang/Object;Ljava/lang/Object;LCe/d;I)V
-
     .line 71
+    invoke-direct {v1, p2, p0, v0, v2}, Lr9/k;-><init>(Ljava/lang/Object;Ljava/lang/Object;LEe/e;I)V
+
     .line 72
     .line 73
+    .line 74
     const/4 p2, 0x3
 
-    .line 74
-    invoke-static {p1, v0, v0, v1, p2}, Lef/D;->F(Lef/B;LCe/i;Lef/C;LNe/f;I)Lef/z0;
-
     .line 75
+    invoke-static {p1, v0, v0, v1, p2}, Lgf/D;->F(Lgf/B;LEe/j;Lgf/C;LPe/f;I)Lgf/z0;
+
     .line 76
     .line 77
+    .line 78
     return-void
 
-    .line 78
+    .line 79
     :cond_2
     :goto_1
-    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->i()V
+    invoke-virtual {p0}, Lcom/remote/widget/dialog/BaseDialog;->h()V
 
-    .line 79
     .line 80
     .line 81
+    .line 82
     return-void
 .end method

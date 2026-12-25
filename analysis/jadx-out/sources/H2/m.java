@@ -2,36 +2,36 @@ package H2;
 
 import java.util.concurrent.ThreadPoolExecutor;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class m extends p179m5.c {
-
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final /* synthetic */ p179m5.c f6939c;
+public final class m extends p279t5.a {
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final /* synthetic */ ThreadPoolExecutor f6940d;
+    public final /* synthetic */ p279t5.a f7409d;
 
-    public m(p179m5.c cVar, ThreadPoolExecutor threadPoolExecutor) {
-        this.f6939c = cVar;
-        this.f6940d = threadPoolExecutor;
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final /* synthetic */ ThreadPoolExecutor f7410e;
+
+    public m(p279t5.a aVar, ThreadPoolExecutor threadPoolExecutor) {
+        this.f7409d = aVar;
+        this.f7410e = threadPoolExecutor;
     }
 
-    @Override // p179m5.c
-    public final void n0(Throwable th) {
-        ThreadPoolExecutor threadPoolExecutor = this.f6940d;
+    @Override // p279t5.a
+    public final void C(Throwable th) {
+        ThreadPoolExecutor threadPoolExecutor = this.f7410e;
         try {
-            this.f6939c.n0(th);
+            this.f7409d.C(th);
         } finally {
             threadPoolExecutor.shutdown();
         }
     }
 
-    @Override // p179m5.c
-    public final void o0(U3.i iVar) {
-        ThreadPoolExecutor threadPoolExecutor = this.f6940d;
+    @Override // p279t5.a
+    public final void D(p171ld.d dVar) {
+        ThreadPoolExecutor threadPoolExecutor = this.f7410e;
         try {
-            this.f6939c.o0(iVar);
+            this.f7409d.D(dVar);
         } finally {
             threadPoolExecutor.shutdown();
         }

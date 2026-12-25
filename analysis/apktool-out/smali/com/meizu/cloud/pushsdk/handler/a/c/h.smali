@@ -123,7 +123,7 @@
     .line 2
     const-string v0, "WithDrawMessage"
 
-    invoke-static {p1, p2, v0}, Lc0/c0;->t(Lorg/json/JSONException;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+    invoke-static {p1, p2, v0}, Lcom/meizu/cloud/pushsdk/handler/e;->v(Lorg/json/JSONException;Ljava/lang/StringBuilder;Ljava/lang/String;)V
 
     .line 3
     :cond_0

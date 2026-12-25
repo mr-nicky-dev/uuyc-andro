@@ -1,6 +1,6 @@
 .class public final Lc1/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lc1/d;
@@ -471,18 +471,7 @@
 
 
 # virtual methods
-.method public final A()F
-    .locals 1
-
-    .line 1
-    iget v0, p0, Lc1/e;->p:F
-
-    .line 2
-    .line 3
-    return v0
-.end method
-
-.method public final B(Z)V
+.method public final A(Z)V
     .locals 0
 
     .line 1
@@ -498,7 +487,7 @@
     return-void
 .end method
 
-.method public final C()F
+.method public final B()F
     .locals 1
 
     .line 1
@@ -509,7 +498,7 @@
     return v0
 .end method
 
-.method public final D(I)V
+.method public final C(I)V
     .locals 0
 
     .line 1
@@ -525,7 +514,7 @@
     return-void
 .end method
 
-.method public final E(F)V
+.method public final D(F)V
     .locals 1
 
     .line 1
@@ -545,7 +534,7 @@
     return-void
 .end method
 
-.method public final F(J)V
+.method public final E(J)V
     .locals 2
 
     .line 1
@@ -584,6 +573,343 @@
     .line 18
     :cond_0
     return-void
+.end method
+
+.method public final F(LN1/c;LN1/m;Lc1/b;LBg/D;)V
+    .locals 13
+
+    .line 1
+    iget-object v0, p0, Lc1/e;->d:Landroid/view/RenderNode;
+
+    .line 2
+    .line 3
+    iget-wide v1, p0, Lc1/e;->e:J
+
+    .line 4
+    .line 5
+    const/16 v3, 0x20
+
+    .line 6
+    .line 7
+    shr-long/2addr v1, v3
+
+    .line 8
+    long-to-int v1, v1
+
+    .line 9
+    iget-wide v4, p0, Lc1/e;->i:J
+
+    .line 10
+    .line 11
+    shr-long v2, v4, v3
+
+    .line 12
+    .line 13
+    long-to-int v2, v2
+
+    .line 14
+    invoke-static {v1, v2}, Ljava/lang/Math;->max(II)I
+
+    .line 15
+    .line 16
+    .line 17
+    move-result v1
+
+    .line 18
+    iget-wide v2, p0, Lc1/e;->e:J
+
+    .line 19
+    .line 20
+    const-wide v4, 0xffffffffL
+
+    .line 21
+    .line 22
+    .line 23
+    .line 24
+    .line 25
+    and-long/2addr v2, v4
+
+    .line 26
+    long-to-int v2, v2
+
+    .line 27
+    iget-wide v6, p0, Lc1/e;->i:J
+
+    .line 28
+    .line 29
+    and-long v3, v6, v4
+
+    .line 30
+    .line 31
+    long-to-int v3, v3
+
+    .line 32
+    invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
+
+    .line 33
+    .line 34
+    .line 35
+    move-result v2
+
+    .line 36
+    invoke-virtual {v0, v1, v2}, Landroid/view/RenderNode;->start(II)Landroid/view/DisplayListCanvas;
+
+    .line 37
+    .line 38
+    .line 39
+    move-result-object v1
+
+    .line 40
+    :try_start_0
+    iget-object v0, p0, Lc1/e;->b:LZ0/q;
+
+    .line 41
+    .line 42
+    iget-object v2, v0, LZ0/q;->a:LZ0/b;
+
+    .line 43
+    .line 44
+    iget-object v0, v2, LZ0/b;->a:Landroid/graphics/Canvas;
+
+    .line 45
+    .line 46
+    move-object v3, v1
+
+    .line 47
+    check-cast v3, Landroid/graphics/Canvas;
+
+    .line 48
+    .line 49
+    iput-object v3, v2, LZ0/b;->a:Landroid/graphics/Canvas;
+
+    .line 50
+    .line 51
+    iget-object v3, p0, Lc1/e;->c:Lb1/b;
+
+    .line 52
+    .line 53
+    iget-object v4, v3, Lb1/b;->b:Lq5/d;
+
+    .line 54
+    .line 55
+    iget-wide v5, p0, Lc1/e;->e:J
+
+    .line 56
+    .line 57
+    invoke-static {v5, v6}, LSe/b;->v(J)J
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-wide v5
+
+    .line 61
+    iget-object v7, v4, Lq5/d;->c:Ljava/lang/Object;
+
+    .line 62
+    .line 63
+    check-cast v7, Lb1/b;
+
+    .line 64
+    .line 65
+    iget-object v7, v7, Lb1/b;->a:Lb1/a;
+
+    .line 66
+    .line 67
+    iget-object v8, v7, Lb1/a;->a:LN1/c;
+
+    .line 68
+    .line 69
+    iget-object v7, v7, Lb1/a;->b:LN1/m;
+
+    .line 70
+    .line 71
+    invoke-virtual {v4}, Lq5/d;->j()LZ0/p;
+
+    .line 72
+    .line 73
+    .line 74
+    move-result-object v9
+
+    .line 75
+    invoke-virtual {v4}, Lq5/d;->o()J
+
+    .line 76
+    .line 77
+    .line 78
+    move-result-wide v10
+
+    .line 79
+    iget-object v12, v4, Lq5/d;->b:Ljava/lang/Object;
+
+    .line 80
+    .line 81
+    check-cast v12, Lc1/b;
+
+    .line 82
+    .line 83
+    invoke-virtual {v4, p1}, Lq5/d;->v(LN1/c;)V
+
+    .line 84
+    .line 85
+    .line 86
+    invoke-virtual {v4, p2}, Lq5/d;->w(LN1/m;)V
+
+    .line 87
+    .line 88
+    .line 89
+    invoke-virtual {v4, v2}, Lq5/d;->u(LZ0/p;)V
+
+    .line 90
+    .line 91
+    .line 92
+    invoke-virtual {v4, v5, v6}, Lq5/d;->x(J)V
+
+    .line 93
+    .line 94
+    .line 95
+    move-object/from16 p1, p3
+
+    .line 96
+    .line 97
+    iput-object p1, v4, Lq5/d;->b:Ljava/lang/Object;
+
+    .line 98
+    .line 99
+    invoke-virtual {v2}, LZ0/b;->b()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    .line 100
+    .line 101
+    .line 102
+    move-object/from16 p1, p4
+
+    .line 103
+    .line 104
+    :try_start_1
+    invoke-virtual {p1, v3}, LBg/D;->f(Ljava/lang/Object;)Ljava/lang/Object;
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    .line 105
+    .line 106
+    .line 107
+    :try_start_2
+    invoke-virtual {v2}, LZ0/b;->p()V
+
+    .line 108
+    .line 109
+    .line 110
+    invoke-virtual {v4, v8}, Lq5/d;->v(LN1/c;)V
+
+    .line 111
+    .line 112
+    .line 113
+    invoke-virtual {v4, v7}, Lq5/d;->w(LN1/m;)V
+
+    .line 114
+    .line 115
+    .line 116
+    invoke-virtual {v4, v9}, Lq5/d;->u(LZ0/p;)V
+
+    .line 117
+    .line 118
+    .line 119
+    invoke-virtual {v4, v10, v11}, Lq5/d;->x(J)V
+
+    .line 120
+    .line 121
+    .line 122
+    iput-object v12, v4, Lq5/d;->b:Ljava/lang/Object;
+
+    .line 123
+    .line 124
+    iput-object v0, v2, LZ0/b;->a:Landroid/graphics/Canvas;
+    :try_end_2
+    .catchall {:try_start_2 .. :try_end_2} :catchall_0
+
+    .line 125
+    .line 126
+    iget-object p1, p0, Lc1/e;->d:Landroid/view/RenderNode;
+
+    .line 127
+    .line 128
+    invoke-virtual {p1, v1}, Landroid/view/RenderNode;->end(Landroid/view/DisplayListCanvas;)V
+
+    .line 129
+    .line 130
+    .line 131
+    return-void
+
+    .line 132
+    :catchall_0
+    move-exception v0
+
+    .line 133
+    move-object p1, v0
+
+    .line 134
+    goto :goto_0
+
+    .line 135
+    :catchall_1
+    move-exception v0
+
+    .line 136
+    move-object p1, v0
+
+    .line 137
+    :try_start_3
+    invoke-virtual {v2}, LZ0/b;->p()V
+
+    .line 138
+    .line 139
+    .line 140
+    iget-object v0, v3, Lb1/b;->b:Lq5/d;
+
+    .line 141
+    .line 142
+    invoke-virtual {v0, v8}, Lq5/d;->v(LN1/c;)V
+
+    .line 143
+    .line 144
+    .line 145
+    invoke-virtual {v0, v7}, Lq5/d;->w(LN1/m;)V
+
+    .line 146
+    .line 147
+    .line 148
+    invoke-virtual {v0, v9}, Lq5/d;->u(LZ0/p;)V
+
+    .line 149
+    .line 150
+    .line 151
+    invoke-virtual {v0, v10, v11}, Lq5/d;->x(J)V
+
+    .line 152
+    .line 153
+    .line 154
+    iput-object v12, v0, Lq5/d;->b:Ljava/lang/Object;
+
+    .line 155
+    .line 156
+    throw p1
+    :try_end_3
+    .catchall {:try_start_3 .. :try_end_3} :catchall_0
+
+    .line 157
+    :goto_0
+    iget-object v0, p0, Lc1/e;->d:Landroid/view/RenderNode;
+
+    .line 158
+    .line 159
+    invoke-virtual {v0, v1}, Landroid/view/RenderNode;->end(Landroid/view/DisplayListCanvas;)V
+
+    .line 160
+    .line 161
+    .line 162
+    throw p1
 .end method
 
 .method public final G()Landroid/graphics/Matrix;
@@ -640,7 +966,7 @@
 
     .line 6
     .line 7
-    invoke-static {p1, v0}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 8
     .line 9
@@ -1196,344 +1522,7 @@
     return-void
 .end method
 
-.method public final i(LN1/c;LN1/m;Lc1/b;LQ/d;)V
-    .locals 13
-
-    .line 1
-    iget-object v0, p0, Lc1/e;->d:Landroid/view/RenderNode;
-
-    .line 2
-    .line 3
-    iget-wide v1, p0, Lc1/e;->e:J
-
-    .line 4
-    .line 5
-    const/16 v3, 0x20
-
-    .line 6
-    .line 7
-    shr-long/2addr v1, v3
-
-    .line 8
-    long-to-int v1, v1
-
-    .line 9
-    iget-wide v4, p0, Lc1/e;->i:J
-
-    .line 10
-    .line 11
-    shr-long v2, v4, v3
-
-    .line 12
-    .line 13
-    long-to-int v2, v2
-
-    .line 14
-    invoke-static {v1, v2}, Ljava/lang/Math;->max(II)I
-
-    .line 15
-    .line 16
-    .line 17
-    move-result v1
-
-    .line 18
-    iget-wide v2, p0, Lc1/e;->e:J
-
-    .line 19
-    .line 20
-    const-wide v4, 0xffffffffL
-
-    .line 21
-    .line 22
-    .line 23
-    .line 24
-    .line 25
-    and-long/2addr v2, v4
-
-    .line 26
-    long-to-int v2, v2
-
-    .line 27
-    iget-wide v6, p0, Lc1/e;->i:J
-
-    .line 28
-    .line 29
-    and-long v3, v6, v4
-
-    .line 30
-    .line 31
-    long-to-int v3, v3
-
-    .line 32
-    invoke-static {v2, v3}, Ljava/lang/Math;->max(II)I
-
-    .line 33
-    .line 34
-    .line 35
-    move-result v2
-
-    .line 36
-    invoke-virtual {v0, v1, v2}, Landroid/view/RenderNode;->start(II)Landroid/view/DisplayListCanvas;
-
-    .line 37
-    .line 38
-    .line 39
-    move-result-object v1
-
-    .line 40
-    :try_start_0
-    iget-object v0, p0, Lc1/e;->b:LZ0/q;
-
-    .line 41
-    .line 42
-    iget-object v2, v0, LZ0/q;->a:LZ0/b;
-
-    .line 43
-    .line 44
-    iget-object v0, v2, LZ0/b;->a:Landroid/graphics/Canvas;
-
-    .line 45
-    .line 46
-    move-object v3, v1
-
-    .line 47
-    check-cast v3, Landroid/graphics/Canvas;
-
-    .line 48
-    .line 49
-    iput-object v3, v2, LZ0/b;->a:Landroid/graphics/Canvas;
-
-    .line 50
-    .line 51
-    iget-object v3, p0, Lc1/e;->c:Lb1/b;
-
-    .line 52
-    .line 53
-    iget-object v4, v3, Lb1/b;->b:Lq5/d;
-
-    .line 54
-    .line 55
-    iget-wide v5, p0, Lc1/e;->e:J
-
-    .line 56
-    .line 57
-    invoke-static {v5, v6}, Lt5/a;->N(J)J
-
-    .line 58
-    .line 59
-    .line 60
-    move-result-wide v5
-
-    .line 61
-    iget-object v7, v4, Lq5/d;->d:Ljava/lang/Object;
-
-    .line 62
-    .line 63
-    check-cast v7, Lb1/b;
-
-    .line 64
-    .line 65
-    iget-object v7, v7, Lb1/b;->a:Lb1/a;
-
-    .line 66
-    .line 67
-    iget-object v8, v7, Lb1/a;->a:LN1/c;
-
-    .line 68
-    .line 69
-    iget-object v7, v7, Lb1/a;->b:LN1/m;
-
-    .line 70
-    .line 71
-    invoke-virtual {v4}, Lq5/d;->k()LZ0/p;
-
-    .line 72
-    .line 73
-    .line 74
-    move-result-object v9
-
-    .line 75
-    invoke-virtual {v4}, Lq5/d;->p()J
-
-    .line 76
-    .line 77
-    .line 78
-    move-result-wide v10
-
-    .line 79
-    iget-object v12, v4, Lq5/d;->c:Ljava/lang/Object;
-
-    .line 80
-    .line 81
-    check-cast v12, Lc1/b;
-
-    .line 82
-    .line 83
-    invoke-virtual {v4, p1}, Lq5/d;->w(LN1/c;)V
-
-    .line 84
-    .line 85
-    .line 86
-    invoke-virtual {v4, p2}, Lq5/d;->x(LN1/m;)V
-
-    .line 87
-    .line 88
-    .line 89
-    invoke-virtual {v4, v2}, Lq5/d;->v(LZ0/p;)V
-
-    .line 90
-    .line 91
-    .line 92
-    invoke-virtual {v4, v5, v6}, Lq5/d;->y(J)V
-
-    .line 93
-    .line 94
-    .line 95
-    move-object/from16 p1, p3
-
-    .line 96
-    .line 97
-    iput-object p1, v4, Lq5/d;->c:Ljava/lang/Object;
-
-    .line 98
-    .line 99
-    invoke-virtual {v2}, LZ0/b;->d()V
-    :try_end_0
-    .catchall {:try_start_0 .. :try_end_0} :catchall_0
-
-    .line 100
-    .line 101
-    .line 102
-    move-object/from16 p1, p4
-
-    .line 103
-    .line 104
-    :try_start_1
-    invoke-virtual {p1, v3}, LQ/d;->e(Ljava/lang/Object;)Ljava/lang/Object;
-    :try_end_1
-    .catchall {:try_start_1 .. :try_end_1} :catchall_1
-
-    .line 105
-    .line 106
-    .line 107
-    :try_start_2
-    invoke-virtual {v2}, LZ0/b;->q()V
-
-    .line 108
-    .line 109
-    .line 110
-    invoke-virtual {v4, v8}, Lq5/d;->w(LN1/c;)V
-
-    .line 111
-    .line 112
-    .line 113
-    invoke-virtual {v4, v7}, Lq5/d;->x(LN1/m;)V
-
-    .line 114
-    .line 115
-    .line 116
-    invoke-virtual {v4, v9}, Lq5/d;->v(LZ0/p;)V
-
-    .line 117
-    .line 118
-    .line 119
-    invoke-virtual {v4, v10, v11}, Lq5/d;->y(J)V
-
-    .line 120
-    .line 121
-    .line 122
-    iput-object v12, v4, Lq5/d;->c:Ljava/lang/Object;
-
-    .line 123
-    .line 124
-    iput-object v0, v2, LZ0/b;->a:Landroid/graphics/Canvas;
-    :try_end_2
-    .catchall {:try_start_2 .. :try_end_2} :catchall_0
-
-    .line 125
-    .line 126
-    iget-object p1, p0, Lc1/e;->d:Landroid/view/RenderNode;
-
-    .line 127
-    .line 128
-    invoke-virtual {p1, v1}, Landroid/view/RenderNode;->end(Landroid/view/DisplayListCanvas;)V
-
-    .line 129
-    .line 130
-    .line 131
-    return-void
-
-    .line 132
-    :catchall_0
-    move-exception v0
-
-    .line 133
-    move-object p1, v0
-
-    .line 134
-    goto :goto_0
-
-    .line 135
-    :catchall_1
-    move-exception v0
-
-    .line 136
-    move-object p1, v0
-
-    .line 137
-    :try_start_3
-    invoke-virtual {v2}, LZ0/b;->q()V
-
-    .line 138
-    .line 139
-    .line 140
-    iget-object v0, v3, Lb1/b;->b:Lq5/d;
-
-    .line 141
-    .line 142
-    invoke-virtual {v0, v8}, Lq5/d;->w(LN1/c;)V
-
-    .line 143
-    .line 144
-    .line 145
-    invoke-virtual {v0, v7}, Lq5/d;->x(LN1/m;)V
-
-    .line 146
-    .line 147
-    .line 148
-    invoke-virtual {v0, v9}, Lq5/d;->v(LZ0/p;)V
-
-    .line 149
-    .line 150
-    .line 151
-    invoke-virtual {v0, v10, v11}, Lq5/d;->y(J)V
-
-    .line 152
-    .line 153
-    .line 154
-    iput-object v12, v0, Lq5/d;->c:Ljava/lang/Object;
-
-    .line 155
-    .line 156
-    throw p1
-    :try_end_3
-    .catchall {:try_start_3 .. :try_end_3} :catchall_0
-
-    .line 157
-    :goto_0
-    iget-object v0, p0, Lc1/e;->d:Landroid/view/RenderNode;
-
-    .line 158
-    .line 159
-    invoke-virtual {v0, v1}, Landroid/view/RenderNode;->end(Landroid/view/DisplayListCanvas;)V
-
-    .line 160
-    .line 161
-    .line 162
-    throw p1
-.end method
-
-.method public final j()V
+.method public final i()V
     .locals 1
 
     .line 1
@@ -1549,7 +1538,7 @@
     return-void
 .end method
 
-.method public final k()I
+.method public final j()I
     .locals 1
 
     .line 1
@@ -1560,7 +1549,7 @@
     return v0
 .end method
 
-.method public final l()LZ0/l;
+.method public final k()LZ0/l;
     .locals 1
 
     .line 1
@@ -1570,7 +1559,7 @@
     return-object v0
 .end method
 
-.method public final m(F)V
+.method public final l(F)V
     .locals 1
 
     .line 1
@@ -1590,7 +1579,7 @@
     return-void
 .end method
 
-.method public final n(IIJ)V
+.method public final m(IIJ)V
     .locals 5
 
     .line 1
@@ -1702,7 +1691,7 @@
     return-void
 .end method
 
-.method public final o()F
+.method public final n()F
     .locals 1
 
     .line 1
@@ -1713,7 +1702,7 @@
     return v0
 .end method
 
-.method public final p()Z
+.method public final o()Z
     .locals 1
 
     .line 1
@@ -1732,7 +1721,7 @@
     return v0
 .end method
 
-.method public final q()F
+.method public final p()F
     .locals 1
 
     .line 1
@@ -1743,7 +1732,7 @@
     return v0
 .end method
 
-.method public final r(J)V
+.method public final q(J)V
     .locals 6
 
     .line 1
@@ -1906,7 +1895,7 @@
     return-void
 .end method
 
-.method public final s()J
+.method public final r()J
     .locals 2
 
     .line 1
@@ -1917,7 +1906,7 @@
     return-wide v0
 .end method
 
-.method public final t(F)V
+.method public final s(F)V
     .locals 1
 
     .line 1
@@ -1937,7 +1926,7 @@
     return-void
 .end method
 
-.method public final u()F
+.method public final t()F
     .locals 1
 
     .line 1
@@ -1948,7 +1937,7 @@
     return v0
 .end method
 
-.method public final v()J
+.method public final u()J
     .locals 2
 
     .line 1
@@ -1959,7 +1948,7 @@
     return-wide v0
 .end method
 
-.method public final w(J)V
+.method public final v(J)V
     .locals 2
 
     .line 1
@@ -2000,7 +1989,7 @@
     return-void
 .end method
 
-.method public final x()V
+.method public final w()V
     .locals 0
 
     .line 1
@@ -2012,7 +2001,7 @@
     return-void
 .end method
 
-.method public final y(F)V
+.method public final x(F)V
     .locals 1
 
     .line 1
@@ -2032,11 +2021,22 @@
     return-void
 .end method
 
-.method public final z()F
+.method public final y()F
     .locals 1
 
     .line 1
     iget v0, p0, Lc1/e;->x:F
+
+    .line 2
+    .line 3
+    return v0
+.end method
+
+.method public final z()F
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lc1/e;->p:F
 
     .line 2
     .line 3

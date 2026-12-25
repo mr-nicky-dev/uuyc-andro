@@ -1,21 +1,22 @@
 package com.remote.app.ui.activity;
 
-import Aa.M;
+import Ae.q;
 import B.C;
-import Bf.s;
-import D9.ViewOnClickListenerC0349c;
-import F0.C0449m;
-import F0.C0457q;
-import F0.InterfaceC0428b0;
+import Ca.E;
+import Df.s;
+import E9.ViewOnClickListenerC0379c;
+import F0.C0487m;
+import F0.C0495q;
+import F0.InterfaceC0466b0;
 import F0.L0;
-import F0.W;
-import O8.C0657c;
-import Oe.i;
-import Oe.k;
-import Oe.w;
-import Xb.b0;
-import Xb.c0;
-import Xb.g0;
+import M3.u;
+import O8.C0643c;
+import Qe.k;
+import Qe.w;
+import U3.f;
+import Zb.b0;
+import Zb.c0;
+import Zb.g0;
 import android.content.res.Resources;
 import android.graphics.drawable.ColorDrawable;
 import android.os.Bundle;
@@ -29,9 +30,7 @@ import android.widget.PopupWindow;
 import android.widget.TextView;
 import androidx.compose.ui.platform.ComposeView;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import cd.B;
-import cd.EnumC1487g;
-import cd.z;
+import androidx.lifecycle.S;
 import com.alibaba.android.arouter.facade.annotation.Route;
 import com.netease.uuremote.R;
 import com.remote.app.ui.activity.TerminalActivity;
@@ -40,132 +39,137 @@ import com.remote.streamer.controller.PeerConnectionState;
 import com.remote.streamer.controller.PeerUnavailableReason;
 import com.sensorsdata.analytics.android.autotrack.aop.SensorsDataAutoTrackHelper;
 import com.termux.view.TerminalView;
-import da.h;
-import ef.D;
+import ed.B;
+import ed.EnumC1695g;
+import ed.p;
+import ed.z;
+import fa.h;
+import io.sentry.hints.i;
 import java.util.UUID;
 import java.util.WeakHashMap;
-import p009a9.l;
-import p025ba.n;
-import p028bd.c;
-import p068e9.C1743k5;
-import p068e9.C1781q1;
-import p115hf.I;
-import p129ic.f;
-import p144je.e;
-import p144je.g;
-import p179m5.a;
-import p214oc.d;
-import p254r8.b;
-import p267s9.C2479q;
-import p267s9.w2;
-import p267s9.z2;
-import p280t9.O;
-import p280t9.S;
-import p280t9.T;
-import p280t9.U;
-import p280t9.V;
-import p280t9.X;
-import p306v2.H;
-import p306v2.Q;
-import p357ye.A;
-import p357ye.p;
+import og.c;
+import p009a9.m;
+import p055da.o;
+import p058dd.b;
+import p085f9.C1805l5;
+import p085f9.C1836q1;
+import p104gf.D;
+import p158kf.I;
+import p172le.e;
+import p172le.g;
+import p243qc.d;
+import p282t9.P0;
+import p282t9.v2;
+import p282t9.y2;
+import p284tb.a;
+import p297u9.P;
+import p297u9.T;
+import p297u9.U;
+import p297u9.V;
+import p297u9.W;
+import p297u9.Y;
+import p305v2.F;
+import p305v2.O;
+import p326wc.n;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 @Route(path = "/app/TerminalActivity")
 public final class TerminalActivity extends BlinkActivity implements d {
 
     /* JADX INFO: renamed from: N0, reason: collision with root package name */
-    public static final /* synthetic */ int f29109N0 = 0;
+    public static final /* synthetic */ int f28322N0 = 0;
 
     /* JADX INFO: renamed from: M, reason: collision with root package name */
-    public C0657c f29114M;
+    public C0643c f28327M;
 
     /* JADX INFO: renamed from: N, reason: collision with root package name */
-    public C1781q1 f29116N;
+    public C1836q1 f28329N;
 
     /* JADX INFO: renamed from: O, reason: collision with root package name */
-    public c f29117O;
+    public b f28330O;
 
     /* JADX INFO: renamed from: R, reason: collision with root package name */
-    public int f29120R;
+    public int f28333R;
 
     /* JADX INFO: renamed from: Y, reason: collision with root package name */
-    public int f29126Y;
+    public int f28340Y;
 
     /* JADX INFO: renamed from: I, reason: collision with root package name */
-    public final boolean f29110I = true;
-    public final p J = a.K(new O(this, 0));
+    public final boolean f28323I = true;
+    public final q J = f.J(new P(this, 0));
 
     /* JADX INFO: renamed from: K, reason: collision with root package name */
-    public final p f29111K = a.K(new O(this, 1));
+    public final q f28324K = f.J(new P(this, 1));
 
     /* JADX INFO: renamed from: L, reason: collision with root package name */
-    public final p f29112L = a.K(new O(this, 2));
+    public final q f28325L = f.J(new P(this, 2));
 
     /* JADX INFO: renamed from: P, reason: collision with root package name */
-    public final p f29118P = a.K(new O(this, 3));
+    public final q f28331P = f.J(new P(this, 3));
 
     /* JADX INFO: renamed from: Q, reason: collision with root package name */
-    public final InterfaceC0428b0 f29119Q = androidx.compose.runtime.d.j(T.f46463a);
-    public final InterfaceC0428b0 S = androidx.compose.runtime.d.j(Boolean.FALSE);
+    public final InterfaceC0466b0 f28332Q = androidx.compose.runtime.d.j(U.f47213a);
+
+    /* JADX INFO: renamed from: S, reason: collision with root package name */
+    public final InterfaceC0466b0 f28334S = androidx.compose.runtime.d.j(Boolean.FALSE);
 
     /* JADX INFO: renamed from: T, reason: collision with root package name */
-    public final X f29121T = new X(this, 0);
+    public final Y f28335T = new Y(this, 0);
 
     /* JADX INFO: renamed from: U, reason: collision with root package name */
-    public String f29122U = "";
+    public String f28336U = "";
 
     /* JADX INFO: renamed from: V, reason: collision with root package name */
-    public String f29123V = "";
+    public String f28337V = "";
 
     /* JADX INFO: renamed from: W, reason: collision with root package name */
-    public String f29124W = "";
+    public String f28338W = "";
 
     /* JADX INFO: renamed from: X, reason: collision with root package name */
-    public final int f29125X = 10;
+    public final int f28339X = 10;
 
     /* JADX INFO: renamed from: Z, reason: collision with root package name */
-    public S f29127Z = S.f46458a;
+    public T f28341Z = T.f47208a;
 
     /* JADX INFO: renamed from: L0, reason: collision with root package name */
-    public final C1743k5 f29113L0 = new C1743k5(1, this);
+    public final C1805l5 f28326L0 = new C1805l5(1, this);
 
     /* JADX INFO: renamed from: M0, reason: collision with root package name */
-    public final b f29115M0 = new b(this);
+    public final I4.d f28328M0 = new I4.d(23, this);
 
     public static final void P(TerminalActivity terminalActivity) {
         if (terminalActivity.U()) {
-            ((L0) terminalActivity.S).setValue(Boolean.FALSE);
-            C0657c c0657c = terminalActivity.f29114M;
-            if (c0657c == null) {
+            ((L0) terminalActivity.f28334S).setValue(Boolean.FALSE);
+            C0643c c0643c = terminalActivity.f28327M;
+            if (c0643c == null) {
                 k.k("binding");
                 throw null;
             }
-            c0657c.f10400d.setVisibility(8);
-            C0657c c0657c2 = terminalActivity.f29114M;
-            if (c0657c2 == null) {
+            c0643c.f10478d.setVisibility(8);
+            C0643c c0643c2 = terminalActivity.f28327M;
+            if (c0643c2 == null) {
                 k.k("binding");
                 throw null;
             }
-            c0657c2.f10405i.setVisibility(0);
-            terminalActivity.f29121T.e(false);
-            C0657c c0657c3 = terminalActivity.f29114M;
-            if (c0657c3 == null) {
+            c0643c2.f10483i.setVisibility(0);
+            terminalActivity.f28335T.e(false);
+            C0643c c0643c3 = terminalActivity.f28327M;
+            if (c0643c3 == null) {
                 k.k("binding");
                 throw null;
             }
-            n.q(c0657c3.j);
-            C0657c c0657c4 = terminalActivity.f29114M;
-            if (c0657c4 == null) {
+            o.q(c0643c3.j);
+            C0643c c0643c4 = terminalActivity.f28327M;
+            if (c0643c4 == null) {
                 k.k("binding");
                 throw null;
             }
-            c0657c4.j.requestFocus();
-            terminalActivity.Z(T.f46463a);
-            C0657c c0657c5 = terminalActivity.f29114M;
-            if (c0657c5 != null) {
-                n.G(c0657c5.f10402f, null, null, null, 0, 7);
+            c0643c4.j.requestFocus();
+            terminalActivity.Z(U.f47213a);
+            C0643c c0643c5 = terminalActivity.f28327M;
+            if (c0643c5 != null) {
+                o.G(c0643c5.f10480f, null, null, null, 0, 7);
             } else {
                 k.k("binding");
                 throw null;
@@ -174,59 +178,59 @@ public final class TerminalActivity extends BlinkActivity implements d {
     }
 
     public static final String Q(TerminalActivity terminalActivity) {
-        f fVarM;
-        f fVarM2;
-        p299uc.p pVarW = terminalActivity.W();
-        if (pVarW != null && (fVarM2 = pVarW.m()) != null && fVarM2.d()) {
-            B[] bArr = B.f22537a;
+        p155kc.f fVarL;
+        p155kc.f fVarL2;
+        n nVarW = terminalActivity.W();
+        if (nVarW != null && (fVarL2 = nVarW.l()) != null && fVarL2.d()) {
+            B[] bArr = B.f33877a;
             return "zsh";
         }
-        p299uc.p pVarW2 = terminalActivity.W();
-        if (pVarW2 == null || (fVarM = pVarW2.m()) == null || !fVarM.c()) {
-            B[] bArr2 = B.f22537a;
+        n nVarW2 = terminalActivity.W();
+        if (nVarW2 == null || (fVarL = nVarW2.l()) == null || !fVarL.c()) {
+            B[] bArr2 = B.f33877a;
             return "powershell";
         }
-        B[] bArr3 = B.f22537a;
+        B[] bArr3 = B.f33877a;
         return "bash";
     }
 
     public static final void R(TerminalActivity terminalActivity, String str) {
         String string;
-        terminalActivity.f29122U = str;
-        c cVar = terminalActivity.f29117O;
-        if (cVar != null) {
-            TerminalView terminalView = cVar.f21864f;
-            g gVar = cVar.f21867i;
+        terminalActivity.f28336U = str;
+        b bVar = terminalActivity.f28330O;
+        if (bVar != null) {
+            TerminalView terminalView = bVar.f33085f;
+            g gVar = bVar.f33088i;
             if (gVar != null) {
-                gVar.f39752e = new C(13, cVar);
+                gVar.f41060e = new C(13, bVar);
             }
-            e eVar = gVar != null ? gVar.f39748a : null;
-            int i10 = eVar != null ? eVar.f39724f : 80;
-            int i11 = eVar != null ? eVar.f39723e : 24;
+            e eVar = gVar != null ? gVar.f41056a : null;
+            int i7 = eVar != null ? eVar.f41032f : 80;
+            int i10 = eVar != null ? eVar.f41031e : 24;
             terminalView.setFocusable(true);
             terminalView.setFocusableInTouchMode(true);
             terminalView.requestFocus();
-            EnumC1487g enumC1487g = EnumC1487g.Open;
-            int i12 = cVar.f21863e;
-            cd.p pVar = new cd.p(str, i10, i11);
+            EnumC1695g enumC1695g = EnumC1695g.Open;
+            int i11 = bVar.f33084e;
+            p pVar = new p(str, i7, i10);
             try {
-                s sVar = h.f32575a;
+                s sVar = h.f36221a;
                 sVar.getClass();
-                string = sVar.d(cd.p.Companion.serializer(), pVar);
+                string = sVar.d(p.Companion.serializer(), pVar);
             } catch (IllegalArgumentException unused) {
-                string = a.d0(pVar).toString();
+                string = c.T(pVar).toString();
             } catch (Exception e5) {
-                String strB = w.a(cd.p.class).b();
+                String strB = w.a(p.class).b();
                 if (strB == null) {
                     strB = "";
                 }
-                p257rb.a.c("JsonIO", strB, e5);
-                p pVar2 = p010aa.b.f17322a;
+                a.c("JsonIO", strB, e5);
+                q qVar = p042ca.c.f21783a;
                 string = "";
             }
-            byte[] bytes = string.getBytes(Xe.a.f15844a);
+            byte[] bytes = string.getBytes(Ze.a.f17131a);
             k.d(bytes, "getBytes(...)");
-            cVar.o(new z(enumC1487g, i12, bytes));
+            bVar.n(new z(enumC1695g, i11, bytes));
         }
     }
 
@@ -237,19 +241,19 @@ public final class TerminalActivity extends BlinkActivity implements d {
 
     @Override // com.remote.provider.BlinkActivity
     public final boolean K() {
-        return this.f29110I;
+        return this.f28323I;
     }
 
-    public final void S(int i10) {
-        C0657c c0657c = this.f29114M;
-        if (c0657c == null) {
+    public final void S(int i7) {
+        C0643c c0643c = this.f28327M;
+        if (c0643c == null) {
             k.k("binding");
             throw null;
         }
-        c0657c.j.dispatchKeyEvent(new KeyEvent(0, i10));
-        C0657c c0657c2 = this.f29114M;
-        if (c0657c2 != null) {
-            c0657c2.j.dispatchKeyEvent(new KeyEvent(1, i10));
+        c0643c.j.dispatchKeyEvent(new KeyEvent(0, i7));
+        C0643c c0643c2 = this.f28327M;
+        if (c0643c2 != null) {
+            c0643c2.j.dispatchKeyEvent(new KeyEvent(1, i7));
         } else {
             k.k("binding");
             throw null;
@@ -261,28 +265,28 @@ public final class TerminalActivity extends BlinkActivity implements d {
     }
 
     public final boolean U() {
-        return ((Boolean) ((L0) this.S).getValue()).booleanValue();
+        return ((Boolean) ((L0) this.f28334S).getValue()).booleanValue();
     }
 
-    public final T V() {
-        return (T) ((L0) this.f29119Q).getValue();
+    public final U V() {
+        return (U) ((L0) this.f28332Q).getValue();
     }
 
-    public final p299uc.p W() {
-        p295u8.a aVar = jg.a.f39813b;
+    public final n W() {
+        p296u8.a aVar = lg.a.f41117b;
         if (aVar != null) {
-            return ((p172lc.a) ((sg.a) aVar.f46998d).f46145d.c(w.a(p172lc.a.class), null, null)).f41172a.a(T());
+            return ((p201nc.a) ((ug.a) aVar.f47156d).f47605d.c(w.a(p201nc.a.class), null, null)).f42668a.a(T());
         }
         throw new IllegalStateException("KoinApplication has not been started");
     }
 
     public final String X() {
-        String str = this.f29124W;
+        String str = this.f28338W;
         if (str.length() != 0) {
             return str;
         }
-        String str2 = (String) this.f29112L.getValue();
-        return str2.length() == 0 ? this.f29123V : str2;
+        String str2 = (String) this.f28325L.getValue();
+        return str2.length() == 0 ? this.f28337V : str2;
     }
 
     public final void Y(boolean z) {
@@ -293,47 +297,47 @@ public final class TerminalActivity extends BlinkActivity implements d {
         }
     }
 
-    public final void Z(T t10) {
-        ((L0) this.f29119Q).setValue(t10);
+    public final void Z(U u10) {
+        ((L0) this.f28332Q).setValue(u10);
     }
 
     public final void a0() {
-        int iC;
+        int iB;
         int iOrdinal = V().ordinal();
         if (iOrdinal != 0) {
             if (iOrdinal == 1) {
-                C0657c c0657c = this.f29114M;
-                if (c0657c == null) {
+                C0643c c0643c = this.f28327M;
+                if (c0643c == null) {
                     k.k("binding");
                     throw null;
                 }
-                n.q(c0657c.j);
-                Z(T.f46465c);
-                C0657c c0657c2 = this.f29114M;
-                if (c0657c2 == null) {
+                o.q(c0643c.j);
+                Z(U.f47215c);
+                C0643c c0643c2 = this.f28327M;
+                if (c0643c2 == null) {
                     k.k("binding");
                     throw null;
                 }
-                ComposeView composeView = c0657c2.f10401e;
+                ComposeView composeView = c0643c2.f10479e;
                 ViewGroup.LayoutParams layoutParams = composeView.getLayoutParams();
-                if (this.f29120R > getResources().getDisplayMetrics().heightPixels / 5) {
-                    iC = this.f29120R;
+                if (this.f28333R > getResources().getDisplayMetrics().heightPixels / 5) {
+                    iB = this.f28333R;
                 } else {
                     Resources resources = getResources();
                     k.d(resources, "getResources(...)");
-                    iC = p179m5.e.C(resources, 280);
+                    iB = D5.a.B(resources, 280);
                 }
-                layoutParams.height = iC;
+                layoutParams.height = iB;
                 composeView.setLayoutParams(layoutParams);
-                C0657c c0657c3 = this.f29114M;
-                if (c0657c3 == null) {
+                C0643c c0643c3 = this.f28327M;
+                if (c0643c3 == null) {
                     k.k("binding");
                     throw null;
                 }
-                c0657c3.f10401e.setVisibility(0);
-                C0657c c0657c4 = this.f29114M;
-                if (c0657c4 != null) {
-                    n.G(c0657c4.f10402f, null, null, null, 0, 7);
+                c0643c3.f10479e.setVisibility(0);
+                C0643c c0643c4 = this.f28327M;
+                if (c0643c4 != null) {
+                    o.G(c0643c4.f10480f, null, null, null, 0, 7);
                     return;
                 } else {
                     k.k("binding");
@@ -341,19 +345,19 @@ public final class TerminalActivity extends BlinkActivity implements d {
                 }
             }
             if (iOrdinal != 2) {
-                throw new K4.a();
+                throw new Ae.g();
             }
         }
-        Z(T.f46464b);
-        C0657c c0657c5 = this.f29114M;
-        if (c0657c5 == null) {
+        Z(U.f47214b);
+        C0643c c0643c5 = this.f28327M;
+        if (c0643c5 == null) {
             k.k("binding");
             throw null;
         }
-        c0657c5.j.requestFocus();
-        C0657c c0657c6 = this.f29114M;
-        if (c0657c6 != null) {
-            n.B(c0657c6.j);
+        c0643c5.j.requestFocus();
+        C0643c c0643c6 = this.f28327M;
+        if (c0643c6 != null) {
+            o.B(c0643c6.j);
         } else {
             k.k("binding");
             throw null;
@@ -373,163 +377,307 @@ public final class TerminalActivity extends BlinkActivity implements d {
         if (peerConnectionState != PeerConnectionState.kPeerUnavailable || isFinishing() || isDestroyed()) {
             return;
         }
-        int i10 = U.f46467a[peerUnavailableReason.ordinal()];
-        int i11 = 2;
-        int i12 = 1;
-        Ce.d dVar = null;
-        if (i10 == 1) {
-            WeakHashMap weakHashMap = l.f17288a;
+        int i7 = V.f47217a[peerUnavailableReason.ordinal()];
+        int i10 = 2;
+        Ee.e eVar = null;
+        if (i7 == 1) {
+            WeakHashMap weakHashMap = p009a9.n.f17788a;
             String strT = T();
-            O o5 = new O(this, 4);
+            P p10 = new P(this, 4);
             k.e(strT, "deviceId");
-            p152k8.c.t(this, o5, new M(strT, dVar, i11));
+            i.r(this, p10, new E(strT, eVar, i10));
             return;
         }
-        if (i10 == 2) {
-            WeakHashMap weakHashMap2 = l.f17288a;
-            p152k8.c.t(this, new O(this, 5), new Yd.b(i11, dVar, i12));
+        if (i7 == 2) {
+            WeakHashMap weakHashMap2 = p009a9.n.f17788a;
+            i.r(this, new P(this, 5), new m(i10, eVar, 0));
         } else {
-            String strR = p179m5.e.R(R.string.remote_disconnected);
-            Xd.f fVar = Xd.f.f15837a;
-            Xd.h.f(this, strR, 26);
-            p114he.c.I(this, new V(this, dVar, 7));
+            String strY = D5.a.Y(R.string.remote_disconnected);
+            Zd.f fVar = Zd.f.f17124a;
+            Zd.h.f(this, strY, 26);
+            p179m5.d.X(this, new W(this, eVar, 7));
         }
     }
 
     @Override // com.remote.provider.BlinkActivity, com.remote.provider.BaseActivity, androidx.fragment.app.G, p031c.k, android.app.Activity
     public final void onCreate(Bundle bundle) {
         super.onCreate(bundle);
-        final int i10 = 0;
-        ((p045ce.k) this.f29736A.getValue()).f22618a.w(false);
+        final int i7 = 0;
+        ((p073ee.k) this.f28950A.getValue()).f33958a.c(false);
         overridePendingTransition(R.anim.av, 0);
         Window window = getWindow();
-        p111ha.f.a();
-        window.setBackgroundDrawable(new ColorDrawable(p179m5.e.O(R.color.black_alpha_90)));
+        p140ja.f.a();
+        window.setBackgroundDrawable(new ColorDrawable(D5.a.V(R.color.black_alpha_90)));
         if (T().length() != 0) {
-            p pVar = this.f29111K;
-            if (((Number) pVar.getValue()).longValue() >= 0) {
-                Ce.d dVar = null;
+            q qVar = this.f28324K;
+            if (((Number) qVar.getValue()).longValue() >= 0) {
+                Ee.e eVar = null;
                 View viewInflate = getLayoutInflater().inflate(R.layout.at, (ViewGroup) null, false);
-                int i11 = R.id.back_btn;
-                ImageView imageView = (ImageView) a.u(viewInflate, R.id.back_btn);
+                int i10 = R.id.back_btn;
+                ImageView imageView = (ImageView) p179m5.c.t(viewInflate, R.id.back_btn);
                 if (imageView != null) {
-                    i11 = R.id.desktop_btn;
-                    ImageView imageView2 = (ImageView) a.u(viewInflate, R.id.desktop_btn);
+                    i10 = R.id.desktop_btn;
+                    ImageView imageView2 = (ImageView) p179m5.c.t(viewInflate, R.id.desktop_btn);
                     if (imageView2 != null) {
-                        i11 = R.id.input_box;
-                        ComposeView composeView = (ComposeView) a.u(viewInflate, R.id.input_box);
+                        i10 = R.id.input_box;
+                        ComposeView composeView = (ComposeView) p179m5.c.t(viewInflate, R.id.input_box);
                         if (composeView != null) {
-                            i11 = R.id.keyboard;
-                            ComposeView composeView2 = (ComposeView) a.u(viewInflate, R.id.keyboard);
+                            i10 = R.id.keyboard;
+                            ComposeView composeView2 = (ComposeView) p179m5.c.t(viewInflate, R.id.keyboard);
                             if (composeView2 != null) {
-                                i11 = R.id.keyboard_container;
-                                LinearLayout linearLayout = (LinearLayout) a.u(viewInflate, R.id.keyboard_container);
+                                i10 = R.id.keyboard_container;
+                                LinearLayout linearLayout = (LinearLayout) p179m5.c.t(viewInflate, R.id.keyboard_container);
                                 if (linearLayout != null) {
-                                    i11 = R.id.more_btn;
-                                    ImageView imageView3 = (ImageView) a.u(viewInflate, R.id.more_btn);
+                                    i10 = R.id.more_btn;
+                                    ImageView imageView3 = (ImageView) p179m5.c.t(viewInflate, R.id.more_btn);
                                     if (imageView3 != null) {
-                                        i11 = R.id.session_title;
-                                        TextView textView = (TextView) a.u(viewInflate, R.id.session_title);
+                                        i10 = R.id.session_title;
+                                        TextView textView = (TextView) p179m5.c.t(viewInflate, R.id.session_title);
                                         if (textView != null) {
-                                            i11 = R.id.shortcut_bar;
-                                            ComposeView composeView3 = (ComposeView) a.u(viewInflate, R.id.shortcut_bar);
+                                            i10 = R.id.shortcut_bar;
+                                            ComposeView composeView3 = (ComposeView) p179m5.c.t(viewInflate, R.id.shortcut_bar);
                                             if (composeView3 != null) {
-                                                i11 = R.id.terminal_view;
-                                                TerminalView terminalView = (TerminalView) a.u(viewInflate, R.id.terminal_view);
+                                                i10 = R.id.terminal_view;
+                                                TerminalView terminalView = (TerminalView) p179m5.c.t(viewInflate, R.id.terminal_view);
                                                 if (terminalView != null) {
-                                                    i11 = R.id.toolbar;
-                                                    if (((ConstraintLayout) a.u(viewInflate, R.id.toolbar)) != null) {
+                                                    i10 = R.id.toolbar;
+                                                    if (((ConstraintLayout) p179m5.c.t(viewInflate, R.id.toolbar)) != null) {
                                                         ConstraintLayout constraintLayout = (ConstraintLayout) viewInflate;
-                                                        this.f29114M = new C0657c(constraintLayout, imageView, imageView2, composeView, composeView2, linearLayout, imageView3, textView, composeView3, terminalView);
+                                                        this.f28327M = new C0643c(constraintLayout, imageView, imageView2, composeView, composeView2, linearLayout, imageView3, textView, composeView3, terminalView);
                                                         setContentView(constraintLayout);
-                                                        final int i12 = 1;
+                                                        final int i11 = 1;
                                                         Y(true);
-                                                        C0657c c0657c = this.f29114M;
-                                                        if (c0657c == null) {
+                                                        C0643c c0643c = this.f28327M;
+                                                        if (c0643c == null) {
                                                             k.k("binding");
                                                             throw null;
                                                         }
-                                                        ImageView imageView4 = c0657c.f10398b;
-                                                        int i13 = n.f20592a;
-                                                        p025ba.l lVar = new p025ba.l();
-                                                        lVar.f20589a = 1.0f;
-                                                        imageView4.setOnTouchListener(lVar);
-                                                        C0657c c0657c2 = this.f29114M;
-                                                        if (c0657c2 == null) {
+                                                        ImageView imageView4 = c0643c.f10476b;
+                                                        int i12 = o.f31816a;
+                                                        p055da.m mVar = new p055da.m();
+                                                        mVar.f31813a = 1.0f;
+                                                        imageView4.setOnTouchListener(mVar);
+                                                        C0643c c0643c2 = this.f28327M;
+                                                        if (c0643c2 == null) {
                                                             k.k("binding");
                                                             throw null;
                                                         }
-                                                        ImageView imageView5 = c0657c2.f10399c;
-                                                        p025ba.l lVar2 = new p025ba.l();
-                                                        lVar2.f20589a = 1.0f;
-                                                        imageView5.setOnTouchListener(lVar2);
-                                                        C0657c c0657c3 = this.f29114M;
-                                                        if (c0657c3 == null) {
+                                                        ImageView imageView5 = c0643c2.f10477c;
+                                                        p055da.m mVar2 = new p055da.m();
+                                                        mVar2.f31813a = 1.0f;
+                                                        imageView5.setOnTouchListener(mVar2);
+                                                        C0643c c0643c3 = this.f28327M;
+                                                        if (c0643c3 == null) {
                                                             k.k("binding");
                                                             throw null;
                                                         }
-                                                        ImageView imageView6 = c0657c3.f10403g;
-                                                        p025ba.l lVar3 = new p025ba.l();
-                                                        lVar3.f20589a = 1.0f;
-                                                        imageView6.setOnTouchListener(lVar3);
-                                                        C0657c c0657c4 = this.f29114M;
-                                                        if (c0657c4 == null) {
+                                                        ImageView imageView6 = c0643c3.f10481g;
+                                                        p055da.m mVar3 = new p055da.m();
+                                                        mVar3.f31813a = 1.0f;
+                                                        imageView6.setOnTouchListener(mVar3);
+                                                        C0643c c0643c4 = this.f28327M;
+                                                        if (c0643c4 == null) {
                                                             k.k("binding");
                                                             throw null;
                                                         }
-                                                        c0657c4.f10398b.setOnClickListener(new View.OnClickListener(this) { // from class: t9.Q
+                                                        c0643c4.f10476b.setOnClickListener(new View.OnClickListener(this) { // from class: u9.S
 
                                                             /* JADX INFO: renamed from: b, reason: collision with root package name */
-                                                            public final /* synthetic */ TerminalActivity f46457b;
+                                                            public final /* synthetic */ TerminalActivity f47207b;
 
                                                             {
-                                                                this.f46457b = this;
+                                                                this.f47207b = this;
                                                             }
 
                                                             @Override // android.view.View.OnClickListener
                                                             public final void onClick(View view) {
                                                                 String str;
                                                                 String string;
-                                                                int i14 = i10;
-                                                                TerminalActivity terminalActivity = this.f46457b;
+                                                                int i13 = i7;
+                                                                TerminalActivity terminalActivity = this.f47207b;
+                                                                switch (i13) {
+                                                                    case 0:
+                                                                        int i14 = TerminalActivity.f28322N0;
+                                                                        terminalActivity.finish();
+                                                                        SensorsDataAutoTrackHelper.trackViewOnClick(view);
+                                                                        return;
+                                                                    case 1:
+                                                                        int i15 = TerminalActivity.f28322N0;
+                                                                        p296u8.a aVar = lg.a.f41117b;
+                                                                        if (aVar == null) {
+                                                                            throw new IllegalStateException("KoinApplication has not been started");
+                                                                        }
+                                                                        K8.a aVar2 = (K8.a) ((ug.a) aVar.f47156d).f47605d.c(w.a(K8.a.class), null, null);
+                                                                        b0 b0Var = b0.ScreenLegacy;
+                                                                        s sVar = h.f36221a;
+                                                                        g0 g0Var = new g0(terminalActivity.T(), 62);
+                                                                        try {
+                                                                            s sVar2 = h.f36221a;
+                                                                            sVar2.getClass();
+                                                                            string = sVar2.d(g0.Companion.serializer(), g0Var);
+                                                                            break;
+                                                                        } catch (IllegalArgumentException unused) {
+                                                                            string = c.T(g0Var).toString();
+                                                                        } catch (Exception e5) {
+                                                                            String strB = w.a(g0.class).b();
+                                                                            if (strB == null) {
+                                                                                strB = "";
+                                                                            }
+                                                                            a.c("JsonIO", strB, e5);
+                                                                            q qVar2 = p042ca.c.f21783a;
+                                                                            str = "";
+                                                                        }
+                                                                        str = string;
+                                                                        K8.a.j(aVar2, b0Var, str, c0.f17057b, c0.f17061f, 16);
+                                                                        SensorsDataAutoTrackHelper.trackViewOnClick(view);
+                                                                        return;
+                                                                    default:
+                                                                        int i16 = TerminalActivity.f28322N0;
+                                                                        k.b(view);
+                                                                        float f10 = terminalActivity.getResources().getDisplayMetrics().density;
+                                                                        View viewInflate2 = terminalActivity.getLayoutInflater().inflate(R.layout.du, (ViewGroup) null);
+                                                                        PopupWindow popupWindow = new PopupWindow(viewInflate2, (int) (172 * f10), (int) (40 * f10), false);
+                                                                        popupWindow.setOutsideTouchable(true);
+                                                                        popupWindow.setElevation(6.0f * f10);
+                                                                        popupWindow.setBackgroundDrawable(new ColorDrawable(0));
+                                                                        viewInflate2.findViewById(R.id.kill_item).setOnClickListener(new ViewOnClickListenerC0379c(1, popupWindow, terminalActivity));
+                                                                        popupWindow.showAsDropDown(view, -((int) (142 * f10)), 0);
+                                                                        SensorsDataAutoTrackHelper.trackViewOnClick(view);
+                                                                        return;
+                                                                }
+                                                            }
+                                                        });
+                                                        C0643c c0643c5 = this.f28327M;
+                                                        if (c0643c5 == null) {
+                                                            k.k("binding");
+                                                            throw null;
+                                                        }
+                                                        c0643c5.f10477c.setOnClickListener(new View.OnClickListener(this) { // from class: u9.S
+
+                                                            /* JADX INFO: renamed from: b, reason: collision with root package name */
+                                                            public final /* synthetic */ TerminalActivity f47207b;
+
+                                                            {
+                                                                this.f47207b = this;
+                                                            }
+
+                                                            @Override // android.view.View.OnClickListener
+                                                            public final void onClick(View view) {
+                                                                String str;
+                                                                String string;
+                                                                int i13 = i11;
+                                                                TerminalActivity terminalActivity = this.f47207b;
+                                                                switch (i13) {
+                                                                    case 0:
+                                                                        int i14 = TerminalActivity.f28322N0;
+                                                                        terminalActivity.finish();
+                                                                        SensorsDataAutoTrackHelper.trackViewOnClick(view);
+                                                                        return;
+                                                                    case 1:
+                                                                        int i15 = TerminalActivity.f28322N0;
+                                                                        p296u8.a aVar = lg.a.f41117b;
+                                                                        if (aVar == null) {
+                                                                            throw new IllegalStateException("KoinApplication has not been started");
+                                                                        }
+                                                                        K8.a aVar2 = (K8.a) ((ug.a) aVar.f47156d).f47605d.c(w.a(K8.a.class), null, null);
+                                                                        b0 b0Var = b0.ScreenLegacy;
+                                                                        s sVar = h.f36221a;
+                                                                        g0 g0Var = new g0(terminalActivity.T(), 62);
+                                                                        try {
+                                                                            s sVar2 = h.f36221a;
+                                                                            sVar2.getClass();
+                                                                            string = sVar2.d(g0.Companion.serializer(), g0Var);
+                                                                            break;
+                                                                        } catch (IllegalArgumentException unused) {
+                                                                            string = c.T(g0Var).toString();
+                                                                        } catch (Exception e5) {
+                                                                            String strB = w.a(g0.class).b();
+                                                                            if (strB == null) {
+                                                                                strB = "";
+                                                                            }
+                                                                            a.c("JsonIO", strB, e5);
+                                                                            q qVar2 = p042ca.c.f21783a;
+                                                                            str = "";
+                                                                        }
+                                                                        str = string;
+                                                                        K8.a.j(aVar2, b0Var, str, c0.f17057b, c0.f17061f, 16);
+                                                                        SensorsDataAutoTrackHelper.trackViewOnClick(view);
+                                                                        return;
+                                                                    default:
+                                                                        int i16 = TerminalActivity.f28322N0;
+                                                                        k.b(view);
+                                                                        float f10 = terminalActivity.getResources().getDisplayMetrics().density;
+                                                                        View viewInflate2 = terminalActivity.getLayoutInflater().inflate(R.layout.du, (ViewGroup) null);
+                                                                        PopupWindow popupWindow = new PopupWindow(viewInflate2, (int) (172 * f10), (int) (40 * f10), false);
+                                                                        popupWindow.setOutsideTouchable(true);
+                                                                        popupWindow.setElevation(6.0f * f10);
+                                                                        popupWindow.setBackgroundDrawable(new ColorDrawable(0));
+                                                                        viewInflate2.findViewById(R.id.kill_item).setOnClickListener(new ViewOnClickListenerC0379c(1, popupWindow, terminalActivity));
+                                                                        popupWindow.showAsDropDown(view, -((int) (142 * f10)), 0);
+                                                                        SensorsDataAutoTrackHelper.trackViewOnClick(view);
+                                                                        return;
+                                                                }
+                                                            }
+                                                        });
+                                                        C0643c c0643c6 = this.f28327M;
+                                                        if (c0643c6 == null) {
+                                                            k.k("binding");
+                                                            throw null;
+                                                        }
+                                                        final int i13 = 2;
+                                                        c0643c6.f10481g.setOnClickListener(new View.OnClickListener(this) { // from class: u9.S
+
+                                                            /* JADX INFO: renamed from: b, reason: collision with root package name */
+                                                            public final /* synthetic */ TerminalActivity f47207b;
+
+                                                            {
+                                                                this.f47207b = this;
+                                                            }
+
+                                                            @Override // android.view.View.OnClickListener
+                                                            public final void onClick(View view) {
+                                                                String str;
+                                                                String string;
+                                                                int i14 = i13;
+                                                                TerminalActivity terminalActivity = this.f47207b;
                                                                 switch (i14) {
                                                                     case 0:
-                                                                        int i15 = TerminalActivity.f29109N0;
+                                                                        int i15 = TerminalActivity.f28322N0;
                                                                         terminalActivity.finish();
                                                                         SensorsDataAutoTrackHelper.trackViewOnClick(view);
                                                                         return;
                                                                     case 1:
-                                                                        int i16 = TerminalActivity.f29109N0;
-                                                                        p295u8.a aVar = jg.a.f39813b;
+                                                                        int i16 = TerminalActivity.f28322N0;
+                                                                        p296u8.a aVar = lg.a.f41117b;
                                                                         if (aVar == null) {
                                                                             throw new IllegalStateException("KoinApplication has not been started");
                                                                         }
-                                                                        K8.b bVar = (K8.b) ((sg.a) aVar.f46998d).f46145d.c(w.a(K8.b.class), null, null);
+                                                                        K8.a aVar2 = (K8.a) ((ug.a) aVar.f47156d).f47605d.c(w.a(K8.a.class), null, null);
                                                                         b0 b0Var = b0.ScreenLegacy;
-                                                                        s sVar = h.f32575a;
+                                                                        s sVar = h.f36221a;
                                                                         g0 g0Var = new g0(terminalActivity.T(), 62);
                                                                         try {
-                                                                            s sVar2 = h.f32575a;
+                                                                            s sVar2 = h.f36221a;
                                                                             sVar2.getClass();
                                                                             string = sVar2.d(g0.Companion.serializer(), g0Var);
                                                                             break;
                                                                         } catch (IllegalArgumentException unused) {
-                                                                            string = a.d0(g0Var).toString();
+                                                                            string = c.T(g0Var).toString();
                                                                         } catch (Exception e5) {
                                                                             String strB = w.a(g0.class).b();
                                                                             if (strB == null) {
                                                                                 strB = "";
                                                                             }
-                                                                            p257rb.a.c("JsonIO", strB, e5);
-                                                                            p pVar2 = p010aa.b.f17322a;
+                                                                            a.c("JsonIO", strB, e5);
+                                                                            q qVar2 = p042ca.c.f21783a;
                                                                             str = "";
                                                                         }
                                                                         str = string;
-                                                                        K8.b.j(bVar, b0Var, str, c0.f15770b, c0.f15774f, 16);
+                                                                        K8.a.j(aVar2, b0Var, str, c0.f17057b, c0.f17061f, 16);
                                                                         SensorsDataAutoTrackHelper.trackViewOnClick(view);
                                                                         return;
                                                                     default:
-                                                                        int i17 = TerminalActivity.f29109N0;
+                                                                        int i17 = TerminalActivity.f28322N0;
                                                                         k.b(view);
                                                                         float f10 = terminalActivity.getResources().getDisplayMetrics().density;
                                                                         View viewInflate2 = terminalActivity.getLayoutInflater().inflate(R.layout.du, (ViewGroup) null);
@@ -537,570 +685,425 @@ public final class TerminalActivity extends BlinkActivity implements d {
                                                                         popupWindow.setOutsideTouchable(true);
                                                                         popupWindow.setElevation(6.0f * f10);
                                                                         popupWindow.setBackgroundDrawable(new ColorDrawable(0));
-                                                                        viewInflate2.findViewById(R.id.kill_item).setOnClickListener(new ViewOnClickListenerC0349c(1, popupWindow, terminalActivity));
+                                                                        viewInflate2.findViewById(R.id.kill_item).setOnClickListener(new ViewOnClickListenerC0379c(1, popupWindow, terminalActivity));
                                                                         popupWindow.showAsDropDown(view, -((int) (142 * f10)), 0);
                                                                         SensorsDataAutoTrackHelper.trackViewOnClick(view);
                                                                         return;
                                                                 }
                                                             }
                                                         });
-                                                        C0657c c0657c5 = this.f29114M;
-                                                        if (c0657c5 == null) {
+                                                        C0643c c0643c7 = this.f28327M;
+                                                        if (c0643c7 == null) {
                                                             k.k("binding");
                                                             throw null;
                                                         }
-                                                        c0657c5.f10399c.setOnClickListener(new View.OnClickListener(this) { // from class: t9.Q
+                                                        c0643c7.f10482h.setText(X());
+                                                        C0643c c0643c8 = this.f28327M;
+                                                        if (c0643c8 == null) {
+                                                            k.k("binding");
+                                                            throw null;
+                                                        }
+                                                        c0643c8.f10483i.setContent(new N0.e(-849191838, new Pe.f(this) { // from class: u9.Q
 
                                                             /* JADX INFO: renamed from: b, reason: collision with root package name */
-                                                            public final /* synthetic */ TerminalActivity f46457b;
+                                                            public final /* synthetic */ TerminalActivity f47205b;
 
                                                             {
-                                                                this.f46457b = this;
+                                                                this.f47205b = this;
                                                             }
 
-                                                            @Override // android.view.View.OnClickListener
-                                                            public final void onClick(View view) {
-                                                                String str;
-                                                                String string;
-                                                                int i14 = i12;
-                                                                TerminalActivity terminalActivity = this.f46457b;
+                                                            @Override // Pe.f
+                                                            public final Object invoke(Object obj, Object obj2) {
+                                                                TerminalActivity terminalActivity;
+                                                                p155kc.f fVarL;
+                                                                int i14 = i7;
+                                                                Ae.C c10 = Ae.C.f1672a;
+                                                                F0.W w4 = C0487m.f6177a;
                                                                 switch (i14) {
                                                                     case 0:
-                                                                        int i15 = TerminalActivity.f29109N0;
-                                                                        terminalActivity.finish();
-                                                                        SensorsDataAutoTrackHelper.trackViewOnClick(view);
-                                                                        return;
-                                                                    case 1:
-                                                                        int i16 = TerminalActivity.f29109N0;
-                                                                        p295u8.a aVar = jg.a.f39813b;
-                                                                        if (aVar == null) {
-                                                                            throw new IllegalStateException("KoinApplication has not been started");
-                                                                        }
-                                                                        K8.b bVar = (K8.b) ((sg.a) aVar.f46998d).f46145d.c(w.a(K8.b.class), null, null);
-                                                                        b0 b0Var = b0.ScreenLegacy;
-                                                                        s sVar = h.f32575a;
-                                                                        g0 g0Var = new g0(terminalActivity.T(), 62);
-                                                                        try {
-                                                                            s sVar2 = h.f32575a;
-                                                                            sVar2.getClass();
-                                                                            string = sVar2.d(g0.Companion.serializer(), g0Var);
-                                                                            break;
-                                                                        } catch (IllegalArgumentException unused) {
-                                                                            string = a.d0(g0Var).toString();
-                                                                        } catch (Exception e5) {
-                                                                            String strB = w.a(g0.class).b();
-                                                                            if (strB == null) {
-                                                                                strB = "";
-                                                                            }
-                                                                            p257rb.a.c("JsonIO", strB, e5);
-                                                                            p pVar2 = p010aa.b.f17322a;
-                                                                            str = "";
-                                                                        }
-                                                                        str = string;
-                                                                        K8.b.j(bVar, b0Var, str, c0.f15770b, c0.f15774f, 16);
-                                                                        SensorsDataAutoTrackHelper.trackViewOnClick(view);
-                                                                        return;
-                                                                    default:
-                                                                        int i17 = TerminalActivity.f29109N0;
-                                                                        k.b(view);
-                                                                        float f10 = terminalActivity.getResources().getDisplayMetrics().density;
-                                                                        View viewInflate2 = terminalActivity.getLayoutInflater().inflate(R.layout.du, (ViewGroup) null);
-                                                                        PopupWindow popupWindow = new PopupWindow(viewInflate2, (int) (172 * f10), (int) (40 * f10), false);
-                                                                        popupWindow.setOutsideTouchable(true);
-                                                                        popupWindow.setElevation(6.0f * f10);
-                                                                        popupWindow.setBackgroundDrawable(new ColorDrawable(0));
-                                                                        viewInflate2.findViewById(R.id.kill_item).setOnClickListener(new ViewOnClickListenerC0349c(1, popupWindow, terminalActivity));
-                                                                        popupWindow.showAsDropDown(view, -((int) (142 * f10)), 0);
-                                                                        SensorsDataAutoTrackHelper.trackViewOnClick(view);
-                                                                        return;
-                                                                }
-                                                            }
-                                                        });
-                                                        C0657c c0657c6 = this.f29114M;
-                                                        if (c0657c6 == null) {
-                                                            k.k("binding");
-                                                            throw null;
-                                                        }
-                                                        final int i14 = 2;
-                                                        c0657c6.f10403g.setOnClickListener(new View.OnClickListener(this) { // from class: t9.Q
-
-                                                            /* JADX INFO: renamed from: b, reason: collision with root package name */
-                                                            public final /* synthetic */ TerminalActivity f46457b;
-
-                                                            {
-                                                                this.f46457b = this;
-                                                            }
-
-                                                            @Override // android.view.View.OnClickListener
-                                                            public final void onClick(View view) {
-                                                                String str;
-                                                                String string;
-                                                                int i15 = i14;
-                                                                TerminalActivity terminalActivity = this.f46457b;
-                                                                switch (i15) {
-                                                                    case 0:
-                                                                        int i16 = TerminalActivity.f29109N0;
-                                                                        terminalActivity.finish();
-                                                                        SensorsDataAutoTrackHelper.trackViewOnClick(view);
-                                                                        return;
-                                                                    case 1:
-                                                                        int i17 = TerminalActivity.f29109N0;
-                                                                        p295u8.a aVar = jg.a.f39813b;
-                                                                        if (aVar == null) {
-                                                                            throw new IllegalStateException("KoinApplication has not been started");
-                                                                        }
-                                                                        K8.b bVar = (K8.b) ((sg.a) aVar.f46998d).f46145d.c(w.a(K8.b.class), null, null);
-                                                                        b0 b0Var = b0.ScreenLegacy;
-                                                                        s sVar = h.f32575a;
-                                                                        g0 g0Var = new g0(terminalActivity.T(), 62);
-                                                                        try {
-                                                                            s sVar2 = h.f32575a;
-                                                                            sVar2.getClass();
-                                                                            string = sVar2.d(g0.Companion.serializer(), g0Var);
-                                                                            break;
-                                                                        } catch (IllegalArgumentException unused) {
-                                                                            string = a.d0(g0Var).toString();
-                                                                        } catch (Exception e5) {
-                                                                            String strB = w.a(g0.class).b();
-                                                                            if (strB == null) {
-                                                                                strB = "";
-                                                                            }
-                                                                            p257rb.a.c("JsonIO", strB, e5);
-                                                                            p pVar2 = p010aa.b.f17322a;
-                                                                            str = "";
-                                                                        }
-                                                                        str = string;
-                                                                        K8.b.j(bVar, b0Var, str, c0.f15770b, c0.f15774f, 16);
-                                                                        SensorsDataAutoTrackHelper.trackViewOnClick(view);
-                                                                        return;
-                                                                    default:
-                                                                        int i18 = TerminalActivity.f29109N0;
-                                                                        k.b(view);
-                                                                        float f10 = terminalActivity.getResources().getDisplayMetrics().density;
-                                                                        View viewInflate2 = terminalActivity.getLayoutInflater().inflate(R.layout.du, (ViewGroup) null);
-                                                                        PopupWindow popupWindow = new PopupWindow(viewInflate2, (int) (172 * f10), (int) (40 * f10), false);
-                                                                        popupWindow.setOutsideTouchable(true);
-                                                                        popupWindow.setElevation(6.0f * f10);
-                                                                        popupWindow.setBackgroundDrawable(new ColorDrawable(0));
-                                                                        viewInflate2.findViewById(R.id.kill_item).setOnClickListener(new ViewOnClickListenerC0349c(1, popupWindow, terminalActivity));
-                                                                        popupWindow.showAsDropDown(view, -((int) (142 * f10)), 0);
-                                                                        SensorsDataAutoTrackHelper.trackViewOnClick(view);
-                                                                        return;
-                                                                }
-                                                            }
-                                                        });
-                                                        C0657c c0657c7 = this.f29114M;
-                                                        if (c0657c7 == null) {
-                                                            k.k("binding");
-                                                            throw null;
-                                                        }
-                                                        c0657c7.f10404h.setText(X());
-                                                        C0657c c0657c8 = this.f29114M;
-                                                        if (c0657c8 == null) {
-                                                            k.k("binding");
-                                                            throw null;
-                                                        }
-                                                        c0657c8.f10405i.setContent(new N0.e(-849191838, new Ne.f(this) { // from class: t9.P
-
-                                                            /* JADX INFO: renamed from: b, reason: collision with root package name */
-                                                            public final /* synthetic */ TerminalActivity f46455b;
-
-                                                            {
-                                                                this.f46455b = this;
-                                                            }
-
-                                                            @Override // Ne.f
-                                                            public final Object invoke(Object obj, Object obj2) {
-                                                                TerminalActivity terminalActivity;
-                                                                f fVarM;
-                                                                int i15 = i10;
-                                                                A a10 = A.f48718a;
-                                                                W w4 = C0449m.f5495a;
-                                                                switch (i15) {
-                                                                    case 0:
-                                                                        C0457q c0457q = (C0457q) obj;
+                                                                        C0495q c0495q = (C0495q) obj;
                                                                         int iIntValue = ((Integer) obj2).intValue();
-                                                                        int i16 = TerminalActivity.f29109N0;
-                                                                        if (!c0457q.P(iIntValue & 1, (iIntValue & 3) != 2)) {
-                                                                            c0457q.S();
+                                                                        int i15 = TerminalActivity.f28322N0;
+                                                                        if (!c0495q.P(iIntValue & 1, (iIntValue & 3) != 2)) {
+                                                                            c0495q.S();
                                                                         } else {
-                                                                            TerminalActivity terminalActivity2 = this.f46455b;
-                                                                            boolean zH = c0457q.h(terminalActivity2);
-                                                                            Object objM = c0457q.M();
+                                                                            TerminalActivity terminalActivity2 = this.f47205b;
+                                                                            boolean zH = c0495q.h(terminalActivity2);
+                                                                            Object objM = c0495q.M();
                                                                             if (zH || objM == w4) {
-                                                                                objM = new z2(1, terminalActivity2, TerminalActivity.class, "dispatchShortcutKey", "dispatchShortcutKey(Lcom/remote/app/ui/widget/TerminalShortcutKey;)V", 0, 0, 6);
-                                                                                c0457q.i0(objM);
+                                                                                objM = new y2(1, terminalActivity2, TerminalActivity.class, "dispatchShortcutKey", "dispatchShortcutKey(Lcom/remote/app/ui/widget/TerminalShortcutKey;)V", 0, 0, 2);
+                                                                                c0495q.i0(objM);
                                                                             }
-                                                                            Ne.d dVar2 = (Ne.d) ((i) objM);
-                                                                            boolean zH2 = c0457q.h(terminalActivity2);
-                                                                            Object objM2 = c0457q.M();
+                                                                            Pe.d dVar = (Pe.d) ((Qe.i) objM);
+                                                                            boolean zH2 = c0495q.h(terminalActivity2);
+                                                                            Object objM2 = c0495q.M();
                                                                             if (zH2 || objM2 == w4) {
-                                                                                objM2 = new w2(0, terminalActivity2, TerminalActivity.class, "enterInputMode", "enterInputMode()V", 0, 0, 18);
-                                                                                c0457q.i0(objM2);
+                                                                                objM2 = new v2(0, terminalActivity2, TerminalActivity.class, "enterInputMode", "enterInputMode()V", 0, 0, 18);
+                                                                                c0495q.i0(objM2);
                                                                             }
-                                                                            Ne.a aVar = (Ne.a) ((i) objM2);
-                                                                            boolean zH3 = c0457q.h(terminalActivity2);
-                                                                            Object objM3 = c0457q.M();
+                                                                            Pe.a aVar = (Pe.a) ((Qe.i) objM2);
+                                                                            boolean zH3 = c0495q.h(terminalActivity2);
+                                                                            Object objM3 = c0495q.M();
                                                                             if (zH3 || objM3 == w4) {
-                                                                                objM3 = new w2(0, terminalActivity2, TerminalActivity.class, "switchKeyboard", "switchKeyboard()V", 0, 0, 19);
-                                                                                c0457q.i0(objM3);
+                                                                                objM3 = new v2(0, terminalActivity2, TerminalActivity.class, "switchKeyboard", "switchKeyboard()V", 0, 0, 19);
+                                                                                c0495q.i0(objM3);
                                                                             }
-                                                                            Ne.a aVar2 = (Ne.a) ((i) objM3);
-                                                                            boolean zH4 = c0457q.h(terminalActivity2);
-                                                                            Object objM4 = c0457q.M();
+                                                                            Pe.a aVar2 = (Pe.a) ((Qe.i) objM3);
+                                                                            boolean zH4 = c0495q.h(terminalActivity2);
+                                                                            Object objM4 = c0495q.M();
                                                                             if (zH4 || objM4 == w4) {
                                                                                 terminalActivity = terminalActivity2;
-                                                                                objM4 = new w2(0, terminalActivity, TerminalActivity.class, "toggleKeyboard", "toggleKeyboard()V", 0, 0, 20);
-                                                                                c0457q.i0(objM4);
+                                                                                objM4 = new v2(0, terminalActivity, TerminalActivity.class, "toggleKeyboard", "toggleKeyboard()V", 0, 0, 20);
+                                                                                c0495q.i0(objM4);
                                                                             } else {
                                                                                 terminalActivity = terminalActivity2;
                                                                             }
-                                                                            S9.i.c(dVar2, aVar, aVar2, (Ne.a) ((i) objM4), terminalActivity.V() != T.f46463a, null, c0457q, 0);
+                                                                            U9.i.c(dVar, aVar, aVar2, (Pe.a) ((Qe.i) objM4), terminalActivity.V() != U.f47213a, null, c0495q, 0);
                                                                         }
                                                                         break;
                                                                     case 1:
-                                                                        C0457q c0457q2 = (C0457q) obj;
+                                                                        C0495q c0495q2 = (C0495q) obj;
                                                                         int iIntValue2 = ((Integer) obj2).intValue();
-                                                                        int i17 = TerminalActivity.f29109N0;
-                                                                        if (!c0457q2.P(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
-                                                                            c0457q2.S();
+                                                                        int i16 = TerminalActivity.f28322N0;
+                                                                        if (!c0495q2.P(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                                                                            c0495q2.S();
                                                                         } else {
-                                                                            TerminalActivity terminalActivity3 = this.f46455b;
-                                                                            boolean zH5 = c0457q2.h(terminalActivity3);
-                                                                            Object objM5 = c0457q2.M();
+                                                                            TerminalActivity terminalActivity3 = this.f47205b;
+                                                                            boolean zH5 = c0495q2.h(terminalActivity3);
+                                                                            Object objM5 = c0495q2.M();
                                                                             if (zH5 || objM5 == w4) {
-                                                                                z2 z2Var = new z2(1, terminalActivity3, TerminalActivity.class, "sendInputText", "sendInputText(Ljava/lang/String;)V", 0, 0, 7);
-                                                                                c0457q2.i0(z2Var);
-                                                                                objM5 = z2Var;
+                                                                                y2 y2Var = new y2(1, terminalActivity3, TerminalActivity.class, "sendInputText", "sendInputText(Ljava/lang/String;)V", 0, 0, 3);
+                                                                                c0495q2.i0(y2Var);
+                                                                                objM5 = y2Var;
                                                                             }
-                                                                            Ne.d dVar3 = (Ne.d) ((i) objM5);
-                                                                            boolean zH6 = c0457q2.h(terminalActivity3);
-                                                                            Object objM6 = c0457q2.M();
+                                                                            Pe.d dVar2 = (Pe.d) ((Qe.i) objM5);
+                                                                            boolean zH6 = c0495q2.h(terminalActivity3);
+                                                                            Object objM6 = c0495q2.M();
                                                                             if (zH6 || objM6 == w4) {
-                                                                                w2 w2Var = new w2(0, terminalActivity3, TerminalActivity.class, "exitInputMode", "exitInputMode()V", 0, 0, 21);
-                                                                                c0457q2.i0(w2Var);
-                                                                                objM6 = w2Var;
+                                                                                v2 v2Var = new v2(0, terminalActivity3, TerminalActivity.class, "exitInputMode", "exitInputMode()V", 0, 0, 21);
+                                                                                c0495q2.i0(v2Var);
+                                                                                objM6 = v2Var;
                                                                             }
-                                                                            Qe.b.b(dVar3, (Ne.a) ((i) objM6), null, null, terminalActivity3.U(), c0457q2, 0);
+                                                                            u.m(dVar2, (Pe.a) ((Qe.i) objM6), null, null, terminalActivity3.U(), c0495q2, 0);
                                                                         }
                                                                         break;
                                                                     default:
-                                                                        C0457q c0457q3 = (C0457q) obj;
+                                                                        C0495q c0495q3 = (C0495q) obj;
                                                                         int iIntValue3 = ((Integer) obj2).intValue();
-                                                                        int i18 = TerminalActivity.f29109N0;
-                                                                        if (!c0457q3.P(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
-                                                                            c0457q3.S();
+                                                                        int i17 = TerminalActivity.f28322N0;
+                                                                        if (!c0495q3.P(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                                                                            c0495q3.S();
                                                                         } else {
-                                                                            TerminalActivity terminalActivity4 = this.f46455b;
-                                                                            boolean zH7 = c0457q3.h(terminalActivity4);
-                                                                            Object objM7 = c0457q3.M();
+                                                                            TerminalActivity terminalActivity4 = this.f47205b;
+                                                                            boolean zH7 = c0495q3.h(terminalActivity4);
+                                                                            Object objM7 = c0495q3.M();
                                                                             if (zH7 || objM7 == w4) {
-                                                                                z2 z2Var2 = new z2(1, terminalActivity4, TerminalActivity.class, "dispatchTerminalKeyEvent", "dispatchTerminalKeyEvent(Lcom/remote/virtual_key/model/FullKeyboardItem;)V", 0, 0, 8);
-                                                                                c0457q3.i0(z2Var2);
-                                                                                objM7 = z2Var2;
+                                                                                y2 y2Var2 = new y2(1, terminalActivity4, TerminalActivity.class, "dispatchTerminalKeyEvent", "dispatchTerminalKeyEvent(Lcom/remote/virtual_key/model/FullKeyboardItem;)V", 0, 0, 4);
+                                                                                c0495q3.i0(y2Var2);
+                                                                                objM7 = y2Var2;
                                                                             }
-                                                                            Ne.d dVar4 = (Ne.d) ((i) objM7);
-                                                                            boolean zH8 = c0457q3.h(terminalActivity4);
-                                                                            Object objM8 = c0457q3.M();
+                                                                            Pe.d dVar3 = (Pe.d) ((Qe.i) objM7);
+                                                                            boolean zH8 = c0495q3.h(terminalActivity4);
+                                                                            Object objM8 = c0495q3.M();
                                                                             if (zH8 || objM8 == w4) {
-                                                                                z2 z2Var3 = new z2(1, terminalActivity4, TerminalActivity.class, "onModifierChanged", "onModifierChanged(Ljava/util/Set;)V", 0, 0, 9);
-                                                                                c0457q3.i0(z2Var3);
-                                                                                objM8 = z2Var3;
+                                                                                y2 y2Var3 = new y2(1, terminalActivity4, TerminalActivity.class, "onModifierChanged", "onModifierChanged(Ljava/util/Set;)V", 0, 0, 5);
+                                                                                c0495q3.i0(y2Var3);
+                                                                                objM8 = y2Var3;
                                                                             }
-                                                                            Ne.d dVar5 = (Ne.d) ((i) objM8);
-                                                                            p299uc.p pVarW = terminalActivity4.W();
-                                                                            S9.f.c(dVar4, dVar5, (pVarW == null || (fVarM = pVarW.m()) == null || !fVarM.d()) ? false : true, null, c0457q3, 0);
+                                                                            Pe.d dVar4 = (Pe.d) ((Qe.i) objM8);
+                                                                            n nVarW = terminalActivity4.W();
+                                                                            U9.f.c(dVar3, dVar4, (nVarW == null || (fVarL = nVarW.l()) == null || !fVarL.d()) ? false : true, null, c0495q3, 0);
                                                                         }
                                                                         break;
                                                                 }
-                                                                return a10;
+                                                                return c10;
                                                             }
                                                         }, true));
-                                                        C0657c c0657c9 = this.f29114M;
-                                                        if (c0657c9 == null) {
+                                                        C0643c c0643c9 = this.f28327M;
+                                                        if (c0643c9 == null) {
                                                             k.k("binding");
                                                             throw null;
                                                         }
-                                                        c0657c9.f10400d.setContent(new N0.e(-1696441959, new Ne.f(this) { // from class: t9.P
+                                                        c0643c9.f10478d.setContent(new N0.e(-1696441959, new Pe.f(this) { // from class: u9.Q
 
                                                             /* JADX INFO: renamed from: b, reason: collision with root package name */
-                                                            public final /* synthetic */ TerminalActivity f46455b;
+                                                            public final /* synthetic */ TerminalActivity f47205b;
 
                                                             {
-                                                                this.f46455b = this;
+                                                                this.f47205b = this;
                                                             }
 
-                                                            @Override // Ne.f
+                                                            @Override // Pe.f
                                                             public final Object invoke(Object obj, Object obj2) {
                                                                 TerminalActivity terminalActivity;
-                                                                f fVarM;
-                                                                int i15 = i12;
-                                                                A a10 = A.f48718a;
-                                                                W w4 = C0449m.f5495a;
-                                                                switch (i15) {
+                                                                p155kc.f fVarL;
+                                                                int i14 = i11;
+                                                                Ae.C c10 = Ae.C.f1672a;
+                                                                F0.W w4 = C0487m.f6177a;
+                                                                switch (i14) {
                                                                     case 0:
-                                                                        C0457q c0457q = (C0457q) obj;
+                                                                        C0495q c0495q = (C0495q) obj;
                                                                         int iIntValue = ((Integer) obj2).intValue();
-                                                                        int i16 = TerminalActivity.f29109N0;
-                                                                        if (!c0457q.P(iIntValue & 1, (iIntValue & 3) != 2)) {
-                                                                            c0457q.S();
+                                                                        int i15 = TerminalActivity.f28322N0;
+                                                                        if (!c0495q.P(iIntValue & 1, (iIntValue & 3) != 2)) {
+                                                                            c0495q.S();
                                                                         } else {
-                                                                            TerminalActivity terminalActivity2 = this.f46455b;
-                                                                            boolean zH = c0457q.h(terminalActivity2);
-                                                                            Object objM = c0457q.M();
+                                                                            TerminalActivity terminalActivity2 = this.f47205b;
+                                                                            boolean zH = c0495q.h(terminalActivity2);
+                                                                            Object objM = c0495q.M();
                                                                             if (zH || objM == w4) {
-                                                                                objM = new z2(1, terminalActivity2, TerminalActivity.class, "dispatchShortcutKey", "dispatchShortcutKey(Lcom/remote/app/ui/widget/TerminalShortcutKey;)V", 0, 0, 6);
-                                                                                c0457q.i0(objM);
+                                                                                objM = new y2(1, terminalActivity2, TerminalActivity.class, "dispatchShortcutKey", "dispatchShortcutKey(Lcom/remote/app/ui/widget/TerminalShortcutKey;)V", 0, 0, 2);
+                                                                                c0495q.i0(objM);
                                                                             }
-                                                                            Ne.d dVar2 = (Ne.d) ((i) objM);
-                                                                            boolean zH2 = c0457q.h(terminalActivity2);
-                                                                            Object objM2 = c0457q.M();
+                                                                            Pe.d dVar = (Pe.d) ((Qe.i) objM);
+                                                                            boolean zH2 = c0495q.h(terminalActivity2);
+                                                                            Object objM2 = c0495q.M();
                                                                             if (zH2 || objM2 == w4) {
-                                                                                objM2 = new w2(0, terminalActivity2, TerminalActivity.class, "enterInputMode", "enterInputMode()V", 0, 0, 18);
-                                                                                c0457q.i0(objM2);
+                                                                                objM2 = new v2(0, terminalActivity2, TerminalActivity.class, "enterInputMode", "enterInputMode()V", 0, 0, 18);
+                                                                                c0495q.i0(objM2);
                                                                             }
-                                                                            Ne.a aVar = (Ne.a) ((i) objM2);
-                                                                            boolean zH3 = c0457q.h(terminalActivity2);
-                                                                            Object objM3 = c0457q.M();
+                                                                            Pe.a aVar = (Pe.a) ((Qe.i) objM2);
+                                                                            boolean zH3 = c0495q.h(terminalActivity2);
+                                                                            Object objM3 = c0495q.M();
                                                                             if (zH3 || objM3 == w4) {
-                                                                                objM3 = new w2(0, terminalActivity2, TerminalActivity.class, "switchKeyboard", "switchKeyboard()V", 0, 0, 19);
-                                                                                c0457q.i0(objM3);
+                                                                                objM3 = new v2(0, terminalActivity2, TerminalActivity.class, "switchKeyboard", "switchKeyboard()V", 0, 0, 19);
+                                                                                c0495q.i0(objM3);
                                                                             }
-                                                                            Ne.a aVar2 = (Ne.a) ((i) objM3);
-                                                                            boolean zH4 = c0457q.h(terminalActivity2);
-                                                                            Object objM4 = c0457q.M();
+                                                                            Pe.a aVar2 = (Pe.a) ((Qe.i) objM3);
+                                                                            boolean zH4 = c0495q.h(terminalActivity2);
+                                                                            Object objM4 = c0495q.M();
                                                                             if (zH4 || objM4 == w4) {
                                                                                 terminalActivity = terminalActivity2;
-                                                                                objM4 = new w2(0, terminalActivity, TerminalActivity.class, "toggleKeyboard", "toggleKeyboard()V", 0, 0, 20);
-                                                                                c0457q.i0(objM4);
+                                                                                objM4 = new v2(0, terminalActivity, TerminalActivity.class, "toggleKeyboard", "toggleKeyboard()V", 0, 0, 20);
+                                                                                c0495q.i0(objM4);
                                                                             } else {
                                                                                 terminalActivity = terminalActivity2;
                                                                             }
-                                                                            S9.i.c(dVar2, aVar, aVar2, (Ne.a) ((i) objM4), terminalActivity.V() != T.f46463a, null, c0457q, 0);
+                                                                            U9.i.c(dVar, aVar, aVar2, (Pe.a) ((Qe.i) objM4), terminalActivity.V() != U.f47213a, null, c0495q, 0);
                                                                         }
                                                                         break;
                                                                     case 1:
-                                                                        C0457q c0457q2 = (C0457q) obj;
+                                                                        C0495q c0495q2 = (C0495q) obj;
                                                                         int iIntValue2 = ((Integer) obj2).intValue();
-                                                                        int i17 = TerminalActivity.f29109N0;
-                                                                        if (!c0457q2.P(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
-                                                                            c0457q2.S();
+                                                                        int i16 = TerminalActivity.f28322N0;
+                                                                        if (!c0495q2.P(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                                                                            c0495q2.S();
                                                                         } else {
-                                                                            TerminalActivity terminalActivity3 = this.f46455b;
-                                                                            boolean zH5 = c0457q2.h(terminalActivity3);
-                                                                            Object objM5 = c0457q2.M();
+                                                                            TerminalActivity terminalActivity3 = this.f47205b;
+                                                                            boolean zH5 = c0495q2.h(terminalActivity3);
+                                                                            Object objM5 = c0495q2.M();
                                                                             if (zH5 || objM5 == w4) {
-                                                                                z2 z2Var = new z2(1, terminalActivity3, TerminalActivity.class, "sendInputText", "sendInputText(Ljava/lang/String;)V", 0, 0, 7);
-                                                                                c0457q2.i0(z2Var);
-                                                                                objM5 = z2Var;
+                                                                                y2 y2Var = new y2(1, terminalActivity3, TerminalActivity.class, "sendInputText", "sendInputText(Ljava/lang/String;)V", 0, 0, 3);
+                                                                                c0495q2.i0(y2Var);
+                                                                                objM5 = y2Var;
                                                                             }
-                                                                            Ne.d dVar3 = (Ne.d) ((i) objM5);
-                                                                            boolean zH6 = c0457q2.h(terminalActivity3);
-                                                                            Object objM6 = c0457q2.M();
+                                                                            Pe.d dVar2 = (Pe.d) ((Qe.i) objM5);
+                                                                            boolean zH6 = c0495q2.h(terminalActivity3);
+                                                                            Object objM6 = c0495q2.M();
                                                                             if (zH6 || objM6 == w4) {
-                                                                                w2 w2Var = new w2(0, terminalActivity3, TerminalActivity.class, "exitInputMode", "exitInputMode()V", 0, 0, 21);
-                                                                                c0457q2.i0(w2Var);
-                                                                                objM6 = w2Var;
+                                                                                v2 v2Var = new v2(0, terminalActivity3, TerminalActivity.class, "exitInputMode", "exitInputMode()V", 0, 0, 21);
+                                                                                c0495q2.i0(v2Var);
+                                                                                objM6 = v2Var;
                                                                             }
-                                                                            Qe.b.b(dVar3, (Ne.a) ((i) objM6), null, null, terminalActivity3.U(), c0457q2, 0);
+                                                                            u.m(dVar2, (Pe.a) ((Qe.i) objM6), null, null, terminalActivity3.U(), c0495q2, 0);
                                                                         }
                                                                         break;
                                                                     default:
-                                                                        C0457q c0457q3 = (C0457q) obj;
+                                                                        C0495q c0495q3 = (C0495q) obj;
                                                                         int iIntValue3 = ((Integer) obj2).intValue();
-                                                                        int i18 = TerminalActivity.f29109N0;
-                                                                        if (!c0457q3.P(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
-                                                                            c0457q3.S();
+                                                                        int i17 = TerminalActivity.f28322N0;
+                                                                        if (!c0495q3.P(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                                                                            c0495q3.S();
                                                                         } else {
-                                                                            TerminalActivity terminalActivity4 = this.f46455b;
-                                                                            boolean zH7 = c0457q3.h(terminalActivity4);
-                                                                            Object objM7 = c0457q3.M();
+                                                                            TerminalActivity terminalActivity4 = this.f47205b;
+                                                                            boolean zH7 = c0495q3.h(terminalActivity4);
+                                                                            Object objM7 = c0495q3.M();
                                                                             if (zH7 || objM7 == w4) {
-                                                                                z2 z2Var2 = new z2(1, terminalActivity4, TerminalActivity.class, "dispatchTerminalKeyEvent", "dispatchTerminalKeyEvent(Lcom/remote/virtual_key/model/FullKeyboardItem;)V", 0, 0, 8);
-                                                                                c0457q3.i0(z2Var2);
-                                                                                objM7 = z2Var2;
+                                                                                y2 y2Var2 = new y2(1, terminalActivity4, TerminalActivity.class, "dispatchTerminalKeyEvent", "dispatchTerminalKeyEvent(Lcom/remote/virtual_key/model/FullKeyboardItem;)V", 0, 0, 4);
+                                                                                c0495q3.i0(y2Var2);
+                                                                                objM7 = y2Var2;
                                                                             }
-                                                                            Ne.d dVar4 = (Ne.d) ((i) objM7);
-                                                                            boolean zH8 = c0457q3.h(terminalActivity4);
-                                                                            Object objM8 = c0457q3.M();
+                                                                            Pe.d dVar3 = (Pe.d) ((Qe.i) objM7);
+                                                                            boolean zH8 = c0495q3.h(terminalActivity4);
+                                                                            Object objM8 = c0495q3.M();
                                                                             if (zH8 || objM8 == w4) {
-                                                                                z2 z2Var3 = new z2(1, terminalActivity4, TerminalActivity.class, "onModifierChanged", "onModifierChanged(Ljava/util/Set;)V", 0, 0, 9);
-                                                                                c0457q3.i0(z2Var3);
-                                                                                objM8 = z2Var3;
+                                                                                y2 y2Var3 = new y2(1, terminalActivity4, TerminalActivity.class, "onModifierChanged", "onModifierChanged(Ljava/util/Set;)V", 0, 0, 5);
+                                                                                c0495q3.i0(y2Var3);
+                                                                                objM8 = y2Var3;
                                                                             }
-                                                                            Ne.d dVar5 = (Ne.d) ((i) objM8);
-                                                                            p299uc.p pVarW = terminalActivity4.W();
-                                                                            S9.f.c(dVar4, dVar5, (pVarW == null || (fVarM = pVarW.m()) == null || !fVarM.d()) ? false : true, null, c0457q3, 0);
+                                                                            Pe.d dVar4 = (Pe.d) ((Qe.i) objM8);
+                                                                            n nVarW = terminalActivity4.W();
+                                                                            U9.f.c(dVar3, dVar4, (nVarW == null || (fVarL = nVarW.l()) == null || !fVarL.d()) ? false : true, null, c0495q3, 0);
                                                                         }
                                                                         break;
                                                                 }
-                                                                return a10;
+                                                                return c10;
                                                             }
                                                         }, true));
-                                                        C0657c c0657c10 = this.f29114M;
-                                                        if (c0657c10 == null) {
+                                                        C0643c c0643c10 = this.f28327M;
+                                                        if (c0643c10 == null) {
                                                             k.k("binding");
                                                             throw null;
                                                         }
-                                                        c0657c10.f10401e.setContent(new N0.e(-565655334, new Ne.f(this) { // from class: t9.P
+                                                        c0643c10.f10479e.setContent(new N0.e(-565655334, new Pe.f(this) { // from class: u9.Q
 
                                                             /* JADX INFO: renamed from: b, reason: collision with root package name */
-                                                            public final /* synthetic */ TerminalActivity f46455b;
+                                                            public final /* synthetic */ TerminalActivity f47205b;
 
                                                             {
-                                                                this.f46455b = this;
+                                                                this.f47205b = this;
                                                             }
 
-                                                            @Override // Ne.f
+                                                            @Override // Pe.f
                                                             public final Object invoke(Object obj, Object obj2) {
                                                                 TerminalActivity terminalActivity;
-                                                                f fVarM;
-                                                                int i15 = i14;
-                                                                A a10 = A.f48718a;
-                                                                W w4 = C0449m.f5495a;
-                                                                switch (i15) {
+                                                                p155kc.f fVarL;
+                                                                int i14 = i13;
+                                                                Ae.C c10 = Ae.C.f1672a;
+                                                                F0.W w4 = C0487m.f6177a;
+                                                                switch (i14) {
                                                                     case 0:
-                                                                        C0457q c0457q = (C0457q) obj;
+                                                                        C0495q c0495q = (C0495q) obj;
                                                                         int iIntValue = ((Integer) obj2).intValue();
-                                                                        int i16 = TerminalActivity.f29109N0;
-                                                                        if (!c0457q.P(iIntValue & 1, (iIntValue & 3) != 2)) {
-                                                                            c0457q.S();
+                                                                        int i15 = TerminalActivity.f28322N0;
+                                                                        if (!c0495q.P(iIntValue & 1, (iIntValue & 3) != 2)) {
+                                                                            c0495q.S();
                                                                         } else {
-                                                                            TerminalActivity terminalActivity2 = this.f46455b;
-                                                                            boolean zH = c0457q.h(terminalActivity2);
-                                                                            Object objM = c0457q.M();
+                                                                            TerminalActivity terminalActivity2 = this.f47205b;
+                                                                            boolean zH = c0495q.h(terminalActivity2);
+                                                                            Object objM = c0495q.M();
                                                                             if (zH || objM == w4) {
-                                                                                objM = new z2(1, terminalActivity2, TerminalActivity.class, "dispatchShortcutKey", "dispatchShortcutKey(Lcom/remote/app/ui/widget/TerminalShortcutKey;)V", 0, 0, 6);
-                                                                                c0457q.i0(objM);
+                                                                                objM = new y2(1, terminalActivity2, TerminalActivity.class, "dispatchShortcutKey", "dispatchShortcutKey(Lcom/remote/app/ui/widget/TerminalShortcutKey;)V", 0, 0, 2);
+                                                                                c0495q.i0(objM);
                                                                             }
-                                                                            Ne.d dVar2 = (Ne.d) ((i) objM);
-                                                                            boolean zH2 = c0457q.h(terminalActivity2);
-                                                                            Object objM2 = c0457q.M();
+                                                                            Pe.d dVar = (Pe.d) ((Qe.i) objM);
+                                                                            boolean zH2 = c0495q.h(terminalActivity2);
+                                                                            Object objM2 = c0495q.M();
                                                                             if (zH2 || objM2 == w4) {
-                                                                                objM2 = new w2(0, terminalActivity2, TerminalActivity.class, "enterInputMode", "enterInputMode()V", 0, 0, 18);
-                                                                                c0457q.i0(objM2);
+                                                                                objM2 = new v2(0, terminalActivity2, TerminalActivity.class, "enterInputMode", "enterInputMode()V", 0, 0, 18);
+                                                                                c0495q.i0(objM2);
                                                                             }
-                                                                            Ne.a aVar = (Ne.a) ((i) objM2);
-                                                                            boolean zH3 = c0457q.h(terminalActivity2);
-                                                                            Object objM3 = c0457q.M();
+                                                                            Pe.a aVar = (Pe.a) ((Qe.i) objM2);
+                                                                            boolean zH3 = c0495q.h(terminalActivity2);
+                                                                            Object objM3 = c0495q.M();
                                                                             if (zH3 || objM3 == w4) {
-                                                                                objM3 = new w2(0, terminalActivity2, TerminalActivity.class, "switchKeyboard", "switchKeyboard()V", 0, 0, 19);
-                                                                                c0457q.i0(objM3);
+                                                                                objM3 = new v2(0, terminalActivity2, TerminalActivity.class, "switchKeyboard", "switchKeyboard()V", 0, 0, 19);
+                                                                                c0495q.i0(objM3);
                                                                             }
-                                                                            Ne.a aVar2 = (Ne.a) ((i) objM3);
-                                                                            boolean zH4 = c0457q.h(terminalActivity2);
-                                                                            Object objM4 = c0457q.M();
+                                                                            Pe.a aVar2 = (Pe.a) ((Qe.i) objM3);
+                                                                            boolean zH4 = c0495q.h(terminalActivity2);
+                                                                            Object objM4 = c0495q.M();
                                                                             if (zH4 || objM4 == w4) {
                                                                                 terminalActivity = terminalActivity2;
-                                                                                objM4 = new w2(0, terminalActivity, TerminalActivity.class, "toggleKeyboard", "toggleKeyboard()V", 0, 0, 20);
-                                                                                c0457q.i0(objM4);
+                                                                                objM4 = new v2(0, terminalActivity, TerminalActivity.class, "toggleKeyboard", "toggleKeyboard()V", 0, 0, 20);
+                                                                                c0495q.i0(objM4);
                                                                             } else {
                                                                                 terminalActivity = terminalActivity2;
                                                                             }
-                                                                            S9.i.c(dVar2, aVar, aVar2, (Ne.a) ((i) objM4), terminalActivity.V() != T.f46463a, null, c0457q, 0);
+                                                                            U9.i.c(dVar, aVar, aVar2, (Pe.a) ((Qe.i) objM4), terminalActivity.V() != U.f47213a, null, c0495q, 0);
                                                                         }
                                                                         break;
                                                                     case 1:
-                                                                        C0457q c0457q2 = (C0457q) obj;
+                                                                        C0495q c0495q2 = (C0495q) obj;
                                                                         int iIntValue2 = ((Integer) obj2).intValue();
-                                                                        int i17 = TerminalActivity.f29109N0;
-                                                                        if (!c0457q2.P(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
-                                                                            c0457q2.S();
+                                                                        int i16 = TerminalActivity.f28322N0;
+                                                                        if (!c0495q2.P(iIntValue2 & 1, (iIntValue2 & 3) != 2)) {
+                                                                            c0495q2.S();
                                                                         } else {
-                                                                            TerminalActivity terminalActivity3 = this.f46455b;
-                                                                            boolean zH5 = c0457q2.h(terminalActivity3);
-                                                                            Object objM5 = c0457q2.M();
+                                                                            TerminalActivity terminalActivity3 = this.f47205b;
+                                                                            boolean zH5 = c0495q2.h(terminalActivity3);
+                                                                            Object objM5 = c0495q2.M();
                                                                             if (zH5 || objM5 == w4) {
-                                                                                z2 z2Var = new z2(1, terminalActivity3, TerminalActivity.class, "sendInputText", "sendInputText(Ljava/lang/String;)V", 0, 0, 7);
-                                                                                c0457q2.i0(z2Var);
-                                                                                objM5 = z2Var;
+                                                                                y2 y2Var = new y2(1, terminalActivity3, TerminalActivity.class, "sendInputText", "sendInputText(Ljava/lang/String;)V", 0, 0, 3);
+                                                                                c0495q2.i0(y2Var);
+                                                                                objM5 = y2Var;
                                                                             }
-                                                                            Ne.d dVar3 = (Ne.d) ((i) objM5);
-                                                                            boolean zH6 = c0457q2.h(terminalActivity3);
-                                                                            Object objM6 = c0457q2.M();
+                                                                            Pe.d dVar2 = (Pe.d) ((Qe.i) objM5);
+                                                                            boolean zH6 = c0495q2.h(terminalActivity3);
+                                                                            Object objM6 = c0495q2.M();
                                                                             if (zH6 || objM6 == w4) {
-                                                                                w2 w2Var = new w2(0, terminalActivity3, TerminalActivity.class, "exitInputMode", "exitInputMode()V", 0, 0, 21);
-                                                                                c0457q2.i0(w2Var);
-                                                                                objM6 = w2Var;
+                                                                                v2 v2Var = new v2(0, terminalActivity3, TerminalActivity.class, "exitInputMode", "exitInputMode()V", 0, 0, 21);
+                                                                                c0495q2.i0(v2Var);
+                                                                                objM6 = v2Var;
                                                                             }
-                                                                            Qe.b.b(dVar3, (Ne.a) ((i) objM6), null, null, terminalActivity3.U(), c0457q2, 0);
+                                                                            u.m(dVar2, (Pe.a) ((Qe.i) objM6), null, null, terminalActivity3.U(), c0495q2, 0);
                                                                         }
                                                                         break;
                                                                     default:
-                                                                        C0457q c0457q3 = (C0457q) obj;
+                                                                        C0495q c0495q3 = (C0495q) obj;
                                                                         int iIntValue3 = ((Integer) obj2).intValue();
-                                                                        int i18 = TerminalActivity.f29109N0;
-                                                                        if (!c0457q3.P(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
-                                                                            c0457q3.S();
+                                                                        int i17 = TerminalActivity.f28322N0;
+                                                                        if (!c0495q3.P(iIntValue3 & 1, (iIntValue3 & 3) != 2)) {
+                                                                            c0495q3.S();
                                                                         } else {
-                                                                            TerminalActivity terminalActivity4 = this.f46455b;
-                                                                            boolean zH7 = c0457q3.h(terminalActivity4);
-                                                                            Object objM7 = c0457q3.M();
+                                                                            TerminalActivity terminalActivity4 = this.f47205b;
+                                                                            boolean zH7 = c0495q3.h(terminalActivity4);
+                                                                            Object objM7 = c0495q3.M();
                                                                             if (zH7 || objM7 == w4) {
-                                                                                z2 z2Var2 = new z2(1, terminalActivity4, TerminalActivity.class, "dispatchTerminalKeyEvent", "dispatchTerminalKeyEvent(Lcom/remote/virtual_key/model/FullKeyboardItem;)V", 0, 0, 8);
-                                                                                c0457q3.i0(z2Var2);
-                                                                                objM7 = z2Var2;
+                                                                                y2 y2Var2 = new y2(1, terminalActivity4, TerminalActivity.class, "dispatchTerminalKeyEvent", "dispatchTerminalKeyEvent(Lcom/remote/virtual_key/model/FullKeyboardItem;)V", 0, 0, 4);
+                                                                                c0495q3.i0(y2Var2);
+                                                                                objM7 = y2Var2;
                                                                             }
-                                                                            Ne.d dVar4 = (Ne.d) ((i) objM7);
-                                                                            boolean zH8 = c0457q3.h(terminalActivity4);
-                                                                            Object objM8 = c0457q3.M();
+                                                                            Pe.d dVar3 = (Pe.d) ((Qe.i) objM7);
+                                                                            boolean zH8 = c0495q3.h(terminalActivity4);
+                                                                            Object objM8 = c0495q3.M();
                                                                             if (zH8 || objM8 == w4) {
-                                                                                z2 z2Var3 = new z2(1, terminalActivity4, TerminalActivity.class, "onModifierChanged", "onModifierChanged(Ljava/util/Set;)V", 0, 0, 9);
-                                                                                c0457q3.i0(z2Var3);
-                                                                                objM8 = z2Var3;
+                                                                                y2 y2Var3 = new y2(1, terminalActivity4, TerminalActivity.class, "onModifierChanged", "onModifierChanged(Ljava/util/Set;)V", 0, 0, 5);
+                                                                                c0495q3.i0(y2Var3);
+                                                                                objM8 = y2Var3;
                                                                             }
-                                                                            Ne.d dVar5 = (Ne.d) ((i) objM8);
-                                                                            p299uc.p pVarW = terminalActivity4.W();
-                                                                            S9.f.c(dVar4, dVar5, (pVarW == null || (fVarM = pVarW.m()) == null || !fVarM.d()) ? false : true, null, c0457q3, 0);
+                                                                            Pe.d dVar4 = (Pe.d) ((Qe.i) objM8);
+                                                                            n nVarW = terminalActivity4.W();
+                                                                            U9.f.c(dVar3, dVar4, (nVarW == null || (fVarL = nVarW.l()) == null || !fVarL.d()) ? false : true, null, c0495q3, 0);
                                                                         }
                                                                         break;
                                                                 }
-                                                                return a10;
+                                                                return c10;
                                                             }
                                                         }, true));
-                                                        C0657c c0657c11 = this.f29114M;
-                                                        if (c0657c11 == null) {
+                                                        C0643c c0643c11 = this.f28327M;
+                                                        if (c0643c11 == null) {
                                                             k.k("binding");
                                                             throw null;
                                                         }
-                                                        ConstraintLayout constraintLayout2 = c0657c11.f10397a;
+                                                        ConstraintLayout constraintLayout2 = c0643c11.f10475a;
                                                         k.d(constraintLayout2, "getRoot(...)");
-                                                        p246qe.a aVar = new p246qe.a();
-                                                        WeakHashMap weakHashMap = Q.f47586a;
-                                                        H.m(constraintLayout2, aVar);
-                                                        p114he.c.I(this, new V(this, dVar, 3));
-                                                        p114he.c.I(this, new V(this, dVar, 4));
-                                                        p299uc.p pVarW = W();
-                                                        if (pVarW != null) {
-                                                            pVarW.d(this);
+                                                        p197n8.d dVar = new p197n8.d();
+                                                        WeakHashMap weakHashMap = O.f47660a;
+                                                        F.m(constraintLayout2, dVar);
+                                                        p179m5.d.X(this, new W(this, eVar, 3));
+                                                        p179m5.d.X(this, new W(this, eVar, 4));
+                                                        n nVarW = W();
+                                                        if (nVarW != null) {
+                                                            nVarW.c(this);
                                                         }
-                                                        getOnBackPressedDispatcher().a(this, new X(this, 1));
-                                                        getOnBackPressedDispatcher().a(this, this.f29121T);
+                                                        getOnBackPressedDispatcher().a(this, new Y(this, 1));
+                                                        getOnBackPressedDispatcher().a(this, this.f28335T);
                                                         String strT = T();
-                                                        int iLongValue = (int) ((Number) pVar.getValue()).longValue();
-                                                        C0657c c0657c12 = this.f29114M;
-                                                        if (c0657c12 == null) {
+                                                        int iLongValue = (int) ((Number) qVar.getValue()).longValue();
+                                                        C0643c c0643c12 = this.f28327M;
+                                                        if (c0643c12 == null) {
                                                             k.k("binding");
                                                             throw null;
                                                         }
-                                                        c cVar = new c(strT, iLongValue, c0657c12.j, this.f29115M0);
-                                                        cVar.e();
-                                                        this.f29117O = cVar;
-                                                        cVar.m(p179m5.e.S(R.string.terminal_prefix_system, new Object[]{p179m5.e.R(R.string.terminal_enter)}));
-                                                        p114he.c.I(this, new V(this, dVar, 6));
+                                                        b bVar = new b(strT, iLongValue, c0643c12.j, this.f28328M0);
+                                                        bVar.e();
+                                                        this.f28330O = bVar;
+                                                        bVar.l(D5.a.Z(R.string.terminal_prefix_system, new Object[]{D5.a.Y(R.string.terminal_enter)}));
+                                                        p179m5.d.X(this, new W(this, eVar, 6));
                                                         String string = UUID.randomUUID().toString();
                                                         k.d(string, "toString(...)");
-                                                        C1781q1 c1781q1 = new C1781q1(string, this.f29113L0, T());
-                                                        c1781q1.f34488A = new C2479q(23);
-                                                        c1781q1.e();
-                                                        this.f29116N = c1781q1;
-                                                        I i15 = c1781q1.f34504s;
-                                                        if (i15 != null) {
-                                                            D.F(androidx.lifecycle.S.j(this), null, null, new p197na.e(i15, this, dVar, 25), 3);
+                                                        C1836q1 c1836q1 = new C1836q1(string, this.f28326L0, T());
+                                                        c1836q1.f35916A = new P0(22);
+                                                        c1836q1.e();
+                                                        this.f28329N = c1836q1;
+                                                        I i14 = c1836q1.f35932s;
+                                                        if (i14 != null) {
+                                                            D.F(S.j(this), null, null, new p254r9.k(i14, this, eVar, 13), 3);
                                                         }
-                                                        p114he.c.I(this, new V(this, dVar, 8));
-                                                        p114he.c.I(this, new V(this, dVar, 9));
-                                                        p114he.c.I(this, new V(this, dVar, 10));
+                                                        p179m5.d.X(this, new W(this, eVar, 8));
+                                                        p179m5.d.X(this, new W(this, eVar, 9));
+                                                        p179m5.d.X(this, new W(this, eVar, 10));
                                                         return;
                                                     }
                                                 }
@@ -1112,7 +1115,7 @@ public final class TerminalActivity extends BlinkActivity implements d {
                         }
                     }
                 }
-                throw new NullPointerException("Missing required view with ID: ".concat(viewInflate.getResources().getResourceName(i11)));
+                throw new NullPointerException("Missing required view with ID: ".concat(viewInflate.getResources().getResourceName(i10)));
             }
         }
         finish();
@@ -1120,25 +1123,25 @@ public final class TerminalActivity extends BlinkActivity implements d {
 
     @Override // com.remote.provider.BaseActivity, androidx.appcompat.app.AppCompatActivity, androidx.fragment.app.G, android.app.Activity
     public final void onDestroy() {
-        c cVar;
-        if (this.f29127Z == S.f46459b && (cVar = this.f29117O) != null) {
-            cVar.o(new z(EnumC1487g.Detach, cVar.f21863e, new byte[0]));
+        b bVar;
+        if (this.f28341Z == T.f47209b && (bVar = this.f28330O) != null) {
+            bVar.n(new z(EnumC1695g.Detach, bVar.f33084e, new byte[0]));
         }
-        c cVar2 = this.f29117O;
-        if (cVar2 != null) {
-            cVar2.h();
+        b bVar2 = this.f28330O;
+        if (bVar2 != null) {
+            bVar2.g();
         }
-        C1781q1 c1781q1 = this.f29116N;
-        if (c1781q1 != null) {
-            c1781q1.h();
+        C1836q1 c1836q1 = this.f28329N;
+        if (c1836q1 != null) {
+            c1836q1.g();
         }
-        p299uc.p pVarW = W();
-        if (pVarW != null) {
-            pVarW.w(this);
+        n nVarW = W();
+        if (nVarW != null) {
+            nVarW.v(this);
         }
-        p299uc.p pVarW2 = W();
-        if (pVarW2 != null) {
-            pVarW2.C();
+        n nVarW2 = W();
+        if (nVarW2 != null) {
+            nVarW2.C();
         }
         super.onDestroy();
     }
@@ -1146,18 +1149,18 @@ public final class TerminalActivity extends BlinkActivity implements d {
     @Override // com.remote.provider.BlinkActivity, androidx.fragment.app.G, android.app.Activity
     public final void onResume() {
         super.onResume();
-        C1781q1 c1781q1 = this.f29116N;
-        if (c1781q1 != null) {
-            c1781q1.k();
+        C1836q1 c1836q1 = this.f28329N;
+        if (c1836q1 != null) {
+            c1836q1.j();
         }
     }
 
     @Override // androidx.appcompat.app.AppCompatActivity, androidx.fragment.app.G, android.app.Activity
     public final void onStop() {
         super.onStop();
-        C1781q1 c1781q1 = this.f29116N;
-        if (c1781q1 != null) {
-            c1781q1.l();
+        C1836q1 c1836q1 = this.f28329N;
+        if (c1836q1 != null) {
+            c1836q1.k();
         }
     }
 }

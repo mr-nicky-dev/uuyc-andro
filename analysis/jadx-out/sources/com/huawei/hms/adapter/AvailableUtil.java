@@ -10,34 +10,34 @@ import com.huawei.hms.common.HmsCheckedState;
 import com.huawei.hms.support.log.HMSLog;
 import com.huawei.hms.utils.AgHmsUpdateState;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AvailableUtil {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final Object f25566a = new Object();
+    private static final Object f24798a = new Object();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private static boolean f25567b = false;
+    private static boolean f24799b = false;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private static boolean f25568c = false;
+    private static boolean f24800c = false;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ Context f25569a;
+        final /* synthetic */ Context f24801a;
 
         public a(Context context) {
-            this.f25569a = context;
+            this.f24801a = context;
         }
 
         @Override // java.lang.Runnable
         public void run() {
             HMSLog.i("AvailableUtil", "enter asyncCheckHmsV3UpdateInfo");
-            if (AvailableUtil.isInstallerLibExist(this.f25569a)) {
-                UpdateAdapter.invokeMethod("com.huawei.hms.adapter.ui.InstallerAdapter", "checkHmsUpdateInfo", new Object[]{this.f25569a});
+            if (AvailableUtil.isInstallerLibExist(this.f24801a)) {
+                UpdateAdapter.invokeMethod("com.huawei.hms.adapter.ui.InstallerAdapter", "checkHmsUpdateInfo", new Object[]{this.f24801a});
                 HMSLog.i("AvailableUtil", "quit asyncCheckHmsV3UpdateInfo");
             } else {
                 AgHmsUpdateState.getInstance().setCheckedState(HmsCheckedState.NOT_NEED_UPDATE);
@@ -58,12 +58,12 @@ public class AvailableUtil {
         Bundle bundle;
         Object obj;
         boolean z;
-        if (f25567b) {
-            HMSLog.i("AvailableUtil", "installerInit exist: " + f25568c);
-            return f25568c;
+        if (f24799b) {
+            HMSLog.i("AvailableUtil", "installerInit exist: " + f24800c);
+            return f24800c;
         }
-        synchronized (f25566a) {
-            if (!f25567b) {
+        synchronized (f24798a) {
+            if (!f24799b) {
                 PackageManager packageManager = context.getPackageManager();
                 if (packageManager == null) {
                     HMSLog.e("AvailableUtil", "In isAvailableLibExist, Failed to get 'PackageManager' instance.");
@@ -89,11 +89,11 @@ public class AvailableUtil {
                         HMSLog.e("AvailableUtil", "In isInstallerLibExist, Failed to read meta data for the availableHMSCoreInstaller.", e5);
                     }
                 }
-                f25568c = z;
-                f25567b = true;
+                f24800c = z;
+                f24799b = true;
             }
         }
-        HMSLog.i("AvailableUtil", "available exist: " + f25568c);
-        return f25568c;
+        HMSLog.i("AvailableUtil", "available exist: " + f24800c);
+        return f24800c;
     }
 }

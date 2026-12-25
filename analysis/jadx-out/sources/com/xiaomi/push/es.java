@@ -5,12 +5,12 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import com.huawei.hms.push.constant.RemoteMessageConst;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class es {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile es f31233a;
+    private static volatile es f30450a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private Context f259a;
@@ -18,7 +18,7 @@ public class es {
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private a f260a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface a {
         void a();
     }
@@ -46,7 +46,7 @@ public class es {
             int iA = a(baVarA.a(ig.StorageCollectionFrequency.a(), RemoteMessageConst.DEFAULT_TTL));
             agVarA.a(new ev(this.f259a, iA), iA, 0);
         }
-        if (j.m671a(this.f259a) && (aVar = this.f260a) != null) {
+        if (j.m670a(this.f259a) && (aVar = this.f260a) != null) {
             aVar.a();
         }
         if (baVarA.a(ig.ActivityTSSwitch.a(), false)) {
@@ -56,22 +56,22 @@ public class es {
     }
 
     public static es a(Context context) {
-        if (f31233a == null) {
+        if (f30450a == null) {
             synchronized (es.class) {
                 try {
-                    if (f31233a == null) {
-                        f31233a = new es(context);
+                    if (f30450a == null) {
+                        f30450a = new es(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f31233a;
+        return f30450a;
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void m387a() {
+    public void m386a() {
         ag.a(this.f259a).a(new et(this));
     }
 
@@ -81,13 +81,13 @@ public class es {
             if (z) {
                 agVar.a((ag.a) ewVar, a(baVar.a(ig.UploadFrequency.a(), RemoteMessageConst.DEFAULT_TTL)));
             } else {
-                agVar.m245a((ag.a) ewVar);
+                agVar.m244a((ag.a) ewVar);
             }
         }
     }
 
-    public static int a(int i10) {
-        return Math.max(60, i10);
+    public static int a(int i7) {
+        return Math.max(60, i7);
     }
 
     private boolean a() {

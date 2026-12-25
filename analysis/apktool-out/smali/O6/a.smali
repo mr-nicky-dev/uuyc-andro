@@ -1,6 +1,6 @@
 .class public final LO6/a;
-.super LOf/l;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Lm5/b;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -32,279 +32,7 @@
 
 
 # virtual methods
-.method public final A(I)F
-    .locals 2
-
-    .line 1
-    iget v0, p0, LO6/a;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, LO6/a;->b:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    .line 7
-    .line 8
-    iget v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->m:I
-
-    .line 9
-    .line 10
-    int-to-float v0, v0
-
-    .line 11
-    invoke-virtual {p0}, LO6/a;->F()I
-
-    .line 12
-    .line 13
-    .line 14
-    move-result v1
-
-    .line 15
-    int-to-float v1, v1
-
-    .line 16
-    sub-float v1, v0, v1
-
-    .line 17
-    .line 18
-    int-to-float p1, p1
-
-    .line 19
-    sub-float/2addr v0, p1
-
-    .line 20
-    div-float/2addr v0, v1
-
-    .line 21
-    return v0
-
-    .line 22
-    :pswitch_0
-    invoke-virtual {p0}, LO6/a;->H()I
-
-    .line 23
-    .line 24
-    .line 25
-    move-result v0
-
-    .line 26
-    int-to-float v0, v0
-
-    .line 27
-    invoke-virtual {p0}, LO6/a;->F()I
-
-    .line 28
-    .line 29
-    .line 30
-    move-result v1
-
-    .line 31
-    int-to-float v1, v1
-
-    .line 32
-    sub-float/2addr v1, v0
-
-    .line 33
-    int-to-float p1, p1
-
-    .line 34
-    sub-float/2addr p1, v0
-
-    .line 35
-    div-float/2addr p1, v1
-
-    .line 36
-    return p1
-
-    .line 37
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final E(Landroid/view/ViewGroup$MarginLayoutParams;)I
-    .locals 1
-
-    .line 1
-    iget v0, p0, LO6/a;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget p1, p1, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
-
-    .line 7
-    .line 8
-    return p1
-
-    .line 9
-    :pswitch_0
-    iget p1, p1, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
-
-    .line 10
-    .line 11
-    return p1
-
-    .line 12
-    nop
-
-    .line 13
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final F()I
-    .locals 3
-
-    .line 1
-    iget v0, p0, LO6/a;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, LO6/a;->b:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    .line 7
-    .line 8
-    iget v1, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->m:I
-
-    .line 9
-    .line 10
-    iget v2, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->l:I
-
-    .line 11
-    .line 12
-    sub-int/2addr v1, v2
-
-    .line 13
-    iget v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->o:I
-
-    .line 14
-    .line 15
-    sub-int/2addr v1, v0
-
-    .line 16
-    const/4 v0, 0x0
-
-    .line 17
-    invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
-
-    .line 18
-    .line 19
-    .line 20
-    move-result v0
-
-    .line 21
-    return v0
-
-    .line 22
-    :pswitch_0
-    iget-object v0, p0, LO6/a;->b:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    .line 23
-    .line 24
-    iget v1, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->n:I
-
-    .line 25
-    .line 26
-    iget v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->o:I
-
-    .line 27
-    .line 28
-    add-int/2addr v1, v0
-
-    .line 29
-    const/4 v0, 0x0
-
-    .line 30
-    invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
-
-    .line 31
-    .line 32
-    .line 33
-    move-result v0
-
-    .line 34
-    return v0
-
-    .line 35
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final H()I
-    .locals 2
-
-    .line 1
-    iget v0, p0, LO6/a;->a:I
-
-    .line 2
-    .line 3
-    packed-switch v0, :pswitch_data_0
-
-    .line 4
-    .line 5
-    .line 6
-    iget-object v0, p0, LO6/a;->b:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    .line 7
-    .line 8
-    iget v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->m:I
-
-    .line 9
-    .line 10
-    return v0
-
-    .line 11
-    :pswitch_0
-    iget-object v0, p0, LO6/a;->b:Lcom/google/android/material/sidesheet/SideSheetBehavior;
-
-    .line 12
-    .line 13
-    iget v1, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->l:I
-
-    .line 14
-    .line 15
-    neg-int v1, v1
-
-    .line 16
-    iget v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->o:I
-
-    .line 17
-    .line 18
-    sub-int/2addr v1, v0
-
-    .line 19
-    return v1
-
-    .line 20
-    nop
-
-    .line 21
-    :pswitch_data_0
-    .packed-switch 0x0
-        :pswitch_0
-    .end packed-switch
-.end method
-
-.method public final I()I
+.method public final B()I
     .locals 1
 
     .line 1
@@ -349,7 +77,7 @@
     .end packed-switch
 .end method
 
-.method public final J()I
+.method public final C()I
     .locals 1
 
     .line 1
@@ -362,7 +90,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-virtual {p0}, LO6/a;->F()I
+    invoke-virtual {p0}, LO6/a;->y()I
 
     .line 7
     .line 8
@@ -394,7 +122,7 @@
     .end packed-switch
 .end method
 
-.method public final L(Landroid/view/View;)I
+.method public final D(Landroid/view/View;)I
     .locals 1
 
     .line 1
@@ -461,7 +189,7 @@
     .end packed-switch
 .end method
 
-.method public final M(Landroidx/coordinatorlayout/widget/CoordinatorLayout;)I
+.method public final E(Landroidx/coordinatorlayout/widget/CoordinatorLayout;)I
     .locals 1
 
     .line 1
@@ -506,7 +234,7 @@
     .end packed-switch
 .end method
 
-.method public final O()I
+.method public final G()I
     .locals 1
 
     .line 1
@@ -541,7 +269,7 @@
     .end packed-switch
 .end method
 
-.method public final R(F)Z
+.method public final I(F)Z
     .locals 1
 
     .line 1
@@ -614,7 +342,7 @@
     .end packed-switch
 .end method
 
-.method public final S(Landroid/view/View;)Z
+.method public final K(Landroid/view/View;)Z
     .locals 2
 
     .line 1
@@ -643,7 +371,7 @@
 
     .line 13
     .line 14
-    invoke-virtual {p0}, LO6/a;->F()I
+    invoke-virtual {p0}, LO6/a;->y()I
 
     .line 15
     .line 16
@@ -685,7 +413,7 @@
     move-result p1
 
     .line 31
-    invoke-virtual {p0}, LO6/a;->F()I
+    invoke-virtual {p0}, LO6/a;->y()I
 
     .line 32
     .line 33
@@ -693,7 +421,7 @@
     move-result v0
 
     .line 35
-    invoke-virtual {p0}, LO6/a;->H()I
+    invoke-virtual {p0}, LO6/a;->z()I
 
     .line 36
     .line 37
@@ -735,7 +463,7 @@
     .end packed-switch
 .end method
 
-.method public final T(FF)Z
+.method public final L(FF)Z
     .locals 1
 
     .line 1
@@ -880,7 +608,7 @@
     .end packed-switch
 .end method
 
-.method public final X(Landroid/view/View;F)Z
+.method public final R(Landroid/view/View;F)Z
     .locals 2
 
     .line 1
@@ -1031,7 +759,7 @@
     .end packed-switch
 .end method
 
-.method public final c0(Landroid/view/ViewGroup$MarginLayoutParams;I)V
+.method public final V(Landroid/view/ViewGroup$MarginLayoutParams;I)V
     .locals 1
 
     .line 1
@@ -1068,7 +796,7 @@
     .end packed-switch
 .end method
 
-.method public final d0(Landroid/view/ViewGroup$MarginLayoutParams;II)V
+.method public final W(Landroid/view/ViewGroup$MarginLayoutParams;II)V
     .locals 1
 
     .line 1
@@ -1131,7 +859,7 @@
     .end packed-switch
 .end method
 
-.method public final z(Landroid/view/ViewGroup$MarginLayoutParams;)I
+.method public final q(Landroid/view/ViewGroup$MarginLayoutParams;)I
     .locals 1
 
     .line 1
@@ -1162,6 +890,278 @@
     nop
 
     .line 13
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final r(I)F
+    .locals 2
+
+    .line 1
+    iget v0, p0, LO6/a;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, LO6/a;->b:Lcom/google/android/material/sidesheet/SideSheetBehavior;
+
+    .line 7
+    .line 8
+    iget v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->m:I
+
+    .line 9
+    .line 10
+    int-to-float v0, v0
+
+    .line 11
+    invoke-virtual {p0}, LO6/a;->y()I
+
+    .line 12
+    .line 13
+    .line 14
+    move-result v1
+
+    .line 15
+    int-to-float v1, v1
+
+    .line 16
+    sub-float v1, v0, v1
+
+    .line 17
+    .line 18
+    int-to-float p1, p1
+
+    .line 19
+    sub-float/2addr v0, p1
+
+    .line 20
+    div-float/2addr v0, v1
+
+    .line 21
+    return v0
+
+    .line 22
+    :pswitch_0
+    invoke-virtual {p0}, LO6/a;->z()I
+
+    .line 23
+    .line 24
+    .line 25
+    move-result v0
+
+    .line 26
+    int-to-float v0, v0
+
+    .line 27
+    invoke-virtual {p0}, LO6/a;->y()I
+
+    .line 28
+    .line 29
+    .line 30
+    move-result v1
+
+    .line 31
+    int-to-float v1, v1
+
+    .line 32
+    sub-float/2addr v1, v0
+
+    .line 33
+    int-to-float p1, p1
+
+    .line 34
+    sub-float/2addr p1, v0
+
+    .line 35
+    div-float/2addr p1, v1
+
+    .line 36
+    return p1
+
+    .line 37
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final x(Landroid/view/ViewGroup$MarginLayoutParams;)I
+    .locals 1
+
+    .line 1
+    iget v0, p0, LO6/a;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget p1, p1, Landroid/view/ViewGroup$MarginLayoutParams;->rightMargin:I
+
+    .line 7
+    .line 8
+    return p1
+
+    .line 9
+    :pswitch_0
+    iget p1, p1, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
+
+    .line 10
+    .line 11
+    return p1
+
+    .line 12
+    nop
+
+    .line 13
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final y()I
+    .locals 3
+
+    .line 1
+    iget v0, p0, LO6/a;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, LO6/a;->b:Lcom/google/android/material/sidesheet/SideSheetBehavior;
+
+    .line 7
+    .line 8
+    iget v1, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->m:I
+
+    .line 9
+    .line 10
+    iget v2, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->l:I
+
+    .line 11
+    .line 12
+    sub-int/2addr v1, v2
+
+    .line 13
+    iget v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->o:I
+
+    .line 14
+    .line 15
+    sub-int/2addr v1, v0
+
+    .line 16
+    const/4 v0, 0x0
+
+    .line 17
+    invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    return v0
+
+    .line 22
+    :pswitch_0
+    iget-object v0, p0, LO6/a;->b:Lcom/google/android/material/sidesheet/SideSheetBehavior;
+
+    .line 23
+    .line 24
+    iget v1, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->n:I
+
+    .line 25
+    .line 26
+    iget v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->o:I
+
+    .line 27
+    .line 28
+    add-int/2addr v1, v0
+
+    .line 29
+    const/4 v0, 0x0
+
+    .line 30
+    invoke-static {v0, v1}, Ljava/lang/Math;->max(II)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    return v0
+
+    .line 35
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method
+
+.method public final z()I
+    .locals 2
+
+    .line 1
+    iget v0, p0, LO6/a;->a:I
+
+    .line 2
+    .line 3
+    packed-switch v0, :pswitch_data_0
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object v0, p0, LO6/a;->b:Lcom/google/android/material/sidesheet/SideSheetBehavior;
+
+    .line 7
+    .line 8
+    iget v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->m:I
+
+    .line 9
+    .line 10
+    return v0
+
+    .line 11
+    :pswitch_0
+    iget-object v0, p0, LO6/a;->b:Lcom/google/android/material/sidesheet/SideSheetBehavior;
+
+    .line 12
+    .line 13
+    iget v1, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->l:I
+
+    .line 14
+    .line 15
+    neg-int v1, v1
+
+    .line 16
+    iget v0, v0, Lcom/google/android/material/sidesheet/SideSheetBehavior;->o:I
+
+    .line 17
+    .line 18
+    sub-int/2addr v1, v0
+
+    .line 19
+    return v1
+
+    .line 20
+    nop
+
+    .line 21
     :pswitch_data_0
     .packed-switch 0x0
         :pswitch_0

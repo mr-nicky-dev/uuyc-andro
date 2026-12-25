@@ -1,21 +1,21 @@
 .class public interface abstract La0/y;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements La0/i;
 
 
 # virtual methods
-.method public a(La0/n0;)La0/o0;
+.method public a(La0/m0;)La0/o0;
     .locals 0
 
     .line 1
-    new-instance p1, LU3/i;
+    new-instance p1, Lld/d;
 
     .line 2
     .line 3
-    invoke-direct {p1, p0}, LU3/i;-><init>(La0/y;)V
+    invoke-direct {p1, p0}, Lld/d;-><init>(La0/y;)V
 
     .line 4
     .line 5

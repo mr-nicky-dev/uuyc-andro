@@ -1,103 +1,103 @@
 package W7;
 
-import Oe.k;
-import Q8.w;
+import Ae.i;
+import Ae.j;
+import Ae.q;
+import Be.t;
+import Be.z;
+import J9.C0573m;
+import J9.H0;
+import Qe.k;
+import U3.f;
 import U3.m;
-import androidx.leanback.widget.AbstractC1178f0;
-import ef.D;
-import ef.O;
-import io.sentry.hints.i;
+import androidx.leanback.widget.AbstractC1210f0;
 import java.util.Iterator;
 import java.util.Map;
-import p014af.d;
-import p023b8.h;
-import p023b8.j;
-import p032c0.c0;
+import p024b8.h;
 import p040c8.e;
-import p040c8.f;
-import p101gf.l;
-import p357ye.p;
-import p370ze.s;
-import p370ze.x;
+import p046cf.d;
+import p104gf.D;
+import p104gf.O;
+import p144jf.l;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class b {
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public static e f14830l = p040c8.c.f22484a;
+    public static e f14229l = p040c8.c.f21770a;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final String f14831a;
+    public final String f14230a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final String f14832b;
+    public final String f14231b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final String f14833c;
+    public final String f14232c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final p f14834d;
+    public final q f14233d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public final p f14835e;
+    public final q f14234e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public final Object f14836f;
+    public final Object f14235f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public final Object f14837g;
+    public final Object f14236g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public String f14838h;
+    public String f14237h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public final d f14839i;
+    public final d f14238i;
     public String j;
     public final m k;
 
-    public b(String str, c cVar, String str2, String str3, i iVar, La.e eVar, La.e eVar2) {
+    public b(String str, c cVar, String str2, String str3, p224p8.d dVar, C0573m c0573m, C0573m c0573m2) {
         k.e(str, com.heytap.mcssdk.constant.b.z);
         k.e(cVar, "env");
         k.e(str2, "systemType");
-        k.e(iVar, "httpClient");
-        this.f14831a = str;
-        this.f14832b = str2;
-        this.f14833c = str3;
-        synchronized (h.f20551a) {
-            if (!h.f20557g) {
-                h.f20557g = true;
-                h.f20552b = cVar;
-                h.f20553c = str3;
-                h.f20554d = iVar;
-                h.f20556f = eVar;
-                h.f20555e = eVar2;
+        k.e(dVar, "httpClient");
+        this.f14230a = str;
+        this.f14231b = str2;
+        this.f14232c = str3;
+        synchronized (h.f21098a) {
+            if (!h.f21104g) {
+                h.f21104g = true;
+                h.f21099b = cVar;
+                h.f21100c = str3;
+                h.f21101d = dVar;
+                h.f21103f = c0573m;
+                h.f21102e = c0573m2;
             }
         }
-        p pVarK = p179m5.a.K(new a(this, 0));
-        this.f14834d = pVarK;
-        this.f14835e = p179m5.a.K(new a(this, 1));
-        p357ye.i iVar2 = p357ye.i.f48730c;
-        p357ye.h hVarJ = p179m5.a.J(iVar2, new a(this, 2));
-        this.f14836f = hVarJ;
-        this.f14837g = p179m5.a.J(iVar2, new w(this));
-        this.f14839i = p322w7.c.p(s.f49141a);
+        q qVarJ = f.J(new a(this, 0));
+        this.f14233d = qVarJ;
+        this.f14234e = f.J(new a(this, 1));
+        j jVar = j.f1684c;
+        i iVarI = f.I(jVar, new a(this, 2));
+        this.f14235f = iVarI;
+        this.f14236g = f.I(jVar, new Pd.b(this));
+        this.f14238i = AbstractC1210f0.l(t.f2604a);
         this.k = new m(10);
-        p179m5.a.K(new a(this, 3));
-        if (((Boolean) pVarK.getValue()).booleanValue()) {
-            ((Number) p040c8.a.f22483a.getValue()).longValue();
-            f fVar = (f) hVarJ.getValue();
+        f.J(new a(this, 3));
+        if (((Boolean) qVarJ.getValue()).booleanValue()) {
+            ((Number) p040c8.a.f21769a.getValue()).longValue();
+            p040c8.f fVar = (p040c8.f) iVarI.getValue();
             if (fVar != null) {
-                fVar.f22487a.registerActivityLifecycleCallbacks(fVar);
+                fVar.f21773a.registerActivityLifecycleCallbacks(fVar);
             }
         }
     }
 
-    /* JADX WARN: Type inference failed for: r1v0, types: [java.lang.Object, ye.h] */
+    /* JADX WARN: Type inference failed for: r1v0, types: [Ae.i, java.lang.Object] */
     public final void a(String str, Map map) {
-        if (((Boolean) this.f14834d.getValue()).booleanValue()) {
-            Map mapZ = map != null ? x.Z(map) : null;
-            ?? r4 = this.f14837g;
+        if (((Boolean) this.f14233d.getValue()).booleanValue()) {
+            Map mapL = map != null ? z.L(map) : null;
+            ?? r4 = this.f14236g;
             ((p040c8.b) r4.getValue()).getClass();
             if (str.equals("FLERKEN_abtest_trigger")) {
                 ((p040c8.b) r4.getValue()).getClass();
@@ -107,18 +107,18 @@ public final class b {
             } else if (map != null) {
                 ((p040c8.b) r4.getValue()).getClass();
             }
-            ((l) ((j) this.f14835e.getValue()).f20565f.getValue()).m(new Z7.c(str, mapZ, AbstractC1178f0.r()));
+            ((l) ((p024b8.j) this.f14234e.getValue()).f21112f.getValue()).o(new Z7.c(str, mapL, f.M()));
         }
     }
 
     public final void b(String str, Map map) {
         Map mapM;
         k.e(str, "name");
-        if (((Boolean) this.f14834d.getValue()).booleanValue()) {
+        if (((Boolean) this.f14233d.getValue()).booleanValue()) {
             if (map == null || map.isEmpty()) {
-                mapM = c0.m("page_name", str);
+                mapM = com.meizu.cloud.pushsdk.handler.e.m("page_name", str);
             } else {
-                mapM = x.b0(map);
+                mapM = z.N(map);
                 mapM.put("page_name", str);
             }
             a("FLERKEN_page_view", mapM);
@@ -126,18 +126,18 @@ public final class b {
     }
 
     public final void c(String str) {
-        String str2 = this.f14838h;
-        this.f14838h = str;
+        String str2 = this.f14237h;
+        this.f14237h = str;
         if (k.a(str2, str)) {
             return;
         }
-        p023b8.i iVar = p023b8.i.f20558a;
-        p187mf.e eVar = O.f34832a;
-        D.F(iVar, p187mf.d.f41895c, null, new K8.a(this, str, null, 8), 2);
-        Iterator it = ((Iterable) this.f14839i.f17415a).iterator();
+        p024b8.i iVar = p024b8.i.f21105a;
+        p215of.e eVar = O.f36813a;
+        D.F(iVar, p215of.d.f43341c, null, new H0(this, str, null, 8), 2);
+        Iterator it = ((Iterable) this.f14238i.f21875a).iterator();
         while (it.hasNext()) {
             try {
-                ((Ne.f) it.next()).invoke(str2, str);
+                ((Pe.f) it.next()).invoke(str2, str);
             } catch (Throwable unused) {
             }
         }

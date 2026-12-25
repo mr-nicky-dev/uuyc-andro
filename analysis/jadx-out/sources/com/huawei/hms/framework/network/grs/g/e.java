@@ -15,41 +15,41 @@ import java.util.LinkedHashMap;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class e {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public class a implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        final /* synthetic */ long f25905a;
+        final /* synthetic */ long f25137a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        final /* synthetic */ ArrayList f25906b;
+        final /* synthetic */ ArrayList f25138b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        final /* synthetic */ JSONArray f25907c;
+        final /* synthetic */ JSONArray f25139c;
 
         public a(long j, ArrayList arrayList, JSONArray jSONArray) {
-            this.f25905a = j;
-            this.f25906b = arrayList;
-            this.f25907c = jSONArray;
+            this.f25137a = j;
+            this.f25138b = arrayList;
+            this.f25139c = jSONArray;
         }
 
         @Override // java.lang.Runnable
         public void run() {
             com.huawei.hms.framework.network.grs.g.j.a aVar = new com.huawei.hms.framework.network.grs.g.j.a();
-            aVar.put("total_time", this.f25905a);
-            Iterator it = this.f25906b.iterator();
+            aVar.put("total_time", this.f25137a);
+            Iterator it = this.f25138b.iterator();
             while (true) {
                 if (!it.hasNext()) {
-                    if (this.f25906b.size() <= 0) {
+                    if (this.f25138b.size() <= 0) {
                         break;
                     }
-                    d dVar = (d) p109h8.e.g(1, this.f25906b);
+                    d dVar = (d) p112h8.e.g(1, this.f25138b);
                     aVar.put(e.b(dVar));
-                    this.f25906b.remove(dVar);
+                    this.f25138b.remove(dVar);
                     break;
                 }
                 d dVar2 = (d) it.next();
@@ -59,14 +59,14 @@ public class e {
                     break;
                 }
             }
-            if (this.f25906b.size() > 0) {
-                Iterator it2 = this.f25906b.iterator();
+            if (this.f25138b.size() > 0) {
+                Iterator it2 = this.f25138b.iterator();
                 while (it2.hasNext()) {
-                    this.f25907c.put(new JSONObject(e.b((d) it2.next())));
+                    this.f25139c.put(new JSONObject(e.b((d) it2.next())));
                 }
             }
-            if (this.f25907c.length() > 0) {
-                aVar.put("failed_info", this.f25907c.toString());
+            if (this.f25139c.length() > 0) {
+                aVar.put("failed_info", this.f25139c.toString());
             }
             Logger.d("HaReportHelper", "grssdk report data to aiops is: %s", new JSONObject(aVar.get()));
             HianalyticsHelper.getInstance().onEvent(aVar.get(), "grs_request");

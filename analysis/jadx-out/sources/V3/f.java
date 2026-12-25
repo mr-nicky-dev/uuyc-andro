@@ -4,15 +4,15 @@ import android.content.ComponentName;
 import android.content.Context;
 import android.util.Log;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final String f14416a = L3.q.f("PackageManagerHelper");
+    public static final String f14040a = L3.q.f("PackageManagerHelper");
 
     public static void a(Context context, Class cls, boolean z) {
-        String str = f14416a;
+        String str = f14040a;
         try {
             int componentEnabledSetting = context.getPackageManager().getComponentEnabledSetting(new ComponentName(context, cls.getName()));
             boolean z2 = false;
@@ -37,7 +37,7 @@ public abstract class f {
             sb3.append("could not be ");
             sb3.append(z ? "enabled" : "disabled");
             String string = sb3.toString();
-            if (qVarD2.f8773a <= 3) {
+            if (qVarD2.f9045a <= 3) {
                 Log.d(str, string, e5);
             }
         }

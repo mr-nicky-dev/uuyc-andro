@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/ViewHierarchyEventProcessor;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/B;
@@ -9,7 +9,7 @@
 # instance fields
 .field public final a:Lio/sentry/android/core/SentryAndroidOptions;
 
-.field public final b:LKf/m;
+.field public final b:LMf/l;
 
 
 # direct methods
@@ -26,7 +26,7 @@
 
     .line 5
     .line 6
-    invoke-static {p1, v0}, La/a;->y(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, Li1/c;->R(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 7
     .line 8
@@ -35,7 +35,7 @@
 
     .line 10
     .line 11
-    new-instance v0, LKf/m;
+    new-instance v0, LMf/l;
 
     .line 12
     .line 13
@@ -46,12 +46,12 @@
     const/4 v3, 0x3
 
     .line 16
-    invoke-direct {v0, v1, v2, v3}, LKf/m;-><init>(JI)V
+    invoke-direct {v0, v1, v2, v3}, LMf/l;-><init>(JI)V
 
     .line 17
     .line 18
     .line 19
-    iput-object v0, p0, Lio/sentry/android/core/ViewHierarchyEventProcessor;->b:LKf/m;
+    iput-object v0, p0, Lio/sentry/android/core/ViewHierarchyEventProcessor;->b:LMf/l;
 
     .line 20
     .line 21
@@ -71,7 +71,7 @@
 
     .line 28
     .line 29
-    invoke-static {p1}, LZ4/a;->p(Ljava/lang/String;)V
+    invoke-static {p1}, Lfb/a;->e(Ljava/lang/String;)V
 
     .line 30
     .line 31
@@ -209,7 +209,7 @@
     const/4 v0, 0x0
 
     .line 57
-    invoke-static {p2, v0}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {p2, v0}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 58
     .line 59
@@ -228,7 +228,7 @@
     move-exception p1
 
     .line 63
-    invoke-static {p2, p0}, Lb5/b;->j(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
+    invoke-static {p2, p0}, Li1/c;->r(Ljava/lang/AutoCloseable;Ljava/lang/Throwable;)V
 
     .line 64
     .line 65
@@ -254,7 +254,7 @@
 
     .line 74
     .line 75
-    invoke-static {p2}, LOe/k;->b(Ljava/lang/Object;)V
+    invoke-static {p2}, LQe/k;->b(Ljava/lang/Object;)V
 
     .line 76
     .line 77
@@ -365,7 +365,7 @@
     .line 4
     .line 5
     .line 6
-    invoke-static {p0}, Lt5/a;->A(Landroid/view/KeyEvent$Callback;)Ljava/lang/String;
+    invoke-static {p0}, LF/h;->w(Landroid/view/KeyEvent$Callback;)Ljava/lang/String;
 
     .line 7
     .line 8
@@ -637,7 +637,7 @@
 
     .line 27
     .line 28
-    invoke-interface {p2, v0, v1, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {p2, v0, v1, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 29
     .line 30
@@ -646,7 +646,7 @@
 
     .line 32
     :cond_1
-    invoke-static {p2}, LY4/b;->x(Lio/sentry/G;)Z
+    invoke-static {p2}, Landroidx/leanback/widget/f0;->K(Lio/sentry/G;)Z
 
     .line 33
     .line 34
@@ -663,11 +663,11 @@
     .line 39
     .line 40
     :cond_2
-    iget-object v1, p0, Lio/sentry/android/core/ViewHierarchyEventProcessor;->b:LKf/m;
+    iget-object v1, p0, Lio/sentry/android/core/ViewHierarchyEventProcessor;->b:LMf/l;
 
     .line 41
     .line 42
-    invoke-virtual {v1}, LKf/m;->b()Z
+    invoke-virtual {v1}, LMf/l;->b()Z
 
     .line 43
     .line 44
@@ -768,7 +768,7 @@
 
     .line 89
     .line 90
-    invoke-interface {v9, v0, v1, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v9, v0, v1, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 91
     .line 92
@@ -801,7 +801,7 @@
 
     .line 105
     .line 106
-    invoke-interface {v9, v0, v1, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v9, v0, v1, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 107
     .line 108
@@ -834,7 +834,7 @@
 
     .line 121
     .line 122
-    invoke-interface {v9, v0, v1, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v9, v0, v1, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 123
     .line 124
@@ -993,7 +993,7 @@
 
     .line 198
     .line 199
-    invoke-interface {v9, v1, v2, v0}, Lio/sentry/S;->h(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
+    invoke-interface {v9, v1, v2, v0}, Lio/sentry/S;->f(Lio/sentry/U1;Ljava/lang/String;Ljava/lang/Throwable;)V
 
     .line 200
     .line 201

@@ -4,7 +4,7 @@ import android.view.View;
 import com.google.android.material.navigation.NavigationBarView;
 import com.tencent.mm.opensdk.modelmsg.WXVideoFileObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NavigationRailView extends NavigationBarView {
     private NavigationRailMenuView getNavigationRailMenuView() {
@@ -29,26 +29,26 @@ public class NavigationRailView extends NavigationBarView {
     }
 
     @Override // android.widget.FrameLayout, android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
-        super.onLayout(z, i10, i11, i12, i13);
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
+        super.onLayout(z, i7, i10, i11, i12);
         getNavigationRailMenuView().getClass();
         throw null;
     }
 
     @Override // android.widget.FrameLayout, android.view.View
-    public final void onMeasure(int i10, int i11) {
+    public final void onMeasure(int i7, int i10) {
         int suggestedMinimumWidth = getSuggestedMinimumWidth();
-        if (View.MeasureSpec.getMode(i10) != 1073741824 && suggestedMinimumWidth > 0) {
-            i10 = View.MeasureSpec.makeMeasureSpec(Math.min(View.MeasureSpec.getSize(i10), getPaddingRight() + getPaddingLeft() + suggestedMinimumWidth), WXVideoFileObject.FILE_SIZE_LIMIT);
+        if (View.MeasureSpec.getMode(i7) != 1073741824 && suggestedMinimumWidth > 0) {
+            i7 = View.MeasureSpec.makeMeasureSpec(Math.min(View.MeasureSpec.getSize(i7), getPaddingRight() + getPaddingLeft() + suggestedMinimumWidth), WXVideoFileObject.FILE_SIZE_LIMIT);
         }
-        super.onMeasure(i10, i11);
+        super.onMeasure(i7, i10);
     }
 
-    public void setItemMinimumHeight(int i10) {
-        ((NavigationRailMenuView) getMenuView()).setItemMinimumHeight(i10);
+    public void setItemMinimumHeight(int i7) {
+        ((NavigationRailMenuView) getMenuView()).setItemMinimumHeight(i7);
     }
 
-    public void setMenuGravity(int i10) {
-        getNavigationRailMenuView().setMenuGravity(i10);
+    public void setMenuGravity(int i7) {
+        getNavigationRailMenuView().setMenuGravity(i7);
     }
 }

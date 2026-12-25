@@ -6,616 +6,60 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.compose.ui.platform.AndroidComposeView;
 import com.netease.ntunisdk.base.OnLoginDoneListener;
-import p175m0.C2213h;
-import p175m0.C2215j;
-import p175m0.C2216k;
-import p204o1.AbstractC2240f;
+import p175m0.C2189h;
+import p175m0.C2191j;
+import p175m0.C2192k;
+import p204o1.AbstractC2266f;
 import p204o1.k0;
-import p236q1.AbstractC2284f;
-import p236q1.AbstractC2291m;
-import p236q1.H;
-import p236q1.e0;
-import p236q1.w0;
+import p234q1.AbstractC2293f;
+import p234q1.AbstractC2300m;
+import p234q1.H;
+import p234q1.e0;
+import p234q1.w0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class f {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final int[] f15172a = new int[2];
+    public static final int[] f15431a = new int[2];
 
-    public static final boolean A(int i10, Q1.f fVar, v vVar, Y0.c cVar) {
+    public static final boolean A(int i7, Bg.x xVar, v vVar, Y0.c cVar) {
         v vVarH;
         H0.e eVar = new H0.e(new v[16]);
-        if (!vVar.f12600a.f12611n) {
-            p190n1.a.b("visitChildren called on an unattached node");
+        if (!vVar.f12647a.f12658n) {
+            p192n1.a.b("visitChildren called on an unattached node");
         }
         H0.e eVar2 = new H0.e(new S0.o[16]);
-        S0.o oVar = vVar.f12600a;
-        S0.o oVar2 = oVar.f12605f;
+        S0.o oVar = vVar.f12647a;
+        S0.o oVar2 = oVar.f12652f;
         if (oVar2 == null) {
-            AbstractC2284f.b(eVar2, oVar);
+            AbstractC2293f.b(eVar2, oVar);
         } else {
             eVar2.b(oVar2);
         }
         while (true) {
-            int i11 = eVar2.f6900c;
-            if (i11 == 0) {
-                break;
-            }
-            S0.o oVarF = (S0.o) eVar2.l(i11 - 1);
-            if ((oVarF.f12603d & 1024) == 0) {
-                AbstractC2284f.b(eVar2, oVarF);
-            } else {
-                while (oVarF != null) {
-                    if ((oVarF.f12602c & 1024) != 0) {
-                        H0.e eVar3 = null;
-                        while (oVarF != null) {
-                            if (oVarF instanceof v) {
-                                v vVar2 = (v) oVarF;
-                                if (vVar2.f12611n) {
-                                    eVar.b(vVar2);
-                                }
-                            } else if ((oVarF.f12602c & 1024) != 0 && (oVarF instanceof AbstractC2291m)) {
-                                int i12 = 0;
-                                for (S0.o oVar3 = ((AbstractC2291m) oVarF).f43401p; oVar3 != null; oVar3 = oVar3.f12605f) {
-                                    if ((oVar3.f12602c & 1024) != 0) {
-                                        i12++;
-                                        if (i12 == 1) {
-                                            oVarF = oVar3;
-                                        } else {
-                                            if (eVar3 == null) {
-                                                eVar3 = new H0.e(new S0.o[16]);
-                                            }
-                                            if (oVarF != null) {
-                                                eVar3.b(oVarF);
-                                                oVarF = null;
-                                            }
-                                            eVar3.b(oVar3);
-                                        }
-                                    }
-                                }
-                                if (i12 == 1) {
-                                }
-                            }
-                            oVarF = AbstractC2284f.f(eVar3);
-                        }
-                        break;
-                    }
-                    oVarF = oVarF.f12605f;
-                }
-            }
-        }
-        while (eVar.f6900c != 0 && (vVarH = h(eVar, cVar, i10)) != null) {
-            if (vVarH.T0().f15195a) {
-                return ((Boolean) fVar.e(vVarH)).booleanValue();
-            }
-            if (l(i10, fVar, vVarH, cVar)) {
-                return true;
-            }
-            eVar.k(vVarH);
-        }
-        return false;
-    }
-
-    /* JADX WARN: Code duplicated, block: B:100:0x014c  */
-    /* JADX WARN: Code duplicated, block: B:129:0x019e  */
-    /* JADX WARN: Code duplicated, block: B:158:0x014a A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:166:0x0187 A[SYNTHETIC] */
-    /* JADX WARN: Code duplicated, block: B:87:0x011f  */
-    /* JADX WARN: Code duplicated, block: B:90:0x012e  */
-    /* JADX WARN: Code duplicated, block: B:92:0x013a A[ADDED_TO_REGION, LOOP:6: B:92:0x013a->B:120:0x0187, LOOP_START, PHI: r13
-      0x013a: PHI (r13v15 S0.o) = (r13v9 S0.o), (r13v16 S0.o) binds: [B:91:0x0138, B:120:0x0187] A[DONT_GENERATE, DONT_INLINE]] */
-    /* JADX WARN: Code duplicated, block: B:93:0x013c  */
-    /* JADX WARN: Code duplicated, block: B:95:0x0142  */
-    /* JADX WARN: Code duplicated, block: B:97:0x0146  */
-    public static final boolean B(v vVar, v vVar2, int i10, Q1.f fVar) {
-        S0.o oVar;
-        S0.o oVar2;
-        H hV;
-        ga.f fVar2;
-        S0.o oVarF;
-        H0.e eVar;
-        if (vVar.U0() != u.f15210b) {
-            throw new IllegalStateException("This function should only be used within a parent that has focus.");
-        }
-        Object[] objArr = new v[16];
-        if (!vVar.f12600a.f12611n) {
-            p190n1.a.b("visitChildren called on an unattached node");
-        }
-        H0.e eVar2 = new H0.e(new S0.o[16]);
-        S0.o oVar3 = vVar.f12600a;
-        S0.o oVar4 = oVar3.f12605f;
-        if (oVar4 == null) {
-            AbstractC2284f.b(eVar2, oVar3);
-        } else {
-            eVar2.b(oVar4);
-        }
-        int i11 = 0;
-        while (true) {
-            int i12 = eVar2.f6900c;
-            oVar = null;
-            if (i12 == 0) {
-                break;
-            }
-            S0.o oVarF2 = (S0.o) eVar2.l(i12 - 1);
-            if ((oVarF2.f12603d & 1024) == 0) {
-                AbstractC2284f.b(eVar2, oVarF2);
-            } else {
-                while (oVarF2 != null) {
-                    if ((oVarF2.f12602c & 1024) != 0) {
-                        H0.e eVar3 = null;
-                        while (oVarF2 != null) {
-                            if (oVarF2 instanceof v) {
-                                v vVar3 = (v) oVarF2;
-                                int i13 = i11 + 1;
-                                if (objArr.length < i13) {
-                                    int length = objArr.length;
-                                    Object[] objArr2 = new Object[Math.max(i13, length * 2)];
-                                    System.arraycopy(objArr, 0, objArr2, 0, length);
-                                    objArr = objArr2;
-                                }
-                                objArr[i11] = vVar3;
-                                i11 = i13;
-                            } else if ((oVarF2.f12602c & 1024) != 0 && (oVarF2 instanceof AbstractC2291m)) {
-                                int i14 = 0;
-                                for (S0.o oVar5 = ((AbstractC2291m) oVarF2).f43401p; oVar5 != null; oVar5 = oVar5.f12605f) {
-                                    if ((oVar5.f12602c & 1024) != 0) {
-                                        i14++;
-                                        if (i14 == 1) {
-                                            oVarF2 = oVar5;
-                                        } else {
-                                            if (eVar3 == null) {
-                                                eVar3 = new H0.e(new S0.o[16]);
-                                            }
-                                            if (oVarF2 != null) {
-                                                eVar3.b(oVarF2);
-                                                oVarF2 = null;
-                                            }
-                                            eVar3.b(oVar5);
-                                        }
-                                    }
-                                }
-                                if (i14 == 1) {
-                                }
-                            }
-                            oVarF2 = AbstractC2284f.f(eVar3);
-                        }
-                        break;
-                    }
-                    oVarF2 = oVarF2.f12605f;
-                }
-            }
-        }
-        p370ze.k.i0(objArr, w.f15218a, 0, i11);
-        if (i10 != 1) {
-            if (i10 != 2) {
-                throw new IllegalStateException("This function should only be used for 1-D focus search");
-            }
-            Ue.h hVarP = p277t5.a.P(0, i11);
-            int i15 = hVarP.f14273a;
-            int i16 = hVarP.f14274b;
-            if (i15 <= i16) {
-                boolean z = false;
-                while (true) {
-                    if (z) {
-                        v vVar4 = (v) objArr[i16];
-                        if (r(vVar4) && a(vVar4, fVar)) {
-                            return true;
-                        }
-                    }
-                    if (Oe.k.a(objArr[i16], vVar2)) {
-                        z = true;
-                    }
-                    if (i16 == i15) {
-                        break;
-                    }
-                    i16--;
-                }
-            }
-            if (i10 != 1) {
-                if (!vVar.f12600a.f12611n) {
-                    p190n1.a.b("visitAncestors called on an unattached node");
-                }
-                oVar2 = vVar.f12600a.f12604e;
-                hV = AbstractC2284f.v(vVar);
-                loop5: while (hV != null) {
-                    if ((((S0.o) hV.f43173E.f36685g).f12603d & 1024) != 0) {
-                        while (oVar2 != null) {
-                            if ((oVar2.f12602c & 1024) != 0) {
-                                oVarF = oVar2;
-                                eVar = null;
-                                while (oVarF != null) {
-                                    if (oVarF instanceof v) {
-                                        oVar = oVarF;
-                                        break loop5;
-                                    }
-                                    if ((oVarF.f12602c & 1024) == 0) {
-                                    }
-                                    oVarF = AbstractC2284f.f(eVar);
-                                }
-                            }
-                            oVar2 = oVar2.f12604e;
-                        }
-                    }
-                    hV = hV.F();
-                    if (hV != null) {
-                    }
-                }
-                if (oVar != null) {
-                    return ((Boolean) fVar.e(vVar)).booleanValue();
-                }
-            }
-            return false;
-        }
-        Ue.h hVarP2 = p277t5.a.P(0, i11);
-        int i17 = hVarP2.f14273a;
-        int i18 = hVarP2.f14274b;
-        if (i17 <= i18) {
-            boolean z2 = false;
-            while (true) {
-                if (z2) {
-                    v vVar5 = (v) objArr[i17];
-                    if (r(vVar5) && k(vVar5, fVar)) {
-                        return true;
-                    }
-                }
-                if (Oe.k.a(objArr[i17], vVar2)) {
-                    z2 = true;
-                }
-                if (i17 == i18) {
-                    break;
-                }
-                i17++;
-            }
-        }
-        if (i10 != 1 && vVar.T0().f15195a) {
-            if (!vVar.f12600a.f12611n) {
-                p190n1.a.b("visitAncestors called on an unattached node");
-            }
-            oVar2 = vVar.f12600a.f12604e;
-            hV = AbstractC2284f.v(vVar);
-            loop5: while (hV != null) {
-                if ((((S0.o) hV.f43173E.f36685g).f12603d & 1024) != 0) {
-                    while (oVar2 != null) {
-                        if ((oVar2.f12602c & 1024) != 0) {
-                            oVarF = oVar2;
-                            eVar = null;
-                            while (oVarF != null) {
-                                if (oVarF instanceof v) {
-                                    oVar = oVarF;
-                                    break loop5;
-                                }
-                                if ((oVarF.f12602c & 1024) == 0 && (oVarF instanceof AbstractC2291m)) {
-                                    int i19 = 0;
-                                    for (S0.o oVar6 = ((AbstractC2291m) oVarF).f43401p; oVar6 != null; oVar6 = oVar6.f12605f) {
-                                        if ((oVar6.f12602c & 1024) != 0) {
-                                            i19++;
-                                            if (i19 == 1) {
-                                                oVarF = oVar6;
-                                            } else {
-                                                if (eVar == null) {
-                                                    eVar = new H0.e(new S0.o[16]);
-                                                }
-                                                if (oVarF != null) {
-                                                    eVar.b(oVarF);
-                                                    oVarF = null;
-                                                }
-                                                eVar.b(oVar6);
-                                            }
-                                        }
-                                    }
-                                    if (i19 == 1) {
-                                    }
-                                }
-                                oVarF = AbstractC2284f.f(eVar);
-                            }
-                        }
-                        oVar2 = oVar2.f12604e;
-                    }
-                }
-                hV = hV.F();
-                oVar2 = (hV != null || (fVar2 = hV.f43173E) == null) ? null : (w0) fVar2.f36684f;
-            }
-            if (oVar != null) {
-                return ((Boolean) fVar.e(vVar)).booleanValue();
-            }
-        }
-        return false;
-    }
-
-    public static final Integer C(int i10) {
-        if (i10 == 5) {
-            return 33;
-        }
-        if (i10 == 6) {
-            return Integer.valueOf(OnLoginDoneListener.UNISDK_BIND_OK);
-        }
-        if (i10 == 3) {
-            return 17;
-        }
-        if (i10 == 4) {
-            return 66;
-        }
-        if (i10 == 1) {
-            return 2;
-        }
-        return i10 == 2 ? 1 : null;
-    }
-
-    public static final d D(int i10) {
-        if (i10 == 1) {
-            return new d(2);
-        }
-        if (i10 == 2) {
-            return new d(1);
-        }
-        if (i10 == 17) {
-            return new d(3);
-        }
-        if (i10 == 33) {
-            return new d(5);
-        }
-        if (i10 == 66) {
-            return new d(4);
-        }
-        if (i10 != 130) {
-            return null;
-        }
-        return new d(6);
-    }
-
-    public static final Boolean E(int i10, Q1.f fVar, v vVar, Y0.c cVar) {
-        int iOrdinal = vVar.U0().ordinal();
-        if (iOrdinal != 0) {
-            if (iOrdinal == 1) {
-                v vVarN = n(vVar);
-                if (vVarN == null) {
-                    throw new IllegalStateException("ActiveParent must have a focusedChild");
-                }
-                int iOrdinal2 = vVarN.U0().ordinal();
-                if (iOrdinal2 != 0) {
-                    if (iOrdinal2 == 1) {
-                        Boolean boolE = E(i10, fVar, vVarN, cVar);
-                        if (!Oe.k.a(boolE, Boolean.FALSE)) {
-                            return boolE;
-                        }
-                        if (cVar == null) {
-                            if (vVarN.U0() != u.f15210b) {
-                                throw new IllegalStateException("Searching for active node in inactive hierarchy");
-                            }
-                            v vVarG = g(vVarN);
-                            if (vVarG == null) {
-                                throw new IllegalStateException("ActiveParent must have a focusedChild");
-                            }
-                            cVar = j(vVarG);
-                        }
-                        return Boolean.valueOf(l(i10, fVar, vVar, cVar));
-                    }
-                    if (iOrdinal2 != 2) {
-                        if (iOrdinal2 != 3) {
-                            throw new K4.a();
-                        }
-                        throw new IllegalStateException("ActiveParent must have a focusedChild");
-                    }
-                }
-                if (cVar == null) {
-                    cVar = j(vVarN);
-                }
-                return Boolean.valueOf(l(i10, fVar, vVar, cVar));
-            }
-            if (iOrdinal != 2) {
-                if (iOrdinal != 3) {
-                    throw new K4.a();
-                }
-                if (vVar.T0().f15195a) {
-                    return (Boolean) fVar.e(vVar);
-                }
-                return cVar == null ? Boolean.valueOf(i(vVar, i10, fVar)) : Boolean.valueOf(A(i10, fVar, vVar, cVar));
-            }
-        }
-        return Boolean.valueOf(i(vVar, i10, fVar));
-    }
-
-    /* JADX WARN: Code duplicated, block: B:38:0x007c A[RETURN] */
-    public static final boolean a(v vVar, Q1.f fVar) {
-        int iOrdinal = vVar.U0().ordinal();
-        if (iOrdinal != 0) {
-            if (iOrdinal == 1) {
-                v vVarN = n(vVar);
-                if (vVarN == null) {
-                    throw new IllegalStateException("ActiveParent must have a focusedChild");
-                }
-                int iOrdinal2 = vVarN.U0().ordinal();
-                if (iOrdinal2 != 0) {
-                    if (iOrdinal2 == 1) {
-                        if (a(vVarN, fVar) || m(vVar, vVarN, 2, fVar) || (vVarN.T0().f15195a && ((Boolean) fVar.e(vVarN)).booleanValue())) {
-                            return true;
-                        }
-                        return false;
-                    }
-                    if (iOrdinal2 != 2) {
-                        if (iOrdinal2 != 3) {
-                            throw new K4.a();
-                        }
-                        throw new IllegalStateException("ActiveParent must have a focusedChild");
-                    }
-                }
-                return m(vVar, vVarN, 2, fVar);
-            }
-            if (iOrdinal != 2) {
-                if (iOrdinal != 3) {
-                    throw new K4.a();
-                }
-                if (!w(vVar, fVar)) {
-                    if (!(vVar.T0().f15195a ? ((Boolean) fVar.e(vVar)).booleanValue() : false)) {
-                        return false;
-                    }
-                }
-                return true;
-            }
-        }
-        return w(vVar, fVar);
-    }
-
-    public static final boolean b(Y0.c cVar, Y0.c cVar2, Y0.c cVar3, int i10) {
-        float f10;
-        float f11;
-        boolean zC = c(i10, cVar3, cVar);
-        float f12 = cVar3.f15894b;
-        float f13 = cVar3.f15896d;
-        float f14 = cVar3.f15893a;
-        float f15 = cVar3.f15895c;
-        float f16 = cVar.f15896d;
-        float f17 = cVar.f15894b;
-        float f18 = cVar.f15895c;
-        float f19 = cVar.f15893a;
-        if (zC || !c(i10, cVar2, cVar)) {
-            return false;
-        }
-        if (i10 == 3) {
-            if (f19 < f15) {
-                return true;
-            }
-        } else if (i10 == 4) {
-            if (f18 > f14) {
-                return true;
-            }
-        } else if (i10 == 5) {
-            if (f17 < f13) {
-                return true;
-            }
-        } else {
-            if (i10 != 6) {
-                throw new IllegalStateException("This function should only be used for 2-D focus search");
-            }
-            if (f16 > f12) {
-                return true;
-            }
-        }
-        if (i10 == 3 || i10 == 4) {
-            return true;
-        }
-        if (i10 == 3) {
-            f10 = f19 - cVar2.f15895c;
-        } else if (i10 == 4) {
-            f10 = cVar2.f15893a - f18;
-        } else if (i10 == 5) {
-            f10 = f17 - cVar2.f15896d;
-        } else {
-            if (i10 != 6) {
-                throw new IllegalStateException("This function should only be used for 2-D focus search");
-            }
-            f10 = cVar2.f15894b - f16;
-        }
-        if (f10 < 0.0f) {
-            f10 = 0.0f;
-        }
-        if (i10 == 3) {
-            f11 = f19 - f14;
-        } else if (i10 == 4) {
-            f11 = f15 - f18;
-        } else if (i10 == 5) {
-            f11 = f17 - f12;
-        } else {
-            if (i10 != 6) {
-                throw new IllegalStateException("This function should only be used for 2-D focus search");
-            }
-            f11 = f13 - f16;
-        }
-        if (f11 < 1.0f) {
-            f11 = 1.0f;
-        }
-        return f10 < f11;
-    }
-
-    public static final boolean c(int i10, Y0.c cVar, Y0.c cVar2) {
-        if (i10 == 3 || i10 == 4) {
-            return cVar.f15896d > cVar2.f15894b && cVar.f15894b < cVar2.f15896d;
-        }
-        if (i10 == 5 || i10 == 6) {
-            return cVar.f15895c > cVar2.f15893a && cVar.f15893a < cVar2.f15895c;
-        }
-        throw new IllegalStateException("This function should only be used for 2-D focus search");
-    }
-
-    public static final Y0.c d(View view, AndroidComposeView androidComposeView) {
-        int[] iArr = f15172a;
-        view.getLocationInWindow(iArr);
-        int i10 = iArr[0];
-        int i11 = iArr[1];
-        androidComposeView.getLocationInWindow(iArr);
-        float f10 = i10 - iArr[0];
-        float f11 = i11 - iArr[1];
-        return new Y0.c(f10, f11, view.getWidth() + f10, view.getHeight() + f11);
-    }
-
-    public static final boolean e(v vVar, boolean z) {
-        int iOrdinal = vVar.U0().ordinal();
-        if (iOrdinal == 0) {
-            ((l) AbstractC2284f.w(vVar).getFocusOwner()).i(null);
-            vVar.S0(u.f15209a, u.f15212d);
-            return true;
-        }
-        if (iOrdinal == 1) {
-            v vVarN = n(vVar);
-            if (!(vVarN != null ? e(vVarN, z) : true)) {
-                return false;
-            }
-            vVar.S0(u.f15210b, u.f15212d);
-            return true;
-        }
-        if (iOrdinal != 2) {
-            if (iOrdinal == 3) {
-                return true;
-            }
-            throw new K4.a();
-        }
-        if (z) {
-            ((l) AbstractC2284f.w(vVar).getFocusOwner()).i(null);
-            vVar.S0(u.f15211c, u.f15212d);
-        }
-        return z;
-    }
-
-    public static final void f(v vVar, H0.e eVar) {
-        if (!vVar.f12600a.f12611n) {
-            p190n1.a.b("visitChildren called on an unattached node");
-        }
-        H0.e eVar2 = new H0.e(new S0.o[16]);
-        S0.o oVar = vVar.f12600a;
-        S0.o oVar2 = oVar.f12605f;
-        if (oVar2 == null) {
-            AbstractC2284f.b(eVar2, oVar);
-        } else {
-            eVar2.b(oVar2);
-        }
-        while (true) {
-            int i10 = eVar2.f6900c;
+            int i10 = eVar2.f7375c;
             if (i10 == 0) {
-                return;
+                break;
             }
             S0.o oVarF = (S0.o) eVar2.l(i10 - 1);
-            if ((oVarF.f12603d & 1024) == 0) {
-                AbstractC2284f.b(eVar2, oVarF);
+            if ((oVarF.f12650d & 1024) == 0) {
+                AbstractC2293f.b(eVar2, oVarF);
             } else {
                 while (oVarF != null) {
-                    if ((oVarF.f12602c & 1024) != 0) {
+                    if ((oVarF.f12649c & 1024) != 0) {
                         H0.e eVar3 = null;
                         while (oVarF != null) {
                             if (oVarF instanceof v) {
                                 v vVar2 = (v) oVarF;
-                                if (vVar2.f12611n && !AbstractC2284f.v(vVar2).f43182O) {
-                                    if (vVar2.T0().f15195a) {
-                                        eVar.b(vVar2);
-                                    } else {
-                                        f(vVar2, eVar);
-                                    }
+                                if (vVar2.f12658n) {
+                                    eVar.b(vVar2);
                                 }
-                            } else if ((oVarF.f12602c & 1024) != 0 && (oVarF instanceof AbstractC2291m)) {
+                            } else if ((oVarF.f12649c & 1024) != 0 && (oVarF instanceof AbstractC2300m)) {
                                 int i11 = 0;
-                                for (S0.o oVar3 = ((AbstractC2291m) oVarF).f43401p; oVar3 != null; oVar3 = oVar3.f12605f) {
-                                    if ((oVar3.f12602c & 1024) != 0) {
+                                for (S0.o oVar3 = ((AbstractC2300m) oVarF).f43874p; oVar3 != null; oVar3 = oVar3.f12652f) {
+                                    if ((oVar3.f12649c & 1024) != 0) {
                                         i11++;
                                         if (i11 == 1) {
                                             oVarF = oVar3;
@@ -634,46 +78,602 @@ public abstract class f {
                                 if (i11 == 1) {
                                 }
                             }
-                            oVarF = AbstractC2284f.f(eVar3);
+                            oVarF = AbstractC2293f.f(eVar3);
                         }
                         break;
                     }
-                    oVarF = oVarF.f12605f;
+                    oVarF = oVarF.f12652f;
+                }
+            }
+        }
+        while (eVar.f7375c != 0 && (vVarH = h(eVar, cVar, i7)) != null) {
+            if (vVarH.T0().f15454a) {
+                return ((Boolean) xVar.f(vVarH)).booleanValue();
+            }
+            if (l(i7, xVar, vVarH, cVar)) {
+                return true;
+            }
+            eVar.k(vVarH);
+        }
+        return false;
+    }
+
+    /* JADX WARN: Code duplicated, block: B:100:0x014c  */
+    /* JADX WARN: Code duplicated, block: B:129:0x019e  */
+    /* JADX WARN: Code duplicated, block: B:158:0x014a A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:166:0x0187 A[SYNTHETIC] */
+    /* JADX WARN: Code duplicated, block: B:87:0x011f  */
+    /* JADX WARN: Code duplicated, block: B:90:0x012e  */
+    /* JADX WARN: Code duplicated, block: B:92:0x013a A[ADDED_TO_REGION, LOOP:6: B:92:0x013a->B:120:0x0187, LOOP_START, PHI: r13
+      0x013a: PHI (r13v15 S0.o) = (r13v9 S0.o), (r13v16 S0.o) binds: [B:91:0x0138, B:120:0x0187] A[DONT_GENERATE, DONT_INLINE]] */
+    /* JADX WARN: Code duplicated, block: B:93:0x013c  */
+    /* JADX WARN: Code duplicated, block: B:95:0x0142  */
+    /* JADX WARN: Code duplicated, block: B:97:0x0146  */
+    public static final boolean B(v vVar, v vVar2, int i7, Bg.x xVar) {
+        S0.o oVar;
+        S0.o oVar2;
+        H hV;
+        ia.f fVar;
+        S0.o oVarF;
+        H0.e eVar;
+        if (vVar.U0() != u.f15469b) {
+            throw new IllegalStateException("This function should only be used within a parent that has focus.");
+        }
+        Object[] objArr = new v[16];
+        if (!vVar.f12647a.f12658n) {
+            p192n1.a.b("visitChildren called on an unattached node");
+        }
+        H0.e eVar2 = new H0.e(new S0.o[16]);
+        S0.o oVar3 = vVar.f12647a;
+        S0.o oVar4 = oVar3.f12652f;
+        if (oVar4 == null) {
+            AbstractC2293f.b(eVar2, oVar3);
+        } else {
+            eVar2.b(oVar4);
+        }
+        int i10 = 0;
+        while (true) {
+            int i11 = eVar2.f7375c;
+            oVar = null;
+            if (i11 == 0) {
+                break;
+            }
+            S0.o oVarF2 = (S0.o) eVar2.l(i11 - 1);
+            if ((oVarF2.f12650d & 1024) == 0) {
+                AbstractC2293f.b(eVar2, oVarF2);
+            } else {
+                while (oVarF2 != null) {
+                    if ((oVarF2.f12649c & 1024) != 0) {
+                        H0.e eVar3 = null;
+                        while (oVarF2 != null) {
+                            if (oVarF2 instanceof v) {
+                                v vVar3 = (v) oVarF2;
+                                int i12 = i10 + 1;
+                                if (objArr.length < i12) {
+                                    int length = objArr.length;
+                                    Object[] objArr2 = new Object[Math.max(i12, length * 2)];
+                                    System.arraycopy(objArr, 0, objArr2, 0, length);
+                                    objArr = objArr2;
+                                }
+                                objArr[i10] = vVar3;
+                                i10 = i12;
+                            } else if ((oVarF2.f12649c & 1024) != 0 && (oVarF2 instanceof AbstractC2300m)) {
+                                int i13 = 0;
+                                for (S0.o oVar5 = ((AbstractC2300m) oVarF2).f43874p; oVar5 != null; oVar5 = oVar5.f12652f) {
+                                    if ((oVar5.f12649c & 1024) != 0) {
+                                        i13++;
+                                        if (i13 == 1) {
+                                            oVarF2 = oVar5;
+                                        } else {
+                                            if (eVar3 == null) {
+                                                eVar3 = new H0.e(new S0.o[16]);
+                                            }
+                                            if (oVarF2 != null) {
+                                                eVar3.b(oVarF2);
+                                                oVarF2 = null;
+                                            }
+                                            eVar3.b(oVar5);
+                                        }
+                                    }
+                                }
+                                if (i13 == 1) {
+                                }
+                            }
+                            oVarF2 = AbstractC2293f.f(eVar3);
+                        }
+                        break;
+                    }
+                    oVarF2 = oVarF2.f12652f;
+                }
+            }
+        }
+        Be.k.t0(objArr, w.f15477a, 0, i10);
+        if (i7 != 1) {
+            if (i7 != 2) {
+                throw new IllegalStateException("This function should only be used for 1-D focus search");
+            }
+            We.h hVarJ = p321w7.c.J(0, i10);
+            int i14 = hVarJ.f15154a;
+            int i15 = hVarJ.f15155b;
+            if (i14 <= i15) {
+                boolean z = false;
+                while (true) {
+                    if (z) {
+                        v vVar4 = (v) objArr[i15];
+                        if (r(vVar4) && a(vVar4, xVar)) {
+                            return true;
+                        }
+                    }
+                    if (Qe.k.a(objArr[i15], vVar2)) {
+                        z = true;
+                    }
+                    if (i15 == i14) {
+                        break;
+                    }
+                    i15--;
+                }
+            }
+            if (i7 != 1) {
+                if (!vVar.f12647a.f12658n) {
+                    p192n1.a.b("visitAncestors called on an unattached node");
+                }
+                oVar2 = vVar.f12647a.f12651e;
+                hV = AbstractC2293f.v(vVar);
+                loop5: while (hV != null) {
+                    if ((((S0.o) hV.f43646E.f37935g).f12650d & 1024) != 0) {
+                        while (oVar2 != null) {
+                            if ((oVar2.f12649c & 1024) != 0) {
+                                oVarF = oVar2;
+                                eVar = null;
+                                while (oVarF != null) {
+                                    if (oVarF instanceof v) {
+                                        oVar = oVarF;
+                                        break loop5;
+                                    }
+                                    if ((oVarF.f12649c & 1024) == 0) {
+                                    }
+                                    oVarF = AbstractC2293f.f(eVar);
+                                }
+                            }
+                            oVar2 = oVar2.f12651e;
+                        }
+                    }
+                    hV = hV.F();
+                    if (hV != null) {
+                    }
+                }
+                if (oVar != null) {
+                    return ((Boolean) xVar.f(vVar)).booleanValue();
+                }
+            }
+            return false;
+        }
+        We.h hVarJ2 = p321w7.c.J(0, i10);
+        int i16 = hVarJ2.f15154a;
+        int i17 = hVarJ2.f15155b;
+        if (i16 <= i17) {
+            boolean z2 = false;
+            while (true) {
+                if (z2) {
+                    v vVar5 = (v) objArr[i16];
+                    if (r(vVar5) && k(vVar5, xVar)) {
+                        return true;
+                    }
+                }
+                if (Qe.k.a(objArr[i16], vVar2)) {
+                    z2 = true;
+                }
+                if (i16 == i17) {
+                    break;
+                }
+                i16++;
+            }
+        }
+        if (i7 != 1 && vVar.T0().f15454a) {
+            if (!vVar.f12647a.f12658n) {
+                p192n1.a.b("visitAncestors called on an unattached node");
+            }
+            oVar2 = vVar.f12647a.f12651e;
+            hV = AbstractC2293f.v(vVar);
+            loop5: while (hV != null) {
+                if ((((S0.o) hV.f43646E.f37935g).f12650d & 1024) != 0) {
+                    while (oVar2 != null) {
+                        if ((oVar2.f12649c & 1024) != 0) {
+                            oVarF = oVar2;
+                            eVar = null;
+                            while (oVarF != null) {
+                                if (oVarF instanceof v) {
+                                    oVar = oVarF;
+                                    break loop5;
+                                }
+                                if ((oVarF.f12649c & 1024) == 0 && (oVarF instanceof AbstractC2300m)) {
+                                    int i18 = 0;
+                                    for (S0.o oVar6 = ((AbstractC2300m) oVarF).f43874p; oVar6 != null; oVar6 = oVar6.f12652f) {
+                                        if ((oVar6.f12649c & 1024) != 0) {
+                                            i18++;
+                                            if (i18 == 1) {
+                                                oVarF = oVar6;
+                                            } else {
+                                                if (eVar == null) {
+                                                    eVar = new H0.e(new S0.o[16]);
+                                                }
+                                                if (oVarF != null) {
+                                                    eVar.b(oVarF);
+                                                    oVarF = null;
+                                                }
+                                                eVar.b(oVar6);
+                                            }
+                                        }
+                                    }
+                                    if (i18 == 1) {
+                                    }
+                                }
+                                oVarF = AbstractC2293f.f(eVar);
+                            }
+                        }
+                        oVar2 = oVar2.f12651e;
+                    }
+                }
+                hV = hV.F();
+                oVar2 = (hV != null || (fVar = hV.f43646E) == null) ? null : (w0) fVar.f37934f;
+            }
+            if (oVar != null) {
+                return ((Boolean) xVar.f(vVar)).booleanValue();
+            }
+        }
+        return false;
+    }
+
+    public static final Integer C(int i7) {
+        if (i7 == 5) {
+            return 33;
+        }
+        if (i7 == 6) {
+            return Integer.valueOf(OnLoginDoneListener.UNISDK_BIND_OK);
+        }
+        if (i7 == 3) {
+            return 17;
+        }
+        if (i7 == 4) {
+            return 66;
+        }
+        if (i7 == 1) {
+            return 2;
+        }
+        return i7 == 2 ? 1 : null;
+    }
+
+    public static final d D(int i7) {
+        if (i7 == 1) {
+            return new d(2);
+        }
+        if (i7 == 2) {
+            return new d(1);
+        }
+        if (i7 == 17) {
+            return new d(3);
+        }
+        if (i7 == 33) {
+            return new d(5);
+        }
+        if (i7 == 66) {
+            return new d(4);
+        }
+        if (i7 != 130) {
+            return null;
+        }
+        return new d(6);
+    }
+
+    public static final Boolean E(int i7, Bg.x xVar, v vVar, Y0.c cVar) {
+        int iOrdinal = vVar.U0().ordinal();
+        if (iOrdinal != 0) {
+            if (iOrdinal == 1) {
+                v vVarN = n(vVar);
+                if (vVarN == null) {
+                    throw new IllegalStateException("ActiveParent must have a focusedChild");
+                }
+                int iOrdinal2 = vVarN.U0().ordinal();
+                if (iOrdinal2 != 0) {
+                    if (iOrdinal2 == 1) {
+                        Boolean boolE = E(i7, xVar, vVarN, cVar);
+                        if (!Qe.k.a(boolE, Boolean.FALSE)) {
+                            return boolE;
+                        }
+                        if (cVar == null) {
+                            if (vVarN.U0() != u.f15469b) {
+                                throw new IllegalStateException("Searching for active node in inactive hierarchy");
+                            }
+                            v vVarG = g(vVarN);
+                            if (vVarG == null) {
+                                throw new IllegalStateException("ActiveParent must have a focusedChild");
+                            }
+                            cVar = j(vVarG);
+                        }
+                        return Boolean.valueOf(l(i7, xVar, vVar, cVar));
+                    }
+                    if (iOrdinal2 != 2) {
+                        if (iOrdinal2 != 3) {
+                            throw new Ae.g();
+                        }
+                        throw new IllegalStateException("ActiveParent must have a focusedChild");
+                    }
+                }
+                if (cVar == null) {
+                    cVar = j(vVarN);
+                }
+                return Boolean.valueOf(l(i7, xVar, vVar, cVar));
+            }
+            if (iOrdinal != 2) {
+                if (iOrdinal != 3) {
+                    throw new Ae.g();
+                }
+                if (vVar.T0().f15454a) {
+                    return (Boolean) xVar.f(vVar);
+                }
+                return cVar == null ? Boolean.valueOf(i(vVar, i7, xVar)) : Boolean.valueOf(A(i7, xVar, vVar, cVar));
+            }
+        }
+        return Boolean.valueOf(i(vVar, i7, xVar));
+    }
+
+    /* JADX WARN: Code duplicated, block: B:38:0x007c A[RETURN] */
+    public static final boolean a(v vVar, Bg.x xVar) {
+        int iOrdinal = vVar.U0().ordinal();
+        if (iOrdinal != 0) {
+            if (iOrdinal == 1) {
+                v vVarN = n(vVar);
+                if (vVarN == null) {
+                    throw new IllegalStateException("ActiveParent must have a focusedChild");
+                }
+                int iOrdinal2 = vVarN.U0().ordinal();
+                if (iOrdinal2 != 0) {
+                    if (iOrdinal2 == 1) {
+                        if (a(vVarN, xVar) || m(vVar, vVarN, 2, xVar) || (vVarN.T0().f15454a && ((Boolean) xVar.f(vVarN)).booleanValue())) {
+                            return true;
+                        }
+                        return false;
+                    }
+                    if (iOrdinal2 != 2) {
+                        if (iOrdinal2 != 3) {
+                            throw new Ae.g();
+                        }
+                        throw new IllegalStateException("ActiveParent must have a focusedChild");
+                    }
+                }
+                return m(vVar, vVarN, 2, xVar);
+            }
+            if (iOrdinal != 2) {
+                if (iOrdinal != 3) {
+                    throw new Ae.g();
+                }
+                if (!w(vVar, xVar)) {
+                    if (!(vVar.T0().f15454a ? ((Boolean) xVar.f(vVar)).booleanValue() : false)) {
+                        return false;
+                    }
+                }
+                return true;
+            }
+        }
+        return w(vVar, xVar);
+    }
+
+    public static final boolean b(Y0.c cVar, Y0.c cVar2, Y0.c cVar3, int i7) {
+        float f10;
+        float f11;
+        boolean zC = c(i7, cVar3, cVar);
+        float f12 = cVar3.f15888b;
+        float f13 = cVar3.f15890d;
+        float f14 = cVar3.f15887a;
+        float f15 = cVar3.f15889c;
+        float f16 = cVar.f15890d;
+        float f17 = cVar.f15888b;
+        float f18 = cVar.f15889c;
+        float f19 = cVar.f15887a;
+        if (zC || !c(i7, cVar2, cVar)) {
+            return false;
+        }
+        if (i7 == 3) {
+            if (f19 < f15) {
+                return true;
+            }
+        } else if (i7 == 4) {
+            if (f18 > f14) {
+                return true;
+            }
+        } else if (i7 == 5) {
+            if (f17 < f13) {
+                return true;
+            }
+        } else {
+            if (i7 != 6) {
+                throw new IllegalStateException("This function should only be used for 2-D focus search");
+            }
+            if (f16 > f12) {
+                return true;
+            }
+        }
+        if (i7 == 3 || i7 == 4) {
+            return true;
+        }
+        if (i7 == 3) {
+            f10 = f19 - cVar2.f15889c;
+        } else if (i7 == 4) {
+            f10 = cVar2.f15887a - f18;
+        } else if (i7 == 5) {
+            f10 = f17 - cVar2.f15890d;
+        } else {
+            if (i7 != 6) {
+                throw new IllegalStateException("This function should only be used for 2-D focus search");
+            }
+            f10 = cVar2.f15888b - f16;
+        }
+        if (f10 < 0.0f) {
+            f10 = 0.0f;
+        }
+        if (i7 == 3) {
+            f11 = f19 - f14;
+        } else if (i7 == 4) {
+            f11 = f15 - f18;
+        } else if (i7 == 5) {
+            f11 = f17 - f12;
+        } else {
+            if (i7 != 6) {
+                throw new IllegalStateException("This function should only be used for 2-D focus search");
+            }
+            f11 = f13 - f16;
+        }
+        if (f11 < 1.0f) {
+            f11 = 1.0f;
+        }
+        return f10 < f11;
+    }
+
+    public static final boolean c(int i7, Y0.c cVar, Y0.c cVar2) {
+        if (i7 == 3 || i7 == 4) {
+            return cVar.f15890d > cVar2.f15888b && cVar.f15888b < cVar2.f15890d;
+        }
+        if (i7 == 5 || i7 == 6) {
+            return cVar.f15889c > cVar2.f15887a && cVar.f15887a < cVar2.f15889c;
+        }
+        throw new IllegalStateException("This function should only be used for 2-D focus search");
+    }
+
+    public static final Y0.c d(View view, AndroidComposeView androidComposeView) {
+        int[] iArr = f15431a;
+        view.getLocationInWindow(iArr);
+        int i7 = iArr[0];
+        int i10 = iArr[1];
+        androidComposeView.getLocationInWindow(iArr);
+        float f10 = i7 - iArr[0];
+        float f11 = i10 - iArr[1];
+        return new Y0.c(f10, f11, view.getWidth() + f10, view.getHeight() + f11);
+    }
+
+    public static final boolean e(v vVar, boolean z) {
+        int iOrdinal = vVar.U0().ordinal();
+        if (iOrdinal == 0) {
+            ((l) AbstractC2293f.w(vVar).getFocusOwner()).i(null);
+            vVar.S0(u.f15468a, u.f15471d);
+            return true;
+        }
+        if (iOrdinal == 1) {
+            v vVarN = n(vVar);
+            if (!(vVarN != null ? e(vVarN, z) : true)) {
+                return false;
+            }
+            vVar.S0(u.f15469b, u.f15471d);
+            return true;
+        }
+        if (iOrdinal != 2) {
+            if (iOrdinal == 3) {
+                return true;
+            }
+            throw new Ae.g();
+        }
+        if (z) {
+            ((l) AbstractC2293f.w(vVar).getFocusOwner()).i(null);
+            vVar.S0(u.f15470c, u.f15471d);
+        }
+        return z;
+    }
+
+    public static final void f(v vVar, H0.e eVar) {
+        if (!vVar.f12647a.f12658n) {
+            p192n1.a.b("visitChildren called on an unattached node");
+        }
+        H0.e eVar2 = new H0.e(new S0.o[16]);
+        S0.o oVar = vVar.f12647a;
+        S0.o oVar2 = oVar.f12652f;
+        if (oVar2 == null) {
+            AbstractC2293f.b(eVar2, oVar);
+        } else {
+            eVar2.b(oVar2);
+        }
+        while (true) {
+            int i7 = eVar2.f7375c;
+            if (i7 == 0) {
+                return;
+            }
+            S0.o oVarF = (S0.o) eVar2.l(i7 - 1);
+            if ((oVarF.f12650d & 1024) == 0) {
+                AbstractC2293f.b(eVar2, oVarF);
+            } else {
+                while (oVarF != null) {
+                    if ((oVarF.f12649c & 1024) != 0) {
+                        H0.e eVar3 = null;
+                        while (oVarF != null) {
+                            if (oVarF instanceof v) {
+                                v vVar2 = (v) oVarF;
+                                if (vVar2.f12658n && !AbstractC2293f.v(vVar2).f43655O) {
+                                    if (vVar2.T0().f15454a) {
+                                        eVar.b(vVar2);
+                                    } else {
+                                        f(vVar2, eVar);
+                                    }
+                                }
+                            } else if ((oVarF.f12649c & 1024) != 0 && (oVarF instanceof AbstractC2300m)) {
+                                int i10 = 0;
+                                for (S0.o oVar3 = ((AbstractC2300m) oVarF).f43874p; oVar3 != null; oVar3 = oVar3.f12652f) {
+                                    if ((oVar3.f12649c & 1024) != 0) {
+                                        i10++;
+                                        if (i10 == 1) {
+                                            oVarF = oVar3;
+                                        } else {
+                                            if (eVar3 == null) {
+                                                eVar3 = new H0.e(new S0.o[16]);
+                                            }
+                                            if (oVarF != null) {
+                                                eVar3.b(oVarF);
+                                                oVarF = null;
+                                            }
+                                            eVar3.b(oVar3);
+                                        }
+                                    }
+                                }
+                                if (i10 == 1) {
+                                }
+                            }
+                            oVarF = AbstractC2293f.f(eVar3);
+                        }
+                        break;
+                    }
+                    oVarF = oVarF.f12652f;
                 }
             }
         }
     }
 
     public static final v g(v vVar) {
-        v vVar2 = ((l) AbstractC2284f.w(vVar).getFocusOwner()).f15190h;
-        if (vVar2 == null || !vVar2.f12611n) {
+        v vVar2 = ((l) AbstractC2293f.w(vVar).getFocusOwner()).f15449h;
+        if (vVar2 == null || !vVar2.f12658n) {
             return null;
         }
         return vVar2;
     }
 
-    public static final v h(H0.e eVar, Y0.c cVar, int i10) {
+    public static final v h(H0.e eVar, Y0.c cVar, int i7) {
         Y0.c cVarI;
-        if (i10 == 3) {
-            cVarI = cVar.i((cVar.f15895c - cVar.f15893a) + 1, 0.0f);
-        } else if (i10 == 4) {
-            cVarI = cVar.i(-((cVar.f15895c - cVar.f15893a) + 1), 0.0f);
-        } else if (i10 == 5) {
-            cVarI = cVar.i(0.0f, (cVar.f15896d - cVar.f15894b) + 1);
+        if (i7 == 3) {
+            cVarI = cVar.i((cVar.f15889c - cVar.f15887a) + 1, 0.0f);
+        } else if (i7 == 4) {
+            cVarI = cVar.i(-((cVar.f15889c - cVar.f15887a) + 1), 0.0f);
+        } else if (i7 == 5) {
+            cVarI = cVar.i(0.0f, (cVar.f15890d - cVar.f15888b) + 1);
         } else {
-            if (i10 != 6) {
+            if (i7 != 6) {
                 throw new IllegalStateException("This function should only be used for 2-D focus search");
             }
-            cVarI = cVar.i(0.0f, -((cVar.f15896d - cVar.f15894b) + 1));
+            cVarI = cVar.i(0.0f, -((cVar.f15890d - cVar.f15888b) + 1));
         }
-        Object[] objArr = eVar.f6898a;
-        int i11 = eVar.f6900c;
+        Object[] objArr = eVar.f7373a;
+        int i10 = eVar.f7375c;
         v vVar = null;
-        for (int i12 = 0; i12 < i11; i12++) {
-            v vVar2 = (v) objArr[i12];
+        for (int i11 = 0; i11 < i10; i11++) {
+            v vVar2 = (v) objArr[i11];
             if (r(vVar2)) {
                 Y0.c cVarJ = j(vVar2);
-                if (o(cVarJ, cVarI, cVar, i10)) {
+                if (o(cVarJ, cVarI, cVar, i7)) {
                     vVar = vVar2;
                     cVarI = cVarJ;
                 }
@@ -682,83 +682,83 @@ public abstract class f {
         return vVar;
     }
 
-    public static final boolean i(v vVar, int i10, Ne.d dVar) {
+    public static final boolean i(v vVar, int i7, Pe.d dVar) {
         Y0.c cVar;
         H0.e eVar = new H0.e(new v[16]);
         f(vVar, eVar);
-        int i11 = eVar.f6900c;
-        if (i11 <= 1) {
-            v vVar2 = (v) (i11 == 0 ? null : eVar.f6898a[0]);
+        int i10 = eVar.f7375c;
+        if (i10 <= 1) {
+            v vVar2 = (v) (i10 == 0 ? null : eVar.f7373a[0]);
             if (vVar2 != null) {
-                return ((Boolean) dVar.e(vVar2)).booleanValue();
+                return ((Boolean) dVar.f(vVar2)).booleanValue();
             }
         } else {
-            if (i10 == 7) {
-                i10 = 4;
+            if (i7 == 7) {
+                i7 = 4;
             }
-            if (i10 == 4 || i10 == 6) {
+            if (i7 == 4 || i7 == 6) {
                 Y0.c cVarJ = j(vVar);
-                float f10 = cVarJ.f15893a;
-                float f11 = cVarJ.f15894b;
+                float f10 = cVarJ.f15887a;
+                float f11 = cVarJ.f15888b;
                 cVar = new Y0.c(f10, f11, f10, f11);
             } else {
-                if (i10 != 3 && i10 != 5) {
+                if (i7 != 3 && i7 != 5) {
                     throw new IllegalStateException("This function should only be used for 2-D focus search");
                 }
                 Y0.c cVarJ2 = j(vVar);
-                float f12 = cVarJ2.f15895c;
-                float f13 = cVarJ2.f15896d;
+                float f12 = cVarJ2.f15889c;
+                float f13 = cVarJ2.f15890d;
                 cVar = new Y0.c(f12, f13, f12, f13);
             }
-            v vVarH = h(eVar, cVar, i10);
+            v vVarH = h(eVar, cVar, i7);
             if (vVarH != null) {
-                return ((Boolean) dVar.e(vVarH)).booleanValue();
+                return ((Boolean) dVar.f(vVarH)).booleanValue();
             }
         }
         return false;
     }
 
     public static final Y0.c j(v vVar) {
-        e0 e0Var = vVar.f12607h;
-        return e0Var != null ? k0.i(e0Var).e(e0Var, false) : Y0.c.f15892e;
+        e0 e0Var = vVar.f12654h;
+        return e0Var != null ? k0.i(e0Var).e(e0Var, false) : Y0.c.f15886e;
     }
 
-    public static final boolean k(v vVar, Q1.f fVar) {
+    public static final boolean k(v vVar, Bg.x xVar) {
         int iOrdinal = vVar.U0().ordinal();
         if (iOrdinal != 0) {
             if (iOrdinal == 1) {
                 v vVarN = n(vVar);
                 if (vVarN != null) {
-                    return k(vVarN, fVar) || m(vVar, vVarN, 1, fVar);
+                    return k(vVarN, xVar) || m(vVar, vVarN, 1, xVar);
                 }
                 throw new IllegalStateException("ActiveParent must have a focusedChild");
             }
             if (iOrdinal != 2) {
                 if (iOrdinal == 3) {
-                    return vVar.T0().f15195a ? ((Boolean) fVar.e(vVar)).booleanValue() : x(vVar, fVar);
+                    return vVar.T0().f15454a ? ((Boolean) xVar.f(vVar)).booleanValue() : x(vVar, xVar);
                 }
-                throw new K4.a();
+                throw new Ae.g();
             }
         }
-        return x(vVar, fVar);
+        return x(vVar, xVar);
     }
 
-    public static final boolean l(int i10, Q1.f fVar, v vVar, Y0.c cVar) {
-        if (A(i10, fVar, vVar, cVar)) {
+    public static final boolean l(int i7, Bg.x xVar, v vVar, Y0.c cVar) {
+        if (A(i7, xVar, vVar, cVar)) {
             return true;
         }
-        Boolean bool = (Boolean) z(vVar, i10, new x(((l) AbstractC2284f.w(vVar).getFocusOwner()).f15190h, vVar, cVar, i10, fVar, 1));
+        Boolean bool = (Boolean) z(vVar, i7, new x(((l) AbstractC2293f.w(vVar).getFocusOwner()).f15449h, vVar, cVar, i7, xVar, 1));
         if (bool != null) {
             return bool.booleanValue();
         }
         return false;
     }
 
-    public static final boolean m(v vVar, v vVar2, int i10, Q1.f fVar) {
-        if (B(vVar, vVar2, i10, fVar)) {
+    public static final boolean m(v vVar, v vVar2, int i7, Bg.x xVar) {
+        if (B(vVar, vVar2, i7, xVar)) {
             return true;
         }
-        Boolean bool = (Boolean) z(vVar, i10, new x(((l) AbstractC2284f.w(vVar).getFocusOwner()).f15190h, vVar, vVar2, i10, fVar, 0));
+        Boolean bool = (Boolean) z(vVar, i7, new x(((l) AbstractC2293f.w(vVar).getFocusOwner()).f15449h, vVar, vVar2, i7, xVar, 0));
         if (bool != null) {
             return bool.booleanValue();
         }
@@ -766,49 +766,49 @@ public abstract class f {
     }
 
     public static final v n(v vVar) {
-        boolean z = vVar.f12600a.f12611n;
+        boolean z = vVar.f12647a.f12658n;
         if (z) {
             if (!z) {
-                p190n1.a.b("visitChildren called on an unattached node");
+                p192n1.a.b("visitChildren called on an unattached node");
             }
             H0.e eVar = new H0.e(new S0.o[16]);
-            S0.o oVar = vVar.f12600a;
-            S0.o oVar2 = oVar.f12605f;
+            S0.o oVar = vVar.f12647a;
+            S0.o oVar2 = oVar.f12652f;
             if (oVar2 == null) {
-                AbstractC2284f.b(eVar, oVar);
+                AbstractC2293f.b(eVar, oVar);
             } else {
                 eVar.b(oVar2);
             }
             while (true) {
-                int i10 = eVar.f6900c;
-                if (i10 == 0) {
+                int i7 = eVar.f7375c;
+                if (i7 == 0) {
                     break;
                 }
-                S0.o oVarF = (S0.o) eVar.l(i10 - 1);
-                if ((oVarF.f12603d & 1024) == 0) {
-                    AbstractC2284f.b(eVar, oVarF);
+                S0.o oVarF = (S0.o) eVar.l(i7 - 1);
+                if ((oVarF.f12650d & 1024) == 0) {
+                    AbstractC2293f.b(eVar, oVarF);
                 } else {
                     while (oVarF != null) {
-                        if ((oVarF.f12602c & 1024) != 0) {
+                        if ((oVarF.f12649c & 1024) != 0) {
                             H0.e eVar2 = null;
                             while (oVarF != null) {
                                 if (oVarF instanceof v) {
                                     v vVar2 = (v) oVarF;
-                                    if (vVar2.f12600a.f12611n) {
+                                    if (vVar2.f12647a.f12658n) {
                                         int iOrdinal = vVar2.U0().ordinal();
                                         if (iOrdinal == 0 || iOrdinal == 1 || iOrdinal == 2) {
                                             return vVar2;
                                         }
                                         if (iOrdinal != 3) {
-                                            throw new K4.a();
+                                            throw new Ae.g();
                                         }
                                     }
-                                } else if ((oVarF.f12602c & 1024) != 0 && (oVarF instanceof AbstractC2291m)) {
-                                    int i11 = 0;
-                                    for (S0.o oVar3 = ((AbstractC2291m) oVarF).f43401p; oVar3 != null; oVar3 = oVar3.f12605f) {
-                                        if ((oVar3.f12602c & 1024) != 0) {
-                                            i11++;
-                                            if (i11 == 1) {
+                                } else if ((oVarF.f12649c & 1024) != 0 && (oVarF instanceof AbstractC2300m)) {
+                                    int i10 = 0;
+                                    for (S0.o oVar3 = ((AbstractC2300m) oVarF).f43874p; oVar3 != null; oVar3 = oVar3.f12652f) {
+                                        if ((oVar3.f12649c & 1024) != 0) {
+                                            i10++;
+                                            if (i10 == 1) {
                                                 oVarF = oVar3;
                                             } else {
                                                 if (eVar2 == null) {
@@ -822,14 +822,14 @@ public abstract class f {
                                             }
                                         }
                                     }
-                                    if (i11 == 1) {
+                                    if (i10 == 1) {
                                     }
                                 }
-                                oVarF = AbstractC2284f.f(eVar2);
+                                oVarF = AbstractC2293f.f(eVar2);
                             }
                             break;
                         }
-                        oVarF = oVarF.f12605f;
+                        oVarF = oVarF.f12652f;
                     }
                 }
             }
@@ -837,78 +837,78 @@ public abstract class f {
         return null;
     }
 
-    public static final boolean o(Y0.c cVar, Y0.c cVar2, Y0.c cVar3, int i10) {
-        if (!p(i10, cVar, cVar3)) {
+    public static final boolean o(Y0.c cVar, Y0.c cVar2, Y0.c cVar3, int i7) {
+        if (!p(i7, cVar, cVar3)) {
             return false;
         }
-        if (p(i10, cVar2, cVar3) && !b(cVar3, cVar, cVar2, i10)) {
-            return !b(cVar3, cVar2, cVar, i10) && q(i10, cVar3, cVar) < q(i10, cVar3, cVar2);
+        if (p(i7, cVar2, cVar3) && !b(cVar3, cVar, cVar2, i7)) {
+            return !b(cVar3, cVar2, cVar, i7) && q(i7, cVar3, cVar) < q(i7, cVar3, cVar2);
         }
         return true;
     }
 
-    public static final boolean p(int i10, Y0.c cVar, Y0.c cVar2) {
-        float f10 = cVar.f15894b;
-        float f11 = cVar.f15896d;
-        float f12 = cVar.f15893a;
-        float f13 = cVar.f15895c;
-        if (i10 == 3) {
-            float f14 = cVar2.f15895c;
-            float f15 = cVar2.f15893a;
+    public static final boolean p(int i7, Y0.c cVar, Y0.c cVar2) {
+        float f10 = cVar.f15888b;
+        float f11 = cVar.f15890d;
+        float f12 = cVar.f15887a;
+        float f13 = cVar.f15889c;
+        if (i7 == 3) {
+            float f14 = cVar2.f15889c;
+            float f15 = cVar2.f15887a;
             return (f14 > f13 || f15 >= f13) && f15 > f12;
         }
-        if (i10 == 4) {
-            float f16 = cVar2.f15893a;
-            float f17 = cVar2.f15895c;
+        if (i7 == 4) {
+            float f16 = cVar2.f15887a;
+            float f17 = cVar2.f15889c;
             return (f16 < f12 || f17 <= f12) && f17 < f13;
         }
-        if (i10 == 5) {
-            float f18 = cVar2.f15896d;
-            float f19 = cVar2.f15894b;
+        if (i7 == 5) {
+            float f18 = cVar2.f15890d;
+            float f19 = cVar2.f15888b;
             return (f18 > f11 || f19 >= f11) && f19 > f10;
         }
-        if (i10 != 6) {
+        if (i7 != 6) {
             throw new IllegalStateException("This function should only be used for 2-D focus search");
         }
-        float f20 = cVar2.f15894b;
-        float f21 = cVar2.f15896d;
+        float f20 = cVar2.f15888b;
+        float f21 = cVar2.f15890d;
         return (f20 < f10 || f21 <= f10) && f21 < f11;
     }
 
-    public static final long q(int i10, Y0.c cVar, Y0.c cVar2) {
+    public static final long q(int i7, Y0.c cVar, Y0.c cVar2) {
         float f10;
         float f11;
-        float f12 = cVar2.f15894b;
-        float f13 = cVar2.f15896d;
-        float f14 = cVar2.f15893a;
-        float f15 = cVar2.f15895c;
-        if (i10 == 3) {
-            f10 = cVar.f15893a - f15;
-        } else if (i10 == 4) {
-            f10 = f14 - cVar.f15895c;
-        } else if (i10 == 5) {
-            f10 = cVar.f15894b - f13;
+        float f12 = cVar2.f15888b;
+        float f13 = cVar2.f15890d;
+        float f14 = cVar2.f15887a;
+        float f15 = cVar2.f15889c;
+        if (i7 == 3) {
+            f10 = cVar.f15887a - f15;
+        } else if (i7 == 4) {
+            f10 = f14 - cVar.f15889c;
+        } else if (i7 == 5) {
+            f10 = cVar.f15888b - f13;
         } else {
-            if (i10 != 6) {
+            if (i7 != 6) {
                 throw new IllegalStateException("This function should only be used for 2-D focus search");
             }
-            f10 = f12 - cVar.f15896d;
+            f10 = f12 - cVar.f15890d;
         }
         if (f10 < 0.0f) {
             f10 = 0.0f;
         }
         long j = (long) f10;
-        if (i10 == 3 || i10 == 4) {
-            float f16 = cVar.f15894b;
+        if (i7 == 3 || i7 == 4) {
+            float f16 = cVar.f15888b;
             float f17 = 2;
-            f11 = (((cVar.f15896d - f16) / f17) + f16) - (((f13 - f12) / f17) + f12);
+            f11 = (((cVar.f15890d - f16) / f17) + f16) - (((f13 - f12) / f17) + f12);
         } else {
-            if (i10 != 5 && i10 != 6) {
+            if (i7 != 5 && i7 != 6) {
                 throw new IllegalStateException("This function should only be used for 2-D focus search");
             }
-            float f18 = cVar.f15893a;
+            float f18 = cVar.f15887a;
             float f19 = 2;
-            f11 = (((cVar.f15895c - f18) / f19) + f18) - (((f15 - f14) / f19) + f14);
+            f11 = (((cVar.f15889c - f18) / f19) + f18) - (((f15 - f14) / f19) + f14);
         }
         long j10 = (long) f11;
         return (j10 * j10) + (((long) 13) * j * j);
@@ -918,12 +918,12 @@ public abstract class f {
         H h5;
         e0 e0Var;
         H h7;
-        e0 e0Var2 = vVar.f12607h;
-        return (e0Var2 == null || (h5 = e0Var2.f43364o) == null || !h5.W() || (e0Var = vVar.f12607h) == null || (h7 = e0Var.f43364o) == null || !h7.V()) ? false : true;
+        e0 e0Var2 = vVar.f12654h;
+        return (e0Var2 == null || (h5 = e0Var2.f43837o) == null || !h5.W() || (e0Var = vVar.f12654h) == null || (h7 = e0Var.f43837o) == null || !h7.V()) ? false : true;
     }
 
-    /* JADX WARN: Type inference failed for: r1v2, types: [Ne.d, Oe.l] */
-    public static final b s(v vVar, int i10) {
+    /* JADX WARN: Type inference failed for: r1v2, types: [Pe.d, Qe.l] */
+    public static final b s(v vVar, int i7) {
         int iOrdinal = vVar.U0().ordinal();
         if (iOrdinal != 0) {
             if (iOrdinal == 1) {
@@ -931,113 +931,113 @@ public abstract class f {
                 if (vVarN == null) {
                     throw new IllegalArgumentException("ActiveParent with no focused child");
                 }
-                b bVarS = s(vVarN, i10);
-                b bVar = b.f15165a;
+                b bVarS = s(vVarN, i7);
+                b bVar = b.f15424a;
                 if (bVarS == bVar) {
                     bVarS = null;
                 }
                 if (bVarS != null) {
                     return bVarS;
                 }
-                if (vVar.f15215p) {
+                if (vVar.f15474p) {
                     return bVar;
                 }
-                vVar.f15215p = true;
+                vVar.f15474p = true;
                 try {
                     o oVarT0 = vVar.T0();
-                    a aVar = new a(i10);
-                    i focusOwner = AbstractC2284f.w(vVar).getFocusOwner();
-                    v vVar2 = ((l) focusOwner).f15190h;
-                    oVarT0.k.e(aVar);
-                    v vVar3 = ((l) focusOwner).f15190h;
-                    if (aVar.f15164b) {
-                        q qVar = q.f15204b;
-                        return b.f15166b;
+                    a aVar = new a(i7);
+                    i focusOwner = AbstractC2293f.w(vVar).getFocusOwner();
+                    v vVar2 = ((l) focusOwner).f15449h;
+                    oVarT0.k.f(aVar);
+                    v vVar3 = ((l) focusOwner).f15449h;
+                    if (aVar.f15423b) {
+                        q qVar = q.f15463b;
+                        return b.f15425b;
                     }
                     if (vVar2 == vVar3 || vVar3 == null) {
                         return bVar;
                     }
-                    return q.f15206d == q.f15205c ? b.f15166b : b.f15167c;
+                    return q.f15465d == q.f15464c ? b.f15425b : b.f15426c;
                 } finally {
-                    vVar.f15215p = false;
+                    vVar.f15474p = false;
                 }
             }
             if (iOrdinal == 2) {
-                return b.f15166b;
+                return b.f15425b;
             }
             if (iOrdinal != 3) {
-                throw new K4.a();
+                throw new Ae.g();
             }
         }
-        return b.f15165a;
+        return b.f15424a;
     }
 
-    /* JADX WARN: Type inference failed for: r1v1, types: [Ne.d, Oe.l] */
-    public static final b t(v vVar, int i10) {
-        if (!vVar.f15216q) {
-            vVar.f15216q = true;
+    /* JADX WARN: Type inference failed for: r1v1, types: [Pe.d, Qe.l] */
+    public static final b t(v vVar, int i7) {
+        if (!vVar.f15475q) {
+            vVar.f15475q = true;
             try {
                 o oVarT0 = vVar.T0();
-                a aVar = new a(i10);
-                i focusOwner = AbstractC2284f.w(vVar).getFocusOwner();
-                v vVar2 = ((l) focusOwner).f15190h;
-                oVarT0.j.e(aVar);
-                v vVar3 = ((l) focusOwner).f15190h;
-                if (aVar.f15164b) {
-                    q qVar = q.f15204b;
-                    return b.f15166b;
+                a aVar = new a(i7);
+                i focusOwner = AbstractC2293f.w(vVar).getFocusOwner();
+                v vVar2 = ((l) focusOwner).f15449h;
+                oVarT0.j.f(aVar);
+                v vVar3 = ((l) focusOwner).f15449h;
+                if (aVar.f15423b) {
+                    q qVar = q.f15463b;
+                    return b.f15425b;
                 }
                 if (vVar2 != vVar3 && vVar3 != null) {
-                    return q.f15206d == q.f15205c ? b.f15166b : b.f15167c;
+                    return q.f15465d == q.f15464c ? b.f15425b : b.f15426c;
                 }
             } finally {
-                vVar.f15216q = false;
+                vVar.f15475q = false;
             }
         }
-        return b.f15165a;
+        return b.f15424a;
     }
 
-    public static final b u(v vVar, int i10) {
+    public static final b u(v vVar, int i7) {
         S0.o oVarF;
-        ga.f fVar;
+        ia.f fVar;
         int iOrdinal = vVar.U0().ordinal();
         if (iOrdinal != 0) {
             if (iOrdinal == 1) {
                 v vVarN = n(vVar);
                 if (vVarN != null) {
-                    return s(vVarN, i10);
+                    return s(vVarN, i7);
                 }
                 throw new IllegalArgumentException("ActiveParent with no focused child");
             }
             if (iOrdinal != 2) {
                 if (iOrdinal != 3) {
-                    throw new K4.a();
+                    throw new Ae.g();
                 }
-                if (!vVar.f12600a.f12611n) {
-                    p190n1.a.b("visitAncestors called on an unattached node");
+                if (!vVar.f12647a.f12658n) {
+                    p192n1.a.b("visitAncestors called on an unattached node");
                 }
-                S0.o oVar = vVar.f12600a.f12604e;
-                H hV = AbstractC2284f.v(vVar);
+                S0.o oVar = vVar.f12647a.f12651e;
+                H hV = AbstractC2293f.v(vVar);
                 loop0: while (true) {
                     if (hV == null) {
                         oVarF = null;
                         break;
                     }
-                    if ((((S0.o) hV.f43173E.f36685g).f12603d & 1024) != 0) {
+                    if ((((S0.o) hV.f43646E.f37935g).f12650d & 1024) != 0) {
                         while (oVar != null) {
-                            if ((oVar.f12602c & 1024) != 0) {
+                            if ((oVar.f12649c & 1024) != 0) {
                                 oVarF = oVar;
                                 H0.e eVar = null;
                                 while (oVarF != null) {
                                     if (oVarF instanceof v) {
                                         break loop0;
                                     }
-                                    if ((oVarF.f12602c & 1024) != 0 && (oVarF instanceof AbstractC2291m)) {
-                                        int i11 = 0;
-                                        for (S0.o oVar2 = ((AbstractC2291m) oVarF).f43401p; oVar2 != null; oVar2 = oVar2.f12605f) {
-                                            if ((oVar2.f12602c & 1024) != 0) {
-                                                i11++;
-                                                if (i11 == 1) {
+                                    if ((oVarF.f12649c & 1024) != 0 && (oVarF instanceof AbstractC2300m)) {
+                                        int i10 = 0;
+                                        for (S0.o oVar2 = ((AbstractC2300m) oVarF).f43874p; oVar2 != null; oVar2 = oVar2.f12652f) {
+                                            if ((oVar2.f12649c & 1024) != 0) {
+                                                i10++;
+                                                if (i10 == 1) {
                                                     oVarF = oVar2;
                                                 } else {
                                                     if (eVar == null) {
@@ -1051,41 +1051,41 @@ public abstract class f {
                                                 }
                                             }
                                         }
-                                        if (i11 == 1) {
+                                        if (i10 == 1) {
                                         }
                                     }
-                                    oVarF = AbstractC2284f.f(eVar);
+                                    oVarF = AbstractC2293f.f(eVar);
                                 }
                             }
-                            oVar = oVar.f12604e;
+                            oVar = oVar.f12651e;
                         }
                     }
                     hV = hV.F();
-                    oVar = (hV == null || (fVar = hV.f43173E) == null) ? null : (w0) fVar.f36684f;
+                    oVar = (hV == null || (fVar = hV.f43646E) == null) ? null : (w0) fVar.f37934f;
                 }
                 v vVar2 = (v) oVarF;
                 if (vVar2 == null) {
-                    return b.f15165a;
+                    return b.f15424a;
                 }
                 int iOrdinal2 = vVar2.U0().ordinal();
                 if (iOrdinal2 == 0) {
-                    return t(vVar2, i10);
+                    return t(vVar2, i7);
                 }
                 if (iOrdinal2 == 1) {
-                    return u(vVar2, i10);
+                    return u(vVar2, i7);
                 }
                 if (iOrdinal2 == 2) {
-                    return b.f15166b;
+                    return b.f15425b;
                 }
                 if (iOrdinal2 != 3) {
-                    throw new K4.a();
+                    throw new Ae.g();
                 }
-                b bVarU = u(vVar2, i10);
-                b bVar = bVarU != b.f15165a ? bVarU : null;
-                return bVar == null ? t(vVar2, i10) : bVar;
+                b bVarU = u(vVar2, i7);
+                b bVar = bVarU != b.f15424a ? bVarU : null;
+                return bVar == null ? t(vVar2, i7) : bVar;
             }
         }
-        return b.f15165a;
+        return b.f15424a;
     }
 
     /* JADX WARN: Code duplicated, block: B:141:0x01f5  */
@@ -1101,46 +1101,46 @@ public abstract class f {
     /* JADX WARN: Code duplicated, block: B:194:0x019e A[SYNTHETIC] */
     public static final boolean v(v vVar) {
         H0.e eVar;
-        int i10;
+        int i7;
         v vVar2;
         u uVar;
-        ga.f fVar;
+        ia.f fVar;
         char c10;
-        ga.f fVar2;
-        l lVar = (l) AbstractC2284f.w(vVar).getFocusOwner();
-        v vVar3 = lVar.f15190h;
+        ia.f fVar2;
+        l lVar = (l) AbstractC2293f.w(vVar).getFocusOwner();
+        v vVar3 = lVar.f15449h;
         u uVarU0 = vVar.U0();
         if (vVar3 == vVar) {
             vVar.S0(uVarU0, uVarU0);
             return true;
         }
-        int i11 = 0;
-        if (vVar3 == null && !((l) AbstractC2284f.w(vVar).getFocusOwner()).f15183a.B()) {
+        int i10 = 0;
+        if (vVar3 == null && !((l) AbstractC2293f.w(vVar).getFocusOwner()).f15442a.B()) {
             return false;
         }
         char c11 = 16;
         if (vVar3 != null) {
             eVar = new H0.e(new v[16]);
-            if (!vVar3.f12600a.f12611n) {
-                p190n1.a.b("visitAncestors called on an unattached node");
+            if (!vVar3.f12647a.f12658n) {
+                p192n1.a.b("visitAncestors called on an unattached node");
             }
-            S0.o oVar = vVar3.f12600a.f12604e;
-            H hV = AbstractC2284f.v(vVar3);
+            S0.o oVar = vVar3.f12647a.f12651e;
+            H hV = AbstractC2293f.v(vVar3);
             while (hV != null) {
-                if ((((S0.o) hV.f43173E.f36685g).f12603d & 1024) != 0) {
+                if ((((S0.o) hV.f43646E.f37935g).f12650d & 1024) != 0) {
                     while (oVar != null) {
-                        if ((oVar.f12602c & 1024) != 0) {
+                        if ((oVar.f12649c & 1024) != 0) {
                             S0.o oVarF = oVar;
                             H0.e eVar2 = null;
                             while (oVarF != null) {
                                 if (oVarF instanceof v) {
                                     eVar.b((v) oVarF);
-                                } else if ((oVarF.f12602c & 1024) != 0 && (oVarF instanceof AbstractC2291m)) {
-                                    int i12 = 0;
-                                    for (S0.o oVar2 = ((AbstractC2291m) oVarF).f43401p; oVar2 != null; oVar2 = oVar2.f12605f) {
-                                        if ((oVar2.f12602c & 1024) != 0) {
-                                            i12++;
-                                            if (i12 == 1) {
+                                } else if ((oVarF.f12649c & 1024) != 0 && (oVarF instanceof AbstractC2300m)) {
+                                    int i11 = 0;
+                                    for (S0.o oVar2 = ((AbstractC2300m) oVarF).f43874p; oVar2 != null; oVar2 = oVar2.f12652f) {
+                                        if ((oVar2.f12649c & 1024) != 0) {
+                                            i11++;
+                                            if (i11 == 1) {
                                                 oVarF = oVar2;
                                             } else {
                                                 if (eVar2 == null) {
@@ -1154,33 +1154,33 @@ public abstract class f {
                                             }
                                         }
                                     }
-                                    if (i12 == 1) {
+                                    if (i11 == 1) {
                                     }
                                 }
-                                oVarF = AbstractC2284f.f(eVar2);
+                                oVarF = AbstractC2293f.f(eVar2);
                             }
                         }
-                        oVar = oVar.f12604e;
+                        oVar = oVar.f12651e;
                     }
                 }
                 hV = hV.F();
-                oVar = (hV == null || (fVar2 = hV.f43173E) == null) ? null : (w0) fVar2.f36684f;
+                oVar = (hV == null || (fVar2 = hV.f43646E) == null) ? null : (w0) fVar2.f37934f;
             }
         } else {
             eVar = null;
         }
         Object[] objArr = new v[16];
-        if (!vVar.f12600a.f12611n) {
-            p190n1.a.b("visitAncestors called on an unattached node");
+        if (!vVar.f12647a.f12658n) {
+            p192n1.a.b("visitAncestors called on an unattached node");
         }
-        S0.o oVar3 = vVar.f12600a.f12604e;
-        H hV2 = AbstractC2284f.v(vVar);
-        int i13 = 1;
-        int i14 = 0;
+        S0.o oVar3 = vVar.f12647a.f12651e;
+        H hV2 = AbstractC2293f.v(vVar);
+        int i12 = 1;
+        int i13 = 0;
         while (hV2 != null) {
-            if ((((S0.o) hV2.f43173E.f36685g).f12603d & 1024) != 0) {
+            if ((((S0.o) hV2.f43646E.f37935g).f12650d & 1024) != 0) {
                 while (oVar3 != null) {
-                    if ((oVar3.f12602c & 1024) != 0) {
+                    if ((oVar3.f12649c & 1024) != 0) {
                         S0.o oVarF2 = oVar3;
                         H0.e eVar3 = null;
                         while (oVarF2 != null) {
@@ -1188,26 +1188,26 @@ public abstract class f {
                                 v vVar4 = (v) oVarF2;
                                 Boolean boolValueOf = eVar != null ? Boolean.valueOf(eVar.k(vVar4)) : null;
                                 if (boolValueOf == null || !boolValueOf.booleanValue()) {
-                                    int i15 = i14 + 1;
-                                    if (objArr.length < i15) {
+                                    int i14 = i13 + 1;
+                                    if (objArr.length < i14) {
                                         int length = objArr.length;
-                                        Object[] objArr2 = new Object[Math.max(i15, length * 2)];
-                                        System.arraycopy(objArr, i11, objArr2, i11, length);
+                                        Object[] objArr2 = new Object[Math.max(i14, length * 2)];
+                                        System.arraycopy(objArr, i10, objArr2, i10, length);
                                         objArr = objArr2;
                                     }
-                                    objArr[i14] = vVar4;
-                                    i14 = i15;
+                                    objArr[i13] = vVar4;
+                                    i13 = i14;
                                 }
                                 if (vVar4 == vVar3) {
-                                    i13 = i11;
+                                    i12 = i10;
                                 }
                             } else {
-                                if ((oVarF2.f12602c & 1024) != 0 && (oVarF2 instanceof AbstractC2291m)) {
-                                    int i16 = i11;
-                                    for (S0.o oVar4 = ((AbstractC2291m) oVarF2).f43401p; oVar4 != null; oVar4 = oVar4.f12605f) {
-                                        if ((oVar4.f12602c & 1024) != 0) {
-                                            i16++;
-                                            if (i16 == 1) {
+                                if ((oVarF2.f12649c & 1024) != 0 && (oVarF2 instanceof AbstractC2300m)) {
+                                    int i15 = i10;
+                                    for (S0.o oVar4 = ((AbstractC2300m) oVarF2).f43874p; oVar4 != null; oVar4 = oVar4.f12652f) {
+                                        if ((oVar4.f12649c & 1024) != 0) {
+                                            i15++;
+                                            if (i15 == 1) {
                                                 oVarF2 = oVar4;
                                             } else {
                                                 if (eVar3 == null) {
@@ -1222,134 +1222,134 @@ public abstract class f {
                                         }
                                     }
                                     c10 = 16;
-                                    if (i16 == 1) {
+                                    if (i15 == 1) {
                                         c11 = 16;
                                     }
-                                    i11 = 0;
+                                    i10 = 0;
                                 }
-                                oVarF2 = AbstractC2284f.f(eVar3);
+                                oVarF2 = AbstractC2293f.f(eVar3);
                                 c11 = c10;
-                                i11 = 0;
+                                i10 = 0;
                             }
                             c10 = 16;
-                            oVarF2 = AbstractC2284f.f(eVar3);
+                            oVarF2 = AbstractC2293f.f(eVar3);
                             c11 = c10;
-                            i11 = 0;
+                            i10 = 0;
                         }
                     }
-                    oVar3 = oVar3.f12604e;
+                    oVar3 = oVar3.f12651e;
                     c11 = c11;
-                    i11 = 0;
+                    i10 = 0;
                 }
             }
             char c12 = c11;
             hV2 = hV2.F();
-            oVar3 = (hV2 == null || (fVar = hV2.f43173E) == null) ? null : (w0) fVar.f36684f;
+            oVar3 = (hV2 == null || (fVar = hV2.f43646E) == null) ? null : (w0) fVar.f37934f;
             c11 = c12;
-            i11 = 0;
+            i10 = 0;
         }
-        if (i13 == 0 || vVar3 == null || e(vVar3, false)) {
-            AbstractC2284f.r(vVar, new D3.a(8, vVar));
+        if (i12 == 0 || vVar3 == null || e(vVar3, false)) {
+            AbstractC2293f.r(vVar, new Bg.t(10, vVar));
             int iOrdinal = vVar.U0().ordinal();
             if (iOrdinal != 0) {
                 if (iOrdinal == 1) {
-                    ((l) AbstractC2284f.w(vVar).getFocusOwner()).i(vVar);
+                    ((l) AbstractC2293f.w(vVar).getFocusOwner()).i(vVar);
                 } else if (iOrdinal != 2) {
                     if (iOrdinal != 3) {
-                        throw new K4.a();
+                        throw new Ae.g();
                     }
-                    ((l) AbstractC2284f.w(vVar).getFocusOwner()).i(vVar);
+                    ((l) AbstractC2293f.w(vVar).getFocusOwner()).i(vVar);
                 }
             }
             if (eVar != null) {
-                int i17 = eVar.f6900c - 1;
-                Object[] objArr3 = eVar.f6898a;
-                if (i17 < objArr3.length) {
-                    while (i17 >= 0) {
-                        v vVar5 = (v) objArr3[i17];
-                        if (lVar.f15190h == vVar) {
-                            vVar5.S0(u.f15210b, u.f15212d);
-                            i17--;
+                int i16 = eVar.f7375c - 1;
+                Object[] objArr3 = eVar.f7373a;
+                if (i16 < objArr3.length) {
+                    while (i16 >= 0) {
+                        v vVar5 = (v) objArr3[i16];
+                        if (lVar.f15449h == vVar) {
+                            vVar5.S0(u.f15469b, u.f15471d);
+                            i16--;
                         }
                     }
-                    i10 = i14 - 1;
-                    if (i10 < objArr.length) {
-                        while (i10 >= 0) {
-                            vVar2 = (v) objArr[i10];
-                            if (lVar.f15190h == vVar) {
+                    i7 = i13 - 1;
+                    if (i7 < objArr.length) {
+                        while (i7 >= 0) {
+                            vVar2 = (v) objArr[i7];
+                            if (lVar.f15449h == vVar) {
                                 if (vVar2 == vVar3) {
-                                    uVar = u.f15209a;
+                                    uVar = u.f15468a;
                                 } else {
-                                    uVar = u.f15212d;
+                                    uVar = u.f15471d;
                                 }
-                                vVar2.S0(uVar, u.f15210b);
-                                i10--;
+                                vVar2.S0(uVar, u.f15469b);
+                                i7--;
                             }
                         }
-                        if (lVar.f15190h == vVar) {
-                            vVar.S0(uVarU0, u.f15209a);
-                            if (lVar.f15190h != vVar) {
+                        if (lVar.f15449h == vVar) {
+                            vVar.S0(uVarU0, u.f15468a);
+                            if (lVar.f15449h != vVar) {
                                 return true;
                             }
                         }
-                    } else if (lVar.f15190h == vVar) {
-                        vVar.S0(uVarU0, u.f15209a);
-                        if (lVar.f15190h != vVar) {
+                    } else if (lVar.f15449h == vVar) {
+                        vVar.S0(uVarU0, u.f15468a);
+                        if (lVar.f15449h != vVar) {
                             return true;
                         }
                     }
                 } else {
-                    i10 = i14 - 1;
-                    if (i10 < objArr.length) {
-                        while (i10 >= 0) {
-                            vVar2 = (v) objArr[i10];
-                            if (lVar.f15190h == vVar) {
+                    i7 = i13 - 1;
+                    if (i7 < objArr.length) {
+                        while (i7 >= 0) {
+                            vVar2 = (v) objArr[i7];
+                            if (lVar.f15449h == vVar) {
                                 if (vVar2 == vVar3) {
-                                    uVar = u.f15209a;
+                                    uVar = u.f15468a;
                                 } else {
-                                    uVar = u.f15212d;
+                                    uVar = u.f15471d;
                                 }
-                                vVar2.S0(uVar, u.f15210b);
-                                i10--;
+                                vVar2.S0(uVar, u.f15469b);
+                                i7--;
                             }
                         }
-                        if (lVar.f15190h == vVar) {
-                            vVar.S0(uVarU0, u.f15209a);
-                            if (lVar.f15190h != vVar) {
+                        if (lVar.f15449h == vVar) {
+                            vVar.S0(uVarU0, u.f15468a);
+                            if (lVar.f15449h != vVar) {
                                 return true;
                             }
                         }
-                    } else if (lVar.f15190h == vVar) {
-                        vVar.S0(uVarU0, u.f15209a);
-                        if (lVar.f15190h != vVar) {
+                    } else if (lVar.f15449h == vVar) {
+                        vVar.S0(uVarU0, u.f15468a);
+                        if (lVar.f15449h != vVar) {
                             return true;
                         }
                     }
                 }
             } else {
-                i10 = i14 - 1;
-                if (i10 < objArr.length) {
-                    while (i10 >= 0) {
-                        vVar2 = (v) objArr[i10];
-                        if (lVar.f15190h == vVar) {
+                i7 = i13 - 1;
+                if (i7 < objArr.length) {
+                    while (i7 >= 0) {
+                        vVar2 = (v) objArr[i7];
+                        if (lVar.f15449h == vVar) {
                             if (vVar2 == vVar3) {
-                                uVar = u.f15209a;
+                                uVar = u.f15468a;
                             } else {
-                                uVar = u.f15212d;
+                                uVar = u.f15471d;
                             }
-                            vVar2.S0(uVar, u.f15210b);
-                            i10--;
+                            vVar2.S0(uVar, u.f15469b);
+                            i7--;
                         }
                     }
-                    if (lVar.f15190h == vVar) {
-                        vVar.S0(uVarU0, u.f15209a);
-                        if (lVar.f15190h != vVar) {
+                    if (lVar.f15449h == vVar) {
+                        vVar.S0(uVarU0, u.f15468a);
+                        if (lVar.f15449h != vVar) {
                             return true;
                         }
                     }
-                } else if (lVar.f15190h == vVar) {
-                    vVar.S0(uVarU0, u.f15209a);
-                    if (lVar.f15190h != vVar) {
+                } else if (lVar.f15449h == vVar) {
+                    vVar.S0(uVarU0, u.f15468a);
+                    if (lVar.f15449h != vVar) {
                         return true;
                     }
                 }
@@ -1358,50 +1358,50 @@ public abstract class f {
         return false;
     }
 
-    public static final boolean w(v vVar, Q1.f fVar) {
+    public static final boolean w(v vVar, Bg.x xVar) {
         Object[] objArr = new v[16];
-        if (!vVar.f12600a.f12611n) {
-            p190n1.a.b("visitChildren called on an unattached node");
+        if (!vVar.f12647a.f12658n) {
+            p192n1.a.b("visitChildren called on an unattached node");
         }
         H0.e eVar = new H0.e(new S0.o[16]);
-        S0.o oVar = vVar.f12600a;
-        S0.o oVar2 = oVar.f12605f;
+        S0.o oVar = vVar.f12647a;
+        S0.o oVar2 = oVar.f12652f;
         if (oVar2 == null) {
-            AbstractC2284f.b(eVar, oVar);
+            AbstractC2293f.b(eVar, oVar);
         } else {
             eVar.b(oVar2);
         }
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
-            int i11 = eVar.f6900c;
-            if (i11 == 0) {
+            int i10 = eVar.f7375c;
+            if (i10 == 0) {
                 break;
             }
-            S0.o oVarF = (S0.o) eVar.l(i11 - 1);
-            if ((oVarF.f12603d & 1024) == 0) {
-                AbstractC2284f.b(eVar, oVarF);
+            S0.o oVarF = (S0.o) eVar.l(i10 - 1);
+            if ((oVarF.f12650d & 1024) == 0) {
+                AbstractC2293f.b(eVar, oVarF);
             } else {
                 while (oVarF != null) {
-                    if ((oVarF.f12602c & 1024) != 0) {
+                    if ((oVarF.f12649c & 1024) != 0) {
                         H0.e eVar2 = null;
                         while (oVarF != null) {
                             if (oVarF instanceof v) {
                                 v vVar2 = (v) oVarF;
-                                int i12 = i10 + 1;
-                                if (objArr.length < i12) {
+                                int i11 = i7 + 1;
+                                if (objArr.length < i11) {
                                     int length = objArr.length;
-                                    Object[] objArr2 = new Object[Math.max(i12, length * 2)];
+                                    Object[] objArr2 = new Object[Math.max(i11, length * 2)];
                                     System.arraycopy(objArr, 0, objArr2, 0, length);
                                     objArr = objArr2;
                                 }
-                                objArr[i10] = vVar2;
-                                i10 = i12;
-                            } else if ((oVarF.f12602c & 1024) != 0 && (oVarF instanceof AbstractC2291m)) {
-                                int i13 = 0;
-                                for (S0.o oVar3 = ((AbstractC2291m) oVarF).f43401p; oVar3 != null; oVar3 = oVar3.f12605f) {
-                                    if ((oVar3.f12602c & 1024) != 0) {
-                                        i13++;
-                                        if (i13 == 1) {
+                                objArr[i7] = vVar2;
+                                i7 = i11;
+                            } else if ((oVarF.f12649c & 1024) != 0 && (oVarF instanceof AbstractC2300m)) {
+                                int i12 = 0;
+                                for (S0.o oVar3 = ((AbstractC2300m) oVarF).f43874p; oVar3 != null; oVar3 = oVar3.f12652f) {
+                                    if ((oVar3.f12649c & 1024) != 0) {
+                                        i12++;
+                                        if (i12 == 1) {
                                             oVarF = oVar3;
                                         } else {
                                             if (eVar2 == null) {
@@ -1415,75 +1415,75 @@ public abstract class f {
                                         }
                                     }
                                 }
-                                if (i13 == 1) {
+                                if (i12 == 1) {
                                 }
                             }
-                            oVarF = AbstractC2284f.f(eVar2);
+                            oVarF = AbstractC2293f.f(eVar2);
                         }
                         break;
                     }
-                    oVarF = oVarF.f12605f;
+                    oVarF = oVarF.f12652f;
                 }
             }
         }
-        p370ze.k.i0(objArr, w.f15218a, 0, i10);
-        int i14 = i10 - 1;
-        if (i14 < objArr.length) {
-            while (i14 >= 0) {
-                v vVar3 = (v) objArr[i14];
-                if (r(vVar3) && a(vVar3, fVar)) {
+        Be.k.t0(objArr, w.f15477a, 0, i7);
+        int i13 = i7 - 1;
+        if (i13 < objArr.length) {
+            while (i13 >= 0) {
+                v vVar3 = (v) objArr[i13];
+                if (r(vVar3) && a(vVar3, xVar)) {
                     return true;
                 }
-                i14--;
+                i13--;
             }
         }
         return false;
     }
 
-    public static final boolean x(v vVar, Q1.f fVar) {
+    public static final boolean x(v vVar, Bg.x xVar) {
         Object[] objArr = new v[16];
-        if (!vVar.f12600a.f12611n) {
-            p190n1.a.b("visitChildren called on an unattached node");
+        if (!vVar.f12647a.f12658n) {
+            p192n1.a.b("visitChildren called on an unattached node");
         }
         H0.e eVar = new H0.e(new S0.o[16]);
-        S0.o oVar = vVar.f12600a;
-        S0.o oVar2 = oVar.f12605f;
+        S0.o oVar = vVar.f12647a;
+        S0.o oVar2 = oVar.f12652f;
         if (oVar2 == null) {
-            AbstractC2284f.b(eVar, oVar);
+            AbstractC2293f.b(eVar, oVar);
         } else {
             eVar.b(oVar2);
         }
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
-            int i11 = eVar.f6900c;
-            if (i11 == 0) {
+            int i10 = eVar.f7375c;
+            if (i10 == 0) {
                 break;
             }
-            S0.o oVarF = (S0.o) eVar.l(i11 - 1);
-            if ((oVarF.f12603d & 1024) == 0) {
-                AbstractC2284f.b(eVar, oVarF);
+            S0.o oVarF = (S0.o) eVar.l(i10 - 1);
+            if ((oVarF.f12650d & 1024) == 0) {
+                AbstractC2293f.b(eVar, oVarF);
             } else {
                 while (oVarF != null) {
-                    if ((oVarF.f12602c & 1024) != 0) {
+                    if ((oVarF.f12649c & 1024) != 0) {
                         H0.e eVar2 = null;
                         while (oVarF != null) {
                             if (oVarF instanceof v) {
                                 v vVar2 = (v) oVarF;
-                                int i12 = i10 + 1;
-                                if (objArr.length < i12) {
+                                int i11 = i7 + 1;
+                                if (objArr.length < i11) {
                                     int length = objArr.length;
-                                    Object[] objArr2 = new Object[Math.max(i12, length * 2)];
+                                    Object[] objArr2 = new Object[Math.max(i11, length * 2)];
                                     System.arraycopy(objArr, 0, objArr2, 0, length);
                                     objArr = objArr2;
                                 }
-                                objArr[i10] = vVar2;
-                                i10 = i12;
-                            } else if ((oVarF.f12602c & 1024) != 0 && (oVarF instanceof AbstractC2291m)) {
-                                int i13 = 0;
-                                for (S0.o oVar3 = ((AbstractC2291m) oVarF).f43401p; oVar3 != null; oVar3 = oVar3.f12605f) {
-                                    if ((oVar3.f12602c & 1024) != 0) {
-                                        i13++;
-                                        if (i13 == 1) {
+                                objArr[i7] = vVar2;
+                                i7 = i11;
+                            } else if ((oVarF.f12649c & 1024) != 0 && (oVarF instanceof AbstractC2300m)) {
+                                int i12 = 0;
+                                for (S0.o oVar3 = ((AbstractC2300m) oVarF).f43874p; oVar3 != null; oVar3 = oVar3.f12652f) {
+                                    if ((oVar3.f12649c & 1024) != 0) {
+                                        i12++;
+                                        if (i12 == 1) {
                                             oVarF = oVar3;
                                         } else {
                                             if (eVar2 == null) {
@@ -1497,21 +1497,21 @@ public abstract class f {
                                         }
                                     }
                                 }
-                                if (i13 == 1) {
+                                if (i12 == 1) {
                                 }
                             }
-                            oVarF = AbstractC2284f.f(eVar2);
+                            oVarF = AbstractC2293f.f(eVar2);
                         }
                         break;
                     }
-                    oVarF = oVarF.f12605f;
+                    oVarF = oVarF.f12652f;
                 }
             }
         }
-        p370ze.k.i0(objArr, w.f15218a, 0, i10);
-        for (int i14 = 0; i14 < i10; i14++) {
-            v vVar3 = (v) objArr[i14];
-            if (r(vVar3) && k(vVar3, fVar)) {
+        Be.k.t0(objArr, w.f15477a, 0, i7);
+        for (int i13 = 0; i13 < i7; i13++) {
+            v vVar3 = (v) objArr[i13];
+            if (r(vVar3) && k(vVar3, xVar)) {
                 return true;
             }
         }
@@ -1554,42 +1554,42 @@ public abstract class f {
     /* JADX WARN: Code duplicated, block: B:66:0x00bf  */
     /* JADX WARN: Code duplicated, block: B:67:0x00c1 A[DONT_INVERT] */
     /* JADX WARN: Code duplicated, block: B:95:0x0184  */
-    public static final Object z(v vVar, int i10, Ne.d dVar) {
+    public static final Object z(v vVar, int i7, Pe.d dVar) {
+        int i10;
         int i11;
-        int i12;
-        Object objE;
+        Object objF;
         S0.o oVarF;
-        C2216k c2216k;
-        int i13;
-        ga.f fVar;
-        if (!vVar.f12600a.f12611n) {
-            p190n1.a.b("visitAncestors called on an unattached node");
+        C2192k c2192k;
+        int i12;
+        ia.f fVar;
+        if (!vVar.f12647a.f12658n) {
+            p192n1.a.b("visitAncestors called on an unattached node");
         }
-        S0.o oVar = vVar.f12600a.f12604e;
-        H hV = AbstractC2284f.v(vVar);
+        S0.o oVar = vVar.f12647a.f12651e;
+        H hV = AbstractC2293f.v(vVar);
         loop0: while (true) {
-            i11 = 0;
-            i12 = 1;
-            objE = null;
+            i10 = 0;
+            i11 = 1;
+            objF = null;
             if (hV == null) {
                 oVarF = null;
                 break;
             }
-            if ((((S0.o) hV.f43173E.f36685g).f12603d & 1024) != 0) {
+            if ((((S0.o) hV.f43646E.f37935g).f12650d & 1024) != 0) {
                 while (oVar != null) {
-                    if ((oVar.f12602c & 1024) != 0) {
+                    if ((oVar.f12649c & 1024) != 0) {
                         oVarF = oVar;
                         H0.e eVar = null;
                         while (oVarF != null) {
                             if (oVarF instanceof v) {
                                 break loop0;
                             }
-                            if ((oVarF.f12602c & 1024) != 0 && (oVarF instanceof AbstractC2291m)) {
-                                int i14 = 0;
-                                for (S0.o oVar2 = ((AbstractC2291m) oVarF).f43401p; oVar2 != null; oVar2 = oVar2.f12605f) {
-                                    if ((oVar2.f12602c & 1024) != 0) {
-                                        i14++;
-                                        if (i14 == 1) {
+                            if ((oVarF.f12649c & 1024) != 0 && (oVarF instanceof AbstractC2300m)) {
+                                int i13 = 0;
+                                for (S0.o oVar2 = ((AbstractC2300m) oVarF).f43874p; oVar2 != null; oVar2 = oVar2.f12652f) {
+                                    if ((oVar2.f12649c & 1024) != 0) {
+                                        i13++;
+                                        if (i13 == 1) {
                                             oVarF = oVar2;
                                         } else {
                                             if (eVar == null) {
@@ -1603,115 +1603,115 @@ public abstract class f {
                                         }
                                     }
                                 }
-                                if (i14 == 1) {
+                                if (i13 == 1) {
                                 }
                             }
-                            oVarF = AbstractC2284f.f(eVar);
+                            oVarF = AbstractC2293f.f(eVar);
                         }
                     }
-                    oVar = oVar.f12604e;
+                    oVar = oVar.f12651e;
                 }
             }
             hV = hV.F();
-            oVar = (hV == null || (fVar = hV.f43173E) == null) ? null : (w0) fVar.f36684f;
+            oVar = (hV == null || (fVar = hV.f43646E) == null) ? null : (w0) fVar.f37934f;
         }
         v vVar2 = (v) oVarF;
         if (vVar2 != null) {
-            p220p1.f fVar2 = AbstractC2240f.f42630a;
-            if (!Oe.k.a((C2216k) vVar2.c(fVar2), (C2216k) vVar.c(fVar2))) {
-                c2216k = (C2216k) vVar.c(AbstractC2240f.f42630a);
-                if (c2216k != null) {
-                    i13 = 5;
-                    if (i10 == 5) {
-                        i12 = i13;
+            p218p1.f fVar2 = AbstractC2266f.f43028a;
+            if (!Qe.k.a((C2192k) vVar2.c(fVar2), (C2192k) vVar.c(fVar2))) {
+                c2192k = (C2192k) vVar.c(AbstractC2266f.f43028a);
+                if (c2192k != null) {
+                    i12 = 5;
+                    if (i7 == 5) {
+                        i11 = i12;
                     } else {
-                        i13 = 6;
-                        if (i10 == 6) {
-                            i12 = i13;
+                        i12 = 6;
+                        if (i7 == 6) {
+                            i11 = i12;
                         } else {
-                            i13 = 3;
-                            if (i10 == 3) {
-                                i12 = i13;
+                            i12 = 3;
+                            if (i7 == 3) {
+                                i11 = i12;
                             } else {
-                                i13 = 4;
-                                if (i10 == 4) {
-                                    i12 = i13;
-                                } else if (i10 == 1) {
-                                    i12 = 2;
-                                } else if (i10 != 2) {
+                                i12 = 4;
+                                if (i7 == 4) {
+                                    i11 = i12;
+                                } else if (i7 == 1) {
+                                    i11 = 2;
+                                } else if (i7 != 2) {
                                     throw new IllegalStateException("Unsupported direction for beyond bounds layout");
                                 }
                             }
                         }
                     }
-                    if (c2216k.f41457o.a() > 0 || !c2216k.f41457o.d() || !c2216k.f12611n) {
-                        return dVar.e(C2216k.f41456r);
+                    if (c2192k.f41274o.a() > 0 || !c2192k.f41274o.d() || !c2192k.f12658n) {
+                        return dVar.f(C2192k.f41273r);
                     }
-                    int iB = c2216k.T0(i12) ? c2216k.f41457o.b() : c2216k.f41457o.e();
-                    Oe.v vVar3 = new Oe.v();
-                    I4.c cVar = c2216k.f41458p;
-                    cVar.getClass();
-                    C2213h c2213h = new C2213h(iB, iB);
-                    ((H0.e) cVar.f7439b).b(c2213h);
-                    vVar3.f11156a = c2213h;
-                    int iC = c2216k.f41457o.c() * 2;
-                    int iA = c2216k.f41457o.a();
+                    int iB = c2192k.T0(i11) ? c2192k.f41274o.b() : c2192k.f41274o.e();
+                    Qe.v vVar3 = new Qe.v();
+                    I4.d dVar2 = c2192k.f41275p;
+                    dVar2.getClass();
+                    C2189h c2189h = new C2189h(iB, iB);
+                    ((H0.e) dVar2.f7676b).b(c2189h);
+                    vVar3.f12326a = c2189h;
+                    int iC = c2192k.f41274o.c() * 2;
+                    int iA = c2192k.f41274o.a();
                     if (iC > iA) {
                         iC = iA;
                     }
-                    while (objE == null && c2216k.S0((C2213h) vVar3.f11156a, i12) && i11 < iC) {
-                        C2213h c2213h2 = (C2213h) vVar3.f11156a;
-                        int i15 = c2213h2.f41451a;
-                        int i16 = c2213h2.f41452b;
-                        if (c2216k.T0(i12)) {
-                            i16++;
+                    while (objF == null && c2192k.S0((C2189h) vVar3.f12326a, i11) && i10 < iC) {
+                        C2189h c2189h2 = (C2189h) vVar3.f12326a;
+                        int i14 = c2189h2.f41268a;
+                        int i15 = c2189h2.f41269b;
+                        if (c2192k.T0(i11)) {
+                            i15++;
                         } else {
-                            i15--;
+                            i14--;
                         }
-                        I4.c cVar2 = c2216k.f41458p;
-                        cVar2.getClass();
-                        C2213h c2213h3 = new C2213h(i15, i16);
-                        ((H0.e) cVar2.f7439b).b(c2213h3);
-                        ((H0.e) c2216k.f41458p.f7439b).k((C2213h) vVar3.f11156a);
-                        vVar3.f11156a = c2213h3;
-                        i11++;
-                        AbstractC2284f.v(c2216k).l();
-                        objE = dVar.e(new C2215j(c2216k, vVar3, i12));
+                        I4.d dVar3 = c2192k.f41275p;
+                        dVar3.getClass();
+                        C2189h c2189h3 = new C2189h(i14, i15);
+                        ((H0.e) dVar3.f7676b).b(c2189h3);
+                        ((H0.e) c2192k.f41275p.f7676b).k((C2189h) vVar3.f12326a);
+                        vVar3.f12326a = c2189h3;
+                        i10++;
+                        AbstractC2293f.v(c2192k).l();
+                        objF = dVar.f(new C2191j(c2192k, vVar3, i11));
                     }
-                    ((H0.e) c2216k.f41458p.f7439b).k((C2213h) vVar3.f11156a);
-                    AbstractC2284f.v(c2216k).l();
-                    return objE;
+                    ((H0.e) c2192k.f41275p.f7676b).k((C2189h) vVar3.f12326a);
+                    AbstractC2293f.v(c2192k).l();
+                    return objF;
                 }
             }
         } else {
-            c2216k = (C2216k) vVar.c(AbstractC2240f.f42630a);
-            if (c2216k != null) {
-                i13 = 5;
-                if (i10 == 5) {
-                    i12 = i13;
+            c2192k = (C2192k) vVar.c(AbstractC2266f.f43028a);
+            if (c2192k != null) {
+                i12 = 5;
+                if (i7 == 5) {
+                    i11 = i12;
                 } else {
-                    i13 = 6;
-                    if (i10 == 6) {
-                        i12 = i13;
+                    i12 = 6;
+                    if (i7 == 6) {
+                        i11 = i12;
                     } else {
-                        i13 = 3;
-                        if (i10 == 3) {
-                            i12 = i13;
+                        i12 = 3;
+                        if (i7 == 3) {
+                            i11 = i12;
                         } else {
-                            i13 = 4;
-                            if (i10 == 4) {
-                                i12 = i13;
-                            } else if (i10 == 1) {
-                                i12 = 2;
-                            } else if (i10 != 2) {
+                            i12 = 4;
+                            if (i7 == 4) {
+                                i11 = i12;
+                            } else if (i7 == 1) {
+                                i11 = 2;
+                            } else if (i7 != 2) {
                                 throw new IllegalStateException("Unsupported direction for beyond bounds layout");
                             }
                         }
                     }
                 }
-                if (c2216k.f41457o.a() > 0) {
+                if (c2192k.f41274o.a() > 0) {
                 }
-                return dVar.e(C2216k.f41456r);
+                return dVar.f(C2192k.f41273r);
             }
         }
         return null;

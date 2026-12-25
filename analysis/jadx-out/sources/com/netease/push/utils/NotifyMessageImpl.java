@@ -7,12 +7,12 @@ import android.os.Bundle;
 import android.os.Parcel;
 import android.os.Parcelable;
 import android.text.TextUtils;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.netease.inner.pushclient.miui.PushClient;
 import org.json.JSONException;
 import org.json.JSONObject;
-import p032c0.c0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NotifyMessageImpl implements Parcelable {
     public static final Parcelable.Creator<NotifyMessageImpl> CREATOR = new Parcelable.Creator<NotifyMessageImpl>() { // from class: com.netease.push.utils.NotifyMessageImpl.1
@@ -24,8 +24,8 @@ public class NotifyMessageImpl implements Parcelable {
 
         /* JADX WARN: Can't rename method to resolve collision */
         @Override // android.os.Parcelable.Creator
-        public NotifyMessageImpl[] newArray(int i10) {
-            return new NotifyMessageImpl[i10];
+        public NotifyMessageImpl[] newArray(int i7) {
+            return new NotifyMessageImpl[i7];
         }
     };
     private static final String TAG = "NGPush_NotifyMessageImpl";
@@ -171,9 +171,9 @@ public class NotifyMessageImpl implements Parcelable {
             if (intent.getExtras() != null) {
                 for (String str4 : intent.getExtras().keySet()) {
                     String str5 = TAG;
-                    StringBuilder sbK = c0.k("FirebasePushMessage key=", str4, "FirebasePushMessage value=");
-                    sbK.append(intent.getExtras().get(str4));
-                    PushLog.d(str5, sbK.toString());
+                    StringBuilder sbJ = e.j("FirebasePushMessage key=", str4, "FirebasePushMessage value=");
+                    sbJ.append(intent.getExtras().get(str4));
+                    PushLog.d(str5, sbJ.toString());
                     try {
                         jSONObject.put(str4, intent.getExtras().get(str4));
                         if ("ngpush".equals(str4)) {
@@ -419,8 +419,8 @@ public class NotifyMessageImpl implements Parcelable {
         this.mGroupName = str;
     }
 
-    public void setIcon(int i10) {
-        this.mIcon = i10;
+    public void setIcon(int i7) {
+        this.mIcon = i7;
     }
 
     public void setMsg(String str) {
@@ -496,7 +496,7 @@ public class NotifyMessageImpl implements Parcelable {
     }
 
     @Override // android.os.Parcelable
-    public void writeToParcel(Parcel parcel, int i10) {
+    public void writeToParcel(Parcel parcel, int i7) {
         parcel.writeString(this.mTitle);
         parcel.writeString(this.mMsg);
         parcel.writeString(this.mExt);
@@ -506,7 +506,7 @@ public class NotifyMessageImpl implements Parcelable {
         parcel.writeString(this.mServiceType);
     }
 
-    public NotifyMessageImpl(String str, String str2, String str3, int i10, String str4, String str5) {
+    public NotifyMessageImpl(String str, String str2, String str3, int i7, String str4, String str5) {
         this.mTitle = "";
         this.mMsg = "";
         this.mExt = "";
@@ -534,12 +534,12 @@ public class NotifyMessageImpl implements Parcelable {
         this.mTitle = str;
         this.mMsg = str2;
         this.mExt = str3;
-        this.mNotifyid = i10;
+        this.mNotifyid = i7;
         this.mReqid = str4;
         this.mServiceType = str5;
     }
 
-    public NotifyMessageImpl(String str, String str2, String str3, int i10, String str4, String str5, String str6) {
+    public NotifyMessageImpl(String str, String str2, String str3, int i7, String str4, String str5, String str6) {
         this.mTitle = "";
         this.mMsg = "";
         this.mExt = "";
@@ -567,7 +567,7 @@ public class NotifyMessageImpl implements Parcelable {
         this.mTitle = str;
         this.mMsg = str2;
         this.mExt = str3;
-        this.mNotifyid = i10;
+        this.mNotifyid = i7;
         this.mReqid = str4;
         this.mSound = str5;
         this.mServiceType = str6;
@@ -577,7 +577,7 @@ public class NotifyMessageImpl implements Parcelable {
         return getFrom(activity.getIntent());
     }
 
-    public NotifyMessageImpl(String str, String str2, String str3, int i10, String str4, String str5, String str6, String str7) {
+    public NotifyMessageImpl(String str, String str2, String str3, int i7, String str4, String str5, String str6, String str7) {
         this.mTitle = "";
         this.mMsg = "";
         this.mExt = "";
@@ -605,14 +605,14 @@ public class NotifyMessageImpl implements Parcelable {
         this.mTitle = str;
         this.mMsg = str2;
         this.mExt = str3;
-        this.mNotifyid = i10;
+        this.mNotifyid = i7;
         this.mReqid = str4;
         this.mSound = str5;
         this.mServiceType = str6;
         this.passJsonString = str7;
     }
 
-    public NotifyMessageImpl(String str, String str2, String str3, int i10, String str4, String str5, String str6, String str7, boolean z, String str8, String str9) {
+    public NotifyMessageImpl(String str, String str2, String str3, int i7, String str4, String str5, String str6, String str7, boolean z, String str8, String str9) {
         this.mTitle = "";
         this.mMsg = "";
         this.mExt = "";
@@ -637,7 +637,7 @@ public class NotifyMessageImpl implements Parcelable {
         this.mTitle = str;
         this.mMsg = str2;
         this.mExt = str3;
-        this.mNotifyid = i10;
+        this.mNotifyid = i7;
         this.mReqid = str4;
         this.mSound = str5;
         this.mServiceType = str6;
@@ -647,7 +647,7 @@ public class NotifyMessageImpl implements Parcelable {
         this.plan_id = str9;
     }
 
-    public NotifyMessageImpl(String str, String str2, String str3, int i10, String str4, String str5, String str6, String str7, JSONObject jSONObject) {
+    public NotifyMessageImpl(String str, String str2, String str3, int i7, String str4, String str5, String str6, String str7, JSONObject jSONObject) {
         this.mTitle = "";
         this.mMsg = "";
         this.mExt = "";
@@ -675,7 +675,7 @@ public class NotifyMessageImpl implements Parcelable {
         this.mTitle = str;
         this.mMsg = str2;
         this.mExt = str3;
-        this.mNotifyid = i10;
+        this.mNotifyid = i7;
         this.mReqid = str4;
         this.mSound = str5;
         this.mServiceType = str6;

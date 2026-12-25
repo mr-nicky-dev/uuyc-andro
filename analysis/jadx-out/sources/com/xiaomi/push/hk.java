@@ -7,12 +7,12 @@ import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class hk {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private int f31504a;
+    private int f30722a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private String f470a;
@@ -21,84 +21,84 @@ public class hk {
     private List<hd> f471a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f31505b;
+    private String f30723b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f31506c;
+    private String f30724c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private String f31507d;
+    private String f30725d;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public static final a f31508a = new a("internal-server-error");
+        public static final a f30726a = new a("internal-server-error");
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public static final a f31509b = new a("forbidden");
+        public static final a f30727b = new a("forbidden");
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public static final a f31510c = new a("bad-request");
+        public static final a f30728c = new a("bad-request");
 
         /* JADX INFO: renamed from: d, reason: collision with root package name */
-        public static final a f31511d = new a("conflict");
+        public static final a f30729d = new a("conflict");
 
         /* JADX INFO: renamed from: e, reason: collision with root package name */
-        public static final a f31512e = new a("feature-not-implemented");
+        public static final a f30730e = new a("feature-not-implemented");
 
         /* JADX INFO: renamed from: f, reason: collision with root package name */
-        public static final a f31513f = new a("gone");
+        public static final a f30731f = new a("gone");
 
         /* JADX INFO: renamed from: g, reason: collision with root package name */
-        public static final a f31514g = new a("item-not-found");
+        public static final a f30732g = new a("item-not-found");
 
         /* JADX INFO: renamed from: h, reason: collision with root package name */
-        public static final a f31515h = new a("jid-malformed");
+        public static final a f30733h = new a("jid-malformed");
 
         /* JADX INFO: renamed from: i, reason: collision with root package name */
-        public static final a f31516i = new a("not-acceptable");
+        public static final a f30734i = new a("not-acceptable");
         public static final a j = new a("not-allowed");
         public static final a k = new a("not-authorized");
 
         /* JADX INFO: renamed from: l, reason: collision with root package name */
-        public static final a f31517l = new a("payment-required");
+        public static final a f30735l = new a("payment-required");
 
         /* JADX INFO: renamed from: m, reason: collision with root package name */
-        public static final a f31518m = new a("recipient-unavailable");
+        public static final a f30736m = new a("recipient-unavailable");
 
         /* JADX INFO: renamed from: n, reason: collision with root package name */
-        public static final a f31519n = new a("redirect");
+        public static final a f30737n = new a("redirect");
 
         /* JADX INFO: renamed from: o, reason: collision with root package name */
-        public static final a f31520o = new a("registration-required");
+        public static final a f30738o = new a("registration-required");
 
         /* JADX INFO: renamed from: p, reason: collision with root package name */
-        public static final a f31521p = new a("remote-server-error");
+        public static final a f30739p = new a("remote-server-error");
 
         /* JADX INFO: renamed from: q, reason: collision with root package name */
-        public static final a f31522q = new a("remote-server-not-found");
+        public static final a f30740q = new a("remote-server-not-found");
 
         /* JADX INFO: renamed from: r, reason: collision with root package name */
-        public static final a f31523r = new a("remote-server-timeout");
+        public static final a f30741r = new a("remote-server-timeout");
 
         /* JADX INFO: renamed from: s, reason: collision with root package name */
-        public static final a f31524s = new a("resource-constraint");
+        public static final a f30742s = new a("resource-constraint");
 
         /* JADX INFO: renamed from: t, reason: collision with root package name */
-        public static final a f31525t = new a("service-unavailable");
+        public static final a f30743t = new a("service-unavailable");
 
         /* JADX INFO: renamed from: u, reason: collision with root package name */
-        public static final a f31526u = new a("subscription-required");
+        public static final a f30744u = new a("subscription-required");
 
         /* JADX INFO: renamed from: v, reason: collision with root package name */
-        public static final a f31527v = new a("undefined-condition");
+        public static final a f30745v = new a("undefined-condition");
 
         /* JADX INFO: renamed from: w, reason: collision with root package name */
-        public static final a f31528w = new a("unexpected-request");
+        public static final a f30746w = new a("unexpected-request");
 
         /* JADX INFO: renamed from: x, reason: collision with root package name */
-        public static final a f31529x = new a("request-timeout");
+        public static final a f30747x = new a("request-timeout");
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private String f472a;
@@ -115,25 +115,25 @@ public class hk {
     public hk(a aVar) {
         this.f471a = null;
         a(aVar);
-        this.f31507d = null;
+        this.f30725d = null;
     }
 
     private void a(a aVar) {
-        this.f31505b = aVar.f472a;
+        this.f30723b = aVar.f472a;
     }
 
     public String toString() {
         StringBuilder sb2 = new StringBuilder();
-        String str = this.f31505b;
+        String str = this.f30723b;
         if (str != null) {
             sb2.append(str);
         }
         sb2.append("(");
-        sb2.append(this.f31504a);
+        sb2.append(this.f30722a);
         sb2.append(")");
-        if (this.f31507d != null) {
+        if (this.f30725d != null) {
             sb2.append(" ");
-            sb2.append(this.f31507d);
+            sb2.append(this.f30725d);
         }
         return sb2.toString();
     }
@@ -144,16 +144,16 @@ public class hk {
         if (str != null) {
             bundle.putString("ext_err_type", str);
         }
-        bundle.putInt("ext_err_code", this.f31504a);
-        String str2 = this.f31506c;
+        bundle.putInt("ext_err_code", this.f30722a);
+        String str2 = this.f30724c;
         if (str2 != null) {
             bundle.putString("ext_err_reason", str2);
         }
-        String str3 = this.f31505b;
+        String str3 = this.f30723b;
         if (str3 != null) {
             bundle.putString("ext_err_cond", str3);
         }
-        String str4 = this.f31507d;
+        String str4 = this.f30725d;
         if (str4 != null) {
             bundle.putString("ext_err_msg", str4);
         }
@@ -161,12 +161,12 @@ public class hk {
         if (list != null) {
             Bundle[] bundleArr = new Bundle[list.size()];
             Iterator<hd> it = this.f471a.iterator();
-            int i10 = 0;
+            int i7 = 0;
             while (it.hasNext()) {
                 Bundle bundleA = it.next().a();
                 if (bundleA != null) {
-                    bundleArr[i10] = bundleA;
-                    i10++;
+                    bundleArr[i7] = bundleA;
+                    i7++;
                 }
             }
             bundle.putParcelableArray("ext_exts", bundleArr);
@@ -174,24 +174,24 @@ public class hk {
         return bundle;
     }
 
-    public hk(int i10, String str, String str2, String str3, String str4, List<hd> list) {
-        this.f31504a = i10;
+    public hk(int i7, String str, String str2, String str3, String str4, List<hd> list) {
+        this.f30722a = i7;
         this.f470a = str;
-        this.f31506c = str2;
-        this.f31505b = str3;
-        this.f31507d = str4;
+        this.f30724c = str2;
+        this.f30723b = str3;
+        this.f30725d = str4;
         this.f471a = list;
     }
 
     public hk(Bundle bundle) {
         this.f471a = null;
-        this.f31504a = bundle.getInt("ext_err_code");
+        this.f30722a = bundle.getInt("ext_err_code");
         if (bundle.containsKey("ext_err_type")) {
             this.f470a = bundle.getString("ext_err_type");
         }
-        this.f31505b = bundle.getString("ext_err_cond");
-        this.f31506c = bundle.getString("ext_err_reason");
-        this.f31507d = bundle.getString("ext_err_msg");
+        this.f30723b = bundle.getString("ext_err_cond");
+        this.f30724c = bundle.getString("ext_err_reason");
+        this.f30725d = bundle.getString("ext_err_msg");
         Parcelable[] parcelableArray = bundle.getParcelableArray("ext_exts");
         if (parcelableArray != null) {
             this.f471a = new ArrayList(parcelableArray.length);
@@ -205,32 +205,32 @@ public class hk {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public String m559a() {
+    public String m558a() {
         StringBuilder sb2 = new StringBuilder("<error code=\"");
-        sb2.append(this.f31504a);
+        sb2.append(this.f30722a);
         sb2.append("\"");
         if (this.f470a != null) {
             sb2.append(" type=\"");
             sb2.append(this.f470a);
             sb2.append("\"");
         }
-        if (this.f31506c != null) {
+        if (this.f30724c != null) {
             sb2.append(" reason=\"");
-            sb2.append(this.f31506c);
+            sb2.append(this.f30724c);
             sb2.append("\"");
         }
         sb2.append(">");
-        if (this.f31505b != null) {
+        if (this.f30723b != null) {
             sb2.append("<");
-            sb2.append(this.f31505b);
+            sb2.append(this.f30723b);
             sb2.append(" xmlns=\"urn:ietf:params:xml:ns:xmpp-stanzas\"/>");
         }
-        if (this.f31507d != null) {
+        if (this.f30725d != null) {
             sb2.append("<text xml:lang=\"en\" xmlns=\"urn:ietf:params:xml:ns:xmpp-stanzas\">");
-            sb2.append(this.f31507d);
+            sb2.append(this.f30725d);
             sb2.append("</text>");
         }
-        Iterator<hd> it = m560a().iterator();
+        Iterator<hd> it = m559a().iterator();
         while (it.hasNext()) {
             sb2.append(it.next().d());
         }
@@ -239,7 +239,7 @@ public class hk {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public synchronized List<hd> m560a() {
+    public synchronized List<hd> m559a() {
         List<hd> list = this.f471a;
         if (list == null) {
             return Collections.EMPTY_LIST;

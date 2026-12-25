@@ -1,6 +1,6 @@
 .class public Lcom/facebook/shimmer/ShimmerFrameLayout;
 .super Landroid/widget/FrameLayout;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -115,7 +115,7 @@
     .line 16
     .line 17
     .line 18
-    invoke-virtual {p1}, LF4/f;->d()LK5/c;
+    invoke-virtual {p1}, LF4/f;->a()LK5/c;
 
     .line 19
     .line 20
@@ -228,7 +228,7 @@
     move-result-object p2
 
     .line 70
-    invoke-virtual {p2}, LF4/f;->d()LK5/c;
+    invoke-virtual {p2}, LF4/f;->a()LK5/c;
 
     .line 71
     .line 72

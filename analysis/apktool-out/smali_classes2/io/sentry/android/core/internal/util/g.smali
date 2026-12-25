@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/internal/util/g;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/view/ViewTreeObserver$OnDrawListener;
@@ -160,7 +160,7 @@
 
     .line 45
     :goto_0
-    new-instance v0, LM3/j;
+    new-instance v0, LM3/i;
 
     .line 46
     .line 47
@@ -173,12 +173,12 @@
     move-object v4, p2
 
     .line 50
-    invoke-direct/range {v0 .. v5}, LM3/j;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct/range {v0 .. v5}, LM3/i;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 51
     .line 52
     .line 53
-    invoke-direct {p0, v6, v0}, Lio/sentry/android/core/performance/h;-><init>(Landroid/view/Window$Callback;LM3/j;)V
+    invoke-direct {p0, v6, v0}, Lio/sentry/android/core/performance/h;-><init>(Landroid/view/Window$Callback;LM3/i;)V
 
     .line 54
     .line 55

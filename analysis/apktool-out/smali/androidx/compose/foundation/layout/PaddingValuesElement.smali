@@ -1,6 +1,6 @@
 .class final Landroidx/compose/foundation/layout/PaddingValuesElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -12,11 +12,11 @@
 
 
 # instance fields
-.field public final b:Li0/L;
+.field public final b:Li0/M;
 
 
 # direct methods
-.method public constructor <init>(Li0/L;)V
+.method public constructor <init>(Li0/M;)V
     .locals 0
 
     .line 1
@@ -25,7 +25,7 @@
     .line 2
     .line 3
     .line 4
-    iput-object p1, p0, Landroidx/compose/foundation/layout/PaddingValuesElement;->b:Li0/L;
+    iput-object p1, p0, Landroidx/compose/foundation/layout/PaddingValuesElement;->b:Li0/M;
 
     .line 5
     .line 6
@@ -38,7 +38,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, Li0/M;
+    new-instance v0, Li0/N;
 
     .line 2
     .line 3
@@ -47,11 +47,11 @@
     .line 4
     .line 5
     .line 6
-    iget-object v1, p0, Landroidx/compose/foundation/layout/PaddingValuesElement;->b:Li0/L;
+    iget-object v1, p0, Landroidx/compose/foundation/layout/PaddingValuesElement;->b:Li0/M;
 
     .line 7
     .line 8
-    iput-object v1, v0, Li0/M;->o:Li0/L;
+    iput-object v1, v0, Li0/N;->o:Li0/M;
 
     .line 9
     .line 10
@@ -93,15 +93,15 @@
 
     .line 13
     :cond_1
-    iget-object v0, p0, Landroidx/compose/foundation/layout/PaddingValuesElement;->b:Li0/L;
+    iget-object v0, p0, Landroidx/compose/foundation/layout/PaddingValuesElement;->b:Li0/M;
 
     .line 14
     .line 15
-    iget-object p1, p1, Landroidx/compose/foundation/layout/PaddingValuesElement;->b:Li0/L;
+    iget-object p1, p1, Landroidx/compose/foundation/layout/PaddingValuesElement;->b:Li0/M;
 
     .line 16
     .line 17
-    invoke-static {v0, p1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, p1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
@@ -116,7 +116,7 @@
     .locals 1
 
     .line 1
-    iget-object v0, p0, Landroidx/compose/foundation/layout/PaddingValuesElement;->b:Li0/L;
+    iget-object v0, p0, Landroidx/compose/foundation/layout/PaddingValuesElement;->b:Li0/M;
 
     .line 2
     .line 3
@@ -135,15 +135,15 @@
     .locals 1
 
     .line 1
-    check-cast p1, Li0/M;
+    check-cast p1, Li0/N;
 
     .line 2
     .line 3
-    iget-object v0, p0, Landroidx/compose/foundation/layout/PaddingValuesElement;->b:Li0/L;
+    iget-object v0, p0, Landroidx/compose/foundation/layout/PaddingValuesElement;->b:Li0/M;
 
     .line 4
     .line 5
-    iput-object v0, p1, Li0/M;->o:Li0/L;
+    iput-object v0, p1, Li0/N;->o:Li0/M;
 
     .line 6
     .line 7

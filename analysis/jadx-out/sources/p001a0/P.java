@@ -1,13 +1,13 @@
 package p001a0;
 
-import p109h8.h;
+import Q4.a;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class P implements InterfaceC1038u {
-    @Override // p001a0.InterfaceC1027i
-    public final o0 a(n0 n0Var) {
-        return new h(14);
+public final class P implements InterfaceC1055u {
+    @Override // p001a0.InterfaceC1044i
+    public final o0 a(m0 m0Var) {
+        return new a();
     }
 
     public final boolean equals(Object obj) {

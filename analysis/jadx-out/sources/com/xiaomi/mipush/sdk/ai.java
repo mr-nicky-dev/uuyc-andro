@@ -30,12 +30,12 @@ import java.util.Map;
 import java.util.Queue;
 import java.util.TimeZone;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ai {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static ai f30949a;
+    private static ai f30166a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private static Object f42a = new Object();
@@ -55,23 +55,23 @@ public class ai {
     }
 
     public static ai a(Context context) {
-        if (f30949a == null) {
-            f30949a = new ai(context);
+        if (f30166a == null) {
+            f30166a = new ai(context);
         }
-        return f30949a;
+        return f30166a;
     }
 
     private void b(is isVar) {
         com.xiaomi.channel.commonutils.logger.b.c("ASSEMBLE_PUSH : " + isVar.toString());
         String strA = isVar.a();
-        Map<String, String> mapM633a = isVar.m633a();
-        if (mapM633a != null) {
-            String str = mapM633a.get(Constants.ASSEMBLE_PUSH_REG_INFO);
+        Map<String, String> mapM632a = isVar.m632a();
+        if (mapM632a != null) {
+            String str = mapM632a.get(Constants.ASSEMBLE_PUSH_REG_INFO);
             if (TextUtils.isEmpty(str)) {
                 return;
             }
             if (str.contains("brand:" + ac.FCM.name())) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("ASSEMBLE_PUSH : receive fcm token sync ack");
+                com.xiaomi.channel.commonutils.logger.b.m164a("ASSEMBLE_PUSH : receive fcm token sync ack");
                 Context context = this.f44a;
                 d dVar = d.ASSEMBLE_PUSH_FCM;
                 h.b(context, dVar, str);
@@ -96,7 +96,7 @@ public class ai {
                                     return;
                                 }
                             }
-                            com.xiaomi.channel.commonutils.logger.b.m165a("ASSEMBLE_PUSH : receive FTOS token sync ack");
+                            com.xiaomi.channel.commonutils.logger.b.m164a("ASSEMBLE_PUSH : receive FTOS token sync ack");
                             Context context2 = this.f44a;
                             d dVar2 = d.ASSEMBLE_PUSH_FTOS;
                             h.b(context2, dVar2, str);
@@ -104,7 +104,7 @@ public class ai {
                             return;
                         }
                     }
-                    com.xiaomi.channel.commonutils.logger.b.m165a("ASSEMBLE_PUSH : receive COS token sync ack");
+                    com.xiaomi.channel.commonutils.logger.b.m164a("ASSEMBLE_PUSH : receive COS token sync ack");
                     Context context3 = this.f44a;
                     d dVar3 = d.ASSEMBLE_PUSH_COS;
                     h.b(context3, dVar3, str);
@@ -112,7 +112,7 @@ public class ai {
                     return;
                 }
             }
-            com.xiaomi.channel.commonutils.logger.b.m165a("ASSEMBLE_PUSH : receive hw token sync ack");
+            com.xiaomi.channel.commonutils.logger.b.m164a("ASSEMBLE_PUSH : receive hw token sync ack");
             Context context4 = this.f44a;
             d dVar4 = d.ASSEMBLE_PUSH_HUAWEI;
             h.b(context4, dVar4, str);
@@ -122,7 +122,7 @@ public class ai {
 
     public PushMessageHandler.a a(Intent intent) {
         String action = intent.getAction();
-        com.xiaomi.channel.commonutils.logger.b.m165a("receive an intent from server, action=" + action);
+        com.xiaomi.channel.commonutils.logger.b.m164a("receive an intent from server, action=" + action);
         String stringExtra = intent.getStringExtra("mrt");
         if (stringExtra == null) {
             stringExtra = Long.toString(System.currentTimeMillis());
@@ -140,53 +140,53 @@ public class ai {
             ix ixVar = new ix();
             try {
                 jl.a(ixVar, byteArrayExtra);
-                b bVarM213a = b.m213a(this.f44a);
-                io ioVarM652a = ixVar.m652a();
+                b bVarM212a = b.m212a(this.f44a);
+                io ioVarM651a = ixVar.m651a();
                 ib ibVarA = ixVar.a();
                 ib ibVar = ib.SendMessage;
-                if (ibVarA == ibVar && ioVarM652a != null && !bVarM213a.m224e() && !booleanExtra) {
-                    ioVarM652a.a("mrt", stringExtra);
-                    ioVarM652a.a("mat", Long.toString(System.currentTimeMillis()));
-                    if (!m193a(ixVar)) {
+                if (ibVarA == ibVar && ioVarM651a != null && !bVarM212a.m223e() && !booleanExtra) {
+                    ioVarM651a.a("mrt", stringExtra);
+                    ioVarM651a.a("mat", Long.toString(System.currentTimeMillis()));
+                    if (!m192a(ixVar)) {
                         b(ixVar);
                     } else {
                         com.xiaomi.channel.commonutils.logger.b.b("this is a mina's message, ack later");
-                        ioVarM652a.a(Constants.EXTRA_KEY_HYBRID_MESSAGE_TS, String.valueOf(ioVarM652a.m616a()));
-                        ioVarM652a.a(Constants.EXTRA_KEY_HYBRID_DEVICE_STATUS, String.valueOf((int) jl.a(this.f44a, ixVar)));
+                        ioVarM651a.a(Constants.EXTRA_KEY_HYBRID_MESSAGE_TS, String.valueOf(ioVarM651a.m615a()));
+                        ioVarM651a.a(Constants.EXTRA_KEY_HYBRID_DEVICE_STATUS, String.valueOf((int) jl.a(this.f44a, ixVar)));
                     }
                 }
-                if (ixVar.a() == ibVar && !ixVar.m660b()) {
-                    if (com.xiaomi.push.service.am.m795a(ixVar)) {
-                        com.xiaomi.channel.commonutils.logger.b.m165a(String.format("drop an un-encrypted wake-up messages. %1$s, %2$s", ixVar.b(), ioVarM652a != null ? ioVarM652a.m618a() : ""));
+                if (ixVar.a() == ibVar && !ixVar.m659b()) {
+                    if (com.xiaomi.push.service.am.m794a(ixVar)) {
+                        com.xiaomi.channel.commonutils.logger.b.m164a(String.format("drop an un-encrypted wake-up messages. %1$s, %2$s", ixVar.b(), ioVarM651a != null ? ioVarM651a.m617a() : ""));
                         fc.a(this.f44a).a(this.f44a.getPackageName(), intent, String.format("13: %1$s", ixVar.b()));
                     } else {
-                        com.xiaomi.channel.commonutils.logger.b.m165a(String.format("drop an un-encrypted messages. %1$s, %2$s", ixVar.b(), ioVarM652a != null ? ioVarM652a.m618a() : ""));
+                        com.xiaomi.channel.commonutils.logger.b.m164a(String.format("drop an un-encrypted messages. %1$s, %2$s", ixVar.b(), ioVarM651a != null ? ioVarM651a.m617a() : ""));
                         fc.a(this.f44a).a(this.f44a.getPackageName(), intent, String.format("14: %1$s", ixVar.b()));
                     }
                     o.a(this.f44a, ixVar, booleanExtra);
                     return null;
                 }
-                if (ixVar.a() == ibVar && ixVar.m660b() && com.xiaomi.push.service.am.m795a(ixVar) && (!booleanExtra || ioVarM652a == null || ioVarM652a.m619a() == null || !ioVarM652a.m619a().containsKey("notify_effect"))) {
-                    com.xiaomi.channel.commonutils.logger.b.m165a(String.format("drop a wake-up messages which not has 'notify_effect' attr. %1$s, %2$s", ixVar.b(), ioVarM652a != null ? ioVarM652a.m618a() : ""));
+                if (ixVar.a() == ibVar && ixVar.m659b() && com.xiaomi.push.service.am.m794a(ixVar) && (!booleanExtra || ioVarM651a == null || ioVarM651a.m618a() == null || !ioVarM651a.m618a().containsKey("notify_effect"))) {
+                    com.xiaomi.channel.commonutils.logger.b.m164a(String.format("drop a wake-up messages which not has 'notify_effect' attr. %1$s, %2$s", ixVar.b(), ioVarM651a != null ? ioVarM651a.m617a() : ""));
                     fc.a(this.f44a).a(this.f44a.getPackageName(), intent, String.format("25: %1$s", ixVar.b()));
                     o.b(this.f44a, ixVar, booleanExtra);
                     return null;
                 }
-                if (!bVarM213a.m222c() && ixVar.f651a != ib.Registration) {
-                    if (com.xiaomi.push.service.am.m795a(ixVar)) {
+                if (!bVarM212a.m221c() && ixVar.f651a != ib.Registration) {
+                    if (com.xiaomi.push.service.am.m794a(ixVar)) {
                         return a(ixVar, booleanExtra, byteArrayExtra, stringExtra2, intExtra, intent);
                     }
                     o.e(this.f44a, ixVar, booleanExtra);
-                    boolean zM223d = bVarM213a.m223d();
-                    com.xiaomi.channel.commonutils.logger.b.d("receive message without registration. need re-register!registered?" + zM223d);
+                    boolean zM222d = bVarM212a.m222d();
+                    com.xiaomi.channel.commonutils.logger.b.d("receive message without registration. need re-register!registered?" + zM222d);
                     fc.a(this.f44a).a(this.f44a.getPackageName(), intent, "15");
-                    if (zM223d) {
+                    if (zM222d) {
                         a();
                     }
-                } else if (bVarM213a.m222c() && bVarM213a.m225f()) {
+                } else if (bVarM212a.m221c() && bVarM212a.m224f()) {
                     if (ixVar.f651a == ib.UnRegistration) {
-                        if (ixVar.m660b()) {
-                            bVarM213a.m215a();
+                        if (ixVar.m659b()) {
+                            bVarM212a.m214a();
                             MiPushClient.clearExtras(this.f44a);
                             PushMessageHandler.a();
                         } else {
@@ -232,12 +232,12 @@ public class ai {
                 ix ixVar3 = new ix();
                 try {
                     jl.a(ixVar3, byteArrayExtra3);
-                    b bVarM213a2 = b.m213a(this.f44a);
-                    if (com.xiaomi.push.service.am.m795a(ixVar3)) {
+                    b bVarM212a2 = b.m212a(this.f44a);
+                    if (com.xiaomi.push.service.am.m794a(ixVar3)) {
                         com.xiaomi.channel.commonutils.logger.b.d("message arrived: receive ignore reg message, ignore!");
-                    } else if (!bVarM213a2.m222c()) {
+                    } else if (!bVarM212a2.m221c()) {
                         com.xiaomi.channel.commonutils.logger.b.d("message arrived: receive message without registration. need unregister or re-register!");
-                    } else if (bVarM213a2.m222c() && bVarM213a2.m225f()) {
+                    } else if (bVarM212a2.m221c() && bVarM212a2.m224f()) {
                         com.xiaomi.channel.commonutils.logger.b.d("message arrived: app info is invalidated");
                     } else {
                         return a(ixVar3, byteArrayExtra3);
@@ -251,46 +251,46 @@ public class ai {
     }
 
     private void b(ix ixVar) {
-        io ioVarM652a = ixVar.m652a();
-        if (ioVarM652a != null) {
-            ioVarM652a = bs.a(ioVarM652a.m617a());
+        io ioVarM651a = ixVar.m651a();
+        if (ioVarM651a != null) {
+            ioVarM651a = bs.a(ioVarM651a.m616a());
         }
         ir irVar = new ir();
-        irVar.b(ixVar.m653a());
-        irVar.a(ioVarM652a.m618a());
-        irVar.a(ioVarM652a.m616a());
-        if (!TextUtils.isEmpty(ioVarM652a.m623b())) {
-            irVar.c(ioVarM652a.m623b());
+        irVar.b(ixVar.m652a());
+        irVar.a(ioVarM651a.m617a());
+        irVar.a(ioVarM651a.m615a());
+        if (!TextUtils.isEmpty(ioVarM651a.m622b())) {
+            irVar.c(ioVarM651a.m622b());
         }
         irVar.a(jl.a(this.f44a, ixVar));
-        ak.a(this.f44a).a(irVar, ib.AckMessage, false, ioVarM652a);
+        ak.a(this.f44a).a(irVar, ib.AckMessage, false, ioVarM651a);
     }
 
     private void b(ja jaVar) {
-        Map<String, String> mapM679a = jaVar.m679a();
-        if (mapM679a == null) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("detect failed because null");
+        Map<String, String> mapM678a = jaVar.m678a();
+        if (mapM678a == null) {
+            com.xiaomi.channel.commonutils.logger.b.m164a("detect failed because null");
             return;
         }
-        String str = (String) ay.a(mapM679a, "pkgList", (Object) null);
+        String str = (String) ay.a(mapM678a, "pkgList", (Object) null);
         if (TextUtils.isEmpty(str)) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("detect failed because empty");
+            com.xiaomi.channel.commonutils.logger.b.m164a("detect failed because empty");
             return;
         }
-        Map<String, String> mapM500a = com.xiaomi.push.g.m500a(this.f44a, str);
-        if (mapM500a != null) {
-            String str2 = mapM500a.get("alive");
-            String str3 = mapM500a.get("notAlive");
+        Map<String, String> mapM499a = com.xiaomi.push.g.m499a(this.f44a, str);
+        if (mapM499a != null) {
+            String str2 = mapM499a.get("alive");
+            String str3 = mapM499a.get("notAlive");
             if (!TextUtils.isEmpty(str2)) {
                 ja jaVar2 = new ja();
-                jaVar2.a(jaVar.m678a());
+                jaVar2.a(jaVar.m677a());
                 jaVar2.b(jaVar.b());
                 jaVar2.d(jaVar.d());
                 jaVar2.c(il.DetectAppAliveResult.f531a);
                 HashMap map = new HashMap();
                 jaVar2.f671a = map;
                 map.put("alive", str2);
-                if (Boolean.parseBoolean((String) ay.a(mapM679a, "reportNotAliveApp", "false")) && !TextUtils.isEmpty(str3)) {
+                if (Boolean.parseBoolean((String) ay.a(mapM678a, "reportNotAliveApp", "false")) && !TextUtils.isEmpty(str3)) {
                     jaVar2.f671a.put("notAlive", str3);
                 }
                 ak.a(this.f44a).a(jaVar2, ib.Notification, false, (io) null);
@@ -299,7 +299,7 @@ public class ai {
             com.xiaomi.channel.commonutils.logger.b.b("detect failed because no alive process");
             return;
         }
-        com.xiaomi.channel.commonutils.logger.b.m165a("detect failed because get status illegal");
+        com.xiaomi.channel.commonutils.logger.b.m164a("detect failed because get status illegal");
     }
 
     private PushMessageHandler.a a(ix ixVar, byte[] bArr) {
@@ -311,11 +311,11 @@ public class ai {
                 return null;
             }
             ib ibVarA = ixVar.a();
-            com.xiaomi.channel.commonutils.logger.b.m165a("message arrived: processing an arrived message, action=" + ibVarA);
-            if (aj.f30950a[ibVarA.ordinal()] != 1) {
+            com.xiaomi.channel.commonutils.logger.b.m164a("message arrived: processing an arrived message, action=" + ibVarA);
+            if (aj.f30167a[ibVarA.ordinal()] != 1) {
                 return null;
             }
-            if (!ixVar.m660b()) {
+            if (!ixVar.m659b()) {
                 com.xiaomi.channel.commonutils.logger.b.d("message arrived: receiving an un-encrypt message(SendMessage).");
                 return null;
             }
@@ -326,12 +326,12 @@ public class ai {
                 return null;
             }
             io ioVar = ixVar.f652a;
-            if (ioVar != null && ioVar.m619a() != null) {
+            if (ioVar != null && ioVar.m618a() != null) {
                 str = ixVar.f652a.f566a.get("jobkey");
             }
-            MiPushMessage miPushMessageGenerateMessage = PushMessageHelper.generateMessage(jeVar, ixVar.m652a(), false);
+            MiPushMessage miPushMessageGenerateMessage = PushMessageHelper.generateMessage(jeVar, ixVar.m651a(), false);
             miPushMessageGenerateMessage.setArrivedMessage(true);
-            com.xiaomi.channel.commonutils.logger.b.m165a("message arrived: receive a message, msgid=" + inVarA.m610a() + ", jobkey=" + str);
+            com.xiaomi.channel.commonutils.logger.b.m164a("message arrived: receive a message, msgid=" + inVarA.m609a() + ", jobkey=" + str);
             return miPushMessageGenerateMessage;
         } catch (q e5) {
             com.xiaomi.channel.commonutils.logger.b.a(e5);
@@ -383,7 +383,7 @@ public class ai {
         if (j == 0) {
             synchronized (ab.class) {
                 try {
-                    if (ab.a(this.f44a).m191a(str)) {
+                    if (ab.a(this.f44a).m190a(str)) {
                         ab.a(this.f44a).c(str);
                         if ("syncing".equals(ab.a(this.f44a).a(aqVarA))) {
                             ab.a(this.f44a).a(aqVarA, "synced");
@@ -398,7 +398,7 @@ public class ai {
         if ("syncing".equals(ab.a(this.f44a).a(aqVarA))) {
             synchronized (ab.class) {
                 try {
-                    if (ab.a(this.f44a).m191a(str)) {
+                    if (ab.a(this.f44a).m190a(str)) {
                         if (ab.a(this.f44a).a(str) < 10) {
                             ab.a(this.f44a).b(str);
                             ak.a(this.f44a).a(str, aqVarA, dVar, "retry");
@@ -418,9 +418,9 @@ public class ai {
     private void a(is isVar) {
         String strA = isVar.a();
         com.xiaomi.channel.commonutils.logger.b.b("receive ack " + strA);
-        Map<String, String> mapM633a = isVar.m633a();
-        if (mapM633a != null) {
-            String str = mapM633a.get("real_source");
+        Map<String, String> mapM632a = isVar.m632a();
+        if (mapM632a != null) {
+            String str = mapM632a.get("real_source");
             if (TextUtils.isEmpty(str)) {
                 return;
             }
@@ -453,10 +453,10 @@ public class ai {
     }
 
     private void a(ix ixVar) {
-        com.xiaomi.channel.commonutils.logger.b.m165a("receive a message but decrypt failed. report now.");
-        ja jaVar = new ja(ixVar.m652a().f564a, false);
+        com.xiaomi.channel.commonutils.logger.b.m164a("receive a message but decrypt failed. report now.");
+        ja jaVar = new ja(ixVar.m651a().f564a, false);
         jaVar.c(il.DecryptMessageFail.f531a);
-        jaVar.b(ixVar.m653a());
+        jaVar.b(ixVar.m652a());
         jaVar.d(ixVar.f658b);
         HashMap map = new HashMap();
         jaVar.f671a = map;
@@ -465,13 +465,13 @@ public class ai {
     }
 
     private void a(je jeVar, ix ixVar) {
-        io ioVarM652a = ixVar.m652a();
-        if (ioVarM652a != null) {
-            ioVarM652a = bs.a(ioVarM652a.m617a());
+        io ioVarM651a = ixVar.m651a();
+        if (ioVarM651a != null) {
+            ioVarM651a = bs.a(ioVarM651a.m616a());
         }
         ir irVar = new ir();
         irVar.b(jeVar.b());
-        irVar.a(jeVar.m702a());
+        irVar.a(jeVar.m701a());
         irVar.a(jeVar.a().a());
         if (!TextUtils.isEmpty(jeVar.c())) {
             irVar.c(jeVar.c());
@@ -480,26 +480,26 @@ public class ai {
             irVar.d(jeVar.d());
         }
         irVar.a(jl.a(this.f44a, ixVar));
-        ak.a(this.f44a).a(irVar, ib.AckMessage, ioVarM652a);
+        ak.a(this.f44a).a(irVar, ib.AckMessage, ioVarM651a);
     }
 
     private void a(ja jaVar) {
         is isVar = new is();
         isVar.c(il.CancelPushMessageACK.f531a);
-        isVar.a(jaVar.m678a());
+        isVar.a(jaVar.m677a());
         isVar.a(jaVar.a());
         isVar.b(jaVar.b());
         isVar.e(jaVar.d());
         isVar.a(0L);
         isVar.d("success clear push message.");
-        ak.a(this.f44a).a(isVar, ib.Notification, false, true, null, false, this.f44a.getPackageName(), b.m213a(this.f44a).m214a(), false);
+        ak.a(this.f44a).a(isVar, ib.Notification, false, true, null, false, this.f44a.getPackageName(), b.m212a(this.f44a).m213a(), false);
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private static boolean m192a(Context context, String str) {
+    private static boolean m191a(Context context, String str) {
         synchronized (f42a) {
             try {
-                b.m213a(context);
+                b.m212a(context);
                 SharedPreferences sharedPreferencesA = b.a(context);
                 if (f43a == null) {
                     String[] strArrSplit = sharedPreferencesA.getString("pref_msg_ids", "").split(",");
@@ -529,7 +529,7 @@ public class ai {
     public static void a(Context context, String str) {
         synchronized (f42a) {
             f43a.remove(str);
-            b.m213a(context);
+            b.m212a(context);
             SharedPreferences sharedPreferencesA = b.a(context);
             String strA = bo.a(f43a, ",");
             SharedPreferences.Editor editorEdit = sharedPreferencesA.edit();
@@ -538,17 +538,17 @@ public class ai {
         }
     }
 
-    public static Intent a(Context context, String str, Map<String, String> map, int i10) {
-        return com.xiaomi.push.service.am.b(context, str, map, i10);
+    public static Intent a(Context context, String str, Map<String, String> map, int i7) {
+        return com.xiaomi.push.service.am.b(context, str, map, i7);
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private boolean m193a(ix ixVar) {
-        Map<String, String> mapM619a = ixVar.m652a() == null ? null : ixVar.m652a().m619a();
-        if (mapM619a == null) {
+    private boolean m192a(ix ixVar) {
+        Map<String, String> mapM618a = ixVar.m651a() == null ? null : ixVar.m651a().m618a();
+        if (mapM618a == null) {
             return false;
         }
-        String str = mapM619a.get(Constants.EXTRA_KEY_PUSH_SERVER_ACTION);
+        String str = mapM618a.get(Constants.EXTRA_KEY_PUSH_SERVER_ACTION);
         return TextUtils.equals(str, Constants.EXTRA_VALUE_HYBRID_MESSAGE) || TextUtils.equals(str, Constants.EXTRA_VALUE_PLATFORM_MESSAGE);
     }
 }

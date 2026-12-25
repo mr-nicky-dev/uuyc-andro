@@ -1,6 +1,6 @@
 .class public final LF0/h0;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -10,7 +10,7 @@
 
 .field public final c:LF0/q;
 
-.field public final d:LNe/f;
+.field public final d:LPe/f;
 
 .field public final e:Z
 
@@ -28,7 +28,7 @@
 
 
 # direct methods
-.method public constructor <init>(LF0/w;LF0/t;LF0/q;LX/M;LNe/f;ZLq1/A0;Ljava/lang/Object;)V
+.method public constructor <init>(LF0/w;LF0/t;LF0/q;LX/M;LPe/f;ZLq1/A0;Ljava/lang/Object;)V
     .locals 0
 
     .line 1
@@ -49,7 +49,7 @@
 
     .line 9
     .line 10
-    iput-object p5, p0, LF0/h0;->d:LNe/f;
+    iput-object p5, p0, LF0/h0;->d:LPe/f;
 
     .line 11
     .line 12
@@ -90,7 +90,7 @@
 
     .line 30
     .line 31
-    invoke-static {p1, p2}, LOe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LQe/k;->c(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 32
     .line 33
@@ -181,7 +181,7 @@
     .line 14
     .line 15
     .line 16
-    new-instance v1, LK4/a;
+    new-instance v1, LAe/g;
 
     .line 17
     .line 18
@@ -873,7 +873,7 @@
     .line 25
     .line 26
     :try_start_1
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 27
     .line 28
@@ -937,7 +937,7 @@
     .line 54
     .line 55
     .line 56
-    new-instance p1, LK4/a;
+    new-instance p1, LAe/g;
 
     .line 57
     .line 58
@@ -1294,11 +1294,11 @@
     .line 230
     :cond_6
     :try_start_5
-    iget-object v8, p0, LF0/h0;->d:LNe/f;
+    iget-object v8, p0, LF0/h0;->d:LPe/f;
 
     .line 231
     .line 232
-    invoke-virtual {v3, v2, p1, v8}, LF0/t;->b(LF0/w;Lio/sentry/android/core/a;LNe/f;)LX/L;
+    invoke-virtual {v3, v2, p1, v8}, LF0/t;->b(LF0/w;Lio/sentry/android/core/a;LPe/f;)LX/L;
 
     .line 233
     .line 234

@@ -1,6 +1,6 @@
 .class public final Landroidx/compose/ui/draw/ShadowGraphicsLayerElement;
 .super Lq1/a0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -66,23 +66,24 @@
 
     .line 2
     .line 3
-    new-instance v1, LQ/d;
+    new-instance v1, LBg/D;
 
     .line 4
     .line 5
-    const/4 v2, 0x7
+    const/16 v2, 0x8
 
     .line 6
-    invoke-direct {v1, v2, p0}, LQ/d;-><init>(ILjava/lang/Object;)V
-
     .line 7
+    invoke-direct {v1, v2, p0}, LBg/D;-><init>(ILjava/lang/Object;)V
+
     .line 8
     .line 9
-    invoke-direct {v0, v1}, LZ0/m;-><init>(LNe/d;)V
-
     .line 10
+    invoke-direct {v0, v1}, LZ0/m;-><init>(LPe/d;)V
+
     .line 11
     .line 12
+    .line 13
     return-object v0
 .end method
 
@@ -146,7 +147,7 @@
 
     .line 25
     .line 26
-    invoke-static {v0, v1}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v1}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 27
     .line 28
@@ -411,7 +412,7 @@
 
     .line 45
     .line 46
-    invoke-static {v1, v2, v3, v0}, Lc0/c0;->o(JLjava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-static {v1, v2, v3, v0}, LZ/a;->t(JLjava/lang/String;Ljava/lang/StringBuilder;)V
 
     .line 47
     .line 48
@@ -461,53 +462,54 @@
 
     .line 2
     .line 3
-    new-instance v0, LQ/d;
+    new-instance v0, LBg/D;
 
     .line 4
     .line 5
-    const/4 v1, 0x7
+    const/16 v1, 0x8
 
     .line 6
-    invoke-direct {v0, v1, p0}, LQ/d;-><init>(ILjava/lang/Object;)V
-
     .line 7
+    invoke-direct {v0, v1, p0}, LBg/D;-><init>(ILjava/lang/Object;)V
+
     .line 8
     .line 9
-    iput-object v0, p1, LZ0/m;->o:LNe/d;
-
     .line 10
+    iput-object v0, p1, LZ0/m;->o:LPe/d;
+
     .line 11
+    .line 12
     const/4 v0, 0x2
 
-    .line 12
+    .line 13
     invoke-static {p1, v0}, Lq1/f;->t(Lq1/l;I)Lq1/e0;
 
-    .line 13
     .line 14
     .line 15
+    .line 16
     move-result-object v0
 
-    .line 16
+    .line 17
     iget-object v0, v0, Lq1/e0;->p:Lq1/e0;
 
-    .line 17
     .line 18
+    .line 19
     if-eqz v0, :cond_0
 
-    .line 19
     .line 20
-    iget-object p1, p1, LZ0/m;->o:LNe/d;
-
     .line 21
+    iget-object p1, p1, LZ0/m;->o:LPe/d;
+
     .line 22
+    .line 23
     const/4 v1, 0x1
 
-    .line 23
-    invoke-virtual {v0, p1, v1}, Lq1/e0;->y1(LNe/d;Z)V
-
     .line 24
+    invoke-virtual {v0, p1, v1}, Lq1/e0;->y1(LPe/d;Z)V
+
     .line 25
     .line 26
+    .line 27
     :cond_0
     return-void
 .end method

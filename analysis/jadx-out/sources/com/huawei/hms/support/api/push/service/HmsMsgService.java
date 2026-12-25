@@ -18,40 +18,40 @@ import com.huawei.hms.utils.PackageManagerHelper;
 import com.huawei.hms.utils.ResourceLoaderUtil;
 import java.util.Objects;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class HmsMsgService extends Service {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class a extends Handler {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private Context f26338a;
+        private Context f25567a;
 
         public a(Context context) {
-            this.f26338a = context;
+            this.f25567a = context;
         }
 
         @Override // android.os.Handler
         public void handleMessage(Message message) {
             Bundle data = message.getData();
-            if (Objects.equals(this.f26338a.getApplicationContext().getPackageManager().getNameForUid(message.sendingUid), HMSPackageManager.getInstance(this.f26338a).getHMSPackageName()) && data != null) {
-                PackageManagerHelper.PackageStates hMSPackageStates = HMSPackageManager.getInstance(this.f26338a).getHMSPackageStates();
+            if (Objects.equals(this.f25567a.getApplicationContext().getPackageManager().getNameForUid(message.sendingUid), HMSPackageManager.getInstance(this.f25567a).getHMSPackageName()) && data != null) {
+                PackageManagerHelper.PackageStates hMSPackageStates = HMSPackageManager.getInstance(this.f25567a).getHMSPackageStates();
                 PackageManagerHelper.PackageStates packageStates = PackageManagerHelper.PackageStates.ENABLED;
                 if (hMSPackageStates == packageStates) {
-                    if (HMSPackageManager.getInstance(this.f26338a).getHMSPackageStates() != packageStates) {
+                    if (HMSPackageManager.getInstance(this.f25567a).getHMSPackageStates() != packageStates) {
                         HMSLog.i("HmsMsgService", "service not start by hms");
                     } else {
                         HMSLog.i("HmsMsgService", "chose push type");
                         if (Objects.equals(c.b(data, "push_action"), "com.huawei.push.msg.NOTIFY_MSG")) {
                             if (ResourceLoaderUtil.getmContext() == null) {
-                                ResourceLoaderUtil.setmContext(this.f26338a.getApplicationContext());
+                                ResourceLoaderUtil.setmContext(this.f25567a.getApplicationContext());
                             }
                             HMSLog.i("HmsMsgService", "invokeSelfShow");
-                            HmsMsgService.c(this.f26338a, data);
+                            HmsMsgService.c(this.f25567a, data);
                         } else if (Objects.equals(c.b(data, "push_action"), "com.huawei.push.msg.PASSBY_MSG")) {
                             HMSLog.i("HmsMsgService", "sendBroadcastToHms");
-                            HmsMsgService.d(this.f26338a, data);
+                            HmsMsgService.d(this.f25567a, data);
                         }
                     }
                 }
@@ -101,7 +101,7 @@ public class HmsMsgService extends Service {
     }
 
     @Override // android.app.Service
-    public int onStartCommand(Intent intent, int i10, int i11) {
+    public int onStartCommand(Intent intent, int i7, int i10) {
         HMSLog.i("HmsMsgService", "Enter onStartCommand.");
         return 2;
     }

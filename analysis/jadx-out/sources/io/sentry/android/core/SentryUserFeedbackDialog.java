@@ -18,9 +18,9 @@ import io.sentry.P1;
 import io.sentry.S1;
 import io.sentry.U1;
 import io.sentry.o2;
-import io.sentry.protocol.C2108g;
+import io.sentry.protocol.C2111g;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class SentryUserFeedbackDialog extends AlertDialog {
     private final b0 configuration;
@@ -28,8 +28,8 @@ public final class SentryUserFeedbackDialog extends AlertDialog {
     private DialogInterface.OnDismissListener delegate;
     private boolean isCancelable;
 
-    public SentryUserFeedbackDialog(Context context, int i10, b0 b0Var) {
-        super(context, i10);
+    public SentryUserFeedbackDialog(Context context, int i7, b0 b0Var) {
+        super(context, i7);
         this.isCancelable = false;
         S1.d().a("UserFeedbackWidget");
     }
@@ -40,12 +40,12 @@ public final class SentryUserFeedbackDialog extends AlertDialog {
         String strTrim = editText.getText().toString().trim();
         String strTrim2 = editText2.getText().toString().trim();
         String strTrim3 = editText3.getText().toString().trim();
-        if (strTrim.isEmpty() && p10.f37920a) {
+        if (strTrim.isEmpty() && p10.f38212a) {
             editText.setError(textView.getText());
             SensorsDataAutoTrackHelper.trackViewOnClick(view);
             return;
         }
-        if (strTrim2.isEmpty() && p10.f37922c) {
+        if (strTrim2.isEmpty() && p10.f38214c) {
             editText2.setError(textView2.getText());
             SensorsDataAutoTrackHelper.trackViewOnClick(view);
             return;
@@ -55,14 +55,14 @@ public final class SentryUserFeedbackDialog extends AlertDialog {
             SensorsDataAutoTrackHelper.trackViewOnClick(view);
             return;
         }
-        C2108g c2108g = new C2108g(strTrim3);
-        c2108g.f38972c = strTrim;
-        c2108g.f38971b = strTrim2;
+        C2111g c2111g = new C2111g(strTrim3);
+        c2111g.f39261c = strTrim;
+        c2111g.f39260b = strTrim2;
         io.sentry.protocol.t tVar = this.currentReplayId;
         if (tVar != null) {
-            c2108g.f38974e = tVar;
+            c2111g.f39263e = tVar;
         }
-        if (A1.e().v(c2108g).equals(io.sentry.protocol.t.f39047b)) {
+        if (A1.e().v(c2111g).equals(io.sentry.protocol.t.f39336b)) {
             p10.getClass();
         } else {
             Context context = getContext();
@@ -93,22 +93,22 @@ public final class SentryUserFeedbackDialog extends AlertDialog {
     public void onCreate(Bundle bundle) {
         io.sentry.protocol.E eK;
         super.onCreate(bundle);
-        setContentView(R.layout.f28941fc);
+        setContentView(R.layout.fc);
         setCancelable(this.isCancelable);
         P1 feedbackOptions = A1.e().h().getFeedbackOptions();
         final P1 p10 = new P1();
-        p10.f37920a = false;
-        p10.f37921b = true;
-        p10.f37922c = false;
-        p10.f37923d = true;
-        p10.f37924e = true;
-        p10.f37925f = true;
-        p10.f37920a = feedbackOptions.f37920a;
-        p10.f37921b = feedbackOptions.f37921b;
-        p10.f37922c = feedbackOptions.f37922c;
-        p10.f37923d = feedbackOptions.f37923d;
-        p10.f37924e = feedbackOptions.f37924e;
-        p10.f37925f = feedbackOptions.f37925f;
+        p10.f38212a = false;
+        p10.f38213b = true;
+        p10.f38214c = false;
+        p10.f38215d = true;
+        p10.f38216e = true;
+        p10.f38217f = true;
+        p10.f38212a = feedbackOptions.f38212a;
+        p10.f38213b = feedbackOptions.f38213b;
+        p10.f38214c = feedbackOptions.f38214c;
+        p10.f38215d = feedbackOptions.f38215d;
+        p10.f38216e = feedbackOptions.f38216e;
+        p10.f38217f = feedbackOptions.f38217f;
         TextView textView = (TextView) findViewById(R.id.sentry_dialog_user_feedback_title);
         ImageView imageView = (ImageView) findViewById(R.id.sentry_dialog_user_feedback_logo);
         final TextView textView2 = (TextView) findViewById(R.id.sentry_dialog_user_feedback_txt_name);
@@ -119,38 +119,38 @@ public final class SentryUserFeedbackDialog extends AlertDialog {
         final EditText editText3 = (EditText) findViewById(R.id.sentry_dialog_user_feedback_edt_description);
         Button button = (Button) findViewById(R.id.sentry_dialog_user_feedback_btn_send);
         Button button2 = (Button) findViewById(R.id.sentry_dialog_user_feedback_btn_cancel);
-        if (p10.f37925f) {
+        if (p10.f38217f) {
             imageView.setVisibility(0);
         } else {
             imageView.setVisibility(8);
         }
-        if (p10.f37921b || p10.f37920a) {
+        if (p10.f38213b || p10.f38212a) {
             textView2.setVisibility(0);
             editText.setVisibility(0);
             textView2.setText("Name");
             editText.setHint("Your Name");
-            if (p10.f37920a) {
+            if (p10.f38212a) {
                 textView2.append(" (Required)");
             }
         } else {
             textView2.setVisibility(8);
             editText.setVisibility(8);
         }
-        if (p10.f37923d || p10.f37922c) {
+        if (p10.f38215d || p10.f38214c) {
             textView3.setVisibility(0);
             editText2.setVisibility(0);
             textView3.setText("Email");
             editText2.setHint("your.email@example.org");
-            if (p10.f37922c) {
+            if (p10.f38214c) {
                 textView3.append(" (Required)");
             }
         } else {
             textView3.setVisibility(8);
             editText2.setVisibility(8);
         }
-        if (p10.f37924e && (eK = A1.e().e().K()) != null) {
-            editText.setText(eK.f38899c);
-            editText2.setText(eK.f38897a);
+        if (p10.f38216e && (eK = A1.e().e().K()) != null) {
+            editText.setText(eK.f39188c);
+            editText2.setText(eK.f39186a);
         }
         textView4.setText("Description");
         textView4.append(" (Required)");
@@ -160,7 +160,7 @@ public final class SentryUserFeedbackDialog extends AlertDialog {
         button.setOnClickListener(new View.OnClickListener() { // from class: io.sentry.android.core.a0
             @Override // android.view.View.OnClickListener
             public final void onClick(View view) {
-                this.f38152a.lambda$onCreate$0(editText, editText2, editText3, p10, textView2, textView3, textView4, view);
+                this.f38444a.lambda$onCreate$0(editText, editText2, editText3, p10, textView2, textView3, textView4, view);
             }
         });
         button2.setText("Cancel");
@@ -197,7 +197,7 @@ public final class SentryUserFeedbackDialog extends AlertDialog {
         if (zE.isEnabled() && o2VarH.isEnabled()) {
             super.show();
         } else {
-            o2VarH.getLogger().l(U1.WARNING, "Sentry is disabled. Feedback dialog won't be shown.", new Object[0]);
+            o2VarH.getLogger().k(U1.WARNING, "Sentry is disabled. Feedback dialog won't be shown.", new Object[0]);
         }
     }
 }

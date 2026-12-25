@@ -1,6 +1,6 @@
 .class public final Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # annotations
@@ -20,16 +20,16 @@
     }
 .end annotation
 
-.annotation runtime Lwf/h;
+.annotation runtime Lyf/h;
 .end annotation
 
 
 # static fields
-.field private static final $childSerializers:[Lye/h;
+.field private static final $childSerializers:[LAe/i;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "[",
-            "Lye/h;"
+            "LAe/i;"
         }
     .end annotation
 .end field
@@ -67,7 +67,7 @@
     const/4 v1, 0x0
 
     .line 4
-    invoke-direct {v0, v1}, Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData$Companion;-><init>(LOe/f;)V
+    invoke-direct {v0, v1}, Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData$Companion;-><init>(LQe/f;)V
 
     .line 5
     .line 6
@@ -84,62 +84,63 @@
 
     .line 12
     .line 13
-    sget-object v0, Lye/i;->b:Lye/i;
+    sget-object v0, LAe/j;->b:LAe/j;
 
     .line 14
     .line 15
-    new-instance v2, Laa/f;
+    new-instance v2, Lca/b;
 
     .line 16
     .line 17
-    const/4 v3, 0x6
+    const/16 v3, 0x9
 
     .line 18
-    invoke-direct {v2, v3}, Laa/f;-><init>(I)V
-
     .line 19
+    invoke-direct {v2, v3}, Lca/b;-><init>(I)V
+
     .line 20
     .line 21
-    invoke-static {v0, v2}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
-
     .line 22
+    invoke-static {v0, v2}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
+
     .line 23
     .line 24
+    .line 25
     move-result-object v0
 
-    .line 25
+    .line 26
     const/4 v2, 0x3
 
-    .line 26
-    new-array v2, v2, [Lye/h;
-
     .line 27
+    new-array v2, v2, [LAe/i;
+
     .line 28
+    .line 29
     const/4 v3, 0x0
 
-    .line 29
+    .line 30
     aput-object v1, v2, v3
 
-    .line 30
     .line 31
+    .line 32
     const/4 v3, 0x1
 
-    .line 32
+    .line 33
     aput-object v0, v2, v3
 
-    .line 33
     .line 34
+    .line 35
     const/4 v0, 0x2
 
-    .line 35
+    .line 36
     aput-object v1, v2, v0
 
-    .line 36
     .line 37
-    sput-object v2, Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData;->$childSerializers:[Lye/h;
-
     .line 38
+    sput-object v2, Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData;->$childSerializers:[LAe/i;
+
     .line 39
+    .line 40
     return-void
 .end method
 
@@ -159,12 +160,12 @@
 
     move-object v0, p0
 
-    invoke-direct/range {v0 .. v5}, Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData;-><init>(Ljava/lang/String;Ljava/util/List;IILOe/f;)V
+    invoke-direct/range {v0 .. v5}, Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData;-><init>(Ljava/lang/String;Ljava/util/List;IILQe/f;)V
 
     return-void
 .end method
 
-.method public synthetic constructor <init>(ILjava/lang/String;Ljava/util/List;ILAf/e0;)V
+.method public synthetic constructor <init>(ILjava/lang/String;Ljava/util/List;ILCf/e0;)V
     .locals 0
 
     .line 2
@@ -184,7 +185,7 @@
     if-nez p2, :cond_1
 
     .line 3
-    sget-object p2, Lze/s;->a:Lze/s;
+    sget-object p2, LBe/t;->a:LBe/t;
 
     .line 4
     iput-object p2, p0, Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData;->participants:Ljava/util/List;
@@ -225,7 +226,7 @@
 
     const-string v0, "participants"
 
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 5
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -242,7 +243,7 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Ljava/lang/String;Ljava/util/List;IILOe/f;)V
+.method public synthetic constructor <init>(Ljava/lang/String;Ljava/util/List;IILQe/f;)V
     .locals 0
 
     and-int/lit8 p5, p4, 0x1
@@ -257,7 +258,7 @@
     if-eqz p5, :cond_1
 
     .line 9
-    sget-object p2, Lze/s;->a:Lze/s;
+    sget-object p2, LBe/t;->a:LBe/t;
 
     :cond_1
     and-int/lit8 p4, p4, 0x4
@@ -273,11 +274,11 @@
     return-void
 .end method
 
-.method private static final synthetic _childSerializers$_anonymous_()Lwf/b;
+.method private static final synthetic _childSerializers$_anonymous_()Lyf/b;
     .locals 2
 
     .line 1
-    new-instance v0, LAf/c;
+    new-instance v0, LCf/c;
 
     .line 2
     .line 3
@@ -285,7 +286,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, LAf/c;-><init>(Lwf/b;)V
+    invoke-direct {v0, v1}, LCf/c;-><init>(Lyf/b;)V
 
     .line 6
     .line 7
@@ -293,11 +294,11 @@
     return-object v0
 .end method
 
-.method public static synthetic a()Lwf/b;
+.method public static synthetic a()Lyf/b;
     .locals 1
 
     .line 1
-    invoke-static {}, Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData;->_childSerializers$_anonymous_()Lwf/b;
+    invoke-static {}, Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData;->_childSerializers$_anonymous_()Lyf/b;
 
     .line 2
     .line 3
@@ -308,11 +309,11 @@
     return-object v0
 .end method
 
-.method public static final synthetic access$get$childSerializers$cp()[Lye/h;
+.method public static final synthetic access$get$childSerializers$cp()[LAe/i;
     .locals 1
 
     .line 1
-    sget-object v0, Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData;->$childSerializers:[Lye/h;
+    sget-object v0, Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData;->$childSerializers:[LAe/i;
 
     .line 2
     .line 3
@@ -394,15 +395,15 @@
     return-void
 .end method
 
-.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData;Lzf/b;Lyf/g;)V
+.method public static final synthetic write$Self$api_streamer_phoneProductionRelease(Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData;LBf/b;LAf/g;)V
     .locals 4
 
     .line 1
-    sget-object v0, Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData;->$childSerializers:[Lye/h;
+    sget-object v0, Lcom/remote/streamer/push/TerminalUpgrade$TerminalUpgradeData;->$childSerializers:[LAe/i;
 
     .line 2
     .line 3
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 4
     .line 5
@@ -427,7 +428,7 @@
     .line 13
     .line 14
     :goto_0
-    sget-object v1, LAf/i0;->a:LAf/i0;
+    sget-object v1, LCf/i0;->a:LCf/i0;
 
     .line 15
     .line 16
@@ -438,13 +439,13 @@
     const/4 v3, 0x0
 
     .line 19
-    invoke-interface {p1, p2, v3, v1, v2}, Lzf/b;->p(Lyf/g;ILwf/b;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, v3, v1, v2}, LBf/b;->A(LAf/g;ILyf/b;Ljava/lang/Object;)V
 
     .line 20
     .line 21
     .line 22
     :cond_1
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 23
     .line 24
@@ -464,11 +465,11 @@
 
     .line 30
     .line 31
-    sget-object v2, Lze/s;->a:Lze/s;
+    sget-object v2, LBe/t;->a:LBe/t;
 
     .line 32
     .line 33
-    invoke-static {v1, v2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v2}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 34
     .line 35
@@ -488,7 +489,7 @@
 
     .line 41
     .line 42
-    invoke-interface {v0}, Lye/h;->getValue()Ljava/lang/Object;
+    invoke-interface {v0}, LAe/i;->getValue()Ljava/lang/Object;
 
     .line 43
     .line 44
@@ -496,7 +497,7 @@
     move-result-object v0
 
     .line 46
-    check-cast v0, Lwf/b;
+    check-cast v0, Lyf/b;
 
     .line 47
     .line 48
@@ -504,13 +505,13 @@
 
     .line 49
     .line 50
-    invoke-interface {p1, p2, v1, v0, v2}, Lzf/b;->D(Lyf/g;ILwf/b;Ljava/lang/Object;)V
+    invoke-interface {p1, p2, v1, v0, v2}, LBf/b;->r(LAf/g;ILyf/b;Ljava/lang/Object;)V
 
     .line 51
     .line 52
     .line 53
     :cond_3
-    invoke-interface {p1, p2}, Lzf/b;->g(Lyf/g;)Z
+    invoke-interface {p1, p2}, LBf/b;->p(LAf/g;)Z
 
     .line 54
     .line 55
@@ -542,7 +543,7 @@
     const/4 v0, 0x2
 
     .line 67
-    invoke-interface {p1, v0, p0, p2}, Lzf/b;->w(IILyf/g;)V
+    invoke-interface {p1, v0, p0, p2}, LBf/b;->C(IILAf/g;)V
 
     .line 68
     .line 69
@@ -612,7 +613,7 @@
 
     .line 2
     .line 3
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -671,7 +672,7 @@
 
     .line 16
     .line 17
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 18
     .line 19
@@ -695,7 +696,7 @@
 
     .line 27
     .line 28
-    invoke-static {v1, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v1, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 29
     .line 30
@@ -810,7 +811,7 @@
 
     .line 15
     .line 16
-    invoke-static {v0, v1, v2}, Lc0/c0;->b(IILjava/util/List;)I
+    invoke-static {v0, v1, v2}, Lcom/meizu/cloud/pushsdk/handler/e;->a(IILjava/util/List;)I
 
     .line 17
     .line 18

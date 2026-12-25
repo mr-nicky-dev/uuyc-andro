@@ -3,15 +3,15 @@ package Q6;
 import android.os.Handler;
 import android.os.Message;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d implements Handler.Callback {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ e f11643a;
+    public final /* synthetic */ e f11661a;
 
     public d(e eVar) {
-        this.f11643a = eVar;
+        this.f11661a = eVar;
     }
 
     @Override // android.os.Handler.Callback
@@ -19,11 +19,11 @@ public final class d implements Handler.Callback {
         if (message.what != 0) {
             return false;
         }
-        e eVar = this.f11643a;
+        e eVar = this.f11661a;
         if (message.obj != null) {
             throw new ClassCastException();
         }
-        synchronized (eVar.f11645a) {
+        synchronized (eVar.f11663a) {
             throw null;
         }
     }

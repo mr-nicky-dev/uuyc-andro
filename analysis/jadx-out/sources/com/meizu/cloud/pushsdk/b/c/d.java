@@ -8,28 +8,28 @@ import java.util.concurrent.atomic.AtomicLong;
 public final class d {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f26554a = null;
+    private String f25783a = null;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private Boolean f26555b = null;
+    private Boolean f25784b = null;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private Integer f26556c = null;
+    private Integer f25785c = null;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private Thread.UncaughtExceptionHandler f26557d = null;
+    private Thread.UncaughtExceptionHandler f25786d = null;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private ThreadFactory f26558e = null;
+    private ThreadFactory f25787e = null;
 
     public d a(Integer num) {
-        this.f26556c = num;
+        this.f25785c = num;
         return this;
     }
 
     public d a(String str) {
         String.format(str, 0);
-        this.f26554a = str;
+        this.f25783a = str;
         return this;
     }
 
@@ -38,11 +38,11 @@ public final class d {
     }
 
     private static ThreadFactory a(d dVar) {
-        final String str = dVar.f26554a;
-        final Boolean bool = dVar.f26555b;
-        final Integer num = dVar.f26556c;
-        final Thread.UncaughtExceptionHandler uncaughtExceptionHandler = dVar.f26557d;
-        ThreadFactory threadFactoryDefaultThreadFactory = dVar.f26558e;
+        final String str = dVar.f25783a;
+        final Boolean bool = dVar.f25784b;
+        final Integer num = dVar.f25785c;
+        final Thread.UncaughtExceptionHandler uncaughtExceptionHandler = dVar.f25786d;
+        ThreadFactory threadFactoryDefaultThreadFactory = dVar.f25787e;
         if (threadFactoryDefaultThreadFactory == null) {
             threadFactoryDefaultThreadFactory = Executors.defaultThreadFactory();
         }

@@ -1,9 +1,9 @@
 package com.tencent.mm.opensdk.modelmsg;
 
 import android.os.Bundle;
+import com.meizu.cloud.pushsdk.handler.e;
 import com.tencent.mm.opensdk.utils.Log;
 import com.tencent.mm.opensdk.utils.d;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes2.dex */
 public class WXMusicVideoObject implements WXMediaMessage.IMediaObject {
@@ -105,7 +105,7 @@ public class WXMusicVideoObject implements WXMediaMessage.IMediaObject {
                 this.musicVipInfo = wXMusicVipInfo;
                 wXMusicVipInfo.unserialize(bundle);
             } catch (Exception e5) {
-                c0.y(e5, c0.k("get WXSceneDataObject from bundle failed: unknown vipInfoObjectStr ", string, ", ex = "), TAG);
+                e.y(e5, e.j("get WXSceneDataObject from bundle failed: unknown vipInfoObjectStr ", string, ", ex = "), TAG);
             }
         }
         this.hdAlbumThumbFileHash = bundle.getString("_wxmusicvideoobject_hdAlbumThumbFileHash");

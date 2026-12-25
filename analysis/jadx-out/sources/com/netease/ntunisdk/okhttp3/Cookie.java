@@ -151,15 +151,15 @@ public final class Cookie {
         this.hostOnly = builder.hostOnly;
     }
 
-    private static int dateCharacterOffset(String str, int i10, int i11, boolean z) {
-        while (i10 < i11) {
-            char cCharAt = str.charAt(i10);
+    private static int dateCharacterOffset(String str, int i7, int i10, boolean z) {
+        while (i7 < i10) {
+            char cCharAt = str.charAt(i7);
             if (((cCharAt < ' ' && cCharAt != '\t') || cCharAt >= 127 || (cCharAt >= '0' && cCharAt <= '9') || ((cCharAt >= 'a' && cCharAt <= 'z') || ((cCharAt >= 'A' && cCharAt <= 'Z') || cCharAt == ':'))) == (!z)) {
-                return i10;
+                return i7;
             }
-            i10++;
+            i7++;
         }
-        return i11;
+        return i10;
     }
 
     private static boolean domainMatch(String str, String str2) {
@@ -189,7 +189,7 @@ public final class Cookie {
         if (Util.indexOfControlOrNonAscii(strTrimSubstring2) != -1) {
             return null;
         }
-        int i10 = iDelimiterOffset + 1;
+        int i7 = iDelimiterOffset + 1;
         boolean z = false;
         boolean z2 = false;
         boolean z10 = false;
@@ -197,10 +197,10 @@ public final class Cookie {
         long expires = 253402300799999L;
         long maxAge = -1;
         String strSubstring = null;
-        while (i10 < length) {
-            int iDelimiterOffset3 = Util.delimiterOffset(str, i10, length, c10);
-            int iDelimiterOffset4 = Util.delimiterOffset(str, i10, iDelimiterOffset3, '=');
-            String strTrimSubstring3 = Util.trimSubstring(str, i10, iDelimiterOffset4);
+        while (i7 < length) {
+            int iDelimiterOffset3 = Util.delimiterOffset(str, i7, length, c10);
+            int iDelimiterOffset4 = Util.delimiterOffset(str, i7, iDelimiterOffset3, '=');
+            String strTrimSubstring3 = Util.trimSubstring(str, i7, iDelimiterOffset4);
             String strTrimSubstring4 = iDelimiterOffset4 < iDelimiterOffset3 ? Util.trimSubstring(str, iDelimiterOffset4 + 1, iDelimiterOffset3) : "";
             if (strTrimSubstring3.equalsIgnoreCase("expires")) {
                 try {
@@ -221,7 +221,7 @@ public final class Cookie {
             } else if (strTrimSubstring3.equalsIgnoreCase("httponly")) {
                 z2 = true;
             }
-            i10 = iDelimiterOffset3 + 1;
+            i7 = iDelimiterOffset3 + 1;
             c10 = ';';
         }
         if (maxAge == Long.MIN_VALUE) {
@@ -256,8 +256,8 @@ public final class Cookie {
         List<String> listValues = headers.values("Set-Cookie");
         int size = listValues.size();
         ArrayList arrayList = null;
-        for (int i10 = 0; i10 < size; i10++) {
-            Cookie cookie = parse(httpUrl, listValues.get(i10));
+        for (int i7 = 0; i7 < size; i7++) {
+            Cookie cookie = parse(httpUrl, listValues.get(i7));
             if (cookie != null) {
                 if (arrayList == null) {
                     arrayList = new ArrayList();
@@ -283,67 +283,67 @@ public final class Cookie {
     }
 
     /* JADX WARN: Code duplicated, block: B:18:0x0081  */
-    private static long parseExpires(String str, int i10, int i11) {
-        int iDateCharacterOffset = dateCharacterOffset(str, i10, i11, false);
+    private static long parseExpires(String str, int i7, int i10) {
+        int iDateCharacterOffset = dateCharacterOffset(str, i7, i10, false);
         Matcher matcher = TIME_PATTERN.matcher(str);
+        int i11 = -1;
         int i12 = -1;
         int i13 = -1;
-        int i14 = -1;
         int iIndexOf = -1;
+        int i14 = -1;
         int i15 = -1;
-        int i16 = -1;
-        while (iDateCharacterOffset < i11) {
-            int iDateCharacterOffset2 = dateCharacterOffset(str, iDateCharacterOffset + 1, i11, true);
+        while (iDateCharacterOffset < i10) {
+            int iDateCharacterOffset2 = dateCharacterOffset(str, iDateCharacterOffset + 1, i10, true);
             matcher.region(iDateCharacterOffset, iDateCharacterOffset2);
-            if (i13 == -1 && matcher.usePattern(TIME_PATTERN).matches()) {
+            if (i12 == -1 && matcher.usePattern(TIME_PATTERN).matches()) {
+                i12 = Integer.parseInt(matcher.group(1));
+                i14 = Integer.parseInt(matcher.group(2));
+                i15 = Integer.parseInt(matcher.group(3));
+            } else if (i13 == -1 && matcher.usePattern(DAY_OF_MONTH_PATTERN).matches()) {
                 i13 = Integer.parseInt(matcher.group(1));
-                i15 = Integer.parseInt(matcher.group(2));
-                i16 = Integer.parseInt(matcher.group(3));
-            } else if (i14 == -1 && matcher.usePattern(DAY_OF_MONTH_PATTERN).matches()) {
-                i14 = Integer.parseInt(matcher.group(1));
             } else if (iIndexOf == -1) {
                 Pattern pattern = MONTH_PATTERN;
                 if (matcher.usePattern(pattern).matches()) {
                     iIndexOf = pattern.pattern().indexOf(matcher.group(1).toLowerCase(Locale.US)) / 4;
-                } else if (i12 != -1 && matcher.usePattern(YEAR_PATTERN).matches()) {
-                    i12 = Integer.parseInt(matcher.group(1));
+                } else if (i11 != -1 && matcher.usePattern(YEAR_PATTERN).matches()) {
+                    i11 = Integer.parseInt(matcher.group(1));
                 }
-            } else if (i12 != -1) {
+            } else if (i11 != -1) {
             }
-            iDateCharacterOffset = dateCharacterOffset(str, iDateCharacterOffset2 + 1, i11, false);
+            iDateCharacterOffset = dateCharacterOffset(str, iDateCharacterOffset2 + 1, i10, false);
         }
-        if (i12 >= 70 && i12 <= 99) {
-            i12 += 1900;
+        if (i11 >= 70 && i11 <= 99) {
+            i11 += 1900;
         }
-        if (i12 >= 0 && i12 <= 69) {
-            i12 += 2000;
+        if (i11 >= 0 && i11 <= 69) {
+            i11 += 2000;
         }
-        if (i12 < 1601) {
+        if (i11 < 1601) {
             throw new IllegalArgumentException();
         }
         if (iIndexOf == -1) {
             throw new IllegalArgumentException();
         }
-        if (i14 < 1 || i14 > 31) {
+        if (i13 < 1 || i13 > 31) {
             throw new IllegalArgumentException();
         }
-        if (i13 < 0 || i13 > 23) {
+        if (i12 < 0 || i12 > 23) {
+            throw new IllegalArgumentException();
+        }
+        if (i14 < 0 || i14 > 59) {
             throw new IllegalArgumentException();
         }
         if (i15 < 0 || i15 > 59) {
             throw new IllegalArgumentException();
         }
-        if (i16 < 0 || i16 > 59) {
-            throw new IllegalArgumentException();
-        }
         GregorianCalendar gregorianCalendar = new GregorianCalendar(Util.UTC);
         gregorianCalendar.setLenient(false);
-        gregorianCalendar.set(1, i12);
+        gregorianCalendar.set(1, i11);
         gregorianCalendar.set(2, iIndexOf - 1);
-        gregorianCalendar.set(5, i14);
-        gregorianCalendar.set(11, i13);
-        gregorianCalendar.set(12, i15);
-        gregorianCalendar.set(13, i16);
+        gregorianCalendar.set(5, i13);
+        gregorianCalendar.set(11, i12);
+        gregorianCalendar.set(12, i14);
+        gregorianCalendar.set(13, i15);
         gregorianCalendar.set(14, 0);
         return gregorianCalendar.getTimeInMillis();
     }

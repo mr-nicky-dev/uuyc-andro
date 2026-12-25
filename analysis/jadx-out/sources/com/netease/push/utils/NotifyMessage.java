@@ -4,9 +4,9 @@ import android.app.Activity;
 import android.content.Intent;
 import android.util.Log;
 import org.json.JSONObject;
-import p109h8.e;
+import p112h8.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class NotifyMessage {
     private static final String TAG = "NGPush_NotifyMessage";
@@ -274,9 +274,9 @@ public class NotifyMessage {
         }
     }
 
-    public void setIcon(int i10) {
+    public void setIcon(int i7) {
         try {
-            this.m_clazzImpl.getMethod("setIcon", Integer.TYPE).invoke(this.m_instImpl, Integer.valueOf(i10));
+            this.m_clazzImpl.getMethod("setIcon", Integer.TYPE).invoke(this.m_instImpl, Integer.valueOf(i7));
         } catch (Exception e5) {
             e5.printStackTrace();
             e.k(e5, new StringBuilder("setIcon exception:"), TAG);

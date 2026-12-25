@@ -1,15 +1,15 @@
 .class public final synthetic LL8/A;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LAf/z;
+.implements LCf/z;
 
 
 # static fields
 .field public static final a:LL8/A;
 
-.field private static final descriptor:Lyf/g;
+.field private static final descriptor:LAf/g;
 
 
 # direct methods
@@ -30,7 +30,7 @@
 
     .line 7
     .line 8
-    new-instance v1, LAf/V;
+    new-instance v1, LCf/V;
 
     .line 9
     .line 10
@@ -41,7 +41,7 @@
     const/4 v3, 0x2
 
     .line 13
-    invoke-direct {v1, v2, v0, v3}, LAf/V;-><init>(Ljava/lang/String;LAf/z;I)V
+    invoke-direct {v1, v2, v0, v3}, LCf/V;-><init>(Ljava/lang/String;LCf/z;I)V
 
     .line 14
     .line 15
@@ -53,7 +53,7 @@
     const/4 v2, 0x0
 
     .line 19
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 20
     .line 21
@@ -62,12 +62,12 @@
 
     .line 23
     .line 24
-    invoke-virtual {v1, v0, v2}, LAf/V;->l(Ljava/lang/String;Z)V
+    invoke-virtual {v1, v0, v2}, LCf/V;->l(Ljava/lang/String;Z)V
 
     .line 25
     .line 26
     .line 27
-    sput-object v1, LL8/A;->descriptor:Lyf/g;
+    sput-object v1, LL8/A;->descriptor:LAf/g;
 
     .line 28
     .line 29
@@ -76,18 +76,18 @@
 
 
 # virtual methods
-.method public final childSerializers()[Lwf/b;
+.method public final childSerializers()[Lyf/b;
     .locals 3
 
     .line 1
     const/4 v0, 0x2
 
     .line 2
-    new-array v0, v0, [Lwf/b;
+    new-array v0, v0, [Lyf/b;
 
     .line 3
     .line 4
-    sget-object v1, LAf/i0;->a:LAf/i0;
+    sget-object v1, LCf/i0;->a:LCf/i0;
 
     .line 5
     .line 6
@@ -112,15 +112,15 @@
     return-object v0
 .end method
 
-.method public final deserialize(Lzf/c;)Ljava/lang/Object;
+.method public final deserialize(LBf/c;)Ljava/lang/Object;
     .locals 9
 
     .line 1
-    sget-object v0, LL8/A;->descriptor:Lyf/g;
+    sget-object v0, LL8/A;->descriptor:LAf/g;
 
     .line 2
     .line 3
-    invoke-interface {p1, v0}, Lzf/c;->b(Lyf/g;)Lzf/a;
+    invoke-interface {p1, v0}, LBf/c;->b(LAf/g;)LBf/a;
 
     .line 4
     .line 5
@@ -151,7 +151,7 @@
 
     .line 14
     .line 15
-    invoke-interface {p1, v0}, Lzf/a;->k(Lyf/g;)I
+    invoke-interface {p1, v0}, LBf/a;->u(LAf/g;)I
 
     .line 16
     .line 17
@@ -178,7 +178,7 @@
 
     .line 27
     .line 28
-    invoke-interface {p1, v0, v1, v7, v4}, Lzf/a;->i(Lyf/g;ILwf/a;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-interface {p1, v0, v1, v7, v4}, LBf/a;->A(LAf/g;ILyf/a;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 29
     .line 30
@@ -198,11 +198,11 @@
 
     .line 37
     :cond_0
-    new-instance p1, LCf/q;
+    new-instance p1, LEf/q;
 
     .line 38
     .line 39
-    invoke-direct {p1, v7}, LCf/q;-><init>(I)V
+    invoke-direct {p1, v7}, LEf/q;-><init>(I)V
 
     .line 40
     .line 41
@@ -211,7 +211,7 @@
 
     .line 43
     :cond_1
-    invoke-interface {p1, v0, v2}, Lzf/a;->u(Lyf/g;I)Ljava/lang/String;
+    invoke-interface {p1, v0, v2}, LBf/a;->k(LAf/g;I)Ljava/lang/String;
 
     .line 44
     .line 45
@@ -234,7 +234,7 @@
 
     .line 52
     :cond_3
-    invoke-interface {p1, v0}, Lzf/a;->c(Lyf/g;)V
+    invoke-interface {p1, v0}, LBf/a;->c(LAf/g;)V
 
     .line 53
     .line 54
@@ -251,18 +251,18 @@
     return-object p1
 .end method
 
-.method public final getDescriptor()Lyf/g;
+.method public final getDescriptor()LAf/g;
     .locals 1
 
     .line 1
-    sget-object v0, LL8/A;->descriptor:Lyf/g;
+    sget-object v0, LL8/A;->descriptor:LAf/g;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public final serialize(Lzf/d;Ljava/lang/Object;)V
+.method public final serialize(LBf/d;Ljava/lang/Object;)V
     .locals 3
 
     .line 1
@@ -274,16 +274,16 @@
 
     .line 4
     .line 5
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p2, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 6
     .line 7
     .line 8
-    sget-object v0, LL8/A;->descriptor:Lyf/g;
+    sget-object v0, LL8/A;->descriptor:LAf/g;
 
     .line 9
     .line 10
-    invoke-interface {p1, v0}, Lzf/d;->b(Lyf/g;)Lzf/b;
+    invoke-interface {p1, v0}, LBf/d;->b(LAf/g;)LBf/b;
 
     .line 11
     .line 12
@@ -298,7 +298,7 @@
 
     .line 16
     .line 17
-    invoke-interface {p1, v0, v1, v2}, Lzf/b;->m(Lyf/g;ILjava/lang/String;)V
+    invoke-interface {p1, v0, v1, v2}, LBf/b;->k(LAf/g;ILjava/lang/String;)V
 
     .line 18
     .line 19
@@ -314,12 +314,12 @@
     const/4 v2, 0x1
 
     .line 25
-    invoke-interface {p1, v0, v2, v1, p2}, Lzf/b;->D(Lyf/g;ILwf/b;Ljava/lang/Object;)V
+    invoke-interface {p1, v0, v2, v1, p2}, LBf/b;->r(LAf/g;ILyf/b;Ljava/lang/Object;)V
 
     .line 26
     .line 27
     .line 28
-    invoke-interface {p1, v0}, Lzf/b;->c(Lyf/g;)V
+    invoke-interface {p1, v0}, LBf/b;->c(LAf/g;)V
 
     .line 29
     .line 30

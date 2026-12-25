@@ -1,55 +1,55 @@
 package androidx.camera.view;
 
-import B.S;
+import B.Q;
 import R.a;
 import R.m;
-import Y4.b;
 import android.view.View;
 import android.view.Window;
 import android.view.WindowManager;
-import androidx.leanback.widget.AbstractC1178f0;
+import androidx.leanback.widget.AbstractC1210f0;
+import p321w7.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ScreenFlashView extends View {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public Window f18211a;
+    public Window f18750a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public m f18212b;
+    public m f18751b;
 
     private float getBrightness() {
-        Window window = this.f18211a;
+        Window window = this.f18750a;
         if (window != null) {
             return window.getAttributes().screenBrightness;
         }
-        b.p("ScreenFlashView", "setBrightness: mScreenFlashWindow is null!");
+        AbstractC1210f0.p("ScreenFlashView", "setBrightness: mScreenFlashWindow is null!");
         return Float.NaN;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void setBrightness(float f10) {
-        if (this.f18211a == null) {
-            b.p("ScreenFlashView", "setBrightness: mScreenFlashWindow is null!");
+        if (this.f18750a == null) {
+            AbstractC1210f0.p("ScreenFlashView", "setBrightness: mScreenFlashWindow is null!");
             return;
         }
         if (Float.isNaN(f10)) {
-            b.p("ScreenFlashView", "setBrightness: value is NaN!");
+            AbstractC1210f0.p("ScreenFlashView", "setBrightness: value is NaN!");
             return;
         }
-        WindowManager.LayoutParams attributes = this.f18211a.getAttributes();
+        WindowManager.LayoutParams attributes = this.f18750a.getAttributes();
         attributes.screenBrightness = f10;
-        this.f18211a.setAttributes(attributes);
-        b.n("ScreenFlashView", "Brightness set to " + attributes.screenBrightness);
+        this.f18750a.setAttributes(attributes);
+        AbstractC1210f0.n("ScreenFlashView", "Brightness set to " + attributes.screenBrightness);
     }
 
-    private void setScreenFlashUiInfo(S s10) {
-        b.n("ScreenFlashView", "setScreenFlashUiInfo: mCameraController is null!");
+    private void setScreenFlashUiInfo(Q q2) {
+        AbstractC1210f0.n("ScreenFlashView", "setScreenFlashUiInfo: mCameraController is null!");
     }
 
-    public S getScreenFlash() {
-        return this.f18212b;
+    public Q getScreenFlash() {
+        return this.f18751b;
     }
 
     public long getVisibilityRampUpAnimationDurationMillis() {
@@ -57,15 +57,15 @@ public final class ScreenFlashView extends View {
     }
 
     public void setController(a aVar) {
-        AbstractC1178f0.f();
+        c.i();
     }
 
     public void setScreenFlashWindow(Window window) {
-        AbstractC1178f0.f();
-        if (this.f18211a != window) {
-            this.f18212b = window == null ? null : new m(this);
+        c.i();
+        if (this.f18750a != window) {
+            this.f18751b = window == null ? null : new m(this);
         }
-        this.f18211a = window;
+        this.f18750a = window;
         setScreenFlashUiInfo(getScreenFlash());
     }
 }

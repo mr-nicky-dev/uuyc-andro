@@ -1,6 +1,6 @@
 package com.netease.ntunisdk.base.utils;
 
-import F.h;
+import U3.f;
 import java.io.FileInputStream;
 import java.io.IOException;
 import java.security.MessageDigest;
@@ -9,12 +9,12 @@ import java.util.HashMap;
 import java.util.Locale;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class HashUtil {
     private static Map<String, MessageDigest> sDigestAlgorithm;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class Algorithm {
         public static final String MD5 = "MD5";
         public static final String SHA1 = "SHA1";
@@ -35,26 +35,26 @@ public class HashUtil {
 
     public static String calculateHash(String str, String str2) {
         MessageDigest messageDigest;
-        int i10;
+        int i7;
         if (str == null || (messageDigest = sDigestAlgorithm.get(str.toUpperCase(Locale.ROOT))) == null) {
             return null;
         }
         try {
-            FileInputStream fileInputStreamH = h.h(new FileInputStream(str2), str2);
+            FileInputStream fileInputStreamJ = f.j(new FileInputStream(str2), str2);
             byte[] bArr = new byte[1024];
             while (true) {
-                int i11 = fileInputStreamH.read(bArr);
-                if (i11 == -1) {
+                int i10 = fileInputStreamJ.read(bArr);
+                if (i10 == -1) {
                     break;
                 }
-                messageDigest.update(bArr, 0, i11);
+                messageDigest.update(bArr, 0, i10);
             }
             byte[] bArrDigest = messageDigest.digest();
             StringBuilder sb2 = new StringBuilder("");
             for (byte b4 : bArrDigest) {
                 sb2.append(Integer.toString((b4 & 255) + 256, 16).substring(1));
             }
-            fileInputStreamH.close();
+            fileInputStreamJ.close();
             return sb2.toString();
         } catch (IOException e5) {
             e5.printStackTrace();

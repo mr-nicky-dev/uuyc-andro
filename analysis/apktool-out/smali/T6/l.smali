@@ -1,6 +1,6 @@
 .class public final LT6/l;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/text/TextWatcher;
@@ -200,11 +200,11 @@
 
     .line 50
     .line 51
-    sget-object v0, Lcom/remote/virtual_key/ui/fragment/VKEditFragment;->k:[LVe/e;
+    sget-object v0, Lcom/remote/virtual_key/ui/fragment/VKEditFragment;->k:[LXe/e;
 
     .line 52
     .line 53
-    invoke-virtual {v1}, Lcom/remote/virtual_key/ui/fragment/VKEditFragment;->r()Lxd/b;
+    invoke-virtual {v1}, Lcom/remote/virtual_key/ui/fragment/VKEditFragment;->p()Lzd/c;
 
     .line 54
     .line 55
@@ -212,7 +212,7 @@
     move-result-object v0
 
     .line 57
-    invoke-virtual {v1}, Lcom/remote/virtual_key/ui/fragment/VKEditFragment;->r()Lxd/b;
+    invoke-virtual {v1}, Lcom/remote/virtual_key/ui/fragment/VKEditFragment;->p()Lzd/c;
 
     .line 58
     .line 59
@@ -220,7 +220,7 @@
     move-result-object v1
 
     .line 61
-    iget-object v1, v1, Lxd/b;->j:LBd/P;
+    iget-object v1, v1, Lzd/c;->j:LDd/P;
 
     .line 62
     .line 63
@@ -232,7 +232,7 @@
     move-result-object p1
 
     .line 67
-    invoke-static {v1, p1}, LBd/P;->a(LBd/P;Ljava/lang/String;)LBd/P;
+    invoke-static {v1, p1}, LDd/P;->a(LDd/P;Ljava/lang/String;)LDd/P;
 
     .line 68
     .line 69
@@ -245,7 +245,7 @@
     .line 72
     .line 73
     .line 74
-    iput-object p1, v0, Lxd/b;->j:LBd/P;
+    iput-object p1, v0, Lzd/c;->j:LDd/P;
 
     .line 75
     .line 76
@@ -349,11 +349,11 @@
 
     .line 8
     .line 9
-    check-cast p2, Lld/a;
+    check-cast p2, Lnd/a;
 
     .line 10
     .line 11
-    iget-object p2, p2, Lld/a;->d:Landroid/widget/TextView;
+    iget-object p2, p2, Lnd/a;->d:Landroid/widget/TextView;
 
     .line 12
     .line 13
@@ -364,7 +364,7 @@
 
     .line 15
     .line 16
-    invoke-static {p1}, LXe/o;->v0(Ljava/lang/CharSequence;)Z
+    invoke-static {p1}, LZe/n;->M0(Ljava/lang/CharSequence;)Z
 
     .line 17
     .line 18

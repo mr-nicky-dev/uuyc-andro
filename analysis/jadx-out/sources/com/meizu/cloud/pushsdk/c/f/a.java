@@ -6,13 +6,13 @@ import java.io.Serializable;
 public class a implements Serializable {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public long f26795a;
+    public long f26024a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public long f26796b;
+    public long f26025b;
 
     public a(long j, long j10) {
-        this.f26795a = j;
-        this.f26796b = j10;
+        this.f26024a = j;
+        this.f26025b = j10;
     }
 }

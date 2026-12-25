@@ -3,83 +3,83 @@ package com.huawei.hms.hatool;
 import android.content.Context;
 import android.text.TextUtils;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class g1 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f26001a;
+    private String f25233a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f26002b;
+    private String f25234b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f26003c;
+    private String f25235c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private String f26004d;
+    private String f25236d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private String f26005e;
+    private String f25237e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private int f26006f = 5;
+    private int f25238f = 5;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private String f26007g;
+    private String f25239g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private String f26008h;
+    private String f25240h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private String f26009i;
+    private String f25241i;
     private String j;
     private String k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    private Context f26010l;
+    private Context f25242l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    private String f26011m;
+    private String f25243m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    private String f26012n;
+    private String f25244n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    private String f26013o;
+    private String f25245o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    private String f26014p;
+    private String f25246p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    private String f26015q;
+    private String f25247q;
 
     public String a() {
-        return this.f26012n;
+        return this.f25244n;
     }
 
     public String b() {
-        return this.f26003c;
+        return this.f25235c;
     }
 
     public String c() {
-        return this.f26011m;
+        return this.f25243m;
     }
 
     public String d() {
-        return this.f26007g;
+        return this.f25239g;
     }
 
     public String e() {
-        return this.f26013o;
+        return this.f25245o;
     }
 
     public int f() {
-        return this.f26006f;
+        return this.f25238f;
     }
 
     public String g() {
-        return this.f26015q;
+        return this.f25247q;
     }
 
     public String h() {
@@ -87,35 +87,35 @@ public class g1 {
     }
 
     public String i() {
-        return this.f26002b;
+        return this.f25234b;
     }
 
     public Context j() {
-        return this.f26010l;
+        return this.f25242l;
     }
 
     public String k() {
-        return this.f26008h;
+        return this.f25240h;
     }
 
     public String l() {
-        return this.f26001a;
+        return this.f25233a;
     }
 
     public int m() {
-        return this.f26006f * 2;
+        return this.f25238f * 2;
     }
 
     public String n() {
-        return TextUtils.isEmpty(this.f26005e) ? this.f26004d : this.f26005e;
+        return TextUtils.isEmpty(this.f25237e) ? this.f25236d : this.f25237e;
     }
 
     public String o() {
-        return this.f26004d;
+        return this.f25236d;
     }
 
     public String p() {
-        return this.f26009i;
+        return this.f25241i;
     }
 
     public String q() {
@@ -123,27 +123,27 @@ public class g1 {
     }
 
     public String r() {
-        return this.f26014p;
+        return this.f25246p;
     }
 
     public void a(Context context) {
-        this.f26010l = context;
+        this.f25242l = context;
     }
 
     public void b(String str) {
-        this.f26003c = str;
+        this.f25235c = str;
     }
 
     public void c(String str) {
-        this.f26015q = str;
+        this.f25247q = str;
     }
 
     public void d(String str) {
-        this.f26007g = str;
+        this.f25239g = str;
     }
 
     public void e(String str) {
-        this.f26002b = str;
+        this.f25234b = str;
     }
 
     public void f(String str) {
@@ -151,23 +151,23 @@ public class g1 {
     }
 
     public void g(String str) {
-        this.f26008h = str;
+        this.f25240h = str;
     }
 
     public void h(String str) {
-        this.f26001a = str;
+        this.f25233a = str;
     }
 
     public void i(String str) {
-        this.f26005e = str;
+        this.f25237e = str;
     }
 
     public void j(String str) {
-        this.f26004d = str;
+        this.f25236d = str;
     }
 
     public void k(String str) {
-        this.f26009i = str;
+        this.f25241i = str;
     }
 
     public void l(String str) {
@@ -178,18 +178,18 @@ public class g1 {
     }
 
     public void n(String str) {
-        this.f26014p = str;
+        this.f25246p = str;
     }
 
     public void o(String str) {
-        this.f26012n = str;
+        this.f25244n = str;
     }
 
     public void p(String str) {
-        this.f26011m = str;
+        this.f25243m = str;
     }
 
     public void a(String str) {
-        this.f26013o = str;
+        this.f25245o = str;
     }
 }

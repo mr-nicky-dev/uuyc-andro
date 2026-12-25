@@ -1,6 +1,6 @@
 .class public final LI3/l;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements LG3/a;
@@ -40,7 +40,7 @@
 .end method
 
 .method public constructor <init>(LI3/j;)V
-    .locals 1
+    .locals 2
 
     .line 1
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -69,20 +69,23 @@
 
     .line 14
     .line 15
-    new-instance v0, Lj8/c;
+    new-instance v0, Lm8/b;
 
     .line 16
     .line 17
-    invoke-direct {v0, p0}, Lj8/c;-><init>(Ljava/lang/Object;)V
+    const/4 v1, 0x7
 
     .line 18
+    invoke-direct {v0, v1, p0}, Lm8/b;-><init>(ILjava/lang/Object;)V
+
     .line 19
     .line 20
-    invoke-virtual {p1, v0}, LI3/j;->d(Lj8/c;)V
-
     .line 21
+    invoke-virtual {p1, v0}, LI3/j;->d(Lm8/b;)V
+
     .line 22
     .line 23
+    .line 24
     :cond_0
     return-void
 .end method
@@ -116,7 +119,7 @@
 
     .line 10
     :goto_0
-    sget-object v0, Lze/s;->a:Lze/s;
+    sget-object v0, LBe/t;->a:LBe/t;
 
     .line 11
     .line 12
@@ -142,11 +145,11 @@
 
     .line 22
     .line 23
-    new-instance p1, LF3/k;
+    new-instance p1, LF3/j;
 
     .line 24
     .line 25
-    invoke-direct {p1, v0}, LF3/k;-><init>(Ljava/util/List;)V
+    invoke-direct {p1, v0}, LF3/j;-><init>(Ljava/util/List;)V
 
     .line 26
     .line 27
@@ -423,7 +426,7 @@
 
     .line 154
     .line 155
-    iget-object v1, v3, LI3/k;->c:LF3/k;
+    iget-object v1, v3, LI3/k;->c:LF3/j;
 
     .line 156
     .line 157
@@ -432,7 +435,7 @@
 
     .line 158
     .line 159
-    iput-object v1, v6, LI3/k;->c:LF3/k;
+    iput-object v1, v6, LI3/k;->c:LF3/j;
 
     .line 160
     .line 161
@@ -454,7 +457,7 @@
     .line 167
     .line 168
     .line 169
-    sget-object v1, Lye/A;->a:Lye/A;
+    sget-object v1, LAe/C;->a:LAe/C;
 
     .line 170
     .line 171
@@ -476,11 +479,11 @@
 
     .line 177
     .line 178
-    new-instance p1, LF3/k;
+    new-instance p1, LF3/j;
 
     .line 179
     .line 180
-    invoke-direct {p1, v0}, LF3/k;-><init>(Ljava/util/List;)V
+    invoke-direct {p1, v0}, LF3/j;-><init>(Ljava/util/List;)V
 
     .line 181
     .line 182

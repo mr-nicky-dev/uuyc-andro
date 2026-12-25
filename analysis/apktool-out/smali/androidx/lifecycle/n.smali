@@ -1,10 +1,10 @@
 .class public final enum Landroidx/lifecycle/n;
 .super Ljava/lang/Enum;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
-.field private static final synthetic $ENTRIES:LFe/a;
+.field private static final synthetic $ENTRIES:LHe/a;
 
 .field private static final synthetic $VALUES:[Landroidx/lifecycle/n;
 
@@ -182,7 +182,7 @@
 
     .line 76
     .line 77
-    invoke-static {v0}, LD5/a;->A([Ljava/lang/Enum;)LFe/b;
+    invoke-static {v0}, LF/h;->t([Ljava/lang/Enum;)LHe/b;
 
     .line 78
     .line 79
@@ -190,7 +190,7 @@
     move-result-object v0
 
     .line 81
-    sput-object v0, Landroidx/lifecycle/n;->$ENTRIES:LFe/a;
+    sput-object v0, Landroidx/lifecycle/n;->$ENTRIES:LHe/a;
 
     .line 82
     .line 83
@@ -283,7 +283,7 @@
     .line 10
     .line 11
     .line 12
-    new-instance v0, LK4/a;
+    new-instance v0, LAe/g;
 
     .line 13
     .line 14

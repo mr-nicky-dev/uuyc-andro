@@ -4,37 +4,37 @@ import com.huawei.hms.framework.common.ContainerUtils;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Objects {
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class ToStringHelper {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        private final List<String> f25784a;
+        private final List<String> f25016a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        private final Object f25785b;
+        private final Object f25017b;
 
         public final ToStringHelper add(String str, Object obj) {
             String str2 = (String) Preconditions.checkNotNull(str);
             String strValueOf = String.valueOf(obj);
-            this.f25784a.add(AbstractC2594p.g(new StringBuilder(strValueOf.length() + str2.length() + 1), str2, ContainerUtils.KEY_VALUE_DELIMITER, strValueOf));
+            this.f25016a.add(AbstractC2552p.g(new StringBuilder(strValueOf.length() + str2.length() + 1), str2, ContainerUtils.KEY_VALUE_DELIMITER, strValueOf));
             return this;
         }
 
         public final String toString() {
-            String simpleName = this.f25785b.getClass().getSimpleName();
+            String simpleName = this.f25017b.getClass().getSimpleName();
             StringBuilder sb2 = new StringBuilder(100);
             sb2.append(simpleName);
             sb2.append('{');
-            int size = this.f25784a.size();
-            for (int i10 = 0; i10 < size; i10++) {
-                sb2.append(this.f25784a.get(i10));
-                if (i10 < size - 1) {
+            int size = this.f25016a.size();
+            for (int i7 = 0; i7 < size; i7++) {
+                sb2.append(this.f25016a.get(i7));
+                if (i7 < size - 1) {
                     sb2.append(", ");
                 }
             }
@@ -43,8 +43,8 @@ public final class Objects {
         }
 
         private ToStringHelper(Object obj) {
-            this.f25785b = Preconditions.checkNotNull(obj);
-            this.f25784a = new ArrayList();
+            this.f25017b = Preconditions.checkNotNull(obj);
+            this.f25016a = new ArrayList();
         }
     }
 

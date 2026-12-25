@@ -1,120 +1,260 @@
 .class public final LVc/c;
-.super LF4/f;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super LVc/a;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
+
+
+# instance fields
+.field public a:I
+
+.field public b:I
+
+.field public c:I
 
 
 # virtual methods
-.method public u(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
-    .locals 9
+.method public final a()Z
+    .locals 1
 
     .line 1
-    const-string v0, "uuid"
+    iget v0, p0, LVc/c;->b:I
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    if-gtz v0, :cond_1
+
+    .line 4
+    .line 5
+    iget v0, p0, LVc/c;->c:I
+
+    .line 6
+    .line 7
+    if-lez v0, :cond_0
+
+    .line 8
+    .line 9
+    goto :goto_0
+
+    .line 10
+    :cond_0
+    const/4 v0, 0x0
+
+    .line 11
+    return v0
+
+    .line 12
+    :cond_1
+    :goto_0
+    const/4 v0, 0x1
+
+    .line 13
+    return v0
+.end method
+
+.method public final b(LDf/z;)V
+    .locals 2
+
+    .line 1
+    const-string v0, "action"
+
+    .line 2
+    .line 3
+    invoke-virtual {p1, v0}, LDf/z;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 4
     .line 5
     .line 6
-    const-string v0, "app_key"
+    move-result-object v0
 
     .line 7
-    .line 8
-    invoke-static {p2, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    check-cast v0, LDf/m;
 
+    .line 8
     .line 9
+    if-eqz v0, :cond_0
+
     .line 10
     .line 11
-    const-string v0, "name"
+    invoke-static {v0}, LDf/n;->i(LDf/m;)LDf/E;
 
     .line 12
     .line 13
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 14
+    :cond_0
+    const-string v0, "index"
+
     .line 15
     .line 16
-    const-string v0, "params"
+    invoke-virtual {p1, v0}, LDf/z;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 17
     .line 18
-    invoke-static {p4, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
-
     .line 19
-    .line 20
-    .line 21
-    iget-object v0, p0, LF4/f;->b:Ljava/lang/Object;
+    move-result-object v0
 
+    .line 20
+    check-cast v0, LDf/m;
+
+    .line 21
     .line 22
+    const/4 v1, 0x0
+
     .line 23
-    check-cast v0, La4/g;
+    if-eqz v0, :cond_1
 
     .line 24
     .line 25
-    const v1, -0x3a21f3b0
+    invoke-static {v0}, LDf/n;->i(LDf/m;)LDf/E;
 
     .line 26
     .line 27
     .line 28
-    invoke-static {v1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+    move-result-object v0
 
     .line 29
+    invoke-static {v0}, LDf/n;->f(LDf/E;)Ljava/lang/Integer;
+
     .line 30
     .line 31
-    move-result-object v2
-
     .line 32
-    new-instance v3, LB9/D0;
+    move-result-object v0
 
     .line 33
-    .line 34
-    const/4 v8, 0x7
+    if-eqz v0, :cond_1
 
+    .line 34
     .line 35
-    move-object v4, p1
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
 
     .line 36
-    move-object v5, p2
-
     .line 37
-    move-object v6, p3
-
     .line 38
-    move-object v7, p4
+    move-result v0
 
     .line 39
-    invoke-direct/range {v3 .. v8}, LB9/D0;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    goto :goto_0
 
     .line 40
+    :cond_1
+    move v0, v1
+
     .line 41
+    :goto_0
+    iput v0, p0, LVc/c;->a:I
+
     .line 42
-    const-string p1, "INSERT INTO events(`uuid`, `app_key`, `name`, `params`) VALUES (?, ?, ?, ?)"
-
     .line 43
-    .line 44
-    invoke-virtual {v0, v2, p1, v3}, La4/g;->c(Ljava/lang/Integer;Ljava/lang/String;LNe/d;)LZ3/c;
+    const-string v0, "left_motor"
 
+    .line 44
     .line 45
+    invoke-virtual {p1, v0}, LDf/z;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
     .line 46
     .line 47
-    new-instance p1, LVc/p;
-
     .line 48
+    move-result-object v0
+
     .line 49
-    const/16 p2, 0xe
+    check-cast v0, LDf/m;
 
     .line 50
     .line 51
-    invoke-direct {p1, p2}, LVc/p;-><init>(I)V
+    if-eqz v0, :cond_2
 
     .line 52
     .line 53
-    .line 54
-    invoke-virtual {p0, v1, p1}, LF4/f;->q(ILNe/d;)V
+    invoke-static {v0}, LDf/n;->i(LDf/m;)LDf/E;
 
+    .line 54
     .line 55
     .line 56
+    move-result-object v0
+
     .line 57
+    invoke-static {v0}, LDf/n;->f(LDf/E;)Ljava/lang/Integer;
+
+    .line 58
+    .line 59
+    .line 60
+    move-result-object v0
+
+    .line 61
+    if-eqz v0, :cond_2
+
+    .line 62
+    .line 63
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+
+    .line 64
+    .line 65
+    .line 66
+    move-result v0
+
+    .line 67
+    goto :goto_1
+
+    .line 68
+    :cond_2
+    move v0, v1
+
+    .line 69
+    :goto_1
+    iput v0, p0, LVc/c;->b:I
+
+    .line 70
+    .line 71
+    const-string v0, "right_motor"
+
+    .line 72
+    .line 73
+    invoke-virtual {p1, v0}, LDf/z;->get(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 74
+    .line 75
+    .line 76
+    move-result-object p1
+
+    .line 77
+    check-cast p1, LDf/m;
+
+    .line 78
+    .line 79
+    if-eqz p1, :cond_3
+
+    .line 80
+    .line 81
+    invoke-static {p1}, LDf/n;->i(LDf/m;)LDf/E;
+
+    .line 82
+    .line 83
+    .line 84
+    move-result-object p1
+
+    .line 85
+    invoke-static {p1}, LDf/n;->f(LDf/E;)Ljava/lang/Integer;
+
+    .line 86
+    .line 87
+    .line 88
+    move-result-object p1
+
+    .line 89
+    if-eqz p1, :cond_3
+
+    .line 90
+    .line 91
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    .line 92
+    .line 93
+    .line 94
+    move-result v1
+
+    .line 95
+    :cond_3
+    iput v1, p0, LVc/c;->c:I
+
+    .line 96
+    .line 97
     return-void
 .end method

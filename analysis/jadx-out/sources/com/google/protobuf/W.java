@@ -1,38 +1,38 @@
 package com.google.protobuf;
 
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import java.util.Collections;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class W extends Q1 {
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public static final W f24622f = new W();
+    public static final W f23854f = new W();
     private static final long serialVersionUID = 0;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f24623b;
+    public int f23855b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public boolean f24624c = false;
+    public boolean f23856c = false;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public byte f24626e = -1;
+    public byte f23858e = -1;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public List f24625d = Collections.EMPTY_LIST;
+    public List f23857d = Collections.EMPTY_LIST;
 
-    @Override // com.google.protobuf.AbstractC1499c
+    @Override // com.google.protobuf.AbstractC1291c
     public final boolean equals(Object obj) {
         if (obj != this) {
             if (!(obj instanceof W)) {
                 return super.equals(obj);
             }
             W w4 = (W) obj;
-            int i10 = this.f24623b;
-            if (((i10 & 1) != 0) != ((w4.f24623b & 1) != 0) || (((i10 & 1) != 0 && this.f24624c != w4.f24624c) || !this.f24625d.equals(w4.f24625d) || !this.unknownFields.equals(w4.unknownFields) || !this.f24530a.f().equals(w4.f24530a.f()))) {
+            int i7 = this.f23855b;
+            if (((i7 & 1) != 0) != ((w4.f23855b & 1) != 0) || (((i7 & 1) != 0 && this.f23856c != w4.f23856c) || !this.f23857d.equals(w4.f23857d) || !this.unknownFields.equals(w4.unknownFields) || !this.f23762a.f().equals(w4.f23762a.f()))) {
                 return false;
             }
         }
@@ -42,7 +42,7 @@ public final class W extends Q1 {
     @Override // com.google.protobuf.O2, com.google.protobuf.L2
     /* JADX INFO: renamed from: f, reason: merged with bridge method [inline-methods] */
     public final V toBuilder() {
-        if (this == f24622f) {
+        if (this == f23854f) {
             return new V();
         }
         V v5 = new V();
@@ -52,20 +52,20 @@ public final class W extends Q1 {
 
     @Override // com.google.protobuf.P2, com.google.protobuf.Q2
     public final L2 getDefaultInstanceForType() {
-        return f24622f;
+        return f23854f;
     }
 
     @Override // com.google.protobuf.O2
     public final int getSerializedSize() {
-        int i10 = this.memoizedSize;
-        if (i10 != -1) {
-            return i10;
+        int i7 = this.memoizedSize;
+        if (i7 != -1) {
+            return i7;
         }
-        int iR = (this.f24623b & 1) != 0 ? AbstractC1596w.r(1) : 0;
-        for (int i11 = 0; i11 < this.f24625d.size(); i11++) {
-            iR += AbstractC1596w.B(999, (O2) this.f24625d.get(i11));
+        int iR = (this.f23855b & 1) != 0 ? AbstractC1388w.r(1) : 0;
+        for (int i10 = 0; i10 < this.f23857d.size(); i10++) {
+            iR += AbstractC1388w.B(999, (O2) this.f23857d.get(i10));
         }
-        int serializedSize = this.unknownFields.getSerializedSize() + this.f24530a.i() + iR;
+        int serializedSize = this.unknownFields.getSerializedSize() + this.f23762a.i() + iR;
         this.memoizedSize = serializedSize;
         return serializedSize;
     }
@@ -75,25 +75,25 @@ public final class W extends Q1 {
         return this.unknownFields;
     }
 
-    @Override // com.google.protobuf.AbstractC1499c
+    @Override // com.google.protobuf.AbstractC1291c
     public final int hashCode() {
-        int i10 = this.memoizedHashCode;
-        if (i10 != 0) {
-            return i10;
+        int i7 = this.memoizedHashCode;
+        if (i7 != 0) {
+            return i7;
         }
-        int iHashCode = Z0.f24677I.hashCode() + 779;
-        if ((this.f24623b & 1) != 0) {
-            iHashCode = AbstractC0978a.d(iHashCode, 37, 1, 53) + AbstractC1542k2.b(this.f24624c);
+        int iHashCode = Z0.f23909I.hashCode() + 779;
+        if ((this.f23855b & 1) != 0) {
+            iHashCode = AbstractC0945a.e(iHashCode, 37, 1, 53) + AbstractC1334k2.b(this.f23856c);
         }
-        if (this.f24625d.size() > 0) {
-            iHashCode = AbstractC0978a.d(iHashCode, 37, 999, 53) + this.f24625d.hashCode();
+        if (this.f23857d.size() > 0) {
+            iHashCode = AbstractC0945a.e(iHashCode, 37, 999, 53) + this.f23857d.hashCode();
         }
-        int iHashCode2 = this.unknownFields.hashCode() + (AbstractC1499c.hashFields(iHashCode, this.f24530a.f()) * 29);
+        int iHashCode2 = this.unknownFields.hashCode() + (AbstractC1291c.hashFields(iHashCode, this.f23762a.f()) * 29);
         this.memoizedHashCode = iHashCode2;
         return iHashCode2;
     }
 
-    @Override // com.google.protobuf.AbstractC1492a2
+    @Override // com.google.protobuf.AbstractC1284a2
     public final Y1 internalGetFieldAccessorTable() {
         Y1 y6 = Z0.J;
         y6.c(W.class, V.class);
@@ -102,59 +102,59 @@ public final class W extends Q1 {
 
     @Override // com.google.protobuf.P2
     public final boolean isInitialized() {
-        byte b4 = this.f24626e;
+        byte b4 = this.f23858e;
         if (b4 == 1) {
             return true;
         }
         if (b4 == 0) {
             return false;
         }
-        for (int i10 = 0; i10 < this.f24625d.size(); i10++) {
-            if (!((Y0) this.f24625d.get(i10)).isInitialized()) {
-                this.f24626e = (byte) 0;
+        for (int i7 = 0; i7 < this.f23857d.size(); i7++) {
+            if (!((Y0) this.f23857d.get(i7)).isInitialized()) {
+                this.f23858e = (byte) 0;
                 return false;
             }
         }
-        if (this.f24530a.k()) {
-            this.f24626e = (byte) 1;
+        if (this.f23762a.k()) {
+            this.f23858e = (byte) 1;
             return true;
         }
-        this.f24626e = (byte) 0;
+        this.f23858e = (byte) 0;
         return false;
     }
 
     @Override // com.google.protobuf.O2, com.google.protobuf.L2
     public final K2 newBuilderForType() {
-        return f24622f.toBuilder();
+        return f23854f.toBuilder();
     }
 
-    @Override // com.google.protobuf.AbstractC1492a2
+    @Override // com.google.protobuf.AbstractC1284a2
     public final Object newInstance(Z1 z2) {
         return new W();
     }
 
     @Override // com.google.protobuf.O2
-    public final void writeTo(AbstractC1596w abstractC1596w) {
-        U3.c cVar = new U3.c(this);
-        if ((this.f24623b & 1) != 0) {
-            abstractC1596w.K(1, this.f24624c);
+    public final void writeTo(AbstractC1388w abstractC1388w) {
+        I7.g gVar = new I7.g(this);
+        if ((this.f23855b & 1) != 0) {
+            abstractC1388w.K(1, this.f23856c);
         }
-        for (int i10 = 0; i10 < this.f24625d.size(); i10++) {
-            abstractC1596w.V(999, (O2) this.f24625d.get(i10));
+        for (int i7 = 0; i7 < this.f23857d.size(); i7++) {
+            abstractC1388w.V(999, (O2) this.f23857d.get(i7));
         }
-        cVar.u(abstractC1596w);
-        this.unknownFields.writeTo(abstractC1596w);
+        gVar.A(abstractC1388w);
+        this.unknownFields.writeTo(abstractC1388w);
     }
 
     @Override // com.google.protobuf.O2, com.google.protobuf.L2
     public final N2 newBuilderForType() {
-        return f24622f.toBuilder();
+        return f23854f.toBuilder();
     }
 
-    @Override // com.google.protobuf.AbstractC1492a2
+    @Override // com.google.protobuf.AbstractC1284a2
     public final K2 newBuilderForType(O1 o5) {
         V v5 = new V(o5);
-        v5.f24615d = Collections.EMPTY_LIST;
+        v5.f23847d = Collections.EMPTY_LIST;
         return v5;
     }
 }

@@ -13,36 +13,36 @@ import java.util.Map;
 import java.util.Objects;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class f {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static final f f8754b;
+    public static final f f9026b;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final HashMap f8755a;
+    public final HashMap f9027a;
 
     static {
         f fVar = new f(new LinkedHashMap());
-        Of.l.a0(fVar);
-        f8754b = fVar;
+        p015ag.a.y(fVar);
+        f9026b = fVar;
     }
 
     public f(f fVar) {
-        Oe.k.e(fVar, PushConstantsImpl.SERVICE_START_TYPE_OTHER);
-        this.f8755a = new HashMap(fVar.f8755a);
+        Qe.k.e(fVar, PushConstantsImpl.SERVICE_START_TYPE_OTHER);
+        this.f9027a = new HashMap(fVar.f9027a);
     }
 
     /* JADX WARN: Code duplicated, block: B:14:0x0034  */
     public static final f a(byte[] bArr) {
         boolean z;
-        Oe.k.e(bArr, "bytes");
+        Qe.k.e(bArr, "bytes");
         if (bArr.length > 10240) {
             throw new IllegalStateException("Data cannot occupy more than 10240 bytes when serialized");
         }
         if (bArr.length == 0) {
-            return f8754b;
+            return f9026b;
         }
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         try {
@@ -50,7 +50,7 @@ public final class f {
             byte[] bArr2 = new byte[2];
             byteArrayInputStream.read(bArr2);
             byte b4 = (byte) (-21267);
-            int i10 = 0;
+            int i7 = 0;
             if (bArr2[0] == ((byte) 16777132)) {
                 z = true;
                 if (bArr2[1] != b4) {
@@ -63,19 +63,19 @@ public final class f {
             if (z) {
                 ObjectInputStream objectInputStream = new ObjectInputStream(byteArrayInputStream);
                 try {
-                    int i11 = objectInputStream.readInt();
-                    while (i10 < i11) {
+                    int i10 = objectInputStream.readInt();
+                    while (i7 < i10) {
                         String utf = objectInputStream.readUTF();
-                        Oe.k.d(utf, "readUTF()");
+                        Qe.k.d(utf, "readUTF()");
                         linkedHashMap.put(utf, objectInputStream.readObject());
-                        i10++;
+                        i7++;
                     }
                     objectInputStream.close();
                 } catch (Throwable th) {
                     try {
                         throw th;
                     } catch (Throwable th2) {
-                        io.sentry.config.a.c(objectInputStream, th);
+                        io.sentry.config.a.d(objectInputStream, th);
                         throw th2;
                     }
                 }
@@ -84,40 +84,40 @@ public final class f {
                 try {
                     short s10 = dataInputStream.readShort();
                     if (s10 != -21521) {
-                        throw new IllegalStateException(p109h8.e.i(s10, "Magic number doesn't match: ").toString());
+                        throw new IllegalStateException(p112h8.e.i(s10, "Magic number doesn't match: ").toString());
                     }
                     short s11 = dataInputStream.readShort();
                     if (s11 != 1) {
-                        throw new IllegalStateException(p109h8.e.i(s11, "Unsupported version number: ").toString());
+                        throw new IllegalStateException(p112h8.e.i(s11, "Unsupported version number: ").toString());
                     }
-                    int i12 = dataInputStream.readInt();
-                    while (i10 < i12) {
-                        Serializable serializableD = Of.l.D(dataInputStream, dataInputStream.readByte());
+                    int i11 = dataInputStream.readInt();
+                    while (i7 < i11) {
+                        Serializable serializableJ = p015ag.a.j(dataInputStream, dataInputStream.readByte());
                         String utf2 = dataInputStream.readUTF();
-                        Oe.k.d(utf2, "key");
-                        linkedHashMap.put(utf2, serializableD);
-                        i10++;
+                        Qe.k.d(utf2, "key");
+                        linkedHashMap.put(utf2, serializableJ);
+                        i7++;
                     }
                     dataInputStream.close();
                 } catch (Throwable th3) {
                     try {
                         throw th3;
                     } catch (Throwable th4) {
-                        io.sentry.config.a.c(dataInputStream, th3);
+                        io.sentry.config.a.d(dataInputStream, th3);
                         throw th4;
                     }
                 }
             }
         } catch (IOException e5) {
-            q.d().c(g.f8756a, "Error in Data#fromByteArray: ", e5);
+            q.d().c(g.f9028a, "Error in Data#fromByteArray: ", e5);
         } catch (ClassNotFoundException e8) {
-            q.d().c(g.f8756a, "Error in Data#fromByteArray: ", e8);
+            q.d().c(g.f9028a, "Error in Data#fromByteArray: ", e8);
         }
         return new f(linkedHashMap);
     }
 
     public final boolean b(String str) {
-        Object obj = this.f8755a.get(str);
+        Object obj = this.f9027a.get(str);
         return obj != null && String.class.isAssignableFrom(obj.getClass());
     }
 
@@ -126,10 +126,10 @@ public final class f {
         boolean zEquals;
         if (this != obj) {
             if (obj != null && f.class.equals(obj.getClass())) {
-                HashMap map = ((f) obj).f8755a;
-                HashMap map2 = this.f8755a;
+                HashMap map = ((f) obj).f9027a;
+                HashMap map2 = this.f9027a;
                 Set<String> setKeySet = map2.keySet();
-                if (Oe.k.a(setKeySet, map.keySet())) {
+                if (Qe.k.a(setKeySet, map.keySet())) {
                     for (String str : setKeySet) {
                         Object obj2 = map2.get(str);
                         Object obj3 = map.get(str);
@@ -138,7 +138,7 @@ public final class f {
                         } else if (obj2 instanceof Object[]) {
                             Object[] objArr = (Object[]) obj2;
                             if (obj3 instanceof Object[]) {
-                                zEquals = p370ze.k.K(objArr, (Object[]) obj3);
+                                zEquals = Be.k.V(objArr, (Object[]) obj3);
                             } else {
                                 zEquals = obj2.equals(obj3);
                             }
@@ -157,7 +157,7 @@ public final class f {
 
     public final int hashCode() {
         int iHashCode = 0;
-        for (Map.Entry entry : this.f8755a.entrySet()) {
+        for (Map.Entry entry : this.f9027a.entrySet()) {
             Object value = entry.getValue();
             iHashCode += value instanceof Object[] ? Objects.hashCode(entry.getKey()) ^ Arrays.deepHashCode((Object[]) value) : entry.hashCode();
         }
@@ -165,13 +165,13 @@ public final class f {
     }
 
     public final String toString() {
-        String str = "Data {" + p370ze.l.u0(this.f8755a.entrySet(), null, null, null, e.f8753b, 31) + "}";
-        Oe.k.d(str, "StringBuilder().apply(builderAction).toString()");
+        String str = "Data {" + Be.m.D0(this.f9027a.entrySet(), null, null, null, e.f9025b, 31) + "}";
+        Qe.k.d(str, "StringBuilder().apply(builderAction).toString()");
         return str;
     }
 
     public f(LinkedHashMap linkedHashMap) {
-        Oe.k.e(linkedHashMap, "values");
-        this.f8755a = new HashMap(linkedHashMap);
+        Qe.k.e(linkedHashMap, "values");
+        this.f9027a = new HashMap(linkedHashMap);
     }
 }

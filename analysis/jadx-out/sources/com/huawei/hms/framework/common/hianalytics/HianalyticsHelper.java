@@ -17,7 +17,7 @@ import java.util.Map;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.RejectedExecutionException;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class HianalyticsHelper {
     private static final String DEAULT_HA_SERVICE_TAG = "_default_config_tag";
@@ -41,7 +41,7 @@ public class HianalyticsHelper {
     private boolean bQuicReportable = true;
     private final int random = new SecureRandom().nextInt(1000);
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class HianalyticsRunnable implements Runnable {
         private final HianalyticsBaseData data;
         private final String event;
@@ -57,9 +57,9 @@ public class HianalyticsHelper {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface ReportCallBack {
-        void onReport(int i10, String str, LinkedHashMap<String, String> linkedHashMap);
+        void onReport(int i7, String str, LinkedHashMap<String, String> linkedHashMap);
     }
 
     private HianalyticsHelper() {
@@ -112,13 +112,13 @@ public class HianalyticsHelper {
         return this.hInstance != null;
     }
 
-    private void onNewEvent(Context context, String str, Map map, int i10) {
+    private void onNewEvent(Context context, String str, Map map, int i7) {
         if (context == null || map == null) {
             return;
         }
         Logger.v(TAG, "data = %s", map);
         try {
-            HiAnalyticsUtils.getInstance().onNewEvent(context, str, map, i10);
+            HiAnalyticsUtils.getInstance().onNewEvent(context, str, map, i7);
         } catch (NoSuchMethodError unused) {
             Logger.w(TAG, "may be you need upgrade stats sdk");
         } catch (Throwable unused2) {
@@ -173,9 +173,9 @@ public class HianalyticsHelper {
         onEvent(linkedHashMap, str, 1);
     }
 
-    public void reportData(Context context, LinkedHashMap<String, String> linkedHashMap, String str, int i10) {
+    public void reportData(Context context, LinkedHashMap<String, String> linkedHashMap, String str, int i7) {
         if (isEnableReportNoSeed(context)) {
-            onEvent(linkedHashMap, str, i10);
+            onEvent(linkedHashMap, str, i7);
         }
     }
 
@@ -208,29 +208,29 @@ public class HianalyticsHelper {
         this.haTag = str;
     }
 
-    public void setQuicRate(int i10) {
+    public void setQuicRate(int i7) {
         boolean z = true;
-        if (i10 < 0 || i10 >= 1000) {
+        if (i7 < 0 || i7 >= 1000) {
             this.bQuicReportable = true;
             return;
         }
-        if (this.random >= i10 && !this.bInstallWelink) {
+        if (this.random >= i7 && !this.bInstallWelink) {
             z = false;
         }
         this.bQuicReportable = z;
     }
 
-    public void setRate(int i10) {
+    public void setRate(int i7) {
         boolean z = true;
-        if (i10 < 0 || i10 >= 1000) {
+        if (i7 < 0 || i7 >= 1000) {
             this.bReportable = true;
             return;
         }
-        if (this.random >= i10 && !this.bInstallWelink) {
+        if (this.random >= i7 && !this.bInstallWelink) {
             z = false;
         }
         this.bReportable = z;
-        Logger.i(TAG, "bReportable = " + this.bReportable + ", inuser = " + this.bInstallWelink + ", rate = " + i10);
+        Logger.i(TAG, "bReportable = " + this.bReportable + ", inuser = " + this.bInstallWelink + ", rate = " + i7);
     }
 
     public void setReportCallback(ReportCallBack reportCallBack) {
@@ -266,7 +266,7 @@ public class HianalyticsHelper {
         return false;
     }
 
-    public void onEvent(LinkedHashMap<String, String> linkedHashMap, String str, int i10) {
+    public void onEvent(LinkedHashMap<String, String> linkedHashMap, String str, int i7) {
         if (linkedHashMap == null) {
             return;
         }
@@ -274,13 +274,13 @@ public class HianalyticsHelper {
         Logger.v(TAG, "data = %s", linkedHashMap);
         ReportCallBack reportCallBack = this.reportCallback;
         if (reportCallBack != null) {
-            reportCallBack.onReport(i10, str, linkedHashMap);
+            reportCallBack.onReport(i7, str, linkedHashMap);
             return;
         }
         if (this.hasHMSBI) {
-            onNewEvent(ContextHolder.getAppContext(), str, linkedHashMap, i10);
-        } else if (i10 == 0) {
-            Logger.v(TAG, "the base sdk isn't exsit, and reportType is %s", Integer.valueOf(i10));
+            onNewEvent(ContextHolder.getAppContext(), str, linkedHashMap, i7);
+        } else if (i7 == 0) {
+            Logger.v(TAG, "the base sdk isn't exsit, and reportType is %s", Integer.valueOf(i7));
             return;
         }
         if (this.hasHianalytics) {

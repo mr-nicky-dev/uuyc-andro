@@ -1,117 +1,57 @@
 .class public abstract LSe/a;
-.super LSe/e;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.super Ljava/lang/Object;
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
-# virtual methods
-.method public final a(I)I
+# static fields
+.field public static final a:D
+
+
+# direct methods
+.method static constructor <clinit>()V
     .locals 2
 
     .line 1
-    invoke-virtual {p0}, LSe/a;->h()Ljava/util/Random;
+    const-wide/high16 v0, 0x4000000000000000L    # 2.0
 
     .line 2
     .line 3
+    invoke-static {v0, v1}, Ljava/lang/Math;->log(D)D
+
     .line 4
-    move-result-object v0
-
     .line 5
-    invoke-virtual {v0}, Ljava/util/Random;->nextInt()I
-
     .line 6
-    .line 7
-    .line 8
-    move-result v0
+    move-result-wide v0
 
+    .line 7
+    sput-wide v0, LSe/a;->a:D
+
+    .line 8
     .line 9
-    rsub-int/lit8 v1, p1, 0x20
+    const-wide/high16 v0, 0x3ff0000000000000L    # 1.0
 
     .line 10
     .line 11
-    ushr-int/2addr v0, v1
+    invoke-static {v0, v1}, Ljava/lang/Math;->ulp(D)D
 
     .line 12
-    neg-int p1, p1
-
     .line 13
-    shr-int/lit8 p1, p1, 0x1f
-
     .line 14
-    .line 15
-    and-int/2addr p1, v0
-
-    .line 16
-    return p1
-.end method
-
-.method public final b()I
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, LSe/a;->h()Ljava/util/Random;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-virtual {v0}, Ljava/util/Random;->nextInt()I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result v0
-
-    .line 9
-    return v0
-.end method
-
-.method public final c(I)I
-    .locals 1
-
-    .line 1
-    invoke-virtual {p0}, LSe/a;->h()Ljava/util/Random;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-virtual {v0, p1}, Ljava/util/Random;->nextInt(I)I
-
-    .line 6
-    .line 7
-    .line 8
-    move-result p1
-
-    .line 9
-    return p1
-.end method
-
-.method public final e()J
-    .locals 2
-
-    .line 1
-    invoke-virtual {p0}, LSe/a;->h()Ljava/util/Random;
-
-    .line 2
-    .line 3
-    .line 4
-    move-result-object v0
-
-    .line 5
-    invoke-virtual {v0}, Ljava/util/Random;->nextLong()J
-
-    .line 6
-    .line 7
-    .line 8
     move-result-wide v0
 
-    .line 9
-    return-wide v0
-.end method
+    .line 15
+    invoke-static {v0, v1}, Ljava/lang/Math;->sqrt(D)D
 
-.method public abstract h()Ljava/util/Random;
+    .line 16
+    .line 17
+    .line 18
+    move-result-wide v0
+
+    .line 19
+    invoke-static {v0, v1}, Ljava/lang/Math;->sqrt(D)D
+
+    .line 20
+    .line 21
+    .line 22
+    return-void
 .end method

@@ -8,37 +8,37 @@ import android.os.Messenger;
 import android.os.RemoteException;
 import java.util.Iterator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class bv implements ServiceConnection {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    final /* synthetic */ ServiceClient f32182a;
+    final /* synthetic */ ServiceClient f31402a;
 
     public bv(ServiceClient serviceClient) {
-        this.f32182a = serviceClient;
+        this.f31402a = serviceClient;
     }
 
     @Override // android.content.ServiceConnection
     public void onServiceConnected(ComponentName componentName, IBinder iBinder) {
-        synchronized (this.f32182a) {
-            this.f32182a.f858b = new Messenger(iBinder);
-            this.f32182a.f859b = false;
-            Iterator it = this.f32182a.f856a.iterator();
+        synchronized (this.f31402a) {
+            this.f31402a.f858b = new Messenger(iBinder);
+            this.f31402a.f859b = false;
+            Iterator it = this.f31402a.f856a.iterator();
             while (it.hasNext()) {
                 try {
-                    this.f32182a.f858b.send((Message) it.next());
+                    this.f31402a.f858b.send((Message) it.next());
                 } catch (RemoteException e5) {
                     com.xiaomi.channel.commonutils.logger.b.a(e5);
                 }
             }
-            this.f32182a.f856a.clear();
+            this.f31402a.f856a.clear();
         }
     }
 
     @Override // android.content.ServiceConnection
     public void onServiceDisconnected(ComponentName componentName) {
-        this.f32182a.f858b = null;
-        this.f32182a.f859b = false;
+        this.f31402a.f858b = null;
+        this.f31402a.f859b = false;
     }
 }

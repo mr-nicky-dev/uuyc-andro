@@ -1,5 +1,6 @@
 package com.meizu.cloud.pushsdk.platform;
 
+import Z.AbstractC0945a;
 import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
@@ -16,7 +17,6 @@ import com.meizu.cloud.pushsdk.platform.message.SubTagsStatus;
 import com.meizu.cloud.pushsdk.platform.message.UnRegisterStatus;
 import com.meizu.cloud.pushsdk.util.MinSdkChecker;
 import com.meizu.cloud.pushsdk.util.MzSystemUtils;
-import p032c0.c0;
 
 /* JADX INFO: loaded from: classes.dex */
 public class PlatformMessageSender {
@@ -31,21 +31,21 @@ public class PlatformMessageSender {
         String d();
     }
 
-    public static void a(Context context, int i10, boolean z, String str) {
+    public static void a(Context context, int i7, boolean z, String str) {
         String appVersionName = MzSystemUtils.getAppVersionName(context, PushConstants.PUSH_PACKAGE_NAME);
         DebugLogger.i("PlatformMessageSender", context.getPackageName() + " switchPushMessageSetting cloudVersion_name " + appVersionName);
         if (TextUtils.isEmpty(appVersionName) || Integer.parseInt(appVersionName.substring(0, 1)) < 6) {
             return;
         }
         Intent intent = new Intent(PushConstants.MZ_PUSH_ON_MESSAGE_SWITCH_SETTING);
-        intent.putExtra(PushConstants.EXTRA_APP_PUSH_SWITCH_SETTING_TYPE, i10);
+        intent.putExtra(PushConstants.EXTRA_APP_PUSH_SWITCH_SETTING_TYPE, i7);
         intent.putExtra(PushConstants.EXTRA_APP_PUSH_SWITCH_SETTING_STATUS, z);
         intent.putExtra(PushConstants.EXTRA_APP_PUSH_SWITCH_SETTING_PACKAGE_NAME, str);
         intent.setClassName(PushConstants.PUSH_PACKAGE_NAME, PushConstants.MZ_PUSH_SERVICE_NAME);
         try {
             context.startService(intent);
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("start switch push message setting service error "), "PlatformMessageSender");
+            AbstractC0945a.y(e5, new StringBuilder("start switch push message setting service error "), "PlatformMessageSender");
         }
     }
 
@@ -66,7 +66,7 @@ public class PlatformMessageSender {
         try {
             context.startService(intent);
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("launchStartActivity error "), "PlatformMessageSender");
+            AbstractC0945a.y(e5, new StringBuilder("launchStartActivity error "), "PlatformMessageSender");
         }
     }
 
@@ -87,7 +87,7 @@ public class PlatformMessageSender {
             DebugLogger.e("PlatformMessageSender", "start notification service to show notification");
             context.startService(intent);
         } catch (Exception e5) {
-            c0.u(e5, new StringBuilder("showNotification error "), "PlatformMessageSender");
+            AbstractC0945a.y(e5, new StringBuilder("showNotification error "), "PlatformMessageSender");
         }
     }
 

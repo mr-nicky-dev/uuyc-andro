@@ -1,6 +1,6 @@
 .class public final synthetic Lio/sentry/android/replay/j;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Lio/sentry/r1;
@@ -9,11 +9,11 @@
 # instance fields
 .field public final synthetic a:I
 
-.field public final synthetic b:LOe/v;
+.field public final synthetic b:LQe/v;
 
 
 # direct methods
-.method public synthetic constructor <init>(LOe/v;I)V
+.method public synthetic constructor <init>(LQe/v;I)V
     .locals 0
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 2
     .line 3
-    iput-object p1, p0, Lio/sentry/android/replay/j;->b:LOe/v;
+    iput-object p1, p0, Lio/sentry/android/replay/j;->b:LQe/v;
 
     .line 4
     .line 5
@@ -35,7 +35,7 @@
 
 
 # virtual methods
-.method public final g(Lio/sentry/X;)V
+.method public final f(Lio/sentry/X;)V
     .locals 2
 
     .line 1
@@ -43,7 +43,7 @@
 
     .line 2
     .line 3
-    iget-object v1, p0, Lio/sentry/android/replay/j;->b:LOe/v;
+    iget-object v1, p0, Lio/sentry/android/replay/j;->b:LQe/v;
 
     .line 4
     .line 5
@@ -56,7 +56,7 @@
 
     .line 9
     .line 10
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 11
     .line 12
@@ -78,7 +78,7 @@
     .line 20
     .line 21
     .line 22
-    iput-object v0, v1, LOe/v;->a:Ljava/lang/Object;
+    iput-object v0, v1, LQe/v;->a:Ljava/lang/Object;
 
     .line 23
     .line 24
@@ -94,7 +94,7 @@
 
     .line 28
     .line 29
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 30
     .line 31
@@ -115,7 +115,7 @@
 
     .line 39
     .line 40
-    invoke-static {v0, p1, p1}, LXe/o;->L0(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0, p1, p1}, LZe/n;->c1(CLjava/lang/String;Ljava/lang/String;)Ljava/lang/String;
 
     .line 41
     .line 42
@@ -131,7 +131,7 @@
 
     .line 46
     :goto_0
-    iput-object p1, v1, LOe/v;->a:Ljava/lang/Object;
+    iput-object p1, v1, LQe/v;->a:Ljava/lang/Object;
 
     .line 47
     .line 48

@@ -21,102 +21,102 @@ import android.widget.OverScroller;
 import com.huawei.hms.framework.common.NetworkUtil;
 import com.netease.uuremote.R;
 import java.util.WeakHashMap;
-import p306v2.InterfaceC2669p;
-import p306v2.InterfaceC2670q;
+import p305v2.InterfaceC2641o;
+import p305v2.InterfaceC2642p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 @SuppressLint({"UnknownNullness"})
-public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC2669p, InterfaceC2670q {
+public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC2641o, InterfaceC2642p {
 
     /* JADX INFO: renamed from: C, reason: collision with root package name */
-    public static final int[] f17732C = {R.attr.actionBarSize, android.R.attr.windowContentOverlay};
+    public static final int[] f18272C = {R.attr.actionBarSize, android.R.attr.windowContentOverlay};
 
     /* JADX INFO: renamed from: D, reason: collision with root package name */
-    public static final p306v2.t0 f17733D;
+    public static final p305v2.r0 f18273D;
 
     /* JADX INFO: renamed from: E, reason: collision with root package name */
-    public static final Rect f17734E;
+    public static final Rect f18274E;
 
     /* JADX INFO: renamed from: A, reason: collision with root package name */
-    public final p004a3.E f17735A;
+    public final p004a3.D f18275A;
 
     /* JADX INFO: renamed from: B, reason: collision with root package name */
-    public final NoSystemUiLayoutFlagView f17736B;
+    public final NoSystemUiLayoutFlagView f18276B;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public int f17737a;
+    public int f18277a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f17738b;
+    public int f18278b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public ContentFrameLayout f17739c;
+    public ContentFrameLayout f18279c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public ActionBarContainer f17740d;
+    public ActionBarContainer f18280d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public Y f17741e;
+    public Y f18281e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    public Drawable f17742f;
+    public Drawable f18282f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    public boolean f17743g;
+    public boolean f18283g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    public boolean f17744h;
+    public boolean f18284h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    public boolean f17745i;
+    public boolean f18285i;
     public boolean j;
     public int k;
 
     /* JADX INFO: renamed from: l, reason: collision with root package name */
-    public int f17746l;
+    public int f18286l;
 
     /* JADX INFO: renamed from: m, reason: collision with root package name */
-    public final Rect f17747m;
+    public final Rect f18287m;
 
     /* JADX INFO: renamed from: n, reason: collision with root package name */
-    public final Rect f17748n;
+    public final Rect f18288n;
 
     /* JADX INFO: renamed from: o, reason: collision with root package name */
-    public final Rect f17749o;
+    public final Rect f18289o;
 
     /* JADX INFO: renamed from: p, reason: collision with root package name */
-    public final Rect f17750p;
+    public final Rect f18290p;
 
     /* JADX INFO: renamed from: q, reason: collision with root package name */
-    public p306v2.t0 f17751q;
+    public p305v2.r0 f18291q;
 
     /* JADX INFO: renamed from: r, reason: collision with root package name */
-    public p306v2.t0 f17752r;
+    public p305v2.r0 f18292r;
 
     /* JADX INFO: renamed from: s, reason: collision with root package name */
-    public p306v2.t0 f17753s;
+    public p305v2.r0 f18293s;
 
     /* JADX INFO: renamed from: t, reason: collision with root package name */
-    public p306v2.t0 f17754t;
+    public p305v2.r0 f18294t;
 
     /* JADX INFO: renamed from: u, reason: collision with root package name */
-    public InterfaceC1087e f17755u;
+    public InterfaceC1119e f18295u;
 
     /* JADX INFO: renamed from: v, reason: collision with root package name */
-    public OverScroller f17756v;
+    public OverScroller f18296v;
 
     /* JADX INFO: renamed from: w, reason: collision with root package name */
-    public ViewPropertyAnimator f17757w;
+    public ViewPropertyAnimator f18297w;
 
     /* JADX INFO: renamed from: x, reason: collision with root package name */
-    public final G6.g f17758x;
+    public final G6.g f18298x;
 
     /* JADX INFO: renamed from: y, reason: collision with root package name */
-    public final RunnableC1085d f17759y;
-    public final RunnableC1085d z;
+    public final RunnableC1117d f18299y;
+    public final RunnableC1117d z;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class NoSystemUiLayoutFlagView extends View {
         @Override // android.view.View
         public final int getWindowSystemUiVisibility() {
@@ -125,75 +125,75 @@ public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC26
     }
 
     static {
-        p306v2.j0 g0Var;
-        int i10 = Build.VERSION.SDK_INT;
-        if (i10 >= 34) {
-            g0Var = new p306v2.i0();
-        } else if (i10 >= 30) {
-            g0Var = new p306v2.h0();
+        p305v2.h0 e0Var;
+        int i7 = Build.VERSION.SDK_INT;
+        if (i7 >= 34) {
+            e0Var = new p305v2.g0();
+        } else if (i7 >= 30) {
+            e0Var = new p305v2.f0();
         } else {
-            g0Var = i10 >= 29 ? new p306v2.g0() : new p306v2.f0();
+            e0Var = i7 >= 29 ? new p305v2.e0() : new p305v2.d0();
         }
-        g0Var.g(p191n2.b.c(0, 1, 0, 1));
-        f17733D = g0Var.b();
-        f17734E = new Rect();
+        e0Var.g(p193n2.b.c(0, 1, 0, 1));
+        f18273D = e0Var.b();
+        f18274E = new Rect();
     }
 
     public ActionBarOverlayLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        this.f17738b = 0;
-        this.f17747m = new Rect();
-        this.f17748n = new Rect();
-        this.f17749o = new Rect();
-        this.f17750p = new Rect();
+        this.f18278b = 0;
+        this.f18287m = new Rect();
+        this.f18288n = new Rect();
+        this.f18289o = new Rect();
+        this.f18290p = new Rect();
         new Rect();
         new Rect();
         new Rect();
         new Rect();
-        p306v2.t0 t0Var = p306v2.t0.f47670b;
-        this.f17751q = t0Var;
-        this.f17752r = t0Var;
-        this.f17753s = t0Var;
-        this.f17754t = t0Var;
-        this.f17758x = new G6.g(3, this);
-        this.f17759y = new RunnableC1085d(this, 0);
-        this.z = new RunnableC1085d(this, 1);
+        p305v2.r0 r0Var = p305v2.r0.f47741b;
+        this.f18291q = r0Var;
+        this.f18292r = r0Var;
+        this.f18293s = r0Var;
+        this.f18294t = r0Var;
+        this.f18298x = new G6.g(3, this);
+        this.f18299y = new RunnableC1117d(this, 0);
+        this.z = new RunnableC1117d(this, 1);
         i(context);
-        this.f17735A = new p004a3.E();
+        this.f18275A = new p004a3.D();
         NoSystemUiLayoutFlagView noSystemUiLayoutFlagView = new NoSystemUiLayoutFlagView(context);
         noSystemUiLayoutFlagView.setWillNotDraw(true);
-        this.f17736B = noSystemUiLayoutFlagView;
+        this.f18276B = noSystemUiLayoutFlagView;
         addView(noSystemUiLayoutFlagView);
     }
 
     public static boolean a(View view, Rect rect, boolean z) {
         boolean z2;
-        C1089f c1089f = (C1089f) view.getLayoutParams();
-        int i10 = ((ViewGroup.MarginLayoutParams) c1089f).leftMargin;
-        int i11 = rect.left;
-        if (i10 != i11) {
-            ((ViewGroup.MarginLayoutParams) c1089f).leftMargin = i11;
+        C1121f c1121f = (C1121f) view.getLayoutParams();
+        int i7 = ((ViewGroup.MarginLayoutParams) c1121f).leftMargin;
+        int i10 = rect.left;
+        if (i7 != i10) {
+            ((ViewGroup.MarginLayoutParams) c1121f).leftMargin = i10;
             z2 = true;
         } else {
             z2 = false;
         }
-        int i12 = ((ViewGroup.MarginLayoutParams) c1089f).topMargin;
-        int i13 = rect.top;
-        if (i12 != i13) {
-            ((ViewGroup.MarginLayoutParams) c1089f).topMargin = i13;
+        int i11 = ((ViewGroup.MarginLayoutParams) c1121f).topMargin;
+        int i12 = rect.top;
+        if (i11 != i12) {
+            ((ViewGroup.MarginLayoutParams) c1121f).topMargin = i12;
             z2 = true;
         }
-        int i14 = ((ViewGroup.MarginLayoutParams) c1089f).rightMargin;
-        int i15 = rect.right;
-        if (i14 != i15) {
-            ((ViewGroup.MarginLayoutParams) c1089f).rightMargin = i15;
+        int i13 = ((ViewGroup.MarginLayoutParams) c1121f).rightMargin;
+        int i14 = rect.right;
+        if (i13 != i14) {
+            ((ViewGroup.MarginLayoutParams) c1121f).rightMargin = i14;
             z2 = true;
         }
         if (z) {
-            int i16 = ((ViewGroup.MarginLayoutParams) c1089f).bottomMargin;
-            int i17 = rect.bottom;
-            if (i16 != i17) {
-                ((ViewGroup.MarginLayoutParams) c1089f).bottomMargin = i17;
+            int i15 = ((ViewGroup.MarginLayoutParams) c1121f).bottomMargin;
+            int i16 = rect.bottom;
+            if (i15 != i16) {
+                ((ViewGroup.MarginLayoutParams) c1121f).bottomMargin = i16;
                 return true;
             }
         }
@@ -201,28 +201,28 @@ public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC26
     }
 
     public final void b() {
-        removeCallbacks(this.f17759y);
+        removeCallbacks(this.f18299y);
         removeCallbacks(this.z);
-        ViewPropertyAnimator viewPropertyAnimator = this.f17757w;
+        ViewPropertyAnimator viewPropertyAnimator = this.f18297w;
         if (viewPropertyAnimator != null) {
             viewPropertyAnimator.cancel();
         }
     }
 
-    @Override // p306v2.InterfaceC2670q
-    public final void c(View view, int i10, int i11, int i12, int i13, int i14, int[] iArr) {
-        d(view, i10, i11, i12, i13, i14);
+    @Override // p305v2.InterfaceC2642p
+    public final void c(View view, int i7, int i10, int i11, int i12, int i13, int[] iArr) {
+        d(view, i7, i10, i11, i12, i13);
     }
 
     @Override // android.view.ViewGroup
     public final boolean checkLayoutParams(ViewGroup.LayoutParams layoutParams) {
-        return layoutParams instanceof C1089f;
+        return layoutParams instanceof C1121f;
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final void d(View view, int i10, int i11, int i12, int i13, int i14) {
-        if (i14 == 0) {
-            onNestedScroll(view, i10, i11, i12, i13);
+    @Override // p305v2.InterfaceC2641o
+    public final void d(View view, int i7, int i10, int i11, int i12, int i13) {
+        if (i13 == 0) {
+            onNestedScroll(view, i7, i10, i11, i12);
         }
     }
 
@@ -230,26 +230,26 @@ public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC26
     public final void draw(Canvas canvas) {
         int translationY;
         super.draw(canvas);
-        if (this.f17742f != null) {
-            if (this.f17740d.getVisibility() == 0) {
-                translationY = (int) (this.f17740d.getTranslationY() + this.f17740d.getBottom() + 0.5f);
+        if (this.f18282f != null) {
+            if (this.f18280d.getVisibility() == 0) {
+                translationY = (int) (this.f18280d.getTranslationY() + this.f18280d.getBottom() + 0.5f);
             } else {
                 translationY = 0;
             }
-            this.f17742f.setBounds(0, translationY, getWidth(), this.f17742f.getIntrinsicHeight() + translationY);
-            this.f17742f.draw(canvas);
+            this.f18282f.setBounds(0, translationY, getWidth(), this.f18282f.getIntrinsicHeight() + translationY);
+            this.f18282f.draw(canvas);
         }
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final boolean e(View view, View view2, int i10, int i11) {
-        return i11 == 0 && onStartNestedScroll(view, view2, i10);
+    @Override // p305v2.InterfaceC2641o
+    public final boolean e(View view, View view2, int i7, int i10) {
+        return i10 == 0 && onStartNestedScroll(view, view2, i7);
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final void f(View view, View view2, int i10, int i11) {
-        if (i11 == 0) {
-            onNestedScrollAccepted(view, view2, i10);
+    @Override // p305v2.InterfaceC2641o
+    public final void f(View view, View view2, int i7, int i10) {
+        if (i10 == 0) {
+            onNestedScrollAccepted(view, view2, i7);
         }
     }
 
@@ -258,25 +258,25 @@ public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC26
         return super.fitSystemWindows(rect);
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final void g(View view, int i10) {
-        if (i10 == 0) {
+    @Override // p305v2.InterfaceC2641o
+    public final void g(View view, int i7) {
+        if (i7 == 0) {
             onStopNestedScroll(view);
         }
     }
 
     @Override // android.view.ViewGroup
     public final ViewGroup.LayoutParams generateDefaultLayoutParams() {
-        return new C1089f(-1, -1);
+        return new C1121f(-1, -1);
     }
 
     @Override // android.view.ViewGroup
     public final ViewGroup.LayoutParams generateLayoutParams(AttributeSet attributeSet) {
-        return new C1089f(getContext(), attributeSet);
+        return new C1121f(getContext(), attributeSet);
     }
 
     public int getActionBarHideOffset() {
-        ActionBarContainer actionBarContainer = this.f17740d;
+        ActionBarContainer actionBarContainer = this.f18280d;
         if (actionBarContainer != null) {
             return -((int) actionBarContainer.getTranslationY());
         }
@@ -285,35 +285,35 @@ public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC26
 
     @Override // android.view.ViewGroup
     public int getNestedScrollAxes() {
-        p004a3.E e5 = this.f17735A;
-        return e5.f17037b | e5.f17036a;
+        p004a3.D d9 = this.f18275A;
+        return d9.f17534b | d9.f17533a;
     }
 
     public CharSequence getTitle() {
         k();
-        return ((Y0) this.f17741e).f18007a.getTitle();
+        return ((Y0) this.f18281e).f18546a.getTitle();
     }
 
     public final void i(Context context) {
-        TypedArray typedArrayObtainStyledAttributes = getContext().getTheme().obtainStyledAttributes(f17732C);
-        this.f17737a = typedArrayObtainStyledAttributes.getDimensionPixelSize(0, 0);
+        TypedArray typedArrayObtainStyledAttributes = getContext().getTheme().obtainStyledAttributes(f18272C);
+        this.f18277a = typedArrayObtainStyledAttributes.getDimensionPixelSize(0, 0);
         Drawable drawable = typedArrayObtainStyledAttributes.getDrawable(1);
-        this.f17742f = drawable;
+        this.f18282f = drawable;
         setWillNotDraw(drawable == null);
         typedArrayObtainStyledAttributes.recycle();
-        this.f17756v = new OverScroller(context);
+        this.f18296v = new OverScroller(context);
     }
 
-    public final void j(int i10) {
+    public final void j(int i7) {
         k();
-        if (i10 == 2) {
-            ((Y0) this.f17741e).getClass();
+        if (i7 == 2) {
+            ((Y0) this.f18281e).getClass();
             Log.i("ToolbarWidgetWrapper", "Progress display unsupported");
-        } else if (i10 == 5) {
-            ((Y0) this.f17741e).getClass();
+        } else if (i7 == 5) {
+            ((Y0) this.f18281e).getClass();
             Log.i("ToolbarWidgetWrapper", "Progress display unsupported");
         } else {
-            if (i10 != 109) {
+            if (i7 != 109) {
                 return;
             }
             setOverlayMode(true);
@@ -322,9 +322,9 @@ public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC26
 
     public final void k() {
         Y wrapper;
-        if (this.f17739c == null) {
-            this.f17739c = (ContentFrameLayout) findViewById(R.id.action_bar_activity_content);
-            this.f17740d = (ActionBarContainer) findViewById(R.id.action_bar_container);
+        if (this.f18279c == null) {
+            this.f18279c = (ContentFrameLayout) findViewById(R.id.action_bar_activity_content);
+            this.f18280d = (ActionBarContainer) findViewById(R.id.action_bar_container);
             KeyEvent.Callback callbackFindViewById = findViewById(R.id.action_bar);
             if (callbackFindViewById instanceof Y) {
                 wrapper = (Y) callbackFindViewById;
@@ -334,72 +334,72 @@ public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC26
                 }
                 wrapper = ((Toolbar) callbackFindViewById).getWrapper();
             }
-            this.f17741e = wrapper;
+            this.f18281e = wrapper;
         }
     }
 
-    public final void l(Menu menu, p188n.u uVar) {
+    public final void l(Menu menu, p190n.u uVar) {
         k();
-        Y0 y6 = (Y0) this.f17741e;
-        Toolbar toolbar = y6.f18007a;
-        if (y6.f18019o == null) {
-            y6.f18019o = new C1101l(toolbar.getContext());
+        Y0 y6 = (Y0) this.f18281e;
+        Toolbar toolbar = y6.f18546a;
+        if (y6.f18558o == null) {
+            y6.f18558o = new C1133l(toolbar.getContext());
         }
-        C1101l c1101l = y6.f18019o;
-        c1101l.f18076e = uVar;
-        p188n.l lVar = (p188n.l) menu;
-        if (lVar == null && toolbar.f17961a == null) {
+        C1133l c1133l = y6.f18558o;
+        c1133l.f18615e = uVar;
+        p190n.l lVar = (p190n.l) menu;
+        if (lVar == null && toolbar.f18502a == null) {
             return;
         }
         toolbar.f();
-        p188n.l lVar2 = toolbar.f17961a.f17762p;
+        p190n.l lVar2 = toolbar.f18502a.f18302p;
         if (lVar2 == lVar) {
             return;
         }
         if (lVar2 != null) {
-            lVar2.r(toolbar.f17953L);
-            lVar2.r(toolbar.f17954M);
+            lVar2.r(toolbar.f18493L);
+            lVar2.r(toolbar.f18494M);
         }
-        if (toolbar.f17954M == null) {
-            toolbar.f17954M = new S0(toolbar);
+        if (toolbar.f18494M == null) {
+            toolbar.f18494M = new S0(toolbar);
         }
-        c1101l.f18086q = true;
+        c1133l.f18625q = true;
         if (lVar != null) {
-            lVar.b(c1101l, toolbar.j);
-            lVar.b(toolbar.f17954M, toolbar.j);
+            lVar.b(c1133l, toolbar.j);
+            lVar.b(toolbar.f18494M, toolbar.j);
         } else {
-            c1101l.d(toolbar.j, null);
-            toolbar.f17954M.d(toolbar.j, null);
-            c1101l.g();
-            toolbar.f17954M.g();
+            c1133l.d(toolbar.j, null);
+            toolbar.f18494M.d(toolbar.j, null);
+            c1133l.g();
+            toolbar.f18494M.g();
         }
-        toolbar.f17961a.setPopupTheme(toolbar.k);
-        toolbar.f17961a.setPresenter(c1101l);
-        toolbar.f17953L = c1101l;
+        toolbar.f18502a.setPopupTheme(toolbar.k);
+        toolbar.f18502a.setPresenter(c1133l);
+        toolbar.f18493L = c1133l;
         toolbar.y();
     }
 
     @Override // android.view.View
     public final WindowInsets onApplyWindowInsets(WindowInsets windowInsets) {
         k();
-        p306v2.t0 t0VarG = p306v2.t0.g(this, windowInsets);
-        boolean zA = a(this.f17740d, new Rect(t0VarG.b(), t0VarG.d(), t0VarG.c(), t0VarG.a()), false);
-        WeakHashMap weakHashMap = p306v2.Q.f47586a;
-        Rect rect = this.f17747m;
-        p306v2.H.b(this, t0VarG, rect);
-        int i10 = rect.left;
-        int i11 = rect.top;
-        int i12 = rect.right;
-        int i13 = rect.bottom;
-        p306v2.q0 q0Var = t0VarG.f47671a;
-        p306v2.t0 t0VarN = q0Var.n(i10, i11, i12, i13);
-        this.f17751q = t0VarN;
+        p305v2.r0 r0VarG = p305v2.r0.g(this, windowInsets);
+        boolean zA = a(this.f18280d, new Rect(r0VarG.b(), r0VarG.d(), r0VarG.c(), r0VarG.a()), false);
+        WeakHashMap weakHashMap = p305v2.O.f47660a;
+        Rect rect = this.f18287m;
+        p305v2.F.b(this, r0VarG, rect);
+        int i7 = rect.left;
+        int i10 = rect.top;
+        int i11 = rect.right;
+        int i12 = rect.bottom;
+        p305v2.o0 o0Var = r0VarG.f47742a;
+        p305v2.r0 r0VarN = o0Var.n(i7, i10, i11, i12);
+        this.f18291q = r0VarN;
         boolean z = true;
-        if (!this.f17752r.equals(t0VarN)) {
-            this.f17752r = this.f17751q;
+        if (!this.f18292r.equals(r0VarN)) {
+            this.f18292r = this.f18291q;
             zA = true;
         }
-        Rect rect2 = this.f17748n;
+        Rect rect2 = this.f18288n;
         if (rect2.equals(rect)) {
             z = zA;
         } else {
@@ -408,15 +408,15 @@ public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC26
         if (z) {
             requestLayout();
         }
-        return q0Var.a().f47671a.c().f47671a.b().f();
+        return o0Var.a().f47742a.c().f47742a.b().f();
     }
 
     @Override // android.view.View
     public final void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
         i(getContext());
-        WeakHashMap weakHashMap = p306v2.Q.f47586a;
-        p306v2.F.c(this);
+        WeakHashMap weakHashMap = p305v2.O.f47660a;
+        p305v2.D.c(this);
     }
 
     @Override // android.view.ViewGroup, android.view.View
@@ -426,19 +426,19 @@ public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC26
     }
 
     @Override // android.view.ViewGroup, android.view.View
-    public final void onLayout(boolean z, int i10, int i11, int i12, int i13) {
+    public final void onLayout(boolean z, int i7, int i10, int i11, int i12) {
         int childCount = getChildCount();
         int paddingLeft = getPaddingLeft();
         int paddingTop = getPaddingTop();
-        for (int i14 = 0; i14 < childCount; i14++) {
-            View childAt = getChildAt(i14);
+        for (int i13 = 0; i13 < childCount; i13++) {
+            View childAt = getChildAt(i13);
             if (childAt.getVisibility() != 8) {
-                C1089f c1089f = (C1089f) childAt.getLayoutParams();
+                C1121f c1121f = (C1121f) childAt.getLayoutParams();
                 int measuredWidth = childAt.getMeasuredWidth();
                 int measuredHeight = childAt.getMeasuredHeight();
-                int i15 = ((ViewGroup.MarginLayoutParams) c1089f).leftMargin + paddingLeft;
-                int i16 = ((ViewGroup.MarginLayoutParams) c1089f).topMargin + paddingTop;
-                childAt.layout(i15, i16, measuredWidth + i15, measuredHeight + i16);
+                int i14 = ((ViewGroup.MarginLayoutParams) c1121f).leftMargin + paddingLeft;
+                int i15 = ((ViewGroup.MarginLayoutParams) c1121f).topMargin + paddingTop;
+                childAt.layout(i14, i15, measuredWidth + i14, measuredHeight + i15);
             }
         }
     }
@@ -451,98 +451,98 @@ public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC26
     /* JADX WARN: Code duplicated, block: B:30:0x00e3  */
     /* JADX WARN: Code duplicated, block: B:31:0x00e9  */
     @Override // android.view.View
-    public final void onMeasure(int i10, int i11) {
+    public final void onMeasure(int i7, int i10) {
         int measuredHeight;
-        p306v2.t0 t0Var;
-        int i12;
-        p306v2.j0 f0Var;
+        p305v2.r0 r0Var;
+        int i11;
+        p305v2.h0 d0Var;
         k();
-        measureChildWithMargins(this.f17740d, i10, 0, i11, 0);
-        C1089f c1089f = (C1089f) this.f17740d.getLayoutParams();
-        int iMax = Math.max(0, this.f17740d.getMeasuredWidth() + ((ViewGroup.MarginLayoutParams) c1089f).leftMargin + ((ViewGroup.MarginLayoutParams) c1089f).rightMargin);
-        int iMax2 = Math.max(0, this.f17740d.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) c1089f).topMargin + ((ViewGroup.MarginLayoutParams) c1089f).bottomMargin);
-        int iCombineMeasuredStates = View.combineMeasuredStates(0, this.f17740d.getMeasuredState());
-        WeakHashMap weakHashMap = p306v2.Q.f47586a;
+        measureChildWithMargins(this.f18280d, i7, 0, i10, 0);
+        C1121f c1121f = (C1121f) this.f18280d.getLayoutParams();
+        int iMax = Math.max(0, this.f18280d.getMeasuredWidth() + ((ViewGroup.MarginLayoutParams) c1121f).leftMargin + ((ViewGroup.MarginLayoutParams) c1121f).rightMargin);
+        int iMax2 = Math.max(0, this.f18280d.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) c1121f).topMargin + ((ViewGroup.MarginLayoutParams) c1121f).bottomMargin);
+        int iCombineMeasuredStates = View.combineMeasuredStates(0, this.f18280d.getMeasuredState());
+        WeakHashMap weakHashMap = p305v2.O.f47660a;
         boolean z = (getWindowSystemUiVisibility() & 256) != 0;
         if (z) {
-            measuredHeight = this.f17737a;
-            if (this.f17744h && this.f17740d.getTabContainer() != null) {
-                measuredHeight += this.f17737a;
+            measuredHeight = this.f18277a;
+            if (this.f18284h && this.f18280d.getTabContainer() != null) {
+                measuredHeight += this.f18277a;
             }
         } else {
-            measuredHeight = this.f17740d.getVisibility() != 8 ? this.f17740d.getMeasuredHeight() : 0;
+            measuredHeight = this.f18280d.getVisibility() != 8 ? this.f18280d.getMeasuredHeight() : 0;
         }
-        Rect rect = this.f17747m;
-        Rect rect2 = this.f17749o;
+        Rect rect = this.f18287m;
+        Rect rect2 = this.f18289o;
         rect2.set(rect);
-        this.f17753s = this.f17751q;
-        if (this.f17743g || z) {
-            p191n2.b bVarC = p191n2.b.c(this.f17753s.b(), this.f17753s.d() + measuredHeight, this.f17753s.c(), this.f17753s.a());
-            t0Var = this.f17753s;
-            i12 = Build.VERSION.SDK_INT;
-            if (i12 >= 34) {
-                f0Var = new p306v2.i0(t0Var);
-            } else if (i12 >= 30) {
-                f0Var = new p306v2.h0(t0Var);
-            } else if (i12 >= 29) {
-                f0Var = new p306v2.g0(t0Var);
+        this.f18293s = this.f18291q;
+        if (this.f18283g || z) {
+            p193n2.b bVarC = p193n2.b.c(this.f18293s.b(), this.f18293s.d() + measuredHeight, this.f18293s.c(), this.f18293s.a());
+            r0Var = this.f18293s;
+            i11 = Build.VERSION.SDK_INT;
+            if (i11 >= 34) {
+                d0Var = new p305v2.g0(r0Var);
+            } else if (i11 >= 30) {
+                d0Var = new p305v2.f0(r0Var);
+            } else if (i11 >= 29) {
+                d0Var = new p305v2.e0(r0Var);
             } else {
-                f0Var = new p306v2.f0(t0Var);
+                d0Var = new p305v2.d0(r0Var);
             }
-            f0Var.g(bVarC);
-            this.f17753s = f0Var.b();
+            d0Var.g(bVarC);
+            this.f18293s = d0Var.b();
         } else {
-            NoSystemUiLayoutFlagView noSystemUiLayoutFlagView = this.f17736B;
-            p306v2.t0 t0Var2 = f17733D;
-            Rect rect3 = this.f17750p;
-            p306v2.H.b(noSystemUiLayoutFlagView, t0Var2, rect3);
-            if (rect3.equals(f17734E)) {
-                p191n2.b bVarC2 = p191n2.b.c(this.f17753s.b(), this.f17753s.d() + measuredHeight, this.f17753s.c(), this.f17753s.a());
-                t0Var = this.f17753s;
-                i12 = Build.VERSION.SDK_INT;
-                if (i12 >= 34) {
-                    f0Var = new p306v2.i0(t0Var);
-                } else if (i12 >= 30) {
-                    f0Var = new p306v2.h0(t0Var);
-                } else if (i12 >= 29) {
-                    f0Var = new p306v2.g0(t0Var);
+            NoSystemUiLayoutFlagView noSystemUiLayoutFlagView = this.f18276B;
+            p305v2.r0 r0Var2 = f18273D;
+            Rect rect3 = this.f18290p;
+            p305v2.F.b(noSystemUiLayoutFlagView, r0Var2, rect3);
+            if (rect3.equals(f18274E)) {
+                p193n2.b bVarC2 = p193n2.b.c(this.f18293s.b(), this.f18293s.d() + measuredHeight, this.f18293s.c(), this.f18293s.a());
+                r0Var = this.f18293s;
+                i11 = Build.VERSION.SDK_INT;
+                if (i11 >= 34) {
+                    d0Var = new p305v2.g0(r0Var);
+                } else if (i11 >= 30) {
+                    d0Var = new p305v2.f0(r0Var);
+                } else if (i11 >= 29) {
+                    d0Var = new p305v2.e0(r0Var);
                 } else {
-                    f0Var = new p306v2.f0(t0Var);
+                    d0Var = new p305v2.d0(r0Var);
                 }
-                f0Var.g(bVarC2);
-                this.f17753s = f0Var.b();
+                d0Var.g(bVarC2);
+                this.f18293s = d0Var.b();
             } else {
                 rect2.top += measuredHeight;
                 rect2.bottom = rect2.bottom;
-                this.f17753s = this.f17753s.f47671a.n(0, measuredHeight, 0, 0);
+                this.f18293s = this.f18293s.f47742a.n(0, measuredHeight, 0, 0);
             }
         }
-        a(this.f17739c, rect2, true);
-        if (!this.f17754t.equals(this.f17753s)) {
-            p306v2.t0 t0Var3 = this.f17753s;
-            this.f17754t = t0Var3;
-            p306v2.Q.b(this.f17739c, t0Var3);
+        a(this.f18279c, rect2, true);
+        if (!this.f18294t.equals(this.f18293s)) {
+            p305v2.r0 r0Var3 = this.f18293s;
+            this.f18294t = r0Var3;
+            p305v2.O.b(this.f18279c, r0Var3);
         }
-        measureChildWithMargins(this.f17739c, i10, 0, i11, 0);
-        C1089f c1089f2 = (C1089f) this.f17739c.getLayoutParams();
-        int iMax3 = Math.max(iMax, this.f17739c.getMeasuredWidth() + ((ViewGroup.MarginLayoutParams) c1089f2).leftMargin + ((ViewGroup.MarginLayoutParams) c1089f2).rightMargin);
-        int iMax4 = Math.max(iMax2, this.f17739c.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) c1089f2).topMargin + ((ViewGroup.MarginLayoutParams) c1089f2).bottomMargin);
-        int iCombineMeasuredStates2 = View.combineMeasuredStates(iCombineMeasuredStates, this.f17739c.getMeasuredState());
-        setMeasuredDimension(View.resolveSizeAndState(Math.max(getPaddingRight() + getPaddingLeft() + iMax3, getSuggestedMinimumWidth()), i10, iCombineMeasuredStates2), View.resolveSizeAndState(Math.max(getPaddingBottom() + getPaddingTop() + iMax4, getSuggestedMinimumHeight()), i11, iCombineMeasuredStates2 << 16));
+        measureChildWithMargins(this.f18279c, i7, 0, i10, 0);
+        C1121f c1121f2 = (C1121f) this.f18279c.getLayoutParams();
+        int iMax3 = Math.max(iMax, this.f18279c.getMeasuredWidth() + ((ViewGroup.MarginLayoutParams) c1121f2).leftMargin + ((ViewGroup.MarginLayoutParams) c1121f2).rightMargin);
+        int iMax4 = Math.max(iMax2, this.f18279c.getMeasuredHeight() + ((ViewGroup.MarginLayoutParams) c1121f2).topMargin + ((ViewGroup.MarginLayoutParams) c1121f2).bottomMargin);
+        int iCombineMeasuredStates2 = View.combineMeasuredStates(iCombineMeasuredStates, this.f18279c.getMeasuredState());
+        setMeasuredDimension(View.resolveSizeAndState(Math.max(getPaddingRight() + getPaddingLeft() + iMax3, getSuggestedMinimumWidth()), i7, iCombineMeasuredStates2), View.resolveSizeAndState(Math.max(getPaddingBottom() + getPaddingTop() + iMax4, getSuggestedMinimumHeight()), i10, iCombineMeasuredStates2 << 16));
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final boolean onNestedFling(View view, float f10, float f11, boolean z) {
-        if (!this.f17745i || !z) {
+        if (!this.f18285i || !z) {
             return false;
         }
-        this.f17756v.fling(0, 0, 0, (int) f11, 0, 0, Integer.MIN_VALUE, NetworkUtil.UNAVAILABLE);
-        if (this.f17756v.getFinalY() > this.f17740d.getHeight()) {
+        this.f18296v.fling(0, 0, 0, (int) f11, 0, 0, Integer.MIN_VALUE, NetworkUtil.UNAVAILABLE);
+        if (this.f18296v.getFinalY() > this.f18280d.getHeight()) {
             b();
             this.z.run();
         } else {
             b();
-            this.f17759y.run();
+            this.f18299y.run();
         }
         this.j = true;
         return true;
@@ -554,107 +554,107 @@ public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC26
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
-    public final void onNestedScroll(View view, int i10, int i11, int i12, int i13) {
-        int i14 = this.k + i11;
-        this.k = i14;
-        setActionBarHideOffset(i14);
+    public final void onNestedScroll(View view, int i7, int i10, int i11, int i12) {
+        int i13 = this.k + i10;
+        this.k = i13;
+        setActionBarHideOffset(i13);
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
-    public final void onNestedScrollAccepted(View view, View view2, int i10) {
-        this.f17735A.f17036a = i10;
+    public final void onNestedScrollAccepted(View view, View view2, int i7) {
+        this.f18275A.f17533a = i7;
         this.k = getActionBarHideOffset();
         b();
-        InterfaceC1087e interfaceC1087e = this.f17755u;
-        if (interfaceC1087e != null) {
-            interfaceC1087e.onContentScrollStarted();
+        InterfaceC1119e interfaceC1119e = this.f18295u;
+        if (interfaceC1119e != null) {
+            interfaceC1119e.onContentScrollStarted();
         }
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
-    public final boolean onStartNestedScroll(View view, View view2, int i10) {
-        if ((i10 & 2) == 0 || this.f17740d.getVisibility() != 0) {
+    public final boolean onStartNestedScroll(View view, View view2, int i7) {
+        if ((i7 & 2) == 0 || this.f18280d.getVisibility() != 0) {
             return false;
         }
-        return this.f17745i;
+        return this.f18285i;
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final void onStopNestedScroll(View view) {
-        if (this.f17745i && !this.j) {
-            if (this.k <= this.f17740d.getHeight()) {
+        if (this.f18285i && !this.j) {
+            if (this.k <= this.f18280d.getHeight()) {
                 b();
-                postDelayed(this.f17759y, 600L);
+                postDelayed(this.f18299y, 600L);
             } else {
                 b();
                 postDelayed(this.z, 600L);
             }
         }
-        InterfaceC1087e interfaceC1087e = this.f17755u;
-        if (interfaceC1087e != null) {
-            interfaceC1087e.onContentScrollStopped();
+        InterfaceC1119e interfaceC1119e = this.f18295u;
+        if (interfaceC1119e != null) {
+            interfaceC1119e.onContentScrollStopped();
         }
     }
 
     @Override // android.view.View
-    public final void onWindowSystemUiVisibilityChanged(int i10) {
-        super.onWindowSystemUiVisibilityChanged(i10);
+    public final void onWindowSystemUiVisibilityChanged(int i7) {
+        super.onWindowSystemUiVisibilityChanged(i7);
         k();
-        int i11 = this.f17746l ^ i10;
-        this.f17746l = i10;
-        boolean z = (i10 & 4) == 0;
-        boolean z2 = (i10 & 256) != 0;
-        InterfaceC1087e interfaceC1087e = this.f17755u;
-        if (interfaceC1087e != null) {
-            interfaceC1087e.enableContentAnimations(!z2);
+        int i10 = this.f18286l ^ i7;
+        this.f18286l = i7;
+        boolean z = (i7 & 4) == 0;
+        boolean z2 = (i7 & 256) != 0;
+        InterfaceC1119e interfaceC1119e = this.f18295u;
+        if (interfaceC1119e != null) {
+            interfaceC1119e.enableContentAnimations(!z2);
             if (z || !z2) {
-                this.f17755u.showForSystem();
+                this.f18295u.showForSystem();
             } else {
-                this.f17755u.hideForSystem();
+                this.f18295u.hideForSystem();
             }
         }
-        if ((i11 & 256) == 0 || this.f17755u == null) {
+        if ((i10 & 256) == 0 || this.f18295u == null) {
             return;
         }
-        WeakHashMap weakHashMap = p306v2.Q.f47586a;
-        p306v2.F.c(this);
+        WeakHashMap weakHashMap = p305v2.O.f47660a;
+        p305v2.D.c(this);
     }
 
     @Override // android.view.View
-    public final void onWindowVisibilityChanged(int i10) {
-        super.onWindowVisibilityChanged(i10);
-        this.f17738b = i10;
-        InterfaceC1087e interfaceC1087e = this.f17755u;
-        if (interfaceC1087e != null) {
-            interfaceC1087e.onWindowVisibilityChanged(i10);
+    public final void onWindowVisibilityChanged(int i7) {
+        super.onWindowVisibilityChanged(i7);
+        this.f18278b = i7;
+        InterfaceC1119e interfaceC1119e = this.f18295u;
+        if (interfaceC1119e != null) {
+            interfaceC1119e.onWindowVisibilityChanged(i7);
         }
     }
 
-    public void setActionBarHideOffset(int i10) {
+    public void setActionBarHideOffset(int i7) {
         b();
-        this.f17740d.setTranslationY(-Math.max(0, Math.min(i10, this.f17740d.getHeight())));
+        this.f18280d.setTranslationY(-Math.max(0, Math.min(i7, this.f18280d.getHeight())));
     }
 
-    public void setActionBarVisibilityCallback(InterfaceC1087e interfaceC1087e) {
-        this.f17755u = interfaceC1087e;
+    public void setActionBarVisibilityCallback(InterfaceC1119e interfaceC1119e) {
+        this.f18295u = interfaceC1119e;
         if (getWindowToken() != null) {
-            this.f17755u.onWindowVisibilityChanged(this.f17738b);
-            int i10 = this.f17746l;
-            if (i10 != 0) {
-                onWindowSystemUiVisibilityChanged(i10);
-                WeakHashMap weakHashMap = p306v2.Q.f47586a;
-                p306v2.F.c(this);
+            this.f18295u.onWindowVisibilityChanged(this.f18278b);
+            int i7 = this.f18286l;
+            if (i7 != 0) {
+                onWindowSystemUiVisibilityChanged(i7);
+                WeakHashMap weakHashMap = p305v2.O.f47660a;
+                p305v2.D.c(this);
             }
         }
     }
 
     public void setHasNonEmbeddedTabs(boolean z) {
-        this.f17744h = z;
+        this.f18284h = z;
     }
 
     public void setHideOnContentScrollEnabled(boolean z) {
-        if (z != this.f17745i) {
-            this.f17745i = z;
+        if (z != this.f18285i) {
+            this.f18285i = z;
             if (z) {
                 return;
             }
@@ -663,39 +663,39 @@ public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC26
         }
     }
 
-    public void setIcon(int i10) {
+    public void setIcon(int i7) {
         k();
-        ((Y0) this.f17741e).e(i10);
+        ((Y0) this.f18281e).e(i7);
     }
 
-    public void setLogo(int i10) {
+    public void setLogo(int i7) {
         k();
-        ((Y0) this.f17741e).f(i10);
+        ((Y0) this.f18281e).f(i7);
     }
 
     public void setOverlayMode(boolean z) {
-        this.f17743g = z;
+        this.f18283g = z;
     }
 
     @Override // androidx.appcompat.widget.X
     public void setWindowCallback(Window.Callback callback) {
         k();
-        ((Y0) this.f17741e).f18017m = callback;
+        ((Y0) this.f18281e).f18556m = callback;
     }
 
     @Override // androidx.appcompat.widget.X
     public void setWindowTitle(CharSequence charSequence) {
         k();
-        Y0 y6 = (Y0) this.f17741e;
-        if (y6.f18015i) {
+        Y0 y6 = (Y0) this.f18281e;
+        if (y6.f18554i) {
             return;
         }
-        Toolbar toolbar = y6.f18007a;
+        Toolbar toolbar = y6.f18546a;
         y6.j = charSequence;
-        if ((y6.f18008b & 8) != 0) {
+        if ((y6.f18547b & 8) != 0) {
             toolbar.setTitle(charSequence);
-            if (y6.f18015i) {
-                p306v2.Q.o(toolbar.getRootView(), charSequence);
+            if (y6.f18554i) {
+                p305v2.O.o(toolbar.getRootView(), charSequence);
             }
         }
     }
@@ -707,27 +707,27 @@ public class ActionBarOverlayLayout extends ViewGroup implements X, InterfaceC26
 
     @Override // android.view.ViewGroup
     public final ViewGroup.LayoutParams generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
-        return new C1089f(layoutParams);
+        return new C1121f(layoutParams);
     }
 
     public void setIcon(Drawable drawable) {
         k();
-        Y0 y6 = (Y0) this.f17741e;
-        y6.f18012f = drawable;
+        Y0 y6 = (Y0) this.f18281e;
+        y6.f18551f = drawable;
         y6.k();
     }
 
     public void setShowingForActionMode(boolean z) {
     }
 
-    public void setUiOptions(int i10) {
+    public void setUiOptions(int i7) {
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
-    public final void onNestedPreScroll(View view, int i10, int i11, int[] iArr) {
+    public final void onNestedPreScroll(View view, int i7, int i10, int[] iArr) {
     }
 
-    @Override // p306v2.InterfaceC2669p
-    public final void h(View view, int i10, int i11, int[] iArr, int i12) {
+    @Override // p305v2.InterfaceC2641o
+    public final void h(View view, int i7, int i10, int[] iArr, int i11) {
     }
 }

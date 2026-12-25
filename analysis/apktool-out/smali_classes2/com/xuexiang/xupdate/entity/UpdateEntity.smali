@@ -1,6 +1,6 @@
 .class public Lcom/xuexiang/xupdate/entity/UpdateEntity;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/os/Parcelable;
@@ -37,7 +37,7 @@
 
 .field public i:Z
 
-.field public j:Ljd/d;
+.field public j:Lld/d;
 
 
 # direct methods
@@ -45,7 +45,7 @@
     .locals 2
 
     .line 1
-    new-instance v0, LGd/a;
+    new-instance v0, LId/a;
 
     .line 2
     .line 3
@@ -53,7 +53,7 @@
 
     .line 4
     .line 5
-    invoke-direct {v0, v1}, LGd/a;-><init>(I)V
+    invoke-direct {v0, v1}, LId/a;-><init>(I)V
 
     .line 6
     .line 7
@@ -256,7 +256,7 @@
     .line 96
     .line 97
     .line 98
-    iget-object v1, p0, Lcom/xuexiang/xupdate/entity/UpdateEntity;->j:Ljd/d;
+    iget-object v1, p0, Lcom/xuexiang/xupdate/entity/UpdateEntity;->j:Lld/d;
 
     .line 99
     .line 100

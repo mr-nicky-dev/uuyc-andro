@@ -1,31 +1,31 @@
 package com.remote.proto;
 
-import p012ac.k;
-import p027bc.C1340n;
-import p027bc.EnumC1331m;
-import p027bc.U3;
+import p044cc.k;
+import p057dc.C1530n;
+import p057dc.EnumC1521m;
+import p057dc.U3;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class CaptureChangeNotify extends k {
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public EnumC1331m f29508c;
+    public EnumC1521m f28724c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public int f29509d;
+    public int f28725d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    public String f29510e = "";
+    public String f28726e = "";
 
-    @Override // p012ac.k
+    @Override // p044cc.k
     public final void a(U3 u10) {
         super.a(u10);
-        C1340n c1340n = u10.k;
-        if (c1340n != null) {
-            this.f29508c = c1340n.f21575d;
-            this.f29509d = c1340n.f21576e;
-            this.f29510e = c1340n.f21577f;
+        C1530n c1530n = u10.k;
+        if (c1530n != null) {
+            this.f28724c = c1530n.f32799d;
+            this.f28725d = c1530n.f32800e;
+            this.f28726e = c1530n.f32801f;
         }
     }
 }

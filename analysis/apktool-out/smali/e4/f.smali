@@ -1,6 +1,6 @@
 .class public abstract Le4/f;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # static fields
@@ -27,7 +27,7 @@
 
     .line 7
     .line 8
-    new-instance v0, LB9/c;
+    new-instance v0, LC9/b;
 
     .line 9
     .line 10
@@ -35,7 +35,7 @@
 
     .line 11
     .line 12
-    invoke-direct {v0, v1}, LB9/c;-><init>(I)V
+    invoke-direct {v0, v1}, LC9/b;-><init>(I)V
 
     .line 13
     .line 14
@@ -100,7 +100,7 @@
     .line 14
     .line 15
     :goto_0
-    sget-object v0, Landroidx/compose/ui/platform/AndroidCompositionLocals_androidKt;->b:LF0/T0;
+    sget-object v0, Landroidx/compose/ui/platform/AndroidCompositionLocals_androidKt;->b:LF0/S0;
 
     .line 16
     .line 17
@@ -221,7 +221,7 @@
 
     .line 71
     .line 72
-    sget-object v14, Le4/l;->a:LF0/T0;
+    sget-object v14, Le4/k;->a:LF0/S0;
 
     .line 73
     .line 74
@@ -313,7 +313,7 @@
     const/4 v8, 0x0
 
     .line 114
-    sget-object v2, Lcoil3/compose/AsyncImagePainter;->v:Lc0/f0;
+    sget-object v2, Lcoil3/compose/AsyncImagePainter;->v:Lda/h;
 
     .line 115
     .line 116
@@ -327,7 +327,7 @@
     move-object v0, v13
 
     .line 120
-    invoke-static/range {v0 .. v8}, Le4/f;->b(Lf4/b;LS0/p;LNe/d;LNe/d;LS0/d;Lo1/k;LF0/q;II)V
+    invoke-static/range {v0 .. v8}, Le4/f;->b(Lf4/b;LS0/p;LPe/d;LPe/d;LS0/d;Lo1/k;LF0/q;II)V
 
     .line 121
     .line 122
@@ -335,7 +335,7 @@
     return-void
 .end method
 
-.method public static final b(Lf4/b;LS0/p;LNe/d;LNe/d;LS0/d;Lo1/k;LF0/q;II)V
+.method public static final b(Lf4/b;LS0/p;LPe/d;LPe/d;LS0/d;Lo1/k;LF0/q;II)V
     .locals 12
 
     .line 1
@@ -928,7 +928,7 @@
     move-object v5, p3
 
     .line 256
-    invoke-direct/range {v0 .. v8}, Lcoil3/compose/internal/ContentPainterElement;-><init>(Lt4/h;Ld4/m;Le4/a;LNe/d;LNe/d;LS0/d;Lo1/k;Le4/h;)V
+    invoke-direct/range {v0 .. v8}, Lcoil3/compose/internal/ContentPainterElement;-><init>(Lt4/h;Ld4/m;Le4/a;LPe/d;LPe/d;LS0/d;Lo1/k;Le4/h;)V
 
     .line 257
     .line 258
@@ -995,7 +995,7 @@
 
     .line 290
     .line 291
-    invoke-virtual {v9, v3}, LF0/q;->k(LNe/a;)V
+    invoke-virtual {v9, v3}, LF0/q;->k(LPe/a;)V
 
     .line 292
     .line 293
@@ -1018,7 +1018,7 @@
 
     .line 301
     .line 302
-    invoke-static {v9, v3, v4}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v9, v3, v4}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 303
     .line 304
@@ -1027,7 +1027,7 @@
 
     .line 306
     .line 307
-    invoke-static {v9, v3, v2}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v9, v3, v2}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 308
     .line 309
@@ -1036,7 +1036,7 @@
 
     .line 311
     .line 312
-    invoke-static {v9, v2, v0}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v9, v2, v0}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 313
     .line 314
@@ -1069,7 +1069,7 @@
     move-result-object v3
 
     .line 329
-    invoke-static {v2, v3}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v2, v3}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 330
     .line 331
@@ -1115,7 +1115,7 @@
 
     .line 350
     .line 351
-    new-instance v0, LD9/z;
+    new-instance v0, LE9/y;
 
     .line 352
     .line 353
@@ -1146,12 +1146,12 @@
     move v7, v10
 
     .line 364
-    invoke-direct/range {v0 .. v8}, LD9/z;-><init>(Lf4/b;LS0/p;LNe/d;LNe/d;LS0/d;Lo1/k;II)V
+    invoke-direct/range {v0 .. v8}, LE9/y;-><init>(Lf4/b;LS0/p;LPe/d;LPe/d;LS0/d;Lo1/k;II)V
 
     .line 365
     .line 366
     .line 367
-    iput-object v0, v9, LF0/p0;->d:LNe/f;
+    iput-object v0, v9, LF0/p0;->d:LPe/f;
 
     .line 368
     .line 369
@@ -1159,7 +1159,7 @@
     return-void
 .end method
 
-.method public static final c(Lt4/h;LS0/p;Ld1/a;Ld1/a;LNe/d;Lo1/k;LF0/q;II)V
+.method public static final c(Lt4/h;LS0/p;Ld1/a;Ld1/a;LPe/d;Lo1/k;LF0/q;II)V
     .locals 12
 
     .line 1
@@ -1217,7 +1217,7 @@
 
     .line 22
     .line 23
-    sget-object v3, Landroidx/compose/ui/platform/AndroidCompositionLocals_androidKt;->b:LF0/T0;
+    sget-object v3, Landroidx/compose/ui/platform/AndroidCompositionLocals_androidKt;->b:LF0/S0;
 
     .line 24
     .line 25
@@ -1338,7 +1338,7 @@
 
     .line 77
     .line 78
-    sget-object v11, Le4/l;->a:LF0/T0;
+    sget-object v11, Le4/k;->a:LF0/S0;
 
     .line 79
     .line 80
@@ -1379,7 +1379,7 @@
 
     .line 98
     :cond_2
-    sget-object p0, Lcoil3/compose/AsyncImagePainter;->v:Lc0/f0;
+    sget-object p0, Lcoil3/compose/AsyncImagePainter;->v:Lda/h;
 
     .line 99
     .line 100
@@ -1388,7 +1388,7 @@
     .line 101
     :cond_3
     :goto_2
-    new-instance p0, LC0/D;
+    new-instance p0, LC0/F;
 
     .line 102
     .line 103
@@ -1396,7 +1396,7 @@
 
     .line 104
     .line 105
-    invoke-direct {p0, p2, v1, v1, v3}, LC0/D;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct {p0, p2, v1, v1, v3}, LC0/F;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 106
     .line 107
@@ -1406,14 +1406,14 @@
 
     .line 109
     .line 110
-    new-instance p2, LQ0/l;
+    new-instance p2, LQ0/m;
 
     .line 111
     .line 112
     const/4 v1, 0x2
 
     .line 113
-    invoke-direct {p2, v2, v0, v1}, LQ0/l;-><init>(LNe/d;LNe/d;I)V
+    invoke-direct {p2, v2, v0, v1}, LQ0/m;-><init>(LPe/d;LPe/d;I)V
 
     .line 114
     .line 115
@@ -1474,7 +1474,7 @@
     move-object v0, v10
 
     .line 138
-    invoke-static/range {v0 .. v8}, Le4/f;->b(Lf4/b;LS0/p;LNe/d;LNe/d;LS0/d;Lo1/k;LF0/q;II)V
+    invoke-static/range {v0 .. v8}, Le4/f;->b(Lf4/b;LS0/p;LPe/d;LPe/d;LS0/d;Lo1/k;LF0/q;II)V
 
     .line 139
     .line 140
@@ -1482,7 +1482,7 @@
     return-void
 .end method
 
-.method public static final d(Lf4/b;Ljava/lang/String;LS0/p;LNe/d;LNe/d;LS0/d;Lo1/k;LN0/e;LF0/q;II)V
+.method public static final d(Lf4/b;Ljava/lang/String;LS0/p;LPe/d;LPe/d;LS0/d;Lo1/k;LN0/e;LF0/q;II)V
     .locals 18
 
     .line 1
@@ -2144,7 +2144,7 @@
     move-object v7, v4
 
     .line 285
-    invoke-static/range {v7 .. v12}, Le4/f;->h(Lt4/h;Ld4/m;LNe/d;LNe/d;Lo1/k;LF0/q;)Lcoil3/compose/AsyncImagePainter;
+    invoke-static/range {v7 .. v12}, Le4/f;->h(Lt4/h;Ld4/m;LPe/d;LPe/d;Lo1/k;LF0/q;)Lcoil3/compose/AsyncImagePainter;
 
     .line 286
     .line 287
@@ -2236,7 +2236,7 @@
 
     .line 332
     .line 333
-    invoke-virtual {v12, v10}, LF0/q;->k(LNe/a;)V
+    invoke-virtual {v12, v10}, LF0/q;->k(LPe/a;)V
 
     .line 334
     .line 335
@@ -2255,7 +2255,7 @@
 
     .line 341
     .line 342
-    invoke-static {v12, v10, v4}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v12, v10, v4}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 343
     .line 344
@@ -2264,7 +2264,7 @@
 
     .line 346
     .line 347
-    invoke-static {v12, v4, v8}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v12, v4, v8}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 348
     .line 349
@@ -2297,7 +2297,7 @@
     move-result-object v10
 
     .line 364
-    invoke-static {v8, v10}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v8, v10}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 365
     .line 366
@@ -2320,7 +2320,7 @@
 
     .line 374
     .line 375
-    invoke-static {v12, v4, v9}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v12, v4, v9}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 376
     .line 377
@@ -2328,7 +2328,7 @@
     move v4, v3
 
     .line 379
-    new-instance v3, Le4/n;
+    new-instance v3, Le4/m;
 
     .line 380
     .line 381
@@ -2352,7 +2352,7 @@
     move-object v6, v14
 
     .line 389
-    invoke-direct/range {v3 .. v8}, Le4/n;-><init>(Li0/p;Lcoil3/compose/AsyncImagePainter;Ljava/lang/String;LS0/d;Lo1/k;)V
+    invoke-direct/range {v3 .. v8}, Le4/m;-><init>(Li0/p;Lcoil3/compose/AsyncImagePainter;Ljava/lang/String;LS0/d;Lo1/k;)V
 
     .line 390
     .line 391
@@ -2369,7 +2369,7 @@
     move-result-object v4
 
     .line 398
-    invoke-virtual {v0, v3, v12, v4}, LN0/e;->a(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    invoke-virtual {v0, v3, v12, v4}, LN0/e;->c(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     .line 399
     .line 400
@@ -2401,7 +2401,7 @@
     .line 413
     .line 414
     .line 415
-    new-instance v3, LD9/V;
+    new-instance v3, LE9/T;
 
     .line 416
     .line 417
@@ -2426,7 +2426,7 @@
     move-object v5, v0
 
     .line 426
-    invoke-direct/range {v3 .. v10}, LD9/V;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
+    invoke-direct/range {v3 .. v10}, LE9/T;-><init>(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;I)V
 
     .line 427
     .line 428
@@ -2436,7 +2436,7 @@
     .line 430
     .line 431
     .line 432
-    invoke-static {v0, v3, v12}, LN0/k;->d(ILye/e;LF0/q;)LN0/e;
+    invoke-static {v0, v3, v12}, LN0/k;->d(ILAe/e;LF0/q;)LN0/e;
 
     .line 433
     .line 434
@@ -2505,7 +2505,7 @@
 
     .line 464
     .line 465
-    new-instance v0, Le4/o;
+    new-instance v0, Le4/n;
 
     .line 466
     .line 467
@@ -2545,12 +2545,12 @@
 
     .line 484
     .line 485
-    invoke-direct/range {v0 .. v10}, Le4/o;-><init>(Lf4/b;Ljava/lang/String;LS0/p;LNe/d;LNe/d;LS0/d;Lo1/k;LN0/e;II)V
+    invoke-direct/range {v0 .. v10}, Le4/n;-><init>(Lf4/b;Ljava/lang/String;LS0/p;LPe/d;LPe/d;LS0/d;Lo1/k;LN0/e;II)V
 
     .line 486
     .line 487
     .line 488
-    iput-object v0, v11, LF0/p0;->d:LNe/f;
+    iput-object v0, v11, LF0/p0;->d:LPe/f;
 
     .line 489
     .line 490
@@ -2558,7 +2558,7 @@
     return-void
 .end method
 
-.method public static final e(Ljava/lang/Object;Ljava/lang/String;LS0/p;LN0/e;LN0/e;LNe/d;LS0/h;LF0/q;II)V
+.method public static final e(Ljava/lang/Object;Ljava/lang/String;LS0/p;LN0/e;LN0/e;LPe/d;LS0/h;LF0/q;II)V
     .locals 11
 
     .line 1
@@ -2652,7 +2652,7 @@
     .line 37
     .line 38
     :goto_2
-    sget-object v0, Landroidx/compose/ui/platform/AndroidCompositionLocals_androidKt;->b:LF0/T0;
+    sget-object v0, Landroidx/compose/ui/platform/AndroidCompositionLocals_androidKt;->b:LF0/S0;
 
     .line 39
     .line 40
@@ -2760,7 +2760,7 @@
 
     .line 85
     .line 86
-    sget-object v10, Le4/l;->a:LF0/T0;
+    sget-object v10, Le4/k;->a:LF0/S0;
 
     .line 87
     .line 88
@@ -2793,14 +2793,14 @@
 
     .line 102
     :cond_4
-    new-instance p0, LQ0/l;
+    new-instance p0, LQ0/m;
 
     .line 103
     .line 104
     const/4 v0, 0x2
 
     .line 105
-    invoke-direct {p0, v3, v2, v0}, LQ0/l;-><init>(LNe/d;LNe/d;I)V
+    invoke-direct {p0, v3, v2, v0}, LQ0/m;-><init>(LPe/d;LPe/d;I)V
 
     .line 106
     .line 107
@@ -2830,7 +2830,7 @@
     .line 117
     :cond_6
     :goto_4
-    new-instance p0, LD9/j2;
+    new-instance p0, LE9/g2;
 
     .line 118
     .line 119
@@ -2838,7 +2838,7 @@
 
     .line 120
     .line 121
-    invoke-direct {p0, v0, p3, v1}, LD9/j2;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
+    invoke-direct {p0, v0, p3, v1}, LE9/g2;-><init>(ILjava/lang/Object;Ljava/lang/Object;)V
 
     .line 122
     .line 123
@@ -2892,7 +2892,7 @@
     const/4 v10, 0x0
 
     .line 146
-    sget-object v3, Lcoil3/compose/AsyncImagePainter;->v:Lc0/f0;
+    sget-object v3, Lcoil3/compose/AsyncImagePainter;->v:Lda/h;
 
     .line 147
     .line 148
@@ -2914,7 +2914,7 @@
     move v9, p3
 
     .line 154
-    invoke-static/range {v0 .. v10}, Le4/f;->d(Lf4/b;Ljava/lang/String;LS0/p;LNe/d;LNe/d;LS0/d;Lo1/k;LN0/e;LF0/q;II)V
+    invoke-static/range {v0 .. v10}, Le4/f;->d(Lf4/b;Ljava/lang/String;LS0/p;LPe/d;LPe/d;LS0/d;Lo1/k;LN0/e;LF0/q;II)V
 
     .line 155
     .line 156
@@ -2922,7 +2922,7 @@
     return-void
 .end method
 
-.method public static final f(Le4/n;LS0/p;Ld1/a;Ljava/lang/String;LS0/d;Lo1/k;FZLF0/q;I)V
+.method public static final f(Le4/m;LS0/p;Ld1/a;Ljava/lang/String;LS0/d;Lo1/k;FZLF0/q;I)V
     .locals 16
 
     .line 1
@@ -3222,19 +3222,19 @@
     .line 133
     :cond_b
     :goto_3
-    iget-object v2, v1, Le4/n;->b:Lcoil3/compose/AsyncImagePainter;
+    iget-object v2, v1, Le4/m;->b:Lcoil3/compose/AsyncImagePainter;
 
     .line 134
     .line 135
-    iget-object v3, v1, Le4/n;->c:Ljava/lang/String;
+    iget-object v3, v1, Le4/m;->c:Ljava/lang/String;
 
     .line 136
     .line 137
-    iget-object v4, v1, Le4/n;->d:LS0/d;
+    iget-object v4, v1, Le4/m;->d:LS0/d;
 
     .line 138
     .line 139
-    iget-object v6, v1, Le4/n;->e:Lo1/k;
+    iget-object v6, v1, Le4/m;->e:Lo1/k;
 
     .line 140
     .line 141
@@ -3373,7 +3373,7 @@
 
     .line 210
     .line 211
-    invoke-virtual {v0, v14}, LF0/q;->k(LNe/a;)V
+    invoke-virtual {v0, v14}, LF0/q;->k(LPe/a;)V
 
     .line 212
     .line 213
@@ -3396,7 +3396,7 @@
 
     .line 221
     .line 222
-    invoke-static {v0, v14, v15}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v0, v14, v15}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 223
     .line 224
@@ -3405,7 +3405,7 @@
 
     .line 226
     .line 227
-    invoke-static {v0, v14, v13}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v0, v14, v13}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 228
     .line 229
@@ -3414,7 +3414,7 @@
 
     .line 231
     .line 232
-    invoke-static {v0, v13, v11}, LF0/b;->r(LF0/q;LNe/f;Ljava/lang/Object;)V
+    invoke-static {v0, v13, v11}, LF0/b;->r(LF0/q;LPe/f;Ljava/lang/Object;)V
 
     .line 233
     .line 234
@@ -3447,7 +3447,7 @@
     move-result-object v14
 
     .line 249
-    invoke-static {v13, v14}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v13, v14}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 250
     .line 251
@@ -3539,16 +3539,16 @@
 
     .line 290
     .line 291
-    new-instance v0, Le4/p;
+    new-instance v0, Le4/o;
 
     .line 292
     .line 293
-    invoke-direct/range {v0 .. v9}, Le4/p;-><init>(Le4/n;LS0/p;Ld1/a;Ljava/lang/String;LS0/d;Lo1/k;FZI)V
+    invoke-direct/range {v0 .. v9}, Le4/o;-><init>(Le4/m;LS0/p;Ld1/a;Ljava/lang/String;LS0/d;Lo1/k;FZI)V
 
     .line 294
     .line 295
     .line 296
-    iput-object v0, v10, LF0/p0;->d:LNe/f;
+    iput-object v0, v10, LF0/p0;->d:LPe/f;
 
     .line 297
     .line 298
@@ -3585,7 +3585,7 @@
     .line 12
     .line 13
     .line 14
-    invoke-static {p1, p2}, LXe/p;->a(LZ0/f;I)Landroidx/compose/ui/graphics/painter/BitmapPainter;
+    invoke-static {p1, p2}, Lio/sentry/config/a;->a(LZ0/f;I)Landroidx/compose/ui/graphics/painter/BitmapPainter;
 
     .line 15
     .line 16
@@ -3654,11 +3654,11 @@
     return-object p1
 .end method
 
-.method public static final h(Lt4/h;Ld4/m;LNe/d;LNe/d;Lo1/k;LF0/q;)Lcoil3/compose/AsyncImagePainter;
+.method public static final h(Lt4/h;Ld4/m;LPe/d;LPe/d;Lo1/k;LF0/q;)Lcoil3/compose/AsyncImagePainter;
     .locals 2
 
     .line 1
-    sget-object v0, Le4/l;->a:LF0/T0;
+    sget-object v0, Le4/k;->a:LF0/S0;
 
     .line 2
     .line 3
@@ -3763,7 +3763,7 @@
 
     .line 55
     .line 56
-    invoke-static {p5}, LF0/b;->m(LF0/q;)Lef/B;
+    invoke-static {p5}, LF0/b;->m(LF0/q;)Lgf/B;
 
     .line 57
     .line 58
@@ -3777,19 +3777,19 @@
     .line 62
     .line 63
     :cond_1
-    check-cast v0, Lef/B;
+    check-cast v0, Lgf/B;
 
     .line 64
     .line 65
-    iput-object v0, p0, Lcoil3/compose/AsyncImagePainter;->l:Lef/B;
+    iput-object v0, p0, Lcoil3/compose/AsyncImagePainter;->l:Lgf/B;
 
     .line 66
     .line 67
-    iput-object p2, p0, Lcoil3/compose/AsyncImagePainter;->m:LNe/d;
+    iput-object p2, p0, Lcoil3/compose/AsyncImagePainter;->m:LPe/d;
 
     .line 68
     .line 69
-    iput-object p3, p0, Lcoil3/compose/AsyncImagePainter;->n:LNe/d;
+    iput-object p3, p0, Lcoil3/compose/AsyncImagePainter;->n:LPe/d;
 
     .line 70
     .line 71

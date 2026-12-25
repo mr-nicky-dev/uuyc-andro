@@ -1,38 +1,38 @@
 package androidx.compose.foundation.layout;
 
 import A0.AbstractC0055b;
-import Ne.f;
-import Oe.k;
+import Pe.f;
+import Qe.k;
 import S0.o;
-import p117i0.EnumC2011v;
-import p117i0.b0;
-import p236q1.AbstractC2278a0;
+import p120i0.EnumC2014v;
+import p120i0.c0;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-final class WrapContentElement extends AbstractC2278a0 {
+final class WrapContentElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final EnumC2011v f18300b;
+    public final EnumC2014v f18839b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final f f18301c;
+    public final f f18840c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public final Object f18302d;
+    public final Object f18841d;
 
-    public WrapContentElement(EnumC2011v enumC2011v, f fVar, Object obj) {
-        this.f18300b = enumC2011v;
-        this.f18301c = fVar;
-        this.f18302d = obj;
+    public WrapContentElement(EnumC2014v enumC2014v, f fVar, Object obj) {
+        this.f18839b = enumC2014v;
+        this.f18840c = fVar;
+        this.f18841d = obj;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
-        b0 b0Var = new b0();
-        b0Var.f37318o = this.f18300b;
-        b0Var.f37319p = this.f18301c;
-        return b0Var;
+        c0 c0Var = new c0();
+        c0Var.f37605o = this.f18839b;
+        c0Var.f37606p = this.f18840c;
+        return c0Var;
     }
 
     public final boolean equals(Object obj) {
@@ -43,17 +43,17 @@ final class WrapContentElement extends AbstractC2278a0 {
             return false;
         }
         WrapContentElement wrapContentElement = (WrapContentElement) obj;
-        return this.f18300b == wrapContentElement.f18300b && k.a(this.f18302d, wrapContentElement.f18302d);
+        return this.f18839b == wrapContentElement.f18839b && k.a(this.f18841d, wrapContentElement.f18841d);
     }
 
     public final int hashCode() {
-        return this.f18302d.hashCode() + AbstractC0055b.e(this.f18300b.hashCode() * 31, 31, false);
+        return this.f18841d.hashCode() + AbstractC0055b.e(this.f18839b.hashCode() * 31, 31, false);
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
-        b0 b0Var = (b0) oVar;
-        b0Var.f37318o = this.f18300b;
-        b0Var.f37319p = this.f18301c;
+        c0 c0Var = (c0) oVar;
+        c0Var.f37605o = this.f18839b;
+        c0Var.f37606p = this.f18840c;
     }
 }

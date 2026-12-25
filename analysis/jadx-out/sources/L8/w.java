@@ -1,21 +1,21 @@
 package L8;
 
-import Af.T;
+import Cf.T;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-@p330wf.h
+@p361yf.h
 public final class w {
     public static final v Companion = new v();
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final t f8885a;
+    public final t f9159a;
 
-    public /* synthetic */ w(int i10, t tVar) {
-        if (1 == (i10 & 1)) {
-            this.f8885a = tVar;
+    public /* synthetic */ w(int i7, t tVar) {
+        if (1 == (i7 & 1)) {
+            this.f9159a = tVar;
         } else {
-            T.g(i10, 1, u.f8884a.getDescriptor());
+            T.g(i7, 1, u.f9158a.getDescriptor());
             throw null;
         }
     }
@@ -24,14 +24,14 @@ public final class w {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof w) && Oe.k.a(this.f8885a, ((w) obj).f8885a);
+        return (obj instanceof w) && Qe.k.a(this.f9159a, ((w) obj).f9159a);
     }
 
     public final int hashCode() {
-        return this.f8885a.hashCode();
+        return this.f9159a.hashCode();
     }
 
     public final String toString() {
-        return "Locale(image=" + this.f8885a + ")";
+        return "Locale(image=" + this.f9159a + ")";
     }
 }

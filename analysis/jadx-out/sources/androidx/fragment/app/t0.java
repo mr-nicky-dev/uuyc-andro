@@ -10,7 +10,7 @@ import android.view.ViewGroup;
 import java.util.ArrayList;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class t0 extends u0 {
     public static boolean t(Transition transition) {
@@ -28,13 +28,13 @@ public final class t0 extends u0 {
         if (transition == null) {
             return;
         }
-        int i10 = 0;
+        int i7 = 0;
         if (transition instanceof TransitionSet) {
             TransitionSet transitionSet = (TransitionSet) transition;
             int transitionCount = transitionSet.getTransitionCount();
-            while (i10 < transitionCount) {
-                b(transitionSet.getTransitionAt(i10), arrayList);
-                i10++;
+            while (i7 < transitionCount) {
+                b(transitionSet.getTransitionAt(i7), arrayList);
+                i7++;
             }
             return;
         }
@@ -42,9 +42,9 @@ public final class t0 extends u0 {
             return;
         }
         int size = arrayList.size();
-        while (i10 < size) {
-            transition.addTarget((View) arrayList.get(i10));
-            i10++;
+        while (i7 < size) {
+            transition.addTarget((View) arrayList.get(i7));
+            i7++;
         }
     }
 
@@ -129,7 +129,7 @@ public final class t0 extends u0 {
     }
 
     @Override // androidx.fragment.app.u0
-    public final void p(Object obj, p251r2.a aVar, Runnable runnable) {
+    public final void p(Object obj, p250r2.a aVar, Runnable runnable) {
         ((Transition) obj).addListener(new s0(runnable));
     }
 
@@ -139,8 +139,8 @@ public final class t0 extends u0 {
         List<View> targets = transitionSet.getTargets();
         targets.clear();
         int size = arrayList.size();
-        for (int i10 = 0; i10 < size; i10++) {
-            u0.d(targets, (View) arrayList.get(i10));
+        for (int i7 = 0; i7 < size; i7++) {
+            u0.d(targets, (View) arrayList.get(i7));
         }
         targets.add(view);
         arrayList.add(view);
@@ -170,13 +170,13 @@ public final class t0 extends u0 {
     public final void u(Object obj, ArrayList arrayList, ArrayList arrayList2) {
         List<View> targets;
         Transition transition = (Transition) obj;
-        int i10 = 0;
+        int i7 = 0;
         if (transition instanceof TransitionSet) {
             TransitionSet transitionSet = (TransitionSet) transition;
             int transitionCount = transitionSet.getTransitionCount();
-            while (i10 < transitionCount) {
-                u(transitionSet.getTransitionAt(i10), arrayList, arrayList2);
-                i10++;
+            while (i7 < transitionCount) {
+                u(transitionSet.getTransitionAt(i7), arrayList, arrayList2);
+                i7++;
             }
             return;
         }
@@ -184,9 +184,9 @@ public final class t0 extends u0 {
             return;
         }
         int size = arrayList2 == null ? 0 : arrayList2.size();
-        while (i10 < size) {
-            transition.addTarget((View) arrayList2.get(i10));
-            i10++;
+        while (i7 < size) {
+            transition.addTarget((View) arrayList2.get(i7));
+            i7++;
         }
         for (int size2 = arrayList.size() - 1; size2 >= 0; size2--) {
             transition.removeTarget((View) arrayList.get(size2));

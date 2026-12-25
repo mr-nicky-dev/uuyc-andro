@@ -1,50 +1,33 @@
 package p032c0;
 
-import Oe.k;
-import Z0.I;
-import Z0.r;
-import androidx.compose.foundation.layout.a;
-import p117i0.L;
+import F0.A;
+import F0.C0487m;
+import F0.C0495q;
+import p001a0.n0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class d0 {
+public abstract class d0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final long f22066a;
+    public static final A f21353a = new A(new n0(26));
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final L f22067b;
-
-    public d0() {
-        long jD = I.d(4284900966L);
-        L lA = a.a(0.0f, 0.0f, 3);
-        this.f22066a = jD;
-        this.f22067b = lA;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    public static final C1264i a(C0495q c0495q) {
+        c0495q.Y(282942128);
+        C1265j c1265j = (C1265j) c0495q.j(f21353a);
+        if (c1265j == null) {
+            c0495q.p(false);
+            return null;
         }
-        if (!d0.class.equals(obj != null ? obj.getClass() : null)) {
-            return false;
+        boolean zF = c0495q.f(c1265j);
+        Object objM = c0495q.M();
+        if (zF || objM == C0487m.f6177a) {
+            Object c1264i = new C1264i(c1265j.f21395a, c1265j.f21396b, c1265j.f21397c, c1265j.f21398d);
+            c0495q.i0(c1264i);
+            objM = c1264i;
         }
-        k.c(obj, "null cannot be cast to non-null type androidx.compose.foundation.OverscrollConfiguration");
-        d0 d0Var = (d0) obj;
-        return r.c(this.f22066a, d0Var.f22066a) && k.a(this.f22067b, d0Var.f22067b);
-    }
-
-    public final int hashCode() {
-        int i10 = r.f16506h;
-        return this.f22067b.hashCode() + (Long.hashCode(this.f22066a) * 31);
-    }
-
-    public final String toString() {
-        StringBuilder sb2 = new StringBuilder("OverscrollConfiguration(glowColor=");
-        c0.o(this.f22066a, ", drawPadding=", sb2);
-        sb2.append(this.f22067b);
-        sb2.append(')');
-        return sb2.toString();
+        C1264i c1264i2 = (C1264i) objM;
+        c0495q.p(false);
+        return c1264i2;
     }
 }

@@ -15,16 +15,16 @@ import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicLong;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ThreadUtils {
     private static final String TAG = "SA.ThreadUtils";
     private static final Map<Integer, Map<Integer, ExecutorService>> TYPE_PRIORITY_POOLS = new HashMap();
     private static final byte TYPE_SINGLE = -1;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class LinkedBlockingQueueUtil extends LinkedBlockingQueue<Runnable> {
         private int mCapacity;
         private volatile ThreadPoolExecutorUtil mPool;
@@ -48,26 +48,26 @@ public class ThreadUtils {
             }
         }
 
-        public LinkedBlockingQueueUtil(int i10) {
-            this.mCapacity = i10;
+        public LinkedBlockingQueueUtil(int i7) {
+            this.mCapacity = i7;
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class ThreadPoolExecutorUtil extends ThreadPoolExecutor implements AutoCloseable {
         private final AtomicInteger mSubmittedCount;
         private LinkedBlockingQueueUtil mWorkQueue;
 
-        public ThreadPoolExecutorUtil(int i10, int i11, long j, TimeUnit timeUnit, LinkedBlockingQueueUtil linkedBlockingQueueUtil, ThreadFactory threadFactory) {
-            super(i10, i11, j, timeUnit, linkedBlockingQueueUtil, threadFactory);
+        public ThreadPoolExecutorUtil(int i7, int i10, long j, TimeUnit timeUnit, LinkedBlockingQueueUtil linkedBlockingQueueUtil, ThreadFactory threadFactory) {
+            super(i7, i10, j, timeUnit, linkedBlockingQueueUtil, threadFactory);
             this.mSubmittedCount = new AtomicInteger();
             linkedBlockingQueueUtil.mPool = this;
             this.mWorkQueue = linkedBlockingQueueUtil;
         }
 
         /* JADX INFO: Access modifiers changed from: private */
-        public static ExecutorService createPool(int i10, int i11) {
-            return i10 != -1 ? new ThreadPoolExecutorUtil(i10, i10, 0L, TimeUnit.MILLISECONDS, new LinkedBlockingQueueUtil(), new UtilsThreadFactory(AbstractC2594p.c(i10, "fixed(", ")"), i11)) : new ThreadPoolExecutorUtil(1, 1, 0L, TimeUnit.MILLISECONDS, new LinkedBlockingQueueUtil(), new UtilsThreadFactory("single", i11));
+        public static ExecutorService createPool(int i7, int i10) {
+            return i7 != -1 ? new ThreadPoolExecutorUtil(i7, i7, 0L, TimeUnit.MILLISECONDS, new LinkedBlockingQueueUtil(), new UtilsThreadFactory(AbstractC2552p.c(i7, "fixed(", ")"), i10)) : new ThreadPoolExecutorUtil(1, 1, 0L, TimeUnit.MILLISECONDS, new LinkedBlockingQueueUtil(), new UtilsThreadFactory("single", i10));
         }
 
         private int getSubmittedCount() {
@@ -120,15 +120,15 @@ public class ThreadUtils {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static final class UtilsThreadFactory extends AtomicLong implements ThreadFactory {
         private static final AtomicInteger POOL_NUMBER = new AtomicInteger(1);
         private final boolean isDaemon;
         private final String namePrefix;
         private final int priority;
 
-        public UtilsThreadFactory(String str, int i10) {
-            this(str, i10, false);
+        public UtilsThreadFactory(String str, int i7) {
+            this(str, i7, false);
         }
 
         @Override // java.util.concurrent.ThreadFactory
@@ -148,40 +148,40 @@ public class ThreadUtils {
             return thread;
         }
 
-        public UtilsThreadFactory(String str, int i10, boolean z) {
+        public UtilsThreadFactory(String str, int i7, boolean z) {
             StringBuilder sbP = b.p(str, "-pool-");
             sbP.append(POOL_NUMBER.getAndIncrement());
             sbP.append("-thread-");
             this.namePrefix = sbP.toString();
-            this.priority = i10;
+            this.priority = i7;
             this.isDaemon = z;
         }
     }
 
-    private static ExecutorService getPoolByTypeAndPriority(int i10) {
-        return getPoolByTypeAndPriority(i10, 5);
+    private static ExecutorService getPoolByTypeAndPriority(int i7) {
+        return getPoolByTypeAndPriority(i7, 5);
     }
 
     public static ExecutorService getSinglePool() {
         return getPoolByTypeAndPriority(-1);
     }
 
-    private static ExecutorService getPoolByTypeAndPriority(int i10, int i11) {
+    private static ExecutorService getPoolByTypeAndPriority(int i7, int i10) {
         ExecutorService executorServiceCreatePool;
         Map<Integer, Map<Integer, ExecutorService>> map = TYPE_PRIORITY_POOLS;
         synchronized (map) {
             try {
-                Map<Integer, ExecutorService> map2 = map.get(Integer.valueOf(i10));
+                Map<Integer, ExecutorService> map2 = map.get(Integer.valueOf(i7));
                 if (map2 == null) {
                     ConcurrentHashMap concurrentHashMap = new ConcurrentHashMap();
-                    executorServiceCreatePool = ThreadPoolExecutorUtil.createPool(i10, i11);
-                    concurrentHashMap.put(Integer.valueOf(i11), executorServiceCreatePool);
-                    map.put(Integer.valueOf(i10), concurrentHashMap);
+                    executorServiceCreatePool = ThreadPoolExecutorUtil.createPool(i7, i10);
+                    concurrentHashMap.put(Integer.valueOf(i10), executorServiceCreatePool);
+                    map.put(Integer.valueOf(i7), concurrentHashMap);
                 } else {
-                    executorServiceCreatePool = map2.get(Integer.valueOf(i11));
+                    executorServiceCreatePool = map2.get(Integer.valueOf(i10));
                     if (executorServiceCreatePool == null) {
-                        executorServiceCreatePool = ThreadPoolExecutorUtil.createPool(i10, i11);
-                        map2.put(Integer.valueOf(i11), executorServiceCreatePool);
+                        executorServiceCreatePool = ThreadPoolExecutorUtil.createPool(i7, i10);
+                        map2.put(Integer.valueOf(i10), executorServiceCreatePool);
                     }
                 }
             } catch (Throwable th) {
@@ -191,7 +191,7 @@ public class ThreadUtils {
         return executorServiceCreatePool;
     }
 
-    public static ExecutorService getSinglePool(int i10) {
-        return getPoolByTypeAndPriority(-1, i10);
+    public static ExecutorService getSinglePool(int i7) {
+        return getPoolByTypeAndPriority(-1, i7);
     }
 }

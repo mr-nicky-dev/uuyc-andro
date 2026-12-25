@@ -5,12 +5,12 @@ import android.content.SharedPreferences;
 import com.xiaomi.mipush.sdk.Constants;
 import java.util.concurrent.ConcurrentHashMap;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class by implements ar {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static volatile by f32185a;
+    private static volatile by f31405a;
 
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private long f968a;
@@ -27,30 +27,30 @@ public final class by implements ar {
     /* JADX INFO: renamed from: a, reason: collision with other field name */
     private ConcurrentHashMap<String, a> f971a = new ConcurrentHashMap<>();
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static abstract class a implements Runnable {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        long f32186a;
+        long f31406a;
 
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         String f973a;
 
         public a(String str, long j) {
             this.f973a = str;
-            this.f32186a = j;
+            this.f31406a = j;
         }
 
         public abstract void a(by byVar);
 
         @Override // java.lang.Runnable
         public void run() {
-            if (by.f32185a != null) {
-                Context context = by.f32185a.f969a;
+            if (by.f31405a != null) {
+                Context context = by.f31405a.f969a;
                 if (com.xiaomi.push.bf.c(context)) {
-                    if (System.currentTimeMillis() - by.f32185a.f970a.getLong(":ts-" + this.f973a, 0L) > this.f32186a || com.xiaomi.push.ad.a(context)) {
-                        com.xiaomi.push.p.a(by.f32185a.f970a.edit().putLong(":ts-" + this.f973a, System.currentTimeMillis()));
-                        a(by.f32185a);
+                    if (System.currentTimeMillis() - by.f31405a.f970a.getLong(":ts-" + this.f973a, 0L) > this.f31406a || com.xiaomi.push.ad.a(context)) {
+                        com.xiaomi.push.p.a(by.f31405a.f970a.edit().putLong(":ts-" + this.f973a, System.currentTimeMillis()));
+                        a(by.f31405a);
                     }
                 }
             }
@@ -63,28 +63,28 @@ public final class by implements ar {
     }
 
     public static by a(Context context) {
-        if (f32185a == null) {
+        if (f31405a == null) {
             synchronized (by.class) {
                 try {
-                    if (f32185a == null) {
-                        f32185a = new by(context);
+                    if (f31405a == null) {
+                        f31405a = new by(context);
                     }
                 } catch (Throwable th) {
                     throw th;
                 }
             }
         }
-        return f32185a;
+        return f31405a;
     }
 
     @Override // com.xiaomi.push.service.ar
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public void mo842a() {
+    public void mo841a() {
         if (this.f972a) {
             return;
         }
         long jCurrentTimeMillis = System.currentTimeMillis();
-        if (jCurrentTimeMillis - this.f968a < com.heytap.mcssdk.constant.a.f25239e) {
+        if (jCurrentTimeMillis - this.f968a < com.heytap.mcssdk.constant.a.f24472e) {
             return;
         }
         this.f968a = jCurrentTimeMillis;
@@ -97,7 +97,7 @@ public final class by implements ar {
     }
 
     public void a(String str, String str2, String str3) {
-        com.xiaomi.push.p.a(f32185a.f970a.edit().putString(str + Constants.COLON_SEPARATOR + str2, str3));
+        com.xiaomi.push.p.a(f31405a.f970a.edit().putString(str + Constants.COLON_SEPARATOR + str2, str3));
     }
 
     public void a(a aVar) {

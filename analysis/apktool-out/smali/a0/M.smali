@@ -1,12 +1,12 @@
 .class public final La0/M;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public final a:Ljava/util/concurrent/atomic/AtomicReference;
 
-.field public final b:Lof/c;
+.field public final b:Lqf/c;
 
 
 # direct methods
@@ -35,23 +35,23 @@
 
     .line 11
     .line 12
-    new-instance v0, Lof/c;
+    new-instance v0, Lqf/c;
 
     .line 13
     .line 14
-    invoke-direct {v0}, Lof/c;-><init>()V
+    invoke-direct {v0}, Lqf/c;-><init>()V
 
     .line 15
     .line 16
     .line 17
-    iput-object v0, p0, La0/M;->b:Lof/c;
+    iput-object v0, p0, La0/M;->b:Lqf/c;
 
     .line 18
     .line 19
     return-void
 .end method
 
-.method public static a(La0/M;LNe/d;LCe/d;)Ljava/lang/Object;
+.method public static a(La0/M;LPe/d;LEe/e;)Ljava/lang/Object;
     .locals 2
 
     .line 1
@@ -64,19 +64,19 @@
     .line 4
     .line 5
     .line 6
-    new-instance v0, LFb/i;
+    new-instance v0, LHb/h;
 
     .line 7
     .line 8
     const/4 v1, 0x0
 
     .line 9
-    invoke-direct {v0, p0, p1, v1}, LFb/i;-><init>(La0/M;LNe/d;LCe/d;)V
+    invoke-direct {v0, p0, p1, v1}, LHb/h;-><init>(La0/M;LPe/d;LEe/e;)V
 
     .line 10
     .line 11
     .line 12
-    invoke-static {v0, p2}, Lef/D;->o(LNe/f;LCe/d;)Ljava/lang/Object;
+    invoke-static {v0, p2}, Lgf/D;->o(LPe/f;LEe/e;)Ljava/lang/Object;
 
     .line 13
     .line 14

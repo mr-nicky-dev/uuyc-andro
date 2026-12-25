@@ -13,11 +13,11 @@ import com.google.android.material.appbar.AppBarLayout;
 import com.google.android.material.bottomsheet.BottomSheetBehavior;
 import com.google.android.material.button.MaterialButton;
 import java.util.ArrayList;
-import p105h2.a;
-import p105h2.b;
-import p109h8.e;
+import p108h2.a;
+import p108h2.b;
+import p112h8.e;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class ExtendedFloatingActionButton extends MaterialButton implements a {
     static {
@@ -27,14 +27,14 @@ public class ExtendedFloatingActionButton extends MaterialButton implements a {
         new D6.a(Float.class, "paddingEnd", 3);
     }
 
-    public static void e(ExtendedFloatingActionButton extendedFloatingActionButton, int i10) {
-        if (i10 != 0 && i10 != 1 && i10 != 2 && i10 != 3) {
-            throw new IllegalStateException(e.i(i10, "Unknown strategy type: "));
+    public static void e(ExtendedFloatingActionButton extendedFloatingActionButton, int i7) {
+        if (i7 != 0 && i7 != 1 && i7 != 2 && i7 != 3) {
+            throw new IllegalStateException(e.i(i7, "Unknown strategy type: "));
         }
         throw null;
     }
 
-    @Override // p105h2.a
+    @Override // p108h2.a
     public b getBehavior() {
         return null;
     }
@@ -47,28 +47,28 @@ public class ExtendedFloatingActionButton extends MaterialButton implements a {
         return 0;
     }
 
-    public p166l6.b getExtendMotionSpec() {
+    public p165l6.b getExtendMotionSpec() {
         throw null;
     }
 
-    public p166l6.b getHideMotionSpec() {
+    public p165l6.b getHideMotionSpec() {
         throw null;
     }
 
-    public p166l6.b getShowMotionSpec() {
+    public p165l6.b getShowMotionSpec() {
         throw null;
     }
 
-    public p166l6.b getShrinkMotionSpec() {
+    public p165l6.b getShrinkMotionSpec() {
         throw null;
     }
 
-    public void setExtendMotionSpec(p166l6.b bVar) {
+    public void setExtendMotionSpec(p165l6.b bVar) {
         throw null;
     }
 
-    public void setExtendMotionSpecResource(int i10) {
-        setExtendMotionSpec(p166l6.b.a(getContext(), i10));
+    public void setExtendMotionSpecResource(int i7) {
+        setExtendMotionSpec(p165l6.b.a(getContext(), i7));
     }
 
     public void setExtended(boolean z) {
@@ -77,108 +77,108 @@ public class ExtendedFloatingActionButton extends MaterialButton implements a {
         }
     }
 
-    public void setHideMotionSpec(p166l6.b bVar) {
+    public void setHideMotionSpec(p165l6.b bVar) {
         throw null;
     }
 
-    public void setHideMotionSpecResource(int i10) {
-        setHideMotionSpec(p166l6.b.a(getContext(), i10));
+    public void setHideMotionSpecResource(int i7) {
+        setHideMotionSpec(p165l6.b.a(getContext(), i7));
     }
 
-    public void setShowMotionSpec(p166l6.b bVar) {
+    public void setShowMotionSpec(p165l6.b bVar) {
         throw null;
     }
 
-    public void setShowMotionSpecResource(int i10) {
-        setShowMotionSpec(p166l6.b.a(getContext(), i10));
+    public void setShowMotionSpecResource(int i7) {
+        setShowMotionSpec(p165l6.b.a(getContext(), i7));
     }
 
-    public void setShrinkMotionSpec(p166l6.b bVar) {
+    public void setShrinkMotionSpec(p165l6.b bVar) {
         throw null;
     }
 
-    public void setShrinkMotionSpecResource(int i10) {
-        setShrinkMotionSpec(p166l6.b.a(getContext(), i10));
+    public void setShrinkMotionSpecResource(int i7) {
+        setShrinkMotionSpec(p165l6.b.a(getContext(), i7));
     }
 
     @Override // android.widget.TextView
-    public void setTextColor(int i10) {
-        super.setTextColor(i10);
+    public void setTextColor(int i7) {
+        super.setTextColor(i7);
         getTextColors();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class ExtendedFloatingActionButtonBehavior<T extends ExtendedFloatingActionButton> extends b {
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public Rect f23791a;
+        public Rect f23022a;
 
         /* JADX INFO: renamed from: b, reason: collision with root package name */
-        public final boolean f23792b;
+        public final boolean f23023b;
 
         /* JADX INFO: renamed from: c, reason: collision with root package name */
-        public final boolean f23793c;
+        public final boolean f23024c;
 
         public ExtendedFloatingActionButtonBehavior() {
-            this.f23792b = false;
-            this.f23793c = true;
+            this.f23023b = false;
+            this.f23024c = true;
         }
 
-        @Override // p105h2.b
+        @Override // p108h2.b
         public final /* bridge */ /* synthetic */ boolean e(View view) {
             return false;
         }
 
-        @Override // p105h2.b
-        public final void g(p105h2.e eVar) {
-            if (eVar.f36824h == 0) {
-                eVar.f36824h = 80;
+        @Override // p108h2.b
+        public final void g(p108h2.e eVar) {
+            if (eVar.f36922h == 0) {
+                eVar.f36922h = 80;
             }
         }
 
-        @Override // p105h2.b
+        @Override // p108h2.b
         public final boolean h(CoordinatorLayout coordinatorLayout, View view, View view2) {
             ExtendedFloatingActionButton extendedFloatingActionButton = (ExtendedFloatingActionButton) view;
             if (view2 instanceof AppBarLayout) {
                 w(coordinatorLayout, (AppBarLayout) view2, extendedFloatingActionButton);
             } else {
                 ViewGroup.LayoutParams layoutParams = view2.getLayoutParams();
-                if (layoutParams instanceof p105h2.e ? ((p105h2.e) layoutParams).f36817a instanceof BottomSheetBehavior : false) {
+                if (layoutParams instanceof p108h2.e ? ((p108h2.e) layoutParams).f36915a instanceof BottomSheetBehavior : false) {
                     x(view2, extendedFloatingActionButton);
                 }
             }
             return false;
         }
 
-        @Override // p105h2.b
-        public final boolean l(CoordinatorLayout coordinatorLayout, View view, int i10) {
+        @Override // p108h2.b
+        public final boolean l(CoordinatorLayout coordinatorLayout, View view, int i7) {
             ExtendedFloatingActionButton extendedFloatingActionButton = (ExtendedFloatingActionButton) view;
             ArrayList arrayListJ = coordinatorLayout.j(extendedFloatingActionButton);
             int size = arrayListJ.size();
-            for (int i11 = 0; i11 < size; i11++) {
-                View view2 = (View) arrayListJ.get(i11);
+            for (int i10 = 0; i10 < size; i10++) {
+                View view2 = (View) arrayListJ.get(i10);
                 if (view2 instanceof AppBarLayout) {
                     w(coordinatorLayout, (AppBarLayout) view2, extendedFloatingActionButton);
                 } else {
                     ViewGroup.LayoutParams layoutParams = view2.getLayoutParams();
-                    if (layoutParams instanceof p105h2.e ? ((p105h2.e) layoutParams).f36817a instanceof BottomSheetBehavior : false) {
+                    if (layoutParams instanceof p108h2.e ? ((p108h2.e) layoutParams).f36915a instanceof BottomSheetBehavior : false) {
                         x(view2, extendedFloatingActionButton);
                     }
                 }
             }
-            coordinatorLayout.q(extendedFloatingActionButton, i10);
+            coordinatorLayout.q(extendedFloatingActionButton, i7);
             return true;
         }
 
         public final void w(CoordinatorLayout coordinatorLayout, AppBarLayout appBarLayout, ExtendedFloatingActionButton extendedFloatingActionButton) {
-            p105h2.e eVar = (p105h2.e) extendedFloatingActionButton.getLayoutParams();
-            boolean z = this.f23792b;
-            boolean z2 = this.f23793c;
-            if ((z || z2) && eVar.f36822f == appBarLayout.getId()) {
-                if (this.f23791a == null) {
-                    this.f23791a = new Rect();
+            p108h2.e eVar = (p108h2.e) extendedFloatingActionButton.getLayoutParams();
+            boolean z = this.f23023b;
+            boolean z2 = this.f23024c;
+            if ((z || z2) && eVar.f36920f == appBarLayout.getId()) {
+                if (this.f23022a == null) {
+                    this.f23022a = new Rect();
                 }
-                Rect rect = this.f23791a;
+                Rect rect = this.f23022a;
                 c.a(coordinatorLayout, appBarLayout, rect);
                 if (rect.bottom <= appBarLayout.getMinimumHeightForVisibleOverlappingContent()) {
                     ExtendedFloatingActionButton.e(extendedFloatingActionButton, z2 ? 2 : 1);
@@ -190,11 +190,11 @@ public class ExtendedFloatingActionButton extends MaterialButton implements a {
         }
 
         public final void x(View view, ExtendedFloatingActionButton extendedFloatingActionButton) {
-            p105h2.e eVar = (p105h2.e) extendedFloatingActionButton.getLayoutParams();
-            boolean z = this.f23792b;
-            boolean z2 = this.f23793c;
-            if ((z || z2) && eVar.f36822f == view.getId()) {
-                if (view.getTop() < (extendedFloatingActionButton.getHeight() / 2) + ((ViewGroup.MarginLayoutParams) ((p105h2.e) extendedFloatingActionButton.getLayoutParams())).topMargin) {
+            p108h2.e eVar = (p108h2.e) extendedFloatingActionButton.getLayoutParams();
+            boolean z = this.f23023b;
+            boolean z2 = this.f23024c;
+            if ((z || z2) && eVar.f36920f == view.getId()) {
+                if (view.getTop() < (extendedFloatingActionButton.getHeight() / 2) + ((ViewGroup.MarginLayoutParams) ((p108h2.e) extendedFloatingActionButton.getLayoutParams())).topMargin) {
                     ExtendedFloatingActionButton.e(extendedFloatingActionButton, z2 ? 2 : 1);
                     throw null;
                 }
@@ -204,9 +204,9 @@ public class ExtendedFloatingActionButton extends MaterialButton implements a {
         }
 
         public ExtendedFloatingActionButtonBehavior(Context context, AttributeSet attributeSet) {
-            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p150k6.a.f40083i);
-            this.f23792b = typedArrayObtainStyledAttributes.getBoolean(0, false);
-            this.f23793c = typedArrayObtainStyledAttributes.getBoolean(1, true);
+            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, p149k6.a.f40200i);
+            this.f23023b = typedArrayObtainStyledAttributes.getBoolean(0, false);
+            this.f23024c = typedArrayObtainStyledAttributes.getBoolean(1, true);
             typedArrayObtainStyledAttributes.recycle();
         }
     }

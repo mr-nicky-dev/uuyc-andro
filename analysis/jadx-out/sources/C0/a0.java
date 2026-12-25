@@ -1,83 +1,45 @@
 package C0;
 
-import B1.AbstractC0149s;
-import F0.L0;
+import A0.AbstractC0055b;
+import android.view.textclassifier.TextClassification;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class a0 implements p249r0.X {
+public final class a0 {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final /* synthetic */ g0 f3183a;
+    public final CharSequence f2900a;
 
-    public a0(g0 g0Var) {
-        this.f3183a = g0Var;
+    /* JADX INFO: renamed from: b, reason: collision with root package name */
+    public final long f2901b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final TextClassification f2902c;
+
+    public a0(CharSequence charSequence, long j, TextClassification textClassification) {
+        this.f2900a = charSequence;
+        this.f2901b = j;
+        this.f2902c = textClassification;
     }
 
-    @Override // p249r0.X
-    public final void a(long j) {
-        p249r0.j0 j0VarD;
-        g0 g0Var = this.f3183a;
-        long jA = N.a(g0Var.m(true));
-        p249r0.P p10 = g0Var.f3235d;
-        if (p10 == null || (j0VarD = p10.d()) == null) {
-            return;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        long jE = j0VarD.e(jA);
-        g0Var.f3243n = jE;
-        ((L0) g0Var.f3247r).setValue(new Y0.b(jE));
-        g0Var.f3245p = 0L;
-        ((L0) g0Var.f3246q).setValue(p249r0.D.f43929a);
-        g0Var.u(false);
-    }
-
-    @Override // p249r0.X
-    public final void b() {
-        g0 g0Var = this.f3183a;
-        g0.d(g0Var, null);
-        g0.c(g0Var, null);
-    }
-
-    @Override // p249r0.X
-    public final void c() {
-        g0 g0Var = this.f3183a;
-        g0.d(g0Var, null);
-        g0.c(g0Var, null);
-    }
-
-    @Override // p249r0.X
-    public final void e(long j) {
-        p249r0.j0 j0VarD;
-        p091g1.a aVar;
-        g0 g0Var = this.f3183a;
-        g0Var.f3245p = Y0.b.h(g0Var.f3245p, j);
-        p249r0.P p10 = g0Var.f3235d;
-        if (p10 == null || (j0VarD = p10.d()) == null) {
-            return;
+        if (!(obj instanceof a0)) {
+            return false;
         }
-        ((L0) g0Var.f3247r).setValue(new Y0.b(Y0.b.h(g0Var.f3243n, g0Var.f3245p)));
-        p004a3.E e5 = g0Var.f3233b;
-        Y0.b bVarK = g0Var.k();
-        Oe.k.b(bVarK);
-        int iB = j0VarD.b(bVarK.f15891a, true);
-        e5.c(iB);
-        long jB = AbstractC0149s.b(iB, iB);
-        if (B1.Z.b(jB, g0Var.o().f6264b)) {
-            return;
-        }
-        p249r0.P p11 = g0Var.f3235d;
-        if ((p11 == null || ((Boolean) ((L0) p11.f44018q).getValue()).booleanValue()) && (aVar = g0Var.j) != null) {
-            aVar.a(9);
-        }
-        g0Var.f3234c.e(g0.g(g0Var.o().f6263a, jB));
-        g0Var.f3251v = new B1.Z(jB);
+        a0 a0Var = (a0) obj;
+        return Qe.k.a(this.f2900a, a0Var.f2900a) && B1.Y.b(this.f2901b, a0Var.f2901b) && Qe.k.a(this.f2902c, a0Var.f2902c);
     }
 
-    @Override // p249r0.X
-    public final void d() {
+    public final int hashCode() {
+        int iHashCode = this.f2900a.hashCode() * 31;
+        int i7 = B1.Y.f2158c;
+        return this.f2902c.hashCode() + AbstractC0055b.c(iHashCode, 31, this.f2901b);
     }
 
-    @Override // p249r0.X
-    public final void onCancel() {
+    public final String toString() {
+        return "TextClassificationResult(text=" + ((Object) this.f2900a) + ", selection=" + ((Object) B1.Y.h(this.f2901b)) + ", textClassification=" + this.f2902c + ')';
     }
 }

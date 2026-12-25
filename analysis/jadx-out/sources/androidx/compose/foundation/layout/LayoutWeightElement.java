@@ -1,29 +1,29 @@
 package androidx.compose.foundation.layout;
 
 import S0.o;
-import p117i0.H;
-import p236q1.AbstractC2278a0;
+import p120i0.H;
+import p234q1.AbstractC2287a0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public final class LayoutWeightElement extends AbstractC2278a0 {
+public final class LayoutWeightElement extends AbstractC2287a0 {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final float f18283b;
+    public final float f18822b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final boolean f18284c;
+    public final boolean f18823c;
 
     public LayoutWeightElement(float f10, boolean z) {
-        this.f18283b = f10;
-        this.f18284c = z;
+        this.f18822b = f10;
+        this.f18823c = z;
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final o create() {
         H h5 = new H();
-        h5.f37257o = this.f18283b;
-        h5.f37258p = this.f18284c;
+        h5.f37538o = this.f18822b;
+        h5.f37539p = this.f18823c;
         return h5;
     }
 
@@ -32,17 +32,17 @@ public final class LayoutWeightElement extends AbstractC2278a0 {
             return true;
         }
         LayoutWeightElement layoutWeightElement = obj instanceof LayoutWeightElement ? (LayoutWeightElement) obj : null;
-        return layoutWeightElement != null && this.f18283b == layoutWeightElement.f18283b && this.f18284c == layoutWeightElement.f18284c;
+        return layoutWeightElement != null && this.f18822b == layoutWeightElement.f18822b && this.f18823c == layoutWeightElement.f18823c;
     }
 
     public final int hashCode() {
-        return Boolean.hashCode(this.f18284c) + (Float.hashCode(this.f18283b) * 31);
+        return Boolean.hashCode(this.f18823c) + (Float.hashCode(this.f18822b) * 31);
     }
 
-    @Override // p236q1.AbstractC2278a0
+    @Override // p234q1.AbstractC2287a0
     public final void update(o oVar) {
         H h5 = (H) oVar;
-        h5.f37257o = this.f18283b;
-        h5.f37258p = this.f18284c;
+        h5.f37538o = this.f18822b;
+        h5.f37539p = this.f18823c;
     }
 }

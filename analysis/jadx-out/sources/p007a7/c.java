@@ -7,31 +7,31 @@ import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class c {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final p179m5.c f17245a;
+    public static final O4.c f17740a;
 
     static {
-        p179m5.c aVar;
+        O4.c aVar;
         try {
             aVar = new b();
         } catch (NoSuchMethodException unused) {
             aVar = new a();
         }
-        f17245a = aVar;
+        f17740a = aVar;
     }
 
     public static void a(AccessibleObject accessibleObject, StringBuilder sb2) {
         sb2.append('(');
         Class<?>[] parameterTypes = accessibleObject instanceof Method ? ((Method) accessibleObject).getParameterTypes() : ((Constructor) accessibleObject).getParameterTypes();
-        for (int i10 = 0; i10 < parameterTypes.length; i10++) {
-            if (i10 > 0) {
+        for (int i7 = 0; i7 < parameterTypes.length; i7++) {
+            if (i7 > 0) {
                 sb2.append(", ");
             }
-            sb2.append(parameterTypes[i10].getSimpleName());
+            sb2.append(parameterTypes[i7].getSimpleName());
         }
         sb2.append(')');
     }

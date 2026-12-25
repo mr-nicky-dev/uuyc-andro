@@ -6,7 +6,7 @@ import java.util.Arrays;
 import java.util.List;
 import javax.annotation.Nullable;
 import javax.net.ssl.SSLSocket;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
 /* JADX INFO: loaded from: classes.dex */
 public final class ConnectionSpec {
@@ -67,8 +67,8 @@ public final class ConnectionSpec {
                 throw new IllegalStateException("no cipher suites for cleartext connections");
             }
             String[] strArr = new String[cipherSuiteArr.length];
-            for (int i10 = 0; i10 < cipherSuiteArr.length; i10++) {
-                strArr[i10] = cipherSuiteArr[i10].javaName;
+            for (int i7 = 0; i7 < cipherSuiteArr.length; i7++) {
+                strArr[i7] = cipherSuiteArr[i7].javaName;
             }
             return cipherSuites(strArr);
         }
@@ -86,8 +86,8 @@ public final class ConnectionSpec {
                 throw new IllegalStateException("no TLS versions for cleartext connections");
             }
             String[] strArr = new String[tlsVersionArr.length];
-            for (int i10 = 0; i10 < tlsVersionArr.length; i10++) {
-                strArr[i10] = tlsVersionArr[i10].javaName;
+            for (int i7 = 0; i7 < tlsVersionArr.length; i7++) {
+                strArr[i7] = tlsVersionArr[i7].javaName;
             }
             return tlsVersions(strArr);
         }
@@ -239,7 +239,7 @@ public final class ConnectionSpec {
 
     public String toString() {
         if (this.tls) {
-            return b.k(AbstractC2594p.i("ConnectionSpec(cipherSuites=", this.cipherSuites != null ? cipherSuites().toString() : "[all enabled]", ", tlsVersions=", this.tlsVersions != null ? tlsVersions().toString() : "[all enabled]", ", supportsTlsExtensions="), this.supportsTlsExtensions, ")");
+            return b.k(AbstractC2552p.i("ConnectionSpec(cipherSuites=", this.cipherSuites != null ? cipherSuites().toString() : "[all enabled]", ", tlsVersions=", this.tlsVersions != null ? tlsVersions().toString() : "[all enabled]", ", supportsTlsExtensions="), this.supportsTlsExtensions, ")");
         }
         return "ConnectionSpec()";
     }

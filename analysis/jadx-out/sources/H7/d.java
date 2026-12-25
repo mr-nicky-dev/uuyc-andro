@@ -1,65 +1,49 @@
 package H7;
 
-import B.C0110d;
+import B.C0079d;
 import android.text.TextUtils;
 import com.xiaomi.mipush.sdk.Constants;
 import java.net.InetAddress;
 import java.net.UnknownHostException;
 import java.util.ArrayList;
-import java.util.Iterator;
-import p271sf.f;
-import p271sf.k;
-import p271sf.n;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class d {
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public static d f7085b;
+    public static d f7559b;
+
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public static d f7560c;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public ArrayList f7086a = new ArrayList();
+    public ArrayList f7561a = new ArrayList();
 
-    public static d b() {
-        if (f7085b == null) {
-            f7085b = new d();
+    public static d a() {
+        if (f7559b == null) {
+            f7559b = new d();
         }
-        return f7085b;
+        return f7559b;
     }
 
-    public void a(k kVar) {
-        ArrayList arrayList = this.f7086a;
-        if (kVar instanceof n) {
-            arrayList.add(kVar);
-        } else {
-            if (!(kVar instanceof f)) {
-                throw new K4.a();
-            }
-            Iterator it = ((f) kVar).f46110a.iterator();
-            while (it.hasNext()) {
-                arrayList.add((n) it.next());
-            }
-        }
-    }
-
-    public void c(String str) {
+    public void b(String str) {
         if (str.isEmpty()) {
             U7.b.t("DnsCore [init] param error");
             return;
         }
         ArrayList arrayList = new ArrayList();
-        this.f7086a = arrayList;
+        this.f7561a = arrayList;
         arrayList.add(str);
-        U7.b.l("DnsCore [start] mDomainList=" + this.f7086a.toString());
+        U7.b.l("DnsCore [start] mDomainList=" + this.f7561a.toString());
     }
 
-    public ArrayList d() {
+    public ArrayList c() {
         String[] strArrSplit;
         String[] strArrSplit2;
         String[] strArrSplit3;
         ArrayList arrayList = new ArrayList();
-        for (String str : this.f7086a) {
+        for (String str : this.f7561a) {
             U7.b.l("DnsCore [start] url=" + str);
             ArrayList arrayList2 = new ArrayList();
             String str2 = "";
@@ -86,13 +70,13 @@ public final class d {
                 U7.b.l("DnsCore [start] domain=" + strH + ", port=" + str2);
                 long jCurrentTimeMillis = System.currentTimeMillis();
                 InetAddress[] allByName = InetAddress.getAllByName(strH);
-                C0110d.L().f(System.currentTimeMillis() - jCurrentTimeMillis, strH);
+                C0079d.L().d(System.currentTimeMillis() - jCurrentTimeMillis, strH);
                 U7.b.l("DnsCore [start] returnStr.length=" + allByName.length);
                 for (InetAddress inetAddress : allByName) {
                     String hostAddress = inetAddress.getHostAddress();
                     U7.b.l("DnsCore [start] dns ip=" + hostAddress);
                     arrayList2.add(hostAddress);
-                    C0110d.L().g(strH, hostAddress);
+                    C0079d.L().e(strH, hostAddress);
                 }
             } catch (UnknownHostException e5) {
                 U7.b.l("DnsCore [start] UnknownHostException=" + e5);
@@ -100,9 +84,9 @@ public final class d {
                 U7.b.l("DnsCore [start] Exception=" + e8);
             }
             e eVar = new e();
-            eVar.f7087a = strH;
-            eVar.f7088b = arrayList2;
-            eVar.f7089c = str2;
+            eVar.f7562a = strH;
+            eVar.f7563b = arrayList2;
+            eVar.f7564c = str2;
             arrayList.add(eVar);
         }
         return arrayList;

@@ -1,15 +1,15 @@
 package S0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public interface n extends p {
     @Override // S0.p
-    default boolean a(Ne.d dVar) {
-        return ((Boolean) dVar.e(this)).booleanValue();
+    default Object b(Pe.f fVar, Object obj) {
+        return fVar.invoke(obj, this);
     }
 
     @Override // S0.p
-    default Object c(Ne.f fVar, Object obj) {
-        return fVar.invoke(obj, this);
+    default boolean c(Pe.d dVar) {
+        return ((Boolean) dVar.f(this)).booleanValue();
     }
 }

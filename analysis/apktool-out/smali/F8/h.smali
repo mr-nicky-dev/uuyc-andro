@@ -1,16 +1,16 @@
 .class public final LF8/h;
 .super Lcom/netease/nis/quicklogin/listener/QuickLoginTokenListener;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
 .field public final synthetic a:LF8/i;
 
-.field public final synthetic b:Lef/m;
+.field public final synthetic b:Lgf/m;
 
 
 # direct methods
-.method public constructor <init>(LF8/i;Lef/m;)V
+.method public constructor <init>(LF8/i;Lgf/m;)V
     .locals 0
 
     .line 1
@@ -18,7 +18,7 @@
 
     .line 2
     .line 3
-    iput-object p2, p0, LF8/h;->b:Lef/m;
+    iput-object p2, p0, LF8/h;->b:Lgf/m;
 
     .line 4
     .line 5
@@ -44,7 +44,7 @@
 
     .line 4
     .line 5
-    invoke-static {p1}, Lha/t;->c(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1}, Lja/r;->c(Ljava/lang/String;)Ljava/lang/String;
 
     .line 6
     .line 7
@@ -72,7 +72,7 @@
 
     .line 18
     .line 19
-    invoke-static {v0, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 20
     .line 21
@@ -81,12 +81,12 @@
 
     .line 23
     .line 24
-    invoke-static {v1, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 25
     .line 26
     .line 27
-    sget-object v2, Lrb/a;->b:Ljava/lang/String;
+    sget-object v2, Ltb/a;->b:Ljava/lang/String;
 
     .line 28
     .line 29
@@ -141,7 +141,7 @@
     move-result-object p2
 
     .line 56
-    invoke-static {p2}, Lm5/a;->f0(Ljava/lang/CharSequence;)V
+    invoke-static {p2}, Lm5/b;->U(Ljava/lang/CharSequence;)V
 
     .line 57
     .line 58
@@ -158,11 +158,11 @@
     .line 63
     .line 64
     .line 65
-    iget-object p1, p0, LF8/h;->b:Lef/m;
+    iget-object p1, p0, LF8/h;->b:Lgf/m;
 
     .line 66
     .line 67
-    invoke-virtual {p1, p2}, Lef/m;->resumeWith(Ljava/lang/Object;)V
+    invoke-virtual {p1, p2}, Lgf/m;->resumeWith(Ljava/lang/Object;)V
 
     .line 68
     .line 69
@@ -182,7 +182,7 @@
 
     .line 4
     .line 5
-    invoke-static {p1}, Lha/t;->c(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1}, Lja/r;->c(Ljava/lang/String;)Ljava/lang/String;
 
     .line 6
     .line 7
@@ -190,7 +190,7 @@
     move-result-object v1
 
     .line 9
-    invoke-static {p2}, Lha/t;->c(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2}, Lja/r;->c(Ljava/lang/String;)Ljava/lang/String;
 
     .line 10
     .line 11
@@ -218,7 +218,7 @@
 
     .line 22
     .line 23
-    invoke-static {v0, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, v2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 24
     .line 25
@@ -227,12 +227,12 @@
 
     .line 27
     .line 28
-    invoke-static {v1, v2}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v1, v2}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 29
     .line 30
     .line 31
-    sget-object v2, Lrb/a;->b:Ljava/lang/String;
+    sget-object v2, Ltb/a;->b:Ljava/lang/String;
 
     .line 32
     .line 33
@@ -270,11 +270,11 @@
     .line 49
     .line 50
     .line 51
-    iget-object p1, p0, LF8/h;->b:Lef/m;
+    iget-object p1, p0, LF8/h;->b:Lgf/m;
 
     .line 52
     .line 53
-    invoke-virtual {p1, v0}, Lef/m;->resumeWith(Ljava/lang/Object;)V
+    invoke-virtual {p1, v0}, Lgf/m;->resumeWith(Ljava/lang/Object;)V
 
     .line 54
     .line 55

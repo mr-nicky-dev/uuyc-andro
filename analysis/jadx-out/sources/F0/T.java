@@ -5,89 +5,89 @@ import android.view.GestureDetector;
 import android.view.MotionEvent;
 import android.view.ScaleGestureDetector;
 import com.termux.view.TerminalView;
-import io.sentry.EnumC2111q1;
+import io.sentry.EnumC2114q1;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import org.json.JSONObject;
-import p286u.AbstractC2594p;
+import p287u.AbstractC2552p;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class T {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public boolean f5416a;
+    public boolean f6098a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public Object f5417b;
+    public Object f6099b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public Object f5418c;
+    public Object f6100c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    public Object f5419d;
+    public Object f6101d;
 
-    public T(int i10, boolean z) {
-        switch (i10) {
+    public T(int i7, boolean z) {
+        switch (i7) {
             case 4:
-                this.f5417b = null;
-                this.f5418c = EnumC2111q1.AUTO;
-                this.f5416a = false;
-                this.f5419d = "manual";
+                this.f6099b = null;
+                this.f6100c = EnumC2114q1.AUTO;
+                this.f6098a = false;
+                this.f6101d = "manual";
                 break;
             default:
-                this.f5417b = new Object();
-                this.f5418c = new ArrayList();
-                this.f5419d = new ArrayList();
-                this.f5416a = true;
+                this.f6099b = new Object();
+                this.f6100c = new ArrayList();
+                this.f6101d = new ArrayList();
+                this.f6098a = true;
                 break;
         }
     }
 
     public void a(JSONObject jSONObject) {
-        if (this.f5416a) {
+        if (this.f6098a) {
             return;
         }
-        WeakReference weakReference = (WeakReference) this.f5417b;
+        WeakReference weakReference = (WeakReference) this.f6099b;
         com.alipay.sdk.m.y.e eVar = (com.alipay.sdk.m.y.e) (weakReference == null ? null : weakReference.get());
         if (eVar == null) {
             return;
         }
-        this.f5416a = true;
-        String str = (String) this.f5419d;
+        this.f6098a = true;
+        String str = (String) this.f6101d;
         String strReplace = TextUtils.isEmpty(str) ? "" : str.replace("'", "");
         String string = jSONObject.toString();
-        eVar.b(AbstractC2594p.f("javascript:window.AlipayJSBridge.callBackFromNativeFunc('", strReplace, "','", TextUtils.isEmpty(string) ? "" : string.replace("'", ""), "');"));
+        eVar.b(AbstractC2552p.f("javascript:window.AlipayJSBridge.callBackFromNativeFunc('", strReplace, "','", TextUtils.isEmpty(string) ? "" : string.replace("'", ""), "');"));
     }
 
     public void b(boolean z) {
-        p107h4.d dVar = (p107h4.d) this.f5419d;
-        synchronized (dVar.f36857h) {
+        p110h4.f fVar = (p110h4.f) this.f6101d;
+        synchronized (fVar.f36959h) {
             try {
-                if (this.f5416a) {
+                if (this.f6098a) {
                     throw new IllegalStateException("editor is closed");
                 }
-                if (Oe.k.a(((p107h4.a) this.f5417b).f36842g, this)) {
-                    p107h4.d.c(dVar, this, z);
+                if (Qe.k.a(((p110h4.b) this.f6099b).f36942g, this)) {
+                    p110h4.f.c(fVar, this, z);
                 }
-                this.f5416a = true;
+                this.f6098a = true;
             } catch (Throwable th) {
                 throw th;
             }
         }
     }
 
-    public Uf.y c(int i10) {
-        Uf.y yVar;
-        p107h4.d dVar = (p107h4.d) this.f5419d;
-        synchronized (dVar.f36857h) {
-            if (this.f5416a) {
+    public Wf.y c(int i7) {
+        Wf.y yVar;
+        p110h4.f fVar = (p110h4.f) this.f6101d;
+        synchronized (fVar.f36959h) {
+            if (this.f6098a) {
                 throw new IllegalStateException("editor is closed");
             }
-            ((boolean[]) this.f5418c)[i10] = true;
-            Object obj = ((p107h4.a) this.f5417b).f36839d.get(i10);
-            Z4.b.h(dVar.f36864q, (Uf.y) obj);
-            yVar = (Uf.y) obj;
+            ((boolean[]) this.f6100c)[i7] = true;
+            Object obj = ((p110h4.b) this.f6099b).f36939d.get(i7);
+            p179m5.f.u(fVar.f36966q, (Wf.y) obj);
+            yVar = (Wf.y) obj;
         }
         return yVar;
     }
@@ -95,33 +95,33 @@ public class T {
     public int[] d() {
         synchronized (this) {
             try {
-                if (!this.f5416a) {
+                if (!this.f6098a) {
                     return null;
                 }
-                long[] jArr = (long[]) this.f5417b;
+                long[] jArr = (long[]) this.f6099b;
                 int length = jArr.length;
+                int i7 = 0;
                 int i10 = 0;
-                int i11 = 0;
-                while (i10 < length) {
-                    int i12 = i11 + 1;
-                    int i13 = 1;
-                    boolean z = jArr[i10] > 0;
-                    boolean[] zArr = (boolean[]) this.f5418c;
-                    if (z != zArr[i11]) {
-                        int[] iArr = (int[]) this.f5419d;
+                while (i7 < length) {
+                    int i11 = i10 + 1;
+                    int i12 = 1;
+                    boolean z = jArr[i7] > 0;
+                    boolean[] zArr = (boolean[]) this.f6100c;
+                    if (z != zArr[i10]) {
+                        int[] iArr = (int[]) this.f6101d;
                         if (!z) {
-                            i13 = 2;
+                            i12 = 2;
                         }
-                        iArr[i11] = i13;
+                        iArr[i10] = i12;
                     } else {
-                        ((int[]) this.f5419d)[i11] = 0;
+                        ((int[]) this.f6101d)[i10] = 0;
                     }
-                    zArr[i11] = z;
-                    i10++;
-                    i11 = i12;
+                    zArr[i10] = z;
+                    i7++;
+                    i10 = i11;
                 }
-                this.f5416a = false;
-                return (int[]) ((int[]) this.f5419d).clone();
+                this.f6098a = false;
+                return (int[]) ((int[]) this.f6101d).clone();
             } catch (Throwable th) {
                 throw th;
             }
@@ -129,20 +129,20 @@ public class T {
     }
 
     public void e(MotionEvent motionEvent) {
-        ((GestureDetector) this.f5417b).onTouchEvent(motionEvent);
-        ((ScaleGestureDetector) this.f5418c).onTouchEvent(motionEvent);
+        ((GestureDetector) this.f6099b).onTouchEvent(motionEvent);
+        ((ScaleGestureDetector) this.f6100c).onTouchEvent(motionEvent);
         int action = motionEvent.getAction();
         if (action == 0) {
-            this.f5416a = false;
+            this.f6098a = false;
             return;
         }
-        if (action == 1 && !this.f5416a) {
-            p254r8.c cVar = (p254r8.c) this.f5419d;
-            TerminalView terminalView = (TerminalView) cVar.f44609b;
-            terminalView.f30363p = 0.0f;
-            p144je.e eVar = terminalView.f30351b;
-            if (eVar == null || !eVar.m() || motionEvent.isFromSource(8194) || terminalView.f() || cVar.f44608a) {
-                cVar.f44608a = false;
+        if (action == 1 && !this.f6098a) {
+            p253r8.b bVar = (p253r8.b) this.f6101d;
+            TerminalView terminalView = (TerminalView) bVar.f44862b;
+            terminalView.f29580p = 0.0f;
+            p172le.e eVar = terminalView.f29568b;
+            if (eVar == null || !eVar.m() || motionEvent.isFromSource(8194) || terminalView.f() || bVar.f44861a) {
+                bVar.f44861a = false;
             } else {
                 terminalView.h(motionEvent, 0, true);
                 terminalView.h(motionEvent, 0, false);
@@ -150,9 +150,9 @@ public class T {
         }
     }
 
-    public T(p107h4.d dVar, p107h4.a aVar) {
-        this.f5419d = dVar;
-        this.f5417b = aVar;
-        this.f5418c = new boolean[2];
+    public T(p110h4.f fVar, p110h4.b bVar) {
+        this.f6101d = fVar;
+        this.f6099b = bVar;
+        this.f6100c = new boolean[2];
     }
 }

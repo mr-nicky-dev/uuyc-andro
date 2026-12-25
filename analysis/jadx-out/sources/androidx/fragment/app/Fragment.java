@@ -1,7 +1,7 @@
 package androidx.fragment.app;
 
 import A0.AbstractC0055b;
-import Z.AbstractC0978a;
+import Z.AbstractC0945a;
 import android.animation.Animator;
 import android.annotation.SuppressLint;
 import android.app.Activity;
@@ -33,12 +33,12 @@ import androidx.activity.result.IntentSenderRequest;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.app.ActivityCompat;
 import androidx.core.content.ContextCompat;
-import androidx.lifecycle.AbstractC1213p;
-import androidx.lifecycle.C1220x;
-import androidx.lifecycle.EnumC1211n;
-import androidx.lifecycle.EnumC1212o;
-import androidx.lifecycle.InterfaceC1207j;
-import androidx.lifecycle.InterfaceC1218v;
+import androidx.lifecycle.AbstractC1245p;
+import androidx.lifecycle.C1252x;
+import androidx.lifecycle.EnumC1243n;
+import androidx.lifecycle.EnumC1244o;
+import androidx.lifecycle.InterfaceC1239j;
+import androidx.lifecycle.InterfaceC1250v;
 import com.huawei.hms.support.api.entity.core.CommonCode;
 import com.xiaomi.mipush.sdk.Constants;
 import java.io.FileDescriptor;
@@ -53,9 +53,9 @@ import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicReference;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
-public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuListener, InterfaceC1218v, androidx.lifecycle.e0, InterfaceC1207j, p135j3.g {
+public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuListener, InterfaceC1250v, androidx.lifecycle.e0, InterfaceC1239j, p134j3.g {
     static final int ACTIVITY_CREATED = 4;
     static final int ATTACHED = 0;
     static final int AWAITING_ENTER_EFFECTS = 6;
@@ -68,7 +68,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     static final int VIEW_CREATED = 2;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public static final /* synthetic */ int f18935a = 0;
+    public static final /* synthetic */ int f19475a = 0;
     boolean mAdded;
     A mAnimationInfo;
     Bundle mArguments;
@@ -94,8 +94,8 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     boolean mIsCreated;
     private Boolean mIsPrimaryNavigationFragment;
     LayoutInflater mLayoutInflater;
-    C1220x mLifecycleRegistry;
-    EnumC1212o mMaxState;
+    C1252x mLifecycleRegistry;
+    EnumC1244o mMaxState;
     boolean mMenuVisible;
     private final AtomicInteger mNextLocalRequestCode;
     private final ArrayList<B> mOnPreAttachedListeners;
@@ -110,7 +110,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     boolean mRetainInstanceChangedWhileDetached;
     Bundle mSavedFragmentState;
     private final B mSavedStateAttachListener;
-    p135j3.f mSavedStateRegistryController;
+    p134j3.f mSavedStateRegistryController;
     Boolean mSavedUserVisibleHint;
     Bundle mSavedViewRegistryState;
     SparseArray<Parcelable> mSavedViewState;
@@ -134,40 +134,40 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         this.mChildFragmentManager = new f0();
         this.mMenuVisible = true;
         this.mUserVisibleHint = true;
-        this.mPostponedDurationRunnable = new RunnableC1152u(this, 0);
-        this.mMaxState = EnumC1212o.f19937e;
+        this.mPostponedDurationRunnable = new RunnableC1184u(this, 0);
+        this.mMaxState = EnumC1244o.f20487e;
         this.mViewLifecycleOwnerLiveData = new androidx.lifecycle.F();
         this.mNextLocalRequestCode = new AtomicInteger();
         this.mOnPreAttachedListeners = new ArrayList<>();
-        this.mSavedStateAttachListener = new C1153v(this);
+        this.mSavedStateAttachListener = new C1185v(this);
         initLifecycle();
     }
 
     private A ensureAnimationInfo() {
         if (this.mAnimationInfo == null) {
             A a10 = new A();
-            a10.f18882i = null;
+            a10.f19422i = null;
             Object obj = USE_DEFAULT_TRANSITION;
             a10.j = obj;
             a10.k = null;
-            a10.f18883l = obj;
-            a10.f18884m = null;
-            a10.f18885n = obj;
-            a10.f18888q = 1.0f;
-            a10.f18889r = null;
+            a10.f19423l = obj;
+            a10.f19424m = null;
+            a10.f19425n = obj;
+            a10.f19428q = 1.0f;
+            a10.f19429r = null;
             this.mAnimationInfo = a10;
         }
         return this.mAnimationInfo;
     }
 
     private int getMinimumMaxLifecycleState() {
-        EnumC1212o enumC1212o = this.mMaxState;
-        return (enumC1212o == EnumC1212o.f19934b || this.mParentFragment == null) ? enumC1212o.ordinal() : Math.min(enumC1212o.ordinal(), this.mParentFragment.getMinimumMaxLifecycleState());
+        EnumC1244o enumC1244o = this.mMaxState;
+        return (enumC1244o == EnumC1244o.f20484b || this.mParentFragment == null) ? enumC1244o.ordinal() : Math.min(enumC1244o.ordinal(), this.mParentFragment.getMinimumMaxLifecycleState());
     }
 
     private void initLifecycle() {
-        this.mLifecycleRegistry = new C1220x(this);
-        this.mSavedStateRegistryController = new p135j3.f(new p164l3.a(this, new gg.d(3, this)));
+        this.mLifecycleRegistry = new C1252x(this);
+        this.mSavedStateRegistryController = new p134j3.f(new p163l3.a(this, new p099g9.J(7, this)));
         this.mDefaultFactory = null;
         if (this.mOnPreAttachedListeners.contains(this.mSavedStateAttachListener)) {
             return;
@@ -183,17 +183,17 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     /* JADX INFO: Access modifiers changed from: private */
     public void lambda$performCreateView$0() {
         v0 v0Var = this.mViewLifecycleOwner;
-        v0Var.f19175e.b(this.mSavedViewRegistryState);
+        v0Var.f19715e.b(this.mSavedViewRegistryState);
         this.mSavedViewRegistryState = null;
     }
 
-    private <I, O> p073f.b prepareCallInternal(p089g.a aVar, p234q.a aVar2, p073f.a aVar3) {
+    private <I, O> p075f.b prepareCallInternal(p090g.a aVar, p232q.a aVar2, p075f.a aVar3) {
         if (this.mState > 1) {
-            throw new IllegalStateException(AbstractC0978a.l("Fragment ", this, " is attempting to registerForActivityResult after being created. Fragments must call registerForActivityResult() before they are created (i.e. initialization, onAttach(), or onCreate())."));
+            throw new IllegalStateException(AbstractC0945a.l("Fragment ", this, " is attempting to registerForActivityResult after being created. Fragments must call registerForActivityResult() before they are created (i.e. initialization, onAttach(), or onCreate())."));
         }
         AtomicReference atomicReference = new AtomicReference();
-        registerOnPreAttachListener(new C1157z(this, aVar2, atomicReference, aVar, aVar3));
-        return new C1151t(atomicReference);
+        registerOnPreAttachListener(new C1189z(this, aVar2, atomicReference, aVar, aVar3));
+        return new C1183t(atomicReference);
     }
 
     private void registerOnPreAttachListener(B b4) {
@@ -209,17 +209,17 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         e0 e0Var;
         A a10 = this.mAnimationInfo;
         if (a10 != null) {
-            a10.f18890s = false;
+            a10.f19430s = false;
         }
         if (this.mView == null || (viewGroup = this.mContainer) == null || (e0Var = this.mFragmentManager) == null) {
             return;
         }
-        C1146n c1146nJ = C1146n.j(viewGroup, e0Var);
-        c1146nJ.l();
+        C1178n c1178nJ = C1178n.j(viewGroup, e0Var);
+        c1178nJ.l();
         if (z) {
-            this.mHost.f18980c.post(new RunnableC1147o(1, c1146nJ));
+            this.mHost.f19520c.post(new RunnableC1179o(1, c1178nJ));
         } else {
-            c1146nJ.e();
+            c1178nJ.e();
         }
         Handler handler = this.mPostponedHandler;
         if (handler != null) {
@@ -229,7 +229,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     }
 
     public J createFragmentContainer() {
-        return new C1154w(this);
+        return new C1186w(this);
     }
 
     public void dump(String str, FileDescriptor fileDescriptor, PrintWriter printWriter, String[] strArr) {
@@ -353,16 +353,16 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         }
         if (getContext() != null) {
             androidx.lifecycle.d0 viewModelStore = getViewModelStore();
-            Oe.k.e(viewModelStore, "store");
-            V2.a aVar = V2.a.f14398b;
-            Oe.k.e(aVar, "defaultCreationExtras");
-            p254r8.a aVar2 = new p254r8.a(viewModelStore, X2.c.f15236c, aVar);
-            Oe.e eVarA = Oe.w.a(X2.c.class);
+            Qe.k.e(viewModelStore, "store");
+            V2.a aVar = V2.a.f14022b;
+            Qe.k.e(aVar, "defaultCreationExtras");
+            U3.i iVar = new U3.i(viewModelStore, X2.c.f15495c, aVar);
+            Qe.e eVarA = Qe.w.a(X2.c.class);
             String strB = eVarA.b();
             if (strB == null) {
                 throw new IllegalArgumentException("Local and anonymous classes can not be ViewModels");
             }
-            X.V v5 = ((X2.c) aVar2.g(eVarA, "androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strB))).f15237b;
+            X.V v5 = ((X2.c) iVar.f(eVarA, "androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strB))).f15496b;
             if (v5.g() > 0) {
                 printWriter.print(str);
                 printWriter.println("Loaders:");
@@ -388,7 +388,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     }
 
     public Fragment findFragmentByWho(String str) {
-        return str.equals(this.mWho) ? this : this.mChildFragmentManager.f19066c.c(str);
+        return str.equals(this.mWho) ? this : this.mChildFragmentManager.f19606c.c(str);
     }
 
     public String generateActivityResultKey() {
@@ -400,13 +400,13 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (k == null) {
             return null;
         }
-        return k.f18978a;
+        return k.f19518a;
     }
 
     public boolean getAllowEnterTransitionOverlap() {
         Boolean bool;
         A a10 = this.mAnimationInfo;
-        if (a10 == null || (bool = a10.f18887p) == null) {
+        if (a10 == null || (bool = a10.f19427p) == null) {
             return true;
         }
         return bool.booleanValue();
@@ -415,7 +415,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     public boolean getAllowReturnTransitionOverlap() {
         Boolean bool;
         A a10 = this.mAnimationInfo;
-        if (a10 == null || (bool = a10.f18886o) == null) {
+        if (a10 == null || (bool = a10.f19426o) == null) {
             return true;
         }
         return bool.booleanValue();
@@ -438,7 +438,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (this.mHost != null) {
             return this.mChildFragmentManager;
         }
-        throw new IllegalStateException(AbstractC0978a.l("Fragment ", this, " has not been attached yet."));
+        throw new IllegalStateException(AbstractC0945a.l("Fragment ", this, " has not been attached yet."));
     }
 
     public Context getContext() {
@@ -446,10 +446,10 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (k == null) {
             return null;
         }
-        return k.f18979b;
+        return k.f19519b;
     }
 
-    @Override // androidx.lifecycle.InterfaceC1207j
+    @Override // androidx.lifecycle.InterfaceC1239j
     public V2.b getDefaultViewModelCreationExtras() {
         Application application;
         Context applicationContext = requireContext().getApplicationContext();
@@ -468,14 +468,14 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
             Log.d("FragmentManager", "Could not find Application instance from Context " + requireContext().getApplicationContext() + ", you will not be able to use AndroidViewModel with the default ViewModelProvider.Factory");
         }
         V2.d dVar = new V2.d(0);
-        LinkedHashMap linkedHashMap = dVar.f14399a;
+        LinkedHashMap linkedHashMap = dVar.f14023a;
         if (application != null) {
-            linkedHashMap.put(androidx.lifecycle.Z.f19908d, application);
+            linkedHashMap.put(androidx.lifecycle.Z.f20458d, application);
         }
-        linkedHashMap.put(androidx.lifecycle.S.f19885a, this);
-        linkedHashMap.put(androidx.lifecycle.S.f19886b, this);
+        linkedHashMap.put(androidx.lifecycle.S.f20435a, this);
+        linkedHashMap.put(androidx.lifecycle.S.f20436b, this);
         if (getArguments() != null) {
-            linkedHashMap.put(androidx.lifecycle.S.f19887c, getArguments());
+            linkedHashMap.put(androidx.lifecycle.S.f20437c, getArguments());
         }
         return dVar;
     }
@@ -511,7 +511,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (a10 == null) {
             return 0;
         }
-        return a10.f18875b;
+        return a10.f19415b;
     }
 
     public Object getEnterTransition() {
@@ -519,10 +519,10 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (a10 == null) {
             return null;
         }
-        return a10.f18882i;
+        return a10.f19422i;
     }
 
-    public p134j2.u getEnterTransitionCallback() {
+    public p133j2.u getEnterTransitionCallback() {
         A a10 = this.mAnimationInfo;
         if (a10 == null) {
             return null;
@@ -536,7 +536,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (a10 == null) {
             return 0;
         }
-        return a10.f18876c;
+        return a10.f19416c;
     }
 
     public Object getExitTransition() {
@@ -547,7 +547,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         return a10.k;
     }
 
-    public p134j2.u getExitTransitionCallback() {
+    public p133j2.u getExitTransitionCallback() {
         A a10 = this.mAnimationInfo;
         if (a10 == null) {
             return null;
@@ -561,7 +561,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (a10 == null) {
             return null;
         }
-        return a10.f18889r;
+        return a10.f19429r;
     }
 
     @Deprecated
@@ -574,7 +574,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (k == null) {
             return null;
         }
-        return ((F) k).f18934e;
+        return ((F) k).f19474e;
     }
 
     public final int getId() {
@@ -586,8 +586,8 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         return layoutInflater == null ? performGetLayoutInflater(null) : layoutInflater;
     }
 
-    @Override // androidx.lifecycle.InterfaceC1218v
-    public AbstractC1213p getLifecycle() {
+    @Override // androidx.lifecycle.InterfaceC1250v
+    public AbstractC1245p getLifecycle() {
         return this.mLifecycleRegistry;
     }
 
@@ -601,7 +601,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (a10 == null) {
             return 0;
         }
-        return a10.f18879f;
+        return a10.f19419f;
     }
 
     public final Fragment getParentFragment() {
@@ -613,7 +613,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (e0Var != null) {
             return e0Var;
         }
-        throw new IllegalStateException(AbstractC0978a.l("Fragment ", this, " not associated with a fragment manager."));
+        throw new IllegalStateException(AbstractC0945a.l("Fragment ", this, " not associated with a fragment manager."));
     }
 
     public boolean getPopDirection() {
@@ -621,7 +621,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (a10 == null) {
             return false;
         }
-        return a10.f18874a;
+        return a10.f19414a;
     }
 
     public int getPopEnterAnim() {
@@ -629,7 +629,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (a10 == null) {
             return 0;
         }
-        return a10.f18877d;
+        return a10.f19417d;
     }
 
     public int getPopExitAnim() {
@@ -637,7 +637,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (a10 == null) {
             return 0;
         }
-        return a10.f18878e;
+        return a10.f19418e;
     }
 
     public float getPostOnViewCreatedAlpha() {
@@ -645,7 +645,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (a10 == null) {
             return 1.0f;
         }
-        return a10.f18888q;
+        return a10.f19428q;
     }
 
     public Object getReenterTransition() {
@@ -653,7 +653,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (a10 == null) {
             return null;
         }
-        Object obj = a10.f18883l;
+        Object obj = a10.f19423l;
         return obj == USE_DEFAULT_TRANSITION ? getExitTransition() : obj;
     }
 
@@ -663,7 +663,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
 
     @Deprecated
     public final boolean getRetainInstance() {
-        M2.b bVar = M2.c.f9068a;
+        M2.b bVar = M2.c.f9325a;
         M2.c.b(new M2.d(this, "Attempting to get retain instance for fragment " + this));
         M2.c.a(this).getClass();
         return this.mRetainInstance;
@@ -678,9 +678,9 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         return obj == USE_DEFAULT_TRANSITION ? getEnterTransition() : obj;
     }
 
-    @Override // p135j3.g
-    public final p135j3.e getSavedStateRegistry() {
-        return this.mSavedStateRegistryController.f39414b;
+    @Override // p134j3.g
+    public final p134j3.e getSavedStateRegistry() {
+        return this.mSavedStateRegistryController.f39705b;
     }
 
     public Object getSharedElementEnterTransition() {
@@ -688,7 +688,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (a10 == null) {
             return null;
         }
-        return a10.f18884m;
+        return a10.f19424m;
     }
 
     public Object getSharedElementReturnTransition() {
@@ -696,24 +696,24 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (a10 == null) {
             return null;
         }
-        Object obj = a10.f18885n;
+        Object obj = a10.f19425n;
         return obj == USE_DEFAULT_TRANSITION ? getSharedElementEnterTransition() : obj;
     }
 
     public ArrayList<String> getSharedElementSourceNames() {
         ArrayList<String> arrayList;
         A a10 = this.mAnimationInfo;
-        return (a10 == null || (arrayList = a10.f18880g) == null) ? new ArrayList<>() : arrayList;
+        return (a10 == null || (arrayList = a10.f19420g) == null) ? new ArrayList<>() : arrayList;
     }
 
     public ArrayList<String> getSharedElementTargetNames() {
         ArrayList<String> arrayList;
         A a10 = this.mAnimationInfo;
-        return (a10 == null || (arrayList = a10.f18881h) == null) ? new ArrayList<>() : arrayList;
+        return (a10 == null || (arrayList = a10.f19421h) == null) ? new ArrayList<>() : arrayList;
     }
 
-    public final String getString(int i10) {
-        return getResources().getString(i10);
+    public final String getString(int i7) {
+        return getResources().getString(i7);
     }
 
     public final String getTag() {
@@ -727,14 +727,14 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
 
     @Deprecated
     public final int getTargetRequestCode() {
-        M2.b bVar = M2.c.f9068a;
+        M2.b bVar = M2.c.f9325a;
         M2.c.b(new M2.e(this, "Attempting to get target request code from fragment " + this));
         M2.c.a(this).getClass();
         return this.mTargetRequestCode;
     }
 
-    public final CharSequence getText(int i10) {
-        return getResources().getText(i10);
+    public final CharSequence getText(int i7) {
+        return getResources().getText(i7);
     }
 
     @Deprecated
@@ -746,12 +746,12 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         return this.mView;
     }
 
-    public InterfaceC1218v getViewLifecycleOwner() {
+    public InterfaceC1250v getViewLifecycleOwner() {
         v0 v0Var = this.mViewLifecycleOwner;
         if (v0Var != null) {
             return v0Var;
         }
-        throw new IllegalStateException(AbstractC0978a.l("Can't access the Fragment View's LifecycleOwner for ", this, " when getView() is null i.e., before onCreateView() or after onDestroyView()"));
+        throw new IllegalStateException(AbstractC0945a.l("Can't access the Fragment View's LifecycleOwner for ", this, " when getView() is null i.e., before onCreateView() or after onDestroyView()"));
     }
 
     public androidx.lifecycle.C getViewLifecycleOwnerLiveData() {
@@ -764,11 +764,11 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
             throw new IllegalStateException("Can't access ViewModels from detached fragment");
         }
         int minimumMaxLifecycleState = getMinimumMaxLifecycleState();
-        EnumC1212o enumC1212o = EnumC1212o.f19933a;
+        EnumC1244o enumC1244o = EnumC1244o.f20483a;
         if (minimumMaxLifecycleState == 1) {
             throw new IllegalStateException("Calling getViewModelStore() before a Fragment reaches onCreate() when using setMaxLifecycle(INITIALIZED) is not supported");
         }
-        HashMap map = this.mFragmentManager.f19062P.f19098d;
+        HashMap map = this.mFragmentManager.f19602P.f19638d;
         androidx.lifecycle.d0 d0Var = (androidx.lifecycle.d0) map.get(this.mWho);
         if (d0Var != null) {
             return d0Var;
@@ -856,7 +856,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (a10 == null) {
             return false;
         }
-        return a10.f18890s;
+        return a10.f19430s;
     }
 
     public final boolean isRemoving() {
@@ -890,16 +890,16 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     }
 
     @Deprecated
-    public void onActivityResult(int i10, int i11, Intent intent) {
+    public void onActivityResult(int i7, int i10, Intent intent) {
         if (e0.M(2)) {
-            Log.v("FragmentManager", "Fragment " + this + " received the following in onActivityResult(): requestCode: " + i10 + " resultCode: " + i11 + " data: " + intent);
+            Log.v("FragmentManager", "Fragment " + this + " received the following in onActivityResult(): requestCode: " + i7 + " resultCode: " + i10 + " data: " + intent);
         }
     }
 
     public void onAttach(Context context) {
         this.mCalled = true;
         K k = this.mHost;
-        AppCompatActivity appCompatActivity = k == null ? null : k.f18978a;
+        AppCompatActivity appCompatActivity = k == null ? null : k.f19518a;
         if (appCompatActivity != null) {
             this.mCalled = false;
             onAttach((Activity) appCompatActivity);
@@ -919,20 +919,20 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         this.mCalled = true;
         restoreChildFragmentState();
         e0 e0Var = this.mChildFragmentManager;
-        if (e0Var.f19084w >= 1) {
+        if (e0Var.f19624w >= 1) {
             return;
         }
-        e0Var.f19056I = false;
+        e0Var.f19596I = false;
         e0Var.J = false;
-        e0Var.f19062P.f19101g = false;
+        e0Var.f19602P.f19641g = false;
         e0Var.u(1);
     }
 
-    public Animation onCreateAnimation(int i10, boolean z, int i11) {
+    public Animation onCreateAnimation(int i7, boolean z, int i10) {
         return null;
     }
 
-    public Animator onCreateAnimator(int i10, boolean z, int i11) {
+    public Animator onCreateAnimator(int i7, boolean z, int i10) {
         return null;
     }
 
@@ -942,9 +942,9 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     }
 
     public View onCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
-        int i10 = this.mContentLayoutId;
-        if (i10 != 0) {
-            return layoutInflater.inflate(i10, viewGroup, false);
+        int i7 = this.mContentLayoutId;
+        if (i7 != 0) {
+            return layoutInflater.inflate(i7, viewGroup, false);
         }
         return null;
     }
@@ -968,7 +968,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     public void onInflate(Context context, AttributeSet attributeSet, Bundle bundle) {
         this.mCalled = true;
         K k = this.mHost;
-        AppCompatActivity appCompatActivity = k == null ? null : k.f18978a;
+        AppCompatActivity appCompatActivity = k == null ? null : k.f19518a;
         if (appCompatActivity != null) {
             this.mCalled = false;
             onInflate((Activity) appCompatActivity, attributeSet, bundle);
@@ -1011,13 +1011,13 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         this.mCalled = false;
         onActivityCreated(bundle);
         if (!this.mCalled) {
-            throw new C0(AbstractC0978a.l("Fragment ", this, " did not call through to super.onActivityCreated()"));
+            throw new C0(AbstractC0945a.l("Fragment ", this, " did not call through to super.onActivityCreated()"));
         }
         restoreViewState();
         e0 e0Var = this.mChildFragmentManager;
-        e0Var.f19056I = false;
+        e0Var.f19596I = false;
         e0Var.J = false;
-        e0Var.f19062P.f19101g = false;
+        e0Var.f19602P.f19641g = false;
         e0Var.u(4);
     }
 
@@ -1030,19 +1030,19 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         this.mChildFragmentManager.b(this.mHost, createFragmentContainer(), this);
         this.mState = 0;
         this.mCalled = false;
-        onAttach((Context) this.mHost.f18979b);
+        onAttach((Context) this.mHost.f19519b);
         if (!this.mCalled) {
-            throw new C0(AbstractC0978a.l("Fragment ", this, " did not call through to super.onAttach()"));
+            throw new C0(AbstractC0945a.l("Fragment ", this, " did not call through to super.onAttach()"));
         }
         e0 e0Var = this.mFragmentManager;
-        Iterator it2 = e0Var.f19078q.iterator();
+        Iterator it2 = e0Var.f19618q.iterator();
         while (it2.hasNext()) {
             ((i0) it2.next()).a(e0Var, this);
         }
         e0 e0Var2 = this.mChildFragmentManager;
-        e0Var2.f19056I = false;
+        e0Var2.f19596I = false;
         e0Var2.J = false;
-        e0Var2.f19062P.f19101g = false;
+        e0Var2.f19602P.f19641g = false;
         e0Var2.u(0);
     }
 
@@ -1064,13 +1064,13 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         this.mChildFragmentManager.S();
         this.mState = 1;
         this.mCalled = false;
-        this.mLifecycleRegistry.a(new C1155x(this));
+        this.mLifecycleRegistry.a(new C1187x(this));
         onCreate(bundle);
         this.mIsCreated = true;
         if (!this.mCalled) {
-            throw new C0(AbstractC0978a.l("Fragment ", this, " did not call through to super.onCreate()"));
+            throw new C0(AbstractC0945a.l("Fragment ", this, " did not call through to super.onCreate()"));
         }
-        this.mLifecycleRegistry.e(EnumC1211n.ON_CREATE);
+        this.mLifecycleRegistry.e(EnumC1243n.ON_CREATE);
     }
 
     public boolean performCreateOptionsMenu(Menu menu, MenuInflater menuInflater) {
@@ -1088,11 +1088,11 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     public void performCreateView(LayoutInflater layoutInflater, ViewGroup viewGroup, Bundle bundle) {
         this.mChildFragmentManager.S();
         this.mPerformedCreateView = true;
-        this.mViewLifecycleOwner = new v0(this, getViewModelStore(), new Vb.b(2, this));
+        this.mViewLifecycleOwner = new v0(this, getViewModelStore(), new Xb.b(2, this));
         View viewOnCreateView = onCreateView(layoutInflater, viewGroup, bundle);
         this.mView = viewOnCreateView;
         if (viewOnCreateView == null) {
-            if (this.mViewLifecycleOwner.f19174d != null) {
+            if (this.mViewLifecycleOwner.f19714d != null) {
                 throw new IllegalStateException("Called getViewLifecycleOwner() but onCreateView() returned null");
             }
             this.mViewLifecycleOwner = null;
@@ -1104,19 +1104,19 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         }
         androidx.lifecycle.S.n(this.mView, this.mViewLifecycleOwner);
         androidx.lifecycle.S.o(this.mView, this.mViewLifecycleOwner);
-        p059de.e.a0(this.mView, this.mViewLifecycleOwner);
+        p179m5.c.D(this.mView, this.mViewLifecycleOwner);
         this.mViewLifecycleOwnerLiveData.j(this.mViewLifecycleOwner);
     }
 
     public void performDestroy() {
         this.mChildFragmentManager.l();
-        this.mLifecycleRegistry.e(EnumC1211n.ON_DESTROY);
+        this.mLifecycleRegistry.e(EnumC1243n.ON_DESTROY);
         this.mState = 0;
         this.mCalled = false;
         this.mIsCreated = false;
         onDestroy();
         if (!this.mCalled) {
-            throw new C0(AbstractC0978a.l("Fragment ", this, " did not call through to super.onDestroy()"));
+            throw new C0(AbstractC0945a.l("Fragment ", this, " did not call through to super.onDestroy()"));
         }
     }
 
@@ -1125,27 +1125,27 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (this.mView != null) {
             v0 v0Var = this.mViewLifecycleOwner;
             v0Var.b();
-            if (v0Var.f19174d.f19947d.compareTo(EnumC1212o.f19935c) >= 0) {
-                this.mViewLifecycleOwner.a(EnumC1211n.ON_DESTROY);
+            if (v0Var.f19714d.f20497d.compareTo(EnumC1244o.f20485c) >= 0) {
+                this.mViewLifecycleOwner.a(EnumC1243n.ON_DESTROY);
             }
         }
         this.mState = 1;
         this.mCalled = false;
         onDestroyView();
         if (!this.mCalled) {
-            throw new C0(AbstractC0978a.l("Fragment ", this, " did not call through to super.onDestroyView()"));
+            throw new C0(AbstractC0945a.l("Fragment ", this, " did not call through to super.onDestroyView()"));
         }
         androidx.lifecycle.d0 viewModelStore = getViewModelStore();
-        Oe.k.e(viewModelStore, "store");
-        V2.a aVar = V2.a.f14398b;
-        Oe.k.e(aVar, "defaultCreationExtras");
-        p254r8.a aVar2 = new p254r8.a(viewModelStore, X2.c.f15236c, aVar);
-        Oe.e eVarA = Oe.w.a(X2.c.class);
+        Qe.k.e(viewModelStore, "store");
+        V2.a aVar = V2.a.f14022b;
+        Qe.k.e(aVar, "defaultCreationExtras");
+        U3.i iVar = new U3.i(viewModelStore, X2.c.f15495c, aVar);
+        Qe.e eVarA = Qe.w.a(X2.c.class);
         String strB = eVarA.b();
         if (strB == null) {
             throw new IllegalArgumentException("Local and anonymous classes can not be ViewModels");
         }
-        X.V v5 = ((X2.c) aVar2.g(eVarA, "androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strB))).f15237b;
+        X.V v5 = ((X2.c) iVar.f(eVarA, "androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strB))).f15496b;
         if (v5.g() <= 0) {
             this.mPerformedCreateView = false;
         } else {
@@ -1160,10 +1160,10 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         onDetach();
         this.mLayoutInflater = null;
         if (!this.mCalled) {
-            throw new C0(AbstractC0978a.l("Fragment ", this, " did not call through to super.onDetach()"));
+            throw new C0(AbstractC0945a.l("Fragment ", this, " did not call through to super.onDetach()"));
         }
         e0 e0Var = this.mChildFragmentManager;
-        if (e0Var.f19057K) {
+        if (e0Var.f19597K) {
             return;
         }
         e0Var.l();
@@ -1207,14 +1207,14 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     public void performPause() {
         this.mChildFragmentManager.u(5);
         if (this.mView != null) {
-            this.mViewLifecycleOwner.a(EnumC1211n.ON_PAUSE);
+            this.mViewLifecycleOwner.a(EnumC1243n.ON_PAUSE);
         }
-        this.mLifecycleRegistry.e(EnumC1211n.ON_PAUSE);
+        this.mLifecycleRegistry.e(EnumC1243n.ON_PAUSE);
         this.mState = 6;
         this.mCalled = false;
         onPause();
         if (!this.mCalled) {
-            throw new C0(AbstractC0978a.l("Fragment ", this, " did not call through to super.onPause()"));
+            throw new C0(AbstractC0945a.l("Fragment ", this, " did not call through to super.onPause()"));
         }
     }
 
@@ -1243,7 +1243,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
             onPrimaryNavigationFragmentChanged(zP);
             e0 e0Var = this.mChildFragmentManager;
             e0Var.k0();
-            e0Var.r(e0Var.f19048A);
+            e0Var.r(e0Var.f19588A);
         }
     }
 
@@ -1254,18 +1254,18 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         this.mCalled = false;
         onResume();
         if (!this.mCalled) {
-            throw new C0(AbstractC0978a.l("Fragment ", this, " did not call through to super.onResume()"));
+            throw new C0(AbstractC0945a.l("Fragment ", this, " did not call through to super.onResume()"));
         }
-        C1220x c1220x = this.mLifecycleRegistry;
-        EnumC1211n enumC1211n = EnumC1211n.ON_RESUME;
-        c1220x.e(enumC1211n);
+        C1252x c1252x = this.mLifecycleRegistry;
+        EnumC1243n enumC1243n = EnumC1243n.ON_RESUME;
+        c1252x.e(enumC1243n);
         if (this.mView != null) {
-            this.mViewLifecycleOwner.f19174d.e(enumC1211n);
+            this.mViewLifecycleOwner.f19714d.e(enumC1243n);
         }
         e0 e0Var = this.mChildFragmentManager;
-        e0Var.f19056I = false;
+        e0Var.f19596I = false;
         e0Var.J = false;
-        e0Var.f19062P.f19101g = false;
+        e0Var.f19602P.f19641g = false;
         e0Var.u(7);
     }
 
@@ -1280,35 +1280,35 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         this.mCalled = false;
         onStart();
         if (!this.mCalled) {
-            throw new C0(AbstractC0978a.l("Fragment ", this, " did not call through to super.onStart()"));
+            throw new C0(AbstractC0945a.l("Fragment ", this, " did not call through to super.onStart()"));
         }
-        C1220x c1220x = this.mLifecycleRegistry;
-        EnumC1211n enumC1211n = EnumC1211n.ON_START;
-        c1220x.e(enumC1211n);
+        C1252x c1252x = this.mLifecycleRegistry;
+        EnumC1243n enumC1243n = EnumC1243n.ON_START;
+        c1252x.e(enumC1243n);
         if (this.mView != null) {
-            this.mViewLifecycleOwner.f19174d.e(enumC1211n);
+            this.mViewLifecycleOwner.f19714d.e(enumC1243n);
         }
         e0 e0Var = this.mChildFragmentManager;
-        e0Var.f19056I = false;
+        e0Var.f19596I = false;
         e0Var.J = false;
-        e0Var.f19062P.f19101g = false;
+        e0Var.f19602P.f19641g = false;
         e0Var.u(5);
     }
 
     public void performStop() {
         e0 e0Var = this.mChildFragmentManager;
         e0Var.J = true;
-        e0Var.f19062P.f19101g = true;
+        e0Var.f19602P.f19641g = true;
         e0Var.u(4);
         if (this.mView != null) {
-            this.mViewLifecycleOwner.a(EnumC1211n.ON_STOP);
+            this.mViewLifecycleOwner.a(EnumC1243n.ON_STOP);
         }
-        this.mLifecycleRegistry.e(EnumC1211n.ON_STOP);
+        this.mLifecycleRegistry.e(EnumC1243n.ON_STOP);
         this.mState = 4;
         this.mCalled = false;
         onStop();
         if (!this.mCalled) {
-            throw new C0(AbstractC0978a.l("Fragment ", this, " did not call through to super.onStop()"));
+            throw new C0(AbstractC0945a.l("Fragment ", this, " did not call through to super.onStop()"));
         }
     }
 
@@ -1319,11 +1319,11 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     }
 
     public void postponeEnterTransition() {
-        ensureAnimationInfo().f18890s = true;
+        ensureAnimationInfo().f19430s = true;
     }
 
-    public final <I, O> p073f.b registerForActivityResult(p089g.a aVar, p073f.a aVar2) {
-        return prepareCallInternal(aVar, new C1156y(0, this), aVar2);
+    public final <I, O> p075f.b registerForActivityResult(p090g.a aVar, p075f.a aVar2) {
+        return prepareCallInternal(aVar, new C1188y(0, this), aVar2);
     }
 
     public void registerForContextMenu(View view) {
@@ -1331,17 +1331,17 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     }
 
     @Deprecated
-    public final void requestPermissions(String[] strArr, int i10) {
+    public final void requestPermissions(String[] strArr, int i7) {
         if (this.mHost == null) {
-            throw new IllegalStateException(AbstractC0978a.l("Fragment ", this, " not attached to Activity"));
+            throw new IllegalStateException(AbstractC0945a.l("Fragment ", this, " not attached to Activity"));
         }
         e0 parentFragmentManager = getParentFragmentManager();
-        if (parentFragmentManager.f19053F == null) {
-            parentFragmentManager.f19085x.getClass();
-            Oe.k.e(strArr, "permissions");
+        if (parentFragmentManager.f19593F == null) {
+            parentFragmentManager.f19625x.getClass();
+            Qe.k.e(strArr, "permissions");
         } else {
-            parentFragmentManager.f19054G.addLast(new FragmentManager$LaunchedFragmentInfo(this.mWho, i10));
-            parentFragmentManager.f19053F.a(strArr);
+            parentFragmentManager.f19594G.addLast(new FragmentManager$LaunchedFragmentInfo(this.mWho, i7));
+            parentFragmentManager.f19593F.a(strArr);
         }
     }
 
@@ -1350,7 +1350,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (activity != null) {
             return activity;
         }
-        throw new IllegalStateException(AbstractC0978a.l("Fragment ", this, " not attached to an activity."));
+        throw new IllegalStateException(AbstractC0945a.l("Fragment ", this, " not attached to an activity."));
     }
 
     public final Bundle requireArguments() {
@@ -1358,7 +1358,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (arguments != null) {
             return arguments;
         }
-        throw new IllegalStateException(AbstractC0978a.l("Fragment ", this, " does not have any arguments."));
+        throw new IllegalStateException(AbstractC0945a.l("Fragment ", this, " does not have any arguments."));
     }
 
     public final Context requireContext() {
@@ -1366,7 +1366,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (context != null) {
             return context;
         }
-        throw new IllegalStateException(AbstractC0978a.l("Fragment ", this, " not attached to a context."));
+        throw new IllegalStateException(AbstractC0945a.l("Fragment ", this, " not attached to a context."));
     }
 
     @Deprecated
@@ -1379,7 +1379,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (host != null) {
             return host;
         }
-        throw new IllegalStateException(AbstractC0978a.l("Fragment ", this, " not attached to a host."));
+        throw new IllegalStateException(AbstractC0945a.l("Fragment ", this, " not attached to a host."));
     }
 
     public final Fragment requireParentFragment() {
@@ -1388,7 +1388,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
             return parentFragment;
         }
         if (getContext() == null) {
-            throw new IllegalStateException(AbstractC0978a.l("Fragment ", this, " is not attached to any Fragment or host"));
+            throw new IllegalStateException(AbstractC0945a.l("Fragment ", this, " is not attached to any Fragment or host"));
         }
         throw new IllegalStateException("Fragment " + this + " is not a child Fragment, it is directly attached to " + getContext());
     }
@@ -1398,7 +1398,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (view != null) {
             return view;
         }
-        throw new IllegalStateException(AbstractC0978a.l("Fragment ", this, " did not return a View from onCreateView() or this was called before onCreateView()."));
+        throw new IllegalStateException(AbstractC0945a.l("Fragment ", this, " did not return a View from onCreateView() or this was called before onCreateView()."));
     }
 
     public void restoreChildFragmentState() {
@@ -1409,9 +1409,9 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         }
         this.mChildFragmentManager.Z(bundle);
         e0 e0Var = this.mChildFragmentManager;
-        e0Var.f19056I = false;
+        e0Var.f19596I = false;
         e0Var.J = false;
-        e0Var.f19062P.f19101g = false;
+        e0Var.f19602P.f19641g = false;
         e0Var.u(1);
     }
 
@@ -1424,29 +1424,29 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         this.mCalled = false;
         onViewStateRestored(bundle);
         if (!this.mCalled) {
-            throw new C0(AbstractC0978a.l("Fragment ", this, " did not call through to super.onViewStateRestored()"));
+            throw new C0(AbstractC0945a.l("Fragment ", this, " did not call through to super.onViewStateRestored()"));
         }
         if (this.mView != null) {
-            this.mViewLifecycleOwner.a(EnumC1211n.ON_CREATE);
+            this.mViewLifecycleOwner.a(EnumC1243n.ON_CREATE);
         }
     }
 
     public void setAllowEnterTransitionOverlap(boolean z) {
-        ensureAnimationInfo().f18887p = Boolean.valueOf(z);
+        ensureAnimationInfo().f19427p = Boolean.valueOf(z);
     }
 
     public void setAllowReturnTransitionOverlap(boolean z) {
-        ensureAnimationInfo().f18886o = Boolean.valueOf(z);
+        ensureAnimationInfo().f19426o = Boolean.valueOf(z);
     }
 
-    public void setAnimations(int i10, int i11, int i12, int i13) {
-        if (this.mAnimationInfo == null && i10 == 0 && i11 == 0 && i12 == 0 && i13 == 0) {
+    public void setAnimations(int i7, int i10, int i11, int i12) {
+        if (this.mAnimationInfo == null && i7 == 0 && i10 == 0 && i11 == 0 && i12 == 0) {
             return;
         }
-        ensureAnimationInfo().f18875b = i10;
-        ensureAnimationInfo().f18876c = i11;
-        ensureAnimationInfo().f18877d = i12;
-        ensureAnimationInfo().f18878e = i13;
+        ensureAnimationInfo().f19415b = i7;
+        ensureAnimationInfo().f19416c = i10;
+        ensureAnimationInfo().f19417d = i11;
+        ensureAnimationInfo().f19418e = i12;
     }
 
     public void setArguments(Bundle bundle) {
@@ -1456,15 +1456,15 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         this.mArguments = bundle;
     }
 
-    public void setEnterSharedElementCallback(p134j2.u uVar) {
+    public void setEnterSharedElementCallback(p133j2.u uVar) {
         ensureAnimationInfo().getClass();
     }
 
     public void setEnterTransition(Object obj) {
-        ensureAnimationInfo().f18882i = obj;
+        ensureAnimationInfo().f19422i = obj;
     }
 
-    public void setExitSharedElementCallback(p134j2.u uVar) {
+    public void setExitSharedElementCallback(p133j2.u uVar) {
         ensureAnimationInfo().getClass();
     }
 
@@ -1473,7 +1473,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     }
 
     public void setFocusedView(View view) {
-        ensureAnimationInfo().f18889r = view;
+        ensureAnimationInfo().f19429r = view;
     }
 
     @Deprecated
@@ -1483,7 +1483,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
             if (!isAdded() || isHidden()) {
                 return;
             }
-            ((F) this.mHost).f18934e.invalidateOptionsMenu();
+            ((F) this.mHost).f19474e.invalidateOptionsMenu();
         }
     }
 
@@ -1492,7 +1492,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (this.mFragmentManager != null) {
             throw new IllegalStateException("Fragment already added");
         }
-        if (savedState == null || (bundle = savedState.f18936a) == null) {
+        if (savedState == null || (bundle = savedState.f19476a) == null) {
             bundle = null;
         }
         this.mSavedFragmentState = bundle;
@@ -1502,37 +1502,37 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (this.mMenuVisible != z) {
             this.mMenuVisible = z;
             if (this.mHasMenu && isAdded() && !isHidden()) {
-                ((F) this.mHost).f18934e.invalidateOptionsMenu();
+                ((F) this.mHost).f19474e.invalidateOptionsMenu();
             }
         }
     }
 
-    public void setNextTransition(int i10) {
-        if (this.mAnimationInfo == null && i10 == 0) {
+    public void setNextTransition(int i7) {
+        if (this.mAnimationInfo == null && i7 == 0) {
             return;
         }
         ensureAnimationInfo();
-        this.mAnimationInfo.f18879f = i10;
+        this.mAnimationInfo.f19419f = i7;
     }
 
     public void setPopDirection(boolean z) {
         if (this.mAnimationInfo == null) {
             return;
         }
-        ensureAnimationInfo().f18874a = z;
+        ensureAnimationInfo().f19414a = z;
     }
 
     public void setPostOnViewCreatedAlpha(float f10) {
-        ensureAnimationInfo().f18888q = f10;
+        ensureAnimationInfo().f19428q = f10;
     }
 
     public void setReenterTransition(Object obj) {
-        ensureAnimationInfo().f18883l = obj;
+        ensureAnimationInfo().f19423l = obj;
     }
 
     @Deprecated
     public void setRetainInstance(boolean z) {
-        M2.b bVar = M2.c.f9068a;
+        M2.b bVar = M2.c.f9325a;
         M2.c.b(new M2.d(this, "Attempting to set retain instance for fragment " + this));
         M2.c.a(this).getClass();
         this.mRetainInstance = z;
@@ -1540,9 +1540,9 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (e0Var == null) {
             this.mRetainInstanceChangedWhileDetached = true;
         } else if (z) {
-            e0Var.f19062P.y(this);
+            e0Var.f19602P.y(this);
         } else {
-            e0Var.f19062P.C(this);
+            e0Var.f19602P.C(this);
         }
     }
 
@@ -1551,31 +1551,31 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     }
 
     public void setSharedElementEnterTransition(Object obj) {
-        ensureAnimationInfo().f18884m = obj;
+        ensureAnimationInfo().f19424m = obj;
     }
 
     public void setSharedElementNames(ArrayList<String> arrayList, ArrayList<String> arrayList2) {
         ensureAnimationInfo();
         A a10 = this.mAnimationInfo;
-        a10.f18880g = arrayList;
-        a10.f18881h = arrayList2;
+        a10.f19420g = arrayList;
+        a10.f19421h = arrayList2;
     }
 
     public void setSharedElementReturnTransition(Object obj) {
-        ensureAnimationInfo().f18885n = obj;
+        ensureAnimationInfo().f19425n = obj;
     }
 
     @Deprecated
-    public void setTargetFragment(Fragment fragment, int i10) {
+    public void setTargetFragment(Fragment fragment, int i7) {
         if (fragment != null) {
-            M2.b bVar = M2.c.f9068a;
-            M2.c.b(new M2.e(this, "Attempting to set target fragment " + fragment + " with request code " + i10 + " for fragment " + this));
+            M2.b bVar = M2.c.f9325a;
+            M2.c.b(new M2.e(this, "Attempting to set target fragment " + fragment + " with request code " + i7 + " for fragment " + this));
             M2.c.a(this).getClass();
         }
         e0 e0Var = this.mFragmentManager;
         e0 e0Var2 = fragment != null ? fragment.mFragmentManager : null;
         if (e0Var != null && e0Var2 != null && e0Var != e0Var2) {
-            throw new IllegalArgumentException(AbstractC0978a.l("Fragment ", fragment, " must share the same FragmentManager to be set as a target fragment"));
+            throw new IllegalArgumentException(AbstractC0945a.l("Fragment ", fragment, " must share the same FragmentManager to be set as a target fragment"));
         }
         for (Fragment targetFragment = fragment; targetFragment != null; targetFragment = targetFragment.getTargetFragment(false)) {
             if (targetFragment.equals(this)) {
@@ -1592,22 +1592,22 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
             this.mTargetWho = fragment.mWho;
             this.mTarget = null;
         }
-        this.mTargetRequestCode = i10;
+        this.mTargetRequestCode = i7;
     }
 
     @Deprecated
     public void setUserVisibleHint(boolean z) {
-        M2.b bVar = M2.c.f9068a;
+        M2.b bVar = M2.c.f9325a;
         M2.c.b(new M2.a(this, "Attempting to set user visible hint to " + z + " for fragment " + this));
         M2.c.a(this).getClass();
         boolean z2 = false;
         if (!this.mUserVisibleHint && z && this.mState < 5 && this.mFragmentManager != null && isAdded() && this.mIsCreated) {
             e0 e0Var = this.mFragmentManager;
             k0 k0VarG = e0Var.g(this);
-            Fragment fragment = k0VarG.f19110c;
+            Fragment fragment = k0VarG.f19650c;
             if (fragment.mDeferStart) {
-                if (e0Var.f19065b) {
-                    e0Var.f19058L = true;
+                if (e0Var.f19605b) {
+                    e0Var.f19598L = true;
                 } else {
                     fragment.mDeferStart = false;
                     k0VarG.k();
@@ -1627,7 +1627,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     public boolean shouldShowRequestPermissionRationale(String str) {
         K k = this.mHost;
         if (k != null) {
-            return ActivityCompat.shouldShowRequestPermissionRationale(((F) k).f18934e, str);
+            return ActivityCompat.shouldShowRequestPermissionRationale(((F) k).f19474e, str);
         }
         return false;
     }
@@ -1637,31 +1637,31 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     }
 
     @Deprecated
-    public void startActivityForResult(Intent intent, int i10) {
-        startActivityForResult(intent, i10, null);
+    public void startActivityForResult(Intent intent, int i7) {
+        startActivityForResult(intent, i7, null);
     }
 
     @Deprecated
-    public void startIntentSenderForResult(IntentSender intentSender, int i10, Intent intent, int i11, int i12, int i13, Bundle bundle) throws IntentSender.SendIntentException {
+    public void startIntentSenderForResult(IntentSender intentSender, int i7, Intent intent, int i10, int i11, int i12, Bundle bundle) throws IntentSender.SendIntentException {
         if (this.mHost == null) {
-            throw new IllegalStateException(AbstractC0978a.l("Fragment ", this, " not attached to Activity"));
+            throw new IllegalStateException(AbstractC0945a.l("Fragment ", this, " not attached to Activity"));
         }
         if (e0.M(2)) {
-            Log.v("FragmentManager", "Fragment " + this + " received the following in startIntentSenderForResult() requestCode: " + i10 + " IntentSender: " + intentSender + " fillInIntent: " + intent + " options: " + bundle);
+            Log.v("FragmentManager", "Fragment " + this + " received the following in startIntentSenderForResult() requestCode: " + i7 + " IntentSender: " + intentSender + " fillInIntent: " + intent + " options: " + bundle);
         }
         e0 parentFragmentManager = getParentFragmentManager();
-        if (parentFragmentManager.f19052E == null) {
-            K k = parentFragmentManager.f19085x;
+        if (parentFragmentManager.f19592E == null) {
+            K k = parentFragmentManager.f19625x;
             k.getClass();
-            Oe.k.e(intentSender, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
-            if (i10 != -1) {
+            Qe.k.e(intentSender, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
+            if (i7 != -1) {
                 throw new IllegalStateException("Starting intent sender with a requestCode requires a FragmentActivity host");
             }
-            AppCompatActivity appCompatActivity = k.f18978a;
+            AppCompatActivity appCompatActivity = k.f19518a;
             if (appCompatActivity == null) {
                 throw new IllegalStateException("Starting intent sender with a requestCode requires a FragmentActivity host");
             }
-            ActivityCompat.startIntentSenderForResult(appCompatActivity, intentSender, i10, intent, i11, i12, i13, bundle);
+            ActivityCompat.startIntentSenderForResult(appCompatActivity, intentSender, i7, intent, i10, i11, i12, bundle);
             return;
         }
         if (bundle != null) {
@@ -1674,23 +1674,23 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
             }
             intent.putExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE", bundle);
         }
-        Oe.k.e(intentSender, "intentSender");
-        IntentSenderRequest intentSenderRequest = new IntentSenderRequest(intentSender, intent, i11, i12);
-        parentFragmentManager.f19054G.addLast(new FragmentManager$LaunchedFragmentInfo(this.mWho, i10));
+        Qe.k.e(intentSender, "intentSender");
+        IntentSenderRequest intentSenderRequest = new IntentSenderRequest(intentSender, intent, i10, i11);
+        parentFragmentManager.f19594G.addLast(new FragmentManager$LaunchedFragmentInfo(this.mWho, i7));
         if (e0.M(2)) {
             Log.v("FragmentManager", "Fragment " + this + "is launching an IntentSender for result ");
         }
-        parentFragmentManager.f19052E.a(intentSenderRequest);
+        parentFragmentManager.f19592E.a(intentSenderRequest);
     }
 
     public void startPostponedEnterTransition() {
-        if (this.mAnimationInfo == null || !ensureAnimationInfo().f18890s) {
+        if (this.mAnimationInfo == null || !ensureAnimationInfo().f19430s) {
             return;
         }
         if (this.mHost == null) {
-            ensureAnimationInfo().f18890s = false;
-        } else if (Looper.myLooper() != this.mHost.f18980c.getLooper()) {
-            this.mHost.f18980c.postAtFrontOfQueue(new RunnableC1152u(this, 1));
+            ensureAnimationInfo().f19430s = false;
+        } else if (Looper.myLooper() != this.mHost.f19520c.getLooper()) {
+            this.mHost.f19520c.postAtFrontOfQueue(new RunnableC1184u(this, 1));
         } else {
             callStartTransitionListener(true);
         }
@@ -1719,16 +1719,16 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         view.setOnCreateContextMenuListener(null);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     @SuppressLint({"BanParcelableUsage, ParcelClassLoader"})
     public static class SavedState implements Parcelable {
         public static final Parcelable.Creator<SavedState> CREATOR = new C();
 
         /* JADX INFO: renamed from: a, reason: collision with root package name */
-        public final Bundle f18936a;
+        public final Bundle f19476a;
 
         public SavedState(Bundle bundle) {
-            this.f18936a = bundle;
+            this.f19476a = bundle;
         }
 
         @Override // android.os.Parcelable
@@ -1737,13 +1737,13 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         }
 
         @Override // android.os.Parcelable
-        public final void writeToParcel(Parcel parcel, int i10) {
-            parcel.writeBundle(this.f18936a);
+        public final void writeToParcel(Parcel parcel, int i7) {
+            parcel.writeBundle(this.f19476a);
         }
 
         public SavedState(Parcel parcel, ClassLoader classLoader) {
             Bundle bundle = parcel.readBundle();
-            this.f18936a = bundle;
+            this.f19476a = bundle;
             if (classLoader == null || bundle == null) {
                 return;
             }
@@ -1754,7 +1754,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     private Fragment getTargetFragment(boolean z) {
         String str;
         if (z) {
-            M2.b bVar = M2.c.f9068a;
+            M2.b bVar = M2.c.f9325a;
             M2.c.b(new M2.e(this, "Attempting to get target fragment from fragment " + this));
             M2.c.a(this).getClass();
         }
@@ -1766,7 +1766,7 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         if (e0Var == null || (str = this.mTargetWho) == null) {
             return null;
         }
-        return e0Var.f19066c.b(str);
+        return e0Var.f19606c.b(str);
     }
 
     @Deprecated
@@ -1780,29 +1780,29 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
             fragment.setArguments(bundle);
             return fragment;
         } catch (IllegalAccessException e5) {
-            throw new K4.a(H.b.h("Unable to instantiate fragment ", str, ": make sure class name exists, is public, and has an empty constructor that is public"), e5);
+            throw new Ae.g(H.b.h("Unable to instantiate fragment ", str, ": make sure class name exists, is public, and has an empty constructor that is public"), e5);
         } catch (InstantiationException e8) {
-            throw new K4.a(H.b.h("Unable to instantiate fragment ", str, ": make sure class name exists, is public, and has an empty constructor that is public"), e8);
+            throw new Ae.g(H.b.h("Unable to instantiate fragment ", str, ": make sure class name exists, is public, and has an empty constructor that is public"), e8);
         } catch (NoSuchMethodException e10) {
-            throw new K4.a(H.b.h("Unable to instantiate fragment ", str, ": could not find Fragment constructor"), e10);
+            throw new Ae.g(H.b.h("Unable to instantiate fragment ", str, ": could not find Fragment constructor"), e10);
         } catch (InvocationTargetException e11) {
-            throw new K4.a(H.b.h("Unable to instantiate fragment ", str, ": calling Fragment constructor caused an exception"), e11);
+            throw new Ae.g(H.b.h("Unable to instantiate fragment ", str, ": calling Fragment constructor caused an exception"), e11);
         }
     }
 
-    public final String getString(int i10, Object... objArr) {
-        return getResources().getString(i10, objArr);
+    public final String getString(int i7, Object... objArr) {
+        return getResources().getString(i7, objArr);
     }
 
     public final void postponeEnterTransition(long j, TimeUnit timeUnit) {
-        ensureAnimationInfo().f18890s = true;
+        ensureAnimationInfo().f19430s = true;
         Handler handler = this.mPostponedHandler;
         if (handler != null) {
             handler.removeCallbacks(this.mPostponedDurationRunnable);
         }
         e0 e0Var = this.mFragmentManager;
         if (e0Var != null) {
-            this.mPostponedHandler = e0Var.f19085x.f18980c;
+            this.mPostponedHandler = e0Var.f19625x.f19520c;
         } else {
             this.mPostponedHandler = new Handler(Looper.getMainLooper());
         }
@@ -1810,49 +1810,49 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         this.mPostponedHandler.postDelayed(this.mPostponedDurationRunnable, timeUnit.toMillis(j));
     }
 
-    public final <I, O> p073f.b registerForActivityResult(p089g.a aVar, p073f.h hVar, p073f.a aVar2) {
-        return prepareCallInternal(aVar, new C1156y(1, hVar), aVar2);
+    public final <I, O> p075f.b registerForActivityResult(p090g.a aVar, p075f.h hVar, p075f.a aVar2) {
+        return prepareCallInternal(aVar, new C1188y(1, hVar), aVar2);
     }
 
     public void startActivity(Intent intent, Bundle bundle) {
         K k = this.mHost;
         if (k == null) {
-            throw new IllegalStateException(AbstractC0978a.l("Fragment ", this, " not attached to Activity"));
+            throw new IllegalStateException(AbstractC0945a.l("Fragment ", this, " not attached to Activity"));
         }
-        Oe.k.e(intent, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
-        ContextCompat.startActivity(k.f18979b, intent, bundle);
+        Qe.k.e(intent, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
+        ContextCompat.startActivity(k.f19519b, intent, bundle);
     }
 
     @Deprecated
-    public void startActivityForResult(Intent intent, int i10, Bundle bundle) {
+    public void startActivityForResult(Intent intent, int i7, Bundle bundle) {
         if (this.mHost == null) {
-            throw new IllegalStateException(AbstractC0978a.l("Fragment ", this, " not attached to Activity"));
+            throw new IllegalStateException(AbstractC0945a.l("Fragment ", this, " not attached to Activity"));
         }
         e0 parentFragmentManager = getParentFragmentManager();
-        if (parentFragmentManager.f19051D != null) {
-            parentFragmentManager.f19054G.addLast(new FragmentManager$LaunchedFragmentInfo(this.mWho, i10));
+        if (parentFragmentManager.f19591D != null) {
+            parentFragmentManager.f19594G.addLast(new FragmentManager$LaunchedFragmentInfo(this.mWho, i7));
             if (bundle != null) {
                 intent.putExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE", bundle);
             }
-            parentFragmentManager.f19051D.a(intent);
+            parentFragmentManager.f19591D.a(intent);
             return;
         }
-        K k = parentFragmentManager.f19085x;
+        K k = parentFragmentManager.f19625x;
         k.getClass();
-        Oe.k.e(intent, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
-        if (i10 != -1) {
+        Qe.k.e(intent, CommonCode.Resolution.HAS_RESOLUTION_FROM_APK);
+        if (i7 != -1) {
             throw new IllegalStateException("Starting activity with a requestCode requires a FragmentActivity host");
         }
-        ContextCompat.startActivity(k.f18979b, intent, bundle);
+        ContextCompat.startActivity(k.f19519b, intent, bundle);
     }
 
     @Deprecated
     public LayoutInflater getLayoutInflater(Bundle bundle) {
         K k = this.mHost;
         if (k != null) {
-            AppCompatActivity appCompatActivity = ((F) k).f18934e;
+            AppCompatActivity appCompatActivity = ((F) k).f19474e;
             LayoutInflater layoutInflaterCloneInContext = appCompatActivity.getLayoutInflater().cloneInContext(appCompatActivity);
-            layoutInflaterCloneInContext.setFactory2(this.mChildFragmentManager.f19069f);
+            layoutInflaterCloneInContext.setFactory2(this.mChildFragmentManager.f19609f);
             return layoutInflaterCloneInContext;
         }
         throw new IllegalStateException("onGetLayoutInflater() cannot be executed until the Fragment is attached to the FragmentManager.");
@@ -1879,9 +1879,9 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
         this.mSavedFragmentState = null;
     }
 
-    public Fragment(int i10) {
+    public Fragment(int i7) {
         this();
-        this.mContentLayoutId = i10;
+        this.mContentLayoutId = i7;
     }
 
     @Deprecated
@@ -1923,6 +1923,6 @@ public class Fragment implements ComponentCallbacks, View.OnCreateContextMenuLis
     }
 
     @Deprecated
-    public void onRequestPermissionsResult(int i10, String[] strArr, int[] iArr) {
+    public void onRequestPermissionsResult(int i7, String[] strArr, int[] iArr) {
     }
 }

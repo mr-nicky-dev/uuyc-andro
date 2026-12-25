@@ -1,6 +1,6 @@
 .class public final Landroidx/leanback/app/l;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroidx/leanback/widget/k;
@@ -225,14 +225,14 @@
     .line 89
     :cond_2
     :goto_1
-    new-instance v2, LB9/i;
+    new-instance v2, LC9/h;
 
     .line 90
     .line 91
     const/4 v4, 0x3
 
     .line 92
-    invoke-direct {v2, v4, p1}, LB9/i;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v2, v4, p1}, LC9/h;-><init>(ILjava/lang/Object;)V
 
     .line 93
     .line 94
@@ -244,7 +244,7 @@
     .line 98
     :cond_3
     :goto_2
-    invoke-virtual {v0, v3}, Landroidx/leanback/app/BrandedSupportFragment;->l(Z)V
+    invoke-virtual {v0, v3}, Landroidx/leanback/app/BrandedSupportFragment;->k(Z)V
 
     .line 99
     .line 100
@@ -399,7 +399,7 @@
     .line 173
     :cond_8
     :goto_3
-    invoke-virtual {v0, v1}, Landroidx/leanback/app/BrandedSupportFragment;->l(Z)V
+    invoke-virtual {v0, v1}, Landroidx/leanback/app/BrandedSupportFragment;->k(Z)V
 
     .line 174
     .line 175
@@ -408,7 +408,7 @@
 
     .line 177
     :cond_9
-    invoke-virtual {v0, v3}, Landroidx/leanback/app/BrandedSupportFragment;->l(Z)V
+    invoke-virtual {v0, v3}, Landroidx/leanback/app/BrandedSupportFragment;->k(Z)V
 
     .line 178
     .line 179

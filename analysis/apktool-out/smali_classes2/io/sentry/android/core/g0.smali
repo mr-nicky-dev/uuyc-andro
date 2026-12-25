@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/core/g0;
 .super Landroid/content/BroadcastReceiver;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -8,7 +8,7 @@
 
 .field public final b:Lio/sentry/android/core/SentryAndroidOptions;
 
-.field public final c:LKf/m;
+.field public final c:LMf/l;
 
 .field public final d:[C
 
@@ -23,7 +23,7 @@
     .line 2
     .line 3
     .line 4
-    new-instance v0, LKf/m;
+    new-instance v0, LMf/l;
 
     .line 5
     .line 6
@@ -35,12 +35,12 @@
     const/4 v3, 0x0
 
     .line 10
-    invoke-direct {v0, v1, v2, v3}, LKf/m;-><init>(JI)V
+    invoke-direct {v0, v1, v2, v3}, LMf/l;-><init>(JI)V
 
     .line 11
     .line 12
     .line 13
-    iput-object v0, p0, Lio/sentry/android/core/g0;->c:LKf/m;
+    iput-object v0, p0, Lio/sentry/android/core/g0;->c:LMf/l;
 
     .line 14
     .line 15
@@ -102,11 +102,11 @@
 
     .line 15
     .line 16
-    iget-object p1, p0, Lio/sentry/android/core/g0;->c:LKf/m;
+    iget-object p1, p0, Lio/sentry/android/core/g0;->c:LMf/l;
 
     .line 17
     .line 18
-    invoke-virtual {p1}, LKf/m;->b()Z
+    invoke-virtual {p1}, LMf/l;->b()Z
 
     .line 19
     .line 20

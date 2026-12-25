@@ -9,7 +9,7 @@ import java.util.List;
 import org.webrtc.ContextUtils;
 import org.webrtc.Logging;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class WebRtcAudioUtils {
     private static final int DEFAULT_SAMPLE_RATE_HZ = 16000;
@@ -26,8 +26,8 @@ public final class WebRtcAudioUtils {
         return Arrays.asList(BLACKLISTED_OPEN_SL_ES_MODELS).contains(Build.MODEL);
     }
 
-    private static String deviceTypeToString(int i10) {
-        switch (i10) {
+    private static String deviceTypeToString(int i7) {
+        switch (i7) {
             case 1:
                 return "TYPE_BUILTIN_EARPIECE";
             case 2:
@@ -164,15 +164,15 @@ public final class WebRtcAudioUtils {
         if (zIsVolumeFixed) {
             return;
         }
-        for (int i10 = 0; i10 < 6; i10++) {
-            int i11 = iArr[i10];
+        for (int i7 = 0; i7 < 6; i7++) {
+            int i10 = iArr[i7];
             StringBuilder sb2 = new StringBuilder();
-            sb2.append("  " + streamTypeToString(i11) + ": ");
+            sb2.append("  " + streamTypeToString(i10) + ": ");
             sb2.append("volume=");
-            sb2.append(audioManager.getStreamVolume(i11));
+            sb2.append(audioManager.getStreamVolume(i10));
             sb2.append(", max=");
-            sb2.append(audioManager.getStreamMaxVolume(i11));
-            logIsStreamMute(str, audioManager, i11, sb2);
+            sb2.append(audioManager.getStreamMaxVolume(i10));
+            logIsStreamMute(str, audioManager, i10, sb2);
             Logging.d(str, sb2.toString());
         }
     }
@@ -181,20 +181,20 @@ public final class WebRtcAudioUtils {
         Logging.d(str, "Android SDK: " + Build.VERSION.SDK_INT + ", Release: " + Build.VERSION.RELEASE + ", Brand: " + Build.BRAND + ", Device: " + Build.DEVICE + ", Id: " + Build.ID + ", Hardware: " + Build.HARDWARE + ", Manufacturer: " + Build.MANUFACTURER + ", Model: " + Build.MODEL + ", Product: " + Build.PRODUCT);
     }
 
-    private static void logIsStreamMute(String str, AudioManager audioManager, int i10, StringBuilder sb2) {
+    private static void logIsStreamMute(String str, AudioManager audioManager, int i7, StringBuilder sb2) {
         sb2.append(", muted=");
-        sb2.append(audioManager.isStreamMute(i10));
+        sb2.append(audioManager.isStreamMute(i7));
     }
 
-    public static String modeToString(int i10) {
-        if (i10 == 0) {
+    public static String modeToString(int i7) {
+        if (i7 == 0) {
             return "MODE_NORMAL";
         }
-        if (i10 == 1) {
+        if (i7 == 1) {
             return "MODE_RINGTONE";
         }
-        if (i10 != 2) {
-            return i10 != 3 ? "MODE_INVALID" : "MODE_IN_COMMUNICATION";
+        if (i7 != 2) {
+            return i7 != 3 ? "MODE_INVALID" : "MODE_IN_COMMUNICATION";
         }
         return "MODE_IN_CALL";
     }
@@ -203,9 +203,9 @@ public final class WebRtcAudioUtils {
         return Build.HARDWARE.equals("goldfish") && Build.BRAND.startsWith("generic_");
     }
 
-    public static synchronized void setDefaultSampleRateHz(int i10) {
+    public static synchronized void setDefaultSampleRateHz(int i7) {
         isDefaultSampleRateOverridden = true;
-        defaultSampleRateHz = i10;
+        defaultSampleRateHz = i7;
     }
 
     public static synchronized void setWebRtcBasedAcousticEchoCanceler(boolean z) {
@@ -220,21 +220,21 @@ public final class WebRtcAudioUtils {
         useWebRtcBasedNoiseSuppressor = z;
     }
 
-    private static String streamTypeToString(int i10) {
-        if (i10 == 0) {
+    private static String streamTypeToString(int i7) {
+        if (i7 == 0) {
             return "STREAM_VOICE_CALL";
         }
-        if (i10 == 1) {
+        if (i7 == 1) {
             return "STREAM_SYSTEM";
         }
-        if (i10 == 2) {
+        if (i7 == 2) {
             return "STREAM_RING";
         }
-        if (i10 == 3) {
+        if (i7 == 3) {
             return "STREAM_MUSIC";
         }
-        if (i10 != 4) {
-            return i10 != 5 ? "STREAM_INVALID" : "STREAM_NOTIFICATION";
+        if (i7 != 4) {
+            return i7 != 5 ? "STREAM_INVALID" : "STREAM_NOTIFICATION";
         }
         return "STREAM_ALARM";
     }

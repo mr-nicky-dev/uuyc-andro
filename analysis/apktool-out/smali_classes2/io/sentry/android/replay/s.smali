@@ -1,6 +1,6 @@
 .class public final Lio/sentry/android/replay/s;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/view/ViewTreeObserver$OnDrawListener;
@@ -11,7 +11,7 @@
 
 .field public final b:Lio/sentry/o2;
 
-.field public final c:LM3/b;
+.field public final c:Lm8/b;
 
 .field public final d:Ljava/util/concurrent/ScheduledExecutorService;
 
@@ -37,7 +37,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lio/sentry/android/replay/t;Lio/sentry/o2;LM3/b;Ljava/util/concurrent/ScheduledExecutorService;Lio/sentry/android/replay/ReplayIntegration;)V
+.method public constructor <init>(Lio/sentry/android/replay/t;Lio/sentry/o2;Lm8/b;Ljava/util/concurrent/ScheduledExecutorService;Lio/sentry/android/replay/ReplayIntegration;)V
     .locals 1
 
     .line 1
@@ -45,7 +45,7 @@
 
     .line 2
     .line 3
-    invoke-static {p3, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p3, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -63,7 +63,7 @@
 
     .line 12
     .line 13
-    iput-object p3, p0, Lio/sentry/android/replay/s;->c:LM3/b;
+    iput-object p3, p0, Lio/sentry/android/replay/s;->c:Lm8/b;
 
     .line 14
     .line 15
@@ -75,7 +75,7 @@
 
     .line 18
     .line 19
-    sget-object p2, Lye/i;->c:Lye/i;
+    sget-object p2, LAe/j;->c:LAe/j;
 
     .line 20
     .line 21
@@ -83,7 +83,7 @@
 
     .line 22
     .line 23
-    invoke-static {p2, p3}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {p2, p3}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 24
     .line 25
@@ -99,7 +99,7 @@
 
     .line 30
     .line 31
-    invoke-static {p2, p3}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {p2, p3}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 32
     .line 33
@@ -135,7 +135,7 @@
 
     .line 48
     .line 49
-    invoke-static {p1, p3}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, p3}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 50
     .line 51
@@ -156,7 +156,7 @@
     .line 58
     .line 59
     .line 60
-    invoke-static {p2, p1}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {p2, p1}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 61
     .line 62
@@ -180,7 +180,7 @@
     .line 70
     .line 71
     .line 72
-    invoke-static {p2, p1}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {p2, p1}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 73
     .line 74
@@ -259,7 +259,7 @@
 
     .line 2
     .line 3
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 4
     .line 5
@@ -324,7 +324,7 @@
 
     .line 34
     .line 35
-    invoke-static {p1, p0}, LD5/h;->h(Landroid/view/View;Lio/sentry/android/replay/s;)V
+    invoke-static {p1, p0}, LQf/l;->c(Landroid/view/View;Lio/sentry/android/replay/s;)V
 
     .line 36
     .line 37
@@ -567,7 +567,7 @@
 
     .line 62
     .line 63
-    invoke-interface {v0, v1, v3, v2}, Lio/sentry/S;->l(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
+    invoke-interface {v0, v1, v3, v2}, Lio/sentry/S;->k(Lio/sentry/U1;Ljava/lang/String;[Ljava/lang/Object;)V
 
     .line 64
     .line 65

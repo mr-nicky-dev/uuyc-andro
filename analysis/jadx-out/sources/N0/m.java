@@ -1,43 +1,43 @@
 package N0;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public final class m {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final int f9442a;
+    public final int f9942a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final long[] f9443b;
+    public final long[] f9943b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final Object[] f9444c;
+    public final Object[] f9944c;
 
-    public m(int i10, long[] jArr, Object[] objArr) {
-        this.f9442a = i10;
-        this.f9443b = jArr;
-        this.f9444c = objArr;
+    public m(int i7, long[] jArr, Object[] objArr) {
+        this.f9942a = i7;
+        this.f9943b = jArr;
+        this.f9944c = objArr;
     }
 
     public final int a(long j) {
-        int i10 = this.f9442a - 1;
-        if (i10 != -1) {
-            long[] jArr = this.f9443b;
-            int i11 = 0;
-            if (i10 != 0) {
-                while (i11 <= i10) {
-                    int i12 = (i11 + i10) >>> 1;
-                    long j10 = jArr[i12] - j;
+        int i7 = this.f9942a - 1;
+        if (i7 != -1) {
+            long[] jArr = this.f9943b;
+            int i10 = 0;
+            if (i7 != 0) {
+                while (i10 <= i7) {
+                    int i11 = (i10 + i7) >>> 1;
+                    long j10 = jArr[i11] - j;
                     if (j10 < 0) {
-                        i11 = i12 + 1;
+                        i10 = i11 + 1;
                     } else {
                         if (j10 <= 0) {
-                            return i12;
+                            return i11;
                         }
-                        i10 = i12 - 1;
+                        i7 = i11 - 1;
                     }
                 }
-                return -(i11 + 1);
+                return -(i10 + 1);
             }
             long j11 = jArr[0];
             if (j11 == j) {
@@ -52,60 +52,60 @@ public final class m {
 
     public final m b(long j, Object obj) {
         long[] jArr;
-        int i10;
-        Object[] objArr = this.f9444c;
+        int i7;
+        Object[] objArr = this.f9944c;
+        int i10 = 0;
         int i11 = 0;
-        int i12 = 0;
         for (Object obj2 : objArr) {
             if (obj2 != null) {
-                i12++;
+                i11++;
             }
         }
-        int i13 = i12 + 1;
-        long[] jArr2 = new long[i13];
-        Object[] objArr2 = new Object[i13];
-        if (i13 > 1) {
-            int i14 = 0;
+        int i12 = i11 + 1;
+        long[] jArr2 = new long[i12];
+        Object[] objArr2 = new Object[i12];
+        if (i12 > 1) {
+            int i13 = 0;
             while (true) {
-                jArr = this.f9443b;
-                i10 = this.f9442a;
-                if (i11 >= i13 || i14 >= i10) {
+                jArr = this.f9943b;
+                i7 = this.f9942a;
+                if (i10 >= i12 || i13 >= i7) {
                     break;
                 }
-                long j10 = jArr[i14];
-                Object obj3 = objArr[i14];
+                long j10 = jArr[i13];
+                Object obj3 = objArr[i13];
                 if (j10 > j) {
-                    jArr2[i11] = j;
-                    objArr2[i11] = obj;
-                    i11++;
+                    jArr2[i10] = j;
+                    objArr2[i10] = obj;
+                    i10++;
                     break;
                 }
                 if (obj3 != null) {
-                    jArr2[i11] = j10;
-                    objArr2[i11] = obj3;
-                    i11++;
+                    jArr2[i10] = j10;
+                    objArr2[i10] = obj3;
+                    i10++;
                 }
-                i14++;
+                i13++;
             }
-            if (i14 == i10) {
-                jArr2[i12] = j;
-                objArr2[i12] = obj;
+            if (i13 == i7) {
+                jArr2[i11] = j;
+                objArr2[i11] = obj;
             } else {
-                while (i11 < i13) {
-                    long j11 = jArr[i14];
-                    Object obj4 = objArr[i14];
+                while (i10 < i12) {
+                    long j11 = jArr[i13];
+                    Object obj4 = objArr[i13];
                     if (obj4 != null) {
-                        jArr2[i11] = j11;
-                        objArr2[i11] = obj4;
-                        i11++;
+                        jArr2[i10] = j11;
+                        objArr2[i10] = obj4;
+                        i10++;
                     }
-                    i14++;
+                    i13++;
                 }
             }
         } else {
             jArr2[0] = j;
             objArr2[0] = obj;
         }
-        return new m(i13, jArr2, objArr2);
+        return new m(i12, jArr2, objArr2);
     }
 }

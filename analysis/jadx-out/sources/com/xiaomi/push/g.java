@@ -18,24 +18,24 @@ import com.huawei.hms.push.constant.RemoteMessageConst;
 import com.vivo.push.PushClientConstants;
 import java.util.Map;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class g {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static a f31404a;
+    private static a f30622a;
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public interface a {
         Map<String, String> a(Context context, String str);
 
         /* JADX INFO: renamed from: a, reason: collision with other method in class */
-        boolean m505a(Context context, String str);
+        boolean m504a(Context context, String str);
 
         boolean b(Context context, String str);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public enum b {
         UNKNOWN(0),
         ALLOWED(1),
@@ -45,8 +45,8 @@ public class g {
         /* JADX INFO: renamed from: a, reason: collision with other field name */
         private final int f387a;
 
-        b(int i10) {
-            this.f387a = i10;
+        b(int i7) {
+            this.f387a = i7;
         }
 
         public int a() {
@@ -55,7 +55,7 @@ public class g {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static String m499a(Context context, String str) {
+    public static String m498a(Context context, String str) {
         PackageInfo packageInfo;
         try {
             packageInfo = context.getPackageManager().getPackageInfo(str, 16384);
@@ -66,8 +66,8 @@ public class g {
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public static boolean m504b(Context context, String str) {
-        a aVar = f31404a;
+    public static boolean m503b(Context context, String str) {
+        a aVar = f30622a;
         return aVar != null && aVar.b(context, str);
     }
 
@@ -96,7 +96,7 @@ public class g {
     }
 
     /* JADX INFO: renamed from: b, reason: collision with other method in class */
-    public static String m503b(Context context, String str) {
+    public static String m502b(Context context, String str) {
         ApplicationInfo applicationInfo;
         try {
             PackageManager packageManager = context.getPackageManager();
@@ -139,12 +139,12 @@ public class g {
     }
 
     public static int b(Context context, String str) {
-        ApplicationInfo applicationInfoM497a = m497a(context, str);
-        if (applicationInfoM497a == null) {
+        ApplicationInfo applicationInfoM496a = m496a(context, str);
+        if (applicationInfoM496a == null) {
             return 0;
         }
-        int i10 = applicationInfoM497a.icon;
-        return i10 == 0 ? applicationInfoM497a.logo : i10;
+        int i7 = applicationInfoM496a.icon;
+        return i7 == 0 ? applicationInfoM496a.logo : i7;
     }
 
     @TargetApi(19)
@@ -167,24 +167,24 @@ public class g {
                     return bVar;
                 }
                 Integer num2 = (Integer) bj.a(context.getSystemService("appops"), "checkOpNoThrow", num, Integer.valueOf(applicationInfo.uid), str);
-                int i10 = (Integer) bj.a((Class<? extends Object>) AppOpsManager.class, "MODE_ALLOWED");
-                int i11 = (Integer) bj.a((Class<? extends Object>) AppOpsManager.class, "MODE_IGNORED");
-                com.xiaomi.channel.commonutils.logger.b.b("get app mode " + num2 + "|" + i10 + "|" + i11);
-                if (i10 == null) {
-                    i10 = 0;
+                int i7 = (Integer) bj.a((Class<? extends Object>) AppOpsManager.class, "MODE_ALLOWED");
+                int i10 = (Integer) bj.a((Class<? extends Object>) AppOpsManager.class, "MODE_IGNORED");
+                com.xiaomi.channel.commonutils.logger.b.b("get app mode " + num2 + "|" + i7 + "|" + i10);
+                if (i7 == null) {
+                    i7 = 0;
                 }
-                if (i11 == null) {
-                    i11 = 1;
+                if (i10 == null) {
+                    i10 = 1;
                 }
                 if (num2 != null) {
                     if (z) {
-                        return !num2.equals(i11) ? b.ALLOWED : b.NOT_ALLOWED;
+                        return !num2.equals(i10) ? b.ALLOWED : b.NOT_ALLOWED;
                     }
-                    return num2.equals(i10) ? b.ALLOWED : b.NOT_ALLOWED;
+                    return num2.equals(i7) ? b.ALLOWED : b.NOT_ALLOWED;
                 }
                 return b.UNKNOWN;
             } catch (Throwable th) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("get app op error " + th);
+                com.xiaomi.channel.commonutils.logger.b.m164a("get app op error " + th);
             }
         } else {
             return b.UNKNOWN;
@@ -194,13 +194,13 @@ public class g {
     private static b a(Context context, ApplicationInfo applicationInfo) {
         Object systemService;
         Boolean boolValueOf;
-        int i10 = Build.VERSION.SDK_INT;
+        int i7 = Build.VERSION.SDK_INT;
         if (applicationInfo != null) {
             try {
                 if (applicationInfo.packageName.equals(context.getPackageName())) {
                     boolValueOf = Boolean.valueOf(((NotificationManager) context.getSystemService(RemoteMessageConst.NOTIFICATION)).areNotificationsEnabled());
                 } else {
-                    if (i10 >= 29) {
+                    if (i7 >= 29) {
                         systemService = bj.a(context.getSystemService(RemoteMessageConst.NOTIFICATION), "getService", new Object[0]);
                     } else {
                         systemService = context.getSystemService("security");
@@ -211,7 +211,7 @@ public class g {
                     return boolValueOf.booleanValue() ? b.ALLOWED : b.NOT_ALLOWED;
                 }
             } catch (Exception e5) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("are notifications enabled error " + e5);
+                com.xiaomi.channel.commonutils.logger.b.m164a("are notifications enabled error " + e5);
             }
             return b.UNKNOWN;
         }
@@ -220,10 +220,10 @@ public class g {
 
     public static void a(Context context, ApplicationInfo applicationInfo, boolean z) {
         Object systemService;
-        int i10 = Build.VERSION.SDK_INT;
+        int i7 = Build.VERSION.SDK_INT;
         if (b.ALLOWED != a(context, applicationInfo)) {
             try {
-                if (i10 >= 29) {
+                if (i7 >= 29) {
                     systemService = bj.a(context.getSystemService(RemoteMessageConst.NOTIFICATION), "getService", new Object[0]);
                 } else {
                     systemService = context.getSystemService("security");
@@ -232,19 +232,19 @@ public class g {
                     bj.b(systemService, "setNotificationsEnabledForPackage", applicationInfo.packageName, Integer.valueOf(applicationInfo.uid), Boolean.valueOf(z));
                 }
             } catch (Exception e5) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("set notifications enabled error " + e5);
+                com.xiaomi.channel.commonutils.logger.b.m164a("set notifications enabled error " + e5);
             }
         }
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m502a(Context context, String str) {
+    public static boolean m501a(Context context, String str) {
         if (context != null && !TextUtils.isEmpty(str)) {
-            if (!j.m670a()) {
+            if (!j.m669a()) {
                 return context.getPackageName().equals(str);
             }
-            a aVar = f31404a;
-            if (aVar != null && aVar.m505a(context, str)) {
+            a aVar = f30622a;
+            if (aVar != null && aVar.m504a(context, str)) {
                 return true;
             }
         }
@@ -252,7 +252,7 @@ public class g {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static boolean m501a(Context context) {
+    public static boolean m500a(Context context) {
         String strA = a();
         if (TextUtils.isEmpty(strA) || context == null) {
             return false;
@@ -271,38 +271,38 @@ public class g {
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    private static ApplicationInfo m497a(Context context, String str) {
+    private static ApplicationInfo m496a(Context context, String str) {
         if (str.equals(context.getPackageName())) {
             return context.getApplicationInfo();
         }
         try {
             return context.getPackageManager().getApplicationInfo(str, 0);
         } catch (PackageManager.NameNotFoundException unused) {
-            com.xiaomi.channel.commonutils.logger.b.m165a("not found app info ".concat(str));
+            com.xiaomi.channel.commonutils.logger.b.m164a("not found app info ".concat(str));
             return null;
         }
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static Drawable m498a(Context context, String str) {
-        ApplicationInfo applicationInfoM497a = m497a(context, str);
+    public static Drawable m497a(Context context, String str) {
+        ApplicationInfo applicationInfoM496a = m496a(context, str);
         Drawable drawableLoadIcon = null;
-        if (applicationInfoM497a != null) {
+        if (applicationInfoM496a != null) {
             try {
-                drawableLoadIcon = applicationInfoM497a.loadIcon(context.getPackageManager());
+                drawableLoadIcon = applicationInfoM496a.loadIcon(context.getPackageManager());
                 if (drawableLoadIcon == null) {
-                    drawableLoadIcon = applicationInfoM497a.loadLogo(context.getPackageManager());
+                    drawableLoadIcon = applicationInfoM496a.loadLogo(context.getPackageManager());
                 }
             } catch (Exception e5) {
-                com.xiaomi.channel.commonutils.logger.b.m165a("get app icon drawable failed, " + e5);
+                com.xiaomi.channel.commonutils.logger.b.m164a("get app icon drawable failed, " + e5);
             }
         }
         return drawableLoadIcon != null ? drawableLoadIcon : new ColorDrawable(0);
     }
 
     /* JADX INFO: renamed from: a, reason: collision with other method in class */
-    public static Map<String, String> m500a(Context context, String str) {
-        a aVar = f31404a;
+    public static Map<String, String> m499a(Context context, String str) {
+        a aVar = f30622a;
         if (aVar == null) {
             return null;
         }

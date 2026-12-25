@@ -1,6 +1,6 @@
 .class public abstract Landroidx/compose/runtime/e;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -8,7 +8,7 @@
 
 
 # direct methods
-.method public constructor <init>(LNe/a;)V
+.method public constructor <init>(LPe/a;)V
     .locals 1
 
     .line 1
@@ -21,7 +21,7 @@
 
     .line 5
     .line 6
-    invoke-direct {v0, p1}, LF0/V;-><init>(LNe/a;)V
+    invoke-direct {v0, p1}, LF0/V;-><init>(LPe/a;)V
 
     .line 7
     .line 8
@@ -38,7 +38,7 @@
 .method public abstract a(Ljava/lang/Object;)LF0/n0;
 .end method
 
-.method public b()LF0/V0;
+.method public b()LF0/U0;
     .locals 1
 
     .line 1
@@ -49,7 +49,7 @@
     return-object v0
 .end method
 
-.method public final c(LF0/n0;LF0/V0;)LF0/V0;
+.method public final c(LF0/n0;LF0/U0;)LF0/U0;
     .locals 3
 
     .line 1
@@ -104,7 +104,7 @@
 
     .line 25
     :cond_0
-    instance-of v0, p2, LF0/U0;
+    instance-of v0, p2, LF0/T0;
 
     .line 26
     .line 27
@@ -145,15 +145,15 @@
     move-result-object v0
 
     .line 45
-    check-cast p2, LF0/U0;
+    check-cast p2, LF0/T0;
 
     .line 46
     .line 47
-    iget-object v2, p2, LF0/U0;->a:Ljava/lang/Object;
+    iget-object v2, p2, LF0/T0;->a:Ljava/lang/Object;
 
     .line 48
     .line 49
-    invoke-static {v0, v2}, LOe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
+    invoke-static {v0, v2}, LQe/k;->a(Ljava/lang/Object;Ljava/lang/Object;)Z
 
     .line 50
     .line 51
@@ -242,7 +242,7 @@
 
     .line 91
     :cond_5
-    new-instance p2, LF0/U0;
+    new-instance p2, LF0/T0;
 
     .line 92
     .line 93
@@ -254,7 +254,7 @@
     move-result-object p1
 
     .line 97
-    invoke-direct {p2, p1}, LF0/U0;-><init>(Ljava/lang/Object;)V
+    invoke-direct {p2, p1}, LF0/T0;-><init>(Ljava/lang/Object;)V
 
     .line 98
     .line 99

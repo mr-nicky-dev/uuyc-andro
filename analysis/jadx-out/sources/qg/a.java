@@ -1,74 +1,63 @@
 package qg;
 
-import Oe.e;
-import Oe.k;
+import Qe.e;
+import Qe.k;
 import java.util.ArrayList;
-import java.util.List;
-import p370ze.l;
+import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
+import og.b;
+import og.c;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public class a {
+public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final List f43908a;
+    public final String f44155a = c.M().toString();
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public int f43909b;
+    public final LinkedHashSet f44156b = new LinkedHashSet();
 
-    public a(int i10, ArrayList arrayList) {
-        this.f43908a = (i10 & 1) != 0 ? new ArrayList() : arrayList;
-    }
+    /* JADX INFO: renamed from: c, reason: collision with root package name */
+    public final LinkedHashMap f44157c = new LinkedHashMap();
 
-    /* JADX WARN: Code duplicated, block: B:27:0x004f  */
-    /* JADX WARN: Code duplicated, block: B:33:? A[RETURN, SYNTHETIC] */
-    public Object a(e eVar) {
-        if (this.f43908a.isEmpty()) {
-            return null;
+    /* JADX INFO: renamed from: d, reason: collision with root package name */
+    public final LinkedHashSet f44158d = new LinkedHashSet();
+
+    /* JADX INFO: renamed from: e, reason: collision with root package name */
+    public final ArrayList f44159e = new ArrayList();
+
+    public final void a(b bVar) {
+        String value;
+        mg.a aVar = bVar.f43361a;
+        e eVar = aVar.f42132b;
+        tg.a aVar2 = aVar.f42133c;
+        tg.a aVar3 = aVar.f42131a;
+        StringBuilder sb2 = new StringBuilder();
+        sb2.append(xg.a.a(eVar));
+        sb2.append(':');
+        if (aVar2 == null || (value = aVar2.getValue()) == null) {
+            value = "";
         }
-        int i10 = this.f43909b;
-        List list = this.f43908a;
-        Object obj = list.get(i10);
-        if (!eVar.d(obj)) {
-            obj = null;
-        }
-        Object obj2 = obj != null ? obj : null;
-        if (obj2 != null && this.f43909b < D5.a.F(list)) {
-            this.f43909b++;
-        }
-        if (obj2 != null) {
-            return obj2;
-        }
-        for (Object obj3 : this.f43908a) {
-            if (eVar.d(obj3)) {
-                if (obj3 == null) {
-                    return null;
-                }
-                return obj3;
-            }
-        }
-        obj3 = null;
-        if (obj3 == null) {
-            return null;
-        }
-        return obj3;
+        sb2.append(value);
+        sb2.append(':');
+        sb2.append(aVar3);
+        String string = sb2.toString();
+        k.e(string, "mapping");
+        this.f44157c.put(string, bVar);
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        if (obj instanceof a) {
-            return k.a(this.f43908a, ((a) obj).f43908a);
+        if (!(obj instanceof a)) {
+            return false;
         }
-        return false;
+        return k.a(this.f44155a, ((a) obj).f44155a);
     }
 
     public final int hashCode() {
-        return this.f43908a.hashCode() * 31;
-    }
-
-    public final String toString() {
-        return "DefinitionParameters" + l.O0(this.f43908a);
+        return this.f44155a.hashCode();
     }
 }

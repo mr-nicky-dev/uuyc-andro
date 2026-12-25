@@ -1,63 +1,40 @@
 package Qb;
 
-import Aa.C0078t;
-import Bf.m;
-import Bf.n;
-import Bf.s;
-import Bf.z;
-import P.h;
-import Q8.w;
-import com.remote.app.BlinkApplication;
-import ef.C1853c0;
-import ef.D;
-import p111ha.f;
-import p156kc.i;
-import p357ye.p;
+import Pb.f;
+import Pb.g;
+import Pb.h;
+import Qe.k;
+import android.os.Bundle;
+import com.tencent.mars.xlog.Log;
+import p104gf.C1955m;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class a extends Wb.a {
+public final class a {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    public final h f12316a = new h(4);
+    public final /* synthetic */ C1955m f11908a;
 
-    /* JADX INFO: renamed from: b, reason: collision with root package name */
-    public final p f12317b;
+    public a(C1955m c1955m) {
+        this.f11908a = c1955m;
+    }
 
-    /* JADX INFO: renamed from: c, reason: collision with root package name */
-    public final p f12318c;
-
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r3v0, types: [Ce.d] */
-    /* JADX WARN: Type inference failed for: r3v1 */
-    /* JADX WARN: Type inference failed for: r3v5 */
-    /* JADX WARN: Type inference failed for: r3v6 */
-    /* JADX WARN: Type inference failed for: r3v7 */
-    public a() {
-        Long lJ;
-        m mVar;
-        BlinkApplication blinkApplication = f.f36994a;
-        ?? A6 = 0;
-        A6 = 0;
-        A6 = 0;
-        D.F(C1853c0.f34858a, null, null, new C0078t(2, A6, 12), 3);
-        z zVarF = i.f(p156kc.a.f40691f);
-        if (zVarF != null && (mVar = (m) zVarF.get("data")) != null) {
-            try {
-                s sVar = da.h.f32575a;
-                sVar.getClass();
-                A6 = sVar.a(z.Companion.serializer(), mVar);
-            } catch (Exception e5) {
-                p257rb.a.c("JsonIO", mVar.toString(), e5);
+    public final void a(String str, int i7, Bundle bundle) {
+        Object gVar;
+        String str2 = "aliPay sign resultCode: " + i7 + ", memo: " + str;
+        k.e(str2, "message");
+        Log.i("[" + p284tb.a.f46656b + "][AliPay]", str2);
+        C1955m c1955m = this.f11908a;
+        if (c1955m.w()) {
+            if (bundle == null) {
+                bundle = new Bundle();
             }
+            if (i7 != 4001) {
+                gVar = i7 != 9000 ? new g(bundle, f.f11246a, str) : new h(bundle);
+            } else {
+                gVar = new g(bundle, f.f11247b, str);
+            }
+            c1955m.resumeWith(gVar);
         }
-        z zVar = (z) A6;
-        if (zVar != null) {
-            h hVar = this.f12316a;
-            Bf.D dR = p179m5.a.R(zVar, "statistics_time_interval");
-            hVar.f11228b = (dR == null || (lJ = n.j(dR)) == null) ? 1000L : lJ.longValue();
-        }
-        this.f12317b = p179m5.a.K(new w(6));
-        this.f12318c = p179m5.a.K(new w(7));
     }
 }

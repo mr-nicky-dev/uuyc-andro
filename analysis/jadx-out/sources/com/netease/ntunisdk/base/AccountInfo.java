@@ -3,37 +3,37 @@ package com.netease.ntunisdk.base;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class AccountInfo {
     public static final String UNKNOWN = "unknown";
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private String f27234a;
+    private String f26463a;
 
     /* JADX INFO: renamed from: b, reason: collision with root package name */
-    private String f27235b;
+    private String f26464b;
 
     /* JADX INFO: renamed from: c, reason: collision with root package name */
-    private String f27236c;
+    private String f26465c;
 
     /* JADX INFO: renamed from: d, reason: collision with root package name */
-    private String f27237d;
+    private String f26466d;
 
     /* JADX INFO: renamed from: e, reason: collision with root package name */
-    private String f27238e;
+    private String f26467e;
 
     /* JADX INFO: renamed from: f, reason: collision with root package name */
-    private boolean f27239f;
+    private boolean f26468f;
 
     /* JADX INFO: renamed from: g, reason: collision with root package name */
-    private double f27240g;
+    private double f26469g;
 
     /* JADX INFO: renamed from: h, reason: collision with root package name */
-    private long f27241h;
+    private long f26470h;
 
     /* JADX INFO: renamed from: i, reason: collision with root package name */
-    private String f27242i;
+    private String f26471i;
     private String j;
 
     public AccountInfo() {
@@ -70,35 +70,35 @@ public class AccountInfo {
     }
 
     public String getAccountId() {
-        return this.f27234a;
+        return this.f26463a;
     }
 
     public String getIcon() {
-        return this.f27238e;
+        return this.f26467e;
     }
 
     public String getIdType() {
-        return this.f27235b;
+        return this.f26464b;
     }
 
     public String getNickname() {
-        return this.f27237d;
+        return this.f26466d;
     }
 
     public long getRank() {
-        return this.f27241h;
+        return this.f26470h;
     }
 
     public double getRankScore() {
-        return this.f27240g;
+        return this.f26469g;
     }
 
     public String getRelationType() {
-        return this.f27236c;
+        return this.f26465c;
     }
 
     public String getRemark() {
-        return this.f27242i;
+        return this.f26471i;
     }
 
     public String getStatusMessage() {
@@ -106,43 +106,43 @@ public class AccountInfo {
     }
 
     public boolean isInGame() {
-        return this.f27239f;
+        return this.f26468f;
     }
 
     public void setAccountId(String str) {
-        this.f27234a = str;
+        this.f26463a = str;
     }
 
     public void setIcon(String str) {
-        this.f27238e = str;
+        this.f26467e = str;
     }
 
     public void setIdType(String str) {
-        this.f27235b = str;
+        this.f26464b = str;
     }
 
     public void setInGame(boolean z) {
-        this.f27239f = z;
+        this.f26468f = z;
     }
 
     public void setNickname(String str) {
-        this.f27237d = str;
+        this.f26466d = str;
     }
 
     public void setRank(long j) {
-        this.f27241h = j;
+        this.f26470h = j;
     }
 
     public void setRankScore(double d9) {
-        this.f27240g = d9;
+        this.f26469g = d9;
     }
 
     public void setRelationType(String str) {
-        this.f27236c = str;
+        this.f26465c = str;
     }
 
     public void setRemark(String str) {
-        this.f27242i = str;
+        this.f26471i = str;
     }
 
     public void setStatusMessage(String str) {

@@ -1,6 +1,6 @@
 .class final Landroidx/compose/runtime/ParcelableSnapshotMutableIntState;
 .super LF0/H0;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
 .implements Landroid/os/Parcelable;
@@ -54,12 +54,12 @@
     .locals 4
 
     .line 1
-    invoke-direct {p0}, LQ0/z;-><init>()V
+    invoke-direct {p0}, LQ0/A;-><init>()V
 
     .line 2
     .line 3
     .line 4
-    invoke-static {}, LQ0/m;->k()LQ0/g;
+    invoke-static {}, LQ0/n;->k()LQ0/g;
 
     .line 5
     .line 6
@@ -107,7 +107,7 @@
     .line 26
     .line 27
     .line 28
-    iput-object v0, v1, LQ0/A;->b:LQ0/A;
+    iput-object v0, v1, LQ0/B;->b:LQ0/B;
 
     .line 29
     .line 30

@@ -7,7 +7,7 @@ import android.content.Intent;
 import android.os.Build;
 import android.os.SystemClock;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 class fj implements fi.a {
 
@@ -18,7 +18,7 @@ class fj implements fi.a {
     private PendingIntent f350a = null;
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private volatile long f31316a = 0;
+    private volatile long f30533a = 0;
 
     public fj(Context context) {
         this.f351a = null;
@@ -27,13 +27,13 @@ class fj implements fi.a {
 
     public void a(Intent intent, long j) {
         AlarmManager alarmManager = (AlarmManager) this.f351a.getSystemService("alarm");
-        int i10 = Build.VERSION.SDK_INT;
-        if (i10 >= 31) {
+        int i7 = Build.VERSION.SDK_INT;
+        if (i7 >= 31) {
             this.f350a = PendingIntent.getBroadcast(this.f351a, 0, intent, 33554432);
         } else {
             this.f350a = PendingIntent.getBroadcast(this.f351a, 0, intent, 0);
         }
-        if (i10 < 31 || j.m671a(this.f351a)) {
+        if (i7 < 31 || j.m670a(this.f351a)) {
             bj.a((Object) alarmManager, "setExactAndAllowWhileIdle", 2, Long.valueOf(j), this.f350a);
         } else {
             alarmManager.set(2, j, this.f350a);
@@ -51,23 +51,23 @@ class fj implements fi.a {
 
     @Override // com.xiaomi.push.fi.a
     public void a(boolean z) {
-        long jM853a = com.xiaomi.push.service.q.a(this.f351a).m853a();
-        if (z || this.f31316a != 0) {
+        long jM852a = com.xiaomi.push.service.q.a(this.f351a).m852a();
+        if (z || this.f30533a != 0) {
             if (z) {
                 a();
             }
             long jElapsedRealtime = SystemClock.elapsedRealtime();
-            if (z || this.f31316a == 0) {
-                this.f31316a = (jM853a - (jElapsedRealtime % jM853a)) + jElapsedRealtime;
-            } else if (this.f31316a <= jElapsedRealtime) {
-                this.f31316a += jM853a;
-                if (this.f31316a < jElapsedRealtime) {
-                    this.f31316a = jElapsedRealtime + jM853a;
+            if (z || this.f30533a == 0) {
+                this.f30533a = (jM852a - (jElapsedRealtime % jM852a)) + jElapsedRealtime;
+            } else if (this.f30533a <= jElapsedRealtime) {
+                this.f30533a += jM852a;
+                if (this.f30533a < jElapsedRealtime) {
+                    this.f30533a = jElapsedRealtime + jM852a;
                 }
             }
-            Intent intent = new Intent(com.xiaomi.push.service.bk.f32153q);
+            Intent intent = new Intent(com.xiaomi.push.service.bk.f31373q);
             intent.setPackage(this.f351a.getPackageName());
-            a(intent, this.f31316a);
+            a(intent, this.f30533a);
         }
     }
 
@@ -80,15 +80,15 @@ class fj implements fi.a {
             } finally {
                 this.f350a = null;
                 com.xiaomi.channel.commonutils.logger.b.c("[Alarm] unregister timer");
-                this.f31316a = 0L;
+                this.f30533a = 0L;
             }
         }
-        this.f31316a = 0L;
+        this.f30533a = 0L;
     }
 
     @Override // com.xiaomi.push.fi.a
     /* JADX INFO: renamed from: a */
-    public boolean mo489a() {
-        return this.f31316a != 0;
+    public boolean mo488a() {
+        return this.f30533a != 0;
     }
 }

@@ -17,7 +17,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Comparator;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class WindowHelper {
     private static boolean sArrayListWindowViews = false;
@@ -70,22 +70,22 @@ public class WindowHelper {
         if (!(view instanceof ViewGroup)) {
             return null;
         }
-        int i10 = 0;
+        int i7 = 0;
         while (true) {
             ViewGroup viewGroup = (ViewGroup) view;
-            if (i10 >= viewGroup.getChildCount()) {
+            if (i7 >= viewGroup.getChildCount()) {
                 return null;
             }
-            View viewFindMenuItemView = findMenuItemView(viewGroup.getChildAt(i10), menuItem);
+            View viewFindMenuItemView = findMenuItemView(viewGroup.getChildAt(i7), menuItem);
             if (viewFindMenuItemView != null) {
                 return viewFindMenuItemView;
             }
-            i10++;
+            i7++;
         }
     }
 
     private static View findTabView(View view, String str) {
-        int i10 = 0;
+        int i7 = 0;
         if (TextUtils.equals(str, getTabHostTag(view))) {
             return (View) ReflectUtil.callMethod(view, "getCurrentTabView", new Object[0]);
         }
@@ -94,14 +94,14 @@ public class WindowHelper {
         }
         while (true) {
             ViewGroup viewGroup = (ViewGroup) view;
-            if (i10 >= viewGroup.getChildCount()) {
+            if (i7 >= viewGroup.getChildCount()) {
                 return null;
             }
-            View viewFindTabView = findTabView(viewGroup.getChildAt(i10), str);
+            View viewFindTabView = findTabView(viewGroup.getChildAt(i7), str);
             if (viewFindTabView != null) {
                 return viewFindTabView;
             }
-            i10++;
+            i7++;
         }
     }
 
@@ -157,17 +157,17 @@ public class WindowHelper {
     private static String getSubWindowPrefix(View view) {
         ViewGroup.LayoutParams layoutParams = view.getLayoutParams();
         if (layoutParams != null && (layoutParams instanceof WindowManager.LayoutParams)) {
-            int i10 = ((WindowManager.LayoutParams) layoutParams).type;
-            if (i10 == 1) {
+            int i7 = ((WindowManager.LayoutParams) layoutParams).type;
+            if (i7 == 1) {
                 return sMainWindowPrefix;
             }
-            if (i10 < 99 && view.getClass() == sPhoneWindowClazz) {
+            if (i7 < 99 && view.getClass() == sPhoneWindowClazz) {
                 return sDialogWindowPrefix;
             }
-            if (i10 < 1999 && view.getClass() == sPopupWindowClazz) {
+            if (i7 < 1999 && view.getClass() == sPopupWindowClazz) {
                 return sPopupWindowPrefix;
             }
-            if (i10 < 2999) {
+            if (i7 < 2999) {
                 return sCustomWindowPrefix;
             }
         }

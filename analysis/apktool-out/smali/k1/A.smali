@@ -1,6 +1,6 @@
 .class public final Lk1/A;
 .super Lk1/f;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # virtual methods
@@ -8,7 +8,7 @@
     .locals 1
 
     .line 1
-    sget-object v0, Lr1/h0;->u:LF0/T0;
+    sget-object v0, Lr1/g0;->u:LF0/S0;
 
     .line 2
     .line 3
@@ -76,7 +76,7 @@
     return p1
 .end method
 
-.method public final bridge synthetic h()Ljava/lang/Object;
+.method public final bridge synthetic j()Ljava/lang/Object;
     .locals 1
 
     .line 1

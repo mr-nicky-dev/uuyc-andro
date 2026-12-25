@@ -7,7 +7,7 @@ import com.netease.ntunisdk.base.constant.a;
 import org.json.JSONException;
 import org.json.JSONObject;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class SdkAccount extends SdkState {
     public String sdkuid;
@@ -47,19 +47,19 @@ public class SdkAccount extends SdkState {
                     if (iIntValue == 1) {
                         a aVar = a.Cancel;
                         this.code = aVar.ordinal();
-                        this.message = aVar.f27916d;
+                        this.message = aVar.f27145d;
                         return;
                     } else if (iIntValue == 12) {
                         a aVar2 = a.NeedRelogin;
                         this.code = aVar2.ordinal();
-                        this.message = aVar2.f27916d;
+                        this.message = aVar2.f27145d;
                         return;
                     } else if (iIntValue != 13 && iIntValue != 130) {
                         a aVar3 = a.Fail;
                         this.code = aVar3.ordinal();
                         String propStr = SdkMgr.getInst().getPropStr(ConstProp.UNISDK_LOGIN_ERR_MSG, null);
                         if (TextUtils.isEmpty(propStr)) {
-                            this.message = aVar3.f27916d;
+                            this.message = aVar3.f27145d;
                             return;
                         } else {
                             this.message = propStr;
@@ -69,7 +69,7 @@ public class SdkAccount extends SdkState {
                 }
                 a aVar4 = a.Suc;
                 this.code = aVar4.ordinal();
-                this.message = aVar4.f27916d;
+                this.message = aVar4.f27145d;
                 this.sdkuid = SdkMgr.getInst().getPropStr(ConstProp.UID);
                 this.token = SdkMgr.getInst().getPropStr(ConstProp.UNISDK_JF_GAS_TOKEN);
             }

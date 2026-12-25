@@ -1,9 +1,9 @@
 .class public final LV5/a;
 .super Ljava/lang/Object;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements LUf/G;
+.implements LWf/G;
 
 
 # instance fields
@@ -129,7 +129,7 @@
     return-void
 .end method
 
-.method public final h(LUf/j;J)J
+.method public final f0(LWf/j;J)J
     .locals 5
 
     .line 1
@@ -204,7 +204,7 @@
     .line 31
     .line 32
     .line 33
-    invoke-virtual {p1, v0}, LUf/j;->write(Ljava/nio/ByteBuffer;)I
+    invoke-virtual {p1, v0}, LWf/j;->write(Ljava/nio/ByteBuffer;)I
 
     .line 34
     .line 35
@@ -224,7 +224,7 @@
 
     .line 40
     .line 41
-    invoke-static {p1, v0}, LOe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {p1, v0}, LQe/k;->e(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 42
     .line 43
@@ -295,12 +295,12 @@
 
     .line 72
     .line 73
-    invoke-static {v0, p2}, LOe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
+    invoke-static {v0, p2}, LQe/k;->d(Ljava/lang/Object;Ljava/lang/String;)V
 
     .line 74
     .line 75
     .line 76
-    invoke-virtual {p1, v0}, LUf/j;->write(Ljava/nio/ByteBuffer;)I
+    invoke-virtual {p1, v0}, LWf/j;->write(Ljava/nio/ByteBuffer;)I
 
     .line 77
     .line 78
@@ -324,7 +324,7 @@
     .end packed-switch
 .end method
 
-.method public final timeout()LUf/I;
+.method public final timeout()LWf/I;
     .locals 1
 
     .line 1
@@ -337,7 +337,7 @@
     .line 4
     .line 5
     .line 6
-    sget-object v0, LUf/I;->d:LUf/H;
+    sget-object v0, LWf/I;->d:LWf/H;
 
     .line 7
     .line 8
@@ -345,7 +345,7 @@
 
     .line 9
     :pswitch_0
-    sget-object v0, LUf/I;->d:LUf/H;
+    sget-object v0, LWf/I;->d:LWf/H;
 
     .line 10
     .line 11

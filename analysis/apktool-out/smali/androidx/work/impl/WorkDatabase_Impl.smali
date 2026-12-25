@@ -1,6 +1,6 @@
 .class public final Landroidx/work/impl/WorkDatabase_Impl;
 .super Landroidx/work/impl/WorkDatabase;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 
 # instance fields
@@ -34,7 +34,7 @@
 
 
 # virtual methods
-.method public final d()Lg3/i;
+.method public final d()Lg3/j;
     .locals 10
 
     .line 1
@@ -59,7 +59,7 @@
     .line 10
     .line 11
     .line 12
-    new-instance v1, Lg3/i;
+    new-instance v1, Lg3/j;
 
     .line 13
     .line 14
@@ -99,7 +99,7 @@
     move-result-object v3
 
     .line 32
-    invoke-direct {v1, p0, v0, v2, v3}, Lg3/i;-><init>(Landroidx/work/impl/WorkDatabase_Impl;Ljava/util/HashMap;Ljava/util/HashMap;[Ljava/lang/String;)V
+    invoke-direct {v1, p0, v0, v2, v3}, Lg3/j;-><init>(Landroidx/work/impl/WorkDatabase_Impl;Ljava/util/HashMap;Ljava/util/HashMap;[Ljava/lang/String;)V
 
     .line 33
     .line 34
@@ -107,7 +107,7 @@
     return-object v1
 .end method
 
-.method public final e(Lg3/b;)Ln3/d;
+.method public final e(Lg3/c;)Ln3/d;
     .locals 6
 
     .line 1
@@ -115,25 +115,25 @@
 
     .line 2
     .line 3
-    new-instance v0, Lm8/b;
+    new-instance v0, Lt8/b;
 
     .line 4
     .line 5
-    const/16 v1, 0xb
+    const/16 v1, 0x8
 
     .line 6
     .line 7
-    invoke-direct {v0, v1, p0}, Lm8/b;-><init>(ILjava/lang/Object;)V
+    invoke-direct {v0, v1, p0}, Lt8/b;-><init>(ILjava/lang/Object;)V
 
     .line 8
     .line 9
     .line 10
-    invoke-direct {v3, p1, v0}, La4/d;-><init>(Lg3/b;Lm8/b;)V
+    invoke-direct {v3, p1, v0}, La4/d;-><init>(Lg3/c;Lt8/b;)V
 
     .line 11
     .line 12
     .line 13
-    iget-object v0, p1, Lg3/b;->f:Ljava/lang/Object;
+    iget-object v0, p1, Lg3/c;->f:Ljava/lang/Object;
 
     .line 14
     .line 15
@@ -144,7 +144,7 @@
 
     .line 17
     .line 18
-    iget-object v2, p1, Lg3/b;->c:Ljava/lang/String;
+    iget-object v2, p1, Lg3/c;->c:Ljava/lang/String;
 
     .line 19
     .line 20
@@ -158,12 +158,12 @@
     const/4 v5, 0x0
 
     .line 24
-    invoke-direct/range {v0 .. v5}, Ln3/b;-><init>(Landroid/content/Context;Ljava/lang/String;LD9/L;ZZ)V
+    invoke-direct/range {v0 .. v5}, Ln3/b;-><init>(Landroid/content/Context;Ljava/lang/String;LE9/J;ZZ)V
 
     .line 25
     .line 26
     .line 27
-    iget-object p1, p1, Lg3/b;->g:Ljava/lang/Object;
+    iget-object p1, p1, Lg3/c;->g:Ljava/lang/Object;
 
     .line 28
     .line 29
@@ -271,7 +271,7 @@
     .line 4
     .line 5
     .line 6
-    new-instance v0, LM3/d;
+    new-instance v0, LM3/c;
 
     .line 7
     .line 8
@@ -287,7 +287,7 @@
 
     .line 13
     .line 14
-    invoke-direct {v0, v3, v1, v2}, LM3/d;-><init>(III)V
+    invoke-direct {v0, v3, v1, v2}, LM3/c;-><init>(III)V
 
     .line 15
     .line 16
@@ -297,7 +297,7 @@
     .line 18
     .line 19
     .line 20
-    new-instance v0, LM3/d;
+    new-instance v0, LM3/c;
 
     .line 21
     .line 22
@@ -305,7 +305,7 @@
 
     .line 23
     .line 24
-    invoke-direct {v0, v1}, LM3/d;-><init>(I)V
+    invoke-direct {v0, v1}, LM3/c;-><init>(I)V
 
     .line 25
     .line 26
@@ -315,7 +315,7 @@
     .line 28
     .line 29
     .line 30
-    new-instance v0, LM3/d;
+    new-instance v0, LM3/c;
 
     .line 31
     .line 32
@@ -331,7 +331,7 @@
 
     .line 37
     .line 38
-    invoke-direct {v0, v2, v3, v1}, LM3/d;-><init>(III)V
+    invoke-direct {v0, v2, v3, v1}, LM3/c;-><init>(III)V
 
     .line 39
     .line 40
@@ -341,7 +341,7 @@
     .line 42
     .line 43
     .line 44
-    new-instance v0, LM3/d;
+    new-instance v0, LM3/c;
 
     .line 45
     .line 46
@@ -353,7 +353,7 @@
 
     .line 49
     .line 50
-    invoke-direct {v0, v3, v2, v1}, LM3/d;-><init>(III)V
+    invoke-direct {v0, v3, v2, v1}, LM3/c;-><init>(III)V
 
     .line 51
     .line 52
@@ -363,7 +363,7 @@
     .line 54
     .line 55
     .line 56
-    new-instance v0, LM3/d;
+    new-instance v0, LM3/c;
 
     .line 57
     .line 58
@@ -375,7 +375,7 @@
 
     .line 61
     .line 62
-    invoke-direct {v0, v2, v1, v3}, LM3/d;-><init>(III)V
+    invoke-direct {v0, v2, v1, v3}, LM3/c;-><init>(III)V
 
     .line 63
     .line 64
@@ -385,7 +385,7 @@
     .line 66
     .line 67
     .line 68
-    new-instance v0, LM3/d;
+    new-instance v0, LM3/c;
 
     .line 69
     .line 70
@@ -393,7 +393,7 @@
 
     .line 71
     .line 72
-    invoke-direct {v0, v1}, LM3/d;-><init>(I)V
+    invoke-direct {v0, v1}, LM3/c;-><init>(I)V
 
     .line 73
     .line 74
@@ -403,7 +403,7 @@
     .line 76
     .line 77
     .line 78
-    new-instance v0, LM3/d;
+    new-instance v0, LM3/c;
 
     .line 79
     .line 80
@@ -419,7 +419,7 @@
 
     .line 85
     .line 86
-    invoke-direct {v0, v3, v1, v2}, LM3/d;-><init>(III)V
+    invoke-direct {v0, v3, v1, v2}, LM3/c;-><init>(III)V
 
     .line 87
     .line 88
@@ -429,7 +429,7 @@
     .line 90
     .line 91
     .line 92
-    new-instance v0, LM3/d;
+    new-instance v0, LM3/c;
 
     .line 93
     .line 94
@@ -445,7 +445,7 @@
 
     .line 99
     .line 100
-    invoke-direct {v0, v3, v1, v2}, LM3/d;-><init>(III)V
+    invoke-direct {v0, v3, v1, v2}, LM3/c;-><init>(III)V
 
     .line 101
     .line 102
@@ -567,7 +567,7 @@
 .end method
 
 .method public final l()LU3/e;
-    .locals 1
+    .locals 2
 
     .line 1
     iget-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->r:LU3/e;
@@ -602,48 +602,65 @@
 
     .line 14
     .line 15
-    invoke-direct {v0, p0}, LU3/e;-><init>(Landroidx/work/impl/WorkDatabase;)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 16
     .line 17
     .line 18
-    iput-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->r:LU3/e;
+    iput-object p0, v0, LU3/e;->a:Ljava/lang/Object;
 
     .line 19
     .line 20
-    goto :goto_0
+    new-instance v1, LU3/b;
 
     .line 21
+    .line 22
+    invoke-direct {v1, p0}, LU3/b;-><init>(Landroidx/work/impl/WorkDatabase;)V
+
+    .line 23
+    .line 24
+    .line 25
+    iput-object v1, v0, LU3/e;->b:Ljava/lang/Object;
+
+    .line 26
+    .line 27
+    iput-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->r:LU3/e;
+
+    .line 28
+    .line 29
+    goto :goto_0
+
+    .line 30
     :catchall_0
     move-exception v0
 
-    .line 22
+    .line 31
     goto :goto_1
 
-    .line 23
+    .line 32
     :cond_1
     :goto_0
     iget-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->r:LU3/e;
 
-    .line 24
-    .line 25
+    .line 33
+    .line 34
     monitor-exit p0
 
-    .line 26
+    .line 35
     return-object v0
 
-    .line 27
+    .line 36
     :goto_1
     monitor-exit p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 28
+    .line 37
     throw v0
 .end method
 
 .method public final q()LU3/i;
-    .locals 3
+    .locals 1
 
     .line 1
     iget-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->o:LU3/i;
@@ -678,100 +695,48 @@
 
     .line 14
     .line 15
-    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+    invoke-direct {v0, p0}, LU3/i;-><init>(Landroidx/work/impl/WorkDatabase_Impl;)V
 
     .line 16
     .line 17
     .line 18
-    iput-object p0, v0, LU3/i;->a:Ljava/lang/Object;
+    iput-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->o:LU3/i;
 
     .line 19
     .line 20
-    new-instance v1, LU3/b;
-
-    .line 21
-    .line 22
-    const/4 v2, 0x2
-
-    .line 23
-    invoke-direct {v1, p0, v2}, LU3/b;-><init>(Landroidx/work/impl/WorkDatabase;I)V
-
-    .line 24
-    .line 25
-    .line 26
-    iput-object v1, v0, LU3/i;->b:Ljava/lang/Object;
-
-    .line 27
-    .line 28
-    new-instance v1, LU3/h;
-
-    .line 29
-    .line 30
-    const/4 v2, 0x0
-
-    .line 31
-    invoke-direct {v1, p0, v2}, LU3/h;-><init>(Landroidx/work/impl/WorkDatabase;I)V
-
-    .line 32
-    .line 33
-    .line 34
-    iput-object v1, v0, LU3/i;->c:Ljava/lang/Object;
-
-    .line 35
-    .line 36
-    new-instance v1, LU3/h;
-
-    .line 37
-    .line 38
-    const/4 v2, 0x1
-
-    .line 39
-    invoke-direct {v1, p0, v2}, LU3/h;-><init>(Landroidx/work/impl/WorkDatabase;I)V
-
-    .line 40
-    .line 41
-    .line 42
-    iput-object v1, v0, LU3/i;->d:Ljava/lang/Object;
-
-    .line 43
-    .line 44
-    iput-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->o:LU3/i;
-
-    .line 45
-    .line 46
     goto :goto_0
 
-    .line 47
+    .line 21
     :catchall_0
     move-exception v0
 
-    .line 48
+    .line 22
     goto :goto_1
 
-    .line 49
+    .line 23
     :cond_1
     :goto_0
     iget-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->o:LU3/i;
 
-    .line 50
-    .line 51
+    .line 24
+    .line 25
     monitor-exit p0
 
-    .line 52
+    .line 26
     return-object v0
 
-    .line 53
+    .line 27
     :goto_1
     monitor-exit p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 54
+    .line 28
     throw v0
 .end method
 
 .method public final s()LU3/l;
-    .locals 1
+    .locals 3
 
     .line 1
     iget-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->p:LU3/l;
@@ -806,43 +771,63 @@
 
     .line 14
     .line 15
-    invoke-direct {v0, p0}, LU3/l;-><init>(Landroidx/work/impl/WorkDatabase_Impl;)V
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
 
     .line 16
     .line 17
     .line 18
-    iput-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->p:LU3/l;
+    iput-object p0, v0, LU3/l;->a:Ljava/lang/Object;
 
     .line 19
     .line 20
-    goto :goto_0
+    new-instance v1, LU3/b;
 
     .line 21
+    .line 22
+    const/4 v2, 0x3
+
+    .line 23
+    invoke-direct {v1, p0, v2}, LU3/b;-><init>(Landroidx/work/impl/WorkDatabase;I)V
+
+    .line 24
+    .line 25
+    .line 26
+    iput-object v1, v0, LU3/l;->b:Ljava/lang/Object;
+
+    .line 27
+    .line 28
+    iput-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->p:LU3/l;
+
+    .line 29
+    .line 30
+    goto :goto_0
+
+    .line 31
     :catchall_0
     move-exception v0
 
-    .line 22
+    .line 32
     goto :goto_1
 
-    .line 23
+    .line 33
     :cond_1
     :goto_0
     iget-object v0, p0, Landroidx/work/impl/WorkDatabase_Impl;->p:LU3/l;
 
-    .line 24
-    .line 25
+    .line 34
+    .line 35
     monitor-exit p0
 
-    .line 26
+    .line 36
     return-object v0
 
-    .line 27
+    .line 37
     :goto_1
     monitor-exit p0
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    .line 28
+    .line 38
     throw v0
 .end method
 

@@ -7,7 +7,7 @@ import java.lang.reflect.Method;
 import java.util.HashSet;
 import java.util.Set;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ReflectUtil {
 
@@ -17,8 +17,8 @@ public class ReflectUtil {
 
     public static <T> T callMethod(Object obj, String str, Object... objArr) {
         Class[] clsArr = new Class[objArr.length];
-        for (int i10 = 0; i10 < objArr.length; i10++) {
-            clsArr[i10] = objArr[i10].getClass();
+        for (int i7 = 0; i7 < objArr.length; i7++) {
+            clsArr[i7] = objArr[i7].getClass();
         }
         Method method = getMethod(obj.getClass(), str, clsArr);
         if (method == null) {
@@ -36,8 +36,8 @@ public class ReflectUtil {
             return null;
         }
         Class[] clsArr = new Class[objArr.length];
-        for (int i10 = 0; i10 < objArr.length; i10++) {
-            clsArr[i10] = objArr[i10].getClass();
+        for (int i7 = 0; i7 < objArr.length; i7++) {
+            clsArr[i7] = objArr[i7].getClass();
         }
         Method method = getMethod(cls, str, clsArr);
         if (method != null) {
@@ -136,17 +136,17 @@ public class ReflectUtil {
             return null;
         }
         Class<?> cls = null;
-        for (int i10 = 0; i10 < strArr.length; i10++) {
+        for (int i7 = 0; i7 < strArr.length; i7++) {
             try {
                 LruCache<String, Class<?>> lruCache = mObjectLruCache;
-                Class<?> cls2 = lruCache.get(strArr[i10]);
-                if (cls2 == null && !mObjectSet.contains(strArr[i10])) {
-                    cls2 = Class.forName(strArr[i10]);
-                    lruCache.put(strArr[i10], cls2);
+                Class<?> cls2 = lruCache.get(strArr[i7]);
+                if (cls2 == null && !mObjectSet.contains(strArr[i7])) {
+                    cls2 = Class.forName(strArr[i7]);
+                    lruCache.put(strArr[i7], cls2);
                 }
                 cls = cls2;
             } catch (Throwable unused) {
-                mObjectSet.add(strArr[i10]);
+                mObjectSet.add(strArr[i7]);
                 cls = null;
             }
             if (cls != null) {

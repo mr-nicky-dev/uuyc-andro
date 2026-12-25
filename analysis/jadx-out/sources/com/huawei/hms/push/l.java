@@ -13,12 +13,12 @@ import com.huawei.hms.push.utils.ha.PushBaseAnalytics;
 import com.huawei.hms.support.log.HMSLog;
 import com.vivo.push.PushClientConstants;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 public class l {
 
     /* JADX INFO: renamed from: a, reason: collision with root package name */
-    private static final String f26237a = "l";
+    private static final String f25469a = "l";
 
     public static void a(Context context, String str, String str2, String str3) {
         PushBaseAnalytics pushAnalytics = PushAnalyticsCenter.getInstance().getPushAnalytics();
@@ -26,7 +26,7 @@ public class l {
             return;
         }
         Bundle bundleA = a(context, str, str2);
-        HMSLog.i(f26237a, "eventId:" + str3);
+        HMSLog.i(f25469a, "eventId:" + str3);
         pushAnalytics.report(context, str3, bundleA);
     }
 
@@ -52,7 +52,7 @@ public class l {
             return;
         }
         bundle.putString(HianalyticsBaseData.SDK_VERSION, String.valueOf(61200300));
-        HMSLog.i(f26237a, "eventId:" + str);
+        HMSLog.i(f25469a, "eventId:" + str);
         pushAnalytics.report(context, str, bundle);
     }
 }

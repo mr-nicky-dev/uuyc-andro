@@ -26,7 +26,7 @@ import java.util.LinkedList;
 import java.util.List;
 import java.util.concurrent.CountDownLatch;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SAOaidHelper {
     private static final String TAG = "SA.SAOaidHelper";
@@ -47,7 +47,7 @@ public class SAOaidHelper {
     private static String mOidCertFilePath = null;
     private static String mReflectionOAID = "";
 
-    /* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+    /* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
     public static class IdentifyListenerHandler implements InvocationHandler {
         @Override // java.lang.reflect.InvocationHandler
         public Object invoke(Object obj, Method method, Object[] objArr) throws Throwable {
@@ -75,8 +75,8 @@ public class SAOaidHelper {
 
     private static boolean allZero(String str) {
         String strReplace = str.replace(Constants.ACCEPT_TIME_SEPARATOR_SERVER, "").replace("#", "").replace("_", "");
-        for (int i10 = 0; i10 < strReplace.length(); i10++) {
-            if (strReplace.charAt(i10) != '0') {
+        for (int i7 = 0; i7 < strReplace.length(); i7++) {
+            if (strReplace.charAt(i7) != '0') {
                 return false;
             }
         }
@@ -108,8 +108,8 @@ public class SAOaidHelper {
         }
     }
 
-    private static void getOAIDReflect(Context context, int i10) {
-        if (i10 == 0) {
+    private static void getOAIDReflect(Context context, int i7) {
+        if (i7 == 0) {
             return;
         }
         try {
@@ -121,9 +121,9 @@ public class SAOaidHelper {
             int iIntValue = ((Integer) mMidSDKHelper.getDeclaredMethod("InitSdk", Context.class, Boolean.TYPE, mIdentifyListener).invoke(null, context, Boolean.TRUE, Proxy.newProxyInstance(context.getClassLoader(), new Class[]{mIdentifyListener}, new IdentifyListenerHandler()))).intValue();
             SALog.i(TAG, "MdidSdkHelper ErrorCode : " + iIntValue);
             if (iIntValue != 1008614 && iIntValue != 1008610) {
-                i10--;
-                getOAIDReflect(context, i10);
-                if (i10 == 0) {
+                i7--;
+                getOAIDReflect(context, i7);
+                if (i7 == 0) {
                     mCountDownLatch.countDown();
                 }
             }
@@ -139,9 +139,9 @@ public class SAOaidHelper {
             }).start();
         } catch (Throwable th) {
             SALog.i(TAG, th.getMessage());
-            int i11 = i10 - 1;
-            getOAIDReflect(context, i11);
-            if (i11 == 0) {
+            int i10 = i7 - 1;
+            getOAIDReflect(context, i10);
+            if (i10 == 0) {
                 mCountDownLatch.countDown();
             }
         }

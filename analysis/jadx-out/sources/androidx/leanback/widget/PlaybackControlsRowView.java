@@ -7,7 +7,7 @@ import android.view.KeyEvent;
 import android.view.View;
 import android.widget.LinearLayout;
 
-/* JADX INFO: compiled from: r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9 */
+/* JADX INFO: compiled from: r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4 */
 /* JADX INFO: loaded from: classes.dex */
 class PlaybackControlsRowView extends LinearLayout {
     public PlaybackControlsRowView(Context context, AttributeSet attributeSet) {
@@ -25,10 +25,10 @@ class PlaybackControlsRowView extends LinearLayout {
     }
 
     @Override // android.view.ViewGroup
-    public final boolean onRequestFocusInDescendants(int i10, Rect rect) {
+    public final boolean onRequestFocusInDescendants(int i7, Rect rect) {
         View viewFindFocus = findFocus();
-        if (viewFindFocus == null || !viewFindFocus.requestFocus(i10, rect)) {
-            return super.onRequestFocusInDescendants(i10, rect);
+        if (viewFindFocus == null || !viewFindFocus.requestFocus(i7, rect)) {
+            return super.onRequestFocusInDescendants(i7, rect);
         }
         return true;
     }

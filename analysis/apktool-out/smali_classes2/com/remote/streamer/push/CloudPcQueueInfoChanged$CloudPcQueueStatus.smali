@@ -1,9 +1,9 @@
 .class public final enum Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;
 .super Ljava/lang/Enum;
-.source "r8-map-id-035cb487916edeaaee7339433aa138750c0722929ddf6d289535f1966af777f9"
+.source "r8-map-id-097e949ed9e0e5b7484f41ce55e34fa3c63944691193d1cc4115eab98118e8e4"
 
 # interfaces
-.implements Lda/f;
+.implements Lfa/f;
 
 
 # annotations
@@ -28,24 +28,24 @@
         "Ljava/lang/Enum<",
         "Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;",
         ">;",
-        "Lda/f;"
+        "Lfa/f;"
     }
 .end annotation
 
-.annotation runtime Lwf/h;
+.annotation runtime Lyf/h;
     with = Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus$Serializer;
 .end annotation
 
 
 # static fields
-.field private static final synthetic $ENTRIES:LFe/a;
+.field private static final synthetic $ENTRIES:LHe/a;
 
 .field private static final synthetic $VALUES:[Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;
 
-.field private static final $cachedSerializer$delegate:Lye/h;
+.field private static final $cachedSerializer$delegate:LAe/i;
     .annotation system Ldalvik/annotation/Signature;
         value = {
-            "Lye/h;"
+            "LAe/i;"
         }
     .end annotation
 .end field
@@ -193,7 +193,7 @@
 
     .line 46
     .line 47
-    invoke-static {v0}, LD5/a;->A([Ljava/lang/Enum;)LFe/b;
+    invoke-static {v0}, LF/h;->t([Ljava/lang/Enum;)LHe/b;
 
     .line 48
     .line 49
@@ -201,7 +201,7 @@
     move-result-object v0
 
     .line 51
-    sput-object v0, Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;->$ENTRIES:LFe/a;
+    sput-object v0, Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;->$ENTRIES:LHe/a;
 
     .line 52
     .line 53
@@ -212,7 +212,7 @@
     const/4 v1, 0x0
 
     .line 56
-    invoke-direct {v0, v1}, Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus$Companion;-><init>(LOe/f;)V
+    invoke-direct {v0, v1}, Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus$Companion;-><init>(LQe/f;)V
 
     .line 57
     .line 58
@@ -221,23 +221,23 @@
 
     .line 60
     .line 61
-    sget-object v0, Lye/i;->b:Lye/i;
+    sget-object v0, LAe/j;->b:LAe/j;
 
     .line 62
     .line 63
-    new-instance v1, Laa/f;
+    new-instance v1, Lca/b;
 
     .line 64
     .line 65
-    const/4 v2, 0x2
+    const/4 v2, 0x5
 
     .line 66
-    invoke-direct {v1, v2}, Laa/f;-><init>(I)V
+    invoke-direct {v1, v2}, Lca/b;-><init>(I)V
 
     .line 67
     .line 68
     .line 69
-    invoke-static {v0, v1}, Lm5/a;->J(Lye/i;LNe/a;)Lye/h;
+    invoke-static {v0, v1}, LU3/f;->I(LAe/j;LPe/a;)LAe/i;
 
     .line 70
     .line 71
@@ -245,7 +245,7 @@
     move-result-object v0
 
     .line 73
-    sput-object v0, Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;->$cachedSerializer$delegate:Lye/h;
+    sput-object v0, Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;->$cachedSerializer$delegate:LAe/i;
 
     .line 74
     .line 75
@@ -273,7 +273,7 @@
     return-void
 .end method
 
-.method private static final synthetic _init_$_anonymous_()Lwf/b;
+.method private static final synthetic _init_$_anonymous_()Lyf/b;
     .locals 1
 
     .line 1
@@ -289,11 +289,11 @@
     return-object v0
 .end method
 
-.method public static synthetic a()Lwf/b;
+.method public static synthetic a()Lyf/b;
     .locals 1
 
     .line 1
-    invoke-static {}, Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;->_init_$_anonymous_()Lwf/b;
+    invoke-static {}, Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;->_init_$_anonymous_()Lyf/b;
 
     .line 2
     .line 3
@@ -304,28 +304,28 @@
     return-object v0
 .end method
 
-.method public static final synthetic access$get$cachedSerializer$delegate$cp()Lye/h;
+.method public static final synthetic access$get$cachedSerializer$delegate$cp()LAe/i;
     .locals 1
 
     .line 1
-    sget-object v0, Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;->$cachedSerializer$delegate:Lye/h;
+    sget-object v0, Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;->$cachedSerializer$delegate:LAe/i;
 
     .line 2
     .line 3
     return-object v0
 .end method
 
-.method public static getEntries()LFe/a;
+.method public static getEntries()LHe/a;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "()",
-            "LFe/a;"
+            "LHe/a;"
         }
     .end annotation
 
     .line 1
-    sget-object v0, Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;->$ENTRIES:LFe/a;
+    sget-object v0, Lcom/remote/streamer/push/CloudPcQueueInfoChanged$CloudPcQueueStatus;->$ENTRIES:LHe/a;
 
     .line 2
     .line 3
